@@ -627,3 +627,17 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .day-alts .c60-sw { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 13px; }
 .day-alts .c60-sw span { font-family: var(--caps); letter-spacing: .06em; font-size: 12px; }
 .day-alts .c60-sw select { font: inherit; font-size: 13px; max-width: 100%; }
+
+/* the Options sheet: the day and the calendar */
+.sheet .sh-row { display: flex; gap: 8px; align-items: stretch; }
+.sheet .sh-row input[type=date] { flex: 1; min-width: 0; }
+.sheet .sh-btn { background: #1c1c1c; color: var(--cappa-ink); border: 1px solid var(--cappa-line); padding: 6px 14px; font-family: var(--caps); letter-spacing: .06em; font-size: 13px; cursor: pointer; }
+.sheet .sh-btn:hover { border-color: var(--cappa-muted); }
+.sheet .sh-seg { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--cappa-line); }
+.sheet .sh-seg button { background: #1c1c1c; color: var(--cappa-muted); border: 0; padding: 8px 6px; display: flex; flex-direction: column; align-items: center; gap: 1px; cursor: pointer; font: inherit; }
+.sheet .sh-seg button + button { border-left: 1px solid var(--cappa-line); }
+.sheet .sh-seg button b { font-family: var(--caps); letter-spacing: .08em; font-weight: 500; font-size: 16px; }
+.sheet .sh-seg button small { font-size: 12px; }
+.sheet .sh-seg button.on { background: var(--red, #9b1c1c); color: #fff; }
+.sheet .sh-hint { color: var(--cappa-muted); margin: 0; }
+.sheet .sh-cal { margin-top: 0; }

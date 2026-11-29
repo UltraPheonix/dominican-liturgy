@@ -29,14 +29,14 @@
 <aside class="sheet hide-print" id="sheet" aria-label="Options" hidden>
   <div class="sheet-head"><span>Options</span><button type="button" class="sheet-x" id="sheetX" aria-label="Close">×</button></div>
   <section class="sh-sec"><h3>Day</h3>
-<div class="field"><label for="date">Date</label><input type="date" id="date"></div>
-<div class="field"><label for="selMass">Mass</label><select id="selMass"></select></div>
-<div id="dateResults" class="alts"></div>
 <div id="cal" class="sh-cal"></div>
+<div class="sh-row"><input type="date" id="date" aria-label="Date"><button type="button" class="sh-btn" id="btnToday">Today</button></div>
+<div id="dateResults" class="alts"></div>
+<div class="field"><label for="selMass">Or choose a Mass</label><select id="selMass"></select></div>
   </section>
   <section class="sh-sec"><h3>Calendar</h3>
-<div class="seg seg-sm" id="segCal" role="radiogroup" aria-label="Calendar"><button type="button" role="radio" data-v="">1939</button><button type="button" role="radio" data-v="1960">1960</button></div>
-<p class="sh-hint" id="calHint">The Missal of 1939 and its calendar.</p>
+<div class="sh-seg" id="segCal" role="radiogroup" aria-label="Calendar"><button type="button" role="radio" data-v=""><b>1939</b><small>Missal of 1939</small></button><button type="button" role="radio" data-v="1960"><b>1960</b><small>Reformed calendar</small></button></div>
+<p class="sh-hint" id="calHint"></p>
 <div class="field" id="provField" hidden><label for="selProv">Province</label><select id="selProv"></select></div>
 <div class="field" id="diocField" hidden><label for="selDioc">Diocese</label><select id="selDioc"></select></div>
   </section>

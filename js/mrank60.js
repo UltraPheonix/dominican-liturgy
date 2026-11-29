@@ -226,7 +226,7 @@
       if (r[0] !== md || r[4].proEp) return;
       var e = entry([r[1], r[2], r[3], r[4]], md), same = out.filter(function (o) { return o.key && o.key === r[3]; })[0];
       e.diocesan = true;
-      if (same) { if ((CLS[e.cls] || 5) < (CLS[same.cls] || 5) || !same.cls) out[out.indexOf(same)] = Object.assign(e, {title: same.title + ((r[1].match(/(CO-)?PATRON.*$/i) || [''])[0] ? ' (' + (r[1].match(/(CO-)?PATRON.*$/i) || [''])[0] + ')' : '')}); }
+      if (same) { if ((CLS[e.cls] || 5) < (CLS[same.cls] || 5) || !same.cls) out[out.indexOf(same)] = Object.assign(e, {title: same.title, patron: /PATRON/i.test(r[1]) ? (/CO-PATRON/i.test(r[1]) ? 'Co-patron of the diocese' : /Second/i.test(r[1]) ? 'Secondary patron of the diocese' : 'Patron of the diocese') : ''}); }
       else out.push(e);
     });
     // the Blesseds of the selected province (Ordo, "Elencus Beatorum O.P. quorum festa alicubi celebrantur": "in provincia
@@ -296,7 +296,7 @@
   function compute(d) {
     d = new Date(d.getFullYear(), d.getMonth(), d.getDate());
     var p = yearPlan(d.getFullYear())[iso(d)], t = p.t, win = p.win, dow = d.getDay();
-    var office = {kind: win.kind === 'temporal' ? 'temporal' : win.kind, key: win.key || (win.common && win.common[0]) || null, title: win.title,
+    var office = {patron: win.patron || '', kind: win.kind === 'temporal' ? 'temporal' : win.kind, key: win.key || (win.common && win.common[0]) || null, title: win.title,
                   rank: win.cls ? win.cls + ' classis' : '', cls: win.cls, prec: win.prec, transferredFrom: win.transferredFrom || null};
     // R. 71: on a Saturday whose Office would be of a feria of the IV class, the Office of Our Lady on Saturday
     var bvm = dow === 6 && win.kind === 'temporal' && t.cls === 'IV';
@@ -451,7 +451,7 @@
         if (iso(addDays(lastSun, -7)) === iso(d)) unica.push({id: 'm:C93s', label: 'Pro Fidei propagatione (R. 415)'});
       }
     }
-    DIOC.forEach(function (r) { if (r[4].proEp && onAnniv(r[0]) && !unica.some(function (u) { return u.id === 'd6'; })) unica.push({id: 'd6', label: 'For the Bishop: ' + r[1].replace(/\s*Oratio pro episcopo.*$/, '') + ' (R. 411)'}); });
+    DIOC.forEach(function (r) { if (r[4].proEp && onAnniv(r[0]) && !unica.some(function (u) { return u.id === 'd6'; })) unica.push({id: 'd6', label: 'For the Bishop, on the anniversary of his installation (' + r[1].replace(/\s*Oratio pro episcopo.*$/, '').replace(/^Die installationis\s*/, '').replace(/,?\s*Arch?i?e?p\.?$/, '') + ')'}); });
     if (unica.length > 1) unica = unica.slice(0, 1);        // R. 407: one only, in the order of R. 406
     if (t.triduum) notes.push('Holy Week follows the rite of the 1939 Missal (the restored rite of the 1960 books is not given here).');
 
