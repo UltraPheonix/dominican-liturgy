@@ -768,7 +768,7 @@
     var wrap = el('div', {class: 'c60'});
     if (R.ordo) wrap.appendChild(el('p', {class: 'c60-ordo', text: 'Ordo ' + state.date.getFullYear() + ': ' + R.ordo.title + (R.ordo.memoriae.length ? ' · ' + R.ordo.memoriae.join(' · ') : '')}));
     (R.notes || []).forEach(function (n) { wrap.appendChild(el('p', {class: 'c60-note', text: n})); });
-    (R.unica || []).forEach(function (u) { wrap.appendChild(el('p', {class: 'c60-note', text: u.label.replace(/\s*\((the Ordo; )?R\. \d+\)$/, '') + ': said with the Collect, under one conclusion (R. 406).'})); });
+    (R.unica || []).forEach(function (u) { wrap.appendChild(el('p', {class: 'c60-note', text: 'Today the Collect, Secret and Postcommunion take the prayer ' + u.label.replace(/\s*\([^()]*R\. \d+\)$/, '').replace(/^For /, 'for ') + ', under one conclusion (R. 406).'})); });
     (R.disputes || []).forEach(function (x) {
       var sel = el('select', {'aria-label': x.label});
       x.options.forEach(function (o) { sel.appendChild(el('option', {value: o[0], text: o[1]})); });
@@ -1099,8 +1099,16 @@
     var od = function (k) { if (O) q.push({t: 'ordo', k: k}); };
     var orat = function (k) {
       var x = window.ORATIONS && ORATIONS[state.key]; if (!(x && x[k])) return;
-      var ex = k === 'sp' ? [] : morePrayers(k, m);
-      q.push({t: 'oratio', k: k, x: x[k], src: x.src, more: ex.length});
+      var ex = k === 'sp' ? [] : morePrayers(k, m), xk = x[k], uni = '';
+      // a prayer said under one conclusion with the prayer of the Mass (R. 406-408): the two bodies, then one conclusion,
+      // that of the prayer added
+      if (ex.length && ex[0].unica) {
+        var u = ex.shift(), b = splitConcl(xk[0], xk[1]);
+        xk = [b.la.replace(/[\s.:;,]+$/, '') + '. ' + u.la.replace(/[\s.:;,]+$/, '') + (u.lc || b.lc ? ': ' + (u.lc || b.lc) : '.'),
+              b.en.replace(/[\s.:;,]+$/, '') + '. ' + u.en.replace(/[\s.:;,]+$/, '') + (u.ec || b.ec ? '; ' + (u.ec || b.ec) : '.')];
+        uni = u.title;
+      }
+      q.push({t: 'oratio', k: k, x: xk, src: x.src, more: ex.length, unica: uni});
       ex.forEach(function (p, i) { q.push({t: 'oratio', k: k, extra: i + 2, last: i === ex.length - 1, p: p}); });
     };
     var STRIP = {ky: 'rKy', gl: 'rGl', cr: 'rCr', sa: 'rSa', ag: 'rAg'};
@@ -1933,7 +1941,17 @@
   function morePrayers(k, m) {
     if (!moreAllowed(m)) return [];
     var out = [];
-    chosen(m).forEach(function (id) { var p = prayerOf(id, k); if (p) out.push(p); });
+    var U = cal60() && state.date ? (mr().day(state.date).unica || []) : [], un = U.map(function (u) { return u.id; });
+    chosen(m).forEach(function (id) {
+      var p = prayerOf(id, k); if (!p) return;
+      var u = U[un.indexOf(id)];
+      if (u) {
+        p.unica = true; p.title = u.label.replace(/\s*\([^()]*R\. \d+\)$/, '').replace(/^For /, 'for ');
+        // the Pope by name (Leo XIV: "fámulum tuum Leónem"); a bishop's name is left as N.
+        if (/Pope/.test(u.label) && state.date >= new Date(2025, 4, 8)) { p.la = p.la.replace(/\bN\./, 'Leónem'); p.en = p.en.replace(/\bN\./, 'Leo'); }
+      }
+      out.push(p);
+    });
     return out;
   }
   function massLabel(key) { var m = D.masses[key]; return clean(m.title || '').replace(/[,.\s]+$/, ''); }
@@ -1992,6 +2010,7 @@
     // with the Order of Mass shown, the Collect and Postcommunion go under its heading (Oratio, Postcommunio)
     if (!(state.ordo && window.ORDO && (it.k === 'or' || it.k === 'pc'))) box.appendChild(el('div', {class: 'part-head'}, [el('h2', {text: name[0]}), el('span', {class: 'incipit', text: it.k === 'sp' && it.x[2] ? name[1] + ' · ' + it.x[2] : name[1]})]));
     else box.classList.add('cont');
+    if (it.unica) box.appendChild(el('p', {class: 'o-xlab', text: 'With the prayer ' + it.unica.replace(/^Commemoration: /, '') + ', under one conclusion (R. 406)'}));
     // Missale O.P. 1939 (Feria IV Cinerum): "Flectamus genua, et Levate, quotidie in Quadragesima in Missa de tempore:
     // exceptis Dominicis, et die Cenae, et Sabbato Paschae"; the deacon sings them after Oremus, before the Collect
     if (it.k === 'or' && flectamusDay(state.key, state.date)) {
