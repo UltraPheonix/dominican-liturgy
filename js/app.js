@@ -117,7 +117,7 @@
     if (state.o3) bits.push('o3=' + state.o3);
     if (HWP || state.hwr !== '1939') bits.push('hw=' + state.hwr);
     if (CAL.mode !== '1960') bits.push('cal=1939');
-    if (CAL.mode === '1960') { if (CAL.prov) bits.push('prov=' + CAL.prov); if (CAL.prov === 'SFAS' && CAL.dioc) bits.push('dioc=' + encodeURIComponent(CAL.dioc)); if (practStr()) bits.push('pr=' + practStr()); }
+    if (CAL.mode === '1960') { if (CAL.prov) bits.push('prov=' + CAL.prov); if (/^US-/.test(CAL.prov) && CAL.dioc) bits.push('dioc=' + encodeURIComponent(CAL.dioc)); if (practStr()) bits.push('pr=' + practStr()); }
     history.replaceState(null, '', '#' + bits.join('&'));
   }
 
@@ -2447,13 +2447,13 @@
     var c = {mode: '', prov: '', dioc: '', pract: {}};
     // the 1960 calendar is the default (Joseph, 29 Nov. 2026: "Make the site default to the 1960 calendar now")
     c.mode = '1960';
-    try { c.mode = localStorage.getItem('calendar') === '1939' ? '' : '1960'; c.prov = localStorage.getItem('province') || ''; c.dioc = localStorage.getItem('diocese') || ''; c.pract = JSON.parse(localStorage.getItem('practice') || '{}') || {}; } catch (e) {}
+    try { c.mode = localStorage.getItem('calendar') === '1939' ? '' : '1960'; c.prov = localStorage.getItem('province') || ''; if (c.prov === 'SFAS') c.prov = 'US-SN'; c.dioc = localStorage.getItem('diocese') || ''; c.pract = JSON.parse(localStorage.getItem('practice') || '{}') || {}; } catch (e) {}
     return c;
   })();
   function cal60() { return CAL.mode === '1960' && !!window.OPMissalRank60 && !!window.KAL60; }
   var MR60 = null;
   function mr() {
-    if (cal60()) return MR60 || (MR60 = window.OPMissalRank60(window.KAL60, D.masses, {province: /^\d+$/.test(CAL.prov) ? +CAL.prov : CAL.prov, diocese: CAL.prov === 'SFAS' ? CAL.dioc : '', practice: CAL.pract}));
+    if (cal60()) return MR60 || (MR60 = window.OPMissalRank60(window.KAL60, D.masses, {province: /^\d+$/.test(CAL.prov) ? +CAL.prov : CAL.prov, diocese: /^US-/.test(CAL.prov) ? CAL.dioc : '', practice: CAL.pract}));
     return MR || (MR = window.OPMissalRank(window.KAL39 || {}, D.masses));
   }
   // the names of the provinces and dioceses of the Ordo, in English
@@ -2675,7 +2675,7 @@
   function calFromHash() {
     var h0 = readHash(); if (!h0) return;
     if (h0.opts.cal === '1960' || h0.opts.cal === '1939') {
-      CAL.mode = h0.opts.cal === '1960' ? '1960' : ''; CAL.prov = h0.opts.prov || ''; CAL.dioc = h0.opts.dioc || '';
+      CAL.mode = h0.opts.cal === '1960' ? '1960' : ''; CAL.prov = h0.opts.prov === 'SFAS' ? 'US-SN' : (h0.opts.prov || ''); CAL.dioc = h0.opts.dioc || '';
       CAL.pract = {}; (h0.opts.pr || '').split(',').forEach(function (x) { var kv = x.split(':'); if (kv[1]) CAL.pract[kv[0]] = kv[1]; });
       saveCal();
     }
@@ -2702,29 +2702,42 @@
     var markCal = function () {
       Array.prototype.forEach.call(document.querySelectorAll('#segCal button'), function (b) { var on = (b.getAttribute('data-v') || '') === CAL.mode; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
       if ($('#provField')) $('#provField').hidden = CAL.mode !== '1960';
-      if ($('#diocField')) $('#diocField').hidden = !(CAL.mode === '1960' && CAL.prov === 'SFAS');
+      if ($('#diocField')) $('#diocField').hidden = !(CAL.mode === '1960' && /^US-/.test(CAL.prov));
       if ($('#calHint')) $('#calHint').textContent = CAL.mode === '1960' ? 'Rubrics of the Missal of 1965; the printed Ordo where we have one (2011, 2018–2027). Holy Week as in 1939.' : 'The Missal of 1939 and its Kalendarium.';
     };
     if ($('#selProv') && window.KAL60) {
       var sp = $('#selProv');
       sp.appendChild(el('option', {value: '', text: 'The whole Order'}));
-      sp.appendChild(el('option', {value: 'SFAS', text: 'Holy Name (Western USA)'}));
+      var usg = el('optgroup', {label: 'United States'});
+      [['US-SN', 'Holy Name (West)'], ['US-SI', 'St Joseph (East)'], ['US-SA', 'St Albert the Great (Central)'], ['US-SM', 'St Martin de Porres (South)']]
+        .forEach(function (x) { usg.appendChild(el('option', {value: x[0], text: x[1]})); });
+      sp.appendChild(usg);
       var og = el('optgroup', {label: 'With proper Blesseds'});
       Object.keys(KAL60.provinces).map(function (n) { return [n, PROV_EN[n] || KAL60.provinces[n]]; }).sort(function (a, b) { return a[1].localeCompare(b[1]); })
         .forEach(function (x) { og.appendChild(el('option', {value: x[0], text: x[1]})); });
       sp.appendChild(og);
       sp.value = CAL.prov;
-      sp.addEventListener('change', function () { CAL.prov = sp.value; saveCal(); markCal(); if (state.cal && state.cal.redraw) state.cal.redraw(); if (state.date) onDate(state.date); });
+      sp.addEventListener('change', function () { CAL.prov = sp.value; fillDioc(); saveCal(); markCal(); if (state.cal && state.cal.redraw) state.cal.redraw(); if (state.date) onDate(state.date); });
     }
-    if ($('#selDioc') && window.KAL60 && KAL60.dioceses) {
-      var sdc = $('#selDioc');
+    // the dioceses of the chosen US province (the Ordo lists each province's own; Rome, Toronto, Mexicali and Lausanne-Geneva-
+    // Fribourg under the Holy Name)
+    var fillDioc = function () {
+      var sdc = $('#selDioc'); if (!sdc || !window.KAL60 || !KAL60.usprov) return;
+      sdc.innerHTML = '';
       sdc.appendChild(el('option', {value: '', text: 'None'}));
-      var dn = Object.keys(KAL60.dioceses).filter(function (k) { return !/PROVINCIA UBIQUE/.test(k); }).map(function (k) { return [k, diocName(k)]; });
-      var us = el('optgroup', {label: 'United States'}), ab = el('optgroup', {label: 'Elsewhere'});
-      dn.sort(function (a, b) { return a[1].localeCompare(b[1]); }).forEach(function (x) { (/Rome|Toronto|Mexicali|Lausanne/.test(x[1]) ? ab : us).appendChild(el('option', {value: x[0], text: x[1]})); });
-      sdc.appendChild(us); sdc.appendChild(ab);
+      var P0 = /^US-/.test(CAL.prov) ? KAL60.usprov[CAL.prov.slice(3)] : null;
+      if (P0) {
+        var dn = Object.keys(P0.dioceses).map(function (k) { return [k, diocName(k)]; });
+        var us = el('optgroup', {label: 'United States'}), ab = el('optgroup', {label: 'Elsewhere'});
+        dn.sort(function (a, b) { return a[1].localeCompare(b[1]); }).forEach(function (x) { (/Rome|Toronto|Mexicali|Lausanne/.test(x[1]) ? ab : us).appendChild(el('option', {value: x[0], text: x[1]})); });
+        sdc.appendChild(us); if (ab.childNodes.length) sdc.appendChild(ab);
+      }
+      if (!P0 || !P0.dioceses[CAL.dioc]) CAL.dioc = '';
       sdc.value = CAL.dioc;
-      sdc.addEventListener('change', function () { CAL.dioc = sdc.value; saveCal(); if (state.date) onDate(state.date); });
+    };
+    if ($('#selDioc')) {
+      fillDioc();
+      $('#selDioc').addEventListener('change', function () { CAL.dioc = $('#selDioc').value; saveCal(); if (state.date) onDate(state.date); });
     }
     if ($('#segCal')) $('#segCal').addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;

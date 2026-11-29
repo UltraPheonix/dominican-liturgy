@@ -6,7 +6,7 @@ eval(fs.readFileSync(path.join(ROOT, 'data/masses.js'), 'utf8').replace(/^var DO
 eval(fs.readFileSync(path.join(ROOT, 'data/kalendar60.js'), 'utf8'));
 const R60 = require(path.join(ROOT, 'js/mrank60.js'));
 const prov = process.argv.indexOf('--usa') >= 0 ? 'SFAS' : 'SFAS';   // the Ordos are those of the Province of the Holy Name
-const E = R60(window.KAL60, window.DOMINICAN.masses, {province: prov});
+const E = R60(window.KAL60, window.DOMINICAN.masses, {province: 'US-SN'});
 const STOP = new Set('susonis suso prudentianae pudentianae in et de memoria sancti sanctae ss s b bb virg virginis mariae beatae ep e c d m mm v vv p op o abb conf martyrum martyris sociorum soc sfas cl classis pro ord iii ii iv i ap apostoli apostolorum ev evangelistae vid presb doct dominica domini feria'.split(' '));
 function fold(s) { return s.replace(/æ/g, 'ae').replace(/Æ/g, 'AE').replace(/œ/g, 'oe').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); }
 function tok(s) { return new Set((fold(s.replace(/\(.*?\)|\[|\]|\bin SFAS\b/g, ' ')).match(/[a-z]{3,}/g) || []).filter(w => !STOP.has(w)).map(w => w.slice(0, 5))); }

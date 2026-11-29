@@ -14,6 +14,7 @@ COMMON_M39 = {'1': (None, 'Commune festorum B. Mariae Virg. (M39 p. 1*; not on t
               '2': ('Dedicatio', 'Commune Dedicationis Ecclesiae'),
               '5': ('C11s', 'Commune unius Martyris Pontificis (Sacerdotes Dei)'),
               '6': ('C11s', 'Commune unius Martyris Pontificis (Sacerdotes Dei)'),
+              '8': ('C7s', 'Commune unius Martyris (Laetabitur), as the Ordo cites M39 p. 8*'),
               '10': ('C18s', 'Commune unius Martyris non Pontificis (In virtute)'),
               '13': ('C21s', 'Commune plurimorum Martyrum (Salus autem)'),
               '14': ('C25s', 'Commune plurimorum Martyrum (Intret)'),

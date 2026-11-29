@@ -18,8 +18,12 @@
   'use strict';
   MASSES = MASSES || {}; OPTS = OPTS || {};
   var DAYS = (K60 && K60.days) || {}, ORDO = (K60 && K60.ordo) || {};
-  var PROV = OPTS.province || '';
-  var DIOC = (OPTS.diocese && K60.dioceses && K60.dioceses[OPTS.diocese]) || [];   // the particular calendar of a diocese
+  // the province: '' (the whole Order), one of the four of the United States ('US-SN' Holy Name, 'US-SI' St Joseph, 'US-SA' St
+  // Albert the Great, 'US-SM' St Martin de Porres), which keep the calendar of the United States (the Ordo's "S.F.A.S.", the
+  // bracketed feasts) with their own feasts and dioceses, or the number of a province of the Ordo's Elencus Beatorum
+  var PROV = OPTS.province === 'SFAS' ? 'US-SN' : (OPTS.province || '');
+  var US = /^US-/.test(PROV), USP = US && K60.usprov ? K60.usprov[PROV.slice(3)] || {} : {};
+  var DIOC = ((USP.dioceses || {})[OPTS.diocese] || []).concat(USP.ubique || []);   // the diocese's and the province's own days
   // the points where the Ordos disagree with each other or with the rubrics, with no clear answer (Joseph, 29 Nov. 2026: "give
   // the user the option to switch between them"): the default first
   var DISPUTES = {
@@ -104,7 +108,12 @@
       // R. 17 a: the Holy Name on the Sunday from 2 to 5 January, else on 2 January (a feast of the Lord, II class: n. 84, 14)
       var sunIn = [2, 3, 4, 5].some(function (dd) { return new Date(y, 0, dd).getDay() === 0; });
       t.season = 'nat';
-      if (dow === 0 || (md === '0102' && !sunIn)) { set('Nat2', 'Ss.mi Nominis Iesu', 'II', P.lordII, 'feast'); t.holyName = true; return t; }
+      if (dow === 0 || (md === '0102' && !sunIn)) {
+        // in the Province of the Holy Name its title, of the I class (Ordo: "in Prov. Ss. Nominis I cl."; R. 84 n. 12)
+        if (PROV === 'US-SN') set('Nat2', 'Ss.mi Nominis Iesu (title of the Province)', 'I', P.feastIprop, 'feast');
+        else set('Nat2', 'Ss.mi Nominis Iesu', 'II', P.lordII, 'feast');
+        t.holyName = true; return t;
+      }
       // the ferias take the Mass of the octave day (Ordo: "Feria, cl. IV (Missa diei in Octava Nativitatis)")
       set('Jan1', 'Feria', 'IV', P.feriaIV, 'feria'); t.label = 'Missa diei in Octava Nativitatis'; return t;
     }
@@ -206,8 +215,8 @@
 
   // ------------------------------------------------------------------ the Proper of the Saints (Kalendarium of 1960)
   function inProvince(f) {
-    if (f.notIn && f.notIn === PROV) return false;
-    return !f.p || f.p === PROV;
+    if (f.notIn === 'SFAS' && US) return false;
+    return !f.p || (f.p === 'SFAS' && US);
   }
   function sanctoral(d) {
     var md = mmdd(d), out = [];
@@ -226,12 +235,13 @@
       if (r[0] !== md || r[4].proEp) return;
       var e = entry([r[1], r[2], r[3], r[4]], md), same = out.filter(function (o) { return o.key && o.key === r[3]; })[0];
       e.diocesan = true;
+      if (same) { same.diocesan = true; }
       if (same) { if ((CLS[e.cls] || 5) < (CLS[same.cls] || 5) || !same.cls) out[out.indexOf(same)] = Object.assign(e, {title: same.title, patron: /PATRON/i.test(r[1]) ? (/CO-PATRON/i.test(r[1]) ? 'Co-patron of the diocese' : /Second/i.test(r[1]) ? 'Secondary patron of the diocese' : 'Patron of the diocese') : ''}); }
       else out.push(e);
     });
     // the Blesseds of the selected province (Ordo, "Elencus Beatorum O.P. quorum festa alicubi celebrantur": "in provincia
     // sua exclusive celebrantur, sicut memoriae")
-    if (PROV && typeof PROV === 'number' && K60.beati) K60.beati.forEach(function (b) {
+    if (typeof PROV === 'number' && K60.beati) K60.beati.forEach(function (b) {
       if (b[0] === md && b[2].indexOf(PROV) >= 0) out.push({title: b[1], cls: '', key: null, kind: 'memoria', prec: 99, f: {beatus: 1}});
     });
     return out;
@@ -363,6 +373,8 @@
       if (/in Sabbato|Votiva B/.test(ot)) pick = 'bvm';
       else if (!temporalTitle) all.forEach(function (c) { if (!pick && c.kind !== 'temporal' && sameName(ot, c.title)) pick = c; });
       else pick = 'tempore';
+      // the Ordo is that of the whole country: a feast of the province or the diocese chosen keeps its day (R. 50, 84 n. 12)
+      if (win.diocesan) pick = null;
       if (pick === 'bvm' && !bvm && t.cls === 'IV') { bvm = true; office = {kind: 'bvmSat', key: 'C79s', title: 'B. Maria Virg. in Sabbato', rank: 'IV classis', cls: 'IV', prec: P.bvmSat}; followed = true; }
       else if (pick === 'tempore' && (win.kind !== 'temporal' || bvm)) {
         var was = win; win = {title: t.title, cls: t.cls, key: t.key, prec: t.prec, kind: 'temporal', t: t}; bvm = false;
@@ -377,10 +389,11 @@
         commems = commems.filter(function (c) { return !sameName(c.title, pick.title); });
         followed = true;
       }
-      // the Memoriae printed: those said; ours not printed are not said
-      var printed = ln[2].filter(function (m) { return !/^\[?\s*Anniversarium|non cele|si est memoria/.test(m); }).map(function (m) { return m.replace(/^\[?\s*(Memoria|Mem\.)\s*/, '').replace(/\]$/, ''); });
+      // the Memoriae printed: those said; ours not printed are not said (not on a feast of the province or the diocese, whose
+      // Office the national Ordo does not print)
+      var printed = win.diocesan ? [] :  ln[2].filter(function (m) { return !/^\[?\s*Anniversarium|non cele|si est memoria/.test(m); }).map(function (m) { return m.replace(/^\[?\s*(Memoria|Mem\.)\s*/, '').replace(/\]$/, ''); });
       var isT = function (m) { return /^(feri|Feri|Dominic|Vigili|Sabbati|Litani|Dies|diei)/i.test(m); };
-      commems.forEach(function (c) {
+      if (!win.diocesan) commems.forEach(function (c) {
         var said = printed.some(function (m) { return sameName(m, c.title) || (isT(m) && (c.kind === 'feria' || c.kind === 'sunday' || c.kind === 'vigil' || c.kind === 'litany' || c.kind === 'octave') && (/Litani/i.test(m) === (c.kind === 'litany'))); });
         if (c.privateOnly === !said) return;
         c.privateOnly = !said; followed = true;

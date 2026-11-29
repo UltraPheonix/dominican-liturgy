@@ -84,7 +84,7 @@ def assign_dates(days, year, sparse):
 def parse(path, year):
     L = open(path, encoding='utf8').read().split('\n')
     days, footnotes, particular, beati, sigla = [], [], [], [], {}
-    month, cur, part, place, infn, prevmonth = -1, None, 'days', None, False, -1
+    month, cur, part, place, infn, prevmonth, usprov = -1, None, 'days', None, False, -1, None
     L2 = []
     for raw in L:      # two days printed on one line: '… II cl. 4:' (C22, 3-4 Jul), '…(M33: 128* S2 (1)) 29: S. Francisci' (C24)
         L2.extend(re.split(r'(?<=cl\.|..\))\s+(?=\d{1,2}:(?:\s|$))', raw.replace('\f', '')))
@@ -99,10 +99,13 @@ def parse(path, year):
             if t.startswith('Elencus'): part = 'beati'; month = -1; continue
             if re.match(r'Sigla', t): part = 'sigla'; continue
         if part == 'particular':
+            mp = re.match(r'PROVINCI(A|Æ)\s+(S\.|SS\.|SANCT).*', t)
+            if mp and not t.startswith('IN '): usprov = t; place = None; continue
             if re.match(r'IN (PROVINCIA|ARCHIDI|DI|CONVENTU|ARCHIDIOECESI)', t): place = t; continue
             if place is None: continue
-            m = re.match(r'((?:Ian|Feb|Mar|Apr|Mai|Iun|Iul|Aug|Sep|Oct|Nov|Dec)[a-z]*[.,]?\s*\d{1,2}|Dom[^:]{0,40}|Dominica[^:]{0,40}|Feria[^:]{0,40}|Sabbato[^:]{0,40}):\s*(.*)', t)
-            if m: particular.append({'place': place, 'when': m.group(1), 'lines': [m.group(2)]})
+            m = re.match(r'((?:Ian|Jan|Feb|Mar|Apr|Mai|May|Iun|Jun|Iul|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[.,]?\s*\d{1,2}|Dom[^:]{0,40}|Dominica[^:]{0,40}|Feria[^:]{0,40}|Sabbato[^:]{0,40}):\s*(.*)', t) or \
+                re.match(r'((?:Ian|Jan|Feb|Mar|Apr|Mai|May|Iun|Jun|Iul|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[.,]?\s*\d{1,2})\s{2,}(.*)', t)
+            if m: particular.append({'province': usprov, 'place': place, 'when': m.group(1), 'lines': [m.group(2)]})
             elif particular and particular[-1]['place'] == place: particular[-1]['lines'].append(t)
             continue
         if part == 'beati':
