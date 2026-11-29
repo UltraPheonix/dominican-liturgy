@@ -71,7 +71,10 @@ Options → Calendar → **1960** switches the site to the Order's calendar refo
 build_js.py); the rules are the Rubricae generales of the Missale O.P. 1965 (`tools/cal60/m65_rubricae_ocr.txt`), cited
 "R. n". In the years with a printed Ordo the Ordo decides the Office and the Memoriae; where the Ordos and the rubrics disagree
 with no clear answer the page offers a switch under the date. Test: `node tools/cal60/test60.js [year]` (against the Ordos).
-A province adds its Blesseds (the Ordo's Elencus Beatorum) or, for S.F.A.S., the bracketed US feasts. Holy Week stays in the
+A province adds its Blesseds (the Ordo's Elencus Beatorum) or, for S.F.A.S., the bracketed US feasts and a diocese (the Ordo's
+Festivitates particulares: patrons, dedications, the bishop's installation). Under one conclusion with the Collect (R. 406-412):
+the prayer for the Pope (anniversary of Leo XIV's inauguration, 18 May), for the Bishop, and Pro Fidei propagatione on the
+penultimate Sunday of October; on IV class days the priest may add one prayer of his choice (R. 423). Holy Week stays in the
 1939 rite. Not yet on the site: the Masses "Dominica I post Epiphaniam" and "Dominica I post Pentecosten" (ferias after the
 Holy Family and after Trinity), the Common of Our Lady and the Common nec virginis nec martyris (M39 pp. 1*, 36*).
 

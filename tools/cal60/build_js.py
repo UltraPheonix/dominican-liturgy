@@ -62,7 +62,7 @@ for md, t in (('0206', 'Anniversarium Patrum et Matrum O.P.'), ('0706', 'Anniver
     days[md].insert(0, [t, '', 'S1113', {'op': 1, 'anniv': 1}])
 days['0113'] = [r for r in days.get('0113', []) if not re.search(r'Baptism', r[0])]
 if not days['0113']: del days['0113']
-last = json.load(open(os.path.join(HERE, 'years', '2026.json')))
+last = json.load(open(os.path.join(HERE, 'years', '2027.json')))
 prov = {int(k): v for k, v in last['sigla'].items()}
 beati = []
 for b in last['beati']:
@@ -74,6 +74,44 @@ for b in last['beati']:
                 if int(str(p)[:n]) in prov: ps.append(int(str(p)[:n])); break
     t = re.sub(r'\s*\*\s*Indica.*$', '', b['title']).strip()
     beati.append(['%02d%02d' % (b['month'], b['day']), t, ps])
+# the particular calendars of the dioceses of the Province of the Holy Name (the latest Ordo's "Festivitates particulares in
+# dioecesibus"): fixed days only; the feasts of a single house ("[In conventu ...]") and the movable days are left out
+MON = {'Ian': 1, 'Jan': 1, 'Feb': 2, 'Mar': 3, 'Apr': 4, 'Mai': 5, 'Iun': 6, 'Jun': 6, 'Iul': 7, 'Jul': 7, 'Aug': 8, 'Sep': 9, 'Oct': 10, 'Nov': 11, 'Dec': 12}
+from keys60 import COMMON_M39, score as kscore, mtitle
+dioc = {}
+for p in last['particular']:
+    m = re.match(r'([A-Z][a-z]{2})[a-z]*[.,]?\s*(\d{1,2})$', p['when'].strip())
+    if not m or m.group(1) not in MON or '[In conventu' in p['title']: continue
+    md = '%02d%02d' % (MON[m.group(1)], int(m.group(2)))
+    t = p['title']; refs = p['refs']
+    mm = re.search(r'\(?\s*l?M\s?\.?\s?33.*$', t)
+    if mm and not refs: refs = mm.group(0); t = t[:mm.start()]
+    t = re.sub(r'\bc\(l\b', 'cl', t); t = re.sub(r'\s+(\d+|R)$', '', t.strip()).strip(' []')
+    f = {}
+    if re.search(r'installationis', t):
+        f['proEp'] = 1; cls = ''
+    else:
+        c = re.search(r'\b(I{1,3}|IV)\.?\s*c(l|$)', t); cls = c.group(1) if c else ''
+        t = re.sub(r',?\s*\b(I{1,3}|IV)\.?\s*c(l\.?.*)?$', '', t).strip(' ,[]')
+    key = None
+    if re.search(r'DEDICATIO', t, re.I): key = 'Dedicatio'
+    else:
+        best = (0, None)
+        for k in M:
+            if k.startswith('S' + md):
+                sc = kscore(t, mtitle(k))
+                if sc > best[0]: best = (sc, k)
+        if best[0] >= .5: key = best[1]
+    if not key:     # the saint of the day in the Kalendarium, raised to a patron's rank (S. Francisci, co-patron, 4 Oct.)
+        for r in days.get(md, []):
+            if r[2] and tokens(t) and tokens(r[0]) and sorted(tokens(t))[0:1] and (set(list(tokens(t))[:1]) & tokens(r[0]) or (tokens(t) & tokens(r[0]) and len(tokens(t) & tokens(r[0])) >= 1 and next(iter(sorted(tokens(t) & tokens(r[0])))) == sorted(tokens(r[0]))[0])):
+                key = r[2]; break
+    if not key and not f.get('proEp'):
+        pg = re.search(r'M39:?\s*(\d+)\*', refs or '')
+        if pg and pg.group(1) in COMMON_M39: f['c'] = [COMMON_M39[pg.group(1)][0], COMMON_M39[pg.group(1)][1], pg.group(1) + '*']
+    f['op'] = 1    # particular (R. 84: proper feasts of the place)
+    place = re.sub(r'^IN\s+', '', p['place']).replace('. ', ' ')
+    dioc.setdefault(place, []).append([md, t, cls, key, f])
 ordo = {}
 for f in sorted(os.listdir(os.path.join(HERE, 'years'))):
     y = json.load(open(os.path.join(HERE, 'years', f)))
@@ -84,7 +122,7 @@ for f in sorted(os.listdir(os.path.join(HERE, 'years'))):
     ordo[str(y['year'])] = od
 js = ('// The 1960 Dominican Kalendarium (Calendarium Ord. Praed. reformatum, S.R.C. Prot. N. O.126/960), read from the yearly\n'
       '// Ordos of media.churchmusicassociation.org/dominican (C11, C18-C27). Built by tools/cal60/build_js.py; do not edit.\n'
-      'window.KAL60 = ' + json.dumps({'days': days, 'beati': beati, 'provinces': prov, 'ordo': ordo}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+      'window.KAL60 = ' + json.dumps({'days': days, 'beati': beati, 'provinces': prov, 'dioceses': dioc, 'ordo': ordo}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 open(os.path.join(ROOT, 'data/kalendar60.js'), 'w').write(js)
 print('memoriae with prayers', sum(1 for v in days.values() for r in v if r[3].get('x')), 'without', sum(1 for v in days.values() for r in v if not r[2] and not r[3].get('x') and not r[3].get('c')))
 print('kalendar60.js', len(js) // 1024, 'KB;', len(days), 'days;', len(beati), 'beati;', len(ordo), 'Ordo years')

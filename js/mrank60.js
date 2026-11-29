@@ -19,6 +19,7 @@
   MASSES = MASSES || {}; OPTS = OPTS || {};
   var DAYS = (K60 && K60.days) || {}, ORDO = (K60 && K60.ordo) || {};
   var PROV = OPTS.province || '';
+  var DIOC = (OPTS.diocese && K60.dioceses && K60.dioceses[OPTS.diocese]) || [];   // the particular calendar of a diocese
   // the points where the Ordos disagree with each other or with the rubrics, with no clear answer (Joseph, 29 Nov. 2026: "give
   // the user the option to switch between them"): the default first
   var DISPUTES = {
@@ -220,6 +221,14 @@
       if (!inProvince(f)) return;
       out.push(entry(r, md));
     });
+    // the feasts of the diocese (R. 50: kept by the religious with the diocesan clergy): a patron raises the saint of the day
+    DIOC.forEach(function (r) {
+      if (r[0] !== md || r[4].proEp) return;
+      var e = entry([r[1], r[2], r[3], r[4]], md), same = out.filter(function (o) { return o.key && o.key === r[3]; })[0];
+      e.diocesan = true;
+      if (same) { if ((CLS[e.cls] || 5) < (CLS[same.cls] || 5) || !same.cls) out[out.indexOf(same)] = Object.assign(e, {title: same.title + ((r[1].match(/(CO-)?PATRON.*$/i) || [''])[0] ? ' (' + (r[1].match(/(CO-)?PATRON.*$/i) || [''])[0] + ')' : '')}); }
+      else out.push(e);
+    });
     // the Blesseds of the selected province (Ordo, "Elencus Beatorum O.P. quorum festa alicubi celebrantur": "in provincia
     // sua exclusive celebrantur, sicut memoriae")
     if (PROV && typeof PROV === 'number' && K60.beati) K60.beati.forEach(function (b) {
@@ -420,6 +429,30 @@
     var ann = line ? [] : (DAYS[mmdd(d)] || []).filter(function (r) { return /^Anniversarium/.test(r[0]) && r[1] === ''; });
     if (line) line[2].forEach(function (m) { if (/^\[?\s*Anniversarium/.test(m)) ann.push([m.replace(/^\[?\s*/, '').replace(/\]$/, '')]); });
     ann.forEach(function (r) { if (has('S1113')) add('S1113', 'The conventual Mass of the Anniversary (R. 262)', {anniv: true, title: r[0]}); });
+    // ---- prayers said under one conclusion with the prayer of the Mass (R. 406-408): for the Pope on the anniversary of his
+    // inauguration (R. 411; Leo XIV, 18 May 2025), for the Bishop on the anniversary of his installation (R. 411, the diocese's
+    // calendar), "Pro Fidei propagatione" on the penultimate Sunday of October (R. 415); not on the days nn. 1, 2, 3 and 8 of the
+    // table, from which the prayer for the Pope or the Bishop passes to the next day not of the I class (R. 412)
+    var unica = [], y0 = d.getFullYear();
+    var barred = function (dd) { var o = compute0(dd); return o.prec <= P.lordI || o.prec === P.allSouls; };
+    var cls1 = function (dd) { return compute0(dd).cls === 'I'; };
+    var onAnniv = function (mmdd0) {
+      var a = new Date(y0, +mmdd0.slice(0, 2) - 1, +mmdd0.slice(2));
+      if (barred(a)) { a = addDays(a, 1); for (var k = 0; k < 14 && cls1(a); k++) a = addDays(a, 1); }
+      return iso(a) === iso(d);
+    };
+    if (!barred(d)) {
+      if (line) {
+        if (line[3].some(function (n) { return /pro papa/i.test(n); })) unica.push({id: 'd6', label: 'For the Pope (the Ordo; R. 411)'});
+        if (line[3].some(function (n) { return /Fidei Propagatione/i.test(n); })) unica.push({id: 'm:C93s', label: 'Pro Fidei propagatione (the Ordo; R. 415)'});
+      } else {
+        if (y0 >= 2026 && onAnniv('0518')) unica.push({id: 'd6', label: 'For the Pope, Leo XIV (anniversary of his inauguration; R. 411)'});
+        var o31 = new Date(y0, 9, 31), lastSun = addDays(o31, -o31.getDay());
+        if (iso(addDays(lastSun, -7)) === iso(d)) unica.push({id: 'm:C93s', label: 'Pro Fidei propagatione (R. 415)'});
+      }
+    }
+    DIOC.forEach(function (r) { if (r[4].proEp && onAnniv(r[0]) && !unica.some(function (u) { return u.id === 'd6'; })) unica.push({id: 'd6', label: 'For the Bishop: ' + r[1].replace(/\s*Oratio pro episcopo.*$/, '') + ' (R. 411)'}); });
+    if (unica.length > 1) unica = unica.slice(0, 1);        // R. 407: one only, in the order of R. 406
     if (t.triduum) notes.push('Holy Week follows the rite of the 1939 Missal (the restored rite of the 1960 books is not given here).');
 
     // ---- the Ordo of the year, where we have it: it is followed for the Office and its Memoriae (Joseph, 29 Nov)
@@ -427,15 +460,16 @@
     var winKey = masses.length ? masses[0].key : t.key;
     return {date: iso(d), temporal: {key: t.key, keys: t.keys, kind: t.kind, season: t.season, pv: t.prec, cls: t.cls, label: t.label},
             office: office, masses: masses, win: winKey, commems: commems, notes: notes, twoMasses: false, resumed: null, ordo: ordo,
-            calendar: 1960, followedOrdo: followed};
+            calendar: 1960, followedOrdo: followed, unica: unica};
   }
+  function compute0(dd) { var p = yearPlan(dd.getFullYear())[iso(dd)]; return {prec: p.win.prec, cls: p.win.cls}; }
   // the day as reckoned, and the switches that change it: each disputed point is tried the other way, and offered only if it
   // changes the Office or the Memoriae said
   function sig(r) { return r.office.title + '|' + r.commems.filter(function (c) { return !c.privateOnly; }).map(function (c) { return c.title; }).join(';'); }
   var others = {};
   function variant(k, v) {
     var key = k + '=' + v;
-    if (!others[key]) { var o = {}; for (var x in PRACT) o[x] = PRACT[x]; o[k] = v; others[key] = factorySelf(K60, MASSES, {province: PROV, practice: o, noDisputes: true}); }
+    if (!others[key]) { var o = {}; for (var x in PRACT) o[x] = PRACT[x]; o[k] = v; others[key] = factorySelf(K60, MASSES, {province: PROV, diocese: OPTS.diocese, practice: o, noDisputes: true}); }
     return others[key];
   }
   function day(d) {

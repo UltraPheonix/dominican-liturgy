@@ -90,7 +90,7 @@
     bits.forEach(function (b) {
       var kv = b.split('=');
       if (PARTS.indexOf(kv[0]) >= 0) out.over[kv[0]] = kv[1] ? kv[1].split(',').map(function (x) { return /^\d+$/.test(x) ? Number(x) : x; }) : [];
-      else if (['d', 'season', 'ord', 'credo', 'asp', 'ordo', 'hw', 'conv', 'comm', 'prel', 'sac', 'serv', 'rub', 'o2', 'o3', 'cal', 'prov', 'pr'].indexOf(kv[0]) >= 0) out.opts[kv[0]] = kv[1] || '';
+      else if (['d', 'season', 'ord', 'credo', 'asp', 'ordo', 'hw', 'conv', 'comm', 'prel', 'sac', 'serv', 'rub', 'o2', 'o3', 'cal', 'prov', 'pr', 'dioc'].indexOf(kv[0]) >= 0) out.opts[kv[0]] = kv[1] || '';
     });
     return out;
   }
@@ -116,7 +116,7 @@
     if (state.o2) bits.push('o2=' + state.o2);
     if (state.o3) bits.push('o3=' + state.o3);
     if (HWP || state.hwr !== '1939') bits.push('hw=' + state.hwr);
-    if (CAL.mode === '1960') { bits.push('cal=1960'); if (CAL.prov) bits.push('prov=' + CAL.prov); if (practStr()) bits.push('pr=' + practStr()); }
+    if (CAL.mode === '1960') { bits.push('cal=1960'); if (CAL.prov) bits.push('prov=' + CAL.prov); if (CAL.prov === 'SFAS' && CAL.dioc) bits.push('dioc=' + encodeURIComponent(CAL.dioc)); if (practStr()) bits.push('pr=' + practStr()); }
     history.replaceState(null, '', '#' + bits.join('&'));
   }
 
@@ -768,6 +768,7 @@
     var wrap = el('div', {class: 'c60'});
     if (R.ordo) wrap.appendChild(el('p', {class: 'c60-ordo', text: 'Ordo ' + state.date.getFullYear() + ': ' + R.ordo.title + (R.ordo.memoriae.length ? ' · ' + R.ordo.memoriae.join(' · ') : '')}));
     (R.notes || []).forEach(function (n) { wrap.appendChild(el('p', {class: 'c60-note', text: n})); });
+    (R.unica || []).forEach(function (u) { wrap.appendChild(el('p', {class: 'c60-note', text: 'Under one conclusion with the Collect (R. 406): ' + u.label})); });
     (R.disputes || []).forEach(function (x) {
       var sel = el('select', {'aria-label': x.label});
       x.options.forEach(function (o) { sel.appendChild(el('option', {value: o[0], text: o[1]})); });
@@ -1900,7 +1901,13 @@
     if (state.key === 'S1113' || state.key === 'C114s') return [];
     var mem = memoriasOf(d).filter(function (x) { return !!x; });
     if (isMarian(state.key)) mem = mem.filter(function (x) { return !BVM_SETS[x]; });
-    return mem.slice(0, 2);
+    var r = mr().day(d), un = (r.unica || []).map(function (u) { return u.id; }).filter(function (id) { return !/^m:/.test(id) || (ORATIONS[id.slice(2)] && id.slice(2) !== state.key); });
+    // R. 396 a: on the days of the I class, the prayer under one conclusion and one privileged Memoria; else the number of the day
+    var P = un.concat(mem).slice(0, 2);
+    // R. 423-425: on the days of the IV class, in a Mass that is not conventual, one prayer at the priest's choice, last, within three
+    var iv = r.office.cls === 'IV' || r.office.kind === 'bvmSat';
+    if (iv && state.ordo !== 'conv' && P.length < 2) P.push('lib');
+    return P;
   }
   // what is said: the Missal's prayers; where a place is at the priest's choice ('lib'), the prayer he has chosen (state.o2 for
   // the 2nd place, state.o3 for the 3rd and later), or none
@@ -1964,7 +1971,7 @@
       if (sel.selectedIndex < 0) sel.value = '';
       sel.addEventListener('change', function () { state[slot] = sel.value; drawMass(); writeHash(); });
       box.appendChild(el('div', {class: 'o-picks'}, [el('label', {class: 'o-pick' + (state[slot] ? ' o-changed' : '')}, [el('span', {text: name}), sel])]));
-      box.appendChild(el('p', {class: 'o-hint', text: 'Missal, Rubr. gen. X.1: the ' + (i + 2) + (i ? 'rd' : 'nd') + ' prayer is at the priest’s choice today, from the Orationes ad diversa.'}));
+      box.appendChild(el('p', {class: 'o-hint', text: cal60() ? 'Rubrics of 1960, R. 423: on a day of the IV class the priest may add one prayer of his choice, from the Orationes ad diversa (not at the conventual Mass).' : 'Missal, Rubr. gen. X.1: the ' + (i + 2) + (i ? 'rd' : 'nd') + ' prayer is at the priest’s choice today, from the Orationes ad diversa.'}));
     });
     return box;
   }
@@ -2417,18 +2424,18 @@
   // of rubrics of 1960, with the Ordo of the year where we have it, js/mrank60.js; Joseph, 29 Nov. 2026); remembered on the
   // device, carried in the link (cal=1960, prov=, pr=)
   var CAL = (function () {
-    var c = {mode: '', prov: '', pract: {}};
-    try { c.mode = localStorage.getItem('calendar') === '1960' ? '1960' : ''; c.prov = localStorage.getItem('province') || ''; c.pract = JSON.parse(localStorage.getItem('practice') || '{}') || {}; } catch (e) {}
+    var c = {mode: '', prov: '', dioc: '', pract: {}};
+    try { c.mode = localStorage.getItem('calendar') === '1960' ? '1960' : ''; c.prov = localStorage.getItem('province') || ''; c.dioc = localStorage.getItem('diocese') || ''; c.pract = JSON.parse(localStorage.getItem('practice') || '{}') || {}; } catch (e) {}
     return c;
   })();
   function cal60() { return CAL.mode === '1960' && !!window.OPMissalRank60 && !!window.KAL60; }
   var MR60 = null;
   function mr() {
-    if (cal60()) return MR60 || (MR60 = window.OPMissalRank60(window.KAL60, D.masses, {province: /^\d+$/.test(CAL.prov) ? +CAL.prov : CAL.prov, practice: CAL.pract}));
+    if (cal60()) return MR60 || (MR60 = window.OPMissalRank60(window.KAL60, D.masses, {province: /^\d+$/.test(CAL.prov) ? +CAL.prov : CAL.prov, diocese: CAL.prov === 'SFAS' ? CAL.dioc : '', practice: CAL.pract}));
     return MR || (MR = window.OPMissalRank(window.KAL39 || {}, D.masses));
   }
   function saveCal() {
-    try { localStorage.setItem('calendar', CAL.mode); localStorage.setItem('province', CAL.prov); localStorage.setItem('practice', JSON.stringify(CAL.pract)); } catch (e) {}
+    try { localStorage.setItem('calendar', CAL.mode); localStorage.setItem('province', CAL.prov); localStorage.setItem('diocese', CAL.dioc); localStorage.setItem('practice', JSON.stringify(CAL.pract)); } catch (e) {}
     MR60 = null;
   }
   function practStr() { return Object.keys(CAL.pract).filter(function (k) { return CAL.pract[k]; }).map(function (k) { return k + ':' + CAL.pract[k]; }).join(','); }
@@ -2628,7 +2635,7 @@
   function calFromHash() {
     var h0 = readHash(); if (!h0) return;
     if (h0.opts.cal === '1960' || h0.opts.cal === '1939') {
-      CAL.mode = h0.opts.cal === '1960' ? '1960' : ''; CAL.prov = h0.opts.prov || '';
+      CAL.mode = h0.opts.cal === '1960' ? '1960' : ''; CAL.prov = h0.opts.prov || ''; CAL.dioc = h0.opts.dioc || '';
       CAL.pract = {}; (h0.opts.pr || '').split(',').forEach(function (x) { var kv = x.split(':'); if (kv[1]) CAL.pract[kv[0]] = kv[1]; });
       saveCal();
     }
@@ -2654,6 +2661,7 @@
     var markCal = function () {
       Array.prototype.forEach.call(document.querySelectorAll('#segCal button'), function (b) { var on = (b.getAttribute('data-v') || '') === CAL.mode; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
       if ($('#provField')) $('#provField').hidden = CAL.mode !== '1960';
+      if ($('#diocField')) $('#diocField').hidden = !(CAL.mode === '1960' && CAL.prov === 'SFAS');
       if ($('#calHint')) $('#calHint').textContent = CAL.mode === '1960' ? 'The Order’s calendar reformed in 1960, with the rubrics of the Missal of 1965 and the Ordo of the year where we have it (2011, 2018–2027). Holy Week stays in the 1939 rite.' : 'The Missal of 1939 and its calendar.';
     };
     if ($('#selProv') && window.KAL60) {
@@ -2662,7 +2670,14 @@
       sp.appendChild(el('option', {value: 'SFAS', text: 'USA: Province of the Holy Name (S.F.A.S.)'}));
       Object.keys(KAL60.provinces).sort(function (a, b) { return a - b; }).forEach(function (n) { sp.appendChild(el('option', {value: n, text: KAL60.provinces[n]})); });
       sp.value = CAL.prov;
-      sp.addEventListener('change', function () { CAL.prov = sp.value; saveCal(); if (state.cal && state.cal.redraw) state.cal.redraw(); if (state.date) onDate(state.date); });
+      sp.addEventListener('change', function () { CAL.prov = sp.value; saveCal(); markCal(); if (state.cal && state.cal.redraw) state.cal.redraw(); if (state.date) onDate(state.date); });
+    }
+    if ($('#selDioc') && window.KAL60 && KAL60.dioceses) {
+      var sdc = $('#selDioc');
+      sdc.appendChild(el('option', {value: '', text: 'No diocese'}));
+      Object.keys(KAL60.dioceses).filter(function (k) { return !/PROVINCIA UBIQUE/.test(k); }).sort().forEach(function (k) { sdc.appendChild(el('option', {value: k, text: k.replace(/^(ARCHI)?DI(Œ|OE|O)CESI\.?\s*/i, function (m0) { return /ARCHI/i.test(m0) ? 'Archdiocese: ' : 'Diocese: '; })})); });
+      sdc.value = CAL.dioc;
+      sdc.addEventListener('change', function () { CAL.dioc = sdc.value; saveCal(); if (state.date) onDate(state.date); });
     }
     if ($('#segCal')) $('#segCal').addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;

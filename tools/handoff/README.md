@@ -3,9 +3,11 @@
   Rubricae generales O.P. numbers), app.js hooks (cal60(), prescribed60, rubrics60, preface60, drawCal60Notes), Options ->
   Calendar. Rulings in RULINGS.md (1960 section). Test: node tools/cal60/test60.js (matches the Ordos but ~20 test artefacts).
 - Raw sources outside the repo: /home/claude/dl/cal/C*.pdf/.txt (pdftotext -layout), /home/claude/dl/m65/M65.pdf (815 MB scan).
+- Done 29 Nov 13:30: R. 423 votive prayer; Pro Papa/Episcopo and Pro Fidei Propagatione (sub unica conclusione); diocese selector
+  (SFAS dioceses from the 2027 Ordo; convent-only and movable days left out).
 - Open: Masses EpiDom1 / PentDom1 (M65 pp. 27, 199), Commons M39 1* and 36*; Cabrini common question; Corpus Christi preface
-  (kept the Missal's, Nativity); R. 423 votive prayer; Pro Papa/Episcopo and Pro Fidei Propagatione as prayers; diocesan
-  propers (parsed into years/*.json "particular", unused).
+  (kept the Missal's, Nativity); the convent feasts and movable diocesan days; the 'under one conclusion' prayer is shown as a
+  separate prayer with a note (not yet merged into the Collect's conclusion).
 
 # >>> START HERE (state at 27 Nov 2026, ~23:10, Joseph out of credits; coordinator session of 21:36) <<<
 
