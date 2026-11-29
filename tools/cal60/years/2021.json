@@ -1,0 +1,6560 @@
+{
+ "year": 2021,
+ "source": "C21.pdf",
+ "footnotes": [
+  "Indicuntur ab his numeris paginæ Missalis S.O.P. 1933 (M33), Missalis S.O.P.1939 (M39), et Missalis O.P. 1965 (M65), in quibus inveniuntur festa translata in anno1960, vel addita post 1965. Quando occurit 2 superscriptum, indicatum est secundum Evangelium Missæ. Citationes in forma “123 S1 (1)” significant “post paginam 123, in supplemento primo, pagina 1.”",
+  "Secundum indultum festum S. Katherinæ in SFAS celebratum est die 14 iulii, concurrente festo S. Bonaventuræ, melius celebratur hoc festum in die propria, sicut in diœcesaibus canadensibus."
+ ],
+ "days": [
+  {
+   "date": "2021-01-01",
+   "title": "OCTAVA NATIVITATIS DOMINI I cl.",
+   "refs": "M33: 26; M39: 29",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-02",
+   "title": "[Missa diei in Octava Nativitatis]",
+   "refs": "M33: 26; M39: 29",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-03",
+   "title": "Sanctissi Nominis Iesu I cl. [in Prov. Ss. Nominis. I cl.]",
+   "refs": "M33: 27; M39: 30",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-04",
+   "title": "[S. Elizabeth Seton, Vid. III cl. in SFAS]",
+   "refs": "M33: 30*; M39: 38*; M65: [30]",
+   "class": "III",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-05",
+   "title": "[S. Ioannis Neuman, E. C. III cl. in SFAS]",
+   "refs": "M33: 16*; M39: 18*; M65: [15]",
+   "class": "III",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-06",
+   "title": "EPIPHANIÆ DOMINI I cl.",
+   "refs": "M33: 33; M39: 24; M65: 24",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-07",
+   "title": "[Missa Epiphaniæ]",
+   "refs": "M33: 33; M39: 24; M65: 24",
+   "class": "",
+   "provincial": true,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Andreæ Bessette, C. in SFAS]",
+     "refs": "M33: 18*; M39: 22*; M65: [18]",
+     "provincial": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-08",
+   "title": "[Missa Epiphaniæ]",
+   "refs": "M33: 33; M39: 24; M65: 24",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-09",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-10",
+   "title": "S. Familiæ Iesu, Mariæ, Ioseph II cl.",
+   "refs": "M33: 33; M39: 36; M65: 25",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-11",
+   "title": "[Missa de Dominica I post Epiphaniam]",
+   "refs": "M39 38 (1); M65: 27",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-12",
+   "title": "[Missa de Dominica I post Epiphaniam]",
+   "refs": "M39 38 (1); M65: 27",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-13",
+   "title": "Commeratio Baptismatis Domini II cl.",
+   "refs": "M33: 34; M38: ; M65: 28",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-14",
+   "title": "S. Hilarii, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Felicis, Presb. et M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-15",
+   "title": "Ss. Francisci de Capillas, O,P M.. III cl.",
+   "refs": "M33: 347; M39: 353; M65: 368",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Pauli Primi Eremiti, C.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria S. Mauri Abb.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-16",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Marcelli, P. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-17",
+   "title": "Dominica II post Epiphaniam (I post Octavam Epiphaniæ) II cl.",
+   "refs": "M33: 33; M39: 36; M65: 25",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-18",
+   "title": "S. Margaritæ ab Hungariæ O.P. V. III cl. (pro II Ord. II cl.)",
+   "refs": "M33: 350 S1 (1); M39: 640 S1 (1)",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Priscæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [
+    {
+     "text": "Ante non erit Septuagesima",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-19",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-20",
+   "title": "Ss. Fabiani et Sebastiani, M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-21",
+   "title": "S. Agnetis, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-22",
+   "title": "S. Vincentii, M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-23",
+   "title": "S. Raymundi de Pennafort O.P. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Mariannæ Cope, V., in SFAS]",
+     "refs": "M33: 26*; M39: 31*; M65: [26]",
+     "provincial": true
+    },
+    {
+     "title": "Memoria S. Emerentianæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-24",
+   "title": "Dominica III post Epiphaniam (II post Octavam Epiphaniæ) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-25",
+   "title": "Conversio S. Pauli III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-26",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Polycarpi, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-27",
+   "title": "S. Ioannis Chrysostomi E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Iuliani, E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-28",
+   "title": "S. Petri Nolasco, C. III cl.",
+   "refs": "M33: 358",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Agnetis secundo",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-29",
+   "title": "S. Francisci Salesii, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-30",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Martinæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-01-31",
+   "title": "Dominica in Septuagesima II cl.",
+   "refs": "M33: 128* S2 (1)",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-01",
+   "title": "S. Ignatii, E. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-02",
+   "title": "Purificatio B. Mariæ Virg. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-03",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Blaisii, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-04",
+   "title": "S. Andreæ Corsini, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Ante non erit cinis",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-05",
+   "title": "S. Agathæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-06",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Vedasti et Amandi, E. C.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Anniversarium Patrum et Matrum",
+     "refs": "",
+     "anniv": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-07",
+   "title": "Dominica in Sexagesima II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-08",
+   "title": "S. Ioannis de Matha, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-09",
+   "title": "S. Cyrilli Alexandrini, E. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-10",
+   "title": "S. Scholasticæ, V. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-11",
+   "title": "Apparitio B. Mariæ Virg. Immaculatæ III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-12",
+   "title": "Ss. Septem Fundatorum O.S.M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-13",
+   "title": "S. Catherinæ de Ricciis O.P. V. III cl. (pro III Ord, II cl.)",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-14",
+   "title": "Dominica in Quinquagesima II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-15",
+   "title": "B. Henrici Suso O.P. C. III cl.",
+   "refs": "M33: 374; M39: 390",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-16",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-17",
+   "title": "FERIA IV CINERUM I cl.",
+   "refs": "M33: 46; M39:54 ; M65: 39",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-18",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Ioannis de Fiesole O.P. C.",
+     "refs": "M33: 18*; M39: 22*; M65: [18]",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-19",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-20",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-21",
+   "title": "DOMINICA I IN QUADREGESIMA I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Post non erit Septuagesima",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-22",
+   "title": "Cathedra S. Petri. Apostoli II cl.",
+   "refs": "M33: 349; M39: 356",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-23",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Petri Damiani, E. C. D.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-24",
+   "title": "Matthiæ Apostoli II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Feriae IV Temporum Quadragesimæ",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-25",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-26",
+   "title": "Feria VI Temporum Quadragesimæ II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-27",
+   "title": "Sabbatum Temporum Quadragesimæ II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-02-28",
+   "title": "DOMINICA II IN QUADREGESIMA I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-01",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Albini, E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-02",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-03",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Katherinæ Mariae Drexel, V. in SFAS]",
+     "refs": "M33: 25*; M39: 30*; M65: [24]",
+     "provincial": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-04",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Casimiri Regis, C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-05",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-06",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-07",
+   "title": "DOMINICA III IN QUADREGESIMA 1 cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-08",
+   "title": "S. THOMÆ AQUINATIS O.P. C. D. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-09",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Francescæ Romanæ, Vid.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-10",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Post non erit Cinis",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-11",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-12",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Gregorii Magni, P. C. D.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-13",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-14",
+   "title": "DOMINICA IV IN QUADREGESIMA I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-15",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-16",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-17",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Patricii, E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-18",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Cyrilli Hierosolymitani, E. C. D.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-19",
+   "title": "S. IOSEPHI, SPONSI B. MARIÆ VIRG. C. et Eccl. Univ. Patr. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Quadragesimæ",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-20",
+   "title": "Feria Quadragesimæ, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Ambrosii Sansedonii O.P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [
+    {
+     "text": "Collecta pro papa Francisco cum unica conclusione",
+     "refs": "M33: 79*; M39: 102*; M65: [85]"
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-21",
+   "title": "DOMINICA IN PASSIONE I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-22",
+   "title": "Feria Temporis Passionis, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Ante non erit Pascha",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-23",
+   "title": "Feria Temporis Passionis, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-24",
+   "title": "Feria Temporis Passionis, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Gabrielis Archangeli",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-25",
+   "title": "ANNUNTIATIO B. MARIÆ VIRG. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-26",
+   "title": "Feria Temporis Passionis, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria In Compassione B. Mariæ Virg.",
+     "refs": "M33: 314; M39: 313; M65: 409",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-27",
+   "title": "Feria Temporis Passionis, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Ioannis Damasceni, C. D",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-28",
+   "title": "DOMINICA IN RAMIS PALMARUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-29",
+   "title": "DIES II HEBOMADÆ SANCTÆ I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-30",
+   "title": "DIES III HEBOMADÆ SANCTÆ I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-03-31",
+   "title": "DIES IV HEBOMADÆ SANCTÆ I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-01",
+   "title": "DIES V IN CENA DOMINI",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-02",
+   "title": "DIES VI IN PARASCEVE DOMINI",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-03",
+   "title": "SABBATUM SANCTUM",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-04",
+   "title": "DOMINICA RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-05",
+   "title": "DIES II IN OCTAVA RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-06",
+   "title": "DIES III IN OCTAVA RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-07",
+   "title": "DIES IV IN OCTAVA RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-08",
+   "title": "DIES V IN OCTAVA RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-09",
+   "title": "DIES VI IN OCTAVA RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-10",
+   "title": "SABBATUM IN OCTAVA RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-11",
+   "title": "DOMINICA IN ALIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-12",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-13",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-14",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Tiburtii, Valeriani, et Maximi, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-15",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-16",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-17",
+   "title": "[S. Katherinæ Tekakwitha, V. III cl. in SFAS2]",
+   "refs": "M33: 26*; M39: 31*; M65: [26]",
+   "class": "III",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-18",
+   "title": "Dominica II Post Pascha (I post Octavam Paschæ) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-19",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-20",
+   "title": "S. Agnetis de Monte Politiano O.P. V. III cl. (Pro II Ord. II cl.)",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-21",
+   "title": "S. Anselmi, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-22",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-23",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Georgii, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-24",
+   "title": "Ss. Coronæ Spineæ Domini III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-25",
+   "title": "Dominica III Post Pascha (II post Octavam Paschæ) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Marci, Evangelistææ",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [
+    {
+     "text": "Ultima Pascha",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-26",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-27",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-28",
+   "title": "S. Pauli a Cruce, C. III cl.",
+   "refs": "M33: 398; M39: 420",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Ludovici M. Grignion a Montfort, O.P., C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-29",
+   "title": "S. Petri Martyris O.P. M. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-04-30",
+   "title": "S. Catherinæ Senensis O.P. V. II cl.",
+   "refs": "M65: Rede classem originalem",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Ante non erit Ascensus",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-01",
+   "title": "S. IOSEPHI OPIFICIS, SPONSI B. MARIÆ VIRG. I cl.",
+   "refs": "M33: 402 S1 (1); M39: 640–S2 (1)",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-02",
+   "title": "Dominica IV Post Pascha (III post Octavam Paschæ) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-03",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Alexandri, Eventii, and Theoduli, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-04",
+   "title": "S. Monicæ, Vid. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-05",
+   "title": "S. Pii V, O.P., P. C. III cl.",
+   "refs": "M65: Rede classem originalem",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-06",
+   "title": "Feria paschalis, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-07",
+   "title": "S. Stanislai, E. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-08",
+   "title": "B. Mariæ Virg. Omnium Gratiarum Mediatricis III cl.",
+   "refs": "M33: 128* S2 (3); M39: 455",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-09",
+   "title": "Dominica V Post Pascha (IV post Octavam Paschæ) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-10",
+   "title": "S. Antonini O.P. E. C. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Litaniarum Minorum",
+     "refs": "M33: 2461; M39: 232 S1 (1); M65: 180",
+     "provincial": false
+    },
+    {
+     "title": "[Memoria S. Damiani Joseph de Veuster, C., in SFAS non celebratur]",
+     "refs": "",
+     "provincial": true
+    },
+    {
+     "title": "[Memoria S. Gordiani et Epimachi, Mm. non celebatur in SFAS]",
+     "refs": "",
+     "provincial": true
+    }
+   ],
+   "notes": [
+    {
+     "text": "Ante non erit Ignis",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-11",
+   "title": "S. Philippi et Iacobi Apostolorum II cl.",
+   "refs": "M33: 402; M39: 425",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Litaniarum Minorum",
+     "refs": "M33: 2461; M39: 232 S1 (1); M65: 180",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": true
+  },
+  {
+   "date": "2021-05-12",
+   "title": "Vigilia Ascensionis Domini II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-13",
+   "title": "ASCENSIONE DOMINI I cl.                                                              (Supp. I, 2)",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-14",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-15",
+   "title": "S. Ioannis Baptistæ de la Salle, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-16",
+   "title": "Dominica VI Post Pascha (post Ascensionem) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-17",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-18",
+   "title": "S. Venantii, M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-19",
+   "title": "S. Petri Celestini, P. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Francisci Coll y Guitart O.P. C.",
+     "refs": "M33: 20*; M39: 23*; M65: [19]",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-20",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-21",
+   "title": "Feria Temporis Paschalis IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-22",
+   "title": "VIGILIA PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-23",
+   "title": "PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-24",
+   "title": "DIES II IN OCTAVIS PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-25",
+   "title": "DIES III IN OCTAVIS PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-26",
+   "title": "DIES IV QUATUOR TEMPORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-27",
+   "title": "DIES V IN OCTAVIS PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-28",
+   "title": "DIES VI QUATUOR TEMPORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-29",
+   "title": "SABBATUM QUATUOR TEMPORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-30",
+   "title": "SS. TRINITATIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-05-31",
+   "title": "B. Mariæ Virg. Reginæ II cl.",
+   "refs": "M33: 570-S1 (1); M39: 640 S2 (3)",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Petronillæ, V.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-01",
+   "title": "[Missa de Dominica I post Pentecosten]                                         (vide M65: 199)",
+   "refs": "",
+   "class": "",
+   "provincial": true,
+   "memoriae": [
+    {
+     "title": "Memoria S. Angelæ Mericiæ, V.",
+     "refs": "M33: 425; M39: 455",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-02",
+   "title": "[Missa de Dominica I post Pentecosten]                                         (vide M65: 199)",
+   "refs": "",
+   "class": "",
+   "provincial": true,
+   "memoriae": [
+    {
+     "title": "Memoria Bb. Sadoc et Soc. O.P. Mm.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria Ss. Marcellini et Petri, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-03",
+   "title": "SANCTISSIMI CORPORIS CHRISTI I cl.",
+   "refs": "M33: 271; M39: 259; M65: 201",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-04",
+   "title": "S. Francisci Caracciolo, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-05",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-06",
+   "title": "Dominica II post Pentecosten (Dominica post Corpus Christi) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-07",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-08",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Medardi, E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-09",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Bb. Dianæ, Cæciliæ, et Amatæ O.P. Vv. (pro II Ord. III cl.)",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria Ss. Primi et Feliciani, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-10",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Ioannis Dominici O.P. E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-11",
+   "title": "SANTISSIMI CORDIS IESU I cl.",
+   "refs": "M33: 128* S3 (1); M39: 640 S1 (7)",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-12",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Basilidis, Cyrini, Naboris et Nazarii, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-13",
+   "title": "Dominica III post Pentecosten (Dominica post S. Cordis Iesu), II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-14",
+   "title": "S. Basilii Magni, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-15",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Viti, Modesti, et Crescentiæ, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-16",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Quirici et Iulittæ, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-17",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-18",
+   "title": "S. Ephræm Syri, C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Marci et Marcelliani, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-19",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Gervasii et Protasii, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-20",
+   "title": "Dominica IV post Pentecosten (Dominica II post Octavam Trinitatis), II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-21",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-22",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Innocentii V O.P. P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-23",
+   "title": "Vigilia II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-24",
+   "title": "NATIVITAS S. IOANNIS BAPTISTÆ I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-25",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-26",
+   "title": "Ss. Ioannis et Pauli, Mm. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-27",
+   "title": "Dominica V post Pentecosten (Dominica III post Octavam Trinitatis), II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-28",
+   "title": "Vigilia II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-29",
+   "title": "SS. PETRI ET PAULI APOSTOLORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-06-30",
+   "title": "Commemoratio S. Pauli Apostoli III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-01",
+   "title": "PRETIOSISSIMI SANGUINIS D. N. I. C. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-02",
+   "title": "Visitatio B. Mariæ Virg. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Processi et Martiniani, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-03",
+   "title": "S. Irenæi, E. M. III cl.",
+   "refs": "M33: 441; M39: 476",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "[S. Iuniperi Serra, C., quando III cl. celebratur in SFAS (transfertur ab die 1 iulii) cum memoria S. Irenæi]",
+     "refs": "M33: 20*2; M39: 23*2; M65: [19]2"
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-04",
+   "title": "Dominica VI post Pentecosten (Dominica IV post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-05",
+   "title": "S. Antonii Mariæ Zaccaria, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-06",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Anniversarium sepultorum in cœmeteriis nostris",
+     "refs": "",
+     "anniv": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-07",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Benedicti XI O.P. P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-08",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-09",
+   "title": "Ss. Ioannis et Soc. O.P. Mm. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-10",
+   "title": "Ss. Septem Fratrum Martyrum III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-11",
+   "title": "Dominica VII post Pentecosten (Dominica V post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-12",
+   "title": "S. Ioannis Gualberti, Abb. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-13",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Iacobi a Voragine O.P. E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-14",
+   "title": "S. Bonaventuræ, B. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-15",
+   "title": "S. Henrici Imperatoris, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-16",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Mariæ Virg. de Monte Carmelo",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-17",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Ceslai O.P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-18",
+   "title": "Dominica VIII post Pentecosten (Dominica VI post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-19",
+   "title": "S. Vincentii a Paulo, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-20",
+   "title": "S. Hieronymi Æmiliani, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Margaritæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-21",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Praxedis, V.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-22",
+   "title": "S. Mariæ Magdalenæ III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-23",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Apollinaris, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-24",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Christinæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-25",
+   "title": "Dominica IX post Pentecosten (Dominica VII post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Iacobi Apo0stoli",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-26",
+   "title": "S. Annæ Matris B. Mariæ Virg. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-27",
+   "title": "B. Iosephi, Melchioris E., O.P. et soc., Mm. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-28",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Nazarii, Celsi, et Pantaleonis, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-29",
+   "title": "S. Marthæ, V. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Felicis, Simplicii, Faustini, et Beatricis, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-30",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Mannis O.P. C.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria Ss. Abdon et Sennen, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-07-31",
+   "title": "S. Ignatii, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Germani, E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-01",
+   "title": "Dominica X post Pentecosten (Dominica VIII post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-02",
+   "title": "S. Alfonsi Mariæ de Ligorio, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S Stephani I, P. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-03",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-04",
+   "title": "S. DOMINICI, CONF., PATRIS NOSTRI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-05",
+   "title": "S. Mariæ ad Nives III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-06",
+   "title": "Transfiguratio Domini II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Xysti II, Felicissimi, et Agapiti, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-07",
+   "title": "S. Caietani, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Donati, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-08",
+   "title": "Dominica XI post Pentecosten (Dominica IX post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-09",
+   "title": "Vigilia III cl.",
+   "refs": "M33: 480; M39: 523",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-10",
+   "title": "S. Laurentii, Mart. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-11",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Tiburtii, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-12",
+   "title": "S. Claræ, V. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-13",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Hippolyti et Soc., Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-14",
+   "title": "Vigilia II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Eusebii P.C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-15",
+   "title": "ASSUMPTIO B. MARIÆ VIRG. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-16",
+   "title": "S. Ioachim, C., Patris B. Mariæ Virg. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-17",
+   "title": "S. Hyacinthi O.P. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-18",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Agapiti, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-19",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-20",
+   "title": "S. Bernardi, Abb. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-21",
+   "title": "S. Ioannæ Franciscæ Fremiot de Chantal, Vid. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-22",
+   "title": "Dominica XIII post Pentecosten (Dominica XI post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Immaculati Cordis B. Mariæ Virg.",
+     "refs": "M33: 317; M39: 640 S1 (4) aut 316",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-23",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-24",
+   "title": "S. Bartholomæi, Ap. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-25",
+   "title": "S. Lodovici Regis, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-26",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-27",
+   "title": "S. Iosephi Calasanctii, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Rufi, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-28",
+   "title": "S. Augustini, E. C. D. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-29",
+   "title": "Dominica XIV post Pentecosten (Dominica XII post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-30",
+   "title": "S. Rosæ a Lima O.P. V. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Felicis et Adaucti, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-08-31",
+   "title": "S. Raymundi Nonati, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-01",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Ægidii, Abb.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-02",
+   "title": "S. Stephani Hungariæ, R. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-03",
+   "title": "S. Pii X, P. C. III cl.",
+   "refs": "M33: 504-S1 (1); M39: 18*",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-04",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Marcelli, M.",
+     "refs": "M33: 504; M39: 551",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-05",
+   "title": "Dominica XV post Pentecosten (Dominica XIII post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Anniversarium Familiarium et Benefactorum O.P",
+     "refs": "",
+     "anniv": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-06",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Bertrandi a Garriga O.P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-07",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-08",
+   "title": "Nativitas B. Mariæ Virg. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-09",
+   "title": "[S. Petri Claver, C. III cl. in SFAS]",
+   "refs": "M33: 20*2; M39: 23*2; M65: [19]2",
+   "class": "III",
+   "provincial": true,
+   "memoriae": [
+    {
+     "title": "Memoria S. Gorgonii, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": true
+  },
+  {
+   "date": "2021-09-10",
+   "title": "S. Alphonsi Navarrete et Soc. O.P. Martyrum in Iaponia III cl.",
+   "refs": "M33: 426; M39: 457",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Nicolai a Tolentino, C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-11",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Proti et Hyacinthi, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "misprint": 22,
+   "date": "2021-09-12",
+   "title": "Dominica XVI post Pentecosten (Dominica XIV post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-13",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-14",
+   "title": "Exaltatio S. Crucis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-15",
+   "title": "Septem Dolorum B. Mariæ Virg. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Nicomedis, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-16",
+   "title": "Ss. Cornelii et Cypriani, M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Euphemiæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-17",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Commemorationis Impressionis Ss. Stigmatum S. Francisci, C.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria S. Lamberti, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-18",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Ioannis Massias O.P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-19",
+   "title": "Dominica XVII post Pentecosten (Dominica XV post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-20",
+   "title": "B. Francisci de Posadas, O.P., C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-21",
+   "title": "S. Matthæi, Apostoli et Evangelistæ II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-22",
+   "title": "Feria IV Quatuor Temporum Septembris II cl.",
+   "refs": "M33: 294-301; M39: 286–96; M65: 221–29",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-23",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-24",
+   "title": "Feria VI Quatuor Temporum Septembris II cl.",
+   "refs": "M33: 294-301; M39: 286–96; M65: 221–29",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-25",
+   "title": "Sabbatum Quatuor Temporum Septembris II cl.",
+   "refs": "M33: 294-301; M39: 286–96; M65: 221–29",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-26",
+   "title": "Dominica XVIII post Pentecosten (Dominica XVI post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-27",
+   "title": "Ss. Cosmæ et Damiani, Mm. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-28",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Dominici Ibañez de Erquicia et Soc. O.P. Martyrum in Iaponia",
+     "refs": "M33: 11*; M39: 13*; M65: [11]",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-29",
+   "title": "S. MICHAELIS ARCHANGELI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-09-30",
+   "title": "S. Hieronymi, C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-01",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Remigii, E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-02",
+   "title": "Ss. Angelorum Custodum III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Leodegarii, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-03",
+   "title": "Dominica XIX post Pentecosten (Dominica XVII post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-04",
+   "title": "S. P. Francisci, Ord. Min. Fund. C. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-05",
+   "title": "B. Raymundi de Capua O.P. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-06",
+   "title": "S. Brunonis, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria B. Mariæ-Rosæ Durocher, V. in SFAS]",
+     "refs": "M33: 25*; M39: 30*; M65: [24]",
+     "provincial": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-07",
+   "title": "B. MARIÆ VIRG. A ROSARIO I cl.",
+   "refs": "M33: 523; M39: 575",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-08",
+   "title": "S. Birgittæ, Vid. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Marci, P. C.",
+     "refs": "M33: 529; M39: 583",
+     "provincial": false
+    },
+    {
+     "title": "Memoria Ss. Sergii, Bacchi, Marcelli, et Apuleii, Mm.",
+     "refs": "M33: 530; M39: 553",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-09",
+   "title": "S. Ludovici Bertrandi O.P. C. III cl. [II cl. in Prov. Ss. Nominum]",
+   "refs": "M33: 533; M39: 587",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Francisci Xavierii Seelos, C. in SFAS]",
+     "refs": "M33: 18*; M39: 22*; M65: [18]",
+     "provincial": true
+    },
+    {
+     "title": "Memoria Ss. Dionysii et Soc., Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-10",
+   "title": "Dominica XX post Pentecosten (Dominica XVIII post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-11",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Ioannis XXIII, Papae in SFAS]",
+     "refs": "M33: 16*; M39: 18*; M65: [15]",
+     "provincial": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-12",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-13",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-14",
+   "title": "S. Callisti, P. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-15",
+   "title": "S. Teresiæ de Avila, V. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-16",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-17",
+   "title": "Dominica XXI post Pentecosten (Dominica XIX post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-18",
+   "title": "S. Lucæ, Evangelistæ II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-19",
+   "title": "S. Petri de Alcantara, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-20",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-21",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Ursulæ et Soc., Vv. et Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-22",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Ioannis Pauli II, P. C. in SFAS]",
+     "refs": "M33: 16*; M39: 18*; M65: [15]",
+     "provincial": true
+    }
+   ],
+   "notes": [
+    {
+     "text": "In ecclesiis consecratis quarum dies consecrationis agnoscuntur: ANNIVERSARIUM DEDICATIONIS ECCLESIÆ I cl.",
+     "refs": "M33: 2*; M39: 2*; M65: [1]"
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-23",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-24",
+   "title": "Dominica XXII post Pentecosten (Dominica XX post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Collecta “Pro Fidei Propagatione” sub unica conclusione",
+     "refs": "M33: 55*; M39: 70*; M65: [67]"
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-25",
+   "title": "[S. Isidori Agricolæ, C. III cl. in SFAS]",
+   "refs": "M33: 18*; M39: 22*; M65: [18]",
+   "class": "III",
+   "provincial": true,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Crispini et Crispiniani, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-26",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-27",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-28",
+   "title": "Ss. Simonis et Iudæ, App. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-29",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-30",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-10-31",
+   "title": "D. N. IESU CHRISTI REGIS I cl.",
+   "refs": "M33: 546; M39: 604; M65: 561",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-01",
+   "title": "FESTIVITAS OMNIUM SANCTORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-02",
+   "title": "COMMEMORATIO OMNIUM FIDELIUM DEFUNCTORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-03",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-04",
+   "title": "S. Caroli Borromæo, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Vitalis et Agricolæ, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-05",
+   "title": "S. Martini de Porres O.P. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-06",
+   "title": "Ss. Hieronymi, Valentini, Francisci, Hyacinthi et soc., Martyrum in Philippinis III cl.",
+   "refs": "M33: 11*; M39: 13*; M65: [11]",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Bonaventuræ, Hycinthi Serrano, et Sociorum O.P. Martyrum in Hispania",
+     "refs": "M33: 11*; M39: 13*; M65: [11]",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-07",
+   "title": "Dominica V quæ superfuit post Epiphaniam (Dom. IV post Octavam Epiphaniæ) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-08",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Quatuor Coronatorum Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-09",
+   "title": "Dedicatio Archibasilicæ SS. Salvatoris II cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Theodori, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-10",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-11",
+   "title": "S. Martini, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Mennæ, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-12",
+   "title": "Festivitas Omnium Sanctorum O.P. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-13",
+   "title": "Anniversarium Omnium Fratrum et Sororum Defunctorum O.P. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Franciscæ Xaveriæ Cabrini, V. (III cl. in SFAS)]",
+     "refs": "M33: 22*; M39: 26*; M65: [22]",
+     "provincial": true
+    },
+    {
+     "title": "[Memoria S. Britii E. C. non celebratur in SFAS]",
+     "refs": "M33: 560; M39: 621; M65: [14]",
+     "provincial": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-14",
+   "title": "Dominica VI quæ superfuit post Epiphaniam (Dom. V post Octavam Epiphaniæ) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-15",
+   "title": "S. Alberti Magni O.P. E. C. D. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-16",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-17",
+   "title": "S. Gregorii Thaumaturgi, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-18",
+   "title": "In Dedicatione Basilicarum Ss. Petri et Pauli III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Rosæ Philippinæ Duchesne, V in SFAS]",
+     "refs": "M33: 25*; M39: 30*; M65: [24]",
+     "provincial": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-19",
+   "title": "S. Elizabeth, Vid. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-20",
+   "title": "S. Felicis de Valois, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-21",
+   "title": "Dominica Ultima post Pentecosten (vel post Octavam Trinitatis) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-22",
+   "title": "S. Cæciliæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-23",
+   "title": "S. Clementis I, P. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria S. Michaelis Augustini Pro, M. in SFAS]",
+     "refs": "M33: 9*; M39: 10*; M65: [9]",
+     "provincial": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-24",
+   "title": "S. Ioannis a Cruce, C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Chrysogoni, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-25",
+   "title": "S. Catherinæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-26",
+   "title": "Feria, IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-27",
+   "title": "B. Mariæ Virg. in Sabbato IV cl.",
+   "refs": "",
+   "class": "IV",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-28",
+   "title": "DOMINICA I ADVENTUS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-29",
+   "title": "Feria Adventus, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Saturnini, M.",
+     "refs": "M33: 321; M39: 321; M65: 347",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-11-30",
+   "title": "S. Andreæ Apostoli II cl.",
+   "refs": "M33: 322; M39: 323; M65: 347",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": true
+  },
+  {
+   "date": "2021-12-01",
+   "title": "Feria Adventus, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Ioannis de Vercellis O.P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-02",
+   "title": "S. Bibianæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-03",
+   "title": "S. Francisci Xavierii, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-04",
+   "title": "S. Petri Chrysologi, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria S. Barbaræ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-05",
+   "title": "DOMINICA II ADVENTUS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-06",
+   "title": "S. Nicolai, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-07",
+   "title": "S. Ambrosii, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-08",
+   "title": "CONCEPTIO IMMACULATA B. MARIÆ VIRG. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-09",
+   "title": "Feria Adventus, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-10",
+   "title": "Feria Adventus, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-11",
+   "title": "S. Damasi, P. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-12",
+   "title": "DOMINICA III ADVENTUS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "[Memoria B. Mariæ V. de Guadalupe, Patr. Americarum in SFAS]",
+     "refs": "M33: 1*; M39: 1*; M65: [3]",
+     "provincial": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-13",
+   "title": "Luciæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-14",
+   "title": "Feria Adventus, III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-15",
+   "title": "Feria IV Quatuor Temporum Adventus II cl.",
+   "refs": "M33: 5–14; M39: 6–15; M65: 4–11",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-16",
+   "title": "Feria Adventus II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-17",
+   "title": "Feria VI Quatuor Temporum Adventus II cl.",
+   "refs": "M33: 5–14; M39: 6–15; M65: 4–11",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-18",
+   "title": "Sabbatum Quatuor Temporum Adventus II cl.",
+   "refs": "M33: 5–14; M39: 6–15; M65: 4–11",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "misprint": 20,
+   "date": "2021-12-19",
+   "title": "DOMINICA VI ADVENTUS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-20",
+   "title": "Feria Adventus II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Dominici Sylensis, Abb.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-21",
+   "title": "S. Thomæ Apostoli II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ Adventus",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-22",
+   "title": "Feria Adventus II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Patrocinii B. Mariæ Virg.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-23",
+   "title": "Feria Adventus II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-24",
+   "title": "VIGILIA I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-25",
+   "title": "NATIVITAS DOMINI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "In secunda Missa: Memoria S. Anastasiæ, M.",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-26",
+   "title": "Dominica intra Octavam Nativitatis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Stephani Protomartyris",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-27",
+   "title": "S. Ioannis Apostoli et Evangelistæ II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Feriæ infra Oct. Nativiatis",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-28",
+   "title": "Ss. Innocentium Martyrum II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Diei infra Oct. Nativiatis",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-29",
+   "title": "Dies infra Octavam Nativitatis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Thomæ, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-30",
+   "title": "Dies infra Octavam Nativitatis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2021-12-31",
+   "title": "Dies infra Octavam Nativitatis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Silvestri, P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  }
+ ],
+ "particular": [
+  {
+   "place": "IN ARCHIDIŒCESI ANCHORAGIENSI–JUNELLENSI",
+   "when": "Mai. 1",
+   "title": "S. IOSEPHI OPIFICIS, PATRON. ARCHIDIŒC. I cl.",
+   "refs": "M33: 402 S1 (1); M39: 640–S2 (1)"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI ANCHORAGIENSI–JUNELLENSI",
+   "when": "Oct. 3",
+   "title": "S. TERESIÆ A IESU INFANTE, V. D., CO-PATR. ARCHID. I cl.",
+   "refs": "M33: 128* S2 (6); M39: 635"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI ANCHORAGIENSI–JUNELLENSI",
+   "when": "Sep. 17",
+   "title": "Die installationis Andreae Bellisario, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI ANCHORAGIENSI–JUNELLENSI",
+   "when": "Dec. 12",
+   "title": "B. MARIÆ VIRG.. DE GUADALUPE , TIT. ECCL. CATH. I cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [3]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI ANCHORAGIENSI–JUNELLENSI",
+   "when": "Dec. 12",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI PORTLANDENSI IN OREGON",
+   "when": "Dec. 8",
+   "title": "CONCEPTIO IMMAC. B. MARIÆ VIRG., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI PORTLANDENSI IN OREGON",
+   "when": "Ian. 28",
+   "title": "[In conventu S. Rosarii] DEDICATIO ECCL. PRIORIALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI PORTLANDENSI IN OREGON",
+   "when": "Apr. 2",
+   "title": "Die installationis Alexandri K. Sample, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI PORTLANDENSI IN OREGON",
+   "when": "Apr. 5",
+   "title": "S. Iulianæ Cornelionensis, V. III cl.",
+   "refs": "M33: 25*; M39: 30*; M65: [24]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI PORTLANDENSI IN OREGON",
+   "when": "Oct. 21",
+   "title": "Ss. Ursulæ et soc. V.M. III cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Mar. 17",
+   "title": "S. PATRICII, E. C., CO-PATRON. DIŒC. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Apr. 20",
+   "title": "S. Petri Canisii, C.D., III cl.",
+   "refs": "M33: 17*; M39: 20*; M65: [16]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Apr. 27",
+   "title": "S. Thuribii de Mogroveio, E. C. III cl.",
+   "refs": "M33: 16*; M39: 18*; M65: [15]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Iul. 5",
+   "title": "[B. Mariæ Virg. Refugium Peccatorum, III cl. in California]",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Iul. 24",
+   "title": "S. Francisci Solano, C. III cl.",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Aug. 1",
+   "title": "[In conventu S. Dominici] DEDICATIO ECCL. PRIORIALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Aug. 11",
+   "title": "S. Emydgii E.M. III cl.",
+   "refs": "M33: 5*; M39: 5*; M65: [5]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Aug. 15",
+   "title": "ASSUMPTIO B. MARIÆ VIRG., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Oct. 4",
+   "title": "S. FRANCISCI, C. CO-PATRON. DIŒC. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Oct. 4",
+   "title": "Die installationis Salvatoris Cordileone, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Oct. 5",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI FRANCISCI",
+   "when": "Dec. 12",
+   "title": "B. Mariæ Virg. de Guadalupe, Patron. Sec. Diœc. II cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Feb. 5",
+   "title": "S. Philippi a Iesu de Las Casas, M. III cl.",
+   "refs": "M33: 5*; M39: 8*; M 65: [8]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Feb. 27",
+   "title": "Die installationis Josephi H. Gomez, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Mar. 17",
+   "title": "S. PATRICII, E. C., CO-PATRON. DIŒC. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Apr. 27",
+   "title": "S. Thuribii de Mogroveio, E. C. III cl.",
+   "refs": "M33: 16*; M39: 18*; M65: [15]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Mai. 22",
+   "title": "S. Ritæ a Cassia, Matr. III cl.",
+   "refs": "M 33: 30*;M 39: 36*; M65: 30"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Mai. 23",
+   "title": "S. Ioanniis Baptistæ de Rossi, C. III cl.",
+   "refs": "M33: 20*2; M39: 23*2; M65: [19]2"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Iul. 4",
+   "title": "Commemoratio Omnium Ss. Summorum Pontificum III cl.",
+   "refs": "M33: 15*;M39: 17*; M65: 14"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Iul. 5",
+   "title": "[B. Mariæ Virg. Refugium Peccatorum, III cl. in California]",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Iul. 24",
+   "title": "S. Francisci Solano, C. III cl.",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Aug. 9",
+   "title": "S. Emydgii E.M. III cl.",
+   "refs": "M33: 5*; M39: 5*; M65: [5]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Aug. 13",
+   "title": "S. Ioannis Mariæ Vianney, C. III cl.",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Aug. 30",
+   "title": "S. Rosæ a Lima O.P. V. Patron. Americæ Merid. II cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Sep. 1",
+   "title": "S. VIVIANÆ V. M. CO-PATRON. DIŒC. I cl.",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Sep. 2",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Oct. 31",
+   "title": "Sacrarum Reliquiarum, III cl.",
+   "refs": "M33: 601; M39: 544; M65: cf. 563"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Nov. 13",
+   "title": "S. Didaci C. III cl.",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI. SANCTORUM ANGELORUM IN CALIFORNIA",
+   "when": "Dec. 12",
+   "title": "B. Mariæ Virg. de Guadalupe, Patron. Sec. Diœc. II cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SEATTILENSI",
+   "when": "Iul. 25",
+   "title": "S. IACOPI, AP., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SEATTILENSI",
+   "when": "Aug. 15",
+   "title": "ASSUMPTIO B. MARIÆ VIRG., PATRON. ARCHIDIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SEATTILENSI",
+   "when": "Dec. 1",
+   "title": "Die installationis Iacobi Petri Sartain, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SEATTILENSI",
+   "when": "Dec. 22",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI CAMPENI (LAS VEGAS)",
+   "when": "Dominica I p. Epiphania",
+   "title": "S. FAMILIÆ, PATRON. ARCHIDIŒCESIS I cl.",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI CAMPENI (LAS VEGAS)",
+   "when": "Mai 15",
+   "title": "Die installationis Georgii Leonis Thomas, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI CAMPENI (LAS VEGAS)",
+   "when": "Iun. 29",
+   "title": "SS. PETRI ET PAULI, CO-PATRON. DIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI CAMPENI (LAS VEGAS)",
+   "when": "Sep. 30",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI CAMPENI (LAS VEGAS)",
+   "when": "Oct. 2",
+   "title": "S. ANGELI CUSTODIS, TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI CIVITATIS LACUS SALSI",
+   "when": "Feb. 21",
+   "title": "REDEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI CIVITATIS LACUS SALSI",
+   "when": "Mar. 7",
+   "title": "Die installationis Ansgarii Azarcón Solís, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI CIVITATIS LACUS SALSI",
+   "when": "Iul. 22",
+   "title": "S. MARIA MAGDALENÆ, TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI CIVITATIS LACUS SALSI",
+   "when": "Dec. 12",
+   "title": "B. Mariæ Virg. de Guadalupe, Patron. Second. Diœc. II cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Feb. 5",
+   "title": "[S. Philippi a Iesu de Las Casas, M. II cl.]",
+   "refs": "M33: 5*; M39: 8*; M 65: [8]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Feb. 25",
+   "title": "[Memoria B. Sebastiani Aparicio, C.]",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Mar. 22",
+   "title": "[Memoria S. Isidori Agricolæ, C.]                           (M33: 18*; M39: 22*; M65: [18]) [Festum D.N.J.C. Summi et Æterni Sacerdotis, II cl. in RM, impeditum perpetualiter ab feria V Octavæ Pentecostes, transfertur in proximorem diem liberam festi paris gradi (vide Missale O.P. , n. 94), de solito, feriam II post Trinitatem.]",
+   "refs": "M33: 43*–S1 (1); M39: 42*; M65: [35]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Mai 3",
+   "title": "[Exaltatio S. Crucis II cl. observatum in hac die]",
+   "refs": "M33: 405; M39: 428; M65: 528"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Mai 16",
+   "title": "[Memoria S. Ioannis Nepomunceni, M.]",
+   "refs": "M33: 9*; M39: 10*; M65: [9]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Mai 25",
+   "title": "[Ss. Christopheri Magallanes et soc., Mm. III cl.]",
+   "refs": "M33: 11*; M39: 13*; M65: [11]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Iun. 27",
+   "title": "[Memoria Nostræ Dominæ de Perpetuo Succursu]",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Iul. 4",
+   "title": "[Memoria B. Mariæ Virg. Refugium Peccatorum]",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Iul. 30",
+   "title": "[Memoria S. Mariæ a Iesu Sacramentato Venegas, V.]",
+   "refs": "M33: 25*; M39: 30*; M65: [24]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Aug. 16",
+   "title": "[Memoria B. Bartholomæi Laurel, M.]",
+   "refs": "M33: 5*; M39: 8*; M 65: [8]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Aug. 19",
+   "title": "[Memoria Bb. Petri Zuñiga et Ludovivi Flores, Mm.]",
+   "refs": "M33: 11*; M39: 13*; M65: [11]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Aug. 26",
+   "title": "[Memoria S. Iuniperi Serra, C.]",
+   "refs": "M33: 20*2; M39: 23*2; M65: [19]2"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Aug. 30",
+   "title": "S. Rosæ Lima, V., Patron. Americæ Latinæ [II cl.]",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Sep. 2",
+   "title": "[Memoria B. Bartholomæi Gutierrez, M.]",
+   "refs": "M33: 5*; M39: 8*; M 65: [8]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Sep. 9",
+   "title": "[Memoria S. Petri Claver, C.]",
+   "refs": "M33: 20*2; M39: 23*2; M65: [19]2"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Sep. 14",
+   "title": "Exaltatio S. Crucis translatum in die 3 Mai",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Sep. 17",
+   "title": "Die installationis Josephi Isidori Guerrero Macías, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Sep. 18",
+   "title": "[Memoria Bb. Ioannis Baptistæ et Hyacinthi de Angelis, Mm.]",
+   "refs": "M33: 11*; M39: 13*; M65: [11]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Sep. 19",
+   "title": "[Memoria S. Josephi Mariæ de Yermo y Parres, C.]          (M33: 18*; M39: 22*; M65: [18]) Sep. 22 [Memoria S. Ioannis Pauli II, P. C.]",
+   "refs": "M33: 16*; M39: 18*; M65: [15]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Sep. 23",
+   "title": "[Memoria Ss. Christopheri, Antonii, et Ioannes, Mm.]",
+   "refs": "M33: 12*; M39: 14*; M65: [12]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Sep. 26",
+   "title": "[Memoria Ss. Isaac Jogues, Ioannis de Brébeuf, et Soc., Mm.]",
+   "refs": "M33: 12*; M39: 14*; M65: [12]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Oct. 11",
+   "title": "[Memoria B. Eliæ a Succurrsu Nieves, M.]",
+   "refs": "M33: 5*; M39: 8*; M 65: [8]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Oct. 17",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Oct. 24",
+   "title": "[Memoria S. Raphaelis Guizar Valencia, Ep.]",
+   "refs": "M33: 15*;M39: 17*; M65: 14"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Nov. 5",
+   "title": "S. Martini de Porres O.P. C. III cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Nov. 20",
+   "title": "[Memoria Bb. Anacleti Gonzalez et Soc., Mm.]",
+   "refs": "M33: 14*; M39: 15*; M65: [13]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Nov. 23",
+   "title": "[Memoria B. Michaelis Augustini Pro, M.]",
+   "refs": "M33: 9*; M39: 10*; M65: [9]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Nov. 26",
+   "title": "[Memoria S. Conradi de Constantiæ, Ep.]        (M33: 17*; M39: 20*; M65: [16]) [Memoria B. Iacopi Alberione, C.]",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Dec. 9",
+   "title": "[S. Ioannis Didaci Cuauhtlatoatzin, C. III cl.]",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN DIŒCESI MEXICALENSI",
+   "when": "Dec. 12",
+   "title": "B. Mariæ Virg. DE GUADALUPE, TIT. ECCL. CATH. I cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI BERNARDI",
+   "when": "Mar. 12",
+   "title": "Die installationis Geraldi Richardi Barnes, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI BERNARDI",
+   "when": "Mai 20",
+   "title": "S. BERNARDINI SENENSIS, CO-PATRON. DIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI SANCTI BERNARDI",
+   "when": "Iul. 5",
+   "title": "[B. Mariæ Virg. Refugium Peccatorum, III cl. in California]",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI BERNARDI",
+   "when": "Oct. 7",
+   "title": "B. MARIÆ VIRG. A ROSARIO, TIT. ECCL. CATH. I cl.",
+   "refs": "M33: 523; M39: 575"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI BERNARDI",
+   "when": "Oct. 7",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI BERNARDI",
+   "when": "Dec. 12",
+   "title": "B. MARIÆ VIRG. DE GUADALUPE, CO-PATRON. DIŒCESIS I cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI QUERCOPOLITANA",
+   "when": "Ian. 29",
+   "title": "S. FRANCISCI SALESII, E. C. D., CO-PATRON. DIŒC. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI QUERCOPOLITANA",
+   "when": "Mai 6",
+   "title": "[In conventu S. Alberti Magni] DEDICATIO ECCL. PRIORIALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI QUERCOPOLITANA",
+   "when": "Mai 25",
+   "title": "Die installationis Michaelis Barber, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI QUERCOPOLITANA",
+   "when": "Mai 31",
+   "title": "B. MARIÆ V. REGINÆ CO-PATRON. DIŒC. I cl.",
+   "refs": "M33: 570-S1 (1); M39: 640 S2 (3)"
+  },
+  {
+   "place": "IN DIŒCESI QUERCOPOLITANA",
+   "when": "Iul. 5",
+   "title": "[B. Mariæ Virg. Refugium Peccatorum, III cl. in California]",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI QUERCOPOLITANA",
+   "when": "Sep. 25",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI IOSEPHI IN CALIFORNIA",
+   "when": "Mar. 19",
+   "title": "S. IOSEPHI, PATRON. DIŒCESI ET TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI SANCTI IOSEPHI IN CALIFORNIA",
+   "when": "Mai 20",
+   "title": "Die installationis Thomæ Antonii Daley, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI IOSEPHI IN CALIFORNIA",
+   "when": "Iul. 5",
+   "title": "[B. Mariæ Virg. Refugium Peccatorum, III cl. in California]",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI IOSEPHI IN CALIFORNIA",
+   "when": "Apr. 22",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI IOSEPHI IN CALIFORNIA",
+   "when": "Aug. 11",
+   "title": "S. Claræ, V. Patron. Second. Diœc. II cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Mar. 17",
+   "title": "S. Patricii, E. C., Patron. Second. Diœc. II cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Mar. 19",
+   "title": "S. IOSEPHI, CO-PATRON. DIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Apr. 15",
+   "title": "Die installationis Roberti W. McElroy, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Iun. 2",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Iul. 5",
+   "title": "B. MARIÆ VIRG. DE REFUGIO, CO-PATRON. DIŒCESIS I cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Aug. 9",
+   "title": "S. Emydgii E.M. III cl.",
+   "refs": "M33: 5*; M39: 5*; M65: [5]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Aug. 13",
+   "title": "S. Ioannis Mariæ Vianney, C. III cl.",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Aug. 30",
+   "title": "S. Rosæ a Lima O.P. V. Patron. Americæ Merid. II cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Oct. 4",
+   "title": "S. FRANCISCI, C. CO-PATRON. DIŒCESI I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI SANCTI DIDACI",
+   "when": "Nov. 13",
+   "title": "S. DIDACI, C. CO-PATRON. DIŒCESI I cl.",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN DIŒCESI SACRAMENTENSI",
+   "when": "Mar. 17",
+   "title": "S. PATRICII, E. C., PATRON. DIŒCESIS I cl. Fer. IV p. Trinitatis: CORPORIS CHRISTI, TIT. ECCL. CATH.",
+   "refs": "M33: 271; M39: 259; M65: 201"
+  },
+  {
+   "place": "IN DIŒCESI SACRAMENTENSI",
+   "when": "Iul. 5",
+   "title": "[B. Mariæ Virg. Refugium Peccatorum, III cl. in California]",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SACRAMENTENSI",
+   "when": "Iun. 12",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI SACRAMENTENSI",
+   "when": "Nov. 19",
+   "title": "Die installationis Jacobi Soto, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI SACRAMENTENSI",
+   "when": "Dec. 12",
+   "title": "B. Mariæ Virg. de Guadalupe, Patron. Sec. Diœc. II cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI TUCSONENSI",
+   "when": "Apr. 16",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI TUCSONENSI",
+   "when": "Aug. 28",
+   "title": "ST. AUGUSTINI E. C. D, TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI TUCSONENSI",
+   "when": "Nov. 3",
+   "title": "S. Martini de Porres O.P. C. III cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI TUCSONENSI",
+   "when": "Nov. 29",
+   "title": "Die installationis Edwardi Josephi Weisenburger, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI TUCSONENSI",
+   "when": "Dec. 12",
+   "title": "B. Mariæ Virg. de Guadalupe, Patron. Sec. Diœc. II cl.        (M33: 1*; M39: 1*; M65: [1]) FESTIVITATES PARTICULARES IN PROVINCIA S. IOSEPHI",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI CINCINNATENSI",
+   "when": "Dec. 21",
+   "title": "Die installationis Dionysii M. Schnurr, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI CINCINNATENSI",
+   "when": "Ian. 29",
+   "title": "S. FRANCISCI SALESII, E. C. D., PATRON. ARCHIDIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI CINCINNATENSI",
+   "when": "Mai 13",
+   "title": "S. Roberti Bellarmino, E. C. D., Patron. Second. Diœc. II cl.",
+   "refs": "M33: 17*; M39: 20*; M65: [16]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI CINCINNATENSI",
+   "when": "Aug 1",
+   "title": "S. PETRI AD VINCULA, TIT. ECCL. CATH. I cl.",
+   "refs": "M33: 469; M39: 511; M65 vacat"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI CINCINNATENSI",
+   "when": "Nov. 15",
+   "title": "S. Alberti Magni, E. C. D., Patron. Second. Diœc. II cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI CINCINNATENSI",
+   "when": "Nov. 3",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI LUDOVICOPOLITANA",
+   "when": "Mar. 19",
+   "title": "S. IOSEPHI, PATRON. ARCHIDIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI LUDOVICOPOLITANA",
+   "when": "Aug. 15",
+   "title": "Die installationis Iosephi Edwardi Kurtz, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI LUDOVICOPOLITANA",
+   "when": "Aug. 25",
+   "title": "ASSUMPTIO B. MARIÆ VIRG., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI LUDOVICOPOLITANA",
+   "when": "Sep. 19",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI BALTIMORENSI",
+   "when": "Feb. 5",
+   "title": "S. Philippi a Iesu de Las Casas, M. III cl.",
+   "refs": "M33: 5*; M39: 8*; M 65: [8]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI BALTIMORENSI",
+   "when": "Apr. 27",
+   "title": "S. Thuribii de Mogroveio, E. C. III cl.           (M33: 16*; M39: 18*; M65: [15]) May 16: Die installationis Gullielmi Edwardi Lori, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI BALTIMORENSI",
+   "when": "Mai 25",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI BALTIMORENSI",
+   "when": "Iul. 24",
+   "title": "S. Francisci Solano, C. III cl.",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI BALTIMORENSI",
+   "when": "Iul. 31",
+   "title": "S. IGNATII LOYOLA, C., PATRON. ARCHIDIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI BALTIMORENSI",
+   "when": "Aug. 15",
+   "title": "ASSUMPTIO B. MARIÆ VIRG. , TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI DETROITENSI",
+   "when": "Ian. 28",
+   "title": "Die installationis Alani Henrici Vigneron, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI DETROITENSI",
+   "when": "Feria V p. Trinitatem",
+   "title": "SS. CORPORIS CHRISTI , TIT. ECCL. CATH. I cl.",
+   "refs": "M33: 271; M39: 259; M65: 201"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI DETROITENSI",
+   "when": "Nov. 17",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI HARTFORTIENSI",
+   "when": "Mar. 19",
+   "title": "S. IOSEPHI, TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI HARTFORTIENSI",
+   "when": "Mai 8",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI HARTFORTIENSI",
+   "when": "Dec. 16",
+   "title": "Die installationis Leonardi Pauli Blair, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NEO-EBORACENSI",
+   "when": "Mar. 17",
+   "title": "S. PATRICII, E. C., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NEO-EBORACENSI",
+   "when": "Apr. 15",
+   "title": "Die installationis Timothæ Card. Dolan, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NEO-EBORACENSI",
+   "when": "Oct. 5",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI VASHINGTONENSI",
+   "when": "Mai 21",
+   "title": "Die installationis Wiltonis Card. Gregory, Archep.. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI VASHINGTONENSI",
+   "when": "Iul. 31",
+   "title": "S. IGNATII DE LOYOLA, C., PATRON. ARCHIDIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI VASHINGTONENSI",
+   "when": "Sep. 21",
+   "title": "S. MATTHÆI, AP. ET EVANG., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI VASHINGTONENSI",
+   "when": "Oct. 22",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI BUFFALENSI",
+   "when": "Mar. 19",
+   "title": "IOSEPHI, PATRON. DIOŒCESI ET TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI BUFFALENSI",
+   "when": "Iul. 19",
+   "title": "S. Vincentii a Paulo, C., Patron. Second. diœc. II cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI BUFFALENSI",
+   "when": "Aug. 20",
+   "title": "Die installationis Richardi Josephi Malone, Ep. Oratio pro episcopo                                                 (M33: 33; M",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI BUFFALENSI",
+   "when": "Aug. 21",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI COLUMBENSI",
+   "when": "Ian. 29",
+   "title": "S. FRANCISCI SALESII, E. C. D., PATRON. DIŒCESIS I cl. May 14: Die installationis Frederici F. Campbell, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI COLUMBENSI",
+   "when": "Mar. 19",
+   "title": "IOSEPHI, TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI COLUMBENSI",
+   "when": "Oct. 20",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI PROVIDENTIENSI",
+   "when": "Mai 31",
+   "title": "Die installationis Thomæ Iosephi Tobin, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI PROVIDENTIENSI",
+   "when": "Iun. 29",
+   "title": "SS. PETRI ET PAULI, APOST., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI PROVIDENTIENSI",
+   "when": "Iun. 30",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIOCESI RICHMONDENSI",
+   "when": "Ian. 12",
+   "title": "Die installationis Barrii C. Knestout, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIOCESI RICHMONDENSI",
+   "when": "Iul. 19",
+   "title": "S. VINCENTII A PAULO, C., PATRON. DIOCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIOCESI RICHMONDENSI",
+   "when": "Sep, 20",
+   "title": "[In eccl. S. ThomæAquinatis] DEDICATIO ECCL. PAROCHIALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIOCESI RICHMONDENSI",
+   "when": "Nov. 29",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIOCESI RICHMONDENSI",
+   "when": "Feria VI p. Dom. II Pentecosten",
+   "title": "SS. CORDIS IESU, TIT. ECCL. CATH. 1 cl.",
+   "refs": "M33: 128* S3 (1); M39: 640 S1 (7)"
+  },
+  {
+   "place": "IN DIŒCESI YOUNGSTONENSI",
+   "when": "Mar. 28",
+   "title": "Die installationis Georgii V. Murry, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI YOUNGSTONENSI",
+   "when": "Mai. 6",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI YOUNGSTONENSI",
+   "when": "Iun. 9",
+   "title": "S. COLUMBÆ, ABB. C., TIT. ECCL. CATH. I cl.                    (M33: ?; M39: 25*; M65: ) FESTIVITATES PARTICULARES IN PROVINCIA S. ALBERTI MAGNI",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI CHICAGIENSI",
+   "when": "Nov. 18",
+   "title": "Die installationis Blaisii Card, Cupich, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI CHICAGIENSI",
+   "when": "Nov. 21",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI DENVERIENSI",
+   "when": "Dec 8",
+   "title": "IN CONCEPTIONE IMMAC. B. MARIÆ V., PATRON. ARCHIDIŒCESIS ET TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI DENVERIENSI",
+   "when": "Iul. 18",
+   "title": "Die installationis Samuelis Iosephi Aquila, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI DENVERIENSI",
+   "when": "Oct. 23",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI INDIANAPOLITANA",
+   "when": "Iun. 29",
+   "title": "SS. PETRI ET PAULI, APOST., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI INDIANAPOLITANA",
+   "when": "Iul. 28",
+   "title": "Die installationis Caroli Thompson, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI INDIANAPOLITANA",
+   "when": "Dec. 3",
+   "title": "S. FRANCISCI XAVIERII, PATRON. ARCHIDIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI INDIANAPOLITANA",
+   "when": "Dec. 21",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI PAULOPOLITANA ET MINNEAPOLITANA",
+   "when": "Iun. 30",
+   "title": "S. PAULI APOSTOLI, PATRON. ARCHIDIŒCESIS ET TIT. ECCL. CATH. I cl.",
+   "refs": "M33: ?; M39: 481; M65:"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTÆ FIDEI IN AMERICA SEPTENTRIONALI",
+   "when": "Iun. 4",
+   "title": "Die installationis Ioannis Caroli Wester, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTÆ FIDEI IN AMERICA SEPTENTRIONALI",
+   "when": "Oct. 4",
+   "title": "S. FRANCISCI, C., TIT. ECCL. CATH. ET PATRON. CIVITATIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTÆ FIDEI IN AMERICA SEPTENTRIONALI",
+   "when": "Oct. 16",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI LUDOVICI",
+   "when": "Iun. 10",
+   "title": "Die installationis Roberti Iacobi Carlson, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI LUDOVICI",
+   "when": "Iul. 19",
+   "title": "S. Vincentii a Paulo, C., Patron. Second. Archidiœc. II cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI LUDOVICI",
+   "when": "Aug. 25",
+   "title": "S. LODOVICI REGIS, C., TIT. ECCL. CATH. ET PATRON. CIVITATIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI LUDOVICI",
+   "when": "Oct. 12",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI LUDOVICI",
+   "when": "Nov. 17",
+   "title": "S. Rosæ Philippinæ Duchesne, V, III cl.",
+   "refs": "M33: 25*; M39: 30*; M65: [24]"
+  },
+  {
+   "place": "IN DIŒCESI CIVITATIS JEFFERSONIENSIS",
+   "when": "Mar. 19",
+   "title": "S. IOSEPHI, TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI CIVITATIS JEFFERSONIENSIS",
+   "when": "Aug. 22",
+   "title": "IMMACULATI CORDIS B. MARIÆ VIRG., PATRON. DIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI CIVITATIS JEFFERSONIENSIS",
+   "when": "Aug 27",
+   "title": "Die installationis Ioannis R. Gaydos, Bp. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI LAFAYETTENSI IN INDIANA",
+   "when": "Iul. 15",
+   "title": "Die installationis Timothæi Doherty, Bp. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI LAFAYETTENSI IN INDIANA",
+   "when": "Dec. 8",
+   "title": "CONCEPTIO IMMAC. B. MARIÆ VIRG., PATRON. DIŒCESIS ET TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIOCESI MADISONENSI",
+   "when": "Iun. 25",
+   "title": "Die installationis Donaldi J. Hying, Archep. Oratio pro episcopo                                             (M33: 33; M39: 36; M65: 25) FESTIVITATES PARTICULARES IN PROVINCIA S. MARTINI DE PORRES",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NOVÆ AURELIAE",
+   "when": "Ian. 5",
+   "title": "DOMINÆ NOSTRAE ADIUTORII PRÆSENTIALIS, PATRON. CIVIATATIS STATUSQUE, I cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NOVÆ AURELIAE",
+   "when": "Iul. 19",
+   "title": "S. Vincentii a Paulo, C., Patron. Second. Diœc. II cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NOVÆ AURELIAE",
+   "when": "Aug. 3",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NOVÆ AURELIAE",
+   "when": "Aug. 20",
+   "title": "Die installationis Gregorii Michaelis Aymond, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NOVÆ AURELIAE",
+   "when": "Aug. 25",
+   "title": "S. LODOVICI REGIS, C., TIT. ECCL. CATH. ET PATRON. CIVITATIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI NOVÆ AURELIAE",
+   "when": "Nov. 5",
+   "title": "S. Martini de Porres O.P. C. III cl.",
+   "refs": "M33: 11*; M39: 13*; M65: [11]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI GALVESTONIENSI–HOUSTONIENSI",
+   "when": "Feb. 28",
+   "title": "Die installationis Danielis Card. DiNardo, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI GALVESTONIENSI–HOUSTONIENSI",
+   "when": "Apr. 2",
+   "title": "DEDICATIO ECCL. CO-CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI GALVESTONIENSI–HOUSTONIENSI",
+   "when": "Feria VI p. Dom. II Pentecosten",
+   "title": "SS. CORDIS IESU, TIT. ECCL. CO-CATH. I cl.",
+   "refs": "M33: 128* S3 (1); M39: 640 S1 (7)"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI GALVESTONIENSI–HOUSTONIENSI",
+   "when": "Nov. 26",
+   "title": "DEDICATIO ECCL. CO-CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI GALVESTONIENSI–HOUSTONIENSI",
+   "when": "Dec. 8",
+   "title": "CONCEPTIO IMMAC. B. MARIÆ VIRG., TIT. ECCL. CO-CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI ANTONII",
+   "when": "Mai 30",
+   "title": "S. FERDINANDI REGIS, C., TIT. ECCL. CATH. I cl.",
+   "refs": "M33: 20*; M39: 23*; M65: [19]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI ANTONII",
+   "when": "Iun. 13",
+   "title": "S. ANTONII DE PADUA, C. D., PATRON. ARCHIDIŒCESIS I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI ANTONII",
+   "when": "Oct. 26",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN ARCHIDIŒCESI SANCTI ANTONII",
+   "when": "Nov. 23",
+   "title": "Die installationis Gustavi García-Siller, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI AUSTINIENSI",
+   "when": "Mar. 8",
+   "title": "Die installationis Iosephi S. Vásquez, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI AUSTINIENSI",
+   "when": "Apr. 20",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI AUSTINIENSI",
+   "when": "Dec. 8",
+   "title": "BEATÆ MARIÆ VIRGINIS, TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI DALLASENSI",
+   "when": "Feb. 9",
+   "title": "Die installationis Edwardi I. Burns, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI DALLASENSI",
+   "when": "Oct. 26",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI DALLASENSI",
+   "when": "Dec. 12",
+   "title": "B. MARIÆ V. DE GUADALUPE, TIT. ECCL. CATH. I cl.",
+   "refs": "M33: 1*; M39: 1*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI MEMPHITANA",
+   "when": "Iul. 2",
+   "title": "Die installationis Martini Holley, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI MEMPHITANA",
+   "when": "Dec. 8",
+   "title": "CONCEPTIO IMMAC. B. MARIÆ VIRG., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI MEMPHITANA",
+   "when": "Dec. 8",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI MIAMIENSI",
+   "when": "Ian. 27",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI MIAMIENSI",
+   "when": "Iun. 1",
+   "title": "Die installationis Thomæ Wenski, Bp. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI MIAMIENSI",
+   "when": "Dec. 8",
+   "title": "CONCEPTIO IMMAC. B. MARIÆ VIRG., PATRON. DIŒCESIS ET TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI RUBRIBACULENSI",
+   "when": "Mar. 14",
+   "title": "Die installationis Roberti Gullielmi Muench, Archep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  },
+  {
+   "place": "IN DIŒCESI RUBRIBACULENSI",
+   "when": "Mar. 19",
+   "title": "S. IOSEPHI , PATRON. DIŒCESI ET TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIŒCESI RUBRIBACULENSI",
+   "when": "Sep. 30",
+   "title": "DEDICATIO ECCL. CATHEDRALIS I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "place": "IN DIŒCESI RALEIGHIENSI",
+   "when": "Feria VI p. Dom. II Pentecosten",
+   "title": "SS. CORDIS IESU, TIT. ECCL. CATH. I cl.",
+   "refs": "M33: 128* S3 (1); M39: 640 S1 (7)"
+  },
+  {
+   "place": "IN DIŒCESI RALEIGHIENSI",
+   "when": "Aug. 22",
+   "title": "IMMACULATI CORDIS B. MARIÆ VIRG., PATRON. DIŒCESIS I cl.",
+   "refs": "M33: 317; M39: 640 S1 (4) aut 316"
+  },
+  {
+   "place": "IN DIŒCESI RALEIGHIENSI",
+   "when": "Aug. 29",
+   "title": "Die installationis Lodovici Rafaelis Zarama Pasqualett, Ep. Oratio pro episcopo",
+   "refs": "M33: 33; M39: 36; M65: 25"
+  }
+ ],
+ "beati": [
+  {
+   "month": 1,
+   "day": 2,
+   "title": "B. Stephanæ de Quinzanis O.P. V.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 1,
+   "day": 10,
+   "title": "B. Annæ de Angelis Monteagudo O.P. V. (1985*)",
+   "provinces": [
+    20
+   ]
+  },
+  {
+   "month": 1,
+   "day": 11,
+   "title": "B. Bernardi Scammacca O.P. C.",
+   "provinces": [
+    6
+   ]
+  },
+  {
+   "month": 1,
+   "day": 16,
+   "title": "B. Gundisalvi O.P. C.",
+   "provinces": [
+    15
+   ]
+  },
+  {
+   "month": 1,
+   "day": 19,
+   "title": "B. Andreæ a Piscaria O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 1,
+   "day": 24,
+   "title": "B. Marcolini O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 1,
+   "day": 30,
+   "title": "B. Mariæ Mancini O.P. Vid.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 2,
+   "day": 16,
+   "title": "B. Nicolai Palea O.P. C.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 2,
+   "day": 19,
+   "title": "B. Alvari a Corduba O.P. C.",
+   "provinces": [
+    1
+   ]
+  },
+  {
+   "month": 2,
+   "day": 20,
+   "title": "Ascensionæ Nicholæ a Ss. Corde O.P. V. (2005)",
+   "provinces": [
+    1
+   ]
+  },
+  {
+   "month": 2,
+   "day": 25,
+   "title": "B. Constantii a Fabriano O.P. C.",
+   "provinces": [
+    520
+   ]
+  },
+  {
+   "month": 2,
+   "day": 28,
+   "title": "B. Villanæ de Bottis O.P. Matr.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 3,
+   "day": 1,
+   "title": "B. Christopheri Mediolanensis O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 3,
+   "day": 3,
+   "title": "B. Petri de Ieremia O.P. C.",
+   "provinces": [
+    6
+   ]
+  },
+  {
+   "month": 3,
+   "day": 22,
+   "title": "B. Isnardi de Vicentia O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 3,
+   "day": 23,
+   "title": "B. Sibyllinæ de Biscossis O.P. V.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 4,
+   "day": 1,
+   "title": "B. Iosephi Girotti O.P. M. (2014)",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 4,
+   "day": 9,
+   "title": "B. Antonii Pavonii O.P. M.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 4,
+   "day": 10,
+   "title": "B. Antonii Neyrot O.P. M.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 4,
+   "day": 13,
+   "title": "B. Margaritæ de Castello O.P. V.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 4,
+   "day": 14,
+   "title": "B. Petri Gonzalez O.P. C.",
+   "provinces": [
+    1
+   ]
+  },
+  {
+   "month": 4,
+   "day": 17,
+   "title": "B. Claræ Gambacurtæ O.P. V.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 4,
+   "day": 19,
+   "title": "B. Alberti a Bergomo O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 4,
+   "day": 22,
+   "title": "B. Bartholomæi Cerveri O.P. M.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 4,
+   "day": 26,
+   "title": "B. Dominici et Gregorii O.P. C.",
+   "provinces": [
+    1
+   ]
+  },
+  {
+   "month": 4,
+   "day": 27,
+   "title": "B. Hosannæ a Catharo O.P. V.",
+   "provinces": [
+    13
+   ]
+  },
+  {
+   "month": 5,
+   "day": 3,
+   "title": "B. Æmiliæ Bicchieri O.P. V.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 5,
+   "day": 8,
+   "title": "B. Petri Claverie et Sociorum, Mm. (2018)",
+   "provinces": [
+    3
+   ]
+  },
+  {
+   "month": 5,
+   "day": 12,
+   "title": "B. Ioannæ Lusitanæ O.P. V.",
+   "provinces": [
+    15
+   ]
+  },
+  {
+   "month": 5,
+   "day": 14,
+   "title": "B. Ægidii O.P. C.",
+   "provinces": [
+    15
+   ]
+  },
+  {
+   "month": 5,
+   "day": 16,
+   "title": "B. Vladimir Ghilka, M. (2013)",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 5,
+   "day": 17,
+   "title": "B. Andreæ Abellonii O.P. C.",
+   "provinces": [
+    2
+   ]
+  },
+  {
+   "month": 5,
+   "day": 20,
+   "title": "B. Columbæ O.P. V.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 5,
+   "day": 21,
+   "title": "B. Hyacinthi Cormer O.P. C. (1994)",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 5,
+   "day": 28,
+   "title": "B. Mariæ Bartholomææ de Bagnesiis O.P. V.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 5,
+   "day": 30,
+   "title": "B. Andreæ Franchi O.P. Ep., C.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 6,
+   "day": 5,
+   "title": "B. Iacobi Salomonii O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 6,
+   "day": 12,
+   "title": "B. Stephani Bandelli O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 6,
+   "day": 20,
+   "title": "B. Hosannæ Mantuanæ O.P. V.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 6,
+   "day": 20,
+   "title": "B. Margaretæ Ebner O.P. V. (1979)",
+   "provinces": [
+    8,
+    34
+   ]
+  },
+  {
+   "month": 7,
+   "day": 4,
+   "title": "B. Catharinæ Jarrigue O.P. V. (1996)",
+   "provinces": [
+    2
+   ]
+  },
+  {
+   "month": 7,
+   "day": 8,
+   "title": "B. Adriani Fortescue O.P. M. (1983)",
+   "provinces": [
+    9
+   ]
+  },
+  {
+   "month": 7,
+   "day": 18,
+   "title": "S. Bartholomæi Martyrum Fernandez O.P. Ep. (2001)",
+   "provinces": [
+    15
+   ]
+  },
+  {
+   "month": 7,
+   "day": 23,
+   "title": "B. Ioannæ Urbevetanæ O.P. V.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 7,
+   "day": 24,
+   "title": "B. Augustini a Bugella O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 7,
+   "day": 27,
+   "title": "B. Roberti Nutter O.P. M. (1987)",
+   "provinces": [
+    9
+   ]
+  },
+  {
+   "month": 7,
+   "day": 28,
+   "title": "B. Antonii ab Ecclesia O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 8,
+   "day": 3,
+   "title": "B. Augustini Lucerini O.P. Ep., C.",
+   "provinces": [
+    13
+   ]
+  },
+  {
+   "month": 8,
+   "day": 11,
+   "title": "B. Ioannis a Salerno O.P. C.",
+   "provinces": [
+    6
+   ]
+  },
+  {
+   "month": 8,
+   "day": 12,
+   "title": "B. Ioannis Georgii Thomæ Rehm et Soc. O.P. Mm. (1995)",
+   "provinces": [
+    3
+   ]
+  },
+  {
+   "month": 8,
+   "day": 13,
+   "title": "S. Alexandri Longo O.P. et Soc., Mm. (2013)",
+   "provinces": [
+    6
+   ]
+  },
+  {
+   "month": 8,
+   "day": 18,
+   "title": "B. Aimonis Taparelli O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 8,
+   "day": 19,
+   "title": "B. Iordani a Pisis O.P. C.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 8,
+   "day": 23,
+   "title": "B. Iacobi a Mevania O.P. C.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 9,
+   "day": 2,
+   "title": "B. Ingrid a Skanninge O.P. Vid. (post 1983)",
+   "provinces": [
+    86
+   ]
+  },
+  {
+   "month": 9,
+   "day": 4,
+   "title": "B. Catharinæ a Raconixio O.P. V.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 9,
+   "day": 5,
+   "title": "B. Gualæ O.P. Ep., C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 9,
+   "day": 6,
+   "title": "B. Michælis Czartorysky O.P. et Soc., Martyrum in Polonia. (1999)",
+   "provinces": [
+    10
+   ]
+  },
+  {
+   "month": 9,
+   "day": 7,
+   "title": "B. Mariæ Ioannis-Joseph Lataste O.P. C. (2012)",
+   "provinces": [
+    2
+   ]
+  },
+  {
+   "month": 9,
+   "day": 19,
+   "title": "B. Pii Alberti del Corona",
+   "provinces": [
+    3
+   ]
+  },
+  {
+   "month": 9,
+   "day": 23,
+   "title": "B. Marci Mutinensis O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 9,
+   "day": 26,
+   "title": "B. Dalmatii Monerii O.P. C.",
+   "provinces": [
+    1
+   ]
+  },
+  {
+   "month": 9,
+   "day": 28,
+   "title": "B. Laurentii a Ripafracta O.P. C.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 10,
+   "day": 6,
+   "title": "B. Bartoli Longo O.P. C. (1980)",
+   "provinces": [
+    6
+   ]
+  },
+  {
+   "month": 10,
+   "day": 10,
+   "title": "B. Matthæi Carrerii O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 10,
+   "day": 11,
+   "title": "B. Iacobi ab Ulma O.P. C.",
+   "provinces": [
+    4,
+    8,
+    34
+   ]
+  },
+  {
+   "month": 10,
+   "day": 12,
+   "title": "B. Dominici Spadafora O.P. C.",
+   "provinces": [
+    6
+   ]
+  },
+  {
+   "month": 10,
+   "day": 13,
+   "title": "B. Magdalenæ de Panateriis O.P. V.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 10,
+   "day": 14,
+   "title": "B. Mariæ Poussepin O.P. V. (1994)",
+   "provinces": [
+    3
+   ]
+  },
+  {
+   "month": 10,
+   "day": 19,
+   "title": "B. Agneti a Iesu O.P. V. (1994)",
+   "provinces": [
+    2
+   ]
+  },
+  {
+   "month": 10,
+   "day": 21,
+   "title": "B. Petri a Tiferno O.P. C.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 10,
+   "day": 23,
+   "title": "B. Bartholomæi de Bregantia O.P. Ep., C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 10,
+   "day": 26,
+   "title": "B. Damiani a Finario O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 10,
+   "day": 30,
+   "title": "B. Benvenutæ Boiani O.P. V.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 10,
+   "day": 30,
+   "title": "B. Terentii, Ep., et Petri O.P. Martyrum in Irelandia (1992)",
+   "provinces": [
+    18
+   ]
+  },
+  {
+   "month": 11,
+   "day": 3,
+   "title": "B. Simonis Ballacchii, O.P. C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 11,
+   "day": 7,
+   "title": "B. Petri a Rodulphia O.P. M.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 11,
+   "day": 14,
+   "title": "B. Ioannis Liccii O.P. C.",
+   "provinces": [
+    6
+   ]
+  },
+  {
+   "month": 11,
+   "day": 16,
+   "title": "B. Luciæ a Narnia O.P. V.",
+   "provinces": [
+    5
+   ]
+  },
+  {
+   "month": 11,
+   "day": 19,
+   "title": "B. Mariæ-Alphonsinæ Danil Ghattas, V. (2009)",
+   "provinces": [
+    87
+   ]
+  },
+  {
+   "month": 11,
+   "day": 26,
+   "title": "B. Iacobi de Benefactis O.P. Ep., C.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 11,
+   "day": 27,
+   "title": "B. Margaritæ de Sabaudia O.P. Vid.",
+   "provinces": [
+    4
+   ]
+  },
+  {
+   "month": 12,
+   "day": 9,
+   "title": "S. Narcissæ a Iesu Martillo Moran O.P. V. (1992)",
+   "provinces": [
+    20
+   ]
+  },
+  {
+   "month": 12,
+   "day": 16,
+   "title": "B. Sebastiani Maggi O.P. C.",
+   "provinces": [
+    4
+   ]
+  }
+ ],
+ "sigla": {
+  "1": "Provincia Hispaniæ",
+  "8": "Provincia Teutoniæ",
+  "20": "Provincia S. Ioannis Baptistæ de Perú",
+  "2": "Provincia Tolosana",
+  "9": "Provincia Angliæ",
+  "24": "Provincia Dominæ Nostræ de Rosario",
+  "3": "Provincia Franciæ",
+  "10": "Provincia Poloniæ",
+  "34": "Provincia Germaniæ Superioris et Austriæ",
+  "4": "Provincia S. Dominici in Italia",
+  "13": "Provincia Croatica",
+  "86": "Vicariatus Daciæ",
+  "5": "Provincia Romanæ S. Catharinæ",
+  "15": "Provincia Portugalliæ",
+  "87": "Patriarchatus Ierusalem",
+  "6": "Provincia S.Thomæ Aquinatis in Italia",
+  "18": "Provincia Hiberniæ"
+ }
+}

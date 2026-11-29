@@ -1,0 +1,4435 @@
+{
+ "year": 2011,
+ "source": "C11.pdf",
+ "footnotes": [],
+ "days": [
+  {
+   "date": "2011-01-01",
+   "title": "IN OCTAVA NATIVITATIS DOMINI (Festum Circumcisionis) I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-02",
+   "title": "Dominica Ss. Nominis Iesu II cl. (I cl. in Prov. Ss. Nominis)",
+   "refs": "30",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-03",
+   "title": "S. Zedislavæ Berkianæ, Mat. III cl.",
+   "refs": "36*",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-04",
+   "title": "[Missa in Octava Nativitatis]",
+   "refs": "",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-05",
+   "title": "[Missa in Octava Nativitatis]",
+   "refs": "",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-06",
+   "title": "EPIPHANIÆ DOMINI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-07",
+   "title": "[Missa Epiphaniæ]",
+   "refs": "",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-08",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-09",
+   "title": "Dominica S. Familiæ Iesu, Mariæ, Ioseph II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-10",
+   "title": "[Missa Epiphaniæ]",
+   "refs": "36",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-11",
+   "title": "[Missa Epiphaniæ]",
+   "refs": "",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-12",
+   "title": "[Missa Epiphaniæ]",
+   "refs": "",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-13",
+   "title": "Baptisma Domini II cl.",
+   "refs": "38",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-14",
+   "title": "S. Hilarii, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Felicis, Presb. et M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-15",
+   "title": "Ss. Francisci de Capillis et Soc., O.P., Martyrum in Sina III cl.",
+   "refs": "14*",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Pauli Primi Eremiti C.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria S. Mauri, Abb.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-16",
+   "title": "Dominica II post Epiphaniam (I post Octavam)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-17",
+   "title": "S. Antonii, Abb. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-18",
+   "title": "S. Margaritæ ab Hungariæ, O.P., V. III cl.",
+   "refs": "640+1",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Priscæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-19",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-20",
+   "title": "Ss. Fabiani et Sebastiani, M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-21",
+   "title": "S. Agnetis, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-22",
+   "title": "S. Vincentii, M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-23",
+   "title": "Dominica III post Epiphaniam (II post Octavam)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-24",
+   "title": "Memoria S. Timothei, E. M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-25",
+   "title": "Conversio S. Pauli. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-26",
+   "title": "Memoria S. Polycarpi, E. M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-27",
+   "title": "S. Ioannis Chrysostomi E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Iuliani, E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-28",
+   "title": "S. Petri Nolasco, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Agnetis secundo",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-29",
+   "title": "S. Francisci Salesii, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-30",
+   "title": "Dominica IV post Epiphaniam (III post Octavam)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-01-31",
+   "title": "S. Ioannis Bosco C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-01",
+   "title": "S. Ignatii, E. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-02",
+   "title": "In Purificatione B. V. M. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-03",
+   "title": "Memoria S. Blaisii, E. M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-04",
+   "title": "S. Andreæ Corsini, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Ante non erit cinis",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-05",
+   "title": "S. Agathæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-06",
+   "title": "Dominica V post Epiphaniam (IV post Octavam)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Anniversarium Patrum et Matrum",
+     "refs": "",
+     "anniv": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-07",
+   "title": "S. Romualdi, Abb. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-08",
+   "title": "S. Ioannis de Matha, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-09",
+   "title": "S. Cyrilli Alexandrini E. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-10",
+   "title": "S. Scholasticæ, V. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-11",
+   "title": "In Apparitione B. V. M Immaculatæ III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-12",
+   "title": "Ss. Septem Fundatorum O. S. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-13",
+   "title": "Dominica VI post Epiphaniam (V post Octavam)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-14",
+   "title": "B. Iordani Saxonis, O.P., C. III cl.",
+   "refs": "384",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Valentini, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-15",
+   "title": "B. Henrici Suso, O.P., C. III cl.",
+   "refs": "390",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-16",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-17",
+   "title": "Memoria B. Reginaldi, O.P., C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-18",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-19",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-20",
+   "title": "Dominica in Septuagesima",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-21",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-22",
+   "title": "Cathedra S. Petri. Apostoli II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-23",
+   "title": "Memoria S. Petri Damiani E. C. D.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-24",
+   "title": "Matthiæ, Ap. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-25",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-26",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-27",
+   "title": "Dominica in Sexagesima",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-02-28",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-01",
+   "title": "Memoria S. Albini, E. C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-02",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-03",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-04",
+   "title": "Memoria S. Casimiri Regis, C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-05",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-06",
+   "title": "Dominica in Quinquagesima",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-07",
+   "title": "S. THOMÆ AQUINATIS, O.P., C. D. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-08",
+   "title": "S. Ioannis de Deo, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-09",
+   "title": "FERIA IV CINERUM 1 cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-10",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Post non erit Cinis",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-11",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-12",
+   "title": "Memoria Gregorii Magni, P. C. D.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-13",
+   "title": "DOMINICA I IN QUADREGESIMA 1 cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-14",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-15",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-16",
+   "title": "Feria IV Quatuor Temporum Quadragesimæ II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-17",
+   "title": "Memoria S. Petricii, E. C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-18",
+   "title": "Feria VI Quatuor Temporum Quadragesimæ II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-19",
+   "title": "S. IOSEPHI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-20",
+   "title": "DOMINICA II IN QUADREGESIMA 1 cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-21",
+   "title": "Memoria S. Benedicti, Abb.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-22",
+   "title": "[Memoria S. Isidori Agricolæ, in SFAS]",
+   "refs": "22*",
+   "class": "",
+   "provincial": true,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Ante non erit Pascha",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-23",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-24",
+   "title": "Memoria S. Gabrielis Archangeli",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-25",
+   "title": "IN ANNUNCIATIO B. V. M. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-26",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-27",
+   "title": "DOMINICA III IN QUADREGESIMA 1 cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-28",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-29",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-30",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-03-31",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-01",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-02",
+   "title": "Memoria S. Francisci de Paula, C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-03",
+   "title": "DOMINICA IV IN QUADREGESIMA 1 cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-04",
+   "title": "Memoria S. Isidori, E. C. D.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-05",
+   "title": "S. Vincentii Ferrer, O.P., C. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-06",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-07",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-08",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-09",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-10",
+   "title": "DOMINICA IN PASSIONE",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-11",
+   "title": "Memoria S. Leonis Magni, P. C. D.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-12",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-13",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-14",
+   "title": "Memoria Tiburtii, Valeriani, et Maximi, M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-15",
+   "title": "Memoria In Compassione B. V. M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-16",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-17",
+   "title": "DOMINICA IN RAMIS PALMARUM",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-18",
+   "title": "DIES II HEBDOMADÆ SANCTÆ I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-19",
+   "title": "DIES III HEBDOMADÆ SANCTÆ I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-20",
+   "title": "DIES IV HEBDOMADÆ SANCTÆ I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-21",
+   "title": "DIES V IN CENA DOMINI",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-22",
+   "title": "DIES VI IN PASSIONE DOMINI",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-23",
+   "title": "SABBATUM SANCTUM",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-24",
+   "title": "DOMINICA RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-25",
+   "title": "DIES II INTRA OCTAVAM RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-26",
+   "title": "DIES III INTRA OCTAVAM RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-27",
+   "title": "DIES VI INTRA OCTAVAM RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-28",
+   "title": "DIES V INTRA OCTAVAM RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-29",
+   "title": "DIES VI INTRA OCTAVAM RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-04-30",
+   "title": "SABBATUM INTRA OCTAVAM RESURRECTIONIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Ante non erit Ascensus",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-01",
+   "title": "DOMINICA IN ALBIS I Cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-02",
+   "title": "S. IOSEPHI OPIFICIS I cl.",
+   "refs": "640+9+1",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-03",
+   "title": "Memoria Ss. Alexandri, Eventii, and Theoduli, Mm.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-04",
+   "title": "S. Monicæ, Vid. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-05",
+   "title": "S. Pii V, O.P., P. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-06",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-07",
+   "title": "S. Stanislai, E. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-08",
+   "title": "Dominica II Post Pascha (I post Octavam Paschæ) II cl.",
+   "refs": "455",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-09",
+   "title": "S. Gregorii Nazianzeni, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-10",
+   "title": "S. Antonini, O.P., E. C. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Gordiani et Epimachi, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [
+    {
+     "text": "Ante non erit Ignis",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-11",
+   "title": "S. Philippi et Iacobi Ap. II cl.",
+   "refs": "425",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-12",
+   "title": "Memoria Ss. Nerei, Achillei, et Pancratii, Mm.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-13",
+   "title": "Memoria B. Imeldæ O. P., V.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-14",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-15",
+   "title": "Dominica III Post Pascha (II post Octavam Paschæ) II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-16",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-17",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-18",
+   "title": "S. Venantii, M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-19",
+   "title": "S. Francisci Coll Guitart, O.P., C., III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Petri Celestini, P. C.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria S. Pudentiana, V.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-20",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-21",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-22",
+   "title": "Dominica IV Post Pascha (III post Octavam Paschæ) II Cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-23",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-24",
+   "title": "Translatio S. P. N. Dominici III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-25",
+   "title": "Memoria S. Urbani I, P. M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-26",
+   "title": "S. Philippi Neri, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-27",
+   "title": "S. Bedæ Venerablis, C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-28",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-29",
+   "title": "Dominica V Post Pascha (IV post Octavam Paschæ) II Cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-30",
+   "title": "Litaniæ Minores II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-05-31",
+   "title": "Litaniæ Minores II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. V. M. Reginæ",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-01",
+   "title": "Vigilia Ascensionis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Litaniarum Minorum",
+     "refs": "455",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-02",
+   "title": "IN ASCENSIONE DOMINI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-03",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-04",
+   "title": "S. Francisci Caracciolo, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-05",
+   "title": "Dominica VI Post Pascha (post Ascensionem) II Cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-06",
+   "title": "S. Norberti, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-07",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-08",
+   "title": "Memoria S. Medardi, E. C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-09",
+   "title": "Bb. Dianæ, Cæciliæ, et Amatæ, O.P., V. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Primi et Feliciani, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-10",
+   "title": "S. Ioannis Dominici, O.P., E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-11",
+   "title": "VIGILIA PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-12",
+   "title": "PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-13",
+   "title": "DIES II INTRA OCTAVAM PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-14",
+   "title": "DIES III INTRA OCTAVAM PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-15",
+   "title": "DIES IV QUATUOR TEMPORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-16",
+   "title": "DIES V INTRA OCTAVAM PENTECOSTES I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-17",
+   "title": "DIES VI QUATUOR TEMPORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-18",
+   "title": "SABBATUM QUATUOR TEMPORUM I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-19",
+   "title": "SS. TRINITATIS I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-20",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-21",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-22",
+   "title": "Memoria S. Innocentii V, O.P., P. C.",
+   "refs": "471",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-23",
+   "title": "CORPORIS CHRISTI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-24",
+   "title": "NATIVITATIS S. IOANNIS BAPTISTÆ I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-25",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-26",
+   "title": "Dominica II post Pentecosten (Dominica post Corpus Christi II cl.)",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-27",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-28",
+   "title": "Vigilia Ss. Petri et Pauli II cl.",
+   "refs": "478",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-29",
+   "title": "SS. PETRI ET PAULI, APOST. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-06-30",
+   "title": "In Commemoratione S. Pauli Apostoli III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-01",
+   "title": "S. CORDIS IESU I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-02",
+   "title": "Visitatio B. V. M. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Processi et Martiniani, Mm.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-03",
+   "title": "Dominica III post Pentecosten (Dominica post S. Cor Iesu II cl.)",
+   "refs": "476",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-04",
+   "title": "PRETIOSSIMI SANGUINIS D. N. I. C. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-05",
+   "title": "S. Antonii Mariæ Zaccaria, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-06",
+   "title": "Anniversarium sepultorum in coemeteriis nostris",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-07",
+   "title": "Memoria B. Benedicti XI, O.P., P. C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-08",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-09",
+   "title": "S. Ioannis Coloniæ et Soc., O.P., Mm. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-10",
+   "title": "Dominica IV post Pentecosten (Dominica II post Octavam Trinitatis II cl.)",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-11",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-12",
+   "title": "S. Ioannis Gualberti, Abb. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-13",
+   "title": "Memoria B. Iacobi a Voragine, O.P., E. C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-14",
+   "title": "S. Bonaventuræ, B. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-15",
+   "title": "S. Henrici Imperatoris, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-16",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Commemorationis B. V. M. de Monte Carmelo",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-17",
+   "title": "Dominica V post Pentecosten (Dominica III post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-18",
+   "title": "S. Camilli de Lellis, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-19",
+   "title": "S. Vincentii a Paulo, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-20",
+   "title": "S. Hieronymi Æmiliani, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Margaritæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-21",
+   "title": "Memoria S. Praxedis, V.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-22",
+   "title": "S. Mariæ Magdalenæ III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-23",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Apollinaris, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-24",
+   "title": "Dominica VI post Pentecosten (Dominica IV post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-25",
+   "title": "S. Iacobi, Ap.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Christophori et Cucuphatis, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-26",
+   "title": "S. Annæ Matris B. V. M. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-27",
+   "title": "Memoria S. Margaritæ V. M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-28",
+   "title": "Memoria Ss. Nazarii, Celsi, et Pantaleonis, Mm.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-29",
+   "title": "S. Marthæ III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Felicis, Simplicii, Faustini, et Beatricis, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-30",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. Mannis, O.P., C.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria Ss. Abdon et Sennen, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-07-31",
+   "title": "Dominica VII post Pentecosten (Dominica V post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-01",
+   "title": "Memoria Ss. Machabæorum, Mm.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-02",
+   "title": "S. Alfonsi Mariæ de Ligorio, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-03",
+   "title": "Memoria S Stepheni I, P. M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-04",
+   "title": "S. P. N. DOMINICI, C. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-05",
+   "title": "S. Mariæ ad Nives III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-06",
+   "title": "In Transfiguratione Domini II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Xysti II, Felicissimi, et Agapiti, Mm.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-07",
+   "title": "Dominica VIII post Pentecosten (Dominica VI post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-08",
+   "title": "Memoria B. Ioannis de Aza, Martris. S. P. N. Dominici",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Cyriaci, Largi, et Smaragdi, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-09",
+   "title": "Vigilia S. Laurentii III cl.",
+   "refs": "523",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-10",
+   "title": "S. Laurentii, M. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-11",
+   "title": "Memoria S. Tibutii, M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-12",
+   "title": "S. Claræ, V. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-13",
+   "title": "Votiva S.M.V. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Hippolyti et Soc., Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-14",
+   "title": "Dominica IX post Pentecosten (Dominica VII post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Vigiliæ Assumptionis B. V. M. II cl.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-15",
+   "title": "ASSUMPTIO B. V. M. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-16",
+   "title": "S. Ioachim, Patris B. V. M. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-17",
+   "title": "S. Hyacinthi, O.P. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-18",
+   "title": "Memoria S. Agapiti, M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-19",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-20",
+   "title": "S. Bernardi, Abb. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B. V. M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-21",
+   "title": "Dominica X post Pentecosten (Dominica VIII post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-22",
+   "title": "Immaculati Cordis B. V. M.",
+   "refs": "640+4",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Timothei et Symphoriani, Mm.",
+     "refs": "640+4",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-23",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-24",
+   "title": "S. Bartholomæi, Ap. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-25",
+   "title": "S. Lodovici Regis C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-26",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-27",
+   "title": "S. Iosephi Calasanctii, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Rufi, M.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-28",
+   "title": "Dominica XI post Pentecosten (Dominica IX post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Augustini, E. C. D. II cl.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-29",
+   "title": "In Decollatione S. Ioannis Bapt. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-30",
+   "title": "S. Rosæ a Lima, O.P., V. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Felicis et Adaucti, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-08-31",
+   "title": "S. Raymundi Nonati, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-01",
+   "title": "Memoria S. Ægidii, Abb.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-02",
+   "title": "S. Stephani Hungariæ R. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-03",
+   "title": "S. Pii X, P. C. III cl.",
+   "refs": "18*",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-04",
+   "title": "Dominica XII post Pentecosten (Dominica X post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-05",
+   "title": "Anniversarium Familiarum et Benefactorum, O.P.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-06",
+   "title": "Memoria B. Bertrandi a Garriga, O.P., C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-07",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-08",
+   "title": "In Nativitate B. M. V. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-09",
+   "title": "[S. Petri Claver, C. III cl. in SFAS]",
+   "refs": "23*-B",
+   "class": "III",
+   "provincial": true,
+   "memoriae": [
+    {
+     "title": "Memoria S. Gorgonii, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-10",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Nicolai a Tolentino, C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-11",
+   "title": "Dominica XIII post Pentecosten (Dominica XI post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-12",
+   "title": "Ss. Nominis B. V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-13",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-14",
+   "title": "In Exaltatione S. Crucis. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-15",
+   "title": "Septem Dolorum B. V. M. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Nicomedis, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-16",
+   "title": "Ss. Cornelii et Cypriani, M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Euphemiæ, V. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-17",
+   "title": "Votiva B.M.V. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Comm. Impress. Stigmatum S. Francisci, C.",
+     "refs": "",
+     "provincial": false
+    },
+    {
+     "title": "Memoria S. Lamberti, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-18",
+   "title": "Dominica XIV post Pentecosten (Dominica XII post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-19",
+   "title": "S. Ianuarii, E. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-20",
+   "title": "Memoria B. Francisci de Posadas, O.P., C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-21",
+   "title": "S. Matthæi, Ap. et Evang. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria feriæ IV Quatuor Temproum Septembris",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-22",
+   "title": "Memoria Ss. Mauritii et Soc., Mm.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-23",
+   "title": "Feria VI Quatuor Temporum Septembris II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-24",
+   "title": "Sabbatum Quatuor Temporum Septembris II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-25",
+   "title": "Dominica XV post Pentecosten (Dominica XIII post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-26",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-27",
+   "title": "Ss. Cosmæ et Damiani, Mm. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-28",
+   "title": "Ss. Laurentii, Dominici, Iacobi, et Soc., O.P., Martyrum in Iaponia III cl.",
+   "refs": "13*",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-29",
+   "title": "S. MICHAELIS ARCHANGELI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-09-30",
+   "title": "S. Hieronymi, C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-01",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Remigii, E. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-02",
+   "title": "Dominica XVI post Pentecosten (Dominica XIV post Octavam Trinitatis)",
+   "refs": "635",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-03",
+   "title": "S. Teresiæ a Iesu Infante, V. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-04",
+   "title": "S. P. N. Francisci, C. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-05",
+   "title": "B. Raymundi de Capua, O.P., C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-06",
+   "title": "S. Brunonis, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-07",
+   "title": "B. M. V. DE ROSARIO I cl.",
+   "refs": "575",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-08",
+   "title": "S. Brigittæ, Vid. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Marci, P. C.",
+     "refs": "583",
+     "provincial": false
+    },
+    {
+     "title": "Memoria Ss. Sergii, Bacchi, Marcelli, et Apuleii, Mm.",
+     "refs": "553",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-09",
+   "title": "Dominica XVII post Pentecosten (Dominica XV post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-10",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-11",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-12",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-13",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-14",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-15",
+   "title": "S. Teresiæ de Avila, V. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-16",
+   "title": "Dominica XVIII post Pentecosten (Dominica XVI post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-17",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-18",
+   "title": "S. Lucæ, Evang. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-19",
+   "title": "S. Petri de Alcantara, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-20",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-21",
+   "title": "Memoria Ss. Ursulæ et Soc., Vv. et Mm.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-22",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "In Ecclesiis Consecratis: ANNIVERSARIUM DEDICATIONIS I cl.",
+     "refs": "2*"
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-23",
+   "title": "Dominica XIX post Pentecosten (Dominica XVII post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "Cum oratione “Pro Fidei Propagationis”",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-24",
+   "title": "S. Raphaelis Archangelis III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-25",
+   "title": "Memoria S. Crispini et Crispiniani, Mm.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-26",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-27",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-28",
+   "title": "Ss. Simonis et iudæ, App. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-29",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-30",
+   "title": "D. N. IESU CHRISTI REGIS I cl.",
+   "refs": "604",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-10-31",
+   "title": "Memoria S. Quentini, Mart.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-01",
+   "title": "IN FESTIVITATE OMNIUM SANCTORUM. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-02",
+   "title": "In Commemoratione Omnium Fidelium Defunctorum II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-03",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-04",
+   "title": "S. Caroli Borromæo, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Ss. Vitalis et Agricolæ, Mm.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-05",
+   "title": "S. Martini de Porres, O.P., C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-06",
+   "title": "Dominica XXI post Pentecosten (Dominica XIX post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-07",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-08",
+   "title": "Memoria Quatuor Coronatorum Mm.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-09",
+   "title": "In Dedicatione Basilicæ Lateranæ II cl.",
+   "refs": "2*",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Theodori, M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-10",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-11",
+   "title": "S. Martini, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Mennæ, Mart.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-12",
+   "title": "In Festivitate Omnium Sanctorum, O.P. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-13",
+   "title": "Dominica XXII post Pentecosten (Dominica XX post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Anniversarium Omnium Fratrum et Sororum Defunctorum O.P.",
+     "refs": "",
+     "anniv": true
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-14",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-15",
+   "title": "S. Alberti Magni, O.P., E. C. D. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-16",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-17",
+   "title": "S. Gregorii Thamaturgi, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-18",
+   "title": "In Dedicatione Basilicarum Ss. Petri et Pauli III cl.",
+   "refs": "2*",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-19",
+   "title": "S. Elizabeth, Vid. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-20",
+   "title": "Dominica Ultima post Pentecosten (vel post Octavam Trinitatis)",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-21",
+   "title": "In Præsentatione B. V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-22",
+   "title": "S. Cæciliæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-23",
+   "title": "S. Clementis I, P. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-24",
+   "title": "Ss. Ignatii Delgado et Soc., O.P., Martyrum in Tunquino III cl.",
+   "refs": "14*",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Ioannis a Cruce, C. D.",
+     "refs": "631",
+     "provincial": false
+    },
+    {
+     "title": "Memoria S. Chrysogoni, M.",
+     "refs": "631",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-25",
+   "title": "S. Catherinæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-26",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-27",
+   "title": "DOMINICA I ADVENTUS I Cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-28",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-29",
+   "title": "Memoria S. Saturnini, M.",
+   "refs": "321",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-11-30",
+   "title": "S. Andreæ, Ap. II cl.",
+   "refs": "323",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-01",
+   "title": "Memoria B. Ioannis de Vercellis, O.P., C.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-02",
+   "title": "S. Bibianæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-03",
+   "title": "S. Francisci Xavier, C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria B.V.M. in Sabbato",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-04",
+   "title": "DOMINICA II ADVENTUS I Cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-05",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-06",
+   "title": "S. Nicholai, E. C. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-07",
+   "title": "S. Ambrosii, E. C. D. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-08",
+   "title": "IN CONCEPTIONE IMMACULATÆ B. V. M. I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-09",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-10",
+   "title": "Votiva B.V.M. in Sabbato",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-11",
+   "title": "DOMINICA III ADVENTUS I Cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-12",
+   "title": "B.V.M. de Guadalupe, Patr. Americarum III cl. [II in Prov. Ss. Nominum]",
+   "refs": "57*",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-13",
+   "title": "Luciæ, V. M. III cl.",
+   "refs": "",
+   "class": "III",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-14",
+   "title": "Feriæ IV Quatuor Temporum Adventus II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-15",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-16",
+   "title": "Feriæ VI Quatuor Temporum Adventus II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-17",
+   "title": "Sabbati Quatuor Temporum Adventus II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-18",
+   "title": "DOMINICA IV ADVENTUS I Cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-19",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-20",
+   "title": "Memoria S. Dominici Sylensis, Abb.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-21",
+   "title": "S. Thomæ, Ap. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-22",
+   "title": "Memoria Patrocinii B. V. M.",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-23",
+   "title": "",
+   "refs": "",
+   "class": "",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-24",
+   "title": "VIGILIA NATIVITATIS D. N. IESU CHRISTI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-25",
+   "title": "NATIVITAS D. N. IESU CHRISTI I cl.",
+   "refs": "",
+   "class": "I",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [
+    {
+     "text": "In secunda Missa: Memoria S. Anastasiæ, M.",
+     "refs": ""
+    }
+   ],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-26",
+   "title": "S. Stephani Protomartyris II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Diei intra Oct. Nativiatis",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-27",
+   "title": "S. Ioannis, Evang. II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Diei intra Oct. Nativiatis",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-28",
+   "title": "Ss. Innocentium Martyrum II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria Diei intra Oct. Nativiatis",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-29",
+   "title": "Dies intra Octavam Nativitatis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Thomæ, E. M.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-30",
+   "title": "Dies intra Octavam Nativitatis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [],
+   "notes": [],
+   "gospel2": false
+  },
+  {
+   "date": "2011-12-31",
+   "title": "Dies intra Octavam Nativitatis II cl.",
+   "refs": "",
+   "class": "II",
+   "provincial": false,
+   "memoriae": [
+    {
+     "title": "Memoria S. Silvestris, P. C.",
+     "refs": "",
+     "provincial": false
+    }
+   ],
+   "notes": [],
+   "gospel2": false
+  }
+ ],
+ "particular": [
+  {
+   "place": "IN ARCHIDIOCESI ANCHORAGIENSIS",
+   "when": "Oct. 3",
+   "title": "S. TERESIÆ A IESU INFANTE, V. D., CO-PATRON. ARCHIDIOC. I cl.",
+   "refs": "635"
+  },
+  {
+   "place": "IN ARCHIDIOCESI ANCHORAGIENSIS",
+   "when": "Dominica I p. Epiphania",
+   "title": "S. FAMILIÆ, TIT. ECCL. CATH. I cl.",
+   "refs": "36"
+  },
+  {
+   "place": "IN ARCHIDIOCESI PORTLANDIÆ IN OREGON",
+   "when": "Dec. 8",
+   "title": "IN CONCEPTIONE IMMACULATA B.V.M., TIT. ECCL. CATH. I cl.",
+   "refs": "333"
+  },
+  {
+   "place": "IN ARCHIDIOCESI PORTLANDIÆ IN OREGON",
+   "when": "Apr. 5",
+   "title": "S. Iulianæ Cornelionensis, V. III cl.",
+   "refs": "31*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI PORTLANDIÆ IN OREGON",
+   "when": "Oct. 21",
+   "title": "Ss. Ursulæ et soc. V.M. III cl.",
+   "refs": "594"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Mar. 17",
+   "title": "S. PETRICII, E. C., PATRON. DIOC. I cl.",
+   "refs": "396"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Apr. 20",
+   "title": "S. Petri CanisiI, C.D., III cl.",
+   "refs": "20*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Apr. 27",
+   "title": "S. Thuribii de Mogroveio, E. C. III cl.",
+   "refs": "18*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Iul. 24",
+   "title": "S. Francisci Solano, C. III cl.",
+   "refs": "23*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Aug. 9",
+   "title": "S. Emydgii E.M. III cl.",
+   "refs": "6*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Aug. 15",
+   "title": "IN ASSUMPTIONE B.V.M., TIT. ECCL. CATH. I cl.",
+   "refs": "529"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Oct. 4",
+   "title": "S. FRANCISCI, C. CO-PATRON. DIOC. I cl.",
+   "refs": "580"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Oct. 5",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI S. FRANCISCI",
+   "when": "Dec. 12",
+   "title": "B.V.M. de Guadalupe, Patron. Second. Dioc. II cl.",
+   "refs": "1*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Feb. 5",
+   "title": "S. Philipi a Iesu, M. III cl.",
+   "refs": "9*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Mar. 17",
+   "title": "S. PETRICII, E. C., PATRON. DIOC. I cl.",
+   "refs": "396"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Apr. 27",
+   "title": "S. Thuribii de Mogroveio, E. C. III cl.",
+   "refs": "18*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Mai. 22",
+   "title": "S. Ritæ a Cassia, Matr. III cl.",
+   "refs": "36*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Mai. 23",
+   "title": "S. Ioanniis Baptistæ de Rossi, C. III cl.",
+   "refs": "22*-aliud"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Iul. 4",
+   "title": "In Commemoratione Omnium Ss. Summorum Pontificum III cl.",
+   "refs": "17*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Iul. 24",
+   "title": "S. Francisci Solano, C. III cl.",
+   "refs": "23*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Aug. 9",
+   "title": "S. Emydgii E.M. III cl.",
+   "refs": "6*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Aug. 13",
+   "title": "S. Ioannis Mariæ Vianney, C. III cl.",
+   "refs": "23*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Sep. 1",
+   "title": "S. VIVIANÆ V. M. PATRON. DIOC. I cl.",
+   "refs": "26*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Sep. 2",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Nov. 5",
+   "title": "Sacrarum Reliquiarum, III cl.                              (vide Miss. Rom.)",
+   "refs": ""
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Nov. 13",
+   "title": "S. Didaci C. III cl.",
+   "refs": "22*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI. SS. ANGELORUM:",
+   "when": "Dec. 12",
+   "title": "B.V.M. de Guadalupe, Patron. Second. Dioc. II cl.",
+   "refs": "1*"
+  },
+  {
+   "place": "IN ARCHIDIOCESI SEATTILENSIS",
+   "when": "Iul. 25",
+   "title": "S. IACOPI, AP., TIT. ECCL. CATH. I cl.",
+   "refs": "505"
+  },
+  {
+   "place": "IN ARCHIDIOCESI SEATTILENSIS",
+   "when": "Aug. 15",
+   "title": "IN ASSUMPTIONE B.V.M., PATRON. Archidiocesi I cl.",
+   "refs": "333"
+  },
+  {
+   "place": "IN ARCHIDIOCESI SEATTILENSIS",
+   "when": "Dec. 22",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN DIOCESI LACI SALITI",
+   "when": "Nov. 28",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN DIOCESI LACI SALITI",
+   "when": "Iul. 22",
+   "title": "S. MARIA MAGDALENÆ, TIT. ECCL. CATH. I cl.",
+   "refs": "502"
+  },
+  {
+   "place": "IN DIOCESI PHOENICIS",
+   "when": "Oct. 28",
+   "title": "SS. SIMONIS ET IUDÆ, APP., TIT. ECCL. CATH. I cl.",
+   "refs": ""
+  },
+  {
+   "place": "IN DIOCESI PHOENICIS",
+   "when": "Dec. 12",
+   "title": "B.V.M. DE GUADALUPE, PATRON. DIOC. II cl.",
+   "refs": "1*"
+  },
+  {
+   "place": "IN DIOCESI QUERCOPOLIS",
+   "when": "Ian. 29",
+   "title": "S. FRANCISCI SALESII, E. C. D., PATRON. DIOC. I cl.",
+   "refs": "368"
+  },
+  {
+   "place": "IN DIOCESI QUERCOPOLIS",
+   "when": "Sept. 25",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN DIOCESI S. IOSEPHI",
+   "when": "Mar. 19",
+   "title": "S. IOSEPHI, PATRON. DIOCESI ET TIT. ECCL. CATH. I cl.",
+   "refs": "398"
+  },
+  {
+   "place": "IN DIOCESI S. IOSEPHI",
+   "when": "Apr. 22",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN DIOCESI S. IOSEPHI",
+   "when": "Aug. 11",
+   "title": "S. Claræ, V. Patron. Second. Dioc. II cl.",
+   "refs": "525"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Mar. 17",
+   "title": "S. Petricii, E. C., Patron. Second. Dioc. II cl.",
+   "refs": "396"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Mar. 19",
+   "title": "S. IOSEPHI, CO-PATRON. DIOCESI I cl.",
+   "refs": "398"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Iun. 2",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Iul. 4",
+   "title": "B.V.M. DE REFUGIO, CO-PATRON. DIOCESI I cl.",
+   "refs": "1*"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Aug. 9",
+   "title": "S. Emydgii E.M. III cl.",
+   "refs": "6*"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Aug. 13",
+   "title": "S. Ioannis Mariæ Vianney, C. III cl.",
+   "refs": "23*"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Aug. 30",
+   "title": "S. ROSÆ A LIMA, O.P., V. PATRON. AMERICÆ MERIDIAN. I cl.",
+   "refs": "545"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Oct. 4",
+   "title": "S. FRANCISCI, C. CO-PATRON. DIOCESI I cl.",
+   "refs": "580"
+  },
+  {
+   "place": "IN DIOCESI S. DIDACI",
+   "when": "Nov. 13",
+   "title": "S. DIDACI, C. CO-PATRON. DIOCESI I cl.",
+   "refs": "22*"
+  },
+  {
+   "place": "IN DIOCESI SS. SACRAMENTI",
+   "when": "Mar. 17",
+   "title": "S. PETRICII, E. C., PATRON. DIOCESI I cl.                                           (396) Fer. IV p. Trinitatis: CORPORIS CHRISTI, TIT. ECCL. CATH.",
+   "refs": "259"
+  },
+  {
+   "place": "IN DIOCESI SS. SACRAMENTI",
+   "when": "Iun. 12",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN DIOCESI SS. SACRAMENTI",
+   "when": "Dec. 12",
+   "title": "B.V.M. de Guadalupe, Patron. Second. Dioc. II cl.",
+   "refs": "1*"
+  },
+  {
+   "place": "IN DIOCESI TUCSONENSIS",
+   "when": "Apr. 16",
+   "title": "IN DEDICATIONE ECCL. CATHEDRALIS I cl.",
+   "refs": "2*"
+  },
+  {
+   "place": "IN DIOCESI TUCSONENSIS",
+   "when": "Aug. 28",
+   "title": "ST. AUGUSTINI E. C. D, TIT. ECCL. CATH. I cl.",
+   "refs": "542"
+  },
+  {
+   "place": "IN DIOCESI TUCSONENSIS",
+   "when": "Nov. 3",
+   "title": "S. Martini de Porres, O.P., C. III cl.",
+   "refs": "616"
+  },
+  {
+   "place": "IN DIOCESI TUCSONENSIS",
+   "when": "Dec. 12",
+   "title": "B.V.M. de Guadalupe, Patron. Second. Dioc. II cl.                                      (1*) Nota: Festæ Sanctorum novorum Ord. Præd. qui canonizati post annum 1962 sunt additæ in hoc calendario cum grado III cl. (sicut æquipollentes memoriis obligatoriis in novo stylo). Item vide \"Tabella Dierum Liturgicorum Secunda Ordinem Præcedentiæ Distposta\" (Caput IX), AFSOP 35 (1961): 20-23.",
+   "refs": ""
+  }
+ ],
+ "beati": [],
+ "sigla": {}
+}

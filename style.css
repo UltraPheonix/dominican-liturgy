@@ -617,3 +617,13 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
   font-family: var(--caps); font-size: .95rem; letter-spacing: .06em; text-decoration: none; }
 .site-foot .support-btn.alt { background: none; color: var(--rubric); }
 .site-foot .support-btn:hover { filter: brightness(1.1); }
+
+/* the 1960 calendar: the Ordo of the year, notes, and the switches where the Ordos and the rubrics disagree */
+.sh-hint { font-size: 13px; color: var(--muted); margin: 6px 0 8px; line-height: 1.35; }
+#segCal { margin-top: 2px; }
+.day-alts .c60 { flex-basis: 100%; display: flex; flex-direction: column; gap: 4px; margin-top: 4px; }
+.day-alts .c60-ordo { margin: 0; font-size: 13px; color: var(--muted); font-style: italic; }
+.day-alts .c60-note { margin: 0; font-size: 13px; color: var(--rubric); }
+.day-alts .c60-sw { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 13px; }
+.day-alts .c60-sw span { font-family: var(--caps); letter-spacing: .06em; font-size: 12px; }
+.day-alts .c60-sw select { font: inherit; font-size: 13px; max-width: 100%; }

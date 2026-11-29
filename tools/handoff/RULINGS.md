@@ -94,3 +94,10 @@
 - **Holy Saturday Sanctus (Joseph):** Sanctus I, by the first-class rule, is correct.
 
 - **Standing instruction (Joseph, 27 Nov):** whenever a corrected text can easily be set to chant (Collects, Introits and the like), set it straight away; no need to ask.
+
+## 1960 calendar (29 Nov 2026)
+- A switch for the 1960 calendar, with the rubrics of the 1960 Dominican code (M65, Rubricae generales) for Gloria, Creed,
+  Preface, colour and number of prayers; the yearly Ordo (C26 etc.) for all it says; other years computed.
+- Province selector; newer saints take the Common the Ordo cites; Holy Week in the 1939 rite with a note.
+- Purification on a Sunday: follow the Ordo of 2020 (the feast, with a Memoria of the Sunday), not 2025.
+- St Frances Cabrini: the Ordo's M39 p. 26* (Virgin-Martyr Common, Loquebar) kept for now; question asked.

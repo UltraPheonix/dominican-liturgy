@@ -34,6 +34,11 @@
 <div id="dateResults" class="alts"></div>
 <div id="cal" class="sh-cal"></div>
   </section>
+  <section class="sh-sec"><h3>Calendar</h3>
+<div class="seg seg-sm" id="segCal" role="radiogroup" aria-label="Calendar"><button type="button" role="radio" data-v="">1939</button><button type="button" role="radio" data-v="1960">1960</button></div>
+<p class="sh-hint" id="calHint">The Missal of 1939 and its calendar.</p>
+<div class="field" id="provField" hidden><label for="selProv">Province</label><select id="selProv"></select></div>
+  </section>
   <section class="sh-sec"><h3>Chants</h3>
 <div class="field"><label for="selSeason">Season</label>
             <select id="selSeason">
@@ -109,6 +114,8 @@
   <script src="js/psalm.js"></script>
   <script src="js/mtones.js"></script>
   <script src="js/mrank.js"></script>
+  <script src="data/kalendar60.js"></script>
+  <script src="js/mrank60.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

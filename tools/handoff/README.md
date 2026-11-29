@@ -1,3 +1,12 @@
+# >>> 1960 CALENDAR (29 Nov 2026, Joseph: "add a switcher in to the 1960 calendar ... Use the ordo I send") <<<
+- Built: tools/cal60 (Ordos C11, C18-C27 -> years/*.json -> kal60.json -> data/kalendar60.js), js/mrank60.js (engine, R. = M65
+  Rubricae generales O.P. numbers), app.js hooks (cal60(), prescribed60, rubrics60, preface60, drawCal60Notes), Options ->
+  Calendar. Rulings in RULINGS.md (1960 section). Test: node tools/cal60/test60.js (matches the Ordos but ~20 test artefacts).
+- Raw sources outside the repo: /home/claude/dl/cal/C*.pdf/.txt (pdftotext -layout), /home/claude/dl/m65/M65.pdf (815 MB scan).
+- Open: Masses EpiDom1 / PentDom1 (M65 pp. 27, 199), Commons M39 1* and 36*; Cabrini common question; Corpus Christi preface
+  (kept the Missal's, Nativity); R. 423 votive prayer; Pro Papa/Episcopo and Pro Fidei Propagatione as prayers; diocesan
+  propers (parsed into years/*.json "particular", unused).
+
 # >>> START HERE (state at 27 Nov 2026, ~23:10, Joseph out of credits; coordinator session of 21:36) <<<
 
 Live: v242+ (see git log). Read tools/handoff/RULINGS.md first: Joseph gave ~25 new rulings tonight (top sections).

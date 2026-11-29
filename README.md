@@ -63,6 +63,18 @@ Each Mass records how its chants were found (`conf`), and the site shows this as
 - Rubrics printed inside a reading ("Hic genuflectitur") are not yet all marked; the English of some prayers is still
   being checked against the St Dominic Missal (1959).
 
+## The 1960 calendar
+
+Options → Calendar → **1960** switches the site to the Order's calendar reformed after the code of rubrics of 1960
+(`js/mrank60.js`, `data/kalendar60.js`; link parameters `cal=1960`, `prov=`, `pr=`). The Kalendarium and the yearly Ordos
+(media.churchmusicassociation.org/dominican, C11 and C18–C27) are read by `tools/cal60/` (parse.py → kal60.py → keys60.py →
+build_js.py); the rules are the Rubricae generales of the Missale O.P. 1965 (`tools/cal60/m65_rubricae_ocr.txt`), cited
+"R. n". In the years with a printed Ordo the Ordo decides the Office and the Memoriae; where the Ordos and the rubrics disagree
+with no clear answer the page offers a switch under the date. Test: `node tools/cal60/test60.js [year]` (against the Ordos).
+A province adds its Blesseds (the Ordo's Elencus Beatorum) or, for S.F.A.S., the bracketed US feasts. Holy Week stays in the
+1939 rite. Not yet on the site: the Masses "Dominica I post Epiphaniam" and "Dominica I post Pentecosten" (ferias after the
+Holy Family and after Trinity), the Common of Our Lady and the Common nec virginis nec martyris (M39 pp. 1*, 36*).
+
 ## Credits and licence
 
 - The code is released into the public domain (see `LICENSE`), as jgabc is.
