@@ -8,7 +8,7 @@ port = sys.argv[3] if len(sys.argv) > 3 else '8768'
 with sync_playwright() as p:
     br = p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox']); pg = br.new_page(); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)))
-    pg.goto('http://localhost:%s/index.html?t=1' % port); pg.wait_for_timeout(3000)
+    pg.goto('http://localhost:%s/index.html?t=1#Adv1&cal=1939' % port)   # the 1939 calendar (the Ordo of 1944); pg.wait_for_timeout(3000)
     d = a; out = []
     while d <= b:
         errs.clear()

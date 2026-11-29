@@ -5,6 +5,8 @@ PORT = os.environ.get("PORT", "8768")
 KEYS = ['Adv1','Dec25_3','Epi','Quad1w','Quad4w','Pasc0','Pent0','CorpusChristi','Pent3','S0804','S1004','S1102','C114s','C82s']
 FORMS = ['low','sung','solemn','conv']
 CASES = [(k,f,rub,x) for k in KEYS for f in FORMS for rub in ['', 'full'] for x in ([''] if not rub else ['', '&sac=tab&prel=bp', '&sac=exp&prel=pope&serv=one'])]
+# both calendars (1960 is the default since 29 Nov. 2026): every other case in 1939
+CASES = [(k, f, rub, x + ('&cal=1939' if i % 2 else '')) for i, (k, f, rub, x) in enumerate(CASES)]
 JS = """()=>{const rs=[...document.querySelectorAll('#mass .o-rub')].map(e=>(e.querySelector('summary')||e).textContent.trim());
  const dup=rs.filter((t,i)=>rs.indexOf(t)!==i);
  const heads=[...document.querySelectorAll('#mass .part-head h2')].map(e=>e.textContent);

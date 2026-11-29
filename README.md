@@ -65,7 +65,7 @@ Each Mass records how its chants were found (`conf`), and the site shows this as
 
 ## The 1960 calendar
 
-Options → Calendar → **1960** switches the site to the Order's calendar reformed after the code of rubrics of 1960
+The site opens in the **1960** calendar (Options → Calendar → 1939 switches back; Joseph, 29 Nov 2026): the Order's calendar reformed after the code of rubrics of 1960
 (`js/mrank60.js`, `data/kalendar60.js`; link parameters `cal=1960`, `prov=`, `pr=`). The Kalendarium and the yearly Ordos
 (media.churchmusicassociation.org/dominican, C11 and C18–C27) are read by `tools/cal60/` (parse.py → kal60.py → keys60.py →
 build_js.py); the rules are the Rubricae generales of the Missale O.P. 1965 (`tools/cal60/m65_rubricae_ocr.txt`), cited
