@@ -1,0 +1,116 @@
+diff --git a/js/app.js b/js/app.js
+index 3adc452..536de74 100644
+--- a/js/app.js
++++ b/js/app.js
+@@ -992,6 +992,10 @@
+ 
+   // readings that change with the season within one Mass
+   function seasonalReadings(key, d) {
++    // a Mass whose rubric gives other readings in Paschaltide (S0529b, S0602b: "Sancti tui" p. 15* in Paschaltide, "Salus
++    // autem" p. 13* outside it; Joseph 27 Nov.): masses.js season.pasch.readings, with their printed text
++    var sp = d && D.masses[key] && D.masses[key].season && D.masses[key].season.pasch;
++    if (sp && sp.readings) { var fE0 = diffDays(d, easter(d.getFullYear())); if (fE0 >= 0 && fE0 <= 55) return sp.readings; }
+     if (key !== 'C79s' || !d) return null;
+     var md = (d.getMonth() + 1) * 100 + d.getDate(), fE = diffDays(d, easter(d.getFullYear()));
+     if (md >= 1225 || md <= 202) return [{type: 'Epistle', ref: 'Ad Titum 3: 4-7'}, {type: 'Gospel', ref: 'Lucas 2: 15-19'}];
+@@ -1081,7 +1085,11 @@
+     // a chant the Missal prints that is not yet typeset: its words, with a note (never a guessed melody)
+     var pend = function (p) { if (m.pending && m.pending[p] && !(parts[p] || []).length) q.push({t: 'pending', p: p, x: m.pending[p]}); };
+     pend('in');
+-    ch('in');
++    // an Introit printed with the saint's name (Gaudeamus … sub honore beatae Agnetis): the Missal's words, unnotated, where no
++    // Dominican book prints the melody with that name (Joseph 27 Nov.: never adapt a melody ourselves)
++    var inT = (parts['in'] || [])[0] && parts['in'][0].m39text;
++    if (inT) q.push({t: 'pending', p: 'in', x: {inc: inT.split(/[,:;.]/)[0], la: inT, note: 'No Dominican book prints this Introit\'s melody with the saint\'s name; the words are as printed in the Missale O.P. (1939).'}});
++    else ch('in');
+     if (!m.prophecies) { ord('ky'); ord('gl'); od('collect'); orat('or'); od('collectEnd'); }
+     var gr = (parts.gr || []).length, tr = (parts.tr || []).length;
+     if (m.prophecies) {
+@@ -1271,7 +1279,7 @@
+       else if (it.t === 'hwtext') main.appendChild(drawHwText(it.s, it.n));
+       else if (it.t === 'pending') main.appendChild(el('section', {class: 'part pending', 'data-part': it.p}, [
+         el('h3', {class: 'pend-h'}, [PART_NAME[it.p], ' ', el('i', {text: it.x.inc})]),
+-        el('p', {class: 'hint rubric', text: 'The chant of this ' + ({'in': 'Introit', gr: 'Gradual', al: 'Alleluia', tr: 'Tract', of: 'Offertory', co: 'Communion'}[it.p] || 'part') + ' is not yet typeset on this site; the words are from the Missale O.P. (1939), p. ' + it.x.pg + '.'}),
++        el('p', {class: 'hint rubric', text: it.x.note || ('The chant of this ' + ({'in': 'Introit', gr: 'Gradual', al: 'Alleluia', tr: 'Tract', of: 'Offertory', co: 'Communion'}[it.p] || 'part') + ' is not yet typeset on this site; the words are from the Missale O.P. (1939), p. ' + it.x.pg + '.')}),
+         el('p', {class: 'pend-la', lang: 'la', text: it.x.la}),
+         it.x.en ? el('p', {class: 'pend-en m-tr', lang: 'en', text: it.x.en}) : null]));
+       else if (it.t === 'hwnote') main.appendChild(el('p', {class: 'hint rubric', text: 'This day of Holy Week is still being transcribed from the Missale O.P. (1939); its chants follow.'}));
+@@ -1905,22 +1913,26 @@
+     } else if (it.k === 'sp') box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: 'Orémus. ℣. Humiliáte cápita vestra Deo.'}), el('p', {class: 'en-text', lang: 'en', text: 'Let us pray. ℣. Bow down your heads before God.'})]));
+     // at a Sung or Solemn Mass the Collect, Postcommunion and Prayer over the People are sung in the tone of the
+     // prayers (tonePrayer; Orémus is sung just before); the Secret is said in a low voice
++    // the source of the English ("AI translation", "After the St Dominic Missal (1959)"): ORATIONS[key].en_src {or|se|pc}
++    var es = ((window.ORATIONS && ORATIONS[state.key]) || {}).en_src, tag = es && (typeof es === 'string' ? es : es[it.k]);
++    var srcEl = function () { return tag === 'ai' ? el('span', {class: 'tr-src tr-ai', text: 'AI translation'}) : (tag === 'dm' ? el('span', {class: 'tr-src', text: 'After the St Dominic Missal (1959)'}) : null); };
++    var enP = function (cls, text) { var p = el('p', {class: cls, lang: 'en', text: text}), t = srcEl(); if (t) { p.appendChild(document.createTextNode(' ')); p.appendChild(t); } return p; };
+     var og = null;
+     if (isSung() && it.k !== 'se') og = tonePrayer(it.x[0], false);
+     if (og) {
+       box.appendChild(gabcBox(og));
+       var amen = og.indexOf('A(g)men') >= 0;
+-      box.appendChild(el('p', {class: 'en-text tone-en', lang: 'en', text: it.x[1] + (amen ? ' ℟. Amen.' : '')}));
++      box.appendChild(enP('en-text tone-en', it.x[1] + (amen ? ' ℟. Amen.' : '')));
+       if (!amen) box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'o-mark', text: '℟. '}), 'Amen.'])]));
+       return box;
+     }
+     if (it.k === 'se' && isSung() && !it.more) {
+       // said in a low voice as far as "Deus"; "Per omnia saecula saeculorum" is sung aloud at the beginning of the Preface
+       var sl = it.x[0].replace(/,?\s*per ómnia sǽcula sæculórum\.?\s*$/i, ','), se = it.x[1].replace(/,?\s*world without end\.?\s*$/i, ',');
+-      box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: sl}), el('p', {class: 'en-text', lang: 'en', text: se}), ]));
++      box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: sl}), enP('en-text', se)]));
+       return box;
+     }
+-    box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: it.x[0]}), el('p', {class: 'en-text', lang: 'en', text: it.x[1]})]));
++    box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: it.x[0]}), enP('en-text', it.x[1])]));
+     box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'o-mark', text: '℟. '}), 'Amen.'])]));
+     return box;
+   }
+@@ -2141,7 +2153,7 @@
+     var M = window.READINGS33 && READINGS33[key]; rs = rs || [];
+     if (!M) return rs;
+     var g = function (r) { return r.type === 'Gospel'; }, ng = function (r) { return !g(r); };
+-    var pick = function (a) { return {type: a.type, ref: a.ref, title: a.title, title_en: a.title_en, la: a.la, en: a.en, p33: a.p33}; };
++    var pick = function (a) { return {type: a.type, ref: a.ref, title: a.title, title_en: a.title_en, la: a.la, en: a.en, p33: a.p33, en_src: a.en_src, src: a.src}; };
+     var pre = M.filter(ng).length ? M.filter(ng).map(pick) : rs.filter(ng);
+     var gos = M.filter(g).length ? M.filter(g).map(pick) : rs.filter(g);
+     return pre.concat(gos);
+@@ -2171,6 +2183,14 @@
+     while ((m = RUB_IN.exec(t || ''))) { if (m.index > last) out.push(document.createTextNode(t.slice(last, m.index))); out.push(el('span', {class: 'r-rub', text: m[1]})); out.push(document.createTextNode(' ')); last = RUB_IN.lastIndex; }
+     out.push(document.createTextNode((t || '').slice(last))); return out;
+   }
++  // the source of a reading's English when it is not the Douay-Rheims: en_src "ai" (translated from the Missal's Latin), or
++  // a src note naming AI-translated words (where the Missal's Latin departs from the Vulgate)
++  function readingSrc(r) {
++    if (r.en_src === 'ai') return el('span', {class: 'tr-src tr-ai', text: 'AI translation'});
++    if (r.en_src === 'dm') return el('span', {class: 'tr-src', text: 'After the St Dominic Missal (1959)'});
++    if (/AI translation/i.test(r.src || '')) return el('span', {class: 'tr-src tr-ai', text: 'Partly AI translation (where the Missal departs from the Vulgate)'});
++    return null;
++  }
+   function drawReading(r, pro) {
+     var la = el('p', {class: 'la'}), en = el('p', {class: 'en-text'});
+     var box = el('section', {class: 'reading', 'data-part': 'reading'}, [
+@@ -2183,7 +2203,7 @@
+         box.querySelector('.r-cols').remove();
+         if (tg) box.appendChild(gabcBox(tg));
+         box.appendChild(gabcBox(rg));
+-        box.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'r-title', text: gos ? '' : (r.title_en || '')}), rubPlain(r.en || '')]));
++        box.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'r-title', text: gos ? '' : (r.title_en || '')}), rubPlain(r.en || '')].concat(readingSrc(r) ? [' ', readingSrc(r)] : [])));
+         return box;
+       }
+     }
+@@ -2191,6 +2211,7 @@
+       // the title heads each column (Latin over the Latin, English over the English); the source goes on the reference line
+       la.appendChild(el('span', {class: 'r-title', text: r.title || ''})); rubNodes(r.la).forEach(function (n) { la.appendChild(n); });
+       en.appendChild(el('span', {class: 'r-title', text: r.title_en || ''})); rubNodes(r.en || '').forEach(function (n) { en.appendChild(n); });
++      var rsrc = readingSrc(r); if (rsrc) { en.appendChild(document.createTextNode(' ')); en.appendChild(rsrc); }
+       return box;
+     }
+     readingText('la', r.ref).then(function (t) { la.textContent = psTitle(t); }, function () { la.textContent = ''; });
+@@ -2479,6 +2500,7 @@
+         return;
+       }
+       if (it.t === 'chant') { if (it.c.id) chantSec(it.p, it.c); }
++      else if (it.t === 'pending') { var po = sec(PART_NAME[it.p], PART_EN_FULL[it.p], ''); po.la.textContent = it.x.la; po.en.textContent = it.x.en || ''; }
+       else if (it.t === 'read') readSec(it.r);
+       else if (it.t === 'pref') {
+         var pn = prefaceOf(state.key, state.date);
