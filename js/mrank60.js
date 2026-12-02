@@ -439,9 +439,22 @@
     // the Order's Anniversaries (R. 262): the conventual Mass of the Anniversary
     p.memoriae.concat([]).forEach(function () {});
     var od = ORDO[String(d.getFullYear())], line = od ? od[mmdd(d)] : null;
-    var ann = line ? [] : (DAYS[mmdd(d)] || []).filter(function (r) { return /^Anniversarium/.test(r[0]) && r[1] === ''; });
+    // the three Anniversaries of the Order (6 Feb., 6 Jul., 5 Sept.) are Masses for the dead of the III class (R. 382), barred on
+    // days of the I and II class and then moved to the nearest day not so barred (R. 380, 383); in a year we have the Ordo of,
+    // it says where they fall
+    var ann = [];
     if (line) line[2].forEach(function (m) { if (/^\[?\s*Anniversarium/.test(m)) ann.push([m.replace(/^\[?\s*/, '').replace(/\]$/, '')]); });
+    else ['0206', '0706', '0905'].forEach(function (a) {
+      var on = new Date(d.getFullYear(), +a.slice(0, 2) - 1, +a.slice(2)), k = 0;
+      while (k < 21 && CLS[compute0(on).cls] <= 2) { on = addDays(on, 1); k++; }
+      if (iso(on) !== iso(d)) return;
+      (DAYS[a] || []).forEach(function (r) { if (/^Anniversarium/.test(r[0]) && r[1] === '') ann.push([r[0] + (a !== mmdd(d) ? ' (from ' + a.slice(2) + '/' + a.slice(0, 2) + ', R. 383)' : '')]); });
+    });
     ann.forEach(function (r) { if (has('S1113')) add('S1113', 'The conventual Mass of the Anniversary (R. 262)', {anniv: true, title: r[0]}); });
+    // the weekly conventual Mass for the dead (R. 260): on the first IV class feria of the week, outside Christmastide and
+    // Paschaltide (in a week without one, the conventual Mass of a day the Superior chooses is applied for the dead)
+    if (!ann.length && has('C114s') && win.kind === 'temporal' && t.cls === 'IV' && !bvm && iso(d) === weekRequiem(d))
+      add('C114s', 'The conventual Mass for the dead (R. 260: the first IV class feria of the week)');
     // ---- prayers said under one conclusion with the prayer of the Mass (R. 406-408): for the Pope on the anniversary of his
     // inauguration (R. 411; Leo XIV, 18 May 2025), for the Bishop on the anniversary of his installation (R. 411, the diocese's
     // calendar), "Pro Fidei propagatione" on the penultimate Sunday of October (R. 415); not on the days nn. 1, 2, 3 and 8 of the
@@ -474,6 +487,17 @@
     return {date: iso(d), temporal: {key: t.key, keys: t.keys, kind: t.kind, season: t.season, pv: t.prec, cls: t.cls, label: t.label},
             office: office, masses: masses, win: winKey, commems: commems, notes: notes, twoMasses: false, resumed: null, ordo: ordo,
             calendar: 1960, followedOrdo: followed, unica: unica};
+  }
+  // the first IV class feria of the week (Sunday to Saturday), outside Christmastide (25 Dec.-13 Jan.) and Paschaltide
+  function weekRequiem(d) {
+    var ws = addDays(d, -d.getDay()), E;
+    for (var j = 1; j < 7; j++) {
+      var z = addDays(ws, j), md = mmdd(z), f = diffDays(z, easter(z.getFullYear()));
+      if (md >= '1225' || md <= '0113' || (f >= 0 && f <= 56)) continue;
+      var p = yearPlan(z.getFullYear())[iso(z)];
+      if (p.win.kind === 'temporal' && p.t.cls === 'IV' && !(z.getDay() === 6)) return iso(z);
+    }
+    return null;
   }
   function compute0(dd) { var p = yearPlan(dd.getFullYear())[iso(dd)]; return {prec: p.win.prec, cls: p.win.cls}; }
   // the day as reckoned, and the switches that change it: each disputed point is tried the other way, and offered only if it
