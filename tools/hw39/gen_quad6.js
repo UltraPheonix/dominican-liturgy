@@ -75,6 +75,24 @@ function clean(s) {
   if (/[{}^]/.test(s)) throw new Error('markup left: ' + s.slice(0, 80));
   return s.trim();
 }
+
+// Joseph's ruling (RULINGS.md, "Chant: which book's pointing"): where a Dominican book prints a text pointed for
+// singing, follow that book's pointing and keep the Missal's words. bookPoint() keeps each Missal word (its spelling,
+// accents, capitals) and gives it the punctuation that follows the same word in the book; the two word lists must be
+// the same words (accents, case, j/i aside), or it stops.
+function nrm(w) { return w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/j/g, 'i').replace(/æ/g, 'ae').replace(/œ/g, 'oe'); }
+function wordsP(t) { const r = []; t.replace(/([A-Za-zÀ-ÿæœǽÆŒǼ]+)([^A-Za-zÀ-ÿæœǽÆŒǼ]*)/g, (m, w, p) => { r.push([w, p.replace(/[^.,;:?!‡]/g, '')]); }); return r; }
+function bookPoint(missal, book) {
+  const a = wordsP(missal), b = wordsP(book);
+  const bad = [];
+  if (a.length !== b.length) bad.push('word count ' + a.length + ' / ' + b.length);
+  for (let i = 0; i < Math.min(a.length, b.length); i++) if (nrm(a[i][0]) !== nrm(b[i][0])) { bad.push(i + ': ' + a[i][0] + ' / ' + b[i][0]); break; }
+  if (bad.length) throw new Error('bookPoint: the Missal and the book differ: ' + bad.join('; '));
+  return a.map((x, i) => x[0] + b[i][1].replace(/‡/g, ' ‡')).join(' ').replace(/\s+/g, ' ').trim();
+}
+// Proc. pp. 23-24 (pdf 39-40), Cum appropinquásset as the book prints it for singing (read on the 300 dpi scan,
+// 2 Dec 2026). Its words are the Missal's; its pointing differs (e.g. "dicens eis. Ite", "Sólvite : et").
+const PROC_PALM_GOSPEL = 'In illo témpore : Cum appropinquásset Jesus Jerosólymis, et venísset Béthphage ad montem Olivéti : tunc misit duos discípulos, dicens eis. Ite in castéllum, quod contra vos est : et statim inveniétis ásinam alligátam, et pullum cum ea. Sólvite : et addúcite mihi. Et si quis vobis áliquid díxerit : dícite quia Dóminus his opus habet, et conféstim dimíttet eos. Hoc autem totum factum est : ut adimplerétur quod dictum est per Prophétam dicéntem. Dícite fíliæ Sion. Ecce Rex tuus venit tibi mansuétus : sedens super ásinam et pullum fílium subjugális. Eúntes autem discípuli : fecérunt sicut præcépit illis Jesus. Et adduxérunt ásinam et pullum : et imposuérunt super eos vestiménta sua, et eum désuper sedére fecérunt. Plúrima autem turba : stravérunt vestiménta sua in via. Alii autem cædébant ramos de arbóribus : et sternébant in via. Turbæ autem quæ præcedébant et quæ sequebántur : clamábant dicéntes. Hosánna Fílio David : benedíctus qui venit in nómine Dómini.';
 const toI = g => g.replace(/j/g, 'i').replace(/J/g, 'I');
 
 // ---------------------------------------------------------------------------------------------- the items
@@ -87,9 +105,9 @@ const DAYS = {
       what: 'Benedictio ramorum: Omnípotens sempitérne Redémptor', page: 'pp. 137-138',
       rubric: 'Missale p. 137: "Prior ... ramos arborum ... benedicat eo modo, quo dicuntur Orationes ad Horas." Proc. p. 20: "benedicat eo tono, quo dicuntur Orationes ad Horas"; Proc. pp. 20-21 print this prayer pointed for the tone (the flexa sign where the Missal has a semicolon, and at voluísti ‡ where it has a full stop), ending "per ómnia sǽcula sæculórum ‡. ℟. Amen."',
       label: 'Omnípotens sempitérne Redémptor · in the tone of the Orations at the Hours (Processionarium O.P. 1913, pp. 20-21, 407-408)'},
-    {n: 2, file: 'Quad6', find: /^T: \^IN illo témpore : Cum appropinquásset/, tone: 'VI', opts: {},
+    {n: 2, file: 'Quad6', find: /^T: \^IN illo témpore : Cum appropinquásset/, tone: 'VI', opts: {}, bookText: PROC_PALM_GOSPEL,
       what: 'Evangelium Cum appropinquásset (Matth. 21), the body (Dóminus vobíscum and Sequéntia: op13-palm-evangelium-dv, Proc. p. 23)', page: 'p. 139',
-      rubric: 'Missale p. 139: "Distributis ramis, Diaconus, benedictione accepta a Priore, legat Evangelium Cum appropinquásset in loco, ubi profestis diebus Evangelium consuevit legi"; Proc. pp. 22-23: "Diaconus, benedictione accepta, cantet Evangelium Cum appropinquásset. in loco ubi profestis diebus Evangelium cantari consuevit."',
+      rubric: 'Missale p. 139: "Distributis ramis, Diaconus, benedictione accepta a Priore, legat Evangelium Cum appropinquásset in loco, ubi profestis diebus Evangelium consuevit legi"; Proc. pp. 22-23: "Diaconus, benedictione accepta, cantet Evangelium Cum appropinquásset. in loco ubi profestis diebus Evangelium cantari consuevit." The words are the Missal\'s, the pointing (colons and full stops, which place the mediations and verse ends) is that of Proc. pp. 23-24, which prints the Gospel for singing (Joseph\'s ruling, 27 Nov 2026).',
       label: 'In illo témpore: Cum appropinquásset · in the Gospel tone (Processionarium O.P. 1913, pp. 23-24, 424-430)'},
     {n: 3, file: 'Quad6_proc', find: /^T: \^OMNIPOTENS sempitérne Deus, qui humáno/, before: /^T: Orémus\.$/, tone: 'III', opts: {dv: false, oremus: true, pointing: 'book'},
       what: 'Oratio at the end of the procession: Orémus. Omnípotens sempitérne Deus, qui humáno géneri', page: 'p. 141 (Proc. p. 33)',
@@ -103,9 +121,13 @@ const DAYS = {
       what: 'Epistola Phil. 2, with its title', page: 'pp. 139-140',
       rubric: 'Proc. p. 414, V: "Modus legendi Epistolam in his quæ infra ponuntur et in similibus" (the example begins "Léctio Epístolæ beáti Pauli apóstoli :"). The Missal\'s rubric inside the text ("Hic genuflectitur") is not sung.',
       label: 'Léctio Epístolæ beáti Pauli Apóstoli ad Philippénses · in the Epistle tone (Processionarium O.P. 1913, pp. 414-420)'},
+    {n: 'pc-dv', file: 'Quad6', kind: 'dv', afterLabel: /^L: Postcommunio$/, tone: 'II', opts: {dv: true, oremus: true},
+      what: 'Dóminus vobíscum. Orémus. before the Postcommunion (hidden by js/app.js when the Order of Mass is shown)', page: 'p. 146',
+      rubric: 'Joseph\'s ruling (27 Nov 2026): each Holy Week Postcommunion carries its own sung Dóminus vobíscum and Orémus. Proc. pp. 404-405: "Ante Orationem: Dóminus vobíscum ... Orémus" (tone II, "Orationes ad Vesperas, Laudes et Missam").',
+      label: 'Dóminus vobíscum · Orémus (Processionarium O.P. 1913, pp. 404-405)'},
     {n: 6, file: 'Quad6', find: /^T: \^PER hujus, Dómine, operatiónem/, tone: 'II', opts: {dv: false, oremus: false},
-      what: 'Missa: Postcommunio (Dóminus vobíscum and Orémus are sung in the Order of Mass, X: post)', page: 'p. 146',
-      rubric: 'Proc. p. 404, II: "Modus cantandi Orationes ad Vesperas, Laudes et Missam". One Postcommunion only (the Collect: "Hæc Oratio sola dicatur").',
+      what: 'Missa: Postcommunio (its Dóminus vobíscum and Orémus: op-hw-quad6-pc-dv)', page: 'p. 146',
+      rubric: 'Proc. p. 404, II: "Modus cantandi Orationes ad Vesperas, Laudes et Missam". One Postcommunion only (the Collect: "Hæc Oratio sola dicatur"). Its Dóminus vobíscum and Orémus: op-hw-quad6-pc-dv.',
       label: 'Postcommunio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)'}
   ]},
   quad6m: {name: 'Feria II Hebdomadæ Sanctæ', items: [
@@ -132,8 +154,12 @@ const DAYS = {
       what: 'Evangelium Joann. 12, with Dóminus vobíscum and Sequéntia', page: 'p. 147',
       rubric: 'Proc. p. 424, VI: "Modus legendi Evangelium in his quæ infra ponuntur et in similibus"; Initia: "Dóminus vobíscum ... Sequéntia sancti Evangélii ... ℟. Glória tibi, Dómine."',
       label: 'Dóminus vobíscum · Sequéntia sancti Evangélii secúndum Joánnem · in the Gospel tone (Processionarium O.P. 1913, pp. 424-430)'},
+    {n: 'pc-dv', file: 'Quad6m', kind: 'dv', afterLabel: /^L: Postcommunio$/, tone: 'II', opts: {dv: true, oremus: true},
+      what: 'Dóminus vobíscum. Orémus. before the Postcommunion (hidden by js/app.js when the Order of Mass is shown)', page: 'p. 148',
+      rubric: 'Joseph\'s ruling (27 Nov 2026): each Holy Week Postcommunion carries its own sung Dóminus vobíscum and Orémus. Proc. pp. 404-405: "Ante Orationem: Dóminus vobíscum ... Orémus" (tone II, "Orationes ad Vesperas, Laudes et Missam").',
+      label: 'Dóminus vobíscum · Orémus (Processionarium O.P. 1913, pp. 404-405)'},
     {n: 7, file: 'Quad6m', find: /^T: \^PRǼBEANT nobis, Dómine/, tone: 'II', opts: {dv: false, oremus: false},
-      what: 'Postcommunio (Dóminus vobíscum and Orémus: Order of Mass, X: post)', page: 'p. 148',
+      what: 'Postcommunio (its Dóminus vobíscum and Orémus: op-hw-quad6m-pc-dv)', page: 'p. 148',
       rubric: 'Proc. p. 404, II; first of three: with its conclusion (Rubr. gen. XI.1, p. 52).',
       label: 'Postcommunio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)'},
     {n: 8, file: 'lent_pc', find: /^T: \^DIVINA libántes mystéria/, tone: 'II', opts: {dv: false, oremus: true, amen: false}, conc: 'drop',
@@ -156,14 +182,20 @@ const DAYS = {
     {n: 0, file: 'Quad6t', kind: 'existing', id: 'op-hw-quad6m-1', before: /^G: op-m39-flectamus/,
       what: 'Dóminus vobíscum. Orémus. (the Monday file op-hw-quad6m-1)', page: 'p. 148', label: 'Dóminus vobíscum · Orémus (Processionarium O.P. 1913, pp. 404-405)'},
     {n: 1, file: 'Quad6t', find: /^T: \^OMNIPOTENS sempitérne Deus : da nobis/, tone: 'II', opts: {dv: false, oremus: false},
+      // the scan (M39 p. 148, pdf 108) prints "OMNIPOTENS sempitérne Deus da nobis", no colon: the .src colon is not sung
+      fix: [['Omnípotens sempitérne Deus : da nobis', 'Omnípotens sempitérne Deus da nobis']],
       what: 'Oratio (Collect)', page: 'p. 148', rubric: 'Proc. p. 404, II; first of three prayers (Rubr. gen. XI.1, p. 52).',
       label: 'Oratio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)'},
     {n: 2, file: 'Quad6t', find: /^T: \^IN diébus illis : Dixit Jeremías/, title: /^T: \{L\}éctio Jeremíæ Prophétæ/, tone: 'V', opts: {},
       what: 'Lectio Jer. 11 in the place of the Epistle, with its title', page: 'pp. 148-149',
       rubric: 'In the place of the Epistle: Proc. p. 414, V (hw_tones.md §4).',
       label: 'Léctio Jeremíæ Prophétæ · in the Epistle tone (Processionarium O.P. 1913, pp. 414-420)'},
+    {n: 'pc-dv', file: 'Quad6t', kind: 'dv', afterLabel: /^L: Postcommunio$/, tone: 'II', opts: {dv: true, oremus: true},
+      what: 'Dóminus vobíscum. Orémus. before the Postcommunion (hidden by js/app.js when the Order of Mass is shown)', page: 'p. 153',
+      rubric: 'Joseph\'s ruling (27 Nov 2026): each Holy Week Postcommunion carries its own sung Dóminus vobíscum and Orémus. Proc. pp. 404-405: "Ante Orationem: Dóminus vobíscum ... Orémus" (tone II, "Orationes ad Vesperas, Laudes et Missam").',
+      label: 'Dóminus vobíscum · Orémus (Processionarium O.P. 1913, pp. 404-405)'},
     {n: 3, file: 'Quad6t', find: /^T: \^SANCTIFICATIONIBUS tuis/, tone: 'II', opts: {dv: false, oremus: false},
-      what: 'Postcommunio', page: 'p. 153', rubric: 'Proc. p. 404, II; first of three.',
+      what: 'Postcommunio (its Dóminus vobíscum and Orémus: op-hw-quad6t-pc-dv)', page: 'p. 153', rubric: 'Proc. p. 404, II; first of three.',
       label: 'Postcommunio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)'},
     {n: 4, file: 'Quad6t', kind: 'existing', id: 'op13-quad6f-oremus', before: /^G: op-m39-humiliate/,
       what: 'Orémus before Humiliáte (existing gabc)', page: 'p. 153', label: 'Orémus (Processionarium O.P. 1913, p. 405)'},
@@ -193,8 +225,12 @@ const DAYS = {
       what: 'Lectio II Is. 53 in the place of the Epistle, with its title', page: 'pp. 154-155',
       rubric: 'In the place of the Epistle: Proc. p. 414, V (hw_tones.md §4).',
       label: 'Léctio Isaíæ Prophétæ · in the Epistle tone (Processionarium O.P. 1913, pp. 414-420)'},
+    {n: 'pc-dv', file: 'Quad6w', kind: 'dv', afterLabel: /^L: Postcommunio$/, tone: 'II', opts: {dv: true, oremus: true},
+      what: 'Dóminus vobíscum. Orémus. before the Postcommunion (hidden by js/app.js when the Order of Mass is shown)', page: 'p. 160',
+      rubric: 'Joseph\'s ruling (27 Nov 2026): each Holy Week Postcommunion carries its own sung Dóminus vobíscum and Orémus. Proc. pp. 404-405: "Ante Orationem: Dóminus vobíscum ... Orémus" (tone II, "Orationes ad Vesperas, Laudes et Missam").',
+      label: 'Dóminus vobíscum · Orémus (Processionarium O.P. 1913, pp. 404-405)'},
     {n: 6, file: 'Quad6w', find: /^T: \^LARGIRE sénsibus nostris/, tone: 'II', opts: {dv: false, oremus: false},
-      what: 'Postcommunio', page: 'p. 160', rubric: 'Proc. p. 404, II; first of three.',
+      what: 'Postcommunio (its Dóminus vobíscum and Orémus: op-hw-quad6w-pc-dv)', page: 'p. 160', rubric: 'Proc. p. 404, II; first of three.',
       label: 'Postcommunio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)'},
     {n: 7, file: 'Quad6w', kind: 'existing', id: 'op13-quad6f-oremus', before: /^G: op-m39-humiliate/,
       what: 'Orémus before Humiliáte (existing gabc)', page: 'p. 160', label: 'Orémus (Processionarium O.P. 1913, p. 405)'},
@@ -206,6 +242,7 @@ const DAYS = {
 
 // -------------------------------------------------------------------------------------------------- run
 const args = process.argv.slice(2), WRITE = args.includes('--write'), INSERT = args.includes('--insert');
+const DUMP = process.env.DUMP;   // DUMP=dir: write each item's sung text to dir/<id>.txt (for checking against the scan)
 const days = args.filter(a => !a.startsWith('--'));
 const srcPath = f => path.join(__dirname, f + '.src');
 const lines = f => fs.readFileSync(srcPath(f), 'utf8').split('\n');
@@ -217,6 +254,8 @@ function prepare(it) {
   if (k < 0) throw new Error(it.file + ': not found ' + it.find);
   if (L.slice(k + 1).some(l => it.find.test(l))) throw new Error(it.file + ': not unique ' + it.find);
   let la = clean(L[k].slice(3)), title = null, g;
+  if (it.bookText) la = bookPoint(la, it.bookText);
+  (it.fix || []).forEach(([a, b]) => { if (!la.includes(a)) throw new Error('fix not found: ' + a); la = la.replace(a, b); });
   if (it.title) { const t = L.find(l => it.title.test(l)); if (!t) throw new Error('title not found'); title = clean(t.slice(3)); }
   if (it.special === 'palmBlessing') {
     // Proc. pp. 20-21 print this prayer pointed for tone III: the flexa sign where the Missal has ";", and also at
@@ -224,12 +263,17 @@ function prepare(it) {
     // sæculórum ‡. ℟. Amen." (no colon at Deus): the last member takes the flexa (tone III, p. 408: sæculó(h)rum(f))
     const k2 = la.indexOf('Salvátor mundi,');
     if (k2 < 0 || !/voluísti\. Sed/.test(la)) throw new Error('palm blessing text changed');
-    const bodyTxt = la.slice(0, k2).trim().replace('voluísti. Sed', 'voluísti † sed'), fin = la.slice(k2).trim().replace(/\.$/, '');
+    // "constráta est. Tu quondam": Proc. p. 20 prints a plain full stop with no sign, and p. 405 (2°) makes the
+    // inflexions only "ad signum ‡" and "ad duo puncta": no inflexion here (the stop is restored in the lyric below)
+    if (!/constráta est\. Tu/.test(la)) throw new Error('palm blessing text changed (constráta)');
+    const bodyTxt = la.slice(0, k2).trim().replace('voluísti. Sed', 'voluísti † sed').replace('constráta est. Tu', 'constráta est, tu'), fin = la.slice(k2).trim().replace(/\.$/, '');
     g = T.orationProc(bodyTxt, Object.assign({tone: 'hours'}, it.opts)).replace(/ \(::\)$/, ' (;)');
     g += ' ' + T._proc.flexO(fin + '.', true) + ' (::) <sp>R/</sp>. A(g)men.(h) (::)';
     // the sung text keeps the Missal's words and stop ("voluísti. Sed"); only the notes follow the Proc. pointing
-    const g2 = g.replace(/sti;\(f\) \(,\) sed\(h\)/, 'sti.(f) (,) Sed(h)');
+    let g2 = g.replace(/sti;\(f\) \(,\) sed\(h\)/, 'sti.(f) (,) Sed(h)');
     if (g2 === g) throw new Error('voluísti flexa not found');
+    const g3 = g2.replace(/est,\((\w+)\) tu\(/, 'est.($1) Tu(');
+    if (g3 === g2) throw new Error('constráta est not found'); g2 = g3;
     return {gabc: g2.replace(/\s+/g, ' '), text: la};
   }
   if (it.tone === 'II' || it.tone === 'III') {
@@ -238,7 +282,8 @@ function prepare(it) {
     if (it.conc === 'drop') { if (m) la = la.slice(0, m.index); la = la.replace(/[\s:;,.]*$/, '.'); }
     else {
       if (!m) throw new Error('no conclusion: ' + la.slice(-60));
-      const body = la.slice(0, m.index).replace(/\s*$/, '');
+      // the Missal's colon before the conclusion ("mereámur : Per eúmdem") is kept in the sung text
+      const body = la.slice(0, m.index).replace(/\s*$/, '') + (/^\s*:/.test(m[0]) ? ':' : '');
       la = body + ' ' + conclusion(m[1], body);
     }
     g = T.orationProc(la, Object.assign({tone: TONE[it.tone].tone}, it.opts));
@@ -256,7 +301,7 @@ function header(day, it, text) {
     'occasion:' + DAYS[day].name + ' (Missale O.P. 1939, ' + it.page + ');',
     'book:set to ' + tn.name + ', ' + PROC + ', ' + tn.pp + ' (pdf = printed + 16); text from the Missale O.P. (1939), ' + it.page + ';',
     'commentary:' + (it.rubric || '').replace(/;/g, ',') + ';',
-    'transcriber:generated by tools/hw39/gen_quad6.js with OPMassTones (js/mtones.js), Holy Week task W-B2, 2026-11-27;',
+    'transcriber:generated by tools/hw39/gen_quad6.js with OPMassTones (js/mtones.js), Holy Week task W-B2, 2026-11-27, revised 2026-12-02 (Proc. pointing of the Palm Gospel, pc-dv files, constráta est);',
     '%%'
   ].join('\n');
 }
@@ -265,7 +310,11 @@ function insertG(it, gline) {
   const L = lines(it.file);                      // re-read right before the edit (another worker edits these files)
   if (L.some(l => l.split('|')[0].trim() === gline.split('|')[0].trim() && (it.nth == null))) return 'present';
   let idx = -1;
-  if (it.before) {
+  if (it.afterLabel) {
+    idx = L.findIndex(l => it.afterLabel.test(l));
+    if (idx >= 0) { idx++; if (L[idx] && L[idx].startsWith(' = ')) idx++; }
+    if (L[idx] && L[idx].split('|')[0].trim() === gline.split('|')[0].trim()) return 'present';
+  } else if (it.before) {
     const hits = L.map((l, i) => it.before.test(l) ? i : -1).filter(i => i >= 0);
     idx = hits[it.nth || 0];
   } else if (it.title) idx = L.findIndex(l => it.title.test(l));
@@ -289,6 +338,7 @@ for (const day of (days.length ? days : Object.keys(DAYS))) {
       if (WRITE) fs.writeFileSync(file, header(day, it, r.text) + '\n' + toI(r.gabc) + '\n');
       note = (WRITE ? 'wrote ' : 'would write ') + 'gabc/' + id + '.gabc (' + r.gabc.length + ' chars)';
       if (!WRITE && process.env.SHOW) console.log(toI(r.gabc));
+      if (DUMP) fs.writeFileSync(path.join(DUMP, id + '.txt'), r.text + '\n');
     }
     if (INSERT) note += '; ' + it.file + '.src: ' + insertG(it, gline);
     console.log('[' + day + ' ' + it.n + '] ' + it.what + ' | tone ' + (it.tone || '-') + ' | ' + note + '\n    ' + it.file + '.src  ' + gline);

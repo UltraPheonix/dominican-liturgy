@@ -1,5 +1,16 @@
 # Joseph's rulings (27 Nov 2026), for every agent
 
+
+## 2 Dec 2026 (Joseph, by AskUserQuestion)
+- **1960, IV class votive Masses:** "Do what rubrics say": no Gloria, no Alleluia with its verse or Tract (R. 353 a), no Credo (R. 353 c), no Sequence (R. 288); Our Lady's Mass on Saturday keeps them (R. 353 a).
+- **Bl. Dominic Spadafora (S1012b):** 3 October, as the Missal (p. 579 and its calendar).
+- **R. 370 b (funeral Mass barred on holy days of obligation):** by the country chosen (US: those kept in the US).
+- **Convent Titles with no Mass cited in the Ordo** (St Sixtus II, St Sabina, Bl. Hyacinth Cormier, St John Henry Newman): the usual Common of the 1939 Missal for the saint's category.
+- **The local bishop's name:** put it in wherever the liturgy names the local bishop (N.), in the Mass and in the Office.
+- **Fr Smith's Mark (uploaded 2 Dec):** use it as the model for "Crucify him" and the Passion questions below.
+- **Passion:** "lápidem" (p. 440) as printed, natural; the clamor/death/end cadence takes the flat too; endings on a monosyllable and short phrases with no prior accent: follow Fr Smith; proparoxytone endings: like the "Dóminum" ruling; Eli/Eloi: offer both printed forms; "Crucifíge, crucifíge eum": the first on the tenor, bar, then the p. 440 notes; Mt 27:63-65: sung in the normal tones.
+- **1959 English (E1):** the 1959 body and its own mark before the conclusion verbatim, the conclusion in the 1959's own words; no 1959 English: AI translation of the 1939 Latin, labelled (not Divinum Officium).
+
 ## Prefaces and calendar
 - **Prefaces:** use the proper Prefaces on the inserted leaves of the 1939 Missal: St Thomas, p. 137; Sacred Heart, p. 135. Do this even where the Ordo 1944 gives the Lent or Nativity Preface.
   - The inserted Sacred Heart rubric applies literally. Where it is silent, follow the Ordo 1944: the Vigil of St John takes the common Preface, and the Sunday in the Sacred Heart octave takes the Nativity Preface.

@@ -11,16 +11,19 @@ T: ^NOS autem gloriári opórtet in Cruce Dómini nostri Jesu Christi : in quo e
  = But it behoves us to glory in the cross of our Lord Jesus Christ; in whom is our salvation, life and resurrection; by whom we are saved and delivered. {℣. Ps. 66} May God have pity on us and bless us; may He let His face shine upon us, and may He have pity on us. {B}ut it behoves.
 C: in 0
 X: ky
+G: op-hw-quad6m-1|Dóminus vobíscum · Orémus (Processionarium O.P. 1913, pp. 404-405)
 G: op-m39-flectamus|Flectámus génua. Leváte. (Missale O.P. 1939, Suppl. p. 34)
 T: Dóminus vobíscum. Orémus. Flectámus génua. Leváte.
  = The Lord be with you. Let us pray. Let us kneel. Arise.
 L: Oratio
  = Collect
-T: ^OMNIPOTENS sempitérne Deus : da nobis ita Domínicæ passiónis sacraménta perágere; ut indulgéntiam percípere mereámur : Per eúmdem Dóminum.
+G: op-hw-quad6t-1|Oratio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)
+T: ^OMNIPOTENS sempitérne Deus da nobis ita Domínicæ passiónis sacraménta perágere; ut indulgéntiam percípere mereámur : Per eúmdem Dóminum.
  = Almighty and everlasting God, grant that we may so celebrate the mysteries of our Lord's passion that we may deserve to obtain Your pardon: through the same Lord.
 R: Secunda et tertia Oratio, pag. 63
  = The second and third Collects, p. 63:
 INC: lent_or
+G: op-hw-quad6t-2|Léctio Jeremíæ Prophétæ · in the Epistle tone (Processionarium O.P. 1913, pp. 414-420)
 T: {L}éctio Jeremíæ Prophétæ. {c. 11}
  = The Lesson from the Prophet Jeremias. {Ch. 11}
 T: ^IN diébus illis : Dixit Jeremías : Dómine demonstrásti mihi, et cognóvi : tunc ostendísti mihi stúdia eórum. Et ego quasi agnus mansuétus, qui portátur ad víctimam : et non cognóvi quia cogitavérunt super me consília, dicéntes : Mittámus lignum in panem ejus, et eradámus eum de terra vivéntium, et nomen ejus non memorétur ámplius. Tu autem Dómine Sábaoth, qui júdicas juste, et probas renes et corda, vídeam ultiónem tuam ex eis : Tibi enim revelávi causam meam, Dómine Deus meus.
@@ -54,16 +57,20 @@ C: co 0
 X: post
 L: Postcommunio
  = Postcommunion
+G: op-hw-quad6t-pc-dv|Dóminus vobíscum · Orémus (Processionarium O.P. 1913, pp. 404-405)
+G: op-hw-quad6t-3|Postcommunio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)
 T: ^SANCTIFICATIONIBUS tuis, omnípotens Deus, et vítia nostra curéntur; et remédia nobis sempitérna provéniant : Per Dóminum.
  = Through Your graces, almighty God, may our sins be blotted out, and everlasting blessings be brought to us: through our Lord.
 R: Secunda et tertia Postcommunio, pag. 65
  = The second and third Postcommunions, p. 65:
 INC: lent_pc
+G: op13-quad6f-oremus|Orémus (Processionarium O.P. 1913, p. 405)
 G: op-m39-humiliate|Humiliáte cápita vestra Deo. (Missale O.P. 1939, Suppl. p. 34)
 T: Orémus. Humiliáte cápita vestra Deo.
  = Let us pray. Bow down your heads to God.
 L: Oratio super populum
  = Prayer over the people
+G: op-hw-quad6t-5|Oratio super populum · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)
 T: ^TUA nos misericórdia, Deus, et ab omni subreptióne vetustátis expúrget; et capáces sanctæ novitátis effíciat : Per Dóminum.
  = May Your mercy, O God, purify us from the corruption of the old man, and enable us to put on the new: through our Lord.
 X: postEnd, dismiss, end
