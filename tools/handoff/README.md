@@ -437,3 +437,4 @@ Pushed in one batch (see git log). Rulings of 2 Dec are in RULINGS.md. Open work
 - 1960 (me): R. 429 shorter Ember Saturday lessons (now possible: inter collects are wired); the 1st Sundays after Epiphany
   and Pentecost (Joseph's chant source); the true 1965 Holy Week (only the 1959 form is offered).
 - iPhone overlap: fixed (exsurge hidden ℣. copy at MAX_SAFE_INTEGER broke the fit; js/app.js renderInto + js/chant.js).
+- STANDING RULE (2 Dec 16:31): every feature must work in both calendars; first job next session: the three items in RULINGS.md "Both calendars, same features".

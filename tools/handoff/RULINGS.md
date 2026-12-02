@@ -14,6 +14,7 @@
 - **Holy Saturday, font blessing Preface:** the parts no Dominican book notates are set in the solemn Preface tone, marked "adapted", for Joseph to check.
 - **Standing:** everything the rubrics say is sung is to be chanted in its proper tone; where the Passion books give no model, use Fr Innocent Smith's English Passions (GradualeOP) to see how the formulas are applied.
 - **Kyriale 1939:** "Do whatever the missal says, transcribe everything" (follow the Missal's and Graduale's headings; transcribe every Ordinary part, e.g. the whole Missa IV).
+- **Both calendars, same features (Joseph, 2 Dec 16:31):** any feature in the 1939 or the 1960 calendar must also work in the other (each by its own rubrics). Now owed: the "Masses for the dead today" and "Votive Masses today" panels in 1939 (by the 1939 Rubricae generales), the Province/Diocese/House/country pickers usable in 1939, and helper 3's text features (inter collects, en_src labels, named Introits, per annum selector, C39s alternative Gospel) confirmed in 1960.
 - **Pushes:** hold all changes and push once when Joseph says (2 Dec, 15:03).
 - **1959 English (E1):** the 1959 body and its own mark before the conclusion verbatim, the conclusion in the 1959's own words; no 1959 English: AI translation of the 1939 Latin, labelled (not Divinum Officium).
 
