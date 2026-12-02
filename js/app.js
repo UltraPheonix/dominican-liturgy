@@ -754,7 +754,7 @@
         [(m.label ? m.label.replace(/^Conventual Mass: /, '') + ': ' : ''), el('span', {class: 'da-t', text: clean(m.anniv && m.title ? m.title : D.masses[m.key].title).replace(/^\d+ [A-Za-z.]+ — /, '')})]));
     });
     rr.missing.forEach(function (m) {
-      bits.push(el('span', {class: 'da-miss', text: (m.label ? m.label + ': ' : '') + (m.title || m.key || '') + ' (in the Missal, not yet on this site)'}));
+      bits.push(el('span', {class: 'da-miss', text: (m.label ? lackLabel(m.label) + ': ' : '') + (m.title || m.key || '') + ' (propers not available yet)'}));
     });
     if (bits.length) {
       box.appendChild(el('span', {class: 'da-h', text: 'Also today'}));
@@ -2504,7 +2504,10 @@
     // the Masses at midnight and at dawn belong to 25 December only, not to the days within the octave
     if (!(d.getMonth() === 11 && d.getDate() === 25)) alts = alts.filter(function (m) { return !/^Dec25_[12]$/.test(m.key); });
     var win = alts.length ? alts[0].key : (temporaleKey(d).filter(function (k) { return D.masses[k]; })[0] || null);
-    return {win: win, alts: alts, missing: r.masses.filter(function (m) { return !m.key || !D.masses[m.key]; }), day: r,
+    // the Mass of the day itself is not on this site yet: say so, rather than show another Mass in its place
+    var first = r.masses[0], lack = !!(first && (!first.key || !D.masses[first.key]));
+    if (lack) win = null;
+    return {win: win, lack: lack ? first : null, alts: alts, missing: r.masses.filter(function (m) { return !m.key || !D.masses[m.key]; }), day: r,
       temp: temporaleKey(d).filter(function (k) { return D.masses[k]; }), feasts: [], beati: []};
   }
   function dayRankLabel(r) {
@@ -2545,14 +2548,39 @@
     var R = r.day, head = dayRankLabel(R);
     if (R.office.transferredFrom) head += ' (transferred from ' + R.office.transferredFrom.slice(8) + '.' + R.office.transferredFrom.slice(5, 7) + ')';
     if (r.alts.length > 1 || r.missing.length) {
-      r.alts.forEach(function (m, i) { box.appendChild(mk(m.key, m.label || (i ? 'or' : head))); });
+      r.alts.forEach(function (m, i) { box.appendChild(mk(m.key, m.label || (i || r.lack ? 'or' : head))); });
       r.missing.forEach(function (m) {
         box.appendChild(el('span', {class: 'alt missing', title: 'This Mass is in the Missal but not yet on this site'},
-          [el('small', {text: (m.label || '') + ' — not yet on this site'}), m.title || (m.key || '')]));
+          [el('small', {text: (lackLabel(m.label) || 'Propers') + ' — not available yet'}), m.title || (m.key || '')]));
       });
     }
-    if (!keepMass && r.win) showMass(r.win);
+    if (!keepMass && r.lack) showLacking(r.lack, head);
+    else if (!keepMass && r.win) showMass(r.win);
     else { drawRing(); drawPills(); writeHash(); }
+  }
+  // a day whose Mass is in the Missal but whose propers are not on this site yet
+  function lackLabel(s) { return (s || '').replace(/\s*\((M39 p\.|as the Ordo)[^)]*\)/g, ''); }
+  var LACK_EN = {EpiDom1: 'Mass of the First Sunday after Epiphany', PentDom1: 'Mass of the First Sunday after Pentecost'};
+  function showLacking(m, head) {
+    state.key = ''; state.parts = null;
+    var main = $('#mass'), mhead = $('#mhead') || main;
+    if (BOOKP || !main) return;
+    main.innerHTML = ''; if (mhead !== main) mhead.innerHTML = '';
+    if ($('#massbar')) $('#massbar').hidden = true;
+    if ($('#selMass')) $('#selMass').value = '';
+    if ($('#pills')) $('#pills').innerHTML = '';
+    var t = clean(m.title || m.key || '').replace(/^\d+ [A-Za-z.]+ — /, '');
+    main.appendChild(el('header', {class: 'mass-head'}, [el('h1', {text: t}), el('p', {class: 'en', text: LACK_EN[m.key] || head || ''})]));
+    main.appendChild(el('div', {class: 'hw-card lack-card'}, [
+      el('p', {}, [el('strong', {text: 'Propers not available yet.'})]),
+      el('p', {text: 'This Mass is in the Missal, but its texts and chant are not on this site yet' + (m.label ? ' (' + lackLabel(m.label) + ')' : '') + '.'})]));
+    var d = state.date || new Date(), set = function (id, x) { var e = document.getElementById(id); if (e) e.textContent = x; };
+    set('dayDate', WEEKDAYS[d.getDay()].slice(0, 3) + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()].slice(0, 3) + ' ' + d.getFullYear() + (diffDays(d, new Date()) === 0 ? ' · Today' : ''));
+    set('dayTitle', t); set('daySub', LACK_EN[m.key] || '');
+    if (state.cal) state.cal.set(d);
+    drawDayAlts(massesOf(d));
+    try { history.replaceState(null, '', '#' + (m.key || 'day') + '&d=' + iso(d)); } catch (e) {}
+    document.title = t + ' — Propria Missae O.P.';
   }
   function markChips(k) {
     Array.prototype.forEach.call(document.querySelectorAll('#dateResults .alt'), function (b) { b.classList.toggle('win', b.getAttribute('data-k') === k); });
@@ -2847,7 +2875,7 @@
       state.key = h.key;
       onDate(o.d ? fromIso(o.d) : new Date(), true);
       showMass(h.key, h.over);
-    } else onDate(new Date());
+    } else onDate(h && h.opts.d ? fromIso(h.opts.d) : new Date());
   }
   // the chant is measured with the page's fonts, so wait for them
   var fonts = ['16px "Crimson Text"', 'italic 16px "Crimson Text"', 'bold 16px "Crimson Text"', '16px Versiculum'];

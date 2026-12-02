@@ -762,7 +762,10 @@
   // ================================================================== build
   function build(api) {
     A = api; D = api.D; S = api.state();
-    if (!S.key) return;
+    if (!S.key) {   // the day's Mass is not on the site yet
+      var r0 = document.getElementById('book'); if (r0) r0.innerHTML = '<p style="margin:3em auto;max-width:30em;text-align:center">Propers not available yet: this Mass is in the Missal, but its texts and chant are not on this site yet.</p>';
+      return;
+    }
     // votive Masses and Commons have no date of their own: print them for today
     if (!S.date) { S.date = new Date(); S.date.setHours(12, 0, 0, 0); }
     if (!S.ordo) S.ordo = params.get('ordo') || 'solemn';

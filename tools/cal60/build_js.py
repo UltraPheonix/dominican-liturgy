@@ -113,7 +113,7 @@ for p in last['particular']:
         pg = re.search(r'M39:?\s*(\d+)\*', refs or '')
         if pg and pg.group(1) in COMMON_M39: f['c'] = [COMMON_M39[pg.group(1)][0], COMMON_M39[pg.group(1)][1], pg.group(1) + '*']
     f['op'] = 1    # particular (R. 84: proper feasts of the place)
-    if not key and re.search(r'IOSEPHI, PATRON', t): key = 'S0319'     # St Joseph, patron of the Province of St Joseph (24 Mar.)
+    if not key and re.search(r'IOSEPHI\s*,\s*PATRON', t): key = 'S0319'     # St Joseph, patron of the Province of St Joseph (24 Mar.)
     if p['place'] == 'IN PROVINCIA UBIQUE':
         usprov[code]['ubique'].append([md, t, cls, key, f]); continue
     place = re.sub(r'^IN\s+', '', p['place']).replace('. ', ' ')
@@ -129,6 +129,7 @@ for f in sorted(os.listdir(os.path.join(HERE, 'years'))):
 js = ('// The 1960 Dominican Kalendarium (Calendarium Ord. Praed. reformatum, S.R.C. Prot. N. O.126/960), read from the yearly\n'
       '// Ordos of media.churchmusicassociation.org/dominican (C11, C18-C27). Built by tools/cal60/build_js.py; do not edit.\n'
       'window.KAL60 = ' + json.dumps({'days': days, 'beati': beati, 'provinces': prov, 'usprov': usprov, 'ordo': ordo}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+js = re.sub(r'\bB\.(?=Mari)', 'B. ', js); js = re.sub(r'(Virg)\.\.(?= )', r'\1.', js)   # the Ordo's misprint "Virg.. de Guadalupe"
 open(os.path.join(ROOT, 'data/kalendar60.js'), 'w').write(js)
 print('memoriae with prayers', sum(1 for v in days.values() for r in v if r[3].get('x')), 'without', sum(1 for v in days.values() for r in v if not r[2] and not r[3].get('x') and not r[3].get('c')))
 print('kalendar60.js', len(js) // 1024, 'KB;', len(days), 'days;', len(beati), 'beati;', len(ordo), 'Ordo years')
