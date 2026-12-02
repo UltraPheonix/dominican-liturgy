@@ -7,7 +7,7 @@
   var G = {pageW: 210 * MM, pageH: 297 * MM, top: 19 * MM, bot: 24 * MM, side: 21 * MM, gap: 7 * MM};
   G.bodyW = G.pageW - 2 * G.side; G.bodyH = G.pageH - G.top - G.bot; G.colW = (G.bodyW - G.gap) / 2;
   var CANON = {w: 120 * MM, h: 201 * MM};
-  var GOLD = '#BD9E5E', DEEP = '#8A7140';
+  var GOLD = '#BD9E5E', DEEP = '#8A7140', RED = '#9c1b26';   // RED: the site's rubric red (style.css --rubric), for the priest's book
   var params = new URLSearchParams(location.search);
   var BOOK = {choir: 'choir', priest: 'priest', cong: 'cong', congregation: 'cong', missal: 'priest'}[params.get('b') || 'choir'] || 'choir';
   var BOOK_NAME = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'Congregation Booklet'}[BOOK];
@@ -95,7 +95,7 @@
   function chantCtx(o) {
     var w = o.width;
     return {font: "'EB Garamond', serif", size: o.size || 17, dropSize: o.drop || 50, dropFont: "'EB Garamond', serif", dropColor: GOLD,
-      rubric: GOLD, lines: GOLD, glyph: o.glyph, width: w, noAnno: true, noDrop: !!o.noDrop};
+      rubric: BOOK === 'priest' ? RED : GOLD, lines: GOLD, glyph: o.glyph, width: w, noAnno: true, noDrop: !!o.noDrop};
   }
   // placeholder unit; the lines become units of their own after drawing
   function chant(id, o) {
@@ -224,9 +224,17 @@
     seq.forEach(function (it) {
       if (it.t === 'read') {
         if (it.r.type === 'Gospel') S._gos = it.r;
-        jobs.push((it.r.la ? Promise.resolve([A.rubPlain ? A.rubPlain(it.r.la) : it.r.la, A.rubPlain ? A.rubPlain(it.r.en || '') : (it.r.en || '')]) : Promise.all([A.readingText('la', it.r.ref), A.readingText('en', it.r.ref)])).then(function (v) { TX['r:' + it.r.ref] = v; }));
+        // [Latin, English, Latin with the ⟦rubrics⟧ printed inside the reading left out: the text that is sung]
+        jobs.push((it.r.la ? Promise.resolve([A.rubPlain ? A.rubPlain(it.r.la) : it.r.la, A.rubPlain ? A.rubPlain(it.r.en || '') : (it.r.en || ''), it.r.la.replace(/⟦[^⟧]*⟧\s*/g, '')]) :Promise.all([A.readingText('la', it.r.ref), A.readingText('en', it.r.ref)])).then(function (v) { TX['r:' + it.r.ref] = v; }));
       }
-      if (it.t === 'chant') jobs.push(A.chantLatin(it.c.id).then(function (t) { TX['c:' + it.c.id] = t; }));
+      // (a chant with no Dominican melody is given as the Missal's text, it.c.vtext, with no gabc to load: C3, 2 Dec.)
+      if (it.t === 'chant' && it.c.id) jobs.push(A.chantLatin(it.c.id).then(function (t) { TX['c:' + it.c.id] = t; }));
+      // Holy Week: the choir's chants inside the rites (blocks C), given to the priest as text
+      if (it.t === 'hwtext') (function walk(bl) { (bl || []).forEach(function (b) {
+        if (b.t === 'F') walk(b.blocks);
+        var c = b.t === 'C' && (S.parts[b.p] || [])[b.i];
+        if (c && c.id) jobs.push(A.chantLatin(c.id).then(function (t) { TX['c:' + c.id] = t; }, function () {}));
+      }); })(it.s.blocks);
     });
     return Promise.all(jobs);
   }
@@ -283,7 +291,8 @@
     aspergesUnits(false);
     seq.forEach(function (it) {
       if (it.t === 'chant') {
-        var p = it.p, id = it.c.id; if (!id) return;
+        var p = it.p, id = it.c.id;
+        if (!id) { if (it.c.vtext) { heading(PART_LA[p] || p, ''); para(it.c.vtext, {cls: 'pr'}); if (it.c.vnote) rubric(it.c.vnote, {left: true}); } return; }
         var head = heading(PART_LA[p] || p, propSub(id), {toc: tocEntry(PART_LA[p] + ' ', null)});
         head.toc.it = head; head.toc.label = [PART_LA[p] + ' ', el('i', {text: incipit(id)})];
         if (PART_ART[p]) art(PART_ART[p]);
@@ -336,12 +345,20 @@
   }
   // ================================================================== ORDO helpers (priest, congregation)
   var MODE = function () { return {low: 'l', sung: 's', solemn: 'm', conv: 'c'}[S.ordo] || 'm'; };
-  function ordoLines(k) {
+  // the priest's book takes each section as the Mass page shows it (js/app.js ordoLinesOf: the day's mode and conditions,
+  // Requiem, proper Canon, Communion form, and at a sung Mass Dóminus vobíscum / Orémus / Sequéntia as chant lines {g|gabc});
+  // the congregation booklet keeps the plain lines (it gives the responses in Latin and English)
+  function ordoLines(k, it) {
+    if (BOOK === 'priest' && A.ordoLinesOf) return A.ordoLinesOf(k, it);
     var O = window.ORDO, sec, lines;
     if (k === 'dismiss') { lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; sec = {la: 'Dimissio', en: 'Dismissal'}; }
     else { sec = O[k]; if (!sec) return null; lines = sec.lines; }
     var md = MODE();
-    lines = (lines || []).filter(function (l) { return (!l.m || l.m.indexOf(md) >= 0) && (!l['if'] || l['if'] === 'full' || l['if'] === '!prel' || l['if'] === '!sac'); });
+    var on = {full: true, req: !!R.requiem};
+    var holds = function (c) { return !c || c.split(',').every(function (x) { var neg = x.charAt(0) === '!', v = !!on[neg ? x.slice(1) : x]; return neg ? !v : v; }); };
+    lines = (lines || []).filter(function (l) { return (!l.m || l.m.indexOf(md) >= 0) && holds(l['if']); });
+    if (R.requiem && k === 'communion') lines = lines.filter(function (l) { return !/^Pax tibi/.test(l.la || ''); });
+    if (R.requiem && k === 'end') lines = lines.filter(function (l) { return !/^(Benedíctio Dei omnipoténtis|Amen\.$)/.test(l.la || ''); });
     return {la: sec.la, en: sec.en, lines: lines};
   }
   var WHO = {P: 'S.', S: 'M.', D: 'D.', C: ''};
@@ -355,62 +372,60 @@
   function buildPriest(seq) {
     curCols = 2;
     var mk = function (l) { return lineMark(l); };
-    var ordoSec = function (k, title) {
-      var s = ordoLines(k); if (!s) return;
-      if (title !== false) heading(title || s.la, null);
-      // sung: Graduale O.P. (1950) pp. 146*-147* (Ad Orationes I, Ad Evangelium); Orémus after Harrison (1920) p. 67
-      var sing = sung && /^(offerDial|post|postEnd|gospel)$/.test(k), skip = -1;
-      s.lines.forEach(function (l, i) {
-        if (i === skip) return;
+    var SM = {noDrop: true, glyph: 1 / 19, size: 14};
+    // one section of the Order of Mass. At a sung Mass the Mass page has already turned the sung lines into chant
+    // (js/app.js singLines: Dóminus vobíscum and Orémus, Graduale O.P. 1950 p. 146* and Proc. O.P. 1913 p. 405; the
+    // Gospel's title, Proc. pp. 420-426; the Pater noster and Pax, Missale O.P. 1939 Appendix)
+    var ordoSec = function (k, title, it, sub) {
+      var s = ordoLines(k, it); if (!s || !s.lines.length) return;
+      var t = title === false ? '' : (title || s.la || '');
+      if (t) heading(t, sub || null);
+      var ev = EVANGELIST();
+      s.lines.forEach(function (l) {
         if (l.r) { rubric(l.r, {left: true}); return; }
-        if (l.read) return;
-        var nx = s.lines[i + 1] && s.lines[i + 1].la || '';
-        if (sing && /^Dóminus vobíscum\.$/.test(l.la) && /^Et cum spíritu tuo\.$/.test(nx)) { chant(A.findKyriale('Ad Orationes I'), {noDrop: true, glyph: 1 / 19, size: 14}); skip = i + 1; return; }
-        if (sing && /^Orémus\.$/.test(l.la)) { chant('op-h-oremus', {noDrop: true, glyph: 1 / 19, size: 14}); return; }
-        if (sing && /^Sequéntia sancti Evangélii/.test(l.la) && /^Glória tibi/.test(nx) && window.OPMassTones) {
-          var bk = ((S._gos || {}).ref || '').split(' ')[0], sg = OPMassTones.sequentia(bk);
-          if (sg) { gabcInline(sg, {size: 14, glyph: 1 / 19}); skip = i + 1; return; }
-        }
-        var ev = EVANGELIST();
+        if (l.read) { rubric('The Gospel: ' + shortRef(l.read) + '.', {left: true}); return; }
+        if (l.g) { chant(l.g, SM); return; }
+        if (l.gabc) { gabcInline(l.gabc, SM); return; }
+        if (!l.la) return;
         para(ev ? l.la.replace(/secúndum N\./, 'secúndum ' + ev + '.') : l.la, {mark: mk(l), cls: 'pr'});
       });
     };
-    var sung = S.ordo !== 'low';
+    var sung = S.ordo !== 'low', skipHead = {};
     aspergesUnits(true);
-    seq.forEach(function (it) {
+    seq.forEach(function (it, n) {
       if (it.t === 'ordo') {
         if (it.k === 'canon') { canonPages(); curCols = 2; return; }
-        if (it.k === 'pater' && sung) {
-          heading('Pater noster', null);
-          // Missale O.P. 1939, Appendix: the ferial chant in feasts of three lessons, on ferias and in Masses for the Dead
-          var ptSol = A.solemnDay(S.key, S.date);
-          rubric('The priest sings (' + (ptSol ? 'solemn' : 'ferial') + ' chant):', {left: true});
-          chant(ptSol ? 'op-m39-pater-solemn' : 'op-m39-pater-ferial', {noDrop: true, glyph: 1 / 19, size: 14});
-          var s = ordoLines('pater');
-          var after = false;
-          s.lines.forEach(function (l) {
-            if (/^Líbera nos/.test(l.la || '')) after = true;
-            if (!after) return;
-            if (l.r) { rubric(l.r, {left: true}); return; }
-            // the Pax chant (Appendix) begins with Per omnia ... Amen and ends with Et cum spiritu tuo
-            if (/^Pax\s*✠?\s*Dómini/.test(l.la || '')) { chant('op-m39-pax', {noDrop: true, glyph: 1 / 19, size: 14}); return; }
-            if (/^Per ómnia sǽcula sæculórum\.?\s*(℟\.\s*)?(Amen\.?)?$/.test(l.la || '') || /^(℟\.\s*)?Amen\.?$/.test(l.la || '') || /^(℟\.\s*)?Et cum spíritu tuo/.test(l.la || '')) return;
-            para(l.la, {mark: mk(l), cls: 'pr'});
-          });
-          return;
+        if (it.k === 'collect') { ordoSec('collect', 'Oratio', it); return; }
+        if (it.k === 'collectEnd' || it.k === 'offertoryEnd' || it.k === 'postEnd' || it.k === 'communion') { ordoSec(it.k, false, it); return; }
+        // "Dóminus vobíscum ... Orémus" and the Offertory chant under one heading (with the chant's reference)
+        if (it.k === 'offerDial') {
+          var nx = seq[n + 1], ofId = nx && nx.t === 'chant' && nx.p === 'of' && nx.c.id;
+          if (ofId) skipHead[ofId] = true;
+          ordoSec('offerDial', 'Offertorium', it, ofId ? chantRef(ofId) : null); return;
         }
-        if (it.k === 'collect') {
-          heading('Oratio', null);
-          var s2 = ordoLines('collect');
-          s2.lines.forEach(function (l) { if (l.r) rubric(l.r, {left: true}); });
-          if (sung) { chant(A.findKyriale('Ad Orationes I'), {noDrop: true, glyph: 1 / 19, size: 14}); chant('op-h-oremus', {noDrop: true, glyph: 1 / 19, size: 14}); }
-          else para('Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', {cls: 'pr'});
-          return;
-        }
-        if (it.k === 'collectEnd' || it.k === 'offertoryEnd' || it.k === 'postEnd') { ordoSec(it.k, false); return; }
-        if (it.k === 'post') { heading('Postcommunio', null); ordoSec('post', false); return; }
-        ordoSec(it.k);
+        ordoSec(it.k, null, it);
         return;
+      }
+      if (it.t === 'oratio' && it.inter) {
+        // a Collect between the lessons (Ember days, 1939; js/app.js massSequence / drawInter): its Orémus (Proc. O.P. 1913
+        // p. 405), Dóminus vobíscum (Graduale O.P. 1950 p. 146*), Flectámus génua (Missal Appendix p. 34) and the prayer in the
+        // Mass oration tone
+        var x = it.inter;
+        if (x.rubric && !/^The first Collect/.test(x.rubric)) rubric(x.rubric, {left: true});
+        rubric('Collect after the lesson:', {left: true});
+        var pre = (x.pre || '').match(/[^.]+\./g) || [];
+        pre.forEach(function (s0) {
+          var s1 = s0.trim();
+          if (s1 === 'Leváte.') return;
+          if (!sung) { para(s1 === 'Dóminus vobíscum.' ? 'Dóminus vobíscum. ℟. Et cum spíritu tuo.' : s1 === 'Flectámus génua.' ? '℣. Flectámus génua. ℟. Leváte.' : s1, {cls: 'pr'}); return; }
+          if (s1 === 'Dóminus vobíscum.') chant(A.findKyriale('Ad Orationes I'), SM);
+          else if (s1 === 'Orémus.') chant('op-h-oremus', SM);
+          else if (s1 === 'Flectámus génua.') chant('op-m39-flectamus', SM);
+          else para(s1, {cls: 'pr'});
+        });
+        var ogi = sung ? A.tonePrayer(J(x.la), false) : null;
+        if (ogi) { gabcInline(ogi, SM); return; }
+        para(x.la, {cls: 'pr'}); para('℟. Amen.', {cls: 'pr'}); return;
       }
       if (it.t === 'oratio' && it.extra) {
         // a 2nd or 3rd prayer (commemoration or Oratio ad diversa): Orémus before the second, the conclusion on the last
@@ -420,7 +435,11 @@
         ogx = sung && it.k !== 'se' ? A.tonePrayer(J(mx.la), it.extra === 2) : null;   // the Mass oration tone (js/app.js tonePrayer)
         if (ogx) { gabcInline(ogx, {size: 14, glyph: 1 / 19}); return; }
         if (it.extra === 2) para('Orémus.', {cls: 'pr'});
-        para(mx.la, {cls: 'pr'}); if (it.last) para('℟. Amen.', {cls: 'pr'}); return;
+        // at a sung Mass the last Secret's "Per ómnia sǽcula sæculórum" is sung at the beginning of the Preface
+        para(it.last && it.k === 'se' && sung ? secretEnd(mx.la) : mx.la, {cls: 'pr'});
+        if (it.last && it.k === 'se' && sung) rubric('Per ómnia sǽcula sæculórum is sung aloud at the beginning of the Preface.', {left: true});
+        else if (it.last) para('℟. Amen.', {cls: 'pr'});
+        return;
       }
       if (it.t === 'oratio') {
         if (it.k === 'or' && A.flectamusDay(S.key, S.date)) {
@@ -428,14 +447,22 @@
           if (sung) chant('op-m39-flectamus', {noDrop: true, glyph: 1 / 19, size: 14}); else para('Orémus. ℣. Flectámus génua. ℟. Leváte.', {cls: 'pr'});
         }
         if (it.k === 'sp') { heading('Oratio super populum', null); if (sung) chant('op-h-oremus', {noDrop: true, glyph: 1 / 19, size: 14}); else para('Orémus.', {cls: 'pr'}); rubric('The deacon sings:', {left: true}); if (sung) chant('op-m39-humiliate', {noDrop: true, glyph: 1 / 19, size: 14}); else para('℣. Humiliáte cápita vestra Deo.', {cls: 'pr'}); }
-        // sung in the Mass oration tone (js/app.js tonePrayer: Proc. O.P. 1913 pp. 404-406); said at a Low Mass
-        var og = sung ? A.tonePrayer(J(it.x[0]), false) : null;
+        // the Collect, Postcommunion and Prayer over the People sung in the Mass oration tone (js/app.js tonePrayer:
+        // Proc. O.P. 1913 pp. 404-406); said at a Low Mass. The Secret is said in a low voice: at a sung Mass as far as
+        // "Deus", its "Per ómnia sǽcula sæculórum" being sung at the beginning of the Preface (as on the Mass page)
+        var og = sung && it.k !== 'se' ? A.tonePrayer(J(it.x[0]), false) : null;
         if (og) { gabcInline(og, {size: 14, glyph: 1 / 19}); return; }
+        if (it.k === 'se' && sung && !it.more) {
+          para(secretEnd(it.x[0]), {cls: 'pr'});
+          rubric('Per ómnia sǽcula sæculórum is sung aloud at the beginning of the Preface.', {left: true});
+          return;
+        }
         para(it.x[0], {cls: 'pr'}); para('℟. Amen.', {cls: 'pr'}); return;
       }
       if (it.t === 'chant') {
-        var p = it.p, id = it.c.id; if (!id) return;
-        heading(PART_LA[p] || p, chantRef(id));
+        var p = it.p, id = it.c.id;
+        if (!id) { if (it.c.vtext) { heading(PART_LA[p] || p, ''); para(it.c.vtext, {cls: 'pr'}); } return; }
+        if (!skipHead[id]) heading(PART_LA[p] || p, chantRef(id));
         para(TX['c:' + id] || '', {cls: 'pr'});
         return;
       }
@@ -455,35 +482,60 @@
           return;
         }
         if (it.k === 'it') {
-          heading(R.dismiss === 'ben' ? 'Benedicamus Domino' : ordName(oid).replace(/\s+[IVX]+.*$/, ''), null);
-          rubric('The deacon sings (at a Sung Mass the priest):', {left: true});
+          // the dismissal and its tone as chosen for the Mass page (js/app.js ordinaryIds, dismissGabc: Missale O.P. 1939,
+          // Appendix pp. 33-34, and the Kyriale of the Graduale O.P.)
+          heading(R.requiem ? 'Requiescant in pace' : R.dismiss === 'ben' ? 'Benedicamus Domino' : 'Ite, missa est', ordSub(oid));
+          rubric(S.ordo === 'sung' ? 'The priest sings:' : 'The deacon sings (at a Sung Mass, the priest):', {left: true});
           chant(oid, {noDrop: true, glyph: 1 / 19, size: 14, fix: function (b) { return A.dismissGabc ? A.dismissGabc(b, R.dismiss === 'ben') : b; }});
         }
         return;
       }
+      if (it.t === 'hwtext') { hwSection(it.s); return; }
       if (it.t === 'read') { reading(it.r, false, it.pro); return; }
       if (it.t === 'pref') { preface(); return; }
     });
     curCols = 2;
     creditsUnit();
   }
+  // the celebrant's intonation of the Gloria / Credo: the opening of the day's Ordinary (the Graduale O.P. chant chosen
+  // for the Mass page, js/app.js ordinaryIds), up to where the choir takes over (Et in terra pax / Patrem omnipotentem)
+  // Holy Week (1939): the rites as the Mass page gives them (data/holyweek_text.js, js/app.js drawHwText). At a sung Mass
+  // the priest's and ministers' chants (blocks G: the orations, lessons, Epistles, Gospels and Passions set to the
+  // Dominican tones, each citing its page) stand in place of the text they set; the choir's chants (C) are given as text
+  function hwPlain(t) { return String(t || '').replace(/\{([^}]*)\}/g, '$1').replace(/\*([^*]*)\*/g, '$1').replace(/\^(\S)/g, '$1').trim(); }
+  function hwKey(t) { return hwPlain(t).normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase().replace(/j/g, 'i').slice(0, 14); }
+  function hwSection(sec) {
+    var sung = S.ordo !== 'low', SM = {noDrop: true, glyph: 1 / 19, size: 14};
+    if (!sec.cont && sec.la) heading(hwPlain(sec.la), null);
+    if (!sec.cont && sec.src) rubric(sec.src, {left: true});
+    (function blocks(bl) {
+      var prev = '';   // the type of the block before: a T right after a G is the text that G sets; a C right after a T is the chant of that text
+      bl.forEach(function (b) {
+        var p0 = prev; prev = b.t === 'T' && (p0 === 'G' || p0 === 'g') ? 'g' : b.t;
+        if (b.t === 'G') { if (sung) chant(b.id, SM); else prev = 'x'; return; }
+        if (b.t === 'T' && sung && (p0 === 'G' || p0 === 'g')) return;
+        if (b.t === 'C') { var c = (S.parts[b.p] || [])[b.i]; if (p0 !== 'T' && c && c.id && TX['c:' + c.id]) { if (b.n) rubric(hwPlain(b.n), {left: true}); para(TX['c:' + c.id], {cls: 'pr'}); } return; }
+        if (b.t === 'F') { U(el('p', {class: 'b-hl', text: hwPlain(b.la)}), {keep: true}); blocks(b.blocks || []); return; }
+        if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '')) U(el('p', {class: 'b-hl c', text: hwPlain(b.la)}), {keep: true}); return; }
+        if (b.t === 'I') { rubric(hwPlain(b.la), {left: true}); return; }
+        if (b.t === 'L') { var lp = hwPlain(b.la).split(' | '); U(el('p', {class: 'b-hl'}, [lp[0], lp[1] ? el('span', {class: 'b-hl-ref', text: ' · ' + lp[1]}) : null]), {keep: true}); return; }
+        if (b.t === 'R') { rubric(hwPlain(b.la), {left: true}); return; }
+        if (b.t === 'T' && b.la) para(hwPlain(b.la), {cls: 'pr'});
+      });
+    })(sec.blocks || []);
+  }
+  // the Secret said in a low voice as far as "Deus", keeping the Missal's mark before "per ómnia" (Deus: / Deus,)
+  function secretEnd(t) { return String(t).replace(/([,:;])?\s*per ómnia sǽcula sæculórum\.?\s*$/i, function (m, p) { return p || ','; }).replace(/([:;]),$/, '$1'); }
   function intonation(id) {
-    pending.push(A.loadGabc(id).then(function (t) {
-      var b = A.splitGabc(t).body, m = /^([\s\S]*?\((?:[a-m]\d)\)[\s\S]*?)(\(;\)|\(:\)|\(::\)|\(,\))/.exec(b);
-      var clef = (/\(([cf][1-4])\)/.exec(b) || [, 'c4'])[1];
-      // the intonation ends where the choir takes over: Et in terra pax / Patrem omnipotentem
-      var cut = b.search(/\s(Et|Pa)\(/);
-      var into = cut > 0 ? b.slice(0, cut) + ' (::)' : (m ? m[1] + '(::)' : b);
-      return into;
-    }).then(function (g) { return g; }));
-    // drawn in order: a placeholder chant that reads the intonation when it is drawn
     var box = el('div', {class: 'b-chant'}), u = U(box); u.chant = true;
     var w = colWidth();
     pending.push(A.loadGabc(id).then(function (t) {
-      var b = A.splitGabc(t).body, cut = b.search(/\s(Et|Pa)\(/);
-      var g = cut > 0 ? b.slice(0, cut) + ' (::)' : b;
+      var b = A.splitGabc(t).body, cut = b.search(/\s(?:\((?:,|;|:|::)\d?\)\s*)*(Et|Pa)\{?\w*\}?\w*\(/);
+      if (cut <= 0) throw new Error('no intonation found');
+      var g = b.slice(0, cut).replace(/\s*\((?:,|;|:|::)\)\s*$/, '').replace(/\bGL\{ó\}/, 'Gló').replace(/<v>\\emph\{vel\}<\/v>/g, '<i>vel</i> ') + ' (::)';
       return A.renderInto(box, g, {}, null, chantCtx({width: w, size: 14, glyph: 1 / 19, noDrop: true}));
-    }));
+    }).catch(function (e) { box.appendChild(el('p', {class: 'b-err', text: 'Intonation ' + id + ' could not be drawn: ' + e.message})); }));
+    return u;
   }
   function reading(r, cong, pro) {
     var v = TX['r:' + r.ref] || ['', ''], h = readingHead(r), gos = r.type === 'Gospel';
@@ -495,7 +547,9 @@
       // the Gospel's greeting and title are in the Order of Mass just before
       if (BOOK === 'priest' && S.ordo !== 'low' && window.OPMassTones && la) {
         // the lesson, Epistle and Gospel tones (js/app.js toneReading: Proc. O.P. 1913 pp. 408-426)
-        var tr = A.toneReading(J(la), {type: r.type, ref: r.ref, title: J(h.la || '')}, pro), tg = tr && tr[0], rg = tr && tr[1];
+        // a rubric printed inside the reading ("Hic genuflectitur:", M39 p. 37 n. 1) is not sung (v[2]: the text without it)
+        var laSung = v[2] ? (h.open && !dupOpen ? h.open + ' ' : '') + v[2] : la;
+        var tr = A.toneReading(J(laSung), {type: r.type, ref: r.ref, title: J(h.la || '')}, pro), tg = tr && tr[0], rg = tr && tr[1];
         if (tg) gabcInline(tg, {size: 14, glyph: 1 / 19});
         if (rg) gabcInline(rg, {size: 14, glyph: 1 / 19}); else para(la, {cls: 'pr', max: 360});
       } else {
@@ -771,6 +825,7 @@
     if (!S.ordo) S.ordo = params.get('ordo') || 'solemn';
     M = D.masses[S.key]; R = api.rubricsOf(S.key, S.date); ORD = api.ordinaryIds();
     document.title = BOOK_NAME + ' — ' + feastEnglish() + ' ' + iso(S.date);
+    document.body.classList.add('bk-' + BOOK);
     var root = document.getElementById('book');
     root.innerHTML = '';
     var bar = el('div', {class: 'b-bar'}, [

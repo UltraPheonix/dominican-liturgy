@@ -80,7 +80,8 @@ for s in SECTIONS:
         elif it[0] == 'gabc':
             # ('gabc', file in tools/proc/gabc, label, mode): typeset from the Processionarium, drawn with js/chant.js
             if not piece: out.append('<div class="pc-piece">'); piece = True
-            g = open(H + '/gabc/' + it[1] + '.gabc', encoding='utf8').read().split('%%', 1)[1].strip()
+            # op-* files (e.g. op-proc-olumen) live in the site's gabc/ folder; the rest in tools/proc/gabc
+            g = open((R if it[1].startswith('op-') else H) + '/gabc/' + it[1] + '.gabc', encoding='utf8').read().split('%%', 1)[1].strip()
             out.append('<div class="chant pc-gabc" data-label="%s" data-mode="%s"><script type="text/gabc">%s</script></div>' % (
                 E(it[2] if len(it) > 2 else ''), E(str(it[3]) if len(it) > 3 else ''), g.replace('</script', '<\\/script')))
         elif it[0] == 'h': close(); out.append('<h3 class="pc-h">%s<span class="pr-h-en">%s</span></h3>' % (E(it[1]), E(it[2])))

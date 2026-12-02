@@ -23,6 +23,7 @@ COMMON_M39 = {'1': ('C1bvm', 'Commune festorum B. Mariae Virg. (Salve sancta Par
               '20': ('C35s', 'Commune Doctorum (In medio Ecclesiae)'),
               '22': ('C39s', 'Commune Confessoris non Pontificis (Iustus ut palma)'),
               '23': ('C42s', 'Commune Confessoris non Pontificis (Os iusti)'),
+              '25': ('C25abb', 'Commune unius Abbatis (Os iusti), M39 p. 25*'),   # St Columba, Youngstown (C2, 2 Dec.)
               '26': ('C45s', 'Commune Virginis et Martyris (Loquebar); M39 p. 26*, as the Ordo cites'),
               '30': ('C51s', 'Commune unius Virginis non Martyris (Gaudeamus)'),
               '31': ('C55s', 'Commune unius Virginis non Martyris, alia Missa (Dilexisti)'),

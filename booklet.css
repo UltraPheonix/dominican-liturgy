@@ -44,6 +44,8 @@ body[data-page="book"] > header.top, body[data-page="book"] .sheet, body[data-pa
 .b-p.cont{padding-top:0}
 .b-p.i{font-style:italic}
 .b-mk{color:var(--gold);font-weight:500}
+/* the priest's book: rubrics and the S./M./D. marks in red, as in the Missal */
+.bk-priest .b-rub,.bk-priest .b-mk{color:#9c1b26}
 .b-pair{display:grid;grid-template-columns:1fr 1fr;column-gap:6mm;padding-top:3pt}
 .b-pair.cont{padding-top:0}
 .b-pair p{margin:0;text-align:justify}
@@ -107,3 +109,7 @@ body[data-page="book"] > header.top, body[data-page="book"] .sheet, body[data-pa
   .b-page:last-child{break-after:auto}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+/* Holy Week labels in the priest's book (Oratio, Secreta, Pássio …) */
+.b-hl{margin:0;padding-top:6pt;color:var(--deep);font-variant:small-caps;letter-spacing:.08em;font-size:10.5pt}
+.b-hl .b-hl-ref{font-variant:normal;letter-spacing:0;font-style:italic;color:#333}
+.b-hl.c{text-align:center}

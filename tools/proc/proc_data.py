@@ -290,6 +290,12 @@ _at('purificatio', _t('Ant. Ave, grátia'), [('gabc', 'pur_ave', 'Ant.', '1')])
 _at('purificatio', _t('Ant. Adórna'), [('gabc', 'pur_adorna', 'Ant.', '5')])
 _at('purificatio', _t('Ant. Respónsum'), [('gabc', 'pur_responsum', 'Ant.', '2')])
 _at('purificatio', _t('Ant. Hódie'), [('gabc', 'pur_hodie', 'Ant.', '2')])
+# O lumen: named by the rubric of p. 90 ("incipiant Antiphonam O lumen, ut supra, pag. 76"); notes read from p. 76
+# (gabc/op-proc-olumen.gabc, at the site root; build_proc.py takes op-* names from there), text as printed on p. 76
+_at('salve', _r('Deínde Ceroferárii, vel Cantóres'), [
+    ('gabc', 'op-proc-olumen', 'Ant.', '6'),
+    ('txt', 'Ant. O lumen Ecclésiæ, Doctor veritátis, Rosa patiéntiæ, Ebur castitátis, Aquam sapiéntiæ Propinásti gratis: Prædicátor grátiæ, Nos junge beátis. T. P. Allelúia.',
+            'Ant. O light of the Church, teacher of truth, rose of patience, ivory of chastity, thou didst freely pour out the water of wisdom: preacher of grace, join us to the blessed. In Paschaltide: Alleluia.')], after=True)
 
 # tones (prayers and versicles): versicles in the tone of Art. II § IV 3° (pp. 395-396, "in Processionibus"), prayers in the
 # tone of the Orationes ad Horas, Art. III § III (pp. 407-408); each gabc file (tools/proc/gabc/tone_*.gabc) names the rule applied

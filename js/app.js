@@ -484,9 +484,16 @@
       }
     }
     // Tempore Ascensionis (Ascension to the Vigil of Pentecost) the second Alleluia is the one the Missal gives for it
-    if (!temporal && s === 'pasch' && se.asc && se.asc.al && parts.al.length > 1 && d) {
+    // ascAl: the Ascension verse out of the list the data gives for it. The list is [Ascension verse] (M2 fixes, 2 Dec) but
+    // a rebuild (tools/g28/apply.py) may bring back [the Mass's own Alleluia, Ascension verse]: taking the first item would
+    // then sing the Mass's own verse twice. So take the last item that is not the Mass's own (first) Alleluia; else the last.
+    var ascAl = function (list, own) {
+      for (var i = list.length - 1; i >= 0; i--) if (!own || String(list[i].id) !== String(own.id)) return Object.assign({}, list[i]);
+      return Object.assign({}, list[list.length - 1]);
+    };
+    if (!temporal && s === 'pasch' && se.asc && se.asc.al && se.asc.al.length && parts.al.length > 1 && d) {
       var fA = diffDays(d, easter(d.getFullYear()));
-      if (fA >= 39 && fA <= 48) parts.al = [parts.al[0], se.asc.al[0]];
+      if (fA >= 39 && fA <= 48) parts.al = [parts.al[0], ascAl(se.asc.al, parts.al[0])];
     }
     if (key === 'C79s' && d) {
       var md = (d.getMonth() + 1) * 100 + d.getDate(), fE = diffDays(d, easter(d.getFullYear()));
@@ -509,7 +516,7 @@
       var cp = function (a) { return a.map(function (x) { return Object.assign({}, x); }); };
       if (vp.lent && s === 'lent') { parts.al = []; parts.tr = cp(vp.lent); parts.se = []; }
       if (vp.pasch && s === 'pasch') { parts.gr = []; parts.tr = []; parts.al = cp(vp.pasch); }
-      if (vp.asc && s === 'pasch' && d && parts.al.length > 1) { var fV = diffDays(d, easter(d.getFullYear())); if (fV >= 39 && fV <= 48) parts.al = [parts.al[0], Object.assign({}, vp.asc[0])]; }
+      if (vp.asc && vp.asc.length && s === 'pasch' && d && parts.al.length > 1) { var fV = diffDays(d, easter(d.getFullYear())); if (fV >= 39 && fV <= 48) parts.al = [parts.al[0], ascAl(vp.asc, parts.al[0])]; }   // as above (ascAl)
       if (vp.paschParts && s === 'pasch') ['in', 'of', 'co'].forEach(function (p) { if (vp.paschParts[p]) parts[p] = cp(vp.paschParts[p]); });
       if (vp.annum && s !== 'pasch' && s !== 'lent') ['gr', 'al'].forEach(function (p) { if (vp.annum[p]) parts[p] = cp(vp.annum[p]); });
       if (vp.noSe) parts.se = [];
@@ -696,7 +703,8 @@
         var g0, c0;
         if (ownFeriaMass(key)) { g0 = false; c0 = false; }
         // the Title of the church of the house chosen (js/mrank.js houseTitle): XIV "In singulis festis ... Tituli Ecclesiarum nostrarum"
-        else if (r.houseTitle && r.houseTitle.key === key && r.office.key !== key) { g0 = true; c0 = true; }
+        // (also when the Title is the Office of the day, now ranked Totum Duplex I classis: Joseph, 2 Dec. evening)
+        else if (r.houseTitle && r.houseTitle.key === key) { g0 = true; c0 = true; }
         else if (sec0 === 'votivae' && !r.masses.some(function (x) { return x.key === key && /Saturday/.test(x.label || ''); })) {
           // the Order's votive Masses of the week (Rubr. V.1): Gloria outside Septuagesima, except that of Christ the Priest
           // (the Friday Mass of the Holy Cross "feriali ritu", V.1: without Gloria)
@@ -758,7 +766,8 @@
     var said = r.masses.some(function (x) { return x.key === key; }) || r.temporal.keys.indexOf(key) >= 0 || key === o.key;
     // a Mass not of the day, said as a votive Mass of the IV class (R. 352): no Gloria, save Our Lady's Mass on a Saturday
     // (R. 353 a); never the Credo (R. 353 c); "Ite, missa est" (R. 471)
-    if (!said) return isTemporal(key) ? null : {gloria: key === 'C79s' && d.getDay() === 6, credo: false, dismiss: 'ite', votive: 4};
+    // (a feast of the Time in its votive form, masses.js "vot", is such a Mass too: C3, 2 Dec.)
+    if (!said) return isTemporal(key) && !votivePA(key) ? null : {gloria: key === 'C79s' && d.getDay() === 6, credo: false, dismiss: 'ite', votive: 4};
     if (/^Quad6[hfs]$/.test(key)) return null;                    // Holy Week in the rite of 1939 (Joseph, 29 Nov.)
     var f = diffDays(d, easter(d.getFullYear())), md = (d.getMonth() + 1) * 100 + d.getDate(), sun = d.getDay() === 0;
     var tt = clean(D.masses[key] ? D.masses[key].title : '') + ' ' + (o.title || '');
@@ -2737,7 +2746,7 @@
         box.querySelector('.r-cols').remove();
         if (tg) box.appendChild(gabcBox(tg));
         box.appendChild(gabcBox(rg));
-        box.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'r-title', text: gos ? '' : (r.title_en || '')}), rubPlain(r.en || ''), enSrc(r.en_src)]));
+        box.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'r-title', text: gos ? '' : (r.title_en || '')})].concat(rubNodes(r.en || ''), [enSrc(r.en_src)])));   // the rubric in red here too
         return box;
       }
     }

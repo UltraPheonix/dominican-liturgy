@@ -1,0 +1,1725 @@
+[
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C25abb"
+  ],
+  "old": null,
+  "new": {
+   "title": "Commune unius Abbatis",
+   "en": "Common of an Abbot",
+   "page": "25*-26*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 25*-26*: In festo unius Abbatis (Officium Os justi; Collect Intercessio, Secret Sacris altaribus, Postcommunion Protegat, with N.). The chants as the site gives them for the Abbots who take this Mass (St Giles, p. 548).",
+   "parts": {
+    "in": [
+     {
+      "id": 5885
+     }
+    ],
+    "gr": [
+     {
+      "id": 7142
+     }
+    ],
+    "al": [
+     {
+      "id": 7042
+     }
+    ],
+    "of": [
+     {
+      "id": 6021
+     }
+    ],
+    "co": [
+     {
+      "id": 4856
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 7125
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": 7042
+      },
+      {
+       "id": 6824
+      }
+     ]
+    },
+    "asc": {
+     "al": [
+      {
+       "id": 5526
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "introit": "Os justi",
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Ecclesiasticus 45: 1-6",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Matthæus 19: 27-29",
+     "m39": true
+    }
+   ],
+   "color": "white"
+  },
+  "src": "M39 pp. 25*-26* (pdf 380-381)",
+  "why": "the Common of an Abbot, which the Ordo cites for St Columba (Youngstown, 9 Jun.: 'M39: 25*'); texts as St Giles (S0901, from this Common), read on the scan",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C25abb"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 25*-26* (In festo unius Abbatis); English after the St Dominic Missal (1959) for St Giles, the name left as N.",
+   "or": [
+    "Intercéssio nos, quǽsumus Dómine, beáti N. Abbátis comméndet: ut quod nostris méritis non valémus; eius patrocínio assequámur: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Let the intercession of the blessed abbot N., commend us, we pray You, O Lord, so that what we cannot gain by our own merits, we may obtain by his patronage: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Sacris altáribus, Dómine, hóstias superpósitas sanctus N. Abbas, quǽsumus, in salútem nobis proveníre depóscat. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Let the holy abbot N., we beseech You, O Lord, obtain, that the victims laid on this altar may further our salvation: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Prótegat nos, Dómine, cum tui perceptióne sacraménti, beátus N. Abbas, pro nobis intercedéndo: ut et conversatiónis eius experiámur insígnia; et intercessiónis ipsíus percipiámus suffrágia: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "May we be shielded, O Lord, by receiving Your sacrament and by the intercession of the blessed abbot N., so that we may realize the great deeds of his life, and obtain the help of his intercession: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "ai",
+    "se": "ai",
+    "pc": "ai"
+   }
+  },
+  "src": "M39 pp. 25*-26* (pdf 380-381)",
+  "why": "Collect, Secret and Postcommunion as printed",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C25abb"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Ecclesiasticus 45: 1-6",
+    "title": "Léctio libri Sapiéntiæ.",
+    "title_en": "Lesson from the Book of Wisdom.",
+    "la": "Diléctus Deo, et homínibus: cujus memória in benedictióne est. Símilem illum fecit in glória sanctórum, et magnificávit eum in timóre inimicórum, et in verbis suis monstra placávit. Glorificávit illum in conspéctu regum, et jussit illi coram pópulo suo, et osténdit illi glóriam suam. In fide et lenitáte ipsíus sanctum fecit illum, et elégit eum ex omni carne. Audívit enim eum, et vocem ipsíus, et indúxit illum in nubem. Et dedit illi coram præcépta, et legem vitæ et disciplínæ.",
+    "en": "Beloved of God, and men: whose memory is in benediction. He made him like the saints in glory, and magnified him in the fear of his enemies, and with his words he made prodigies to cease. He glorified him in the sight of kings, and gave him commandments in the sight of his people, and shewed him his glory. He sanctified him in his faith, and meekness, and chose him out of all flesh. For he heard him, and his voice, and brought him into a cloud. And he gave him commandments before his face, and a law of life and instruction."
+   },
+   {
+    "type": "Gospel",
+    "ref": "Matthæus 19: 27-29",
+    "title": "Sequéntia sancti Evangélii secúndum Matthǽum.",
+    "title_en": "Continuation of the holy Gospel according to Matthew.",
+    "la": "In illo témpore: Dixit Petrus ad Jesum: Ecce nos relíquimus ómnia, et secúti sumus te: Quid ergo erit nobis? Jesus autem dixit illis: Amen dico vobis, quod vos, qui secúti estis me, in regeneratióne cum séderit Fílius hóminis in sede majestátis suæ, sedébitis et vos super sedes duódecim, judicántes duódecim tribus Israël. Et omnis, qui relíquerit domum, vel fratres, aut soróres, aut patrem, aut matrem, aut uxórem, aut fílios, aut agros propter nomen meum, céntuplum accípiet, et vitam ætérnam possidébit.",
+    "en": "At that time: Peter said to Jesus: Behold we have left all things, and have followed thee: what therefore shall we have? And Jesus said to them: Amen, I say to you, that you, who have followed me, in the regeneration, when the Son of man shall sit on the seat of his majesty, you also shall sit on twelve seats judging the twelve tribes of Israel. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting."
+   }
+  ],
+  "src": "M39 pp. 25*-26* (pdf 380-381)",
+  "why": "the Lesson/Epistle and Gospel as printed; English Douay-Rheims unless labelled",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   3,
+   "items",
+   19
+  ],
+  "old": null,
+  "new": "C25abb",
+  "src": "M39 p. 25*",
+  "why": "in the list of Commons",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C39trin"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa votiva de SS. Trinitate",
+   "en": "Votive Mass of the Most Holy Trinity",
+   "page": "39*-40*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 39*-40*: De SS. Trinitate. Officium Benedicta sit, R. Benedictus es Domine qui intueris, Alleluia Benedictus es Domine Deus patrum, Offertory Benedictus sit Deus Pater, Communion Benedicimus Deum caeli (the chants of Trinity Sunday, Graduale O.P. 1950, pp. 264-266); infra Septuagesimam Tract Benedicant te (p. 61*); T. P. second Alleluia Surrexit Dominus de sepulcro (p. 220), T. Ascens. Ascendens Christus (p. 240). Preface of the Trinity.",
+   "parts": {
+    "in": [
+     {
+      "id": 6120
+     }
+    ],
+    "gr": [
+     {
+      "id": 5268
+     }
+    ],
+    "al": [
+     {
+      "id": 5989
+     }
+    ],
+    "of": [
+     {
+      "id": 5149
+     }
+    ],
+    "co": [
+     {
+      "id": 4804
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 6647,
+       "m39": "p. 40*"
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": 5989,
+       "m39": "p. 40*"
+      },
+      {
+       "id": 5535,
+       "m39": "p. 40*"
+      }
+     ]
+    },
+    "asc": {
+     "al": [
+      {
+       "id": 5526,
+       "m39": "p. 40*"
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "introit": "Benedicta sit",
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "color": "white",
+   "pref": "SS. Trinitate",
+   "readings": [
+    {
+     "type": "Epistle",
+     "ref": "Ad Corinthios 2 13: 11, 13",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 15: 26-27; 16: 1-4",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 pp. 39*-40* (pdf 387-388)",
+  "why": "the votive Mass of the Holy Trinity (Missal's index of votive Masses, p. 442)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C39trin"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 39*-40* (De SS. Trinitate); English: St Dominic Missal 1959 (the prayers as on Trinity Sunday, 'All as on the Feast')",
+   "or": [
+    "Omnípotens sempitérne Deus, qui dedísti fámulis tuis in confessióne veræ fídei, ætérnæ Trinitátis glóriam agnóscere: et in poténtia majestátis adoráre unitátem; quǽsumus, ut ejúsdem fídei firmitáte, ab ómnibus semper muniámur advérsis: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Almighty and everlasting God, You have given Your servants the grace of the true faith, enabling them to acknowledge the glory of the eternal Trinity, and in the power of Your majesty to worship the Unity; we beseech You, that by steadfastness in the same faith, we may ever be defended from all adversities: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Sanctífica, quǽsumus Dómine Deus noster, per tui sancti nóminis invocatiónem, hujus oblatiónis hóstiam: et per eam nosmetípsos tibi pérfice munus ætérnum. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Sanctify this victim we offer, O Lord, our God, we beseech You, through the invocation of Your holy name; and thereby make us an everlasting offering to You: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Profíciat nobis ad salútem córporis et ánimæ, Dómine Deus noster, hujus sacraménti suscéptio; et sempitérnæ sanctæ Trinitátis, ejusdémque indivíduæ unitátis conféssio: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Let our health of body and soul, O Lord our God, be furthered by receiving this sacrament and by confessing the holy and eternal Trinity in the undivided Unity: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "dm",
+    "se": "dm",
+    "pc": "dm"
+   }
+  },
+  "src": "M39 pp. 39*-40* (pdf 387-388)",
+  "why": "Collect, Secret and Postcommunion as printed",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C39trin"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Epistle",
+    "ref": "Ad Corinthios 2 13: 11, 13",
+    "title": "Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios.",
+    "title_en": "Lesson from the Epistle of blessed Paul the Apostle to the Corinthians.",
+    "la": "Fratres: Gaudéte, perfécti estóte, exhortámini, idem sápite, pacem habéte, et Deus pacis, et dilectiónis erit vobíscum. Grátia Dómini nostri Jesu Christi, et cáritas Dei, et communicátio Sancti Spíritus sit cum ómnibus vobis. Amen.",
+    "en": "Brethren: Rejoice, be perfect, take exhortation, be of one mind, have peace; and the God of peace and of love shall be with you. The grace of our Lord Jesus Christ, and the charity of God, and the communication of the Holy Ghost be with you all. Amen."
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 15: 26-27; 16: 1-4",
+    "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me: Et vos testimónium perhibébitis, quia ab inítio mecum estis. Hæc locútus sum vobis, ut non scandalizémini. Absque synagógis fácient vos: sed venit hora, ut omnis, qui intérficit vos, arbitrétur obséquium se præstáre Deo. Et hæc fácient vobis, quia non novérunt Patrem, neque me. Sed hæc locútus sum vobis: ut cum vénerit hora eórum reminiscámini, quia ego dixi vobis.",
+    "en": "At that time: Jesus said to his disciples: When the Paraclete cometh, whom I will send you from the Father, the Spirit of truth, who proceedeth from the Father, he shall give testimony of me. And you shall give testimony, because you are with me from the beginning. These things have I spoken to you, that you may not be scandalized. They will put you out of the synagogues: yea, the hour cometh, that whosoever killeth you, will think that he doth a service to God. And these things will they do to you; because they have not known the Father, nor me. But these things I have told you, that when the hour shall come, you may remember that I told you of them."
+   }
+  ],
+  "src": "M39 pp. 39*-40* (pdf 387-388)",
+  "why": "the Lesson/Epistle and Gospel as printed; English Douay-Rheims unless labelled",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C50nom"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa votiva de SS. Nomine Jesu",
+   "en": "Votive Mass of the Most Holy Name of Jesus",
+   "page": "50*-51*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 50*-51*: De SS. Nomine Jesu. The chants of the feast (Graduale O.P. 1950, pp. 40-42): Officium In nomine Jesu, R. Laudate pueri, Alleluia Turris fortissima, Offertory Ab ortu solis, Communion Benedic anima mea; infra Septuagesimam Tract Laudabo nomen Dei (p. 73*); T. P. second Alleluia Usque modo (p. 230). Preface of the Nativity.",
+   "parts": {
+    "in": [
+     {
+      "id": 5934
+     }
+    ],
+    "gr": [
+     {
+      "id": 5092
+     }
+    ],
+    "al": [
+     {
+      "id": 5593
+     }
+    ],
+    "of": [
+     {
+      "id": 6216
+     }
+    ],
+    "co": [
+     {
+      "id": 5873
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 4836,
+       "m39": "p. 50*"
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": 5593,
+       "m39": "p. 50*"
+      },
+      {
+       "id": 5323,
+       "m39": "p. 50*"
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "introit": "In nomine Jesu",
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "color": "white",
+   "pref": "Nativitate",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Actus Apostolorum 4: 8-12",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Lucas 2: 21",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 pp. 50*-51* (pdf 393)",
+  "why": "the votive Mass of the Holy Name (index p. 442)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C50nom"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 50*-51* (De SS. Nomine Jesu); English: St Dominic Missal 1959 (as on the feast, 'All as on the Feast, p. 51')",
+   "or": [
+    "Deus, qui unigénitum Fílium tuum constituísti humáni géneris Salvatórem, et Jesum vocári jussísti: concéde propítius, ut cujus sanctum Nomen venerámur in terris; ejus quoque aspéctu perfruámur in cælis: Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O God, who ordained Your Only-begotten Son to be the Savior of mankind, and commanded that He be called Jesus, mercifully grant that, as we have sanctified His holy name on earth, we may be-gladdened by His face in heaven: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "In veneratióne Nóminis dilectíssimi Fílii Dómini nostri, misericordiárum Pater, devótis méntibus hóstias immolámus, supplíciter deprecántes, ut corda nostra ejus Nóminis dulcédine impinguári, et in nullo nisi in te Deo vero delectári fácias. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "With devout hearts we offer these victims, O Father of mercies, in honor of the name of Your most beloved Son, our Lord; and we humbly pray that You would make our hearts overflow with the sweetness of His name, and rejoice in no one but You, the true God: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Sacrosáncta mystéria, quæ súmpsimus, Dómine, in honórem amabilíssimi Nóminis Fílii tui Dómini nostri Jesu Christi, concéde quǽsumus: ut afféctum nostrum ad hoc salutíferum Nomen Jesu diligéndum inflámment; et ad jubilándum in Deo salutári nostro felíciter promóveant: Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Grant, we beseech You, O Lord, that these most sacred mysteries, which we have received in honor of the most lovable name of Your Son, our Lord Jesus Christ, may enkindle our hearts to love this saving name of Jesus and may happily incite us to rejoice in God our Savior: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "dm",
+    "se": "dm",
+    "pc": "dm"
+   }
+  },
+  "src": "M39 pp. 50*-51* (pdf 393)",
+  "why": "Collect, Secret and Postcommunion as printed",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C50nom"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Actus Apostolorum 4: 8-12",
+    "title": "Léctio Actuum Apostolórum.",
+    "title_en": "Lesson from the Acts of the Apostles.",
+    "la": "In diébus illis: Petrus replétus Spíritu Sancto dixit: Príncipes pópuli, et senióres audíte: Si nos hódie dijudicámur in benefácto hóminis infírmi, in quo iste salvus factus est, notum sit ómnibus vobis, et omni plebi Israel: quia in nómine Dómini nostri Jesu Christi Nazaréni, quem vos crucifixístis, quem Deus suscitávit a mórtuis, in hoc iste astat coram vobis sanus. Hic est lapis, qui reprobátus est a vobis ædificántibus, qui factus est in caput ánguli: et non est in álio áliquo salus. Nec enim áliud nomen est sub cælo datum homínibus, in quo opórteat nos salvos fíeri.",
+    "en": "In those days: Peter, filled with the Holy Ghost, said to them: Ye princes of the people, and ancients, hear: If we this day are examined concerning the good deed done to the infirm man, by what means he hath been made whole: Be it known to you all, and to all the people of Israel, that by the name of our Lord Jesus Christ of Nazareth, whom you crucified, whom God hath raised from the dead, even by him this man standeth here before you whole. This is the stone which was rejected by you the builders, which is become the head of the corner. Neither is there salvation in any other. For there is no other name under heaven given to men, whereby we must be saved."
+   },
+   {
+    "type": "Gospel",
+    "ref": "Lucas 2: 21",
+    "title": "Sequéntia sancti Evangélii secúndum Lucam.",
+    "title_en": "Continuation of the holy Gospel according to Luke.",
+    "la": "In illo témpore: Postquam consummáti sunt dies octo ut circumciderétur puer: vocátum est nomen ejus Jesus, quod vocátum est ab Angelo, priúsquam in útero conciperétur.",
+    "en": "At that time: And after eight days were accomplished, that the child should be circumcised, his name was called JESUS, which was called by the angel, before he was conceived in the womb."
+   }
+  ],
+  "src": "M39 pp. 50*-51* (pdf 393)",
+  "why": "the Lesson/Epistle and Gospel as printed; English Douay-Rheims unless labelled",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C61ang"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa votiva de Angelis",
+   "en": "Votive Mass of the Angels",
+   "page": "61*-62*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 61*-62*: De Angelis. Officium Benedicite Dominum, Offertory Stetit Angelus, Communion Benedicite omnes Angeli (the chants of St Michael, Graduale O.P. 1950, pp. 436-440); the Gradual Laudate Dominum de caelis, the Alleluia In conspectu Angelorum and the Tract Angelis suis (infra Septuagesimam) have no Dominican melody available here: the Missal's text. T. P. second Alleluia Angelus Domini (p. 214), T. Ascens. Ascendit Deus (p. 240).",
+   "parts": {
+    "in": [
+     {
+      "id": 6138
+     }
+    ],
+    "gr": [
+     {
+      "id": null,
+      "m39": "p. 61*",
+      "vtext": "Laudáte Dóminum de cælis: laudáte eum in excélsis. ℣. Laudáte eum omnes Angeli ejus: laudáte eum omnes virtútes ejus.",
+      "vnote": "Missale O.P. (1939), p. 61*: the Gradual (Ps. 148), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "al": [
+     {
+      "id": null,
+      "m39": "p. 61*",
+      "vtext": "Allelúia, allelúia. ℣. In conspéctu Angelórum psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo. Allelúia.",
+      "vnote": "Missale O.P. (1939), p. 61*: the Alleluia (Ps. 137), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "of": [
+     {
+      "id": 5330
+     }
+    ],
+    "co": [
+     {
+      "id": 5241
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": null,
+       "m39": "p. 62*",
+       "vtext": "Ángelis suis Deus mandávit de te: ut custódiant te in ómnibus viis tuis. ℣. In mánibus portábunt te: ne forte offéndas ad lápidem pedem tuum. ℣. Super áspidem et basilíscum ambulábis: et conculcábis leónem et dracónem.",
+       "vnote": "Missale O.P. (1939), p. 62*: the Tract (Ps. 90), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": null,
+       "m39": "p. 61*",
+       "vtext": "Allelúia, allelúia. ℣. In conspéctu Angelórum psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo. Allelúia.",
+       "vnote": "Missale O.P. (1939), p. 61*: the first Alleluia (Ps. 137), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      },
+      {
+       "id": 6824,
+       "m39": "p. 62*"
+      }
+     ]
+    },
+    "asc": {
+     "al": [
+      {
+       "id": 5352,
+       "m39": "p. 62*"
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "introit": "Benedicite Dominum",
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "color": "white",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Apocalypsis 5: 11-14",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 1: 47-51",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 pp. 61*-62* (pdf 398-399)",
+  "why": "the votive Mass of the Angels (index p. 442)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C61ang"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 61*-62* (De Angelis); English: St Dominic Missal 1959 (the Collect and Secret as on St Michael; the Postcommunion from the Mass of the Angels, p. 1263)",
+   "or": [
+    "Deus, qui miro órdine Angelórum ministéria, hominúmque dispénsas: concéde propítius ut a quibus tibi ministrantibus in cælo semper assístitur: ab his in terra vita nostra muniátur: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O God, who in a wondrous order dispose the ministries of men and angels; mercifully grant, that those who always stand before Your face and minister to You in heaven, may also guard our lives on earth: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Hóstias tibi, Dómine, laudis offérimus, supplíciter deprecántes: ut eásdem, Angélico pro nobis interveniénte suffrágio, et placátus accípias, et ad salútem nostram proveníre concédas. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "We offer to You, O Lord, a sacrifice of praise, humbly beseeching You that through the intercession of the angels, You would graciously accept it and let it be an aid for our salvation: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Repléti, Dómine, benedictióne cælésti, supplíciter implorámus: ut quod frágili celebrámus offício; sanctórum Angelórum atque Archangelórum nobis prodésse sentiámus auxílio: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Filled with this heavenly blessing, we humbly entreat You, O Lord, that what we celebrate with faltering homage, we may feel to be profitable to us through the help of the holy angels and archangels: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "dm",
+    "se": "dm",
+    "pc": "dm"
+   }
+  },
+  "src": "M39 pp. 61*-62* (pdf 398-399)",
+  "why": "Collect, Secret and Postcommunion as printed",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C61ang"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Apocalypsis 5: 11-14",
+    "title": "Léctio libri Apocalýpsis beáti Joánnis Apóstoli.",
+    "title_en": "Lesson from the Book of the Apocalypse of blessed John the Apostle.",
+    "la": "In diébus illis: Audívi vocem Angelórum multórum in circúitu throni, et animálium, et seniórum: Et erat númerus eórum míllia míllium, dicéntium voce magna: Dignus est Agnus, qui occísus est, accípere virtútem, et divinitátem, et sapiéntiam, et fortitúdinem, et honórem, et glóriam, et benedictiónem. Et omnem creatúram, quæ in cælo est, et super terram, et sub terra, et quæ sunt in mari, et quæ in eo: omnes audívi dicéntes: Sedénti in throno, et Agno: benedíctio, et honor, et glória, et potéstas in sǽcula sæculórum. Et quátuor animália dicébant, Amen. Et vigínti quátuor senióres cecidérunt in fácies suas: et adoravérunt vivéntem in sǽcula sæculórum.",
+    "en": "In those days: I heard the voice of many angels round about the throne, and the living creatures, and the ancients; and the number of them was thousands of thousands, Saying with a loud voice: The Lamb that was slain is worthy to receive power, and divinity, and wisdom, and strength, and honour, and glory, and benediction. And every creature, which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them: I heard all saying: To him that sitteth on the throne, and to the Lamb, benediction, and honour, and glory, and power, for ever and ever. And the four living creatures said: Amen. And the four and twenty ancients fell down on their faces, and adored him that liveth for ever and ever."
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 1: 47-51",
+    "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Vidit Jesus Nathánaël veniéntem ad se, et dicit de eo: Ecce vere Israëlíta, in quo dolus non est. Dicit ei Nathánaël: Unde me nosti? Respóndit Jesus, et dixit ei: Priúsquam te Philíppus vocáret, cum esses sub ficu, vidi te. Respóndit ei Nathánaël, et ait: Rabbi, tu es Fílius Dei, tu es Rex Israel. Respóndit Jesus, et dixit ei: Quia dixi tibi, Vidi te sub ficu, credis: majus his vidébis. Et dicit ei: Amen, amen dico vobis, vidébitis cælum apértum, et Ángelos Dei ascendéntes, et descendéntes supra Fílium hóminis.",
+    "en": "At that time: Jesus saw Nathanael coming to him: and he saith of him: Behold an Israelite indeed, in whom there is no guile. Nathanael saith to him: Whence knowest thou me? Jesus answered, and said to him: Before that Philip called thee, when thou wast under the fig tree, I saw thee. Nathanael answered him, and said: Rabbi, thou art the Son of God, thou art the King of Israel. Jesus answered, and said to him: Because I said unto thee, I saw thee under the fig tree, thou believest: greater things than these shalt thou see. And he saith to him: Amen, amen I say to you, you shall see the heaven opened, and the angels of God ascending and descending upon the Son of man."
+   }
+  ],
+  "src": "M39 pp. 61*-62* (pdf 398-399)",
+  "why": "the Lesson/Epistle and Gospel as printed; English Douay-Rheims unless labelled",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C63pp"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa votiva de SS. Petro et Paulo Apostolis",
+   "en": "Votive Mass of Sts Peter and Paul, Apostles",
+   "page": "63*-64*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 63*-64*: De SS. Petro et Paulo Apostolis, extra tempus Paschale (Officium Mihi autem, R. Constitues eos, Alleluia Nimis honorati, Offertory In omnem terram, Communion Vos qui secuti estis: Graduale O.P. 1950, Commune Apostolorum pp. 1*-6*; infra Septuagesimam Tract Qui seminant, p. 23*) and tempore Paschali (Officium Protexisti, p. 15*; Alleluia Nimis honorati and In die resurrectionis meae; Offertory Repleti sumus; Communion Ego sum vitis, p. 455; T. Ascens. Ascendens Christus): 'Oratio, cum reliquis omnibus, ut supra'. The Alleluia In die resurrectionis and the Offertory Repleti sumus have no Dominican melody available here: the Missal's text. Preface of the Apostles.",
+   "parts": {
+    "in": [
+     {
+      "id": 4899
+     }
+    ],
+    "gr": [
+     {
+      "id": 9858
+     }
+    ],
+    "al": [
+     {
+      "id": 5348
+     }
+    ],
+    "of": [
+     {
+      "id": 6618
+     }
+    ],
+    "co": [
+     {
+      "id": 5171
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 4978,
+       "m39": "p. 63*"
+      }
+     ]
+    },
+    "pasch": {
+     "in": [
+      {
+       "id": 4864,
+       "m39": "p. 64*"
+      }
+     ],
+     "al": [
+      {
+       "id": 5348,
+       "m39": "p. 64*"
+      },
+      {
+       "id": null,
+       "m39": "p. 64*",
+       "vtext": "Allelúia. ℣. In die resurrectiónis meæ, dicit Dóminus, præcédam vos in Galilǽam. Allelúia.",
+       "vnote": "Missale O.P. (1939), p. 64*: the second Alleluia of Paschaltide (Matth. 26), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      }
+     ],
+     "of": [
+      {
+       "id": null,
+       "m39": "p. 64*",
+       "vtext": "Repléti sumus mane misericórdia tua: et exsultávimus, et delectáti sumus, allelúia.",
+       "vnote": "Missale O.P. (1939), p. 64*: the Offertory of Paschaltide (Ps. 89), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      }
+     ],
+     "co": [
+      {
+       "id": 7015,
+       "m39": "p. 64*"
+      }
+     ]
+    },
+    "asc": {
+     "al": [
+      {
+       "id": 5526,
+       "m39": "p. 64*"
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "introit": "Mihi autem",
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "color": "red",
+   "pref": "Apostolis",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Actus Apostolorum 5: 12-16",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Matthæus 19: 27-29",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 pp. 63*-64* (pdf 399-400)",
+  "why": "the votive Mass of Sts Peter and Paul, with its Paschaltide form (index p. 442)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C63pp"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 63*-64* (De SS. Petro et Paulo); English: AI translation of the Missal's Latin (no St Dominic Missal text), as in the Octave, 6 Jul.",
+   "or": [
+    "Deus, cujus déxtera beátum Petrum ambulántem in flúctibus, ne mergerétur, eréxit: et Coapóstolum ejus Paulum tértio naufragántem de profúndo pélagi liberávit; exáudi nos propítius, et concéde, ut ambórum méritis æternitátis glóriam consequámur: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O God, whose right hand lifted up blessed Peter as he walked upon the waves, lest he should sink, and delivered his fellow Apostle Paul, three times shipwrecked, from the depth of the sea: graciously hear us, and grant that by the merits of them both we may attain the glory of eternity: who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Offérimus tibi Dómine preces et múnera, quæ ut tuo sint digna conspéctu, Apostolórum tuórum Petri et Pauli précibus adjuvémur. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "We offer You, O Lord, our prayers and gifts; and that they may be worthy of Your sight, may we be helped by the prayers of Your apostles Peter and Paul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Prótege Dómine pópulum tuum: et Apostolórum tuórum Petri et Pauli patrocínio confidéntem; perpétua defensióne consérva: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Protect, O Lord, Your people, who trust in the patronage of Your Apostles Peter and Paul, and keep them with everlasting defence: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "ai",
+    "se": "ai",
+    "pc": "ai"
+   }
+  },
+  "src": "M39 pp. 63*-64* (pdf 399-400)",
+  "why": "Collect, Secret and Postcommunion as printed",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C63pp"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Actus Apostolorum 5: 12-16",
+    "title": "Léctio Actuum Apostolórum.",
+    "title_en": "Lesson from the Acts of the Apostles.",
+    "la": "In diébus illis: Per manus autem Apostolórum fiébant signa et prodígia multa in plebe. Et erant unanímiter omnes in pórticu Salomónis. Ceterórum autem nemo audébat se conjúngere illis: sed magnificábat eos pópulus. Magis autem augebátur credéntium in Dómino multitúdo virórum ac mulíerum, ita ut in platéas ejícerent infírmos, et pónerent in léctulis ac grabátis, ut veniénte Petro, saltem umbra illíus obumbráret quemquam illórum, et liberaréntur ab infirmitátibus suis. Concurrébat autem et multitúdo vicinárum civitátum Jerúsalem, afferéntes ægros, et vexátos a spirítibus immúndis: qui curabántur omnes.",
+    "en": "In those days: And by the hands of the apostles were many signs and wonders wrought among the people. And they were all with one accord in Solomon’s porch. But of the rest no man durst join himself unto them; but the people magnified them. And the multitude of men and women who believed in the Lord, was more increased: Insomuch that they brought forth the sick into the streets, and laid them on beds and couches, that when Peter came, his shadow at the least, might overshadow any of them, and they might be delivered from their infirmities. And there came also together to Jerusalem a multitude out of the neighbouring cities, bringing sick persons, and such as were troubled with unclean spirits; who were all healed."
+   },
+   {
+    "type": "Gospel",
+    "ref": "Matthæus 19: 27-29",
+    "title": "Sequéntia sancti Evangélii secúndum Matthǽum.",
+    "title_en": "Continuation of the holy Gospel according to Matthew.",
+    "la": "In illo témpore: Dixit Petrus ad Jesum: Ecce nos relíquimus ómnia, et secúti sumus te: Quid ergo erit nobis? Jesus autem dixit illis: Amen dico vobis, quod vos, qui secúti estis me, in regeneratióne cum séderit Fílius hóminis in sede majestátis suæ, sedébitis et vos super sedes duódecim, judicántes duódecim tribus Israel. Et omnis, qui relíquerit domum, vel fratres, aut soróres, aut patrem, aut matrem, aut uxórem, aut fílios, aut agros propter nomen meum, céntuplum accípiet, et vitam ætérnam possidébit.",
+    "en": "At that time: Peter said to Jesus: Behold we have left all things, and have followed thee: what therefore shall we have? And Jesus said to them: Amen, I say to you, that you, who have followed me, in the regeneration, when the Son of man shall sit on the seat of his majesty, you also shall sit on twelve seats judging the twelve tribes of Israel. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting."
+   }
+  ],
+  "src": "M39 pp. 63*-64* (pdf 399-400)",
+  "why": "the Lesson/Epistle and Gospel as printed; English Douay-Rheims unless labelled",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C47pass"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa votiva de Poenis seu Passione D. N. J. C.",
+   "en": "Votive Mass of the Sufferings or Passion of Our Lord Jesus Christ",
+   "page": "47*-50*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 47*-50*: In honorem poenarum, seu Passionis D. N. J. C. Infra Septuagesimam Tract Vere languores (Graduale O.P. 1950, p. 70*); T. P. second Alleluia Surrexit Christus (p. 222), T. Ascens. Ascendens Christus (p. 240); Offertory Improperium (p. 157); Communion Foderunt (p. 73*; the Missal here reads 'et dinumeraverunt'). The Officium Ecce vidimus, the Gradual Sicut ovis and the Alleluia O vos omnes have no Dominican melody available here: the Missal's text. Preface of the Cross.",
+   "parts": {
+    "in": [
+     {
+      "id": null,
+      "m39": "p. 47*",
+      "vtext": "Ecce vídimus Dóminum Jesum non habéntem spéciem, neque decórem: aspéctus ejus in eo non est: hic peccáta nostra portávit, et pro nobis ómnibus dolens: ipse autem vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: cujus livóre sanáti sumus. T. P. Allelúia, allelúia. ℣. Ps. 2 Astitérunt reges terræ, et príncipes convenérunt in unum advérsus Dóminum, et advérsus Christum ejus. Glória Patri.",
+      "vnote": "Missale O.P. (1939), p. 47*: the Officium (Isa. 53), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "gr": [
+     {
+      "id": null,
+      "m39": "p. 48*",
+      "vtext": "Sicut ovis ad occisiónem ductus est, et dum male tractarétur, non apéruit os suum: tráditus est ad mortem, ut vivificáret pópulum suum. ℣. Ipse vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: et nos reputávimus eum quasi leprósum, percússum a Deo et humiliátum.",
+      "vnote": "Missale O.P. (1939), p. 48*: the Gradual (Isa. 53), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "al": [
+     {
+      "id": null,
+      "m39": "p. 48*",
+      "vtext": "Allelúia, allelúia. ℣. O vos omnes, qui transítis per viam, atténdite, et vidéte si est dolor sicut dolor meus. Allelúia.",
+      "vnote": "Missale O.P. (1939), p. 48*: the Alleluia (Thren. 1), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "of": [
+     {
+      "id": 5089
+     }
+    ],
+    "co": [
+     {
+      "id": 5170
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 5630,
+       "m39": "p. 48*"
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": null,
+       "m39": "p. 48*",
+       "vtext": "Allelúia, allelúia. ℣. O vos omnes, qui transítis per viam, atténdite, et vidéte si est dolor sicut dolor meus. Allelúia.",
+       "vnote": "Missale O.P. (1939), p. 48*: the first Alleluia (Thren. 1), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      },
+      {
+       "id": 6350,
+       "m39": "p. 48*"
+      }
+     ]
+    },
+    "asc": {
+     "al": [
+      {
+       "id": 5526,
+       "m39": "p. 48*"
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "introit": "Ecce vidimus",
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "color": "red",
+   "pref": "Sancta Cruce",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Isaias 53: 1-7",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 19: 1-18",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 pp. 47*-50* (pdf 391-392)",
+  "why": "the votive Mass in honour of the Passion (index p. 442)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C47pass"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 47*-50* (De poenis seu Passione D. N. J. C.); English: AI translation of the Missal's Latin (no St Dominic Missal text)",
+   "or": [
+    "Omnípotens sempitérne Deus, qui passiónem Fílii tui Dómini nostri Jesu Christi in prétium redemptiónis humánæ misericórditer suscepísti: concéde propítius, ut sicut hódie pœnárum et dolórum passiónis ejus memóriam celebrámus; ita eorúmdem fructus mereámur esse partícipes: Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Almighty and everlasting God, who in Your mercy accepted the passion of Your Son, our Lord Jesus Christ, as the price of mankind's redemption: mercifully grant that, as we keep today the memory of the pains and sorrows of His passion, so we may deserve to share in their fruits: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Omnípotens sempitérne Deus, qui Christi Fílii tui beáta passióne nos réparas, consérva in nobis ópera misericórdiæ tuæ: ut in hujus celebritáte mystérii, perpétua devotióne vivámus. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Almighty and everlasting God, who restore us by the blessed passion of Christ, Your Son, preserve in us the works of Your mercy, that in the celebration of this mystery we may live in unceasing devotion: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Refécti vitálibus aliméntis, omnípotens Deus, te supplíciter exorámus; ut sicut pœnas et dolóres, quos Fílius tuus Dóminus noster in sua passióne sustínuit, devóto celebrámus afféctu: ita benígno semper nos prótegas auxílio; et contínua pietáte ab omni malo præsérves: Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Refreshed with the food of life, almighty God, we humbly beseech You that, as we keep with devoted love the pains and sorrows which Your Son, our Lord, endured in His passion, so You would ever protect us with Your kindly help and in Your constant goodness keep us from all evil: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "ai",
+    "se": "ai",
+    "pc": "ai"
+   }
+  },
+  "src": "M39 pp. 47*-50* (pdf 391-392)",
+  "why": "Collect, Secret and Postcommunion as printed",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C47pass"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Isaias 53: 1-7",
+    "title": "Léctio Isaíæ Prophétæ.",
+    "title_en": "Lesson from the Prophet Isaias.",
+    "la": "In diébus illis: Dixit Isaías: Dómine, quis crédidit audítui nostro? et bráchium Dómini cui revelátum est? Et ascéndet sicut virgúltum coram eo, et sicut radix de terra sitiénti: Non est spécies ei, neque decor: Et vídimus eum, et non erat aspéctus, et desiderávimus eum: despéctum, et novíssimum virórum, virum dolórum, et sciéntem infirmitátem: Et quasi abscónditus vultus ejus et despéctus, unde nec reputávimus eum. Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit: Et nos putávimus eum quasi leprósum, et percússum a Deo et humiliátum. Ipse autem vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: Disciplína pacis nostræ super eum, et livóre ejus sanáti sumus. Omnes nos quasi oves errávimus, unusquísque in viam suam declinávit: et pósuit Dóminus in eo iniquitátem ómnium nostrum. Oblátus est quia ipse vóluit, et non apéruit os suum: Sicut ovis ad occisiónem ducétur, et quasi agnus coram tondénte se obmutéscet, et non apériet os suum.",
+    "en": "In those days: Isaias said: Lord, who hath believed our report? and to whom is the arm of the Lord revealed? And he shall grow up as a tender plant before him, and as a root out of a thirsty ground: there is no beauty in him, nor comeliness: and we have seen him, and there was no sightliness, that we should be desirous of him: Despised, and the most abject of men, a man of sorrows, and acquainted with infirmity: and his look was as it were hidden and despised, whereupon we esteemed him not. Surely he hath borne our infirmities and carried our sorrows: and we have thought him as it were a leper, and as one struck by God and afflicted. But he was wounded for our iniquities, he was bruised for our sins: the chastisement of our peace was upon him, and by his bruises we are healed. All we like sheep have gone astray, every one hath turned aside into his own way: and the Lord hath laid on him the iniquity of us all. He was offered because it was his own will, and he opened not his mouth: he shall be led as a sheep to the slaughter, and shall be dumb as a lamb before his shearer, and he shall not open his mouth."
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 19: 1-18",
+    "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Apprehéndit Pilátus Jesum, et flagellávit. Et mílites plecténtes corónam de spinis, imposuérunt cápiti ejus: et veste purpúrea circumdedérunt eum. Et veniébant ad eum, et dicébant: Ave Rex Iudæórum: Et dabant ei álapas. Exívit ergo íterum Pilátus foras, et dicit eis: Ecce addúco vobis eum foras, ut cognoscátis quia nullam invénio in eo causam. (Exívit ergo Jesus portans corónam spíneam, et purpúreum vestiméntum): Et dicit eis: Ecce homo. Cum ergo vidíssent eum Pontífices, et minístri, clamábant, dicéntes: Crucifíge, crucifíge eum. Dicit eis Pilátus: Accípite eum vos, et crucifígite: Ego enim non invénio in eo causam. Respondérunt ei Iudǽi: Nos legem habémus, et secúndum legem debet mori, quia Fílium Dei se fecit. Cum ergo audísset Pilátus hunc sermónem, magis tímuit. Et ingréssus est prætórium íterum: et dixit ad Jesum: Unde es tu? Jesus autem respónsum non dedit ei. Dicit ergo ei Pilátus: Mihi non loquéris? Nescis quia potestátem hábeo crucifígere te, et potestátem hábeo dimíttere te? Respóndit Jesus: Non habéres potestátem advérsum me ullam, nisi tibi datum esset désuper. Proptérea qui me trádidit tibi, majus peccátum habet. Et exínde quærébat Pilátus dimíttere eum. Iudǽi autem clamábant dicéntes: Si hunc dimíttis, non es amícus Cǽsaris. Omnis enim, qui se regem facit, contradícit Cǽsari. Pilátus autem cum audísset hos sermónes, addúxit foras Jesum: et sedit pro tribunáli, in loco, qui dícitur Lithóstrotos, Hebráice autem Gábbatha. Erat autem parascéve Paschæ, hora quasi sexta, et dicit Iudǽis: Ecce rex vester. Illi autem clamábant: Tolle, tolle, crucifíge eum. Dicit eis Pilátus: Regem vestrum crucifígam? Respondérunt pontífices: Non habémus regem, nisi Cǽsarem. Tunc ergo trádidit eis illum, ut crucifigerétur. Suscepérunt autem Jesum, et eduxérunt. Et bájulans sibi crucem exívit in eum, qui dícitur Calváriæ, locum, Hebráice autem Gólgotha: ubi crucifixérunt eum, et cum eo álios duos, hinc et hinc, médium autem Jesum.",
+    "en": "At that time: Pilate took Jesus, and scourged him. And the soldiers platting a crown of thorns, put it upon his head; and they put on him a purple garment. And they came to him, and said: Hail, king of the Jews; and they gave him blows. Pilate therefore went forth again, and saith to them: Behold, I bring him forth unto you, that you may know that I find no cause in him. (Jesus therefore came forth, bearing the crown of thorns and the purple garment.) And he saith to them: Behold the Man. When the chief priests, therefore, and the servants, had seen him, they cried out, saying: Crucify him, crucify him. Pilate saith to them: Take him you, and crucify him: for I find no cause in him. The Jews answered him: We have a law; and according to the law he ought to die, because he made himself the Son of God. When Pilate therefore had heard this saying, he feared the more. And he entered into the hall again, and he said to Jesus: Whence art thou? But Jesus gave him no answer. Pilate therefore saith to him: Speakest thou not to me? knowest thou not that I have power to crucify thee, and I have power to release thee? Jesus answered: Thou shouldst not have any power against me, unless it were given thee from above. Therefore, he that hath delivered me to thee, hath the greater sin. And from henceforth Pilate sought to release him. But the Jews cried out, saying: If thou release this man, thou art not Caesar’s friend. For whosoever maketh himself a king, speaketh against Caesar. Now when Pilate had heard these words, he brought Jesus forth, and sat down in the judgment seat, in the place that is called Lithostrotos, and in Hebrew Gabbatha. And it was the parasceve of the pasch, about the sixth hour, and he saith to the Jews: Behold your king. But they cried out: Away with him; away with him; crucify him. Pilate saith to them: Shall I crucify your king? The chief priests answered: We have no king but Caesar. Then therefore he delivered him to them to be crucified. And they took Jesus, and led him forth. And bearing his own cross, he went forth to that place which is called Calvary, but in Hebrew Golgotha. Where they crucified him, and with him two others, one on each side, and Jesus in the midst."
+   }
+  ],
+  "src": "M39 pp. 47*-50* (pdf 391-392)",
+  "why": "the Lesson/Epistle and Gospel as printed; English Douay-Rheims unless labelled",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C44cor"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa votiva de SS. Corde Jesu",
+   "en": "Votive Mass of the Most Sacred Heart of Jesus",
+   "page": "44*-46*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 44*-46*: De SS. Corde Jesu. 'Ubi (positis ponendis ad mentem Decretorum S. R. C.) cantatur aut etiam legitur Missa Votiva de SS. Corde Jesu, Feria sexta quae prima in unoquoque mense occurrit, dicatur cum Gloria in excelsis Deo, Credo, unica Oratione ... et in fine Missae Evangelio In principio erat Verbum. Coram Sanctissimo exposito omittatur Memoria de SS. Sacramento.' None of its chants has a Dominican melody available here: the Missal's texts. Preface of the Nativity (from Septuagesima to the Vigil of Pentecost that of the Cross).",
+   "parts": {
+    "in": [
+     {
+      "id": null,
+      "m39": "p. 44*",
+      "vtext": "Egredímini et vidéte fíliæ Sion regem Salomónem in diadémate, quo coronávit eum mater sua in die desponsatiónis ejus, et in die lætítiæ cordis ejus. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+      "vnote": "Missale O.P. (1939), p. 44*: the Officium (Cant. 3), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "gr": [
+     {
+      "id": null,
+      "m39": "p. 45*",
+      "vtext": "Dícite fíliæ Sion: Ecce rex tuus venit tibi mansuétus: ℣. Non erit tristis, neque turbuléntus: non clamábit nec audiétur vox ejus foris.",
+      "vnote": "Missale O.P. (1939), p. 45*: the Gradual (Matth. 21; Isa. 42), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "al": [
+     {
+      "id": null,
+      "m39": "p. 45*",
+      "vtext": "Allelúia, allelúia. ℣. Díscite a me, quia mitis sum, et húmilis corde: et inveniétis réquiem animábus vestris. Allelúia.",
+      "vnote": "Missale O.P. (1939), p. 45*: the Alleluia (Matth. 11), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "of": [
+     {
+      "id": null,
+      "m39": "p. 45*",
+      "vtext": "Dómine Deus, in simplicitáte cordis mei lætus óbtuli univérsa: et pópulum tuum vidi cum ingénti gáudio tibi offérre donária: Deus Israel, custódi hanc voluntátem cordis eórum. T. P. Allelúia.",
+      "vnote": "Missale O.P. (1939), p. 45*: the Offertory (1 Paralip. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "co": [
+     {
+      "id": null,
+      "m39": "p. 45*",
+      "vtext": "Gustáte et vidéte quóniam suávis est Dóminus: in ætérnum misericórdia ejus. T. P. Allelúia.",
+      "vnote": "Missale O.P. (1939), p. 45*: the Communion (Ps. 33), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": null,
+       "m39": "p. 45*",
+       "vtext": "Ego autem sum vermis et non homo: oppróbrium hóminum, et abjéctio plebis. ℣. Omnes vidéntes me derisérunt me: locúti sunt lábiis, et movérunt caput. ℣. Sicut aqua effúsus sum, et dispérsa sunt ómnia ossa mea: factum est cor meum tamquam cera liquéscens in médio ventris mei.",
+       "vnote": "Missale O.P. (1939), p. 45*: the Tract (Ps. 21), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": null,
+       "m39": "p. 45*",
+       "vtext": "Allelúia, allelúia. ℣. Dómine Deus meus clamávi ad te, et sanásti me: eduxísti ab inférno ánimam meam.",
+       "vnote": "Missale O.P. (1939), p. 45*: the first Alleluia of Paschaltide (Ps. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      },
+      {
+       "id": null,
+       "m39": "p. 45*",
+       "vtext": "Allelúia. ℣. Convertísti planctum meum in gáudium mihi: conscidísti saccum meum, et circumdedísti me lætítia. Allelúia.",
+       "vnote": "Missale O.P. (1939), p. 45*: the second Alleluia of Paschaltide (Ps. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "introit": "Egredimini",
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "color": "white",
+   "pref": "Nativitate",
+   "readings": [
+    {
+     "type": "Epistle",
+     "ref": "Ad Ephesios 3: 8-9, 14-19",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 15: 9-16",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 pp. 44*-46* (pdf 389-390)",
+  "why": "the votive Mass of the Sacred Heart (index p. 442)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C44cor"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 44*-46* (De SS. Corde Jesu); English: AI translation of the Missal's Latin (the St Dominic Missal 1959 gives the later Mass Cogitationes)",
+   "or": [
+    "Fac nos, Dómine Jesu, sanctíssimi Cordis tui virtútibus índui, et afféctibus inflammári: ut et imágini bonitátis tuæ confórmes; et tuæ redemptiónis mereámur esse partícipes: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Grant us, O Lord Jesus, to be clothed with the virtues of Your most holy Heart and set on fire by its affections, that, made like to the image of Your goodness, we may deserve to share in Your redemption: who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Illo nos igne, quǽsumus Dómine, Spíritus Sanctus inflámmet, quem Dóminus noster Jesus Christus e penetrálibus Cordis sui misit in terram, et vóluit veheménter accéndi: Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "May the Holy Spirit, we beseech You, O Lord, set us on fire with that fire which our Lord Jesus Christ sent forth upon the earth from the depths of His Heart, and willed to be vehemently kindled: who lives and reigns with You in the unity of the same Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Prǽbeant nobis, Dómine Jesu, divínum tua sancta fervórem: quo dulcíssimi Cordis tui suavitáte percépta, discámus terréna despícere; et amáre cæléstia: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "May Your holy mysteries, O Lord Jesus, give us divine fervour, that, having tasted the sweetness of Your most loving Heart, we may learn to despise the things of earth and to love the things of heaven: who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "ai",
+    "se": "ai",
+    "pc": "ai"
+   }
+  },
+  "src": "M39 pp. 44*-46* (pdf 389-390)",
+  "why": "Collect, Secret and Postcommunion as printed",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C44cor"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Epistle",
+    "ref": "Ad Ephesios 3: 8-9, 14-19",
+    "title": "Léctio Epístolæ beáti Pauli Apóstoli ad Ephésios.",
+    "title_en": "Lesson from the Epistle of blessed Paul the Apostle to the Ephesians.",
+    "la": "Fratres: Mihi ómnium sanctórum mínimo data est grátia hæc, in Géntibus evangelizáre investigábiles divítias Christi, et illumináre omnes, quæ sit dispensátio sacraménti abscónditi a sǽculis in Deo, qui ómnia creávit. Hujus rei grátia flecto génua mea ad Patrem Dómini nostri Jesu Christi, ex quo omnis patérnitas in cælis et in terra nominátur, ut det vobis secúndum divítias glóriæ suæ virtúte corroborári per Spíritum ejus in interiórem hóminem, Christum habitáre per fidem in córdibus vestris: In caritáte radicáti, et fundáti, ut possítis comprehéndere cum ómnibus sanctis, quæ sit latitúdo, et longitúdo, et sublímitas, et profúndum: Scire étiam supereminéntem sciéntiæ caritátem Christi, ut impleámini in omnem plenitúdinem Dei.",
+    "en": "Brethren: To me, the least of all the saints, is given this grace, to preach among the Gentiles, the unsearchable riches of Christ, And to enlighten all men, that they may see what is the dispensation of the mystery which hath been hidden from eternity in God, who created all things: For this cause I bow my knees to the Father of our Lord Jesus Christ, Of whom all paternity in heaven and earth is named, That he would grant you, according to the riches of his glory, to be strengthened by his Spirit with might unto the inward man, That Christ may dwell by faith in your hearts; that being rooted and founded in charity, You may be able to comprehend, with all the saints, what is the breadth, and length, and height, and depth: To know also the charity of Christ, which surpasseth all knowledge, that you may be filled unto all the fulness of God."
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 15: 9-16",
+    "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Dixit Jesus discípulis suis: Sicut diléxit me Pater, et ego diléxi vos. Manéte in dilectióne mea. Si præcépta mea servavéritis, manébitis in dilectióne mea, sicut et ego Patris mei præcépta servávi, et máneo in ejus dilectióne. Hæc locútus sum vobis: ut gáudium meum in vobis sit: et gáudium vestrum impleátur. Hoc est præcéptum meum, ut diligátis ínvicem, sicut diléxi vos. Majórem hac dilectiónem nemo habet, ut ánimam suam ponat quis pro amícis suis. Vos amíci mei estis, si fecéritis quæ ego præcípio vobis. Jam non dicam vos servos: quia servus nescit quid fáciat dóminus ejus. Vos autem dixi amícos: quia ómnia quæcúmque audívi a Patre meo, nota feci vobis. Non vos me elegístis: sed ego elégi vos, et pósui vos ut eátis, et fructum afferátis: et fructus vester máneat: ut quodcúmque petiéritis Patrem in nómine meo, det vobis.",
+    "en": "At that time: Jesus said to his disciples: As the Father hath loved me, I also have loved you. Abide in my love. If you keep my commandments, you shall abide in my love; as I also have kept my Father’s commandments, and do abide in his love. These things I have spoken to you, that my joy may be in you, and your joy may be filled. This is my commandment, that you love one another, as I have loved you. Greater love than this no man hath, that a man lay down his life for his friends. You are my friends, if you do the things that I command you. I will not now call you servants: for the servant knoweth not what his lord doth. But I have called you friends: because all things whatsoever I have heard of my Father, I have made known to you. You have not chosen me: but I have chosen you; and have appointed you, that you should go, and should bring forth fruit; and your fruit should remain: that whatsoever you shall ask of the Father in my name, he may give it you."
+   }
+  ],
+  "src": "M39 pp. 44*-46* (pdf 389-390)",
+  "why": "the Lesson/Epistle and Gospel as printed; English Douay-Rheims unless labelled",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C62jos"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa votiva de S. Joseph",
+   "en": "Votive Mass of St Joseph",
+   "page": "62* (315-317)",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), p. 62*: 'De S. Joseph. Officium Adjutor et protector, ut in Solemnitate ejusdem, Feria IV infra Hebdomadam II post Oct. Paschae, pag. 315, cum iis, quae pro Missis votivis ibidem notantur. Praefatio de S. Joseph, Et te in veneratione.' P. 316: 'In Missis votivis extra Temp. Pasch.' R. Justus ut palma (Graduale O.P. 1950, p. 372) and Alleluia Fac nos innocuam (p. 367); infra Septuagesimam Tract Qui seminant (p. 23*); in Paschaltide the Alleluias of the Solemnity.",
+   "parts": {
+    "in": [
+     {
+      "id": 5757
+     }
+    ],
+    "gr": [
+     {
+      "id": 6266,
+      "m39": "p. 316"
+     }
+    ],
+    "al": [
+     {
+      "id": 4830,
+      "m39": "p. 316"
+     }
+    ],
+    "of": [
+     {
+      "id": 5712
+     }
+    ],
+    "co": [
+     {
+      "id": 7212
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 4978,
+       "m39": "p. 316"
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": 6599
+      },
+      {
+       "id": 4830
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "introit": "Adjutor et protector",
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "color": "white",
+   "pref": "S. Ioseph",
+   "readings": [
+    {
+     "type": "Epistle",
+     "ref": "Genesis 49: 22-26",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Lucas 3: 21-23",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 p. 62* (pdf 398), pp. 315-317 (pdf 195-196)",
+  "why": "the votive Mass of St Joseph (index p. 442: the Solemnity with its votive parts)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C62jos"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), p. 62* and pp. 315-317 (as the Solemnity of St Joseph); English: St Dominic Missal 1959 (the Solemnity)",
+   "or": [
+    "Deus, qui ineffábili providéntia beátum Ioseph sanctíssimæ Genitrícis tuæ sponsum elígere dignátus es: præsta quǽsumus, ut quem protectórem venerámur in terris; intercessórem habére mereámur in cælis: Qui vivis et regnas cum Deo Patre; in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O God, who in Your ineffable providence deigned to choose blessed Joseph to be the spouse of Your most holy Mother; grant, we beseech You, that while we honor him as our protector on earth, we may deserve to have him as our intercessor in heaven: who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Sanctíssimæ Genitrícis tuæ sponsi patrocínio suffúlti, rogámus, Dómine, cleméntiam tuam: ut corda nostra fácias terréna cuncta despícere, ac te verum Deum perfécta caritáte dilígere: Qui vivis et regnas cum Deo Patre; in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Upheld by the protection of the spouse of Your most holy Mother we beseech Your mercy, O Lord, to make our hearts despise earthly things, and love You, the true God, with a perfect love: who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Divíni múneris fonte refécti, quǽsumus Dómine Deus noster: ut sicut nos facis beáti Ioseph protectióne gaudére; ita eius méritis et intercessióne, cæléstis glóriæ fácias esse partícipes: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Refreshed at the fountainhead of Your divine gift, we beseech You, O Lord our God; that even as You make us enjoy the protection of the blessed Joseph, so You would also make us, through His merits and pleadings, to share in the glory of heaven: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "dm",
+    "se": "dm",
+    "pc": "dm"
+   }
+  },
+  "src": "M39 p. 62* (pdf 398), pp. 315-317 (pdf 195-196)",
+  "why": "Collect, Secret and Postcommunion as printed",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C62jos"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Genesis 49: 22-26",
+    "title": "Léctio libri Genesis.",
+    "title_en": "Lesson from the Book of Genesis.",
+    "la": "Fílius accréscens Joseph, fílius accréscens et decórus aspéctu: Fíliæ discurrérunt super murum. Sed exasperavérunt eum, et jurgáti sunt, inviderúntque illi habéntes jácula. Sedit in forti arcus ejus, et dissolúta sunt víncula brachiórum et mánuum illíus per manus poténtis Jacob: Inde pastor egréssus est, lapis Israël. Deus patris tui erit adjútor tuus, et omnípotens benedícet tibi benedictiónibus cæli désuper, benedictiónibus abýssi jacéntis deórsum, benedictiónibus úberum et vulvæ. Benedictiónes patris tui confortátæ sunt benedictiónibus patrum ejus: donec veníret desidérium cóllium æternórum: Fiant in cápite Joseph, et in vértice Nazarǽi inter fratres suos.",
+    "en": "Joseph is a growing son, a growing son and comely to behold; the daughters run to and fro upon the wall. But they that held darts provoked him, and quarrelled with him, and envied him. His bow rested upon the strong, and the bands of his arms and his hands were loosed, by the hands of the mighty one of Jacob: thence he came forth a pastor, the stone of Israel. The God of thy father shall be thy helper, and the Almighty shall bless thee with the blessings of heaven above, with the blessings of the deep that lieth beneath, with the blessings of the breasts and of the womb. The blessings of thy father are strengthened with the blessings of his fathers: until the desire of the everlasting hills should come; may they be upon the head of Joseph, and upon the crown of the Nazarite among his brethren."
+   },
+   {
+    "type": "Gospel",
+    "ref": "Lucas 3: 21-23",
+    "title": "Sequéntia sancti Evangélii secúndum Lucam.",
+    "title_en": "Continuation of the holy Gospel according to Luke.",
+    "la": "In illo témpore: Factum est autem cum baptizarétur omnis pópulus, et Jesu baptizáto, et oránte, apértum est cælum: et descéndit Spíritus Sanctus corporáli spécie sicut colúmba in ipsum: Et vox de cælo facta est: Tu es fílius meus diléctus, in te complácui mihi. Et ipse Jesus erat incípiens quasi annórum trigínta, ut putabátur, fílius Joseph.",
+    "en": "At that time: It came to pass, when all the people were baptized, that Jesus also being baptized and praying, heaven was opened; And the Holy Ghost descended in a bodily shape, as a dove upon him; and a voice came from heaven: Thou art my beloved Son; in thee I am well pleased. And Jesus himself was beginning about the age of thirty years; being (as it was supposed) the son of Joseph."
+   }
+  ],
+  "src": "M39 p. 62* (pdf 398), pp. 315-317 (pdf 195-196)",
+  "why": "the Lesson/Epistle and Gospel as printed; English Douay-Rheims unless labelled",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items",
+   17
+  ],
+  "old": null,
+  "new": "C39trin",
+  "src": "M39 p. 442 (Index Missarum Votivarum)",
+  "why": "in the list of votive Masses",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items",
+   18
+  ],
+  "old": null,
+  "new": "C44cor",
+  "src": "M39 p. 442 (Index Missarum Votivarum)",
+  "why": "in the list of votive Masses",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items",
+   19
+  ],
+  "old": null,
+  "new": "C47pass",
+  "src": "M39 p. 442 (Index Missarum Votivarum)",
+  "why": "in the list of votive Masses",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items",
+   20
+  ],
+  "old": null,
+  "new": "C50nom",
+  "src": "M39 p. 442 (Index Missarum Votivarum)",
+  "why": "in the list of votive Masses",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items",
+   21
+  ],
+  "old": null,
+  "new": "C61ang",
+  "src": "M39 p. 442 (Index Missarum Votivarum)",
+  "why": "in the list of votive Masses",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items",
+   22
+  ],
+  "old": null,
+  "new": "C62jos",
+  "src": "M39 p. 442 (Index Missarum Votivarum)",
+  "why": "in the list of votive Masses",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items",
+   23
+  ],
+  "old": null,
+  "new": "C63pp",
+  "src": "M39 p. 442 (Index Missarum Votivarum)",
+  "why": "in the list of votive Masses",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S1208",
+   "vot"
+  ],
+  "old": null,
+  "new": {
+   "pg": "pp. 334-335",
+   "label": "Votive Mass (\"In Missis votivis\")",
+   "lent": [
+    {
+     "id": null,
+     "m39": "p. 334",
+     "vtext": "Fundaménta ejus in móntibus sanctis: díligit Dóminus portas Sion super ómnia tabernácula Jacob. ℣. Gloriósa dicta sunt de te, cívitas Dei. ℣. Homo natus est in ea: et ipse fundávit eam Altíssimus.",
+     "vnote": "Missale O.P. (1939), p. 334: the Tract of the votive Mass infra Septuagesimam (Ps. 86), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+    }
+   ],
+   "pasch": [
+    {
+     "id": null,
+     "m39": "p. 334",
+     "vtext": "Allelúia, allelúia. ℣. Tu glória Jerúsalem, tu lætítia Israel, tu honorificéntia pópuli nostri. Allelúia.",
+     "vnote": "Missale O.P. (1939), p. 334: the first Alleluia of the votive Mass in Paschaltide, as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+    },
+    {
+     "id": 4982,
+     "m39": "p. 334"
+    }
+   ]
+  },
+  "src": "M39 p. 334 (pdf 206)",
+  "why": "'In Missis votivis infra Septuagesimam, omissis Alleluia et Versu sequenti, dicitur Tractus Ps. 86 Fundamenta ... Tempore Paschali, omisso R., dicitur Alleluia, alleluia. V. Tu gloria Jerusalem ... Alleluia. V. Tota pulchra es, Maria'",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0915",
+   "vot"
+  ],
+  "old": null,
+  "new": {
+   "pg": "p. 559",
+   "label": "Votive Mass (\"In Missis votivis\")",
+   "noSe": true,
+   "pasch": [
+    {
+     "id": "op-g50-stabat-sancta-al",
+     "m39": "p. 313"
+    },
+    {
+     "id": null,
+     "m39": "p. 559",
+     "vtext": "Allelúia. ℣. O vos omnes, qui transítis per viam, atténdite et vidéte, si est dolor sicut dolor meus. Allelúia.",
+     "vnote": "Missale O.P. (1939), p. 559: the second Alleluia of the votive Mass in Paschaltide (Thren. 1), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+    }
+   ]
+  },
+  "src": "M39 p. 559 (pdf 318)",
+  "why": "'In Missis votivis omittitur Sequentia et Credo, et Tempore Paschali dicitur: Secundum Alleluia. Thren. 1, 12 O vos omnes'; the first Alleluia Stabat sancta Maria (p. 313)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "ChristusRex",
+   "vot"
+  ],
+  "old": null,
+  "new": {
+   "pg": "p. 606",
+   "label": "Votive Mass (\"In Missis votivis\")",
+   "lent": [
+    {
+     "id": null,
+     "m39": "p. 606",
+     "vtext": "Ipse invocábit me: Pater meus es tu: Deus meus, et suscéptor salútis meæ. ℣. Et ego primogénitum ponam illum: excélsum præ régibus terræ. ℣. Et ponam in sǽculum sǽculi semen ejus: et thronum ejus sicut dies cæli.",
+     "vnote": "Missale O.P. (1939), p. 606: the Tract of the votive Mass after Septuagesima (Ps. 88), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+    }
+   ],
+   "pasch": [
+    {
+     "id": 7399,
+     "m39": "p. 606"
+    },
+    {
+     "id": null,
+     "m39": "p. 606",
+     "vtext": "Allelúia. ℣. Habet in vestiménto et in fémore suo scriptum: Rex regum, et Dóminus dominántium. Allelúia.",
+     "vnote": "Missale O.P. (1939), p. 606: the second Alleluia of the votive Mass in Paschaltide (Apoc. 19), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+    }
+   ]
+  },
+  "src": "M39 p. 606 (pdf 342)",
+  "why": "'In Missis votivis post Septuagesimam ... Tractus Ps. 88 Ipse invocabit ... Temp. Pasch.: Alleluia, alleluia. V. Dan. 7 Potestas ejus ... Alleluia. V. Apoc. 19 Habet in vestimento'",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "Epi1",
+   "vot"
+  ],
+  "old": null,
+  "new": {
+   "pg": "pp. 36-37",
+   "label": "Votive Mass (\"In Missis votivis\")",
+   "lent": [
+    {
+     "id": null,
+     "m39": "p. 36",
+     "vtext": "Hóstiam et oblatiónem noluísti, corpus autem aptásti mihi. ℣. Holocáustum et pro peccáto non postulásti: tunc dixi: Ecce vénio. ℣. In cápite libri scriptum est de me: Ut fáciam, Deus, voluntátem tuam.",
+     "vnote": "Missale O.P. (1939), p. 36: the Tract of the votive Mass after Septuagesima (Hebr. 10; Ps. 39), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+    }
+   ],
+   "pasch": [
+    {
+     "id": null,
+     "m39": "p. 36",
+     "vtext": "Allelúia, allelúia. ℣. Beátus homo qui audit me, et qui vígilat ad fores meas quotídie, et obsérvat ad postes óstii mei. Allelúia.",
+     "vnote": "Missale O.P. (1939), p. 36: the first Alleluia of the votive Mass in Paschaltide (Prov. 8), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+    },
+    {
+     "id": null,
+     "m39": "p. 36",
+     "vtext": "Allelúia. ℣. Vita nostra est abscóndita cum Christo in Deo. Allelúia.",
+     "vnote": "Missale O.P. (1939), p. 36: the second Alleluia of the votive Mass in Paschaltide (Col. 3), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+    }
+   ]
+  },
+  "src": "M39 p. 36 (pdf 52)",
+  "why": "the Holy Family: 'In Missis votivis post Septuagesimam ... Tractus Hebr. 10 Hostiam ... Tempore autem Paschali omittitur R. et ejus loco dicitur: Alleluia, alleluia. V. Prov. 8 Beatus homo ... Alleluia. V. Col. 3 Vita nostra'",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "SCJ",
+   "vot"
+  ],
+  "old": null,
+  "new": {
+   "pg": "supplement pp. 8-9",
+   "label": "Votive Mass (\"In Missis votivis\")",
+   "lent": [
+    {
+     "id": 5680,
+     "m39": "suppl. p. 8"
+    }
+   ],
+   "pasch": [
+    {
+     "id": 5588,
+     "m39": "suppl. p. 8"
+    },
+    {
+     "id": 6350,
+     "m39": "suppl. p. 8"
+    }
+   ],
+   "paschParts": {
+    "of": [
+     {
+      "id": null,
+      "m39": "suppl. p. 9",
+      "vtext": "Holocáustum et pro peccáto non postulásti; tunc dixi: Ecce vénio. In cápite libri scriptum est de me ut fácerem voluntátem tuam: Deus meus, vólui et legem tuam in médio Cordis mei, allelúia.",
+      "vnote": "Missale O.P. (1939), suppl. p. 9: the Offertory of the votive Mass in Paschaltide (Ps. 39), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "co": [
+     {
+      "id": null,
+      "m39": "suppl. p. 9",
+      "vtext": "Si quis sitit, véniat ad me et bibat, allelúia, allelúia.",
+      "vnote": "Missale O.P. (1939), suppl. p. 9: the Communion of the votive Mass in Paschaltide (Joann. 7), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ]
+   }
+  },
+  "src": "M39 supplement pp. 8-9 (pdf 363-364)",
+  "why": "the Sacred Heart: 'In Missis votivis infra Septuagesimam ... Tractus Ps. 102 Misericors; Tempore autem Paschali, omisso R., dicitur Alleluia ... Tollite jugum ... Temp. Resurr. secundum Alleluia Surrexit Christus; Tempore vero Paschali, in Missis votivis, sic mutatur Offertorium: Holocaustum ...; Communio: Si quis sitit'",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0501",
+   "vot"
+  ],
+  "old": null,
+  "new": {
+   "pg": "supplement pp. 1-2",
+   "label": "Votive Mass (\"In Missis votivis\")",
+   "annum": {
+    "gr": [
+     {
+      "id": null,
+      "m39": "suppl. p. 1",
+      "vtext": "Beátus quicúmque times Dóminum, qui ámbulas in viis ejus. ℣. Labórem mánuum tuárum manducábis et bene tibi erit.",
+      "vnote": "Missale O.P. (1939), suppl. p. 1: the Gradual of the votive Mass outside Paschaltide (Ps. 127), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "al": [
+     {
+      "id": 4830,
+      "m39": "suppl. p. 2"
+     }
+    ]
+   },
+   "lent": [
+    {
+     "id": 6463,
+     "m39": "suppl. p. 2"
+    }
+   ]
+  },
+  "src": "M39 supplement pp. 1-2 (pdf 365-366)",
+  "why": "St Joseph the Worker: 'In Missis votivis extra Tempus Paschale dicitur: R. Ps. 127 Beatus quicumque ... Alleluia, alleluia. V. Fac nos innocuam ... Infra Septuagesimam ... Tractus Psalm. 20 Desiderium'",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0501",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 4830,
+     "m39": "suppl. p. 1"
+    },
+    {
+     "id": 6824,
+     "m39": "suppl. p. 1"
+    }
+   ]
+  },
+  "src": "M39 supplement p. 1 (pdf 365)",
+  "why": "the feast (always in Paschaltide): 'Temp. Resurr. secundum Alleluia. Matth. 28 Angelus Domini' after Fac nos innocuam (it showed one Alleluia)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0501",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5526,
+     "m39": "suppl. p. 1"
+    }
+   ]
+  },
+  "src": "M39 supplement p. 1 (pdf 365)",
+  "why": "'Temp. Ascens. secundum Alleluia. Eph 4 Ascendens'",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0118",
+   "vot"
+  ],
+  "old": null,
+  "new": {
+   "pg": "supplement p. 2",
+   "label": "Votive Mass (\"In Missis votivis\")",
+   "pasch": [
+    {
+     "id": 4858,
+     "m39": "suppl. p. 2"
+    },
+    {
+     "id": 5130,
+     "m39": "suppl. p. 2"
+    }
+   ],
+   "asc": [
+    {
+     "id": 5526,
+     "m39": "suppl. p. 2"
+    }
+   ]
+  },
+  "src": "M39 supplement p. 2 (pdf 360)",
+  "why": "St Margaret of Hungary: 'In Missis votivis Tempore Paschali, omisso R., dicitur: Alleluia, alleluia. V. Phil. 3 Omnia detrimentum ... Temp. Resurr. secundum Alleluia Surrexit Dominus, et occurrens ... Temp. Ascens. secundum Alleluia Ascendens'",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0822",
+   "vot"
+  ],
+  "old": null,
+  "new": {
+   "pg": "supplement pp. 5-6",
+   "label": "Votive Mass (\"In Missis votivis\")"
+  },
+  "src": "M39 supplement pp. 5-6 (pdf 361-362)",
+  "why": "the Immaculate Heart: its votive Tract Nunc ergo and Paschaltide Alleluias are already in its season sets ('In Missis votivis infra Septuagesimam ... Tractus Prov. 8 Nunc ergo ... Tempore autem Paschali ... Magnificat')",
+  "op": "add"
+ }
+]

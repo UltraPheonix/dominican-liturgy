@@ -101,6 +101,10 @@ for p in last['particular']:
         md = '%02d%02d' % (MON[m.group(1)], int(m.group(2)))
     mm = re.search(r'\(?\s*l?M\s?\.?\s?33.*$', t)
     if mm and not refs: refs = mm.group(0); t = t[:mm.start()]
+    # the Ordo's misprint (C26, C27, Detroit): "Mar. 18: S. ANNÆ, PATRON. ARCHIDIŒCESIS I cl. (M33: 465; M39: 507; M65: 487)", printed
+    # under the date of the archbishop's installation, while the Mass it cites, M39 p. 507, is St Anne's of 26 July (Joseph, 2 Dec.:
+    # "fix the date and use the Mass the Ordo cites")
+    if md == '0318' and re.search(r'S\. ANN', t) and re.search(r'M39:?\s*507\b', refs or ''): md = '0726'
     t = re.sub(r'\]\s*\(\s*M\s?33.*$', '', t)   # an entry joined to the next bracketed note (Mexicali, 22 Mar.)
     t = re.sub(r'\bc\(l\b', 'cl', t); t = re.sub(r'\s+(\d+|R)$', '', t.strip()).strip(' []')
     f = {}
@@ -119,6 +123,7 @@ for p in last['particular']:
                 sc = kscore(t, mtitle(k))
                 if sc > best[0]: best = (sc, k)
         if best[0] >= .5: key = best[1]
+        if not key and re.match(r'S\. RAPHA[EË]LIS, PATRON', t): key = 'S1024'   # Madison's patron is the Archangel (C2, 2 Dec.: kept as built before)
     if not key:     # the saint of the day in the Kalendarium, raised to a patron's rank (S. Francisci, co-patron, 4 Oct.)
         for r in days.get(md, []):
             if r[2] and tokens(t) and tokens(r[0]) and sorted(tokens(t))[0:1] and (set(list(tokens(t))[:1]) & tokens(r[0]) or (tokens(t) & tokens(r[0]) and len(tokens(t) & tokens(r[0])) >= 1 and next(iter(sorted(tokens(t) & tokens(r[0])))) == sorted(tokens(r[0]))[0])):

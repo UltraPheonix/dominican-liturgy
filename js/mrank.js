@@ -316,6 +316,15 @@
         same.patron = same.patron || p.patron;
       } else out.push({kind: 'feast', key: p.key, title: p.title, rank: 'Totum Duplex I classis', pv: PV.orderI, md: mmdd(d), order: 99, note: '', patron: p.patron, place: true});
     });
+    // the Title of the church of the house chosen: a Totum Duplex of the I class in that church, which takes its place in the
+    // precedence of the day like the patrons above (Joseph, 2 Dec. 2026 evening: "Title of a House's own church: Totum Duplex
+    // I class"; before, only an extra Mass of the day, Rubr. VII.1)
+    var ht0 = houseTitle(d, t);
+    if (ht0 && ht0.key) {
+      var sameT = out.filter(function (c) { return (c.kind === 'feast' || c.kind === 'tfeast') && c.key === ht0.key; })[0];
+      if (sameT) { if (!(sameT.pv >= PV.orderI)) { sameT.rank = 'Totum Duplex I classis'; sameT.pv = PV.orderI; } sameT.patron = sameT.patron || 'Title of the church'; }
+      else out.push({kind: 'feast', key: ht0.key, title: ht0.title, rank: 'Totum Duplex I classis', pv: PV.orderI, md: mmdd(d), order: 99, note: '', patron: 'Title of the church', place: true});
+    }
     return out;
   }
   // the place's days: the Dedication of the cathedral and the principal patrons (I class in the Ordo; "Patron. Second." and the
@@ -341,7 +350,8 @@
   // the house chosen: the Title(s) of its church ("TIT. ECCL.", "CO-TIT. ECCL." in the Ordo). The Missal names the Title of
   // the church (Rubr. VI.3, VII.1-3, XIV) but gives it no rank, and keeps the Dedication of the Order's consecrated churches on
   // 22 October (Kalendarium, M39 p. 20: "In Ecclesiis consecratis: Dedicatio propriae Ecclesiae"): the Title is offered as a
-  // Mass of the day (VII.1: "de eo in sua die permittitur una Missa in cantu"), the Office is not changed (question for Joseph)
+  // Mass of the day (VII.1: "de eo in sua die permittitur una Missa in cantu"). Joseph, 2 Dec. evening: the Title is a Totum
+  // Duplex of the I class (candidates() ranks it so); this offered Mass remains only when it is impeded
   function houseTitle(d, t) {
     var md = mmdd(d), out = null;
     if (!OPTS.convent) return null;
@@ -664,6 +674,9 @@
     var sBar = x.duplex ? 'a feast Totum Duplex or Duplex' : (x.sunday || x.resumed) ? 'a Sunday (or its Mass resumed)' : x.privFeria ? 'a privileged feria' : x.privVigil ? 'a privileged vigil' : x.privOct ? 'within a privileged octave' : x.cls1 || x.cls2 ? 'a feast of the I or II class' : '';
     v.cantata = sBar ? no(sBar, 'Rubr. gen. V.8, p. 49', 'permittuntur singulis diebus liberis ab Officio Toto Duplici, Duplici, a Dominicis quibusvis licet resumptis vel quoad Missam translatis, et ab aliqua ex Feriis, Vigiliis aut Octavis privilegiatis', 'tit-v-8')
       : yes('sung', 'Rubr. gen. V.8, p. 49', 'Missae votivae in cantu, quamvis non sint pro re gravi et publica simul causa, permittuntur singulis diebus liberis ab Officio Toto Duplici, Duplici', 'tit-v-8');
+    // its Gloria as a private votive Mass, by the rite of the day (IX.2: "Missae votivae privatae ... conformantur ritui diei";
+    // Joseph, 2 Dec. evening)
+    v.cantata.gloria = 'privata';
     // V.4 (p. 48): the solemn votive Mass "pro re gravi et publica simul causa"
     var sunI = x.sunday && (t.pv >= PV.sundayI);
     var gBar = sunI ? 'a Sunday of the I class' : /^(Dec24|Pasc6s)$/.test(t.key) ? 'the Vigil of ' + (t.key === 'Dec24' ? 'Christmas' : 'Pentecost') : x.privFeria ? 'a privileged feria'
