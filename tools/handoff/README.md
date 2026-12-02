@@ -443,3 +443,30 @@ Pushed in one batch (see git log). Rulings of 2 Dec are in RULINGS.md. Open work
   (the burial, "Et ecce vir") is in the Lamentation tone ADAPTED from p. 440 (rules in gen_passion.js) for Joseph to
   check. Next: marcus, joannes (same command), passio (Matthew: its printed ending is T.lamentation; Mt 27:63-65 in the
   normal tones by ruling Q7).
+
+## NEXT SESSION, FIRST: fix the Passion settings (Joseph, 2 Dec 16:50: "we need to fix a lot of errors with this passion stuff")
+St Luke (v281, gabc/op-passio-lc-*, Holy Wednesday) is a DRAFT. Go through it with Joseph, section by section, against the
+Processionarium pp. 435-440 (TONES.md) and Fr Smith's English Luke (GradualeOP, luke_op), then fix gen_passion.js / tones.js:
+1. Where the cadences fall: members are cut only at the Missal's ":" ";" "." "?"; long narrator sentences recite for whole
+   lines; commas never get a mediation. Decide with Joseph when a comma (or a long member) takes the mediation/flexio.
+2. Cadences before another voice ("Et misit Petrum, et Joánnem, dicens:" gets the before-Christ cadence on "Joánnem, dicens"):
+   check each turn-end against p. 436 (which words the cadence spans; short "dicens:" / "ait:" alone?).
+3. Paragraph breaks inside a sentence (lucas_parts.txt para 2/3 "…in quam intrat, | et dicétis…") are forced into a
+   mediation: join such paragraphs for singing, or follow the Missal's own sentence.
+4. Christus: the full incipit at EVERY sentence (ruling Q2) — confirm it sounds right in long speeches; check the
+   mediation/final on short sentences and questions (interr).
+5. "S" (all other speakers: Peter, the maid, Pilate, Herod, the thieves, the centurion) all take the turba tone: confirm
+   the book means one Synagoga voice for all of them (p. 439).
+6. The "*" in lucas_parts.txt para 15 ("…de ore ejus. * C Et surgens") is dropped: find what the Missal means by it.
+7. The burial section in the Lamentation tone is ADAPTED (p. 440 prints only Matthew's): Joseph to check the rules
+   (re-intonation f g, half bar = Parascéven pattern, sentence end = Pilátum-dicéntes, last = custódibus; B flat inside,
+   natural at the end). The second printed half-bar shape (sepúlcrum) disagrees with the first; commas ignored.
+8. Flats: Chronista finals and before-Christ with B flat (Q3), clamor/end cadences flat (Q8), "lápidem" natural (Q6):
+   spot-check in the output.
+9. Display: each paragraph's chant above its text; consider a "show the chant" toggle and voice labels (C / ✠ / S) in red;
+   check phone layout (overlap check: python3 /tmp/ovl/check.py, copy it into tools/check/ first).
+10. Then generate Mark (Tue), John (Good Friday), Matthew (Palm Sunday; printed Lamentation ending T.lamentation, Mt
+    27:63-65 in the normal tones) with the fixed generator, and a PDF of each for Joseph (render via the site's
+    OPChant + Chrome page.pdf, as done for Luke).
+Also still open from today (see above): both calendars with the same features; the 1939 items; Holy Week preces
+"Et ne nos" in tone 3; the altar-washing chants check; chant everything sung.
