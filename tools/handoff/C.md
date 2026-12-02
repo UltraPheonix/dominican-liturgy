@@ -47,3 +47,35 @@
    Second pass: a sample against TONES.md and against Fr Smith's English Mark (uploads, not to be copied).
    The ending of each Passion in the Lamentation tone (p. 440) only where the Missal's Passion text has it.
 5. Hand up READY with the G: lines for tools/hw39/*.src (Lead B / coordinator integrates).
+
+## State 2 Dec 2026 (worker; nothing committed, nothing wired in, no Passion generated)
+- p. 440 (pdf 456) read at 400 dpi, each staff checked by eye at 3-4x; recorded in TONES.md. "crucifige eum.
+  Crucifigatur." is c2 (C clef on the 2nd line), flat on l (B): cru(i) ci(i) fí(lxl) ge(kJIH) e(j) um(i) /
+  Cru(i) ci(lxl) fi(kJIH) gá(j) tur(i). Lamentation ending "Altera autem die ... custodibus" is c4, read note by note.
+- Engine: tools/passion/tones.js (chronista / christus / turba with all cadences of TONES.md, Joseph's Q1-Q5,
+  the Sententiae variae and clamors as fixed settings, the Lamentation ending, score() with clef changes).
+  Shapes the book does not print throw "UNPRINTED: ..." (nothing invented).
+- Tests: tools/passion/test_tones.js: 54 pass (every printed example note for note; each gabc compiles with
+  gregorio, run in the output dir because kpse refuses absolute -o paths). A rough survey of the 4 Passion texts
+  (/tmp/pt/survey.js, scratch) sets ~840 members and refuses ~75, by the questions below.
+- Decisions to confirm: Q4 also for the turba mediation ("mediatur ut ipsa vox textus", p. 439), not for Christus;
+  Christus final on a dactyl = all post-tonics d, from the book's "Sí(...) ti(d) o(d)" (p. 438); "Crucifíge eum."
+  (Mk 15:13-14) = the printed part after the bar of "Tolle, tolle, crucifige eum" (p. 440); turba final with no
+  syllable between the accents / one post-tonic composed as the book's "Tu ví(hi)de(h)ris", "Ba(j)ráb(hih)bam" (p. 439).
+- Questions for Joseph:
+  Q6 p. 440 "lápidem": the flat is printed after the clef of the staff ("ni-érunt"); "dem" (pes h-i) after the
+     next full bar has none. B flat (as "Pilátum", flat printed) or natural?
+  Q7 p. 440 prints "dicéntes:..." and resumes at "Illi autem"; the Missal has Mt 27:63-65 in between. Sing it (how?), or not?
+  Q8 pp. 436-437 clamor/death/end cadence ("Voce magna dicens", "Trádidit spíritum", "Contra sepúlcrum"): no flat
+     printed on its B (gna gh, di g). Does Q3 ("every final") include it? Engine: natural, as printed.
+  Q9 final monosyllables (~45 members: "...est.", "sum.", "me:", "sunt:"): printed only for turba questions (p. 439
+     "haec", "nos" take the accent note) and the fixed Ego sum / Non sum / Hoc est. How in the other cadences?
+  Q10 dactyls where only spondees are printed: Chronista before Christ (p. 436, "Ait autem Dóminus:"), before a
+     clamor (p. 436), Christus mediation (p. 437, "Accípite, et comédite:").
+  Q11 no penultimate accent / too few syllables: Chronista before Christ "Et dixit:", "Quod est interpretátum:";
+     turba final "vos vidéritis.", "sed non ego."; Christus final "Tu dicis." (Mt 27:11 etc.); death cadence with 3
+     syllables between the accents: "emíssa voce magna, exspirávit." (Mk 15:37), "Et hæc dicens, exspirávit." (Lk 23:46).
+  Q12 Mk 15:34 "Eloi, Eloi" (3 syllables) vs the printed "Eli" (p. 438); and which Eli/Deus meus form by default,
+     the first (c3) or "Vel" (c2)? Engine default: the first.
+  Q13 clamors not printed: "Crucifíge, crucifíge eum." (Lk 23:21, Jn 19:6), "Tolle hunc, et dimítte nobis Barábbam."
+     (Lk 23:18), "Non hunc, sed Barábbam." (Jn 18:40).

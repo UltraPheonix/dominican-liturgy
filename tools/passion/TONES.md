@@ -10,7 +10,7 @@ Notation used below: gabc staff letters; UPPER case = rhombus (punctum inclinatu
 `,` = the short vertical stroke the book prints inside long melismas (render as divisio minima);
 `|` = bar; `||` = double bar. Pitches in brackets are for the clef shown.
 
-STATUS: pp. 435-439 read and checked by eye. p. 440 is NOT finished: see the end of this file.
+STATUS: pp. 435-440 read and checked by eye (p. 440 finished 2 Dec 2026).
 
 ## Clefs
 - Chronista, Christus (pp. 435-438 first half): **c3** (C on the 3rd line = h). Pitches: d=F e=G f=A g=B h=c i=d j=e k=f.
@@ -34,7 +34,7 @@ Rule (p. 436) "Finales Versuum fiunt, quando non sequitur vox turbae aut Christi
 - `Se(h) cún(h) dum(e) [flat on g] Mat(f) thǽ(gf) um(ed). ||`  (gf and ed are clivis)
 - `Dis(h) cí(h) pu(e) lis(f) sú(gf) is(ed). ||` (no flat printed here)
   => FINAL: 2 syllables before the last accent: e, f; accent: gf (B flat-A); last syllable: ed.
-  OPEN QUESTION: a dactyl (e.g. "Dóminum") is not printed. Default proposed: Dó(g) mi(f) num(ed)
+  ANSWERED (Joseph, 27 Nov, Q1): a dactyl (e.g. "Dóminum"), not printed, is sung Dó(g) mi(f) num(ed)
   (like the turba, where the post-tonic note moves to the middle syllable, and like Fr Smith's "ó-ver to them"
   g f e d). Ask Joseph before generating.
 
@@ -106,15 +106,48 @@ Rule: "incipit in octava ultimae notae vocis textus; mediatur ut ipsa vox textus
 - `Tu(j) ví(hi) de(h) ris(gf). || Non(jh ih) sum(gf). || Ba(j) ráb(hih) bam(gf). ||`
   => the final formula compresses: no syllable between P and L: L = pes hi; one post-tonic only: L = hih;
      monosyllable at the end: the previous syllable carries j h i h.
-- `Tol(i) le(i), tol(i) le(i), |` then p. 440 (NOT VERIFIED, see below).
+- `Tol(i) le(i), tol(i) le(i), |` then p. 440 `cru(i) ci(i) fí([flat on l] l) ge(kJIH) e(j) um(i). ||` (see p. 440 below).
 
-## p. 440: NOT FINISHED
-- "crucifige eum. Crucifigátur." Raw note-reader output only (staff from y=600 at 400 dpi, x from 330), clef not
-  yet confirmed (looks low, possibly c1 or c2 placed low): `98:i 176:i 209:l(flat) 242:l 320:k 353:j 376:i 399:h 498:j 564:i || 784:i 826:l(flat) 860:l 927:k 961:j 982:i 1005:h 1082:j 1160:i ||`.
-  The image shows: cru ci (two puncta), fí = [flat] + punctum above the staff with ledger, then virga + 3 rhombs,
-  then virga, punctum. Read again at 3x zoom; determine the clef and the flat's pitch.
-- "4° Finitur Passio cum tono Lamentationis, hoc modo: Altera autem die ... cum custódibus." (4 staves +
-  "bus.") NOT READ. Also p. 436 has nothing more for Gospel endings beyond the examples above.
+## p. 440 (pdf 456), read 2 Dec 2026 at 400 dpi, each staff checked by eye at 3-4x
+### Turba clamor, end (continues "Tol(i) le(i), tol(i) le(i), |" of p. 439)
+- Clef **c2** (confirmed: the two blocks of the C clef straddle the 2nd line, staff lines at y 126/170/214/258 of
+  the crop, clef blocks read g and e = centred on f). Tenor i (= f), as p. 439.
+- `cru(i) ci(i) fí([flat on l] l) ge(kJIH) e(j) um(i). || Cru(i) ci([flat on l] l) fi(kJIH) gá(j) tur(i). ||`
+  - the flat and the punctum after it stand on the ledger line above the staff (l = B: B flat); ge / fi = virga k
+    + 3 rhombs j i h; e / gá = virga j; um / tur = punctum i. Double bars after "eum." and "Crucifigátur.".
+  - 6 note groups for 6 syllables (cru ci fi ge e um) and 5 for 5 (Cru ci fi gá tur): one group per syllable in
+    order. The printed text is squeezed to the left of the notes ("e- um" stands under the virga+rhombs), so the
+    order, not the x position, ties text to notes here; the parallel of the two settings confirms it
+    (... l | kJIH | j | i on the last four syllables of each).
+  - The book prints "cru-ci-fi-ge" without an accent mark; the Missal has "crucifíge".
+
+### "4° Finitur Passio cum tono Lamentationis, hoc modo:" (Lamentation tone), clef **c4** (C on the top line:
+h = A, i = B, g = G, f = F, e = E); `;` = half bar (middle two lines), `:` = full single bar, `::` = double bar,
+read as printed:
+- staff 1: `Al(f) te(g) ra(h) au(h) tem(h) di(h) e(h) quae(h) est(h) post(h) Pa(h) ra([flat on i] i) sce(g) vén(h), (;)`
+  (drop cap A; 14 puncta for 14 syllables; the book accents "Parascevén", the Missal "Parascéven")
+- staff 2: `con(f) ve(g) né(h) runt(h) Prín(h) ci(h) pes(h) sa(h) cer(h) dó(h) tum(h) (;) et(h) Pha(h) ri(h) sæ(h) i(h)`
+  (re-intonation f g after the half bar; no inflexion at "sacerdótum")
+- staff 3: `ad(h) Pi(h) lá([flat on i] hi) tum(g) di(fe) cén(g) tes(f) :... (:)`
+  (lá = pes h-i with the flat printed before it; di = clivis f-e, stem on the left; "dicéntes:..." then a full bar:
+  the book omits the rest of the text here)
+- staff 3-4: `Il(f) li(g) au(h) tem(h) a(h) be(h) ún(h) tes(h) mu(h) | ni([flat on i] h) é(i) runt(h) se(h) púl(g) crum(h), (:)`
+  (the flat stands right after the clef at the head of staff 4, before the punctum h of "ni"; é = i = B flat)
+- staff 4-5: `sig(f) nán(g) tes(h) lá(h) pi(h) dem(hi) cum(g) cus(fe) tó(g) di(g) | bus(ghFED fg gf). (::)`
+  (dem = pes h-i, NO flat printed before it on this staff after the full bar, see the question below; cus = clivis
+  f-e; bus = pes g-h + 3 rhombs f e d, pes f-g, clivis g-f (virga g with stem, punctum f); double bar.)
+- Cadence shapes visible in the two printed endings (read, not generalised): "Pi-lá-tum, di-cén-tes" and
+  "dem cum cus-tó-di-bus" both put the pes h-i 3 syllables before the last accent, then g, clivis fe, g (accent),
+  and the end (f, or for the last word of the Passion g + the melisma gh FED fg gf).
+- The Missal 1939 text (tools/hw39/passio_parts.txt, last paragraph) has the full Mt 27:62-66, including the
+  middle the book replaces with "...": "Dómine, recordáti sumus ... sicut scitis." The book gives no notes for it.
+
+### Questions raised by p. 440 (for Joseph)
+- Q6 "lápidem": the flat on staff 4 stands right after the clef ("ni-érunt"); "dem" (pes h-i) after the next full bar
+  has no flat. B flat (as the parallel "Pilátum", staff 3, printed flat) or B natural (as printed)?
+- Q7 Mt 27:63-65 (Dómine, recordáti sumus ... sicut scitis): the book prints "dicéntes:..." and resumes at
+  "Illi autem". Sing the middle in the Lamentation tone (how? the book gives no mediation or flex rule for it), read
+  it, or leave it out?
 
 ## Measuring helpers (used above)
 - notes: `python3 tools/handoff/scratch/omr/notes.py PAGE.png x0,y0,x1,y1` (prints staff line y's and x:letter)

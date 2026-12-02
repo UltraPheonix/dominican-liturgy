@@ -2793,5 +2793,690 @@
   "new": "Fratres: Qui gloriátur, in Dómino gloriétur. Non enim qui seípsum comméndat, ille probátus est: sed quem Deus comméndat. Utinam sustinerétis módicum quid insipiéntiæ meæ, sed et supportáte me: Æmulor enim vos Dei æmulatióne. Despóndi enim vos uni viro vírginem castam exhibére Christo.",
   "src": "M39 p. 337 (pdf 207)",
   "why": "own print: 'supportáte me : Æmulor enim vos' as printed (capital, unaccented; seen on the scan; CHECK.md #94, #101-#102, #111, #113)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "G481",
+   1,
+   "la"
+  ],
+  "old": "In illo témpore: Dixit Jesus discípulis suis: Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris, et vos símiles homínibus exspectántibus dóminum suum quando revertátur a núptiis: ut, cum vénerit et pulsáverit, conféstim apériant ei. Beáti servi illi, quos cum vénerit dóminus, invénerit vigilántes: amen dico vobis, quod præcínget se, et fáciet illos discúmbere, et tránsiens ministrábit illis. Et si vénerit in secúnda vigília, et si in tértia vigília vénerit, et ita invénerit, beáti sunt servi illi. Hoc autem scitóte, quóniam si sciret paterfamílias, qua hora fur veníret, vigiláret útique, et non síneret pérfodi domum suam. Et vos estóte paráti: quia qua hora non putátis, Fílius hóminis véniet.",
+  "new": "In illo témpore: Dixit Jesus discípulis suis: Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris, et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis: ut, cum vénerit, et pulsáverit, conféstim apériant ei. Beáti servi illi, quos cum vénerit dóminus, invénerit vigilántes: Amen dico vobis, quod præcínget se, et fáciet illos discúmbere, et tránsiens ministrábit illis. Et si vénerit in secúnda vigília, et si in tértia vigília vénerit, et ita invénerit, beáti sunt servi illi. Hoc autem scitóte, quóniam si sciret paterfamílias, qua hora fur veníret, vigiláret útique, et non síneret pérfodi domum suam. Et vos estóte paráti: quia qua hora non putátis, Fílius hóminis véniet.",
+  "src": "M39 p. 453 (pdf 265)",
+  "why": "as printed on p. 453 (= S0526, same Mass): 'dóminum suum, quando', 'ut, cum vénerit, et pulsáverit', 'vigilántes : Amen dico vobis' (seen on the scan)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C18s",
+   0,
+   "en"
+  ],
+  "old": "She conducted the just, when he fled from his brother’s wrath, through the right ways, and shewed him the kingdom of God, and gave him the knowledge of the holy things, made him honourable in his labours, and accomplished his labours. In the deceit of them that overreached him, she stood by him, and made him honourable. She kept him safe from his enemies, and she defended him from seducers, and gave him a strong conflict, that he might overcome, and know that wisdom is mightier than all. She forsook not the just when he was sold, but delivered him from sinners: she went down with him into the pit. And in bands she left him not, till she brought him the sceptre of the kingdom, and power against those that oppressed him: and shewed them to be liars that had accused him, and gave him everlasting glory.",
+  "new": "The Lord conducted the just through the right ways, and shewed him the kingdom of God, and gave him the knowledge of the holy things, made him honourable in his labours, and accomplished his labours. In the deceit of them that overreached him, he stood by him, and made him honourable. He kept him safe from his enemies, and he defended him from seducers, and gave him a strong conflict, that he might overcome, and know that wisdom is mightier than all. He forsook not the just when he was sold, but delivered him from sinners: he went down with him into the pit. And in bands he left him not, till he brought him the sceptre of the kingdom, and power against those that oppressed him: and shewed them to be liars that had accused him, and gave him everlasting glory, the Lord our God.",
+  "src": "M39 p. 10* (pdf 373)",
+  "why": "English follows the Missal's Latin 'JUSTUM dedúxit Dóminus per vias rectas ... claritátem ætérnam, Dóminus Deus noster' (seen on the scan), not Douay 'She conducted the just, when he fled from his brother's wrath'; same Latin and English as S0825/S0827 (A4), AI translation (RULINGS 27 Nov 23:00)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C18s",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 10* (pdf 373)",
+  "why": "label: English follows the Missal's Latin 'JUSTUM dedúxit Dóminus per vias rectas ... claritátem ætérnam, Dóminus Deus noster' (seen on the scan), not Douay 'She conducted the just, when he fled from his brother's wrath'; same Latin and English as S0825/S0827 (A4), AI translation (RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0603",
+   0
+  ],
+  "old": {
+   "type": "Epistle",
+   "ref": "Ad Hebræos 7: 23-27",
+   "title": "Léctio Epístolæ beáti Pauli Apóstoli ad Hebrǽos.",
+   "title_en": "Lesson from the Epistle of blessed Paul the Apostle to the Hebrews.",
+   "la": "Fratres: Plures facti sunt sacerdótes, idcírco quod morte prohiberéntur permanére: Jesus autem eo quod máneat in ætérnum, sempitérnum habet sacerdótium. Unde et salváre in perpétuum potest accedéntes per semetípsum ad Deum: semper vivens ad interpellándum pro nobis. Talis enim decébat ut nobis esset póntifex, sanctus, ínnocens, impollútus, segregátus a peccatóribus, et excélsior cælis factus: qui non habet necessitátem quotídie, quemádmodum sacerdótes, prius pro suis delíctis hóstias offérre, deínde pro constítuet eum. Pópuli: hoc enim fecit semel, seípsum offeréndo.",
+   "en": "Brethren: The others indeed were made many priests, because by reason of death they were not suffered to continue: But this, for that he continueth for ever, hath an everlasting priesthood, Whereby he is able also to save for ever them that come to God by him; always living to make intercession for us. For it was fitting that we should have such a high priest, holy, innocent, undefiled, separated from sinners, and made higher than the heavens; Who needeth not daily (as the other priests) to offer sacrifices first for his own sins, and then for the people’s: for this he did once, in offering himself.",
+   "p33": 660
+  },
+  "new": {
+   "type": "Lesson",
+   "ref": "Sapientia 5: 16-20",
+   "title": "Léctio libri Sapiéntiæ.",
+   "title_en": "Lesson from the Book of Wisdom.",
+   "la": "Justi autem in perpétuum vivent, et apud Dóminum est merces eórum, et cogitátio illórum apud Altíssimum. Ideo accípient regnum decóris, et diadéma speciéi de manu Dómini: quóniam déxtera sua teget eos, et bráchio sancto suo deféndet illos. Accípiet armatúram zelus illíus, et armábit creatúram ad ultiónem inimicórum. Induet pro thoráce justítiam, et accípiet pro gálea judícium certum. Sumet scutum inexpugnábile æquitátem.",
+   "en": "The just shall live for evermore: and their reward is with the Lord, and the care of them with the most High. Therefore shall they receive a kingdom of glory, and a crown of beauty at the hand of the Lord: for with his right hand he will cover them, and with his holy arm he will defend them. And his zeal will take armour, and he will arm the creature for the revenge of his enemies. He will put on justice as a breastplate, and will take true judgment instead of a helmet. He will take equity for an invincible shield:",
+   "p33": 658
+  },
+  "src": "M39 p. 459 (pdf 268); pp. 14*-15* (pdf 375)",
+  "why": "rubric p. 459 (seen on the scan): 'Temp. Pasch. Officium Sancti tui, ut in Communi plurimorum Martyrum, pag. 15*. Post Trinitatem Officium Intret, pag. 14*': the readings of Intret (= C25s, Sap. 5: 16-20 and Matth. 5: 1-12), not Hebr. 7 / Matth. 24 (A4 open item)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0603",
+   1
+  ],
+  "old": {
+   "type": "Gospel",
+   "ref": "Matthæus 24: 42-47",
+   "title": "Sequéntia sancti Evangélii secúndum Matthǽum.",
+   "title_en": "Continuation of the holy Gospel according to Matthew.",
+   "la": "In illo témpore: Dixit Jesus discípulis suis: Vigiláte, quia nescítis qua hora Dóminus vester ventúrus sit. Illud autem scitóte, quóniam si sciret paterfamílias qua hora fur ventúrus esset, vigiláret útique, et non síneret pérfodi domum suam. Ideo et vos estóte paráti: quia qua nescítis hora Fílius hóminis ventúrus est. Quis, putas, est fidélis servus, et prudens, quem constítuit dóminus suus super famíliam suam, ut det illis cibum in témpore? Beátus ille servus, quem cum vénerit dóminus ejus, invénerit sic faciéntem. Amen dico vobis, quóniam super ómnia bona sua",
+   "en": "At that time: Jesus said to his disciples: Watch ye therefore, because ye know not what hour your Lord will come. But know this ye, that if the goodman of the house knew at what hour the thief would come, he would certainly watch, and would not suffer his house to be broken open. Wherefore be you also ready, because at what hour you know not the Son of man will come. Who, thinkest thou, is a faithful and wise servant, whom his lord hath appointed over his family, to give them meat in season. Blessed is that servant, whom when his lord shall come he shall find so doing. Amen I say to you, he shall place him over all his goods.",
+   "p33": 660
+  },
+  "new": {
+   "type": "Gospel",
+   "ref": "Matthæus 5: 1-12",
+   "title": "Sequéntia sancti Evangélii secúndum Matthǽum.",
+   "title_en": "Continuation of the holy Gospel according to Matthew.",
+   "la": "In illo témpore: Videns Jesus turbas, ascéndit in montem, et cum sedísset, accessérunt ad eum discípuli ejus, et apériens os suum docébat eos, dicens: Beáti páuperes spíritu: quóniam ipsórum est regnum cælórum. Beáti mites: quóniam ipsi possidébunt terram. Beáti, qui lugent: quóniam ipsi consolabúntur. Beáti, qui esúriunt, et sítiunt justítiam: quóniam ipsi saturabúntur. Beáti misericórdes: quóniam ipsi misericórdiam consequéntur. Beáti mundo corde: quóniam ipsi Deum vidébunt. Beáti pacífici: quóniam fílii Dei vocabúntur. Beáti, qui persecutiónem patiúntur propter justítiam: quóniam ipsórum est regnum cælórum. Beáti estis cum maledíxerint vobis, et persecúti vos fúerint, et díxerint omne malum advérsum vos mentiéntes, propter me: Gaudéte, et exsultáte, quóniam merces vestra copiósa est in cælis.",
+   "en": "At that time: Seeing the multitudes, he went up into a mountain, and when he was set down, his disciples came unto him. And opening his mouth, he taught them, saying: Blessed are the poor in spirit: for theirs is the kingdom of heaven. Blessed are the meek: for they shall possess the land. Blessed are they that mourn: for they shall be comforted. Blessed are they that hunger and thirst after justice: for they shall have their fill. Blessed are the merciful: for they shall obtain mercy. Blessed are the clean of heart: for they shall see God. Blessed are the peacemakers: for they shall be called children of God. Blessed are they that suffer persecution for justice’ sake: for theirs is the kingdom of heaven. Blessed are ye when they shall revile you, and persecute you, and speak all that is evil against you, untruly, for my sake: Be glad and rejoice, for your reward is very great in heaven. For so they persecuted the prophets that were before you.",
+   "p33": 658
+  },
+  "src": "M39 p. 459 (pdf 268); pp. 14*-15* (pdf 375)",
+  "why": "rubric p. 459 (seen on the scan): 'Temp. Pasch. Officium Sancti tui, ut in Communi plurimorum Martyrum, pag. 15*. Post Trinitatem Officium Intret, pag. 14*': the readings of Intret (= C25s, Sap. 5: 16-20 and Matth. 5: 1-12), not Hebr. 7 / Matth. 24 (A4 open item)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0603",
+   "readings",
+   0,
+   "type"
+  ],
+  "old": "Epistle",
+  "new": "Lesson",
+  "src": "M39 p. 14* (pdf 375)",
+  "why": "Sap. 5 is headed 'Léctio libri Sapiéntiæ' (a Lesson, as C25s)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0603",
+   "season",
+   "pasch",
+   "readings"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Apocalypsis 19: 1-9",
+    "title": "Léctio libri Apocalýpsis beáti Joánnis Apóstoli.",
+    "title_en": "Lesson from the Book of the Apocalypse of blessed John the Apostle.",
+    "la": "In diébus illis: Post hæc ego Joánnes audívi quasi vocem turbárum multárum in cælo dicéntium, Allelúja: Salus, et glória, et virtus Deo nostro est: quia vera, et justa judícia sunt ejus, qui judicávit de meretríce magna, quæ corrúpit terram in prostitutióne sua, et vindicávit sánguinem servórum suórum de mánibus ejus. Et íterum dixérunt, Allelúja. Et fumus ejus ascéndit in sǽcula sæculórum. Et cecidérunt senióres vigínti quátuor, et quátuor animália, et adoravérunt Deum sedéntem super thronum, dicéntes, Amen, allelúja. Et vox de throno exívit, dicens: Laudem dícite Deo nostro omnes servi ejus: et qui timétis eum pusílli, et magni. Et audívi quasi vocem turbæ magnæ, et sicut vocem aquárum multárum, et sicut vocem tonitruórum magnórum, dicéntium, Allelúja: quóniam regnávit Dóminus Deus noster omnípotens. Gaudeámus, et exsultémus: et demus glóriam ei: quia venérunt núptiæ Agni, et uxor ejus præparávit se. Et datum est illi ut coopériat se býssino splendénti, et cándido. Býssinum enim justificatiónes sunt Sanctórum. Et dixit mihi: Scribe: Beáti, qui ad cenam nuptiárum Agni vocáti sunt.",
+    "en": "In those days: After these things I heard as it were the voice of much people in heaven, saying: Alleluia. Salvation, and glory, and power is to our God. For true and just are his judgments, who hath judged the great harlot which corrupted the earth with her fornication, and hath revenged the blood of his servants, at her hands. And again they said: Alleluia. And her smoke ascendeth for ever and ever. And the four and twenty ancients, and the four living creatures fell down and adored God that sitteth upon the throne, saying: Amen; Alleluia. And a voice came out from the throne, saying: Give praise to our God, all ye his servants; and you that fear him, little and great. And I heard as it were the voice of a great multitude, and as the voice of many waters, and as the voice of great thunders, saying, Alleluia: for the Lord our God the Almighty hath reigned. Let us be glad and rejoice, and give glory to him; for the marriage of the Lamb is come, and his wife hath prepared herself. And it is granted to her that she should clothe herself with fine linen, glittering and white. For the fine linen are the justifications of saints. And he said to me: Write: Blessed are they that are called to the marriage supper of the Lamb.",
+    "p33": 659
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 15: 5-11",
+    "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Dixit Jesus discípulis suis: Ego sum vitis, vos pálmites: Qui manet in me, et ego in eo, hic fert fructum multum: quia sine me nihil potéstis fácere. Si quis in me non mánserit: mittétur foras sicut palmes, et aréscet, et cólligent eum, et in ignem mittent, et ardet. Si manséritis in me, et verba mea in vobis mánserint: quodcúmque voluéritis petétis, et fiet vobis. In hoc clarificátus est Pater meus, ut fructum plúrimum afferátis, et efficiámini mei discípuli. Sicut diléxit me Pater, et ego diléxi vos. Manéte in dilectióne mea. Si præcépta mea servavéritis, manébitis in dilectióne mea, sicut et ego Patris mei præcépta servávi, et máneo in ejus dilectióne. Hæc locútus sum vobis: ut gáudium meum in vobis sit, et gáudium vestrum impleátur.",
+    "en": "At that time: Jesus said to his disciples: I am the vine: you the branches: he that abideth in me, and I in him, the same beareth much fruit: for without me you can do nothing. If any one abide not in me, he shall be cast forth as a branch, and shall wither, and they shall gather him up, and cast him into the fire, and he burneth. If you abide in me, and my words abide in you, you shall ask whatever you will, and it shall be done unto you. In this is my Father glorified; that you bring forth very much fruit, and become my disciples. As the Father hath loved me, I also have loved you. Abide in my love. If you keep my commandments, you shall abide in my love; as I also have kept my Father’s commandments, and do abide in his love. These things I have spoken to you, that my joy may be in you, and your joy may be filled.",
+    "p33": 659
+   }
+  ],
+  "src": "M39 p. 459 (pdf 268); p. 16* (pdf 376)",
+  "why": "rubric p. 459 'Temp. Pasch. Officium Sancti tui, ut in Communi plurimorum Martyrum, pag. 15*' (seen on the scan): Paschaltide readings Apoc. 19: 1-9 and Joan. 15: 5-11 of p. 16*, copied from S0529b/S0602b season.pasch (same Common, checked by A7)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1023b",
+   0,
+   "la"
+  ],
+  "old": "Ecce sacérdos magnus, qui in diébus suis plácuit Deo, et invéntus est justus: et in témpore iracúndiæ factus est reconciliátio. Non est invéntus símilis illi, qui conservávit legem Excélsi. Ideo jurejurándo fecit illum Dóminus créscere in plebem suam. Benedictiónem ómnium géntium dedit illi, et testaméntum suum confirmávit super caput ejus. Agnóvit eum in benedictiónibus suis: conservávit illi misericórdiam suam: et invénit grátiam coram óculis Dómini. Magnificávit eum in conspéctu regum: et dedit illi corónam glóriæ. Státuit illi testaméntum ætérnum, et dedit illi sacerdótium magnum: et beatificávit illum in glória. Fungi sacerdótio, et habére laudem in nómine ipsíus, et offérre illi incénsum dignum in odórem suavitátis.",
+  "new": "Ecce sacérdos magnus, qui in diébus suis plácuit Deo, et invéntus est justus: Et in témpore iracúndiæ factus est reconciliátio. Non est invéntus símilis illi, qui conservávit legem Excélsi. Ideo jurejurándo fecit illum Dóminus créscere in plebem suam. Benedictiónem ómnium géntium dedit illi: et testaméntum suum confirmávit super caput ejus. Agnóvit eum in benedictiónibus suis: conservávit illi misericórdiam suam, et invénit grátiam coram óculis Dómini. Magnificávit eum in conspéctu regum: et dedit illi corónam glóriæ. Státuit illi testaméntum ætérnum: et dedit illi sacerdótium magnum, et beatificávit illum in glória. Fungi sacerdótio, et habére laudem in nómine ipsíus: Et offérre illi incénsum dignum in odórem suavitátis.",
+  "src": "M39 p. 595 (pdf 336)",
+  "why": "own print p. 595 (seen on the scan): 'justus : Et in témpore', 'dedit illi : et testaméntum', 'misericórdiam suam, et invénit', 'ætérnum : et dedit', 'sacerdótium magnum, et beatificávit', 'ipsíus : Et offérre' (= S1104 p. 614)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1129v",
+   0,
+   "la"
+  ],
+  "old": "Benedíctio Dómini super caput justi. Ideo dedit illi Dóminus hereditátem, et divísit illi partem in tríbubus duódecim: et invénit grátiam in conspéctu omnis carnis. Et magnificávit eum in timóre inimicórum, et in verbis suis monstra placávit. Glorificávit illum in conspéctu regum, et jussit illi coram pópulo suo, et osténdit illi glóriam suam. In fide et lenitáte ipsíus sanctum fecit illum, et elégit eum ex omni carne. Et dedit illi coram præcépta, et legem vitæ et disciplínæ: et excélsum fecit illum. Státuit ei testaméntum ætérnum: et circumcínxit eum zona justítiæ: et índuit eum Dóminus corónam glóriæ.",
+  "new": "Benedíctio Dómini super caput justi. Ideo dedit illi Dóminus hereditátem, et divísit illi partem in tríbubus duódecim: et invénit grátiam in conspéctu omnis carnis. Et magnificávit eum in timóre inimicórum, et in verbis suis monstra placávit. Glorificávit illum in conspéctu regum, et jussit illi coram pópulo suo, et osténdit illi glóriam suam. In fide et lenitáte ipsíus sanctum fecit illum, et elégit eum ex omni carne. Et dedit illi coram præcépta, et legem vitæ et disciplínæ: et excélsum fecit illum. Státuit ei testaméntum ætérnum: et circumcínxit eum zona justítiæ: Et índuit eum Dóminus corónam glóriæ.",
+  "src": "M39 pp. 321-322 (pdf 199)",
+  "why": "as printed (seen on the scan): 'zona justítiæ : Et índuit eum Dóminus corónam glóriæ' (capital after the colon; 'ætérnum : et circumcínxit' lower case)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1129v",
+   0,
+   "en"
+  ],
+  "old": "The blessing of the Lord is upon the head of the just. Therefore did the Lord give him an inheritance, and divided him his portion among the twelve tribes: and he found grace in the sight of all flesh. And he magnified him in the fear of his enemies, and by his words he made prodigies to cease. He glorified him in the sight of kings, and gave him commandments in the sight of his people, and showed him his glory. He sanctified him in his faith and meekness, and chose him out of all flesh. And he gave him commandments before his face, and a law of life and instruction: and he exalted him. He made an everlasting covenant with him, and girded him about with a girdle of justice: and the Lord put on him a crown of glory. (AI translation)",
+  "new": "The blessing of the Lord is upon the head of the just. Therefore did the Lord give him an inheritance, and divided him his portion among the twelve tribes: and he found grace in the sight of all flesh. And he magnified him in the fear of his enemies, and by his words he made prodigies to cease. He glorified him in the sight of kings, and gave him commandments in the sight of his people, and showed him his glory. He sanctified him in his faith and meekness, and chose him out of all flesh. And he gave him commandments before his face, and a law of life and instruction: and he exalted him. He made an everlasting covenant with him, and girded him about with a girdle of justice: and the Lord put on him a crown of glory.",
+  "src": "M39 pp. 321-322 (pdf 199)",
+  "why": "label moved out of the text into en_src (as S0920v, A4): the words '(AI translation)' were printed as part of the reading"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1129v",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 pp. 321-322 (pdf 199)",
+  "why": "AI translation of the Missal's Latin (Eccli. 44-45 with Prov. 10: 6, departs from the Vulgate; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "G369",
+   0,
+   "la"
+  ],
+  "old": "Benedíctio Dómini super caput justi. Ideo dedit illi Dóminus hereditátem, et divísit illi partem in tríbubus duódecim: et invénit grátiam in conspéctu omnis carnis. Et magnificávit eum in timóre inimicórum, et in verbis suis monstra placávit. Glorificávit illum in conspéctu regum, et jussit illi coram pópulo suo, et osténdit illi glóriam suam. In fide et lenitáte ipsíus sanctum fecit illum, et elégit eum ex omni carne. Et dedit illi coram præcépta, et legem vitæ et disciplínæ: et excélsum fecit illum. Státuit ei testaméntum ætérnum: et circumcínxit eum zona justítiæ: et índuit eum Dóminus corónam glóriæ.",
+  "new": "Benedíctio Dómini super caput justi. Ideo dedit illi Dóminus hereditátem, et divísit illi partem in tríbubus duódecim: et invénit grátiam in conspéctu omnis carnis. Et magnificávit eum in timóre inimicórum, et in verbis suis monstra placávit. Glorificávit illum in conspéctu regum, et jussit illi coram pópulo suo, et osténdit illi glóriam suam. In fide et lenitáte ipsíus sanctum fecit illum, et elégit eum ex omni carne. Et dedit illi coram præcépta, et legem vitæ et disciplínæ: et excélsum fecit illum. Státuit ei testaméntum ætérnum: et circumcínxit eum zona justítiæ: Et índuit eum Dóminus corónam glóriæ.",
+  "src": "M39 pp. 321-322 (pdf 199)",
+  "why": "as printed (seen on the scan): 'zona justítiæ : Et índuit eum Dóminus corónam glóriæ' (capital after the colon; 'ætérnum : et circumcínxit' lower case)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "G369",
+   0,
+   "en"
+  ],
+  "old": "The blessing of the Lord is upon the head of the just. Therefore did the Lord give him an inheritance, and divided him his portion among the twelve tribes: and he found grace in the sight of all flesh. And he magnified him in the fear of his enemies, and by his words he made prodigies to cease. He glorified him in the sight of kings, and gave him commandments in the sight of his people, and showed him his glory. He sanctified him in his faith and meekness, and chose him out of all flesh. And he gave him commandments before his face, and a law of life and instruction: and he exalted him. He made an everlasting covenant with him, and girded him about with a girdle of justice: and the Lord put on him a crown of glory. (AI translation)",
+  "new": "The blessing of the Lord is upon the head of the just. Therefore did the Lord give him an inheritance, and divided him his portion among the twelve tribes: and he found grace in the sight of all flesh. And he magnified him in the fear of his enemies, and by his words he made prodigies to cease. He glorified him in the sight of kings, and gave him commandments in the sight of his people, and showed him his glory. He sanctified him in his faith and meekness, and chose him out of all flesh. And he gave him commandments before his face, and a law of life and instruction: and he exalted him. He made an everlasting covenant with him, and girded him about with a girdle of justice: and the Lord put on him a crown of glory.",
+  "src": "M39 pp. 321-322 (pdf 199)",
+  "why": "label moved out of the text into en_src (as S0920v, A4): the words '(AI translation)' were printed as part of the reading"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "G369",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 pp. 321-322 (pdf 199)",
+  "why": "AI translation of the Missal's Latin (Eccli. 44-45 with Prov. 10: 6, departs from the Vulgate; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C45s",
+   1,
+   "la"
+  ],
+  "old": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro abscóndito in agro: quem qui ínvenit homo, abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum. Iterum símile est regnum cælórum hómini negotiatóri, quærénti bonas margarítas. Invénta autem una pretiósa margaríta, ábiit, et véndidit ómnia quæ hábuit, et emit eam. Iterum símile est regnum cælórum sagénæ missæ in mare, et ex omni génere píscium congregánti. Quam, cum impléta esset, educéntes, et secus litus sedéntes, elegérunt bonos in vasa, malos autem foras misérunt. Sic erit in consummatióne sǽculi: Exíbunt Angeli, et separábunt malos de médio justórum, et mittent eos in camínum ignis: Ibi erit fletus, et stridor déntium. Intellexístis hæc ómnia? Dicunt ei: Etiam. Ait illis: Ideo omnis scriba doctus in regno cælórum, símilis est hómini patrifamílias, qui profert de thesáuro suo nova et vétera.",
+  "new": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro abscóndito in agro: quem qui invénit homo, abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum. Iterum símile est regnum cælórum hómini negotiatóri, quærénti bonas margarítas. Invénta autem una pretiósa margaríta, ábiit, et véndidit ómnia quæ hábuit, et emit eam. Iterum símile est regnum cælórum sagénæ missæ in mare, et ex omni génere píscium congregánti. Quam, cum impléta esset, educéntes, et secus litus sedéntes, elegérunt bonos in vasa, malos autem foras misérunt. Sic erit in consummatióne sǽculi: Exíbunt Angeli, et separábunt malos de médio justórum, et mittent eos in camínum ignis: Ibi erit fletus, et stridor déntium. Intellexístis hæc ómnia? Dicunt ei: Etiam. Ait illis: Ideo omnis scriba doctus in regno cælórum, símilis est hómini patrifamílias, qui profert de thesáuro suo nova et vétera.",
+  "src": "M39 p. 27* (pdf 381)",
+  "why": "'quem qui invénit homo' as printed (accent on the e, seen on the scan; as p. 38*)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C55s",
+   1,
+   "la"
+  ],
+  "old": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro abscóndito in agro: quem qui ínvenit homo, abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum. Iterum símile est regnum cælórum hómini negotiatóri, quærénti bonas margarítas. Invénta autem una pretiósa margaríta, ábiit, et véndidit ómnia quæ hábuit, et emit eam. Iterum símile est regnum cælórum sagénæ missæ in mare, et ex omni génere píscium congregánti. Quam, cum impléta esset, educéntes, et secus litus sedéntes, elegérunt bonos in vasa, malos autem foras misérunt. Sic erit in consummatióne sǽculi: Exíbunt Angeli, et separábunt malos de médio justórum, et mittent eos in camínum ignis: Ibi erit fletus, et stridor déntium. Intellexístis hæc ómnia? Dicunt ei: Etiam. Ait illis: Ideo omnis scriba doctus in regno cælórum, símilis est hómini patrifamílias, qui profert de thesáuro suo nova et vétera.",
+  "new": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro abscóndito in agro: quem qui invénit homo, abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum. Iterum símile est regnum cælórum hómini negotiatóri, quærénti bonas margarítas. Invénta autem una pretiósa margaríta, ábiit, et véndidit ómnia quæ hábuit, et emit eam. Iterum símile est regnum cælórum sagénæ missæ in mare, et ex omni génere píscium congregánti. Quam, cum impléta esset, educéntes, et secus litus sedéntes, elegérunt bonos in vasa, malos autem foras misérunt. Sic erit in consummatióne sǽculi: Exíbunt Angeli, et separábunt malos de médio justórum, et mittent eos in camínum ignis: Ibi erit fletus, et stridor déntium. Intellexístis hæc ómnia? Dicunt ei: Etiam. Ait illis: Ideo omnis scriba doctus in regno cælórum, símilis est hómini patrifamílias, qui profert de thesáuro suo nova et vétera.",
+  "src": "M39 p. 32* (pdf 384)",
+  "why": "'quem qui invénit homo' as printed (accent on the e, seen on the scan; as p. 38*)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C45s",
+   0,
+   "en"
+  ],
+  "old": "Thou hast exalted my dwelling place upon the earth and I have prayed for death to pass away. I called upon the Lord, the father of my Lord, that he would not leave me in the day of my trouble, and in the time of the proud without help. I will praise thy name continually, and will praise it with thanksgiving, and my prayer was heard. And thou hast saved me from destruction, and hast delivered me from the evil time. Therefore I will give thanks, and praise thee, and bless the name of the Lord.",
+  "new": "Thou hast exalted my dwelling place upon the earth and I have prayed for death to pass away. I called upon the Lord, the father of my Lord, that he would not leave me in the day of my trouble, and in the time of the proud without help. I will praise thy name continually, and will praise it with thanksgiving, and my prayer was heard. And thou hast saved me from destruction, and hast delivered me from the evil time. Therefore I will give thanks, and praise thee, O Lord our God.",
+  "src": "M39 p. 27* (pdf 381)",
+  "why": "the Missal's Latin ends 'laudem dicam tibi, Dómine Deus noster' (seen on the scan; Vulgate 'benedicam nomini Domini'): English 'praise thee, O Lord our God' as S1122/S1202, not Douay 'bless the name of the Lord'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C45s",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 27* (pdf 381)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate ('Dómine Deus noster', p. 27*; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1122",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 27* (pdf 381)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate ('Dómine Deus noster', p. 27*; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1202",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 27* (pdf 381)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate ('Dómine Deus noster', p. 27*; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C55s",
+   0,
+   "la"
+  ],
+  "old": "Fratres: De virgínibus præcéptum Dómini non hábeo: consílium autem do, tamquam misericórdiam consecútus a Dómino, ut sim fidélis. Exístimo ergo hoc bonum esse propter instántem necessitátem, quóniam bonum est hómini sic esse. Alligátus es uxóri? Noli quǽrere solutiónem. Solútus es ab uxóre? Noli quǽrere uxórem. Si autem accéperis uxórem, non peccásti. Et si núpserit virgo, non peccávit. Tribulatiónem tamen carnis habébunt hujúsmodi. Ego autem vobis parco. Hoc ítaque dico, fratres: Tempus breve est: réliquum est, ut et qui habent uxóres, tamquam non habéntes sint: et qui flent, tamquam non flentes: et qui gaudent, tamquam non gaudéntes: et qui emunt, tamquam non possidéntes: et qui utúntur hoc mundo, tamquam non utántur: prǽterit enim figúra hujus mundi. Volo autem vos sine sollicitúdine esse. Qui sine uxóre est, sollícitus est quæ Dómini sunt, quómodo pláceat Deo. Qui autem cum uxóre est, sollícitus est quæ sunt mundi, quómodo pláceat uxóri, et divísus est. Et múlier innúpta, et virgo cógitat quæ Dómini sunt, ut sit sancta córpore, et spíritu: In Christo Jesu Dómino nostro.",
+  "new": "Fratres: De virgínibus præcéptum Dómini non hábeo: consílium autem do, tamquam misericórdiam consecútus a Dómino, ut sim fidélis. Exístimo ergo hoc bonum esse propter instántem necessitátem, quóniam bonum est hómini sic esse. Alligátus es uxóri? Noli quǽrere solutiónem. Solútus es ab uxóre? Noli quǽrere uxórem. Si autem accéperis uxórem, non peccásti. Et si núpserit virgo, non peccávit. Tribulatiónem tamen carnis habébunt hujúsmodi. Ego autem vobis parco. Hoc ítaque dico, fratres: Tempus breve est: Réliquum est, ut et qui habent uxóres, tamquam non habéntes sint: et qui flent, tamquam non flentes: et qui gaudent, tamquam non gaudéntes: et qui emunt, tamquam non possidéntes: et qui utúntur hoc mundo, tamquam non utántur: prǽterit enim figúra hujus mundi. Volo autem vos sine sollicitúdine esse. Qui sine uxóre est, sollícitus est quæ Dómini sunt, quómodo pláceat Deo. Qui autem cum uxóre est, sollícitus est quæ sunt mundi, quómodo pláceat uxóri, et divísus est. Et múlier innúpta, et virgo cógitat quæ Dómini sunt, ut sit sancta córpore, et spíritu: In Christo Jesu Dómino nostro.",
+  "src": "M39 p. 31* (pdf 383)",
+  "why": "'Tempus breve est : Réliquum est' as printed (capital, seen on the scan; as S0721)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C55s",
+   0,
+   "en"
+  ],
+  "old": "Brethren: Concerning virgins, I have no commandment of the Lord; but I give counsel, as having obtained mercy of the Lord, to be faithful. I think therefore that this is good for the present necessity, that it is good for a man so to be. Art thou bound to a wife? seek not to be loosed. Art thou loosed from a wife? seek not a wife. But if thou take a wife, thou hast not sinned. And if a virgin marry, she hath not sinned: nevertheless, such shall have tribulation of the flesh. But I spare you. This therefore I say, brethren; the time is short; it remaineth, that they also who have wives, be as if they had none; And they that weep, as though they wept not; and they that rejoice, as if they rejoiced not; and they that buy, as though they possessed not; And they that use this world, as if they used it not: for the fashion of this world passeth away. But I would have you to be without solicitude. He that is without a wife, is solicitous for the things that belong to the Lord, how he may please God. But he that is with a wife, is solicitous for the things of the world, how he may please his wife: and he is divided. And the unmarried woman and the virgin thinketh on the things of the Lord, that she may be holy both in body and in spirit. But she that is married thinketh on the things of the world, how she may please her husband.",
+  "new": "Brethren: Concerning virgins, I have no commandment of the Lord; but I give counsel, as having obtained mercy of the Lord, to be faithful. I think therefore that this is good for the present necessity, that it is good for a man so to be. Art thou bound to a wife? seek not to be loosed. Art thou loosed from a wife? seek not a wife. But if thou take a wife, thou hast not sinned. And if a virgin marry, she hath not sinned: nevertheless, such shall have tribulation of the flesh. But I spare you. This therefore I say, brethren; the time is short; it remaineth, that they also who have wives, be as if they had none; And they that weep, as though they wept not; and they that rejoice, as if they rejoiced not; and they that buy, as though they possessed not; And they that use this world, as if they used it not: for the fashion of this world passeth away. But I would have you to be without solicitude. He that is without a wife, is solicitous for the things that belong to the Lord, how he may please God. But he that is with a wife, is solicitous for the things of the world, how he may please his wife: and he is divided. And the unmarried woman and the virgin thinketh on the things of the Lord, that she may be holy both in body and in spirit, in Christ Jesus our Lord.",
+  "src": "M39 p. 31* (pdf 383)",
+  "why": "English as the Latin: it ends 'In Christo Jesu Dómino nostro' and has no 'But she that is married thinketh on the things of the world' (v. 34b); = S0721's English"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C55s",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 31* (pdf 383)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate (added 'In Christo Jesu Dómino nostro'; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0721",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 31* (pdf 383)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate (added 'In Christo Jesu Dómino nostro'; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0118",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 31* (pdf 383)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate (added 'In Christo Jesu Dómino nostro'; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C62s",
+   0,
+   "la"
+  ],
+  "old": "Fratres: Ego enim accépi a Dómino quod et trádidi vobis, quóniam Dóminus Jesus in qua nocte tradebátur, accépit panem, et grátias agens fregit, et dixit: Accípite, et manducáte: hoc est corpus meum, quod pro vobis tradétur: hoc fácite in meam commemoratiónem. Simíliter et cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine: hoc fácite, quotiescúmque bibétis, in meam commemoratiónem. Quotiescúmque enim manducábitis panem hunc, et cálicem bibétis: mortem Dómini annuntiábitis donec véniat. Itaque quicúmque manducáverit panem hunc, vel bíberit cálicem Dómini indígne: reus erit córporis, et sánguinis Dómini. Probet autem seípsum homo: et sic de pane illo edat, et de cálice bibat. Qui enim mandúcat, et bibit indígne, judícium sibi mandúcat, et bibit: non dijúdicans corpus Dómini.",
+  "new": "Fratres: Ego enim accépi a Dómino quod et trádidi vobis, quóniam Dóminus Jesus in qua nocte tradebátur, accépit panem, et grátias agens fregit, et dixit: Accípite, et manducáte: Hoc est corpus meum, quod pro vobis tradétur: hoc fácite in meam commemoratiónem. Simíliter et cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine: hoc fácite, quotiescúmque bibétis, in meam commemoratiónem. Quotiescúmque enim manducábitis panem hunc, et cálicem bibétis: mortem Dómini annuntiábitis donec véniat. Itaque quicúmque manducáverit panem hunc, vel bíberit cálicem Dómini indígne: reus erit córporis, et sánguinis Dómini. Probet autem seípsum homo: et sic de pane illo edat, et de cálice bibat. Qui enim mandúcat, et bibit indígne, judícium sibi mandúcat, et bibit: non dijúdicans corpus Dómini.",
+  "src": "M39 p. 41* (pdf 388)",
+  "why": "'manducáte : Hoc est corpus meum' as printed (capital H, seen on the scan; 'corpus', 'sánguine' lower case there)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C79s",
+   "or",
+   0
+  ],
+  "old": "Concéde nos fámulos tuos, quǽsumus Dómine Deus, perpétua mentis et córporis salúte gaudére: et gloriósa beátæ Maríæ semper Vírginis intercessióne, a præsénti liberári tristítia; et ætérna pérfrui lætítia: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "new": "Concéde nos fámulos tuos, quǽsumus Dómine Deus, perpétua mentis et córporis salúte gaudére: et gloriósa beátæ Maríæ semper vírginis intercessióne, a præsénti liberári tristítia; et ætérna pérfrui lætítia: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "src": "M39 pp. 58*-59* (pdf 397)",
+  "why": "'beátæ Maríæ semper vírginis' as printed (lower-case v in the Collect, Secret and Postcommunion of this Mass, seen on the scan; CHECK.md #96)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C79s",
+   "se",
+   0
+  ],
+  "old": "Tua, Dómine, propitiatióne, et beátæ Maríæ semper Vírginis intercessióne, ad perpétuam atque præséntem hæc oblátio nobis profíciat prosperitátem et pacem. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "new": "Tua, Dómine, propitiatióne, et beátæ Maríæ semper vírginis intercessióne, ad perpétuam atque præséntem hæc oblátio nobis profíciat prosperitátem et pacem. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "src": "M39 pp. 58*-59* (pdf 397)",
+  "why": "'beátæ Maríæ semper vírginis' as printed (lower-case v in the Collect, Secret and Postcommunion of this Mass, seen on the scan; CHECK.md #96)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C79s",
+   "pc",
+   0
+  ],
+  "old": "Sumptis, Dómine, salútis nostræ subsídiis: da, quǽsumus, beátæ Maríæ semper Vírginis patrocíniis nos ubíque prótegi; in cuius veneratióne hæc tuæ obtúlimus maiestáti: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "new": "Sumptis, Dómine, salútis nostræ subsídiis: da, quǽsumus, beátæ Maríæ semper vírginis patrocíniis nos ubíque prótegi; in cuius veneratióne hæc tuæ obtúlimus maiestáti: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "src": "M39 pp. 58*-59* (pdf 397)",
+  "why": "'beátæ Maríæ semper vírginis' as printed (lower-case v in the Collect, Secret and Postcommunion of this Mass, seen on the scan; CHECK.md #96)"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0701|Octava S. Joannis Baptistæ",
+   "se",
+   0
+  ],
+  "old": "Tua, Dómine, munéribus altária cumulámus, illíus nativitátem honóre débito celebrántes, qui Salvatórem mundi et cécinit adfutúrum, et adésse monstrávit: Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "new": "Tua, Dómine, munéribus altária cumulámus, illíus Nativitátem honóre débito celebrántes, qui Salvatórem mundi et cécinit adfutúrum, et adésse monstrávit: Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "src": "M39 pp. 474-475 (pdf 276)",
+  "why": "'cumulámus, illíus Nativitátem honóre débito' as printed (capital N, seen on the scan; CHECK.md #117)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0725",
+   0,
+   "la"
+  ],
+  "old": "Fratres: Puto quod Deus nos Apóstolos novíssimos osténdit, tamquam morti destinátos: quia spectáculum facti sumus mundo, et Angelis, et homínibus. Nos stulti propter Christum, vos autem prudéntes in Christo: Nos infírmi, vos autem fortes: Vos nóbiles, nos autem ignóbiles. Usque in hanc horam et esurímus, et sitímus, et nudi sumus, et cólaphis cǽdimur, et instábiles sumus, et laborámus operántes mánibus nostris: Maledícimur, et benedícimus: Persecutiónem pátimur, et sustinémus: Blasphemámur, et obsecrámus: Tamquam purgaménta hujus mundi facti sumus, ómnium peripséma usque adhuc. Non ut confúndam vos, hæc scribo, sed ut fílios meos caríssimos móneo. Nam si decem míllia pædagogórum habeátis in Christo: sed non multos patres. Nam in Christo Jesu per Evangélium ego vos génui.",
+  "new": "Fratres: Puto quod Deus nos Apóstolos novíssimos osténdit, tamquam morti destinátos: quia spectáculum facti sumus mundo, et Angelis, et homínibus. Nos stulti propter Christum, vos autem prudéntes in Christo: Nos infírmi, vos autem fortes: Vos nóbiles, nos autem ignóbiles. Usque in hanc horam et esurímus, et sitímus, et nudi sumus, et cólaphis cǽdimur, et instábiles sumus, et laborámus operántes mánibus nostris: Maledícimur, et benedícimus: Persecutiónem pátimur, et sustinémus: Blasphemámur, et obsecrámus: Tamquam purgaménta hujus mundi facti sumus, ómnium perípsema usque adhuc. Non ut confúndam vos, hæc scribo, sed ut fílios meos caríssimos móneo. Nam si decem míllia pædagogórum habeátis in Christo: sed non multos patres. Nam in Christo Jesu per Evangélium ego vos génui.",
+  "src": "M39 pp. 505-506 (pdf 291)",
+  "why": "'ómnium perípsema usque adhuc' as printed (accent on the i, seen on the scan; CHECK.md #76)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0526",
+   0,
+   "en"
+  ],
+  "old": "Wherefore I wished, and understanding was given me: and I called upon God, and the spirit of wisdom came upon me: And I preferred her before kingdoms and thrones, and esteemed riches nothing in comparison of her. Neither did I compare unto her any precious stone: for all gold in comparison of her, is as a little sand, and silver in respect to her shall be counted as clay. I loved her above health and beauty, and chose to have her instead of light: for her light cannot be put out. Now all good things came to me together with her, and innumerable riches through her hands, And I rejoiced in all these: for this wisdom went before me, and I knew not that she was the mother of them all. Which I have learned without guile, and communicate without envy, and her riches I hide not. For she is an infinite treasure to men! which they that use, become the friends of God.",
+  "new": "I wished, and understanding was given me: and I called upon God, and the spirit of wisdom came upon me: And I preferred her before kingdoms and thrones, and esteemed riches nothing in comparison of her. Neither did I compare unto her any precious stone: for all gold in comparison of her, is as a little sand, and silver in respect to her shall be counted as clay. I loved her above health and beauty, and chose to have her instead of light: for her light cannot be put out. Now all good things came to me together with her, and innumerable riches through her hands, And I rejoiced in all these: for this wisdom went before me, and I knew not that she was the mother of them all. Which I have learned without guile, and communicate without envy, and her riches I hide not. For she is an infinite treasure to men! which they that use, become the friends of God.",
+  "src": "M39 p. 452 (pdf 265)",
+  "why": "the Missal's Lesson begins 'OPTAVI, et datus est mihi sensus' (seen on the scan), without the Vulgate's 'Proptérea': English without Douay's 'Wherefore' (CHECK.md Part 3 #14)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0526",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 452 (pdf 265)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate (no 'Proptérea'; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0920",
+   0,
+   "en"
+  ],
+  "old": "Wherefore I wished, and understanding was given me: and I called upon God, and the spirit of wisdom came upon me: And I preferred her before kingdoms and thrones, and esteemed riches nothing in comparison of her. Neither did I compare unto her any precious stone: for all gold in comparison of her, is as a little sand, and silver in respect to her shall be counted as clay. I loved her above health and beauty, and chose to have her instead of light: for her light cannot be put out. Now all good things came to me together with her, and innumerable riches through her hands, And I rejoiced in all these: for this wisdom went before me, and I knew not that she was the mother of them all. Which I have learned without guile, and communicate without envy, and her riches I hide not. For she is an infinite treasure to men! which they that use, become the friends of God.",
+  "new": "I wished, and understanding was given me: and I called upon God, and the spirit of wisdom came upon me: And I preferred her before kingdoms and thrones, and esteemed riches nothing in comparison of her. Neither did I compare unto her any precious stone: for all gold in comparison of her, is as a little sand, and silver in respect to her shall be counted as clay. I loved her above health and beauty, and chose to have her instead of light: for her light cannot be put out. Now all good things came to me together with her, and innumerable riches through her hands, And I rejoiced in all these: for this wisdom went before me, and I knew not that she was the mother of them all. Which I have learned without guile, and communicate without envy, and her riches I hide not. For she is an infinite treasure to men! which they that use, become the friends of God.",
+  "src": "M39 p. 452 (pdf 265)",
+  "why": "the Missal's Lesson begins 'OPTAVI, et datus est mihi sensus' (seen on the scan), without the Vulgate's 'Proptérea': English without Douay's 'Wherefore' (CHECK.md Part 3 #14)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0920",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 452 (pdf 265)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate (no 'Proptérea'; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "G481",
+   0,
+   "en"
+  ],
+  "old": "Wherefore I wished, and understanding was given me: and I called upon God, and the spirit of wisdom came upon me: And I preferred her before kingdoms and thrones, and esteemed riches nothing in comparison of her. Neither did I compare unto her any precious stone: for all gold in comparison of her, is as a little sand, and silver in respect to her shall be counted as clay. I loved her above health and beauty, and chose to have her instead of light: for her light cannot be put out. Now all good things came to me together with her, and innumerable riches through her hands, And I rejoiced in all these: for this wisdom went before me, and I knew not that she was the mother of them all. Which I have learned without guile, and communicate without envy, and her riches I hide not. For she is an infinite treasure to men! which they that use, become the friends of God.",
+  "new": "I wished, and understanding was given me: and I called upon God, and the spirit of wisdom came upon me: And I preferred her before kingdoms and thrones, and esteemed riches nothing in comparison of her. Neither did I compare unto her any precious stone: for all gold in comparison of her, is as a little sand, and silver in respect to her shall be counted as clay. I loved her above health and beauty, and chose to have her instead of light: for her light cannot be put out. Now all good things came to me together with her, and innumerable riches through her hands, And I rejoiced in all these: for this wisdom went before me, and I knew not that she was the mother of them all. Which I have learned without guile, and communicate without envy, and her riches I hide not. For she is an infinite treasure to men! which they that use, become the friends of God.",
+  "src": "M39 p. 452 (pdf 265)",
+  "why": "the Missal's Lesson begins 'OPTAVI, et datus est mihi sensus' (seen on the scan), without the Vulgate's 'Proptérea': English without Douay's 'Wherefore' (CHECK.md Part 3 #14)"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "G481",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 452 (pdf 265)",
+  "why": "AI translation where the Missal's Latin departs from the Vulgate (no 'Proptérea'; RULINGS 27 Nov 23:00)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0425",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0719",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0731",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0802",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1018",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0119b",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0225b",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0717b",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0428b",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0428",
+   1,
+   "en"
+  ],
+  "old": "At that time: After these things the Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "new": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+  "src": "M39 p. 25* (pdf 380)",
+  "why": "the Missal's Gospel begins 'IN illo témpore : Designávit Dóminus et álios septuagínta duos' (seen on the scan), without the Vulgate's 'Post hæc autem': English without Douay's 'After these things'"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1012b"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Ecclesiasticus 31: 8-11",
+    "title": "Léctio libri Sapiéntiæ.",
+    "title_en": "Lesson from the Book of Wisdom.",
+    "la": "Beátus vir, qui invéntus est sine mácula: et qui post aurum non ábiit, nec sperávit in pecúnia et thesáuris. Quis est hic, et laudábimus eum? Fecit enim mirabília in vita sua. Qui probátus est in illo, et perféctus est, erit illi glória ætérna: Qui pótuit tránsgredi, et non est transgréssus: fácere mala, et non fecit: Ideo stabilíta sunt bona illíus in Dómino, et eleemósynas illíus enarrábit omnis Ecclésia sanctórum.",
+    "en": "Blessed is the man that is found without blemish: and that hath not gone after gold, nor put his trust in money nor in treasures. Who is he, and we will praise him? for he hath done wonderful things in his life. Who hath been tried thereby, and made perfect, he shall have glory everlasting. He that could have transgressed, and hath not transgressed: and could do evil things, and hath not done them: Therefore are his goods established in the Lord, and all the church of the saints shall declare his alms.",
+    "p33": 665,
+    "en_src": "ai"
+   },
+   {
+    "type": "Gospel",
+    "ref": "Lucas 10: 1-9",
+    "title": "Sequéntia sancti Evangélii secúndum Lucam.",
+    "title_en": "Continuation of the holy Gospel according to Luke.",
+    "la": "In illo témpore: Designávit Dóminus et álios septuagínta duos, et misit illos binos ante fáciem suam in omnem civitátem, et locum, quo erat ipse ventúrus. Et dicébat illis: Messis quidem multa, operárii autem pauci. Rogáte ergo dóminum messis, ut mittat operários in messem suam. Ite: ecce ego mitto vos sicut agnos inter lupos. Nolíte portáre sácculum, neque peram, neque calceaménta, et néminem per viam salutavéritis. In quamcúmque domum intravéritis, primum dícite: Pax huic dómui: Et si ibi fúerit fílius pacis, requiéscet super illum pax vestra: Sin autem, ad vos revertétur. In eádem autem domo manéte, edéntes, et bibéntes quæ apud illos sunt: Dignus est enim operárius mercéde sua. Nolíte transíre de domo in domum. Et in quamcúmque civitátem intravéritis, et suscéperint vos, manducáte quæ apponúntur vobis: Et curáte infírmos, qui in illa sunt, et dícite illis: Appropinquávit in vos regnum Dei.",
+    "en": "At that time: The Lord appointed also other seventy-two: and he sent them two and two before his face into every city and place whither he himself was to come. And he said to them: The harvest indeed is great, but the labourers are few. Pray ye therefore the Lord of the harvest, that he send labourers into his harvest. Go: Behold I send you as lambs among wolves. Carry neither purse, nor scrip, nor shoes; and salute no man by the way. Into whatsoever house you enter, first say: Peace be to this house. And if the son of peace be there, your peace shall rest upon him; but if not, it shall return to you. And in the same house, remain, eating and drinking such things as they have: for the labourer is worthy of his hire. Remove not from house to house. And into what city soever you enter, and they receive you, eat such things as are set before you. And heal the sick that are therein, and say to them: The kingdom of God is come nigh unto you.",
+    "p33": 528
+   }
+  ],
+  "src": "M39 p. 579 (pdf 328); pp. 23*-25* (pdf 379-380)",
+  "why": "rubric p. 579 (seen on the scan): 'Officium Os justi, de Communi Confessoris non Pontificis, pag. 23*, cum Evangelio Designávit Dómi[nus], pag. 25*': the Missal's Lesson Eccli. 31 (p. 23*) and Gospel Luc. 10: 1-9 (p. 25*), copied from S0119b (same rubric, p. 358; both checked on the scan by A7); without an entry the page showed Bible text by reference (CHECK.md #114 note)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0719",
+   "pc",
+   1
+  ],
+  "old": "We beseech You, almighty God, that we who have received heavenly food may, through the intercession of blessed Vincent Your Confessor, be defended by it against all adversities. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "We beseech You, almighty God, that we who have received this heavenly food may, through the pleading of blessed Vincent, Your confessor, be shielded from all adversity. Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "src": "M39 p. 500 (pdf 289); St Dominic Missal 1959 (19 July)",
+  "why": "the St Dominic Missal 1959 prints English for this Postcommunion (tools/orat39/dm_prayers.json 0719, xpc; Latin = the Missal's): verbatim, with the site's expanded conclusion; RULINGS: AI only where the 1959 Missal has none (CHECK.md #81)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0719",
+   "en_src",
+   "pc"
+  ],
+  "old": "ai",
+  "new": "dm",
+  "src": "St Dominic Missal 1959 (19 July)",
+  "why": "label: English from the St Dominic Missal 1959 (CHECK.md #81)"
  }
 ]

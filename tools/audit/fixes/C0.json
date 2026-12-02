@@ -956,18 +956,6 @@
  {
   "file": "data/readings33.js",
   "path": [
-   "S0603",
-   1,
-   "en"
-  ],
-  "old": "At that time: Watch ye therefore, because ye know not what hour your Lord will come. But know this ye, that if the goodman of the house knew at what hour the thief would come, he would certainly watch, and would not suffer his house to be broken open. Wherefore be you also ready, because at what hour you know not the Son of man will come. Who, thinkest thou, is a faithful and wise servant, whom his lord hath appointed over his family, to give them meat in season. Blessed is that servant, whom when his lord shall come he shall find so doing. Amen I say to you, he shall place him over all his goods.",
-  "new": "At that time: Jesus said to his disciples: Watch ye therefore, because ye know not what hour your Lord will come. But know this ye, that if the goodman of the house knew at what hour the thief would come, he would certainly watch, and would not suffer his house to be broken open. Wherefore be you also ready, because at what hour you know not the Son of man will come. Who, thinkest thou, is a faithful and wise servant, whom his lord hath appointed over his family, to give them meat in season. Blessed is that servant, whom when his lord shall come he shall find so doing. Amen I say to you, he shall place him over all his goods.",
-  "src": "the Missal's Latin incipit: In illo témpore: Dixit Jesus discípulis suis: Vigiláte, quia",
-  "why": "Joseph's ruling (27 Nov): the English follows the Missal's Latin; Gospel incipit added (coordinator script C0/incipits.py)"
- },
- {
-  "file": "data/readings33.js",
-  "path": [
    "S0604",
    1,
    "en"
