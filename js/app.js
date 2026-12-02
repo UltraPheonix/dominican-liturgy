@@ -622,7 +622,9 @@
   function rubrics60(key, d) {
     var r = mr().day(d), o = r.office, t = r.temporal;
     var said = r.masses.some(function (x) { return x.key === key; }) || r.temporal.keys.indexOf(key) >= 0 || key === o.key;
-    if (!said) return null;                                       // votive Masses etc.: as before
+    // a Mass not of the day, said as a votive Mass of the IV class (R. 352): no Gloria, save Our Lady's Mass on a Saturday
+    // (R. 353 a); never the Credo (R. 353 c); "Ite, missa est" (R. 471)
+    if (!said) return isTemporal(key) ? null : {gloria: key === 'C79s' && d.getDay() === 6, credo: false, dismiss: 'ite', votive: 4};
     if (/^Quad6[hfs]$/.test(key)) return null;                    // Holy Week in the rite of 1939 (Joseph, 29 Nov.)
     var f = diffDays(d, easter(d.getFullYear())), md = (d.getMonth() + 1) * 100 + d.getDate(), sun = d.getDay() === 0;
     var tt = clean(D.masses[key] ? D.masses[key].title : '') + ' ' + (o.title || '');
@@ -787,6 +789,22 @@
       det.appendChild(ul);
       det.appendChild(el('p', {class: 'c60-note', text: 'For a Pope, a Cardinal or a Bishop, the first Mass of All Souls with its own prayers (R. 358). One prayer only (R. 362); the Dies irae only in I class Masses, optional in the others (R. 363).' + (q.oneMass ? ' In a church with one Mass only, no Mass for the dead today: ' + q.oneMass + ' (R. 357 c).' : '')}));
       wrap.appendChild(det);
+    }
+    if (R.votive) {   // the votive Masses allowed today (R. 273-353)
+      var v = R.votive, vd = el('details', {class: 'c60-req'}), vl = el('ul');
+      vd.appendChild(el('summary', {text: 'Votive Masses today'}));
+      var vrow = function (name, rule, extra) {
+        vl.appendChild(el('li', {}, [el('span', {class: rule.ok ? 'c60-y' : 'c60-n', text: rule.ok ? '✓ ' : '✗ '}), el('b', {text: name}),
+          document.createTextNode(': ' + (rule.ok ? 'allowed (' + rule.why + ')' + (extra ? '. ' + extra : '') : 'not allowed, ' + rule.why) + '.')]));
+      };
+      vrow('I class (consecration of a church, a Eucharistic congress, an extraordinary celebration by indult)', v.first, 'With Gloria and Credo (R. 297)');
+      vrow('II class (blessing of a church, the Rogations, Forty Hours, an external solemnity, a grave public cause, for the Propagation of the Faith, a Nuptial Mass…)', v.second, 'With Gloria unless violet; Credo only on a Sunday (R. 310)' + (v.second.ok && !v.second.sponsis ? '. Not the Nuptial Mass on a Sunday (R. 308)' : ''));
+      vrow('III class (Christ the Priest on the first Thursday or Saturday, the Sacred Heart on the first Friday, the Immaculate Heart on the first Saturday, where the devotions are held)', v.third, 'With Gloria, without Credo (R. 350)');
+      vrow('IV class (any Mass allowed as votive, for a just cause)', v.fourth, 'No Gloria, no Credo; not of the same Person as the Office of a I or II class day (R. 284, 353)');
+      vd.appendChild(vl);
+      if (v.conventual) vd.appendChild(el('p', {class: 'c60-note', text: 'The conventual Mass today may instead be of the Memoria, of a Saint in the Martyrology, the votive Mass of the week, or another Mass allowed as votive (R. 259).'}));
+      vd.appendChild(el('p', {class: 'c60-note', text: 'Votive Masses of the Blesseds only in the triduum within a year of the beatification (R. 279). The Sequence is omitted (R. 288).' + (v.oneMass ? ' In a church with one Mass only, no votive Mass today: ' + v.oneMass + ' (R. 293 b).' : '')}));
+      wrap.appendChild(vd);
     }
     (R.disputes || []).forEach(function (x) {
       var sel = el('select', {'aria-label': x.label});
@@ -2619,6 +2637,10 @@
     key: function () { return state.key; },
     prescribed: function () { return D.masses[state.key] ? prescribed(D.masses[state.key]) : null; },
     names: function () { return (D.masses[state.key] ? prescribed(D.masses[state.key]) : []).map(function (x) { return x === 'lib' ? 'ad lib.' : setName(x) || x; }); },
+    // Gloria/Credo, Preface, colour and Kyriale of the Mass shown (Ordo 1944 sections I-M)
+    mass: function () { var k = state.key, d = state.date, R = rubricsOf(k, d), p = prefaceOf(k, d), w = p === 'B. Maria Virgine' ? bvmWord(k, d) : null;
+      return {gloria: !!R.gloria, credo: !!R.credo, preface: p + (w ? ' (' + w[1] + ')' : ''), color: massColor(k, d), kyriale: R.requiem ? 'Requiem' : autoKyriale(k, d) + (paschalKyrie(k, d) ? '+K.IV' : ''),
+        masses: mr().day(d).masses.map(function (x) { return x.key; })}; },
     day: function () { var r = mr().day(state.date); return {office: r.office.key, rank: r.office.rank, kind: r.office.kind, win: r.win,
       commems: r.commems.map(function (c) { return (c.privateOnly ? '(priv) ' : '') + (c.title || c.key || c.kind); })}; }
   };

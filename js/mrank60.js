@@ -484,10 +484,24 @@
     // ---- the Ordo of the year, where we have it: it is followed for the Office and its Memoriae (Joseph, 29 Nov)
     var ordo = line ? {title: line[0], cls: line[1], memoriae: line[2], notes: line[3], refs: line[4] || ''} : null;
     var winKey = masses.length ? masses[0].key : t.key;
-    var requiem = requiemRules(d, office, t, win);
+    var requiem = requiemRules(d, office, t, win), votive = votiveRules(d, office);
     return {date: iso(d), temporal: {key: t.key, keys: t.keys, kind: t.kind, season: t.season, pv: t.prec, cls: t.cls, label: t.label},
             office: office, masses: masses, win: winKey, commems: commems, notes: notes, twoMasses: false, resumed: null, ordo: ordo,
-            calendar: 1960, followedOrdo: followed, unica: unica, requiem: requiem};
+            calendar: 1960, followedOrdo: followed, unica: unica, requiem: requiem, votive: votive};
+  }
+  // ---- which votive Masses may be said today (Rubricae Missalis O.P. 1965, cap. VI, nn. 273-353)
+  function votiveRules(d, office) {
+    var c = CLS[office.cls] || 4, pr = office.prec || 99, sun = d.getDay() === 0, md = mmdd(d);
+    return {
+      first: pr > 8 ? {ok: true, why: 'R. 295'} : {ok: false, why: 'a day of nn. 1-8 of the table of precedence (R. 295)'},
+      second: c >= 2 ? {ok: true, why: 'R. 308', sponsis: !sun} : {ok: false, why: 'a day of the I class (R. 308)'},
+      third: c >= 3 ? {ok: true, why: 'R. 348'} : {ok: false, why: 'a day of the ' + (c === 1 ? 'I' : 'II') + ' class (R. 348)'},
+      fourth: c === 4 ? {ok: true, why: 'R. 351'} : {ok: false, why: 'only on days of the IV class (R. 351)'},
+      // R. 259: on IV class ferias the conventual Mass may be of the Memoria, of a Saint in the Martyrology, the votive Mass of the
+      // week, or another Mass allowed as votive (not on Our Lady's Saturday, R. 71, nor the weekly Requiem day, R. 260)
+      conventual: c === 4 && office.kind === 'temporal',
+      oneMass: md === '0202' ? 'the Purification, if the candles are blessed' : ''
+    };
   }
   // ---- which Masses for the dead may be said today (Rubricae Missalis O.P. 1965, cap. VII, nn. 354-387)
   // the holy days of obligation of the whole Church among the I class feasts of n. 11 of the table (R. 370 b; CIC 1917 can. 1247):
