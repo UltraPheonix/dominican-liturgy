@@ -62,6 +62,13 @@ const endStop = g => g.replace(/;\((\w+)\) \(::\)/, '.($1) (::)');
 
 const MISSAL = 'Quad6h.src', MAND = 'Quad6h_mand.src';
 const ITEMS = [
+  {n: '01', file: MISSAL, at: {before: 'T: Et ne nos indúcas in tentatiónem.'}, tone: 'VR', kind: 'preces',
+   pairs: [['Et ne nos indúcas in tentatiónem.', 'Sed líbera nos a malo.'], ['Salvos fac servos tuos.', 'Deus meus, sperántes in te.'],
+     ['Mitte eis, Dómine, auxílium de sancto.', 'Et de Sion tuére eos.'], ['Esto eis, Dómine, turris fortitúdinis.', 'A fácie inimíci.'],
+     ['Dómine, exáudi oratiónem meam.', 'Et clamor meus ad te véniat.']],
+   name: 'Ad absolutionem: Preces ℣. Et ne nos indúcas ... ℟. Et clamor meus ad te véniat',
+   page: 'Missale p. 54, Officium Triduo p. 64',
+   rub: 'Missal p. 54 / Triduum p. 64: "Quo finito, surgat Prior ... dicat: ℣. Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo. ... ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat." (the Triduum prints the ℟℟, the Missal the ℣℣ only; no inflexion signs). Sung by Joseph\'s ruling (2 Dec 2026) in the tone of the Versicles 3° ("quotiescumque dicitur V. a Sacerdote", Proc. pp. 395-396), as the ℣. Panem de cælo of Triduum p. 74: tenor h, the syllables after the last accent fall to f (in te: the monosyllable te alone falls, as eis in Panem de cælo).'},
   {n: '02', file: MISSAL, find: 'T: ^EXAUDI Dómine preces', at: {before: 'T: Dóminus vobíscum. Orémus.'}, tone: 'III', kind: 'oration',
    o: {tone: 'hours', dv: true, oremus: true, pointing: 'book'}, name: 'Ad absolutionem: Dóminus vobíscum. Orémus. Exáudi, Dómine, preces nostras',
    page: 'Missale p. 54, Officium Triduo pp. 64-65',
@@ -124,6 +131,7 @@ const ITEMS = [
 function sing(it) {
   if (it.kind === 'dv') return T.orationProc('', it.o || {tone: 'mass', dv: true, oremus: true});
   if (it.kind === 'versicle') return VR(it.v, it.r);
+  if (it.kind === 'preces') return '(f3) ' + it.pairs.map(([v, r]) => '<sp>V/</sp>. ' + vflex(v) + ' (::) <sp>R/</sp>. ' + vflex(r) + ' (::)').join(' ');
   let text = caps(srcLine(it.file, it.find));
   if (it.pt) {
     const cut = t => t.replace(/\s*:?\s*\b(Per Christum|Qui vivis)\b.*$/, '');
@@ -147,7 +155,7 @@ function sing(it) {
   throw new Error('kind ' + it.kind);
 }
 function header(it) {
-  const off = {oration: 'Oratio', absolution: 'Absolutio', epistle: 'Epistola', gospel: 'Evangelium', dv: 'Oratio', versicle: 'Versiculus', respice: 'Oratio'}[it.kind];
+  const off = {oration: 'Oratio', absolution: 'Absolutio', epistle: 'Epistola', gospel: 'Evangelium', dv: 'Oratio', versicle: 'Versiculus', preces: 'Preces', respice: 'Oratio'}[it.kind];
   const t = TONE[it.kind === 'dv' ? 'II' : it.tone];
   return ['name:' + it.name.replace(/;/g, ',') + ';', 'office-part:' + off + ';',
     (it.kind === 'respice' ? 'occasion:Feria V in Cena Domini, ad Horas (' : 'occasion:Feria V in Cena Domini (') + it.page.replace(/;/g, ',') + ');',

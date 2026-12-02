@@ -219,6 +219,98 @@ turba (his k = F = the book's c2 i). Only the place of the book's formulas is ta
 - "Quem quǽritis?" (Jn 18:4, 18:7) is the book's printed question (p. 438); the survey's refusal came from the "{✠}" written
   before the second one in tools/hw39/joannes_parts.txt (the splitter read it as Chronista).
 
+## How the generator applies the tones (2 Dec 2026, second pass; tools/passion/gen_passion.js, tones.js)
+Each rule with its evidence. "Book" = Processionarium O.P. 1913; "Smith" = Fr Innocent Smith OP, English Passions
+(github.com/innocentop/GradualeOP, graduale-tex/graduale-chants/passion_according_to_*_op.gabc, and his Mark pdf v2),
+used only to see where the book's formulas are placed, never for notes.
+
+1. Paragraphs of the Missal (item 3). The Passion is set as one stream; a paragraph break that falls inside a sentence
+   gets no cadence and no bar: the member is cut at the word between the two gabc files (Lk 22:10-11 "in quam intrat, |
+   et dicétis": the mediation there now comes from rule 3, not from the paragraph end).
+2. Turn ends (item 2), checked against p. 436 and Smith's Luke:
+   - before Christ "incipiendo ad penultimum accentum" (p. 436): the pes g-i on the penultimate accent even across a
+     comma ("Jo-án(gi)-nem,(h) di(gFE gFE)-cens(ef)", "re-spón(gi)-dens,(h) á(gFE gFE)-it(ef)"); Smith crosses the comma
+     too ("he prayed,(gxgih) say(gvFEgvFE)ing", Lk; Mt "to them,(gxgih) say(...)ing"), once compresses ("to them,(h)
+     say(gxgih/gvFEgvFE)ing", Lk). With no syllable between the two accents the h of "cí(gi) pu(h) lis(h)" stays on the
+     penultimate accent: "Qui(gxgih) á(gFE gFE)-it(ef)" (Smith in every such case: "said(gih) to(gFE gFE) them(ef)"; the
+     book's own two-syllable compression "Hoc(hg iHGFE , gFE) est(ef)", p. 438, also keeps it). Two syllables with the
+     accent on the first ("Dixit:") take the printed "Hoc est" notes.
+   - before the turba (p. 436 "Di(i)cén(h)tes(d)", "Dicé(h)bant(i) áu(h)tem(d)"): the syllable before the last accent on
+     i, even across a comma ("e(h)-um,(i) di(h)-cens(d)"; Smith "questioned him,(i) say(h)ing(d)").
+   - before a clamor (p. 436): only when the crowd's next words begin "Crucifige / Crucifigatur / Tolle", as the rule
+     names them (the old engine also took "Barábbam.", "Non sum." and other fixed turba settings for clamors).
+   - the end cadence (pp. 436-437 "Quando exprimitur clamor vel mors Christi, vel finitur Passio"): the death
+     (exspirávit, emísit / trádidit spíritum), a loud cry of Christ ("voce magna", printed "Voce magna dicens" = Mt 27:46;
+     Smith Lk 23:46 "cried out in a loud(hi jk kJIH gh) voice(ih)"), and the last sentence before the Lamentation-tone
+     ending ("finitur Passio": the printed "Contra sepúlcrum" is Mt 27:61, the verse just before "Altera autem die"; so
+     Lk 23:49 "hæc vidéntes", Mk 15:41 "Jerosólymam", Jn 19:37 "transfixérunt"). Where no polysyllabic accent lies 1-2
+     syllables back (the book prints only those), a stressed monosyllable counts (p. 410 counts "cor", "non" as accented):
+     "a Galilǽa, hæc(hi jk , kJIH) vi(gxgh)-dén(ih)-tes(h)".
+3. Long members (item 1). Book: p. 435 "Fit mediatio in mediis sententiis (nisi in brevioribus) ... ut in Lectionibus";
+   p. 409 (Lessons): "Si sententia fuerit brevis omittitur flexio, si brevior omittitur etiam mediatio. Si autem longior
+   fuerit ... iterari possunt flexio et mediatio alternatim, juxta sensum verborum". The book's printed mediations of
+   sentences without a colon all fall at a comma, the comma nearest the middle of the sentence:
+   Christus "Scitis quia post bíduum Pascha fiet, | et Fílius hóminis tradétur ut crucifigátur" (p. 437: 11 | 15
+   syllables); turba "Non in die festo, | ne forte tumúltus fíeret in pópulo" (p. 439: 6 | 11); Lamentation "Altera
+   autem die, quæ est post Parascéven, | convenérunt ... dicéntes" (p. 440: 14 | 23; "die," and "sacerdótum," passed
+   over) and "Illi autem abeúntes, muniérunt sepúlcrum, | signántes lápidem, cum custódibus" (p. 440: 15 | 11). The
+   p. 440 remainder of 23 syllables is not divided again (only a plain bar at "sacerdótum"). Short sentences with a comma
+   are not divided: "Numquid ego sum, Dómine?" (p. 439, 8 syllables). The book prints no flexio for the Chronista or
+   Christus; the turba's flexio is for questions only (p. 439).
+   Smith (all four Passions, 455 sentences of Chronista and Christus counted): sentences under 12 syllables almost never
+   get a mediation (12 of 246), 16-19 mostly do (48 of 76), 32 and more always (all 58); he gives repeated mediations,
+   never a flexio, in long sentences.
+   APPLIED: a member (to the Missal's ":" or the sentence end) of 16 syllables or more takes a mediation at the comma
+   nearest its middle, each side at least 6 syllables (Q4); a part of 32 or more is divided again the same way. A comma
+   followed by et / aut / vel / nec / ac counts 4 syllables farther from the middle ("juxta sensum verborum": a list such
+   as "sine sácculo, et pera, et calceaméntis," is divided after the list; p. 440 also passes over "sacerdótum, et").
+   Turba questions: the flexio of p. 439 at the comma nearest the middle when both sides have 6 syllables or more ("Quid
+   vultis mihi dare, | et ego vobis eum tradam?" yes; "Numquid ego sum, Dómine?" no). The same division is used in the
+   adapted Lamentation ending. The thresholds (16 / 32 / 6) rest on Smith and Q4, not on a printed rule: QUESTION for
+   Joseph.
+4. The red asterisk (item 6). Missale O.P. 1939 prints a red "*" at Mt 27:1 "* Mane autem facto" (p. 143), Mk 15:1
+   "* Et conféstim" (p. 151), Lk 23:1 "* C Et surgens omnis multitúdo" (p. 158, scan checked 2 Dec), Jn 19:1 "* Tunc
+   ergo apprehéndit Pilátus" (p. 169): each at the first verse of the chapter of the trial before Pilate, always between
+   two sentences. Neither the Missal (text layer searched: general rubrics, Holy Week rubrics, "Ad Passionem non
+   petatur benedictio ...") nor the Processionarium pp. 435-440 explains it. In the chant it changes nothing (it never
+   stands inside a sentence); it is not sung and stays in the printed text. QUESTION for Joseph (a division of the
+   Passion between singers or days? a place where a shorter reading may begin?).
+5. Flats (item 8), checked in the output: Chronista final "e gxf gf ed" (the flat before the syllable before the accent,
+   as printed before "Mat-", p. 436, Q3); before Christ the flat before the syllable before the penultimate accent (as
+   printed before "dis-", p. 436); end cadence flat before its first g (Q8); mediation natural (Q3); Christus every B flat
+   (cb3 / cb2 clef); turba no B except the printed clamor "l" flat (p. 440); Lamentation: B flat in the half-bar and full
+   cadences (p. 440 "Parascevén", "é-runt", "Pi-lá-tum"), natural in the last ("lápidem", Q6).
+
+## The Lamentation tone, adapted (item 7; St Mark, St Luke, St John)
+"4° Finitur Passio cum tono Lamentationis, hoc modo" (p. 440) prints only Matthew's ending. For the others the Missal's
+large initial marks where the ending begins (Mk 15:42 "ET cum jam sero", Lk 23:50 "ET ecce vir", Jn 19:38 "POST hæc"),
+and the printed shapes of p. 440 are laid on those words (tones.js lamTone; every such gabc says "ADAPTED"). Where the
+two printed half-bar cadences seemed to disagree, the Lamentations of the Dominican Triduum book (Ecclesiasticum Officium
+O.P. Triduo ante Pascha 1927, pp. 7-13, already on the site as gabc/op-ten-h-l01..l03, i.e. the "tonus Lamentationis"
+the book names) decide which printed shape is the rule. No note comes from the Triduum that p. 440 does not print.
+- Intonation f g on the first two syllables of each member that follows a cadence or begins a sentence ("Al-te-ra",
+  "con-ve-né-runt", "Il-li", "sig-nán-tes"); not after a plain bar ("sacerdótum | et Pharisǽi" stays on h).
+- Half bar (the member divided by rule 3 above): B flat on the penultimate accent, h on the syllables between, g on the
+  last accent, h on all after: p. 440 "mu-ni-é(i)-runt(h) se(h)-púl(g)-crum(h)". The other printed half bar
+  "est post Pa(h)-ra(i)-sce(g)-vén(h)" is NOT a second rule: the book accents the word on its last syllable
+  ("Parascevén"), and a member ending on an accented syllable puts i, g, h on its last three syllables. Evidence: 22 of
+  the 24 half-bar cadences of the Triduum Lamentations follow the sepúlcrum rule (one of them, "in cá(g)-pi(f)-te(f)",
+  puts its two post-tonic syllables on f) (i on the penultimate accent:
+  "plo-rá(i)-vit in noc(g)-te(h)", "con-so-lé(i)-tur e(g)-am(h)", "e(i)-jus de-strúc(g)-tæ(h)", "ser(i)-vi-tú(g)-tis(h)"),
+  and the other two are the Hebrew "Je-rú(i)-sa(g)-lem(h)" of the refrain, which is sung on its last three syllables
+  exactly as "Pa-ra-sce-vén" (and the Lessons tone treats Hebrew and accented final syllables by moving the cadence onto
+  the last syllables, p. 410). So the book's two shapes agree once the book's own accent is read. (With the Missal's
+  accent "Parascéven" the rule would give "Pa(i)-ra-scé(g)-ven(h)"; Matthew keeps the printed notes as they are.)
+- Full bar (the Missal's ":" and a sentence end): the pes h-B flat, g, the clivis f-e on the three syllables before the
+  last accent, g on the accent, f after: p. 440 "Pi-lá(hi)-tum(g) di(fe)-cén(g)-tes(f)" (Triduum, every full cadence:
+  "est(hi) sub(g) tri(fe)-bú(g)-to(f)", "in(hi)-vé(g)-nit(fe) ré(g)-qui(f)-em(f)").
+- Last sentence: the same with B natural (Q6), g on the syllables after the accent and the closing melisma on the last:
+  "lá-pi-dem(hi) cum(g) cus(fe)-tó(g)-di(g)-bus(ghFED fg gf)" (Triduum, last verse: "Dó-mi-num(hi) De(g)-um(fe) tu(g)-um(gh
+  FED fg gf)").
+- QUESTIONS for Joseph: a Hebrew name at a half bar (Lk "vir nómine Joseph,", "corpus Jesu:") is sung with the Missal's
+  accent (Jó-seph, Jé-su), not on its last syllables like "Je-ru-sa-lem" / "Pa-ra-sce-vén": keep? And the Missal's
+  parenthesis (Lk 23:51 "hic non consénserat ...") is sung straight through.
+
 ## Measuring helpers (used above)
 - notes: `python3 tools/handoff/scratch/omr/notes.py PAGE.png x0,y0,x1,y1` (prints staff line y's and x:letter)
 - text extents: tools/passion/words.py PAGE.png x0,y0,x1,y1 GAP OFFSET (x-extent of each printed word/syllable)

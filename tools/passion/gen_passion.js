@@ -1,138 +1,219 @@
 // Set a Passion of the 1939 Missal (tools/hw39/<name>_parts.txt, checked against the Missal word for word) to the
 // Dominican Passion tones (tools/passion/tones.js, Processionarium O.P. 1913, pp. 435-440), one gabc per paragraph
 // of the parts file (gabc/op-passio-<code>-NN.gabc), so that build.py puts each above its text.
-//   node tools/passion/gen_passion.js lucas [--write]
-// How the text is divided (C.md, "How to resume", step 4): by voice (C = Chronista, ✠ = Christus, S = Synagoga), then
-// into sentences (. ? !) and members (: ;). The cadence of each member is chosen by what follows:
-//   Chronista: a member inside a sentence = mediation; the end of a sentence = final; the end of his part = the
-//   cadence before Christ, before the turba, before a clamor of the crowd (a text the book sets as a clamor), or the
-//   cadence of the death and of the end ("exspirávit", the last words).
-//   Christus: the full incipit at the start of each sentence (Joseph, Q2); mediation inside, final or question at the end.
-//   Synagoga: mediation inside, final or question at the end; the book's fixed settings wherever the text is one.
-// The rubric "Hic pausatur aliquantulum, et genuflectitur." is not sung. Nothing is invented: a shape the book does not
-// print stops the run (tones.js throws "UNPRINTED").
+//   node tools/passion/gen_passion.js lucas|marcus|joannes|passio [--write] [--spans]
+// The rules are written out, with their pages, in tools/passion/TONES.md ("How the generator applies the tones").
+//   1. The whole Passion is one stream: a sentence that a paragraph of the Missal cuts in two is sung through (no
+//      cadence and no bar at the paragraph's end); the member is cut between the two gabc files at the word.
+//   2. Voices: C = Chronista, ✠ = Christus, S = all other speakers (Synagoga). Sentences end at . ? ! ; members at : ;
+//      (the Missal's pointing).
+//   3. A member of 16 syllables or more is divided at the comma nearest its middle, each part 6 syllables or more
+//      (p. 435 "Fit mediatio in mediis sententiis (nisi in brevioribus)"; the printed mediations at a comma, pp. 437,
+//      439, 440; the threshold after Fr Smith's practice, see TONES.md); a part of 32 or more is divided again. A
+//      question of the crowd takes the flexio at a comma instead (p. 439), each part 6 syllables or more.
+//   4. Cadences by what follows: Chronista: inside a sentence the mediation; at a sentence end the final; at his turn's
+//      end the cadence before Christ / before the turba / before a clamor (the next words begin Crucifige or Tolle,
+//      p. 436) / the end cadence (the death, a loud cry of Christ "voce magna", and the last words before the
+//      Lamentation-tone ending: "vel finitur Passio", p. 436-437, printed "Contra sepúlcrum" = Mt 27:61).
+//      Christus: the full incipit at each sentence (Q2), mediation inside, final or question at the end.
+//      Synagoga: mediation inside, final or question at the end; the book's fixed settings wherever the text is one.
+//   5. The ending from the Missal's large initial (Mt "ALTERA", Mk "ET cum jam sero", Lk "ET ecce", Jn "POST hæc") is in
+//      the Lamentation tone: Matthew's as printed (p. 440, T.lamentation) with Mt 27:63-65 in the normal tones (Q7);
+//      the others ADAPTED (T.lamTone), marked so.
+// The rubric "Hic pausatur aliquantulum, et genuflectitur." and the red asterisk are not sung. Nothing is invented: a
+// shape the book does not print stops the run (tones.js throws "UNPRINTED").
 'use strict';
 const fs = require('fs'), path = require('path');
 const T = require('./tones.js');
 const ROOT = path.resolve(__dirname, '..', '..');
 const CODE = {passio: 'mt', marcus: 'mc', lucas: 'lc', joannes: 'jo'};
 const TITLE = {passio: 'Matthæum', marcus: 'Marcum', lucas: 'Lucam', joannes: 'Joánnem'};
+const SPLIT = 16, RESPLIT = 32, MINPART = 6;
 
-const name = process.argv[2], write = process.argv.includes('--write');
-if (!CODE[name]) { console.error('usage: gen_passion.js passio|marcus|lucas|joannes [--write]'); process.exit(1); }
+const name = process.argv[2], write = process.argv.includes('--write'), showSpans = process.argv.includes('--spans');
+if (!CODE[name]) { console.error('usage: gen_passion.js passio|marcus|lucas|joannes [--write] [--spans]'); process.exit(1); }
 const paras = fs.readFileSync(path.join(ROOT, 'tools/hw39', name + '_parts.txt'), 'utf8').trim().split(/\n\n+/);
 
-// the text as sung: capitals of the first word lowered ("IN illo" -> "In illo"), parentheses and the rubric removed
-function clean(t) {
-  return t.replace(/Hic pausatur[^.]*\./g, ' ').replace(/\*/g, ' ').replace(/[()]/g, '').replace(/^([A-ZÆ])([A-ZÆ]+)\b/, (m, a, b) => a + b.toLowerCase())
-    .replace(/\s+:/g, ':').replace(/\s+;/g, ';').replace(/\s+\?/g, '?').replace(/\s+/g, ' ').trim();
+// ---- the text as one stream of words; "¶" marks a paragraph break, "§" the start of the Lamentation-tone ending
+function cleanWords(t) {
+  return t.replace(/Hic pausatur[^.]*\./g, ' ').replace(/\*/g, ' ').replace(/[()^]/g, '')
+    .replace(/\s+([:;?.!,])/g, '$1').split(/\s+/).filter(Boolean);
 }
-// a paragraph into turns: [{v: 'C' | 'X' | 'S', text}]
-function turns(p, carry) {
-  const out = []; let v = carry;
-  p.split(/(?:^|\s)(C|✠|S)(?=\s)/).forEach((seg, i) => {
-    if (i % 2) { v = seg === '✠' ? 'X' : seg; return; }
-    const t = clean(seg); if (t) out.push({v: v, text: t});
+let words = [];
+paras.forEach((p, k) => {
+  if (k) words.push('¶');
+  cleanWords(p).forEach(w => {
+    // the large initial of the Lamentation-tone ending (an all-capital first word after the first paragraph)
+    if (k && /^[A-ZÆ]{2,}$/.test(w) && !words.includes('§')) words.push('§');
+    words.push(/^[A-ZÆ]{2,}$/.test(w) ? w[0] + w.slice(1).toLowerCase() : w);
   });
-  return {list: out, carry: v};
-}
-// a turn into sentences, each a list of members
-function sentences(text) {
-  return text.split(/(?<=[.?!])\s+/).filter(Boolean).map(s => s.split(/(?<=[:;])\s+/).filter(Boolean));
-}
-
-// ---- the end of the Passion in the Lamentation tone ("4° Finitur Passio cum tono Lamentationis, hoc modo", p. 440).
-// The book prints it only for St Matthew's last verses; for the other Passions the same formulas are ADAPTED to the
-// words (Joseph, 2 Dec. 2026: the Passion ends in the Lamentation tone), and marked "adapted", for Joseph to check:
-//   each member begins f g (Al-te-ra; con-ve-né-runt; Il-li; sig-nán-tes) and recites on h;
-//   a half bar (the Missal's ":" inside a sentence) ends as "Pa-ra(i flat) sce(g) vén(h)": the syllable before the last
-//   accent on B flat, the accent on g, what follows on h;
-//   a sentence ends as "Pi-lá(h-i flat)-tum(g) di(fe)-cén(g)-tes(f)": the pes h-B flat three syllables before the last
-//   accent, g, the clivis f-e, the accent on g, then f;
-//   the last sentence ends as "lá-pi-dem(h-i) cum(g) cus(fe)-tó(g)-di(g) bus(gh FED fg gf)": B natural (Joseph, Q6), the
-//   syllables after the accent on g and the last with the closing melisma.
-const LAMENT = {lucas: 'last', marcus: 'last', joannes: 'last'};
-function lamentAdapted(text, kind) {
-  const s = T.syls(text), n = s.map(() => 'h');
-  let A = -1; for (let i = s.length - 1; i >= 0; i--) if (s[i].acc) { A = i; break; }
-  if (A < 0) A = Math.max(0, s.length - 2);
-  if (kind === 'med') { if (A - 1 >= 0) n[A - 1] = 'ixi'; n[A] = 'g'; }
-  else {
-    if (A - 3 >= 0) n[A - 3] = kind === 'last' ? 'hi' : 'ixhi';
-    if (A - 2 >= 0) n[A - 2] = 'g';
-    if (A - 1 >= 0) n[A - 1] = 'fe';
-    n[A] = 'g';
-    for (let i = A + 1; i < s.length; i++) n[i] = i === s.length - 1 ? (kind === 'last' ? 'ghFED fg gf' : 'f') : 'g';
-    if (A === s.length - 1 && kind === 'last') n[A] = 'g ghFED fg gf';
-  }
-  if (s.length > 4) { n[0] = 'f'; n[1] = 'g'; }
-  let g = '';
-  s.forEach((x, i) => { const nw = i + 1 < s.length && s[i + 1].word !== x.word; g += x.t + '(' + n[i] + ')' + (nw ? ' ' : ''); });
-  return {voice: 'L', clef: 'c4', syl: s.map((x, i) => ({t: x.t, n: n[i], word: x.word})), gabc: g.trim(), adapted: true};
+});
+if (/^[A-ZÆ]/.test(words[0])) words[0] = words[0][0] + words[0].slice(1).toLowerCase();
+// Matthew's ending (p. 440): the printed Lamentation "Altera … dicéntes:" and "Illi autem … custódibus.", between them
+// Mt 27:63-65 in the normal tones (Joseph, Q7): the chief priests and Pilate (S), the Chronista "Ait illis Pilátus:"
+if (name === 'passio') {
+  const at = (w, from) => words.indexOf(w, from || 0);
+  const d = at('dicéntes:', at('§')), ait = at('Ait', d), hab = at('Habétis', ait), illi = at('Illi', hab);
+  if (d < 0 || ait < 0 || hab < 0 || illi < 0) throw new Error('Matthew ending not found');
+  words.splice(illi, 0, '§');
+  words.splice(hab, 0, 'S'); words.splice(ait, 0, 'C'); words.splice(d + 1, 0, 'S');
 }
 
-const all = [];                     // every turn of the whole Passion, in order, with its paragraph
-let carry = 'C';
-paras.forEach((p, k) => { const r = turns(p, carry); carry = r.carry; r.list.forEach(t => all.push(Object.assign(t, {para: k}))); });
-const isClamor = t => !!T.fixed(t, 'S');
-const last = paras.length - 1;
+// ---- turns: [{v, words}] ; 'L' = the Lamentation-tone ending
+// a voice letter switches the voice (and leaves the Lamentation); "§" begins the Lamentation; a paragraph mark goes
+// with the next word, so that it is counted where the next paragraph's first word is placed
+const turns = [];
+let v = 'C', inLam = false, pend = [];
+words.forEach(w => {
+  if (w === 'C' || w === 'S' || w === '✠') { v = w === '✠' ? 'X' : w; inLam = false; return; }
+  if (w === '§') { inLam = true; return; }
+  if (w === '¶') { pend.push(w); return; }
+  const voice = inLam ? 'L' : v;
+  if (!turns.length || turns[turns.length - 1].v !== voice) turns.push({v: voice, words: []});
+  turns[turns.length - 1].words.push(...pend, w); pend = [];
+});
+const turnList = turns;
 
-const out = paras.map(() => []), errors = [];
-const lamPara = LAMENT[name] === 'last' ? last : -1;
-let prevVoice = null;
-all.forEach((turn, ti) => {
-  const next = all[ti + 1], ss = sentences(turn.text);
-  if (turn.para === lamPara) {        // the end, in the Lamentation tone (adapted)
-    ss.forEach((ms, si) => ms.forEach((m, mi) => {
-      const lastM = mi === ms.length - 1, end = lastM && si === ss.length - 1 && !next;
-      out[turn.para].push({r: lamentAdapted(m, end ? 'last' : lastM ? 'final' : 'med'), bar: end ? '::' : lastM ? ':' : ';', sign: false});
-    }));
-    return;
-  }
-  const turnEnds = !next || next.v !== turn.v || next.para !== turn.para;   // the voice changes, or the paragraph ends
-  const midSentence = !/[.?!]$/.test(turn.text);                             // a paragraph that breaks inside a sentence
-  ss.forEach((ms, si) => {
+const nsyl = ws => T.syls(ws.filter(w => w !== '¶').join(' ')).length;
+// sentences (. ? !) and members (: ;) of a word list
+function sentences(ws) {
+  const out = []; let cur = [], mem = [];
+  ws.forEach(w => {
+    mem.push(w);
+    if (/[:;]$/.test(w)) { cur.push(mem); mem = []; }
+    else if (/[.?!]$/.test(w)) { cur.push(mem); out.push(cur); cur = []; mem = []; }
+  });
+  if (mem.length) cur.push(mem);
+  if (cur.length) out.push(cur);
+  return out.map(s => s.filter(m => m.some(w => w !== '¶'))).filter(s => s.length);
+}
+// rule 3: divide a long member at the comma nearest its middle
+function divide(m, min, resplit) {
+  const n = nsyl(m);
+  if (n < min) return [m];
+  let best = -1, bestD = 1e9;
+  m.forEach((w, i) => {
+    if (!/,$/.test(w) || i === m.length - 1) return;
+    const a = nsyl(m.slice(0, i + 1)), b = n - a;
+    if (a < MINPART || b < MINPART) return;
+    // "juxta sensum verborum" (p. 409): a comma inside a list ("sine sácculo, et pera, et calceaméntis,") is passed
+    // over for one that ends the list: a comma followed by et / aut / vel / nec / ac counts 4 syllables farther from
+    // the middle (p. 440 takes "Parascéven," before "sacerdótum, et"; p. 437's only comma "fiet, et" is still taken)
+    const d = Math.abs(a - n / 2) + (/^(et|aut|vel|nec|ac|atque)$/i.test(m[i + 1] || '') ? 4 : 0);
+    if (d < bestD) { bestD = d; best = i; }
+  });
+  if (best < 0) return [m];
+  const A = m.slice(0, best + 1), B = m.slice(best + 1);
+  return [].concat(divide(A, resplit, resplit), divide(B, resplit, resplit));
+}
+
+const out = paras.map(() => []), errors = [], spans = [];
+let para = 0;
+const lamPrinted = name === 'passio';
+turnList.forEach((turn, ti) => {
+  const next = turnList[ti + 1];
+  const ss = sentences(turn.words);
+  const lamNext = next && next.v === 'L';
+  ss.forEach((ms0, si) => {
     const lastSentence = si === ss.length - 1;
     // a whole sentence the book sets as one piece (Crucifíge, Eli, Consummátum est …)
-    const whole = ms.join(' ');
-    const fx = T.fixed(whole, turn.v);
-    if (fx) { out[turn.para].push({r: fx, bar: lastSentence && turnEnds ? '::' : ':', sign: false}); return; }
-    ms.forEach((m, mi) => {
-      const lastMember = mi === ms.length - 1, q = /\?$/.test(m);
-      let cad, opts = {};
-      if (turn.v === 'C') {
-        if (!lastMember) cad = 'med';
-        else if (/exspirávit|emísit spíritum|trádidit spíritum/.test(m)) cad = 'end';
-        else if (lastSentence && midSentence) cad = 'med';
-        else if (lastSentence && (!next && turn.para === last)) cad = 'end';
-        else if (lastSentence && next && next.v === 'X') cad = 'christ';
-        else if (lastSentence && next && next.v === 'S') cad = isClamor(sentences(next.text)[0].join(' ')) ? 'clamor' : 'turba';
-        else cad = 'final';
-      } else {
-        cad = !lastMember || (lastSentence && midSentence) ? 'med' : q ? 'interr' : 'final';
-        if (turn.v === 'X') opts.incipit = mi === 0 && !(si === 0 && turn.cont);
+    const whole = ms0.flat().filter(w => w !== '¶').join(' ');
+    const fx = turn.v !== 'L' && T.fixed(whole, turn.v);
+    let items;
+    if (fx) items = [{r: fx, ws: ms0.flat(), bar: lastSentence && (!next || next.v !== turn.v) ? '::' : ':'}];
+    else if (turn.v === 'L' && lamPrinted) {   // Matthew: the two printed pieces of p. 440, as they are
+      items = ms0.map(m => {
+        const text = m.filter(w => w !== '¶').join(' '), r = T.lamentation(/^Altera/.test(text) ? 'altera' : 'illi');
+        return {r, ws: m, bar: r.bar};
+      });
+    } else {
+      // the members, long ones divided (rule 3); question of the crowd: flexio at a comma
+      const q = /\?$/.test(whole);
+      const parts = [];
+      ms0.forEach((m, mi) => {
+        const isLastM = mi === ms0.length - 1;
+        if (turn.v === 'S' && q && isLastM) {
+          const d = divide(m, 2 * MINPART, 1e9);   // any comma "in medio sententiae", both parts 6+ syllables
+          d.forEach((p, pi) => parts.push({ws: p, kind: pi < d.length - 1 ? 'flexio' : 'end', missal: pi === d.length - 1}));
+        } else {
+          const d = divide(m, SPLIT, RESPLIT);
+          d.forEach((p, pi) => parts.push({ws: p, kind: pi < d.length - 1 ? 'comma' : 'end', missal: pi === d.length - 1}));
+        }
+      });
+      items = parts.map((p, pi) => {
+        const lastMember = pi === parts.length - 1;
+        const text = p.ws.filter(w => w !== '¶').join(' ');
+        let cad, opts = {};
+        if (turn.v === 'L') {
+          const end = lastMember && lastSentence && !next;
+          cad = end ? 'last' : (p.kind === 'comma' ? 'med' : 'full');
+          opts.intone = true;
+        } else if (turn.v === 'C') {
+          if (!lastMember) cad = 'med';
+          else if (/exspirávit|emísit spíritum|trádidit spíritum/.test(text)) cad = 'end';
+          else if (lastSentence && lamNext) cad = 'end';
+          else if (lastSentence && !next) cad = 'end';
+          else if (lastSentence && next.v === 'X') cad = /voce magna/.test(whole) ? 'end' : 'christ';
+          else if (lastSentence && next.v === 'S') cad = /^\W*(crucifig|tolle)/i.test(next.words.join(' ').normalize('NFD').replace(/[̀-ͯ]/g, '')) ? 'clamor' : 'turba';
+          else cad = 'final';
+        } else {
+          cad = p.kind === 'flexio' ? 'flexio' : !lastMember ? 'med' : /\?$/.test(text) ? 'interr' : 'final';
+          if (turn.v === 'X') opts.incipit = pi === 0;
+        }
+        const bar = !lastMember ? ';' : lastSentence && (!next || next.v !== turn.v) ? '::' : ':';
+        let r;
+        try {
+          r = turn.v === 'L' ? T.lamTone(text, cad, opts) : T.sing(text, turn.v, cad, opts);
+        } catch (e) { errors.push('para ' + (para + 1) + ' ' + turn.v + ' ' + cad + ': "' + text + '": ' + e.message); return {r: null, ws: p.ws}; }
+        return {r, ws: p.ws, bar: turn.v === 'L' ? (!lastMember ? (p.kind === 'comma' ? ';' : ':') : (!next ? '::' : ':')) : bar};
+      });
+    }
+    // rule 1: place each item in its paragraph(s); a paragraph break inside an item cuts it at the word
+    items.forEach(it => {
+      let lead = 0;
+      while (it.ws[lead] === '¶') { para++; lead++; }
+      const ws = it.ws.slice(lead);
+      if (!it.r) return;                       // not set (reported above); its paragraph marks are still counted
+      spans.push([para, nsyl(ws), it.r.voice, ws.join(' ')]);
+      const nb = ws.filter(w => w === '¶').length;
+      if (!nb) { out[para].push(it); return; }
+      if (it.r.fixed && !it.r.adapted) {       // a fixed setting is not cut: it stays where it begins
+        out[para].push(it); para += nb; return;
       }
-      try {
-        const r = T.sing(m, turn.v, cad, opts);
-        out[turn.para].push({r: r, bar: !lastMember ? ';' : lastSentence && turnEnds ? '::' : ':', sign: false});
-      } catch (e) { errors.push('para ' + (turn.para + 1) + ' ' + turn.v + ' ' + cad + ': "' + m + '": ' + e.message); }
+      let wi = 0, cur = 0;
+      const syl = it.r.syl;
+      ws.forEach(w => {
+        if (w === '¶') {
+          const part = syl.filter(x => x.word >= wi && x.word < wi + cur);
+          if (part.length) out[para].push({r: piece(it.r, part), bar: 'none'});
+          wi += cur; cur = 0; para++; return;
+        }
+        if (/[A-Za-zÀ-ÿ]/.test(w)) cur++;
+      });
+      out[para].push({r: piece(it.r, syl.filter(x => x.word >= wi)), bar: it.bar});
     });
   });
-  if (next) next.cont = midSentence && next.v === turn.v;
 });
+function piece(r, part) {
+  let g = '';
+  part.forEach((x, i) => { const nw = i + 1 < part.length && part[i + 1].word !== x.word; g += x.t + '(' + x.n + ')' + (nw ? ' ' : ''); });
+  return Object.assign({}, r, {syl: part, gabc: g.trim()});
+}
 // the voice letter at each change of voice (and at the head of each paragraph)
 out.forEach(list => { let v = null; list.forEach(m => { if (m.r.voice !== v) { m.sign = true; v = m.r.voice; } }); });
 
 if (errors.length) { console.log(errors.length + ' parts not set:'); errors.forEach(e => console.log('  ' + e)); }
+if (showSpans) spans.filter(s => s[1] >= 20).sort((a, b) => b[1] - a[1]).forEach(s => console.log('  ' + s[1] + ' ' + s[2] + ' para ' + (s[0] + 1) + ': ' + s[3]));
 let n = 0;
 out.forEach((list, k) => {
   if (!list.length) return;
   const id = 'op-passio-' + CODE[name] + '-' + String(k + 1).padStart(2, '0');
   const adapted = list.some(m => m.r.adapted);
   const g = T.score(list, {name: 'Passio secundum ' + TITLE[name] + ', ' + (k + 1),
-    commentary: adapted ? 'the end of the Passion in the Lamentation tone of the Processionarium O.P. 1913, p. 440, adapted to these words (tools/passion/gen_passion.js)'
+    commentary: adapted ? 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440; the ending in the Lamentation tone of p. 440 ADAPTED to these words (tools/passion/gen_passion.js)'
       : 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440 (tools/passion/gen_passion.js)'});
-  if (write) fs.writeFileSync(path.join(ROOT, 'gabc', id + '.gabc'), g);
+  if (write) fs.writeFileSync(path.join(process.env.PASSION_OUT || path.join(ROOT, 'gabc'), id + '.gabc'), g);
   n++;
 });
-console.log(name + ': ' + paras.length + ' paragraphs, ' + n + ' set' + (write ? ' and written' : '') + ', ' + errors.length + ' parts not set');
+const empty = out.map((l, k) => l.length ? null : k + 1).filter(Boolean);
+console.log(name + ': ' + paras.length + ' paragraphs, ' + n + ' set' + (write ? ' and written' : '') + ', ' + errors.length + ' parts not set' + (empty.length ? ', EMPTY paragraphs: ' + empty.join(' ') : ''));

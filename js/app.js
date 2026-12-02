@@ -90,7 +90,7 @@
     bits.forEach(function (b) {
       var kv = b.split('=');
       if (PARTS.indexOf(kv[0]) >= 0) out.over[kv[0]] = kv[1] ? kv[1].split(',').map(function (x) { return /^\d+$/.test(x) ? Number(x) : x; }) : [];
-      else if (['d', 'season', 'ord', 'credo', 'asp', 'ordo', 'hw', 'conv', 'comm', 'prel', 'sac', 'serv', 'rub', 'o2', 'o3', 'vot', 'cal', 'prov', 'pr', 'dioc', 'conv'].indexOf(kv[0]) >= 0) out.opts[kv[0]] = kv[1] || '';
+      else if (['d', 'season', 'ord', 'credo', 'asp', 'ordo', 'hw', 'conv', 'comm', 'prel', 'sac', 'serv', 'rub', 'o2', 'o3', 'vot', 'short', 'cal', 'prov', 'pr', 'dioc', 'conv'].indexOf(kv[0]) >= 0) out.opts[kv[0]] = kv[1] || '';
     });
     return out;
   }
@@ -116,9 +116,12 @@
     if (state.o2) bits.push('o2=' + state.o2);
     if (state.o3) bits.push('o3=' + state.o3);
     if (state.vot && VPA[state.key]) bits.push('vot=' + state.vot);
+    if (state.short === '1' && EMBSAT.test(state.key)) bits.push('short=1');
     if (HWP || state.hwr !== '1939') bits.push('hw=' + state.hwr);
     if (CAL.mode !== '1960') bits.push('cal=1939');
-    if (CAL.mode === '1960') { if (CAL.prov) bits.push('prov=' + CAL.prov); if (/^US-/.test(CAL.prov) && CAL.dioc) bits.push('dioc=' + encodeURIComponent(CAL.dioc)); if (/^US-/.test(CAL.prov) && CAL.dioc && CAL.conv) bits.push('conv=' + encodeURIComponent(CAL.conv)); if (practStr()) bits.push('pr=' + practStr()); }
+    // the place, in both calendars (Joseph, 2 Dec. 2026: both calendars, same features); the Ordo's switches, 1960 only
+    if (CAL.prov) bits.push('prov=' + CAL.prov); if (/^US-/.test(CAL.prov) && CAL.dioc) bits.push('dioc=' + encodeURIComponent(CAL.dioc)); if (/^US-/.test(CAL.prov) && CAL.dioc && CAL.conv) bits.push('conv=' + encodeURIComponent(CAL.conv));
+    if (CAL.mode === '1960' && practStr()) bits.push('pr=' + practStr());
     history.replaceState(null, '', '#' + bits.join('&'));
   }
 
@@ -499,6 +502,7 @@
       if (vp.inText) parts['in'] = [{id: null, vtext: vp.inText, vnote: 'The Introit of this votive Mass, as the Missale O.P. (1939) prints it (' + vp.pg + '); no Dominican book prints its melody, so the text is given without notes.'}];
       if (vp.inLent && s === 'lent') parts['in'] = [{id: vp.inLent}];
       if (vp.grAnnum && s !== 'pasch' && !parts.gr.length) parts.gr = [{id: vp.grAnnum}];
+      if (vp.seq && parts.se.length) parts.se = [{id: vp.seq}];
     }
     return parts;
   }
@@ -525,7 +529,24 @@
     S1115: {pg: 'p. 623'}, S0307: {pg: 'p. 393', se: ['solemnitáte', 'commemoratióne']}, S0420: {pg: 'p. 415', 'in': 5384},
     S0424: {pg: 'p. 417', pc: ['cuius solémnia recensémus', 'cuius commemoratiónem recensémus'],
       inText: 'Egredímini et vidéte fíliæ Sion, regem Salomónem in diadémate, quo coronávit eum mater sua, parans crucem Salvatóri suo. T. P. Allelúia, allelúia. ℣. Ps. 8 Glória et honóre coronásti eum, Dómine: et constituísti eum super ópera mánuum tuárum. Glória Patri.'},
-    S0429: {pg: 'pp. 422-423', grAnnum: 6960, inLent: 6411}};
+    S0429: {pg: 'pp. 422-423', grAnnum: 6960, inLent: 6411},
+    // S0804, p. 518: "Missa votiva per annum, pag. 64*" (De S. Dominico P. N., pp. 64*-66*: the Sequence only from "Laudes ergo";
+    // T. P. Christus resurgens, T. Ascens. Ascendens: masses.js season sets; also the Tuesday votive Mass C64dom)
+    S0804: {pg: 'pp. 518, 64*-66*', seq: 'op-g50-laudes-ergo'}};
+  // 1939: a Mass with its own Collect, Secret and Postcommunion in Paschaltide (orations.js "tp"; the votive Mass of the
+  // Holy Cross, M39 pp. 51*-53*: "Extra Tempus Paschale ... Tempore Paschali")
+  function seasonOrations() {
+    var x = window.ORATIONS && ORATIONS[state.key]; if (!x || !x.tp) return;
+    if (!x.base) x.base = {or: x.or, se: x.se, pc: x.pc};
+    var tp = paschal(); ['or', 'se', 'pc'].forEach(function (k) { x[k] = tp && x.tp[k] ? x.tp[k] : x.base[k]; });
+  }
+  // 1960, R. 429: "In Missis conventualibus semper dici debent omnes lectiones cum suis orationibus et versibus; in ceteris
+  // Missis ... dici potest tantum prima oratio ... et prima lectio cum suis versibus, deinde ... secunda oratio (quae sabbato
+  // Quatuor Temporum mensis septembris est ordine quarta), quam sequitur memoria forte occurrens, et, omissis sequentibus
+  // lectionibus cum suis versibus et orationibus, statim subiungitur ultima lectio seu Epistola cum sequenti tractu vel Alleluia"
+  var EMBSAT = /^(Adv3s|Quad1s|Pent0s|EmbSatSept)$/;
+  function short429ok() { return cal60() && !!state.date && EMBSAT.test(state.key) && !HWP; }
+  function short429() { return short429ok() && state.short === '1'; }
   function votivePA(key) { return state.vot === '1' && VPA[key] ? VPA[key] : null; }
   function isTemporal(key) { return D.sections[0].items.indexOf(key) >= 0; }
 
@@ -629,6 +650,7 @@
     if (md >= 1225 || md === 101 || (md >= 106 && md <= 113)) return true;   // the octaves of Christmas and the Epiphany
     if (f === -3 || (f >= 0 && f <= 7) || (f >= 39 && f <= 46) || (f >= 49 && f <= 56) || (f >= 60 && f <= 67) || (f >= 68 && f <= 75)) return true;
     if (o.kind === 'octday' && /^(G515)$/.test(o.key)) return true;   // the octave day of Sts Peter and Paul
+    if ((o.kind === 'feast' || o.kind === 'tfeast') && /^Patron/.test(o.patron || '')) return true;   // XIV: "In singulis festis Patronorum loci"
     // the parents of Our Lady are not among the feasts of Our Lady (Ordo 1944, 26 Jul.: Missa sine Credo; 16 Aug.)
     return (o.kind === 'feast' || o.kind === 'tfeast') && CREDO_FEAST.test(o.title || '') && !/(Matris|Patris) B\. Mari/.test(o.title || '');
   }
@@ -661,9 +683,12 @@
       if (said) {
         var g0, c0;
         if (ownFeriaMass(key)) { g0 = false; c0 = false; }
+        // the Title of the church of the house chosen (js/mrank.js houseTitle): XIV "In singulis festis ... Tituli Ecclesiarum nostrarum"
+        else if (r.houseTitle && r.houseTitle.key === key && r.office.key !== key) { g0 = true; c0 = true; }
         else if (sec0 === 'votivae' && !r.masses.some(function (x) { return x.key === key && /Saturday/.test(x.label || ''); })) {
           // the Order's votive Masses of the week (Rubr. V.1): Gloria outside Septuagesima, except that of Christ the Priest
-          g0 = key !== 'C64s' && !(inSeptLent(d)); c0 = credoDay(r, d);
+          // (the Friday Mass of the Holy Cross "feriali ritu", V.1: without Gloria)
+          g0 = key !== 'C64s' && key !== 'C51cruc' && !(inSeptLent(d)); c0 = credoDay(r, d);
         } else { g0 = teDeumDay(r); c0 = credoDay(r, d); }
         // the Holy Innocents on a weekday: no Gloria (Ordo 1944, 28 Dec.: Missa sine Gloria ... dic. Credo ... Bened. Domino)
         // a violet Mass of the season (e.g. the Sunday's Mass resumed on Our Lady's Saturday) never has the Gloria
@@ -671,6 +696,10 @@
         if (key === 'S1228' && d.getMonth() === 11 && d.getDate() === 28 && d.getDay() !== 0) g0 = false;
         return {gloria: g0, credo: c0, dismiss: g0 ? 'ite' : 'ben'};
       }
+      // a private votive Mass chosen for the day (Rubr. V.2): Gloria by the rite of the day ("Missae votivae privatae ...
+      // conformantur ritui diei, de quo factum est Officium", IX.2, p. 51; Missae votivae, p. 39*: "secundum ritum diei"), and
+      // the Credo on a day of Credo (XIV, p. 54: "si aliqua Missa in die, qua cantari debet Credo occurrerit celebranda")
+      if (!cal60() && sec0 === 'votivae' && votive39(d)) { var gp = teDeumDay(r); return {gloria: gp, credo: credoDay(r, d), dismiss: gp ? 'ite' : 'ben'}; }
     }
     var m = D.masses[key], t = titleText(key), sun = d ? d.getDay() === 0 : true, temporal = isTemporal(key);
     var sec = (D.sections.filter(function (s) { return s.items.indexOf(key) >= 0; })[0] || {}).id;
@@ -860,46 +889,38 @@
   // the 1960 calendar: what the Ordo of the year prints, the notes, and a switch where the Ordos and the rubrics disagree with
   // no clear answer (Joseph, 29 Nov. 2026)
   function drawCal60Notes(box, R) {
-    if (!R || R.calendar !== 1960) return;
-    var wrap = el('div', {class: 'c60'});
-    if (R.ordo) wrap.appendChild(el('p', {class: 'c60-ordo', text: 'Ordo ' + state.date.getFullYear() + ': ' + R.ordo.title + (R.ordo.memoriae.length ? ' · ' + R.ordo.memoriae.join(' · ') : '')}));
-    (R.notes || []).forEach(function (n) { wrap.appendChild(el('p', {class: 'c60-note', text: n})); });
+    if (!R) return;
+    var c60 = R.calendar === 1960, wrap = el('div', {class: 'c60'});
+    if (c60 && R.ordo) wrap.appendChild(el('p', {class: 'c60-ordo', text: 'Ordo ' + state.date.getFullYear() + ': ' + R.ordo.title + (R.ordo.memoriae.length ? ' · ' + R.ordo.memoriae.join(' · ') : '')}));
+    if (c60) (R.notes || []).forEach(function (n) { wrap.appendChild(el('p', {class: 'c60-note', text: n})); });
     (R.unica || []).forEach(function (u) { wrap.appendChild(el('p', {class: 'c60-note', text: 'Today the Collect, Secret and Postcommunion take the prayer ' + u.label.replace(/\s*\([^()]*R\. \d+\)$/, '').replace(/^For /, 'for ') + ', under one conclusion (R. 406).'})); });
-    if (R.requiem) {   // the Masses for the dead allowed today (R. 357-387)
-      var q = R.requiem, det = el('details', {class: 'c60-req'}), ul = el('ul');
-      det.appendChild(el('summary', {text: 'Masses for the dead today'}));
+    if (R.requiem && c60) {   // the Masses for the dead allowed today (R. 357-387)
+      var q = R.requiem;
       var row = function (name, rule, key, extra) {
-        var li = el('li', {}, [el('span', {class: rule.ok ? 'c60-y' : 'c60-n', text: rule.ok ? '✓ ' : '✗ '}), el('b', {text: name}), document.createTextNode(': ' + (rule.ok ? 'allowed' : 'not allowed, ' + rule.why) + (rule.ok && extra ? '. ' + extra : '') + (rule.ok ? ' (' + rule.why.replace(/^.*?(R\. [\d ,a-e-]+).*$/, '$1') + ')' : '') + '. ')]);
-        if (rule.ok && key && D.masses[key]) li.appendChild(el('button', {type: 'button', class: 'da-link', text: 'Open', onclick: function () { showMass(key); }}));
-        else if (rule.ok && key === null) li.appendChild(el('span', {class: 'da-miss', text: '(propers not available yet)'}));
-        ul.appendChild(li);
+        return {name: name, rule: rule, keys: [[key]], text: (rule.ok ? 'allowed' : 'not allowed, ' + rule.why) + (rule.ok && extra ? '. ' + extra : '') + (rule.ok ? ' (' + rule.why.replace(/^.*?(R\. [\d ,a-e-]+).*$/, '$1') + ')' : '') + '.'};
       };
-      row('Funeral Mass (I class)', q.funeral, 'C114o', 'Not on the Dedication or Title of the church, nor the feast of the town\'s principal patron');
-      row('Day of death, after news of the death, final burial (II class)', q.second, 'C114o');
-      row('3rd, 7th and 30th day (III class)', q.third, 'C114o', 'With the proper prayers for those days');
-      row('Anniversary, for one (III class)', q.third, 'C114a');
-      row('Anniversary, for several (III class)', q.third, 'C114a2');
-      row('Daily Requiem, "quotidiana" (IV class)', q.daily, 'C114s');
-      det.appendChild(ul);
-      det.appendChild(el('p', {class: 'c60-note', text: 'For a Pope, a Cardinal or a Bishop, the first Mass of All Souls with its own prayers (R. 358). One prayer only (R. 362); the Dies irae only in I class Masses, optional in the others (R. 363).' + (q.oneMass ? ' In a church with one Mass only, no Mass for the dead today: ' + q.oneMass + ' (R. 357 c).' : '')}));
-      wrap.appendChild(det);
-    }
-    if (R.votive) {   // the votive Masses allowed today (R. 273-353)
-      var v = R.votive, vd = el('details', {class: 'c60-req'}), vl = el('ul');
-      vd.appendChild(el('summary', {text: 'Votive Masses today'}));
+      drawRulePanel(wrap, 'Masses for the dead today', [
+        row('Funeral Mass (I class)', q.funeral, 'C114o', 'Not on the Dedication or Title of the church, nor the feast of the town\'s principal patron'),
+        row('Day of death, after news of the death, final burial (II class)', q.second, 'C114o'),
+        row('3rd, 7th and 30th day (III class)', q.third, 'C114o', 'With the proper prayers for those days'),
+        row('Anniversary, for one (III class)', q.third, 'C114a'),
+        row('Anniversary, for several (III class)', q.third, 'C114a2'),
+        row('Daily Requiem, "quotidiana" (IV class)', q.daily, 'C114s')],
+        ['For a Pope, a Cardinal or a Bishop, the first Mass of All Souls with its own prayers (R. 358). One prayer only (R. 362); the Dies irae only in I class Masses, optional in the others (R. 363).' + (q.oneMass ? ' In a church with one Mass only, no Mass for the dead today: ' + q.oneMass + ' (R. 357 c).' : '')]);
+    } else if (R.requiem) drawRulePanel(wrap, 'Masses for the dead today', requiemRows39(R.requiem), requiemNotes39(R.requiem));
+    if (R.votive && c60) {   // the votive Masses allowed today (R. 273-353)
+      var v = R.votive;
       var vrow = function (name, rule, extra) {
-        vl.appendChild(el('li', {}, [el('span', {class: rule.ok ? 'c60-y' : 'c60-n', text: rule.ok ? '✓ ' : '✗ '}), el('b', {text: name}),
-          document.createTextNode(': ' + (rule.ok ? 'allowed (' + rule.why + ')' + (extra ? '. ' + extra : '') : 'not allowed, ' + rule.why) + '.')]));
+        return {name: name, rule: rule, text: (rule.ok ? 'allowed (' + rule.why + ')' + (extra ? '. ' + extra : '') : 'not allowed, ' + rule.why) + '.'};
       };
-      vrow('I class (consecration of a church, a Eucharistic congress, an extraordinary celebration by indult)', v.first, 'With Gloria and Credo (R. 297)');
-      vrow('II class (blessing of a church, the Rogations, Forty Hours, an external solemnity, a grave public cause, for the Propagation of the Faith, a Nuptial Mass…)', v.second, 'With Gloria unless violet; Credo only on a Sunday (R. 310)' + (v.second.ok && !v.second.sponsis ? '. Not the Nuptial Mass on a Sunday (R. 308)' : ''));
-      vrow('III class (Christ the Priest on the first Thursday or Saturday, the Sacred Heart on the first Friday, the Immaculate Heart on the first Saturday, where the devotions are held)', v.third, 'With Gloria, without Credo (R. 350)');
-      vrow('IV class (any Mass allowed as votive, for a just cause)', v.fourth, 'No Gloria, no Credo; not of the same Person as the Office of a I or II class day (R. 284, 353)');
-      vd.appendChild(vl);
-      if (v.conventual) vd.appendChild(el('p', {class: 'c60-note', text: 'The conventual Mass today may instead be of the Memoria, of a Saint in the Martyrology, the votive Mass of the week, or another Mass allowed as votive (R. 259).'}));
-      vd.appendChild(el('p', {class: 'c60-note', text: 'Votive Masses of the Blesseds only in the triduum within a year of the beatification (R. 279). The Sequence is omitted (R. 288).' + (v.oneMass ? ' In a church with one Mass only, no votive Mass today: ' + v.oneMass + ' (R. 293 b).' : '')}));
-      wrap.appendChild(vd);
-    }
+      drawRulePanel(wrap, 'Votive Masses today', [
+        vrow('I class (consecration of a church, a Eucharistic congress, an extraordinary celebration by indult)', v.first, 'With Gloria and Credo (R. 297)'),
+        vrow('II class (blessing of a church, the Rogations, Forty Hours, an external solemnity, a grave public cause, for the Propagation of the Faith, a Nuptial Mass…)', v.second, 'With Gloria unless violet; Credo only on a Sunday (R. 310)' + (v.second.ok && !v.second.sponsis ? '. Not the Nuptial Mass on a Sunday (R. 308)' : '')),
+        vrow('III class (Christ the Priest on the first Thursday or Saturday, the Sacred Heart on the first Friday, the Immaculate Heart on the first Saturday, where the devotions are held)', v.third, 'With Gloria, without Credo (R. 350)'),
+        vrow('IV class (any Mass allowed as votive, for a just cause)', v.fourth, 'No Gloria, no Credo; not of the same Person as the Office of a I or II class day (R. 284, 353)')],
+        [v.conventual ? 'The conventual Mass today may instead be of the Memoria, of a Saint in the Martyrology, the votive Mass of the week, or another Mass allowed as votive (R. 259).' : '',
+         'Votive Masses of the Blesseds only in the triduum within a year of the beatification (R. 279). The Sequence is omitted (R. 288).' + (v.oneMass ? ' In a church with one Mass only, no votive Mass today: ' + v.oneMass + ' (R. 293 b).' : '')]);
+    } else if (R.votive) drawRulePanel(wrap, 'Votive Masses today', votiveRows39(R), votiveNotes39(R.votive));
     (R.disputes || []).forEach(function (x) {
       var sel = el('select', {'aria-label': x.label});
       x.options.forEach(function (o) { sel.appendChild(el('option', {value: o[0], text: o[1]})); });
@@ -908,6 +929,79 @@
       wrap.appendChild(el('label', {class: 'c60-sw'}, [el('span', {text: x.label}), sel]));
     });
     if (wrap.childNodes.length) box.appendChild(wrap);
+  }
+
+  // the panels "Masses for the dead today" and "Votive Masses today", drawn alike in both calendars (Joseph, 2 Dec. 2026: "both
+  // calendars, same features"). A row: {name, rule {ok, why, cite, q (the Missal's words), href (rubrics.html anchor)}, text,
+  // keys [[Mass key or null, button label, 1 = its votive form "per annum"]]}
+  function drawRulePanel(wrap, title, rows, notes) {
+    var det = el('details', {class: 'c60-req'}), ul = el('ul');
+    det.appendChild(el('summary', {text: title}));
+    rows.forEach(function (x) {
+      var r = x.rule; if (!r) return;
+      var li = el('li', {}, [el('span', {class: r.ok ? 'c60-y' : 'c60-n', text: r.ok ? '✓ ' : '✗ '}), el('b', {text: x.name}), document.createTextNode(': ' + x.text.replace(/\.\.$/, '.') + ' ')]);
+      if (r.ok) (x.keys || []).forEach(function (k) {
+        if (k[0] && D.masses[k[0]]) li.appendChild(el('button', {type: 'button', class: 'da-link', text: k[1] || 'Open', onclick: function () { if (k[2]) openVotivePA(k[0]); else showMass(k[0]); }}));
+        else if (k[0] === null || (k[0] && !D.masses[k[0]])) li.appendChild(el('span', {class: 'da-miss', text: (k[1] ? k[1] + ' ' : '') + '(propers not available yet)'}));
+      });
+      if (r.q || r.cite) {
+        var src = el('span', {class: 'c60-src'});
+        if (r.q) src.appendChild(el('i', {lang: 'la', text: '“' + r.q + '” '}));
+        if (r.cite) src.appendChild(r.href ? el('a', {href: 'rubrics.html#' + r.href, text: r.cite}) : document.createTextNode(r.cite));
+        li.appendChild(src);
+      }
+      ul.appendChild(li);
+    });
+    det.appendChild(ul);
+    (notes || []).forEach(function (n) { if (n) det.appendChild(el('p', {class: 'c60-note', text: n})); });
+    wrap.appendChild(det);
+  }
+  // a saint's Mass in its votive form "per annum" (VPA), said today
+  function openVotivePA(key) {
+    if (state.key !== key) { state.o2 = ''; state.o3 = ''; state.short = ''; }
+    state.key = key; state.vot = '1'; showMass(key);
+  }
+  // 1939: Missale O.P. 1939, Rubricae generales VI (pp. 49-50), XII (p. 52), XIII.9 (p. 53); computed in js/mrank.js
+  function requiemRows39(q) {
+    var t = function (r, extra) { return r.ok ? 'allowed (' + r.why + ')' + (extra ? '. ' + extra : '') + '.' : 'not allowed, ' + r.why + '.'; };
+    var rows = [];
+    if (q.allSouls) rows.push({name: 'All Souls', rule: {ok: true, why: 'three Masses', cite: 'Rubr. gen. VI.1, p. 49', q: 'In Commemoratione Omnium Fidelium Defunctorum tres Missae pro Defunctis permittuntur.', href: 'tit-vi-1'},
+      text: 'three Masses for the dead.', keys: [['S1102', 'I'], ['S1102_2', 'II'], ['S1102_3', 'III']]});
+    if (q.anniversary) rows.push({name: 'The Order\'s Anniversary', rule: {ok: true, cite: 'Rubr. gen. VI.2, p. 49', q: 'Haec quatuor Anniversaria cantari possunt in Festis Totis Duplicibus communibus et infra', href: 'tit-vi-2'},
+      text: (q.anniversary.title || '') + ', sung besides the conventual Mass of the day (or as the one conventual Mass for the dead).', keys: [[q.anniversary.key]]});
+    rows.push({name: 'The week\'s conventual Mass for the dead', rule: q.weekly, text: q.weekly.ok ? 'today, in place of the conventual Mass of the day, the first day of the week not impeded.' : t(q.weekly).replace(/^not allowed, /, 'not today: '), keys: [['C114s']]});
+    rows.push({name: 'Funeral Mass', rule: q.funeral, text: t(q.funeral), keys: [[q.allSouls ? 'S1102' : 'C114o']]});
+    rows.push({name: 'Private Masses on the day of the funeral', rule: q.funeralPriv, text: t(q.funeralPriv), keys: [['C114o']]});
+    rows.push({name: '3rd, 7th and 30th day; after the news of the death', rule: q.third, text: t(q.third, 'With the prayer of the day of death or of the 3rd, 7th and 30th day (XII.2-3, p. 52)'), keys: [['C114o']]});
+    rows.push({name: 'Anniversary of the death or burial', rule: q.third, text: t(q.third), keys: [['C114a', 'For one'], ['C114a2', 'For several']]});
+    rows.push({name: 'Founded anniversary; the yearly Mass for the dead of a society (sung)', rule: q.founded, text: t(q.founded), keys: [['C114a', 'For one'], ['C114a2', 'For several']]});
+    if (q.soulsOctave) rows.push({name: 'Within the eight days of All Souls (sung)', rule: q.soulsOctave, text: t(q.soulsOctave)});
+    rows.push({name: 'In the church or chapel of a cemetery', rule: q.cemetery, text: t(q.cemetery)});
+    rows.push({name: 'Daily Mass for the dead, sung', rule: q.dailySung, text: t(q.dailySung), keys: [['C114s']]});
+    rows.push({name: 'Daily Mass for the dead, read', rule: q.dailyLow, text: t(q.dailyLow), keys: [['C114s']]});
+    return rows;
+  }
+  function requiemNotes39(q) {
+    return ['One prayer in the Masses of nn. 3-7 and whenever the Mass for the dead is sung as a Duplex; three in the others (Rubr. gen. XII.1, p. 52). The Sequence in every Mass with one prayer and in the daily Masses sung and the conventual; in the other daily Masses read, as the celebrant chooses (XIII.9, p. 53).',
+      'No Mass for the dead while the Blessed Sacrament is exposed, save the Masses of All Souls, nor where a conventual or parish Mass cannot otherwise be said (VI.9, p. 50).' + (q.oneMass ? ' In a church with one Mass only, none today: ' + q.oneMass + ' (VI.9).' : '')];
+  }
+  // 1939: Rubricae generales V (pp. 48-49), IX.2 (p. 51), X.1 g (p. 52), XIV (pp. 53-54); Missae votivae (p. 39*)
+  function votiveRows39(R) {
+    var v = R.votive, d = state.date, t = function (r, extra) { return r.ok ? 'allowed (' + r.why + ')' + (extra ? '. ' + extra : '') + '.' : 'not allowed, ' + r.why + '.'; };
+    var g = teDeumDay(R), c = d ? credoDay(R, d) : false, rows = [], w = v.weekly, sept = v.septuagesima;
+    var WK = {2: [['C64dom', 'St Dominic']], 3: [['S0307', 'St Thomas Aquinas', 1]], 4: [['C62s', 'Blessed Sacrament'], ['C64s', 'Christ the High Priest']],
+      5: [['C51cruc', 'Holy Cross'], ['S0405', 'St Vincent Ferrer', 1]], 6: [['C79s', 'Our Lady']]};
+    var wx = w.dow >= 2 && w.dow <= 4 ? (sept ? 'In Septuagesima without Gloria, with the Tract' : 'With Gloria and three Alleluias') + (w.dow === 2 ? ', and the Sequence' : '') + (w.dow === 4 ? '; that of Christ the Priest without Gloria' : '') + '; the feria is commemorated and the prayer of the season added (V.1; IX.2, p. 51; p. 39*)' : '';
+    rows.push({name: 'The Order\'s votive Mass of the week (conventual)', rule: w, text: t(w, wx), keys: WK[w.dow] || []});
+    rows.push({name: 'Private votive Mass, read', rule: v.privata, text: t(v.privata, 'Gloria and Credo by the rite of the day (IX.2; XIV; p. 39*: "secundum ritum diei"): today ' + (g ? 'with' : 'without') + ' Gloria, ' + (c ? 'with' : 'without') + ' Credo; the Office of the day is commemorated in the second place (X.1 g, p. 52). Choose it under "Votive Mass"')});
+    rows.push({name: 'Sung votive Mass (not for a grave cause)', rule: v.cantata, text: t(v.cantata)});
+    rows.push({name: 'Solemn votive Mass for a grave and public cause', rule: v.gravis, text: t(v.gravis, 'With Gloria even on a feria (IX.2, p. 51) and Credo (XIV, p. 54), one prayer (X.1, p. 52), the Preface in the solemn tone as on a Totum Duplex (XV.2, p. 54); not of the Mystery or Saint of the day\'s Office or Memoria (V.4)')});
+    rows.push({name: 'Mass for the Bride and Bridegroom', rule: v.sponsis, text: t(v.sponsis), keys: [['C110s']]});
+    if (v.cordis) rows.push({name: 'The Sacred Heart on the first Friday', rule: v.cordis, text: t(v.cordis, 'With Gloria, Credo and one prayer (p. 44*)')});
+    return rows;
+  }
+  function votiveNotes39(v) {
+    return ['No votive Mass of a Blessed not canonized; of the Mysteries of the Lord only those the Missal gives (p. 39*). None where a conventual Mass cannot otherwise be said (V.9, p. 49).' + (v.oneMass ? ' In a church with one Mass only, none today: ' + v.oneMass + ' (V.9).' : '')];
   }
 
   // ---------------------------------------------------------------- the page
@@ -920,7 +1014,7 @@
   function showMass(key, over) {
     var m = D.masses[key];
     if (!m) return;
-    if (state.key && state.key !== key) { state.o2 = ''; state.o3 = ''; state.vot = ''; }   // the priest's changes belong to the Mass they were made for
+    if (state.key && state.key !== key) { state.o2 = ''; state.o3 = ''; state.vot = ''; state.short = ''; }   // the priest's changes belong to the Mass they were made for
     state.key = key;
     state.edited = {};
     // a Mass picked from the list is shown for the next day it is said (a Sunday Mass on its Sunday, with its Alleluia
@@ -951,7 +1045,9 @@
   // Dominicis (II class, Sundays); III in festis simplicibus (III class); IV Tempore Paschali; V in Sabbatis de B. Virgine;
   // VI infra octavas simplices et in Missis votivis; VIII profestis diebus (ferias). Parts not in GregoBase's Kyriale
   // are taken from the nearest Mass that has them.
-  var ORD_FALLBACK = {I: ['II'], II: ['I'], III: ['II'], IV: ['I'], V: ['II'], VI: ['V', 'II'], VII: ['VI'], VIII: ['VI']};
+  // Missa VI has no Sanctus and Agnus of its own: Graduale O.P. 1928, p. 136*, after its Gloria: "Sanctus, et Agnus Dei, ut
+  // pag. 128*-129* [Missa III], vel ut pag. 156*" (C2, 2 Dec 2026; was V)
+  var ORD_FALLBACK = {I: ['II'], II: ['I'], III: ['II'], IV: ['I'], V: ['II'], VI: ['III'], VII: ['VI'], VIII: ['VI']};
   function easterOctave(d) { if (!d) return false; var f = diffDays(d, easter(d.getFullYear())); return f >= -1 && f <= 6; }
   function paschaltide(d) { if (!d) return false; var f = diffDays(d, easter(d.getFullYear())); return f >= 0 && f <= 55; }
   // a feast or votive Mass of Our Lady
@@ -974,6 +1070,7 @@
   // Totum Duplex I and II classis (as against "Totis Duplicibus communibus"): to be confirmed by Joseph.
   function kyriale39(key, d, R, sec) {
     if (sec === 'votivae' && !isMarian(key)) return 'VI';                 // "in Missis votivis", with or without the Gloria
+    if (votivePA(key)) return isMarian(key) ? 'V' : 'VI';                  // a saint's Mass said "ex voto vel devotione per annum"
     var o = mr().day(d).office;
     if (!o || o.key !== key) return null;
     if (o.rank === 'Tres Lectiones' && (o.kind === 'feast' || o.kind === 'octday')) return 'VII';
@@ -1015,6 +1112,7 @@
   var CLS60 = {I: 1, II: 2, III: 3, IV: 4};
   function paschalKyrie(key, d) {
     if (!paschaltide(d) || isMarian(key) || key === 'Quad6s') return false;
+    if (votivePA(key)) return false;   // a votive Mass is not "in Dominicis et Duplicibus et supra" (p. 129*; p. 155*)
     if (d && d.getDay() === 0) return true;
     // the 1960 calendar: "Duplicibus et supra" are the days of the I, II and III class (the code of 1960 made the doubles
     // III class), not the IV class ferias
@@ -1318,6 +1416,9 @@
     // pp. 74-77, Quad6w p. 154, EmbWedSept p. 287); and the 2nd and 3rd prayers of the day are said after the last of them,
     // not after the first Collect (the Missal prints "Secunda Oratio ... Tertia Oratio" there: pp. 7, 13, 70, 77, 115, 154, 287, 294)
     var INTER = window.ORATIONS && ORATIONS[state.key] && ORATIONS[state.key].inter && ORATIONS[state.key].inter.length ? ORATIONS[state.key].inter : null;
+    // R. 429 (1960): only the first lesson, then the second prayer (in September the fourth), then the Epistle
+    var SHORT = short429() && INTER;
+    if (SHORT) INTER = [Object.assign({}, INTER[state.key === 'EmbSatSept' ? 2 : 0], {after: 0})];
     var moved = null, lastAfter = INTER ? Math.max.apply(null, INTER.map(function (x) { return x.after; })) : -1;
     var inters = function (i, afterChant) {
       if (!INTER) return;
@@ -1433,8 +1534,10 @@
       // m.grAt: the lesson after which each gradual (or hymn) is sung, where the Graduale lacks some of them
       var gi = 0, at = m.grAt || null, al = (parts.al || []).length, ai = 0;
       pre.forEach(function (r, i) {
-        q.push({t: 'read', r: r, pro: i < pre.length - 1});
         var last = i === pre.length - 1;
+        if (SHORT && i > 0 && !last) return;            // R. 429: "omissis sequentibus lectionibus cum suis versibus et orationibus"
+        if (SHORT && last) { gi = gr; if (m.alEach) ai = Math.max(ai, al - 1); }   // the Epistle "cum sequenti tractu vel Alleluia" only
+        q.push({t: 'read', r: r, pro: i < pre.length - 1});
         if (at) { at.forEach(function (li, j) { if (li === i && j < gr) take('gr', j); }); if (last) gi = gr; }
         else if (!last && gi < gr) take('gr', gi++);
         // Ember Wednesday of Pentecost: an Alleluia after each lesson (XIII, 3)
@@ -1553,7 +1656,7 @@
     if (BOOKP) return;
     var m = D.masses[state.key], main = $('#mass'), mhead = $('#mhead') || main;
     main.innerHTML = ''; if (mhead !== main) mhead.innerHTML = '';
-    markBar(); ordIdUsed = false;
+    markBar(); ordIdUsed = false; seasonOrations();
     var mbar = $('#massbar'), hwStub = !HWP && /^Quad6[mtwhfs]?$/.test(state.key);
     if (mbar) mbar.hidden = hwStub;
     if (hwStub) {
@@ -1603,6 +1706,15 @@
       vsel.value = state.vot === '1' ? '1' : '';
       vsel.addEventListener('change', function () { state.vot = vsel.value; showMass(state.key); });
       mhead.appendChild(el('p', {class: 'o-hint hide-print'}, [el('span', {text: 'Form: '}), vsel]));
+    }
+    // 1960: the Ember Saturdays' shorter form outside the conventual Mass (R. 429)
+    if (short429ok()) {
+      var ssel = el('select', {'aria-label': 'Lessons of this Mass'});
+      ssel.appendChild(el('option', {value: '', text: 'All the lessons (always in the conventual Mass)'}));
+      ssel.appendChild(el('option', {value: '1', text: 'The first lesson and the Epistle only (R. 429, in other Masses)'}));
+      ssel.value = state.short === '1' ? '1' : '';
+      ssel.addEventListener('change', function () { state.short = ssel.value; showMass(state.key); });
+      mhead.appendChild(el('p', {class: 'o-hint hide-print'}, [el('span', {text: 'Lessons: '}), ssel]));
     }
     if (!(HWP && window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key])) main.appendChild(el('h2', {class: 'caps-head', id: 'chants', text: state.ordo ? 'Ordo et Proprium Missae' : 'Proprium Missae'}));
     if (ord.as) { if (state.ordo && window.ORDO && ORDO.rAs) { var asr = drawSection({la: '', en: '', lines: secLines(ORDO.rAs), k: 'rAs', strip: 1}, R); if (asr) main.appendChild(asr); } main.appendChild(drawOrdinary('as', ord.as)); }
@@ -2013,6 +2125,7 @@
   }
   var BVM_SETS = {bvm: 1, bvmAdv: 1, bvmNat: 1};
   function prescribed(m) {
+    seasonOrations();
     var P = prescribed0(m);
     // votive Masses of Our Lady: without a Memoria the Oratio Ecclesiae (n. 7) replaces the prayer of Our Lady or A cunctis;
     // with one, the 3rd prayer is at the priest's choice (Missal p. 320, n. 2; Rubr. X.1 d; Ordo 1944, 9 Sept.: "In Missa
@@ -2753,7 +2866,14 @@
   var MR60 = null;
   function mr() {
     if (cal60()) return MR60 || (MR60 = window.OPMissalRank60(window.KAL60, D.masses, {province: /^\d+$/.test(CAL.prov) ? +CAL.prov : CAL.prov, diocese: /^US-/.test(CAL.prov) ? CAL.dioc : '', convent: /^US-/.test(CAL.prov) && CAL.dioc ? CAL.conv : '', practice: CAL.pract}));
-    return MR || (MR = window.OPMissalRank(window.KAL39 || {}, D.masses));
+    return MR || (MR = window.OPMissalRank(window.KAL39 || {}, D.masses, places39()));
+  }
+  // 1939: the diocese and house chosen in Options (their days from the Ordo, data/kalendar60.js); js/mrank.js keeps what the
+  // Missal's Kalendarium (p. 14) orders: the Dedication of the cathedral and the principal patrons; the house's Title as a Mass
+  function places39() {
+    var P = /^US-/.test(CAL.prov) && window.KAL60 && KAL60.usprov ? KAL60.usprov[CAL.prov.slice(3)] : null;
+    if (!P || !CAL.dioc) return {};
+    return {places: (P.dioceses[CAL.dioc] || []).concat(P.ubique || []), convent: CAL.conv || ''};
   }
   // the names of the provinces and dioceses of the Ordo, in English
   var PROV_EN = {1: 'Spain', 2: 'Toulouse', 3: 'France', 4: 'St Dominic (Italy)', 5: 'Rome, St Catherine', 6: 'St Thomas Aquinas (Italy)',
@@ -2776,7 +2896,7 @@
   }
   function saveCal() {
     try { localStorage.setItem('calendar', CAL.mode || '1939'); localStorage.setItem('province', CAL.prov); localStorage.setItem('diocese', CAL.dioc); localStorage.setItem('convent', CAL.conv || ''); localStorage.setItem('practice', JSON.stringify(CAL.pract)); } catch (e) {}
-    MR60 = null;
+    MR60 = null; MR = null;
   }
   function practStr() { return Object.keys(CAL.pract).filter(function (k) { return CAL.pract[k]; }).map(function (k) { return k + ':' + CAL.pract[k]; }).join(','); }
   // the Temporale key for a date (the Mass of the day, or of the preceding Sunday on a free feria)
@@ -2820,7 +2940,7 @@
       if (t.pv >= 97) return 'Within the octave';
       return t.pv >= 21 ? 'Major feria' : 'Feria';
     }
-    return rk;
+    return rk + (o.patron ? ' (' + o.patron.toLowerCase() + ')' : '');
   }
 
   function onDate(d, keepMass) {
@@ -2867,8 +2987,12 @@
   // Feriis Quadragesimae a die Cinerum ... ad Feriam IV Majoris Hebdomadae ..., diebus Rogationum, in Vigiliis, et in diebus
   // octavis ...; proinde legi tantum possunt, ex rationabili tamen causa, in Festis Semiduplicibus, Simplicibus, diebus infra
   // Octavas non privilegiatas, Feria VI post Octavam Ascensionis, Festis trium Lectionum et Feriis superius non exceptis"
+  // (now computed by js/mrank.js, votiveRules39: it also bars resumed Sundays ("licet resumptis"), the octaves of the Ascension
+  // and the Sacred Heart (privileged, V.3), vigils and octave days merely commemorated, and allows the Friday after the octave of
+  // the Ascension, as V.2 says; the older reckoning below is kept for an engine without it)
   function votive39(d) {
-    var r = mr().day(d), o = r.office, t = r.temporal || {}, md = (d.getMonth() + 1) * 100 + d.getDate(), f = diffDays(d, easter(d.getFullYear()));
+    var r0 = mr().day(d); if (r0.votive && r0.votive.privata) return r0.votive.privata.ok;
+    var r = r0, o = r.office, t = r.temporal || {}, md = (d.getMonth() + 1) * 100 + d.getDate(), f = diffDays(d, easter(d.getFullYear()));
     if (d.getDay() === 0) return false;
     if (/Duplex/.test(o.rank || '') && !/Semiduplex/.test(o.rank || '')) return false;
     if (o.kind === 'vigil' || o.kind === 'octday') return false;
@@ -2968,7 +3092,7 @@
   var READ_EN = {Lesson: 'Lesson', Epistle: 'Epistle', Gospel: 'Gospel'};
   function buildCongregation() {
     var m = D.masses[state.key], box = $('#cong'), d = state.date || new Date(), jobs = [];
-    box.innerHTML = '';
+    box.innerHTML = ''; seasonOrations();
     var col = massColor(state.key);
     var rr = massesOf(d), cls = rr.alts.some(function (x) { return x.key === state.key; }) && (state.key === rr.day.office.key || rr.day.office.kind === 'temporal') ? dayRankLabel(rr.day) : '';
     var title = clean(m.title).replace(/^\d+ [A-Za-z.]+ — /, '');
@@ -3073,11 +3197,12 @@
     // the calendar (1939 | 1960) and, for 1960, the province (its Blesseds and proper feasts)
     var markCal = function () {
       Array.prototype.forEach.call(document.querySelectorAll('#segCal button'), function (b) { var on = (b.getAttribute('data-v') || '') === CAL.mode; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
-      if ($('#provField')) $('#provField').hidden = CAL.mode !== '1960';
-      if ($('#diocField')) $('#diocField').hidden = !(CAL.mode === '1960' && /^US-/.test(CAL.prov));
-      if ($('#convField') && !(CAL.mode === '1960' && /^US-/.test(CAL.prov) && CAL.dioc)) $('#convField').hidden = true;
+      // the place pickers in both calendars; in 1939 the province chooses the dioceses (its Blesseds are those of the 1960 Ordo)
+      if ($('#provField')) $('#provField').hidden = false;
+      if ($('#diocField')) $('#diocField').hidden = !/^US-/.test(CAL.prov);
+      if ($('#convField') && !(/^US-/.test(CAL.prov) && CAL.dioc)) $('#convField').hidden = true;
       else if ($('#selConv') && $('#selConv').options.length > 1) $('#convField').hidden = false;
-      if ($('#calHint')) $('#calHint').textContent = CAL.mode === '1960' ? 'Rubrics of the Missal of 1965; the printed Ordo where we have one (2011, 2018–2027). Holy Week as in 1939.' : 'The Missal of 1939 and its Kalendarium.';
+      if ($('#calHint')) $('#calHint').textContent = CAL.mode === '1960' ? 'Rubrics of the Missal of 1965; the printed Ordo where we have one (2011, 2018–2027). Holy Week as in 1939.' : 'The Missal of 1939 and its Kalendarium. Of the place chosen: the Dedication of the cathedral and the principal patrons (Kalendarium, p. 14), the Title of the house\'s church, the bishop\'s name.';
     };
     if ($('#selProv') && window.KAL60) {
       var sp = $('#selProv');
@@ -3120,7 +3245,7 @@
       L.forEach(function (r) { var c = r[4] && r[4].conv; if (c && !seen[c]) { seen[c] = 1; sc.appendChild(el('option', {value: c, text: 'Conventus ' + c})); } });
       if (!seen[CAL.conv]) CAL.conv = '';
       sc.value = CAL.conv;
-      if ($('#convField')) $('#convField').hidden = !Object.keys(seen).length || CAL.mode !== '1960';
+      if ($('#convField')) $('#convField').hidden = !Object.keys(seen).length;
     };
     if ($('#selDioc')) {
       fillDioc();
@@ -3220,7 +3345,7 @@
     }
     if (h && D.masses[h.key]) {
       var o = h.opts;
-      state.season = o.season || 'auto'; state.ord = o.ord || ''; state.credo = o.credo || ''; state.asp = o.asp || ''; state.ordo = o.ordo || ''; state.comm = o.comm || (o.conv === '1' ? 'friars' : ''); state.prel = o.prel || ''; state.sac = o.sac || ''; state.serv = o.serv || ''; state.rub = o.rub || rubPref(); state.hwr = o.hw === '1959' ? '1959' : '1939'; state.o2 = o.o2 || ''; state.o3 = o.o3 || ''; state.vot = o.vot || '';
+      state.season = o.season || 'auto'; state.ord = o.ord || ''; state.credo = o.credo || ''; state.asp = o.asp || ''; state.ordo = o.ordo || ''; state.comm = o.comm || (o.conv === '1' ? 'friars' : ''); state.prel = o.prel || ''; state.sac = o.sac || ''; state.serv = o.serv || ''; state.rub = o.rub || rubPref(); state.hwr = o.hw === '1959' ? '1959' : '1939'; state.o2 = o.o2 || ''; state.o3 = o.o3 || ''; state.vot = o.vot || ''; state.short = o.short || '';
       $('#selSeason').value = state.season; $('#selOrd').value = state.ord; $('#selCredo').value = state.credo; $('#selAsp').value = state.asp; $('#selOrdo').value = state.ordo; 
       state.key = h.key;
       onDate(o.d ? fromIso(o.d) : new Date(), true);

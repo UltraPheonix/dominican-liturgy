@@ -634,6 +634,8 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .day-alts .c60-req .c60-y { color: #2f6b2f; }
 .day-alts .c60-req .c60-n { color: var(--rubric); }
 .day-alts .c60-req .da-link { margin-left: 4px; }
+.day-alts .c60-req .c60-src { display: block; font-size: 12px; color: var(--muted); }
+.day-alts .c60-req .c60-src a { color: inherit; }
 
 /* the Options sheet: the day and the calendar */
 .sheet .sh-row { display: flex; gap: 8px; align-items: stretch; }

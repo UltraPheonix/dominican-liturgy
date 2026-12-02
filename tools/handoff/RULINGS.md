@@ -1,6 +1,17 @@
 # Joseph's rulings (27 Nov 2026), for every agent
 
 
+## 2 Dec 2026, evening (Joseph, by AskUserQuestion)
+- **Passions:** long members take a mediation at the comma nearest the middle (16 / 32 / 6 syllables, "et" penalty): approved. The Missal's red "*" (Mt 27:1, Mk 15:1, Lk 23:1, Jn 19:1): shown in the text, not sung. Lamentation half bar: Hebrew names keep the Missal's accent. The Missal's parentheses (Lk 23:51, Mk 15:42): sung with a pause (a small bar before and after).
+- **Maundy Thursday altar washing, prayers with N.:** the saint of the chosen House's altars where known, otherwise a name box (the name typed in fills text and chant).
+- **Tenebrae Lesson VI "resipísce: ‡":** follow the ‡ (flex). **Lesson titles** (Sermo sancti Leónis …, Chrysostom): heading only. **Lauds Réspice:** tone II with its full ending. **Prime Kýrie, Pater noster, Ps. 116:** recited on one note (‡ as flex). **Prime short-lesson title and Actiónes "finiátur. Per":** keep as set.
+- **Quasi stella:** all 6 verses (not cut to the 3 the pages print).
+- **Votive Masses:** add every votive Mass in the Missal's index (Trinity 39*, Sacred Heart 44*, Passion 47*, Holy Name 50*, Angels 61*, Guardian Angels 62*, St Joseph 62*, Peter & Paul 63*-64*) and every feast's printed votive form (Immaculate Conception, Seven Sorrows, Christ the King, Holy Family, St Joseph …).
+- **Kyriale 1939:** Missa I "In Festis solemnibus" = Totum Duplex I and II class.
+- **1939 funeral bar (VI.3):** the list used is OK. **First-Friday Sacred Heart votive** bars: OK. **Sung votive (V.8):** Gloria as a private votive (IX.2).
+- **1939 Dedication of a House:** the Order's 22 Oct. (Kalendarium p. 20), not the house's own date. **Patrons added after 1939:** count them when a diocese is chosen. **Title of a House's own church:** Totum Duplex I class.
+- **Detroit St Anne (data 18 Mar.) and Youngstown St Columba:** fix the date and use the Mass / the Common the Ordo cites (else of an Abbot).
+
 ## 2 Dec 2026 (Joseph, by AskUserQuestion)
 - **1960, IV class votive Masses:** "Do what rubrics say": no Gloria, no Alleluia with its verse or Tract (R. 353 a), no Credo (R. 353 c), no Sequence (R. 288); Our Lady's Mass on Saturday keeps them (R. 353 a).
 - **Bl. Dominic Spadafora (S1012b):** 3 October, as the Missal (p. 579 and its calendar).

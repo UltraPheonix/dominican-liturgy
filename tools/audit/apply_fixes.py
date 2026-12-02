@@ -59,7 +59,9 @@ def replayed(n, stages=False):
     With stages=True, return the list of every intermediate state (so a value part-way through the chain matches)."""
     import copy
     e = ALL[n][1]; v = copy.deepcopy(e['new']); p = e['path']; out = [copy.deepcopy(v)]
-    for m in range(n + 1, len(ALL)):
+    # deeper entries of any file count (C2, 2 Dec: an "add" to a list that an earlier-sorted file had replaced whole, e.g.
+    # C2.json appending to sections.votivae.items after M1.json's list; used only to recognise a value as done)
+    for m in [x for x in range(len(ALL)) if x > n] + [x for x in range(len(ALL)) if x < n]:
         f = ALL[m][1]
         if f['file'] != e['file'] or len(f['path']) <= len(p) or f['path'][:len(p)] != p: continue
         cur = v

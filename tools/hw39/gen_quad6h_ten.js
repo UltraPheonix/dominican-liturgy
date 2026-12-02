@@ -7,8 +7,8 @@
    Lamentatione, immediate inchoëtur Responsorium": each lesson ends by n. 11, p. 413 (the ending without Tu autem).
    Held: Lesson VI (p. 22 prints "resipísce: ‡ cleméntia", a colon and the flexa sign together: question for Joseph);
    the titles "Sermo sancti Leónis Papæ" / "Sermo sancti Joánnis Chrysóstomi" are not sung here (question).
-   The sung words are the book's; where the .src differs (p. 19 quæsíverant, p. 30 "Sed jam terríbilem" without "ad",
-   p. 30 contínge, p. 21 Pascháli) the .src T lines need the same correction.
+   The sung words are the book's; the .src T lines were corrected to the book on 2 Dec 2026 (p. 19 quæsíverant, p. 30
+   "Sed jam terríbilem" without "ad", p. 30 contínge, p. 21 Pascháli; each read on the scan).
    node tools/hw39/gen_quad6h_ten.js [--write] [--insert]   SHOW=1 prints the gabc */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -23,7 +23,10 @@ const wl = t => (t.match(/[A-Za-zÀ-ÿæœǽÆŒǼ]+/g) || []).map(nrm);
 const PT = JSON.parse(fs.readFileSync(path.join(HW, 'ten_lessons_pointing.json'), 'utf8'));
 const KNOWN = {quaesierant: 'quaesiverant'};   // .src words the book prints otherwise (see above)
 const NAMES = {429: ['IV', 'p. 19-20'], 438: ['V', 'p. 21'], 581: ['VII', 'pp. 27-28'], 590: ['VIII', 'p. 29'], 599: ['IX', 'p. 30']};
-const L = fs.readFileSync(SRC, 'utf8').split('\n');
+// keys of ten_lessons_pointing.json count the .src lines WITHOUT this generator's own G: lines (re-runs stay valid)
+const OWN = /^G: op-hw-quad6h-ten-l\d/;
+const L = fs.readFileSync(SRC, 'utf8').split('\n').filter(l => !OWN.test(l));
+const GL = {};
 for (const k of Object.keys(PT)) {
   const line = L[k - 1]; if (!line.startsWith('T: ^')) throw new Error('line ' + k);
   let a = wl(line.slice(4)), b = wl(PT[k]);
@@ -41,11 +44,13 @@ for (const k of Object.keys(PT)) {
   if (WRITE) fs.writeFileSync(path.join(SITE, 'gabc', id + '.gabc'), head + '\n' + g + '\n');
   if (process.env.SHOW) console.log(g);
   const gline = 'G: ' + id + '|Lectio ' + n + ' · in the tone of the Lessons (Processionarium O.P. 1913, pp. 408-413)';
-  let note = 'goes before line ' + k;
-  if (INSERT) {
-    const S = fs.readFileSync(SRC, 'utf8').split('\n');
-    if (S.some(z => z.split('|')[0].trim() === 'G: ' + id)) note = 'present';
-    else { const j = S.indexOf(line); S.splice(j, 0, gline); fs.writeFileSync(SRC, S.join('\n')); note = 'inserted at line ' + (j + 1); }
-  }
-  console.log(id + (WRITE ? ' written' : '') + '  ' + note);
+  GL[k - 1] = gline;
+  console.log(id + (WRITE ? ' written' : '') + '  before line ' + k);
+}
+if (INSERT) {
+  const S = fs.readFileSync(SRC, 'utf8').split('\n');
+  const out = []; let j = 0;
+  S.forEach(l => { if (OWN.test(l)) return; if (GL[j]) out.push(GL[j]); out.push(l); j++; });
+  fs.writeFileSync(SRC, out.join('\n'));
+  console.log('Quad6h_ten.src: ' + Object.keys(GL).length + ' G: lines in place');
 }

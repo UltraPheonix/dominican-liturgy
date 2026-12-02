@@ -85,6 +85,14 @@ function penAcc(s, A) {
   for (let i = A - 1; i >= 0; i--) if (s[i].acc || (s[i].sec && s[i].word === s[A].word)) return i;
   return A >= 1 ? A - 1 : -1;
 }
+// The same, but a monosyllable that is not a preposition or conjunction also counts as an accent (Proc. p. 410-411,
+// Lessons tone: "cor méum", "non áli-us" treat cor / non as accented, in / ad not; Fr Smith Lk 23:49 "these events"
+// / Q9 "Hoc est", "Non sum"). Used only where the nearest polysyllabic accent is farther than the printed formula
+// allows (the end cadence prints 1 or 2 syllables between its two accents, pp. 436-437: "a Galilǽa, hæc vidéntes").
+function penAccMono(s, A) {
+  for (let i = A - 1; i >= 0; i--) if (s[i].acc || (s[i].sec && s[i].word === s[A].word) || (s[i].mono && !s[i].particle)) return i;
+  return A >= 1 ? A - 1 : -1;
+}
 // set the notes from the accent to the end: one syllable after it (spondee) -> acc1, last; more (dactyl and longer,
 // Joseph Q1/Q10: the extra syllables on the lower note) -> acc2, mid..., last; none (a compressed final
 // monosyllable, Q9) -> comp
@@ -143,8 +151,17 @@ function chronista(text, cad) {
     // Q9 compressed (Smith p. 8 "he said:": said gFE gFE ef). Q11 no penultimate accent: the syllable before
     // the accent (Smith p. 8 "Then he said to them": he gi). "Hoc est" is the fixed setting of p. 438.
     const Pn = penAcc(s, A);
+    if (Pn < 0 && A === 0 && L === 2) {
+      // the accent on the first of two syllables, nothing before it: the book's own compression of this cadence,
+      // "Hoc(hg iHGFE , gFE) est(ef)" (p. 438, flat at the clef), the h kept at the head of the first descent
+      s[0].n = 'gxhg iHGFE , gFE'; s[1].n = 'ef';
+      return result('C', CHR.clef, s);
+    }
     if (Pn < 0) throw unprinted(where + ': no syllable before the last accent (p. 436)');
-    s[Pn].n = 'gi';
+    // no syllable between the two accents: the h of the printed "cí(gi) pu(h) lis(h)" stays, on the syllable of the
+    // penultimate accent (Fr Smith, every such case: Lk "He said(gih) to(gFE gFE) them(ef)", "he prayed,(gxgih)
+    // say(gvFEgvFE)ing(ef)"; the book's own "Hoc est" compression keeps it too: hg iHGFE)
+    s[Pn].n = Pn === A - 1 ? 'gih' : 'gi';
     tail(s, A, {acc1: 'gFE gFE', mid: 'e', last: 'ef', comp: 'gFE gFE ef'});
     if (Pn > 0) s[Pn - 1].n = 'gx' + s[Pn - 1].n; else s[Pn].n = 'gx' + s[Pn].n;
     return result('C', CHR.clef, s);
@@ -172,7 +189,8 @@ function chronista(text, cad) {
     // Cón(hi jk , kJIH) tra(g) se(h) púl(ih) crum(h). Q8 (Joseph, 2 Dec): the B flat here too (before the first g).
     // Q11: the penultimate accent may be the secondary accent of the last word ("ex-spi-rá-vit", as Smith p. 21
     // "breathed his last": breathed hi jk kJIH, his gh, last ih). Q9 compressed: last ih (Smith p. 21).
-    const Pn = penAcc(s, A), between = A - Pn - 1;
+    let Pn = penAcc(s, A), between = A - Pn - 1;
+    if (between > 2) { Pn = penAccMono(s, A); between = A - Pn - 1; }
     if (Pn < 0) throw unprinted(where + ': no syllable before the last accent (pp. 436-437)');
     if (between < 1 || between > 2) throw unprinted(where + ': ' + between + ' syllables between the last two accents (pp. 436-437 print only 1 and 2)');
     s[Pn].n = 'hi jk , kJIH';
@@ -395,6 +413,55 @@ function lamentation(part) {
   return {voice: 'L', clef: 'c4', syl: s.map(x => ({t: x.t, n: x.n, word: x.word})), gabc: g.trim(), bar: f.end, fixed: 'p. 440'};
 }
 
+// ADAPTED (for St Mark, St Luke, St John, whose endings the book does not print; Joseph to check): the formulas of
+// p. 440's two printed sentences, which the book calls "tonus Lamentationis", laid on other words. Every shape below is
+// one that p. 440 prints; the Lamentations of the Dominican Triduum book (Ecclesiasticum Officium O.P. Triduo ante
+// Pascha, 1927, pp. 7-13, transcribed in gabc/op-ten-h-l01..l03) only confirm which printed shape is the rule. See
+// TONES.md "The Lamentation tone, adapted".
+//   kind 'med'  (half bar ;): the B flat on the penultimate accent, h on the syllables between, g on the last accent,
+//               h on all after: p. 440 "mu-ni-é(i flat)-runt(h) se(h)-púl(g)-crum(h)" (and every half-bar cadence of the
+//               Triduum: "plo-rá(i)-vit in noc(g)-te(h)", "con-so-lé(i)-tur e(g)-am(h)", "ser(i)-vi-tú(g)-tis(h)").
+//               A member ending on an accented syllable (as the book accents "Parascevén") takes the three notes on its
+//               last three syllables: p. 440 "Pa-ra(i flat)-sce(g)-vén(h)" (the Triduum refrain sings "Je-rú(i)-sa(g)-lem(h)"
+//               the same way).
+//   kind 'full' (full bar :): the pes h-B flat, g, the clivis f-e on the three syllables before the last accent, g on
+//               the accent, f on all after: p. 440 "Pi-lá(h-i flat)-tum(g) di(fe)-cén(g)-tes(f)" (Triduum: "est(hi) sub(g)
+//               tri(fe)-bú(g)-to(f)", "in(hi)-vé(g)-nit(fe) ré(g)-qui(f)-em(f)").
+//   kind 'last' (double bar): as 'full', the pes h-B NATURAL (Joseph Q6, as printed "lá-pi-dem(hi)"), g on the syllables
+//               after the accent, the last with the closing melisma: p. 440 "dem(hi) cum(g) cus(fe)-tó(g)-di(g)-bus(ghFED fg gf)".
+//   opts.intone: the first two syllables f g ("Al-te-ra", "con-ve-né-runt", "Il-li", "sig-nán-tes", p. 440), at the head of
+//               a sentence and after a cadence; not where the cadence would reach them.
+function lamTone(text, kind, opts) {
+  opts = opts || {};
+  const s = tenor(syls(text), 'h'), L = s.length;
+  const where = 'Lamentation ' + kind + ' "' + text + '"';
+  let first = L;                                   // the first syllable the cadence uses
+  if (kind !== 'recto') {
+    let {A, comp} = lastAcc(s);
+    if (A < 0) throw unprinted(where + ': no accent');
+    if (kind === 'med') {
+      if (comp || A === L - 1) {                   // ends on an accented syllable: "Pa-ra(i)-sce(g)-vén(h)"
+        if (L < 3) throw unprinted(where + ': fewer than three syllables (p. 440)');
+        s[L - 3].n = 'ixi'; s[L - 2].n = 'g'; s[L - 1].n = 'h'; first = L - 3;
+      } else {
+        let Pn = penAcc(s, A);
+        if (Pn < 0) throw unprinted(where + ': no syllable before the last accent (p. 440)');
+        s[Pn].n = 'ixi'; s[A].n = 'g'; first = Pn;  // between and after: h (the tenor)
+      }
+    } else if (kind === 'full' || kind === 'last') {
+      if (comp) throw unprinted(where + ': ends on an accented monosyllable (p. 440 prints only "dicéntes", "custódibus")');
+      if (A < 3) throw unprinted(where + ': fewer than three syllables before the last accent (p. 440)');
+      s[A - 3].n = kind === 'last' ? 'hi' : 'ixhi'; s[A - 2].n = 'g'; s[A - 1].n = 'fe'; s[A].n = 'g'; first = A - 3;
+      for (let i = A + 1; i < L; i++) s[i].n = kind === 'last' ? 'g' : 'f';
+      if (kind === 'last') { if (A === L - 1) throw unprinted(where + ': no syllable after the last accent (p. 440)'); s[L - 1].n = 'ghFED fg gf'; }
+    } else throw new Error('unknown Lamentation cadence ' + kind);
+  }
+  if (opts.intone && first >= 2) { s[0].n = 'f'; s[1].n = 'g'; }
+  const r = result('L', 'c4', s);
+  r.adapted = true;
+  return r;
+}
+
 // both printed forms of a text, where the book gives a "Vel" (p. 438): [first, vel]; the page can switch (Q12)
 function forms(text, voice) {
   const a = fixed(text, voice), b = fixed(text, voice, {vel: true});
@@ -420,11 +487,12 @@ function score(members, header) {
     const r = m.r || m;
     if (r.clef !== clef) { g += (g ? ' ' : '') + '(' + r.clef + ')'; clef = r.clef; }
     const sign = m.sign && SIGN[r.voice] ? SIGN[r.voice] + ' ' : '';
-    g += ' ' + sign + r.gabc + ' (' + (m.bar || r.bar || ':') + ')';
+    // bar 'none': a member that the paragraph cuts in two (sung through, no bar at the paragraph's end)
+    g += ' ' + sign + r.gabc + (m.bar === 'none' ? '' : ' (' + (m.bar || r.bar || ':') + ')');
   });
   const head = Object.assign({name: 'Passio', book: SRC + ', pp. 435-440',
     commentary: 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440'}, header);
   return Object.keys(head).map(k => k + ':' + String(head[k]).replace(/;/g, ',') + ';').join('\n') + '\n%%\n' + g.trim() + '\n';
 }
 
-module.exports = {chronista, christus, turba, fixed, forms, lamentation, sing, score, syls, FIXED, LAM, key};
+module.exports = {chronista, christus, turba, fixed, forms, lamentation, lamTone, sing, score, syls, render, FIXED, LAM, key};

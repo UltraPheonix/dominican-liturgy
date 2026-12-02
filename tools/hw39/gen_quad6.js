@@ -181,9 +181,8 @@ const DAYS = {
   quad6t: {name: 'Feria III Hebdomadæ Sanctæ', items: [
     {n: 0, file: 'Quad6t', kind: 'existing', id: 'op-hw-quad6m-1', before: /^G: op-m39-flectamus/,
       what: 'Dóminus vobíscum. Orémus. (the Monday file op-hw-quad6m-1)', page: 'p. 148', label: 'Dóminus vobíscum · Orémus (Processionarium O.P. 1913, pp. 404-405)'},
-    {n: 1, file: 'Quad6t', find: /^T: \^OMNIPOTENS sempitérne Deus : da nobis/, tone: 'II', opts: {dv: false, oremus: false},
-      // the scan (M39 p. 148, pdf 108) prints "OMNIPOTENS sempitérne Deus da nobis", no colon: the .src colon is not sung
-      fix: [['Omnípotens sempitérne Deus : da nobis', 'Omnípotens sempitérne Deus da nobis']],
+    {n: 1, file: 'Quad6t', find: /^T: \^OMNIPOTENS sempitérne Deus da nobis/, tone: 'II', opts: {dv: false, oremus: false},
+      // the scan (M39 p. 148, pdf 108) prints "OMNIPOTENS sempitérne Deus da nobis", no colon (the .src now has it so)
       what: 'Oratio (Collect)', page: 'p. 148', rubric: 'Proc. p. 404, II; first of three prayers (Rubr. gen. XI.1, p. 52).',
       label: 'Oratio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)'},
     {n: 2, file: 'Quad6t', find: /^T: \^IN diébus illis : Dixit Jeremías/, title: /^T: \{L\}éctio Jeremíæ Prophétæ/, tone: 'V', opts: {},
@@ -232,7 +231,7 @@ const DAYS = {
     {n: 6, file: 'Quad6w', find: /^T: \^LARGIRE sénsibus nostris/, tone: 'II', opts: {dv: false, oremus: false},
       what: 'Postcommunio (its Dóminus vobíscum and Orémus: op-hw-quad6w-pc-dv)', page: 'p. 160', rubric: 'Proc. p. 404, II; first of three.',
       label: 'Postcommunio · in the Mass tone of the Orations (Processionarium O.P. 1913, pp. 404-406)'},
-    {n: 7, file: 'Quad6w', kind: 'existing', id: 'op13-quad6f-oremus', before: /^G: op-m39-humiliate/,
+    {n: 7, file: 'Quad6w', kind: 'existing', id: 'op13-quad6f-oremus', before: /^G: op-m39-humiliate/, nth: 0,
       what: 'Orémus before Humiliáte (existing gabc)', page: 'p. 160', label: 'Orémus (Processionarium O.P. 1913, p. 405)'},
     {n: 8, file: 'Quad6w', find: /^T: \^RESPICE, quǽsumus Dómine, super hanc/, tone: 'II', opts: {dv: false, oremus: false},
       what: 'Oratio super populum', page: 'p. 160', rubric: 'Proc. p. 405; tone II.',

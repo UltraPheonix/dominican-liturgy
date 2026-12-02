@@ -97,13 +97,25 @@ const cases = [
   ['q10_xp_med_dactyl', 'Q10', () => X('Amen dico vobis, quia unus vestrum me tradet in mánibus,', 'med'), 'de_fh_giHGFE e e e e e e e e e e e e e d e fg f f'],
   ['q9_xp_med_mono', 'Q9', () => X('Amen dico vobis, quia unus vestrum me traditúrus est,', 'med'), 'de_fh_giHGFE e e e e e e e e e e e e d e fg f f', 'rus est: two after the accent'],
   ['q11_tu_dicis', 'Q11', () => X('Tu dicis.', 'final'), 'de fEDC_e d', 'You say so (Smith p. 15)'],
-  ['q11_et_dixit', 'Q11', () => C('Et dixit:', 'christ'), 'gxgi gFE_gFE ef', 'Then he said (Smith p. 8)'],
+  ['q11_et_dixit', 'Q11', () => C('Et dixit:', 'christ'), 'gxgih gFE_gFE ef', 'Then he said (Smith p. 8); the h kept when no syllable is between (Smith "said(gih) to", book "Hoc(hg iHGFE"), 2 Dec'],
   ['q11_quod_est', 'Q11', () => C('Quod est interpretátum:', 'christ'), 'h h gxh gi h gFE_gFE ef', 'secondary accent'],
   ['q11_exspiravit', 'Q11', () => C('Jesus autem, emíssa voce magna, exspirávit.', 'end'), 'h h h h h h h h h h h hi_jk_,_kJIH gxgh ih h', 'breathed his last (Smith p. 21)'],
   ['q11_sed_non_ego', 'Q11', () => S('sed non ego.', 'final'), 'i j hih gf', 'as Barábbam'],
   ['q9_turba_interr_monos', 'Q9', () => S('Quid vobis vidétur ad nos?', 'interr'), 'i i i i i h f gji', 'ad nos (book)'],
   ['q12_eloi', 'Q12', () => T.sing('Eloi, Eloi, lamma sabactháni?', 'X', 'interr'), 'i_jk_,_kJIHGF_h i i i_jk_,_kJIHGF_h i i e f g h gf hi'],
   ['q12_eloi_vel', 'Q12', () => T.sing('Eloi, Eloi, lamma sabactháni?', 'X', 'interr', {vel: true}), 'g_gFD_fg g g jki_iHGFE_f g g c d e f ed fg'],
+  // 2 Dec (second pass): before Christ with no syllable between the accents; the book's Hoc est compression; the end
+  // cadence reaching back to a stressed monosyllable; the Lamentation tone (adapted) reproducing p. 440
+  ['christ_adjacent', 'Smith', () => C('Qui ait:', 'christ'), 'gxgih gFE_gFE ef', 'He said(gih) to(gFE gFE) them(ef), Smith Lk'],
+  ['christ_two_syllables', 438, () => C('Dixit:', 'christ'), 'gxhg_iHGFE_,_gFE ef', 'the book Hoc(hg iHGFE , gFE) est(ef)'],
+  ['end_mono_haec', '436-437', () => C('et mulíeres, quæ secútæ eum erant a Galilǽa, hæc vidéntes.', 'end'),
+    'h h h h h h h h h h h h h h h h h h hi_jk_,_kJIH gxgh ih h', 'Lk 23:49, the last words before the Lamentation (as Contra sepúlcrum, Mt 27:61)'],
+  ['lam_med_sepulcrum', 440, () => T.lamTone('Illi autem abeúntes, muniérunt sepúlcrum,', 'med', {intone: true}), 'f g h h h h h h h h ixi h h g h'],
+  ['lam_med_parasceven', 440, () => T.lamTone('Altera autem die, quæ est post Parascevén,', 'med', {intone: true}), 'f g h h h h h h h h h ixi g h',
+    'with the book\'s accent Parascevén'],
+  ['lam_full_dicentes', 440, () => T.lamTone('convenérunt príncipes sacerdótum, et Pharisǽi ad Pilátum, dicéntes:', 'full', {intone: true}),
+    'f g h h h h h h h h h h h h h h h h ixhi g fe g f'],
+  ['lam_last_custodibus', 440, () => T.lamTone('signántes lápidem, cum custódibus.', 'last', {intone: true}), 'f g h h h hi g fe g g ghFED_fg_gf'],
   ['end_magna_dicens', '-', () => C('et clamávit voce magna dicens.', 'end'), 'h h h h h h hi_jk_,_kJIH gxgh ih h', 'magna dicens'],
 
 ];

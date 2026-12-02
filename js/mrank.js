@@ -12,9 +12,12 @@
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory;
   else root.OPMissalRank = factory;
-})(typeof window !== 'undefined' ? window : this, function (KAL, MASSES) {
+})(typeof window !== 'undefined' ? window : this, function (KAL, MASSES, OPTS) {
   'use strict';
   MASSES = MASSES || {};
+  // OPTS.places: the days of the diocese chosen in Options (data/kalendar60.js usprov rows [md, title, class, key, flags]);
+  // OPTS.convent: the house chosen (its rows carry flags.conv)
+  OPTS = OPTS || {};
   var DAY = 864e5;
   function addDays(d, n) { var r = new Date(d.getFullYear(), d.getMonth(), d.getDate()); r.setDate(r.getDate() + n); return r; }
   function diffDays(a, b) { return Math.round((Date.UTC(a.getFullYear(), a.getMonth(), a.getDate()) - Date.UTC(b.getFullYear(), b.getMonth(), b.getDate())) / DAY); }
@@ -298,6 +301,56 @@
       if (t.kind === 'sunday' && t.pv === PV.sundayMinor && c.kind === 'feast' && c.pv >= 30 && c.pv < 80 && LORD.test(e[0])) c.pv = PV.lordOnSunday;
       out.push(c);
     });
+    // the feasts of the place chosen in Options (Joseph, 2 Dec. 2026: "both calendars, same features"), as the Kalendarium
+    // perpetuum orders them (M39 p. 14): "Festum Dedicationis Ecclesiae Cathedralis sub ritu Totius Duplicis I classis sine
+    // octava secundum ordinationem Dioecesis celebrandum est. Item Festum Tituli Ecclesiae Cathedralis, et Festa solemnia
+    // Patronorum principalium (et aeque principalium) Oppidi vel Civitatis, Dioecesis, Provinciae et Nationis". The days are
+    // those of the yearly Ordo (data/kalendar60.js); its secondary patrons are not in the Missal's list and are not kept.
+    placeFeasts(d, t).forEach(function (p) {
+      // the same feast: by its Mass, or (where the Ordo names no Mass) by the Saint's name in the Kalendarium's title
+      var nm = function (s) { return (s || '').toUpperCase().replace(/Æ/g, 'AE').replace(/[^A-Z ]/g, ' ').split(/\s+/).filter(function (w) { return w.length > 3 && !/^(PATRON|DIOE|ARCHI|BEATAE|SANCT|APOSTOL|VIRG|CONF)/.test(w); }); };
+      var same = out.filter(function (c) { return (c.kind === 'feast' || c.kind === 'tfeast') && c.key && c.key === p.key; })[0] ||
+        (!p.key ? out.filter(function (c) { return (c.kind === 'feast' || c.kind === 'tfeast') && c.key && nm(p.title).some(function (w) { return nm(c.title).indexOf(w) >= 0; }); })[0] : null);
+      if (same) {
+        if (!(same.pv >= PV.orderI)) { same.rank = 'Totum Duplex I classis'; same.pv = PV.orderI; }
+        same.patron = same.patron || p.patron;
+      } else out.push({kind: 'feast', key: p.key, title: p.title, rank: 'Totum Duplex I classis', pv: PV.orderI, md: mmdd(d), order: 99, note: '', patron: p.patron, place: true});
+    });
+    return out;
+  }
+  // the place's days: the Dedication of the cathedral and the principal patrons (I class in the Ordo; "Patron. Second." and the
+  // patrons of a continent are not in the Missal's list); a movable one (e.g. the Holy Family) by the key of the day
+  var PLACE = OPTS.places || [];
+  function placeLabel(s) {
+    return /DEDICATIO/i.test(s) ? 'Dedication of the cathedral' : /CIVITAT/i.test(s) ? 'Patron of the city' : /CANAD|HELVET|CONF(Œ|OE)DERAT|NATION/i.test(s) ? 'Patron of the country'
+      : /ARCHID|ARCHIDI/i.test(s) ? 'Patron of the archdiocese' : 'Patron of the diocese';
+  }
+  function placeFeasts(d, t) {
+    var md = mmdd(d), out = [];
+    PLACE.forEach(function (r) {
+      var f = r[4] || {}, ti = r[1] || '';
+      if (f.proEp || f.conv) return;
+      var ded = /DEDICATIO ECCL\. (CO-)?CATHEDRAL/i.test(ti);
+      var pat = r[2] === 'I' && /PATR/i.test(ti) && !/ECCL|UNIVERSITAT|PRIOR|Second|Sec\.|AMERIC/i.test(ti);
+      if (!ded && !pat) return;
+      if (r[0] === 'mov' ? !(f.mov && ((t.keys || []).indexOf(f.mov) >= 0 || (t.feast && t.feast.key === f.mov))) : r[0] !== md) return;
+      out.push({key: ded ? 'Dedicatio' : (r[3] || (f.c && f.c[0]) || null), title: ded ? 'Dedicatio Ecclesiae Cathedralis' : ti, patron: placeLabel(ti)});
+    });
+    return out;
+  }
+  // the house chosen: the Title(s) of its church ("TIT. ECCL.", "CO-TIT. ECCL." in the Ordo). The Missal names the Title of
+  // the church (Rubr. VI.3, VII.1-3, XIV) but gives it no rank, and keeps the Dedication of the Order's consecrated churches on
+  // 22 October (Kalendarium, M39 p. 20: "In Ecclesiis consecratis: Dedicatio propriae Ecclesiae"): the Title is offered as a
+  // Mass of the day (VII.1: "de eo in sua die permittitur una Missa in cantu"), the Office is not changed (question for Joseph)
+  function houseTitle(d, t) {
+    var md = mmdd(d), out = null;
+    if (!OPTS.convent) return null;
+    PLACE.forEach(function (r) {
+      var f = r[4] || {};
+      if (f.conv !== OPTS.convent || !/TIT\.? ?ECCL|PATRON\. ECCL/i.test(r[1] || '')) return;
+      if (r[0] === 'mov' ? !(f.mov && ((t.keys || []).indexOf(f.mov) >= 0 || (t.feast && t.feast.key === f.mov))) : r[0] !== md) return;
+      out = {key: r[3] || (f.c && f.c[0]) || null, title: r[1]};
+    });
     return out;
   }
 
@@ -465,6 +518,180 @@
     return best;
   }
 
+  // ------------------------------------------------------------------ the Masses for the dead and the votive Masses of the day
+  // Missale O.P. 1939, Rubricae generales (printed pages): V De Missis votivis (pp. 48-49), VI De Missis Defunctorum (pp. 49-50),
+  // IX.2 Gloria (p. 51), X.1 g (p. 52), XII De Oratione in Missis Defunctorum (pp. 52-53), XIII.9 Sequentia pro Mortuis (p. 53),
+  // XIV Credo (pp. 53-54), XV.2 Praefatio (p. 54); Missae votivae (p. 39*); the votive Mass of the Sacred Heart (p. 44*).
+  // Each rule: {ok, why, cite, q (the Missal's words), href (rubrics.html anchor)}; the panel is drawn by js/app.js.
+  var PRIV_OCT39 = /^(Epi|CorpusChristi|Asc|SCJ|Dec25|Pasc0|Pent0)/;
+  // the feasts of precept (CIC 1917 can. 1247 § 1; "licet suppressum": kept here even where the obligation is lifted)
+  var PRAECEPTI39 = {'1225': 1, '0101': 1, '0106': 1, '0319': 1, '0629': 1, '0815': 1, '1101': 1, '1208': 1};
+  // the primary feasts of the I class of the universal Church (Rubr. VI.3): the Missal gives no list; these are the I class
+  // feasts of the Kalendarium (pp. 14-21) whose object is the mystery or the Saint's own day (question for Joseph)
+  var PRIMARIA39 = /^(Dec25_[123]|Epi|Pasc0|Asc|Pent0|Pent1|CorpusChristi|SCJ|ChristusRex|S0319|S0325|S0624|S0629|S0701|S0815|S0929|S1101|S1208)$/;
+  function dayFacts(d, o, office) {
+    var t = o.t, cs = o.cands, win = o.win, md = mmdd(d), f = diffDays(d, easter(d.getFullYear()));
+    var x = {md: md, f: f, sunday: d.getDay() === 0, resumed: !!(o.resume || win.resumed), triduum: /^Quad6[hfs]$/.test(t.key)};
+    x.privFeria = t.key === '5aw' || /^Quad6[mtwhfs]$/.test(t.key);
+    x.privVigil = /^(Dec24|Jan5a|Pasc6s)$/.test(t.key);
+    x.privOct = /^(Pasc0|Pent0)[mtwhfs]$/.test(t.key) || cs.some(function (c) { return (c.kind === 'octave' || c.kind === 'octday') && PRIV_OCT39.test(c.key || ''); });
+    x.vigil = x.privVigil || t.key === 'AscVig' || cs.some(function (c) { return c.kind === 'vigil'; });
+    // an octave day "solemn, simple or of three lessons, even if only commemorated" (V.2, VI.8); not the octave day of an
+    // octave "solius Memoriae" (St Laurence, St Augustine, St Andrew: Kalendarium "oct=solius Memoriae"), not in those lists
+    var memOct = kalOf(addDays(d, -7)).some(function (e) { return /oct=solius/.test(e[3] || ''); });
+    x.octday = cs.some(function (c) { return c.kind === 'octday' || (/^Octava /.test(c.title || '') && !memOct); });
+    var rk = office.rank || '';
+    // (the days of the Time of the I class: Christmas, Easter and Pentecost with their Monday and Tuesday; not the privileged
+    // ferias, t.pv 99, nor the Triduum, counted with them)
+    x.cls1 = /(^|[^I])I classis/.test(rk) || (office.kind === 'temporal' && (t.pv === 98 || t.pv === 100) && !x.triduum);
+    x.cls2 = /II classis/.test(rk);
+    x.duplex = /Duplex/.test(rk) && !/Semiduplex/.test(rk) || (office.kind === 'octday' && office.pv >= 79);
+    x.praecepti = !!PRAECEPTI39[md] || f === 39 || f === 60;   // and the Ascension and Corpus Christi
+    x.allSouls = !!win.allSouls;
+    x.lent = t.season === 'quad' || t.season === 'pass';
+    return x;
+  }
+  function hum(s) {
+    var p = s.split('-'), z = new Date(+p[0], +p[1] - 1, +p[2]);
+    return ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'][z.getDay()] + ' ' + (+p[2]) + ' ' + ['Jan.', 'Feb.', 'Mar.', 'Apr.', 'May', 'June', 'July', 'Aug.', 'Sept.', 'Oct.', 'Nov.', 'Dec.'][z.getMonth()];
+  }
+  function no(why, cite, q, href) { return {ok: false, why: why, cite: cite, q: q, href: href}; }
+  function yes(why, cite, q, href) { return {ok: true, why: why, cite: cite, q: q, href: href}; }
+  // the reason a day is "impeded" for the Masses of Rubr. VI.5-7 (p. 50): "dummodo non occurrat Dominica, aut Festum de
+  // praecepto, licet suppressum, Commemoratio Omnium Fidelium Defunctorum, Totum Duplex I vel II classis, etiam translatum,
+  // aut aliqua ex Feriis, Vigiliis vel Octavis privilegiatis"
+  function impeded5(x, noAllSouls) {
+    return x.sunday ? 'a Sunday' : x.praecepti ? 'a feast of precept (even where the obligation is lifted)'
+      : (x.allSouls && !noAllSouls) ? 'All Souls' : x.cls1 ? 'a day of the I class' : x.cls2 ? 'a feast of the II class'
+      : x.privFeria ? 'a privileged feria' : x.privVigil ? 'a privileged vigil' : x.privOct ? 'within a privileged octave' : '';
+  }
+  function requiemRules39(d, o, office, place) {
+    var x = dayFacts(d, o, office), r = {calendar: 1939}, t = o.t;
+    // VI.3 (p. 49): the funeral Mass
+    var funeralBar = x.triduum ? (t.key === 'Quad6f' ? 'Good Friday: no Mass but that of the Presanctified' : t.key === 'Quad6h' ? 'Maundy Thursday: "Fratres privatas Missas non celebrent" (p. 160)' : 'Holy Saturday: only the Mass of the Vigil')
+      : PRIMARIA39.test(office.key || '') && office.kind !== 'octave' && office.kind !== 'octday' && !(office.kind === 'temporal' && t.kind === 'feria') ? 'a primary feast of the I class of the universal Church'
+      : office.key === 'S0804' ? 'the feast of the holy Founder of the Order'
+      : office.patron && /^Patron/.test(office.patron) ? 'the feast of the principal patron of the place'
+      : place && place.title ? 'the Title of the church (in this church)' : '';
+    r.funeral = funeralBar ? no(funeralBar + '; it may be moved to the nearest following day not so impeded', 'Rubr. gen. VI.3, p. 49',
+        'Haec vero prohibetur in Totis Duplicibus I classis primariis universalis Ecclesiae, exceptis Feriis II et III post Pascha et Pentecostes ..., in Festis Dedicationis ac Tituli Ecclesiae ipsius in qua funus agi deberet, necnon Patroni principalis loci, et pro Religiosis Institutis, in Festis Tituli aut Sancti Fundatoris', 'tit-vi-3')
+      : yes(x.allSouls ? 'today the first Mass of All Souls, with the prayer for this dead person added under one conclusion (VI.3; XII.9)'
+          : 'sung, or for the poor read' + (office.key === 'Dedicatio' && mmdd(d) === '1022' ? '; not in a consecrated church, which keeps its Dedication today' : '') + '; not on the Dedication or Title of the church, nor the feast of the principal patron of the place',
+        'Rubr. gen. VI.3, p. 49', 'permittitur unica Missa cantata vel etiam, pro pauperibus, lecta pro die obitus', 'tit-vi-3');
+    var bar5 = impeded5(x);
+    // VI.4 (p. 49): the private Masses on the day of a solemn funeral
+    r.funeralPriv = !r.funeral.ok || bar5 ? no(r.funeral.ok ? bar5 : 'no funeral Mass today', 'Rubr. gen. VI.4, p. 49', 'nisi occurrat Officium Missas Defunctorum sequenti numero indicatas impediens', 'tit-vi-4')
+      : yes('where the funeral is held solemnly and the Mass is applied for the dead person', 'Rubr. gen. VI.4, p. 49', 'ipsa die dici possunt Missae privatae de Requiem pro die obitus', 'tit-vi-4');
+    // VI.5 (p. 50): the 3rd, 7th, 30th day, the anniversary, after news of the death
+    r.third = bar5 ? no(bar5 + '; it may be anticipated or moved to the nearest day not impeded, if sung', 'Rubr. gen. VI.5, p. 50',
+        'dummodo non occurrat Dominica, aut Festum de praecepto, licet suppressum, Commemoratio Omnium Fidelium Defunctorum, Totum Duplex I vel II classis, etiam translatum, aut aliqua ex Feriis, Vigiliis vel Octavis privilegiatis', 'tit-vi-5')
+      : yes('one Mass, sung or read', 'Rubr. gen. VI.5, p. 50', 'In die autem III, VII, XXX et anniversaria ab obitu vel depositione Defunctorum, et opportuniori die post acceptum mortis nuntium, in qualibet Ecclesia permittitur unica Missa pro Defuncto', 'tit-vi-5');
+    // VI.6 (p. 50): founded anniversaries, the yearly Mass for the dead of a society; the octave of All Souls (sung)
+    var as = d.getFullYear(), soulsDay = new Date(as, 10, 2); if (soulsDay.getDay() === 0) soulsDay = new Date(as, 10, 3);
+    var oct = diffDays(d, soulsDay);
+    r.founded = bar5 ? no(bar5, 'Rubr. gen. VI.6, p. 50', 'Idem servatur pro unica Missa cantata in Anniversariis quae extra diem obitus ex fundatione celebrentur', 'tit-vi-6')
+      : yes('one sung Mass', 'Rubr. gen. VI.6, p. 50', 'Idem servatur pro unica Missa cantata in Anniversariis quae extra diem obitus ex fundatione celebrentur, vel quae pro omnibus Defunctis alicujus coetus semel quolibet anno habentur', 'tit-vi-6');
+    if (oct >= 0 && oct <= 7) r.soulsOctave = bar5 && !x.allSouls ? no(bar5, 'Rubr. gen. VI.6, p. 50', 'quae tamen Missae extra octiduum ipsum anticipari et transferri nequeunt', 'tit-vi-6')
+      : yes('sung, for the devotion of the faithful, within the eight days from All Souls', 'Rubr. gen. VI.6, p. 50', 'pro Missis quae per octiduum, a Commemoratione Omnium Fidelium Defunctorum inclusive computandum, pro fidelium pietate pariter in cantu peraguntur', 'tit-vi-6');
+    // VI.7 (p. 50): the church or chapel of a cemetery (All Souls is not among its exceptions)
+    var bar7 = impeded5(x, true);
+    r.cemetery = bar7 ? no(bar7, 'Rubr. gen. VI.7, p. 50', 'dummodo non occurrat Dominica, aut Festum de praecepto, licet suppressum, Totum Duplex I vel II classis, etiam translatum, aut aliqua ex Feriis, Vigiliis vel Octavis privilegiatis', 'tit-vi-7')
+      : yes('the Masses said there may be of Requiem', 'Rubr. gen. VI.7, p. 50', 'Missae quae inibi celebrari permittuntur, possunt esse de Requiem', 'tit-vi-7');
+    // VI.8 (p. 50): the daily Masses for the dead ("quotidianae"), sung and read
+    var sungBar = x.allSouls ? 'All Souls, which has its own three Masses (VI.1)' : x.duplex ? 'a feast Totum Duplex or Duplex' : (x.sunday || x.resumed) ? 'a Sunday (or its Mass resumed)' : x.privFeria ? 'a privileged feria' : x.privVigil ? 'a privileged vigil' : x.privOct ? 'within a privileged octave' : '';
+    r.dailySung = sungBar ? no(sungBar, 'Rubr. gen. VI.8, p. 50', 'permittuntur singulis diebus in quibus non fiat Officium Totum Duplex vel Duplex, neque occurrat Dominica, licet resumpta vel quoad Missam translata, aut aliqua ex Feriis, Vigiliis vel Octavis privilegiatis', 'tit-vi-8')
+      : yes('sung', 'Rubr. gen. VI.8, p. 50', 'Missae quotidianae Defunctorum quae celebrantur in cantu, permittuntur singulis diebus in quibus non fiat Officium Totum Duplex vel Duplex', 'tit-vi-8');
+    // read: only on Semiduplex, Simplex, within solemn and simple octaves, the Friday after the octave of the Ascension, the
+    // major ferias of Advent, Our Lady on Saturday, three lessons and the minor ferias; not on privileged octaves, Ember days,
+    // Rogations, 17-23 Dec., vigils, octave days, a resumed Sunday; in Lent only the first free day of the week
+    var rk = office.rank || '', kindOk = /^(Semiduplex|Simplex|Tres Lectiones)$/.test(rk) || office.kind === 'bvmSat' || office.kind === 'octave'
+      || (office.kind === 'temporal' && t.kind === 'feria');
+    var lowBar = x.allSouls ? 'All Souls, which has its own three Masses (VI.1)' : !kindOk ? (x.sunday ? 'a Sunday' : x.duplex ? 'a feast Totum Duplex or Duplex' : office.kind === 'vigil' ? 'a vigil' : 'not a Semiduplex, Simplex, feast of three lessons, day within an octave or feria')
+      : x.privOct ? 'within a privileged octave' : t.ember ? 'an Ember day' : t.rogation ? 'a Rogation day' : (x.md >= '1217' && x.md <= '1223') ? 'a feria of the great Antiphons (17-23 Dec.)'
+      : x.vigil ? 'a vigil' : x.octday ? 'an octave day' : x.resumed ? 'the Mass of an impeded Sunday is to be resumed' : x.privFeria ? 'a privileged feria' : '';
+    if (!lowBar && x.lent) { var lf = lentFirstFree(d); if (lf !== iso(d)) lowBar = 'in Lent only on the first free day of the week' + (lf ? ' (this week ' + hum(lf) + ')' : ''); }
+    r.dailyLow = lowBar ? no(lowBar, 'Rubr. gen. VI.8, p. 50', 'Missae vero quotidianae Defunctorum sine cantu, iis tantum permittuntur diebus in quibus fiat Festum Semiduplex, Simplex, de die infra Octavam solemnem et simplicem, de Feria VI post Octavam Ascensionis, de Feria majori Adventus, de sancta Maria in Sabbato, de Festo trium Lectionum et de Feria minori per annum', 'tit-vi-8')
+      : yes('read', 'Rubr. gen. VI.8, p. 50', 'Missae vero quotidianae Defunctorum sine cantu, iis tantum permittuntur diebus in quibus fiat Festum Semiduplex, Simplex, de die infra Octavam solemnem et simplicem, ... de Feria majori Adventus, de sancta Maria in Sabbato, de Festo trium Lectionum et de Feria minori per annum', 'tit-vi-8');
+    // VI.2 (p. 49): the week's conventual Mass for the dead, and the Order's four Anniversaries
+    var rq = requiemDay(d), om = omnipotensDay(d), an = anniversaries(d.getFullYear())[iso(d)];
+    r.weekly = rq === iso(d) ? yes('today, the first day of the week not impeded', 'Rubr. gen. VI.2, p. 49', 'Prima die cujusque hebdomadae non impedita ... semper loco Missae conventualis de die celebranda est Missa pro Defunctis', 'tit-vi-2')
+      : no(rq ? 'this week on ' + hum(rq) : (requiemExempt(weekStart(d)) ? 'not this week (the week of All Souls, Easter, Pentecost, Holy Week, Christmas or an Anniversary of the Order)' : 'no free day this week') + (om ? '; the prayer Omnipotens is added on ' + hum(om) : ''),
+        'Rubr. gen. VI.2, p. 49', 'Haec tamen Missa omittatur infra hebdomadam in qua Omnium Fidelium Defunctorum Commemorationem universa celebrat Ecclesia, et infra hebdomadam Paschae et Pentecostes, ac infra hebdomadam Sanctam et illam in qua incidit Nativitas D. N. J. C.', 'tit-vi-2');
+    r.weekly.date = rq; r.omnipotens = om;
+    if (an) r.anniversary = {key: an.key, title: an.title};
+    r.allSouls = x.allSouls;
+    // VI.9 (p. 50): in churches with one Mass only
+    r.oneMass = x.md === '0202' ? 'the Purification, if the candles are blessed' : t.key === '5aw' ? 'Ash Wednesday, if the ashes are blessed'
+      : t.key === 'Quad6' ? 'Palm Sunday, if the palms are blessed' : t.key === 'Pasc6s' ? 'the Vigil of Pentecost, if the font is blessed'
+      : t.rogation ? 'the Litanies, if the procession is held' : '';
+    return r;
+  }
+  // in Lent the read daily Mass for the dead only on "prima tantum die cujusque hebdomadae libera, in qua nempe, extra Quatuor
+  // Tempora et Vigilias, fiat de Festo Semiduplici vel Simplici aut de Feria non privilegiata" (VI.8)
+  function lentFirstFree(d) {
+    var ws = weekStart(d);
+    for (var j = 1; j < 7; j++) {
+      var z = addDays(ws, j), o = officeOf(z);
+      if (!o) continue;
+      var w = o.win, t = o.t;
+      if (t.ember || t.key === '5aw' || /^Quad6/.test(t.key) || o.cands.some(function (c) { return c.kind === 'vigil'; })) continue;
+      if (/^(Semiduplex|Simplex)$/.test(w.rank || '') || (w.kind === 'temporal' && t.kind === 'feria')) return iso(z);
+    }
+    return null;
+  }
+  // the first Friday of the month: the votive Mass of the Sacred Heart (Missal p. 44*)
+  function votiveRules39(d, o, office, res) {
+    var x = dayFacts(d, o, office), t = o.t, v = {calendar: 1939}, dow = d.getDay(), rk = office.rank || '';
+    // V.1 (p. 48) and the Missae votivae (p. 39*): the Order's votive Mass of the week, for the conventual Mass
+    var weekOk = office.kind === 'temporal' && t.kind === 'feria' && !t.ownMass && t.season !== 'adv' && !x.lent && !t.ember && !t.rogation && !x.vigil && !x.resumed && requiemDay(d) !== iso(d) && !anniversaries(d.getFullYear())[iso(d)];
+    var WK = {2: 'Tuesday: of our holy Father Dominic', 3: 'Wednesday: of St Thomas Aquinas (the Mass of 7 March)', 4: 'Thursday: of the Blessed Sacrament, or of Christ the High and Eternal Priest',
+      5: 'Friday: of the Holy Cross, or for the brethren who died this year, or of St Vincent (once a month), or another by the custom of the Province, in the ferial rite',
+      6: 'Saturday: of Our Lady, as the season requires, if her votive Office was said'};
+    v.weekly = dow === 6 && office.kind === 'bvmSat' ? yes(WK[6], 'Rubr. gen. V.1, p. 48', 'Sabbato dicitur Missa votiva de B. Maria V. pro tempore, si Officium votivum de ipsa actum fuerit', 'tit-v-1')
+      : !weekOk || !WK[dow] || dow === 6 ? no(!WK[dow] ? (dow === 0 ? 'a Sunday' : 'none is assigned to Monday') : dow === 6 ? 'Our Lady\'s Office is not said today' : 'today is not a lesser feria free of the Sunday\'s Mass and of the Mass for the dead (Advent, Lent, Ember days, Rogations and vigils excepted)',
+        'Rubr. gen. V.1, p. 48; Missal p. 39*', 'Singulis per hebdomadam diebus, quando fit Officium de Feria (exceptis Feriis Adventus, Quadragesimae, Quatuor Temporum, Rogationum et Vigiliarum) et primo resumenda non sit Missa Dominicae impedita, neque dicenda Missa conventualis Defunctorum', 'tit-v-1')
+      : yes(WK[dow], 'Rubr. gen. V.1, p. 48; Missal p. 39*', 'pro Missa conventuali dici potest una ex sequentibus: Feria III de S. P. N. Dominico ... Feria IV de S. Thoma Aquin., die 7 Martii. Feria V de SS. Sacramento, vel de D. N. Jesu Christo Summo et Aeterno Sacerdote', 'tit-v-1');
+    v.weekly.dow = dow;
+    // V.2 (p. 48): private votive Masses, read
+    var pBar = x.duplex ? 'a feast Totum Duplex or Duplex' : (x.sunday || x.resumed) ? 'a Sunday (or its Mass resumed)' : x.privOct ? 'within a privileged octave'
+      : t.ember ? 'an Ember day' : (x.md >= '1217' && x.md <= '1223') ? 'a feria of Advent from 17 to 23 December'
+      : (x.f >= -46 && x.f <= -4) ? 'Lent, from Ash Wednesday to Wednesday of Holy Week' : x.triduum ? 'the Sacred Triduum'
+      : (t.rogation || res.masses.some(function (m) { return m.key === 'Litaniis'; })) ? 'a Rogation day' : (x.vigil || office.kind === 'vigil') ? 'a vigil'
+      : x.octday ? 'an octave day (even if only commemorated)' : x.cls1 || x.cls2 ? 'a feast of the I or II class' : office.kind === 'tfeast' ? 'a feast of the Lord' : '';
+    v.privata = pBar ? no(pBar, 'Rubr. gen. V.2, p. 48', 'Missae votivae privatae sine cantu prohibentur in omnibus Officiis Totis Duplicibus, et Duplicibus, in Dominicis, licet resumptis vel quoad Missam translatis, per Octavas privilegiatas, in Feriis Quatuor Temporum, in Feriis Adventus a die 17 ad 23 Decembris inclusive occurrentibus, in Feriis Quadragesimae a die Cinerum et Passionis ad Feriam IV Majoris Hebdomadae inclusive, diebus Rogationum, in Vigiliis, et in diebus octavis', 'tit-v-2')
+      : yes('read, for a reasonable cause', 'Rubr. gen. V.2, p. 48', 'legi tantum possunt, ex rationabili tamen causa, in Festis Semiduplicibus, Simplicibus, diebus infra Octavas non privilegiatas, Feria VI post Octavam Ascensionis, Festis trium Lectionum et Feriis superius non exceptis', 'tit-v-2');
+    // V.8 (p. 49): sung votive Masses, not for a grave cause
+    var sBar = x.duplex ? 'a feast Totum Duplex or Duplex' : (x.sunday || x.resumed) ? 'a Sunday (or its Mass resumed)' : x.privFeria ? 'a privileged feria' : x.privVigil ? 'a privileged vigil' : x.privOct ? 'within a privileged octave' : x.cls1 || x.cls2 ? 'a feast of the I or II class' : '';
+    v.cantata = sBar ? no(sBar, 'Rubr. gen. V.8, p. 49', 'permittuntur singulis diebus liberis ab Officio Toto Duplici, Duplici, a Dominicis quibusvis licet resumptis vel quoad Missam translatis, et ab aliqua ex Feriis, Vigiliis aut Octavis privilegiatis', 'tit-v-8')
+      : yes('sung', 'Rubr. gen. V.8, p. 49', 'Missae votivae in cantu, quamvis non sint pro re gravi et publica simul causa, permittuntur singulis diebus liberis ab Officio Toto Duplici, Duplici', 'tit-v-8');
+    // V.4 (p. 48): the solemn votive Mass "pro re gravi et publica simul causa"
+    var sunI = x.sunday && (t.pv >= PV.sundayI);
+    var gBar = sunI ? 'a Sunday of the I class' : /^(Dec24|Pasc6s)$/.test(t.key) ? 'the Vigil of ' + (t.key === 'Dec24' ? 'Christmas' : 'Pentecost') : x.privFeria ? 'a privileged feria'
+      : x.cls1 ? 'a day Totum Duplex of the I class' : x.allSouls ? 'All Souls' : '';
+    // its Memoria is forbidden on All Souls and on the primary I class feasts of the Lord of the universal Church, except
+    // Easter and Whit Monday and Tuesday
+    var lordI = /^(Dec25_[123]|Epi|Pasc0|Asc|Pent0|Pent1|CorpusChristi|SCJ|ChristusRex|S0701)$/.test(office.key || '');
+    v.gravis = gBar ? no(gBar + (x.allSouls || lordI ? '' : '; its prayer is added under one conclusion to the sung Mass of the day'), 'Rubr. gen. V.4, p. 48',
+        'permittitur singulis diebus, extra Dominicas I classis, Vigilias Nativitatis Domini et Pentecostes, Ferias privilegiatas, Tota Duplicia I classis et Commemorationem Omnium Fidelium Defunctorum', 'tit-v-4')
+      : yes('by the mandate or consent of the Ordinary, sung, with the people', 'Rubr. gen. V.4, p. 48', 'Missa votiva solemnis pro re gravi et publica simul causa, quae scilicet de mandato vel consensu Ordinarii loci pro qualibet vice obtinendo in cantu celebratur cum concursu populi, permittitur singulis diebus', 'tit-v-4');
+    // V.3 (p. 48): the Mass for the Bride and Bridegroom; the closed time (CIC 1917 can. 1108 § 2: from the I Sunday of Advent
+    // to Christmas, from Ash Wednesday to Easter Sunday)
+    var closed = t.season === 'adv' || x.md === '1225' || (x.f >= -46 && x.f <= 0);
+    var nBar = x.allSouls ? 'All Souls: the Mass, the prayer and the blessing are all forbidden' : x.sunday ? 'a Sunday' : x.praecepti ? 'a feast of precept (even where the obligation is lifted)'
+      : x.cls1 || x.cls2 ? 'a feast of the I or II class' : (x.privOct && !(/^(Dec25|Asc|SCJ)/.test(((o.cands.filter(function (c) { return (c.kind === 'octave' || c.kind === 'octday') && PRIV_OCT39.test(c.key || ''); })[0]) || {}).key || ''))) ? 'within a privileged octave'
+      : x.privFeria ? 'a privileged feria' : x.privVigil ? 'a privileged vigil' : '';
+    v.sponsis = nBar ? no(nBar + (x.allSouls ? '' : '; the Mass of the day is said, with the prayer for the Bride and Bridegroom under one conclusion with the first, and their blessing'), 'Rubr. gen. V.3, p. 48',
+        'Excipiuntur Dominicae, Festa de praecepto, licet suppressa, Tota Duplicia I et II classis, Octavae privilegiatae (non tamen Nativitatis, Ascensionis Domini et SS. Cordis Jesu), Feriae ac Vigiliae privilegiatae', 'tit-v-3')
+      : yes(closed ? 'in the closed time only with the leave of the Ordinary of the place' : 'with its own blessing', 'Rubr. gen. V.3, p. 48', 'Missa votiva pro Sponsis, cum propria benedictione, permittitur quotidie per annum extra tempus clausum; et etiam tempore clauso, quoties Ordinarius loci ex justa causa benedictionem nuptialem permiserit', 'tit-v-3');
+    // the Sacred Heart on the first Friday (p. 44*): the Missal refers the days to the decrees of the S.R.C.
+    var cBar = x.cls1 || x.cls2 ? 'a feast of the I or II class' : office.kind === 'tfeast' ? 'a feast of the Lord' : x.privFeria ? 'a privileged feria' : x.privVigil ? 'a privileged vigil' : x.privOct ? 'within a privileged octave' : '';
+    if (dow === 5 && d.getDate() <= 7) v.cordis = {ok: !cBar, why: (cBar ? cBar + ' (' : '') + 'the days are set by the decrees of the Sacred Congregation of Rites, which the Missal does not print' + (cBar ? ')' : ''), cite: 'Missal p. 44*',
+      q: 'Ubi (positis ponendis ad mentem Decretorum S. R. C.) cantatur aut etiam legitur Missa Votiva de SS. Corde Jesu, Feria sexta quae prima in unoquoque mense occurrit, dicatur cum Gloria in excelsis Deo, Credo, unica Oratione', href: ''};
+    v.oneMass = x.md === '0202' ? 'the Purification, if the candles are blessed' : t.rogation ? 'the Litanies, if the procession is held' : '';
+    v.septuagesima = /^(sept|quad|pass)$/.test(t.season);
+    return v;
+  }
+
   function label(c) {
     if (!c) return '';
     if (c.kind === 'temporal') return '';
@@ -480,7 +707,7 @@
       for (var k in extra || {}) m[k] = extra[k];
       masses.push(m);
     };
-    var office = {kind: win.kind, key: win.key, title: win.title, rank: win.rank, pv: win.pv, transferredFrom: win.transferredFrom || null};
+    var office = {kind: win.kind, key: win.key, title: win.title, rank: win.rank, pv: win.pv, transferredFrom: win.transferredFrom || null, patron: win.patron || ''};
     var feria = t; // the day of the Time
     var tKey = t.key;
     var bvm = bvmSaturday(o, d);
@@ -523,6 +750,9 @@
         // the votive Masses of the ferias (Rubr. V.1)
         if (!rq && !vigil && t.season !== 'adv') {
           if (d.getDay() === 4) { add('C62s', 'Votive: the Blessed Sacrament'); add('C64s', 'Votive: Christ the High Priest'); }
+          // Feria III de S. P. N. Dominico (M39 pp. 64*-66*); Feria VI de sancta Cruce, feriali ritu (pp. 51*-53*)
+          if (d.getDay() === 2) add('C64dom', 'Votive: St Dominic');
+          if (d.getDay() === 5) add('C51cruc', 'Votive: the Holy Cross');
         }
       } else {
         add(t.ember || t.rogation || t.lent ? feriaKey : tKey, '');
@@ -643,9 +873,17 @@
       // Masses commemorate (Rubr. IV.2; Ordo 1944, 27 Mar.: "2-a Missa conv. extra Chorum de festo sine mem.")
       if (twoMass && (c.kind === 'feria' || c.kind === 'vigil')) c.privateOnly = true;
     });
+    // the Title of the church of the house chosen in Options: one sung Mass of it (Rubr. VII.1, p. 50), the Office unchanged
+    var ht = houseTitle(d, t);
+    if (ht && ht.key && ht.key !== (masses[0] || {}).key) add(ht.key, 'Title of the church (Rubr. VII.1)', {title: ht.title});
     var winKey = masses.length ? masses[0].key : tKey;
-    return {date: iso(d), temporal: {key: tKey, keys: t.keys, kind: t.kind, season: t.season, pv: t.pv}, office: office,
-      masses: masses, win: winKey, commems: commems, notes: notes, twoMasses: !!twoMass, resumed: o.resume ? o.resume.key : null};
+    var res = {date: iso(d), temporal: {key: tKey, keys: t.keys, kind: t.kind, season: t.season, pv: t.pv}, office: office,
+      masses: masses, win: winKey, commems: commems, notes: notes, twoMasses: !!twoMass, resumed: o.resume ? o.resume.key : null,
+      calendar: 1939, houseTitle: ht};
+    // which Masses for the dead and which votive Masses the Rubrics allow today (Rubr. gen. V and VI)
+    res.requiem = requiemRules39(d, o, office, ht);
+    res.votive = votiveRules39(d, o, office, res);
+    return res;
   }
 
   return {day: day, temporaleKey: temporaleKey, easter: easter, temporal: temporal, rankShort: rankShort, omnipotensDay: omnipotensDay,
