@@ -23,7 +23,13 @@
   // bracketed feasts) with their own feasts and dioceses, or the number of a province of the Ordo's Elencus Beatorum
   var PROV = OPTS.province === 'SFAS' ? 'US-SN' : (OPTS.province || '');
   var US = /^US-/.test(PROV), USP = US && K60.usprov ? K60.usprov[PROV.slice(3)] || {} : {};
-  var DIOC = ((USP.dioceses || {})[OPTS.diocese] || []).concat(USP.ubique || []);   // the diocese's and the province's own days
+  // the diocese's and the province's own days, and those of the house chosen ("[In conventu ...]": its Title, Dedication, patrons)
+  var DIOC = ((USP.dioceses || {})[OPTS.diocese] || []).concat(USP.ubique || []).filter(function (r) { return !r[4].conv || r[4].conv === OPTS.convent; });
+  function placeLabel(t) {
+    return /DEDICATIO/i.test(t) ? 'Dedication of the church' : /CO-TIT/i.test(t) ? 'Co-title of the church' : /TIT\.? ECCL/i.test(t) ? 'Title of the church'
+      : /CO-PATRON/i.test(t) ? 'Co-patron of the diocese' : /Second/i.test(t) ? 'Secondary patron' : /PATRON\.? (ARCHI)?DI/i.test(t) ? 'Patron of the ' + (/ARCHI/i.test(t) ? 'archdiocese' : 'diocese')
+      : /PATRON/i.test(t) ? 'Patron' : '';
+  }
   // the points where the Ordos disagree with each other or with the rubrics, with no clear answer (Joseph, 29 Nov. 2026: "give
   // the user the option to switch between them"): the default first
   var DISPUTES = {
@@ -232,12 +238,12 @@
     });
     // the feasts of the diocese (R. 50: kept by the religious with the diocesan clergy): a patron raises the saint of the day
     DIOC.forEach(function (r) {
-      if (r[0] !== md || r[4].proEp) return;
+      if (r[0] !== md || r[4].proEp || r[4].mov) return;
       var e = entry([r[1], r[2], r[3], r[4]], md), same = out.filter(function (o) { return o.key && o.key === r[3]; })[0];
       e.diocesan = true;
-      if (same) { same.diocesan = true; }
-      if (same) { if ((CLS[e.cls] || 5) < (CLS[same.cls] || 5) || !same.cls) out[out.indexOf(same)] = Object.assign(e, {title: same.title, patron: /PATRON/i.test(r[1]) ? (/CO-PATRON/i.test(r[1]) ? 'Co-patron of the diocese' : /Second/i.test(r[1]) ? 'Secondary patron of the diocese' : 'Patron of the diocese') : ''}); }
-      else out.push(e);
+      if (same) { same.diocesan = true; if (!same.patron) same.patron = placeLabel(r[1]); }
+      if (same) { if ((CLS[e.cls] || 5) < (CLS[same.cls] || 5) || !same.cls) out[out.indexOf(same)] = Object.assign(e, {title: same.title, patron: placeLabel(r[1])}); }
+      else { e.patron = placeLabel(r[1]); out.push(e); }
     });
     // the Blesseds of the selected province (Ordo, "Elencus Beatorum O.P. quorum festa alicubi celebrantur": "in provincia
     // sua exclusive celebrantur, sicut memoriae")
@@ -309,6 +315,13 @@
     var office = {patron: win.patron || '', kind: win.kind === 'temporal' ? 'temporal' : win.kind, key: win.key || (win.common && win.common[0]) || null, title: win.title,
                   rank: win.cls ? win.cls + ' classis' : '', cls: win.cls, prec: win.prec, transferredFrom: win.transferredFrom || null};
     // R. 71: on a Saturday whose Office would be of a feria of the IV class, the Office of Our Lady on Saturday
+    // a feast of the place kept on a day of the Time (the Title of a church of the Holy Family, the Sacred Heart, Corpus Christi ...)
+    if (win.kind === 'temporal') DIOC.forEach(function (r) {
+      if (r[4].mov && (t.keys || [t.key]).indexOf(r[4].mov) >= 0) {
+        office.patron = placeLabel(r[1]) || office.patron;
+        if (CLS[r[2]] && CLS[r[2]] < (CLS[office.cls] || 5)) { office.cls = r[2]; office.rank = r[2] + ' classis'; }
+      }
+    });
     var bvm = dow === 6 && win.kind === 'temporal' && t.cls === 'IV';
     if (bvm) office = {kind: 'bvmSat', key: 'C79s', title: 'B. Maria Virg. in Sabbato', rank: 'IV classis', cls: 'IV', prec: P.bvmSat};
     var cls = office.cls || 'IV', followed = false;
@@ -516,6 +529,7 @@
     r.funeral = pr <= 6 ? {ok: false, why: 'a day of nn. 1-6 of the table of precedence (R. 370 a)'}
       : PRAECEPTI[office.key] ? {ok: false, why: 'a holy day of obligation (R. 370 b)'}
       : office.key === 'S0804' ? {ok: false, why: 'the feast of St Dominic (R. 370 e)'}
+      : /Dedication|title of the church/i.test(office.patron || '') ? {ok: false, why: 'the ' + office.patron.toLowerCase() + ' (R. 370 c)'}
       : {ok: true, why: 'R. 370; not on the Dedication or Title of the church, nor on the feast of the town\'s principal patron (R. 370 c-d)'};
     if (!r.funeral.ok) r.funeral.why += '; it may be moved to the nearest day not barred (R. 372)';
     // II class: the day of death until burial, after news of the death, the final burial (R. 374-375)
@@ -552,7 +566,7 @@
   var others = {};
   function variant(k, v) {
     var key = k + '=' + v;
-    if (!others[key]) { var o = {}; for (var x in PRACT) o[x] = PRACT[x]; o[k] = v; others[key] = factorySelf(K60, MASSES, {province: PROV, diocese: OPTS.diocese, practice: o, noDisputes: true}); }
+    if (!others[key]) { var o = {}; for (var x in PRACT) o[x] = PRACT[x]; o[k] = v; others[key] = factorySelf(K60, MASSES, {province: PROV, diocese: OPTS.diocese, convent: OPTS.convent, practice: o, noDisputes: true}); }
     return others[key];
   }
   function day(d) {

@@ -84,9 +84,21 @@ dioc = {}
 for p in last['particular']:
     code = next((v for k, v in USP.items() if k in (p.get('province') or '')), 'SN')
     m = re.match(r'([A-Z][a-z]{2})[a-z]*[.,]?\s*(\d{1,2})$', p['when'].strip())
-    if not m or m.group(1) not in MON or '[In conventu' in p['title']: continue
-    md = '%02d%02d' % (MON[m.group(1)], int(m.group(2)))
     t = p['title']; refs = p['refs']
+    # a feast kept only in one house: "[In conventu S. Dominici] S. DOMINICI, ..., TIT. ECCL. I cl." (shown when that house is chosen)
+    conv = re.match(r'\[\s*In conventu\s+([^\],]+)(?:,[^\]]*)?\]\s*', t)
+    if conv: t = t[conv.end():]
+    t = re.sub(r'^\[?\s*in Eccl\.? Cathedralis\]\s*', '', t, flags=re.I)
+    # a movable feast of the place, kept on a day of the Proper of the Time: known by the feast it names
+    mov = None
+    if not m:
+        for rx, k in ((r'FAMILI', 'Epi1'), (r'CORPORIS CHRISTI', 'CorpusChristi'), (r'CORDIS IESU', 'SCJ'), (r'PENTECOSTES', 'Pent0')):
+            if re.search(rx, t): mov = k; break
+        if not mov: continue
+        md = 'mov'
+    else:
+        if m.group(1) not in MON: continue
+        md = '%02d%02d' % (MON[m.group(1)], int(m.group(2)))
     mm = re.search(r'\(?\s*l?M\s?\.?\s?33.*$', t)
     if mm and not refs: refs = mm.group(0); t = t[:mm.start()]
     t = re.sub(r'\bc\(l\b', 'cl', t); t = re.sub(r'\s+(\d+|R)$', '', t.strip()).strip(' []')
@@ -113,6 +125,19 @@ for p in last['particular']:
         pg = re.search(r'M39:?\s*(\d+)\*', refs or '')
         if pg and pg.group(1) in COMMON_M39: f['c'] = [COMMON_M39[pg.group(1)][0], COMMON_M39[pg.group(1)][1], pg.group(1) + '*']
     f['op'] = 1    # particular (R. 84: proper feasts of the place)
+    if conv: f['conv'] = conv.group(1).strip()
+    if not key and re.search(r'A ROSARIO', t): key = 'S1007'     # Our Lady of the Rosary, title of a church (7 Oct.)
+    if not key and not f.get('c') and not mov and not f.get('proEp'):
+        # the same person or mystery kept on another day of the calendar (B. Ioannis de Fiesole, 18 Feb.; the Rosary, 7 Oct.)
+        T = tokens(re.sub(r'\b(TIT|CO-TIT|ECCL|PRIORIALIS|PATRON|O\.P|CONF|C|D|E|M|V)\b\.?', ' ', t, flags=re.I))
+        for dd, rows in sorted(days.items()):
+            for r in rows:
+                if (r[2] or (r[3] or {}).get('c')) and T and T <= tokens(r[0]) | {'mariae', 'virg'} and len(T) >= 2:
+                    key = r[2]
+                    if not key: f['c'] = r[3]['c']
+                    break
+            if key or f.get('c'): break
+    if mov: f['mov'] = mov; key = mov
     if not key and re.search(r'IOSEPHI\s*,\s*PATRON', t): key = 'S0319'     # St Joseph, patron of the Province of St Joseph (24 Mar.)
     if p['place'] == 'IN PROVINCIA UBIQUE':
         usprov[code]['ubique'].append([md, t, cls, key, f]); continue
