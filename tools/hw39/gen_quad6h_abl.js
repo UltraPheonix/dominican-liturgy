@@ -18,7 +18,7 @@
 const fs = require('fs'), path = require('path');
 const SITE = path.resolve(__dirname, '..', '..'), HW = __dirname, SRC = path.join(HW, 'Quad6h_abl.src');
 globalThis.window = globalThis; globalThis.self = globalThis;
-require(path.join(SITE, 'js/psalm.js')); require(path.join(SITE, 'js/mtones.js'));
+require(path.join(SITE, 'js/psalm.js')); require(path.join(SITE, 'js/mtones.js')); require('./tonepunct.js');   // keep the Missal's ' :' under the notes (Holy Week QC)
 const T = globalThis.OPMassTones, P = globalThis.OPPsalm;
 const args = process.argv.slice(2), WRITE = args.includes('--write'), INSERT = args.includes('--insert');
 const toI = g => g.replace(/j/g, 'i').replace(/J/g, 'I');

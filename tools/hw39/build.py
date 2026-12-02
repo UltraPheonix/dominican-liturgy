@@ -56,7 +56,7 @@ def parse(path, lang_i=True):
             gid, _, lab = body.partition('|'); gid = gid.strip()
             if os.path.exists(os.path.join(SITE, 'gabc', gid + '.gabc')):
                 b = {'t': 'G', 'id': gid}
-                if lab.strip(): b['n'] = lab.strip()
+                if lab.strip(): b['n'] = latin_i(lab.strip())   # the labels quote Latin: site style i, as the text
                 target().append(b)
             continue
         if tag == 'C':
@@ -68,17 +68,49 @@ def parse(path, lang_i=True):
             en = open(os.path.join(HERE, body + '_en.txt'), encoding='utf8').read().strip().split('\n\n')
             assert len(la) == len(en), (body, len(la), len(en))
             code = {'passio': 'mt', 'marcus': 'mc', 'lucas': 'lc', 'joannes': 'jo'}.get(body)
+            has = lambda i: bool(i) and os.path.exists(os.path.join(SITE, 'gabc', i + '.gabc'))
+            # Each Passion block carries "pp": the page shows the chant, the English under it, and the Missal's Latin
+            # only on request (js/app.js hwBlocks). The title, sung (op-passio-<code>-00, Proc. pp. 435-436), goes
+            # above the Missal's title line; St John (Good Friday) has none ("sine ullo prorsus titulo", M39 p. 168).
+            tid = 'op-passio-%s-00' % code if code else None
+            if has(tid):
+                bl = target()
+                for i in range(len(bl) - 1, -1, -1):
+                    if bl[i]['t'] == 'T' and 'ssio D' in bl[i]['la']:
+                        bl[i]['pp'] = 'title'; bl.insert(i, {'t': 'G', 'id': tid, 'pp': 1}); break
+            RUB = re.compile(r'\s*\{?Hic pausatur aliquantulum, et genuflectitur\.\}?\s*')
+            lam = False
             for k, (a, b) in enumerate(zip(la, en)):
                 a = speakers(a); b = curly(speakers(b))
                 if k == 0 or a.startswith('ALTERA'): a = '^' + a
-                # the paragraph sung in the Dominican Passion tones (tools/passion/gen_passion.js), above its text
+                # the paragraph sung in the Dominican Passion tones (tools/passion/gen_passion.js), above its text;
+                # the rubric "Hic pausatur ..." in red between the two chants it divides (NN and NN-b)
                 gid = 'op-passio-%s-%02d' % (code, k + 1) if code else None
-                if gid and os.path.exists(os.path.join(SITE, 'gabc', gid + '.gabc')):
-                    g = {'t': 'G', 'id': gid}
-                    # the paragraph with the book's second printed form of Eli / Eloi ("Vel", Proc. p. 438; Joseph Q12)
-                    if os.path.exists(os.path.join(SITE, 'gabc', gid + '-vel.gabc')): g['alt'] = gid + '-vel'
-                    target().append(g)
-                target().append({'t': 'T', 'la': latin_i(a), 'en': b})
+                pla = RUB.split(a)
+                if len(pla) == 2:
+                    b = re.sub(r'\s*\{Here a short pause is made, and all genuflect\.\}', '', b)
+                    m = re.search(r'gave up (the ghost|His spirit)\.', b)
+                    pen = [b[:m.end()].strip(), b[m.end():].strip()]
+                else:
+                    pla, pen = [a], [b]
+                for j, (pa, pe) in enumerate(zip(pla, pen)):
+                    if j: target().append({'t': 'R', 'la': 'Hic pausatur aliquantulum, et genuflectitur.',
+                                           'en': 'Here a short pause is made, and all genuflect.'})
+                    if not pa.strip(): continue
+                    cid = (gid + '-b') if (j and gid) else gid
+                    if has(cid):
+                        g = {'t': 'G', 'id': cid, 'pp': 1}
+                        # the paragraph with the book's second printed form of Eli / Eloi ("Vel", Proc. p. 438; Q12)
+                        if has(cid + '-vel'): g['alt'] = cid + '-vel'
+                        # where the ending in the Lamentation tone begins (Proc. p. 440)
+                        if not lam and '(c4)' in open(os.path.join(SITE, 'gabc', cid + '.gabc'), encoding='utf8').read():
+                            lam = True
+                            first = re.search(r'\b([A-ZÆ]{2,})(\s+\S+){0,3}', pa)
+                            w = first.group(0).capitalize() if first else ''
+                            g['n'] = ('In tono Lamentationis (Proc. p. 440)' if body == 'passio' else
+                                      'From \u201c%s\u201d: in tono Lamentationis (Proc. p. 440), adapted' % latin_i(w))
+                        target().append(g)
+                    target().append({'t': 'T', 'la': latin_i(pa.strip()), 'en': pe, 'pp': 1})
             continue
         if tag in ('H', 'I', 'L', 'R', 'T'):
             cur = {'t': tag, 'la': latin_i(body.strip())}

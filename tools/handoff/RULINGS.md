@@ -162,3 +162,10 @@
   own examples of p. 417 include the titles of prophets' lessons in the Epistle's place: "Lécti-o Amós prophé-tæ. I-sa-í-æ
   prophé-tæ. Lécti-o libri Géne-sis. Libri Sápi-énti-æ. Hæc dicit Dóminus". No other proper tone in the Triduum 1927 or
   the M39 appendix. Decision: the Epistle tone (as generated in op-hw-quad6m-5, quad6t-2, quad6w-5), on p. 417's authority.
+
+## 2 Dec 2026, night (Joseph, in chat)
+- Processions, versicles ending on a one-syllable word marked ":" (líbera nos, ádjuva nos, tuére nos, in te): **keep** them on the reciting note (no two-note ending from p. 402).
+- Processions, "Et cum spíritu tuo" and "Amen" rising at the end as printed on pp. 407–408: **keep**.
+- Processions, Paschaltide: "Temp. Pasch. additur Allelúia" (p. 396): the Alleluia goes on **both** the versicle and the response.
+- Candlemas on a Sunday: the Sunday Asperges (p. 66) stays on the Mass page only. On every day with a procession, the Mass page links to the Processions page.
+- Pushes: hold everything until Joseph says "push".

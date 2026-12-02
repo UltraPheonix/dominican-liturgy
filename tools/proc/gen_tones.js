@@ -99,10 +99,11 @@ check('erudi', p, 'Orémus. Erúdi, quǽsumus, Dómine, plebem tuam: et quæ ext
 write('tone_pur_erudi', 'Erudi, quaesumus (oratio ad processionem)', 'Oratio', 'p. 72 (text, with its colon after tuam, flexa after venerári, colon after concéde, flexa after nostrum)', OTONE, prayer(p));
 
 // ---------------- Salve Regina procession, pp. 90-91
-const TP_R = (r) => ' <i>T. P.</i>(::) <sp>R/</sp>. ' + vr(r.replace(/\.$/, ', allelúia.'));
+// Paschaltide: the Alleluia on both the versicle and the response (Joseph, 2 Dec 2026, RULINGS.md; "Temp. Pasch. additur Allelúia")
+const TP_R = (v, r) => ' <i>T. P.</i>(::) <sp>V/</sp>. ' + vr(v.replace(/\.$/, ', allelúia.')) + ' <sp>R/</sp>. ' + vr(r.replace(/\.$/, ', allelúia.'));
 write('tone_salve_dignare', 'Dignare me (versus post Salve Regina)', 'Versiculus', 'p. 90 (text; the same versicle is the printed example of the tone, p. 395-396)', VTONE +
-  ' In Paschaltide the Alleluia is added (p. 90: Temp. Pasch. additur Allelúia), sung as in the example on p. 396.',
-  '(f3) <sp>V/</sp>. ' + vr('Dignáre me laudáre te, Virgo sacráta.') + ' <sp>R/</sp>. ' + vr('Da mihi virtútem contra hostes tuos.').replace(/ \(::\)$/, '') + TP_R('Da mihi virtútem contra hostes tuos.'));
+  ' In Paschaltide the Alleluia is added to both versicle and response (p. 90: Temp. Pasch. additur Allelúia), sung as in the example on p. 396.',
+  '(f3) <sp>V/</sp>. ' + vr('Dignáre me laudáre te, Virgo sacráta.') + ' <sp>R/</sp>. ' + vr('Da mihi virtútem contra hostes tuos.').replace(/ \(::\)$/, '') + TP_R('Dignáre me laudáre te, Virgo sacráta.', 'Da mihi virtútem contra hostes tuos.'));
 p = [['Concéde nos fámulos tuos, quǽsumus Dómine Deus, perpétua mentis et córporis salúte gaudére:', 'm'],
      ['et gloriósa beátæ Maríæ semper Vírginis intercessióne a præsénti liberári tristítia †', 'f'],
      ['et ætérna pérfrui lætítia:', 'm'],
@@ -110,8 +111,8 @@ p = [['Concéde nos fámulos tuos, quǽsumus Dómine Deus, perpétua mentis et c
 check('concede', p, 'Orémus. Concéde nos fámulos tuos, quǽsumus Dómine Deus, perpétua mentis et córporis salúte gaudére: et gloriósa beátæ Maríæ semper Vírginis intercessióne a præsénti liberári tristítia † et ætérna pérfrui lætítia: Per Christum Dóminum nostrum. ℟. Amen.');
 write('tone_salve_concede', 'Concede nos famulos tuos (oratio post Salve Regina)', 'Oratio', 'pp. 90-91 (text; the same prayer is the printed example of the tone, p. 407, and its conclusion p. 408)', OTONE, prayer(p));
 write('tone_salve_dominice', 'Ora pro nobis, beate Pater Dominice (versus)', 'Versiculus', 'p. 91 (text)', VTONE +
-  ' In Paschaltide the Alleluia is added (p. 91: Temp. Pasch. additur Allelúia), sung as in the example on p. 396.',
-  '(f3) <sp>V/</sp>. ' + vr('Ora pro nobis beáte Pater Domínice.') + ' <sp>R/</sp>. ' + vr('Ut digni efficiámur promissiónibus Christi.').replace(/ \(::\)$/, '') + TP_R('Ut digni efficiámur promissiónibus Christi.'));
+  ' In Paschaltide the Alleluia is added to both versicle and response (p. 91: Temp. Pasch. additur Allelúia), sung as in the example on p. 396.',
+  '(f3) <sp>V/</sp>. ' + vr('Ora pro nobis beáte Pater Domínice.') + ' <sp>R/</sp>. ' + vr('Ut digni efficiámur promissiónibus Christi.').replace(/ \(::\)$/, '') + TP_R('Ora pro nobis beáte Pater Domínice.', 'Ut digni efficiámur promissiónibus Christi.'));
 p = [['Concéde, quǽsumus omnípotens Deus:', 'm'],
      ['ut qui peccatórum nostrórum póndere prémimur †', 'f'],
      ['beáti Domínici, Confessóris tui, Patris nostri, patrocínio sublevémur:', 'm'],
@@ -121,8 +122,8 @@ write('tone_salve_dominici', 'Concede, quaesumus, omnipotens Deus (oratio de S. 
 
 // ---------------- Litany of Loreto: after the Prose / Regina caeli, p. 95
 write('tone_lor_genitrix', 'Ora pro nobis, sancta Dei Genitrix (versus)', 'Versiculus', 'p. 95 (text)', VTONE +
-  ' In Paschaltide the Alleluia is added (p. 95: T. P. additur Allelúia), sung as in the example on p. 396.',
-  '(f3) <sp>V/</sp>. ' + vr('Ora pro nobis sancta Dei Génitrix.') + ' <sp>R/</sp>. ' + vr('Ut digni efficiámur promissiónibus Christi.').replace(/ \(::\)$/, '') + TP_R('Ut digni efficiámur promissiónibus Christi.'));
+  ' In Paschaltide the Alleluia is added to both versicle and response (p. 95: T. P. additur Allelúia), sung as in the example on p. 396.',
+  '(f3) <sp>V/</sp>. ' + vr('Ora pro nobis sancta Dei Génitrix.') + ' <sp>R/</sp>. ' + vr('Ut digni efficiámur promissiónibus Christi.').replace(/ \(::\)$/, '') + TP_R('Ora pro nobis sancta Dei Génitrix.', 'Ut digni efficiámur promissiónibus Christi.'));
 p = [['Grátiam tuam, quǽsumus Dómine, méntibus nostris infúnde:', 'm'],
      ['ut qui, Angelo nuntiánte, Christi Fílii tui Incarnatiónem cognóvimus †', 'f'],
      ['per Passiónem ejus et Crucem ad resurrectiónis glóriam perducámur:', 'm'],
@@ -130,8 +131,8 @@ p = [['Grátiam tuam, quǽsumus Dómine, méntibus nostris infúnde:', 'm'],
 check('gratiam', p, 'Orémus. Grátiam tuam, quǽsumus Dómine, méntibus nostris infúnde: ut qui, Angelo nuntiánte, Christi Fílii tui Incarnatiónem cognóvimus † per Passiónem ejus et Crucem ad resurrectiónis glóriam perducámur: Per eúndem Christum Dóminum nostrum. ℟. Amen.');
 write('tone_lor_gratiam', 'Gratiam tuam (oratio)', 'Oratio', 'p. 95 (text, with its colon after infúnde, flexa after cognóvimus, colon after perducámur, flexa after nostrum)', OTONE, prayer(p));
 write('tone_lor_postpartum', 'Post partum (versus post Prosam vel Regina caeli)', 'Versiculus', 'p. 95 (text)', VTONE +
-  ' In Paschaltide the Alleluia is added (p. 95: T. P. additur Allelúia), sung as in the example on p. 396.',
-  '(f3) <sp>V/</sp>. ' + vr('Post partum, Virgo, invioláta permansísti.') + ' <sp>R/</sp>. ' + vr('Dei Génitrix, intercéde pro nobis.').replace(/ \(::\)$/, '') + TP_R('Dei Génitrix, intercéde pro nobis.'));
+  ' In Paschaltide the Alleluia is added to both versicle and response (p. 95: T. P. additur Allelúia), sung as in the example on p. 396.',
+  '(f3) <sp>V/</sp>. ' + vr('Post partum, Virgo, invioláta permansísti.') + ' <sp>R/</sp>. ' + vr('Dei Génitrix, intercéde pro nobis.').replace(/ \(::\)$/, '') + TP_R('Post partum, Virgo, invioláta permansísti.', 'Dei Génitrix, intercéde pro nobis.'));
 p = [['Prótege, Dómine, fámulos tuos subsídiis pacis:', 'm'],
      ['et beátæ Maríæ semper Vírginis patrocíniis confidéntes †', 'f'],
      ['a cunctis hóstibus redde secúros:', 'm'],

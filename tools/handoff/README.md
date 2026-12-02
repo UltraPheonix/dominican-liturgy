@@ -1,3 +1,24 @@
+# >>> "CONTINUE" STARTS HERE (state at 2 Dec 2026, ~21:05 Rome; pushed as the version after v287) <<<
+Joseph's rules for this phase: up to 4 helpers; **push only when Joseph says "push"**; give him an update on request.
+Read RULINGS.md (new section "2 Dec 2026, night"). Each helper's exact state and resume steps are in tools/handoff/state/:
+- **graduale.md**: the 1928 Graduale (Joseph sent it 2 Dec): page index and Kyriale map are built, no chant transcribed yet.
+  Next: Kyriale (~59 pieces), then check the G28 Masses, EpiDom1/PentDom1, the Ember Saturday Alleluias, C104s, S0609b,
+  S1119, the text-only votive chants, the Paschal Alleluias, the votive Tract and the Seven Sorrows Alleluia.
+  Five Kyriale questions for Joseph are listed there. The fix "p. 155*" → "p. 160*" (app.js, 2 places) is still to do.
+  The books are NOT in the repo: /home/claude/books/grad (Graduale 1928, djvu) and /home/claude/books/ohs (OHS 1965, djvu).
+  If they are gone, ask Joseph to upload the two zips again. To render: apt-get install djvulibre-bin; ddjvu -format=png -page=N.
+- **passion.md**: presentation pass half done (sung titles, ✠, rubric in place, new layout). Next: screenshots and fixes for
+  Mark, John, Matthew (Luke shots are taken but not looked at); the double bar before a rubric; overlap and console checks;
+  the v4 PDFs. Question for Joseph: the new layout (English under each chant, the Latin behind one button per Passion).
+- **hw_qc.md**: Holy Week QC, Palm Sunday to Wednesday done. Next: Maundy Thursday, Good Friday (Vexilla text), Holy Saturday,
+  the phone pass, the overlap checks. Run one browser at a time (2 CPUs).
+- **r1.md**: the text fixes are done. Next: the proper last Gospels of Rubr. gen. XVI.2 (M39 p. 54), 1939 only; for 1960,
+  read the M65 Order of Mass for a last-Gospel rule. Questions for Joseph: offer C44cor in 1960 at all? Are the citations
+  for "the priest sings the Ite" enough?
+- Processions: done (O lumen, the tone check, Paschal Alleluia on both V. and R., the links from the Mass page on Candlemas, the
+  Ascension and the Rogation days). Still open: re-read the litany chants (lit_*, lor_*) against the scan (README item 9).
+- Also open: the 1965 Holy Week from the OHS 1965 (now available); the Office (see the to-do in older sections below).
+
 # >>> 1960 CALENDAR (29 Nov 2026, Joseph: "add a switcher in to the 1960 calendar ... Use the ordo I send") <<<
 - Built: tools/cal60 (Ordos C11, C18-C27 -> years/*.json -> kal60.json -> data/kalendar60.js), js/mrank60.js (engine, R. = M65
   Rubricae generales O.P. numbers), app.js hooks (cal60(), prescribed60, rubrics60, preface60, drawCal60Notes), Options ->

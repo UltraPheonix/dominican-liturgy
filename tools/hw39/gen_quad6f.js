@@ -17,7 +17,7 @@
 const fs = require('fs'), path = require('path'), cp = require('child_process');
 const SITE = path.resolve(__dirname, '..', '..'), HW = __dirname;
 globalThis.window = globalThis; globalThis.self = globalThis;
-require(path.join(SITE, 'js/psalm.js')); require(path.join(SITE, 'js/mtones.js'));
+require(path.join(SITE, 'js/psalm.js')); require(path.join(SITE, 'js/mtones.js')); require('./tonepunct.js');   // keep the Missal's ' :' under the notes (Holy Week QC)
 const T = globalThis.OPMassTones;
 
 const args = process.argv.slice(2), opt = k => args.some(a => a === '--' + k || a.startsWith('--' + k + '='));
@@ -78,7 +78,9 @@ SOLEMN.forEach(([find, m, tri, bid, pt]) => {
 });
 ITEMS.push(
   {n: 22, file: 'Quad6f_c.src', find: '^RESPICE, quǽsumus Dómine', kind: 'oration', name: 'Oratio Réspice (after Super ómnia)', m: 177, tri: 205,
-   tone: TONE_II, o: {tone: 'mass', oremus: false, amen: false, final: 'flex'}, q: 'Q2',
+   // Joseph's ruling (RULINGS.md, Chant, Good Friday): "Respice goes in the Hours tone (Proc. pp. 407-408), ending on
+   // the flex as the Triduum prints it" (W-B4 Q2; applied in the Holy Week QC, 2 Dec 2026)
+   tone: TONE_III, o: {tone: 'hours', oremus: false, amen: false, final: 'flex'}, q: 'Q2',
    rub: '"Antiphona finita ... dicat sequentem Orationem, sine Dóminus vobíscum et sine Orémus, Fratribus super formas prostratis" (Missal p. 177); Triduum p. 205 adds "sicut dicitur ad horas hujus diei" and ends it with the flex sign',
    pt: 'Réspice, quǽsumus Dómine, super hanc famíliam tuam ‡ pro qua Dóminus noster Jesus Christus non dubitávit mánibus tradi nocéntium : et Crucis subíre torméntum ‡'},
   {n: 23, file: 'Quad6f_d.src', find: '^LIBERA nos, quǽsumus', kind: 'oration', name: 'Oratio Líbera nos', m: '178-179', tri: 209,

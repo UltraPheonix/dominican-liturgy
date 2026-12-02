@@ -26,7 +26,7 @@ const fs = require('fs'), path = require('path');
 const SITE = path.resolve(__dirname, '..', '..');
 globalThis.window = globalThis;
 require(path.join(SITE, 'js/psalm.js'));
-require(path.join(SITE, 'js/mtones.js'));
+require(path.join(SITE, 'js/mtones.js')); require('./tonepunct.js');   // keep the Missal's ' :' under the notes (Holy Week QC)
 const T = globalThis.OPMassTones;
 
 const PROC = 'Processionarium O.P. (1913)';

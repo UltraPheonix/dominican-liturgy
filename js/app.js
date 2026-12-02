@@ -803,6 +803,9 @@
     var f = diffDays(d, easter(d.getFullYear())), md = (d.getMonth() + 1) * 100 + d.getDate(), r = mr().day(d);
     if (key === 'S1112') return 'Dominico';                                          // R. 459: Omnium Sanctorum O.P.
     if (key === 'C79s' || /in Sabbato/.test(m.title || '')) return (md >= 1225 || md <= 202) ? 'Nativitate' : 'B. Maria Virgine';   // R. 446 a, 456
+    // M65 R. 452 (491), p. xxi: "Præfatio de Ss.mo Corde Iesu dicitur in Missis festivis et votivis de Ss.mo Corde Iesu"
+    // (1960: the votive Mass of the Sacred Heart takes that Preface all year, not the 1939 Nativity/Cross of M39 p. 45*)
+    if (key === 'C44cor') return 'Corde Iesu';
     var mp = PREF39.hasOwnProperty(key) && !/^(Pasc2w)$/.test(key) ? PREF39[key] : m.pref;
     if (key === 'SCJ') return 'Corde Iesu';
     if (key === 'ChristusRex') return 'D. N. Iesu Christo';
@@ -1249,6 +1252,9 @@
     if (key === 'Quad6f' || !window.PREFACES) return null;
     if (R.requiem) return 'Defunctorum';
     if (cal60() && d) { var p60 = preface60(key, d); if (p60) return p60; }
+    // the votive Mass of the Sacred Heart, M39 p. 45*: "Præfatio de Nativitate Domini Quia per incarnáti Verbi, (a Septuagesima
+    // ad Vigiliam Pentecostes de Cruce Qui salútem humáni géneris)": Septuagesima = Easter - 63, the Vigil = Easter + 48
+    if (key === 'C44cor' && d) { var fC = diffDays(d, easter(d.getFullYear())); if (fC >= -63 && fC <= 48) return 'Sancta Cruce'; }
     var mp = PREF39X.hasOwnProperty(key) ? PREF39X[key] : PREF39.hasOwnProperty(key) ? PREF39[key] : m.pref;
     if (mp && PREFACES[mp]) return mp;
     if (key === 'SCJ') return 'Corde Iesu';
@@ -1639,9 +1645,12 @@
   function buildJump(main) {
     var nav = $('#jump'); if (!nav) return;
     nav.innerHTML = ''; if (jumpObs) jumpObs.disconnect();
-    var secs = [];
+    var secs = [], hwLast = null;
     Array.prototype.forEach.call(main.children, function (sec, n) {
       var p = sec.getAttribute && sec.getAttribute('data-part');
+      // Holy Week: a section continued after an Ordinary part (no head of its own) marks its own section's link,
+      // not the Kyrie or Credo before it (Holy Week QC, 2 Dec 2026)
+      if (p === 'hw' && sec.classList.contains('hw-cont') && hwLast) { sec.setAttribute('data-jump', hwLast); secs.push(sec); return; }
       if (!p || !JUMP[p] || sec.classList.contains('o-extra')) return;
       var h = sec.querySelector('.part-head h2, h3');
       var t = h ? (h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.nodeValue : h.textContent) : '';
@@ -1650,6 +1659,7 @@
       if (!t) return;
       if (p === 'pf') t = 'Praefatio';
       sec.id = sec.id || 'p-' + n;
+      if (p === 'hw') hwLast = sec.id;
       secs.push(sec);
       nav.appendChild(el('a', {href: '#' + sec.id, 'data-for': sec.id, text: t, onclick: function (e) {
         e.preventDefault();
@@ -1664,7 +1674,7 @@
     jumpObs = new IntersectionObserver(function (ents) {
       ents.forEach(function (e) {
         if (!e.isIntersecting) return;
-        var a = nav.querySelector('a[data-for="' + e.target.id + '"]');
+        var a = nav.querySelector('a[data-for="' + (e.target.getAttribute('data-jump') || e.target.id) + '"]');
         if (!a) return;
         Array.prototype.forEach.call(nav.querySelectorAll('a.on'), function (x) { x.classList.remove('on'); });
         a.classList.add('on');
@@ -1676,6 +1686,14 @@
   }
 
   var ordIdUsed = false;
+  // the processions the Processions page carries for a day of Mass (both calendars)
+  function procOf(key, d) {
+    if (key === 'S0202') return {id: 'purificatio', en: 'Before Mass', what: 'the blessing of candles and the procession', pp: '66–72'};
+    if (key === 'Asc') return {id: 'ascensio', en: 'After Terce', what: 'the procession', pp: '46–51'};
+    var f = d ? diffDays(d, easter(d.getFullYear())) : null;
+    if (f !== null && f >= 36 && f <= 38) return {id: 'rogationes', en: 'Rogation day, before Mass', what: 'the procession and the Litany', pp: '124–130'};
+    return null;
+  }
   function drawMass() {
     if (BOOKP) return;
     var m = D.masses[state.key], main = $('#mass'), mhead = $('#mhead') || main;
@@ -1722,6 +1740,13 @@
     ]), main.firstChild);
     var R = rubricsOf(state.key, state.date);
     mhead.appendChild(el('p', {class: 'rubric-line', text: rubricLine(R)}));
+    // days with a procession before Mass: a link to the Processions page; the Asperges itself stays on this page
+    // (Joseph, 2 Dec 2026). Processionarium O.P.: Purification pp. 66-72; Ascension "finíta Tértia" pp. 46-51; "Feria II in
+    // Rogationibus et duabus Feriis proxime subsequentibus" pp. 124-126.
+    var proc = procOf(state.key, state.date);
+    if (proc) mhead.appendChild(el('p', {class: 'o-hint proc-link hide-print'}, [
+      el('span', {text: proc.en + ': '}),
+      el('a', {href: 'processions.html#' + proc.id, text: proc.what + ' (Processionarium, pp. ' + proc.pp + ') ›'})]));
     // 1939: the votive form "per annum" of this Mass (VPA)
     if (vpaOf(state.key)) {
       var vsel = el('select', {'aria-label': 'Form of this Mass'});
@@ -1844,6 +1869,22 @@
     Quad6: {lastGospel: 'Matthæus 21: 1-9'},   // "Si Missa privata legitur, in fine dicatur Evangelium Cum appropinquásset Jesus" (p. 146)
     Quad6s: {alleluiaDismiss: true}            // "Ite missa est, allelúia, allelúia" (p. 190)
   };
+  // 1939, the third Mass of Christmas: "Loco Evangelii In princípio, dícitur: Sequéntia sancti Evangélii secúndum Matthǽum.
+  // c. 2 Cum natus esset Jesus …" (M39 p. 25), with its "Hic genuflectitur :" (the Epiphany Gospel, READINGS33.Epi).
+  // Rubr. gen. XVI.2 (p. 54): "nisi ad tertiam Missam Natalis Domini, loco cujus dicitur Evangelium Cum natus esset Jesus".
+  // At every form of Mass (the rubric names none). The 1960 Missal prints no such rubric (M65 p. 19): In princípio stays.
+  // lines: the "end" section of the Order of Mass (js/booklet.js uses it too, for the congregation booklet)
+  function lastGospel39(lines) {
+    if (state.key !== 'Dec25_3' || cal60() || !window.READINGS33 || !READINGS33.Epi) return lines;
+    var epiG = READINGS33.Epi.filter(function (r) { return r.type === 'Gospel'; })[0];
+    if (!epiG) return lines;
+    return lines.reduce(function (a, l) {
+      if (/^Inítium sancti Evangélii/.test(l.la || '')) a.push({r: 'Loco Evangelii In princípio, dícitur (Missal p. 25): in place of the Gospel In principio is said:'}, {w: 'P', la: 'Sequéntia sancti Evangélii secúndum Matthǽum.', en: 'The continuation of the holy Gospel according to Matthew.'});
+      else if (/^In princípio erat Verbum/.test(l.la || '')) a.push({read: epiG.ref, r33: epiG});
+      else a.push(l);
+      return a;
+    }, []);
+  }
   // the proper Communicantes, Hanc igitur and Qui pridie of the 1939 form (Thursday p. 163, Saturday p. 189), from HW_TEXT's
   // "Infra Canonem": {canon: {incipit: [la, en, cut]}, hide: [the blocks they come from]}
   function hwCanon39() {
@@ -1909,6 +1950,7 @@
         return l;
       });
     }
+    if (k === 'end') lines = lastGospel39(lines);   // Christmas III, M39 p. 25
     if (isSung() && k === 'canon') {
       var n = lines.length;
       if (n > 1 && /^Per ómnia sǽcula sæculórum/.test(lines[n - 2].la || '') && /^Amen/.test(lines[n - 1].la || '')) lines = lines.slice(0, n - 2);
@@ -1942,7 +1984,7 @@
     if (!sec.strip) box.appendChild(el('div', {class: 'part-head'}, [el('h2', {text: sec.la}), el('span', {class: 'incipit', text: sec.en})]));
     lines.forEach(function (l, i) {
       if (l.r) { box.appendChild(rubLine(l)); return; }
-      if (l.read) { box.appendChild(drawReading({type: l.type || 'Gospel', ref: l.read})); return; }
+      if (l.read) { box.appendChild(drawReading(l.r33 ? Object.assign({}, l.r33, {said: true, title: '', title_en: ''}) : {type: l.type || 'Gospel', ref: l.read})); return; }
       if (l.g || l.gabc) {
         if (l.n) box.appendChild(el('p', {class: 'hw-chant-n', text: l.n}));
         box.appendChild(l.gabc ? gabcBox(l.gabc) : chantBox(l.g, l.nd ? {noDrop: true} : undefined));
@@ -2463,7 +2505,8 @@
     }
     if (it.k === 'se' && isSung() && !it.more) {
       // said in a low voice as far as "Deus"; "Per omnia saecula saeculorum" is sung aloud at the beginning of the Preface
-      var sl = it.x[0].replace(/,?\s*per ómnia sǽcula sæculórum\.?\s*$/i, ','), se = it.x[1].replace(/,?\s*world without end\.?\s*$/i, ',');
+      // the printed pointing before "per ómnia" is kept ("Deus: per ómnia" -> "Deus:"; a comma where there is none)
+      var sl = it.x[0].replace(/\s*([,:;]?)\s*per ómnia sǽcula sæculórum\.?\s*$/i, function (m, p) { return p || ','; }), se = it.x[1].replace(/,?\s*world without end\.?\s*$/i, ',');
       box.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: sl}), el('p', {class: 'en-text', lang: 'en'}, [se, enSrc(it.es)]), ]));
       return box;
     }
@@ -2477,7 +2520,7 @@
   var NTH = {2: '2nd', 3: '3rd'};
   function moreText(it, sung) {
     var p = it.p, la = p.la, en = p.en, lc = it.last ? p.lc : '', ec = it.last ? p.ec : '';
-    if (it.k === 'se' && sung && it.last) { lc = lc.replace(/,?\s*per ómnia sǽcula sæculórum\.?\s*$/i, ','); ec = ec.replace(/,?\s*world without end\.?\s*$/i, ','); }
+    if (it.k === 'se' && sung && it.last) { lc = lc.replace(/\s*([,:;]?)\s*per ómnia sǽcula sæculórum\.?\s*$/i, function (m, p) { return p || ','; }); ec = ec.replace(/,?\s*world without end\.?\s*$/i, ','); }   // as above: no "Deus:,"
     if (lc) { la = la.replace(/[\s.]+$/, '') + ' ' + lc; en = en.replace(/[\s.;:,]+$/, '') + (p.cont ? ', ' : '; ') + ec.charAt(0).toLowerCase() + ec.slice(1); }
     else { la = la.replace(/[\s:;,]+$/, '') + (/[.!?]$/.test(la.trim()) ? '' : '.'); en = en.replace(/[\s:;,.]+$/, '') + '.'; }
     return {la: la, en: en, label: (NTH[it.extra] || it.extra + 'th') + ' prayer · ' + p.title};
@@ -2556,10 +2599,20 @@
   }
   function hwBlocks(blocks, into) {
     blocks.forEach(function (b) {
-      if (b.t === 'C' || b.t === 'G') { var ch = hwChant(b); if (ch) into.appendChild(ch); return; }
+      if (b.t === 'C' || b.t === 'G') { var ch = hwChant(b); if (ch) { if (b.pp) ch.classList.add('hw-pp-chant'); into.appendChild(ch); } return; }
       if (b.t === 'F') {
         var inner = el('div', {class: 'hw-fold-body'});
         hwBlocks(b.blocks, inner);
+        // the Passion (blocks marked pp by tools/hw39/build.py): the chant carries the Latin, so the Missal's Latin text
+        // is shown only on request, once for the whole Passion
+        if (b.blocks.some(function (x) { return x.pp; })) {
+          var laBtn = el('button', {type: 'button', class: 'hw-la-btn hide-print', text: 'Show the Latin text of the Missal'});
+          laBtn.addEventListener('click', function () {
+            var on = inner.classList.toggle('hw-la-on');
+            laBtn.textContent = on ? 'Hide the Latin text of the Missal' : 'Show the Latin text of the Missal';
+          });
+          inner.insertBefore(laBtn, inner.firstChild);
+        }
         into.appendChild(el('details', {class: 'hw-fold'}, [el('summary', null, [el('span', {class: 'la', text: b.la}), el('span', {class: 'en-text', text: b.en})]), inner]));
         return;
       }
@@ -2569,7 +2622,14 @@
         into.appendChild(el('div', {class: 'r-cols o-line hw-l'}, [el('p', {class: 'la', lang: 'la'}, lab(b.la)), el('p', {class: 'en-text', lang: 'en'}, lab(b.en || ''))]));
         return;
       }
-      into.appendChild(el('div', {class: 'r-cols o-line ' + cls}, [
+      if (b.pp === 'title') {   // the Passion's title line, sung just above: only its chapters, as the Missal prints them
+        var ref = function (s) { var m = (s || '').match(/\{([^}]*)\}\s*$/); return m ? m[1] : ''; };
+        into.appendChild(el('div', {class: 'r-cols o-line hw-t hw-pp hw-pp-title'}, [
+          el('p', {class: 'la', lang: 'la'}, hwInline(b.la, false)),
+          el('p', {class: 'hw-pp-ref', text: [ref(b.la), ref(b.en)].filter(Boolean).join(' · ')})]));
+        return;
+      }
+      into.appendChild(el('div', {class: 'r-cols o-line ' + cls + (b.pp ? ' hw-pp' : '')}, [
         el('p', {class: 'la', lang: 'la'}, hwInline(b.la, R)),
         el('p', {class: 'en-text', lang: 'en'}, hwInline(b.en || '', R))]));
     });
@@ -2742,7 +2802,7 @@
       el('h3', null, [READ_LA[r.type], el('span', {class: 'ref', text: r.ref}), r.roman ? el('span', {class: 'badge warn', title: 'Reference from the Roman Missal (jgabc); not read from the Dominican Missal', text: 'Roman ref.'}) : null]),
       el('div', {class: 'r-cols'}, [la, en])]);
     var psTitle = function (t) { return r.type === 'Psalmus' ? t.replace(/^(Ipsi David[^.]*|Canticum graduum|Psalmus David[^.]*|A Psalm for David[^.]*|A gradual canticle|A psalm of David[^.]*)\.\s*/i, '') : t; };
-    if (r.la && isSung() && window.OPMassTones && /^(Lesson|Epistle|Gospel)$/.test(r.type) && !r.passion) {
+    if (r.la && isSung() && window.OPMassTones && /^(Lesson|Epistle|Gospel)$/.test(r.type) && !r.passion && !r.said) {   // said: a last Gospel, read, not sung
       var gos = r.type === 'Gospel', tr = toneReading(rubOut(r.la), r, pro), tg = tr && tr[0], rg = tr && tr[1];
       if (rg) {
         box.querySelector('.r-cols').remove();
@@ -3215,7 +3275,7 @@
   }
   // the Order of Mass section k as the Mass page shows it today (mode, conditions, Requiem, proper Canon, sung lines), unrendered
   function ordoLinesOf(k, it) { var x = {}; Object.keys(it || {}).forEach(function (n) { x[n] = it[n]; }); x.linesOnly = true; return drawOrdo(k, rubricsOf(state.key, state.date), x); }
-  window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal};
+  window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, lastGospel39: lastGospel39,rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal};
 
   window.OPNamesDate = function () { return state.date || null; };   // the Pope's name by the date of the Mass (js/names.js)
   // a link that names the calendar sets it (and it is then remembered, as a choice made on the page would be)

@@ -478,7 +478,9 @@ function sing(text, voice, cad, opts) {
   if (voice === 'S') return turba(text, cad);
   throw new Error('voice C | X | S');
 }
-const SIGN = {C: '<sp>C</sp>', X: '<sp>+</sp>', S: '<sp>S</sp>', L: ''};
+// the voice letters as the Missal prints them, in red on the page (C, ✠, S); <sp>+</sp> drew a dagger, so the cross is
+// written as the character itself
+const SIGN = {C: '<sp>C</sp>', X: '✠', S: '<sp>S</sp>', L: ''};
 // members: [{r: member result, bar: ',' | ';' | ':' | '::' (default ':'), sign: true to print the voice letter}]
 function score(members, header) {
   header = header || {};

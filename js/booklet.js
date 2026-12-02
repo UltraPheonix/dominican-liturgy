@@ -309,7 +309,9 @@
         if (it.k === 'gl') rubric('The celebrant intones Glória in excélsis Deo, the choir continues at Et in terra pax.');
         if (it.k === 'cr') { art('init_prophet', {size: 'small'}); rubric('The celebrant intones Credo in unum Deum, the choir continues at Patrem omnipoténtem.'); }
         if (it.k === 'sa') art('sano_virgin_arch');
-        if (it.k === 'it') rubric(R.dismiss === 'ben' ? 'The deacon sings Benedicámus Dómino, the choir answers Deo grátias.' : R.dismiss === 'req' ? 'The deacon sings Requiéscant in pace, the choir answers Amen.' : 'The deacon sings Ite, missa est, the choir answers Deo grátias.');
+        // the deacon at a Solemn Mass, the priest at a Sung Mass (M39 pp. 39, 44; M65 n. 478: see the priest's book below)
+        if (it.k === 'it') { var dk = S.ordo === 'sung' ? 'The priest' : S.ordo ? 'The deacon' : 'The deacon (at a Sung Mass, the priest)';
+          rubric(R.dismiss === 'ben' ? dk + ' sings Benedicámus Dómino, the choir answers Deo grátias.' : R.dismiss === 'req' ? dk + ' sings Requiéscant in pace, the choir answers Amen.' : dk + ' sings Ite, missa est, the choir answers Deo grátias.'); }
         chant(oid, {part: null, noDrop: false, fix: it.k === 'it' && A.dismissGabc ? function (b) { return A.dismissGabc(b, R.dismiss === 'ben'); } : null});
         return;
       }
@@ -359,6 +361,7 @@
     lines = (lines || []).filter(function (l) { return (!l.m || l.m.indexOf(md) >= 0) && holds(l['if']); });
     if (R.requiem && k === 'communion') lines = lines.filter(function (l) { return !/^Pax tibi/.test(l.la || ''); });
     if (R.requiem && k === 'end') lines = lines.filter(function (l) { return !/^(Benedíctio Dei omnipoténtis|Amen\.$)/.test(l.la || ''); });
+    if (k === 'end' && A.lastGospel39) lines = A.lastGospel39(lines);   // Christmas III, 1939: the Epiphany Gospel (M39 p. 25)
     return {la: sec.la, en: sec.en, lines: lines};
   }
   var WHO = {P: 'S.', S: 'M.', D: 'D.', C: ''};
@@ -383,6 +386,8 @@
       var ev = EVANGELIST();
       s.lines.forEach(function (l) {
         if (l.r) { rubric(l.r, {left: true}); return; }
+        // a last Gospel given in full (l.r33: Christmas III, M39 p. 25), else only its reference
+        if (l.read && l.r33) { para(A.rubPlain(l.r33.la), {cls: 'pr'}); return; }
         if (l.read) { rubric('The Gospel: ' + shortRef(l.read) + '.', {left: true}); return; }
         if (l.g) { chant(l.g, SM); return; }
         if (l.gabc) { gabcInline(l.gabc, SM); return; }
@@ -446,7 +451,7 @@
           rubric('Quotidie in Quadragesima: after Orémus the deacon, kneeling, sings Flectámus génua, and rising, Leváte.', {left: true});
           if (sung) chant('op-m39-flectamus', {noDrop: true, glyph: 1 / 19, size: 14}); else para('Orémus. ℣. Flectámus génua. ℟. Leváte.', {cls: 'pr'});
         }
-        if (it.k === 'sp') { heading('Oratio super populum', null); if (sung) chant('op-h-oremus', {noDrop: true, glyph: 1 / 19, size: 14}); else para('Orémus.', {cls: 'pr'}); rubric('The deacon sings:', {left: true}); if (sung) chant('op-m39-humiliate', {noDrop: true, glyph: 1 / 19, size: 14}); else para('℣. Humiliáte cápita vestra Deo.', {cls: 'pr'}); }
+        if (it.k === 'sp') { heading('Oratio super populum', null); if (sung) chant('op-h-oremus', {noDrop: true, glyph: 1 / 19, size: 14}); else para('Orémus.', {cls: 'pr'}); rubric(S.ordo === 'sung' ? 'The priest sings:' : 'The deacon sings:', {left: true}); if (sung) chant('op-m39-humiliate', {noDrop: true, glyph: 1 / 19, size: 14}); else para('℣. Humiliáte cápita vestra Deo.', {cls: 'pr'}); }
         // the Collect, Postcommunion and Prayer over the People sung in the Mass oration tone (js/app.js tonePrayer:
         // Proc. O.P. 1913 pp. 404-406); said at a Low Mass. The Secret is said in a low voice: at a sung Mass as far as
         // "Deus", its "Per ómnia sǽcula sæculórum" being sung at the beginning of the Preface (as on the Mass page)
@@ -485,6 +490,10 @@
           // the dismissal and its tone as chosen for the Mass page (js/app.js ordinaryIds, dismissGabc: Missale O.P. 1939,
           // Appendix pp. 33-34, and the Kyriale of the Graduale O.P.)
           heading(R.requiem ? 'Requiescant in pace' : R.dismiss === 'ben' ? 'Benedicamus Domino' : 'Ite, missa est', ordSub(oid));
+          // who sings it: at a Solemn Mass the deacon (M39, De officio ministrorum n. 30 "Ad Ite Missa est", p. 44); at a Sung
+          // Mass, without sacred ministers, the priest: the celebrant says Ite Missa est / Benedicamus Domino / Requiescant aloud
+          // himself (M39, "De his quae clara voce … dicenda sunt", p. 39) and, in a Missa cantata, "tenetur partes ministris
+          // sacris proprias cantu proferre" (M65, Rubricae generales n. 478 (514), p. xxiii); Joseph's ruling, 2 Dec.
           rubric(S.ordo === 'sung' ? 'The priest sings:' : 'The deacon sings (at a Sung Mass, the priest):', {left: true});
           chant(oid, {noDrop: true, glyph: 1 / 19, size: 14, fix: function (b) { return A.dismissGabc ? A.dismissGabc(b, R.dismiss === 'ben') : b; }});
         }
@@ -627,7 +636,7 @@
       var s = ordoLines(k); if (!s) return;
       s.lines.forEach(function (l) {
         if (l.r) { rubric(l.r); return; }
-        if (l.read) return;
+        if (l.read) { if (l.r33) pair(A.rubPlain(l.r33.la), A.rubPlain(l.r33.en || '')); return; }   // Christmas III, M39 p. 25
         pair(l.la, l.en, {mk: lineMark(l), mkEn: lineMark(l, true)});
       });
       return s;

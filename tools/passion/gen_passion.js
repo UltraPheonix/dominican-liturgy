@@ -42,12 +42,20 @@ function cleanWords(t) {
     .replace(/\s+([:;?.!,])/g, '$1').split(/\s+/).filter(Boolean);
 }
 let words = [];
+// the gabc files: one per paragraph (NN); the Missal's rubric "Hic pausatur aliquantulum, et genuflectitur." cuts its
+// paragraph in two (NN and NN-b), so that the page can print the rubric in red at its place, between the two chants
+const vids = [];
+const RUBRIC = /\{?Hic pausatur aliquantulum, et genuflectitur\.\}?/;
 paras.forEach((p, k) => {
-  if (k) words.push('¶');
-  cleanWords(p).forEach(w => {
-    // the large initial of the Lamentation-tone ending (an all-capital first word after the first paragraph)
-    if (k && /^[A-ZÆ]{2,}$/.test(w) && !words.includes('§')) words.push('§');
-    words.push(/^[A-ZÆ]{2,}$/.test(w) ? w[0] + w.slice(1).toLowerCase() : w);
+  const nn = 'op-passio-' + CODE[name] + '-' + String(k + 1).padStart(2, '0');
+  p.split(RUBRIC).forEach((piece, j) => {
+    if (k || j) words.push('¶');
+    vids.push(j ? nn + '-b' : nn);
+    cleanWords(piece).forEach(w => {
+      // the large initial of the Lamentation-tone ending (an all-capital first word after the first paragraph)
+      if (k && /^[A-ZÆ]{2,}$/.test(w) && !words.includes('§')) words.push('§');
+      words.push(/^[A-ZÆ]{2,}$/.test(w) ? w[0] + w.slice(1).toLowerCase() : w);
+    });
   });
 });
 if (/^[A-ZÆ]/.test(words[0])) words[0] = words[0][0] + words[0].slice(1).toLowerCase();
@@ -109,7 +117,7 @@ function divide(m, min, resplit) {
   return [].concat(divide(A, resplit, resplit), divide(B, resplit, resplit));
 }
 
-const out = paras.map(() => []), errors = [], spans = [];
+const out = vids.map(() => []), errors = [], spans = [];
 let para = 0;
 const lamPrinted = name === 'passio';
 turnList.forEach((turn, ti) => {
@@ -211,19 +219,32 @@ if (showSpans) spans.filter(s => s[1] >= 20).sort((a, b) => b[1] - a[1]).forEach
 let n = 0;
 out.forEach((list, k) => {
   if (!list.length) return;
-  const id = 'op-passio-' + CODE[name] + '-' + String(k + 1).padStart(2, '0');
+  const id = vids[k];
   const adapted = list.some(m => m.r.adapted);
-  const g = T.score(list, {name: 'Passio secundum ' + TITLE[name] + ', ' + (k + 1),
+  const g = T.score(list, {name: 'Passio secundum ' + TITLE[name] + ', ' + id.replace(/^op-passio-[a-z]+-/, ''), 'initial-style': '0',
     commentary: adapted ? 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440; the ending in the Lamentation tone of p. 440 ADAPTED to these words (tools/passion/gen_passion.js)'
       : 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440 (tools/passion/gen_passion.js)'});
   if (write) fs.writeFileSync(path.join(process.env.PASSION_OUT || path.join(ROOT, 'gabc'), id + '.gabc'), g);
   if (list.some(m => m.alt)) {
-    const gv = T.score(list.map(m => m.alt ? Object.assign({}, m, {r: m.alt}) : m), {name: 'Passio secundum ' + TITLE[name] + ', ' + (k + 1) + ' (Vel)',
+    const gv = T.score(list.map(m => m.alt ? Object.assign({}, m, {r: m.alt}) : m), {name: 'Passio secundum ' + TITLE[name] + ', ' + id.replace(/^op-passio-[a-z]+-/, '') + ' (Vel)', 'initial-style': '0',
       commentary: 'the same paragraph with the second printed form ("Vel", Processionarium O.P. 1913, p. 438) of Eli / Deus meus (Joseph, Q12)'});
     if (write) fs.writeFileSync(path.join(process.env.PASSION_OUT || path.join(ROOT, 'gabc'), id + '-vel.gabc'), gv);
     console.log('  Vel form: ' + id + '-vel');
   }
   n++;
 });
+// the title, sung by the Chronista (Proc. pp. 435-436 print it: "Pas-si-o Dó-mi-ni nos-tri Je(g)-su(f) Chrí(h)-sti(h)" with
+// the mediation, "Se-cún-dum(e) Mat(gxf)-thǽ(gf)-um(ed)" with the final), for the Passions that have a title: the Missal
+// (p. 141) has the deacon pronounce "Pássio Dómini" absolutely, without Dóminus vobíscum or Glória tibi; on Good Friday
+// the Passion "dicitur sine ullo prorsus titulo" (p. 141, p. 168), so St John has none
+const EVANG = {passio: 'Matthǽum', marcus: 'Marcum', lucas: 'Lucam'};
+if (EVANG[name]) {
+  const id = 'op-passio-' + CODE[name] + '-00';
+  const g = T.score([{r: T.chronista('Pássio Dómini nostri Jesu Christi', 'med'), bar: ';'},
+    {r: T.chronista('secúndum ' + EVANG[name] + '.', 'final'), bar: '::'}],
+    {name: 'Passio secundum ' + TITLE[name] + ', titulus', 'initial-style': '1',
+     commentary: 'the title in the Chronista tone, as printed in the Processionarium O.P. 1913, pp. 435-436 (tools/passion/gen_passion.js)'});
+  if (write) fs.writeFileSync(path.join(process.env.PASSION_OUT || path.join(ROOT, 'gabc'), id + '.gabc'), g);
+}
 const empty = out.map((l, k) => l.length ? null : k + 1).filter(Boolean);
 console.log(name + ': ' + paras.length + ' paragraphs, ' + n + ' set' + (write ? ' and written' : '') + ', ' + errors.length + ' parts not set' + (empty.length ? ', EMPTY paragraphs: ' + empty.join(' ') : ''));

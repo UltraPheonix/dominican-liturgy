@@ -154,5 +154,162 @@
   "new": "Brethren: Christ became for us obedient unto death, even to the death of the cross. For which cause God also hath exalted him, and hath given him a name which is above all names: ⟦Here all kneel.⟧ That in the name of Jesus every knee should bow, of those that are in heaven, on earth, and under the earth: And that every tongue should confess that the Lord Jesus Christ is in the glory of God the Father.",
   "src": "DM 1959 p. 1240 (Mass of the Holy Cross) \"(Here all kneel.)\"",
   "why": "English of the rubric as the St Dominic Missal 1959 prints it, placed as the Latin's"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0212",
+   "name_en"
+  ],
+  "old": "Seven Holy Founders of",
+  "new": "Seven Holy Founders of the Servite Order",
+  "src": "the Mass's own Latin title in masses.js (12 Feb. — Ss. Septem Fundatorum O.S.M.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0325",
+   "name_en"
+  ],
+  "old": "The Annunciation of the",
+  "new": "The Annunciation of the BVM",
+  "src": "the Mass's own Latin title in masses.js (25 Mart. — ANNUNTIATIO B. MARIÆ VIRG.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0508",
+   "name_en"
+  ],
+  "old": "BVM, Mediatrix of all",
+  "new": "BVM, Mediatrix of all Graces",
+  "src": "the Mass's own Latin title in masses.js (31 Maii — B. Mariæ Virg. omnium gratiarum Mediatricis)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0910",
+   "name_en"
+  ],
+  "old": "Bl. Alphonsus Navarrete and",
+  "new": "Bl. Alphonsus Navarrete and Companions, OP, Martyrs in Japan",
+  "src": "the Mass's own Latin title in masses.js (10 Sept. — BB. Alphonsi Navarrete et Soc., O.P., Martyrum in Iaponia)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0921",
+   "name_en"
+  ],
+  "old": "St. Matthew, Apostle and",
+  "new": "St. Matthew, Apostle and Evangelist",
+  "src": "the Mass's own Latin title in masses.js (21 Sept. — S. Matthæi, Apostoli et Evangelistæ)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S1112",
+   "name_en"
+  ],
+  "old": "Feast of All Dominican",
+  "new": "Feast of All Dominican Saints",
+  "src": "the Mass's own Latin title in masses.js (12 Nov. — FestivitaS Omnium Sanctorum O.P.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S1208",
+   "name_en"
+  ],
+  "old": "Immaculate Conception of",
+  "new": "Immaculate Conception of the BVM",
+  "src": "the Mass's own Latin title in masses.js (8 Dec. — CONCEPTIO IMMACULATA B. MARIÆ VIRG.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0727",
+   "name_en"
+  ],
+  "old": "Bl. Joseph and Melchior, OP, - Insert available in back of Ordo",
+  "new": "Bl. Joseph and Melchior, OP, and Companions, Martyrs",
+  "src": "the Mass's own Latin title in masses.js (27 Iul. — B. Iosephi, Melchioris E., O.P. et soc., Mm.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0829",
+   "name_en"
+  ],
+  "old": "Beheading of the St. John",
+  "new": "Beheading of St. John the Baptist",
+  "src": "the Mass's own Latin title in masses.js (29 Aug. — Decollatio S. Ioannis Bapt.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0919",
+   "name_en"
+  ],
+  "old": "St. Januarius and Co",
+  "new": "St. Januarius and Companions",
+  "src": "the Mass's own Latin title in masses.js (19 Sept. — S. Ianuarii, E., et soc., Mm.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0603",
+   "name_en"
+  ],
+  "old": "SS. Peter Sanz and Co., OP",
+  "new": "SS. Peter Sanz and Companions, OP",
+  "src": "the Mass's own Latin title in masses.js (3 Iun. — Ss. Petri Sanz, E., et Soc., Mm. O.P., Mm.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0429",
+   "name_en"
+  ],
+  "old": "St. Peter Martyr, O.P",
+  "new": "St. Peter Martyr, OP",
+  "src": "the Mass's own Latin title in masses.js (29 Apr. — S. Petri Martyris, O.P. M. II Cl.)",
+  "why": "English name cut off or with an Ordo note/abbreviation ('of', 'and', 'Co', '- Insert available in back of Ordo'); completed from the Latin title"
+ },
+ {
+  "file": "data/addiv.js",
+  "path": [
+   "sets",
+   "d15",
+   "pc",
+   "la"
+  ],
+  "old": "Divína libántes mystéria, quǽsumus Dómine, ut hæc salutária sacraménta illis profíciant ad prosperitátem et pacem; pro quorum quarúmque dilectióne hæc tuæ obtúlimus maiestáti. Per Dóminum.",
+  "new": "Divína libántes mystéria, quǽsumus Dómine, ut hæc salutária sacraménta illis profíciant ad prosperitátem et pacem; pro quorum quarúmque dilectióne hæc tuæ obtúlimus maiestáti.",
+  "src": "M39 pp. 104*-105* (pdf 420)",
+  "why": "the printed 'Per Dóminum.' is the conclusion that 'lc' already gives in full: with both, the conclusion was said and sung twice. The text keeps the printed full stop 'majestáti.' (C0 entry)"
  }
 ]
