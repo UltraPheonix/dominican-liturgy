@@ -438,3 +438,8 @@ Pushed in one batch (see git log). Rulings of 2 Dec are in RULINGS.md. Open work
   and Pentecost (Joseph's chant source); the true 1965 Holy Week (only the 1959 form is offered).
 - iPhone overlap: fixed (exsurge hidden ℣. copy at MAX_SAFE_INTEGER broke the fit; js/app.js renderInto + js/chant.js).
 - STANDING RULE (2 Dec 16:31): every feature must work in both calendars; first job next session: the three items in RULINGS.md "Both calendars, same features".
+- 2 Dec 16:48: St Luke's Passion is on the Holy Wednesday page: tools/passion/gen_passion.js lucas --write makes
+  gabc/op-passio-lc-01..25 (one per paragraph of lucas_parts.txt); build.py puts each above its text. The last section
+  (the burial, "Et ecce vir") is in the Lamentation tone ADAPTED from p. 440 (rules in gen_passion.js) for Joseph to
+  check. Next: marcus, joannes (same command), passio (Matthew: its printed ending is T.lamentation; Mt 27:63-65 in the
+  normal tones by ruling Q7).
