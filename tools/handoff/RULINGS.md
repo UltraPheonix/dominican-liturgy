@@ -169,3 +169,11 @@
 - Processions, Paschaltide: "Temp. Pasch. additur Allelúia" (p. 396): the Alleluia goes on **both** the versicle and the response.
 - Candlemas on a Sunday: the Sunday Asperges (p. 66) stays on the Mass page only. On every day with a procession, the Mass page links to the Processions page.
 - Pushes: hold everything until Joseph says "push".
+- Passions: the new layout is right: the chant with the English under each paragraph, the Missal's Latin behind one button per Passion.
+- Kyriale (Graduale 1928): Kyrie XII (p. 152*) is the **default** on the Sundays of Advent and Lent (p. 123*).
+- Masses XIII, IX and X are offered as alternatives in Options (pp. 129*, 140*).
+- Mass IV (Paschaltide) prints no Sanctus/Agnus (pp. 129*-130*): take them from the Mass the **day's rank** gives.
+- p. 160*: Options may mix Ordinary chants from other Masses freely, **except on ferias**.
+- C44cor (1939 votive Sacred Heart) is offered in the 1960 calendar too, with the Sacred Heart Preface (M65 n. 452).
+- The priest sings the Ite at a Sung Mass: keep the citations (M39 p. 39, p. 44 n. 30; M65 n. 478).
+- 1960 last Gospel: always In principio, unless M65's Order of Mass says otherwise.
