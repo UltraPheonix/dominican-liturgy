@@ -3,14 +3,15 @@
 //  - Versicles: Regulae, Art. II § IV 3° (p. 395-396), "Subscripto modo dicantur Versiculi ... in Processionibus":
 //    recitation on the tenor (F clef 3rd line: h), the syllables after the last accent fall a third (f), as in
 //    "sacrá(h)ta(f)", "tu(h)os(f)"; with a closing alleluia (p. 396, "Dícite in natiónibus, allelúia") the words
-//    before it stay on the tenor, a half bar, then al-le-lú(h) ia(f).
+//    before it stay on the tenor, the short stroke printed there (divisio minima), then al-le-lú(h) ia(f).
 //  - Prayers: Art. III § III (pp. 407-408) "Modus cantandi Orationes ad Horas, et quotiescumque aliquae aliae
 //    Orationes quae non sunt de corpore Officii et Missae cantandae fuerint": Orémus h h f; body on the tenor h;
 //    at the flexa (‡ in the book) the syllables after the last accent fall to f (tristí(h)ti(f)a(f));
 //    at the metrum (: in the book) the two syllables before the last accent (three when the third belongs to a
 //    dactyl, p. 405 2°) go to g, the last of them to f, the accent and what follows back on h
 //    (salú(h)te(g) gau(f)dé(h)re(h); pér(h)fru(g)i(g) læ(f)tí(h)ti(h)a(h)); conclusion with its flexa
-//    (nos(h)trum(f), sæculó(h)rum(f)); ℟. A(g)men(h) (p. 401 VII 2°, p. 408).
+//    (nos(h)trum(f), sæculó(h)rum(f)); ℟. A(g)men(h) (p. 401 VII 2°, p. 408). Bars as the printed examples: a full bar
+//    after the flexa and after the metrum (pp. 406-408: tristí-ti-a ; | Fí-li-um tu-um ‡ | De-us : |), a double bar at the end.
 const fs = require('fs');
 global.window = {};
 const P = require('/home/claude/dominican-liturgy/js/psalm.js');
@@ -43,14 +44,14 @@ const OREMUS = 'O(h)ré(h)mus.(f) (::)';
 function vr(t) {
   inData(TEXTS.some(x => x.includes(t)) ? t : t.replace(/, allelúia\.$/, '.'));
   const m = /^(.*),\s*(allelúia\.?)$/.exec(t);
-  if (m) return recto(m[1] + ',') + ' (;) ' + flex(m[2]) + ' (::)';
+  if (m) return recto(m[1] + ',') + ' (,) ' + flex(m[2]) + ' (::)';   // the short stroke printed before alleluia, p. 396
   return flex(t) + ' (::)';
 }
 // prayer: list of [text, 'f'|'m'|'c'] ; f = flexa (;), m = metrum (:), c = conclusion (flexa, ::)
 function prayer(parts, oremus = true) {
   let g = '(f3) ' + (oremus ? OREMUS + ' ' : '');
   parts.forEach(([t, k]) => {
-    if (k === 'f') g += flex(t) + ' (;) ';
+    if (k === 'f') g += flex(t) + ' (:) ';   // full bar after the flexa, as printed on p. 406 (tristítia) and p. 408 (Fílium tuum)
     else if (k === 'm') g += metrum(t) + ' (:) ';
     else g += flex(t) + ' (::) ';
   });
@@ -62,8 +63,8 @@ function check(name, parts, full) {
   if (joined !== full) { console.error('TEXT MISMATCH', name); process.exit(1); }
   inData(joined);
 }
-const VTONE = 'Versicle: Art. II § IV 3° (pp. 395-396: "Subscripto modo dicantur Versiculi ad Memorias et ante Laudes, et in Processionibus, et quotiescumque dicitur V. a Sacerdote"): tenor h, the syllables after the last accent of the versicle (marked with the flexa sign in the text) fall to f, as in the example Dignáre me laudáre te, Virgo sacráta. R. Da mihi virtútem contra hostes tuos; alleluia after a half bar as in the example Dícite in natiónibus, allelúia (p. 396). Proparoxytone endings: both syllables after the accent fall (the flexa as defined in Art. III § I, p. 402: geminatur nota re). F clef on the 3rd line as printed.';
-const OTONE = 'Prayer: Art. III § III, pp. 407-408 ("Modus cantandi Orationes ad Horas, et quotiescumque aliquae aliae Orationes quae non sunt de corpore Officii et Missae cantandae fuerint"), applied after its printed example Concéde nos fámulos tuos (p. 407) and conclusions (p. 408): Orémus h h f; tenor h; at the flexa (the sign after the word in the text of this page) the syllables after the last accent fall to f; at the metrum (colon in the text of this page) the two syllables before the last accent (three if the third ends a dactyl, Art. III § II 2°, p. 405) on g, the last of them on f, the accent and the rest on h; R. Amen g h (p. 401, VII 2°; p. 408). The inflexions fall where this page marks them, not where the site text has its punctuation. F clef on the 3rd line as printed.';
+const VTONE = 'Versicle: Art. II § IV 3° (pp. 395-396: "Subscripto modo dicantur Versiculi ad Memorias et ante Laudes, et in Processionibus, et quotiescumque dicitur V. a Sacerdote"): tenor h, the syllables after the last accent of the versicle (marked with the flexa sign in the text) fall to f, as in the example Dignáre me laudáre te, Virgo sacráta. R. Da mihi virtútem contra hostes tuos; alleluia after the short stroke (divisio minima) printed in the example Dícite in natiónibus, allelúia (p. 396). Proparoxytone endings: both syllables after the accent fall (the flexa as defined in Art. III § I, p. 402: geminatur nota re). F clef on the 3rd line as printed.';
+const OTONE = 'Prayer: Art. III § III, pp. 407-408 ("Modus cantandi Orationes ad Horas, et quotiescumque aliquae aliae Orationes quae non sunt de corpore Officii et Missae cantandae fuerint"), applied after its printed example Concéde nos fámulos tuos (p. 407) and conclusions (p. 408): Orémus h h f; tenor h; at the flexa (the sign after the word in the text of this page) the syllables after the last accent fall to f; at the metrum (colon in the text of this page) the two syllables before the last accent (three if the third ends a dactyl, Art. III § II 2°, p. 405) on g, the last of them on f, the accent and the rest on h; R. Amen g h (p. 401, VII 2°; p. 408). Bars as printed in those examples: a full bar after the flexa and after the metrum, a double bar at the end. The inflexions fall where this page marks them, not where the site text has its punctuation. F clef on the 3rd line as printed.';
 function write(file, name, part, pageNote, tone, gabc) {
   const head = `name:${name};\noffice-part:${part};\nmode:;\nbook:Processionarium O.P. (Cormier), 1913, ${pageNote.replace(/;/g, ',')};\n` +
     `commentary:${tone.replace(/;/g, ',')};\ntranscriber:the tone of the Processionarium O.P. 1913 applied to this text for this site (the book prints no melody with this text);\n%%\n`;

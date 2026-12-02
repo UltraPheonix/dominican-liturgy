@@ -2638,7 +2638,9 @@
     };
     // sung: the versicles in the tone "quotiescumque dicitur ℣. a Sacerdote" (Proc. O.P. 1913, pp. 395-396), the prayer
     // (not "de corpore Missae") in the tone of the prayers at the Hours (pp. 407-408): gabc/op-tone-asperges-*
-    if (isSung()) {
+    // the Asperges belongs to the sung principal Mass of Sunday, so its versicles and prayer are always given in their tone
+    // (only a Low Mass chosen on the page shows them as text)
+    if (state.ordo !== 'low') {
       box.appendChild(chantBox(tp ? 'op-tone-asperges-v-tp' : 'op-tone-asperges-v', {noDrop: true}));
       box.appendChild(el('p', {class: 'en-text tone-en', lang: 'en', text: L.slice(0, 4).map(function (l) { return l.en; }).join(' ')}));
       box.appendChild(chantBox('op-tone-asperges-or', {noDrop: true}));

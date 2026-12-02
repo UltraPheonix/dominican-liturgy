@@ -83,7 +83,7 @@ function prayer(src, o) {
   segs.forEach((p, i) => {
     const mark = p.slice(-1), txt = p.replace(/\s*†$/, '').trim();
     const lastSeg = i === segs.length - 1;
-    if (mark === '†') g += flex(txt) + ' (;) ';
+    if (mark === '†') g += flex(txt) + ' (:) ';   // full bar after the flexa, as printed on p. 406 (tristítia) and p. 408 (Fílium tuum)
     else if (mark === ':') g += metrum(txt) + (lastSeg ? ' (:)' : ' (:) ');
     else g += flex(txt) + ' (::) <sp>R/</sp>. A(g)men.(h) (::)';
   });
@@ -93,7 +93,7 @@ function prayer(src, o) {
 // book's flexa sign is written as a full stop; ':' as printed.
 
 const VTONE = 'Versicle: Art. II § IV 3° (pp. 395-396: "Subscripto modo dicantur Versiculi ad Memorias et ante Laudes, et in Processionibus, et quotiescumque dicitur V. a Sacerdote"): tenor h, the syllables after the last accent of the versicle fall to f, as in the printed example Dignáre me laudáre te, Virgo sacráta. R. Da mihi virtútem contra hostes tuos (pp. 395-396). Proparoxytone endings: both syllables after the accent fall (geminatur nota re, p. 402). The fall is where pp. 131-134 print the flexa sign. F clef on the 3rd line as printed.';
-const OTONE = 'Prayer: Art. III § III, pp. 407-408 ("Modus cantandi Orationes ad Horas, et quotiescumque aliquae aliae Orationes quae non sunt de corpore Officii et Missae cantandae fuerint"), applied after its printed example Concéde nos fámulos tuos (p. 407) and conclusions (p. 408): Orémus h h f, tenor h, at the flexa sign of the text the syllables after the last accent fall to f, at the colon (metrum) the two syllables before the last accent (three if they end a dactyl, Art. III § II 2°, p. 405) on g, the last of them on f, the accent and the rest on h, R. Amen g h (p. 401, VII 2°, p. 408). The inflexions fall where the book marks them on pp. 132-134. F clef on the 3rd line as printed.';
+const OTONE = 'Prayer: Art. III § III, pp. 407-408 ("Modus cantandi Orationes ad Horas, et quotiescumque aliquae aliae Orationes quae non sunt de corpore Officii et Missae cantandae fuerint"), applied after its printed example Concéde nos fámulos tuos (p. 407) and conclusions (p. 408): Orémus h h f, tenor h, at the flexa sign of the text the syllables after the last accent fall to f, at the colon (metrum) the two syllables before the last accent (three if they end a dactyl, Art. III § II 2°, p. 405) on g, the last of them on f, the accent and the rest on h, R. Amen g h (p. 401, VII 2°, p. 408). Bars as printed in those examples: a full bar after the flexa and after the metrum, a double bar at the end. The inflexions fall where the book marks them on pp. 132-134. F clef on the 3rd line as printed.';
 const MONONOTE = {
   recto: ' This line ends on a monosyllable and the book prints a colon, not the flexa sign, after it: sung on the tenor throughout without a fall (reading chosen by the site; the tone of p. 395 gives no example of this ending).',
   fall: ' This line ends on a monosyllable and the book prints a colon, not the flexa sign, after it: only the monosyllable falls to f (reading chosen by the site; the tone of p. 395 gives no example of this ending).',

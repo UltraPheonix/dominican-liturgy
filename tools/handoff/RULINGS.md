@@ -10,6 +10,7 @@
 - **Kyriale 1939:** Missa I "In Festis solemnibus" = Totum Duplex I and II class.
 - **1939 funeral bar (VI.3):** the list used is OK. **First-Friday Sacred Heart votive** bars: OK. **Sung votive (V.8):** Gloria as a private votive (IX.2).
 - **1939 Dedication of a House:** the Order's 22 Oct. (Kalendarium p. 20), not the house's own date. **Patrons added after 1939:** count them when a diocese is chosen. **Title of a House's own church:** Totum Duplex I class.
+- **Priest's booklet:** at a sung Mass the booklet says the priest sings the Ite / Benedicamus (cite the Missal's page); staff lines stay gold; the processional chants stay in the Holy Week booklet. **Asperges:** its versicles and prayer always chanted (Joseph: "the asperges is missing its chant after"). **Christmas III last Gospel:** as the Missal says (p. 25: Mt 2).
 - **Detroit St Anne (data 18 Mar.) and Youngstown St Columba:** fix the date and use the Mass / the Common the Ordo cites (else of an Abbot).
 
 ## 2 Dec 2026 (Joseph, by AskUserQuestion)
