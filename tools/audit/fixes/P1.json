@@ -1,0 +1,523 @@
+[
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0903"
+  ],
+  "old": {
+   "title": "3 Sept. — S. Pii X, P. C.",
+   "en": "Sep 3 — S. Pii X, P. C.",
+   "rank": "III",
+   "op": false,
+   "page": "32*",
+   "conf": "dm",
+   "note": "Chants as assigned by the St. Dominic Missal (1959), Common No. 10.",
+   "parts": {
+    "in": [
+     {
+      "id": 5417
+     }
+    ],
+    "co": [
+     {
+      "id": 5854
+     }
+    ],
+    "gr": [
+     {
+      "id": 6727
+     }
+    ],
+    "al": [
+     {
+      "id": 4966
+     }
+    ],
+    "of": [
+     {
+      "id": 7170
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 6463
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "month": 8,
+   "day": 3,
+   "readings": [
+    {
+     "type": "Epistle",
+     "ref": "Ad Hebræos 7: 23-27"
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 15: 5-11"
+    }
+   ],
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": "mass_i_confessor_bishop"
+  },
+  "new": {
+   "title": "3 Sept. — S. Pii X, P. C.",
+   "en": "Sep 3 — St Pius X, Pope and Confessor",
+   "rank": "III",
+   "op": false,
+   "page": "522-523",
+   "conf": "m65",
+   "note": "Missale O.P. (1960), pp. 522-523 (pdf 310): the proper Mass Extuli electum. Its chants are later than the Graduale O.P. (1950): GregoBase has no Dominican melody for the Introit, Responsorium, Alleluia, Tract or Communion (2 Dec. 2026), so the Missal's text is given without notes; the Offertory Venite filii, the same words, is sung to the Graduale O.P. 1950 melody (p. 412), and the Paschal second Alleluias Angelus Domini (p. 214) and Ascendens Christus (p. 240) as printed. The Ordo (2026, 2027; C26 l. 392) cites instead \"M33: 504 S1 (1); M39: 18*\" (the Common Statuit): the Missal's proper Mass is followed (Joseph: \"do what the Missal says\").",
+   "parts": {
+    "in": [
+     {
+      "id": null,
+      "m65": "p. 522",
+      "vtext": "Extuli eléctum de pópulo, óleo sancto meo unxi eum: ut manus mea sit semper cum eo, et bráchium meum confírmet eum. ℣. Grátias Dómini in ætérnum cantábo: per omnes generatiónes annuntiábo fidelitátem tuam ore meo. Glória Patri.",
+      "vnote": "Missale O.P. (1960), p. 522: the Introit (Ps. 88), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "gr": [
+     {
+      "id": null,
+      "m65": "p. 522",
+      "vtext": "Annuntiávi iustítiam in cœtu magno; ecce lábia mea non cohíbui: Dómine, tu nosti. ℣. Iustítiam tuam non abscóndi in corde meo; fidelitátem tuam et auxílium tuum narrávi.",
+      "vnote": "Missale O.P. (1960), p. 522: the Responsorium (Ps. 39), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "al": [
+     {
+      "id": null,
+      "m65": "p. 522",
+      "vtext": "Allelúia, allelúia. ℣. Ps. 22 Paras mihi mensam, inúngis óleo caput meum, calix meus ubérrimus est. Allelúia.",
+      "vnote": "Missale O.P. (1960), p. 522: the Alleluia (Ps. 22), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ],
+    "of": [
+     {
+      "id": 7088,
+      "m65": "p. 523",
+      "note": "Missale O.P. (1960), p. 523: \"Veníte, fílii, audíte me; timórem Dómini docébo vos\" (Ps. 33): the same words as the Offertory of the Graduale O.P. 1950, p. 412."
+     }
+    ],
+    "co": [
+     {
+      "id": null,
+      "m65": "p. 523",
+      "vtext": "Caro mea vere est cibus, et sanguis meus vere est potus. Qui mandúcat meam carnem et bibit meum sánguinem, in me manet et ego in illo.",
+      "vnote": "Missale O.P. (1960), p. 523: the Communion (Ioann. 6), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+     }
+    ]
+   },
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": null,
+       "m65": "p. 522",
+       "vtext": "Sacerdótes eius índuam salúte, et sancti eius exsultántes exsultábunt. ℣. Illic David suscitábo cornu, parábo lucérnam uncto meo. ℣. Inimícos eius índuam confusióne, super ipsum autem fulgébit diadéma meum.",
+       "vnote": "Missale O.P. (1960), p. 522: the Tract (Ps. 131), \"In Missis votivis infra Septuagesimam, omissis Allelúia et versu sequenti, dicitur\", as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": null,
+       "m65": "p. 522",
+       "vtext": "Allelúia, allelúia. ℣. Ps. 22 Paras mihi mensam, inúngis óleo caput meum, calix meus ubérrimus est.",
+       "vnote": "Missale O.P. (1960), p. 522: the first Alleluia of Paschaltide (\"Tempore paschali, omisso ℟., dicitur\"; Ps. 22), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      },
+      {
+       "id": 6824,
+       "m65": "p. 523"
+      }
+     ]
+    },
+    "asc": {
+     "al": [
+      {
+       "id": 5526,
+       "m65": "p. 523"
+      }
+     ]
+    }
+   },
+   "extras": [],
+   "month": 8,
+   "day": 3,
+   "introit": "Extuli electum",
+   "color": "white",
+   "readings": [
+    {
+     "type": "Epistle",
+     "ref": "Ad Thessalonicenses 1 2: 2-8",
+     "m65": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 21: 15-17",
+     "m65": true
+    }
+   ],
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null
+  },
+  "src": "M65 pp. 522-523 (pdf 310)",
+  "why": "St Pius X: the proper Mass of the 1960 Missal (was a DM \"Common No. 10\" shell; the DM 1959 has no Pius X)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0903"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1960), pp. 522-523 (S. Pii X, read on the scan, pdf 310); English: AI translation of the Missal's Latin (the St Dominic Missal 1959 has no Mass of St Pius X)",
+   "or": [
+    "Deus, qui ad tuéndam cathólicam fidem et univérsa in Christo instauránda sanctum Pium, Summum Pontíficem, cælésti sapiéntia et apostólica fortitúdine replevísti: concéde propítius ut, eius institúta et exémpla sectántes; prǽmia consequámur ætérna: Per eúndem Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O God, who, for the defence of the Catholic faith and the restoring of all things in Christ, filled Saint Pius, the Supreme Pontiff, with heavenly wisdom and apostolic fortitude: mercifully grant that, following his teaching and example, we may obtain everlasting rewards: through the same Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Oblatiónibus nostris, quǽsumus, Dómine, benígne suscéptis, da nobis, ut hæc divína mystéria, sancto Pio Summo Pontífice intercedénte, sincéris tractémus obséquiis et fidéli mente sumámus. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Having graciously received our offerings, O Lord, we beseech You, grant us that, through the intercession of Saint Pius, the Supreme Pontiff, we may handle these divine mysteries with sincere reverence and receive them with a faithful mind: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Mensæ cæléstis virtúte refécti, quǽsumus, Dómine Deus noster: ut, interveniénte sancto Pio Summo Pontífice, fortes efficiámur in fide; et in tua simus caritáte concórdes: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Refreshed by the power of the heavenly table, we beseech You, O Lord our God, that, through the intercession of Saint Pius, the Supreme Pontiff, we may be made strong in faith and of one heart in Your charity: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "ai",
+    "se": "ai",
+    "pc": "ai"
+   }
+  },
+  "op": "add",
+  "src": "M65 pp. 522-523 (pdf 310)",
+  "why": "Collect, Secret, Postcommunion as printed"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0903"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Epistle",
+    "ref": "Ad Thessalonicenses 1 2: 2-8",
+    "title": "Léctio Epístolæ beáti Pauli Apóstoli ad Thessalonicénses.",
+    "title_en": "Lesson from the Epistle of blessed Paul the Apostle to the Thessalonians.",
+    "la": "Fratres: Fidúciam habúimus in Deo nostro loqui ad vos Evangélium Dei in multa sollicitúdine. Exhortátio enim nostra non de erróre, neque de immundítia, neque in dolo, sed, sicut probáti sumus a Deo ut crederétur nobis Evangélium: ita lóquimur, non quasi homínibus placéntes, sed Deo, qui probat corda nostra. Neque enim aliquándo fúimus in sermóne adulatiónis, sicut scitis: neque in occasióne avarítiæ, Deus testis est: nec quæréntes ab homínibus glóriam, neque a vobis, neque ab áliis. Cum possémus vobis óneri esse ut Christi Apóstoli: sed facti sumus párvuli in médio vestrum, tamquam si nutrix fóveat fílios suos. Ita desiderántes vos, cúpide volebámus trádere vobis non solum Evangélium Dei, sed étiam ánimas nostras: quóniam caríssimi nobis facti estis.",
+    "en": "Brethren: We had confidence in our God, to speak unto you the gospel of God in much carefulness. For our exhortation was not of error, nor of uncleanness, nor in deceit: But as we were approved by God that the gospel should be committed to us: even so we speak, not as pleasing men, but God, who proveth our hearts. For neither have we used, at any time, the speech of flattery, as you know; nor taken an occasion of covetousness, God is witness: Nor sought we glory of men, neither of you, nor of others. Whereas we might have been burdensome to you, as the apostles of Christ: but we became little ones in the midst of you, as if a nurse should cherish her children: So desirous of you, we would gladly impart unto you not only the gospel of God, but also our own souls: because you were become most dear unto us.",
+    "src": "Missale O.P. (1960), p. 523 (pdf 310); English: Douay-Rheims (as S0817)"
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 21: 15-17",
+    "title": "Sequéntia sancti Evangélii secúndum Ioánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Dixit Iesus Simóni Petro: Simon Ioánnis, díligis me plus his? Dicit ei: Etiam, Dómine, tu scis quia amo te. Dicit ei: Pasce agnos meos. Dicit ei íterum: Simon Ioánnis, díligis me? Ait illi: Etiam, Dómine, tu scis quia amo te. Dicit ei: Pasce agnos meos. Dicit ei tértio: Simon Ioánnis, amas me? Contristátus est Petrus, quia dixit ei tértio, Amas me? et dixit ei: Dómine, tu ómnia nosti: tu scis quia amo te. Dixit ei: Pasce oves meas.",
+    "en": "At that time: Jesus said to Simon Peter: Simon son of John, lovest thou me more than these? He saith to him: Yea, Lord, thou knowest that I love thee. He saith to him: Feed my lambs. He saith to him again: Simon, son of John, lovest thou me? He saith to him: Yea, Lord, thou knowest that I love thee. He saith to him: Feed my lambs. He said to him the third time: Simon, son of John, lovest thou me? Peter was grieved, because he had said to him the third time: Lovest thou me? And he said to him: Lord, thou knowest all things: thou knowest that I love thee. He said to him: Feed my sheep.",
+    "src": "Missale O.P. (1960), p. 523 (pdf 310); English: Douay-Rheims (as G502_3, to v. 17)"
+   }
+  ],
+  "op": "add",
+  "src": "M65 pp. 522-523 (pdf 310)",
+  "why": "Epistle 1 Thess 2:2-8 and Gospel Jn 21:15-17 as printed"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0501",
+   "parts",
+   "in"
+  ],
+  "old": [
+   {
+    "id": "r646",
+    "m39": true,
+    "roman": true
+   }
+  ],
+  "new": [
+   {
+    "id": null,
+    "m39": "p. 1",
+    "vtext": "Sapiéntia réddidit justis mercédem labórum suórum, et dedúxit illos in via mirábili, et fuit illis in velaménto diéi et in luce stellárum per noctem, allelúia, allelúia. ℣. Ps. 126 Nisi Dóminus ædificáverit domum, in vanum labórant qui ædíficant eam. Glória Patri.",
+    "vnote": "Missale O.P. (1939), supplement (S. Joseph Opificis, 1956), p. 1: the Officium (Sap. 10), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+   }
+  ],
+  "src": "M39 supplement pp. 1-2 (pdf 365-366), read on the scan",
+  "why": "Dominican books only (coordinator, 3 Dec.): the Roman melody (Graduale Romanum p. 485) replaced by the Missal's text"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0501",
+   "parts",
+   "of"
+  ],
+  "old": [
+   {
+    "id": "r26",
+    "m39": true,
+    "roman": true
+   }
+  ],
+  "new": [
+   {
+    "id": null,
+    "m39": "p. 2",
+    "vtext": "Bónitas Dómini Dei nostri sit super nos, et opus mánuum nostrárum secúnda nobis, et opus mánuum nostrárum secúnda, allelúia.",
+    "vnote": "Missale O.P. (1939), supplement (S. Joseph Opificis, 1956), p. 2: the Offertory (Ps. 89), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+   }
+  ],
+  "src": "M39 supplement pp. 1-2 (pdf 365-366), read on the scan",
+  "why": "Dominican books only: the Roman melody (GR p. 487) replaced by the Missal's text"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0501",
+   "parts",
+   "co"
+  ],
+  "old": [
+   {
+    "id": "r28",
+    "m39": true,
+    "roman": true
+   }
+  ],
+  "new": [
+   {
+    "id": null,
+    "m39": "p. 2",
+    "vtext": "Unde huic sapiéntia hæc et virtútes? Nonne hic est fabri fílius? Nonne mater ejus dícitur María? Allelúia.",
+    "vnote": "Missale O.P. (1939), supplement (S. Joseph Opificis, 1956), p. 2: the Communion (Matth. 13), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+   }
+  ],
+  "src": "M39 supplement pp. 1-2 (pdf 365-366), read on the scan",
+  "why": "Dominican books only: the Roman melody (GR p. 487) replaced by the Missal's text"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0501",
+   "note"
+  ],
+  "old": "The proper Introit, Offertory and Communion of this feast (1955) are not in the Graduale O.P. of 1950; they are given in the Roman melody (Graduale Romanum, pp. 485–487).",
+  "new": "Missale O.P. (1939), supplement bound in the Missal (S. Joseph Opificis, 1956), pp. 1-2. The Alleluias are sung to the Graduale O.P. 1950 (Fac nos innocuam p. 367; Angelus Domini p. 214; Ascendens Christus p. 240); the Officium Sapientia reddidit, the Offertory Bonitas Domini and the Communion Unde huic are later than the Graduale and no Dominican book available here notates them, so the Missal's text is given without notes (the Roman melodies formerly shown are withdrawn: Dominican books only).",
+  "src": "M39 supplement pp. 1-2 (pdf 365-366), read on the scan",
+  "why": "note"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0501",
+   "conf"
+  ],
+  "old": "proper",
+  "new": "missal",
+  "src": "M39 supplement pp. 1-2 (pdf 365-366), read on the scan",
+  "why": "source line"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0531",
+   "parts"
+  ],
+  "old": {
+   "in": [
+    {
+     "id": 4289,
+     "m39": true
+    }
+   ],
+   "gr": [
+    {
+     "id": 6822
+    }
+   ],
+   "al": [
+    {
+     "id": 7208
+    }
+   ],
+   "co": [
+    {
+     "id": 5623
+    }
+   ],
+   "of": [
+    {
+     "id": 7216,
+     "inferred": true
+    }
+   ]
+  },
+  "new": {
+   "in": [
+    {
+     "id": null,
+     "m39": "p. 3",
+     "vtext": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis Regínæ: de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Effúndit cor meum verbum bonum: dico ego carmen meum Regi. Glória Patri.",
+     "vnote": "Missale O.P. (1939), supplement (B. Maria Virgo Regina, 1956), p. 3: the Officium, with the name of the feast (no Dominican book prints the Gaudeamus melody \"sub honore beatae Mariae Virginis Reginae\"; ruling 27 Nov. 22:15), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+    }
+   ],
+   "gr": [
+    {
+     "id": null,
+     "m39": "p. 3",
+     "vtext": "Ipse habet in vestiménto et in fémore suo scriptum: Rex regum et Dóminus dominántium. ℣. Ps. 44 Regína adstat ad déxteram ejus, ornáta auro ex Ophir.",
+     "vnote": "Missale O.P. (1939), supplement (B. Maria Virgo Regina, 1956), p. 3: the Responsorium \"Extra Temp. Pasch.\" (Apoc. 19), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+    }
+   ],
+   "al": [
+    {
+     "id": null,
+     "m39": "p. 3",
+     "vtext": "Allelúia, allelúia. ℣. Salve, Regína misericórdiæ, tu nos ab hoste prótege, et mortis hora súscipe. Allelúia.",
+     "vnote": "Missale O.P. (1939), supplement (B. Maria Virgo Regina, 1956), p. 3: the Alleluia, as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+    }
+   ],
+   "of": [
+    {
+     "id": null,
+     "m39": "p. 4",
+     "vtext": "Regáli ex progénie María exórta refúlget: cujus précibus nos adjuvári mente et spíritu devotíssime póscimus. T. P. Allelúia.",
+     "vnote": "Missale O.P. (1939), supplement (B. Maria Virgo Regina, 1956), p. 4: the Offertory, as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+    }
+   ],
+   "co": [
+    {
+     "id": null,
+     "m39": "p. 4",
+     "vtext": "Regína mundi digníssima, María Virgo perpétua, intercéde pro nostra pace et salúte, quæ genuísti Christum Dóminum, Salvatórem ómnium. T. P. Allelúia.",
+     "vnote": "Missale O.P. (1939), supplement (B. Maria Virgo Regina, 1956), p. 4: the Communion, as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+    }
+   ]
+  },
+  "src": "M39 supplement pp. 3-4 (pdf 366-367), read on the scan",
+  "why": "the chants the Missal prints (were the St Dominic Missal 1959 assignments)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0531",
+   "season"
+  ],
+  "old": {
+   "lent": {
+    "tr": [
+     {
+      "id": 6712
+     }
+    ]
+   },
+   "pasch": {
+    "al": [
+     {
+      "id": 7208,
+      "m39": null
+     },
+     {
+      "id": 5130,
+      "m39": null
+     }
+    ]
+   },
+   "asc": {
+    "al": [
+     {
+      "id": 5526,
+      "m39": null
+     }
+    ]
+   }
+  },
+  "new": {
+   "lent": {
+    "tr": [
+     {
+      "id": 6712
+     }
+    ]
+   },
+   "pasch": {
+    "al": [
+     {
+      "id": null,
+      "m39": "p. 3",
+      "vtext": "Allelúia, allelúia. ℣. Salve, Regína misericórdiæ, tu nos ab hoste prótege, et mortis hora súscipe.",
+      "vnote": "Missale O.P. (1939), supplement (B. Maria Virgo Regina, 1956), p. 3: the first Alleluia of Paschaltide, as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950 is older than the feast), so the text is given without notes."
+     },
+     {
+      "id": 5130,
+      "m39": "suppl. p. 3"
+     }
+    ]
+   },
+   "asc": {
+    "al": [
+     {
+      "id": 5526,
+      "m39": "suppl. p. 3"
+     }
+    ]
+   }
+  },
+  "src": "M39 supplement pp. 3-4 (pdf 366-367), read on the scan",
+  "why": "Paschal Alleluias as printed (p. 3)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0531",
+   "note"
+  ],
+  "old": "Chants as assigned by the St. Dominic Missal (1959).",
+  "new": "Missale O.P. (1939), supplement bound in the Missal (B. Maria Virgo Regina, 1956), pp. 3-4. The Paschal second Alleluias Surrexit Dominus et occurrens (Graduale O.P. 1950, p. 205) and Ascendens Christus (p. 240) are sung as printed; the other chants are later than the Graduale and no Dominican book available here notates them, so the Missal's text is given without notes (the St Dominic Missal 1959 chants formerly shown, In me gratia, Salve Mater, Ave Regina caelorum, Valde mirabilis, are not those the Missal prints). The supplement prints no Tract; the Tract Ego sum (G50 p. 486) is kept from the earlier data for a votive Mass in Septuagesima: to confirm.",
+  "src": "M39 supplement pp. 3-4 (pdf 366-367), read on the scan",
+  "why": "note"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0531",
+   "conf"
+  ],
+  "old": "dm",
+  "new": "missal",
+  "src": "M39 supplement pp. 3-4 (pdf 366-367), read on the scan",
+  "why": "source line"
+ }
+]

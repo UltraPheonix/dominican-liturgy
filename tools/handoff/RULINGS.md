@@ -177,3 +177,31 @@
 - C44cor (1939 votive Sacred Heart) is offered in the 1960 calendar too, with the Sacred Heart Preface (M65 n. 452).
 - The priest sings the Ite at a Sung Mass: keep the citations (M39 p. 39, p. 44 n. 30; M65 n. 478).
 - 1960 last Gospel: always In principio, unless M65's Order of Mass says otherwise.
+- Proper last Gospels, 1939 only (Joseph: "do what the rubrics say"; js/app.js lastGospelOf39, Mass page at every form, both booklets). Rubr. gen. XVI.2, M39 pp. 54-55, read on the scan:
+  - Christmas III: the Epiphany Gospel Cum natus esset (p. 54; the Mass, p. 25). Unchanged.
+  - Lent, Ash Wednesday to Holy Saturday, a Mass not of the feria (feast or votive): the feria's Gospel, at every form **except the Conventual Mass** ("excepta Missa conventuali", p. 54).
+  - Sundays: any Mass on a Sunday that is not the Sunday's own: the Sunday's Gospel, at every form; none on Advent IV when it is the Vigil of Christmas (pp. 54-55). Sunday 25 April (2027): the St Mark rubric (p. 418) rules: the Rogations' last Gospel in every Mass (except at the Conventual/Sung Mass of the feast when the other conventual Mass is of the Rogations); the Rogation Mass itself ends with the Sunday's (Joseph: "what does the missal say").
+  - Anticipated Sunday (the Sunday after the Epiphany or Trinity that "resumi nequit", Rubr. III.4, p. 47): its Gospel in every Mass with its Memoria (p. 55). js/mrank.js does not yet place such a Sunday, so nothing shows; a resumed Sunday is not "anticipata" (In principio, Ordo 1944, 9 Aug.).
+  - September and Advent Ember days, a feast or votive Mass: the Ember day's Gospel at every form (p. 55; the rubric excepts no form, so also at the 2nd Conventual Mass, where the Ordo 1944, 20 Dec., prints "Ev. S. Joan."); not at a Mass of Our Lady with the same Gospel on Ember Wednesday of Advent (p. 55).
+  - 25 April and the Rogation days: the Rogations' Gospel (Luke 11:5-13) in every Mass but the Rogation Mass and Requiems, the Vigil of the Ascension included (Rubr. IV.4, p. 48; p. 233; Ordo 1944, 17 May); not at the Conventual or Sung Mass of the feast when the other conventual Mass is of the Rogations (St Mark, p. 418: "praeterquam in Missa conventuali vel cantata, si altera dicatur Missa de Rogationibus").
+  - Vigils: never the vigil's Gospel at the end (p. 55). Requiems: always In principio (p. 55). Palm Sunday, private Mass: the Gospel of the blessing (p. 54), as before (Low Mass).
+- Kyriale, Mass II (p. 125*): "Credo … vel ut pag. 156*" means Credo III (p. 157*), a printer's slip.
+- p. 138*: the misprints "Glória tibi Dómini" and "Habémus ad Dóminus" are corrected to "Dómine" and "Dóminum".
+- Sanctus II (p. 125*): the flat is carried through "Pleni sunt cæli" and the second "Hosánna", as in G50.
+- Benedicamus II and III (pp. 126*, 129*): "℟. Deo grátias" follows, sung to the melody printed under the Ite.
+- Joseph, 2 Dec 2026, 23:50: "Everything should be on GregoBase, check there for chants before you transcribe." Look first for a Dominican GregoBase score (G50 = Graduale O.P. 1950, source 14; Fr Innocent Smith), check it against the scan, and transcribe only where none exists.
+- EpiDom1 and PentDom1 (1960): neither G28 nor G50 has their chants; they stay "not available yet" (Joseph).
+- Ember days, 2nd Conventual Mass of the feast: follow the Missal's words (the Ember Gospel at the end), not the Ordo 1944 (Joseph: "Do what the missal says").
+- Passion voice letters: "C." and "S." with periods (Joseph).
+- The offline download waits until the whole site is complete (Joseph, 2 Dec 2026, 23:57).
+- St Mark on a Sunday, last Gospel: built (lastGospelOf39), tested 25 Apr 2027.
+- Pentecost Ember Saturday, Alleluia V (G28 p. 262): once by two without the neuma, the verse, then repeated with the neuma: right (Joseph, 3 Dec 2026).
+- C104s Gradual: the words as the Graduale sings them ("de intéritu eórum", G28 p. 49), not the Missal's "de morte" (Joseph).
+- Gaudeamus for St Elizabeth (G28 p. 52*): the flat is carried through on "Elísabeth", as in "Annæ" (Joseph).
+- The Angels votive Mass (C61ang) uses the St Raphael Gradual and the Alleluia "In conspectu" (G28 pp. 589-590, 470), whose texts match the Missal (Joseph).
+- St Joseph the Worker and St Pius X (1960): texts only (no Roman melodies) until a Dominican source is found (Joseph).
+- Province Blesseds added after 1939: the Common the Ordo cites for each (Joseph).
+- Province Blesseds beatified after 1939 (22): the 1939 Missal's Common for their category (martyr, confessor, virgin…), as for the convent Titles (Joseph, 3 Dec 2026).
+- St Pius X in the 1939 calendar: add him on 3 September with the Common the Ordo cites (Statuit, M39 18*) (Joseph).
+- Queenship as a votive Mass after Septuagesima: keep the Tract "Ego sum" (G50 p. 486) (Joseph).
+- Pushes: from now on push after every major task, once it is done (Joseph, 3 Dec 2026, 00:20).

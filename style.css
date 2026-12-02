@@ -662,3 +662,15 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .part.hw .hw-la-btn { display: block; margin: 2px 0 6px auto; background: none; border: 0; color: var(--muted); font-size: 13px; font-style: italic; text-decoration: underline; padding: 6px 0; cursor: pointer; }
 .part.hw .hw-pp-chant .hw-chant-n { text-align: left; margin-bottom: 4px; }
 .part.hw .hw-pp-chant .chant > .loading { min-height: 220px; }
+/* Options: "Mix parts" of the Ordinary (Graduale O.P. 1928, p. 160*) */
+.kyp-row { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.kyp-row select { min-width: 0; }
+/* the Passion's voice letter for Christ (✠): one small glyph (DejaVu Sans, scaled to about the x-height), as the Missal's
+   small red cross; used only for U+2720, inside the Passion's chant and text */
+@font-face { font-family: 'Hw Cross'; src: url('fonts/hw-cross.ttf'); unicode-range: U+2720; }
+.part.hw .hw-pp-chant svg text.lyric { font-family: 'Hw Cross', 'Crimson Text', serif; }
+.part.hw .hw-pp p { font-family: 'Hw Cross', 'Cormorant Garamond', 'Crimson Text', Georgia, serif; }
+/* "For friars" (data/friars.js): the checkbox among the circumstances of the Mass */
+.rubopts .ro-chk { cursor: pointer; min-height: 32px; }
+.rubopts .ro-chk input { width: 18px; height: 18px; margin: 0; accent-color: var(--rubric); cursor: pointer; }
+@media (max-width: 560px) { .rubopts .ro-chk { flex-direction: row; align-items: center; gap: 8px; } }

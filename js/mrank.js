@@ -889,6 +889,25 @@
     // the Title of the church of the house chosen in Options: one sung Mass of it (Rubr. VII.1, p. 50), the Office unchanged
     var ht = houseTitle(d, t);
     if (ht && ht.key && ht.key !== (masses[0] || {}).key) add(ht.key, 'Title of the church (Rubr. VII.1)', {title: ht.title});
+    // private Masses of an impeded feast or of what is commemorated (the 1939 counterpart of M65 R. 270 a-b; both calendars
+    // offer them, RULINGS "Both calendars, same features"). Rubr. gen. VII.4 (p. 50): "De Festis Totis Duplicibus communibus,
+    // Duplicibus aut Semiduplicibus et Simplicibus, quae perpetuo vel accidentaliter impediantur, dici possunt Missae etiam
+    // privatae ad libitum Sacerdotis; dummodo Officium impediens non fuerit Totum Duplex I vel II classis, Dominica quaevis,
+    // licet resumpta vel quoad Missam translata, Octava Epiphaniae, Paschae, Pentecostes et Corporis Christi, dies Octava
+    // Nativitatis et Ascensionis Domini, vel aliqua ex Feriis aut Vigiliis privilegiatis." VII.5 (pp. 50-51): "Singulis diebus,
+    // in quibus non occurrat Officium Totum Duplex, Duplex, Dominica quaevis, licet resumpta vel quoad Missam translata, Octava
+    // privilegiata, Feria Quadragesimae a die Cinerum, Passionis, Quatuor Temporum et Rogationum, aut qualibet Vigilia, dici
+    // possunt, ritu festivo, Missae etiam privatae de quovis Officio ad Laudes commemorato aut de Mysterio, Sancto vel Beato,
+    // cujus mentio illa die fiat in Martyrologio"
+    var x7 = dayFacts(d, o, office);
+    var bar4 = x7.cls1 || x7.cls2 || x7.sunday || x7.resumed || x7.privFeria || x7.privVigil || /^(Pasc0|Pent0)[mtwhfs]?$/.test(tKey) ||
+      [win].concat(cs).some(function (c) { return ((c.kind === 'octave' || c.kind === 'octday') && /^(Epi|CorpusChristi)/.test(c.key || '')) || (c.kind === 'octday' && /^(Dec25|Jan1|Asc)/.test(c.key || '')); });
+    var bar5 = x7.duplex || x7.sunday || x7.resumed || x7.privOct || x7.lent || t.ember || t.rogation || x7.vigil || office.kind === 'vigil';
+    commems.forEach(function (c) {
+      if (!c.key || !has(c.key) || !/^(memoria|feast|octave)$/.test(c.kind)) return;
+      if (!bar4 && c.kind === 'feast' && /^(Totum Duplex|Duplex|Semiduplex|Simplex)$/.test(c.rank || '')) add(c.key, 'Or (Rubr. VII.4, p. 50): a private Mass of the impeded feast', {title: c.title});
+      else if (!bar5) add(c.key, 'Or (Rubr. VII.5, pp. 50-51): a private Mass of the commemoration', {title: c.title});
+    });
     var winKey = masses.length ? masses[0].key : tKey;
     var res = {date: iso(d), temporal: {key: tKey, keys: t.keys, kind: t.kind, season: t.season, pv: t.pv}, office: office,
       masses: masses, win: winKey, commems: commems, notes: notes, twoMasses: !!twoMass, resumed: o.resume ? o.resume.key : null,

@@ -249,7 +249,9 @@
     // the Blesseds of the selected province (Ordo, "Elencus Beatorum O.P. quorum festa alicubi celebrantur": "in provincia
     // sua exclusive celebrantur, sicut memoriae")
     if (typeof PROV === 'number' && K60.beati) K60.beati.forEach(function (b) {
-      if (b[0] === md && b[2].indexOf(PROV) >= 0) out.push({title: b[1], cls: '', key: null, kind: 'memoria', prec: 99, f: {beatus: 1}});
+      // b[3]: the Blessed's Mass in the Missal of 1939 (site key); b[4]: the Common the Ordo cites for one added later
+      // (tools/cal60/build_js.py; R. 270 b, 272 b: the Mass of the Memoria on a day of the IV class)
+      if (b[0] === md && b[2].indexOf(PROV) >= 0) out.push({title: b[1], cls: '', key: b[3] && has(b[3]) ? b[3] : null, common: b[4] || null, kind: 'memoria', prec: 99, f: {beatus: 1}});
     });
     return out;
   }
@@ -348,7 +350,7 @@
     // the procession)
     if (t.rogation && cls !== 'I') cs.push({key: 'Litaniis', title: 'Litaniae minores', kind: 'litany', priv: false, prec: 30, massOnly: true});
     // the Memoriae of the Kalendarium
-    p.memoriae.forEach(function (m) { if (m.f && m.f.anniv) return; cs.push({key: m.key, title: m.title, kind: 'memoria', priv: false, prec: 99, x: m.x, f: m.f}); });
+    p.memoriae.forEach(function (m) { if (m.f && m.f.anniv) return; cs.push({key: m.key, title: m.title, kind: 'memoria', priv: false, prec: 99, x: m.x, f: m.f, common: m.common}); });
     // the Compassion of Our Lady, Friday in Passion Week (Ordo: "Memoria In Compassione B. Mariae Virg.")
     if (t.compassion && MASSES.Quad5f) cs.push({key: 'Quad5f', title: 'In Compassione B. Mariae Virg.', kind: 'memoria', priv: false, prec: 98});
     // R. 105: the Memoria of the Time first, then in the order of the table
@@ -372,7 +374,7 @@
       // R. 104: a Mass of Our Lady excludes a Memoria of her (the Saturday of Our Lady with a Marian Memoria is kept: n. 104 d
       // bars only a second prayer of the same intercession, and the Saturday Mass is hers)
       if (ok && bvm && /B\. ?Mari/i.test(c.title)) ok = false;
-      out.push({key: c.key && has(c.key) ? c.key : null, title: c.title, kind: c.kind, rank: c.cls ? c.cls + ' classis' : '', pv: c.prec,
+      out.push({key: c.key && has(c.key) ? c.key : null, common: c.common || null, title: c.title, kind: c.kind, rank: c.cls ? c.cls + ' classis' : '', pv: c.prec,
                 priv: c.priv, x: c.x || null, privateOnly: !ok, massOnly: !!c.massOnly, okind: c.kind});
     });
     // (kept: those allowed; the rest are listed as "privateOnly" so the page can say they are not said)
@@ -415,7 +417,7 @@
       printed.forEach(function (m) {
         if (commems.some(function (c) { return sameName(m, c.title) || (isT(m) && c.kind !== 'memoria' && c.kind !== 'feast'); })) return;
         var src = null; all.concat(sanctoral(d)).forEach(function (c) { if (!src && c.kind !== 'temporal' && sameName(m, c.title)) src = c; });
-        if (src) { commems.push({key: src.key && has(src.key) ? src.key : null, title: src.title, kind: src.kind === 'memoria' ? 'memoria' : 'feast', pv: src.prec, x: src.x || null, privateOnly: false, okind: src.kind}); followed = true; }
+        if (src) { commems.push({key: src.key && has(src.key) ? src.key : null, common: src.common || null, title: src.title, kind: src.kind === 'memoria' ? 'memoria' : 'feast', pv: src.prec, x: src.x || null, privateOnly: false, okind: src.kind}); followed = true; }
         else if (!isT(m) && !/^In Compassione/.test(m)) { commems.push({key: null, title: m, kind: 'memoria', pv: 99, x: null, privateOnly: false, okind: 'memoria', fromOrdo: true}); followed = true; }
         else if (isT(m) && win.kind !== 'temporal') { commems.unshift({key: t.key, title: t.title, kind: t.kind === 'sunday' ? 'sunday' : /Vigil/i.test(m) ? 'vigil' : 'feria', pv: t.prec, privateOnly: false, okind: 'feria'}); followed = true; }
       });
@@ -430,21 +432,33 @@
       for (var k in extra || {}) m[k] = extra[k];
       masses.push(m);
     };
+    // R. 270 b (M65 p. xv): "Missa de memoria in Officio diei occurrente ... dici potest tantum si occurrit dies liturgicus IV
+    // classis"; R. 272 b: "pro festis quae in Proprio Sanctorum non habentur, sumitur Missa de Communi": a Memoria with no Mass of
+    // its own (the saints and Blesseds added after the Missal, key null) takes the Common the Ordo cites (kalendar60 f.c)
+    var memMass = function (c) {
+      if (c.kind !== 'memoria') return;
+      if (c.key) add(c.key, 'Or (R. 270 b): the Mass of the Memoria');
+      else if (c.common && has(c.common[0])) add(c.common[0], 'Or (R. 270 b, 272 b): the Mass of the Memoria of ' + c.title + ', from the ' + c.common[1] + ' (as the Ordo cites, M39 p. ' + c.common[2] + ')', {title: c.title, common: true});
+    };
     if (bvm) {
       add('C79s', 'Saturday of Our Lady');
       // R. 270 b: on a day of the IV class the Mass of a Memoria of the day may be said
-      commems.forEach(function (c) { if (c.kind === 'memoria' && c.key) add(c.key, 'Or (R. 270 b): the Mass of the Memoria'); });
+      commems.forEach(memMass);
       add(t.key, 'Or: the Mass of the feria (' + (t.label || 'Sunday') + ')', {title: t.label});
     } else if (win.kind === 'temporal') {
       add(t.key, t.label ? t.label : '', {title: t.label || ''});
       if (t.keys.length > 1 && /^Dec25/.test(t.key)) { add('Dec25_1', 'At midnight'); add('Dec25_2', 'At dawn'); }
-      if (t.cls === 'IV') commems.forEach(function (c) { if (c.kind === 'memoria' && c.key) add(c.key, 'Or (R. 270 b): the Mass of the Memoria'); });
+      if (t.cls === 'IV') commems.forEach(memMass);
     } else {
       var k = win.key || null;
       if (!k && win.common) add(win.common[0], 'Common: ' + win.common[1] + ' (as the Ordo cites, M39 p. ' + win.common[2] + ')', {title: win.title, common: true});
       else add(k, win.transferredFrom ? 'Transferred from ' + win.transferredFrom.slice(2) + '/' + win.transferredFrom.slice(0, 2) + ' (R. 89)' : '', {title: win.title});
       // R. 270 a: a III class feast impeded by another of the III class may have its Mass on its day
-      if (cls === 'III') p.losers.forEach(function (c) { if (c.cls === 'III' && c.key) add(c.key, 'Or (R. 270 a): the Mass of the feast commemorated'); });
+      if (cls === 'III') p.losers.forEach(function (c) {
+        if (c.cls !== 'III') return;
+        if (c.key) add(c.key, 'Or (R. 270 a): the Mass of the feast commemorated');
+        else if (c.common && has(c.common[0])) add(c.common[0], 'Or (R. 270 a, 272 b): the Mass of the feast commemorated, ' + c.title + ', from the ' + c.common[1] + ' (as the Ordo cites, M39 p. ' + c.common[2] + ')', {title: c.title, common: true});
+      });
       if (/Commemoratio(ne)? Omnium Fidelium/i.test(win.title)) { add('S1102_2', 'Second Mass'); add('S1102_3', 'Third Mass'); }
     }
     // the Major Litanies and the Rogations: where there is a procession, the Mass of the Rogations, as a votive Mass of the II

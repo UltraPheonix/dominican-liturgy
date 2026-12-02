@@ -1,0 +1,183 @@
+# Caeremoniale O.P. 1869, Pars III, Caput II, Art. IV: De officio Sacerdotis in Missa majori, pp. 369-379 (pdf 385-395).
+# Format (tools/caer/README in build_rubrics.py, caer_load): "## id | Latin | English" = article, "### id | Latin | English" = section;
+# "[n | page]" starts a paragraph: next line Latin, the line after English. {372} = page break in the book.
+# n = the book's number (1273), 1273b = a further paragraph of the same number, 1275.n1 = footnote (1) of n. 1275.
+# Line-initial continuation guillemets (») of the book are dropped; the opening « and closing » are kept.
+
+## p3-c2-a4 | Articulus IV. De officio Sacerdotis in Missa majori | Article IV. Of the office of the priest at the High Mass
+
+### p3-c2-a4-s1 | §. I. Ante Missam majorem | §. I. Before the High Mass
+
+[1273 | 369]
+1273. Sacerdos, seu Hebdomadarius, Missam Conventualem celebraturus, tempore opportuno, facta præparatione ad Missam, prævisisque dicendis et can-{370}tandis, e Choro cum Ministris discedat, et ad Sacristiam pergat; ubi ablutis manibus, induat sacras vestes, adjuvantibus eum Diacono et Subdiacono. (V. n.° 1201. et seq.)
+1273. The priest, or hebdomadary, who is to celebrate the conventual Mass, having at a fitting time made his preparation for Mass and looked over what is to be said and sung, leaves the choir with the ministers and goes to the sacristy; there, having washed his hands, he puts on the sacred vestments, the deacon and subdeacon helping him. (See n. 1201 ff.)
+
+[1274 | 370]
+1274. Ad Aspersionem Aquæ benedictæ. In omnibus Dominicis diebus, Sacerdos Alba indutus, ac stola et manipulo tantum, si non sit facienda Processio, alioquin indutus Cappa serica, Hora præcedente Missam finita, accedat (manibus junctis ante pectus) ad Altare cum Ministris; ubi cum pervenerint, stans in medio, profunde inclinet, vel genuflectat ante Altare ut alibi dicetur. (V. n.° 842. 849.) (Ex Miss.)
+1274. At the sprinkling of holy water. On all Sundays the priest, vested in the alb with only the stole and maniple if there is to be no procession, otherwise vested in a silk cope, when the Hour before Mass is finished goes (with his hands joined before his breast) to the altar with the ministers; when they arrive there, standing in the middle, he bows profoundly, or genuflects, before the altar, as will be said elsewhere. (See nn. 842, 849.) (From the Missal.)
+
+[1275 | 370]
+1275. Tunc, detecto capite, « porrigente ei aspersorium Diacono, Cantoribus incipientibus Antiphonam: Asperges me, etc.,... prius ipsum Altare majus aspergat; et caveat ne nimis de aqua super illud projiciat; postmodum aspergat Diaconum, Subdiaconum, et Acolythos; » (1) deinde, facta ad Altare inclinatione profunda, aspergat Chorum, prout dicitur supra, n.° 683.
+1275. Then, with his head uncovered, « the deacon handing him the sprinkler and the cantors beginning the antiphon Asperges me, etc., he first sprinkles the high altar itself, taking care not to throw too much water on it; afterwards he sprinkles the deacon, the subdeacon and the acolytes; » (1) then, having bowed profoundly to the altar, he sprinkles the choir, as is said above, n. 683.
+
+[1275.n1 | 370]
+(1) Juxta Ordinarium et Cæremoniale, Sacerdos solus altero Acolythorum aquam deferente, cæteris Ministris interea remanentibus ante gradus, aspersionem peragit.
+(1) According to the Ordinarium and the Ceremonial, the priest performs the sprinkling alone, one of the acolytes carrying the water, while the other ministers meanwhile remain before the steps.
+
+[1276 | 370]
+1276. « Post Fratres Conversos aspergantur sæculares tantum in Choro existentes, nisi ubi fuerit consuetudo quod et alii extra Chorum aspergantur. Si autem Chorus non existat juxta Altare, alius Frater aspergat Fratres modo prædicto. Et dicto Asperges me, etc. a Conventu, Sacerdos, stando ante gradus Altaris, sicut a principio, dicit: Ostende nobis, etc. Dominus vobiscum, Oremus. Exaudi nos, etc. » Hoc dicto, cooperto capite, reverentia ut supra facta ad Altare, in Sacristiam cum Ministris revertatur, nisi sit facienda Processio, de qua in loco proprio. (Miss.)
+1276. « After the lay brothers, only the seculars who are in the choir are sprinkled, unless where it is the custom that others outside the choir are sprinkled too. If the choir is not next to the altar, another friar sprinkles the friars in the manner described. And when the community has said Asperges me, etc., the priest, standing before the altar steps as at the beginning, says: Ostende nobis, etc. Dominus vobiscum, Oremus. Exaudi nos, etc. » This said, he covers his head, makes the reverence to the altar as above, and returns to the sacristy with the ministers, unless there is to be a procession, of which in its proper place. (Missal.)
+
+### p3-c2-a4-s2 | §. II. Ab initio Missæ usque ad Evangelium | §. II. From the beginning of Mass to the Gospel
+
+[1277 | 371]
+1277. In inceptione Missæ. « Incœpto itaque a Choro, post Introitum Gloria Patri, vel Versu, si Gloria Patri non dicitur, Sacerdos » casula indutus, reverentiam capitis exhibeat Imagini Sacristiæ (V. n.° 1213.) procedat ad Altare, cooperto capite caputio et amictu, post Ministros manibus junctis ante pectus. Venientibus autem ipsis ante Altare, Sacerdote stante in medio, omnes simul profunde inclinent, vel genuflectant; et discooperto capite, mox erectus Sacerdos dicat secreto Orationem: Actiones nostras, etc. (Ibid.)
+1277. At the beginning of Mass. « When the choir has begun the Gloria Patri after the Introit, or the verse if the Gloria Patri is not said, the priest, » vested in the chasuble, bows his head to the image in the sacristy (see n. 1213) and goes to the altar behind the ministers, his head covered with the capuce and amice, his hands joined before his breast. When they come before the altar, the priest standing in the middle, all together bow profoundly, or genuflect; and, uncovering his head and at once standing upright, the priest says secretly the prayer Actiones nostras, etc. (Ibid.)
+
+[1278 | 371]
+1278. « Tunc signans se a fronte ad pectus et humeros intelligibili voce dicat: In nomine Patris, etc.... ℣. Confitemini, etc.; » reliqua vero perficiat ut in Missa privata (n.° 1220. et seq.) usque ad Kyrie. Quibus dictis alternatim cum Ministris, stet a cornu Epistolæ donec a Conventu cantata fuerint.
+1278. « Then, signing himself from the forehead to the breast and the shoulders, he says in an audible voice: In nomine Patris, etc.... ℣. Confitemini, etc.; » the rest he does as at a private Mass (n. 1220 ff.) as far as the Kyrie. When he has said this alternately with the ministers, he stands at the Epistle corner until the community has sung it.
+
+[1279 | 371]
+1279. « Si vero Dominica vel Duplex et supra fuerit, poterit ire sessum, tali servato ordine: ad medium Altaris pergens usque ad infimum gradum descendat, et simul cum Ministris ante Altare profunde inclinet. » (V. n.° 830.) Itaque Sacerdos primo in Presbyterio a cornu Epistolæ, propinquior Altari, sedeat, ad ejus sinistram Ministris ordinatis, (et hic ordo servetur ubicumque sederint Ministri Altaris), manusque appodiet, super mappulam ab Acolythis super ejus genua extensam, quam postea alter Acolythorum ad ultimum Kyrie, eleison levabit. (Ibid.)
+1279. « If it is a Sunday or a Double or above, he may go to sit, in this order: going to the middle of the altar, he goes down to the lowest step and bows profoundly before the altar together with the ministers. » (See n. 830.) The priest then sits first, in the sanctuary on the Epistle side, nearest the altar, with the ministers in order on his left (and this order is kept wherever the ministers of the altar sit), and rests his hands on a small cloth spread over his knees by the acolytes, which one of the acolytes afterwards takes up at the last Kyrie, eleison. (Ibid.)
+
+[1280 | 371]
+1280. Ad Gloria in excelsis. « Quo facto surgat, et ante medium Altaris stans inclinet profunde; et postquam ascenderit ad Altare incipiat: Gloria in excelsis, si dicendum fuerit, (vel si non, conversus ad populum dicat: Dominus vobiscum). Deinde ad cornu Epistolæ veniens, prosequatur incœptum Gloria {372}cum Ministris, stantibus a dextris ejus. Quo dicto, Sacerdos stet (a cornu Epistolæ) donec Conventus impleverit illud. » Interim poterit legere nonnullas pias orationes positas pro præparatione Missæ in principio Missalis. (Miss. loc. cit.)
+1280. At the Gloria in excelsis. « This done, he rises, and standing before the middle of the altar bows profoundly; and when he has gone up to the altar he begins Gloria in excelsis, if it is to be said (if not, he turns to the people and says Dominus vobiscum). Then, coming to the Epistle corner, he continues the Gloria he has begun with the ministers, who stand on his right. When he has said it, the priest stands (at the Epistle corner) until the community has finished it. » Meanwhile he may read some of the devout prayers given for the preparation for Mass at the beginning of the Missal. (Missal, loc. cit.)
+
+[1281 | 372]
+1281. Ad Orationes. « Dicto Gloria in excelsis, vel Kyrie, eleison pro tempore, Sacerdos, dicat: Dominus vobiscum, » deinde Orationem, vel Orationes prout in Missa privata. Quod si Missa fuerit de Feria, tempore Quadragesimæ, dum Diaconus ante Orationem dicit: Flectamus genua, Sacerdos non flectat genua; sed dicto ab eodem Levate, subjungat Orationem; et responso Amen, sessum eat, eo modo quo supra, n.° 1279. Diebus vero notatsi n.° 368. dicta Oratione sine Dominus vobiscum, Sacerdos sessum eat cum Ministris; et Acolytho seniore tenente Missale, vel Diacono, si desit Acolythus, legat Lectionem, deinde Responsorium, vel aliud, prout n.° seq., et circa finem cantus ad Altare revertatur ad cantandam Orationem sequentem. Quod similiter fit post singulas Orationes hujusmodi.
+1281. At the prayers. « When the Gloria in excelsis or the Kyrie, eleison, according to the season, has been said, the priest says Dominus vobiscum, » then the prayer or prayers as at a private Mass. If the Mass is of a feria in Lent, while the deacon says Flectamus genua before the prayer, the priest does not kneel; but when the deacon has said Levate, he adds the prayer; and when Amen has been answered he goes to sit, in the manner given above, n. 1279. On the days noted in n. 368, however, when the prayer has been said without Dominus vobiscum, the priest goes to sit with the ministers; and, the senior acolyte (or the deacon, if there is no acolyte) holding the Missal, he reads the lesson, then the responsory or whatever follows, as in the next number, and towards the end of the chant returns to the altar to sing the following prayer. The same is done after each such prayer.
+
+[1282 | 372]
+1282. Quando Diaconus, explicato super Altare Corporali, venerit et ipse ad sedendum, « Sacerdos sedendo, ac Acolytho tenente Missale ante ipsum, dicat Epistolam, et deinde quæ de Responsorio, vel Tractu, et Sequentia dicenda sunt; illaque, si Acolythus teneat Missale, per Versus a Sacerdote et Diacono alternatim dicantur, incipiente Sacerdote.
+1282. When the deacon, having spread the corporal on the altar, has also come to sit, « the priest, sitting, with the acolyte holding the Missal before him, says the Epistle and then what is to be said of the responsory, or tract, and sequence; and if the acolyte holds the Missal, these are said by verses alternately by the priest and the deacon, the priest beginning.
+
+[1282b | 372]
+« Quibus dictis surgant, et Sacerdos stans perlegat Evangelium, manibus junctis, appositis super ipsum, signans se signo Crucis in initio et fine, uti dictum est in ritu Missæ, » et iterum sedeat.
+« When these have been said they rise, and the priest, standing, reads through the Gospel with his joined hands laid upon it, signing himself with the sign of the cross at the beginning and the end, as is said in the rite of Mass, » and sits again.
+
+[1283 | 372]
+1283. Adveniente Subdiacono ad præparandum Calicem, Sacerdos, postquam sibi a Diacono Patena cum Hostia fuerit exhibita, innuat Subdiacono quantum vini in Calicem infundendum erit; et cum Subdiaconus aquam benedicendam offerens dixerit: Benedicite, et {373}responso a Diacono: Dominus, subjungat Sacerdos Benedictionem: In nomine Patris, et Filii, et Spiritus Sancti; cum tota manu faciens signum Crucis. (Mis. mod. et rit.)
+1283. When the subdeacon comes to prepare the chalice, the priest, after the deacon has shown him the paten with the host, signs to the subdeacon how much wine is to be poured into the chalice; and when the subdeacon, offering the water to be blessed, has said Benedicite, and the deacon has answered Dominus, the priest adds the blessing In nomine Patris, et Filii, et Spiritus Sancti, making the sign of the cross with his whole hand. (Missal, Modus et ritus.)
+
+[1284 | 373]
+1284. « Cum dicitur in Missa: Veni, Sancte Spiritus, in incœptione ejus surgat Sacerdos, et Ministri, et non flectant genua, sed stent, et caput profunde inclinent quamdiu cantatur, usque ad Reple; deinde, Choro surgente, sedeant Ministri. » (V. n.° 838.)
+1284. « When Veni, Sancte Spiritus is said in the Mass, the priest and the ministers rise at its beginning; they do not kneel, but stand and bow their heads profoundly while it is sung, as far as Reple; then, when the choir rises, the ministers sit. » (See n. 838.)
+
+[1285 | 373]
+1285. Offerente Thuriferario thus ad benedicendum, dicens: Benedicite, « Sacerdos facto signo Crucis super thus, dicat: In nomine Patris, et Filii, et Spiritus Sancti, ℟. Amen. Cum autem Diaconus petit Benedictionem, dicens: Jube, etc.... Sacerdos surgens subjungat: Dominus sit in corde tuo, et in labiis tuis, ad pronuntiandum sanctum Evangelium pacis: In nomine Patris, et Filii, etc. ℟. Amen. » (1)
+1285. When the thurifer offers the incense to be blessed, saying Benedicite, « the priest makes the sign of the cross over the incense and says: In nomine Patris, et Filii, et Spiritus Sancti, ℟. Amen. When the deacon asks the blessing, saying Jube, etc...., the priest rises and adds: Dominus sit in corde tuo, et in labiis tuis, ad pronuntiandum sanctum Evangelium pacis: In nomine Patris, et Filii, etc. ℟. Amen. » (1)
+
+[1285.n1 | 373]
+(1) Tunc solet Sacerdos, et quidem rationabiliter, formare cum tota manu signum Crucis ad In nomine Patris, etc., quod in similibus Benedictionibus in quibus SS. Trinitas nominatur, poterit observari, quamvis non sit explicite signatum.
+(1) Here the priest usually, and reasonably, makes the sign of the cross with his whole hand at In nomine Patris, etc.; this may be observed in similar blessings in which the Holy Trinity is named, although it is not expressly noted.
+
+### p3-c2-a4-s3 | §. III. Ab Evangelio usque post Thurificationem | §. III. From the Gospel until after the incensation
+
+[1286 | 373]
+1286. Quo dicto, Sacerdos progrediatur ante medium Altaris, ubi facta inclinatione profunda ante gradus, ascendat ad Altare, et in medio se sistat. « Cum autem dicit Diaconus: Sequentia, vel Initium Sancti Evangelii, Sacerdos, verso vultu ad Altare, faciat unam Crucem super frontem, aliam super os et aliam super pectus; deinde signet se totum a fronte ad pectus et humeros signo Crucis. » Responso a Choro Gloria tibi Domine, « dum Evangelium legitur, stet Sacerdos ad cornu Epistolæ versa facie ad Evangelium, junctis manibus ante pectus, do-{374}nec fuerit lectum; et ipso finito, munire debet se signo Crucis a capite usque ad pectus et humeros. » (Miss.)
+1286. When this has been said, the priest goes forward before the middle of the altar, where, having bowed profoundly before the steps, he goes up to the altar and stands in the middle. « When the deacon says Sequentia or Initium sancti Evangelii, the priest, his face turned to the altar, makes one cross on his forehead, another on his mouth and another on his breast; then he signs himself wholly with the sign of the cross from the forehead to the breast and the shoulders. » When the choir has answered Gloria tibi Domine, « while the Gospel is read the priest stands at the Epistle corner facing the Gospel, his hands joined before his breast, until it has been read; and when it is finished he must sign himself with the sign of the cross from the head to the breast and the shoulders. » (Missal.)
+
+[1287 | 374]
+1287. Cum illa verba in Evangelio pronuntiantur ad quæ genuflectendum est, genuflectat Sacerdos versus Altare, manibus hinc et inde super Altare firmatis. (V. n.° 836. 839.)
+1287. When the words of the Gospel at which one genuflects are said, the priest genuflects towards the altar, his hands resting on the altar on either side. (See nn. 836, 839.)
+
+[1288 | 374]
+1288. Ad Credo. « In fine Evangelii, Sacerdos ad medium Altaris veniens dicat: Credo in unum Deum, si dicendum fuerit. Cumque Ministri pervenerint ad Altare, Subdiaconus offerat librum Sacerdoti ad osculandum, Diacono ei cum digito Evangelium demonstrante, (nisi pro Defunctis celebretur, vel Passio fuerit lecta,) et Sacerdos, pollice signans Evangelium lectum signo Crucis, dicat, deosculando illud: Per evangelica dicta, etc. et Diaconus respondeat: Amen. »
+1288. At the Credo. « At the end of the Gospel the priest, coming to the middle of the altar, says Credo in unum Deum, if it is to be said. When the ministers have come to the altar, the subdeacon offers the book to the priest to be kissed, the deacon pointing out the Gospel to him with his finger (unless Mass is celebrated for the dead, or the Passion has been read); and the priest, signing the Gospel that was read with the sign of the cross with his thumb, says as he kisses it: Per evangelica dicta, etc., and the deacon answers: Amen. »
+
+[1288b | 374]
+Tunc vadat ad cornu Evangelii, ubi cum Ministris Credo prosequatur. (V. n.° 824.) (Miss.) Cum dicit: Et incarnatus est, tunc non genuflectat.
+Then he goes to the Gospel corner, where he continues the Credo with the ministers. (See n. 824.) (Missal.) When he says Et incarnatus est, he does not genuflect at that point.
+
+[1289 | 374]
+1289. Recitato Symbolo, Sacerdos redeat ad medium Altaris. « Et cum Chorus pervenerit ad prædicta verba, ante medium Altaris genua flectat (prout in Missa privata.) Postmodum surgunt omnes; cum autem in Credo dicuntur illa verba: Simul adoratur, etc., debet caput inclinare. (Ibid.)
+1289. When the Creed has been said, the priest returns to the middle of the altar. « And when the choir comes to the words mentioned, he kneels before the middle of the altar (as at a private Mass). Afterwards all rise; and when the words Simul adoratur, etc. are said in the Credo, he must bow his head. (Ibid.)
+
+[1290 | 374]
+1290. Ad Offertorium. « Finito vero Credo vel Evangelio, si Credo non dicitur, Sacerdos dicat: Dominus vobiscum; Oremus; et Offertorium quod Ministri cum eo prosequentur (1). Quo dicto, ad medium Altaris rediens, dicat: Quid retribuam, Domino, pro omnibus quæ retribuit mihi? Calicemque de manu Diaco-{375}ni accipiens, dicat: Calicem salutaris accipiam, et nomen Domini invocabo; deinde, tenens eum ambabus manibus aliquantulum elevatum, dicat: Suscipe, etc. (Ibid.)
+1290. At the Offertory. « When the Credo is finished, or the Gospel if the Credo is not said, the priest says Dominus vobiscum; Oremus; and the Offertory, which the ministers continue with him (1). This said, returning to the middle of the altar, he says: Quid retribuam Domino, pro omnibus quæ retribuit mihi? and taking the chalice from the deacon's hand he says: Calicem salutaris accipiam, et nomen Domini invocabo; then, holding it a little raised with both hands, he says: Suscipe, etc. (Ibid.)
+
+[1290.n1 | 374]
+(1) Non prosequatur Offertorium donec Ministri pervenerint ad Altare. (Ord.)
+(1) He is not to continue the Offertory until the ministers have reached the altar. (Ordinarium.)
+
+[1291 | 375]
+1291. Ad Thurificationem. « Diacono thus offerente in cochleari Sacerdoti ad Benedictionem, benedicat ipsum Sacerdos secundum modum, qui scriptus est supra (n.° 1285.) Deinde assumens manu dextera thuribulum a Diacono sibi traditum brevi intervallo e catenis suspensum, sinistra manu tenens catenarum extremitates, thuribulo signum Crucis faciat super Calicem, postea caput inclinet; deinde ter ante eumdem thurificet, non vibrando in altum thuribulum, sed modice demissa cum thuribulo manu, modiceque subinde elevata, ita ut nunquam supra humerum manus attollantur. Postmodum Tabernaculum Corporis Christi, si fuerit super Altare, ter incenset, vel Crucem, si non fuerit; deinde Thurificationem prosequatur eo modo, quo supra n.° 1108, 1109, 1110, dictum est.
+1291. At the incensation. « When the deacon offers the priest incense in the spoon to be blessed, the priest blesses it in the manner written above (n. 1285). Then, taking in his right hand the thurible, handed to him by the deacon hanging a short way down its chains, and holding the ends of the chains in his left hand, he makes the sign of the cross over the chalice with the thurible and then bows his head; then he incenses it three times in front, not swinging the thurible up high, but lowering his hand a little with the thurible and then raising it a little, so that his hands are never lifted above the shoulder. Afterwards he incenses three times the tabernacle of the Body of Christ, if it is on the altar, or the cross if it is not; then he continues the incensation in the manner described above, nn. 1108, 1109, 1110.
+
+[1292 | 375]
+1292. « Dum autem Sacerdos desierit thurificare, manus junctas teneat ante pectus, stans in fine Altaris, ubi incensare desiit, verso vultu ad Diaconum; deinde, ab illo incensatur ibique lavet manus. » (Ibid.) « Et si SS. Sacramentum fuerit expositum in Altari, Sacerdos descendens a supremo gradu in cornu Epistolæ sistat se versa facie ad populum, et ibidem post Thurificationem lavet manus. » (V. n.° 853.)
+1292. « When the priest has finished incensing, he holds his hands joined before his breast, standing at the end of the altar where he finished incensing, his face turned towards the deacon; then he is incensed by him, and there he washes his hands. » (Ibid.) « And if the Blessed Sacrament is exposed on the altar, the priest comes down from the top step at the Epistle corner and stands facing the people, and there, after the incensation, he washes his hands. » (See n. 853.)
+
+### p3-c2-a4-s4 | §. IV. A Thurificatione usque ad finem Missæ | §. IV. From the incensation to the end of Mass
+
+[1293 | 375]
+1293. Quo facto, Sacerdos reliqua perficiat, ut in Missa privata, hoc excepto quod cantare debet ea quæ scripta sunt ut cantentur. « In omni tempore, Sacerdos sic morose debet perficere ea quæ dicuntur ante ele-{376}vationem Hostiæ, quod nunquam fiat elevatio, quousque cantus Sanctus, etc., non sit terminatus. » (Ibid.)
+1293. This done, the priest does the rest as at a private Mass, except that he must sing what is written to be sung. « At all times the priest must perform what is said before the elevation of the Host so slowly that the elevation is never made until the chant of the Sanctus, etc. is finished. » (Ibid.)
+
+[1294 | 376]
+1294. Ad Pacem. Dicto Hæc sacrosancta commixtio, etc., Sacerdos Calicis labium osculetur, postea Patenam, vel aliquam « sanctam Imaginem, (quæ Pax communiter dicitur), sibi illico porrectam a Diacono, osculetur, dicendo submissa voce: Pax tibi, et Ecclesiæ sanctæ Dei, (quod non faciet in triduo ante Pascha, et in Missis Defunctorum.) (Ibid.) »
+1294. At the Pax. When he has said Hæc sacrosancta commixtio, etc., the priest kisses the lip of the chalice, and then kisses the paten, or some « holy image (which is commonly called the Pax) handed to him at once by the deacon, saying in a low voice: Pax tibi, et Ecclesiæ sanctæ Dei (which he does not do in the three days before Easter, nor in Masses for the dead). (Ibid.) »
+
+[1295 | 376]
+1295. Sumptis ablutionibus more solito, Sacerdos « Calicem deponat » (in medio Altaris a Subdiacono purificandum) moxque se conferat ad cornu Epistolæ, « et cum Ministris stantibus ad dextris ordine supra dicto » (Ord.) dicat Communionem. « Postmodum Sacerdos dicat: Dominus vobiscum, » deinde Orationem vel Orationes post communionem. (Miss.)
+1295. When he has taken the ablutions in the usual way, the priest « puts down the chalice » (in the middle of the altar, to be purified by the subdeacon) and at once goes to the Epistle corner, « and with the ministers standing on his right in the order given above » (Ordinarium) he says the Communion. « Then the priest says Dominus vobiscum, » and then the prayer or prayers after Communion. (Missal.)
+
+[1296 | 376]
+1296. « Quando autem Missa erit de Feria in Quadragesima, post omnes Memorias, dicto a Sacerdote, inclinante caput, cum aliis Ministris Oremus, subjungat Diaconus clara voce: Humiliate capita vestra Deo, et Sacerdos prosequatur Orationem signatam super populum. » (Ibid.)
+1296. « When the Mass is of a feria in Lent, after all the commemorations, when the priest, bowing his head with the other ministers, has said Oremus, the deacon adds in a clear voice: Humiliate capita vestra Deo, and the priest continues with the prayer marked "over the people". » (Ibid.)
+
+[1297 | 376]
+1297. Dicto post Orationes Dominus vobiscum, « Sacerdos stet versus ad Conventum quamdiu dicitur Ite, Missa est, deinde vertat se ad Altare, non se girando. » Si vero dicendum sit Benedicamus Domino, vel Requiescant in pace, dicto Dominus vobiscum, vertat se ad Altare. Cæteris expletis ut in Missa privata, Sacerdos cum Ministris eodem modo et ordine quo venerat ad Sacristiam revertatur.
+1297. When Dominus vobiscum has been said after the prayers, « the priest stands turned towards the community while Ite, Missa est is said, and then turns back to the altar, without turning right round. » If Benedicamus Domino or Requiescant in pace is to be said, he turns to the altar once Dominus vobiscum has been said. The rest being done as at a private Mass, the priest returns to the sacristy with the ministers in the same manner and order in which he came.
+
+### p3-c2-a4-s5 | §. V. De Missa celebranda in quibusdam circumstantiis | §. V. Of celebrating Mass in certain circumstances
+
+[1298 | 376]
+1298. Advertat Sacerdos quæ supra in suo officio {377}omittenda erunt in Missa majori, tam profestis diebus, quam cæteris diebus minoris solemnitatis; (V. n.° 1009, et seq.) et in Missis de Requiem, (V. ad calcem.): in quibus omnibus Missis, ubi competens numerus Fratrum fuerit, Ministri ut supra requisiti semper ei assistere debebunt. De his autem quæ addenda sunt in Missa majori coram SS. Sacramento in Tabernaculo occluso, vel patenter exposito requirat n.° 841 et seq. et n.° 847 et seq.
+1298. Let the priest note what, of his office as given above, is to be left out at the High Mass, both on ferial days and on the other days of lesser solemnity (see n. 1009 ff.), and in Requiem Masses (see at the end of the book): at all these Masses, where there is a sufficient number of friars, the ministers required above must always assist him. As for what is to be added at the High Mass before the Blessed Sacrament shut in the tabernacle or openly exposed, let him look up n. 841 ff. and n. 847 ff.
+
+[1299 | 377]
+1299. « Ubi in diebus solemnibus, propter paucitatem Fratrum, prædicta Ministrorum solemnitas servari non poterit prout commodius et honestius poterit observetur. » (Miss. 33.) Tunc enim Sacerdos defectui majorum Ministrorum per se supplere debebit, prout fieri solet, hoc modo:
+1299. « Where on solemn days, because the friars are few, the solemnity of the ministers described cannot be kept, let it be observed as conveniently and becomingly as possible. » (Missal, 33.) For then the priest himself must make up for the lack of the major ministers, as is usually done, in this way:
+
+[1300 | 377]
+1300. Sessum non eat post Orationes, sed dicta Epistola, quam cantat in loco consueto aliquis Lector Superpelliceo indutus (Miss. rom.), vel aliquis Frater in Choro (V. n.° 930), Calicem quem in principio Missæ asportavit, ad Altare præparet, ut fieri solet in Missa privata, ministrantibus Acolythis; præterea in cantandis Flectamus genua, Levate ante Orationes (in quo casu genua flectat), et Evangelio ad cornu Altaris, et Humiliate, etc., et Ite Missa est, vel Benedicamus, vel Requiescant in pace, Diaconi partem impleat. Cætera more solito perficiat.
+1300. He does not go to sit after the prayers; but when the Epistle has been said, which some lector vested in a surplice sings in the usual place (Roman Missal), or some friar in the choir (see n. 930), he prepares at the altar the chalice that he brought at the beginning of Mass, as is done at a private Mass, the acolytes serving; besides this he fills the deacon's part in singing Flectamus genua and Levate before the prayers (in which case he kneels), and the Gospel at the corner of the altar, and Humiliate, etc., and Ite Missa est, or Benedicamus, or Requiescant in pace. The rest he does in the usual way.
+
+### p3-c2-a4-s6 | §. VI. De celebratione Missæ coram Summo Pontifice, Cardinali Legato sedis apostolicæ, Archiepiscopo, aut Episcopo in sua residentia | §. VI. Of celebrating Mass before the Supreme Pontiff, a Cardinal Legate of the Apostolic See, an Archbishop, or a Bishop in his own see
+
+[1301 | 377]
+1301. Celebraturus Sacerdos coram Summo Pontifice, sistat se ante infimum gradum Altaris a cornu Evangelii ante ipsum Pontificem, ubi genuflexus expectat: accepta benedictione erigit se, et stans aliquan-{378}tulum versus ad Altare, incipiat Missam. Si autem sit coram Cardinale Legato Sedis Apostolicæ, Patriarcha, Archiepiscopo, aut Episcopo in sua residentia vel loco jurisdictionis, stans ante infimum gradum a cornu Evangelii, ut supra, expectat: dato signo, facit profundam reverentiam Prælato, et versus ad Altare incipit Missam.
+1301. A priest who is to celebrate before the Supreme Pontiff stands before the lowest step of the altar at the Gospel corner, facing the Pontiff himself, where he waits kneeling; having received the blessing he rises and, standing a little turned towards the altar, begins the Mass. If it is before a Cardinal Legate of the Apostolic See, a Patriarch, an Archbishop, or a Bishop in his own see or place of jurisdiction, he waits standing before the lowest step at the Gospel corner, as above: when the sign is given he makes a profound reverence to the prelate and, turned to the altar, begins the Mass.
+
+[1302 | 378]
+1302. Solemniter celebrans coram Summo Pontifice, aut alio ex Prælatis prædictis in Ecclesiis eorum jurisdictionis, stans a sinistris Prælati faciat cum eo confessionem, et ubi dicit: Vobis Fratres, dicat: Tibi Pater; et similiter in fine ubi dicit: Vos, Fratres, dicat: Te Pater.
+1302. One who celebrates solemnly before the Supreme Pontiff, or one of the other prelates named, in the churches of their jurisdiction, makes the confession with him standing on the prelate's left; and where he says Vobis Fratres he says Tibi Pater; and likewise at the end, where he says Vos, Fratres, he says Te Pater.
+
+[1303 | 378]
+1303. Facta confessione, si coram Summo Pontifice celebret genuflectat; si coram aliis Prælatis inclinet profunde, et ascendens ad medium Altaris ante infimum gradum, ibi incipiat secreto: Aufer a nobis, etc...
+1303. When the confession has been made, if he celebrates before the Supreme Pontiff he genuflects; if before other prelates he bows profoundly; and going up to the middle of the altar from before the lowest step, he there begins secretly: Aufer a nobis, etc...
+
+[1304 | 378]
+1304. Dicto Evangelio, Summo Pontifici, aut aliis prædictis liber Evangeliorum defertur osculandus: et tunc Celebrans non osculatur librum, nec dicit: Per Evangelica dicta, etc... Si adsint plures Prælati simul, digniori tantum defertur liber osculandus; si sint æquales nulli; neque defertur Vicario Apostolico, neque Commendatario, seu ejusdem Procuratori, neque aliis in hac Rubrica non nominatis. Principibus autem magnis sæcularibus (non autem inferioribus laicis), alius liber deferendus est, non idem ipse Celebrantis, qui proprium eo casu semper debet osculari librum.
+1304. When the Gospel has been said, the book of the Gospels is taken to the Supreme Pontiff, or to the others named, to be kissed: and then the celebrant does not kiss the book, nor say Per Evangelica dicta, etc... If several prelates are present together, the book is taken to be kissed only to the most dignified; if they are equal, to none; nor is it taken to a Vicar Apostolic, nor to a Commendatory, or his Procurator, nor to others not named in this rubric. To great secular princes (but not to lesser lay persons) another book is to be taken, not the celebrant's own, who in that case must always kiss his own book.
+
+[1305 | 378]
+1305. In Missa solemni Diaconus, porrecto Celebranti instrumento Pacis osculando, accedat ad Prælatum, et alios supradictos, quibus idem instrumentum porrigat.
+1305. At a solemn Mass the deacon, having handed the celebrant the instrument of the Pax to be kissed, goes to the prelate and the others named above and hands them the same instrument.
+
+[1306 | 378]
+1306. Celebrans, dicto Placeat tibi sancta Trinitas etc., dicat: Benedictio Dei Omnipotentis, et convertens se ad Summum Pontificem (quando adest) genuflexus, ad Cardinalem vero, vel alium ex supradictis Prælatis, {379}capite inclinato, quasi licentiam petens benedicendi, prosequatur Patris et Filii, etc.,... benedicens adstantes a parte, ubi non assistit Pontifex, aut alius ex Prælatis prædictis. Si autem celebravit coram Patriarcha, Archiepiscopo, et Episcopo extra ejus jurisdictionem, absque alio respectu, ut cæteris, qui intersunt modo consueto benedicet.
+1306. The celebrant, having said Placeat tibi sancta Trinitas, etc., says Benedictio Dei omnipotentis, and turning, kneeling, to the Supreme Pontiff (when he is present), or with his head bowed to a Cardinal or another of the prelates named, as if asking leave to bless, he continues Patris et Filii, etc.,... blessing those present on the side where the Pontiff, or other of the prelates named, is not. If he has celebrated before a Patriarch, Archbishop or Bishop outside his jurisdiction, he blesses in the usual way, without any other regard, as for the others who are present.
+
+[1307 | 379]
+1307. Finito Evangelio facit convenientem reverentiam, juxta qualitatem prædictorum Prælatorum. (1).
+1307. When the Gospel is finished he makes the fitting reverence, according to the rank of the prelates named. (1)
+
+[1307.n1 | 379]
+(1) Cum Episcopus Missam privatam celebrare voluerit, serventur ea quæ in Cærem. Episcop. L. I. C. XXIX habentur; si vero Missæ solemni assistere vel eam celebrare debuerit, juxta idem Cæremoniale omnia perficiantur. (V. L. II. C. VIII, et IX.)
+(1) When a bishop wishes to celebrate a private Mass, what is given in the Cæremoniale Episcoporum, Book I, ch. 29, is observed; if he is to assist at a solemn Mass or to celebrate it, everything is done according to the same Ceremonial. (See Book II, ch. 8 and 9.)

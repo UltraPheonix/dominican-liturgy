@@ -478,9 +478,10 @@ function sing(text, voice, cad, opts) {
   if (voice === 'S') return turba(text, cad);
   throw new Error('voice C | X | S');
 }
-// the voice letters as the Missal prints them, in red on the page (C, ✠, S); <sp>+</sp> drew a dagger, so the cross is
-// written as the character itself
-const SIGN = {C: '<sp>C</sp>', X: '✠', S: '<sp>S</sp>', L: ''};
+// the voice letters as the Missal prints them (M39 p. 141: red C, S, ✠ before the words, no period), quiet: C and S in red
+// small capitals, the cross as the character itself (<sp>+</sp> drew a dagger); the page draws the cross smaller with
+// fonts/hw-cross.ttf (style.css, .hw-pp-chant)
+const SIGN = {C: '<sc>c.</sc>', X: '✠', S: '<sc>s.</sc>', L: ''};   // periods after C and S: Joseph, 2 Dec 2026
 // members: [{r: member result, bar: ',' | ';' | ':' | '::' (default ':'), sign: true to print the voice letter}]
 function score(members, header) {
   header = header || {};

@@ -150,3 +150,28 @@ whose parts carry no gabc. Text-layer searches in g28pages.json find the pages q
    the staves (tools/handoff/scratch/g28w/staffs.py with XA=3300, XB=4700 for a right page; 700/2250 for a left page), and read
    staff by staff.
 4. Send the coordinator a short status message after each Mass of the Kyriale.
+
+## 2 Dec 2026, 21:25: the Kyriale is under way (Joseph: "work on the kyriale with the remaining usage credits")
+Three helpers transcribe it from the 1928 scan. Each writes gabc/op-g28-ky-<MASS>-<part>.gabc, op-g28-credo-<N> and
+op-g28-resp-<name>, and keeps a manifest of finished pieces in tools/g28/kyriale/{A,B,C}.json:
+- A: I, II, III, IV
+- B: V, VI, VIII, VII cross-references, the responses
+- C: Credo III, IX, X, XII, XI, XIII, XIV
+
+To resume, read the manifests and finish whatever piece is missing. Then do the wiring, which the coordinator owns:
+- D.kyriale ids;
+- ORD_FALLBACK from the book's cross-references;
+- Joseph's rulings: XII is the default on the Sundays of Advent and Lent; IX, X and XIII are offered as alternatives;
+  Sanctus and Agnus in IV follow the day's rank; free mixing except on ferias.
+
+The p. 155* citations in app.js are now p. 160*.
+Wiring done by the coordinator (local, 2 Dec, 21:45):
+- **Loader:** js/app.js has a KY28 loader (top of file). `python3 tools/g28/kyriale/wire.py` fills its list from the manifests;
+  it wires only files whose gabc exists, and each 1928 file replaces the 1950 GregoBase piece of the same name.
+- **Kyrie XII** is the default on the Sundays of Advent and Lent (p. 123*, Joseph).
+- **"Mix parts (p. 160*)"** in Options: four selects, Kyrie, Gloria, Sanctus, Agnus, from any Mass. They are off on ferias
+  (Missa VIII). In the address they show as `kyp=ky.XIII,sa.IX`. Tested in Chrome on Adv1, S1203 and Quad1m.
+- **Still to do:** run wire.py when the manifests are complete; check one day per Mass; mass_sweep.
+21:45: Joseph ran out of credits and the helpers were stopped. The manifests tools/g28/kyriale/{A,B,C}.json list what is finished
+(A: I, II in progress; B: V, VI, VIII, responses in progress; C: Credo III, IX in progress). To resume, carry on from each manifest's
+last piece in the same order, then run wire.py, the Chrome check, mass_sweep, and push when Joseph says.

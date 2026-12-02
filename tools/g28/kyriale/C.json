@@ -1,0 +1,220 @@
+[
+ {
+  "file": "op-g28-credo-III",
+  "name": "Credo III",
+  "mass": "Credo",
+  "part": "credo",
+  "page": "157*-160*",
+  "g50_diffs": "G50 has no Credo III (not in GregoBase source 14); scan read twice (by eye, then checked against the note-head detector staff by staff); mode I as printed before the clef (p. 157*)"
+ },
+ {
+  "file": "op-g28-ky-IX-kyrie",
+  "name": "Kyrie IX",
+  "mass": "IX",
+  "part": "kyrie",
+  "page": "140*",
+  "g50_diffs": "G50 has no Mass IX (not in GregoBase source 14); scan read twice, every compound neume checked at 1.5-3x zoom"
+ },
+ {
+  "file": "op-g28-ky-IX-gloria",
+  "name": "Gloria IX",
+  "mass": "IX",
+  "part": "gloria",
+  "page": "140*-142*",
+  "g50_diffs": "G50 has no Mass IX (not in GregoBase source 14); scan read twice, compound neumes checked at zoom"
+ },
+ {
+  "file": "op-g28-ky-IX-gloria-vel",
+  "name": "Gloria IX (vel)",
+  "mass": "IX",
+  "part": "gloria",
+  "page": "140*",
+  "g50_diffs": "G50 has no Mass IX; the alternative intonation only (Glória in excélsis Deo); the Gloria continues from Et in terra as in op-g28-ky-IX-gloria"
+ },
+ {
+  "file": "op-g28-ky-IX-sanctus",
+  "name": "Sanctus IX",
+  "mass": "IX",
+  "part": "sanctus",
+  "page": "142*",
+  "g50_diffs": "G50 has no Mass IX (not in GregoBase source 14); read twice from the scan, neumes checked at zoom"
+ },
+ {
+  "file": "op-g28-ky-IX-agnus",
+  "name": "Agnus IX",
+  "mass": "IX",
+  "part": "agnus",
+  "page": "142*-143*",
+  "g50_diffs": "G50 has no Mass IX; read twice from the scan. As printed: double bar after the first De-i, (p. 142*), half bar after it in the 2nd and 3rd; 2nd Agnus begins A(c), 1st and 3rd A(fED)"
+ },
+ {
+  "file": "op-g28-ky-IX-ite",
+  "name": "Ite IX",
+  "mass": "IX",
+  "part": "ite",
+  "page": "143*",
+  "g50_diffs": "G50 has no Ite IX; read from the scan. Deo gratias is a second text line under the Ite notes, printed without R.; written out to the same notes"
+ },
+ {
+  "file": "op-g28-ky-X-kyrie",
+  "name": "Kyrie X",
+  "mass": "X",
+  "part": "kyrie",
+  "page": "143*-144*",
+  "g50_diffs": "vs G50 8040 (p. 152*): G28 Chri-ste (no accent), G50 Chrí-ste; G28 last e-lé-i-son ends d without mora, G50 d.; G28 last Ký-ri-e has a comma. Notes otherwise identical.",
+  "ruling": "p. 143* prints no flat before e-lé-i-son in the 1st Kyrie and the Christe (printed in the 3rd and 4th, p. 144*). By Joseph's ruling on flats printed in part of a piece (Sanctus II), the flat is carried through as in G50."
+ },
+ {
+  "file": "op-g28-ky-X-gloria",
+  "name": "Gloria X",
+  "mass": "X",
+  "part": "gloria",
+  "page": "144*-145*",
+  "g50_diffs": "vs gabc/opX-gloria (G50 p. 153*ff): notes identical. G28 Amen prints the flat after the first climacus (before the g virga), G50 at the start; bars: G28 double bar after hominibus (G50 half), half bars after Deus, (before Rex), Fili, unigenite, Deus, (before Agnus), suscipe, Altissimus, where G50 has none or a quarter bar; text: G28 Adorámus, omní-po-tens, Spí-ri-tu (no comma).",
+  "ruling": "p. 145* prints depre-cá-ti-onem, a misprint. Corrected to deprecatiónem by Joseph's ruling on clear misprints, with a % comment giving the printed form."
+ },
+ {
+  "file": "op-g28-credo-II",
+  "name": "Credo II",
+  "mass": "X",
+  "part": "credo",
+  "page": "145*-148*",
+  "g50_diffs": "vs G50 7480 (p. 154*): notes identical, syllable by syllable. Amen: G28 sets men. under the final ed-d (G50 puts all of it on A-). Bars: G28 has half bars where G50 has a few (:) / (;1) / (;6) variants.",
+  "ruling": "G28 prints the flat only on some g's; carried through as in G50 (Sanctus II ruling) on Pa-trem, Je-sum, (ex) Pa-tre, fa-cta, Cru-ci-, Pi-lá-to, tér-ti-a, déx-te-ram, Fi-li-óque, sǽ-cu-li."
+ },
+ {
+  "file": "op-g28-ky-X-sanctus",
+  "name": "Sanctus X",
+  "mass": "X",
+  "part": "sanctus",
+  "page": "148*-149*",
+  "g50_diffs": "vs gabc/opX-sanctus (G50 p. 157*f): notes identical. G28 has half bars after Dóminus and Benedíctus, where G50 has none, and double bars after the 1st and 2nd Sanctus and the 1st Hosanna; et (pleni sunt) is printed as a quilisma pes (jwk), G50 jk.",
+  "ruling": "no flat printed on gló-ri-a (G50 ixih); carried through as in G50 (Sanctus II ruling)."
+ },
+ {
+  "file": "op-g28-ky-X-agnus",
+  "name": "Agnus X",
+  "mass": "X",
+  "part": "agnus",
+  "page": "149*",
+  "g50_diffs": "vs gabc/opX-agnus: notes identical. G28: a double bar after the 1st De-i, (G50 asterisk + quarter bar), half bars elsewhere; mun-di, with a comma (G50 mundi :)."
+ },
+ {
+  "file": "op-g28-ky-X-ite",
+  "name": "Ite X",
+  "mass": "X",
+  "part": "ite",
+  "page": "149*",
+  "g50_diffs": "vs G50 8039 (p. 158*): notes identical. G28 has half bars between the melisma groups; Deo gratias is printed as a second text line under the Ite (no R.), written out to the same notes."
+ },
+ {
+  "file": "op-g28-ky-XII-kyrie",
+  "name": "Kyrie XII",
+  "mass": "XII",
+  "part": "kyrie",
+  "page": "152*-153*",
+  "g50_diffs": "vs G50 7298 (p. 161*): notes identical. G28 Ký-ri-e (G50 Ky-ri-e in the 1st Kyrie); a half bar after Christe, (G50 none).",
+  "ruling": "flats printed only on the 1st and 2nd e-lé-i-son and the 4th Ký-ri-e; carried through as in G50 (Sanctus II ruling).",
+  "source": "transcribed from G28 pp. 152*-153* and checked against G50 7298 (identical notes)"
+ },
+ {
+  "file": "op-g28-ky-XI-gloria",
+  "name": "Gloria XI",
+  "mass": "XI",
+  "part": "gloria",
+  "page": "150*-151*",
+  "source": "from G50 7311, checked against G28 pp. 150*-151*",
+  "g50_diffs": "notes and bars agree with the scan; text and syllable division set as printed in G28 (sús-ci-pe, de-pre-ca-ti-ó-nem, pro-pter, ma-gnam, A-gnus, Chri-ste, San-cto, bo-næ, Pa-tris, san-ctus); the vel intonation split into its own file."
+ },
+ {
+  "file": "op-g28-ky-XI-gloria-vel",
+  "name": "Gloria XI (vel)",
+  "mass": "XI",
+  "part": "gloria",
+  "page": "150*",
+  "source": "from G50 7311 (its vel line), checked against G28 p. 150*",
+  "g50_diffs": "none"
+ },
+ {
+  "file": "op-g28-ky-XI-sanctus",
+  "name": "Sanctus XI",
+  "mass": "XI",
+  "part": "sanctus",
+  "page": "151*-152*",
+  "source": "from G50 7312, checked against G28 pp. 151*-152*",
+  "g50_diffs": "none in notes or bars; syllable division as printed (San-ctus, dí-ctus)."
+ },
+ {
+  "file": "op-g28-ky-XI-agnus",
+  "name": "Agnus XI",
+  "mass": "XI",
+  "part": "agnus",
+  "page": "152*",
+  "source": "from G50 7313, checked against G28 p. 152*",
+  "g50_diffs": "none in notes; the bar inside the ré/no melisma is a short quarter bar in G28 (G50 ;3), written (,)."
+ },
+ {
+  "file": "op-g28-ky-XIII-kyrie",
+  "name": "Kyrie XIII",
+  "mass": "XIII",
+  "part": "kyrie",
+  "page": "153*",
+  "source": "from G50 7950, checked against G28 p. 153*",
+  "g50_diffs": "notes identical; G28 prints Chri-ste (no accent; G50 Chrí-ste). Mode I is printed before the clef.",
+  "ruling": "flats carried through as in G50."
+ },
+ {
+  "file": "op-g28-ky-XIII-gloria",
+  "name": "Gloria XIII",
+  "mass": "XIII",
+  "part": "gloria",
+  "page": "153*-155*",
+  "source": "from G50 7951, checked against G28 pp. 153*-155*",
+  "g50_diffs": "notes identical; syllable division as printed in G28 (pro-pter, Chri-ste, sús-ci-pe, no-stram, Pa-tris); G28 quarter bars (,) where G50 has (,3). Mode IV as printed."
+ },
+ {
+  "file": "op-g28-ky-XIII-gloria-vel",
+  "name": "Gloria XIII (vel)",
+  "mass": "XIII",
+  "part": "gloria",
+  "page": "153*",
+  "source": "from G50 7951 (its vel line), checked against G28 p. 153*",
+  "g50_diffs": "none"
+ },
+ {
+  "file": "op-g28-ky-XIII-sanctus",
+  "name": "Sanctus XIII",
+  "mass": "XIII",
+  "part": "sanctus",
+  "page": "155*",
+  "source": "from G50 7952, checked against G28 p. 155*",
+  "g50_diffs": "notes identical; G28 Be-ne-dí-ctus; quarter bars (,) where G50 has (,1)/(,3). Mode II as printed."
+ },
+ {
+  "file": "op-g28-ky-XIII-agnus",
+  "name": "Agnus XIII",
+  "mass": "XIII",
+  "part": "agnus",
+  "page": "155*-156*",
+  "source": "from G50 7953, checked against G28 pp. 155*-156*",
+  "g50_diffs": "notes identical; G28 prints do-na (G50 dó-na)."
+ },
+ {
+  "file": "op-g28-ky-XIV-sanctus",
+  "name": "Sanctus XIV",
+  "mass": "XIV",
+  "part": "sanctus",
+  "page": "156*",
+  "source": "from G50 7322, checked against G28 p. 156*",
+  "g50_diffs": "notes identical; G28 Be-ne-dí-ctus, tu-a. (G50 tu-a,); half bars (;) where G50 has (;3)."
+ },
+ {
+  "file": "op-g28-ky-XIV-agnus",
+  "name": "Agnus XIV",
+  "mass": "XIV",
+  "part": "agnus",
+  "page": "156*-157*",
+  "source": "from G50 7323, checked against G28 pp. 156*-157*",
+  "g50_diffs": "none"
+ }
+]

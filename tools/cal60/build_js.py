@@ -74,6 +74,29 @@ for b in last['beati']:
                 if int(str(p)[:n]) in prov: ps.append(int(str(p)[:n])); break
     t = re.sub(r'\s*\*\s*Indica.*$', '', b['title']).strip()
     beati.append(['%02d%02d' % (b['month'], b['day']), t, ps])
+# the Blesseds' Masses (coordinator, 3 Dec. 2026: "map the pre-1939 ones to their existing keys"): a Blessed whose Mass the
+# Missal of 1939 prints (its prayers are on the site, data/orations.js, read from M39) gets that key, beati[i][3]; one added
+# after 1939 gets the Common the Ordo cites (beati[i][4] = [key, name, M39 page]; Joseph, 3 Dec.: "use the Common the Ordo
+# cites for each one"). The Elencus Beatorum cites none; only B. Hyacinthus Cormier has a citation, under his convent
+# (Ordo 2026, 21 May: "M33: 18*2; M39: 22*2; M65: [18]2" -> M39 22*, the Common of a Confessor not a Bishop)
+from keys60 import COMMON_M39
+s = open(os.path.join(ROOT, "data/orations.js")).read(); ORA = json.loads(s[s.index('{'):s.rindex('}') + 1])
+MONA = ['Ian', 'Feb', 'Mart', 'Apr', 'Maii', 'Iun', 'Iul', 'Aug', 'Sept', 'Oct', 'Nov', 'Dec']
+def beatus_key(md, t):
+    tk = tokens(t) - {'beati', 'beata', 'beatu', 'beato'}
+    best, bs = None, 0
+    for k, m in M.items():
+        if not re.match(r'S\d{4}', k) or k not in ORA: continue
+        mt = re.sub(r'^.*?— ', '', m.get('title', ''))
+        n = len(tk & tokens(mt))
+        same_day = m.get('title', '').startswith('%d %s.' % (int(md[2:]), MONA[int(md[:2]) - 1])) or m.get('title', '').startswith('%d %s ' % (int(md[2:]), MONA[int(md[:2]) - 1]))
+        sc = n + (1 if same_day else 0)
+        if n and sc > bs: best, bs = k, sc
+    return best if bs >= 2 else None
+for b in beati:
+    k = beatus_key(b[0], b[1])
+    if k: b.append(k)
+    elif re.search(r'Cormier', b[1]): b += [None, [COMMON_M39['22'][0], COMMON_M39['22'][1], '22*']]
 # the particular calendars of the dioceses of the Province of the Holy Name (the latest Ordo's "Festivitates particulares in
 # dioecesibus"): fixed days only; the feasts of a single house ("[In conventu ...]") and the movable days are left out
 MON = {'Ian': 1, 'Jan': 1, 'Feb': 2, 'Mar': 3, 'Apr': 4, 'Mai': 5, 'May': 5, 'Iun': 6, 'Jun': 6, 'Iul': 7, 'Jul': 7, 'Aug': 8, 'Sep': 9, 'Oct': 10, 'Nov': 11, 'Dec': 12}

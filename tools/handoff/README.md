@@ -1,6 +1,8 @@
 # >>> "CONTINUE" STARTS HERE (state at 2 Dec 2026, ~21:05 Rome; pushed as the version after v287) <<<
 Joseph's rules for this phase: up to 4 helpers; **push only when Joseph says "push"**; give him an update on request.
 Read RULINGS.md (new section "2 Dec 2026, night"). Each helper's exact state and resume steps are in tools/handoff/state/:
+- **KYRIALE IN PROGRESS** (2 Dec 21:45): ~32 of ~59 pieces read from the 1928 scan; see graduale.md, last sections, and
+  tools/g28/kyriale/{A,B,C}.json. Kyrie XII default and "Mix parts" are built (local).
 - **graduale.md**: the 1928 Graduale (Joseph sent it 2 Dec): page index and Kyriale map are built, no chant transcribed yet.
   Next: Kyriale (~59 pieces), then check the G28 Masses, EpiDom1/PentDom1, the Ember Saturday Alleluias, C104s, S0609b,
   S1119, the text-only votive chants, the Paschal Alleluias, the votive Tract and the Seven Sorrows Alleluia.

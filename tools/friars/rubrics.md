@@ -1,0 +1,297 @@
+# The rubrics of the Mass for the friars in choir (Joseph, 3 Dec 2026: "For friars")
+
+Every rubric of the Mass that the books address to the friars in choir (the community, "Fratres", "Chorus",
+"Conventus"), as distinct from the priest and the ministers of the altar. Each has an id (F..) that data/friars.js uses.
+
+## Sources (Dominican books only)
+- **M39** Missale O.P. 1939, front matter, read on the text layer tools/orat39/m39lin.txt (scan /home/claude/dl/missal/M39.pdf):
+  "De genuflexionibus" p. 37; "De Officio ministrorum altaris in Missa majori" pp. 40-45 (nn. 1-33); "De sacra Communione"
+  pp. 45-46 (nn. 1-16). Printed page = 2 x @@PAGE - 2 (left column) or - 1 (right). The site's ids (rubrics.html,
+  data/rubtext.js): ministri-*, communio-p-*.
+- **Caer.** Caeremoniale juxta ritum S. Ordinis Praedicatorum (Jandel, 1869), /home/claude/dl/caer/caer1869.pdf (no text
+  layer; OCR at 300 dpi, /tmp/caer/hi/p-NNN.txt; pdf page = printed page + 16 for pp. 195-388). Read: Pars II, Cap. II ("De caeremoniis quae
+  communiter ab omnibus aut pluribus fiunt"), Art. II "De ordine et habitu servando in Choro in celebratione Missae
+  Conventualis", nn. 683-707, pp. 195-202, and Art. IV "De inclinationibus aliisque hujusmodi actibus faciendis a Fratribus
+  qui Altari non deserviunt", nn. 736-806, pp. 209-228; Pars III, Cap. II ("De Sacerdote"), Art. V "De sacra Communione"
+  (the index of matters says Art. VI), nn. 1308-1315, pp. 379-382. nn. 705 and 787-789 checked on the scan image.
+  Cited "Caer. O.P. 1869, n. X, p. Y" (coordinator). The Caeremoniale itself cites its sources: (Miss.) the Missal, (Ord.)
+  the Ordinarium, (Const.) the Constitutions, (Collect.) the Collectarium, (Cerem.) older ceremonials.
+- **M65** Missale O.P. 1965 (the 1960 calendar's Missal), /home/claude/dl/m65/M65.pdf, Ritus: "De officio ministrorum altaris
+  in Missa maiori" pp. xlvi-l (pdf 24-26), "De sacra Communione" p. l (pdf 26); OCR /tmp/fr/x2[4-6]-*_[LR].txt (pdf page
+  split into its two printed pages). Its Rubricae generales (tools/cal60/m65_rubricae_ocr.txt) say nothing of the choir's
+  postures. **M65's Ritus is the 1965 text** (Ecce Agnus Dei and "Corpus Christi. Amen" at the Communion, the oratio
+  fidelium, no Confiteor before Communion): see the questions.
+- No other Caeremoniale O.P. in tools/ or /home/claude/dl (searched for caer*, cerem*, ordinari*). The English
+  ceremonial of 1877 (/home/claude/dl/caer/ceremonial-1877.pdf) "does not touch upon those [ceremonies] which are purely
+  conventual" (its preface): not used.
+
+## Which applies in which calendar
+- **1939:** M39 wherever it speaks; the Caeremoniale for all the M39 does not say (the choir's postures, the
+  prostrations). Where they differ, the Missal (coordinator's rule); no conflict was found for the choir: the Caeremoniale
+  quotes the Missal of its day word for word in nn. 683-685, 701, 704, 1308-1315, and M39 repeats the same text.
+- **1960:** M65 wherever it speaks (it changes the Gospel, the Credo, the Flectamus genua, the incensing of the community,
+  the Pax and the friars' Communion: see "Differences"); the Caeremoniale (never replaced in the books we have) for the rest.
+
+## The day's kind of prostration (Caer. nn. 787-789, pp. 223-224) — used by F28-F33
+- **A, full** (n. 787): "In Missa Solemni fiunt prostrationes ut sequitur: Ad primam Collectam post Dominus vobiscum, et ad
+  primam Postcommunionem, et ad Orationem pro Ecclesia, et post cantatum Sanctus usque ad Agnus exclusive, videlicet: in
+  omnibus Missis Feriarum Quadragesimae, a Feria IV. Cinerum usque ad Feriam IV. Hebdomadae sanctae, etiamsi non fiat
+  Officium de Feria, sed de Octava aut de Sancto; item in Missis propriis de Feria, aut de Vigilia (exceptis Vigiliis
+  Nativitatis et Epiphaniae D.), aut pro Defunctis, extra Tempus Paschale, si tamen fiat Officium de Feria."
+- **B, as A but not at the prayers** (n. 788): "Item ut supra, praeterquam ad Orationes, quando in Profestis diebus extra
+  Tempus Paschale celebratur Missa Dominicalis quae in Dominica non fuit celebrata vel Missa de Cruce, vel de Spiritu
+  Sancto, vel de B. V., vel de aliquo Sancto, nisi sint solemnes Votivae."
+- **C, at the elevation only** (n. 789): "Item, post elevationem Calicis usque ad Pater noster tantum, scilicet: in omnibus
+  aliis Missis quantumvis solemnibus quovis tempore; necnon in Missis de quibus in n. praecedenti, celebratis Tempore
+  Paschali, vel Feriarum et Vigiliarum extra Quadragesimam quando non fit Officium de Feria."
+- When there are no prostrations at the prayers: a profound bow at the first Collect, the first Postcommunion and the
+  prayer for the Church (n. 767, p. 218: "nisi fiant prostrationes").
+- Implemented (js/app.js friarsProstr): A = a Mass of a Lenten feria (Ash Wednesday to Wednesday of Holy Week, not a
+  Sunday); or, outside Paschaltide, a Mass of a feria, a vigil (not 24 Dec., 5 Jan.) or for the Dead on a day whose Office is
+  of the feria (the engine's office.kind 'temporal' on a ferial day, or 'vigil'). B = on a weekday outside Paschaltide, a
+  Sunday's Mass said on a weekday, or a votive Mass that is not solemn. C = all else. Both calendars (question Q2).
+- Prostration "super formas" (n. 781, p. 222): "quando flexis genibus cum cubitis et corpore procumbimus et prosternimur
+  super formas, vel super genua, quando non habemus formas" — kneeling, the elbows and body bent down on the forms (the
+  long kneeling benches of the stalls), or on the knees where there are none. The venia (n. 791, p. 224): "extensio
+  totius corporis in terram, non super ventrem, sed super latus dextrum, tibiam unam super aliam tenendo".
+
+## The rubrics, in the order of the Mass
+Form: **id** · point of the Mass · Latin · source · English (ours, AI) · calendars · forms (s sung, m solemn, c conventual,
+l low).
+
+### Asperges (Sundays; the strip "rAs")
+- **F01** · sprinkling · "postmodum Fratres, incipiens a dextris … Post Fratres Clericos, aspergantur Conversi; postmodum
+  saeculares tantum in choro existentes" · M39 p. 40 n. 2 (ministri-ii-2/3) = Caer. n. 683-684, pp. 195-196 · The priest
+  sprinkles the friars after the ministers (the Master of the Order, if present, and on Doubles the cantors first), beginning
+  with the right choir (a Prelate in the left choir first, as the rubric details); then the lay brothers. · 1939.
+  M65 p. xlvi n. 2: "postea Cantores, si stant in medio; postmodum Priorem provincialem in propria provincia; demum fratres,
+  incipiens a choro dextro. Post fratres clericos asperguntur fratres cooperatores, postmodum fideles." · 1960. · smc
+- **F02** · while sprinkled · "Dum autem Fratres asperguntur stent erecti versi ad invicem … solentque caput discoopertum
+  inclinare" · Caer. n. 686, p. 196 (and n. 752, p. 214) · They stand upright facing one another and bow the uncovered head
+  as the water reaches them. · both · smc
+- **F03** · Gloria Patri of the Asperges · "Gloria Patri … aut in Antiphonis ad aspersionem Aquae benedictae et ad Introitum
+  Missae, post expletum Versum reverenter inclinent … usque ad genua versi ad invicem" · Caer. n. 758, p. 215; n. 687 p. 196 ·
+  At the Gloria Patri they bow to the knees, facing one another. · both · smc
+- **F04** · Ostende … Exaudi nos · "Fratribus interim stantibus versis vultibus ad Altare, et ad praedicta simul
+  respondentibus" · Caer. n. 687, p. 197 · They stand turned to the altar and answer together. · both · smc
+
+### At the foot of the altar and the Introit (sections "foot", "rIn")
+- **F05** · the entrance · "Incoepto itaque a Choro post Introitum Gloria Patri … praedicti ministri procedant ad altare" ·
+  M39 p. 40 n. 3 (ministri-iii-1); M65 p. xlvi n. 3 ("Incepto a choro post antiphonam ad Introitum Gloria Patri") · The choir
+  sings the Introit; the ministers come out when it has begun the Gloria Patri (or the verse). The Books give the choir no
+  part in the Confiteor at the foot of the altar, which the ministers say alone. · both · mc (s: the priest)
+- **F06** · Introit · "Officium seu Introitus … cantatur a toto Choro usque ad Versum … Gloria Patri ab illo vel illis qui
+  inchoaverunt cantatur, ceteris Fratribus inclinantibus usque ad genua (illi vero post cantatum Gloria Patri inclinent)" ·
+  Caer. n. 689, p. 197 · The whole choir sings the Introit; at the Gloria Patri, sung by those who intoned, the others bow to
+  the knees (the intoners bow after it). · both · smc
+- **F07** · the posture for the chants · "Dum autem Officium et omnia praedicta cantantur, stet Chorus contra Chorum, nisi
+  aliqui ad librum stare voluerint, et similiter dum cantantur Sequentia, Offertorium et Communio" · Caer. n. 691,
+  pp. 197-198 · While the Introit, Kyrie, Gloria, Sanctus and Agnus Dei are sung the choir stands, side facing side. · both · smc
+- **F08** · Salve sancta parens · "In Missa de B. Maria Virgine, ad verba: Salve Sancta Parens, Chorus contra Chorum
+  utrumque genu flectere debet" · Caer. n. 775, p. 220 (Const.) · At Salve sancta parens the choir kneels on both knees,
+  side facing side. (M39 p. 40 n. 3: the ministers "nec flectant genua cum dicitur Salve sancta parens".) · both · smc; shown
+  when the Introit is Salve sancta parens.
+- **F09** · Low Mass · "In Missis planis, seu lectis … Fratres solent ad Evangelium surgere … Item prostrationes, tam feriales
+  quam alias, praeterquam ad Orationes, debent facere. De caetero, manent genuflexi, corpore erecto, a principio Missae
+  usque ad ultimum Evangelium, interim pie orantes et Missam audientes" · Caer. n. 707, p. 202 · At a Low Mass the friars
+  kneel upright from the beginning to the last Gospel, praying and hearing the Mass; they rise for the Gospel; they make the
+  prostrations, ferial and others, except at the prayers. · both · l
+
+### Kyrie and Gloria (rKy, rGl)
+- **F10** · Kyrie · "Kyrie alternatim a Choro dextro et sinistro, vel a toto Choro et Organo cantentur … Item Sanctus et
+  Agnus Dei" · Caer. n. 690, p. 197 · The Kyrie is sung by the two sides of the choir in turn (likewise the Sanctus and
+  Agnus Dei), standing side facing side (F07). · both · smc
+- **F11** · intonation of the Gloria · "Dum autem inchoatur Gloria in excelsis, stent Fratres versi ad Altare et discooperto
+  capite" · Caer. n. 691, p. 198 (n. 741 p. 211) · At the intonation they stand turned to the altar, uncovered. · both · smc
+- **F12** · Gloria · "Ad verba Hymni Gloria in excelsis, nempe: Gratias agimus tibi propter magnam gloriam tuam; Jesu
+  Christe; Suscipe deprecationem nostram, et iterum Jesu Christe" · Caer. n. 759, p. 216 ("Quae intelliguntur fieri a
+  Fratribus in Choro tantum") · They bow to the knees, side facing side, at Gratias agimus … gloriam tuam, Jesu Christe,
+  Suscipe deprecationem nostram, and Jesu Christe again. · both · smc (l: kneeling, n. 707)
+
+### The Collects (collect)
+- **F13** · Dominus vobiscum and the prayers · "similiter ad Dominus vobiscum, et ad omnes Orationes (non secretas) ad quas
+  non inclinatur … stent Fratres versi ad Altare et discooperto capite" · Caer. n. 691, p. 198 · At Dominus vobiscum and the
+  prayers they stand turned to the altar, uncovered. · both · smc
+- **F14** · first Collect · n. 767 p. 218 (bow) / n. 787 p. 223 (prostration, A days) · At the first Collect they bow
+  profoundly; on the A days they prostrate on the forms instead. · both · smc (A at l too? no: n. 707 "praeterquam ad
+  Orationes")
+- **F15** · Flectamus genua · "Item, dum cantantur verba: Flectamus genua" · Caer. n. 775, p. 220; M39 p. 37 n. 2 ("Diaconus
+  vero, et omnes alii genua flectunt") · At Flectamus genua all kneel; they rise at Levate. · 1939 · smc.
+  M65 p. xlvii n. 6: "post Flectamus genua, omnes, una cum celebrante, flexis genibus, per aliquod temporis spatium in
+  silentio orant; dicto Levate, omnes surgunt" · 1960.
+
+### Lessons, Epistle and the chants after it (collectEnd, rGr)
+- **F16** · lessons and Epistle · "Dum autem dicuntur Lectiones, seu Prophetiae, et Epistola, sedeant" · Caer. n. 691,
+  p. 198 · They sit for the lessons and the Epistle. · both · smc
+- **F17** · In nomine Jesu · "dum cantantur in Epistola haec verba: In nomine Jesu omne genu flectatur" · Caer. n. 775,
+  p. 220; M39 p. 37 n. 1 · They kneel at these words (Palm Sunday, the Masses of the Cross). · both · smc (the readings
+  already carry "Hic genuflectitur" where printed).
+- **F18** · Responsory (Gradual) · "Quando Responsorium de Missa cantatur, sedeat Chorus, nisi aliqui ad librum stare
+  voluerint" · Caer. n. 692, p. 198 · The choir sits for the Gradual. · both · smc
+- **F19** · Alleluia · "Ad inceptionem de Alleluia surgat Chorus, et si Versus cantandus fuerit a duobus vel quatuor, sedeat
+  Chorus dum Versus cantatur, et finito Versu, quando resumendum fuerit Alleluia, surgat" · Caer. n. 695, p. 199; n. 696
+  ("Quando vero Versus de Alleluia cantatur a toto Conventu, stet Chorus"); n. 697 Paschaltide · The choir rises at the
+  Alleluia, sits while the verse is sung by two or four, rises when the Alleluia is resumed; if the whole convent sings the
+  verse it stands. · both · smc
+- **F20** · Tract · "Dum autem Tractus cantatur, sive a quatuor sive a toto Choro, semper sedeat Chorus" · Caer. n. 699, p. 200
+  · The choir always sits for the Tract. · both · smc
+- **F21** · Adjuva nos · "quando in Quadragesima a Choro cantatur Versus Responsorii vel Tractus: Adjuva nos Deus salutaris
+  noster etc. usque ad finem totius Versus" · Caer. n. 775, p. 220 · They kneel for the whole verse Adjuva nos. · both · smc
+- **F22** · Veni Sancte Spiritus · "quoties in Versu de Alleluia, vel Tractus, cantantur illa verba: Veni Sancte Spiritus,
+  usque ad Reple" · Caer. n. 775, pp. 220-221; M39 p. 42 n. 10 ("deinde, Choro surgente, sedeant ministri") · They kneel
+  from Veni Sancte Spiritus to Reple. · both · smc
+- **F23** · Sequence · "Sequentia a Cantoribus et toto Choro alternatim semper cantatur … et dum cantatur, stet Chorus contra
+  Chorum" · Caer. n. 700, p. 200 · The Sequence is sung in turn by the cantors and the whole choir, standing side facing side. ·
+  both · smc
+
+### The Gospel (gospel, afterGospel)
+- **F24** · before the Gospel · "si tempus suppetat, antequam dicatur Evangelium, interim sedeat Chorus. Ad Dominus vobiscum
+  Evangelii surgant Fratres, et stent erecti, capite discooperto, versa facie ad Evangelium" · Caer. n. 701, p. 200 · They
+  sit until the Gospel; at its Dominus vobiscum they rise and stand upright, uncovered, facing the Gospel. · both · smc
+- **F25** · Gloria tibi Domine and the Gospel · "Cum autem Fratres dicunt Gloria tibi Domine, debent se vertere ad altare, et
+  munire se signo crucis … similiter omnes Fratres vertere debent faciem ad Evangelium, ubicumque legatur; et ipso finito,
+  munire debent se signo crucis, a capite usque ad pectus et humeros" · M39 p. 42 n. 11 (ministri-viii-4) = Caer. n. 701,
+  pp. 200-201 (which adds "primo cum pollice super frontem, super os, et super pectus, deinde cum tota manu") · At Gloria tibi
+  Domine they turn to the altar and sign themselves; they face the Gospel wherever it is read; at its end they sign
+  themselves. · 1939 · smcl. M65 p. xlvii n. 10: "Cum autem fratres dicunt Gloria tibi, Domine, debent se munire signis
+  crucis, ut supra de diacono dictum est. … similiter omnes fratres vertere debent faciem ad Evangelium, ubicumque legatur;
+  et ipso finito, munire debent se signo crucis, a fronte ad pectus et humeros" (no turning to the altar) · 1960.
+- **F26** · Low Mass · Caer. n. 707, p. 202 · They rise for the Gospel and keep it as at the Solemn Mass. · both · l
+
+### The Credo (rCr)
+- **F27** · Credo · "Dum Credo inchoatur a Sacerdote, Fratres stent versi ad Altare discooperto capite, et dum cantatur, stet
+  Chorus contra Chorum operto capite, nisi cum genuflectendum fuerit aut inclinandum caput" · Caer. n. 702, p. 201;
+  "simul adoratur et conglorificatur, omnes caput inclinent capite discooperto" n. 749, p. 213 (M39 p. 42 n. 13: "Cum autem
+  in Credo dicuntur illa verba, simul adoratur, etc. debent inclinare omnes"); "Ad verba Symboli: Et incarnatus est … et
+  Homo factus est, dum cantantur, omnes tam in Choro quam in Altari genua flectant" n. 777, p. 221 (M39 p. 42 n. 13) · At the
+  intonation they face the altar uncovered; then stand side facing side, covered; all kneel at Et incarnatus est … homo
+  factus est, and bow the uncovered head at simul adoratur. · 1939 · smc.
+  M65 p. xlviii n. 13: "Ad verba Et incarnatus est, usque ad et homo factus est inclusive, omnes caput inclinant" · 1960
+  (bow, not kneel: question Q4).
+
+### Offertory, incensing, Preface (offerDial, offertory, rPf)
+- **F28** · Offertory · "Ad Dominus vobiscum et Oremus, stent Fratres versi ad Altare … et postquam cantatum fuerit
+  [Offertorium], omnes sedeant usque ad Praefationem. Dum autem pulsatur in Organis, dicto Oremus, pariter sedeant" · Caer.
+  n. 703, p. 201 · They stand facing the altar for Dominus vobiscum and Oremus; after the Offertory chant all sit until the
+  Preface. · both · smc
+- **F29** · incensing of the community · "His incensatis, Thuriferarius vadat in chorum, et thurificet Magistrum Ordinis, si
+  adest; postea alios (secundum quod de aqua benedicta est dictum) … incipiat ab antiquioribus in sedibus superioribus, et a
+  junioribus in sedibus inferioribus se gyrando … deinde Fratres laicos" · M39 pp. 43-44 n. 19 (ministri-xiii-1/2), at
+  "Gratias agamus Domino Deo nostro"; Caer. n. 686 ("similiter stent, et caput paululum inclinent dum thurificantur"), n. 704
+  · At Gratias agamus the thurifer incenses the community in the order of the sprinkling; each friar stands and bows the
+  head a little. · 1939 · mc, on days with incense.
+  M65 p. xlviii n. 21: after "Cantatis orationibus super oblata … tum omnes reliquos fratres per modum unius, ita ut ante
+  utramque chori partem (prius ante dexteram partem, deinde ante sinistram) se sistat … unico ductu thus deferat;
+  postmodum fideles" · 1960 (after the Secret, the friars together).
+- **F30** · Preface · "Ad Praefationem se erigant, et communiter respondeant, versi ad Altare. Ad Gratias agamus, et ad SS.
+  Nomina Jesu et Mariae, inclinet ad genua Chorus contra Chorum" · Caer. n. 704, p. 201; n. 759, p. 216 · They rise and
+  answer together facing the altar; at Gratias agamus and at the names of Jesus and Mary they bow to the knees, side facing
+  side. · both · smc
+
+### Sanctus and the Canon (rSa, canon)
+- **F31** · Benedictus · "Quod etiam faciendum est a Fratribus in choro, cum ipsi dicent Benedictus, nec debent se tunc
+  vertere ad altare" · M39 p. 44 n. 20 (ministri-xiv-1) = Caer. n. 704, p. 201 · At Benedictus qui venit the friars sign
+  themselves, without turning to the altar. · both (M65 has no contrary rubric) · smc
+- **F32** · after the Sanctus, A days · "Post cantatum Sanctus fiant prostrationes pro tempore usque ad Agnus Dei exclusive"
+  · Caer. n. 705, p. 201; n. 787, p. 223 · They prostrate on the forms from the end of the Sanctus until the Agnus Dei. · both ·
+  smc; at l the same (n. 707), from the Sanctus.
+- **F33** · after the Sanctus, other days · "alioquin Fratres maneant genuflexi, capite discooperto, et post elevationem
+  Calicis usque ad Pater prostrationes faciant super formas" · Caer. n. 705, p. 201; n. 778 ("Fratres in Choro genua
+  flectunt post cantatum Sanctus ad elevationem"), n. 741 (uncovered at the elevation), n. 789 · They kneel, uncovered; after
+  the elevation of the chalice they prostrate on the forms until the Pater noster. · both · smcl
+- **F34** · the elevation · n. 741 p. 211: "Dum fit elevatio SS. Corporis et Sanguinis Christi" the head uncovered · placed
+  with F33 at the elevation of the chalice: "Now the friars prostrate on the forms." · both
+
+### Pater noster, Agnus Dei, Pax (pater, rAg)
+- **F35** · Pater noster · "ad Pater noster surgant, versi ad Altare, donec cantandum sit Agnus Dei" · Caer. n. 705, p. 201 ·
+  At the Pater noster they rise, turned to the altar, until the Agnus Dei (on A days they remain prostrate until the Agnus
+  Dei, F32). · both · smc
+- **F36** · Agnus Dei · Caer. n. 690 (sung in turn), n. 705 · They sing the Agnus Dei standing side facing side. · both · smc
+- **F37** · the Pax · "In Dominicis autem diebus, et festis Duplicibus, et supra, postquam Acolythi pacem a Subdiacono
+  acceperint, alter eorum Cantoribus (nisi Magister Ordinis adsit) dabit; Cantor vero ordine, quo ut supra de aqua benedicta
+  dictum fuit, Fratribus dabit, postquam terminatus erit totus cantus Agnus Dei. In ceteris autem diebus numquam detur pax
+  in Missa Conventuali, nisi ministris Missae. Porro in magnis solemnitatibus … Subdiaconus … deferat eam Cantoribus in
+  choro … deinde reliquis Fratribus" · M39 p. 44 n. 25 (ministri-xvii-2/3); not on the Triduum or in Requiems (same n.);
+  Caer. n. 686 ("eodemque modo se habeant in recipienda pace, et sibi porrectum instrumentum pacis reverenter osculentur"),
+  n. 705 ("quo dicto, recipiant pacem") · On Sundays and Doubles and above, when the Agnus Dei is finished, the friars
+  receive the Pax from the cantor (on the great solemnities the subdeacon brings it), standing, bowing a little, and kissing
+  the instrument of peace; on other days only the ministers receive it. · 1939 · mc.
+  M65 p. xlix n. 26: "In Missis autem de feria numquam datur pax in Missa conventuali, nisi ministris Missae. Porro in
+  festis I classis et in Missis votivis I classis, subdiaconus … defert eam Cantoribus, si stant in medio chori … deinde
+  reliquis fratribus"; not on Maundy Thursday, the Easter Vigil, Requiems · 1960 (every Mass not of a feria).
+- **F38** · after the Pax · "deinde se vertant ad Altare usque ad Communionem, quae cantetur eodem modo ac Offertorium; et
+  postquam cantata fuerit, iterum se vertant ad Altare. Si vero Communio pulsetur in Organis, sedere poterunt" · Caer.
+  nn. 705, p. 202 · They turn to the altar until the Communion chant, which they sing side facing side; then they turn to the
+  altar again (they may sit if the organ plays it). · both · smc
+
+### The Communion (communion; ORDO.commConv already gives the friars' Communion of M39 pp. 45-46)
+- **F39** · the venia · n. 791 p. 224 (definition, above); "Fratres communicandi (exceptis Ministris Altaris) veniam faciant
+  dum dicunt Confiteor usque post peractam Absolutionem" n. 796, p. 225; M39 p. 45 n. 5 ("alii vero ad modum, quo fit
+  venia, in longum extensi, dicant omnes simul Confiteor") · The venia: lying stretched out on the right side, one shin over
+  the other. · both, with the friars' Communion as the site draws it (M65 p. l has no Confiteor: Q5).
+- **F40** · those not communicating · "Qui vero non communicant, et sunt in choro, interim jaceant super formas prostrati" ·
+  M39 p. 46 n. 10 (communio-p-12); Caer. n. 1314, p. 381 ("Dum autem in Chorum sunt reversi, jaceant (sicut ceteri non
+  communicantes) supra formas prostrati quousque finiatur communio") · Those who communicate, back in their stalls, and
+  those who do not, lie prostrate on the forms until the Communion is over. · both, with the friars' Communion (M65 p. l omits it: Q5)
+- **F41** · Communion of others in sight of the choir · "Similiter dum fit communio e conspectu Chori, Fratres in Choro
+  existentes prostrationes super formas faciant, a tempore quo extrahitur S. Pyxis e Tabernaculo, quousque ibidem
+  reponatur" · Caer. n. 806, p. 228 (Miss.); M39 p. 46 n. 11 ("Fratribus prostratis modo supradicto", when the hosts are
+  carried to their place) · When Communion is given in sight of the choir, the friars prostrate on the forms from the taking
+  out of the pyx until it is put back. · both · smcl (with the Communion of the faithful)
+- **F42** · days of Communion · M39 p. 46 n. 15 (communio-p-17) = Caer. n. 1309 · Listed in the rubric (Sundays of Advent and
+  Lent, Christmas, …; twice a month): informative only, not drawn.
+
+### Postcommunion to the end (post, postEnd, end)
+- **F43** · Dominus vobiscum and the Postcommunion · "Ad Dominus vobiscum et Orationes eodem modo se habeant ac in principio
+  Missae" · Caer. n. 706, p. 202; first Postcommunion: n. 767 (bow) / n. 787 (prostration, A days) · As at the Collects (F13,
+  F14). · both · smc
+- **F44** · Humiliate capita · "postquam Diaconus dixerit Humiliate capita vestra Deo, Chorus caput inclinet usque ad finem
+  Orationis" · Caer. n. 749, p. 213 · The choir bows the head until the end of the prayer over the people. · both · smc
+- **F45** · to the end · "quibus dictis, stent versi ad Altare usque ad finem Missae. Ad Ite Missa est vel Benedicamus
+  respondeant: Deo gratias" · Caer. n. 706, p. 202; M39 p. 44 n. 30 (the priest and deacon turn "ad Conventum") · They
+  stand turned to the altar until the end and answer Deo gratias. · both · smc
+- **F46** · the blessing · "Ad Benedictionem Sacerdotis in fine Missae" · Caer. n. 759, p. 216 · They bow to the knees at the
+  blessing. · both · smc (l: kneeling)
+- **F47** · last Gospel · "ad verba Evangelii S. Joannis: Et Verbum caro factum est" · Caer. n. 776, p. 221 (Const.); n. 741
+  (uncovered whenever the Gospel is read) · They genuflect at Et Verbum caro factum est. · both · smcl
+
+## Other friars' rubrics found, not drawn on the Mass page
+- The Passion: "Quando ille qui legit Passionem pronuntiaverit: Emisit spiritum, Fratres prostrationes super formas faciant"
+  (Caer. n. 790, p. 224); M39 p. 37 n. 2 has the priest and ministers kneel. Holy Week pages are another helper's (hw_qc /
+  passion): reported, not added.
+- Good Friday: the Sanctus particles of the Improperia (n. 779), the Ecce lignum and Respice prostrations (n. 790): Holy Week.
+- The Seven Penitential Psalms before Mass (n. 784) and the Litany "ante Missam" (n. 741): not on the Mass page.
+- The SS. Sacramentum exposed during Mass (nn. 799-806): the site's "Sacrament: exposed" option already covers the priest;
+  for the choir n. 801-802 (genuflect on both knees when coming or going; stand uncovered): not added (rare).
+- The venia for faults (nn. 793-797) and the server's venia after a private Mass (M39 p. 39, varia-vi-11): not for the choir.
+
+## Differences between 1939 and 1960 (as drawn)
+| Point | 1939 (M39 / Caer.) | 1960 (M65 1965 Ritus) |
+|---|---|---|
+| Asperges order | Master, cantors on Doubles, friars, lay brothers, seculars in choir | Master, cantors if in the middle, the Prior Provincial in his province, friars, cooperator brothers, the faithful |
+| Flectamus genua | all kneel while it is sung | all kneel with the celebrant and pray in silence until Levate |
+| Gloria tibi Domine | turn to the altar and sign themselves | sign themselves (no turning) |
+| Et incarnatus est | all kneel | "omnes caput inclinant" (Q4) |
+| Incensing of the community | at Gratias agamus, each friar in order | after the Secret, "per modum unius" before each side |
+| Pax to the friars | Sundays, Doubles and above (subdeacon on the great solemnities) | every Mass not of a feria (subdeacon on I class feasts and votives) |
+| Friars' Communion | Confiteor in the venia, Misereatur, Absolutionem; "Corpus Domini nostri … in vitam aeternam"; non-communicants prostrate | Ecce Agnus Dei, Domine non sum dignus x3; "Corpus Christi. ℟. Amen"; no Confiteor, venia or prostration printed (Q5) |
+
+## Questions for Joseph
+- **Q1** (n. 787) "in Missis propriis de Feria": does a feria per annum that repeats the Sunday's Mass (no proper Mass)
+  count as a Mass "de Feria" (full prostrations, A), or as "Missa Dominicalis" (n. 788, B)? Built: A when the Office is of
+  the feria (n. 788 read as the Sunday Mass "quae in Dominica non fuit celebrata", i.e. a resumed Sunday).
+- **Q2** 1960: the Caeremoniale's day classes (nn. 787-789) are in 1939 terms. Built: the same tests on the 1960 engine
+  (Lenten ferias; ferias, vigils and Requiems on a day whose Office is of the feria, outside Paschaltide; votive Masses on
+  weekdays). Is that right, or did the Order change the prostrations after 1960 (no book here says)?
+- **Q3** n. 707 (Low Mass): the friars kneel "a principio Missae usque ad ultimum Evangelium"; built: kneel throughout,
+  rise for the Gospel, prostrations by the day (not at the prayers), genuflect at Et Verbum caro factum est. Should they
+  stand for the last Gospel (the Caeremoniale does not say)?
+- **Q4** 1960, Credo: M65 p. xlviii n. 13 has "omnes caput inclinant" at Et incarnatus est (in the 1965 text, where the
+  celebrant may sing the Credo at the sedile with the choir). Built: as M65 prints (bow). Keep, or kneel as in 1939?
+- **Q5** 1960, the friars' Communion: M65 p. l (1965) has no Confiteor, venia or prostration of the non-communicants, and
+  gives "Ecce Agnus Dei … Corpus Christi. Amen". The site's 1960 Order of Mass still shows the 1939 Communion of the friars
+  (ORDO.commConv). Should the 1960 calendar follow M65's 1965 Communion rite? (Not changed: the coordinator owns ordo.js.)
+  Built for "For friars" in 1960: F39 (venia) and F40 (prostration) are shown with that 1939 Communion, as long as the
+  site shows it in 1960; they go if the 1960 Communion follows M65.
+- **Q6** M65 is the 1965 Missal: for the 1960 calendar, should any rubric of the 1965 Ritus (F15, F25, F27, F29, F37) be
+  replaced by the 1939 one, if Joseph wants the rubrics as of 1960-1964 rather than 1965? We have no 1960-62 Ritus.

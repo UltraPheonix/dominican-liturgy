@@ -1,0 +1,167 @@
+[
+ {
+  "file": "op-g28-ky-I-kyrie",
+  "name": "Kyrie I",
+  "mass": "I",
+  "part": "kyrie",
+  "page": "117*",
+  "g50_diffs": "notes none (G50 5314, p. 126*). G50 marks the bar heights as Dominican bars (;1/;3); written (;) here, as in the other op-g28 files. Text: G28 prints \"Christe, eléison, iij.\" (comma), G50 a full stop."
+ },
+ {
+  "file": "op-g28-ky-I-gloria",
+  "name": "Gloria I",
+  "mass": "I",
+  "part": "gloria",
+  "page": "117*-119*",
+  "g50_diffs": "notes none (G50 7293, pp. 126*-128*). Bars: G50 Dominican bar heights (;1/;3/;4) written (;) here."
+ },
+ {
+  "file": "op-g28-credo-I",
+  "name": "Credo I",
+  "mass": "I",
+  "part": "credo",
+  "page": "119*-121*",
+  "g50_diffs": "notes and bars none (G50 7294, pp. 128*-130*), apart from G50 Dominican bar heights written (;) here; G50 syllabifies differently (o-mni-po-te-ntem etc.)."
+ },
+ {
+  "file": "op-g28-ky-I-sanctus",
+  "name": "Sanctus I",
+  "mass": "I",
+  "part": "sanctus",
+  "page": "121*-122*",
+  "g50_diffs": "notes none (G50 7295, pp. 130*-131*). G50 writes the mid-melisma bars inside one syllable (San(gjHG;4ef!/gh)); here as separate groups. p. 122*, Hosanna 2: the scan prints clivis g-e + virga f with two diamonds, written (ge/fvED); G50 (gefvED) draws a porrectus."
+ },
+ {
+  "file": "op-g28-ky-I-agnus",
+  "name": "Agnus I",
+  "mass": "I",
+  "part": "agnus",
+  "page": "122*",
+  "g50_diffs": "p. 122*, third Agnus: G28 prints a half bar after \"Agnus Dei,\"; G50 7296 (p. 131*) has a double bar. Notes none."
+ },
+ {
+  "file": "op-g28-ky-I-ite",
+  "name": "Ite I",
+  "mass": "I",
+  "part": "ite",
+  "page": "122*",
+  "g50_diffs": "none (G50 7297, p. 131*)."
+ },
+ {
+  "file": "op-g28-ky-II-kyrie",
+  "name": "Kyrie II",
+  "mass": "II",
+  "part": "kyrie",
+  "page": "123*",
+  "g50_diffs": "notes none (G50 7299, p. 132*). Bars, last Kyrie (p. 123*, end of staff 3 to staff 4): G28 prints kjkJIH (::) jkkv (;) ixkjkJIH (::) ghGF (;) e-léison; G50 has kjkJIH jkkv (::) ixkjkJIH ghGF (::) e-léison."
+ },
+ {
+  "file": "op-g28-ky-II-gloria",
+  "name": "Gloria II",
+  "mass": "II",
+  "part": "gloria",
+  "page": "123*-125*",
+  "g50_diffs": "G50 7300 (pp. 132*-134*): (1) p. 124*, last staff, \"Tu solus Altíssimus\": G28 Tu on h, G50 g. (2) p. 124*, \"déxteram\": G28 prints the flat before déx (ixj, te ih), G50 before te (same pitches). Otherwise notes none; bar heights normalised to (;).",
+  "note_p125": "p. 125*, after Gloria II: the scan reads \"Credo ut in Missa præcedenti, vel ut pag. 156*.\" (156*, clearly printed). On p. 156* are Mass XIV Sanctus/Agnus; Credo III begins on p. 157*, so 156* looks like a printer's slip for 157*.",
+  "question": "p. 125*: \"vel ut pag. 156*\" is printed 156*, but Credo III begins on p. 157* (p. 156* holds Mass XIV). Treat as a slip for 157* (Credo III)?"
+ },
+ {
+  "file": "op-g28-ky-II-sanctus",
+  "name": "Sanctus II",
+  "mass": "II",
+  "part": "sanctus",
+  "page": "125*",
+  "g50_diffs": "G50 7301 (p. 134*): (1) after \"Sábaoth.\" G28 prints a double bar, G50 a full bar. (2) G28 prints the flat (b) only at \"ba-oth\" and at the first \"Hosánna\" (sán) and at \"Dómini\"; G50 adds flats at Pleni, sunt, cæli and the second Hosánna (sán). Written as printed. Notes otherwise none.",
+  "question": "p. 125*, Sanctus II: the flat on b is printed at \"ba-\", the first \"Ho-sán-\" and \"Dó-\" only; G50 (1950) also flats \"ni, sunt, cæ-\" (after the double bar) and the second \"sán-\". Written as printed (no flat there). Should the flat be carried, as in G50?"
+ },
+ {
+  "file": "op-g28-ky-II-agnus",
+  "name": "Agnus II",
+  "mass": "II",
+  "part": "agnus",
+  "page": "125*-126*",
+  "g50_diffs": "p. 126*, third Agnus: G28 prints a half bar after \"Agnus Dei,\"; G50 7302 (pp. 134*-135*) a double bar. Notes none."
+ },
+ {
+  "file": "op-g28-ky-II-ite",
+  "name": "Ite II",
+  "mass": "II",
+  "part": "ite",
+  "page": "126*",
+  "g50_diffs": "none (G50 7303, p. 135*, which holds Ite and Benedicamus in one file)."
+ },
+ {
+  "file": "op-g28-ky-II-benedicamus",
+  "name": "Benedicamus II",
+  "mass": "II",
+  "part": "benedicamus",
+  "page": "126*",
+  "g50_diffs": "notes none (G50 7303, p. 135*). G50 adds \"R. Deo grátias\" after the Benedicamus with the Ite melody; G28 prints the R. only once, under the Ite notes, so it is not repeated in this file.",
+  "question": "p. 126*: G28 prints \"vel Benedicámus Dómino\" with its own notes but prints \"R. Deo grátias\" only once, under the Ite. Should the site show that same R. (Ite melody) after the Benedicamus, as G50 does?"
+ },
+ {
+  "file": "op-g28-ky-III-kyrie",
+  "name": "Kyrie III",
+  "mass": "III",
+  "part": "kyrie",
+  "page": "126*",
+  "g50_diffs": "none (G50 7304, p. 135*); G50 runs \"Christe\" as one syllable, here Chri(g)ste."
+ },
+ {
+  "file": "op-g28-ky-III-gloria",
+  "name": "Gloria III",
+  "mass": "III",
+  "part": "gloria",
+  "page": "127*-128*",
+  "g50_diffs": "notes none (G50 7305, pp. 136*-137*). Bar heights normalised to (;). G50 text slips not copied (\"te-rra\", \"Dó-mi-us\", \"un-i-gé-ni-te\")."
+ },
+ {
+  "file": "op-g28-ky-III-sanctus",
+  "name": "Sanctus III",
+  "mass": "III",
+  "part": "sanctus",
+  "page": "128*",
+  "g50_diffs": "none (G50 7306, p. 137*).",
+  "question": "p. 128*: the clef of the first Sanctus III staff is damaged in the print (only fragments visible); read as the F clef on the 3rd line used on the following staves. No mode numeral is printed for this Sanctus (none written in the header)."
+ },
+ {
+  "file": "op-g28-ky-III-agnus",
+  "name": "Agnus III",
+  "mass": "III",
+  "part": "agnus",
+  "page": "129*",
+  "g50_diffs": "none (G50 7307, p. 138*)."
+ },
+ {
+  "file": "op-g28-ky-III-ite",
+  "name": "Ite III",
+  "mass": "III",
+  "part": "ite",
+  "page": "129*",
+  "g50_diffs": "none (G50 7308, p. 138*). Rubric under it on the scan, p. 129*: \"Eisdem diebus cantari etiam potest Ordinarium, pag. 153*.\" (153* confirmed on the scan)."
+ },
+ {
+  "file": "op-g28-ky-III-benedicamus",
+  "name": "Benedicamus III",
+  "mass": "III",
+  "part": "benedicamus",
+  "page": "129*",
+  "g50_diffs": "notes none (G50 7954, p. 138*). As in Mass II, G28 prints \"R. Deo grátias\" only once, under the Ite; G50 repeats it after the Benedicamus. Not repeated here (same question as Benedicamus II)."
+ },
+ {
+  "file": "op-g28-ky-IV-kyrie",
+  "name": "Kyrie IV",
+  "mass": "IV",
+  "part": "kyrie",
+  "page": "129*-130*",
+  "g50_diffs": "none (G50 7309, pp. 138*-139*); only bar placement in the gabc differs (same bars)."
+ },
+ {
+  "file": "op-g28-ky-IV-ite",
+  "name": "Ite IV (Tempore Paschali)",
+  "mass": "IV",
+  "part": "ite",
+  "page": "130*",
+  "g50_diffs": "notes none (G50 7310, p. 139*). Rubrics confirmed on the scan, p. 130*: \"Glória in excélsis, etc., juxta solemnitatem diei, vel ut pag. 150*.\"; \"A Sabbato Sancto usque ad Sabbatum sequens inclus. dicitur:\" (before this Ite); \"Ceteris diebus Ite, missa est, cantatur juxta solemnitatem diei.\" No Sanctus/Agnus printed in IV."
+ }
+]

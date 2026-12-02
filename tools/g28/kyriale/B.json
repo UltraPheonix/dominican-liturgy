@@ -1,0 +1,215 @@
+[
+ {
+  "file": "op-g28-ky-V-kyrie",
+  "name": "Kyrie V",
+  "mass": "V",
+  "part": "kyrie",
+  "page": "130*-131*",
+  "g50_diffs": "none in the notes (G50 7314, p. 139*); G50 writes some half bars as Dominican bars ;1/;3/;4, here (;) as in the other op-g28 files"
+ },
+ {
+  "file": "op-g28-ky-V-gloria",
+  "name": "Gloria V",
+  "mass": "V",
+  "part": "gloria",
+  "page": "131*-132*",
+  "g50_diffs": "notes: none (G50 7315, pp. 140*-141*). Text: G50 has \"Spíritu,\" with a comma; the 1928 print has no comma (p. 132*). G50 syllabifies \"Ad-o-rámus\", \"sús-ci-pe\"; the print hyphenates \"Ado-rá-mus\", \"sú-sci-pe\"."
+ },
+ {
+  "file": "op-g28-ky-V-sanctus",
+  "name": "Sanctus V",
+  "mass": "V",
+  "part": "sanctus",
+  "page": "133*",
+  "g50_diffs": "G50 7316 (p. 142*): the second Hosánna has \"na(d gvgvFED)\" (two virgas); the 1928 print (p. 133*, 5th staff) has a punctum g then a virga g: written (d/g/gvFED). Otherwise the same notes.",
+  "question": "p. 133*, 2nd staff (Dóminus Deus Sábaoth ... et ter-): the C clef is printed on the 3rd line, but the custos ending the 1st staff is D and every other staff has the clef on the 4th line; G50 has c4. Written as c4 (a printer slip?). Also p. 133*, 2nd Hosánna: the first g has no stem (punctum), unlike the 1st Hosánna and the three Sanctus; written as printed. Keep?"
+ },
+ {
+  "file": "op-g28-ky-V-agnus",
+  "name": "Agnus Dei V",
+  "mass": "V",
+  "part": "agnus",
+  "page": "133*-134*",
+  "g50_diffs": "none in the notes (G50 7317, pp. 142*-143*; G50 writes the virga on tol- as \"KvJIHi\", the print has a virga k)"
+ },
+ {
+  "file": "op-g28-ky-V-ite",
+  "name": "Ite V",
+  "mass": "V",
+  "part": "ite",
+  "page": "134*",
+  "g50_diffs": "none in the notes (G50 7318, p. 143*). The 1928 print has no Benedicamus for Mass V; G50 7318 adds a Benedicamus Domino to the same melody, which is not on p. 134*."
+ },
+ {
+  "file": "op-g28-ky-VI-kyrie",
+  "name": "Kyrie VI",
+  "mass": "VI",
+  "part": "kyrie",
+  "page": "134*",
+  "g50_diffs": "none (G50 7319, p. 143*); iij./ij. as printed, in the <v>\\emph{}</v> form of the existing files"
+ },
+ {
+  "file": "op-g28-ky-VI-gloria",
+  "name": "Gloria VI",
+  "mass": "VI",
+  "part": "gloria",
+  "page": "134*-136*",
+  "g50_diffs": "none (G50 7320, pp. 143*-145*)"
+ },
+ {
+  "file": "op-g28-ky-VI-ite",
+  "name": "Ite VI (vel Benedicamus)",
+  "mass": "VI",
+  "part": "ite",
+  "page": "136*",
+  "g50_diffs": "none in the notes (G50 7321, p. 145*). Both halves in one file, Ite then \"<i>vel</i> Be...\", as dismissGabc() in app.js expects. The print gives the R. Deo gratias once, under the Ite notes; it is written after both halves.",
+  "note": "Mass VI Sanctus and Agnus: no files. p. 136*: \"Sanctus, et Agnus Dei, ut pag. 128*-129*, vel ut pag. 156*.\" = Sanctus III / Agnus III (pp. 128*-129*), or Sanctus XIV / Agnus XIV (pp. 156*-157*)."
+ },
+ {
+  "file": "op-g28-ky-VIII-kyrie",
+  "name": "Kyrie VIII",
+  "mass": "VIII",
+  "part": "kyrie",
+  "page": "136*",
+  "g50_diffs": "none (G50 7324, p. 145*). No mode number printed, so no mode: line."
+ },
+ {
+  "file": "op-g28-ky-VIII-sanctus",
+  "name": "Sanctus VIII",
+  "mass": "VIII",
+  "part": "sanctus",
+  "page": "136*-137*",
+  "g50_diffs": "none (G50 7325, pp. 145*-146*)"
+ },
+ {
+  "file": "op-g28-ky-VIII-agnus",
+  "name": "Agnus Dei VIII",
+  "mass": "VIII",
+  "part": "agnus",
+  "page": "137*",
+  "g50_diffs": "none (G50 7326, p. 146*)"
+ },
+ {
+  "file": "op-g28-ky-VIII-benedicamus",
+  "name": "Benedicamus VIII",
+  "mass": "VIII",
+  "part": "benedicamus",
+  "page": "137*",
+  "g50_diffs": "none (G50 7327, p. 146*)"
+ },
+ {
+  "file": "(none: Mass VII)",
+  "name": "Mass VII, In Festis Trium Lectionum",
+  "mass": "VII",
+  "part": "cross-reference",
+  "page": "136*",
+  "g50_diffs": "n/a",
+  "note": "No music. p. 136*: \"Kýrie, et Glória, ut in Missa præcedenti, pag. 134*. Sanctus, Agnus, et Benedicámus, ut profestis diebus.\" = Kyrie VI + Gloria VI (op-g28-ky-VI-kyrie, -gloria); Sanctus VIII, Agnus VIII, Benedicamus VIII (op-g28-ky-VIII-sanctus, -agnus, -benedicamus)."
+ },
+ {
+  "file": "(none: Mass VI Sanctus/Agnus)",
+  "name": "Sanctus VI / Agnus VI",
+  "mass": "VI",
+  "part": "cross-reference",
+  "page": "136*",
+  "g50_diffs": "n/a",
+  "note": "No music. p. 136*: \"Sanctus, et Agnus Dei, ut pag. 128*-129*, vel ut pag. 156*.\" = Sanctus III (p. 128*) and Agnus III (p. 129*), or Sanctus XIV (p. 156*) and Agnus XIV (pp. 156*-157*)."
+ },
+ {
+  "file": "op-g28-resp-orationes-1",
+  "name": "Ad Orationes I",
+  "mass": "resp",
+  "part": "orationes-1",
+  "page": "137*",
+  "g50_diffs": "none (G50 7339, p. 146*; G50 puts the R/ before the double bar, the print after it)",
+  "replaces": [
+   "Ad Orationes I"
+  ],
+  "replaces_note": "GregoBase 7339"
+ },
+ {
+  "file": "op-g28-resp-orationes-2",
+  "name": "Ad Orationes II",
+  "mass": "resp",
+  "part": "orationes-2",
+  "page": "137*",
+  "g50_diffs": "none (G50 7340, p. 146*, which also carries the In fine Amen)",
+  "replaces": [
+   "Ad Orationes II"
+  ],
+  "replaces_note": "GregoBase 7340 (which also holds the In fine Amen)"
+ },
+ {
+  "file": "op-g28-resp-in-fine",
+  "name": "In fine (R. Amen)",
+  "mass": "resp",
+  "part": "in-fine",
+  "page": "137*",
+  "g50_diffs": "none (end of G50 7340)",
+  "note": "\"In fine\" is printed above the R. Amen at the end of staff II only; the Dominus vobiscum of staff II is in op-g28-resp-orationes-2.",
+  "replaces": [],
+  "replaces_note": "no D.chants piece of its own: in G50 it is the end of 7340 \"Ad Orationes II\""
+ },
+ {
+  "file": "op-g28-resp-evangelium",
+  "name": "Ad Evangelium",
+  "mass": "resp",
+  "part": "evangelium",
+  "page": "138*",
+  "g50_diffs": "text: G50 7341 has \"Dómine\"; the 1928 print reads \"Dómi-ni.\" (p. 138*). Notes the same.",
+  "question": "p. 138*, Ad Evangelium: the response is printed \"Glória tibi Dómini.\" (not \"Dómine\"); written as printed. A printer slip for Dómine? Correct it?",
+  "replaces": [
+   "Ad Evangelium"
+  ],
+  "replaces_note": "GregoBase 7341"
+ },
+ {
+  "file": "op-g28-resp-praefatio-solemnis",
+  "name": "Ad Praefationem in tono solemni",
+  "mass": "resp",
+  "part": "praefatio-solemnis",
+  "page": "138*",
+  "g50_diffs": "notes: none (G50 7342, p. 147*). Text: G50 \"Dóminum\"; the 1928 print has \"Dómi-nus.\" here (the feriali tone on p. 139* has \"Dómi-num\").",
+  "question": "p. 138*, solemn Preface dialogue: \"R. Habémus ad Dómi-nus.\" (sic; the ferial tone on p. 139* prints Dóminum). Written as printed. Correct to Dóminum?",
+  "replaces": [
+   "Ad Praefationem in tono solemni"
+  ],
+  "replaces_note": "GregoBase 7342"
+ },
+ {
+  "file": "op-g28-resp-praefatio-ferialis",
+  "name": "Ad Praefationem in tono feriali",
+  "mass": "resp",
+  "part": "praefatio-ferialis",
+  "page": "138*-139*",
+  "g50_diffs": "same pitches as G50 7343 (p. 147*). Liquescents: G50 \"Sur(fh>)\" and \"et(g>)\"; written here (fh~) and (gf~) (the print shows a tailed h after f, and a g with a descending tail), the ~ convention of the other op-g28 files.",
+  "replaces": [
+   "Ad Praefationem in tono feriali"
+  ],
+  "replaces_note": "GregoBase 7343"
+ },
+ {
+  "file": "op-g28-resp-pater-noster",
+  "name": "Ad Pater noster",
+  "mass": "resp",
+  "part": "pater-noster",
+  "page": "139*",
+  "g50_diffs": "none (G50 7345, p. 148*)",
+  "replaces": [
+   "Ad Pater noster"
+  ],
+  "replaces_note": "GregoBase 7345"
+ },
+ {
+  "file": "op-g28-resp-pax-domini",
+  "name": "Ad Pax Domini",
+  "mass": "resp",
+  "part": "pax-domini",
+  "page": "139*",
+  "g50_diffs": "none (G50 7346, p. 148*; G50 writes the two half bars as Dominican bars ;3 and ;1)",
+  "replaces": [
+   "Ad Pax Domini"
+  ],
+  "replaces_note": "GregoBase 7346"
+ }
+]

@@ -1,0 +1,84 @@
+/* "For friars": the rubrics of the Mass addressed to the friars in choir (the community), shown in red in the Order of Mass
+   when the option "For friars" is on (js/app.js friarsLines; hash fr=1). Collected and cited in tools/friars/rubrics.md (ids F..).
+   Sources: Missale O.P. 1939 (M39), Ritus pp. 37-47; Caeremoniale juxta ritum S. Ordinis Praedicatorum 1869 (Caer.), nn. 683-806,
+   1308-1315; Missale O.P. 1965 (M65), Ritus pp. xlvi-l, for the 1960 calendar where it speaks. English: our own (AI) summary.
+   Each line: k the section of data/ordo.js (or a strip: rAs rIn rKy rGl rGr rCr rPf rSa rAg); at where it goes: 'start', 'end',
+   or {re: a pattern of the line's Latin (la) or rubric (r), before: true to go before that line, skip: a pattern of a rubric
+   right after it to go after as well; need: true to leave the line out when the anchor is not there}; m the forms (l Low,
+   s Sung, m Solemn, c Conventual); cal '39' or '60' (default both); pr the day's kind of prostration, A B C (Caer. nn. 787-789;
+   default any); x a condition of this file (js/app.js friarsX); if the conditions of data/ordo.js; ref the Missal's paragraphs
+   (data/rubtext.js); r the English; cite the sources, printed after it. */
+window.FRIARS = [
+  // ---- Asperges (Sundays)
+  {id: 'F01', k: 'rAs', at: 'start', m: 'smc', cal: '39', ref: ['ministri-ii-2', 'ministri-ii-3'], r: 'The friars are sprinkled after the ministers, the Master of the Order (if present) and, on Doubles, the cantors in the middle of the choir: beginning with the right choir (a Prelate in the left choir first), then the lay brothers.', cite: 'M39 p. 40, n. 2; Caer. O.P. 1869, nn. 683-684, pp. 195-196'},
+  {id: 'F01', k: 'rAs', at: 'start', m: 'smc', cal: '60', r: 'The friars are sprinkled after the ministers, the Master of the Order (if present), the cantors (if they stand in the middle) and the Prior Provincial in his province, beginning with the right choir; then the cooperator brothers, then the faithful.', cite: 'M65 p. xlvi, n. 2'},
+  {id: 'F02', k: 'rAs', at: 'start', m: 'smc', r: 'While they are sprinkled the friars stand upright, facing one another, and bow the uncovered head.', cite: 'Caer. O.P. 1869, nn. 686, 752, pp. 196, 214'},
+  {id: 'F03', k: 'rAs', at: 'start', m: 'smc', r: 'At the Gloria Patri of the antiphon they bow to the knees, facing one another.', cite: 'Caer. O.P. 1869, n. 758, p. 215'},
+  {id: 'F04', k: 'rAs', at: 'start', m: 'smc', r: 'At Ostende nobis, Dominus vobiscum and Exaudi nos they stand turned to the altar and answer together.', cite: 'Caer. O.P. 1869, n. 687, p. 197'},
+  // ---- the foot of the altar, the Introit
+  {id: 'F05', k: 'foot', at: 'start', m: 'smc', cal: '39', ref: ['ministri-iii-1'], r: 'The choir sings the Introit; the priest and ministers come to the altar when the choir has begun its Gloria Patri (or the verse). The books give the choir no part in the Confiteor at the foot of the altar.', cite: 'M39 p. 40, n. 3; Caer. O.P. 1869, n. 689, p. 197'},
+  {id: 'F05', k: 'foot', at: 'start', m: 'smc', cal: '60', r: 'The choir sings the Introit; the priest and ministers come to the altar when the choir has begun its Gloria Patri (or the verse). The books give the choir no part in the Confiteor at the foot of the altar.', cite: 'M65 p. xlvi, n. 3; Caer. O.P. 1869, n. 689, p. 197'},
+  {id: 'F09', k: 'foot', at: 'start', m: 'l', r: 'At a Low Mass the friars kneel upright from the beginning of Mass to the last Gospel, praying and hearing the Mass; they rise for the Gospel, and make the prostrations of the day, except at the prayers.', cite: 'Caer. O.P. 1869, n. 707, p. 202'},
+  {id: 'F06', k: 'rIn', at: 'start', m: 'smc', r: 'The whole choir sings the Introit, standing side facing side; at the Gloria Patri, sung by those who intoned, the others bow to the knees (the intoners bow after it).', cite: 'Caer. O.P. 1869, nn. 689, 691, pp. 197-198'},
+  {id: 'F08', k: 'rIn', at: 'start', m: 'smc', x: 'salve', r: 'At Salve sancta parens the choir kneels on both knees, side facing side.', cite: 'Caer. O.P. 1869, n. 775, p. 220'},
+  // ---- Kyrie, Gloria
+  {id: 'F10', k: 'rKy', at: 'start', m: 'smc', r: 'The two sides of the choir sing the Kyrie in turn, standing side facing side (so also the Sanctus and Agnus Dei).', cite: 'Caer. O.P. 1869, nn. 690-691, pp. 197-198'},
+  {id: 'F11', k: 'rGl', at: 'start', m: 'smc', r: 'At the intonation of the Gloria the friars stand turned to the altar, uncovered; then side facing side.', cite: 'Caer. O.P. 1869, nn. 691, 741, pp. 198, 211'},
+  {id: 'F12', k: 'rGl', at: 'start', m: 'smc', r: 'They bow to the knees, side facing side, at Gratias agimus tibi propter magnam gloriam tuam, at Jesu Christe, at Suscipe deprecationem nostram, and at Jesu Christe again.', cite: 'Caer. O.P. 1869, n. 759, p. 216'},
+  // ---- the Collects
+  {id: 'F13', k: 'collect', at: 'start', m: 'smc', r: 'At Dominus vobiscum and the prayers the friars stand turned to the altar, uncovered.', cite: 'Caer. O.P. 1869, n. 691, p. 198'},
+  {id: 'F14', k: 'collect', at: 'end', m: 'smc', pr: 'BC', r: 'At the first Collect they bow profoundly.', cite: 'Caer. O.P. 1869, n. 767, p. 218'},
+  {id: 'F14', k: 'collect', at: 'end', m: 'smc', pr: 'A', r: 'At the first Collect they prostrate on the forms (the ferial prostrations of the day).', cite: 'Caer. O.P. 1869, n. 787, p. 223'},
+  {id: 'F15', k: 'collect', at: 'end', m: 'smc', cal: '39', 'if': 'flect', ref: ['ministri-v-2'], r: 'At Flectamus genua all kneel; they rise at Levate.', cite: 'M39 p. 37, n. 2; Caer. O.P. 1869, n. 775, p. 220'},
+  {id: 'F15', k: 'collect', at: 'end', m: 'smc', cal: '60', 'if': 'flect', r: 'At Flectamus genua all kneel with the celebrant and pray for a while in silence; at Levate all rise.', cite: 'M65 p. xlvii, n. 6'},
+  // ---- lessons, Epistle, chants
+  {id: 'F16', k: 'collectEnd', at: 'start', m: 'smc', r: 'The friars sit for the lessons and the Epistle (they kneel at In nomine Jesu omne genu flectatur).', cite: 'Caer. O.P. 1869, nn. 691, 775, pp. 198, 220'},
+  {id: 'F18', k: 'rGr', at: 'start', m: 'smc', x: 'hasGr', r: 'The choir sits for the Gradual, unless some stand at the book.', cite: 'Caer. O.P. 1869, n. 692, p. 198'},
+  {id: 'F19', k: 'rGr', at: 'start', m: 'smc', x: 'hasAl', r: 'At the Alleluia the choir rises; it sits while the verse is sung by two or four, and rises when the Alleluia is resumed (if the whole convent sings the verse, it stands).', cite: 'Caer. O.P. 1869, nn. 695-697, p. 199'},
+  {id: 'F20', k: 'rGr', at: 'start', m: 'smc', x: 'hasTr', r: 'The choir always sits for the Tract.', cite: 'Caer. O.P. 1869, n. 699, p. 200'},
+  {id: 'F21', k: 'rGr', at: 'start', m: 'smc', 'if': 'adjuva', r: 'At the verse Adjuva nos, Deus salutaris noster the friars kneel to the end of the verse.', cite: 'Caer. O.P. 1869, n. 775, p. 220'},
+  {id: 'F22', k: 'rGr', at: 'start', m: 'smc', 'if': 'veni', ref: ['ministri-vii-1'], r: 'At Veni Sancte Spiritus the friars kneel until Reple.', cite: 'Caer. O.P. 1869, n. 775, pp. 220-221; M39 p. 42, n. 10'},
+  {id: 'F23', k: 'rGr', at: 'start', m: 'smc', x: 'hasSe', r: 'The Sequence is sung in turn by the cantors and the whole choir, standing side facing side.', cite: 'Caer. O.P. 1869, n. 700, p. 200'},
+  // ---- the Gospel
+  {id: 'F24', k: 'gospel', at: 'start', m: 'smc', r: 'The friars sit until the Gospel; at its Dominus vobiscum they rise and stand upright, uncovered, facing the Gospel.', cite: 'Caer. O.P. 1869, n. 701, p. 200'},
+  {id: 'F26', k: 'gospel', at: 'start', m: 'l', r: 'The friars rise for the Gospel and keep it as at a Solemn Mass, genuflecting where it is prescribed.', cite: 'Caer. O.P. 1869, n. 707, p. 202'},
+  {id: 'F25', k: 'gospel', at: {re: '^Glória tibi, Dómine'}, m: 'smcl', cal: '39', ref: ['ministri-viii-4'], r: 'At Gloria tibi, Domine the friars turn to the altar and sign themselves (with the thumb on forehead, mouth and breast, then from forehead to breast and shoulders); they face the Gospel wherever it is read, and at its end sign themselves again.', cite: 'M39 p. 42, n. 11; Caer. O.P. 1869, n. 701, pp. 200-201'},
+  {id: 'F25', k: 'gospel', at: {re: '^Glória tibi, Dómine'}, m: 'smcl', cal: '60', r: 'At Gloria tibi, Domine the friars sign themselves, as the deacon does; they face the Gospel wherever it is read, and at its end sign themselves from forehead to breast and shoulders.', cite: 'M65 p. xlvii, n. 10'},
+  // ---- the Credo
+  {id: 'F27', k: 'rCr', at: 'start', m: 'smc', cal: '39', ref: ['ministri-ix-2'], r: 'At the intonation of the Credo the friars face the altar, uncovered; then they stand side facing side, covered. All kneel at Et incarnatus est … et homo factus est, and bow the uncovered head at simul adoratur et conglorificatur.', cite: 'M39 p. 42, n. 13; Caer. O.P. 1869, nn. 702, 749, 777, pp. 201, 213, 221'},
+  {id: 'F27', k: 'rCr', at: 'start', m: 'smc', cal: '60', r: 'At the intonation of the Credo the friars face the altar, uncovered; then they stand side facing side. At Et incarnatus est … et homo factus est all bow the head; at simul adoratur they bow the uncovered head.', cite: 'M65 p. xlviii, n. 13; Caer. O.P. 1869, nn. 702, 749, pp. 201, 213'},
+  // ---- Offertory, incensing, Preface
+  {id: 'F28', k: 'offerDial', at: 'start', m: 'smc', r: 'The friars stand turned to the altar for Dominus vobiscum and Oremus; when the Offertory has been sung, all sit until the Preface.', cite: 'Caer. O.P. 1869, n. 703, p. 201'},
+  {id: 'F29', k: 'rPf', at: 'start', m: 'mc', cal: '39', 'if': 'thur,full', ref: ['ministri-xiii-1', 'ministri-xiii-2'], r: 'At Gratias agamus the thurifer, having incensed the ministers, incenses the community, in the order of the sprinkling: the seniors in the upper stalls, the juniors in the lower, both choirs, then the lay brothers. Each friar stands and bows the head a little.', cite: 'M39 pp. 43-44, n. 19; Caer. O.P. 1869, n. 686, p. 196'},
+  {id: 'F29', k: 'rPf', at: 'start', m: 'mc', cal: '60', 'if': 'thur,full', r: 'After the Secret the thurifer, having incensed the ministers, incenses the friars together, standing before each side of the choir in turn (the right first) with one swing; then the faithful.', cite: 'M65 p. xlviii, n. 21'},
+  {id: 'F30', k: 'rPf', at: 'start', m: 'smc', r: 'At the Preface the friars rise and answer together, facing the altar; at Gratias agamus and at the names of Jesus and Mary they bow to the knees, side facing side.', cite: 'Caer. O.P. 1869, nn. 704, 759, pp. 201, 216'},
+  // ---- Sanctus, Canon
+  {id: 'F31', k: 'rSa', at: 'start', m: 'smc', ref: ['ministri-xiv-1'], r: 'At Benedictus qui venit the friars in choir sign themselves, without turning to the altar.', cite: 'M39 p. 44, n. 20; Caer. O.P. 1869, n. 704, p. 201'},
+  {id: 'F32', k: 'canon', at: 'start', m: 'smcl', pr: 'AB', r: 'When the Sanctus has been sung, the friars prostrate on the forms and stay so until the Agnus Dei (the ferial prostrations of the day).', cite: 'Caer. O.P. 1869, nn. 705, 787-788, pp. 201, 223-224'},
+  {id: 'F33', k: 'canon', at: 'start', m: 'smcl', pr: 'C', r: 'When the Sanctus has been sung, the friars kneel, uncovered, through the elevation.', cite: 'Caer. O.P. 1869, nn. 705, 741, 778, pp. 201, 211, 221'},
+  {id: 'F34', k: 'canon', at: {re: '^Hæc quotiescúmque', skip: '^He covers the chalice'}, m: 'smcl', pr: 'C', r: 'After the elevation of the chalice the friars prostrate on the forms until the Pater noster.', cite: 'Caer. O.P. 1869, nn. 705, 789, pp. 201, 224'},
+  // ---- Pater noster, Agnus Dei, Pax
+  {id: 'F35', k: 'pater', at: 'start', m: 'smc', pr: 'C', r: 'At the Pater noster the friars rise, turned to the altar, until the Agnus Dei is to be sung.', cite: 'Caer. O.P. 1869, n. 705, p. 201'},
+  {id: 'F35', k: 'pater', at: 'start', m: 'l', pr: 'C', r: 'At the Pater noster the friars end the prostration and kneel upright.', cite: 'Caer. O.P. 1869, nn. 705, 707, pp. 201-202'},
+  {id: 'F35', k: 'pater', at: 'start', m: 'smcl', pr: 'AB', r: 'The friars remain prostrate until the Agnus Dei.', cite: 'Caer. O.P. 1869, n. 705, p. 201'},
+  {id: 'F36', k: 'rAg', at: 'start', m: 'smc', r: 'The two sides of the choir sing the Agnus Dei in turn, standing side facing side.', cite: 'Caer. O.P. 1869, nn. 690-691, 705, pp. 197-201'},
+  {id: 'F37', k: 'rAg', at: 'end', m: 'mc', cal: '39', x: 'pax', ref: ['ministri-xvii-2'], r: 'When the whole Agnus Dei has been sung, an acolyte gives the Pax to the cantors (unless the Master of the Order is present), and the cantor gives it to the friars in the order of the sprinkling. Each stands, bows a little and kisses the instrument of peace.', cite: 'M39 p. 44, n. 25; Caer. O.P. 1869, nn. 686, 705, pp. 196, 201'},
+  {id: 'F37', k: 'rAg', at: 'end', m: 'mc', cal: '39', x: 'paxSol', ref: ['ministri-xvii-3'], r: 'On this great solemnity the subdeacon himself brings the Pax to the cantors in choir, an acolyte going before, and then to the other friars in order. Each stands, bows a little and kisses the instrument of peace.', cite: 'M39 p. 44, n. 25; Caer. O.P. 1869, n. 686, p. 196'},
+  {id: 'F37', k: 'rAg', at: 'end', m: 'mc', cal: '39', x: 'noPax', ref: ['ministri-xvii-2'], r: 'Today the Pax is given only to the ministers of the Mass, not to the friars in choir.', cite: 'M39 p. 44, n. 25'},
+  {id: 'F37', k: 'rAg', at: 'end', m: 'mc', cal: '60', x: 'pax', r: 'When the whole Agnus Dei has been sung, an acolyte gives the Pax to the cantors (unless the Master of the Order is present), and the cantor gives it to the friars in the order of the sprinkling. Each stands, bows a little and kisses the instrument of peace.', cite: 'M65 p. xlix, n. 26; Caer. O.P. 1869, n. 686, p. 196'},
+  {id: 'F37', k: 'rAg', at: 'end', m: 'mc', cal: '60', x: 'paxSol', r: 'On a feast or votive Mass of the I class the subdeacon himself brings the Pax to the cantors, if they stand in the middle of the choir, and then to the other friars in order. Each stands, bows a little and kisses the instrument of peace.', cite: 'M65 p. xlix, n. 26; Caer. O.P. 1869, n. 686, p. 196'},
+  {id: 'F37', k: 'rAg', at: 'end', m: 'mc', cal: '60', x: 'noPax', r: 'At a Mass of a feria the Pax is given only to the ministers of the Mass, not to the friars in choir.', cite: 'M65 p. xlix, n. 26'},
+  // ---- the Communion
+  {id: 'F39', k: 'communion', at: {re: 'in the venia', need: true}, x: 'commFriars', r: 'The venia: lying stretched out on the right side, one shin over the other; the friars stay so from the Confiteor until the absolution has been given.', cite: 'Caer. O.P. 1869, nn. 791, 796, pp. 224-225; M39 p. 45, n. 5'},
+  {id: 'F40', k: 'communion', at: {re: '^They withdraw sideways', need: true}, x: 'commFriars', ref: ['communio-p-12'], r: 'Back in their stalls, those who have communicated lie prostrate on the forms, like those who do not communicate, until the Communion is over.', cite: 'Caer. O.P. 1869, n. 1314, p. 381; M39 p. 46, n. 10'},
+  {id: 'F41', k: 'communion', at: {re: '^Communion of the faithful', need: true}, x: 'commOther', r: 'While Communion is given in sight of the choir, the friars prostrate on the forms, from the taking of the pyx out of the tabernacle until it is put back.', cite: 'Caer. O.P. 1869, n. 806, p. 228; M39 p. 46, n. 11'},
+  {id: 'F38', k: 'communion', at: 'end', m: 'smc', r: 'After the Agnus Dei (and the Pax) the friars turn to the altar until the Communion antiphon, which they sing side facing side; then they turn to the altar again (they may sit if the organ plays it).', cite: 'Caer. O.P. 1869, n. 705, p. 202'},
+  // ---- Postcommunion to the end
+  {id: 'F43', k: 'post', at: 'start', m: 'smc', r: 'At Dominus vobiscum and the prayers the friars stand turned to the altar, uncovered, as at the beginning of Mass.', cite: 'Caer. O.P. 1869, nn. 691, 706, pp. 198, 202'},
+  {id: 'F43', k: 'post', at: 'end', m: 'smc', pr: 'BC', r: 'At the first Postcommunion they bow profoundly.', cite: 'Caer. O.P. 1869, n. 767, p. 218'},
+  {id: 'F43', k: 'post', at: 'end', m: 'smc', pr: 'A', r: 'At the first Postcommunion they prostrate on the forms.', cite: 'Caer. O.P. 1869, n. 787, p. 223'},
+  {id: 'F44', k: 'postEnd', at: 'start', m: 'smc', 'if': 'sp', r: 'After Humiliate capita vestra Deo the choir bows the head until the end of the Prayer over the people.', cite: 'Caer. O.P. 1869, n. 749, p. 213'},
+  {id: 'F45', k: 'postEnd', at: 'start', m: 'smc', r: 'The friars stand turned to the altar until the end of Mass, and answer Deo gratias to the dismissal.', cite: 'Caer. O.P. 1869, n. 706, p. 202'},
+  {id: 'F46', k: 'end', at: {re: '^Benedíctio Dei omnipoténtis', need: true}, m: 'smc', 'if': '!req', r: 'At the priest’s blessing the friars bow to the knees.', cite: 'Caer. O.P. 1869, n. 759, p. 216'},
+  {id: 'F47', k: 'end', at: {re: '^In princípio erat Verbum', need: true}, m: 'smcl', r: 'At Et Verbum caro factum est the friars genuflect.', cite: 'Caer. O.P. 1869, n. 776, p. 221'}
+];

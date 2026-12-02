@@ -299,7 +299,8 @@
         var file = ini[p], first = (TX['c:' + id] || '').trim().charAt(0).toUpperCase();
         var useIni = file && ((p === 'in' && first === 'G') || (p === 'al' && first === 'A'));
         chant(id, {part: p, initial: useIni ? file : null, drop: useIni ? 54 : 50});
-        if (p === 'al' && !/Allel[uú]ia\.?\s*$/.test((TX['c:' + id] || '').trim())) rubric('After the verse the Allelúia is repeated.', {nokeep: true});
+        // D.chants[id].norep: an Alleluia not repeated after its verse (Pent0s, G28 p. 262 "non repetuntur nec ante nec post Versum")
+        if (p === 'al' && !(D.chants[id] && D.chants[id].norep) && !/Allel[uú]ia\.?\s*$/.test((TX['c:' + id] || '').trim())) rubric('After the verse the Allelúia is repeated.', {nokeep: true});
         if (p === 'of' && !A.paschal() && /T\.\s*P\./.test(TX['c:' + id] || '')) rubric('Outside Paschaltide, sung without the Allelúia.', {nokeep: true});
         return;
       }
@@ -361,7 +362,7 @@
     lines = (lines || []).filter(function (l) { return (!l.m || l.m.indexOf(md) >= 0) && holds(l['if']); });
     if (R.requiem && k === 'communion') lines = lines.filter(function (l) { return !/^Pax tibi/.test(l.la || ''); });
     if (R.requiem && k === 'end') lines = lines.filter(function (l) { return !/^(Benedíctio Dei omnipoténtis|Amen\.$)/.test(l.la || ''); });
-    if (k === 'end' && A.lastGospel39) lines = A.lastGospel39(lines);   // Christmas III, 1939: the Epiphany Gospel (M39 p. 25)
+    if (k === 'end' && A.lastGospel39) lines = A.lastGospel39(lines);   // the proper last Gospels, 1939 (Rubr. gen. XVI.2, M39 pp. 54-55)
     return {la: sec.la, en: sec.en, lines: lines};
   }
   var WHO = {P: 'S.', S: 'M.', D: 'D.', C: ''};
@@ -386,8 +387,8 @@
       var ev = EVANGELIST();
       s.lines.forEach(function (l) {
         if (l.r) { rubric(l.r, {left: true}); return; }
-        // a last Gospel given in full (l.r33: Christmas III, M39 p. 25), else only its reference
-        if (l.read && l.r33) { para(A.rubPlain(l.r33.la), {cls: 'pr'}); return; }
+        // a last Gospel given in full (l.r33: Rubr. gen. XVI.2, M39 pp. 54-55), else only its reference
+        if (l.read && l.r33 && l.r33.la) { para(A.rubPlain(l.r33.la), {cls: 'pr'}); return; }
         if (l.read) { rubric('The Gospel: ' + shortRef(l.read) + '.', {left: true}); return; }
         if (l.g) { chant(l.g, SM); return; }
         if (l.gabc) { gabcInline(l.gabc, SM); return; }
@@ -636,7 +637,8 @@
       var s = ordoLines(k); if (!s) return;
       s.lines.forEach(function (l) {
         if (l.r) { rubric(l.r); return; }
-        if (l.read) { if (l.r33) pair(A.rubPlain(l.r33.la), A.rubPlain(l.r33.en || '')); return; }   // Christmas III, M39 p. 25
+        // a proper last Gospel (Rubr. gen. XVI.2): in full, or its reference where the 1933 text is not in the data
+        if (l.read) { if (l.r33 && l.r33.la) pair(A.rubPlain(l.r33.la), A.rubPlain(l.r33.en || '')); else rubric('The Gospel: ' + shortRef(l.read) + '.'); return; }
         pair(l.la, l.en, {mk: lineMark(l), mkEn: lineMark(l, true)});
       });
       return s;
@@ -662,7 +664,13 @@
         if (k === 'communion') { heading('Communion of the Faithful', null); art('last_supper_arch', {size: 'small'}); posture('All kneel'); pairLines('communion'); return; }
         if (k === 'post') { heading('Postcommunion · Postcommunio', null); posture('All stand'); pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.'); return; }
         if (k === 'dismiss') { heading('Dismissal and Blessing', null); pairLines('dismiss'); return; }
-        if (k === 'end') { heading('Last Gospel', 'John 1, 1-14'); art('st_john_arch', {size: 'small'}); posture('All stand; kneel at Et Verbum caro factum est'); pairLines('end'); return; }
+        // a proper last Gospel (1939, Rubr. gen. XVI.2, M39 pp. 54-55; js/app.js lastGospelOf39): its reference, no St John
+        if (k === 'end') {
+          var lg = !R.requiem && A.lastGospelOf39 ? A.lastGospelOf39() : null;
+          if (lg) { heading('Last Gospel', shortRef(lg.g.ref)); posture('All stand'); }
+          else { heading('Last Gospel', 'John 1, 1-14'); art('st_john_arch', {size: 'small'}); posture('All stand; kneel at Et Verbum caro factum est'); }
+          pairLines('end'); return;
+        }
         pairLines(k);
         return;
       }

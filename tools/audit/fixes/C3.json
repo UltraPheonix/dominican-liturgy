@@ -483,7 +483,7 @@
    "en": "Votive Mass of the Angels",
    "page": "61*-62*",
    "conf": "missal",
-   "note": "Missale O.P. (1939), pp. 61*-62*: De Angelis. Officium Benedicite Dominum, Offertory Stetit Angelus, Communion Benedicite omnes Angeli (the chants of St Michael, Graduale O.P. 1950, pp. 436-440); the Gradual Laudate Dominum de caelis, the Alleluia In conspectu Angelorum and the Tract Angelis suis (infra Septuagesimam) have no Dominican melody available here: the Missal's text. T. P. second Alleluia Angelus Domini (p. 214), T. Ascens. Ascendit Deus (p. 240).",
+   "note": "Missale O.P. (1939), pp. 61*-62*: De Angelis. Officium Benedicite Dominum, Offertory Stetit Angelus, Communion Benedicite omnes Angeli (the chants of St Michael, Graduale O.P. 1950, pp. 436-440). The Graduale has no votive Mass of the Angels: the Gradual Laudate Dominum de caelis is sung to the St Raphael melody (G28 pp. 589-590) and the Alleluia In conspectu to that of St Michael (G28 p. 470), which sings the verse \"... psallam tibi, Domine Deus meus\" (the Missal: \"... adorabo ad templum sanctum tuum, et confitebor nomini tuo\"). The Tract Angelis suis (infra Septuagesimam) has no Dominican melody: the Missal's text. T. P. first Alleluia In conspectu, second Alleluia Angelus Domini (p. 214), T. Ascens. Ascendit Deus (p. 240).",
    "parts": {
     "in": [
      {
@@ -492,18 +492,20 @@
     ],
     "gr": [
      {
-      "id": null,
-      "m39": "p. 61*",
-      "vtext": "Laudáte Dóminum de cælis: laudáte eum in excélsis. ℣. Laudáte eum omnes Angeli ejus: laudáte eum omnes virtútes ejus.",
-      "vnote": "Missale O.P. (1939), p. 61*: the Gradual (Ps. 148), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      "id": "op-g28-raphael-gr",
+      "m39": "G28",
+      "v28": "Graduale O.P. (1928) has no votive Mass of the Angels; by Joseph's ruling (3 Dec 2026) the Gradual Laudáte Dóminum de cælis of St Raphael (G28 pp. 589-590, djvu 308-309) and the Alleluia In conspéctu Angelórum of St Michael (G28 pp. 470-471, djvu 247; = G50 5176), whose texts are those of the Missal (p. 61*). The Graduale sings the Alleluia verse \"... psallam tibi, Dómine Deus meus\"; the Missal prints \"... psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo\".",
+      "mtext": "Laudáte Dóminum de cælis: laudáte eum in excélsis. ℣. Laudáte eum omnes Angeli ejus: laudáte eum omnes virtútes ejus.",
+      "mnote": "Missale O.P. (1939), p. 61*: the Gradual (Ps. 148), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
      }
     ],
     "al": [
      {
-      "id": null,
-      "m39": "p. 61*",
-      "vtext": "Allelúia, allelúia. ℣. In conspéctu Angelórum psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo. Allelúia.",
-      "vnote": "Missale O.P. (1939), p. 61*: the Alleluia (Ps. 137), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      "id": 5176,
+      "m39": "G50",
+      "v50": "Graduale O.P. (1928) has no votive Mass of the Angels; by Joseph's ruling (3 Dec 2026) the Gradual Laudáte Dóminum de cælis of St Raphael (G28 pp. 589-590, djvu 308-309) and the Alleluia In conspéctu Angelórum of St Michael (G28 pp. 470-471, djvu 247; = G50 5176), whose texts are those of the Missal (p. 61*). The Graduale sings the Alleluia verse \"... psallam tibi, Dómine Deus meus\"; the Missal prints \"... psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo\".",
+      "mtext": "Allelúia, allelúia. ℣. In conspéctu Angelórum psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo. Allelúia.",
+      "mnote": "Missale O.P. (1939), p. 61*: the Alleluia (Ps. 137), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
      }
     ],
     "of": [
@@ -523,7 +525,7 @@
       {
        "id": null,
        "m39": "p. 62*",
-       "vtext": "Ángelis suis Deus mandávit de te: ut custódiant te in ómnibus viis tuis. ℣. In mánibus portábunt te: ne forte offéndas ad lápidem pedem tuum. ℣. Super áspidem et basilíscum ambulábis: et conculcábis leónem et dracónem.",
+       "vtext": "Angelis suis Deus mandávit de te: ut custódiant te in ómnibus viis tuis. ℣. In mánibus portábunt te: ne forte offéndas ad lápidem pedem tuum. ℣. Super áspidem et basilíscum ambulábis: et conculcábis leónem et dracónem.",
        "vnote": "Missale O.P. (1939), p. 62*: the Tract (Ps. 90), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
       }
      ]
@@ -531,10 +533,11 @@
     "pasch": {
      "al": [
       {
-       "id": null,
-       "m39": "p. 61*",
-       "vtext": "Allelúia, allelúia. ℣. In conspéctu Angelórum psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo. Allelúia.",
-       "vnote": "Missale O.P. (1939), p. 61*: the first Alleluia (Ps. 137), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+       "id": 5176,
+       "m39": "G50",
+       "v50": "Graduale O.P. (1928) has no votive Mass of the Angels; by Joseph's ruling (3 Dec 2026) the Gradual Laudáte Dóminum de cælis of St Raphael (G28 pp. 589-590, djvu 308-309) and the Alleluia In conspéctu Angelórum of St Michael (G28 pp. 470-471, djvu 247; = G50 5176), whose texts are those of the Missal (p. 61*). The Graduale sings the Alleluia verse \"... psallam tibi, Dómine Deus meus\"; the Missal prints \"... psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo\".",
+       "mtext": "Allelúia, allelúia. ℣. In conspéctu Angelórum psallam tibi: adorábo ad templum sanctum tuum, et confitébor nómini tuo. Allelúia.",
+       "mnote": "Missale O.P. (1939), p. 61*: the first Alleluia (Ps. 137), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
       },
       {
        "id": 6824,
@@ -577,7 +580,8 @@
   },
   "src": "M39 pp. 61*-62* (pdf 398-399)",
   "why": "the votive Mass of the Angels (index p. 442)",
-  "op": "add"
+  "op": "add",
+  "wired": "chants wired by tools/g28/wire_masses.py (Graduale O.P. 1928 / GregoBase G50); kept equal to masses.js by it"
  },
  {
   "file": "data/orations.js",
@@ -649,7 +653,7 @@
    "en": "Votive Mass of Sts Peter and Paul, Apostles",
    "page": "63*-64*",
    "conf": "missal",
-   "note": "Missale O.P. (1939), pp. 63*-64*: De SS. Petro et Paulo Apostolis, extra tempus Paschale (Officium Mihi autem, R. Constitues eos, Alleluia Nimis honorati, Offertory In omnem terram, Communion Vos qui secuti estis: Graduale O.P. 1950, Commune Apostolorum pp. 1*-6*; infra Septuagesimam Tract Qui seminant, p. 23*) and tempore Paschali (Officium Protexisti, p. 15*; Alleluia Nimis honorati and In die resurrectionis meae; Offertory Repleti sumus; Communion Ego sum vitis, p. 455; T. Ascens. Ascendens Christus): 'Oratio, cum reliquis omnibus, ut supra'. The Alleluia In die resurrectionis and the Offertory Repleti sumus have no Dominican melody available here: the Missal's text. Preface of the Apostles.",
+   "note": "Missale O.P. (1939), pp. 63*-64*: De SS. Petro et Paulo Apostolis, extra tempus Paschale (Officium Mihi autem, R. Constitues eos, Alleluia Nimis honorati, Offertory In omnem terram, Communion Vos qui secuti estis: Graduale O.P. 1950, Commune Apostolorum pp. 1*-6*; infra Septuagesimam Tract Qui seminant, p. 23*) and tempore Paschali (Officium Protexisti, p. 15*; Alleluia Nimis honorati and In die resurrectionis meae; Offertory Repleti sumus; Communion Ego sum vitis; T. Ascens. Ascendens Christus): 'Oratio, cum reliquis omnibus, ut supra'. Graduale O.P. (1928), p. 81*: \"II. Allelúia, V. In die resurrectiónis, pag. 211. Offertorium Repléti sumus, et Communio Ego sum vitis, ut in die 25 Aprilis\" (the Alleluia, G28 pp. 211-212, and the Offertory, G28 p. 452, checked note by note against the 1928 scan: they agree with the Graduale O.P. 1950). Preface of the Apostles.",
    "parts": {
     "in": [
      {
@@ -699,18 +703,20 @@
        "m39": "p. 64*"
       },
       {
-       "id": null,
-       "m39": "p. 64*",
-       "vtext": "Allelúia. ℣. In die resurrectiónis meæ, dicit Dóminus, præcédam vos in Galilǽam. Allelúia.",
-       "vnote": "Missale O.P. (1939), p. 64*: the second Alleluia of Paschaltide (Matth. 26), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+       "id": 5632,
+       "m39": "G50",
+       "v50": "G28 p. 81* (djvu 357 right), De Sanctis Apostolis Petro et Paulo, Tempore Paschali: \"II. Allelúia, V. In die resurrectiónis, pag. 211. Offertorium Repléti sumus, et Communio Ego sum vitis, ut in die 25 Aprilis.\" Missale O.P. 1939, p. 64*",
+       "mtext": "Allelúia. ℣. In die resurrectiónis meæ, dicit Dóminus, præcédam vos in Galilǽam. Allelúia.",
+       "mnote": "Missale O.P. (1939), p. 64*: the second Alleluia of Paschaltide (Matth. 26), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
       }
      ],
      "of": [
       {
-       "id": null,
-       "m39": "p. 64*",
-       "vtext": "Repléti sumus mane misericórdia tua: et exsultávimus, et delectáti sumus, allelúia.",
-       "vnote": "Missale O.P. (1939), p. 64*: the Offertory of Paschaltide (Ps. 89), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+       "id": 5938,
+       "m39": "G50",
+       "v50": "G28 p. 81* (djvu 357 right), De Sanctis Apostolis Petro et Paulo, Tempore Paschali: \"II. Allelúia, V. In die resurrectiónis, pag. 211. Offertorium Repléti sumus, et Communio Ego sum vitis, ut in die 25 Aprilis.\" Missale O.P. 1939, p. 64*",
+       "mtext": "Repléti sumus mane misericórdia tua: et exsultávimus, et delectáti sumus, allelúia.",
+       "mnote": "Missale O.P. (1939), p. 64*: the Offertory of Paschaltide (Ps. 89), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
       }
      ],
      "co": [
@@ -756,7 +762,8 @@
   },
   "src": "M39 pp. 63*-64* (pdf 399-400)",
   "why": "the votive Mass of Sts Peter and Paul, with its Paschaltide form (index p. 442)",
-  "op": "add"
+  "op": "add",
+  "wired": "chants wired by tools/g28/wire_masses.py (Graduale O.P. 1928 / GregoBase G50); kept equal to masses.js by it"
  },
  {
   "file": "data/orations.js",

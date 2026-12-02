@@ -1,0 +1,11 @@
+name:Gaudeamus (sanctarum Virginum, BB. Dianae, Caeciliae et Amatae);
+office-part:Introitus;
+mode:1;
+book:Graduale O.P. (Paredes), 1928, p. 51* (In Festo unius Virginis non Martyris), with the name as p. 52* prints it ("In Festo BB. Dianæ et Soc., Virg.: * sanctárum Vírginum, de quarum solemnitáte, etc.");
+transcriber:Graduale O.P. 1950 p. 51* (GregoBase 4291, Innocent Smith OP) checked against the 1928 scan, with the 1928 readings; the p. 52* segment and the T. P. Alleluia (not in 4291) read note by note from the 1928 scan, 2 Dec 2026;
+commentary:G28 p. 480 (9 June): "Missa Gaudeamus ut in Communi unius Virginis non Martyris, pag. 51*, cum hac differentia in Officio: sanctárum Vírginum de quarum ..."; the segment "sanctárum Vírginum, de quarum solemnitáte" is sung as p. 52* notates it;
+% Graduale O.P. 1928, p. 51* (djvu 342 right) and p. 52* (djvu 343 left)
+% Differences of GregoBase 4291 from the 1928 scan: "fe-stum" ends with a punctum (4291: virga) and the 1928 book prints a bar after "festum" (4291: none); 4291 lacks the "T. P. Allelúia, allelúia" printed on p. 51*.
+%%
+(c4) Gau(c)de(d)á(ixdh!iv)mus(h) (::) om(h)nes(hg) in(fg) Dó(gjjh)mi(iyhg/hihi)no,(ih) (:) di(h)em(fg) fe(g)stum(gf/f) (;) ce(dg)le(gvFE)brán(d)tes(gffv) (;) sub(d) ho(g)nó(gh/jh)re(ghg) (;) sanc(fh)tá(h)rum(gjjv) Vír(h)gi(ixhih)num,(h) (:) de(fg) qua(fg)rum(f) so(f)lem(f)ni(g)tá(gh/jh)te(ghg) (;) gau(fg)dent(f) An(fg/hgh)ge(gvFEfgfg)li,(gf) (:) et(f) col(g)láu(gh/jh)dant(ghg) (;) Fí(fg)li(f)um(ef/ghf/gvFE) De(de/fef)i.(ed) (::) <i>T. P.</i> Al(ixhi)le(hg)lú(hg~)ia,(fvED) (;) al(fg)le(ef/ghf/gvFE)lú(de/fef)ia.(ed) (::)
+<sp>V/</sp>. E(f)ru(gh)ctá(h)vit(h) cor(h) me(h)um(h) ver(hj)bum(h) bo(hg)num:(gh) (::) di(gf)co(gh) e(h)go(h) ó(h)pe(h)ra(hjh) me(g)a(f) re(fe)gi.(d) (::)
