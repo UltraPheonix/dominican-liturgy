@@ -23,7 +23,7 @@ English vs the 1959 Missal), R1 (rubrics inside readings: the app shows ⟦…�
 each rule commented with its rubric and the Ordo's words. Test: `python3 tools/check/prayers44.py 1944-01-01 1944-12-31`
 (page hook window.OPTest) and compare day by day; every day the diff names now gives what the Ordo prints.
 Not done / open:
-- OPEN QUESTION for Joseph: the weekly "Omnipotens" (Rubr. VI.2, added in weeks without a free day for the Requiem, js/mrank.js
+- CLOSED 2 Dec (Joseph: follow the rubric): the weekly "Omnipotens" (Rubr. VI.2, added in weeks without a free day for the Requiem, js/mrank.js
   omnipotensDay) is added on ~30 weekdays of 1944, but the Ordo 1944 never prints it on any weekday. Keep (rubric) or drop (Ordo)?
 - December compared with the Ordo on 28 Nov and fixed (Advent I no Memoria; 7, 10, 11, 13, 17 Dec.; 26-28 Dec. m. Nativ.; 30 Dec.).
   29-31 Dec. follow the Ordo's "Orat. ut in Laud." by the rule it shows on 3 Jan. (octaves of SS. Stephen, John, Innocents).

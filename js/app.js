@@ -838,6 +838,8 @@
     if (isMarian(key)) return 'V';
     if (sec === 'votivae') return 'VI';
     var cls = temporal ? temporalClass(key, d) : feastClass(key);
+    // in the 1960 calendar, the class the day has there (a patron of the province or diocese is raised to the I class)
+    if (cal60() && d) { var o6 = mr().day(d).office; if (o6 && o6.key === key && CLS60[o6.cls]) cls = CLS60[o6.cls]; }
     if (temporal && sunday && !/^(Pasc0|Pent0)$/.test(key)) return 'II';      // all Sundays but Easter and Pentecost
     if (cls === 1) return 'I';
     if (sunday) return 'II';
@@ -848,9 +850,17 @@
   // In Paschaltide the Easter Kyrie (IV): Graduale O.P. (1928), Kyriale p. 129*, "IV. Tempore Paschali in Dominicis et
   // Duplicibus et supra"; p. 155*, "neque Tempore Paschali in Ordinariis de B. M. V. ..., neque in Semiduplicibus et infra".
   // A feast goes by its 1939 rank on the day (Duplex, Totum Duplex, an octave day), not by its class in the Mass list.
+  var CLS60 = {I: 1, II: 2, III: 3, IV: 4};
   function paschalKyrie(key, d) {
     if (!paschaltide(d) || isMarian(key) || key === 'Quad6s') return false;
     if (d && d.getDay() === 0) return true;
+    // the 1960 calendar: "Duplicibus et supra" are the days of the I, II and III class (the code of 1960 made the doubles
+    // III class), not the IV class ferias
+    if (cal60() && d) {
+      var o6 = mr().day(d).office;
+      if (o6 && (o6.key === key || o6.kind === 'temporal')) return !!CLS60[o6.cls] && CLS60[o6.cls] <= 3;
+      return !isTemporal(key) ? feastClass(key) <= 3 : temporalClass(key, d) <= 2;
+    }
     if (!isTemporal(key) || key === 'Pasc2w') {
       var o = null; try { o = window.OPMissalRank ? mr().day(d).office : null; } catch (e) { o = null; }
       if (o && o.key === key) return /(^|\s)(Totum )?Duplex/.test(o.rank || '') || o.kind === 'octday';

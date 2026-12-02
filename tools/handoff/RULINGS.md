@@ -105,3 +105,9 @@
 - All the provinces in the selector: the four US provinces (Holy Name, St Joseph, St Albert, St Martin de Porres: the
   Ordo's "S.F.A.S." is the calendar of the United States) with their own feasts and dioceses, and the provinces of the
   Elencus Beatorum.
+
+## 2 Dec 2026
+- Omnipotens (1939, Rubr. VI.2): follow the rubric, as the site already does (js/mrank.js omnipotensDay); the question is closed.
+- The restored Holy Week of 1965 (OHS1965): offer it to 1960 users as an option beside the 1939 rite (1939 stays the default).
+- Asperges in the Propers (choir) view: keep the versicles and Exaudi nos.
+- Dominica I post Epiphaniam / I post Pentecosten (1960 weekdays): Joseph will send a chant source.
