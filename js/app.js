@@ -474,6 +474,8 @@
     if (/^(Adv3|Quad4)$/.test(key)) return 'rose';
     // the octave day of the Holy Innocents is in red (Ordo O.P. 1944, 4 Jan.: Dies oct. SS. Innocentium, Rb.)
     if (key === 'S1228' && dd && !(dd.getMonth() === 11 && dd.getDate() === 28)) return 'red';
+    // 1960: red for the feasts of Martyrs (R. 116 d); the Innocents' violet is not kept among the exceptions (R. 109-120)
+    if (key === 'S1228' && cal60()) return 'red';
     if (m.color) return m.color;
     if (key === 'AscVig' && cal60()) return 'white';
     if (/Vigilia|Vigil of/.test(t) && !/Pasch|Pentecost|Nativ/.test(t)) return 'violet';
