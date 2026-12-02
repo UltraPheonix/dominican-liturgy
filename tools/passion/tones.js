@@ -114,7 +114,7 @@ function render(s) {
   return g.trim();
 }
 function result(voice, clef, s) {
-  return {voice, clef, syl: s.map(x => ({t: x.t, n: x.n, word: x.word})), gabc: render(s)};
+  return {voice, clef, syl: s.map(x => Object.assign({t: x.t, n: x.n, word: x.word}, x.minima ? {minima: true} : {})), gabc: render(s)};
 }
 function tenor(s, n) { s.forEach(x => { x.n = n; }); return s; }
 

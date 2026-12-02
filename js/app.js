@@ -2497,9 +2497,13 @@
     if (wrap.getAttribute('data-done')) return; wrap.setAttribute('data-done', '1');
     var box = wrap.querySelector('.chant'), id = wrap.getAttribute('data-id');
     box.innerHTML = ''; box.appendChild(el('p', {class: 'loading', text: 'Loading…'}));
-    loadGabc(id).then(function (text) { box.innerHTML = ''; var g = splitGabc(text); renderInto(box, g.body, g.header, wrap.getAttribute('data-p') || undefined); })
+    // window.OPGabcFilter (js/hwnames.js) may put a typed name into the GABC, or choose another file, before drawing
+    loadGabc(id).then(function (text) { return window.OPGabcFilter ? window.OPGabcFilter(id, text) : text; })
+      .then(function (text) { box.innerHTML = ''; var g = splitGabc(text); renderInto(box, g.body, g.header, wrap.getAttribute('data-p') || undefined); })
       .catch(function (e) { showError(box, e); });
   }
+  // draw a Holy Week chant again (js/hwnames.js, when the name typed beside it changes)
+  window.OPHwRedraw = function (wrap) { wrap.removeAttribute('data-done'); hwGo(wrap); };
   function hwWatch(root) {
     var ws = (root || document).querySelectorAll('.hw-chant:not([data-done])');
     if (!('IntersectionObserver' in window)) { Array.prototype.forEach.call(ws, hwGo); return; }
@@ -2510,6 +2514,18 @@
     var c = b.t === 'G' ? {id: b.id} : (state.parts[b.p] || [])[b.i];
     if (!c || !c.id) return null;
     var wrap = el('div', {class: 'hw-chant', 'data-id': c.id, 'data-p': b.p || ''}, [b.n ? el('p', {class: 'hw-chant-n', text: b.n}) : null, el('div', {class: 'chant'})]);
+    // the Passion's Eli / Eloi in the book's two printed forms (Proc. p. 438; Joseph, Q12: offer both)
+    if (b.alt) {
+      var lab = ['Vel: the second printed form (Proc. p. 438)', 'The first printed form (Proc. p. 438)'];
+      var btn = el('button', {type: 'button', class: 'hw-vel hide-print', text: lab[0]});
+      btn.addEventListener('click', function () {
+        var toVel = wrap.getAttribute('data-id') === c.id;
+        wrap.setAttribute('data-id', toVel ? b.alt : c.id);
+        btn.textContent = lab[toVel ? 1 : 0];
+        wrap.removeAttribute('data-done'); hwGo(wrap);
+      });
+      wrap.insertBefore(btn, wrap.firstChild);
+    }
     setTimeout(function () { hwWatch(); }, 0);
     return wrap;
   }

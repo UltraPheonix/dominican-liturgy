@@ -74,7 +74,10 @@ def parse(path, lang_i=True):
                 # the paragraph sung in the Dominican Passion tones (tools/passion/gen_passion.js), above its text
                 gid = 'op-passio-%s-%02d' % (code, k + 1) if code else None
                 if gid and os.path.exists(os.path.join(SITE, 'gabc', gid + '.gabc')):
-                    target().append({'t': 'G', 'id': gid})
+                    g = {'t': 'G', 'id': gid}
+                    # the paragraph with the book's second printed form of Eli / Eloi ("Vel", Proc. p. 438; Joseph Q12)
+                    if os.path.exists(os.path.join(SITE, 'gabc', gid + '-vel.gabc')): g['alt'] = gid + '-vel'
+                    target().append(g)
                 target().append({'t': 'T', 'la': latin_i(a), 'en': b})
             continue
         if tag in ('H', 'I', 'L', 'R', 'T'):

@@ -266,15 +266,15 @@ used only to see where the book's formulas are placed, never for notes.
    as "sine sácculo, et pera, et calceaméntis," is divided after the list; p. 440 also passes over "sacerdótum, et").
    Turba questions: the flexio of p. 439 at the comma nearest the middle when both sides have 6 syllables or more ("Quid
    vultis mihi dare, | et ego vobis eum tradam?" yes; "Numquid ego sum, Dómine?" no). The same division is used in the
-   adapted Lamentation ending. The thresholds (16 / 32 / 6) rest on Smith and Q4, not on a printed rule: QUESTION for
-   Joseph.
+   adapted Lamentation ending. The thresholds (16 / 32 / 6) rest on Smith and Q4, not on a printed rule: APPROVED by
+   Joseph (RULINGS.md, 2 Dec evening), with the "et" penalty.
 4. The red asterisk (item 6). Missale O.P. 1939 prints a red "*" at Mt 27:1 "* Mane autem facto" (p. 143), Mk 15:1
    "* Et conféstim" (p. 151), Lk 23:1 "* C Et surgens omnis multitúdo" (p. 158, scan checked 2 Dec), Jn 19:1 "* Tunc
    ergo apprehéndit Pilátus" (p. 169): each at the first verse of the chapter of the trial before Pilate, always between
    two sentences. Neither the Missal (text layer searched: general rubrics, Holy Week rubrics, "Ad Passionem non
    petatur benedictio ...") nor the Processionarium pp. 435-440 explains it. In the chant it changes nothing (it never
-   stands inside a sentence); it is not sung and stays in the printed text. QUESTION for Joseph (a division of the
-   Passion between singers or days? a place where a shorter reading may begin?).
+   stands inside a sentence); it is not sung and stays in the printed text (Joseph, 2 Dec evening: shown in the text, not
+   sung; build.py already prints it as {*}).
 5. Flats (item 8), checked in the output: Chronista final "e gxf gf ed" (the flat before the syllable before the accent,
    as printed before "Mat-", p. 436, Q3); before Christ the flat before the syllable before the penultimate accent (as
    printed before "dis-", p. 436); end cadence flat before its first g (Q8); mediation natural (Q3); Christus every B flat
@@ -307,9 +307,12 @@ the book names) decide which printed shape is the rule. No note comes from the T
 - Last sentence: the same with B natural (Q6), g on the syllables after the accent and the closing melisma on the last:
   "lá-pi-dem(hi) cum(g) cus(fe)-tó(g)-di(g)-bus(ghFED fg gf)" (Triduum, last verse: "Dó-mi-num(hi) De(g)-um(fe) tu(g)-um(gh
   FED fg gf)").
-- QUESTIONS for Joseph: a Hebrew name at a half bar (Lk "vir nómine Joseph,", "corpus Jesu:") is sung with the Missal's
-  accent (Jó-seph, Jé-su), not on its last syllables like "Je-ru-sa-lem" / "Pa-ra-sce-vén": keep? And the Missal's
-  parenthesis (Lk 23:51 "hic non consénserat ...") is sung straight through.
+- Joseph, 2 Dec evening: a Hebrew name at a half bar (Lk "vir nómine Joseph,", "corpus Jesu:") keeps the Missal's
+  accent (Jó-seph, Jé-su). The Missal's parentheses (Lk 23:51, Mk 15:42, Mk 14:40, Jn 19:5, 19:23, 19:31, 19:38) are
+  sung with a pause: a divisio minima before and after (gen_passion.js writes "|" for each parenthesis; none where a
+  bar already stands).
+- Eli / Eloi (Q12): where the book prints a "Vel" form (p. 438), the paragraph is also written with it as
+  gabc/op-passio-<code>-NN-vel.gabc (Mk 15:34 = mc-22, Mt 27:46 = mt-15); build.py adds "alt" to that G block.
 
 ## Measuring helpers (used above)
 - notes: `python3 tools/handoff/scratch/omr/notes.py PAGE.png x0,y0,x1,y1` (prints staff line y's and x:letter)

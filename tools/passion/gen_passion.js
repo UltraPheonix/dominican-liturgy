@@ -36,7 +36,9 @@ const paras = fs.readFileSync(path.join(ROOT, 'tools/hw39', name + '_parts.txt')
 
 // ---- the text as one stream of words; "¶" marks a paragraph break, "§" the start of the Lamentation-tone ending
 function cleanWords(t) {
-  return t.replace(/Hic pausatur[^.]*\./g, ' ').replace(/\*/g, ' ').replace(/[()^]/g, '')
+  // the Missal's parentheses are sung with a pause before and after (Joseph, 2 Dec evening): "|" = a divisio minima after
+  // the syllable before it (tones.js syls); "^" (build.py's large-initial mark) and the red asterisk are not sung
+  return t.replace(/Hic pausatur[^.]*\./g, ' ').replace(/\*/g, ' ').replace(/\(/g, ' | ').replace(/\)/g, ' | ').replace(/\^/g, '')
     .replace(/\s+([:;?.!,])/g, '$1').split(/\s+/).filter(Boolean);
 }
 let words = [];
@@ -120,7 +122,9 @@ turnList.forEach((turn, ti) => {
     const whole = ms0.flat().filter(w => w !== '¶').join(' ');
     const fx = turn.v !== 'L' && T.fixed(whole, turn.v);
     let items;
-    if (fx) items = [{r: fx, ws: ms0.flat(), bar: lastSentence && (!next || next.v !== turn.v) ? '::' : ':'}];
+    // the book's "Vel" form, where it prints one (Eli / Deus meus, p. 438; Eloi by Q12): written as a second gabc of the
+    // paragraph (op-passio-<code>-NN-vel.gabc), so that the page can switch between the two printed forms
+    if (fx) items = [{r: fx, alt: T.fixed(whole, turn.v, {vel: true}), ws: ms0.flat(), bar: lastSentence && (!next || next.v !== turn.v) ? '::' : ':'}];
     else if (turn.v === 'L' && lamPrinted) {   // Matthew: the two printed pieces of p. 440, as they are
       items = ms0.map(m => {
         const text = m.filter(w => w !== '¶').join(' '), r = T.lamentation(/^Altera/.test(text) ? 'altera' : 'illi');
@@ -142,7 +146,7 @@ turnList.forEach((turn, ti) => {
       });
       items = parts.map((p, pi) => {
         const lastMember = pi === parts.length - 1;
-        const text = p.ws.filter(w => w !== '¶').join(' ');
+        const text = p.ws.filter(w => w !== '¶').join(' ').replace(/^(\|\s*)+|(\s*\|)+$/g, '');
         let cad, opts = {};
         if (turn.v === 'L') {
           const end = lastMember && lastSentence && !next;
@@ -196,7 +200,7 @@ turnList.forEach((turn, ti) => {
 });
 function piece(r, part) {
   let g = '';
-  part.forEach((x, i) => { const nw = i + 1 < part.length && part[i + 1].word !== x.word; g += x.t + '(' + x.n + ')' + (nw ? ' ' : ''); });
+  part.forEach((x, i) => { const nw = i + 1 < part.length && part[i + 1].word !== x.word; g += x.t + '(' + x.n + ')' + (x.minima && i + 1 < part.length ? ' (,)' : '') + (nw ? ' ' : ''); });
   return Object.assign({}, r, {syl: part, gabc: g.trim()});
 }
 // the voice letter at each change of voice (and at the head of each paragraph)
@@ -213,6 +217,12 @@ out.forEach((list, k) => {
     commentary: adapted ? 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440; the ending in the Lamentation tone of p. 440 ADAPTED to these words (tools/passion/gen_passion.js)'
       : 'set to the Dominican Passion tones, Processionarium O.P. 1913, pp. 435-440 (tools/passion/gen_passion.js)'});
   if (write) fs.writeFileSync(path.join(process.env.PASSION_OUT || path.join(ROOT, 'gabc'), id + '.gabc'), g);
+  if (list.some(m => m.alt)) {
+    const gv = T.score(list.map(m => m.alt ? Object.assign({}, m, {r: m.alt}) : m), {name: 'Passio secundum ' + TITLE[name] + ', ' + (k + 1) + ' (Vel)',
+      commentary: 'the same paragraph with the second printed form ("Vel", Processionarium O.P. 1913, p. 438) of Eli / Deus meus (Joseph, Q12)'});
+    if (write) fs.writeFileSync(path.join(process.env.PASSION_OUT || path.join(ROOT, 'gabc'), id + '-vel.gabc'), gv);
+    console.log('  Vel form: ' + id + '-vel');
+  }
   n++;
 });
 const empty = out.map((l, k) => l.length ? null : k + 1).filter(Boolean);
