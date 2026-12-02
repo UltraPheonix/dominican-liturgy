@@ -72,6 +72,10 @@
     if (window.console) console.warn(e);
   }
 
+  function lineY(svg) {
+    var g = svg.querySelector('.chantLine'), m = g && /translate\([^,]*,\s*([-\d.e]+)/.exec(g.getAttribute('transform') || '');
+    return m ? parseFloat(m[1]) : 0;
+  }
   // fit each drawn line to its frame and inline the glyph references (printing ignores <use>)
   function finish(container, lines) {
     if (lines && !lines.length && lines.nodeType) lines = [lines];
@@ -101,6 +105,9 @@
       div.className = 'line';
       div.appendChild(svg);
       container.appendChild(div);
+      // exsurge "hides" the lyric of a bar it carries to the next line (a ℣. after a double bar) at y = Number.MAX_SAFE_INTEGER:
+      // that invisible copy made the line unmeasurable and its frame wrong (lines over one another on the iPhone): it is dropped
+      Array.prototype.slice.call(svg.querySelectorAll('text')).forEach(function (t) { if (Math.abs(parseFloat(t.getAttribute('y')) || 0) > 1e6) t.parentNode.removeChild(t); });
       // the staff stops at the last sign instead of running empty to the margin
       try {
         Array.prototype.forEach.call(svg.querySelectorAll('.chantLine'), function (ln) {
@@ -118,7 +125,11 @@
       try {
         var b = svg.getBBox(), vb = svg.getAttribute('viewBox').split(/\s+/).map(Number);
         var hh = (b.height > 0 && b.height < vb[3] * 2) ? b.height + 6 : vb[3] + 6;
-        if (isFinite(b.y) && Math.abs(b.y) < vb[3] * 2) svg.setAttribute('viewBox', [vb[0], (b.y - 3).toFixed(2), vb[2], hh.toFixed(2)].join(' '));
+        if (isFinite(b.y) && b.height > 0 && Math.abs(b.y) < vb[3] * 2) svg.setAttribute('viewBox', [vb[0], (b.y - 3).toFixed(2), vb[2], hh.toFixed(2)].join(' '));
+        else {   // not measurable: at least undo exsurge's drift (each later line is drawn 1.5 staff spaces higher in its frame)
+          var d = lineY(svg) - lineY(lines[0]);
+          if (d) svg.setAttribute('viewBox', [vb[0], d.toFixed(2), vb[2], vb[3]].join(' '));
+        }
       } catch (e) {}
     });
   }

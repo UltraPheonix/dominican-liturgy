@@ -149,6 +149,76 @@ read as printed:
   "Illi autem". Sing the middle in the Lamentation tone (how? the book gives no mediation or flex rule for it), read
   it, or leave it out?
 
+## The crowd's "Crucifige" cries: Fr Innocent Smith OP, The Passion ... according to Mark (v2, English; uploaded by
+Joseph 2 Dec 2026, "Look here for the crucify him"), p. 17 of the pdf, read at 400 dpi. Nothing of his English or
+melody is copied; only the formula he applies is taken.
+- Smith sets S: "Crucify him" (Mk 15:13 and 15:14, both alike) in c2 with a flat at the B above the staff:
+  `Cru(i l l kJI) ci(h) fy(j) him(i)` (pes i-B flat, B flat, virga a + rhombs g f, then e, virga g, f).
+- That is the pitch sequence of the Processionarium's own clamor of p. 440 (c2, tenor i = F, flat on l = B):
+  `... (i) fí([flat] l) ge(kJIH) e(j) um(i).` / `... ci([flat] l) fi(kJIH) gá(j) tur(i).` = rise to B flat, the descent
+  a g f e, then g, then F. Smith moves the descent onto the English accent ("CRU-") and repeats the B flat; for the
+  Latin, nothing needs to move: the book's own settings put B flat, the descent, g and F on the last four syllables
+  (fí-ge e-um; ci-fi-gá-tur). So no new melody: the Latin takes the printed p. 440 settings.
+- Applied in tones.js:
+  - "Crucifíge eum." (Mk 15:13, 15:14) = the printed part after the bar of "Tolle, tolle, crucifige eum" (p. 440):
+    `Cru(i) ci(i) fí(lxl) ge(kJIH) e(j) um(i)`; Smith's Mark confirms that this cry stands alone with that formula.
+  - "Crucifíge, crucifíge eum." (Lk 23:21, Jn 19:6) = the printed "Tolle, tolle, crucifige eum" (pp. 439-440) with
+    "Crucifíge," where the book has "Tolle, tolle,": the first cry on the tenor i, the bar, then the p. 440 notes:
+    `Cru(i) ci(i) fí(i) ge(i), (:) cru(i) ci(i) fí(lxl) ge(kJIH) e(j) um(i).` (to be confirmed by Joseph: the book prints
+    the bar after "tolle,", and the first "Crucifige" is here treated as the book treats "Tolle, tolle,").
+- Still with no printed or Smith model (refused by the engine): "Tolle hunc, et dimítte nobis Barábbam." (Lk 23:18),
+  "Non hunc, sed Barábbam." (Jn 18:40). Smith's Mark has neither.
+
+## Joseph's answers of 2 Dec 2026 (RULINGS.md "2 Dec Passion") and what was read in Fr Smith's Mark for them
+Fr Innocent Smith OP, The Passion ... according to Mark (v2, uploaded), read at 300 dpi. Only the way he places the
+printed formulas on the text is taken; no note of his that is not in the Processionarium is used.
+- Q9 final monosyllable. Smith: after a stressed word the monosyllable is the last, unaccented syllable: p. 15
+  "deny him three times" (three gf, times ed), "You say so" (say fEDC e, so d), "Pilate questioned him" (him d), p. 8
+  "for one hour?" (one d, hour ef), p. 13 "What do you think?" (you g, think ji); after an unstressed word it is the
+  accent and the cadence's last notes are sung on it: p. 15 "and wept" (wept gFED), p. 8 "he said:" (said gFE gFE ef),
+  p. 13 "garments and said: S" (said hd), p. 21 "his last" (last ih). The book agrees: "Hoc est", "Non sum", "Ego sum"
+  (the monosyllable is the last syllable), "Quid ad nos?" (after a preposition the monosyllable is the accent, gji).
+  Applied (tones.js lastAcc): a final monosyllable after a polysyllable, or after a monosyllable that is not a
+  preposition or conjunction, is the last syllable; after a preposition or conjunction it is the accent, compressed:
+  Chronista final gFED, before Christ gFE gFE ef, before the turba hd, before a clamor ih, end ih; Christus mediation
+  fgf, final fEDC ed (Smith p. 8 "keep watch"), question def; turba final (h)igf, flexio ig. Turba questions keep the
+  book's own rule (p. 439: "perdítio haec?" haec gji) except after a stressed monosyllable (Smith "you think?").
+- Q10 dactyls (Dóminus): the extra syllables on the lower note. Before Christ: Smith p. 8 "said to them:" =
+  said(gFE gFE) to(e) them(ef); before a clamor: accent i, the rest h; Christus mediation: accent fg, the rest f;
+  (Chronista final: Q1, Dó g mi f num ed; Christus final: all d, as "Sítio"; turba final: h, as "pópulo").
+- Q11 no earlier accent. Smith p. 8 "Then he said to them": the pes gi on "he", the syllable before the accent (as the
+  book's "Tu víderis", "Barábbam"); a secondary accent of the last word counts (Latin "ex-spi-rá-vit", like Smith p. 21
+  "breathed his last": breathed hi jk kJIH, his gh, last ih; "in-ter-pre-tá-tum"); Smith p. 15 "You say so" = Christus
+  final with one syllable before the accent: You(de) say(fEDC e) so(d) -> "Tu(de) dí(fEDC e) cis(d)".
+- Q12 Eloi (Mk 15:34): both printed forms (first c3, "Vel" c2), "lo" and "i" on the reciting note; T.forms() returns both.
+  Smith p. 20 sings "E-loi" (two syllables) on the c3 Eli figure.
+- Q6 "lápidem" natural (as printed); Q7 Mt 27:63-65 in the normal Passion tones; Q8 the end cadence takes the B flat
+  (written before its first g: gna(gxgh), di(gxg)); Q13 "Crucifíge, crucifíge eum" as proposed; the other Barabbas
+  cries are refused by the engine.
+
+## The last refused phrases, after Fr Smith's English Passion gabc (Joseph, 2 Dec: "where there is no model use the
+## English passion chant in the GitHub ... and apply them"); github.com/innocentop/GradualeOP, graduale-tex/graduale-chants/
+Smith writes Christus and Chronista in c3 as the book; his crowd ("Cr:", "S:") in c3 an octave pitch-equal to the book's c2
+turba (his k = F = the book's c2 i). Only the place of the book's formulas is taken from him, never his own notes.
+- "Súfficit:" (Mk 14:41) and "Satis est." (Lk 22:38): passion_according_to_mark_op.gabc l. 100 "It is enough. (:) The hour
+  has come. (:)" and passion_according_to_luke_op.gabc l. 66 "It is enough!": each short member at the head of a sentence
+  is sung as a sentence with the final cadence (the second with the full incipit). Latin: the book's own final with the
+  accent on the first syllable, "Sí(de fg fEDC e) ti(d) o(d)" (p. 438): Súf(de fg fEDC e) fi(d) cit(d); Sá(...) tis(d) est(d).
+  Engine: a Christus mediation whose incipit would fall on the cadence becomes the final ("Venit hora:" at a sentence head
+  = the book's "Tu dixísti" shape; after a mediation it is a normal mediation: ve(d) nit(e) hó(fg) ra(f)).
+- "quia scriptum est:" (Mk 14:27): not a sentence head (it follows the mediation of "in nocte ista:"); Smith l. 67 "for it is
+  written:" = a plain mediation; Latin qui(d) a(e) scríp(fg) tum(f) est(f) (Q9, Q10).
+- "Nihil." (Lk 22:35): passion_according_to_luke_op.gabc l. 49 'S: "No, nothing,"' = (c2) No(jh) noth(iHG) ing(f): the whole
+  turba final on two words, as the book's "Non(jh ih) sum(gf)" (p. 439). Latin: Ní(jh ih) hil(gf).
+- "Non hunc, sed Barábbam." (Jn 18:40): passion_according_to_john_op.gabc l. 138 "Not this one but Barabbas!" = (c2) i j h i
+  h g f: the turba final, its raised note on the stressed demonstrative. Latin: Non(i) hunc(j) sed(h) Ba(h) ráb(ih) bam(gf).
+- "Tolle hunc, et dimítte nobis Barábbam." (Lk 23:18): passion_according_to_luke_op.gabc l. 203 "Away with this man! (:)
+  Release Barabbas to us." = two members with a bar, the second the turba final (j h i h g f). Latin: the first member as the
+  book's "Tol(i) le(i), tol(i) le(i), |" (p. 439), then the turba final: Tol(i) le(i) hunc(i), (:) et(i) di(i) mít(i) te(i)
+  no(j) bis(h) Ba(h) ráb(ih) bam(gf).
+- "Quem quǽritis?" (Jn 18:4, 18:7) is the book's printed question (p. 438); the survey's refusal came from the "{✠}" written
+  before the second one in tools/hw39/joannes_parts.txt (the splitter read it as Chronista).
+
 ## Measuring helpers (used above)
 - notes: `python3 tools/handoff/scratch/omr/notes.py PAGE.png x0,y0,x1,y1` (prints staff line y's and x:letter)
 - text extents: tools/passion/words.py PAGE.png x0,y0,x1,y1 GAP OFFSET (x-extent of each printed word/syllable)

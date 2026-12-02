@@ -1,0 +1,1393 @@
+[
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C48s",
+   0,
+   "en"
+  ],
+  "old": "A prayer of Jesus the son of Sirach. I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me. And hast preserved my body from destruction, from the snare of an unjust tongue, and from the lips of them that forge lies, and in the sight of them that stood by, thou hast been my helper. And thou hast delivered me, according to the multitude of the mercy of thy name, from them that did roar, prepared to devour. Out of the hands of them that sought my life, and from the gates of afflictions, which compassed me about: From the oppression of the flame which surrounded me, and in the midst of the fire I was not burnt. From the depth of the belly of hell, and from an unclean tongue, and from lying words, from an unjust king, and from a slanderous tongue: My soul shall praise the Lord even to death. How thou deliverest them that wait for thee, O Lord, and savest them out of the hands of the nations.",
+  "new": "I will give You thanks, O Lord, O King; I will praise You, O God my Savior! I will make known Your name; for You have been my helper and protector, and have preserved my body from destruction, from the scourge of a slanderous tongue, and from lips that went over to falsehood; and in the sight of those who stood by You have been my helper. And You have delivered me, according to the multitude of the mercy of Your name, from those who did roar, prepared to devour; from the power of those who sought my life, and from the gates of afflictions which compassed me about; from the oppression of the flames which hemmed me in on every side, and in the midst of the fire I was not burnt; from the deep belly of the nether world, and from an unclean tongue, and from lying words, from an unjust king, and from dishonest tongues. My soul shall praise the Lord even to death; because You, O Lord our God, save those who take refuge in You, and rescue them out of the hands of the nations.",
+  "src": "St Dominic Missal 1959, pdf pp. 741-742 (Common No. 17, alternative Mass: Epistle Ecclus. 51, 1-8.12); M39 p. 29* (pdf 382)",
+  "why": "the 1959 English verbatim (its Latin beside it, 'Confitebor tibi, Domine rex ... Domine Deus noster', = the Missal's; seen on the scan); Douay began 'A prayer of Jesus the son of Sirach', which the Latin does not have"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C48s",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 741",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0121",
+   0,
+   "en"
+  ],
+  "old": "A prayer of Jesus the son of Sirach. I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me. And hast preserved my body from destruction, from the snare of an unjust tongue, and from the lips of them that forge lies, and in the sight of them that stood by, thou hast been my helper. And thou hast delivered me, according to the multitude of the mercy of thy name, from them that did roar, prepared to devour. Out of the hands of them that sought my life, and from the gates of afflictions, which compassed me about: From the oppression of the flame which surrounded me, and in the midst of the fire I was not burnt. From the depth of the belly of hell, and from an unclean tongue, and from lying words, from an unjust king, and from a slanderous tongue: My soul shall praise the Lord even to death. How thou deliverest them that wait for thee, O Lord, and savest them out of the hands of the nations.",
+  "new": "I will give You thanks, O Lord, O King; I will praise You, O God my Savior! I will make known Your name; for You have been my helper and protector, and have preserved my body from destruction, from the scourge of a slanderous tongue, and from lips that went over to falsehood; and in the sight of those who stood by You have been my helper. And You have delivered me, according to the multitude of the mercy of Your name, from those who did roar, prepared to devour; from the power of those who sought my life, and from the gates of afflictions which compassed me about; from the oppression of the flames which hemmed me in on every side, and in the midst of the fire I was not burnt; from the deep belly of the nether world, and from an unclean tongue, and from lying words, from an unjust king, and from dishonest tongues. My soul shall praise the Lord even to death; because You, O Lord our God, save those who take refuge in You, and rescue them out of the hands of the nations.",
+  "src": "St Dominic Missal 1959, pdf pp. 741-742 (Common No. 17, alternative Mass: Epistle Ecclus. 51, 1-8.12); M39 p. 29* (pdf 382)",
+  "why": "the 1959 English verbatim (its Latin beside it, 'Confitebor tibi, Domine rex ... Domine Deus noster', = the Missal's; seen on the scan); Douay began 'A prayer of Jesus the son of Sirach', which the Latin does not have"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0121",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 741",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1125",
+   0,
+   "en"
+  ],
+  "old": "A prayer of Jesus the son of Sirach. I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me. And hast preserved my body from destruction, from the snare of an unjust tongue, and from the lips of them that forge lies, and in the sight of them that stood by, thou hast been my helper. And thou hast delivered me, according to the multitude of the mercy of thy name, from them that did roar, prepared to devour. Out of the hands of them that sought my life, and from the gates of afflictions, which compassed me about: From the oppression of the flame which surrounded me, and in the midst of the fire I was not burnt. From the depth of the belly of hell, and from an unclean tongue, and from lying words, from an unjust king, and from a slanderous tongue: My soul shall praise the Lord even to death. How thou deliverest them that wait for thee, O Lord, and savest them out of the hands of the nations.",
+  "new": "I will give You thanks, O Lord, O King; I will praise You, O God my Savior! I will make known Your name; for You have been my helper and protector, and have preserved my body from destruction, from the scourge of a slanderous tongue, and from lips that went over to falsehood; and in the sight of those who stood by You have been my helper. And You have delivered me, according to the multitude of the mercy of Your name, from those who did roar, prepared to devour; from the power of those who sought my life, and from the gates of afflictions which compassed me about; from the oppression of the flames which hemmed me in on every side, and in the midst of the fire I was not burnt; from the deep belly of the nether world, and from an unclean tongue, and from lying words, from an unjust king, and from dishonest tongues. My soul shall praise the Lord even to death; because You, O Lord our God, save those who take refuge in You, and rescue them out of the hands of the nations.",
+  "src": "St Dominic Missal 1959, pdf pp. 741-742 (Common No. 17, alternative Mass: Epistle Ecclus. 51, 1-8.12); M39 p. 29* (pdf 382)",
+  "why": "the 1959 English verbatim (its Latin beside it, 'Confitebor tibi, Domine rex ... Domine Deus noster', = the Missal's; seen on the scan); Douay began 'A prayer of Jesus the son of Sirach', which the Latin does not have"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1125",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 741",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C33s",
+   0,
+   "en"
+  ],
+  "old": "I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me. And hast preserved my body from destruction, from the snare of an unjust tongue, and from the lips of them that forge lies, and in the sight of them that stood by, thou hast been my helper. And thou hast delivered me, according to the multitude of the mercy of thy name, from them that did roar, prepared to devour. Out of the hands of them that sought my life, and from the gates of afflictions, which compassed me about: From the oppression of the flame which surrounded me, and in the midst of the fire I was not burnt. From the depth of the belly of hell, and from an unclean tongue, and from lying words, from an unjust king, and from a slanderous tongue: My soul shall praise the Lord even to death. How thou deliverest them that wait for thee, and savest them out of the hands of the nations, O Lord our God.",
+  "new": "I will give You thanks, O Lord, O King; I will praise You, O God my Savior! I will make known Your name; for You have been my helper and protector, and have preserved my body from destruction, from the scourge of a slanderous tongue, and from lips that went over to falsehood; and in the sight of those who stood by You have been my helper. And You have delivered me, according to the multitude of the mercy of Your name, from those who did roar, prepared to devour; from the power of those who sought my life, and from the gates of afflictions which compassed me about; from the oppression of the flames which hemmed me in on every side, and in the midst of the fire I was not burnt; from the deep belly of the nether world, and from an unclean tongue, and from lying words, from an unjust king, and from dishonest tongues. My soul shall praise the Lord even to death; because You, O Lord our God, save those who take refuge in You, and rescue them out of the hands of the nations.",
+  "src": "St Dominic Missal 1959, pdf pp. 741-742 (Common No. 17, alternative Mass: Epistle Ecclus. 51, 1-8.12); M39 p. 29* (pdf 382)",
+  "why": "the 1959 English verbatim (its Latin beside it, 'Confitebor tibi, Domine rex ... Domine Deus noster', = the Missal's; seen on the scan); Douay began 'A prayer of Jesus the son of Sirach', which the Latin does not have"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C33s",
+   0,
+   "en_src"
+  ],
+  "old": "ai",
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 741",
+  "why": "label: St Dominic Missal 1959"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0809v",
+   0,
+   "en"
+  ],
+  "old": "I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me. And hast preserved my body from destruction, from the snare of an unjust tongue, and from the lips of them that forge lies, and in the sight of them that stood by, thou hast been my helper. And thou hast delivered me, according to the multitude of the mercy of thy name, from them that did roar, prepared to devour. Out of the hands of them that sought my life, and from the gates of afflictions, which compassed me about: From the oppression of the flame which surrounded me, and in the midst of the fire I was not burnt. From the depth of the belly of hell, and from an unclean tongue, and from lying words, from an unjust king, and from a slanderous tongue: My soul shall praise the Lord even to death. How thou deliverest them that wait for thee, and savest them out of the hands of the nations, O Lord our God.",
+  "new": "I will give You thanks, O Lord, O King; I will praise You, O God my Savior! I will make known Your name; for You have been my helper and protector, and have preserved my body from destruction, from the scourge of a slanderous tongue, and from lips that went over to falsehood; and in the sight of those who stood by You have been my helper. And You have delivered me, according to the multitude of the mercy of Your name, from those who did roar, prepared to devour; from the power of those who sought my life, and from the gates of afflictions which compassed me about; from the oppression of the flames which hemmed me in on every side, and in the midst of the fire I was not burnt; from the deep belly of the nether world, and from an unclean tongue, and from lying words, from an unjust king, and from dishonest tongues. My soul shall praise the Lord even to death; because You, O Lord our God, save those who take refuge in You, and rescue them out of the hands of the nations.",
+  "src": "St Dominic Missal 1959, pdf pp. 741-742 (Common No. 17, alternative Mass: Epistle Ecclus. 51, 1-8.12); M39 p. 29* (pdf 382)",
+  "why": "the 1959 English verbatim (its Latin beside it, 'Confitebor tibi, Domine rex ... Domine Deus noster', = the Missal's; seen on the scan); Douay began 'A prayer of Jesus the son of Sirach', which the Latin does not have"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S0809v",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 741",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0103b",
+   "season",
+   "lent",
+   "tr"
+  ],
+  "old": [
+   {
+    "id": 4978,
+    "m33": 671
+   }
+  ],
+  "new": [
+   {
+    "id": 6032,
+    "m39": "p. 37*"
+   }
+  ],
+  "src": "M39 p. 351 (pdf 214); p. 37* (pdf 386)",
+  "why": "rubric 'Officium Gaudeamus, ut in Comm. nec Virg. nec Mart., pag. 36*' (seen on the scan); p. 37* prints 'Infra Septuag. Tractus Veni sponsa Christi' (seen): 6032, G50 p. 59*"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0808b",
+   "season",
+   "lent",
+   "tr"
+  ],
+  "old": [
+   {
+    "id": 4978,
+    "m33": 671
+   }
+  ],
+  "new": [
+   {
+    "id": 6032,
+    "m39": "p. 37*"
+   }
+  ],
+  "src": "M39 p. 522 (pdf 300); p. 37* (pdf 386)",
+  "why": "rubric 'Officium Gaudeamus, ut in Comm. nec Virg. nec Mart., pag. 36*' (seen on the scan); p. 37* prints 'Infra Septuag. Tractus Veni sponsa Christi' (seen): 6032, G50 p. 59*"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C30s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 4966,
+     "m39": "p. 17* (pdf 377)"
+    },
+    {
+     "id": 6824,
+     "m39": "p. 17* (pdf 377)"
+    }
+   ]
+  },
+  "src": "M39 p. 17* (pdf 377)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Angelus Domini descendit; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (4966) and this second one (6824); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C30s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5526,
+     "m39": "p. 17* (pdf 377)"
+    }
+   ]
+  },
+  "src": "M39 p. 17* (pdf 377)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C32s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 6785,
+     "m39": "p. 19* (pdf 377)"
+    },
+    {
+     "id": 6824,
+     "m39": "p. 19* (pdf 377)"
+    }
+   ]
+  },
+  "src": "M39 p. 19* (pdf 377)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Angelus Domini descendit; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (6785) and this second one (6824); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C32s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5526,
+     "m39": "p. 19* (pdf 377)"
+    }
+   ]
+  },
+  "src": "M39 p. 19* (pdf 377)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C35s",
+   "season"
+  ],
+  "old": null,
+  "new": {
+   "pasch": {
+    "al": [
+     {
+      "id": 6959,
+      "m39": "p. 21* (pdf 378)"
+     },
+     {
+      "id": 6824,
+      "m39": "p. 21* (pdf 378)"
+     }
+    ]
+   },
+   "asc": {
+    "al": [
+     {
+      "id": 5526,
+      "m39": "p. 21* (pdf 378)"
+     }
+    ]
+   }
+  },
+  "src": "M39 p. 21* (pdf 378)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Angelus Domini descendit; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (6959) and this second one (6824); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C39s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 6582,
+     "m39": "p. 22* (pdf 379)"
+    },
+    {
+     "id": 6824,
+     "m39": "p. 22* (pdf 379)"
+    }
+   ]
+  },
+  "src": "M39 p. 22* (pdf 379)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Angelus Domini descendit; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (6582) and this second one (6824); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C39s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5526,
+     "m39": "p. 22* (pdf 379)"
+    }
+   ]
+  },
+  "src": "M39 p. 22* (pdf 379)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C42s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 6895,
+     "m39": "p. 24* (pdf 380)"
+    },
+    {
+     "id": 6824,
+     "m39": "p. 24* (pdf 380)"
+    }
+   ]
+  },
+  "src": "M39 p. 24* (pdf 380)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Angelus Domini descendit; Ps. 46 Ascendit Deus (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (6895) and this second one (6824); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C42s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5352,
+     "m39": "p. 24* (pdf 380)"
+    }
+   ]
+  },
+  "src": "M39 p. 24* (pdf 380)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C45s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 4865,
+     "m39": "p. 27* (pdf 381)"
+    },
+    {
+     "id": 5130,
+     "m39": "p. 27* (pdf 381)"
+    }
+   ]
+  },
+  "src": "M39 p. 27* (pdf 381)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Surrexit Dominus, et occurrens; Ps. 46 Ascendit Deus (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (4865) and this second one (5130); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C45s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5352,
+     "m39": "p. 27* (pdf 381)"
+    }
+   ]
+  },
+  "src": "M39 p. 27* (pdf 381)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C48s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 4860,
+     "m39": "p. 29* (pdf 382)"
+    },
+    {
+     "id": 5130,
+     "m39": "p. 29* (pdf 382)"
+    }
+   ]
+  },
+  "src": "M39 p. 29* (pdf 382)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Surrexit Dominus, et occurrens; Ps. 46 Ascendit Deus (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (4860) and this second one (5130); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C48s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5352,
+     "m39": "p. 29* (pdf 382)"
+    }
+   ]
+  },
+  "src": "M39 p. 29* (pdf 382)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C51s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5685,
+     "m39": "p. 30* (pdf 383)"
+    },
+    {
+     "id": 5130,
+     "m39": "p. 30* (pdf 383)"
+    }
+   ]
+  },
+  "src": "M39 p. 30* (pdf 383)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Surrexit Dominus, et occurrens; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (5685) and this second one (5130); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C51s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5526,
+     "m39": "p. 30* (pdf 383)"
+    }
+   ]
+  },
+  "src": "M39 p. 30* (pdf 383)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C55s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5784,
+     "m39": "p. 32* (pdf 384)"
+    },
+    {
+     "id": 5130,
+     "m39": "p. 32* (pdf 384)"
+    }
+   ]
+  },
+  "src": "M39 p. 32* (pdf 384)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Surrexit Dominus, et occurrens; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (5784) and this second one (5130); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C55s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5526,
+     "m39": "p. 32* (pdf 384)"
+    }
+   ]
+  },
+  "src": "M39 p. 32* (pdf 384)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C62s",
+   "season"
+  ],
+  "old": null,
+  "new": {
+   "pasch": {
+    "al": [
+     {
+      "id": 4939,
+      "m39": "p. 41* (pdf 388)"
+     },
+     {
+      "id": 6350,
+      "m39": "p. 41* (pdf 388)"
+     }
+    ]
+   },
+   "asc": {
+    "al": [
+     {
+      "id": 5526,
+      "m39": "p. 41* (pdf 388)"
+     }
+    ]
+   }
+  },
+  "src": "M39 p. 41* (pdf 388)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Surrexit Christus, et illuxit; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (4939) and this second one (6350); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C68s",
+   "season"
+  ],
+  "old": null,
+  "new": {
+   "pasch": {
+    "al": [
+     {
+      "id": "op-g28-stigmata-al",
+      "m39": "p. 47* (pdf 391)"
+     },
+     {
+      "id": 6350,
+      "m39": "p. 47* (pdf 391)"
+     }
+    ]
+   },
+   "asc": {
+    "al": [
+     {
+      "id": 5526,
+      "m39": "p. 47* (pdf 391)"
+     }
+    ]
+   }
+  },
+  "src": "M39 p. 47* (pdf 391)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Surrexit Christus, et illuxit; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (op-g28-stigmata-al) and this second one (6350); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C82s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 6155,
+     "m39": "p. 57* (pdf 398)"
+    },
+    {
+     "id": 5130,
+     "m39": "p. 57* (pdf 398)"
+    }
+   ]
+  },
+  "src": "M39 p. 57* (pdf 398)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Surrexit Dominus, et occurrens; Eph. 4 Ascendens (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (6155) and this second one (5130); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C82s",
+   "season",
+   "asc"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5526,
+     "m39": "p. 57* (pdf 398)"
+    }
+   ]
+  },
+  "src": "M39 p. 57* (pdf 398)",
+  "why": "'Tempore Ascens. secundum Alleluia' (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C85s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5516,
+     "m39": "p. 66* (pdf 401)"
+    },
+    {
+     "id": 7120,
+     "m39": "p. 66* (pdf 401)"
+    }
+   ]
+  },
+  "src": "M39 p. 66* (pdf 401)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Joan. 10 Ego sum pastor bonus (no Ascension verse printed) (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (5516) and this second one (7120); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C89s",
+   "season"
+  ],
+  "old": null,
+  "new": {
+   "pasch": {
+    "al": [
+     {
+      "id": 5057,
+      "m39": "p. 67* (pdf 402)"
+     },
+     {
+      "id": 7120,
+      "m39": "p. 67* (pdf 402)"
+     }
+    ]
+   }
+  },
+  "src": "M39 p. 67* (pdf 402)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Joan. 10 Ego sum pastor bonus (no Ascension verse printed) (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (5057) and this second one (7120); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C110s",
+   "season"
+  ],
+  "old": null,
+  "new": {
+   "pasch": {
+    "al": [
+     {
+      "id": 5742,
+      "m39": "p. 94* (pdf 415)"
+     },
+     {
+      "id": 5811,
+      "m39": "p. 94* (pdf 415)"
+     }
+    ]
+   }
+  },
+  "src": "M39 p. 94* (pdf 415)",
+  "why": "'Tempore Resurr. secundum Alleluia' / 'Temp. Pasch. secundum Alleluia' Ps. 133 Benedicat vobis Dominus ex Sion (no Ascension verse printed) (seen on the scan): in Paschaltide the Responsorium gives way to the Mass's Alleluia (5742) and this second one (5811); chants of the Graduale O.P. 1950",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C75s",
+   "season",
+   "pasch"
+  ],
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 6596,
+     "m39": "p. 51*"
+    },
+    {
+     "id": 6443,
+     "m39": "p. 51*"
+    }
+   ]
+  },
+  "src": "M39 p. 51* (pdf 394)",
+  "why": "'Tempore Paschali Alleluia, alleluia. V. Ps. 103 Emitte Spiritum ... Alleluia. V. VENI SANCTE SPIRITUS' (seen on the scan): 6596 (G50 p. 249), 6443",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0524",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5397,
+    "m39": "G50"
+   },
+   {
+    "id": 5526,
+    "m39": "G50"
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": "G50"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0709",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 6183,
+    "m39": "p. 492"
+   },
+   {
+    "id": 5526,
+    "m39": "p. 492"
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": "p. 492"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0722",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5685,
+    "m39": "p. 37*"
+   },
+   {
+    "id": 5526,
+    "m39": "p. 37*"
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": "p. 37*"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0812",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5685,
+    "m39": "p. 30*"
+   },
+   {
+    "id": 5526,
+    "m39": "p. 30*"
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": "p. 30*"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0821",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5685,
+    "m39": "p. 37*"
+   },
+   {
+    "id": 5526,
+    "m39": "p. 37*"
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": "p. 37*"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0822",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5121,
+    "m39": "leaf p. 5"
+   },
+   {
+    "id": 5526,
+    "m39": "leaf p. 5"
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": "leaf p. 5"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0830",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": "op-g50-quasi-arcus",
+    "m39": "p. 547"
+   },
+   {
+    "id": 5526,
+    "m39": "p. 547"
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": "p. 547"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S1009",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": "op-g28-bertrand-al",
+    "m39": "p. 588"
+   },
+   {
+    "id": 5352,
+    "m39": "p. 588"
+   }
+  ],
+  "new": [
+   {
+    "id": 5352,
+    "m39": "p. 588"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S1019",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 6582,
+    "m39": "p. 22*"
+   },
+   {
+    "id": 5526,
+    "m39": "p. 22*"
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": "p. 22*"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S1002",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": "op-g28-angeli-al",
+    "m39": "p. 579"
+   },
+   {
+    "id": 5352,
+    "m39": "p. 579"
+   }
+  ],
+  "new": [
+   {
+    "id": 5352,
+    "m39": "p. 579"
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S1220",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 7042
+   },
+   {
+    "id": 5526
+   }
+  ],
+  "new": [
+   {
+    "id": 5526
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0321",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 7042
+   },
+   {
+    "id": 5526
+   }
+  ],
+  "new": [
+   {
+    "id": 5526
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0901",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 7042
+   },
+   {
+    "id": 5526
+   }
+  ],
+  "new": [
+   {
+    "id": 5526
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0503",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 6196,
+    "m39": true
+   },
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0506",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5188,
+    "m39": true
+   },
+   {
+    "id": 5352,
+    "m39": true
+   }
+  ],
+  "new": [
+   {
+    "id": 5352,
+    "m39": true
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0508_2",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5176,
+    "m39": true
+   },
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0513b",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 6419,
+    "m39": true
+   },
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0522",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 6959,
+    "m39": true
+   },
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0925",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5397,
+    "m39": true
+   },
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0609b",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5685,
+    "m39": true
+   },
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "new": [
+   {
+    "id": 5526,
+    "m39": true
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C33s",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5114
+   },
+   {
+    "id": 5526
+   }
+  ],
+  "new": [
+   {
+    "id": 5526
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C36s",
+   "season",
+   "asc",
+   "al"
+  ],
+  "old": [
+   {
+    "id": 5685
+   },
+   {
+    "id": 5526
+   }
+  ],
+  "new": [
+   {
+    "id": 5526
+   }
+  ],
+  "src": "js/app.js massParts (Tempore Ascensionis)",
+  "why": "the second Alleluia from the Ascension to Pentecost is se.asc.al[0]: with [first, Ascension verse] the Mass's own Alleluia was sung twice; keep the Ascension verse alone (same chant, form only)"
+ }
+]

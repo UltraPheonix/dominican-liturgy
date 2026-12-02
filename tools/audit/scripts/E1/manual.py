@@ -61,12 +61,13 @@ def force(dm, la, key):
     else: body, mark = dm.rstrip(' .'), ':'   # the 1959 prints no conclusion here
     if mark == '.': mark = ':'
     return body + mark + ' ' + full
-n = 0
-for k in list(MAN) + ACC:
+def main():
+  n = 0
+  for k in list(MAN) + ACC:
     if k not in R: print('?', k); continue
     dm = MAN.get(k) or P[k]['dm']
-    if k.startswith('addiv'): la = cur(k)[0]
-    else: la = cur(k)[0]
+    la = cur(k)[0]
     R[k]['new'] = force(dm, la, k); R[k]['flags'] = []; R[k]['manual'] = True; n += 1
-json.dump(R, open('/tmp/E1/review.json', 'w'), ensure_ascii=False, indent=0)
-print('set', n)
+  json.dump(R, open('/tmp/E1/review.json', 'w'), ensure_ascii=False, indent=0)
+  print('set', n)
+if __name__ == '__main__': main()

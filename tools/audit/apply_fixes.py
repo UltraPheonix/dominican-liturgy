@@ -13,7 +13,7 @@ To ADD something the data lacks (a missing reading, a missing key): give "op": "
 is a new dict key, or a list index equal to the list's length (append). If the value is already there and equal to "new",
 the entry is done; if something different is there, it is a CONFLICT. Usage: python3 tools/audit/apply_fixes.py [--dry]
 """
-import json, glob, os, re, sys
+import json, glob, os, re, sys, copy
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 dry = '--dry' in sys.argv
 
@@ -67,9 +67,9 @@ def replayed(n, stages=False):
             for k in f['path'][len(p):-1]: cur = cur[k]
             last = f['path'][-1]
             if f.get('op') == 'add':
-                if isinstance(cur, list) and last == len(cur): cur.append(f['new'])
-                elif isinstance(cur, dict) and last not in cur: cur[last] = f['new']
-            elif canon(cur[last]) == canon(f['old']): cur[last] = f['new']
+                if isinstance(cur, list) and last == len(cur): cur.append(copy.deepcopy(f['new']))
+                elif isinstance(cur, dict) and last not in cur: cur[last] = copy.deepcopy(f['new'])
+            elif canon(cur[last]) == canon(f['old']): cur[last] = copy.deepcopy(f['new'])
         except (KeyError, IndexError, TypeError): pass
         out.append(copy.deepcopy(v))
     return out if stages else v
@@ -98,8 +98,8 @@ for n, (ff, e) in enumerate(ALL):
             e = dict(e, new=canon(e['new']))
             if isinstance(cur, list):
                 if last != len(cur): print('CONFLICT(add index)', os.path.basename(ff), fn, e['path']); stats['conflict'] += 1; continue
-                cur.append(e['new'])
-            else: cur[last] = e['new']
+                cur.append(copy.deepcopy(e['new']))
+            else: cur[last] = copy.deepcopy(e['new'])
             stats['applied'] += 1; continue
         try:
             for k in e['path'][:-1]: cur = cur[k]

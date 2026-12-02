@@ -1,4 +1,5 @@
-"""The 2nd/3rd prayers the Mass page prescribes, day by day (step 2, Ordo 1944 sections A-H).
+"""The 2nd/3rd prayers the Mass page prescribes, day by day (step 2, Ordo 1944 sections A-H), and the Gloria/Credo, Preface,
+colour and Kyriale (sections I-M: OPTest.mass()).
 usage: python3 tools/check/prayers44.py START END [PORT] > out.json   (local server; dates YYYY-MM-DD)
 Each line: date, the Mass shown (the conventual Mass of the day), the office and its commemorations, the prayers prescribed."""
 import sys, json, datetime
@@ -14,7 +15,7 @@ with sync_playwright() as p:
         errs.clear()
         pg.evaluate("(v) => { const i = document.querySelector('#date'); i.value = v; i.dispatchEvent(new Event('change')); }", d.isoformat())
         pg.wait_for_timeout(500)
-        r = pg.evaluate("() => window.OPTest ? {key: OPTest.key(), ids: OPTest.prescribed(), names: OPTest.names(), day: OPTest.day()} : null")
+        r = pg.evaluate("() => window.OPTest ? {key: OPTest.key(), ids: OPTest.prescribed(), names: OPTest.names(), day: OPTest.day(), mass: OPTest.mass ? OPTest.mass() : null} : null")
         r = r or {}; r['date'] = d.isoformat(); r['errors'] = errs[:]
         out.append(r); print(json.dumps(r, ensure_ascii=False), flush=True)
         d += datetime.timedelta(days=1)

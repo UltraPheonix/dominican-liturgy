@@ -103,9 +103,12 @@ def parse(path, year):
             if mp and not t.startswith('IN '): usprov = t; place = None; continue
             if re.match(r'IN (PROVINCIA|ARCHIDI|DI|CONVENTU|ARCHIDIOECESI)', t): place = t; continue
             if place is None: continue
-            m = re.match(r'((?:Ian|Jan|Feb|Mar|Apr|Mai|May|Iun|Jun|Iul|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[.,]?\s*\d{1,2}|Dom[^:]{0,40}|Dominica[^:]{0,40}|Feria[^:]{0,40}|Sabbato[^:]{0,40}):\s*(.*)', t) or \
-                re.match(r'((?:Ian|Jan|Feb|Mar|Apr|Mai|May|Iun|Jun|Iul|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[.,]?\s*\d{1,2})\s{2,}(.*)', t)
-            if m: particular.append({'province': usprov, 'place': place, 'when': m.group(1), 'lines': [m.group(2)]})
+            # a whole line in brackets, date included ("[Jan. 21: S. Mainradi ... III cl.]", Lausanne): kept, with its bracket
+            lead = '[' if re.match(r'\[(?:Ian|Jan|Feb|Mar|Apr|Mai|May|Iun|Jun|Iul|Jul|Aug|Sep|Oct|Nov|Dec)', t) else ''
+            t1 = t[1:] if lead else t
+            m = re.match(r'((?:Ian|Jan|Feb|Mar|Apr|Mai|May|Iun|Jun|Iul|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[.,]?\s*\d{1,2}|Dom[^:]{0,40}|Dominica[^:]{0,40}|Feria[^:]{0,40}|Sabbato[^:]{0,40}):\s*(.*)', t1) or \
+                re.match(r'((?:Ian|Jan|Feb|Mar|Apr|Mai|May|Iun|Jun|Iul|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*[.,]?\s*\d{1,2})\s{2,}(.*)', t1)
+            if m: particular.append({'province': usprov, 'place': place, 'when': m.group(1), 'lines': [lead + m.group(2)]})
             elif particular and particular[-1]['place'] == place: particular[-1]['lines'].append(t)
             continue
         if part == 'beati':

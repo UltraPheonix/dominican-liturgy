@@ -74,8 +74,8 @@
    "kal39": null,
    "common": {
     "m39": "36*",
-    "key": null,
-    "name": "Commune nec Virginis nec Martyris (M39 p. 36*; not on the site yet)"
+    "key": "C36s",
+    "name": "Commune nec Virginis nec Martyris"
    }
   }
  ],
@@ -4254,8 +4254,8 @@
    "kal39": null,
    "common": {
     "m39": "1*",
-    "key": null,
-    "name": "Commune festorum B. Mariae Virg. (M39 p. 1*; not on the site yet)"
+    "key": "C1bvm",
+    "name": "Commune festorum B. Mariae Virg. (Salve sancta Parens)"
    }
   }
  ],
@@ -9413,8 +9413,8 @@
    "kal39": null,
    "common": {
     "m39": "1*",
-    "key": null,
-    "name": "Commune festorum B. Mariae Virg. (M39 p. 1*; not on the site yet)"
+    "key": "C1bvm",
+    "name": "Commune festorum B. Mariae Virg. (Salve sancta Parens)"
    }
   }
  ],

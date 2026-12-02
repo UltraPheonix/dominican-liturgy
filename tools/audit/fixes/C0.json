@@ -3888,5 +3888,18 @@
   "new": "Fratres: Imitatóres mei estóte, et observáte eos qui ita ámbulant, sicut habétis formam nostram. Multi enim ámbulant, quos sæpe dicébam vobis (nunc autem et flens dico) inimícos crucis Christi: quorum finis intéritus: quorum Deus venter est: et glória in confusióne ipsórum, qui terréna sápiunt. Nostra autem conversátio in cælis est: Unde étiam Salvatórem exspectámus Dóminum nostrum Jesum Christum, qui reformábit corpus humilitátis nostræ, configurátum córpori claritátis suæ, secúndum operatiónem, qua étiam possit subjícere sibi ómnia. * Itaque fratres mei caríssimi, et desideratíssimi, gáudium meum, et coróna mea: sic state in Dómino, caríssimi. Evódiam rogo, et Sýntychen déprecor, idípsum sápere in Dómino. Etiam rogo et te germáne compar, ádjuva illas, quæ mecum laboravérunt in Evangélio cum Cleménte, et céteris adjutóribus meis, quorum nómina sunt in libro vitæ.",
   "src": "M39 p. 303 (pdf 190)",
   "why": "the print has 'sibi ómnia. * Itaque fratres' (seen on the scan); Joseph 28 Nov 08:10: show the asterisk as printed"
+ },
+ {
+  "file": "data/addiv.js",
+  "path": [
+   "sets",
+   "d6",
+   "or",
+   "la"
+  ],
+  "old": "Deus ómnium fidélium pastor et rector, fámulum tuum N. quem pastórem Ecclésiæ tuæ præésse voluísti, propítius réspice: da ei, quǽsumus, verbo et exémplo, quibus præest, profícere; ut ad vitam, una cum grege sibi crédito, pervéniat sempitérnam. Per Dóminum.",
+  "new": "Deus ómnium fidélium pastor et rector, fámulum tuum N. quem pastórem Ecclésiæ tuæ præésse voluísti, propítius réspice: da ei, quǽsumus, verbo et exémplo, quibus præest, profícere; ut ad vitam, una cum grege sibi crédito, pervéniat sempitérnam.",
+  "src": "M39 Orationes ad diversa, Pro Papa vel Episcopo (text layer @@PAGE 402 and 418: 'perveniat sempiternam : Per Dominum.'); the conclusion is in lc",
+  "why": "the conclusion was written twice (la ended 'Per Dóminum.' and lc repeats it)"
  }
 ]

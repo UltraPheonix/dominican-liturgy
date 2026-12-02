@@ -101,12 +101,13 @@ for p in last['particular']:
         md = '%02d%02d' % (MON[m.group(1)], int(m.group(2)))
     mm = re.search(r'\(?\s*l?M\s?\.?\s?33.*$', t)
     if mm and not refs: refs = mm.group(0); t = t[:mm.start()]
+    t = re.sub(r'\]\s*\(\s*M\s?33.*$', '', t)   # an entry joined to the next bracketed note (Mexicali, 22 Mar.)
     t = re.sub(r'\bc\(l\b', 'cl', t); t = re.sub(r'\s+(\d+|R)$', '', t.strip()).strip(' []')
     f = {}
     if re.search(r'installationis', t):
         f['proEp'] = 1; cls = ''
     else:
-        c = re.search(r'\b(I{1,3}|IV)\.?\s*c(l|$)', t); cls = c.group(1) if c else ''
+        c = re.search(r'\b(I{1,3}|IV)\.?\s*c(l|$)', t); cls = c.group(1) if c and not re.match(r'\[?\s*Memoria', t) else ''
         t = re.sub(r',?\s*\b(I{1,3}|IV)\.?\s*c(l\.?.*)?$', '', t).strip(' ,[]')
     key = None
     if re.search(r'DEDICATIO', t, re.I): key = 'Dedicatio'
@@ -114,6 +115,7 @@ for p in last['particular']:
         best = (0, None)
         for k in M:
             if k.startswith('S' + md):
+                if re.search(r'Archang', mtitle(k), re.I) and not re.search(r'Archang', t, re.I): continue   # St Raphael Guizar is not the Archangel
                 sc = kscore(t, mtitle(k))
                 if sc > best[0]: best = (sc, k)
         if best[0] >= .5: key = best[1]
@@ -127,6 +129,13 @@ for p in last['particular']:
     f['op'] = 1    # particular (R. 84: proper feasts of the place)
     if conv: f['conv'] = conv.group(1).strip()
     if not key and re.search(r'A ROSARIO', t): key = 'S1007'     # Our Lady of the Rosary, title of a church (7 Oct.)
+    # Titles for which the Ordo cites no Mass: "the usual Common" (Joseph, 2 Dec. 2026), by the 1939 Missal's index of Commons
+    # (M39, I - Index Missarum Communis Sanctorum: Unius Martyris et Pontificis 5*; Unius Doctoris 20*; Unius Confessoris non Pontificis 22*; Unius
+    # Martyris non Virginis 33*)
+    if not key and not f.get('c'):
+        for rx, pg in ((r'XYSTI', '5'), (r'Newman', '20'), (r'Cormier', '22')):
+            if re.search(rx, t, re.I) and pg in COMMON_M39: f['c'] = [COMMON_M39[pg][0], COMMON_M39[pg][1], pg + '*']
+        if re.search(r'SABIN', t): f['c'] = [COMMON_M39['33'][0], COMMON_M39['33'][1], '33*']
     if not key and not f.get('c') and not mov and not f.get('proEp'):
         # the same person or mystery kept on another day of the calendar (B. Ioannis de Fiesole, 18 Feb.; the Rosary, 7 Oct.)
         T = tokens(re.sub(r'\b(TIT|CO-TIT|ECCL|PRIORIALIS|PATRON|O\.P|CONF|C|D|E|M|V)\b\.?', ' ', t, flags=re.I))
@@ -139,6 +148,10 @@ for p in last['particular']:
             if key or f.get('c'): break
     if mov: f['mov'] = mov; key = mov
     if not key and re.search(r'IOSEPHI\s*,\s*PATRON', t): key = 'S0319'     # St Joseph, patron of the Province of St Joseph (24 Mar.)
+    NAT = {'TORONT': 'IN CANADA (UBIQUE)', 'MEXICAL': 'IN REPUBLICA MEXICANA (UBIQUE)', 'LAUSANN': 'IN CONFŒDERATIONE HELVETICA (UBIQUE)'}
+    nat = next((v for k, v in NAT.items() if k in p['place']), None)
+    if nat and re.match(r'\s*\[(?!In |in )', p['title']) and not re.search(r'DEDICATIO|installationis', t, re.I):
+        usprov[code]['dioceses'].setdefault(nat, []).append([md, t, cls, key, dict(f)])
     if p['place'] == 'IN PROVINCIA UBIQUE':
         usprov[code]['ubique'].append([md, t, cls, key, f]); continue
     place = re.sub(r'^IN\s+', '', p['place']).replace('. ', ' ')
@@ -156,5 +169,15 @@ js = ('// The 1960 Dominican Kalendarium (Calendarium Ord. Praed. reformatum, S.
       'window.KAL60 = ' + json.dumps({'days': days, 'beati': beati, 'provinces': prov, 'usprov': usprov, 'ordo': ordo}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 js = re.sub(r'\bB\.(?=Mari)', 'B. ', js); js = re.sub(r'(Virg)\.\.(?= )', r'\1.', js)   # the Ordo's misprint "Virg.. de Guadalupe"
 open(os.path.join(ROOT, 'data/kalendar60.js'), 'w').write(js)
+# the bishops of the dioceses, as the Ordo names them on the day of their installation ("Die installationis Pauli D. Etienne,
+# Archep."), for naming the local bishop where the liturgy has "N." (Joseph, 2 Dec. 2026)
+bish = {}
+for code, P in usprov.items():
+    for dn, L in P['dioceses'].items():
+        for r in L:
+            m = re.match(r'Die installationis\s+(.+?),?\s+(O\.P\.,?\s+)?(Archi?e?p|Ep)\.?', r[1])
+            if m and 'P.P.' not in r[1]:
+                bish[dn] = {'gen': m.group(1).replace('Card,', '').strip(' ,'), 'arch': m.group(3).startswith('Arch'), 'op': bool(m.group(2))}
+open(os.path.join(ROOT, 'data/bishops.js'), 'w').write('// The local bishops, as the Ordo names them (genitive). Built by tools/cal60/build_js.py; do not edit.\nwindow.BISHOPS = ' + json.dumps(bish, ensure_ascii=False) + ';\n')
 print('memoriae with prayers', sum(1 for v in days.values() for r in v if r[3].get('x')), 'without', sum(1 for v in days.values() for r in v if not r[2] and not r[3].get('x') and not r[3].get('c')))
 print('kalendar60.js', len(js) // 1024, 'KB;', len(days), 'days;', len(beati), 'beati;', len(ordo), 'Ordo years')

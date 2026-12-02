@@ -418,3 +418,22 @@ nohup python3 -m http.server 8768 >/dev/null 2>&1 &   # mass_sweep.py needs this
     - Call `navigator.storage.persist()`.
 13. **Later, if wanted:** an App Store app via Capacitor. Needs a Mac, Xcode, a $99 developer account, and native features (for example a today's-feast widget).
 14. **The reformed (1959) Holy Week, complete in the same way (Joseph: "can wait until way after").** Every rite of the 1959 Dominican Holy Week (Hebdomada Sancta O.P. 1959; Officium Hebdomadae Sanctae 1965) with all its chant and tones, as complete as the 1939 form. It stays behind the 1939/1959 switch. Do this only after everything above.
+
+## 2 Dec 2026, 16:20: saved state (Joseph out of credits; all helpers stopped)
+Pushed in one batch (see git log). Rulings of 2 Dec are in RULINGS.md. Open work:
+- 1939 (helper 3, stopped): done steps 1-3 (1944 Ordo I-M; Requiem days explained; inter collects, en_src labels, Paschal readings,
+  named Introits, per annum selector, C39s alt Gospel, C76s). To do: answers given — drop C76s inner alleluia (p. 54*); enable
+  those text features in 1960 too; per annum forms for every saint whose M39 page prints the rubric; then the full Kyriale
+  ("transcribe everything": all of Missa IV etc.), step 4 (English fixes), step 5 (missing texts; Tuesday St Dominic 64* and
+  Holy Cross 51* votives).
+- Holy Week (helper 1, stopped): Palm Sun–Wed, Holy Saturday (with font blessing, Preface "adapted", see
+  tools/hw39/font_preface_adapted.md), Maundy Thursday Sermo and rites wired. Altar-washing batch (gabc op-hw-quad6h-ao*/av*)
+  and Tenebrae lessons (ten-l*) were in progress: generated but check whether wired. Joseph: the preces "Et ne nos" (Triduum
+  p. 64) are to be SUNG in versicle tone 3. Then: chant everything sung in its proper tone (Holy Week, Mass, Processions); the
+  four Passions on the site (tools/passion/tones.js, 76 tests).
+- Texts (helper 2): E1, M1 (C114a/C114a2, C1bvm, C33s, C36s), M2 (Eccli 51 English, Veni sponsa, Paschal second Alleluias)
+  all applied. Left: C64s/C93s Paschal Alleluias (no Dominican gabc); C104s vs p. 90*; js should take the LAST item of
+  season.asc.al (M2 note).
+- 1960 (me): R. 429 shorter Ember Saturday lessons (now possible: inter collects are wired); the 1st Sundays after Epiphany
+  and Pentecost (Joseph's chant source); the true 1965 Holy Week (only the 1959 form is offered).
+- iPhone overlap: fixed (exsurge hidden ℣. copy at MAX_SAFE_INTEGER broke the fit; js/app.js renderInto + js/chant.js).

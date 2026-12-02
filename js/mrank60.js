@@ -27,6 +27,7 @@
   var DIOC = ((USP.dioceses || {})[OPTS.diocese] || []).concat(USP.ubique || []).filter(function (r) { return !r[4].conv || r[4].conv === OPTS.convent; });
   function placeLabel(t) {
     return /DEDICATIO/i.test(t) ? 'Dedication of the church' : /CO-TIT/i.test(t) ? 'Co-title of the church' : /TIT\.? ECCL/i.test(t) ? 'Title of the church'
+      : /CO-PATRON/i.test(t) && /CANAD|CONF|HELVET/i.test(t) ? 'Co-patron of the country' : /PATR\.? (CANAD|AMERIC)|PATRON\.? (CANAD|AMERIC)/i.test(t) ? 'Patron of the ' + (/AMERIC/i.test(t) ? 'Americas' : 'country')
       : /CO-PATRON/i.test(t) ? 'Co-patron of the diocese' : /Second/i.test(t) ? 'Secondary patron' : /PATRON\.? (ARCHI)?DI/i.test(t) ? 'Patron of the ' + (/ARCHI/i.test(t) ? 'archdiocese' : 'diocese')
       : /PATRON/i.test(t) ? 'Patron' : '';
   }
@@ -492,7 +493,7 @@
     }
     DIOC.forEach(function (r) { if (r[4].proEp && onAnniv(r[0]) && !unica.some(function (u) { return u.id === 'd6'; })) unica.push({id: 'd6', label: 'For the Bishop, on the anniversary of his installation (' + r[1].replace(/\s*Oratio pro episcopo.*$/, '').replace(/^Die installationis\s*/, '').replace(/,?\s*Arch?i?e?p\.?$/, '') + ')'}); });
     if (unica.length > 1) unica = unica.slice(0, 1);        // R. 407: one only, in the order of R. 406
-    if (t.triduum) notes.push('Holy Week follows the rite of the 1939 Missal (the restored rite of the 1960 books is not given here).');
+    if (t.triduum) notes.push('Holy Week follows the rite of the 1939 Missal; the restored rite (St Dominic Missal, 1959) can be chosen on the Holy Week page.');
 
     // ---- the Ordo of the year, where we have it: it is followed for the Office and its Memoriae (Joseph, 29 Nov)
     var ordo = line ? {title: line[0], cls: line[1], memoriae: line[2], notes: line[3], refs: line[4] || ''} : null;
@@ -519,7 +520,8 @@
   // ---- which Masses for the dead may be said today (Rubricae Missalis O.P. 1965, cap. VII, nn. 354-387)
   // the holy days of obligation of the whole Church among the I class feasts of n. 11 of the table (R. 370 b; CIC 1917 can. 1247):
   // St Joseph, SS. Peter and Paul, All Saints (the others are feasts of the Lord or of Our Lady, nn. 3-4, barred anyway)
-  var PRAECEPTI = {S0319: 1, S0629: 1, S1101: 1};
+  // by the country chosen (Joseph, 2 Dec. 2026): in the United States St Joseph and SS. Peter and Paul are not of obligation
+  var PRAECEPTI = US ? {S1101: 1} : {S0319: 1, S0629: 1, S1101: 1};
   function requiemRules(d, office, t, win) {
     var c = CLS[office.cls] || 4, pr = office.prec || 99, md = mmdd(d), sun = d.getDay() === 0;
     var natal = md >= '1225' || md <= '0113';
@@ -527,7 +529,7 @@
     var r = {};
     // the funeral Mass, I class (R. 370)
     r.funeral = pr <= 6 ? {ok: false, why: 'a day of nn. 1-6 of the table of precedence (R. 370 a)'}
-      : PRAECEPTI[office.key] ? {ok: false, why: 'a holy day of obligation (R. 370 b)'}
+      : PRAECEPTI[office.key] ? {ok: false, why: 'a holy day of obligation' + (US ? ' in the United States' : '') + ' (R. 370 b)'}
       : office.key === 'S0804' ? {ok: false, why: 'the feast of St Dominic (R. 370 e)'}
       : /Dedication|title of the church/i.test(office.patron || '') ? {ok: false, why: 'the ' + office.patron.toLowerCase() + ' (R. 370 c)'}
       : {ok: true, why: 'R. 370; not on the Dedication or Title of the church, nor on the feast of the town\'s principal patron (R. 370 c-d)'};

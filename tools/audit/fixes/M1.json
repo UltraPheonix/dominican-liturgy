@@ -1,0 +1,870 @@
+[
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C114a"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa pro Defunctis in Anniversario",
+   "en": "Mass for the Dead on the Anniversary (for one)",
+   "page": "116*-118*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 116*-118*: In Anniversario Defunctorum. Pro uno, vel una tantum: Responsorium Si ambulem and Tract Sicut cervus, with the prayers for one; for several see the next Mass (C114a2). The Sequence Dies irae (p. 115*) is said at sung and conventual Masses; at others it is at the priest's choice.",
+   "parts": {
+    "in": [
+     {
+      "id": 6527
+     }
+    ],
+    "gr": [
+     {
+      "id": 6258
+     }
+    ],
+    "tr": [
+     {
+      "id": 7107
+     }
+    ],
+    "se": [
+     {
+      "id": 6704
+     }
+    ],
+    "of": [
+     {
+      "id": 6575
+     }
+    ],
+    "co": [
+     {
+      "id": 6519
+     }
+    ]
+   },
+   "extras": [
+    6001,
+    6367
+   ],
+   "introit": "Requiem (Officium)",
+   "req": [
+    "in",
+    "gr",
+    "tr",
+    "se",
+    "of",
+    "co"
+   ],
+   "jgabc": "defunctorum",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Machabæorum 2 12: 43-46",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 6: 37-40",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 pp. 116*-118* (pdf 426-427)",
+  "why": "Missa in Anniversario Defunctorum (pro uno), as the Missal prints it (chants by its cues: Si ambulem, Sicut cervus; Dies irae p. 115*)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C114a"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 116*-118* (In Anniversario Defunctorum, pro uno, vel una tantum); English: St Dominic Missal 1959, pdf pp. 1320-1322",
+   "or": [
+    "Deus indulgentiárum Dómine, da ánimæ fámuli tui vel (fámulæ tuæ), cuius anniversárium depositiónis diem commemorámus; refrigérii sedem, quiétis beatitúdinem, et lúminis claritátem: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O God, the Lord of mercies, grant to the soul of Your servant (or Your handmaiden) N. whose anniversary we are keeping, a place of refreshment, the happiness of rest and the brightness of Your light: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Propitiáre Dómine supplicatiónibus nostris pro ánima fámuli tui vel (fámulæ tuæ), cuius hódie ánnua dies ágitur, pro qua tibi offérimus sacrifícium laudis: ut eam Sanctórum tuórum consórtio sociáre dignéris. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Listen favorably, O Lord, to our humble prayers for the soul of Your servant (or handmaiden) whose anniversary is this day commemorated, and for whom we offer up to You this sacrifice of praise; that You may be pleased to grant to it fellowship with Your saints: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Præsta, quǽsumus Dómine, ut ánima fámuli tui vel (fámulæ tuæ), cuius anniversárium depositiónis diem commemorámus; his purgáta sacrifíciis, indulgéntiam páriter, et réquiem cápiat sempitérnam: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Grant, we beseech You, O Lord, that purified by this sacrifice, the soul of Your servant (or Your handmaiden) whose anniversary we keep, may obtain pardon and everlasting rest: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "dm",
+    "se": "dm",
+    "pc": "dm"
+   }
+  },
+  "src": "M39 pp. 116*-118* (pdf 426-427)",
+  "why": "the prayers pro uno as printed (seen on the scan); English St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C114a"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Machabæorum 2 12: 43-46",
+    "title": "Léctio libri Machabæórum.",
+    "title_en": "Lesson from the Book of Machabees.",
+    "la": "In diébus illis: Vir fortíssimus Judas, facta collatióne, duódecim míllia drachmas argénti misit Jerosólymam offérri pro peccátis mortuórum sacrifícium, bene et religióse de resurrectióne cógitans. (Nisi enim eos, qui cecíderant, resurrectúros speráret, supérfluum viderétur, et vanum oráre pro mórtuis). Et quia considerábat quod hi, qui cum pietáte dormitiónem accéperant, óptimam habérent repósitam grátiam. Sancta ergo, et salúbris est cogitátio pro defúnctis exoráre, ut a peccátis solvántur.",
+    "en": "In those days: The most valiant man Judas, making a gathering, sent twelve thousand drachms of silver to Jerusalem for sacrifice to be offered for the sins of the dead, thinking well and religiously concerning the resurrection, (For if he had not hoped that they that were slain should rise again, it would have seemed superfluous and vain to pray for the dead,) And because he considered that they who had fallen asleep with godliness, had great grace laid up for them. It is therefore a holy and wholesome thought to pray for the dead, that they may be loosed from sins.",
+    "p33": 738,
+    "do": "Sancti/11-02m2.txt",
+    "do_sim": 0.98,
+    "en_src": "ai"
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 6: 37-40",
+    "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Dixit Jesus turbis Judæórum: Omne, quod dat mihi Pater, ad me véniet: et eum, qui venit ad me, non ejíciam foras: quia descéndi de cælo, non ut fáciam voluntátem meam, sed voluntátem ejus, qui misit me. Hæc est autem volúntas ejus, qui misit me, Patris: ut omne, quod dedit mihi, non perdam ex eo, sed resúscitem illud in novíssimo die. Hæc est autem volúntas Patris mei, qui misit me: ut omnis, qui videt Fílium, et credit in eum, hábeat vitam ætérnam, et ego resuscitábo eum in novíssimo die.",
+    "en": "At that time: Jesus said to the multitudes of the Jews: All that the Father giveth to me shall come to me; and him that cometh to me, I will not cast out. Because I came down from heaven, not to do my own will, but the will of him that sent me. Now this is the will of the Father who sent me: that of all that he hath given me, I should lose nothing; but should raise it up again in the last day. And this is the will of my Father that sent me: that every one who seeth the Son, and believeth in him, may have life everlasting, and I will raise him up in the last day.",
+    "p33": 738,
+    "do": "Sancti/11-02m2.txt",
+    "do_sim": 1.0
+   }
+  ],
+  "src": "M39 p. 117* (pdf 426)",
+  "why": "Lesson 2 Macc. 12 and Gospel Joan. 6 as printed (= S1113's text, diffed with the page); Lesson English: Douay with the Missal's 'Vir fortíssimus Judas' (AI translation)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C114a2"
+  ],
+  "old": null,
+  "new": {
+   "title": "Missa pro Defunctis in Anniversario (pro pluribus)",
+   "en": "Mass for the Dead on the Anniversary (for several)",
+   "page": "116*-118*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 116*-118*: In Anniversario Defunctorum. Si celebratur pro pluribus: Responsorium Requiem with V. Animae eorum and Tract Absolve, with the prayers for several (as 13 Nov., S1113). The Sequence Dies irae (p. 115*) is said at sung and conventual Masses; at others it is at the priest's choice.",
+   "parts": {
+    "in": [
+     {
+      "id": 6527
+     }
+    ],
+    "gr": [
+     {
+      "id": 6001
+     }
+    ],
+    "tr": [
+     {
+      "id": 6367
+     }
+    ],
+    "se": [
+     {
+      "id": 6704
+     }
+    ],
+    "of": [
+     {
+      "id": 6575
+     }
+    ],
+    "co": [
+     {
+      "id": 6519
+     }
+    ]
+   },
+   "extras": [
+    6258,
+    7107
+   ],
+   "introit": "Requiem (Officium)",
+   "req": [
+    "in",
+    "gr",
+    "tr",
+    "se",
+    "of",
+    "co"
+   ],
+   "jgabc": "defunctorum",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Machabæorum 2 12: 43-46",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 6: 37-40",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 pp. 116*-118* (pdf 426-427)",
+  "why": "Missa in Anniversario Defunctorum (pro pluribus), as the Missal prints it (chants by its cues: Requiem with Animae eorum, Absolve; Dies irae p. 115*)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C114a2"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 116*-118* (In Anniversario Defunctorum, pro pluribus; = 13 Nov., S1113); English as S1113",
+   "or": [
+    "Deus indulgentiárum Dómine, da animábus famulórum, famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus; refrigérii sedem, quiétis beatitúdinem, et lúminis claritátem: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O God, the Lord of mercies, grant to the souls of Your servants and handmaidens, whose anniversary we are keeping, a place of refreshment, the happiness of rest and the brightness of Your light: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Propitiáre Dómine supplicatiónibus nostris pro animábus famulórum, famularúmque tuárum, quorum hódie ánnua dies ágitur, pro quibus tibi offérimus sacrifícium laudis ut eas Sanctórum tuórum consórtio sociáre dignéris. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O Lord, mercifully incline to our supplications for the souls of Your servants and handmaidens, whose anniversary is kept today, for whom we offer to You this sacrifice of praise; that You would be pleased to number them in the fellowship of Your saints: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Præsta, quǽsumus Dómine, ut ánimæ famulórum famularúmque tuárum, quorum anniversárium depositiónis diem commemorámus; his purgátæ sacrifíciis, indulgéntiam páriter, et réquiem cápiant sempitérnam: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Grant, we beseech You, O Lord, that purified by this sacrifice, the souls of Your servants and handmaidens whose anniversary we keep, may obtain pardon and everlasting rest: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "ai",
+    "se": "ai",
+    "pc": "ai"
+   }
+  },
+  "src": "M39 pp. 116*-118* (pdf 426-427)",
+  "why": "the prayers pro pluribus as printed (seen on the scan); English St Dominic Missal 1959 (as S1113)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C114a2"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Machabæorum 2 12: 43-46",
+    "title": "Léctio libri Machabæórum.",
+    "title_en": "Lesson from the Book of Machabees.",
+    "la": "In diébus illis: Vir fortíssimus Judas, facta collatióne, duódecim míllia drachmas argénti misit Jerosólymam offérri pro peccátis mortuórum sacrifícium, bene et religióse de resurrectióne cógitans. (Nisi enim eos, qui cecíderant, resurrectúros speráret, supérfluum viderétur, et vanum oráre pro mórtuis). Et quia considerábat quod hi, qui cum pietáte dormitiónem accéperant, óptimam habérent repósitam grátiam. Sancta ergo, et salúbris est cogitátio pro defúnctis exoráre, ut a peccátis solvántur.",
+    "en": "In those days: The most valiant man Judas, making a gathering, sent twelve thousand drachms of silver to Jerusalem for sacrifice to be offered for the sins of the dead, thinking well and religiously concerning the resurrection, (For if he had not hoped that they that were slain should rise again, it would have seemed superfluous and vain to pray for the dead,) And because he considered that they who had fallen asleep with godliness, had great grace laid up for them. It is therefore a holy and wholesome thought to pray for the dead, that they may be loosed from sins.",
+    "p33": 738,
+    "do": "Sancti/11-02m2.txt",
+    "do_sim": 0.98,
+    "en_src": "ai"
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 6: 37-40",
+    "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Dixit Jesus turbis Judæórum: Omne, quod dat mihi Pater, ad me véniet: et eum, qui venit ad me, non ejíciam foras: quia descéndi de cælo, non ut fáciam voluntátem meam, sed voluntátem ejus, qui misit me. Hæc est autem volúntas ejus, qui misit me, Patris: ut omne, quod dedit mihi, non perdam ex eo, sed resúscitem illud in novíssimo die. Hæc est autem volúntas Patris mei, qui misit me: ut omnis, qui videt Fílium, et credit in eum, hábeat vitam ætérnam, et ego resuscitábo eum in novíssimo die.",
+    "en": "At that time: Jesus said to the multitudes of the Jews: All that the Father giveth to me shall come to me; and him that cometh to me, I will not cast out. Because I came down from heaven, not to do my own will, but the will of him that sent me. Now this is the will of the Father who sent me: that of all that he hath given me, I should lose nothing; but should raise it up again in the last day. And this is the will of my Father that sent me: that every one who seeth the Son, and believeth in him, may have life everlasting, and I will raise him up in the last day.",
+    "p33": 738,
+    "do": "Sancti/11-02m2.txt",
+    "do_sim": 1.0
+   }
+  ],
+  "src": "M39 p. 117* (pdf 426)",
+  "why": "Lesson 2 Macc. 12 and Gospel Joan. 6 as printed (= S1113's text, diffed with the page); Lesson English: Douay with the Missal's 'Vir fortíssimus Judas' (AI translation)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1113",
+   0,
+   "en"
+  ],
+  "old": "In those days: Making a gathering, he sent twelve thousand drachms of silver to Jerusalem for sacrifice to be offered for the sins of the dead, thinking well and religiously concerning the resurrection, (For if he had not hoped that they that were slain should rise again, it would have seemed superfluous and vain to pray for the dead,) And because he considered that they who had fallen asleep with godliness, had great grace laid up for them. It is therefore a holy and wholesome thought to pray for the dead, that they may be loosed from sins.",
+  "new": "In those days: The most valiant man Judas, making a gathering, sent twelve thousand drachms of silver to Jerusalem for sacrifice to be offered for the sins of the dead, thinking well and religiously concerning the resurrection, (For if he had not hoped that they that were slain should rise again, it would have seemed superfluous and vain to pray for the dead,) And because he considered that they who had fallen asleep with godliness, had great grace laid up for them. It is therefore a holy and wholesome thought to pray for the dead, that they may be loosed from sins.",
+  "src": "M39 p. 117* (pdf 426)",
+  "why": "English given the Missal's opening 'Vir fortíssimus Judas, facta collatióne' (Douay 'And making a gathering, he sent')"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "S1113",
+   0,
+   "en_src"
+  ],
+  "old": null,
+  "new": "ai",
+  "src": "M39 p. 117* (pdf 426)",
+  "why": "label: AI translation (the Missal adds the name to the Vulgate)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C1bvm"
+  ],
+  "old": null,
+  "new": {
+   "title": "Commune festorum B. Mariæ Virg.",
+   "en": "Common of Feasts of the Blessed Virgin Mary",
+   "page": "1*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), p. 1*: In festis B. Mariæ Virginis. Introit Gaudeamus 'sub honore beatae Mariae Virginis': the Missal's text (no Dominican book prints the melody with this name). Gradual, Alleluia Solemnitas, Offertory Felix namque and Communion Beata viscera as the Graduale O.P. (1950) gives them for the Masses of Our Lady from this Common (pp. 53*, 566-569; as S0805, S0924).",
+   "parts": {
+    "in": [
+     {
+      "id": 4289,
+      "m39text": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea regi. Glória Patri."
+     }
+    ],
+    "gr": [
+     {
+      "id": 6293
+     }
+    ],
+    "al": [
+     {
+      "id": "7550s"
+     }
+    ],
+    "of": [
+     {
+      "id": 8151
+     }
+    ],
+    "co": [
+     {
+      "id": 7543
+     }
+    ]
+   },
+   "extras": [],
+   "introit": "Gaudeamus... beatae Mariae Virginis",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Ecclesiasticus 24: 14-16",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Lucas 11: 27-28",
+     "m39": true
+    }
+   ],
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "pref": "B. Maria Virgine"
+  },
+  "src": "M39 p. 1* (pdf 368)",
+  "why": "Commune festorum B. Mariae Virginis as printed (seen on the scan; = the Masses that use it, S0805/S0924/S1121, audited on p. 1*)",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C1bvm"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), p. 1* (In festis B. Mariæ Virginis); orations as S0805/S0924 (checked on p. 1*); English after the St Dominic Missal (1959)",
+   "or": [
+    "Supplicatiónem servórum tuórum Deus miserátor exáudi: ut qui in solemnitáte Dei Genitrícis et Vírginis congregámur; eius intercessiónibus a te de instántibus perículis eruámur: Per eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Mercifully hear, O God, the prayers of Your servants, that we who are gathered together on the feast of the virgin mother of God, may through her intercession be delivered by You from the dangers that threaten us: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Unigéniti tui, Dómine, nobis succúrrat humánitas: ut qui natus de Vírgine, Matris integritátem non mínuit, sed sacrávit, in solemnitáte eius, nostris nos piáculis éxuens, oblatiónem nostram tibi fáciat accéptam: Iesus Christus Dóminus noster, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "May the humanity of Your Only-begotten Son, help us, O Lord, that He who, born of a virgin, diminished not but consecrated the integrity of His mother, may in this her solemnity cleanse us from our sins and make our offering acceptable to You, Jesus Christ our Lord: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Súmpsimus, Dómine, celebritátis ánnuæ votíva sacraménta; præsta quǽsumus, ut et temporális vitæ nobis remédia prǽbeant, et ætérnæ: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "We have received, O Lord, the votive sacraments of our yearly feast; grant, we beseech You, that these may be to us a remedy both in this life and toward life eternal: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "se": "dm",
+    "pc": "dm",
+    "or": "ai"
+   }
+  },
+  "src": "M39 p. 1* (pdf 368)",
+  "why": "Collect, Secret, Postcommunion of p. 1* (= S0805, audited on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C1bvm"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Ecclesiasticus 24: 14-16",
+    "title": "Léctio libri Sapiéntiæ.",
+    "title_en": "Lesson from the Book of Wisdom.",
+    "la": "Ab inítio, et ante sǽcula creáta sum, et usque ad futúrum sǽculum non désinam, et in habitatióne sancta coram ipso ministrávi. Et sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Jerúsalem potéstas mea. Et radicávi in pópulo honorificáto, et in parte Dei mei heréditas illíus, et in plenitúdine sanctórum deténtio mea.",
+    "en": "From the beginning, and before the world, was I created, and unto the world to come I shall not cease to be, and in the holy dwelling place I have ministered before him. And so was I established in Sion, and in the holy city likewise I rested, and my power was in Jerusalem. And I took root in an honourable people, and in the portion of my God his inheritance, and my abode is in the full assembly of saints.",
+    "p33": null,
+    "src": "Missale O.P. 1939, p. 1*; text as for C79s (checked on the scan; same printing)"
+   },
+   {
+    "type": "Gospel",
+    "ref": "Lucas 11: 27-28",
+    "title": "Sequéntia sancti Evangélii secúndum Lucam.",
+    "title_en": "Continuation of the holy Gospel according to Luke.",
+    "la": "In illo témpore: Loquénte Jesu ad turbas, extóllens vocem quædam múlier de turba dixit illi: Beátus venter, qui te portávit, et úbera, quæ suxísti. At ille dixit: Quinímmo beáti, qui áudiunt verbum Dei, et custódiunt illud.",
+    "en": "At that time: As Jesus was speaking to the multitudes, a certain woman from the crowd, lifting up her voice, said to him: Blessed is the womb that bore thee, and the paps that gave thee suck. But he said: Yea rather, blessed are they who hear the word of God, and keep it.",
+    "p33": 693,
+    "en_src": "ai"
+   }
+  ],
+  "src": "M39 p. 1* (pdf 368)",
+  "why": "Lesson Eccli. 24 'Ab inítio' and Gospel Luc. 11: 27-28 as printed (= S0805/S1121, diffed with the page); Gospel English AI ('Loquente Jesu ad turbas')",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C33s"
+  ],
+  "old": null,
+  "new": {
+   "title": "Commune unius Martyris non Virginis",
+   "en": "Common of a Martyr not a Virgin",
+   "page": "33*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 33*-34*. Chants from the Graduale O.P. (1950): Officium Me exspectaverunt (48*), Responsorium Dilexisti (56*), Alleluia Specie tua (58*), Offertorium Diffusa est (57*), Communio Principes (59*); infra Septuag. Tractus Qui seminant (23*); Temp. Pasch. second Alleluia Surrexit Dominus et occurrens (205), Temp. Ascens. Ascendens Christus (240).",
+   "parts": {
+    "in": [
+     {
+      "id": 5273
+     }
+    ],
+    "gr": [
+     {
+      "id": "op-g50-dilexisti-gr"
+     }
+    ],
+    "al": [
+     {
+      "id": 5114
+     }
+    ],
+    "of": [
+     {
+      "id": 5009
+     }
+    ],
+    "co": [
+     {
+      "id": 5442
+     }
+    ]
+   },
+   "extras": [],
+   "introit": "Me exspectaverunt",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Ecclesiasticus 51: 1-8, 12",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Matthæus 13: 44-52",
+     "m39": true
+    }
+   ],
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": null,
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 4978
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": 5114
+      },
+      {
+       "id": 5130
+      }
+     ]
+    },
+    "asc": {
+     "al": [
+      {
+       "id": 5114
+      },
+      {
+       "id": 5526
+      }
+     ]
+    }
+   }
+  },
+  "src": "M39 pp. 33*-34* (pdf 384-385)",
+  "why": "Commune unius Martyris non Virginis as printed (seen on the scan); chants: the Graduale O.P. 1950 pieces of these texts",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C33s"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 33*-34* (In festo unius Martyris non Virginis); English: St Dominic Missal 1959 (Collect, pdf p. 752); Secret and Postcommunion its wording for a virgin martyr adapted (AI)",
+   "or": [
+    "Deus, qui inter cétera poténtiæ tuæ mirácula, étiam in sexu frágili victóriam martýrii contulísti: concéde propítius, ut qui beátæ N. Mártyris tuæ natalítia cólimus; per eius ad te exémpla gradiámur: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "O God, who among other marvels of Your power, have given even to the weaker sex the victory of martyrdom: mercifully grant, that we who keep the feast of blessed N., Your martyr, may through her example draw nearer to You: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Súscipe, Dómine, múnera, quæ in beátæ N. Mártyris tuæ solemnitáte deférimus: cuius nos confídimus patrocínio liberári. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Receive, O Lord, the gifts which we offer on this the feast day of blessed N., Your martyr, in whose patronage we place our hopes of deliverance: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Auxiliéntur nobis, Dómine, sumpta mystéria; et intercedénte beáta N. Mártyre tua, sempitérna fáciant protectióne gaudére: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "May the mysteries received, O Lord, be a help to us; and may they, through the pleading of blessed N., Your martyr, make us rejoice in unfailing protection: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "dm",
+    "se": "ai",
+    "pc": "ai"
+   }
+  },
+  "src": "M39 pp. 33*-34* (pdf 384-385)",
+  "why": "orations as printed (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C33s"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Ecclesiasticus 51: 1-8, 12",
+    "title": "Léctio libri Sapiéntiæ.",
+    "title_en": "Lesson from the Book of Wisdom.",
+    "la": "Confitébor tibi, Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne, a láqueo linguæ iníquæ, et a lábiis operántium mendácium, et in conspéctu astántium factus es mihi adjútor. Et liberásti me secúndum multitúdinem misericórdiæ nóminis tui a rugiéntibus, præparátis ad escam, de mánibus quæréntium ánimam meam, et de portis tribulatiónum, quæ circumdedérunt me: A pressúra flammæ, quæ circúmdedit me, et in médio ignis non sum æstuáta: De altitúdine ventris ínferi, et a lingua coinquináta, et a verbo mendácii, a rege iníquo, et a lingua injústa: Laudábit usque ad mortem ánima mea Dóminum, quóniam éruis sustinéntes te, et líberas eos de mánibus géntium, Dómine Deus noster.",
+    "en": "I will give glory to thee, O Lord, O King, and I will praise thee, O God my Saviour. I will give glory to thy name: for thou hast been a helper and protector to me. And hast preserved my body from destruction, from the snare of an unjust tongue, and from the lips of them that forge lies, and in the sight of them that stood by, thou hast been my helper. And thou hast delivered me, according to the multitude of the mercy of thy name, from them that did roar, prepared to devour. Out of the hands of them that sought my life, and from the gates of afflictions, which compassed me about: From the oppression of the flame which surrounded me, and in the midst of the fire I was not burnt. From the depth of the belly of hell, and from an unclean tongue, and from lying words, from an unjust king, and from a slanderous tongue: My soul shall praise the Lord even to death. How thou deliverest them that wait for thee, and savest them out of the hands of the nations, O Lord our God.",
+    "p33": 669,
+    "en_src": "ai"
+   },
+   {
+    "type": "Gospel",
+    "ref": "Matthæus 13: 44-52",
+    "title": "Sequéntia sancti Evangélii secúndum Matthǽum.",
+    "title_en": "Continuation of the holy Gospel according to Matthew.",
+    "la": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro abscóndito in agro: quem qui invénit homo, abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum. Iterum símile est regnum cælórum hómini negotiatóri, quærénti bonas margarítas. Invénta autem una pretiósa margaríta, ábiit, et véndidit ómnia quæ hábuit, et emit eam. Iterum símile est regnum cælórum sagénæ missæ in mare, et ex omni génere píscium congregánti. Quam, cum impléta esset, educéntes, et secus litus sedéntes, elegérunt bonos in vasa, malos autem foras misérunt. Sic erit in consummatióne sǽculi: Exíbunt Angeli, et separábunt malos de médio justórum, et mittent eos in camínum ignis: Ibi erit fletus, et stridor déntium. Intellexístis hæc ómnia? Dicunt ei: Etiam. Ait illis: Ideo omnis scriba doctus in regno cælórum, símilis est hómini patrifamílias, qui profert de thesáuro suo nova, et vétera.",
+    "en": "At that time: Jesus spoke this parable to his disciples: The kingdom of heaven is like unto a treasure hidden in a field. Which a man having found, hid it, and for joy thereof goeth, and selleth all that he hath, and buyeth that field. Again the kingdom of heaven is like to a merchant seeking good pearls. Who when he had found one pearl of great price, went his way, and sold all that he had, and bought it. Again the kingdom of heaven is like to a net cast into the sea, and gathering together of all kind of fishes. Which, when it was filled, they drew out, and sitting by the shore, they chose out the good into vessels, but the bad they cast forth. So shall it be at the end of the world. The angels shall go out, and shall separate the wicked from among the just. And shall cast them into the furnace of fire: there shall be weeping and gnashing of teeth. Have ye understood all these things? They say to him: Yes. He said unto them: Therefore every scribe instructed in the kingdom of heaven, is like to a man that is a householder, who bringeth forth out of his treasure new things and old.",
+    "p33": 672
+   }
+  ],
+  "src": "M39 pp. 33*-34* (pdf 384-385)",
+  "why": "Lesson Eccli. 51 (= C48s, p. 29*, but here 'CONFITEBOR tibi, Dómine rex') and Gospel Matth. 13: 44-52 (= C55s, p. 32*, but here 'nova, et vétera'), seen on the scan; Lesson English as S0809v (no 'A prayer of Jesus the son of Sirach', ends 'O Lord our God' as the Latin; AI)",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C36s"
+  ],
+  "old": null,
+  "new": {
+   "title": "Commune unius Mulieris nec Virginis nec Martyris",
+   "en": "Common of a Holy Woman not a Virgin nor a Martyr",
+   "page": "36*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), pp. 36*-38*. Chants from the Graduale O.P. (1950): Officium Gaudeamus ... beatae N. (51*), Responsorium Propter veritatem (53*), Alleluia Veni electa mea (54*), Offertorium Filiae regum (54*), Communio Diffusa est (55*); infra Septuag. Tractus Veni sponsa Christi (59*); Temp. Pasch. second Alleluia Surrexit Dominus et occurrens (205), Temp. Ascens. Ascendens Christus (240).",
+   "parts": {
+    "in": [
+     {
+      "id": 4291
+     }
+    ],
+    "gr": [
+     {
+      "id": 6293
+     }
+    ],
+    "al": [
+     {
+      "id": 5685
+     }
+    ],
+    "of": [
+     {
+      "id": 5801
+     }
+    ],
+    "co": [
+     {
+      "id": 6238
+     }
+    ]
+   },
+   "extras": [],
+   "introit": "Gaudeamus... beatae N.",
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Proverbia 31: 10-31",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Matthæus 13: 44-52",
+     "m39": true
+    }
+   ],
+   "req": [
+    "in",
+    "gr",
+    "al",
+    "of",
+    "co"
+   ],
+   "jgabc": "mass_holy_woman_not_martyr",
+   "season": {
+    "lent": {
+     "tr": [
+      {
+       "id": 6032
+      }
+     ]
+    },
+    "pasch": {
+     "al": [
+      {
+       "id": 5685
+      },
+      {
+       "id": 5130
+      }
+     ]
+    },
+    "asc": {
+     "al": [
+      {
+       "id": 5685
+      },
+      {
+       "id": 5526
+      }
+     ]
+    }
+   }
+  },
+  "src": "M39 pp. 36*-38* (pdf 386-387)",
+  "why": "Commune unius Mulieris nec Virginis nec Martyris as printed (seen on the scan); chants: the Graduale O.P. 1950 pieces of these texts",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C36s"
+  ],
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), pp. 36*-38* (In festo unius S. Mulieris nec Virg. nec Mart.); English: St Dominic Missal 1959, pdf pp. 756-759 (Common No. 22)",
+   "or": [
+    "Tuórum corda fidélium Deus miserátor illústra: et beátæ N. précibus gloriósis, fac nos próspera mundi despícere; et cælésti semper consolatióne gaudére: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Enlighten the hearts of Your faithful, O God of mercy; and by the glorious pleadings of blessed N., make us scorn the good things of earth, and ever rejoice in heavenly consolation: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Múnera, Dómine, nostræ devotiónis offérimus: ut tibi grata, et nobis salutária, beátæ N. pia supplicatióne reddántur. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "We offer to You, O Lord, the gifts of our devotion, that they may be made pleasing to You and helpful to us by the holy pleading of blessed N.: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Quǽsumus omnípotens Deus: ut quos salutáribus dignátus es erudíre mystériis; beátæ N. intercessióne gloriósa, cæléstibus refícias aliméntis: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "We beseech You, O almighty God, that You would, through the intercession of blessed N., refresh with heavenly foods those whom You have deigned to teach by these sacred mysteries: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "dm",
+    "se": "dm",
+    "pc": "dm"
+   }
+  },
+  "src": "M39 pp. 36*-38* (pdf 386-387)",
+  "why": "orations as printed (seen on the scan)",
+  "op": "add"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C36s"
+  ],
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Proverbia 31: 10-31",
+    "title": "Léctio libri Sapiéntiæ.",
+    "title_en": "Lesson from the Book of Wisdom.",
+    "la": "Mulíerem fortem quis invéniet? Procul, et de últimis fínibus prétium ejus. Confídit in ea cor viri sui, et spóliis non indigébit. Reddet ei bonum, et non malum, ómnibus diébus vitæ suæ. Quæsívit lanam et linum, et operáta est consílio mánuum suárum. Facta est quasi navis institóris, de longe portans panem suum. Et de nocte surréxit, dedítque prædam domésticis suis, et cibária ancíllis suis. Considerávit agrum, et emit eum: de fructu mánuum suárum plantávit víneam. Accínxit fortitúdine lumbos suos, et roborávit bráchium suum. Gustávit, et vidit quia bona est negotiátio ejus: non exstinguétur in nocte lucérna ejus. Manum suam misit ad fórtia, et dígiti ejus apprehendérunt fusum. Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem. Non timébit dómui suæ a frigóribus nivis: omnes enim doméstici ejus vestíti sunt duplícibus. Stragulátam vestem fecit sibi: byssus et púrpura induméntum ejus. Nóbilis in portis vir ejus, quando séderit cum senatóribus terræ. Síndonem fecit, et véndidit, et cíngulum trádidit Chananǽo. Fortitúdo et decor induméntum ejus, et ridébit in die novíssimo. Os suum apéruit sapiéntiæ, et lex cleméntiæ in lingua ejus. Considerávit sémitas domus suæ, et panem otiósa non comédit. Surrexérunt fílii ejus, et beatíssimam prædicavérunt: vir ejus et laudávit eam. Multæ fíliæ congregavérunt divítias: tu supergréssa es univérsas. Fallax grátia, et vana est pulchritúdo: múlier timens Dóminum ipsa laudábitur. Date ei de fructu mánuum suárum: et laudent eam in portis ópera ejus.",
+    "en": "Who shall find a valiant woman? far and from the uttermost coasts is the price of her. The heart of her husband trusteth in her, and he shall have no need of spoils. She will render him good, and not evil, all the days of her life. She hath sought wool and flax, and hath wrought by the counsel of her hands. She is like the merchant’s ship, she bringeth her bread from afar. And she hath risen in the night, and given a prey to her household, and victuals to her maidens. She hath considered a field, and bought it: with the fruit of her hands she hath planted a vineyard. She hath girded her loins with strength, and hath strengthened her arm. She hath tasted and seen that her traffic is good: her lamp shall not be put out in the night. She hath put out her hand to strong things, and her fingers have taken hold of the spindle. She hath opened her hand to the needy, and stretched out her hands to the poor. She shall not fear for her house in the cold of snow: for all her domestics are clothed with double garments. She hath made for herself clothing of tapestry: fine linen, and purple is her covering. Her husband is honourable in the gates, when he sitteth among the senators of the land. She made fine linen, and sold it, and delivered a girdle to the Chanaanite. Strength and beauty are her clothing, and she shall laugh in the latter day. She hath opened her mouth to wisdom, and the law of clemency is on her tongue. She hath looked well to the paths of her house, and hath not eaten her bread idle. Her children rose up, and called her blessed: her husband, and he praised her. Many daughters have gathered together riches: thou hast surpassed them all. Favour is deceitful, and beauty is vain: the woman that feareth the Lord, she shall be praised. Give her of the fruit of her hands: and let her works praise her in the gates.",
+    "p33": 637
+   },
+   {
+    "type": "Gospel",
+    "ref": "Matthæus 13: 44-52",
+    "title": "Sequéntia sancti Evangélii secúndum Matthǽum.",
+    "title_en": "Continuation of the holy Gospel according to Matthew.",
+    "la": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro abscóndito in agro: quem qui invénit homo, abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum. Iterum símile est regnum cælórum hómini negotiatóri, quærénti bonas margarítas. Invénta autem una pretiósa margaríta, ábiit, et véndidit ómnia quæ hábuit, et emit eam. Iterum símile est regnum cælórum sagénæ missæ in mare, et ex omni génere píscium congregánti. Quam, cum impléta esset, educéntes, et secus litus sedéntes, elegérunt bonos in vasa, malos autem foras misérunt. Sic erit in consummatióne sǽculi: Exíbunt Angeli, et separábunt malos de médio justórum, et mittent eos in camínum ignis: Ibi erit fletus et stridor déntium. Intellexístis hæc ómnia? Dicunt ei: Etiam. Ait illis: Ideo omnis scriba doctus in regno cælórum, símilis est hómini patrifamílias, qui profert de thesáuro suo nova et vétera.",
+    "en": "At that time: Jesus spoke this parable to his disciples: The kingdom of heaven is like unto a treasure hidden in a field. Which a man having found, hid it, and for joy thereof goeth, and selleth all that he hath, and buyeth that field. Again the kingdom of heaven is like to a merchant seeking good pearls. Who when he had found one pearl of great price, went his way, and sold all that he had, and bought it. Again the kingdom of heaven is like to a net cast into the sea, and gathering together of all kind of fishes. Which, when it was filled, they drew out, and sitting by the shore, they chose out the good into vessels, but the bad they cast forth. So shall it be at the end of the world. The angels shall go out, and shall separate the wicked from among the just. And shall cast them into the furnace of fire: there shall be weeping and gnashing of teeth. Have ye understood all these things? They say to him: Yes. He said unto them: Therefore every scribe instructed in the kingdom of heaven, is like to a man that is a householder, who bringeth forth out of his treasure new things and old.",
+    "p33": 672
+   }
+  ],
+  "src": "M39 pp. 36*-38* (pdf 386-387)",
+  "why": "Lesson Prov. 31 and Gospel Matth. 13: 44-52 of pp. 36*-38* (= S0103b, diffed with the page; p. 38* has no comma in \"fletus et stridor\")",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   3,
+   "items"
+  ],
+  "old": [
+   "C7s",
+   "C11s",
+   "C15s",
+   "C18s",
+   "C21s",
+   "C25s",
+   "C28s",
+   "C30s",
+   "C32s",
+   "C35s",
+   "C39s",
+   "C42s",
+   "C45s",
+   "C48s",
+   "C51s",
+   "C55s"
+  ],
+  "new": [
+   "C1bvm",
+   "C7s",
+   "C11s",
+   "C15s",
+   "C18s",
+   "C21s",
+   "C25s",
+   "C28s",
+   "C30s",
+   "C32s",
+   "C35s",
+   "C39s",
+   "C42s",
+   "C45s",
+   "C48s",
+   "C51s",
+   "C55s",
+   "C33s",
+   "C36s"
+  ],
+  "src": "M39 Index Missarum Communis Sanctorum (p. 1*-36*)",
+  "why": "the new Commons in the Missal's page order"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items"
+  ],
+  "old": [
+   "C62s",
+   "C64s",
+   "C68s",
+   "C75s",
+   "C79s",
+   "C82s",
+   "C85s",
+   "C89s",
+   "C93s",
+   "C104s",
+   "C110s",
+   "C114s",
+   "C114o"
+  ],
+  "new": [
+   "C62s",
+   "C64s",
+   "C68s",
+   "C75s",
+   "C79s",
+   "C82s",
+   "C85s",
+   "C89s",
+   "C93s",
+   "C104s",
+   "C110s",
+   "C114s",
+   "C114o",
+   "C114a",
+   "C114a2"
+  ],
+  "src": "M39 pp. 116*-118*",
+  "why": "the Anniversary Masses after the Mass of the day of death (the Missal's order)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C36s",
+   "color"
+  ],
+  "old": null,
+  "new": "white",
+  "src": "M39 Rubr. gen. (colours): feasts of holy women not martyrs and of Our Lady in white",
+  "why": "the app would infer red from 'Martyris' in the title ('nec Virginis nec Martyris'); set white explicitly",
+  "op": "add"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C1bvm",
+   "color"
+  ],
+  "old": null,
+  "new": "white",
+  "src": "M39 Rubr. gen. (colours): feasts of holy women not martyrs and of Our Lady in white",
+  "why": "the app would infer red from 'Martyris' in the title ('nec Virginis nec Martyris'); set white explicitly",
+  "op": "add"
+ }
+]

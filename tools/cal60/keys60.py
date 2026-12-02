@@ -10,7 +10,7 @@ s = open(os.path.join(ROOT, 'data/masses.js')).read(); M = json.loads(s[s.index(
 s = open(os.path.join(ROOT, 'data/kalendar39.js')).read(); K39 = json.loads(s[s.index('{'):s.rindex('}') + 1])
 kal = json.load(open(os.path.join(HERE, 'kal60.json')))
 # the Commune Sanctorum of the Missal of 1939 (tools/orat39/m39lin.txt 70030-73620), page -> (site Mass, name)
-COMMON_M39 = {'1': (None, 'Commune festorum B. Mariae Virg. (M39 p. 1*; not on the site yet)'),
+COMMON_M39 = {'1': ('C1bvm', 'Commune festorum B. Mariae Virg. (Salve sancta Parens)'),
               '2': ('Dedicatio', 'Commune Dedicationis Ecclesiae'),
               '5': ('C11s', 'Commune unius Martyris Pontificis (Sacerdotes Dei)'),
               '6': ('C11s', 'Commune unius Martyris Pontificis (Sacerdotes Dei)'),
@@ -26,9 +26,10 @@ COMMON_M39 = {'1': (None, 'Commune festorum B. Mariae Virg. (M39 p. 1*; not on t
               '26': ('C45s', 'Commune Virginis et Martyris (Loquebar); M39 p. 26*, as the Ordo cites'),
               '30': ('C51s', 'Commune unius Virginis non Martyris (Gaudeamus)'),
               '31': ('C55s', 'Commune unius Virginis non Martyris, alia Missa (Dilexisti)'),
-              '36': (None, 'Commune nec Virginis nec Martyris (M39 p. 36*; not on the site yet)'),
-              '37': (None, 'Commune nec Virginis nec Martyris (M39 p. 36*; not on the site yet)'),
-              '38': (None, 'Commune nec Virginis nec Martyris (M39 p. 36*; not on the site yet)')}
+              '33': ('C33s', 'Commune unius Martyris non Virginis'),
+              '36': ('C36s', 'Commune nec Virginis nec Martyris'),
+              '37': ('C36s', 'Commune nec Virginis nec Martyris'),
+              '38': ('C36s', 'Commune nec Virginis nec Martyris')}
 SPECIAL = {'Commemoratio Baptismatis Domini': 'S0113', 'B. Henrici Suso': 'S0215'}
 
 def score(a, b):

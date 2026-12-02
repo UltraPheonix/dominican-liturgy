@@ -9,6 +9,12 @@
 - **The local bishop's name:** put it in wherever the liturgy names the local bishop (N.), in the Mass and in the Office.
 - **Fr Smith's Mark (uploaded 2 Dec):** use it as the model for "Crucify him" and the Passion questions below.
 - **Passion:** "lápidem" (p. 440) as printed, natural; the clamor/death/end cadence takes the flat too; endings on a monosyllable and short phrases with no prior accent: follow Fr Smith; proparoxytone endings: like the "Dóminum" ruling; Eli/Eloi: offer both printed forms; "Crucifíge, crucifíge eum": the first on the tenor, bar, then the p. 440 notes; Mt 27:63-65: sung in the normal tones.
+- **Holy Week, Maundy Thursday Sermo Domini:** part I ("Súrgite, eámus hinc.") ends with the full lesson ending (n. 11).
+- **Is. 50 / Jer. 11 / Is. 53 (Holy Week):** the Epistle tone, unless a Dominican book gives another (Proc. p. 417 prints prophet titles in the Epistle tone).
+- **Holy Saturday, font blessing Preface:** the parts no Dominican book notates are set in the solemn Preface tone, marked "adapted", for Joseph to check.
+- **Standing:** everything the rubrics say is sung is to be chanted in its proper tone; where the Passion books give no model, use Fr Innocent Smith's English Passions (GradualeOP) to see how the formulas are applied.
+- **Kyriale 1939:** "Do whatever the missal says, transcribe everything" (follow the Missal's and Graduale's headings; transcribe every Ordinary part, e.g. the whole Missa IV).
+- **Pushes:** hold all changes and push once when Joseph says (2 Dec, 15:03).
 - **1959 English (E1):** the 1959 body and its own mark before the conclusion verbatim, the conclusion in the 1959's own words; no 1959 English: AI translation of the 1939 Latin, labelled (not Divinum Officium).
 
 ## Prefaces and calendar
@@ -122,3 +128,24 @@
 - The restored Holy Week of 1965 (OHS1965): offer it to 1960 users as an option beside the 1939 rite (1939 stays the default).
 - Asperges in the Propers (choir) view: keep the versicles and Exaudi nos.
 - Dominica I post Epiphaniam / I post Pentecosten (1960 weekdays): Joseph will send a chant source.
+
+## 2 Dec Passion (Joseph's answers to the Passion questions Q6-Q13 of C.md; applied in tools/passion/tones.js)
+- Q6 "lápidem" (Proc. p. 440, Lamentation ending): as printed, B natural (no flat).
+- Q7 Mt 27:63-65 (the "..." of p. 440): sung in the normal Passion tones (Chronista / Synagoga), not in the Lamentation tone.
+- Q8 the clamor / death / end-of-Passion cadence (pp. 436-437): B flat there too ("flat in every final" includes it).
+- Q9 sentences ending in a monosyllable: follow Fr Innocent Smith's Mark (uploaded pdf) and apply the same principle to the Latin.
+- Q10 proparoxytone endings (Dóminus) before Christ, before a clamor, and in the Christus mediation: like the "Dóminum" ruling,
+  the extra syllable on the lower note, adapted to each cadence.
+- Q11 short phrases with no earlier accent ("Et dixit:", "Tu dicis.", "exspirávit"): follow Fr Smith.
+- Q12 Eli / Eloi: offer both printed forms (default the first; the engine produces both so the page can switch); Eloi's extra
+  syllable on the reciting note.
+- Q13 "Crucifíge, crucifíge eum": yes, the setting proposed (TONES.md). "Tolle hunc…" and "Non hunc, sed Barábbam" stay refused
+  unless Smith or the book gives a model.
+
+## 2 Dec Holy Week lessons in the Epistle's place (Joseph: "Yes", the Epistle tone, unless a Dominican book gives another)
+- Is. 50 (Mon), Jer. 11 (Tue), Is. 53 (Wed, the lesson in the Epistle's place): the Epistle tone, Proc. pp. 414-420 (V).
+  Searched first, as asked: Proc. pp. 404-440 give tone IV only for "Prophetias in Missa" (p. 408; used for Wednesday's first
+  lesson Is. 62-63 and the Holy Saturday lessons, which the rubrics call so or order "in tono Lectionis"), and the Epistle tone's
+  own examples of p. 417 include the titles of prophets' lessons in the Epistle's place: "Lécti-o Amós prophé-tæ. I-sa-í-æ
+  prophé-tæ. Lécti-o libri Géne-sis. Libri Sápi-énti-æ. Hæc dicit Dóminus". No other proper tone in the Triduum 1927 or
+  the M39 appendix. Decision: the Epistle tone (as generated in op-hw-quad6m-5, quad6t-2, quad6w-5), on p. 417's authority.

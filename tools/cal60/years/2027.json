@@ -5502,15 +5502,57 @@
   {
    "province": "PROVINCIA SANCTISSIMI NOMINIS IESU",
    "place": "IN DIŒCESI LAUSANNENSIS, GENEVENSIS, ET FRIBURGENSIS",
+   "when": "Jan. 21",
+   "title": "[S. Mainradi Einsiedlensis, C. III cl.]",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "province": "PROVINCIA SANCTISSIMI NOMINIS IESU",
+   "place": "IN DIŒCESI LAUSANNENSIS, GENEVENSIS, ET FRIBURGENSIS",
+   "when": "Apr. 27",
+   "title": "[S. PETRI CANISII, C., CO-PATRON. CONFŒDERATIONIS HELVETICÆ I cl.]",
+   "refs": "M33: 18*; M39: 22*; M65: [18]"
+  },
+  {
+   "province": "PROVINCIA SANCTISSIMI NOMINIS IESU",
+   "place": "IN DIŒCESI LAUSANNENSIS, GENEVENSIS, ET FRIBURGENSIS",
    "when": "Iun. 6",
-   "title": "DEDICATIO ECCL. CATHEDRALIS (1182) I cl. (M33: 2*; M39: 2*; M65: [1]) [Jun. 27: S. Margarritæ Bays, V., III cl.]",
+   "title": "DEDICATIO ECCL. CATHEDRALIS (1182) I cl.",
+   "refs": "M33: 2*; M39: 2*; M65: [1]"
+  },
+  {
+   "province": "PROVINCIA SANCTISSIMI NOMINIS IESU",
+   "place": "IN DIŒCESI LAUSANNENSIS, GENEVENSIS, ET FRIBURGENSIS",
+   "when": "Jun. 27",
+   "title": "[S. Margarritæ Bays, V., III cl.]",
    "refs": "M33: 25*; M39: 30*; M65: [24]"
   },
   {
    "province": "PROVINCIA SANCTISSIMI NOMINIS IESU",
    "place": "IN DIŒCESI LAUSANNENSIS, GENEVENSIS, ET FRIBURGENSIS",
    "when": "Iul. 22",
-   "title": "S. ALBERTI MAGNI O.P. E. C. D., PATRON. PRIOR. ECCL. I cl. [Sep. 14: B. Virginis Mariæ Einsiedlensis, III cl.]                 (M33: 1*; M39: 1*; M65: [3]) [Sep. 22: Ss. Mauritii et Sociorum, Mm., III cl.]                (M33: 11*; M39: 13*; M65: [11]) [Sep. 25: S. NICOLAI DE RUPE, C., CO-PATRON. CONFŒDERATIONIS HELVETICÆ I cl.]",
+   "title": "S. ALBERTI MAGNI O.P. E. C. D., PATRON. PRIOR. ECCL. I cl.",
+   "refs": ""
+  },
+  {
+   "province": "PROVINCIA SANCTISSIMI NOMINIS IESU",
+   "place": "IN DIŒCESI LAUSANNENSIS, GENEVENSIS, ET FRIBURGENSIS",
+   "when": "Sep. 14",
+   "title": "[B. Virginis Mariæ Einsiedlensis, III cl.]",
+   "refs": "M33: 1*; M39: 1*; M65: [3]"
+  },
+  {
+   "province": "PROVINCIA SANCTISSIMI NOMINIS IESU",
+   "place": "IN DIŒCESI LAUSANNENSIS, GENEVENSIS, ET FRIBURGENSIS",
+   "when": "Sep. 22",
+   "title": "[Ss. Mauritii et Sociorum, Mm., III cl.]",
+   "refs": "M33: 11*; M39: 13*; M65: [11]"
+  },
+  {
+   "province": "PROVINCIA SANCTISSIMI NOMINIS IESU",
+   "place": "IN DIŒCESI LAUSANNENSIS, GENEVENSIS, ET FRIBURGENSIS",
+   "when": "Sep. 25",
+   "title": "[S. NICOLAI DE RUPE, C., CO-PATRON. CONFŒDERATIONIS HELVETICÆ I cl.]",
    "refs": "M33: 20*2; M39: 23*2; M65: [19]2"
   },
   {

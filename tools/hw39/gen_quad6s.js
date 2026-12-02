@@ -42,13 +42,13 @@ function concl(c, body) {
   throw new Error('conclusion not known: ' + c);
 }
 const CONC = /\s*\b(Per eúmdem Christum( Dóminum nostrum)?|Per Dóminum( nostrum)?|Per eúmdem( Dóminum( nostrum)?)?)\.?\s*$/;
-const CAPS = {DOMINE: 'Dómine', IN: 'In', DEUS: 'Deus', APPREHENDENT: 'Apprehéndent', HÆC: 'Hæc', CONCEDE: 'Concéde',
+const CAPS = {OMNIPOTENS: 'Omnípotens', DOMINE: 'Dómine', IN: 'In', DEUS: 'Deus', APPREHENDENT: 'Apprehéndent', HÆC: 'Hæc', CONCEDE: 'Concéde',
   FRATRES: 'Fratres', VESPERE: 'Véspere', SPIRITUM: 'Spíritum'};
 const caps = t => t.replace(/^([A-ZÆ]{2,})/, w => { if (!CAPS[w]) throw new Error('caps ' + w); return CAPS[w]; });
 const nrm = w => w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/j/g, 'i').replace(/æ/g, 'ae').replace(/œ/g, 'oe');
 const wl = t => (t.match(/[A-Za-zÀ-ÿæœǽÆŒǼ]+/g) || []).map(nrm);
-function missal(find) {
-  const L = fs.readFileSync(SRC, 'utf8').split('\n'), i = L.findIndex(l => l.startsWith('T: ' + find));
+function missal(find, file) {
+  const L = fs.readFileSync(file || SRC, 'utf8').split('\n'), i = L.findIndex(l => l.startsWith('T: ' + find));
   if (i < 0) throw new Error('not found: ' + find);
   return L[i].slice(3).replace(/^\^/, '').replace(/\s*\{℟\.\}\s*Amen\.\s*$/, '').replace(/\s*\{✠\}\s*/g, '').replace(/\{[^}]*\}/g, '').trim();
 }
@@ -101,10 +101,12 @@ const EXISTING = [
 ];
 
 function sing(it) {
-  const mt = caps(missal(it.find));
+  if (it.kind === 'fixed') return {text: it.text, g: it.gabc};
+  const mt = caps(missal(it.find, it.file));
   let text = it.pt == null ? mt : it.pt.replace(/^([A-ZÆ]{2,})/, w => caps(w));
   // the book's words must be the Missal's (accents, case, punctuation, j/i aside)
-  const a = wl(mt.replace(CONC, '')), b = wl(text.replace(CONC, ''));
+  const cut = t => it.bodyOnly ? t.replace(/\s*:?\s*\b(Per )?Dóminum( nostrum)?\b.*$/, '') : t.replace(CONC, '');
+  const a = wl(cut(mt)), b = wl(cut(text));
   const k = a.findIndex((w, i) => w !== b[i]);
   if (a.length !== b.length || k >= 0) throw new Error('#' + it.n + ' words differ at ' + k + ': ' + a.slice(k, k + 4).join(' ') + ' | ' + b.slice(k, k + 4).join(' '));
   if (it.kind === 'oration') {
@@ -149,4 +151,53 @@ for (const e of EXISTING) {
   let note = '';
   if (INSERT) { const L = fs.readFileSync(SRC, 'utf8').split('\n'); note = e.after ? insertBefore(L, e.after, 0, gline, true) : insertBefore(L, e.before, 0, gline); fs.writeFileSync(SRC, L.join('\n')); }
   console.log('#' + e.n + ' existing ' + e.id + (e.after ? '  after "' + e.after + '"' : '  before "' + e.before + '"') + ' (' + e.why + ')' + (note ? '  ' + note : '') + '\n   ' + gline);
+}
+
+// ------------------------------------------------------------------ the blessing of the font (Quad6s_font.src, M39 App. pp. 147*-150*)
+// The Triduum 1927 has no font blessing: the pointing is the Missal's. Answers from main (W-B5): the Concede at the font
+// in tone II; "Omnípotens ... réspice" and "Omnípotens ... adésto" in tone III; the Preface in the SOLEMN Preface tone.
+const FONT = path.join(HW, 'Quad6s_font.src');
+// the solemn Preface dialogue and its common opening, read note by note on the scan of the Præfatio solemnis de Cruce,
+// M39 Appendix pp. 7-8 (pdf 449-450, 400 dpi, 2 Dec 2026), whose words up to "ætérne Deus." are the font Preface's own
+// (the solemn Common Preface, App. p. 1, prints the same notes)
+const PREF_OPEN = '(f3) Per(c) óm(e)ni(f)a(f) sǽ(g)cu(f)la(f) sæ(e)cu(f)ló(fe)rum.(e) (::) <sp>R/</sp>. A(e)men.(f) (::) ' +
+  'Dó(e)mi(f)nus(g) vo(ef)bís(gf)cum.(f) (::) <sp>R/</sp>. Et(e) cum(f) spí(g)ri(e)tu(f) tu(gf)o.(f) (::) ' +
+  'Sur(fgh)sum(g) cor(fg)da.(fe) (::) <sp>R/</sp>. Ha(f)bé(fgh)mus(g) ad(gf) Dó(fg)mi(f)num.(fe) (::) ' +
+  'Grá(g)ti(fe)as(ef) a(g)gá(fgh)mus(g) (;) Dó(g)mi(f)no(fe) De(ef)o(g) no(fg)stro.(f) (::) <sp>R/</sp>. Di(fgh)gnum(g) et(g) jus(fg)tum(f) est.(fe) (::) ' +
+  'Ve(h)re(h) di(h)gnum(g) et(gf) jus(fg)tum(g) est,(g) (;) æ(gh)quum(g) et(fe) sa(ef)lu(g)tá(fg)re,(f) (:) ' +
+  'nos(f) ti(h)bi(h) sem(h)per(h) et(h) u(h)bí(h)que(h) (;) grá(h)ti(g)as(gf) á(fg)ge(g)re,(g) (:) ' +
+  'Dó(h)mi(h)ne(h) sanc(h)te,(h) (;) Pa(h)ter(h) om(h)ní(h)po(h)tens,(h) (;) æ(h)tér(h)ne(gf) De(fg)us.(g) (:)';
+// the Missal's own marks (Proc. p. 405, 2°: the flexa "ad signum ‡ (vel in Missali ad punctum cum virgula ;)", the metrum
+// "ad duo puncta :"), hence pointing: 'book'
+const FONT_ITEMS = [
+  {n: 'f1', bodyOnly: true, file: FONT, find: '^CONCEDE, quǽsumus, omnípotens', at: 'T: Orémus.', nth: 0, kind: 'oration', tone: 'II', o: {tone: 'mass', oremus: true, dv: false, pointing: 'book'},
+   m: '147*', name: 'Ad fontem: Orémus. Concéde, quǽsumus',
+   rub: 'M39 App. p. 147*: "Finito Tractu, Sabbato Sancto dicat Sacerdos absque Dóminus vobíscum: Orémus"; tone II (main, 27 Nov). The Missal prints "sitiámus : Dóminum nostrum Jesum Christum Fílium..." without Per: sung "Per Dóminum" (main, 27 Nov, Q6).',
+   pt: 'Concéde, quǽsumus, omnípotens Deus: ut qui festa Paschália ágimus, cæléstibus desidériis accénsi Fontem vitæ sitiámus: Per Dóminum.'},
+  {n: 'f2', file: FONT, find: '^OMNIPOTENS sempitérne Deus, réspice', at: 'T: {℣.} Dóminus vobíscum.', nth: 0, kind: 'oration', tone: 'III', o: {tone: 'hours', oremus: true, dv: true, pointing: 'book'},
+   m: '147*', name: 'Ad fontem: Dóminus vobíscum. Orémus. Omnípotens sempitérne Deus, réspice',
+   rub: 'M39 App. p. 147*: "Deinde Sacerdos antequam intret ad benedictionem fontis, dicat hanc Orationem juxta fontem. ℣. Dóminus vobíscum ... Orémus"; tone III, Proc. p. 407 (main, 27 Nov, Q1). The conclusion as printed, pointed as RULINGS.md ("Fílium tuum; qui tecum ... Deus: per ómnia").',
+   bodyOnly: true, pt: 'Omnípotens sempitérne Deus, réspice propítius ad devotiónem pópuli renascéntis, qui sicut cervus aquárum tuárum éxpetit fontem, et concéde propítius ut fídei ipsíus sitis, baptísmatis mystério, ánimam corpúsque sanctíficet: Per Dóminum nostrum Jesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.'},
+  {n: 'f3', bodyOnly: true, file: FONT, find: '^OMNIPOTENS sempitérne Deus, adésto', at: 'T: {℣.} Dóminus vobíscum.', nth: 1, kind: 'oration', tone: 'III', o: {tone: 'hours', oremus: true, dv: true, pointing: 'book'},
+   m: '148*', name: 'Benedictio fontis: Dóminus vobíscum. Orémus. Omnípotens sempitérne Deus, adésto ... Deus:',
+   rub: 'M39 App. pp. 147*-148*: "Postea procedit ad benedictionem Fontis, dicens: ℣. Dóminus vobíscum ... Orémus. Oratio"; tone III (main, 27 Nov, Q1), the conclusion ending at "Deus :" as printed ("Prosequitur junctis manibus: Per ómnia..." in the Preface tone).',
+   pt: 'Omnípotens sempitérne Deus, adésto magnæ pietátis tuæ mystériis, adésto sacraméntis, et ad recreándos novos pópulos, quos tibi fons baptísmatis párturit, spíritum adoptiónis emítte: ut quod nostræ humilitátis geréndum est ministério, virtútis tuæ impleátur efféctu: Per Dóminum nostrum Jesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.'},
+  {n: 'f4', file: FONT, find: '^PER ómnia sǽcula', at: 'T: ^PER ómnia sǽcula', kind: 'fixed', tone: 'P', m: '148*', name: 'Benedictio fontis: Per ómnia ... Vere dignum ... ætérne Deus (tonus solemnis Præfationis)',
+   rub: 'M39 App. p. 148*: "Prosequitur junctis manibus: Per ómnia ..."; the SOLEMN Preface tone (main, 27 Nov, Q2; App. p. 10: "cum cantu solemni dicatur in Vigilia ... Paschæ"). The words up to "ætérne Deus." are those of the printed solemn Prefaces: notes read on the Præfatio solemnis de Cruce, App. pp. 7-8. The rest of the font Preface ("Qui invisíbili ..." to "renascátur", "Hæc nobis ...", "Per Dóminum ... per ignem") is NOT set: no Dominican book prints it notated or gives the rule for placing the solemn formulas on new words (question for Joseph).',
+   text: 'Per ómnia sǽcula sæculórum. ℟. Amen. Dóminus vobíscum. ℟. Et cum spíritu tuo. Sursum corda. ℟. Habémus ad Dóminum. Grátias agámus Dómino Deo nostro. ℟. Dignum et justum est. Vere dignum et justum est, æquum et salutáre, nos tibi semper et ubíque grátias ágere, Dómine sancte, Pater omnípotens, ætérne Deus.',
+   gabc: PREF_OPEN},
+];
+SHORT.P = 'in the solemn Preface tone (Missale O.P. 1939, Appendix pp. 7-8)';
+TONE.P = 'the solemn Preface tone of the Missale O.P. (1939), Appendix (Præfatio solemnis de Cruce, pp. 7-8)';
+for (const it of FONT_ITEMS) {
+  const id = 'op-hw-quad6s-' + it.n;
+  let r = sing(it), g = toI(r.g);
+  if (it.n === 'f3') { if (!/De\(h\)us\.\(h\) \(::\)$/.test(g)) throw new Error('f3 ending'); g = g.replace(/De\(h\)us\.\(h\) \(::\)$/, 'De(h)us:(h) (::)'); }
+  if (it.n === 'f1') g = g;
+  const gline = 'G: ' + id + ' | ' + it.name + ' · ' + SHORT[it.tone];
+  if (WRITE) fs.writeFileSync(path.join(SITE, 'gabc', id + '.gabc'), header(Object.assign({tri: '-'}, it, {pt: null})).replace('occasion:Sabbato Sancto (Missale O.P. 1939, p. ' + it.m + ');', 'occasion:Sabbato Sancto, Benedictio fontis (Missale O.P. 1939, Appendix p. ' + it.m + ');').replace(/text Missale O\.P\. \(1939\), p\. ([^,;]*)/, 'text Missale O.P. (1939), Appendix p. $1') + '\n' + g + '\n');
+  if (process.env.SHOW) console.log(g);
+  let note = '';
+  if (INSERT || process.env.FONTINSERT) { const L = fs.readFileSync(FONT, 'utf8').split('\n'); note = insertBefore(L, it.at, it.nth, gline); fs.writeFileSync(FONT, L.join('\n')); }
+  console.log('#' + it.n + ' ' + (WRITE ? 'wrote ' : '') + id + '  Quad6s_font.src before "' + it.at + '"' + (it.nth ? ' (hit ' + (it.nth + 1) + ')' : '') + (note ? '  ' + note : '') + '\n   ' + gline);
 }
