@@ -14,8 +14,9 @@
    - The short lesson: the lesson tone, pp. 408-413, its title by the engine's termination (as the other lesson titles),
      and the end "Tu autem" of p. 413, IV 10°, read note by note at 400 dpi: Tu(h) au(h)tem(h) Dó(h)mi(f)ne(f) |
      mi(h)se(h)ré(h)re(f) nos(g)tri(c). ℟. De(g)o(g) grá(g)ti(g)as(h).
-   Not set (no tone in any Dominican book, listed for Joseph): Kýrie, eléison ... Pater noster (no signs printed),
-   Ps. 116 (printed with ‡ at both halves of each verse), "Commemorátio Fratrum ..." (an announcement).
+   Kýrie, eléison ... Pater noster (no signs printed) and Ps. 116 (‡ at both halves of each verse): no tone in any Dominican
+   book; recited on one note with the ‡ as a flexa (Joseph, 2 Dec 2026), the tenor h and flexa of tone III (pp. 407-408).
+   Not set: "Commemorátio Fratrum ..." (an announcement).
    node tools/hw39/gen_quad6h_prime.js [--write] [--insert]   SHOW=1 prints the gabc */
 'use strict';
 const fs = require('fs'), path = require('path');
@@ -34,6 +35,7 @@ function vflex(t) {
   if (A < 0) A = Math.max(0, s.length - 2);
   return s.map((x, i) => x.t + '(' + (i > A ? 'f' : 'h') + ')' + (x.last ? ' ' : '')).join('').trim();
 }
+const recto = t => P.analyse(t).map(x => x.t + '(h)' + (x.last ? ' ' : '')).join('').trim();
 const V = (v, r) => '<sp>V/</sp>. ' + vflex(v) + ' (::) <sp>R/</sp>. ' + vflex(r) + ' (::)';
 const AMEN = '<sp>R/</sp>. A(g)men.(h) (::)';
 const endStop = g => g.replace(/;\((\w+)\) \(::\)$/, '.($1) (::)');
@@ -53,10 +55,10 @@ const ITEMS = [
    page: 'p. 47', words: 'Deus in adjutórium meum inténde Dómine ad adjuvándum me festína',
    g: () => '(f3) ' + V('Deus, in adjutórium meum inténde.', 'Dómine, ad adjuvándum me festína.'),
    rub: 'Triduum p. 47: "℣. Deus, in adjutórium meum inténde ‡ ℟. Dómine, ad adjuvándum me festína ‡. Hic ℣. Deus, in adjutórium, cum ℟. Dómine, ad adjuvándum, ter dicatur." Versicle tone 3°; sung three times.'},
-  {n: 'p4', at: 'T: Kýrie, eléison. Christe, eléison. Kýrie, eléison. Pater noster…', label: '℣. Et ne nos ℟. Sed líbera · ℣. Réspice, Dómine, in servos tuos ℟. Et sit splendor (after the Pater noster) · in the tone of the Versicles (' + VT + ')',
-   page: 'p. 47', words: 'Et ne nos indúcas in tentatiónem Sed líbera nos a malo Réspice Dómine in servos tuos et in ópera tua et dírige fílios eórum Et sit splendor Dómini Dei nostri super nos et ópera mánuum nostrárum dírige super nos et opus mánuum nostrárum dírige',
-   g: () => '(f3) ' + V('Et ne nos indúcas in tentatiónem.', 'Sed líbera nos a malo.') + ' ' + V('Réspice, Dómine, in servos tuos, et in ópera tua, et dírige fílios eórum.', 'Et sit splendor Dómini Dei nostri super nos, et ópera mánuum nostrárum dírige super nos: et opus mánuum nostrárum dírige.'),
-   rub: 'Triduum p. 47: "Kýrie, eléison ... Pater noster... Et ne nos indúcas in tentatiónem ‡ ℟. Sed líbera nos a malo ‡ ℣. Réspice, Dómine, in servos tuos ... fílios eórum ‡ ℟. Et sit splendor ... dírige super nos: et opus mánuum nostrárum dírige ‡". Versicle tone 3°; the ℟ is recited through its colon (the tone has no mediation). The Kýrie and Pater noster (printed with no sign) are not set.'},
+  {n: 'p4', at: 'T: Kýrie, eléison. Christe, eléison. Kýrie, eléison. Pater noster…', label: 'Kýrie, eléison … Pater noster (recited on the tenor) · ℣. Et ne nos ℟. Sed líbera · ℣. Réspice, Dómine, in servos tuos ℟. Et sit splendor · in the tone of the Versicles (' + VT + ')',
+   page: 'p. 47', words: 'Kýrie eléison Christe eléison Kýrie eléison Pater noster Et ne nos indúcas in tentatiónem Sed líbera nos a malo Réspice Dómine in servos tuos et in ópera tua et dírige fílios eórum Et sit splendor Dómini Dei nostri super nos et ópera mánuum nostrárum dírige super nos et opus mánuum nostrárum dírige',
+   g: () => '(f3) ' + recto('Kýrie, eléison.') + ' (;) ' + recto('Christe, eléison.') + ' (;) ' + recto('Kýrie, eléison.') + ' (:) ' + recto('Pater noster…') + ' (::) ' + V('Et ne nos indúcas in tentatiónem.', 'Sed líbera nos a malo.') + ' ' + V('Réspice, Dómine, in servos tuos, et in ópera tua, et dírige fílios eórum.', 'Et sit splendor Dómini Dei nostri super nos, et ópera mánuum nostrárum dírige super nos: et opus mánuum nostrárum dírige.'),
+   rub: 'Triduum p. 47: "Kýrie, eléison ... Pater noster... Et ne nos indúcas in tentatiónem ‡ ℟. Sed líbera nos a malo ‡ ℣. Réspice, Dómine, in servos tuos ... fílios eórum ‡ ℟. Et sit splendor ... dírige super nos: et opus mánuum nostrárum dírige ‡". Versicle tone 3°; the ℟ is recited through its colon (the tone has no mediation). The Kýrie and the Pater noster (printed with no sign) are recited on one note, the tenor h of the prayer tone III used at Prime (Proc. pp. 407-408), by Joseph\'s ruling of 2 Dec 2026 ("recited on one note"); the rest of the Pater noster is said secreto.'},
   {n: 'p5', at: 'T: ^Dirígere et sanctificáre dignéris', label: 'Dirígere et sanctificáre · in the tone of the Orations at the Hours (Processionarium O.P. 1913, pp. 407-408)',
    page: 'p. 47', words: 'Dirígere et sanctificáre dignéris Dómine sancte Pater omnípotens ætérne Deus hódie corda et córpora nostra in lege tua et in opéribus mandatórum tuórum ut hic et in ætérnum te auxiliánte semper salvi esse mereámur Per Christum Dóminum nostrum Amen',
    g: () => T.orationProc('Dirígere et sanctificáre dignéris, Dómine sancte, Pater omnípotens, ætérne Deus, hódie corda et córpora nostra in lege tua, et in opéribus mandatórum tuórum; ut hic, et in ætérnum, te auxiliánte, semper salvi esse mereámur: Per Christum Dóminum nostrum.', {tone: 'hours', dv: false, oremus: false, pointing: 'book'}),
@@ -78,6 +80,10 @@ const ITEMS = [
    page: 'p. 48', words: 'Requiéscant in pace Amen',
    g: () => '(f3) <sp>V/</sp>. ' + vflex('Requiéscant in pace.') + ' (::) <sp>R/</sp>. ' + vflex('Amen.') + ' (::)',
    rub: 'Triduum p. 48: "Requiéscant in pace ‡ ℟. Amen." Versicle tone 3° ("quotiescumque dicitur V. a Sacerdote", Proc. pp. 395-396); Amen: Á(h)men(f).'},
+  {n: 'p8b', at: 'T: {Ps. 116} Laudáte Dóminum, omnes gentes', label: 'Ps. 116 Laudáte Dóminum (recited on the tenor, the flexa at the book\'s ‡) · in the tone of the Orations at the Hours (Processionarium O.P. 1913, pp. 407-408)',
+   page: 'p. 48', words: 'Laudáte Dóminum omnes gentes laudáte eum omnes pópuli Quóniam confirmáta est super nos misericórdia ejus et véritas Dómini manet in ætérnum',
+   g: () => '(f3) ' + vflex('Laudáte Dóminum omnes gentes') + ' (;) ' + vflex('laudáte eum omnes pópuli.') + ' (:) ' + vflex('Quóniam confirmáta est super nos misericórdia ejus') + ' (;) ' + vflex('et véritas Dómini manet in ætérnum.') + ' (::)',
+   rub: 'Triduum p. 48: "Psalmus 116. Laudáte Dóminum omnes gentes ‡ * laudáte eum omnes pópuli ‡ Quóniam confirmáta est super nos misericórdia ejus ‡ * et véritas Dómini manet in ætérnum ‡". No Dominican book gives a tone for it; by Joseph\'s ruling of 2 Dec 2026 it is recited on one note with the ‡ as a flexa: the tenor h and the flexa of tone III (Proc. pp. 407-408: the syllables after the last accent to f), the tone of the prayers at Prime. The asterisk takes a half bar. "Omisso Glória Patri".'},
   {n: 'p9', at: 'T: {℣.} Osténde nobis, Dómine, misericórdiam tuam.', label: '℣. Osténde nobis ℟. Et salutáre · Dóminus vobíscum · Orémus · Actiónes nostras · in the tones of the Versicles and of the Orations at the Hours (Processionarium O.P. 1913, pp. 395-396, 407-408)',
    page: 'p. 48', words: 'Osténde nobis Dómine misericórdiam tuam Et salutáre tuum da nobis Dóminus vobíscum Et cum spíritu tuo Orémus Actiónes nostras quǽsumus Dómine aspirándo prǽveni et adjuvándo proséquere ut cuncta nostra operátio a te semper incípiat et per te cœpta finiátur Per Christum Dóminum nostrum Amen',
    g: () => '(f3) ' + V('Osténde nobis, Dómine, misericórdiam tuam.', 'Et salutáre tuum da nobis.') + ' ' + body(T.orationProc('Actiónes nostras, quǽsumus, Dómine, aspirándo prǽveni et adjuvándo proséquere: ut cuncta nostra operátio a te semper incípiat; et per te cœpta finiátur: Per Christum Dóminum nostrum.', {tone: 'hours', dv: true, oremus: true, pointing: 'book'})),
@@ -99,7 +105,7 @@ for (const it of ITEMS) {
     const k = a.findIndex((w, j) => w !== b[j]);
     if (a.length !== b.length || k >= 0) throw new Error(it.n + ': sung words differ at ' + k + ': ' + a.slice(k, k + 3) + ' | ' + b.slice(k, k + 3));
     // the sung words must be the .src line's (Triduum words), but for the parts the .src carries in braces
-    const head = ['name:' + it.label.split(' · ')[0].replace(/;/g, ',') + ' (ad Primam, ad Pretiosa);', 'office-part:' + (/Orémus|Dirígere|Sancta/.test(it.label) ? 'Oratio' : /Secúndum/.test(it.label) ? 'Lectio brevis' : 'Versiculus') + ';',
+    const head = ['name:' + it.label.split(' · ')[0].replace(/;/g, ',') + ' (ad Primam, ad Pretiosa);', 'office-part:' + (/Orémus|Dirígere|Sancta/.test(it.label) ? 'Oratio' : /Secúndum/.test(it.label) ? 'Lectio brevis' : /Ps\. 116/.test(it.label) ? 'Psalmus' : 'Versiculus') + ';',
       'occasion:Feria V in Cena Domini, ad Primam (Officium Triduo ante Pascha O.P. 1927, ' + it.page + ');',
       'book:set to the Dominican tones of the ' + it.label.split(' · ').pop().replace(/^in the tones? of the /, '').replace(/;/g, ',') + ', text and pointing of the Officium Triduo ante Pascha O.P. (1927), ' + it.page + ';',
       'commentary:' + it.rub.replace(/;/g, ',') + ';',

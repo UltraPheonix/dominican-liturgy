@@ -115,7 +115,7 @@
     if (state.rub) bits.push('rub=' + state.rub);
     if (state.o2) bits.push('o2=' + state.o2);
     if (state.o3) bits.push('o3=' + state.o3);
-    if (state.vot && VPA[state.key]) bits.push('vot=' + state.vot);
+    if (state.vot && vpaOf(state.key)) bits.push('vot=' + state.vot);
     if (state.short === '1' && EMBSAT.test(state.key)) bits.push('short=1');
     if (HWP || state.hwr !== '1939') bits.push('hw=' + state.hwr);
     if (CAL.mode !== '1960') bits.push('cal=1939');
@@ -503,6 +503,16 @@
       if (vp.inLent && s === 'lent') parts['in'] = [{id: vp.inLent}];
       if (vp.grAnnum && s !== 'pasch' && !parts.gr.length) parts.gr = [{id: vp.grAnnum}];
       if (vp.seq && parts.se.length) parts.se = [{id: vp.seq}];
+      // a feast's own votive form (masses.js "vot", read on its page; C3, 2 Dec.): "In Missis votivis" the Tract after
+      // Septuagesima, the Alleluias of Paschaltide (and of the Ascension), the Gradual and Alleluia outside it, the Offertory
+      // and Communion of Paschaltide; the Sequence omitted where the page says so
+      var cp = function (a) { return a.map(function (x) { return Object.assign({}, x); }); };
+      if (vp.lent && s === 'lent') { parts.al = []; parts.tr = cp(vp.lent); parts.se = []; }
+      if (vp.pasch && s === 'pasch') { parts.gr = []; parts.tr = []; parts.al = cp(vp.pasch); }
+      if (vp.asc && s === 'pasch' && d && parts.al.length > 1) { var fV = diffDays(d, easter(d.getFullYear())); if (fV >= 39 && fV <= 48) parts.al = [parts.al[0], Object.assign({}, vp.asc[0])]; }
+      if (vp.paschParts && s === 'pasch') ['in', 'of', 'co'].forEach(function (p) { if (vp.paschParts[p]) parts[p] = cp(vp.paschParts[p]); });
+      if (vp.annum && s !== 'pasch' && s !== 'lent') ['gr', 'al'].forEach(function (p) { if (vp.annum[p]) parts[p] = cp(vp.annum[p]); });
+      if (vp.noSe) parts.se = [];
     }
     return parts;
   }
@@ -547,7 +557,9 @@
   var EMBSAT = /^(Adv3s|Quad1s|Pent0s|EmbSatSept)$/;
   function short429ok() { return cal60() && !!state.date && EMBSAT.test(state.key) && !HWP; }
   function short429() { return short429ok() && state.short === '1'; }
-  function votivePA(key) { return state.vot === '1' && VPA[key] ? VPA[key] : null; }
+  // the votive form of a Mass: VPA above, or a feast's own "In Missis votivis" form in masses.js "vot" (C3, 2 Dec.)
+  function vpaOf(key) { return VPA[key] || (D.masses[key] && D.masses[key].vot) || null; }
+  function votivePA(key) { return state.vot === '1' ? vpaOf(key) : null; }
   function isTemporal(key) { return D.sections[0].items.indexOf(key) >= 0; }
 
   // ---------------------------------------------------------------- liturgical colour and class
@@ -994,7 +1006,8 @@
     var wx = w.dow >= 2 && w.dow <= 4 ? (sept ? 'In Septuagesima without Gloria, with the Tract' : 'With Gloria and three Alleluias') + (w.dow === 2 ? ', and the Sequence' : '') + (w.dow === 4 ? '; that of Christ the Priest without Gloria' : '') + '; the feria is commemorated and the prayer of the season added (V.1; IX.2, p. 51; p. 39*)' : '';
     rows.push({name: 'The Order\'s votive Mass of the week (conventual)', rule: w, text: t(w, wx), keys: WK[w.dow] || []});
     rows.push({name: 'Private votive Mass, read', rule: v.privata, text: t(v.privata, 'Gloria and Credo by the rite of the day (IX.2; XIV; p. 39*: "secundum ritum diei"): today ' + (g ? 'with' : 'without') + ' Gloria, ' + (c ? 'with' : 'without') + ' Credo; the Office of the day is commemorated in the second place (X.1 g, p. 52). Choose it under "Votive Mass"')});
-    rows.push({name: 'Sung votive Mass (not for a grave cause)', rule: v.cantata, text: t(v.cantata)});
+    // Joseph, 2 Dec. evening: the sung votive Mass (V.8) takes the Gloria as a private votive Mass does (IX.2, by the rite of the day)
+    rows.push({name: 'Sung votive Mass (not for a grave cause)', rule: v.cantata, text: t(v.cantata, 'Gloria and Credo as in a private votive Mass, by the rite of the day (IX.2; XIV): today ' + (g ? 'with' : 'without') + ' Gloria, ' + (c ? 'with' : 'without') + ' Credo')});
     rows.push({name: 'Solemn votive Mass for a grave and public cause', rule: v.gravis, text: t(v.gravis, 'With Gloria even on a feria (IX.2, p. 51) and Credo (XIV, p. 54), one prayer (X.1, p. 52), the Preface in the solemn tone as on a Totum Duplex (XV.2, p. 54); not of the Mystery or Saint of the day\'s Office or Memoria (V.4)')});
     rows.push({name: 'Mass for the Bride and Bridegroom', rule: v.sponsis, text: t(v.sponsis), keys: [['C110s']]});
     if (v.cordis) rows.push({name: 'The Sacred Heart on the first Friday', rule: v.cordis, text: t(v.cordis, 'With Gloria, Credo and one prayer (p. 44*)')});
@@ -1067,7 +1080,7 @@
   // (the Kyrie: paschalKyrie); V "Sabbatis, Festis et Octavis B. M. V."; VI "In Semiduplicibus et Simplicibus, infra Octavas
   // simplices et in Missis votivis"; VII "In Festis Trium Lectionum"; VIII "Profestis diebus". The Mass of the Office of the
   // day goes by the Office's rank (js/mrank.js); Sundays, ferias and other Masses as before. "Festis solemnibus" is read as
-  // Totum Duplex I and II classis (as against "Totis Duplicibus communibus"): to be confirmed by Joseph.
+  // Totum Duplex I and II classis (as against "Totis Duplicibus communibus"): confirmed by Joseph (RULINGS, 2 Dec. evening).
   function kyriale39(key, d, R, sec) {
     if (sec === 'votivae' && !isMarian(key)) return 'VI';                 // "in Missis votivis", with or without the Gloria
     if (votivePA(key)) return isMarian(key) ? 'V' : 'VI';                  // a saint's Mass said "ex voto vel devotione per annum"
@@ -1281,6 +1294,7 @@
     // 1939: in the vigils "Veneratione" (the Preface's rubric, M39 p. 133: "vel in Vigiliis et in Missis votivis, Veneratione";
     // Ordo 1944, 14 Aug.: "Praef. B.M.V. Et te in Veneratione")
     if (!cal60() && isVigil(key)) return BVM_WORD[BVM_WORD.length - 1];
+    if (votivePA(key)) return BVM_WORD[BVM_WORD.length - 1];   // "et in Missis votivis, Veneratione" (p. 133; C3)
     var t = titleText(key) + ' ' + key, w = BVM_WORD.filter(function (x) { return x[0].test(t); })[0];
     if (w) return w;
     var md = d ? (d.getMonth() + 1) * 100 + d.getDate() : 0;
@@ -1294,7 +1308,8 @@
       var w = bvmWord(key, d) || [null, 'Festivitáte', 'Feast'];
       la = la.replace('{Festivitáte}', w[1]); en = en.replace('{Feast}', w[2]);
     }
-    if (name === 'S. Ioseph') { la = la.replace('{Festivitáte}', 'Festivitáte'); en = en.replace('{Feast}', 'Feast'); }
+    // "In Missis votivis dicitur: Et te in Veneratione" (M39 p. 133; p. 62*, De S. Joseph; C3)
+    if (name === 'S. Ioseph') { var vJ = !!votivePA(key) || key === 'C62jos'; la = la.replace('{Festivitáte}', vJ ? 'Veneratióne' : 'Festivitáte'); en = en.replace('{Feast}', vJ ? 'Veneration' : 'Feast'); }
     if (name === 'Paschalis') {
       var f = d ? diffDays(d, easter(d.getFullYear())) : 10;
       var v = f === -1 ? ['in hac potíssimum nocte', 'on this night above all'] : (f >= 0 && f <= 6 ? ['in hac potíssimum die', 'on this day above all'] : ['in hoc potíssimum', 'at this time above all']);
@@ -1699,10 +1714,10 @@
     var R = rubricsOf(state.key, state.date);
     mhead.appendChild(el('p', {class: 'rubric-line', text: rubricLine(R)}));
     // 1939: the votive form "per annum" of this Mass (VPA)
-    if (VPA[state.key]) {
+    if (vpaOf(state.key)) {
       var vsel = el('select', {'aria-label': 'Form of this Mass'});
       vsel.appendChild(el('option', {value: '', text: 'On the feast'}));
-      vsel.appendChild(el('option', {value: '1', text: 'Votive, “ex voto vel devotione per annum” (Missal ' + VPA[state.key].pg + ')'}));
+      vsel.appendChild(el('option', {value: '1', text: (vpaOf(state.key).label || 'Votive, “ex voto vel devotione per annum”') + ' (Missal ' + vpaOf(state.key).pg + ')'}));
       vsel.value = state.vot === '1' ? '1' : '';
       vsel.addEventListener('change', function () { state.vot = vsel.value; showMass(state.key); });
       mhead.appendChild(el('p', {class: 'o-hint hide-print'}, [el('span', {text: 'Form: '}), vsel]));
@@ -1903,7 +1918,7 @@
       });
       lines = L2;
     }
-    return drawSection({la: sec.la, en: sec.en, lines: lines, k: k, strip: sec.strip}, R);
+    return drawSection({la: sec.la, en: sec.en, lines: lines, k: k, strip: sec.strip, linesOnly: !!(it && it.linesOnly)}, R);
   }
   function drawSection(sec, R) {
     var mode = modeOf(), lines = sec.lines, k = sec.k;
@@ -1913,6 +1928,7 @@
     if (k === 'gospel' && b0 && EV_LA[b0]) lines = lines.map(function (l) { return /secúndum N\./.test(l.la || '') ? {w: l.w, la: l.la.replace('N.', EV_LA[b0] + '.'), en: l.en.replace(/according to N\./, 'according to ' + EV_EN[b0] + '.')} : l; });
     if (mode !== 'l' && /^(collect|offerDial|post|postEnd|gospel)$/.test(k || '')) lines = singLines(lines);
     if (R.requiem) lines = lines.filter(function (l) { return !/^(Benedíctio Dei omnipoténtis|Amen\.$)/.test(l.la || '') || k !== 'end'; });
+    if (sec.linesOnly) return {la: sec.la, en: sec.en, lines: lines};   // the booklets (js/booklet.js) lay the lines out themselves
     var box = el('section', {class: 'part ordo' + (sec.strip ? ' rubstrip' : ''), 'data-part': 'ordo'});
     if (!sec.strip) box.appendChild(el('div', {class: 'part-head'}, [el('h2', {text: sec.la}), el('span', {class: 'incipit', text: sec.en})]));
     lines.forEach(function (l, i) {
@@ -2994,9 +3010,15 @@
       sec.items.filter(function (k) { return D.masses[k] && !isRequiem(k); }).forEach(function (k) {
         s.appendChild(el('option', {value: k, text: clean(D.masses[k].title).replace(/^\d+ [A-Za-z.]+ — /, '') + (D.masses[k].en ? ' — ' + clean(D.masses[k].en) : '')}));
       });
-      s.addEventListener('change', function () { if (s.value) showMass(s.value); else onDate(state.date); });
+      // the feasts the Missal gives a votive form of ("In Missis votivis", masses.js "vot"), and the Guardian Angels (p. 62*:
+      // "ut supra in festo proprio ... cum iis, quae notantur in fine ejusdem Missae"), opened in that form (C3, 2 Dec.)
+      ['S1002'].concat(Object.keys(D.masses).filter(function (k) { return D.masses[k].vot; })).forEach(function (k) {
+        if (D.masses[k]) s.appendChild(el('option', {value: 'vot:' + k, text: clean(D.masses[k].title).replace(/^\d+ [A-Za-z.]+ — /, '') + ' (votive form)'}));
+      });
+      s.addEventListener('change', function () { if (/^vot:/.test(s.value)) openVotivePA(s.value.slice(4)); else if (s.value) showMass(s.value); else onDate(state.date); });
     }
-    s.value = D.masses[state.key] && s.querySelector('option[value="' + state.key + '"]') ? state.key : '';
+    var sv = state.vot === '1' ? 'vot:' + state.key : state.key;
+    s.value = D.masses[state.key] && s.querySelector('option[value="' + sv + '"]') ? sv : (s.querySelector('option[value="' + state.key + '"]') ? state.key : '');
   }
   // 1939, Rubr. gen. V.2 (M39 p. 25): private votive Masses "prohibentur in omnibus Officiis Totis Duplicibus, et Duplicibus, in
   // Dominicis ..., per Octavas privilegiatas, in Feriis Quatuor Temporum, in Feriis Adventus a die 17 ad 23 Decembris ..., in
@@ -3180,7 +3202,9 @@
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
   }
-  window.ProprOP = {D: D, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal};
+  // the Order of Mass section k as the Mass page shows it today (mode, conditions, Requiem, proper Canon, sung lines), unrendered
+  function ordoLinesOf(k, it) { var x = {}; Object.keys(it || {}).forEach(function (n) { x[n] = it[n]; }); x.linesOnly = true; return drawOrdo(k, rubricsOf(state.key, state.date), x); }
+  window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal};
 
   window.OPNamesDate = function () { return state.date || null; };   // the Pope's name by the date of the Mass (js/names.js)
   // a link that names the calendar sets it (and it is then remembered, as a choice made on the page would be)

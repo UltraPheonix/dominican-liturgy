@@ -5,8 +5,9 @@
    pointed texts are tools/hw39/ten_lessons_pointing.json, keyed by the lesson's line in Quad6h_ten.src).
    Triduum p. 6: "Lector incipiat legere ... Jube, domne, et Tu autem, non dicantur, sed finita Lectione sive
    Lamentatione, immediate inchoëtur Responsorium": each lesson ends by n. 11, p. 413 (the ending without Tu autem).
-   Held: Lesson VI (p. 22 prints "resipísce: ‡ cleméntia", a colon and the flexa sign together: question for Joseph);
-   the titles "Sermo sancti Leónis Papæ" / "Sermo sancti Joánnis Chrysóstomi" are not sung here (question).
+   Lesson VI (p. 22 prints "resipísce: ‡ cleméntia", a colon and the flexa sign together): the flexa, by Joseph's ruling of
+   2 Dec 2026 ("follow the ‡"); the .src's "corríperet" corrected to the book's "corrígeret" (p. 22, read on the scan). The
+   titles "Sermo sancti Leónis Papæ" / "Sermo sancti Joánnis Chrysóstomi" are not sung (Joseph, 2 Dec 2026: heading only).
    The sung words are the book's; the .src T lines were corrected to the book on 2 Dec 2026 (p. 19 quæsíverant, p. 30
    "Sed jam terríbilem" without "ad", p. 30 contínge, p. 21 Pascháli; each read on the scan).
    node tools/hw39/gen_quad6h_ten.js [--write] [--insert]   SHOW=1 prints the gabc */
@@ -22,7 +23,7 @@ const nrm = w => w.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replac
 const wl = t => (t.match(/[A-Za-zÀ-ÿæœǽÆŒǼ]+/g) || []).map(nrm);
 const PT = JSON.parse(fs.readFileSync(path.join(HW, 'ten_lessons_pointing.json'), 'utf8'));
 const KNOWN = {quaesierant: 'quaesiverant'};   // .src words the book prints otherwise (see above)
-const NAMES = {429: ['IV', 'p. 19-20'], 438: ['V', 'p. 21'], 581: ['VII', 'pp. 27-28'], 590: ['VIII', 'p. 29'], 599: ['IX', 'p. 30']};
+const NAMES = {429: ['IV', 'p. 19-20'], 438: ['V', 'p. 21'], 447: ['VI', 'p. 22'], 581: ['VII', 'pp. 27-28'], 590: ['VIII', 'p. 29'], 599: ['IX', 'p. 30']};
 // keys of ten_lessons_pointing.json count the .src lines WITHOUT this generator's own G: lines (re-runs stay valid)
 const OWN = /^G: op-hw-quad6h-ten-l\d/;
 const L = fs.readFileSync(SRC, 'utf8').split('\n').filter(l => !OWN.test(l));
@@ -34,7 +35,7 @@ for (const k of Object.keys(PT)) {
   if (k === '599' && a[2] === 'ad') a.splice(2, 1);   // p. 30: "Sed jam terríbilem mensam"
   const x = a.findIndex((w, j) => w !== b[j]);
   if (a.length !== b.length || x >= 0) throw new Error(k + ': words differ at ' + x + ': ' + a.slice(x, x + 3) + ' | ' + b.slice(x, x + 3));
-  const [n, pg] = NAMES[k], id = 'op-hw-quad6h-ten-l' + ({IV: 4, V: 5, VII: 7, VIII: 8, IX: 9})[n];
+  const [n, pg] = NAMES[k], id = 'op-hw-quad6h-ten-l' + ({IV: 4, V: 5, VI: 6, VII: 7, VIII: 8, IX: 9})[n];
   const g = toI(T.lessonProc(PT[k].replace(/\s*‡/g, ';'), {pointing: 'book'}));
   const head = ['name:Lectio ' + n + ' (ad Matutinum Feriæ V in Cena Domini);', 'office-part:Lectio;',
     'occasion:Feria V in Cena Domini, ad Matutinum (Officium Triduo ante Pascha O.P. 1927, ' + pg + ');',
