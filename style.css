@@ -627,6 +627,13 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .day-alts .c60-sw { display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: center; font-size: 13px; }
 .day-alts .c60-sw span { font-family: var(--caps); letter-spacing: .06em; font-size: 12px; }
 .day-alts .c60-sw select { font: inherit; font-size: 13px; max-width: 100%; }
+.day-alts .c60-req { font-size: 13px; }
+.day-alts .c60-req summary { cursor: pointer; font-family: var(--caps); letter-spacing: .06em; font-size: 12px; }
+.day-alts .c60-req ul { margin: 4px 0; padding-left: 18px; }
+.day-alts .c60-req li { margin: 2px 0; }
+.day-alts .c60-req .c60-y { color: #2f6b2f; }
+.day-alts .c60-req .c60-n { color: var(--rubric); }
+.day-alts .c60-req .da-link { margin-left: 4px; }
 
 /* the Options sheet: the day and the calendar */
 .sheet .sh-row { display: flex; gap: 8px; align-items: stretch; }

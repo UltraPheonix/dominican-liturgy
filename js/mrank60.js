@@ -484,9 +484,41 @@
     // ---- the Ordo of the year, where we have it: it is followed for the Office and its Memoriae (Joseph, 29 Nov)
     var ordo = line ? {title: line[0], cls: line[1], memoriae: line[2], notes: line[3], refs: line[4] || ''} : null;
     var winKey = masses.length ? masses[0].key : t.key;
+    var requiem = requiemRules(d, office, t, win);
     return {date: iso(d), temporal: {key: t.key, keys: t.keys, kind: t.kind, season: t.season, pv: t.prec, cls: t.cls, label: t.label},
             office: office, masses: masses, win: winKey, commems: commems, notes: notes, twoMasses: false, resumed: null, ordo: ordo,
-            calendar: 1960, followedOrdo: followed, unica: unica};
+            calendar: 1960, followedOrdo: followed, unica: unica, requiem: requiem};
+  }
+  // ---- which Masses for the dead may be said today (Rubricae Missalis O.P. 1965, cap. VII, nn. 354-387)
+  // the holy days of obligation of the whole Church among the I class feasts of n. 11 of the table (R. 370 b; CIC 1917 can. 1247):
+  // St Joseph, SS. Peter and Paul, All Saints (the others are feasts of the Lord or of Our Lady, nn. 3-4, barred anyway)
+  var PRAECEPTI = {S0319: 1, S0629: 1, S1101: 1};
+  function requiemRules(d, office, t, win) {
+    var c = CLS[office.cls] || 4, pr = office.prec || 99, md = mmdd(d), sun = d.getDay() === 0;
+    var natal = md >= '1225' || md <= '0113';
+    var soulsOct = md >= '1102' && md <= '1109';
+    var r = {};
+    // the funeral Mass, I class (R. 370)
+    r.funeral = pr <= 6 ? {ok: false, why: 'a day of nn. 1-6 of the table of precedence (R. 370 a)'}
+      : PRAECEPTI[office.key] ? {ok: false, why: 'a holy day of obligation (R. 370 b)'}
+      : office.key === 'S0804' ? {ok: false, why: 'the feast of St Dominic (R. 370 e)'}
+      : {ok: true, why: 'R. 370; not on the Dedication or Title of the church, nor on the feast of the town\'s principal patron (R. 370 c-d)'};
+    if (!r.funeral.ok) r.funeral.why += '; it may be moved to the nearest day not barred (R. 372)';
+    // II class: the day of death until burial, after news of the death, the final burial (R. 374-375)
+    r.second = c === 1 || sun ? {ok: false, why: sun ? 'a Sunday (R. 375 b)' : 'a day of the I class (R. 375 b)'} : {ok: true, why: 'R. 375'};
+    // III class: the 3rd, 7th and 30th day, anniversaries, cemetery churches, the octave of All Souls (R. 379-380)
+    r.third = c <= 2 ? {ok: false, why: 'a day of the ' + (c === 1 ? 'I' : 'II') + ' class (R. 380); the 3rd, 7th and 30th day and the anniversary may be moved to the nearest day not barred (R. 381, 383)'} : {ok: true, why: 'R. 380'};
+    // IV class, "quotidiana": on IV class ferias only, outside Christmastide (R. 387); within the octave of All Souls any Mass
+    // applied for the dead may be of requiem, with the Missa quotidiana (R. 386, a Mass of the III class)
+    var feriaIV = win.kind === 'temporal' && t.cls === 'IV' && office.kind !== 'bvmSat';
+    r.daily = feriaIV && !natal ? {ok: true, why: 'a IV class feria (R. 387)'}
+      : soulsOct && c >= 3 ? {ok: true, why: 'within the octave of All Souls (R. 386)'}
+      : {ok: false, why: natal ? 'Christmastide (R. 387)' : 'only on IV class ferias (R. 387)'};
+    // R. 357 c: in a church with one Mass only
+    r.oneMass = md === '0202' ? 'the Purification, if the candles are blessed'
+      : t.key === '5aw' ? 'Ash Wednesday, if the ashes are blessed'
+      : (md === '0425' || /^Rogation|Litaniae minores/.test(t.label || '') || (t.keys || []).some(function (k) { return /Rogat/.test(k); })) ? 'the Litanies, if the Mass of the Rogations is said' : '';
+    return r;
   }
   // the first IV class feria of the week (Sunday to Saturday), outside Christmastide (25 Dec.-13 Jan.) and Paschaltide
   function weekRequiem(d) {

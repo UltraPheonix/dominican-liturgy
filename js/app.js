@@ -770,6 +770,24 @@
     if (R.ordo) wrap.appendChild(el('p', {class: 'c60-ordo', text: 'Ordo ' + state.date.getFullYear() + ': ' + R.ordo.title + (R.ordo.memoriae.length ? ' · ' + R.ordo.memoriae.join(' · ') : '')}));
     (R.notes || []).forEach(function (n) { wrap.appendChild(el('p', {class: 'c60-note', text: n})); });
     (R.unica || []).forEach(function (u) { wrap.appendChild(el('p', {class: 'c60-note', text: 'Today the Collect, Secret and Postcommunion take the prayer ' + u.label.replace(/\s*\([^()]*R\. \d+\)$/, '').replace(/^For /, 'for ') + ', under one conclusion (R. 406).'})); });
+    if (R.requiem) {   // the Masses for the dead allowed today (R. 357-387)
+      var q = R.requiem, det = el('details', {class: 'c60-req'}), ul = el('ul');
+      det.appendChild(el('summary', {text: 'Masses for the dead today'}));
+      var row = function (name, rule, key, extra) {
+        var li = el('li', {}, [el('span', {class: rule.ok ? 'c60-y' : 'c60-n', text: rule.ok ? '✓ ' : '✗ '}), el('b', {text: name}), document.createTextNode(': ' + (rule.ok ? 'allowed' : 'not allowed, ' + rule.why) + (rule.ok && extra ? '. ' + extra : '') + (rule.ok ? ' (' + rule.why.replace(/^.*?(R\. [\d ,a-e-]+).*$/, '$1') + ')' : '') + '. ')]);
+        if (rule.ok && key && D.masses[key]) li.appendChild(el('button', {type: 'button', class: 'da-link', text: 'Open', onclick: function () { showMass(key); }}));
+        else if (rule.ok && key === null) li.appendChild(el('span', {class: 'da-miss', text: '(propers not available yet)'}));
+        ul.appendChild(li);
+      };
+      row('Funeral Mass (I class)', q.funeral, 'C114o', 'Not on the Dedication or Title of the church, nor the feast of the town\'s principal patron');
+      row('Day of death, after news of the death, final burial (II class)', q.second, 'C114o');
+      row('3rd, 7th and 30th day (III class)', q.third, 'C114o', 'With the proper prayers for those days');
+      row('Anniversary (III class)', q.third, null);
+      row('Daily Requiem, "quotidiana" (IV class)', q.daily, 'C114s');
+      det.appendChild(ul);
+      det.appendChild(el('p', {class: 'c60-note', text: 'For a Pope, a Cardinal or a Bishop, the first Mass of All Souls with its own prayers (R. 358). One prayer only (R. 362); the Dies irae only in I class Masses, optional in the others (R. 363).' + (q.oneMass ? ' In a church with one Mass only, no Mass for the dead today: ' + q.oneMass + ' (R. 357 c).' : '')}));
+      wrap.appendChild(det);
+    }
     (R.disputes || []).forEach(function (x) {
       var sel = el('select', {'aria-label': x.label});
       x.options.forEach(function (o) { sel.appendChild(el('option', {value: o[0], text: o[1]})); });
