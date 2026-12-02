@@ -29823,5 +29823,2644 @@
   "new": "Not through prayer nor worth of mine but by Your unbounded width of mercy, almighty and merciful God, have You made me Your servant, to minister in the heavenly mysteries; look down in loving kindness on my prayer and make me a worthy minister of Your altars, that what is uttered by my tongue, may be confirmed by Your holiness",
   "src": "St Dominic Missal 1959, pdf p. 1299",
   "why": "a speck read as a mark (checked on the scan)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "or",
+   0
+  ],
+  "old": "Intercéssio nos, quǽsumus Dómine, beáti N. Abbátis comméndet: ut quod nostris méritis non valémus; eius patrocínio assequámur: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "new": "Intercéssio nos, quǽsumus Dómine, beáti Romuáldi Abbátis comméndet: ut quod nostris méritis non valémus; eius patrocínio assequámur: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "src": "M39 p. 377 (pdf 228); pp. 25*-26* (pdf 380-381)",
+  "why": "rubric p. 377 'S. ROMUALDI Abbatis (d.) Officium Os justi, ut in Communi Abbatis, pag. 25*' (seen on the scan); the Common prints the red N. for the saint's name, put in as for every Common-based saint on the site (e.g. S0321 'Benedíctus'); coordinator 2 Dec"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "or",
+   1
+  ],
+  "old": "Let the intercession of the blessed abbot N., commend us, we pray You, O Lord, so that what we cannot gain by our own merits, we may obtain by his patronage: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "new": "Let the intercession of the blessed abbot Romuald, commend us, we pray You, O Lord, so that what we cannot gain by our own merits, we may obtain by his patronage: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 734 (Common No. 15); its Feb. 7 page (pdf p. 842): \"ST. ROMUALD, AB. Mass: No. 15, p. 710.\"",
+  "why": "the 1959 Common's English with the saint's name for its N. (the 1959 Missal prints no proper text for him): labelled AI translation (coordinator 2 Dec)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "en_src",
+   "or"
+  ],
+  "old": "dm",
+  "new": "ai",
+  "src": "St Dominic Missal 1959, pdf p. 842",
+  "why": "label: the 1959 wording adapted (name for N.): AI translation"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "se",
+   0
+  ],
+  "old": "Sacris altáribus, Dómine, hóstias superpósitas sanctus N. Abbas, quǽsumus, in salútem nobis proveníre depóscat. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "new": "Sacris altáribus, Dómine, hóstias superpósitas sanctus Romuáldus Abbas, quǽsumus, in salútem nobis proveníre depóscat. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "src": "M39 p. 377 (pdf 228); pp. 25*-26* (pdf 380-381)",
+  "why": "rubric p. 377 'S. ROMUALDI Abbatis (d.) Officium Os justi, ut in Communi Abbatis, pag. 25*' (seen on the scan); the Common prints the red N. for the saint's name, put in as for every Common-based saint on the site (e.g. S0321 'Benedíctus'); coordinator 2 Dec"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "se",
+   1
+  ],
+  "old": "Let the holy abbot N., we beseech You, O Lord, obtain that the victims laid on this altar may further our salvation: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "new": "Let the holy abbot Romuald, we beseech You, O Lord, obtain that the victims laid on this altar may further our salvation: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 734 (Common No. 15); its Feb. 7 page (pdf p. 842): \"ST. ROMUALD, AB. Mass: No. 15, p. 710.\"",
+  "why": "the 1959 Common's English with the saint's name for its N. (the 1959 Missal prints no proper text for him): labelled AI translation (coordinator 2 Dec)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "en_src",
+   "se"
+  ],
+  "old": "dm",
+  "new": "ai",
+  "src": "St Dominic Missal 1959, pdf p. 842",
+  "why": "label: the 1959 wording adapted (name for N.): AI translation"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "pc",
+   0
+  ],
+  "old": "Prótegat nos, Dómine, cum tui perceptióne sacraménti, beátus N. Abbas, pro nobis intercedéndo: ut et conversatiónis eius experiámur insígnia; et intercessiónis ipsíus percipiámus suffrágia: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "new": "Prótegat nos, Dómine, cum tui perceptióne sacraménti, beátus Romuáldus Abbas, pro nobis intercedéndo: ut et conversatiónis eius experiámur insígnia; et intercessiónis ipsíus percipiámus suffrágia: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+  "src": "M39 p. 377 (pdf 228); pp. 25*-26* (pdf 380-381)",
+  "why": "rubric p. 377 'S. ROMUALDI Abbatis (d.) Officium Os justi, ut in Communi Abbatis, pag. 25*' (seen on the scan); the Common prints the red N. for the saint's name, put in as for every Common-based saint on the site (e.g. S0321 'Benedíctus'); coordinator 2 Dec"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "pc",
+   1
+  ],
+  "old": "May we be shielded, O Lord, by receiving Your sacrament and by the intercession of the blessed abbot N., so that we may realize the great deeds of his life, and obtain the help of his intercession: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "new": "May we be shielded, O Lord, by receiving Your sacrament and by the intercession of the blessed abbot Romuald, so that we may realize the great deeds of his life, and obtain the help of his intercession: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 734 (Common No. 15); its Feb. 7 page (pdf p. 842): \"ST. ROMUALD, AB. Mass: No. 15, p. 710.\"",
+  "why": "the 1959 Common's English with the saint's name for its N. (the 1959 Missal prints no proper text for him): labelled AI translation (coordinator 2 Dec)"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0207",
+   "en_src",
+   "pc"
+  ],
+  "old": "dm",
+  "new": "ai",
+  "src": "St Dominic Missal 1959, pdf p. 842",
+  "why": "label: the 1959 wording adapted (name for N.): AI translation"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Dec25_1",
+   "or",
+   1
+  ],
+  "old": "O God, Who have brightened this most holy night with the splendor of the true light, grant, we beseech You, that we may know in heaven the joy of that light which we have known mystically on earth. Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "O God, You have illumined this most sacred night with the brightness of the true light; grant, we beseech You, that we who have known the mysteries of that light on earth, may enjoy also its happiness in heaven: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 55",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Dec25_1",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 55",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Dec25_3",
+   "or",
+   1
+  ],
+  "old": "Grant, we beseech You, almighty God, that the new birth, in the flesh, of Your only-begotten Son may deliver us whom the bondage of old keeps under the yoke of sin. Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.",
+  "new": "Grant, we beseech You, almighty God, that the new birth of Your Only-begotten Son in the flesh may set us free, whom an ancient bondage holds under the yoke of sin: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 68",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Dec25_3",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 68",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Dec25_3",
+   "se",
+   1
+  ],
+  "old": "Make holy the sacrificial gifts we offer, O Lord, and by the new birth of Your only-begotten Son cleanse us from the stains of our sins. Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.",
+  "new": "Sanctify, O Lord, the gifts we offer, by the new birth of Your Only-begotten Son; and cleanse us from the stains of our sins: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 71",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Dec25_3",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 71",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Epi",
+   "se",
+   1
+  ],
+  "old": "O Lord, look favorably upon the gifts of Your Church, which are no longer gifts of gold, frankincense and myrrh, but, as these gifts signify, our offering is Jesus Christ Your Son, our Lord, Who is now sacrifice and food. Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "Look with mercy, O Lord, we beseech You, on the offerings of Your Church wherein are now no longer offered gold, frankincense and myrrh, but He who in these same gifts is revealed, is immolated and received, Jesus Christ Your Son our Lord: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 79",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Epi",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 79",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Epi1",
+   "se",
+   1
+  ],
+  "old": "In appeasement, O Lord, we offer You this sacrifice, humbly praying that through the intercession of the Virgin Mother of God, and that of St. Joseph, You will establish our households in Your peace and grace; through the same Jesus Christ, Your Son, our Lord, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "We offer to You, O Lord, a victim of atonement, humbly entreating that through the intercession of the virgin mother of God and blessed Joseph, You would strongly establish our families in Your grace and peace: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 83",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Epi1",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 83",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "7a",
+   "pc",
+   1
+  ],
+  "old": "May Your faithful people, O God, be strengthened by Your gifts; that by receiving them, they may still desire them, and by desiring them, may evermore receive them. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "Let Your faithful people, O God, be strengthened by Your gifts; that they may seek again what they have received, and by seeking may receive the same forever: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 134",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "7a",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 134",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "6a",
+   "se",
+   1
+  ],
+  "old": "May this sacrifice which we offer You, O Lord, ever give us new life and protection. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "May the sacrifice offered to You, O Lord, ever quicken and defend us: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 110",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "6a",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 110",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "5a",
+   "se",
+   1
+  ],
+  "old": "May these offerings, O Lord, we beseech You, wash away our sins; may it sanctify the bodies and souls of Your servants for the celebration of this sacrifice. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "May this victim, O Lord, we beseech You, cleanse us from our sins and sanctify the bodies and minds of Your servants for the celebration of this sacrifice: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 92",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "5a",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 92",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad3",
+   "se",
+   1
+  ],
+  "old": "May this offering, we beseech You, O Lord, cleanse us of our sins, and make holy the bodies and minds of Your servants for the celebration of the sacrificial rite. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "May this victim, we pray You, O Lord, cleanse us from our sins and sanctify the bodies and minds of Your servants for the celebration of this sacrifice: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 247",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad3",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 247",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad4t",
+   "se",
+   1
+  ],
+  "old": "May this offering, O Lord, we beseech You, wipe away our sins, and make holy the minds and bodies of Your servants for celebrating this Sacrifice. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "May this victim, we pray You, O Lord, cleanse us from our sins and sanctify the bodies and minds of Your servants for the celebration of this sacrifice: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 247",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad4t",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 247",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad4w",
+   "se",
+   1
+  ],
+  "old": "We humbly entreat You, almighty God, that these sacrificial gifts may cleanse us from sin, for in this way You grant us true health of soul and body. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "We humbly beseech You, almighty God, that our sins may be cleansed by these sacrifices; for then indeed do You bestow true health of body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 254",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad4w",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 254",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad6w",
+   "or",
+   1
+  ],
+  "old": "Grant we beseech thee Almighty God, that we who are continually afflicted by reason of our waywardness, may be delivered by the Passion of thy only-begotten Son. Who livest and reignest with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "May Your mercy, O God, purify us from the corruption of the old man, and enable us to put on the new: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 342",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad6w",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 342",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad6w",
+   "sp",
+   1
+  ],
+  "old": "Look down, we beseech You, O Lord, upon this Your family, for which our Lord Jesus Christ did not hesitate to be delivered into the hands of the wicked and to undergo the torment of the Cross; who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Look down, we beseech You, O Lord, upon this Your family, for which our Lord Jesus Christ did not refuse to be delivered into the hands of the wicked, and to endure the torment of the cross: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 355",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Quad6w",
+   "en_src",
+   "sp"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 355",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pasc0",
+   "or",
+   1
+  ],
+  "old": "O God, who, on this day, through Thine only-begotten Son, hast conquered death, and thrown open to us the gate of everlasting life, give effect by thine aid to our desires, which Thou dost anticipate and inspire Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.",
+  "new": "O God, who through Your Only-begotten Son on this day overcame death and opened for us the gates of everlasting life; grant that the vows You inspire us to form, You would help us to fulfill: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 435",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pasc0",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 435",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pasc0w",
+   "se",
+   1
+  ],
+  "old": "Amidst the joys of Easter, we offer unto thee, O Lord, the sacrifice wherewith thy Church is wonderfully fed and nourished. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "With Easter gladness we offer, O Lord, these sacrifices, whereby Your Church is wonderfully fed and strengthened: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 450",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pasc0w",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 450",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Asc",
+   "or",
+   1
+  ],
+  "old": "Grant, we beseech thee, Almighty God, that like as we do believe thine Only-Begotten Son our Saviour to have this day ascended into the heavens, so we may also in heart and mind thither ascend, and with Him continually dwell. Through the same Jesus Christ, thy Son, Our Lord, Who liveth and reigneth with thee in the unity of the Holy Ghost, God, world without end.",
+  "new": "Grant, we beseech You, almighty God, that even as we believe Your Only-begotten Son, our Redeemer, to have this day ascended into heaven; so also we may, in spirit, ever dwell amid heavenly things: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 488",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Asc",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 488",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pent0w",
+   "or",
+   1
+  ],
+  "old": "May the Paraclete Who proceeds from You, enlighten our minds, we beseech You, O Lord, and guide us to all truth, as Your Son has promised. Who livest and reignest with thee, in the unity of the same Holy Ghost, God, world without end.",
+  "new": "May the Comforter who proceeds from You, enlighten our minds, we beseech You, O Lord, and lead us as Your Son has promised, to all truth: who lives and reigns with You in the unity of the same Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 508",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pent0w",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 508",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pent0f",
+   "pc",
+   1
+  ],
+  "old": "We who have received the gift of Your Blessed Sacrament, O Lord, humbly pray that what You have taught us to do in commemoration of You, may profit and help us in our weakness. Who livest and reignest with God the Father, in the unity of the Holy Ghost, God, world without end.",
+  "new": "O Lord, we have received the gifts of this sacred mystery humbly beseeching You, that what You have commanded us to do in memory of You may aid us in our weakness: who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 517",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pent0f",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 517",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pent1",
+   "se",
+   1
+  ],
+  "old": "We call upon Your Name, O Lord, and beseech You to hallow this sacrificial offering and through it to make us an eternal offering to You. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "Sanctify this victim we offer, O Lord, our God, we beseech You, through the invocation of Your holy name; and thereby make us an everlasting offering to You: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 528",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pent1",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 528",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pent17",
+   "se",
+   1
+  ],
+  "old": "O Lord, we humbly pray Your Majesty that the holy rite which we are celebrating may free us from past and future sins. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "O Lord, we humbly implore Your majesty, that these mysteries which we have celebrated, may deliver us from trespasses both past and to come: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 592",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "Pent17",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 592",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "EmbWedSept",
+   "se",
+   1
+  ],
+  "old": "May this offering, O Lord, we beseech You, wipe away our transgressions, and make holy the minds and bodies of Your servants for celebrating this sacrifice. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "May this victim, we pray You, O Lord, cleanse us from our sins and sanctify the bodies and minds of Your servants for the celebration of this sacrifice: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 247",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "EmbWedSept",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 247",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "EmbSatSept",
+   "or",
+   1
+  ],
+  "old": "Almighty, everlasting God, You Who cure body and soul through healing self-denial, we humbly entreat Your majesty to hear favorably the devout prayer of those who fast, and to grant us help for the present and the future. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "Almighty and everlasting God, who by healthful fasting heals our bodies and souls, we humbly implore Your majesty that Your wrath being appeased by devout prayers and fastings, You may grant to us Your aid both now and hereafter: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 602",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "EmbSatSept",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 602",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "EmbSatSeptS",
+   "or",
+   1
+  ],
+  "old": "Almighty, everlasting God, You Who cure body and soul through healing self-denial, we humbly entreat Your majesty to hear favorably the devout prayer of those who fast, and to grant us help for the present and the future. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "Almighty and everlasting God, who by healthful fasting heals our bodies and souls, we humbly implore Your majesty that Your wrath being appeased by devout prayers and fastings, You may grant to us Your aid both now and hereafter: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 602",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "EmbSatSeptS",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 602",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "ChristusRex",
+   "or",
+   1
+  ],
+  "old": "Almighty and eternal God, Who willed to restore all things in Your beloved Son, the King of the Universe, graciously grant that the peoples of the earth torn asunder by the wound of sin, may submit to His most gentle rule; who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Almighty, everlasting God, who willed that all things should be made new in Your beloved Son, the King of all; mercifully grant, that all kindreds of the Gentiles, scattered by the ravages of sin, may be brought under the sweet yoke of His rule: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1222",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "ChristusRex",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1222",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C7s",
+   "se",
+   1
+  ],
+  "old": "Receive, O Lord, these offerings which we make on the feast of him through whose patronage we trust to be made free; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Receive, O Lord, the gifts which we offer to You on this the feast day of him in whose' patronage we put our trust of deliverance: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 688",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C7s",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 688",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C42s",
+   "se",
+   1
+  ],
+  "old": "Grant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your saints, and may purify us alike in body and mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we pray You, almighty God, that the offering of our lowliness may, for the honor of Your Saints, be pleasing to You, and may likewise cleanse us in body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 766",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C42s",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 766",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0208",
+   "or",
+   1
+  ],
+  "old": "O God, Who graciously and by divine means founded through blessed John, the Order of the Most Holy Trinity to ransom captives from the hands of the Saracens, grant, we beseech You, that through Your help and the merits of his prayers we may be freed body and soul from captivity; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "O God, who by means of Saint John ordained from heaven the Order of the Most Holy Trinity for the ransom of captives from the yoke of the Saracens; grant we beseech You, that through his intercession and Your help we may be freed from all bondage whether of soul or body: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 842",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0208",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 842",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0606",
+   "se",
+   1
+  ],
+  "old": "May Your saints, we beseech You, O Lord, everywhere gladden us, that while we recall their merits we may feel their protection; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Let Your saints, O Lord, we pray, everywhere make us glad; so that while we remember their merits we may experience their help: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 963",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0606",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 963",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0613",
+   "or",
+   1
+  ],
+  "old": "May the devout feast of blessed Anthony, Your confessor, gladden Your Church, O God, that she may ever be defended by spiritual help and deserve to enjoy everlasting joys; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Let this solemn feast of blessed Anthony, Your confessor, gladden Your Church, O God, so that she may ever be strengthened by spiritual helps and be found worthy to enjoy unending gladness: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 992",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0613",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 992",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0613",
+   "se",
+   1
+  ],
+  "old": "May this present offering, O Lord, be saving for Your people, for whom You deigned to offer Yourself to Your Father as a living victim; who with the same God the Father and the Holy Spirit live and reign, God, world without end.",
+  "new": "Let this present offering, O Lord, become helpful to Your flock for whom You were pleased to offer Yourself a living victim to Your Father: who with the same God the Father and the Holy Spirit, live and reign God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 877",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0613",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 877",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0914",
+   "se",
+   1
+  ],
+  "old": "May this offering, we beseech You, O Lord, cleanse us from all our sins, this offering which on the altar of the Cross took away the sin of the whole world; through the same Jesus Christ, Your Son, our Lord, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "May this offering, we pray You, O Lord, cleanse us from all sin; even as on the altar of the cross it took away the sin of the whole world: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1145",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0914",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1145",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1006",
+   "se",
+   1
+  ],
+  "old": "We offer You, O Lord, sacrifices of praise in commemoration of Your saints, through whom we trust to be delivered from evils both present and to come; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "We offer You, O Lord, victims of praise in memory of Your saints; and trust thereby to be freed from all ills both present and to come: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 728",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1006",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 728",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1019",
+   "se",
+   1
+  ],
+  "old": "Grant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your saints, and may purify us alike in body and mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we pray You, almighty God, that the offering of our lowliness may, for the honor of Your saints, be pleasing to You, and cleanse us in body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1208",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1019",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1208",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1104",
+   "se",
+   1
+  ],
+  "old": "Grant, O merciful God, that this saving offering, by the intercession of blessed Charles, Your confessor and bishop, may ever free us from our own sins and defend us against all adversities; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, O merciful God, that this salutary offering, through the intercession of blessed Charles, Your confessor and bishop, may ever loosen us from the bonds of our sins, and defend us against all ills: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1231",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1104",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1231",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1122",
+   "pc",
+   1
+  ],
+  "old": "",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by her intercession whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1246",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1122",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1246",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1213",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1213",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1221",
+   "or",
+   1
+  ],
+  "old": "O Lord, grant us, we beseech You, to glory in the feast-day of blessed Thomas, Your Apostle, that we may be helped continually by his patronage and imitate his faith with a devotion like his. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "Grant, O Lord, we beseech You, that we may glory in the feast of blessed Thomas Your apostle; so that we may be ever uplifted by his aid and, with fitting earnestness, follow after his faith: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 777",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1221",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 777",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1227",
+   "pc",
+   1
+  ],
+  "old": "",
+  "new": "Refreshed with this heavenly food and drink, our God, we humbly pray, that he in whose memory we have received this sacrament, may help us by his prayers: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 729",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1227",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 729",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1228",
+   "pc",
+   1
+  ],
+  "old": "We have partaken, O Lord, of the dedicated gifts: may they, we beseech You, help us through the intercession of Your saints both for this life and life eternal. Through Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "We have taken these votive gifts, O Lord, and we pray through the intercession of Your saints, You would grant that they may bestow on us help in our life here and towards life hereafter: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 791",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1228",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 791",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0201",
+   "se",
+   1
+  ],
+  "old": "May this victim, we beseech You, O Lord, cleanse away our sins, and hallow the bodies and souls of Your servants for the offering of this sacrifice; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "May this victim, we beseech You, O Lord, cleanse our sins; may it sanctify the bodies and souls of Your servants for the offering of this sacrifice: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 832",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0201",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 832",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0214",
+   "pc",
+   1
+  ],
+  "old": "May the hope of eternal salvation which You have willed us to have through receiving Your Body and Blood, O Lord, remain secure; and may the prayer of blessed Jordan ever be a saving intercession for us to win glory; who live and reign with God the Father, in the unity of the Holy Spirit, God, world without end.",
+  "new": "May our hope of eternal salvation which You will us to have through the partaking of Your body and blood abide unshaken, O Lord; and may the prayers of blessed Jordan be an intercession ever strengthening us to obtain the crown of glory: who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 855",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0214",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 855",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0325",
+   "pc",
+   1
+  ],
+  "old": "Pour forth, we beseech You, O Lord, Your grace into our hearts; that we, to whom the Incarnation of Christ Your Son was made known by the message of an angel, may by His passion and cross be brought to the glory of His resurrection; through the same Jesus Christ, Your Son, our Lord, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Pour forth, we beseech You, O Lord, Your grace into our hearts; that we, to whom the incarnation of Christ Your Son was made known by the message of an angel, may, by His passion and cross, be brought to the glory of His resurrection: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1271",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0325",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1271",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0507",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of blessed Stanislaus, Your martyr and bishop, whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have nourished Your family with holy gifts, O Lord; quicken us we pray You, through the constant help of blessed Stanislaus, Your martyr and bishop, whose feast we are keeping: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 943",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0507",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 943",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0604",
+   "se",
+   1
+  ],
+  "old": "Grant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your saints, and may purify us alike in body and mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we pray You, almighty God, that the offering of our lowliness may, for the honor of Your saints, be pleasing to You, and may likewise cleanse us in body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1045",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0604",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1045",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0711",
+   "pc",
+   1
+  ],
+  "old": "May Your sacraments, O Lord, we beseech You, give us that constancy with which they nourished the blessed martyrs unto victory; who live and reign with God the Father, in the unity of the Holy Spirit, God, world without end.",
+  "new": "May Your sacraments, we beseech You, O Lord, give us steadfastness, even as they strengthened Your blessed martyrs to victory; who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1039",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0711",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1039",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0806",
+   "se",
+   1
+  ],
+  "old": "Sanctify, we beseech You, O Lord, the gifts offered, through the glorious Transfiguration of Your only-begotten Son, and cleanse us from the stains of sin by the splendor of His brightness; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Sanctify, we beseech You, O Lord, the gifts we Offer, through the glorious transfiguration of Your Only-begotten Son; and by the brightness of His shining cleanse us from the stains of sin: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1083",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0806",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1083",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0817",
+   "se",
+   1
+  ],
+  "old": "Through the intercession of Your most worthy Mother, may blessed Hyacinth, who walked fearless upon the waters, bring these sacred offerings before the sight of Your divine majesty, O Lord; and do You graciously deign to accept them, brought for our salvation; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Through the intercession of Your most holy mother, may blessed Hyacinth, who fearlessly walked upon the waters, bring this sacred victim before the sight of Your divine majesty, O Lord; and mercifully be pleased to accept it as offered for our salvation: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1105",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0817",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1105",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0821",
+   "or",
+   1
+  ],
+  "old": "Almighty and merciful God, who endowed blessed Jane Frances, on fire with Your love, with wonderful strength of spirit along every path of life in the way of perfection, and willed through her to enrich Your Church with a new offspring; grant by her merits and prayers that we who, conscious of our weakness, trust in Your strength, may by the help of heavenly grace overcome all that is against us; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Almighty and merciful God, who in every path of life endowed blessed Jane Frances, inflamed with Your love, with a wondrous fortitude of soul for advancing in the way of perfection, and willed to adorn Your Church through her with a new family; grant to her merits and prayers, that we, who, conscious of our weakness, rely on Your strength, may, through the help of Your heavenly grace, conquer all our foes: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1108",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0821",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1108",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0821",
+   "pc",
+   1
+  ],
+  "old": "Pour into us, O Lord, the spirit of Your charity, that, through the intercession of blessed Jane Frances, You would make those whom You have filled with the strength of the heavenly bread despise the things of earth and follow You alone, the true God, with a pure mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Pour out upon us, O Lord, the spirit of Your love, that by the intercession of blessed Jane Frances, those whom You have fed with the strength of this heavenly bread, will despise the things of earth and with pure minds seek after You: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1109",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0821",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1109",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0916",
+   "pc",
+   1
+  ],
+  "old": "Filled with the saving mysteries, we beseech You, O Lord, that we may be helped by the prayers of those whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Filled with these sacred gifts, we beseech You, O Lord, that we may be helped by the prayers of those whose solemn feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 951",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0916",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 951",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0918",
+   "pc",
+   1
+  ],
+  "old": "Grant, almighty God, that we who are refreshed with the bread of heaven may, through the intercession of blessed John, Your confessor, ever grow in Your love, You who gave him purity of life and perfect charity; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Refreshed with the bread of heaven, bestow on us, almighty God, ever to grow in Your love through the intercession of the blessed confessor, John, on whom You bestowed purity of life and a perfect love: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1154",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0918",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1154",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1008",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1008",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1105",
+   "or",
+   1
+  ],
+  "old": "O God, the exaltation of the humble, who caused blessed Martin, Your confessor, to pass to the heavenly kingdom; grant by his merits and intercession that we may so imitate his humility on earth as to deserve to be exalted with him in heaven; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "O God, who exalt the humble, and who made blessed Martin, Your confessor, to pass to the heavenly kingdom; grant through his merits and intercession, that we may so follow the example of his humility on earth, as to deserve to be exalted with him in heaven: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1232",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1105",
+   "en_src"
+  ],
+  "old": null,
+  "new": {
+   "or": "dm"
+  },
+  "src": "St Dominic Missal 1959, pdf p. 1232",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1203",
+   "se",
+   1
+  ],
+  "old": "Grant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your saints, and may purify us alike in body and mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we pray You, almighty God, that the offering of our lowliness may, for the honor of Your Saints, be pleasing to You, and may likewise cleanse us in body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 766",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1203",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 766",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0219b",
+   "or",
+   1
+  ],
+  "old": "O God, who signally adorned blessed Alvarez, Your confessor, with the gifts of charity and penance; grant that by his intercession and example we may ever bear the mortification of Christ in our body and the love of You in our heart; through the same Jesus Christ, Your Son, our Lord, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "O God, who signally endowed blessed Alvarez, Your confessor, with the gifts of penance and divine love; grant that we, by his intercession and example, may ever bear the mortification of Christ in our bodies, and Your love in our hearts: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 857",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0219b",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 857",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0520b",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0520b",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0811b",
+   "se",
+   1
+  ],
+  "old": "Grant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your saints, and may purify us alike in body and mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we pray You, almighty God, that the offering of our lowliness may, for the honor of Your saints, be pleasing to You, and may likewise cleanse us in body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1067",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0811b",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1067",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0904b",
+   "or",
+   1
+  ],
+  "old": "O Lord our hope, who adorned with the abundance of heavenly gifts the heart of blessed Catherine, filled with Yourself; grant through the intercession of so great a virgin that He may be wholly fixed in our hearts who for us was wholly fixed to the cross, our Lord Jesus Christ, Your Son; who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "O Lord, our hope, who enriched with an abundance of heavenly gifts the heart of blessed Catherine, filled with You alone; grant through the intercession of so glorious a virgin, that she may be wholly fastened to our hearts, who for our sakes was wholly fastened to the cross: Jesus Christ our Lord, Your Son: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1133",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0904b",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1133",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1013b",
+   "or",
+   1
+  ],
+  "old": "O God, who forsake no one who hopes in You and mercifully hear those who devoutly pray; grant, we beseech You, that what we cannot obtain by our own merits we may obtain through the patronage of blessed Magdalen, Your virgin; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "O God, You forsake no one who trusts in You, and mercifully hear the prayer of the devout; grant, we entreat you, that what we cannot obtain of our own merits we may receive through the help of Your blessed virgin, Magdalene: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1198",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1013b",
+   "en_src"
+  ],
+  "old": null,
+  "new": {
+   "or": "dm"
+  },
+  "src": "St Dominic Missal 1959, pdf p. 1198",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1021b",
+   "se",
+   1
+  ],
+  "old": "Grant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your saints, and may purify us alike in body and mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we pray You, almighty God, that the offering of our lowliness may, for the honor of Your saints, be pleasing to You, and cleanse us in body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1208",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1021b",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1208",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1023b",
+   "or",
+   1
+  ],
+  "old": "O God, who made blessed Bartholomew, Your confessor and bishop, wonderful in leading the enemies of the faith from the darkness of error to the light of truth, and in recalling peoples to peace and concord; grant through his intercession that Your peace, which surpasses all understanding, may keep our hearts and minds in Christ Jesus our Lord; who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "O God, who made blessed Bartholomew, Your confessor and bishop, wonderful in leading the enemies of the faith from the darkness of error to the light of truth, and in bringing back multitudes to peace and concord; grant through his intercession that Your peace, which passes all understanding, may keep our hearts and minds in Christ Jesus, our Lord: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1210",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1023b",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1210",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1030b",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1030b",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1103b",
+   "se",
+   1
+  ],
+  "old": "Grant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your saints, and may purify us alike in body and mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we pray You, almighty God, that the offering of our lowliness may, for the honor of Your saints, be pleasing to You, and cleanse us in body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1208",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1103b",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1208",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1107b",
+   "se",
+   1
+  ],
+  "old": "Offering You, O Lord, the sacrifice of praise and thanksgiving for the victory of blessed Peter, Your martyr, we humbly entreat Your boundless goodness that You would keep Your faithful people in holy religion, and call back to the unity of Your truth those scattered by heretical deceit; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "While offering to You, O Lord, this sacrifice of praise and thanksgiving in honor of the triumph of blessed Peter, Your martyr; we humbly entreat Your immeasurable bounty, that You would keep Your faithful people in their holy faith, and recall to the unity of Your truth such as have been scattered by the deceits of heresy: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1234",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1107b",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1234",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1114b",
+   "se",
+   1
+  ],
+  "old": "Grant us, we beseech You, almighty God, that the offering of our lowliness may be pleasing to You in honor of Your saints, and may purify us alike in body and mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we pray You, almighty God, that the offering of our lowliness may, for the honor of Your saints, be pleasing to You, and cleanse us in body and soul: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1208",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1114b",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1208",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1116b",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1116b",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0620b",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0620b",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0503b",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0503b",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1010b",
+   "or",
+   1
+  ],
+  "old": "Stir up, O Lord, in our hearts the love of the cross and passion, that through the intercession and example of blessed Matthew we may be made partakers of the sufferings of Christ and of His glory; who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Stir up within our hearts, O Lord, the love of Your cross and passion, that by the intercession and example of blessed Matthew, we may be participators in the pains of Christ and in His glory: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1185",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1010b",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1185",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1007",
+   "se",
+   1
+  ],
+  "old": "Make us, we beseech You, O Lord, fitly prepared to offer these gifts, and through the mysteries of the most holy Rosary so to recall the life, passion, and glory of Your only-begotten Son that we may be made worthy of His promises; who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "We pray You, O Lord, make us worthy to offer these gifts; and through the mysteries of the most holy Rosary, so to recall the life, passion and glory of Your Only-begotten Son, that we may be made worthy of His promises: who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1170",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1007",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1170",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0729",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0729",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0812",
+   "se",
+   1
+  ],
+  "old": "May the offering of Your consecrated people be acceptable to You, O Lord, in honor of Your saints, through whose merits they acknowledge that they have received help in tribulation; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "May this oblation of Your people be accepted by You, O Lord, for the honor of those Your saints through whose merits they are sensible of having received help in their tribulations: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 751",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0812",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 751",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0812",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0812",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0428",
+   "or",
+   1
+  ],
+  "old": "O God, who made Your confessor, blessed Louis Mary, a wonderful preacher of the mystery of the cross and of the most holy rosary, and who, through him implanted a new order in Your Church; grant through his intercession and merits, that through the life, death and resurrection of Your Only-begotten Son, we may attain to the rewards of eternal salvation; through the same Jesus Christ, Your Son, our Lord, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "O God, who made Your confessor, blessed Louis Mary, a wonderful preacher of the mystery of the cross and of the most holy rosary, and who, through him implanted a new order in Your Church; grant through his intercession and merits, that through the life, death and resurrection of Your Only-begotten Son, we may attain to the rewards of eternal salvation: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 913",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0428",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 913",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0317",
+   "se",
+   1
+  ],
+  "old": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 863",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0317",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 863",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0320b",
+   "se",
+   1
+  ],
+  "old": "May the present offering become life-giving to Your people, O Lord, for whom You were pleased to offer Yourself to Your Father as a living victim: who with the same God the Father and the Holy Spirit live and reign God, world without end.",
+  "new": "Let this present offering, O Lord, become helpful to Your flock for whom You were pleased to offer Yourself a living victim to Your Father: who with the same God the Father and the Holy Spirit, live and reign God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 877",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0320b",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 877",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0622b",
+   "se",
+   1
+  ],
+  "old": "Appeased by this present offering, O Lord, and by the prayers of blessed Innocent, bishop and confessor, bestow on Your faithful the gifts of peace and unity; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Appeased by this present offering, O Lord, and by the prayers of the blessed bishop and confessor, Innocent, bestow on Your flock the gifts of unity and peace: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 998",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0622b",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 998",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0428b",
+   "or",
+   1
+  ],
+  "old": "O God, who made blessed Louis Mary, Your confessor, an outstanding herald of the mystery of the Cross and of the most holy Rosary, and through him made Your Church fruitful with a new family; grant by his merits and intercession that through the life, death and resurrection of Your only-begotten Son we may obtain the rewards of eternal salvation; through the same Jesus Christ, Your Son, our Lord, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "O God, who made Your confessor, blessed Louis Mary, a wonderful preacher of the mystery of the cross and of the most holy rosary, and who, through him implanted a new order in Your Church; grant through his intercession and merits, that through the life, death and resurrection of Your Only-begotten Son, we may attain to the rewards of eternal salvation: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 913",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0428b",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 913",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0721",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0721",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0203",
+   "se",
+   1
+  ],
+  "old": "May this victim, we beseech You, O Lord, cleanse our sins, and sanctify the bodies and minds of Your servants for the offering of this sacrifice; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "May this victim, we beseech You, O Lord, cleanse our sins; may it sanctify the bodies and souls of Your servants for the offering of this sacrifice: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 832",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0203",
+   "en_src"
+  ],
+  "old": null,
+  "new": {
+   "se": "dm"
+  },
+  "src": "St Dominic Missal 1959, pdf p. 832",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0525",
+   "se",
+   1
+  ],
+  "old": "May this victim, we beseech You, O Lord, cleanse our sins, and sanctify the bodies and minds of Your servants for the offering of this sacrifice; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "May this victim, we beseech You, O Lord, cleanse our sins; may it sanctify the bodies and souls of Your servants for the offering of this sacrifice: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 832",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0525",
+   "en_src"
+  ],
+  "old": null,
+  "new": {
+   "se": "dm"
+  },
+  "src": "St Dominic Missal 1959, pdf p. 832",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0910_2",
+   "se",
+   1
+  ],
+  "old": "May the sacrifice offered to You, O Lord, at the intercession of blessed Nicholas, Your confessor, ever quicken and defend us; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Through the intercession of blessed Nicholas, Your confessor, may this sacrifice, which we offer to You, O Lord, always enliven and strengthen us: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1141",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0910_2",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1141",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0917",
+   "or",
+   1
+  ],
+  "old": "O Lord Jesus Christ, who, when the world was growing cold, renewed the sacred marks of Your passion in the flesh of blessed Francis, to inflame our hearts with the fire of Your love; mercifully grant that by his merits and prayers we may ever carry the cross and bring forth fruits worthy of penance; who live and reign with God the Father, in the unity of the Holy Spirit, God, world without end.",
+  "new": "O Lord Jesus Christ, who, in order to enkindle our hearts with the flame of love in a world grown cold, renewed the marks of Your passion in the flesh of blessed Francis; mercifully grant by his merits and prayers, that we may always bear the cross and bring forth worthy fruits of penance: who live and reign with God the Father in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1150",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S0917",
+   "en_src",
+   "or"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1150",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1231",
+   "pc",
+   1
+  ],
+  "old": "Grant, we beseech You, almighty God, that giving thanks for the gifts received, we may, through the intercession of blessed Sylvester, Your confessor and bishop, obtain still greater benefits; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we beseech You, almighty God, that giving thanks for Your gifts received, we may, through the intercession of blessed Sylvester, Your confessor and bishop, welcome gifts still greater: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 795",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "S1231",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 795",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C82s",
+   "pc",
+   1
+  ],
+  "old": "Almighty God, as we celebrate the venerable mysteries of the most holy Rosary, dedicated by thy faithful Church to the honour of Mary, Mother of God and ever Virgin, follow us with thy kind favour: that thou mayest show the gift of thy help to all who hope in thee, and that the power of the mysteries and the effect of our prayers may be obtained. Through the same Jesus Christ, thy Son our Lord, Who liveth and reigneth with thee, in the unity of the Holy Ghost, God, world without end.",
+  "new": "While we commemorate the hallowed mysteries of the most holy rosary dedicated by Your faithful Church unto the honor of God's mother, Mary, ever a virgin, O almighty God, bestow Your kindly aid, so that You may show forth the blessings of Your help to all such as put their trust in You, that the virtue of these mysteries and the effect of our prayers may alike be obtained: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1283",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C82s",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1283",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "1007|S. Marci Papæ et Conf.",
+   "se",
+   1
+  ],
+  "old": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1171",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "1007|S. Marci Papæ et Conf.",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1171",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "1025|SS. Crispini et Crispiniani MM.",
+   "se",
+   1
+  ],
+  "old": "We offer You, O Lord, the gifts of our devotion, that they may be pleasing to You for the honor of Your saints and, by Your mercy, become salutary to us; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "We offer You, O Lord, the gifts of our devotion; may they be pleasing to You for the honor of Your saints, and may they, by Your mercy, further our salvation: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 713",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "1025|SS. Crispini et Crispiniani MM.",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 713",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "1114|S. Britii Ep. et Conf.",
+   "se",
+   1
+  ],
+  "old": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1240",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "1114|S. Britii Ep. et Conf.",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1240",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0103|Octava S. Joannis Ap. et Ev.",
+   "pc",
+   1
+  ],
+  "old": "Refreshed with this heavenly food and drink, O our God, we humbly pray that we may be helped by the prayers of him in whose memory we have received it; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Refreshed with this heavenly food and drink, our God, we humbly pray, that he in whose memory we have received this sacrament, may help us by his prayers: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 729",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0103|Octava S. Joannis Ap. et Ev.",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 729",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0123|S. Emerentianæ Virg. et Mart.",
+   "se",
+   1
+  ],
+  "old": "Receive, O Lord, the gifts we bring You on the feast of blessed Emerentiana, Your Virgin and Martyr, by whose patronage we trust to be set free; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Receive, O Lord, the gifts which we offer on this the feast day of blessed Emerentiana, Your virgin and martyr, in whose patronage we place our hopes of deliverance: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 812",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0123|S. Emerentianæ Virg. et Mart.",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 812",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0124|S. Timothei Ep. et Mart.",
+   "se",
+   1
+  ],
+  "old": "Receive, O Lord, the gifts we bring You on the feast of him by whose patronage we trust to be set free; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Receive, O Lord, the gifts which we offer to You on this the feast day of him in whose' patronage we put our trust of deliverance: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 688",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0124|S. Timothei Ep. et Mart.",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 688",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0206|SS. Vedasti et Amandi Epp. et Confessorum",
+   "se",
+   1
+  ],
+  "old": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Let Your saints, O Lord, we pray, everywhere make us glad; so that while we remember their merits we may experience their help: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 963",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0206|SS. Vedasti et Amandi Epp. et Confessorum",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 963",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0301|S. Albini Ep. et Conf.",
+   "pc",
+   1
+  ],
+  "old": "Grant, we beseech You, almighty God, that we who give thanks for the gifts we have received may, at the intercession of blessed Albinus, Your Confessor and Bishop, obtain still greater benefits; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we beseech You, almighty God, that giving thanks for Your gifts received, we may, through the prayers of blessed Albinus, Your confessor and bishop, welcome gifts still greater: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 863",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0301|S. Albini Ep. et Conf.",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 863",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0519|S. Pudentianæ Virg.",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0519|S. Pudentianæ Virg.",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0728|SS. Nazarii, Celsi et Pantaleonis MM.",
+   "pc",
+   1
+  ],
+  "old": "Grant us, we beseech You, O Lord, through the intercession of Your holy Martyrs Nazarius, Celsus and Pantaleon, that what we have taken with our lips we may receive with a pure mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we beseech You, O Lord, through the intercession of Nazarius, Celsus and Pantaleon, Your holy martyrs, that what we have touched with our lips, we may receive with a pure heart: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1062",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0728|SS. Nazarii, Celsi et Pantaleonis MM.",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1062",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0801|SS. Machabæorum MM.",
+   "se",
+   1
+  ],
+  "old": "May the votive mysteries, to be handled with devout mind in honour of the constancy of Your holy Martyrs, sanctify us, O Lord, and through them may our protection and our joy increase; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "May these offered mysteries which we celebrate with gladness of heart in memory of Your steadfast martyrs, sanctify us, O Lord; and through them may both our safety and our joy be increased: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1069",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0801|SS. Machabæorum MM.",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1069",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0806|SS. Xysti II Papæ, Felicissimi et Agapiti MM.",
+   "pc",
+   1
+  ],
+  "old": "Grant us, we beseech You, O Lord, through the intercession of Your holy Martyrs Sixtus, Felicissimus and Agapitus, that what we have taken with our lips we may receive with a pure mind; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Grant, we beseech You, O Lord, through the intercession of Xystus, Felicissimus and Agapitus, Your holy martyrs, that what we have touched with our lips, we may receive with a pure heart: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1084",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0806|SS. Xysti II Papæ, Felicissimi et Agapiti MM.",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1084",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0808|SS. Cyriaci, Largi et Smaragdi MM.",
+   "se",
+   1
+  ],
+  "old": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Let Your saints, O Lord, everywhere make us glad; that while we remember their merits we may experience their help: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1171",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0808|SS. Cyriaci, Largi et Smaragdi MM.",
+   "en_src",
+   "se"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1171",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0818|S. Agapiti Mart.",
+   "pc",
+   1
+  ],
+  "old": "You have filled Your household, O Lord, with sacred gifts; ever refresh us, we beseech You, by the intercession of her whose feast we celebrate; through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "You have fed Your family with sacred gifts, O Lord; refresh us always, we pray You, by the intercession of her whose feast we keep: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/memoriae.js",
+  "path": [
+   "0818|S. Agapiti Mart.",
+   "en_src",
+   "pc"
+  ],
+  "old": null,
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1054",
+  "why": "label: St Dominic Missal 1959",
+  "op": "add"
+ },
+ {
+  "file": "data/addiv.js",
+  "path": [
+   "sets",
+   "defPM",
+   "or",
+   "en"
+  ],
+  "old": "O God, You have commanded us to honor our father and mother; in Your loving kindness have mercy on the souls of our parents; forgive them their sins, and bring us to see them in the joy of eternal light",
+  "new": "O God, You have commanded us to honor our father and mother; in Your loving kindness have mercy on the souls of our parents; forgive them their sins, and bring us to see them in the joy of eternal light: through our Lord Jesus Christ, Your Son",
+  "src": "St Dominic Missal 1959, pdf p. 1332",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
+ },
+ {
+  "file": "data/addiv.js",
+  "path": [
+   "sets",
+   "defPM",
+   "or",
+   "ec"
+  ],
+  "old": "Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.",
+  "new": "Through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.",
+  "src": "St Dominic Missal 1959, pdf p. 1332",
+  "why": "label: St Dominic Missal 1959"
+ },
+ {
+  "file": "data/addiv.js",
+  "path": [
+   "sets",
+   "defPM",
+   "or",
+   "s"
+  ],
+  "old": "ai",
+  "new": "dm",
+  "src": "St Dominic Missal 1959, pdf p. 1332",
+  "why": "label: St Dominic Missal 1959"
+ },
+ {
+  "file": "data/addiv.js",
+  "path": [
+   "sets",
+   "defFr",
+   "pc",
+   "en"
+  ],
+  "old": "Grant, we beseech You, almighty and merciful God, that the souls of our brethren, sisters, relatives and benefactors, for whom we offer up to Your majesty this sacrifice of praise, may, by virtue of this sacrament, be cleansed from all sin, and by Your mercy receive the happiness of eternal light",
+  "new": "Grant, we beseech You, almighty and merciful God, that the souls of our brethren, sisters, relatives and benefactors, for whom we offer up to Your majesty this sacrifice of praise, may, by virtue of this sacrament, be cleansed from all sin, and by Your mercy receive the happiness of eternal light: through our Lord Jesus Christ, Your Son",
+  "src": "St Dominic Missal 1959, pdf p. 1328",
+  "why": "1959 English verbatim (Latin printed beside it = this prayer's Latin, word for word); conclusion written out in the site's form"
  }
 ]

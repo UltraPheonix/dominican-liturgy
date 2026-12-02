@@ -9,7 +9,7 @@ for i in map(int, sys.argv[2:]):
     for p, g, lab in pairs[i]['erows'][:22]: byp.setdefault(p, []).extend(g)
     for p, gs in byp.items():
         pg = doc[p]; x0 = min(g[0] for g in gs) - 4; x1 = max(max(g[2] for g in gs) + 4, x0 + 300)
-        r = fitz.Rect(x0, min(g[1] for g in gs) - 2, x1, max(g[3] for g in gs) + 42) & pg.rect
+        r = fitz.Rect(x0, min(g[1] for g in gs) - 2, x1, max(g[3] for g in gs) + float(__import__("os").environ.get("EXTRA", "42"))) & pg.rect
         pm = pg.get_pixmap(dpi=120, clip=r); fn = f'/tmp/E1/_c{len(ims)}.png'; pm.save(fn); ims.append((f'pair {i} pdf p.{p+1}', Image.open(fn).copy()))
         if p == max(byp) and max(g[3] for g in gs) > pg.rect.height * 0.42 and len(byp) == 1:
             nx = doc[p + 1]; r2 = fitz.Rect(x0 - 30, 20, x1 + 30, 80) & nx.rect
