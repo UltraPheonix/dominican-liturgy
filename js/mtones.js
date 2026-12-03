@@ -522,7 +522,8 @@
     for (i = A1 + 1; i < L; i++) n[i] = MI;
     i = A1 - 1;
     while (i >= 0 && s[i].a) i--;
-    for (; i >= 0 && !s[i].a; i--) n[i] = RE;
+    // English: at most the two unstressed syllables just before (its little words would make a long fall: "of you that hath an")
+    for (var re = 0; i >= 0 && !s[i].a && (!EN || re < 2); i--, re++) n[i] = RE;
     return out(s, n);
   }
   // the accent before the last one, or an adventitious one two syllables back (one, at the start)
@@ -546,10 +547,16 @@
   }
   // QUESTION (p. 418, 5°): from the interrogative word on MI, the last syllable FA; a final monosyllable or Hebrew MI-FA
   var QW = /^(quis|quid|cur|quómodo|quomodo|quáre|quare|númquid|numquid|nonne|nónne|ubi|úbi|unde|únde|quando|quándo|quantum|quántum|quot|quare|utquid|ut quid|quem|quam|quæ|quo|qua|cujus|cuius|cui|quibus|qualis|quális|quómodo|an|quóusque|quousque|quámdiu|quamdiu|úsquequo|usquequo)$/i;
+  var QW_WH = /^(who|whom|whose|what|which|why|how|where|whence|whither|when|wherefore)$/;
   var QW_EN = /^(who|whom|whose|what|which|why|how|where|whence|whither|when|wherefore|is|are|art|was|were|dost|doth|did|do|does|hast|hath|have|has|shall|shalt|will|wilt|can|canst|may|should|would|wouldst|must|am|knowest|know|seest|see|believest|lovest)$/;
   function questE(t) {
     var s = syls(t), n = fill(s, FA), L = s.length - 1, st = 0, ws = t.split(' ');
-    for (var k = 0; k < ws.length; k++) if ((EN ? QW_EN : QW).test(bare(ws[k]).toLowerCase())) { st = k; break; }
+    for (var k = 0; k < ws.length; k++) {
+      var wk = bare(ws[k]).toLowerCase();
+      // English: a question word (who, what, why…) anywhere; a verb that asks (is, hast, doth…) only at the head of the
+      // question, after a name or a vocative at most ("Lord, is it I?"), not inside it ("because I have found")
+      if (EN ? (QW_WH.test(wk) || (QW_EN.test(wk) && k <= 3)) : QW.test(wk)) { st = k; break; }
+    }
     for (var i = 0; i <= L; i++) if (s[i].w >= st) n[i] = MI;
     n[L] = s[L].a && (s[L].mono || s[L].heb) ? MI + FA : FA;
     return out(s, n);

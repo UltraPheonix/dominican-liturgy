@@ -276,4 +276,19 @@
     s.setAttribute('data-cf-beacon', '{"token": "526dd2ddf79f492ab8d98e1598f6d9ed"}');
     document.head.appendChild(s);
   })();
+
+  // a new version of the site has been installed (sw.js): offer to reload, once (speed: pages come from the cache, 3 Dec 2026)
+  (function () {
+    if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
+    var had = !!navigator.serviceWorker.controller, shown = false;
+    window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (!had || shown) return; shown = true;
+      var t = document.createElement('div'); t.className = 'sw-toast hide-print'; t.setAttribute('role', 'status');
+      t.innerHTML = 'The site has been updated. <button type="button">Reload</button>';
+      t.querySelector('button').addEventListener('click', function () { location.reload(); });
+      document.body.appendChild(t);
+      setTimeout(function () { t.classList.add('on'); }, 30);
+    });
+  })();
 })();

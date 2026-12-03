@@ -596,3 +596,9 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   .lb-types { max-height: 128px; overflow: auto; }
   .lb-c-src { display: none; }
 }
+/* ===== a new version installed (js/ui.js) */
+.sw-toast { position: fixed; left: 50%; bottom: 84px; transform: translate(-50%, 20px); opacity: 0; transition: opacity .25s, transform .25s; z-index: 200;
+  background: var(--card, var(--paper)); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 8px 10px 8px 16px; box-shadow: 0 6px 24px rgba(0,0,0,.15); font-size: 15px; }
+.sw-toast.on { opacity: 1; transform: translate(-50%, 0); }
+.sw-toast button { margin-left: 8px; border: 1px solid var(--rubric); color: var(--rubric); background: none; border-radius: 999px; padding: 4px 12px; font: inherit; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .sw-toast { transition: none; } }

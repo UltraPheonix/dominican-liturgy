@@ -60,6 +60,19 @@
     var words = String(text).trim().split(/\s+/).filter(function (w) { return /[A-Za-z]/.test(w); }), out = [];
     words.forEach(function (w, wi) {
       var k = key(w), L = look(k), parts = L.parts.length > 1 ? split(w, L.parts) : [w];
+      // a hyphened word (seventy-two, Bar-jona, long-lived): each half by itself, the stress on the last half's
+      var hy = /^[^-]*[A-Za-z][^-]*(-[^-]*[A-Za-z][^-]*)+$/.test(w);
+      if (hy) {
+        var halves = w.split('-'), ps = [], accH = 0, secH = -1;
+        halves.forEach(function (h, hi) {
+          var kh = key(h), Lh = look(kh), ph = Lh.parts.length > 1 ? split(h, Lh.parts) : [h];
+          if (hi < halves.length - 1) ph[ph.length - 1] += '-';
+          if (hi === halves.length - 1) accH = ps.length + Math.min(Lh.a, ph.length - 1);
+          else if (ph.length) secH = ps.length + Math.min(Lh.a, ph.length - 1);
+          ps = ps.concat(ph);
+        });
+        parts = ps; L = {parts: ps, a: accH, sec: accH - secH >= 2 ? secH : -1};
+      }
       var n = parts.length, acc = n === 1 ? (UNSTR.test(k) ? -1 : 0) : Math.min(L.a, n - 1), sec = n > 1 ? L.sec : -1;
       parts.forEach(function (p, i) {
         out.push({t: p, w: wi, a: i === acc, mono: n === 1, heb: false, h3: false, first: i === 0, last: i === n - 1,

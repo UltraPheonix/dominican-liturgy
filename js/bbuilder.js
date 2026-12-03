@@ -178,7 +178,13 @@
   }
 
   // the day line, the Masses, the rites, the booklets, then the preview
+  // the day's files (Holy Week, the ashes, the readings) come first when the day needs them (js/app.js needFor)
   function refresh(keepX) {
+    refresh0(keepX);
+    var need = A.needFor ? A.needFor(st.key, P.d) : [];
+    if (need.length) A.ensureData(st.key, P.d).then(function () { refresh0(true); });
+  }
+  function refresh0(keepX) {
     var d = P.dWanted || st.date || P.d;   // the day chosen (a Mass picked that is not said on it is printed for its own day)
     P.d = d; ui.date.value = iso(d);
     // Holy Week's rite: 1959 only where the Holy Week page has it chosen (or the address asks for it)
@@ -302,5 +308,5 @@
     P.d = d; P.dWanted = d;
     if (P.k) { setMass(d, P.k, P.vot); refresh(true); } else pickDay(d);
   }
-  window.OPBuilder = {start: start};
+  window.OPBuilder = {start: start, refresh: function (k) { if (A) refresh0(k); }};
 })();

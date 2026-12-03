@@ -170,6 +170,61 @@
 
   var HWP = document.body && document.body.getAttribute('data-page') === 'hw';
   var BOOKP = document.body && document.body.getAttribute('data-page') === 'book';
+
+  // ---------------------------------------------------------------- data loaded only when a day needs it (speed, 3 Dec 2026)
+  // The readings of the 1933 Missal come in shards (data/r33/*.js, tools/speed/shard_readings.py); the Holy Week texts and
+  // the rite of the ashes only for their days. A page that loads a whole file (the Holy Week page) is left as it is.
+  var LOADED = {}, LOADING = {};
+  function loadScript(src) {
+    if (LOADED[src]) return Promise.resolve();
+    if (!LOADING[src]) LOADING[src] = new Promise(function (ok) {
+      var s = document.createElement('script'); s.src = src;
+      s.onload = s.onerror = function () { LOADED[src] = 1; ok(); };
+      document.head.appendChild(s);
+    });
+    return LOADING[src];
+  }
+  function r33Shard(k) {
+    var m = /^S(\d\d)/.exec(k);
+    if (m) return 's' + m[1];
+    if (/^C/.test(k)) return 'c';
+    if (/^(Adv|Nat|Dec|Jan|Epi)/.test(k)) return 'adv';
+    if (/^(7a|6a|5a|Quad[1-5]|Quadp)/.test(k)) return 'lent';
+    if (/^Quad6/.test(k)) return 'hw';
+    if (/^(Pasc|Asc|Litaniis)/.test(k)) return 'pasc';
+    if (/^(Pent|Emb|CorpusChristi|SCJ|ChristusRex|Dedicatio)/.test(k)) return 'pent';
+    return 'x';
+  }
+  var R33SPLIT = !window.READINGS33 && typeof Proxy === 'function';
+  if (R33SPLIT) {
+    // a reading asked for before its shard is here starts the shard, and the page is drawn again when it comes
+    window.READINGS33 = new Proxy({}, {get: function (t, k) {
+      if (typeof k === 'string' && !(k in t) && !LOADED['data/r33/' + r33Shard(k) + '.js']) loadScript('data/r33/' + r33Shard(k) + '.js').then(dataCame);
+      return t[k];
+    }});
+  }
+  var dataTimer = null;
+  function dataCame() {
+    clearTimeout(dataTimer);
+    dataTimer = setTimeout(function () {
+      if (!BOOKP && document.getElementById('mass') && state.key) { var y = window.scrollY; drawMass(); window.scrollTo(0, y); }
+      if (window.OPBuilder && OPBuilder.refresh) try { OPBuilder.refresh(true); } catch (e) {}
+    }, 30);
+  }
+  // the files a day needs that are not here yet
+  function needFor(key, d) {
+    var out = [];
+    if (R33SPLIT) {
+      var ks = [key];
+      try { var r = massesOf(d || state.date); ks.push(r.win); (r.alts || []).forEach(function (a) { ks.push(a.key); }); } catch (e) {}
+      if (d || state.date) { var dd = d || state.date; ks.push('S' + String(dd.getMonth() + 1).padStart(2, '0')); }
+      ks.forEach(function (k) { if (k) { var f = 'data/r33/' + r33Shard(k) + '.js'; if (!LOADED[f] && out.indexOf(f) < 0) out.push(f); } });
+    }
+    if (key === '5aw' && !window.ASHES) out.push('data/ashes.js');
+    if (/^Quad6/.test(key || '') && (!window.HW_TEXT || !window.HOLYWEEK) && (BOOKP || HWP)) out.push('data/holyweek.js', 'data/holyweek_text.js');
+    return out.filter(function (f) { return !LOADED[f]; });
+  }
+  function ensureData(key, d) { var n = needFor(key, d); return n.length ? Promise.all(n.map(loadScript)) : Promise.resolve(); }
   function readHash() {
     var h = decodeURIComponent(location.hash.slice(1));
     if (!h) return null;
@@ -432,7 +487,34 @@
   }
 
   var renderQueue = Promise.resolve(), glyphSeq = 0;
+  // speed (3 Dec 2026): on the Mass and Holy Week pages a chant is drawn when it comes near the screen, not all at load
+  // (a booklet draws them all at once: it waits for them before it lays out its pages; printing the page draws the rest)
+  var lazyIO = null, lazyPend = [];
   function renderInto(container, body, header, part, o) {
+    o = o || {};
+    if (!BOOKP && !o.now && typeof IntersectionObserver === 'function') {
+      container.__pend = [body, header, part, o];
+      // a waiting chant keeps about its height, so the page has its length and only what is near the screen is drawn
+      if (!container.querySelector('svg')) container.style.minHeight = Math.min(900, 60 + Math.round((body || '').length / 9)) + 'px';
+      if (lazyPend.indexOf(container) < 0) lazyPend.push(container);
+      if (!lazyIO) lazyIO = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) flushOne(e.target); });
+      }, {rootMargin: '700px 0px'});
+      lazyIO.unobserve(container); lazyIO.observe(container);
+      return Promise.resolve();
+    }
+    return renderNow(container, body, header, part, o);
+  }
+  function flushOne(c) {
+    if (lazyIO) lazyIO.unobserve(c);
+    var i = lazyPend.indexOf(c); if (i >= 0) lazyPend.splice(i, 1);
+    var a = c.__pend; c.__pend = null;
+    if (!a || !c.isConnected) return Promise.resolve();
+    return renderNow(c, a[0], a[1], a[2], a[3]).then(function () { c.style.minHeight = ''; });
+  }
+  function flushLazy() { return Promise.all(lazyPend.slice().map(flushOne)); }
+  window.addEventListener('beforeprint', function () { flushLazy(); });
+  function renderNow(container, body, header, part, o) {
     o = o || {};
     if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);   // the Pope's name sung for N. (js/names.js; Joseph, 3 Dec 2026)
     // one layout at a time keeps the page responsive and the order stable
@@ -482,6 +564,8 @@
                   u.parentNode.replaceChild(wrap, u);
                 });
               });
+              // speed (3 Dec 2026): all the lines go in first, then all are measured, then all are framed: one layout,
+              // not one per line (each getBBox after an insertion forced a layout of the page)
               Array.prototype.forEach.call(lines, function (svg) {
                 var w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'));
                 if (w && h && !svg.getAttribute('viewBox')) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
@@ -491,9 +575,13 @@
                 // Number.MAX_SAFE_INTEGER: that invisible copy made the frame unmeasurable, so the line kept exsurge's own frame,
                 // drawn ever higher on later lines, over the line above (iPhone, 2 Dec 2026). The copy is dropped
                 Array.prototype.slice.call(svg.querySelectorAll('text')).forEach(function (t) { if (Math.abs(parseFloat(t.getAttribute('y')) || 0) > 1e6) t.parentNode.removeChild(t); });
+              });
+              var boxes = Array.prototype.map.call(lines, function (svg) { try { return svg.getBBox(); } catch (e) { return null; } });
+              Array.prototype.forEach.call(lines, function (svg, li) {
                 // fit the frame to what the line actually draws (exsurge places later lines above their frame)
                 try {
-                  var b = svg.getBBox(), vb = svg.getAttribute('viewBox').split(/\s+/).map(Number);
+                  var b = boxes[li]; if (!b) throw 0;
+                  var vb = svg.getAttribute('viewBox').split(/\s+/).map(Number);
                   // a stray element can report an absurd size: never let the frame grow beyond twice the line
                   var hh = (b.height > 0 && b.height < vb[3] * 2) ? b.height + 6 : vb[3] + 6;
                   // (the later lines of a long chant drift ever higher above their frame, so b.y itself is not bounded)
@@ -1946,6 +2034,12 @@
   }
   function drawMass() {
     if (BOOKP) return;
+    var need = state.key ? needFor(state.key, state.date) : [];
+    if (need.length) {   // the day's data first, then the page (no half-drawn Mass)
+      var mm = $('#mass'); if (mm && !mm.querySelector('.part, .loading')) mm.appendChild(el('p', {class: 'loading', text: 'Loading…'}));
+      Promise.all(need.map(loadScript)).then(drawMass);
+      return;
+    }
     var m = D.masses[state.key], main = $('#mass'), mhead = $('#mhead') || main;
     main.innerHTML = ''; if (mhead !== main) mhead.innerHTML = '';
     markBar(); ordIdUsed = false; seasonOrations(); syncKyp();
@@ -3933,6 +4027,7 @@
       document.title = clean(D.masses[state.key].title).replace(/^\d+ [A-Za-z.]+ — /, '') + (mode === 'choir' ? ' — Choir' : ' — Congregation');
       setTimeout(function () { window.print(); document.title = old; }, 150);
     };
+    var go0 = go; go = function () { flushLazy().then(go0, go0); };
     if (mode === 'congregation') buildCongregation().then(go, go); else go();
   }
   window.addEventListener('afterprint', function () { document.body.removeAttribute('data-print'); });
@@ -3946,6 +4041,8 @@
 
   // the day as the head of the Mass page shows it, for the Today page (js/today.js): the Mass of the day, its titles, colour and rank
   window.ProprOP.setReadEn = setReadEn;
+  window.ProprOP.flushLazy = flushLazy;
+  window.ProprOP.ensureData = ensureData; window.ProprOP.needFor = needFor;
   window.ProprOP.readEn = readEn;
   window.ProprOP.dayInfo = function (d) {
     var rr = massesOf(d), k = rr.win;
@@ -4129,7 +4226,8 @@
       if (h && D.masses[h.key]) state.key = h.key;
       onDate(bd, !!(h && D.masses[h.key]));
       if (h && D.masses[h.key]) showMass(h.key, h.over);
-      if (window.OPBook) OPBook.build(window.ProprOP);
+      // the day's data before the booklet is built (a booklet is not drawn twice)
+      ensureData(state.key, state.date).then(function () { if (window.OPBook) OPBook.build(window.ProprOP); });
       return;
     }
     if (h && D.masses[h.key]) {
