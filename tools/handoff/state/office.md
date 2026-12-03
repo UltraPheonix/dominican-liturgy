@@ -1,5 +1,39 @@
 # Office helper — state (started 2026-12-03 08:50; stopped 11:15 at Joseph's request; resumed 12:00)
 
+## RESUME HERE (session 2 stopped at Joseph's request — chunk 3 done, NOT pushed)
+- fix/h01.json = 167 saints' prayers read by eye, 02-25 → 09-30 (plus 05-08 Apparition of St Michael = the 29 Sept. prayer by
+  the rubric p. 452). Rebuilt; tools/check/office.py 1909 = 0 errors (prep_prayer 334 → 157 since the session began).
+  Browser test office_page.py: see the last report to main.
+- NEXT: task 5 from 10-02 Guardian Angels (v2 pdf ~909-919 Rosary pages already located in the OCR: Rosary prayer 'Deus, cujus
+  Unigénitus' p. 827 ff.) → 11-26; then 05-24 Auxilium Christianorum (pdf 569-573, prayer not found yet); then the Commons eye
+  check (first: 04-30 I Vespers of SS. Philip & James must take 'Beáti éritis', Common of Apostles p. 26*, per p. 432), then
+  the rest of B in OFFICE_HANDOFF §3 order. Tools: tools/b09/eyetools/orat.py, add.py, at.py (at.py = crop by
+  re-OCR line number).
+
+## FILES FOR THE BIG PUSH (everything since v314)
+- data/office1909/  (whole directory)
+- tools/b09/build.py
+- tools/b09/fix/h01.json
+- tools/handoff/state/office.md
+- tools/b09/eyetools/orat.py, add.py, at.py  (new reading tools; optional)
+(tools/b09/pending/ holds only gate_patch.py, already applied and live; nothing else pending.)
+
+## RESUME HERE (session 2, chunk 2 — after v314)
+- v314 (ed0f158) live = tasks 1-4 + h01 through 05-26. h01_next.json merged and deleted.
+- CHUNK 2 built (not pushed): fix/h01.json now 139 saints' prayers, 02-25 → 08-31, each with pdf + book page and the memoria
+  rubric ('at'). build.py: comm_ant also takes a verified memoria versicle (laud.vr / v1.vr / v2.vr) — Tiburtius 08-11
+  (p. 684) and Sabina 08-29 (p. 737) print their own ant. + V. office.py 1909: 0 errors; prep_prayer 264 → 180.
+  WAIT for main's push confirmation before the next rebuild.
+- NEXT (task 5 continued): prayers from 09-01 Philumena / Giles (v2 pdf 827), 09-02 Stephen of Hungary (828), 09-03 Bl. Guala
+  (830), then on to 11-26 (list: run the 'todo' snippet = calendar titles 02-25..11-26 without an 'oratio' in fix files).
+  Also left open: 05-08 Apparition of St Michael (p. 452 → 09-29's Office), 05-24 Auxilium Christianorum (pdf 569-573).
+- Found for the ranking engine (not implemented): St Mary Magdalene has a simple octave (memoria with own antiphons at Lauds
+  'O mundi lampas' and Vespers 'In diébus illis' on 07-23 p. 618 and 07-29 pp. 630-632); Assumption omits the Memoria of
+  St Lawrence at both Vespers and Lauds (p. 689); Invention of St Stephen's prayer has a short conclusion when followed by
+  another Memoria (p. 642), likewise the Assumption octave prayer (pp. 698, 715); 06-23 Vespers shows a ferial Vespers
+  instead of I Vespers of St John Baptist (precedence approximate); St Joachim (Sunday in the Assumption octave, p. 705) is
+  not in calendar1909.txt (movable).
+
 ## RESUME HERE (12:20 — session 2)
 - TASK 1 DONE (not pushed): gate_patch.py applied to tools/b09/build.py (+ module-level `import latdict as LD`; + head_ok():
   lesson headings/homily headings/gospel incipits are gated together with the lesson text, so 'Papa}.' / 'Grcgdrii' headings

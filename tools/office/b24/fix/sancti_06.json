@@ -62,5 +62,40 @@
   "l6": "Arétii beáto Gregório Décimo vita functo, cunctis Cardinálium suffrágiis ad Petri Cáthedram evéctus est. Magnánimi decessóris consília prosecútus, ímpigre stúduit ut Orientáles a jugo infidélium liberáret; Cárolum Sicíliæ regem cum Itálicis civitátibus amíce compósuit; Rodúlphum imperatórem Ecclésiæ Románæ ditióni ab Alpibus minitántem propulsávit; contra Saracénos, Hispániam invadéntes, celeritáte magna exércitum Cruce signatórum instrúxit; normas dedit, quibus religiósa Græcórum cum Latínis reconciliátio perficerétur, a successóribus sédulo reténtas. Hæc tanta operátus brevi quinque ménsium decúrsu, dum majóra adhuc ab eo sperábat Ecclésia, febri Romæ corréptus, anno ætátis suæ quinquagésimo primo ad Súperos piíssime evolávit. Multis in vita et post mortem miráculis cláruit. Quam ob rem statim ab éxitu cultus ecclesiásticus beáto Pontífici præstitus fuit: quem nunquam intermíssum, ex sacrórum Rítuum Congregatiónis consúlto, Leo Papa Décimus tértius confirmávit.",
   "noct3": "conf_pont_homo",
   "noct3_note": "p. 1347: Homilia in Evangelium Homo peregre proficiscens, de Communi unius Confessoris Pontificis, pag. 87*."
+ },
+ "_pending:S0609b": {
+  "_why": "Eye-read 3 Dec (p. 1327, djvu 703). NOT built: the 1924 scan lacks pp. 1328-1329 (djvu 703 ends at p. 1327, djvu 704 starts at p. 1330), i.e. the rest of lesson iv, lessons v-vi and any proper pieces there. Ask Joseph for those two pages (dlibra edition 346). The page says 'Omnia de Communi unius Virginis non Martyris praeter hic posita'. In I Vesperis et Laudibus Memoria SS. Primi et Feliciani (p. 1327) - the Ordo 1944 omits Memoriae within the Sacred Heart octave (js/mrank.js), so the engine leaves it out.",
+  "title": "BB. Diánæ, Cæcíliæ et Amátæ Vírginum Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1327-1329 (djvu 703; pp. 1328-1329 missing in the scan)",
+  "common": "virg",
+  "names": {
+   "nom": "Diána",
+   "gen": "Diánæ",
+   "dat": "Diánæ",
+   "acc": "Diánam",
+   "voc": "Diána"
+  },
+  "oratio": "Deus, qui beátam Diánam Vírginem tuam admirábili spíritus fortitúdine donásti, eíque in terénda evangélicæ perfectiónis via beátas Cæcíliam et Amátam cómites dedísti: concéde propítius ut eárum exémplo roborémur in árduis, et in advérsis protegámur auxílio. Per.",
+  "v1": {
+   "V": [
+    "Ora pro nobis beáta Diána cum Sodálibus tuis.",
+    "Ut digni efficiámur promissiónibus Christi."
+   ],
+   "magn": "Prudéntes Vírgines aptáte lámpades vestras: ecce Sponsus venit, exíte óbviam ei."
+  },
+  "v2": {
+   "V": [
+    "Ora pro nobis beáta Diána cum Sodálibus tuis.",
+    "Ut digni efficiámur promissiónibus Christi."
+   ]
+  },
+  "mat": {
+   "ante_laudes": [
+    "Ora pro nobis beáta Diána cum Sodálibus tuis.",
+    "Ut digni efficiámur promissiónibus Christi."
+   ]
+  },
+  "l4_start": "Diána, patre Andalo seu Andréolo, a quo inter pósteros nóbilis Carbonésiæ stirpis Andalórum agnómen dícitur propagátum, Bonóniæ sub inítium sæculi dé- [p. 1328 missing]"
  }
 }

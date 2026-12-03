@@ -85,13 +85,15 @@ async def pope(b):
                     if 'PapanostroLeóne' not in t: bad += 1
                     if vw == 1300 and cal == '1939':
                         os.makedirs(OUT, exist_ok=True); await w.screenshot(path='%s/pope-%s.png' % (OUT, i))
-            await pg.goto(BASE + '/processions.html#extraordinariae'); await pg.wait_for_timeout(3000)
+            await pg.goto(BASE + '/processions.html#extraordinariae'); await pg.wait_for_timeout(15000)   # 71 chants are drawn one after another
             ts = await pg.evaluate("() => [...document.querySelectorAll('.pc-gabc')].map(b => [...b.querySelectorAll('svg text')].map(x => x.textContent).join(''))")
-            t = '|'.join(x.replace('-', '').replace(' ', '') for x in ts if 'fámulumtu' in x.replace('-', '').replace(' ', ''))
+            import re as _re
+            t = '|'.join(_re.sub(r'[\s\-‐\u00ad]', '', x) for x in ts)
+            t = t[max(0, t.find('tuumLeónem') - 10):t.find('tuumLeónem') + 30] if 'tuumLeónem' in t else ''
             fill = await pg.evaluate("() => /fámulum tuum Leónem quem/.test(document.body.innerText) && /servant Leo, whom/.test(document.body.innerText)")
             print('OK ' if fill else 'BAD', vw, cal, 'processions text fill (Latin, English)')
             if not fill: bad += 1
-            print('OK ' if 'Leónem' in t.replace('­', '') or 'Leó' in t else 'BAD', vw, cal, 'processions ex_papa', repr(t[t.find('fá'):t.find('fá') + 50]))
+            print('OK ' if 'tuumLeónem' in t else 'BAD', vw, cal, 'processions ex_papa', repr(t[t.find('fá'):t.find('fá') + 50]))
             if 'Leó' not in t: bad += 1
             if errs: bad += len(errs); print('ERRORS', vw, cal, errs[:5])
             await ctx.close()
@@ -110,7 +112,7 @@ async def proc(b):
             r = await pg.evaluate("""() => { const h = document.getElementById('corpus'); if (!h) return null; let n = h.nextElementSibling, g = 0, d = 0, t = 0;
                 for (; n && !n.matches('h2.pr-ph'); n = n.nextElementSibling) { n.querySelectorAll('.pc-gabc').forEach(x => { g++; if (x.querySelector('svg')) d++; }); if (n.matches('.pr-pair')) t++; }
                 return {chants: g, drawn: d, pairs: t, toc: !!document.querySelector('a[href="#corpus"]')}; }""")
-            ok = r and r['chants'] == 7 and r['drawn'] == 7 and r['toc'] and not errs
+            ok = r and r['chants'] == 11 and r['drawn'] == 11 and r['toc'] and not errs
             print('OK ' if ok else 'BAD', vw, cal, 'processions #corpus', r, errs[:4])
             if not ok: bad += 1
             if vw == 390 and cal == '1960':
@@ -146,6 +148,23 @@ async def builder(b):
                 await ctx.close()
     return bad
 
+async def candle(b):
+    """Candlemas: 1939 the prayers at the foot; 1960 the rubric of M65 p. 382 and the prayers marked as left out after the procession."""
+    bad = 0
+    for vw, vh in ((390, 844), (1300, 900)):
+        for cal in ('1939', '1960'):
+            ctx = await ctx_for(b, vw, vh, cal); pg = await ctx.new_page(); errs = []
+            pg.on('pageerror', lambda e: errs.append('pageerror: ' + str(e)))
+            pg.on('console', lambda m: errs.append('console: ' + m.text) if m.type == 'error' and 'ERR_FAILED' not in m.text else None)
+            await pg.goto(BASE + '/index.html#S0202&d=2027-02-02&ordo=solemn'); await pg.wait_for_timeout(3500)
+            r = await pg.evaluate("""() => { const f = [...document.querySelectorAll('#mass section')].find(s => /Ad pedem altaris/.test(s.innerText));
+                return f ? {conf: /Confíteor Deo/.test(f.innerText), p382: /1965[)], p[.] 382/.test(f.innerText), end: /Here ends what is left out/.test(f.innerText)} : null; }""")
+            ok = r and r['conf'] and (r['p382'] and r['end'] if cal == '1960' else not r['p382']) and not errs
+            print('OK ' if ok else 'BAD', vw, cal, 'Candlemas foot', r, errs[:3])
+            if not ok: bad += 1
+            await ctx.close()
+    return bad
+
 async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
@@ -154,6 +173,7 @@ async def main():
         if 'pope' in WHAT: bad += await pope(b)
         if 'proc' in WHAT: bad += await proc(b)
         if 'builder' in WHAT: bad += await builder(b)
+        if 'candle' in WHAT: bad += await candle(b)
         await b.close()
     print('problems:', bad)
 asyncio.run(main())

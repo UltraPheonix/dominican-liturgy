@@ -1718,7 +1718,8 @@
     hw('start'); if (ASH) ASH.forEach(function (s) { q.push({t: 'hwtext', s: s, n: 'ash'}); }); else ch('pr'); hw('afterPr');
     if (O === 'low' && !m.prophecies) od('chalice');
     // 1960 calendar: after the blessing of the ashes, no Confession at the foot of the altar (Missale O.P. 1965, p. 41; data/ashes.js foot60)
-    if (!m.prophecies && !(HW && HW.noFoot)) { if (O && ASH && cal60() && ASHES.foot60) q.push({t: 'ordo', k: 'foot', ash60: 1}); else od('foot'); }
+    // and Candlemas after the blessing and procession of candles (p. 382): ash60 'c', both forms on the page (data/ashes.js)
+    if (!m.prophecies && !(HW && HW.noFoot)) { if (O && cal60() && window.ASHES && ASHES.foot60 && (ASH || state.key === 'S0202')) q.push({t: 'ordo', k: 'foot', ash60: ASH ? 1 : 'c'}); else od('foot'); }
     if (O && (parts['in'] || []).length) od('rIn');
     // a chant the Missal prints that is not yet typeset: its words, with a note (never a guessed melody)
     var pend = function (p) { if (m.pending && m.pending[p] && !(parts[p] || []).length) q.push({t: 'pending', p: p, x: m.pending[p]}); };
@@ -2177,7 +2178,7 @@
     if (k === 'dismiss') { sec = {la: R.requiem ? 'Requiescant in pace' : R.dismiss === 'ite' ? 'Ite, missa est' : 'Benedicamus Domino', en: 'Dismissal'}; lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; }
     else if (k === 'endNoGospel') { sec = O.end; var el0 = secLines(O.end); lines = el0.slice(0, el0.findIndex(function (l) { return /^At the Gospel side/.test(l.r || ''); })); }
     else { sec = O[k]; if (!sec) return null; lines = secLines(sec); }
-    if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines);   // Ash Wednesday, 1960 (M65 p. 41)
+    if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines, it.ash60);   // 1960: Ash Wednesday (M65 p. 41), Candlemas (p. 382)
     // the Communion of the faithful: none, the simple rite, or (at a Conventual Mass) the Communion of the friars
     if (k === 'communion' && window.ORDO) {
       var c0 = lines.findIndex(function (l) { return /^Communion of the faithful/.test(l.r || ''); });

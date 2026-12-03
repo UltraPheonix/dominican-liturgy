@@ -15,7 +15,7 @@ E = html.escape
 H = os.path.dirname(os.path.abspath(__file__))
 TEXT = os.path.join(H, '..', 'caer', 'text')
 # the parts on the page, in the book's order (the Mass parts, then Holy Week); files missing are skipped
-ORDER = ['p1c2a1', 'p1c2a2', 'p1c2a3', 'p1c2a4', 'p2c2a2', 'p2c2a3', 'p2c2a4', 'p2c2a5', 'p3c1a2s5', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a1', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a7']
+ORDER = ['p1c2a1', 'p1c2a2', 'p1c2a3', 'p1c2a4', 'p2c2a2', 'p2c2a3', 'p2c2a4', 'p2c2a5', 'p3c1a2s5', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a2', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a1', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a7']
 
 
 def load(name):

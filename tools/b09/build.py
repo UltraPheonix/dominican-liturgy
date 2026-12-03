@@ -1213,9 +1213,9 @@ def comm_ant(c, hour):
         # the feast's own antiphon only when read by eye (fix files); the machine reading (propers1909/offices) misfiles
         # antiphons, e.g. St Mary Magdalene's 'In diébus illis: Múlier' under St Jerome Emiliani (1909 p. 609 prints no antiphon)
         X = PFIX.get(re.sub(r'\s*\(translatum\)', '', c['title'])) or {}
-        if hour == 'Laudes': a = X.get('laud.bened') or F['laud'].get('bened'); v = F['laud'].get('vr')
-        elif c.get('_v1'): a = X.get('v1.magn') or F['v1'].get('magn'); v = F['v1'].get('vr')
-        else: a = X.get('v2.magn') or F.get('v2', {}).get('magn') or F['v1'].get('magn'); v = F.get('v2', {}).get('vr') or F['v1'].get('vr')
+        if hour == 'Laudes': a = X.get('laud.bened') or F['laud'].get('bened'); v = X.get('laud.vr') or F['laud'].get('vr')
+        elif c.get('_v1'): a = X.get('v1.magn') or F['v1'].get('magn'); v = X.get('v1.vr') or F['v1'].get('vr')
+        else: a = X.get('v2.magn') or F.get('v2', {}).get('magn') or F['v1'].get('magn'); v = X.get('v2.vr') or F.get('v2', {}).get('vr') or F['v1'].get('vr')
         if not a or not v: return None
         if not machine_ok(a): a = F['laud'].get('bened') if hour == 'Laudes' else (F['v1'].get('magn') if c.get('_v1') else (F.get('v2', {}).get('magn') or F['v1'].get('magn')))
         if not a: return None

@@ -35,3 +35,16 @@
   1924 come from the Missal 1939 and the Antiphonarium 1933.
 - The Antiphonarium 1933 (Gillet) is downloaded: /home/claude/dl/am33/am33.pdf
   (https://media.churchmusicassociation.org/dominican/antiphonarium-1933-gillet.pdf): pp. 367-370 for Epiphany I Vespers.
+
+## 3 Dec 2026, 12:37-13:03 (Joseph): the UI
+- "Feel free to really tinker with and redesign the UI; its priorities are clarity, simplicity, but able to have a bunch
+  of options." "You can change whatever you want UI-wise, just make sure it follows our principles."
+  Design v2 (shell.css, end): one way into the options per page (the chip by the date on a phone, Settings in the rail on a
+  computer); no moon or second gear (Night is in Settings); the head of a page is date bar, title, English title, parts
+  row; "chosen" is ink everywhere, red only for headings, rubrics and where you are.
+- (13:28) One big push at the end; no small pushes in between unless needed.
+- (13:30) The Salve procession after Compline is not offered in the Mass booklets (it belongs to the Office).
+- (13:32) Booklet builder: no ticks beside the booklets; every booklet is listed with its own Print button (the name shows
+  it in the preview); the Readings booklet only at a sung Mass.
+- (13:31) 1954 Office: the Common's "Sancte N." / "Confessor Domini N." print the saint's (or Blessed's) name as printed;
+  Iste Confessor: the first form everywhere for now (the book does not say which feasts take the second, p. 75*) — noted.

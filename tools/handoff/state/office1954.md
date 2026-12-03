@@ -132,6 +132,48 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
     octave memoriae other than All Saints (St Dominic's, Rosary ...), vigil memoriae; I-Nocturn Scripture on days whose DO
     data is not a feria (6 days, e.g. 2026-11-14 BVM Saturday in DO).
 
+  * Third chunk (after main's v314 push): Commons virg_mart + virg (fix/commune_virg.json, pp. 99*-115*, eye-read; the
+    Virgin-Martyr homily and I-Noct. lessons not yet transcribed); blesseds S1116b Lucy of Narni (1924: 15 Nov.), S0723b Joan of
+    Orvieto, S0503b Emily Bicchieri, S0904b Catherine of Racconigi, S1013b Magdalen Panattieri, S1030b Benvenuta; mem: Marcellus
+    (4 Sept.) prayer. 48 days rebuilt in all. Joseph wants ONE BIG PUSH at the end: keep the file list below current.
+  * office.py 'N' error on 2027-04-25 is a static-check false positive: js/names.js fills 'Pontifici nostro N.' at runtime (v298).
+  * prep_lesson on 8 days (2026-11-14, 2027-06-12, 07-24, 08-09, 09-04, 10-07, 10-23, 10-30): the DO day there is not a feria,
+    so the Scripture of the day is missing -> read it from the 1924 Proprium de Tempore.
+
+## RESUME HERE (helper 3, wound down 3 Dec ~15:00 on Joseph's word)
+Done in this chunk (all tested: office.py --rite 1954 = only the known 04-25 'N.' false positive; test_page.py on 2026-12-23,
+2027-12-23, 8 Hours x 390x844/1300x900: 0 failures):
+- Commune unius nec Virginis nec Martyris, pp. 119*-125* (djvu 1010-1013), read by eye: fix/commune_virg.json key 'nec'
+  (whole Office incl. I-III Nocturn lessons, responsories, Hours; p. 120* misprint 'Qæsívit' kept as printed).
+- B. Margaret of Savoy (S1127b, 23 Dec., pp. 1008-1010, djvu 542-543): fix/sancti_12.json; built 2026-12-23 and 2027-12-23
+  (proper I and II Nocturn lessons, III Nocturn = Common p. 123*, Advent feria commemorated).
+- Eye-read but NOT wired (keys starting '_' are skipped by the builder):
+  * fix/sancti_01.json '_pending:S0102b' B. Stephana (2 Jan., pp. 332-333): every text read (I Noct. Romans 9 with
+    Christmastide responsories, II Noct., the 4 Lauds memoriae of 2 Jan.). To build it, build54.py needs: (a) a per-feast
+    'mem' lookup in comm_of() by engine title (texts in the entry), and conclusion() must accept 'Per Christum.' and
+    ', qui tecum vivit.'; (b) 'rr_alleluia': Terce/Sext/None short responsories in the double-Alleluia form printed p. 359
+    ('R. A b, * Allelúia, allelúia. A. V. v. Allelúia. Glória. A.'); (c) the Christmastide doxology 'Glória tibi Dómine, /
+    Qui natus es de Vírgine, / Cum Patre et Sancto Spíritu, / In sempitérna sæcula.' on every hymn of that metre to the
+    Epiphany exclusive (rubric p. 253, djvu 166 R) — also the Lauds hymn Jesu corona virginum and the ferial Prime-None
+    hymns taken from the reference day; (d) Prime ℟. Jesu Christe with ℣. 'Qui natus es de Vírgine María' to the Epiphany
+    exclusive (p. 268, djvu 173 R). Then rename the key to S0102b and build 2027-01-02.
+  * fix/sancti_06.json '_pending:S0609b' BB. Diana, Cecilia and Amata (9 Jun.): p. 1327 read (I Vespers V. and Magnificat,
+    prayer, ante Laudes / II Vespers V.); the scan LACKS pp. 1328-1329 (rest of lessons iv-vi). Question 6.
+- Not started: the Virgin-Martyr homily and I-Nocturn lessons (pp. 100*-108*, djvu 1000-1005).
+Then continue with NEXT below (Martyr Commons pp. 42*-79* with Peter of Ruffia 7 Nov., Paschaltide ...).
+Finding: DO's Prime has '℣. Exsúrge, Christe, ádjuva nos'; the 1924 Psalter p. 22 (djvu 55) prints 'V. Exsurge Domine
+adjuva nos' — a site-wide 1954 Prime difference (not changed).
+Eye-check helper added: /home/claude/b24tools/cols.sh (column crops). A whole printed page at 1000 px wide
+(crop.py DJVU 18,7,52,95 1000 / 52,7,88,95 1000) is legible and cheaper than column crops.
+
+## FILES FOR THE BIG PUSH (changed since v314; keep current — final list, 3 Dec ~15:00)
+- tools/office/b24/build54.py
+- tools/office/b24/fix/{commune_virg.json (new; now also 'nec' = Commune nec Virginis nec Martyris), sancti_01.json,
+  sancti_06.json, sancti_07.json, sancti_08.json, sancti_09.json, sancti_10.json, sancti_11.json, sancti_12.json}
+- tools/office/b24/orig/** (new originals, incl. 2026/12-23.json, 2027/12-23.json)
+- data/office/**: every day `git status --short data/office` lists (57 day files at 3 Dec ~14:30, + 2026-12-23, 2027-12-23)
+- tools/handoff/state/office1954.md
+
 ## NEXT (in order)
 1. Commons: Unius Martyris (pp. 54*-), plurimorum Martyrum (pp. 62*-75*), Virginis Martyris (p. 102*-), Virginis non
    Martyris (pp. 112*-114*), nec Virginis nec Martyris (p. 118*-123*); then their blesseds in diff54: S1107b Peter of
@@ -171,10 +213,20 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
    feasts added up to 1954 from the Missal? Is a later Breviarium S.O.P. (1930s-1952) available? It would be closer to 1954.
    Meanwhile the site keeps the present text with a note on each day that differs.
 
-5. (3 Dec) The Common of Confessors prints "R. Sancte N. Christi Confessor ... V. O sancte N. sidus aureum" and the Magnificat
+5. ANSWERED 13:31 (Joseph): (a) the name as the Common prints it ('Sancte N.' with the name) - as built; (b) Iste Confessor:
+   first form everywhere for now; the SECOND FORM (p. 75*) IS PENDING (comment in build54.py). Original question: The Common of Confessors prints "R. Sancte N. Christi Confessor ... V. O sancte N. sidus aureum" and the Magnificat
    antiphon "Confessor Domini N." (pp. 75*, 81*). For a Beatus, is it said "Beate N." or as printed with the name? (Built as
    printed, with the name.) The Common's hymn Iste Confessor has a second form when the feast is not the saint's dies natalis
    (p. 75*); the book does not say which feasts are not; the first form is used.
+
+6. BB. Diana, Cecilia and Amata (9 Jun.): the 1924 scan has no pp. 1328-1329 (djvu 703 ends at p. 1327, djvu 704 begins at
+   p. 1330), so lessons iv (from its 3rd line) to vi and anything else on those pages cannot be read. Could you download
+   those two pages from dlibra (edition 346)? The 1909 Breviary has the story, but its text and division may differ. Also:
+   p. 1327 orders a Memoria of SS. Primus and Felician at I Vespers and Lauds, but the Ordo 1944 (followed by the engine)
+   makes no Memoria within the Sacred Heart octave (which the 1924 book predates). The engine follows the Ordo: right?
+7. 2 Jan. (B. Stephana) p. 333: "RR. Horarum cum duplici Alleluia". The book prints the double-Alleluia form for Terce,
+   Sext and None (p. 359), but not for Prime's ℟. Jesu Christe (p. 294 counts Prime among these responsories). How is Prime's
+   ℟. said with Alleluia? Until you answer, Prime keeps its ℟. without Alleluia (with ℣. Qui natus es, p. 268).
 
 ## For main (not Joseph)
 - sw.js SHELL: add 'js/orank.js' (office.html now loads data/kalendar39.js, js/mrank.js, js/orank.js).

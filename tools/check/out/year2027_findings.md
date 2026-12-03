@@ -24,21 +24,7 @@
 
 ## Missing English (0)
 
-## Conclusions, punctuation, placeholders (14)
-- 1939 2027-01-02 S S0102b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-01-30 S S0130b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-02-05 F S0205    in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-04-13 T S0413b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-04-17 S S0417b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-04-27 T S0427b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-05-12 W S0512b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-07-23 F S0723b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-08-19 T S0503b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-09-04 S S0904b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-10-13 W S1013b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-11-16 T S1116b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1939 2027-12-23 T S1127b   in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
-- 1960 2027-02-05 F S0205    in:Officium: name placeholder "… Dómino, diem festum celebrántes sub honóre beátæ N..., Vírginis, de cujus"
+## Conclusions, punctuation, placeholders (0)
 
 ## Rubric line (14)
 - 1939 2027-03-21 S Quad6    no rubric line
@@ -90,37 +76,39 @@
 - 1960 2027-03-25 T Quad6h   no oration se
 - 1960 2027-03-25 T Quad6h   no oration pc
 
-## Kyriale: differs from the rules (4)
-- 1939 2027-02-06 S C79s     page Missa VIII, expected V (votive (VI; V of Our Lady); office  bvmSat)
-- 1939 2027-02-06 S C79s     page Kyrie VIII, expected Kyrie V (votive (VI; V of Our Lady))
+## Kyriale: differs from the rules (25)
+- 1939 2027-01-17 S Epi2     page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-01-30 S S0130b   page Missa VI, expected VIII (no Gloria, weekday (VIII); office Semiduplex feast)
+- 1939 2027-01-30 S S0130b   page Kyrie VI, expected Kyrie VIII (no Gloria, weekday (VIII))
 - 1939 2027-03-26 F Quad6f   page Missa , expected VIII (no Gloria, weekday (VIII); office  temporal)
+- 1939 2027-04-11 S Pasc2    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); Paschaltide, Sunday/Double and above: Kyrie IV (p. 129*); office  temporal)
+- 1939 2027-04-18 S Pasc3    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); Paschaltide, Sunday/Double and above: Kyrie IV (p. 129*); office  temporal)
+- 1939 2027-05-02 S Pasc5    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); Paschaltide, Sunday/Double and above: Kyrie IV (p. 129*); office  temporal)
+- 1939 2027-05-09 S Pasc6    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); Paschaltide, Sunday/Double and above: Kyrie IV (p. 129*); office  temporal)
+- 1939 2027-06-06 S Pent3    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-06-13 S Pent4    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-06-20 S Pent5    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-06-27 S Pent6    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-07-04 S Pent7    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-07-11 S Pent8    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-07-18 S Pent9    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-08-08 S Pent12   page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-09-05 S Pent16   page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-09-19 S Pent18   page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-09-26 S Pent19   page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-10-17 S Pent22   page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-11-07 S Epi5r    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-11-14 S Epi6r    page Missa III, expected III? (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); office  temporal)
+- 1939 2027-12-28 T S1228    page Missa I, expected VIII (no Gloria, weekday (VIII); office Totum Duplex II classis feast)
+- 1939 2027-12-28 T S1228    page Kyrie I, expected Kyrie VIII (no Gloria, weekday (VIII))
 - 1960 2027-03-26 F Quad6f   page Missa , expected VIII (no Gloria (VIII); office I classis temporal)
 
-## Kyriale: open question (Dominicae minores) (25)
-- 1939 2027-01-17 S Epi2     Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-04-11 S Pasc2    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); Paschaltide, Sunday/Double and above: Kyrie IV (p. 129*))
-- 1939 2027-04-18 S Pasc3    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); Paschaltide, Sunday/Double and above: Kyrie IV (p. 129*))
-- 1939 2027-05-02 S Pasc5    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); Paschaltide, Sunday/Double and above: Kyrie IV (p. 129*))
-- 1939 2027-05-09 S Pasc6    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II); Paschaltide, Sunday/Double and above: Kyrie IV (p. 129*))
+## Kyriale: open question (Dominicae minores) (6)
 - 1939 2027-05-30 S Pent2    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-06-06 S Pent3    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-06-13 S Pent4    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-06-20 S Pent5    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-06-27 S Pent6    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-07-04 S Pent7    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-07-11 S Pent8    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-07-18 S Pent9    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
 - 1939 2027-08-01 S Pent11   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-08-08 S Pent12   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
 - 1939 2027-08-29 S Pent15   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-09-05 S Pent16   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
 - 1939 2027-09-12 S Pent17   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-09-19 S Pent18   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-09-26 S Pent19   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-10-17 S Pent22   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
 - 1939 2027-10-24 S Pent23   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-11-07 S Epi5r    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
-- 1939 2027-11-14 S Epi6r    Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
 - 1939 2027-11-21 S Pent24   Mass II on a minor Sunday (Sunday minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II))
 
 ## Last Gospel (1939): differs (1)

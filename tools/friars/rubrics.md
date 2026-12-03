@@ -406,6 +406,23 @@ prostration after Mortem autem crucis, the kneeling at the repository).
   Benedictus et fit incensatio altaris, ut alias in Laudibus" (read on the scan, pdf 38). The Lauds themselves are not drawn on
   the Mass page (only this rubric). · c only ("si fuerit Missa conventualis")
 
+### Feasts of saints (Caer. Pars IV c.1 a.7, nn. 1605-1711; helper 7, 3 Dec)
+- **F68** S0804 (St Dominic) · pre (before Mass) · "Ubi consuevit, finita Tertia, fiat solemnis Processio per Claustrum
+  prout notatur n.° 1722. et cantentur sequentia: 1.° ℟. Mundum; 2.° ℟. Verbum; 3.° O spem miram; 4.° ad introitum Ecclesiæ
+  Antiphona O lumen, Versiculus Ora pro nobis, etc... et Oratio diei. (Cærem. et Process.)" · Caer. n. 1664, p. 492 (n. 1722,
+  p. 509) · both (Caer. only) · smc
+- **F69** S0815 (Assumption) · pre · "Finita Tertia, fiat Processio prout notatur infra n.° 1722. et seq., et cantentur
+  sequentia: 1.° ℟. Felix; 2.° ℟. Sicut cedrus; 3.° ℟. Quæ est ista; 4.° ad introitum Ecclesiæ Antiphona Ibo mihi; deinde
+  Versiculus Exaltata et Oratio diei. (Ex Miss. et Process.)" · Caer. n. 1667, p. 493 · both · smc. NB the Caer. cites the
+  Missal of its day; M39 has no such rubric (searched the text layer for "Sicut cedrus", "Finita Tertia").
+- **F70-F72** S1102, S1102_2, S1102_3 (All Souls) · rIn / rGr / offerDial (end) · "Ad Missam, inchoationes fiunt a
+  Cantoribus ut in Duplicibus. In Responsorio ℣. In memoria a duobus cantetur; Tractus Absolve a quatuor binis et binis. In
+  Offertorio Versum Hostias et preces Cantores incipiant." · Caer. n. 1688, p. 499 · both · smc
+- Not added (already drawn): n. 1647 (24 May, "Ad verba Salve, sancta Parens, Fratres in Choro utrumque genu flectunt")
+  = F08 (x 'salve', n. 775); n. 1675 (Holy Cross, the genuflexion at In nomine Jesu in the Epistle) = F16 (n. 775).
+- Not drawn: the All Souls procession (nn. 1689-1693): the book does not say at what hour it is made (Q-C4 in
+  tools/handoff/state/caer.md); the Rosary procession on Rosary Sunday (n. 1680b) is after Vespers (n. 1731).
+
 ## Other friars' rubrics found, not drawn on the Mass page
 - The Passion and Good Friday prostrations (n. 790): now drawn on holyweek.html (FH2, FH4, FH6, FH7, below).
 - Good Friday: the Sanctus particles of the Improperia (n. 779): not drawn (the 1939 page prints the Improperia).

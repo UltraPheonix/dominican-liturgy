@@ -14,6 +14,14 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   {N} = page break (shown as [p. N] in the Latin); footnotes are their own pair (#caer-<n>-n1) after their paragraph;
   printer's slips kept as printed (list below).
 
+## FILES FOR THE BIG PUSH (helper 7, final 3 Dec; Joseph wants one push at the end)
+- tools/caer/text/p2c2a3.txt (new), tools/caer/text/p4c1a1.txt (new), tools/caer/text/p3c2a2.txt (new),
+  tools/caer/text/p4c1a7.txt (changed: now whole)
+- tools/rubrics/caer.py (ORDER: p2c2a3, p4c1a1, p3c2a2 added), rubrics.html, data/rubtext.js (rebuilt)
+- data/friars.js (F63-F72), tools/friars/rubrics.md
+- tools/caer/toc.md, tools/handoff/state/caer.md
+- js/app.js NOT changed by helper 7.
+
 ## Done (on the page, local build; not pushed)
 - Pars III c.2 a.4 Sacerdos in Missa majori: nn. 1273-1307, pp. 369-379 (pdf 385-395). [batch 1]
 - Pars II c.2 a.2 Choir at the conventual Mass: nn. 683-707, pp. 195-202 (pdf 211-218). [batch 2]
@@ -58,13 +66,30 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - Pars II c.2 a.3 De cantu divini Officii et Missæ, whole: nn. 708-735, pp. 202-209 (pdf 218-225). [batch 24, helper 7; file
   p2c2a3.txt; in ORDER after p2c2a2]. Friars: F63 (rSa, n. 732 = M39 p. 44 n. 23: the Sanctus not drawn out, the elevation
   waits for its end; 1939 with M39, 1960 Caer. only). Chrome (t15.py) both widths, both calendars, fr=1/0: OK, no errors.
+- Pars IV c.1 a.1 Ab Adventu usque ad Feriam IV Cinerum, whole: nn. 1334-1374, pp. 391-403 (pdf 407-419). [batch 25, helper 7;
+  file p4c1a1.txt; in ORDER before p4c1a2; the Caput's list of its 7 Articles, p. 391, not transcribed]. Friars: F64 (Adv3w,
+  n. 1342), F65 (Adv3s, n. 1343), F66 (the hymn Benedictus es, n. 1343 "quotiescumque prædictus Hymnus cantatur": Adv3s,
+  Quad1s, EmbSatSept, the Masses that have chant 6986), F67 (Dec25_1 conventual: Lauds after the Communion; 1939 M39 p. 20 +
+  Caer. nn. 1360-1361; 1960 M65 p. 15, read on the scan). Chrome both widths/calendars, fr=1/0: OK, no errors.
+- Pars IV c.1 a.7 De Rubricis propriis ... in Festis Sanctorum, now WHOLE (§§ I-XV): nn. 1605-1711, pp. 472-506 (pdf
+  486-520); helper 7 added §§ I-II (nn. 1605-1618) and IV-XV (nn. 1627-1711) to p4c1a7.txt (§ III by helper 5). Pages pdf
+  493-520 read directly on page images rendered without OCR (/tmp/caerw/pgtmp/NNN.png, halves /tmp/caerw/hNNNa/b.png; the lock
+  queue was long); pdf 493-498 OCR'd later and cross-checked. Friars: F68 (S0804 procession after Terce, n. 1664), F69 (S0815,
+  n. 1667), F70-F72 (All Souls Mass, n. 1688). Chrome both widths/calendars, fr=1/0: OK, no errors. [batch 26]
+- Pars III c.2 a.2 De Defectibus in celebratione Missarum occurrentibus, whole: nn. 1116-1194, pp. 336-347 (pdf 352-363;
+  read on page images rendered without OCR, /tmp/caerw/pgtmp/). [batch 27, helper 7; file p3c2a2.txt; in ORDER before p3c2a3].
+  The book's italic sub-headings (De Defectu panis, ...) are their own sections (#caer-p3-c2-a2-s1a ... -s4g). No friars' lines
+  (the priest's part only). Chrome: anchors resolve, no dup ids, no errors.
 
-## Resume here (helper 7 "Mass helper", 3 Dec, from ~13:00)
-- Brief: the rest of helper 4's list. Order agreed with main (Mass first): (1) II c.2 a.3 DONE; (2) IV c.1 a.1 Advent/
-  Christmas (pdf 407-419, OCR ready); (3) IV c.1 a.7 rest (pp. 472-507; OCR missing pdf 493-520); (4) III c.2 a.2 defects
-  (pdf 352-364; OCR missing 352-362); (5) II c.1 a.2-a.5 (pdf 153-193; no OCR yet).
-- Tools: /tmp/caerw/zoom.sh PDF X Y W H (400 dpi crop, coords of /tmp/caer/pg/PDF.png) -> /tmp/caerw/zoom.png;
-  /tmp/caerw/t15.py anchors 'key|date|cal|fr|ordo|regex' ... (Chrome test). The lock queue was ~8 min at 13:10.
+## Resume here (helper 7 "Mass helper", stopped 3 Dec at Joseph's request: wind down)
+- DONE and tested (not pushed): II c.2 a.3, IV c.1 a.1, IV c.1 a.7 (whole), III c.2 a.2. See "FILES FOR THE BIG PUSH".
+- NEXT (the only part of helper 4's list left): Pars II c.1 a.2 altar furnishings (pp. 137-148, pdf 153-164), a.3 vestments
+  and colours (pp. 148-162, pdf 164-178), a.4 organ (pp. 162-167, pdf 178-183), a.5 bells (pp. 167-176, pdf 183-192). No OCR
+  and no page images yet for pdf 153-193: render them with pdftoppm (see /tmp/caerw/ocrr.sh; tesseract only under the lock) or
+  read on page images directly as helper 7 did. Possible friars' lines: a.4 §2 organ at Mass (n. 582 ff.), a.5 §3 bells
+  during Mass (nn. 616-619).
+- Tools: /tmp/caerw/zoom.sh PDF X Y W H (400 dpi crop); /tmp/caerw/t15.py anchors 'key|date|cal|fr|ordo|regex' ... (Chrome test,
+  run under flock). Open questions: Q-C4, Q-C5 (below).
 
 ## Resume here (helper 6 "Mass helper", 3 Dec, from ~11:00)
 - Tasks 1-4 DONE (task 3 = Pars I c.2 a.3-a.4, batches 22-23). Next if asked: helper 4's remaining list (Pars II c.1 a.2-a.5, II c.2 a.3, III c.2 a.2, IV c.1 a.1, a.7 rest);
@@ -156,7 +181,24 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - Helper 7 (p2c2a3): n. 711 "V. Litt. Mag. Ord. n. XI. XII. XIII.)" (no opening parenthesis; said in the English);
   n. 713 "in cup. Process." (= cap.; checked at 400 dpi; said in the English); n. 724 quotation not closed. Normalised: n. 711
   "cst" (= est), n. 713 "nou est", n. 715b "Domiuicarum", n. 718 "dc Communi"; n. 724 read at 400 dpi under heavy ink.
+- Helper 7 (p4c1a1): heading p. 391 "PAR ANNI CIRCULUM" (= per; said in the English); closing » with no opening «: nn.
+  1340, 1358, 1359, 1360 (said in the English); not closed: nn. 1369, 1369b, 1370, 1370b (1370b opens with a broken mark);
+  n. 1366 "quæ notantur *" (asterisk as printed); n. 1338 "Deus qui de Beatæ". Running head of p. 403 is "ART. II" (n. 1374
+  is still Art. I). Normalised: n. 1345 "Versicnlus", n. 1348 " ecundum" (s not printed) and "proferat Quo" (point added),
+  n. 1355 "Te Devm", n. 1367 "Nativitatis Si" (point added).
+- Helper 7 (p4c1a7): running heads "ART. V." on pp. 484, 486, 488, 490, 492, 494, 496, 498, 500, 502, 504, 506 (the
+  Article is printed "VI"); n. 1627 "(V. n.° 114\." (broken parenthesis); n. 1629b note (2) is about the Annunciation hymn
+  (as printed); n. 1644 "II. Noct, propriæ" (comma); n. 1661 and n. 1697 quotations (see the English); n. 1683b "(V. n.°
+  350,)"; n. 1670 "Die 28. Augustini" (no S.); n. 1638 not closed. Normalised: n. 1605 "S Andreæ", "Proprio.In"; n. 1607
+  "B. M per"; n. 1614 "te tia", "SS.Innocentium"; n. 1638 "Lectiones} de"; n. 1639 "Mart Lectio"; n. 1647 "B M. V.",
+  "SS Nominis"; n. 1647d "Præfatio :] Et"; n. 1667 "B M. V."; n. 1668 "propriæ In"; n. 1678 "Felix Missa"; n. 1693b
+  "Libera me·,"; n. 1694 "S Martini".
+- Helper 7 (p3c2a2): n. 1164 "cujus cappa" (= cuppa; said in the English); n. 1180 closing » with no opening «;
+  n. 1192 printed "192." (key 1192); n. 1135 printed without its main clause; n. 1175 "dessiccatæ". Normalised: n. 1175
+  "done cspecies", n. 1183 "1183.Si".
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
+- n. 1607 "(V. n.° 194.)" (OCR 195); n. 1614 "n.° 151 B." (OCR 154; 151 at 400 dpi); n. 1363 "n.° 305" (OCR 303; 305 at 400
+  dpi); n. 711 "V. Litt. Mag. Ord. n. XI. XII. XIII.)"; n. 1634d "(V. n.° 417. 419.)".
 - n. 360 note: "26 Jan. 1793" (could be 1795).
 - n. 370 "Feria IV. in Cœna Domini" (= V.; said in the English); n. 369 "Oratio. Festina", "Oratio. Præsta", n. 380 "Oratio. Omnipotens",
   n. 382b "Oratione. Deus omnium" (points kept); table p. 100 Fer. IV. "2. de Sancto Ord. N. 2. de B. M. V." (2. twice; "(sic)" in the English).
@@ -182,6 +224,11 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   them without a new anchor in js/app.js. Add one (e.g. an ordo strip before part pr), or leave these on rubrics.html only?
 - Q-C2 ANSWERED (Joseph 09:59: they show in 1960 too; kept). Was: (helper 5) The new Lent/Candlemas friars' lines (F52-F56) show in both calendars, as helper 4's F48-F51 do, citing only
   the 1869 Caeremoniale (M65 says nothing of them). Keep them for 1960, or 1939 only?
+- Q-C4 (helper 7) All Souls: the procession with stations in the cloister and cemeteries (Caer. nn. 1689-1693, pp. 500-502)
+  does not say at what hour it is made ("Hora igitur Processionis"), so it has no friars' line on the Mass page (the weekly
+  procession for the dead, F62, is after Mass by n. 1999 ff.). Draw it after the All Souls Mass, or leave it on rubrics.html?
+- Q-C5 (helper 7) 15 Aug. 2027 is the third Sunday: the page shows both the Assumption procession after Terce (F69, n. 1667)
+  and the Blessed Sacrament procession after Mass (F58, n. 1739). The book gives no rule for their meeting; both kept.
 - Q-C3 (helper 5) DONE: the duplicate F48 (Low Mass last Gospel) is now F57; nothing reads the id.
 
 ## Helper 2 log (3 Dec)

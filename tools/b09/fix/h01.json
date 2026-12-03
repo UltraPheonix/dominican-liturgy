@@ -286,5 +286,646 @@
   "S. Philíppi Néri Conf.": {
     "pages": "v2 pdf 580 (book p. 498)",
     "oratio": "Deus, qui beátum Philíppum Confessórem tuum Sanctórum tuórum glória sublimásti: concéde propítius ut cujus solemnitáte lætámur, ejus virtútum proficiámus exémplo. Per Dóminum."
+  },
+  "S. Francísci Caracciolo Conf.": {
+    "pages": "v2 pdf 597 (book p. 515)",
+    "oratio": "Deus, qui beátum Francíscum, novi Ordinis institutórem, orándi stúdio et pœniténtiæ amóre decorásti: da fámulis tuis in ejus imitatióne ita profícere, ut semper orántes et corpus in servitútem redigéntes, ad cæléstem glóriam perveníre mereántur. Per Dóminum."
+  },
+  "S. Norbérti Ep. et Conf.": {
+    "pages": "v2 pdf 599 (book p. 517)",
+    "oratio": "Deus, qui beátum Norbértum, Confessórem tuum atque Pontíficem, verbi tui præcónem exímium effecísti, et per eum Ecclésiam tuam nova prole fecundásti: præsta, quæsumus, ut ejúsdem suffragántibus méritis, quod ore simul et ópere dócuit te adjuvánte exercére valeámus. Per Dóminum."
+  },
+  "B. Joánnis Domínici Ep. et Conf. O.P.": {
+    "pages": "v2 pdf 604 (book p. 522)",
+    "oratio": "Deus largítor caritátis, qui beátum Joánnem Confessórem atque Pontíficem in conservánda Ecclésiæ unitáte instaurandáque regulári disciplína virtúte roborásti: per ipsíus intercessiónem tríbue nobis idípsum sentíre et fácere in Christo Jesu Dómino nostro: Qui tecum vivit."
+  },
+  "B. Stéphani Bandélli Conf. O.P.": {
+    "pages": "v2 pdf 608 (book p. 526)",
+    "oratio": "Deus, qui ad errántes fidéles in viam salútis revocándos beátum Stéphanum, Confessórem tuum, evangélicæ prædicatiónis exímium minístrum effecísti: ejus méritis et intercessióne concéde ut a peccátis ómnibus expedíti, sémitam mandatórum tuórum semper currámus. Per Dóminum."
+  },
+  "S. Antónii de Pádua Conf.": {
+    "pages": "v2 pdf 609 (book p. 527)",
+    "oratio": "Ecclésiam tuam Deus beáti Antónii Confessóris tui solémnitas votíva lætíficet: ut spirituálibus semper muniátur auxíliis, et gáudiis pérfrui mereátur ætérnis. Per Dóminum."
+  },
+  "SS. Basilídis, Cyríni, Nabóris et Nazárii MM.": {
+    "pages": "v2 pdf 608 (book p. 526)",
+    "oratio": "Sanctórum Mártyrum tuórum Basílidis, Cyríni, Nabóris atque Nazárii, quæsumus Dómine, natalítia nobis votíva respléndeant: et quod illis cóntulit excelléntia sempitérna, frúctibus nostræ devotiónis accréscat. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 526, printed within Bl. Stephen Bandelli).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "S. Angelæ Meríciæ Virg.": {
+    "pages": "v2 pdf 600 (book p. 518)",
+    "oratio": "Deus, qui novum per beátam Angelam sacrárum vírginum collégium in Ecclésia tua floréscere voluísti: da nobis ejus intercessióne angélicis móribus vívere; ut terrénis ómnibus abdicátis, gáudiis pérfrui mereámur ætérnis. Per Dóminum."
+  },
+  "S. Medárdi Ep. et Conf.": {
+    "pages": "v2 pdf 600 (book p. 518)",
+    "oratio": "Exáudi, quæsumus Dómine, preces nostras, quas in beáti Medárdi Confessóris tui atque Pontíficis solemnitáte deférimus: ut qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólvas peccátis. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 518, printed within St Angela Merici).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "SS. Primi et Feliciáni MM.": {
+    "pages": "v2 pdf 602 (book p. 520)",
+    "oratio": "Fac nos, quæsumus Dómine, sanctórum Mártyrum tuórum Primi et Feliciáni semper festa sectári, et eórum suffrágiis protectiónis tuæ dona sentíre. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 520, printed within BB. Diana, Cecilia and Amata).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "S. Basílii Ep. et Conf. et Eccl. Doct.": {
+    "pages": "v2 pdf 610 (book p. 528)",
+    "oratio": "Deus, qui pópulo tuo ætérnæ salútis beátum Basílium minístrum tribuísti: præsta quæsumus, ut quem doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.",
+    "note": "Proper I-nocturn lessons from Proverbs (p. 528), not placed."
+  },
+  "S. Martiális Ep. et Conf.": {
+    "pages": "v2 pdf 613 (book p. 531)",
+    "oratio": "Omnípotens sempitérne Deus, qui beátum Martiálem, Confessórem tuum atque Pontíficem, Ecclésiæ tuæ sanctæ præésse voluísti: quæsumus ut ejus suffragántibus méritis, pietátis tuæ grátiam largiáris. Per Dóminum."
+  },
+  "SS. Gervásii et Protásii MM.": {
+    "pages": "v2 pdf 615 (book p. 533)",
+    "oratio": "Deus, qui nos ánnua sanctórum Mártyrum tuórum Gervásii et Protásii solemnitáte lætíficas: concéde propítius ut quorum gaudémus méritis accendámur exémplis. Per Dóminum."
+  },
+  "SS. Marci et Marcelliáni MM.": {
+    "pages": "v2 pdf 616 (book p. 534)",
+    "oratio": "Præsta, quæsumus omnípotens Deus: ut qui sanctórum Mártyrum tuórum Marci et Marcelliáni natalítia cólimus, a cunctis malis imminéntibus eórum intercessiónibus liberémur. Per Dóminum."
+  },
+  "SS. Quirici et Julíttæ MM.": {
+    "pages": "v2 pdf 613 (book p. 531)",
+    "oratio": "Deus, qui nos concédis sanctórum Mártyrum tuórum Quírici et Julíttæ natalítia cólere; da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 531: 'In Laudibus Memoria'), printed within St Martial.",
+    "at": [
+      "laud"
+    ]
+  },
+  "B. Osánnæ Mantuánæ Virg. O.P.": {
+    "pages": "v2 pdf 614 (book p. 532)",
+    "oratio": "Exáudi nos Deus salutáris noster: ut sicut de beátæ Osánnæ Vírginis tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per Dóminum."
+  },
+  "B. Innocéntii Quinti Papæ et Conf. O.P.": {
+    "pages": "v2 pdf 616 (book p. 534)",
+    "oratio": "Deus, qui beátum Innocéntium Confessórem atque Pontíficem, sciéntiæ ac prudéntiæ donis decorátum, pacis et unitátis conciliatórem effecísti: ejus intercessióne nobis concéde cæléstia sápere, et ómnia bona concórdi stúdio sectári. Per Dóminum."
+  },
+  "Decem míllium Mártyrum": {
+    "pages": "v2 pdf 617 (book p. 535)",
+    "oratio": "Deus qui, ad imitándum Passiónis tuæ exémplum, decem míllia Mártyrum crucis patíbulum subíre fecísti: concéde propítius ut qui Passiónem eórum venerámur in terris, Passiónis tuæ remédia cónsequi mereámur in cælis. Qui vivis."
+  },
+  "Natívitas S. Joánnis Baptístæ": {
+    "pages": "v2 pdf 624 (book p. 542), Lauds of the feast; I Vespers v2 pdf 619 (p. 537)",
+    "oratio": "Deus, qui præséntem diem honorábilem nobis in beáti Joánnis Nativitáte fecísti: da pópulis tuis spirituálium grátiam gaudiórum, et ómnium fidélium mentes dírige in viam salútis ætérnæ. Per Dóminum.",
+    "note": "Lauds prayer p. 542 'Deus, qui præséntem diem', also at Terce, Sext, None, II Vespers and through the octave (p. 549); I Vespers p. 537 has its own prayer (v1.oratio).",
+    "v1.oratio": "Præsta, quæsumus omnípotens Deus: ut família tua per viam salútis incédat; et beáti Joánnis Præcursóris hortaménta sectándo, ad eum, quem prædíxit, secúra pervéniat: Dóminum nostrum Jesum Christum Fílium tuum, Qui tecum vivit."
+  },
+  "S. Leónis Secúndi Papæ et Conf.": {
+    "pages": "v2 pdf 629 (book p. 547)",
+    "oratio": "Deus, qui beátum Leónem Pontíficem, Sanctórum tuórum méritis coæquásti: concéde propítius, ut qui commemoratiónis ejus festa percólimus, vitæ quoque imitémur exémpla. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 547: 'In Laudibus Memoria'), printed within the Vigil of SS. Peter and Paul.",
+    "at": [
+      "laud"
+    ]
+  },
+  "SS. Petri et Pauli Apostolórum": {
+    "pages": "v2 pdf 636 (book p. 554)",
+    "oratio": "Deus, qui hodiérnam diem Apostolórum tuórum Petri et Pauli martyrio consecrásti: da Ecclésiæ tuæ eórum in ómnibus sequi præcéptum, per quos religiónis sumpsit exórdium. Per Dóminum.",
+    "note": "Lauds p. 554: 'Hæc Oratio dicatur etiam ad Tertiam, Sextam, Nonam et ij. Vesperas'. I Vespers p. 548 (pdf 630) has 'Præsta, quæsumus omnípotens Deus: ut nullis nos permíttas perturbatiónibus cóncuti…' (v1.oratio).",
+    "v1.oratio": "Præsta, quæsumus omnípotens Deus: ut nullis nos permíttas perturbatiónibus cóncuti, quos in Apostólicæ confessiónis petra solidásti. Per Dóminum."
+  },
+  "Commemorátio S. Pauli Apóstoli": {
+    "pages": "v2 pdf 638 (book p. 556)",
+    "oratio": "Deus, qui multitúdinem Géntium beáti Pauli Apóstoli prædicatióne docuísti: da nobis, quæsumus, ut cujus natalítia cólimus, ejus apud te patrocínia sentiámus. Per Dóminum."
+  },
+  "Visitátio B. Maríæ V.": {
+    "pages": "v2 pdf 648 (book p. 566)",
+    "oratio": "Omnípotens et miséricors Deus, majestátem tuam supplíciter exorámus: ut sicut Unigénitum tuum per Visitatiónem et salutatiónem Genitrícis ejus púero clauso in útero revelásti, ita, méritis ejúsdem Genitrícis et précibus, ipsum nos fácias reveláta fácie perpétuo contemplári: Qui tecum vivit.",
+    "note": "At I Vespers p. 566 (followed by the Memoria of the Octave day of St John Baptist)."
+  },
+  "B. Marci Mutinénsis Conf. O.P.": {
+    "pages": "v2 pdf 653 (book p. 571)",
+    "oratio": "Deus, qui per beátum Marcum, Confessórem tuum, permúltos errántes in viam justítiæ redíre fecísti: concéde ut ejus intercessióne nos quoque a vítiis absolúti ad ætérna gáudia perveníre felíciter valeámus. Per Dóminum."
+  },
+  "S. Antónii Maríæ Zaccaría Conf.": {
+    "pages": "v2 pdf 659 (book p. 577)",
+    "oratio": "Fac nos, Dómine Deus, supereminéntem Jesu Christi sciéntiam spíritu Pauli Apóstoli edíscere: qua beátus Antónius María mirabíliter erudítus, novas in Ecclésia tua Clericórum et Vírginum famílias congregávit. Per eúmdem."
+  },
+  "B. Benedícti Undécimi Papæ et Conf. O.P.": {
+    "pages": "v2 pdf 667 (book p. 585)",
+    "oratio": "Deus, qui beátum Benedíctum Pontíficem benedictiónis tuæ grátia ad cælum sublevásti: pópulum tuum, quæsumus, nova benedictióne sanctífica, et a cunctis malis imminéntibus, ejus méritis et précibus, tua virtúte defénde. Per Dóminum."
+  },
+  "S. Joánnis Gualbérti Abbátis": {
+    "pages": "v2 pdf 678 (book p. 596)",
+    "oratio": "Intercéssio nos, quæsumus Dómine, beáti Joánnis Abbátis comméndet: ut quod nostris méritis non valémus ejus patrocínio assequámur. Per Dóminum."
+  },
+  "B. Jacóbi a Varágine Ep. et Conf. O.P.": {
+    "pages": "v2 pdf 680 (book p. 598)",
+    "oratio": "Deus, qui beátum Jacóbum, Confessórem atque Pontíficem, exímium veritátis præcónem et pacis conciliatórem effecísti: ejus nobis intercessióne concéde ut pacem et veritátem diligámus, et ad te, in quo pax summa est et pura véritas, perveniámus. Per Dóminum."
+  },
+  "SS. Procéssi et Martiniáni MM.": {
+    "pages": "v2 pdf 655 (book p. 573)",
+    "oratio": "Deus, qui nos sanctórum Mártyrum tuórum Procéssi et Martiniáni confessiónibus gloriósis circúmdas et prótegis: da nobis et eórum imitatióne profícere, et intercessióne gaudére. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 573: 'In Laudibus Memoria'), printed within Bl. Mark of Modena.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Henríci Imperatóris Conf.": {
+    "pages": "v2 pdf 683 (book p. 601)",
+    "oratio": "Deus, qui hodiérna die beátum Henrícum, Confessórem tuum, e terréni cúlmine impérii ad regnum ætérnum transtulísti, te súpplices exorámus: ut sicut illum, grátiæ tuæ ubertáte prævéntum, illécebras sæculi superáre fecísti, ita nos fácias ejus imitatióne mundi hujus blandiménta vitáre, et ad te puris méntibus perveníre. Per Dóminum."
+  },
+  "Commemorátio B. Maríæ Virg. de Monte Carmélo": {
+    "pages": "v2 pdf 684 (book p. 602)",
+    "oratio": "Deus, qui beatíssimæ semper Vírginis et Genitrícis tuæ Maríæ singulári título Carméli Ordinem decorásti: concéde propítius ut cujus hódie Commemoratiónem solémni celebrámus offício, ejus muníti præsídiis ad gáudia sempitérna perveníre mereámur. Qui vivis.",
+    "note": "p. 602: 'Omnia quæ hic notata non sunt fiant ut in Festis B. Mariæ V., pag. 1*'. In both Vespers and Lauds Memoria of the octave day (simple) of SS. John O.P. et Soc."
+  },
+  "B. Ceslái Conf. O.P.": {
+    "pages": "v2 pdf 687 (book p. 605)",
+    "oratio": "Deus, qui beátum Cesláum, virgíneo morum candóre præditum et salútis animárum zelo succénsum, in divérsis natiónum pópulis óperum sanctitáte et fídei propagatióne mirábilem effecísti: præsta, quæsumus, ut ejus intercessióne simus semper in fide stábiles, et ad te, qui solus es ætérnæ salútis auctor ac largítor, misericórdiæ tuæ múnere perveníre valeámus. Per Dóminum."
+  },
+  "S. Vincéntii a Paulo Conf.": {
+    "pages": "v2 pdf 689 (book p. 607)",
+    "oratio": "Deus, qui ad evangelizándum paupéribus, et ecclesiástici órdinis decórem promovéndum, beátum Vincéntium apostólica virtúte roborásti: præsta, quæsumus, ut cujus pia mérita venerámur, virtútum quoque instruámur exémplis. Per Dóminum."
+  },
+  "S. Bonaventúræ Ep. Conf. et Eccl. Doct.": {
+    "pages": "v2 pdf 682 (book p. 600)",
+    "oratio": "Deus, qui pópulo tuo ætérnæ salútis beátum Bonaventúram minístrum tribuísti: præsta, quæsumus, ut quem doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.",
+    "note": "Proper I-nocturn lessons from Ecclesiasticus 39 (p. 600), not placed."
+  },
+  "S. Margarítæ Virg. et Mart.": {
+    "pages": "v2 pdf 691 (book p. 609)",
+    "oratio": "Indulgéntiam nobis, quæsumus Dómine, beáta Margaríta Virgo et Martyr implóret: quæ tibi grata semper éxstitit, et mérito castitátis, et tuæ professióne virtútis. Per Dóminum."
+  },
+  "S. Apollináris Ep. et Mart.": {
+    "pages": "v2 pdf 701 (book p. 619)",
+    "oratio": "Deus, qui nos beáti Apollináris Mártyris tui atque Pontíficis ánnua solemnitáte lætíficas: concéde propítius ut cujus natalítia cólimus, de ejúsdem étiam protectióne gaudeámus. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 619: 'In Laudibus Memoria'), printed within Bl. Joan of Orvieto.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Camílli de Lellis Conf.": {
+    "pages": "v2 pdf 702 (book p. 620)",
+    "oratio": "Deus, qui beátum Camíllum, ad animárum in extrémo agóne luctántium subsídium, singulári caritátis prærogatíva decorásti, ejus, quæsumus, méritis spíritum nobis tuæ dilectiónis infúnde: ut in hora éxitus nostri hostem víncere, et ad cæléstem mereámur corónam perveníre. Per Dóminum."
+  },
+  "S. Christínæ Virg. et Mart.": {
+    "pages": "v2 pdf 703 (book p. 621)",
+    "oratio": "Indulgéntiam nobis, quæsumus Dómine, beáta Christína Virgo et Martyr implóret: quæ tibi grata semper éxstitit, et mérito castitátis, et tuæ professióne virtútis. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 621: 'In Laudibus Memoria'), printed within St Camillus.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Jacóbi Apóstoli": {
+    "pages": "v2 pdf 704 (book p. 622)",
+    "oratio": "Esto Dómine plebi tuæ sanctificátor et custos: ut Apóstoli tui Jacóbi muníta præsídiis et conversatióne tibi pláceat, et secúra mente desérviat. Per Dóminum.",
+    "note": "At I Vespers p. 622; Matins, hymn, psalms etc. de Communi Apostolorum p. 26*."
+  },
+  "SS. Christóphori et Cucuphátis MM.": {
+    "pages": "v2 pdf 707 (book p. 625)",
+    "oratio": "Præsta, quæsumus omnípotens Deus: ut qui gloriósos Mártyres tuos Christóphorum et Cucuphátem fortes in sua confessióne cognóvimus, pios apud te in nostra intercessióne sentiámus. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 625: 'In Laudibus Memoria'), printed within St James.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Annæ Matris B. Maríæ Virg.": {
+    "pages": "v2 pdf 707 (book p. 625)",
+    "oratio": "Deus, qui beátam Annam, Genitrícis tuæ matrem, ad cæléstis vitæ gáudia extulísti: fac nos, quæsumus, gloriósis ejus méritis ad ætérnam pertíngere beatitúdinem, ex cujus salutári puerpério pro salúte mundi humánam natúram assúmere dignátus es: Qui vivis.",
+    "note": "Proper I-nocturn lessons from Ecclesiasticus (p. 625), not placed."
+  },
+  "B. Augustíni de Bugélla Conf. O.P.": {
+    "pages": "v2 pdf 709 (book p. 627)",
+    "oratio": "Da nobis, quæsumus Dómine Jesu, beáti Augustíni Confessóris tui méritis et imitatióne, ita carnis desidéria per pœniténtiam exstínguere, ut in tua semper grátia et cognitióne crescámus. Qui vivis."
+  },
+  "B. Antónii ab Ecclésia Conf. O.P.": {
+    "pages": "v2 pdf 710 (book p. 628)",
+    "oratio": "Deus, qui beátum Antónium, Confessórem tuum, divíno amóre inflammásti: accénde, quæsumus, eo intercedénte, in córdibus nostris ignem tuæ caritátis, ut te diligéntes in terris, gáudiis ætérnis perfruámur in cælis. Per Dóminum."
+  },
+  "SS. Nazárii, Celsi et Pantaleónis MM.": {
+    "pages": "v2 pdf 712 (book p. 630)",
+    "oratio": "Deus, qui nos concédis sanctórum Mártyrum tuórum Nazárii, Celsi et Pantaleónis natalítia cólere, da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 630: 'In Laudibus Memoria'), printed within Bl. Antony della Chiesa.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Marthæ Virg.": {
+    "pages": "v2 pdf 712 (book p. 630)",
+    "oratio": "Exáudi nos Deus salutáris noster: ut sicut de beátæ Marthæ Vírginis tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per Dóminum.",
+    "note": "Rubric p. 630: in both Vespers and Lauds Memoria of the simple Octave day of St Mary Magdalene (p. 631-632: Lauds ant. 'O mundi lampas', II Vespers ant. 'In diébus illis', prayer 'Largíre nobis')."
+  },
+  "SS. Felícis, Simplícii, Faustíni et Beatrícis MM.": {
+    "pages": "v2 pdf 713 (book p. 631)",
+    "oratio": "Præsta, quæsumus Dómine: ut sicut pópulus christiánus Mártyrum tuórum Felícis, Simplícii, Faustíni et Beatrícis temporáli solemnitáte congáudet, ita perfruátur ætérna, et quod votis célebrat comprehéndat efféctu. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 631: 'In Laudibus Memoria'), printed within St Martha.",
+    "at": [
+      "laud"
+    ]
+  },
+  "B. Mannis Conf. O.P.": {
+    "pages": "v2 pdf 714 (book p. 632)",
+    "oratio": "Deus, qui beátum Mannem, Confessórem tuum, dispositióne mirábili in viam perfectiónis traduxísti; eádem misericórdiæ grátia dírige actus nostros: ut possímus quærere quod jubes, et ássequi quod promíttis. Per Dóminum."
+  },
+  "SS. Abdon et Sennen MM.": {
+    "pages": "v2 pdf 714 (book p. 632)",
+    "oratio": "Deus, qui sanctis tuis Abdon et Sennen ad hanc glóriam veniéndi copiósum munus grátiæ contulísti, da fámulis tuis suórum véniam peccatórum: ut Sanctórum tuórum intercedéntibus méritis, ab ómnibus mereántur adversitátibus liberári. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 632, printed within Bl. Mannes).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "S. Ignátii Conf.": {
+    "pages": "v2 pdf 715 (book p. 633)",
+    "oratio": "Deus, qui ad majórem tui nóminis glóriam propagándam, novo per beátum Ignátium subsídio militántem Ecclésiam roborásti: concéde ut ejus auxílio et imitatióne certántes in terris, coronári cum ipso mereámur in cælis. Per Dóminum."
+  },
+  "S. Germáni Ep. et Conf.": {
+    "pages": "v2 pdf 716 (book p. 634)",
+    "oratio": "Exáudi, quæsumus Dómine, preces nostras, quas in beáti Germáni Confessóris tui atque Pontíficis solemnitáte deférimus: ut qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólvas peccátis. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 634, printed within St Ignatius).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "S. Petri Apóstoli ad Víncula": {
+    "pages": "v2 pdf 718 (book p. 636)",
+    "oratio": "Deus, qui beátum Petrum Apóstolum a vínculis absolútum illæsum abíre fecísti: nostrórum, quæsumus, absólve víncula peccatórum, et ómnia mala a nobis propitiátus exclúde. Per Dóminum.",
+    "note": "At I Vespers p. 636; again at Lauds p. 639 (pdf 721)."
+  },
+  "SS. Machabæórum MM.": {
+    "pages": "v2 pdf 721 (book p. 639)",
+    "oratio": "Fratérna nos Dómine Mártyrum tuórum coróna lætíficet: quæ et fídei nostræ præbeat increménta virtútum, et multíplici nos suffrágio consolétur. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 639: 'In Laudibus Memoria'), printed within St Peter's Chains.",
+    "at": [
+      "laud"
+    ]
+  },
+  "B. Joánnæ de Aza Matris S. P. N. Domínici": {
+    "pages": "v2 pdf 722 (book p. 640)",
+    "oratio": "Deus, qui beátæ Joánnæ fámulæ tuæ grátiam supérnæ vocatiónis fílii sui Domínici mirabíliter ostendísti: quæsumus ut ipsam præmonstratúmque fílium imitántes, pio utriúsque intervéntu ætérna præmia consequámur. Per Dóminum.",
+    "v1.vr": [
+      "Ora pro nobis beáta Joánna.",
+      "Ut digni efficiámur promissiónibus Christi."
+    ],
+    "al": [
+      "Ora pro nobis beáta Joánna.",
+      "Ut digni efficiámur promissiónibus Christi."
+    ],
+    "note": "V. 'Ora pro nobis beáta Joánna' in both Vespers and before Lauds (rubric p. 640). v2 vr not yet a fix key."
+  },
+  "S. Stéphani Papæ et Mart.": {
+    "pages": "v2 pdf 722 (book p. 640)",
+    "oratio": "Deus, qui nos beáti Stéphani, Mártyris tui atque Pontíficis, ánnua solemnitáte lætíficas: concéde propítius ut cujus natalítia cólimus, de ejúsdem étiam protectióne gaudeámus. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 640, printed within Bl. Joan of Aza).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "Invéntio Córporis S. Stéphani Protomártyris": {
+    "pages": "v2 pdf 724 (book p. 642)",
+    "oratio": "Da nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimícos dilígere: quia ejus córporis Inventiónem celebrámus, qui novit étiam pro persecutóribus exoráre: Dóminum nostrum Jesum Christum Fílium tuum, Qui tecum vivit.",
+    "note": "p. 642: when said as a Memoria followed by another, it ends '…qui novit étiam pro persecutóribus exoráre Christum Dóminum nostrum. R. Amen.' (not implemented). Duplex/Totum Duplex: ant. super Psalmos 'Lætábitur justus'."
+  },
+  "S. P. N. Domínici Conf.": {
+    "pages": "v2 pdf 728 (book p. 646)",
+    "oratio": "Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis. Per Dóminum.",
+    "note": "At I Vespers p. 646 after the Magnificat ant. 'Transit pauper ad regni sólium'; same prayer at the Translation (p. 494) and through the octave (pp. 654-655)."
+  },
+  "SS. Xysti Papæ, Felícis et Agapíti MM.": {
+    "pages": "v2 pdf 750 (book p. 668)",
+    "oratio": "Deus, qui nos concédis sanctórum Mártyrum tuórum Xysti, Felicíssimi et Agápiti natalítia cólere, da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 668: 'In Laudibus Memoria SS. Xysti, Felicissimi et Agapiti'), printed within the Transfiguration. NB calendar1909.txt has 'Felícis'; the Office prints 'Felicíssimi' (to check on the Calendarium page).",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Cajetáni Conf.": {
+    "pages": "v2 pdf 752 (book p. 670)",
+    "oratio": "Deus, qui beáto Cajetáno Confessóri tuo Apostólicam vivéndi formam imitári tribuísti: da nobis, ejus intercessióne et exémplo, in te semper confídere, et sola cæléstia desideráre. Per Dóminum."
+  },
+  "S. Donáti Ep. et Mart.": {
+    "pages": "v2 pdf 753 (book p. 671)",
+    "oratio": "Deus tuórum glória sacerdótum: præsta, quæsumus, ut sancti Mártyris tui et Epíscopi Donáti, cujus festa gérimus, sentiámus auxílium. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 671: 'In Laudibus Memoria'); prayer on p. 672 (pdf 754), printed within St Cajetan.",
+    "at": [
+      "laud"
+    ]
+  },
+  "B. Joánnis de Salérno Conf. O.P.": {
+    "pages": "v2 pdf 755 (book p. 673)",
+    "oratio": "Deus, qui in fídei increméntum beátum Joánnem Confessórem verbi tui præcónem exímium effecísti: ejus nobis intercessióne largíre ut quod corde crédimus ad justítiam, ore ad salútem confiteámur. Per Dóminum."
+  },
+  "S. Lauréntii Mart.": {
+    "pages": "v2 pdf 763 (book p. 681)",
+    "oratio": "Da nobis, quæsumus omnípotens Deus, vitiórum nostrórum flammas exstínguere, qui beáto Lauréntio tribuísti tormentórum suórum incéndia superáre. Per Dóminum.",
+    "note": "Lauds p. 681; again at II Vespers p. 682 (pdf 764). The Vigil's prayer 'Adésto Dómine supplicatiónibus nostris… cujus prævenímus festivitátem' is on p. 676 (pdf 758)."
+  },
+  "S. Tibúrtii Mart.": {
+    "pages": "v2 pdf 766 (book p. 684)",
+    "oratio": "Beáti Tibúrtii Mártyris tui nos Dómine fóveant continuáta præsídia: quia non désinis propítius intuéri, quos tálibus auxíliis concésseris adjuvári. Per Dóminum.",
+    "note": "Memoria at Lauds only, after the Memoria of St Lawrence (rubric p. 684, Octave day). Ant. 'Qui vult veníre post me', V. 'Magna est glória ejus in salutári tuo. R. Glóriam et magnum decórem impónes super eum.'",
+    "at": [
+      "laud"
+    ],
+    "laud.bened": "Qui vult veníre post me ábneget semetípsum, et tollat crucem suam, et sequátur me.",
+    "laud.vr": [
+      "Magna est glória ejus in salutári tuo.",
+      "Glóriam et magnum decórem impónes super eum."
+    ]
+  },
+  "S. Claræ Virg.": {
+    "pages": "v2 pdf 766 (book p. 684)",
+    "oratio": "Fámulos tuos, quæsumus Dómine, beátæ Vírginis tuæ Claræ votíva natalítia recenséntes, cæléstium gaudiórum sua fácias interventióne partícipes, et tui Unigéniti coherédes: Qui tecum vivit."
+  },
+  "S. Emýgdii Ep. et Mart.": {
+    "pages": "v2 pdf 768 (book p. 686)",
+    "oratio": "Deus, qui beátum Emýgdium, Mártyrem tuum atque Pontíficem, idolórum victória et miraculórum glória decorásti: concéde propítius ut eo interveniénte malórum spirítuum fraudes víncere, et coruscáre virtútibus mereámur. Per Dóminum."
+  },
+  "S. Eusébii Presbýteri et Conf.": {
+    "pages": "v2 pdf 769 (book p. 687)",
+    "oratio": "Deus, qui nos beáti Eusébii Confessóris tui ánnua solemnitáte lætíficas: concéde propítius ut cujus natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 687: 'In Laudibus Memoria'), printed within St Emygdius.",
+    "at": [
+      "laud"
+    ]
+  },
+  "Assúmptio B. Maríæ Virg.": {
+    "pages": "v2 pdf 771 (book p. 689)",
+    "oratio": "Deus, qui virginálem aulam beátæ Maríæ, in qua habitáres, elígere dignátus es: da, quæsumus, ut sua nos defensióne munítos, jucúndos fácias suæ interésse festivitáti. Qui vivis.",
+    "note": "At I Vespers p. 689. Rubric: in both Vespers and Lauds of the Assumption the Memoria of St Lawrence is omitted (not implemented)."
+  },
+  "S. Hyacínthi Conf. O.P.": {
+    "pages": "v2 pdf 782 (book p. 700)",
+    "oratio": "Deus, qui beátum Hyacínthum, Confessórem tuum, in divérsis natiónum pópulis óperum sanctitáte et miraculórum glória fecísti conspícuum: da nobis ut ejus in mélius reformémur exémplis, et in advérsis protegámur auxíliis. Per Dóminum.",
+    "note": "At I Vespers p. 700; the same at the octave (p. 719)."
+  },
+  "B. Æmíliæ Bicchiéri Virg. O.P.": {
+    "pages": "v2 pdf 788 (book p. 706)",
+    "oratio": "Deus, qui beátæ Æmíliæ Vírgini tuæ terréna cuncta despícere, et te solum quærere tribuísti: ejus méritis et intercessióne concéde ut spretis peritúris illécebris, te toto corde diligámus. Per Dóminum.",
+    "note": "Rubric p. 706: if kept on 17 Aug., Memoria of the Octave (not implemented)."
+  },
+  "S. Rochi Conf.": {
+    "pages": "v2 pdf 790 (book p. 708)",
+    "oratio": "Pópulum tuum, quæsumus Dómine, contínua pietáte custódi: et beáti Rochi suffragántibus méritis, ab omni fac ánimæ et córporis contagióne secúrum. Per Dóminum."
+  },
+  "S. Agapíti Mart.": {
+    "pages": "v2 pdf 792 (book p. 710)",
+    "oratio": "Lætétur Ecclésia tua Deus, beáti Agapíti Mártyris tui confísa suffrágiis: atque ejus précibus gloriósis et devóta permáneat, et secúra consístat. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 710: 'In Laudibus Memoria'), printed within St Roch.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Alphónsi Maríæ de Ligório Ep. Conf. et Eccl. Doct.": {
+    "pages": "v2 pdf 792 (book p. 710)",
+    "oratio": "Deus, qui per beátum Alphónsum Maríam Confessórem tuum atque Pontíficem animárum zelo succénsum, Ecclésiam tuam nova prole fecundásti: quæsumus ut ejus salutáribus mónitis edócti et exémplis roboráti, ad te perveníre felíciter valeámus. Per Dóminum."
+  },
+  "S. Bernárdi Abbátis et Eccl. Doct.": {
+    "pages": "v2 pdf 794 (book p. 712)",
+    "oratio": "Deus, qui pópulo tuo ætérnæ salútis beátum Bernárdum minístrum tribuísti: præsta, quæsumus, ut quem doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum."
+  },
+  "S. Joánnæ Francíscæ Frémiot de Chantal Vid.": {
+    "pages": "v2 pdf 795 (book p. 713)",
+    "oratio": "Omnípotens et miséricors Deus, qui beátam Joánnam Francíscam, tuo amóre succénsam, admirábili spíritus fortitúdine per omnes vitæ sémitas in via perfectiónis donásti, quique per illam illustráre Ecclésiam tuam nova prole voluísti: ejus méritis et précibus concéde ut qui infirmitátis nostræ cónscii de tua virtúte confídimus, cæléstis grátiæ auxílio cuncta nobis adversántia vincámus. Per Dóminum.",
+    "note": "Rubric p. 699: at the Memoria of the Assumption at Lauds on this day, V. 'Speciósa facta es et suávis. R. In delíciis tuis sancta Dei Génitrix' (not implemented)."
+  },
+  "SS. Timóthei et Symphoriáni MM.": {
+    "pages": "v2 pdf 799 (book p. 717)",
+    "oratio": "Auxílium tuum nobis Dómine, quæsumus, placátus impénde: et intercedéntibus beátis Martyribus tuis Timótheo atque Symphoriáno, déxteram super nos tuæ propitiatiónis exténde. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 717: 'In Laudibus Memoria'), on the Octave day of the Assumption.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Bartholomǽi Apóstoli": {
+    "pages": "v2 pdf 801 (book p. 719)",
+    "oratio": "Omnípotens sempitérne Deus, qui hujus diéi venerándam sanctámque lætítiam in beáti Apóstoli tui Bartholomæi festivitáte tribuísti: da Ecclésiæ tuæ, quæsumus, et amáre quod crédidit, et prædicáre quod dócuit. Per Dóminum.",
+    "note": "p. 719: kept on 24 or 25 Aug. by local custom."
+  },
+  "S. Ludovíci Gálliæ Regis Conf.": {
+    "pages": "v2 pdf 804 (book p. 722)",
+    "oratio": "Deus, qui beátum Ludovícum, Confessórem tuum, de terréno regno ad cæléstis regni glóriam transtulísti: ejus, quæsumus, méritis et intercessióne, Regis regum Jesu Christi Fílii tui fácias nos esse consórtes: Qui tecum vivit."
+  },
+  "S. Philíppi Benítii Conf.": {
+    "pages": "v2 pdf 806 (book p. 724)",
+    "oratio": "Deus, qui per beátum Philíppum, Confessórem tuum, exímium nobis humilitátis exémplum tribuísti: da fámulis tuis próspera mundi ex ejus imitatióne despícere, et cæléstia semper inquírere. Per Dóminum.",
+    "note": "p. 724: 'Die xxvi. vel xxiv. Augusti'."
+  },
+  "S. Joséphi Calasánctii Conf.": {
+    "pages": "v2 pdf 807 (book p. 725)",
+    "oratio": "Deus, qui per sanctum Joséphum Confessórem tuum, ad erudiéndam spíritu intelligéntiæ ac pietátis juventútem, novum Ecclésiæ tuæ subsídium providére dignátus es: præsta, quæsumus, nos ejus exémplo et intercessióne ita fácere et docére, ut præmia consequámur ætérna. Per Dóminum."
+  },
+  "S. Rufi Ep. et Mart.": {
+    "pages": "v2 pdf 808 (book p. 726)",
+    "oratio": "Adésto Dómine supplicatiónibus nostris: ut qui ex iniquitáte nostra reos nos esse cognóscimus, beáti Rufi Mártyris tui atque Pontíficis intercessióne liberémur. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 725, printed within St Joseph Calasanz).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "S. Augustíni Ep. Conf. et Eccl. Doct.": {
+    "pages": "v2 pdf 815 (book p. 733)",
+    "oratio": "Adésto supplicatiónibus nostris omnípotens Deus: et quibus fidúciam sperándæ pietátis indúlges, intercedénte beáto Augustíno Confessóre tuo atque Pontífice, consuétæ misericórdiæ tríbue benígnus efféctum. Per Dóminum.",
+    "note": "Lauds p. 733; the same at I Vespers p. 728 (pdf 810), II Vespers and through the octave (p. 734: 'Hæc Oratio dicatur per Octavam')."
+  },
+  "Decollátio S. Joánnis Baptístæ": {
+    "pages": "v2 pdf 819 (book p. 737)",
+    "oratio": "Sancti Joánnis Baptístæ Præcursóris et Mártyris tui, quæsumus Dómine, veneránda festívitas salutáris auxílii nobis præstet efféctum. Qui vivis.",
+    "note": "pp. 736-737."
+  },
+  "S. Sabínæ Mart.": {
+    "pages": "v2 pdf 819 (book p. 737)",
+    "oratio": "Deus, qui inter cétera poténtiæ tuæ mirácula, étiam in sexu frágili victóriam martyrii contulísti: concéde propítius ut qui beátæ Sabínæ Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 737: 'In Laudibus ad Memoriam'), with ant. 'Veni elécta mea' and V. 'Elégit eam Deus'.",
+    "at": [
+      "laud"
+    ],
+    "laud.bened": "Veni elécta mea, et ponam in te thronum meum: quia concupívit rex spéciem tuam.",
+    "laud.vr": [
+      "Elégit eam Deus, et præelégit eam.",
+      "Et habitáre eam facit in tabernáculo suo."
+    ]
+  },
+  "S. Rosæ a Lima Virg. O.P.": {
+    "pages": "v2 pdf 820 (book p. 738)",
+    "oratio": "Bonórum ómnium largítor omnípotens Deus, qui beátam Rosam, cæléstis grátiæ rore prævéntam, virginitátis et patiéntiæ decóre Indis floréscere voluísti: da nobis fámulis tuis ut in odórem suavitátis ejus curréntes, Christi bonus odor éffici mereámur: Qui tecum vivit.",
+    "note": "At I Vespers p. 738; again at Lauds p. 743 (pdf 825)."
+  },
+  "SS. Felícis et Adáucti MM.": {
+    "pages": "v2 pdf 825 (book p. 743)",
+    "oratio": "Majestátem tuam Dómine súpplices exorámus: ut sicut nos júgiter Sanctórum tuórum commemoratióne lætíficas, ita semper supplicatióne deféndas. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 743: 'In Laudibus Memoria'), printed within St Rose of Lima.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Raymúndi Nonnáti Conf.": {
+    "pages": "v2 pdf 826 (book p. 744)",
+    "oratio": "Deus, qui in liberándis fidélibus tuis ab impiórum captivitáte beátum Raymúndum Confessórem tuum mirábilem effecísti: ejus nobis intercessióne concéde ut a peccatórum vínculis absolúti, quæ tibi sunt plácita líberis méntibus exequámur. Per Dóminum."
+  },
+  "S. Philuménæ Virg. et Mart.": {
+    "pages": "v2 pdf 827 (book p. 745)",
+    "oratio": "Deus, qui inter cétera poténtiæ tuæ mirácula, étiam in sexu frágili victóriam martyrii contulísti: concéde propítius ut qui beátæ Philuménæ Vírginis et Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per Dóminum."
+  },
+  "S. Ægídii Abbátis": {
+    "pages": "v2 pdf 827 (book p. 745)",
+    "oratio": "Intercéssio nos, quæsumus Dómine, beáti Ægídii Abbátis comméndet: ut quod nostris méritis non valémus ejus patrocínio assequámur. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 745, printed within St Philomena).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "S. Stéphani Hungáriæ Regis Conf.": {
+    "pages": "v2 pdf 828 (book p. 746)",
+    "oratio": "Concéde, quæsumus, Ecclésiæ tuæ omnípotens Deus: ut beátum Stéphanum Confessórem tuum, quem regnántem in terris propagatórem hábuit, propugnatórem habére mereátur gloriósum in cælis. Per Dóminum."
+  },
+  "B. Gualæ Ep. et Conf. O.P.": {
+    "pages": "v2 pdf 830 (book p. 748)",
+    "oratio": "Deus, qui ad plebem tuam in pace et pietáte firmándam beátum Guálam, Confessórem ac Pontíficem, singulári grátia decorásti: ejus nobis intercessióne concéde ut pacis stúdia operóse sectántes, úberes pietátis fructus percipiámus. Per Dóminum."
+  },
+  "B. Catharínæ a Raconísio Virg. O.P.": {
+    "pages": "v2 pdf 836 (book p. 754)",
+    "oratio": "Spes nostra Dómine, qui beátæ Catharínæ cor teípso plenum cæléstium donórum abundántia decorásti: tantæ Vírginis intercessióne concéde ut totus nobis figátur in corde, qui totus pro nobis fixus fuit in cruce: Dóminus noster Jesus Christus Fílius tuus, Qui tecum vivit.",
+    "note": "p. 754: when said as a Memoria followed by another, a shorter conclusion is printed (not implemented)."
+  },
+  "B. Bertrándi a Garrígua Conf. O.P.": {
+    "pages": "v2 pdf 837 (book p. 755)",
+    "oratio": "Deus, qui sancto Patriárchæ Domínico beátum Bertrándum, Confessórem tuum, sócium et imitatórem exímium adjunxísti: ejus nobis pio intervéntu concéde ita ejúsdem sequi vestígia, ut assequámur et præmia. Per Dóminum.",
+    "note": "Rubric p. 755: in both Vespers and Lauds Memoria of the simple Octave day of St Rose of Lima."
+  },
+  "S. Rosæ a Vitérbio Virg.": {
+    "pages": "v2 pdf 840 (book p. 758)",
+    "oratio": "Deus, qui beátam Rosam sanctárum tuárum Vírginum collégio aggregáre dignátus es: tríbue nobis, quæsumus, ut ejus précibus et méritis a culpis ómnibus expiémur, et tuæ majestátis consórtio perfruámur ætérno. Per Dóminum."
+  },
+  "S. Marcélli Mart.": {
+    "pages": "v2 pdf 840 (book p. 758)",
+    "oratio": "Præsta, quæsumus omnípotens Deus: ut qui beáti Marcélli Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 758, printed within St Rose of Viterbo).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "Natívitas B. Maríæ Virg.": {
+    "pages": "v2 pdf 842 (book p. 760)",
+    "oratio": "Supplicatiónem servórum tuórum Deus miserátor exáudi: ut qui in Nativitáte Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem.",
+    "note": "At I Vespers p. 760; Compline as in the Feasts of the B.V.M. p. 1*. The same incipit recurs within the octave (pp. 764, 786; seen in the OCR only)."
+  },
+  "S. Gorgónii Mart.": {
+    "pages": "v2 pdf 847 (book p. 765)",
+    "oratio": "Sanctus Martyr tuus Gorgónius sua nos Dómine intercessióne lætíficet, et pia fáciat solemnitáte gaudére. Per Dóminum.",
+    "note": "p. 765: 'Memoria in Laudibus'.",
+    "at": [
+      "laud"
+    ]
+  },
+  "S. Nicolái a Tolentíno Conf.": {
+    "pages": "v2 pdf 847 (book p. 765)",
+    "oratio": "Concéde, quæsumus omnípotens Deus: ut Ecclésia tua, quæ beáti Nicolái Confessóris tui virtútum et miraculórum glória corúscat, ejus intercessióne et méritis, perpétua pace atque unitáte lætétur. Per Dóminum."
+  },
+  "SS. Proti et Hyacínthi MM.": {
+    "pages": "v2 pdf 848 (book p. 766)",
+    "oratio": "Beatórum Mártyrum tuórum Proti et Hyacínthi nos Dómine fóveat pretiósa conféssio, et pia júgiter intercéssio tueátur. Per Dóminum.",
+    "note": "p. 766: 'Memoria in Laudibus'.",
+    "at": [
+      "laud"
+    ]
+  },
+  "Exaltátio sanctæ Crucis": {
+    "pages": "v2 pdf 856 (book p. 774)",
+    "oratio": "Deus, qui nos hodiérna die Exaltatiónis sanctæ Crucis ánnua solemnitáte lætíficas: præsta, quæsumus, ut cujus mystérium in terra cognóvimus, ejus redemptiónis in cælo præmia consequámur. Per eúmdem.",
+    "note": "At I Vespers p. 774; the same incipit at Lauds (p. 782) and II Vespers (p. 784; seen in the OCR only)."
+  },
+  "Commemorátio S. P. N. Domínici Conf. in Suriáno": {
+    "pages": "v2 pdf 870 (book p. 788)",
+    "oratio": "Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis. Per Dóminum.",
+    "note": "At I Vespers p. 788, then Memoria of the Octave day of the Nativity B.V.M."
+  },
+  "S. Nicomédis Mart.": {
+    "pages": "v2 pdf 870 (book p. 788)",
+    "oratio": "Adésto Dómine pópulo tuo: ut beáti Nicomédis Mártyris tui mérita præclára suscípiens, ad impetrándam misericórdiam tuam semper ejus patrocíniis adjuvétur. Per Dóminum.",
+    "note": "Memoria at Lauds only (rubric p. 788: 'Item in Laudibus ad Memoriam … Antiphona et V. de Communi unius Martyris').",
+    "at": [
+      "laud"
+    ]
+  },
+  "B. Imeldæ Virg. O.P.": {
+    "pages": "v2 pdf 871 (book p. 789)",
+    "oratio": "Dómine Jesu Christe, qui beátam Vírginem Iméldam igníto caritátis amóre sauciátam, et immaculáta Hóstia mirabíliter reféctam, in cælum suscepísti: fac nos ejus intercessióne eódem caritátis fervóre ad sacram mensam accédere, ut appetámus dissólvi, et esse tecum mereámur: Qui vivis."
+  },
+  "S. Euphémiæ Virg. et Mart.": {
+    "pages": "v2 pdf 871 (book p. 789)",
+    "oratio": "Omnípotens sempitérne Deus, qui infírma mundi éligis, ut fórtia quæque confúndas: concéde propítius ut qui beátæ Euphémiæ Vírginis et Mártyris tuæ solémnia cólimus, ejus apud te patrocínia sentiámus. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 789, printed within Bl. Imelda).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "Impréssio Stigmatum S. Francísci": {
+    "pages": "v2 pdf 873 (book p. 791)",
+    "oratio": "Dómine Jesu Christe, qui frigescénte mundo, ad inflammánda corda nostra tui amóris igne, in carne beáti Francísci Passiónis tuæ sacra Stígmata renovásti: concéde propítius ut ejus méritis et précibus crucem júgiter ferámus, et dignos fructus pœniténtiæ faciámus. Qui vivis."
+  },
+  "S. Lambérti Ep. et Mart.": {
+    "pages": "v2 pdf 873 (book p. 791)",
+    "oratio": "Da, quæsumus omnípotens Deus: ut qui beáti Lambérti Mártyris tui atque Pontíficis solémnia cólimus, ejus apud te intercessiónibus adjuvémur. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 791, printed within the Stigmata of St Francis).",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "B. Francísci de Possádas Conf. O.P.": {
+    "pages": "v2 pdf 879 (book p. 797)",
+    "oratio": "Deus, qui beátum Francíscum Confessórem tuum, supérnæ caritátis dulcédine perfúsum, verbi tui præcónem exímium effecísti: ejus intercessióne concéde ut igne tui amóris incénsi, in tua dilectióne semper vivámus. Per Dóminum."
+  },
+  "S. Matthǽi Apóstoli et Evangelístæ": {
+    "pages": "v2 pdf 883 (book p. 801)",
+    "oratio": "Beáti Apóstoli et Evangelístæ Matthæi, Dómine, précibus adjuvémur: ut quod possibílitas nostra non óbtinet, ejus nobis intercessióne donétur. Per Dóminum.",
+    "note": "Lauds p. 801: 'Hæc Oratio dicatur etiam ad Tertiam, Sextam, Nonam et ij. Vesperas'. I Vespers p. 798 (pdf 880) has 'Da, quæsumus omnípotens Deus: ut beáti Matthæi… quam prævenímus…' (v1.oratio).",
+    "v1.oratio": "Da, quæsumus omnípotens Deus: ut beáti Matthæi, Apóstoli tui et Evangelístæ, quam prævenímus, veneránda solémnitas et devotiónem nobis áugeat, et salútem. Per Dóminum."
+  },
+  "S. Theclæ Virg. feminárum Protomártyris": {
+    "pages": "v2 pdf 884 (book p. 802)",
+    "oratio": "Deus, pro cujus nóminis glória magnum certámen passiónum beáta Thecla Virgo et Martyr tua, feminárum prima, invícta fide sustínuit: da nobis ejúsdem fídei imitatióne próspera mundi despícere, et nulla ejus advérsa formidáre. Per Dóminum."
+  },
+  "S. Thomæ de Villanova Ep. et Conf.": {
+    "pages": "v2 pdf 887 (book p. 805)",
+    "oratio": "Deus, qui beátum Thomam Pontíficem insígnis in páuperes misericórdiæ virtúte decorásti: quæsumus ut ejus intercessióne, in omnes qui te deprecántur, divítias misericórdiæ tuæ benígnus effúndas. Per Dóminum."
+  },
+  "S. Joséphi a Cupertíno Conf.": {
+    "pages": "v2 pdf 891 (book p. 809)",
+    "oratio": "Deus, qui ad unigénitum Fílium tuum exaltátum a terra ómnia tráhere disposuísti: pérfice propítius ut méritis et exémplo seráphici Confessóris tui Joséphi, supra terrénas omnes cupiditátes eleváti, ad eum perveníre mereámur: Qui tecum vivit."
+  },
+  "S. Wenceslái Mart.": {
+    "pages": "v2 pdf 891 (book p. 809)",
+    "oratio": "Deus, qui beátum Wencesláum per martyrii palmam a terréno principátu ad cæléstem glóriam transtulísti: ejus précibus nos ab omni adversitáte custódi, et ejúsdem tríbue gaudére consórtio. Per Dóminum.",
+    "note": "Memoria at I Vespers and Lauds only (rubric p. 809, printed within St Joseph of Cupertino; the page spells 'Venceslái', 'Vencesláum').",
+    "at": [
+      "v1",
+      "laud"
+    ]
+  },
+  "S. Michaélis Archángeli": {
+    "pages": "v2 pdf 895 (book p. 813)",
+    "oratio": "Deus, qui miro órdine Angelórum ministéria hominúmque dispénsas, concéde propítius: ut a quibus tibi ministrántibus in cælo semper assístitur, ab his in terra vita nostra muniátur. Per Dóminum.",
+    "note": "At I Vespers p. 813; again p. 822 (pdf 904). The Apparition (8 May, p. 452) takes all not printed there from this feast."
+  },
+  "S. Hierónymi Presbyteri, Conf. et Eccl. Doct.": {
+    "pages": "v2 pdf 906 (book p. 824)",
+    "oratio": "Deus, qui Ecclésiæ tuæ in exponéndis sacris Scriptúris beátum Hierónymum, Confessórem tuum, Doctórem máximum providére dignátus es: præsta, quæsumus, ut ejus suffragántibus méritis, quod ore simul et ópere dócuit te adjuvánte exercére valeámus. Per Dóminum.",
+    "note": "pp. 824-825."
+  },
+  "Apparítio S. Michaélis Archángeli": {
+    "pages": "v2 pdf 534 (book p. 452)",
+    "oratio": "Deus, qui miro órdine Angelórum ministéria hominúmque dispénsas, concéde propítius: ut a quibus tibi ministrántibus in cælo semper assístitur, ab his in terra vita nostra muniátur. Per Dóminum.",
+    "note": "p. 452: 'Omnia quæ hic notata non sunt fiant sicut in præcipuo festo S. Michaelis, die xxix. Septembris'; the prayer is that of 29 Sept., read on p. 813 (pdf 895)."
   }
 }

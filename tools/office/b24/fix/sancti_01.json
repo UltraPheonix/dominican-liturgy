@@ -33,5 +33,81 @@
    "gen": "Marcélli"
   },
   "oratio": "Preces pópuli tui, quæsumus Dómine, cleménter exáudi: ut beáti Marcélli Mártyris tui atque Pontíficis méritis adjuvémur, cujus passióne lætámur. Per."
+ },
+ "_pending:S0102b": {
+  "_why": "Eye-read 3 Dec (pp. 332-333, djvu 206-207) but NOT wired: needs build54.py support for (a) per-feast Lauds memoriae ('mem' below, engine titles), (b) 'RR. Horarum cum duplici Alleluia' (p. 333; printed form p. 359: 'R. A B, * Allelúia, allelúia. A. V. v. Allelúia. Glória. A.'), (c) Christmastide doxology 'Glória tibi Dómine,/Qui natus es de Vírgine,/Cum Patre et Sancto Spíritu,/In sempitérna sæcula.' on all hymns of that metre to the Epiphany exclusive (p. 253 rubric, djvu 166 R), (d) Prime R. Jesu Christe with V. 'Qui natus es de Vírgine María' to the Epiphany exclusive (p. 268, djvu 173 R). Rename the key to S0102b once done. Prime R with Alleluia: form not printed (Question).",
+  "title": "B. Stéphanæ de Quinzanis Virg. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 332-333 (djvu 206-207)",
+  "common": "virg",
+  "names": {
+   "nom": "Stéphana",
+   "gen": "Stéphanæ",
+   "dat": "Stéphanæ",
+   "acc": "Stéphanam",
+   "voc": "Stéphana"
+  },
+  "rr_alleluia": "p. 333",
+  "oratio": "Deus, qui beátam Stéphanam Vírginem tuam, Crucifíxi amóre succénsam, ejúsdem Passiónis consórtem mirabíliter effecísti: præsta, quæsumus, ut ejus intercessióne et exémplo imágini Fílii tui confórmes fíeri mereámur: Qui tecum.",
+  "head1": "De Epístola beáti Pauli Apóstoli ad Romános\n<r>Cap. 9</r>",
+  "l1": "Veritátem dico in Christo non méntior: testimónium mihi perhibénte consciéntia mea in Spíritu Sancto: quóniam tristítia mihi magna est, et contínuus dolor cordi meo. Optábam enim ego ipse anáthema esse a Christo pro frátribus meis, qui sunt cognáti mei secúndum carnem, qui sunt Israëlítæ, quorum adóptio est filiórum, et glória, et testaméntum, et legislátio, et obséquium, et promíssa: quorum patres, et ex quibus est Christus secúndum carnem, qui est super ómnia Deus benedíctus in sæcula. Amen.",
+  "r1": "R. In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. * Omnia per ipsum facta sunt: et sine ipso factum est nihil. V. Quod factum est, in ipso vita erat, et vita erat lux hóminum. — Omnia per ipsum facta sunt.",
+  "l2": "Non autem quod excíderit verbum Dei. Non enim omnes qui ex Israël sunt, ii sunt Israëlítæ: neque qui semen sunt Abrahæ, omnes fílii: sed in Isaac vocábitur tibi semen; id est, non qui fílii carnis, hi fílii Dei: sed qui fílii sunt promissiónis, æstimántur in sémine. Promissiónis enim verbum hoc est: Secúndum hoc tempus véniam: et erit Saræ fílius.",
+  "r2": "R. Benedíctus qui venit in nómine Dómini: Deus Dóminus, * Et illúxit nobis. V. Lápidem, quem reprobavérunt ædificántes, hic factus est in caput ánguli. — Et illúxit nobis.",
+  "l3": "Non solum autem illa: sed et Rebécca ex uno concúbitu habens, Isaac patris nostri. Cum enim nondum nati fuíssent, aut áliquid boni egíssent, aut mali, (ut secúndum electiónem propósitum Dei manéret) non ex opéribus, sed ex vocánte dictum est ei: Quia major sérviet minóri, sicut scriptum est: Jacob diléxi, Esau autem ódio hábui.",
+  "r3": "R. Ecce Agnus Dei, ecce qui tollit peccáta mundi: ecce de quo dicébam vobis: * Qui post me venit, ante me factus est: Cujus non sum dignus corrígiam calceaménti sólvere. V. Hoc est testimónium, quod perhíbuit Joánnes, dicens. — Qui post me venit. — Glória. — Cujus non sum dignus.",
+  "l4": "Stéphana, in óppido Urceáno agri Brixiénsis piis honestísque paréntibus orta, Deum ab ipsa infántia cognóscere ac dilígere cœpit: eíque adhuc septénnis, ut pérhibent, virginitátem et obediéntiam perpétuo vovit. Mox, quo árctius cælésti Sponso conjungerétur, emísso nunquam peccándi letáliter propósito, ejus Crucem impénse flagitávit votíque cómpotem fore, cæléstibus signis admónita est. Oblátas sibi terrénas núptias constantíssime recusávit, præcísis étiam crínibus vanitátis incitaméntis. Quíndecim annos nata, Tértii Ordinis sancti Domínici institútum ampléxa est, in quo jejúniis, vigíliis, cilíciis, et flagellatiónibus carnem prorsus subégit: omníque virtútum génere ánimum excúlta, ad religiósæ perfectiónis ápicem brevi pervénit. Ab humáni géneris hoste obscenárum rerum spécie aliquándo appetíta, córpore inter spinas revolúto, tentatóris artes elúsit.",
+  "r4": "R. Hanc amávi, et exquisívi sponsam mihi assúmere, * Et amátor factus sum formæ illíus. V. Fortitúdo et decor induméntum ejus, et ridébit in die novíssimo. — Et amátor.",
+  "l5": "Flagrantíssimo in Deum amóre succénsa, illi soli inhiábat. Ejus vero Passiónis mystériis ita afficiebátur, ut Crucifíxo confórmis fíeri veheménter optáret, quod ei pro votis cessísse perhibétur: nam quos ille pro humána Redemptióne cruciátus tulit, ipsa annórum quadragínta spátio, quálibet sexta Féria in próprio córpore expértam se fuísse testáta est: adjécta intérni dolóris pœna, qua perínde se angi affirmábat, ac si cor suum rota quadam circúmagi sentíret. Sed et sacrórum Stígmatum signa in ejus córpore impréssa plures se vidísse testáti sunt. Ab Eucharístiæ sumptióne, quæ fere illi quotidiána erat, tanta cum ánimi et córporis alacritáte proficiscebátur, ut constans opínio sit, in fortitúdine cibi illíus íntegros quadragínta dies, alteríus cibi omníno expértem, aliquándo transegísse. Exímia in páuperes caritáte, étiam próprias vestes in eórum usum erogávit. Summo in prétio et honóre ob sanctitátis famam ab éxteris étiam civitátibus hábita, et ab illis expetíta, nonnísi húmili atque obscúro in loco vívere ac mori velle profitebátur.",
+  "r5": "R. Hæc est Virgo sápiens, quam Dóminus vigilántem invénit: quæ accéptis lampádibus, sumpsit secum óleum: * Et veniénte Dómino, introívit cum eo ad núptias. V. Ista est una de número prudéntum, quæ aptávit lámpades suas. — Et veniénte Dómino.",
+  "l6": "Divínæ glóriæ propagándæ stúdio, várias ad eam confluéntes puéllas, piis ac religiósis móribus instituéndas suscépit: iísque ad arctióris vitæ propósitum excitátis, Ordinis monastérium ingéntibus curis atque moléstiis, sub invocatióne sancti Pauli, prope Soncínum diœcésis Cremonénsis óppidum, a fundaméntis eréxit, cui étiam ad plures annos sanctíssime præfuit. Dénique méritis plena, éxtasum, ráptuum, prophetíæ, cæléstium apparitiónum, et miraculórum fama conspícua, prænuntiáto sui óbitus die, obdormívit in Dómino, quarto Nonas Januárii, anno salútis millésimo quingentésimo trigésimo, ætátis suæ septuagésimo tértio. Ejus cultum Benedíctus Décimus quartus approbávit, utque ejus festum cum Offício et Missa ab univérso Prædicatórum Ordine, atque a Brixiénsi et Cremonénsi clero celebrarétur, Apostólica auctoritáte concéssit.",
+  "r6": "R. Afferéntur regi vírgines post eam, próximæ ejus afferéntur tibi * In lætítia et exsultatióne. V. Prudéntes vírgines aptáte lámpades vestras: ecce sponsus venit, exíte óbviam ei. — In lætítia. — Glória. — In lætítia.",
+  "note": "III Nocturn: Homilia Simile erit regnum caelorum decem virginibus, de Communi unius Virginis non Martyris p. 114*. I Vespers (1 Jan.): Ad Memoriam Ant. Ista est Virgo sapiens ... V. Ora pro nobis ... Oratio Deus qui beatam (p. 332). Ad Primam Preces. Vesp. a Cap. de sequenti (p. 333).",
+  "mem": {
+   "Octava S. Stephani Protomartyris": {
+    "title": "Octavæ S. Stephani Protomartyris",
+    "laud": {
+     "ant": "Intuens in cælum beátus Stéphanus vidit glóriam Dei, et ait: Ecce vídeo cælos apértos, et Fílium hóminis stantem a dextris Dei.",
+     "V": [
+      "Coróna áurea super caput ejus.",
+      "Expréssa signo sanctitátis."
+     ],
+     "oratio": "Da nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimícos dilígere: quia ejus natalítia celebrámus, qui novit étiam pro persecutóribus exoráre Christum Dóminum nostrum."
+    }
+   },
+   "Infra Octavam: S. Joannis Ap. et Ev.": {
+    "title": "S. Joannis Ap. et Evang.",
+    "laud": {
+     "ant": "Hic est discípulus ille, qui testimónium pérhibet de his, et scimus quia verum est testimónium ejus.",
+     "V": [
+      "Annuntiavérunt ópera Dei.",
+      "Et facta ejus intellexérunt."
+     ],
+     "oratio": "Ecclésiam tuam Dómine benígnus illústra: ut beáti Joánnis Apóstoli tui et Evangelístæ illumináta doctrínis, ad dona pervéniat sempitérna. Per Christum."
+    }
+   },
+   "Infra Octavam: SS. Innocentium MM.": {
+    "title": "SS. Innocentium",
+    "laud": {
+     "ant": "Heródes irátus occídit multos púeros in Béthlehem Judæ civitáte David.",
+     "V": [
+      "Mirábilis Deus.",
+      "In Sanctis suis."
+     ],
+     "oratio": "Deus cujus hodiérna die præcónium Innocéntes Mártyres, non loquéndo sed moriéndo, conféssi sunt: ómnia in nobis vitiórum mala mortífica; ut fidem tuam, quam lingua nostra lóquitur, étiam móribus vita fateátur. Per Christum."
+    }
+   },
+   "De B. Maria V.": {
+    "title": "B. Mariæ V.",
+    "laud": {
+     "ant": "Rubum, quem víderat Móyses incombústum, conservátam agnóvimus tuam laudábilem virginitátem: Dei Génitrix intercéde pro nobis.",
+     "V": [
+      "Benedíctus qui venit in nómine Dómini.",
+      "Deus Dóminus, et illúxit nobis."
+     ],
+     "oratio": "Deus, qui salútis ætérnæ, beátæ Maríæ virginitáte fecúnda, humáno géneri præmia præstitísti: tríbue, quæsumus, ut ipsam pro nobis intercédere sentiámus, per quam merúimus auctórem vitæ suscípere: Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit."
+    }
+   }
+  }
  }
 }

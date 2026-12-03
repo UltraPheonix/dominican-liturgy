@@ -237,8 +237,9 @@ SECTIONS.insert(0, {'id': 'ascensio', 'la': 'In Ascensione Domini ad Processione
 # (Antiphonarium 1933, the first stanza), Lauda Sion 4211 (Graduale 1950, Fr Innocent Smith), and the three Pange lingua
 # of the Triduum O.P. 1927 already on the site (gabc/op-pange-iii, -vi, -v; the same three tones the Processionarium
 # gives, p. 55-56), each compared with the Processionarium's page by eye. GregoBase has no Dominican score of the three
-# responsories (pp. 51-54) or of Sacris solemniis (pp. 57-59): their words are given and their notes are still to be
-# typeset from the page (tools/handoff/state/ashes_pope.md). English: AI translation (the page's note), the Pange lingua
+# responsories (pp. 51-54) or of Sacris solemniis (pp. 57-59): the responsories are read from the page (tools/proc/gabc/
+# cc_respexit, cc_accepit, cc_unus, and the first stanza of Sacris solemniis, cc_sacris: each staff on a grid of its
+# lines, 3 Dec 2026). English: AI translation (the page's note), the Pange lingua
 # as on the Holy Week page.
 SECTIONS.append({'id': 'corpus', 'la': 'In Festo SS. Corporis Christi ad Processionem', 'en': 'Corpus Christi: the procession after Terce, and the general procession', 'pages': [51, 66], 'items': [
   ('rub', 'Finíta Tértia, ad Processiónem observétur ritus et ordo quoad ómnia, prout notátur ad Processiónem in Ascensióne Dómini, pag. 46, et cantentur sequéntia Responsória, Antiph., ℣℣. et Orátio, vel étiam Hymni ejúsdem Festi infra notáti, secúndum consuetúdinem Provinciárum, vel Conventuum.',
@@ -246,15 +247,15 @@ SECTIONS.append({'id': 'corpus', 'la': 'In Festo SS. Corporis Christi ad Process
   ('rub', 'Et quando défertur SS. Sacraméntum, servétur ritus infra scriptus ut in Domínica tértia mensis.',
           'And when the Blessed Sacrament is carried, the rite written below for the third Sunday of the month is kept (Appendix, p. 320).'),
   ('h', 'Ad primam Statiónem in prima parte Claustri', 'At the first station, in the first side of the cloister'),
-  ('rub', '℟. j. toni iij.', 'Responsory 1, mode 3. Its notes (pp. 51-52) are not yet typeset on this site: the words are given.'),
+  ('gabc', 'cc_respexit', '℟.', '3'),
   ('txt', '℟. Respéxit Elías ad caput suum subcinerícium panem: qui surgens comédit et bibit. * Et ambulávit in fortitúdine cibi illíus usque ad montem Dei. ℣. Si quis manducáverit ex hoc pane, vivet in ætérnum. * Et ambulávit.',
           '℟. Elias looked, and behold at his head a hearth cake: and he arose, ate and drank. * And he walked in the strength of that food unto the mount of God. ℣. If any man eat of this bread, he shall live for ever. * And he walked.'),
   ('h', 'Ad secúndam Statiónem, in tértia parte Claustri', 'At the second station, in the third side of the cloister'),
-  ('rub', '℟. ij. toni vj.', 'Responsory 2, mode 6. Its notes (pp. 52-53) are not yet typeset on this site: the words are given.'),
+  ('gabc', 'cc_accepit', '℟.', '6'),
   ('txt', '℟. Accépit Jesus cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine. * Hoc fácite in meam commemoratiónem. ℣. Memória memor ero, et tabéscet in me ánima mea. * Hoc fácite.',
           '℟. Jesus took the chalice after He had supped, saying: This chalice is the new testament in My blood. * Do this in commemoration of Me. ℣. I will be mindful and remember, and my soul shall languish within me. * Do this.'),
   ('h', 'Ad tértiam Statiónem, in quarta parte Claustri', 'At the third station, in the fourth side of the cloister'),
-  ('rub', '℟. iij. toni j.', 'Responsory 3, mode 1. Its notes (pp. 53-54) are not yet typeset on this site: the words are given.'),
+  ('gabc', 'cc_unus', '℟.', '1'),
   ('txt', '℟. Unus panis, et unum corpus multi sumus, * Omnes qui de uno pane, et de uno cálice participámus. ℣. Parásti in dulcédine tua páuperi, Deus: qui habitáre facis unánimes in domo. * Omnes.',
           '℟. We, being many, are one bread and one body, * All we who partake of the one bread and of the one chalice. ℣. In Thy sweetness, O God, Thou hast provided for the poor: Thou who makest men of one mind to dwell in a house. * All we.'),
   ('h', 'Ad introitum Ecclésiæ', 'At the entrance of the church'),
@@ -277,7 +278,8 @@ SECTIONS.append({'id': 'corpus', 'la': 'In Festo SS. Corporis Christi ad Process
   ('gabc', 'op-pange-vi', '', '6'),
   ('rub', 'Cantus álius. Hymnus toni v. (p. 56)', 'Another melody, mode 5 (p. 56)'),
   ('gabc', 'op-pange-v', '', '5'),
-  ('rub', 'Hymnus toni vij. (pp. 57-59)', 'Hymn, mode 7. Its notes (pp. 57-59) are not yet typeset on this site: the words are given.'),
+  ('rub', 'Hymnus toni vij. (pp. 57-59)', 'Hymn, mode 7 (pp. 57-59; the first stanza in chant, the others are sung to the same melody, as the book prints them)'),
+  ('gabc', 'cc_sacris', 'Hymn.', '7'),
   ('txt', 'Sacris solémniis juncta sint gáudia, Et ex præcórdiis sonent præcónia: Recédant vétera, Nova sint ómnia, Corda, voces et ópera. Noctis recólitur Cena novíssima, Qua Christus créditur Agnum et ázyma Dedísse frátribus, Juxta legítima Priscis indúlta Pátribus. Post agnum týpicum, explétis épulis, Corpus Domínicum datum discípulis, Sic totum ómnibus, quod totum síngulis, Ejus fatémur mánibus. Dedit fragílibus córporis férculum, Dedit et trístibus sánguinis póculum, Dicens: Accípite quod trado vásculum, Omnes ex eo bíbite. Sic sacrifícium istud instítuit, Cujus offícium commítti vóluit Solis presbýteris, quibus sic cóngruit, Ut sumant, et dent céteris. Panis angélicus fit panis hóminum: Dat panis cǽlicus figúris términum: O res mirábilis! mandúcat Dóminum Pauper, servus, et húmilis. Te trina Déitas únaque póscimus: Sic nos tu vísita, sicut te cólimus: Per tuas sémitas duc nos quo téndimus, Ad lucem quam inhábitas. Amen.',
           'At this sacred feast let joys be joined, and from our hearts let praises sound: let the old things pass away, let all be new, hearts, voices and works. We recall the last supper of that night on which, as we believe, Christ gave the lamb and the unleavened bread to His brethren, according to the law given to the fathers of old. After the figurative lamb, the meal being ended, we confess that the Lord’s Body was given to the disciples by His own hands, the whole to all and the whole to each. He gave to the weak the food of His Body, He gave to the sorrowful the cup of His Blood, saying: Take the cup I give, drink ye all of it. So He instituted this sacrifice, whose office He willed to be committed to priests alone, to whom it belongs to receive and to give to the others. The bread of Angels becomes the bread of men; the bread of heaven puts an end to the figures: O wondrous thing! the poor man, the servant and the lowly eats his Lord. Thee, God three and one, we implore: so visit us as we worship Thee; by Thy ways lead us whither we tend, to the light wherein Thou dwellest. Amen.'),
   ('rub', 'Hymnus toni viij. (pp. 59-61)', 'Hymn, mode 8 (pp. 59-61; the first stanza in chant, the others are sung to the same melody, as the book prints them)'),

@@ -1,0 +1,279 @@
+{
+ "_about": "Breviarium S.O.P. 1924, Commune unius Virginis Martyris pp. 99*-110* (djvu 1000-1006) and Virginis non Martyris pp. 112*-115* (djvu 1007-1008). Read by eye on the page 2026-12-03. Psalms not transcribed. The Virgin-Martyr homily (Simile est regnum thesauro, pp. 106*-108*) and I-Nocturn lessons are not yet transcribed. Commune unius nec Virginis nec Martyris pp. 119*-125* (djvu 1010-1013) read by eye 2026-12-03 (key 'nec'; p. 120* l1 prints the misprint 'Qæsívit', kept as printed).",
+ "virg_mart": {
+  "pages": "pp. 99*-110*",
+  "v1": {
+   "page": "pp. 99*-100*",
+   "ant_td": "Veniénte Sponso, prudens Virgo præparáta introívit cum eo ad núptias.",
+   "cap": [
+    "Eccli. 51",
+    "Confitébor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne."
+   ],
+   "resp": "R. Regnum mundi et omnem ornátum sæculi contémpsi propter amórem Dómini mei Jesu Christi, * Quem vidi, quem amávi, In quem crédidi, quem diléxi. V. Eructávit cor meum verbum bonum, dico ego ópera mea regi. — Quem vidi. — Glória. — In quem.",
+   "hymn": "Vírginis Proles opiféxque Matris,/Virgo quem gessit, peperítque Virgo,/Vírginis festum cánimus trophæum,/Accipe votum.//Hæc tua Virgo dúplici beáta/Sorte, dum gestit frágilem domáre/Córporis sexum, dómuit cruéntum/Córpore sæclum.//Unde nec mortem, nec amíca mortis/Sæva pœnárum génera pavéscens,/Sánguine fuso méruit sacráta/Scándere cælum.//Hujus obténtu Deus alme nostris/Parce jam culpis, vítia remíttens:/Quo tibi puri resonémus almum/Péctoris hymnum.//Glória Patri, genitæque Proli,/Et tibi compar utriúsque semper/Spíritus alme, Deus unus, omni/Témpore sæcli./Amen.",
+   "V": [
+    "Diffúsa est grátia in lábiis tuis.",
+    "Proptérea benedíxit te Deus in ætérnum."
+   ],
+   "magn": "Ista est Virgo sápiens, quam Dóminus vigilántem invénit: quæ accépta lámpade sumpsit secum óleum, et veniénte Dómino introívit cum eo ad núptias."
+  },
+  "oratio": {
+   "page": "p. 100*",
+   "la": "Indulgéntiam nobis, quæsumus Dómine, beáta {nom} Virgo et Martyr implóret: quæ tibi grata semper éxstitit, et mérito castitátis, et tuæ professióne virtútis. Per."
+  },
+  "mat": {
+   "page": "pp. 100*-108*",
+   "inv": "Agnum sponsum Vírginum, * Veníte adorémus Dóminum Jesum Christum.",
+   "r1": "R. Veni sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit: * Pro cujus amóre sánguinem tuum fudísti, et cum Angelis in paradísum introísti. V. Veni elécta mea, et ponam in te thronum meum, quia concupívit rex spéciem tuam. — Pro cujus.",
+   "r2": "R. Propter veritátem et mansuetúdinem, et justítiam: * Et dedúcet te mirabíliter déxtera tua. V. Audi fília, et vide, et inclína aurem tuam. — Et dedúcet te.",
+   "r3": "R. Spécie tua et pulchritúdine tua * Inténde, próspere procéde, et regna. V. Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætérnum. — Inténde. — Glória. — Próspere procéde.",
+   "r4": "R. Grata facta est a Dómino in certámine: quia apud Deum et apud hómines glorificáta est: in conspéctu príncipum loquebátur sapiéntiam, * Et Dóminus ómnium diléxit eam. V. Erécta namque in virtútis cúlmine, torménta derísit, præmia calcávit. — Et Dóminus ómnium.",
+   "r5": "R. Hæc est Virgo sápiens, quam Dóminus vigilántem invénit: quæ accéptis lampádibus, sumpsit secum óleum: * Et veniénte Dómino, introívit cum eo ad núptias. V. Ista est una de número prudéntum, quæ aptávit lámpades suas. — Et veniénte Dómino.",
+   "r6": "R. Afferéntur regi vírgines post eam: próximæ ejus afferéntur tibi * In lætítia et exsultatióne. V. Prudéntes vírgines aptáte lámpades vestras: ecce sponsus venit, exíte óbviam ei. — In lætítia. — Glória. — In lætítia.",
+   "r9": "R. Regnum mundi, et omnem ornátum sæculi contémpsi propter amórem Dómini mei Jesu Christi: * Quem vidi, quem amávi, In quem crédidi, quem diléxi. V. Eructávit cor meum verbum bonum: dico ego ópera mea regi. — Quem vidi. — Glória. — In quem crédidi.",
+   "ante_laudes": [
+    "Ora pro nobis beáta {voc}.",
+    "Ut digni efficiámur promissiónibus Christi."
+   ]
+  },
+  "laud": {
+   "page": "pp. 108*-109*",
+   "ants": [
+    "Hæc est Virgo sápiens, et una de número prudéntum.",
+    "Hæc est Virgo sápiens, quam Dóminus vigilántem invénit.",
+    "Veni sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit in ætérnum.",
+    "Média nocte clamor factus est: Ecce sponsus venit, exíte óbviam ei.",
+    "Tunc surrexérunt omnes vírgines illæ, et ornavérunt lámpades suas."
+   ],
+   "cap": [
+    "Eccli. 51",
+    "Confitébor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne."
+   ],
+   "hymn": "Jesu, coróna vírginum,/Quem Mater illa cóncipit,/Quæ sola virgo párturit,/Hæc vota clemens áccipe.//Qui pascis inter lília,/Septus choréis vírginum,/Sponsas decórans glória,/Sponsísque reddens præmia.//Quocúmque pergis, vírgines/Sequúntur, atque láudibus/Post te canéntes cúrsitant,/Hymnósque dulces pérsonant.//Te deprecámur, lárgius/Nostris adáuge sénsibus/Nescíre prorsus ómnia/Corruptiónis vúlnera.//Sit Christe Rex piíssime/Tibi Patríque glória,/Cum Spíritu Paráclito,/In sempitérna sæcula./Amen.",
+   "V": [
+    "Adducéntur regi vírgines post eam.",
+    "Próximæ ejus afferéntur tibi."
+   ],
+   "ben": "Veni elécta mea, et ponam in te thronum meum: quia concupívit Rex spéciem tuam."
+  },
+  "tert": {
+   "page": "p. 109*",
+   "cap": "laud",
+   "rbr": "R. Diffúsa est grátia * In lábiis tuis. Diffúsa est. V. Proptérea benedíxit te Deus in ætérnum. In lábiis tuis. Glória. Diffúsa est.",
+   "V": [
+    "Spécie tua et pulchritúdine tua.",
+    "Inténde, próspere procéde, et regna."
+   ]
+  },
+  "sext": {
+   "page": "p. 109*",
+   "cap": [
+    "2 Cor. 11",
+    "Æmulor enim vos Dei æmulatióne: despóndi enim vos uni viro vírginem castam exhibére Christo."
+   ],
+   "rbr": "R. Spécie tua * Et pulchritúdine tua. Spécie tua. V. Inténde, próspere procéde, et regna. Et pulchritúdine tua. Glória. Spécie tua.",
+   "V": [
+    "Adjuvábit eam Deus vultu suo.",
+    "Deus in médio ejus, non commovébitur."
+   ]
+  },
+  "non": {
+   "page": "pp. 109*-110*",
+   "cap": [
+    "Sap. 4",
+    "O quam pulchra est casta generátio cum claritáte: immortális est enim memória illíus: quóniam apud Deum nota est et apud hómines."
+   ],
+   "rbr": "R. Adjuvábit eam Deus * Vultu suo. Adjuvábit. V. Deus in médio ejus, non commovébitur. Vultu suo. Glória. Adjuvábit.",
+   "V": [
+    "Adducéntur regi vírgines post eam.",
+    "Próximæ ejus afferéntur tibi."
+   ]
+  },
+  "v2": {
+   "page": "pp. 110*-111*",
+   "cap": "v1",
+   "hymn": "v1",
+   "V": "v1",
+   "magn": "Accínxit fortitúdine lumbos suos, et roborávit bráchium suum: ideóque lucérna ejus non exstinguétur in sempitérnum."
+  }
+ },
+ "virg": {
+  "pages": "pp. 112*-115*",
+  "inherit": "virg_mart",
+  "note": "p. 112*: Omnia fiant ut in Communi unius Virginis et Martyris, pag. 99* et sequentibus, præter hic posita. In utrisque Vesperis et ad Matutinum Hymnus Virginis Proles (beatæ) without the martyr's strophes.",
+  "v1": {
+   "page": "p. 112*",
+   "hymn": "Vírginis Proles, opiféxque matris,/Virgo quem gessit, peperítque Virgo,/Vírginis festum cánimus beátæ,/Accipe votum.//Hujus obténtu, Deus alme nostris/Parce jam culpis, vítia remíttens:/Quo tibi puri resonémus almum/Péctoris hymnum.//Glória Patri, genitæque Proli,/Et tibi compar utriúsque semper/Spíritus alme, Deus unus, omni/Témpore sæcli./Amen."
+  },
+  "v2": {
+   "page": "p. 112*",
+   "hymn": "Vírginis Proles, opiféxque matris,/Virgo quem gessit, peperítque Virgo,/Vírginis festum cánimus beátæ,/Accipe votum.//Hujus obténtu, Deus alme nostris/Parce jam culpis, vítia remíttens:/Quo tibi puri resonémus almum/Péctoris hymnum.//Glória Patri, genitæque Proli,/Et tibi compar utriúsque semper/Spíritus alme, Deus unus, omni/Témpore sæcli./Amen."
+  },
+  "oratio": {
+   "page": "p. 112*",
+   "la": "Exáudi nos Deus salutáris noster: ut sicut de beátæ {gen} Vírginis tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per."
+  },
+  "mat": {
+   "page": "pp. 112*-115*",
+   "ev1": "De Epístola prima beáti Pauli Apóstoli ad Corínthios",
+   "l1ref": "Cap. 7",
+   "page1": "pp. 112*-113*",
+   "l1": "De virgínibus præcéptum Dómini non hábeo: consílium autem do, tamquam misericórdiam consecútus a Dómino, ut sim fidélis. Exístimo ergo hoc bonum esse propter instántem necessitátem, quóniam bonum est hómini sic esse. Alligátus es uxóri? noli quærere solutiónem. Solútus es ab uxóre? noli quærere uxórem. Si autem accéperis uxórem: non peccásti. Et si núpserit virgo, non peccávit: tribulatiónem tamen carnis habébunt hujúsmodi.",
+   "r1": "R. Veni sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit: * Pro cujus amóre sæculum contempsísti, et cum Angelis in paradísum introísti. V. Veni elécta mea, et ponam in te thronum meum: quia concupívit rex spéciem tuam. — Pro cujus amóre.",
+   "l2": "Ego autem vobis parco. Hoc ítaque dico, fratres: Tempus breve est: réliquum est, ut et qui habent uxóres, tamquam non habéntes sint: et qui flent, tamquam non flentes: et, qui gaudent, tamquam non gaudéntes: et qui emunt, tamquam non possidéntes: et qui utúntur hoc mundo, tamquam non utántur: prætérit enim figúra hujus mundi.",
+   "l3": "Volo autem vos sine sollicitúdine esse. Qui sine uxóre est, sollícitus est quæ Dómini sunt, quómodo pláceat Deo. Qui autem cum uxóre est, sollícitus est quæ sunt mundi, quómodo pláceat uxóri, et divísus est. Et múlier innúpta, et virgo cógitat quæ Dómini sunt, ut sit sancta córpore, et spíritu. Quæ autem nupta est, cógitat quæ sunt mundi, quómodo pláceat viro.",
+   "r4": "R. Hanc amávi, et exquisívi sponsam mihi assúmere, * Et amátor factus sum formæ illíus. V. Fortitúdo et decor induméntum ejus, et ridébit in die novíssimo. — Et amátor.",
+   "ev": {
+    "page": "pp. 114*-115*",
+    "head": "Léctio sancti Evangélii secúndum Matthæum",
+    "cap": "Cap. 25",
+    "text": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile erit regnum cælórum decem virgínibus: quæ accipiéntes lámpades suas exiérunt óbviam sponso, et sponsæ. Et réliqua.",
+    "hom": "Homilía sancti Gregórii Papæ",
+    "ref": "Homilia 12 in Evang."
+   },
+   "l7": "Sæpe vos, fratres caríssimi, admóneo prava ópera fúgere, mundi hujus inquinaménta devitáre: sed hodiérna sancti Evangélii lectióne compéllor dícere, ut et bona, quæ ágitis, cum magna cautéla teneátis; ne per hoc, quod a vobis rectum géritur, favor, aut grátia humána requirátur: ne appetítus laudis subrépat, et quod foris osténditur, intus a mercéde vacuétur.",
+   "r7": "R. Audívi vocem de cælo veniéntem: Veníte omnes vírgines sapientíssimæ, * Oleum recóndite in vasis vestris, dum sponsus advénerit. V. Média nocte clamor factus est: Ecce sponsus venit. — Oleum recóndite.",
+   "l8": "Ecce enim Redemptóris voce decem vírgines, et omnes dicúntur vírgines, et tamen intra beatitúdinis jánuam non omnes recéptæ sunt: quia eárum quædam, dum de virginitáte sua glóriam foris éxpetunt, in vasis suis óleum habére noluérunt. Sed sciéndum nobis est, quod sæpe in sacro elóquio regnum cælórum præséntis témporis Ecclésia dícitur: quæ quia ex utróque sexu fidélium collígitur, decem virgínibus símilis esse denuntiátur. In qua quia mali cum bonis, et réprobi cum eléctis commíxti sunt, recte símilis virgínibus prudéntibus et fátuis esse perhibétur.",
+   "r8": "R. Veni elécta mea, et ponam in te thronum meum: * Quia concupívit rex spéciem tuam. V. Spécie tua et pulchritúdine tua inténde, próspere procéde, et regna. — Quia.",
+   "l9": "Sunt namque pleríque continéntes, qui ab exterióri se appetítu custódiunt, et spe ad interióra rapiúntur; carnem mácerant, et toto desidério ad supérnam pátriam anhélant: ætérna præmia éxpetunt, pro labóribus suis recípere humánas laudes nolunt. Hi nimírum glóriam suam non in ore hóminum ponunt, sed intra consciéntiam cóntegunt. Et sunt pleríque, qui corpus per abstinéntiam afflígunt, sed de ipsa sua abstinéntia humános favóres éxpetunt."
+  }
+ },
+ "nec": {
+  "pages": "pp. 119*-125*",
+  "v1": {
+   "page": "pp. 119*-120*",
+   "ant_td": "Hæc est, quæ nescívit torum in delícto: habébit fructum in respectióne animárum sanctárum.",
+   "cap": [
+    "Prov. 31",
+    "Mulíerem fortem quis invéniet? procul, et de últimis fínibus prétium ejus: confídit in ea cor viri sui, et spóliis non indigébit."
+   ],
+   "resp": "R. Fallax grátia, et vana est pulchritúdo: * Múlier timens Deum ipsa laudábitur. V. Date ei de fructu mánuum suárum: et laudent eam in portis ópera ejus. — Múlier. — Glória. — Múlier.",
+   "hymn": "Hujus obténtu, Deus alme nostris/Parce jam culpis, vítia remíttens:/Quo tibi puri resonémus almum/Péctoris hymnum.//Glória Patri genitæque Proli,/Et tibi compar utriúsque semper/Spíritus alme, Deus unus, omni/Témpore sæcli./Amen.",
+   "V": [
+    "Diffúsa est grátia in lábiis tuis.",
+    "Proptérea benedíxit te Deus in ætérnum."
+   ],
+   "magn": "Veni elécta mea, et ponam in te thronum meum quia concupívit Rex spéciem tuam."
+  },
+  "oratio": {
+   "page": "p. 120*",
+   "la": "Tuórum corda fidélium Deus miserátor illústra; et beátæ {gen} précibus gloriósis fac nos próspera mundi despícere, et cælésti semper consolatióne gaudére. Per.",
+   "alia": "Exáudi nos Deus salutáris noster: ut sicut de beátæ {gen} festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per."
+  },
+  "mat": {
+   "page": "pp. 120*-124*",
+   "inv": "Laudémus Deum nostrum, * In solemnitáte sanctæ {gen}.",
+   "ants1": [
+    "O quam pulchra est casta generátio cum claritáte!",
+    "Unguéntum effúsum nomen tuum: ídeo adolescéntulæ dilexérunt te nimis.",
+    "Ista est speciósa inter fílias Jerúsalem."
+   ],
+   "ev1": "De Parábolis Salomónis",
+   "l1ref": "Cap. 31",
+   "page1": "pp. 120*-121*",
+   "l1": "Mulíerem fortem quis invéniet? Procul, et de últimis fínibus prétium ejus. Confídit in ea cor viri sui, et spóliis non indigébit. Reddet ei bonum, et non malum, ómnibus diébus vitæ suæ. Qæsívit lanam et linum, et operáta est consílio mánuum suárum. Facta est quasi navis institóris, de longe portans panem suum. Et de nocte surréxit, dedítque prædam domésticis suis, et cibária ancíllis suis. Considerávit agrum, et emit eum: de fructu mánuum suárum plantávit víneam. Accínxit fortitúdine lumbos suos, et roborávit bráchium suum.",
+   "r1": "R. Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ {gen} * De cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. V. Conféssio, et pulchritúdo in conspéctu ejus; sánctitas, et magnificéntia in sanctificatióne ejus. — De cujus solemnitáte.",
+   "l2": "Gustávit, et vidit quia bona est negotiátio ejus: non exstinguétur in nocte lucérna ejus. Manum suam misit ad fórtia, et dígiti ejus apprehendérunt fusum. Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem. Non timébit dómui suæ a frigóribus nivis: omnes enim doméstici ejus vestíti sunt duplícibus. Stragulátam vestem fecit sibi: byssus et púrpura induméntum ejus. Nóbilis in portis vir ejus, quando séderit cum senatóribus terræ. Síndonen fecit, et véndidit, et cíngulum trádidit Chananæo.",
+   "r2": "R. Propter veritátem, et mansuetúdinem, et justítiam: * Et dedúcet te mirabíliter déxtera tua. V. Audi fília, et vide, et inclína aurem tuam. — Et dedúcet te.",
+   "l3": "Fortitúdo et decor induméntum ejus, et ridébit in die novíssimo. Os suum apéruit sapiéntiæ, et lex cleméntiæ in lingua ejus. Considerávit sémitas domus suæ, et panem otiósa non comédit. Surrexérunt fílii ejus, et beatíssimam prædicavérunt; vir ejus, et laudávit eam. Multæ fíliæ congregavérunt divítias: tu supergréssa es univérsas. Fallax grátia, et vana est pulchritúdo: múlier timens Dóminum ipsa laudábitur. Date ei de fructu mánuum suárum; et laudent eam in portis ópera ejus.",
+   "r3": "R. Spécie tua et pulchritúdine tua * Inténde, Próspere procéde, et regna. V. Diffúsa est grátia in lábiis tuis; proptérea benedíxit te Deus in ætérnum. — Inténde. — Glória. — Próspere procéde.",
+   "ants2": [
+    "Spécie tua et pulchritúdine tua inténde, próspere procéde, et regna.",
+    "Adjuvábit eam Deus vultu suo: Deus in médio ejus, non commovébitur.",
+    "Læva ejus sub cápite meo, et déxtera illíus amplexábitur me."
+   ],
+   "l4ref": "De libro sancti Ambrósii Epíscopi de Víduis",
+   "l4cap": "Cap. 14",
+   "l4": "Agrum hunc Ecclésiæ fértilem cerno, nunc integritátis flore vernántem, nunc viduitátis gravitáte polléntem, nunc étiam conjúgii frúctibus redundántem. Nam etsi divérsi, uníus tamen agri fructus sunt: nec tanta hortórum lília, quantæ arístæ ségetum, méssium spicæ: compluriúmque spátia campórum recipiéndis aptántur semínibus, quam rédditis nováles frúctibus feriántur. Bona ergo vidúitas, quæ tóties apostólico judício prædicátur. Hæc enim magístra fídei, magístra est castitátis.",
+   "r4": "R. Accínxit fortitúdine lumbos suos, et roborávit bráchium suum: gustávit, et vidit quia bona est negotiátio ejus: * Non exstinguétur in nocte lucérna ejus. V. Lucérna pédibus meis verbum tuum, et lumen sémitis meis. — Non exstinguétur.",
+   "l5": "Unde et illi, qui deórum suórum adultéria et probra venerántur, cælibátus et viduitátis statuére pœnas, ut æmuli críminum mulctárent stúdia virtútum: spécie quidem, qua fecunditátem quærerent, sed stúdio, quo propósitum castitátis abolérent. Nam conféctis et miles stipéndiis arma depónit, et relícto offício quod gerébat, ad própria veteránus rura dimíttitur; ut et ipse exércitæ labóribus vitæ réquiem consequátur, et álios spes futúræ quiétis subeúndis fáciat opéribus promptióres. Agrícola quoque matúrior torquéndam áliis stivam commíttit, et juveníli gravátus ópera, providéntiam curæ senílis explórat: vitem facílius tondére quam prémere, ut juvenescéntem luxúriam réprimat, et adolescéntem lascíviam falce succídat; parcórum quamdam pártuum castitátem docens étiam in vítibus expeténdam.",
+   "r5": "R. Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem: * Non timébit dómui suæ a frigóribus nívium. V. Dispérsit, dedit paupéribus: justítia ejus manet in sæculum sæculi. — Non timébit.",
+   "l6": "Símilis huic vídua velut eméritis veterána stipéndiis castitátis, et si conjúgii arma depónat, domus tamen totíus pacem gubérnat: et si vehéndis onéribus otiósa, maritándis tamen junióribus próvida, ubi cultus utílior, ubi fructus ubérior sit: quarum cópulam aptiórem seníli gravitáte dispónit. Itaque si maturióribus pótius quam junióribus commíttitur ager; cur putes utiliórem nuptam esse quam víduam? Quod si persecutóres fídei persecutóres fuérunt étiam viduitátis: útique fides sequéntibus vidúitas non pro supplício fugiénda est, sed tenénda pro præmio.",
+   "r6": "R. Veni elécta mea, et ponam in te thronum meum: * Quia concupívit Rex spéciem tuam. V. Spécie tua et pulchritúdine tua inténde, próspere procéde, et regna. — Quia concupívit. — Glória. — Quia concupívit.",
+   "ants3": [
+    "Dum esset rex in accúbitu suo, nardus mea dedit odórem suavitátis.",
+    "Exsultavérunt fíliæ Judæ, propter judícia tua, Dómine.",
+    "Hæc est, quæ nescívit torum in delícto: habébit fructum in respectióne animárum sanctárum."
+   ],
+   "ev": {
+    "page": "pp. 123*-124*",
+    "head": "Léctio sancti Evangélii secúndum Matthæum",
+    "cap": "Cap. 13",
+    "text": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro abscóndito in agro. Et réliqua.",
+    "hom": "Homilía sancti Gregórii Papæ",
+    "ref": "Homil. 11 in Evang."
+   },
+   "l7": "Cælórum regnum, fratres caríssimi, idcírco terrénis rebus símile dícitur; ut ex his, quæ ánimus novit, surgat ad incógnita, quæ non novit: quátenus exémplo visibílium se ad invisibília rápiat, et per ea, quæ usu dídicit, quasi confricátus incaléscat: ut per hoc, quod scit notum dilígere, discat et incógnita amáre. Ecce enim cælórum regnum thesáuro abscóndito in agro comparátur: quem qui ínvenit homo abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet, et emit agrum illum.",
+   "r7": "R. Hanc amávi, et exquisívi sponsam mihi assúmere, * Et amátor factus sum formæ illíus. V. Fortitúdo, et decor induméntum ejus, et ridébit in die novíssimo. — Et amátor.",
+   "l8": "Qua in re hoc quoque notándum est, quod invéntus thesáurus abscónditur, ut servétur: quia stúdium cæléstis desidérii a malígnis spirítibus custodíre non súfficit, qui hoc ab humánis láudibus non abscóndit. In præsénti étenim vita, quasi in via sumus, qua ad pátriam pérgimus. Malígni autem spíritus iter nostrum, quasi quidam latrúnculi, óbsident. Deprædári ergo desíderat, qui thesáurum públice portat in via. Hoc autem dico, non ut próximi ópera nostra bona non vídeant, sed ut sic sit opus in público, quátenus inténtio máneat in occúlto.",
+   "r8": "R. Date ei de fructu mánuum suárum: * et laudent eam in portis ópera ejus. V. Labóres mánuum tuárum quia manducábis: beáta es, et bene tibi erit. — Et laudent eam.",
+   "l9": "Thesáurus autem cæléste est desidérium: ager vero, in quo thesáurus abscónditur, disciplína stúdii cæléstis. Quem profécto agrum vénditis ómnibus cómparat, qui voluptátibus carnis renúntians, cuncta sua terréna desidéria per disciplínæ cæléstis custódiam calcat: ut nihil jam, quod caro blandítur, líbeat; nihil, quod carnálem vitam trucídat, spíritus perhorréscat.",
+   "r9": "R. Fallax grátia, et vana est pulchritúdo: * Múlier timens Deum ipsa laudábitur. V. Date ei de fructu mánuum suárum: et laudent eam in portis ópera ejus. — Múlier. — Glória. — Múlier.",
+   "ante_laudes": [
+    "Ora pro nobis beáta {voc}.",
+    "Ut digni efficiámur promissiónibus Christi."
+   ]
+  },
+  "laud": {
+   "page": "p. 124*",
+   "ants": [
+    "Grátia super grátiam múlier sancta et pudoráta: omnis autem ponderátio non est digna continéntis ánimæ.",
+    "Sicut sol óriens mundo in altíssimis Dei, sic mulíeris bonæ spécies in ornaméntum domus suæ.",
+    "Fundaménta ætérna supra petram sólidam, sic mandáta Dei in corde mulíeris sanctæ.",
+    "Colúmnæ áureæ super bases argénteas, et pedes firmi super plantas stábilis mulíeris.",
+    "Ædificátio civitátis confirmábit nomen, et super hanc múlier immaculáta computábitur."
+   ],
+   "cap": [
+    "Prov. 31",
+    "Mulíerem fortem quis invéniet? procul et de últimis fínibus prétium ejus: confídit in ea cor viri sui, et spóliis non indigébit."
+   ],
+   "hymn": "Pia mater et húmilis,/Natúræ memor frágilis,/In hujus vitæ flúctibus/Nos rege tuis précibus.//Te deprecámur, lárgius/Nostris adáuge sénsibus/Nescíre prorsus ómnia/Corruptiónis vúlnera.//Sit Christe rex piíssime/Tibi Patríque glória,/Cum Spíritu Paráclito,/In sempitérna sæcula./Amen.",
+   "V": [
+    "Elégit eam Deus, et præelégit eam.",
+    "Et habitáre eam facit in tabernáculo suo."
+   ],
+   "ben": "Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem: fortitúdo et decor induméntum ejus, et ridébit in die novíssimo."
+  },
+  "tert": {
+   "page": "p. 124*",
+   "cap": "laud",
+   "rbr": "R. Diffúsa est grátia * In lábiis tuis. Diffúsa est. V. Proptérea benedíxit te Deus in ætérnum. In lábiis tuis. Glória. Diffúsa est.",
+   "V": [
+    "Spécie tua et pulchritúdine tua.",
+    "Inténde, próspere procéde, et regna."
+   ]
+  },
+  "sext": {
+   "page": "pp. 124*-125*",
+   "cap": [
+    "Prov. 31",
+    "Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem: non timébit dómui suæ a frigóribus nivis."
+   ],
+   "rbr": "R. Spécie tua * Et pulchritúdine tua. Spécie tua. V. Inténde, próspere procéde, et regna. Et pulchritúdine tua. Glória. Spécie tua.",
+   "V": [
+    "Adjuvábit eam Deus vultu suo.",
+    "Deus in médio ejus, non commovébitur."
+   ]
+  },
+  "non": {
+   "page": "p. 125*",
+   "cap": [
+    "Prov. 31",
+    "Multæ fíliæ congregavérunt divítias: tu supergréssa es univérsas. Fallax grátia, et vana est pulchritúdo, múlier timens Deum ipsa laudábitur."
+   ],
+   "rbr": "R. Adjuvábit eam Deus * Vultu suo. Adjuvábit. V. Deus in médio ejus, non commovébitur. Vultu suo. Glória. Adjuvábit.",
+   "V": [
+    "Elégit eam Deus, et præelégit eam.",
+    "Et habitáre eam facit in tabernáculo suo."
+   ]
+  },
+  "v2": {
+   "page": "p. 125*",
+   "ant_td": "Grátia super grátiam múlier sancta et pudoráta: omnis autem ponderátio non est digna continéntis ánimæ.",
+   "cap": "v1",
+   "hymn": "v1",
+   "V": "v1",
+   "magn": "Accínxit fortitúdine lumbos suos, et roborávit bráchium suum: gustávit, et vidit quia bona est negotiátio ejus: non exstinguétur in nocte lucérna ejus."
+  }
+ }
+}

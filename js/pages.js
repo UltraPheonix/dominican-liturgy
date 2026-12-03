@@ -60,6 +60,27 @@
   }
 
 
+  // Settings as one sentence, as on the Mass page (Joseph, 3 Dec 2026, 13:43): each word a native picker, as wide as its word
+  var meas = null;
+  function fit(sel) {
+    if (!meas) { meas = el('span', {class: 'sent-meas', 'aria-hidden': 'true'}); d.body.appendChild(meas); }
+    var o = sel.options[sel.selectedIndex]; meas.textContent = o ? o.text : '';
+    var w = meas.getBoundingClientRect().width; if (w) sel.style.width = Math.ceil(w + 6) + 'px';
+  }
+  function sentPick(label, opts, onPick) {
+    var s = el('select', {class: 'sent-sel', 'aria-label': label});
+    opts.forEach(function (o) { s.appendChild(el('option', {value: o[0], text: o[1]})); });
+    s.addEventListener('change', function () { onPick(s.value); fit(s); });
+    return s;
+  }
+  function pushBtn(seg, v) { var b = seg && seg.querySelector('[data-v="' + v + '"]'); if (b) b.click(); }
+  function segVal(seg, dflt) { var b = seg && seg.querySelector('[aria-checked="true"]'); return b ? (b.getAttribute('data-v') || '') : dflt; }
+  // Night, in Settings on every page (the moon button is gone from the header: Design v2)
+  function nightSw() {
+    var i = el('input', {type: 'checkbox'}); i.checked = d.documentElement.getAttribute('data-theme') === 'dark';
+    i.addEventListener('change', function () { var t = d.getElementById('themeBtn'); if (t) t.click(); else { d.documentElement.setAttribute('data-theme', i.checked ? 'dark' : ''); try { localStorage.setItem('theme', i.checked ? 'dark' : ''); } catch (e) {} } });
+    return sw('Night', 'Light text on dark', i);
+  }
   // ---- "I am" and "This Mass is", as on the Mass page (Joseph, 3 Dec 2026: the same design everywhere). The choice is
   // shared with the Mass page (localStorage 'role', 'mform'): the role decides what you see, the form which Mass it is.
   var ROLES = [['priest', 'Priest', 'The whole Mass with its rubrics'], ['choir', 'Choir', 'The sung propers, in order'],
@@ -190,16 +211,28 @@
       onChange: function () { draw(); refresh(); }
     });
     hwLabel = RP.label;
+    var hwRole = sentPick('I am', [['', 'choose…'], ['priest', 'the priest'], ['choir', 'in the choir'], ['pews', 'in the pews'], ['friar', 'a friar in choir']], function (v) { if (v) pushBtn(RP.roles, v); });
+    var hwForm = sentPick('This Mass is', [['low', 'Low Mass'], ['sung', 'Sung Mass'], ['solemn', 'Solemn Mass'], ['conv', 'Conventual Mass']], function (v) { pushBtn(RP.forms, v); });
+    var hwLang = sentPick('Language', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], function (v) { pushBtn(segLang, v); });
+    var hwRite = sentPick('Rite', [['1939', 'traditional'], ['1959', '1959 (reformed)']], function (v) { pushBtn(riteSeg, v); });
+    var hwSent = el('section', {class: 'grp grp-sent'}, [el('p', {class: 'sentence'}, ['I am ', hwRole, ' at a ', hwForm, ', reading ', hwLang, ', in the ', hwRite, ' rite.']),
+      el('p', {class: 'sh-hint', text: 'The rite of the Missale O.P. (1939); the reform of 1955 (1959 books) for reference only.'})]);
+    function syncHwSent() {
+      hwRole.value = load('role') || ''; var f = segVal(RP.forms, ''); if (f) hwForm.value = f;
+      hwLang.value = segVal(segLang, 'tap'); hwRite.value = segVal(riteSeg, '1939');
+      if (!sheet.hidden) [hwRole, hwForm, hwLang, hwRite].forEach(fit);
+    }
     var body = el('div', {class: 'tm-body'}, [
-      group('I am', [RP.roles]),
-      group('This Mass is', [RP.forms]),
-      segLang ? group('Language', [segLang]) : null,
-      group('Holy Week rite', [riteSeg, el('p', {class: 'sh-hint', text: 'The rite of the Missale O.P. (1939). The reform of 1955 (1959 books) is shown for reference only.'})]),
-      group('More choices', [
+      hwSent,
+      el('div', {hidden: ''}, [RP.roles, RP.forms, segLang, riteSeg].filter(Boolean)),
+      group('More', [
         row('Chants', function () { return selText('selOrd').replace(/\s*\(.*\)$/, ''); }, [field('selOrd'), d.getElementById('kypField')]),
         pm ? row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets ›'})]) : null,
-        edit ? row('Display', function () { return ''; }, [sw('Edit the chants', 'The GABC of each chant, to correct it', edit)]) : null])
+        row('Display', function () { return d.documentElement.getAttribute('data-theme') === 'dark' ? 'Night' : ''; }, [nightSw(), edit ? sw('Edit the chants', 'The GABC of each chant, to correct it', edit) : null])])
     ].filter(Boolean));
+    ['click', 'change'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(syncHwSent, 120); }); });
+    if (chip) chip.addEventListener('click', function () { setTimeout(syncHwSent, 60); });
+    setTimeout(syncHwSent, 700);
     var keepOrdo = el('div', {hidden: ''}); if (ordoSel) keepOrdo.appendChild(field('selOrdo')); body.appendChild(keepOrdo); body.appendChild(keepRite);
     oldSecs.forEach(function (x) { Array.prototype.slice.call(x.querySelectorAll('select, input, .field')).forEach(function (c) { if (!body.contains(c)) kept.appendChild(c); }); x.remove(); });
     var head = sheet.querySelector('.sheet-head');
@@ -237,14 +270,27 @@
     [0, 300, 1200].forEach(function (t) { setTimeout(syncBrev, t); });
     var keepBrev = el('div', {hidden: ''}); if (riteSel) keepBrev.appendChild(field('rite'));
     // the same order as the Mass page: who, which book, language, then more choices
+    var oBrev = sentPick('Breviary', [['1954', '1954'], ['1909', '1909']], function (v) { pushBtn(brevSeg, v); });
+    var oLang = sentPick('Language', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], function (v) { pushBtn(segLang, v); });
+    var oChant = sentPick('Chant', [['0', 'without'], ['1', 'with']], function (v) { if (chant && chant.checked !== (v === '1')) chant.click(); });
+    var oPriest = sentPick('Who presides', [['0', 'alone or in choir'], ['1', 'with a priest presiding']], function (v) { if (priest && priest.checked !== (v === '1')) priest.click(); });
+    var oSent = el('section', {class: 'grp grp-sent'}, [el('p', {class: 'sentence'}, ['I pray the ', oBrev, ' Office, ', oPriest, ', reading ', oLang, ', ', oChant, ' the chant.']),
+      el('p', {class: 'sh-hint', text: '1954: the Breviary and Antiphonary in force before 1955. 1909: Master Cormier’s Breviary, the old Dominican psalter.'})]);
+    function syncOSent() {
+      oBrev.value = riteSel ? riteSel.value : '1954'; oLang.value = segVal(segLang, 'tap');
+      oChant.value = chant && chant.checked ? '1' : '0'; oPriest.value = priest && priest.checked ? '1' : '0';
+      if (!sheet.hidden) [oBrev, oPriest, oLang, oChant].forEach(fit);
+    }
     var body = el('div', {class: 'tm-body'}, [
-      group('Who presides', [sw('A priest or deacon presides', 'His parts are shown as his', priest)]),
-      group('Breviary', [brevSeg, el('p', {class: 'sh-hint', text: '1954: the Breviary and Antiphonary in force before 1955. 1909: Master Cormier’s Breviary, the old Dominican psalter (its propers are in preparation).'})]),
-      segLang ? group('Language', [segLang]) : null,
-      group('Chant', [sw('Show the chant', 'The notes of the Antiphonarium O.P.', chant)]),
-      group('More choices', [
-        row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])
+      oSent,
+      el('div', {hidden: ''}, [brevSeg, segLang, chant && (chant.closest('label') || chant), priest && (priest.closest('label') || priest)].filter(Boolean)),
+      group('More', [
+        row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date]),
+        row('Display', function () { return d.documentElement.getAttribute('data-theme') === 'dark' ? 'Night' : ''; }, [nightSw()])])
     ].filter(Boolean));
+    ['click', 'change'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(syncOSent, 120); }); });
+    bar.addEventListener('click', function () { setTimeout(syncOSent, 60); });
+    [300, 1200].forEach(function (t) { setTimeout(syncOSent, t); });
     body.appendChild(keepBrev);
     oldSecs.forEach(function (x) { x.remove(); });
     if (pbar) pbar.remove();

@@ -91,7 +91,7 @@
   // the Missal's spelling: consonantal i as j (Jesu, ejus, adjuvándo)
   function J(t) {
     return String(t || '').replace(/\b([Ii])(?=[aeouáéóúæ])/g, function (m, c) { return c === 'I' ? 'J' : 'j'; })
-      .replace(/([aeouáéóúæ])i(?=[aeouáéóú])/g, '$1j').replace(/\b(ad|con|in|sub|ab|ob)i(?=[uú])/gi, '$1j')
+      .replace(/(q?)([aeouáéóúæ])i(?=[aeouáéóú])/g, function (m, q, v) { return q && /[uú]/.test(v) ? m : q + v + 'j'; }).replace(/\b(ad|con|in|sub|ab|ob)i(?=[uú])/gi, '$1j')   // (not after qu: quia, quiétam)
       .replace(/allelúja/g, 'allelúia').replace(/Allelúja/g, 'Allelúia');
   }
   function splitN(t, n) {
@@ -340,7 +340,8 @@
       var i0 = (sec.blocks || []).filter(function (b) { return b.t === 'I' && /Ex |From /.test(b.en || b.la || ''); })[0];
       out.push({id: 'hw-' + n, hw: n, la: hwPlain(sec.la), en: hwPlain(sec.en || '') + (office ? ' (the Office)' : ''), src: sec.src || (i0 ? hwPlain(i0.en || i0.la).replace(/^From the /, '') : ''), on: true});   // Joseph, 3 Dec 2026 09:20: the Office hours ticked by default too
     });
-    out.push({id: 'proc-salve', proc: ['salve'], after: true, la: 'Processio de B. M. V. post Completorium', en: 'The Salve Regina procession after Compline (every day)', src: 'Processionarium O.P. 1913, pp. 89-95', on: true});   // ticked by default (Joseph, 3 Dec 2026 09:20)
+    // the Salve procession after Compline belongs to the Office, not to a Mass booklet (Joseph, 3 Dec 2026, 13:30)
+    if (false) out.push({id: 'proc-salve', proc: ['salve'], after: true, la: 'Processio de B. M. V. post Completorium', en: 'The Salve Regina procession after Compline (every day)', src: 'Processionarium O.P. 1913, pp. 89-95', on: true});   // ticked by default (Joseph, 3 Dec 2026 09:20)
     return out;
   }
   var XTR = [];   // the rites of the day kept in this booklet
@@ -578,7 +579,7 @@
     var O = window.ORDO, sec, lines;
     if (k === 'dismiss') { lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; sec = {la: 'Dimissio', en: 'Dismissal'}; }
     else { sec = O[k]; if (!sec) return null; lines = sec.lines; }
-    if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines);   // Ash Wednesday, 1960: Missale O.P. 1965, p. 41
+    if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines, it.ash60);   // 1960: Ash Wednesday (M65 p. 41), Candlemas (p. 382)
     var md = MODE();
     var on = {full: true, req: !!R.requiem};
     var holds = function (c) { return !c || c.split(',').every(function (x) { var neg = x.charAt(0) === '!', v = !!on[neg ? x.slice(1) : x]; return neg ? !v : v; }); };
@@ -913,7 +914,7 @@
       if (it.t === 'hw') { hw59(it.s, 'cong'); return; }
       if (it.t === 'ordo') {
         var k = it.k;
-        if (k === 'foot' && it.ash60 && window.ASHES && ASHES.foot60r) { heading('At the Altar', null); posture('All kneel'); rubric(ASHES.foot60r.r); return; }   // Ash Wednesday, 1960 (M65 p. 41)
+        if (k === 'foot' && it.ash60 && it.ash60 !== 'c' && window.ASHES && ASHES.foot60r) { heading('At the Altar', null); posture('All kneel'); rubric((it.ash60 === 'cx' ? ASHES.foot60c : ASHES.foot60r).r); return; }   // 1960: Ash Wednesday (M65 p. 41), Candlemas after the procession (p. 382)
         if (k === 'foot') { heading('Prayers at the Foot of the Altar', null); art('init_last_supper', {size: 'small'}); posture('All kneel'); rubric('While the choir sings the Introit, the priest and ministers say the preparatory prayers at the foot of the altar. In the Dominican rite there is no Psalm 42; the confession is short.'); pairLines('foot'); return; }
         if (k === 'collect') { heading('Collect · Oratio', null); posture('All stand'); pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.'); return; }
         if (k === 'collectEnd' || k === 'offertoryEnd' || k === 'postEnd' || k === 'chalice' || k === 'gospel' || k === 'offerDial') {
@@ -1153,6 +1154,13 @@
         if (it.t === 'chant' && it.p === 'pr') return S.key === 'S0202' ? xOn('proc-purificatio') && !PROC.purificatio : xOn('pr') || !XALL.some(function (x) { return x.id === 'pr'; });
         if (it.t === 'hwtext') { var hx = XALL.filter(function (x) { return x.hw === it.n; })[0]; return !hx || xOn(hx.id); }
         return true;
+      }).map(function (it) {
+        // the 1960 foot of the altar (data/ashes.js foot60): without the Confession only when the booklet prints the blessing
+        // before the Mass (Ash Wednesday: M65 p. 41; Candlemas after the procession: p. 382); otherwise as on other days
+        if (it.t !== 'ordo' || it.k !== 'foot' || !it.ash60) return it;
+        if (it.ash60 === 1 && !xOn('pr')) return {t: 'ordo', k: 'foot'};
+        if (it.ash60 === 'c') return xOn('proc-purificatio') ? {t: 'ordo', k: 'foot', ash60: 'cx'} : {t: 'ordo', k: 'foot'};
+        return it;
       });
       return preload(seq);
     }).then(function () {

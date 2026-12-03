@@ -207,3 +207,9 @@ body.builder #book, body.builder .b-bar, body.builder #gear{display:none!importa
   .bld-frame{margin:0 -14px;border-radius:0}
 }
 @media print{ body.builder .bld{display:none} }
+/* the booklets: no ticks; the name shows it in the preview, the button prints it (3 Dec 2026) */
+.bld-bkname{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.bld-bkname b{font-weight:500}
+.bld-bkname span{color:var(--muted);font-size:14px}
+.bld-bkname:hover b{color:var(--rubric)}
+.bld-chk{display:none}

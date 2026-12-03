@@ -2,44 +2,60 @@
 
 Joseph's rulings, RULINGS.md 3 Dec 09:05. Not pushed by this helper.
 
-## RESUME HERE (3 Dec, second helper run, tasks 1-5 of the main session's list)
-- Task 1 (Ash Wednesday after Joseph's 09:59 rulings): DONE in code, browser check queued (/tmp/ash_check1.log).
-  Files: tools/ashes/build.js, tools/ashes/psalms_la.txt (new), tools/ashes/psalms_en.txt (new), data/ashes.js,
-  gabc/op-ash-absolutio.gabc (header only), js/app.js (2 lines, see below), js/booklet.js (3 edits), tools/ashes/check.py.
-- Task 2 (Pope's name in chant): DONE in code, check queued. Files: js/names.js, js/app.js (1 line in renderInto),
-  tools/proc/build_proc.py (RENDER), processions.html (rebuilt).
+## RESUME HERE (3 Dec ~14:30, wound down at Joseph's request; all 5 tasks done and tested)
+- PUSHED as v312: tasks 1-3 first part (Ash Wednesday, the Pope's name in chant, Corpus Christi procession).
+- Since v312, all tested, nothing pushed: Candlemas 1960 foot of the altar (M65 p. 382), the 1959 Holy Week rite in the
+  builder (task 4), the 3 Corpus Christi responsories and Sacris solemniis (1st stanza) read from the page, the booklet
+  spelling fix ("quia", not "quja"), task 5's full-year run (results below).
+- Next, if resumed: the coordinator's list: (2) check that every procession day's Mass page links to processions.html
+  (both calendars); (3) booklet PDF spot-check on 10 varied days of 2027 with the no-ticks builder. Also: the
+  remaining stanzas of Sacris solemniis are printed under the notes (pp. 57-59) but only the 1st is typeset (like
+  Verbum supernum); the responsories' doubtful readings are listed in each gabc header (check on the page).
 
-- Task 3 (Corpus Christi procession): DONE except the notes of 3 responsories + Sacris solemniis (see "C").
-- Task 4 (1959 Holy Week in the booklets): code done (js/booklet.js hw59, js/bbuilder.js "Holy Week rite"), tests queued.
-- Task 5: the year run started 13:00 (/tmp/yr/run_all.sh: year.js both calendars, mass_sweep PORT=8765, year_check.py
-  mass 1939/1960 in locked chunks, book 1939/1960). Old results copied to /tmp/year_prev/ (tracked files deleted locally,
-  the new run rewrites them: do not push the deletions).
-- 3 Dec ~12:55 the coordinator froze js/app.js, js/booklet.js, js/names.js, processions.html for a push: do not edit them
-  until it confirms.
+## FILES FOR THE BIG PUSH (ashes_pope; all tested)
+- js/app.js (Candlemas: ash60 'c' for S0202 in massSequence; drawOrdo `ASHES.foot60(lines, it.ash60)`)
+- js/booklet.js (map of the foot items after the seq filter; ordoLines `foot60(lines, it.ash60)`; the people's foot
+  rubric for 'cx'; J() "qu" fix) — also holds the coordinator's 13:30 edit (proc-salve)
+- js/bbuilder.js (task 4 "Holy Week rite") — also holds the coordinator's 13:30 no-ticks edit
+- data/ashes.js, tools/ashes/build.js (foot60c, foot60(lines, kind))
+- processions.html, tools/proc/proc_data.py, tools/proc/gabc/cc_respexit.gabc, cc_accepit.gabc, cc_unus.gabc,
+  cc_sacris.gabc (new)
+- tools/ashes/check.py (modes mass pope proc builder candle)
+- tools/check/out/year2027_1939.jsonl, year2027_1960.jsonl, book2027_1939.jsonl, book2027_1960.jsonl,
+  year2027_findings.md (task 5's new run)
+- tools/handoff/state/ashes_pope.md
+Tests (3 Dec, under the lock): check.py mass 12/12, proc 4/4 (#corpus 11/11 chants drawn) + Mass-page link 4/4,
+candle 4/4 (1939 Confiteor; 1960 rubric p. 382 + prayers marked), pope 12/12 (Good Friday, Exsultet, processions chant
+and text), builder 8/8; booklets: Candlemas 1960 priest (rubric, no foot Confiteor), 1939 people (no "quja"), Corpus
+Christi 1939 choir / 1960 people / 1960 priest, Good Friday 1959 priest/people, Palm Sunday 1959 choir, Ash Wednesday
+1960 people: all "ready to print", 0 chant or page errors.
 
-## C — Corpus Christi (task 3)
-Processionarium O.P. 1913 pp. 51-66 (pdf 67-82): p. 51 rubric (as the Ascension p. 46; "quando defertur SS.
-Sacramentum ... ut in Dominica tertia mensis" = Appendix p. 320), stations: ℟. Respexit Elias (toni iij, pp. 51-52),
-℟. Accepit Jesus (toni vj, pp. 52-53), ℟. Unus panis (toni j, pp. 53-54); at the church door Ant. O sacrum convivium
-(toni v, with an ending "sine allel."), ℣. Panem cæli, Oremus Deus qui nobis (p. 54); "Ad Processionem generalem" (p. 55):
-Pange lingua toni iij / vj / v (pp. 55-57), Sacris solemniis toni vij (pp. 57-59), Verbum supernum toni viij (pp. 59-61),
-Lauda Sion toni vij et viij (pp. 61-65), Ant. O quam suavis toni vj (pp. 65-66).
-GregoBase (live source lists 11/12/14/20, 3 Dec): has O sacrum 7187, O quam suavis 5027, Verbum supernum 5303 (1st
-stanza), Lauda Sion 4211 (G50, Fr Innocent Smith), Pange lingua (site files op-pange-iii/vi/v from AM33, checked vs the
-Triduum 1927); NOT the three responsories nor Sacris solemniis. Those used: tools/proc/gabc/cc_osacrum, cc_oquam,
-cc_verbum ("linquens" for GB's "linguens"), cc_lauda (final Alleluia of the Mass dropped, Proc. ends at Amen; "datur"
-for GB's "datus"); each compared with the Proc. page BY EYE only (same melody; not note by note).
-Files: tools/proc/proc_data.py (section 'corpus', after 'ascensio'), processions.html (rebuilt), js/app.js procOf
-(CorpusChristi link), js/booklet.js extras 'proc-corpus' (+ text-only pairs read for the corpus section only).
-Test: check.py proc: #corpus 7/7 chants drawn, 390/1300 x 1939/1960, no errors; Mass-page link OK.
-To do: typeset the 3 responsories and Sacris solemniis from the page. Tools: /tmp/tr/grid.py (staff-position grid on the
-300-dpi page, pdftoppm -r 300 -f 67 -l 70 -gray -png p.pdf /tmp/ap/cch). Calibrated on Viri Galilaei (p. 46): the
-notes of a syllable stand over its vowel (a melisma runs on to the right under the next syllable's consonants).
-DRAFT (unchecked, c4 clef, staves 1-3 of p. 51) for Respexit Elias:
-  (c4) RE(efEDg)spe(fe)xit(e) (::) E(dg/hiHG)li(hj)as(j) (;) ad(i) ca(jk)put(j/jIHG) (,) su(hj)um(j) (;)
-  sub(jIG)ci(h)ne(g)rí(f)ci(gh)um(gFE) pa(de)nem:(e) (:) qui(efED) (,) sur(ghg/hj)gens(j) (;) có(ijk)me(jij)dit(hGF) (;)
-  et(gh) bi(gFE)bit.(e) (::) Et(g) am(gh)bu(hg)lá(g,jjIHh)vit(g) (:) in(efd) for(e)ti(f)tú(gh)di(hg)ne(g) (;) ...
-  doubts: "Re(efEDg)" vs "spe(g/fe)"; "ca(jk)" upper note k or l; the h with a left stem at the end of "lá".
+### Task 5 (final, 3 Dec ~14:25)
+- year.js (both calendars), mass_sweep (224 cases, 0 flagged), year_check.py mass 1939 + 1960 (730 days), book 1939 +
+  1960 (24 booklets, all ready, 0 errors). 0 page/console/HTTP errors, 0 chants that fail, 0 missing English, 0
+  placeholders. 1960: only the known gaps (EpiDom1 11-12 Jan, PentDom1 25/28 May, as RULINGS 2 Dec night) and Holy
+  Week's card (by design).
+### Task 5 findings so far
+- year_check 1939 (365 days) via year_report.py, compared with the previous run (/tmp/year_prev/findings_prev.md):
+  FIXED since then: the 12 Blesseds' Introit placeholders, C79s Kyriale; Dominicae minores now Mass III (except Sundays
+  with a Totum Duplex / solemn-octave memory: Pent2 in the octave of Corpus Christi etc., II). S0130b (Mass VI) and S1228
+  (Mass I) now follow the previous report's bug 1 fix; the analyzer still expects VIII there and writes "III?" for minor
+  Sundays: analyzer out of date, not the site. Holy Week days: card by design. Last Gospel 25 Apr: unchanged (question 1
+  of year2027_report.md still open).
+- New bug FIXED: js/booklet.js J() (the Missal's j spelling in the booklets) turned "quia" into "quja" (and quiétam,
+  quiéscit): the rule u+i+vowel now skips "qu". Seen in the 1960 Candlemas priest's booklet, Communion of the faithful.
+- year.js 1939: 2027-02-03 S0203 "no Tract": correct, M39 pp. 374-375 "Infra Septuagesimam non dicitur Tractus".
+  2027-03-27 Quad6s "Alleluia in Lent": false positive (Holy Saturday). 2027-09-03 S0903 "missing gabc null": by design
+  (Missal text without notes, chants later than G50). 1960: Quad6s (same), S0531 and S0903 (same, by design).
+- mass_sweep (PORT=8765): 224 cases, 0 flagged.
+
+### Candlemas (coordinator 3 Dec, the caer helper's finding)
+M65 p. 382 (pdf 235, read on the scan): "AD MISSAM. In Missa quæ sequitur benedictionem et processionem candelarum,
+omittitur confessio cum absolutione, una cum sequenti versiculo et oratione Aufer a nobis. Sacerdos igitur ... statim
+ascendit, altare osculatur in medio et erectus se munit signo crucis." M39 has no such rubric: 1939 unchanged. 1960
+Mass page: both forms (the rubric, then the prayers marked "left out after the procession"; ash60 'c'); 1960 booklets:
+left out when the extra proc-purificatio is ticked ('cx'), else as usual. Ash Wednesday booklets likewise: the Confession
+is left out only when the extra 'pr' (the ashes) is ticked.
 
 ### js/app.js lines (this run)
 - renderInto (line ~437): `if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);`
@@ -103,6 +119,10 @@ Chants singing "N." for the Pope:
 - Tests still to do for B: check.py pope (written, not run); booklets for Good Friday 26 Mar 2027.
 
 ## Questions for Joseph (this run)
+10. 1960 calendar, Communion of the faithful (data/ordo.js commSimple): the server still says the Confíteor with
+    Misereátur and Absolutiónem before Ecce Agnus Dei. The friars' Communion in 1960 follows M65's Ritus (p. l, nn. 3-7:
+    no Confiteor). Does M65 give the faithful's Communion without the Confiteor too (as the 1960 Roman rubrics do)? Only
+    a Dominican book can decide; not changed.
 6. Ash Wednesday 1960 (M65 p. 41: "statim ascendit, altare osculatur in medio et erectus se munit signo crucis"): the
    site drops everything at the foot from "In nómine Patris ... Confitémini Dómino" to Aufer a nobis. Is "In nómine Patris"
    (and Confitémini) then said at the altar with the sign of the cross, or nothing?

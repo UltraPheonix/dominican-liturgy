@@ -65,7 +65,8 @@
     try { localStorage.setItem('bkPrefs', JSON.stringify({ordo: P.ordo, tr: P.tr, paper: P.paper, books: P.books, view: P.view})); } catch (e) {}
     try { history.replaceState(null, '', location.pathname + '#' + massHash() + '&bk=' + chosen().join('.') + '&tr=' + P.tr + '&paper=' + P.paper + '&view=' + P.view + (P.x ? '&x=' + P.x.join('.') : '')); } catch (e) {}
   }
-  function chosen() { return BOOKS.map(function (b) { return b[0]; }).filter(function (b) { return P.books[b] && !(b === 'read' && P.ordo === 'low'); }); }
+  // every booklet is offered (Joseph, 3 Dec 2026: no ticks; each has its own Print button); the Readings only at a sung Mass
+  function chosen() { return BOOKS.map(function (b) { return b[0]; }).filter(function (b) { return !(b === 'read' && P.ordo === 'low'); }); }
   // the Mass in the address the booklets read (js/app.js readHash), with the calendar of this browser
   function massHash() {
     var s = A.state(), bits = [st.key, 'd=' + iso(st.date), 'ordo=' + P.ordo];
@@ -155,9 +156,10 @@
     // the booklets, each with its print button
     ui.books = el('div', {class: 'bld-books'});
     BOOKS.forEach(function (b) {
-      var cb = el('input', {type: 'checkbox', 'data-b': b[0], onchange: function (e) { P.books[b[0]] = e.target.checked; if (e.target.checked) P.view = b[0]; refresh(true); }});
+      var cb = el('input', {type: 'checkbox', 'data-b': b[0], hidden: ''});   // kept for the code below; not shown
       var pb = el('button', {type: 'button', class: 'bld-pbtn', 'data-b': b[0], text: 'Print / PDF', onclick: function () { printBook(b[0]); }});
-      ui.books.appendChild(el('div', {class: 'bld-bk'}, [el('label', {class: 'bld-chk'}, [cb, el('span', {class: 't'}, [el('b', {text: b[1]}), el('span', {text: b[2]})])]), pb]));
+      var nm = el('button', {type: 'button', class: 'bld-bkname', 'data-b': b[0], title: 'Show it in the preview', onclick: function () { P.view = b[0]; refresh(true); }}, [el('b', {text: b[1]}), el('span', {text: b[2]})]);
+      ui.books.appendChild(el('div', {class: 'bld-bk'}, [cb, el('span', {class: 't'}, [nm]), pb]));
     });
     side.appendChild(sec('Booklets', [ui.books]));
     side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
@@ -226,9 +228,9 @@
     // the booklets
     Array.prototype.forEach.call(ui.books.querySelectorAll('input[data-b]'), function (cb) {
       var b = cb.getAttribute('data-b'), low = b === 'read' && P.ordo === 'low';
-      cb.checked = !!P.books[b] && !low; cb.disabled = low;
-      var pb = ui.books.querySelector('button[data-b="' + b + '"]'); pb.disabled = !cb.checked || !st.key;
-      cb.closest('.bld-bk').querySelector('.t span').textContent = low ? 'Nothing is sung at a Low Mass: choose a sung form for the chanted readings' : BOOKS.filter(function (x) { return x[0] === b; })[0][2];
+      cb.checked = !low; cb.disabled = low;
+      var pb = ui.books.querySelector('button.bld-pbtn[data-b="' + b + '"]'); pb.disabled = low || !st.key;
+      cb.closest('.bld-bk').querySelector('.t .bld-bkname span').textContent = low ? 'Nothing is sung at a Low Mass: choose a sung form for the chanted readings' : BOOKS.filter(function (x) { return x[0] === b; })[0][2];
     });
     var ch = chosen();
     if (ch.indexOf(P.view) < 0) P.view = ch[0] || '';

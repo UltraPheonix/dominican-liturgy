@@ -235,6 +235,8 @@ def build_feast_day(date, e, F, eng, ref):
     a0 = re.sub(r'^<r>Ant\.</r> ', '', tmpl[1]); h0 = a0.split('* ')[1] if '* ' in a0 else a0
     inv_t = '\n'.join(l.replace(a0, inv).replace('<r>Ant.</r> ' + h0, '<r>Ant.</r> ' + half) for l in tmpl)
     M.append(D.blk(inv_t, cite=c))
+    # Iste Confessor: the first form everywhere (Joseph 3 Dec 13:31). PENDING: the second form for a Confessor's Office that
+    # is not his dies natalis (Brev. 1924 p. 75*) - the book does not say which feasts those are.
     hy, c = get('v1', 'hymn')
     M.append(D.blk('<h>Hymnus</h>\n' + hymn_lines(hy), cite=c))
     # the nine psalms of the feria in three nocturns, with the Psalter's versicles (§ XII.6)
