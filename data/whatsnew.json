@@ -1,0 +1,39 @@
+{
+ "id": "2026-12-04",
+ "title": "What’s new",
+ "week": "The week of 30 November 2026",
+ "items": [
+  {
+   "t": "Your part of the Mass",
+   "d": "Under the title, choose who you are (Priest, Choir, Pews, Friar) and how to read it. The priest sees only what he needs; Study shows everything."
+  },
+  {
+   "t": "Practice mode",
+   "d": "Larger type, and the screen stays on while you practise."
+  },
+  {
+   "t": "Smarter search",
+   "d": "Ask in English or Latin, even with a typo. Filter by kind, and jump straight to a Mass’s booklets."
+  },
+  {
+   "t": "Use it like an app",
+   "d": "Add the site to your home screen, and download everything to use it with no connection."
+  },
+  {
+   "t": "Booklets that fit",
+   "d": "Each booklet shows its pages and checks that every page fits. Print all at once. The priest’s Canon in two columns, with basic or full rubrics."
+  },
+  {
+   "t": "Readings in English",
+   "d": "Under Chants: the Epistle and Gospel sung in English on the Dominican tones (beta), in the booklets too."
+  },
+  {
+   "t": "Every hymn whole",
+   "d": "All the hymns in the library now have every verse in notes."
+  },
+  {
+   "t": "Today",
+   "d": "Next up: the Hour now, the next Hour, and the next Mass with its booklets."
+  }
+ ]
+}

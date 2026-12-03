@@ -820,3 +820,16 @@ a.td-nx:hover { border-color: var(--rubric); }
 .srch-kinds { flex: none; }
 .srch-row:has(.srch-best) { background: color-mix(in srgb, var(--rubric) 5%, transparent); }
 .srch-row .srch-best { background: none; }
+/* Today: one width for every block, the edges in one line (Joseph, 4 Dec 2026: "things aren't aligned right") */
+body.pg-today .content > .inner.td { align-items: stretch; }
+body.pg-today .td-day, body.pg-today .td-ask { align-self: center; }
+.td-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; justify-content: stretch; }
+.td-next { max-width: none; gap: 14px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.td-next .td-nm { grid-column: span 2; }
+.td .app-card { max-width: none; margin: 0; }
+.td-week { box-sizing: border-box; }
+.td-cal { align-self: center; }
+@media (max-width: 700px) {
+  .td-tiles, .td-next { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .td-next .td-nm { grid-column: 1 / -1; }
+}

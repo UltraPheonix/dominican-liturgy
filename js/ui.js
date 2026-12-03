@@ -87,12 +87,42 @@
 
   // Feedback, apart from "Report an error" (Joseph, 3 Dec 2026, 23:32: "Feedback is not an error, they should be different"): a small card at the bottom right,
   // easy to close; "Send feedback" opens the reader's email. Not in a booklet's preview or print, nor when printing
+  // ---- what is new (Joseph, 4 Dec 2026: "a new feature pop up on people first open which explains all the new features"):
+  // once for each release, on the first page opened; the feedback card waits for the next visit
+  // the list is data/whatsnew.json, renewed every week with what was done that week (Joseph, 4 Dec 2026: "Every week this
+  // should be updated with a summary of everything that was worked on that week"); its id says when it is new
+  var newShown = false;
+  function whatsNew() {
+    if (/[?&](embed|print|autoprint)=1/.test(location.search) || window.self !== window.top) return;
+    try { var seen = localStorage.getItem('seenNew') || ''; } catch (e) { return; }
+    // the list is fetched each time (sw.js never keeps it), and shown when its id is one not seen
+    fetch('data/whatsnew.json', {cache: 'no-store'}).then(function (r) { return r.ok ? r.json() : null; }).then(function (W) {
+      if (!W || !W.id || W.id === seen || !W.items || !W.items.length || newShown) return;
+      newShown = true; showNew(W);
+    }).catch(function () {});
+  }
+  function showNew(W) {
+    var NEW_ID = W.id, NEW = W.items.map(function (x) { return [x.t, x.d]; });
+    var dl = document.createElement('dialog'); dl.className = 'new-dlg hide-print'; dl.setAttribute('aria-labelledby', 'newTitle');
+    dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list"></ul>' +
+      '<div class="new-row"><button type="button" class="new-ok">Got it</button></div>';
+    dl.querySelector('.new-k').textContent = W.week || 'New on dominicanrite.com'; dl.querySelector('h2').textContent = W.title || 'What’s new';
+    var ul = dl.querySelector('.new-list');
+    NEW.forEach(function (x) { var li = document.createElement('li'); var b = document.createElement('b'); b.textContent = x[0]; var sp = document.createElement('span'); sp.textContent = x[1]; li.appendChild(b); li.appendChild(sp); ul.appendChild(li); });
+    var done = function () { try { localStorage.setItem('seenNew', NEW_ID); sessionStorage.setItem('fbAsked', '1'); } catch (e) {} if (dl.close) dl.close(); dl.remove(); };
+    dl.querySelector('.new-ok').addEventListener('click', done);
+    dl.addEventListener('cancel', function (e) { e.preventDefault(); done(); });
+    dl.addEventListener('click', function (e) { if (e.target === dl) done(); });
+    document.body.appendChild(dl);
+    setTimeout(function () { if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, 700);
+  }
   function feedback() {
+    whatsNew();   // the list of what is new, when there is a new one: the feedback card then waits for another visit
     // on every visit (Joseph, 3 Dec 2026, 23:40), once: closed, it stays closed until the site is next opened
     try { if (sessionStorage.getItem('fbAsked')) return; } catch (e) { return; }
     if (/[?&](embed|print|autoprint)=1/.test(location.search) || window.self !== window.top) return;
     setTimeout(function () {
-      if (document.getElementById('fbCard')) return;
+      if (document.getElementById('fbCard') || newShown) return;
       var done = function () { try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {} c.classList.add('fb-away'); setTimeout(function () { c.remove(); }, 260); };
       var c = document.createElement('aside');
       c.id = 'fbCard'; c.className = 'fb-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'fbTitle');

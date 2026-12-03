@@ -1,6 +1,6 @@
 /* Offline support: the site's own files are kept, and every chant, reading and page that has been
    opened once stays available without a connection. Bump VERSION when the site changes. */
-var VERSION = 'propria-v334';
+var VERSION = 'propria-v335';
 // "Download the whole site" (js/ui.js OPOffline) keeps every file in a cache of its own that outlives the versions:
 // used only when a file is not in this version's cache and the network cannot be reached
 var FILES = 'propria-files';
@@ -24,6 +24,8 @@ self.addEventListener('fetch', function (e) {
   // cache belongs to one VERSION: a new version (sw.js changed) is installed in the background, takes over, and the
   // next page opened is wholly the new one (never yesterday's script with today's page). The pages are kept the same
   // way: the browser looks for a new sw.js on every page opened, and js/ui.js offers to reload when one has come.
+  // the list of what is new (js/ui.js) always from the network: it changes every week
+  if (/\/data\/whatsnew\.json$/.test(url.pathname)) return;
   var nav = req.mode === 'navigate';
   var kept = function (o) { return caches.open(FILES).then(function (c) { return c.match(req, o); }); };
   e.respondWith(caches.open(VERSION).then(function (vc) { return vc.match(req, {ignoreSearch: !fonts && !nav}); }).then(function (hit) {
