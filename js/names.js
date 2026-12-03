@@ -40,13 +40,15 @@
     if (p) s = s.replace(/(Papa|Pontífice|Pontifice) nostro (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' nostro ' + (a || '') + p.abl + (z || ''); })
                 .replace(/(Pope|Pontiff),? (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' ' + (a || '') + p.en + (z || ''); })
                 .replace(/\bN\.( our Pope)/g, p.en + '$1');
+    // the dative, "Pontífici nostro N." (the Litany's prayer, 25 Apr., Rogations)
+    if (p) s = s.replace(/(Pontífici|Pontifici) nostro (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' nostro ' + (a || '') + p.dat + (z || ''); });
     if (b) s = s.replace(/(Antístite|Antistite) nostro (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' nostro ' + (a || '') + b.abl + (z || ''); })
                 .replace(/([Bb]ishop),? (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' ' + (a || '') + b.en + (z || ''); })
                 .replace(/\bN\.( our Bishop)/g, b.en + '$1');
     return s;
   }
   // the same in the page as drawn: text nodes, outside chant (SVG), where "N." follows "Papa nostro", "Antístite nostro" ...
-  var CTX = /(Papa|Pontífice|Pontifice|Antístite|Antistite) nostro\s*$|(Pope|Pontiff|[Bb]ishop),?\s*$/;
+  var CTX = /(Papa|Pontífice|Pontifice|Pontífici|Pontifici|Antístite|Antistite) nostro\s*$|(Pope|Pontiff|[Bb]ishop),?\s*$/;
   function walk(root) {
     if (!root || !document.createTreeWalker) return;
     var tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n, prev = null, d = window.OPNamesDate ? window.OPNamesDate() : null;
@@ -61,7 +63,7 @@
         else if (/^\s*N\.\s*$/.test(t) && prev && CTX.test(prev.nodeValue)) {   // "Orémus pro Pontífice nostro <h>N.</h>"
           var m = CTX.exec(prev.nodeValue), w = m[1] || m[2];
           var x = /Antíst|Antist|ishop/.test(w) ? b : p;
-          if (x) n.nodeValue = t.replace('N.', /Pope|Pontiff|ishop/.test(w) ? x.en : x.abl);
+          if (x) n.nodeValue = t.replace('N.', /Pope|Pontiff|ishop/.test(w) ? x.en : /ici$/.test(w) && x.dat ? x.dat : x.abl);
         }
       }
       prev = n;

@@ -329,9 +329,9 @@
       if (/^Ad Missam/.test(sec.la)) return;
       var office = /^Ad (Matutinum|Laudes|Horas|Completorium)/.test(sec.la);
       var i0 = (sec.blocks || []).filter(function (b) { return b.t === 'I' && /Ex |From /.test(b.en || b.la || ''); })[0];
-      out.push({id: 'hw-' + n, hw: n, la: hwPlain(sec.la), en: hwPlain(sec.en || '') + (office ? ' (the Office)' : ''), src: sec.src || (i0 ? hwPlain(i0.en || i0.la).replace(/^From the /, '') : ''), on: !office});
+      out.push({id: 'hw-' + n, hw: n, la: hwPlain(sec.la), en: hwPlain(sec.en || '') + (office ? ' (the Office)' : ''), src: sec.src || (i0 ? hwPlain(i0.en || i0.la).replace(/^From the /, '') : ''), on: true});   // Joseph, 3 Dec 2026 09:20: the Office hours ticked by default too
     });
-    out.push({id: 'proc-salve', proc: ['salve'], after: true, la: 'Processio de B. M. V. post Completorium', en: 'The Salve Regina procession after Compline (every day)', src: 'Processionarium O.P. 1913, pp. 89-95', on: false});
+    out.push({id: 'proc-salve', proc: ['salve'], after: true, la: 'Processio de B. M. V. post Completorium', en: 'The Salve Regina procession after Compline (every day)', src: 'Processionarium O.P. 1913, pp. 89-95', on: true});   // ticked by default (Joseph, 3 Dec 2026 09:20)
     return out;
   }
   var XTR = [];   // the rites of the day kept in this booklet
