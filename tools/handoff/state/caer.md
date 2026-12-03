@@ -38,12 +38,15 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   Art. II De Receptionibus begins p. 526). [batch 20, helper 6; file p4c2a1.txt; in ORDER after p4c1a7; caer.py intro now
   names "the processions"]. Friars: F58 (end of Mass, third Sunday of the month: the procession of the Blessed Sacrament,
   nn. 1739-1742, 1748-1749), new friarsX condition x 'sun3' (js/app.js, one line after the 'key:' line).
+- Pars IV c.2 a.7 De Officio et Missa et Processione pro Defunctis, whole (§§ I-VII, to the Explicit of the book): nn. 1972-2008,
+  pp. 600-614 (pdf 614-628; OCR run under the lock; proofread on the full page images /tmp/caer/pg/NNN.png). [batch 21, helper 6;
+  file p4c2a7.txt; in ORDER after p4c2a1]. Friars: F59 (C114o), F60-F61 (S1113, the four anniversaries), F62 (C114s, the
+  weekly procession for the dead after Mass).
 - js/app.js (coordinator's request, 3 Dec): friarsLines keeps the citation apart (ln.cite); rubLine draws it with citeNodes(), each
   Caer. number linked to rubrics.html#caer-<n> (class caer-ln). node --check OK; tested Quad3w conv fr=1: 37 links, no errors.
 
 ## Resume here (helper 6 "Mass helper", 3 Dec, from ~11:00)
-- Task 1 DONE (processions, batch 20, see Done). Next, in order: (2) Pars IV c.2 a.7 Masses for the dead, pp. 600-615
-  (pdf 614-629; OCR under the lock first); (3) Pars I c.2 a.3 (nn. 387-423, pp. 104-117; pp. 116-118 from the Krakow djvu),
+- Tasks 1-2 DONE (processions batch 20; the dead batch 21, see Done). Next, in order: (3) Pars I c.2 a.3 (nn. 387-423, pp. 104-117; pp. 116-118 from the Krakow djvu),
   a.4 (nn. 424-458), then the rest of helper 4's list; (4) the anchor before Mass for the blessings of ashes and candles
   (Joseph 09:59) + Caer. friars' lines nn. 1388-1390 / 1619-1624; coordinate with the ashes helper in
   tools/handoff/state/ashes_pope.md; (5) friars' lines for each chapter.
@@ -116,6 +119,13 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   1759b quotations not closed (said in the English); n. 1772c "Capituli, Generalis". Normalised: n. 1751b "collocet ,V."
   (broken opening parenthesis), specks n. 1754 "Completorio, .fiat", n. 1755 "Antiphona,.Fratres", n. 1758 "(si · ipse";
   n. 1764 note "Ora io" (broken t).
+- Helper 6 (the dead, p4c2a7): n. 1977b "Pater noster. (Ord.) totum", "in ea voce. qua"; n. 1978c "legere debent. et";
+  n. 1980 "et supra. vel", "impedita. et"; n. 1982 "Feriis. (uti", "Fratrum. Missa"; n. 1983b "solemnissimam. et", note
+  "suffragetur anima" (= animæ); n. 1985 "Protomartyris. S. Joannis"; n. 1987 "Præsbyterum" (said in the English); n. 2000
+  "determinatam" (said in the English); n. 1979 "Prima Oratio. si". Quotations opened with » instead of «: nn. 1985, 1993c (said
+  in the English); line-initial » continuing a quotation dropped at nn. 1987-1993, 2000, 2001b-e, 2007. Not closed: nn. 1977,
+  1977b (said in the English). Normalised: n. 1976 "Chorosecundum", n. 1978c "uno;. in", n. 1988 "dio" (broken e),
+  n. 1994 "parem" (broken c, = pacem), n. 2007 "A porto" (broken a), n. 2008 "Requiescunt" (read as Requiescant).
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
 - n. 360 note: "26 Jan. 1793" (could be 1795).
 - n. 370 "Feria IV. in Cœna Domini" (= V.; said in the English); n. 369 "Oratio. Festina", "Oratio. Præsta", n. 380 "Oratio. Omnipotens",
@@ -127,6 +137,7 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - n. 737 note 2: S.R.C. "12. Nov. 1831" (confirmed by the same decree printed clearly at n. 816 note, p. 232).
 - n. 763 note 1: "anno Domini 1538" (could be 1338; 1538 fits Fr John of Palencia).
 - n. 1329 note 1: S.R.C. "Jul. 1658" (could be 1638). n. 1331 note: "11 Martii 1836", "16 Mart. 1833".
+- n. 1983b note: "25 Apr. 1781" (the 7 is broken), "4 Maii 1686" (could be 1696).
 ## Footnote ids
 - A footnote's id is its order under the paragraph (#caer-1324-n2 is the 2nd note of n. 1324, printed "(1)" on p. 385, because
   the book numbers notes per page).
