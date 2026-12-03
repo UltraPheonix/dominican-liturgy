@@ -310,3 +310,10 @@ body.shell .sheet .tm-body label:has(#chkEdit) { display: flex; gap: 10px; align
 @media (min-width: 1000px) { .role-ask .sh-roles { grid-template-columns: repeat(4, 1fr); } }
 .role-ask .sh-roles button { font-family: var(--serif); letter-spacing: 0; }
 .role-ask .sh-roles button small { font-family: var(--serif); letter-spacing: 0; font-variant: normal; text-transform: none; font-size: 14px; }
+/* the Holy Week rite and the Office's Breviary: two buttons, like the Calendar */
+body.shell .sheet .seg-cal { border: 0; gap: 8px; display: flex; }
+body.shell .sheet .seg-cal button { border: 1px solid var(--line); border-radius: 10px; padding: 12px 8px; display: flex; flex-direction: column; gap: 2px; align-items: center; background: var(--paper); color: var(--ink); }
+body.shell .sheet .seg-cal button:first-child { border-left: 1px solid var(--line); }
+body.shell .sheet .seg-cal button b { font-weight: 500; font-size: 17px; letter-spacing: .06em; }
+body.shell .sheet .seg-cal button small { font-family: var(--serif); letter-spacing: 0; font-size: 13px; opacity: .8; }
+body.shell .sheet .seg-cal button[aria-checked="true"] { background: var(--rubric); border-color: var(--rubric); color: #fff; }

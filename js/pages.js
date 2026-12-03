@@ -59,6 +59,46 @@
     new MutationObserver(f).observe(node, {childList: true, characterData: true, subtree: true}); f();
   }
 
+
+  // ---- "I am" and "This Mass is", as on the Mass page (Joseph, 3 Dec 2026: the same design everywhere). The choice is
+  // shared with the Mass page (localStorage 'role', 'mform'): the role decides what you see, the form which Mass it is.
+  var ROLES = [['priest', 'Priest', 'The whole Mass with its rubrics'], ['choir', 'Choir', 'The sung propers, in order'],
+    ['pews', 'In the pews', 'Sing the Ordinary and responses; read the rest'], ['friar', 'Friar', 'The Mass with the friars’ rubrics']];
+  var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
+  function load(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  // o: {getForm(), setForm(v), setFriars(on), setLang(v), onChange()}
+  function rolePanel(o) {
+    var roleSeg = el('div', {class: 'sh-roles', role: 'radiogroup', 'aria-label': 'I am'});
+    ROLES.forEach(function (r) { roleSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': r[0]}, [el('b', {text: r[1]}), el('small', {text: r[2]})])); });
+    var formSeg = el('div', {class: 'seg', role: 'radiogroup', 'aria-label': 'This Mass is'});
+    FORMS.forEach(function (f) { formSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': f[0], text: f[1]})); });
+    function mform() { var f = load('mform'); return /^(low|sung|solemn|conv)$/.test(f) ? f : ''; }
+    function defForm(r) { return mform() || (r === 'priest' ? 'low' : r === 'friar' ? 'conv' : 'sung'); }
+    function sync() {
+      var r = load('role'), f = r === 'choir' ? defForm('choir') : o.getForm();
+      roleSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === r ? 'true' : 'false'); });
+      formSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === f ? 'true' : 'false'); });
+      if (o.onChange) o.onChange();
+    }
+    function apply(r, fresh) {
+      o.setForm(r === 'choir' ? '' : defForm(r));
+      if (o.setFriars) o.setFriars(r === 'friar');
+      if (fresh && r === 'pews' && o.setLang) o.setLang('both');
+      if (r === 'pews' && window.ProprOP && ProprOP.redraw) ProprOP.redraw();
+      setTimeout(sync, 50);
+    }
+    roleSeg.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; store('role', b.getAttribute('data-v')); apply(b.getAttribute('data-v'), true); });
+    formSeg.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; store('mform', b.getAttribute('data-v')); if (load('role') !== 'choir') o.setForm(b.getAttribute('data-v')); setTimeout(sync, 50); });
+    function label() {
+      var r = load('role'), rn = r === 'pews' ? 'Pews' : (ROLES.filter(function (x) { return x[0] === r; })[0] || [])[1];
+      var f = o.getForm(), fn = (FORMS.filter(function (x) { return x[0] === f; })[0] || [])[1];
+      return (r === 'choir' || !f ? [rn || 'Choir'] : [rn, fn === 'Conventual' ? 'Conv.' : fn]).filter(Boolean).join(' · ');
+    }
+    // on opening the page: the reader's last choice, unless the address names a form
+    function init() { var r0 = load('role'); if (r0 && r0 !== 'choir' && !/[#&]ordo=/.test(location.hash) && !o.getForm()) apply(r0, false); else if (r0 === 'friar' && o.setFriars) o.setFriars(true); sync(); }
+    return {roles: roleSeg, forms: formSeg, sync: sync, label: label, init: init};
+  }
   // ================================================================ Holy Week
   function holyWeek() {
     var inner = d.querySelector('.content .inner'), pick = d.querySelector('.hw-pick'), days = d.getElementById('hwDays');
@@ -74,7 +114,7 @@
     pop.appendChild(days);
     inner.insertBefore(bar, pick);
     pick.hidden = true;
-    var chip = chipFor(bar, 'Traditional');
+    var chip = chipFor(bar, 'Traditional'), hwLabel = null;
     // the date of each day this year (or next, once Easter is past), as app.js counts it
     function easter(y) {
       var a = y % 19, b = Math.floor(y / 100), c = y % 100, dd = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
@@ -98,8 +138,8 @@
       lab.appendChild(el('span', {class: 'hw-dd', text: s ? s.getAttribute('data-date') : ''}));
       prev.disabled = i <= 0; next.disabled = i >= btns.length - 1;
       btns.forEach(function (x) { x.setAttribute('aria-checked', x === b ? 'true' : 'false'); });
-      var r = rite && rite.querySelector('button.on span');
-      chip.querySelector('.tm-l').textContent = r ? r.textContent : 'Traditional';
+      var r = rite && rite.querySelector('button.on span'), r59 = r && /1959|1955|Restored|Reform/i.test(r.textContent);
+      chip.querySelector('.tm-l').textContent = [hwLabel ? hwLabel() : '', r59 ? r.textContent : ''].filter(Boolean).join(' · ') || (r ? r.textContent : 'Traditional');
     }
     function open(o) { pop.hidden = !o; lab.setAttribute('aria-expanded', o ? 'true' : 'false'); }
     lab.addEventListener('click', function () { open(pop.hidden); });
@@ -125,23 +165,49 @@
     var edit = d.getElementById('chkEdit');
     var oldSecs = Array.prototype.slice.call(sheet.querySelectorAll('.sh-sec'));
     var kept = el('div', {hidden: ''});
+    // the rite, as two buttons like the Calendar: choosing 1959 first makes it available (the page's "Show 1959")
+    var riteSeg = el('div', {class: 'seg seg-cal', id: 'segRite', role: 'radiogroup', 'aria-label': 'Holy Week rite'});
+    [['1939', 'Traditional', 'Missale O.P. 1939'], ['1959', '1959 reform', 'For reference']].forEach(function (x) {
+      riteSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': x[0]}, [el('b', {text: x[1]}), el('small', {text: x[2]})]));
+    });
+    function syncRite() { var on = rite && rite.querySelector('button.on'), v = on ? on.getAttribute('data-r') : '1939'; riteSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === v ? 'true' : 'false'); }); }
+    riteSeg.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b || !rite) return;
+      var v = b.getAttribute('data-v'), t = rite.querySelector('[data-r="' + v + '"]');
+      if (v === '1959' && t && t.hidden && show59) show59.click();
+      t = rite.querySelector('[data-r="' + v + '"]'); if (t) t.click();
+      setTimeout(syncRite, 50);
+    });
+    if (rite) new MutationObserver(syncRite).observe(rite, {attributes: true, subtree: true, attributeFilter: ['class']});
+    syncRite();
+    var keepRite = el('div', {hidden: ''}); if (rite) keepRite.appendChild(rite);
+    var ordoSel = d.getElementById('selOrdo');
+    var RP = rolePanel({
+      getForm: function () { return ordoSel ? ordoSel.value : ''; },
+      setForm: function (v) { if (ordoSel && ordoSel.value !== v) { ordoSel.value = v; ordoSel.dispatchEvent(new Event('change')); } },
+      setFriars: function (on) { if (window.ProprOP && ProprOP.setFriars) ProprOP.setFriars(on); },
+      setLang: function (v) { var b = segLang && segLang.querySelector('[data-v="' + v + '"]'); if (b && b.getAttribute('aria-checked') !== 'true') b.click(); },
+      onChange: function () { draw(); refresh(); }
+    });
+    hwLabel = RP.label;
     var body = el('div', {class: 'tm-body'}, [
-      group('Holy Week', [
-        flat('Rite', [rite], 'The Holy Week of the Missale O.P. (1939). The reform of 1955 can be shown beside it, for reference.'),
-        sw('Show the 1959 reform', 'For reference: the restored Holy Week', chk59)]),
-      group('Reading', [
-        segLang ? flat('Translation', [segLang]) : null,
-        flat('Order of Mass', [d.getElementById('selOrdo')], 'Propers only, or the whole rite with the priest’s part.')]),
-      group('Chants', [
-        row('Kyriale', function () { return selText('selOrd').replace(/\s*\(.*\)$/, ''); }, [field('selOrd'), d.getElementById('kypField')])]),
-      pm ? group('Print & share', [el('div', {class: 'row row-flat'}, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets ›'})])]) : null,
-      edit ? group('Advanced', [sw('Edit the chants', 'The GABC of each chant, to correct it', edit)]) : null
+      group('I am', [RP.roles]),
+      group('This Mass is', [RP.forms]),
+      segLang ? group('Language', [segLang]) : null,
+      group('Holy Week rite', [riteSeg, el('p', {class: 'sh-hint', text: 'The rite of the Missale O.P. (1939). The reform of 1955 (1959 books) is shown for reference only.'})]),
+      group('More choices', [
+        row('Chants', function () { return selText('selOrd').replace(/\s*\(.*\)$/, ''); }, [field('selOrd'), d.getElementById('kypField')]),
+        pm ? row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets ›'})]) : null,
+        edit ? row('Display', function () { return ''; }, [sw('Edit the chants', 'The GABC of each chant, to correct it', edit)]) : null])
     ].filter(Boolean));
+    var keepOrdo = el('div', {hidden: ''}); if (ordoSel) keepOrdo.appendChild(field('selOrdo')); body.appendChild(keepOrdo); body.appendChild(keepRite);
     oldSecs.forEach(function (x) { Array.prototype.slice.call(x.querySelectorAll('select, input, .field')).forEach(function (c) { if (!body.contains(c)) kept.appendChild(c); }); x.remove(); });
     var head = sheet.querySelector('.sheet-head');
     head.parentNode.insertBefore(body, head.nextSibling);
     sheet.insertBefore(kept, body.nextSibling);
     var hwbar = d.getElementById('hwbar'); if (hwbar && !hwbar.querySelector('button:not([hidden]), select')) hwbar.hidden = true;
+    if (ordoSel) ordoSel.addEventListener('change', function () { setTimeout(RP.sync, 30); });
+    setTimeout(RP.init, 600);
     refresh();
   }
 
@@ -161,16 +227,25 @@
     var segLang = d.querySelector('.seg[data-lang]'), pbar = segLang && segLang.closest('.pagebar');
     var date = d.getElementById('date'), cal = d.getElementById('cal');
     var oldSecs = Array.prototype.slice.call(sheet.querySelectorAll('.sh-sec'));
+    var brevSeg = el('div', {class: 'seg seg-cal', id: 'segBrev', role: 'radiogroup', 'aria-label': 'Breviary'});
+    [['1954', '1954', 'Before the 1955 reform'], ['1909', '1909', 'Master Cormier']].forEach(function (x) {
+      brevSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': x[0]}, [el('b', {text: x[1]}), el('small', {text: x[2]})]));
+    });
+    function syncBrev() { var v = riteSel ? riteSel.value : '1954'; brevSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === v ? 'true' : 'false'); }); }
+    brevSeg.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b || !riteSel) return; var v = b.getAttribute('data-v'); if (riteSel.value !== v) { riteSel.value = v; riteSel.dispatchEvent(new Event('change')); } setTimeout(syncBrev, 30); });
+    if (riteSel) riteSel.addEventListener('change', syncBrev);
+    [0, 300, 1200].forEach(function (t) { setTimeout(syncBrev, t); });
+    var keepBrev = el('div', {hidden: ''}); if (riteSel) keepBrev.appendChild(field('rite'));
+    // the same order as the Mass page: who, which book, language, then more choices
     var body = el('div', {class: 'tm-body'}, [
-      group('This day', [
-        row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])]),
-      group('Office', [
-        flat('Breviary', [riteSel], '1954: the Breviary and Antiphonary in force before 1955. 1909: Master Cormier’s Breviary, the old Dominican psalter (its propers are in preparation).')]),
-      group('Reading', [
-        segLang ? flat('Translation', [segLang]) : null,
-        sw('Chant', 'The notes of the Antiphonarium O.P.', chant),
-        sw('A priest or deacon presides', 'His parts are shown as his', priest)])
-    ]);
+      group('Who presides', [sw('A priest or deacon presides', 'His parts are shown as his', priest)]),
+      group('Breviary', [brevSeg, el('p', {class: 'sh-hint', text: '1954: the Breviary and Antiphonary in force before 1955. 1909: Master Cormier’s Breviary, the old Dominican psalter (its propers are in preparation).'})]),
+      segLang ? group('Language', [segLang]) : null,
+      group('Chant', [sw('Show the chant', 'The notes of the Antiphonarium O.P.', chant)]),
+      group('More choices', [
+        row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])
+    ].filter(Boolean));
+    body.appendChild(keepBrev);
     oldSecs.forEach(function (x) { x.remove(); });
     if (pbar) pbar.remove();
     var head = sheet.querySelector('.sheet-head');
