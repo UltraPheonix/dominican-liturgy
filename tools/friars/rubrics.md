@@ -255,11 +255,34 @@ l low).
 - **F47** · last Gospel · "ad verba Evangelii S. Joannis: Et Verbum caro factum est" · Caer. n. 776, p. 221 (Const.); n. 741
   (uncovered whenever the Gospel is read) · They genuflect at Et Verbum caro factum est. · both · smcl
 
+## Holy Week, 1939 (holyweek.html; data/friars.js FH.., key hw = the Mass keys; js/app.js friarsHw)
+Source: Caer. Pars IV c. 1 a. 2 §§ 3-4, a. 3, a. 4, a. 5 (tools/caer/text/p4c1a2.txt ... p4c1a5.txt) and n. 790. Each line goes
+after the HW_TEXT 1939 block whose Latin matches at.re (each checked: exactly one block). Only what the 1939 page does not
+already print (its own rubrics already give e.g. the Penitential Psalms prostrate, the Communion of the friars, the
+prostration after Mortem autem crucis, the kneeling at the repository).
+- **FH1** Quad6 · Epistle In nomine Jesu · "fiat tum ab ipso, tum a cæteris Fratribus genuflexio" · nn. 1417, 775
+- **FH2** Quad6, Quad6t, Quad6w, Quad6f · Emisit spiritum / Exspiravit / Tradidit spiritum · "Fratres vero in Choro prosternant se
+  simul super formas, Chorus contra Chorum" · nn. 790, 1420 (1423, 1424, 1485)
+- **FH3** Quad6f · the solemn prayers · stand turned to the altar, kneel at Flectamus genua (not for the Jews), bow at the name
+  of Jesus · nn. 1486-1487
+- **FH4** Quad6f · Ecce lignum · kneel and bow down on the forms until Crucis, in quo · nn. 790, 1497
+- **FH5** Quad6f · the adoration of the cross: barefoot, three reverences, in order of rank · nn. 1499-1500
+- **FH6**, **FH7** Quad6f · Super omnia; the prayer Respice prostrate · nn. 790, 1502
+- **FH8** Quad6f · back at the altar with the Sacrament: kneel on either side, bow profoundly, candles lit to the end of the
+  Communion · n. 1510
+- **FH9** Quad6h · Prime: "dicatur Oratio Respice, ad quam Fratres inclinent" · n. 1435
+- **FH10** Quad6h · Mandatum: "quæ dum cantantur, Fratres debent sedere in locis suis" · n. 1466
+- **FH11** Quad6h · the Subprior's washing: "Interim Conventus stet cantando versis vultibus ad invicem" · n. 1470
+- **FH12** Quad6h · after the repository: the watch "ante Sepulchrum" (Const. D. 1 C. 1 e) · n. 1453
+- **FH13** Quad6s · Exsultet: "Chorus stet verso vultu ad Altare ... respondeat sicut in Missa" · n. 1526
+- **FH14** Quad6s · the lessons "a quatuor Fratribus senioribus ex his qui sunt in Choro"; the Tracts alternately · nn. 1529, 1531
+- **FH15** Quad6s · the Litany: two friars in surplices; "Fratribus stantibus versis vultibus ad Altare" · n. 1532
+- **FH16** Quad6s · Gloria: "Fratres vero Cappas deponant" · n. 1533
+- **FH17** Quad6s · Alleluia: the community rises at its beginning; the Tract by four friars · n. 1534
+
 ## Other friars' rubrics found, not drawn on the Mass page
-- The Passion: "Quando ille qui legit Passionem pronuntiaverit: Emisit spiritum, Fratres prostrationes super formas faciant"
-  (Caer. n. 790, p. 224); M39 p. 37 n. 2 has the priest and ministers kneel. Holy Week pages are another helper's (hw_qc /
-  passion): reported, not added.
-- Good Friday: the Sanctus particles of the Improperia (n. 779), the Ecce lignum and Respice prostrations (n. 790): Holy Week.
+- The Passion and Good Friday prostrations (n. 790): now drawn on holyweek.html (FH2, FH4, FH6, FH7, below).
+- Good Friday: the Sanctus particles of the Improperia (n. 779): not drawn (the 1939 page prints the Improperia).
 - The Seven Penitential Psalms before Mass (n. 784) and the Litany "ante Missam" (n. 741): not on the Mass page.
 - The SS. Sacramentum exposed during Mass (nn. 799-806): the site's "Sacrament: exposed" option already covers the priest;
   for the choir n. 801-802 (genuflect on both knees when coming or going; stand uncovered): not added (rare).

@@ -128,6 +128,7 @@ page = '''<!DOCTYPE html>
 <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shell.css">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#111111">
@@ -179,6 +180,7 @@ page = '''<!DOCTYPE html>
   </main>
 </div></div>
 <script src="js/ui.js"></script>
+<script src="js/shell.js"></script>
 </body>
 </html>
 ''' % (caer.CSS, ''.join(toc), '\n    '.join(body))

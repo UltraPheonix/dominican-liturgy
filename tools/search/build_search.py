@@ -1,0 +1,57 @@
+#!/usr/bin/env python3
+"""Build data/search.js, the index the search box (js/shell.js) loads on first use.
+Entries: [kind, title, subtitle, url]. Sources: the Masses (data/masses.js), the Kyriale chants, the rubrics and the
+Caeremoniale (rubrics.html section heads and paragraphs, data/rubtext.js), the Processionarium and the prayers."""
+import json, os, re, subprocess
+R = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+def node_json(js):
+    return json.loads(subprocess.check_output(['node', '-e', js], cwd=R))
+masses = node_json("const fs=require('fs');var window={};eval(fs.readFileSync('data/masses.js','utf8'));var D=DOMINICAN;"
+    "var sec={};D.sections.forEach(s=>s.items.forEach(k=>sec[k]=s.title));"
+    "console.log(JSON.stringify({m:Object.keys(D.masses).map(k=>[k,D.masses[k].title||'',D.masses[k].en||'',sec[k]||'']),"
+    "k:D.kyriale.filter(id=>D.chants[id]).map(id=>D.chants[id].i)}))")
+# common English names, so that "candlemas" or "ash wednesday" finds its Mass
+ALIAS = {'S0202': 'Candlemas Purification Presentation', 'Quad0w': 'Ash Wednesday', 'Quad6': 'Palm Sunday', 'Pasc0': 'Easter Sunday',
+  'Dec25_1': 'Christmas Midnight', 'Dec25_2': 'Christmas Dawn', 'Dec25_3': 'Christmas Day', 'Epi': 'Epiphany', 'Asc': 'Ascension',
+  'Pent0': 'Pentecost Whitsunday', 'Pent1': 'Trinity Sunday', 'CorpusChristi': 'Corpus Christi', 'SCJ': 'Sacred Heart',
+  'ChristusRex': 'Christ the King', 'S0815': 'Assumption', 'S1208': 'Immaculate Conception', 'S1101': 'All Saints',
+  'S1102': 'All Souls', 'S0804': 'St Dominic', 'S0307': 'St Thomas Aquinas', 'S0319': 'St Joseph', 'S0629': 'Sts Peter and Paul',
+  'S0624': 'St John the Baptist Nativity', 'S0325': 'Annunciation', 'S1007': 'Rosary', 'Jan1': 'Circumcision New Year',
+  'Dedicatio': 'Dedication of a church', 'Litaniis': 'Rogation days Greater Litanies', 'Dec24': 'Christmas Eve Vigil'}
+out = []
+for k, t, en, s in masses['m']:
+    if not t: continue
+    sub = (en if en and en != t else '') or s
+    if k in ALIAS: sub = ALIAS[k] + ' · ' + sub
+    out.append(['Mass', t, sub, 'index.html#' + k])
+for name in sorted(set(masses['k'])):
+    m = re.match(r'^(Kyrie|Gloria|Credo|Sanctus|Agnus|Ite|Benedicamus)\b.*?\b([IVX]+)$', name)
+    if not m: continue
+    if m.group(1) == 'Credo':
+        out.append(['Kyriale', name, 'Graduale O.P. 1928', 'index.html#&credo=' + m.group(2)])
+    else:
+        out.append(['Kyriale', name, 'Missa ' + m.group(2) + ' · Graduale O.P. 1928', 'index.html#&ord=' + m.group(2)])
+rub = open(os.path.join(R, 'rubrics.html'), encoding='utf8').read()
+for m in re.finditer(r'<section class="rb-sec" id="([^"]+)"><h3 class="rb-h3">(?:<span class="rb-n">([^<]*)</span>\s*)?([^<]*)(?:<span class="rb-h-en">([^<]*)</span>)?', rub):
+    sid, n, la, en = m.groups()
+    kind = 'Cæremoniale' if sid.startswith('caer') else 'Rubric'
+    out.append([kind, ((n + ' ') if n else '') + la.strip(), (en or '').strip(), 'rubrics.html#' + sid])
+try:
+    T = json.loads(re.search(r'window\.RUBTEXT\s*=\s*(\{.*\})\s*;?\s*$', open(os.path.join(R, 'data/rubtext.js'), encoding='utf8').read(), re.S).group(1))
+    for pid, v in T.items():
+        head, body = (v[0], v[1]) if isinstance(v, list) and len(v) > 1 else ('', v if isinstance(v, str) else '')
+        txt = re.sub(r'<[^>]+>', '', body)[:140]
+        kind = 'Cæremoniale' if pid.startswith('caer') else 'Rubric'
+        num = pid.split('-')[-1]
+        out.append([kind, (head + ' ' + num).strip(), txt, 'rubrics.html#' + pid])
+except Exception as e:
+    print('rubtext skipped:', e)
+for f, kind in (('processions.html', 'Procession'), ('prayers.html', 'Prayers')):
+    s = open(os.path.join(R, f), encoding='utf8').read()
+    for m in re.finditer(r'<h2 class="pr-ph" id="([^"]+)">([^<]*)', s):
+        out.append([kind, m.group(2).strip(), '', f + '#' + m.group(1)])
+for t, u in (('Office', 'office.html'), ('Holy Week', 'holyweek.html'), ('Booklets', 'booklet.html'), ('About this site', 'about.html')):
+    out.append(['Page', t, '', u])
+open(os.path.join(R, 'data/search.js'), 'w', encoding='utf8').write(
+    '/* Search index for the search box; built by tools/search/build_search.py. */\nwindow.SEARCH = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n')
+print(len(out), 'entries')

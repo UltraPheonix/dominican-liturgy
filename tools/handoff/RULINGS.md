@@ -206,3 +206,18 @@
 - Queenship as a votive Mass after Septuagesima: keep the Tract "Ego sum" (G50 p. 486) (Joseph).
 - Pushes: from now on push after every major task, once it is done (Joseph, 3 Dec 2026, 00:20).
 - For friars (Joseph, 3 Dec 2026): a weekday repeating the Sunday's Mass with the Office of the feria gets the full ferial prostrations (Caer. n. 787); in 1960 follow M65's Ritus for the friars' Communion (Ecce Agnus Dei, "Corpus Christi. Amen", no Confiteor, venia or prostration), the bow at Et incarnatus est, the Asperges, Flectamus genua and the incensing; at a Low Mass the friars stand for the last Gospel.
+- Joseph, 3 Dec 2026, 07:07:
+  - St Pius X in the 1939 calendar: the PROPER Mass (1933 Missal supplement), with the rank of St Pius V.
+  - Bl. Pius Albertus del Corona: Confessor Bishop.
+  - C44cor Introit: add the T. P. Allelúia, as the Missal (p. 44*) prints it.
+  - 1939 "Dominicae minores": Mass III (G28 p. 126*).
+  - Mass XII: Credo III (p. 153*), so the Advent and Lent Sundays with Kyrie XII take Credo III.
+- Redesign (Joseph, 3 Dec 2026, 07:36-07:55): design "A+E 1" in the site's own look (no blue buttons).
+  - "Propers" is not a form of Mass: it is the Choir's view, chosen under "I am".
+  - Study mode (every rubric open in full) lives in Settings.
+  - Basic rubrics stay in the text of the Mass; the extended (full) rubric text goes in the side column.
+  - iPhone, top of the Mass page: the date, the title and the row of parts only; everything else is in "This Mass".
+  - Translation: one switch with three settings: all Latin / English under each line / all English.
+  - Booklets tab: a builder page (day, form, which booklets, live preview, download). Everything special on the day
+    (procession, Asperges, blessing of candles, ashes, palms, Rogation litanies…) is included by default, each with a box
+    to leave it out.

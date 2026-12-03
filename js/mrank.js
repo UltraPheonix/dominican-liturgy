@@ -406,6 +406,7 @@
       res[iso(d)] = {date: new Date(d), cands: cs, win: win, t: t};
     }
     markResumptions(res);
+    markAnticipated(res, y);
     cache[y] = res;
     return res;
   }
@@ -431,9 +432,12 @@
       var o = res[k], d = o.date, t = o.t;
       if (!isSunday(d) || t.kind !== 'sunday' || o.win.kind === 'temporal' || t.pv >= PV.sundayI) return;
       var md = mmdd(d);
+      // Rubr. III.4 (p. 47): "Item Missa Dominicae IV post Oct. Paschae impeditae ipsa die Dominica dicitur extra Chorum";
+      // "Similiter Missa Dominicae, cujus Homilia infra hebdomadam legi nequit, dicitur ipsa die Dominica extra Chorum" (below,
+      // when no day of the week is vacant). day() adds that Mass (and Advent IV under the Vigil of Christmas).
       if (/^(Nat1|Nat2|Epi1|Pent1|Dec24|Adv4)$/.test(t.key) && (md === '1224' || t.key !== 'Adv4')) return;
       if ((md >= '1225' && md <= '1228') || (md >= '0101' && md <= '0106')) return;
-      if (t.key === 'Pasc5') return;
+      if (t.key === 'Pasc5') { o.extraChorum = true; return; }
       if (o.win.kind === 'tfeast' && o.win.key === t.key) return;
       var best = null;
       for (var j = 1; j < 7; j++) {
@@ -444,6 +448,42 @@
         if (sc != null && (best == null || sc < best.sc)) best = {o: z, sc: sc};
       }
       if (best) best.o.resume = {key: t.key, from: k};
+      else o.extraChorum = true;
+    });
+  }
+  // A Sunday after the Octave of the Epiphany that has no Sunday of its own in January and cannot be resumed after the
+  // Octave of Trinity is anticipated. Missale O.P. 1939, p. 39 (before Dominica I post Oct. Epiphaniae): "Si vero Dominica
+  // Septuagesimae venerit Dominica prima, aut ij. aut iij. post Octavam Epiphaniae; nec tot supersint Dominicae eodem anno a
+  // Dominica xxj. post Octav. Trinit. ad ultimam exclusive, ut illis earum omnium, quae post Octav. Epiphaniae omissae fuerant
+  // ... Officia resumantur: tunc Missa Dominicae primae, aut ij. et iij. post Octav. Epiphaniae dicatur prima vacante die earum,
+  // quae erunt inter diem Octavam Epiphaniae, et Dominicam Septuagesimae illo anno." Rubr. gen. III.4 (p. 47): "Idem fiat
+  // (etiam omissa Homilia) de Missa alicujus Dominicae, quae post Oct. Epiphaniae vel Trinitatis resumi nequit, cujus tamen
+  // Evangelium legitur in fine omnium Missarum, in quibus de tali Dominica facta fuerit Memoria": that day is kept as a day of
+  // resumption (one or two conventual Masses, private Masses of the day with a Memoria of the Sunday or of the Sunday with a
+  // Memoria of the day), and the Sunday's Gospel ends every Mass that commemorates it (XVI.2, p. 55, "Dominicae anticipatae").
+  // (The Trinity side never arises: the Missal always has at least 22 Sundays after the Octave of Trinity, and the 22nd is
+  // always said last, p. 305.) A vacant day is one on which an impeded Sunday's Mass could be resumed (solemnityForHomily),
+  // not already taken by a resumption; Our Lady's Saturday only if no other day is vacant. Keys: the Roman count (Epi2 = the
+  // Missal's "Dominica prima post Oct. Epiphaniae").
+  function markAnticipated(res, y) {
+    var had = {}, E = easter(y), sept = addDays(E, -63);
+    Object.keys(res).forEach(function (k) {
+      var o = res[k];
+      if (o.date.getFullYear() !== y || !isSunday(o.date)) return;
+      (o.t.keys || []).forEach(function (x) { var m = /^Epi([2-6])r?$/.exec(x); if (m) had[m[1]] = 1; });
+    });
+    [2, 3, 4, 5, 6].filter(function (n) { return !had[n] && MASSES['Epi' + n]; }).forEach(function (n) {
+      var first = null, sat = null;
+      for (var d = new Date(y, 0, 14); d < sept && !first; d = addDays(d, 1)) {
+        var z = res[iso(d)];
+        if (!z || isSunday(d) || z.resume) continue;
+        var sc = solemnityForHomily(z, d);
+        if (sc == null) continue;
+        if (sc === 10) { if (!sat) sat = z; continue; }
+        first = z;
+      }
+      var at = first || sat;
+      if (at) at.resume = {key: 'Epi' + n, from: null, anticipated: true};
     });
   }
 
@@ -742,9 +782,13 @@
         add(win.key, 'Feast');
       } else if (/classis/.test(priv)) {
         add(win.key, 'In choir: the feast');
-        add(feriaKey, 'Outside choir: ' + feriaLab, {title: onVigil ? vigil.title : ''});
+        // "Si tamen Officium occurrens sit Totum Duplex I aut II classis ... Missa privata de Feria vel Vigilia non permittitur"
+        // (Rubr. IV.2, p. 47); the Rogations: "Missae privatae non permittuntur de Rogationibus" (IV.4, p. 48)
+        add(feriaKey, 'Outside choir: ' + feriaLab + (feriaKey === 'Litaniis' ? ' (not as a private Mass, Rubr. IV.4)' : ' (not as a private Mass, Rubr. IV.2)'), {title: onVigil ? vigil.title : '', noPrivate: true});
       } else {
-        add(feriaKey, 'In choir: ' + feriaLab, {title: onVigil ? vigil.title : ''});
+        // (IV.4, p. 48: "In omnibus Litaniarum diebus, dummodo Officium de Feria dictum non fuerit, Missae privatae non
+        // permittuntur de Rogationibus"; the Vigil of the Ascension is not the Rogation Mass)
+        add(feriaKey, 'In choir: ' + feriaLab + (feriaKey === 'Litaniis' ? ' (not as a private Mass, Rubr. IV.4)' : ''), {title: onVigil ? vigil.title : '', noPrivate: feriaKey === 'Litaniis'});
         add(win.key, 'Outside choir: the feast');
       }
     } else if (win.kind === 'octave' && (t.lent || t.ember || t.rogation || vigil)) {
@@ -762,10 +806,14 @@
         add(tKey, t.season === 'adv' ? 'Mass of the Sunday' : 'Mass of the preceding Sunday');
         // the votive Masses of the ferias (Rubr. V.1)
         if (!rq && !vigil && t.season !== 'adv') {
-          if (d.getDay() === 4) { add('C62s', 'Votive: the Blessed Sacrament'); add('C64s', 'Votive: Christ the High Priest'); }
+          var wv = {weeklyVotive: true};
+          if (d.getDay() === 4) { add('C62s', 'Votive: the Blessed Sacrament', wv); add('C64s', 'Votive: Christ the High Priest', wv); }
           // Feria III de S. P. N. Dominico (M39 pp. 64*-66*); Feria VI de sancta Cruce, feriali ritu (pp. 51*-53*)
-          if (d.getDay() === 2) add('C64dom', 'Votive: St Dominic');
-          if (d.getDay() === 5) add('C51cruc', 'Votive: the Holy Cross');
+          if (d.getDay() === 2) add('C64dom', 'Votive: St Dominic', wv);
+          // Feria IV de S. Thoma Aquinate (V.1, p. 48; Missae votivae, p. 39*: "Feria IV de S. Thoma Aquin., die 7 Martii"):
+          // the Mass of 7 March in its votive form (p. 393: "Et in Secreta, loco Solemnitate, dicatur Commemoratione")
+          if (d.getDay() === 3) add('S0307', 'Votive: St Thomas Aquinas', {weeklyVotive: true, votivePA: true});
+          if (d.getDay() === 5) add('C51cruc', 'Votive: the Holy Cross', wv);
         }
       } else {
         add(t.ember || t.rogation || t.lent ? feriaKey : tKey, '');
@@ -776,6 +824,15 @@
     } else {
       add(win.key, win.kind === 'octday' ? 'Octave day' : '');
     }
+    // an impeded Sunday whose Mass is said outside choir on the day itself (Rubr. III.4, p. 47; markResumptions): Advent IV
+    // under the Vigil of Christmas ("proprio ritu"), Dom. IV post Oct. Paschae, and a Sunday whose Homily cannot be read
+    // within the week
+    if (o.extraChorum && t.kind === 'sunday' && win.key !== t.key && has(t.key)) add(t.key, 'Outside choir: the Sunday (Rubr. III.4, p. 47)');
+    // "Si in Dominica IV Adventus evenerit Vigilia Nativitatis Domini, in Choro dicitur Missa Vigiliae, extra Chorum Missa de
+    // Dominica proprio ritu" (III.4, p. 47; p. 16); in the Vigil's Mass "Haec Oratio sola dicatur, nisi Vigilia venerit in
+    // Dominica, quia tunc fiet Memoria Dominicae in Missis privatis" (p. 16): commemorated below, privateOnly
+    var adv4 = tKey === 'Dec24' && d.getDay() === 0 && has('Adv4');
+    if (adv4) add('Adv4', 'Outside choir: the Sunday (Rubr. III.4, p. 47)');
     // All Souls: three Masses (Rubr. VI.1)
     if (win.allSouls) { add('S1102_2', 'Second Mass'); add('S1102_3', 'Third Mass'); }
     // Christmas: three Masses
@@ -787,7 +844,8 @@
     var a = anniversaries(d.getFullYear())[iso(d)];
     if (a && a.key) {
       // the label says which conventual Mass it is; the Anniversary's own title (Kalendarium) goes in title (qc_ui C10)
-      if (freeFeria(o) && !bvm) masses = masses.filter(function (m) { return m.key !== 'C114s'; }), masses.unshift({key: a.key, label: 'The one conventual Mass', title: a.title, anniv: true, missing: !has(a.key)});
+      // (and no weekly votive Mass: V.1, p. 48, "In Feriis minoribus, in quibus nec ... Missa pro defunctis celebranda est")
+      if (freeFeria(o) && !bvm) masses = masses.filter(function (m) { return m.key !== 'C114s' && !m.weeklyVotive; }), masses.unshift({key: a.key, label: 'The one conventual Mass', title: a.title, anniv: true, missing: !has(a.key)});
       else add(a.key, 'Second conventual Mass (sung)', {anniv: true, title: a.title});
     }
     // the Mass of an impeded Sunday resumed on this day (Rubr. III.3-4): on ferias, within octaves and on feasts and octave
@@ -797,10 +855,10 @@
       var rest = masses.filter(function (m) { return m.key !== rk && !m.anniv; }), an = masses.filter(function (m) { return m.anniv; });
       masses = [];
       if (single) {
-        add(rk, 'Mass of the Sunday (resumed, Rubr. III.3)');
+        add(rk, o.resume.anticipated ? 'Mass of the Sunday that cannot be resumed (Missal p. 39; Rubr. III.4, p. 47)' : 'Mass of the Sunday (resumed, Rubr. III.3)');
         rest.forEach(function (m) { if (m.key !== 'C114s') add(m.key, 'Private Masses may be of the day', {title: m.title}); });
       } else {
-        add(rk, 'In choir: the Sunday (resumed, Rubr. III.4)');
+        add(rk, o.resume.anticipated ? 'In choir: the Sunday that cannot be resumed (Missal p. 39; Rubr. III.4, p. 47)' : 'In choir: the Sunday (resumed, Rubr. III.4)');
         rest.forEach(function (m) { add(m.key, 'Outside choir: ' + (m.label ? m.label.replace(/^(In|Outside) choir: /, '') : 'the feast'), {title: m.title}); });
       }
       an.forEach(function (m) { masses.push(m); });
@@ -815,9 +873,22 @@
       commems.push({key: c.key || null, title: c.title || '', rank: c.rank || '', kind: kind || c.kind, pv: c.pv || 0, okind: c.kind});
     };
     if (win.kind !== 'temporal' && t.kind === 'sunday') pushC({key: t.key, title: 'Dominica', rank: ''}, 'sunday');
+    if (adv4) commems.push({key: 'Adv4', title: 'Dominica IV Adventus', rank: '', kind: 'sunday', pv: 0, okind: 'temporal', privateOnly: true});
+    // the Sunday after the Epiphany that cannot be resumed (markAnticipated): "Missae autem privatae dici possunt aut de Officio
+    // diei cum Memoria Dominicae aut de ipsa Dominica cum Memoria Officii diei" (Rubr. III.4, p. 47); its Gospel ends every Mass
+    // that commemorates it (XVI.2, p. 55; js/app.js lastGospelOf39)
+    // Both this and a resumed Sunday are commemorated only in the private Masses of the day: the conventual Mass is the
+    // Sunday's, or, on a day of two conventual Masses, that of the day is said "sine Memoria" of the Sunday (III.4 -> IV.2;
+    // Ordo 1944, 24 Jan.: "2-a Missa conv. extra Chorum de festo cum 2-a Or. S. Timothei ... Missae privatae ad libitum: aut
+    // de Dom. ... aut de festo cum 2-a Or. Dom., 3-a S. Timothei"; 14 Jul. likewise)
+    if (o.resume && has(o.resume.key)) commems.push({key: o.resume.key, title: 'Dominica ' + ((MASSES[o.resume.key] || {}).title || ''), rank: '', kind: 'sunday', pv: 0, okind: 'temporal', anticipated: !!o.resume.anticipated, resumedSunday: !o.resume.anticipated, privateOnly: true});
     // in Advent a solemn octave (the Immaculate Conception) is commemorated before the feria (Ordo 1944, 11 Dec. "In Missa
     // mem. oct. et fer."; 13 Dec. "2-a Or. oct., 3-a fer.")
     if (t.season === 'adv') cs.forEach(function (c) { if (c.kind === 'octave' && c !== win && c.pv >= 25) pushC(c, 'octave'); });
+    // an impeded Duplex (or above) goes before the major feria (VIII.1: "servetur ordo, ut in Officio diei"; Ordo 1944, 20 Mar.:
+    // "m. B. Ambrosii Sans. C. O. N. (Dupl. imped.) et fer." and "Missa priv. de festo tantum cum 2-a Or. B. Ambrosii, 3-a fer.";
+    // 16 May: "m. S. Joannis Nep. et Rog.")
+    if (win.kind !== 'temporal' && t.major) cs.forEach(function (c) { if ((c.kind === 'feast' || c.kind === 'tfeast') && c !== win && c.pv >= RANK_PV.Duplex) pushC(c, 'feast'); });
     if (win.kind !== 'temporal' && t.major) pushC({key: tKey, title: 'Feria', rank: ''}, 'feria');
     if (vigil && win !== vigil && !(/I classis/.test(priv))) pushC(vigil, 'vigil');
     // the octaves: a privileged octave is commemorated before the impeded feast of the day, any other after it (Ordo 1944,

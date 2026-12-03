@@ -34,6 +34,68 @@ display only in js/app.js Holy Week functions (and appended Holy Week-scoped sty
 - Verified at stop: `node --check js/app.js` OK; data/holyweek_text.js parses; all gabc/op-hw-* and op-exsultet-* compile
   (gregorio); every day loads in Chrome with 0 console errors.
 
+## Session 3 Dec 2026 (resumed; in progress)
+Thursday fixes so far (all rebuilt with build.py; node --check on generators OK):
+- Lamentation lessons I-III: text no longer in a "Textus et versio" fold (Quad6h_ten.src), like Lessons IV-IX.
+- Mass labels: "Missa: ..." prefixes dropped; Thursday/Saturday Collect, Postcommunion, Epistle and Gospel labels now in the
+  Palm-Monday style ("Dóminus vobíscum · Orémus · Oratio", "Postcommunio", "Léctio Epístolæ ...", "Dóminus vobíscum ·
+  Sequéntia ..."). Other Thursday labels: "Ad absolutionem:/Ad Mandatum:/Ad repositorium:" prefixes replaced by the
+  same " · " style (Quad6h*.src).
+- Thursday Collect: its chant (which sings Dóminus vobíscum. Orémus.) now stands above the "Orémus." text line, as on the
+  other days (M39 p. 161 prints "Orémus  Oratio" over the Collect).
+- Gospel title line "✠ Sequéntia ..." now above its chant (Quad6h, Quad6m), as the lesson titles.
+- Spelling to the Missal: cena / cenávit (M39 pp. 161, 162, 164: "Domínicam cenam", "postquam cenávit", "Et cena facta",
+  "surgit a cena"; Vespers "Cenántibus", p. 165), "obédiens" (p. 162), "exémplum" lower case (p. 164), "incœpta"
+  (p. 160). gabc op-hw-quad6h-05, -06 regenerated (gen_quad6h_rites.js pointing text: cena).
+- op-hv-considerabam.gabc: the bar sat on the syllable "qui" (drawn as "qui" in red under a bar); moved before it
+  (Triduum p. 79 prints "e-rat | qui cognósceret me").
+Tools: /tmp/hwqc/scripts/cmp.py (text vs OCR; OCR=/tmp/hwqc/tri_all.txt for the Triduum, tesseract of pdf pp. 3-70),
+/tmp/hwqc/scripts/shoot2.py OUT DAY desk|phone FROM TO (strips + montages).
+- Ablutio responsories op-abl-r01..r10: the "*" carried the last syllable's notes ("ma: *(eed)"); the page's gabc filter
+  turned that into an empty "^" syllable, and in r03 a stray hyphen was drawn ("nostras: *-"). Now "ma:(eed) *(:)", the
+  form every other gabc on the site uses. (Old copies /tmp/hwqc/gabc_abl_before/.) Renderer note for main: app.js
+  exsurgeGabc's last "*" regex backtracks over the optional "^" (lookahead should be [^(^]); not changed (not HW-scoped).
+- Pange lingua (Thursday procession): Latin text + English block added above the chant, source "Triduum O.P. 1927,
+  pp. 72-74" (English: AI translation, labelled). Thursday DONE (desktop all screens seen).
+Good Friday (Quad6f):
+- Vexilla Regis: the Missal p. 178 gives only the incipit ("incipiatur Hymnus Vexílla Regis pródeunt"); the Triduum pp.
+  206-208 prints all 7 strophes with notes. Added the Latin text block (Triduum) + English (AI translation, labelled);
+  label "Vexilla Regis (Triduum O.P. 1927, pp. 206-208)".
+- Tantum ergo label: "(Triduum O.P. 1927, p. 206: "pag. 72", the melody of Maundy Thursday)" (p. 206: "intonante Tantum
+  ergo Sacraméntum, pag. 72, Conventus totam hanc Strophen cantaverit"; Missal p. 177 likewise).
+- Réspice text after Super ómnia: punctuation to the Missal p. 177 ("tuam; pro qua ... nocéntium : et Crucis"); it had the
+  Wednesday p. 160 pointing. Chant unchanged (Triduum p. 205).
+- Text vs Missal OCR pp. 166-179: no other differences. Desktop screens from the Solemn Prayers to the end seen: fine.
+- (helper 2, 3 Dec morning) Desktop screens of the Lessons/Tracts (/tmp/hwqc/after/f_desk_a) and of the Adoration to the
+  end after the Vexilla/Réspice edits (/tmp/hwqc/after/f_desk_c) seen: fine, 0 undrawn, 0 console errors.
+- op-vexilla.gabc made to match the Triduum it is labelled with (pp. 206-208, read on the scan, pdf pp. 106-107): the
+  Antiphonarium transcription had half bars "(;)" where the Triduum prints quarter bars after lines 1 and 3 of each
+  strophe -> "(,)"; the Triduum's double bar after the cantor's intonation "pródeunt" (p. 206) -> "(::)"; "Crucis" capital
+  (strophes 1 and 7, as printed); the <alt> "Ad sequentem Stropham genuflectatur." before strophe 6 removed (the Triduum,
+  p. 207, prints "6. O crux ave" with no rubric; the <alt> also kept "6." from being drawn red like the other numbers).
+  gregorio OK. Old copy /tmp/hwqc/gabc_vex_before/.
+- Noted, not changed (site-wide design in js/names.js: "Chant ... is not changed"): the Pope prayer's text shows
+  "Papa nostro Leóne" but its chant sings "N.". Question for Joseph.
+- Good Friday DONE on desktop.
+Holy Saturday (Quad6s), helper 2, 3 Dec morning; desktop screens /tmp/hwqc/after/s_desk (all 18 montages seen):
+- Found already done by the stopped helper at 07:20 (not logged before): op-exsultet-3 "divísus" (Missal p. 182; the
+  Triduum p. 264 prints "divísos"; header comment says so) and op-exsultet-5 "Chri stum" -> "Christum".
+- op-exsultet-5: the Triduum p. 268 (pdf 137, read at 300 dpi) ends the Exsultet with a sung "℟. Amen." on its own
+  staff, notes e f (c3 clef); the gabc stopped at "sæculórum." -> added "<sp>R/</sp>. A(e)men.(f) (::)". gregorio OK.
+  Old copy /tmp/hwqc/op-exsultet-5.pre_amen.gabc.
+- Lesson I chant showed "multiplicámini,;": the Triduum p. 270 prints "multiplicámini, ʒ et repléte" and the flex is drawn
+  as ";" -> gen_quad6s.js pt now "multiplicámini ‡" (comment added); op-hw-quad6s-02 regenerated in scratch /tmp/hwsite2
+  (diff: that one word only), copied in. node --check OK, gregorio OK.
+- Gospel title line "✠ Sequéntia ... Matthǽum. c. 28" stood below its chant: moved above it, as Thursday and Monday.
+- Labels to the Palm-Monday " · " style (Quad6s.src, Quad6s_font.src): Epistle "Léctio Epístolæ beáti Pauli Apóstoli ad
+  Colossénses · ...", Gospel "Dóminus vobíscum · Sequéntia sancti Evangélii secúndum Matthǽum · ...", lesson orations
+  "Orémus · Oratio post Lectionem I: ...", Vespers "Dóminus vobíscum · Orémus · Postcommunio · ...", the font blessing's
+  "Ad fontem:/Benedictio fontis:" prefixes dropped (the section head says it), f4's doubled "(tonus solemnis
+  Præfationis)" and stray "Deus: ·" removed, "Præfatio, X" -> "Præfatio · X". Rebuilt; outline diff = these lines only.
+- Checked and kept as printed: litany repeats (Sancte Pater Dominice x2, Sancta Catharina x3, Sancta Agnes x2: Missal OCR
+  lines 26828-26884), font prayer "Fílium tuum. Qui tecum" (Appendix, as printed), the two Concede texts (ruling).
+- Holy Saturday DONE on desktop.
+
 ## Left, in order
 1. **Maundy Thursday** (Quad6h): desktop strips 0-1 of /tmp/hwqc/before seen (Tenebrae fine). Still to look at: the Mass
    (pp. 160-166 = pdf 113-116), procession, Vespers, Ablutio, Mandatum, Compline. Noted, not yet judged: the three Lamentation

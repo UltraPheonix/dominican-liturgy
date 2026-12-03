@@ -1,0 +1,213 @@
+[
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0727",
+   "color"
+  ],
+  "old": "white",
+  "new": "red",
+  "src": "M39 De coloribus 2 (p. 56): \"Colore rubeo utimur ... In omnibus festis sanctorum Martyrum\"; the Mass, 1954 leaf \"Die 27 Julii\" (pdf 367-368): \"BB. Josephi, Melchioris Episcoporum Ord. Praed. et Sociorum Martyrum\"",
+  "why": "martyrs: red (rubric_audit.md, De coloribus 2)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C114t"
+  ],
+  "op": "add",
+  "old": null,
+  "new": {
+   "title": "Missa pro Defunctis in die tertio, septimo et trigesimo depositionis",
+   "en": "Mass for the Dead on the third, seventh and thirtieth day after the burial",
+   "page": "114*-116*",
+   "conf": "missal",
+   "note": "Missale O.P. (1939), p. 116*: \"In die tertio, septimo, et trigesimo depositionis defuncti dicitur Missa praecedens, exceptis Orationibus, quae dicuntur ut sequitur\" (Rubr. gen. XII.3, p. 53: for a Pope, a Bishop or a priest the prayer of the day of death, XII.2).",
+   "parts": {
+    "in": [
+     {
+      "id": 6527
+     }
+    ],
+    "gr": [
+     {
+      "id": 6258
+     }
+    ],
+    "tr": [
+     {
+      "id": 7107
+     }
+    ],
+    "se": [
+     {
+      "id": 6704
+     }
+    ],
+    "of": [
+     {
+      "id": 6575
+     }
+    ],
+    "co": [
+     {
+      "id": 6519
+     }
+    ]
+   },
+   "extras": [
+    6001,
+    "op-g28-requiem-gr-inmemoria",
+    6367
+   ],
+   "req": [
+    "in",
+    "gr",
+    "tr",
+    "se",
+    "of",
+    "co"
+   ],
+   "readings": [
+    {
+     "type": "Lesson",
+     "ref": "Ad Thessalonicenses 1 4: 13-18",
+     "m39": true
+    },
+    {
+     "type": "Gospel",
+     "ref": "Joannes 11: 21-27",
+     "m39": true
+    }
+   ]
+  },
+  "src": "M39 p. 116* (pdf 426), \"In die tertio, septimo, et trigesimo depositionis defuncti dicitur Missa praecedens, exceptis Orationibus, quae dicuntur ut sequitur\"; Rubr. gen. XII.3 (p. 53)",
+  "why": "the Mass of the 3rd, 7th and 30th day (rubric_audit.md XII.3): the day-of-death Mass with its own prayers"
+ },
+ {
+  "file": "data/orations.js",
+  "path": [
+   "C114t"
+  ],
+  "op": "add",
+  "old": null,
+  "new": {
+   "src": "Missale O.P. (1939), p. 116* (In die tertio, septimo, et trigesimo depositionis defuncti; read on the scan, pdf 426); English after the St Dominic Missal (1959), checked against the Latin",
+   "or": [
+    "Quǽsumus, Dómine, ut ánimæ fámuli tui N. cujus depositiónis diem tértium, vel (séptimum, vel trigésimum) commemorámus: Sanctórum atque electórum tuórum largíri dignéris consórtium; et rorem misericórdiæ tuæ perénnem infúndas: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "We beseech You, O Lord, that You would be pleased to grant fellowship with Your saints and elect to the soul of Your servant N. whose burial three (or seven, or thirty) days since we commemorate; and that You would pour upon it the everlasting dew of Your mercy: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "se": [
+    "Múnera, quǽsumus Dómine, quæ tibi pro ánima fámuli tui N. offérimus, placátus inténde: ut remédiis purgáta cæléstibus, in tua pietáte requiéscat. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Look favorably, we beseech You, O Lord, on the offering we make on behalf of the soul of Your servant N. that being purified by these heavenly remedies, he (she) may rest in Your mercy: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "pc": [
+    "Súscipe Dómine preces nostras pro ánima fámuli tui N.: ut si quæ ei máculæ de terrénis contágiis adhæsérunt; remissiónis tuæ misericórdia deleántur: Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.",
+    "Receive our prayers, O Lord, on behalf of the soul of Your servant N. that if it be still soiled by any stains of earth, these may be blotted out by Your merciful forgiveness: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever."
+   ],
+   "en_src": {
+    "or": "dm",
+    "se": "dm",
+    "pc": "dm"
+   }
+  },
+  "src": "M39 p. 116* (pdf 426), \"In die tertio, septimo, et trigesimo depositionis defuncti dicitur Missa praecedens, exceptis Orationibus, quae dicuntur ut sequitur\"; Rubr. gen. XII.3 (p. 53); English St Dominic Missal (1959) (tools/orat39/dm_prayers.json)",
+  "why": "the Mass of the 3rd, 7th and 30th day (rubric_audit.md XII.3): the day-of-death Mass with its own prayers"
+ },
+ {
+  "file": "data/readings33.js",
+  "path": [
+   "C114t"
+  ],
+  "op": "add",
+  "old": null,
+  "new": [
+   {
+    "type": "Lesson",
+    "ref": "Ad Thessalonicenses 1 4: 13-18",
+    "title": "Léctio Epístolæ beáti Pauli Apóstoli ad Thessalonicénses.",
+    "title_en": "Lesson from the Epistle of blessed Paul the Apostle to the Thessalonians.",
+    "la": "Fratres: Nólumus vos ignoráre de dormiéntibus, ut non contristémini sicut et céteri, qui spem non habent. Si enim crédimus quod Jesus mórtuus est, et resurréxit: ita et Deus eos, qui dormiérunt per Jesum, addúcet cum eo. Hoc enim vobis dícimus in verbo Dómini, quia nos, qui vívimus, qui resídui sumus in advéntum Dómini, non præveniémus eos, qui dormiérunt. Quóniam ipse Dóminus in jussu, et in voce Archángeli, et in tuba Dei descéndet de cælo: et mórtui, qui in Christo sunt, resúrgent primi. Deínde nos, qui vívimus, qui relínquimur, simul rapiémur cum illis in núbibus óbviam Christo in áera, et sic semper cum Dómino érimus. Itaque consolámini ínvicem in verbis istis.",
+    "en": "Brethren: We will not have you ignorant concerning them that are asleep, that you be not sorrowful, even as others who have no hope. For if we believe that Jesus died, and rose again; even so them who have slept through Jesus, will God bring with him. For this we say unto you in the word of the Lord, that we who are alive, who remain unto the coming of the Lord, shall not prevent them who have slept. For the Lord himself shall come down from heaven with commandment, and with the voice of an archangel, and with the trumpet of God: and the dead who are in Christ, shall rise first. Then we who are alive, who are left, shall be taken up together with them in the clouds to meet Christ, into the air, and so shall we be always with the Lord. Wherefore, comfort ye one another with these words.",
+    "p33": null,
+    "src": "Missale O.P. 1939, p. 114*; Vulgate and Douay-Rheims verses"
+   },
+   {
+    "type": "Gospel",
+    "ref": "Joannes 11: 21-27",
+    "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
+    "title_en": "Continuation of the holy Gospel according to John.",
+    "la": "In illo témpore: Dixit Martha ad Jesum: Dómine, si fuísses hic, frater meus non fuísset mórtuus: sed et nunc scio, quia quæcúmque popósceris a Deo, dabit tibi Deus. Dicit illi Jesus: Resúrget frater tuus. Dicit ei Martha: Scio quia resúrget in resurrectióne in novíssimo die. Dixit ei Jesus: Ego sum resurréctio et vita: qui credit in me, etiámsi mórtuus fúerit, vivet: et omnis, qui vivit, et credit in me, non moriétur in ætérnum. Credis hoc? Ait illi: Utique Dómine, ego crédidi, quia tu es Christus Fílius Dei vivi, qui in hunc mundum venísti.",
+    "en": "At that time: Martha therefore said to Jesus: Lord, if thou hadst been here, my brother had not died. But now also I know that whatsoever thou wilt ask of God, God will give it thee. Jesus saith to her: Thy brother shall rise again. Martha saith to him: I know that he shall rise again, in the resurrection at the last day. Jesus said to her: I am the resurrection and the life: he that believeth in me, although he be dead, shall live: And every one that liveth, and believeth in me, shall not die for ever. Believest thou this? She saith to him: Yea, Lord, I have believed that thou art Christ the Son of the living God, who art come into this world.",
+    "p33": 737
+   }
+  ],
+  "src": "M39 p. 116* (pdf 426), \"In die tertio, septimo, et trigesimo depositionis defuncti dicitur Missa praecedens, exceptis Orationibus, quae dicuntur ut sequitur\"; Rubr. gen. XII.3 (p. 53) (\"Missa praecedens\": the readings of p. 115*)",
+  "why": "the Mass of the 3rd, 7th and 30th day (rubric_audit.md XII.3): the day-of-death Mass with its own prayers"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items"
+  ],
+  "old": [
+   "C62s",
+   "C64s",
+   "C68s",
+   "C75s",
+   "C79s",
+   "C82s",
+   "C85s",
+   "C89s",
+   "C93s",
+   "C104s",
+   "C110s",
+   "C114s",
+   "C114o",
+   "C114a",
+   "C114a2",
+   "C64dom",
+   "C51cruc",
+   "C39trin",
+   "C44cor",
+   "C47pass",
+   "C50nom",
+   "C61ang",
+   "C62jos",
+   "C63pp"
+  ],
+  "new": [
+   "C62s",
+   "C64s",
+   "C68s",
+   "C75s",
+   "C79s",
+   "C82s",
+   "C85s",
+   "C89s",
+   "C93s",
+   "C104s",
+   "C110s",
+   "C114s",
+   "C114o",
+   "C114a",
+   "C114a2",
+   "C114t",
+   "C64dom",
+   "C51cruc",
+   "C39trin",
+   "C44cor",
+   "C47pass",
+   "C50nom",
+   "C61ang",
+   "C62jos",
+   "C63pp"
+  ],
+  "src": "M39 p. 116* (pdf 426), \"In die tertio, septimo, et trigesimo depositionis defuncti dicitur Missa praecedens, exceptis Orationibus, quae dicuntur ut sequitur\"; Rubr. gen. XII.3 (p. 53)",
+  "why": "list the Mass among the Masses for the dead"
+ }
+]

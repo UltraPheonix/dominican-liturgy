@@ -83,3 +83,6 @@ index.html, booklet.html if needed. No push.
   - Caer. O.P. 1869, n. 776, p. 221  [F47]
 - 3 Dec ~02:50: mass_sweep (port 8768) cases 224 flagged 0 (after all edits). Coordinator asked for no browser for 20 min
   from ~02:50: none launched since. DONE apart from the linking TODO and Joseph's answers to Q1-Q6 (tools/friars/rubrics.md).
+- 3 Dec (caer helper 3): Holy Week lines FH1-FH17 in data/friars.js (1939 holyweek.html; js/app.js friarsHw), listed in
+  tools/friars/rubrics.md "Holy Week, 1939"; each cites Caer. and links rubrics.html#caer-<n>. Chrome (under lock): Quad6 2,
+  Quad6t 1, Quad6w 1, Quad6h 4, Quad6f 7, Quad6s 5 lines with fr=1, none with fr=0; no console errors.

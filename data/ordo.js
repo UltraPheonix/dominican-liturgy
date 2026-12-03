@@ -5,7 +5,8 @@
    if limits a line to a circumstance: chosen on the Mass page, tab (the Sacrament in the tabernacle on this altar), exp (exposed),
    sac (either), pope, bp (a Cardinal Legate, Patriarch, Archbishop or Bishop in his jurisdiction), prel (either), mo (the Master
    of the Order), one (one acolyte), full (acolytes and thurifer); or of the day, req (a Mass for the Dead), flect (Flectamus genua),
-   sp (a Prayer over the people), adjuva (the Tract Domine non secundum), veni (the Alleluia Veni Sancte Spiritus), nogl (no Gloria),
+   sp (a Prayer over the people), onepr (one Postcommunion only, no Prayer over the people), nogp (no Gloria Patri at the Introit:
+   a Requiem, Passiontide de Tempore), adjuva (the Tract Domine non secundum), veni (the Alleluia Veni Sancte Spiritus), nogl (no Gloria),
    sun (Sunday), dup (a Double or higher), td (Totum Duplex), sd (Sunday or Double), thur (a day with incense: Sundays, Simple feasts
    and above, the weekday votive Masses of the Order), sol (the greatest feasts), chgl / chky / chin (the subdeacon brings the
    chalice during the Gloria / during the Kyrie / at the entrance); "!" negates, "," joins (all must hold).
@@ -67,8 +68,10 @@ window.ORDO = {
     {"r": "This prayer said, he kisses the altar, first signing it in the middle with his right thumb; and standing erect he signs himself, and going to the book with hands joined before his breast, begins the Office, or Introit, of the Mass."}
   ], adv: [
     {"m": "l", "r": "He returns to the middle of the altar, uncovers his head, and says secretly:", "ref": ["praeparatio-ii-10"]},
-    {"m": "mc", "if": "!chin,!req", "r": "When the choir begins the Gloria Patri of the Introit, the ministers go to the altar: the acolytes with their candles, the subdeacon with the Gospel book, the deacon with the Missal, and last the priest.", "ref": ["ministri-iii-1"]},
-    {"m": "mc", "if": "chin,!req", "r": "When the choir begins the Gloria Patri of the Introit, the ministers go to the altar: the acolytes with their candles, the subdeacon carrying the prepared chalice, the deacon with the Missal, and last the priest.", "ref": ["ministri-iii-1"]},
+    {"m": "mc", "if": "!chin,!nogp", "r": "When the choir begins the Gloria Patri of the Introit, the ministers go to the altar: the acolytes with their candles, the subdeacon with the Gospel book, the deacon with the Missal, and last the priest.", "ref": ["ministri-iii-1"]},
+    {"m": "mc", "if": "chin,!nogp", "r": "When the choir begins the Gloria Patri of the Introit, the ministers go to the altar: the acolytes with their candles, the subdeacon carrying the prepared chalice, the deacon with the Missal, and last the priest.", "ref": ["ministri-iii-1"]},
+    {"m": "mc", "if": "!chin,nogp,!req", "r": "When the choir begins the verse of the Introit (there is no Gloria Patri), the ministers go to the altar: the acolytes with their candles, the subdeacon with the Gospel book, the deacon with the Missal, and last the priest.", "ref": ["ministri-iii-1"]},
+    {"m": "mc", "if": "chin,nogp,!req", "r": "When the choir begins the verse of the Introit (there is no Gloria Patri), the ministers go to the altar: the acolytes with their candles, the subdeacon carrying the prepared chalice, the deacon with the Missal, and last the priest.", "ref": ["ministri-iii-1"]},
     {"m": "mc", "if": "!chin,req", "r": "When the choir begins the verse Te decet of the Introit (there is no Gloria Patri), the ministers go to the altar: the acolytes with their candles, the subdeacon with the Gospel book, the deacon with the Missal, and last the priest.", "ref": ["ministri-iii-1"]},
     {"m": "mc", "if": "chin,req", "r": "When the choir begins the verse Te decet of the Introit (there is no Gloria Patri), the ministers go to the altar: the acolytes with their candles, the subdeacon carrying the prepared chalice, the deacon with the Missal, and last the priest.", "ref": ["ministri-iii-1"]},
     {"m": "mc", "if": "!sac", "r": "Below the lowest step they stand in line, the deacon at the priest’s right, the subdeacon at his left, an acolyte at each end. All bow profoundly and uncover their heads.", "ref": ["ministri-iii-2"]},
@@ -171,7 +174,7 @@ window.ORDO = {
     {"w": "S", "la": "Et cum spíritu tuo.", "en": "And with thy spirit."},
     {"w": "P", "la": "Orémus.", "en": "Let us pray."}
   ], adv: [
-    {"if": "!sac", "r": "Without kissing the altar, he turns to the people by his left, hands raised and extended:", "ref": ["modus-iii-1"]},
+    {"if": "!sac", "r": "Without kissing the altar, he turns to the people by his right (towards the Epistle side), hands raised and extended:", "ref": ["modus-iii-1"]},
     {"if": "tab", "r": "He goes to the middle, bows his head, steps a little towards the Gospel side, and turns to the people by his right, so as not to turn his back to the tabernacle:", "ref": ["varia-ii-9"]},
     {"if": "exp", "r": "He genuflects at the middle, steps towards the Gospel corner, and turns to the people there, his back to the corner of the altar:", "ref": ["varia-ii-5"]},
     {"m": "mc", "r": "The deacon lifts the hem of the chasuble and goes with him.", "ref": ["ministri-v-1"]},
@@ -288,7 +291,7 @@ window.ORDO = {
     {"r": "Then he says Oremus, and the Offertory."},
     {"w": "P", "la": "Orémus.", "en": "Let us pray."}
   ], adv: [
-    {"if": "!sac", "r": "At the middle, without kissing the altar, he turns to the people by his left, hands raised and extended:", "ref": ["modus-iii-1"]},
+    {"if": "!sac", "r": "At the middle, without kissing the altar, he turns to the people by his right (towards the Epistle side), hands raised and extended:", "ref": ["modus-iii-1"]},
     {"if": "tab", "r": "He goes to the middle, bows his head, steps a little towards the Gospel side, and turns to the people by his right, so as not to turn his back to the tabernacle:", "ref": ["varia-ii-9"]},
     {"if": "exp", "r": "He genuflects at the middle, steps towards the Gospel corner, and turns to the people there, his back to the corner of the altar:", "ref": ["varia-ii-5"]},
     {"w": "P", "la": "Dóminus vobíscum.", "en": "The Lord be with you."},
@@ -339,9 +342,9 @@ window.ORDO = {
     {"w": "P", "la": "Lavábo inter innocéntes manus meas: et circúmdabo altáre tuum, Dómine: ut áudiam vocem laudis, et enárrem univérsa mirabília tua. Dómine, diléxi decórem domus tuæ, et locum habitatiónis glóriæ tuæ.", "en": "I will wash my hands among the innocent, and will compass thine altar, O Lord, that I may hear the voice of thy praise, and tell of all thy wondrous works. I have loved, O Lord, the beauty of thy house, and the place where thy glory dwelleth."},
     {"r": "He returns to the middle and, bowing profoundly, says:", "ref": ["modus-vii-4"]},
     {"w": "P", "la": "In spíritu humilitátis et in ánimo contríto suscipiámur, Dómine, a te: et sic fiat sacrifícium nostrum, ut a te suscipiátur hódie, et pláceat tibi, Dómine Deus.", "en": "In a humble spirit and a contrite heart may we be received by thee, O Lord; and so may our sacrifice be offered in thy sight this day, that it be received by thee and be pleasing to thee, O Lord God."},
-    {"if": "!sac", "r": "Without kissing the altar he turns to the people, says Orate fratres aloud and the rest secretly, and turns back completing the circle:", "ref": ["modus-vii-5"]},
-    {"if": "tab", "r": "He steps towards the Gospel side and turns to the people by his right, so as not to turn his back to the tabernacle; he says Orate fratres aloud and the rest secretly, and returns the same way:", "ref": ["varia-ii-10"]},
-    {"if": "exp", "r": "He genuflects, steps towards the Gospel corner and turns to the people; he says Orate fratres aloud and the rest secretly, and returns the same way, genuflecting:", "ref": ["varia-ii-7"]},
+    {"if": "!sac", "r": "Without kissing the altar he turns to the people, says Orate fratres in a moderate voice and the rest secretly, and turns back completing the circle:", "ref": ["modus-vii-5"]},
+    {"if": "tab", "r": "He steps towards the Gospel side and turns to the people by his right, so as not to turn his back to the tabernacle; he says Orate fratres in a moderate voice and the rest secretly, and returns the same way:", "ref": ["varia-ii-10"]},
+    {"if": "exp", "r": "He genuflects, steps towards the Gospel corner and turns to the people; he says Orate fratres in a moderate voice and the rest secretly, and returns the same way, genuflecting:", "ref": ["varia-ii-7"]},
     {"w": "P", "la": "Oráte, fratres, ut meum ac vestrum páriter in conspéctu Dómini sit accéptum sacrifícium.", "en": "Pray, brethren, that my sacrifice and yours may be equally acceptable in the sight of the Lord."},
     {"r": "Facing the altar, with hands joined:", "ref": ["modus-vii-5"]},
     {"w": "P", "la": "Dómine, exáudi oratiónem meam: et clamor meus ad te véniat.", "en": "O Lord, hear my prayer; and let my cry come unto thee."},
@@ -502,6 +505,21 @@ window.ORDO = {
     {"r": "They withdraw sideways, so as not to turn their backs to the Sacrament; the friars return to their stalls and give thanks in silence. Those who do not communicate lie prostrate meanwhile."},
     {"r": "The priest sets the pyx on the corporal and continues the Mass; the hosts that remain are reserved."}
   ]},
+  commConv60: {la: "Communio Fratrum", en: "Communion of the friars (Missale O.P. 1965)", lines: [
+    {"r": "The Communion of the friars. When the time of Communion draws near, those who are to communicate come in choir order towards the sanctuary; there they bow profoundly and kneel.", "cite": "M65 p. l, De sacra Communione n. 3"},
+    {"r": "After receiving the Blood the celebrant sets the chalice a little to the left, within the corporal, and covers it with the pall. If particles have been consecrated on the corporal, he genuflects and puts them on the paten; if they were consecrated in a pyx at this Mass, he sets the pyx in the middle of the corporal, uncovers it and genuflects.", "cite": "M65 p. l, De sacra Communione n. 3"},
+    {"r": "Holding the pyx or paten in his left hand and a particle a little raised over it in his right, turned to the communicants in the middle of the altar, he says aloud:", "cite": "M65 p. l, De sacra Communione n. 3"},
+    {"w": "P", "la": "Ecce Agnus Dei, ecce qui tollit peccáta mundi.", "en": "Behold the Lamb of God, behold him who taketh away the sins of the world."},
+    {"r": "The communicants answer three times:", "cite": "M65 p. l, De sacra Communione n. 3"},
+    {"w": "S", "la": "Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.", "en": "Lord, I am not worthy that thou shouldst enter under my roof; but only say the word, and my soul shall be healed."},
+    {"r": "The ministers communicate first, by rank: they bow profoundly below the lowest step and again on the highest, and receive the Body of Christ kneeling upright; then they rise, bow profoundly together, withdraw sideways facing one another so as not to turn their backs to the Sacrament, bow profoundly again below the lowest step, and kneel in the sanctuary.", "cite": "M65 p. l, De sacra Communione n. 4"},
+    {"r": "Meanwhile the other friars come two by two in their order and take the ministers’ place in the same way; having received Communion they withdraw as the ministers did, but do not stay kneeling in the sanctuary: they go back to their places in choir and give thanks apart.", "cite": "M65 p. l, De sacra Communione n. 5"},
+    {"r": "While the ministers communicate, the deacon and subdeacon kneel on the highest step on either side, facing one another, and hold a clean cloth stretched between the celebrant and the communicants, who raise it under the chin with both hands; after the acolytes have communicated, they hold it so until all have communicated.", "cite": "M65 p. l, De sacra Communione n. 6"},
+    {"r": "Giving each Host, held between the thumb and forefinger of his right hand over the pyx or paten, the priest says:", "cite": "M65 p. l, De sacra Communione n. 7"},
+    {"w": "P", "la": "Corpus Christi.", "en": "The Body of Christ."},
+    {"w": "S", "la": "Amen.", "en": "Amen."},
+    {"r": "He gives them no blessing after the Communion, but sets the pyx on the corporal and continues the Mass, since he is to give the blessing at the end.", "cite": "M65 p. l, De sacra Communione n. 7"}
+  ]},
   communion: {la: "Communio", en: "Communion", lines: [
     {"w": "P", "la": "Hæc sacrosáncta commíxtio Córporis et Sánguinis Dómini nostri Iesu Christi fiat mihi et ómnibus suméntibus salus mentis et córporis, et ad vitam ætérnam promeréndam et capesséndam præparátio salutáris. Per eúndem Christum Dóminum nostrum. Amen.", "en": "May this most holy mingling of the Body and Blood of our Lord Jesus Christ be to me and to all who receive it health of mind and body, and a saving preparation for the meriting and the obtaining of eternal life. Through the same Christ our Lord. Amen."},
     {"w": "P", "la": "Pax tibi, et Ecclésiæ sanctæ Dei.", "en": "Peace be to thee and to the holy Church of God.", "if": "!req"},
@@ -558,7 +576,8 @@ window.ORDO = {
     {"r": "He reads the Postcommunion with hands extended.", "ref": ["modus-xiv-2"]},
     {"m": "ls", "if": "sp", "r": "After the last Postcommunion he says Oremus with head bowed, and Humiliate capita vestra Deo; then the Prayer over the people.", "ref": ["modus-xiv-3"]},
     {"m": "mc", "if": "sp", "r": "After the last Postcommunion the priest says Oremus, bowing with the ministers; the deacon sings Humiliate capita vestra Deo; then the priest says the Prayer over the people.", "ref": ["ministri-xix-2"]},
-    {"m": "mc", "r": "During the last prayers the subdeacon takes the chalice back to the sacristy.", "ref": ["ministri-xix-3"]}
+    {"m": "mc", "if": "!onepr", "r": "During the last prayers the subdeacon takes the chalice back to the sacristy.", "ref": ["ministri-xix-3"]},
+    {"m": "mc", "if": "onepr", "r": "Only one prayer is said: the subdeacon leaves the chalice at the altar and carries it to the sacristy at the end of Mass.", "ref": ["ministri-xix-3"]}
   ]},
   postEnd: {la: "Dimissio", en: "Dismissal", lines: [
     {"w": "P", "la": "Dóminus vobíscum.", "en": "The Lord be with you."},
@@ -594,9 +613,10 @@ window.ORDO = {
     {"m": "mc", "if": "!req", "r": "The ministers bow their heads.", "ref": ["ministri-xx-2"]},
     {"w": "P", "la": "Benedíctio Dei omnipoténtis, Pa ✠ tris, et Fílii, et Spíritus Sancti, descéndat super vos et máneat semper.", "en": "May the blessing of almighty God, the Father ✠, and the Son, and the Holy Ghost, descend upon you and remain for ever.", "if": "!req"},
     {"w": "S", "la": "Amen.", "en": "Amen.", "if": "!req"},
-    {"if": "!sac", "r": "Completing the circle, he goes to the Gospel corner.", "ref": ["modus-xv-2"]},
-    {"if": "tab", "r": "He turns back the way he came, bows his head before the tabernacle at the middle, and goes to the Gospel corner.", "ref": ["varia-ii-10"]},
-    {"if": "exp", "r": "He returns to the middle, genuflects, and goes to the Gospel corner.", "ref": ["varia-ii-7"]},
+    {"if": "!sac,!req", "r": "Completing the circle, he goes to the Gospel corner.", "ref": ["modus-xv-2"]},
+    {"if": "tab,!req", "r": "He turns back the way he came, bows his head before the tabernacle at the middle, and goes to the Gospel corner.", "ref": ["varia-ii-10"]},
+    {"if": "exp,!req", "r": "He returns to the middle, genuflects, and goes to the Gospel corner.", "ref": ["varia-ii-7"]},
+    {"if": "req", "r": "He goes to the Gospel corner.", "ref": ["modus-xv-2", "varia-iv-1"]},
     {"m": "mc", "r": "The acolytes hold their lighted candles; the deacon and subdeacon stand at the priest’s left for the last Gospel.", "ref": ["ministri-xx-2"]},
     {"r": "At the Gospel side he signs the altar with his thumb, and himself on the forehead, lips and breast; he genuflects at Et Verbum caro factum est:", "ref": ["modus-xv-3"]},
     {"w": "P", "la": "Dóminus vobíscum.", "en": "The Lord be with you."},

@@ -1,0 +1,107 @@
+/* ================================================================ the shell (js/shell.js): menu, search, settings
+   Joseph, 3 Dec 2026: design "A+E 1", in the site's own look (black cappa, small capitals, red for rubrics). */
+button { color: inherit; font: inherit; }               /* no browser-blue buttons (iOS) */
+.srch-btn { height: 34px; border: 1px solid var(--cappa-line); border-radius: 17px; background: none; color: var(--cappa-muted);
+  display: inline-flex; align-items: center; gap: 8px; padding: 0 12px; font-family: var(--caps); letter-spacing: .08em; font-size: 14px; cursor: pointer; }
+.srch-btn:hover { color: var(--cappa-ink); border-color: var(--cappa-ink); }
+.srch-btn kbd { font: 11px/1 var(--serif, serif); border: 1px solid var(--cappa-line); border-radius: 4px; padding: 2px 4px; letter-spacing: 0; }
+.srch { position: fixed; inset: 0; z-index: 80; background: rgba(0,0,0,.4); display: flex; justify-content: center; align-items: flex-start; padding: 10vh 14px 0; }
+.srch[hidden] { display: none; }
+.srch-box { width: min(640px, 100%); max-height: 76vh; display: flex; flex-direction: column; background: var(--paper); color: var(--ink); border-radius: 12px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+.srch-in { display: flex; align-items: center; border-bottom: 1px solid var(--line); }
+.srch-in input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; color: var(--ink); font: 19px var(--serif, serif); padding: 16px 18px; }
+.srch-x { width: 48px; height: 48px; border: 0; background: none; font-size: 26px; color: var(--muted); cursor: pointer; }
+.srch-res { overflow-y: auto; padding: 6px 0 10px; }
+.srch-k { font-family: var(--caps); letter-spacing: .14em; font-size: 12px; color: var(--rubric); padding: 12px 18px 4px; }
+.srch-r { display: block; padding: 9px 18px; text-decoration: none; color: var(--ink); line-height: 1.3; }
+.srch-r b { font-weight: 600; display: block; font-size: 17px; }
+.srch-r span { display: block; color: var(--muted); font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.srch-r.on, .srch-r:hover { background: color-mix(in srgb, var(--rubric) 8%, transparent); }
+.srch-none { padding: 14px 18px; color: var(--muted); margin: 0; }
+body.srch-open { overflow: hidden; }
+
+/* the Library's own menu */
+.lib-nav { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 20px; }
+.lib-nav a { font-family: var(--caps); letter-spacing: .08em; font-size: 14px; text-decoration: none; color: var(--ink); border: 1px solid var(--line); border-radius: 16px; padding: 5px 12px; }
+.lib-nav a[aria-current="page"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* Settings: "I am" */
+.sh-roles { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.sh-roles button { border: 1px solid var(--cappa-line); background: none; color: var(--cappa-ink); border-radius: 8px; padding: 10px 6px; font-family: var(--caps); letter-spacing: .06em; font-size: 15px; cursor: pointer; }
+.sh-roles button[aria-checked="true"] { background: var(--rubric); border-color: var(--rubric); color: #fff; }
+.sheet .seg { flex-wrap: wrap; }
+/* the "This Mass" chip by the day */
+.tm-chip { margin-left: auto; border: 1px solid var(--line); background: none; color: var(--ink); border-radius: 16px; padding: 5px 12px; font-family: var(--caps); letter-spacing: .08em; font-size: 14px; cursor: pointer; }
+.tm-chip:hover { border-color: var(--ink); }
+body.shell #massbar #segForm, body.shell #massbar #segLang { display: none; }
+
+/* translations on a phone: Latin, then its English under it, quieter (Joseph: "make sure the translations look good on iPhones") */
+@media (max-width: 600px) {
+  .m-tr, .reading .r-cols > .en-text, .oratio .r-cols > .en-text, .o-lp .o-en, .o-pair .o-en, .preface .pf-text .en-text {
+    border-left: 0 !important; padding-left: 0 !important; margin: 3px 0 12px !important; font-size: 15px !important; line-height: 1.45; font-style: normal; color: var(--muted); }
+  .o-lp, .o-pair { margin-bottom: 4px; }
+}
+
+/* ---- the menu: a side rail on a computer */
+@media (min-width: 1000px) {
+  body.shell { padding-left: 196px; }
+  body.shell .top { position: fixed; top: 0; left: 0; bottom: 0; width: 196px; overflow-y: auto; }
+  body.shell .top-in { flex-direction: column; align-items: stretch; gap: 14px; padding: 20px 14px; max-width: none; min-height: 100%; box-sizing: border-box; }
+  body.shell .brand { padding: 0 6px 6px; }
+  body.shell .nav { flex-direction: column; gap: 2px; }
+  body.shell .nav a { padding: 9px 12px; border-bottom: 0; border-radius: 8px; }
+  body.shell .nav a[aria-current="page"] { background: var(--rubric); color: #fff; }
+  body.shell .top-tools { margin: auto 0 0; flex-direction: column; align-items: stretch; gap: 8px; order: 0; }
+  body.shell .top-tools > * { justify-content: center; }
+  body.shell .top-in > .top-tools { order: 2; }
+  body.shell .srch-btn { justify-content: flex-start; }
+  body.shell .srch-btn kbd { margin-left: auto; }
+  /* the basic rubrics stay in the text; the full rubric, when opened, goes in a column beside it (Joseph, 3 Dec 2026) */
+  body.shell .content > .inner { max-width: 1060px; }
+  body.shell #mass { padding-right: 290px; }
+  body.shell #mass details.rx[open] > .rx-full { float: right; clear: right; width: 262px; margin: 0 -290px 12px 0; font-size: 14px; line-height: 1.45; }
+}
+/* ---- a tab bar on a phone */
+@media (max-width: 999px) {
+  body.shell { padding-bottom: 64px; }
+  body.shell .top .nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; background: var(--cappa); border-top: 1px solid var(--cappa-line);
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; padding-bottom: env(safe-area-inset-bottom); font-size: 13px; letter-spacing: .04em; }
+  body.shell .top .nav a { text-align: center; padding: 14px 0 16px; border: 0; }
+  body.shell .top .nav a[aria-current="page"] { color: #fff; box-shadow: inset 0 3px 0 var(--rubric); }
+  body.shell .srch-btn .srch-l, body.shell .srch-btn kbd { display: none; }
+  body.shell .srch-btn { width: 34px; padding: 0; justify-content: center; }
+}
+@media print { .srch, .srch-btn, .tm-chip, .rub-chip, .lib-nav { display: none !important; } body.shell { padding: 0 !important; } .part .o-rub { display: block !important; } }
+.daybar .pm-day { margin-left: 6px; }
+.daybar .pm-day .pm-btn { padding: 5px 12px; }
+body.shell #massbar:not(:has(> *:not([hidden]):not(#segForm):not(#segLang))) { display: none; }
+/* the switches inside the dark sheets */
+.sheet .seg { background: none; border: 1px solid var(--cappa-line); }
+.sheet .seg button { background: none; color: var(--cappa-muted); border-color: var(--cappa-line); }
+.sheet .seg button[aria-checked="true"] { background: var(--rubric); color: #fff; }
+/* Study: every rubric open (Settings) */
+.srch-in input::-webkit-search-cancel-button { display: none; }
+body.shell #sheet #segForm button[data-v=""] { display: none; }
+/* old row (unused) */
+.tm-bar { display: flex; gap: 8px; align-items: center; margin: -4px 0 12px; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+.tm-bar::-webkit-scrollbar { display: none; }
+.tm-bar .tm-chip { margin-left: 0; white-space: nowrap; flex: none; }
+.tm-bar .pmenu { margin-left: auto; flex: none; position: static; }
+.tm-bar .pm-btn { white-space: nowrap; }
+@media (max-width: 600px) { .tm-bar .tm-chip, .tm-bar .pm-btn { font-size: 13px; padding: 5px 10px; } }
+
+/* the day bar: the date and the "This Mass" chip on one line */
+body.shell .daybar { flex-wrap: nowrap; }
+body.shell .daybar .tm-chip { margin-left: auto; flex: none; }
+.sheet .pmenu { position: relative; }
+.sheet .pm-btn { width: 100%; justify-content: center; }
+/* the iPhone: the date, the title and the parts only (Joseph, 3 Dec 2026) */
+@media (max-width: 600px) {
+  body.shell .daybar { font-size: 14px; gap: 6px; margin-bottom: 8px; }
+  body.shell .daybar .day-meta, body.shell .day-alts { display: none; }
+  body.shell #mhead .rubric-line, body.shell .caps-head#chants { display: none; }
+  body.shell.en-tap #mhead .en { display: none; }
+  body.shell #mhead h1, body.shell #mhead .mass-title { margin-bottom: 4px; }
+  body.shell .daybar .tm-chip { font-size: 13px; padding: 5px 10px; max-width: 46vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  body.shell .jump { position: sticky; top: 54px; z-index: 30; background: var(--paper); margin: 0 -16px; padding: 0 16px; }
+}

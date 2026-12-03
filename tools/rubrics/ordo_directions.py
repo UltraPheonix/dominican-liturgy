@@ -108,6 +108,29 @@ BASIC['commConv'] = [
   cvx('Corpus Dómini'),
   R0('They withdraw sideways, so as not to turn their backs to the Sacrament; the friars return to their stalls and give thanks in silence. Those who do not communicate lie prostrate meanwhile.'),
   R0('The priest sets the pyx on the corporal and continues the Mass; the hosts that remain are reserved.')]
+# The Communion of the friars in the 1960 calendar (js/app.js uses it when cal60()): the Ritus of the Missale O.P. 1965 (M65),
+# "De sacra Communione", p. l, nn. 3-7 (Joseph, 3 Dec 2026: "in 1960 follow M65's Ritus for the friars' Communion (Ecce Agnus
+# Dei, 'Corpus Christi. Amen', no Confiteor, venia or prostration)"). M65 prints no Confiteor, Misereatur or Absolutionem, no venia
+# and no prostration of those who do not communicate.
+CS = O['commSimple']['lines']
+def csx(prefix, **kw):
+    d = dict([l for l in CS if 'la' in l and l['la'].startswith(prefix)][0]); d.update(kw); return d
+def R65(t, n):
+    return {'r': t, 'cite': 'M65 p. l, De sacra Communione n. %s' % n}
+BASIC['commConv60'] = [
+  R65('The Communion of the friars. When the time of Communion draws near, those who are to communicate come in choir order towards the sanctuary; there they bow profoundly and kneel.', 3),
+  R65('After receiving the Blood the celebrant sets the chalice a little to the left, within the corporal, and covers it with the pall. If particles have been consecrated on the corporal, he genuflects and puts them on the paten; if they were consecrated in a pyx at this Mass, he sets the pyx in the middle of the corporal, uncovers it and genuflects.', 3),
+  R65('Holding the pyx or paten in his left hand and a particle a little raised over it in his right, turned to the communicants in the middle of the altar, he says aloud:', 3),
+  csx('Ecce Agnus Dei'),
+  R65('The communicants answer three times:', 3),
+  csx('Dómine, non sum dignus', w='S'),
+  R65('The ministers communicate first, by rank: they bow profoundly below the lowest step and again on the highest, and receive the Body of Christ kneeling upright; then they rise, bow profoundly together, withdraw sideways facing one another so as not to turn their backs to the Sacrament, bow profoundly again below the lowest step, and kneel in the sanctuary.', 4),
+  R65('Meanwhile the other friars come two by two in their order and take the ministers’ place in the same way; having received Communion they withdraw as the ministers did, but do not stay kneeling in the sanctuary: they go back to their places in choir and give thanks apart.', 5),
+  R65('While the ministers communicate, the deacon and subdeacon kneel on the highest step on either side, facing one another, and hold a clean cloth stretched between the celebrant and the communicants, who raise it under the chin with both hands; after the acolytes have communicated, they hold it so until all have communicated.', 6),
+  R65('Giving each Host, held between the thumb and forefinger of his right hand over the pyx or paten, the priest says:', 7),
+  {'w': 'P', 'la': 'Corpus Christi.', 'en': 'The Body of Christ.'},
+  {'w': 'S', 'la': 'Amen.', 'en': 'Amen.'},
+  R65('He gives them no blessing after the Communion, but sets the pyx on the corporal and continues the Mass, since he is to give the blessing at the end.', 7)]
 for k in ('kyLow', 'glLow', 'crLow', 'saLow', 'commSimple'):
     BASIC[k] = [dict(l) for l in O[k]['lines']]
 for k in BASIC:
@@ -139,7 +162,9 @@ def gx(where, m=None):
     return r('The Sacrament is exposed: he genuflects as he %s.' % where, m, 'varia-ii-4', 'exp')
 # turning to the people at the Dominus vobiscum (and Orate fratres, the blessing): the altar without the Sacrament, the tabernacle, exposition
 def turn_out(lead=''):
-    return [r(lead + 'Without kissing the altar, he turns to the people by his left, hands raised and extended:', None, 'modus-iii-1', '!sac'),
+    # modus-iii-1 (p. 30): "vertat se ad populum a sinistro latere ad dexterum corporis, id est, per eam partem, quae respicit
+    # cornu Epistolae": by his right, towards the Epistle side (rubric_audit.md section 2, bug 1)
+    return [r(lead + 'Without kissing the altar, he turns to the people by his right (towards the Epistle side), hands raised and extended:', None, 'modus-iii-1', '!sac'),
             r(lead + 'He goes to the middle, bows his head, steps a little towards the Gospel side, and turns to the people by his right, so as not to turn his back to the tabernacle:', None, 'varia-ii-9', 'tab'),
             r(lead + 'He genuflects at the middle, steps towards the Gospel corner, and turns to the people there, his back to the corner of the altar:', None, 'varia-ii-5', 'exp')]
 def turn_back(after):
@@ -168,8 +193,12 @@ A['chalice'] = [
   r('The subdeacon adds a little water, takes back the paten, carries the chalice to the middle of the altar, covers it, and returns to his seat.', MC, 'ministri-vi-4')]
 A['foot'] = [
   r('He returns to the middle of the altar, uncovers his head, and says secretly:', 'l', 'praeparatio-ii-10'),
-  r('When the choir begins the Gloria Patri of the Introit, the ministers go to the altar: the acolytes with their candles, the subdeacon with the Gospel book, the deacon with the Missal, and last the priest.', MC, 'ministri-iii-1', '!chin,!req'),
-  r('When the choir begins the Gloria Patri of the Introit, the ministers go to the altar: the acolytes with their candles, the subdeacon carrying the prepared chalice, the deacon with the Missal, and last the priest.', MC, 'ministri-iii-1', 'chin,!req'),
+  r('When the choir begins the Gloria Patri of the Introit, the ministers go to the altar: the acolytes with their candles, the subdeacon with the Gospel book, the deacon with the Missal, and last the priest.', MC, 'ministri-iii-1', '!chin,!nogp'),
+  r('When the choir begins the Gloria Patri of the Introit, the ministers go to the altar: the acolytes with their candles, the subdeacon carrying the prepared chalice, the deacon with the Missal, and last the priest.', MC, 'ministri-iii-1', 'chin,!nogp'),
+  # ministri-iii-1 (p. 40): "Incoepto itaque a Choro post Introitum Gloria Patri, vel Versu, si Gloria Patri non dicitur": in
+  # Passiontide de Tempore the Introit has no Gloria Patri (Rubr. gen. IX.1, p. 51) (rubric_audit.md section 2, bug 4)
+  r('When the choir begins the verse of the Introit (there is no Gloria Patri), the ministers go to the altar: the acolytes with their candles, the subdeacon with the Gospel book, the deacon with the Missal, and last the priest.', MC, 'ministri-iii-1', '!chin,nogp,!req'),
+  r('When the choir begins the verse of the Introit (there is no Gloria Patri), the ministers go to the altar: the acolytes with their candles, the subdeacon carrying the prepared chalice, the deacon with the Missal, and last the priest.', MC, 'ministri-iii-1', 'chin,nogp,!req'),
   # Requiem: no Gloria Patri (Ritus, De his quae omittuntur in Missa pro Defunctis), so the verse Te decet (Ministri III.3: "vel Versu, si Gloria Patri non dicitur") (qc_ui W3)
   r('When the choir begins the verse Te decet of the Introit (there is no Gloria Patri), the ministers go to the altar: the acolytes with their candles, the subdeacon with the Gospel book, the deacon with the Missal, and last the priest.', MC, 'ministri-iii-1', '!chin,req'),
   r('When the choir begins the verse Te decet of the Introit (there is no Gloria Patri), the ministers go to the altar: the acolytes with their candles, the subdeacon carrying the prepared chalice, the deacon with the Missal, and last the priest.', MC, 'ministri-iii-1', 'chin,req'),
@@ -334,9 +363,11 @@ A['offertory'] = [
   X('offertory', 'Lavábo'),
   r('He returns to the middle and, bowing profoundly, says:', None, 'modus-vii-4'),
   X('offertory', 'In spíritu'),
-  r('Without kissing the altar he turns to the people, says Orate fratres aloud and the rest secretly, and turns back completing the circle:', None, 'modus-vii-5', '!sac'),
-  r('He steps towards the Gospel side and turns to the people by his right, so as not to turn his back to the tabernacle; he says Orate fratres aloud and the rest secretly, and returns the same way:', None, 'varia-ii-10', 'tab'),
-  r('He genuflects, steps towards the Gospel corner and turns to the people; he says Orate fratres aloud and the rest secretly, and returns the same way, genuflecting:', None, 'varia-ii-7', 'exp'),
+  # modus-vii-5 (p. 31): "Ad populum conversus ... voce mediocri dicat: Orate fratres ... secreto prosequens"; varia-v-2;
+  # ministri-xii-2: "solum haec duo verba mediocri voce, ita ut possit audiri a ministris" (rubric_audit.md section 2, bug 2)
+  r('Without kissing the altar he turns to the people, says Orate fratres in a moderate voice and the rest secretly, and turns back completing the circle:', None, 'modus-vii-5', '!sac'),
+  r('He steps towards the Gospel side and turns to the people by his right, so as not to turn his back to the tabernacle; he says Orate fratres in a moderate voice and the rest secretly, and returns the same way:', None, 'varia-ii-10', 'tab'),
+  r('He genuflects, steps towards the Gospel corner and turns to the people; he says Orate fratres in a moderate voice and the rest secretly, and returns the same way, genuflecting:', None, 'varia-ii-7', 'exp'),
   X('offertory', 'Oráte, fratres'),
   r('Facing the altar, with hands joined:', None, 'modus-vii-5'),
   X('offertory', 'Dómine, exáudi'),
@@ -445,7 +476,10 @@ A['post'] = [r('Turning to the people as before:', None, 'modus-xiv-2', '!sac'),
   r('He reads the Postcommunion with hands extended.', None, 'modus-xiv-2'),
   r('After the last Postcommunion he says Oremus with head bowed, and Humiliate capita vestra Deo; then the Prayer over the people.', LS, 'modus-xiv-3', 'sp'),
   r('After the last Postcommunion the priest says Oremus, bowing with the ministers; the deacon sings Humiliate capita vestra Deo; then the priest says the Prayer over the people.', MC, 'ministri-xix-2', 'sp'),
-  r('During the last prayers the subdeacon takes the chalice back to the sacristy.', MC, 'ministri-xix-3')]
+  r('During the last prayers the subdeacon takes the chalice back to the sacristy.', MC, 'ministri-xix-3', '!onepr'),
+  # ministri-xix-3 (p. 44): "Si vero unica tantum Oratio dicenda sit ... tum Subdiaconus calicem in sacristiam non reportet,
+  # nisi absoluta Missa" (rubric_audit.md section 2, bug 7)
+  r('Only one prayer is said: the subdeacon leaves the chalice at the altar and carries it to the sacristy at the end of Mass.', MC, 'ministri-xix-3', 'onepr')]
 A['postEnd'] = [
   r('At the end of the last prayer he comes to the middle and turns to the people:', None, ['modus-xiv-2', 'modus-xv-1'], '!sac'),
   r('At the end of the last prayer he comes to the middle and turns to the people as at the Collect, by his right:', None, 'varia-ii-9', 'tab'),
@@ -465,9 +499,12 @@ A['end'] = [
   r('At Per Christum he kisses the altar.', None, 'modus-xv-2', 'req'),
   r('The ministers bow their heads.', MC, 'ministri-xx-2', NR),
   X(E, 'Benedíctio', c=NR), dict(O[E]['lines'][4], **{'if': NR}),
-  r('Completing the circle, he goes to the Gospel corner.', None, 'modus-xv-2', '!sac'),
-  r('He turns back the way he came, bows his head before the tabernacle at the middle, and goes to the Gospel corner.', None, 'varia-ii-10', 'tab'),
-  r('He returns to the middle, genuflects, and goes to the Gospel corner.', None, 'varia-ii-7', 'exp'),
+  r('Completing the circle, he goes to the Gospel corner.', None, 'modus-xv-2', '!sac,!req'),
+  r('He turns back the way he came, bows his head before the tabernacle at the middle, and goes to the Gospel corner.', None, 'varia-ii-10', 'tab,!req'),
+  r('He returns to the middle, genuflects, and goes to the Gospel corner.', None, 'varia-ii-7', 'exp,!req'),
+  # varia-iv-1 (p. 39): in a Mass for the dead "nec benedictio datur": he has not turned to the people, so there is no circle
+  # to complete (rubric_audit.md section 2, bug 3)
+  r('He goes to the Gospel corner.', None, ['modus-xv-2', 'varia-iv-1'], 'req'),
   r('The acolytes hold their lighted candles; the deacon and subdeacon stand at the priest’s left for the last Gospel.', MC, 'ministri-xx-2'),
   r('At the Gospel side he signs the altar with his thumb, and himself on the forehead, lips and breast; he genuflects at Et Verbum caro factum est:', None, 'modus-xv-3'),
   X(E, 'Dóminus vobíscum'), X(E, 'Et cum spíritu'), X(E, 'Inítium'), X(E, 'Glória tibi'), X(E, 'In princípio'), X(E, 'Deo grátias'),
@@ -494,12 +531,13 @@ for k, sec in O.items():
     N[k] = {'la': sec['la'], 'en': sec['en'], 'lines': A.get(k, sec['lines'])}
 for k in STRIPS:
     N[k] = {'la': '', 'en': '', 'strip': 1, 'lines': A[k]}
+N['commConv60'] = {'la': 'Communio Fratrum', 'en': 'Communion of the friars (Missale O.P. 1965)', 'lines': BASIC['commConv60']}
 for k in BASIC:
     N.setdefault(k, {'la': '', 'en': '', 'strip': 1, 'lines': []})
 # keep the order of the Mass in the file
 ORDER = ['chalice', 'foot', 'rAs', 'rIn', 'rKy', 'rGl', 'kyLow', 'glLow', 'collect', 'collectEnd', 'rGr', 'gospel', 'afterGospel', 'rCr', 'crLow',
          'offerDial', 'offertory', 'offertoryEnd', 'rPf', 'rSa', 'saLow', 'canon', 'pater', 'rAg', 'agLow', 'commSimple', 'commConv',
-         'communion', 'post', 'postEnd', 'end', 'dismiss']
+         'commConv60', 'communion', 'post', 'postEnd', 'end', 'dismiss']
 N = {k: N[k] for k in ORDER}
 # serialise
 def js(v): return json.dumps(v, ensure_ascii=False)
@@ -510,7 +548,8 @@ out = ['''/* Ordo Missæ secundum ritum Ordinis Prædicatorum (Missale O.P. 1939
    if limits a line to a circumstance: chosen on the Mass page, tab (the Sacrament in the tabernacle on this altar), exp (exposed),
    sac (either), pope, bp (a Cardinal Legate, Patriarch, Archbishop or Bishop in his jurisdiction), prel (either), mo (the Master
    of the Order), one (one acolyte), full (acolytes and thurifer); or of the day, req (a Mass for the Dead), flect (Flectamus genua),
-   sp (a Prayer over the people), adjuva (the Tract Domine non secundum), veni (the Alleluia Veni Sancte Spiritus), nogl (no Gloria),
+   sp (a Prayer over the people), onepr (one Postcommunion only, no Prayer over the people), nogp (no Gloria Patri at the Introit:
+   a Requiem, Passiontide de Tempore), adjuva (the Tract Domine non secundum), veni (the Alleluia Veni Sancte Spiritus), nogl (no Gloria),
    sun (Sunday), dup (a Double or higher), td (Totum Duplex), sd (Sunday or Double), thur (a day with incense: Sundays, Simple feasts
    and above, the weekday votive Masses of the Order), sol (the greatest feasts), chgl / chky / chin (the subdeacon brings the
    chalice during the Gloria / during the Kyrie / at the entrance); "!" negates, "," joins (all must hold).

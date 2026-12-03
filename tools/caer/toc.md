@@ -269,7 +269,7 @@ Mass parts on rubrics.html (#caer-...), in the order worked: see tools/handoff/s
 - **Art. II. A Feria IV. Cinerum usque ad Feriam V. in Cœna Domini** (p. 403; n. ?)
   - §. I Feria IV. in capite jejunii (p. 403; n. ?)
   - §. II A Dominica I. in Quadragesima usque ad Dominicam in Ramis Palmarum (p. 408; n. 1392)
-  - §. III Dominica in Ramis Palmarum (p. 410; n. 1399)
+  - §. III Dominica in Ramis Palmarum (p. 411; n. 1404) [nn. 1399-1403, p. 410, are still Passion Sunday, §. II]
   - §. IV De Feriis II. III. et IV. Hebdomadæ Sanctæ (p. 415; n. 1422)
 - **Art. III. Feria V. in Cœna Domini** (p. 416; n. 1427)
   - §. I In Matutinis, Laudibus et Horis (p. 416; n. 1427)

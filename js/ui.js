@@ -7,7 +7,7 @@
   function get() {
     try {
       var v = localStorage.getItem(KEY);
-      if (v === 'both' || v === 'en') return 'both';
+      if (v === 'both' || v === 'en') return v;   // three settings (Joseph, 3 Dec 2026): all Latin / English under each line / all English
     } catch (e) {}
     return 'tap';
   }
@@ -169,11 +169,13 @@
 
 /* One header and one language switch on every page (Mass, Office, Holy Week, Rubrics, Prayers, About) */
 (function () {
+  // the menu (Joseph, 3 Dec 2026, design "A+E 1"): the Library holds the rubrics, the Caeremoniale, the Processionarium,
+  // the prayers and the page about the site
   var NAV = [['./', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/], ['holyweek.html', 'Holy Week', /holyweek\.html$/],
-    ['rubrics.html', 'Rubrics', /rubrics\.html$/], ['prayers.html', 'Prayers', /prayers\.html$/], ['processions.html', 'Processions', /processions\.html$/], ['about.html', 'About', /about\.html$/]];
+    ['booklet.html', 'Booklets', /booklet\.html$/], ['rubrics.html', 'Library', /(rubrics|prayers|processions|about)\.html$/]];
   function wire() {
     var nav = document.querySelector('.top .nav'), path = location.pathname;
-    if (nav && !document.body.classList.contains('booklet')) {
+    if (nav) {
       nav.innerHTML = '';
       NAV.forEach(function (n) {
         var a = document.createElement('a'); a.href = n[0]; a.textContent = n[1];
@@ -188,7 +190,7 @@
     var seg = document.querySelector('.seg[data-lang]');
     if (old && !seg) {
       seg = document.createElement('div'); seg.className = 'seg'; seg.setAttribute('data-lang', ''); seg.setAttribute('role', 'radiogroup'); seg.setAttribute('aria-label', 'Language');
-      seg.innerHTML = '<button type="button" role="radio" data-v="tap">Latin</button><button type="button" role="radio" data-v="both">Latin + English</button>';
+      seg.innerHTML = '<button type="button" role="radio" data-v="tap">Latin</button><button type="button" role="radio" data-v="both">Latin + English</button><button type="button" role="radio" data-v="en">English</button>';
       var bar = document.createElement('div'); bar.className = 'pagebar hide-print'; bar.appendChild(seg);
       var slot = document.getElementById('hwbar') || document.getElementById('hours');
       if (slot && slot.id === 'hwbar') slot.insertBefore(seg, slot.firstChild);
