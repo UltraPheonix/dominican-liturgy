@@ -710,3 +710,6 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   .pst .lbx-btn, .pst .pst-key { display: none !important; }
   .pst .pst-guide { font-size: 11pt; }
 }
+/* a hymn's later stanzas printed as words below the notes, in two columns as the books print them */
+.lbx-more-st { columns: 2 240px; column-gap: 28px; margin: 4px 0 18px; font-size: 18px; line-height: 1.45; }
+.lbx-more-st p { margin: 0 0 12px; break-inside: avoid; }

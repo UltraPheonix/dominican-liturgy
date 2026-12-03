@@ -14,6 +14,7 @@ def gabc_header(path):
 def lyrics(path, n=7):
     try: b = open(path, encoding='utf-8').read().split('%%')[-1]
     except OSError: return ''
+    b = re.sub(r"<sp>'(ae|æ)</sp>", 'ǽ', b); b = re.sub(r'<sp>(ae|æ)</sp>', 'æ', b); b = re.sub(r'<sp>(oe|œ)</sp>', 'œ', b)
     b = re.sub(r'\([^)]*\)', '', b); b = re.sub(r'<[^>]+>', '', b); b = re.sub(r'\[[^\]]*\]', '', b)
     b = re.sub(r'\{|\}', '', b); b = re.sub(r'\s+', ' ', b).strip()
     w = [x for x in b.split(' ') if re.search(r'[A-Za-zÀ-ÿ]', x)]
@@ -71,7 +72,7 @@ PAGE = [(r'^op-(hw|ash|mand|abl|lit|exsultet|vexilla|pange|tantum)|^op13|^op39|^
         (r'^op-g28|^op-g50|^op-m39|^opX|^op-pax|^op-pater|^op59', 'index.html')]
 for f in sorted(glob.glob('gabc/op*.gabc')):
     cid = os.path.basename(f)[:-5]
-    if cid in seen or re.search(r'op-passio', cid): continue
+    if cid in seen or re.search(r'op-passio|^op-hyf-', cid): continue      # op-hyf: the whole hymns, shown in place of their chant
     h = gabc_header(f); typ = h.get('office-part', '')
     if not typ or typ in SKIP: continue
     if re.search(r'-vel$', cid): continue
@@ -89,9 +90,11 @@ for f in sorted(glob.glob('gabc/op*.gabc')):
 for k, la, en_name in [('mt', 'Passio secundum Matthæum', 'Palm Sunday'), ('mc', 'Passio secundum Marcum', 'Tuesday of Holy Week'),
                        ('lc', 'Passio secundum Lucam', 'Wednesday of Holy Week'), ('jo', 'Passio secundum Ioannem', 'Good Friday')]:
     first = sorted(glob.glob('gabc/op-passio-%s-0*.gabc' % k))
+    first = [f for f in first if re.search(r'\([^)]*[a-m][^)]*\)', open(f, encoding='utf-8').read().split('%%')[-1].replace('(c3)', '').replace('(c4)', ''))]
     if first: add('op-passio-%s' % k, la, 'Passio', '', 'Processionarium O.P. (1913), pp. 435-440: the Dominican Passion tones', '', first[0], [['_page', 'holyweek.html']], en_name)
 for k, nm in [('mt', 'The Passion according to Matthew (English, beta)'), ('lc', 'The Passion according to Luke (English, beta)'), ('jo', 'The Passion according to John (English, beta)')]:
     first = sorted(glob.glob('gabc/op-passio-en-%s-0*.gabc' % k))
+    first = [f for f in first if re.search(r'\([^)]*[a-m][^)]*\)', re.sub(r'\([cf]b?\d\)', '', open(f, encoding='utf-8').read().split('%%')[-1]))]
     if first: add('op-passio-en-%s' % k, nm, 'Passio', '', gabc_header(first[0]).get('commentary', '')[:110], '', first[0], [['_page', 'holyweek.html']], '')
 
 # ---- the Office (Antiphonarium; GregoBase)
@@ -105,6 +108,35 @@ for key, v in OF.items():
     if key[:2] in KIND and not key[2:]: typ = 'Antiphona'
     gb = cid if re.match(r'^\d+$', cid) else ''
     add('o' + cid, lyrics(f), typ, v[1] if v[1] not in ('0', '') else '', ('GregoBase, Dominican version' if gb else 'Dominican books, transcribed here'), gb, f, [['_page', 'office.html']], '')
+
+# ---- the hymns sung whole (tools/hymns/build_full.py): the library shows gabc/op-hyf-<id>.gabc where there is one, and the
+# stanzas that could not be set in notes as text (tools/hymns/extra_text.json)
+EXTRA = json.load(open('tools/hymns/extra_text.json', encoding='utf-8')) if os.path.exists('tools/hymns/extra_text.json') else {}
+def first_line(f):
+    # a hymn is named by its first line: the words up to the first bar
+    b = open(f, encoding='utf-8').read().split('%%')[-1]
+    b = re.sub(r"<sp>'(ae|æ)</sp>", 'ǽ', b); b = re.sub(r'<sp>(ae|æ)</sp>', 'æ', b)
+    out_, cur = [], ''
+    for t, n in re.findall(r'([^()]*)\(([^)]*)\)', b):
+        t = re.sub(r'<[^>]+>', '', t)
+        if re.match(r'^[cf]b?\d$', n.strip()): continue
+        if t.strip() and re.search(r'[A-Za-zÀ-ÿ]', t): cur += (' ' if t[:1].isspace() and cur else '') + t.strip()
+        elif re.match(r'^(;\d?|:|::)$', n.strip()) and len(cur.split()) >= 4: break
+    return re.sub(r'^\d+\.\s*', '', cur).strip().rstrip(',;:.')
+for x in out:
+    if x[2] != 'Hymnus': continue
+    fl = first_line(x[6]) if x[0] not in ('6986', '7136', 'op13-glorialaus', 'o5238', 'o6705') else ''
+    if 3 <= len(fl) <= 70: x[1] = fl
+    full = 'gabc/op-hyf-%s.gabc' % x[0]
+    if os.path.exists(full):
+        x[6] = full
+        cm = gabc_header(full).get('commentary', '')
+        while len(x) < 10: x.append('')
+        x[9] = (x[9] + ' ' if x[9] else '') + cm
+    if x[0] in EXTRA:
+        while len(x) < 11: x.append('')
+        x[9] = (x[9] + ' ' if x[9] else '') + 'The other stanzas, from ' + EXTRA[x[0]][0] + ', are printed below: their syllables do not match the melody line for line.'
+        x[10] = EXTRA[x[0]][1]
 
 types = {}
 for x in out: types[x[2]] = types.get(x[2], 0) + 1

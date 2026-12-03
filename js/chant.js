@@ -145,9 +145,7 @@
           var ctxt = makeContext();
           // opts.width: a fixed width, for printing (the printed page is about 670 px wide whatever the screen)
           var width = opts.width || Math.min(container.clientWidth || 600, 720);
-          // opts.hymn: the staves broken at the ends of the hymn's lines, never in the middle of one (js/introit.js OPHymn)
-          var src = opts.hymn && window.OPHymn ? OPHymn.breaks(gabc, width) : gabc;
-          var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(src, opts.keepTP));
+          var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(gabc, opts.keepTP));
           var dropCap = opts.dropCap !== false;
           var score = new exsurge.ChantScore(ctxt, mappings, dropCap);
           if (dropCap && opts.label) {

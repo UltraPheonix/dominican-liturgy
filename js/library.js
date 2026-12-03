@@ -15,7 +15,7 @@
   }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i'); }
   var ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII'];
-  function modeOf(m) { var n = parseInt(m, 10); return n >= 1 && n <= 8 ? ROMAN[n] : (m || ''); }
+  function modeOf(m) { var n = parseInt(m, 10); return n >= 1 && n <= 8 ? ROMAN[n] : m === 'p' ? 'Peregrinus' : (m || ''); }
   // GregoBase's usages, in the order of the Mass and then the Office
   var ORDER = ['Introitus', 'Graduale (Responsorium)', 'Alleluia', 'Tractus', 'Sequentia', 'Offertorium', 'Communio',
     'Kyrie', 'Gloria', 'Credo', 'Sanctus', 'Agnus Dei', 'Ite missa est', 'Benedicamus Domino', 'Kyriale', 'Ordinarium', 'Toni Communes',
@@ -41,18 +41,19 @@
   // the usages in four groups, as the books are used (the order of GregoBase within each)
   var GROUPS = [['mass', 'Mass propers', ['Introitus', 'Graduale (Responsorium)', 'Alleluia', 'Tractus', 'Sequentia', 'Offertorium', 'Communio']],
     ['ord', 'Ordinary', ['Kyrie', 'Gloria', 'Credo', 'Sanctus', 'Agnus Dei', 'Ite missa est', 'Benedicamus Domino', 'Kyriale', 'Ordinarium']],
-    ['off', 'Office', ['Antiphona', 'Antiphona (versus)', 'Responsorium', 'Responsorium breve', 'Hymnus', 'Canticum', 'Versus']],
+    ['hy', 'Hymns', ['Hymnus']],
+    ['off', 'Office', ['Antiphona', 'Antiphona (versus)', 'Responsorium', 'Responsorium breve', 'Canticum', 'Versus']],
     ['rites', 'Priest & rites', ['Praefatio', 'Pater noster', 'Pax Domini', 'Toni Communes', 'Litaniae', 'Improperia', 'Praeconium paschale', 'Passio']]];
   // the chants of St Thomas Aquinas, O.P. (the Office and Mass of Corpus Christi), named as his wherever they appear
   var AQUINAS = /^(pange lingua(?!.*(praelium|proelium|lauream))|tantum ergo|lauda sion|verbum supernum prodiens|sacris solemniis|adoro te)/;
   var C = L.map(function (x, i) {
-    var c = {i: i, id: x[0], inc: x[1] || '(untitled)', type: x[2], mode: x[3], src: x[4], book: bookOf(x[4]), gb: x[5], file: x[6], uses: x[7] || [], en: x[8] || '', note: x[9] || '', key: norm(x[1])};
+    var c = {i: i, id: x[0], inc: x[1] || '(untitled)', type: x[2], mode: x[3], src: x[4], book: bookOf(x[4]), gb: x[5], file: x[6], uses: x[7] || [], en: x[8] || '', note: x[9] || '', more: x[10] || null, key: norm(x[1])};
     if (AQUINAS.test(c.key) && (c.type === 'Hymnus' || c.type === 'Sequentia')) c.author = 'St Thomas Aquinas, O.P.';
     return c;
   });
   C.sort(function (a, b) { return a.key < b.key ? -1 : a.key > b.key ? 1 : 0; });
   var byId = {}; C.forEach(function (c) { byId[c.id] = c; });
-  Object.keys(C.reduce(function (o, c) { o[c.type] = 1; return o; }, {})).forEach(function (t) { if (t && !GROUPS.some(function (g) { return g[2].indexOf(t) >= 0; })) GROUPS[3][2].push(t); });
+  Object.keys(C.reduce(function (o, c) { o[c.type] = 1; return o; }, {})).forEach(function (t) { if (t && !GROUPS.some(function (g) { return g[2].indexOf(t) >= 0; })) GROUPS[GROUPS.length - 1][2].push(t); });
   function groupOf(t) { for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i][2].indexOf(t) >= 0) return GROUPS[i][0]; return ''; }
   function nice(t) { return EN[t] || t; }
 
@@ -110,10 +111,10 @@
     main.appendChild(el('div', {class: 'lbx-qwrap'}, [el('span', {class: 'lbx-qicon', 'aria-hidden': 'true', html: '<svg viewBox="0 0 24 24" width="18" height="18"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'}), qEl]));
     // the groups, then the usages of the group chosen
     var forG = filtered(['g', 'type']), gc = {}; forG.forEach(function (c) { var g = groupOf(c.type); gc[g] = (gc[g] || 0) + 1; });
-    var SHORT = {mass: 'Propers', ord: 'Ordinary', off: 'Office', rites: 'Rites'};
+    var SHORT = {mass: 'Propers', ord: 'Ordinary', hy: 'Hymns', off: 'Office', rites: 'Rites'};
     var lab = function (a, b) { return el('span', null, [el('span', {class: 'lg', text: a}), el('span', {class: 'sh', text: b})]); };
     main.appendChild(seg('lbx-groups', [['', lab('All', 'All'), forG.length]].concat(GROUPS.map(function (g) { return [g[0], lab(g[1], SHORT[g[0]]), gc[g[0]] || 0]; })), S.g || '', function (v) { S.g = v; S.type = ''; shown = 150; writeH(S); draw(); }));
-    if (S.g) {
+    if (S.g && S.g !== 'hy') {   // the hymns are one kind: no row of kinds
       var G = GROUPS.filter(function (g) { return g[0] === S.g; })[0], forT = filtered('type'), tc = {}; forT.forEach(function (c) { tc[c.type] = (tc[c.type] || 0) + 1; });
       main.appendChild(seg('lbx-types', [['', 'All ' + G[1].toLowerCase(), null]].concat(G[2].filter(function (t) { return tc[t]; }).map(function (t) { return [t, nice(t), tc[t], t]; })), S.type || '', function (v) { S.type = v; shown = 150; writeH(S); draw(); }));
     }
@@ -153,7 +154,7 @@
 
   // ---------------------------------------------------------------- one chant
   var lastBody = '';
-  function chantOpts(c, w) { return {dropCap: true, label: nice(c.type).split(' ')[0], mode: c.mode, keepTP: true, hymn: c.type === 'Hymnus', width: w}; }
+  function chantOpts(c, w) { return {dropCap: true, label: nice(c.type).split(' ')[0], mode: c.mode, keepTP: true, width: w}; }
   // Print / PDF: the score drawn again at the width of the printed page (about 670 px), so that it is neither stretched
   // from a phone's narrow lines nor shrunk; drawn again for the screen afterwards
   function printScore(c, score) {
@@ -179,6 +180,13 @@
     main.appendChild(el('p', {class: 'lbx-sub'}, [c.type + (EN[c.type] && EN[c.type] !== c.type ? ' · ' + EN[c.type] : ''), c.mode && modeOf(c.mode) ? ' · mode ' + modeOf(c.mode) : '']));
     var score = el('div', {class: 'chant lbx-score'}, [el('p', {class: 'loading', text: 'Loading the score…'})]);
     main.appendChild(score);
+    // a hymn whose later stanzas could not be set in notes: their words, below the notes
+    if (c.more && c.more.length) {
+      var mo = el('div', {class: 'lbx-more-st'}), stz = el('p');
+      c.more.forEach(function (l) { if (!l) { if (stz.childNodes.length) mo.appendChild(stz); stz = el('p'); return; } if (stz.childNodes.length) stz.appendChild(el('br')); stz.appendChild(d.createTextNode(l)); });
+      if (stz.childNodes.length) mo.appendChild(stz);
+      main.appendChild(mo);
+    }
     if (c.en) main.appendChild(el('p', {class: 'lbx-en', text: c.en + (c.en.length >= 140 ? '…' : '')}));
     // the facts
     var meta = el('dl', {class: 'lbx-facts'});

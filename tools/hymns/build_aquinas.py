@@ -1,7 +1,7 @@
 """The hymns of St Thomas Aquinas O.P. for the chant library, every stanza notated: the melody of the first stanza (GregoBase,
 the Dominican version where GregoBase has one, else the Roman) set to the words of every stanza, syllable by syllable, as
 the books mean them to be sung. The words of the later stanzas come from a GregoBase edition that prints the whole hymn
-(its own syllable division is kept). The Amen is printed without notes, as the Dominican books print it.
+(its own syllable division is kept). The Amen in notes, as the Antiphonarium O.P. (1933) gives it.
 usage: python3 tools/hymns/build_aquinas.py   ->  gabc/op-hy-<slug>.gabc (read by tools/library/build_library.py)"""
 import json, re, sqlite3, unicodedata
 DB = sqlite3.connect('tools/gregobase/gb.sqlite')
@@ -66,8 +66,9 @@ def build(slug, name, mode, mel_id, full_id, src, commentary, refrain=None, firs
     for k, n, t in seq:
         if k == 's':
             x = t.replace('\n', ' ')
-            w = diph(x.strip())
+            w = diph(x.strip()).replace('lin(k)guens', 'linquens')
             if len(w) > 1 and w.isupper(): w = w.lower()          # the capitals of the first word (SACRIS) as a word
+            if w == 'guens': w = 'quens'                          # GregoBase 5303 lin-guens: linquens (Verbum supernum)
             if not s1: w = w[:1].upper() + w[1:]
             s1 += (' ' if (x[:1].isspace() and s1) else '') + w + '(' + n + ')'
         else: s1 += ' (' + n + ') '
@@ -94,7 +95,11 @@ def build(slug, name, mode, mel_id, full_id, src, commentary, refrain=None, firs
             else: out += ' (' + n + ') '
         lines.append(re.sub(r'\s+', ' ', out).strip())   # the stanzas run on (Joseph: not each on its own line)
     if bad: print(slug, 'stanzas whose syllables differ from the melody:', bad)
-    g = ' '.join(lines) + ' A()men.() (::)'
+    # the Amen in notes, as the Antiphonarium O.P. (1933) gives it to its hymns: the final, the note above, the final;
+    # the note below, the final (tools/hymns/build_full.py)
+    fin = [ch for ch in re.findall(r'\(([^)]*)\)', lines[1])[-2] if ch in 'abcdefghijklm'][-1]
+    L_ = 'abcdefghijklm'; i_ = L_.index(fin)
+    g = ' '.join(lines) + ' A(%s%s%s)men.(%s%s) (::)' % (fin, L_[i_ + 1], fin, L_[i_ - 1], fin)
     hdr = 'name:%s;\noffice-part:Hymnus;\nmode:%s;\nbook:%s;\ngregobase:%s;\ncommentary:%s;\n%%%%\n' % (name, mode, src, mel_id, commentary)
     open('gabc/op-hy-%s.gabc' % slug, 'w', encoding='utf-8').write(hdr + g + '\n')
     print(slug, 'stanzas', 1 + len(st) - 1 - len(bad), 'of', len(st), 'syllables per stanza', nsy)
