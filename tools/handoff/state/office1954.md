@@ -131,3 +131,5 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
   Pontiff'. names.js is outside my files: one more replace using POPE.dat would do it.
 
 ## Joseph answered 3 Dec 09:59 (see RULINGS.md, last section) — apply before resuming
+
+## 10:58: use the 1924 Breviary for all open questions; AM 1933 at /home/claude/dl/am33/am33.pdf (see RULINGS.md)

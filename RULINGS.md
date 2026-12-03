@@ -24,3 +24,14 @@
   (Day and Mass, Chants, Who is present, Place, Print and booklets, Display = rubrics basic/full, Study, Night, Edit).
 - "I am" and "This Mass is" are separate: the role decides what you see, the form which Mass it is; neither changes the other.
 - In the pews at a sung Mass: the Ordinary and the responses with their notes; the choir's propers and the readings as text.
+
+## 3 Dec 2026, 10:58 (Joseph): 1954 Office questions
+- Saturday Compline psalms, the psalms within the octaves of the Ascension and the Sacred Heart, Epiphany I Vespers, and
+  every other open 1954 Office question: decide by the Breviarium S.O.P. 1924 (Theissling; Joseph's Drive, also
+  dlibra edition 346), quoting its page.
+- A later Breviary (1930s-1952): searched Joseph's two sites on 3 Dec. Neither has one: dlibra's Dominican breviaries are
+  1756, 1894 (Fruhwirth), 1909 (Cormier) and 1924 (Theissling); the CMA site has the Antiphonarium 1933 (Gillet),
+  Matutinum 1936, Completorium 1949, Hebdomada sancta 1959. So the 1924 Breviary is the latest; feasts added after
+  1924 come from the Missal 1939 and the Antiphonarium 1933.
+- The Antiphonarium 1933 (Gillet) is downloaded: /home/claude/dl/am33/am33.pdf
+  (https://media.churchmusicassociation.org/dominican/antiphonarium-1933-gillet.pdf): pp. 367-370 for Epiphany I Vespers.
