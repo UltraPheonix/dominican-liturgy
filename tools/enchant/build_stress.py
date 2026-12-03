@@ -11,6 +11,7 @@ s = open(R, encoding='utf-8').read()
 D = json.loads(s[s.index('{'):s.rindex('}') + 1])
 CMU = cmudict.dict()
 HY = pyphen.Pyphen(lang='en_US', left=1, right=1)
+HY2 = pyphen.Pyphen(lang='en_US')
 
 # hand overrides: word -> (syllables, primary-stress index)   (Douay archaisms and names cmudict lacks or mis-stresses)
 OV = {
@@ -45,7 +46,11 @@ for w, sp in {'wherewith': 'where-with|1', 'whereunto': 'where-un-to|1', 'sepulc
     'abiud': 'a-bi-ud|1', 'eliud': 'e-li-ud|1', 'aram': 'a-ram|0', 'azor': 'a-zor|0', 'obed': 'o-bed|0', 'sadoc': 'sa-doc|0',
     'aminadab': 'a-mi-na-dab|1', 'zorobabel': 'zo-ro-ba-bel|1', 'eliacim': 'e-li-a-cim|1', 'habacuc': 'ha-ba-cuc|0', 'naaman': 'na-a-man|0',
     'jona': 'jo-na|0', 'joram': 'jo-ram|0', 'esron': 'es-ron|0', 'esdras': 'es-dras|0', 'saviour': 'sa-viour|0', 'savour': 'sa-vour|0',
-    'sion': 'si-on|0', 'raiment': 'rai-ment|0', 'publican': 'pub-li-can|0', 'publicans': 'pub-li-cans|0'}.items():
+    'blessed': 'bless-ed|0', 'cursed': 'curs-ed|0', 'wherein': 'where-in|1', 'therein': 'there-in|1', 'herein': 'here-in|1', 'within': 'with-in|1', 'without': 'with-out|1',
+    'whereupon': 'where-up-on|2', 'hereafter': 'here-af-ter|1', 'thereupon': 'there-up-on|2', 'candlestick': 'can-dle-stick|0',
+    'candlesticks': 'can-dle-sticks|0', 'sion': 'si-on|0', 'whosoever': 'who-so-ev-er|2', 'whatsoever': 'what-so-ev-er|2', 'whomsoever': 'whom-so-ev-er|2',
+    'howsoever': 'how-so-ev-er|2', 'whensoever': 'when-so-ev-er|2', 'wheresoever': 'where-so-ev-er|2', 'concupiscence': 'con-cu-pis-cence|1',
+    'concupiscences': 'con-cu-pis-cen-ces|1', 'epistle': 'e-pis-tle|1', 'epistles': 'e-pis-tles|1', 'apostle': 'a-pos-tle|1', 'apostles': 'a-pos-tles|1', 'raiment': 'rai-ment|0', 'publican': 'pub-li-can|0', 'publicans': 'pub-li-cans|0'}.items():
     p_, a_ = sp.split('|'); OV[w] = (p_.split('-'), int(a_))
 for w, (p_, a_) in OV.items(): assert ''.join(p_) == w, (w, p_)
 FUNC = set('a an the of to in on at by for from with and or nor but if as than that so be is am are was were o oh unto into upon'.split())
@@ -79,11 +84,20 @@ def vgroups(w, names=False):
         on = 1
         for k in (3, 2):
             if k <= len(cons) and cons[-k:] in ONSETS: on = k; break
+        # a final -le takes its consonant (lit-tle, can-dle, tit-tle, ta-ble)
+        if b.start() == len(w2) - 1 and w2.endswith('le') and cons.endswith('l') and len(cons) >= 2: on = 2
         cuts.append(b.start() - on)
     out, p = [], 0
     for c in cuts: out.append(w2[p:c]); p = c
     out.append(w2[p:])
-    return [x for x in out if x]
+    out = [x for x in out if x]
+    # an ending that begins with a vowel keeps the stem whole (knock-eth, burn-ing, count-ed, seek-ing, com-mend-eth),
+    # unless the consonant is doubled (sit-ting, run-ning)
+    m = re.match(r'^([^aeiouy]+)(eth|est|ing|ed|edst)$', out[-1]) if len(out) > 1 else None
+    stem = w2[:len(w2) - len(m.group(2))] if m else ''
+    if m and not (out[-2] and out[-2][-1] == m.group(1)[0]) and (stem in CMU or stem + 'e' in CMU):   # a real stem (not fa-ther)
+        out[-2] += m.group(1); out[-1] = m.group(2)
+    return out
 
 def fit(parts, n):
     """force a split to n syllables: merge the shortest neighbours, or split the longest at a vowel boundary"""
@@ -122,8 +136,8 @@ def stemmed(w):
             st = [int(p[-1]) for p in pr[0] if p[-1].isdigit()]
             if add is None: add = 1 if (suf == 'ed' and stem[-1] in 'td') or (suf == 'es' and re.search(r"(s|z|x|ch|sh)$", stem)) else 0
             n = len(st) + add; acc = st.index(1) if 1 in st else 0
-            parts = HY.inserted(w).split('-')
-            if len(parts) != n: parts = vgroups(w)
+            parts = vgroups(w)
+            if len(parts) != n: parts = HY.inserted(w).split('-')
             if len(parts) != n: parts = fit(vgroups(w), n)
             return parts, acc
     return None, 0
@@ -155,7 +169,7 @@ for w in sorted(words):
             sec = next((i for i, x in enumerate(st) if x == 2 and i < acc - 1), -1)
             if n == 1: parts = [w]
             else:
-                cand = [HY.inserted(w).split('-'), vgroups(w)]
+                cand = [vgroups(w), HY2.inserted(w).split('-'), HY.inserted(w).split('-')]   # the onset rule first (ci-ty, pro-phets)
                 parts = next((c for c in cand if len(c) == n), None)
                 if not parts:
                     orth = vgroups(w)
