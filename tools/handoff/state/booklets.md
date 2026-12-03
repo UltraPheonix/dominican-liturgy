@@ -20,7 +20,19 @@ preview, download); everything special on the day is included by default, each w
 - booklet.css: builder styles, embed, letter, pair modes.
 - js/app.js (one line, BOOKP branch): state.vot / state.short read from the hash (votive form in a booklet).
 
-## To do / test
-- Test in Chrome (under flock /tmp/browser.lock) desktop + 390 px: ordinary day, a Sunday, 2 Feb 2027, 10 Feb 2027,
-  3 May 2027, 6 May 2027, 21 Mar 2027; print each to PDF once.
-- Test server: `python3 -m http.server 8791 --bind 127.0.0.1` from the repo; scripts /tmp/bk/bld.py, /tmp/bk/shot.py.
+## Tested (3 Dec, Chrome under the lock)
+- Builder desktop 1300 px and phone 390 px: 3 Dec 2026, 6 Dec 2026 (Sunday, Asperges), 2 Feb 2027, 10 Feb, 3-4 May
+  (Rogations; the Rogation Mass chosen by default when it goes with the procession, not on Sundays), 6 May (Ascension),
+  21 Mar (Palm Sunday), 25 Mar (Maundy Thursday), 26 Mar (Good Friday), 25 Apr (St Mark). No page errors.
+- Interactions: unticking a rite reloads the preview without it; Readings tab added/removed; Low disables Readings.
+- PDFs (page.pdf, prefer CSS page size) for every booklet of Candlemas and Palm Sunday, Ash Wednesday, Rogation Monday,
+  Ascension; Letter + English below (3 Dec), English none + no procession (2 Feb), Readings (6 Dec). Contact sheets in
+  tools/check/out/booklets/.
+- Also fixed: the People's booklet printed the Gloria/Credo on days without them (cong 'ord' now checks ORD).
+
+## Open / questions for Joseph
+- The Office hours of Holy Week and the Salve procession are offered unticked: tick by default?
+- Rogation Mass as the default with the procession (not on Sundays): OK?
+- Ash Wednesday: only the three antiphons are in the data (no blessing prayers of the ashes).
+- Not covered: a Corpus Christi procession (not in processions.html); the 1959/1965 Holy Week form in the booklets.
+- Long rubric + first chant lines are kept together, which can leave a gap at the foot of a page (old pagination rule).

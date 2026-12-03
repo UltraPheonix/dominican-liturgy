@@ -328,7 +328,8 @@
     if (HT) HT.forEach(function (sec, n) {
       if (/^Ad Missam/.test(sec.la)) return;
       var office = /^Ad (Matutinum|Laudes|Horas|Completorium)/.test(sec.la);
-      out.push({id: 'hw-' + n, hw: n, la: hwPlain(sec.la), en: hwPlain(sec.en || '') + (office ? ' (the Office)' : ''), src: sec.src || '', on: !office});
+      var i0 = (sec.blocks || []).filter(function (b) { return b.t === 'I' && /Ex |From /.test(b.en || b.la || ''); })[0];
+      out.push({id: 'hw-' + n, hw: n, la: hwPlain(sec.la), en: hwPlain(sec.en || '') + (office ? ' (the Office)' : ''), src: sec.src || (i0 ? hwPlain(i0.en || i0.la).replace(/^From the /, '') : ''), on: !office});
     });
     out.push({id: 'proc-salve', proc: ['salve'], after: true, la: 'Processio de B. M. V. post Completorium', en: 'The Salve Regina procession after Compline (every day)', src: 'Processionarium O.P. 1913, pp. 89-95', on: false});
     return out;
@@ -468,15 +469,16 @@
       }
       if (it.t === 'read') { reading(it.r, false, it.pro); n++; return; }
       if (it.t === 'hwtext') {
-        var lab = '';
         (function blocks(bl, inF) {
           bl.forEach(function (b) {
-            if (b.t === 'L' && !inF) lab = hwPlain(b.la).split(' | ')[0];
-            if (b.t === 'F') { heading(hwPlain(b.la), hwPlain(b.en || '')); blocks(b.blocks || [], true); lab = ''; return; }
+            if (b.t === 'F') { heading(hwPlain(b.la), hwPlain(b.en || '')); blocks(b.blocks || [], true); return; }
             var rd = b.t === 'G' && ((b.n && READ_G.test(b.n)) || /^op-passio/.test(b.id));
             if (!rd) return;
-            if (!inF) { var t = hwPlain(b.n || '').replace(/\s*\(.*$/, '').split(' · ')[0]; if (lab || t) heading(lab || t, lab && t !== lab ? t : null); }
-            chant(b.id, {noDrop: true}); n++; lab = '';
+            if (!inF) {
+              var nn = hwPlain(b.n || ''), t = nn.replace(/\s*\(.*$/, '').split(' · ')[0];
+              heading(/Gospel tone/.test(nn) ? 'Evangelium' : /Epistle tone/.test(nn) ? 'Epistola' : 'Lectio', t || null);
+            }
+            chant(b.id, {noDrop: true}); n++;
           });
         })(it.s.blocks || [], false);
       }
@@ -922,6 +924,8 @@
         return;
       }
       if (it.t === 'ord') {
+        // only the parts of the Ordinary said today (no Gloria or Credo where the rubrics have none: as the choir's book)
+        if (it.k !== 'it' && ORD && !ORD[it.k]) return;
         var low = ordoLines(it.k + 'Low');
         if (it.k === 'it') {
           var dw = window.ORDINARY && ORDINARY[R.requiem ? 'req' : R.dismiss === 'ben' ? 'ben' : ORD.it && /Ite IV/.test(ordName(ORD.it)) ? 'itePasch' : 'ite'];
@@ -974,7 +978,9 @@
   function introText() {
     var bits = [];
     if (FIX[S.key] && S.key === 'S1112') return 'Today the Order of Preachers keeps in one feast all its saints and blessed: the friars, nuns, sisters and laity who followed St Dominic in preaching the Gospel for the salvation of souls. The Mass takes its chants from the feast of All Saints; the Collect, Epistle and Gospel are proper to the day, and the Preface is that of our Holy Father St Dominic.';
-    bits.push('This booklet gives the whole ' + formEn().toLowerCase() + ' of ' + feastEnglish() + ' in Latin, with an English translation beside it.');
+    bits.push('This booklet gives the whole ' + formEn().toLowerCase() + ' of ' + feastEnglish() + ' in Latin' + (TRANS === 'none' ? '.' : TRANS === 'below' ? ', with an English translation under it.' : ', with an English translation beside it.'));
+    var pre = XTR.filter(function (x) { return x.proc && !x.after; }).map(function (x) { return x.en.replace(/,? before Mass.*$/, '').replace(/^The /, 'the '); });
+    if (pre.length) bits.push('Before Mass: ' + pre.join('; ') + '.');
     var pn = A.prefaceOf(S.key, S.date); if (pn && window.PREFACES && PREFACES[pn]) bits.push('The Preface is ' + PREFACES[pn].en.replace(/^Preface/, 'the Preface') + '.');
     bits.push(R.gloria ? 'The Gloria is sung' + (R.credo ? ' and the Creed is said.' : '; there is no Creed.') : 'There is no Gloria' + (R.credo ? ', but the Creed is said.' : ' and no Creed.'));
     return bits.join(' ');

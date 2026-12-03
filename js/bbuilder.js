@@ -92,13 +92,14 @@
   }
   // set the app's state to the chosen Mass on the chosen day (js/app.js showMass; drawMass does nothing on this page)
   function setMass(d, k, vot) {
-    st.date = d; st.seasonDate = null;
+    st.date = new Date(d.getTime()); st.seasonDate = null;
     if (!k || !A.D.masses[k]) { var c = massChoices(d); k = c.win; vot = ''; }
     if (!k) { st.key = ''; st.parts = null; return; }
     if (st.key !== k) { st.o2 = ''; st.o3 = ''; st.kyp = {}; }
     st.key = k; st.vot = vot ? '1' : ''; st.short = '';
     st.ordo = P.ordo; st.asp = '';
     A.showMass(k);
+    if (!st.date) st.date = new Date(d.getTime());
   }
 
   // ---------------------------------------------------------------- drawing
@@ -130,7 +131,7 @@
     ui.sel = el('select', {class: 'bld-sel', 'aria-label': 'Mass', onchange: function (e) {
       var v = e.target.value; if (!v) return;
       var vot = /^vot:/.test(v); P.x = null;
-      setMass(P.d, vot ? v.slice(4) : v, vot); refresh();
+      setMass(P.dWanted || P.d, vot ? v.slice(4) : v, vot); refresh();
     }});
     ui.note = el('p', {class: 'bld-note', hidden: true});
     side.appendChild(sec('The day', [dayRow, ui.dayline, ui.sel, ui.note]));
@@ -157,6 +158,7 @@
     openA = el('a', {class: 'bld-open', target: '_blank', rel: 'noopener', text: 'Open full page ›'});
     frame = el('iframe', {title: 'Preview of the booklet', loading: 'eager'});
     wait = el('div', {class: 'bld-wait', hidden: true}, [el('span', {text: 'Laying out the pages…'})]);
+    main.appendChild(el('h2', {class: 'bld-ph', text: 'Preview'}));
     main.appendChild(el('div', {class: 'bld-tabs-wrap'}, [tabsEl]));
     main.appendChild(el('div', {class: 'bld-frame'}, [frame, wait]));
     box.appendChild(side); box.appendChild(main);
@@ -164,7 +166,7 @@
 
   // the day line, the Masses, the rites, the booklets, then the preview
   function refresh(keepX) {
-    var d = st.date || P.d;
+    var d = P.dWanted || st.date || P.d;   // the day chosen (a Mass picked that is not said on it is printed for its own day)
     P.d = d; ui.date.value = iso(d);
     // the Masses of the day
     var c = massChoices(d);
@@ -187,7 +189,7 @@
     if (st.key && english(st.key) && english(st.key) !== title(st.key)) ui.dayline.appendChild(el('span', {text: english(st.key)}));
     // a Mass printed for another day (a Mass picked that is not said on this day)
     ui.note.hidden = true;
-    if (st.key && st.date && iso(st.date) !== iso(P.dWanted || d)) { ui.note.hidden = false; ui.note.textContent = 'This Mass is not said on the day chosen: it is printed for ' + DAYS[st.date.getDay()] + ', ' + st.date.getDate() + ' ' + MONTHS[st.date.getMonth()] + ' ' + st.date.getFullYear() + ', its next day.'; }
+    if (st.key && st.date && iso(st.date) !== iso(d)) { ui.note.hidden = false; ui.note.textContent = 'This Mass is not said on the day chosen: it is printed for ' + DAYS[st.date.getDay()] + ', ' + st.date.getDate() + ' ' + MONTHS[st.date.getMonth()] + ' ' + st.date.getFullYear() + ', its next day.'; }
     if (c.lack && !st.key) { ui.note.hidden = false; ui.note.textContent = 'The Mass of this day (' + A.clean(c.lack.title || c.lack.key || '') + ') is in the Missal but not yet on this site.'; }
     // the form: no Readings booklet at a Low Mass (nothing is sung)
     // the day's special rites
@@ -218,7 +220,7 @@
     ch.forEach(function (b) {
       tabsEl.appendChild(el('button', {type: 'button', role: 'tab', class: 'bld-tab', 'aria-selected': b === P.view ? 'true' : 'false', text: BOOKS.filter(function (x) { return x[0] === b; })[0][1], onclick: function () { P.view = b; refresh(true); }}));
     });
-    tabsEl.appendChild(statusEl); tabsEl.appendChild(openA); tabsEl.appendChild(printMain);
+    tabsEl.appendChild(el('span', {class: 'bld-br'})); tabsEl.appendChild(statusEl); tabsEl.appendChild(openA); tabsEl.appendChild(printMain);
     printMain.disabled = !P.view || !st.key;
     save();
     load();
@@ -261,10 +263,13 @@
     if (!coarse && b === P.view && ready && frame.contentWindow) { try { frame.contentWindow.focus(); frame.contentWindow.print(); return; } catch (e) {} }
     window.open(bookUrl(b, 'print'), '_blank');
   }
+  // a new day: its Mass; where the Mass of the day goes with its procession (1960, R. 313: "With the procession: the Mass of
+  // the Rogations"), that Mass, the procession being in the booklets by default (not on a Sunday, whose own Mass is kept)
   function pickDay(d) {
     d.setHours(0, 0, 0, 0);
     P.d = d; P.dWanted = d; P.x = null; P.vot = '';
-    setMass(d, '', '');
+    var pm = massChoices(d).day.filter(function (o) { return /^With the procession/.test(o.label); })[0];
+    setMass(d, pm && d.getDay() !== 0 ? pm.v : '', '');
     refresh();
   }
 
@@ -277,8 +282,7 @@
     draw();
     var d = P.d || st.date || new Date(); d.setHours(0, 0, 0, 0);
     P.d = d; P.dWanted = d;
-    setMass(d, P.k, P.vot);
-    refresh(true);
+    if (P.k) { setMass(d, P.k, P.vot); refresh(true); } else pickDay(d);
   }
   window.OPBuilder = {start: start};
 })();
