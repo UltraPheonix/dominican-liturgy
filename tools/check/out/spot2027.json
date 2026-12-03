@@ -1,0 +1,240 @@
+[
+ {
+  "cal": "1939",
+  "date": "2027-01-18",
+  "what": "feria per annum",
+  "key": "S0118_2",
+  "num": "II",
+  "before": {
+   "ky": "Kyrie II",
+   "gl": "Gloria II",
+   "cr": "Credo I",
+   "sa": "Sanctus II",
+   "ag": "Agnus II",
+   "it": "Ite II",
+   "num": "II",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie XIII",
+   "gl": "Gloria II",
+   "cr": "Credo I",
+   "sa": "Sanctus IX",
+   "ag": "Agnus II",
+   "it": "Ite II",
+   "num": "II",
+   "pk": false
+  },
+  "errors": []
+ },
+ {
+  "cal": "1939",
+  "date": "2027-02-02",
+  "what": "Purification",
+  "key": "S0202",
+  "num": "V",
+  "before": {
+   "ky": "Kyrie V",
+   "gl": "Gloria V",
+   "cr": "Credo I",
+   "sa": "Sanctus V",
+   "ag": "Agnus V",
+   "it": "Ite V",
+   "num": "V",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie XIII",
+   "gl": "Gloria V",
+   "cr": "Credo I",
+   "sa": "Sanctus IX",
+   "ag": "Agnus V",
+   "it": "Ite V",
+   "num": "V",
+   "pk": false
+  },
+  "errors": []
+ },
+ {
+  "cal": "1939",
+  "date": "2027-03-10",
+  "what": "Lent feria",
+  "key": "Quad4w",
+  "num": "VIII",
+  "before": {
+   "ky": "Kyrie VIII",
+   "sa": "Sanctus VIII",
+   "ag": "Agnus VIII",
+   "it": "Benedicamus VIII",
+   "num": "VIII",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie VIII",
+   "sa": "Sanctus VIII",
+   "ag": "Agnus VIII",
+   "it": "Benedicamus VIII",
+   "num": "VIII",
+   "pk": false
+  },
+  "errors": []
+ },
+ {
+  "cal": "1939",
+  "date": "2027-05-04",
+  "what": "Paschal feast",
+  "key": "Litaniis",
+  "num": "VIII",
+  "before": {
+   "ky": "Kyrie VIII",
+   "sa": "Sanctus VIII",
+   "ag": "Agnus VIII",
+   "it": "Benedicamus VIII",
+   "num": "VIII",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie VIII",
+   "sa": "Sanctus VIII",
+   "ag": "Agnus VIII",
+   "it": "Benedicamus VIII",
+   "num": "VIII",
+   "pk": false
+  },
+  "errors": []
+ },
+ {
+  "cal": "1939",
+  "date": "2027-08-04",
+  "what": "St Dominic",
+  "key": "S0804",
+  "num": "I",
+  "before": {
+   "ky": "Kyrie I",
+   "gl": "Gloria I",
+   "cr": "Credo I",
+   "sa": "Sanctus I",
+   "ag": "Agnus I",
+   "it": "Ite I",
+   "num": "I",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie XIII",
+   "gl": "Gloria I",
+   "cr": "Credo I",
+   "sa": "Sanctus IX",
+   "ag": "Agnus I",
+   "it": "Ite I",
+   "num": "I",
+   "pk": false
+  },
+  "errors": []
+ },
+ {
+  "cal": "1960",
+  "date": "2027-01-18",
+  "what": "feria",
+  "key": "S0118",
+  "num": "VI",
+  "before": {
+   "ky": "Kyrie VI",
+   "gl": "Gloria VI",
+   "sa": "Sanctus III",
+   "ag": "Agnus III",
+   "it": "Ite VI",
+   "num": "VI",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie XIII",
+   "gl": "Gloria VI",
+   "sa": "Sanctus IX",
+   "ag": "Agnus III",
+   "it": "Ite VI",
+   "num": "VI",
+   "pk": false
+  },
+  "errors": []
+ },
+ {
+  "cal": "1960",
+  "date": "2027-02-02",
+  "what": "Purification",
+  "key": "S0202",
+  "num": "V",
+  "before": {
+   "ky": "Kyrie V",
+   "gl": "Gloria V",
+   "cr": "Credo I",
+   "sa": "Sanctus V",
+   "ag": "Agnus V",
+   "it": "Ite V",
+   "num": "V",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie XIII",
+   "gl": "Gloria V",
+   "cr": "Credo I",
+   "sa": "Sanctus IX",
+   "ag": "Agnus V",
+   "it": "Ite V",
+   "num": "V",
+   "pk": false
+  },
+  "errors": []
+ },
+ {
+  "cal": "1960",
+  "date": "2027-08-04",
+  "what": "feast",
+  "key": "S0804",
+  "num": "I",
+  "before": {
+   "ky": "Kyrie I",
+   "gl": "Gloria I",
+   "cr": "Credo I",
+   "sa": "Sanctus I",
+   "ag": "Agnus I",
+   "it": "Ite I",
+   "num": "I",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie XIII",
+   "gl": "Gloria I",
+   "cr": "Credo I",
+   "sa": "Sanctus IX",
+   "ag": "Agnus I",
+   "it": "Ite I",
+   "num": "I",
+   "pk": false
+  },
+  "errors": []
+ },
+ {
+  "cal": "1960",
+  "date": "2027-07-06",
+  "what": "IV class feria",
+  "key": "S1113",
+  "num": "",
+  "before": {
+   "ky": "Kyrie (Requiem)",
+   "sa": "Sanctus (Requiem)",
+   "ag": "Agnus (Requiem)",
+   "it": "Requiescant",
+   "num": "",
+   "pk": false
+  },
+  "kyp=ky.XIII,sa.IX": {
+   "ky": "Kyrie (Requiem)",
+   "sa": "Sanctus (Requiem)",
+   "ag": "Agnus (Requiem)",
+   "it": "Requiescant",
+   "num": "",
+   "pk": false
+  },
+  "errors": []
+ }
+]
