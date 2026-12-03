@@ -37,6 +37,25 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - js/app.js (coordinator's request, 3 Dec): friarsLines keeps the citation apart (ln.cite); rubLine draws it with citeNodes(), each
   Caer. number linked to rubrics.html#caer-<n> (class caer-ln). node --check OK; tested Quad3w conv fr=1: 37 links, no errors.
 
+## Resume here (helper 5 "Mass helper", stopped 3 Dec ~10:00 at the coordinator's request: winding down, push)
+- ON THE PAGE (built, tested): batch 18 Pars IV c.1 a.2 §1 Ash Wednesday + §2 nn. 1392-1398 (Lent), pp. 403-409 (pdf
+  419-425), in p4c1a2.txt (Art. II now whole, nn. 1375-1425); batch 19 Pars IV c.1 a.7 §III Festa Februarii (Candlemas),
+  nn. 1619-1626, pp. 475-478 (pdf 489-492), new file p4c1a7.txt (only §III; heading "Articulus VI." as printed), in ORDER.
+- Friars: F52 Quad1w, F53 Quad1s (n. 1394), F54 Quad2 (n. 1395), F55/F56 S0202 (nn. 1623-1624; F56 at the start of the
+  Oblatio section, after the Offertory chant); F15/F21/F44 cites + nn. 1388/1389/1390; the Low Mass last-Gospel line renumbered
+  F48 -> F57 (it clashed with the Pentecost F48; ids are documentation only, js/app.js does not read them). rubrics.md updated.
+- PARTIAL, NOT ON THE PAGE: tools/caer/text/p4c2a1.txt (processions, Pars IV c.2 a.1) has §§ I-V proofread, nn. 1712-1748,
+  pp. 507-516 (pdf 521-530). It is NOT in caer.py ORDER (so the build ignores it). To resume: proofread pp. 516-526
+  (pdf 530-540; n. 1749 begins at the foot of p. 516 with a note running onto p. 517; page halves /tmp/caerw/h5NNa/b.png,
+  OCR /tmp/caer/full/5NN.txt, draft /tmp/caerw/d-proc.txt), append §§ V (rest)-X, then add 'p4c2a1' to ORDER after
+  'p4c1a7' and rebuild. No friars' lines yet: §II (procession before Mass) is not drawn on the Mass page (see Q-C1); §V's Mass
+  with two hosts on the 3rd Sunday (n. 1739) could take one.
+- THEN, in this order: Pars IV c.2 a.7 Office, Mass and procession for the dead (pp. 600-615, pdf 614-629; OCR not run yet);
+  Pars I c.2 a.3 (nn. 387-423, pp. 104-117; pp. 116-118 cross the missing leaf: read them on the Krakow djvu, see helper 4's
+  log), a.4 (nn. 424-458, pp. 117-127); then the rest of helper 4's list below.
+- NB another helper is building the ashes rite (data/ashes.js, tools/ashes/, gabc/op-ash-*): that may answer Q-C1 for Ash
+  Wednesday; friars' lines for it could then cite Caer. nn. 1376-1386.
+
 ## Resume here (updated by helper 4, 3 Dec)
 - Helper 4 did Passion Sunday (batch 14), Paschaltide a.6 (batch 15), Pars I c.2 a.1 (batch 16): see its log below.
 - REMAINING Mass-related chapters, in toc order (task 3 of helper 4's brief), not yet on the page:
@@ -75,6 +94,11 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   (the Index rerum says VII).
 - n. 352 "quo fit Officium. alia" (point for comma); n. 358 "acceptatis. sive"; n. 359 "expressis. videlicet"; n. 361 "Oratione. Quæsumus";
   n. 345 "Miss.. VI"; nn. 344 no point after the number. n. 341 "Secreta" (the a is broken).
+- Helper 5: n. 1375 "usquo ad Dominicam" (= usque) and "n.is 782"; n. 1379 "Altare. usque"; n. 1381 "Hebdomadæ. Antiphona"
+  and "(Ibid.)" with no closing »; n. 1383 "Hebdomadario. quem", "receperit. tenens" (points, checked at 400 dpi); n. 1382
+  "asperget" (twice, also n. 1383); n. 1396 closing » with no opening « (said in the English); n. 1621b "destribuat";
+  n. 1625 "Præfatio. Et te". Normalised: broken letters (n. 1388 "Ministri et", n. 1392 note "ea finita"), missing
+  spaces (n. 1394b ".).Oratio", n. 1619 "proprium.In", "Vesperispost"), n. 1621 "Ver sus" at a line end.
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
 - n. 360 note: "26 Jan. 1793" (could be 1795).
 - n. 370 "Feria IV. in Cœna Domini" (= V.; said in the English); n. 369 "Oratio. Festina", "Oratio. Præsta", n. 380 "Oratio. Omnipotens",
@@ -91,7 +115,14 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   the book numbers notes per page).
 
 ## Questions for Joseph
-- (none yet)
+- Q-C1 (helper 5) Ash Wednesday and Candlemas: the blessing and imposition of ashes (Caer. nn. 1376-1386, pp. 404-406: the
+  friars prostrate on the forms for the penitential psalms, stand facing the altar for the blessing, come up "eo ordine quo
+  itur ad communionem" and kneel for the ashes) and the blessing of candles (nn. 1620-1621) come before Mass. The Mass page
+  shows only their chants (part pr, drawn before any section of the Order of Mass), so a friars' line has no place before
+  them without a new anchor in js/app.js. Add one (e.g. an ordo strip before part pr), or leave these on rubrics.html only?
+- Q-C2 (helper 5) The new Lent/Candlemas friars' lines (F52-F56) show in both calendars, as helper 4's F48-F51 do, citing only
+  the 1869 Caeremoniale (M65 says nothing of them). Keep them for 1960, or 1939 only?
+- Q-C3 (helper 5) DONE: the duplicate F48 (Low Mass last Gospel) is now F57; nothing reads the id.
 
 ## Helper 2 log (3 Dec)
 - Scripts: /tmp/caerw/ocrr.sh FIRST LAST (OCR+PNG, same as ocrall.sh; run under flock), /tmp/caerw/draft.py FIRST LAST

@@ -259,6 +259,9 @@ l low).
   blessing. · both · smc (l: kneeling)
 - **F47** · last Gospel · "ad verba Evangelii S. Joannis: Et Verbum caro factum est" · Caer. n. 776, p. 221 (Const.); n. 741
   (uncovered whenever the Gospel is read) · They genuflect at Et Verbum caro factum est. · both · smcl
+- **F57** · last Gospel, Low Mass · Joseph's ruling, 3 Dec 2026 (question Q3): the friars rise and stand for the last Gospel (n. 707
+  has them kneel "a principio Missae usque ad ultimum Evangelium") · both · l. (Was a second id F48 in data/friars.js; renumbered
+  F57 by helper 5 on 3 Dec, as the Pentecost line is F48. The id is documentation only: js/app.js does not read it.)
 
 ### Certain days of Paschaltide (Caer. Pars IV c. 1 a. 6, tools/caer/text/p4c1a6.txt; x 'key:<Mass keys>', js/app.js friarsX)
 - **F48** Pent0 · Alleluia · "Post primum Versum Alleluia, quatuor Fratres incipiant secundum Alleluia, Choro neuma prosequente.
@@ -277,6 +280,26 @@ l low).
   week (nn. 1551-1554), Terce of Pentecost after Mass with the community kneeling at Veni Creator (n. 1585), the Corpus
   Christi processions (nn. 1593, 1595). n. 1544 (no ferial prostrations in Paschaltide, only as n. 789) is already in
   friarsProstr (C in Paschaltide).
+
+### Lent and Candlemas (Caer. Pars IV c. 1 a. 2 §§ 1-2, tools/caer/text/p4c1a2.txt; a. 7 § 3, p4c1a7.txt; x 'key:<Mass keys>')
+- F15, F21, F44 now also cite the Ash Wednesday paragraphs that give the same rule for all Lent: n. 1388 ("Diaconus flectendo
+  genua dicat: Flectamus genua et tunc Ministri et Conventus flectant genua"), n. 1389 ("Ad Versum Adjuva nos, Fratres genua
+  flectant usque ad finem Versus"), n. 1390 ("et Chorus inclinet caput usque ad finem Orationis"), p. 407.
+- **F52** Quad1w · "Fer. IV. Quatuor Temporum. In Missa, ad I.am Orationem, postquam Diaconus dixerit: Levate, stent Fratres
+  versis vultibus ad Altare" · Caer. n. 1394, p. 409 · both · smc
+- **F53** Quad1s · "Sabbato Quatuor Temporum, in Missa de Feria ad quinque primas Orationes, dicto Levate, postquam Fratres se
+  erexerint, stent versis vultibus ad Altare" · Caer. n. 1394, p. 409 · both · smc
+- **F54** Quad2 · "Ad Missam primus Tractus ab utroque Choro alternatim cantatur (V. 699.), Tractus secundus a quatuor
+  Fratribus, binis et binis" · Caer. n. 1395, p. 409 · both · smc
+- **F55** S0202 · "Fratres vero in Choro etiam teneant candelas accensas in manibus, quousque fuerint offerendæ" · Caer.
+  n. 1623, p. 477 · both · smc
+- **F56** S0202 · "Post Offertorium Prior candelam suam reddit Sacristæ, postmodum Diaconus et Ministri alii. Deinde cæteri
+  Fratres, incipientes a majoribus suas candelas offerant … manum Prioris osculantur. Finita oblatione, Prior ad Altare se
+  vertens, thurificet illud" · Caer. n. 1624 and its note (one by one; the Prior in the middle of the altar), p. 477 · both · smc
+- Not drawn: the blessing and imposition of ashes (nn. 1376-1386) and the blessing of candles and procession (nn. 1620-1622)
+  come before Mass: the Mass page shows only their chants (part pr) and has no ordo section before them (see the question in
+  tools/handoff/state/caer.md); the Candlemas procession is on processions.html. Compline, Matins and the Hours (nn. 1375,
+  1392-1393, 1395-1398) are not at the Mass.
 
 ## Holy Week, 1939 (holyweek.html; data/friars.js FH.., key hw = the Mass keys; js/app.js friarsHw)
 Source: Caer. Pars IV c. 1 a. 2 §§ 3-4, a. 3, a. 4, a. 5 (tools/caer/text/p4c1a2.txt ... p4c1a5.txt) and n. 790. Each line goes

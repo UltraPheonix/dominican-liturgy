@@ -1,9 +1,119 @@
-# Caeremoniale O.P. 1869, Pars IV, Caput I, Art. II, §. II (nn. 1399-1403 only, Passion Sunday, p. 410 = pdf 426) and §§. III-IV: Palm Sunday and Monday to Wednesday of Holy Week, pp. 411-416 (pdf 427-432).
-# Only these parts of the Article are on the page. Format: see tools/rubrics/caer.py.
+# Caeremoniale O.P. 1869, Pars IV, Caput I, Art. II, whole: Ash Wednesday, Lent, Passion Sunday, Palm Sunday and Monday to Wednesday of Holy Week, nn. 1375-1425, pp. 403-416 (pdf 419-432).
+# Format: see tools/rubrics/caer.py.
 
-## p4-c1-a2 | Articulus II. A Feria IV. Cinerum usque ad Feriam V. in Cœna Domini | Article II. From Ash Wednesday to Maundy Thursday (Passion Sunday and Holy Week)
+## p4-c1-a2 | Articulus II. A Feria IV. Cinerum usque ad Feriam V. in Cœna Domini | Article II. From Ash Wednesday to Maundy Thursday
 
-### p4-c1-a2-s2 | §. II. A Dominica I. in Quadragesima usque ad Dominicam in Ramis Palmarum | §. II. From the First Sunday of Lent to Palm Sunday (nn. 1399-1403 only: Passion Sunday and its week)
+### p4-c1-a2-s1 | §. I. Feria IV. in capite jejunii | §. I. Ash Wednesday
+
+[1375 | 403]
+1375. In Officio. (M.) Omnia fiant ritu Feriali ut in tempore Quadragesimæ, videlicet cum Prostrationibus, n.is 782, 787. et Precibus, etc. Capitula dicuntur propria in Laudibus et ad Horas profestis diebus usquo ad Dominicam in Passione. « Ab hac die et deinceps usque ad Cœnam Domini exclusive Orationes in singulis Feriis ad Laudes positæ dicantur ad Tertiam, Sextam et Nonam, cum de Tempore agitur: ad Vesperas vero dicuntur propriæ per singulas Ferias notatæ. » (Brev.) {404}Hac die in Pretiosa legitur Evangelium Feriæ; fitque de more sermo in Capitulo. « ℟℟. Horarum ut in Feria II. post Octavam Epiphaniæ dicuntur hac die et in aliis tribus diebus sequentibus. » (Ibid.)
+1375. In the Office. (M.) Everything is done in the ferial rite, as in Lent, that is, with the prostrations (nn. 782, 787) and the preces, etc. Proper chapters are said at Lauds and at the Hours on weekdays until Passion Sunday. « From this day until Maundy Thursday exclusive, the prayers given for each feria at Lauds are said at Terce, Sext and None, when the Office is of the season; at Vespers the proper prayers marked for each feria are said. » (Breviary.) On this day the Gospel of the feria is read at Pretiosa, and there is the customary sermon in chapter. « The responsories of the Hours are said as on the Monday after the Octave of the Epiphany, on this day and on the three days that follow. » (Ibid.)
+
+[1376 | 404]
+1376. Ad Psalmos Pœnitentiales « Finita Nona » (Brev.), « quando Missa fuerit celebranda, Prior induat Superpelliceum cum Stola, et Hebdomadarius cum Ministris præparent se ad Missam celebrandam, sicut in Ferialibus diebus. Et præcedentibus Acolytho sine Cereo, et Subdiacono, et Diacono deferente Missale, subsequatur Hebdomadarius sine Casula, deinde Prior. Cumque ad gradus Presbyterii pervenerint, Hora Missam præcedente finita, prosternant se, Prior ibidem super aliquem pannum ibi a Sacrista præparatum, et juxta eum Hebdomadarius a sinistris, et Diaconus a dextris et Subdiaconus et Acolythus a sinistris. (Miss. a R.mo Cloche editum.)
+1376. For the penitential psalms: « When None is finished » (Breviary), « when Mass is to be celebrated, the Prior puts on a surplice with a stole, and the hebdomadary with the ministers vest for Mass as on ferial days. Then, the acolyte going before without a candle, and the subdeacon, and the deacon carrying the Missal, the hebdomadary follows without the chasuble, and then the Prior. When they have come to the steps of the sanctuary, the Hour before the Mass being finished, they prostrate: the Prior there on a cloth laid ready by the sacristan, and next to him the hebdomadary on his left, the deacon on the right, and the subdeacon and the acolyte on the left. (Missal published by the Most Reverend Master Cloche.)
+
+[1377 | 404]
+1377. « Tunc incipiente Priore Antiphonam Ne reminiscaris sine cantu, prosternant se Fratres, qui in Choro sunt, super formas, et Cantor ex cujus Choro fuerit Hebdomada, incipiat Psalmum Domine, ne in furore, et uterque Chorus ipsum et reliquos Pœnitentiales prosequantur, alternatim dicendo Versus, et terminando quemlibet Psalmum per Gloria Patri. Post omnes Psalmos subjungatur a toto Choro Antiphona: Ne reminiscaris, etc.
+1377. « Then, as the Prior begins the antiphon Ne reminiscaris without chant, the friars in choir prostrate on the forms, and the cantor of the choir whose week it is begins the psalm Domine, ne in furore; and both choirs continue it and the other penitential psalms, saying the verses alternately and ending each psalm with Gloria Patri. After all the psalms the antiphon Ne reminiscaris, etc. is added by the whole choir.
+
+[1378 | 404]
+1378. « Deinde dicatur: Kyrie, eleison... Pater noster... Quo finito, surgat Prior, et stans super gradus Presbyterii, versa facie ad meridiem (id est ad partem Epistolæ), et dexteram manum erectam habens ad Conventum, sive populum, Diacono coram eo tenente librum, dicat: ℣. Et ne nos, etc., cum Versiculis et Oratione sequentibus. Qua finita, faciat Absolutionem absque Dominus vobiscum et Oremus, ad quam respondeatur a Choro: Amen. (Miss.) Exi-{405}stentes vero extra Chorum ad hos Psalmos recitandos non tenentur. » (Brev.)
+1378. « Then Kyrie, eleison... Pater noster... is said. When it is finished the Prior rises and, standing on the steps of the sanctuary, facing south (that is, towards the Epistle side), with his right hand raised towards the community or the people, the deacon holding the book before him, he says ℣. Et ne nos, etc., with the versicles and prayer that follow. When it is finished he gives the absolution, without Dominus vobiscum and Oremus, and the choir answers Amen. (Missal.) Those who are outside the choir are not bound to recite these psalms. » (Breviary.)
+
+[1379 | 405]
+1379. Ad Benedictionem Cinerum. « Facta Absolutione, surgant omnes, et Prior descendat infra gradus, et qui in Choro sunt, stent versis vultibus ad Altare. usque ad finem Benedictionis Cinerum. (Et hoc idem observetur in Benedictione Ramorum et Candelarum.) » (Miss.) Cineres autem faciendi sunt de Ramis olivarum sive aliarum arborum præcedenti anno benedictis. (Ex Miss. Rom. et usu Ord.)
+1379. For the blessing of the ashes. « When the absolution has been given, all rise, and the Prior goes down below the steps, and those in choir stand facing the altar until the end of the blessing of the ashes. (And the same is observed at the blessing of the palms and of the candles.) » (Missal.) The ashes are to be made from the branches of olive or other trees blessed the year before. (From the Roman Missal and the use of the Order.)
+
+[1380 | 405]
+1380. « Subdiaconus vero accipiens Cineres a Sacrista præparatos, teneat illos ad dexteram Prioris; et Diaconus librum ante eum; Acolythus vero a sinistris aquam benedictam et Aspersorium; et Prior stans ante gradus Presbyterii, verso vultu ad Altare, Cineres benedicat eo modo quo dicuntur Orationes ad Horas: Dominus vobiscum, Oremus, Omnipotens, etc., et finita Benedictione aspergat eos Aqua benedicta. » (Miss.)
+1380. « The subdeacon takes the ashes prepared by the sacristan and holds them at the Prior's right; the deacon holds the book before him; the acolyte, on the left, the holy water and the sprinkler; and the Prior, standing before the steps of the sanctuary, facing the altar, blesses the ashes in the way the prayers are said at the Hours: Dominus vobiscum, Oremus, Omnipotens, etc.; and when the blessing is finished he sprinkles them with holy water. » (Missal.)
+
+[1381 | 405]
+1381. Ad impositionem Cinerum. Quibus aspersis, cantetur a toto Choro, incipiente Cantore Hebdomadæ. Antiphona Exaudi nos; « deinde Versus Psalmi 68 Salvum me fac, cum sequentibus Versibus ejusdem Psalmi quot sunt necessarii; et repetatur Antiphona Exaudi nos post quemlibet Versum, Cantore inchoante singulos Versus et post eos prædictam Antiphonam. Post ultimum autem Versum qui dicendus est, dicatur Gloria Patri; et repetatur iterum Exaudi nos, etc. Deinde cantentur Antiphonæ Inter vestibulum et Immutemur habitu (Ibid.)
+1381. For the imposition of the ashes. When they have been sprinkled, the antiphon Exaudi nos is sung by the whole choir, the cantor of the week beginning it; « then the verse of Psalm 68, Salvum me fac, with as many following verses of the same psalm as are needed; and the antiphon Exaudi nos is repeated after each verse, the cantor beginning each verse and, after it, the antiphon. After the last verse to be said, Gloria Patri is said, and Exaudi nos, etc. is repeated once more. Then the antiphons Inter vestibulum and Immutemur habitu are sung. (Ibid.)
+
+[1382 | 405]
+1382. « Postquam vero Prior Cineres asperserit Aqua benedicta, accedens ad gradus Presbyterii, flexis genibus in supremo gradu, recipiat Cineres ab Hebdomadario stante super gradus; qui etiam, impositis Cineribus asperget eum Aqua benedicta. Deinde surgat Prior et stet supra gradus versus ad {406}Chorum, et a dextris ejus Subdiaconus cum Cineribus, et Diaconus cum libro. A sinistris vero Hebdomadarius et juxta illum Acolythus cum Aqua benedicta.
+1382. « When the Prior has sprinkled the ashes with holy water, he goes to the steps of the sanctuary and, kneeling on the top step, receives the ashes from the hebdomadary, who stands on the steps; and the hebdomadary, having put the ashes on him, sprinkles him with holy water. Then the Prior rises and stands on the steps facing the choir, with the subdeacon on his right with the ashes and the deacon with the book; and on his left the hebdomadary, and next to him the acolyte with the holy water.
+
+[1383 | 406]
+1383. « Venientibus Fratribus eo ordine quo itur ad communionem » (absque inclinationibus profundis), « incipiendo a majoribus, et genua flectentibus, Prior Cineres singulis imponat incipiens ab Hebdomadario. quem etiam asperget Aqua benedicta, et deinde a Ministris. Hebdomadarius vero, postquam Cineres receperit. tenens Aspersorium, singulos, Cineribus super eos impositis, aspergat Aqua benedicta. Cineres autem ponendi sunt in modum Crucis super caput; et dum imponuntur, dicatur: Memento quia cinis es, et in cinerem reverteris. » (Ibid.)
+1383. « As the friars come in the order in which they go to communion » (without the profound bows), « beginning with the seniors, and kneeling, the Prior puts ashes on each, beginning with the hebdomadary, whom he also sprinkles with holy water, and then the ministers. The hebdomadary, when he has received the ashes, takes the sprinkler and sprinkles each one with holy water when the ashes have been put on him. The ashes are put on the head in the form of a cross, and while they are put on, Memento quia cinis es, et in cinerem reverteris is said. » (Ibid.)
+
+[1384 | 406]
+1384. « Finita Cinerum impositione, Prior (stans infra gradus cum Ministris), verso vultu ad Altare, Hebdomadario et Subdiacono et Acolytho similiter versis, Diacono coram eo tenente librum, dicat mediocri voce Versum: Ostende, etc., Dominus vobiscum et Orationem Concede, prout in Missali.
+1384. « When the imposition of the ashes is finished, the Prior (standing below the steps with the ministers), facing the altar, the hebdomadary, the subdeacon and the acolyte facing it likewise, and the deacon holding the book before him, says in a moderate voice the versicle Ostende, etc., Dominus vobiscum and the prayer Concede, as in the Missal.
+
+[1385 | 406]
+1385. « Hac Oratione finita, Prior et Hebdomadarius cum Ministris redeant ad Sacristiam eo ordine quo venerunt. Et Hebdomadarius accipiens Casulam, et inchoata a Choro Missa, procedat ad Altare cum Ministris more solito. Prior vero deposita Stola et Superpelliceo, resumat vestes suas. (Ibid.)
+1385. « When this prayer is finished, the Prior and the hebdomadary with the ministers return to the sacristy in the order in which they came. The hebdomadary puts on the chasuble and, when the choir has begun the Mass, goes to the altar with the ministers in the usual way. The Prior puts off the stole and surplice and takes his own garments again. (Ibid.)
+
+[1386 | 406]
+1386. « Si Prior et Supprior defuerint, Hebdomadarius Officium Cinerum expleat, et unus Sacerdos de antiquioribus cui Cantor innuerit, postquam Cineres ab Hebdomadario benedicti fuerint, sine Superpelliceo et Stola ei Cineres imponat. » (Ord.)
+1386. « If the Prior and the Subprior are absent, the hebdomadary carries out the office of the ashes; and one of the senior priests, to whom the cantor makes a sign, puts the ashes on him, without surplice and stole, after the hebdomadary has blessed them. » (Ordinarium.)
+
+[1387 | 406]
+1387. Postquam Cineres Fratribus impositi fuerint, sæcularibus poterunt imponi; vel etiam Sacrista aliusve Sacerdos, Stola et Superpelliceo indutus, vel, si fuerit {407}immediate ante aut post Missam, sacris indutus Paramentis eos extra Missam imponere poterit, servata consuetudine locorum. (V. n.° 545.)
+1387. When the ashes have been put on the friars, they may be put on lay people; or the sacristan or another priest, vested in stole and surplice, or, if it is immediately before or after Mass, in the sacred vestments, may put them on them outside Mass, keeping the custom of the place. (See n. 545.)
+
+[1388 | 407]
+1388. Ad Missam, « dicto a Sacerdote Dominus vobiscum et Oremus ante primam Orationem, Diaconus flectendo genua dicat: Flectamus genua et tunc Ministri et Conventus flectant genua. Deinde dicat Subdiaconus Levate, et tunc surgant omnes, et Sacerdos Orationem prosequatur. Et hoc per totam Quadragesimam observetur, quando de Tempore agitur, nisi in diebus Dominicis, et in Cœna Domini et in Vigilia Paschæ. » (Ord.) « Extra vero Quadragesimam nunquam dicitur. » (Miss.)
+1388. At Mass, « when the priest has said Dominus vobiscum and Oremus before the first prayer, the deacon, kneeling, says Flectamus genua, and then the ministers and the community kneel. Then the subdeacon says Levate, and then all rise, and the priest goes on with the prayer. And this is observed throughout Lent, when the Mass is of the season, except on Sundays, on Maundy Thursday and on the Vigil of Easter. » (Ordinarium.) « Outside Lent it is never said. » (Missal.)
+
+[1389 | 407]
+1389. « Tractus Domine, non secundum hac die et deinceps per totam Quadragesimam usque ad quartam Feriam ante Pascha exclusive, Feria secunda, et quarta, et sexta, ad Missam de jejunio cantetur a toto Choro, nisi in quarta Feria Quatuor Temporum (Ord.) Ad Versum Adjuva nos, Fratres genua flectant usque ad finem Versus. (V. n.° 775.) Dicitur Præfatio Qui corporali (V. n.° 412.)
+1389. « The Tract Domine, non secundum is sung by the whole choir on this day and afterwards throughout Lent until the Wednesday before Easter exclusive, on Monday, Wednesday and Friday, at the Mass of the fast, except on the Ember Wednesday. (Ordinarium.) At the verse Adjuva nos the friars kneel until the end of the verse. (See n. 775.) The Preface Qui corporali is said. (See n. 412.)
+
+[1390 | 407]
+1390. « Dicta ultima Postcommunione, dicat Sacerdos: Oremus (V. n.° 825.), et Diaconus: Humiliate capita vestra Deo; et Chorus inclinet caput usque ad finem Orationis. Et hoc semper observetur, quando Oratio super populum est dicenda; quæ dicatur semper quando dicitur Flectamus genua, nisi in Sabbato Quatuor Temporum et in Parasceve. » (Ord. et Miss.)
+1390. « When the last Postcommunion has been said, the priest says Oremus (see n. 825), and the deacon Humiliate capita vestra Deo; and the choir bows the head until the end of the prayer. And this is always observed when the Prayer over the people is to be said; it is said whenever Flectamus genua is said, except on the Ember Saturday and on Good Friday. » (Ordinarium and Missal.)
+
+[1391 | 407]
+1391. « Hac die et deinceps usque ad Sabbatum Sanctum inclusive dicantur Vesperæ ante prandium exceptis Dominicis diebus. » (Brev.)
+1391. « From this day until Holy Saturday inclusive, Vespers are said before the meal, except on Sundays. » (Breviary.)
+
+### p4-c1-a2-s2 | §. II. A Dominica I. in Quadragesima usque ad Dominicam in Ramis Palmarum | §. II. From the First Sunday of Lent to Palm Sunday
+
+[1392 | 408]
+1392. Sabbato ante Dominicam I. Quadragesimæ. Ad Completorium cantatur ℟. In pace. Hoc ℟. quandocumque dicendum est (V. n.° 218.), semper ab uno incipitur, cui injunctum fuerit a Cantore, incipiendo a senioribus et ille solus cantat ejus Versum cum Gloria Patri (V. n.° 660). Hymnus Christe, qui lux dicitur quotidie usque ad Fer. V. in Cœna Domini exclusive; ad illa verba Quos sanguine mercatus es, Fratres in Choro genua flectant. Ad Nunc dimittis Antiphona Evigila dicatur usque ad Sabbatum ante Dominicam III. Quadragesimæ. De Organorum usu V. n.° 576. et seq. (1)
+1392. Saturday before the First Sunday of Lent. At Compline the ℟. In pace is sung. Whenever this ℟. is to be said (see n. 218), it is always begun by one friar, appointed by the cantor, beginning with the seniors, and he alone sings its verse with the Gloria Patri (see n. 660). The hymn Christe, qui lux is said daily until Maundy Thursday exclusive; at the words Quos sanguine mercatus es the friars in choir kneel. At the Nunc dimittis the antiphon Evigila is said until the Saturday before the Third Sunday of Lent. On the use of the organ, see n. 576 and following. (1)
+
+[1392.n1 | 408]
+(1) Ordinarium ad I. Dominicam Quadragesimæ hæc habet: « Hac die post Completorium ante Presbyterium cortina tendatur. In diebus vero Dominicis et Festis Sanctorum die præcedenti ad Vesp. cortina a conspectu Presbyterii abstrahatur, et in die Festi post Completorium retrahatur. Similiter in profestis diebus ad inchoationem Missæ abstrahatur, et ea finita retrahatur, quod faciat Sacrista; et Fer. IV. in Hebdomada Sancta removeatur ex toto post Completorium. » Sed hoc non est apud nos amplius in usu.
+(1) The Ordinarium has this at the First Sunday of Lent: « On this day after Compline a curtain is hung before the sanctuary. On Sundays and feasts of saints the curtain is drawn back from before the sanctuary at Vespers of the day before, and drawn again after Compline on the feast. Likewise on weekdays it is drawn back at the beginning of Mass and drawn again when Mass is finished; the sacristan does this. On the Wednesday of Holy Week it is taken away altogether after Compline. » But this is no longer in use among us.
+
+[1393 | 408]
+1393. « Dominica I. in Quadragesima. (V. n.° 81.) Capitulum ad Vesperas, Laudes et Tertiam, et alterum ad Sextam, et tertium ad Nonam, hujus diei, dicuntur deinceps ad Horas diebus Dominicis usque ad Dominicam Passionis exclusive; Hymni pariter, et Versiculi ad Matutinum et ad utrasque Vesperas et Laudes, cum de Tempore agitur. Responsoria Horarum nonnisi usque ad III. Dominicam exclusive dicentur, tam Dominicis quam Profestis diebus cum de Tempore agitur. » (Brev.)
+1393. « First Sunday of Lent. (See n. 81.) The chapter at Vespers, Lauds and Terce, the second at Sext and the third at None, of this day, are said afterwards at the Hours on Sundays until Passion Sunday exclusive; likewise the hymns, and the versicles at Matins, at both Vespers and at Lauds, when the Office is of the season. The responsories of the Hours are said only until the Third Sunday exclusive, on Sundays as on weekdays, when the Office is of the season. » (Breviary.)
+
+[1394 | 409]
+1394. Fer. IV. Quatuor Temporum. In Missa, ad I.am Orationem, postquam Diaconus dixerit: Levate, stent Fratres versis vultibus ad Altare. (Ord.)
+1394. Ember Wednesday. At Mass, at the first prayer, after the deacon has said Levate, the friars stand facing the altar. (Ordinarium.)
+
+[1394b | 409]
+Sabbato Quatuor Temporum, in Missa de Feria ad quinque primas Orationes, dicto Levate, postquam Fratres se erexerint, stent versis vultibus ad Altare. (Ord.) Cantantur Lectiones et Hymnus prout supra dictum est in Quatuor Temporibus Adventus (V. n.° 1343.). Oratio super populum in fine Missæ hac die non dicitur. (Miss.)
+Ember Saturday: in the Mass of the feria, at the first five prayers, when Levate has been said and the friars have risen, they stand facing the altar. (Ordinarium.) The lessons and the hymn are sung as was said above for the Ember days of Advent (see n. 1343). The Prayer over the people is not said at the end of Mass on this day. (Missal.)
+
+[1395 | 409]
+1395. Dominica II. Quadragesimæ. Ad Matutinum. Totum Invitatorium Quoniam Deus, etc., in Psalmo intermittitur, postquam secundo dictum fuerit. (Brev.)
+1395. Second Sunday of Lent. At Matins. The whole Invitatory Quoniam Deus, etc. is interposed in the psalm after it has been said the second time. (Breviary.)
+
+[1395b | 409]
+Ad Missam primus Tractus ab utroque Choro alternatim cantatur (V. 699.), Tractus secundus a quatuor Fratribus, binis et binis. (Cærem.)
+At Mass the first Tract is sung by the two choirs alternately (see n. 699), the second Tract by four friars, two and two. (Ceremonial.)
+
+[1396 | 409]
+1396. Sabbato ante Dominicam III. Quadragesimæ. Ad Nunc dimittis dicitur Antiphona Media vita, etc. usque ad Sabbatum ante Dominicam in Passione, nisi in Annuntiatione et per ejus Octavam, si infra hoc tempus evenerit (Brev.) « Ad Versum autem sedeat Chorus, qui cantetur ab uno cui injunctum fuerit, in medio Chori. » (Ex Ord.) (V. n.° 656.) ℟℟. Horarum hujus diei dicuntur quotidie ad Horas, quando de Tempore agitur, usque ad Dominicam in Passione inclusive. » (Brev.)
+1396. Saturday before the Third Sunday of Lent. At the Nunc dimittis the antiphon Media vita, etc. is said until the Saturday before Passion Sunday, except on the Annunciation and through its Octave, if it falls within this time. (Breviary.) « At the verse the choir sits; it is sung by one friar appointed for it, in the middle of the choir. » (From the Ordinarium.) (See n. 656.) The responsories of the Hours of this day are said daily at the Hours, when the Office is of the season, until Passion Sunday inclusive. » (Breviary; the book prints the closing » without an opening «.)
+
+[1397 | 409]
+1397. Sabbato ante Dominicam in Passione, finita Missa Conventuali, Sacrista cooperiat Cruces omnes, et Imagines Altarium et Ecclesiæ, quæ sint coopertæ antequam inchoentur Vesperæ; sicque permaneant usque ad Parasceven. (Cærem.)
+1397. On the Saturday before Passion Sunday, when the conventual Mass is finished, the sacristan covers all the crosses and the images of the altars and of the church, so that they are covered before Vespers begin; and so they remain until Good Friday. (Ceremonial.)
+
+[1398 | 409]
+1398. « A Vesperis hujus diei usque ad Pascha exclusive, cum de Tempore agitur, in nullo Responsorio dicitur Gloria Patri nec ad Matutinum, nec ad alias Horas; sed loco Gloria Patri repetitur Responsorium, Festis (et Octavis) Sanctorum exceptis. » (Brev.)
+1398. « From Vespers of this day until Easter exclusive, when the Office is of the season, the Gloria Patri is not said in any responsory, neither at Matins nor at the other Hours; instead of the Gloria Patri the responsory is repeated, except on feasts (and Octaves) of saints. » (Breviary.)
 
 [1399 | 410]
 1399. Dominica in Passione. Ad Matutinum Invitatorium Hodie, etc. intermittitur in Psalmo Venite, et eo dicto sequitur: Sicut in exacerbatione... In fine ejusdem Psalmi Gloria Patri non dicitur, sed post ultimum Versum Invitatorium bis ex integro repetatur (Ibid.)
