@@ -177,3 +177,5 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   resolve; toc links present; no dup ids; no console errors; Quad5 fr=0 shows no friars' lines. Earlier run t4.py: Quad5, Pent0,
   Pent0s, Pasc6s, Litaniis fr=1 show the new lines (F03/F06 nogp, F48-F51) with every Caer. number linked; Pasc2 none of them.
 - NOTE: while I worked, main ran tools/push_files.sh with p4c1a6.txt and rubrics.html in its list (pid 734, 08:4x).
+
+## Joseph answered 3 Dec 09:59 (see RULINGS.md, last section) — apply before resuming

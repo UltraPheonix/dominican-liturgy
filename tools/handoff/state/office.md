@@ -116,3 +116,5 @@ Task from main: TODO.md A (1909 live errors) then B (1909 finish); survey; Offic
 3. OPEN: Saints whose own prayer has not been read yet (~240, mostly Aug-Dec) fall back to the prayer of their Common (e.g. 'Præsta…
    gloriósos Mártyres' for SS. John and Paul, Cosmas and Damian, the Japanese/Tonkin martyrs). The page may print a proper prayer.
    Keep the Common's prayer until each is read (current), or show 'Oratio in præparatione'?
+
+## Joseph answered 3 Dec 09:59 (see RULINGS.md, last section) — apply before resuming

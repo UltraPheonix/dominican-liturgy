@@ -6,3 +6,15 @@
 - (09:20) A memoria printed "In Laudibus" only is shown at Lauds only (e.g. SS. Cyriacus, Largus and Smaragdus, 8 Aug., B09 p. 673).
 - (09:20) Booklet builder: the Holy Week Office hours and the Salve procession are ticked by default, like the other rites.
 - (09:20) Booklet builder: on the Rogation days, open on the Rogation Mass when the procession is in (except on a Sunday), as now.
+
+## 3 Dec 2026, 09:59 (Joseph)
+- 1954 Office: rebuild it from the Breviarium S.O.P. 1924 (Joseph's Drive), checked by eye on the page like the 1909 Office,
+  with the feasts added up to 1954 from the Missal. (Asked whether a later Breviary, 1930s-1952, exists: not answered.)
+- 1909 Office: saints whose own prayer is not yet read keep their Common's prayer for now (not "Oratio in præparatione").
+- Epiphany I Vespers (1954): Joseph will get the Antiphonale 1933 pp. 367-370.
+- Ash Wednesday: the absolution "Dominus Jesus Christus" is sung (tone of the prayers); the seven penitential psalms
+  are printed in full (Processionarium pp. 6-13); in 1960 mode follow the 1965 Missal (no Confiteor in the Mass that
+  follows, p. 41; the blessing may be repeated before an evening Mass), while 1939 keeps the Confiteor.
+- GENERAL RULE: wherever the books differ on a rite, always add an option for each form (not one silently chosen).
+- Friars' lines for the blessings of ashes and candles: give them a place before the Mass (an anchor in the rite).
+- Friars' lines that cite only the Caeremoniale 1869 show in the 1960 calendar too.

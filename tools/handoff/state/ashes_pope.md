@@ -61,3 +61,5 @@ Chants singing "N." for the Pope:
    it in 1960 mode, or mark these lines as post-1960?
 4. The seven penitential psalms: only referenced (Proc. pp. 6-13). Print them in full on the page?
 5. M39 p. 54 prints "Kýrie elésion" (misprint); the site writes eléison.
+
+## Joseph answered 3 Dec 09:59 (see RULINGS.md, last section) — apply before resuming

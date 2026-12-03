@@ -129,3 +129,5 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
 - js/names.js fills the Pope's name for 'Pontífice nostro N.' (ablative) but not the dative 'Pontífici nostro N.' (prayer
   Omnipotens sempiterne Deus, miserere famulo tuo Pontifici nostro N., Litany of 25 Apr.) nor 'thy servant N., our Sovereign
   Pontiff'. names.js is outside my files: one more replace using POPE.dat would do it.
+
+## Joseph answered 3 Dec 09:59 (see RULINGS.md, last section) — apply before resuming
