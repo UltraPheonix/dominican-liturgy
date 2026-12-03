@@ -18,3 +18,9 @@
 - GENERAL RULE: wherever the books differ on a rite, always add an option for each form (not one silently chosen).
 - Friars' lines for the blessings of ashes and candles: give them a place before the Mass (an anchor in the rite).
 - Friars' lines that cite only the Caeremoniale 1869 show in the 1960 calendar too.
+
+## 3 Dec 2026, 10:40 (Joseph): Settings
+- One Settings panel (gear and the chip open the same panel): I am → This Mass is → Language → Calendar → More choices
+  (Day and Mass, Chants, Who is present, Place, Print and booklets, Display = rubrics basic/full, Study, Night, Edit).
+- "I am" and "This Mass is" are separate: the role decides what you see, the form which Mass it is; neither changes the other.
+- In the pews at a sung Mass: the Ordinary and the responses with their notes; the choir's propers and the readings as text.

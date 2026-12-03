@@ -282,3 +282,18 @@ body.pg-lib .prose .dedication { border: 0; padding: 0; margin: 0 0 22px; color:
   .lib-toc { margin-bottom: 22px; }
 }
 @media print { .hw-daybar, .hw-pop, .pg-chip, .lib-toc { display: none !important; } }
+/* ===== one Settings panel (3 Dec 2026, 10:40) */
+body.shell .sheet .sh-roles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+body.shell .sheet .sh-roles button { min-height: 64px; }
+body.shell .sheet .sh-roles button small { line-height: 1.25; }
+body.shell .sheet .grp > .seg { margin-bottom: 4px; }
+body.shell .sheet .grp > .sh-hint { margin-top: 6px; }
+body.shell .sheet .rl-sub { font-family: var(--caps); letter-spacing: .1em; font-size: 13px; color: var(--muted); }
+body.shell .sheet #calHint { color: var(--muted); font-size: 13px; margin: 6px 0 0; }
+body.shell .sheet .row-sw { border: 0; border-top: 1px solid var(--line); border-radius: 0; margin: 0; padding: 12px 0; }
+body.shell .sheet .sh-roles button[aria-checked="true"] { background: var(--rubric); border-color: var(--rubric); color: #fff; box-shadow: none; }
+body.shell .sheet .sh-roles button[aria-checked="true"] small { color: rgba(255,255,255,.88); }
+body.shell .sheet #segCal button { background: var(--paper); color: var(--ink); }
+body.shell .sheet #segCal button small, body.shell .sheet #segCal button span { color: inherit; opacity: .8; }
+body.shell .sheet #segCal button[aria-checked="true"] { background: var(--rubric); border-color: var(--rubric); color: #fff; }
+body.shell .sheet .tm-body label:has(#chkEdit) { display: flex; gap: 10px; align-items: center; border-top: 1px solid var(--line); padding: 12px 0 0; }

@@ -116,12 +116,10 @@
   // a link from the search to a place in this same page: the hash change is enough on the Mass page (app.js reads it)
   window.addEventListener('hashchange', function () { if (!dlg.hidden) close(); });
 
-  // ---- the Mass page: Settings and This Mass
+  // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
+  // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');
   if (!sheet || !mass || path === 'holyweek.html' || path === 'booklet.html') return;
-  function sec(title, kids, cls) { return el('section', {class: 'sh-sec' + (cls ? ' ' + cls : '')}, [el('h3', {text: title})].concat(kids)); }
-  // Settings and This Mass are lists of rows (Joseph, 3 Dec 2026: "everything should be intuitive"): each row shows what is
-  // chosen; tapping it opens its choices under it. A group heading names what the rows are for.
   var VALS = [];
   function row(label, value, kids, hint) {
     var v = el('span', {class: 'rv'});
@@ -131,42 +129,26 @@
     dt.addEventListener('toggle', function () { if (dt.open) dt.parentNode.querySelectorAll('details.row[open]').forEach(function (o) { if (o !== dt) o.open = false; }); });
     return dt;
   }
-  function flat(label, kids, hint) { return el('div', {class: 'row row-flat'}, [el('div', {class: 'rl', text: label})].concat(kids.filter(Boolean)).concat(hint ? [el('p', {class: 'sh-hint', text: hint})] : [])); }
-  function group(title, rows) { return el('section', {class: 'grp'}, [el('h3', {text: title})].concat(rows)); }
+  function group(title, kids, hint) { return el('section', {class: 'grp'}, [el('h3', {text: title})].concat(kids.filter(Boolean)).concat(hint ? [hint] : [])); }
   function selText(id) { var x = d.getElementById(id); if (!x || x.closest('[hidden]') || !x.options || x.selectedIndex < 0) return ''; var t = x.options[x.selectedIndex].text; return /^(None|Automatic|From the date)/.test(t) ? '' : t; }
-  function segText(seg) { var b = seg && seg.querySelector('[aria-checked="true"]'); return b ? b.textContent.trim() : ''; }
-  var set = el('aside', {class: 'sheet hide-print', id: 'setSheet', 'aria-label': 'Settings', hidden: ''});
-  var setX = el('button', {type: 'button', class: 'sheet-x', 'aria-label': 'Close', text: '×'});
-  set.appendChild(el('div', {class: 'sheet-head'}, [el('span', {text: 'Settings'}), setX]));
-  var segCal = d.getElementById('segCal'), calHint = d.getElementById('calHint');
-  var oldCalSec = segCal && segCal.closest('.sh-sec');
-  var segLang = d.getElementById('segLang'), segRub = d.getElementById('segRub');
-  var ROLES = [['priest', 'Celebrant', 'The whole Order of Mass, with its rubrics'], ['choir', 'Choir', 'Only what is sung, in order'],
-    ['friar', 'Friar in choir', 'The conventual Mass with the choir’s rubrics'], ['pews', 'In the pews', 'Latin and English, with when to stand and kneel']];
+  function click(seg, v) { if (!seg) return; var b = seg.querySelector('[data-v="' + v + '"]'); if (b && b.getAttribute('aria-checked') !== 'true') { b.click(); return true; } return false; }
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function load(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  var segCal = d.getElementById('segCal'), calHint = d.getElementById('calHint'), oldCalSec = segCal && segCal.closest('.sh-sec');
+  var segLang = d.getElementById('segLang'), segRub = d.getElementById('segRub'), segForm = d.getElementById('segForm'), rubopts = d.getElementById('rubopts');
+  var chkFr = d.getElementById('chkFr');
+  // I am
+  var ROLES = [['priest', 'Priest', 'The whole Mass with its rubrics'], ['choir', 'Choir', 'The sung propers, in order'],
+    ['pews', 'In the pews', 'Sing the Ordinary and responses; read the rest'], ['friar', 'Friar', 'The Mass with the friars’ rubrics']];
   var roleSeg = el('div', {class: 'sh-roles', role: 'radiogroup', 'aria-label': 'I am'});
   ROLES.forEach(function (r) { roleSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': r[0]}, [el('b', {text: r[1]}), el('small', {text: r[2]})])); });
-  var chkStudyIn = el('input', {type: 'checkbox', id: 'chkStudy'});
-  var themeIn = el('input', {type: 'checkbox', id: 'chkDark'});
-  set.appendChild(group('You', [
-    row('I am', function () { var r = getRole(); return (ROLES.filter(function (x) { return x[0] === r; })[0] || [0, 'Choose…'])[1]; }, [roleSeg])]));
-  set.appendChild(group('Where you pray', [
-    row('Calendar', function () { var b = segCal && segCal.querySelector('[aria-checked="true"] b'); return b ? 'Missal of ' + b.textContent : ''; }, [segCal, calHint]),
-    row('Province, diocese, house', function () { return [selText('selProv'), selText('selDioc'), selText('selConv')].filter(Boolean).join(' · ') || 'The whole Order'; },
-      ['provField', 'diocField', 'convField'].map(function (id) { return d.getElementById(id); }), 'For the local feasts, patrons, the dedication and title, and the bishop’s name.')]));
-  set.appendChild(group('Reading', [
-    flat('Translation', [segLang]),
-    flat('Rubrics', [segRub], 'Basic: short directions in the text. Full: each one opens to the whole rubric beside the text.'),
-    el('label', {class: 'row row-sw'}, [el('span', {class: 'rl', text: 'Study mode'}), el('small', {text: 'Every rubric of the Mass open in full'}), chkStudyIn]),
-    el('label', {class: 'row row-sw'}, [el('span', {class: 'rl', text: 'Night'}), el('small', {text: 'Light text on dark'}), themeIn])]));
-  if (oldCalSec) oldCalSec.remove();
-  sheet.parentNode.insertBefore(set, sheet.nextSibling);
-  themeIn.checked = d.documentElement.getAttribute('data-theme') === 'dark';
-  themeIn.addEventListener('change', function () { var t = d.getElementById('themeBtn'); if (t) t.click(); else { d.documentElement.setAttribute('data-theme', themeIn.checked ? 'dark' : ''); try { localStorage.setItem('theme', themeIn.checked ? 'dark' : ''); } catch (e) {} } });
-  // This Mass
-  var head = sheet.querySelector('.sheet-head span'); if (head) head.textContent = 'This Mass';
-  var segForm = d.getElementById('segForm'), rubopts = d.getElementById('rubopts');
-  var choirNote = el('p', {class: 'sh-hint', text: 'Showing the choir’s view: the sung propers only. Choose a form to see the whole Mass.'});
-  var oldSecs = Array.prototype.slice.call(sheet.querySelectorAll('.sh-sec'));
+  // This Mass is (the site's own buttons; the page's form control stays hidden behind them)
+  var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
+  var formSeg = el('div', {class: 'seg', role: 'radiogroup', 'aria-label': 'This Mass is'});
+  FORMS.forEach(function (f) { formSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': f[0], text: f[1]})); });
+  var formHint = el('p', {class: 'sh-hint'});
+  var chkStudyIn = el('input', {type: 'checkbox', id: 'chkStudy'}), themeIn = el('input', {type: 'checkbox', id: 'chkDark'});
+  function sw(label, sub, input) { return el('label', {class: 'row row-sw'}, [el('span', {class: 'rl', text: label}), el('small', {text: sub}), input]); }
   var calBox = d.getElementById('cal'), dateRow = d.getElementById('date') && d.getElementById('date').closest('.sh-row'), dateRes = d.getElementById('dateResults');
   var votF = d.getElementById('votField'), massF = d.getElementById('selMass') && d.getElementById('selMass').closest('.field'), alts = d.getElementById('dayAlts');
   var chantF = ['selSeason', 'selOrd', 'selCredo', 'selAsp'].map(function (id) { var x = d.getElementById(id); return x && x.closest('.field'); });
@@ -174,50 +156,91 @@
   var pm = d.querySelector('#massbar .pmenu'); if (pm) pm.classList.add('pm-sheet');
   var edit = d.getElementById('chkEdit'); edit = edit && edit.closest('label');
   var foot = sheet.querySelector('.side-foot');
+  var rubRow = segRub && segRub.closest('.ro'); if (rubRow) rubRow.remove();
+  var frRow = chkFr && chkFr.closest('label'); if (frRow) frRow.hidden = true;   // set by "I am: Friar"
   var body = el('div', {class: 'tm-body'});
-  body.appendChild(group('Form of Mass', [el('div', {class: 'row row-flat'}, [segForm, choirNote])]));
-  body.appendChild(group('This day', [
-    row('Day', function () { var t = d.getElementById('dayDate'); return t ? t.textContent : ''; }, [calBox, dateRow, dateRes]),
-    row('Mass', function () { var h = d.querySelector('#mhead h1'); return h ? h.textContent : ''; }, [votF, massF, alts], 'The Mass of the day, or another the rubrics allow today.')]));
-  body.appendChild(group('Music and options', [
-    row('Chants', function () { var rl = d.querySelector('#mhead .rubric-line'), m = rl && /Missa [IVX]+/.exec(rl.textContent); return [m ? m[0] : '', selText('selCredo')].filter(Boolean).join(' · '); },
-      chantF.concat([kyp])),
+  body.appendChild(group('I am', [roleSeg]));
+  body.appendChild(group('This Mass is', [formSeg, formHint]));
+  body.appendChild(group('Language', [segLang]));
+  body.appendChild(group('Calendar', [segCal, calHint]));
+  body.appendChild(group('More choices', [
+    row('Day and Mass', function () { var h = d.querySelector('#mhead h1'); return h ? h.textContent : ''; }, [calBox, dateRow, dateRes, votF, massF, alts], 'Another day, or another Mass the rubrics allow today.'),
+    row('Chants', function () { var rl = d.querySelector('#mhead .rubric-line'), m = rl && /Missa [IVX]+/.exec(rl.textContent); return [m ? m[0] : '', selText('selCredo')].filter(Boolean).join(' · '); }, chantF.concat([kyp])),
     row('Who is present', function () { return [selText('selComm'), selText('selPrel'), selText('selSac')].filter(Boolean).join(' · ') || 'As usual'; }, [rubopts],
-      'Communion, a prelate, the Blessed Sacrament, the servers: they change the rubrics shown.')]));
-  body.appendChild(group('Share', [el('div', {class: 'row row-flat'}, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets for this Mass ›'})]), edit ? el('div', {class: 'row row-flat row-adv'}, [edit]) : null].filter(Boolean)));
-  var ordoSel = d.getElementById('selOrdo'); if (ordoSel) { var keep = el('div', {hidden: ''}); keep.appendChild(ordoSel.closest('.field') || ordoSel); body.appendChild(keep); }
-  oldSecs.forEach(function (x) { x.remove(); });
-  var headEl = sheet.querySelector('.sheet-head');
+      'Communion, a prelate, the Blessed Sacrament, the servers: they change the rubrics shown.'),
+    row('Province, diocese, house', function () { return [selText('selProv'), selText('selDioc'), selText('selConv')].filter(Boolean).join(' · ') || 'The whole Order'; },
+      ['provField', 'diocField', 'convField'].map(function (id) { return d.getElementById(id); }), 'For the local feasts, patrons, the dedication and title, and the bishop’s name.'),
+    row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets for this Mass ›'})]),
+    row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : '', themeIn.checked ? 'Night' : ''].filter(Boolean).join(' · '); },
+      [el('div', {class: 'rl-sub', text: 'Rubrics'}), segRub, el('p', {class: 'sh-hint', text: 'Basic: brief directions in the text. Full: each opens to the whole rubric.'}),
+       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), edit])]));
+  var keep = el('div', {hidden: ''});
+  [segForm, d.getElementById('selOrdo')].forEach(function (x) { if (x) keep.appendChild(x.closest('.field') && x.id === 'selOrdo' ? x.closest('.field') : x); });
+  body.appendChild(keep);
+  if (oldCalSec) oldCalSec.remove();
+  Array.prototype.slice.call(sheet.querySelectorAll('.sh-sec')).forEach(function (x) { x.remove(); });
+  var headEl = sheet.querySelector('.sheet-head'), head = headEl && headEl.querySelector('span');
+  if (head) head.textContent = 'Settings';
   headEl.parentNode.insertBefore(body, headEl.nextSibling);
   if (foot) sheet.appendChild(foot);
+  themeIn.checked = d.documentElement.getAttribute('data-theme') === 'dark';
+  themeIn.addEventListener('change', function () { var t = d.getElementById('themeBtn'); if (t) t.click(); else { d.documentElement.setAttribute('data-theme', themeIn.checked ? 'dark' : ''); store('theme', themeIn.checked ? 'dark' : ''); } });
   function refreshVals() { VALS.forEach(function (f) { f(); }); }
-  ['change', 'click'].forEach(function (ev) { set.addEventListener(ev, function () { setTimeout(refreshVals, 60); }); sheet.addEventListener(ev, function () { setTimeout(refreshVals, 60); }); });
-  // the gear opens Settings; a chip by the day opens This Mass
-  var gear = d.getElementById('gear'), back = d.getElementById('sheetBack');
-  function openSet() { set.hidden = false; if (back) back.hidden = false; d.body.classList.add('sheet-open'); syncRole(); refreshVals(); }
-  function closeSet() { set.hidden = true; if (back && sheet.hidden) back.hidden = true; if (sheet.hidden) d.body.classList.remove('sheet-open'); }
-  // the old gear (wired by ui.js) now opens "This Mass" through the chip; a new gear opens Settings
+  ['change', 'click'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(refreshVals, 60); }); });
+  // one gear, one chip: both open this panel (the old gear is wired by ui.js to #sheet)
+  var gear = d.getElementById('gear');
   if (gear) {
     gear.hidden = true; gear.style.display = 'none';
-    var g2 = el('button', {type: 'button', class: 'gear', id: 'gearSet', title: 'Settings', 'aria-controls': 'setSheet'});
+    var g2 = el('button', {type: 'button', class: 'gear', id: 'gearSet', title: 'Settings', 'aria-controls': 'sheet'});
     g2.innerHTML = gear.innerHTML; g2.querySelectorAll('span').forEach(function (sp) { sp.textContent = 'Settings'; });
     gear.parentNode.insertBefore(g2, gear);
-    g2.addEventListener('click', openSet);
+    g2.addEventListener('click', function () { sync(); gear.click(); });
   }
-  setX.addEventListener('click', closeSet);
-  if (back) back.addEventListener('click', closeSet);
-  d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !set.hidden) closeSet(); });
-  var chip = el('button', {type: 'button', class: 'tm-chip hide-print', 'aria-controls': 'sheet'}, [el('span', {class: 'tm-l', text: 'This Mass'}), ' ▾']);
-  var daybar = d.querySelector('.daybar');
-  if (daybar) daybar.appendChild(chip);
-  chip.addEventListener('click', function () { refreshVals(); if (gear) gear.click(); });
-  // Study (in Settings): every rubric of this Mass open, in full (Joseph, 3 Dec 2026)
+  var chip = el('button', {type: 'button', class: 'tm-chip hide-print', 'aria-controls': 'sheet'}, [el('span', {class: 'tm-l', text: 'Settings'}), ' ▾']);
+  var daybar = d.querySelector('.daybar'); if (daybar) daybar.appendChild(chip);
+  chip.addEventListener('click', function () { sync(); if (gear) gear.click(); });
+  // ---- I am / This Mass is
+  function getRole() { return load('role'); }
+  function curForm() { var b = segForm && segForm.querySelector('[aria-checked="true"]'); return b ? b.getAttribute('data-v') || '' : ''; }
+  function mform() { var f = load('mform'); return /^(low|sung|solemn|conv)$/.test(f) ? f : ''; }
+  function defForm(r) { return mform() || (r === 'priest' ? 'low' : r === 'friar' ? 'conv' : 'sung'); }
+  function shownForm() { return getRole() === 'choir' ? defForm('choir') : curForm(); }
+  var HINT = {priest: 'You see the whole Mass: every prayer and rubric for this form.', choir: 'You see what the choir sings, in order: the propers and the Ordinary.',
+    pews: 'Sung parts you join in (Kyrie, Gloria, Credo, the responses) have their notes; the choir’s propers and the readings are text, with the English.',
+    friar: 'The whole Mass with the rubrics for the friars in choir (Caeremoniale O.P. 1869).'};
+  function sync() {
+    var r = getRole(), f = shownForm();
+    roleSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === r ? 'true' : 'false'); });
+    formSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === f ? 'true' : 'false'); });
+    formHint.textContent = HINT[r] || 'Choose who you are, above, to see your part of the Mass.';
+    chipLabel(); refreshVals();
+  }
+  function redraw() { if (window.ProprOP && ProprOP.redraw) ProprOP.redraw(); }
+  function apply(r, fresh) {
+    var f = defForm(r), changed = false;
+    if (r === 'choir') changed = click(segForm, '');
+    else if (r) changed = click(segForm, f);
+    if (chkFr && chkFr.checked !== (r === 'friar')) { chkFr.click(); changed = true; }
+    if (fresh && r === 'pews' && segLang) click(segLang, 'both');
+    if (!changed) redraw();   // "In the pews" changes the drawing without changing the form
+    setTimeout(sync, 50);
+  }
+  roleSeg.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var r = b.getAttribute('data-v'); store('role', r); apply(r, true);
+  });
+  formSeg.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var f = b.getAttribute('data-v'); store('mform', f);
+    if (getRole() !== 'choir') click(segForm, f);
+    setTimeout(sync, 50);
+  });
+  // Study (under Display): every rubric of this Mass open, in full
   var chkStudy = chkStudyIn;
   function studyOn() { return d.body.classList.contains('study'); }
   function openAll() {
     if (!studyOn()) return;
     mass.querySelectorAll('details.rx').forEach(function (x) { if (!x.open && !x.dataset.dup) x.open = true; });
-    // the same paragraph of the rubrics under several directions: shown once, at its first place
     setTimeout(function () {
       var seen = {};
       mass.querySelectorAll('details.rx').forEach(function (x) {
@@ -229,45 +252,37 @@
   }
   chkStudy.addEventListener('change', function () {
     var on = chkStudy.checked;
-    d.body.classList.toggle('study', on);
-    try { localStorage.setItem('study', on ? '1' : '0'); } catch (e) {}
-    if (on) { if (segRub) click(segRub, 'full'); if (segForm && !segForm.querySelector('[aria-checked="true"]:not([data-v=""])')) click(segForm, 'low'); setTimeout(openAll, 400); }
+    d.body.classList.toggle('study', on); store('study', on ? '1' : '0');
+    if (on) { if (segRub) click(segRub, 'full'); if (!curForm()) click(segForm, defForm(getRole() === 'choir' ? 'priest' : getRole())); setTimeout(openAll, 400); }
     else mass.querySelectorAll('details.rx[open]').forEach(function (x) { x.open = false; });
   });
-  try { if (localStorage.getItem('study') === '1') { chkStudy.checked = true; d.body.classList.add('study'); } } catch (e) {}
-  // the chip says what is chosen: the form of Mass and the Kyriale
+  if (load('study') === '1') { chkStudy.checked = true; d.body.classList.add('study'); }
+  // the chip says who and which Mass: "In the pews · Sung", "Choir · Missa II"
   function chipLabel() {
-    var on = segForm && segForm.querySelector('[aria-checked="true"]');
-    var f = on ? on.textContent.trim() : '';
+    var r = getRole(), rn = (ROLES.filter(function (x) { return x[0] === r; })[0] || [])[1];
+    var f = curForm(), fn = (FORMS.filter(function (x) { return x[0] === f; })[0] || [])[1];
     var rl = d.querySelector('#mhead .rubric-line'), ky = rl ? (/Missa [IVX]+/.exec(rl.textContent) || [''])[0] : '';
-    var choir = !on || on.getAttribute('data-v') === '';
-    choirNote.hidden = !choir;
-    chip.querySelector('.tm-l').textContent = [choir ? 'Choir' : f, ky.replace('Missa ', 'Missa ')].filter(Boolean).join(' · ');
+    if (r === 'pews') rn = 'Pews';
+    var bits = r === 'choir' || (!r && !f) ? [rn || 'Choir', ky] : [rn, fn === 'Conventual' ? 'Conv.' : fn];
+    chip.querySelector('.tm-l').textContent = bits.filter(Boolean).join(' · ') || 'Settings';
   }
-  // ---- roles
-  function click(seg, v) { if (!seg) return; var b = seg.querySelector('[data-v="' + v + '"]'); if (b && b.getAttribute('aria-checked') !== 'true') b.click(); }
-  function getRole() { try { return localStorage.getItem('role') || ''; } catch (e) { return ''; } }
-  function syncRole() { var r = getRole(); roleSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === r ? 'true' : 'false'); }); }
-  roleSeg.addEventListener('click', function (e) {
-    var b = e.target.closest('button'); if (!b) return;
-    var r = b.getAttribute('data-v');
-    try { localStorage.setItem('role', r); } catch (er) {}
-    var fr = d.getElementById('chkFr');
-    if (r === 'priest') { click(segForm, 'low'); click(segRub, 'full'); click(segLang, 'tap'); }
-    if (r === 'choir') { click(segForm, ''); click(segLang, 'tap'); }
-    if (r === 'friar') { click(segForm, 'conv'); click(segLang, 'tap'); }
-    if (r === 'pews') { click(segForm, 'sung'); click(segRub, ''); click(segLang, 'both'); }
-    if (fr && fr.checked !== (r === 'friar')) fr.click();
-    syncRole();
-  });
-  function chips() { openAll(); chipLabel(); refreshVals(); }
+  function chips() { initRole(); openAll(); chipLabel(); refreshVals(); }
   var pend = 0;
   new MutationObserver(function () { if (pend) return; pend = requestAnimationFrame(function () { pend = 0; chips(); }); }).observe(mass, {childList: true, subtree: false});
-  if (segForm) new MutationObserver(chipLabel).observe(segForm, {attributes: true, subtree: true, attributeFilter: ['aria-checked']});
+  if (segForm) new MutationObserver(function () { setTimeout(sync, 0); }).observe(segForm, {attributes: true, subtree: true, attributeFilter: ['aria-checked']});
   // the date, shorter on a phone: "Thu 3 Dec · Today" (the year is in the full label)
   var dd = d.getElementById('dayDate');
   function shortDate() { if (!dd || !window.matchMedia('(max-width: 600px)').matches) return; var t = dd.textContent, sh = t.replace(/\s\d{4}/, ''); if (t !== sh) dd.textContent = sh; }
   if (dd) new MutationObserver(shortDate).observe(dd, {childList: true, characterData: true, subtree: true});
   shortDate();
-  chips(); syncRole();
+  // on opening the page: show the Mass the way the reader last chose (I am + This Mass is), unless the address names a form
+  var inited = false;
+  function initRole() {
+    if (inited || !mass.children.length) return; inited = true;
+    var r0 = getRole(), named = /[#&]ordo=/.test(location.hash);
+    if (r0 && r0 !== 'choir' && !named && !curForm()) click(segForm, defForm(r0));
+    if (r0 === 'friar' && chkFr && !chkFr.checked) chkFr.click();
+    sync();
+  }
+  chips(); sync();
 })();
