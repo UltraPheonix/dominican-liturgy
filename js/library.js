@@ -43,7 +43,13 @@
     ['ord', 'Ordinary', ['Kyrie', 'Gloria', 'Credo', 'Sanctus', 'Agnus Dei', 'Ite missa est', 'Benedicamus Domino', 'Kyriale', 'Ordinarium']],
     ['off', 'Office', ['Antiphona', 'Antiphona (versus)', 'Responsorium', 'Responsorium breve', 'Hymnus', 'Canticum', 'Versus']],
     ['rites', 'Priest & rites', ['Praefatio', 'Pater noster', 'Pax Domini', 'Toni Communes', 'Litaniae', 'Improperia', 'Praeconium paschale', 'Passio']]];
-  var C = L.map(function (x, i) { return {i: i, id: x[0], inc: x[1] || '(untitled)', type: x[2], mode: x[3], src: x[4], book: bookOf(x[4]), gb: x[5], file: x[6], uses: x[7] || [], en: x[8] || '', key: norm(x[1])}; });
+  // the chants of St Thomas Aquinas, O.P. (the Office and Mass of Corpus Christi), named as his wherever they appear
+  var AQUINAS = /^(pange lingua(?!.*(praelium|proelium|lauream))|tantum ergo|lauda sion|verbum supernum prodiens|sacris solemniis|adoro te)/;
+  var C = L.map(function (x, i) {
+    var c = {i: i, id: x[0], inc: x[1] || '(untitled)', type: x[2], mode: x[3], src: x[4], book: bookOf(x[4]), gb: x[5], file: x[6], uses: x[7] || [], en: x[8] || '', note: x[9] || '', key: norm(x[1])};
+    if (AQUINAS.test(c.key) && (c.type === 'Hymnus' || c.type === 'Sequentia')) c.author = 'St Thomas Aquinas, O.P.';
+    return c;
+  });
   C.sort(function (a, b) { return a.key < b.key ? -1 : a.key > b.key ? 1 : 0; });
   var byId = {}; C.forEach(function (c) { byId[c.id] = c; });
   Object.keys(C.reduce(function (o, c) { o[c.type] = 1; return o; }, {})).forEach(function (t) { if (t && !GROUPS.some(function (g) { return g[2].indexOf(t) >= 0; })) GROUPS[3][2].push(t); });
@@ -72,7 +78,7 @@
       if (S.l && c.key.charAt(0) !== S.l.toLowerCase()) return false;
       if (mm) return modeOf(c.mode) === ROMAN[+mm[1]];
       if (!words.length) return true;
-      var hay = c.key + ' ' + norm(c.en) + ' ' + norm(c.type) + ' ' + norm(EN[c.type] || '') + ' ' + c.uses.map(function (u) { return norm(u[1]); }).join(' ');
+      var hay = c.key + ' ' + norm(c.en) + ' ' + norm(c.author || '') + ' ' + norm(c.type) + ' ' + norm(EN[c.type] || '') + ' ' + c.uses.map(function (u) { return norm(u[1]); }).join(' ');
       return words.every(function (w) { return hay.indexOf(w) >= 0; });
     });
   }
@@ -131,7 +137,7 @@
       var L0 = (c.key.charAt(0) || '').toUpperCase();
       if (L0 !== letter && /[A-Z]/.test(L0)) { letter = L0; list.appendChild(el('h2', {class: 'lbx-letter', text: L0})); }
       var use = c.uses.filter(function (u) { return u[0] !== '_page'; })[0];
-      var meta = [nice(c.type), c.mode && modeOf(c.mode) ? 'mode ' + modeOf(c.mode) : '', c.book].filter(Boolean).join(' · ');
+      var meta = [nice(c.type), c.mode && modeOf(c.mode) ? 'mode ' + modeOf(c.mode) : '', c.author || c.book].filter(Boolean).join(' · ');
       list.appendChild(el('a', {class: 'lbx-item', href: '#c=' + encodeURIComponent(c.id)}, [
         el('span', {class: 'lbx-inc', text: c.inc}), el('span', {class: 'lbx-meta', text: meta}),
         use ? el('span', {class: 'lbx-use', text: use[1] + (c.uses.length > 1 ? ' +' + (c.uses.length - 1) : '')}) : null]));
@@ -146,6 +152,20 @@
   }
 
   // ---------------------------------------------------------------- one chant
+  var lastBody = '';
+  function chantOpts(c, w) { return {dropCap: true, label: nice(c.type).split(' ')[0], mode: c.mode, keepTP: true, hymn: c.type === 'Hymnus', width: w}; }
+  // Print / PDF: the score drawn again at the width of the printed page (about 670 px), so that it is neither stretched
+  // from a phone's narrow lines nor shrunk; drawn again for the screen afterwards
+  function printScore(c, score) {
+    if (!window.OPChant || !lastBody) { window.print(); return; }
+    score.innerHTML = '';
+    OPChant.render(score, lastBody, chantOpts(c, 670)).then(function () {
+      setTimeout(function () {
+        window.print();
+        score.innerHTML = ''; OPChant.render(score, lastBody, chantOpts(c));
+      }, 60);
+    });
+  }
   function drawChant(c) {
     main.innerHTML = '';
     main.className = 'lib-page lbx lbx-one';
@@ -163,7 +183,9 @@
     // the facts
     var meta = el('dl', {class: 'lbx-facts'});
     var row = function (k, v) { if (v) meta.appendChild(el('div', null, [el('dt', {text: k}), el('dd', null, [v])])); };
+    if (c.author) row('Author', c.author);
     row('Source', c.src);
+    if (c.note) row('Note', c.note);
     if (c.gb) row('GregoBase', el('a', {href: 'https://gregobase.selapa.net/chant.php?id=' + c.gb, target: '_blank', rel: 'noopener', text: 'No. ' + c.gb + ' ›'}));
     var uses = c.uses.filter(function (u) { return u[0] !== '_page'; }), pg = c.uses.filter(function (u) { return u[0] === '_page'; })[0];
     if (uses.length || pg) {
@@ -180,7 +202,11 @@
     var cp = el('button', {type: 'button', class: 'lbx-btn', text: 'Copy GABC'});
     cp.addEventListener('click', function () { try { navigator.clipboard.writeText(src.textContent).then(function () { cp.textContent = 'Copied'; setTimeout(function () { cp.textContent = 'Copy GABC'; }, 1500); }); } catch (e) {} });
     var dl = el('a', {href: c.file, download: (c.id + '.gabc').replace(/[^\w.-]/g, '_'), class: 'lbx-btn', text: 'Download .gabc'});
-    main.appendChild(el('div', {class: 'lbx-tools'}, [tg, cp, dl]));
+    var pr = el('button', {type: 'button', class: 'lbx-btn lbx-print', text: 'Print / PDF'});
+    pr.addEventListener('click', function () { printScore(c, score); });
+    main.appendChild(el('div', {class: 'lbx-tools'}, [pr, tg, cp, dl]));
+    // the foot of the printed page: where the chant comes from
+    main.appendChild(el('p', {class: 'lbx-pfoot', text: [c.author, c.src, c.gb ? 'GregoBase ' + c.gb : '', 'dominicanrite.com'].filter(Boolean).join(' · ')}));
     main.appendChild(src);
     // the chant before and after it in the list it was opened from
     var ids = LAST.length ? LAST : C.map(function (x) { return x.id; }), at = ids.indexOf(c.id);
@@ -202,7 +228,8 @@
         var k0 = keys.filter(function (k) { return !(/^Quad[56]/.test(k) && k !== 'Quad5f') && !/^(?:C114|S1102)/.test(k); })[0] || keys[0] || '';
         body = OPIntroit.full(body.trim(), {mode: c.mode}, k0);
       }
-      if (window.OPChant) OPChant.render(score, body.trim(), {dropCap: true, label: nice(c.type).split(' ')[0], mode: c.mode, keepTP: true});
+      lastBody = body.trim();
+      if (window.OPChant) OPChant.render(score, lastBody, chantOpts(c));
     }).catch(function () { score.innerHTML = ''; score.appendChild(el('p', {class: 'error', text: 'The score could not be loaded.'})); });
     window.scrollTo(0, 0);
   }

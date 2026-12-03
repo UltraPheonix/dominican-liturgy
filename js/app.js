@@ -493,6 +493,8 @@
       return new Promise(function (resolve) {
         try {
           var ctxt = makeContext(o);
+          // a hymn: its staves broken at the ends of its lines (js/introit.js OPHymn; Joseph, 3 Dec 2026)
+          if (header && /^Hymnus$/i.test(header['office-part'] || '') && window.OPHymn) body = OPHymn.breaks(body, o.width || Math.min(container.clientWidth || 600, 720));
           var gabc = exsurgeGabc(body, part);
           var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, gabc);
           var dropCap = o.noDrop ? false : header['initial-style'] !== '0';

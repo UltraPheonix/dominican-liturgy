@@ -41,4 +41,37 @@
     return verse + (noGP ? '' : ' ' + gp.replace(/\s+$/, '')) + (gpClef && gpClef !== clef && !noGP ? ' (' + clef + ') ' : ' ') + inc;
   }
   window.OPIntroit = {full: fullIntroit};
+
+  // A hymn's staves broken only at the ends of its lines (Joseph, 3 Dec 2026: the Tantum ergo's "lines split mid-verse"):
+  // the lines (the text up to each bar) are gathered onto a staff while they fit the width, by an estimate of their
+  // width, and a new staff (Z: not stretched) begins with the next line. The stanzas run on (Joseph, 3 Dec: not each on
+  // a staff of its own); a bar followed by notes with no text (a melisma after the line) is not a line's end.
+  function hymnBreaks(gabc, width) {
+    var body = String(gabc).replace(/\((?:z|Z)[+-]?\)/g, '(Z)');
+    var re = /([^()]*)\(([^)]*)\)/g, m, toks = [];
+    while ((m = re.exec(body))) toks.push({t: m[1], n: m[2]});
+    var BAR = /^(?:;\d?|:|::|,|Z)$/, END = /^(?:;\d?|:|::)$/;
+    var est = function (k) {   // the width a token takes, in px (lyrics about 8 px a letter; a note about 10 px)
+      var x = toks[k], txt = x.t.replace(/<[^>]+>/g, '').trim(), notes = (x.n.match(/[a-mA-M]/g) || []).length;
+      if (/^[cf]b?\d$/.test(x.n)) return 34;
+      if (BAR.test(x.n)) return 14;
+      return Math.max(txt.length * 7.4, notes * 9.6) + 5;
+    };
+    var room = width * 0.95 - 30, used = 60, lineW = 0, out = '', cur = '', broke = true;
+    for (var k = 0; k < toks.length; k++) {
+      var x = toks[k], raw = x.t + '(' + x.n + ')';
+      if (x.n === 'Z') { if (!broke) out += cur + ' (Z) '; else out += cur; cur = ''; used = 40; lineW = 0; broke = true; continue; }
+      cur += raw; lineW += est(k);
+      var next = toks[k + 1];
+      if (END.test(x.n) && next && !(next.t.trim() === '' && !BAR.test(next.n) && !/^[cf]b?\d$/.test(next.n))) {
+        // the line ends here: it goes on this staff if it fits, else a new staff begins before it
+        if (used + lineW > room && used > 60 && !broke) { out += ' (Z) ' + cur; used = 40 + lineW; }
+        else { out += cur; used += lineW; }
+        cur = ''; lineW = 0; broke = false;
+      }
+    }
+    if (cur) { if (used + lineW > room && used > 60) out += ' (Z) ' + cur; else out += cur; }
+    return out.replace(/^\s*\(Z\)\s*/, '').replace(/\s+/g, ' ').trim();
+  }
+  window.OPHymn = {breaks: hymnBreaks};
 })();

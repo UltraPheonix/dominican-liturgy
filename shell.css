@@ -683,3 +683,30 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   .pst-pt { font-size: 18px; }
 }
 @media print { .pst-row, .pst-opts, .lbx-head, .pst-jump { display: none !important; } }
+/* the chant library and the psalm tool, printed (Print / PDF): the chant alone, as a clean page */
+.lbx-pfoot { display: none; }
+@media print {
+  @page { size: A4; margin: 16mm 16mm 18mm; }
+  body.shell, body { background: #fff !important; color: #000 !important; }
+  .lbx-one .lbx-crumbs, .lbx-one .lbx-tools, .lbx-one .lbx-pn, .lbx-one .lbx-gabc, .lib-nav, .top, .side, .tabbar, .menu, nav, .srch, .sw-toast { display: none !important; }
+  .lbx-one .lbx-title { font-size: 26pt; margin: 0 0 2pt; }
+  .lbx-one .lbx-sub { font-size: 11pt; margin: 0 0 10pt; color: #555; }
+  .lbx-one .lbx-score { border: 0; padding: 0; background: none; border-radius: 0; }
+  .lbx-one .chant svg, .pst .chant svg { max-width: 100% !important; height: auto !important; }
+  .lbx-one .lbx-en { color: #333; font-size: 11pt; }
+  .lbx-one .lbx-facts { font-size: 10pt; border-top: .5pt solid #999; }
+  .lbx-one .lbx-facts > div { border-bottom: .5pt solid #ccc; padding: 4pt 0; }
+  .lbx-one .lbx-facts dt { color: #555; }
+  .lbx-one .lbx-facts a { color: #000; text-decoration: none; }
+  .lbx-one .lbx-pfoot { display: block; margin-top: 14pt; font-size: 9pt; color: #666; font-style: italic; }
+  .pst .pst-guide { break-before: page; }
+  .pst-v { break-inside: avoid; }
+  .content, .inner, main { margin: 0 !important; padding: 0 !important; max-width: none !important; }
+}
+@media print {
+  .pst .pst-title h2 { font-size: 20pt; }
+  .pst .pst-chant { min-height: 0 !important; max-width: none; }
+  .pst .pst-pt { font-size: 12pt; }
+  .pst .lbx-btn, .pst .pst-key { display: none !important; }
+  .pst .pst-guide { font-size: 11pt; }
+}

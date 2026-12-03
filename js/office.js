@@ -496,7 +496,7 @@
     Array.prototype.forEach.call(main.querySelectorAll('.o-chant[data-id]'), function (box) {
       getText('data/chant/op/' + box.getAttribute('data-id') + '.gabc').then(function (g) {
         var kind = box.getAttribute('data-kind'), tp = box.getAttribute('data-tp') === '1';
-        OPChant.render(box, g, {mode: box.getAttribute('data-mode'), label: LABEL[kind], keepTP: tp, dropCap: kind !== 'rb' && kind !== 'ben'});
+        OPChant.render(box, g, {mode: box.getAttribute('data-mode'), label: LABEL[kind], keepTP: tp, dropCap: kind !== 'rb' && kind !== 'ben', hymn: kind === 'hy'});
       }).catch(function () { box.textContent = ''; });
     });
   }

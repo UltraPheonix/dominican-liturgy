@@ -41,8 +41,8 @@ for mk, m in D['masses'].items():
                     if cid is not None: uses.setdefault(str(cid), []).append(mk)
 
 out = []
-def add(cid, inc, typ, mode, src, gb, f, use, en=''):
-    out.append([cid, inc, typ, mode or '', src, gb or '', f, use, en])
+def add(cid, inc, typ, mode, src, gb, f, use, en='', note=''):
+    out.append([cid, inc, typ, mode or '', src, gb or '', f, use, en] + ([note] if note else []))
 
 # ---- the Mass chants
 for cid, c in D['chants'].items():
@@ -79,6 +79,10 @@ for f in sorted(glob.glob('gabc/op*.gabc')):
     src = (h.get('book') or 'Dominican books').split(';')[0]
     src = re.sub(r'\s*\(pdf[^)]*\)', '', src)[:110]
     nm = h.get('name', '') or lyrics(f)
+    if cid.startswith('op-hy-'):
+        # the hymns of St Thomas Aquinas set out in full for the library (tools/hymns/build_aquinas.py): sung nowhere else on the site
+        add(cid, nm, typ, h.get('mode', ''), h.get('book', ''), h.get('gregobase', ''), f, [], '', h.get('commentary', ''))
+        continue
     add(cid, nm if len(nm) < 70 else lyrics(f), typ, h.get('mode', ''), src, '', f, [['_page', pg]], '')
 
 # ---- the Passions, one entry each (their paragraphs are files of their own)

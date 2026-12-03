@@ -143,7 +143,11 @@
         if (!container.isConnected) { resolve(); return; }
         try {
           var ctxt = makeContext();
-          var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(gabc, opts.keepTP));
+          // opts.width: a fixed width, for printing (the printed page is about 670 px wide whatever the screen)
+          var width = opts.width || Math.min(container.clientWidth || 600, 720);
+          // opts.hymn: the staves broken at the ends of the hymn's lines, never in the middle of one (js/introit.js OPHymn)
+          var src = opts.hymn && window.OPHymn ? OPHymn.breaks(gabc, width) : gabc;
+          var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(src, opts.keepTP));
           var dropCap = opts.dropCap !== false;
           var score = new exsurge.ChantScore(ctxt, mappings, dropCap);
           if (dropCap && opts.label) {
@@ -151,7 +155,6 @@
             score.annotation = mode ? new exsurge.Annotations(ctxt, '%' + opts.label + '%', '%' + mode + '%')
                                     : new exsurge.Annotations(ctxt, '%' + opts.label + '%');
           }
-          var width = Math.min(container.clientWidth || 600, 720);
           ctxt.width = width;
           score.performLayoutAsync(ctxt, function () {
             try {
@@ -172,5 +175,18 @@
       .replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i').replace(/[^a-z]/g, '');
   }
 
+  // printing with the browser's own command: each staff keeps the size it was drawn at, rather than being stretched to
+  // the width of the paper (a staff drawn on a phone is narrow); the pages' Print / PDF buttons draw it again at 670 px
+  if (typeof window !== 'undefined' && window.addEventListener) {
+    window.addEventListener('beforeprint', function () {
+      Array.prototype.forEach.call(document.querySelectorAll('.chant .line svg'), function (svg) {
+        var vb = (svg.getAttribute('viewBox') || '').split(/\s+/).map(Number);
+        if (vb[2] > 0) { svg.style.width = Math.min(vb[2], 680) + 'px'; svg.setAttribute('data-pw', '1'); }
+      });
+    });
+    window.addEventListener('afterprint', function () {
+      Array.prototype.forEach.call(document.querySelectorAll('svg[data-pw]'), function (svg) { svg.style.width = ''; svg.removeAttribute('data-pw'); });
+    });
+  }
   window.OPChant = {render: render, prepare: prepare, key: key};
 })();

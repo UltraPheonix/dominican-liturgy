@@ -112,7 +112,8 @@
       seg([['notes', 'Every verse in notes'], ['text', 'First verse in notes, then pointed']], S.v, function (v) { S.v = v; go(); }, 'pst-view'),
       check('in', 'Intonation'), check('gp', 'Glória Patri'),
       GOSPEL[S.ps] ? check('sol', 'Solemn (Lauds, Vespers)') : null,
-      n > 8 ? el('span', {class: 'pst-range'}, ['Verses ', from, ' to ', to]) : null]);
+      n > 8 ? el('span', {class: 'pst-range'}, ['Verses ', from, ' to ', to]) : null,
+      (function () { var b = el('button', {type: 'button', class: 'lbx-btn', text: 'Print / PDF'}); b.addEventListener('click', printAll); return b; })()]);
     main.appendChild(opts);
     main.appendChild(el('div', {id: 'pst-out', class: 'pst-out'}));
     main.appendChild(guide());
@@ -153,6 +154,16 @@
     });
     if (S.lang === 'en') out.appendChild(el('p', {class: 'pst-key', text: 'English: the Douay-Rheims psalter set to the Dominican tones by the English stresses, as the Latin is by its accents. An adaptation for practice: the Dominican books give the tones for Latin only.'}));
     if (S.v === 'text') out.appendChild(el('p', {class: 'pst-key', html: '<b>Bold</b>: the syllables that take the accents of the cadence. <i>Italic</i>: the preparatory notes, one syllable each. † the flex, * the mediation.'}));
+  }
+  // Print / PDF: every verse drawn again at the width of the printed page (about 670 px), so that a page printed from a
+  // phone is not a few notes stretched across the paper; then drawn again for the screen
+  function printAll() {
+    var boxes = d.querySelectorAll('.pst-chant'), last = Promise.resolve();
+    Array.prototype.forEach.call(boxes, function (box) {
+      box.setAttribute('data-done', '1'); box.innerHTML = '';
+      last = OPChant.render(box, box.getAttribute('data-g'), {dropCap: false, keepTP: true, width: 670});
+    });
+    last.then(function () { setTimeout(function () { window.print(); drawPsalm(); }, 60); });
   }
   function paint(box) { if (box.getAttribute('data-done')) return; box.setAttribute('data-done', '1'); OPChant.render(box, box.getAttribute('data-g'), {dropCap: false, keepTP: true}).then(function () { box.style.minHeight = ''; }); }
   window.addEventListener('beforeprint', function () { Array.prototype.forEach.call(d.querySelectorAll('.pst-chant:not([data-done])'), paint); });
