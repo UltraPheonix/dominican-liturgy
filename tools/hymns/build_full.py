@@ -18,6 +18,33 @@ for c in L:
 TX = json.load(open('tools/hymns/texts.json', encoding='utf-8'))
 # not strophic hymns: canticle verses, a refrain hymn, an antiphon
 SKIP = {'6986', '7136', 'op13-glorialaus', 'o5238', 'o6705', 'o4945'}
+# the words where tools/hymns/texts.json has none that fits: the old (unrevised) texts the Dominican books keep, as the
+# monastic breviary prints them (Divinum Officium, horas/Latin: HymnusM), or the Dominican office with its doxology resolved
+DOM = 'Divinum Officium (the old text, as the monastic breviary keeps it)'
+OLDTX = {
+  'o4935': (DOM + ' Psalterium/Special/Major Special [HymnusM Day0 Laudes]', [
+    ["Ecce jam noctis tenuátur umbra,", "Lucis auróra rútilans corúscat:", "Nísibus totis rogitémus omnes", "Cunctipoténtem:"],
+    ["Ut Deus nostri miserátus, omnem", "Pellat languórem, tríbuat salútem,", "Donet et nobis pietáte Patris", "Regna polórum."],
+    ["Præstet hoc nobis Déitas beáta", "Patris, ac Nati, paritérque Sancti", "Spíritus, cujus réboat in omni", "Glória mundo."]]),
+  'o4997': (DOM + ' Commune/C2 [HymnusM Laudes]', [
+    ["Martyr Dei qui únicum", "Patris sequéndo Fílium,", "Victis triúmphas hóstibus,", "Victor fruens cæléstibus."],
+    ["Tui precátus múnere", "Nostrum reátum dílue,", "Arcens mali contágium,", "Vitæ rémovens tǽdium."],
+    ["Solúta sunt jam víncula", "Tui sacráti córporis:", "Nos solve vinclis sǽculi,", "Amóre Fílii Dei."],
+    ["Deo Patri sit glória,", "Ejúsque soli Fílio,", "Cum Spíritu Paráclito,", "Et nunc, et in perpétuum."]]),
+  'o4739': (DOM + ' Tempora/Pasc7-0 [HymnusM Matutinum], from its fourth stanza', [
+    ["Impléta gaudent víscera,", "Affláta Sancto Spíritu,", "Voces divérsas íntonant,", "Fantur Dei magnália."],
+    ["Ex omni gente cógniti,", "Græcis, Latínis, Bárbaris,", "Cunctísque admirántibus,", "Linguis loquúntur ómnium."],
+    ["Judǽa tunc incrédula,", "Vesána torvo spíritu,", "Ructáre musti crápulam,", "Alúmnos Christi cóncrepat."],
+    ["Sed signis et virtútibus", "Occúrrit, et docet Petrus,", "Falsa profári pérfidos,", "Joéle teste cómprobans."],
+    ["Glória Patri Dómino,", "Natóque, qui a mórtuis", "Surréxit, ac Paráclito,", "In sæculórum sǽcula."]]),
+  'o4866': ('Divinum Officium Sancti/10-15 [Hymnus Laudes]', [
+    ["Hæc est dies qua, cándidæ", "Instar colúmbæ, cǽlitum", "Ad sacra templa spíritus", "Se tránstulit Terésiæ."],
+    ["Sponsíque voces áudiit:", "Veni, soror, de vértice", "Carméli ad Agni núptias;", "Veni ad corónam glóriæ."],
+    ["Te, Sponse Jesu Vírginum,", "Beáti adórent órdines,", "Et nuptiáli cántico", "Laudent per omne sǽculum."]]),
+  'o7147': ('Divinum Officium (Ordo Praedicatorum) SanctiOP/12-28r [HymnusM Laudes], its doxology Psalterium/Doxologies [NatT]', [
+    ["Catérva matrum pérsonat", "Collísa deflens pígnora,", "Quorum tyránnus mília", "Christo sacrávit víctimas."],
+    ["Glória tibi, Dómine,", "Qui natus es de Vírgine,", "Cum Patr[e], et Sancto Spíritu,", "In sempitérna sǽcula."]]),
+}
 TOK = re.compile(r'([^()]*)\(([^)]*)\)')
 LET = 'abcdefghijklm'
 
@@ -28,7 +55,16 @@ def norm(s):
 def key(s): return ' '.join(re.findall(r'[a-z]+', norm(s))[:4])
 def syllabify(lines):
     r = subprocess.run(['node', 'tools/hymns/syl.js'], input=json.dumps(lines), capture_output=True, text=True)
-    return json.loads(r.stdout)
+    out = json.loads(r.stdout)
+    # Hyacínthus: Hya- one syllable, as the Dominican melody sings it (Vox pura: "Et cor Hya-cín-thi mé-ri-tum")
+    for l in out:
+        for w in l:
+            for j in range(len(w) - 1):
+                if re.match(r'^Hy$', w[j]) and re.match(r'^a', w[j + 1]): w[j:j + 2] = [w[j] + w[j + 1]]; break
+            for j in range(len(w)):
+                m = re.match(r'^([Jj]o)([éè].*)$', w[j])   # Jo-é-le (Joel), not one syllable
+                if m: w[j:j + 1] = [m.group(1), m.group(2)]; break
+    return out
 def clean_lyric(t):
     t = t.replace('\n', ' ').replace('\r', ' ')
     t = re.sub(r"<sp>'(ae|æ)</sp>", 'ǽ', t); t = re.sub(r'<sp>(ae|æ)</sp>', 'æ', t); t = re.sub(r"<sp>'(oe|œ)</sp>", 'œ́', t); t = re.sub(r'<sp>(oe|œ)</sp>', 'œ', t)
@@ -59,10 +95,15 @@ def melody(path):
         t, n = toks[i]
         if re.match(r'^[cf]b?\d$', n.strip()) and clef is None and not seq: clef = n.strip(); i += 1; continue
         tt = re.sub(r'<[^>]+>', '', t).strip()
+        # the book's variants for the lines of later stanzas (O gente felix: "Str. 2. Hac vidit æde aut."): not the melody
+        if re.match(r'^Str\.', tt): break
         # the Amen and anything after it
         if re.match(r'^A$', tt) and i + 1 < len(toks) and re.match(r'^men', re.sub(r'<[^>]+>', '', toks[i + 1][0]).strip()):
             amen = (n, toks[i + 1][1]); break
         if re.match(r'^<i>[^<]*</i>$', t.strip()) and not n.strip(): i += 1; continue      # a printed number or label
+        # a syllable printed with no note (Quæ fovit alm‿a Ec()clé-si-æ): sung with the next, as one syllable
+        if tt and not n.strip() and i + 1 < len(toks) and not toks[i + 1][0][:1].isspace() and re.search(r'[A-Za-zÀ-ÿæœǽ]', tt) and re.search(r'[A-Za-zÀ-ÿæœǽ]', re.sub(r'<[^>]+>', '', toks[i + 1][0])):
+            toks[i + 1] = (t + toks[i + 1][0], toks[i + 1][1]); i += 1; continue
         if tt and re.search(r'[A-Za-zÀ-ÿæœǽ]', tt):
             seq.append({'k': 's', 't': t, 'n': n, 'new': (t[:1].isspace() or not seq)})
         else:
@@ -110,7 +151,7 @@ def elide(words, target, partial=False):
     while count() > target and i < len(flat) - 1:
         a, b = flat[i], flat[i + 1]
         ea = norm(a[-1]).rstrip(',;:.!?'); sb = norm(b[0])
-        if re.search(r'([aeiouy]|m)$', ea) and re.match(r'^h?[aeiouy]', sb):
+        if re.search(r'([aeiouy]|m)$', ea) and re.match(r'^h?[aeiouy]', sb) and not re.match(r'^[JjIi][aeiouyáéíóúæœǽ]', re.sub(r'<[^>]+>', '', b[0])) or (False):
             # the last syllable of a and the first of b sung on one note (written with an undertie)
             b[0] = a[-1] + '\u203F' + b[0]; a.pop()
             if not a: flat.pop(i); continue
@@ -125,7 +166,7 @@ def build(c):
     mtext = ' '.join(''.join(w) for w in mwords)
     k = key(mtext)
     first = re.findall(r'[a-z]+', norm(mtext))[:8]
-    cands = list(TX.get(k, []))
+    cands = ([list(OLDTX[cid])] if cid in OLDTX else []) + list(TX.get(k, []))
     for kk, lst in TX.items():
         if kk == k: continue
         for v in lst:
