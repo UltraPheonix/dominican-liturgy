@@ -31,10 +31,23 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - Pars IV c.1 a.5 Holy Saturday, whole: nn. 1519-1539, pp. 443-450 (pdf 459-466). [batch 13, helper 3; file p4c1a5.txt]
 - Pars III c.1 a.2 §5 Servers of private Masses: nn. 932-945, pp. 273-277 (pdf 289-293). [batch 10; file p3c1a2s5.txt]
 - Pars IV c.1 a.2 §2 (part) Passion Sunday and its week: nn. 1399-1403, p. 410 (pdf 426). [batch 14, helper 4; in p4c1a2.txt, section p4-c1-a2-s2]
+- Pars IV c.1 a.6 Paschaltide, whole (§§ I-VII, Easter to the Dedication): nn. 1540-1604, pp. 451-472 (pdf 467-486; pp. 460-461 from the Krakow djvu). [batch 15, helper 4; file p4c1a6.txt]
+- Pars I c.2 a.1 De quo Missa celebranda est singulis diebus (division of Masses, conventual, votive, private Masses): nn. 339-365, pp. 87-96 (pdf 105-114). [batch 16, helper 4; file p1c2a1.txt; first in ORDER]
+- Pars I c.2 a.2 De Orationibus dicendis in Missa: nn. 366-386, pp. 96-104 (pdf 114-122); the Tabula Orationum (pp. 100-101) is #caer-377b, one row per line (" | " between the columns), its notes #caer-377b-n1..n5. [batch 17, helper 4; file p1c2a2.txt]
 - js/app.js (coordinator's request, 3 Dec): friarsLines keeps the citation apart (ln.cite); rubLine draws it with citeNodes(), each
   Caer. number linked to rubrics.html#caer-<n> (class caer-ln). node --check OK; tested Quad3w conv fr=1: 37 links, no errors.
 
-## Resume here (updated by helper 3, 3 Dec)
+## Resume here (updated by helper 4, 3 Dec)
+- Helper 4 did Passion Sunday (batch 14), Paschaltide a.6 (batch 15), Pars I c.2 a.1 (batch 16): see its log below.
+- REMAINING Mass-related chapters, in toc order (task 3 of helper 4's brief), not yet on the page:
+  Pars I c.2 a.3 the other parts of Mass (nn. 387-423,
+  pp. 104-117; NB pp. 116-118 cross the missing leaf of caer1869.pdf: use the Krakow djvu), a.4 Mass outside one's own church
+  (nn. 424-458, pp. 117-127); Pars II c.1 a.2 altar furnishings (pp. 137-148), a.3 vestments and colours (pp. 148-162), a.4 §2
+  organ at Mass, a.5 §3 bells during Mass (nn. 616-619); Pars II c.2 a.3 chant of the Mass (nn. 708-735, pp. 202-209);
+  Pars III c.2 a.2 defects (nn. 1116-1194, pp. 336-348); Pars IV c.1 a.1 Advent/Christmas (pp. 391-403), a.2 §§1-2 Ash
+  Wednesday (blessing of ashes) and Lent (nn. ~1370-1398, pp. 403-410); a.7 saints (Candlemas etc., pp. 472-507);
+  Pars IV c.2 a.1 processions (pp. 507-526), a.7 Office, Mass and procession for the dead (pp. 600-615).
+## Resume here (earlier, helper 3, 3 Dec)
 - Everything in the brief is done and seen in Chrome (see the helper 2 and 3 logs below). Possible next parts, if asked:
   Passion Sunday nn. 1399-1403 (p. 410, pdf 426); Easter, Pars IV c.1 a.6 (n. 1540, p. 451 = pdf 467).
 - Method: /tmp/caerw/ocrr.sh FIRST LAST (under flock) -> /tmp/caerw/draft.py FIRST LAST -> proofread each line on
@@ -53,7 +66,21 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   n. 1534 "Dominus vobicum" (said in the English); n. 1538 has a closing » but no opening «.
 - n. 1281 "notatsi" (= notatis). n. 808 "apreat" (= appareat). n. 816 "Statera sacro"; n. 816 note "vel ac ipso receditur" (= ab); n. 828 note "proplitibus".
 - nn. 1400-1401: the quotation opened at 1400 has no closing » (said in the English of 1401).
+- n. 1542 closing » with no opening «; n. 1548 « not closed before 1548b opens a new «; nn. 1564b, 1599, 1600 quotations not closed.
+- Double points kept: n. 1554b "Gratiam..", n. 1555 "etc..", n. 1560 "resurrexit..", n. 1592b "Gloria.." and "etc..".
+- n. 1558 "ad Primam; Tertiam"; n. 1570 "ant Vigilia" (= aut; said in the English); n. 1580 "Sanctus. et Agnus";
+  n. 1595b note 2 "seme tantum" (= semel; said in the English) and a closing » with no opening «.
+- No point after the number: nn. 1560, 1578, 1584; n. 1588 printed "1588:".
+- Running heads "ART. V." on pp. 455-456, 469-471 (not in the text). The saints' article on p. 472 is headed "ARTICULUS VI."
+  (the Index rerum says VII).
+- n. 352 "quo fit Officium. alia" (point for comma); n. 358 "acceptatis. sive"; n. 359 "expressis. videlicet"; n. 361 "Oratione. Quæsumus";
+  n. 345 "Miss.. VI"; nn. 344 no point after the number. n. 341 "Secreta" (the a is broken).
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
+- n. 360 note: "26 Jan. 1793" (could be 1795).
+- n. 370 "Feria IV. in Cœna Domini" (= V.; said in the English); n. 369 "Oratio. Festina", "Oratio. Præsta", n. 380 "Oratio. Omnipotens",
+  n. 382b "Oratione. Deus omnium" (points kept); table p. 100 Fer. IV. "2. de Sancto Ord. N. 2. de B. M. V." (2. twice; "(sic)" in the English).
+- n. 1582 "Sit laus": printed "S t laus" (the i did not print). n. 1595b note 1 "8. Mart. 1592" (could be 1593).
+  n. 1602 note "25. Sept. 1860" (could be 23).
 - n. 1403 "diebus": the b is broken and reads like "diehus"; kept as diebus.
 - n. 1533b: "(V. n.° 619.)" (could be 649; 619 fits the bells article and n. 617 at n. 1440).
 - n. 737 note 2: S.R.C. "12. Nov. 1831" (confirmed by the same decree printed clearly at n. 816 note, p. 232).
@@ -106,3 +133,16 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   /tmp/caerw/draft2.py FIRST LAST takes PRINTED pages (maps 460-461 to d460/d461, 464+ to pdf+14).
 - Batch 14 done: nn. 1399-1403 in p4c1a2.txt (new section p4-c1-a2-s2). friars.js: F03 and F06 now have an 'if: nogp'
   variant (n. 1402: no Gloria Patri in Passiontide, so no bow); rubrics.md updated; node --check OK.
+- Batch 15 done: p4c1a6.txt (Paschaltide, 1540-1604, 117 entries incl. b/c/d paragraphs and footnotes, every line proofread
+  on the page images; 1595b note 2 dates checked at 400 dpi). ORDER has p4c1a6; caer.py intro now says "Holy Week and
+  Paschaltide". Rebuilt; no dup ids.
+- friars (batch 15): js/app.js friarsX has a new generic condition x 'key:<regex of Mass keys>' (one line). data/friars.js
+  F48 (Pent0 Alleluia, n. 1584), F49 (Pent0s Alleluias, n. 1589), F50 (Pasc6s prophecies and Litany, n. 1579), F51 (Litaniis,
+  the Rogation Litany, nn. 1566-1567); documented in tools/friars/rubrics.md. node --check OK (friars.js, app.js).
+- Batch 16 done: p1c2a1.txt (Pars I c.2 a.1, 339-365, proofread on pdf 105-114). No friars' lines (nothing for the choir).
+  Order chosen for task 3: toc order, Mass-related only (see the remaining list in "Resume here").
+- Batch 17 done: p1c2a2.txt (366-386, proofread on pdf 114-122). No friars' lines. Chrome (headless, under lock, /tmp/caerw/t5.py,
+  own static server 127.0.0.1:8771 because :8765 was down at one point): anchors #caer-p1-c2-a1 ... #caer-386, #caer-377b(-n5)
+  resolve; toc links present; no dup ids; no console errors; Quad5 fr=0 shows no friars' lines. Earlier run t4.py: Quad5, Pent0,
+  Pent0s, Pasc6s, Litaniis fr=1 show the new lines (F03/F06 nogp, F48-F51) with every Caer. number linked; Pasc2 none of them.
+- NOTE: while I worked, main ran tools/push_files.sh with p4c1a6.txt and rubrics.html in its list (pid 734, 08:4x).
