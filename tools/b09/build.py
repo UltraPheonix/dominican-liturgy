@@ -117,7 +117,8 @@ def san_oratio(d, title):
         if not k.startswith('S:' + md + ':') or not o.get('oratio'): continue
         r_ = difflib.SequenceMatcher(None, tn[:40], nb(o.get('title', ''))[:40]).ratio()
         if r_ > br: best, br = o['oratio'], r_
-    return final_prayer(best) if best and br >= 0.45 else None
+    o = final_prayer(best) if best and br >= 0.45 else None
+    return o if o and machine_ok(o) else None
 def okey(d):
     """key of the extracted Proprium de Tempore (offices.py) for a date"""
     s, wk, n, prop = season(d); w = (d.weekday() + 1) % 7; E = easter(d.year)
@@ -132,6 +133,9 @@ def okey(d):
             if 'post' in OFF.get(k, {}).get('title', '').lower(): return k
     return None
 def TP(d, k):
+    v = TP0(d, k)
+    return v if v is None or machine_ok(v) else None
+def TP0(d, k):
     x = T['days'].get(tkey(d) or '', {})
     if k in x: return x.get(k)
     ok = okey(d)
@@ -370,6 +374,9 @@ def resp_block(r, lang, last):
         out.append(('<r>℣.</r> Glória Patri, et Fílio, et Spirítui Sancto. ' if lang == 'la' else '<r>℣.</r> Glory be to the Father, and to the Son, and to the Holy Ghost. ') + rep)
     return '\n'.join(out)
 def day_lessons(d):
+    ls = day_lessons0(d); ns = [x.get('n') for x in ls]
+    return [] if len(ns) != len(set(ns)) else ls
+def day_lessons0(d):
     k = tkey(d)
     if k and k in LES: return LES[k]
     ok = okey(d)
@@ -410,17 +417,22 @@ def lessons_rows(d, ls, noc, sunday):
         la = ['<h>Lectio %s</h>' % ROMN[x['n']], '<r>℣.</r> Jube, domne, benedícere.', '<r>Benedictio.</r> ' + b_la, '<r>℟.</r> Amen.']
         en_ = ['<h>Lesson %d</h>' % x['n'], '<r>℣.</r> Pray, sir, a blessing.', '<r>Blessing.</r> ' + b_en, '<r>℟.</r> Amen.']
         head = [h for h in x.get('head', []) if not h.startswith('Cap')]
-        if head: la.append('<r>%s</r>' % ' '.join(head))
-        if x.get('ref'): la.append('<r>%s</r>' % x['ref']); en_.append('<r>%s</r>' % x['ref'])
-        if x.get('gospel'):
+        t = cut_lesson(x['la'])
+        ok = 'verified' in str(x.get('src', '')) or machine_ok([t, x.get('gospel') or '']) and all(head_ok(h) for h in head + [x.get('homily_head') or ''])
+        if ok and head: la.append('<r>%s</r>' % ' '.join(head))
+        if ok and x.get('ref'): la.append('<r>%s</r>' % x['ref']); en_.append('<r>%s</r>' % x['ref'])
+        if ok and x.get('gospel'):
             la.append('<c>%s</c>%s' % (x['gospel'][0], x['gospel'][1:])); en_.append(ant_en(x['gospel']) if en(x['gospel']) else x['gospel'])
             la.append('<r>%s</r>' % x['homily_head']); en_.append('<r>%s</r>' % x['homily_head'])
-        t = cut_lesson(x['la']); la.append('<c>%s</c>%s' % (t[0], t[1:])); en_.append(x.get('en') or t)
+        if ok: la.append('<c>%s</c>%s' % (t[0], t[1:])); en_.append(x.get('en') or t)
+        else: la.append('<n>Lectio (in præparatione).</n>'); en_.append('<n>Lesson (in preparation).</n>')
         if x.get('close') == 'haec' or (x.get('ref', '').startswith('Isa') and d.month == 12):
             la.append('Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.\n<r>℟.</r> Deo grátias.'); en_.append('Thus saith the Lord God: Be converted to me, and you shall be saved.\n<r>℟.</r> Thanks be to God.')
         else:
             la.append('Tu autem, Dómine, miserére nostri.\n<r>℟.</r> Deo grátias.'); en_.append('But thou, O Lord, have mercy on us.\n<r>℟.</r> Thanks be to God.')
-        if x.get('resp'):
+        if x.get('resp') and not machine_ok([v for v in x['resp'].values() if isinstance(v, str)] + [v for v in x['resp'].get('v', []) if isinstance(v, str)]):
+            la.append('\n<h>Responsorium %s</h>\n<n>Responsorium (in præparatione).</n>' % ROMN[x['n']]); en_.append('\n<h>Responsory</h>\n<n>Responsory (in preparation).</n>')
+        elif x.get('resp'):
             la.append('\n<h>Responsorium %s</h>\n' % ROMN[x['n']] + resp_block(x['resp'], 'la', i == len(ls) - 1)); en_.append('\n<h>Responsory</h>\n' + resp_block(x['resp'], 'en', i == len(ls) - 1))
         rows.append(put('\n'.join(la), '\n'.join(en_)))
     return rows
@@ -683,6 +695,42 @@ def effective_calendar():
 # ---------- 1909 Commune Sanctorum -> whole feast Offices ----------
 import commons1909 as CM
 import names1909 as NM
+import latdict as LD
+# ---------- quality gate for machine (OCR) text not yet read by eye (Joseph 26-27 Nov: never show doubtful text) ----------
+_KNOWN = None
+def _known():
+    global _KNOWN
+    if _KNOWN is None:
+        import latcount as LC
+        k = {w for w, n in LC.N.items() if n > 0}
+        for _l in open(os.path.join(HERE, 'calendar1909.txt'), encoding='utf-8'):
+            k |= {LD.base(w)[:4] + '*' for w in re.findall(r"[A-ZÀ-ÝÆŒ][a-zà-ÿæœǽ]+", _l)}
+        for _f in [os.path.join(HERE, 'propers_fix.json')] + sorted(glob.glob(os.path.join(HERE, 'fix', '*.json'))):
+            k |= {LD.base(w) for w in re.findall(r"[A-Za-zÀ-ÿæœǽÆŒ]+", open(_f, encoding='utf-8').read())}
+        _KNOWN = k
+    return _KNOWN
+STRAY = re.compile(r'[\^•£$|\\\[\]{}<>@#=~_«»]|\b\w*\d\w*[A-Za-z]|\b[A-Za-z]+\d')
+def head_ok(h):
+    """a machine-read lesson heading ('Homilía sancti Gregórii Papæ. (Hom. 20. in Evang.)'): no stray character; words outside the
+    citation known; inside it no single letter o/s/l standing for a digit (OCR)"""
+    if not h: return True
+    if STRAY.search(h): return False
+    out = re.sub(r'\([^)]*\)?', ' ', h)
+    if not machine_ok(out.strip() or 'et'): return False
+    return not any(re.search(r'(?<![A-Za-z])[osl]\.', c) for c in re.findall(r'\(([^)]*)\)?', h))
+def machine_ok(t):
+    """True when a machine-read text has no stray OCR character and no word unknown to the reference corpora (saints' names allowed)"""
+    if not t: return False
+    if isinstance(t, (list, tuple)): return all(machine_ok(x) for x in t if isinstance(x, str))
+    p = re.sub(r'<([ch])>(\w)</\1>', r'\2', str(t)); p = re.sub(r'</?[rchnk]>', ' ', p)
+    if STRAY.search(p): return False
+    K = _known()
+    for w in re.findall(r"[A-Za-zÀ-ÿæœǽÆŒ]+", p):
+        if len(w) < 3: continue
+        b = LD.base(w)
+        if b in K or (w[0].isupper() and b[:4] + '*' in K): continue
+        return False
+    return True
 LP = [[112], [116], [145], [146], [147]]          # 'Laudate pueri cum ceteris' (In Totis Duplicibus ad I. Vesperas, psalter p. 230)
 CLES = json.load(open(os.path.join(HERE, 'commonlessons1909.json'))) if os.path.exists(os.path.join(HERE, 'commonlessons1909.json')) else {}
 RUNHEAD = re.compile(r'\s(?:(?:Commúne|Commune|Apostolórum|Mártyr(?:is|um)|Confessór(?:is|um)|Pontíf(?:icis|icum)|Vírgin(?:is|um)|Doctóris|Abbátis)\s?){1,4}\.\s(?=[a-zæœáéíóúý])')
@@ -844,11 +892,14 @@ def lesson9(n, x, bl, rsp, lang_note):
     la = ['<h>Lectio %s</h>' % ROMN[n], '<r>℣.</r> Jube, domne, benedícere.', '<r>Benedictio.</r> ' + bl[0], '<r>℟.</r> Amen.']
     en_ = ['<h>Lesson %d</h>' % n, '<r>℣.</r> Pray, sir, a blessing.', '<r>Blessing.</r> ' + bl[1], '<r>℟.</r> Amen.']
     if x:
-        if x.get('ref'): la.append('<r>%s</r>' % x['ref']); en_.append('<r>%s</r>' % x['ref'])
-        if x.get('gospel'):
+        t = x['la']
+        ok = 'verified' in str(x.get('src', '')) or machine_ok([t, x.get('gospel') or '']) and head_ok(x.get('homily_head') or '')
+        if ok and x.get('ref'): la.append('<r>%s</r>' % x['ref']); en_.append('<r>%s</r>' % x['ref'])
+        if ok and x.get('gospel'):
             la.append('<c>%s</c>%s' % (x['gospel'][0], x['gospel'][1:])); en_.append(ant_en(x['gospel']))
             if x.get('homily_head'): la.append('<r>%s</r>' % x['homily_head']); en_.append('<r>%s</r>' % x['homily_head'])
-        t = x['la']; la.append('<c>%s</c>%s' % (t[0], t[1:])); en_.append(x.get('en') or t)
+        if ok: la.append('<c>%s</c>%s' % (t[0], t[1:])); en_.append(x.get('en') or t)
+        else: la.append('<n>%s</n>' % lang_note[0]); en_.append('<n>%s</n>' % lang_note[1])
     else:
         la.append('<n>%s</n>' % lang_note[0]); en_.append('<n>%s</n>' % lang_note[1])
     la.append('Tu autem, Dómine, miserére nostri.\n<r>℟.</r> Deo grátias.'); en_.append('But thou, O Lord, have mercy on us.\n<r>℟.</r> Thanks be to God.')
@@ -1156,11 +1207,16 @@ def comm_ant(c, hour):
     try:
         cn = feast_common(c['_d'], c['title'])
         if not cn or cn not in CM.C: return None
-        F = NM.fill_all(common_full(cn, tp_of(c['_d'])), c['title']); o = proper_entry(c['_d'], c['title'])
-        if hour == 'Laudes': a = clean_proper(o, 'bened') or F['laud'].get('bened'); v = F['laud'].get('vr')
-        elif c.get('_v1'): a = clean_proper(o, 'magn1') or F['v1'].get('magn'); v = F['v1'].get('vr')
-        else: a = clean_proper(o, 'magn2') or F.get('v2', {}).get('magn') or F['v1'].get('magn'); v = F.get('v2', {}).get('vr') or F['v1'].get('vr')
+        F = NM.fill_all(common_full(cn, tp_of(c['_d'])), c['title'])
+        # the feast's own antiphon only when read by eye (fix files); the machine reading (propers1909/offices) misfiles
+        # antiphons, e.g. St Mary Magdalene's 'In diébus illis: Múlier' under St Jerome Emiliani (1909 p. 609 prints no antiphon)
+        X = PFIX.get(re.sub(r'\s*\(translatum\)', '', c['title'])) or {}
+        if hour == 'Laudes': a = X.get('laud.bened') or F['laud'].get('bened'); v = F['laud'].get('vr')
+        elif c.get('_v1'): a = X.get('v1.magn') or F['v1'].get('magn'); v = F['v1'].get('vr')
+        else: a = X.get('v2.magn') or F.get('v2', {}).get('magn') or F['v1'].get('magn'); v = F.get('v2', {}).get('vr') or F['v1'].get('vr')
         if not a or not v: return None
+        if not machine_ok(a): a = F['laud'].get('bened') if hour == 'Laudes' else (F['v1'].get('magn') if c.get('_v1') else (F.get('v2', {}).get('magn') or F['v1'].get('magn')))
+        if not a: return None
         if F.get('_tp') or F.get('add_alleluia'): a, v = alla(a), [alla(x) for x in v]
         return a, v
     except (KeyError, TypeError):

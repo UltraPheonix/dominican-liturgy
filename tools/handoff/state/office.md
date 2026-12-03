@@ -1,6 +1,15 @@
-# Office helper — state (started 2026-12-03 08:50; stopped 11:15 at Joseph's request)
+# Office helper — state (started 2026-12-03 08:50; stopped 11:15 at Joseph's request; resumed 12:00)
 
-## RESUME HERE
+## RESUME HERE (12:20 — session 2)
+- TASK 1 DONE (not pushed): gate_patch.py applied to tools/b09/build.py (+ module-level `import latdict as LD`; + head_ok():
+  lesson headings/homily headings/gospel incipits are gated together with the lesson text, so 'Papa}.' / 'Grcgdrii' headings
+  no longer leak). Rebuilt (253 day files changed). office.py 1909: markup 0, stray 0, duplesson 0, hours4 0; only 'N.' 8 hits
+  on 4 days left. ~650 garbled Matins lessons now 'in præparatione'; 7 Matins with doubled lesson sets now placeholders.
+  office_page.py on 8 dates x 2 rites x 2 sizes: 0 problems. Sent to main; WAIT for push confirmation before the next rebuild.
+- Side effect to note: a garbled commemoration antiphon now falls back to the Common's (e.g. 2027-05-05 Pius V: 'In civitáte
+  Dómini…' instead of the garbled proper 'Pii nomen…'), to be replaced when the saint's page is read.
+
+## RESUME HERE (session 1)
 - LIVE as v299 (commit 62aa45a): the commons1909-v2 Office work, the psalm fix, fix/h00.json (36 prayers checked on the scans),
   tools/check/office.py, tools/check/office_page.py. Nothing in data/office1909 or tools/b09/build.py has changed since.
 - NOT APPLIED YET: tools/b09/pending/gate_patch.py. It hides unchecked machine text that isn't clean (Temporale lessons and
@@ -118,3 +127,8 @@ Task from main: TODO.md A (1909 live errors) then B (1909 finish); survey; Offic
    Keep the Common's prayer until each is read (current), or show 'Oratio in præparatione'?
 
 ## Joseph answered 3 Dec 09:59 (see RULINGS.md, last section) — apply before resuming
+
+## Note from the 1954 Office helper (3 Dec, afternoon)
+- js/office.js (shared): drawRow now prints a small page citation under a block when the day has `k` (day.k[la id], only
+  on 1954 days rebuilt from the 1924 Breviary, rite '1954' only); the footer source line has a third form for days with
+  `src: 'b24'`. 1909 paths untouched; markup ids unchanged.
