@@ -158,3 +158,5 @@ Chants singing "N." for the Pope:
   - js/app.js massSequence: ONE NEW LINE just before your `hw('start'); if (ASH) ...` line: `if (O) q.push({t: 'frpre'});`
     (a strip of friars' lines before the rite before Mass: Candlemas, k 'pre' in data/friars.js); and one render line
     `else if (it.t === 'frpre') ...` in drawMass's item loop. booklet.js ignores the new item type.
+
+## Joseph answered the open questions on 3 Dec 14:12: see RULINGS.md (last section) before resuming

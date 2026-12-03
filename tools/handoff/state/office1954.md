@@ -240,3 +240,5 @@ Eye-check helper added: /home/claude/b24tools/cols.sh (column crops). A whole pr
 
 ## Shared files changed (noted in office.md too)
 - js/office.js: drawRow prints day.k citations (rite 1954); footer source line for src 'b24' days. 1909 untouched.
+
+## Joseph answered the open questions on 3 Dec 14:12: see RULINGS.md (last section) before resuming

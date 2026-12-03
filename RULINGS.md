@@ -48,3 +48,17 @@
   it in the preview); the Readings booklet only at a sung Mass.
 - (13:31) 1954 Office: the Common's "Sancte N." / "Confessor Domini N." print the saint's (or Blessed's) name as printed;
   Iste Confessor: the first form everywhere for now (the book does not say which feasts take the second, p. 75*) — noted.
+
+## 3 Dec 2026, 14:12 (Joseph): answers to the open questions
+1. All Souls procession (Caer. nn. 1689-1693): draw it on the Mass page after the All Souls Mass.
+2. 15 Aug 2027 (Assumption on a third Sunday): keep both processions (after Terce; the Blessed Sacrament after Mass).
+3. Ash Wednesday 1960, at the altar after the ashes ("In nomine Patris"/Confitemini?): Joseph doesn't know: research it (M65, Dominican sources), quote, and decide by the rubric.
+4. The penitential psalms (flexa marks, rubric "dicendo"): do what the rubric says (said, not sung on a tone, unless a rubric says otherwise).
+5. The 1939 blessing of the ashes: sing the Processionarium's "accipere" under the notes.
+6. The Exsultet: sing the Bishop's name too (like the Pope's; js/names.js).
+7. 1960: the Communion of the faithful drops the Confiteor too, as M65 does for the friars.
+8. 1954 Office, Bl. Diana: yes, get pp. 1328-1329 of the 1924 Breviary (dlibra edition 346; djvu page files as the caer helper did for the Caeremoniale).
+9. 9 June: follow the Ordo 1944 (no commemoration of SS. Primus and Felician within the Sacred Heart octave).
+10. 2 Jan. (Bl. Stephana), Prime's short responsory with the double Alleluia: Joseph doesn't know: research it in the Dominican books and decide by them.
+11. 1954 Office, Prime's versicle: use the 1924 Psalter's "Exsurge Domine adjuva nos" (p. 22), not Divinum Officium's.
+12. The 25 April last Gospel: Joseph doesn't know: research it.

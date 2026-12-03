@@ -195,3 +195,5 @@ Task from main: TODO.md A (1909 live errors) then B (1909 finish); survey; Offic
 - js/office.js (shared): drawRow now prints a small page citation under a block when the day has `k` (day.k[la id], only
   on 1954 days rebuilt from the 1924 Breviary, rite '1954' only); the footer source line has a third form for days with
   `src: 'b24'`. 1909 paths untouched; markup ids unchanged.
+
+## Joseph answered the open questions on 3 Dec 14:12: see RULINGS.md (last section) before resuming

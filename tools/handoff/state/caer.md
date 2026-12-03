@@ -292,3 +292,5 @@ js/app.js was written back from a stale copy around 12:30 and lost one of ashes_
 `if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);`), now restored. ashes_pope's app.js lines:
 renderInto (that line), massSequence (`ash60` foot of the altar on Ash Wednesday 1960), drawOrdo (`ASHES.foot60`).
 Please edit app.js in place (exact replacements), not by writing back a copy read earlier.
+
+## Joseph answered the open questions on 3 Dec 14:12: see RULINGS.md (last section) before resuming
