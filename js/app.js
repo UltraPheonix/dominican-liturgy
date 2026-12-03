@@ -1583,11 +1583,23 @@
 
   // the order of the Mass: Introit, Kyrie, Gloria; the lessons, each followed by its gradual; after the Epistle
   // the Gradual, Alleluia or Tract and Sequence; the Gospel; Credo; Offertory; Sanctus, Agnus Dei; Communion; dismissal
+  // The Vigil of Pentecost without the prophecies: in 1939 at private Masses, M39 p. 160: "In Missis privatis hujus Vigiliae,
+  // omissis Prophetiis, Orationibus et Litaniis, Missa in hunc modum incipiatur. Officium Cum sanctificatus ... Deinde dicitur
+  // Kyrie, et Gloria in excelsis Deo, et alia ut supra" (Ordo 1944, 27 May: "Missae priv. sine Prophet. et Litaniis, cum
+  // Introitu Cum sanctificatus, (dic. Gloria) et unica Or."); in 1960 always, M65 pp. 185-186 (read on the scan, pdf 125-126):
+  // Introit Cum sanctificatus, Gloria, Collect Præsta, Lesson Acts 19, Alleluia Confitemini, Tract Laudate, Gospel John 14
+  // (R. 428-429 give no prophecies to this day). The Introit is that of C76s (the same chant, G28; Missal p. 54*).
+  function pentVigilShort() { return state.key === 'Pasc6s' && (cal60() || privMass()); }
   function massSequence(m, parts) {
+    if (pentVigilShort() && m.prophecies && D.masses.C76s) {
+      m = Object.assign({}, m, {prophecies: 0});
+      parts = Object.assign({}, parts, {'in': (D.masses.C76s.parts || {})['in'] || [], tr: (parts.tr || []).slice(-1)});
+    }
     var HT = window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key];
     var HW0 = state.hwr !== '1939' && window.HOLYWEEK && HOLYWEEK[state.key], skip = (HW0 && HW0.skipChants) || [];   // 1959 data: only in the 1959 form
     var HW = state.hwr !== '1939' && window.HOLYWEEK && HOLYWEEK[state.key];
     var rs = seasonalReadings(state.key, state.date) || (HW && HW.readings) || m33Readings(state.key, m.readings) || [], pre = rs.filter(function (r) { return r.type !== 'Gospel'; }), gos = rs.filter(function (r) { return r.type === 'Gospel'; });
+    if (pentVigilShort()) pre = pre.slice(-1);   // the Epistle only (above)
     // 1960, a votive Mass of the IV class: no Alleluia with its verse or Tract (R. 353 a), no Sequence (R. 288)
     // (not a Mass for the dead: R. 430 "Post Epistolam, dicitur responsorium ... aut tractus, prout in Missali suo loco
     // indicatur"; R. 363 the Sequence Dies irae "dici debet tantum in Missis defunctorum I classis", "omitti potest" in the others)
@@ -1605,6 +1617,7 @@
     // not after the first Collect (the Missal prints "Secunda Oratio ... Tertia Oratio" there: pp. 7, 13, 70, 77, 115, 154, 287, 294)
     var INTER = window.ORATIONS && ORATIONS[state.key] && ORATIONS[state.key].inter && ORATIONS[state.key].inter.length ? ORATIONS[state.key].inter : null;
     // R. 429 (1960): only the first lesson, then the second prayer (in September the fourth), then the Epistle
+    if (pentVigilShort()) INTER = null;           // no prayers after the prophecies (above)
     var SHORT = short429() && INTER;
     if (SHORT) INTER = [Object.assign({}, INTER[state.key === 'EmbSatSept' ? 2 : 0], {after: 0})];
     var moved = null, lastAfter = INTER ? Math.max.apply(null, INTER.map(function (x) { return x.after; })) : -1;
@@ -2246,6 +2259,7 @@
   function friarsX(x, R) {
     var P = state.parts || {}, has = function (p) { return (P[p] || []).length > 0; };
     var req = !!(R && R.requiem), tri = /^Quad6[hs]$/.test(state.key), d = state.date, pax, sol;
+    if (x.indexOf('key:') === 0) return new RegExp('^(' + x.slice(4) + ')$').test(state.key || '');   // a line for certain days only (key:Pent0|Pasc6s)
     if (x === 'salve') return (P['in'] || []).some(function (c) { var z = D.chants[c.id]; return z && /^Salve,? sancta parens/i.test(clean(z.i || '')); });
     if (/^has(Gr|Al|Tr|Se)$/.test(x)) return has(x.slice(3).toLowerCase());
     if (x === 'commFriars') return commOf() === 'friars';
@@ -2357,7 +2371,9 @@
               prel: prel === 'pope' || prel === 'bp', mo: prel === 'mo', one: servOf() === 'one', full: servOf() === 'full', req: !!(R && R.requiem),
               flect: flectamusDay(state.key, state.date), sp: !!(or && or.sp), adjuva: inc('tr', /^Domine non secundum/), veni: inc('al', /^Veni Sancte Spiritus/), nogl: !gl,
               sun: dr.sun, dup: dr.dup, td: dr.td, sd: sd, thur: dr.thur, sol: dr.sol, sept: sept, chgl: chgl, chky: chky, chin: !chgl && !chky,
-              onepr: !!onepr, nogp: nogp};
+              onepr: !!onepr, nogp: nogp,
+              // the three Masses of Christmas said by one priest (De defectibus IX.4, p. 24; Missal pp. 19-20)
+              xmas12: /^Dec25_[12]$/.test(state.key), xmas3: state.key === 'Dec25_3'};
     return cond.split(',').every(function (c) { var neg = c.charAt(0) === '!', v = !!on[neg ? c.slice(1) : c]; return neg ? !v : v; });
   }
   // the full directions of the Missal (Ritus servandus), or the basic Order of Mass with its few directions
@@ -2691,7 +2707,7 @@
     // "Missa propr. cum mem. oct.")
     if (state.key === 'Epi1') return mem.filter(function (x) { return !BVM_SETS[x]; });
     // a feast of the I class (the office's rank, or the Kalendarium's): only the Memoriae the Rubrics allow (VIII.2)
-    var c1 = isOff ? cls1(orank) : (cls1(dr.rank) || cls1(KALRANK && KALRANK[state.key]));
+    var c1 = isOff ? cls1(orank) : (cls1(dr.rank) || (!votivePA(state.key) && cls1(KALRANK && KALRANK[state.key])));   // (a votive form is not its feast's class)
     if (c1 || (isTemporal(state.key) && temporalClass(state.key, d) === 1 && !(od && od.office.kind === 'octave'))) return mem.slice();
     // 4 January: "2a Oratio erit de B. M. V., 3a pro Papa" (X.1 b); 2 Jan. to the octave day exclusive, daily after the other
     // Memoriae, Deus qui salutis (X.1 b; Ordo 1944, 7-12 Jan. "In Missa (sine Sequentia) m. B. V.")
@@ -3878,7 +3894,7 @@
     var h = readHash();
     if (BOOKP) {
       var ob = (h && h.opts) || {};
-      state.season = ob.season || 'auto'; state.ord = ob.ord || ''; state.kyp = kypParse(ob.kyp); state.credo = ob.credo || ''; state.asp = ob.asp || ''; state.ordo = ob.ordo || ''; state.comm = ob.comm || (ob.conv === '1' ? 'friars' : ''); state.prel = ob.prel || ''; state.sac = ob.sac || ''; state.serv = ob.serv || ''; state.rub = ob.rub || rubPref(); state.hwr = ob.hw === '1959' ? '1959' : '1939'; state.o2 = ob.o2 || ''; state.o3 = ob.o3 || '';
+      state.season = ob.season || 'auto'; state.ord = ob.ord || ''; state.kyp = kypParse(ob.kyp); state.credo = ob.credo || ''; state.asp = ob.asp || ''; state.ordo = ob.ordo || ''; state.comm = ob.comm || (ob.conv === '1' ? 'friars' : ''); state.prel = ob.prel || ''; state.sac = ob.sac || ''; state.serv = ob.serv || ''; state.rub = ob.rub || rubPref(); state.hwr = ob.hw === '1959' ? '1959' : '1939'; state.o2 = ob.o2 || ''; state.o3 = ob.o3 || ''; state.vot = ob.vot || ''; state.short = ob.short || '';   // (vot, short: a votive form or the shorter Ember Saturday, chosen in the booklet builder)
       var bd = ob.d ? fromIso(ob.d) : new Date(); bd.setHours(0, 0, 0, 0);
       if (h && D.masses[h.key]) state.key = h.key;
       onDate(bd, !!(h && D.masses[h.key]));

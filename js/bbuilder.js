@@ -1,0 +1,284 @@
+/* The booklet builder: booklet.html with no ?b= (the "Booklets" tab of the menu).
+   Joseph, 3 Dec 2026: "the booklet builder is nowhere to be found"; "the Booklets tab opens a builder page"; "Especially with the
+   booklet builder, stuff needs to be included for every day which can be special like processions and such": everything
+   special on the day is included by default, each with a box to leave it out (RULINGS.md, "Redesign").
+   The choices: the day and its Mass (with the votive and Requiem Masses the day allows, as the Mass page's panels give them),
+   the form of Mass, the booklets (Choir, Priest, People, Readings), the people's English and the paper. The preview is the
+   booklet itself (booklet.html?b=…&embed=1 in a frame, laid out by js/booklet.js); printing is the browser's (Save as PDF). */
+(function () {
+  'use strict';
+  var A, XF, st, box, frame, wait, statusEl, tabsEl, openA, printMain;
+  var BOOKS = [
+    ['choir', 'Choir Book', 'The chants in square notation: the propers, the Ordinary, the responses'],
+    ['priest', 'Priest’s Missal', 'The Order of Mass with the propers, rubrics in red; at a sung Mass the priest’s chants'],
+    ['cong', 'People’s Booklet', 'The whole Mass in Latin and English, with the postures'],
+    ['read', 'Readings', 'The lessons, Epistle and Gospel set to their tones, for the ministers (sung Masses)']];
+  var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
+  var TRS = [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']];
+  var PAPERS = [['a4', 'A4'], ['letter', 'Letter']];
+  var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
+  // the builder's own choices: kept in the address (to share) and in this browser
+  var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: 'a4', x: null, view: 'choir'};
+
+  function el(tag, a, kids) {
+    var n = document.createElement(tag);
+    Object.keys(a || {}).forEach(function (k) {
+      var v = a[k]; if (v == null || v === false) return;
+      if (k === 'text') n.textContent = v; else if (k.slice(0, 2) === 'on') n.addEventListener(k.slice(2), v); else n.setAttribute(k, v === true ? '' : v);
+    });
+    (kids || []).forEach(function (c) { if (c != null) n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
+    return n;
+  }
+  function iso(d) { return A.iso(d); }
+  function fromIso(v) { var p = String(v).split('-').map(Number); return new Date(p[0], p[1] - 1, p[2]); }
+  function title(k) { var m = A.D.masses[k]; return m ? A.clean(m.title).replace(/^\d+ [A-Za-z.]+ — /, '') : k; }
+  function english(k) { var m = A.D.masses[k]; return m ? (m.name_en || A.clean(m.en || '')) : ''; }
+
+  // ---------------------------------------------------------------- what is chosen, read and kept
+  function readPrefs() {
+    try { var s = JSON.parse(localStorage.getItem('bkPrefs') || '{}'); ['ordo', 'tr', 'paper', 'view'].forEach(function (k) { if (s[k]) P[k] = s[k]; }); if (s.books) P.books = s.books; } catch (e) {}
+    var h = decodeURIComponent((window.__bkHash || '').slice(1));
+    if (!h) return;
+    var bits = h.split('&'), key = bits.shift();
+    if (key && A.D.masses[key]) P.k = key;
+    bits.forEach(function (b) {
+      var kv = b.split('='), v = kv[1] || '';
+      if (kv[0] === 'd' && /^\d{4}-\d\d-\d\d$/.test(v)) P.d = fromIso(v);
+      if (kv[0] === 'ordo' && /^(low|sung|solemn|conv)$/.test(v)) P.ordo = v;
+      if (kv[0] === 'vot') P.vot = v === '1' ? '1' : '';
+      if (kv[0] === 'tr' && /^(facing|below|none)$/.test(v)) P.tr = v;
+      if (kv[0] === 'paper' && /^(a4|letter)$/.test(v)) P.paper = v;
+      if (kv[0] === 'bk') { P.books = {}; v.split('.').forEach(function (x) { if (/^(choir|priest|cong|read)$/.test(x)) P.books[x] = true; }); }
+      if (kv[0] === 'x') P.x = v ? v.split('.') : [];
+      if (kv[0] === 'view' && /^(choir|priest|cong|read)$/.test(v)) P.view = v;
+    });
+  }
+  function save() {
+    try { localStorage.setItem('bkPrefs', JSON.stringify({ordo: P.ordo, tr: P.tr, paper: P.paper, books: P.books, view: P.view})); } catch (e) {}
+    try { history.replaceState(null, '', location.pathname + '#' + massHash() + '&bk=' + chosen().join('.') + '&tr=' + P.tr + '&paper=' + P.paper + '&view=' + P.view + (P.x ? '&x=' + P.x.join('.') : '')); } catch (e) {}
+  }
+  function chosen() { return BOOKS.map(function (b) { return b[0]; }).filter(function (b) { return P.books[b] && !(b === 'read' && P.ordo === 'low'); }); }
+  // the Mass in the address the booklets read (js/app.js readHash), with the calendar of this browser
+  function massHash() {
+    var s = A.state(), bits = [st.key, 'd=' + iso(st.date), 'ordo=' + P.ordo];
+    if (st.vot === '1') bits.push('vot=1');
+    if (s.hwr && s.hwr !== '1939') bits.push('hw=' + s.hwr);
+    return bits.join('&');
+  }
+
+  // ---------------------------------------------------------------- the day and its Masses
+  // the Masses of the day (js/app.js massesOf: the Mass of the day and those the rubrics allow beside it), then the votive
+  // Masses and the Masses for the dead when the day allows them (js/mrank.js: the panels "Votive Masses today" and "Masses
+  // for the dead today" of the Mass page, 1939 and 1960)
+  function massChoices(d) {
+    var r = A.massesOf(d), out = {day: [], vot: [], req: [], missing: r.missing || [], win: r.win, lack: r.lack};
+    r.alts.forEach(function (m, i) { out.day.push({v: m.key, label: (m.label ? m.label.replace(/^Conventual Mass: /, '') + ': ' : (i ? 'Or: ' : '')) + title(m.key)}); });
+    if (!r.alts.length && r.win) out.day.push({v: r.win, label: title(r.win)});
+    var day = r.day || {}, v = day.votive || {}, q = day.requiem || {};
+    var ok = function (x) { return !!(x && x.ok); };
+    if (ok(v.privata) || ok(v.fourth) || ok(v.cantata)) {
+      var sec = (A.D.sections.filter(function (x) { return x.id === 'votivae'; })[0] || {items: []});
+      sec.items.filter(function (k) { return A.D.masses[k] && !/^C114|^S1102/.test(k); }).forEach(function (k) { out.vot.push({v: k, label: title(k)}); });
+      ['S1002'].concat(Object.keys(A.D.masses).filter(function (k) { return A.D.masses[k].vot; })).forEach(function (k) { if (A.D.masses[k]) out.vot.push({v: 'vot:' + k, label: title(k) + ' (votive form)'}); });
+    }
+    var rq = [];
+    if (ok(q.funeral) || ok(q.funeralPriv) || ok(q.second)) rq.push(['C114o', 'Funeral Mass; the day of death']);
+    if (ok(q.third)) { rq.push(['C114t', 'The 3rd, 7th and 30th day']); rq.push(['C114a', 'Anniversary, for one']); rq.push(['C114a2', 'Anniversary, for several']); }
+    if (ok(q.dailyLow) || ok(q.dailySung) || ok(q.weekly) || ok(q.daily)) rq.push(['C114s', 'Daily Mass for the dead']);
+    rq.forEach(function (x) { if (A.D.masses[x[0]] && !out.day.some(function (o) { return o.v === x[0]; })) out.req.push({v: x[0], label: x[1] + ' — ' + title(x[0])}); });
+    return out;
+  }
+  // set the app's state to the chosen Mass on the chosen day (js/app.js showMass; drawMass does nothing on this page)
+  function setMass(d, k, vot) {
+    st.date = d; st.seasonDate = null;
+    if (!k || !A.D.masses[k]) { var c = massChoices(d); k = c.win; vot = ''; }
+    if (!k) { st.key = ''; st.parts = null; return; }
+    if (st.key !== k) { st.o2 = ''; st.o3 = ''; st.kyp = {}; }
+    st.key = k; st.vot = vot ? '1' : ''; st.short = '';
+    st.ordo = P.ordo; st.asp = '';
+    A.showMass(k);
+  }
+
+  // ---------------------------------------------------------------- drawing
+  var ui = {};
+  function seg(list, cur, onPick, label) {
+    var s = el('div', {class: 'bld-seg', role: 'radiogroup', 'aria-label': label});
+    list.forEach(function (x) {
+      s.appendChild(el('button', {type: 'button', role: 'radio', 'aria-checked': x[0] === cur ? 'true' : 'false', 'data-v': x[0], text: x[1], onclick: function () {
+        Array.prototype.forEach.call(s.children, function (b) { b.setAttribute('aria-checked', b === this ? 'true' : 'false'); }, this);
+        onPick(x[0]);
+      }}));
+    });
+    return s;
+  }
+  function sec(h, kids, sub) { return el('section', {class: 'bld-sec'}, [el('h2', {}, [h, sub ? el('small', {text: sub}) : null])].concat(kids)); }
+  function draw() {
+    box.innerHTML = '';
+    var side = el('div', {class: 'bld-side'}), main = el('div', {class: 'bld-main'});
+    side.appendChild(el('h1', {text: 'Booklets'}));
+    side.appendChild(el('p', {class: 'bld-lead', text: 'Choose the day and the booklets: they are laid out below as printed pages, ready to print or to save as a PDF.'}));
+    // the day
+    ui.date = el('input', {type: 'date', class: 'bld-date', 'aria-label': 'Date', onchange: function (e) { if (e.target.value) pickDay(fromIso(e.target.value)); }});
+    var dayRow = el('div', {class: 'bld-day'}, [
+      el('button', {type: 'button', class: 'bld-step', 'aria-label': 'Previous day', text: '‹', onclick: function () { pickDay(A.addDays(st.date, -1)); }}),
+      ui.date,
+      el('button', {type: 'button', class: 'bld-step', 'aria-label': 'Next day', text: '›', onclick: function () { pickDay(A.addDays(st.date, 1)); }}),
+      el('button', {type: 'button', class: 'bld-today', text: 'Today', onclick: function () { var t = new Date(); t.setHours(0, 0, 0, 0); pickDay(t); }})]);
+    ui.dayline = el('p', {class: 'bld-dayline'});
+    ui.sel = el('select', {class: 'bld-sel', 'aria-label': 'Mass', onchange: function (e) {
+      var v = e.target.value; if (!v) return;
+      var vot = /^vot:/.test(v); P.x = null;
+      setMass(P.d, vot ? v.slice(4) : v, vot); refresh();
+    }});
+    ui.note = el('p', {class: 'bld-note', hidden: true});
+    side.appendChild(sec('The day', [dayRow, ui.dayline, ui.sel, ui.note]));
+    // the form of Mass
+    ui.form = seg(FORMS, P.ordo, function (v) { P.ordo = v; st.ordo = v; P.x = null; refresh(); }, 'Form of Mass');
+    side.appendChild(sec('Form of Mass', [ui.form]));
+    // the day's special rites
+    ui.xbox = el('div', {class: 'bld-x'});
+    side.appendChild(sec('Also on this day', [ui.xbox], 'in the booklets unless unticked'));
+    // the booklets, each with its print button
+    ui.books = el('div', {class: 'bld-books'});
+    BOOKS.forEach(function (b) {
+      var cb = el('input', {type: 'checkbox', 'data-b': b[0], onchange: function (e) { P.books[b[0]] = e.target.checked; if (e.target.checked) P.view = b[0]; refresh(true); }});
+      var pb = el('button', {type: 'button', class: 'bld-pbtn', 'data-b': b[0], text: 'Print / PDF', onclick: function () { printBook(b[0]); }});
+      ui.books.appendChild(el('div', {class: 'bld-bk'}, [el('label', {class: 'bld-chk'}, [cb, el('span', {class: 't'}, [el('b', {text: b[1]}), el('span', {text: b[2]})])]), pb]));
+    });
+    side.appendChild(sec('Booklets', [ui.books]));
+    side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
+    side.appendChild(sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
+    // the preview
+    tabsEl = el('div', {class: 'bld-tabs', role: 'tablist', 'aria-label': 'Preview'});
+    statusEl = el('span', {class: 'bld-status', 'aria-live': 'polite'});
+    printMain = el('button', {type: 'button', class: 'bld-pbtn', text: 'Print / Save as PDF', onclick: function () { printBook(P.view); }});
+    openA = el('a', {class: 'bld-open', target: '_blank', rel: 'noopener', text: 'Open full page ›'});
+    frame = el('iframe', {title: 'Preview of the booklet', loading: 'eager'});
+    wait = el('div', {class: 'bld-wait', hidden: true}, [el('span', {text: 'Laying out the pages…'})]);
+    main.appendChild(el('div', {class: 'bld-tabs-wrap'}, [tabsEl]));
+    main.appendChild(el('div', {class: 'bld-frame'}, [frame, wait]));
+    box.appendChild(side); box.appendChild(main);
+  }
+
+  // the day line, the Masses, the rites, the booklets, then the preview
+  function refresh(keepX) {
+    var d = st.date || P.d;
+    P.d = d; ui.date.value = iso(d);
+    // the Masses of the day
+    var c = massChoices(d);
+    ui.sel.innerHTML = '';
+    var grp = function (label, list) {
+      if (!list.length) return;
+      var g = el('optgroup', {label: label});
+      list.forEach(function (o) { g.appendChild(el('option', {value: o.v, text: o.label})); });
+      ui.sel.appendChild(g);
+    };
+    grp('Of the day', c.day); grp('Votive Masses allowed today', c.vot); grp('Masses for the dead allowed today', c.req);
+    if (!ui.sel.options.length) ui.sel.appendChild(el('option', {value: '', text: 'No Mass on this site for this day yet'}));
+    var cur = st.vot === '1' ? 'vot:' + st.key : st.key;
+    if (st.key && !ui.sel.querySelector('option[value="' + cur + '"]')) ui.sel.appendChild(el('option', {value: cur, text: title(st.key)}));
+    ui.sel.value = cur || '';
+    var col = st.key ? A.massColor(st.key, st.date) : '';
+    ui.dayline.innerHTML = '';
+    ui.dayline.appendChild(el('span', {}, [col ? el('span', {class: 'bld-dot', style: 'background:' + (COL[col] || '#fff')}) : null, DAYS[d.getDay()] + ', ' + d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear()]));
+    if (st.key) ui.dayline.appendChild(el('b', {text: title(st.key)}));
+    if (st.key && english(st.key) && english(st.key) !== title(st.key)) ui.dayline.appendChild(el('span', {text: english(st.key)}));
+    // a Mass printed for another day (a Mass picked that is not said on this day)
+    ui.note.hidden = true;
+    if (st.key && st.date && iso(st.date) !== iso(P.dWanted || d)) { ui.note.hidden = false; ui.note.textContent = 'This Mass is not said on the day chosen: it is printed for ' + DAYS[st.date.getDay()] + ', ' + st.date.getDate() + ' ' + MONTHS[st.date.getMonth()] + ' ' + st.date.getFullYear() + ', its next day.'; }
+    if (c.lack && !st.key) { ui.note.hidden = false; ui.note.textContent = 'The Mass of this day (' + A.clean(c.lack.title || c.lack.key || '') + ') is in the Missal but not yet on this site.'; }
+    // the form: no Readings booklet at a Low Mass (nothing is sung)
+    // the day's special rites
+    var X = st.key ? XF(A) : [];
+    if (!keepX || !P.x) P.x = null;
+    ui.xbox.innerHTML = '';
+    if (!X.length) ui.xbox.appendChild(el('p', {class: 'bld-none', text: 'Nothing else on this day.'}));
+    X.forEach(function (x) {
+      var on = P.x ? P.x.indexOf(x.id) >= 0 : x.on;
+      ui.xbox.appendChild(el('label', {class: 'bld-chk'}, [
+        el('input', {type: 'checkbox', checked: on, 'data-x': x.id, onchange: function () {
+          P.x = Array.prototype.filter.call(ui.xbox.querySelectorAll('input'), function (i) { return i.checked; }).map(function (i) { return i.getAttribute('data-x'); });
+          refresh(true);
+        }}),
+        el('span', {class: 't'}, [el('b', {text: x.la}), el('span', {text: x.en}), x.src ? el('i', {text: x.src}) : null])]));
+    });
+    ui.X = X;
+    // the booklets
+    Array.prototype.forEach.call(ui.books.querySelectorAll('input[data-b]'), function (cb) {
+      var b = cb.getAttribute('data-b'), low = b === 'read' && P.ordo === 'low';
+      cb.checked = !!P.books[b] && !low; cb.disabled = low;
+      var pb = ui.books.querySelector('button[data-b="' + b + '"]'); pb.disabled = !cb.checked || !st.key;
+      cb.closest('.bld-bk').querySelector('.t span').textContent = low ? 'Nothing is sung at a Low Mass: choose a sung form for the chanted readings' : BOOKS.filter(function (x) { return x[0] === b; })[0][2];
+    });
+    var ch = chosen();
+    if (ch.indexOf(P.view) < 0) P.view = ch[0] || '';
+    tabsEl.innerHTML = '';
+    ch.forEach(function (b) {
+      tabsEl.appendChild(el('button', {type: 'button', role: 'tab', class: 'bld-tab', 'aria-selected': b === P.view ? 'true' : 'false', text: BOOKS.filter(function (x) { return x[0] === b; })[0][1], onclick: function () { P.view = b; refresh(true); }}));
+    });
+    tabsEl.appendChild(statusEl); tabsEl.appendChild(openA); tabsEl.appendChild(printMain);
+    printMain.disabled = !P.view || !st.key;
+    save();
+    load();
+  }
+  function xParam() { return (P.x ? P.x : ui.X.filter(function (x) { return x.on; }).map(function (x) { return x.id; })).join(','); }
+  function bookUrl(b, mode) {
+    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
+  }
+  var shown = '', ready = false, timer = null;
+  function load() {
+    if (!P.view || !st.key) {
+      frame.removeAttribute('src'); frame.hidden = true; wait.hidden = false;
+      wait.firstChild.textContent = !st.key ? 'No Mass to print for this day.' : 'Choose a booklet.';
+      statusEl.textContent = ''; openA.hidden = true; shown = ''; return;
+    }
+    var url = bookUrl(P.view, 'embed');
+    openA.hidden = false; openA.href = bookUrl(P.view, '');
+    if (url === shown) return;
+    clearTimeout(timer);
+    timer = setTimeout(function () {
+      shown = url; ready = false; frame.hidden = false;
+      wait.hidden = false; wait.firstChild.textContent = 'Laying out the pages…';
+      statusEl.textContent = 'Laying out…';
+      frame.src = url;
+    }, 250);
+  }
+  // the preview tells its height and when it is ready (js/booklet.js tell)
+  window.addEventListener('message', function (e) {
+    if (e.origin !== location.origin || !e.data || !e.data.opBooklet || e.source !== frame.contentWindow) return;
+    var o = e.data;
+    if (o.h) frame.style.height = Math.max(420, o.h + 4) + 'px';
+    if (o.ready) { ready = true; wait.hidden = true; statusEl.textContent = o.none ? 'Not available' : o.pages + ' pages'; }
+    if (o.error) { wait.hidden = false; wait.firstChild.textContent = 'This booklet could not be laid out: ' + o.error; statusEl.textContent = ''; }
+  });
+  // print: the preview itself when it is this booklet and ready (a computer); else the booklet in a new tab, which prints
+  // itself when its pages are laid out (phones print a frame badly)
+  function printBook(b) {
+    if (!b || !st.key) return;
+    var coarse = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+    if (!coarse && b === P.view && ready && frame.contentWindow) { try { frame.contentWindow.focus(); frame.contentWindow.print(); return; } catch (e) {} }
+    window.open(bookUrl(b, 'print'), '_blank');
+  }
+  function pickDay(d) {
+    d.setHours(0, 0, 0, 0);
+    P.d = d; P.dWanted = d; P.x = null; P.vot = '';
+    setMass(d, '', '');
+    refresh();
+  }
+
+  function start(api, o) {
+    A = api; XF = o.extras; st = A.state();
+    box = document.getElementById('bld'); if (!box) return;
+    box.hidden = false;
+    document.title = 'Booklets — Dominican Rite';
+    readPrefs();
+    draw();
+    var d = P.d || st.date || new Date(); d.setHours(0, 0, 0, 0);
+    P.d = d; P.dWanted = d;
+    setMass(d, P.k, P.vot);
+    refresh(true);
+  }
+  window.OPBuilder = {start: start};
+})();

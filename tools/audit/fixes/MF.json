@@ -209,5 +209,81 @@
   ],
   "src": "M39 p. 116* (pdf 426), \"In die tertio, septimo, et trigesimo depositionis defuncti dicitur Missa praecedens, exceptis Orationibus, quae dicuntur ut sequitur\"; Rubr. gen. XII.3 (p. 53)",
   "why": "list the Mass among the Masses for the dead"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C44cor",
+   "note"
+  ],
+  "old": "Missale O.P. (1939), pp. 44*-46*: De SS. Corde Jesu. 'Ubi (positis ponendis ad mentem Decretorum S. R. C.) cantatur aut etiam legitur Missa Votiva de SS. Corde Jesu, Feria sexta quae prima in unoquoque mense occurrit, dicatur cum Gloria in excelsis Deo, Credo, unica Oratione ... et in fine Missae Evangelio In principio erat Verbum. Coram Sanctissimo exposito omittatur Memoria de SS. Sacramento.' The chants are those of the feast in the Graduale O.P. (1928), pp. 363-368, with its Tract for the votive Mass after Septuagesima and its two Alleluias for Paschaltide (typeset from the scan for this site). The Graduale prints no T. P. Alleluia after the Introit antiphon (the Missal has one). Preface of the Nativity (from Septuagesima to the Vigil of Pentecost that of the Cross).",
+  "new": "Missale O.P. (1939), pp. 44*-46*: De SS. Corde Jesu. 'Ubi (positis ponendis ad mentem Decretorum S. R. C.) cantatur aut etiam legitur Missa Votiva de SS. Corde Jesu, Feria sexta quae prima in unoquoque mense occurrit, dicatur cum Gloria in excelsis Deo, Credo, unica Oratione ... et in fine Missae Evangelio In principio erat Verbum. Coram Sanctissimo exposito omittatur Memoria de SS. Sacramento.' The chants are those of the feast in the Graduale O.P. (1928), pp. 363-368, with its Tract for the votive Mass after Septuagesima and its two Alleluias for Paschaltide (typeset from the scan for this site). The Missal prints \"T. P. Allelúia, allelúia\" after the Introit antiphon (p. 44*); the Graduale's Mass has none, so it is sung to the Graduale's common III-mode formula \"cantandi Alleluia, Tempore Paschali, post Officium Missae\" (G28 front matter, \"Modi Communes\"). Preface of the Nativity (from Septuagesima to the Vigil of Pentecost that of the Cross).",
+  "src": "M39 p. 44* (Officium Egredimini ... T. P. Allelúia, allelúia); G28 front matter (djvu 10 left) Modi Communes, mode III",
+  "why": "C44cor Introit with the T. P. Alleluia (Joseph, 3 Dec 2026, 07:07)"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "sections",
+   4,
+   "items"
+  ],
+  "old": [
+   "C62s",
+   "C64s",
+   "C68s",
+   "C75s",
+   "C79s",
+   "C82s",
+   "C85s",
+   "C89s",
+   "C93s",
+   "C104s",
+   "C110s",
+   "C114s",
+   "C114o",
+   "C114a",
+   "C114a2",
+   "C114t",
+   "C64dom",
+   "C51cruc",
+   "C39trin",
+   "C44cor",
+   "C47pass",
+   "C50nom",
+   "C61ang",
+   "C62jos",
+   "C63pp"
+  ],
+  "new": [
+   "C62s",
+   "C64s",
+   "C68s",
+   "C75s",
+   "C79s",
+   "C82s",
+   "C85s",
+   "C89s",
+   "C93s",
+   "C104s",
+   "C110s",
+   "C114s",
+   "C114o",
+   "C114a",
+   "C114a2",
+   "C64dom",
+   "C51cruc",
+   "C39trin",
+   "C44cor",
+   "C47pass",
+   "C50nom",
+   "C61ang",
+   "C62jos",
+   "C63pp",
+   "C114t"
+  ],
+  "src": "(list order only)",
+  "why": "C114t last, so the earlier appends by index (C2, C3) stay valid"
  }
 ]

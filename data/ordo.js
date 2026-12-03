@@ -5,7 +5,8 @@
    if limits a line to a circumstance: chosen on the Mass page, tab (the Sacrament in the tabernacle on this altar), exp (exposed),
    sac (either), pope, bp (a Cardinal Legate, Patriarch, Archbishop or Bishop in his jurisdiction), prel (either), mo (the Master
    of the Order), one (one acolyte), full (acolytes and thurifer); or of the day, req (a Mass for the Dead), flect (Flectamus genua),
-   sp (a Prayer over the people), onepr (one Postcommunion only, no Prayer over the people), nogp (no Gloria Patri at the Introit:
+   sp (a Prayer over the people), onepr (one Postcommunion only, no Prayer over the people), xmas12 / xmas3 (the 1st or 2nd / the 3rd Mass of
+   Christmas, the priest saying the three), nogp (no Gloria Patri at the Introit:
    a Requiem, Passiontide de Tempore), adjuva (the Tract Domine non secundum), veni (the Alleluia Veni Sancte Spiritus), nogl (no Gloria),
    sun (Sunday), dup (a Double or higher), td (Totum Duplex), sd (Sunday or Double), thur (a day with incense: Sundays, Simple feasts
    and above, the weekday votive Masses of the Order), sol (the greatest feasts), chgl / chky / chin (the subdeacon brings the
@@ -552,12 +553,15 @@ window.ORDO = {
     {"w": "P", "la": "Ecce Agnus Dei, ecce qui tollit peccáta mundi.", "en": "Behold the Lamb of God, behold him who taketh away the sins of the world."},
     {"w": "P", "la": "Dómine, non sum dignus, ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.", "en": "Lord, I am not worthy that thou shouldst enter under my roof; but only say the word, and my soul shall be healed."},
     {"w": "P", "la": "Corpus Dómini nostri Iesu Christi custódiat te in vitam ætérnam. Amen.", "en": "May the Body of our Lord Jesus Christ keep thee unto life everlasting. Amen."},
-    {"m": "l", "r": "The server pours wine for the first ablution and wine and water for the second, moves the Missal, and puts out the elevation candle.", "ref": ["varia-vi-8"]},
-    {"m": "mc", "r": "The subdeacon pours the ablutions; the deacon moves the Missal and folds the corporal; the acolytes put out the elevation candles.", "ref": ["ministri-xviii-1"]},
-    {"r": "He takes the first ablution, of wine, saying nothing; at the second, of wine and water poured over his fingers, he says:", "ref": ["modus-xiv-1"]},
+    {"m": "l", "if": "!xmas12", "r": "The server pours wine for the first ablution and wine and water for the second, moves the Missal, and puts out the elevation candle.", "ref": ["varia-vi-8"]},
+    {"m": "mc", "if": "!xmas12", "r": "The subdeacon pours the ablutions; the deacon moves the Missal and folds the corporal; the acolytes put out the elevation candles.", "ref": ["ministri-xviii-1"]},
+    {"if": "xmas3", "r": "If the priest has said the first two Masses of Christmas, in place of the first ablution he receives in the chalice the ablutions of the fingers kept in the small vessel, then the second over his fingers (Missal p. 20). Otherwise:", "ref": ["defectus-ix-4"]},
+    {"if": "!xmas12", "r": "He takes the first ablution, of wine, saying nothing; at the second, of wine and water poured over his fingers, he says:", "ref": ["modus-xiv-1"]},
+    {"if": "xmas12", "r": "The priest saying the three Masses of Christmas: having received the Blood, he covers the chalice with the paten, goes to the Epistle corner, and receives the ablution over his fingers in a small vessel the sacristan has prepared there, saying:", "ref": ["defectus-ix-4"]},
     {"w": "P", "la": "Quod ore súmpsimus, Dómine, pura mente capiámus: ut de Córpore et Sánguine Dómini nostri Iesu Christi fiat nobis remédium sempitérnum. Amen.", "en": "What we have taken with our mouth, O Lord, may we receive with a pure mind; that from the Body and Blood of our Lord Jesus Christ there may come to us an everlasting remedy. Amen."},
-    {"m": "ls", "r": "He wipes his fingers and the chalice and covers it; then he goes to the Missal at the Epistle corner and reads the Communion.", "ref": ["modus-xiv-1", "modus-xiv-2"]},
-    {"m": "mc", "r": "The subdeacon purifies and covers the chalice; the priest goes to the Missal and reads the Communion.", "ref": ["ministri-xviii-1"]},
+    {"if": "xmas12", "r": "He wipes his fingers with the purificator, takes the uncovered chalice in his left hand, pours into it wine and water for the next Mass, and sets it on the corporal; without wiping it he lays the host on the paten, covers it with the pall and veil, and goes to the book to continue the Mass as usual (Missal pp. 19-20).", "ref": ["defectus-ix-4"]},
+    {"m": "ls", "if": "!xmas12", "r": "He wipes his fingers and the chalice and covers it; then he goes to the Missal at the Epistle corner and reads the Communion.", "ref": ["modus-xiv-1", "modus-xiv-2"]},
+    {"m": "mc", "if": "!xmas12", "r": "The subdeacon purifies and covers the chalice; the priest goes to the Missal and reads the Communion.", "ref": ["ministri-xviii-1"]},
     {"if": "exp", "r": "He genuflects as he leaves the middle for the Communion.", "ref": ["varia-ii-4"]}
   ]},
   post: {la: "Postcommunio", en: "Postcommunion", lines: [

@@ -4,13 +4,23 @@
 (function () {
   'use strict';
   var MM = 96 / 25.4;
-  var G = {pageW: 210 * MM, pageH: 297 * MM, top: 19 * MM, bot: 24 * MM, side: 21 * MM, gap: 7 * MM};
-  G.bodyW = G.pageW - 2 * G.side; G.bodyH = G.pageH - G.top - G.bot; G.colW = (G.bodyW - G.gap) / 2;
-  var CANON = {w: 120 * MM, h: 201 * MM};
-  var GOLD = '#BD9E5E', DEEP = '#8A7140', RED = '#9c1b26';   // RED: the site's rubric red (style.css --rubric), for the priest's book
   var params = new URLSearchParams(location.search);
-  var BOOK = {choir: 'choir', priest: 'priest', cong: 'cong', congregation: 'cong', missal: 'priest'}[params.get('b') || 'choir'] || 'choir';
-  var BOOK_NAME = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'Congregation Booklet'}[BOOK];
+  // booklet.html with no ?b= is the builder (js/bbuilder.js: Joseph, 3 Dec 2026, "the Booklets tab opens a builder page");
+  // ?b=… lays out one booklet. Options from the builder: embed=1 (its live preview), print=1 (print when ready),
+  // tr=facing|below|none (the people's English), paper=a4|letter, skip=<ids> (the day's special rites left out)
+  var BUILDER = !params.get('b');
+  var EMBED = params.get('embed') === '1', AUTOPRINT = params.get('print') === '1';
+  var TRANS = {facing: 'facing', below: 'below', none: 'none'}[params.get('tr')] || 'facing';
+  var PAPER = params.get('paper') === 'letter' ? 'letter' : 'a4';
+  var SKIP = (params.get('skip') || '').split(',').filter(Boolean);
+  // the text block stays 168 mm wide on both papers (the chant is laid out the same); Letter is shorter (279.4 mm)
+  var G = PAPER === 'letter' ? {pageW: 215.9 * MM, pageH: 279.4 * MM, top: 19 * MM, bot: 24 * MM, side: 23.95 * MM, gap: 7 * MM}
+    : {pageW: 210 * MM, pageH: 297 * MM, top: 19 * MM, bot: 24 * MM, side: 21 * MM, gap: 7 * MM};
+  G.bodyW = G.pageW - 2 * G.side; G.bodyH = G.pageH - G.top - G.bot; G.colW = (G.bodyW - G.gap) / 2;
+  var CANON = PAPER === 'letter' ? {w: 112 * MM, h: 186 * MM} : {w: 120 * MM, h: 201 * MM};
+  var GOLD = '#BD9E5E', DEEP = '#8A7140', RED = '#9c1b26';   // RED: the site's rubric red (style.css --rubric), for the priest's book
+  var BOOK = {choir: 'choir', priest: 'priest', cong: 'cong', congregation: 'cong', people: 'cong', missal: 'priest', read: 'read', readings: 'read'}[params.get('b') || 'choir'] || 'choir';
+  var BOOK_NAME = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings'}[BOOK];
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
@@ -65,15 +75,17 @@
     });
   }
   // Latin | English side by side (congregation booklet)
+  // the builder's choice (tr=): facing (two columns), below (the English under the Latin), none (Latin only)
   function pair(la, en, o) {
     o = o || {};
-    la = J(la);
-    var n = Math.max(1, Math.ceil(Math.max(la.length, en.length * 0.9) / 380));
+    la = J(la); en = en || '';
+    var solo = TRANS === 'none' || !en.trim(), below = TRANS === 'below';
+    var n = Math.max(1, Math.ceil((solo ? la.length * 0.55 : below ? (la.length + en.length) * 0.55 : Math.max(la.length, en.length * 0.9)) / 380));
     var a = splitN(la, n), b = splitN(en, n);
     for (var i = 0; i < n; i++) {
-      U(el('div', {class: 'b-pair' + (i ? ' cont' : '') + (o.cls ? ' ' + o.cls : '')}, [
+      U(el('div', {class: 'b-pair' + (solo ? ' solo' : below ? ' below' : '') + (i ? ' cont' : '') + (o.cls ? ' ' + o.cls : '')}, [
         el('p', {class: 'la'}, [i ? null : mark(o.mk), a[i] || '']),
-        el('p', {class: 'en'}, [i ? null : mark(o.mkEn || o.mk), b[i] || ''])]), {keep: o.keep && i === 0});
+        solo ? null : el('p', {class: 'en'}, [i ? null : mark(o.mkEn || o.mk), b[i] || ''])]), {keep: o.keep && i === 0});
     }
   }
   // the Missal's spelling: consonantal i as j (Jesu, ejus, adjuvándo)
@@ -281,6 +293,198 @@
     chant('op-tone-asperges-or', so);
   }
 
+  // ================================================================== THE DAY'S SPECIAL RITES ("Also on this day")
+  // Joseph, 3 Dec 2026: "Especially with the booklet builder, stuff needs to be included for every day which can be special like
+  // processions and such": each is in the booklets by default, with a box in the builder to leave it out (skip=<id>). All are
+  // found from the site's own data, in the order of the day:
+  //   asp        the Asperges or Vidi aquam (Sundays, not at a Low Mass: js/app.js ordinaryIds; Missale O.P. 1939, pp. 33, 40)
+  //   proc-*     a procession of the Processionarium O.P. 1913 (processions.html, from tools/proc/proc_data.py; the days as
+  //              js/app.js procOf gives them): Candlemas pp. 66-72, the Ascension after Terce pp. 46-51, the Rogation days and
+  //              the Greater Litany of St Mark (the Mass "In Litaniis Majoribus et Minoribus") pp. 124-130; the Salve
+  //              procession after Compline pp. 89-95 (every day, so left out unless chosen)
+  //   pr         the Missal's chants before Mass (data/masses.js parts.pr): the blessing of ashes on Ash Wednesday
+  //   hw-<n>     a rite of Holy Week (data/holyweek_text.js), each section but the Mass itself; the Hours of the Office
+  //              (Tenebrae, Lauds, the little Hours, Compline) are offered but left out unless chosen
+  function extrasOf(api) {
+    var S0 = api.state(), key = S0.key, d = S0.date, D0 = api.D, m = key && D0.masses[key], out = [];
+    if (!m) return out;
+    var f = d ? api.diffDays(d, api.easter(d.getFullYear())) : null, md = d ? api.iso(d).slice(5) : '';
+    var day = null; try { day = d ? api.massesOf(d) : null; } catch (e) { day = null; }
+    var said = function (k) { return key === k || !!(day && day.alts.some(function (x) { return x.key === k; })); };
+    var o = {}; try { o = api.ordinaryIds() || {}; } catch (e) { o = {}; }
+    var HT = window.HW_TEXT && HW_TEXT[S0.hwr || '1939'] && HW_TEXT[S0.hwr || '1939'][key];
+    if (o.as && S0.ordo !== 'low') {
+      var vidi = /^Vidi/.test(api.clean((D0.chants[o.as] || {}).i || ''));
+      out.push({id: 'asp', la: vidi ? 'Vidi aquam' : 'Asperges me', en: (vidi ? 'The Vidi aquam (Paschaltide)' : 'The Asperges') + ': the sprinkling with holy water before the principal Mass on Sundays', src: 'Missale O.P. 1939, pp. 33, 40', on: true});
+    }
+    if (said('S0202')) out.push({id: 'proc-purificatio', proc: ['purificatio'], la: 'Benedictio candelarum et Processio', en: 'The blessing of candles and the procession, before Mass', src: 'Processionarium O.P. 1913, pp. 66-72', on: true});
+    if (said('Asc')) out.push({id: 'proc-ascensio', proc: ['ascensio'], la: 'Processio post Tertiam', en: 'The procession after Terce, before Mass', src: 'Processionarium O.P. 1913, pp. 46-51', on: true});
+    if (f !== null && f >= 36 && f <= 38) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Processio et Litaniæ', en: 'The Rogation procession with the Litany of the Saints, before Mass', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
+    else if (md === '04-25' && (said('Litaniis') || f > 7)) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Litaniæ majores', en: 'The Greater Litany of St Mark: the procession with the Litany of the Saints, before Mass (as on the Rogation days)', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
+    if ((m.parts.pr || []).length && !HT && key !== 'S0202') {
+      out.push(key === '5aw' ? {id: 'pr', la: 'Benedictio cinerum', en: 'The blessing and imposition of ashes: the antiphons Exaudi nos, Inter vestibulum, Immutemur', src: 'Missale O.P. 1939, p. 70', on: true}
+        : {id: 'pr', la: 'Ante Missam', en: 'Before Mass: ' + (m.note || 'the chants the Missal gives'), src: '', on: true});
+    }
+    if (HT) HT.forEach(function (sec, n) {
+      if (/^Ad Missam/.test(sec.la)) return;
+      var office = /^Ad (Matutinum|Laudes|Horas|Completorium)/.test(sec.la);
+      out.push({id: 'hw-' + n, hw: n, la: hwPlain(sec.la), en: hwPlain(sec.en || '') + (office ? ' (the Office)' : ''), src: sec.src || '', on: !office});
+    });
+    out.push({id: 'proc-salve', proc: ['salve'], after: true, la: 'Processio de B. M. V. post Completorium', en: 'The Salve Regina procession after Compline (every day)', src: 'Processionarium O.P. 1913, pp. 89-95', on: false});
+    return out;
+  }
+  var XTR = [];   // the rites of the day kept in this booklet
+  function xOn(id) { return XTR.some(function (x) { return x.id === id; }); }
+
+  // the Processionarium page, read once: each section (h2.pr-ph#id) as a list of rubrics, chants with their words, headings and
+  // litany rows
+  var PROC = {};
+  function loadProc() {
+    var ids = []; XTR.forEach(function (x) { (x.proc || []).forEach(function (p) { ids.push(p); }); });
+    if (!ids.length) return Promise.resolve();
+    return fetch('processions.html').then(function (r) { return r.text(); }).then(function (h) {
+      var doc = new DOMParser().parseFromString(h, 'text/html');
+      var two = function (n) { var a = n.querySelector('p[lang="la"]'), b = n.querySelector('p.pr-en'); return [a ? a.textContent.trim() : '', b ? b.textContent.trim() : '']; };
+      var head = function (n) { var s = n.querySelector('.pr-h-en'), en = s ? s.textContent : ''; return [n.textContent.slice(0, n.textContent.length - en.length).trim(), en.trim()]; };
+      ids.forEach(function (id) {
+        var h2 = doc.getElementById(id); if (!h2) return;
+        var hh = head(h2), items = [], n = h2.nextElementSibling;
+        for (; n && !n.matches('h2.pr-ph'); n = n.nextElementSibling) {
+          if (n.matches('.pr-rub')) { var r = two(n); items.push({t: 'rub', la: r[0], en: r[1]}); }
+          else if (n.matches('h3.pc-h')) { var h3 = head(n); items.push({t: 'h', la: h3[0], en: h3[1]}); }
+          else if (n.matches('.pc-piece')) {
+            var pc = {t: 'piece', g: [], la: '', en: ''};
+            Array.prototype.forEach.call(n.children, function (c) {
+              if (c.matches('.pc-gabc')) { var s = c.querySelector('script'); if (s) pc.g.push({gabc: s.textContent.replace(/^\s*%.*$/mg, '').trim(), label: c.getAttribute('data-label') || ''}); }
+              else if (c.matches('.pc-txt')) { var t = two(c); pc.la = t[0]; pc.en = t[1]; }
+            });
+            items.push(pc);
+          } else if (n.matches('.pc-lit')) {
+            items.push({t: 'lit', rows: Array.prototype.map.call(n.querySelectorAll('.pc-row'), two)});
+          }
+        }
+        PROC[id] = {la: hh[0], en: hh[1].replace(/\s*·\s*pp?\.\s*[\d–-]+$/, ''), pp: (/pp?\.\s*[\d–-]+$/.exec(hh[1]) || [''])[0], items: items};
+      });
+    }).catch(function (e) { if (window.console) console.warn('processions', e); });
+  }
+  // a procession in a booklet: the choir has the chants (and the rubrics in English); the priest the rubrics in red and the
+  // words, with the versicles and prayers he sings in their tones at a sung Mass; the people the words in Latin and English
+  function procUnits(id, first) {
+    var P = PROC[id]; if (!P) return;
+    var sung = S.ordo !== 'low', SM = {noDrop: true, glyph: 1 / 19, size: 14};
+    var h = heading(BOOK === 'cong' ? P.en + ' · ' + P.la : P.la, BOOK === 'cong' ? 'Processionarium O.P. 1913, ' + P.pp : P.en + (P.pp ? ' · ' + P.pp : ''));
+    if (BOOK === 'choir' || BOOK === 'priest') h.toc = tocEntry(BOOK === 'choir' ? [P.la] : P.la, h);
+    if (BOOK === 'cong' && first) posture(id === 'salve' ? 'After Compline' : 'Before Mass');
+    var hasChantLit = P.items.some(function (x) { return x.t === 'h' && /in cantu/.test(x.la); });
+    P.items.forEach(function (x) {
+      if (x.t === 'rub') { if (BOOK === 'priest') rubric(x.la, {left: true}); else rubric(x.en || x.la, {left: BOOK !== 'choir'}); return; }
+      if (x.t === 'h') {
+        if (/Litan[ií][æa]\s*$/.test(x.la) && hasChantLit && BOOK !== 'cong') return;   // the litany's texts: the choir and the priest have it in chant
+        if (/in cantu/.test(x.la) && BOOK === 'cong') return;
+        U(el('p', {class: 'b-hl c', text: BOOK === 'cong' ? x.en : x.la}), {keep: true}); return;
+      }
+      if (x.t === 'lit') {
+        if (hasChantLit && BOOK !== 'cong') return;
+        x.rows.forEach(function (r) { pair(r[0], r[1], {cls: 'lit'}); }); return;
+      }
+      if (x.t !== 'piece') return;
+      var inChantLit = !x.la;   // the litany in chant: notes only, its words are in the litany in full
+      if (BOOK === 'cong') { if (x.la) pair(x.la, x.en); return; }
+      if (BOOK === 'choir') { x.g.forEach(function (g) { procChant(g.gabc, !!g.label); }); if (!x.g.length && x.la) para(x.la); return; }
+      // the priest: what he sings himself (no label: Dóminus vobíscum, the versicles, the prayers) in its tone at a sung Mass
+      var own = x.g.length && x.g.every(function (g) { return !g.label; }) && !inChantLit;
+      if (own && sung) { x.g.forEach(function (g) { procChant(g.gabc, false, SM); }); return; }
+      if (x.la) para(x.la, {cls: 'pr'});
+    });
+  }
+  function procChant(gabc, drop, o) {
+    o = o || {};
+    var box = el('div', {class: 'b-chant'}), u = U(box); u.chant = true;
+    var w = colWidth();
+    pending.push(A.renderInto(box, gabc, {}, null, chantCtx({width: w, size: o.size, glyph: o.glyph, noDrop: !drop}))
+      .catch(function (e) { box.appendChild(el('p', {class: 'b-err', text: 'A chant could not be drawn: ' + e.message})); }));
+    return u;
+  }
+  function extrasBefore() {
+    XTR.forEach(function (x) { if (x.proc && !x.after) x.proc.forEach(function (p, i) { procUnits(p, i === 0); }); });
+  }
+  function extrasAfter() {
+    XTR.forEach(function (x) { if (x.proc && x.after) { if (BOOK !== 'read') U(el('div'), {brk: 'page'}); x.proc.forEach(function (p, i) { procUnits(p, i === 0); }); } });
+  }
+
+  // Holy Week in the choir's and the people's books (the priest's: hwSection below). The choir: its chants (blocks C, and the
+  // processional chants given as G blocks with no tone named), the headings and the rubrics in English; the people: every text
+  // in Latin and English, with the rubrics in English
+  var PRIEST_G = /tone|Orémus|Dóminus vobíscum|Flectámus|Humiliáte|Sequéntia sancti|Lamentatio/i;
+  function hwChoir(sec) {
+    if (!sec.cont && sec.la) { var h = heading(hwPlain(sec.la), hwPlain(sec.en || '')); h.toc = tocEntry([hwPlain(sec.la)], h); }
+    (function blocks(bl) {
+      bl.forEach(function (b) {
+        if (b.t === 'C') { var c = (S.parts[b.p] || [])[b.i]; if (c && c.id) chant(c.id, {part: b.p}); return; }
+        // (the Passion is sung by the three deacons: it is in the Readings booklet, not in the choir's)
+        if (b.t === 'G') { if (!(b.n && PRIEST_G.test(b.n)) && !/^op-passio/.test(b.id)) chant(b.id, {noDrop: true}); return; }
+        if (b.t === 'F') { U(el('p', {class: 'b-hl', text: hwPlain(b.la)}), {keep: true}); blocks(b.blocks || []); return; }
+        if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '')) U(el('p', {class: 'b-hl c', text: hwPlain(b.la)}), {keep: true}); return; }
+        if (b.t === 'L') { U(el('p', {class: 'b-hl', text: hwPlain(b.la).split(' | ')[0]}), {keep: true}); return; }
+        if (b.t === 'R' || b.t === 'I') rubric(hwPlain(b.en || b.la), {left: true});
+      });
+    })(sec.blocks || []);
+  }
+  function hwCong(sec) {
+    if (!sec.cont && sec.la) heading(hwPlain(sec.en || sec.la) + (sec.en ? ' · ' + hwPlain(sec.la) : ''), sec.src || null);
+    (function blocks(bl) {
+      bl.forEach(function (b) {
+        if (b.t === 'F') { U(el('p', {class: 'b-hl', text: hwPlain(b.en || b.la)}), {keep: true}); blocks(b.blocks || []); return; }
+        if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '')) U(el('p', {class: 'b-hl c', text: hwPlain(b.en || b.la)}), {keep: true}); return; }
+        if (b.t === 'L') { U(el('p', {class: 'b-hl', text: hwPlain(b.en || b.la).split(' | ')[0]}), {keep: true}); return; }
+        if (b.t === 'R' || b.t === 'I') { rubric(hwPlain(b.en || b.la)); return; }
+        if (b.t === 'T' && b.la) pair(hwPlain(b.la), hwPlain(b.en || ''));
+      });
+    })(sec.blocks || []);
+  }
+
+  // ================================================================== READINGS (the chanted lessons, Epistle and Gospel)
+  // for the subdeacon and the deacon (or the lector and the priest at a Sung Mass): each reading in its Dominican tone (js/app.js
+  // toneReading: Proc. O.P. 1913 pp. 408-426), the Gospel with its Dóminus vobíscum and title as the Mass page sings them;
+  // in Holy Week the lessons, Epistles, Gospels and Passions of the rite (blocks G set to the reading tones)
+  var READ_G = /lesson tone|tone of the Lessons|Epistle tone|Gospel tone|Prophecies|Passio/i;
+  function buildRead(seq) {
+    curCols = 1;
+    var n = 0;
+    seq.forEach(function (it) {
+      if (it.t === 'ordo' && it.k === 'gospel' && A.ordoLinesOf) {
+        var s = A.ordoLinesOf('gospel', it), ev = EVANGELIST();
+        if (!s || !s.lines) return;
+        heading('Evangelium', (S._gos ? shortRef(S._gos.ref) : '') || null);
+        rubric(S.ordo === 'sung' ? 'The priest (or the deacon) sings:' : 'The deacon sings:', {left: true});
+        s.lines.forEach(function (l) {
+          if (l.g) chant(l.g, {noDrop: true});
+          else if (l.gabc) gabcInline(l.gabc);
+          else if (l.r) rubric(l.r, {left: true});
+          else if (l.la && !/^Munda cor|^Jube|^Dóminus sit|^Dóminus in corde/.test(l.la)) para(ev ? l.la.replace(/secúndum N\./, 'secúndum ' + ev + '.') : l.la, {cls: 'pr'});
+        });
+        S._gosHead = true; n++;
+        return;
+      }
+      if (it.t === 'read') { reading(it.r, false, it.pro); n++; return; }
+      if (it.t === 'hwtext') {
+        var lab = '';
+        (function blocks(bl, inF) {
+          bl.forEach(function (b) {
+            if (b.t === 'L' && !inF) lab = hwPlain(b.la).split(' | ')[0];
+            if (b.t === 'F') { heading(hwPlain(b.la), hwPlain(b.en || '')); blocks(b.blocks || [], true); lab = ''; return; }
+            var rd = b.t === 'G' && ((b.n && READ_G.test(b.n)) || /^op-passio/.test(b.id));
+            if (!rd) return;
+            if (!inF) { var t = hwPlain(b.n || '').replace(/\s*\(.*$/, '').split(' · ')[0]; if (lab || t) heading(lab || t, lab && t !== lab ? t : null); }
+            chant(b.id, {noDrop: true}); n++; lab = '';
+          });
+        })(it.s.blocks || [], false);
+      }
+    });
+    if (!n) { heading('Lectiones', null); rubric('This Mass has no chanted reading on this site yet.'); }
+    creditsUnit();
+  }
+
   // ================================================================== CHOIR BOOK
   var TOC = [];
   function tocEntry(label, it) { var e = {label: label, it: it}; TOC.push(e); return e; }
@@ -289,7 +493,9 @@
     var gloriaPatri = function (id) { return /Gl[oó]ria Patri/.test(TX['c:' + id] || ''); };
     var ini = {in: 'init_g_dominic', al: 'init_a_angel'};
     aspergesUnits(false);
+    extrasBefore();
     seq.forEach(function (it) {
+      if (it.t === 'hwtext') { hwChoir(it.s); return; }
       if (it.t === 'chant') {
         var p = it.p, id = it.c.id;
         if (!id) { if (it.c.vtext) { heading(PART_LA[p] || p, ''); para(it.c.vtext, {cls: 'pr'}); if (it.c.vnote) rubric(it.c.vnote, {left: true}); } return; }
@@ -344,6 +550,7 @@
         chant(A.findKyriale('Ad Pax Domini'), {noDrop: true});
       }
     });
+    extrasAfter();
     creditsUnit();
   }
   // ================================================================== ORDO helpers (priest, congregation)
@@ -398,6 +605,7 @@
     };
     var sung = S.ordo !== 'low', skipHead = {};
     aspergesUnits(true);
+    extrasBefore();
     seq.forEach(function (it, n) {
       if (it.t === 'ordo') {
         if (it.k === 'canon') { canonPages(); curCols = 2; return; }
@@ -505,6 +713,7 @@
       if (it.t === 'pref') { preface(); return; }
     });
     curCols = 2;
+    extrasAfter();
     creditsUnit();
   }
   // the celebrant's intonation of the Gloria / Credo: the opening of the day's Ordinary (the Graduale O.P. chant chosen
@@ -553,15 +762,18 @@
     var dupOpen = h.open && laT.replace(/[^A-Za-z ]/g, '').toLowerCase().indexOf(h.open.replace(/[^A-Za-z ]/g, '').toLowerCase().trim()) === 0;
     var la = (h.open && !dupOpen ? h.open + ' ' : '') + laT, en = (h.openEn ? h.openEn + ' ' : '') + enT;
     if (!cong) {
-      heading(gos ? 'Evangelium' : (r.type === 'Lesson' ? 'Lectio' : 'Epistola'), shortRef(r.ref));
+      // (the Readings booklet has already headed the Gospel with its Dóminus vobíscum and title)
+      if (!(BOOK === 'read' && gos && S._gosHead)) heading(gos ? 'Evangelium' : (r.type === 'Lesson' ? 'Lectio' : 'Epistola'), shortRef(r.ref));
+      if (BOOK === 'read' && !gos) rubric(r.type === 'Lesson' || pro ? 'The lector sings:' : S.ordo === 'sung' ? 'The lector (or the priest) sings:' : 'The subdeacon sings:', {left: true});
       // the Gospel's greeting and title are in the Order of Mass just before
-      if (BOOK === 'priest' && S.ordo !== 'low' && window.OPMassTones && la) {
+      if ((BOOK === 'read' || (BOOK === 'priest' && S.ordo !== 'low')) && window.OPMassTones && la) {
+        var RS = BOOK === 'read' ? {} : {size: 14, glyph: 1 / 19};
         // the lesson, Epistle and Gospel tones (js/app.js toneReading: Proc. O.P. 1913 pp. 408-426)
         // a rubric printed inside the reading ("Hic genuflectitur:", M39 p. 37 n. 1) is not sung (v[2]: the text without it)
         var laSung = v[2] ? (h.open && !dupOpen ? h.open + ' ' : '') + v[2] : la;
         var tr = A.toneReading(J(laSung), {type: r.type, ref: r.ref, title: J(h.la || '')}, pro), tg = tr && tr[0], rg = tr && tr[1];
-        if (tg) gabcInline(tg, {size: 14, glyph: 1 / 19});
-        if (rg) gabcInline(rg, {size: 14, glyph: 1 / 19}); else para(la, {cls: 'pr', max: 360});
+        if (tg) gabcInline(tg, RS);
+        if (rg) gabcInline(rg, RS); else para(la, {cls: 'pr', max: 360});
       } else {
         if (!gos) para(h.la, {cls: 'pr i'});
         para(la, {cls: 'pr', max: 360});
@@ -643,7 +855,17 @@
       });
       return s;
     };
+    // the Asperges, in Latin and English (data/ordinary.js), then the day's processions
+    if (ORD && ORD.as && S.ordo !== 'low' && window.ORDINARY) {
+      var av = /^Vidi/.test(ordName(ORD.as)) ? ORDINARY.vidi : ORDINARY.as;
+      heading((av === ORDINARY.vidi ? 'Vidi aquam' : 'Asperges me') + ' · The Sprinkling with Holy Water', null);
+      posture('All stand');
+      rubric('Before the principal Mass on Sundays the priest sprinkles the altar, the ministers and the people with holy water, while the choir sings:');
+      pair(av.la, av.en);
+    }
+    extrasBefore();
     seq.forEach(function (it, n) {
+      if (it.t === 'hwtext') { hwCong(it.s); return; }
       if (it.t === 'ordo') {
         var k = it.k;
         if (k === 'foot') { heading('Prayers at the Foot of the Altar', null); art('init_last_supper', {size: 'small'}); posture('All kneel'); rubric('While the choir sings the Introit, the priest and ministers say the preparatory prayers at the foot of the altar. In the Dominican rite there is no Psalm 42; the confession is short.'); pairLines('foot'); return; }
@@ -717,6 +939,7 @@
       if (it.t === 'read') { reading(it.r, true); return; }
       if (it.t === 'pref') { preface(); return; }
     });
+    extrasAfter();
     creditsUnit();
   }
 
@@ -731,7 +954,12 @@
         el('div', {class: 'b-art sq cover'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/leaf_dominic.jpg', alt: ''})])]), band];
       var toc = el('div', {class: 'c-toc', id: 'toc'});
       kids.push(toc);
-      kids.push(el('div', {class: 'c-note', text: 'All chants from the Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950)'}));
+      kids.push(el('div', {class: 'c-note', text: 'All chants from the Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950)' + (Object.keys(PROC).length ? '; the processions from the Processionarium O.P. (Rome, 1913)' : '')}));
+    } else if (BOOK === 'read') {
+      kids = [el('div', {class: 'c-top', text: 'Lectiones'}), el('div', {class: 'c-sub', text: 'Epistola et Evangelium in cantu juxta ritum Sacri Ordinis Prædicatorum'}),
+        el('div', {class: 'b-art arch cover'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/st_paul_arch.jpg', alt: ''})])]), band,
+        el('div', {class: 'c-toc', id: 'toc'}),
+        el('div', {class: 'c-note', text: 'The tones of the Processionarium O.P. (Rome, 1913), pp. 404-426'})];
     } else if (BOOK === 'priest') {
       kids = [el('div', {class: 'c-top', text: 'Missale'}), el('div', {class: 'c-sub', text: 'Ordo et Proprium Missæ juxta ritum Sacri Ordinis Prædicatorum'}),
         el('div', {class: 'b-art sq cover'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/init_g_dominic.jpg', alt: ''})])]), band,
@@ -833,29 +1061,52 @@
   // ================================================================== build
   function build(api) {
     A = api; D = api.D; S = api.state();
+    // the Booklets tab: the builder (js/bbuilder.js) is drawn instead of a booklet
+    if (BUILDER) { if (window.OPBuilder) OPBuilder.start(api, {extras: extrasOf}); return; }
+    if (EMBED) document.body.classList.add('embed');
+    if (PAPER === 'letter') {
+      document.body.classList.add('paper-letter');
+      document.head.appendChild(el('style', {text: '@page{size:letter;margin:0}'}));
+    }
     if (!S.key) {   // the day's Mass is not on the site yet
       var r0 = document.getElementById('book'); if (r0) r0.innerHTML = '<p style="margin:3em auto;max-width:30em;text-align:center">Propers not available yet: this Mass is in the Missal, but its texts and chant are not on this site yet.</p>';
+      tell({ready: true, pages: 0, none: true});
       return;
     }
     // votive Masses and Commons have no date of their own: print them for today
     if (!S.date) { S.date = new Date(); S.date.setHours(12, 0, 0, 0); }
     if (!S.ordo) S.ordo = params.get('ordo') || 'solemn';
-    M = D.masses[S.key]; R = api.rubricsOf(S.key, S.date); ORD = api.ordinaryIds();
+    M = D.masses[S.key]; R = api.rubricsOf(S.key, S.date); ORD = Object.assign({}, api.ordinaryIds());
+    // the day's special rites kept in this booklet: those the builder ticked (x=<ids>), else those on by default
+    var XALL = extrasOf(api), XP = params.get('x');
+    XTR = XALL.filter(function (x) { return XP !== null ? XP.split(',').indexOf(x.id) >= 0 : x.on; });
+    if (!xOn('asp')) ORD.as = null;
     document.title = BOOK_NAME + ' — ' + feastEnglish() + ' ' + iso(S.date);
     document.body.classList.add('bk-' + BOOK);
     var root = document.getElementById('book');
     root.innerHTML = '';
+    var link = function (b) { var q = new URLSearchParams(location.search); q.set('b', b); q.delete('embed'); q.delete('print'); return '?' + q.toString() + location.hash; };
     var bar = el('div', {class: 'b-bar'}, [
       el('span', {class: 'b-bar-t', text: BOOK_NAME + ' · ' + feastEnglish() + ' · ' + dateLine(S.date)}),
       el('span', {class: 'b-bar-s', id: 'bStatus', text: 'Laying out the pages…'}),
-      el('a', {href: '?b=choir' + location.hash, text: 'Choir'}), el('a', {href: '?b=priest' + location.hash, text: 'Priest'}), el('a', {href: '?b=cong' + location.hash, text: 'Congregation'}),
+      el('a', {href: 'booklet.html' + location.hash, text: 'Builder'}),
+      el('a', {href: link('choir'), text: 'Choir'}), el('a', {href: link('priest'), text: 'Priest'}), el('a', {href: link('cong'), text: 'People'}), el('a', {href: link('read'), text: 'Readings'}),
       el('button', {type: 'button', id: 'bPrint', text: 'Print / Save as PDF'})]);
     document.body.insertBefore(bar, document.body.firstChild);
     document.getElementById('bPrint').addEventListener('click', function () { window.print(); });
     var seq = api.massSequence(M, S.parts);
     var fonts = ['16px "EB Garamond"', 'italic 16px "EB Garamond"', '500 16px "EB Garamond"', '600 16px "EB Garamond"', '16px Versiculum'];
-    Promise.all(fonts.map(function (f) { return document.fonts.load(f); })).then(function () { return preload(seq); }).then(function () {
-      if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else buildCong(seq);
+    Promise.all(fonts.map(function (f) { return document.fonts.load(f); })).then(loadProc).then(function () {
+      // leave out what was not chosen: the chants before Mass (Ash Wednesday's ashes; at Candlemas they are in the procession,
+      // pp. 66-72, unless it could not be read), and the rites of Holy Week left out
+      seq = seq.filter(function (it) {
+        if (it.t === 'chant' && it.p === 'pr') return S.key === 'S0202' ? xOn('proc-purificatio') && !PROC.purificatio : xOn('pr') || !XALL.some(function (x) { return x.id === 'pr'; });
+        if (it.t === 'hwtext') { var hx = XALL.filter(function (x) { return x.hw === it.n; })[0]; return !hx || xOn(hx.id); }
+        return true;
+      });
+      return preload(seq);
+    }).then(function () {
+      if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
       var area = el('div', {class: 'b-measure'}); document.body.appendChild(area);
       // chants are drawn in the measuring area, at their column's width
       var sect = BOOK === 'priest' ? 'two' : 'one';
@@ -871,22 +1122,37 @@
         var pages = paginate(root);
         area.remove();
         // footers and contents
-        var foot = (BOOK === 'choir' ? 'Choir Book · ' : BOOK === 'priest' ? 'Missale · ' : '') + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
+        var foot = ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '') + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
         pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, [foot, el('span', {class: 'dot', text: ' • '}), String(i + 2)])); });
         var toc = document.getElementById('toc');
         if (toc) {
           var rows = BOOK === 'choir' ? TOC : [];
-          if (BOOK === 'priest') units.forEach(function (u) { if (u.n.classList && u.n.classList.contains('b-head')) rows.push({label: u.n.querySelector('.b-title').textContent, it: u}); });
+          if (BOOK === 'priest' || BOOK === 'read') units.forEach(function (u) { if (u.n.classList && u.n.classList.contains('b-head')) rows.push({label: u.n.querySelector('.b-title').textContent, it: u}); });
           rows.forEach(function (r) {
             var pg = r.it && r.it.page ? r.it.page + 1 : '';
             toc.appendChild(el('div', {class: 'toc-row'}, [el('span', {class: 'toc-l'}, [].concat(r.label)), el('span', {class: 'toc-p', text: String(pg)})]));
           });
-          if (BOOK === 'priest' && rows.length > 22) toc.classList.add('two');
+          if ((BOOK === 'priest' || BOOK === 'read') && rows.length > 22) toc.classList.add('two');
         }
         document.getElementById('bStatus').textContent = (pages.length + 1) + ' pages · ready to print';
         document.body.classList.add('b-ready');
+        if (EMBED) { fit(); window.addEventListener('resize', fit); }
+        tell({ready: true, pages: pages.length + 1});
+        if (AUTOPRINT) setTimeout(function () { window.print(); }, 400);
       });
-    }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; if (window.console) console.error(e); });
+    }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; tell({error: e.message}); if (window.console) console.error(e); });
   }
-  window.OPBook = {build: build, units: function () { return units; }};
+  // the builder's preview: the pages scaled to the frame's width (not when printed: booklet.css), and the builder told
+  function fit() {
+    var root = document.getElementById('book'); if (!root) return;
+    var w = document.documentElement.clientWidth, s = Math.min(1, (w - 12) / G.pageW);
+    root.style.zoom = s > 0 ? s : 1;
+    tell({h: document.documentElement.scrollHeight});
+  }
+  function tell(o) {
+    if (!EMBED || window.parent === window) return;
+    o.bk = BOOK; o.h = o.h || document.documentElement.scrollHeight;
+    try { window.parent.postMessage(Object.assign({opBooklet: true}, o), location.origin); } catch (e) {}
+  }
+  window.OPBook = {build: build, extras: extrasOf, units: function () { return units; }};
 })();

@@ -459,12 +459,25 @@ A['communion'] = [
   r('He gathers any particles on the corporal into the chalice with the paten, and consumes them.', None, 'modus-xiii-3'),
   r('Communion of the faithful.'),
   X(CM, 'Ecce Agnus'), X(CM, 'Dómine, non sum'), X(CM, 'Corpus Dómini nostri'),
-  r('The server pours wine for the first ablution and wine and water for the second, moves the Missal, and puts out the elevation candle.', 'l', 'varia-vi-8'),
-  r('The subdeacon pours the ablutions; the deacon moves the Missal and folds the corporal; the acolytes put out the elevation candles.', MC, 'ministri-xviii-1'),
-  r('He takes the first ablution, of wine, saying nothing; at the second, of wine and water poured over his fingers, he says:', None, 'modus-xiv-1'),
+  r('The server pours wine for the first ablution and wine and water for the second, moves the Missal, and puts out the elevation candle.', 'l', 'varia-vi-8', '!xmas12'),
+  r('The subdeacon pours the ablutions; the deacon moves the Missal and folds the corporal; the acolytes put out the elevation candles.', MC, 'ministri-xviii-1', '!xmas12'),
+  r('If the priest has said the first two Masses of Christmas, in place of the first ablution he receives in the chalice the ablutions of the fingers kept in the small vessel, then the second over his fingers (Missal p. 20). Otherwise:', None, 'defectus-ix-4', 'xmas3'),
+  r('He takes the first ablution, of wine, saying nothing; at the second, of wine and water poured over his fingers, he says:', None, 'modus-xiv-1', '!xmas12'),
+  # Christmas, the priest saying the three Masses: De defectibus IX.4 (p. 24) "Si plures Missas in una die celebret, ut in
+  # Nativitate Domini: in unaquaque Missa abluat digitos super aliquod vas decens, et in ultima tantum percipiat digitorum
+  # ablutionem"; the 1st Mass, pp. 19-20: "Sacerdos tres Missas celebraturus in hac die, in prima Missa Christi Sanguinem ...
+  # totum sumat ... diligenter colligat fragmenta ... postea calicem patena cooperiat, et procedens ad cornu Epistolae, primam
+  # ablutionem super digitos recipiat in vasculo decente ibidem a Sacrista praeparato, dicens: Quod ore sumpsimus, etc. Et
+  # purificatorio detersis digitis, mox discoopertum calicem sinistra manu accipiens, infundat in eo vinum et aquam pro
+  # secunda Missa, deponatque supra corporale, et sine ulla detersione hostiam patenae superponens, palla veloque tegat, et inde
+  # procedens ad librum, Missam prosequatur more solito. Eodem prorsus modo faciat in secunda Missa pro tertia: in qua, loco
+  # primae ablutionis, recipiat in calice ex vasculo depositas priores digitorum ablutiones, et postea secundam super digitos"
+  r('The priest saying the three Masses of Christmas: having received the Blood, he covers the chalice with the paten, goes to the Epistle corner, and receives the ablution over his fingers in a small vessel the sacristan has prepared there, saying:', None, 'defectus-ix-4', 'xmas12'),
+
   X(CM, 'Quod ore'),
-  r('He wipes his fingers and the chalice and covers it; then he goes to the Missal at the Epistle corner and reads the Communion.', LS, ['modus-xiv-1', 'modus-xiv-2']),
-  r('The subdeacon purifies and covers the chalice; the priest goes to the Missal and reads the Communion.', MC, 'ministri-xviii-1'),
+  r('He wipes his fingers with the purificator, takes the uncovered chalice in his left hand, pours into it wine and water for the next Mass, and sets it on the corporal; without wiping it he lays the host on the paten, covers it with the pall and veil, and goes to the book to continue the Mass as usual (Missal pp. 19-20).', None, 'defectus-ix-4', 'xmas12'),
+  r('He wipes his fingers and the chalice and covers it; then he goes to the Missal at the Epistle corner and reads the Communion.', LS, ['modus-xiv-1', 'modus-xiv-2'], '!xmas12'),
+  r('The subdeacon purifies and covers the chalice; the priest goes to the Missal and reads the Communion.', MC, 'ministri-xviii-1', '!xmas12'),
   gx('leaves the middle for the Communion')]
 A['post'] = [r('Turning to the people as before:', None, 'modus-xiv-2', '!sac'),
   r('The Sacrament is in the tabernacle: he turns as at the Collect, by his right, without turning his back to it:', None, 'varia-ii-9', 'tab'),
@@ -548,7 +561,8 @@ out = ['''/* Ordo Missæ secundum ritum Ordinis Prædicatorum (Missale O.P. 1939
    if limits a line to a circumstance: chosen on the Mass page, tab (the Sacrament in the tabernacle on this altar), exp (exposed),
    sac (either), pope, bp (a Cardinal Legate, Patriarch, Archbishop or Bishop in his jurisdiction), prel (either), mo (the Master
    of the Order), one (one acolyte), full (acolytes and thurifer); or of the day, req (a Mass for the Dead), flect (Flectamus genua),
-   sp (a Prayer over the people), onepr (one Postcommunion only, no Prayer over the people), nogp (no Gloria Patri at the Introit:
+   sp (a Prayer over the people), onepr (one Postcommunion only, no Prayer over the people), xmas12 / xmas3 (the 1st or 2nd / the 3rd Mass of
+   Christmas, the priest saying the three), nogp (no Gloria Patri at the Introit:
    a Requiem, Passiontide de Tempore), adjuva (the Tract Domine non secundum), veni (the Alleluia Veni Sancte Spiritus), nogl (no Gloria),
    sun (Sunday), dup (a Double or higher), td (Totum Duplex), sd (Sunday or Double), thur (a day with incense: Sundays, Simple feasts
    and above, the weekday votive Masses of the Order), sol (the greatest feasts), chgl / chky / chin (the subdeacon brings the

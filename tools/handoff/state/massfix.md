@@ -58,3 +58,21 @@ test60, apply_fixes --dry, mass_sweep, year_check). No push.
   Also: weekly votives dropped when the Anniversary is the one conventual Mass (V.1); votivePA Mass prayers by votive rite.
 - Coordinator added (09:10) section 4 (1960): R.122 rose Sunday only; massSequence votive-4 !isRequiem; R.428-429 Pent
   Vigil prophecies (check M65); preface60 Epiphany/Ascension f=39/Trinity; then section 3 Christmas I-II ablution (last).
+- 3 Dec ~10:10 DONE (node --check OK), to be Chrome-tested:
+  * 1960: rose Sunday only (R. 122); massSequence votive-4 not for Requiems (R. 363/430); preface60 Epi md 106, Asc f 39,
+    Pent1/C39trin Trinity (R. 447, 451, 455 a); Vigil of Pentecost short form (M65 pp. 185-186 read on the scan, pdf
+    125-126: Introit Cum sanctificatus, no prophecies) in 1960 always and in 1939 at Low (M39 p. 160 "In Missis privatis
+    hujus Vigiliae, omissis Prophetiis"; Ordo 1944 27 May): app.js pentVigilShort() (Introit = C76s's 5545, Epistle,
+    Alleluia, last Tract).
+  * St Pius X 1939: tools/m39/k_build.py ADD row 0903 "S. Pii X Papæ et Conf.", Totum Duplex II classis, S0903 (M33
+    supplement pdf 575-576 read); k_build now also reproduces 0113 null (FIX); rebuilt data/kalendar39.js: diff = 0903 only.
+  * C44cor Introit T. P. Alleluia: G28 "Modi Communes cantandi Alleluia, Tempore Paschali, post Officium Missae" (djvu 10
+    left), mode III, read note by note = G50's formula (GregoBase 5822/5925/7034/5033); appended in gabc/op-g28-c44cor-in.gabc
+    (gregorio OK); English "(P.T. Alleluia, alleluia.)" in tools/g28/wire_masses.py (rerun); note via MF.json.
+  * MF.json: C114t moved last in the votive list (chained entry) so C2/C3 index adds stay valid; apply_fixes --dry 0 conflicts.
+- 3 Dec ~10:35: Chrome r4 OK (Pius X 1939 S0903 TD II cl., Kyrie I, no Credo; C44cor T.P. Alleluia in Paschaltide only;
+  Pasc6s 1939 Low short / conv prophecies; 1960 prefaces Epi/Asc/Trinity; Adv3 weekday 1960 violet; C114o 1960 Tract+Dies
+  irae). Fixed: votive form not treated as its feast's I class (c1) -> St Thomas votive gets the season's prayer.
+  Section 3 IX.4: Christmas ablutions (ordo_directions.py xmas12/xmas3, holds()). All Souls left (audit Q7).
+  apply_fixes --dry conflicts (9 at ~10:15) were C2.json/C3.json "add" entries at sections[4].items[15..23], shifted by my
+  C114t insertion; fixed by a chained MF.json entry moving C114t to the end: 0 conflicts.

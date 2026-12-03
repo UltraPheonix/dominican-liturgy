@@ -1,7 +1,29 @@
-# Caeremoniale O.P. 1869, Pars IV, Caput I, Art. II, §§. III-IV: Palm Sunday and Monday to Wednesday of Holy Week, pp. 411-416 (pdf 427-432).
-# Only §§ III-IV of the Article are on the page (Holy Week). Format: see tools/rubrics/caer.py.
+# Caeremoniale O.P. 1869, Pars IV, Caput I, Art. II, §. II (nn. 1399-1403 only, Passion Sunday, p. 410 = pdf 426) and §§. III-IV: Palm Sunday and Monday to Wednesday of Holy Week, pp. 411-416 (pdf 427-432).
+# Only these parts of the Article are on the page. Format: see tools/rubrics/caer.py.
 
-## p4-c1-a2 | Articulus II. A Feria IV. Cinerum usque ad Feriam V. in Cœna Domini | Article II. From Ash Wednesday to Maundy Thursday (§§. III-IV, Holy Week)
+## p4-c1-a2 | Articulus II. A Feria IV. Cinerum usque ad Feriam V. in Cœna Domini | Article II. From Ash Wednesday to Maundy Thursday (Passion Sunday and Holy Week)
+
+### p4-c1-a2-s2 | §. II. A Dominica I. in Quadragesima usque ad Dominicam in Ramis Palmarum | §. II. From the First Sunday of Lent to Palm Sunday (nn. 1399-1403 only: Passion Sunday and its week)
+
+[1399 | 410]
+1399. Dominica in Passione. Ad Matutinum Invitatorium Hodie, etc. intermittitur in Psalmo Venite, et eo dicto sequitur: Sicut in exacerbatione... In fine ejusdem Psalmi Gloria Patri non dicitur, sed post ultimum Versum Invitatorium bis ex integro repetatur (Ibid.)
+1399. Passion Sunday. At Matins the Invitatory Hodie, etc. is interrupted in the psalm Venite, and when it has been said there follows: Sicut in exacerbatione... At the end of that psalm the Gloria Patri is not said, but after the last verse the Invitatory is repeated twice in full. (Ibid.)
+
+[1400 | 410]
+1400. « Ad Primam non dicitur ℟. Jesu Christe, nisi in Festis Sanctorum; sed usque ad Cœnam Domini exclusive, cum de Tempore agitur, post Capitulum immediate subjungatur Exurge, etc.
+1400. « At Prime the ℟. Jesu Christe is not said, except on feasts of saints; but until Maundy Thursday exclusive, when the Office is of the season, Exurge, etc. is added immediately after the chapter.
+
+[1401 | 410]
+1401. « Capitulum Tu autem, etc. ad Vesperas, Laudes et Tertiam, et alterum ad Sextam, et tertium ad Nonam, Hymni et Versiculi ad Vesperas, Matutinum et Laudes, Responsoria Horarum hujus diei dicuntur usque ad Cœnam Domini exclusive, cum de Tempore agitur. (Brev.)
+1401. « The chapter Tu autem, etc. at Vespers, Lauds and Terce, the second at Sext and the third at None, the hymns and versicles at Vespers, Matins and Lauds, and the responsories of the Hours of this day are said until Maundy Thursday exclusive, when the Office is of the season. (Breviary.) (The book opens the quotation at n. 1400 and does not print its closing ».)
+
+[1402 | 410]
+1402. Ad Missam. « Dominica in Passione et in Ramis, in Antiphona Asperges me ad aspersionem Aquæ benedictæ, loco Gloria Patri dicitur Versus Et secundum (Miss. loc. pr.) Item in Introitu Missæ, omisso Gloria Patri, post Versum immediate repetitur Introitus usque ad Versum exclusive. Quod observandum est in omnibus Missis usque ad Pascha, nisi in Missis Sanctorum. » (Miss.)
+1402. At the Mass. « On Passion Sunday and Palm Sunday, in the antiphon Asperges me at the sprinkling of holy water, the verse Et secundum is said in place of the Gloria Patri (Missal, in its proper place). Likewise in the Introit of the Mass the Gloria Patri is left out, and after the verse the Introit is repeated at once, up to the verse exclusive. This is to be kept in all Masses until Easter, except in Masses of the saints. » (Missal.)
+
+[1403 | 410]
+1403. Fer. II. post Dominicam in Passione. Invitatorium hujus diei Adoremus Dominum deinceps quotidie dicitur usque ad Cœnam Domini Ferialibus diebus, omisso Gloria Patri, prout supra. 1399.
+1403. Monday after Passion Sunday. The Invitatory of this day, Adoremus Dominum, is said from then on every day until Maundy Thursday on ferial days, the Gloria Patri being left out, as above, n. 1399.
 
 ### p4-c1-a2-s3 | §. III. Dominica in Ramis Palmarum | §. III. Palm Sunday
 

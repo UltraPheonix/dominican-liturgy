@@ -10,7 +10,16 @@ FIX={('0217','Reginaldi'):None,('0317','Patricii'):None,('0423','Georgii'):None,
 import os
 if os.path.exists('tools/m39/new/kfix.json'):   # feasts added from the Missal by tools/m39/new/add_masses.py
     FIX.update({tuple(k.split('|',1)):v for k,v in json.load(open('tools/m39/new/kfix.json')).items()})
+# S0113 (13 Jan "Commemoratio Baptismatis", not in the 1939 Missal) was dropped from the site (RULINGS 27 Nov 23:00): the octave
+# day of the Epiphany keeps the Mass of the Epiphany through the engine, not S0113
+FIX[('0113','Octava Epiphan')]=None
 SUPERSEDED={('0126','Margaritæ de Hungaria')}   # replaced by the 1943 supplement (S. Margarita, 19 Jan)
+# feasts added by Joseph's rulings (RULINGS.md), as [MMDD, title, rank, note, key]:
+# St Pius X (Joseph, 3 Dec 2026, 07:07): "St Pius X in the 1939 calendar: the PROPER Mass (1933 Missal supplement), with the rank
+# of St Pius V" (0505 "S. Pii V Papae et Conf. O. P.", Totum Duplex II classis). Title and Mass from the supplement leaf of the
+# Missale O.P. (M33.pdf pdf 575-576): "Die 3 septembris. S. PII X PAPAE ET CONF." (Officium Extuli electum; S0903 on the site)
+ADD=[['0903','S. Pii X Papæ et Conf.','Totum Duplex II classis','added by Joseph\'s ruling of 3 Dec 2026 (rank of St Pius V); Mass of the Missal supplement (M33, pdf 575-576)','S0903']]
+rows=[r for r in rows]+[[a,b,c,d,e] for a,b,c,d,e in ADD]   # (an added feast follows the day's printed entries)
 K={};miss=[]
 for d,t,r,note,key in rows:
     if any(d==a and b in t for a,b in SUPERSEDED): continue

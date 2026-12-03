@@ -1,13 +1,13 @@
-# 1939 calendar vs site Masses (tools/m39/k_build.py, 390 entries)
+# 1939 calendar vs site Masses (tools/m39/k_build.py, 391 entries)
 
 ## Feasts of the 1939 calendar with no site Mass (0)
 These need their Mass from the Missale O.P. 1939 (own Mass or Common + proper orations).
 
 
-## Site Masses with a date that are not in the 1939 calendar (29)
+## Site Masses with a date that are not in the 1939 calendar (28)
 
 - S0110b 10 Ian. — B. Annæ de Angelis Monteagudo O.P. V. (1985*)
-- S0113 13 Ian. — Commemoratio Baptismatis D. N. Iesu Christi
+- S0113 13 Ian. — In Octava Epiphaniæ
 - S0401b 1 Apr. — B. Iosephi Girotti O.P. M. (2014)
 - S0501 1 Maii — S. IOSEPHI OPIFICIS, SPONSI B. MARIÆ VIRG.
 - S0508b 8 Maii — B. Petri Claverie et Sociorum, Mm. (2018)
@@ -22,10 +22,9 @@ These need their Mass from the Missale O.P. 1939 (own Mass or Common + proper or
 - S0812b 12 Aug. — B. Ioannis Georgii Thomæ Rehm et Soc. O.P. Mm. (1995)
 - S0813b 13 Aug. — S. Alexandri Longo O.P. et Soc., Mm. (2013)
 - S0902b 2 Sept. — B. Ingrid a Skanninge O.P. Vid. (post 1983)
-- S0903 3 Sept. — S. Pii X, P. C.
 - S0906b 6 Sept. — B. Michælis Czartorysky O.P. et Soc., Martyrum in Polonia. (1999)
 - S0907b 7 Sept. — B. Mariæ Ioannis-Joseph Lataste O.P. C. (2012)
-- S1003 3 Oct. — S. Teresiæ a Iesu Infante, V. D.
+- S1003 3 Oct. — S. Teresiæ a Iesu Infante, V.
 - S1006b 6 Oct. — B. Bartoli Longo O.P. C. (1980)
 - S1007 7 Oct. — B. MARIÆ VIRG. A ROSARIO
 - S1014b 14 Oct. — B. Mariæ Poussepin O.P. V. (1994)

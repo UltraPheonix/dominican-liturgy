@@ -72,6 +72,8 @@ l low).
 - **F03** · Gloria Patri of the Asperges · "Gloria Patri … aut in Antiphonis ad aspersionem Aquae benedictae et ad Introitum
   Missae, post expletum Versum reverenter inclinent … usque ad genua versi ad invicem" · Caer. n. 758, p. 215; n. 687 p. 196 ·
   At the Gloria Patri they bow to the knees, facing one another. · both · smc
+  Passiontide (if nogp): "Dominica in Passione et in Ramis, in Antiphona Asperges me … loco Gloria Patri dicitur Versus Et
+  secundum" · Caer. n. 1402, p. 410 · No Gloria Patri, so no bow: drawn as its own line (F03, if nogp). · both · smc
 - **F04** · Ostende … Exaudi nos · "Fratribus interim stantibus versis vultibus ad Altare, et ad praedicta simul
   respondentibus" · Caer. n. 687, p. 197 · They stand turned to the altar and answer together. · both · smc
 
@@ -84,6 +86,9 @@ l low).
   inchoaverunt cantatur, ceteris Fratribus inclinantibus usque ad genua (illi vero post cantatum Gloria Patri inclinent)" ·
   Caer. n. 689, p. 197 · The whole choir sings the Introit; at the Gloria Patri, sung by those who intoned, the others bow to
   the knees (the intoners bow after it). · both · smc
+  Passiontide and Requiems (if nogp): "Item in Introitu Missæ, omisso Gloria Patri, post Versum immediate repetitur Introitus
+  usque ad Versum exclusive. Quod observandum est in omnibus Missis usque ad Pascha, nisi in Missis Sanctorum" · Caer.
+  n. 1402, p. 410 · Drawn as its own line (F06, if nogp): no Gloria Patri, no bow. · both · smc
 - **F07** · the posture for the chants · "Dum autem Officium et omnia praedicta cantantur, stet Chorus contra Chorum, nisi
   aliqui ad librum stare voluerint, et similiter dum cantantur Sequentia, Offertorium et Communio" · Caer. n. 691,
   pp. 197-198 · While the Introit, Kyrie, Gloria, Sanctus and Agnus Dei are sung the choir stands, side facing side. · both · smc
@@ -254,6 +259,24 @@ l low).
   blessing. · both · smc (l: kneeling)
 - **F47** · last Gospel · "ad verba Evangelii S. Joannis: Et Verbum caro factum est" · Caer. n. 776, p. 221 (Const.); n. 741
   (uncovered whenever the Gospel is read) · They genuflect at Et Verbum caro factum est. · both · smcl
+
+### Certain days of Paschaltide (Caer. Pars IV c. 1 a. 6, tools/caer/text/p4c1a6.txt; x 'key:<Mass keys>', js/app.js friarsX)
+- **F48** Pent0 · Alleluia · "Post primum Versum Alleluia, quatuor Fratres incipiant secundum Alleluia, Choro neuma prosequente.
+  Deinde iidem quatuor Fratres flectendo genua incipiant Versum Veni sancte Spiritus. Chorus similiter genua flectens usque ad
+  Reple post inchoationem residuum prosequatur" · Caer. n. 1584, p. 464 · both · smc
+- **F49** Pent0s (Ember Saturday of Pentecost) · "Quatuor priora Alleluia a toto Choro cantentur, nec iteretur Alleluia post
+  Versum. Alleluia autem ℣. Benedictus es a duobus cantetur et sequens similiter" · Caer. n. 1589, p. 465 · both · smc
+- **F50** Pasc6s (Vigil of Pentecost) · "Lectiones autem in eadem Missa legantur eo modo, loco et ordine qui in Vigilia Paschæ
+  notatus est … Finita quinta Oratione dicantur Litaniæ sicut in Sabbato Sancto" · Caer. n. 1579, pp. 462-463, with nn. 1529,
+  1532 (FH14, FH15) · 1939 · smc
+- **F51** Litaniis (Rogation Mass) · "Cantor autem incipiat Antiph. Exurge … Postea duo Fratres in Superpelliceis cantent Litanias
+  eo modo quo in Vigilia Paschæ notatum est … Interim (ubi Processio non fit) Sacerdos et Ministri sedeant in Presbyterio …
+  Et cum dictum fuerit a Choro Peccatores, Sacerdos cum Ministris revertatur in Sacristiam et Casulam assumat" · Caer.
+  nn. 1566-1567, pp. 458-459; n. 1532 · both · smc
+- Not drawn (not at the Mass): the Easter-morning procession of the Sacrament (n. 1547), the Vespers procession of Easter
+  week (nn. 1551-1554), Terce of Pentecost after Mass with the community kneeling at Veni Creator (n. 1585), the Corpus
+  Christi processions (nn. 1593, 1595). n. 1544 (no ferial prostrations in Paschaltide, only as n. 789) is already in
+  friarsProstr (C in Paschaltide).
 
 ## Holy Week, 1939 (holyweek.html; data/friars.js FH.., key hw = the Mass keys; js/app.js friarsHw)
 Source: Caer. Pars IV c. 1 a. 2 §§ 3-4, a. 3, a. 4, a. 5 (tools/caer/text/p4c1a2.txt ... p4c1a5.txt) and n. 790. Each line goes

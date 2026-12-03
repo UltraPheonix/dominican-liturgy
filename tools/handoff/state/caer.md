@@ -30,6 +30,7 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - Pars IV c.1 a.3 Maundy Thursday, whole: nn. 1426-1478, pp. 416-431 (pdf 432-447). [batch 12, helper 3; file p4c1a3.txt]
 - Pars IV c.1 a.5 Holy Saturday, whole: nn. 1519-1539, pp. 443-450 (pdf 459-466). [batch 13, helper 3; file p4c1a5.txt]
 - Pars III c.1 a.2 §5 Servers of private Masses: nn. 932-945, pp. 273-277 (pdf 289-293). [batch 10; file p3c1a2s5.txt]
+- Pars IV c.1 a.2 §2 (part) Passion Sunday and its week: nn. 1399-1403, p. 410 (pdf 426). [batch 14, helper 4; in p4c1a2.txt, section p4-c1-a2-s2]
 - js/app.js (coordinator's request, 3 Dec): friarsLines keeps the citation apart (ln.cite); rubLine draws it with citeNodes(), each
   Caer. number linked to rubrics.html#caer-<n> (class caer-ln). node --check OK; tested Quad3w conv fr=1: 37 links, no errors.
 
@@ -51,7 +52,9 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   "(qui Sacerdotes fuerint. Ord." (no closing parenthesis); n. 1475 "Subdiaconus vero. et" (stray point); n. 1523 "(induti Dalmaticis" (no closing parenthesis);
   n. 1534 "Dominus vobicum" (said in the English); n. 1538 has a closing » but no opening «.
 - n. 1281 "notatsi" (= notatis). n. 808 "apreat" (= appareat). n. 816 "Statera sacro"; n. 816 note "vel ac ipso receditur" (= ab); n. 828 note "proplitibus".
+- nn. 1400-1401: the quotation opened at 1400 has no closing » (said in the English of 1401).
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
+- n. 1403 "diebus": the b is broken and reads like "diehus"; kept as diebus.
 - n. 1533b: "(V. n.° 619.)" (could be 649; 619 fits the bells article and n. 617 at n. 1440).
 - n. 737 note 2: S.R.C. "12. Nov. 1831" (confirmed by the same decree printed clearly at n. 816 note, p. 232).
 - n. 763 note 1: "anno Domini 1538" (could be 1338; 1538 fits Fr John of Palencia).
@@ -92,3 +95,14 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   ids; no console errors.
 - ALL FOUR TASKS DONE (acolytes/subdeacon/deacon; private Mass; servers; Holy Week Palm Sunday to Holy Saturday).
   Not done (outside the brief): Passion Sunday nn. 1399-1403; Easter (a. 6, n. 1540 ff.).
+
+## Helper 4 log (3 Dec, from ~08:00)
+- Brief: Passion Sunday 1399-1403; Easter a.6 (from n. 1540) to the end of the Article; then the remaining Mass-related
+  chapters in toc order.
+- MISSING LEAF FOUND: pp. 460-461 are not in caer1869.pdf (p. 459 = pdf 475, p. 462 = pdf 476). Another copy of the same
+  edition (Dominikańska Biblioteka Cyfrowa, https://bc.dominikanie.pl/Content/349/caeremoniale_juxta_ritum_1869_jandel.djvu,
+  indirect djvu, 360 two-page spreads; djvu page 239 = pp. 452-453, page 243 = pp. 460-461) was used for those two pages:
+  /tmp/caerdl (download), page crops /tmp/caer/pg/d460.png, d461.png, OCR /tmp/caer/full/d460.txt, d461.txt.
+  /tmp/caerw/draft2.py FIRST LAST takes PRINTED pages (maps 460-461 to d460/d461, 464+ to pdf+14).
+- Batch 14 done: nn. 1399-1403 in p4c1a2.txt (new section p4-c1-a2-s2). friars.js: F03 and F06 now have an 'if: nogp'
+  variant (n. 1402: no Gloria Patri in Passiontide, so no bow); rubrics.md updated; node --check OK.
