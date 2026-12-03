@@ -10,7 +10,9 @@ WT=/tmp/pushwt
 git fetch -q origin
 git worktree remove --force $WT 2>/dev/null || true; rm -rf $WT; git worktree prune
 git worktree add -q --detach $WT origin/main
-for f in "$@"; do mkdir -p "$WT/$(dirname "$f")"; cp -p "$R/$f" "$WT/$f"; done
+# a path missing from the working tree is removed from the repo (git rm); the others are copied in
+ADD=()
+for f in "$@"; do if [ -e "$R/$f" ]; then mkdir -p "$WT/$(dirname "$f")"; cp -p "$R/$f" "$WT/$f"; ADD+=("$f"); else git -C $WT rm -q -r --ignore-unmatch -- "$f"; fi; done
 cp "$R/tools/check/mass_sweep.py" $WT/tools/check/mass_sweep.py
 cd $WT
 ( python3 -m http.server 8769 >/dev/null 2>&1 & echo $! > /tmp/pushwt.pid ); sleep 1
@@ -18,7 +20,7 @@ r=$(PORT=8769 timeout 1500 python3 tools/check/mass_sweep.py 2>&1 | tail -1)
 kill $(cat /tmp/pushwt.pid) 2>/dev/null || true
 echo "sweep: $r"
 case "$r" in *"flagged 0"*) ;; *) echo "SWEEP FAILED - not pushed"; exit 1;; esac
-git add -A -- "$@" tools/check/mass_sweep.py
+git add -A -- "${ADD[@]}" tools/check/mass_sweep.py
 for i in 1 2 3 4 5; do
   v=$(git show origin/main:sw.js | grep -o "propria-v[0-9]*" | head -1 | tr -dc 0-9); n=$((v+1))
   sed -i "s/propria-v[0-9]*/propria-v$n/" sw.js; git add sw.js

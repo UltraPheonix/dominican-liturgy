@@ -4,3 +4,8 @@ __pycache__/
 *.pyc
 .DS_Store
 tools/orat39/proof/
+# test output and scratch (keep them local)
+tools/check/out/booklets/
+tools/check/out/*.png
+**/scratch/*.png
+*.log
