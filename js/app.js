@@ -3131,7 +3131,39 @@
     return wrap;
   }
   function hwBlocks(blocks, into) {
-    blocks.forEach(function (b) { hwBlock1(b, into); if (friarsOn()) friarsHw(b, into); });
+    blocks.forEach(function (b, i) {
+      var en = b.t === 'G' && readEn() && hwReadEn(b, blocks[i - 1], blocks[i + 1]);
+      if (en) into.appendChild(en); else hwBlock1(b, into);
+      if (friarsOn()) friarsHw(b, into);
+    });
+  }
+  // a Holy Week lesson, Epistle or Gospel sung in English (BETA): the same tone as its Latin (data/passion_en.js HW_READ_TONE),
+  // on the English of the title before it and of the text after it
+  function hwReadEn(b, prev, next) {
+    if (!readEn()) return null;
+    var tone = window.HW_READ_TONE && HW_READ_TONE[b.id];
+    if (!window.HW_READ_TONE || !window.OPEnglish || !window.OPMassTones || !window.OPMassTones.readingProcEn) { enLoad().then(function () { var y = window.scrollY; drawMass(); window.scrollTo(0, y); }); return null; }
+    if (!tone || !next || next.t !== 'T' || !/^\^/.test(next.la || '') || !next.en) return null;
+    var T = window.OPMassTones, cl = function (t) { return String(t || '').replace(/\{[^}]*\}/g, ' ').replace(/[\^*]/g, '').replace(/\s+/g, ' ').trim(); };
+    var title = prev && prev.t === 'T' && /^\{(L|✠)/.test(prev.la || '') && tone !== 'Evangelium' ? cl(prev.en) : '';
+    var body = cl(next.en), g = null;
+    try {
+      if (tone === 'Lectio') g = T.lessonProcEn(body, {title: title});
+      else if (tone === 'Epistola') g = title ? T.epistleTitleProcEn(title).replace(/ \(::\)$/, ' (:) ') + T.readingProcEn(body, false).replace(/^\(f3\) /, '') : T.readingProcEn(body, false);
+      else g = T.readingProcEn(body, true);
+    } catch (e) { console.warn('English tone', e); return null; }
+    var w = el('div', {class: 'hw-en-read'});   // not .hw-chant: that is drawn from a file (hwWatch)
+    // drawn when it comes into view: a Holy Week section may still be hidden (its tab), and a hidden score has no width
+    var cb = el('div', {class: 'chant tone'}), drawn = false, tries = 0, draw = function () {
+      if (drawn || !cb.isConnected) return;
+      if (!cb.offsetWidth) { if (tries++ < 40) setTimeout(draw, 500); return; }   // its section is still opening: try again
+      drawn = true; renderInto(cb, g, {}, null, {noDrop: true});
+    };
+    w.appendChild(cb);
+    if ('IntersectionObserver' in window) { var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { draw(); if (drawn) io.disconnect(); } }); }, {rootMargin: '600px 0px'}); setTimeout(function () { io.observe(cb); }, 0); }
+    else setTimeout(draw, 0);
+    w.appendChild(enNote('English adaptation of the Dominican reading tone, beta, for practice: the rite sings it in Latin.'));
+    return w;
   }
   // "For friars" in the 1939 Holy Week (HW_TEXT): the lines of data/friars.js with hw (the Mass keys) go after the block whose
   // Latin matches at.re (the Caeremoniale O.P. 1869 on the Passion, Good Friday: tools/caer/text/p4c1a2.txt, p4c1a4.txt)
@@ -3155,8 +3187,7 @@
         if (pen && readEn() && window.PASSION_EN && PASSION_EN[pen]) {
           // the Passion sung in English (BETA): tools/passion/en_import.py, data/passion_en.js
           var P = PASSION_EN[pen], ib = el('div', {class: 'hw-fold-body hw-pass-en'});
-          ib.appendChild(el('div', {class: 'hw-en-bar hide-print'}, [enSeg('Sing the Passion in')]));
-          ib.appendChild(el('p', {class: 'en-beta hide-print', text: 'The Passion sung in English, beta, for practice: the rite sings it in Latin. Setting: ' + P.src + '.'}));
+          ib.appendChild(enNote('The Passion sung in English, beta, for practice: the rite sings it in Latin. Setting: ' + P.src + '.'));
           P.blocks.forEach(function (x) {
             if (x.t === 'G') { var ch = hwChant({t: 'G', id: x.id}); if (ch) { ch.classList.add('hw-pp-chant'); ib.appendChild(ch); } }
             else ib.appendChild(el('p', {class: 'hw-en-rub'}, [el('span', {class: 'r-rub', text: x.en})]));
@@ -3165,7 +3196,6 @@
           return;
         }
         if (pen && readEn() && !window.PASSION_EN) enLoad().then(function () { var y = window.scrollY; drawMass(); window.scrollTo(0, y); });
-        if (pen) inner.insertBefore(el('div', {class: 'hw-en-bar hide-print'}, [enSeg('Sing the Passion in')]), inner.firstChild);
         if (b.blocks.some(function (x) { return x.pp; })) {
           var laBtn = el('button', {type: 'button', class: 'hw-la-btn hide-print', text: 'Show the Latin text of the Missal'});
           laBtn.addEventListener('click', function () {
@@ -3362,10 +3392,13 @@
   function readEn() { try { return localStorage.getItem('readEn') === '1'; } catch (e) { return false; } }
   var enLoading = null;
   function enLoad() {
-    if (window.OPEnglish && window.EN_STRESS) return Promise.resolve();
+    if (window.OPEnglish && window.EN_STRESS && window.OPMassTones && window.PASSION_EN) return Promise.resolve();
     if (enLoading) return enLoading;
     var add = function (src) { return new Promise(function (ok, no) { var x = document.createElement('script'); x.src = src; x.onload = ok; x.onerror = no; document.head.appendChild(x); }); };
-    enLoading = add('data/en_stress.js').then(function () { return add('js/entone.js'); }).then(function () { return window.PASSION_EN ? null : add('data/passion_en.js'); });
+    // the tones (js/psalm.js, js/mtones.js) are not on every page (Holy Week): loaded with the English
+    enLoading = (window.OPPsalm ? Promise.resolve() : add('js/psalm.js')).then(function () { return window.OPMassTones && window.OPMassTones.readingProcEn ? null : add('js/mtones.js'); })
+      .then(function () { return window.EN_STRESS ? null : add('data/en_stress.js'); }).then(function () { return window.OPEnglish ? null : add('js/entone.js'); })
+      .then(function () { return window.PASSION_EN ? null : add('data/passion_en.js'); });
     return enLoading;
   }
   function enTone(r, pro) {
@@ -3379,19 +3412,18 @@
   }
   // the Passions with an English setting (data/passion_en.js; Mark: Joseph's GABC to come)
   function passEn(b) { var m = /(?:according to |\()(Matthew|Luke|John)\b/.exec(b.en || ''); return m ? {Matthew: 'mt', Luke: 'lc', John: 'jo'}[m[1]] : null; }
-  function enSeg(label) {
-    var on = readEn(), seg = el('span', {class: 'seg en-seg hide-print', role: 'radiogroup', 'aria-label': label || 'Sing this reading in'});
-    [['0', 'Latin'], ['1', 'English (beta)']].forEach(function (o) {
-      var b = el('button', {type: 'button', role: 'radio', 'aria-checked': String((o[0] === '1') === on), class: (o[0] === '1') === on ? 'on' : '', text: o[1]});
-      b.addEventListener('click', function () {
-        try { localStorage.setItem('readEn', o[0]); } catch (e) {}
-        var y = window.scrollY, go = function () { drawMass(); window.scrollTo(0, y); };
-        if (o[0] === '1') enLoad().then(go, go); else go();
-      });
-      seg.appendChild(b);
-    });
-    return seg;
+  // "Readings in English" is one setting for the whole site (Joseph, 3 Dec 19:15): Settings > Display, on the Mass and Holy Week
+  function setReadEn(on) {
+    try { localStorage.setItem('readEn', on ? '1' : '0'); } catch (e) {}
+    var y = window.scrollY, go = function () { if (document.getElementById('mass')) { drawMass(); window.scrollTo(0, y); } };
+    if (on) enLoad().then(go, go); else go();
   }
+  function enNote(text) {
+    var b = el('button', {type: 'button', class: 'linkbtn', text: 'Sing in Latin'});
+    b.addEventListener('click', function () { setReadEn(false); });
+    return el('p', {class: 'en-beta hide-print'}, [text + ' ', b]);
+  }
+
   function drawReading(r, pro) {
     var la = el('p', {class: 'la'}), en = el('p', {class: 'en-text'});
     var box = el('section', {class: 'reading', 'data-part': 'reading'}, [
@@ -3405,12 +3437,11 @@
         // English (BETA): the same tone on the English stresses, for practice (js/entone.js; not in the books)
         // only the lessons, Epistles and Gospels (Joseph, 3 Dec 18:40): not the canticles and psalms (never sung in this tone)
         if (r.en && /^(Lesson|Epistle|Gospel)$/.test(r.type)) {
-          box.querySelector('h3').appendChild(enSeg());
           var eg = readEn() && enTone(r, pro);
           if (eg) {
             if (eg[0]) box.appendChild(gabcBox(eg[0]));
             box.appendChild(gabcBox(eg[1]));
-            box.appendChild(el('p', {class: 'en-beta hide-print', text: 'English adaptation of the Dominican reading tone, beta, for practice: the rite sings the readings in Latin, and no Dominican book gives a tone for English.'}));
+            box.appendChild(enNote('English adaptation of the Dominican reading tone, beta, for practice: the rite sings the readings in Latin, and no Dominican book gives a tone for English.'));
             box.appendChild(el('p', {class: 'en-text tone-en', lang: 'la'}, [el('span', {class: 'r-title', text: gos ? '' : (r.title || '')})].concat(rubNodes(r.la || ''))));
             return box;
           }
@@ -3914,6 +3945,8 @@
   window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, commRep: commRep, lastGospel39: lastGospel39, lastGospelOf39: lastGospelOf39, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal, cal60: function () { return cal60(); }, redraw: function () { drawMass(); }, setFriars: function (on) { if ((state.fr === '1') === !!on) return; state.fr = on ? '1' : ''; drawMass(); writeHash(); }};
 
   // the day as the head of the Mass page shows it, for the Today page (js/today.js): the Mass of the day, its titles, colour and rank
+  window.ProprOP.setReadEn = setReadEn;
+  window.ProprOP.readEn = readEn;
   window.ProprOP.dayInfo = function (d) {
     var rr = massesOf(d), k = rr.win;
     if (!k) { var lk = rr.lack || {}; return {key: lk.key || '', la: clean(lk.title || lk.key || '').replace(/^\d+ [A-Za-z.]+ — /, ''), en: LACK_EN[lk.key] || dayRankLabel(rr.day), color: '', colorLa: '', rank: dayRankLabel(rr.day), day: rr.day, lack: true}; }

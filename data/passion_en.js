@@ -1021,3 +1021,5 @@ window.PASSION_EN = {
 ]
 }
 };
+/* the Holy Week readings sung in English (js/app.js hwBlocks): their tone */
+window.HW_READ_TONE = {"op-hw-quad6-2": "Evangelium", "op-hw-quad6-5": "Epistola", "op-hw-quad6f-01": "Lectio", "op-hw-quad6f-03": "Lectio", "op-hw-quad6h-05": "Epistola", "op-hw-quad6h-06": "Evangelium", "op-hw-quad6m-5": "Epistola", "op-hw-quad6m-6": "Evangelium", "op-hw-quad6s-02": "Lectio", "op-hw-quad6s-03": "Lectio", "op-hw-quad6s-04": "Lectio", "op-hw-quad6s-05": "Lectio", "op-hw-quad6s-12": "Epistola", "op-hw-quad6s-13": "Evangelium", "op-hw-quad6t-2": "Epistola", "op-hw-quad6w-2": "Lectio", "op-hw-quad6w-5": "Epistola"};

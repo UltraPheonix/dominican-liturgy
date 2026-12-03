@@ -181,7 +181,7 @@
   // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Booklets gives way
   var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
     ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['booklet.html', 'Booklets', /booklet\.html$/, 'nav-bk'],
-    ['rubrics.html', 'Library', /(rubrics|prayers|processions|about)\.html$/]];
+    ['library.html', 'Library', /(library|rubrics|prayers|processions|about)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
   // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
   var ICON = {
     Today: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>',

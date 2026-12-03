@@ -75,6 +75,13 @@
   }
   function pushBtn(seg, v) { var b = seg && seg.querySelector('[data-v="' + v + '"]'); if (b) b.click(); }
   function segVal(seg, dflt) { var b = seg && seg.querySelector('[aria-checked="true"]'); return b ? (b.getAttribute('data-v') || '') : dflt; }
+  // Readings in English (beta), shared with the Mass page (localStorage readEn; js/app.js ProprOP.setReadEn)
+  function readEnSw() {
+    var i = el('input', {type: 'checkbox'});
+    try { i.checked = localStorage.getItem('readEn') === '1'; } catch (e) {}
+    i.addEventListener('change', function () { if (window.ProprOP && ProprOP.setReadEn) ProprOP.setReadEn(i.checked); else { try { localStorage.setItem('readEn', i.checked ? '1' : '0'); } catch (e) {} } });
+    return sw('Readings in English (beta)', 'Sing the lessons, Epistles, Gospels and the Passion in English, on the Dominican tones (for practice)', i);
+  }
   // Night, in Settings on every page (the moon button is gone from the header: Design v2)
   function nightSw() {
     var i = el('input', {type: 'checkbox'}); i.checked = d.documentElement.getAttribute('data-theme') === 'dark';
@@ -228,7 +235,7 @@
       group('More', [
         row('Chants', function () { return selText('selOrd').replace(/\s*\(.*\)$/, ''); }, [field('selOrd'), d.getElementById('kypField')]),
         pm ? row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets ›'})]) : null,
-        row('Display', function () { return d.documentElement.getAttribute('data-theme') === 'dark' ? 'Night' : ''; }, [nightSw(), edit ? sw('Edit the chants', 'The GABC of each chant, to correct it', edit) : null])])
+        row('Display', function () { return [d.documentElement.getAttribute('data-theme') === 'dark' ? 'Night' : '', load('readEn') === '1' ? 'Readings in English' : ''].filter(Boolean).join(' · '); }, [nightSw(), readEnSw(), edit ? sw('Edit the chants', 'The GABC of each chant, to correct it', edit) : null])])
     ].filter(Boolean));
     ['click', 'change'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(syncHwSent, 120); }); });
     if (chip) chip.addEventListener('click', function () { setTimeout(syncHwSent, 60); });

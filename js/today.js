@@ -61,6 +61,8 @@
   // ---- the question box: typing opens the site's search with the words
   var q = d.getElementById('tdQ');
   function ask(v) { if (window.OPSearch) { q.value = ''; window.OPSearch.open(v || ''); } }
+  // a question asked on a page without the calendar engine (js/ask.js) arrives here as ?ask=…: answer it at once
+  (function () { var m = /[?&]ask=([^&#]*)/.exec(location.search); if (m) setTimeout(function () { try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) {} ask(decodeURIComponent(m[1].replace(/\+/g, ' '))); }, 300); })();
   q.addEventListener('input', function () { if (q.value) ask(q.value); });
   q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); ask(q.value); } });
 

@@ -11,10 +11,10 @@
     (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  var LIB = ['rubrics.html', 'prayers.html', 'processions.html', 'about.html'];
+  var LIB = ['rubrics.html', 'prayers.html', 'processions.html', 'about.html', 'library.html'];
   var TABS = [['index.html', 'Mass', './'], ['office.html', 'Office', 'office.html'], ['holyweek.html', 'Holy Week', 'holyweek.html'],
-    ['booklet.html', 'Booklets', 'booklet.html'], ['rubrics.html', 'Library', 'rubrics.html']];
-  function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'rubrics.html' && LIB.indexOf(path) >= 0); }
+    ['booklet.html', 'Booklets', 'booklet.html'], ['library.html', 'Library', 'library.html']];
+  function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'library.html' && LIB.indexOf(path) >= 0); }
 
   // ---- the menu
   // the menu itself is drawn by js/ui.js (its NAV list)
@@ -23,7 +23,7 @@
   if (LIB.indexOf(path) >= 0) {
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
-    [['rubrics.html', 'Rubrics of the Missal'], ['rubrics.html#caer', 'Cæremoniale 1869'], ['processions.html', 'Processionarium'],
+    [['library.html', 'Chants'], ['rubrics.html', 'Rubrics of the Missal'], ['rubrics.html#caer', 'Cæremoniale 1869'], ['processions.html', 'Processionarium'],
      ['prayers.html', 'Prayers of the priest'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources']].forEach(function (t) {
       var a = el('a', {href: t[0]}); a.innerHTML = t[1];
       if (t[0] === path) a.setAttribute('aria-current', 'page');
@@ -38,7 +38,7 @@
   sbtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="srch-l">Search</span><kbd>⌘K</kbd>';
   if (tools) tools.insertBefore(sbtn, tools.firstChild);
   var dlg = el('div', {class: 'srch hide-print', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Search', hidden: ''});
-  var inp = el('input', {type: 'text', enterkeyhint: 'search', placeholder: 'A day, a feast, a chant, a rubric…', 'aria-label': 'Search the site', autocomplete: 'off', spellcheck: 'false'});
+  var inp = el('input', {type: 'text', enterkeyhint: 'search', placeholder: 'Ask: “booklets for Sunday”, “Vespers tonight”…', 'aria-label': 'Search the site', autocomplete: 'off', spellcheck: 'false'});
   var res = el('div', {class: 'srch-res', role: 'listbox'});
   var box = el('div', {class: 'srch-box'}, [el('div', {class: 'srch-in'}, [inp, el('button', {type: 'button', class: 'srch-x', 'aria-label': 'Close search', text: '×'})]), res]);
   dlg.appendChild(box);
@@ -47,9 +47,13 @@
   function loadIndex() {
     if (loaded) return loaded;
     loaded = new Promise(function (ok) {
-      if (window.SEARCH) return ok(window.SEARCH);
-      var s = el('script', {src: 'data/search.js'}); s.onload = function () { ok(window.SEARCH || []); }; s.onerror = function () { ok([]); };
-      d.head.appendChild(s);
+      // the index of the pages, then the chant library's (data/library_ix.js): every chant, as 'Chant' rows
+      var add = function (src) { return new Promise(function (res) { var s = el('script', {src: src}); s.onload = res; s.onerror = res; d.head.appendChild(s); }); };
+      (window.SEARCH ? Promise.resolve() : add('data/search.js')).then(function () { return window.LIBRARY_IX ? null : add('data/library_ix.js'); }).then(function () {
+        var rows = (window.SEARCH || []).slice();
+        (window.LIBRARY_IX || []).forEach(function (c) { rows.push(['Chant', c[1], [c[2], c[3] && /^[1-8]$/.test(c[3]) ? 'mode ' + c[3] : '', c[4]].filter(Boolean).join(' · '), 'library.html#c=' + encodeURIComponent(c[0])]); });
+        ok(rows);
+      });
     });
     return loaded;
   }
@@ -78,18 +82,32 @@
       });
       out.sort(function (a, b) { return a[0] - b[0]; });
       var hits = out.slice(0, 40).map(function (x) { return x[1]; }), dh = dateHit(n);
-      if (dh) hits.unshift(dh);
-      return hits;
+      // a request or a question (js/ask.js): the answer and the right page first
+      var asks = [];
+      try { if (window.OPAsk) asks = window.OPAsk.parse(q, new Date(), ix); } catch (e) { if (window.console) console.warn('ask', e); }
+      if (dh && !asks.length) hits.unshift(dh);
+      return asks.concat(hits);
     });
   }
   var seq = 0, sel = 0;
   function render(hits) {
     res.innerHTML = ''; sel = 0;
-    if (!hits.length) { res.appendChild(el('p', {class: 'srch-none', text: inp.value.trim() ? 'Nothing found.' : 'Try “candlemas”, “kyrie iv”, “3 dec”, “gloria”, “prostration”.'})); return; }
+    if (!hits.length) {
+      if (inp.value.trim()) { res.appendChild(el('p', {class: 'srch-none', text: 'Nothing found.'})); return; }
+      // examples to tap: what the box understands
+      var ex = el('div', {class: 'srch-ex'}, [el('p', {class: 'srch-none', text: 'Ask for a day, a booklet, an Hour, a chant or a rubric. For example:'})]);
+      ['booklets for Sunday', 'Vespers tonight', 'when is Ash Wednesday', 'is there a Credo on Sunday', 'choir booklet Christmas midnight', 'what should I pray now', 'kyrie iv', 'prostration'].forEach(function (x) {
+        var b = el('button', {type: 'button', class: 'srch-pill', text: x});
+        b.addEventListener('click', function () { inp.value = x; inp.dispatchEvent(new Event('input')); inp.focus(); });
+        ex.appendChild(b);
+      });
+      res.appendChild(ex); return;
+    }
     var last = '';
     hits.forEach(function (r, i) {
-      if (r[0] !== last) { res.appendChild(el('div', {class: 'srch-k', text: r[0]})); last = r[0]; }
-      var a = el('a', {href: r[3], class: 'srch-r', role: 'option', id: 'srch-' + i}, [el('b', {text: r[1]}), r[2] ? el('span', {text: r[2]}) : null]);
+      var kind = r[0] === 'Do' ? 'Go to' : r[0];
+      if (kind !== last) { res.appendChild(el('div', {class: 'srch-k', text: kind})); last = kind; }
+      var a = el('a', {href: r[3], class: 'srch-r' + (r[0] === 'Answer' ? ' srch-ans' : r[0] === 'Do' ? ' srch-do' : ''), role: 'option', id: 'srch-' + i}, [el('b', {text: r[1]}), r[2] ? el('span', {text: r[2]}) : null]);
       a.addEventListener('click', close);
       res.appendChild(a);
     });
@@ -151,6 +169,13 @@
   FORMS.forEach(function (f) { formSeg.appendChild(el('button', {type: 'button', role: 'radio', 'data-v': f[0], text: f[1]})); });
   var formHint = el('p', {class: 'sh-hint'});
   var chkStudyIn = el('input', {type: 'checkbox', id: 'chkStudy'}), themeIn = el('input', {type: 'checkbox', id: 'chkDark'});
+  // Readings in English (beta), one setting for the whole site (Joseph, 3 Dec 2026): js/app.js ProprOP.setReadEn
+  function readEnSw() {
+    var i = el('input', {type: 'checkbox', id: 'chkReadEn'});
+    try { i.checked = localStorage.getItem('readEn') === '1'; } catch (e) {}
+    i.addEventListener('change', function () { if (window.ProprOP && ProprOP.setReadEn) ProprOP.setReadEn(i.checked); else { try { localStorage.setItem('readEn', i.checked ? '1' : '0'); } catch (e) {} } });
+    return sw('Readings in English (beta)', 'Sing the lessons, Epistles, Gospels and the Passion in English, on the Dominican tones (for practice)', i);
+  }
   function sw(label, sub, input) { return el('label', {class: 'row row-sw'}, [el('span', {class: 'rl', text: label}), el('small', {text: sub}), input]); }
   var calBox = d.getElementById('cal'), dateRow = d.getElementById('date') && d.getElementById('date').closest('.sh-row'), dateRes = d.getElementById('dateResults');
   var votF = d.getElementById('votField'), massF = d.getElementById('selMass') && d.getElementById('selMass').closest('.field'), alts = d.getElementById('dayAlts');
@@ -202,9 +227,9 @@
     row('Province, diocese, house', function () { return [selText('selProv'), selText('selDioc'), selText('selConv')].filter(Boolean).join(' · ') || 'The whole Order'; },
       ['provField', 'diocField', 'convField'].map(function (id) { return d.getElementById(id); }), 'For the local feasts, patrons, the dedication and title, and the bishop’s name.'),
     row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets for this Mass ›'})]),
-    row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : '', themeIn.checked ? 'Night' : ''].filter(Boolean).join(' · '); },
+    row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : '', themeIn.checked ? 'Night' : '', load('readEn') === '1' ? 'Readings in English' : ''].filter(Boolean).join(' · '); },
       [el('div', {class: 'rl-sub', text: 'Rubrics'}), segRub, el('p', {class: 'sh-hint', text: 'Basic: brief directions in the text. Full: each opens to the whole rubric.'}),
-       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), edit])]));
+       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), readEnSw(), edit])]));
   var keep = el('div', {hidden: ''});
   [segForm, d.getElementById('selOrdo')].forEach(function (x) { if (x) keep.appendChild(x.closest('.field') && x.id === 'selOrdo' ? x.closest('.field') : x); });
   body.appendChild(keep);

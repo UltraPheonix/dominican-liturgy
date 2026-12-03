@@ -1,0 +1,123 @@
+"""The chant library (library.html): every chant on the site in one list, organized as GregoBase is (by usage, mode,
+source), with the Masses and pages where each is sung.  usage: python3 tools/library/build_library.py
+Sources: the Mass chants (data/masses.js chants + gabc/<id>.gabc headers), the Office chants (data/chant/office.json +
+data/chant/op/<id>.gabc), and the chants set or transcribed for this site (gabc/op-*.gabc headers).
+Writes data/library.js: window.LIBRARY = {chants: [[id, incipit, type, mode, source, gregobase, file, uses, en]], types, sources}."""
+import json, re, os, glob, subprocess
+
+def gabc_header(path):
+    try: h = open(path, encoding='utf-8').read().split('%%')[0]
+    except OSError: return {}
+    out = {}
+    for m in re.finditer(r'^([a-z-]+):\s*(.*?);?\s*$', h, re.M): out[m.group(1)] = m.group(2).strip()
+    return out
+def lyrics(path, n=7):
+    try: b = open(path, encoding='utf-8').read().split('%%')[-1]
+    except OSError: return ''
+    b = re.sub(r'\([^)]*\)', '', b); b = re.sub(r'<[^>]+>', '', b); b = re.sub(r'\[[^\]]*\]', '', b)
+    b = re.sub(r'\{|\}', '', b); b = re.sub(r'\s+', ' ', b).strip()
+    w = [x for x in b.split(' ') if re.search(r'[A-Za-zÀ-ÿ]', x)]
+    return ' '.join(w[:n]).rstrip(',;:.*') + ('…' if len(w) > n else '')
+
+s = open('data/masses.js', encoding='utf-8').read()
+D = json.loads(s[s.index('{'):s.rindex('}') + 1])
+PART = {'in': 'Introitus', 'gr': 'Graduale (Responsorium)', 'al': 'Alleluia', 'tr': 'Tractus', 'se': 'Sequentia', 'of': 'Offertorium', 'co': 'Communio',
+        'ky': 'Kyriale', 'an': 'Antiphona', 'hy': 'Hymnus', 'or': 'Ordinarium', 'im': 'Antiphona'}
+KY = [('kyrie', 'Kyrie'), ('gloria', 'Gloria'), ('credo', 'Credo'), ('sanctus', 'Sanctus'), ('agnus', 'Agnus Dei'), ('ite', 'Ite missa est'), ('benedicamus', 'Benedicamus Domino'), ('asperges', 'Antiphona'), ('vidi', 'Antiphona')]
+
+def mtitle(k):
+    m = D['masses'].get(k, {}); t = re.sub(r'<[^>]+>', '', m.get('title') or k)
+    return re.sub(r'^\d+ [A-Za-z.]+ — ', '', t)
+uses = {}
+for mk, m in D['masses'].items():
+    for p, cs in (m.get('parts') or {}).items():
+        for c in cs:
+            if c.get('id') is not None: uses.setdefault(str(c['id']), []).append(mk)
+    for sp in ('season',):
+        for se, ps in (m.get(sp) or {}).items():
+            for p, cs in (ps or {}).items():
+                for c in (cs if isinstance(cs, list) else []):
+                    cid = c.get('id') if isinstance(c, dict) else c
+                    if cid is not None: uses.setdefault(str(cid), []).append(mk)
+
+out = []
+def add(cid, inc, typ, mode, src, gb, f, use, en=''):
+    out.append([cid, inc, typ, mode or '', src, gb or '', f, use, en])
+
+# ---- the Mass chants
+for cid, c in D['chants'].items():
+    f = 'gabc/r/%s.gabc' % cid[1:] if re.match(r'^r\d+$', cid) else 'gabc/%s.gabc' % cid
+    h = gabc_header(f); typ = PART.get(c.get('p'), 'Varia')
+    if c.get('p') == 'ky':
+        nm = (c.get('i') or '').lower()
+        typ = next((t for k, t in KY if k in nm), 'Kyriale')
+    if h.get('office-part') and c.get('p') in ('an', 'hy', 'or', 'im'): typ = h['office-part']
+    book = h.get('book', '')
+    if re.match(r'^\d+$', cid): src = 'Graduale O.P. (1950)' if 'Graduale' in book or not book else book.split(',')[0]
+    elif cid.startswith('r') or c.get('roman'): src = 'Roman Graduale (not yet the Dominican melody)'
+    elif cid.startswith('op-g28'): src = 'Graduale O.P. (1928)'
+    elif cid.startswith('op-g50'): src = 'Graduale O.P. (1950)'
+    else: src = book.split(',')[0] or 'Dominican books'
+    page = c.get('pg') or ''
+    u = [[k, mtitle(k)] for k in dict.fromkeys(uses.get(cid, []))][:8]
+    tr = D.get('trans', {}).get(cid) or {}
+    add(cid, re.sub(r'\s*\(.*?\)\s*', ' ', c.get('i') or '').strip(), typ, h.get('mode', ''), src + (', p. ' + page if page else ''),
+        cid if re.match(r'^\d+$', cid) else '', f, u, (tr.get('t') or '')[:140])
+
+seen = set(x[0] for x in out)
+# ---- the chants set or transcribed for this site
+SKIP = {'Oratio', 'Lectio', 'Epistola', 'Evangelium', 'Psalmus', 'Preces', 'Absolutio', 'Lectio brevis', 'Responsum', 'Versiculus', 'undefined'}
+PAGE = [(r'^op-(hw|ash|mand|abl|lit|exsultet|vexilla|pange|tantum)|^op13|^op39|^op-hw', 'holyweek.html'), (r'^op-(ten|hv)', 'holyweek.html'),
+        (r'^op-g28|^op-g50|^op-m39|^opX|^op-pax|^op-pater|^op59', 'index.html')]
+for f in sorted(glob.glob('gabc/op*.gabc')):
+    cid = os.path.basename(f)[:-5]
+    if cid in seen or re.search(r'op-passio', cid): continue
+    h = gabc_header(f); typ = h.get('office-part', '')
+    if not typ or typ in SKIP: continue
+    if re.search(r'-vel$', cid): continue
+    pg = next((p for r, p in PAGE if re.search(r, cid)), 'index.html')
+    src = (h.get('book') or 'Dominican books').split(';')[0]
+    src = re.sub(r'\s*\(pdf[^)]*\)', '', src)[:110]
+    nm = h.get('name', '') or lyrics(f)
+    add(cid, nm if len(nm) < 70 else lyrics(f), typ, h.get('mode', ''), src, '', f, [['_page', pg]], '')
+
+# ---- the Passions, one entry each (their paragraphs are files of their own)
+for k, la, en_name in [('mt', 'Passio secundum Matthæum', 'Palm Sunday'), ('mc', 'Passio secundum Marcum', 'Tuesday of Holy Week'),
+                       ('lc', 'Passio secundum Lucam', 'Wednesday of Holy Week'), ('jo', 'Passio secundum Ioannem', 'Good Friday')]:
+    first = sorted(glob.glob('gabc/op-passio-%s-0*.gabc' % k))
+    if first: add('op-passio-%s' % k, la, 'Passio', '', 'Processionarium O.P. (1913), pp. 435-440: the Dominican Passion tones', '', first[0], [['_page', 'holyweek.html']], en_name)
+for k, nm in [('mt', 'The Passion according to Matthew (English, beta)'), ('lc', 'The Passion according to Luke (English, beta)'), ('jo', 'The Passion according to John (English, beta)')]:
+    first = sorted(glob.glob('gabc/op-passio-en-%s-0*.gabc' % k))
+    if first: add('op-passio-en-%s' % k, nm, 'Passio', '', gabc_header(first[0]).get('commentary', '')[:110], '', first[0], [['_page', 'holyweek.html']], '')
+
+# ---- the Office (Antiphonarium; GregoBase)
+OF = json.load(open('data/chant/office.json', encoding='utf-8'))
+KIND = {'hy': 'Hymnus', 're': 'Responsorium', 'rb': 'Responsorium breve'}
+for key, v in OF.items():
+    cid = str(v[0]); f = 'data/chant/op/%s.gabc' % cid
+    if not os.path.exists(f) or ('o' + cid) in seen: continue
+    seen.add('o' + cid)
+    typ = KIND.get(key[:2], 'Antiphona')
+    if key[:2] in KIND and not key[2:]: typ = 'Antiphona'
+    gb = cid if re.match(r'^\d+$', cid) else ''
+    add('o' + cid, lyrics(f), typ, v[1] if v[1] not in ('0', '') else '', ('GregoBase, Dominican version' if gb else 'Dominican books, transcribed here'), gb, f, [['_page', 'office.html']], '')
+
+types = {}
+for x in out: types[x[2]] = types.get(x[2], 0) + 1
+srcs = {}
+for x in out:
+    s0 = re.sub(r',? p+\. .*$', '', x[4]); srcs[s0] = srcs.get(s0, 0) + 1
+open('data/library.js', 'w', encoding='utf-8').write(
+    '/* The chant library (library.html), built by tools/library/build_library.py: [id, incipit, type, mode, source, gregobase id,\n'
+    '   file, uses [[mass key or "_page", title]], English]. */\n'
+    'window.LIBRARY = ' + json.dumps({'chants': out}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+print('chants', len(out), 'bytes', os.path.getsize('data/library.js'))
+print(sorted(types.items(), key=lambda x: -x[1]))
+print(sorted(srcs.items(), key=lambda x: -x[1])[:15])
+
+# the compact index for the search box (js/shell.js): [id, incipit, type, mode, source]
+ix = [[x[0], x[1], x[2], x[3], re.sub(r',? p+\. .*$', '', x[4])[:60]] for x in out if x[1]]
+open('data/library_ix.js', 'w', encoding='utf-8').write('/* The chant library, for the search box: built by tools/library/build_library.py */\n'
+    'window.LIBRARY_IX = ' + json.dumps(ix, ensure_ascii=False, separators=(',', ':')) + ';\n')
+print('search index', os.path.getsize('data/library_ix.js'))
+

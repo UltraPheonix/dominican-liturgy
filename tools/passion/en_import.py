@@ -75,8 +75,20 @@ for k, (path, credit) in SRC.items():
             blocks.append({'t': 'G', 'id': gid})
     data[k] = {'src': credit, 'blocks': blocks}
     print(k, 'chant files', n, 'rubrics', sum(1 for b in blocks if b['t'] == 'R'))
+# the Holy Week readings the English setting sings (lessons, Epistles, Gospels of the Mass and of the Good Friday and Holy
+# Saturday lessons; not the Tenebrae lessons nor the Lord's discourse of Maundy Thursday): gabc id -> its tone
+import glob
+HWT = {}
+for f in sorted(glob.glob('gabc/op-hw-*.gabc')):
+    gid = os.path.basename(f)[:-5]
+    if '-ten-' in gid or re.search(r'-s\d\d$', gid) or gid == 'op-hw-quad6h-13': continue
+    m = re.search(r'office-part:\s*(Lectio|Epistola|Evangelium);', open(f, encoding='utf-8').read().split('%%')[0])
+    if m: HWT[gid] = m.group(1)
+print('Holy Week readings', len(HWT))
 open('data/passion_en.js', 'w', encoding='utf-8').write(
     '/* The Passions sung in English (BETA, for practice), built by tools/passion/en_import.py: the paragraph files\n'
     '   gabc/op-passio-en-*.gabc in order, with the rubrics between them. Not in the books: the rite sings the Passion in Latin. */\n'
-    'window.PASSION_EN = ' + json.dumps(data, ensure_ascii=False, indent=0) + ';\n')
+    'window.PASSION_EN = ' + json.dumps(data, ensure_ascii=False, indent=0) + ';\n'
+    '/* the Holy Week readings sung in English (js/app.js hwBlocks): their tone */\n'
+    'window.HW_READ_TONE = ' + json.dumps(HWT) + ';\n')
 print('written', written)
