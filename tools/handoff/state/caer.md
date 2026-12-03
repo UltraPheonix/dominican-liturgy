@@ -55,6 +55,16 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   Pars I c.2 is now whole on the page (a.1-a.4).
 - js/app.js (coordinator's request, 3 Dec): friarsLines keeps the citation apart (ln.cite); rubLine draws it with citeNodes(), each
   Caer. number linked to rubrics.html#caer-<n> (class caer-ln). node --check OK; tested Quad3w conv fr=1: 37 links, no errors.
+- Pars II c.2 a.3 De cantu divini Officii et Missæ, whole: nn. 708-735, pp. 202-209 (pdf 218-225). [batch 24, helper 7; file
+  p2c2a3.txt; in ORDER after p2c2a2]. Friars: F63 (rSa, n. 732 = M39 p. 44 n. 23: the Sanctus not drawn out, the elevation
+  waits for its end; 1939 with M39, 1960 Caer. only). Chrome (t15.py) both widths, both calendars, fr=1/0: OK, no errors.
+
+## Resume here (helper 7 "Mass helper", 3 Dec, from ~13:00)
+- Brief: the rest of helper 4's list. Order agreed with main (Mass first): (1) II c.2 a.3 DONE; (2) IV c.1 a.1 Advent/
+  Christmas (pdf 407-419, OCR ready); (3) IV c.1 a.7 rest (pp. 472-507; OCR missing pdf 493-520); (4) III c.2 a.2 defects
+  (pdf 352-364; OCR missing 352-362); (5) II c.1 a.2-a.5 (pdf 153-193; no OCR yet).
+- Tools: /tmp/caerw/zoom.sh PDF X Y W H (400 dpi crop, coords of /tmp/caer/pg/PDF.png) -> /tmp/caerw/zoom.png;
+  /tmp/caerw/t15.py anchors 'key|date|cal|fr|ordo|regex' ... (Chrome test). The lock queue was ~8 min at 13:10.
 
 ## Resume here (helper 6 "Mass helper", 3 Dec, from ~11:00)
 - Tasks 1-4 DONE (task 3 = Pars I c.2 a.3-a.4, batches 22-23). Next if asked: helper 4's remaining list (Pars II c.1 a.2-a.5, II c.2 a.3, III c.2 a.2, IV c.1 a.1, a.7 rest);
@@ -143,6 +153,9 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - Helper 6 (p1c2a4): n. 450 and n. 441 quotations (see the English notes); n. 452 quotation not closed; n. 436 "23. Maii
   1853" but n. 439 "23. Maii 1835" (as printed). Normalised: n. 436 missing spaces "12.Nov.1831.)Idem", n. 454 "probibente"
   (broken h), n. 455 "Officium.:".
+- Helper 7 (p2c2a3): n. 711 "V. Litt. Mag. Ord. n. XI. XII. XIII.)" (no opening parenthesis; said in the English);
+  n. 713 "in cup. Process." (= cap.; checked at 400 dpi; said in the English); n. 724 quotation not closed. Normalised: n. 711
+  "cst" (= est), n. 713 "nou est", n. 715b "Domiuicarum", n. 718 "dc Communi"; n. 724 read at 400 dpi under heavy ink.
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
 - n. 360 note: "26 Jan. 1793" (could be 1795).
 - n. 370 "Feria IV. in Cœna Domini" (= V.; said in the English); n. 369 "Oratio. Festina", "Oratio. Præsta", n. 380 "Oratio. Omnipotens",

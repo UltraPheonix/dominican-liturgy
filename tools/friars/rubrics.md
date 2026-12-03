@@ -197,6 +197,12 @@ l low).
 - **F31** · Benedictus · "Quod etiam faciendum est a Fratribus in choro, cum ipsi dicent Benedictus, nec debent se tunc
   vertere ad altare" · M39 p. 44 n. 20 (ministri-xiv-1) = Caer. n. 704, p. 201 · At Benedictus qui venit the friars sign
   themselves, without turning to the altar. · both (M65 has no contrary rubric) · smc
+- **F63** · Sanctus · "In omni autem tempore sic Chorus cavere debet a nimia prolixitate cantus cum dicit Sanctus, etc. et
+  Sacerdos sic morose debet perficere ea quæ dicuntur ante elevationem Hostiæ, quod numquam fiat elevatio, quousque prædictus
+  cantus non sit terminatus" · Caer. n. 732, p. 208 (Pars II c.2 a.3, quoting the Missal) = M39 p. 44 n. 23 (ministri-xv-2) ·
+  The choir does not draw out the Sanctus; the elevation waits for the end of the chant. · 1939 cites M39 + Caer.; 1960 Caer.
+  only (Joseph 09:59; M65 p. xlix n. 22 also has the Sanctus sung through before the elevation: "Cantu expleto acolythi cereos
+  accendunt pro elevatione", OCR) · smc
 - **F32** · after the Sanctus, A days · "Post cantatum Sanctus fiant prostrationes pro tempore usque ad Agnus Dei exclusive"
   · Caer. n. 705, p. 201; n. 787, p. 223 · They prostrate on the forms from the end of the Sanctus until the Agnus Dei. · both ·
   smc; at l the same (n. 707), from the Sanctus.
@@ -377,6 +383,28 @@ prostration after Mortem autem crucis, the kneeling at the repository).
 - **FH15** Quad6s · the Litany: two friars in surplices; "Fratribus stantibus versis vultibus ad Altare" · n. 1532
 - **FH16** Quad6s · Gloria: "Fratres vero Cappas deponant" · n. 1533
 - **FH17** Quad6s · Alleluia: the community rises at its beginning; the Tract by four friars · n. 1534
+
+### Advent and Christmas (Caer. Pars IV c.1 a.1, nn. 1334-1374; helper 7, 3 Dec)
+- **F64** Adv3w · collect (end) · "In Missa. « Ad primam Orationem non inclinent, nec prosternant se Fratres, sed stent versis
+  vultibus ad Altare. » (Ord.)" · Caer. n. 1342, p. 393 · At the first prayer they stand facing the altar. · both · smc
+- **F65** Adv3s · collect (end) · "Ad quinque primas Orationes stent Fratres versis vultibus ad Altare. (V. n.° 760.) Quinque
+  Lectiones cum propriis titulis legantur ab iis quibus Cantor injunxerit, et in Superpelliceis." · Caer. n. 1343, p. 394 · both · smc
+- **F66** Adv3s, Quad1s, EmbSatSept (the Masses whose parts include the hymn Benedictus es, chant 6986; not Pent0s, whose
+  Benedictus es is an Alleluia verse, nor EmbSatSeptS) · rGr (start) · "« Hymnus Benedictus es, a duobus quibus Cantor
+  injunxerit, in medio Chori cantatur sine Superpelliceis; cumque dixerint Patrum nostrorum, Chorus respondeat: Et laudabilis;
+  similiter per singulos Versus. Interim dum cantatur Hymnus, stet Chorus contra Chorum, (et ad Gloria Patri inclinet);
+  reinceptoque primo Versu Hymni a Fratribus qui cantaverunt, Chorus prosequatur incipiendo: Domine Deus. Prædicto modo fiat,
+  quotiescumque prædictus Hymnus cantatur. Ad Orationem sequentem prosternant se Fratres, vel inclinent, si Festum fuerit. »
+  (Ord.)" · Caer. n. 1343, p. 394 · both · smc
+- **F67** Dec25_1 (Midnight Mass) · post (start) · 1939: M39 p. 20 "Hac nocte, dicta Communione, si fuerit Missa conventualis,
+  dicuntur Laudes" + Caer. nn. 1360-1361, p. 399 (Lauds after the Communion: Quem vidistis without versicle or Deus in
+  adjutorium; no chapter, hymn or versicle; the prior sits at the Epistle corner; he begins the antiphon Gloria at the Benedictus;
+  incensing of the altar, ministers and choir; then Dominus vobiscum and the Postcommunion Da nobis). 1960: M65 p. 15 "Hac
+  nocte, dicta antiphona ad Communionem, si Missa fuerit conventualis, absque versiculo et absque Deus, in adiutorium dicuntur
+  Laudes. Dum Laudes a conventu dicuntur, celebrans cum ministris in presbyterio sedet, usquequo inchoanda fuerit antiphona ad
+  Benedictus, quam celebrans stans ad altare in latere epistolæ, Cantore ei deferente, incipiat. … Deinde cantatur canticum
+  Benedictus et fit incensatio altaris, ut alias in Laudibus" (read on the scan, pdf 38). The Lauds themselves are not drawn on
+  the Mass page (only this rubric). · c only ("si fuerit Missa conventualis")
 
 ## Other friars' rubrics found, not drawn on the Mass page
 - The Passion and Good Friday prostrations (n. 790): now drawn on holyweek.html (FH2, FH4, FH6, FH7, below).
