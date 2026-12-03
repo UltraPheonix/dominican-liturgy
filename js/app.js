@@ -2266,6 +2266,7 @@
     var P = state.parts || {}, has = function (p) { return (P[p] || []).length > 0; };
     var req = !!(R && R.requiem), tri = /^Quad6[hs]$/.test(state.key), d = state.date, pax, sol;
     if (x.indexOf('key:') === 0) return new RegExp('^(' + x.slice(4) + ')$').test(state.key || '');   // a line for certain days only (key:Pent0|Pasc6s)
+    if (x === 'sun3') return !!d && d.getDay() === 0 && d.getDate() >= 15 && d.getDate() <= 21;   // the third Sunday of the month (Caer. n. 1739)
     if (x === 'salve') return (P['in'] || []).some(function (c) { var z = D.chants[c.id]; return z && /^Salve,? sancta parens/i.test(clean(z.i || '')); });
     if (/^has(Gr|Al|Tr|Se)$/.test(x)) return has(x.slice(3).toLowerCase());
     if (x === 'commFriars') return commOf() === 'friars';

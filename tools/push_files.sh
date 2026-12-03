@@ -16,7 +16,7 @@ for f in "$@"; do if [ -e "$R/$f" ]; then mkdir -p "$WT/$(dirname "$f")"; cp -p 
 cp "$R/tools/check/mass_sweep.py" $WT/tools/check/mass_sweep.py
 cd $WT
 ( python3 -m http.server 8769 >/dev/null 2>&1 & echo $! > /tmp/pushwt.pid ); sleep 1
-r=$(PORT=8769 timeout 1500 python3 tools/check/mass_sweep.py 2>&1 | tail -1)
+r=$(PORT=8769 timeout 1500 flock /tmp/browser.lock python3 tools/check/mass_sweep.py 2>&1 | tail -1)   # under the browser lock (helpers share the machine)
 kill $(cat /tmp/pushwt.pid) 2>/dev/null || true
 echo "sweep: $r"
 case "$r" in *"flagged 0"*) ;; *) echo "SWEEP FAILED - not pushed"; exit 1;; esac

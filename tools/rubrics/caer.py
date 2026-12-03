@@ -15,7 +15,7 @@ E = html.escape
 H = os.path.dirname(os.path.abspath(__file__))
 TEXT = os.path.join(H, '..', 'caer', 'text')
 # the parts on the page, in the book's order (the Mass parts, then Holy Week); files missing are skipped
-ORDER = ['p1c2a1', 'p1c2a2', 'p2c2a2', 'p2c2a4', 'p2c2a5', 'p3c1a2s5', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7']
+ORDER = ['p1c2a1', 'p1c2a2', 'p2c2a2', 'p2c2a4', 'p2c2a5', 'p3c1a2s5', 'p3c1a3', 'p3c1a4', 'p3c1a5', 'p3c1a6', 'p3c2a3', 'p3c2a4', 'p3c2a5', 'p4c1a2', 'p4c1a3', 'p4c1a4', 'p4c1a5', 'p4c1a6', 'p4c1a7', 'p4c2a1', 'p4c2a7']
 
 
 def load(name):
@@ -63,7 +63,7 @@ def html_parts(mark, rx, rubtext):
     toc, body = [], []
     body.append('<h2 class="rb-ph" id="caer">Cæremoniale O.P. (1869)<span class="rb-h-en">The Ceremonial of the Order of Preachers, 1869</span></h2>')
     body.append('<p class="rb-src">The parts of the <i>Cæremoniale juxta ritum S. Ordinis Prædicatorum</i> (Mechlin: H. Dessain, 1869), '
-                'published by order of the Master of the Order, Fr Alexandre-Vincent Jandel, that concern the Mass, and the ceremonies of Ash Wednesday and Lent, Candlemas, Holy Week and Paschaltide, read on the page images of the book. '
+                'published by order of the Master of the Order, Fr Alexandre-Vincent Jandel, that concern the Mass, and the ceremonies of Ash Wednesday and Lent, Candlemas, Holy Week and Paschaltide, the processions, and the Office, Mass and procession for the dead, read on the page images of the book. '
                 'The numbers are the book\'s own; the page of the book is given under each paragraph, and [p. N] in the Latin marks where a new page begins. '
                 'Quotation marks « » enclose the words the book quotes from the Missal or the Ordinarium. The English is an AI translation.</p>')
     sub = []

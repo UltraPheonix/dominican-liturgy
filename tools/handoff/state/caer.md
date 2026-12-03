@@ -34,8 +34,20 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - Pars IV c.1 a.6 Paschaltide, whole (§§ I-VII, Easter to the Dedication): nn. 1540-1604, pp. 451-472 (pdf 467-486; pp. 460-461 from the Krakow djvu). [batch 15, helper 4; file p4c1a6.txt]
 - Pars I c.2 a.1 De quo Missa celebranda est singulis diebus (division of Masses, conventual, votive, private Masses): nn. 339-365, pp. 87-96 (pdf 105-114). [batch 16, helper 4; file p1c2a1.txt; first in ORDER]
 - Pars I c.2 a.2 De Orationibus dicendis in Missa: nn. 366-386, pp. 96-104 (pdf 114-122); the Tabula Orationum (pp. 100-101) is #caer-377b, one row per line (" | " between the columns), its notes #caer-377b-n1..n5. [batch 17, helper 4; file p1c2a2.txt]
+- Pars IV c.2 a.1 De Processionibus, whole (§§ I-X): nn. 1712-1772, pp. 507-525 (pdf 521-539; the Article ends on p. 525,
+  Art. II De Receptionibus begins p. 526). [batch 20, helper 6; file p4c2a1.txt; in ORDER after p4c1a7; caer.py intro now
+  names "the processions"]. Friars: F58 (end of Mass, third Sunday of the month: the procession of the Blessed Sacrament,
+  nn. 1739-1742, 1748-1749), new friarsX condition x 'sun3' (js/app.js, one line after the 'key:' line).
 - js/app.js (coordinator's request, 3 Dec): friarsLines keeps the citation apart (ln.cite); rubLine draws it with citeNodes(), each
   Caer. number linked to rubrics.html#caer-<n> (class caer-ln). node --check OK; tested Quad3w conv fr=1: 37 links, no errors.
+
+## Resume here (helper 6 "Mass helper", 3 Dec, from ~11:00)
+- Task 1 DONE (processions, batch 20, see Done). Next, in order: (2) Pars IV c.2 a.7 Masses for the dead, pp. 600-615
+  (pdf 614-629; OCR under the lock first); (3) Pars I c.2 a.3 (nn. 387-423, pp. 104-117; pp. 116-118 from the Krakow djvu),
+  a.4 (nn. 424-458), then the rest of helper 4's list; (4) the anchor before Mass for the blessings of ashes and candles
+  (Joseph 09:59) + Caer. friars' lines nn. 1388-1390 / 1619-1624; coordinate with the ashes helper in
+  tools/handoff/state/ashes_pope.md; (5) friars' lines for each chapter.
+- Scratch: /tmp/caerw/proc2.txt (the pp. 516-525 text as appended), test /tmp/caerw/t11.py, backups app.pre6.js, friars.pre6.js.
 
 ## Resume here (helper 5 "Mass helper", stopped 3 Dec ~10:00 at the coordinator's request: winding down, push)
 - ON THE PAGE (built, tested): batch 18 Pars IV c.1 a.2 §1 Ash Wednesday + §2 nn. 1392-1398 (Lent), pp. 403-409 (pdf
@@ -99,6 +111,11 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   "asperget" (twice, also n. 1383); n. 1396 closing » with no opening « (said in the English); n. 1621b "destribuat";
   n. 1625 "Præfatio. Et te". Normalised: broken letters (n. 1388 "Ministri et", n. 1392 note "ea finita"), missing
   spaces (n. 1394b ".).Oratio", n. 1619 "proprium.In", "Vesperispost"), n. 1621 "Ver sus" at a line end.
+- Helper 6 (processions): n. 1750b "alioquorum" (= aliquorum; said in the English); n. 1753b note 1 "attamén" (accent as
+  printed) and "quod horam" (= quoad; said in the English); n. 1757 "a Choro. et facta" (point for comma); nn. 1758, 1759,
+  1759b quotations not closed (said in the English); n. 1772c "Capituli, Generalis". Normalised: n. 1751b "collocet ,V."
+  (broken opening parenthesis), specks n. 1754 "Completorio, .fiat", n. 1755 "Antiphona,.Fratres", n. 1758 "(si · ipse";
+  n. 1764 note "Ora io" (broken t).
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
 - n. 360 note: "26 Jan. 1793" (could be 1795).
 - n. 370 "Feria IV. in Cœna Domini" (= V.; said in the English); n. 369 "Oratio. Festina", "Oratio. Præsta", n. 380 "Oratio. Omnipotens",

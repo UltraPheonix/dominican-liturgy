@@ -301,6 +301,37 @@ l low).
   tools/handoff/state/caer.md); the Candlemas procession is on processions.html. Compline, Matins and the Hours (nn. 1375,
   1392-1393, 1395-1398) are not at the Mass.
 
+### Processions (Caer. Pars IV c. 2 a. 1, tools/caer/text/p4c2a1.txt; x 'sun3' = a Sunday dated 15-21, js/app.js friarsX)
+- **F58** end of Mass, third Sunday of the month · "Cum in Ecclesiis nostris in tertia Dominica mensis soleat sacratissima
+  Eucharistia processionaliter etiam extra Ecclesiam circumferri ... ideo Missa hora competenti celebrabitur, in qua duæ Hostiæ
+  consecrantur" (n. 1739, p. 514); "Cantoribus inchoantibus Hymnum, Acolythi cum Cruciferario surgant cum cereis accensis
+  inchoantes Processionem; post quos sequuntur Fratres egredientes e Choro, bini et bini, cereos accensos manu gestantes"
+  (n. 1742, p. 515); "Interim cantetur a Choro: Tantum ergo" (n. 1748, p. 516); at the blessing "Cantores et musici nihil
+  quoque canere interim debent" (n. 1749, note, p. 517) · Caer. nn. 1739-1742, 1748-1749, pp. 514-517 · both · smc.
+  Shown wherever the procession is made ("soleat"): the page cannot know whether a church makes it.
+- Not drawn: the Rosary and Holy Name processions after Vespers (§§ III-IV, nn. 1731-1738), the Salve procession after
+  Compline and the Saturday and fourth-Sunday processions (§§ VI-VIII, nn. 1754-1767) are not at the Mass. § II, the
+  procession in the cloister before Mass after Terce (nn. 1722-1730), is the order of the Candlemas procession (n. 1723b):
+  its friars' lines go with the anchor before Mass (task of 3 Dec, see the Candlemas lines below). § IX (feasts of saints of
+  the Order, "in aliquibus locis") and § X (extraordinary processions) are local customs: not drawn.
+
+### Masses for the dead (Caer. Pars IV c. 2 a. 7, tools/caer/text/p4c2a7.txt; x 'key:<Mass keys>')
+- **F59** C114o (day of death) · "Quando in die Obitus, vel alia de causa solemniter pro Defunctis celebratur, Cantores omnia
+  peragant ut in Festo Duplici. (V. n.° 1688.)" · Caer. n. 1998, p. 610 · both · smc
+- **F60** S1113 (the four anniversaries of the Order all use this Mass, data/kalendar39.js, kalendar60.js) · "In quatuor
+  Anniversariis Ordinis, Responsorium a duobus, Tractus a quatuor binis et binis cantetur, ut in Festo Simplici. Sequentia
+  alternatim a Cantoribus et Choro cantetur." · Caer. n. 1998 (1998b), p. 611 · both · smc
+- **F61** S1113 · "In Offertorio Cantor incipiat ℣. Hostias, quem totus Chorus prosequitur." · Caer. n. 1998 (1998b), p. 611 ·
+  both · smc
+- **F62** C114s (the weekly conventual Requiem, n. 1980) · "quando in Conventu celebrantur Vigiliæ pro Defunctis, post Missam
+  fiat Processio per Claustrum mortuorum, aut saltem per Ecclesiam ... debet Sacrista pulsare campanulam ante finem Missæ"
+  (n. 1999); the four stations and their responsories (n. 2001); one responsory only, in the church (n. 2002); De profundis or
+  Miserere (n. 2003) · pp. 611-612 · both · smc
+- Not drawn: the Office of the dead (§§ I-II, nn. 1972-1979); when the Requiem is impeded the procession still follows the
+  Mass of the day (nn. 1981, 2000: the page cannot know the convent's week); the obsequies over a grave after the conventual
+  Mass (§ VII, nn. 2004-2008), which concern a particular grave. nn. 1994-1997 (what is left out in Masses for the dead) are
+  the Missal's own rubrics, already followed by the Order of Mass for the dead.
+
 ## Holy Week, 1939 (holyweek.html; data/friars.js FH.., key hw = the Mass keys; js/app.js friarsHw)
 Source: Caer. Pars IV c. 1 a. 2 §§ 3-4, a. 3, a. 4, a. 5 (tools/caer/text/p4c1a2.txt ... p4c1a5.txt) and n. 790. Each line goes
 after the HW_TEXT 1939 block whose Latin matches at.re (each checked: exactly one block). Only what the 1939 page does not
