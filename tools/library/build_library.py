@@ -123,6 +123,9 @@ def first_line(f):
         if t.strip() and re.search(r'[A-Za-zÀ-ÿ]', t): cur += (' ' if t[:1].isspace() and cur else '') + t.strip()
         elif re.match(r'^(;\d?|:|::)$', n.strip()) and len(cur.split()) >= 4: break
     return re.sub(r'^\d+\.\s*', '', cur).strip().rstrip(',;:.')
+# an antiphon and a canticle verse that the Office files call hymns
+for x in out:
+    if x[0] in ('o5238', 'o6705'): x[2] = 'Antiphona'
 for x in out:
     if x[2] != 'Hymnus': continue
     fl = first_line(x[6]) if x[0] not in ('6986', '7136', 'op13-glorialaus', 'o5238', 'o6705') else ''

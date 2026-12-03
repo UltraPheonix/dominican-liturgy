@@ -3579,9 +3579,12 @@
     });
     // 1939: an Introit the Missal prints with the saint's name (Gaudeamus ... sub honore beatae N.) whose melody no Dominican book
     // prints with that name: the Missal's text, unnotated (Joseph's ruling 27 Nov 22:15; masses.js parts.in[i].m39text)
-    var m39t = c.vtext || part === 'in' && c.id && !state.edit && ((D.masses[state.key].parts.in || []).filter(function (x) { return x.id === c.id && x.m39text; })[0] || {}).m39text;
+    var m39o = part === 'in' && c.id && !state.edit && ((D.masses[state.key].parts.in || []).filter(function (x) { return x.id === c.id && x.m39text; })[0] || {});
+    var m39t = c.vtext || m39o && m39o.m39text, m39en = c.vtext ? c.ven : m39o && m39o.m39en;
     if (m39t) {
-      if (trDiv) { slot.removeChild(trDiv); slot.classList.remove('m-pair'); }
+      if (trDiv) { slot.removeChild(trDiv); slot.classList.remove('m-pair'); trDiv = null; }
+      // its English (AI translation, data/masses.js ven / m39en: tools/trans/vtext_ai.py)
+      if (m39en) { slot.classList.add('m-pair'); trDiv = el('div', {class: 'm-tr hide-print'}, trimTPText(m39en).split(/(℣\.|℟\.)/).map(function (x) { return /^[℣℟]\.$/.test(x) ? el('span', {class: 'r', text: x}) : x; }).concat([trSrc({s: 'own'})])); slot.insertBefore(trDiv, editor); }
       chantBox.className = 'said';
       chantBox.appendChild(el('p', {class: 'la', lang: 'la', text: m39t}));
       chantBox.appendChild(el('p', {class: 'hint rubric', text: c.vnote || 'The Missale O.P. (1939) gives this Introit with the saint’s name; no Dominican book prints its melody with that name, so the text is given without notes.'}));

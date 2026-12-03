@@ -1030,7 +1030,9 @@
         return;
       }
       if (it.t === 'chant') {
-        var p = it.p, id = it.c.id; if (!id) return;
+        var p = it.p, id = it.c.id;
+        // a proper given as the Missal's text (no Dominican melody): its Latin with the English (data/masses.js vtext / ven)
+        if (!id) { if (it.c.vtext) { heading(PART_EN[p] ? PART_EN[p] + ' · ' + PART_LA[p] : (PART_LA[p] || p), ''); pair(it.c.vtext, it.c.ven || ''); } return; }
         if ((p === 'gr' || p === 'al' || p === 'tr') && did.grad) { pair(TX['c:' + id] || '', chantEn(id)); return; }
         var title = p === 'gr' || p === 'al' || p === 'tr' ? 'Gradual and Alleluia · Responsorium' : (PART_EN[p] + ' · ' + PART_LA[p]);
         if (p === 'gr' || p === 'al' || p === 'tr') did.grad = true;

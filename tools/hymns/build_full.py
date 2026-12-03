@@ -17,7 +17,7 @@ for c in L:
         c[6] = 'data/chant/op/%s.gabc' % cid[1:] if cid.startswith('o') and os.path.exists('data/chant/op/%s.gabc' % cid[1:]) else 'gabc/%s.gabc' % cid
 TX = json.load(open('tools/hymns/texts.json', encoding='utf-8'))
 # not strophic hymns: canticle verses, a refrain hymn, an antiphon
-SKIP = {'6986', '7136', 'op13-glorialaus', 'o5238', 'o6705'}
+SKIP = {'6986', '7136', 'op13-glorialaus', 'o5238', 'o6705', 'o4945'}
 TOK = re.compile(r'([^()]*)\(([^)]*)\)')
 LET = 'abcdefghijklm'
 
@@ -144,7 +144,7 @@ def fit(c, clef, seq, mwords, amen, mtext, T):
     # the first stanza of the text must be the melody's (the Dominican words, not a revised text)
     s1 = norm(' '.join(sts[0])); m1 = norm(mtext)
     sim = difflib.SequenceMatcher(None, re.findall(r'[a-z]+', s1), re.findall(r'[a-z]+', m1)).ratio()
-    if sim < 0.7: return None, 'first stanza differs (%.2f)' % sim
+    if sim < 0.6: return None, 'first stanza differs (%.2f)' % sim
     # the melody's syllables per line of the first stanza
     nlines = len(sts[0]); twords = [re.findall(r'\S+', l) for l in sts[0]]
     per_line = []
@@ -152,7 +152,17 @@ def fit(c, clef, seq, mwords, amen, mtext, T):
         wi = 0
         for tw in twords:
             per_line.append(sum(len(mwords[wi + j]) for j in range(len(tw)))); wi += len(tw)
-    else: return None, 'first stanza: %d words in the text, %d under the melody' % (sum(len(w) for w in twords), len(mwords))
+    else:
+        # the words differ in number (an elision written as one word, a hyphen): the syllables of each line of the text's
+        # first stanza, if they come to the melody's syllables
+        sy0 = syllabify(sts[0]); per_line = [sum(len(w) for w in l) for l in sy0]
+        msy = sum(1 for x in seq if x['k'] == 's')
+        if sum(per_line) > msy:
+            # the elisions of the first stanza sung as one note (Imménsi‿amóris)
+            full = [sum(len(w) for w in elide(l, 0, partial=True)) for l in sy0]
+            if sum(full) == msy: per_line = full
+        if sum(per_line) != msy:
+            return None, 'first stanza: %d words in the text, %d under the melody' % (sum(len(w) for w in twords), len(mwords))
     nsy = sum(per_line)
     if nsy != sum(1 for x in seq if x['k'] == 's'): return None, 'syllable count'
     # the melody cut into its lines (the bars after a line's last syllable belong to it)
@@ -237,6 +247,23 @@ open('gabc/op-hyf-op-tantum-iii.gabc', 'w', encoding='utf-8').write(
     'name:Tantum ergo;\noffice-part:Hymnus;\nmode:3;\nbook:Ecclesiasticum Officium O.P. Triduo ante Pascha (1927), pp. 72-74 (the last two stanzas of the Pange lingua);\n'
     'commentary:Whole: the two stanzas, as at Benediction; Good Friday sings the first only (1927, p. 206). The Amen in notes as the Antiphonarium O.P. (1933) gives it;\n%%\n'
     + '(%s) %s A(ded)men.(cd) (::)\n' % (clef0, te.strip()))
+
+# Gloria laus: the refrain and the verses of the two brethren, each answered by the choir (Processionarium O.P. 1913, p. 30;
+# gabc/op13-glorialaus.gabc and -v1..v3, as Holy Week sings them), in one
+def body_of(f):
+    b = open(f, encoding='utf-8').read().split('%%', 1)[-1].strip()
+    return re.sub(r'^\s*\([cf]b?\d\)\s*', '', b), (re.match(r'^\s*\(([cf]b?\d)\)', b) or [None, None])[1]
+gl = ['gabc/op13-glorialaus.gabc'] + sorted(f for f in os.listdir('gabc') if re.match(r'op13-glorialaus-v\d+\.gabc$', f) and not f.startswith('gabc/'))
+parts_, clef_ = [], None
+for f in gl:
+    f = f if f.startswith('gabc/') else 'gabc/' + f
+    b, cl = body_of(f)
+    if clef_ is None: clef_ = cl; parts_.append('(%s) ' % cl + b)
+    else: parts_.append(('(%s) ' % cl if cl and cl != clef_ else '') + b)
+open('gabc/op-hyf-op13-glorialaus.gabc', 'w', encoding='utf-8').write(
+    'name:Gloria laus;\noffice-part:Hymnus;\nmode:1;\nbook:Processionarium O.P. (1913), p. 30;\n'
+    'commentary:The whole hymn as it is sung on Palm Sunday: the refrain, then each verse sung by two brethren and answered by the choir with Gloria laus;\n%%\n'
+    + ' '.join(parts_) + '\n')
 
 done, fail, amen_fixed = [], [], []
 EXTRA = {}
