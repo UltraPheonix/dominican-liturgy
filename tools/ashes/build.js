@@ -91,7 +91,7 @@ addPrayer('op-ash-absolutio', 'Absolutio: Dominus Jesus Christus (before the ble
   {marks: 'delictórum and at sæculórum, Proc. p. 14; the colon at vestris', opt: {final: 'flex'},
    fix: g => g.replace(/rum;\(f\) \(::\)$/, 'rum.(f) (::) <sp>R/</sp>. A(g)men.(h) (::)'),
    comm: R39 + '; "Finita prædicta Oratione, faciat absolutionem absque Dóminus vobíscum, et absque Orémus, hoc modo". The Processionarium (p. 14) prints the absolution pointed like the prayers around it (flexa signs, colon). Sung in the tone of the prayers (Joseph, RULINGS.md 3 Dec 2026 09:59: "the absolution Dominus Jesus Christus is sung (tone of the prayers)")'});
-addPrayer('op-ash-benedictio', 'Benedictio cinerum: Omnipotens sempiterne Deus, qui misereris omnium (1939)', PR.bened({res: 'Resurrectiónis,', perc: 'percípere'}), 'Benedictio cinerum (1939)', 'Missale O.P. (1939), p. 55 ("percípere glóriam"; the Processionarium prints "accípere")',
+addPrayer('op-ash-benedictio', 'Benedictio cinerum: Omnipotens sempiterne Deus, qui misereris omnium (1939)', PR.bened({res: 'Resurrectiónis,', perc: 'accípere'}), 'Benedictio cinerum (1939)', 'Missale O.P. (1939), p. 55, sung with the Processionarium\'s "accípere glóriam" (Proc. p. 15) where the Missal prints "percípere" (Joseph, RULINGS.md 3 Dec 2026 14:12, answer 5)',
   {marks: 'laborántibus, accípere, Pascha; the colons at fecísti, Ninivitárum, sancta, glóriam: Proc. p. 15', comm: 'Missale p. 54: "Prior ... cineres benedicat, eo modo quo dicuntur Orationes ad Horas"'});
 addPrayer('op-ash-benedictio-60', 'Benedictio cinerum: Omnipotens sempiterne Deus, qui misereris omnium (1960)', PR.bened({res: 'resurrectiónis,', perc: 'accípere'}), 'Benedictio cinerum (1960)', 'Missale O.P. (1965), pp. 39-40 ("accípere glóriam", as the Processionarium)',
   {marks: 'laborántibus, accípere, Pascha; the colons at fecísti, Ninivitárum, sancta, glóriam: Proc. p. 15; M65 prints the same flexa signs', comm: 'Missale O.P. (1965) p. 39, n. 2: "Prior ... cineres benedicit, eo modo quo dicuntur orationes ad Horas"'});
@@ -120,13 +120,16 @@ function psalms(pr) {
       out.push({t: 'L', la: 'Psalmus ' + ps + '. | Processionarium p. ' + pg, en: 'Psalm ' + ps + ' | Processionarium p. ' + pg});
       return;
     }
-    out.push({t: 'T', la: toI(l.split('\t')[1]), en: e.split('\t')[1]});
+    // said, not sung (Joseph, RULINGS.md 3 Dec 2026 14:12, answer 4: "do what the rubric says"; Proc. p. 6 "alternatim
+    // dicendo Versus"): the flexa sign (†), a mark for the psalm tone, is not shown; the words and the asterisk (the pause in
+    // the middle of the verse) stay as printed.
+    out.push({t: 'T', la: toI(l.split('\t')[1].replace(/ †/g, '')), en: e.split('\t')[1]});
   });
   out.push({t: 'T', la: GP_LA, en: GP_EN});
   return {t: 'F', la: 'Psalmi pœnitentiales: Ps. 6, 31, 37, 50, 101, 129, 142', en: 'The seven penitential Psalms (Processionarium O.P. 1913, pp. 6–13)', blocks: out};
 }
-const PSR = {la: 'Processionarium O.P. (1913), pp. 6–13, prints the psalms without notes, the verse divided by the asterisk (the flexa sign written †); its rubric, as the Missal’s, has them said by the two choirs in turn, each psalm ended with *Glória Patri.*',
-  en: 'The Processionarium O.P. (1913), pp. 6–13, prints the psalms without notes, each verse divided by the asterisk (the flexa sign written †); its rubric, as the Missal’s, has them said by the two choirs verse by verse in turn, each psalm ended with *Glória Patri.* English: Douay-Rheims.'};
+const PSR = {la: 'Processionarium O.P. (1913), pp. 6–13, prints the psalms without notes and names no tone; its rubric, as the Missal’s, has them said, not sung: the antiphon is begun *sine cantu,* and the two choirs go on *alternatim dicendo Versus,* each psalm ended with *Glória Patri* (p. 6).',
+  en: 'Said, not sung: the Processionarium O.P. (1913), pp. 6–13, prints the psalms without notes and names no tone; its rubric, as the Missal’s, has the antiphon begun “without chant” and the psalms said by the two choirs verse by verse in turn (“alternatim dicendo Versus”), each psalm ended with *Glória Patri* (p. 6). The asterisk marks the pause in the middle of each verse. English: Douay-Rheims.'};
 
 // ------------------------------------------------------------------------------------------------ the rite
 const t = (la, en) => ({t: 'T', la: toI(la), en: en});
@@ -183,7 +186,7 @@ const S39 = {la: 'Benedictio cinerum', en: 'The Blessing and Imposition of the A
     I('Missale O.P. (1939), p. 55', 'Dominican Missal (1939), p. 55'),
     H('BENEDICTIO CINERUM', 'THE BLESSING OF THE ASHES'),
     DV, t('Dóminus vobíscum.', EN.dv), t('Orémus.', EN.orm),
-    G('op-ash-benedictio', 'Omnípotens sempitérne Deus, qui miseréris ómnium · in the tone of the Orations at the Hours (Processionarium O.P. 1913, pp. 15, 407–408)'),
+    G('op-ash-benedictio', 'Omnípotens sempitérne Deus, qui miseréris ómnium · in the tone of the Orations at the Hours (Processionarium O.P. 1913, pp. 15, 407–408); sung “accípere glóriam” as the Processionarium prints it (the Missal, p. 55: “percípere”)'),
     t('^OMNIPOTENS sempitérne Deus, qui miseréris ómnium, et nihil odísti eórum, quæ fecísti : dissímulans peccáta hóminum propter pœniténtiam, qui étiam súbvenis in necessitáte laborántibus; bene {✠} dícere, et sanctificáre dignáre hos cíneres, quos causa humilitátis, et sanctæ religiónis, ad emundánda nostra delícta, super cápita nostra ferre constituísti more Ninivitárum : et da per invocatiónem tui nóminis, ut omnes, qui eos, ad deprecándam misericórdiam tuam, super sua cápita túlerint, a te mereántur ómnium delictórum suórum véniam accípere; et hódie sic jejúnia inchoáre sancta : ut in die Resurrectiónis, purificátis méntibus, ad sanctum mereántur accédere Pascha; et in futúro perpétuam percípere glóriam : Per Christum Dóminum nostrum. {℟.} Amen.', EN.bened),
     r('Finita benedictione cinerum, aspergat eos aqua benedicta, et cantetur sequens', 'The blessing of the ashes finished, he sprinkles them with holy water, and the following is sung:'),
     t('{Antiphona} Exáudi nos Dómine, quóniam benígna est misericórdia tua : secúndum multitúdinem miseratiónum tuárum réspice nos Dómine. {℣. Ps. 68} Salvum me fac Deus : quóniam intravérunt aquæ usque ad ánimam meam.', EN.exn),
@@ -286,7 +289,11 @@ for (const [id, x] of Object.entries(GABC)) {
   const h = x.h.book ? x.h : x.h;
   fs.writeFileSync(path.join(SITE, 'gabc', id + '.gabc'), hdr(h) + '\n' + toI(x.g.replace(/\s+/g, ' ').trim()) + '\n');
 }
-const out = {'5aw': {'1939': [S39], '1960': [S60]}};
+// The 1960 calendar (Joseph, RULINGS.md 3 Dec 2026 17:07, superseding 17:00/17:10: "the only thing the 1960 should be used
+// for is the calendar and missing prayers"): the Ash Wednesday rite is the 1939 rite in both calendars, and the Mass that
+// follows keeps the prayers at the foot of the altar. S60 above (M65 pp. 39-41 as printed) and foot60 below are kept as the
+// record of the 1965 text; they are not drawn (js/app.js no longer makes items {ash60}).
+const out = {'5aw': {'1939': [S39], '1960': [S39]}};
 // The 1960 calendar follows the Missale O.P. 1965 (Joseph, RULINGS.md 3 Dec 2026 09:59: "in 1960 mode follow the 1965 Missal
 // (no Confiteor in the Mass that follows, p. 41 ...), while 1939 keeps the Confiteor"). M65 p. 41: "In Missa quæ sequitur
 // benedictionem solemnem et impositionem cinerum, omittitur confessio cum absolutione, una cum sequenti versiculo et oratione
@@ -296,7 +303,7 @@ const out = {'5aw': {'1939': [S39], '1960': [S60]}};
 // foot ("In nómine Patris", with the rubric line(s) just before it) to the prayer Aufer a nobis and the kissing of the altar
 // that follows it; drawn by js/app.js drawOrdo and js/booklet.js (items {t: 'ordo', k: 'foot', ash60: 1}).
 const FOOT60 = {la: 'In Missa quæ sequitur benedictionem solemnem et impositionem cinerum, omittitur confessio cum absolutione, una cum sequenti versiculo et oratione Aufer a nobis. Sacerdos igitur, postquam ad altare accessit, facta eidem debita reverentia, statim ascendit, altare osculatur in medio et erectus se munit signo crucis.',
-  r: 'Today, after the solemn blessing and imposition of the ashes, the Confession with the absolution is left out, together with the versicle that follows it and the prayer Aufer a nobis: the priest, having come to the altar and made the due reverence, goes up at once, kisses the altar in the middle and, standing upright, signs himself with the cross (Missale O.P. 1965, p. 41). In the 1939 Missal the prayers at the foot of the altar are said as on other days (choose the 1939 calendar).'};
+  r: 'Today, after the solemn blessing and imposition of the ashes, the Confession with the absolution is left out, together with the versicle that follows it and the prayer Aufer a nobis: the priest, having come to the altar and made the due reverence, goes up at once, kisses the altar in the middle and, standing upright, signs himself with the cross (Codex Rubricarum 1960, n. 424 b; Missale O.P. 1965, p. 41). Nothing is said at the foot of the altar: In nómine Patris and Confitémini are said “ante infimum gradum altaris” (Missale O.P. 1965, Ritus, p. xxxvii), and the sign of the cross after the kiss is made without words, as on other days. In the 1939 Missal the prayers at the foot of the altar are said as on other days (choose the 1939 calendar).'};
 // Candlemas, 1960 (the caer helper's finding, coordinator 3 Dec 2026): Missale O.P. (1965), p. 382, "AD MISSAM. In Missa quæ
 // sequitur benedictionem et processionem candelarum, omittitur confessio cum absolutione, una cum sequenti versiculo et oratione
 // Aufer a nobis. Sacerdos igitur ... statim ascendit, altare osculatur in medio et erectus se munit signo crucis" (read on
@@ -304,8 +311,8 @@ const FOOT60 = {la: 'In Missa quæ sequitur benedictionem solemnem et imposition
 // whether the Mass follows the procession (the Mass page), both forms are given: the rubric, then the prayers marked as left
 // out after the procession (kind 'c'); a booklet that prints the procession before the Mass leaves them out (kind 'cx').
 const FOOT60C = {la: 'In Missa quæ sequitur benedictionem et processionem candelarum, omittitur confessio cum absolutione, una cum sequenti versiculo et oratione Aufer a nobis. Sacerdos igitur, postquam ad altare accessit, facta eidem debita reverentia, statim ascendit, altare osculatur in medio et erectus se munit signo crucis.',
-  r: 'After the blessing of candles and the procession, the Confession with the absolution is left out, together with the versicle that follows it and the prayer Aufer a nobis: the priest, having come to the altar and made the due reverence, goes up at once, kisses the altar in the middle and, standing upright, signs himself with the cross (Missale O.P. 1965, p. 382). In the 1939 Missal the prayers at the foot of the altar are said as on other days (choose the 1939 calendar).',
-  mark: 'In the Mass that follows the blessing of candles and the procession, what follows, from the sign of the cross at the foot of the altar to the prayer Aufer a nobis, is left out: the priest goes up at once, kisses the altar in the middle and, standing upright, signs himself with the cross (Missale O.P. 1965, p. 382). At any other Mass of the day it is said as usual.',
+  r: 'After the blessing of candles and the procession, the Confession with the absolution is left out, together with the versicle that follows it and the prayer Aufer a nobis: the priest, having come to the altar and made the due reverence, goes up at once, kisses the altar in the middle and, standing upright, signs himself with the cross (Codex Rubricarum 1960, n. 424 a; Missale O.P. 1965, p. 382). In the 1939 Missal the prayers at the foot of the altar are said as on other days (choose the 1939 calendar).',
+  mark: 'In the Mass that follows the blessing of candles and the procession, what follows, from the sign of the cross at the foot of the altar to the prayer Aufer a nobis, is left out: the priest goes up at once, kisses the altar in the middle and, standing upright, signs himself with the cross (Codex Rubricarum 1960, n. 424 a; Missale O.P. 1965, p. 382). At any other Mass of the day it is said as usual.',
   end: 'Here ends what is left out after the procession.'};
 const foot60 = function (lines, kind) {
   var R = kind === 'c' || kind === 'cx' ? window.ASHES.foot60c : window.ASHES.foot60r, i0 = -1, i1 = -1;
@@ -313,7 +320,7 @@ const foot60 = function (lines, kind) {
   if (i0 < 0 || i1 < i0) return lines;
   while (i0 > 0 && lines[i0 - 1].r && /saying aloud|about to celebrate/.test(lines[i0 - 1].r)) i0--;
   while (i1 + 1 < lines.length && lines[i1 + 1].r && /^(This prayer said, he kisses|At Per Christum he makes a cross)/.test(lines[i1 + 1].r)) i1++;
-  var cite = 'Missale O.P. (1965), p. ' + (R === window.ASHES.foot60c ? '382' : '41') + ': “' + R.la + '”';
+  var cite = 'Codex Rubricarum (1960), n. 424 ' + (R === window.ASHES.foot60c ? 'a' : 'b') + '; Missale O.P. (1965), p. ' + (R === window.ASHES.foot60c ? '382' : '41') + ': “' + R.la + '”';
   if (kind === 'c') return lines.slice(0, i0).concat([{r: R.mark, cite: cite}], lines.slice(i0, i1 + 1), [{r: R.end}], lines.slice(i1 + 1));
   return lines.slice(0, i0).concat([{r: R.r, cite: cite}], lines.slice(i1 + 1));
 };

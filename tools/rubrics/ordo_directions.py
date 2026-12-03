@@ -133,6 +133,11 @@ BASIC['commConv60'] = [
   R65('He gives them no blessing after the Communion, but sets the pyx on the corporal and continues the Mass, since he is to give the blessing at the end.', 7)]
 for k in ('kyLow', 'glLow', 'crLow', 'saLow', 'commSimple'):
     BASIC[k] = [dict(l) for l in O[k]['lines']]
+# the Communion of the faithful: the Missal gives the formula only for the friars ("nihil aliud praemittendo", M39 p. 46,
+# De sacra Communione n. 9); for the faithful (n. 10, "extranei") the St Dominic Missal (1959), pp. 640-641: the server's
+# Confiteor, the absolution, Ecce Agnus Dei, "Then he says three times" Domine non sum dignus, Corpus Domini (massD.md)
+for l in BASIC['commSimple'] + O['commSimple']['lines']:
+    if 'r' in l: l['cite'] = 'St Dominic Missal (1959), pp. 640-641'
 for k in BASIC:
     for l in BASIC[k]:
         if 'm' in l and 'm' in l['m'] and 'c' not in l['m']: l['m'] += 'c'
@@ -520,7 +525,7 @@ A['end'] = [
   r('He goes to the Gospel corner.', None, ['modus-xv-2', 'varia-iv-1'], 'req'),
   r('The acolytes hold their lighted candles; the deacon and subdeacon stand at the priest’s left for the last Gospel.', MC, 'ministri-xx-2'),
   r('At the Gospel side he signs the altar with his thumb, and himself on the forehead, lips and breast; he genuflects at Et Verbum caro factum est:', None, 'modus-xv-3'),
-  X(E, 'Dóminus vobíscum'), X(E, 'Et cum spíritu'), X(E, 'Inítium'), X(E, 'Glória tibi'), X(E, 'In princípio'),
+  X(E, 'Dóminus vobíscum'), X(E, 'Et cum spíritu'), X(E, 'Inítium'), X(E, 'Glória tibi'), X(E, 'In princípio'), X(E, 'Deo grátias'),   # ℟. Deo gratias: M39 p. 210 (Canon Missae) and Ritus, De modo XV.3 (Joseph 17:05: restored)
   r('He makes a fitting reverence to the Pope.', None, 'varia-iii-7', 'pope'),
   r('He makes a fitting reverence to the Bishop.', None, 'varia-iii-7', 'bp'),
   r('At the middle he folds the corporal, covers the chalice, bows to the cross, covers his head, and takes the chalice; below the lowest step he bows profoundly, and returns to the sacristy saying the Benedicite.', LS, 'modus-xv-4', '!sac'),

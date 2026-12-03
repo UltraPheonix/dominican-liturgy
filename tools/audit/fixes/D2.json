@@ -1,0 +1,53 @@
+[
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C47pass",
+   "color"
+  ],
+  "old": "red",
+  "new": "violet",
+  "src": "M39 p. 56, De coloribus n. 4: \"Colore violaceo utimur ... In Missis votivis de Passione Domini\"; Caer. O.P. 1869 n. 562",
+  "why": "Joseph 3 Dec 17:45: the votive Mass of the Passion in violet (was red by the title)"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "C104s",
+   "color"
+  ],
+  "old": null,
+  "new": "violet",
+  "src": "M39 p. 56, De coloribus n. 4: \"In Missis votivis ... Pro vitanda mortalitate\"; Caer. O.P. 1869 n. 562 (\"pro vitanda mortalitate\")",
+  "why": "Joseph 3 Dec 17:45: the Mass in time of pestilence in violet"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "C93s",
+   "color"
+  ],
+  "old": null,
+  "new": "violet",
+  "src": "M39 p. 56, De coloribus n. 4: \"... Pro infirmis, et pro ceteris hujusmodi\"",
+  "why": "Joseph 3 Dec 17:45: the Mass for the Propagation of the Faith in violet"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "C89s",
+   "color"
+  ],
+  "old": null,
+  "new": "red",
+  "src": "M39 p. 56, De coloribus n. 2: \"Colore rubeo utimur ... in Missa pro eligendo summo Pontifice\"; Caer. O.P. 1869 n. 559",
+  "why": "Joseph 3 Dec 17:45: the Mass for the election of a Pope in red"
+ }
+]

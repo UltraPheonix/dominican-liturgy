@@ -2,7 +2,116 @@
 
 Joseph's rulings, RULINGS.md 3 Dec 09:05. Not pushed by this helper.
 
-## RESUME HERE (3 Dec ~14:30, wound down at Joseph's request; all 5 tasks done and tested)
+## RESUME HERE (helper B, 3 Dec ~19:30): SAFE, all tested, nothing pushed (main pushes)
+Since 18:30 (Joseph 17:35: Q11 yes, Q12 keep preface60, Q13 the 1939 prayer rules, Q14 keep the 1959 Holy Week option):
+- Q11 js/app.js: teDeum60, credo60, title39 (new), rubrics60 rewritten: the 1939 rules IX.2, XIV and XVI.1 applied to the 1960
+  day (Ite only with the Gloria, else Benedicamus). Mapping: a I-III class feast = Duplex; a Memoria or a commemorated saint's
+  Mass = Simplex; Credo octaves = Christmas, Easter, Pentecost (+ the first day of Epiphany, Ascension, Corpus Christi, Sacred
+  Heart); the Lord's temporal feasts (Baptism, Holy Family, Holy Name) have the Credo; XIV's list tested on the 1939 Kalendarium
+  title (KAL39). Private votive Masses: the rite of the day. The votive: 4 flag is kept (the Pax).
+- Q13 + 17:35 "the number and order of prayers follow the 1939 rule": prescribed0 now runs in 1960 (prescribed60 unused): the
+  1960 day's commemorations; dr mapped (a feast of the day of class I = I classis, II/III = Duplex; a feast of the Time = Duplex;
+  a commemorated saint's Mass = Simplex); memoriasOf .high for a commemorated 1960 feast. The X.1 seasons stay as dates (no
+  seasonal prayer between the Vigil of the Ascension and the Octave of the Sacred Heart: a 1960 feria there has its Memoriae
+  only). The R. 423 'lib' and its hint are removed. prescribed(): the 1960 Ordo's unica (Pope, Bishop, Fidei propagatione) are
+  added last.
+- Tests (under the lock): /tmp/B/glo.py, 30 days, 1939 vs 1960 Gloria/Credo/dismissal (same where the day is the same: St
+  Dominic, All Saints, Immaculate, Matthew, Matthias in Lent, Innocents; differs only where the 1960 calendar differs, e.g.
+  8 Jan. and 1 Jun. ferias --ben, Baptism GC); /tmp/B/pray.py, 30 days of prayers (e.g. 7a: Deus qui caritatis + A cunctis;
+  Pasc2: de Cruce + A cunctis; Pent8: A cunctis + ad lib.; S1104, S0510: Memoriae only); /tmp/B/chk.py 19 cases x 390/1300
+  bad 0 (Benedicamus on a 1960 feria and Septuagesima, Ite on feasts); mass_sweep 224 / 0; booklets 1960 7a sung priest and
+  Pent8 feria low priest: ready, 0 errors. (The about:blank localStorage lines in pray.py are the harness, not the site.)
+- Seen, not mine: 1939, 1 June 2027 (CorpusChristi) commemorates "10 Sept. — BB. Alphonsi N..." (a Memoriae label of another
+  date?): for the Mass-text owner.
+
+## FILES FOR THE BIG PUSH (helper B, all tested 3 Dec evening)
+- js/app.js (short429ok, pentVigilShort, no4, massSequence foot, procOf St Mark, rubrics60/teDeum60/credo60/title39,
+  lastGospelOf39 1960 block, commRep comment, friarsX pax, prescribed()/prescribed0 1960, memoriasOf .high, the R. 423 hint)
+- js/booklet.js (extras '5aw' src; proc-rogationes on Easter Tuesday)
+- js/names.js (the Bishop's name in the Exsultet chant)
+- data/friars.js (1960 lines = 1939 lines; F37 cites)
+- tools/ashes/build.js; data/ashes.js; gabc/op13-ash-dv, op13-ash-ostende, op-ash-exaudi-vv, op-ash-exaudi, op-ash-absolutio,
+  op-ash-benedictio, op-ash-benedictio-60, op-ash-concede (.gabc)
+- tools/ashes/check.py
+- tools/handoff/state/ashes_pope.md
+- (earlier, from the previous run, still unpushed if not in v312+: js/bbuilder.js, processions.html, tools/proc/proc_data.py,
+  tools/proc/gabc/cc_*.gabc, tools/check/out/year2027_*.jsonl, year2027_findings.md)
+
+## (earlier) helper B, 3 Dec ~18:30: Joseph 14:12 (Q3-Q7, Q12), 17:00/17:10 audit, 17:07 "1960 = calendar + missing prayers"
+ALL DONE AND TESTED (nothing pushed). Remaining for a later run: the 1960 Gloria/Credo rules (rubrics60) and preface60 rules
+by the 17:07 rule (questions 11-12 below); the booklet PDF spot-check of 10 days (old list).
+
+### What was done
+- Q3 (Ash Wednesday 1960 at the altar): researched. M65 Ritus p. xxxvii (pdf 19 right) "De initio Missae": In nomine Patris and
+  Confitemini are said "ante infimum gradum altaris"; M65 p. 41 / Rubr. gen. n. 388 (424) p. xix: "statim ascendit ... erectus
+  se munit signo crucis" (no words). Moot after 17:07: 1960 keeps the 1939 foot (all prayers). foot60/foot60c text now cites
+  CR 424 a/b and p. xxxvii but is NOT drawn (js/app.js massSequence always od('foot')).
+- Q4: psalms said: tools/ashes/build.js psalms() drops the flexa sign † (3 verses), PSR rubric note rewritten "Said, not sung"
+  (Proc. p. 6 "alternatim dicendo Versus", antiphon "sine cantu"); text and asterisks as printed.
+- Q5: gabc/op-ash-benedictio (1939) sings "accípere glóriam" (Proc. p. 15); the printed text stays the Missal's "percípere"
+  (p. 55); the G note says so.
+- Q6: js/names.js: syllables(w) (Latin division; Earl/Bruce/David as is), bishop().syl.abl, gabc() fills the Exsultet's
+  "Antístite nostro <i>N.</i>(hhh)" (gabc/op-exsultet-5, the only chant with the Bishop's N.) on the reciting note, when a
+  diocese is chosen (else N.); exported OPNames.syllables. Header comment updated.
+- Q7 + 17:07: the Confiteor before Communion stays in 1960 (CR 503 not adopted). js/app.js commRep (helper D's function): no
+  1960 branch; ORDO.commConv60 unused (data/ordo.js untouched).
+- Q12 (25 April last Gospel) DECIDED by M39 p. 418 (pdf 248, read on the scan): "Hodie omnia fiant ut in diebus Rogationum et
+  dicatur Missa de Rogationibus ... Et dicatur Memoria et ultimum Evangelium Rogationum in omnibus Missis, praeterquam in Missa
+  conventuali vel cantata, si altera dicatur Missa de Rogationibus." The day's own rubric names no Sunday exception (it names
+  Easter Sunday only) and is the particular law; XVI.2 d (pp. 54-55, Sunday's Gospel at a feast on Sunday) applies where p. 418
+  does not: at the Rogation Mass itself and at the conventual/sung feast Mass when the Rogation Mass is also said. That is
+  what lastGospelOf39 already does: no code change (supersedes RULINGS 2 Dec night "the Sunday's Gospel"; tell Joseph).
+  2027-04-25 1939 Low S0425: "Ultimum Evangélium Rogatiónum ... Lucas 11: 5-13" (browser).
+- 17:07 last Gospel 1960: lastGospelOf39 now runs in 1960 too: Dec25_3 -> Matthew 2; else a proper last Gospel only from what
+  the 1960 day commemorates (mrank60 day().commems: 'litany' -> Rogations (not at Litaniis), 'sunday' -> Sunday (not 24 Dec),
+  'feria' in Lent (not conv) / Ember days of Advent and September (Marian exception)); else In principio.
+- Procession links: procOf adds St Mark (25 Apr, f != 0; Easter Tuesday 27 Apr when 25 Apr is Easter: M39 p. 418) ->
+  #rogationes; js/booklet.js extras: the same Easter-Tuesday case for proc-rogationes. Checked 1939+1960: Candlemas
+  #purificatio, Ascension #ascensio, Corpus Christi #corpus, Rogation Monday #rogationes, St Mark #rogationes. (15 Aug
+  third-Sunday processions: no section on processions.html; not linked.)
+
+### The cal60 branches, decided by the 17:07 rule (calendar + missing prayers only)
+| place | what | decision |
+|---|---|---|
+| app.js massSequence foot (ash60) | CR 424 a/b foot omission, Ash Wed + Candlemas | REVERTED to 1939 (od('foot') always) |
+| data/ashes.js '1960' | M65 rite | REVERTED: = the 1939 rite (build.js out '1960': [S39]); S60, foot60 kept unused |
+| booklet.js extras '5aw' src | M65 | REVERTED: "Missale O.P. 1939, pp. 54-56" (c60 var now unused) |
+| app.js commRep / ORDO.commConv60 | 1960 Communion (M65 1965 Ritus) | REVERTED: 1939 commConv/commSimple, Confiteor kept |
+| data/friars.js cal '60' lines (F01 F05 F15 F25 F27 F29 F37x3 F63 F67 FA1) | M65 Ritus 1965 | REVERTED: deleted; the cal '39' lines (and F39 F40) now cal-neutral |
+| app.js friarsX pax (1960) | M65 n. 26 | REVERTED to M39 n. 25, mapped: Sundays + feasts I-III class (not ferias, vigils, votive IV); great solemnities = I class (noted in F37 cites) |
+| app.js lastGospelOf39 | "always In principio" | REVERTED: 1939 rules on the 1960 day (above) |
+| app.js short429ok (R. 429 short Ember Saturday) | rubric | REVERTED (not offered) |
+| app.js pentVigilShort | 1960 always short (1955) | REVERTED: short at Low Mass only (as 1939 private Masses) |
+| app.js massSequence no4 (R. 353 a, 288: IV-class votive without Alleluia/Tract/Sequence) | rubric | REVERTED (disabled) |
+| app.js colours 680-687 (rose only on Sunday; S1228 red; AscVig white) | follow the 1960 class of the day | KEPT as calendar |
+| app.js Kyriale by class 1260-1284; votive fourth/unica/privMass/prescribed60 (orations from the 1960 commemorations); timeFeast by temporalClass (incense/paten mapping) | calendar | KEPT as calendar |
+| app.js rubrics60 (Gloria, Credo, R. 471 Ite) | 1960 rules | QUESTION 11 (not changed) |
+| app.js preface60 | partly new feasts (missing texts), partly R. 446/452 rules | QUESTION 12 (not changed) |
+| app.js 2856 hint R. 423 (a prayer ad libitum on IV-class days) | rubric | QUESTION 13 (not changed) |
+| app.js 3896 b59 (1959 Holy Week rite offered in 1960) | an option | QUESTION 14 (not changed) |
+
+### Files changed this run (B), for the big push
+- js/app.js: massSequence foot (~1720); short429ok (~662); pentVigilShort (~1596); no4 (~1612); procOf St Mark (~1877);
+  lastGospelOf39 1960 block (~2075-2105) and comment; commRep comment (~2190); friarsX pax 1960 (~2305).
+- js/booklet.js: extras '5aw' src (~334); proc-rogationes Easter-Tuesday case (~330).
+- js/names.js: syllables(), bishop().syl, gabc() Bishop, header, export.
+- data/friars.js: header; cal '60' lines removed; cal '39' made neutral; F37 cites.
+- tools/ashes/build.js (psalms said, accipere, 1960 = 1939, foot60 cites); regenerated data/ashes.js, gabc/op-ash-*.gabc.
+- tools/ashes/check.py (expectations: 1939 foot in both calendars).
+Tests (under the lock): node --check all; /tmp/B/chk.py 15 cases x 390/1300 (Ash Wed, Candlemas, Communion 1939/1960 low+conv,
+Dec25_3 1960, St Mark, procession links) bad 0, no console errors; /tmp/B/bish.py Exsultet Bishop 8/8 (diocese -> Andrea;
+none -> N.; Pope Leóne kept); mass_sweep cases 224 flagged 0; booklets (tools/ashes/books.py): Ash Wed 1960 priest/people,
+1939 choir, Candlemas 1960 priest, Pent7 1960 people, St Mark 1939 people: all ready to print, 0 chant/page errors.
+
+### Questions for Joseph (B, 3 Dec evening)
+11. 1960 Gloria/Credo/Ite (js/app.js rubrics60, R. 431-438, 471): by the 17:07 rule they should follow the 1939 rules (Te Deum
+    days, Credo by feast category) applied to the 1960 day; a larger change. Do it?
+12. preface60: the 1960 rules (e.g. R. 452: the Sacred Heart preface at its votive Mass all year; R. 446 a) beyond new feasts:
+    revert to the 1939 prefaces for days the 1939 Missal covers?
+13. The "one prayer of his choice on IV-class days" option (R. 423) in 1960: keep, or the 1939 rule (Rubr. gen. X.1)?
+14. The 1959 Holy Week rite offered in the 1960 calendar (builder option): keep as an option?
+
+## (earlier) RESUME (3 Dec ~14:30, wound down at Joseph's request; all 5 tasks done and tested)
 - PUSHED as v312: tasks 1-3 first part (Ash Wednesday, the Pope's name in chant, Corpus Christi procession).
 - Since v312, all tested, nothing pushed: Candlemas 1960 foot of the altar (M65 p. 382), the 1959 Holy Week rite in the
   builder (task 4), the 3 Corpus Christi responsories and Sacris solemniis (1st stanza) read from the page, the booklet

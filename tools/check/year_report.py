@@ -36,32 +36,46 @@ ROMAN = r'(?:I|II|III|IV|V|VI|VII|VIII|IX|X|XI|XII|XIII|XIV)'
 num_of = lambda name: (re.search(r'\b(' + ROMAN + r')\b', name or '') or [None, None])[1]
 
 
+_SC = os.path.join(OUT, 'sunday_commems2027.json')   # tools/check/sunday_commems.py (the page's commemorations on Sundays)
+SUNCOMM = json.load(open(_SC)) if os.path.exists(_SC) else {}
+
+
 def exp_kyriale(r, sec, cal):
     """(expected Mass number, expected Kyrie, why) by an independent reading of the rules; None where the rules leave it open."""
     c = r['computed']; k = c['key']; d = datetime.date.fromisoformat(r['date']); o = c['office']; R = c.get('rub', {})
     f = (d - easter(d.year)).days; sunday = d.weekday() == 6; pasch = 0 <= f <= 55
     if R.get('requiem'): return 'Requiem', 'Kyrie (Requiem)', 'Requiem'
+    if k == 'Quad6f': return None, None, 'Good Friday: no Ordinary (Missa Praesanctificatorum)'
     marian = c.get('isMarian'); why = []
     num = None
     if cal == '1939':
-        if sec.get(k) == 'votivae': num = 'V' if marian else 'VI'; why.append('votive (VI; V of Our Lady)')
+        # the rule of js/app.js kyriale39 (RULINGS.md 3 Dec 2026: Sundays; M39 Kyriale; G28 pp. 123*-136*), read again here
+        if sec.get(k) == 'votivae' and not marian: num = 'VI'; why.append('votive (VI)')
         elif o['key'] == k:
             rank, kind = o['rank'], o['kind']
             if rank == 'Tres Lectiones' and kind in ('feast', 'octday'): num = 'VII'; why.append('III lect. (VII)')
-            elif not R.get('gloria') and not sunday: num = 'VIII'; why.append('no Gloria, weekday (VIII)')
+            elif kind == 'temporal' and sunday and k != 'Pasc0':
+                major = bool(re.match(r'^(Adv[1-4]|7a|6a|5a|Quad[1-6]|Pasc1|Pent0)$', k))
+                cm = SUNCOMM.get(cal, {}).get(r['date'])
+                memo = cm is not None and any(re.match(r'Totum Duplex', x.get('rank') or '') or (x.get('kind') == 'octave' and (x.get('pv') or 0) >= 79) for x in cm)
+                if major: num = 'II'; why.append('Dominica major (II)')
+                elif cm is None: num = None; why.append('minor Sunday: commemorations not fetched (run sunday_commems.py)')
+                elif memo: num = 'II'; why.append('minor Sunday with a memory of a Totum Duplex / solemn octave (II)')
+                else: num = 'III'; why.append('Dominica minor (III)')
+            elif not R.get('gloria') and not sunday and kind in ('temporal', 'vigil'): num = 'VIII'; why.append('feria/vigil without Gloria (VIII)')
             elif marian or kind == 'bvmSat': num = 'V'; why.append('of Our Lady (V)')
+            elif sec.get(k) == 'votivae': num = 'VI'; why.append('votive (VI)')
+            elif kind == 'octave': num = 'VI' if (o.get('pv') or 0) <= 22 else 'III'; why.append('within an octave (VI simple, III solemn)')
+            elif kind == 'octday': num = 'II' if re.match(r'Octava( solemnis| solemnissima)?$', rank) else 'VI'; why.append('octave day')
             elif re.match(r'Totum Duplex (I|II) classis$', rank): num = 'I'; why.append(rank + ' (I, ruling)')
             elif rank == 'Totum Duplex': num = 'II'; why.append('Totum Duplex (II)')
             elif rank == 'Duplex': num = 'III'; why.append('Duplex (III)')
             elif rank in ('Semiduplex', 'Simplex'): num = 'VI'; why.append(rank + ' (VI)')
-            elif kind == 'octday': num = 'II' if re.match(r'Octava( solemnis| solemnissima)?$', rank) else 'VI'; why.append('octave day')
-            elif kind == 'octave': num = None; why.append('within an octave (III solemn / VI simple: not re-derived)')
-            elif sunday and c['temporal']['kind'] == 'sunday':
-                # II "Dominicis majoribus", III "Dominicis minoribus"; majores read as Advent, Septuagesima to Low Sunday
-                major = k.startswith('Adv') or -63 <= f <= 7
-                num = 'II' if major else 'III?'; why.append('Sunday ' + ('major (II)' if major else 'minor: G28 p. 126* says III unless mem. of a Tot. Dupl./solemn octave (II)'))
+            elif not R.get('gloria') and not sunday: num = 'VIII'; why.append('no Gloria, weekday (VIII)')
+        elif sec.get(k) == 'votivae': num = 'V' if marian else 'VI'; why.append('votive')
         elif sunday and c['temporal']['kind'] == 'sunday' and k == c['temporal']['key']:
             num = 'II'; why.append('Sunday Mass (not the office)')
+        elif not R.get('gloria') and not sunday: num = 'VIII'; why.append('no Gloria (VIII)')
     else:
         cls = o.get('cls') if o['key'] == k else ''
         if sec.get(k) == 'votivae': num = 'V' if marian else 'VI'; why.append('votive')
@@ -178,7 +192,7 @@ def main():
              ('missing', 'Masses of the day listed as "not available yet"'), ('empty', 'Empty sections / "not available yet" / not typeset'),
              ('chant', 'Chants that do not draw'), ('english', 'Missing English'), ('text', 'Conclusions, punctuation, placeholders'),
              ('rubline', 'Rubric line'), ('win', 'Mass shown differs from the engine'), ('struct', 'Readings / orations missing'),
-             ('kyr', 'Kyriale: differs from the rules'), ('kyr_q', 'Kyriale: open question (Dominicae minores)'),
+             ('kyr', 'Kyriale: differs from the rules'), ('kyr_q', 'Kyriale: open question (Dominicae minores; obsolete since the rule of 3 Dec)'),
              ('lg', 'Last Gospel (1939): differs'), ('lg_info', 'Last Gospel (1939): depends on the day\'s Masses'), ('lg_list', 'Last Gospel (1939): every proper one')]
     with open(os.path.join(OUT, 'year2027_findings.md'), 'w') as f:
         f.write('# Raw findings, year 2027 (days read: %s)\n' % stats)

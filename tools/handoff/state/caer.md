@@ -14,6 +14,18 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   {N} = page break (shown as [p. N] in the Latin); footnotes are their own pair (#caer-<n>-n1) after their paragraph;
   printer's slips kept as printed (list below).
 
+## FILES FOR THE BIG PUSH (helper A, 3 Dec ~17:40; add to helper 7's list below)
+- tools/caer/text/p2c1a2.txt, p2c1a3.txt, p2c1a4.txt, p2c1a5.txt (all new)
+- tools/rubrics/caer.py (ORDER: p2c1a2-p2c1a5 after p1c2a4; intro names the altar, vestments, organ, bells), rubrics.html,
+  data/rubtext.js (rebuilt)
+- data/friars.js (F73, F74, F76, F77, F78, F79 new; F23 text + cite), tools/friars/rubrics.md
+- js/app.js (3 edits, exact lines): friarsX, the line after `if (x === 'sun3')`: comment + `if (x === 'cappa') return ...`;
+  procOf, after the S0202 line: 2 comment lines + `if (key === 'S1102') return {id: 'defuncti', ..., after: true};`;
+  drawMass, before `buildJump(main);`: comment + `if (proc && proc.after) main.appendChild(...)` (the link after the Mass)
+- tools/proc/proc_data.py (new section 'defuncti', appended at the end), tools/proc/build_proc.py (one line: item 'note'),
+  processions.html (rebuilt)
+- tools/caer/toc.md, tools/caer/ids.md, tools/handoff/state/caer.md
+
 ## FILES FOR THE BIG PUSH (helper 7, final 3 Dec; Joseph wants one push at the end)
 - tools/caer/text/p2c2a3.txt (new), tools/caer/text/p4c1a1.txt (new), tools/caer/text/p3c2a2.txt (new),
   tools/caer/text/p4c1a7.txt (changed: now whole)
@@ -80,6 +92,39 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   read on page images rendered without OCR, /tmp/caerw/pgtmp/). [batch 27, helper 7; file p3c2a2.txt; in ORDER before p3c2a3].
   The book's italic sub-headings (De Defectu panis, ...) are their own sections (#caer-p3-c2-a2-s1a ... -s4g). No friars' lines
   (the priest's part only). Chrome: anchors resolve, no dup ids, no errors.
+
+- Pars II c.1 a.2-a.5 (altar furnishings, vestments and colours, organ, bells): nn. 488-631, pp. 137-176 (pdf 153-192).
+  [batch 28, helper A; files p2c1a2-p2c1a5.txt; OCR run under the lock; every line proofread on /tmp/caer/pg/NNN.png halves
+  (/tmp/caerw/hNNNa/b.png); uncertain digits at 400 dpi]. Art. III begins at n. 534 (toc said 539), Art. IV at n. 574.
+  Footnote of a § heading: put after the paragraph before it, its English beginning "[Note to the heading of §. II.]"
+  (#caer-540-n2, #caer-575-n1). "Cærem. C." / "Cær. C." = the Ceremonial of Ciantes (n. 583 note: "Cæremoniale Ciantes").
+  Friars: F73 (organ, rKy), F74 (Credo never on the organ), F76 (no organ at Requiems), F77 (organ at the elevation), F78
+  (cappa at Mass, new friarsX 'cappa'), F23 + n. 588. Chrome both widths, both calendars, fr=1/0: OK, no errors; mass_sweep
+  "cases 224 flagged 0" (PORT=8765: its default 8768 server had gone).
+- Joseph's 14:12 ruling 1 (the All Souls procession): processions.html#defuncti (Processionarium pp. 292-300: the rubrics,
+  the eight stations with responsories, Gospels, versicles and prayers, the Libera me with its five verses, Kyrie, Pater,
+  the closing prayers, De profundis), words only, the notes not yet typeset (a site note says so); Mass page: procOf S1102
+  ("After Mass", link at the head and again after the end of the Mass), friars' line F79 (x 'key:S1102'). Only on S1102:
+  M39 p. 609 says the sung Mass is the first ("eamdem adhibeat, qui Missam cum cantu celebrat"); S1102_2/_3 are read Masses.
+  Both calendars (Joseph 17:07: processions follow the 1939 books). Chrome: S1102 1939 2026-11-02 and 1960 2027-11-02 OK.
+
+## RESUME HERE (helper A "Mass helper", 3 Dec ~17:40)
+- DONE: the whole Caeremoniale list of helper 4 is now on the page (Pars II c.1 a.2-a.5 was the last part). Joseph's 14:12
+  ruling 1 (All Souls procession) done. See Done and FILES FOR THE BIG PUSH (helper A).
+- PROPOSED FIXES (not applied: data changes go through tools/audit/fixes; the Mass page differs from the books):
+  1. Colours of votive Masses (Mass page header): C47pass (de Poenis seu Passione) shows Red; M39 p. 56 n. 4 "In Missis votivis
+     de Passione Domini ... [violaceo]" and Caer. n. 562 p. 159: Violet. C104s (tempore mortalitatis) shows White; M39 p. 56 n. 4
+     "Pro vitanda mortalitate" and Caer. n. 562: Violet. C89s (in electione Summi Pontificis) shows White; M39 p. 56 n. 2 "in
+     Missa pro eligendo summo Pontifice" and Caer. n. 559 p. 158: Red. Fix: "color" in data/masses.js via a fixes json
+     (C47pass "red" -> "violet"; C104s, C89s add "violet", "red"); both calendars (Joseph 17:07). Possibly also C93s (pro
+     Fidei propagatione, White now): M39 n. 4 "et pro ceteris hujusmodi" (violet) -> question for Joseph.
+  2. Maundy Thursday (holyweek.html, data/holyweek.js): nothing says that all the bells are rung during the Gloria and then
+     silent (the clapper) until the Gloria of Holy Saturday (Caer. nn. 617-619, p. 173; the Holy Saturday text already says the
+     bells "silent since Maundy Thursday" ring again). Proposed: one rubric line at the Gloria of Quad6h, after checking M39.
+  3. Booklets (js/booklet.js extrasOf, helper C's lane): the All Souls procession (proc-defuncti, after Mass) is not yet in the
+     booklets; loadProc reads word-only pieces only for 'corpus' (would need 'defuncti' too) and posture() says "Before Mass".
+- STILL OPEN: the chant of the procession's responsories (Processionarium pp. 245-262, 285-288): to typeset (GregoBase
+  Dominican scores first; the a1-a4 Antiphonarium gabc in tools/chant/pieces is post-conciliar, reference only).
 
 ## Resume here (helper 7 "Mass helper", stopped 3 Dec at Joseph's request: wind down)
 - DONE and tested (not pushed): II c.2 a.3, IV c.1 a.1, IV c.1 a.7 (whole), III c.2 a.2. See "FILES FOR THE BIG PUSH".
@@ -196,6 +241,12 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - Helper 7 (p3c2a2): n. 1164 "cujus cappa" (= cuppa; said in the English); n. 1180 closing » with no opening «;
   n. 1192 printed "192." (key 1192); n. 1135 printed without its main clause; n. 1175 "dessiccatæ". Normalised: n. 1175
   "done cspecies", n. 1183 "1183.Si".
+- Helper A (p2c1a2-a5): n. 509 closing » with no opening «; n. 506 "Pulla" (= Palla; the italic a/u, said in the English);
+  n. 552b "coopertur" (= cooperitur, said in the English); n. 536 note "Fratre Sacerdotes" (= Fratres; said in the English);
+  n. 539 "Dalmatica, (V. n.° 551.)"; n. 521 note 2 closing « for »; n. 547 2nd item and nn. 548, 626 quotations not closed;
+  n. 560 and n. 589 closing » with no opening « (said in the English); n. 550 "Defuncti. vel"; n. 574 "BB. P. N. Dominici";
+  n. 605 "cœteris"; n. 630 "dum cantatur. ℟. Libera"; n. 595 "Unde :."; the colour lists (nn. 554-561) open each item with «
+  and close only here and there (kept; said once in the English of n. 554). n. 513 "Pascha,. vid."
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
 - n. 1607 "(V. n.° 194.)" (OCR 195); n. 1614 "n.° 151 B." (OCR 154; 151 at 400 dpi); n. 1363 "n.° 305" (OCR 303; 305 at 400
   dpi); n. 711 "V. Litt. Mag. Ord. n. XI. XII. XIII.)"; n. 1634d "(V. n.° 417. 419.)".
@@ -212,6 +263,9 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - n. 1983b note: "25 Apr. 1781" (the 7 is broken), "4 Maii 1686" (could be 1696).
 - n. 417 note: "5 Martii 1761" (could be 3), "Ita dec." (could be decr.).
 - n. 438 "SS. Patroni" (a superscript after SS. is blurred); n. 452 "15. Dec. 1691" (could be 1694).
+- Helper A: n. 491 note 2 "16. Jun. 1663" (could be 1603); n. 601 note "15. Sept. 1564" (so printed, as far as can be read at
+  400 dpi; the S.R.C. dates from 1588, so probably 1864: said in the English); n. 512 note "22. Januar. 1701"; n. 569 "Salmant.
+  1551".
 ## Footnote ids
 - A footnote's id is its order under the paragraph (#caer-1324-n2 is the 2nd note of n. 1324, printed "(1)" on p. 385, because
   the book numbers notes per page).
@@ -224,11 +278,15 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   them without a new anchor in js/app.js. Add one (e.g. an ordo strip before part pr), or leave these on rubrics.html only?
 - Q-C2 ANSWERED (Joseph 09:59: they show in 1960 too; kept). Was: (helper 5) The new Lent/Candlemas friars' lines (F52-F56) show in both calendars, as helper 4's F48-F51 do, citing only
   the 1869 Caeremoniale (M65 says nothing of them). Keep them for 1960, or 1939 only?
-- Q-C4 (helper 7) All Souls: the procession with stations in the cloister and cemeteries (Caer. nn. 1689-1693, pp. 500-502)
+- Q-C4 ANSWERED (Joseph 14:12, ruling 1: draw it after the All Souls Mass; done by helper A). Was: (helper 7) All Souls: the procession with stations in the cloister and cemeteries (Caer. nn. 1689-1693, pp. 500-502)
   does not say at what hour it is made ("Hora igitur Processionis"), so it has no friars' line on the Mass page (the weekly
   procession for the dead, F62, is after Mass by n. 1999 ff.). Draw it after the All Souls Mass, or leave it on rubrics.html?
 - Q-C5 (helper 7) 15 Aug. 2027 is the third Sunday: the page shows both the Assumption procession after Terce (F69, n. 1667)
   and the Blessed Sacrament procession after Mass (F58, n. 1739). The book gives no rule for their meeting; both kept.
+- Q-C6 (helper A) Votive Mass "pro Fidei propagatione" (C93s): white on the Mass page; M39 p. 56 n. 4 gives violet to a list
+  of votive Masses "et pro ceteris hujusmodi". Violet for it too?
+- Q-C7 (helper A) The organ (Caer. n. 579) may also play at Mass on Simples and simple octave days outside Advent and Lent;
+  the friars' line F73 shows only on Sundays and Doubles. Extend it (needs a "Simple" condition in js/app.js)?
 - Q-C3 (helper 5) DONE: the duplicate F48 (Low Mass last Gospel) is now F57; nothing reads the id.
 
 ## Helper 2 log (3 Dec)

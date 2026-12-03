@@ -5,7 +5,8 @@
 // "Die installationis ..."); with no diocese chosen his name stays N. In chant the Pope's name is sung too (Joseph, RULINGS.md
 // 3 Dec 2026 09:05: "the chant sings the Pope's name too (as the text already does), not N."): gabc() below, applied by
 // js/app.js renderInto (Mass, Holy Week, booklets) and by processions.html (tools/proc/build_proc.py RENDER). The bishop's
-// name in chant (the Exsultet's "Antístite nostro N.") is not changed (no ruling yet).
+// name in chant is sung too (Joseph, RULINGS.md 3 Dec 2026 14:12, answer 6: "sing the Bishop's name too (like the Pope's)"):
+// the Exsultet's "Antístite nostro N.", when a diocese is chosen in Settings (else N. stays).
 (function () {
   'use strict';
   // the Pope: Leo XIV, elected 8 May 2025. A new Pope is changed here only: the cases, and their syllables for the chant
@@ -27,6 +28,33 @@
     if (/i$/.test(g)) { s = g.slice(0, -1); return {nom: s + 'us', abl: s + 'o', acc: s + 'um'}; }
     return {nom: g, abl: g, acc: g};          // David, Bruce, Earl: as written
   }
+  // the syllables of a Latin name, for the chant (hyphens between them), in the books' way of dividing: a single consonant
+  // goes with the vowel after it, of two the first stays, of three the last two go on (An-sga-ri-o), a mute with l or r,
+  // ch, ph, th, gn, and s with a consonant go together (as the chant books divide no-stro, An-tí-sti-te, Chri-sto-phe-ro); æ, œ, au are one vowel, ë is a vowel of its own; i or j before a vowel at the start of the
+  // name, or between vowels, is a consonant. Names that the Ordo gives undeclined (English) are written as they are sung.
+  var SYL_AS_IS = {Earl: 'Earl', Bruce: 'Bruce', David: 'Da-vid'};
+  function syllables(w) {
+    if (SYL_AS_IS[w]) return SYL_AS_IS[w];
+    var V = /[aeiouyæœëáéíóúýǽ]/i, ch = w.split(''), units = [], i = 0;
+    while (i < ch.length) {   // vowels (diphthongs as one) and consonants
+      var c = ch[i], n = ch[i + 1] || '', lc = c.toLowerCase();
+      var cons = !V.test(c) || ((lc === 'i' || lc === 'j') && V.test(n) && (i === 0 || V.test(ch[i - 1] || ''))) ||
+        (lc === 'u' && /[qg]/i.test(ch[i - 1] || '') && V.test(n) && lc !== n);
+      if (!cons && /^(au|ae|oe)$/i.test(c + n)) { units.push({v: true, s: c + n}); i += 2; continue; }
+      units.push({v: !cons, s: c}); i++;
+    }
+    var out = [], cur = '', pend = '';
+    units.forEach(function (u) {
+      if (!u.v) { pend += u.s; return; }
+      if (!cur && !out.length) { cur = pend + u.s; pend = ''; return; }
+      var p = pend.toLowerCase(), keep = '', go = pend;
+      if (p.length === 2 && !/^([bcdgpt][lr]|ch|ph|th|gn|qu|s[bcdgmnpqt])$/.test(p)) { keep = pend.slice(0, 1); go = pend.slice(1); }
+      else if (p.length >= 3) { keep = pend.slice(0, p.length - 2); go = pend.slice(-2); }
+      out.push(cur + keep); cur = go + u.s; pend = '';
+    });
+    out.push(cur + pend);
+    return out.join('-');
+  }
   function bishop() {
     var d = '', on = false;
     try { d = localStorage.getItem('diocese') || ''; on = /^US-/.test(localStorage.getItem('province') || ''); } catch (e) {}
@@ -35,7 +63,7 @@
     var parts = b.gen.split(/\s+/), first = parts[0], k = decline(first);
     // the Christian name only, as in the Canon ("Antístite nostro Ansgário"; Joseph, 2 Dec.: "just the first name")
     var en = EN[k.nom] || k.nom;
-    return {abl: k.abl, acc: k.acc, en: en.replace(/\s+/g, ' ').trim(), arch: b.arch};
+    return {abl: k.abl, acc: k.acc, en: en.replace(/\s+/g, ' ').trim(), arch: b.arch, syl: {abl: syllables(k.abl)}};
   }
   function pope(d) { return (!d || d >= POPE.since) ? POPE : null; }
   // replace in one string; d = the date of the liturgy, if known
@@ -66,7 +94,8 @@
   //    the reciting note): each syllable on the reciting note: Le(h)ó(h)ne(h)
   //  - the processions' prayer for the Pope (tools/proc/gabc/ex_papa; Processionarium O.P. 1913, p. 134: "fámulum tuum N.
   //    quem", N. on the reciting note): the accusative, each syllable on it: Le(h)ó(h)nem(h)
-  // Only these contexts are touched; any other N. (a Saint, the Bishop, the King) stays as printed.
+  //  - the Bishop in the Exsultet (gabc() below; Joseph 3 Dec 14:12, answer 6)
+  // Only these contexts are touched; any other N. (a Saint, the King) stays as printed.
   function gsyl(w) { return w.split(' ').map(function (x) { return x.split('-'); }); }
   function accIn(word) { for (var i = word.length - 1; i >= 0; i--) if (/[áéíóúýǽ]/.test(word[i])) return i; return word.length >= 2 ? word.length - 2 : 0; }
   function sung(w, note, low, punct) {
@@ -81,7 +110,12 @@
   var below = function (n) { return String.fromCharCode(n.charCodeAt(0) - 1); };
   function gabc(g, d) {
     var p = pope(d === undefined && window.OPNamesDate ? window.OPNamesDate() : d);
-    if (!g || !p || !p.syl || g.indexOf('N.') < 0) return g;
+    if (!g || g.indexOf('N.') < 0) return g;
+    // the Bishop, the Exsultet (gabc/op-exsultet-5; Officium Hebdomadæ Sanctæ O.P. 1927, p. 267: "et Antístite nostro N."
+    // under three notes on the reciting note, as the Pope's): each syllable of his name on the reciting note
+    var b = bishop();
+    if (b && b.syl) g = g.replace(/(An\(([a-m])\)tí\(\2\)sti\(\2\)te\(\2\) no\(\2\)stro\(\2\) )<i>N\.<\/i>\(\2\2\2\)/g, function (m, pre, n) { return pre + sung(b.syl.abl, n); });
+    if (!p || !p.syl) return g;
     return g
       .replace(/(Pa\(([a-m])\)pa\(\2\) nos\(\2\)tro\(\2\) )N\.;\(\2\)/g, function (m, pre, n) { return pre + sung(p.syl.abl, n, below(n), ';'); })
       .replace(/(Pa\(([a-m])\)pa\(\2\) no\(\2\)stro\(\2\) )<i>N\.<\/i>\(\2\2\2\)/g, function (m, pre, n) { return pre + sung(p.syl.abl, n); })
@@ -119,5 +153,5 @@
     if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
   }
   // merged into js/cal.js's OPNames (la, en: the names of the days), which the Office page uses; replacing it broke the Office
-  window.OPNames = Object.assign(window.OPNames || {}, {fill: fill, gabc: gabc, bishop: bishop, pope: pope, decline: decline, refresh: schedule});
+  window.OPNames = Object.assign(window.OPNames || {}, {fill: fill, gabc: gabc, bishop: bishop, pope: pope, decline: decline, syllables: syllables, refresh: schedule});
 })();

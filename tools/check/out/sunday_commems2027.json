@@ -1,0 +1,794 @@
+{
+"1939": {
+"2027-01-03": [
+{
+"key": "Nat2",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+},
+{
+"key": "S0103b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+},
+{
+"key": "S1228",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-01-10": [
+{
+"key": "Epi1",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+},
+{
+"key": "Epi",
+"rank": "",
+"kind": "octave",
+"pv": 87
+}
+],
+"2027-01-17": [
+{
+"key": "S0117",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-01-24": [
+{
+"key": "S0124b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-01-31": [
+{
+"key": "S0131",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-02-07": [
+{
+"key": "S0207",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-02-14": [
+{
+"key": "S0216b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-02-21": [],
+"2027-02-28": [
+{
+"key": "S0228b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+}
+],
+"2027-03-07": [],
+"2027-03-14": [],
+"2027-03-21": [
+{
+"key": "S0321",
+"rank": "Totum Duplex",
+"kind": "feast",
+"pv": 60
+}
+],
+"2027-03-28": [],
+"2027-04-04": [
+{
+"key": "S0404",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-04-11": [
+{
+"key": "S0411",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-04-18": [
+{
+"key": "Pasc2w",
+"rank": "",
+"kind": "octave",
+"pv": 25
+}
+],
+"2027-04-25": [
+{
+"key": "Pasc4",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+}
+],
+"2027-05-02": [
+{
+"key": "S0502",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-05-09": [
+{
+"key": "Asc",
+"rank": "",
+"kind": "octave",
+"pv": 25
+},
+{
+"key": "S0509",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-05-16": [
+{
+"key": "S0516",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-05-23": [
+{
+"key": "Pent1",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+}
+],
+"2027-05-30": [
+{
+"key": "CorpusChristi",
+"rank": "",
+"kind": "octave",
+"pv": 87
+},
+{
+"key": "S0530b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+}
+],
+"2027-06-06": [
+{
+"key": "SCJ",
+"rank": "",
+"kind": "octave",
+"pv": 25
+},
+{
+"key": "S0606",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-06-13": [
+{
+"key": "S0613",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-06-20": [
+{
+"key": "S0620b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+}
+],
+"2027-06-27": [
+{
+"key": "S0624",
+"rank": "",
+"kind": "octave",
+"pv": 22
+}
+],
+"2027-07-04": [
+{
+"key": "S0629",
+"rank": "",
+"kind": "octave",
+"pv": 25
+}
+],
+"2027-07-11": [
+{
+"key": "S0711",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-07-18": [
+{
+"key": "S0718",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-07-25": [
+{
+"key": "Pent10",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-08-01": [
+{
+"key": "S0801",
+"rank": "Totum Duplex",
+"kind": "feast",
+"pv": 60
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-08-08": [
+{
+"key": "S0808b",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+},
+{
+"key": "S0804",
+"rank": "",
+"kind": "octave",
+"pv": 25
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-08-15": [
+{
+"key": "Pent13",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+}
+],
+"2027-08-22": [
+{
+"key": "Pent14",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+},
+{
+"key": "S0815",
+"rank": "Octava solemnis",
+"kind": "octave",
+"pv": 79
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-08-29": [
+{
+"key": "S0829",
+"rank": "Totum Duplex",
+"kind": "feast",
+"pv": 60
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-09-05": [],
+"2027-09-12": [
+{
+"key": "G566",
+"rank": "Totum Duplex",
+"kind": "feast",
+"pv": 60
+}
+],
+"2027-09-19": [
+{
+"key": "S0919",
+"rank": "Duplex",
+"kind": "feast",
+"pv": 50
+}
+],
+"2027-09-26": [
+{
+"key": "S0926b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+}
+],
+"2027-10-03": [
+{
+"key": "Pent20",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+},
+{
+"key": "S1012b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+}
+],
+"2027-10-10": [
+{
+"key": "Pent21",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+},
+{
+"key": "S1007",
+"rank": "Octava",
+"kind": "octave",
+"pv": 79
+}
+],
+"2027-10-17": [],
+"2027-10-24": [
+{
+"key": "S1024",
+"rank": "Totum Duplex",
+"kind": "feast",
+"pv": 60
+},
+{
+"key": "Dedicatio",
+"rank": "",
+"kind": "octave",
+"pv": 22
+}
+],
+"2027-10-31": [
+{
+"key": "Epi4r",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+},
+{
+"key": "S1031",
+"rank": "Totum Duplex",
+"kind": "feast",
+"pv": 60
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-11-07": [
+{
+"key": "S1107b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+},
+{
+"key": "S1101",
+"rank": "",
+"kind": "octave",
+"pv": 25
+}
+],
+"2027-11-14": [
+{
+"key": "S1114b",
+"rank": "Semiduplex",
+"kind": "feast",
+"pv": 40
+},
+{
+"key": "",
+"rank": "Memoria",
+"kind": "memoria",
+"pv": -1
+}
+],
+"2027-11-21": [
+{
+"key": "S1121",
+"rank": "Totum Duplex",
+"kind": "feast",
+"pv": 60
+}
+],
+"2027-11-28": [],
+"2027-12-05": [],
+"2027-12-12": [
+{
+"key": "S1208",
+"rank": "",
+"kind": "octave",
+"pv": 25
+}
+],
+"2027-12-19": [],
+"2027-12-26": [
+{
+"key": "Nat1",
+"rank": "",
+"kind": "sunday",
+"pv": 0
+},
+{
+"key": "Dec25_3",
+"rank": "",
+"kind": "octave",
+"pv": 25
+}
+]
+},
+"1960": {
+"2027-01-03": [
+{
+"key": "S0103b",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-01-10": [],
+"2027-01-17": [
+{
+"key": "S0117",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-01-24": [
+{
+"key": "",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-01-31": [
+{
+"key": "S0131",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-02-07": [
+{
+"key": "S0207",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-02-14": [
+{
+"key": "S0214",
+"rank": "III classis",
+"kind": "feast",
+"pv": 23
+},
+{
+"key": "",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-02-21": [],
+"2027-02-28": [],
+"2027-03-07": [],
+"2027-03-14": [],
+"2027-03-21": [
+{
+"key": "S0321",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-03-28": [],
+"2027-04-04": [
+{
+"key": "S0404",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-04-11": [
+{
+"key": "S0411",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-04-18": [],
+"2027-04-25": [
+{
+"key": "S0425",
+"rank": "II classis",
+"kind": "feast",
+"pv": 16
+},
+{
+"key": "Litaniis",
+"rank": "",
+"kind": "litany",
+"pv": 30
+}
+],
+"2027-05-02": [
+{
+"key": "S0502",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-05-09": [
+{
+"key": "S0509",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-05-16": [],
+"2027-05-23": [],
+"2027-05-30": [],
+"2027-06-06": [
+{
+"key": "S0606",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-06-13": [
+{
+"key": "S0613",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-06-20": [],
+"2027-06-27": [],
+"2027-07-04": [],
+"2027-07-11": [
+{
+"key": "S0711",
+"rank": "III classis",
+"kind": "feast",
+"pv": 23
+}
+],
+"2027-07-18": [
+{
+"key": "S0718",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-07-25": [
+{
+"key": "S0725",
+"rank": "II classis",
+"kind": "feast",
+"pv": 16
+},
+{
+"key": "",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-08-01": [
+{
+"key": "",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-08-08": [
+{
+"key": "S0808b",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+},
+{
+"key": "",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-08-15": [
+{
+"key": "Pent13",
+"rank": "",
+"kind": "sunday",
+"pv": 15
+}
+],
+"2027-08-22": [
+{
+"key": "S0822",
+"rank": "II classis",
+"kind": "feast",
+"pv": 16
+},
+{
+"key": "",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-08-29": [
+{
+"key": "S0829",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+},
+{
+"key": "",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-09-05": [],
+"2027-09-12": [
+{
+"key": "G566",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-09-19": [
+{
+"key": "S0919",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-09-26": [],
+"2027-10-03": [
+{
+"key": "S1003",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-10-10": [],
+"2027-10-17": [],
+"2027-10-24": [
+{
+"key": "S1024",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-10-31": [
+{
+"key": "",
+"rank": "",
+"kind": "memoria",
+"pv": 99
+}
+],
+"2027-11-07": [],
+"2027-11-14": [],
+"2027-11-21": [
+{
+"key": "S1121",
+"rank": "III classis",
+"kind": "feast",
+"pv": 24
+}
+],
+"2027-11-28": [],
+"2027-12-05": [],
+"2027-12-12": [],
+"2027-12-19": [],
+"2027-12-26": [
+{
+"key": "S1226",
+"rank": "II classis",
+"kind": "feast",
+"pv": 16
+}
+]
+}
+}

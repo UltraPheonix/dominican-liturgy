@@ -659,7 +659,9 @@
   // Quatuor Temporum mensis septembris est ordine quarta), quam sequitur memoria forte occurrens, et, omissis sequentibus
   // lectionibus cum suis versibus et orationibus, statim subiungitur ultima lectio seu Epistola cum sequenti tractu vel Alleluia"
   var EMBSAT = /^(Adv3s|Quad1s|Pent0s|EmbSatSept)$/;
-  function short429ok() { return cal60() && !!state.date && EMBSAT.test(state.key) && !HWP; }
+  // not offered (Joseph, RULINGS.md 3 Dec 2026 17:07: 1960 = the calendar and missing prayers only; the Missal of 1939 reads
+  // every lesson of the Ember Saturday at every Mass)
+  function short429ok() { return false && cal60() && !!state.date && EMBSAT.test(state.key) && !HWP; }
   function short429() { return short429ok() && state.short === '1'; }
   // the votive form of a Mass: VPA above, or a feast's own "In Missis votivis" form in masses.js "vot" (C3, 2 Dec.)
   function vpaOf(key) { return VPA[key] || (D.masses[key] && D.masses[key].vot) || null; }
@@ -868,48 +870,73 @@
   // generales Missalis, cited "R." with the O.P. number; tools/cal60/m65_rubricae_ocr.txt)
   var LORD60 = /\bDomini\b|Christi|Iesu|Jesu|Crucis|Transfigur|Baptism|Salvatoris|Familiae|Familiæ/;
   var APOST60 = /Apost|App\.|\bAp\.|Evangel|Cathedra|Barnab|Matthi|Marci|Lucae|Lucæ/;
+  // The 1960 calendar: the Gloria, the Credo and the dismissal by the rules of the Missal of 1939 (Rubricae generales IX.2, XIV,
+  // XVI.1; teDeumDay, credoDay above) applied to the day as the 1960 calendar gives it (Joseph, RULINGS.md 3 Dec 2026 17:07 and
+  // 17:35, answer 11: "the 1960 Gloria, Credo and Ite/Benedicamus follow the 1939 rules applied to the 1960 day"). Where a
+  // 1939 rule needs a rank the 1960 calendar lacks, the nearest 1960 class: a feast of the I, II or III class is taken as a
+  // Duplex (the Te Deum, so the Gloria, in every season); a Memoria or the Mass of a commemorated saint as a Simplex (the Gloria
+  // outside Septuagesima-Lent); the 1960 octaves are those of Christmas, Easter and Pentecost (the 1939 octaves of the
+  // Epiphany, the Ascension, Corpus Christi and the Sacred Heart are not days of Credo in 1960, save their first day).
+  // "Ite, missa est dicitur quotiescumque dictum est Gloria in excelsis. Et dum non dicitur, ejus loco dicitur Benedicamus
+  // Domino" (XVI.1). (The earlier rules of M65 R. 393-394, 437-438, 471 are no longer used.)
+  function teDeum60(r, d) {
+    var o = r.office, t = r.temporal, sept = inSeptLent(d);
+    if (o.kind === 'temporal') {
+      if (t.kind === 'feast' || t.kind === 'octave') return true;
+      if (t.kind === 'sunday') return t.season !== 'adv' && !sept;
+      return false;                                        // ferias and vigils of the Time
+    }
+    if (o.kind === 'vigil') return false;
+    if (o.kind === 'bvmSat') return !sept;
+    if (o.kind === 'feast') return true;                   // I-III class (as Duplex)
+    return !sept;                                          // a Memoria (as Simplex)
+  }
+  function credo60(r, d) {
+    var t = r.temporal, o = r.office, f = diffDays(d, easter(d.getFullYear())), md = (d.getMonth() + 1) * 100 + d.getDate();
+    if (d.getDay() === 0) return true;
+    if (md >= 1225 || md === 101 || md === 106) return true;                       // the octave of Christmas; the Epiphany
+    // the feasts of the Lord kept by the 1960 calendar as feasts of the Time (1939: c in rubricsOf; the Baptism, 13 Jan., in
+    // place of the octave day of the Epiphany; the Holy Family; the Holy Name)
+    if (o.kind === 'temporal' && t.kind === 'feast' && /^(Jan1|Nat2|Epi|Epi1|S0113|Asc|Pent1|CorpusChristi|SCJ|ChristusRex|Pasc0|Pent0|Dec25_3)$/.test(t.key)) return true;
+    if (f === -3 || (f >= 0 && f <= 7) || f === 39 || (f >= 49 && f <= 56) || f === 60 || f === 68) return true;
+    if (o.kind === 'feast' && /^Patron/.test(o.patron || '')) return true;          // XIV: "In singulis festis Patronorum loci"
+    // the feast as the Missal of 1939 names it (its Kalendarium, data/kalendar39.js), for the list of XIV; else the 1960 title
+    var tt = (o.key && title39(o.key)) || o.title || '';
+    return o.kind === 'feast' && CREDO_FEAST.test(tt) && !/(Matris|Patris) B\. Mari/.test(tt);
+  }
+  var KALT39 = null;
+  function title39(key) {
+    if (!KALT39) { KALT39 = {}; var K = window.KAL39 || {}; Object.keys(K).forEach(function (md) { K[md].forEach(function (e) { if (e[2] && !KALT39[e[2]]) KALT39[e[2]] = e[0]; }); }); }
+    return KALT39[key] || '';
+  }
   function rubrics60(key, d) {
     var r = mr().day(d), o = r.office, t = r.temporal;
-    var said = r.masses.some(function (x) { return x.key === key; }) || r.temporal.keys.indexOf(key) >= 0 || key === o.key;
-    // a Mass not of the day, said as a votive Mass of the IV class (R. 352): no Gloria, save Our Lady's Mass on a Saturday
-    // (R. 353 a); never the Credo (R. 353 c); "Ite, missa est" (R. 471)
-    // (a feast of the Time in its votive form, masses.js "vot", is such a Mass too: C3, 2 Dec.)
-    if (!said) return isTemporal(key) && !votivePA(key) ? null : {gloria: key === 'C79s' && d.getDay() === 6, credo: false, dismiss: 'ite', votive: 4};
     if (/^Quad6[hfs]$/.test(key)) return null;                    // Holy Week in the rite of 1939 (Joseph, 29 Nov.)
-    var f = diffDays(d, easter(d.getFullYear())), md = (d.getMonth() + 1) * 100 + d.getDate(), sun = d.getDay() === 0;
-    var tt = clean(D.masses[key] ? D.masses[key].title : '') + ' ' + (o.title || '');
-    var isOffice = key === o.key || (o.kind === 'temporal' && key === t.key);
-    var g, c;
-    // R. 393-394: the Gloria where the Te Deum is said at Matins (Sundays and feasts outside the violet seasons, the octaves,
-    // the ferias of Christmastide and Paschaltide, Our Lady on Saturday), in feast Masses, never with violet
-    var violet = t.season === 'adv' || (f >= -63 && f < 0 && key !== 'Quad6h') || /^(EmbWedSept|EmbFriSept|EmbSatSept|Litaniis)$/.test(key) ||
-      (o.kind === 'vigil' && isOffice && !(f >= 0 && f <= 48) && key !== 'Pasc6s') || key === 'Dec24';
-    if (isOffice && o.kind === 'temporal') {
-      var ferIV = t.kind === 'feria' && t.cls === 'IV' && !(t.season === 'nat' || t.season === 'epi' && md <= 113 || t.season === 'pasch');
-      g = !violet && !ferIV;
-      // R. 437: the Creed on Sundays, the feasts of the I class, the octaves of Christmas, Easter and Pentecost
-      c = sun || (t.cls === 'I' && t.kind !== 'feria' && t.kind !== 'vigil') || t.kind === 'octave' || /^(Jan1|Nat2|Epi1|S0113)$/.test(key) && isOffice && (t.kind !== 'feria');
-    } else if (o.kind === 'bvmSat' && key === 'C79s') { g = true; c = false; }
-    else if (isOffice) {
-      // a feast keeps its Gloria in Advent and Septuagesima-Lent: the Te Deum is said at its Matins (R. 393 a) and its colour
-      // is not violet (R. 394 b); only a violet Mass of the day (vigil, Ember day, Rogations, 24 Dec.) omits it (year_check, 3 Dec.)
-      g = !(violet && (o.kind === 'vigil' || key === 'Dec24' || /^(EmbWedSept|EmbFriSept|EmbSatSept|Litaniis)$/.test(key)));
-      var cls = o.cls;
-      c = sun || cls === 'I' || (cls === 'II' && (LORD60.test(tt) || isMarian(key))) || APOST60.test(tt) && !/Commemoratio S\. Pauli|Conversio/.test(tt) ||
-        (t.kind === 'octave' && (t.season === 'nat' || t.season === 'pasch'));
-      if (o.kind === 'vigil') c = false;
-    } else {
-      // a Mass "festive in the wider sense" (R. 269-270: of a Memoria, or of a feast commemorated) or the Mass of the feria.
-      // M65 R. 393 b: "Hymnus Glória in excélsis dicitur: ... b) in Missis festivis de quibus n. 269", whatever the season;
-      // R. 394 b omits it only "in omnibus Missis in quibus adhibetur color violaceus indumentorum", which a saint's Mass never
-      // is (e.g. 17 Feb. 2026, a IV class feria of Septuagesima: the Mass of the Memoria S0217b, R. 270 b). A feast said from
-      // its Common (no key of its own) is festive too. The Mass of the feria and the Rogations keep the season's rule.
-      var festive = !isTemporal(key) && r.temporal.keys.indexOf(key) < 0 && !/^(Litaniis|EmbWedSept|EmbFriSept|EmbSatSept)$/.test(key);
-      g = festive || (!violet && !(r.temporal.keys.indexOf(key) >= 0 && t.cls === 'IV' && !(t.season === 'pasch' || t.season === 'nat')));
-      c = sun || (t.kind === 'octave' && (t.season === 'nat' || t.season === 'pasch'));   // R. 438 d; 437 a, d
+    var said = r.masses.some(function (x) { return x.key === key; }) || r.temporal.keys.indexOf(key) >= 0 || key === o.key;
+    var sec0 = (D.sections.filter(function (s) { return s.items.indexOf(key) >= 0; })[0] || {}).id, g, c;
+    var weekly = sec0 === 'votivae' && !/^C79s$/.test(key);
+    if (!said) {
+      // a Mass not of the day (a private votive Mass; votive: 4 = the 1960 class of such a Mass, kept for the calendar): by the
+      // rite of the day ("Missae votivae privatae ... conformantur ritui diei", IX.2, p. 51; p. 39*), the Credo on a day of
+      // Credo (XIV), as the 1939 calendar does (rubricsOf, votive39)
+      if (isTemporal(key) && !votivePA(key)) return null;
+      g = teDeum60(r, d);
+      c = credo60(r, d);
+      return {gloria: !!g, credo: !!c, dismiss: g ? 'ite' : 'ben', votive: 4};
     }
-    // R. 471: "Ite, missa est" always, save where a procession follows (Maundy Thursday) and in Masses for the dead
-    return {gloria: !!g, credo: !!c, dismiss: 'ite'};
+    if (ownFeriaMass(key)) { g = false; c = false; }               // vigils, Ember days, Rogations, Lenten ferias (IX.2, XIV)
+    else if (r.houseTitle && r.houseTitle.key === key) { g = true; c = true; }
+    else if (weekly && !(o.kind === 'feast' && o.key === key)) { g = key !== 'C64s' && key !== 'C51cruc' && !inSeptLent(d); c = credo60(r, d); }
+    else if (o.kind === 'bvmSat' && key === 'C79s') { g = !inSeptLent(d); c = credo60(r, d); }
+    else if (key === o.key || (o.kind === 'temporal' && key === t.key)) { g = teDeum60(r, d); c = credo60(r, d); }
+    else if (!isTemporal(key) && r.temporal.keys.indexOf(key) < 0) { g = !inSeptLent(d); c = credo60(r, d); }   // a commemorated saint's Mass (as Simplex)
+    else { g = teDeum60(r, d); c = credo60(r, d); }
+    // a violet Mass of the season never has the Gloria; the Holy Innocents on a weekday: no Gloria (Ordo 1944, 28 Dec.)
+    if (isTemporal(key) && /^(Adv|7a|6a|5a|Quad)/.test(key) && key !== 'Quad5f') g = false;
+    if (ferialUseOfSunday(key, d) || (key === 'Epi' && (d.getMonth() + 1) * 100 + d.getDate() !== 106) || (key === 'Jan1' && (d.getMonth() + 1) * 100 + d.getDate() !== 101)) g = false;
+    if (key === 'S1228' && d.getMonth() === 11 && d.getDate() === 28 && d.getDay() !== 0) g = false;
+    if (key === 'Pasc6s') c = false;                               // "Non dicatur Credo" (M39; Ordo 1944, 27 May)
+    return {gloria: !!g, credo: !!c, dismiss: g ? 'ite' : 'ben'};
   }
   // R. 444-463: the Preface proper to the Mass, else of the Time, else the Common
   function preface60(key, d) {
@@ -988,6 +1015,12 @@
     if (line) out.push(line);
     return out;
   }
+  // the rank shown by the colour, for a Mass among the Masses of its day (drawPills; also js/today.js)
+  function rankLabelOf(key, rr) {
+    if (!rr || !rr.alts.some(function (x) { return x.key === key; })) return '';
+    var me = rr.alts.filter(function (x) { return x.key === key; })[0];
+    return key === rr.day.office.key || (rr.day.office.kind === 'temporal' && key === rr.day.temporal.key) || !me.label ? dayRankLabel(rr.day) : me.label;
+  }
   function drawPills() {
     var m = D.masses[state.key], box = $('#pills');
     if (!box || !m) return;
@@ -996,11 +1029,8 @@
     var dot = el('span', {class: 'dot' + (col === 'white' ? ' white' : ''), 'aria-hidden': 'true'});
     dot.style.background = COLORS[col];
     var bits = [COLOR_LA[col] + (!cal60() && /^(Adv3|Quad4)$/.test(state.key) && (!state.date || state.date.getDay() === 0) ? ' (or rose, Ordo 1944)' : '')], rr = state.date ? massesOf(state.date) : null;
-    if (rr && rr.alts.some(function (x) { return x.key === state.key; })) {
-      var me = rr.alts.filter(function (x) { return x.key === state.key; })[0];
-      var lab = state.key === rr.day.office.key || (rr.day.office.kind === 'temporal' && state.key === rr.day.temporal.key) || !me.label ? dayRankLabel(rr.day) : me.label;
-      if (lab) bits.push(lab);
-    }
+    var lab = rankLabelOf(state.key, rr);
+    if (lab) bits.push(lab);
     if (!isTemporal(state.key)) bits.push({annum: 'Per annum', lent: 'Septuagesima–Lent', pasch: 'Paschaltide'}[currentSeason()]);
     box.appendChild(dot);
     box.appendChild(document.createTextNode(bits.join(' · ')));
@@ -1593,7 +1623,8 @@
   // Introitu Cum sanctificatus, (dic. Gloria) et unica Or."); in 1960 always, M65 pp. 185-186 (read on the scan, pdf 125-126):
   // Introit Cum sanctificatus, Gloria, Collect Præsta, Lesson Acts 19, Alleluia Confitemini, Tract Laudate, Gospel John 14
   // (R. 428-429 give no prophecies to this day). The Introit is that of C76s (the same chant, G28; Missal p. 54*).
-  function pentVigilShort() { return state.key === 'Pasc6s' && (cal60() || privMass()); }
+  // 1960 too follows the 1939 rule (Joseph, RULINGS.md 3 Dec 2026 17:07): short at a Low Mass only
+  function pentVigilShort() { return state.key === 'Pasc6s' && (privMass() || (cal60() && state.ordo === 'low')); }
   function massSequence(m, parts) {
     if (pentVigilShort() && m.prophecies && D.masses.C76s) {
       m = Object.assign({}, m, {prophecies: 0});
@@ -1608,7 +1639,8 @@
     // (not a Mass for the dead: R. 430 "Post Epistolam, dicitur responsorium ... aut tractus, prout in Missali suo loco
     // indicatur"; R. 363 the Sequence Dies irae "dici debet tantum in Missis defunctorum I classis", "omitti potest" in the others)
     var R4 = cal60() && state.date && !isRequiem(state.key) ? rubrics60(state.key, state.date) : null;
-    var no4 = R4 && R4.votive === 4 ? ['al', 'tr', 'se'] : [];
+    // not applied (Joseph, RULINGS.md 3 Dec 2026 17:07: the rubrics of the Mass follow the Missal of 1939 in both calendars)
+    var no4 = false && R4 && R4.votive === 4 ? ['al', 'tr', 'se'] : [];
     var q = [], ch = function (p) { if (no4.indexOf(p) < 0) (parts[p] || []).forEach(function (c, i) { if (skip.indexOf(c.id) < 0) q.push({t: 'chant', p: p, i: i, c: c}); }); };
     var take = function (p, i) { var c = (parts[p] || [])[i]; if (c && no4.indexOf(p) < 0) q.push({t: 'chant', p: p, i: i, c: c}); };
     // with the Order of Mass (state.ordo: low, sung, solemn) its prayers and rubrics go between the chants;
@@ -1717,15 +1749,17 @@
     if (O) q.push({t: 'frpre'});   // the friars' lines before Mass (Candlemas: data/friars.js k 'pre'; Joseph, 3 Dec 2026)
     hw('start'); if (ASH) ASH.forEach(function (s) { q.push({t: 'hwtext', s: s, n: 'ash'}); }); else ch('pr'); hw('afterPr');
     if (O === 'low' && !m.prophecies) od('chalice');
-    // 1960 calendar: after the blessing of the ashes, no Confession at the foot of the altar (Missale O.P. 1965, p. 41; data/ashes.js foot60)
-    // and Candlemas after the blessing and procession of candles (p. 382): ash60 'c', both forms on the page (data/ashes.js)
-    if (!m.prophecies && !(HW && HW.noFoot)) { if (O && cal60() && window.ASHES && ASHES.foot60 && (ASH || state.key === 'S0202')) q.push({t: 'ordo', k: 'foot', ash60: ASH ? 1 : 'c'}); else od('foot'); }
+    // The prayers at the foot of the altar are said after the blessing of the ashes and of candles in both calendars (Joseph,
+    // RULINGS.md 3 Dec 2026 17:07: "the only thing the 1960 should be used for is the calendar and missing prayers"; the
+    // Missal of 1939 has no rubric omitting them). The 1960 omission (Codex Rubricarum n. 424 a-b; Missale O.P. 1965 pp. 41,
+    // 382: data/ashes.js foot60, items {ash60}) is no longer drawn; js/booklet.js still understands such items.
+    if (!m.prophecies && !(HW && HW.noFoot)) od('foot');
     if (O && (parts['in'] || []).length) od('rIn');
     // a chant the Missal prints that is not yet typeset: its words, with a note (never a guessed melody)
     var pend = function (p) { if (m.pending && m.pending[p] && !(parts[p] || []).length) q.push({t: 'pending', p: p, x: m.pending[p]}); };
     pend('in');
     ch('in');
-    if (!m.prophecies) { ord('ky'); ord('gl'); od('collect'); orat('or'); od('collectEnd'); }
+    if (!m.prophecies) { ord('ky'); ord('gl'); hw('afterGl'); od('collect'); orat('or'); od('collectEnd'); }   // afterGl: Maundy Thursday's bells (data/holyweek.js)
     var gr = (parts.gr || []).length, tr = (parts.tr || []).length;
     if (m.prophecies) {
       // Holy Saturday, Vigil of Pentecost: prophecies, the last ones each followed by a tract; the Litany;
@@ -1871,11 +1905,44 @@
   // the processions the Processions page carries for a day of Mass (both calendars)
   function procOf(key, d) {
     if (key === 'S0202') return {id: 'purificatio', en: 'Before Mass', what: 'the blessing of candles and the procession', pp: '66–72'};
+    // All Souls: the procession with its stations after the Mass (the sung Mass is the first: M39 p. 609, "eamdem adhibeat, qui Missam
+    // cum cantu celebrat"; Processionarium pp. 292-300; Caer. nn. 1689-1693; Joseph, 3 Dec 2026 14:12), both calendars
+    if (key === 'S1102') return {id: 'defuncti', en: 'After Mass', what: 'the procession for the dead, with its stations', pp: '292–300', after: true};
     if (key === 'Asc') return {id: 'ascensio', en: 'After Terce', what: 'the procession', pp: '46–51'};
     if (key === 'CorpusChristi') return {id: 'corpus', en: 'After Terce', what: 'the procession', pp: '51–66'};   // Processionarium O.P. 1913
     var f = d ? diffDays(d, easter(d.getFullYear())) : null;
     if (f !== null && f >= 36 && f <= 38) return {id: 'rogationes', en: 'Rogation day, before Mass', what: 'the procession and the Litany', pp: '124–130'};
+    // St Mark, the Greater Litanies (Missale O.P. 1939, p. 418: "Hodie omnia fiant ut in diebus Rogationum ... et si contingat
+    // transferri festum S. Marci, non tamen transfertur Processio et Missa; nisi quando praedictum Festum occurrat in die
+    // Paschae: tunc enim in Feriam III transfertur Processio et Missa Rogationum"): the same procession, on 25 April, or on
+    // Easter Tuesday when 25 April is Easter Sunday
+    if (d && ((iso(d).slice(5) === '04-25' && f !== 0) || (f === 2 && iso(d).slice(5) === '04-27')))
+      return {id: 'rogationes', en: 'St Mark, the Greater Litanies, before Mass', what: 'the procession and the Litany', pp: '124–130'};
     return null;
+  }
+  // the title of a Mass on a date, Latin and English, as the head of the Mass page shows it (drawMass; also js/today.js)
+  function titlesOf(key, d) {
+    var m = D.masses[key];
+    var latin = clean(m.title).replace(/^\d+ [A-Za-z.]+ — /, '');
+    var english = m.name_en || (isTemporal(key) ? clean(m.en || '') : '');
+    // on a date, a feast takes its title from the 1939 calendar (e.g. "Patrocinium S. Thomæ", "Translatio S. Catharinae",
+    // "B. Martini de Porres"): the Mass may be borrowed from another feast, and some titles in the Mass list are later
+    var off0 = null; try { off0 = d && window.OPMissalRank ? mr().day(d).office : null; } catch (e) { off0 = null; }
+    if (off0 && off0.key === key && off0.title && /^(feast|tfeast|octday)$/.test(off0.kind)) {
+      var ot = clean(off0.title).replace(/^Dies octava: /, 'In Octava ');
+      var fold = function (x) { return x.toLowerCase().replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+      var w0 = ot.split(/[ ,.:]/)[0], OWN = {Patrocinium: 'Patronage of ', Translatio: 'Translation of ', Impressio: 'Stigmata of '};
+      if (/^BB?\. /.test(ot) && english) english = english.replace(/^(Sts?\.|SS\.|Saints?)\s/, function (x0) { return /^(Sts|SS|Saints)/.test(x0) ? 'Bls. ' : 'Bl. '; });
+      if (OWN[w0] && fold(latin).indexOf(fold(w0)) < 0 && english) english = OWN[w0] + english;
+      latin = ot;
+    }
+    var at0 = key === 'S1113' ? annivOf(d) : null;
+    if (at0) {
+      latin = clean(at0);   // as the Kalendarium names it
+      english = /Patrum/.test(at0) ? 'Anniversary of our fathers and mothers' : /C(œ|oe)meteri/i.test(at0) ? 'Anniversary of those buried in our cemeteries'
+        : /Benefact/.test(at0) ? 'Anniversary of the relatives and benefactors of the Order' : 'Anniversary of all the deceased brethren and sisters of the Order';
+    }
+    return {la: latin, en: english};
   }
   function drawMass() {
     if (BOOKP) return;
@@ -1891,25 +1958,7 @@
         el('a', {class: 'sbtn hw-go', href: 'holyweek.html#' + state.key, text: 'Open in Holy Week ›'})]));
       return;
     }
-    var latin = clean(m.title).replace(/^\d+ [A-Za-z.]+ — /, '');
-    var english = m.name_en || (isTemporal(state.key) ? clean(m.en || '') : '');
-    // on a date, a feast takes its title from the 1939 calendar (e.g. "Patrocinium S. Thomæ", "Translatio S. Catharinae",
-    // "B. Martini de Porres"): the Mass may be borrowed from another feast, and some titles in the Mass list are later
-    var off0 = null; try { off0 = state.date && window.OPMissalRank ? mr().day(state.date).office : null; } catch (e) { off0 = null; }
-    if (off0 && off0.key === state.key && off0.title && /^(feast|tfeast|octday)$/.test(off0.kind)) {
-      var ot = clean(off0.title).replace(/^Dies octava: /, 'In Octava ');
-      var fold = function (x) { return x.toLowerCase().replace(/æ/g, 'ae').replace(/œ/g, 'oe').replace(/j/g, 'i').normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
-      var w0 = ot.split(/[ ,.:]/)[0], OWN = {Patrocinium: 'Patronage of ', Translatio: 'Translation of ', Impressio: 'Stigmata of '};
-      if (/^BB?\. /.test(ot) && english) english = english.replace(/^(Sts?\.|SS\.|Saints?)\s/, function (x0) { return /^(Sts|SS|Saints)/.test(x0) ? 'Bls. ' : 'Bl. '; });
-      if (OWN[w0] && fold(latin).indexOf(fold(w0)) < 0 && english) english = OWN[w0] + english;
-      latin = ot;
-    }
-    var at0 = state.key === 'S1113' ? annivOf(state.date) : null;
-    if (at0) {
-      latin = clean(at0);   // as the Kalendarium names it
-      english = /Patrum/.test(at0) ? 'Anniversary of our fathers and mothers' : /C(œ|oe)meteri/i.test(at0) ? 'Anniversary of those buried in our cemeteries'
-        : /Benefact/.test(at0) ? 'Anniversary of the relatives and benefactors of the Order' : 'Anniversary of all the deceased brethren and sisters of the Order';
-    }
+    var tt = titlesOf(state.key, state.date), latin = tt.la, english = tt.en;
     mhead.appendChild(el('header', {class: 'mass-head'}, [
       el('h1', {text: latin}),
       english && english !== latin ? el('p', {class: 'en', text: english}) : null
@@ -1983,6 +2032,9 @@
     var src = {dm: 'Chants as assigned by the St. Dominic Missal (1959)', missal: 'Chants as given in the Missale O.P. (1939)',
       proper: 'Proper Mass of the Graduale O.P.', common: 'Common named by the Missale O.P. (1939)', guess: 'Common chosen from the saint\'s title: check the Ordo',
       shared: 'Chants re-used from elsewhere in the Graduale', g50: 'Mass as the Graduale O.P. gives it on the day', g28: 'Mass as the Graduale O.P. of 1928 gives it, typeset from its scan', manual: 'Dominican Mass, checked against the Missale O.P.'}[m.conf];
+    // a procession after Mass (procOf .after): the link drawn again where it comes, after the end of the Mass
+    if (proc && proc.after) main.appendChild(el('p', {class: 'o-hint proc-link proc-after hide-print'}, [
+      el('span', {text: proc.en + ': '}), el('a', {href: 'processions.html#' + proc.id, text: proc.what + ' (Processionarium, pp. ' + proc.pp + ') ›'})]));
     buildJump(main);
     // the page is the Missal's (not the Graduale's) where the Mass's note says so: "Missale O.P. (1939), pp. 44*-46*: ..." (the
     // votive Masses C44cor, C61ang, C63pp etc., and the Masses read from the Missal page by page); the Graduale's otherwise
@@ -2060,7 +2112,7 @@
   };
   // 1939, the proper last Gospels. Rubr. gen. XVI.2 (M39 pp. 54-55): "Notandum quod Evangelium In principio erat Verbum semper
   // dicatur in fine cujuslibet Missae, nisi ..." (the cases below, each with its words). Read on the scan, 2 Dec 2026.
-  // At every form of Mass unless the rubric excepts one. 1960: always In principio (Joseph, 2 Dec 2026; M65 prints no such rule).
+  // At every form of Mass unless the rubric excepts one. 1960: the same rules applied to the 1960 day (Joseph, 3 Dec 2026 17:07).
   // Returns {g: the Gospel (READINGS33 object, or {type, ref} where the 1933 text is not in the data), r: the rubric line} or null.
   function gospelOfKey39(k) {
     var s = /^Epi[3-6]r$/.test(k) ? k.slice(0, -1) : k;   // the resumed Sundays after the Epiphany read their own Gospel
@@ -2068,13 +2120,40 @@
   }
   function lastGospelOf39(key, d) {
     key = key || state.key; d = d || state.date;
-    if (!key || !d || cal60() || !D.masses[key] || !window.OPMissalRank) return null;
+    if (!key || !d || !D.masses[key] || !window.OPMissalRank) return null;
     // h. "In Missis autem Defunctorum semper legitur Evangelium In principio" (p. 55)
     if (isRequiem(key)) return null;
     var mk = function (k, la, en, cite) { var g = gospelOfKey39(k); return g && g.ref ? {g: g, key: k, r: la + ' (' + cite + '): ' + en + ':'} : null; };
     // a. "nisi ad tertiam Missam Natalis Domini, loco cujus dicitur Evangelium Cum natus esset Jesus" (p. 54); the Mass, p. 25:
     // "Loco Evangelii In princípio, dícitur: Sequéntia sancti Evangélii secúndum Matthǽum. c. 2 Cum natus esset Jesus …"
     if (key === 'Dec25_3') return mk('Epi', 'Loco Evangélii In princípio, dícitur', 'in place of the Gospel In principio is said', 'Missal p. 25');
+    // The 1960 calendar: the same rules (Joseph, RULINGS.md 3 Dec 2026 17:07: "the only thing the 1960 should be used for is
+    // the calendar and missing prayers"; the Last Gospel follows the 1939 rules applied to the 1960 calendar's day). A proper
+    // last Gospel comes only from a Sunday, a Lenten feria, an Ember day or the Rogations that the 1960 calendar commemorates
+    // in this Mass (js/mrank60.js day().commems); with no such commemoration, In principio.
+    if (cal60()) {
+      var r6 = mr().day(d), t6 = r6.temporal || {}, f6 = diffDays(d, easter(d.getFullYear())), conv6 = state.ordo === 'conv';
+      var cm6 = function (kind, k) { return (r6.commems || []).filter(function (c) { return c.kind === kind && (!k || c.key === k); })[0]; };
+      if (cm6('litany')) {   // f. with IV.4 and St Mark (p. 418): not at the Rogation Mass itself
+        if (key === 'Litaniis') return null;
+        var sung6 = conv6 || state.ordo === 'sung' || state.ordo === 'solemn', cond6 = sung6 && key !== 'AscVig' && (r6.masses || []).some(function (m) { return m.key === 'Litaniis'; });
+        return mk('Litaniis', 'Ultimum Evangélium Rogatiónum', 'the last Gospel is that of the Rogations' + (cond6 ? ' (unless the Mass of the Rogations is also sung, with the procession)' : ''), 'Rubr. gen. XVI.2, Missal p. 55; IV.4, p. 48; St Mark, p. 418');
+      }
+      if (key === t6.key) return null;
+      var sun6 = cm6('sunday', t6.key);   // d. and e.: the Sunday commemorated (not the 4th of Advent on Christmas Eve)
+      if (sun6 && iso(d).slice(5) !== '12-24') return mk(t6.key, 'In fine dicéndum est Evangélium de Domínica', 'at the end the Gospel of the Sunday is said', 'Rubr. gen. XVI.2, Missal pp. 54-55');
+      var fer6 = cm6('feria', t6.key);
+      if (fer6 && f6 >= -46 && f6 < 0 && d.getDay() !== 0) return conv6 ? null : mk(t6.key, 'Dícitur Evangélium de Féria currénte', 'the Gospel of the current feria is said', 'Rubr. gen. XVI.2, Missal p. 54');
+      if (fer6 && /^(Adv3[wfs]|EmbWedSept|EmbFriSept|EmbSatSept)$/.test(t6.key) && !isTemporal(key)) {
+        if (t6.key === 'Adv3w' && isMarian(key)) {
+          var own6 = ((seasonalReadings(key, d) || m33Readings(key, D.masses[key].readings) || []).filter(function (r) { return r.type === 'Gospel'; })[0] || {}).ref;
+          var ferG = (gospelOfKey39('Adv3w') || {}).ref, st6 = function (x) { return (x || '').replace(/-.*$/, ''); };
+          if (own6 && ferG && st6(own6) === st6(ferG)) return null;
+        }
+        return mk(t6.key, 'In fine dícitur Evangélium de Féria', 'at the end the Gospel of the Ember day is said', 'Rubr. gen. XVI.2, Missal p. 55');
+      }
+      return null;
+    }
     var R0 = mr(), t = R0.temporal(d), day = R0.day(d), fE = diffDays(d, easter(d.getFullYear())), conv = state.ordo === 'conv';
     // c. Palm Sunday, private Masses: the Gospel of the blessing of the palms (p. 54; p. 146): drawOrdo, HW39.Quad6 (Low Mass)
     // d. "et quando in Dominicis de alio festo, quam de Dominicis celebratur; quia tunc in fine dicendum est Evangelium de
@@ -2173,21 +2252,26 @@
     });
     return Object.keys(canon).length ? {canon: canon, hide: hide} : null;
   }
+  // the Communion of the faithful in ORDO.communion (the placeholder from "Communion of the faithful." to "custódiat te"):
+  // none, the simple rite (ORDO.commSimple: St Dominic Missal 1959 pp. 640-641) or the friars' (ORDO.commConv: M39 p. 46,
+  // De sacra Communione nn. 5-9). Used by drawOrdo and by the people's and choir booklets (ProprOP.commRep, with their form)
+  function commRep(lines, ordo) {
+    var c0 = lines.findIndex(function (l) { return /^Communion of the faithful/.test(l.r || ''); });
+    var c1 = lines.findIndex(function (l) { return /custódiat te in vitam/.test(l.la || ''); });
+    var cm = ordo ? (state.comm || (ordo === 'conv' ? 'friars' : 'simple')) : commOf(), rep = cm === 'none' ? [] : cm === 'friars' ? ORDO.commConv.lines : ORDO.commSimple.lines;
+    // both calendars: the 1939 rite, with the Confiteor (Joseph, RULINGS.md 3 Dec 2026 17:07: the 1960 books give only the
+    // calendar and missing prayers; so not Codex Rubricarum n. 503, nor ORDO.commConv60, M65's Ritus p. l of 1965)
+    if (c0 >= 0 && c1 > c0) lines = lines.slice(0, c0).concat(rep, lines.slice(c1 + 1));
+    return lines;
+  }
   function drawOrdo(k, R, it) {
     var O = window.ORDO, sec, lines;
     if (k === 'dismiss') { sec = {la: R.requiem ? 'Requiescant in pace' : R.dismiss === 'ite' ? 'Ite, missa est' : 'Benedicamus Domino', en: 'Dismissal'}; lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; }
     else if (k === 'endNoGospel') { sec = O.end; var el0 = secLines(O.end); lines = el0.slice(0, el0.findIndex(function (l) { return /^At the Gospel side/.test(l.r || ''); })); }
     else { sec = O[k]; if (!sec) return null; lines = secLines(sec); }
     if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines, it.ash60);   // 1960: Ash Wednesday (M65 p. 41), Candlemas (p. 382)
-    // the Communion of the faithful: none, the simple rite, or (at a Conventual Mass) the Communion of the friars
-    if (k === 'communion' && window.ORDO) {
-      var c0 = lines.findIndex(function (l) { return /^Communion of the faithful/.test(l.r || ''); });
-      var c1 = lines.findIndex(function (l) { return /custódiat te in vitam/.test(l.la || ''); });
-      // the 1960 calendar: the friars' Communion of M65's Ritus, p. l, nn. 3-7 (no Confiteor, venia or prostration; "Corpus
-      // Christi. Amen"; Joseph, 3 Dec 2026)
-      var cm = commOf(), rep = cm === 'none' ? [] : cm === 'friars' ? ((cal60() && ORDO.commConv60) || ORDO.commConv).lines : ORDO.commSimple.lines;
-      if (c0 >= 0 && c1 > c0) lines = lines.slice(0, c0).concat(rep, lines.slice(c1 + 1));
-    }
+    // the Communion of the faithful: none, the simple rite, or (at a Conventual Mass) the Communion of the friars (commRep)
+    if (k === 'communion' && window.ORDO) lines = commRep(lines);
     if (R.requiem && k === 'communion') lines = lines.filter(function (l) { return !/^Pax tibi/.test(l.la || '') && !/^He kisses the lip of the chalice/.test(l.r || ''); });
     // Maundy Thursday "Dicatur Agnus Dei, sed pax non detur" (p. 163); Holy Saturday "nec pax detur" (p. 190)
     if (k === 'communion' && state.hwr === '1939' && /^Quad6[hs]$/.test(state.key)) lines = lines.filter(function (l) { return !/^Pax tibi/.test(l.la || '') && !/^He kisses the lip of the chalice|\bthe Pax\b/.test(l.r || ''); });
@@ -2231,10 +2315,16 @@
       // Missale O.P. 1939, Appendix: the ferial chant in feasts of three lessons, on ferias and in Masses for the Dead
       var sol = solemnDay(state.key, state.date) && !R.requiem, after = false, L2 = [];
       L2.push({r: 'The priest sings (' + (sol ? 'solemn' : 'ferial') + ' tone):'});
-      L2.push({g: sol ? 'op-m39-pater-solemn' : 'op-m39-pater-ferial', nd: 1, en: 'World without end. ℟. Amen. Let us pray. Admonished by saving precepts, and following the divine instruction, we make bold to say: Our Father … And lead us not into temptation. ℟. But deliver us from evil.'});
+      L2.push({g: sol ? 'op-m39-pater-solemn' : 'op-m39-pater-ferial', nd: 1, en: 'World without end. ℟. Amen. Let us pray. Admonished by saving precepts, and following the divine institution, we make bold to say: Our Father … And lead us not into temptation. ℟. But deliver us from evil.'});
+      // "Sed libera nos a malo": the choir sings it (the chant above; Graduale O.P. 1928, p. 139*); at a Solemn Mass the deacon and
+      // the other ministers also answer it in a low voice (M39 p. 44, De officio ministrorum n. 24). Joseph, 3 Dec 17:28: print both
+      if (state.ordo === 'solemn' || state.ordo === 'conv') {
+        L2.push({r: 'The choir sings ℟. Sed líbera nos a malo (Graduale O.P. 1928, p. 139*); the deacon and the other ministers answer it in a low voice (Missale O.P. 1939, p. 44, n. 24):'});
+        L2.push({w: 'S', la: 'Sed líbera nos a malo.', en: 'But deliver us from evil.'});
+      }
       lines.forEach(function (l) {
         if (/^Líbera nos/.test(l.la || '')) after = true;
-        if (!after) { if (l.r && /^His hands are laid on the corporal/.test(l.r)) L2.unshift(l); else if (l.r) L2.push(l); else if (/^Amen\.$/.test(l.la || '') && l.w === 'P') L2.push(l); return; }
+        if (!after) { if (l.r && /^His hands are laid on the corporal/.test(l.r)) L2.unshift(l); else if (l.r && /^The ministers answer in a low voice/.test(l.r)) return; else if (l.r) L2.push(l); else if (/^Amen\.$/.test(l.la || '') && l.w === 'P') L2.push(l); return; }
         if (/^Pax\s*✠?\s*Dómini/.test(l.la || '')) { L2.push({g: 'op-m39-pax', nd: 1, en: 'World without end. ℟. Amen. The peace ✠ of the Lord be ✠ always with ✠ you. ℟. And with thy spirit.'}); return; }
         if (/^Per ómnia sǽcula sæculórum\.?$/.test(l.la || '') || /^Amen\.$/.test(l.la || '') || /^Et cum spíritu tuo/.test(l.la || '')) return;
         L2.push(l);
@@ -2274,16 +2364,19 @@
     var req = !!(R && R.requiem), tri = /^Quad6[hs]$/.test(state.key), d = state.date, pax, sol;
     if (x.indexOf('key:') === 0) return new RegExp('^(' + x.slice(4) + ')$').test(state.key || '');   // a line for certain days only (key:Pent0|Pasc6s)
     if (x === 'sun3') return !!d && d.getDay() === 0 && d.getDate() >= 15 && d.getDate() <= 21;   // the third Sunday of the month (Caer. n. 1739)
+    // the cappa at Mass (Caer. n. 568): All Saints to Holy Saturday, on Doubles, the Sundays of Advent and Septuagesima-Lent, All Souls, Ash Wednesday
+    if (x === 'cappa') return !!d && (d.getMonth() >= 10 || diffDays(d, easter(d.getFullYear())) < 0) && (dayRank(state.key, d).dup || /^(S1102(_[23])?|5aw)$/.test(state.key) || (d.getDay() === 0 && (/^Adv[1-4]$/.test(state.key) || inSeptLent(d))));
     if (x === 'salve') return (P['in'] || []).some(function (c) { var z = D.chants[c.id]; return z && /^Salve,? sancta parens/i.test(clean(z.i || '')); });
     if (/^has(Gr|Al|Tr|Se)$/.test(x)) return has(x.slice(3).toLowerCase());
     if (x === 'commFriars') return commOf() === 'friars';
     if (x === 'commOther') return commOf() === 'simple';
-    if (req || tri) return false;   // no Pax at all (M39 p. 44, n. 25; M65 p. xlix, n. 26)
+    if (req || tri) return false;   // no Pax at all (M39 p. 44, n. 25)
     if (cal60()) {
-      // M65 n. 26: "In Missis autem de feria numquam datur pax ... nisi ministris Missae. Porro in festis I classis et in Missis
-      // votivis I classis, subdiaconus ... defert eam"
-      var t = d ? (mr().day(d) || {}).temporal || {} : {};
-      var feria = !!d && d.getDay() !== 0 && isTemporal(state.key) && t.kind === 'feria';
+      // the 1960 calendar keeps M39 n. 25 (Joseph, RULINGS.md 3 Dec 2026 17:07: the 1939 rubrics; where a 1939 rule needs a
+      // rank the 1960 calendar lacks, the nearest 1960 class): "Duplex and above" and Sundays -> Sundays
+      // and feasts of the I-III class (not ferias, vigils or votive Masses of the IV class); "magnae solemnitates" -> the I class
+      var t = d ? (mr().day(d) || {}).temporal || {} : {}, R4p = d ? rubrics60(state.key, d) : null;
+      var feria = !!d && d.getDay() !== 0 && ((isTemporal(state.key) && t.kind === 'feria') || isVigil(state.key) || !!(R4p && R4p.votive === 4));
       sol = isTemporal(state.key) ? temporalClass(state.key, d) === 1 : feastClass(state.key) === 1;
       pax = !feria;
     } else {
@@ -2557,7 +2650,7 @@
         if (!said(c) || c.kind === 'bvm') return;
         (rogMem(c, r) || (ok(c.key) ? ['m:' + c.key] : [])).forEach(function (x) { if (res.indexOf(x) < 0) res.push(x); });
       });
-      res.high = /^(Totum Duplex|Duplex)/.test(r.office.rank || '');
+      res.high = /^(Totum Duplex|Duplex)/.test(r.office.rank || '') || (cal60() && r.office.kind === 'feast');
       return res;
     }
     var keep;
@@ -2591,7 +2684,7 @@
     });
     out = out.filter(function (x, i) { return out.indexOf(x) === i; });
     // a Commemoration of a feast Totum Duplex or Duplex, or of a solemn Octave, leaves no prayer to be added (Rubr. X.1)
-    out.high = keep.some(function (c) { return /^(Totum Duplex|Duplex)/.test(c.rank || '') || (c.kind === 'octave' && c.pv >= 25); });
+    out.high = keep.some(function (c) { return /^(Totum Duplex|Duplex)/.test(c.rank || '') || (c.kind === 'octave' && c.pv >= 25) || (cal60() && c.kind === 'feast'); });   // 1960: a feast commemorated (I-III class) as Duplex
     return out;
   }
   // the prayers of a Memoria of the Kalendarium (data/memoriae.js), by its title (the month breaks a tie)
@@ -2613,6 +2706,11 @@
   function prescribed(m) {
     seasonOrations();
     var P = prescribed0(m);
+    // the 1960 calendar: the prayers its Ordo orders for the day (js/mrank60.js unica: for the Pope or the Bishop on their
+    // anniversaries, Pro Fidei propagatione; R. 406-415), after the prayers of X.1, as an Oratio imperata (X.1: "ultimo loco")
+    if (cal60() && state.date && moreAllowed(m) && !/^(S1113|C114s)$/.test(state.key)) {
+      (mr().day(state.date).unica || []).forEach(function (u) { if (P.indexOf(u.id) < 0 && (!/^m:/.test(u.id) || (ORATIONS[u.id.slice(2)] && u.id.slice(2) !== state.key))) P = P.concat([u.id]); });
+    }
     // votive Masses of Our Lady: without a Memoria the Oratio Ecclesiae (n. 7) replaces the prayer of Our Lady or A cunctis;
     // with one, the 3rd prayer is at the priest's choice (Missal p. 320, n. 2; Rubr. X.1 d; Ordo 1944, 9 Sept.: "In Missa
     // (Salve sancta Parens.) ... 2-a Or. S. Gorgonii, 3-a ad libitum")
@@ -2636,7 +2734,14 @@
   }
   function prescribed0(m) {
     if (!moreAllowed(m)) return [];
-    if (cal60()) return prescribed60(m);
+    // the 1960 calendar: the number and order of the prayers by the Missal of 1939 (Rubr. gen. X.1, VIII), with the
+    // commemorations of the 1960 day (Joseph, RULINGS.md 3 Dec 2026 17:07, 17:35). The ranks X.1 needs, from the 1960 classes
+    // as for the Gloria (rubrics60): the feast of the day of the I class = I classis; of the II or III class = Duplex (only the
+    // Memoriae); the Mass of a commemorated saint or a Memoria = Simplex (three prayers); a commemorated feast of the I-III
+    // class = Duplex (nothing added after it: memoriasOf .high); a feast of the Time (the Baptism, 13 Jan.) as the feasts.
+    // The seasons of X.1 b-d are dates and stay as printed: between the Vigil of the Ascension and the Octave of the Sacred
+    // Heart (octaves in 1939, ferias in 1960) the Missal assigns no seasonal prayer, so a feria there has its Memoriae only.
+    // prescribed60 (R. 396-397, 423) is no longer used.
     // the weekly Mass for the brethren, familiars and benefactors (Rubr. gen. VI.2, XII.6): Deus, veniae largitor (the Mass's
     // own), Deus, qui nos patrem (Orationes diversae pro Defunctis n. 8), Omnipotens ... qui vivorum (ad diversa n. 38)
     if (state.key === 'C114s') return ['defPM', 'd38'];
@@ -2701,6 +2806,11 @@
     // the rank is that of the day's office when this Mass is the office of the day (Ordo 1944 diff A: the rank of the Mass
     // key is wrong inside octaves and for Temporal days without a Kalendarium entry)
     var od = d && window.OPMissalRank ? mr().day(d) : null, isOff = !!(od && od.office.key === state.key);
+    if (cal60() && od) {   // the 1960 classes as 1939 ranks (above)
+      if (isOff && (od.office.kind === 'feast' || (od.office.kind === 'temporal' && od.temporal.kind === 'feast'))) dr = /(^|[^I])I classis/.test(od.office.rank || '') ? {rank: 'Totum Duplex I classis', dup: true} : {rank: 'Duplex', dup: true};
+      else if (!isTemporal(state.key) && !votivePA(state.key) && !D.sections.some(function (x) { return x.id === 'votivae' && x.items.indexOf(state.key) >= 0; })) dr = {rank: 'Simplex', dup: false};
+      else if (!isTemporal(state.key)) dr = {rank: '', dup: false};
+    }
     var orank = isOff ? (od.office.rank || '') : '', okind = isOff ? od.office.kind : '';
     var cls1 = function (r) { return /(^|[^I])I classis/.test(r || ''); };   // "I classis", not "II classis"
     // a day within a simple octave is of the Simplex rite: three prayers (X.1)
@@ -2774,9 +2884,8 @@
     var r = mr().day(d), un = (r.unica || []).map(function (u) { return u.id; }).filter(function (id) { return !/^m:/.test(id) || (ORATIONS[id.slice(2)] && id.slice(2) !== state.key); });
     // R. 396 a: on the days of the I class, the prayer under one conclusion and one privileged Memoria; else the number of the day
     var P = un.concat(mem).slice(0, 2);
-    // R. 423-425: on the days of the IV class, in a Mass that is not conventual, one prayer at the priest's choice, last, within three
-    var iv = r.office.cls === 'IV' || r.office.kind === 'bvmSat';
-    if (iv && state.ordo !== 'conv' && P.length < 2) P.push('lib');
+    // (R. 423-425, one prayer at the priest's choice on IV-class days, is not offered: Joseph, RULINGS.md 3 Dec 2026 17:35,
+    // answer 13, "use the 1939 rule for the prayers")
     return P;
   }
   // what is said: the Missal's prayers; where a place is at the priest's choice ('lib'), the prayer he has chosen (state.o2 for
@@ -2853,7 +2962,7 @@
       if (sel.selectedIndex < 0) sel.value = '';
       sel.addEventListener('change', function () { state[slot] = sel.value; drawMass(); writeHash(); });
       box.appendChild(el('div', {class: 'o-picks'}, [el('label', {class: 'o-pick' + (state[slot] ? ' o-changed' : '')}, [el('span', {text: name}), sel])]));
-      box.appendChild(el('p', {class: 'o-hint', text: cal60() ? 'Rubrics of 1960, R. 423: on a day of the IV class the priest may add one prayer of his choice, from the Orationes ad diversa (not at the conventual Mass).' : 'Missal, Rubr. gen. X.1: the ' + (i + 2) + (i ? 'rd' : 'nd') + ' prayer is at the priest’s choice today, from the Orationes ad diversa.'}));
+      box.appendChild(el('p', {class: 'o-hint', text: 'Missal, Rubr. gen. X.1: the ' + (i + 2) + (i ? 'rd' : 'nd') + ' prayer is at the priest’s choice today, from the Orationes ad diversa.'}));
     });
     return box;
   }
@@ -3739,8 +3848,15 @@
   }
   // the Order of Mass section k as the Mass page shows it today (mode, conditions, Requiem, proper Canon, sung lines), unrendered
   function ordoLinesOf(k, it) { var x = {}; Object.keys(it || {}).forEach(function (n) { x[n] = it[n]; }); x.linesOnly = true; return drawOrdo(k, rubricsOf(state.key, state.date), x); }
-  window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, lastGospel39: lastGospel39, lastGospelOf39: lastGospelOf39, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal, cal60: function () { return cal60(); }, redraw: function () { drawMass(); }, setFriars: function (on) { if ((state.fr === '1') === !!on) return; state.fr = on ? '1' : ''; drawMass(); writeHash(); }};
+  window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, commRep: commRep, lastGospel39: lastGospel39, lastGospelOf39: lastGospelOf39, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal, cal60: function () { return cal60(); }, redraw: function () { drawMass(); }, setFriars: function (on) { if ((state.fr === '1') === !!on) return; state.fr = on ? '1' : ''; drawMass(); writeHash(); }};
 
+  // the day as the head of the Mass page shows it, for the Today page (js/today.js): the Mass of the day, its titles, colour and rank
+  window.ProprOP.dayInfo = function (d) {
+    var rr = massesOf(d), k = rr.win;
+    if (!k) { var lk = rr.lack || {}; return {key: lk.key || '', la: clean(lk.title || lk.key || '').replace(/^\d+ [A-Za-z.]+ — /, ''), en: LACK_EN[lk.key] || dayRankLabel(rr.day), color: '', colorLa: '', rank: dayRankLabel(rr.day), day: rr.day, lack: true}; }
+    var t = titlesOf(k, d), c = massColor(k, d);
+    return {key: k, la: t.la, en: t.en, color: c, colorLa: COLOR_LA[c], hex: COLORS[c], rank: rankLabelOf(k, rr), day: rr.day, lack: false};
+  };
   window.OPNamesDate = function () { return state.date || null; };   // the Pope's name by the date of the Mass (js/names.js)
   // a link that names the calendar sets it (and it is then remembered, as a choice made on the page would be)
   function calFromHash() {

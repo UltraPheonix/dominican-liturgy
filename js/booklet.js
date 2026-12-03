@@ -327,11 +327,15 @@
     if (said('CorpusChristi')) out.push({id: 'proc-corpus', proc: ['corpus'], la: 'Processio', en: 'The procession after Terce (the three stations, O sacrum convivium) and the hymns of the general procession, before Mass', src: 'Processionarium O.P. 1913, pp. 51-66', on: true});
     if (said('Asc')) out.push({id: 'proc-ascensio', proc: ['ascensio'], la: 'Processio post Tertiam', en: 'The procession after Terce, before Mass', src: 'Processionarium O.P. 1913, pp. 46-51', on: true});
     if (f !== null && f >= 36 && f <= 38) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Processio et Litaniæ', en: 'The Rogation procession with the Litany of the Saints, before Mass', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
-    else if (md === '04-25' && (said('Litaniis') || f > 7)) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Litaniæ majores', en: 'The Greater Litany of St Mark: the procession with the Litany of the Saints, before Mass (as on the Rogation days)', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
+    // (25 April on Easter Sunday: the procession on Easter Tuesday, 27 April, Missale O.P. 1939, p. 418)
+    // All Souls: the procession for the dead after the first Mass only (Processionarium O.P. 1913, pp. 292-300; processions.html
+    // #defuncti, helper A; js/app.js procOf: S1102, after Mass). Its responsories are words only on the page, so here too.
+    if (key === 'S1102') out.push({id: 'proc-defuncti', proc: ['defuncti'], after: true, la: 'Processio pro Defunctis', en: 'The procession for the dead, with its stations, after Mass', src: 'Processionarium O.P. 1913, pp. 292-300', on: true});
+    else if ((md === '04-25' && (said('Litaniis') || f > 7)) || (md === '04-27' && f === 2)) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Litaniæ majores', en: 'The Greater Litany of St Mark: the procession with the Litany of the Saints, before Mass (as on the Rogation days)', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
     if ((m.parts.pr || []).length && !HT && key !== 'S0202') {
       // Ash Wednesday: the whole rite (data/ashes.js, drawn as the items 'hwtext' n 'ash' of massSequence; Joseph, 3 Dec 2026)
       var c60 = !!(api.cal60 && api.cal60()), ash = window.ASHES && ASHES[key];
-      out.push(key === '5aw' ? {id: 'pr', hw: ash ? 'ash' : undefined, la: 'Benedictio cinerum', en: ash ? 'The blessing and imposition of the ashes before Mass: the seven penitential psalms in full (Processionarium O.P. 1913, pp. 6-13), the absolution (sung), the blessing, the antiphons Exaudi nos, Inter vestibulum, Immutemur, and the prayer Concede' : 'The blessing and imposition of ashes: the antiphons Exaudi nos, Inter vestibulum, Immutemur', src: ash ? (c60 ? 'Missale O.P. 1965, pp. 39-41; no Confession at the Mass that follows, p. 41' : 'Missale O.P. 1939, pp. 54-56') : 'Missale O.P. 1939, p. 70', on: true}
+      out.push(key === '5aw' ? {id: 'pr', hw: ash ? 'ash' : undefined, la: 'Benedictio cinerum', en: ash ? 'The blessing and imposition of the ashes before Mass: the seven penitential psalms in full (Processionarium O.P. 1913, pp. 6-13), the absolution (sung), the blessing, the antiphons Exaudi nos, Inter vestibulum, Immutemur, and the prayer Concede' : 'The blessing and imposition of ashes: the antiphons Exaudi nos, Inter vestibulum, Immutemur', src: ash ? 'Missale O.P. 1939, pp. 54-56' : 'Missale O.P. 1939, p. 70', on: true}
         : {id: 'pr', la: 'Ante Missam', en: 'Before Mass: ' + (m.note || 'the chants the Missal gives'), src: '', on: true});
     }
     if (HT) HT.forEach(function (sec, n) {
@@ -370,7 +374,7 @@
               else if (c.matches('.pc-txt')) { var t = two(c); pc.la = t[0]; pc.en = t[1]; }
             });
             items.push(pc);
-          } else if (id === 'corpus' && n.matches('.pr-pair') && !n.matches('.pr-rub')) {
+          } else if ((id === 'corpus' || id === 'defuncti') && n.matches('.pr-pair') && !n.matches('.pr-rub')) {
             // words printed without notes on this site (a versicle and prayer; a chant not yet typeset): a piece with no chant
             var tw = two(n); items.push({t: 'piece', g: [], la: tw[0], en: tw[1]});
           } else if (n.matches('.pc-lit')) {
@@ -388,7 +392,7 @@
     var sung = S.ordo !== 'low', SM = {noDrop: true, glyph: 1 / 19, size: 14};
     var h = heading(BOOK === 'cong' ? P.en + ' · ' + P.la : P.la, BOOK === 'cong' ? 'Processionarium O.P. 1913, ' + P.pp : P.en + (P.pp ? ' · ' + P.pp : ''));
     if (BOOK === 'choir' || BOOK === 'priest') h.toc = tocEntry(BOOK === 'choir' ? [P.la] : P.la, h);
-    if (BOOK === 'cong' && first) posture(id === 'salve' ? 'After Compline' : 'Before Mass');
+    if (BOOK === 'cong' && first) posture(id === 'salve' ? 'After Compline' : id === 'defuncti' ? 'After Mass' : 'Before Mass');
     var hasChantLit = P.items.some(function (x) { return x.t === 'h' && /in cantu/.test(x.la); });
     P.items.forEach(function (x) {
       if (x.t === 'rub') { if (BOOK === 'priest') rubric(x.la, {left: true}); else rubric(x.en || x.la, {left: BOOK !== 'choir'}); return; }
@@ -563,6 +567,8 @@
       if (it.t === 'ordo' && it.k === 'pater') {
         heading('Ad Pater noster · Ad Pax Domini', 'Modus respondendi · p. 148*');
         chant(A.findKyriale('Ad Pater noster'), {noDrop: true});
+        // at a Solemn Mass the deacon and the other ministers also answer it in a low voice (M39 p. 44, n. 24; Joseph 17:28: both)
+        if (S.ordo === 'solemn' || S.ordo === 'conv') rubric('The choir sings ℟. Sed líbera nos a malo; the deacon and the other ministers answer it in a low voice (Missale O.P. 1939, p. 44, n. 24).');
         chant(A.findKyriale('Ad Pax Domini'), {noDrop: true});
       }
     });
@@ -580,6 +586,8 @@
     if (k === 'dismiss') { lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; sec = {la: 'Dimissio', en: 'Dismissal'}; }
     else { sec = O[k]; if (!sec) return null; lines = sec.lines; }
     if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines, it.ash60);   // 1960: Ash Wednesday (M65 p. 41), Candlemas (p. 382)
+    // the Communion of the faithful (or of the friars) as the Mass page gives it (js/app.js commRep), not the bare placeholder
+    if (k === 'communion' && A.commRep) lines = A.commRep(lines, S.ordo);
     var md = MODE();
     var on = {full: true, req: !!R.requiem};
     var holds = function (c) { return !c || c.split(',').every(function (x) { var neg = x.charAt(0) === '!', v = !!on[neg ? x.slice(1) : x]; return neg ? !v : v; }); };
@@ -885,10 +893,13 @@
   }
 
   // ================================================================== CONGREGATION BOOKLET
+  // the people's postures: the customary (Roman) lay postures. No Dominican book gives any for the laity (the Caeremoniale
+  // 1869, nn. 691-707, has only the friars in choir); Joseph, 3 Dec 2026, 17:28: keep the customary ones, labelled as such
   var POSTURE = {foot: 'All kneel', in: 'All stand', gr: 'All sit', al: 'All sit', of: 'All sit', sa: 'All kneel', co: 'All kneel', post: 'All stand', dismiss: 'All kneel for the blessing', end: 'All stand'};
   function buildCong(seq) {
     curCols = 1;
-    var did = {};
+    var did = {}, LOW = S.ordo === 'low';
+    rubric('The postures given (All stand, All kneel …) are the customary ones: the Dominican books give none for the people.');
     var pairLines = function (k) {
       var s = ordoLines(k); if (!s) return;
       s.lines.forEach(function (l) {
@@ -914,7 +925,7 @@
       if (it.t === 'ordo') {
         var k = it.k;
         if (k === 'foot' && it.ash60 && it.ash60 !== 'c' && window.ASHES && ASHES.foot60r) { heading('At the Altar', null); posture('All kneel'); rubric((it.ash60 === 'cx' ? ASHES.foot60c : ASHES.foot60r).r); return; }   // 1960: Ash Wednesday (M65 p. 41), Candlemas after the procession (p. 382)
-        if (k === 'foot') { heading('Prayers at the Foot of the Altar', null); art('init_last_supper', {size: 'small'}); posture('All kneel'); rubric('While the choir sings the Introit, the priest and ministers say the preparatory prayers at the foot of the altar. In the Dominican rite there is no Psalm 42; the confession is short.'); pairLines('foot'); return; }
+        if (k === 'foot') { heading('Prayers at the Foot of the Altar', null); art('init_last_supper', {size: 'small'}); posture('All kneel'); rubric(LOW ? 'The priest and the server say the preparatory prayers at the foot of the altar. In the Dominican rite there is no Psalm 42; the confession is short.' : 'While the choir sings the Introit, the priest and ministers say the preparatory prayers at the foot of the altar. In the Dominican rite there is no Psalm 42; the confession is short.'); pairLines('foot'); return; }
         if (k === 'collect') { heading('Collect · Oratio', null); posture('All stand'); pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.'); return; }
         if (k === 'collectEnd' || k === 'offertoryEnd' || k === 'postEnd' || k === 'chalice' || k === 'gospel' || k === 'offerDial') {
           if (k === 'offerDial') pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.');
@@ -928,8 +939,14 @@
           s.lines.forEach(function (l) { if (!l.r) pair(l.la, l.en, {cls: /^(Hoc est enim|Hic est enim)/.test(l.la) ? 'cons' : ''}); });
           return;
         }
-        if (k === 'pater') { heading('Pater noster', null); pairLines('pater'); return; }
-        if (k === 'communion') { heading('Communion of the Faithful', null); art('last_supper_arch', {size: 'small'}); posture('All kneel'); pairLines('communion'); return; }
+        if (k === 'pater') {
+          heading('Pater noster', null); pairLines('pater');
+          // both forms of the response: the choir sings it (Graduale O.P. 1928, p. 139*; the Missal's Appendix chant); at a Solemn
+          // Mass the deacon and the other ministers also answer it in a low voice (M39 p. 44, De officio ministrorum n. 24; Joseph 17:28)
+          if (!LOW) rubric(S.ordo === 'sung' ? 'At a Sung Mass the choir sings ℟. Sed líbera nos a malo (Graduale O.P. 1928, p. 139*).' : 'The choir sings ℟. Sed líbera nos a malo (Graduale O.P. 1928, p. 139*); the deacon and the other ministers answer it in a low voice (Missale O.P. 1939, p. 44, n. 24).');
+          return;
+        }
+        if (k === 'communion') { heading(S.ordo === 'conv' ? 'Communion · Communio' : 'Communion of the Faithful', null); art('last_supper_arch', {size: 'small'}); posture('All kneel'); pairLines('communion'); return; }
         if (k === 'post') { heading('Postcommunion · Postcommunio', null); posture('All stand'); pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.'); return; }
         if (k === 'dismiss') { heading('Dismissal and Blessing', null); pairLines('dismiss'); return; }
         // a proper last Gospel (1939, Rubr. gen. XVI.2, M39 pp. 54-55; js/app.js lastGospelOf39): its reference, no St John
@@ -940,6 +957,14 @@
           pairLines('end'); return;
         }
         pairLines(k);
+        return;
+      }
+      // a Collect between the lessons (1939 Ember days; js/app.js drawInter): it has no it.x (the booklet stopped on Quad1w)
+      if (it.t === 'oratio' && it.inter) {
+        var xi = it.inter, PE = {'Dóminus vobíscum.': 'The Lord be with you.', 'Orémus.': 'Let us pray.', 'Flectámus génua.': 'Let us kneel.', 'Leváte.': 'Arise.'};
+        if (/Flectámus/.test(xi.pre || '')) posture('All kneel at Flectámus génua, and rise at Leváte');
+        ((xi.pre || '').match(/[^.]+\./g) || []).forEach(function (s0) { var s1 = s0.trim(); pair(s1 === 'Dóminus vobíscum.' ? '℣. Dóminus vobíscum. ℟. Et cum spíritu tuo.' : s1, s1 === 'Dóminus vobíscum.' ? '℣. The Lord be with you. ℟. And with thy spirit.' : PE[s1] || ''); });
+        pair(xi.la || '', xi.en || ''); pair('℟. Amen.', '℟. Amen.');
         return;
       }
       if (it.t === 'oratio' && it.extra) {

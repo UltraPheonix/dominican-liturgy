@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dominican Rite — Today</title>
+<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+  <meta name="description" content="Today in the Dominican Rite: the feast of the day, its Mass and Office, booklets to print, and the week ahead.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F1EADD">
+</head>
+<body class="pg-today">
+<header class="top hide-print">
+  <div class="top-in">
+    <a class="brand" href="today.html" aria-label="Dominican Rite, Today"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
+      <span class="t1">Dominican Rite</span></a>
+    <nav class="nav" aria-label="Main"><a href="today.html" aria-current="page">Today</a><a href="index.html">Mass</a><a href="office.html">Office</a><a href="booklet.html">Booklets</a><a href="rubrics.html">Library</a></nav>
+    <div class="top-tools"></div>
+  </div>
+</header>
+<div class="content">
+  <main class="inner td" id="today" aria-live="polite">
+    <header class="td-day">
+      <div class="td-date" id="tdDate"></div>
+      <h1 class="td-title" id="tdTitle" lang="la"></h1>
+      <p class="td-en" id="tdEn"></p>
+      <p class="td-rank" id="tdRank"></p>
+    </header>
+    <div class="td-ask">
+      <label class="td-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input type="search" id="tdQ" placeholder="Ask for a day, a chant, a rubric…" aria-label="Search the site" autocomplete="off" spellcheck="false" enterkeyhint="search">
+        <kbd>⌘K</kbd>
+      </label>
+      <nav class="td-pills" id="tdPills" aria-label="Suggestions"></nav>
+    </div>
+    <nav class="td-tiles" id="tdTiles" aria-label="Today"></nav>
+    <section class="td-week" id="week" aria-labelledby="tdWeekH">
+      <h2 class="td-h" id="tdWeekH">This week</h2>
+      <div class="td-days" id="tdDays"></div>
+    </section>
+    <p class="td-cal" id="tdCal"></p>
+  </main>
+</div>
+
+  <script src="data/masses.js"></script>
+  <script src="data/kalendar39.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/mrank.js"></script>
+  <script src="data/kalendar60.js"></script>
+  <script src="js/mrank60.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/today.js"></script>
+</body>
+</html>

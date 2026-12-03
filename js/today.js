@@ -1,0 +1,123 @@
+/* Today, the home page (Joseph, 3 Dec 2026, design "H5 · A home page: the day, the box, four tiles"): the day's feast,
+   large and centred, the question box (it opens the site's search, js/shell.js), suggestions from the day, four tiles
+   (the Mass, the Hour now, Booklets, Rubrics) and the week. The day, its Mass, title, colour and rank come from the Mass
+   page's own engine (js/app.js ProprOP.dayInfo, with js/mrank.js / js/mrank60.js and the reader's calendar, 1939 or
+   1960, as the Mass page keeps it); nothing liturgical is decided here. */
+(function () {
+  'use strict';
+  var d = document, P = window.ProprOP;
+  if (!P || !P.dayInfo || !d.getElementById('today')) return;
+  function el(tag, attrs, kids) {
+    var e = d.createElement(tag);
+    Object.keys(attrs || {}).forEach(function (k) { if (k === 'text') e.textContent = attrs[k]; else e.setAttribute(k, attrs[k]); });
+    (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
+    return e;
+  }
+  function load(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  var MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  function add(dt, n) { return new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() + n); }
+  var iso = P.iso, memo = {};
+  function info(dt) { var k = iso(dt); if (!memo[k]) { try { memo[k] = P.dayInfo(dt); } catch (e) { memo[k] = {key: '', la: '', en: '', color: '', rank: '', lack: true, day: {}}; } } return memo[k]; }
+  function massHref(dt, x) { return 'index.html#' + ((x || info(dt)).key || 'day') + '&d=' + iso(dt); }
+  // the dot of the day's colour (the colours of the Mass page's calendar, js/shell.js)
+  var HEX = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#3a3a3a'};
+  function dot(c) { var s = el('span', {class: 'td-dot' + (c === 'white' ? ' white' : ''), 'aria-hidden': 'true'}); s.style.background = HEX[c] || 'transparent'; if (!c) s.style.visibility = 'hidden'; return s; }
+  // the Hour by the clock: as the Office page chooses it when no Hour is named (js/office.js hourNow)
+  var HOURS = {Matutinum: 'Matins', Laudes: 'Lauds', Prima: 'Prime', Tertia: 'Terce', Sexta: 'Sext', Nona: 'None', Vespera: 'Vespers', Completorium: 'Compline'};
+  function hourNow() {
+    var h = now.getHours();
+    return h < 5 ? 'Matutinum' : h < 8 ? 'Laudes' : h < 9 ? 'Prima' : h < 11 ? 'Tertia' : h < 14 ? 'Sexta' : h < 16 ? 'Nona' : h < 20 ? 'Vespera' : 'Completorium';
+  }
+  // a short name for the week: the English title; "Feria" on a weekday that takes the Sunday's Mass
+  function shortName(dt, x) {
+    if (!x.key && !x.la) return '';
+    var t = x.en || x.la;
+    if (dt.getDay() !== 0 && /(^|\s)(Sunday|Dominica)\b/.test(t) && /^Feria|feria/.test(x.rank || '')) return 'Feria';
+    if (dt.getDay() !== 0 && /^(Adv|Epi|Pent|Pasc|Quad|7a|6a|5a)\d*$/.test(x.key) && /Sunday/.test(t)) return 'Feria';
+    return t;
+  }
+  var X = info(today);
+
+  // ---- the day
+  d.getElementById('tdDate').innerHTML = '';
+  d.getElementById('tdDate').appendChild(el('span', {text: WD[today.getDay()]}));
+  d.getElementById('tdDate').appendChild(el('span', {class: 'td-sep', text: ' · '}));
+  d.getElementById('tdDate').appendChild(el('span', {text: today.getDate() + ' ' + MO[today.getMonth()]}));
+  d.getElementById('tdDate').appendChild(el('span', {class: 'td-yr', text: ' ' + today.getFullYear()}));
+  d.getElementById('tdTitle').textContent = X.la || '';
+  var en = d.getElementById('tdEn');
+  if (X.en && X.en !== X.la) en.textContent = X.en; else en.hidden = true;
+  var rk = d.getElementById('tdRank');
+  if (X.color) rk.appendChild(dot(X.color));
+  rk.appendChild(d.createTextNode([X.colorLa, X.rank].filter(Boolean).join(' · ') + (X.lack ? ' · propers not on this site yet' : '')));
+  d.title = (X.la ? X.la + ' — ' : '') + 'Dominican Rite — Today';
+  var c60 = P.cal60 && P.cal60();
+  var cal = d.getElementById('tdCal');
+  cal.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar. '));
+  cal.appendChild(el('a', {href: massHref(today), text: 'Change it in the Mass’s Settings'}));
+
+  // ---- the question box: typing opens the site's search with the words
+  var q = d.getElementById('tdQ');
+  function ask(v) { if (window.OPSearch) { q.value = ''; window.OPSearch.open(v || ''); } }
+  q.addEventListener('input', function () { if (q.value) ask(q.value); });
+  q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); ask(q.value); } });
+
+  // ---- suggestions from the day
+  var pills = d.getElementById('tdPills');
+  function pill(text, href, title) { var a = el('a', {class: 'td-pill', href: href, text: text}); if (title) a.title = title; pills.appendChild(a); }
+  var late = now.getHours() >= 20;
+  pill(late ? 'Compline tonight' : 'Vespers tonight', 'office.html#' + (late ? 'Completorium' : 'Vespera') + '&d=' + iso(today));
+  var sun = add(today, 7 - today.getDay()), xs = info(sun);
+  pill('Next Sunday', massHref(sun, xs), [xs.la, xs.en].filter(Boolean).join(' — '));
+  // the next feast of the I or II class in the coming two weeks (not a Sunday or a day of the Time)
+  for (var i = 1; i <= 14; i++) {
+    var fd = add(today, i), fx = info(fd), o = fx.day && fx.day.office || {};
+    var hi = o.cls ? /^(I|II)$/.test(o.cls) : /\b(I|II) classis\b/.test(o.rank || '');
+    if (fx.key && hi && /^(feast|tfeast)$/.test(o.kind || '') && iso(fd) !== iso(sun)) {
+      pill(fx.en || fx.la, massHref(fd, fx), WD[fd.getDay()] + ' ' + fd.getDate() + ' ' + MO[fd.getMonth()] + ' · ' + (fx.rank || ''));
+      break;
+    }
+  }
+  // Lent and Holy Week: the way to Holy Week (it is not in the phone's tab bar)
+  var E = P.easter(today.getFullYear()), toE = P.diffDays(E, today), HWK = ['Quad6', 'Quad6m', 'Quad6t', 'Quad6w', 'Quad6h', 'Quad6f', 'Quad6s'];
+  var inHW = toE >= 1 && toE <= 7, inLent = toE >= 1 && toE <= 46;
+  if (inLent) pill('Holy Week', 'holyweek.html' + (inHW ? '#' + HWK[7 - toE] : ''));
+  pill('Print the choir booklet', 'booklet.html#' + (X.key || '') + '&d=' + iso(today) + '&view=choir');
+  pill('This week', '#week');
+
+  // ---- four tiles
+  var SVG = {
+    mass: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>',
+    hour: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>',
+    book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/></svg>',
+    rub: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>'
+  };
+  function tile(icon, title, sub, href) {
+    var a = el('a', {class: 'td-tile', href: href}, [el('span', {class: 'td-ic'}), el('span', {class: 'td-tt', text: title}), el('span', {class: 'td-ts', text: sub})]);
+    a.firstChild.innerHTML = SVG[icon];
+    return a;
+  }
+  // "I am · this Mass is", as the Mass page's chip says it (js/shell.js chipLabel)
+  var role = load('role'), mf = load('mform');
+  if (!/^(low|sung|solemn|conv)$/.test(mf)) mf = role === 'priest' ? 'low' : role === 'friar' ? 'conv' : 'sung';
+  var RN = {priest: 'Priest', choir: 'Choir', pews: 'Pews', friar: 'Friar'}, FN = {low: 'Low', sung: 'Sung', solemn: 'Solemn', conv: 'Conv.'};
+  var massSub = role === 'choir' ? 'Choir · the propers' : role ? RN[role] + ' · ' + FN[mf] : 'Today’s propers';
+  var hwKey = /^Quad6[mtwhfs]?$/.test(X.key);
+  var hr = hourNow(), tiles = d.getElementById('tdTiles');
+  tiles.appendChild(tile('mass', 'The Mass', hwKey ? 'in Holy Week' : massSub, hwKey ? 'holyweek.html#' + X.key : massHref(today)));
+  tiles.appendChild(tile('hour', HOURS[hr], 'the Hour now', 'office.html#' + hr + '&d=' + iso(today)));
+  tiles.appendChild(tile('book', 'Booklets', 'to print for this Mass', 'booklet.html#' + (X.key || '') + '&d=' + iso(today)));
+  tiles.appendChild(tile('rub', 'Rubrics', 'the Missal, the Cæremoniale', 'rubrics.html'));
+
+  // ---- the week: seven days from today
+  var days = d.getElementById('tdDays');
+  for (var w = 0; w < 7; w++) {
+    var dt = add(today, w), x = info(dt);
+    var a = el('a', {class: 'td-dcard' + (w ? '' : ' on'), href: massHref(dt, x), title: [x.la, x.en].filter(Boolean).join(' — ')},
+      [el('span', {class: 'td-dd', text: WD[dt.getDay()].slice(0, 3) + ' ' + dt.getDate()}), dot(x.color), el('span', {class: 'td-dn', text: shortName(dt, x) || '—'})]);
+    if (!w) a.setAttribute('aria-current', 'date');
+    days.appendChild(a);
+  }
+})();

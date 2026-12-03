@@ -2,7 +2,7 @@ name:O sacrum convivium;
 office-part:Antiphona;
 mode:5;
 book:Antiphonarium O.P. (1933), p. 549 (GregoBase 7187);
-transcriber:Andrew Hinkley (GregoBase 7187), unchanged;
-commentary:The antiphon the Processionarium O.P. (1913), p. 54, gives "ad introitum Ecclesiae" on Corpus Christi (Ant. toni v); compared with that page by eye (the same melody); the Processionarium also prints an ending "sine allel." (da-tur), not typeset here;
+transcriber:Andrew Hinkley (GregoBase 7187); conformed to the Processionarium O.P. 1913, p. 54 by Mass helper C, 3 Dec 2026;
+commentary:The antiphon the Processionarium O.P. (1913), p. 54, gives "ad introitum Ecclesiae" on Corpus Christi (Ant. toni v); checked against that page note by note (tools/proc/grid.py, heads.py cmp): the same notes; the Processionarium (which wins) adds quarter bars after "Christus", "Passiónis", "implétur", "nobis", "pignus" and inside "alle-" (kvJIH, gxivHGF), has a full bar after "grátia" (GregoBase: half) and sets the first "al-" of the last Alleluia as a liquescent clivis (hg~; GregoBase h>). Its ending "sine allel." is tools/proc/gabc/cc_osacrum_sine;
 %%
-(c3) O(ffe) sa(d!fhhi)crum(h) (::) con(ij)ví(kj)vi(ih)um,(h) (;) in(gxhg~) quo(fef) Chri(gh)stus(gvFEf) sú(d!ef)mi(ed)tur:(d) (:) re(f)có(h!ij)li(ih)tur(h) (;4) me(df)mó(gxhiHGF)ri(gh)a(h) (;) pas(h)si(j!kl)ó(kvJI)nis(h) e(ijii>)jus:(h) (:) mens(ih~) im(gxg!hi)plé(hvGF)tur(ef) grá(hg)ti(fe)a:(d!ef) (;) et(gf) fu(ehhi)tú(hf/gh)ræ(gvFE) (;1) gló(d!ef)ri(ed)æ(d) (;) no(h!ik)bis(j) pi(kl)gnus(kvJIH) da(ijii)tur,(h) (:) al(k)le(kvJIH/gxivHGF)lú(gh~)ia,(h) (;) al(h>)le(fgef;1d!ef)lú(gxgvFE/ed~)ia.(d) (::)
+(c3) O(ffe) sa(d!fhhi)crum(h) (::) con(ij)ví(kj)vi(ih)um,(h) (;) in(gxhg~) quo(fef) Chri(gh)stus(gvFEf) (,) sú(d!ef)mi(ed)tur:(d) (:) re(f)có(h!ij)li(ih)tur(h) (;4) me(df)mó(gxhiHGF)ri(gh)a(h) (;) pas(h)si(j!kl)ó(kvJI)nis(h) (,) e(ijii>)jus:(h) (:) mens(ih~) im(gxg!hi)plé(hvGF)tur(ef) (,) grá(hg)ti(fe)a:(d!ef) (:) et(gf) fu(ehhi)tú(hf/gh)ræ(gvFE) (;1) gló(d!ef)ri(ed)æ(d) (;) no(h!ik)bis(j) (,) pi(kl)gnus(kvJIH) (,) da(ijii)tur,(h) (:) al(k)le(kvJIH,gxivHGF)lú(gh~)ia,(h) (;) al(hg~)le(fgef;1d!ef)lú(gxgvFE/ed~)ia.(d) (::)

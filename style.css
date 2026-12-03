@@ -6,11 +6,21 @@
 @font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-BoldItalic.ttf'); font-weight: 700; font-style: italic; }
 
 :root {
-  --paper: #ffffff;
-  --ink: #111111;
-  --muted: #5c5c5c;
-  --line: #dddddd;
-  --soft: #f4f4f2;
+  /* cream (Joseph, 3 Dec 2026, design H5: "I really like the off-white cream background"): the page cream, cards and panels
+     a lighter cream with a soft shadow; print stays white (below) */
+  --paper: #FBF8F2;
+  --card: #FFFDF9;
+  --shadow: 0 1px 2px rgba(60, 40, 20, .06);
+  --ink: #1B1A18;
+  --muted: #6B645A;
+  --line: #E3DCD0;
+  --soft: #F4F0E8;
+  /* the bars (top bar, phone tab bar, computer rail): a deeper cream than the page, ink and muted ink (5.3:1), the brand red
+     (Joseph, 3 Dec 2026: "the black looks out of place"; the H5 mockup's light header). shell.css maps the old --cappa onto them in .top */
+  --bar: #F1EADD;
+  --bar-ink: #1B1A18;
+  --bar-muted: #655E54;
+  --bar-line: var(--line);
   --rubric: #9c1b26;
   --cappa: #111111;
   --cappa-ink: #f2f2f0;
@@ -94,7 +104,7 @@ button { cursor: pointer; }
 .part-head h2 { margin: 0 4px 0 0; font-family: var(--caps); font-weight: 500; font-size: 20px; letter-spacing: .08em; color: var(--rubric); }
 .incipit { font-style: italic; font-size: 18px; }
 .mode { margin-left: auto; font-family: var(--caps); font-size: 13px; letter-spacing: .1em; color: var(--muted); }
-.chant-select { flex: 1; min-width: 200px; max-width: 420px; width: auto; font-size: 15px; padding: 4px 8px; border: 1px solid var(--line); background: #fff; }
+.chant-select { flex: 1; min-width: 200px; max-width: 420px; width: auto; font-size: 15px; padding: 4px 8px; border: 1px solid var(--line); background: var(--card); }
 .linkbtn { border: 0; background: none; padding: 4px 6px; color: var(--rubric); text-decoration: underline; font-size: 15px; min-height: 32px; }
 .chant { margin: 10px 0 0; min-height: 40px; }
 .chant svg { width: 100%; height: auto; display: block; overflow: visible; }   /* Safari measures text a little differently: never clip a note at the edge of its staff line (iPhone, 28 Nov) */
@@ -386,7 +396,7 @@ body.sheet-open { overflow: hidden; }
   display: inline-flex; align-items: center; justify-content: center; padding: 0; }
 .theme-btn:hover { color: var(--cappa-ink); border-color: var(--cappa-ink); }
 @media screen {
-  html[data-theme="dark"] { --paper: #121212; --ink: #e6e3dc; --muted: #a09c94; --line: #34322f; --soft: #1c1b19; --rubric: #e0707a; color-scheme: dark; }
+  html[data-theme="dark"] { --paper: #121212; --card: #1a1917; --shadow: none; --bar: #1a1917; --bar-ink: #e6e3dc; --bar-muted: #a09c94; --bar-line: #34322f; --ink: #e6e3dc; --muted: #a09c94; --line: #34322f; --soft: #1c1b19; --rubric: #e0707a; color-scheme: dark; }
   html[data-theme="dark"] .chant svg { filter: invert(.9) hue-rotate(180deg); }
   html[data-theme="dark"] .chant-select { background: var(--soft); }
   html[data-theme="dark"] .report-btn { background: var(--soft); color: var(--ink); border-color: var(--line); }
@@ -674,3 +684,6 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .rubopts .ro-chk { cursor: pointer; min-height: 32px; }
 .rubopts .ro-chk input { width: 18px; height: 18px; margin: 0; accent-color: var(--rubric); cursor: pointer; }
 @media (max-width: 560px) { .rubopts .ro-chk { flex-direction: row; align-items: center; gap: 8px; } }
+
+/* cream on screen; white on paper (Joseph, 3 Dec 2026: cream everywhere, print stays white) */
+@media print { :root, html[data-theme] { --paper: #ffffff; --card: #ffffff; --shadow: none; --ink: #111111; --muted: #5c5c5c; --line: #dddddd; --soft: #f4f4f2; } html, body { background: #fff !important; } }

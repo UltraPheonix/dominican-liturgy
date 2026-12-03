@@ -148,6 +148,7 @@ l low).
 - **F23** · Sequence · "Sequentia a Cantoribus et toto Choro alternatim semper cantatur … et dum cantatur, stet Chorus contra
   Chorum" · Caer. n. 700, p. 200 · The Sequence is sung in turn by the cantors and the whole choir, standing side facing side. ·
   both · smc
+  Helper A (3 Dec): + "Sequentiæ numquam in Organis pulsentur" (Caer. n. 588, p. 165): "It is never played on the organ."
 
 ### The Gospel (gospel, afterGospel)
 - **F24** · before the Gospel · "si tempus suppetat, antequam dicatur Evangelium, interim sedeat Chorus. Ad Dominus vobiscum
@@ -420,8 +421,30 @@ prostration after Mortem autem crucis, the kneeling at the repository).
   Offertorio Versum Hostias et preces Cantores incipiant." · Caer. n. 1688, p. 499 · both · smc
 - Not added (already drawn): n. 1647 (24 May, "Ad verba Salve, sancta Parens, Fratres in Choro utrumque genu flectunt")
   = F08 (x 'salve', n. 775); n. 1675 (Holy Cross, the genuflexion at In nomine Jesu in the Epistle) = F16 (n. 775).
-- Not drawn: the All Souls procession (nn. 1689-1693): the book does not say at what hour it is made (Q-C4 in
-  tools/handoff/state/caer.md); the Rosary procession on Rosary Sunday (n. 1680b) is after Vespers (n. 1731).
+- The All Souls procession (nn. 1689-1693): drawn after the Mass since Joseph's ruling of 3 Dec 14:12 (Q-C4): F79 below. The Rosary procession on Rosary Sunday (n. 1680b) is after Vespers (n. 1731).
+
+### The altar, the vestments, the organ, the bells (Caer. Pars II c.1 a.2-a.5, nn. 488-631; helper A, 3 Dec)
+All cal-neutral (Joseph 17:07/17:10: the 1939 rules in both calendars; no Codex Rubricarum number changes them).
+- **F73** rKy (start) · x 'key:(?!(Adv[124]|7a|6a|5a|Quad[12356])$).*' + if 'sd,!req' (a Sunday or Double, not Requiem, not a
+  violet Sunday; Gaudete and Laetare kept) · nn. 575-577 (when), 582, 587 (alternatim, the choir sings the first verse), 586
+  (Responsory, Offertory, Communion, the repeat of the Introit), 591 (the cantor says the organ's verse aloud; all bow
+  together, e.g. in the Gloria) · smc. Not drawn: n. 579 (the organ at Mass on Simples and simple octave days outside Advent
+  and Lent; the site has no "Simple" condition) and n. 586 (never at the Offertory Recordare).
+- **F74** rCr (start) · n. 589 "Symbolum ... non ab Organo, sed alternatim a Choro dextro et sinistro, vel a Cantoribus et
+  toto Choro, silentibus omnibus Organis" · smc.
+- **F76** rIn (start) · if 'req' · nn. 581 ("in quibuscumque Officiis et Missis Defunctorum non pulsentur Organa"), 594 (nor
+  other instruments) · smc.
+- **F77** canon (start) · as F73 · n. 593 "dum elevatur SS. Sacramentum in Missa, pulsentur graviori et dulciori sono" · smc.
+- **F78** foot (start) · x 'cappa' (js/app.js friarsX: 1 Nov to Holy Saturday, and a Double, a Sunday of Advent or of
+  Septuagesima-Lent, All Souls or Ash Wednesday) · nn. 568, 573 · smc.
+- Bells (nn. 615-619): the Mass page already rings the small bell at the Sanctus and at each elevation (data/ordo.js rSa,
+  canon; M39 varia-vi-7, ministri-xiv-1), as n. 615 has it: no line added. Colours (nn. 553-565): see the state file
+  (votive Masses whose colour on the Mass page differs from M39 p. 56 and Caer. n. 559/562).
+
+### All Souls' procession (Caer. nn. 1689-1693; Processionarium O.P. 1913, pp. 292-300; Joseph 3 Dec 14:12, ruling 1)
+- **F79** S1102 · end (end) · x 'key:S1102' · the procession after the (first, sung) Mass, summarized · smc. Not on S1102_2 /
+  S1102_3: M39 p. 609 "eamdem [primam] adhibeat, qui Missam cum cantu celebrat". The Mass page also links the Processions
+  page (processions.html#defuncti) at the head and after the end of the Mass (js/app.js procOf, .after).
 
 ## Other friars' rubrics found, not drawn on the Mass page
 - The Passion and Good Friday prostrations (n. 790): now drawn on holyweek.html (FH2, FH4, FH6, FH7, below).

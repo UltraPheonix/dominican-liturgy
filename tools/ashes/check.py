@@ -51,7 +51,7 @@ async def mass(b):
                 ok = r['secs'] == 1 and r['chants'] >= 10 and r['drawn'] == r['chants'] and not r['err'] and r['before'] and not errs
                 # the seven psalms printed (7 headings, 118 verses + 7 Glória Patri); the foot of the altar: 1939 with the
                 # Confession, 1960 without (Missale O.P. 1965, p. 41); none when the Order of Mass is not shown
-                ok = ok and r['psalms'] == '7ps/125v' and r['foot'] == (None if not ordo else 'confiteor' if cal == '1939' else 'M65p41')
+                ok = ok and r['psalms'] == '7ps/125v' and r['foot'] == (None if not ordo else 'confiteor')   # both calendars (Joseph, RULINGS 3 Dec 17:07)
                 print('OK ' if ok else 'BAD', vw, cal, ordo or '(propers)', r, errs[:4])
                 if not ok: bad += 1
                 if ordo == '&ordo=solemn':
@@ -149,7 +149,7 @@ async def builder(b):
     return bad
 
 async def candle(b):
-    """Candlemas: 1939 the prayers at the foot; 1960 the rubric of M65 p. 382 and the prayers marked as left out after the procession."""
+    """Candlemas: the prayers at the foot in both calendars (Joseph, RULINGS.md 3 Dec 2026 17:07; no M65 p. 382 rubric)."""
     bad = 0
     for vw, vh in ((390, 844), (1300, 900)):
         for cal in ('1939', '1960'):
@@ -159,7 +159,7 @@ async def candle(b):
             await pg.goto(BASE + '/index.html#S0202&d=2027-02-02&ordo=solemn'); await pg.wait_for_timeout(3500)
             r = await pg.evaluate("""() => { const f = [...document.querySelectorAll('#mass section')].find(s => /Ad pedem altaris/.test(s.innerText));
                 return f ? {conf: /Confíteor Deo/.test(f.innerText), p382: /1965[)], p[.] 382/.test(f.innerText), end: /Here ends what is left out/.test(f.innerText)} : null; }""")
-            ok = r and r['conf'] and (r['p382'] and r['end'] if cal == '1960' else not r['p382']) and not errs
+            ok = r and r['conf'] and not r['p382'] and not errs   # both calendars: the 1939 foot (Joseph, RULINGS 3 Dec 17:07)
             print('OK ' if ok else 'BAD', vw, cal, 'Candlemas foot', r, errs[:3])
             if not ok: bad += 1
             await ctx.close()

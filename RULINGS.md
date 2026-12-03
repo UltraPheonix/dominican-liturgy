@@ -67,4 +67,55 @@
 - Removed: "R. Deo gratias" after the Last Gospel (data/ordo.js, both forms) and, in the booklets, the responses after the
   Epistle ("Deo gratias") and the Gospel ("Laus tibi, Christe"). Kept: the "R. Deo gratias" that the Kyriale prints under
   the Ite missa est / Benedicamus Domino (Graduale O.P. 1928 p. 126* etc.), and the Office's printed responses.
+- Restored (Joseph, 17:05): the Last Gospel's R. Deo gratias is the Missal's own (M39 p. 210; Ritus De modo XV.3).
 - Booklet glitch "De- o no stro.": the common Preface (solemn tone) had a half bar inside "nostro" (op-m39-praef-communis-solemn).
+
+## 3 Dec 2026, 17:00 (Joseph): what the 1960 calendar follows
+- "The 1960 calendar should use the rubrics from the 1939 Missal except for specific exceptions, and when it literally
+  can't do anything else." So: 1960 mode = the Missale O.P. 1939 rubrics and texts, changed ONLY where the 1960 reform
+  (the Codex Rubricarum of 1960 as received by the Order) specifically requires it, or where 1939 cannot apply at all
+  (e.g. a feast or Mass that only exists in the 1960 calendar). The Missale O.P. 1965 is a witness to the 1960 changes, but
+  its later changes (1964-65, e.g. Inter Oecumenici) are NOT adopted. Every 1960 departure from 1939 must cite the 1960
+  rule it rests on; when it isn't clear whether a M65 rubric is a 1960 rule or a later one, ask Joseph.
+- (17:10) 1960 friars' Communion: the Confiteor and absolution go (CR 503) but the friars KEEP the venia before Communion.
+- (17:10) Ash Wednesday 1960: the 1939 rite, plus the 1960 rule that the prayers at the foot of the altar are dropped after
+  it (CR 424 b); M65's two later paragraphs (simple early-morning form; repeat before an evening Mass) marked as post-1960.
+- (17:10) 1960 friars' lines (incl. the Pax): the 1939 lines unless a 1960 Code number requires a change; where 1939
+  can't apply (a rank 1960 doesn't have), map to the nearest 1960 class and note it. Not the M65 Ritus (a 1965 text).
+
+## 3 Dec 2026, 17:07 (Joseph): 1960 = the calendar and missing prayers ONLY (supersedes 17:00 and 17:10 where they differ)
+- "Basically the only thing the 1960 should be used for is the calendar and missing prayers."
+  1960 mode takes from the 1960 books ONLY: which day is kept and its rank/class (the calendar: feasts, their dates and
+  classes, commemorations as the 1960 calendar has them), and texts the 1939 Missal lacks (feasts and Masses added after
+  1939). EVERYTHING ELSE — the rubrics of the Mass, the Order of Mass, the prayers at the foot, the Confiteor before
+  Communion, the Last Gospel rules, ceremonies, friars' lines, Holy Week ceremonial outside the calendar — follows the
+  Missale O.P. 1939. So: no CR 424 foot omission (Ash Wednesday, Candlemas, Rogations), the Confiteor before Communion
+  stays (with the venia), the Last Gospel follows the 1939 rules (applied to the 1960 calendar's day), the Ash Wednesday
+  rite is the 1939 rite. Where a 1939 rule depends on something the 1960 calendar lacks (e.g. a rank), map to the nearest
+  1960 class and note it.
+
+## 3 Dec 2026, 17:28 (Joseph): postures and Sed libera nos
+- The people's postures in the booklets: the customary (Roman) lay postures, not the friars' choir postures (no Dominican
+  book gives postures for the laity).
+- Pater noster at a Solemn Mass, "Sed libera nos a malo": print both — the ministers answer it in a low voice (Ritus n. 24,
+  M39 p. 44) and the choir sings it (Graduale 1928, Modus respondendi p. 139*).
+
+## 3 Dec 2026, 17:35 (Joseph): the remaining 1960 questions
+- 1960 calendar: the Gloria, Credo and Ite missa est / Benedicamus follow the 1939 rules applied to the 1960 day.
+- 1960 calendar: KEEP the 1960 preface rules (preface60).
+- 1960 calendar: the number and order of prayers follow the 1939 rule (no R. 423 prayer ad libitum on IV-class days).
+- 1960 calendar: keep the 1959 Holy Week rite as an option (traditional 1939 by default).
+- Note (helper B, M39 p. 418): on 25 April the Rogation memoria and last Gospel are said in all Masses except the
+  conventual/sung Mass when another Mass of the Rogations is said; this overrides the 2 Dec note "the Sunday's Gospel".
+
+## 3 Dec 2026, 17:45 (Joseph): helper A's and C's questions
+- Votive colours (M39 p. 56 nn. 2, 4; Caer. nn. 559, 562): Passion (C47pass) and Time of Pestilence (C104s) Violet; Election
+  of a Pope (C89s) Red. Both calendars.
+- Maundy Thursday: add the rubric that all the bells ring during the Gloria and are then silent until the Gloria of Holy
+  Saturday (Caer. nn. 617-619, p. 173; check M39).
+- Propagation of the Faith (C93s): Violet ("et pro ceteris hujusmodi", M39 p. 56 n. 4).
+- Organ at the Kyrie on Simple feasts (Q-C7): not answered.
+- Processionarium bars of 1.5 staff spaces: "whatever is in the rubrics": follow the book's own rule on the bars.
+- Climacus: print the virga on its first note wherever the book prints it.
+- St Pius X in the 1939 calendar: the same rank as St Pius V in the 1939 calendar.
+- Holy Week QC: check Easter Sunday the same way as the seven days.

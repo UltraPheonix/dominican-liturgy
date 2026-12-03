@@ -22,4 +22,4 @@ Only paragraphs listed as done in the state file exist on the page; do not cite 
 Useful for the friars rubrics (once done; see state file): choir at the conventual Mass Pars II c.2 a.2 (pp. 195-202);
 inclinations, genuflexions, prostration "super formas" (§ VI, p. 222), the Venia (§ VII, p. 224): Pars II c.2 a.4 (pp. 209-229);
 priest at the High Mass Pars III c.2 a.4 = nn. 1273-1307; Communion Pars III c.2 a.5 = nn. 1308-1333.
-DONE (live in the local build): nn. 339-386, 683-707, 736-858, 932-945, 946-1079, 1195-1333, 1399-1425, 1426-1478, 1479-1518, 1519-1539, 1540-1604.
+DONE (live in the local build): nn. 488-631 (Pars II c.1 a.2-a.5), 339-386, 683-707, 736-858, 932-945, 946-1079, 1195-1333, 1399-1425, 1426-1478, 1479-1518, 1519-1539, 1540-1604.

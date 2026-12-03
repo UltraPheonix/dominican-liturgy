@@ -24,7 +24,7 @@
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
     [['rubrics.html', 'Rubrics of the Missal'], ['rubrics.html#caer', 'Cæremoniale 1869'], ['processions.html', 'Processionarium'],
-     ['prayers.html', 'Prayers of the priest'], ['about.html', 'About &amp; sources']].forEach(function (t) {
+     ['prayers.html', 'Prayers of the priest'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources']].forEach(function (t) {
       var a = el('a', {href: t[0]}); a.innerHTML = t[1];
       if (t[0] === path) a.setAttribute('aria-current', 'page');
       sub.appendChild(a);
@@ -104,9 +104,12 @@
     else if (e.key === 'Enter' && rs[sel]) { rs[sel].click(); location.href = rs[sel].getAttribute('href'); }
     else if (e.key === 'Escape') close();
   });
-  function open() { dlg.hidden = false; d.body.classList.add('srch-open'); render([]); loadIndex(); setTimeout(function () { inp.focus(); inp.select(); }, 30); }
+  function open(q) { dlg.hidden = false; d.body.classList.add('srch-open'); render([]); loadIndex(); inp.focus();
+    if (typeof q === 'string') { inp.value = q; inp.dispatchEvent(new Event('input')); }   // opened with text (the Today page's box)
+    setTimeout(function () { inp.focus(); if (typeof q !== 'string') inp.select(); }, 30); }
   function close() { dlg.hidden = true; d.body.classList.remove('srch-open'); }
-  sbtn.addEventListener('click', open);
+  sbtn.addEventListener('click', function () { open(); });
+  window.OPSearch = {open: open, close: close};   // js/today.js
   box.querySelector('.srch-x').addEventListener('click', close);
   dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
   d.addEventListener('keydown', function (e) {

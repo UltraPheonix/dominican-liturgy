@@ -114,7 +114,13 @@
   var TKEY = 'theme';
   function theme() { try { return localStorage.getItem(TKEY) === 'dark' ? 'dark' : 'light'; } catch (e) { return 'light'; } }
   function applyTheme(t) { document.documentElement.setAttribute('data-theme', t); }
-  applyTheme(theme());
+  // the phone browser's own bar follows the site's bars: cream by day, the night card colour by night
+  function themeColor() {
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', document.documentElement.getAttribute('data-theme') === 'dark' ? '#1a1917' : '#F1EADD');
+  }
+  applyTheme(theme()); themeColor();
+  try { new MutationObserver(themeColor).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']}); } catch (e) {}
   function themeWire() {
     var tools = document.querySelector('.top-tools'), inn = document.querySelector('.top .top-in');
     if (!tools && inn) { tools = document.createElement('div'); tools.className = 'top-tools'; inn.appendChild(tools); }
@@ -171,16 +177,56 @@
 (function () {
   // the menu (Joseph, 3 Dec 2026, design "A+E 1"): the Library holds the rubrics, the Caeremoniale, the Processionarium,
   // the prayers and the page about the site
-  var NAV = [['./', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/], ['holyweek.html', 'Holy Week', /holyweek\.html$/],
-    ['booklet.html', 'Booklets', /booklet\.html$/], ['rubrics.html', 'Library', /(rubrics|prayers|processions|about)\.html$/]];
+  // Today first, the home page (Joseph, 3 Dec 2026, design "H5"); on a phone the tab bar has five: Holy Week is left out
+  // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Booklets gives way
+  var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
+    ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['booklet.html', 'Booklets', /booklet\.html$/, 'nav-bk'],
+    ['rubrics.html', 'Library', /(rubrics|prayers|processions|about)\.html$/]];
+  // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
+  var ICON = {
+    Today: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>',
+    Mass: '<path fill="currentColor" d="M10.6 3h2.8v7.6H21v2.8h-7.6V21h-2.8v-7.6H3v-2.8h7.6z"/>',
+    Office: '<path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>',
+    'Holy Week': '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 21V8M12 8c0-3 2-5 5-5-0 3-2 5-5 5zM12 12c0-3-2-5-5-5 0 3 2 5 5 5zM12 16c0-3 2-5 5-5 0 3-2 5-5 5z"/>',
+    Booklets: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/>',
+    Library: '<path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5z"/>'
+  };
+  // the computer's side menu folds to a strip of icons (Joseph, 3 Dec 2026); remembered on the device
+  var RKEY = 'railCollapsed';
+  function railClosed() { try { return localStorage.getItem(RKEY) === '1'; } catch (e) { return false; } }
+  document.documentElement.classList.toggle('rail-closed', railClosed());
   function wire() {
     var nav = document.querySelector('.top .nav'), path = location.pathname;
     if (nav) {
       nav.innerHTML = '';
       NAV.forEach(function (n) {
-        var a = document.createElement('a'); a.href = n[0]; a.textContent = n[1];
+        var a = document.createElement('a'); a.href = n[0]; if (n[3]) a.className = n[3];
+        a.innerHTML = '<svg class="nav-ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">' + (ICON[n[1]] || '') + '</svg>';
+        var l = document.createElement('span'); l.className = 'nav-l'; l.textContent = n[1]; a.appendChild(l);
+        a.title = n[1];
         if (n[2].test(path)) a.setAttribute('aria-current', 'page');
         nav.appendChild(a);
+      });
+    }
+    var brand = document.querySelector('.top .brand');   // the cross and the name lead home, to Today
+    if (brand) { brand.href = 'today.html'; brand.setAttribute('aria-label', 'Dominican Rite, Today'); }
+    var top = document.querySelector('.top');
+    if (top && brand && !document.getElementById('railBtn')) {
+      if (!top.id) top.id = 'siteMenu';
+      var head = document.createElement('div'); head.className = 'rail-head';
+      var rb = document.createElement('button'); rb.type = 'button'; rb.id = 'railBtn'; rb.className = 'rail-btn'; rb.setAttribute('aria-controls', top.id);
+      rb.innerHTML = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+      var railMark = function () { var c = document.documentElement.classList.contains('rail-closed'); rb.setAttribute('aria-expanded', c ? 'false' : 'true'); rb.title = c ? 'Show the menu' : 'Fold the menu'; rb.setAttribute('aria-label', rb.title); };
+      railMark();
+      brand.parentNode.insertBefore(head, brand); head.appendChild(rb); head.appendChild(brand);
+      rb.addEventListener('click', function () {
+        var main = document.getElementById('mass'), w0 = main ? main.clientWidth : 0;
+        var c = !document.documentElement.classList.contains('rail-closed');
+        document.documentElement.classList.toggle('rail-closed', c);
+        try { localStorage.setItem(RKEY, c ? '1' : '0'); } catch (e) {}
+        railMark();
+        // the Mass's chants are laid out to the width of the column: drawn again when the column has changed
+        setTimeout(function () { if (main && main.children.length && Math.abs(main.clientWidth - w0) > 30 && window.ProprOP && ProprOP.redraw) ProprOP.redraw(); }, 260);
       });
     }
     var inn = document.querySelector('.top .top-in');

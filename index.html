@@ -2,6 +2,9 @@
 <html lang="la">
 <head>
   <meta charset="utf-8">
+  <script>/* Today is the home page (design H5): the address with no Mass named, opened from outside the site, goes to Today;
+     a link inside the site, a #Mass in the address or ?m keeps the Mass */
+  (function(){try{if(location.hash||/[?&]m\b/.test(location.search)||location.protocol==='file:')return;var r=document.referrer;if(r&&new URL(r).origin===location.origin)return;location.replace('today.html')}catch(e){}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dominican Rite — Mass</title>
 <script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
@@ -13,7 +16,7 @@
   <link rel="stylesheet" href="shell.css">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#111111">
+  <meta name="theme-color" content="#F1EADD">
 </head>
 <body>
 <header class="top hide-print">
