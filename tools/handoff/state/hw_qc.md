@@ -95,6 +95,27 @@ Holy Saturday (Quad6s), helper 2, 3 Dec morning; desktop screens /tmp/hwqc/after
 - Checked and kept as printed: litany repeats (Sancte Pater Dominice x2, Sancta Catharina x3, Sancta Agnes x2: Missal OCR
   lines 26828-26884), font prayer "Fílium tuum. Qui tecum" (Appendix, as printed), the two Concede texts (ruling).
 - Holy Saturday DONE on desktop.
+Phone pass and checks (helper 2, 3 Dec morning; the box restarted at 08:13, /tmp and the repo survived):
+- Phone (WebKit iPhone 13): Palm Sunday (procession + Mass, /tmp/hwqc/after/phone, phone_palm_mass), Monday, Tuesday,
+  Wednesday, Good Friday: full scroll-through montages seen. Thursday and Saturday are too long for one locked run on the
+  phone (the page grows to ~50,000 px while drawing): spot shots of every place fixed today (/tmp/hwqc/after/spot_h,
+  spot_s, scripts/spot.py): Lamentation I open, Mass Collect/Epistle/Gospel order and labels, Pange lingua, Ablutio,
+  Mandatum, Compline; Saturday blessing of fire, Exsultet, Lesson I, font Preface labels, litany, Epistle, Gospel, Vespers.
+- tools/check/overlap_check.py plain, all 7 days, chromium AND webkit: 0 overlaps, 0 outside, 0 dupes, 0 unfit.
+- "Every chant drawn" (scripts/drawall.py: all folds opened, every .hw-chant forced, polled until nothing loads, Chrome
+  1280): Quad6 45/45, Quad6m 19/19, Quad6t 43/43, Quad6w 49/49, Quad6h 296/296 (114 s), Quad6f 67/67, Quad6s 55/55 Holy
+  Week chants; every other chant on the pages drawn too; 0 "could not be drawn", 0 console errors.
+- NOT Holy Week code, for main (not changed): (1) Palm Sunday (and every Advent/Lent Sunday on the Mass page): the heading
+  says "Benedicamus Domino" but the chant drawn is "Ite, missa est" (js/app.js buildOrdinary, line ~1343, picks
+  find('Ite II'); op-g28-ky-II-ite.gabc holds only the Ite; the Benedicamus is its own file op-g28-ky-II-benedicamus,
+  "Benedicamus II", G28 p. 126*): 'Ite II' -> 'Benedicamus II' would fix it. 'Ite V' (C79s) has no Benedicamus in its file
+  either. (2) A small dagger-like mark is drawn under the staff where a gabc puts "<sp>V/</sp>.(z0::c4)" (custos + double
+  bar + clef change on the verse sign; e.g. 6359.gabc, Tuesday Gradual "Ego autem"; 48 gabc files use the pattern).
+  (3) holyweek.html / js/ui.js changed at 07:54 and js/app.js at 08:06 by another session (header: 3 language buttons).
+- Passion leftovers: done, see passion.md "Done 3 Dec morning" (no double bar before "Hic pausatur": Proc. p. 436 prints
+  a single bar after the death cadence; v4 PDFs in tools/passion/pdf/).
+QC STATUS: all 7 days done (desktop + phone + overlap + all chants drawn). Item 4 of the old list ("Easter") still needs
+the coordinator to say what is meant.
 
 ## Left, in order
 1. **Maundy Thursday** (Quad6h): desktop strips 0-1 of /tmp/hwqc/before seen (Tenebrae fine). Still to look at: the Mass
@@ -131,3 +152,8 @@ gen_quad6h_rites.js, gen_quad6h_abl.js, gen_quad6h_ten.js, gen_quad6h_prime.js (
 tools/hw39/Quad6.src, Quad6m.src, Quad6t.src, Quad6w.src, Quad6h.src, Quad6s.src, Quad6f.src, Quad6f_b.src, Quad6f_c.src;
 data/holyweek_text.js (rebuilt); js/app.js (buildJump only); gabc: op-hw-quad6-1, -3, -4, -5; op-hw-quad6m-2, -3, -4, -5,
 -6, -9; op-hw-quad6t-2; op-hw-quad6w-1, -2, -5, -6, -8; op-hw-quad6f-01 … -22; op-hw-quad6s-12.
+Added 3 Dec morning (helper 2): gabc/op-vexilla.gabc, gabc/op-exsultet-5.gabc (Amen), gabc/op-hw-quad6s-02.gabc;
+tools/hw39/gen_quad6s.js (Lesson I pointing + comment), tools/hw39/Quad6s.src, tools/hw39/Quad6s_font.src,
+data/holyweek_text.js (rebuilt); tools/passion/scratch/render_pdf.py; tools/passion/pdf/*_v4.pdf (new);
+tools/handoff/state/hw_qc.md, passion.md. (op-exsultet-3 "divísus" and op-exsultet-5 "Christum" were the stopped
+helper's, 07:20.)

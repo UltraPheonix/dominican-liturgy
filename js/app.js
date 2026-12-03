@@ -1348,7 +1348,10 @@
       var sec = (D.sections.filter(function (s) { return s.items.indexOf(state.key) >= 0; })[0] || {}).id, tempo = isTemporal(state.key);
       var bn = num === 'VII' ? null : (tempo && d && d.getDay() === 0) || state.key === 'Dec24' || /Innocent/.test(titleText(state.key)) ? 'Ite II' :
         state.key === 'C79s' ? 'Ite V' : (sec === 'votivae' || (!tempo && !isVigil(state.key))) ? 'Ite VI' : null;
-      o.it = (bn && find(bn)) || find('Benedicamus VIII');
+      // the 1928 Kyriale prints the Benedicamus of II as its own piece (G28 p. 126*); V has none in the 1928 print, so the
+      // Graduale O.P. 1950 p. 143* (GregoBase 7318: Ite V with its Benedicamus to the same melody); VI carries "vel Benedicamus"
+      var bid = bn && (find(bn.replace('Ite', 'Benedicamus')) || (bn === 'Ite V' && D.chants['7318'] ? '7318' : find(bn)));
+      o.it = bid || find('Benedicamus VIII');
     }
     else o.it = (easterOctave(d) || state.key === 'Quad6s') ? find('Ite IV') : (part('Ite') || find('Ite I'));
     // a Credo chosen under Options is sung even on a day whose rubrics do not require it

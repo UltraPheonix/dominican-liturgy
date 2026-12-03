@@ -62,7 +62,7 @@ out = ['<div class="content"><div class="inner">', '  <main class="prose">', '  
        '    <p class="pr-src">From the <i>Processionarium juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1913, ed. Cormier). The chant is typeset '
        'from the book (scan by the Church Music Association of America), note by note; the texts are given beneath in Latin and English.</p>',
        '    <p class="ai-note">The English is an AI translation from the Latin, not yet checked by a human translator.</p>',
-       '    <ol class="pr-toc">' + ''.join('<li><a href="#%s">%s <span class="pr-toc-en">%s</span></a></li>' % (s['id'], E(s['la']), E(s['en'])) for s in SECTIONS) + '</ol>']
+       '    <details class="lib-toc hide-print"><summary>Contents</summary><ol class="pr-toc">' + ''.join('<li><a href="#%s">%s <span class="pr-toc-en">%s</span></a></li>' % (s['id'], E(s['la']), E(s['en'])) for s in SECTIONS) + '</ol></details>']
 for s in SECTIONS:
     out.append('    <h2 class="pr-ph" id="%s">%s<span class="pr-h-en">%s · pp. %s</span></h2>' % (s['id'], E(s['la']), E(s['en']), '%d–%d' % (s['pages'][0], s['pages'][-1]) if len(s['pages']) > 1 else s['pages'][0]))
     # Layout (README Phase 2 item 7): a run of chant blocks and the text printed for them right after it are one
@@ -101,7 +101,8 @@ RENDER = ('<script src="js/exsurge.min.js"></script><script src="js/chant.js"></
           'document.querySelectorAll(".pc-gabc").forEach(function(b){var g=b.querySelector("script").textContent;'
           'OPChant.render(b,g,{label:b.getAttribute("data-label")||"",mode:b.getAttribute("data-mode")||"",keepTP:true,dropCap:!!b.getAttribute("data-label")});});</script>')
 if any(it[0] == 'gabc' for s_ in SECTIONS for it in s_['items']):
-    tail = tail.replace('</body>', RENDER + '\n</body>', 1)
+    # the chant is drawn before js/shell.js runs (as on the live page)
+    tail = tail.replace('<script src="js/shell.js"></script>', RENDER + '\n<script src="js/shell.js"></script>', 1) if 'js/shell.js' in tail else tail.replace('</body>', RENDER + '\n</body>', 1)
     head = head.replace('<link rel="stylesheet" href="style.css">', '<link rel="stylesheet" href="versiculum.css">\n<link rel="stylesheet" href="style.css">', 1)
 head = head.replace('</head>', STYLE + '\n</head>', 1)
 page = head + '\n'.join(out) + tail

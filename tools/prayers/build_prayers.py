@@ -54,6 +54,7 @@ page = '''<!DOCTYPE html>
     <a class="brand" href="./" aria-label="Dominican Rite, today's Mass"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
       <span class="t1">Dominican Rite</span></a>
     <nav class="nav" aria-label="Main"><a href="./">Mass</a><a href="office.html">Office</a><a href="holyweek.html">Holy Week</a><a href="rubrics.html">Rubrics</a><a href="prayers.html" aria-current="page">Prayers</a><a href="about.html">About</a></nav>
+    <div class="top-tools"></div>
   </div>
 </header>
 <div class="content"><div class="inner">
@@ -63,12 +64,13 @@ page = '''<!DOCTYPE html>
       at the washing of the hands and the vesting, and before and after Mass, with English translations.</p>
     <p class="ai-note">Where a published English translation exists it is given, with its source; words in [square brackets] are ours, supplying what a version made for the laity leaves out. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin.
       The rubrics of the vesting are in the <a href="rubrics.html#praeparatio">Rubrics</a>.</p>
-    <ol class="pr-toc">%s</ol>
+    <details class="lib-toc hide-print"><summary>Contents</summary><ol class="pr-toc">%s</ol></details>
     %s
   </main>
 </div></div>
 <script src="js/ui.js"></script>
 <script src="js/shell.js"></script>
+<script src="js/pages.js"></script>
 </body>
 </html>
 ''' % (''.join(toc), '\n    '.join(body))

@@ -164,6 +164,7 @@ page = '''<!DOCTYPE html>
     <a class="brand" href="./" aria-label="Dominican Rite, today's Mass"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
       <span class="t1">Dominican Rite</span></a>
     <nav class="nav" aria-label="Main"><a href="./">Mass</a><a href="office.html">Office</a><a href="holyweek.html">Holy Week</a><a href="rubrics.html" aria-current="page">Rubrics</a><a href="about.html">About</a></nav>
+    <div class="top-tools"></div>
   </div>
 </header>
 <div class="content"><div class="inner">
@@ -175,12 +176,13 @@ page = '''<!DOCTYPE html>
       with an English translation; and the parts of the <i>Cæremoniale</i> of the Order (1869) that concern the Mass.</p>
     <p class="ai-note"><b>The English is an AI translation</b> (made with Claude) and has not yet been checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin. The Latin follows the Missal as printed, including the changes made to it up to
       1939; the later supplements and the reforms of 1955 and after are not included.</p>
-    <ol class="rb-toc">%s</ol>
+    <details class="lib-toc hide-print"><summary>Contents</summary><ol class="rb-toc">%s</ol></details>
     %s
   </main>
 </div></div>
 <script src="js/ui.js"></script>
 <script src="js/shell.js"></script>
+<script src="js/pages.js"></script>
 </body>
 </html>
 ''' % (caer.CSS, ''.join(toc), '\n    '.join(body))

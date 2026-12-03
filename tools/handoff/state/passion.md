@@ -50,6 +50,22 @@
    `python3 -m http.server 8765` in the repo).
 4. Re-run the checks below and report.
 
+### Done 3 Dec morning (Holy Week QC helper 2)
+- 1: final look. Static lint of all 91 op-passio gabc: no adjacent bars, no bar at a start, no repeated clef, no empty
+  syllables; the only half-bar paragraph ends (lc-02, mc-07) are sentences running on into the next paragraph (by design).
+  Desktop Chrome screens of Mk and Jn (/tmp/hwqc/pq) seen; overlap_check 0 on all days in chromium and webkit; every
+  Passion chant drawn (drawall.py), 0 console errors.
+- 2: NOT changed, by the book: the Processionarium p. 436 prints the death cadence "Trá-di-dit spí-ri-tum." with a
+  SINGLE bar (and "Voce magna dicens." likewise); the double bar is printed only at the end of the Passion ("Cóntra
+  sepúlcrum. ||", p. 437). So the ":" before "Hic pausatur" (mc-22, lc-24; also mt-15, jo-14) stays.
+- 3: v4 PDFs in tools/passion/pdf/ (Passio_secundum_{Matthaeum,Marcum,Lucam,Joannem}_v4.pdf; 16/14/13/11 pages; every
+  chant drawn). render_pdf.py updated for the newer files: -00 (sung title, "Title (Proc. pp. 435-436)"), -b (the red
+  rubric "Hic pausatur aliquantulum, et genuflectitur." printed before it), the rubric after Mt 15 (after its Vel form)
+  and Jn 14; order NN, NN-vel, rubric, NN-b. (The old version would have crashed on "-b.gabc" and sorted -b before NN.)
+- 4: test_tones.js 83/83; flatcheck 0 problems; gregorio 91/91 op-passio (126 with the HW files changed today).
+- Voice letters: "C." / "S." with periods per Joseph's ruling (RULINGS.md, "Passion voice letters") are in all gabc
+  (275 "c.", 140 "s."): the open question below is answered.
+
 ## Files changed by this work (cumulative)
 - tools/passion/{tones.js, gen_passion.js, test_tones.js, TONES.md}
 - tools/passion/scratch/{render_pdf.py, shots.py, flatcheck.py, hwcheck.py, smith_stats.py, sm.py}
@@ -60,7 +76,7 @@
 - fonts/hw-cross.ttf (new)
 
 ## Open questions for Joseph
-- Labels: the periods are omitted as the Missal prints them; "C." / "S." if he prefers.
+- (answered) Labels: Joseph ruled "C." and "S." with periods (RULINGS.md); applied.
 
 ## Resume / checks
 - Regenerate and build: `for n in lucas marcus joannes passio; do node tools/passion/gen_passion.js $n --write; done && python3 tools/hw39/build.py`

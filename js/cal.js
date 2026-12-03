@@ -73,7 +73,7 @@
       return ord(k) + (sun || '') + ' after the Octave of ' + {Pentecost: 'Trinity', Epiphany: 'the Epiphany', Easter: 'Easter'}[s];
     });
   }
-  window.OPNames = {la: la, en: en};
+  window.OPNames = Object.assign(window.OPNames || {}, {la: la, en: en});   // js/names.js adds its own (fill, bishop…) to the same object
   // the Masses carry their titles in the Roman numbering of the sources
   if (window.DOMINICAN && window.DOMINICAN.masses) {
     Object.keys(window.DOMINICAN.masses).forEach(function (k) {

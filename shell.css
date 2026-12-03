@@ -188,3 +188,97 @@ body.shell .sheet .pm-list button::after { content: " \203A"; color: var(--muted
 body.shell .sheet .sh-link { padding-top: 10px; border-top: 1px solid var(--line); }
 body.shell .sheet .kyp-row { display: grid; grid-template-columns: 1fr; gap: 8px; }
 body.shell .sheet .field > label { font-family: var(--caps); letter-spacing: .1em; font-size: 13px; color: var(--muted); }
+
+/* ===== other pages (restyle helper) */
+/* Holy Week, the Office and the Library in the Mass page's design "A+E 1" (Joseph, 3 Dec 2026: "cluttered", "sloppy",
+   "nothing is intuitive"). js/pages.js moves each page's own controls: a day bar like the Mass page's, the options in
+   Settings as rows, the parts of the page in one row under the title. Only the variables of style.css, so night mode follows. */
+
+/* ---- Holy Week: the day bar (‹ Palm Sunday 29 Mar ›, the seven days under the name, the rite in the chip) */
+body.shell .hw-daybar { flex-wrap: nowrap; }
+.hw-dlab { background: none; border: 0; border-bottom: 1px dotted var(--muted); border-radius: 0; padding: 0 0 1px; margin: 0; font: inherit; letter-spacing: inherit;
+  color: var(--ink); display: inline-flex; align-items: baseline; gap: 8px; cursor: pointer; white-space: nowrap; min-width: 0; }
+.hw-dlab:hover, .hw-dlab[aria-expanded="true"] { border-bottom-color: var(--ink); }
+.hw-dlab .hw-dd { color: var(--muted); }
+.hw-daybar .day-step:disabled { opacity: .3; cursor: default; }
+.hw-pop { position: absolute; top: 42px; left: 0; z-index: 50; width: 320px; max-width: calc(100vw - 36px); box-sizing: border-box; background: var(--paper); color: var(--ink);
+  border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,.18); padding: 6px; letter-spacing: 0; font-family: var(--serif, serif); }
+.hw-pop[hidden] { display: none; }
+body.shell .hw-pop .hw-days { display: flex; flex-direction: column; flex-wrap: nowrap; gap: 0; border: 0; padding: 0; margin: 0; overflow: visible; -webkit-mask-image: none; mask-image: none; }
+body.shell .hw-pop .hw-days button { display: grid; grid-template-columns: 1fr auto; column-gap: 10px; align-items: center; text-align: left; width: 100%;
+  padding: 9px 12px; margin: 0; border: 0; border-radius: 8px; background: none; color: var(--ink); cursor: pointer; }
+body.shell .hw-pop .hw-days button small { grid-column: 1; grid-row: 1; font-family: var(--caps); letter-spacing: .08em; font-size: 16px; color: inherit; }
+body.shell .hw-pop .hw-days button span { display: block; grid-column: 1; grid-row: 2; font-style: italic; font-size: 14px; color: var(--muted); }
+body.shell .hw-pop .hw-days button::after { content: attr(data-date); grid-column: 2; grid-row: 1 / 3; color: var(--muted); font-size: 14px; }
+body.shell .hw-pop .hw-days button:hover { background: color-mix(in srgb, var(--ink) 5%, transparent); }
+body.shell .hw-pop .hw-days button.on { background: color-mix(in srgb, var(--rubric) 9%, transparent); box-shadow: none; }
+body.shell .hw-pop .hw-days button.on small { color: var(--rubric); }
+body.shell .hw-pop .hw-days button:focus:not(:focus-visible) { outline: none; }
+/* the rite, in Settings: a switch like the others there */
+body.shell .sheet .hw-rite { display: flex; width: 100%; box-sizing: border-box; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: none; }
+body.shell .sheet .hw-rite button { flex: 1; border: 0; background: none; color: var(--ink); padding: 10px 6px; line-height: 1.25; cursor: pointer; }
+body.shell .sheet .hw-rite button + button { border-left: 1px solid var(--line); }
+body.shell .sheet .hw-rite button[hidden] { display: none; }
+body.shell .sheet .hw-rite button span { font-family: var(--caps); letter-spacing: .06em; font-size: 15px; }
+body.shell .sheet .hw-rite button small { font-size: 12.5px; color: var(--muted); font-style: italic; }
+body.shell .sheet .hw-rite button.on { background: var(--ink); color: var(--paper); }
+body.shell .sheet .hw-rite button.on small { color: inherit; opacity: .8; }
+/* only the traditional rite offered (the 1959 reform not shown): it reads as a line of text, not a lone button */
+body.shell .sheet .hw-rite:has(button[hidden]) { border: 0; border-radius: 0; }
+body.shell .sheet .hw-rite:has(button[hidden]) button:not([hidden]) { background: none; color: var(--ink); text-align: left; padding: 0; cursor: default; display: flex; align-items: baseline; gap: 8px; }
+body.shell .sheet .hw-rite:has(button[hidden]) button small { opacity: 1; color: var(--muted); }
+body.shell .sheet .row-flat > select { width: 100%; }
+body.shell.pg-hw .sheet .sheet-head span, body.shell.pg-office .sheet .sheet-head span { font-family: var(--caps); letter-spacing: .1em; }
+
+/* ---- the Office: the title as on the Mass page, the Hours as its parts row */
+body.pg-office .day-t { margin: 0 0 6px; }
+body.pg-office .day-t .day-title { font-size: 40px; font-weight: 500; line-height: 1.08; margin: 0; }
+body.pg-office .day-t .day-sub { margin: 4px 0 0; font-size: 17px; }
+body.pg-office .day-t .day-sub:empty { display: none; }
+body.pg-office .hours { position: sticky; top: var(--toph, 54px); z-index: 30; background: var(--paper); margin: 10px 0 16px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+body.pg-office .hours .sbtn { min-height: 0; }
+body.pg-office .o-head { margin: 4px 0 0; }
+body.pg-office .o-head h1 { font-size: 24px; letter-spacing: .1em; line-height: 1.2; }
+body.pg-office .o-sub { margin: 0 0 16px; font-size: 16px; }
+body.pg-office .o-head + .o-sec > .o-h:first-child { border-top: 0; margin-top: 18px; padding-top: 0; }
+@media (min-width: 1000px) { body.pg-office .hours { top: 0; } }
+
+/* ---- the Library: one row for its pages, the notes as light boxes, the contents folding */
+.lib-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 2px; margin: 0 0 22px; border-bottom: 1px solid var(--line); }
+.lib-nav::-webkit-scrollbar { display: none; }
+.lib-nav a { flex: none; border: 0; border-radius: 0; padding: 9px 10px; color: var(--muted); white-space: nowrap; font-size: 14px; }
+.lib-nav a:hover { color: var(--rubric); }
+.lib-nav a[aria-current="page"] { background: none; color: var(--rubric); border: 0; box-shadow: inset 0 -2px 0 var(--rubric); }
+body.pg-lib .prose .rb-src, body.pg-lib .prose .pr-src { font-style: normal; font-size: 17px; line-height: 1.5; color: var(--muted); max-width: 46rem; margin: 0 0 16px; }
+body.pg-lib .prose .ai-note, body.pg-lib .prose .about-note { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 0 0 18px; max-width: 46rem; box-sizing: border-box; }
+body.pg-lib .prose .ai-note { font-size: 14.5px; line-height: 1.45; color: var(--muted); }
+body.pg-lib .prose .about-note p { margin: 0 0 8px; } body.pg-lib .prose .about-note p:last-child { margin: 0; }
+body.pg-lib .prose .about-note b { font-weight: 600; }
+body.pg-lib .prose .dedication { border: 0; padding: 0; margin: 0 0 22px; color: var(--muted); max-width: 46rem; }
+.lib-toc { border: 1px solid var(--line); border-radius: 10px; margin: 0 0 28px; }
+.lib-toc > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 13px 14px; cursor: pointer; font-size: 17px; }
+.lib-toc > summary::-webkit-details-marker { display: none; }
+.lib-toc > summary::after { content: "›"; color: var(--muted); font-size: 20px; line-height: 1; transition: transform .15s; }
+.lib-toc[open] > summary::after { transform: rotate(90deg); }
+.lib-toc > ol.rb-toc, .lib-toc > ol.pr-toc { margin: 0; padding: 12px 14px 8px; border-top: 1px solid var(--line); }
+
+/* ---- the iPhone: the date, the title and the parts only (as on the Mass page) */
+@media (max-width: 600px) {
+  body.shell .hw-dlab { font-size: 15px; letter-spacing: .06em; gap: 6px; }
+  body.shell .hw-dlab .hw-dd { font-size: 13px; }
+  body.shell .hw-daybar .tm-chip { margin-left: auto; }
+  body.pg-office .day-t .day-title, body.pg-lib .prose h1 { font-size: 27px; line-height: 1.12; }
+  body.pg-office .day-t .day-sub { display: none; }
+  body.pg-office .hours { top: 50px; margin: 6px -18px 10px; padding: 4px 14px; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+  body.pg-office .hours .sbtn { font-size: 12.5px; padding: 6px 9px; }
+  body.pg-office .hours .sbtn.on { background: none; color: var(--rubric); box-shadow: inset 0 -2px 0 var(--rubric); border-radius: 0; }
+  body.pg-office .o-head h1 { font-size: 21px; }
+  body.pg-office .o-sub { font-size: 15px; margin-bottom: 12px; }
+  .lib-nav { margin: -4px -18px 16px; padding: 0 8px; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+  .lib-nav a { font-size: 13px; padding: 9px 9px; }
+  body.pg-lib .prose h1 { margin-bottom: 10px; }
+  body.pg-lib .prose .rb-src, body.pg-lib .prose .pr-src { font-size: 15.5px; }
+  body.pg-lib .prose .ai-note { font-size: 14px; }
+  .lib-toc { margin-bottom: 22px; }
+}
+@media print { .hw-daybar, .hw-pop, .pg-chip, .lib-toc { display: none !important; } }

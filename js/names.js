@@ -76,5 +76,6 @@
     var start = function () { schedule(); new MutationObserver(schedule).observe(document.body, {childList: true, subtree: true, characterData: false}); };
     if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
   }
-  window.OPNames = {fill: fill, bishop: bishop, pope: pope, decline: decline, refresh: schedule};
+  // merged into js/cal.js's OPNames (la, en: the names of the days), which the Office page uses; replacing it broke the Office
+  window.OPNames = Object.assign(window.OPNames || {}, {fill: fill, bishop: bishop, pope: pope, decline: decline, refresh: schedule});
 })();

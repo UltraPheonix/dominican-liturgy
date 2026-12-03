@@ -3,18 +3,31 @@ import sys, os, json, glob, re
 from playwright.sync_api import sync_playwright
 code, title, out = sys.argv[1], sys.argv[2], sys.argv[3]
 ROOT = '/home/claude/dominican-liturgy'
-files = sorted(glob.glob(f'{ROOT}/gabc/op-passio-{code}-*.gabc'), key=lambda f: f.replace('-vel.gabc', '~'))
+# v4 (Holy Week QC, 3 Dec 2026): the sung title NN=00 (Proc. pp. 435-436), NN-b after the Missal's rubric "Hic pausatur
+# aliquantulum, et genuflectitur." (printed in red between NN and NN-b, as on the page; at the paragraph's end for
+# Mt 15 and Jn 14), order NN, NN-vel, rubric, NN-b
+RUB = 'Hic pausatur aliquantulum, et genuflectitur.'
+END_RUB = {'mt': '15', 'jo': '14'}
+def key(f):
+    m = re.search(r'-(\d+)(-vel|-b)?\.gabc$', f)
+    return (int(m.group(1)), {None: 0, '-vel': 1, '-b': 2}[m.group(2)])
+files = sorted(glob.glob(f'{ROOT}/gabc/op-passio-{code}-*.gabc'), key=key)
 items = []
 for f in files:
     g = open(f, encoding='utf8').read()
-    m = re.search(r'-(\d+)(-vel)?\.gabc$', f)
-    items.append({'n': m.group(1).lstrip('0') + (' (Vel: the second printed form of Eli, p. 438)' if m.group(2) else ''), 'gabc': g, 'adapted': 'ADAPTED' in g.split('%%')[0]})
+    m = re.search(r'-(\d+)(-vel|-b)?\.gabc$', f)
+    num = m.group(1).lstrip('0')
+    n = 'Title (Proc. pp. 435-436)' if not num else num + (' (Vel: the second printed form of Eli, p. 438)' if m.group(2) == '-vel' else ' (continued)' if m.group(2) == '-b' else '')
+    items.append({'n': n, 'gabc': g, 'adapted': 'ADAPTED' in g.split('%%')[0],
+                  'rub': RUB if m.group(2) == '-b' else '', 'after': '', 'num': num})
+last = [i for i, it in enumerate(items) if it['num'] == END_RUB.get(code)]
+if last: items[last[-1]]['after'] = RUB   # after the paragraph (and after its Vel form, Mt 15)
 html = '''<!DOCTYPE html><html><head><meta charset="utf-8"><title>%s</title>
 <link rel="stylesheet" href="versiculum.css"><link rel="stylesheet" href="style.css">
 <style>body{background:#fff;margin:0;padding:0 8px;font-family:Georgia,serif;color:#000}
 h1{font-size:20px;text-align:center;margin:8px 0 2px} .sub{text-align:center;font-size:11px;color:#555;margin-bottom:10px}
 .para{break-inside:auto;margin:6px 0 10px} .para h2{font-size:12px;color:#a00;margin:6px 0 0;font-weight:normal}
-.chant{width:700px}</style>
+.chant{width:700px} .rub{color:#a00;font-style:italic;font-size:13px;margin:8px 0 4px}</style>
 <script src="js/exsurge.min.js"></script><script src="js/chant.js"></script></head><body>
 <h1>%s</h1><div class="sub">%s</div><div id="all"></div>
 <script>
@@ -22,8 +35,9 @@ const ITEMS = %s;
 const all = document.getElementById('all');
 const jobs = ITEMS.map(it => {
   const d = document.createElement('div'); d.className = 'para';
-  d.innerHTML = '<h2>' + it.n + (it.adapted ? ' &mdash; ending in the Lamentation tone, ADAPTED from p. 440' : '') + '</h2>';
+  d.innerHTML = (it.rub ? '<p class="rub">' + it.rub + '</p>' : '') + '<h2>' + it.n + (it.adapted ? ' &mdash; ending in the Lamentation tone, ADAPTED from p. 440' : '') + '</h2>';
   const c = document.createElement('div'); c.className = 'chant'; d.appendChild(c); all.appendChild(d);
+  if (it.after) { const r = document.createElement('p'); r.className = 'rub'; r.textContent = it.after; d.appendChild(r); }
   return OPChant.render(c, it.gabc, {dropCap: false, keepTP: true});
 });
 Promise.all(jobs).then(() => { window.DONE = true; });
