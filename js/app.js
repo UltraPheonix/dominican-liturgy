@@ -2333,7 +2333,7 @@
     var O = window.ORDO, sec, lines;
     if (k === 'dismiss') { sec = {la: R.requiem ? 'Requiescant in pace' : R.dismiss === 'ite' ? 'Ite, missa est' : 'Benedicamus Domino', en: 'Dismissal'}; lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; }
     else if (k === 'endNoGospel') { sec = O.end; var el0 = secLines(O.end); lines = el0.slice(0, el0.findIndex(function (l) { return /^At the Gospel side/.test(l.r || ''); })); }
-    else { sec = O[k]; if (!sec) return null; lines = it && it.full && sec.adv ? sec.adv : secLines(sec); }   // it.full: the booklet's plain Canon, with its rubrics
+    else { sec = O[k]; if (!sec) return null; lines = it && it.basic ? sec.lines : it && it.full && sec.adv ? sec.adv : secLines(sec); }   // it.basic / it.full: the booklet's Rubrics setting   // it.full: the booklet's plain Canon, with its rubrics
     if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines, it.ash60);   // 1960: Ash Wednesday (M65 p. 41), Candlemas (p. 382)
     // the Communion of the faithful: none, the simple rite, or (at a Conventual Mass) the Communion of the friars (commRep)
     if (k === 'communion' && window.ORDO) lines = commRep(lines);
@@ -2522,6 +2522,11 @@
   function isSung() { return state.ordo === 'sung' || state.ordo === 'solemn' || state.ordo === 'conv'; }
   // "In the pews" (Settings, I am; Joseph, 3 Dec 2026): at a sung Mass the people sing the Ordinary and the responses, so
   // those keep their notes; the choir's propers and the ministers' readings are shown as text with the translation
+  // each part of the Mass page has what that person needs, and Study has everything (Joseph, 3 Dec 2026, 23:22: "On the main
+  // page ... each part should have exactly what he needs, then the study section should have everything")
+  function roleNow() { try { return /booklet\.html/.test(location.pathname) ? '' : localStorage.getItem('role') || ''; } catch (e) { return ''; } }
+  function studyNow() { return !!(document.body && document.body.classList.contains('study')); }
+  function priestView() { return roleNow() === 'priest' && !studyNow(); }
   function pewsView() { try { return localStorage.getItem('role') === 'pews' && !/booklet\.html/.test(location.pathname); } catch (e) { return false; } }
   // the form of Mass as a letter of data/ordo.js (l Low, s Sung, m Solemn, c Conventual), and the circumstances chosen on the page
   function modeOf() { return {low: 'l', sung: 's', solemn: 'm', conv: 'c'}[state.ordo] || 'l'; }
@@ -3298,7 +3303,34 @@
     return box;
   }
   function findKyriale(name) { var r = null; D.kyriale.forEach(function (id) { if (D.chants[id].i === name) r = id; }); return r; }
+  // the celebrant intones the Gloria and the Credo (as the priest's booklet gives them): his view gives
+  // the intonation in notes and then the text, from "Et in terra pax" and "Patrem omnipotentem" (Joseph, 3 Dec 2026, 23:23)
+  function intonedText(k) {
+    var O = window.ORDO && ORDO[k === 'gl' ? 'glLow' : 'crLow'], l = O && O.lines.filter(function (x) { return x.la; })[0];
+    if (!l) return null;
+    var la = k === 'gl' ? l.la.replace(/^Glória in excélsis Deo\.\s*/, '') : l.la.replace(/^Credo in unum Deum,\s*/, '');
+    var en = k === 'gl' ? (l.en || '').replace(/^Glory (be )?to God (in|on) (the )?high(est)?\.\s*/i, '') : (l.en || '').replace(/^I believe in one God,\s*/i, '');
+    return {la: la.charAt(0).toUpperCase() + la.slice(1), en: en.charAt(0).toUpperCase() + en.slice(1)};
+  }
+  function intonationOf(body) {
+    var cut = body.search(/\s(?:\((?:,|;|:|::)\d?\)\s*)*(Et|Pa)\{?\w*\}?\w*\(/);
+    if (cut <= 0) return null;
+    return body.slice(0, cut).replace(/\s*\((?:,|;|:|::)\)\s*$/, '').replace(/\bGL\{ó\}/, 'Gló').replace(/<v>\\emph\{vel\}<\/v>/g, '<i>vel</i> ') + ' (::)';
+  }
   function drawOrdinary(k, id) {
+    if ((k === 'gl' || k === 'cr') && priestView() && isSung()) {
+      var tx = intonedText(k);
+      if (tx) {
+        var ps = el('section', {class: 'part', 'data-part': k});
+        ps.appendChild(el('div', {class: 'part-head hide-print'}, [el('h2', {text: ORD_LABEL[k]}), el('span', {class: 'incipit', text: D.chants[id] ? clean(D.chants[id].i) : ''})]));
+        ps.appendChild(el('h2', {class: 'print-only', text: ORD_LABEL[k]}));
+        ps.appendChild(el('p', {class: 'hint rubric', text: 'The celebrant intones:'}));
+        var ib = el('div', {class: 'chant'}); ps.appendChild(ib);
+        loadGabc(id).then(function (t) { var g = splitGabc(t), ig = intonationOf(g.body); if (ig) renderInto(ib, ig, g.header, null); else ib.remove(); }, function () { ib.remove(); });
+        ps.appendChild(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la', text: tx.la}), el('p', {class: 'en-text', lang: 'en', text: tx.en})]));
+        return ps;
+      }
+    }
     var slot = el('section', {class: 'part', 'data-part': k, id: (k === 'ky' || k === 'as') && !ordIdUsed ? (ordIdUsed = true, 'ordinary') : null});
     var box = el('div', {class: 'chant'}), nm = D.chants[id] ? D.chants[id].i : '';
     var label = k === 'it' && (/^Benedicamus/.test(nm) || rubricsOf(state.key, state.date).dismiss === 'ben') ? 'Benedicamus Domino' : k === 'it' && /^Requiescant/.test(nm) ? 'Requiescant in pace' : ORD_LABEL[k];
@@ -3619,7 +3651,10 @@
         if (/Ant\.|Gl[oó]ria Patri|repetitur/.test(lt) && ant0) { trDiv.appendChild(el('span', {class: 'r', text: 'Ant. '})); trDiv.appendChild(document.createTextNode(antE)); }
         var ts0 = trDiv.querySelector('.tr-src'); if (ts0) trDiv.appendChild(ts0);   // the source stays last
       }
-      if ((state.ordo === 'low' || (pewsView() && isSung())) && !state.edit) {   // at Low Mass the priest reads the proper: the text only, without the notes (and in the pews, the choir's propers as text)
+      // the priest at a sung or solemn Mass reads the propers at the altar while the choir sings them (Joseph, 3 Dec 2026,
+      // 23:1x: "the priest at a solemn mass doesn't need the chanted propers"; Modus II.1: "In a clear and audible voice he
+      // begins the Introit"): the text, without the notes; Study shows the chant
+      if ((state.ordo === 'low' || (pewsView() && isSung()) || (priestView() && isSung())) && !state.edit) {   // at Low Mass the priest reads the proper: the text only, without the notes (and in the pews, the choir's propers as text)
         chantBox.innerHTML = ''; chantBox.className = 'said'; mode.textContent = '';
         var tx = gabcText(seasonalGabc(shown(), part)).replace(/^(\S)(\S*)/, function (a, f, r) { return f + r.toLowerCase(); })
           .replace(/Ant\.\s*([A-ZÁÉÍÓÚÆŒ]+)\s*$/, function (a, w) { return 'Ant. ' + w.charAt(0) + w.slice(1).toLowerCase(); });
@@ -4018,6 +4053,16 @@
   window.ProprOP.flushLazy = flushLazy;
   window.ProprOP.ensureData = ensureData; window.ProprOP.needFor = needFor;
   window.ProprOP.readEn = readEn;
+  // the booklets sing the readings in English too when the setting is on (Joseph, 3 Dec 2026: "The English readings option
+  // should be under chants and apply to the booklets as well"): the scripts loaded first, then the tone with no redraw
+  window.ProprOP.enLoad = enLoad;
+  window.ProprOP.enToneOf = function (r, pro) {
+    var T = window.OPMassTones; if (!window.OPEnglish || !T || !T.readingProcEn || !r || !r.en) return null;
+    try { var gos = r.type === 'Gospel';
+      if (pro && T.lessonProcEn) return [null, T.lessonProcEn(rubOut(r.en), {title: r.title_en || ''})];
+      return [!gos && r.title_en ? T.epistleTitleProcEn(r.title_en) : null, T.readingProcEn(rubOut(r.en), gos)];
+    } catch (e) { return null; }
+  };
   window.ProprOP.dayInfo = function (d) {
     var rr = massesOf(d), k = rr.win;
     if (!k) { var lk = rr.lack || {}; return {key: lk.key || '', la: clean(lk.title || lk.key || '').replace(/^\d+ [A-Za-z.]+ — /, ''), en: LACK_EN[lk.key] || dayRankLabel(rr.day), color: '', colorLa: '', rank: dayRankLabel(rr.day), day: rr.day, lack: true}; }

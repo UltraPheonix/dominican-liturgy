@@ -38,8 +38,13 @@
   if (document.body) document.body.classList.add('bks-' + STYLE);
   // the Canon: inside the illuminated border (ornamented), or laid out like the rest of the book (Joseph, 3 Dec 2026:
   // "it can be integrated into the book like the others with an option to ornament it"). ?canon=orn|plain or bkCanon.
+  // the priest's rubrics, basic or full (?rub= or bkRub; full unless basic is chosen): full gives each paragraph of the
+  // Modus et Ritus dicendi Missam (Missale O.P. 1939) where the Mass first reaches it, as the plain Canon does
+  var RUBFULL = (function () { var v = params.get('rub'); if (!v) try { v = localStorage.getItem('bkRub'); } catch (e) {} return v !== 'basic'; })();
   var CANON_ORN = (function () { var v = params.get('canon'); if (!v) try { v = localStorage.getItem('bkCanon'); } catch (e) {} return v === 'orn' ? true : v === 'plain' ? false : STYLE !== 'disegno'; })();
-  if (!CANON_ORN) CANON = {w: G.bodyW, h: G.bodyH};
+  // the plain Canon is laid in the priest's two columns like the rest of his book (Joseph, 3 Dec 2026: "the canon can have
+  // two columbs when non ordimented"); the illuminated one keeps its single column inside the border
+  if (!CANON_ORN) CANON = {w: G.colW, h: G.bodyH, cols: 2};
   // the proportions of each picture, so that a page is measured with the picture's true height before it has loaded
   var PD_DIMS = {"aic184371":[843,1175],"aic7076":[843,1096],"aic81782":[843,538],"aic3675":[843,1265],"aic95393":[843,878],"aic14691":[843,1108],"aic71543":[843,909],"aic11056":[843,1224],"aic45517":[843,1171],"aic45507":[843,1202],"aic14448":[843,1312],"aic25770":[843,1198],"aic3852":[843,1238],"aic19559":[843,1154],"aic105719":[843,1207],"aic45447":[843,1160],"aic16231":[843,1646],"aic6993":[843,1240],"aic81258":[549,768],"aic55565":[843,1366],"aic16434":[843,1586],"aic68":[843,1255],"aic4214":[843,1136]};
   function plate(file, cls) {
@@ -269,7 +274,8 @@
   function preload(seq) {
     var jobs = [];
     // the plain Canon prints the Missal's own directions in full (data/rubtext.js: Missale O.P. 1939, Modus et Ritus dicendi Missam)
-    if (BOOK === 'priest' && !CANON_ORN && !window.RUBTEXT) jobs.push(new Promise(function (ok) { var sc = document.createElement('script'); sc.src = 'data/rubtext.js'; sc.onload = sc.onerror = ok; document.head.appendChild(sc); }));
+    if (BOOK === 'priest' && RUBFULL && !window.RUBTEXT) jobs.push(new Promise(function (ok) { var sc = document.createElement('script'); sc.src = 'data/rubtext.js'; sc.onload = sc.onerror = ok; document.head.appendChild(sc); }));
+    if ((BOOK === 'priest' || BOOK === 'read') && S.ordo !== 'low' && A.readEn && A.readEn() && A.enLoad) jobs.push(A.enLoad().catch(function () {}));
     seq.forEach(function (it) {
       if (it.t === 'read') {
         if (it.r.type === 'Gospel') S._gos = it.r;
@@ -642,6 +648,7 @@
   }
 
   // ================================================================== PRIEST'S MISSAL
+  var RT_SHOWN = {};   // the paragraphs of the Modus already printed in this booklet
   function buildPriest(seq) {
     curCols = 2;
     var mk = function (l) { return lineMark(l); };
@@ -650,11 +657,18 @@
     // (js/app.js singLines: Dóminus vobíscum and Orémus, Graduale O.P. 1950 p. 146* and Proc. O.P. 1913 p. 405; the
     // Gospel's title, Proc. pp. 420-426; the Pater noster and Pax, Missale O.P. 1939 Appendix)
     var ordoSec = function (k, title, it, sub) {
-      var s = ordoLines(k, it); if (!s || !s.lines.length) return;
+      var o = {}; Object.keys(it || {}).forEach(function (n) { o[n] = it[n]; }); o[RUBFULL ? 'full' : 'basic'] = true;
+      var s = ordoLines(k, o); if (!s || !s.lines.length) return;
+      var RT = RUBFULL && window.RUBTEXT;
       var t = title === false ? '' : (title || s.la || '');
       if (t) heading(t, sub || null);
       var ev = EVANGELIST();
       s.lines.forEach(function (l) {
+        // full: the rubric in the words of the Modus, each paragraph once in the book
+        if (l.r && RT && l.ref && l.ref.some(function (id) { return /^modus-/.test(id) && RT[id]; })) {
+          l.ref.forEach(function (id) { if (RT_SHOWN[id] || !RT[id]) return; RT_SHOWN[id] = 1; rubric(RT[id][1].replace(/<[^>]+>/g, ''), {left: true}); });
+          return;
+        }
         if (l.r) { rubric(l.r, {left: true}); return; }
         // a last Gospel given in full (l.r33: Rubr. gen. XVI.2, M39 pp. 54-55), else only its reference
         if (l.read && l.r33 && l.r33.la) { para(A.rubPlain(l.r33.la), {cls: 'pr'}); return; }
@@ -748,7 +762,10 @@
           heading(ORD_LA[it.k], null);
           if (sung) { rubric('The celebrant intones:', {left: true}); intonation(oid); }
           var low = ordoLines(it.k + 'Low');
-          if (low) low.lines.forEach(function (l) { if (!l.r) para(l.la, {cls: 'pr'}); });
+          // after the intonation the text goes on from "Et in terra pax" / "Patrem omnipotentem" (Joseph, 3 Dec 2026, 23:23)
+          if (low) low.lines.forEach(function (l) { if (l.r) return; var t = l.la;
+            if (sung) { t = it.k === 'gl' ? t.replace(/^Glória in excélsis Deo\.\s*/, '') : t.replace(/^Credo in unum Deum,\s*/, ''); t = t.charAt(0).toUpperCase() + t.slice(1); }
+            para(t, {cls: 'pr'}); });
           return;
         }
         if (it.k === 'sa' || it.k === 'ag' || it.k === 'ky') {
@@ -861,6 +878,14 @@
         // the lesson, Epistle and Gospel tones (js/app.js toneReading: Proc. O.P. 1913 pp. 408-426)
         // a rubric printed inside the reading ("Hic genuflectitur:", M39 p. 37 n. 1) is not sung (v[2]: the text without it)
         var laSung = v[2] ? (h.open && !dupOpen ? h.open + ' ' : '') + v[2] : la;
+        // Readings in English (beta), as on the Mass page (js/app.js enTone): the same Dominican tone on the English stresses
+        var eg = A.readEn && A.readEn() && /^(Lesson|Epistle|Gospel)$/.test(r.type) && !r.passion && A.enToneOf && A.enToneOf(r, pro);
+        if (eg && eg[1]) {
+          rubric('In English (beta, for practice): the Dominican tone on the English stresses; the rite sings the readings in Latin.', {left: true});
+          if (eg[0]) gabcInline(eg[0], RS);
+          gabcInline(eg[1], RS);
+          return;
+        }
         var tr = A.toneReading(J(laSung), {type: r.type, ref: r.ref, title: J(h.la || '')}, pro), tg = tr && tr[0], rg = tr && tr[1];
         if (tg) gabcInline(tg, RS);
         if (rg) gabcInline(rg, RS); else para(la, {cls: 'pr', max: 360});
@@ -917,7 +942,7 @@
     // Joseph, 3 Dec 2026, 20:39: "Add all the required rubrics": each paragraph of the Modus et Ritus dicendi Missam,
     // IX-XI (Missale O.P. 1939; the English as on the Rubrics page), in full where the Canon first reaches it; the
     // directions for the server and the ministers (Varia VI.7, Ministri XV.1) as the Mass page gives them
-    var s = ordoLines('canon', CANON_ORN ? undefined : {full: true}), first = true, shown = {}, RT = !CANON_ORN && window.RUBTEXT;
+    var s = ordoLines('canon', RUBFULL && !CANON_ORN ? {full: true} : {basic: true}), first = true, shown = RT_SHOWN, RT = RUBFULL && !CANON_ORN && window.RUBTEXT;
     s.lines.forEach(function (l) {
       if (l.r && RT && l.ref && l.ref.some(function (id) { return /^modus-/.test(id) && RT[id]; })) {
         l.ref.forEach(function (id) { if (shown[id] || !RT[id]) return; shown[id] = 1; rubric(RT[id][1].replace(/<[^>]+>/g, ''), {left: true}); });
@@ -1120,6 +1145,7 @@
   // ---- cutting a paragraph between two columns (Joseph, 3 Dec 2026: the booklets "should be dynamic, when things get
   // added on everything should fit together nicely"): a paragraph, or a Latin–English pair, is cut at a word so that a
   // column is filled; neither piece is left with fewer than two lines
+  var NOSPLIT = params.get('nosplit') === '1', DBG = params.get('dbg') === '1';   // (a test switch: the layout without cut paragraphs)
   function cutWords(n, k, tail) {
     var c = n.cloneNode(true), seen = 0, walk = document.createTreeWalker(c, NodeFilter.SHOW_TEXT), t, list = [];
     while ((t = walk.nextNode())) list.push(t);
@@ -1152,6 +1178,12 @@
     if (n.tagName === 'P') {
       var k = best(n, function (m) { return probe(cutWords(n, m, false)) <= avail; });
       if (!k) return null;
+      // a single line left over goes over with the line before it (no widow)
+      if (probe(cutWords(n, k, true)) < 2 * lh) {
+        var N0 = countWords(n), k2 = k;
+        while (k2 > 1 && probe(cutWords(n, k2, true)) < 2 * lh) k2 -= Math.max(1, Math.round(N0 / 60));
+        k = k2;
+      }
       A = cutWords(n, k, false); B = cutWords(n, k, true);
     } else {
       var ks = Array.prototype.map.call(n.children, function (ch, ci) {
@@ -1187,21 +1219,24 @@
     var pages = [], page = null, col = null, colsLeft = 0, h = 0, cap = 0, sect = BOOK === 'priest' ? 'two' : 'one';
     var geom = function () {
       if (sect === 'two') return {cols: 2, w: G.colW, h: G.bodyH};
-      if (sect === 'canon') return {cols: 1, w: CANON.w, h: CANON.h};
+      if (sect === 'canon') return {cols: CANON.cols || 1, w: CANON.w, h: CANON.h};
       return {cols: 1, w: G.bodyW, h: G.bodyH};
     };
     var newPage = function () {
       var g = geom();
-      page = el('div', {class: 'b-page ' + (sect === 'canon' && CANON_ORN ? 'canon' : 'std') + (sect === 'two' ? ' two' : '') + (sect === 'canon' && !CANON_ORN ? ' canon-plain' : '')});
+      page = el('div', {class: 'b-page ' + (sect === 'canon' && CANON_ORN ? 'canon' : 'std') + (sect === 'two' || (sect === 'canon' && !CANON_ORN) ? ' two' : '') + (sect === 'canon' && !CANON_ORN ? ' canon-plain' : '')});
       if (sect === 'canon' && CANON_ORN) page.classList.add((pages.length + 2) % 2 ? 'odd' : 'even');
       var body = el('div', {class: 'b-body'}); page.appendChild(body);
       page._body = body; pages.push(page); root.appendChild(page);
       colsLeft = g.cols; newCol();
     };
+    // the height the column's text really takes, as laid out on the page
+    var realH = function () { var lc = col.lastChild; if (!lc || !lc.getBoundingClientRect) return h;
+      return Math.ceil(lc.offsetTop + lc.offsetHeight - col.offsetTop + (parseFloat(getComputedStyle(lc).marginBottom) || 0)); };
     var newCol = function () {
       if (colsLeft <= 0) { newPage(); return; }
       colsLeft--;
-      col = el('div', {class: 'b-col' + (sect === 'canon' ? ' in-canon' : '')}); page._body.appendChild(col); h = 0; cap = geom().h;
+      col = el('div', {class: 'b-col' + (sect === 'canon' ? ' in-canon' : '') + (sect === 'canon' && !CANON_ORN ? ' in-two' : '')}); page._body.appendChild(col); h = 0; cap = geom().h;
     };
     newPage();
     var i = 0;
@@ -1234,7 +1269,8 @@
             i = last + 1; newCol(); continue;
           }
           // the first unit that does not fit is cut, when it is a paragraph and the column would otherwise be left with a gap
-          if (k <= j && gap > cap * 0.12 && splittable(units[k])) {
+          if (DBG) console.log('DBG', pages.length, units[i].n.textContent.slice(0, 30), 'gap', gap, 'cap', cap, 'k', k - i, 'j', j - i, 'split?', k <= j && splittable(units[k]));
+          if (k <= j && gap > cap * 0.12 && !NOSPLIT && splittable(units[k])) {
             var before = 0; for (var m2 = i; m2 < k; m2++) before += units[m2].skip ? 0 : units[m2].h;
             var ub = splitUnit(units[k], cap - h - before);
             if (ub) {
@@ -1248,8 +1284,15 @@
           else newCol();
         }
       }
-      if (u.brk === 'bottom') { var sp = cap - h - u.h - 14; if (sp > 0) col.appendChild(el('div', {style: 'height:' + sp + 'px'})); }
+      if (u.brk === 'bottom') { var sp = cap - h - u.h - 24; if (sp > 0) col.appendChild(el('div', {style: 'height:' + sp + 'px'})); }
       col.appendChild(u.n); u.page = pages.length; h += u.h;
+      // what was measured apart must also fit in place: where the column, as laid out, runs past its foot, the unit
+      // begins the next column (a measuring that differs from the page by a line, an image come late)
+      if (u.brk !== 'bottom' && col.childNodes.length > 1) {
+        var real = realH();
+        if (real > cap + 2) { col.removeChild(u.n); newCol(); col.appendChild(u.n); u.page = pages.length; h = u.h; }
+        else h = Math.max(h, real);
+      }
       i++;
     }
     return pages;
@@ -1259,7 +1302,7 @@
     units.forEach(function (u) {
       if (u.brk === 'section') { sect = u.sect; u.h = 0; return; }
       if (u.brk === 'page') { u.h = 0; return; }
-      var box = el('div', {class: 'b-col ' + (sect === 'canon' ? 'in-canon' : '') + (sect === 'two' ? ' in-two' : ''), style: 'width:' + widths[sect] + 'px'});
+      var box = el('div', {class: 'b-col ' + (sect === 'canon' ? 'in-canon' : '') + (sect === 'two' || (sect === 'canon' && !CANON_ORN) ? ' in-two' : ''), style: 'width:' + widths[sect] + 'px'});
       area.appendChild(box); box.appendChild(u.n);
       u.h = Math.ceil(u.n.getBoundingClientRect().height + parseFloat(getComputedStyle(u.n).marginTop) + parseFloat(getComputedStyle(u.n).marginBottom));
     });
@@ -1342,7 +1385,7 @@
       var sect = BOOK === 'priest' ? 'two' : 'one';
       units.forEach(function (u) {
         if (u.brk === 'section') sect = u.sect;
-        if (u.chant) { var b = el('div', {class: 'b-col' + (sect === 'canon' ? ' in-canon' : '') + (sect === 'two' ? ' in-two' : '')}); b.style.width = ({one: G.bodyW, two: G.colW, canon: CANON.w})[sect] + 'px'; area.appendChild(b); b.appendChild(u.n); }
+        if (u.chant) { var b = el('div', {class: 'b-col' + (sect === 'canon' ? ' in-canon' : '') + (sect === 'two' || (sect === 'canon' && !CANON_ORN) ? ' in-two' : '')}); b.style.width = ({one: G.bodyW, two: G.colW, canon: CANON.w})[sect] + 'px'; area.appendChild(b); b.appendChild(u.n); }
       });
       return Promise.all(pending).then(function () { return Promise.all(Array.prototype.map.call(document.images, function (im) { return im.complete ? 0 : new Promise(function (r) { im.onload = im.onerror = r; }); })); }).then(function () {
         explodeChants();
@@ -1375,9 +1418,13 @@
   // the builder's preview: the pages scaled to the frame's width (not when printed: booklet.css), and the builder told
   function fit() {
     var root = document.getElementById('book'); if (!root) return;
-    var w = document.documentElement.clientWidth, s = Math.min(1, (w - 12) / G.pageW);
-    root.style.zoom = s > 0 ? s : 1;
-    tell({h: document.documentElement.scrollHeight});
+    // scaled with a transform, not zoom: Safari lays text out again under zoom, so that lines no longer fit the pages that
+    // were measured (Joseph's iPad, 3 Dec 2026: text running into the foot of the page); a transform only shrinks the drawing
+    var w = document.documentElement.clientWidth, s = Math.min(1, (w - 12) / G.pageW); if (!(s > 0)) s = 1;
+    root.style.zoom = '';
+    root.style.transformOrigin = 'top center'; root.style.transform = s < 1 ? 'scale(' + s + ')' : '';
+    root.style.marginBottom = s < 1 ? (-(root.offsetHeight * (1 - s))) + 'px' : '';
+    tell({h: Math.ceil(root.offsetHeight * s) + 24});
   }
   function tell(o) {
     if (!EMBED || window.parent === window) return;

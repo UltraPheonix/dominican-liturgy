@@ -85,6 +85,32 @@
   }
   if (document.readyState !== 'loading') report(); else document.addEventListener('DOMContentLoaded', report);
 
+  // Feedback, apart from "Report an error" (Joseph, 3 Dec 2026, 23:32: "Feedback is not an error, they should be different"): asked once, the first time the site is opened: a small card at the bottom right,
+  // easy to close; "Send feedback" opens the reader's email. Not in a booklet's preview or print, nor when printing
+  function feedback() {
+    try { if (localStorage.getItem('fbAsked')) return; } catch (e) { return; }
+    if (/[?&](embed|print|autoprint)=1/.test(location.search) || window.self !== window.top) return;
+    setTimeout(function () {
+      if (document.getElementById('fbCard')) return;
+      var done = function () { try { localStorage.setItem('fbAsked', '1'); } catch (e) {} c.classList.add('fb-away'); setTimeout(function () { c.remove(); }, 260); };
+      var c = document.createElement('aside');
+      c.id = 'fbCard'; c.className = 'fb-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'fbTitle');
+      c.innerHTML = '<button type="button" class="fb-x" aria-label="Close">×</button>' +
+        '<h2 id="fbTitle">Your feedback</h2>' +
+        '<p>How are you finding dominicanrite.com? Tell me what you like, what you would change, and what you would like added.</p>' +
+        '<div class="fb-row"><a class="fb-yes">Send feedback</a><button type="button" class="fb-no">Not now</button></div>';
+      var yes = c.querySelector('.fb-yes');
+      yes.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Feedback on dominicanrite.com') + '&body=' + encodeURIComponent('What I like, what I would change, what I would like added:\n\n');
+      yes.addEventListener('click', function () { setTimeout(done, 100); });
+      c.querySelector('.fb-x').addEventListener('click', done);
+      c.querySelector('.fb-no').addEventListener('click', done);
+      document.addEventListener('keydown', function esc(e) { if (e.key === 'Escape' && document.getElementById('fbCard')) { done(); document.removeEventListener('keydown', esc); } });
+      document.body.appendChild(c);
+      requestAnimationFrame(function () { c.classList.add('fb-in'); });
+    }, 4000);
+  }
+  if (document.readyState !== 'loading') feedback(); else document.addEventListener('DOMContentLoaded', feedback);
+
   // the Options sheet (gear in the top bar)
   function sheetWire() {
     var g = document.getElementById('gear'), sh = document.getElementById('sheet'), bk = document.getElementById('sheetBack'), x = document.getElementById('sheetX');

@@ -178,7 +178,7 @@
     var i = el('input', {type: 'checkbox', id: 'chkReadEn'});
     try { i.checked = localStorage.getItem('readEn') === '1'; } catch (e) {}
     i.addEventListener('change', function () { if (window.ProprOP && ProprOP.setReadEn) ProprOP.setReadEn(i.checked); else { try { localStorage.setItem('readEn', i.checked ? '1' : '0'); } catch (e) {} } });
-    return sw('Readings in English (beta)', 'Sing the lessons, Epistles, Gospels and the Passion in English, on the Dominican tones (for practice)', i);
+    return sw('Readings in English (beta)', 'Sing the lessons, Epistles, Gospels and the Passion in English, on the Dominican tones (for practice); also in the booklets', i);
   }
   function sw(label, sub, input) { return el('label', {class: 'row row-sw'}, [el('span', {class: 'rl', text: label}), el('small', {text: sub}), input]); }
   var calBox = d.getElementById('cal'), dateRow = d.getElementById('date') && d.getElementById('date').closest('.sh-row'), dateRes = d.getElementById('dateResults');
@@ -225,15 +225,15 @@
   }
   body.appendChild(group('More', [
     row('Day and Mass', function () { var h = d.querySelector('#mhead h1'); return h ? h.textContent : ''; }, [calBox, dateRow, dateRes, votF, massF, alts], 'Another day, or another Mass the rubrics allow today.'),
-    row('Chants', function () { var rl = d.querySelector('#mhead .rubric-line'), m = rl && /Missa [IVX]+/.exec(rl.textContent); return [m ? m[0] : '', selText('selCredo')].filter(Boolean).join(' · '); }, chantF.concat([kyp])),
+    row('Chants', function () { var rl = d.querySelector('#mhead .rubric-line'), m = rl && /Missa [IVX]+/.exec(rl.textContent); return [m ? m[0] : '', selText('selCredo'), load('readEn') === '1' ? 'Readings in English' : ''].filter(Boolean).join(' · '); }, chantF.concat([kyp, readEnSw()])),   // Readings in English under Chants (Joseph, 3 Dec 2026)
     row('Who is present', function () { return [selText('selComm'), selText('selPrel'), selText('selSac')].filter(Boolean).join(' · ') || 'As usual'; }, [rubopts],
       'Communion, a prelate, the Blessed Sacrament, the servers: they change the rubrics shown.'),
     row('Province, diocese, house', function () { return [selText('selProv'), selText('selDioc'), selText('selConv')].filter(Boolean).join(' · ') || 'The whole Order'; },
       ['provField', 'diocField', 'convField'].map(function (id) { return d.getElementById(id); }), 'For the local feasts, patrons, the dedication and title, and the bishop’s name.'),
     row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets for this Mass ›'})]),
-    row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : '', themeIn.checked ? 'Night' : '', load('readEn') === '1' ? 'Readings in English' : ''].filter(Boolean).join(' · '); },
+    row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : '', themeIn.checked ? 'Night' : ''].filter(Boolean).join(' · '); },
       [el('div', {class: 'rl-sub', text: 'Rubrics'}), segRub, el('p', {class: 'sh-hint', text: 'Basic: brief directions in the text. Full: each opens to the whole rubric.'}),
-       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), readEnSw(), edit])]));
+       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), edit])]));
   var keep = el('div', {hidden: ''});
   [segForm, d.getElementById('selOrdo')].forEach(function (x) { if (x) keep.appendChild(x.closest('.field') && x.id === 'selOrdo' ? x.closest('.field') : x); });
   body.appendChild(keep);
@@ -314,6 +314,7 @@
   chkStudy.addEventListener('change', function () {
     var on = chkStudy.checked;
     d.body.classList.toggle('study', on); store('study', on ? '1' : '0');
+    if (getRole() === 'priest') redraw();   // the priest's own view (only what he needs) or, in Study, everything (js/app.js priestView)
     if (on) { if (segRub) click(segRub, 'full'); if (!curForm()) click(segForm, defForm(getRole() === 'choir' ? 'priest' : getRole())); setTimeout(openAll, 400); }
     else mass.querySelectorAll('details.rx[open]').forEach(function (x) { x.open = false; });
   });

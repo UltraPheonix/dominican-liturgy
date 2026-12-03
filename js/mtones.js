@@ -538,6 +538,14 @@
   function termE(t) {
     var s = syls(t); if (!s.length) return '';
     var n = fill(s, FA), L = s.length - 1, A2 = lastAcc(s), A1 = prevAcc(s, A2), i;
+    // English (BETA): always the one figure, on the last four syllables, FA-SOL, MI, RE, MI (Joseph, 3 Dec 2026, 23:25:
+    // "all movements like that should be that, without the extra note or lack of a note sometimes present"): the
+    // English stresses do not fall as regularly as the Latin accents, so the cadence is not left to move with them
+    if (EN) {
+      var pat = [FA + SOL, MI, RE, MI], k0 = Math.max(0, L - 3);
+      for (i = k0; i <= L; i++) n[i] = pat[pat.length - (L - i) - 1];
+      return out(s, n);
+    }
     if (A1 >= 0) n[A1] = FA + SOL;
     if (A2 === L && L > 0) { for (i = A1 + 1; i < L; i++) n[i] = RE; n[L] = MI; return out(s, n); }
     if (A2 - 1 > A1) n[A2 - 1] = MI;
@@ -566,7 +574,9 @@
   // and the rest FA
   function finalE(t) {
     var words = t.split(' '), cut = -1, k;
-    for (k = words.length - 2; k >= 1; k--) if (/[,;:]$/.test(words[k])) { if (words.length - 1 - k <= 4) cut = k + 1; break; }
+    // English (BETA): at the last comma, however long the rest (Joseph, 3 Dec 2026, 23:37: "the movement should be before
+    // hope earlier in the sentence": "…abound in hope, | and in the power of the Holy Ghost.")
+    for (k = words.length - 2; k >= 1; k--) if (/[,;:]$/.test(words[k])) { if (EN || words.length - 1 - k <= 4) cut = k + 1; break; }
     if (cut < 0) { cut = words.length - 2; if (cut >= 1 && syls(words[cut - 1]).length === 1 && !/[,;:]$/.test(words[cut - 1])) cut--; }
     if (cut < 1) return conclusion2(t);
     return part1(words.slice(0, cut).join(' ')) + ' (,) ' + conclusion2(words.slice(cut).join(' '));

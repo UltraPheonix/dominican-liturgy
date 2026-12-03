@@ -19,6 +19,9 @@
   // the design of the booklets (Joseph chose Disegno, 3 Dec 2026; the others stay as options) and the Canon's border
   var DESIGNS = [['disegno', 'Disegno'], ['classic', 'Classic'], ['fiesole', 'Fiesole'], ['woodcut', 'Woodcut'], ['choirbook', 'Choirbook']];
   var CANONS = [['plain', 'In the book'], ['orn', 'Ornamented']];
+  // the priest's rubrics: brief, or each paragraph of the Ritus servandus in full (Joseph, 3 Dec 2026: "Add a full rubrics
+  // setting for the booklets too especially for the priest so that he can have either basic or full")
+  var RUBS = [['basic', 'Basic'], ['full', 'Full']];
   function lsGet(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   // Holy Week: the rite of the booklets, offered when the Holy Week page's rite is the 1959 one (localStorage hwRite, or
@@ -31,7 +34,7 @@
   var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
   // the builder's own choices: kept in the address (to share) and in this browser
   var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: 'a4', x: null, view: 'choir',
-    style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || ''};
+    style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full'};
   if (!P.canon) P.canon = P.style === 'disegno' ? 'plain' : 'orn';
 
   function el(tag, a, kids) {
@@ -172,6 +175,7 @@
     side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
     side.appendChild(sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
     side.appendChild(sec('Design', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(DESIGNS, P.style, function (v) { P.style = v; lsSet('bkStyle', v); refresh(true); }, 'Design'))], 'Disegno: prints and drawings of the masters'));
+    side.appendChild(sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'for the priest: brief directions, or the Ritus servandus in full'));
     side.appendChild(sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'with its rubrics in the book, or in the illuminated border'));
     // the preview
     tabsEl = el('div', {class: 'bld-tabs', role: 'tablist', 'aria-label': 'Preview'});
@@ -260,7 +264,7 @@
   }
   function xParam() { return (P.x ? P.x : ui.X.filter(function (x) { return x.on; }).map(function (x) { return x.id; })).join(','); }
   function bookUrl(b, mode) {
-    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&style=' + P.style + '&canon=' + P.canon + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
+    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
   }
   var shown = '', ready = false, timer = null;
   function load() {

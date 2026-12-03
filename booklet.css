@@ -18,7 +18,10 @@ body[data-page="book"]:not(.builder) > header.top, body[data-page="book"] .sheet
 .b-page{position:relative;width:210mm;height:297mm;margin:0 auto 14px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.25);overflow:hidden;box-sizing:border-box}
 .b-page .b-body{position:absolute;left:21mm;right:21mm;top:19mm;height:254mm;display:flex;gap:7mm}
 .b-page.two .b-col{width:calc((168mm - 7mm)/2)}
-.b-page.two .b-col:first-child{border-right:.4pt solid var(--gold);padding-right:3.5mm;margin-right:-3.5mm}
+/* the rule between the columns lies outside the column's text (content-box), so the text has the very width it was measured at:
+   with border-box the left column was 3.5mm narrower than measured, and its text ran into the foot (Joseph's iPad, 3 Dec 2026) */
+.b-page.two .b-col{flex:none;box-sizing:content-box}
+.b-page.two .b-col:first-child{border-right:.4pt solid var(--gold);padding-right:3.5mm;margin-right:calc(-3.5mm - .4pt)}
 .b-page.std:not(.two) .b-col{width:168mm}
 .b-page.canon{background-repeat:no-repeat;background-size:168mm 275mm;background-position:21mm 11mm}
 .b-page.canon.odd{background-image:url(art/leaf_frame.jpg)} .b-page.canon.even{background-image:url(art/leaf_frame_m.jpg)}
@@ -81,6 +84,10 @@ body[data-page="book"]:not(.builder) > header.top, body[data-page="book"] .sheet
 .c-cons{text-align:center;padding:6pt 0}
 .c-cons p{margin:4pt 0;font-variant:small-caps;font-size:15pt;letter-spacing:.04em;line-height:1.3}
 .in-canon .b-rub, .canon .b-rub{font-size:10.5pt}
+/* the plain Canon in the priest's two columns: the altar size kept, set ragged so that the narrow column has no wide gaps */
+.in-canon.in-two .b-p.cn{font-size:12.5pt;text-align:left}
+.in-canon.in-two .b-p.cn.te{font-size:14pt}
+.in-canon.in-two .c-cons p{font-size:13.5pt}
 
 .b-credits{padding-top:10pt;font-size:8pt;line-height:1.3;color:#555}
 .b-credits .b-title{text-align:center;font-size:11pt}
@@ -131,7 +138,7 @@ body.embed .b-bar{display:none}
 body.embed{background:#e9e6df}
 body.embed #book{padding:6px 0 10px}
 body.embed .b-page{margin-bottom:8px}
-@media print{ body.embed #book{zoom:1!important;padding:0} body.embed .b-page{margin:0} }
+@media print{ body.embed #book{zoom:1!important;transform:none!important;margin-bottom:0!important;padding:0} body.embed .b-page{margin:0} }
 
 /* ================================================================ the builder (booklet.html with no ?b=; js/bbuilder.js)
    Joseph, 3 Dec 2026: "the Booklets tab opens a builder page": the day, the form, which booklets, the day's special rites

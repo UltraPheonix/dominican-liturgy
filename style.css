@@ -293,6 +293,22 @@ body:not(.en-tap) .tap-hint { display: none; }
 .report-row a, .report-row button { flex: 1 1 auto; text-align: center; padding: 8px 12px; border: 1px solid var(--ink); background: none; color: var(--ink); text-decoration: none; font: inherit; font-size: 15px; cursor: pointer; }
 .report-row .report-go { background: var(--ink); color: var(--paper); }
 @media print { .report-btn, .report-dlg { display: none !important; } }
+/* the feedback card, asked once on the first visit (js/ui.js feedback): bottom right, above the phone's tab bar */
+.fb-card { position: fixed; right: 16px; bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 60; width: 300px; max-width: calc(100% - 32px);
+  padding: 16px 18px 14px; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(60, 40, 20, .16); font-family: var(--serif); opacity: 0; transform: translateY(10px); transition: opacity .25s ease, transform .25s ease; }
+.fb-card.fb-in { opacity: 1; transform: none; }
+.fb-card.fb-away { opacity: 0; transform: translateY(10px); }
+.fb-card h2 { font-family: var(--caps); font-weight: 500; letter-spacing: .08em; color: var(--rubric); font-size: 18px; margin: 0 22px 6px 0; }
+.fb-card p { margin: 0; font-size: 16px; line-height: 1.4; color: var(--muted); }
+.fb-x { position: absolute; top: 6px; right: 8px; width: 30px; height: 30px; border: 0; background: none; color: var(--muted); font-size: 22px; line-height: 1; cursor: pointer; border-radius: 50%; }
+.fb-x:hover, .fb-x:focus-visible { background: var(--soft); color: var(--ink); }
+.fb-row { display: flex; gap: 8px; margin-top: 12px; }
+.fb-row a, .fb-row button { flex: 1 1 auto; text-align: center; padding: 7px 10px; border: 1px solid var(--ink); background: none; color: var(--ink); text-decoration: none; font: inherit; font-size: 15px; cursor: pointer; border-radius: 6px; }
+.fb-row .fb-yes { background: var(--ink); color: var(--paper); }
+@media (max-width: 999px) { body.shell .fb-card { bottom: calc(72px + env(safe-area-inset-bottom)); } }
+@media (max-width: 600px) { .fb-card { right: 10px; left: 10px; width: auto; max-width: none; } }
+@media print { .fb-card { display: none !important; } }
 
 .hw-chant { margin: 10px 0 14px; }
 .hw-chant-n { font-family: var(--caps); letter-spacing: .1em; font-size: 14px; color: var(--rubric); margin: 0 0 2px; }
