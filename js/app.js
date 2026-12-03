@@ -3151,6 +3151,21 @@
         hwBlocks(b.blocks, inner);
         // the Passion (blocks marked pp by tools/hw39/build.py): the chant carries the Latin, so the Missal's Latin text
         // is shown only on request, once for the whole Passion
+        var pen = b.blocks.some(function (x) { return x.pp; }) && passEn(b);
+        if (pen && readEn() && window.PASSION_EN && PASSION_EN[pen]) {
+          // the Passion sung in English (BETA): tools/passion/en_import.py, data/passion_en.js
+          var P = PASSION_EN[pen], ib = el('div', {class: 'hw-fold-body hw-pass-en'});
+          ib.appendChild(el('div', {class: 'hw-en-bar hide-print'}, [enSeg('Sing the Passion in')]));
+          ib.appendChild(el('p', {class: 'en-beta hide-print', text: 'The Passion sung in English, beta, for practice: the rite sings it in Latin. Setting: ' + P.src + '.'}));
+          P.blocks.forEach(function (x) {
+            if (x.t === 'G') { var ch = hwChant({t: 'G', id: x.id}); if (ch) { ch.classList.add('hw-pp-chant'); ib.appendChild(ch); } }
+            else ib.appendChild(el('p', {class: 'hw-en-rub'}, [el('span', {class: 'r-rub', text: x.en})]));
+          });
+          into.appendChild(el('details', {class: 'hw-fold'}, [el('summary', null, [el('span', {class: 'la', text: b.la}), el('span', {class: 'en-text', text: b.en})]), ib]));
+          return;
+        }
+        if (pen && readEn() && !window.PASSION_EN) enLoad().then(function () { var y = window.scrollY; drawMass(); window.scrollTo(0, y); });
+        if (pen) inner.insertBefore(el('div', {class: 'hw-en-bar hide-print'}, [enSeg('Sing the Passion in')]), inner.firstChild);
         if (b.blocks.some(function (x) { return x.pp; })) {
           var laBtn = el('button', {type: 'button', class: 'hw-la-btn hide-print', text: 'Show the Latin text of the Missal'});
           laBtn.addEventListener('click', function () {
@@ -3342,6 +3357,41 @@
     while ((m = RUB_IN.exec(t || ''))) { if (m.index > last) out.push(document.createTextNode(t.slice(last, m.index))); out.push(el('span', {class: 'r-rub', text: m[1]})); out.push(document.createTextNode(' ')); last = RUB_IN.lastIndex; }
     out.push(document.createTextNode((t || '').slice(last))); return out;
   }
+  // ---------------------------------------------------------------- the readings chanted in English (BETA)
+  // localStorage readEn = '1'; data/en_stress.js and js/entone.js are loaded only when English is chosen
+  function readEn() { try { return localStorage.getItem('readEn') === '1'; } catch (e) { return false; } }
+  var enLoading = null;
+  function enLoad() {
+    if (window.OPEnglish && window.EN_STRESS) return Promise.resolve();
+    if (enLoading) return enLoading;
+    var add = function (src) { return new Promise(function (ok, no) { var x = document.createElement('script'); x.src = src; x.onload = ok; x.onerror = no; document.head.appendChild(x); }); };
+    enLoading = add('data/en_stress.js').then(function () { return add('js/entone.js'); }).then(function () { return window.PASSION_EN ? null : add('data/passion_en.js'); });
+    return enLoading;
+  }
+  function enTone(r, pro) {
+    var T = window.OPMassTones;
+    if (!window.OPEnglish || !T || !T.readingProcEn) { enLoad().then(function () { var y = window.scrollY; drawMass(); window.scrollTo(0, y); }); return null; }
+    try {
+      var gos = r.type === 'Gospel';
+      if (pro && T.lessonProcEn) return [null, T.lessonProcEn(rubOut(r.en), {title: r.title_en || ''})];
+      return [!gos && r.title_en ? T.epistleTitleProcEn(r.title_en) : null, T.readingProcEn(rubOut(r.en), gos)];
+    } catch (e) { console.warn('English tone', e); return null; }
+  }
+  // the Passions with an English setting (data/passion_en.js; Mark: Joseph's GABC to come)
+  function passEn(b) { var m = /(?:according to |\()(Matthew|Luke|John)\b/.exec(b.en || ''); return m ? {Matthew: 'mt', Luke: 'lc', John: 'jo'}[m[1]] : null; }
+  function enSeg(label) {
+    var on = readEn(), seg = el('span', {class: 'seg en-seg hide-print', role: 'radiogroup', 'aria-label': label || 'Sing this reading in'});
+    [['0', 'Latin'], ['1', 'English (beta)']].forEach(function (o) {
+      var b = el('button', {type: 'button', role: 'radio', 'aria-checked': String((o[0] === '1') === on), class: (o[0] === '1') === on ? 'on' : '', text: o[1]});
+      b.addEventListener('click', function () {
+        try { localStorage.setItem('readEn', o[0]); } catch (e) {}
+        var y = window.scrollY, go = function () { drawMass(); window.scrollTo(0, y); };
+        if (o[0] === '1') enLoad().then(go, go); else go();
+      });
+      seg.appendChild(b);
+    });
+    return seg;
+  }
   function drawReading(r, pro) {
     var la = el('p', {class: 'la'}), en = el('p', {class: 'en-text'});
     var box = el('section', {class: 'reading', 'data-part': 'reading'}, [
@@ -3352,6 +3402,19 @@
       var gos = r.type === 'Gospel', tr = toneReading(rubOut(r.la), r, pro), tg = tr && tr[0], rg = tr && tr[1];
       if (rg) {
         box.querySelector('.r-cols').remove();
+        // English (BETA): the same tone on the English stresses, for practice (js/entone.js; not in the books)
+        // only the lessons, Epistles and Gospels (Joseph, 3 Dec 18:40): not the canticles and psalms (never sung in this tone)
+        if (r.en && /^(Lesson|Epistle|Gospel)$/.test(r.type)) {
+          box.querySelector('h3').appendChild(enSeg());
+          var eg = readEn() && enTone(r, pro);
+          if (eg) {
+            if (eg[0]) box.appendChild(gabcBox(eg[0]));
+            box.appendChild(gabcBox(eg[1]));
+            box.appendChild(el('p', {class: 'en-beta hide-print', text: 'English adaptation of the Dominican reading tone, beta, for practice: the rite sings the readings in Latin, and no Dominican book gives a tone for English.'}));
+            box.appendChild(el('p', {class: 'en-text tone-en', lang: 'la'}, [el('span', {class: 'r-title', text: gos ? '' : (r.title || '')})].concat(rubNodes(r.la || ''))));
+            return box;
+          }
+        }
         if (tg) box.appendChild(gabcBox(tg));
         box.appendChild(gabcBox(rg));
         box.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'r-title', text: gos ? '' : (r.title_en || '')})].concat(rubNodes(r.en || ''), [enSrc(r.en_src)])));   // the rubric in red here too

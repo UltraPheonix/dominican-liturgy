@@ -4,16 +4,17 @@ Lane: processions.html / tools/proc, booklets (js/booklet.js), chant gaps, year_
 Shared with B: js/app.js, js/booklet.js, js/bbuilder.js, data/ordo.js, processions.html, tools/proc (re-read before edits).
 Rulings noted: 17:00 / 17:07 (1960 mode = 1939 rubrics; only calendar + texts missing from 1939 from the 1960 books).
 
-## RESUME HERE (3 Dec ~18:20, SAFE for the big push; no edits until main says go)
-- DONE + tested: task 1 (Corpus Christi), task 2 (other processions), task 4 (year_report.py), the All Souls booklet entry,
-  Joseph's 17:45 rulings (G28 bar rule, climacus virgas). processions.html built 17:51 from the current data; page check
-  0 problems (72 chants, 390/1300, both calendars). node --check js/booklet.js OK.
-- RUNNING (read-only): task 3 booklet spot-check, /tmp/mc/bk/run.sh -> /tmp/mc/bk/log.txt, PDFs /tmp/ash_books/*2027_*.
-  Then: python3 /tmp/mc/bk/scan.py; contact sheets with /tmp/mc/bk/sheet.py PDF OUT [dpi]; look at each day's pages for
-  bars inside words, missing hyphens, overlaps, empty headings, wrong chant, missing English; fix (after "go") in
-  js/booklet.js / gabc. Gabc-wide check of bars inside words: tools/check/bar_in_word.py (done: 1 real fix + 5 doubled bars).
-- Note for B (17:00/17:07 rulings, 1960 = 1939 rubrics): the 1960 booklets still drop the foot Confiteor at Candlemas /
-  Ash Wednesday (M65 pp. 382, 41) when the rite is ticked (js/booklet.js ash60 'cx'); per the ruling that should follow 1939.
+## RESUME HERE (3 Dec ~19:00) — all tasks done; everything up to here pushed in v319
+- Task 3 booklet spot-check DONE (read-only, nothing to fix found): 10 days of 2027 (Adv1 28 Nov, Christmas midnight,
+  Epiphany, Candlemas, Ash Wednesday, Quad3t, Palm Sunday, Easter, Pentecost, St Dominic 4 Aug) x choir/priest/people/
+  readings x 1939 and 1960 = 80 PDFs (solemn form) + All Souls S1102 (choir/priest/people, both calendars): all "ready to
+  print", 0 chant errors, 0 page errors (log /tmp/mc/bk/log.txt, PDFs /tmp/ash_books/*2027_*). Text scan
+  (/tmp/mc/bk/scan.py): no undefined/null/"not available"/empty brackets/split words; "N." only in the Canon's mementos
+  and "Antístite nostro N." (no diocese chosen). Pages looked at: Advent choir, Christmas people, Palm Sunday choir,
+  Pentecost 1960 choir, All Souls choir/people: layout clean. 1960 Candlemas / Ash Wednesday priest: the Confiteor is
+  there, no M65 rubric (B's 17:07 change). Gabc-wide bars inside words: tools/check/bar_in_word.py -> fixed before v319.
+- Minor, not changed: Pentecost 1960 choir p. 3 begins with one staff carrying only the "Amen" of the Vidi aquam (an
+  orphan line; the pagination's keep rule) — cosmetic.
 
 ## Method (new tools, tools/proc)
 - grid.py PAGE STAFF [x0 x1]: the Processionarium staff enlarged, every line/space labelled with its gabc letter (Z env).

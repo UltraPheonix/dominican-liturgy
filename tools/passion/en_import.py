@@ -1,0 +1,82 @@
+"""The Passions sung in English (BETA, for practice): split the English GABC settings into paragraph files for the
+Holy Week page, behind the Latin | English switch (js/app.js hwPassEn). Sources (tools/passion/en_src):
+  Matthew, Luke: Joseph's settings on the Dominican Passion tones (GABC from Word, 3 Dec 2026);
+  Luke (for now) and John: Fr Innocent Smith, O.P., GradualeOP (github.com/innocentop/GradualeOP), passion_according_to_john_op.gabc
+        (2019), without its closing "The Gospel of the Lord" (not in the 1939 rite).
+Writes gabc/op-passio-en-{mt,lc,jo}-NN.gabc and data/passion_en.js. usage: python3 tools/passion/en_import.py"""
+import re, json, os
+
+SRC = {'mt': ('tools/passion/en_src/matthew_joseph.gabc.txt', 'Joseph Campione, after the Dominican Passion tones (Processionarium O.P. 1913, pp. 435-440)'),
+       # Joseph's Luke (en_src/luke_joseph.gabc.txt) is notated only at the start; Smith's complete Luke until it is finished (Joseph, 3 Dec)
+       'lc': ('tools/passion/en_src/luke_smith.gabc', 'Fr Innocent Smith, O.P., GradualeOP, after the Dominican Passion tones'),
+       'jo': ('tools/passion/en_src/john_smith.gabc', 'Fr Innocent Smith, O.P., GradualeOP (2019), after the Dominican Passion tones')}
+LABEL = {'N': 'n.', 'S': 's.', 'C': 'c.', 'J': None, 'Cr': 's.'}   # Cr (Smith: the crowd) = s., as the Latin       # J (Jesus) and the cross: ✠, as in the Latin
+MAX = 3000
+
+def norm(body):
+    b = body.replace('\r', '')
+    b = re.sub(r'<b>\s*<c>\s*<v>\\grecross</v>\s*</c>\s*</b>', '✠', b)
+    b = re.sub(r'<v>\\grecross</v>', '✠', b)
+    b = re.sub(r'<b>\s*<c>\s*([A-Z])\s*:\s*</c>\s*</b>', lambda m: '<sc>%s</sc>' % LABEL.get(m.group(1), m.group(1).lower() + '.') if LABEL.get(m.group(1), 1) else '✠', b)
+    b = re.sub(r'<i>\s*([A-Z][a-z]?)\s*:\s*</i>', lambda m: '<sc>%s</sc>' % LABEL.get(m.group(1), m.group(1).lower() + '.') if LABEL.get(m.group(1), 1) else '✠', b)
+    # rubrics: [<i><c>Here he pauses…</c></i>] and <alt>Here all kneel…</alt> become their own lines
+    b = re.sub(r'\[\s*(?:<[^>]+>\s*)*([^\[\]<]+?)(?:\s*<[^>]+>)*\s*\]', lambda m: '\n@@RUB ' + m.group(1).strip() + '\n', b)
+    b = re.sub(r'(\S*?)<alt>([^<]*)</alt>', lambda m: '\n@@RUB ' + m.group(2).strip() + '\n' + m.group(1), b)   # before its word
+    b = re.sub(r'</?(?:b|c|i|v)>', '', b)                     # emphasis and colour tags of the Word export
+    b = b.replace('``', '“').replace("''", '”').replace('{', '').replace('}', '')
+    b = re.sub(r'\(([,;])\d\)', r'(\1)', b)                   # Dominican numbered bars -> the plain bar exsurge draws
+    b = re.sub(r'\((::?)[zZ]\)', r'(\1)', b)
+    b = re.sub(r'\([zZ]\)', '', b)
+    return b
+
+def split_lines(body):
+    """paragraphs of chant and rubric lines, in order: [('G', text) | ('R', text)]"""
+    out, cur = [], []
+    def flush():
+        t = ' '.join(x.strip() for x in cur if x.strip())
+        if t: out.append(('G', t))
+        cur.clear()
+    for ln in body.split('\n'):
+        s = ln.strip()
+        if s.startswith('@@RUB '): flush(); out.append(('R', s[6:])); continue
+        if not s: flush(); continue
+        if '(' not in s and re.search(r'[A-Za-z]', re.sub(r'<sc>[^<]*</sc>|✠', '', s)): flush(); out.append(('R', s)); continue   # a line of words only = a rubric
+        cur.append(s)
+    flush()
+    return out
+
+def chunks(text):
+    """a long paragraph is cut after a full bar (::) or (:), into pieces of at most MAX characters"""
+    if len(text) <= MAX: return [text]
+    parts, cur = [], ''
+    for piece in re.split(r'(?<=\(::\)|\(:\) )', text):
+        if cur and len(cur) + len(piece) > MAX: parts.append(cur.strip()); cur = ''
+        cur += piece
+    if cur.strip(): parts.append(cur.strip())
+    return parts
+
+data, written = {}, 0
+for k, (path, credit) in SRC.items():
+    raw = open(path, encoding='utf-8').read()
+    body = raw.split('%%', 1)[1]
+    if k in ('jo', 'lc'): body = re.split(r'The\(f\) Gos\s*pel\(f\)', body)[0]
+    blocks, clef, n = [], '(c3)', 0
+    for kind, t in split_lines(norm(body)):
+        if kind == 'R': blocks.append({'t': 'R', 'en': t}); continue
+        for c in chunks(t):
+            m = list(re.finditer(r'\((c[1-4]|cb[1-4]|f[1-4])\)', c))
+            if not c.lstrip().startswith('(c') and not c.lstrip().startswith('(f'): c = clef + ' ' + c
+            m = list(re.finditer(r'\((c[1-4]|cb[1-4]|f[1-4])\)', c))
+            if m: clef = '(' + m[-1].group(1) + ')'
+            gid = 'op-passio-en-%s-%02d' % (k, n); n += 1
+            hdr = 'name:The Passion according to %s, %02d (English, beta);\ncommentary:%s;\ninitial-style:0;\n%%%%\n' % (
+                {'mt': 'Matthew', 'lc': 'Luke', 'jo': 'John'}[k], n - 1, credit)
+            open('gabc/%s.gabc' % gid, 'w', encoding='utf-8').write(hdr + c + '\n'); written += 1
+            blocks.append({'t': 'G', 'id': gid})
+    data[k] = {'src': credit, 'blocks': blocks}
+    print(k, 'chant files', n, 'rubrics', sum(1 for b in blocks if b['t'] == 'R'))
+open('data/passion_en.js', 'w', encoding='utf-8').write(
+    '/* The Passions sung in English (BETA, for practice), built by tools/passion/en_import.py: the paragraph files\n'
+    '   gabc/op-passio-en-*.gabc in order, with the rubrics between them. Not in the books: the rite sings the Passion in Latin. */\n'
+    'window.PASSION_EN = ' + json.dumps(data, ensure_ascii=False, indent=0) + ';\n')
+print('written', written)

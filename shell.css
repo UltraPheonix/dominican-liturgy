@@ -512,3 +512,12 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   html.rail-closed body.shell .top-tools > * { width: 40px; height: 40px; padding: 0; justify-content: center; }
 }
 @media (prefers-reduced-motion: reduce) { body.shell, body.shell .top { transition: none !important; } }
+
+/* ===== the readings chanted in English (beta): the Latin | English switch on a sung reading */
+.reading h3 .en-seg { margin-left: auto; font-size: 12px; }
+.reading h3 .en-seg button { min-height: 28px; padding: 3px 10px; font-size: 12px; }
+.reading h3:has(.en-seg) { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; }
+.en-beta { font-style: italic; color: var(--muted); font-size: 13px; margin: .4em 0 .2em; }
+.hw-en-bar { display: flex; justify-content: flex-end; margin: 6px 0 4px; }
+.hw-en-bar .en-seg button { min-height: 28px; padding: 3px 10px; font-size: 12px; }
+.hw-en-rub { margin: .5em 0; font-style: italic; }

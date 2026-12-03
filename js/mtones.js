@@ -227,8 +227,11 @@
     return String(t || '').replace(/<[^>]+>/g, '').replace(/[{}()\[\]«»“”"‘’^*†✠]/g, '').replace(/\s+[-–—]\s+/g, ', ')
       .replace(/\s+/g, ' ').trim();
   }
+  // English (BETA): readingProcEn sets EN, and the same formulas then fall on the English stresses (js/entone.js)
+  var EN = false;
   // syllables, word by word: {t, w (word index), a (accented), mono, heb, last (last of its word), wa (accent index in word), wn}
   function syls(text) {
+    if (EN) return root.OPEnglish.syls(text);
     var words = String(text).trim().split(/\s+/).filter(function (w) { return /[A-Za-zÀ-ÿǼǽ]/.test(w); }), out = [];
     words.forEach(function (w, wi) {
       var f = fold(w), h = HEB[f], parts;
@@ -277,7 +280,9 @@
   }
   // a colon after the words that bring in direct speech ends the verse (p. 411, n. 6; p. 417, 4°)
   var SAYS = /\b(dicit|dixit|dixérunt|dixerunt|dicunt|dicens|dicéntes|dicentes|ait|aiunt|inquit|respóndit|respondit|respondérunt|respondens|respóndens|clamábant|clamavérunt|clamávit|loquútus|locútus|dícite|dicite|dicat|dicam|dico|dicébant|interrogávit|exclamávit|orávit|dicéntem|scriptum est|clamans|clamávit)\b[^:]*:$/i;
-  function speech(member, next) { return !!next && SAYS.test(member) && /^[A-ZÀ-ÝÆŒǼ]/.test(next.replace(/^[^A-Za-zÀ-ÿǽ]+/, '')); }
+  // English: the words that bring in direct speech in the Douay
+  var SAYS_EN = /\b(saith|said|saying|says|say|sayest|answered|answering|answereth|cried|crying|crieth|spoke|spake|speaking|asked|asking|commanded|it is written)\b[^:]*:$/i;
+  function speech(member, next) { return !!next && (EN ? SAYS_EN : SAYS).test(member) && /^[A-ZÀ-ÝÆŒǼ]/.test(next.replace(/^[^A-Za-zÀ-ÿǽ]+/, '')); }
   // a conclusion run into the prayer ("…adoráre Dóminum nostrum Jesum Christum Fílium tuum: qui tecum vivit…"): the
   // body then ends on the flexio of "Fílium tuum" (p. 406)
   var CONCL2 = /\s(qui (?:tecum vivit|vivit et regnat|vivis et regnas|cum Patre|cum eódem)\b.*sæculórum\.?)$/;
@@ -487,6 +492,16 @@
   // preposition or conjunction before a last word of one accent takes one, if a syllable lies between (p. 416)
   function medAccents(s) {
     var L = s.length - 1; if (L < 1) return;
+    if (EN) {
+      // English: a long last word takes its secondary stress (as a long Latin word its secondary accent, p. 415), when
+      // a syllable lies between it and the main stress; else an unstressed monosyllable before a last word of one stress
+      // takes one, if a syllable lies between (p. 416)
+      var w0 = s[L].w, f = L; while (f > 0 && s[f - 1].w === w0) f--;
+      var x = s[f];
+      if (x.sec >= 0 && x.wa - x.sec >= 2) { s[f + x.sec].a = true; return; }
+      if (f >= 1 && s[f - 1].mono && !s[f - 1].a && x.wa >= 1) s[f - 1].a = true;
+      return;
+    }
     var w = s[L].w, ws = [], i;
     for (i = 0; i <= L; i++) if (s[i].w === w) ws.push(i);
     var n = ws.length, wa = s[ws[0]].wa, sec = false;
@@ -531,9 +546,10 @@
   }
   // QUESTION (p. 418, 5°): from the interrogative word on MI, the last syllable FA; a final monosyllable or Hebrew MI-FA
   var QW = /^(quis|quid|cur|quómodo|quomodo|quáre|quare|númquid|numquid|nonne|nónne|ubi|úbi|unde|únde|quando|quándo|quantum|quántum|quot|quare|utquid|ut quid|quem|quam|quæ|quo|qua|cujus|cuius|cui|quibus|qualis|quális|quómodo|an|quóusque|quousque|quámdiu|quamdiu|úsquequo|usquequo)$/i;
+  var QW_EN = /^(who|whom|whose|what|which|why|how|where|whence|whither|when|wherefore|is|are|art|was|were|dost|doth|did|do|does|hast|hath|have|has|shall|shalt|will|wilt|can|canst|may|should|would|wouldst|must|am|knowest|know|seest|see|believest|lovest)$/;
   function questE(t) {
     var s = syls(t), n = fill(s, FA), L = s.length - 1, st = 0, ws = t.split(' ');
-    for (var k = 0; k < ws.length; k++) if (QW.test(bare(ws[k]).toLowerCase())) { st = k; break; }
+    for (var k = 0; k < ws.length; k++) if ((EN ? QW_EN : QW).test(bare(ws[k]).toLowerCase())) { st = k; break; }
     for (var i = 0; i <= L; i++) if (s[i].w >= st) n[i] = MI;
     n[L] = s[L].a && (s[L].mono || s[L].heb) ? MI + FA : FA;
     return out(s, n);
@@ -579,6 +595,21 @@
     });
     return g.trim();
   }
+  // English (BETA, for practice): the same tone with its cadences on the English stresses. Not in the books: the rite
+  // sings the readings in Latin. The title "Lesson from the Epistle of blessed Paul the Apostle to the Romans." takes the
+  // mediation at "Apostle" and the termination after it, as the Latin title (p. 414)
+  function readingProcEn(text, gospel) { EN = true; try { return readingProc(text, gospel); } finally { EN = false; } }
+  // the lessons (the prophecies of the Ember days and vigils) in the lesson tone, pp. 408-413
+  function lessonProcEn(text, o) { EN = true; try { return lessonProc(text, o); } finally { EN = false; } }
+  function epistleTitleProcEn(t) {
+    EN = true;
+    try {
+      t = plain(t);
+      var m = /^(.*Apostles?)\s+(to\s.*)$/i.exec(t);
+      if (m) return '(f3) ' + medE(m[1] + ':') + ' (;) ' + termE(m[2]) + ' (::)';
+      return '(f3) ' + termE(t) + ' (::)';
+    } finally { EN = false; }
+  }
   function epistleTitleProc(t) {
     t = plain(t);
     var m = /^(.*Apóstoli)\s+(ad\s.*)$/i.exec(t);
@@ -599,6 +630,7 @@
   }
   T.orationProc = orationProc; T.lessonProc = lessonProc; T.readingProc = readingProc; T.epistleTitleProc = epistleTitleProc;
   T.epistleProc = epistleProc; T.gospelProc = gospelProc;
+  T.readingProcEn = readingProcEn; T.epistleTitleProcEn = epistleTitleProcEn; T.lessonProcEn = lessonProcEn;
   T._proc = {syls: syls, flexO: flexO, elevO: elevO, flexL: flexL, medL: medL, termL: termL, semiL: semiL, questL: questL,
     medE: medE, termE: termE, questE: questE, finalE: finalE, part1: part1, conclusion2: conclusion2, verses: verses};
 })();
