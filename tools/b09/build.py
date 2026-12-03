@@ -1136,8 +1136,9 @@ def with_proper(F, o, title):
             if v and isinstance(F.get(sec), dict):
                 if k == 'resp' and len(v) == 4: v = list(v) + [v[3]]
                 if k == 'resp' and v[4] is False: v = list(v[:4]) + [v[3]]
+                if k == 'vr' and F.get('_tp'): v = [alla(x) for x in v]   # Paschaltide: allelúja on a verified versicle
                 F[sec] = dict(F[sec], **{k: tuple(v) if k in ('resp', 'vr') else v})
-    if X.get('al'): F['al'] = tuple(X['al'])
+    if X.get('al'): F['al'] = tuple(alla(x) for x in X['al']) if F.get('_tp') else tuple(X['al'])
     for sec in ('v1', 'mat', 'laud', 'v2'):       # a hymn printed in the feast itself (verified by eye)
         hy = X.get(sec + '.hymn')
         if hy and isinstance(F.get(sec), dict):
@@ -1170,11 +1171,12 @@ def with_proper(F, o, title):
             if X.get('gospel%s' % n): x['gospel'] = X['gospel%s' % n]; x['homily_head'] = X.get('homily%s' % n)
             return x
         ls = [x for x in ls if str(x.get('n')) not in X['lessons']] + [les(n, t) for n, t in X['lessons'].items() if str(n).isdigit() and isinstance(t, str)]
-    if not X and M0.get('lessons'):   # not yet read by eye: the feast's own lessons are marked 'in preparation', never shown unverified
+    XL = {k: v for k, v in X.items() if k in ('lessons', 'ok', 'resp', 'not_ok', 'sub') or k.startswith(('gospel', 'homily'))}   # antiphons/versicles alone say nothing about the lessons
+    if not XL and M0.get('lessons'):   # not yet read by eye: the feast's own lessons are marked 'in preparation', never shown unverified
         ls = [dict(x, src='doubtful') for x in M0['lessons']]
     if ls:
         o = dict(o or {}); o['lessons'] = sorted(ls, key=lambda x: x.get('n') or 0)
-    elif X:
+    elif XL:
         o = dict(o or {}); o.pop('lessons', None)
     return F, o
 def feast_day(d):
@@ -1296,7 +1298,7 @@ def main():
                 note = note_row('Hodie: %s (%s). Officium proprium in præparatione; intérim Psalterium de Tempore cum Oratióne Sancti.' % (win['title'], rk),
                                 'Today: %s (%s). The proper Office is in preparation; meanwhile the Psalter of the day with the Saint’s prayer.' % (win['title'], rk))
                 for h in H: H[h].insert(0, note)
-                orat = san_oratio(d, win['title'])
+                orat = (PFIX.get(re.sub(r'\s*\(translatum\)', '', win['title'])) or {}).get('oratio') or san_oratio(d, win['title'])   # the prayer read by eye first
                 if orat:
                     mem = put('<h>Oratio de Sancto</h>\n<n>%s</n>\n<c>O</c>rémus.\n<c>%s</c>%s\n<r>℟.</r> Amen.' % (win['title'], orat[0], orat[1:]),
                               '<h>Prayer of the Saint</h>\n<n>%s</n>\n<c>L</c>et us pray.\n%s\n<r>℟.</r> Amen.' % (win['title'], en(orat) or orat))

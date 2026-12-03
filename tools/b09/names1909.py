@@ -109,6 +109,7 @@ def fill(text, title):
             return (', '.join(dl[:-1]) + ' et ' + dl[-1]) + m.group(0)[8:]
         if len(ns) != 1: return m.group(0)
         d = decline(ns[0][0], ns[0][1], cs)
+        if d and re.match(r'[ \t]*(?:\n|<|$)', text[m.end():]): d += '.'   # 'N.' ending the line is also the full stop ('Ora pro nobis, beáte N.')
         return d + m.group(0)[2:] if d else m.group(0)
     return re.sub(r'\bN\.(?: et N\.)?', rep, text)
 

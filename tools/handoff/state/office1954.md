@@ -122,10 +122,25 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
     Tools: /home/claude/b24tools/{crop.py,fcrop.py,stack.py,where.py,prop.sh} (outside the repo; where.py DJVU REGEX gives
     side/height of lines).
   * Browser test (test_page.py) on 11-02/03/14/26: 0 failures. office.py --rite 1954: only the old Pope 'N.' error.
-  * NEXT: Lent blesseds (djvu 593-620: S0214 S0111b S0217b S0219b S0225b S0301b S0215 S0819b S0303b S0320b), then the
-    other confessors (S0610b S0612b S0622b S0707b S0713b S0717b S0724b S0728b S0730b S0811b S0818b S0823b S0906b_2 S0923b
-    S0928b S1010b S1011b S1021b S1023b S1026b), martyr/virgin/widow Commons + their blesseds, BVM Saturday (no OCR: djvu
-    1016+), octaves, moved feasts (interim: DO's own Office of the feast moved to the 1954 day, marked).
+  * Second batch (after the first report): S0713b, S0717b, S0724b, S0728b, S0730b (July); S0811b, S0818b, S0823b (Aug.);
+    S0906b_2, S0923b, S0928b (Sept.); S1010b, S1011b, S1021b, S1023b, S1026b (Oct.). Commons added: abb_designavit (p. 97*).
+    memoriae read: Christina, Abdon & Sennen, Agapitus, Mark Pope, Sergius & co., Ursula (full), Basilides & co.
+    -> 41 days rebuilt in all (+ eves). Every Confessor blessed outside Paschaltide in diff54 is done.
+  * Rules added in build54.py: a vigil's homily is dropped on 9-lesson Offices (§ XXXVII.2, p. [46]); per-lesson heading
+    'headN' for proper lessons (e.g. Ceslaus I Noct. from 1 Cor.); Paschal '*' division marks removed outside Paschaltide.
+  * Still "in præparatione": commemorations whose Common is not yet read (martyrs, virgins: mart, mm, virg_mart, mart_pont),
+    octave memoriae other than All Saints (St Dominic's, Rosary ...), vigil memoriae; I-Nocturn Scripture on days whose DO
+    data is not a feria (6 days, e.g. 2026-11-14 BVM Saturday in DO).
+
+## NEXT (in order)
+1. Commons: Unius Martyris (pp. 54*-), plurimorum Martyrum (pp. 62*-75*), Virginis Martyris (p. 102*-), Virginis non
+   Martyris (pp. 112*-114*), nec Virginis nec Martyris (p. 118*-123*); then their blesseds in diff54: S1107b Peter of
+   Ruffia, S1116b Lucy of Narni, S1127b Margaret of Savoy, S0102b Stephana, S0409b/S0410b/S0422b (Paschaltide), S0413b,
+   S0417b, S0427b, S0512b, S0609b, S0723b, S0503b Emily Bicchieri, S0904b, S1013b, S1030b.
+2. Paschaltide (§ XII.10, p. [24]): one nocturn, 3 psalms; build54.py has no TP path yet (skips season 'pasc').
+3. Octave memoriae (St Dominic's octave memoria texts p. ~1490, Rosary octave ...), vigil memoriae.
+4. BVM Saturday Office (djvu 1016-1096 have NO text layer: tesseract lat-best in small batches under the lock).
+5. Octave days / days within octaves (INOCT/OCTD in diff54), moved feasts (TD1/TD2), then Task 2 (replace 1962 texts).
 
 ## Next
 - If Joseph agrees: a tools/b24 pipeline like tools/b09 (1909): extract each Office of the 1924 Breviary (Proprium de

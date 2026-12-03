@@ -289,9 +289,13 @@ def lessons9(date, e, F, O):
         for cc in F.chain:
             if k in cc.get('mat', {}): return cc['mat'][k], cc
         return None, None
-    feria = re.match(r'(Feria|Sabbato|Hebdomada)', (O.get('t') or [''])[0])
+    feria = re.match(r'(Feria|Sabbato|Hebdomada|In Vigilia)', (O.get('t') or [''])[0])
     scr = [(l, r) for n, l, r in do_lessons(O)][:3] if feria else []
     homily = bool(scr) and bool(re.search(r'Homilía|Evangélii', scr[0][0]))
+    if re.match(r'In Vigilia', (O.get('t') or [''])[0]):
+        # a vigil's homily is dropped on a nine-lesson Office (§ XXXVII.2, p. [46]); the Scripture of the feria is not in
+        # the current data on such a day
+        scr, homily = [], False
     # I Nocturn: the feast's own lessons; else the Scripture of the day (§ XII.6); on ferias without Scripture (Lent, Ember
     # days, vigils: their lessons are a homily) the Common's (§ XII.5)
     for j in range(3):

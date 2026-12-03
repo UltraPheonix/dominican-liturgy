@@ -1,0 +1,60 @@
+{
+ "_about": "Breviarium S.O.P. 1924, Proprium Sanctorum (September): proper texts read by eye on the page. Key = data/kalendar39.js key.",
+ "S0906b_2": {
+  "title": "B. Bertrandi de Garriga Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1571-1573 (djvu 824-825)",
+  "common": "conf",
+  "names": {
+   "nom": "Bertrándus",
+   "gen": "Bertrándi",
+   "dat": "Bertrándo",
+   "acc": "Bertrándum",
+   "voc": "Bertránde"
+  },
+  "oratio": "Deus, qui sancto Patriárchæ Domínico beátum Bertrándum, Confessórem tuum, sócium et imitatórem exímium adjunxísti: ejus nobis pio intervéntu concéde ita ejúsdem sequi vestígia, ut assequámur et præmia. Per.",
+  "l4": "Bertrándus, dictus de Garríga ab natáli vico prope Aléstum, diœcésis nunc Nemausénsis in Gállia Narbonénsi, unus e primis fuit qui ad sanctum Prædicatórum Ordinis Institutórem Domínicum, in pártibus Tolosánis advérsus Albigénses hæréticos decertántem, accésserint, seque in ejus disciplínam ac vitæ societátem tradíderint. Tanti Patris magistério excúltus, cito vir éxstitit sanctitáte admirábilis: carnem suam vigíliis, jejúniis, flagéllis acérrime dómuit, áliaque patérnæ virtútis exémpla imitátus, Domínici imáginem in se expréssam propémodum referébat. Adeo de se modéste humiliterque sentiébat, ut a suis deplorándis flagítiis, quæ gravíssima arbitrabátur, vix cessáret. Quod advértens beátus Patriárcha, ei aliquándo præcépit ne sua ámodo, sed pótius aliéna peccáta defléret. Hinc quólibet fere die Missam pro peccatórum conversióne celebráre, et álias preces fúndere consuévit: neque minóra subsídia defúnctis animábus afférre stúduit, noctúrno osténto, ut fertur, ad hoc caritátis offícium excitátus.",
+  "l5": "Ob tam egrégias virtútes sancto eídem Institutóri Domínico valde probátus, non semel ab eo labórum atque itínerum sócius deléctus est; ideóque quorúmdam signórum testis et consors evásit, quibus Deus omnípotens mirábilem illíus apostolátum confirmávit. Ei áderat, cum haud procul Carcassóna obórtam tempestátem ille signo Crucis ita coércuit, ut utérque inter effusíssimos imbres nihil madefáctus incéderet. Aderat rursus in itínere Parisiénsi, in quo Teutónicæ linguæ intelligéntia et usus divínitus utríque concéssus perhibétur, ut possent spirituálem vicem réddere alíquibus germánicis peregrínis, quos per áliquot dies viæ cómites et pios corporális sustentatiónis minístros habuérunt. In constituéndo propagandóque Prædicatórum Ordine Bertrándi ópera magni fuit. Etenim ex sancti Fundatóris voluntáte præfuit primo, idest Tolosáno, cœnóbio; et cum beáto Manne, ipsíus Domínici germáno fratre, et quinque áliis conspícua probitáte sóciis, Parísios venit, ut in ea príncipe Galliárum urbe domum fundárent. Anno autem millésimo ducentésimo vigésimo primo, cum in generálibus comítiis secúndo Bonóniæ celebrátis idem sanctus Patriárcha in octo províncias Ordinem dispertísset, latíssimam illam quæ tunc in meridionáli Gállia a Pyrenæis ad Alpes porrigebátur, et província Provínciæ est dicta, Bertrándo regéndam commísit.",
+  "l6": "Delátum laboriósum munus Vir Dei præfiníto témpore strénue et sancte gessit, aucta província sibi crédita novis dómibus, alumnísque illic recéptis. Neque déstitit operárius inconfusíbilis vel extrémo vitæ spátio Evangélicæ prædicatióni instáre; et cum functúrus hoc múnere Bosquétum, olim Tricastinénsis et nunc Valentinénsis diœcésis óppidum, anno décimi tértii sæculi círciter trigésimo, se contulísset, in monastério sanctimoniálium Ordinis Cisterciénsis, consístens, morbo implícitus, suprémum ibi in ósculo Dómini diem óbiit. In cœmetério ecclésiæ dicti monastérii tumulátum ejus corpus, post vigínti tres annos inde érutum, et íntegrum incorruptúmque repértum, in ipsam ecclésiam translátum est: ubi magno honóre ac devotióne coli cœpit plúribus a Deo, uti prisca réferunt monuménta, ejus intercessióne patrátis miráculis. Exínde piórum Bosquenténsium ánimis tanta erga beátum Bertrándum insédit relígio, ut étiam ejus córpore Aráusicam deínceps deláto, et inter máximos sæculi décimi sexti Galliárum túrbines ab hæréticis postérius combústo, nunquam ab ipso públice coléndo et invocándo destíterint. Dénique Summus Póntifex Leo Décimus tértius cultum ab immemorábili témpore eídem exhíbitum, ex sacrórum Rítuum Congregatiónis consúlto ratum hábuit et confirmávit, ac de eo Offícium et Missam ab univérso Prædicatórum Ordine atque in Valentinénsi et Nemausénsi diœcésibus quotánnis celebrári permísit.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1573: Homilia in Evangelium Sint lumbi, de Comm. unius Conf. non Pont., pag. 94*."
+ },
+ "S0923b": {
+  "title": "B. Marci Mutinensis Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1624-1625 (djvu 851)",
+  "common": "conf",
+  "names": {
+   "nom": "Marcus",
+   "gen": "Marci",
+   "dat": "Marco",
+   "acc": "Marcum",
+   "voc": "Marce"
+  },
+  "oratio": "Deus, qui per beátum Marcum, Confessórem tuum, permúltos errántes in viam justítiæ redíre fecísti: concéde ut ejus intercessióne nos quoque a vítiis absolúti ad ætérna gáudia perveníre felíciter valeámus. Per.",
+  "l4": "Beátus Marcus, Mútinæ ortus, statim ac divíno lúmine terrenárum rerum vanitátem perspéxit, mundo núntium remíttere státuit: ac quo tútius ætérnæ suæ salúti consúleret, Prædicatórum Ordinem ingréssus est. Religiósæ famíliæ in pátrio cœnóbio, Deo favénte, adscríptus, in id omne stúdium curámque convértit, ut paréntem ac magístrum suum divum Domínicum, pro suárum ratióne vírium, in se ipso exprímeret. Quocírca oratióni rerúmque divinárum contemplatióni vacáre, vota sua Deo pie fideliterque réddere, Institúti a se suscépti leges exámussim implére, carnem suam afflígere, omniúmque virtútum génere ánimum exornáre nunquam déstitit. Et quóniam Ordinis, quem proféssus fúerat, finis potíssimus est, non própriam tantum, sed proximórum quoque salútem ardénti amóre deperíre: ut id facílius pleniúsque assequerétur, cum morum innocéntia ac vitæ sanctitáte, litterárum præsértim divinárum stúdium amíco fœdere sociávit. Quo factum est ut magnos in doctrína ac virtúte proféctus fécerit, atque ad apostólici viri munus rite obeúndum brevi témpore idóneus apparúerit.",
+  "l5": "Evangelizándi verbi Dei munus sibi a Superióribus concréditum álacri libentíque ánimo suscépit: quo quidem magno cum animárum fructu in complúribus Itáliæ úrbibus perfúnctus est. Nam cum sanctitátis et doctrínæ laude præstáret, divínæ eloquéntiæ vi, ac præcláris illibátæ vitæ exémplis, voce ipsa validióribus, et ingéntem hóminum multitúdinem a vítiis revocátam ad veram christiánæ vitæ ratiónem tradúxit, et plúrimos ad melióra æmulánda charísmata inflammávit. Multa quoque et insígnia ópera plúribus in locis ad fidélium utilitátem confécit. Pisaurénsi Ordinis sui cœnóbio Præses datus, súbditis sibi frátribus clarissimárum splendóre virtútum prælúxit, ac sanctitátis suæ opiniónem in ómnium cívium ánimis ita excitávit, ut eum tamquam Sanctum venerári cœperint.",
+  "l6": "Post imménsos labóres pro Dei glória, Ecclésiæ proximorúmque salúte exháustos, sénio tandem morbóque conféctus, Pisáuri anno millésimo quadringentésimo nonagésimo octávo, mensis Septémbris die vigésima prima, sanctitáte, méritis illustribúsque opéribus conspícuus, in Christi crucifíxi ampléxu, in quem præcípuo semper ac singulári dum víveret ferebátur afféctu, pie sanctéque decéssit. Corpus ejus humilióri primum loco tumulátum, dein ad sacratíssimi Rosárii sacéllum, ac sub ejus ara recónditum fuit. Qua quidem in translatióne, quem ab óbitu obtinúerat, christiáni pópuli cultus erga eum est auctus et in dies propagátus, atque ad hæc usque témpora tradúctus. Quem cultum nunquam intermíssum Pius Nonus Póntifex Máximus ex sacræ Rítuum Congregatiónis consúlto probávit, atque ut beáti Marci festum cum Offício et Missa in toto Prædicatórum Ordine, nec non in diœcési Mutinénsi et Nonantulána celebrarétur benígne concéssit.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1625: Homilia in Evangelium Sint lumbi (pag. 94*)."
+ },
+ "S0928b": {
+  "title": "B. Laurentii a Ripafracta Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1631-1632 (djvu 854-855)",
+  "common": "conf",
+  "names": {
+   "nom": "Lauréntius",
+   "gen": "Lauréntii",
+   "dat": "Lauréntio",
+   "acc": "Lauréntium",
+   "voc": "Laurénti"
+  },
+  "oratio": "Deus, qui beátum Lauréntium Confessórem tuum reguláris disciplínæ stúdio et caritátis ardóre claréscere fecísti: ejus nobis intercessióne concéde ut perfectióra semper exsequéntes, ætérna gáudia consequámur. Per.",
+  "l4": "Lauréntius Ripæfráctæ in Etrúria natus, a puerítia ánimum ad pietátem excóluit. Simplex, rectus, ac timens Deum, et recédens a malo, ecclesiásticæ milítiæ nomen dedit. Potióris deínde perfectiónis amóre incénsus, cum jam esset Diáconus, Prædicatórum Ordinem Pisis ampléxus est, in quo religiósis virtútibus incúmbens, obediéntiæ fílium et puritátis spéculum se exhíbuit: nullus fuit eo paupérior, nullus tam mundi contémptor. In divínis Offíciis diúrnis et noctúrnis sédulus ac devótus, in ópere et sermóne mitis, Dómino et homínibus diléctus, dum ab áliis in máxima haberétur existimatióne, sibi ipsi vilescébat. Cunctis clemens, sibi austérus, carnem suam crucifígens jejúniis ac vigíliis, in advérsis pátiens, ulcerósæ tíbiæ dolóres per annos plúrimos patiénter sustínuit.",
+  "l5": "Cum Præsides Lauréntium expérti fúerint uti legum Ordinis assertórem, eo usi sunt ad instaurándam in Etrúria regulárem disciplínam, ac in convéntu Cortonénsi eum præfecérunt tirónum institutióni, quos inter fuit sanctus Antonínus Florentinórum deínde Archiepíscopus. Jugi Dei legis meditatióni inténtus, Scripturárum mystéria cognóvit explicavítque, atque in conciónibus multos avértit ab iniquitáte. Pistório, Fabriáno, finitimísque locis pestiléntia inféctis, Lauréntius, indefésse labórans, ánimam suam pónere non dubitávit pro frátribus suis.",
+  "l6": "In regulári vita per annos sexagínta in vínea Dómini viríliter desudávit, atque octogenário major in cœnóbio Pistoriénsi ad extrémum vitæ pervéniens, recéptis Ecclésiæ Sacraméntis, hortatísque frátribus coram pósitis ut institúta Patrum et Deum máxime cólerent, piíssime in Dómino obdormívit anno millésimo quadringentésimo quinquagésimo séptimo. Beáti Lauréntii sancta conversátio perspécta et cógnita effécit, ut máxima cum veneratióne totíus cleri et pópuli eláto in túmulo deponerétur in ecclésia ejúsdem cœnóbii, et Pistoriénses eum in Patrónum apud Deum sibi elígerent. Cultus sacris illíus exúviis incéptus, auctus exínde fuit, atque ad hæc usque témpora propagátus. Cujus documéntis rite expénsis a sacra Rítuum Congregatióne, Pius Nonus Póntifex Máximus cultum beáto Lauréntio præstitum ratum hábuit et confirmávit, et benígne concéssit ut in univérso Prædicatórum Ordine ejus memória Offícii recitatióne et Missæ celebratióne quotánnis fíeret.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1632: Homilia in Evangelium Sint lumbi (pag. 94*)."
+ }
+}

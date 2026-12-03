@@ -16,6 +16,11 @@
   var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
   var TRS = [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']];
   var PAPERS = [['a4', 'A4'], ['letter', 'Letter']];
+  // Holy Week: the rite of the booklets, offered when the Holy Week page's rite is the 1959 one (localStorage hwRite, or
+  // hw=1959 in the address); otherwise the 1939 rite only, as before (main session's task 4, 3 Dec 2026)
+  var HWRITES = [['1939', 'Traditional · Missale O.P. 1939'], ['1959', 'Reformed 1959']];
+  var HWKEY = /^Quad6[mtwhfs]?$/;
+  function hwStored() { try { return localStorage.getItem('hwRite') || ''; } catch (e) { return ''; } }
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
@@ -53,6 +58,7 @@
       if (kv[0] === 'bk') { P.books = {}; v.split('.').forEach(function (x) { if (/^(choir|priest|cong|read)$/.test(x)) P.books[x] = true; }); }
       if (kv[0] === 'x') P.x = v ? v.split('.') : [];
       if (kv[0] === 'view' && /^(choir|priest|cong|read)$/.test(v)) P.view = v;
+      if (kv[0] === 'hw' && /^(1939|1959)$/.test(v)) P.hw = v;
     });
   }
   function save() {
@@ -138,6 +144,11 @@
     // the form of Mass
     ui.form = seg(FORMS, P.ordo, function (v) { P.ordo = v; st.ordo = v; P.x = null; refresh(); }, 'Form of Mass');
     side.appendChild(sec('Form of Mass', [ui.form]));
+    // Holy Week's rite (shown on the days of Holy Week when the 1959 rite is chosen; refresh)
+    ui.hwBox = el('div');
+    ui.hwSec = sec('Holy Week rite', [ui.hwBox], 'as on the Holy Week page');
+    ui.hwSec.hidden = true;
+    side.appendChild(ui.hwSec);
     // the day's special rites
     ui.xbox = el('div', {class: 'bld-x'});
     side.appendChild(sec('Also on this day', [ui.xbox], 'in the booklets unless unticked'));
@@ -168,6 +179,11 @@
   function refresh(keepX) {
     var d = P.dWanted || st.date || P.d;   // the day chosen (a Mass picked that is not said on it is printed for its own day)
     P.d = d; ui.date.value = iso(d);
+    // Holy Week's rite: 1959 only where the Holy Week page has it chosen (or the address asks for it)
+    var hwOn = !!(st.key && HWKEY.test(st.key)) && (hwStored() === '1959' || P.hw === '1959');
+    st.hwr = hwOn ? (P.hw || hwStored() || '1939') : '1939';
+    ui.hwSec.hidden = !hwOn; ui.hwBox.innerHTML = '';
+    if (hwOn) ui.hwBox.appendChild(seg(HWRITES, st.hwr, function (v) { P.hw = v; P.x = null; refresh(); }, 'Holy Week rite'));
     // the Masses of the day
     var c = massChoices(d);
     ui.sel.innerHTML = '';

@@ -22,7 +22,19 @@
     build.py adds Paschaltide allelúja to a verified 'al'/'v1.vr'; with_proper ignores versicle-only keys for the lesson rule
     (XL). 06-08/09 'beátæ N.' goes with Bl. Diana's own prayer (v1 p. 1204). 09-05 'Ord. N.' = Ordinis Nostri as printed in
     the Calendarium p. xxix (v1 pdf 33): tools/check/office.py exempts 'Ord. N.'.
-  * To do after the push is confirmed: rebuild, office.py, office_page.py, check 07-21 Vespers / 04-26 / 06-09 / 07-22 / 08-05.
+  * Task 1 pushed live as v311 (61f4e14). REBUILT 13:40 with tasks 2-4 + fix/h01.json (55 prayers 02-25 → 05-26):
+    office.py 1909 = 0 errors (N 0, stray 0, markup 0, duplesson 0, hours4 0); prep_prayer 334 → 264. Sent to main; WAIT for
+    that push before rebuilding again. Do not edit h01.json until then (new readings go to /home/claude/b09work/pending.json).
+- TASK 5 (B, saints' prayers first) in progress: fix/h01.json, calendar order; tools in /home/claude/b09work (orat.py MM-DD STEM
+  1 MINPDF = locate by the re-OCR + crop; add.py = append an entry; both copied to tools/b09/eyetools/; FIXOUT=path redirects add.py).
+  8 more prayers read and saved in tools/b09/pending/h01_next.json (Caracciolo, Norbert, Bl. John Dominici, Bl. Stephen Bandelli,
+  Anthony of Padua, Basilides et Soc. [v1,laud], Angela Merici, Medard [v1,laud]): merge into fix/h01.json AFTER main confirms the
+  push of the 13:40 build, then continue from 06-09 Primus & Felician / 06-14 Basil. Done through 05-26 except: 05-08 Apparition of St Michael
+  (p. 452: 'Omnia quæ hic notata non sunt fiant sicut in præcipuo festo S. Michaelis, die xxix. Sept.' → use 09-29's prayer
+  when read), 05-24 Auxilium Christianorum (v2 pdf 569-573, prayer not yet found). Located, not yet saved: 06-05 Caracciolo
+  (v2 pdf 597), 06-06 Norbert (v2 pdf 599).
+- Found for the Commons/ranking step: 04-30 Vespers (I Vespers of SS. Philip & James) shows the Magnificat 'Fíliæ Jerúsalem…
+  Mártyrem cum coróna' (TP Common); p. 432 (v2 pdf 514) prescribes 'Beáti éritis' de Communi Apostolorum p. 26*.
 - Rubric noted for the ranking engine: p. 78* — several Confessor memoriae at II Vespers take 'Confessor Dómini', 'Iste Sanctus',
   'Ecce vere Israelita' and the versicles in order I-III (not implemented).
 
