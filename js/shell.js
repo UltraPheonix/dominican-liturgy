@@ -284,5 +284,20 @@
     if (r0 === 'friar' && chkFr && !chkFr.checked) chkFr.click();
     sync();
   }
+  // the first visit: ask "I am" before anything else (Joseph, 3 Dec 2026, 10:50), in the page, under the title
+  if (!getRole() && !load('roleAsked') && !/[#&]ordo=/.test(location.hash)) {
+    var ask = el('section', {class: 'role-ask hide-print', 'aria-label': 'Who are you at this Mass?'}, [el('h2', {text: 'Who are you at this Mass?'}),
+      el('p', {class: 'sh-hint', text: 'The page shows your part. You can change this any time in Settings.'})]);
+    var grid = el('div', {class: 'sh-roles'});
+    ROLES.forEach(function (r) { grid.appendChild(el('button', {type: 'button', 'data-v': r[0]}, [el('b', {text: r[1]}), el('small', {text: r[2]})])); });
+    var skip = el('button', {type: 'button', class: 'role-skip', text: 'Not now'});
+    ask.appendChild(grid); ask.appendChild(skip);
+    mass.parentNode.insertBefore(ask, mass);
+    grid.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      var r = b.getAttribute('data-v'); store('role', r); store('roleAsked', '1'); ask.remove(); apply(r, true);
+    });
+    skip.addEventListener('click', function () { store('roleAsked', '1'); ask.remove(); });
+  }
   chips(); sync();
 })();

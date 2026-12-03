@@ -297,3 +297,16 @@ body.shell .sheet #segCal button { background: var(--paper); color: var(--ink); 
 body.shell .sheet #segCal button small, body.shell .sheet #segCal button span { color: inherit; opacity: .8; }
 body.shell .sheet #segCal button[aria-checked="true"] { background: var(--rubric); border-color: var(--rubric); color: #fff; }
 body.shell .sheet .tm-body label:has(#chkEdit) { display: flex; gap: 10px; align-items: center; border-top: 1px solid var(--line); padding: 12px 0 0; }
+/* the first visit: "Who are you at this Mass?" */
+.role-ask { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 14px 0 18px; background: var(--paper); }
+.role-ask h2 { font-family: var(--caps); font-weight: 500; letter-spacing: .08em; font-size: 18px; color: var(--rubric); margin: 0 0 4px; }
+.role-ask .sh-hint { color: var(--muted); font-size: 14px; margin: 0 0 12px; }
+.role-ask .sh-roles { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.role-ask .sh-roles button { border: 1px solid var(--line); border-radius: 10px; background: var(--paper); color: var(--ink); text-align: left; padding: 11px 12px; display: flex; flex-direction: column; gap: 3px; min-height: 64px; cursor: pointer; }
+.role-ask .sh-roles button b { font-family: var(--caps); letter-spacing: .08em; font-weight: 500; font-size: 15px; }
+.role-ask .sh-roles button small { color: var(--muted); font-size: 13px; line-height: 1.25; }
+.role-ask .sh-roles button:hover { border-color: var(--rubric); }
+.role-ask .role-skip { margin-top: 10px; background: none; border: 0; color: var(--muted); text-decoration: underline; padding: 4px 0; cursor: pointer; font-size: 14px; }
+@media (min-width: 1000px) { .role-ask .sh-roles { grid-template-columns: repeat(4, 1fr); } }
+.role-ask .sh-roles button { font-family: var(--serif); letter-spacing: 0; }
+.role-ask .sh-roles button small { font-family: var(--serif); letter-spacing: 0; font-variant: normal; text-transform: none; font-size: 14px; }
