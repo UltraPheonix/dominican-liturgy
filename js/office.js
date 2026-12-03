@@ -15,6 +15,30 @@
   var cache = {}, common = null, shards = {}, range = null;
   var state = {date: null, hour: null, lang: 'both', priest: false, chant: false, rite: '1954'};
   var chantMap = null;
+  // the Office ranking engine for the 1954 Breviary (js/orank.js on js/mrank.js and data/kalendar39.js): pre-1955 ranks,
+  // concurrence, preces, Te lucis. Used for the 1954 Office only; the 1909 Office is generated complete.
+  var ORK = null, orkCache = {};
+  function ork(d) {
+    d = d || state.date;
+    if (state.rite !== '1954' || !d || !window.OPOfficeRank || !window.OPMissalRank || !window.KAL39) return null;
+    try {
+      if (!ORK) ORK = OPOfficeRank(window.KAL39, window.OPMissalRank);
+      var k = iso(d);
+      return orkCache[k] || (orkCache[k] = ORK.day(d));
+    } catch (e) { return null; }
+  }
+  // does the day's text (1962-based data) keep the same Office as the 1954 calendar? (significant words of the two titles)
+  function sameOffice(day, r) {
+    var t = (day.t && day.t[0]) || '', words = function (x) {
+      return (x || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/æ/g, 'ae').replace(/j/g, 'i').replace(/~.*$/, '')
+        .split(/[^a-z]+/).filter(function (w) { return w.length > 3 && !/^(sancti|sanctae|beati|beatae|conf|confessoris|virg|virginis|mart|martyris|episcopi|papae|ordinis|praedicatorum|classis|duplex|octava|octavam|infra|festum|commemoratio)$/.test(w); })
+        .map(function (w) { return w.slice(0, 5); });
+    };
+    if (!r.title) return /^(Feria|Dominica|Sabbato|Hebdomada|Die |Diei |In )/.test(t);
+    if (r.cls === 'BVM') return /Sanct(æ|ae) Mari(æ|ae) Sabbato/.test(t);
+    var a = words(t), b = words(r.title);
+    return a.some(function (w) { return b.indexOf(w) >= 0; });
+  }
 
   try {
     state.lang = 'both';
@@ -94,7 +118,8 @@
     var d = state.date; if (!d) return null;
     var E = easterOf(d.getFullYear()), f = Math.round((new Date(d.getFullYear(), d.getMonth(), d.getDate()) - E) / 864e5);
     if (f < -43 || f > -4) return null;
-    var title = makeToneCtx(day, 'Completorium').title, feast = !/^(Feria|Dominica|Sabbato|Hebdomada)/.test(title);
+    var title = makeToneCtx(day, 'Completorium').title, feast = !/^(Feria|Dominica|Sabbato|Hebdomada)/.test(title), rk = ork();
+    if (rk) feast = !/^(FER|FERM|FERP|VIG|SUN|SUN1|SUN2|INOCT)$/.test(rk.cls);   // the pre-1955 Office (js/orank.js)
     if (f <= -16) return (d.getDay() === 6 || d.getDay() === 0 || feast) ? 'pace' : 'manus';
     return feast ? 'manus' : 'manusPass';
   }
@@ -235,12 +260,12 @@
     });
     if (p) rows = p.all ? p.all : rows.map(function (row, i) { return p.i[i] || row; });
     // Preces at Prime (Antiphonarium O.P. 1933 p. 147): on the same days as at Compline, before the prayer
-    if (hour === 'Prima' && complinePreces(day)) {
+    if (hour === 'Prima' && precesAt(day, 'Prima')) {
       var atP = -1;
       rows.forEach(function (r, i) { if (atP < 0 && /^<h>Oratio/.test(blockText(r[0], day))) atP = i; });
       if (atP > 0) rows = rows.slice(0, atP).concat([['@precesP-la', '@precesP-en']], rows.slice(atP));
     }
-    if (hour === 'Completorium' && complinePreces(day)) {
+    if (hour === 'Completorium' && precesAt(day, 'Completorium')) {
       var at = -1;
       rows.forEach(function (r, i) { if (at < 0 && /^<h>Oratio/.test(blockText(r[0], day))) at = i; });
       if (at > 0) rows = rows.slice(0, at).concat([['@preces-la', '@preces-en']], rows.slice(at));
@@ -249,6 +274,13 @@
   }
   // Preces at Compline (Completorium O.P. 1949 pp. 19-20): on ferias and simple days, not on Sundays, feasts or within the
   // octaves of Christmas, Easter and Pentecost. Until the pre-1955 calendar is in, "simple" = a feria or a day of the IV class.
+  // the 1954 Office: Brev. S.O.P. 1924, Rubr. gen. § XLII (pp. [47]-[48]), by js/orank.js (Prime of the day; Compline of the Office
+  // of Vespers); the rule below stays as the fallback
+  function precesAt(day, hour) {
+    var rk = ork();
+    if (rk) return hour === 'Prima' ? rk.preces.prima : rk.preces.completorium;
+    return complinePreces(day);
+  }
   function complinePreces(day) {
     var t = titleOf(day, 'Completorium'), d = state.date; if (!d) return false;
     var md = (d.getMonth() + 1) * 100 + d.getDate(), f = Math.round((d - easterOf(d.getFullYear())) / 864e5);
@@ -434,6 +466,10 @@
     // feasts of Our Lady (pp. 74-80): I and II class and an octave day, one tune; Totum Duplex, within an octave
     // and her Saturday office, the other; both with the stanza 'Maria, Mater gratiae'
     if (BVM.test(t)) return /(^|[^I])I{1,2}\. classis/.test(t) ? 'bvma' : 'bvmb';
+    // the 1954 Office: the tune by the pre-1955 rank of the Office whose Vespers precede Compline (C49 pp. 13-18; js/orank.js)
+    var rk = ork(date);
+    if (rk && rk.completorium.teLucis) return rk.completorium.teLucis;
+    if (rk && /^(SUN|SUN1|SUN2|FER|FERM)$/.test(rk.cls)) tempore = true, old = null;
     if (tempore && !old) return advent ? (wd === 6 || wd === 0 ? 'adv' : 'fer') : perAnnum ? (wd === 6 ? 'sab' : wd === 0 ? 'dom' : 'fer') : null;
     if (/(^|[^I])I\. classis/.test(t)) return 'i';
     {
@@ -631,9 +667,18 @@
         var full = titleOf(day, hour), t = full.split(' ~ ');
         $('#dayTitle').textContent = t[0];
         $('#dayRank').textContent = t[1] || '';
+        // the 1954 Office: the pre-1955 rank (js/orank.js); where the day's text still keeps another Office (the data were built on
+        // the 1962 calendar), say so above the Hour
+        var rk = ork(), note = '';
+        if (rk) {
+          var vesp = (hour === 'Vespera' || hour === 'Completorium') && rk.vesperae.of === 'next', rk2 = vesp ? ork(addDays(d, 1)) : rk;
+          if (rk2 && sameOffice(vesp ? {t: day.tv && day.tv.length ? day.tv : day.t} : day, rk2)) $('#dayRank').textContent = rk2.rank + (vesp ? ' · I Vespers' : '');
+          else if (rk2) note = '<p class="o-note o-1954">In the Breviary of 1954 ' + (vesp ? 'these Vespers are the first Vespers of ' : 'the Office of this day is ') +
+            esc((rk2.title || 'the day of the Time') + ' (' + rk2.rank + ')') + '. The text below still follows the 1962 calendar of the source; this day is being rebuilt to the pre-1955 Breviary.</p>';
+        }
         $('#dayMeta').textContent = shortDate(d);
         var rows = rowsOf(day, hour);
-        main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' +
+        main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + note +
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
           (state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909); English from Divinum Officium where the texts agree.</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. English is Divinum Officium’s; where a Dominican text has no English yet, the Latin stands alone.</p>');
         document.title = h[2] + ' — ' + t[0];

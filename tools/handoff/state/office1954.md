@@ -1,0 +1,110 @@
+# 1954 Office helper — state (started 2026-12-03)
+
+Scope: data/office/ (1954), tools/office/, js/office.js (1909 helper told in tools/handoff/state/office.md before any change
+that touches 1909). NOT: tools/b09, data/office1909, Mass files, js/shell.js, js/pages.js, shell.css, booklet/holyweek. Do NOT push.
+Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.sh` (port 8765).
+
+## What is there now
+- data/office/YYYY/MM-DD.json (2026-11-01 … 2027-12-31): Divinum Officium "Ordo Praedicatorum - 1962" engine output, parsed by
+  tools/office/parse.py + compact.py (rows of [la, en] block ids; 'p' = priest variants, by row index 'i' or whole 'all'),
+  then patched by tools/office/fix_missing.py and compline49.py. The DO engine (/home/claude/src/do) is NOT on disk any more:
+  every fix is a post-processor over data/office (idempotent), not a rebuild.
+- js/office.js applies runtime seasonal transforms (Te lucis doxologies/tunes, Lent responsory, BVM Compline, Christmas/Easter/
+  Triduum Compline, Prime/Compline preces). Ranks come from the 1962 title ("~ III. classis").
+- Rank engine for the Mass: js/mrank.js (Ordo O.P. 1944 + Brev. S.O.P. 1924 Rubricae generales § II, VII, XXI, XXVIII-XXX);
+  its `_office(d)` already computes the Office of the day (pre-1955 precedence, transfers, resumed Sundays, BVM Saturday).
+
+## What is wrong (tools/check/office.py --rite 1954, 2026-12-03)
+1. 164 "missing" = empty rows ['', ''] (DO's omitted Domine labia / Deus in adjutorium on All Souls, Triduum, Easter week).
+2. 98 "N." : (a) the Lauds opening versicle "Ora pro nobis, beáte N." on 23 saints' days; (b) Common prayers with N. used for
+   saints who have their own Collect in the Missale O.P. 1939 (wrong prayers: e.g. St Catherine of Siena, Agnes of Montepulciano,
+   Imelda, Catherine de' Ricci get "Virgo et Martyr"; St Dominic's Translation and Vincent Ferrer get "Confessor atque Pontifex");
+   (c) Common lessons with N. (05-24, 09-20); (d) the Pope's name (04-25 Litany prayers) and the Anniversary prayers (07-06).
+3. 419 "stray": psalm headings with half-verse letters "Psalmus 44(2a-10b)"; DO macros "$Tu autem" (11-06), "1 Reg7:1-2"
+   (06-05), unresolved refs: "Tempora/Quadp3-3:1-4 is missing!" (Ash Wednesday Gospel), "Sancti/01-21:Ant Vespera 3 is
+   missing!" (St Agnes), "Alleluia Simplex is missing!" (Transfiguration), "Sancti/01-06:Ant Laudes." (I Vespers Epiphany, garbled
+   psalms), typo "promissióibus".
+4. The whole calendar is 1962 (classes I-IV, 1962 feasts/commemorations); TODO 12 replaces it with the pre-1955 ranks.
+
+## Order of work
+1. tools/office/fix54.py (post-processor, idempotent): drop empty rows (reindex 'p'); strip verse letters in psalm headings;
+   names for N. in versicles/lessons; the M39 Collect (data/orations.js, page cited) in place of a Common prayer with N.;
+   DO leftovers. Rerun the check. Report to main.
+2. TODO 12 rubric engine: js/orank.js (Office) built on mrank.js `_office` (one calendar), adding the Breviary-only rules
+   (Te lucis, Compline psalms, preces, Rosary Sunday, commemorations at Lauds/Vespers, Vespers concurrence) with each rule's
+   Brev. 1924 § and page. Needs the Breviarium S.O.P. 1924 text (Drive "346_Breviarium…zip") for page numbers.
+3. TODO 13-17 in order.
+
+## Done
+- STEP 1 (2026-12-03): tools/office/fix54.py (idempotent post-processor; run after compact/fix_missing/compline49). Check
+  1954 now: empty 0, missing 0, stray 0, N 1 (04-25 'Pontífici nostro N.': left for js/names.js at runtime, see Questions).
+  * 164 empty rows dropped (p.i re-indexed; verified: the Hours' row sequences, both with and without priest, are unchanged).
+  * psalm headings without half-verse letters (16 common blocks + day copies).
+  * Lauds versicle 'Ora pro nobis, beáte N.' -> the vocative on 25 dates (1909 Breviary forms 'beate Pater Dominice',
+    'beate Petre', 'beata Agnes'; others from the M39 Collect's spelling).
+  * 58 wrong Common prayers -> the M39 Collect of the saint (S0115 p.353, S0118 suppl. p.1, S0213 p.382, S0215 p.390,
+    S0217b p.385, S0307 p.390, S0320b p.399, S0405 p.408, S0420 p.414, S0429 p.421, S0430 p.423, S0505 p.432, S0510 p.439,
+    S0513b p.442, S0524 pp.64*-66*, S0529b p.454, S1201b p.324, S1220 p.338; S0710 from orations.js = DO, no M39 page),
+    commemorations from data/memoriae.js (Vedast & Amand, Albinus), English = St Dominic Missal 1959 as on the Mass page.
+  * 07-06 Anniversary: one prayer (M39 pp.116*-118*, pro pluribus) instead of DO's whole list; Latin heading fixed.
+  * Ash Wednesday Matins lesson 1: Gospel opening Matt 6:16-21 (M39) for the lost DO reference; St Agnes / Transfiguration
+    unresolved references removed; '$Tu autem', '1 Reg7', 'promissióibus' fixed; Common lessons 05-24, 09-20 named.
+  * tools/office/test_page.py (browser test, 14 days x 8 Hours x 2 sizes, chant on/off): 0 failures.
+
+- STEP 2a (TODO 12, engine) 2026-12-03:
+  * Source on disk again: Breviarium S.O.P. 1924 (Theissling) from Drive (public link works with curl:
+    https://drive.usercontent.google.com/download?id=1j9UO6JWPRg1WcZAhymvwDjDp3tUwqGPT&export=download&confirm=t)
+    -> /home/claude/dl/brev346/x/breviarium_theissling_1924_popr.djvu (1097 djvu pages = 2 printed pages each);
+    per-page text /tmp/b24p/NNNN.txt (`djvutxt --page=N`). Rubricae generales (djvu 18-39 = pp. [14]-[57]) saved in the repo:
+    tools/office/b24/rubricae_generales.txt (OCR, unchecked; printed page = 2*(djvu-20)+18, +1 after the inner page marker).
+    Completorium 1949 (C49) scan: /home/claude/dl/c49/c49.pdf (pdf page 13 = pp. 10-11; no text layer).
+  * js/orank.js (new): OPOfficeRank(KAL39, OPMissalRank).day(date) on top of mrank.js `day().office`/`_office` (one calendar;
+    DIFF block in the file says where the Office departs from the Missal engine). Gives: title, pre-1955 rank and class,
+    lessons, Lauds commemorations in § XXXIII order with § XXXII limits, Vespers (of the day / of the following, integral or
+    a capitulo, commemorations; § XXXI incl. tie-breakers of § XXVIII.1, Christmas octave § XXXI.11, Triduum, All Souls,
+    Sundays in privileged octaves without I Vespers), preces at every Hour (§ XLII), Compline psalms Dom./fer./proper
+    (§ XII.3, 6 + Ordo 1944 for octaves; Compline follows the Office of Vespers; Saturday after Sunday I Vespers = Sabb.),
+    Te lucis tune by rank (C49 pp. 13-18), Te Deum (§ XV-XXVI; Sundays: Psalterium p. 9), Athanasian Creed (§ XXXIX.1).
+    Each rule cites § and page in a comment.
+  * Test against the Ordo O.P. 1944: tools/office/compare_ordo44.py (+ tools/office/orank_dump.js): Vespers 302/314,
+    Compline psalms 115/119, preces at Prime 43/45. The remaining differences are Polish feasts of that Ordo (Hyacinth,
+    Stanislaus, Bronislava, Chocim thanksgiving, Our Lady of Czestochowa ...), the 1943 Margaret supplement the Ordo lacks,
+    and 4 Saturday Compline lines (Question 2).
+  * js/office.js (1954 only, 1909 paths untouched): engine instance `ork()`; header shows the pre-1955 rank; when the day's
+    text keeps another Office than 1954, a note above the Hour says which Office 1954 has (class o-note o-1954); preces at
+    Prime/Compline, the Te lucis tune and the Lent responsory's feast/feria test now from the engine. office.html: script tags
+    data/kalendar39.js, js/mrank.js, js/orank.js before js/office.js (ids unchanged). sw.js SHELL needs 'js/orank.js' (main).
+  * tools/office/diff54.py -> tools/office/diff54.json: 162 days of the data keep another Office than 1954 (55 Dominican
+    Semiduplex blesseds dropped in 1962, 38 days of suppressed octaves, BVM Saturdays, moved feasts: Rosary on the 1st Sunday
+    of October, St Thomas 8 Mar. 2027, Margaret 19 Jan., Annunciation 6 Apr. 2027, St Vincent, Cathedra Romana 18 Jan. ...).
+
+## Doing
+- Step 2b: rebuilding those 162 days. Plan: tools/office/build54.py assembles a day from (1) the data's own blocks where the
+  1954 Office exists on another date of the data (moved feasts), (2) DO's CommuneOP/SanctiOP sources
+  (/home/claude/divinumofficium/divinum-officium/web/www/horas/Latin) for Commons, (3) the 1924 Breviary text (Proprium
+  Sanctorum, read on the page) + M39 Collects for the blesseds absent from DO; commemorations at Lauds/Vespers from orank.js
+  (antiphon/versicle/prayer of each commemorated Office); Compline psalms by orank.completorium.psalms. First case: the Rosary
+  on 3 Oct. 2027.
+
+## Next
+- Step 2b as above; then the ferial preces at Lauds, Vespers and the little Hours (§ XLII.1: "cum de Feria agitur", every
+  feria outside Paschaltide): text from the 1924 Psalter (on the scan).
+- TODO 13-17.
+
+## Questions for Joseph
+1. I Vespers of the Epiphany (5 Jan.): the data has psalms 112, 116, 145, 146, 147 with one antiphon and an unresolved
+   'Sancti/01-06:Ant Laudes.'; fix_missing.py cites AM 1933 pp. 367-370 for psalms 109-112, 116 under the five Lauds
+   antiphons. I need those AM 1933 pages (Drive) to rebuild it; left as is meanwhile.
+
+2. Saturday Compline: the Ordo 1944 prints "Compl. Dom." on some Saturdays (22 Jan. St Vincent, 13 May B. Imelda,
+   22 Jul. St Mary Magdalen, 18 Nov.) and "Compl. Sabb." on others (19 Feb., 20 May, 19 Aug., 25 Nov. St Catherine, 9 Dec.).
+   The engine gives Saturday's psalms after the I Vespers of a Sunday. Which is right, or what decides it?
+3. Compline within octaves: the Ordo 1944 has the psalms of the feria within the octaves of the Ascension, the Sacred Heart,
+   SS. Peter and Paul, and Sunday's within Christmas, the Epiphany and Our Lady's octaves; § XII.3 speaks of "integrae
+   Octavae Domini". The engine follows the Ordo (the Ascension and the Sacred Heart: feria). Confirm?
+
+## For main (not Joseph)
+- sw.js SHELL: add 'js/orank.js' (office.html now loads data/kalendar39.js, js/mrank.js, js/orank.js).
+- js/names.js fills the Pope's name for 'Pontífice nostro N.' (ablative) but not the dative 'Pontífici nostro N.' (prayer
+  Omnipotens sempiterne Deus, miserere famulo tuo Pontifici nostro N., Litany of 25 Apr.) nor 'thy servant N., our Sovereign
+  Pontiff'. names.js is outside my files: one more replace using POPE.dat would do it.

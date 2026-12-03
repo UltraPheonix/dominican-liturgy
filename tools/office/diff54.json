@@ -1,0 +1,974 @@
+{
+"2026-11-03": {
+"data": "Feria Tertia infra Hebdomadam XXIII post Octavam Pentecostes I. Novembris ~ IV. classis",
+"1954": "B. Simonis Ballacchii Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2026-11-07": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Petri de Ruffia Mart. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2026-11-13": {
+"data": "Feria VI infra Hebdomadam V post Epiphaniam III. Novembris ~ IV. classis",
+"1954": "Patrocinium S. Thomæ Aq. in Scholas catholicas",
+"rank": "Totum Duplex I classis",
+"cls": "TD1"
+},
+"2026-11-14": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Joannis Liccii Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2026-11-15": {
+"data": "Dominica VI Post Epiphaniam IV. Novembris ~ II. classis",
+"1954": "S. Alberti Magni Ep., Conf. et Eccl. Doct. O. P.",
+"rank": "Totum Duplex I classis",
+"cls": "TD1"
+},
+"2026-11-16": {
+"data": "Feria II infra Hebdomadam VI post Epiphaniam IV. Novembris ~ IV. classis",
+"1954": "B. Luciæ a Narnia Virg. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2026-11-26": {
+"data": "Feria Quinta infra Hebdomadam XXIV post Octavam Pentecostes V. Novembris ~ IV. classis",
+"1954": "B. Jacobi de Benefactis Ep. et Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2026-11-28": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "Vigilia S. Andreæ",
+"rank": "Vigilia",
+"cls": "VIG"
+},
+"2026-12-01": {
+"data": "Feria III infra Hebdomadam I Adventus ~ III. classis",
+"1954": "B. Joannis a Vercellis Conf. O. P.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2026-12-05": {
+"data": "Sabbato infra Hebdomadam I Adventus ~ III. classis",
+"1954": "Officium B. Mariae V. in Sabbato",
+"rank": "Officium B. Mariæ V. in Sabbato",
+"cls": "BVM"
+},
+"2026-12-09": {
+"data": "Feria IV infra Hebdomadam II Adventus ~ III. classis",
+"1954": "Conceptio Immaculata B. Mariæ V.",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2026-12-10": {
+"data": "Feria V infra Hebdomadam II Adventus ~ III. classis",
+"1954": "Conceptio Immaculata B. Mariæ V.",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2026-12-12": {
+"data": "Sabbato infra Hebdomadam II Adventus ~ III. classis",
+"1954": "Conceptio Immaculata B. Mariæ V.",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2026-12-14": {
+"data": "Feria II infra Hebdomadam III Adventus ~ III. classis",
+"1954": "Conceptio Immaculata B. Mariæ V.",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2026-12-15": {
+"data": "Feria III infra Hebdomadam III Adventus ~ III. classis",
+"1954": "Octava Concept. Immaculatæ B. M. V.",
+"rank": "Dies Octava (solemnis)",
+"cls": "OCTD"
+},
+"2026-12-16": {
+"data": "Feria IV Quattuor Temporum Adventus ~ II. classis",
+"1954": "B. Sebastiani Maggi Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2026-12-22": {
+"data": "Feria III infra Hebdomadam IV Adventus ~ II. classis",
+"1954": "Patrocinium B. Mariæ V.",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2026-12-23": {
+"data": "Feria IV infra Hebdomadam IV Adventus ~ II. classis",
+"1954": "B. Margaritæ de Sabaudia Vid. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2026-12-27": {
+"data": "Dominica Infra Octavam Nativitatis ~ II. classis",
+"1954": "S. Joannis Ap. et Evang.",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2026-12-29": {
+"data": "Diei V infra Octavam Nativitatis ~ II. classis",
+"1954": "S. Thomæ Ep. et Mart.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2026-12-31": {
+"data": "Diei VII infra Octavam Nativitatis ~ II. classis",
+"1954": "S. Silvestri I Papæ et Conf.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-01-02": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Stephanæ de Quinzanis Virg. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-01-04": {
+"data": "Die Quarta Januarii ~ IV. classis",
+"1954": "Octava SS. Innocentium MM.",
+"rank": "Dies Octava (trium)",
+"cls": "OCTD"
+},
+"2027-01-07": {
+"data": "Die Septima Januarii ~ IV. classis",
+"1954": "Epiphania Domini",
+"rank": "Infra Octavam (simplex)",
+"cls": "INOCT"
+},
+"2027-01-08": {
+"data": "Die Octava Januarii ~ IV. classis",
+"1954": "Epiphania Domini",
+"rank": "Infra Octavam (simplex)",
+"cls": "INOCT"
+},
+"2027-01-09": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "Epiphania Domini",
+"rank": "Infra Octavam (simplex)",
+"cls": "INOCT"
+},
+"2027-01-11": {
+"data": "Die Undecima Januarii ~ IV. classis",
+"1954": "Epiphania Domini",
+"rank": "Infra Octavam (simplex)",
+"cls": "INOCT"
+},
+"2027-01-12": {
+"data": "Die Duodecima Januarii ~ IV. classis",
+"1954": "Epiphania Domini",
+"rank": "Infra Octavam (simplex)",
+"cls": "INOCT"
+},
+"2027-01-16": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Gundisalvi Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-01-18": {
+"data": "S. Margaritae ab Hungaria Virginis OP ~ III. classis",
+"1954": "Cathedra Romana S. Petri",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2027-01-19": {
+"data": "Feria III infra Hebdomadam II post Epiphaniam ~ IV. classis",
+"1954": "S. Margaritæ ab Hungaria Virg. O. P.",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-02-03": {
+"data": "Feria IV infra Hebdomadam Sexagesimæ ~ IV. classis",
+"1954": "S. Blasii Ep. et Mart.",
+"rank": "Tres Lectiones",
+"cls": "3L"
+},
+"2027-02-04": {
+"data": "S. Andreæ Corsini Episcopi et Confessoris ~ III. classis",
+"1954": "Translatio S. Catharinae Senensis Virg. O. P.",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2027-02-06": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "Officium B. Mariae V. in Sabbato",
+"rank": "Officium B. Mariæ V. in Sabbato",
+"cls": "BVM"
+},
+"2027-02-11": {
+"data": "Feria V post Cineres ~ III. classis",
+"1954": "Apparitio B. Mariæ V. Immaculatæ",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2027-02-12": {
+"data": "Feria VI post Cineres ~ III. classis",
+"1954": "SS. Septem Fundatorum Ordinis Servorum B. M. V.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-02-13": {
+"data": "Sabbato post Cineres ~ III. classis",
+"1954": "S. Catharinæ de Ricciis Virg. O. P.",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-02-15": {
+"data": "Feria Secunda infra Hebdomadam I in Quadragesima ~ III. classis",
+"1954": "B. Jordani Saxonis Conf. O. P.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-02-16": {
+"data": "Feria Tertia infra Hebdomadam I in Quadragesima ~ III. classis",
+"1954": "B. Bernardi Scammacca Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-02-17": {
+"data": "Feria Quarta Quattuor Temporum Quadragesimæ ~ II. classis",
+"1954": "B. Reginaldi Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-02-19": {
+"data": "Feria Sexta Quattuor Temporum Quadragesimæ ~ II. classis",
+"1954": "B. Alvari Cordubensis Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-02-23": {
+"data": "Feria Tertia infra Hebdomadam II in Quadragesima ~ III. classis",
+"1954": "S. Petri Damiani Ep., Conf. et Eccl. Doct.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-02-25": {
+"data": "Feria Quinta infra Hebdomadam II in Quadragesima ~ III. classis",
+"1954": "B. Constantii a Fabriano Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-03-01": {
+"data": "Feria Secunda infra Hebdomadam III in Quadragesima ~ III. classis",
+"1954": "B. Christophori a Mediolano Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-03-02": {
+"data": "Feria Tertia infra Hebdomadam III in Quadragesima ~ III. classis",
+"1954": "B. Henrici Susonis Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-03-04": {
+"data": "Feria Quinta infra Hebdomadam III in Quadragesima ~ III. classis",
+"1954": "S. Casimiri Conf.",
+"rank": "Simplex",
+"cls": "S"
+},
+"2027-03-06": {
+"data": "Sabbato infra Hebdomadam III in Quadragesima ~ III. classis",
+"1954": "B. Jordani a Pisis Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-03-08": {
+"data": "Feria Secunda infra Hebdomadam IV in Quadragesima ~ III. classis",
+"1954": "S. Thomæ Aquinatis Conf. et Eccl. Doct. O. P.",
+"rank": "Totum Duplex I classis",
+"cls": "TD1"
+},
+"2027-03-09": {
+"data": "Feria Tertia infra Hebdomadam IV in Quadragesima ~ III. classis",
+"1954": "S. Franciscæ Romanæ Vid.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-03-10": {
+"data": "Feria Quarta infra Hebdomadam IV in Quadragesima ~ III. classis",
+"1954": "B. Petri de Jeremia Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-03-12": {
+"data": "Feria Sexta infra Hebdomadam IV in Quadragesima ~ III. classis",
+"1954": "S. Gregorii Magni Papæ, Conf. et Eccl. Doct.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-03-17": {
+"data": "Feria Quarta infra Hebdomadam Passionis ~ III. classis",
+"1954": "S. Patricii Ep. et Conf.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-03-18": {
+"data": "Feria Quinta infra Hebdomadam Passionis ~ III. classis",
+"1954": "S. Cyrilli Ep. Hierosolymitani Conf. et Eccl. Doct.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-03-20": {
+"data": "Sabbato infra Hebdomadam Passionis ~ III. classis",
+"1954": "B. Ambrosii Sansedonii Conf. O. P.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-04-05": {
+"data": "In Annuntiatione Beatæ Mariæ Virginis ~ I. classis",
+"1954": "S. Vincentii Ferrerii Conf. O. P.",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-04-06": {
+"data": "Feria Tertia infra Hebdomadam I post Octavam Paschæ ~ IV. classis",
+"1954": "Annuntiatio B. Mariæ V.",
+"rank": "Totum Duplex I classis",
+"cls": "TD1"
+},
+"2027-04-09": {
+"data": "Feria Sexta infra Hebdomadam I post Octavam Paschæ ~ IV. classis",
+"1954": "B. Antonii Pavonii Mart. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-04-10": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Antonii Neyrot Mart. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-04-13": {
+"data": "Feria Tertia infra Hebdomadam II post Octavam Paschæ ~ IV. classis",
+"1954": "B. Margaritæ de Castello V. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-04-14": {
+"data": "Feria Quarta infra Hebdomadam II post Octavam Paschæ ~ IV. classis",
+"1954": "Solemnitas S. Joseph Sponsi B. Mariae V.",
+"rank": "Totum Duplex I classis",
+"cls": "TD1"
+},
+"2027-04-15": {
+"data": "Feria Quinta infra Hebdomadam II post Octavam Paschæ ~ IV. classis",
+"1954": "Solemnitas S. Joseph",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-04-16": {
+"data": "Feria Sexta infra Hebdomadam II post Octavam Paschæ ~ IV. classis",
+"1954": "Solemnitas S. Joseph",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-04-17": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Claræ Gambacurtæ Vid. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-04-19": {
+"data": "Feria Secunda infra Hebdomadam III post Octavam Paschæ ~ IV. classis",
+"1954": "Solemnitas S. Joseph",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-04-21": {
+"data": "S. Anselmi Episcopi Confessoris et Ecclesiæ Doctoris ~ III. classis",
+"1954": "Dies octava: Solemnitas S. Joseph",
+"rank": "Dies Octava (solemnis)",
+"cls": "OCTD"
+},
+"2027-04-22": {
+"data": "Feria Quinta infra Hebdomadam III post Octavam Paschæ ~ IV. classis",
+"1954": "B. Bartholomæi Mart. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-04-23": {
+"data": "Feria Sexta infra Hebdomadam III post Octavam Paschæ ~ IV. classis",
+"1954": "S. Georgii Mart.",
+"rank": "Simplex",
+"cls": "S"
+},
+"2027-04-25": {
+"data": "Dominica IV Post Pascha ~ II. classis",
+"1954": "S. Marci Evangelistæ",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-04-26": {
+"data": "Feria Secunda infra Hebdomadam IV post Octavam Paschæ ~ IV. classis",
+"1954": "BB. Dominici et Gregorii CC. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-04-27": {
+"data": "Feria Tertia infra Hebdomadam IV post Octavam Paschæ ~ IV. classis",
+"1954": "B. Hosannæ de Catharo V. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-04-28": {
+"data": "S. Pauli a Cruce Confessoris ~ III. classis",
+"1954": "B. Ludovici M. Grignion de Montfort Conf. O. P.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-05-01": {
+"data": "S. Joseph Opificis ~ I. classis",
+"1954": "SS. Philippi et Jacobi Apostolorum",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-05-03": {
+"data": "Feria Secunda in Rogationibus ~ III. classis",
+"1954": "Inventio S. Crucis",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-05-05": {
+"data": "In Vigilia Ascensionis ~ II. classis",
+"1954": "S. Pii V Papæ et Conf. O. P.",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-05-08": {
+"data": "Beatæ Mariæ Virginis Omnium Gratiarum Mediatricis ~ III. classis",
+"1954": "Apparitio S. Michaelis Arch.",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2027-05-11": {
+"data": "Ss. Philippi et Jacobi Apostolorum ~ II. classis",
+"1954": "B. Alberti a Bergomo Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-05-12": {
+"data": "Feria IV post Ascensionem ~ IV. classis",
+"1954": "B. Joannæ de Lusitania Virg. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-05-14": {
+"data": "Feria VI infra Hebdomadam post Ascensionem ~ IV. classis",
+"1954": "B. Ægidii Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-05-25": {
+"data": "Feria Tertia infra Hebdomadam I post Octavam Pentecostes ~ IV. classis",
+"1954": "SS. Trinitas",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-05-28": {
+"data": "Feria VI infra Hebdomadam I post Octavam Pentecostes ~ IV. classis",
+"1954": "SS. Corpus Christi",
+"rank": "Infra Octavam (solemnissima)",
+"cls": "INOCT"
+},
+"2027-05-29": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "SS. Corpus Christi",
+"rank": "Infra Octavam (solemnissima)",
+"cls": "INOCT"
+},
+"2027-05-31": {
+"data": "Beatæ Mariæ Virginis Reginæ ~ II. classis",
+"1954": "SS. Corpus Christi",
+"rank": "Infra Octavam (solemnissima)",
+"cls": "INOCT"
+},
+"2027-06-01": {
+"data": "Feria III infra Hebdomadam II post Octavam Pentecostes ~ IV. classis",
+"1954": "SS. Corpus Christi",
+"rank": "Infra Octavam (solemnissima)",
+"cls": "INOCT"
+},
+"2027-06-02": {
+"data": "Feria IV infra Hebdomadam II post Octavam Pentecostes ~ IV. classis",
+"1954": "SS. Corpus Christi",
+"rank": "Infra Octavam (solemnissima)",
+"cls": "INOCT"
+},
+"2027-06-03": {
+"data": "Ss. Petri Sanz Episcopi et Sociorum Martyrum O.P. ~ III. classis",
+"1954": "Dies octava: SS. Corpus Christi",
+"rank": "Dies Octava (solemnissima)",
+"cls": "OCTD"
+},
+"2027-06-07": {
+"data": "Feria secunda infra Hebdomadam III post Octavam Pentecostes ~ IV. classis",
+"1954": "SS. Cor Jesu",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-06-08": {
+"data": "Feria tertia infra Hebdomadam III post Octavam Pentecostes ~ IV. classis",
+"1954": "SS. Cor Jesu",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-06-09": {
+"data": "Feria quarta infra Hebdomadam III post Octavam Pentecostes ~ IV. classis",
+"1954": "BB. Dianæ, Cæciliæ et Amatæ Virginum O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-06-10": {
+"data": "Feria quinta infra Hebdomadam III post Octavam Pentecostes ~ IV. classis",
+"1954": "B. Joannis Dominici Ep. et Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-06-11": {
+"data": "S. Barnabæ Apostoli ~ III. classis",
+"1954": "Dies octava: SS. Cor Jesu",
+"rank": "Dies Octava (solemnis)",
+"cls": "OCTD"
+},
+"2027-06-12": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Stephani Bandelli Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-06-15": {
+"data": "Feria tertia infra Hebdomadam IV post Octavam Pentecostes ~ IV. classis",
+"1954": "SS. Viti, Modesti et Crescentiæ MM.",
+"rank": "Tres Lectiones",
+"cls": "3L"
+},
+"2027-06-19": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "Officium B. Mariae V. in Sabbato",
+"rank": "Officium B. Mariæ V. in Sabbato",
+"cls": "BVM"
+},
+"2027-06-22": {
+"data": "Feria tertia infra Hebdomadam V post Octavam Pentecostes ~ IV. classis",
+"1954": "B. Innocentii V Papæ et Conf. O. P.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-06-25": {
+"data": "Feria sexta infra Hebdomadam V post Octavam Pentecostes ~ IV. classis",
+"1954": "Nativitas S. Joannis Baptistæ",
+"rank": "Infra Octavam (simplex)",
+"cls": "INOCT"
+},
+"2027-06-28": {
+"data": "In Vigilia Ss. Petri et Pauli Apostolorum ~ II. classis",
+"1954": "S. Irenæi Ep. et Mart.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-07-03": {
+"data": "S. Irenæi Episcopi et Martyris ~ III. classis",
+"1954": "S. Leonis II Papæ et Conf.",
+"rank": "Simplex",
+"cls": "S"
+},
+"2027-07-06": {
+"data": "Feria tertia infra Hebdomadam VII post Octavam Pentecostes ~ IV. classis",
+"1954": "Octava SS. Petri et Pauli Apostolorum",
+"rank": "Dies Octava (solemnis)",
+"cls": "OCTD"
+},
+"2027-07-07": {
+"data": "Feria quarta infra Hebdomadam VII post Octavam Pentecostes ~ IV. classis",
+"1954": "B. Benedicti XI Papæ et Conf. O. P.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-07-13": {
+"data": "Feria tertia infra Hebdomadam VIII post Octavam Pentecostes ~ IV. classis",
+"1954": "B. Jacobi a Voragine Ep. et Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-07-16": {
+"data": "Feria sexta infra Hebdomadam VIII post Octavam Pentecostes ~ IV. classis",
+"1954": "Commemoratio B. Mariæ V. de Monte Carmelo",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2027-07-17": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Ceslai Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-07-21": {
+"data": "Feria quarta infra Hebdomadam IX post Octavam Pentecostes ~ IV. classis",
+"1954": "S. Praxedis Virg.",
+"rank": "Tres Lectiones",
+"cls": "3L"
+},
+"2027-07-23": {
+"data": "Feria sexta infra Hebdomadam IX post Octavam Pentecostes ~ IV. classis",
+"1954": "B. Joannæ Urbevetanæ V. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-07-24": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Augustini de Bugella Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-07-25": {
+"data": "Dominica X Post Pentecosten ~ II. classis",
+"1954": "S. Jacobi Apostoli",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-07-28": {
+"data": "Feria quarta infra Hebdomadam X post Octavam Pentecostes ~ IV. classis",
+"1954": "B. Antonii ab Ecclesia Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-07-30": {
+"data": "Feria sexta infra Hebdomadam X post Octavam Pentecostes ~ IV. classis",
+"1954": "B. Mannis Conf. O. P.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-08-09": {
+"data": "In Vigilia S. Laurentii Mart. ~ III. classis",
+"1954": "B. Joannis de Salerno Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-08-11": {
+"data": "Feria Quarta infra Hebdomadam XII post Octavam Pentecostes II. Augusti ~ IV. classis",
+"1954": "Octava S. P. N. Dominici",
+"rank": "Dies Octava (solemnis)",
+"cls": "OCTD"
+},
+"2027-08-13": {
+"data": "Feria Sexta infra Hebdomadam XII post Octavam Pentecostes II. Augusti ~ IV. classis",
+"1954": "SS. Hippolyti et Soc. MM.",
+"rank": "Tres Lectiones",
+"cls": "3L"
+},
+"2027-08-18": {
+"data": "Feria Quarta infra Hebdomadam XIII post Octavam Pentecostes III. Augusti ~ IV. classis",
+"1954": "B. Aimonis Taparelli Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-08-19": {
+"data": "Feria Quinta infra Hebdomadam XIII post Octavam Pentecostes III. Augusti ~ IV. classis",
+"1954": "B. Æmiliæ Bicchieri Virg. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-08-22": {
+"data": "Dominica XIV Post Pentecosten IV. Augusti ~ II. classis",
+"1954": "Immaculati Cordis B. Mariæ V.",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-08-23": {
+"data": "Feria Secunda infra Hebdomadam XIV post Octavam Pentecostes IV. Augusti ~ IV. classis",
+"1954": "B. Jacobi a Mevania Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-09-01": {
+"data": "Feria Quarta infra Hebdomadam XV post Octavam Pentecostes V. Augusti ~ IV. classis",
+"1954": "S. Ægidii Abbatis",
+"rank": "Tres Lectiones",
+"cls": "3L"
+},
+"2027-09-04": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Catharinæ a Raconixio Virg. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-09-06": {
+"data": "Feria Secunda infra Hebdomadam XVI post Octavam Pentecostes I. Septembris ~ IV. classis",
+"1954": "B. Bertrandi a Garriga Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-09-09": {
+"data": "Feria Quinta infra Hebdomadam XVI post Octavam Pentecostes I. Septembris ~ IV. classis",
+"1954": "S. Gorgonii Mart.",
+"rank": "Tres Lectiones",
+"cls": "3L"
+},
+"2027-09-10": {
+"data": "Beatorum Alfonsi Navarrete O. P. et Sociorum Martyrum ~ III. classis",
+"1954": "S. Nicolai a Tolentino Conf.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-09-11": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "Officium B. Mariae V. in Sabbato",
+"rank": "Officium B. Mariæ V. in Sabbato",
+"cls": "BVM"
+},
+"2027-09-17": {
+"data": "Feria Sexta infra Hebdomadam XVII post Octavam Pentecostes II. Septembris ~ IV. classis",
+"1954": "Impressio sacrorum Stigmatum S. Francisci Conf.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-09-22": {
+"data": "Feria Quarta Quattuor Temporum Septembris ~ II. classis",
+"1954": "SS. Mauritii et Sociorum MM.",
+"rank": "Tres Lectiones",
+"cls": "3L"
+},
+"2027-09-23": {
+"data": "Feria Quinta infra Hebdomadam XVIII post Octavam Pentecostes III. Septembris ~ IV. classis",
+"1954": "B. Marci Mutinensis Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-09-24": {
+"data": "Feria Sexta Quattuor Temporum Septembris ~ II. classis",
+"1954": "B. Mariæ V. de Mercede",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2027-09-25": {
+"data": "Sabbato Quattuor Temporum Septembris ~ II. classis",
+"1954": "Commemoratio S. P. N. Dominici in Suriano",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2027-09-28": {
+"data": "Feria Tertia infra Hebdomadam XIX post Octavam Pentecostes IV. Septembris ~ IV. classis",
+"1954": "B. Laurentii a Ripafracta Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-10-01": {
+"data": "Feria Sexta infra Hebdomadam XIX post Octavam Pentecostes IV. Septembris ~ IV. classis",
+"1954": "S. Remigii Ep. et Conf.",
+"rank": "Tres Lectiones",
+"cls": "3L"
+},
+"2027-10-03": {
+"data": "Dominica XX Post Pentecosten I. Octobris ~ II. classis",
+"1954": "SS. Rosarii B. Mariae V.",
+"rank": "Totum Duplex I classis",
+"cls": "TD1"
+},
+"2027-10-07": {
+"data": "Beatæ Mariæ Virginis a Rosario ~ I. classis",
+"1954": "B. Matthæi Carrerii Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-10-09": {
+"data": "S. Ludovici Bertrandi Confessoris O. P. ~ III. classis",
+"1954": "SS. Dionysii Ep. et Sociorum MM.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-10-10": {
+"data": "Dominica XXI Post Pentecosten II. Octobris ~ II. classis",
+"1954": "S. Ludovici Bertrandi Conf. O. P.",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-10-11": {
+"data": "Feria Secunda infra Hebdomadam XXI post Octavam Pentecostes II. Octobris ~ IV. classis",
+"1954": "B. Jacobi ab Ulma Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-10-13": {
+"data": "Feria Quarta infra Hebdomadam XXI post Octavam Pentecostes II. Octobris ~ IV. classis",
+"1954": "B. Magdalenæ de Panateriis Virg. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-10-16": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "Officium B. Mariae V. in Sabbato",
+"rank": "Officium B. Mariæ V. in Sabbato",
+"cls": "BVM"
+},
+"2027-10-21": {
+"data": "Feria Quinta infra Hebdomadam XXII post Octavam Pentecostes III. Octobris ~ IV. classis",
+"1954": "B. Petri a Tiferno Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-10-22": {
+"data": "Feria Sexta infra Hebdomadam XXII post Octavam Pentecostes III. Octobris ~ IV. classis",
+"1954": "In Ecclesiis consecratis: Dedicatio propriæ Ecclesiæ",
+"rank": "Totum Duplex I classis",
+"cls": "TD1"
+},
+"2027-10-23": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Bartholomæi de Bregantia Episc. et Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-10-25": {
+"data": "Feria Secunda infra Hebdomadam XXIII post Octavam Pentecostes IV. Octobris ~ IV. classis",
+"1954": "In Ecclesiis consecratis: Dedicatio propriæ Ecclesiæ",
+"rank": "Infra Octavam (simplex)",
+"cls": "INOCT"
+},
+"2027-10-26": {
+"data": "Feria Tertia infra Hebdomadam XXIII post Octavam Pentecostes IV. Octobris ~ IV. classis",
+"1954": "B. Damiani a Finario Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-10-27": {
+"data": "Feria Quarta infra Hebdomadam XXIII post Octavam Pentecostes IV. Octobris ~ IV. classis",
+"1954": "In Ecclesiis consecratis: Dedicatio propriæ Ecclesiæ",
+"rank": "Infra Octavam (simplex)",
+"cls": "INOCT"
+},
+"2027-10-29": {
+"data": "Feria Sexta infra Hebdomadam XXIII post Octavam Pentecostes IV. Octobris ~ IV. classis",
+"1954": "Octava Dedicationis propriæ Ecclesiæ",
+"rank": "Dies Octava (solemnis)",
+"cls": "OCTD"
+},
+"2027-10-30": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "B. Benvenutæ Bojani Virg. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-11-03": {
+"data": "Feria IV infra Hebdomadam IV post Epiphaniam V. Octobris ~ IV. classis",
+"1954": "B. Simonis Ballacchii Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-11-08": {
+"data": "Feria II infra Hebdomadam V post Epiphaniam III. Novembris ~ IV. classis",
+"1954": "Octava Omnium Sanctorum",
+"rank": "Dies Octava (solemnis)",
+"cls": "OCTD"
+},
+"2027-11-13": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "Patrocinium S. Thomæ Aq. in Scholas catholicas",
+"rank": "Totum Duplex I classis",
+"cls": "TD1"
+},
+"2027-11-16": {
+"data": "Feria III infra Hebdomadam VI post Epiphaniam IV. Novembris ~ IV. classis",
+"1954": "B. Luciæ a Narnia Virg. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-11-26": {
+"data": "Feria Sexta infra Hebdomadam XXIV post Octavam Pentecostes V. Novembris ~ IV. classis",
+"1954": "B. Jacobi de Benefactis Ep. et Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-11-27": {
+"data": "Sanctæ Mariæ Sabbato ~ IV. classis",
+"1954": "Officium B. Mariae V. in Sabbato",
+"rank": "Officium B. Mariæ V. in Sabbato",
+"cls": "BVM"
+},
+"2027-11-29": {
+"data": "Feria II infra Hebdomadam I Adventus ~ III. classis",
+"1954": "Vigilia S. Andreæ",
+"rank": "Vigilia",
+"cls": "VIG"
+},
+"2027-12-01": {
+"data": "Feria IV infra Hebdomadam I Adventus ~ III. classis",
+"1954": "B. Joannis a Vercellis Conf. O. P.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-12-09": {
+"data": "Feria V infra Hebdomadam II Adventus ~ III. classis",
+"1954": "Conceptio Immaculata B. Mariæ V.",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-12-10": {
+"data": "Feria VI infra Hebdomadam II Adventus ~ III. classis",
+"1954": "Conceptio Immaculata B. Mariæ V.",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-12-14": {
+"data": "Feria III infra Hebdomadam III Adventus ~ III. classis",
+"1954": "Conceptio Immaculata B. Mariæ V.",
+"rank": "Infra Octavam (solemnis)",
+"cls": "INOCT"
+},
+"2027-12-15": {
+"data": "Feria IV Quattuor Temporum Adventus ~ II. classis",
+"1954": "Octava Concept. Immaculatæ B. M. V.",
+"rank": "Dies Octava (solemnis)",
+"cls": "OCTD"
+},
+"2027-12-16": {
+"data": "Feria V infra Hebdomadam III Adventus ~ III. classis",
+"1954": "B. Sebastiani Maggi Conf. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-12-20": {
+"data": "Feria II infra Hebdomadam IV Adventus ~ II. classis",
+"1954": "S. Dominici Sylensis Abb.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-12-22": {
+"data": "Feria IV infra Hebdomadam IV Adventus ~ II. classis",
+"1954": "Patrocinium B. Mariæ V.",
+"rank": "Totum Duplex",
+"cls": "TD"
+},
+"2027-12-23": {
+"data": "Feria V infra Hebdomadam IV Adventus ~ II. classis",
+"1954": "B. Margaritæ de Sabaudia Vid. O. P.",
+"rank": "Semiduplex",
+"cls": "SD"
+},
+"2027-12-26": {
+"data": "Dominica Infra Octavam Nativitatis ~ II. classis",
+"1954": "S. Stephani Protomartyris",
+"rank": "Totum Duplex II classis",
+"cls": "TD2"
+},
+"2027-12-29": {
+"data": "Diei V infra Octavam Nativitatis ~ II. classis",
+"1954": "S. Thomæ Ep. et Mart.",
+"rank": "Duplex",
+"cls": "D"
+},
+"2027-12-31": {
+"data": "Diei VII infra Octavam Nativitatis ~ II. classis",
+"1954": "S. Silvestri I Papæ et Conf.",
+"rank": "Duplex",
+"cls": "D"
+}
+}

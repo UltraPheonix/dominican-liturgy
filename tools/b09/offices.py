@@ -196,7 +196,44 @@ def is_head(l):
     if len(l) > 60 or FULLDAY.search(l): return False
     let = [c for c in l if c.isalpha()]
     return len(let) >= 4 and sum(c.isupper() for c in let) >= 0.6 * len(let)
+def caps_line(l):
+    let = [c for c in l if c.isalpha()]
+    return len(let) >= 4 and sum(c.isupper() for c in let) >= 0.6 * len(let)
+OCRDIR = '/tmp/b09/ocr'   # tools/b09/reocr.sh: tesseract (lat, best) at 300 dpi of the text PDFs, one txt per pdf page
+ACC = str.maketrans('üïöàèìòùÜâêîôûäãõñ', 'úíóáéíóúÚáéíóúááón')
+def ocr_page(vol, p):
+    f = os.path.join(OCRDIR, '%s-%04d.txt' % (vol, p))
+    if not os.path.exists(f): return None
+    ls = [l.strip() for l in open(f, encoding='utf-8').read().split('\n')]
+    ls = [re.sub(r'\s*[|\[\]{}]+\s*$', '', l).strip() for l in ls]; ls = [l for l in ls if l]
+    k = 0
+    while k < len(ls) and k < 3 and (re.match(r'^[\W\dIl]{1,8}$', ls[k]) or is_head(ls[k]) or (FULLDAY.search(ls[k]) and len(ls[k]) < 60)): k += 1
+    return ls[k:]
+def rejoin(m):
+    import latcount as LC, latdict as LD
+    a, b = m.group(1), m.group(2)
+    if LC.N.get(LD.base(a + b), 0) >= 2 and LC.N.get(LD.base(a), 0) < 200: return a + b
+    return m.group(0)
+def text_ocr(vol, a, b):
+    """the Sanctorale text from the tesseract re-OCR (page index a..b as in text_sancti: pdf page = index + 1); None if a page is missing"""
+    out = []
+    for i in range(a, b):
+        ls = ocr_page(vol, i + 1)
+        if ls is None: return None
+        out.append('\n'.join(ls))
+    t = '\n'.join(out).translate(ACC)
+    t = re.sub(r'(\w)-\n(\w)', r'\1\2', t)
+    t = re.sub(r'([A-Za-zÀ-ÿ]{2,})[.,]\n([a-zà-ÿ]{2,})', rejoin, t)   # a line-end hyphen read as a period
+    t = re.sub(r'\s+', ' ', t)
+    t = re.sub(r'\b[KRBEFI][RKrk7y]?\.\s?(?=(?:[ivxj]+\.\s)?[A-ZÁÉÍÓÚÆ])', lambda m: m.group(0) if m.group(0).strip() in ('B.', 'E.', 'F.', 'I.') else '℟. ', t)
+    t = re.sub(r'(?<=[.,:;!?»] )[YVy¥]\s?[.,]\s?(?=[A-ZÁÉÍÓÚÆ])', '℣. ', t)
+    t = re.sub(r'\bA[nñfi][aàá]\.', 'Ana.', t)
+    t = R.fix_ocr(t)
+    return t
 def text_sancti(vol, a, b):
+    if os.environ.get('REOCR', '1') == '1':
+        t = text_ocr(vol, a, b)
+        if t: return t
     import gzip
     pages = gzip.open(os.path.join(HERE, 'text/%s.txt.gz' % vol), 'rt').read().split('\f### ')[1:]
     out = []
@@ -204,7 +241,9 @@ def text_sancti(vol, a, b):
         i, body = pg.split('\n', 1)
         for c in body.split('\n||\n'):
             ls = [l.strip() for l in c.split('\n') if l.strip()]
-            while ls and (is_head(ls[0]) or re.match(r'^[\W\d]{1,8}$', ls[0])): ls = ls[1:]
+            # a 'DIE II. DECEMBRIS. B.' line at the top of a column is the running head unless the saint's title (capitals) follows it
+            while ls and (is_head(ls[0]) or re.match(r'^[\W\d]{1,8}$', ls[0]) or
+                          (FULLDAY.search(ls[0]) and len(ls[0]) < 60 and len(ls) > 1 and not caps_line(ls[1]))): ls = ls[1:]
             out.append('\n'.join(ls))
     t = '\n'.join(out); t = re.sub(r'-\n(\S)', r'\1', t); t = re.sub(r'\s+', ' ', t)
     t = R.fix_ocr(t)

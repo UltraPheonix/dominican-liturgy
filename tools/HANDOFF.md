@@ -508,4 +508,124 @@ rest → 3 test, bump, push → 4 branch: re-apply archive, fix N./proper Office
 push with tools/push.sh (fetch, rebase, sw VERSION = origin's + 1, retry). Prayer pipeline: offices.py (text_sancti cuts running heads;
 first 'Oratio[.,]' after the heading; vigil prayer → oratio_v1) → build.py final_prayer (clean_prayer: cut at conclusion/next rubric,
 drop-cap, æ, OCR confusions vs DO word counts latcount.py; fix_short again; conclusion restored). Left: see TODO.md A3.
+### B5 IN PROGRESS on branch `commons1909` (2026-11-26 13:35) — NOT live; main untouched
+Branch = main (v99) + archived Commons work re-applied: commons1909.py (f5aaba3 version, has HYMN_TEXT), build.py feast_hours patch
+(git apply -3 of f5aaba3's build.py diff: applied cleanly on top of the new prayer/lesson fixes), common_lessons.py,
+commonlessons1909.json; data/office1909 rebuilt (426 days; 292 feasts from the Commons). First check: 'N.' left in only 6 places / 3 days.
+TODO on the branch before merging: rerun audits (/tmp/audit.py, aud2-4 style: N., 'in preparation', OCR, run-ons), proper Offices
+before the Common (Dec 8 …), St Andrew's own responsories, TP Commons with 7 responsories (virg_mart_tp, nec_tp, mart_fem_tp),
+the 24 doubtful readings vs scans, headless test. Then merge into main and push with tools/push.sh.
+### B5 state 2026-11-26 18:30 — branch pushed as `commons1909-v2` (NOT live; main = v99+ Mass chat)
+Done on the branch: N. -> saint's name (tools/b09/names1909.py; build.py: NM.fill_all on the Common in feast_day/comm_ant, put() fills
+with NMT[0] = title of the feast being built, I Vespers uses tomorrow's title). 1223 -> 9 left: 06-09 (BB. Dianæ, Cæcíliæ et Amátæ:
+needs the plural text), 06-15 'Quirici et N.' (scan).
+NEXT (proper Offices before the Common): offices1909.json S: entries are too dirty for proper antiphons/responsories (St Andrew
+S:11-30:1 'ants' mix versicles/rubrics; lessons of the next saint mixed in; S:12-08:1 empty). Plan: a tokenizer of the Office
+markers in the OCR (Ant. = 'Ana.'/'Aha.', ℟ = 'R?' 'I£' '1$' 'If.' 'ty.', ℣ = 'f.' 'y.' 'T*' ')T.', 'Lectio n.', 'Ad Laudes', 'In I. Nocturno' …)
+on offices.text_sancti(vol, a, b) (page index = pdf page - 1; St Andrew is v1 ~771-776), parse one feast into
+v1/mat(noct ants, vr, lessons, resp)/laud/v2, repair wording with fix_short vs DO Sancti, test on St Andrew against DO Sancti/11-30,
+then Dec 8 and the other Totum Duplex feasts. Then: TP Commons with 7 responsories, 24 doubtful readings, audits
+(/tmp/audit.py etc. — recreate from the descriptions in the AUDIT section if /tmp is gone), headless test, merge to main, tools/push.sh.
+### Proper Offices — state 2026-11-26 19:10 (branch commons1909-v2)
+tools/b09/proper.py reads ONE feast well when its chunk is right (St Andrew, v1 pages 769-790: v1 ant+magn, invitatory, 3×3 nocturn
+antiphons, versicles, 9 lessons (Vulgate/DO repaired) + 9 responsories split at * / ℣ / —; `python3 /tmp/pshow.py`-style dump =
+proper.chunks + proper.parse). Run on all: propers1909.json has only 131 chunks, 4 complete — the weak link is the chunking by
+'Die N. Mensis' headings (offices.SHEAD): the OCR garbles many headings (Dec 8 not found; merged Offices with 20+ lessons).
+NEXT: chunk by the CALENDAR instead — walk calendar1909 entries in date order and find each feast's heading in text_sancti by fuzzy
+match of its title words (ANDRE/E Apóstoli ~ Andréæ Apóstoli), searching forward from the previous feast; then proper.parse per chunk;
+then a 'q' list per feast = pieces with unknown words → read the page image and put corrections in propers_fix.json (by hand).
+Then build.py: P = propers[md] merged over the Common (cmerge shape: v1.ant/ants/magn, mat.invit, mat.noct[i] = (psalms, nants[i], nvr[i]),
+mat.resp from lessons[].resp when all 9 are there, laud.ant/bened, v2.ant/magn; lessons → o['lessons']).
+Known small bugs: Lauds antiphons lose the 5th when its number is lost; v2 ant may keep 'Psalmus Dixit…' tail; last antiphon of a
+nocturn keeps its versicle when the ℣ sign is read as a word.
+### Proper Offices — state 2026-11-26 20:00 (branch commons1909-v2, NOT live)
+proper.py now chunks by the calendar (chunks_cal: dynamic-programming alignment of calendar1909.txt titles with the text before each
+rank word; VOLS = v1 pages 768-1577 from 11-29 to 06-15, v2 476-1369 from 04-13 to 12-02). `python3 proper.py v1; python3 proper.py v2`
+(≈5 min each) → propers1909.json: 208 feasts ('MM-DD|title'), 162 with proper Matins material, 11 with 9 lessons + 9 responsories
+(St Andrew, Conversion of St Paul, Transl. St Thomas, St Agatha, St Patrick, 7 Founders, Cathedra Antioch., Bl. Jordan of Pisa,
+St Vincent Ferrer, St Thomas Ap., Holy Innocents); most Duplex feasts rightly have 3 (lessons iv-vi; the rest from the Common).
+SKIPPED (chunk > 60k chars = an anchor is missing inside): 12-07…12-15 (Dec 8 heading lost), 12-31…01-14, 03-24, 09-29, 10-29,
+v1 after 06-11 and v2 after 12-02 (end of the Sanctorale: find the true end page). Fix with a manual anchor list (md → literal snippet).
+Each entry has 'q' = pieces with words unknown to the DO corpus → to check on the page image; put corrections in a hand file
+(propers_fix.json, to create) rather than in the generated JSON.
+NOT YET WIRED into build.py. To wire: in feast_day, P = propers.get(md|title); F = cmerge(F, shape(P)) with
+v1.ant|ants, v1.magn, mat.invit, mat.noct[i] = (psalms of the Common, P.mat.nants[i], P.mat.nvr[i] or the Common's), laud.ant (5), laud.bened,
+v2.ant, v2.magn; lessons: o['lessons'] = P['lessons'] (good_lessons keeps src vulgate/DO ≥ 0.75); responsories: P.lessons[n].resp
+(a, b, v, gloria) → tuple for resp9 when present, else the Common's by order. Use a piece only when it has no entry in 'q'.
+### 2026-11-26 20:45 — St Andrew complete and verified by eye; method for every proper Office (branch commons1909-v2, NOT live)
+- tools/b09/propers_fix.json = pieces corrected BY EYE against the page images (pdftoppm -f N -l N -r 110 -gray -png /tmp/b09/v1.pdf;
+  110 dpi is readable; book page = pdf page - 86 in the Sanctorale of vol. 1). build.with_proper: propers_fix first, then
+  propers1909.json pieces that have no 'q'; the nine responsories all-or-nothing. St Andrew (30 Nov) = model entry: invitatory,
+  9 nocturn antiphons + versicles, 9 responsories with their printed repeats, ante Laudes ℣, 5 Lauds antiphons, Benedictus, II Vespers.
+- latcount.py now also counts the Vulgate, GregoBase chant texts and the 1954 Office Latin (fewer false 'doubtful' words).
+  NB a wrong real word passes the check (OCR 'rátibus' for 'rétibus'): only the page image settles a text.
+- pip install of a Latin lemmatiser was refused by the sandbox policy; not needed.
+NEXT: same eye pass feast by feast, Totum Duplex first (list: grep rank in propers1909.json), then the 7 unsplit stretches; then
+Commons TP responsories; audits; merge; tools/push.sh.
+### 2026-11-26 21:05 — re-OCR + conform (branch commons1909-v2)
+- tools/b09/reocr.sh v1 769 1577 / v2 477 1369 → /tmp/b09/ocr/<vol>-<page>.txt (tesseract lat best, 300 dpi, ~7 s/page, resumable;
+  needs /tmp/b09/v1.pdf, v2.pdf = the uploaded text PDFs). offices.text_sancti uses it when every page of the range exists
+  (REOCR=0 forces the old text layer). Far cleaner than the PDFs' text layer. /tmp is lost with the container: rerun (≈70 min).
+  TODO: commit the OCR text into the repo (tools/b09/ocr/*.txt.gz) once complete.
+- tools/b09/conform.py: the BOOK's words with the reference's spelling (never adopt DO/Vulgate wording: the old pipeline
+  (matins.build_lesson, repair_resp, fix_short) replaces text by the Roman one at coverage ≥ 0.65 — e.g. St Andrew lesson iv, R. i).
+  proper.py now conforms antiphons, responsories and lessons. The Temporale already built (lessons1909.json, offices1909.json
+  T: entries, live in Advent) went through the OLD pipeline → re-run it through conform and re-check (TODO).
+### 2026-11-26 22:40 — state (branch commons1909-v2, NOT live; main = v99 + Mass chat)
+Pipeline for the Sanctorale now: tools/b09/ocr/*.txt.gz (tesseract re-OCR) → offices.text_ocr → proper.chunks_cal (calendar
+alignment; 241 feasts) → proper.parse (sections; nocturns by order of headings; lessons numbered by order; responsory at the
+sign+numeral; conform = book's words, reference's spelling; 'q' = unknown words + witness.py = disagreements with the PDFs' old
+text layer, e.g. words tesseract drops at the gutter) → propers1909.json → build.with_proper (propers_fix.json first; a piece with
+a 'q' is not used; responsories all-or-nothing; lessons gated on unknown words) → data/office1909.
+Counts: 241 feasts, 14 with nothing doubtful; responsories 524 (53 clean); lessons 1253. 5 stretches still unsplit: 12-07…,
+12-31…, 03-25…, v1 after 06-11 and v2 after 12-02 (ends of the Sanctorale).
+'TP Commons with 7 responsories' was an artefact of my audit (len('by_noct')) — nothing to fix.
+THE REMAINING WORK IS THE EYE PASS: per feast, read 'q' in propers1909.json, open the page images (pdftoppm … -r 110), and write the
+verified pieces into propers_fix.json (model: S. Andréæ Apóstoli). Then audits, headless test (OK now: no console errors on
+11-30, 12-06, 01-25, 06-24), merge into main, tools/push.sh.
+### 2026-11-26 23:00 — PAUSE (branch commons1909-v2 pushed; NOT live; main = v99 + Mass chat)
+Eye pass round 1 done by 6 helper agents: 46 feasts (Nov 27 – Feb 23) in tools/b09/fix/b00…b05.json + my 4 in propers_fix.json
+(Andrew, Nicholas, John of Vercelli, Francis Xavier). Read tools/b09/fix/REPORTS.md first (decisions needed, faults found).
+build.with_proper rewritten: ONLY eye-verified text is used (fix files; machine reading only under 'ok'); written but NOT YET RUN —
+first thing tomorrow: `cd tools/b09 && python3 build.py`, fix whatever breaks (helpers' shapes: resp gloria as [rep, rep|false],
+mat.nants with empty lists, v1.resp with false, gospel7/homily7), headless test, audits.
+Then: (1) Joseph's decision on accents (REPORTS.md §1) → normalise; (2) spot-check ~2 pieces per helper against the page;
+(3) launch the next helpers: /tmp/b09/batches.json was the batch list (28 batches; 0-5 done) — if /tmp is gone, rebuild it from
+propers1909.json in date order from 02-25 (weights: full Office 3, legend 1, 14 per batch), PLUS the missing Offices listed in
+REPORTS.md, PLUS the unsplit stretches (12-07…12-15 incl. Dec 8, 12-31…01-14, after 03-25, v1 after 06-11, v2 after 12-02);
+helper prompt = 'Read tools/b09/EYEPASS.md … fix file fix/bNN.json … feasts: [...]' (see this session); update EYEPASS.md: PDFs are
+/tmp/b09/b1.pdf, b2.pdf (v1/v2 symlinks broken) — if /tmp/b09 is gone the scans must be fetched again (CMAA; see earlier HANDOFF
+sections) or Joseph re-uploads the text PDFs; OCR text is in tools/b09/ocr/*.txt.gz (restore command in reocr.sh).
+(4) merge verified days to main in batches once Joseph says how to publish (as-you-go was proposed, not yet answered).
+### 2026-11-27 morning (branch commons1909-v2, NOT live)
+- build.py ran on all fix files; with_proper uses verified text only; the old offices1909.json Sanctorale pieces (magn, bened, laudes,
+  invit) are no longer used (only titles). New fix keys supported: psalms [[3],[3],[3]] (own Matins psalms), v1.oratio, v1.vr,
+  mat.hymn / v1.hymn / laud.hymn / v2.hymn (strophes; own doxology kept), gospelN/homilyN.
+- fix/a00.json (main session): Ordinatio S. Ambrosii (7 Dec), Conceptio immaculata (8 Dec, full, 12 pages; octave days pdf 800-802,
+  815 ff. NOT done), Translatio Domus Lauretanæ (10 Dec, full), S. Lucia (13 Dec, full). 56 feasts verified in all.
+- /tmp/b09/chk.py (not in repo; recreate): for every fix entry, are its pieces present in the built day (and the eve's Vespers)?
+  All placed except what precedence decides (I/II Vespers lost to a neighbour) and the days the build does not celebrate yet:
+  Christmas-octave feasts (Stephen, John, Innocents, Thomas B.), Holy Name, Gundisalvus (Epiphany octave), Simplex feasts
+  (Blaise, Martina), octave days. → needs the Temporale / engine.
+- Not placed yet (in each entry's 'note'): Little-Hours chapters/short responsories, Compline antiphons, proper blessings,
+  Lauds chapter/versicle, commemorations, strophes 'María Mater grátiæ' within the Octave of the Conception.
+- Spot-check of helpers: Barbara (b00) and Agnes (b02) compared with the page: no difference found. b01, b03, b04, b05 not yet sampled.
+- NEXT in calendar order: Dec 15 Octave of the Conception; then the missed Offices (REPORTS.md); then batches from 02-25.
+- Joseph asked for the ranking engine (plan given in chat 2026-11-27 08:00), then said: keep working on the Office, no subagents yet.
+### 2026-11-27 08:55 — PAUSE. Joseph's DECISIONS (binding)
+1. ACCENTS: the 1909 Office follows THE PAGE AS PRINTED (æ unaccented: sæculo, quæsumus, præmium; no accent on y or on capital
+   initials: Innocens, Ordinis, Angelus). → normalise every fix file to that (my own entries in propers_fix.json and fix/a00.json
+   have some ǽ / Ínnocens / Ámbulans typed by site habit: change ǽ→æ, Ǽ→Æ, and drop accents on capital initials ONLY where the
+   page has none — check on the page when unsure); helpers' files already follow the page (a few leftovers noted in REPORTS.md).
+   NB this applies to the eye-checked 1909 texts; psalter/Commons text built from Divinum Officium keeps its accents until it is
+   eye-checked too.
+2. PUBLISH CHECKED DAYS as they are done (not at the end). → next session, first job: normalise accents (1), run the audits
+   (/tmp/b09/chk.py-style placement check — recreate if /tmp is gone; aud3 run-ons; headless test on a sample of days in every
+   month), rebase commons1909 onto origin/main (Mass chat keeps pushing; sw.js VERSION conflict → take origin's and bump), merge
+   to main and push with tools/push.sh. What goes live with the branch: 60 eye-checked feasts (fix/*.json, propers_fix.json),
+   Commons re-applied with saints' names for N., unverified machine text of the Sanctorale no longer shown.
+3. Stopped at Joseph's request. State: branch commons1909 (pushed as origin/commons1909-v2), HEAD = this commit, nothing running.
+   fix/a00.json has 9 entries (Ambrose, Conception + octave days, Octave day, Loreto, Lucy, Andrew of Peschiera, Andrew Corsini,
+   Alvarus). Next feasts: Desponsatio B.M.V. (02-11, from pdf 983), Septem Fundatores (02-17, pdf 1002-1011), Aimo (02-21,
+   pdf 1015-1016), Matthias (02-24, from pdf 1025), then batches from 02-25 (helpers when Joseph says so).
 - 2026-11-26 (v120-v123): 1959 Holy Week chants done from hs1959 (see hw39/PROGRESS.md); Passion chants blocked on a source (asked Joseph).
