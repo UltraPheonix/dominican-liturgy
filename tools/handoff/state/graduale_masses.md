@@ -129,16 +129,67 @@ first Alleluia without the neuma (sung by two), then the verse, then the Allelui
   C3 and masses.js agree. Result: `apply_fixes.py --dry` = {'applied': 0, 'done': 6004, 'conflict': 0}; two runs of
   wire_masses.py are byte-identical (masses.js and C3.json).
 
+### 7d. C44cor (votive Sacred Heart): 8 chants transcribed and wired (3 Dec)
+- None on GregoBase (checked before: G50 has the 1929 Mass), so all 8 read note by note from G28 pp. 363-368, every staff
+  cropped with crop2.py, every doubtful neume zoomed (z.py), syllable placement measured where ambiguous (text-glyph vs
+  note-head columns: /tmp/g28w/vow.py, kept only in /tmp). Files (header = page + djvu + staves):
+  gabc/op-g28-c44cor-in (p. 363, c4, III), -gr (p. 364, c3 respond, c2 verse, VII), -al (pp. 364-365, c4, I),
+  -tr (pp. 365-366, F clef f3, II), -alp1 (pp. 366-367, c4, I), -alp2 (p. 367, c4, VIII), -of (pp. 367-368, c4, VI),
+  -co (p. 368, c4, III). All compile with gregorio (no warnings). Texts extracted from the gabc agree with the Missal's
+  (M39 pp. 44*-46*) apart from what the Graduale prints differently (below).
+- Internal checks: the jubilus of -alp1 after "Allelúia." and after "meam" are note-for-note the same (as printed); -alp2's
+  "lætítia" sings the melody of its own "Al-le-lú-ia" and the same jubilus; the Tract's "plebis." and "caput." the same cadence.
+- Wired (wire_masses.py): parts in/gr/al/of/co, season.lent.tr = [tr], season.pasch.al = [alp1, alp2]; the Missal's texts
+  kept as mtext/mnote; 8 D.chants + 8 D.trans records (Douay-based English; gr/of/co marked 'own' where composite);
+  Mass note rewritten; C3.json's C44cor add synced (apply_fixes --dry: 0 conflicts).
+- Differences Graduale vs Missal (left as the Graduale prints them):
+  * Introit: G28 prints no "T. P. Allelúia, allelúia" (the Missal does). Nothing added (never infer a note). QUESTION.
+  * Offertory and Communion: G28 ends both with "allelúia" (the feast falls after Pentecost); the Missal has "T. P.
+    Allelúia". The app's seasonalGabc()/stripAlleluia() already drops a final alleluia from in/of/co outside Paschaltide
+    (C44cor is not in KEEP_AL), so outside Paschaltide they end "eórum," (f, mode VI) and "ejus," (e, mode III).
+  * Offertory "Deus Israël" (G28) / "Deus Israel" (Missal).
+  * The VPA inText "Egredímini ... parans crucem Salvatóri suo" (app.js ~l. 637, S0424) is a different text after
+    "mater sua": not this melody; left alone.
+
+### 7e. Chrome check of C44cor (3 Dec; headless /usr/bin/google-chrome + playwright, one browser; the 8765 server had gone,
+restarted with `python3 -m http.server 8765` from the repo root)
+- index.html#C44cor&ordo=sung, dates 2027-07-02, 2027-02-05&season=lent, 2027-05-07&season=pasch; 1960 and &cal=1939; width
+  1200 and 390: 12 views, 0 console errors, 0 "could not be drawn", no horizontal overflow. Per annum: Officium, Resp., Alleluia
+  Díscite, Off., Comm.; after Septuagesima the Tract Ego autem replaces the Alleluia; Paschaltide: the two Alleluias, no Resp.
+  Outside Paschaltide Off./Comm. end "eórum." / "ejus," (final alleluia stripped by the app); in Paschaltide with "allelúia".
+  The Gradual's clef change (c3 -> c2) and the Tract's F clef draw correctly (slot screenshots looked at).
+- Seen, not changed (outside this task): (1) with only d=2027-05-07 (season auto) the Mass page did NOT switch to the
+  Paschal chants; it needs season=pasch (same for d=2027-02-05 and the Tract). (2) The page footer of conf:'missal' Masses
+  reads "Graduale O.P. (1950), p. 44*-46*", i.e. the Missal's pages under the Graduale's name (app.js ~l. 1915).
+  (3) C44cor 'pref' is Nativitate; RULINGS (Prefaces) name the proper Sacred Heart Preface (M39 inserted leaf p. 135).
+
+### 8. S1208 votive Tract "Fundaménta": NOT wired
+- G28 p. 379 (djvu 200 right), Vigil of the Immaculate Conception (7 Dec.): "Fundaménta ejus in móntibus sanctis: díligit
+  Dóminus portas Sion super ómnia tabernácula Jacob" is the VERSE of the Responsorium "Sapiéntia ædificávit sibi domum"
+  (mode I, gradual style), ending at "Jacob." It is not the Tract the Missal gives for the votive Mass (M39 p. 334: Tract
+  Fundaménta ... V. Gloriósa dicta sunt de te, cívitas Dei. V. Homo natus est in ea: et ipse fundávit eam Altíssimus).
+  The G28 text layer has no "Homo natus" / "ipse fundávit"; its only "Gloriósa dicta sunt" is the Communion of 10 Dec.
+  (p. 384, "... de te María"). So the Tract stays the Missal's text (S1208.vot.lent). QUESTION for Joseph below.
+
 ## Files changed by this helper
 - new gabc: op-g28-pent0s-al1..al6, op-g28-gaudeamus-dianae, op-g28-gaudeamus-elisabeth
+- 3 Dec: new gabc op-g28-c44cor-{in,gr,al,tr,alp1,alp2,of,co}; gabc/op-g28-gaudeamus-elisabeth (flat on "Elísabeth");
+  tools/g28/wire_masses.py (C44cor, C61ang, C63pp note; mtext/mnote carry; fixes/*.json "add" sync);
+  data/masses.js (C44cor, C61ang, C63pp; 8 chants + 9 trans records) and tools/audit/fixes/C3.json (C61ang, C63pp,
+  C44cor entries = wired value), both only through wire_masses.py
 - new tools/g28/wire_masses.py (idempotent masses.js editor: Pent0s, S0609b, S1119, C104s, C63pp)
 - data/masses.js (via wire_masses.py only: masses Pent0s, S0609b, S1119, C104s, C63pp; 8 chants + 8 trans records)
 - js/booklet.js (one condition, ~l. 302: skip the "Allelúia is repeated" rubric when D.chants[id].norep)
 - tools/handoff/state/graduale_masses.md (this file)
 mass_sweep (3 Dec): cases 224 flagged 0.
+mass_sweep (3 Dec, after C44cor/C61ang wiring, port 8765): cases 224 flagged 0. apply_fixes --dry: 0 conflicts.
 
 ## Questions for Joseph (with pages)
 (Questions 1-4 ANSWERED by Joseph on 3 Dec, see 7b and RULINGS.md.)
+5. G28 p. 363 / M39 p. 44*: the C44cor Introit has no T. P. Allelúia in the Graduale (the Missal has one). Leave it without
+   (as now), or is there a Dominican rule for adding it (front matter, djvu 10 left, "Modi communes")?
+6. S1208 votive Mass, Tract Fundaménta (M39 p. 334): no Dominican melody in G28/G50 (p. 379 has only the Vigil's Gradual
+   verse "Fundaménta ... Jacob", mode I). Keep the Missal's text without notes?
 
 ## (notes of step 3, kept)
 3. Pent0s (G28 p. 262 rubric, read on the scan): "Quatuor Allelúia sequentia a toto Choro stante, (omisso neumate)

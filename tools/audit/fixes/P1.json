@@ -519,5 +519,209 @@
   "new": "missal",
   "src": "M39 supplement pp. 3-4 (pdf 366-367), read on the scan",
   "why": "source line"
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "S0531",
+   "note"
+  ],
+  "old": "Missale O.P. (1939), supplement bound in the Missal (B. Maria Virgo Regina, 1956), pp. 3-4. The Paschal second Alleluias Surrexit Dominus et occurrens (Graduale O.P. 1950, p. 205) and Ascendens Christus (p. 240) are sung as printed; the other chants are later than the Graduale and no Dominican book available here notates them, so the Missal's text is given without notes (the St Dominic Missal 1959 chants formerly shown, In me gratia, Salve Mater, Ave Regina caelorum, Valde mirabilis, are not those the Missal prints). The supplement prints no Tract; the Tract Ego sum (G50 p. 486) is kept from the earlier data for a votive Mass in Septuagesima: to confirm.",
+  "new": "Missale O.P. (1939), supplement bound in the Missal (B. Maria Virgo Regina, 1956), pp. 3-4. The Paschal second Alleluias Surrexit Dominus et occurrens (Graduale O.P. 1950, p. 205) and Ascendens Christus (p. 240) are sung as printed; the other chants are later than the Graduale and no Dominican book available here notates them, so the Missal's text is given without notes (the St Dominic Missal 1959 chants formerly shown, In me gratia, Salve Mater, Ave Regina caelorum, Valde mirabilis, are not those the Missal prints). The supplement prints no Tract; for a votive Mass after Septuagesima the Tract Ego sum (Graduale O.P. 1950, p. 486) is kept (Joseph, 3 Dec. 2026).",
+  "src": "RULINGS.md, 3 Dec. 2026",
+  "why": "Queenship votive after Septuagesima: keep the Tract Ego sum (Joseph)"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0102b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Stéphanæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 350: \"Officium Gaudeamus, ut in Communi Virg. non Mart., p. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0130b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Maríæ de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea regi. Glória Patri.",
+  "src": "M39 p. 368: \"Officium Gaudeamus, ut in Communi nec Virg. nec Mart., pag. 36*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0413b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Margarítæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 411: \"Officium Gaudeamus, ut in Communi Virg. non Mart., pag. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0417b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Claræ de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea regi. Glória Patri.",
+  "src": "M39 p. 412: \"Officium Gaudeamus, ut in Communi nec Virg. nec Mart., pag. 36* (Vid.)\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0427b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Hosánnæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 420: \"Officium Gaudeamus, ut in Communi Virg. non Mart. pag. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0512b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Joánnæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 440: \"Officium Gaudeamus, ut in Communi Virg. non Mart., pag. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0723b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Joánnæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 504: \"Officium Gaudeamus, ut in Communi Virg. non Mart., pag. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0503b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Æmíliæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 534: \"Officium Gaudeamus, ut in Communi Virg. non Mart., pag. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0904b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Catharínæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 550: \"Officium Gaudeamus, ut in Communi unius Virg. non Mart., p. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S1013b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Magdalénæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 589: \"Officium Gaudeamus, ut in Communi Virg. non Mart., p. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S1116b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Lúciæ Vírginis, de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 624: \"Officium Gaudeamus, ut in Communi Virg. non Mart., pag. 30*\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S1127b",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Margarítæ de cujus solemnitáte gaudent Angeli, et colláudant Fílium Dei. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea regi. Glória Patri.",
+  "src": "M39 p. 340: \"Officium Gaudeamus, ut in Communi unius S. Mulieris nec Virg. nec Mart., pag. 36* (Vid.)\"; the Common read on the scan (p. 30*, pdf 383; p. 36*, pdf 386)",
+  "why": "coordinator 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\"; the Missal's text with the Blessed's name (Joseph 27 Nov, as S0205, S1008); no Dominican book prints the melody with this name"
  }
 ]

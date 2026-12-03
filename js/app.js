@@ -2218,7 +2218,7 @@
       if (f.k !== k || (f.m && f.m.indexOf(md) < 0) || (f.cal && f.cal !== cal)) return;
       if (f.pr && f.pr.indexOf(pr || (pr = friarsProstr())) < 0) return;
       if ((f.x && !friarsX(f.x, R)) || (f['if'] && !holds(f['if'], R))) return;
-      var ln = {r: f.r + ' (' + f.cite + ')', ref: f.ref, fr: f.id};
+      var ln = {r: f.r, cite: f.cite, ref: f.ref, fr: f.id};   // the citation is drawn by rubLine (citeNodes), with links
       if (!f.at || f.at === 'end') { ends.push(ln); return; }
       if (f.at === 'start') { starts.push(ln); return; }
       var re = new RegExp(f.at.re), i = -1;
@@ -2316,12 +2316,30 @@
   function showLine(l, R) { return (!l.m || l.m.indexOf(modeOf()) >= 0) && holds(l['if'], R); }
   // a direction of the rubrics: the short form always shown; when it rests on paragraphs of the Missal, tapping it opens them (English)
   var COND_LABEL = {tab: 'Tabernacle', exp: 'Exposition', sac: 'Blessed Sacrament', pope: 'The Pope present', bp: 'Prelate present', prel: 'Prelate present', mo: 'Master of the Order', one: 'One acolyte', req: 'Requiem'};
+  // a citation "M39 p. 40, n. 2; Caer. O.P. 1869, nn. 683-684, pp. 195-196" as nodes: each Caeremoniale number links to its
+  // paragraph on the Rubrics page (rubrics.html#caer-683; tools/caer/ids.md)
+  function citeNodes(c) {
+    var out = [' ('];
+    c.split('; ').forEach(function (part, i) {
+      if (i) out.push('; ');
+      var m = /^(Caer\. O\.P\. 1869, nn?\. )([\d, -]+?)(, pp?\..*)$/.exec(part);
+      if (!m) { out.push(part); return; }
+      out.push(m[1]);
+      m[2].split(/(, |-)/).forEach(function (t) {
+        out.push(/^\d+$/.test(t) ? el('a', {class: 'caer-ln', href: 'rubrics.html#caer-' + t, text: t}) : t);
+      });
+      out.push(m[3]);
+    });
+    out.push(')');
+    return out;
+  }
   function rubLine(l) {
     var tag = l.fr ? 'Friars' : (l['if'] || '').split(',').filter(function (c) { return COND_LABEL[c]; }).map(function (c) { return COND_LABEL[c]; })[0];
     var lead = tag ? el('span', {class: 'o-cond', text: tag}) : null;
-    if (!l.ref || !fullRub()) return el('p', {class: 'o-rub' + (tag ? ' cond' : '')}, [lead, l.r]);
+    var body = l.cite ? [l.r].concat(citeNodes(l.cite)) : [l.r];
+    if (!l.ref || !fullRub()) return el('p', {class: 'o-rub' + (tag ? ' cond' : '')}, [lead].concat(body));
     var full = el('div', {class: 'rx-full'});
-    var d = el('details', {class: 'o-rub rx' + (tag ? ' cond' : '')}, [el('summary', {}, [lead, l.r]), full]);
+    var d = el('details', {class: 'o-rub rx' + (tag ? ' cond' : '')}, [el('summary', {}, [lead].concat(body)), full]);
     d.addEventListener('toggle', function () {
       if (!d.open || full.firstChild) return;
       full.appendChild(el('p', {class: 'rx-wait', text: 'Opening the rubrics…'}));

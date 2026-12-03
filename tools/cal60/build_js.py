@@ -93,10 +93,29 @@ def beatus_key(md, t):
         sc = n + (1 if same_day else 0)
         if n and sc > bs: best, bs = k, sc
     return best if bs >= 2 else None
+# The Blesseds beatified after 1939 (the Elencus cites no Common for them): "the 1939 Missal's Common for their category
+# (martyr, confessor, virgin ...), as for the convent Titles" (Joseph, 3 Dec. 2026), i.e. the first Mass of the category in
+# the Missal's "I - Index Missarum Communis Sanctorum" (M39 p. 442), as the convent Titles were given (Cormier 22*, Sixtus 5*):
+# Plurimorum Martyrum 13*; Unius Confessoris Pontificis 17*; Unius Confessoris non Pontificis 22*; Unius Virginis non
+# Martyris 30*; Unius Mulieris nec Virginis nec Martyris 36*. Martyris non Pontificis: the first Mass (9*, Laetabitur, Adesto)
+# is not on the site, so its "alia Missa" (10*, In virtute, C18s; R. 272 b: "electio fit ad libitum sacerdotis").
+# By the Ordo's title: "Mm." / "Martyrum" several martyrs; "M." one martyr; "Ep." a bishop confessor; "C." a confessor;
+# "Vid." a widow; "V." a virgin. B. Pius Albertus del Corona: the Ordo prints no title; a bishop (of San Miniato), so a
+# Confessor Bishop (17*): flagged for Joseph in tools/handoff/state/blesseds.md.
+CAT39 = [(r'\bMm\.|Martyrum in', ('C21s', 'Commune plurimorum Martyrum (Salus autem)', '13*')),
+         (r'\bM\.', ('C18s', 'Commune unius Martyris non Pontificis, alia Missa (In virtute)', '10*')),
+         (r'\bEp\.|del Corona', ('C30s', 'Commune Confessoris Pontificis (Sacerdotes tui)', '17*')),
+         (r'\bC\.', ('C39s', 'Commune Confessoris non Pontificis (Iustus ut palma)', '22*')),
+         (r'\bVid\.', ('C36s', 'Commune unius Mulieris nec Virginis nec Martyris', '36*')),
+         (r'\bV\.', ('C51s', 'Commune unius Virginis non Martyris (Gaudeamus)', '30*'))]
 for b in beati:
     k = beatus_key(b[0], b[1])
     if k: b.append(k)
     elif re.search(r'Cormier', b[1]): b += [None, [COMMON_M39['22'][0], COMMON_M39['22'][1], '22*']]
+    else:
+        c = next((list(v) for rx, v in CAT39 if re.search(rx, b[1])), None)
+        if c: b += [None, c + ['cat']]     # 'cat': chosen by category, not cited by the Ordo
+        else: print('Blessed with no category:', b[1])
 # the particular calendars of the dioceses of the Province of the Holy Name (the latest Ordo's "Festivitates particulares in
 # dioecesibus"): fixed days only; the feasts of a single house ("[In conventu ...]") and the movable days are left out
 MON = {'Ian': 1, 'Jan': 1, 'Feb': 2, 'Mar': 3, 'Apr': 4, 'Mai': 5, 'May': 5, 'Iun': 6, 'Jun': 6, 'Iul': 7, 'Jul': 7, 'Aug': 8, 'Sep': 9, 'Oct': 10, 'Nov': 11, 'Dec': 12}

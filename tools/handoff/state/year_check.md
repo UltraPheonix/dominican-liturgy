@@ -24,3 +24,10 @@ Raw output (resumable, one JSON line per day): tools/check/out/year2027_<cal>.js
   Purification, St Thomas, Apostles: now g is false only for a violet Mass of the day (vigil, Ember, Litaniis, Dec24).
   M65 R. 393 a / 394 b. ~29 days of 2027 re-run.
 - 3 Dec: coordinator asked for no browsers for ~20 min (push sweep). Pending browser work: booklets (year_check.py book 1939/1960), spot (Kyriale mixing). Mass runs complete for both calendars.
+- FIX applied: S0205 St Agatha named Introit: m39text with her name (M39 p. 376, read on the scan) via tools/audit/fixes/Y1.json
+  (op add) + apply_fixes (masses.js diff = that one field only).
+- Analysis done; report being written. STILL TO DO when the coordinator frees the machine: `year_check.py book 1939`,
+  `book 1960`, `spot`, then add their results to the report (sections "Booklets" and "Kyriale mixing").
+- browser free again (coordinator): running book 1939, book 1960, spot.
+- 3 Dec ~01:10: booklets 1939+1960 (24) clean; spot (mixing) correct. Restarted the :8765 server (it was down after the
+  push; :8768 left alone). REPORT DONE: tools/check/year2027_report.md. Task complete; summary sent to main.

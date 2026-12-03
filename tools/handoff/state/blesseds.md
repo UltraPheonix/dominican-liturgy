@@ -86,14 +86,47 @@ No saint's Mass is "missing" in the engines' sense (r.masses key absent). What i
    1119 Maria Alphonsina Ghattas (2009), 1209 Narcissa a Iesu (1992). They stay Memoriae with no Mass offered.
    (masses.js has "guess"/"dm" shells for most of them, e.g. S0401b, S0907b, with chants but NO prayers or readings.)
 
+## Round 2 (3 Dec. 2026, after v290; Joseph's answers in RULINGS.md)
+6. **The 22 province Blesseds beatified after 1939** -> "the 1939 Missal's Common for their category, as for the convent
+   Titles": tools/cal60/build_js.py CAT39 = the first Mass of each category in M39 p. 442 ("I - Index Missarum Communis
+   Sanctorum"): several Martyrs 13* (C21s; Claverie, Rehm, A. Longo, Czartoryski, Terentius & Petrus); one Martyr not a
+   Bishop: the first Mass 9* (Laetabitur / Adesto) is NOT on the site, so its alia Missa 10* (C18s, In virtute; R. 272 b
+   "electio fit ad libitum") for Girotti, Ghika, Fortescue, Nutter; Confessor Bishop 17* (C30s; Bartholomaeus a Martyribus,
+   del Corona*); Confessor 22* (C39s; Lataste, Bartolo Longo); Virgin 30* (C51s; de Angelis, Ascensio, Ebner, Jarrigue,
+   Poussepin, Agnes a Iesu, Ghattas, Narcissa); widow 36* (C36s; Ingrid). beati[i][4] = [key, name, page, 'cat'].
+   *del Corona: the Ordo prints no title; he was a bishop (San Miniato): to confirm.
+   js/mrank60.js memMass: label says "the 1939 Missal's Common for the category, M39 p. N; Joseph, 3 Dec. 2026"; in
+   Paschaltide (t.season 'pasch') the Common's Mass "tempore Paschali" (M39 p. 442: 8*, 11*, 15*): C7s/C11s -> C15s (8*),
+   C21s/C25s -> C28s (15*); C18s -> none (the 11* Mass of one Martyr not a Bishop is not on the site), so no Mass is offered
+   then (e.g. Ghika 16 May). Rebuilt data/kalendar60.js: diff = beati only; bishops.js unchanged.
+   Chrome: #&d=2026-07-08&prov=9&cal=1960 offers Fortescue's Mass (C18s). Synthetic test: a C21s Blessed on 12 May 2027 -> C28s.
+7. **St Pius X in 1939: NOT added (rank unclear, as the coordinator allowed).** No Dominican book gives a pre-1960 rank:
+   the Ordos are of the 1960 rubrics ("III cl."); the M39 bound supplement (1956) lacks him; the M33 supplement (M33.pdf
+   pdf 575-576, downloaded to /tmp/m33dl) prints his PROPER Mass (Extuli, the same as M65) "III classis", dated
+   "Die 10 Februarii 1962" (Fr Michael Browne) - i.e. already under the 1960 rubrics. A 1960 III class feast could be a 1939
+   Totum Duplex, Duplex or Semiduplex. Where to add once decided: tools/m39/k_build.py (data/kalendar39.js "0903" row,
+   today B. Gualae S0905b, Semiduplex). Also note the M33 supplement prints the proper Mass, not Statuit.
+8. **Queenship votive after Septuagesima:** Tract Ego sum kept; S0531 note updated (P1.json, last entry).
+   Checks: node --check (app, mrank, mrank60) OK; test60 "days 3652 office differs 17 memoriae differ 7" (unchanged);
+   apply_fixes --dry "applied 0, conflict 0"; mass_sweep: see report.
+
+9. **Named Introits of 12 Blesseds** (coordinator, 3 Dec.): S0102b, S0130b, S0413b, S0417b, S0427b, S0512b, S0723b, S0503b,
+   S0904b, S1013b, S1116b, S1127b showed 4291's "beátæ N..., Vírginis". Each M39 Mass prints "Officium Gaudeamus, ut in
+   Communi ..." (read in the text layer; Clara and Joanna of Orvieto on pdf 245/291): virgins -> Common p. 30* (pdf 383),
+   widows Mancini, Clara Gambacorta, Margaret of Savoy -> "nec Virg. nec Mart., pag. 36*" (pdf 386: "sub honóre beátæ N.
+   de cujus ... dico ego ópera mea regi", no "Vírginis", no comma). parts.in[0].m39text added with the name (accents as the
+   Collects print them; J as M39), "T. P. Allelúia, allelúia." kept as printed. P1.json (12 "add" entries, S0205 pattern).
+   apply_fixes: applied 12, then dry "applied 0, conflict 0". NOT yet seen in Chrome (the coordinator's load hold).
+   Checks after items 6-8 (before 9): mass_sweep "cases 224 flagged 0"; test60 17/7.
+
 ## Questions for Joseph (books silent)
-1. The 22 provincial Blesseds above: the Ordo's Elencus Beatorum (C26/C27, "Elencus Beatorum O.P. quorum festa alicubi
+1. (ANSWERED 3 Dec.: category Common, item 6.) The 22 provincial Blesseds above: the Ordo's Elencus Beatorum (C26/C27, "Elencus Beatorum O.P. quorum festa alicubi
    celebrantur") gives only the province numbers, no Common. Use "the usual Common of the 1939 Missal for the category"
    (the Convent-Titles ruling of 2 Dec.)? And what of the menu shells S0110b, S0401b ... (DM/"guess" chants, no prayers)?
-2. St Pius X in the 1939 calendar: not in kalendar39 (canonized 29 May 1954; the 1939 data takes supplements "approved
+2. (ANSWERED: add, Statuit; rank still open, item 7.) St Pius X in the 1939 calendar: not in kalendar39 (canonized 29 May 1954; the 1939 data takes supplements "approved
    before 1955"; the M39 bound supplement of 1956 has Joseph the Worker, the Queenship, BB. Joseph and Melchior, not Pius X).
    Add him to the 1939 calendar on 3 Sept.? If so, with which Mass (the Ordo's M33 suppl. 504 / M39 18*, Statuit)?
-3. Queenship (S0531): keep the Tract Ego sum (G50 p. 486) for a votive Mass in Septuagesima, though the 1956 supplement
+3. (ANSWERED: keep.) Queenship (S0531): keep the Tract Ego sum (G50 p. 486) for a votive Mass in Septuagesima, though the 1956 supplement
    prints no Tract?
 4. St Pius X Offertory: Venite filii sung to G50 p. 412 (the same words; also St John Bosco's Offertory). OK? (ruled yes
    by Joseph "if its text matches": it does, word for word, the Missal's ";" for the Graduale's ":".)

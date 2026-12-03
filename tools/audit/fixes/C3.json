@@ -1003,46 +1003,51 @@
    "en": "Votive Mass of the Most Sacred Heart of Jesus",
    "page": "44*-46*",
    "conf": "missal",
-   "note": "Missale O.P. (1939), pp. 44*-46*: De SS. Corde Jesu. 'Ubi (positis ponendis ad mentem Decretorum S. R. C.) cantatur aut etiam legitur Missa Votiva de SS. Corde Jesu, Feria sexta quae prima in unoquoque mense occurrit, dicatur cum Gloria in excelsis Deo, Credo, unica Oratione ... et in fine Missae Evangelio In principio erat Verbum. Coram Sanctissimo exposito omittatur Memoria de SS. Sacramento.' None of its chants has a Dominican melody available here: the Missal's texts. Preface of the Nativity (from Septuagesima to the Vigil of Pentecost that of the Cross).",
+   "note": "Missale O.P. (1939), pp. 44*-46*: De SS. Corde Jesu. 'Ubi (positis ponendis ad mentem Decretorum S. R. C.) cantatur aut etiam legitur Missa Votiva de SS. Corde Jesu, Feria sexta quae prima in unoquoque mense occurrit, dicatur cum Gloria in excelsis Deo, Credo, unica Oratione ... et in fine Missae Evangelio In principio erat Verbum. Coram Sanctissimo exposito omittatur Memoria de SS. Sacramento.' The chants are those of the feast in the Graduale O.P. (1928), pp. 363-368, with its Tract for the votive Mass after Septuagesima and its two Alleluias for Paschaltide (typeset from the scan for this site). The Graduale prints no T. P. Alleluia after the Introit antiphon (the Missal has one). Preface of the Nativity (from Septuagesima to the Vigil of Pentecost that of the Cross).",
    "parts": {
     "in": [
      {
-      "id": null,
-      "m39": "p. 44*",
-      "vtext": "Egredímini et vidéte fíliæ Sion regem Salomónem in diadémate, quo coronávit eum mater sua in die desponsatiónis ejus, et in die lætítiæ cordis ejus. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
-      "vnote": "Missale O.P. (1939), p. 44*: the Officium (Cant. 3), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      "id": "op-g28-c44cor-in",
+      "m39": "G28",
+      "v28": "Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. 364-365); \"In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus\" Ego autem sum vermis (pp. 365-366); \"Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia\": V. Dómine Deus meus (pp. 366-367), V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*",
+      "mtext": "Egredímini et vidéte fíliæ Sion regem Salomónem in diadémate, quo coronávit eum mater sua in die desponsatiónis ejus, et in die lætítiæ cordis ejus. T. P. Allelúia, allelúia. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+      "mnote": "Missale O.P. (1939), p. 44*: the Officium (Cant. 3), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
      }
     ],
     "gr": [
      {
-      "id": null,
-      "m39": "p. 45*",
-      "vtext": "Dícite fíliæ Sion: Ecce rex tuus venit tibi mansuétus: ℣. Non erit tristis, neque turbuléntus: non clamábit nec audiétur vox ejus foris.",
-      "vnote": "Missale O.P. (1939), p. 45*: the Gradual (Matth. 21; Isa. 42), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      "id": "op-g28-c44cor-gr",
+      "m39": "G28",
+      "v28": "Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. 364-365); \"In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus\" Ego autem sum vermis (pp. 365-366); \"Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia\": V. Dómine Deus meus (pp. 366-367), V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*",
+      "mtext": "Dícite fíliæ Sion: Ecce rex tuus venit tibi mansuétus: ℣. Non erit tristis, neque turbuléntus: non clamábit nec audiétur vox ejus foris.",
+      "mnote": "Missale O.P. (1939), p. 45*: the Gradual (Matth. 21; Isa. 42), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
      }
     ],
     "al": [
      {
-      "id": null,
-      "m39": "p. 45*",
-      "vtext": "Allelúia, allelúia. ℣. Díscite a me, quia mitis sum, et húmilis corde: et inveniétis réquiem animábus vestris. Allelúia.",
-      "vnote": "Missale O.P. (1939), p. 45*: the Alleluia (Matth. 11), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      "id": "op-g28-c44cor-al",
+      "m39": "G28",
+      "v28": "Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. 364-365); \"In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus\" Ego autem sum vermis (pp. 365-366); \"Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia\": V. Dómine Deus meus (pp. 366-367), V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*",
+      "mtext": "Allelúia, allelúia. ℣. Díscite a me, quia mitis sum, et húmilis corde: et inveniétis réquiem animábus vestris. Allelúia.",
+      "mnote": "Missale O.P. (1939), p. 45*: the Alleluia (Matth. 11), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
      }
     ],
     "of": [
      {
-      "id": null,
-      "m39": "p. 45*",
-      "vtext": "Dómine Deus, in simplicitáte cordis mei lætus óbtuli univérsa: et pópulum tuum vidi cum ingénti gáudio tibi offérre donária: Deus Israel, custódi hanc voluntátem cordis eórum. T. P. Allelúia.",
-      "vnote": "Missale O.P. (1939), p. 45*: the Offertory (1 Paralip. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      "id": "op-g28-c44cor-of",
+      "m39": "G28",
+      "v28": "Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. 364-365); \"In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus\" Ego autem sum vermis (pp. 365-366); \"Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia\": V. Dómine Deus meus (pp. 366-367), V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*",
+      "mtext": "Dómine Deus, in simplicitáte cordis mei lætus óbtuli univérsa: et pópulum tuum vidi cum ingénti gáudio tibi offérre donária: Deus Israel, custódi hanc voluntátem cordis eórum. T. P. Allelúia.",
+      "mnote": "Missale O.P. (1939), p. 45*: the Offertory (1 Paralip. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
      }
     ],
     "co": [
      {
-      "id": null,
-      "m39": "p. 45*",
-      "vtext": "Gustáte et vidéte quóniam suávis est Dóminus: in ætérnum misericórdia ejus. T. P. Allelúia.",
-      "vnote": "Missale O.P. (1939), p. 45*: the Communion (Ps. 33), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+      "id": "op-g28-c44cor-co",
+      "m39": "G28",
+      "v28": "Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. 364-365); \"In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus\" Ego autem sum vermis (pp. 365-366); \"Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia\": V. Dómine Deus meus (pp. 366-367), V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*",
+      "mtext": "Gustáte et vidéte quóniam suávis est Dóminus: in ætérnum misericórdia ejus. T. P. Allelúia.",
+      "mnote": "Missale O.P. (1939), p. 45*: the Communion (Ps. 33), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
      }
     ]
    },
@@ -1050,26 +1055,29 @@
     "lent": {
      "tr": [
       {
-       "id": null,
-       "m39": "p. 45*",
-       "vtext": "Ego autem sum vermis et non homo: oppróbrium hóminum, et abjéctio plebis. ℣. Omnes vidéntes me derisérunt me: locúti sunt lábiis, et movérunt caput. ℣. Sicut aqua effúsus sum, et dispérsa sunt ómnia ossa mea: factum est cor meum tamquam cera liquéscens in médio ventris mei.",
-       "vnote": "Missale O.P. (1939), p. 45*: the Tract (Ps. 21), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+       "id": "op-g28-c44cor-tr",
+       "m39": "G28",
+       "v28": "Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. 364-365); \"In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus\" Ego autem sum vermis (pp. 365-366); \"Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia\": V. Dómine Deus meus (pp. 366-367), V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*",
+       "mtext": "Ego autem sum vermis et non homo: oppróbrium hóminum, et abjéctio plebis. ℣. Omnes vidéntes me derisérunt me: locúti sunt lábiis, et movérunt caput. ℣. Sicut aqua effúsus sum, et dispérsa sunt ómnia ossa mea: factum est cor meum tamquam cera liquéscens in médio ventris mei.",
+       "mnote": "Missale O.P. (1939), p. 45*: the Tract (Ps. 21), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
       }
      ]
     },
     "pasch": {
      "al": [
       {
-       "id": null,
-       "m39": "p. 45*",
-       "vtext": "Allelúia, allelúia. ℣. Dómine Deus meus clamávi ad te, et sanásti me: eduxísti ab inférno ánimam meam.",
-       "vnote": "Missale O.P. (1939), p. 45*: the first Alleluia of Paschaltide (Ps. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+       "id": "op-g28-c44cor-alp1",
+       "m39": "G28",
+       "v28": "Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. 364-365); \"In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus\" Ego autem sum vermis (pp. 365-366); \"Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia\": V. Dómine Deus meus (pp. 366-367), V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*",
+       "mtext": "Allelúia, allelúia. ℣. Dómine Deus meus clamávi ad te, et sanásti me: eduxísti ab inférno ánimam meam.",
+       "mnote": "Missale O.P. (1939), p. 45*: the first Alleluia of Paschaltide (Ps. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
       },
       {
-       "id": null,
-       "m39": "p. 45*",
-       "vtext": "Allelúia. ℣. Convertísti planctum meum in gáudium mihi: conscidísti saccum meum, et circumdedísti me lætítia. Allelúia.",
-       "vnote": "Missale O.P. (1939), p. 45*: the second Alleluia of Paschaltide (Ps. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
+       "id": "op-g28-c44cor-alp2",
+       "m39": "G28",
+       "v28": "Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. 364-365); \"In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus\" Ego autem sum vermis (pp. 365-366); \"Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia\": V. Dómine Deus meus (pp. 366-367), V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*",
+       "mtext": "Allelúia. ℣. Convertísti planctum meum in gáudium mihi: conscidísti saccum meum, et circumdedísti me lætítia. Allelúia.",
+       "mnote": "Missale O.P. (1939), p. 45*: the second Alleluia of Paschaltide (Ps. 29), as the Missal prints it; its melody is not in the Dominican chant sources available to this site (GregoBase's Graduale O.P. 1950), so the text is given without notes."
       }
      ]
     }
@@ -1101,7 +1109,8 @@
   },
   "src": "M39 pp. 44*-46* (pdf 389-390)",
   "why": "the votive Mass of the Sacred Heart (index p. 442)",
-  "op": "add"
+  "op": "add",
+  "wired": "chants wired by tools/g28/wire_masses.py (Graduale O.P. 1928 / GregoBase G50); kept equal to masses.js by it"
  },
  {
   "file": "data/orations.js",

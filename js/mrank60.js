@@ -56,6 +56,7 @@
   function adv1(y) { var n = new Date(y, 10, 30), w = n.getDay(); return addDays(n, w <= 3 ? -w : 7 - w); }
   var WD = ['', 'm', 't', 'w', 'h', 'f', 's'];
   function has(k) { return !!(k && MASSES[k]); }
+  var PASCH_COMMON = {C7s: ['C15s', '8*'], C11s: ['C15s', '8*'], C21s: ['C28s', '15*'], C25s: ['C28s', '15*'], C18s: null};
 
   // names compared by their words (the Ordos spell the same saint in several ways)
   var STOPW = {}; ('in et de memoria sancti sanctae ss s b bb virg virginis mariae beatae ep e c d m mm v vv p op o abb conf martyrum ' +
@@ -438,7 +439,15 @@
     var memMass = function (c) {
       if (c.kind !== 'memoria') return;
       if (c.key) add(c.key, 'Or (R. 270 b): the Mass of the Memoria');
-      else if (c.common && has(c.common[0])) add(c.common[0], 'Or (R. 270 b, 272 b): the Mass of the Memoria of ' + c.title + ', from the ' + c.common[1] + ' (as the Ordo cites, M39 p. ' + c.common[2] + ')', {title: c.title, common: true});
+      else if (c.common) {
+        // in Paschaltide the Common's own Mass "tempore Paschali" (M39 p. 442, Index Missarum Communis Sanctorum: "In eodem
+        // festo alia Missa tempore Paschali" 8*, 11*, 15*): one Martyr Bishop C15s (8*), several Martyrs C28s (15*); that of
+        // one Martyr not a Bishop (11*) is not on the site, so none is offered then
+        var ck = c.common[0], cp = c.common[2];
+        if (t.season === 'pasch' && PASCH_COMMON.hasOwnProperty(ck)) { cp = PASCH_COMMON[ck] ? PASCH_COMMON[ck][1] : ''; ck = PASCH_COMMON[ck] ? PASCH_COMMON[ck][0] : null; }
+        if (has(ck)) add(ck, 'Or (R. 270 b, 272 b): the Mass of the Memoria of ' + c.title + ', from the ' + (ck === c.common[0] ? c.common[1] : MASSES[ck].title) +
+          (c.common[3] === 'cat' ? ' (the 1939 Missal\'s Common for the category, M39 p. ' + cp + '; Joseph, 3 Dec. 2026)' : ' (as the Ordo cites, M39 p. ' + cp + ')'), {title: c.title, common: true});
+      }
     };
     if (bvm) {
       add('C79s', 'Saturday of Our Lady');

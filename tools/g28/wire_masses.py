@@ -21,6 +21,14 @@ CHANTS = {
   'op-g28-pent0s-al5': {'p': 'al', 'i': 'Benedictus es Domine', 'pg': '265-266 (1928)'},
   'op-g28-pent0s-al6': {'p': 'al', 'i': 'Laudate Dominum omnes Gentes', 'pg': '262 (1928)'},
   'op-g28-gaudeamus-dianae': {'p': 'in', 'i': 'Gaudeamus... sanctarum Virginum', 'pg': '51*-52* (1928)'},
+  'op-g28-c44cor-in': {'p': 'in', 'i': 'Egredimini', 'pg': '363 (1928)'},
+  'op-g28-c44cor-gr': {'p': 'gr', 'i': 'Dicite filiae Sion', 'pg': '364 (1928)'},
+  'op-g28-c44cor-al': {'p': 'al', 'i': 'Discite a me', 'pg': '364-365 (1928)'},
+  'op-g28-c44cor-tr': {'p': 'tr', 'i': 'Ego autem sum vermis', 'pg': '365-366 (1928)'},
+  'op-g28-c44cor-alp1': {'p': 'al', 'i': 'Domine Deus meus clamavi', 'pg': '366-367 (1928)'},
+  'op-g28-c44cor-alp2': {'p': 'al', 'i': 'Convertisti planctum', 'pg': '367 (1928)'},
+  'op-g28-c44cor-of': {'p': 'of', 'i': 'Domine Deus in simplicitate', 'pg': '367-368 (1928)'},
+  'op-g28-c44cor-co': {'p': 'co', 'i': 'Gustate et videte', 'pg': '368 (1928)'},
   'op-g28-gaudeamus-elisabeth': {'p': 'in', 'i': 'Gaudeamus... beatae Elisabeth', 'pg': '51*-52* (1928)'},
 }
 
@@ -33,6 +41,14 @@ TRANS = {
   'op-g28-pent0s-al5': {'t': 'Alleluia. ℣. Blessed art thou, O Lord the God of our fathers: and worthy to be praised for ever. Alleluia.', 'r': 'Dan. 3, 52', 's': 'dra'},
   'op-g28-pent0s-al6': {'t': 'Alleluia. ℣. O praise the Lord, all ye nations: and praise him, all ye people. Alleluia.', 'r': 'Ps. 116, 1', 's': 'own'},
   'op-g28-gaudeamus-dianae': {'t': 'Let us all rejoice in the Lord, celebrating a festival day in honour of the holy Virgins: at whose solemnity the Angels rejoice and together praise the Son of God. (P.T. Alleluia, alleluia.) ℣. My heart hath uttered a good word: I speak my works to the king.', 'r': 'Ps. 44, 2', 's': 'own'},
+  'op-g28-c44cor-in': {'t': 'Go forth, ye daughters of Sion, and see king Solomon in the diadem, wherewith his mother crowned him in the day of his espousals, and in the day of the joy of his heart. ℣. My heart hath uttered a good word: I speak my works to the king.', 'r': 'Cant. 3, 11; Ps. 44, 2', 's': 'douay'},
+  'op-g28-c44cor-gr': {'t': 'Tell ye the daughters of Sion: Behold thy king cometh to thee, meek. ℣. He shall not be sad, nor troublesome: he shall not cry, neither shall his voice be heard abroad.', 'r': 'Matth. 21, 5; Isai. 42, 4. 2', 's': 'own'},
+  'op-g28-c44cor-al': {'t': 'Alleluia. ℣. Learn of me, because I am meek, and humble of heart: and you shall find rest to your souls.', 'r': 'Matth. 11, 29', 's': 'douay'},
+  'op-g28-c44cor-tr': {'t': 'But I am a worm, and no man: the reproach of men, and the outcast of the people. ℣. All they that saw me have laughed me to scorn: they have spoken with the lips, and wagged the head. ℣. I am poured out like water, and all my bones are scattered: my heart is become like wax melting in the midst of my bowels.', 'r': 'Ps. 21, 7-8. 15', 's': 'douay'},
+  'op-g28-c44cor-alp1': {'t': 'Alleluia. ℣. O Lord my God, I have cried to thee, and thou hast healed me: thou hast brought forth my soul from hell.', 'r': 'Ps. 29, 3-4', 's': 'douay'},
+  'op-g28-c44cor-alp2': {'t': 'Alleluia. ℣. Thou hast turned for me my mourning into joy: thou hast cut my sackcloth, and hast compassed me with gladness.', 'r': 'Ps. 29, 12', 's': 'douay'},
+  'op-g28-c44cor-of': {'t': 'O Lord God, in the simplicity of my heart I have joyfully offered all these things: and I have seen with great joy thy people offer thee their offerings: O God of Israel, keep this will of their heart, alleluia.', 'r': '1 Par. 29, 17-18', 's': 'own'},
+  'op-g28-c44cor-co': {'t': 'O taste, and see that the Lord is sweet: his mercy endureth for ever, alleluia.', 'r': 'Ps. 33, 9; Ps. 99, 5', 's': 'own'},
   'op-g28-raphael-gr': {'t': 'Praise ye the Lord from the heavens: praise ye him in the high places. ℣. Praise ye him, all his angels: praise ye him, all his hosts.', 'r': 'Ps. 148, 1-2', 's': 'douay'},
   'op-g28-gaudeamus-elisabeth': {'t': 'Let us all rejoice in the Lord, celebrating a festival day in honour of blessed Elizabeth: at whose solemnity the Angels rejoice and together praise the Son of God. ℣. My heart hath uttered a good word: I speak my works to the king.', 'r': 'Ps. 44, 2', 's': 'own'},
 }
@@ -72,6 +88,25 @@ MASSES = {
                             '"II. Allelúia, V. In die resurrectiónis, pag. 211. Offertorium Repléti sumus, et Communio Ego sum vitis, ut in die 25 '
                             'Aprilis" (the Alleluia, G28 pp. 211-212, and the Offertory, G28 p. 452, checked note by note against the 1928 scan: '
                             'they agree with the Graduale O.P. 1950). Preface of the Apostles.'}},
+  # Votive Mass of the Sacred Heart: all its chants are those of the feast, G28 pp. 363-368 (typeset from the 1928 scan,
+  # 3 Dec 2026; not on GregoBase: G50 has the 1929 Mass). Missale O.P. 1939 pp. 44*-46*
+  'C44cor': {'parts': {'in': ['op-g28-c44cor-in'], 'gr': ['op-g28-c44cor-gr'], 'al': ['op-g28-c44cor-al'],
+                       'of': ['op-g28-c44cor-of'], 'co': ['op-g28-c44cor-co']},
+             'season': {'lent': {'tr': ['op-g28-c44cor-tr']}, 'pasch': {'al': ['op-g28-c44cor-alp1', 'op-g28-c44cor-alp2']}},
+             'src': 'Graduale O.P. (1928), pp. 363-368 (djvu 192 right - 195 left), Feria VI. post Oct. Corporis Christi, Sanctissimi '
+                    'Cordis Jesu: Officium Egredímini (p. 363), Responsorium Dícite fíliæ Sion (p. 364), Allelúia V. Díscite a me (pp. '
+                    '364-365); "In Missis votivis. Post Septuagesimam, omisso Allelúia, dicitur sequens Tractus" Ego autem sum vermis (pp. '
+                    '365-366); "Tempore Paschali, omissis praecedentibus dicuntur Allelúia sequentia": V. Dómine Deus meus (pp. 366-367), '
+                    'V. Convertísti planctum (p. 367); Offertorium Dómine Deus in simplicitáte (pp. 367-368), Communio Gustáte (p. 368). '
+                    'Typeset from the 1928 scan for this site. Missale O.P. 1939, pp. 44*-46*',
+             'set': {'note': 'Missale O.P. (1939), pp. 44*-46*: De SS. Corde Jesu. \'Ubi (positis ponendis ad mentem Decretorum S. R. C.) '
+                             'cantatur aut etiam legitur Missa Votiva de SS. Corde Jesu, Feria sexta quae prima in unoquoque mense occurrit, '
+                             'dicatur cum Gloria in excelsis Deo, Credo, unica Oratione ... et in fine Missae Evangelio In principio erat '
+                             'Verbum. Coram Sanctissimo exposito omittatur Memoria de SS. Sacramento.\' The chants are those of the feast in '
+                             'the Graduale O.P. (1928), pp. 363-368, with its Tract for the votive Mass after Septuagesima and its two '
+                             'Alleluias for Paschaltide (typeset from the scan for this site). The Graduale prints no T. P. Alleluia after '
+                             'the Introit antiphon (the Missal has one). Preface of the Nativity (from Septuagesima to the Vigil of '
+                             'Pentecost that of the Cross).'}},
   # Votive Mass of the Angels (Joseph, 3 Dec 2026): the St Raphael Gradual (G28 pp. 589-590) and the Alleluia In conspectu
   # (G28 pp. 470-471 = G50 5176, checked note by note against the 1928 scan); the G28 has no votive Mass of the Angels
   'C61ang': {'parts': {'gr': ['op-g28-raphael-gr'], 'al': [5176]},

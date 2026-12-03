@@ -10,5 +10,21 @@
   "new": "I will rise, and will go about the city: in the streets and the broad ways I will seek him whom my soul loveth: I sought him, and I found him not. The watchmen who keep the city, found me: Have you seen him, whom my soul loveth? When I had a little passed by them, I found him whom my soul loveth: I held him: and I will not let him go, till I bring him into my mother’s house, and into the chamber of her that bore me. I adjure you, O daughters of Jerusalem, by the roes and the harts of the fields, that you stir not up, nor awake my beloved, till she please. Put me as a seal upon thy heart, as a seal upon thy arm, for love is strong as death, jealousy as hard as hell, the lamps thereof are fire and flames. Many waters cannot quench charity, neither can the floods drown it: if a man should give all the substance of his house for love, he shall despise it as nothing.",
   "src": "Douay-Rheims, Canticle of Canticles 3:2-5 and 8:6-7 (bible/en/Canticum Canticorum.txt); the Missal's Latin (M39, St Mary Magdalene, p33 530) is the Vulgate of these verses word for word (bible/la)",
   "why": "year_check 3 Dec 2026: the Lesson had no English at all"
+ },
+ {
+  "file": "data/masses.js",
+  "op": "add",
+  "path": [
+   "masses",
+   "S0205",
+   "parts",
+   "in",
+   0,
+   "m39text"
+  ],
+  "old": null,
+  "new": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ Agathæ Vírginis et Mártyris, de cujus passióne gaudent Angeli, et colláudant Fílium Dei. ℣. Ps. 44 Eructávit cor meum verbum bonum: dico ego ópera mea Regi. Glória Patri.",
+  "src": "M39 p. 376 (pdf 227), S. Agathae, Officium, read on the scan",
+  "why": "year_check 3 Dec 2026: the page showed 4291's \"beátæ N..., Vírginis\" on 5 Feb (both calendars); Joseph 27 Nov: print the Missal's text with the name (as S0420, S0504, S1008); no Dominican book prints the melody with this name"
  }
 ]

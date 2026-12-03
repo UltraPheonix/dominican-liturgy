@@ -205,3 +205,4 @@
 - St Pius X in the 1939 calendar: add him on 3 September with the Common the Ordo cites (Statuit, M39 18*) (Joseph).
 - Queenship as a votive Mass after Septuagesima: keep the Tract "Ego sum" (G50 p. 486) (Joseph).
 - Pushes: from now on push after every major task, once it is done (Joseph, 3 Dec 2026, 00:20).
+- For friars (Joseph, 3 Dec 2026): a weekday repeating the Sunday's Mass with the Office of the feria gets the full ferial prostrations (Caer. n. 787); in 1960 follow M65's Ritus for the friars' Communion (Ecce Agnus Dei, "Corpus Christi. Amen", no Confiteor, venia or prostration), the bow at Et incarnatus est, the Asperges, Flectamus genua and the incensing; at a Low Mass the friars stand for the last Gospel.

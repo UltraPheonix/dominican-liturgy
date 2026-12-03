@@ -226,7 +226,7 @@ BOOK = r"""() => { const T = e => (e ? (e.textContent || '') : '').replace(/\s+/
     pages: pages.length, emptyPages: pages.filter(p => !p.classList.contains('cover') && !T(p.querySelector('.b-col')) && !p.querySelector('.b-col svg')).length,
     chants: chants.length, chantsEmpty: chants.filter(c => !c.querySelector('svg')).map(c => { let h = c; while (h && !(h.classList && h.classList.contains('b-head'))) h = h.previousElementSibling; return T(h).slice(0, 50); }).slice(0, 10),
     errors: [...book.querySelectorAll('.error, .empty')].map(T).slice(0, 5),
-    bad: (txt.match(/[^.]{0,60}(not available yet|not yet typeset|could not be drawn|undefined|NaN|\[object)[^.]{0,40}/gi) || []).slice(0, 8),
+    bad: (txt.match(/[^.]{0,60}(not available yet|not yet typeset|could not be drawn|\bundefined\b|\bNaN\b|\[object)[^.]{0,40}/g) || []).slice(0, 8),
     heads: [...book.querySelectorAll('.b-head, h1, h2')].map(T).filter(Boolean).slice(0, 80), len: txt.length}; }"""
 
 

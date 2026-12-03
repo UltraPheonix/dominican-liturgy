@@ -111,6 +111,13 @@ body.append('<section class="rb-sec" id="colores"><h2>%s<span class="rb-h-en">%s
 for P in load(ORDER_AFTER):
     body.append('<h2 class="rb-ph" id="%s">%s<span class="rb-h-en">%s</span></h2>' % (P[0], E(P[1]), E(P[2])))
     part_html(P, toc, body)
+# the Caeremoniale O.P. 1869 (tools/caer/text/*.txt, tools/rubrics/caer.py); the book spells ae/oe as ligatures
+import caer
+_inc3 = set(INC2) | {x.replace('ae', 'æ').replace('oe', 'œ') for x in INC2} | {'Kyrie, eleison', 'Kyrie eleison', 'Gloria in excelsis', 'Asperges me', 'Ite, Missa est', 'Ite Missa est'}
+INC3_RE = re.compile('(?<![\\w>])(' + '|'.join(re.escape(x) for x in sorted(_inc3, key=len, reverse=True)) + ')(?![\\w<])')
+_ct, _cb = caer.html_parts(mark, INC3_RE, RUBTEXT)
+toc += _ct; body += _cb
+body.append(caer.SOURCES)
 
 page = '''<!DOCTYPE html>
 <html lang="en">
@@ -147,6 +154,7 @@ page = '''<!DOCTYPE html>
     .rb .rb-en .rb-inc { font-style: normal; }
     @media (max-width: 760px) { .rb .rb-pair { grid-template-columns: 1fr; gap: 4px; } .rb .rb-en { font-size: .92em; } }
     @media print { .rb .rb-toc { display: none; } .rb .rb-pair { break-inside: avoid; } }
+%s
   </style>
 </head>
 <body class="rb">
@@ -163,7 +171,7 @@ page = '''<!DOCTYPE html>
     <p class="rb-src">All the rubrics of the <i>Missale juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1939), in the order of the Missal:
       the defects in celebrating Mass, the preparation, the rite of Low Mass, the ceremonial of the ministers at the solemn and conventual
       Mass, Holy Communion, the general rubrics and the colours,
-      with an English translation.</p>
+      with an English translation; and the parts of the <i>Cæremoniale</i> of the Order (1869) that concern the Mass.</p>
     <p class="ai-note"><b>The English is an AI translation</b> (made with Claude) and has not yet been checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin. The Latin follows the Missal as printed, including the changes made to it up to
       1939; the later supplements and the reforms of 1955 and after are not included.</p>
     <ol class="rb-toc">%s</ol>
@@ -173,7 +181,7 @@ page = '''<!DOCTYPE html>
 <script src="js/ui.js"></script>
 </body>
 </html>
-''' % (''.join(toc), '\n    '.join(body))
+''' % (caer.CSS, ''.join(toc), '\n    '.join(body))
 open(os.path.join(ROOT, 'rubrics.html'), 'w', encoding='utf8').write(page)
 import json
 open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
