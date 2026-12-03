@@ -823,7 +823,7 @@
         if (!gos) para(h.la, {cls: 'pr i'});
         para(la, {cls: 'pr', max: 360});
       }
-      para(gos ? '℟. Laus tibi, Christe.' : '℟. Deo grátias.', {cls: 'pr'});
+      // no response after the Epistle or the Gospel in the Dominican rite (Joseph, 3 Dec 2026: no stray Deo gratias / Laus tibi)
       return;
     }
     heading(gos ? 'Gospel · Evangelium' : (r.type === 'Lesson' ? 'Lesson · Lectio' : 'Epistle · Epistola'), shortRef(r.ref));
@@ -832,7 +832,6 @@
     if (gos) pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. ℣. ' + h.la + ' ℟. Glória tibi, Dómine.', '℣. The Lord be with you. ℟. And with thy spirit. ℣. ' + h.en + ' ℟. Glory be to thee, O Lord.');
     else pair(h.la, h.en, {cls: 'i'});
     pair(la, en);
-    pair(gos ? '℟. Laus tibi, Christe.' : '℟. Deo grátias.', gos ? '℟. Praise be to thee, O Christ.' : '℟. Thanks be to God.');
   }
   function preface() {
     var name = A.prefaceOf(S.key, S.date); if (!name) return;

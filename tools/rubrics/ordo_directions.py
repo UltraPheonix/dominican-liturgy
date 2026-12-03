@@ -520,7 +520,7 @@ A['end'] = [
   r('He goes to the Gospel corner.', None, ['modus-xv-2', 'varia-iv-1'], 'req'),
   r('The acolytes hold their lighted candles; the deacon and subdeacon stand at the priest’s left for the last Gospel.', MC, 'ministri-xx-2'),
   r('At the Gospel side he signs the altar with his thumb, and himself on the forehead, lips and breast; he genuflects at Et Verbum caro factum est:', None, 'modus-xv-3'),
-  X(E, 'Dóminus vobíscum'), X(E, 'Et cum spíritu'), X(E, 'Inítium'), X(E, 'Glória tibi'), X(E, 'In princípio'), X(E, 'Deo grátias'),
+  X(E, 'Dóminus vobíscum'), X(E, 'Et cum spíritu'), X(E, 'Inítium'), X(E, 'Glória tibi'), X(E, 'In princípio'),
   r('He makes a fitting reverence to the Pope.', None, 'varia-iii-7', 'pope'),
   r('He makes a fitting reverence to the Bishop.', None, 'varia-iii-7', 'bp'),
   r('At the middle he folds the corporal, covers the chalice, bows to the cross, covers his head, and takes the chalice; below the lowest step he bows profoundly, and returns to the sacristy saying the Benedicite.', LS, 'modus-xv-4', '!sac'),

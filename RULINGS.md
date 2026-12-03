@@ -62,3 +62,9 @@
 10. 2 Jan. (Bl. Stephana), Prime's short responsory with the double Alleluia: Joseph doesn't know: research it in the Dominican books and decide by them.
 11. 1954 Office, Prime's versicle: use the 1924 Psalter's "Exsurge Domine adjuva nos" (p. 22), not Divinum Officium's.
 12. The 25 April last Gospel: Joseph doesn't know: research it.
+
+## 3 Dec 2026, 14:59 (Joseph): "There's no Deo gratias in the Dominican rite, some strays were let in"
+- Removed: "R. Deo gratias" after the Last Gospel (data/ordo.js, both forms) and, in the booklets, the responses after the
+  Epistle ("Deo gratias") and the Gospel ("Laus tibi, Christe"). Kept: the "R. Deo gratias" that the Kyriale prints under
+  the Ite missa est / Benedicamus Domino (Graduale O.P. 1928 p. 126* etc.), and the Office's printed responses.
+- Booklet glitch "De- o no stro.": the common Preface (solemn tone) had a half bar inside "nostro" (op-m39-praef-communis-solemn).
