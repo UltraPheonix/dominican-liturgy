@@ -85,14 +85,15 @@
   }
   if (document.readyState !== 'loading') report(); else document.addEventListener('DOMContentLoaded', report);
 
-  // Feedback, apart from "Report an error" (Joseph, 3 Dec 2026, 23:32: "Feedback is not an error, they should be different"): asked once, the first time the site is opened: a small card at the bottom right,
+  // Feedback, apart from "Report an error" (Joseph, 3 Dec 2026, 23:32: "Feedback is not an error, they should be different"): a small card at the bottom right,
   // easy to close; "Send feedback" opens the reader's email. Not in a booklet's preview or print, nor when printing
   function feedback() {
-    try { if (localStorage.getItem('fbAsked')) return; } catch (e) { return; }
+    // on every visit (Joseph, 3 Dec 2026, 23:40), once: closed, it stays closed until the site is next opened
+    try { if (sessionStorage.getItem('fbAsked')) return; } catch (e) { return; }
     if (/[?&](embed|print|autoprint)=1/.test(location.search) || window.self !== window.top) return;
     setTimeout(function () {
       if (document.getElementById('fbCard')) return;
-      var done = function () { try { localStorage.setItem('fbAsked', '1'); } catch (e) {} c.classList.add('fb-away'); setTimeout(function () { c.remove(); }, 260); };
+      var done = function () { try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {} c.classList.add('fb-away'); setTimeout(function () { c.remove(); }, 260); };
       var c = document.createElement('aside');
       c.id = 'fbCard'; c.className = 'fb-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'fbTitle');
       c.innerHTML = '<button type="button" class="fb-x" aria-label="Close">×</button>' +

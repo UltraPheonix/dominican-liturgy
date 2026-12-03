@@ -2643,12 +2643,24 @@
       if (/^Dóminus vobíscum\.$/.test(la) && nx(i, /^Et cum spíritu tuo\.$/)) { o.push({g: '7339', nd: 1, en: 'The Lord be with you. ℟. And with thy spirit.'}); i++; continue; }
       if (/^Orémus\.$/.test(la)) { o.push({g: 'op-h-oremus', nd: 1, en: 'Let us pray.'}); continue; }
       if (/^Sequéntia sancti Evangélii/.test(la) && nx(i, /^Glória tibi/) && window.OPMassTones) {
-        var b = gospelBook(), g = b && OPMassTones.sequentia(b);
+        // Readings in English: the announcement in English on the same notes, after the Dóminus vobíscum, which stays in
+        // Latin (Joseph, 3 Dec 2026, 23:38: "The lord be with you always in Latin")
+        var b = gospelBook(), g = b && (readEn() ? seqEn(b) : OPMassTones.sequentia(b));
         if (g) { o.push({gabc: g, en: 'The continuation of the holy Gospel according to ' + EV_EN[b] + '. ℟. Glory be to thee, O Lord.'}); i++; continue; }
       }
       o.push(l);
     }
     return o;
+  }
+
+  // the announcement of the Gospel in English (BETA), on the notes of "Sequéntia sancti Evangélii secúndum N." (Graduale
+  // O.P. 1950, p. 147*): the reciting note, RE before the last words of the first half, "Evangélii" FA MI MI MI FA as
+  // "ho-ly Gos-pel" FA MI MI FA; MI from the accent of the name; the answer MI from its last accent
+  function seqEn(b) {
+    var N = {Matthæus: 'Mat(g)thew.(g)', Marcus: 'Mark.(g)', Lucas: 'Luke.(g)', Joannes: 'John.(g)', Ioannes: 'John.(g)'}[b];
+    if (!N) return null;
+    return '(f3) The(h) con(h)ti(h)nu(h)a(h)tion(h) of(h) the(f) ho(h)ly(g) Gos(g)pel(h) (;) ac(h)cor(h)ding(h) to(h) ' + N + ' (::) ' +
+      '<sp>R/</sp>. Glo(h)ry(h) be(h) to(h) thee,(h) O(g) Lord.(g) (::)';
   }
 
   // ---------------------------------------------------------------- 2nd and 3rd prayers
