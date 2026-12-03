@@ -26,7 +26,16 @@ OV = {
     'pharisee': (['phar', 'i', 'see'], 0), 'galilee': (['gal', 'i', 'lee'], 0), 'capharnaum': (['ca', 'phar', 'na', 'um'], 1),
     'juda': (['ju', 'da'], 0), 'judea': (['ju', 'de', 'a'], 1), 'judaea': (['ju', 'dae', 'a'], 1), 'isaias': (['i', 'sa', 'i', 'as'], 2),
     'jeremias': (['jer', 'e', 'mi', 'as'], 2), 'elias': (['e', 'li', 'as'], 1), 'eliseus': (['el', 'i', 'se', 'us'], 2),
-    'moses': (['mo', 'ses'], 0), 'jesus': (['je', 'sus'], 0), 'christ': (['christ'], 0), 'god': (['god'], 0),
+    'moses': (['mo', 'ses'], 0),
+    # the psalter (data/en_stress_ps.js): words the dictionary lacks
+    'favourable': (['fa', 'vour', 'a', 'ble'], 0), 'favourably': (['fa', 'vour', 'a', 'bly'], 0), 'housetop': (['house', 'top'], 0),
+    'iniquitously': (['i', 'ni', 'qui', 'tous', 'ly'], 1), 'inmost': (['in', 'most'], 0), 'prevaricators': (['pre', 'va', 'ri', 'ca', 'tors'], 1),
+    'putrified': (['pu', 'tri', 'fied'], 0), 'sepulchres': (['se', 'pul', 'chres'], 0), 'skilfulness': (['skil', 'ful', 'ness'], 0),
+    'suppliants': (['sup', 'pli', 'ants'], 0), 'turtledove': (['tur', 'tle', 'dove'], 0), 'uncreated': (['un', 'cre', 'a', 'ted'], 2),
+    'unmoveable': (['un', 'move', 'a', 'ble'], 1), 'unsatiable': (['un', 'sa', 'ti', 'a', 'ble'], 1), 'blaspheme': (['blas', 'pheme'], 1),
+    'chastisements': (['chas', 'tise', 'ments'], 1), 'curdled': (['cur', 'dled'], 0), 'enkindled': (['en', 'kin', 'dled'], 1),
+    'manacles': (['ma', 'na', 'cles'], 0), 'plenteous': (['plen', 'te', 'ous'], 0), 'withholden': (['with', 'hol', 'den'], 1),
+    'gomorrha': (['go', 'mor', 'rha'], 1), 'ephrata': (['eph', 'ra', 'ta'], 0), 'philisthiim': (['phi', 'lis', 'thi', 'im'], 1), 'jesus': (['je', 'sus'], 0), 'christ': (['christ'], 0), 'god': (['god'], 0),
 }
 for w, sp in {'wherewith': 'where-with|1', 'whereunto': 'where-un-to|1', 'sepulchre': 'sep-ul-chre|0', 'soever': 'so-ev-er|1',
     'hireling': 'hire-ling|0', 'housetops': 'house-tops|0', 'kinsmen': 'kins-men|0', 'prophesy': 'proph-e-sy|0',
@@ -150,42 +159,45 @@ for k, rs in D.items():
                 b = bare(w)
                 if b and re.search('[a-z]', b): words[b] += 1
 
-out, fall, mism = {}, [], []
-for w in sorted(words):
-    if w in OV:
-        parts, acc = OV[w]; sec = -1
-    else:
-        pr = CMU.get(w) or CMU.get(w.replace("'", '')) or CMU.get(re.sub(r'our(s|ed|er|ers|ing)?$', r'or\1', w)) or CMU.get(re.sub(r'is(e|ed|es|ing)$', r'iz\1', w))
-        if not pr and re.search(r"(eth|est)$", w):
-            # archaic verb endings: the stem's stress, + one unstressed syllable (believeth, comest)
-            stem = w[:-3]
-            for cand in (stem, stem + 'e', stem[:-1] if len(stem) > 2 and stem[-1] == stem[-2] else None):
-                if cand and CMU.get(cand):
-                    ph = CMU[cand][0]; st = [int(p[-1]) for p in ph if p[-1].isdigit()]
-                    pr = [ph + ['EH0', 'TH']]; break
-        if pr:
-            st = [int(p[-1]) for p in pr[0] if p[-1].isdigit()]
-            n = len(st); acc = st.index(1) if 1 in st else 0
-            sec = next((i for i, x in enumerate(st) if x == 2 and i < acc - 1), -1)
-            if n == 1: parts = [w]
-            else:
-                cand = [vgroups(w), HY2.inserted(w).split('-'), HY.inserted(w).split('-')]   # the onset rule first (ci-ty, pro-phets)
-                parts = next((c for c in cand if len(c) == n), None)
-                if not parts:
-                    orth = vgroups(w)
-                    if len(orth) == n - 1 and re.search(r"(sm|sms|ire|ires|ired|iring|our|ours|oured)$", w):
-                        acc = min(acc, len(orth) - 1); parts = orth          # bap-tism, de-sire: the written syllables
-                    else: parts = fit(orth, n); mism.append(w + ':' + '-'.join(parts))
+def analyse_words(words):
+    out, fall, mism = {}, [], []
+    for w in sorted(words):
+        if w in OV:
+            parts, acc = OV[w]; sec = -1
         else:
-            parts, acc = (None, 0) if re.search(r'(ias|ius|eus|iel|ael)$', w) else stemmed(w)
-            if parts is None:
-                parts = vgroups(w, True); n = len(parts); acc = guess_stress(n, w, parts)
-                fall.append('%s\t%s\t%d\t%d' % (w, '-'.join(parts), acc, words[w]))
-            sec = -1
-    if len(parts) > 1 or w in OV:
-        out[w] = '-'.join(parts) + '|' + str(acc) + ('|' + str(sec) if sec >= 0 else '')
-    elif re.search(r"[aeiouy][^aeiouy]*[aeiouy]", w):
-        out[w] = 1          # a monosyllable whose spelling looks like two (passed, whole, waves, moved)
+            pr = CMU.get(w) or CMU.get(w.replace("'", '')) or CMU.get(re.sub(r'our(s|ed|er|ers|ing)?$', r'or\1', w)) or CMU.get(re.sub(r'is(e|ed|es|ing)$', r'iz\1', w))
+            if not pr and re.search(r"(eth|est)$", w):
+                # archaic verb endings: the stem's stress, + one unstressed syllable (believeth, comest)
+                stem = w[:-3]
+                for cand in (stem, stem + 'e', stem[:-1] if len(stem) > 2 and stem[-1] == stem[-2] else None):
+                    if cand and CMU.get(cand):
+                        ph = CMU[cand][0]; st = [int(p[-1]) for p in ph if p[-1].isdigit()]
+                        pr = [ph + ['EH0', 'TH']]; break
+            if pr:
+                st = [int(p[-1]) for p in pr[0] if p[-1].isdigit()]
+                n = len(st); acc = st.index(1) if 1 in st else 0
+                sec = next((i for i, x in enumerate(st) if x == 2 and i < acc - 1), -1)
+                if n == 1: parts = [w]
+                else:
+                    cand = [vgroups(w), HY2.inserted(w).split('-'), HY.inserted(w).split('-')]   # the onset rule first (ci-ty, pro-phets)
+                    parts = next((c for c in cand if len(c) == n), None)
+                    if not parts:
+                        orth = vgroups(w)
+                        if len(orth) == n - 1 and re.search(r"(sm|sms|ire|ires|ired|iring|our|ours|oured)$", w):
+                            acc = min(acc, len(orth) - 1); parts = orth          # bap-tism, de-sire: the written syllables
+                        else: parts = fit(orth, n); mism.append(w + ':' + '-'.join(parts))
+            else:
+                parts, acc = (None, 0) if re.search(r'(ias|ius|eus|iel|ael)$', w) else stemmed(w)
+                if parts is None:
+                    parts = vgroups(w, True); n = len(parts); acc = guess_stress(n, w, parts)
+                    fall.append('%s\t%s\t%d\t%d' % (w, '-'.join(parts), acc, words[w]))
+                sec = -1
+        if len(parts) > 1 or w in OV:
+            out[w] = '-'.join(parts) + '|' + str(acc) + ('|' + str(sec) if sec >= 0 else '')
+        elif re.search(r"[aeiouy][^aeiouy]*[aeiouy]", w):
+            out[w] = 1          # a monosyllable whose spelling looks like two (passed, whole, waves, moved)
+    return out, fall, mism
+out, fall, mism = analyse_words(words)
 
 open('data/en_stress.js', 'w', encoding='utf-8').write(
     '/* English syllables and stress of the words of the Mass readings (Douay-Rheims), built by tools/enchant/build_stress.py\n'
@@ -197,3 +209,25 @@ os.makedirs('tools/check/out', exist_ok=True)
 open('tools/check/out/en_fallback.txt', 'w').write('word\tsplit\tstress\tcount\n' + '\n'.join(fall) + '\n')
 print('words', len(words), 'listed', len(out), 'fallback', len(fall), 'forced splits', len(mism), 'bytes', os.path.getsize('data/en_stress.js'))
 print('forced sample', mism[:25])
+
+# the words of the English psalter (data/psalter_en.js, the psalm-tone tool) that the readings do not have: a second file,
+# loaded only by psalms.html, so that data/en_stress.js stays as it is
+P = 'data/psalter_en.js'
+if os.path.exists(P):
+    ps = open(P, encoding='utf-8').read()
+    PS = json.loads(ps[ps.index('['):ps.rindex(']') + 1])
+    pw = collections.Counter()
+    for x in PS:
+        for v in x[3]:
+            for w in re.split(r"[\s\-—–]+", v[1]):
+                b = bare(w)
+                if b and re.search('[a-z]', b) and b not in words: pw[b] += 1
+    for g in ('Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.').split():
+        b = bare(g)
+        if b and b not in words: pw[b] += 1
+    o2, f2, m2 = analyse_words(pw)
+    open('data/en_stress_ps.js', 'w', encoding='utf-8').write(
+        '/* English syllables and stress of the words of the psalter not in data/en_stress.js (tools/enchant/build_stress.py) */\n'
+        'window.EN_STRESS = Object.assign(window.EN_STRESS || {}, ' + json.dumps(o2, ensure_ascii=False, separators=(',', ':')) + ');\n')
+    open('tools/check/out/en_fallback_psalter.txt', 'w').write('word\tsplit\tstress\tcount\n' + '\n'.join(f2) + '\n')
+    print('psalter words', len(pw), 'listed', len(o2), 'fallback', len(f2), 'bytes', os.path.getsize('data/en_stress_ps.js'))

@@ -11,7 +11,7 @@
     (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  var LIB = ['rubrics.html', 'prayers.html', 'processions.html', 'about.html', 'library.html'];
+  var LIB = ['rubrics.html', 'prayers.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
   var TABS = [['index.html', 'Mass', './'], ['office.html', 'Office', 'office.html'], ['holyweek.html', 'Holy Week', 'holyweek.html'],
     ['booklet.html', 'Booklets', 'booklet.html'], ['library.html', 'Library', 'library.html']];
   function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'library.html' && LIB.indexOf(path) >= 0); }
@@ -23,7 +23,7 @@
   if (LIB.indexOf(path) >= 0) {
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
-    [['library.html', 'Chants'], ['rubrics.html', 'Rubrics of the Missal'], ['rubrics.html#caer', 'Cæremoniale 1869'], ['processions.html', 'Processionarium'],
+    [['library.html', 'Chants'], ['psalms.html', 'Psalm tones'], ['rubrics.html', 'Rubrics of the Missal'], ['rubrics.html#caer', 'Cæremoniale 1869'], ['processions.html', 'Processionarium'],
      ['prayers.html', 'Prayers of the priest'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources']].forEach(function (t) {
       var a = el('a', {href: t[0]}); a.innerHTML = t[1];
       if (t[0] === path) a.setAttribute('aria-current', 'page');
@@ -52,6 +52,10 @@
       (window.SEARCH ? Promise.resolve() : add('data/search.js')).then(function () { return window.LIBRARY_IX ? null : add('data/library_ix.js'); }).then(function () {
         var rows = (window.SEARCH || []).slice();
         (window.LIBRARY_IX || []).forEach(function (c) { rows.push(['Chant', c[1], [c[2], c[3] && /^[1-8]$/.test(c[3]) ? 'mode ' + c[3] : '', c[4]].filter(Boolean).join(' · '), 'library.html#c=' + encodeURIComponent(c[0])]); });
+        // the psalm-tone tool (psalms.html): the page, every psalm, the Gospel canticles
+        rows.push(['Page', 'Psalm tones', 'any psalm or canticle in any Dominican tone; how the psalms are sung', 'psalms.html']);
+        for (var pn = 1; pn <= 150; pn++) rows.push(['Psalm tone', 'Psalm ' + pn, 'set to a Dominican psalm tone', 'psalms.html#ps=' + pn]);
+        [['232', 'Magnificat'], ['231', 'Benedictus'], ['233', 'Nunc dimittis']].forEach(function (c) { rows.push(['Psalm tone', c[1], 'the canticle set to a Dominican psalm tone', 'psalms.html#ps=' + c[0]]); });
         ok(rows);
       });
     });

@@ -294,38 +294,9 @@
     }
     return gabcCache[id];
   }
-  // The Introit sung in full: antiphon, psalm verse, the whole Glória Patri in the Introit tone of its mode (Graduale O.P. pp. IX-XI,
-  // data/introit_gp.js), then the antiphon again. In Passiontide and at Masses for the dead there is no Glória Patri: the antiphon is
-  // repeated straight after the verse. The books print only "Glória Patri. E u o u a e"; GregoBase files differ in how they mark the verse.
-  function fullIntroit(body, header, key) {
-    var GP = window.INTROIT_GP; if (!GP || !body) return body;
-    var clef = (/^\s*\(([cf]b?[1-4])\)/.exec(body) || [])[1]; if (!clef) return body;
-    if (/repetitur|<i>[^<]*(Ant|Repet)\.?<\/i>/i.test(body)) return body;                   // the book already shows the repetition
-    var vm = /(<sp>V\/<\/sp>\.?|\bV\/\.|<i>Ps\.<\/i>)/.exec(body), ant;
-    var g = /\(::\)\s*(?:<eu>)?\s*Gl[oó]\([^)]*\)\s*ri\([^)]*\)\s*a[.,]?\(/.exec(body);
-    if (vm) ant = body.slice(0, vm.index).replace(/\s*\(::\)\s*$/, '');
-    else {                                                // no verse sign: the antiphon ends at the double bar before the verse's own
-      var bars = [], re = /\(::\)/g, m; while ((m = re.exec(body)) && (!g || m.index <= g.index)) bars.push(m.index);
-      if (bars.length < 2) return body; ant = body.slice(0, bars[bars.length - 2]);
-    }
-    ant = ant.replace(/^\s*\([cf]b?[1-4]\)\s*/, '').replace(/\s+$/, '');
-    if (!/\(::\)\s*$/.test(ant)) ant += ' (::)';
-    var verse = g ? body.slice(0, g.index) + '(::)' : body.replace(/\s+$/, '');
-    if (!/\(::\)\s*$/.test(verse)) return body;
-    // (Quad5f is the Compassion of Our Lady, not a Mass de Tempore: it keeps the Gloria Patri, Rubr. gen. IX.1)
-    var noGP = (/^Quad[56]/.test(key || '') && key !== 'Quad5f') || /^\s*\([cf]b?[1-4]\)\s*R[eé]\(/.test(body) || /^(?:C114|S1102)/.test(key || '');
-    var mode = parseInt(header && header.mode, 10), gp = GP[mode];
-    if (!noGP && !gp) return body;
-    // the Gloria Patri and the repeat continue on the same staff: a clef is drawn again only where it changes
-    var gpClef = gp && (/^\s*\(([cf]b?[1-4])\)/.exec(gp) || [])[1];
-    if (gpClef === clef) gp = gp.replace(/^\s*\([cf]b?[1-4]\)\s*/, '');
-    // the repeat is written as in the Graduale: 'Ant.' and the incipit up to the asterisk (Joseph, 25 Nov.)
-    // (the Dominican Graduale marks the end of the intonation with a double bar instead of an asterisk)
-    var star = ant.search(/\*\s*\(/); if (star < 0) { star = ant.search(/\(::\)/); if (star === ant.search(/\(::\)\s*$/)) star = -1; }
-    var inc = star > 0 ? ant.slice(0, star).replace(/\s+$/, '') + ' (::)' : ant;
-    inc = inc.replace(/^(\s*)([^\s(]+)\(/, '$1<i>Ant.</i>() $2(');
-    return verse + (noGP ? '' : ' ' + gp.replace(/\s+$/, '')) + (gpClef && gpClef !== clef && !noGP ? ' (' + clef + ') ' : ' ') + inc;
-  }
+  // The Introit sung in full (antiphon, verse, the whole Glória Patri, the antiphon again): js/introit.js, shared with the
+  // chant library
+  function fullIntroit(body, header, key) { return window.OPIntroit ? OPIntroit.full(body, header, key) : body; }
   function splitGabc(text) {
     var i = text.indexOf('%%');
     var head = i >= 0 ? text.slice(0, i) : '', body = i >= 0 ? text.slice(i + 2) : text;

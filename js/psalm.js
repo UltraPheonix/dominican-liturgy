@@ -29,7 +29,10 @@
             term: {F: "f gh 'g fr f"}, def: 'F'},
     'VII': {clef: 'c3', inton: 'h hi', tenor: 'i', flex: "'i hr h", med: "'k jr j 'i jr j", sol: "'ik jr j 'ji ij", solAnt: 'j',
             term: {a: "'j ir i 'h hr gf", d: "'j ir i 'h hr gi"}, def: 'd'},
-    'VIII':{clef: 'c4', inton: 'g h', tenor: 'j', flex: "'j hr h", med: "'k jr j", sol: "ih ij j 'ij ir i", solClef: 'c3', solTenor: 'i', solInton: 'f g fi',
+    // VIII solemn: the mediation of the Gospel canticles recites on the tenor of the tone (ut, j); it was written a step
+    // high under a c3 clef of its own, so that the verse changed clef and reciting note at the asterisk (Joseph, 3 Dec 2026:
+    // "The Magnificat looks wrong clef wise"); the same intervals, on the tone's own clef and tenor
+    'VIII':{clef: 'c4', inton: 'g h', tenor: 'j', flex: "'j hr h", med: "'k jr j", sol: "ji jk k 'jk jr j", solInton: 'g h gj',
             term: {G: "i j 'h gr g", c: "h j 'k jr j"}, def: 'G'},
     'PER': {clef: 'c4', inton: 'ixhi', tenor: 'h', flex: "'h gr g", med: "i h 'g fr f",
             inton2: 'ixhi', tenor2: 'g', term: {'': "d 'f fr ed"}, def: ''}
@@ -107,6 +110,16 @@
     return syl;
   }
 
+  // English (the psalm-tone tool's English option, an adaptation: no Dominican book gives the tones in English): the
+  // syllables and stresses of js/entone.js (OPEnglish.syls, data/en_stress.js), in the records analyse() returns. An
+  // unstressed monosyllable (the, of, and) has no accent; a stressed one at the end keeps its own (the Lord).
+  function analyseEn(text) {
+    var E = window.OPEnglish; if (!E) return analyse(text);
+    return E.syls(text).map(function (x) {
+      return {t: x.t, word: x.w, first: x.first, last: x.last, acc: !!x.a, mono: x.mono, sec: x.sec >= 0 && x.wi === x.sec};
+    });
+  }
+
   // ---------------------------------------------------------------- cadences
   function parseCadence(str, ant) {
     var toks = str.trim().split(/\s+/).map(function (t) {
@@ -163,13 +176,14 @@
 
   // ---------------------------------------------------------------- a verse
   // automatic flex when the first half is long and has a natural pause (the 1962 text carries no †)
-  function flexAt(half) {
-    var syl = analyse(half);
+  function flexAt(half, an) {
+    an = an || analyse;
+    var syl = an(half);
     if (syl.length < 20) return -1;
     var re = /[,;:](?=\s)/g, m, best = -1, words = 0, total = half.split(/\s+/).length;
     while ((m = re.exec(half))) {
       var before = half.slice(0, m.index + 1);
-      var nb = analyse(before).length;
+      var nb = an(before).length;
       if (nb >= 7 && syl.length - nb >= 7) best = m.index + 1;
     }
     return best;
@@ -187,12 +201,23 @@
   // point one verse: returns [{half: 1|2, t, note, role}] for each syllable, with markers
   function pointVerse(text, tone, opts) {
     opts = opts || {};
-    var T = tone.T, parts = text.split(/\s*\*\s*/), out = [];
+    var T = tone.T, parts = text.split(/\s*\*\s*/), out = [], AN = opts.en ? analyseEn : analyse;
     var h1 = parts[0] || '', h2 = parts.slice(1).join(' ');
     if (!h2) { h2 = h1; h1 = ''; }
     function run(half, cad, ten, inton, mark) {
       if (!half) return;
-      var syl = analyse(half), f = fit(syl, cad, ten);
+      var syl = AN(half), virt = 0, L0 = syl.length;
+      // English: a stressed last syllable (the Lord, right hand, rejoiced) takes the last accent, and the
+      // notes after it are sung on it, as one neume
+      if (opts.en && L0 && syl[L0 - 1].acc && cad.accs.length) {
+        virt = cad.accs[cad.accs.length - 1].after.length;
+        for (var vi = 0; vi < virt; vi++) syl.push({t: '', word: -1, first: true, last: true, acc: false, mono: true});
+      }
+      var f = fit(syl, cad, ten);
+      if (virt) {
+        f.notes[L0 - 1] = f.notes.slice(L0 - 1).join('');
+        f.notes.length = L0; f.roles.length = L0; syl.length = L0;
+      }
       if (inton) {
         var it = inton.split(' ');
         for (var i = 0; i < it.length && i < syl.length && f.roles[i] === 'ten'; i++) { f.notes[i] = it[i]; f.roles[i] = 'int'; }
@@ -200,10 +225,10 @@
       syl.forEach(function (s, i) { out.push({t: s.t, first: s.first, last: s.last, note: f.notes[i], role: f.roles[i]}); });
       if (mark) out.push({mark: mark});
     }
-    var fl = opts.noFlex || opts.solemn ? -1 : flexAt(h1);
-    if (opts.inton && /^\s*Magn[ií]ficat\s*$/i.test(h1.replace(/[^A-Za-zÀ-ÿ ]/g, ''))) {
+    var fl = opts.noFlex || opts.solemn ? -1 : flexAt(h1, AN);
+    if (opts.inton && !opts.en && /^\s*Magn[ií]ficat\s*$/i.test(h1.replace(/[^A-Za-zÀ-ÿ ]/g, ''))) {
       // the first verse of the Magnificat: the intonation only, without a mediation
-      var ms = analyse(h1), it0 = (T.solInton && opts.solemn ? T.solInton : T.inton).split(' ');
+      var ms = AN(h1), it0 = (T.solInton && opts.solemn ? T.solInton : T.inton).split(' ');
       if (opts.solemn && T.solClef) out.solClef = T.solClef;
       ms.forEach(function (x, i) { out.push({t: x.t, first: x.first, last: x.last, note: it0[i] || (opts.solemn && T.solTenor) || T.tenor, role: i < it0.length ? 'int' : 'ten'}); });
       out.push({mark: '*'});
@@ -289,6 +314,6 @@
   }
 
   window.OPPsalm = {TONES: TONES, toneOf: toneOf, analyse: analyse, syllabify: syllabify, fit: fit, parseCadence: parseCadence,
-                    pointVerse: pointVerse, verseGabc: verseGabc, verseHtml: verseHtml, chooseDiff: chooseDiff, noteNames: noteNames};
+                    pointVerse: pointVerse, analyseEn: analyseEn, verseGabc: verseGabc, verseHtml: verseHtml, chooseDiff: chooseDiff, noteNames: noteNames};
   if (typeof module !== 'undefined') module.exports = window.OPPsalm;
 })();

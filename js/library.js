@@ -195,6 +195,13 @@
       src.textContent = g;
       score.innerHTML = '';
       var body = g.indexOf('%%') >= 0 ? g.split('%%').slice(1).join('%%') : g;
+      // an Introit is shown as it is sung: with the whole Glória Patri and the antiphon repeated (js/introit.js); for the
+      // Masses of Passiontide and for the dead, without it, as the Mass page gives it
+      if (c.type === 'Introitus' && window.OPIntroit) {
+        var keys = c.uses.filter(function (u) { return u[0] !== '_page'; }).map(function (u) { return u[0]; });
+        var k0 = keys.filter(function (k) { return !(/^Quad[56]/.test(k) && k !== 'Quad5f') && !/^(?:C114|S1102)/.test(k); })[0] || keys[0] || '';
+        body = OPIntroit.full(body.trim(), {mode: c.mode}, k0);
+      }
       if (window.OPChant) OPChant.render(score, body.trim(), {dropCap: true, label: nice(c.type).split(' ')[0], mode: c.mode, keepTP: true});
     }).catch(function () { score.innerHTML = ''; score.appendChild(el('p', {class: 'error', text: 'The score could not be loaded.'})); });
     window.scrollTo(0, 0);
