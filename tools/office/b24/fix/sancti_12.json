@@ -1,0 +1,41 @@
+{
+ "_about": "Breviarium S.O.P. 1924, Proprium Sanctorum (December): proper texts read by eye on the page. Key = data/kalendar39.js key.",
+ "S1201b": {
+  "title": "B. Joannis a Vercellis Conf. Ord. Præd.",
+  "rank": "Duplex",
+  "pages": "pp. 968-969 (djvu 522)",
+  "common": "conf",
+  "names": {
+   "nom": "Joánnes",
+   "gen": "Joánnis",
+   "dat": "Joánni",
+   "acc": "Joánnem",
+   "voc": "Joánnes"
+  },
+  "oratio": "Deus qui beátum Joánnem mirábili prudéntia et fortitúdine claréscere voluísti; ipso interveniénte, concéde ut família tua semper et ubíque salúbri regímine gubernétur. Per.",
+  "l4": "Joánnes, quem antíqui scriptóres álii de Vercéllis, álii de Moxo, aut étiam de gente Garbélla passim dixérunt, in fínibus diœcésis Vercellénsis, ineúnte sæculo tértio décimo, ortum hábuit. Exácta puerítia, cum præstantíssimi ingénii specímina matúre præbuísset, adoléscens Lutétiam Parisiórum, studiórum causa, missus, brevi ex discípulo magíster factus, in celebérrima illa Universitáte Jus Románum et Pontifícium públice dócuit. In pátriam revérsus, dum Vercéllis utríque Juri tradéndo incúmberet, ad altióra vocátus, beáto Jordáno divínitus incitánte, Ordini Prædicatórum nomen dedit. Bonóniæ, ad sepúlcrum sancti Domínici Patris, reguláris vitæ disciplínam novítius excóluit, ac pleno hausit péctore. Ejus sapiéntia et virtúte perspécta, Vercéllis in ipso cœnóbio, ad quod fundándum vénerat, Prior constitúitur, et inde, tamquam Magístri Humbérti Vicárius in Hungáriam destinátus, ejus vices magna cum laude gessit. Quo múnere perfúnctus, Bononiénsis cœnóbii Prior eléctus est, ac paulo post in Província Lombardíæ Fratrum regímini præféctus.",
+  "l5": "In Magístrum totíus Ordinis assúmptus, annos fere vigínti, sodálibus pietátis cultu, morum austeritáte et actiónis prudéntia in exémplum elúxit. Fratrum cœnóbia, per Európam longe latéque dissemináta, suo inníxus báculo pedes lustrávit. Annuis comítiis, quæ Capítula generália vocant, assíduus, ipse móderans ubíque sanctíssimis légibus regulárem disciplínam fórtiter asséruit. Apud príncipes et sacrórum antístites magni semper hábitus, Románis Pontifícibus in perárduis Christiánæ reipúblicæ negótiis adjuménto fuit. Commissárius enim ad reconciliándas Itáliæ urbes, et hæréticæ pravitátis Inquisítor apud Vénetos ab Innocéntio Quarto deléctus est, Apostólicus Procurátor sacræ expeditiónis Cruce signatórum contra infidéles ab Urbáno Quarto constitútus, Núntius pacis apud respúblicas Venetiárum, Génuæ, Pisárum, Floréntiæ et Bonóniæ a beáto Gregório Décimo destinátus, ac tandem Legátus ad reges Fránciæ et Castéllæ a Joánne Vigésimo et Nicoláo Tértio missus, ut dissidéntium ánimos ad pacem compóneret. Cleménti Quarto a consíliis adscítus, ei moriénti ceu fidíssimus solátor ástitit.",
+  "l6": "Sancti Domínici fílius vere amantíssimus, marmóream arcam, sculptis imagínibus insígnem, Bonóniæ exstruéndam curávit, in qua, ipso præsénte, beáti Patris legíferi relíquiæ solémni pompa repósitæ usque in hodiérnam diem religióse asservántur. Hierosolymitánus Patriárcha renuntiátus, dignitátem invícta humilitátis constántia recusávit. Ab ipso suprémo Magistério Prædicatórum ut absolverétur semel et íterum pétiit: sed univérso Ordine reclamánte, Románi Pontíficis jussu Prædicatórum famíliæ gubernácula ad últimum vitæ diem retínuit. Ex præscrípto sui Institúti esum cárnium sibi perpétuo interdíxit, longáque jejúnia, étiam inter itínerum áspera servávit. Sibi austérus, in álios benígnus, ómnium amórem deméruit. Paupertátis et reguláris observántiæ rigidíssimus custos, a verbi Dei prædicatióne, animárum salúti júgiter inténtus, nunquam déstitit. Doctrínæ sancti Thomæ Aquinátis tuéndæ imprímis stúduit. Concórdiæ suos alúmnos inter et Clerum sæculárem ceterósque Reguláres custodiéndæ sédulus navávit óperam. Tandem diérum et meritórum plenus, in cœnóbio sui Ordinis, prídie kaléndas Decémbris anno millésimo biscentésimo octogésimo tértio, apud Montem Pessulánum sanctíssima morte ad corónam evolávit. Ecclesiásticum cultum, beáto Joánni ob ejus virtútes et miraculórum famam ab éxitu præstitum, et nullo unquam témpore intermíssum, Pius Papa Décimus confirmávit.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 969: Homilia in Evangelium Sint lumbi, de Communi unius Confessoris non Pontificis, pag. 94*."
+ },
+ "S1216b": {
+  "title": "B. Sebastiani Maggii Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1001-1002 (djvu 538-539)",
+  "common": "conf",
+  "names": {
+   "nom": "Sebastiánus",
+   "gen": "Sebastiáni",
+   "dat": "Sebastiáno",
+   "acc": "Sebastiánum",
+   "voc": "Sebastiáne"
+  },
+  "oratio": "Deus, qui beátum Sebastiánum, Confessórem tuum reguláris disciplínæ et evangélicæ perfectiónis singulári stúdio mirábilem effecísti: concéde propítius ut ejus imitatióne, carne mortificáti, et vivificáti spíritu, ætérna præmia consequámur. Per.",
+  "l4": "Sebastiánus Bríxiæ, quæ urbs est illústris Cenomanórum Itáliæ, antíqua imprímis ac nóbili stirpe Maggiórum ortus, jam usque a púero præclára indícia virtútis dedit. Adoléscens, confirmándæ suæ curandǽque aliórum salútis causa, Ordinem Prædicatórum proféssus est. Quo ex témpore innocéntiæ atque austeritáti vitæ, assiduóque reguláris disciplínæ cúltui stúdium adjúnxit sacrárum litterárum. Cumque omni hoc in génere ita profecísset, ut quemádmodum sibi ipse fúerat, sic céteris emoluménto esse doctrína et exémplis posset: sacérdos factus, superiórum jussu conciónes habére de recta morum institutióne cœpit. Quo múnere tanto mortálium fructu perfúnctus est, ut auctor ímprobis permúltis homínibus uti resipíscerent fúerit: pacem inter inimícos conciliárit, atque in áliquot úrbibus Itáliæ sólidam vel restitúerit, vel confirmáverit pietátem.",
+  "l5": "Multa inde cœnóbia, non tam dictis quam recte factis, moderátus est. Nullam enim ad rem, quæ ad perfectiónem evangélicam constitutionésque Ordinis pertinéret, suos sodáles est adhortátus, quam non ante cumulatíssime explevísset. Medioláni cum se suósque minus esse pópulo útiles vidísset, quam ipse cúperet, proptérea quod cœnóbium sanctæ Maríæ Gratiárum, in quo degébat, situm in ángulo urbis esset, quo cives frequéntes concúrrere verbum Dei auditúri non póterant: de amplíssimo templo, quod Rosæ vocant, in média urbe exstruéndo cogitávit. Quod quidem templum, miráculo, ut narrant, cœptum, magnis piórum largitiónibus, imprimísque Beatrícis ducis Mediolanénsium, cui Sebastiánus a confessiónibus erat, perféctum est.",
+  "l6": "Congregatiónis deínceps univérsæ suæ præfectúram bis gessit. Quam dignitátem ita sustínuit, ut nihil remíserit de institúta austerióris sanctiorísque vitæ ratióne. Quare cum virtúte, præsértim autem stúdio júgiter precándi Deum, despiciéntia sui, voluntáriis cruciátibus, quibus castigáre corpus atque in servitútem redígere curábat, diligentíque legum Ordinis observatióne, præíre céteris pérgeret: quam sibi inítio pepérerat, eámdem domi forísque mirífice auxit sanctitátis famam. Senex ádmodum, cum Génuam, visitatúrus sanctæ Maríæ de Castéllo cœnóbium, venísset, prospexissétque imminére sibi suprémum diem, ad sócios versus, eum sibi locum dixit perpétuæ requiéi fore. Itaque suscéptis rite Ecclésiæ Sacraméntis, decéssit in pace, anno Dómini millésimo quadringentésimo nonagésimo sexto. Qua re in vulgus eláta, magnus ad ejus féretrum concúrsus est factus Genuénsium. Ejus corpus húmili primum sepúlcro cónditum, postque in decentiórem locum translátum, et multis, ut fertur, miráculis illustrátum, eódem in templo sanctæ Maríæ de Castéllo singulári cólitur religióne. Quem cultum nunquam interrúptum Clemens Décimus tértius Póntifex Máximus consúlto sacræ Rítuum Congregatiónis probávit, ac de beáto Sebastiáno quotánnis ab Ordine Prædicatórum univérso Offícium et Missam celebrári concéssit.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1002: Homilia in Evangelium Sint lumbi, de Communi unius Confessoris non Pontificis, pag. 94*."
+ }
+}

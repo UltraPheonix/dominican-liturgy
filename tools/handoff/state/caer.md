@@ -50,11 +50,14 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   read on the Krakow djvu file 0072_0001.djvu, rendered /tmp/caerdl/s0072L.png, s0072R.png; djvu file N = pp. 2N-28, 2N-27).
   [batch 22, helper 6; file p1c2a3.txt; in ORDER after p1c2a2]. No friars' lines (the priest's parts only). toc.md: §VI is
   n. 429, Art. IV begins n. 434 (was 424).
+- Pars I c.2 a.4 De Missa celebranda extra propriam Ecclesiam: nn. 434-457, pp. 117-125 (p. 117 from the djvu; pp. 118-125 =
+  pdf 134-141; pdf 142 blank, 143 = Pars II title). [batch 23, helper 6; file p1c2a4.txt; in ORDER]. No friars' lines.
+  Pars I c.2 is now whole on the page (a.1-a.4).
 - js/app.js (coordinator's request, 3 Dec): friarsLines keeps the citation apart (ln.cite); rubLine draws it with citeNodes(), each
   Caer. number linked to rubrics.html#caer-<n> (class caer-ln). node --check OK; tested Quad3w conv fr=1: 37 links, no errors.
 
 ## Resume here (helper 6 "Mass helper", 3 Dec, from ~11:00)
-- Tasks 1-2 and 4 DONE; task 3: a.3 DONE (batch 22). Next: a.4 (nn. 434-, pp. 117-127, pdf 135-145 = p+18 to p. 115, p+16 from p. 118),
+- Tasks 1-4 DONE (task 3 = Pars I c.2 a.3-a.4, batches 22-23). Next if asked: helper 4's remaining list (Pars II c.1 a.2-a.5, II c.2 a.3, III c.2 a.2, IV c.1 a.1, a.7 rest);
   a.4 (nn. 424-458), then the rest of helper 4's list; (4) the anchor before Mass for the blessings of ashes and candles
   (Joseph 09:59) + Caer. friars' lines nn. 1388-1390 / 1619-1624; coordinate with the ashes helper in
   tools/handoff/state/ashes_pope.md; (5) friars' lines for each chapter.
@@ -137,6 +140,9 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - Helper 6 (p1c2a3): n. 393 "Hymnus. Benedictus es" (point); no point after the number: nn. 403, 430. Normalised: n. 393
   "es.Similiter", n. 398 "contihgunt", n. 400 "Itêm" (an accent-like speck), n. 412 "IV.Cinerum", n. 416 "416.. «",
   n. 421 "Præfatione.dicitur", n. 404g "vel" under an ink blot, n. 402 "infra scriptis" under an ink blot.
+- Helper 6 (p1c2a4): n. 450 and n. 441 quotations (see the English notes); n. 452 quotation not closed; n. 436 "23. Maii
+  1853" but n. 439 "23. Maii 1835" (as printed). Normalised: n. 436 missing spaces "12.Nov.1831.)Idem", n. 454 "probibente"
+  (broken h), n. 455 "Officium.:".
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
 - n. 360 note: "26 Jan. 1793" (could be 1795).
 - n. 370 "Feria IV. in Cœna Domini" (= V.; said in the English); n. 369 "Oratio. Festina", "Oratio. Præsta", n. 380 "Oratio. Omnipotens",
@@ -150,6 +156,7 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - n. 1329 note 1: S.R.C. "Jul. 1658" (could be 1638). n. 1331 note: "11 Martii 1836", "16 Mart. 1833".
 - n. 1983b note: "25 Apr. 1781" (the 7 is broken), "4 Maii 1686" (could be 1696).
 - n. 417 note: "5 Martii 1761" (could be 3), "Ita dec." (could be decr.).
+- n. 438 "SS. Patroni" (a superscript after SS. is blurred); n. 452 "15. Dec. 1691" (could be 1694).
 ## Footnote ids
 - A footnote's id is its order under the paragraph (#caer-1324-n2 is the 2nd note of n. 1324, printed "(1)" on p. 385, because
   the book numbers notes per page).

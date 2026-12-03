@@ -632,6 +632,10 @@
       html += '<div class="o-pair"><div class="o-la">' + la.lines.map(drawLine).join('') +
         '</div><div class="o-en">' + en.lines.map(drawLine).join('') + '</div></div>';
     }
+    // the 1954 Office rebuilt from the Breviarium S.O.P. 1924 (tools/office/b24/build54.py): a piece read on the 1924 page
+    // carries its page (day.k: Latin block id -> citation)
+    var kc = state.rite === '1954' && day.k && day.k[row[0]];
+    if (kc) html += '<p class="o-src o-cite">' + esc(kc) + '</p>';
     return '<section class="o-sec">' + html + '</section>';
   }
 
@@ -680,7 +684,7 @@
         var rows = rowsOf(day, hour);
         main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + note +
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
-          (state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909); English from Divinum Officium where the texts agree.</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. English is Divinum Officium’s; where a Dominican text has no English yet, the Latin stands alone.</p>');
+          (state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909); English from Divinum Officium where the texts agree.</p>' : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. English is Divinum Officium’s, and the Missal’s for the prayer.</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. English is Divinum Officium’s; where a Dominican text has no English yet, the Latin stands alone.</p>');
         document.title = h[2] + ' — ' + t[0];
         if (state.chant) { drawChants(main); drawPsalms(main); }
       })

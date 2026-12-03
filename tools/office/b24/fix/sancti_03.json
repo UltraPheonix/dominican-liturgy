@@ -1,0 +1,137 @@
+{
+ "_about": "Breviarium S.O.P. 1924, Proprium Sanctorum (March): proper texts read by eye on the page. Key = data/kalendar39.js key.",
+ "S0301b": {
+  "title": "B. Christophori de Mediolano Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1129-1130 (djvu 604-605)",
+  "common": "conf",
+  "names": {
+   "nom": "Christóphorus",
+   "gen": "Christóphori",
+   "dat": "Christóphoro",
+   "acc": "Christóphorum",
+   "voc": "Christóphore"
+  },
+  "oratio": "Deus, qui beátum Christóphorum Confessórem dignum tibi fámulum reddidísti; ejus méritis et imitatióne, concéde ut Christum in nobis tota mentis intentióne et cordis afféctu portáre valeámus: Qui tecum vivit.",
+  "l4": "Glorióso eórum ágmini, qui per sæculum décimum quintum Ordinem Prædicatórum vitæ sanctimónia illustrárunt, mérito accenséndus est beátus Christóphorus de Medioláno: qui cum Prædicatóris generális múnere fungerétur, divérsas Itáliæ regiónes, sed præcípue occíduam Ligúriæ oram evangelizándo circumcúrsans Tábiæ cónstitit, ibíque rogátu cívium, et collátis ultro subsídiis, convéntum et ecclésiam sub invocatióne beátæ Maríæ Matris misericordiárum fundávit. Fuit magni nóminis prædicátor, virtútibus ac dótibus, quæ virum decent apostólicum, cumuláte instrúctus: cujus efficácia verbi ac præcláris exémplis, magna in pópulis perditórum hóminum ad Christum convérsio et morum mutátio effécta est.",
+  "l5": "Cœnóbio ab se fundáto diu præféctus, tamquam lucérna supra montem pósita, ita suæ conversatiónis lúmine sibi Tabiénsium ánimos devínxit, ut ex primóribus pleríque, quo tutum sub tanto magístro ad christiánam perfectiónem iter arríperent, Ordini dato nómine, illi se discípulos adjúnxerint. Divíni cultus imprímis sollícitus, dispósuit ut qui per hebdómadam directióni ecclesiástici offícii deputabántur, ad instar priórum sacerdótum templo inserviéntium, non possent domo égredi, neque in áliis occupári, sed cúltui únice mancipári, pro céteris frátribus, áliis deténtis ministériis, sequéstres apud Deum manérent. Bonórum studiórum vindex formam dedit, qua fratres, sepósitis profánis aut parum utílibus investigatiónibus, in assídua sacrárum Scripturárum lectióne, et Patrum, præsértim vero Doctóris Angélici commentáriis diu noctúque versári debérent. Plura scripsit religiósis maximéque prædicatóribus ádmodum utília, quæ, uti illíus doctrínæ ac zeli animárum illústria monuménta, apud ejus sodáles adhuc asservántur.",
+  "l6": "Spíritu prophetíæ a Deo ditátum tradunt, ac multa prædixísse, quæ post ejus mortem evéntu probáta, sanctitátis illíus famam in finítimis pópulis summópere auxérunt. Dénique, longæva licet ætáte, eódem semper actus salútis animárum zelo, dum Pigni, quod Vintimiliénsis diœcésis oppídulum est, Quadragesimáli prædicatióni vacáret, morbo corréptus, vóluit quantócius ad suos deférri, ac ubi cœnóbium ingréssus, statim generáli confessióne præmíssa, Sacramentísque summa cum devotióne suscéptis, orans et psallens, fratribúsque plorántibus, ad cæléstem Pátriam evéctus est. Accidit ejus beáta mors anno millésimo quadringentésimo octogésimo quarto, a fundatióne convéntus quarto supra vigésimum. Ejus corpus húmili primum loco cónditum, ac succrescénte de die in diem miraculórum fama, quæ ad Servi sui fidélis invocatiónem operabátur Deus, paucos post annos in arcam marmóream illátum, cultu ecclesiástico exínde coli cœpit. Quem cultum, ad nos usque propagátum, Pius Nonus Póntifex Máximus de consúlto sacræ Rítuum Congregatiónis ratum hábuit, indulsítque ut ánnua de beáto Christóphoro ab univérso Prædicatórum Ordine memória cum Offício et Missa celebrétur.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1130: Post Cineres Lectiones Beatus vir (pag. 92*); III Nocturno Sint lumbi vestri (pag. 94*); In Quadragesima Homilia Feriæ cum suis RR. In j Vesperis et Laudibus Memoria S. Albini Episcopi et Confessoris."
+ },
+ "mem:S. Albini Ep. et Conf.": {
+  "title": "S. Albini Episcopi et Confessoris",
+  "pages": "p. 1129 (djvu 604)",
+  "common": "conf_pont",
+  "names": {
+   "gen": "Albíni"
+  },
+  "oratio": "Da, quæsumus omnípotens Deus: ut beáti Albíni, Confessóris tui atque Pontíficis, veneránda solémnitas et devotiónem nobis áugeat, et salútem. Per."
+ },
+ "S0215": {
+  "title": "B. Henrici Susonis Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1130-1132 (djvu 605-606)",
+  "common": "conf",
+  "names": {
+   "nom": "Henrícus",
+   "gen": "Henríci",
+   "dat": "Henríco",
+   "acc": "Henrícum",
+   "voc": "Henríce"
+  },
+  "oratio": "Deus, qui beátum Henrícum, Confessórem tuum, córporis mortificatióne et caritáte mirábilem effecísti: concéde ut Christum crucifíxum ópere in nobis exprímere, et corde dilígere valeámus: Qui tecum vivit.",
+  "ev1": "De libro Ecclesiástici",
+  "l1ref": "Cap. 6",
+  "l1": "Fili, a juventúte tua éxcipe doctrínam, et usque ad canos invénies sapiéntiam. Quasi is qui arat, et séminat, accéde ad eam, et sústine bonos fructus illíus. In ópere enim ipsíus exíguum laborábis, et cito edes de generatiónibus illíus. Quam áspera est nímium sapiéntia indóctis homínibus! et non permanébit in illa excors. Quasi lápidis virtus probátio erit in illis, et non demorabúntur projícere illam. Sapiéntia enim doctrínæ secúndum nomen est ejus, et non est multis manifésta. Quibus autem cógnita est, pérmanet usque ad conspéctum Dei.",
+  "l2": "Audi, fili, et áccipe consílium intelléctus, et ne abjícias consílium meum. Injice pedem tuum in cómpedes illíus, et in torques illíus collum tuum. Súbjice húmerum tuum, et porta illam, et ne acediéris vínculis ejus. In omni ánimo tuo accéde ad illam, et in omni virtúte tua consérva vias ejus. Investíga illam, et manifestábitur tibi, et cóntinens factus ne derelínquas eam: in novíssimis enim invénies réquiem in ea, et convertétur tibi in oblectatiónem. Et erunt tibi cómpedes ejus in protectiónem fortitúdinis, et bases virtútis, et torques illíus in stolam glóriæ: decor enim vitæ est in illa, et víncula illíus alligatúra salutáris. Stolam glóriæ índues eam, et corónam gratulatiónis superpónes tibi.",
+  "l3": "Fili, si atténderis mihi, disces: et si accommodáveris ánimum tuum, sápiens eris. Si inclináveris aurem tuam, excípies doctrínam: et si diléxeris audíre, sápiens eris. In multitúdine presbyterórum prudéntium sta, et sapiéntiæ illórum ex corde conjúngere, ut omnem narratiónem Dei possis audíre, et provérbia laudis non effúgiant a te. Et si víderis sensátum, evígila ad eum, et gradus ostiórum illíus éxterat pes tuus. Cogitátum tuum habe in præcéptis Dei, et in mandátis illíus máxime assíduus esto: et ipse dabit tibi cor, et concupiscéntia sapiéntiæ dábitur tibi.",
+  "l4": "Henrícus Suso, Joánnes a Suévia dictus, ubi ex nóbili æque ac illústri família ortus, cognómen non a patre Montése, sed pótius Suson a matre, ceu piíssima fémina, retínuit. Juste sanctéque educátus, ádeo in virtútibus profécit, ut décimo tértio ætátis anno ad altióra a Deo vocátus, Prædicatórum Ordini Constántiæ nomen déderit. Humánæ vero fragilitáti in Religióne páululum indúlgens, per quinquénnium ita se hábuit, ut leves communésque culpas parvipénderet, donec Deus, volens divítias misericórdiæ suæ osténdere, a terrénis afféctibus expedítum, illum ad se pénitus attráxit: proptereáque Henrícus intérnis certamínibus et afflictatiónibus, quibus retardabátur in via perfectiónis magno ánimo superátis, cæléstia solum ínhians, Dei præséntiam júgiter contempláre constítuit.",
+  "l5": "Christiánæ mortificatiónis exémplar efféctus, Christi Passiónem in semetípso exprímere miris abstinéntiis corporísque cruciátibus conátus est: nam cilícium et caténam férream diu tulit, ipsámque subúculam quibúsdam ligamínibus et ácubus obarmátam diu noctúque gestávit, et in ejúsdem Passiónis memóriam, lígneam crucem clavis refértam inter scápulas ad carnem sibi aptávit. Super nudam tábulam, ac sine ullo operiménto dormíre solébat, multis prætérea vigíliis, flagellatiónibus, aliísque pœniténtiæ opéribus corpus suum, ceu infensíssimum hostem réputans, quotídie in servitútem redégit. Divíno amóre veheménter accénsus, Nomen Jesu a látere péctoris sinístro super carnem stylo impréssit: sed Deus, qui ad sublimióra illum vocáverat, córporis cruciátus spíritus afflictatiónibus, ceu amarióribus, cumulávit.",
+  "l6": "Hisce angústiis, nec non hóminum moléstiis ac persecutiónibus Henrícus úndique jactátus, in Dei bonitáte confídens, firma spe, humilitáte et patiéntia, de advérsis triumphávit. In Ordinis observatiónibus erat sollícitus, orándi habens stúdium indeféssum, ac siléntium, custódem cæremoniárum religiónis, ita servávit, ut nunquam perfrégerit. Erga Deíparam Vírginem Ordinis tutelárem ferventíssimo ferebátur obséquio. Salútis misértus animárum, innúmeros peccatóres ad pœniténtiam redúxit, præcípue vero dum magnam Germániæ partem, Suéviam imprímis, et Alsátiam, verbi Dei prædicatióni insístens, perlustrávit. Omnium virtútum génere enítuit, ac tanta fuit in ejus mente per Spíritum Sanctum gratiárum diffúsa cópia, in corde sincéritas, in sermóne veritátis auctóritas, talísque in actióne caritátis et humilitátis lucébat sánctitas, ut Deum, quem únice diligébat, veríssime prædicáret. Móritur post multos labóres multásque patiéntiæ corónas, plenus diérum ac virtútum, in cœnóbio Ulménsi, ubi multis miráculis a Deo claruísse perhibétur. Hujus sancti Viri fama longe latéque diffúsa, cultum ecclesiásticum íllico ad præséntem usque diem proméruit: quem rite probátum Gregórius Décimus sextus Póntifex Máximus, ex sacrórum Rítuum Congregatiónis consúlto, confirmávit, atque univérso Prædicatórum Ordini in beáti Henríci honórem Offícium Missámque benígne concéssit.",
+  "noct3": "conf",
+  "noct3_note": "p. 1132: Homilia in Evangelium Respondens Jesus dixit: Confiteor tibi (pag. 93*). In Quadragesima Homilia Feriæ cum suis RR."
+ },
+ "S0304": {
+  "title": "S. Casimiri Confessoris",
+  "rank": "Simplex",
+  "pages": "p. 1133 (djvu 606)",
+  "common": "conf",
+  "names": {
+   "nom": "Casimírus",
+   "gen": "Casimíri",
+   "dat": "Casimíro",
+   "acc": "Casimírum",
+   "voc": "Casimíre"
+  },
+  "oratio": "Deus qui inter regáles delícias et mundi illécebras sanctum Casimírum virtúte constántiæ roborásti: quæsumus ut ejus intercessióne fidéles tui terréna despíciant, et ad cæléstia semper aspírent. Per.",
+  "l4": "Casimírus, patre Casimíro, matre Elisabétha Austríaca Polóniæ régibus ortus, a puerítia sub óptimis magístris pietáte et bonis ártibus instrúctus, juveníles artus áspero domábat cilício, et assíduis extenuábat jejúniis. Régii spreta lecti mollítie, dura cubábat humo: et clam intempésta nocte, præ fóribus templórum pronus in terra, divínam exorábat cleméntiam. In Christi contemplánda Passióne assíduus, Missárum solémniis ádeo erécta in Deum mente solébat adésse, ut extra se rapi viderétur.",
+  "l5": "Cathólicam promovére fidem summópere stúduit, et Ruthenórum schisma abolére: quaprópter Casimírum patrem indúxit ut legem ferret, ne schismátici nova templa constrúerent, nec vétera collabéntia restaurárent. Erga páuperes et calamitátibus oppréssos benéficus et miséricors, patris et defensóris egenórum nomen obtínuit. Virginitátem dénique, ab incunábulis usque ad extrémum vitæ spíritum, íntegram intemeratámque servávit: gravi enim pressus infirmitáte, mori pótius quam castitátis jactúram ex medicórum consílio subíre constánter decrévit.",
+  "l6": "Consummátus in brevi, virtútibus et méritis plenus, prænuntiáto mortis die, inter Sacerdótum et Religiosórum choros spíritum Deo réddidit, anno ætátis vigésimo quinto. Corpus Vilnam delátum, multis claret miráculis. Etenim, præterquam quod puélla defúncta vitam, cæci visum, claudi gressum, et várii infírmi sanitátem ad ejus sepúlcrum recuperárunt: Lithuánis exíguo número ad potentíssimi hostis insperátam irruptiónem trepidántibus in áëre appárens, insígnem tríbuit victóriam. Quibus permótus Leo Décimus, eúmdem Sanctórum catálogo adscrípsit.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1133: Post Cineres Lectiones Beatus vir (pag. 92*); III Nocturno Sint lumbi vestri (pag. 94*); In Quadragesima Homilia Feriæ cum suis RR."
+ },
+ "S0819b": {
+  "title": "B. Jordani a Pisis Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1134-1135 (djvu 607)",
+  "common": "conf",
+  "names": {
+   "nom": "Jordánus",
+   "gen": "Jordáni",
+   "dat": "Jordáno",
+   "acc": "Jordánum",
+   "voc": "Jordáne"
+  },
+  "oratio": "Deus, qui beátum Jordánum, Confessórem tuum, evangélicæ prædicatiónis dignum minístrum effecísti: ex ejus nobis imitatióne tríbue operári quæ præcipis, ut ætérnæ mercédis fructum cónsequi valeámus. Per.",
+  "l4": "Uberem donórum cópiam natúra et grátia mútuo contulérunt in beátum Jordánum, qui Pisis circa dimídium décimi tértii sæculi progénitus est. Animam quippe sortítus bonam, post exáctam laudabíliter adolescéntiam, in cœnóbio sancti Domínici illíus civitátis, Prædicatórum Institúti hábitum suscépit, brevíque magni nóminis concionátor éxstitit. Multis annis Floréntiæ demorátus est, verbum Dei e suggésto annuntiáre nunquam intermíttens: nec mirum, si copiósos úberis messis fructus collígere illi datum fúerit; quandóquidem sanctitáte vitæ morúmque suavitáte, magis quam doctrína et eloquéntia, qua præstábat, oratórem sacrum habébat. Quam doctrínæ eminéntiam moderatóres Ordinis cum suspexíssent, eum Lutétiam Parisiórum misérunt, ut ibídem Senténtias interpretarétur. Sed morbo intercéptus, vix Placéntiam ad Æmíliæ fines attígerat, quartodécimo Kaléndas Septémbris, anno millésimo tercentésimo undécimo, placidíssime spíritum Deo réddidit. Placéntia Pisas ejus corpus asportátum, juxta aram sancti Petri Mártyris in ecclésia sui Ordinis cónditum fuit. Cultum ex tunc a fidélibus beáto Jordáno præstitum, atque ad hæc usque témpora propagátum, Gregórius Décimus sextus Póntifex Máximus ex sacrórum Rítuum Congregatiónis consúlto rite probávit, concessítque ut ejus festum ab univérso Prædicatórum Ordine et a Clero Pisánæ diœcéseos, cum Offício et Missa impósterum institúi valéret.",
+  "head5": "Sermo sancti Joánnis Chrysóstomi\n<r>In Orat. de S. Philogonio</r>",
+  "l5": "Beáti (Jordáni) dies, cujus festivitátem celebrámus, ad ipsíus recte factórum enarratiónem linguam nostram evocávit: síquidem hódie Beátus iste ad tranquíllam omnísque perturbatiónis expértem vitam tránsiit, eóque navígium áppulit, ubi deínceps non póterit metúere naufrágium, nec ullam ánimi perturbatiónem aut dolórem.",
+  "l6": "Quam ob rem maximópere grátulor hujus Sancti felicitáti, quod quamquam translátus est, atque hanc, quæ apud nos est, civitátem relíquit; tamen in álteram adscríptus est civitátem, nempe Dei: ac digréssus ab hac Ecclésia, ad illam pervénit, quæ est primogenitórum descriptórum in cælis: ac relíctis hisce festis, tránsiit ad celebritátem Angelórum.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1135: Post Cineres Lectiones Beatus vir (pag. 92*); III Nocturno Sint lumbi vestri (pag. 94*); In Quadragesima Homilia Feriæ cum suis RR."
+ },
+ "S0303b": {
+  "title": "B. Petri de Jeremia Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1146-1148 (djvu 613-614)",
+  "common": "conf",
+  "names": {
+   "nom": "Petrus",
+   "gen": "Petri",
+   "dat": "Petro",
+   "acc": "Petrum",
+   "voc": "Petre"
+  },
+  "oratio": "Deus, qui beáti Petri Confessóris tui précibus et hortaméntis errántes in viam justítiæ misericórditer redíre fecísti: diláta, quæsumus, illíus intercessióne corda nostra; ut sémitam mandatórum tuórum semper currámus. Per.",
+  "l4": "Petrus nóbili família de Jeremía Panórmi natus, Bonóniam adoléscens missus est, ut utríque Juri óperam daret. Doctorátus insígnia in utráque facultáte mox consecutúrus, cæléstium amóre ductus, terréna cuncta despíciens, ea in urbe ingréssus est Ordinem Fratrum Prædicatórum. Patrem, id ægre feréntem sibíque ácriter obsisténtem, magna ánimi constántia, sed fusis potíssimum lácrimis et précibus ad Deum, tandem devícit. Religiósis exínde votis solémniter nuncupátis, ac theologíæ divinarúmque litterárum stúdiis explétis, uni se devóvit proximórum ætérnæ salúti procurándæ, totúsque fuit in sacris eórum confessiónibus excipiéndis atque ministério verbi Dei. Quo sane in múnere ex eo témpore diligéntius et fervéntius cœpit laboráre, quo a sancto Vincéntio Ferrério, quem Bonóniæ tunc degéntem convénerat, cértior efféctus fuit stúdium hoc suum Dómino veheménter esse probátum.",
+  "l5": "Illud autem véritus ne, dum áliis prædicáret, réprobus ipse efficerétur, nunquam déstitit corpus suum castigáre atque redígere in servitútem. Zona quinque círculis férreis compácta ita lumbos constrínxit, ut nec post ejus óbitum, nisi exsiccáto cadávere, evélli inde potúerit. Huic severióri córporis castigatióni jejúnia áddidit vigílias aliásque carnis maceratiónes. Adeo in eo vigébat pro Jesu Christi amóre patiéndi ardor, ut se minus illi accéptum esse ingemísceret, si vel ægritúdine áliqua, vel ærúmnis áliis frequéntius non tentarétur. Relíquæ item, quæ hóminem perfectiónem sectántem decent, virtútes in illo singulári prorsus modo enituérunt, ac præ céteris cultus assíduus reguláris disciplínæ. Quo factum est ut sæpius Novitiórum institutióni præpósitus, illos ad omnem sanctimóniam informáverit, aliísque auctor fúerit ut monásticæ vitæ institútum suscíperent: quos inter mérito recensétur beátus Joánnes Líccius, qui, Petro suadénte, Ordini nomen dedit.",
+  "l6": "In cœnóbiis, quorum prudéntia summa nec minóri zelo præfectúram gessit, Régulæ observántiam religiosámque vivéndi normam, sícubi collápsam invénit, restitúere, ubi vero floréntem, tuéri et amplificáre, non tam dictis quam benefáctis, sédulo curávit. Illíus sanctitátis et doctrínæ fama Eugénius Quartus permótus, concílio œcuménico a se Floréntiæ indícto, eum, ut interésset, vocávit. In hoc vero concílio, ita se gessit, ut deínde in clerum Trinácriæ univérsum commíssum ei fúerit ab eódem Summo Pontífice árduum reformatiónis opus, quod tamen pro ánimi sui modéstia nonnísi in Reguláres viros perficiéndum suscépit: et ut erat mitíssimus, benígne cum ómnibus agens felíciter absólvit. Post hæc in cœnóbium Panormitánum sanctæ Zitæ se recépit, ubi tandem méritis et labóribus plenus sanctíssime excéssit. Signis, iísque præcláris, a Deo fuísse illustrátum vétera produnt monuménta. Ejus cultum Pius Sextus Póntifex Máximus probávit, ac toti Fratrum Prædicatórum Ordini de beáto Petro Jeremía recitándi Offícium, Missámque celebrándi fecit potestátem.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1148: IN III NOCTURNO (the reference below it not read; in Lent the Homily of the feria with its RR. is said in any case, § VIII.1)"
+ },
+ "S0320b": {
+  "title": "B. Ambrosii Sansedonii Conf. Ord. Præd.",
+  "rank": "Duplex",
+  "pages": "pp. 1161-1163 (djvu 620-621)",
+  "common": "conf",
+  "names": {
+   "nom": "Ambrósius",
+   "gen": "Ambrósii",
+   "dat": "Ambrósio",
+   "acc": "Ambrósium",
+   "voc": "Ambrósi"
+  },
+  "oratio": "Ecclésiam tuam Deus beáti Ambrósii Confessóris tui solémnitas votíva lætíficet: ut spirituálibus semper muniátur auxíliis, et gáudiis pérfrui mereátur ætérnis. Per.",
+  "ev1": "De libro Ecclesiástici",
+  "l1ref": "Cap. 39",
+  "l1": "Sapiéntiam ómnium antiquórum exquíret sápiens, et in prophétis vacábit. Narratiónem virórum nominatórum conservábit, et in versútias parabolárum simul introíbit. Occúlta proverbiórum exquíret, et in abscónditis parabolárum conversábitur. In médio magnatórum ministrábit, et in conspéctu præsidis apparébit. In terram alienigenárum géntium pertránsiet: bona enim et mala in homínibus tentábit.",
+  "l2": "Cor suum tradet ad vigilándum dilúculo ad Dóminum, qui fecit illum, et in conspéctu Altíssimi deprecábitur. Apériet os suum in oratióne, et pro delíctis suis deprecábitur. Si enim Dóminus magnus volúerit, spíritu intelligéntiæ replébit illum: et ipse tamquam imbres mittet elóquia sapiéntiæ suæ, et in oratióne confitébitur Dómino: et ipse díriget consílium ejus et disciplínam, et in abscónditis suis consiliábitur.",
+  "l3": "Ipse palam fáciet disciplínam doctrínæ suæ, et in lege testaménti Dómini gloriábitur. Collaudábunt multi sapiéntiam ejus, et usque in sæculum non delébitur. Non recédet memória ejus, et nomen ejus requirétur a generatióne in generatiónem. Sapiéntiam ejus enarrábunt gentes, et laudem ejus enuntiábit ecclésia. Si permánserit, nomen derelínquet plus quam mille: et si requiéverit, próderit illi.",
+  "head4": "<r>Ex ejus vita, et prob. Auctor.</r>",
+  "l4": "Ambrósius Sansedónius Senis in Etrúria nobílibus piísque paréntibus natus est. Adoléscens Prædicatórum Ordinem ampléxus, atque ad stúdium Parisiénse missus, dæmonem, sub eremítæ spécie ipsum a religióso stúdio dehortántem, detéctis insídiis, superávit. Albérto Magno doctóre et sancto Thoma Aquináte condiscípulo, ita in lítteris profécit, ut eum, post theologíam in Académiis Parisiénsi et Coloniénsi summo appláusu tráditam, Summus Póntifex Romam adscíverit, ad collápsa ibi sacræ doctrínæ stúdia restituénda. Pro gravíssimis Ecclésiæ cathólicæ negótiis a Summis Pontifícibus ad suprémos Fidéles Príncipes delegátus, ea felicíssime gessit.",
+  "l5": "Bohémicam sectam in váriis Germániæ pártibus grassántem profligávit. Romam factiónibus discíssam pacávit, Summíque Pontíficis electiónem in plenam libertátem vindicávit. Európæ Príncipes ad bellum advérsus Turcas pro Terræ sanctæ recuperatióne, ínito inter se fœdere, concitávit. In sacris conciónibus, majórum páriter ac populárium vítia, summa libertáte redarguébat, et ad pœniténtiam fidéles efficáciter inflammábat. Concionántem illum sæpius in áëra sublátum, et colúmbam ejus auri assisténtem pópuli conspexére.",
+  "l6": "Ardentíssimæ in Deum ac próximum caritáti summam humilitátem conjúnxit, doctorátus láurea ac Senénsis Ecclésiæ præsulátu recusátis. Missæ sacrifícium tanto ánimi sensu celebrábat, ut ómnibus ártubus ossibúsque concuterétur, et ubérrimis profúsis lácrimis, in éxtasim raperétur. In oratióne assíduus, in virginitátis custódia vigil, in córporis castigatióne sevérus, Dóminum proméruit. Conciónem Senis habens, in feneratóres tanto zelo commótus est, ut fracta semel et íterum péctoris vena, morti viam patefécerit: quam lætus suscéptis Sacraméntis aspéxit, anno millésimo ducentésimo octuagésimo sexto. Apostólicum Virum Clemens Octávus Martyrológio Románo adscrípsit. Gregórius vero Quintus décimus festum ejus in univérso Prædicatórum Ordine celebrándum constítuit.",
+  "noct3_note": "p. 1163: IN III NOCTURNO (reference not yet read; the date falls in Lent: Homilia Feriæ cum suis RR., § VIII.1)"
+ }
+}

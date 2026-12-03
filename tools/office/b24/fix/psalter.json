@@ -1,0 +1,24 @@
+{
+ "_about": "Breviarium S.O.P. 1924: Benedictiones ante Lectiones (djvu 39, before the Psalterium) and the Matins versicles of the Psalterium per hebdomadam (I and II Nocturn 'in Festis novem Lectionum extra Tempus Paschale'; III as in the ferial Office per annum). Read by eye on the page 2026-12-03.",
+ "benedictiones": {
+  "page": "Benedictiones ante Lectiones (djvu 39)",
+  "n1": ["Benedictióne perpétua benedícat nos Pater ætérnus.", "Unigénitus Dei Fílius nos benedícere et adjuváre dignétur.", "Spíritus sancti grátia illumináre dignétur sensus et corda nostra."],
+  "n2": ["Deus Pater omnípotens sit nobis propítius et clemens.", "Ad gáudia Paradísi perdúcat nos misericórdia Christi.", "Ignem sui amóris accéndat Deus in córdibus nostris."],
+  "n3_sine_hom": ["Ille nos benedícat, qui sine fine vivit et regnat."],
+  "n3": ["Evangélica léctio sit nobis salus et protéctio.", "Divínum auxílium máneat semper nobíscum.", "Ad societátem cívium supernórum perdúcat nos Rex Angelórum."],
+  "bvm_n1": ["Alma Virgo vírginum intercédat pro nobis ad Dóminum.", "Sancta Dei Génitrix sit nobis auxiliátrix.", "Nos cum Prole pia benedícat Virgo María."],
+  "bvm_n2": ["Ab hoste malígno erípiat nos Dei Génitrix virgo.", "Jesus Maríæ Fílius sit nobis clemens et propítius.", "Stella María maris succúrrat piíssima nobis."],
+  "bvm_n3_sine_hom": ["Oret voce pia pro nobis Virgo María."],
+  "bvm_n3": ["Evangélica léctio sit nobis salus et protéctio.", "In omni tribulatióne et angústia subvéniat nobis pia Virgo María.", "Ad societátem cívium supernórum perdúcat nos Regína Angelórum."],
+  "bvm_note": "In Sabbato, quando de ea fit Officium, dicantur tres ultimæ Benedictiones."
+ },
+ "versus": {
+  "0": {"page": "pp. 8-10 (djvu 42-43)", "v": [["Memor fui nocte nóminis tui, Dómine.", "Et custodívi legem tuam."], ["Média nocte surgébam ad confiténdum tibi.", "Super judícia justificatiónis tuæ."], ["Prævenérunt óculi mei ad te dilúculo.", "Ut meditárer elóquia tua."]]},
+  "1": {"page": "djvu 70-72", "v": [["Mirífica, Dómine, misericórdias tuas.", "Qui salvos facis sperántes in te."], ["Confitébor tibi in natiónibus, Dómine.", "Et nómini tuo psalmum dicam."], ["Psállite Dómino, sancti ejus.", "Et confitémini memóriæ sanctitátis ejus."]]},
+  "2": {"page": "djvu 86-88", "v": [["Lingua mea meditábitur justítiam tuam.", "Tota die laudem tuam, Dómine."], ["Exspécta Dóminum, et custódi viam ejus.", "Exaltábit te ut hæreditáte cápias terram."], ["Deus, ne síleas a me, remítte mihi.", "Quóniam íncola ego sum apud te, et peregrínus."]]},
+  "3": {"page": "djvu 96-98", "v": [["Dóminus virtútum nobíscum.", "Suscéptor noster Deus Jacob."], ["Deus rédimet ánimam meam de manu ínferi.", "Cum accéperit me."], ["Audítui meo dabis gáudium et lætítiam.", "Et exsultábunt ossa humiliáta."]]},
+  "4": {"page": "djvu 108-109", "v": [["Non amóvit Dóminus oratiónem meam.", "Et misericórdiam suam a me."], ["Mirábilis Deus in sanctis suis.", "Deus Israël dabit virtútem plebi suæ."], ["Laudábo nomen Dei cum cántico.", "Et magnificábo eum in laude."]]},
+  "5": {"page": "djvu 118-120", "v": [["Deus percússit petram, et fluxérunt aquæ.", "Et torréntes inundavérunt."], ["Elégit Dóminus tribum Juda.", "Montem Sion quem diléxit."], ["Cognóscant quia nomen tibi Dóminus.", "Tu solus Altíssimus super omnem terram."]]},
+  "6": {"page": "djvu 131-132", "v": [["Memor fuit Dóminus verbi sancti sui.", "Quod locútus est ad Abraham, púerum suum."], ["Salvos nos fac, Dómine, Deus noster.", "Ut confiteámur nómini sancto tuo."], ["Exáltent Dóminum in ecclésia plebis.", "Et in cáthedra seniórum laudent eum."]]}
+ }
+}

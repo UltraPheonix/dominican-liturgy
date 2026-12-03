@@ -92,8 +92,40 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
     does not have. So moving DO's 1962 Offices onto their 1954 days (the plan above) would put 1962 texts on 1954 days. I
     STOPPED before building that and ask Joseph (Question 4).
 
-## Doing
-- Waiting for Joseph's answer to Question 4; meanwhile nothing is half-done (all files consistent, tests pass).
+## Doing (3 Dec, after Joseph's 09:59/10:58 rulings: rebuild from the 1924 Breviary)
+- TASK 1 (the 162 days of tools/office/diff54.json), started 3 Dec ~13:00.
+  * Rule found (Brev. 1924 § XII.6, p. [22]-[23]): on Semiduplex/Duplex/Totum Duplex communis feasts the psalms with their
+    antiphons and Matins versicles, and the I-Nocturn lessons with responsories, are of the occurring FERIA; the feast gives
+    invitatory, hymns, II/III-Nocturn lessons and responsories, chapters, Bened./Magn. antiphons, Hours' chapters and short
+    responsories, prayer. (So the DO 1962 ferial rows can serve for the psalter parts, re-grouped into 3 nocturns.)
+  * Eye-check tools: tools/office/b24/draft.py (OCR -> joined paragraphs, --acc accents from the site's data via accent.py),
+    /home/claude/b24tools/crop.py DJVU x0,y0,x1,y1(%) WIDTH (page crops; 1000 px per printed page is legible).
+  * Eye-checked so far: tools/office/b24/fix/commune_conf.json (Commune Conf. Pont. pp. 75*-87*, non Pont. homily pp. 93*-94*,
+    Abbatis pp. 97*-99*; N. -> {voc}/{gen}/{dat} placeholders), fix/sancti_11.json (B. Simon 3 Nov., pp. 1750-1752).
+  * NO 1924 text layer for djvu 1017-1096 (Office B.M.V. in Sabbato from p. 136*, Office of the Dead, ...): needs OCR.
+  * tools/office/b24/build54.py (assembler, idempotent: DO originals kept in tools/office/b24/orig/): for SD/D/TD/S
+    Sanctorale feasts outside Paschaltide whose key has a fix entry: Matins (ferial psalms in 3 nocturns + Psalter versicles
+    + 1924 benedictions; lessons by lessons9(): I Noct. = proper / Scripture of the DO feria / Common on homily ferias,
+    II Noct. proper, III Noct. = ferial homily (§ VIII.1) / transferred Sunday homily (§ VII.2-3) / Common or proper),
+    Lauds (ante-Laudes versicle, ferial psalms, Common chapter-hymn-V, Benedictus, prayer + commemorations), Prime (ferial,
+    Martyrology of the date), Terce-None (Common chapters, short responsories), II Vespers when the day's own, I Vespers
+    a capitulo on the eve (first_vespers), Compline kept. Commemorations (with_comms): mem:/oct: fix entries, a feast's own
+    Office, Advent/Lent feria from the DO feria (unchecked); others "in præparatione". Priest variants for prayer/conclusion.
+    Day JSON gets 'k' (page cites) and 'src':'b24'. Run: python3 tools/office/b24/build54.py [--only DATES] (no args = all).
+  * Feria psalter rows come from a DO 'per annum' ferial reference day of the same weekday (§ XII.6: ants 'ut per Annum',
+    Lauds 'de I Loco').
+  * fix files: commune_conf.json (conf_pont, conf, abb, conf_lumbi, conf_pont_homo), psalter.json (benedictiones; Matins
+    versicles per weekday), sancti_11.json (S1103b, S1114b, S1126b, oct:S1101, mem:Britius), sancti_12.json (S1201b,
+    S1216b), sancti_01.json (S0116b + mem:Marcellus (needs Commune mart_pont)).
+  * Built (report sent to main 3 Dec): 25 days - 2026-11-03/14/26, 12-01/16; 2027-01-16, 02-15/16/17/19/25, 03-01/02/04/06/
+    10/20, 06-10/12/22, 07-07, 11-03/26, 12-01/16 (+ 9 eves, 'vsrc':'b24'). fix files now also sancti_02/03/06/07.json.
+    Tools: /home/claude/b24tools/{crop.py,fcrop.py,stack.py,where.py,prop.sh} (outside the repo; where.py DJVU REGEX gives
+    side/height of lines).
+  * Browser test (test_page.py) on 11-02/03/14/26: 0 failures. office.py --rite 1954: only the old Pope 'N.' error.
+  * NEXT: Lent blesseds (djvu 593-620: S0214 S0111b S0217b S0219b S0225b S0301b S0215 S0819b S0303b S0320b), then the
+    other confessors (S0610b S0612b S0622b S0707b S0713b S0717b S0724b S0728b S0730b S0811b S0818b S0823b S0906b_2 S0923b
+    S0928b S1010b S1011b S1021b S1023b S1026b), martyr/virgin/widow Commons + their blesseds, BVM Saturday (no OCR: djvu
+    1016+), octaves, moved feasts (interim: DO's own Office of the feast moved to the 1954 day, marked).
 
 ## Next
 - If Joseph agrees: a tools/b24 pipeline like tools/b09 (1909): extract each Office of the 1924 Breviary (Proprium de
@@ -124,6 +156,11 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
    feasts added up to 1954 from the Missal? Is a later Breviarium S.O.P. (1930s-1952) available? It would be closer to 1954.
    Meanwhile the site keeps the present text with a note on each day that differs.
 
+5. (3 Dec) The Common of Confessors prints "R. Sancte N. Christi Confessor ... V. O sancte N. sidus aureum" and the Magnificat
+   antiphon "Confessor Domini N." (pp. 75*, 81*). For a Beatus, is it said "Beate N." or as printed with the name? (Built as
+   printed, with the name.) The Common's hymn Iste Confessor has a second form when the feast is not the saint's dies natalis
+   (p. 75*); the book does not say which feasts are not; the first form is used.
+
 ## For main (not Joseph)
 - sw.js SHELL: add 'js/orank.js' (office.html now loads data/kalendar39.js, js/mrank.js, js/orank.js).
 - js/names.js fills the Pope's name for 'Pontífice nostro N.' (ablative) but not the dative 'Pontífici nostro N.' (prayer
@@ -133,3 +170,6 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
 ## Joseph answered 3 Dec 09:59 (see RULINGS.md, last section) — apply before resuming
 
 ## 10:58: use the 1924 Breviary for all open questions; AM 1933 at /home/claude/dl/am33/am33.pdf (see RULINGS.md)
+
+## Shared files changed (noted in office.md too)
+- js/office.js: drawRow prints day.k citations (rite 1954); footer source line for src 'b24' days. 1909 untouched.

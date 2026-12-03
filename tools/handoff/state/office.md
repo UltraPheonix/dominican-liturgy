@@ -8,6 +8,23 @@
   office_page.py on 8 dates x 2 rites x 2 sizes: 0 problems. Sent to main; WAIT for push confirmation before the next rebuild.
 - Side effect to note: a garbled commemoration antiphon now falls back to the Common's (e.g. 2027-05-05 Pius V: 'In civitáte
   Dómini…' instead of the garbled proper 'Pii nomen…'), to be replaced when the saint's page is read.
+- TASKS 2-4 EDITED, NOT YET REBUILT (waiting for main's push confirmation of task 1):
+  * fix/h00.json +26 prayers read on the scans (all 14 crops + the 8 'not found' + memoriae Marcellinus & Peter 06-02, Remigius
+    10-01, Seven Brothers 07-10, Procopius 07-11 with 'at' v1+laud): pages in each entry. 08-05 Snows: the feast p. 656 prints only
+    lessons ('ut in Festis B. Mariæ V., pag. 1*'); its prayer 'Supplicatiónem servórum' is printed at its Memoria p. 655 (pdf 737).
+    07-22 Magdalene: 'Largíre nobis clementíssime Pater' (p. 613, pdf 695) replaces the wrong 'Tuórum corda fidélium'.
+    The 4 Crowned (11-10) print the Common's 'Præsta… gloriósos Mártyres' in full (p. 968): recorded as read.
+  * Task 3 (07-21 Vespers): build.py comm_ant now takes a commemoration's own antiphon ONLY from the fix files (laud.bened,
+    v1.magn, v2.magn), never from the machine reading (offices1909 misfiled Magdalene's 'In diébus illis: Múlier' under Jerome
+    Emiliani; his Office p. 609 prints only prayer + lessons). Jerome then gets the Common's 'Similábo eum viro sapiénti'
+    + V. Amávit eum, checked on v1 pdf 1384 (p. 78*; p. 81* sends Conf. non Pont. to Conf. Pont. 67* ff.).
+  * Task 4 'N.': 04-26 BB. Dominic & Gregory: h00 'v1.vr' + 'al' = 'Oráte pro nobis beáti Domínice et Gregóri.' (pp. 409, 413);
+    build.py adds Paschaltide allelúja to a verified 'al'/'v1.vr'; with_proper ignores versicle-only keys for the lesson rule
+    (XL). 06-08/09 'beátæ N.' goes with Bl. Diana's own prayer (v1 p. 1204). 09-05 'Ord. N.' = Ordinis Nostri as printed in
+    the Calendarium p. xxix (v1 pdf 33): tools/check/office.py exempts 'Ord. N.'.
+  * To do after the push is confirmed: rebuild, office.py, office_page.py, check 07-21 Vespers / 04-26 / 06-09 / 07-22 / 08-05.
+- Rubric noted for the ranking engine: p. 78* — several Confessor memoriae at II Vespers take 'Confessor Dómini', 'Iste Sanctus',
+  'Ecce vere Israelita' and the versicles in order I-III (not implemented).
 
 ## RESUME HERE (session 1)
 - LIVE as v299 (commit 62aa45a): the commons1909-v2 Office work, the psalm fix, fix/h00.json (36 prayers checked on the scans),

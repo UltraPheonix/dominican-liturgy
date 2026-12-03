@@ -1,0 +1,66 @@
+{
+ "_about": "Breviarium S.O.P. 1924, Proprium Sanctorum (June): proper texts read by eye on the page. Key = data/kalendar39.js key. A '*' printed in a lesson marks the Paschal division; it is not shown outside Paschaltide.",
+ "S0610b": {
+  "title": "B. Joannis Dominici Episc. et Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1330-1331 (djvu 704)",
+  "common": "conf_pont",
+  "names": {
+   "nom": "Joánnes",
+   "gen": "Joánnis",
+   "dat": "Joánni",
+   "acc": "Joánnem",
+   "voc": "Joánnes"
+  },
+  "oratio": "Deus largítor caritátis, qui beátum Joánnem Confessórem atque Pontíficem in conservánda Ecclésiæ unitáte instaurandáque regulári disciplína virtúte roborásti: per ipsíus intercessiónem tríbue nobis idípsum sentíre et fácere in Christo Jesu Dómino nostro: Qui tecum vivit.",
+  "l4": "Joánnes paupéribus piísque paréntibus Floréntiæ natus, a primis annis patris vestígiis insístens, cibos manu et arte quærébat. Adoléscens, expléto diúrno ópere, ecclésias invisébat, pia sua vota Dómino solutúrus. Décimo octávo ætátis anno, cæléstia inquírens, Prædicatórum Ordinem ingréssus, tirónibus exémplo præíbat demississíma præsértim obediéntia. Solémnia vota nuncupátus, erat in victu módicus, jejúnio addíctus, in oratióne assíduus, rudióribus véstibus usus, saccum pro lecto hábuit. Optima imbútus morum disciplína, ejúsmodi exercítiis litterárum stúdia conjúnxit, et licet ingenuárum ártium sciéntia et nómine apud omnes polléret, humilitátem tamen mirum in modum excóluit. Proximórum salúti omni stúdio insístens, prædicatióni étiam verbi Dei addíctus, singulári fuit grátia donátus, ádeo ut defléctere voluntátem, commovére ánimos, reformáre mores, adunáre plebes, continére pópulos facíllime posset.",
+  "l5": "Curas omnes étiam sédulo præstitit, ut tam Institúti sui quam aliórum Ordinum reguláris observántia revocarétur, primúsque in Itália fuit, qui spíritus sui fervóre ita ánimos accéndit, ut in primævam formam religiósæ famíliæ redigeréntur. His permótus Gregórius Duodécimus eum Ragusínæ Ecclésiæ Præsulem, et sanctæ Románæ Cardinálem tituli sancti Xysti, licet invítum, creávit. * Joánnes vero hac dignitáte auctus, cum Ecclésia infándo laniarétur schísmate, Gregório persuásit ut pro bono Ecclésiæ Pontificátum céderet; votíque compos factus, Constántiam ad generále concílium convolávit, perlectáque coram ómnibus Pontíficis renuntiatióne, dignitátem suam páriter ultro abdicávit. Concílii Patres huic voluntáti restitérunt, absolutóque concílio, Sigismúndus imperátor a Martíno Quinto ibídem elécto impetrávit ut Joánnes in Bohémiam, Polóniam et Hungáriam, ad exstirpándas hæreses, Legátus mitterétur; ac Budam advéniens, fervéntius cœpit divínis rebus incúmbere, vigíliis et oratiónibus semper inténtus.",
+  "l6": "Ardénti febre intérea corréptus, vitæ sibi finem adésse prænóvit, et Ecclésiæ Sacraméntis rite munítus, véniam ab ómnibus apprecátus est. Próprio functus offício, cum pública et priváta ómnia accuráte prosecútus esset, súbito véluti somno arréptus, angélicis, uti fertur, comitátus obséquiis obdormívit in Dómino. Fuit Joánnes potens in ópere et sermóne coram Deo et omni pópulo, qui sciéntiæ et sapiéntiæ sermóne effúlsit in Ecclésia Dei. Ad ejus funus commóta est univérsa cívitas, atque ex históricis monuméntis habétur, multas ad sepúlcrum exstáre imágines prodigiórum testimónia referéntes, quæ fidéles a Deo hujus beáti Viri méritis sunt assecúti. Quaprópter ecclesiásticum immemorábilem beáti Joánnis cultum, quem illic, aliísque in locis proméruit, quique constánter usque ad nos devénit, Gregórius Décimus sextus Póntifex Máximus rite probávit, ejúsque festum in univérso Prædicatórum Ordine cum Offício et Missa celebrári indúlsit.",
+  "noct3": "conf_pont_homo",
+  "noct3_note": "p. 1331: Homilia in Evangelium Homo peregre proficiscens, de Communi unius Confessoris Pontificis, pag. 87*. Tempore paschali Lectio j erit de Scriptura currenti; ij et iij erunt tres suprapositæ, sed bipartitæ per *."
+ },
+ "S0612b": {
+  "title": "B. Stephani Bandelli Conf. Ord. Præd.",
+  "rank": "Semiduplex",
+  "pages": "pp. 1335-1336 (djvu 706-707)",
+  "common": "conf",
+  "names": {
+   "nom": "Stéphanus",
+   "gen": "Stéphani",
+   "dat": "Stéphano",
+   "acc": "Stéphanum",
+   "voc": "Stéphane"
+  },
+  "oratio": "Deus, qui ad errántes fidéles in viam salútis revocándos beátum Stéphanum, Confessórem tuum, evangélicæ prædicatiónis exímium minístrum effecísti: ejus méritis et intercessióne concéde ut a peccátis ómnibus expedíti, sémitam mandatórum tuórum semper currámus. Per.",
+  "l4": "Stéphanus Bandéllus Insuber Castri Novi ad Scríbiam, Derthonénsis diœcésis óppido, honésto génere ortus est. Adoléscens mundi illécebras et blandiménta despíciens, suæ ac proximórum ætérnæ salúti procurándæ ómnia stúdia omnémque óperam dare constítuit. Religiósam ítaque vitam in Ordine Prædicatórum Placéntiæ proféssus, nihílque magis exóptans quam ut sanctíssimi Institúti partes omnes cumulatíssime expléret, oratióni imprímis ac virtútum ómnium exercítio sese addíxit: inque hoc stúdio tantum profécit, ut sancta ejus conversátio tamquam mirábilis pœniténtiæ ac religiósæ perfectiónis imágo proponerétur. Ad hæc humánas divinásque lítteras a prima ætáte sic cóluit, ut præstantíssimus theologíæ et sacrórum cánonum doctor eváserit.",
+  "l5": "Ipsíus nóminis fama látius manánte, efféctum est, ut anno millésimo quadringentésimo vigésimo séptimo ad públice docéndum in Ticinénsi Universitáte evocarétur. Sed constat præcípua ejus laus divíni verbi prædicatióne: cui quidem per annos plures tali ac tanto caritátis fervóre obsecútus est, ut ipsi Paulo ab alíquibus compararétur. Hinc vero quocúmque divérteret, ut verbi ministérium obíret, ingens populórum multitúdo ad eum audiéndum confluébat: ipse autem divína grátia adjútus, innúmeros peccatóres e vitiórum cœno ad sincéram pœniténtiam revocávit, ac tepidiórum fidélium corda, ab amóre sæculi plénius avúlsa, ad cæléstis Pátriæ desidéria veheménter accéndit. In his apostólicæ vitæ labóribus cum ætátem omnem contrivísset, anno tandem millésimo quadringentésimo quinquagésimo primo, apud Salútias, quæ Taurinénsis diœcésis fínibus per ea témpora adhuc continebántur, vitæ sanctitáte et miráculis illústris, tértio Idus Júnii, migrávit ad Dóminum.",
+  "l6": "Beáti Viri corpus honorífico sepúlcro in ecclésia sui Ordinis ibídem recónditum, multis benefíciis in sui veneratiónem fidélium ánimos ímpulit, uti céreæ imágines et tábulæ ad ejus olim túmulum appénsæ protestabántur. Istud vero speciáli commendatióne memóriæ próditum est de hoc sancto Viro, quod anno millésimo quadringentésimo octogésimo séptimo sublímis in áëre una cum intemeráta Vírgine appárens, Salútias, dira obsidióne cinctas, ab imminénti excídio liberáverit. Post tam ingens a glorióso Dei servo afflíctæ urbi collátum munus, ipsíus memória máximis religiósæ veneratiónis significatiónibus a Salutiénsibus excúlta est, ac faustíssimus illíus liberatiónis dies pública quotánnis supplicatióne celebrátus, quæ ad nostram usque memóriam perseverávit. Hisce ómnibus rite probátis, Pius Nonus Póntifex Máximus delátos ei ab óbitu Beatórum honóres ratos hábuit et confirmávit, Officiúmque próprium cum Missa in ejus festivitáte recitándum univérso Prædicatórum Ordini, nec non Salutiénsis, Derthonénsis, ac Taurinénsis diœcésis Clero benígne concéssit.",
+  "noct3": "conf_lumbi",
+  "noct3_note": "p. 1336: Homilia in Evangelium Sint lumbi, de Communi unius Confessoris non Pontificis, pag. 94*. In j Vesperis et Laudibus Memoria SS. Basilidis, Cyrini, Naboris et Nazarii, Martyrum."
+ },
+ "mem:SS. Basilidis, Cyrini, Naboris et Nazarii MM.": {
+  "title": "SS. Basilidis, Cyrini, Naboris et Nazarii Martyrum",
+  "pages": "p. 1335 (djvu 706)",
+  "common": "mm",
+  "oratio": "Sanctórum Mártyrum tuórum Basílidis, Cyríni, Náboris atque Nazárii, quæsumus Dómine, natalítia nobis votíva respléndeant: et quod illis cóntulit excelléntia sempitérna frúctibus nostræ devotiónis accréscat. Per."
+ },
+ "S0622b": {
+  "title": "B. Innocentii Quinti Papæ et Conf. Ord. Præd.",
+  "rank": "Duplex",
+  "pages": "pp. 1345-1347 (djvu 711-712)",
+  "common": "conf_pont",
+  "names": {
+   "nom": "Innocéntius",
+   "gen": "Innocéntii",
+   "dat": "Innocéntio",
+   "acc": "Innocéntium",
+   "voc": "Innocénti"
+  },
+  "oratio": "Deus, qui beátum Innocéntium Confessórem atque Pontíficem, sciéntiæ ac prudéntiæ donis decorátum, pacis et unitátis conciliatórem effecísti: ejus intercessióne nobis concéde cæléstia sápere, et ómnia bona concórdi stúdio sectári. Per.",
+  "l4": "Innocéntius, ántea Petrus de Tarantásia dictus, anno supra millésimum círciter bis centésimo vigésimo quinto natus est. Dives æque ac nóbilis et elegantióris formæ, a ténera ætáte in Ordine Prædicatórum se súaque ómnia Deo mancipávit. Per annos ferme trigínta in cœnóbio Parisiénsi religiósis móribus sacrísque lítteris appríme excúltus, sapiéntiæ ac sanctitátis culmen ascéndit. Ad theológicas disciplínas in Académia Parisiénsi tradéndas, et ad régimen Provínciæ sui Ordinis semel et íterum vocátus, egrégius fuit sacræ sciéntiæ magíster, et prælátus inter fratres acceptíssimus. Ubérrimo animárum fructu pópulos Gálliæ verbi Dei prædicatióne informávit, sibíque haud exíguam dicéndi laudem proméruit.",
+  "l5": "A beáto Gregório Décimo Pontífice Máximo Ecclésiæ Lugdunénsi regéndæ præpósitus cleri populíque graves ac diutúrnas contentiónes brevi ac felíciter sedávit. In Senátum purpuratórum Patrum adscítus, œcuménicæ Synodo Lugdúni celebrándæ sollícite ómnia dispósuit: tum in ipsa Synodo, jussu Pontíficis, una cum sancto Bonaventúra, majóris moménti negótia moderátus est. Ejus præsértim ópera Græcórum conjúnctio cum Latínis probáta est; querélæ cleri sæculáris contra regulárem sublátæ, et Conclávis statúta ad futúras Romanórum Pontíficum electiónes sancíta.",
+  "l6": "Arétii beáto Gregório Décimo vita functo, cunctis Cardinálium suffrágiis ad Petri Cáthedram evéctus est. Magnánimi decessóris consília prosecútus, ímpigre stúduit ut Orientáles a jugo infidélium liberáret; Cárolum Sicíliæ regem cum Itálicis civitátibus amíce compósuit; Rodúlphum imperatórem Ecclésiæ Románæ ditióni ab Alpibus minitántem propulsávit; contra Saracénos, Hispániam invadéntes, celeritáte magna exércitum Cruce signatórum instrúxit; normas dedit, quibus religiósa Græcórum cum Latínis reconciliátio perficerétur, a successóribus sédulo reténtas. Hæc tanta operátus brevi quinque ménsium decúrsu, dum majóra adhuc ab eo sperábat Ecclésia, febri Romæ corréptus, anno ætátis suæ quinquagésimo primo ad Súperos piíssime evolávit. Multis in vita et post mortem miráculis cláruit. Quam ob rem statim ab éxitu cultus ecclesiásticus beáto Pontífici præstitus fuit: quem nunquam intermíssum, ex sacrórum Rítuum Congregatiónis consúlto, Leo Papa Décimus tértius confirmávit.",
+  "noct3": "conf_pont_homo",
+  "noct3_note": "p. 1347: Homilia in Evangelium Homo peregre proficiscens, de Communi unius Confessoris Pontificis, pag. 87*."
+ }
+}
