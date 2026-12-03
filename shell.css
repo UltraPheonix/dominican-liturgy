@@ -713,3 +713,18 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 /* a hymn's later stanzas printed as words below the notes, in two columns as the books print them */
 .lbx-more-st { columns: 2 240px; column-gap: 28px; margin: 4px 0 18px; font-size: 18px; line-height: 1.45; }
 .lbx-more-st p { margin: 0 0 12px; break-inside: avoid; }
+/* the psalm tool's printed page (built by printAll in js/psalmtool.js) */
+.pst-print { display: none; }
+@media print {
+  body.pst-printing .pst-print { display: block; }
+  body.pst-printing #pst-out, body.pst-printing .pst-guide, body.pst-printing .lbx-head, body.pst-printing .pst-row, body.pst-printing .pst-opts { display: none !important; }
+  .pst-ph { border-bottom: .6pt solid #000; margin: 0 0 10pt; padding-bottom: 4pt; }
+  .pst-ph h1 { font-size: 22pt; font-weight: 500; margin: 0; line-height: 1.1; }
+  .pst-ph p { margin: 2pt 0 0; font-variant: small-caps; letter-spacing: .06em; font-size: 11pt; color: #9c1b26; }
+  .pst-pscore svg { width: 100% !important; max-width: 100% !important; height: auto !important; }
+  .pst-pscore .line { break-inside: avoid; }
+  .pst-ptext { margin-top: 8pt; font-size: 12.5pt; line-height: 1.55; }
+  .pst-ptext .pst-pt { font-size: 12.5pt; margin: 0 0 5pt; break-inside: avoid; }
+  .pst-pfoot { margin-top: 14pt; font-size: 8.5pt; color: #666; font-style: italic; border-top: .4pt solid #bbb; padding-top: 4pt; }
+}
+@media print { .lbx-one .lbx-score svg { width: 100% !important; } }

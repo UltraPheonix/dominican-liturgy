@@ -160,7 +160,7 @@
   function printScore(c, score) {
     if (!window.OPChant || !lastBody) { window.print(); return; }
     score.innerHTML = '';
-    OPChant.render(score, lastBody, chantOpts(c, 670)).then(function () {
+    OPChant.render(score, lastBody, chantOpts(c, 560)).then(function () {
       setTimeout(function () {
         window.print();
         score.innerHTML = ''; OPChant.render(score, lastBody, chantOpts(c));

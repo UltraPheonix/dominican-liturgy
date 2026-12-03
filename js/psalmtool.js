@@ -149,7 +149,7 @@
         var box = el('div', {class: 'chant pst-chant', 'data-g': P.verseGabc(pv, T), style: 'min-height:' + (v.t.length > 110 ? 150 : 82) + 'px'});
         row.appendChild(box);
         if (io) io.observe(box); else paint(box);
-      } else row.appendChild(el('p', {class: 'pst-pt', html: (v.n ? '<span class="pst-n">' + esc(v.n.replace(/^\d+:/, '')) + '</span> ' : '') + P.verseHtml(pv, esc)}));
+      } else row.appendChild(el('p', {class: 'pst-pt', html: (v.n ? '<span class="pst-n">' + esc(v.n.replace(/^\d+:/, '').replace(/[a-z]$/, '')) + '</span> ' : '') + P.verseHtml(pv, esc)}));
       list.appendChild(row);
     });
     if (S.lang === 'en') out.appendChild(el('p', {class: 'pst-key', text: 'English: the Douay-Rheims psalter set to the Dominican tones by the English stresses, as the Latin is by its accents. An adaptation for practice: the Dominican books give the tones for Latin only.'}));
@@ -158,12 +158,32 @@
   // Print / PDF: every verse drawn again at the width of the printed page (about 670 px), so that a page printed from a
   // phone is not a few notes stretched across the paper; then drawn again for the screen
   function printAll() {
-    var boxes = d.querySelectorAll('.pst-chant'), last = Promise.resolve();
-    Array.prototype.forEach.call(boxes, function (box) {
-      box.setAttribute('data-done', '1'); box.innerHTML = '';
-      last = OPChant.render(box, box.getAttribute('data-g'), {dropCap: false, keepTP: true, width: 670});
+    // the printed page (Joseph, 3 Dec 2026: "The psalm tool printing sucks"): the whole psalm as one score that runs on
+    // from verse to verse, as the books print a psalm in notes, drawn for the page's width a little narrow so that the
+    // notes print large; in "pointed" view the first verse in notes and the pointed verses in a reading size
+    var out = d.getElementById('pst-out'); if (!out) return;
+    var old = d.getElementById('pst-print'); if (old) old.remove();
+    var pr = el('div', {id: 'pst-print', class: 'pst-print'});
+    var title = out.querySelector('.pst-title');
+    pr.appendChild(el('div', {class: 'pst-ph'}, [el('h1', {text: title ? title.querySelector('h2').textContent : ''}), el('p', {text: title ? title.querySelector('.pst-tn').textContent : ''})]));
+    var gs = Array.prototype.map.call(d.querySelectorAll('.pst-chant'), function (b) { return b.getAttribute('data-g'); });
+    var score = el('div', {class: 'chant pst-pscore'});
+    pr.appendChild(score);
+    var texts = d.querySelectorAll('.pst-pt');
+    if (texts.length) {
+      var tl = el('div', {class: 'pst-ptext'});
+      Array.prototype.forEach.call(texts, function (t) { tl.appendChild(t.cloneNode(true)); });
+      pr.appendChild(tl);
+    }
+    pr.appendChild(el('p', {class: 'pst-pfoot', text: 'The Dominican psalm tones (Tonorum communium iuxta ritum Ordinis Prædicatorum regulæ, 1965) · dominicanrite.com'}));
+    out.parentNode.insertBefore(pr, out);
+    d.body.classList.add('pst-printing');
+    var one = gs.map(function (g, i) { return i ? g.replace(/^\s*\([cf]b?\d\)\s*/, '') : g; }).join(' ');
+    OPChant.render(score, one, {dropCap: false, keepTP: true, width: 540}).then(function () {
+      setTimeout(function () {
+        try { window.print(); } finally { if (!window.__pstKeepPrint) { d.body.classList.remove('pst-printing'); pr.remove(); } }   // (__pstKeepPrint: for the page tests)
+      }, 80);
     });
-    last.then(function () { setTimeout(function () { window.print(); drawPsalm(); }, 60); });
   }
   function paint(box) { if (box.getAttribute('data-done')) return; box.setAttribute('data-done', '1'); OPChant.render(box, box.getAttribute('data-g'), {dropCap: false, keepTP: true}).then(function () { box.style.minHeight = ''; }); }
   window.addEventListener('beforeprint', function () { Array.prototype.forEach.call(d.querySelectorAll('.pst-chant:not([data-done])'), paint); });
