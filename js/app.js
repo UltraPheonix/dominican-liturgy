@@ -2362,7 +2362,7 @@
     var O = window.ORDO, sec, lines;
     if (k === 'dismiss') { sec = {la: R.requiem ? 'Requiescant in pace' : R.dismiss === 'ite' ? 'Ite, missa est' : 'Benedicamus Domino', en: 'Dismissal'}; lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; }
     else if (k === 'endNoGospel') { sec = O.end; var el0 = secLines(O.end); lines = el0.slice(0, el0.findIndex(function (l) { return /^At the Gospel side/.test(l.r || ''); })); }
-    else { sec = O[k]; if (!sec) return null; lines = secLines(sec); }
+    else { sec = O[k]; if (!sec) return null; lines = it && it.full && sec.adv ? sec.adv : secLines(sec); }   // it.full: the booklet's plain Canon, with its rubrics
     if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines, it.ash60);   // 1960: Ash Wednesday (M65 p. 41), Candlemas (p. 382)
     // the Communion of the faithful: none, the simple rite, or (at a Conventual Mass) the Communion of the friars (commRep)
     if (k === 'communion' && window.ORDO) lines = commRep(lines);

@@ -19,6 +19,37 @@
   G.bodyW = G.pageW - 2 * G.side; G.bodyH = G.pageH - G.top - G.bot; G.colW = (G.bodyW - G.gap) / 2;
   var CANON = PAPER === 'letter' ? {w: 112 * MM, h: 186 * MM} : {w: 120 * MM, h: 201 * MM};
   var GOLD = '#BD9E5E', DEEP = '#8A7140', RED = '#9c1b26';   // RED: the site's rubric red (style.css --rubric), for the priest's book
+  // the design of the booklets (Joseph, 3 Dec 2026: four options to choose from): ?style= or the builder's choice (bkStyle)
+  var STYLES = ['classic', 'fiesole', 'woodcut', 'choirbook', 'disegno'];
+  var STYLE = (function () { var v = params.get('style'); if (!v) try { v = localStorage.getItem('bkStyle'); } catch (e) {} return STYLES.indexOf(v) >= 0 ? v : 'disegno'; })();   // Disegno: Joseph's choice, 3 Dec 2026
+  // the cover of each booklet in each design: public-domain works (Art Institute of Chicago, CC0; art/pd/CREDITS.md)
+  var COVER = {
+    classic: {choir: ['leaf_dominic', 'sq'], read: ['st_paul_arch', 'arch'], priest: ['init_g_dominic', 'sq'], cong: ['tiepolo_arch', 'arch']},
+    fiesole: {choir: ['pd/aic16231', 'tall'], read: ['pd/aic16434', 'arch'], priest: ['pd/aic25770', 'arch'], cong: ['pd/aic184371', 'arch']},
+    woodcut: {choir: ['pd/aic105719', 'tall'], read: ['pd/aic3675', 'tall'], priest: ['pd/aic11056', 'tall'], cong: ['pd/aic14448', 'tall']},
+    choirbook: {choir: ['pd/aic45517', 'tall'], read: ['pd/aic71543', 'sq'], priest: ['pd/aic14691', 'sq'], cong: ['pd/aic95393', 'sq']},
+    disegno: {choir: ['pd/aic6993', 'tall'], read: ['pd/aic81782', 'wide'], priest: ['pd/aic55565', 'tall'], cong: ['pd/aic7076', 'tall']}
+  };
+  function coverArt(book) {
+    var c = (COVER[STYLE] || COVER.classic)[book];
+    if (STYLE === 'disegno') { var pl = plate(c[0], 'cover ' + c[1]); return pl; }
+    return el('div', {class: 'b-art cover ' + c[1]}, [el('div', {class: 'frame'}, [el('img', {src: 'art/' + c[0] + '.jpg', alt: ''})])]);
+  }
+  if (document.body) document.body.classList.add('bks-' + STYLE);
+  // the Canon: inside the illuminated border (ornamented), or laid out like the rest of the book (Joseph, 3 Dec 2026:
+  // "it can be integrated into the book like the others with an option to ornament it"). ?canon=orn|plain or bkCanon.
+  var CANON_ORN = (function () { var v = params.get('canon'); if (!v) try { v = localStorage.getItem('bkCanon'); } catch (e) {} return v === 'orn' ? true : v === 'plain' ? false : STYLE !== 'disegno'; })();
+  if (!CANON_ORN) CANON = {w: G.bodyW, h: G.bodyH};
+  // the proportions of each picture, so that a page is measured with the picture's true height before it has loaded
+  var PD_DIMS = {"aic184371":[843,1175],"aic7076":[843,1096],"aic81782":[843,538],"aic3675":[843,1265],"aic95393":[843,878],"aic14691":[843,1108],"aic71543":[843,909],"aic11056":[843,1224],"aic45517":[843,1171],"aic45507":[843,1202],"aic14448":[843,1312],"aic25770":[843,1198],"aic3852":[843,1238],"aic19559":[843,1154],"aic105719":[843,1207],"aic45447":[843,1160],"aic16231":[843,1646],"aic6993":[843,1240],"aic81258":[549,768],"aic55565":[843,1366],"aic16434":[843,1586],"aic68":[843,1255],"aic4214":[843,1136]};
+  function plate(file, cls) {
+    var k = file.replace(/^pd\//, ''), dm = PD_DIMS[k];
+    var fr = el('div', {class: 'frame'}, [el('img', {src: 'art/' + file + '.jpg', alt: ''})]);
+    if (dm) fr.style.aspectRatio = dm[0] + ' / ' + dm[1];
+    return el('div', {class: 'b-art plate' + (cls ? ' ' + cls : '')}, [fr]);
+  }
+  if (STYLE === 'disegno') { GOLD = '#1c1c1c'; DEEP = '#6b645a'; }
+  var LINES = STYLE === 'disegno' ? '#a8a296' : null;   // the staff lines: a quiet grey in Disegno
   var BOOK = {choir: 'choir', priest: 'priest', cong: 'cong', congregation: 'cong', people: 'cong', missal: 'priest', read: 'read', readings: 'read'}[params.get('b') || 'choir'] || 'choir';
   var BOOK_NAME = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings'}[BOOK];
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -49,12 +80,16 @@
   }
   function rubric(t, o) { var u = U(el('p', {class: 'b-rub' + (o && o.left ? ' left' : ''), text: t}), {keep: !(o && o.nokeep)}); if (o && o.nokeep) u.after = true; return u; }
   function posture(t) { return U(el('p', {class: 'b-post', text: t}), {keep: true}); }
+  // the pictures inside the booklets, in the Disegno design: prints and drawings of the masters (art/pd/CREDITS.md)
+  var ART_D = {init_prophet: 'pd/aic4214', sano_virgin_arch: 'pd/aic45447', tiepolo_arch: 'pd/aic81258', last_supper_arch: 'pd/aic81782',
+    init_last_supper: 'pd/aic81782', crucifixion_arch: 'pd/aic11056', st_john_arch: 'pd/aic68', init_g_dominic: 'pd/aic3852', init_a_angel: 'pd/aic81258'};
   function art(file, o) {
     o = o || {};
+    if (STYLE === 'disegno' && ART_D[file]) { var n0 = plate(ART_D[file], o.size); if (o.caption) n0.appendChild(el('div', {class: 'b-cap', text: o.caption})); var u0 = U(n0, {keep: true}); u0.art = true; return u0; }
     var arch = /_arch/.test(file);
     var n = el('div', {class: 'b-art ' + (arch ? 'arch' : 'sq') + (o.size ? ' ' + o.size : '')}, [el('div', {class: 'frame'}, [el('img', {src: 'art/' + file + '.jpg', alt: ''})])]);
     if (o.caption) n.appendChild(el('div', {class: 'b-cap', text: o.caption}));
-    return U(n, {keep: true});
+    var ua = U(n, {keep: true}); ua.art = true; return ua;
   }
 
   // text paragraphs: long ones are cut at sentences so that they can run on to the next column
@@ -107,7 +142,7 @@
   function chantCtx(o) {
     var w = o.width;
     return {font: "'EB Garamond', serif", size: o.size || 17, dropSize: o.drop || 50, dropFont: "'EB Garamond', serif", dropColor: GOLD,
-      rubric: BOOK === 'priest' ? RED : GOLD, lines: GOLD, glyph: o.glyph, width: w, noAnno: true, noDrop: !!o.noDrop};
+      rubric: BOOK === 'priest' || STYLE === 'disegno' ? RED : GOLD, lines: LINES || GOLD, glyph: o.glyph, width: w, noAnno: true, noDrop: !!o.noDrop};
   }
   // placeholder unit; the lines become units of their own after drawing
   function chant(id, o) {
@@ -233,6 +268,8 @@
   var TX = {};
   function preload(seq) {
     var jobs = [];
+    // the plain Canon prints the Missal's own directions in full (data/rubtext.js: Missale O.P. 1939, Modus et Ritus dicendi Missam)
+    if (BOOK === 'priest' && !CANON_ORN && !window.RUBTEXT) jobs.push(new Promise(function (ok) { var sc = document.createElement('script'); sc.src = 'data/rubtext.js'; sc.onload = sc.onerror = ok; document.head.appendChild(sc); }));
     seq.forEach(function (it) {
       if (it.t === 'read') {
         if (it.r.type === 'Gospel') S._gos = it.r;
@@ -868,12 +905,24 @@
   function canonPages() {
     curCols = 'canon';
     U(el('div'), {brk: 'section', sect: 'canon'});
-    U(el('div', {class: 'c-front'}, [el('div', {class: 'b-art arch big'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/crucifixion_arch.jpg', alt: ''})])]),
+    if (!CANON_ORN) {
+      // laid out like the other pages: Dürer's Calvary above the title, where there is room for it
+      if (STYLE === 'disegno') { var cp = U(plate('pd/aic11056', 'mid'), {keep: true}); cp.art = true; }
+    } else U(el('div', {class: 'c-front'}, [(STYLE === 'disegno' ? plate('pd/aic11056', 'big') : el('div', {class: 'b-art arch big'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/crucifixion_arch.jpg', alt: ''})])])),
       el('div', {class: 'c-cap', text: 'Per ipsum, et cum ipso, et in ipso'})]), {});
-    U(el('div'), {brk: 'page'});
+    if (CANON_ORN) U(el('div'), {brk: 'page'});
     U(el('div', {class: 'b-head canon'}, [el('div', {class: 'b-title', text: 'Canon Missæ'}), diamond()]), {keep: true});
-    var s = ordoLines('canon'), first = true;
+    // the plain Canon carries the rubrics of the Missale O.P. (Joseph, 3 Dec 2026: "In the non ornamented version add some
+    // rubrics"): ORDO.canon.adv, the full rubrics, each cited there to the Ritus servandus / Modus (data/ordo.js refs)
+    // Joseph, 3 Dec 2026, 20:39: "Add all the required rubrics": each paragraph of the Modus et Ritus dicendi Missam,
+    // IX-XI (Missale O.P. 1939; the English as on the Rubrics page), in full where the Canon first reaches it; the
+    // directions for the server and the ministers (Varia VI.7, Ministri XV.1) as the Mass page gives them
+    var s = ordoLines('canon', CANON_ORN ? undefined : {full: true}), first = true, shown = {}, RT = !CANON_ORN && window.RUBTEXT;
     s.lines.forEach(function (l) {
+      if (l.r && RT && l.ref && l.ref.some(function (id) { return /^modus-/.test(id) && RT[id]; })) {
+        l.ref.forEach(function (id) { if (shown[id] || !RT[id]) return; shown[id] = 1; rubric(RT[id][1].replace(/<[^>]+>/g, ''), {left: true}); });
+        return;
+      }
       if (l.r) { rubric(l.r, {left: true}); return; }
       var t = l.la || '';
       if (/^Qui prídie/.test(t)) art('last_supper_arch', {size: 'small'});
@@ -1024,22 +1073,22 @@
     var kids = [];
     if (BOOK === 'choir') {
       kids = [el('div', {class: 'c-top', text: 'Liber Chori'}), el('div', {class: 'c-sub', text: 'Propria et Ordinarium Missæ juxta ritum Sacri Ordinis Prædicatorum'}),
-        el('div', {class: 'b-art sq cover'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/leaf_dominic.jpg', alt: ''})])]), band];
+        coverArt('choir'), band];
       var toc = el('div', {class: 'c-toc', id: 'toc'});
       kids.push(toc);
       kids.push(el('div', {class: 'c-note', text: 'All chants from the Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950)' + (Object.keys(PROC).length ? '; the processions from the Processionarium O.P. (Rome, 1913)' : '')}));
     } else if (BOOK === 'read') {
       kids = [el('div', {class: 'c-top', text: 'Lectiones'}), el('div', {class: 'c-sub', text: 'Epistola et Evangelium in cantu juxta ritum Sacri Ordinis Prædicatorum'}),
-        el('div', {class: 'b-art arch cover'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/st_paul_arch.jpg', alt: ''})])]), band,
+        coverArt('read'), band,
         el('div', {class: 'c-toc', id: 'toc'}),
         el('div', {class: 'c-note', text: 'The tones of the Processionarium O.P. (Rome, 1913), pp. 404-426'})];
     } else if (BOOK === 'priest') {
       kids = [el('div', {class: 'c-top', text: 'Missale'}), el('div', {class: 'c-sub', text: 'Ordo et Proprium Missæ juxta ritum Sacri Ordinis Prædicatorum'}),
-        el('div', {class: 'b-art sq cover'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/init_g_dominic.jpg', alt: ''})])]), band,
+        coverArt('priest'), band,
         el('div', {class: 'c-toc', id: 'toc'})];
     } else {
       kids = [el('div', {class: 'c-top', text: 'Holy Mass'}), el('div', {class: 'c-sub', text: 'according to the Rite of the Order of Preachers'}),
-        el('div', {class: 'b-art arch cover'}, [el('div', {class: 'frame'}, [el('img', {src: 'art/tiepolo_arch.jpg', alt: ''})])]), band,
+        coverArt('cong'), band,
         el('p', {class: 'c-intro', text: introText()})];
     }
     return el('div', {class: 'b-cover'}, kids);
@@ -1060,11 +1109,77 @@
       ['Chant', 'Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950), GABC from GregoBase; the priest’s chants (Preface, Pater noster, Pax) transcribed from the Missale O.P., Appendix. Engraved with Exsurge.'],
       ['Art', 'All images public-domain works from the open-access collection of The Art Institute of Chicago (CC0): Neri da Rimini, antiphonary leaves with St Dominic and the angel in initials (c. 1300); G. B. Tiepolo, Virgin and Child with SS Dominic and Hyacinth; Lo Spagna, St Catherine of Siena; A. Vivarini, St Peter Martyr; Sano di Pietro, Virgin and Child with saints and angels; A. Dürer, The Last Supper; M. Raimondi, St Paul preaching; J. de Gheyn II, St Matthew; P. Farinati, St John; Giovanni di Paolo’s circle, Crucifixion; a French prayer-book leaf (c. 1500) for the Canon border.'],
       ['Please note', 'This is to be used for private devotion and as a useful resource, not as an authoritative liturgical text. Please consult actual liturgical texts if celebrating the Dominican rite. A private project, not affiliated with the Order of Preachers. Liturgical books of the Order: Dominican Liturgy Publications (lulu.com/spotlight/athompsonatdsptdotcom).'],
-      ['Edition', 'Set in EB Garamond. Colours of Providence College: Providence Black and Providence Gold. Generated by dominicanrite.com for ' + dateLine(S.date) + '.']];
+      ['Edition', (STYLE === 'disegno' ? 'Set in EB Garamond.' : 'Set in EB Garamond. Colours of Providence College: Providence Black and Providence Gold.') + ' Generated by dominicanrite.com for ' + dateLine(S.date) + '.']];
+    if (STYLE === 'disegno') t[2] = ['Art', 'Prints and drawings of the masters, all public-domain works from the open-access collection of The Art Institute of Chicago (CC0): L. Giordano, Vision of St Dominic; B. Spranger, St Dominic Reading; L. Sabbatini, Head of St Dominic; Raphael, The Last Supper; M. Schongauer, Christ Blessing; B. Baldini, The Prophet Moses; F. Barocci, The Annunciation; G. Calandrucci, An Angel Appearing to St Dominic; A. Dürer, Calvary; P. Farinati, St John the Evangelist.'];
     U(el('div', {class: 'b-credits'}, [el('div', {class: 'b-title', text: 'Credits & Sources'}), el('div', {class: 'cr-rule'})].concat(t.map(function (x) { return el('p', null, [el('b', {text: x[0] + '. '}), x[1]]); }))), {brk: 'bottom'});
   }
 
   // ================================================================== pagination
+  // ---- cutting a paragraph between two columns (Joseph, 3 Dec 2026: the booklets "should be dynamic, when things get
+  // added on everything should fit together nicely"): a paragraph, or a Latin–English pair, is cut at a word so that a
+  // column is filled; neither piece is left with fewer than two lines
+  function cutWords(n, k, tail) {
+    var c = n.cloneNode(true), seen = 0, walk = document.createTreeWalker(c, NodeFilter.SHOW_TEXT), t, list = [];
+    while ((t = walk.nextNode())) list.push(t);
+    list.forEach(function (tn) {
+      var toks = tn.data.match(/\s*\S+\s*|\s+/g) || [], keep = [], rest = [];
+      toks.forEach(function (w) { if (/\S/.test(w)) seen++; (seen <= k && !(seen === k + 1) ? keep : rest).push(w); });
+      tn.data = tail ? rest.join('') : keep.join('');
+    });
+    if (tail) Array.prototype.forEach.call(c.querySelectorAll('.lettrine, .b-mk'), function (x) { x.remove(); });
+    return c;
+  }
+  function countWords(n) { return (n.textContent.match(/\S+/g) || []).length; }
+  function outerH(n) { var cs = getComputedStyle(n); return Math.ceil(n.getBoundingClientRect().height + parseFloat(cs.marginTop) + parseFloat(cs.marginBottom)); }
+  function splittable(u) {
+    var n = u.n, c = n.classList; if (!c || u.chant || n.querySelector('img, svg')) return false;
+    if (n.tagName === 'P' && c.contains('b-p') && !c.contains('short')) return true;
+    return c.contains('b-pair') && n.children.length >= 1 && Array.prototype.every.call(n.children, function (x) { return x.tagName === 'P'; });
+  }
+  function splitUnit(u, avail) {
+    var n = u.n, par = n.parentNode; if (!par) return null;
+    var lh = parseFloat(getComputedStyle(n.tagName === 'P' ? n : n.children[0]).lineHeight) || 18;
+    if (avail < 2 * lh + 4 || u.h < 4 * lh) return null;
+    var probe = function (x) { par.insertBefore(x, n.nextSibling); var hh = outerH(x); x.remove(); return hh; };
+    var best = function (node, fit) {   // the most words of node that keep fit() true
+      var N = countWords(node), lo = 1, hi = N - 1, k = 0;
+      while (lo <= hi) { var m = (lo + hi) >> 1; if (fit(m)) { k = m; lo = m + 1; } else hi = m - 1; }
+      return k;
+    };
+    var A, B;
+    if (n.tagName === 'P') {
+      var k = best(n, function (m) { return probe(cutWords(n, m, false)) <= avail; });
+      if (!k) return null;
+      A = cutWords(n, k, false); B = cutWords(n, k, true);
+    } else {
+      var ks = Array.prototype.map.call(n.children, function (ch, ci) {
+        return best(ch, function (m) { var r = n.cloneNode(true); r.replaceChild(cutWords(ch, m, false), r.children[ci]); Array.prototype.forEach.call(r.children, function (o, oi) { if (oi !== ci) o.textContent = ''; }); return probe(r) <= avail; });
+      });
+      if (ks.every(function (k0) { return !k0; })) return null;
+      A = n.cloneNode(false); B = n.cloneNode(false);
+      Array.prototype.forEach.call(n.children, function (ch, ci) { A.appendChild(cutWords(ch, ks[ci], false)); B.appendChild(cutWords(ch, ks[ci], true)); });
+    }
+    A.style.textAlignLast = 'justify'; Array.prototype.forEach.call(A.children, function (x) { if (x.tagName === 'P') x.style.textAlignLast = 'justify'; });
+    B.classList.add('cont');
+    var hA = probe(A), hB = probe(B);
+    if (hA > avail || hA < 2 * lh || hB < 2 * lh) return null;
+    par.insertBefore(B, n.nextSibling); par.replaceChild(A, n);
+    var ub = {n: B, keep: u.keep, tight: u.tight, brk: '', sect: null, toc: null, id: u.id + 's', h: hB};
+    u.n = A; u.h = hA; u.keep = false;
+    return ub;
+  }
+  // a picture at the end of a section where a column is left mostly empty (Disegno)
+  var TAIL = ['pd/aic81258', 'pd/aic3852', 'pd/aic45447', 'pd/aic68', 'pd/aic6993', 'pd/aic55565', 'pd/aic4214', 'pd/aic7076'];
+  function tailPiece(root, avail, width) {
+    if (STYLE !== 'disegno') return null;
+    var used = {}; Array.prototype.forEach.call(document.querySelectorAll('.b-page img, .b-measure img'), function (im) { used[(im.getAttribute('src') || '').replace(/^art\/|\.jpg$/g, '')] = 1; });
+    var f = TAIL.filter(function (x) { return !used[x]; })[0]; if (!f) return null;
+    var dm = PD_DIMS[f.replace('pd/', '')], hMax = Math.min(avail - 40, 105 * MM), w = Math.min(width * 0.62, hMax * dm[0] / dm[1]);
+    if (w < 30 * MM) return null;
+    var n = plate(f, 'tail'); n.firstChild.style.width = Math.round(w) + 'px';
+    n.style.marginTop = Math.max(0, Math.round((avail - w * dm[1] / dm[0]) / 2 - 20)) + 'px';
+    return n;
+  }
   function paginate(root, measure) {
     // the measuring area must have the width of the column each unit is laid in
     var pages = [], page = null, col = null, colsLeft = 0, h = 0, cap = 0, sect = BOOK === 'priest' ? 'two' : 'one';
@@ -1075,8 +1190,8 @@
     };
     var newPage = function () {
       var g = geom();
-      page = el('div', {class: 'b-page ' + (sect === 'canon' ? 'canon' : 'std') + (sect === 'two' ? ' two' : '')});
-      if (sect === 'canon') page.classList.add((pages.length + 2) % 2 ? 'odd' : 'even');
+      page = el('div', {class: 'b-page ' + (sect === 'canon' && CANON_ORN ? 'canon' : 'std') + (sect === 'two' ? ' two' : '') + (sect === 'canon' && !CANON_ORN ? ' canon-plain' : '')});
+      if (sect === 'canon' && CANON_ORN) page.classList.add((pages.length + 2) % 2 ? 'odd' : 'even');
       var body = el('div', {class: 'b-body'}); page.appendChild(body);
       page._body = body; pages.push(page); root.appendChild(page);
       colsLeft = g.cols; newCol();
@@ -1084,23 +1199,54 @@
     var newCol = function () {
       if (colsLeft <= 0) { newPage(); return; }
       colsLeft--;
-      col = el('div', {class: 'b-col'}); page._body.appendChild(col); h = 0; cap = geom().h;
+      col = el('div', {class: 'b-col' + (sect === 'canon' ? ' in-canon' : '')}); page._body.appendChild(col); h = 0; cap = geom().h;
     };
     newPage();
     var i = 0;
     while (i < units.length) {
       var u = units[i];
+      if ((u.brk === 'section' || u.brk === 'page') && h > 0 && STYLE === 'disegno') {
+        // an empty column left on the page takes a picture; so does a column left more than a third empty
+        if (colsLeft > 0) { var tp0 = tailPiece(root, cap, geom().w); if (tp0) { newCol(); col.appendChild(tp0); h = cap; } }
+        else if (cap - h > cap * 0.38) { var tp = tailPiece(root, cap - h, geom().w); if (tp) { col.appendChild(tp); h = cap; } }
+      }
       if (u.brk === 'section') { sect = u.sect || sect; if (h > 0 || colsLeft < geom().cols - 1 || page._body.childNodes.length > 1) { colsLeft = 0; newPage(); } else { page.remove(); pages.pop(); newPage(); } i++; continue; }
       if (u.brk === 'page') { colsLeft = 0; newPage(); i++; continue; }
+      if (u.skip) { i++; continue; }
       // the group of units that must stay together
       var j = i, gh = 0;
-      while (true) { gh += units[j].h; if (!units[j].keep || j + 1 >= units.length || units[j + 1].brk) break; j++; }
+      while (true) { gh += units[j].skip ? 0 : units[j].h; if (!units[j].keep || j + 1 >= units.length || units[j + 1].brk) break; j++; }
       if (h > 0 && h + gh > cap) {
-        // a group taller than a column only keeps its first two units together
-        if (gh > cap) { var k = i, kh = 0; while (k <= j && kh + units[k].h <= cap - h) { kh += units[k].h; k++; } if (k - i < 2) newCol(); }
-        else newCol();
+        // the booklet fits itself together (Joseph, 3 Dec 2026: "when things get added on everything should fit together
+        // nicely"): rather than leave a large gap at the foot of a column, (1) a picture in the group is left out, then
+        // (2) the group is cut after a paragraph or a line of chant (never after a heading, a rubric, a posture or a picture)
+        var gap = cap - h, isRub = function (x) { return !!x && !!x.n.classList && x.n.classList.contains('b-rub'); };
+        var lead = function (x, q) { var c = x.n.classList; if (!c) return false; if (isRub(x) && isRub(units[q + 1])) return false;   // a cut may fall between two rubrics
+          return c.contains('b-head') || c.contains('b-rub') || c.contains('b-post') || c.contains('b-art') || c.contains('b-dia') || c.contains('b-hl') || c.contains('b-title') || c.contains('b-sub'); };
+        if (gap > cap * 0.2) for (var q = i; q <= j; q++) if (units[q].art && !units[q].skip && h + gh - units[q].h <= cap) { units[q].skip = true; gh -= units[q].h; break; }
+        if (h + gh > cap) {
+          var k = i, kh = 0, last = -1;
+          while (k <= j && h + kh + (units[k].skip ? 0 : units[k].h) <= cap) { kh += units[k].skip ? 0 : units[k].h; if (!units[k].skip && !lead(units[k], k)) last = k; k++; }
+          if (gap > cap * 0.25 && last >= i && last < j && kh > gap * 0.5) {
+            for (var m = i; m <= last; m++) { if (units[m].skip) continue; col.appendChild(units[m].n); units[m].page = pages.length; h += units[m].h; }
+            i = last + 1; newCol(); continue;
+          }
+          // the first unit that does not fit is cut, when it is a paragraph and the column would otherwise be left with a gap
+          if (k <= j && gap > cap * 0.12 && splittable(units[k])) {
+            var before = 0; for (var m2 = i; m2 < k; m2++) before += units[m2].skip ? 0 : units[m2].h;
+            var ub = splitUnit(units[k], cap - h - before);
+            if (ub) {
+              units.splice(k + 1, 0, ub);
+              for (var m3 = i; m3 <= k; m3++) { if (units[m3].skip) continue; col.appendChild(units[m3].n); units[m3].page = pages.length; h += units[m3].h; }
+              i = k + 1; newCol(); continue;
+            }
+          }
+          // a group taller than a column only keeps its first two units together
+          if (gh > cap) { if (k - i < 2) newCol(); }
+          else newCol();
+        }
       }
-      if (u.brk === 'bottom') { var sp = cap - h - u.h; if (sp > 0) col.appendChild(el('div', {style: 'height:' + sp + 'px'})); }
+      if (u.brk === 'bottom') { var sp = cap - h - u.h - 14; if (sp > 0) col.appendChild(el('div', {style: 'height:' + sp + 'px'})); }
       col.appendChild(u.n); u.page = pages.length; h += u.h;
       i++;
     }
@@ -1201,7 +1347,7 @@
         measureAll(area);
         var cv = el('div', {class: 'b-page cover'}, [cover()]);
         root.appendChild(cv);
-        var pages = paginate(root);
+        var pages = paginate(root, area);
         area.remove();
         // footers and contents
         var foot = ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '') + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');

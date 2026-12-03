@@ -213,3 +213,100 @@ body.builder #book, body.builder .b-bar, body.builder #gear{display:none!importa
 .bld-bkname span{color:var(--muted);font-size:14px}
 .bld-bkname:hover b{color:var(--rubric)}
 .bld-chk{display:none}
+
+/* ===================================================================== the designs (Joseph, 3 Dec 2026: four options)
+   body.bks-<style> (js/booklet.js STYLE). The covers are public-domain works (art/pd/CREDITS.md). Shapes: tall, wide. */
+.b-art.cover.tall .frame{width:64mm;aspect-ratio:3/4.2;box-shadow:none}
+.b-art.cover.wide .frame{width:120mm;aspect-ratio:3/2;box-shadow:none}
+.b-art.cover.tall img,.b-art.cover.wide img{object-fit:cover}
+
+/* 1. Fiesole: the frescoes and panels of the Dominican painters; Dominican red and black, ivory, one fine rule */
+body.bks-fiesole{--gold:#8f1d21;--deep:#4a3a2c;--harkins:transparent}
+.bks-fiesole .b-cover:before{inset:11mm;border:.8pt solid #8f1d21}
+.bks-fiesole .b-cover:after{display:none}
+.bks-fiesole .c-top{letter-spacing:.42em;font-size:15pt;color:#8f1d21}
+.bks-fiesole .b-art.cover .frame{box-shadow:0 0 0 .6pt #8f1d21,0 0 0 2.2pt #fff,0 0 0 2.6pt #c9a65a;width:66mm}
+.bks-fiesole .b-art.cover.tall .frame{width:44mm;aspect-ratio:1/2}
+.bks-fiesole .c-band{border-top:.6pt solid #8f1d21;border-bottom:.6pt solid #8f1d21;margin:7mm 10mm 0;padding:6mm 4mm}
+.bks-fiesole .c-feast{font-size:30pt;font-weight:500}
+.bks-fiesole .c-date{color:#8f1d21}
+.bks-fiesole .b-title{letter-spacing:.2em;font-weight:500}
+.bks-fiesole .b-page.two .b-col:first-child{border-right-color:#d8c8b0}
+
+/* 2. Woodcut: Dürer and the early printed books; black only, strong rules, prints well on any office printer */
+body.bks-woodcut{--gold:#111;--deep:#222;--harkins:#111}
+.bks-woodcut .b-cover:before{inset:11mm;border:3pt solid #111}
+.bks-woodcut .b-cover:after{inset:13.2mm;border:.6pt solid #111}
+.bks-woodcut .c-top{letter-spacing:.35em;font-weight:600;font-size:16pt}
+.bks-woodcut .b-art.cover .frame{box-shadow:0 0 0 1.2pt #111;width:70mm}
+.bks-woodcut .b-art.cover.tall .frame{width:58mm;aspect-ratio:3/4.1}
+.bks-woodcut .b-art img{filter:grayscale(1) contrast(1.12)}
+.bks-woodcut .c-band{background:#111;color:#fff;margin:7mm 0 0}
+.bks-woodcut .c-band .c-la,.bks-woodcut .c-band .c-rank,.bks-woodcut .c-band .c-date{color:#eee}
+.bks-woodcut .b-title{font-weight:600;letter-spacing:.18em}
+.bks-woodcut .bk-priest .b-rub,.bks-woodcut .bk-priest .b-mk,.bks-woodcut.bk-priest .b-rub,.bks-woodcut.bk-priest .b-mk{color:#111}
+.bks-woodcut .b-dia span{background:#111}
+.bks-woodcut .b-page.two .b-col:first-child{border-right:.6pt solid #111}
+
+/* 3. Choirbook: the illuminated initials of the Dominican antiphonaries; red and blue, a parchment cover */
+body.bks-choirbook{--gold:#b3121f;--deep:#1f3d8a;--harkins:transparent}
+.bks-choirbook .b-page.cover{background:#f6efdd}
+.bks-choirbook .b-cover:before{inset:11mm;border:2pt solid #b3121f}
+.bks-choirbook .b-cover:after{inset:13.4mm;border:1pt solid #1f3d8a}
+.bks-choirbook .c-top{letter-spacing:.3em;font-size:18pt}
+.bks-choirbook .b-art.cover .frame{box-shadow:0 0 0 1pt #1f3d8a,0 0 0 3pt #f6efdd,0 0 0 4pt #b3121f;width:66mm;aspect-ratio:1/1}
+.bks-choirbook .b-art.cover.tall .frame{width:60mm;aspect-ratio:3/4}
+.bks-choirbook .c-band{margin:7mm 8mm 0;padding:5mm}
+.bks-choirbook .c-feast{color:#111}
+.bks-choirbook .c-la{color:#1f3d8a}
+.bks-choirbook .b-p.cn .lettrine{color:#1f3d8a}
+.bks-choirbook .b-dia span{background:#1f3d8a}
+
+/* 4. Disegno: the drawings of the masters; quiet and modern, set to the left, much white, one black rule */
+body.bks-disegno{--gold:#1c1c1c;--deep:#6b645a;--harkins:transparent}
+.bks-disegno .b-cover{align-items:flex-start;padding:24mm 26mm 18mm}
+.bks-disegno .b-cover:before{inset:auto 26mm auto 26mm;top:21mm;height:0;border:0;border-top:1.2pt solid #1c1c1c}
+.bks-disegno .b-cover:after{display:none}
+.bks-disegno .c-top{font-variant:normal;text-transform:uppercase;letter-spacing:.32em;font-size:10pt;margin-top:2mm}
+.bks-disegno .c-sub{text-align:left;color:#6b645a;margin:1mm 0 8mm}
+.bks-disegno .b-art.cover{align-self:flex-start}
+.bks-disegno .b-art.cover .frame{box-shadow:none;width:72mm}
+.bks-disegno .b-art.cover.tall .frame{width:62mm;aspect-ratio:3/4}
+.bks-disegno .b-art.cover.wide .frame{width:150mm}
+.bks-disegno .c-band{text-align:left;padding:0;margin:9mm 0 0}
+.bks-disegno .c-feast{font-size:34pt;margin:2mm 0 2mm;line-height:1.05}
+.bks-disegno .c-date{letter-spacing:.2em;color:#6b645a}
+.bks-disegno .c-toc{margin:9mm 0 0;align-self:stretch}
+.bks-disegno .c-intro{margin:9mm 0 0}
+.bks-disegno .b-title{font-variant:normal;text-transform:uppercase;letter-spacing:.24em;font-size:10.5pt;font-weight:500}
+.bks-disegno .b-dia{display:none}
+.bks-disegno .b-head{border-bottom:.5pt solid #1c1c1c;padding-bottom:3pt;margin-bottom:4pt}
+.bks-disegno .b-page.two .b-col:first-child{border-right:.4pt solid #cfcac0}
+/* Disegno inside the booklets: prints and drawings as plates, unframed, at their own proportions */
+.bks-disegno .b-art.plate .frame{box-shadow:none;border-radius:0;aspect-ratio:auto;width:46mm;overflow:visible}
+.bks-disegno .b-art.plate.small .frame{width:32mm}
+.bks-disegno .b-art.plate.big .frame{width:92mm}
+.bks-disegno .b-art.plate img{height:auto;object-fit:contain}
+.bks-disegno .b-art.plate{margin:4pt auto 5pt}
+.bks-disegno .b-art.plate.cover .frame{width:62mm}
+.bks-disegno .b-art.plate.cover.wide .frame{width:150mm}
+.bks-disegno .b-art.plate.cover{margin:0;align-self:flex-start}
+/* Disegno: plates sized by the layout (tail-pieces) and the Canon laid out like the other pages */
+.bks-disegno .b-art.plate.mid .frame{width:70mm}
+.bks-disegno .b-art.plate.tail{margin:0 auto}
+/* Disegno, the inside pages (Joseph, 3 Dec 2026: "clean up the chant page"): the heading set left on one line with its
+   source to the right, above the one rule; rubrics and postures set left, quiet and grey */
+.bks-disegno .b-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;column-gap:8pt;text-align:left;padding-top:16pt}
+.bks-disegno .b-head .b-sub{color:#6b645a;font-size:9.5pt;margin:0}
+.bks-disegno .b-head.canon{display:block}
+.bks-disegno .b-rub{text-align:left;color:#6b645a;font-size:9.4pt}
+.bks-disegno .b-post{text-align:left;color:#1c1c1c;letter-spacing:.18em;font-variant:normal;text-transform:uppercase;font-size:7.5pt;padding:4pt 0 2pt}
+.bks-disegno .b-chant{padding-top:3pt}
+.bks-disegno .b-chant.cont{padding-top:0}
+.bks-disegno.bk-priest .b-rub{color:#9c1b26}
+/* the Design choice: five names, set as a grid of three across (Joseph's chosen Disegno first) */
+.bld-seg.bld-seg-grid{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);border-radius:14px}
+.bld-seg.bld-seg-grid button{border-left:1px solid var(--line);border-top:1px solid var(--line)}
+.bld-seg.bld-seg-grid button:nth-child(3n+1){border-left:0}
+.bld-seg.bld-seg-grid button:nth-child(-n+3){border-top:0}
+.bld-seg.bld-seg-grid button:nth-child(5):last-child{grid-column:span 2}
