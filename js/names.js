@@ -2,11 +2,16 @@
 // bishop's name in ... everything, even the Office"): the Canon ("una cum famulo tuo Papa nostro N. et Antistite nostro N."),
 // the Exsultet and the Good Friday prayers, the Office's "Orémus pro Pontífice nostro N.", the prayer for the Pope or the
 // Bishop. The bishop is the one the yearly Ordo names for the diocese chosen in Options (data/bishops.js, from the Ordo's
-// "Die installationis ..."); with no diocese chosen his name stays N. Chant (the sung Exsultet) is not changed.
+// "Die installationis ..."); with no diocese chosen his name stays N. In chant the Pope's name is sung too (Joseph, RULINGS.md
+// 3 Dec 2026 09:05: "the chant sings the Pope's name too (as the text already does), not N."): gabc() below, applied by
+// js/app.js renderInto (Mass, Holy Week, booklets) and by processions.html (tools/proc/build_proc.py RENDER). The bishop's
+// name in chant (the Exsultet's "Antístite nostro N.") is not changed (no ruling yet).
 (function () {
   'use strict';
-  // the Pope: Leo XIV, elected 8 May 2025
-  var POPE = {since: new Date(2025, 4, 8), abl: 'Leóne', acc: 'Leónem', dat: 'Leóni', en: 'Leo'};
+  // the Pope: Leo XIV, elected 8 May 2025. A new Pope is changed here only: the cases, and their syllables for the chant
+  // (hyphens between syllables, a space between words, the accent written: e.g. 'Io-án-ne Pau-lo')
+  var POPE = {since: new Date(2025, 4, 8), abl: 'Leóne', acc: 'Leónem', dat: 'Leóni', en: 'Leo',
+    syl: {abl: 'Le-ó-ne', acc: 'Le-ó-nem', dat: 'Le-ó-ni'}};
   // English forms of the Christian names the Ordo gives in Latin
   var EN = {Andreas: 'Andrew', Alexandrus: 'Alexander', Georgius: 'George', Alexander: 'Alexander', Salvator: 'Salvatore', Iosephus: 'Joseph', Josephus: 'Joseph',
     Paulus: 'Paul', Franciscus: 'Francis', Ansgarius: 'Oscar', Stephanus: 'Stephen', Carolus: 'Charles', Henricus: 'Henry', Michaël: 'Michael',
@@ -39,13 +44,48 @@
     var p = pope(d), b = bishop();
     if (p) s = s.replace(/(Papa|Pontífice|Pontifice) nostro (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' nostro ' + (a || '') + p.abl + (z || ''); })
                 .replace(/(Pope|Pontiff),? (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' ' + (a || '') + p.en + (z || ''); })
-                .replace(/\bN\.( our Pope)/g, p.en + '$1');
+                .replace(/\bN\.( our Pope)/g, p.en + '$1')
+                // the prayer for the Pope, "Deus ómnium fidélium pastor et rector" (Missale O.P. 1939, Orationes ad diversa 6,
+                // data/addiv.js; Processionarium O.P. 1913, p. 134): "fámulum tuum N. quem pastórem", "Your servant N., whom"
+                .replace(/(fámulum|famulum) tuum (<[^>]+>)?N\.(<\/[^>]+>)?(,?\s+quem\s+[Pp]ast)/g, function (m, w, a, z, q) { return w + ' tuum ' + (a || '') + p.acc + (z || '') + q; })
+                .replace(/(Your|Thy) servant (<[^>]+>)?N\.(<\/[^>]+>)?(,?\s+whom (You|Thou) ha(ve|st) willed)/g, function (m, w, a, z, q) { return w + ' servant ' + (a || '') + p.en + (z || '') + q; });
     // the dative, "Pontífici nostro N." (the Litany's prayer, 25 Apr., Rogations)
     if (p) s = s.replace(/(Pontífici|Pontifici) nostro (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' nostro ' + (a || '') + p.dat + (z || ''); });
     if (b) s = s.replace(/(Antístite|Antistite) nostro (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' nostro ' + (a || '') + b.abl + (z || ''); })
                 .replace(/([Bb]ishop),? (<[^>]+>)?N\.(<\/[^>]+>)?/g, function (m, w, a, z) { return w + ' ' + (a || '') + b.en + (z || ''); })
                 .replace(/\bN\.( our Bishop)/g, b.en + '$1');
     return s;
+  }
+  // ------------------------------------------------------------------------------------------------ the chant
+  // The Pope's name sung where the chant sings N. for him, each formula with the notes its book gives N.:
+  //  - Good Friday, the solemn prayer for the Pope (gabc/op-hw-quad6f-06; Missale O.P. 1939, p. 172, "Papa nostro N."; the
+  //    flex sign after N. in the Triduum O.P. 1927, p. 191): the flexio of the tone of the orations (Processionarium O.P.
+  //    1913, pp. 404-406: "FLEXIO ... the syllables after the last accent to MI", js/mtones.js flexO): the name on the
+  //    reciting note to its last accent, the syllables after it a step lower: Le(h)ó(h)ne;(g)
+  //  - the Exsultet (gabc/op-exsultet-5; Officium Hebdomadæ Sanctæ O.P. 1927, p. 267: "Papa nostro N." under three notes on
+  //    the reciting note): each syllable on the reciting note: Le(h)ó(h)ne(h)
+  //  - the processions' prayer for the Pope (tools/proc/gabc/ex_papa; Processionarium O.P. 1913, p. 134: "fámulum tuum N.
+  //    quem", N. on the reciting note): the accusative, each syllable on it: Le(h)ó(h)nem(h)
+  // Only these contexts are touched; any other N. (a Saint, the Bishop, the King) stays as printed.
+  function gsyl(w) { return w.split(' ').map(function (x) { return x.split('-'); }); }
+  function accIn(word) { for (var i = word.length - 1; i >= 0; i--) if (/[áéíóúýǽ]/.test(word[i])) return i; return word.length >= 2 ? word.length - 2 : 0; }
+  function sung(w, note, low, punct) {
+    var W = gsyl(w), last = W.length - 1, a = accIn(W[last]);
+    return W.map(function (word, wi) {
+      return word.map(function (sy, si) {
+        var n = low && wi === last && si > a ? low : note;
+        return sy + (wi === last && si === word.length - 1 ? punct || '' : '') + '(' + n + ')';
+      }).join('');
+    }).join(' ');
+  }
+  var below = function (n) { return String.fromCharCode(n.charCodeAt(0) - 1); };
+  function gabc(g, d) {
+    var p = pope(d === undefined && window.OPNamesDate ? window.OPNamesDate() : d);
+    if (!g || !p || !p.syl || g.indexOf('N.') < 0) return g;
+    return g
+      .replace(/(Pa\(([a-m])\)pa\(\2\) nos\(\2\)tro\(\2\) )N\.;\(\2\)/g, function (m, pre, n) { return pre + sung(p.syl.abl, n, below(n), ';'); })
+      .replace(/(Pa\(([a-m])\)pa\(\2\) no\(\2\)stro\(\2\) )<i>N\.<\/i>\(\2\2\2\)/g, function (m, pre, n) { return pre + sung(p.syl.abl, n); })
+      .replace(/(fá\(([a-m])\)mu\(\2\)lum\(\2\) tu\(\2\)um\(\2\) )N\.\(\2\)( quem\()/g, function (m, pre, n, q) { return pre + sung(p.syl.acc, n) + q; });
   }
   // the same in the page as drawn: text nodes, outside chant (SVG), where "N." follows "Papa nostro", "Antístite nostro" ...
   var CTX = /(Papa|Pontífice|Pontifice|Pontífici|Pontifici|Antístite|Antistite) nostro\s*$|(Pope|Pontiff|[Bb]ishop),?\s*$/;
@@ -79,5 +119,5 @@
     if (document.body) start(); else document.addEventListener('DOMContentLoaded', start);
   }
   // merged into js/cal.js's OPNames (la, en: the names of the days), which the Office page uses; replacing it broke the Office
-  window.OPNames = Object.assign(window.OPNames || {}, {fill: fill, bishop: bishop, pope: pope, decline: decline, refresh: schedule});
+  window.OPNames = Object.assign(window.OPNames || {}, {fill: fill, gabc: gabc, bishop: bishop, pope: pope, decline: decline, refresh: schedule});
 })();

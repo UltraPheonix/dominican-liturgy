@@ -97,8 +97,11 @@ for s in SECTIONS:
             out.append('<div class="pc-lit">' + ''.join(rows) + '</div>')
     close()
 out.append('  ')
-RENDER = ('<script src="js/exsurge.min.js"></script><script src="js/chant.js"></script><script>'
+# js/names.js: the Pope's name in the text ("fámulum tuum N. quem pastórem", "Thy servant N., whom") and in the chant of the
+# prayer for the Pope, p. 134 (OPNames.gabc; Joseph, RULINGS.md 3 Dec 2026 09:05: the chant sings the Pope's name)
+RENDER = ('<script src="js/exsurge.min.js"></script><script src="js/chant.js"></script><script src="js/names.js"></script><script>'
           'document.querySelectorAll(".pc-gabc").forEach(function(b){var g=b.querySelector("script").textContent;'
+          'if(window.OPNames&&OPNames.gabc)g=OPNames.gabc(g);'
           'OPChant.render(b,g,{label:b.getAttribute("data-label")||"",mode:b.getAttribute("data-mode")||"",keepTP:true,dropCap:!!b.getAttribute("data-label")});});</script>')
 if any(it[0] == 'gabc' for s_ in SECTIONS for it in s_['items']):
     # the chant is drawn before js/shell.js runs (as on the live page)

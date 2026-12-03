@@ -90,13 +90,43 @@ addPrayer('op-ash-exaudi', 'Exaudi Domine preces nostras (before the blessing of
 addPrayer('op-ash-absolutio', 'Absolutio: Dominus Jesus Christus (before the blessing of the ashes)', PR.absol, 'Benedictio cinerum', 'Missale O.P. (1939), p. 54 (M65 p. 39 the same)',
   {marks: 'delictórum and at sæculórum, Proc. p. 14; the colon at vestris', opt: {final: 'flex'},
    fix: g => g.replace(/rum;\(f\) \(::\)$/, 'rum.(f) (::) <sp>R/</sp>. A(g)men.(h) (::)'),
-   comm: R39 + '; "Finita prædicta Oratione, faciat absolutionem absque Dóminus vobíscum, et absque Orémus, hoc modo". The Processionarium (p. 14) prints the absolution pointed like the prayers around it (flexa signs, colon): it is set here to the same tone (see the question in tools/handoff/state/ashes_pope.md)'});
+   comm: R39 + '; "Finita prædicta Oratione, faciat absolutionem absque Dóminus vobíscum, et absque Orémus, hoc modo". The Processionarium (p. 14) prints the absolution pointed like the prayers around it (flexa signs, colon). Sung in the tone of the prayers (Joseph, RULINGS.md 3 Dec 2026 09:59: "the absolution Dominus Jesus Christus is sung (tone of the prayers)")'});
 addPrayer('op-ash-benedictio', 'Benedictio cinerum: Omnipotens sempiterne Deus, qui misereris omnium (1939)', PR.bened({res: 'Resurrectiónis,', perc: 'percípere'}), 'Benedictio cinerum (1939)', 'Missale O.P. (1939), p. 55 ("percípere glóriam"; the Processionarium prints "accípere")',
   {marks: 'laborántibus, accípere, Pascha; the colons at fecísti, Ninivitárum, sancta, glóriam: Proc. p. 15', comm: 'Missale p. 54: "Prior ... cineres benedicat, eo modo quo dicuntur Orationes ad Horas"'});
 addPrayer('op-ash-benedictio-60', 'Benedictio cinerum: Omnipotens sempiterne Deus, qui misereris omnium (1960)', PR.bened({res: 'resurrectiónis,', perc: 'accípere'}), 'Benedictio cinerum (1960)', 'Missale O.P. (1965), pp. 39-40 ("accípere glóriam", as the Processionarium)',
   {marks: 'laborántibus, accípere, Pascha; the colons at fecísti, Ninivitárum, sancta, glóriam: Proc. p. 15; M65 prints the same flexa signs', comm: 'Missale O.P. (1965) p. 39, n. 2: "Prior ... cineres benedicit, eo modo quo dicuntur orationes ad Horas"'});
 addPrayer('op-ash-concede', 'Concede nobis Domine praesidia (after the imposition of the ashes)', PR.concede, 'Benedictio cinerum', 'Missale O.P. (1939), p. 56 (M65 p. 40 the same)',
   {marks: 'jejúniis; the colon before the conclusion: Proc. p. 19', comm: 'Missale p. 56: "dicat mediocri voce"; the Processionarium (p. 19) gives the notes of the versicles before it and prints the prayer pointed for the tone'});
+
+// ------------------------------------------------------------------------------------------------ the psalms
+// The seven penitential psalms, printed in full (Joseph, RULINGS.md 3 Dec 2026 09:59: "the seven penitential psalms are
+// printed in full (Processionarium pp. 6-13)"): tools/ashes/psalms_la.txt (the Processionarium's text, pp. 6-13) and
+// psalms_en.txt (Douay-Rheims, divided as the Processionarium divides the verses). How they are sung: the book prints no
+// notes and names no tone; its rubric (p. 6, as the Missal p. 54) has them said: "uterque Chorus ipsum, et reliquos psalmos
+// Pœnitentiales prosequatur, alternatim dicendo Versus, et terminando quemlibet Psalmum per Glória Patri", after the
+// antiphon begun "sine cantu"; GregoBase has no Dominican score of them (searched 3 Dec 2026). So they are text only.
+function readLines(f) { return fs.readFileSync(path.join(__dirname, f), 'utf8').split('\n').filter(l => l && l[0] !== '#'); }
+const PS_LA = readLines('psalms_la.txt'), PS_EN = readLines('psalms_en.txt');
+const GP_LA = 'Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.';
+const GP_EN = 'Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen.';
+function psalms(pr) {
+  const out = [{t: 'R', la: toI(pr.la), en: pr.en}];
+  let n = 0;
+  PS_LA.forEach((l, i) => {
+    const e = PS_EN[i];
+    if (l[0] === '=') {
+      if (n) out.push({t: 'T', la: GP_LA, en: GP_EN});
+      const [, ps, pg] = l.split(' '); n++;
+      out.push({t: 'L', la: 'Psalmus ' + ps + '. | Processionarium p. ' + pg, en: 'Psalm ' + ps + ' | Processionarium p. ' + pg});
+      return;
+    }
+    out.push({t: 'T', la: toI(l.split('\t')[1]), en: e.split('\t')[1]});
+  });
+  out.push({t: 'T', la: GP_LA, en: GP_EN});
+  return {t: 'F', la: 'Psalmi pœnitentiales: Ps. 6, 31, 37, 50, 101, 129, 142', en: 'The seven penitential Psalms (Processionarium O.P. 1913, pp. 6–13)', blocks: out};
+}
+const PSR = {la: 'Processionarium O.P. (1913), pp. 6–13, prints the psalms without notes, the verse divided by the asterisk (the flexa sign written †); its rubric, as the Missal’s, has them said by the two choirs in turn, each psalm ended with *Glória Patri.*',
+  en: 'The Processionarium O.P. (1913), pp. 6–13, prints the psalms without notes, each verse divided by the asterisk (the flexa sign written †); its rubric, as the Missal’s, has them said by the two choirs verse by verse in turn, each psalm ended with *Glória Patri.* English: Douay-Rheims.'};
 
 // ------------------------------------------------------------------------------------------------ the rite
 const t = (la, en) => ({t: 'T', la: toI(la), en: en});
@@ -131,15 +161,16 @@ const S39 = {la: 'Benedictio cinerum', en: 'The Blessing and Imposition of the A
     I('Missale O.P. (1939), p. 54', 'Dominican Missal (1939), p. 54'),
     r('^Quando Missa fuerit celebranda, Prior induat superpelliceum cum stola, et Hebdomadarius cum ministris præparet se ad Missam celebrandam, sicut in ferialibus diebus. Et præcedentibus Acolytho sine cereo, et Subdiacono, et Diacono deferente Missale, subsequatur Hebdomadarius sine casula, deinde Prior. Cumque ad gradus presbyterii pervenerint, Hora Missam præcedente finita, prosternant se, Prior ibidem super aliquem pannum ibi a Sacrista præparatum, et juxta eum Hebdomadarius et Diaconus a dextris, et Subdiaconus et Acolythus a sinistris. Tunc incipiente Priore Antiphonam *Ne reminiscáris,* sine cantu, prosternant se fratres, qui in choro sunt, super formas : et Cantor, ex cujus Choro fuerit Hebdomada, incipiat Psalmum *Dómine ne in furóre tuo.* Et uterque Chorus ipsum, et reliquos Psalmos pœnitentiales prosequantur, alternatim dicendo Versus, et terminando quemlibet Psalmum per *Glória Patri.* Post omnes Psalmos subjungatur a toto Choro',
       'When Mass is to be celebrated, the Prior puts on a surplice with a stole, and the Hebdomadarian with the ministers vests for Mass as on ferial days. The Acolyte without a candle, the Subdeacon, and the Deacon carrying the Missal go before; the Hebdomadarian follows without the chasuble, then the Prior. When they have come to the steps of the sanctuary and the Hour before Mass is finished, they prostrate: the Prior there upon a cloth made ready by the Sacristan, the Hebdomadarian and the Deacon beside him on the right, the Subdeacon and the Acolyte on the left. Then the Prior begins the Antiphon *Ne reminiscáris* without chant, the friars in choir prostrate upon the forms, and the Cantor of the choir whose week it is begins the Psalm *Dómine ne in furóre tuo.* Both choirs continue it and the other penitential Psalms, saying the verses alternately and ending each Psalm with *Glória Patri.* After all the Psalms the whole choir adds'),
-    I('Psalmi pœnitentiales: Ps. 6, 31, 37, 50, 101, 129, 142 (Processionarium O.P. 1913, pp. 6–13)', 'The seven penitential Psalms, 6, 31, 37, 50, 101, 129 and 142, are printed in full in the Processionarium O.P. (1913), pp. 6–13.'),
+    psalms(PSR),
     t('{Antiphona} Ne reminiscáris Dómine delícta nostra, vel paréntum nostrórum : neque vindíctam sumas de peccátis nostris.', EN.ne),
     r('Deinde dicatur : *Kýrie eléison. Christe eléison. Kýrie eléison. Pater noster.* Quo finito, surgat Prior, et stans supra gradus presbyterii, versa facie ad meridiem, et dexteram manum erectam habens ad Conventum, sive populum, Diacono coram eo tenente librum, dicat :',
       'Then is said: *Kýrie eléison. Christe eléison. Kýrie eléison. Pater noster.* When it is finished the Prior rises and, standing upon the steps of the sanctuary facing south, with his right hand raised towards the community or the people, the Deacon holding the book before him, says:'),
-    t('Et ne nos indúcas in tentatiónem.', 'And lead us not into temptation.'),
-    t('{℣.} Salvos fac servos tuos.', '{℣.} Save Your servants.'),
-    t('{℣.} Mitte eis Dómine auxílium de sancto.', '{℣.} Send them help, O Lord, from Your holy place.'),
-    t('{℣.} Esto eis Dómine turris fortitúdinis.', '{℣.} Be unto them, O Lord, a tower of strength.'),
-    t('{℣.} Dómine exáudi oratiónem meam.', '{℣.} O Lord, hear my prayer.'),
+    // the Missal (p. 54) prints the versicles only; the Processionarium (p. 13) prints each with its ℟.
+    t('{℣.} Et ne nos indúcas in tentatiónem. {℟.} Sed líbera nos a malo.', '{℣.} And lead us not into temptation. {℟.} But deliver us from evil.'),
+    t('{℣.} Salvos fac servos tuos. {℟.} Deus meus sperántes in te.', '{℣.} Save Your servants. {℟.} My God, who put their trust in You.'),
+    t('{℣.} Mitte eis Dómine auxílium de sancto. {℟.} Et de Sion tuére eos.', '{℣.} Send them help, O Lord, from Your holy place. {℟.} And defend them out of Sion.'),
+    t('{℣.} Esto eis Dómine turris fortitúdinis. {℟.} A fácie inimíci.', '{℣.} Be unto them, O Lord, a tower of strength. {℟.} From the face of the enemy.'),
+    t('{℣.} Dómine exáudi oratiónem meam. {℟.} Et clamor meus ad te véniat. {(℟. Processionarium, pp. 13–14)}', '{℣.} O Lord, hear my prayer. {℟.} And let my cry come unto You. {(℟. Processionarium, pp. 13–14)}'),
     r('Quæ sequuntur, dicat eo modo, quo dicuntur Orationes ad Horas.', 'What follows he says in the manner in which the Prayers are said at the Hours.'),
     DV, t('Dóminus vobíscum.', EN.dv), t('Orémus.', EN.orm),
     G('op-ash-exaudi', 'Exáudi Dómine preces nostras · in the tone of the Orations at the Hours (Processionarium O.P. 1913, pp. 14, 407–408)'),
@@ -191,7 +222,7 @@ const S60 = {la: 'Benedictio cinerum', en: 'The Blessing and Imposition of the A
     L('Ad psalmos pænitentiales', 'The Penitential Psalms'),
     r('^1. Quando Missa fuerit celebranda, Prior induit superpelliceum cum stola, et hebdomadarius cum ministris præparat se ad Missam celebrandam, sicut in ferialibus diebus. Et præcedentibus acolytho sine cereo et subdiacono et diacono deferente missale subsequitur hebdomadarius sine casula, deinde Prior. Cumque ad gradus presbyterii pervenerint, altari debitam faciunt reverentiam, hebdomadarius cum diacono stans a dextris Prioris, subdiaconus cum acolytho a sinistris eius. Hora Missam præcedente finita, genuflectunt omnes ex ordine quo stabant, et Prior incipit sine cantu antiphonam *Ne reminiscáris,* quam omnes prosequuntur. Ea finita, cantor, ex cuius choro fuerit hebdomada, incipit psalmum *Dómine, ne in furóre,* et fratres genuflexi, capite detecto, ipsum et reliquos pænitentiales psalmos prosequuntur, terminando quemlibet psalmum per *Glória Patri,* utroque choro versus alternatim dicente. Post psalmos subiungitur a toto choro:',
       '1. When Mass is to be celebrated, the Prior puts on a surplice with a stole, and the hebdomadarian with the ministers vests for Mass as on ferial days. The acolyte without a candle, the subdeacon, and the deacon carrying the missal go before; the hebdomadarian follows without the chasuble, then the Prior. When they have come to the steps of the sanctuary they make the due reverence to the altar, the hebdomadarian with the deacon standing at the Prior’s right, the subdeacon with the acolyte at his left. When the Hour before Mass is finished, all kneel in the order in which they stood, and the Prior begins without chant the antiphon *Ne reminiscáris,* which all continue. When it is finished the cantor of the choir whose week it is begins the psalm *Dómine, ne in furóre,* and the friars, kneeling and uncovered, continue it and the other penitential psalms, ending each psalm with *Glória Patri,* the two choirs saying the verses alternately. After the psalms the whole choir adds:'),
-    I('Psalmi pænitentiales: Ps. 6, 31, 37, 50, 101, 129, 142 (Processionarium O.P. 1913, pp. 6–13)', 'The seven penitential Psalms, 6, 31, 37, 50, 101, 129 and 142, are printed in full in the Processionarium O.P. (1913), pp. 6–13.'),
+    psalms(PSR),
     t('{Antiphona} Ne reminiscáris, Dómine, delícta nostra vel paréntum nostrórum: neque vindíctam sumas de peccátis nostris.', EN.ne),
     r('Deinde *Kýrie eléison. Christe eléison. Kýrie eléison. Pater noster* secreto.', 'Then *Kýrie eléison. Christe eléison. Kýrie eléison. Pater noster* in silence.'),
     r('Quo finito, surgit Prior cum solo diacono, et stans super gradus presbyterii, versa facie ad meridiem, et dexteram manum erectam habens ad conventum sive populum, diacono coram eo tenente librum, dicit:',
@@ -256,5 +287,24 @@ for (const [id, x] of Object.entries(GABC)) {
   fs.writeFileSync(path.join(SITE, 'gabc', id + '.gabc'), hdr(h) + '\n' + toI(x.g.replace(/\s+/g, ' ').trim()) + '\n');
 }
 const out = {'5aw': {'1939': [S39], '1960': [S60]}};
-fs.writeFileSync(path.join(SITE, 'data/ashes.js'), '// generated by tools/ashes/build.js: Ash Wednesday, the blessing and imposition of the ashes before Mass (1939: Missale O.P. 1939 pp. 54-56; 1960: Missale O.P. 1965 pp. 39-41)\nwindow.ASHES = ' + JSON.stringify(out) + ';\n');
+// The 1960 calendar follows the Missale O.P. 1965 (Joseph, RULINGS.md 3 Dec 2026 09:59: "in 1960 mode follow the 1965 Missal
+// (no Confiteor in the Mass that follows, p. 41 ...), while 1939 keeps the Confiteor"). M65 p. 41: "In Missa quæ sequitur
+// benedictionem solemnem et impositionem cinerum, omittitur confessio cum absolutione, una cum sequenti versiculo et oratione
+// Aufer a nobis. Sacerdos igitur, postquam ad altare accessit, facta eidem debita reverentia, statim ascendit, altare osculatur
+// in medio et erectus se munit signo crucis." ASHES.foot60(lines) takes the lines of the Order of Mass "Ad pedem altaris"
+// (data/ordo.js foot, basic or full rubrics) and puts that rubric in place of everything from the sign of the cross at the
+// foot ("In nómine Patris", with the rubric line(s) just before it) to the prayer Aufer a nobis and the kissing of the altar
+// that follows it; drawn by js/app.js drawOrdo and js/booklet.js (items {t: 'ordo', k: 'foot', ash60: 1}).
+const FOOT60 = {la: 'In Missa quæ sequitur benedictionem solemnem et impositionem cinerum, omittitur confessio cum absolutione, una cum sequenti versiculo et oratione Aufer a nobis. Sacerdos igitur, postquam ad altare accessit, facta eidem debita reverentia, statim ascendit, altare osculatur in medio et erectus se munit signo crucis.',
+  r: 'Today, after the solemn blessing and imposition of the ashes, the Confession with the absolution is left out, together with the versicle that follows it and the prayer Aufer a nobis: the priest, having come to the altar and made the due reverence, goes up at once, kisses the altar in the middle and, standing upright, signs himself with the cross (Missale O.P. 1965, p. 41). In the 1939 Missal the prayers at the foot of the altar are said as on other days (choose the 1939 calendar).'};
+const foot60 = function (lines) {
+  var R = window.ASHES.foot60r, i0 = -1, i1 = -1;
+  lines.forEach(function (l, i) { if (i0 < 0 && /^In nómine Patris/.test(l.la || '')) i0 = i; if (/^Aufer a nobis/.test(l.la || '')) i1 = i; });
+  if (i0 < 0 || i1 < i0) return lines;
+  while (i0 > 0 && lines[i0 - 1].r && /saying aloud|about to celebrate/.test(lines[i0 - 1].r)) i0--;
+  while (i1 + 1 < lines.length && lines[i1 + 1].r && /^(This prayer said, he kisses|At Per Christum he makes a cross)/.test(lines[i1 + 1].r)) i1++;
+  return lines.slice(0, i0).concat([{r: R.r, cite: 'Missale O.P. (1965), p. 41: “' + R.la + '”'}], lines.slice(i1 + 1));
+};
+fs.writeFileSync(path.join(SITE, 'data/ashes.js'), '// generated by tools/ashes/build.js: Ash Wednesday, the blessing and imposition of the ashes before Mass (1939: Missale O.P. 1939 pp. 54-56; 1960: Missale O.P. 1965 pp. 39-41)\nwindow.ASHES = ' + JSON.stringify(out) + ';\n' +
+  '// the 1960 calendar: the Mass after the blessing without the Confession (Missale O.P. 1965, p. 41)\nwindow.ASHES.foot60r = ' + JSON.stringify(FOOT60) + ';\nwindow.ASHES.foot60 = ' + foot60.toString() + ';\n');
 console.log('wrote data/ashes.js and', Object.keys(GABC).length, 'gabc files:', Object.keys(GABC).join(', '));

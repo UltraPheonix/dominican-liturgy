@@ -42,11 +42,19 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   pp. 600-614 (pdf 614-628; OCR run under the lock; proofread on the full page images /tmp/caer/pg/NNN.png). [batch 21, helper 6;
   file p4c2a7.txt; in ORDER after p4c2a1]. Friars: F59 (C114o), F60-F61 (S1113, the four anniversaries), F62 (C114s, the
   weekly procession for the dead after Mass).
+- Friars' lines before Mass (Joseph 09:59; task 4, helper 6): Ash Wednesday FA1 (1939 n. 1377-1378 / 1960 M65 p. 39 n. 1),
+  FA2 (n. 1379), FA3 (n. 1381), FA4 (n. 1383), anchored on the blocks of data/ashes.js through js/app.js friarsHw (gate now
+  also lets ASHES[state.key] through, both calendars; f.cal honoured); Candlemas FC1-FC3 (nn. 1620, 1379, 1621, 1622,
+  1725-1729) on a new strip k 'pre' (massSequence item 'frpre' + one render line). Note left in ashes_pope.md.
+- Pars I c.2 a.3 De ordinandis cæteris partibus Missæ: nn. 387-433, pp. 104-117 (pdf 122-133; pp. 116-117 = the missing leaf,
+  read on the Krakow djvu file 0072_0001.djvu, rendered /tmp/caerdl/s0072L.png, s0072R.png; djvu file N = pp. 2N-28, 2N-27).
+  [batch 22, helper 6; file p1c2a3.txt; in ORDER after p1c2a2]. No friars' lines (the priest's parts only). toc.md: §VI is
+  n. 429, Art. IV begins n. 434 (was 424).
 - js/app.js (coordinator's request, 3 Dec): friarsLines keeps the citation apart (ln.cite); rubLine draws it with citeNodes(), each
   Caer. number linked to rubrics.html#caer-<n> (class caer-ln). node --check OK; tested Quad3w conv fr=1: 37 links, no errors.
 
 ## Resume here (helper 6 "Mass helper", 3 Dec, from ~11:00)
-- Tasks 1-2 DONE (processions batch 20; the dead batch 21, see Done). Next, in order: (3) Pars I c.2 a.3 (nn. 387-423, pp. 104-117; pp. 116-118 from the Krakow djvu),
+- Tasks 1-2 and 4 DONE; task 3: a.3 DONE (batch 22). Next: a.4 (nn. 434-, pp. 117-127, pdf 135-145 = p+18 to p. 115, p+16 from p. 118),
   a.4 (nn. 424-458), then the rest of helper 4's list; (4) the anchor before Mass for the blessings of ashes and candles
   (Joseph 09:59) + Caer. friars' lines nn. 1388-1390 / 1619-1624; coordinate with the ashes helper in
   tools/handoff/state/ashes_pope.md; (5) friars' lines for each chapter.
@@ -126,6 +134,9 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
   in the English); line-initial » continuing a quotation dropped at nn. 1987-1993, 2000, 2001b-e, 2007. Not closed: nn. 1977,
   1977b (said in the English). Normalised: n. 1976 "Chorosecundum", n. 1978c "uno;. in", n. 1988 "dio" (broken e),
   n. 1994 "parem" (broken c, = pacem), n. 2007 "A porto" (broken a), n. 2008 "Requiescunt" (read as Requiescant).
+- Helper 6 (p1c2a3): n. 393 "Hymnus. Benedictus es" (point); no point after the number: nn. 403, 430. Normalised: n. 393
+  "es.Similiter", n. 398 "contihgunt", n. 400 "Itêm" (an accent-like speck), n. 412 "IV.Cinerum", n. 416 "416.. «",
+  n. 421 "Præfatione.dicitur", n. 404g "vel" under an ink blot, n. 402 "infra scriptis" under an ink blot.
 ## Uncertain readings (blurred digits; checked at 400 dpi, still not certain)
 - n. 360 note: "26 Jan. 1793" (could be 1795).
 - n. 370 "Feria IV. in Cœna Domini" (= V.; said in the English); n. 369 "Oratio. Festina", "Oratio. Præsta", n. 380 "Oratio. Omnipotens",
@@ -138,17 +149,18 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - n. 763 note 1: "anno Domini 1538" (could be 1338; 1538 fits Fr John of Palencia).
 - n. 1329 note 1: S.R.C. "Jul. 1658" (could be 1638). n. 1331 note: "11 Martii 1836", "16 Mart. 1833".
 - n. 1983b note: "25 Apr. 1781" (the 7 is broken), "4 Maii 1686" (could be 1696).
+- n. 417 note: "5 Martii 1761" (could be 3), "Ita dec." (could be decr.).
 ## Footnote ids
 - A footnote's id is its order under the paragraph (#caer-1324-n2 is the 2nd note of n. 1324, printed "(1)" on p. 385, because
   the book numbers notes per page).
 
 ## Questions for Joseph
-- Q-C1 (helper 5) Ash Wednesday and Candlemas: the blessing and imposition of ashes (Caer. nn. 1376-1386, pp. 404-406: the
+- Q-C1 ANSWERED (Joseph 09:59: an anchor before Mass; done by helper 6, see Done). Was: (helper 5) Ash Wednesday and Candlemas: the blessing and imposition of ashes (Caer. nn. 1376-1386, pp. 404-406: the
   friars prostrate on the forms for the penitential psalms, stand facing the altar for the blessing, come up "eo ordine quo
   itur ad communionem" and kneel for the ashes) and the blessing of candles (nn. 1620-1621) come before Mass. The Mass page
   shows only their chants (part pr, drawn before any section of the Order of Mass), so a friars' line has no place before
   them without a new anchor in js/app.js. Add one (e.g. an ordo strip before part pr), or leave these on rubrics.html only?
-- Q-C2 (helper 5) The new Lent/Candlemas friars' lines (F52-F56) show in both calendars, as helper 4's F48-F51 do, citing only
+- Q-C2 ANSWERED (Joseph 09:59: they show in 1960 too; kept). Was: (helper 5) The new Lent/Candlemas friars' lines (F52-F56) show in both calendars, as helper 4's F48-F51 do, citing only
   the 1869 Caeremoniale (M65 says nothing of them). Keep them for 1960, or 1939 only?
 - Q-C3 (helper 5) DONE: the duplicate F48 (Low Mass last Gospel) is now F57; nothing reads the id.
 
@@ -207,3 +219,9 @@ ceremonial-1877.pdf. Map of the book: tools/caer/toc.md. Anchors: tools/caer/ids
 - NOTE: while I worked, main ran tools/push_files.sh with p4c1a6.txt and rubrics.html in its list (pid 734, 08:4x).
 
 ## Joseph answered 3 Dec 09:59 (see RULINGS.md, last section) — apply before resuming
+
+## Note from ashes_pope (3 Dec, ~12:40)
+js/app.js was written back from a stale copy around 12:30 and lost one of ashes_pope's lines (renderInto:
+`if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);`), now restored. ashes_pope's app.js lines:
+renderInto (that line), massSequence (`ash60` foot of the altar on Ash Wednesday 1960), drawOrdo (`ASHES.foot60`).
+Please edit app.js in place (exact replacements), not by writing back a copy read earlier.

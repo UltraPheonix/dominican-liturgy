@@ -434,6 +434,7 @@
   var renderQueue = Promise.resolve(), glyphSeq = 0;
   function renderInto(container, body, header, part, o) {
     o = o || {};
+    if (body && window.OPNames && OPNames.gabc) body = OPNames.gabc(body);   // the Pope's name sung for N. (js/names.js; Joseph, 3 Dec 2026)
     // one layout at a time keeps the page responsive and the order stable
     renderQueue = renderQueue.then(function () {
       return new Promise(function (resolve) {
@@ -1713,9 +1714,11 @@
     // Ash Wednesday: the blessing and imposition of the ashes before Mass, its chants (parts.pr) inside it (data/ashes.js:
     // Missale O.P. 1939 pp. 54-56; 1960: Missale O.P. 1965 pp. 39-41; Joseph, 3 Dec 2026)
     var ASH = window.ASHES && ASHES[state.key] && ASHES[state.key][cal60() ? '1960' : '1939'];
+    if (O) q.push({t: 'frpre'});   // the friars' lines before Mass (Candlemas: data/friars.js k 'pre'; Joseph, 3 Dec 2026)
     hw('start'); if (ASH) ASH.forEach(function (s) { q.push({t: 'hwtext', s: s, n: 'ash'}); }); else ch('pr'); hw('afterPr');
     if (O === 'low' && !m.prophecies) od('chalice');
-    if (!m.prophecies && !(HW && HW.noFoot)) od('foot');
+    // 1960 calendar: after the blessing of the ashes, no Confession at the foot of the altar (Missale O.P. 1965, p. 41; data/ashes.js foot60)
+    if (!m.prophecies && !(HW && HW.noFoot)) { if (O && ASH && cal60() && ASHES.foot60) q.push({t: 'ordo', k: 'foot', ash60: 1}); else od('foot'); }
     if (O && (parts['in'] || []).length) od('rIn');
     // a chant the Missal prints that is not yet typeset: its words, with a note (never a guessed melody)
     var pend = function (p) { if (m.pending && m.pending[p] && !(parts[p] || []).length) q.push({t: 'pending', p: p, x: m.pending[p]}); };
@@ -1868,6 +1871,7 @@
   function procOf(key, d) {
     if (key === 'S0202') return {id: 'purificatio', en: 'Before Mass', what: 'the blessing of candles and the procession', pp: '66–72'};
     if (key === 'Asc') return {id: 'ascensio', en: 'After Terce', what: 'the procession', pp: '46–51'};
+    if (key === 'CorpusChristi') return {id: 'corpus', en: 'After Terce', what: 'the procession', pp: '51–66'};   // Processionarium O.P. 1913
     var f = d ? diffDays(d, easter(d.getFullYear())) : null;
     if (f !== null && f >= 36 && f <= 38) return {id: 'rogationes', en: 'Rogation day, before Mass', what: 'the procession and the Litany', pp: '124–130'};
     return null;
@@ -1963,6 +1967,7 @@
         it.x.en ? el('p', {class: 'pend-en m-tr', lang: 'en', text: it.x.en}) : null]));
       else if (it.t === 'hwnote') main.appendChild(el('p', {class: 'hint rubric', text: 'This day of Holy Week is still being transcribed from the Missale O.P. (1939); its chants follow.'}));
       else if (it.t === 'ordo') { var os = drawOrdo(it.k, R, it); if (os) main.appendChild(os); }
+      else if (it.t === 'frpre') { var fp = drawSection({la: '', en: '', lines: [], k: 'pre', strip: 1}, R); if (fp) main.appendChild(fp); }
       else {
         if (!readHead) { readHead = true; }
         if (it.alt) {
@@ -2172,6 +2177,7 @@
     if (k === 'dismiss') { sec = {la: R.requiem ? 'Requiescant in pace' : R.dismiss === 'ite' ? 'Ite, missa est' : 'Benedicamus Domino', en: 'Dismissal'}; lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; }
     else if (k === 'endNoGospel') { sec = O.end; var el0 = secLines(O.end); lines = el0.slice(0, el0.findIndex(function (l) { return /^At the Gospel side/.test(l.r || ''); })); }
     else { sec = O[k]; if (!sec) return null; lines = secLines(sec); }
+    if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines);   // Ash Wednesday, 1960 (M65 p. 41)
     // the Communion of the faithful: none, the simple rite, or (at a Conventual Mass) the Communion of the friars
     if (k === 'communion' && window.ORDO) {
       var c0 = lines.findIndex(function (l) { return /^Communion of the faithful/.test(l.r || ''); });
@@ -3020,9 +3026,10 @@
   // "For friars" in the 1939 Holy Week (HW_TEXT): the lines of data/friars.js with hw (the Mass keys) go after the block whose
   // Latin matches at.re (the Caeremoniale O.P. 1869 on the Passion, Good Friday: tools/caer/text/p4c1a2.txt, p4c1a4.txt)
   function friarsHw(b, into) {
-    if (state.hwr !== '1939' || !window.FRIARS || !b.la) return;
+    var ash = !!(window.ASHES && ASHES[state.key]), cal = cal60() ? '60' : '39';   // also the rite of the ashes before Mass, both calendars
+    if ((state.hwr !== '1939' && !ash) || !window.FRIARS || !b.la) return;
     FRIARS.forEach(function (f) {
-      if (!f.hw || f.hw.indexOf(state.key) < 0 || !f.at || !new RegExp(f.at.re).test(b.la)) return;
+      if (!f.hw || f.hw.indexOf(state.key) < 0 || (f.cal && f.cal !== cal) || !f.at || !new RegExp(f.at.re).test(b.la)) return;
       into.appendChild(rubLine({r: f.r, cite: f.cite, fr: f.id}));
     });
   }

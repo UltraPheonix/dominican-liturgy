@@ -241,6 +241,10 @@
       }
       // (a chant with no Dominican melody is given as the Missal's text, it.c.vtext, with no gabc to load: C3, 2 Dec.)
       if (it.t === 'chant' && it.c.id) jobs.push(A.chantLatin(it.c.id).then(function (t) { TX['c:' + it.c.id] = t; }));
+      // the 1959 Holy Week: the texts its sections read (a Gospel, the psalms), as the Mass page reads them
+      if (it.t === 'hw') (it.s.lines || []).forEach(function (l) {
+        if (l.read && !TX['r:' + l.read]) jobs.push(Promise.all([A.readingText('la', l.read), A.readingText('en', l.read)]).then(function (v) { TX['r:' + l.read] = v; }, function () {}));
+      });
       // Holy Week: the choir's chants inside the rites (blocks C), given to the priest as text
       if (it.t === 'hwtext') (function walk(bl) { (bl || []).forEach(function (b) {
         if (b.t === 'F') walk(b.blocks);
@@ -318,13 +322,16 @@
       out.push({id: 'asp', la: vidi ? 'Vidi aquam' : 'Asperges me', en: (vidi ? 'The Vidi aquam (Paschaltide)' : 'The Asperges') + ': the sprinkling with holy water before the principal Mass on Sundays', src: 'Missale O.P. 1939, pp. 33, 40', on: true});
     }
     if (said('S0202')) out.push({id: 'proc-purificatio', proc: ['purificatio'], la: 'Benedictio candelarum et Processio', en: 'The blessing of candles and the procession, before Mass', src: 'Processionarium O.P. 1913, pp. 66-72', on: true});
+    // Corpus Christi: the procession after Terce and the general procession (Processionarium O.P. 1913, pp. 51-66; main
+    // session's task 3, 3 Dec 2026), both calendars (the key CorpusChristi in js/mrank.js and js/mrank60.js)
+    if (said('CorpusChristi')) out.push({id: 'proc-corpus', proc: ['corpus'], la: 'Processio', en: 'The procession after Terce (the three stations, O sacrum convivium) and the hymns of the general procession, before Mass', src: 'Processionarium O.P. 1913, pp. 51-66', on: true});
     if (said('Asc')) out.push({id: 'proc-ascensio', proc: ['ascensio'], la: 'Processio post Tertiam', en: 'The procession after Terce, before Mass', src: 'Processionarium O.P. 1913, pp. 46-51', on: true});
     if (f !== null && f >= 36 && f <= 38) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Processio et Litaniæ', en: 'The Rogation procession with the Litany of the Saints, before Mass', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
     else if (md === '04-25' && (said('Litaniis') || f > 7)) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Litaniæ majores', en: 'The Greater Litany of St Mark: the procession with the Litany of the Saints, before Mass (as on the Rogation days)', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
     if ((m.parts.pr || []).length && !HT && key !== 'S0202') {
       // Ash Wednesday: the whole rite (data/ashes.js, drawn as the items 'hwtext' n 'ash' of massSequence; Joseph, 3 Dec 2026)
       var c60 = !!(api.cal60 && api.cal60()), ash = window.ASHES && ASHES[key];
-      out.push(key === '5aw' ? {id: 'pr', hw: ash ? 'ash' : undefined, la: 'Benedictio cinerum', en: ash ? 'The blessing and imposition of the ashes before Mass: the penitential psalms, the absolution, the blessing, the antiphons Exaudi nos, Inter vestibulum, Immutemur, and the prayer Concede' : 'The blessing and imposition of ashes: the antiphons Exaudi nos, Inter vestibulum, Immutemur', src: ash ? (c60 ? 'Missale O.P. 1965, pp. 39-41' : 'Missale O.P. 1939, pp. 54-56') : 'Missale O.P. 1939, p. 70', on: true}
+      out.push(key === '5aw' ? {id: 'pr', hw: ash ? 'ash' : undefined, la: 'Benedictio cinerum', en: ash ? 'The blessing and imposition of the ashes before Mass: the seven penitential psalms in full (Processionarium O.P. 1913, pp. 6-13), the absolution (sung), the blessing, the antiphons Exaudi nos, Inter vestibulum, Immutemur, and the prayer Concede' : 'The blessing and imposition of ashes: the antiphons Exaudi nos, Inter vestibulum, Immutemur', src: ash ? (c60 ? 'Missale O.P. 1965, pp. 39-41; no Confession at the Mass that follows, p. 41' : 'Missale O.P. 1939, pp. 54-56') : 'Missale O.P. 1939, p. 70', on: true}
         : {id: 'pr', la: 'Ante Missam', en: 'Before Mass: ' + (m.note || 'the chants the Missal gives'), src: '', on: true});
     }
     if (HT) HT.forEach(function (sec, n) {
@@ -362,6 +369,9 @@
               else if (c.matches('.pc-txt')) { var t = two(c); pc.la = t[0]; pc.en = t[1]; }
             });
             items.push(pc);
+          } else if (id === 'corpus' && n.matches('.pr-pair') && !n.matches('.pr-rub')) {
+            // words printed without notes on this site (a versicle and prayer; a chant not yet typeset): a piece with no chant
+            var tw = two(n); items.push({t: 'piece', g: [], la: tw[0], en: tw[1]});
           } else if (n.matches('.pc-lit')) {
             items.push({t: 'lit', rows: Array.prototype.map.call(n.querySelectorAll('.pc-row'), two)});
           }
@@ -500,6 +510,7 @@
     extrasBefore();
     seq.forEach(function (it) {
       if (it.t === 'hwtext') { hwChoir(it.s); return; }
+      if (it.t === 'hw') { hw59(it.s, 'choir'); return; }
       if (it.t === 'chant') {
         var p = it.p, id = it.c.id;
         if (!id) { if (it.c.vtext) { heading(PART_LA[p] || p, ''); para(it.c.vtext, {cls: 'pr'}); if (it.c.vnote) rubric(it.c.vnote, {left: true}); } return; }
@@ -567,6 +578,7 @@
     var O = window.ORDO, sec, lines;
     if (k === 'dismiss') { lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; sec = {la: 'Dimissio', en: 'Dismissal'}; }
     else { sec = O[k]; if (!sec) return null; lines = sec.lines; }
+    if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines);   // Ash Wednesday, 1960: Missale O.P. 1965, p. 41
     var md = MODE();
     var on = {full: true, req: !!R.requiem};
     var holds = function (c) { return !c || c.split(',').every(function (x) { var neg = x.charAt(0) === '!', v = !!on[neg ? x.slice(1) : x]; return neg ? !v : v; }); };
@@ -713,6 +725,7 @@
         return;
       }
       if (it.t === 'hwtext') { hwSection(it.s); return; }
+      if (it.t === 'hw') { hw59(it.s, 'priest'); return; }
       if (it.t === 'read') { reading(it.r, false, it.pro); return; }
       if (it.t === 'pref') { preface(); return; }
     });
@@ -727,6 +740,33 @@
   // Dominican tones, each citing its page) stand in place of the text they set; the choir's chants (C) are given as text
   function hwPlain(t) { return String(t || '').replace(/\{([^}]*)\}/g, '$1').replace(/\*([^*]*)\*/g, '$1').replace(/\^(\S)/g, '$1').trim(); }
   function hwKey(t) { return hwPlain(t).normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase().replace(/j/g, 'i').slice(0, 14); }
+  // the Holy Week of 1959 (data/holyweek.js, js/app.js massSequence items {t: 'hw'}: sections of lines as the Mass page draws
+  // them, drawSection): offered in the builder when Holy Week's rite is 1959 (the Holy Week page's choice; main session's
+  // task 4, 3 Dec 2026). The choir: the chants (g), the rubrics and the psalms; the priest: everything, the chants in their
+  // notes; the people: every text in Latin and English, the chants by their names
+  function hw59(sec, book) {
+    if (!sec || !(sec.lines || []).length) return;
+    var h = heading(sec.la || '', sec.en || null);
+    if (book === 'choir' && h) h.toc = tocEntry([sec.la || ''], h);
+    sec.lines.forEach(function (l) {
+      if (l.r) { rubric(l.r, book === 'cong' ? null : {left: true}); return; }
+      if (l.g) {
+        if (book === 'cong') { if (l.n) rubric('Sung: ' + l.n + '.'); return; }
+        if (l.n) U(el('p', {class: 'b-hl', text: l.n}), {keep: true});
+        chant(l.g, book === 'priest' ? {noDrop: true, glyph: 1 / 19, size: 14} : {noDrop: true});
+        return;
+      }
+      if (l.read) {
+        var v = TX['r:' + l.read] || ['', ''], lab = (l.type || 'Evangelium') + ' · ' + l.read;
+        U(el('p', {class: 'b-hl', text: lab}), {keep: true});
+        if (book === 'cong') { if (v[0]) pair(v[0], v[1]); } else if (v[0]) para(v[0], {cls: 'pr'});
+        return;
+      }
+      if (!l.la || book === 'choir') return;
+      if (book === 'cong') pair(l.la, l.en, {mk: lineMark(l), mkEn: lineMark(l, true)});
+      else para(l.la, {mark: lineMark(l), cls: 'pr'});
+    });
+  }
   function hwSection(sec) {
     var sung = S.ordo !== 'low', SM = {noDrop: true, glyph: 1 / 19, size: 14};
     if (!sec.cont && sec.la) heading(hwPlain(sec.la), null);
@@ -870,8 +910,10 @@
     extrasBefore();
     seq.forEach(function (it, n) {
       if (it.t === 'hwtext') { hwCong(it.s); return; }
+      if (it.t === 'hw') { hw59(it.s, 'cong'); return; }
       if (it.t === 'ordo') {
         var k = it.k;
+        if (k === 'foot' && it.ash60 && window.ASHES && ASHES.foot60r) { heading('At the Altar', null); posture('All kneel'); rubric(ASHES.foot60r.r); return; }   // Ash Wednesday, 1960 (M65 p. 41)
         if (k === 'foot') { heading('Prayers at the Foot of the Altar', null); art('init_last_supper', {size: 'small'}); posture('All kneel'); rubric('While the choir sings the Introit, the priest and ministers say the preparatory prayers at the foot of the altar. In the Dominican rite there is no Psalm 42; the confession is short.'); pairLines('foot'); return; }
         if (k === 'collect') { heading('Collect · Oratio', null); posture('All stand'); pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.'); return; }
         if (k === 'collectEnd' || k === 'offertoryEnd' || k === 'postEnd' || k === 'chalice' || k === 'gospel' || k === 'offerDial') {

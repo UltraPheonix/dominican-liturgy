@@ -296,10 +296,31 @@ l low).
 - **F56** S0202 · "Post Offertorium Prior candelam suam reddit Sacristæ, postmodum Diaconus et Ministri alii. Deinde cæteri
   Fratres, incipientes a majoribus suas candelas offerant … manum Prioris osculantur. Finita oblatione, Prior ad Altare se
   vertens, thurificet illud" · Caer. n. 1624 and its note (one by one; the Prior in the middle of the altar), p. 477 · both · smc
-- Not drawn: the blessing and imposition of ashes (nn. 1376-1386) and the blessing of candles and procession (nn. 1620-1622)
-  come before Mass: the Mass page shows only their chants (part pr) and has no ordo section before them (see the question in
-  tools/handoff/state/caer.md); the Candlemas procession is on processions.html. Compline, Matins and the Hours (nn. 1375,
-  1392-1393, 1395-1398) are not at the Mass.
+- Before Mass (Joseph, 3 Dec 09:59: "give them a place before the Mass (an anchor in the rite)"); js/app.js friarsHw lets the
+  Ash Wednesday rite of data/ashes.js through in both calendars (lines hw ['5aw'], at.re on the Latin of its blocks, each
+  checked to match exactly one block per form; cal where the forms differ); Candlemas: k 'pre', a strip before the rite
+  (massSequence item 'frpre').
+- **FA1** 5aw, 1939 · "Tunc incipiente Priore Antiphonam Ne reminiscaris sine cantu, prosternant se Fratres, qui in Choro sunt,
+  super formas ... alternatim dicendo Versus" (n. 1377); "Existentes vero extra Chorum ad hos Psalmos recitandos non tenentur" (n. 1378)
+  · Caer. nn. 1377-1378, p. 404 · 1939. **FA1** 1960 · M65 p. 39, n. 1: "genuflectunt omnes ... fratres genuflexi, capite
+  detecto, ipsum et reliquos pænitentiales psalmos prosequuntur" (the forms differ: prostrate on the forms / kneeling) + n. 1378.
+- **FA2** 5aw · "surgant omnes, et Prior descendat infra gradus, et qui in Choro sunt, stent versis vultibus ad Altare. usque ad finem
+  Benedictionis Cinerum"
+  · Caer. n. 1379, p. 405 · both
+- **FA3** 5aw · "cantetur a toto Choro, incipiente Cantore Hebdomadæ. Antiphona Exaudi nos ... Cantore inchoante singulos Versus
+  et post eos prædictam Antiphonam" · Caer. n. 1381, p. 405 · both
+- **FA4** 5aw · "Venientibus Fratribus eo ordine quo itur ad communionem » (absque inclinationibus profundis), « incipiendo a
+  majoribus, et genua flectentibus" · Caer. n. 1383, p. 406 · both
+- **FC1** S0202 · "Hac die, finita Tertia, Prior cum Cappa serica ... ad Altare veniant" (n. 1620) and "et qui in Choro sunt, stent versis
+  vultibus ad Altare. usque ad finem Benedictionis Cinerum. (Et hoc idem observetur in Benedictione Ramorum et Candelarum.)" (n. 1379)
+  · Caer. nn. 1620, 1379, pp. 476, 405 · both (M65 p. 382 is silent on the choir)
+- **FC2** S0202 · Lumen ad revelationem and Nunc dimittis, the cantor beginning each verse; the candles given out · Caer.
+  n. 1621 (1621b), p. 476 · both
+- **FC3** S0202 · the procession "ordine et ritu infra n.° 1722 notatis": the stations, "alii Fratres stent semper versis
+  vultibus ad invicem" (n. 1726), the return, Post partum and Erudi · Caer. nn. 1622, 1725-1729, pp. 476, 510-511 · both
+- Found, not implemented (not this helper's files): M65 p. 382 "In Missa quæ sequitur benedictionem et processionem
+  candelarum, omittitur confessio cum absolutione, una cum sequenti versiculo et oratione Aufer a nobis" (1960 form of
+  Candlemas, like data/ashes.js foot60 for Ash Wednesday).
 
 ### Processions (Caer. Pars IV c. 2 a. 1, tools/caer/text/p4c2a1.txt; x 'sun3' = a Sunday dated 15-21, js/app.js friarsX)
 - **F58** end of Mass, third Sunday of the month · "Cum in Ecclesiis nostris in tertia Dominica mensis soleat sacratissima
