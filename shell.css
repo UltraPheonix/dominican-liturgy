@@ -521,3 +521,24 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 .hw-en-bar { display: flex; justify-content: flex-end; margin: 6px 0 4px; }
 .hw-en-bar .en-seg button { min-height: 28px; padding: 3px 10px; font-size: 12px; }
 .hw-en-rub { margin: .5em 0; font-style: italic; }
+
+/* ===== night mode, polished (3 Dec 2026, Joseph: "work on the dark mode visuals")
+   1. the chant: the score is drawn black and turned light by the filter; the words took the light ink first and were
+      turned dark again (dim lyrics, dim drop cap): give them black before the filter, so they come out light
+   2. a selected button no longer flashes a cream block: a soft red tint with the ink, as the menu's current page
+   3. warmer charcoal (style.css), and the notes a warm off-white instead of blue-white */
+@media screen {
+  html[data-theme="dark"] .chant svg { filter: invert(.88) sepia(.12) hue-rotate(180deg) saturate(1.1); }
+  html[data-theme="dark"] .chant svg text.lyric, html[data-theme="dark"] .chant svg text.dropCap,
+  html[data-theme="dark"] .chant svg text:not([fill]) { fill: #0d0d0d; }
+  html[data-theme="dark"] .bld-tab[aria-selected="true"], html[data-theme="dark"] .bld-seg button[aria-checked="true"],
+  html[data-theme="dark"] body.shell .sheet .seg button[aria-checked="true"], html[data-theme="dark"] .hours .sbtn.on,
+  html[data-theme="dark"] .hw-rite button.on, html[data-theme="dark"] body.shell .sheet .hw-rite button.on,
+  html[data-theme="dark"] .lib-nav a[aria-current="page"], html[data-theme="dark"] .report-row .report-go,
+  html[data-theme="dark"] .td-dcard.on {
+    background: rgba(224, 112, 122, .16) !important; color: var(--ink) !important; border-color: rgba(224, 112, 122, .55) !important; }
+  html[data-theme="dark"] .bld-pbtn { background: transparent; color: var(--rubric); border-color: rgba(224, 112, 122, .6); }
+  html[data-theme="dark"] .bld-pbtn:hover { background: rgba(224, 112, 122, .12); }
+  html[data-theme="dark"] .seg button.on { background: rgba(224, 112, 122, .18); color: var(--ink); }
+  html[data-theme="dark"] .en-beta { color: var(--muted); }
+}

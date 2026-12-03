@@ -75,7 +75,7 @@ t('R', 'Finitis Litaniis, Sacerdos cum ministris ad altare accedens, incipiat Mi
 T.append('X: start, ky, gl')
 t('T', 'Orémus.', 'Let us pray.'); t('L', 'Oratio', 'Collect')
 t('T', '^DEUS, qui hanc sacratíssimam noctem glória Domínicæ resurrectiónis illústras : consérva in nova famíliæ tuæ progénie adoptiónis spíritum, quem dedísti; ut córpore et mente renováti, puram tibi exhíbeant servitútem : Per eúmdem.', 'O God, who make this most sacred night illustrious by the glory of the Lord’s resurrection, preserve in the new offspring of Your family the spirit of adoption which You have given, that, renewed in body and mind, they may render You a pure service: through the same Lord.')
-t('T', '{L}éctio Epístolæ beáti Pauli Apóstoli ad Colossénses. {c. 3}', 'The Lesson from the Epistle of blessed Paul the Apostle to the Colossians. {Ch. 3}')
+t('T', '{L}éctio Epístolæ beáti Pauli Apóstoli ad Colossénses. {c. 3}', 'A Lesson from the Epistle of blessed Paul the Apostle to the Colossians. {Ch. 3}')
 t('T', '^' + Q['epi'].replace('Fratres', 'FRATRES', 1), 'Brethren: If you be risen with Christ, seek the things that are above, where Christ is sitting at the right hand of God. Mind the things that are above, not the things that are upon the earth. For you are dead, and your life is hid with Christ in God. When Christ shall appear, who is your life, then you also shall appear with Him in glory.')
 t('T', Q['all'], 'Alleluia, alleluia. {℣. Ps. 106} Give praise to the Lord, for He is good: for His mercy endures for ever.'); c('al', 0)
 t('R', 'Non repetatur *Allelúia.*', 'The *Allelúia* is not repeated.')

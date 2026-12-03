@@ -134,7 +134,7 @@
     "type": "Lesson",
     "ref": "Ecclesiasticus 45: 1-6",
     "title": "Léctio libri Sapiéntiæ.",
-    "title_en": "Lesson from the Book of Wisdom.",
+    "title_en": "A Lesson from the Book of Wisdom.",
     "la": "Diléctus Deo, et homínibus: cujus memória in benedictióne est. Símilem illum fecit in glória sanctórum, et magnificávit eum in timóre inimicórum, et in verbis suis monstra placávit. Glorificávit illum in conspéctu regum, et jussit illi coram pópulo suo, et osténdit illi glóriam suam. In fide et lenitáte ipsíus sanctum fecit illum, et elégit eum ex omni carne. Audívit enim eum, et vocem ipsíus, et indúxit illum in nubem. Et dedit illi coram præcépta, et legem vitæ et disciplínæ.",
     "en": "Beloved of God, and men: whose memory is in benediction. He made him like the saints in glory, and magnified him in the fear of his enemies, and with his words he made prodigies to cease. He glorified him in the sight of kings, and gave him commandments in the sight of his people, and shewed him his glory. He sanctified him in his faith, and meekness, and chose him out of all flesh. For he heard him, and his voice, and brought him into a cloud. And he gave him commandments before his face, and a law of life and instruction."
    },
@@ -142,7 +142,7 @@
     "type": "Gospel",
     "ref": "Matthæus 19: 27-29",
     "title": "Sequéntia sancti Evangélii secúndum Matthǽum.",
-    "title_en": "Continuation of the holy Gospel according to Matthew.",
+    "title_en": "The continuation of the holy Gospel according to Matthew.",
     "la": "In illo témpore: Dixit Petrus ad Jesum: Ecce nos relíquimus ómnia, et secúti sumus te: Quid ergo erit nobis? Jesus autem dixit illis: Amen dico vobis, quod vos, qui secúti estis me, in regeneratióne cum séderit Fílius hóminis in sede majestátis suæ, sedébitis et vos super sedes duódecim, judicántes duódecim tribus Israël. Et omnis, qui relíquerit domum, vel fratres, aut soróres, aut patrem, aut matrem, aut uxórem, aut fílios, aut agros propter nomen meum, céntuplum accípiet, et vitam ætérnam possidébit.",
     "en": "At that time: Peter said to Jesus: Behold we have left all things, and have followed thee: what therefore shall we have? And Jesus said to them: Amen, I say to you, that you, who have followed me, in the regeneration, when the Son of man shall sit on the seat of his majesty, you also shall sit on twelve seats judging the twelve tribes of Israel. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting."
    }
@@ -305,7 +305,7 @@
     "type": "Epistle",
     "ref": "Ad Corinthios 2 13: 11, 13",
     "title": "Léctio Epístolæ beáti Pauli Apóstoli ad Corínthios.",
-    "title_en": "Lesson from the Epistle of blessed Paul the Apostle to the Corinthians.",
+    "title_en": "A Lesson from the Epistle of blessed Paul the Apostle to the Corinthians.",
     "la": "Fratres: Gaudéte, perfécti estóte, exhortámini, idem sápite, pacem habéte, et Deus pacis, et dilectiónis erit vobíscum. Grátia Dómini nostri Jesu Christi, et cáritas Dei, et communicátio Sancti Spíritus sit cum ómnibus vobis. Amen.",
     "en": "Brethren: Rejoice, be perfect, take exhortation, be of one mind, have peace; and the God of peace and of love shall be with you. The grace of our Lord Jesus Christ, and the charity of God, and the communication of the Holy Ghost be with you all. Amen."
    },
@@ -313,7 +313,7 @@
     "type": "Gospel",
     "ref": "Joannes 15: 26-27; 16: 1-4",
     "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
-    "title_en": "Continuation of the holy Gospel according to John.",
+    "title_en": "The continuation of the holy Gospel according to John.",
     "la": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me: Et vos testimónium perhibébitis, quia ab inítio mecum estis. Hæc locútus sum vobis, ut non scandalizémini. Absque synagógis fácient vos: sed venit hora, ut omnis, qui intérficit vos, arbitrétur obséquium se præstáre Deo. Et hæc fácient vobis, quia non novérunt Patrem, neque me. Sed hæc locútus sum vobis: ut cum vénerit hora eórum reminiscámini, quia ego dixi vobis.",
     "en": "At that time: Jesus said to his disciples: When the Paraclete cometh, whom I will send you from the Father, the Spirit of truth, who proceedeth from the Father, he shall give testimony of me. And you shall give testimony, because you are with me from the beginning. These things have I spoken to you, that you may not be scandalized. They will put you out of the synagogues: yea, the hour cometh, that whosoever killeth you, will think that he doth a service to God. And these things will they do to you; because they have not known the Father, nor me. But these things I have told you, that when the hour shall come, you may remember that I told you of them."
    }
@@ -454,7 +454,7 @@
     "type": "Lesson",
     "ref": "Actus Apostolorum 4: 8-12",
     "title": "Léctio Actuum Apostolórum.",
-    "title_en": "Lesson from the Acts of the Apostles.",
+    "title_en": "A Lesson from the Acts of the Apostles.",
     "la": "In diébus illis: Petrus replétus Spíritu Sancto dixit: Príncipes pópuli, et senióres audíte: Si nos hódie dijudicámur in benefácto hóminis infírmi, in quo iste salvus factus est, notum sit ómnibus vobis, et omni plebi Israel: quia in nómine Dómini nostri Jesu Christi Nazaréni, quem vos crucifixístis, quem Deus suscitávit a mórtuis, in hoc iste astat coram vobis sanus. Hic est lapis, qui reprobátus est a vobis ædificántibus, qui factus est in caput ánguli: et non est in álio áliquo salus. Nec enim áliud nomen est sub cælo datum homínibus, in quo opórteat nos salvos fíeri.",
     "en": "In those days: Peter, filled with the Holy Ghost, said to them: Ye princes of the people, and ancients, hear: If we this day are examined concerning the good deed done to the infirm man, by what means he hath been made whole: Be it known to you all, and to all the people of Israel, that by the name of our Lord Jesus Christ of Nazareth, whom you crucified, whom God hath raised from the dead, even by him this man standeth here before you whole. This is the stone which was rejected by you the builders, which is become the head of the corner. Neither is there salvation in any other. For there is no other name under heaven given to men, whereby we must be saved."
    },
@@ -462,7 +462,7 @@
     "type": "Gospel",
     "ref": "Lucas 2: 21",
     "title": "Sequéntia sancti Evangélii secúndum Lucam.",
-    "title_en": "Continuation of the holy Gospel according to Luke.",
+    "title_en": "The continuation of the holy Gospel according to Luke.",
     "la": "In illo témpore: Postquam consummáti sunt dies octo ut circumciderétur puer: vocátum est nomen ejus Jesus, quod vocátum est ab Angelo, priúsquam in útero conciperétur.",
     "en": "At that time: And after eight days were accomplished, that the child should be circumcised, his name was called JESUS, which was called by the angel, before he was conceived in the womb."
    }
@@ -624,7 +624,7 @@
     "type": "Lesson",
     "ref": "Apocalypsis 5: 11-14",
     "title": "Léctio libri Apocalýpsis beáti Joánnis Apóstoli.",
-    "title_en": "Lesson from the Book of the Apocalypse of blessed John the Apostle.",
+    "title_en": "A Lesson from the Book of the Apocalypse of blessed John the Apostle.",
     "la": "In diébus illis: Audívi vocem Angelórum multórum in circúitu throni, et animálium, et seniórum: Et erat númerus eórum míllia míllium, dicéntium voce magna: Dignus est Agnus, qui occísus est, accípere virtútem, et divinitátem, et sapiéntiam, et fortitúdinem, et honórem, et glóriam, et benedictiónem. Et omnem creatúram, quæ in cælo est, et super terram, et sub terra, et quæ sunt in mari, et quæ in eo: omnes audívi dicéntes: Sedénti in throno, et Agno: benedíctio, et honor, et glória, et potéstas in sǽcula sæculórum. Et quátuor animália dicébant, Amen. Et vigínti quátuor senióres cecidérunt in fácies suas: et adoravérunt vivéntem in sǽcula sæculórum.",
     "en": "In those days: I heard the voice of many angels round about the throne, and the living creatures, and the ancients; and the number of them was thousands of thousands, Saying with a loud voice: The Lamb that was slain is worthy to receive power, and divinity, and wisdom, and strength, and honour, and glory, and benediction. And every creature, which is in heaven, and on the earth, and under the earth, and such as are in the sea, and all that are in them: I heard all saying: To him that sitteth on the throne, and to the Lamb, benediction, and honour, and glory, and power, for ever and ever. And the four living creatures said: Amen. And the four and twenty ancients fell down on their faces, and adored him that liveth for ever and ever."
    },
@@ -632,7 +632,7 @@
     "type": "Gospel",
     "ref": "Joannes 1: 47-51",
     "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
-    "title_en": "Continuation of the holy Gospel according to John.",
+    "title_en": "The continuation of the holy Gospel according to John.",
     "la": "In illo témpore: Vidit Jesus Nathánaël veniéntem ad se, et dicit de eo: Ecce vere Israëlíta, in quo dolus non est. Dicit ei Nathánaël: Unde me nosti? Respóndit Jesus, et dixit ei: Priúsquam te Philíppus vocáret, cum esses sub ficu, vidi te. Respóndit ei Nathánaël, et ait: Rabbi, tu es Fílius Dei, tu es Rex Israel. Respóndit Jesus, et dixit ei: Quia dixi tibi, Vidi te sub ficu, credis: majus his vidébis. Et dicit ei: Amen, amen dico vobis, vidébitis cælum apértum, et Ángelos Dei ascendéntes, et descendéntes supra Fílium hóminis.",
     "en": "At that time: Jesus saw Nathanael coming to him: and he saith of him: Behold an Israelite indeed, in whom there is no guile. Nathanael saith to him: Whence knowest thou me? Jesus answered, and said to him: Before that Philip called thee, when thou wast under the fig tree, I saw thee. Nathanael answered him, and said: Rabbi, thou art the Son of God, thou art the King of Israel. Jesus answered, and said to him: Because I said unto thee, I saw thee under the fig tree, thou believest: greater things than these shalt thou see. And he saith to him: Amen, amen I say to you, you shall see the heaven opened, and the angels of God ascending and descending upon the Son of man."
    }
@@ -806,7 +806,7 @@
     "type": "Lesson",
     "ref": "Actus Apostolorum 5: 12-16",
     "title": "Léctio Actuum Apostolórum.",
-    "title_en": "Lesson from the Acts of the Apostles.",
+    "title_en": "A Lesson from the Acts of the Apostles.",
     "la": "In diébus illis: Per manus autem Apostolórum fiébant signa et prodígia multa in plebe. Et erant unanímiter omnes in pórticu Salomónis. Ceterórum autem nemo audébat se conjúngere illis: sed magnificábat eos pópulus. Magis autem augebátur credéntium in Dómino multitúdo virórum ac mulíerum, ita ut in platéas ejícerent infírmos, et pónerent in léctulis ac grabátis, ut veniénte Petro, saltem umbra illíus obumbráret quemquam illórum, et liberaréntur ab infirmitátibus suis. Concurrébat autem et multitúdo vicinárum civitátum Jerúsalem, afferéntes ægros, et vexátos a spirítibus immúndis: qui curabántur omnes.",
     "en": "In those days: And by the hands of the apostles were many signs and wonders wrought among the people. And they were all with one accord in Solomon’s porch. But of the rest no man durst join himself unto them; but the people magnified them. And the multitude of men and women who believed in the Lord, was more increased: Insomuch that they brought forth the sick into the streets, and laid them on beds and couches, that when Peter came, his shadow at the least, might overshadow any of them, and they might be delivered from their infirmities. And there came also together to Jerusalem a multitude out of the neighbouring cities, bringing sick persons, and such as were troubled with unclean spirits; who were all healed."
    },
@@ -814,7 +814,7 @@
     "type": "Gospel",
     "ref": "Matthæus 19: 27-29",
     "title": "Sequéntia sancti Evangélii secúndum Matthǽum.",
-    "title_en": "Continuation of the holy Gospel according to Matthew.",
+    "title_en": "The continuation of the holy Gospel according to Matthew.",
     "la": "In illo témpore: Dixit Petrus ad Jesum: Ecce nos relíquimus ómnia, et secúti sumus te: Quid ergo erit nobis? Jesus autem dixit illis: Amen dico vobis, quod vos, qui secúti estis me, in regeneratióne cum séderit Fílius hóminis in sede majestátis suæ, sedébitis et vos super sedes duódecim, judicántes duódecim tribus Israel. Et omnis, qui relíquerit domum, vel fratres, aut soróres, aut patrem, aut matrem, aut uxórem, aut fílios, aut agros propter nomen meum, céntuplum accípiet, et vitam ætérnam possidébit.",
     "en": "At that time: Peter said to Jesus: Behold we have left all things, and have followed thee: what therefore shall we have? And Jesus said to them: Amen, I say to you, that you, who have followed me, in the regeneration, when the Son of man shall sit on the seat of his majesty, you also shall sit on twelve seats judging the twelve tribes of Israel. And every one that hath left house, or brethren, or sisters, or father, or mother, or wife, or children, or lands for my name’s sake, shall receive an hundredfold, and shall possess life everlasting."
    }
@@ -974,7 +974,7 @@
     "type": "Lesson",
     "ref": "Isaias 53: 1-7",
     "title": "Léctio Isaíæ Prophétæ.",
-    "title_en": "Lesson from the Prophet Isaias.",
+    "title_en": "A Lesson from the Prophet Isaias.",
     "la": "In diébus illis: Dixit Isaías: Dómine, quis crédidit audítui nostro? et bráchium Dómini cui revelátum est? Et ascéndet sicut virgúltum coram eo, et sicut radix de terra sitiénti: Non est spécies ei, neque decor: Et vídimus eum, et non erat aspéctus, et desiderávimus eum: despéctum, et novíssimum virórum, virum dolórum, et sciéntem infirmitátem: Et quasi abscónditus vultus ejus et despéctus, unde nec reputávimus eum. Vere languóres nostros ipse tulit, et dolóres nostros ipse portávit: Et nos putávimus eum quasi leprósum, et percússum a Deo et humiliátum. Ipse autem vulnerátus est propter iniquitátes nostras, attrítus est propter scélera nostra: Disciplína pacis nostræ super eum, et livóre ejus sanáti sumus. Omnes nos quasi oves errávimus, unusquísque in viam suam declinávit: et pósuit Dóminus in eo iniquitátem ómnium nostrum. Oblátus est quia ipse vóluit, et non apéruit os suum: Sicut ovis ad occisiónem ducétur, et quasi agnus coram tondénte se obmutéscet, et non apériet os suum.",
     "en": "In those days: Isaias said: Lord, who hath believed our report? and to whom is the arm of the Lord revealed? And he shall grow up as a tender plant before him, and as a root out of a thirsty ground: there is no beauty in him, nor comeliness: and we have seen him, and there was no sightliness, that we should be desirous of him: Despised, and the most abject of men, a man of sorrows, and acquainted with infirmity: and his look was as it were hidden and despised, whereupon we esteemed him not. Surely he hath borne our infirmities and carried our sorrows: and we have thought him as it were a leper, and as one struck by God and afflicted. But he was wounded for our iniquities, he was bruised for our sins: the chastisement of our peace was upon him, and by his bruises we are healed. All we like sheep have gone astray, every one hath turned aside into his own way: and the Lord hath laid on him the iniquity of us all. He was offered because it was his own will, and he opened not his mouth: he shall be led as a sheep to the slaughter, and shall be dumb as a lamb before his shearer, and he shall not open his mouth."
    },
@@ -982,7 +982,7 @@
     "type": "Gospel",
     "ref": "Joannes 19: 1-18",
     "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
-    "title_en": "Continuation of the holy Gospel according to John.",
+    "title_en": "The continuation of the holy Gospel according to John.",
     "la": "In illo témpore: Apprehéndit Pilátus Jesum, et flagellávit. Et mílites plecténtes corónam de spinis, imposuérunt cápiti ejus: et veste purpúrea circumdedérunt eum. Et veniébant ad eum, et dicébant: Ave Rex Iudæórum: Et dabant ei álapas. Exívit ergo íterum Pilátus foras, et dicit eis: Ecce addúco vobis eum foras, ut cognoscátis quia nullam invénio in eo causam. (Exívit ergo Jesus portans corónam spíneam, et purpúreum vestiméntum): Et dicit eis: Ecce homo. Cum ergo vidíssent eum Pontífices, et minístri, clamábant, dicéntes: Crucifíge, crucifíge eum. Dicit eis Pilátus: Accípite eum vos, et crucifígite: Ego enim non invénio in eo causam. Respondérunt ei Iudǽi: Nos legem habémus, et secúndum legem debet mori, quia Fílium Dei se fecit. Cum ergo audísset Pilátus hunc sermónem, magis tímuit. Et ingréssus est prætórium íterum: et dixit ad Jesum: Unde es tu? Jesus autem respónsum non dedit ei. Dicit ergo ei Pilátus: Mihi non loquéris? Nescis quia potestátem hábeo crucifígere te, et potestátem hábeo dimíttere te? Respóndit Jesus: Non habéres potestátem advérsum me ullam, nisi tibi datum esset désuper. Proptérea qui me trádidit tibi, majus peccátum habet. Et exínde quærébat Pilátus dimíttere eum. Iudǽi autem clamábant dicéntes: Si hunc dimíttis, non es amícus Cǽsaris. Omnis enim, qui se regem facit, contradícit Cǽsari. Pilátus autem cum audísset hos sermónes, addúxit foras Jesum: et sedit pro tribunáli, in loco, qui dícitur Lithóstrotos, Hebráice autem Gábbatha. Erat autem parascéve Paschæ, hora quasi sexta, et dicit Iudǽis: Ecce rex vester. Illi autem clamábant: Tolle, tolle, crucifíge eum. Dicit eis Pilátus: Regem vestrum crucifígam? Respondérunt pontífices: Non habémus regem, nisi Cǽsarem. Tunc ergo trádidit eis illum, ut crucifigerétur. Suscepérunt autem Jesum, et eduxérunt. Et bájulans sibi crucem exívit in eum, qui dícitur Calváriæ, locum, Hebráice autem Gólgotha: ubi crucifixérunt eum, et cum eo álios duos, hinc et hinc, médium autem Jesum.",
     "en": "At that time: Pilate took Jesus, and scourged him. And the soldiers platting a crown of thorns, put it upon his head; and they put on him a purple garment. And they came to him, and said: Hail, king of the Jews; and they gave him blows. Pilate therefore went forth again, and saith to them: Behold, I bring him forth unto you, that you may know that I find no cause in him. (Jesus therefore came forth, bearing the crown of thorns and the purple garment.) And he saith to them: Behold the Man. When the chief priests, therefore, and the servants, had seen him, they cried out, saying: Crucify him, crucify him. Pilate saith to them: Take him you, and crucify him: for I find no cause in him. The Jews answered him: We have a law; and according to the law he ought to die, because he made himself the Son of God. When Pilate therefore had heard this saying, he feared the more. And he entered into the hall again, and he said to Jesus: Whence art thou? But Jesus gave him no answer. Pilate therefore saith to him: Speakest thou not to me? knowest thou not that I have power to crucify thee, and I have power to release thee? Jesus answered: Thou shouldst not have any power against me, unless it were given thee from above. Therefore, he that hath delivered me to thee, hath the greater sin. And from henceforth Pilate sought to release him. But the Jews cried out, saying: If thou release this man, thou art not Caesar’s friend. For whosoever maketh himself a king, speaketh against Caesar. Now when Pilate had heard these words, he brought Jesus forth, and sat down in the judgment seat, in the place that is called Lithostrotos, and in Hebrew Gabbatha. And it was the parasceve of the pasch, about the sixth hour, and he saith to the Jews: Behold your king. But they cried out: Away with him; away with him; crucify him. Pilate saith to them: Shall I crucify your king? The chief priests answered: We have no king but Caesar. Then therefore he delivered him to them to be crucified. And they took Jesus, and led him forth. And bearing his own cross, he went forth to that place which is called Calvary, but in Hebrew Golgotha. Where they crucified him, and with him two others, one on each side, and Jesus in the midst."
    }
@@ -1153,7 +1153,7 @@
     "type": "Epistle",
     "ref": "Ad Ephesios 3: 8-9, 14-19",
     "title": "Léctio Epístolæ beáti Pauli Apóstoli ad Ephésios.",
-    "title_en": "Lesson from the Epistle of blessed Paul the Apostle to the Ephesians.",
+    "title_en": "A Lesson from the Epistle of blessed Paul the Apostle to the Ephesians.",
     "la": "Fratres: Mihi ómnium sanctórum mínimo data est grátia hæc, in Géntibus evangelizáre investigábiles divítias Christi, et illumináre omnes, quæ sit dispensátio sacraménti abscónditi a sǽculis in Deo, qui ómnia creávit. Hujus rei grátia flecto génua mea ad Patrem Dómini nostri Jesu Christi, ex quo omnis patérnitas in cælis et in terra nominátur, ut det vobis secúndum divítias glóriæ suæ virtúte corroborári per Spíritum ejus in interiórem hóminem, Christum habitáre per fidem in córdibus vestris: In caritáte radicáti, et fundáti, ut possítis comprehéndere cum ómnibus sanctis, quæ sit latitúdo, et longitúdo, et sublímitas, et profúndum: Scire étiam supereminéntem sciéntiæ caritátem Christi, ut impleámini in omnem plenitúdinem Dei.",
     "en": "Brethren: To me, the least of all the saints, is given this grace, to preach among the Gentiles, the unsearchable riches of Christ, And to enlighten all men, that they may see what is the dispensation of the mystery which hath been hidden from eternity in God, who created all things: For this cause I bow my knees to the Father of our Lord Jesus Christ, Of whom all paternity in heaven and earth is named, That he would grant you, according to the riches of his glory, to be strengthened by his Spirit with might unto the inward man, That Christ may dwell by faith in your hearts; that being rooted and founded in charity, You may be able to comprehend, with all the saints, what is the breadth, and length, and height, and depth: To know also the charity of Christ, which surpasseth all knowledge, that you may be filled unto all the fulness of God."
    },
@@ -1161,7 +1161,7 @@
     "type": "Gospel",
     "ref": "Joannes 15: 9-16",
     "title": "Sequéntia sancti Evangélii secúndum Joánnem.",
-    "title_en": "Continuation of the holy Gospel according to John.",
+    "title_en": "The continuation of the holy Gospel according to John.",
     "la": "In illo témpore: Dixit Jesus discípulis suis: Sicut diléxit me Pater, et ego diléxi vos. Manéte in dilectióne mea. Si præcépta mea servavéritis, manébitis in dilectióne mea, sicut et ego Patris mei præcépta servávi, et máneo in ejus dilectióne. Hæc locútus sum vobis: ut gáudium meum in vobis sit: et gáudium vestrum impleátur. Hoc est præcéptum meum, ut diligátis ínvicem, sicut diléxi vos. Majórem hac dilectiónem nemo habet, ut ánimam suam ponat quis pro amícis suis. Vos amíci mei estis, si fecéritis quæ ego præcípio vobis. Jam non dicam vos servos: quia servus nescit quid fáciat dóminus ejus. Vos autem dixi amícos: quia ómnia quæcúmque audívi a Patre meo, nota feci vobis. Non vos me elegístis: sed ego elégi vos, et pósui vos ut eátis, et fructum afferátis: et fructus vester máneat: ut quodcúmque petiéritis Patrem in nómine meo, det vobis.",
     "en": "At that time: Jesus said to his disciples: As the Father hath loved me, I also have loved you. Abide in my love. If you keep my commandments, you shall abide in my love; as I also have kept my Father’s commandments, and do abide in his love. These things I have spoken to you, that my joy may be in you, and your joy may be filled. This is my commandment, that you love one another, as I have loved you. Greater love than this no man hath, that a man lay down his life for his friends. You are my friends, if you do the things that I command you. I will not now call you servants: for the servant knoweth not what his lord doth. But I have called you friends: because all things whatsoever I have heard of my Father, I have made known to you. You have not chosen me: but I have chosen you; and have appointed you, that you should go, and should bring forth fruit; and your fruit should remain: that whatsoever you shall ask of the Father in my name, he may give it you."
    }
@@ -1302,7 +1302,7 @@
     "type": "Lesson",
     "ref": "Genesis 49: 22-26",
     "title": "Léctio libri Genesis.",
-    "title_en": "Lesson from the Book of Genesis.",
+    "title_en": "A Lesson from the Book of Genesis.",
     "la": "Fílius accréscens Joseph, fílius accréscens et decórus aspéctu: Fíliæ discurrérunt super murum. Sed exasperavérunt eum, et jurgáti sunt, inviderúntque illi habéntes jácula. Sedit in forti arcus ejus, et dissolúta sunt víncula brachiórum et mánuum illíus per manus poténtis Jacob: Inde pastor egréssus est, lapis Israël. Deus patris tui erit adjútor tuus, et omnípotens benedícet tibi benedictiónibus cæli désuper, benedictiónibus abýssi jacéntis deórsum, benedictiónibus úberum et vulvæ. Benedictiónes patris tui confortátæ sunt benedictiónibus patrum ejus: donec veníret desidérium cóllium æternórum: Fiant in cápite Joseph, et in vértice Nazarǽi inter fratres suos.",
     "en": "Joseph is a growing son, a growing son and comely to behold; the daughters run to and fro upon the wall. But they that held darts provoked him, and quarrelled with him, and envied him. His bow rested upon the strong, and the bands of his arms and his hands were loosed, by the hands of the mighty one of Jacob: thence he came forth a pastor, the stone of Israel. The God of thy father shall be thy helper, and the Almighty shall bless thee with the blessings of heaven above, with the blessings of the deep that lieth beneath, with the blessings of the breasts and of the womb. The blessings of thy father are strengthened with the blessings of his fathers: until the desire of the everlasting hills should come; may they be upon the head of Joseph, and upon the crown of the Nazarite among his brethren."
    },
@@ -1310,7 +1310,7 @@
     "type": "Gospel",
     "ref": "Lucas 3: 21-23",
     "title": "Sequéntia sancti Evangélii secúndum Lucam.",
-    "title_en": "Continuation of the holy Gospel according to Luke.",
+    "title_en": "The continuation of the holy Gospel according to Luke.",
     "la": "In illo témpore: Factum est autem cum baptizarétur omnis pópulus, et Jesu baptizáto, et oránte, apértum est cælum: et descéndit Spíritus Sanctus corporáli spécie sicut colúmba in ipsum: Et vox de cælo facta est: Tu es fílius meus diléctus, in te complácui mihi. Et ipse Jesus erat incípiens quasi annórum trigínta, ut putabátur, fílius Joseph.",
     "en": "At that time: It came to pass, when all the people were baptized, that Jesus also being baptized and praying, heaven was opened; And the Holy Ghost descended in a bodily shape, as a dove upon him; and a voice came from heaven: Thou art my beloved Son; in thee I am well pleased. And Jesus himself was beginning about the age of thirty years; being (as it was supposed) the son of Joseph."
    }

@@ -58,35 +58,35 @@ BOOK_EN = {'Matthæus': 'Matthew', 'Marcus': 'Mark', 'Lucas': 'Luke', 'Joannes':
 def heading(book, kind):
     if kind == 'gospel':
         la = {'Matthæus': 'Matthǽum', 'Marcus': 'Marcum', 'Lucas': 'Lucam', 'Joannes': 'Joánnem'}.get(book, book)
-        return 'Sequéntia sancti Evangélii secúndum %s.' % la, 'Continuation of the holy Gospel according to %s.' % BOOK_EN.get(book, book)
+        return 'Sequéntia sancti Evangélii secúndum %s.' % la, 'The continuation of the holy Gospel according to %s.' % BOOK_EN.get(book, book)
     P = {'Ad Romanos': ('ad Romános', 'to the Romans'), 'Ad Corinthios 1': ('ad Corínthios', 'to the Corinthians'), 'Ad Corinthios 2': ('ad Corínthios', 'to the Corinthians'),
          'Ad Galatas': ('ad Gálatas', 'to the Galatians'), 'Ad Ephesios': ('ad Ephésios', 'to the Ephesians'), 'Ad Philippenses': ('ad Philippénses', 'to the Philippians'),
          'Ad Colossenses': ('ad Colossénses', 'to the Colossians'), 'Ad Thessalonicenses 1': ('ad Thessalonicénses', 'to the Thessalonians'),
          'Ad Thessalonicenses 2': ('ad Thessalonicénses', 'to the Thessalonians'), 'Ad Timotheum 1': ('ad Timótheum', 'to Timothy'), 'Ad Timotheum 2': ('ad Timótheum', 'to Timothy'),
          'Ad Titum': ('ad Titum', 'to Titus'), 'Ad Hebræos': ('ad Hebrǽos', 'to the Hebrews'), 'Ad Philemonem': ('ad Philemónem', 'to Philemon')}
-    if book in P: return 'Léctio Epístolæ beáti Pauli Apóstoli %s.' % P[book][0], 'Lesson from the Epistle of blessed Paul the Apostle %s.' % P[book][1]
-    O = {'Petri 1': ('Léctio Epístolæ beáti Petri Apóstoli.', 'Lesson from the Epistle of blessed Peter the Apostle.'), 'Petri 2': ('Léctio Epístolæ beáti Petri Apóstoli.', 'Lesson from the Epistle of blessed Peter the Apostle.'),
-         'Jacobi': ('Léctio Epístolæ beáti Jacóbi Apóstoli.', 'Lesson from the Epistle of blessed James the Apostle.'),
-         'Joannis 1': ('Léctio Epístolæ beáti Joánnis Apóstoli.', 'Lesson from the Epistle of blessed John the Apostle.'), 'Joannis 2': ('Léctio Epístolæ beáti Joánnis Apóstoli.', 'Lesson from the Epistle of blessed John the Apostle.'),
-         'Judæ': ('Léctio Epístolæ beáti Judæ Apóstoli.', 'Lesson from the Epistle of blessed Jude the Apostle.'),
-         'Actus Apostolorum': ('Léctio Actuum Apostolórum.', 'Lesson from the Acts of the Apostles.'), 'Apocalypsis': ('Léctio libri Apocalýpsis beáti Joánnis Apóstoli.', 'Lesson from the Book of the Apocalypse of blessed John the Apostle.'),
-         'Isaias': ('Léctio Isaíæ Prophétæ.', 'Lesson from the Prophet Isaias.'), 'Jeremias': ('Léctio Jeremíæ Prophétæ.', 'Lesson from the Prophet Jeremias.'),
-         'Ezechiel': ('Léctio Ezechiélis Prophétæ.', 'Lesson from the Prophet Ezechiel.'), 'Daniel': ('Léctio Daniélis Prophétæ.', 'Lesson from the Prophet Daniel.'),
-         'Osee': ('Léctio Osée Prophétæ.', 'Lesson from the Prophet Osee.'), 'Joel': ('Léctio Joélis Prophétæ.', 'Lesson from the Prophet Joel.'), 'Jonas': ('Léctio Jonæ Prophétæ.', 'Lesson from the Prophet Jonas.'),
-         'Zacharias': ('Léctio Zacharíæ Prophétæ.', 'Lesson from the Prophet Zacharias.'), 'Malachias': ('Léctio Malachíæ Prophétæ.', 'Lesson from the Prophet Malachias.'),
-         'Michæa': ('Léctio Michǽæ Prophétæ.', 'Lesson from the Prophet Micheas.'), 'Baruch': ('Léctio Baruch Prophétæ.', 'Lesson from the Prophet Baruch.'),
-         'Sapientia': ('Léctio libri Sapiéntiæ.', 'Lesson from the Book of Wisdom.'), 'Ecclesiasticus': ('Léctio libri Sapiéntiæ.', 'Lesson from the Book of Wisdom.'),
-         'Proverbia': ('Léctio libri Sapiéntiæ.', 'Lesson from the Book of Wisdom.'), 'Canticum Canticorum': ('Léctio libri Sapiéntiæ.', 'Lesson from the Book of Wisdom.'),
-         'Genesis': ('Léctio libri Genesis.', 'Lesson from the Book of Genesis.'), 'Exodus': ('Léctio libri Exodi.', 'Lesson from the Book of Exodus.'),
-         'Leviticus': ('Léctio libri Levítici.', 'Lesson from the Book of Leviticus.'), 'Numeri': ('Léctio libri Numerórum.', 'Lesson from the Book of Numbers.'),
-         'Deuteronomium': ('Léctio libri Deuteronómii.', 'Lesson from the Book of Deuteronomy.'), 'Regum 1': ('Léctio libri Regum.', 'Lesson from the Book of Kings.'),
-         'Regum 2': ('Léctio libri Regum.', 'Lesson from the Book of Kings.'), 'Regum 3': ('Léctio libri Regum.', 'Lesson from the Book of Kings.'), 'Regum 4': ('Léctio libri Regum.', 'Lesson from the Book of Kings.'),
-         'Esther': ('Léctio libri Esther.', 'Lesson from the Book of Esther.'), 'Judith': ('Léctio libri Judith.', 'Lesson from the Book of Judith.'), 'Tobiæ': ('Léctio libri Tobíæ.', 'Lesson from the Book of Tobias.'),
-         'Machabæorum 1': ('Léctio libri Machabæórum.', 'Lesson from the Book of Machabees.'), 'Machabæorum 2': ('Léctio libri Machabæórum.', 'Lesson from the Book of Machabees.'),
-         'Job': ('Léctio libri Job.', 'Lesson from the Book of Job.'), 'Lamentationes': ('Léctio Jeremíæ Prophétæ.', 'Lesson from the Prophet Jeremias.'),
-         'Sophonias': ('Léctio Sophoníæ Prophétæ.', 'Lesson from the Prophet Sophonias.'), 'Habacuc': ('Léctio Habacuc Prophétæ.', 'Lesson from the Prophet Habacuc.'),
-         'Amos': ('Léctio Amos Prophétæ.', 'Lesson from the Prophet Amos.'), 'Aggæus': ('Léctio Aggǽi Prophétæ.', 'Lesson from the Prophet Aggeus.')}
-    return O.get(book, ('Léctio libri %s.' % book, 'Lesson from the Book of %s.' % book))
+    if book in P: return 'Léctio Epístolæ beáti Pauli Apóstoli %s.' % P[book][0], 'A Lesson from the Epistle of blessed Paul the Apostle %s.' % P[book][1]
+    O = {'Petri 1': ('Léctio Epístolæ beáti Petri Apóstoli.', 'A Lesson from the Epistle of blessed Peter the Apostle.'), 'Petri 2': ('Léctio Epístolæ beáti Petri Apóstoli.', 'A Lesson from the Epistle of blessed Peter the Apostle.'),
+         'Jacobi': ('Léctio Epístolæ beáti Jacóbi Apóstoli.', 'A Lesson from the Epistle of blessed James the Apostle.'),
+         'Joannis 1': ('Léctio Epístolæ beáti Joánnis Apóstoli.', 'A Lesson from the Epistle of blessed John the Apostle.'), 'Joannis 2': ('Léctio Epístolæ beáti Joánnis Apóstoli.', 'A Lesson from the Epistle of blessed John the Apostle.'),
+         'Judæ': ('Léctio Epístolæ beáti Judæ Apóstoli.', 'A Lesson from the Epistle of blessed Jude the Apostle.'),
+         'Actus Apostolorum': ('Léctio Actuum Apostolórum.', 'A Lesson from the Acts of the Apostles.'), 'Apocalypsis': ('Léctio libri Apocalýpsis beáti Joánnis Apóstoli.', 'A Lesson from the Book of the Apocalypse of blessed John the Apostle.'),
+         'Isaias': ('Léctio Isaíæ Prophétæ.', 'A Lesson from the Prophet Isaias.'), 'Jeremias': ('Léctio Jeremíæ Prophétæ.', 'A Lesson from the Prophet Jeremias.'),
+         'Ezechiel': ('Léctio Ezechiélis Prophétæ.', 'A Lesson from the Prophet Ezechiel.'), 'Daniel': ('Léctio Daniélis Prophétæ.', 'A Lesson from the Prophet Daniel.'),
+         'Osee': ('Léctio Osée Prophétæ.', 'A Lesson from the Prophet Osee.'), 'Joel': ('Léctio Joélis Prophétæ.', 'A Lesson from the Prophet Joel.'), 'Jonas': ('Léctio Jonæ Prophétæ.', 'A Lesson from the Prophet Jonas.'),
+         'Zacharias': ('Léctio Zacharíæ Prophétæ.', 'A Lesson from the Prophet Zacharias.'), 'Malachias': ('Léctio Malachíæ Prophétæ.', 'A Lesson from the Prophet Malachias.'),
+         'Michæa': ('Léctio Michǽæ Prophétæ.', 'A Lesson from the Prophet Micheas.'), 'Baruch': ('Léctio Baruch Prophétæ.', 'A Lesson from the Prophet Baruch.'),
+         'Sapientia': ('Léctio libri Sapiéntiæ.', 'A Lesson from the Book of Wisdom.'), 'Ecclesiasticus': ('Léctio libri Sapiéntiæ.', 'A Lesson from the Book of Wisdom.'),
+         'Proverbia': ('Léctio libri Sapiéntiæ.', 'A Lesson from the Book of Wisdom.'), 'Canticum Canticorum': ('Léctio libri Sapiéntiæ.', 'A Lesson from the Book of Wisdom.'),
+         'Genesis': ('Léctio libri Genesis.', 'A Lesson from the Book of Genesis.'), 'Exodus': ('Léctio libri Exodi.', 'A Lesson from the Book of Exodus.'),
+         'Leviticus': ('Léctio libri Levítici.', 'A Lesson from the Book of Leviticus.'), 'Numeri': ('Léctio libri Numerórum.', 'A Lesson from the Book of Numbers.'),
+         'Deuteronomium': ('Léctio libri Deuteronómii.', 'A Lesson from the Book of Deuteronomy.'), 'Regum 1': ('Léctio libri Regum.', 'A Lesson from the Book of Kings.'),
+         'Regum 2': ('Léctio libri Regum.', 'A Lesson from the Book of Kings.'), 'Regum 3': ('Léctio libri Regum.', 'A Lesson from the Book of Kings.'), 'Regum 4': ('Léctio libri Regum.', 'A Lesson from the Book of Kings.'),
+         'Esther': ('Léctio libri Esther.', 'A Lesson from the Book of Esther.'), 'Judith': ('Léctio libri Judith.', 'A Lesson from the Book of Judith.'), 'Tobiæ': ('Léctio libri Tobíæ.', 'A Lesson from the Book of Tobias.'),
+         'Machabæorum 1': ('Léctio libri Machabæórum.', 'A Lesson from the Book of Machabees.'), 'Machabæorum 2': ('Léctio libri Machabæórum.', 'A Lesson from the Book of Machabees.'),
+         'Job': ('Léctio libri Job.', 'A Lesson from the Book of Job.'), 'Lamentationes': ('Léctio Jeremíæ Prophétæ.', 'A Lesson from the Prophet Jeremias.'),
+         'Sophonias': ('Léctio Sophoníæ Prophétæ.', 'A Lesson from the Prophet Sophonias.'), 'Habacuc': ('Léctio Habacuc Prophétæ.', 'A Lesson from the Prophet Habacuc.'),
+         'Amos': ('Léctio Amos Prophétæ.', 'A Lesson from the Prophet Amos.'), 'Aggæus': ('Léctio Aggǽi Prophétæ.', 'A Lesson from the Prophet Aggeus.')}
+    return O.get(book, ('Léctio libri %s.' % book, 'A Lesson from the Book of %s.' % book))
 def ref_str(book, verses):
     out = []; prev = None; run = None
     for c, v in verses:
