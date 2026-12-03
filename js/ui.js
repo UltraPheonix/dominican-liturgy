@@ -304,6 +304,83 @@
     document.head.appendChild(s);
   })();
 
+  // ---- offline: a small mark while there is no connection (Joseph, 3 Dec 2026: "Save for offline")
+  function offMark() {
+    var m = document.getElementById('offMark');
+    if (navigator.onLine) { if (m) m.remove(); return; }
+    if (m) return;
+    m = document.createElement('div'); m.id = 'offMark'; m.className = 'off-mark hide-print'; m.setAttribute('role', 'status');
+    m.textContent = OPOffline.saved() ? 'Offline · the whole site is saved' : 'Offline · pages you have opened still work';
+    document.body.appendChild(m);
+  }
+  window.addEventListener('online', offMark); window.addEventListener('offline', offMark);
+
+  // ---- the site as an app (Joseph, 3 Dec 2026, 23:58: "add a download entire website button so people can bookmark it on a
+  // phone and kinda treat like an app"): add it to the home screen (the browser's own install, or the steps on an iPhone),
+  // and keep every file for use without a connection (data/offline.json, tools/offline/build_list.py; sw.js FILES)
+  var deferred = null;
+  window.addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); deferred = e; });
+  function lsGet(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
+  function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  var OPOffline = window.OPOffline = {
+    standalone: function () { return (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true; },
+    ios: function () { return /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1); },
+    saved: function () { return !!lsGet('offlineAll'); },
+    canPrompt: function () { return !!deferred; },
+    install: function () {
+      if (deferred) { var p = deferred; deferred = null; p.prompt(); return p.userChoice.then(function (c) { return c && c.outcome === 'accepted' ? 'installed' : 'dismissed'; }); }
+      return Promise.resolve(OPOffline.ios() ? 'ios' : 'other');
+    },
+    // every file, eight at a time, into the lasting cache; onProgress(done, total, bytes)
+    download: function (onProgress) {
+      if (!('caches' in window)) return Promise.reject(new Error('This browser cannot keep files for offline use.'));
+      return fetch('data/offline.json', {cache: 'no-store'}).then(function (r) { return r.json(); }).then(function (L) {
+        var files = L.files, i = 0, done = 0, failed = 0;
+        return caches.open('propria-files').then(function (c) {
+          var next = function () {
+            if (i >= files.length) return Promise.resolve();
+            var f = files[i++];
+            return fetch(f, {cache: 'no-cache'}).then(function (r) { if (r.ok) return c.put(f, r); failed++; }).catch(function () { failed++; })
+              .then(function () { done++; if (onProgress) onProgress(done, files.length, L.bytes); return next(); });
+          };
+          var workers = []; for (var w = 0; w < 8; w++) workers.push(next());
+          return Promise.all(workers).then(function () { lsSet('offlineAll', new Date().toISOString().slice(0, 10)); return {files: files.length, failed: failed, bytes: L.bytes}; });
+        });
+      });
+    },
+    remove: function () { lsSet('offlineAll', ''); return 'caches' in window ? caches.delete('propria-files') : Promise.resolve(); },
+    // the card: "Install" and "Download everything", used on Today and in Settings
+    card: function () {
+      var c = document.createElement('section'); c.className = 'app-card hide-print';
+      var st = OPOffline.standalone();
+      c.innerHTML = '<h2>Use it like an app</h2>' +
+        '<p class="app-p">' + (st ? 'You are using the app. ' : 'Add the site to your home screen: it opens full screen, like an app. ') + 'Download everything to use it with no connection: every Mass, Hour, chant and reading (about ' + '60 MB).</p>' +
+        '<div class="app-row">' + (st ? '' : '<button type="button" class="app-btn app-install">Add to home screen</button>') +
+        '<button type="button" class="app-btn app-dl"></button></div>' +
+        '<div class="app-bar" hidden><i></i></div><p class="app-note" hidden></p>';
+      var dl = c.querySelector('.app-dl'), bar = c.querySelector('.app-bar'), note = c.querySelector('.app-note');
+      var label = function () { dl.textContent = OPOffline.saved() ? 'Saved for offline ✓ · update' : 'Download everything'; };
+      label();
+      dl.addEventListener('click', function () {
+        dl.disabled = true; bar.hidden = false; note.hidden = false; note.textContent = 'Downloading…';
+        OPOffline.download(function (d, t, b) { bar.firstChild.style.width = Math.round(100 * d / t) + '%'; note.textContent = 'Downloading… ' + Math.round(100 * d / t) + '% (' + Math.round(b * d / t / 1e6) + ' of ' + Math.round(b / 1e6) + ' MB)'; })
+          .then(function (r) { note.textContent = 'Done: the whole site works with no connection.' + (r.failed ? ' (' + r.failed + ' files could not be saved; try again later.)' : ''); bar.hidden = true; dl.disabled = false; label(); },
+                function (e) { note.textContent = 'Could not download: ' + e.message; dl.disabled = false; bar.hidden = true; });
+      });
+      var ins = c.querySelector('.app-install');
+      if (ins) ins.addEventListener('click', function () {
+        OPOffline.install().then(function (r) {
+          note.hidden = false;
+          note.innerHTML = r === 'installed' ? 'Added. Open it from your home screen.' : r === 'dismissed' ? 'Not added. You can add it later from here.' :
+            r === 'ios' ? 'In Safari, tap the <b>Share</b> button (the square with an arrow), then <b>Add to Home Screen</b>.' :
+            'In your browser’s menu, choose <b>Install</b> or <b>Add to Home screen</b>.';
+        });
+      });
+      return c;
+    }
+  };
+  if (document.readyState !== 'loading') offMark(); else document.addEventListener('DOMContentLoaded', offMark);
+
   // a new version of the site has been installed (sw.js): offer to reload, once (speed: pages come from the cache, 3 Dec 2026)
   (function () {
     if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
@@ -311,11 +388,16 @@
     window.addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
     navigator.serviceWorker.addEventListener('controllerchange', function () {
       if (!had || shown) return; shown = true;
-      var t = document.createElement('div'); t.className = 'sw-toast hide-print'; t.setAttribute('role', 'status');
-      t.innerHTML = 'The site has been updated. <button type="button">Reload</button>';
-      t.querySelector('button').addEventListener('click', function () { location.reload(); });
+      // a bar at the top, tap anywhere on it (Joseph, 3 Dec 2026: "Update banner"): a page left open, or the app on the home
+      // screen, looks again for a new version whenever it comes back to the screen and every half hour
+      var t = document.createElement('button'); t.type = 'button'; t.className = 'sw-toast hide-print'; t.setAttribute('role', 'status');
+      t.innerHTML = '<b>Updated</b> · tap to reload <span aria-hidden="true">↻</span>';
+      t.addEventListener('click', function () { location.reload(); });
       document.body.appendChild(t);
       setTimeout(function () { t.classList.add('on'); }, 30);
     });
+    var check = function () { navigator.serviceWorker.getRegistration().then(function (r) { if (r) r.update().catch(function () {}); }); };
+    document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
+    setInterval(check, 30 * 60 * 1000);
   })();
 })();

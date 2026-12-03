@@ -109,9 +109,27 @@
   var hwKey = /^Quad6[mtwhfs]?$/.test(X.key);
   var hr = hourNow(), tiles = d.getElementById('tdTiles');
   tiles.appendChild(tile('mass', 'The Mass', hwKey ? 'in Holy Week' : massSub, hwKey ? 'holyweek.html#' + X.key : massHref(today)));
-  tiles.appendChild(tile('hour', HOURS[hr], 'the Hour now', 'office.html#' + hr + '&d=' + iso(today)));
+  tiles.appendChild(tile('hour', 'The Office', 'all the Hours of the day', 'office.html#' + hr + '&d=' + iso(today)));   // the Hour now is in Next up
   tiles.appendChild(tile('book', 'Booklets', 'to print for this Mass', 'booklet.html#' + (X.key || '') + '&d=' + iso(today)));
   tiles.appendChild(tile('rub', 'Rubrics', 'the Missal, the Cæremoniale', 'rubrics.html'));
+
+  // ---- next up (Joseph, 4 Dec 2026: "Next-up card on Today"): the Hour now and the one after it, and the next Mass (today's
+  // until one in the afternoon, then tomorrow's), each with its page; the booklets of that Mass
+  var ORDER = ['Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera', 'Completorium'];
+  var FROM = {Matutinum: 'until 5', Laudes: '5 – 8', Prima: '8 – 9', Tertia: '9 – 11', Sexta: '11 – 2', Nona: '2 – 4', Vespera: '4 – 8', Completorium: 'from 8 pm'};
+  var hNext = ORDER[(ORDER.indexOf(hr) + 1) % ORDER.length];
+  var mDay = now.getHours() < 13 ? today : add(today, 1), mx = info(mDay);
+  var mWhen = mDay === today ? 'Today' : 'Tomorrow';
+  var nx = el('section', {class: 'td-next', 'aria-label': 'Next up'}, [
+    el('a', {class: 'td-nx', href: 'office.html#' + hr + '&d=' + iso(today)}, [el('span', {class: 'td-nk', text: 'Now'}), el('b', {text: HOURS[hr]}), el('span', {class: 'td-nt', text: FROM[hr] + (hr === 'Completorium' ? '' : '')})]),
+    el('a', {class: 'td-nx', href: 'office.html#' + hNext + '&d=' + iso(hNext === 'Matutinum' ? add(today, 1) : today)}, [el('span', {class: 'td-nk', text: 'Next'}), el('b', {text: HOURS[hNext]}), el('span', {class: 'td-nt', text: FROM[hNext]})]),
+    el('div', {class: 'td-nx td-nm'}, [el('span', {class: 'td-nk', text: 'Mass · ' + mWhen}), el('a', {class: 'td-nmt', href: hwKey && mDay === today ? 'holyweek.html#' + X.key : massHref(mDay, mx), text: mx.en || mx.la || 'The Mass'}),
+      el('span', {class: 'td-nl'}, [el('a', {href: massHref(mDay, mx), text: 'Open'}), ' · ', el('a', {href: 'booklet.html#' + (mx.key || '') + '&d=' + iso(mDay), text: 'Booklets'})])])]);
+  tiles.parentNode.insertBefore(nx, tiles);
+  // ---- the site as an app: on Today, until it is installed and saved (js/ui.js OPOffline)
+  if (window.OPOffline && !(OPOffline.standalone() && OPOffline.saved())) {
+    var calP = d.getElementById('tdCal'); calP.parentNode.insertBefore(OPOffline.card(), calP);
+  }
 
   // ---- the week: seven days from today
   var days = d.getElementById('tdDays');

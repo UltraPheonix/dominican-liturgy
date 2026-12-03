@@ -466,7 +466,15 @@
     if (!BOOKP && !o.now && typeof IntersectionObserver === 'function') {
       container.__pend = [body, header, part, o];
       // a waiting chant keeps about its height, so the page has its length and only what is near the screen is drawn
-      if (!container.querySelector('svg')) container.style.minHeight = Math.min(900, 60 + Math.round((body || '').length / 9)) + 'px';
+      // (the height foreseen from the length of the chant and the width of the column: about one staff of 70 px for every
+      // 1.3 px of width in characters of GABC; Joseph, 4 Dec 2026: "No jumping while chant loads")
+      if (!container.querySelector('svg')) {
+        var mw = document.getElementById('mass'), cw = container.clientWidth || (mw && mw.clientWidth) || Math.min(760, window.innerWidth - 32);
+        var bt = String(body || ''), txt = bt.replace(/<[^>]+>|\([^)]*\)/g, '').length, nts = (bt.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
+        container.dataset.ln = txt + ',' + nts + ',' + cw;
+        container.classList.add('chant-wait');
+        container.style.minHeight = Math.min(3000, 4 + Math.max(1, Math.ceil((txt * 9 + nts * 4) / Math.max(280, cw))) * (cw < 500 ? 72 : 76)) + 'px';
+      }
       if (lazyPend.indexOf(container) < 0) lazyPend.push(container);
       if (!lazyIO) lazyIO = new IntersectionObserver(function (es) {
         es.forEach(function (e) { if (e.isIntersecting) flushOne(e.target); });
@@ -481,7 +489,13 @@
     var i = lazyPend.indexOf(c); if (i >= 0) lazyPend.splice(i, 1);
     var a = c.__pend; c.__pend = null;
     if (!a || !c.isConnected) return Promise.resolve();
-    return renderNow(c, a[0], a[1], a[2], a[3]).then(function () { c.style.minHeight = ''; });
+    // a chant drawn above what is being read keeps the reader's place: the page is moved by the difference
+    var r0 = c.getBoundingClientRect(), h0 = c.offsetHeight;
+    return renderNow(c, a[0], a[1], a[2], a[3]).then(function () {
+      c.style.minHeight = ''; c.classList.remove('chant-wait');
+      var dh = c.offsetHeight - h0;
+      if (dh && r0.bottom < 80 && !('scrollRestoration' in history && document.readyState === 'loading')) window.scrollBy(0, dh);
+    });
   }
   function flushLazy() { return Promise.all(lazyPend.slice().map(flushOne)); }
   window.addEventListener('beforeprint', function () { flushLazy(); });
@@ -1926,13 +1940,16 @@
       // Holy Week: a section continued after an Ordinary part (no head of its own) marks its own section's link,
       // not the Kyrie or Credo before it (Holy Week QC, 2 Dec 2026)
       if (p === 'hw' && sec.classList.contains('hw-cont') && hwLast) { sec.setAttribute('data-jump', hwLast); secs.push(sec); return; }
-      if (!p || !JUMP[p] || sec.classList.contains('o-extra')) return;
-      var h = sec.querySelector('.part-head h2, h3');
+      // the Canon among the parts (Joseph, 4 Dec 2026: "Jump bar ... Canon")
+      var canon = p === 'ordo' && /^Canon Miss/.test(((sec.querySelector('.part-head h2, h3, .o-h') || {}).textContent || '').trim());
+      if (!canon && (!p || !JUMP[p] || sec.classList.contains('o-extra'))) return;
+      var h = sec.querySelector(canon ? '.part-head h2, h3, .o-h' : '.part-head h2, h3');
       var t = h ? (h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.nodeValue : h.textContent) : '';
       t = (t || '').trim();
       if (!t && p === 'oratio') t = {or: 'Oratio', se: 'Secreta', pc: 'Postcommunio', sp: 'Super populum'}[sec.getAttribute('data-k')] || '';
       if (!t) return;
       if (p === 'pf') t = 'Praefatio';
+      if (canon) t = 'Canon';
       sec.id = sec.id || 'p-' + n;
       if (p === 'hw') hwLast = sec.id;
       secs.push(sec);

@@ -54,6 +54,16 @@
   C.sort(function (a, b) { return a.key < b.key ? -1 : a.key > b.key ? 1 : 0; });
   var byId = {}; C.forEach(function (c) { byId[c.id] = c; });
   Object.keys(C.reduce(function (o, c) { o[c.type] = 1; return o; }, {})).forEach(function (t) { if (t && !GROUPS.some(function (g) { return g[2].indexOf(t) >= 0; })) GROUPS[GROUPS.length - 1][2].push(t); });
+  // the time of the year a chant is sung in, from the days that use it (Joseph, 4 Dec 2026: "Chant library filters")
+  var SEASONS = [['adv', 'Advent', /^Adv|^Dec/], ['nat', 'Christmas', /^(Nat|Epi|Jan)/], ['lent', 'Lent', /^(Quad|[567]a|Cin|Ash)/], ['easter', 'Easter', /^(Pasc|Asc|Litan)/],
+    ['pent', 'After Pentecost', /^(Pent|EmbSatSept|EmbWedSept|EmbFriSept|CorpusChristi|SCJ|ChristusRex|PurCordis)/], ['saints', 'Saints', /^S\d/], ['commons', 'Commons', /^C\d/]];
+  C.forEach(function (c) {
+    c.seasons = {};
+    c.uses.forEach(function (u) { if (u[0] === '_page') return; SEASONS.forEach(function (z) { if (z[2].test(u[0])) c.seasons[z[0]] = 1; }); });
+  });
+  // the chants opened lately (this browser)
+  function recent() { try { return JSON.parse(localStorage.getItem('libRecent') || '[]').filter(function (id) { return byId[id]; }); } catch (e) { return []; } }
+  function addRecent(id) { try { var r = recent().filter(function (x) { return x !== id; }); r.unshift(id); localStorage.setItem('libRecent', JSON.stringify(r.slice(0, 8))); } catch (e) {} }
   function groupOf(t) { for (var i = 0; i < GROUPS.length; i++) if (GROUPS[i][2].indexOf(t) >= 0) return GROUPS[i][0]; return ''; }
   function nice(t) { return EN[t] || t; }
 
@@ -76,12 +86,26 @@
       if (!sk('type') && S.type && c.type !== S.type) return false;
       if (!sk('mode') && S.mode && modeOf(c.mode) !== S.mode) return false;
       if (!sk('src') && S.src && c.book !== S.src) return false;
+      if (!sk('z') && S.z && !c.seasons[S.z]) return false;
       if (S.l && c.key.charAt(0) !== S.l.toLowerCase()) return false;
       if (mm) return modeOf(c.mode) === ROMAN[+mm[1]];
       if (!words.length) return true;
       var hay = c.key + ' ' + norm(c.en) + ' ' + norm(c.author || '') + ' ' + norm(c.type) + ' ' + norm(EN[c.type] || '') + ' ' + c.uses.map(function (u) { return norm(u[1]); }).join(' ');
-      return words.every(function (w) { return hay.indexOf(w) >= 0; });
+      // every word found, or (a word of five letters or more) found with one letter wrong, missing or extra
+      return words.every(function (w) { return hay.indexOf(w) >= 0 || (w.length >= 5 && near(w, hay)); });
     });
+  }
+  function near(w, hay) {
+    var ws = hay.split(/[^a-z0-9]+/);
+    for (var i = 0; i < ws.length; i++) { var x = ws[i]; if (Math.abs(x.length - w.length) <= 1 && x.length >= 4 && lev1(w, x)) return true; if (x.length > w.length && lev1(w, x.slice(0, w.length))) return true; }
+    return false;
+  }
+  function lev1(a, b) {   // at most one edit apart
+    if (a === b) return true;
+    var la = a.length, lb = b.length; if (Math.abs(la - lb) > 1) return false;
+    var i = 0, j = 0, e = 0;
+    while (i < la && j < lb) { if (a[i] === b[j]) { i++; j++; continue; } if (++e > 1) return false; if (la > lb) i++; else if (lb > la) j++; else { i++; j++; } }
+    return e + (la - i) + (lb - j) <= 1;
   }
   function seg(cls, items, cur, onPick) {   // a row of tabs: [value, label, count]
     var w = el('div', {class: 'lbx-seg ' + cls, role: 'group'});
@@ -118,6 +142,11 @@
       var G = GROUPS.filter(function (g) { return g[0] === S.g; })[0], forT = filtered('type'), tc = {}; forT.forEach(function (c) { tc[c.type] = (tc[c.type] || 0) + 1; });
       main.appendChild(seg('lbx-types', [['', 'All ' + G[1].toLowerCase(), null]].concat(G[2].filter(function (t) { return tc[t]; }).map(function (t) { return [t, nice(t), tc[t], t]; })), S.type || '', function (v) { S.type = v; shown = 150; writeH(S); draw(); }));
     }
+    // the time of the year
+    var forZ = filtered('z'), zc = {}; forZ.forEach(function (c) { Object.keys(c.seasons).forEach(function (z) { zc[z] = (zc[z] || 0) + 1; }); });
+    var zs = seg('lbx-seasons', [['', 'Any time', null]].concat(SEASONS.map(function (z) { return [z[0], z[1], zc[z[0]] || 0]; })), S.z || '', function (v) { S.z = v; shown = 150; writeH(S); draw(); });
+    Array.prototype.forEach.call(zs.children, function (b, i) { if (i && !zc[SEASONS[i - 1][0]]) b.disabled = true; });
+    main.appendChild(zs);
     // mode and book
     var forM = filtered('mode'), mc = {}; forM.forEach(function (c) { var m = modeOf(c.mode); mc[m] = (mc[m] || 0) + 1; });
     var modes = seg('lbx-modes', [['', 'Any', null]].concat(ROMAN.slice(1).map(function (m) { return [m, m, null, (mc[m] || 0) + ' chants in mode ' + m]; })), S.mode || '', function (v) { S.mode = v; shown = 150; writeH(S); draw(); });
@@ -127,10 +156,16 @@
     bsel.addEventListener('change', function () { S.src = bsel.value; shown = 150; writeH(S); draw(); });
     main.appendChild(el('div', {class: 'lbx-filters'}, [el('div', {class: 'lbx-f'}, [el('span', {class: 'lbx-fl', text: 'Mode'}), modes]), el('div', {class: 'lbx-f'}, [el('span', {class: 'lbx-fl', text: 'Book'}), bsel])]));
     // the chants
-    var hits = filtered(), any = S.q || S.g || S.type || S.mode || S.src || S.l;
+    var hits = filtered(), any = S.q || S.g || S.type || S.mode || S.src || S.l || S.z;
     LAST = hits.map(function (c) { return c.id; });
     var clear = any ? el('button', {type: 'button', class: 'lbx-clear', text: 'Clear all'}) : null;
     if (clear) clear.addEventListener('click', function () { S = {}; shown = 150; writeH(S); draw(); });
+    var rec = recent();
+    if (!any && rec.length) {
+      var rr = el('div', {class: 'lbx-recent'}, [el('span', {class: 'lbx-fl', text: 'Recently opened'})]);
+      rec.forEach(function (id) { var c = byId[id]; rr.appendChild(el('a', {class: 'lbx-rc', href: '#c=' + encodeURIComponent(id), title: nice(c.type)}, [c.inc])); });
+      main.appendChild(rr);
+    }
     main.appendChild(el('p', {class: 'lbx-count'}, [el('span', {text: hits.length.toLocaleString() + ' chant' + (hits.length === 1 ? '' : 's')}), clear]));
     var list = el('div', {class: 'lbx-list'}), letter = '';
     if (!hits.length) list.appendChild(el('p', {class: 'lbx-none', text: 'No chant matches. Try fewer words, or clear the filters.'}));
@@ -168,6 +203,7 @@
     });
   }
   function drawChant(c) {
+    addRecent(c.id);
     main.innerHTML = '';
     main.className = 'lib-page lbx lbx-one';
     document.title = c.inc + ' — Chant library';

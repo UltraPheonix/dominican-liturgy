@@ -169,9 +169,12 @@
       var cb = el('input', {type: 'checkbox', 'data-b': b[0], hidden: ''});   // kept for the code below; not shown
       var pb = el('button', {type: 'button', class: 'bld-pbtn', 'data-b': b[0], text: 'Print / PDF', onclick: function () { printBook(b[0]); }});
       var nm = el('button', {type: 'button', class: 'bld-bkname', 'data-b': b[0], title: 'Show it in the preview', onclick: function () { P.view = b[0]; refresh(true); }}, [el('b', {text: b[1]}), el('span', {text: b[2]})]);
-      ui.books.appendChild(el('div', {class: 'bld-bk'}, [cb, el('span', {class: 't'}, [nm]), pb]));
+      ui.books.appendChild(el('div', {class: 'bld-bk'}, [cb, el('span', {class: 't'}, [nm, el('span', {class: 'bld-fit', 'data-b': b[0]})]), pb]));
     });
-    side.appendChild(sec('Booklets', [ui.books]));
+    // all of them at once (Joseph, 4 Dec 2026: "Print all four"): one after another, each in the browser's print window
+    ui.printAll = el('button', {type: 'button', class: 'bld-pall', text: 'Print all', onclick: function () { printAll(); }});
+    ui.pallNote = el('p', {class: 'bld-pnote', hidden: ''});
+    side.appendChild(sec('Booklets', [ui.books, ui.printAll, ui.pallNote]));
     side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
     side.appendChild(sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
     side.appendChild(sec('Design', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(DESIGNS, P.style, function (v) { P.style = v; lsSet('bkStyle', v); refresh(true); }, 'Design'))], 'Disegno: prints and drawings of the masters'));
@@ -275,7 +278,10 @@
     }
     var url = bookUrl(P.view, 'embed');
     openA.hidden = false; openA.href = bookUrl(P.view, '');
+    ui.printAll.textContent = 'Print all ' + ({2: 'two', 3: 'three', 4: 'four'}[chosen().length] || '');
+    ui.printAll.disabled = !st.key;
     if (url === shown) return;
+    checkReset();
     clearTimeout(timer);
     timer = setTimeout(function () {
       shown = url; ready = false; frame.hidden = false;
@@ -289,9 +295,63 @@
     if (e.origin !== location.origin || !e.data || !e.data.opBooklet || e.source !== frame.contentWindow) return;
     var o = e.data;
     if (o.h) frame.style.height = Math.max(420, o.h + 4) + 'px';
-    if (o.ready) { ready = true; wait.hidden = true; statusEl.textContent = o.none ? 'Not available' : o.pages + ' pages'; }
+    if (o.ready) { ready = true; wait.hidden = true; statusEl.textContent = o.none ? 'Not available' : o.pages + ' pages' + (o.over && o.over.length ? ' · check p. ' + o.over.join(', ') : ''); fitShow(P.view, o); checkNext(); }
     if (o.error) { wait.hidden = false; wait.firstChild.textContent = 'This booklet could not be laid out: ' + o.error; statusEl.textContent = ''; }
   });
+  // ---- each booklet's pages and whether every page fits (Joseph, 4 Dec 2026: "Booklet builder summary"): the booklet in
+  // the preview tells its own; the others are laid out one after another in a hidden frame
+  var checker = null, checkQ = [], checking = '', FIT = {};
+  function fitShow(b, o) {
+    FIT[b] = o;
+    var sp = ui.books.querySelector('.bld-fit[data-b="' + b + '"]'); if (!sp) return;
+    if (!o) { sp.textContent = ''; sp.className = 'bld-fit'; return; }
+    if (o.checking) { sp.textContent = 'laying out…'; sp.className = 'bld-fit wait'; return; }
+    if (o.none) { sp.textContent = 'not available'; sp.className = 'bld-fit'; return; }
+    var bad = o.over && o.over.length;
+    sp.textContent = o.pages + ' pages' + (bad ? ' · check p. ' + o.over.join(', ') : ' · every page fits');
+    sp.className = 'bld-fit ' + (bad ? 'bad' : 'ok');
+  }
+  function checkReset() {
+    FIT = {}; checkQ = []; checking = '';
+    if (checker) { checker.remove(); checker = null; }
+    chosen().forEach(function (b) { fitShow(b, {checking: true}); });
+    Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { if (chosen().indexOf(sp.getAttribute('data-b')) < 0) { sp.textContent = ''; sp.className = 'bld-fit'; } });
+  }
+  function checkNext() {
+    if (checking) return;
+    var b = chosen().filter(function (x) { return !FIT[x] || FIT[x].checking; }).filter(function (x) { return x !== P.view; })[0];
+    if (!b || !st.key) return;
+    checking = b;
+    if (!checker) { checker = el('iframe', {title: 'Laying out the other booklets', 'aria-hidden': 'true', tabindex: '-1', class: 'bld-checker'}); document.body.appendChild(checker); }
+    checker.src = bookUrl(b, 'embed');
+  }
+  window.addEventListener('message', function (e) {
+    if (!checker || e.origin !== location.origin || !e.data || !e.data.opBooklet || e.source !== checker.contentWindow) return;
+    var o = e.data;
+    if (o.ready || o.error) { fitShow(checking, o.error ? {none: true} : o); checking = ''; setTimeout(checkNext, 50); }
+  });
+  // all the booklets printed one after another (a computer); a phone prints each with its own button
+  function printAll() {
+    var list = chosen(); if (!list.length || !st.key) return;
+    var coarse = window.matchMedia && matchMedia('(pointer: coarse)').matches;
+    ui.pallNote.hidden = false;
+    if (coarse) { ui.pallNote.textContent = 'On a phone or tablet, print each booklet with its own button: the browser prints one at a time.'; return; }
+    var i = 0, pf = null;
+    var next = function () {
+      if (pf) { pf.remove(); pf = null; }
+      if (i >= list.length) { ui.pallNote.textContent = 'All ' + list.length + ' booklets sent to the printer.'; ui.printAll.disabled = false; return; }
+      var b = list[i++];
+      ui.pallNote.textContent = 'Preparing ' + BOOKS.filter(function (x) { return x[0] === b; })[0][1] + ' (' + i + ' of ' + list.length + ')…';
+      pf = el('iframe', {title: 'Printing', 'aria-hidden': 'true', tabindex: '-1', class: 'bld-checker'});
+      document.body.appendChild(pf);
+      pf.addEventListener('load', function () {
+        try { pf.contentWindow.addEventListener('afterprint', function () { setTimeout(next, 300); }); } catch (e) { setTimeout(next, 1000); }
+      });
+      pf.src = bookUrl(b, 'print');
+    };
+    ui.printAll.disabled = true;
+    next();
+  }
   // print: the preview itself when it is this booklet and ready (a computer); else the booklet in a new tab, which prints
   // itself when its pages are laid out (phones print a frame badly)
   function printBook(b) {

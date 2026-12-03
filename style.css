@@ -703,3 +703,21 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 
 /* cream on screen; white on paper (Joseph, 3 Dec 2026: cream everywhere, print stays white) */
 @media print { :root, html[data-theme] { --paper: #ffffff; --card: #ffffff; --shadow: none; --ink: #111111; --muted: #5c5c5c; --line: #dddddd; --soft: #f4f4f2; } html, body { background: #fff !important; } }
+/* a chant waiting to be drawn (js/app.js renderInto; Joseph, 4 Dec 2026: "a little chant loading animation instead of just a
+   white box"): faint staves, with a few square notes stepping along them, and a soft light passing over */
+.chant.chant-wait, .chant > .loading:only-child { position: relative; overflow: hidden; color: transparent;
+  background:
+    linear-gradient(100deg, transparent 20%, color-mix(in srgb, var(--paper) 75%, transparent) 50%, transparent 80%) -200% 0 / 60% 100% no-repeat,
+    repeating-linear-gradient(to bottom, transparent 0 14px, color-mix(in srgb, var(--ink) 13%, transparent) 14px 15px, transparent 15px 22px,
+      color-mix(in srgb, var(--ink) 13%, transparent) 22px 23px, transparent 23px 30px, color-mix(in srgb, var(--ink) 13%, transparent) 30px 31px,
+      transparent 31px 38px, color-mix(in srgb, var(--ink) 13%, transparent) 38px 39px, transparent 39px 76px);
+  animation: chantShimmer 1.6s ease-in-out infinite; border-radius: 4px; }
+.chant > .loading:only-child { min-height: 76px; margin: 0; }
+.chant.chant-wait::before, .chant > .loading:only-child::before { content: ''; position: absolute; left: 6%; top: 14px; width: 9px; height: 7px; border-radius: 1.5px;
+  background: color-mix(in srgb, var(--rubric) 55%, transparent); animation: chantNotes 1.6s steps(1) infinite;
+  box-shadow: 26px -8px 0 color-mix(in srgb, var(--ink) 30%, transparent), 52px 0 0 color-mix(in srgb, var(--ink) 30%, transparent), 78px 8px 0 color-mix(in srgb, var(--ink) 30%, transparent), 104px 0 0 color-mix(in srgb, var(--ink) 30%, transparent); }
+.chant.chant-wait > *, .chant > .loading:only-child > * { visibility: hidden; }
+@keyframes chantShimmer { 0% { background-position: -200% 0, 0 0; } 100% { background-position: 300% 0, 0 0; } }
+@keyframes chantNotes { 0% { transform: translate(0, 8px); } 25% { transform: translate(0, 0); } 50% { transform: translate(0, -8px); } 75% { transform: translate(0, 0); } }
+@media (prefers-reduced-motion: reduce) { .chant.chant-wait, .chant > .loading:only-child, .chant.chant-wait::before, .chant > .loading:only-child::before { animation: none; } }
+@media print { .chant.chant-wait { background: none; } .chant.chant-wait::before { display: none; } }

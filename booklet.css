@@ -317,3 +317,12 @@ body.bks-disegno{--gold:#1c1c1c;--deep:#6b645a;--harkins:transparent}
 .bld-seg.bld-seg-grid button:nth-child(3n+1){border-left:0}
 .bld-seg.bld-seg-grid button:nth-child(-n+3){border-top:0}
 .bld-seg.bld-seg-grid button:nth-child(5):last-child{grid-column:span 2}
+/* the builder's summary of each booklet and Print all (js/bbuilder.js, 4 Dec 2026) */
+.bld-fit{display:block;font-family:var(--serif);font-size:13.5px;font-style:italic;color:var(--muted);margin-top:2px}
+.bld-fit.ok{color:#3f6b3a}.bld-fit.ok::before{content:'✓ ';font-style:normal}
+.bld-fit.bad{color:var(--rubric,#9c1b26)}.bld-fit.bad::before{content:'⚠ ';font-style:normal}
+.bld-pall{display:block;width:100%;margin-top:12px;min-height:42px;border:1px solid var(--ink);background:none;color:var(--ink);border-radius:21px;font-family:var(--caps);font-size:15px;letter-spacing:.06em;cursor:pointer}
+.bld-pall:hover{background:var(--ink);color:var(--paper)}
+.bld-pall:disabled{opacity:.5;cursor:default}
+.bld-pnote{margin:8px 0 0;font-size:14px;font-style:italic;color:var(--muted)}
+.bld-checker{position:fixed;left:-12000px;top:0;width:1000px;height:800px;border:0;visibility:hidden}

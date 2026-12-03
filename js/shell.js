@@ -43,6 +43,8 @@
   var box = el('div', {class: 'srch-box'}, [el('div', {class: 'srch-in'}, [inp, el('button', {type: 'button', class: 'srch-x', 'aria-label': 'Close search', text: '×'})]), res]);
   dlg.appendChild(box);
   d.body.appendChild(dlg);
+  var TYPE_EN = {Introitus: 'Introit', 'Graduale (Responsorium)': 'Gradual', Alleluia: 'Alleluia', Tractus: 'Tract', Sequentia: 'Sequence', Offertorium: 'Offertory', Communio: 'Communion',
+    Hymnus: 'Hymn', Antiphona: 'Antiphon', Responsorium: 'Responsory', 'Responsorium breve': 'Short responsory', Praefatio: 'Preface', Versus: 'Versicle'};
   var loaded = null;
   function loadIndex() {
     if (loaded) return loaded;
@@ -51,11 +53,18 @@
       var add = function (src) { return new Promise(function (res) { var s = el('script', {src: src}); s.onload = res; s.onerror = res; d.head.appendChild(s); }); };
       (window.SEARCH ? Promise.resolve() : add('data/search.js')).then(function () { return window.LIBRARY_IX ? null : add('data/library_ix.js'); }).then(function () {
         var rows = (window.SEARCH || []).slice();
-        (window.LIBRARY_IX || []).forEach(function (c) { rows.push(['Chant', c[1], [c[2], c[3] && /^[1-8]$/.test(c[3]) ? 'mode ' + c[3] : '', c[4]].filter(Boolean).join(' · '), 'library.html#c=' + encodeURIComponent(c[0])]); });
+        // (the book's name without "Dominican version", which every chant would otherwise match: "dominic")
+        (window.LIBRARY_IX || []).forEach(function (c) { rows.push(['Chant', String(c[1] || '').replace(/\\[a-z]+/g, '').replace(/\s+/g, ' '), [TYPE_EN[c[2]] || c[2], c[3] && /^[1-8]$/.test(c[3]) ? 'mode ' + c[3] : '', String(c[4] || '').replace(/,?\s*Dominican version|, transcribed here/, '')].filter(Boolean).join(' · '), 'library.html#c=' + encodeURIComponent(c[0])]); });
         // the psalm-tone tool (psalms.html): the page, every psalm, the Gospel canticles
         rows.push(['Page', 'Psalm tones', 'any psalm or canticle in any Dominican tone; how the psalms are sung', 'psalms.html']);
-        for (var pn = 1; pn <= 150; pn++) rows.push(['Psalm tone', 'Psalm ' + pn, 'set to a Dominican psalm tone', 'psalms.html#ps=' + pn]);
-        [['232', 'Magnificat'], ['231', 'Benedictus'], ['233', 'Nunc dimittis']].forEach(function (c) { rows.push(['Psalm tone', c[1], 'the canticle set to a Dominican psalm tone', 'psalms.html#ps=' + c[0]]); });
+        // the Hours of the Office, today
+        [['Matutinum', 'Matins'], ['Laudes', 'Lauds'], ['Prima', 'Prime'], ['Tertia', 'Terce'], ['Sexta', 'Sext'], ['Nona', 'None'], ['Vespera', 'Vespers'], ['Completorium', 'Compline']].forEach(function (h) {
+          rows.push(['Hour', h[1], h[0] + ' · the Office of today', 'office.html#' + h[0]]);
+        });
+        rows.push(['Page', 'Library', 'every chant, the psalm tones, the rubrics, the Cæremoniale', 'library.html'], ['Page', 'Booklets', 'print the choir, priest, people and readings booklets', 'booklet.html'],
+          ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html']);
+        for (var pn = 1; pn <= 150; pn++) rows.push(['Psalm tone', 'Psalm ' + pn, 'in any of the psalm tones', 'psalms.html#ps=' + pn]);
+        [['232', 'Magnificat'], ['231', 'Benedictus'], ['233', 'Nunc dimittis']].forEach(function (c) { rows.push(['Psalm tone', c[1], 'the canticle in any of the psalm tones', 'psalms.html#ps=' + c[0]]); });
         ok(rows);
       });
     });
@@ -74,56 +83,172 @@
     }
     return dt ? ['Day', 'The Mass of ' + dt, 'Go to that day', 'index.html#&d=' + dt] : null;
   }
+  // ---- a better search (Joseph, 4 Dec 2026: "improve search more with more features"): the English and Latin names of the
+  // feasts and seasons for each other; a word misspelt by one letter; the words found marked; the kinds to filter by, with
+  // their counts; the searches and the pages opened lately; the Hours of the Office as places to go
+  var SYN = {christmas: 'nativitas natali', nativity: 'nativitas', easter: 'pascha paschae resurrectionis', lent: 'quadragesima quadragesimae', advent: 'adventus adventu',
+    pentecost: 'pentecostes', epiphany: 'epiphania', ascension: 'ascensio', 'ash': 'cinerum cineres', ember: 'quatuor temporum', 'palm': 'palmis palmarum',
+    'holy thursday': 'cena domini coena', 'maundy': 'cena domini coena', 'good friday': 'parasceve', 'holy saturday': 'sabbato sancto', mary: 'maria mariae bmv', 'our lady': 'mariae bmv',
+    dominic: 'dominici dominicus', thomas: 'thomae', 'all saints': 'omnium sanctorum', 'all souls': 'defunctorum', requiem: 'defunctorum requiem', dead: 'defunctorum',
+    'corpus christi': 'corporis christi', trinity: 'trinitatis', sunday: 'dominica', vespers: 'vesperae vespera', compline: 'completorium', lauds: 'laudes', matins: 'matutinum'};
+  var KINDS = [['', 'All'], ['Mass', 'Masses'], ['Chant', 'Chants'], ['Rubric', 'Rubrics'], ['Cæremoniale', 'Cæremoniale'], ['Hour', 'Office'], ['Psalm tone', 'Psalms'], ['Page', 'Pages']];
+  var kindNow = '';
+  function lev1(a, b2) {
+    if (a === b2) return true;
+    var la = a.length, lb = b2.length; if (Math.abs(la - lb) > 1) return false;
+    var i = 0, j = 0, e = 0;
+    while (i < la && j < lb) { if (a[i] === b2[j]) { i++; j++; continue; } if (++e > 1) return false; if (la > lb) i++; else if (lb > la) j++; else { i++; j++; } }
+    return e + (la - i) + (lb - j) <= 1;
+  }
+  function fuzzyIn(w, words) { for (var i = 0; i < words.length; i++) { var x = words[i]; if (x.length >= 4 && (lev1(w, x) || (x.length > w.length && lev1(w, x.slice(0, w.length))))) return true; } return false; }
+  function lsJ(k) { try { return JSON.parse(localStorage.getItem(k) || '[]'); } catch (e) { return []; } }
+  function lsPush(k, v, eq, n) { try { var a = lsJ(k).filter(function (x) { return !eq(x, v); }); a.unshift(v); localStorage.setItem(k, JSON.stringify(a.slice(0, n))); } catch (e) {} }
   function search(q) {
     return loadIndex().then(function (ix) {
       var n = norm(q).trim(); if (!n) return [];
-      var toks = n.split(/\s+/), out = [];
+      // the other names of what was asked (Christmas: Nativitas), added as alternatives
+      var syn = []; Object.keys(SYN).forEach(function (k) { if ((' ' + n + ' ').indexOf(' ' + k + ' ') >= 0) syn.push(SYN[k].split(' ')); });
+      // little words left out when there are others (mass for christmas; st thomas: "S. Thomæ"); "st" and "saint" ask for a saint
+      var STOP = /^(the|of|for|a|an|on|in|at|to|mass|feast|day|st|s|saint|sts|saints|my|me|please|show)$/;
+      var all0 = n.split(/\s+/), saint = all0.some(function (w) { return /^(st|s|saint|sts|saints)$/.test(w); });
+      var toks = all0.filter(function (w) { return !STOP.test(w); }); if (!toks.length) toks = all0;
+      var out = [], fz = [], loose = [];
+      var KW = {Answer: 0, Do: 0, Day: 0, Mass: 0, Hour: 0, Page: 1, Kyriale: 1, Chant: 2, Procession: 2, Prayers: 2, 'Psalm tone': 3, Rubric: 4, 'Cæremoniale': 5};
+      // a word asked must begin a word of the row (Joseph, 4 Dec 2026: "more precise"); found only inside a word, the row
+      // is kept apart and shown only when there are few others
+      var starts = function (all, w) { return all.indexOf(w) === 0 || all.indexOf(' ' + w) >= 0 || /^\d/.test(w) && all.indexOf(w) >= 0; };
       ix.forEach(function (r) {
-        var t = norm(r[1]), s = norm(r[2]), k = norm(r[0]), all = t + ' ' + s + ' ' + k;
-        if (!toks.every(function (w) { return all.indexOf(w) >= 0; })) return;
-        var score = (t.indexOf(n) === 0 ? 0 : t.indexOf(n) >= 0 ? 1 : toks.every(function (w) { return t.indexOf(w) >= 0; }) ? 2 : 3) * 10 + Math.min(9, t.length / 20 | 0);
-        out.push([score, r]);
+        var t = norm(r[1]), s2 = norm(r[2]), k = norm(r[0]), all = (t + ' ' + s2 + ' ' + k).replace(/[^a-z0-9]+/g, ' ');
+        var exact = toks.every(function (w) { return starts(all, w); });
+        if (!exact && toks.every(function (w) { return all.indexOf(w) >= 0; })) { loose.push(r); return; }
+        var bySyn = !exact && syn.length && syn.some(function (alts) { return alts.some(function (a2) { return all.indexOf(a2) >= 0; }); }) &&
+          toks.every(function (w) { return all.indexOf(w) >= 0 || Object.keys(SYN).some(function (kk) { return kk.split(' ').indexOf(w) >= 0; }); });
+        if (exact || bySyn) {
+          var score = (t.indexOf(n) === 0 ? 0 : t.indexOf(n) >= 0 ? 1 : toks.every(function (w) { return t.indexOf(w) >= 0; }) ? 2 : 3) * 10 + Math.min(9, t.length / 20 | 0) + (bySyn ? 5 : 0);
+          // a whole word of the title first (dominic: St Dominic before Dominica, Dominican)
+          var tw = ' ' + t.replace(/[^a-z0-9]+/g, ' ') + ' ', sw = ' ' + s2.replace(/[^a-z0-9]+/g, ' ') + ' ';
+          var synW = [].concat.apply([], syn);
+          if (toks.every(function (w) { return tw.indexOf(' ' + w + ' ') >= 0 || tw.indexOf(' ' + w + 'i ') >= 0 || tw.indexOf(' ' + w + 'us ') >= 0; })) score -= 25;
+          else if (synW.some(function (a2) { return tw.indexOf(' ' + a2) >= 0; })) score -= bySyn ? 8 : 18;   // by its other name (Christmas: Nativitas)
+          else if (toks.every(function (w) { return sw.indexOf(' ' + w + ' ') >= 0; })) score -= 12;
+          if (saint && /(^| )(s|b|ss|st|saint)( |$)|^\d+ [a-z]+ s /.test(tw + ' ' + sw)) score -= 15;   // a saint asked for: the saints' days first
+          score += (KW[r[0]] != null ? KW[r[0]] : 3) * 3;   // a Mass or an Hour before a rubric about it
+          var up = (r[1].match(/[A-ZÆŒ]/g) || []).length, lo = (r[1].match(/[a-zæœ]/g) || []).length;
+          if (up > 6 && up > lo && !bySyn) score -= 8;   // a feast the calendar prints in capitals (a greater feast) before the lesser
+          out.push([score, r]);
+        } else if (toks.some(function (w) { return w.length >= 5; })) fz.push([r, all]);
       });
-      out.sort(function (a, b) { return a[0] - b[0]; });
-      var hits = out.slice(0, 40).map(function (x) { return x[1]; }), dh = dateHit(n);
-      // a request or a question (js/ask.js): the answer and the right page first
+      if (out.length < 5) loose.forEach(function (r) { out.push([50, r]); });
+      // nothing found as written: a word misspelt by one letter (Rorrate, Asumption); said so at the top
+      fixedQ = '';
+      if (out.length < 3) fz.forEach(function (x) {
+        var ws = x[1].split(/[^a-z0-9]+/);
+        var ok = toks.every(function (w) { return x[1].indexOf(w) >= 0 || (w.length >= 5 && fuzzyIn(w, ws)); });
+        if (ok) { out.push([60, x[0]]); if (!fixedQ) fixedQ = toks.map(function (w) { if (x[1].indexOf(w) >= 0) return w; for (var i = 0; i < ws.length; i++) if (ws[i].length >= 4 && lev1(w, ws[i])) return ws[i]; return w; }).join(' '); }
+      });
+      out.sort(function (a, b2) { return a[0] - b2[0]; });
+      var hits = out.map(function (x) { return x[1]; }), dh = dateHit(n);
       var asks = [];
       try { if (window.OPAsk) asks = window.OPAsk.parse(q, new Date(), ix); } catch (e) { if (window.console) console.warn('ask', e); }
       if (dh && !asks.length) hits.unshift(dh);
       return asks.concat(hits);
     });
   }
-  var seq = 0, sel = 0;
+  var seq = 0, sel = 0, lastHits = [], fixedQ = '';
+  var kindBar = el('div', {class: 'srch-kinds', role: 'tablist', 'aria-label': 'Kind'});
+  box.insertBefore(kindBar, res);
+  function hl(text, q) {   // the words found, marked
+    var span = el('span'), t = String(text || ''), words = norm(q).split(/\s+/).filter(function (w) { return w.length > 1; });
+    if (!words.length) { span.textContent = t; return span; }
+    var nt = norm(t), marks = [];
+    words.forEach(function (w) { var i = nt.indexOf(w); while (i >= 0) { marks.push([i, i + w.length]); i = nt.indexOf(w, i + w.length); } });
+    if (!marks.length || nt.length !== t.length) { span.textContent = t; return span; }
+    marks.sort(function (a, b2) { return a[0] - b2[0]; });
+    var pos = 0;
+    marks.forEach(function (m) { if (m[0] < pos) return; span.appendChild(d.createTextNode(t.slice(pos, m[0]))); span.appendChild(el('mark', {text: t.slice(m[0], m[1])})); pos = m[1]; });
+    span.appendChild(d.createTextNode(t.slice(pos)));
+    return span;
+  }
+  function drawKinds(hits) {
+    kindBar.innerHTML = '';
+    var c = {}; hits.forEach(function (r) { var k = r[0] === 'Do' || r[0] === 'Answer' ? '' : r[0]; c[k] = (c[k] || 0) + 1; });
+    var shownK = KINDS.filter(function (k) { return !k[0] || c[k[0]]; });
+    kindBar.hidden = !hits.length || shownK.length < 3;
+    shownK.forEach(function (k) {
+      var b2 = el('button', {type: 'button', role: 'tab', class: 'srch-kind' + (kindNow === k[0] ? ' on' : ''), 'aria-selected': String(kindNow === k[0])}, [k[1], k[0] ? el('small', {text: ' ' + c[k[0]]}) : null]);
+      b2.addEventListener('click', function () { kindNow = k[0]; render(lastHits); inp.focus(); });
+      kindBar.appendChild(b2);
+    });
+  }
   function render(hits) {
+    lastHits = hits;
     res.innerHTML = ''; sel = 0;
+    drawKinds(hits);
     if (!hits.length) {
-      if (inp.value.trim()) { res.appendChild(el('p', {class: 'srch-none', text: 'Nothing found.'})); return; }
-      // examples to tap: what the box understands
-      var ex = el('div', {class: 'srch-ex'}, [el('p', {class: 'srch-none', text: 'Ask for a day, a booklet, an Hour, a chant or a rubric. For example:'})]);
-      ['booklets for Sunday', 'Vespers tonight', 'when is Ash Wednesday', 'is there a Credo on Sunday', 'choir booklet Christmas midnight', 'what should I pray now', 'kyrie iv', 'prostration'].forEach(function (x) {
-        var b = el('button', {type: 'button', class: 'srch-pill', text: x});
-        b.addEventListener('click', function () { inp.value = x; inp.dispatchEvent(new Event('input')); inp.focus(); });
-        ex.appendChild(b);
+      kindBar.hidden = true;
+      if (inp.value.trim()) { res.appendChild(el('p', {class: 'srch-none', text: 'Nothing found. Try fewer words, or the Latin or English name.'})); return; }
+      // the searches and pages lately, then examples to tap
+      var rq = lsJ('srchRecent'), rp = lsJ('srchPages');
+      if (rp.length) {
+        res.appendChild(el('div', {class: 'srch-k', text: 'Opened lately'}));
+        rp.slice(0, 5).forEach(function (r) { var a = el('a', {href: r[3], class: 'srch-r', role: 'option'}, [el('b', {text: r[1]}), r[2] ? el('span', {text: r[2]}) : null]); a.addEventListener('click', close); res.appendChild(a); });
+      }
+      var ex = el('div', {class: 'srch-ex'}, [el('p', {class: 'srch-none', text: rq.length ? 'Searched lately:' : 'Ask for a day, a booklet, an Hour, a chant or a rubric. For example:'})]);
+      (rq.length ? rq.slice(0, 6) : ['booklets for Sunday', 'Vespers tonight', 'when is Ash Wednesday', 'is there a Credo on Sunday', 'choir booklet Christmas midnight', 'what should I pray now', 'kyrie iv', 'prostration']).forEach(function (x) {
+        var b2 = el('button', {type: 'button', class: 'srch-pill', text: x});
+        b2.addEventListener('click', function () { inp.value = x; inp.dispatchEvent(new Event('input')); inp.focus(); });
+        ex.appendChild(b2);
       });
+      if (rq.length) { var clr = el('button', {type: 'button', class: 'srch-clear', text: 'Clear'}); clr.addEventListener('click', function () { try { localStorage.removeItem('srchRecent'); localStorage.removeItem('srchPages'); } catch (e) {} render([]); }); ex.appendChild(clr); }
       res.appendChild(ex); return;
     }
-    var last = '';
-    hits.forEach(function (r, i) {
+    if (fixedQ && fixedQ !== norm(inp.value).trim()) res.appendChild(el('p', {class: 'srch-fix'}, ['Nothing for “' + inp.value.trim() + '”: showing ', el('b', {text: fixedQ}), '.']));
+    var list = kindNow ? hits.filter(function (r) { return r[0] === kindNow; }) : hits;
+    // each kind together, the kinds in the order of their best result
+    var ko = []; list.forEach(function (r) { if (ko.indexOf(r[0]) < 0) ko.push(r[0]); });
+    list = [].concat.apply([], ko.map(function (k) { return list.filter(function (r) { return r[0] === k; }); }));
+    // all kinds: the first few of each, and "all N" to see the rest
+    var per = {}, last = '', q = inp.value, shownN = 0;
+    list.forEach(function (r, i) {
       var kind = r[0] === 'Do' ? 'Go to' : r[0];
+      per[kind] = (per[kind] || 0) + 1;
+      if (!kindNow && per[kind] > (r[0] === 'Do' || r[0] === 'Answer' ? 6 : 5)) {
+        if (per[kind] === (r[0] === 'Do' || r[0] === 'Answer' ? 7 : 6)) {
+          var tot = list.filter(function (x) { return x[0] === r[0]; }).length;
+          var more = el('button', {type: 'button', class: 'srch-more', text: 'All ' + tot + ' ' + ((KINDS.filter(function (k) { return k[0] === r[0]; })[0] || [0, kind])[1]).toLowerCase() + ' ›'});
+          more.addEventListener('click', function () { kindNow = r[0]; render(lastHits); inp.focus(); });
+          res.appendChild(more);
+        }
+        return;
+      }
+      if (shownN >= 120) return;
       if (kind !== last) { res.appendChild(el('div', {class: 'srch-k', text: kind})); last = kind; }
-      var a = el('a', {href: r[3], class: 'srch-r' + (r[0] === 'Answer' ? ' srch-ans' : r[0] === 'Do' ? ' srch-do' : ''), role: 'option', id: 'srch-' + i}, [el('b', {text: r[1]}), r[2] ? el('span', {text: r[2]}) : null]);
-      a.addEventListener('click', close);
-      res.appendChild(a);
+      var best = shownN === 0 && r[0] !== 'Answer' && r[0] !== 'Do' && !kindNow;
+      var a = el('a', {href: r[3], class: 'srch-r' + (r[0] === 'Answer' ? ' srch-ans' : r[0] === 'Do' ? ' srch-do' : '') + (best ? ' srch-best' : ''), role: 'option', id: 'srch-' + i}, [el('b', null, [hl(r[1], q)]), r[2] ? el('span', null, [hl(r[2], q)]) : null]);
+      var remember = function () { lsPush('srchRecent', inp.value.trim(), function (x, v) { return x === v; }, 8); lsPush('srchPages', r, function (x, v) { return x[3] === v[3]; }, 8); close(); };
+      a.addEventListener('click', remember);
+      // what one does next with it, at a tap (a Mass: its booklets; an Hour: tomorrow's; a chant: the days it is sung)
+      var acts = [], mk = /^index\.html#([^&]+)/.exec(r[3]);
+      if (r[0] === 'Mass' && mk) acts.push(['Booklets', 'booklet.html#' + mk[1]], ['Choir book', 'booklet.html?b=choir#' + mk[1]]);
+      if (r[0] === 'Hour') { var tm = new Date(Date.now() + 864e5); acts.push(['Tomorrow', r[3] + '&d=' + tm.getFullYear() + '-' + String(tm.getMonth() + 1).padStart(2, '0') + '-' + String(tm.getDate()).padStart(2, '0')]); }
+      if (r[0] === 'Psalm tone') acts.push(['How to sing it', 'psalms.html#how']);
+      var row = acts.length ? el('div', {class: 'srch-row'}, [a, el('span', {class: 'srch-acts'}, acts.map(function (x) { var l = el('a', {href: x[1], text: x[0]}); l.addEventListener('click', remember); return l; }))]) : a;
+      res.appendChild(row); shownN++;
     });
     mark();
   }
   function mark() { var rs = res.querySelectorAll('.srch-r'); rs.forEach(function (a, i) { a.classList.toggle('on', i === sel); }); if (rs[sel]) rs[sel].scrollIntoView({block: 'nearest'}); }
-  inp.addEventListener('input', function () { var my = ++seq; search(inp.value).then(function (h) { if (my === seq) render(h); }); });
+  inp.addEventListener('input', function () { var my = ++seq; if (!inp.value.trim()) kindNow = ''; search(inp.value).then(function (h) { if (my === seq) render(h); }); });
   inp.addEventListener('keydown', function (e) {
     var rs = res.querySelectorAll('.srch-r');
     if (e.key === 'ArrowDown') { sel = Math.min(rs.length - 1, sel + 1); mark(); e.preventDefault(); }
     else if (e.key === 'ArrowUp') { sel = Math.max(0, sel - 1); mark(); e.preventDefault(); }
     else if (e.key === 'Enter' && rs[sel]) { rs[sel].click(); location.href = rs[sel].getAttribute('href'); }
+    else if (e.key === 'Tab' && !kindBar.hidden && kindBar.children.length) {   // Tab: the next kind
+      e.preventDefault();
+      var ks = Array.prototype.map.call(kindBar.children, function (b2, i) { return i; }), cur = Array.prototype.findIndex.call(kindBar.children, function (b2) { return b2.classList.contains('on'); });
+      kindBar.children[(cur + (e.shiftKey ? ks.length - 1 : 1)) % ks.length].click();
+    }
     else if (e.key === 'Escape') close();
   });
   function open(q) { dlg.hidden = false; d.body.classList.add('srch-open'); render([]); loadIndex(); inp.focus();
@@ -231,6 +356,7 @@
     row('Province, diocese, house', function () { return [selText('selProv'), selText('selDioc'), selText('selConv')].filter(Boolean).join(' · ') || 'The whole Order'; },
       ['provField', 'diocField', 'convField'].map(function (id) { return d.getElementById(id); }), 'For the local feasts, patrons, the dedication and title, and the bishop’s name.'),
     row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets for this Mass ›'})]),
+    row('App and offline', function () { return window.OPOffline && OPOffline.saved() ? 'Saved for offline' : ''; }, [window.OPOffline ? OPOffline.card() : null], 'Add the site to your home screen; download it all to use with no connection.'),
     row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : '', themeIn.checked ? 'Night' : ''].filter(Boolean).join(' · '); },
       [el('div', {class: 'rl-sub', text: 'Rubrics'}), segRub, el('p', {class: 'sh-hint', text: 'Basic: brief directions in the text. Full: each opens to the whole rubric.'}),
        sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), edit])]));
@@ -319,13 +445,81 @@
     else mass.querySelectorAll('details.rx[open]').forEach(function (x) { x.open = false; });
   });
   if (load('study') === '1') { chkStudy.checked = true; d.body.classList.add('study'); }
+
+  // ---- who I am, on the page itself (Joseph, 4 Dec 2026: "Role chips", "Language switch", practice mode): one tap to be
+  // the priest, the choir, in the pews, a friar, or to study the whole; the language; the large type of practice mode
+  var who = el('div', {class: 'who hide-print', role: 'toolbar', 'aria-label': 'Who you are and how the Mass is shown'});
+  var WHO = [['priest', 'Priest', 'every prayer and rubric'], ['choir', 'Choir', 'what the choir sings'], ['pews', 'In the pews', 'sing the Ordinary, read the rest'], ['friar', 'Friar', 'with the friars’ rubrics'], ['study', 'Study', 'everything, every rubric open']];
+  var LANGS = [['tap', 'Latin', 'tap a line for its English'], ['both', 'Latin and English', 'side by side'], ['en', 'English', 'where there is a translation']];
+  // a pill that opens a short list (the manner of the Settings chip beside the date)
+  function menuPill(label, items, onPick) {
+    var wrap = el('div', {class: 'who-m'});
+    var btn = el('button', {type: 'button', class: 'who-pill', 'aria-haspopup': 'true', 'aria-expanded': 'false'}, [el('span', {class: 'who-k', text: label}), el('b'), ' ▾']);
+    var list = el('div', {class: 'who-list', role: 'menu', hidden: ''});
+    items.forEach(function (it) {
+      var o = el('button', {type: 'button', role: 'menuitemradio', 'data-v': it[0]}, [el('b', {text: it[1]}), el('small', {text: it[2]})]);
+      o.addEventListener('click', function () { close(); onPick(it[0]); });
+      list.appendChild(o);
+    });
+    function close() { list.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = list.hidden;
+      d.querySelectorAll('.who-list').forEach(function (x) { x.hidden = true; });
+      d.querySelectorAll('.who-pill').forEach(function (x) { x.setAttribute('aria-expanded', 'false'); });
+      list.hidden = !open; btn.setAttribute('aria-expanded', String(open));
+    });
+    d.addEventListener('click', function (e) { if (!wrap.contains(e.target)) close(); });
+    d.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    wrap.appendChild(btn); wrap.appendChild(list);
+    wrap.set = function (v) {
+      var it = items.filter(function (x) { return x[0] === v; })[0];
+      btn.querySelector('b').textContent = it ? it[1] : 'choose';
+      list.querySelectorAll('button').forEach(function (o) { o.setAttribute('aria-checked', String(o.getAttribute('data-v') === v)); });
+    };
+    return wrap;
+  }
+  var whoRoles = menuPill('I am', WHO, function (v) {
+    if (v === 'study') { if (!chkStudy.checked) { chkStudy.checked = true; chkStudy.dispatchEvent(new Event('change')); } }
+    else {
+      if (chkStudy.checked) { chkStudy.checked = false; chkStudy.dispatchEvent(new Event('change')); }
+      pushBtn(roleSeg, v);
+    }
+    setTimeout(whoSync, 80);
+  });
+  var whoLang = menuPill('Reading', LANGS, function (v) { pushBtn(segLang, v); setTimeout(whoSync, 80); });
+  var altarB = el('button', {type: 'button', class: 'who-pill who-altar', 'aria-pressed': 'false', title: 'Practice mode: large type, the screen kept on'}, [el('i', {'aria-hidden': 'true'}), 'Practice']);
+  who.appendChild(whoRoles); who.appendChild(whoLang); who.appendChild(altarB);
+  var mheadEl = d.getElementById('mhead'); if (mheadEl && mheadEl.parentNode) mheadEl.parentNode.insertBefore(who, mheadEl.nextSibling);
+  function whoSync() {
+    whoRoles.set(studyOn() ? 'study' : getRole());
+    var lb = segLang && segLang.querySelector('[aria-checked="true"]'), lv = lb ? lb.getAttribute('data-v') : (window.OPLang ? OPLang.get() : 'tap');
+    whoLang.set(lv || 'tap');
+    var al = d.body.classList.contains('practice'); altarB.setAttribute('aria-pressed', al); altarB.classList.toggle('on', al);
+  }
+  // practice mode (Joseph, 4 Dec 2026: "call it practice mode"): the type larger, the contrast higher, and the screen kept
+  // awake while the page is open
+  var wake = null;
+  function wakeOn(on) {
+    if (!('wakeLock' in navigator)) return;
+    if (on && !wake) navigator.wakeLock.request('screen').then(function (w) { wake = w; w.addEventListener('release', function () { wake = null; }); }).catch(function () {});
+    if (!on && wake) { wake.release().catch(function () {}); wake = null; }
+  }
+  function practice(on) { d.body.classList.toggle('practice', on); store('practice', on ? '1' : ''); wakeOn(on); whoSync(); }
+  altarB.addEventListener('click', function () { practice(!d.body.classList.contains('practice')); });
+  d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible' && d.body.classList.contains('practice')) wakeOn(true); });
+  if (load('practice') === '1') practice(true);
+  if (segLang) new MutationObserver(function () { setTimeout(whoSync, 0); }).observe(segLang, {attributes: true, subtree: true, attributeFilter: ['aria-checked']});
+  sheet.addEventListener('change', function () { setTimeout(whoSync, 150); });
+  setTimeout(whoSync, 300);
   // the chip says who and which Mass: "In the pews · Sung", "Choir · Missa II"
   function chipLabel() {
     var r = getRole(), rn = (ROLES.filter(function (x) { return x[0] === r; })[0] || [])[1];
     var f = curForm(), fn = (FORMS.filter(function (x) { return x[0] === f; })[0] || [])[1];
     var rl = d.querySelector('#mhead .rubric-line'), ky = rl ? (/Missa [IVX]+/.exec(rl.textContent) || [''])[0] : '';
     if (r === 'pews') rn = 'Pews';
-    var bits = r === 'choir' || (!r && !f) ? [rn || 'Choir', ky] : [rn, fn === 'Conventual' ? 'Conv.' : fn];
+    // who I am is on the page now (the pills under the title): the chip says the Mass (Joseph, 4 Dec 2026)
+    var bits = r === 'choir' || (!r && !f) ? [ky || 'Settings'] : [(fn === 'Conventual' ? 'Conventual' : fn) + ' Mass'];
     chip.querySelector('.tm-l').textContent = bits.filter(Boolean).join(' · ') || 'Settings';
   }
   function chips() { initRole(); openAll(); chipLabel(); refreshVals(); }

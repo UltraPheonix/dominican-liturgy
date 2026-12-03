@@ -1410,7 +1410,13 @@
         document.getElementById('bStatus').textContent = (pages.length + 1) + ' pages · ready to print';
         document.body.classList.add('b-ready');
         if (EMBED) { fit(); window.addEventListener('resize', fit); }
-        tell({ready: true, pages: pages.length + 1});
+        // the pages whose text runs past the foot of a column, for the builder's summary (Joseph, 4 Dec 2026)
+        var over = [];
+        Array.prototype.forEach.call(document.querySelectorAll('.b-page'), function (pg, pi) {
+          var bad = Array.prototype.some.call(pg.querySelectorAll('.b-col'), function (c) { var lc = c.lastElementChild; return lc && lc.offsetTop - c.offsetTop + lc.offsetHeight > c.clientHeight + 4; });
+          if (bad) over.push(pi + 1);
+        });
+        tell({ready: true, pages: pages.length + 1, over: over});
         if (AUTOPRINT) setTimeout(function () { window.print(); }, 400);
       });
     }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; tell({error: e.message}); if (window.console) console.error(e); });
