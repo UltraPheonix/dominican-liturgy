@@ -1710,7 +1710,10 @@
       return q;
     }
     var hw = function (at) { if (HW) HW.sections.forEach(function (s, i) { if (s.at === at) q.push({t: 'hw', s: s}); }); };
-    hw('start'); ch('pr'); hw('afterPr');
+    // Ash Wednesday: the blessing and imposition of the ashes before Mass, its chants (parts.pr) inside it (data/ashes.js:
+    // Missale O.P. 1939 pp. 54-56; 1960: Missale O.P. 1965 pp. 39-41; Joseph, 3 Dec 2026)
+    var ASH = window.ASHES && ASHES[state.key] && ASHES[state.key][cal60() ? '1960' : '1939'];
+    hw('start'); if (ASH) ASH.forEach(function (s) { q.push({t: 'hwtext', s: s, n: 'ash'}); }); else ch('pr'); hw('afterPr');
     if (O === 'low' && !m.prophecies) od('chalice');
     if (!m.prophecies && !(HW && HW.noFoot)) od('foot');
     if (O && (parts['in'] || []).length) od('rIn');
@@ -3724,7 +3727,7 @@
   }
   // the Order of Mass section k as the Mass page shows it today (mode, conditions, Requiem, proper Canon, sung lines), unrendered
   function ordoLinesOf(k, it) { var x = {}; Object.keys(it || {}).forEach(function (n) { x[n] = it[n]; }); x.linesOnly = true; return drawOrdo(k, rubricsOf(state.key, state.date), x); }
-  window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, lastGospel39: lastGospel39, lastGospelOf39: lastGospelOf39, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal};
+  window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, lastGospel39: lastGospel39, lastGospelOf39: lastGospelOf39, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal, cal60: function () { return cal60(); }};
 
   window.OPNamesDate = function () { return state.date || null; };   // the Pope's name by the date of the Mass (js/names.js)
   // a link that names the calendar sets it (and it is then remembered, as a choice made on the page would be)

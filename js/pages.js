@@ -154,6 +154,8 @@
     function chipText() { var r = riteSel && riteSel.value === '1909' ? '1909' : '1954'; return 'Office ' + r + (chant && chant.checked ? ' · Chant' : ''); }
     var chip = chipFor(bar, chipText());
     [chant, riteSel].forEach(function (x) { if (x) x.addEventListener('change', function () { chip.querySelector('.tm-l').textContent = chipText(); }); });
+    // office.js sets the rite (from the last visit) after this runs: read it again once it has
+    [0, 300, 1200].forEach(function (t) { setTimeout(function () { chip.querySelector('.tm-l').textContent = chipText(); }, t); });
     shortOnPhone(d.getElementById('dayMeta'));
     // the language switch, put by ui.js above the Hours, goes into Settings
     var segLang = d.querySelector('.seg[data-lang]'), pbar = segLang && segLang.closest('.pagebar');

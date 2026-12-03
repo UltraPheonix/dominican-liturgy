@@ -1,4 +1,36 @@
-# Office helper — state (started 2026-12-03 08:50; updated 09:35)
+# Office helper — state (started 2026-12-03 08:50; stopped 11:15 at Joseph's request)
+
+## RESUME HERE
+- LIVE as v299 (commit 62aa45a): the commons1909-v2 Office work, the psalm fix, fix/h00.json (36 prayers checked on the scans),
+  tools/check/office.py, tools/check/office_page.py. Nothing in data/office1909 or tools/b09/build.py has changed since.
+- NOT APPLIED YET: tools/b09/pending/gate_patch.py. It hides unchecked machine text that isn't clean (Temporale lessons and
+  responsories, TP short propers, san_oratio prayers, commemoration antiphons, and lesson sets with a lesson number twice),
+  using machine_ok() = no stray OCR character and no unknown word, saints' names allowed. This is the rest of TODO A
+  (check: 12 markup, 148 stray, 42 duplicate lessons, 2027-05-03 Matins over 4%). To do:
+  `python3 tools/b09/pending/gate_patch.py && cd tools/b09 && python3 build.py` (~3.5 min); then
+  `python3 tools/check/office.py` (errors should drop to the 'N.' ones);
+  `flock /tmp/browser.lock python3 tools/check/office_page.py` (server on :8765). If TP('oratio_week') coming back None breaks
+  week_oratio, fall back to the placeholder. Then send main the file list.
+- Eye work in progress (not yet in any fix file): prayer crops made by tools/b09/eyetools/ocrop.py for the feasts that now show
+  their Common's prayer (question 3 below). Read and transcribe:
+  v2 1032 BB. Jerome, Valentine et al. (crop cut at the bottom: the prayer continues in the next column/page), v2 1050 Four Crowned,
+  v2 587 Alphonsus Navarrete (cut), v2 590 Sadoc, v2 581 Peter Sanz, v2 625 John & Paul, v2 767 Hippolytus, v2 875 Cornelius &
+  Cyprian (cut), v2 877 Januarius (cut), v2 890 Cosmas & Damian (cut), v2 922 Eustace, v2 954 Denis, v2 886 Our Lady of Mercy,
+  v1 1290 BB. Diana, Cecilia, Amata.
+  Not found by ocrop yet: 05-29 BB. William et Soc. (v2 584), 07-09 SS. John et Soc. (v2 672), 07-11 BB. Ignatius Delgado et Soc.
+  (v2 678), 09-22 Maurice (v2 883), 10-21 Ursula (v2 979), 07-22 Mary Magdalene (v2 694; the prayer on the site looks
+  like Bl. Villana's), 08-05 Our Lady of the Snows (v2 738), 10-24 Raphael (v2 986).
+  Rebuild the crops: `flock /tmp/browser.lock python3 tools/b09/eyetools/ocrop.py v2 1050 coronat` (VOL PAGE STEM) or
+  `tools/b09/eyetools/crop.sh VOL PAGE L|R|F Y0% Y1% [DPI]`; tools/b09/eyetools/findpg.py 'MM-DD|STEM' finds the pages.
+  Write the results into tools/b09/fix/h00.json (or a new h01.json): key = the calendar1909.txt title; 'pages', 'oratio';
+  'at': ['v1','laud'] for memoriae limited by their rubric.
+- Environment after a restart: scans from CMAA (curl Breviarium-1909-1/2-optimized.pdf → /home/claude/dl/b09/b1.pdf, b2.pdf;
+  symlink /tmp/b09/b1.pdf, b2.pdf, v1.pdf, v2.pdf); /tmp/b09/ocr from tools/b09/ocr/*.txt.gz (command at the foot of reocr.sh);
+  gunzip tools/b09/ref/*.gz into /tmp/b09/; Divinum Officium sparse clone at /home/claude/divinumofficium/divinum-officium
+  (`git clone --depth 1 --filter=blob:none --sparse https://github.com/DivinumOfficium/divinum-officium.git` then
+  `git sparse-checkout set web/www/horas/Latin web/www/horas/English`), needed by build.py.
+- Then continue B in the order of the plan below.
+
 
 Scope: office.html (content/markup only; styling = restyle helper), js/office.js, data/office*, tools/b09, tools/office.
 Task from main: TODO.md A (1909 live errors) then B (1909 finish); survey; Office check script (TODO 31). Do NOT push.
@@ -60,10 +92,27 @@ Task from main: TODO.md A (1909 live errors) then B (1909 finish); survey; Offic
 - 07-21 Vespers: commemoration of St Jerome Emiliani takes the antiphon 'In diébus illis: Múlier…' (Magdalene's): comm_ant
   uses the old machine entry; to check.
 
+## Plan for B (order of OFFICE_HANDOFF §3, mapped to TODO B 5-11)
+1. A leftovers: gate machine text (patch ready: /home/claude/b09tools/gate_patch.py — machine_ok() on Temporale lessons,
+   responsories, TP short propers, san_oratio, commemoration antiphons; day_lessons dropped when a lesson number repeats).
+   Apply only after main confirms the push; rebuild; check; browser test.
+2. Saints eye pass (TODO B5 part): gaps Nov 27–Feb 23 (Desponsatio 02-11, Seven Founders 02-17, Aimo 02-21 lessons, Matthias
+   02-24, Zdislava 11-28, 12-31…01-14, octaves), then 02-25 → 11-26 in calendar order (scratch/batches.json); prayers first
+   for the ~240 saints still without a read prayer (fix/h0x.json), then lessons iv-vi legends, then full Offices.
+3. Place the transcribed-but-unplaced pieces (Little Hours chapters, Compline antiphons, blessings, commemorations...).
+4. Commons eye check (TODO B5): every Common vs scan, the 24 doubtful readings, Matins lessons/homilies, 'N.' left (06-09, 06-15).
+5. Proper of Time (TODO B6-B8): Advent (O antiphons, Christmas Vigil) → Christmas–Epiphany (v1 pdf 284–373) → after Epiphany →
+   Septuagesima–Passiontide → Holy Week/Triduum line by line → Easter–Rogations → Ascension–Corpus Christi → Sundays after
+   Trinity with the summer historiae → Ember days, vigils.
+6. Psalter and Ordinary eye check; preces; suffrages; Prime chapter office (Martyrology), Marian antiphons.
+7. Other Offices (TODO B10): BVM, Office of the Dead, St Dominic (v1 1433–1510), special services.
+8. 1909 ranking engine (TODO B9, Rubricae generales v1 pdf 40–70): concurrence, octaves, Saturday BVM, simplex/memoria, transfers.
+9. Clean-up (TODO B11): placeholders out as parts land; tools/check/office.py clean.
+10. Chant (GregoBase Dominican sources first; Jandel 1862 GB 35/36; 1933 books where identical).
+
 ## Questions for Joseph
-1. OK to bring the commons1909-v2 work onto main (unchecked saints' lessons then show 'in preparation')?
-2. Memoriae printed 'In Laudibus' only (Cyriacus 8 Aug, p. 673) / 'In j. Vesperis et Laudibus' (Praxedes, p. 610): the build
-   puts commemorations at Lauds and Vespers. Follow the rubric? (Default if no answer: follow it, once the engine places them.)
-3. Saints whose own prayer has not been read yet (~240, mostly Aug-Dec) fall back to the prayer of their Common (e.g. 'Præsta…
+1. ANSWERED 09:20: yes, commons1909-v2 merged (live v299).
+2. ANSWERED 09:20: yes, a memoria printed 'In Laudibus' is at Lauds only (done with 'at' in the fix files).
+3. OPEN: Saints whose own prayer has not been read yet (~240, mostly Aug-Dec) fall back to the prayer of their Common (e.g. 'Præsta…
    gloriósos Mártyres' for SS. John and Paul, Cosmas and Damian, the Japanese/Tonkin martyrs). The page may print a proper prayer.
    Keep the Common's prayer until each is read (current), or show 'Oratio in præparatione'?

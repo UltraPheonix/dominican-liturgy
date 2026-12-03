@@ -322,7 +322,9 @@
     if (f !== null && f >= 36 && f <= 38) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Processio et Litaniæ', en: 'The Rogation procession with the Litany of the Saints, before Mass', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
     else if (md === '04-25' && (said('Litaniis') || f > 7)) out.push({id: 'proc-rogationes', proc: ['rogationes', 'litaniae'], la: 'Litaniæ majores', en: 'The Greater Litany of St Mark: the procession with the Litany of the Saints, before Mass (as on the Rogation days)', src: 'Processionarium O.P. 1913, pp. 124-130', on: true});
     if ((m.parts.pr || []).length && !HT && key !== 'S0202') {
-      out.push(key === '5aw' ? {id: 'pr', la: 'Benedictio cinerum', en: 'The blessing and imposition of ashes: the antiphons Exaudi nos, Inter vestibulum, Immutemur', src: 'Missale O.P. 1939, p. 70', on: true}
+      // Ash Wednesday: the whole rite (data/ashes.js, drawn as the items 'hwtext' n 'ash' of massSequence; Joseph, 3 Dec 2026)
+      var c60 = !!(api.cal60 && api.cal60()), ash = window.ASHES && ASHES[key];
+      out.push(key === '5aw' ? {id: 'pr', hw: ash ? 'ash' : undefined, la: 'Benedictio cinerum', en: ash ? 'The blessing and imposition of the ashes before Mass: the penitential psalms, the absolution, the blessing, the antiphons Exaudi nos, Inter vestibulum, Immutemur, and the prayer Concede' : 'The blessing and imposition of ashes: the antiphons Exaudi nos, Inter vestibulum, Immutemur', src: ash ? (c60 ? 'Missale O.P. 1965, pp. 39-41' : 'Missale O.P. 1939, pp. 54-56') : 'Missale O.P. 1939, p. 70', on: true}
         : {id: 'pr', la: 'Ante Missam', en: 'Before Mass: ' + (m.note || 'the chants the Missal gives'), src: '', on: true});
     }
     if (HT) HT.forEach(function (sec, n) {

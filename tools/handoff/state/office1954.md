@@ -78,17 +78,30 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
     Semiduplex blesseds dropped in 1962, 38 days of suppressed octaves, BVM Saturdays, moved feasts: Rosary on the 1st Sunday
     of October, St Thomas 8 Mar. 2027, Margaret 19 Jan., Annunciation 6 Apr. 2027, St Vincent, Cathedra Romana 18 Jan. ...).
 
+- STEP 2b, groundwork (2026-12-03, while main pushed; no writes to data/office, js/office.js, office.html):
+  * tools/office/dosrc.py: reader for Divinum Officium source files (sections, '@' inheritance, s/// refs).
+  * The whole 1924 Breviary text layer in the repo: tools/office/b24/text.txt.gz ('=== djvu N' markers; OCR, unchecked)
+    and tools/office/b24/pages.tsv (djvu page -> printed page and running head: Psalter djvu 39-~200, Proprium de Tempore
+    to ~djvu 500, Proprium Sanctorum ~500-~950, Commune pp. 1*-... ~950-1097). Restore per-page files:
+    zcat tools/office/b24/text.txt.gz | awk '/^=== djvu /{f=sprintf("/tmp/b24p/%04d.txt",$3);next}{print > f}'
+  * KEY FINDING: the 1962-based texts are not the 1924/1954 Dominican texts even where the feast is the same. Example: the
+    Rosary. DO (data 2027/10-07) has the hymn "Te gestientem gaudiis", psalms 109... with "Laetare Virgo Mater". The 1924
+    Breviary (djvu 861, p. 1645) has at I Vespers the antiphon "Haec est Regina Virginum" over Laudate pueri etc. (p. 28*),
+    the Responsory "Sumite Psalterium" after the chapter, and the hymn "Caelestis aulae Nuntius". St Francis (djvu 874,
+    p. 1675): DO's I Vespers antiphon has OCR-type slips ("Pater Franciscæ", "requiêvit", "incrêscunt") that the 1924 page
+    does not have. So moving DO's 1962 Offices onto their 1954 days (the plan above) would put 1962 texts on 1954 days. I
+    STOPPED before building that and ask Joseph (Question 4).
+
 ## Doing
-- Step 2b: rebuilding those 162 days. Plan: tools/office/build54.py assembles a day from (1) the data's own blocks where the
-  1954 Office exists on another date of the data (moved feasts), (2) DO's CommuneOP/SanctiOP sources
-  (/home/claude/divinumofficium/divinum-officium/web/www/horas/Latin) for Commons, (3) the 1924 Breviary text (Proprium
-  Sanctorum, read on the page) + M39 Collects for the blesseds absent from DO; commemorations at Lauds/Vespers from orank.js
-  (antiphon/versicle/prayer of each commemorated Office); Compline psalms by orank.completorium.psalms. First case: the Rosary
-  on 3 Oct. 2027.
+- Waiting for Joseph's answer to Question 4; meanwhile nothing is half-done (all files consistent, tests pass).
 
 ## Next
-- Step 2b as above; then the ferial preces at Lauds, Vespers and the little Hours (§ XLII.1: "cum de Feria agitur", every
-  feria outside Paschaltide): text from the 1924 Psalter (on the scan).
+- If Joseph agrees: a tools/b24 pipeline like tools/b09 (1909): extract each Office of the 1924 Breviary (Proprium de
+  Tempore, Sanctorum, Commune, Psalter) from the text layer, eye-check against the page (djvu page images:
+  `ddjvu -format=pnm -page=N file.djvu out.pnm`), apply the supplements 1924-1954 (new feasts in data/kalendar39.js: their
+  Offices from the Missal's Collect + the Common the Kalendarium names, until a later Breviary is found), and generate
+  data/office/YYYY/MM-DD.json from js/orank.js day by day (same format as now, so office.js needs no change).
+- Ferial preces at Lauds, Vespers, little Hours (§ XLII.1) from the 1924 Psalter.
 - TODO 13-17.
 
 ## Questions for Joseph
@@ -102,6 +115,14 @@ Browser/tesseract only under `flock /tmp/browser.lock`. Server: `bash /tmp/srv.s
 3. Compline within octaves: the Ordo 1944 has the psalms of the feria within the octaves of the Ascension, the Sacred Heart,
    SS. Peter and Paul, and Sunday's within Christmas, the Epiphany and Our Lady's octaves; § XII.3 speaks of "integrae
    Octavae Domini". The engine follows the Ordo (the Ascension and the Sacred Heart: feria). Confirm?
+
+4. The 1954 Office on the site is built from Divinum Officium's 1962 Dominican data. Its texts differ from the Dominican
+   Breviary of the 1950s even on unchanged feasts. Example: the Rosary has the 1962 hymn "Te gestientem gaudiis" where the
+   Breviarium S.O.P. 1924 has "Caelestis aulae Nuntius", and it lacks the Vespers responsory "Sumite Psalterium". 162 days
+   also keep a 1962 Office (blesseds dropped in 1962, suppressed octaves). May I rebuild the 1954 Office from the Breviarium
+   S.O.P. 1924 (Theissling; your Drive '346_Breviarium...zip'), eye-checked against the page like the 1909 Office, with the
+   feasts added up to 1954 from the Missal? Is a later Breviarium S.O.P. (1930s-1952) available? It would be closer to 1954.
+   Meanwhile the site keeps the present text with a note on each day that differs.
 
 ## For main (not Joseph)
 - sw.js SHELL: add 'js/orank.js' (office.html now loads data/kalendar39.js, js/mrank.js, js/orank.js).
