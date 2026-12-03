@@ -179,3 +179,12 @@ body.shell .sheet .row-adv { border-style: dashed; }
 body.shell .sheet .side-foot { padding: 10px 18px; color: var(--muted); font-size: 13px; }
 body.shell .sheet .day-alts summary { color: var(--ink); }
 [data-theme=dark] body.shell .sheet select { color-scheme: dark; }
+body.shell .sheet .pmenu { width: 100%; }
+body.shell .sheet .pm-btn { display: none; }
+body.shell .sheet .pm-list, body.shell .sheet .pm-list[hidden] { display: flex; flex-direction: column; position: static; box-shadow: none; border: 0; background: none; padding: 0; gap: 0; min-width: 0; }
+body.shell .sheet .pm-list button { text-align: left; border: 0; border-top: 1px solid var(--line); background: none; color: var(--ink); padding: 12px 2px; font-size: 16px; font-family: inherit; letter-spacing: 0; }
+body.shell .sheet .pm-list button:first-child { border-top: 0; padding-top: 2px; }
+body.shell .sheet .pm-list button::after { content: " \203A"; color: var(--muted); }
+body.shell .sheet .sh-link { padding-top: 10px; border-top: 1px solid var(--line); }
+body.shell .sheet .kyp-row { display: grid; grid-template-columns: 1fr; gap: 8px; }
+body.shell .sheet .field > label { font-family: var(--caps); letter-spacing: .1em; font-size: 13px; color: var(--muted); }
