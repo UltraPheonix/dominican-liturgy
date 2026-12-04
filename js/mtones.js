@@ -224,7 +224,9 @@
   function bare(w) { return w.replace(/[^A-Za-zÀ-ÿæœǽÆŒǼ]/g, ''); }
   function fold(w) { return bare(w).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/ë/g, 'e'); }
   function plain(t) {
-    return String(t || '').replace(/<[^>]+>/g, '').replace(/[{}()\[\]«»“”"‘’^*†✠]/g, '').replace(/\s+[-–—]\s+/g, ', ')
+    // the sign of the cross kept where the priest blesses (Joseph, 4 Dec 2026: the blessings of Holy Week "lose their signs of
+    // crosses at the point of blessing when chanted"): carried as \u0002 on the next syllable, and printed ✠ in the chant
+    return String(t || '').replace(/<[^>]+>/g, '').replace(/\{?✠\}?\s*/g, '\u0002').replace(/[{}()\[\]«»“”"‘’^*†]/g, '').replace(/\s+[-–—]\s+/g, ', ')
       .replace(/\s+/g, ' ').trim();
   }
   // English (BETA): readingProcEn sets EN, and the same formulas then fall on the English stresses (js/entone.js)
@@ -267,7 +269,7 @@
     });
     return out;
   }
-  function out(s, n) { return s.map(function (x, i) { return x.t + '(' + n[i] + ')' + (x.last ? ' ' : ''); }).join('').trim(); }
+  function out(s, n) { return s.map(function (x, i) { return x.t.replace(/\u0002/g, '✠') + '(' + n[i] + ')' + (x.last ? ' ' : ''); }).join('').trim(); }
   function accs(s) { var a = []; s.forEach(function (x, i) { if (x.a) a.push(i); }); return a; }
   function fill(s, v) { return s.map(function () { return v; }); }
   // the last syllable is accented: a monosyllable (not a preposition) or a Hebrew name
