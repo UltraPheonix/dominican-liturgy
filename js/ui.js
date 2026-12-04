@@ -250,6 +250,7 @@
     return c;
   }
   function curtain(name, then, fast) {
+    if (document.documentElement.classList.contains('no-anim')) { then(); return document.createElement('div'); }
     var old = document.querySelector('.pt-curtain'); if (old) old.remove();
     var c = curtainEl(name, false); document.body.appendChild(c);
     try { sessionStorage.setItem('pt', name || ' '); } catch (e) {}
@@ -262,7 +263,7 @@
   }
   window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
-    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About'};
+    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About', 'settings.html': 'Settings'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
   // a link to another page of the site, or a search result: the curtain, then the page
   document.addEventListener('click', function (e) {
@@ -270,7 +271,7 @@
     var a = e.target.closest && e.target.closest('a[href]'); if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
     var u; try { u = new URL(a.getAttribute('href'), location.href); } catch (er) { return; }
     if (u.origin !== location.origin || !/(\.html|\/)$/.test(u.pathname)) return;
-    if (/[?&](embed|print)=1/.test(u.search) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    if (/[?&](embed|print)=1/.test(u.search) || document.documentElement.classList.contains('no-anim') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
     var same = u.pathname === location.pathname, fromSearch = !!a.closest('.srch');
     if (same && (!fromSearch || u.hash === location.hash)) return;   // on this page: no curtain, but for a search result
     var name = a.getAttribute('data-pt') || (fromSearch && a.querySelector('b') ? a.querySelector('b').textContent : '') || PT_NAMES[fileOf(u)] || a.textContent.trim().slice(0, 40);

@@ -230,6 +230,7 @@
       if (!sheet.hidden) [hwRole, hwForm, hwLang, hwRite].forEach(fit);
     }
     var body = el('div', {class: 'tm-body'}, [
+      el('a', {class: 'sh-all', href: 'settings.html', text: 'All settings for the site ›'}),
       hwSent,
       el('div', {hidden: ''}, [RP.roles, RP.forms, segLang, riteSeg].filter(Boolean)),
       group('More', [
@@ -290,6 +291,7 @@
       if (!sheet.hidden) [oBrev, oPriest, oLang, oChant].forEach(fit);
     }
     var body = el('div', {class: 'tm-body'}, [
+      el('a', {class: 'sh-all', href: 'settings.html', text: 'All settings for the site ›'}),
       oSent,
       el('div', {hidden: ''}, [brevSeg, segLang, chant && (chant.closest('label') || chant), priest && (priest.closest('label') || priest)].filter(Boolean)),
       group('More', [
