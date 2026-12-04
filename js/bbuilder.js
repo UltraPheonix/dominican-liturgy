@@ -300,30 +300,37 @@
   });
   // ---- each booklet's pages and whether every page fits (Joseph, 4 Dec 2026: "Booklet builder summary"): the booklet in
   // the preview tells its own; the others are laid out one after another in a hidden frame
-  var checker = null, checkQ = [], checking = '', FIT = {};
+  // the results are kept by the booklet's address: changing the booklet in the preview does not lay the others out again
+  var checker = null, checkQ = [], checking = '', FIT = {}, FITU = {}, checkT = null;
   function fitShow(b, o) {
     FIT[b] = o;
+    if (o && !o.checking && st.key) FITU[bookUrl(b, 'embed')] = o;
     var sp = ui.books.querySelector('.bld-fit[data-b="' + b + '"]'); if (!sp) return;
     if (!o) { sp.textContent = ''; sp.className = 'bld-fit'; return; }
-    if (o.checking) { sp.textContent = 'laying out…'; sp.className = 'bld-fit wait'; return; }
+    if (o.checking) { sp.textContent = 'checking the pages…'; sp.className = 'bld-fit wait'; return; }
     if (o.none) { sp.textContent = 'not available'; sp.className = 'bld-fit'; return; }
+    if (o.late) { sp.textContent = 'open it to check its pages'; sp.className = 'bld-fit'; return; }
     var bad = o.over && o.over.length;
     sp.textContent = o.pages + ' pages' + (bad ? ' · check p. ' + o.over.join(', ') : ' · every page fits');
     sp.className = 'bld-fit ' + (bad ? 'bad' : 'ok');
   }
   function checkReset() {
-    FIT = {}; checkQ = []; checking = '';
-    if (checker) { checker.remove(); checker = null; }
-    chosen().forEach(function (b) { fitShow(b, {checking: true}); });
+    FIT = {}; checkQ = [];
+    chosen().forEach(function (b) { var known = st.key && FITU[bookUrl(b, 'embed')]; fitShow(b, known || {checking: true}); });
+    // a booklet being checked whose address is still wanted goes on; else it stops
+    if (checking && !(chosen().indexOf(checking) >= 0 && FIT[checking] && FIT[checking].checking && checker && checker.src.indexOf(bookUrl(checking, 'embed')) >= 0)) { if (checker) { checker.remove(); checker = null; } checking = ''; }
+    setTimeout(checkNext, 400);
     Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { if (chosen().indexOf(sp.getAttribute('data-b')) < 0) { sp.textContent = ''; sp.className = 'bld-fit'; } });
   }
   function checkNext() {
     if (checking) return;
-    var b = chosen().filter(function (x) { return !FIT[x] || FIT[x].checking; }).filter(function (x) { return x !== P.view; })[0];
+    var b = chosen().filter(function (x) { return !FIT[x] || FIT[x].checking; }).filter(function (x) { return x !== P.view || ready; })[0];
     if (!b || !st.key) return;
     checking = b;
     if (!checker) { checker = el('iframe', {title: 'Laying out the other booklets', 'aria-hidden': 'true', tabindex: '-1', class: 'bld-checker'}); document.body.appendChild(checker); }
     checker.src = bookUrl(b, 'embed');
+    // a booklet that does not answer in four minutes is not waited for
+    clearTimeout(checkT); checkT = setTimeout(function () { if (checking === b) { fitShow(b, {late: true}); checking = ''; checkNext(); } }, 240000);
   }
   window.addEventListener('message', function (e) {
     if (!checker || e.origin !== location.origin || !e.data || !e.data.opBooklet || e.source !== checker.contentWindow) return;

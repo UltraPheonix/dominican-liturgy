@@ -105,18 +105,215 @@
     var NEW_ID = W.id, NEW = W.items.map(function (x) { return [x.t, x.d]; });
     var dl = document.createElement('dialog'); dl.className = 'new-dlg hide-print'; dl.setAttribute('aria-labelledby', 'newTitle');
     dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list"></ul>' +
-      '<div class="new-row"><button type="button" class="new-ok">Got it</button></div>';
+      '<div class="new-row"><button type="button" class="new-tour">Take the tour</button><button type="button" class="new-ok" autofocus>Got it</button></div>';
     dl.querySelector('.new-k').textContent = W.week || 'New on dominicanrite.com'; dl.querySelector('h2').textContent = W.title || 'What’s new';
     var ul = dl.querySelector('.new-list');
     NEW.forEach(function (x) { var li = document.createElement('li'); var b = document.createElement('b'); b.textContent = x[0]; var sp = document.createElement('span'); sp.textContent = x[1]; li.appendChild(b); li.appendChild(sp); ul.appendChild(li); });
     var done = function () { try { localStorage.setItem('seenNew', NEW_ID); sessionStorage.setItem('fbAsked', '1'); } catch (e) {} if (dl.close) dl.close(); dl.remove(); };
     dl.querySelector('.new-ok').addEventListener('click', done);
+    dl.querySelector('.new-tour').addEventListener('click', function () { done(); setTimeout(OPTour.start, 250); });
     dl.addEventListener('cancel', function (e) { e.preventDefault(); done(); });
     dl.addEventListener('click', function (e) { if (e.target === dl) done(); });
     document.body.appendChild(dl);
     setTimeout(function () { if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, 700);
   }
+  // ---- the tour (Joseph, 4 Dec 2026: "a website tour animation on first open with a button somewhere to play again"): a soft
+  // light moves from one part of the page to the next, each with a line on what it is for; Settings and Today play it again
+  // ---- the tour (Joseph, 4 Dec 2026: "a website tour animation on first open with a button somewhere to play again"; "should
+  // explain as much as the user needs to know"; "how to do things"; "take you everywhere and be animated really nicely"): it
+  // goes through the site page by page (Today, the Mass, the Office, Booklets, the library), a soft light moving to each thing
+  // with a line on how to use it; between pages a curtain falls and rises on the next. Settings and Today play it again.
+  function isoToday() { var t = new Date(); return t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0'); }
+  var TPAGES = [
+    {id: 'today', name: 'Today', url: function () { return 'today.html'; }, test: /today\.html$/, steps: [
+      [null, 'Welcome', 'The Mass, the Office and the chant of the Dominican Rite, for every day of the year, from the Order’s own books. This tour takes you round the whole site: tap Next, or use the arrow keys.'],
+      ['.td-day', 'See today’s feast', 'The feast, its colour and its rank, by the calendar you follow (1939 or 1960).'],
+      ['.td-box', 'Ask anything', 'Type a question as you would say it: “Vespers tonight”, “booklets for Sunday”, “when is Ash Wednesday”, a chant, a saint or a rubric. Tap a result to go there.'],
+      ['.td-next', 'Pray the Hour now', 'Tap the Hour to open it, already set for today. Tap the Mass to open it, or Booklets to print it.'],
+      ['.td-week', 'Plan the week', 'Tap any day to open its Mass.'],
+      ['.td .app-card', 'Install it, use it offline', 'Tap “Add to home screen” to open it like an app. Tap “Download everything” once, on Wi-Fi, to use it with no connection.']]},
+    {id: 'mass', name: 'The Mass', url: function () { return 'index.html#&d=' + isoToday(); }, test: /(index\.html|\/)$/, steps: [
+      ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric of the Mass, in Latin and English, with its chant.'],
+      ['.daybar', 'Change the day', 'Tap ‹ or › to go a day back or forward, or tap the date to pick any day.'],
+      ['.who', 'Choose your part and language', 'Tap “I am”: Priest, Choir, In the pews or Friar, and the page shows what you need. Study shows everything. Tap “Reading” for Latin, both, or English.'],
+      ['.who-altar', 'Practise', 'Tap Practice to hide everything but the Mass, in larger type, with the screen kept on. “Exit practice” in the corner brings you back.'],
+      ['#jump', 'Jump to a part', 'Tap a part (Introit, Epistle, Canon…) to go straight to it. The part you are reading is marked as you scroll.'],
+      ['#mass .part .chant', 'Read a chant’s English', 'With Reading set to Latin, tap a passage to show its English underneath; tap again to hide it.'],
+      ['#mass details.rx, #mass .o-rub', 'Open a rubric', 'The red lines are the Missal’s directions. Tap one to read the whole rule, with the book and page it comes from.'],
+      ['.tm-chip, #gearSet', 'Change the Mass', 'Tap here for Settings: Low, Sung, Solemn or Conventual; a votive or requiem; the calendar; your province and house; who is present; the Kyriale and Credo; readings sung in English.']]},
+    {id: 'office', name: 'The Office', url: function () { return 'office.html'; }, test: /office\.html$/, steps: [
+      ['.hours', 'Choose an Hour', 'Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline: tap one. The page opens at the Hour of the clock.'],
+      ['.day-title', 'The Office of the day', 'The feast and its rank, from the Dominican breviary. Change the day with the arrows above, as on the Mass.'],
+      ['#office', 'Pray it', 'Hymns, psalms and antiphons in order, with their chant and the psalm tones, and the English when you want it.']]},
+    {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
+      ['.bld-date', 'Pick the day', 'Choose the day, then the Mass if there is more than one.'],
+      ['.bld-books', 'Print a booklet', 'The choir book, the priest’s missal, the people’s booklet and the chanted readings. Tap a name to see it; Print / PDF to print or save it. Each shows its pages and a ✓ when every page fits.'],
+      ['.bld-pall', 'Print them all', 'One tap prints every booklet, one after another.'],
+      ['.bld-frame', 'See it first', 'The pages exactly as they will print. The options on the left (design, paper, rubrics, the Canon) change it at once.']]},
+    {id: 'lib', name: 'The library', url: function () { return 'library.html'; }, test: /library\.html$/, steps: [
+      ['.lib-nav', 'Everything to look up', 'The chants, the psalm tones, the rubrics of the Missal, the Cæremoniale, the Processionarium, the priest’s prayers and Holy Week.'],
+      ['.lbx-q', 'Find a chant', 'Type a few words of a chant, a day or a saint, in Latin or English.'],
+      ['.lbx-groups', 'Narrow it down', 'Mass propers, the Ordinary, hymns, the Office; then the time of the year, the mode and the book.'],
+      ['.lbx-item', 'Open a chant', 'Its score, its English, the days it is sung, and a button to print it.'],
+      ['.srch-btn', 'Search from any page', 'Tap the magnifying glass (or ⌘K / Ctrl K) and type in English or Latin; a typo is forgiven.'],
+      ['.report-btn', 'Report a mistake', 'Tap “Report an error” at the foot of any page to write to us.'],
+      [null, 'That’s the tour', 'You can play it again any time from Settings, or from the foot of Today. May it serve your prayer.']]}];
+  function tState() { try { return JSON.parse(sessionStorage.getItem('tour') || 'null'); } catch (e) { return null; } }
+  function tSave(o) { try { if (o) sessionStorage.setItem('tour', JSON.stringify(o)); else sessionStorage.removeItem('tour'); } catch (e) {} }
+  function pageIdx() { var p = location.pathname; for (var i = 0; i < TPAGES.length; i++) if (TPAGES[i].test.test(p)) return i; return -1; }
+  var OPTour = window.OPTour = {
+    // from the beginning, on Today
+    start: function () {
+      tSave({p: 0, s: 0});
+      if (pageIdx() !== 0) { curtain('Today', function () { location.href = TPAGES[0].url(); }); return; }
+      OPTour.run(0, 0, false);
+    },
+    run: function (pi, si, fromCurtain) {
+      if (document.querySelector('.tour')) return;
+      var P = TPAGES[pi];
+      var vis = function (sel) { if (!sel) return null; var els = document.querySelectorAll(sel); for (var i = 0; i < els.length; i++) { var r = els[i].getBoundingClientRect(); if (r.width > 4 && r.height > 4 && getComputedStyle(els[i]).visibility !== 'hidden') return els[i]; } return null; };
+      var steps = P.steps.filter(function (t) { return !t[0] || vis(t[0]); });
+      var total = TPAGES.length;
+      var hero = '<svg class="tour-hero" viewBox="0 0 240 64" aria-hidden="true">' + [14, 24, 34, 44].map(function (y, k) { return '<line x1="8" x2="232" y1="' + y + '" y2="' + y + '" style="animation-delay:' + (k * 90) + 'ms"/>'; }).join('') +
+        '<path class="tc" d="M14 18h6v4h-3v14h3v4h-6z" style="animation-delay:380ms"/>' +
+        [[48, 34], [72, 29], [92, 24], [112, 29], [140, 19], [160, 24], [184, 29], [208, 34]].map(function (n, k) { return '<rect x="' + n[0] + '" y="' + (n[1] - 4) + '" width="10" height="8" rx="1.5" style="animation-delay:' + (520 + k * 140) + 'ms"/>'; }).join('') + '</svg>';
+      var root = document.createElement('div'); root.className = 'tour hide-print' + (fromCurtain ? ' from-curtain' : ''); root.setAttribute('role', 'dialog'); root.setAttribute('aria-label', 'Tour of the site');
+      root.innerHTML = '<div class="tour-spot"></div><div class="tour-card" aria-live="polite">' + hero + '<p class="tour-n"></p><h2></h2><p class="tour-t"></p>' +
+        '<div class="tour-pages"></div><div class="tour-dots"></div><div class="tour-row"><button type="button" class="tour-skip">End tour</button><span></span><button type="button" class="tour-back">Back</button><button type="button" class="tour-next">Next</button></div></div>';
+      document.body.appendChild(root);
+      // where in the site: the pages of the tour, this one marked
+      var pg = root.querySelector('.tour-pages');
+      TPAGES.forEach(function (x, k) { var sp = document.createElement('span'); sp.textContent = x.name; if (k === pi) sp.className = 'on'; else if (k < pi) sp.className = 'done'; pg.appendChild(sp); });
+      var spot = root.querySelector('.tour-spot'), card = root.querySelector('.tour-card'), i = Math.min(si, steps.length - 1);
+      steps.forEach(function () { root.querySelector('.tour-dots').appendChild(document.createElement('i')); });
+      var close = function (done) { if (done) { try { localStorage.setItem('tourDone', '1'); } catch (e) {} tSave(null); }
+        root.classList.add('out'); setTimeout(function () { root.remove(); }, 450); document.removeEventListener('keydown', key); window.removeEventListener('resize', place); };
+      var place = function () {
+        var st = steps[i], t = vis(st[0]), vw = window.innerWidth, vh = window.innerHeight;
+        tSave({p: pi, s: i});
+        card.querySelector('.tour-n').textContent = P.name + ' · ' + (i + 1) + ' of ' + steps.length;
+        card.querySelector('h2').textContent = st[1]; card.querySelector('.tour-t').textContent = st[2];
+        Array.prototype.forEach.call(root.querySelectorAll('.tour-dots i'), function (d0, k) { d0.classList.toggle('on', k === i); d0.classList.toggle('past', k < i); });
+        root.querySelector('.tour-back').hidden = i === 0 && pi === 0;
+        var last = i === steps.length - 1;
+        root.querySelector('.tour-next').textContent = last ? (pi < total - 1 ? 'Next: ' + TPAGES[pi + 1].name + ' ›' : 'Finish') : (i === 0 && pi === 0 ? 'Start the tour' : 'Next');
+        card.classList.remove('in'); void card.offsetWidth; card.classList.add('in');
+        if (!t) { spot.style.cssText = 'left:' + vw / 2 + 'px;top:' + vh / 2 + 'px;width:0;height:0'; card.style.cssText = 'left:50%;top:50%;transform:translate(-50%,-50%)'; card.classList.add('mid'); return; }
+        card.classList.remove('mid');
+        var r = t.getBoundingClientRect();
+        if (r.top < 70 || r.top > vh * 0.55) { try { t.scrollIntoView({block: r.height > vh * 0.5 ? 'start' : 'center', behavior: 'smooth'}); } catch (e) { t.scrollIntoView(); } }
+        setTimeout(function () {
+          var r2 = t.getBoundingClientRect(), pad = 8;
+          var h = Math.min(r2.height, vh * 0.42);   // a great block (the Office, the preview): its top only
+          spot.style.cssText = 'left:' + (r2.left - pad) + 'px;top:' + (r2.top - pad) + 'px;width:' + (r2.width + 2 * pad) + 'px;height:' + (h + 2 * pad) + 'px';
+          var cw = Math.min(360, vw - 24);
+          card.style.width = cw + 'px'; var ch = card.offsetHeight || 220;
+          var below = r2.top + h + pad + 14 + ch < vh - 8, above = r2.top - pad - 14 - ch > 8;
+          var top = below ? r2.top + h + pad + 14 : above ? r2.top - pad - 14 - ch : vh - ch - 16;
+          var left = Math.min(Math.max(12, r2.left + r2.width / 2 - cw / 2), vw - cw - 12);
+          // beside it, where there is no room above or below (a tall column): to the right, or the left
+          if (!below && !above) { if (r2.right + 20 + cw < vw) { left = r2.right + 20; top = Math.min(Math.max(12, r2.top), vh - ch - 12); } else if (r2.left - 20 - cw > 0) { left = r2.left - 20 - cw; top = Math.min(Math.max(12, r2.top), vh - ch - 12); } }
+          top = Math.min(Math.max(12, top), vh - ch - 12);
+          card.style.cssText = 'left:' + left + 'px;top:' + top + 'px;width:' + cw + 'px';
+        }, r.top < 70 || r.top > vh * 0.55 ? 450 : 0);
+      };
+      var nextPage = function () {
+        if (pi >= total - 1) { close(true); return; }
+        tSave({p: pi + 1, s: 0});
+        root.classList.add('leave');
+        curtain(TPAGES[pi + 1].name, function () { location.href = TPAGES[pi + 1].url(); });
+      };
+      var prevPage = function () { if (pi === 0) return; tSave({p: pi - 1, s: 99}); curtain(TPAGES[pi - 1].name, function () { location.href = TPAGES[pi - 1].url(); }); };
+      var go = function (n) { if (n >= steps.length) { nextPage(); return; } if (n < 0) { prevPage(); return; } i = n; place(); };
+      var key = function (e) { if (e.key === 'Escape') close(true); else if (e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); go(i + 1); } else if (e.key === 'ArrowLeft') go(i - 1); };
+      root.querySelector('.tour-next').addEventListener('click', function () { go(i + 1); });
+      root.querySelector('.tour-back').addEventListener('click', function () { go(i - 1); });
+      root.querySelector('.tour-skip').addEventListener('click', function () { close(true); });
+      document.addEventListener('keydown', key); window.addEventListener('resize', place);
+      spot.style.cssText = 'left:' + window.innerWidth / 2 + 'px;top:' + window.innerHeight / 2 + 'px;width:0;height:0';
+      requestAnimationFrame(function () { root.classList.add('on'); go(i); setTimeout(function () { root.querySelector('.tour-next').focus(); }, 60); });
+    },
+    // a button that plays it again (Settings, Today)
+    button: function (cls) { var b = document.createElement('button'); b.type = 'button'; b.className = cls || 'tour-again'; b.textContent = 'Take the tour'; b.addEventListener('click', function () {
+      var sh = document.getElementById('sheet'); if (sh && !sh.hidden) { var x = document.getElementById('sheetX'); if (x) x.click(); }
+      setTimeout(OPTour.start, 250); }); return b; }
+  };
+  // between two pages: a curtain falls, names the next page, and rises on it (the next page lifts it: .from-curtain)
+  // ---- between pages: a curtain falls, names the page one is going to, and rises on it (Joseph, 4 Dec 2026: "I love that
+  // animation between pages, add it for when you go between pages normally, clean it up a bit, and also do it for search").
+  // The new page is covered from its first paint (the line in each page's head: html.pt-in) and uncovered once it is drawn.
+  var CROSS = '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="2" width="6" height="36" rx="1"/><rect x="2" y="17" width="36" height="6" rx="1"/></svg>';
+  function curtainEl(name, on) {
+    var c = document.createElement('div'); c.className = 'pt-curtain hide-print' + (on ? ' on' : '');
+    c.innerHTML = '<div class="pt-in">' + CROSS + '<span class="pt-name"></span><i class="pt-bar"></i></div>';
+    c.querySelector('.pt-name').textContent = name || '';
+    return c;
+  }
+  function curtain(name, then, fast) {
+    var old = document.querySelector('.pt-curtain'); if (old) old.remove();
+    var c = curtainEl(name, false); document.body.appendChild(c);
+    try { sessionStorage.setItem('pt', name || ' '); } catch (e) {}
+    requestAnimationFrame(function () { requestAnimationFrame(function () { c.classList.add('on'); }); });
+    setTimeout(then, fast ? 300 : 520);
+    return c;
+  }
+  function lift(c, delay) {
+    setTimeout(function () { c.classList.add('lift'); setTimeout(function () { c.remove(); }, 520); }, delay || 0);
+  }
+  window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
+  var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
+    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About'};
+  function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
+  // a link to another page of the site, or a search result: the curtain, then the page
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href]'); if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+    var u; try { u = new URL(a.getAttribute('href'), location.href); } catch (er) { return; }
+    if (u.origin !== location.origin || !/(\.html|\/)$/.test(u.pathname)) return;
+    if (/[?&](embed|print)=1/.test(u.search) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    var same = u.pathname === location.pathname, fromSearch = !!a.closest('.srch');
+    if (same && (!fromSearch || u.hash === location.hash)) return;   // on this page: no curtain, but for a search result
+    var name = a.getAttribute('data-pt') || (fromSearch && a.querySelector('b') ? a.querySelector('b').textContent : '') || PT_NAMES[fileOf(u)] || a.textContent.trim().slice(0, 40);
+    name = name.replace(/^\d+ [A-Za-z]+\.? — /, '').replace(/\s+/g, ' ').trim();
+    if (name.length > 46) name = name.slice(0, 44).replace(/\s+\S*$/, '') + '…';
+    e.preventDefault();
+    var c = curtain(name, function () {
+      // the Mass page reads its address only when it opens: there, the page is opened anew
+      if (same && /^(index\.html)?$/.test(fileOf(u))) { location.href = u.href; location.reload(); return; }
+      if (same) { try { sessionStorage.removeItem('pt'); } catch (er) {} location.href = u.href; window.scrollTo(0, 0); lift(c, 380); }
+      else location.href = u.href;
+    }, true);
+  }, false);
+  // this page, come to through the curtain: uncover it once it is drawn
+  (function () {
+    var name = null; try { name = sessionStorage.getItem('pt'); sessionStorage.removeItem('pt'); } catch (e) {}
+    if (!name) { document.documentElement.classList.remove('pt-in'); return; }
+    var c = curtainEl(name.trim(), true);
+    var add = function () { document.body.appendChild(c); document.documentElement.classList.remove('pt-in'); };
+    if (document.body) add(); else document.addEventListener('DOMContentLoaded', add);
+    var st = tState(), tourHere = st && pageIdx() === st.p;
+    var up = function () { lift(c, tourHere ? 500 : 120); if (tourHere) setTimeout(function () { var s2 = tState(); if (s2) OPTour.run(s2.p, s2.s || 0, true); }, 650); };
+    if (document.readyState === 'complete') up(); else window.addEventListener('load', up);
+    setTimeout(function () { if (c.isConnected && !c.classList.contains('lift')) lift(c); }, 3500);   // never kept covered
+  })();
+  // back to a page from the browser's cache: no curtain left down
+  window.addEventListener('pageshow', function (e) { if (e.persisted) Array.prototype.forEach.call(document.querySelectorAll('.pt-curtain'), function (x) { x.remove(); }); });
+  // a tour under way, on a page opened without the curtain (a reload)
+  (function () {
+    var st = tState(); if (!st || pageIdx() !== st.p || document.querySelector('.pt-curtain')) return;
+    window.addEventListener('load', function () { if (!document.querySelector('.tour') && !document.querySelector('.pt-curtain')) setTimeout(function () { OPTour.run(st.p, st.s || 0, false); }, 600); });
+  })();
   function feedback() {
+    if (tState()) return;   // a tour under way
+    // the first visit of all: the tour (the list of what is new is then not needed until the next one)
+    var first = false; try { first = !localStorage.getItem('tourDone') && !localStorage.getItem('seenNew'); } catch (e) {}
+    // (on Today, where the site opens: a link to a Mass opened from outside is not taken away; not under automation)
+    if (first && !navigator.webdriver && pageIdx() === 0 && !/[?&](embed|print|autoprint)=1/.test(location.search) && window.self === window.top) {
+      try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {}
+      fetch('data/whatsnew.json', {cache: 'no-store'}).then(function (r) { return r.json(); }).then(function (W) { try { localStorage.setItem('seenNew', W.id); } catch (e) {} }).catch(function () {});
+      setTimeout(OPTour.start, 1200);
+      return;
+    }
     whatsNew();   // the list of what is new, when there is a new one: the feedback card then waits for another visit
     // on every visit (Joseph, 3 Dec 2026, 23:40), once: closed, it stays closed until the site is next opened
     try { if (sessionStorage.getItem('fbAsked')) return; } catch (e) { return; }

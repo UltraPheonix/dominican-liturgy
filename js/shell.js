@@ -243,7 +243,7 @@
     var rs = res.querySelectorAll('.srch-r');
     if (e.key === 'ArrowDown') { sel = Math.min(rs.length - 1, sel + 1); mark(); e.preventDefault(); }
     else if (e.key === 'ArrowUp') { sel = Math.max(0, sel - 1); mark(); e.preventDefault(); }
-    else if (e.key === 'Enter' && rs[sel]) { rs[sel].click(); location.href = rs[sel].getAttribute('href'); }
+    else if (e.key === 'Enter' && rs[sel]) { e.preventDefault(); rs[sel].click(); }   // the link's own click: the curtain, then the page (js/ui.js)
     else if (e.key === 'Tab' && !kindBar.hidden && kindBar.children.length) {   // Tab: the next kind
       e.preventDefault();
       var ks = Array.prototype.map.call(kindBar.children, function (b2, i) { return i; }), cur = Array.prototype.findIndex.call(kindBar.children, function (b2) { return b2.classList.contains('on'); });
@@ -359,7 +359,7 @@
     row('App and offline', function () { return window.OPOffline && OPOffline.saved() ? 'Saved for offline' : ''; }, [window.OPOffline ? OPOffline.card() : null], 'Add the site to your home screen; download it all to use with no connection.'),
     row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : '', themeIn.checked ? 'Night' : ''].filter(Boolean).join(' · '); },
       [el('div', {class: 'rl-sub', text: 'Rubrics'}), segRub, el('p', {class: 'sh-hint', text: 'Basic: brief directions in the text. Full: each opens to the whole rubric.'}),
-       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), edit])]));
+       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), edit, window.OPTour ? OPTour.button() : null])]));
   var keep = el('div', {hidden: ''});
   [segForm, d.getElementById('selOrdo')].forEach(function (x) { if (x) keep.appendChild(x.closest('.field') && x.id === 'selOrdo' ? x.closest('.field') : x); });
   body.appendChild(keep);
@@ -505,7 +505,17 @@
     if (on && !wake) navigator.wakeLock.request('screen').then(function (w) { wake = w; w.addEventListener('release', function () { wake = null; }); }).catch(function () {});
     if (!on && wake) { wake.release().catch(function () {}); wake = null; }
   }
-  function practice(on) { d.body.classList.toggle('practice', on); store('practice', on ? '1' : ''); wakeOn(on); whoSync(); }
+  // (Joseph, 4 Dec 2026: "The practice button should take away all UI elements besides the mass at hand"): only the Mass
+  // shows, with one small button to leave
+  var exitP = el('button', {type: 'button', class: 'practice-exit hide-print', title: 'Leave practice mode'}, [el('i', {'aria-hidden': 'true'}), 'Exit practice']);
+  exitP.addEventListener('click', function () { practice(false); });
+  d.body.appendChild(exitP);
+  function practice(on) {
+    d.body.classList.toggle('practice', on); store('practice', on ? '1' : ''); wakeOn(on); whoSync();
+    // the font is larger: the chants are drawn again to the new width of the column
+    if (window.ProprOP && ProprOP.redraw) { var y = window.scrollY; setTimeout(function () { ProprOP.redraw(); window.scrollTo(0, y); }, 30); }
+  }
+  d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && d.body.classList.contains('practice') && !d.querySelector('dialog[open]') && (d.getElementById('sheet') || {}).hidden !== false) practice(false); });
   altarB.addEventListener('click', function () { practice(!d.body.classList.contains('practice')); });
   d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible' && d.body.classList.contains('practice')) wakeOn(true); });
   if (load('practice') === '1') practice(true);

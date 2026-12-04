@@ -57,6 +57,7 @@
   var cal = d.getElementById('tdCal');
   cal.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar. '));
   cal.appendChild(el('a', {href: massHref(today), text: 'Change it in the Mass’s Settings'}));
+  if (window.OPTour) { cal.appendChild(d.createTextNode(' · ')); cal.appendChild(OPTour.button()); }   // the tour again
 
   // ---- the question box: typing opens the site's search with the words
   var q = d.getElementById('tdQ');

@@ -766,7 +766,21 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 .who-list button[aria-checked="true"]::before { content: '✓'; position: absolute; left: 10px; top: 8px; color: var(--rubric); }
 @media (max-width: 600px) { .who { gap: 6px; margin: 0 0 12px; } .who-pill { padding: 5px 10px; font-size: 13px; } .who-pill .who-k { display: none; } }
 @media print { .who { display: none !important; } }
-/* practice mode: larger type, black on white, nothing that moves */
+/* practice mode: only the Mass (Joseph, 4 Dec 2026): no bars, no menus, no strips; a small button to leave */
+body.practice .top, body.practice .daybar, body.practice .day-alts, body.practice .who, body.practice .jump, body.practice .massbar,
+body.practice .rubopts, body.practice .report-btn, body.practice .site-foot, body.practice .tm-chip, body.practice #mhead .rubric-line,
+body.practice .sw-toast, body.practice .off-mark, body.practice .sheet, body.practice .sheet-back { display: none !important; }
+body.shell.practice, html.rail-closed body.shell.practice { padding: 0 !important; }
+body.shell.practice #mass { padding-right: 0; }
+body.practice .content > .inner { max-width: 880px; margin: 0 auto; padding-top: 28px; }
+.practice-exit { display: none; }
+body.practice .practice-exit { display: inline-flex; align-items: center; gap: 7px; position: fixed; top: calc(12px + env(safe-area-inset-top)); right: 14px; z-index: 70;
+  border: 1px solid var(--line); background: color-mix(in srgb, var(--card) 92%, transparent); color: var(--muted); border-radius: 999px; padding: 6px 13px;
+  font: 13.5px/1 var(--caps); letter-spacing: .08em; cursor: pointer; opacity: .55; transition: opacity .2s; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+body.practice .practice-exit:hover, body.practice .practice-exit:focus-visible { opacity: 1; color: var(--rubric); border-color: var(--rubric); }
+body.practice .practice-exit i { width: 8px; height: 8px; border-radius: 50%; background: var(--rubric); }
+@media print { .practice-exit { display: none !important; } }
+/* and the type larger, black on white */
 body.practice { --muted: #3b3631; }
 body.practice #mass { font-size: 125%; }
 body.practice #mass .la, body.practice #mass .o-la, body.practice #mass p { color: #000; }
@@ -833,3 +847,4 @@ body.pg-today .td-day, body.pg-today .td-ask { align-self: center; }
   .td-tiles, .td-next { grid-template-columns: 1fr 1fr; gap: 10px; }
   .td-next .td-nm { grid-column: 1 / -1; }
 }
+.who { width: fit-content; max-width: 100%; }

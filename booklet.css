@@ -326,3 +326,5 @@ body.bks-disegno{--gold:#1c1c1c;--deep:#6b645a;--harkins:transparent}
 .bld-pall:disabled{opacity:.5;cursor:default}
 .bld-pnote{margin:8px 0 0;font-size:14px;font-style:italic;color:var(--muted)}
 .bld-checker{position:fixed;left:-12000px;top:0;width:1000px;height:800px;border:0;visibility:hidden}
+.bld-fit.wait::before{content:'';display:inline-block;width:9px;height:9px;margin-right:6px;border:1.5px solid currentColor;border-right-color:transparent;border-radius:50%;vertical-align:-1px;animation:bldSpin .8s linear infinite}
+@keyframes bldSpin{to{transform:rotate(360deg)}}

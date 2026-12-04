@@ -236,7 +236,7 @@
         row('Chants', function () { return [selText('selOrd').replace(/\s*\(.*\)$/, ''), load('readEn') === '1' ? 'Readings in English' : ''].filter(Boolean).join(' · '); }, [field('selOrd'), d.getElementById('kypField'), readEnSw()]),
         pm ? row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets ›'})]) : null,
         window.OPOffline ? row('App and offline', function () { return OPOffline.saved() ? 'Saved for offline' : ''; }, [OPOffline.card()]) : null,
-        row('Display', function () { return [d.documentElement.getAttribute('data-theme') === 'dark' ? 'Night' : ''].filter(Boolean).join(' · '); }, [nightSw(), edit ? sw('Edit the chants', 'The GABC of each chant, to correct it', edit) : null])])
+        row('Display', function () { return [d.documentElement.getAttribute('data-theme') === 'dark' ? 'Night' : ''].filter(Boolean).join(' · '); }, [window.OPTour ? OPTour.button() : null, nightSw(), edit ? sw('Edit the chants', 'The GABC of each chant, to correct it', edit) : null])])
     ].filter(Boolean));
     ['click', 'change'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(syncHwSent, 120); }); });
     if (chip) chip.addEventListener('click', function () { setTimeout(syncHwSent, 60); });
