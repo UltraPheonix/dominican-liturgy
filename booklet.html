@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dominican Rite — Booklets</title>
   <meta name="robots" content="noindex">
-  <script>try{if(localStorage.getItem('theme')==='dark'&&!/[?&]b=/.test(location.search))document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+  <script>try{if(matchMedia('(prefers-color-scheme: dark)').matches&&!/[?&]b=/.test(location.search))document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
   <script>window.__bkHash = location.hash;   /* the builder's own choices, before js/app.js rewrites the address */</script>
   <meta name="description" content="The sung propers, readings and Kyriale of the Dominican Rite Mass for any day, in square notation, from the Graduale O.P. (1950).">
@@ -115,5 +115,6 @@
   <script src="js/app.js"></script>
 <script src="js/ask.js"></script>
   <script src="js/shell.js"></script>
+<script src="js/settings.js"></script>
 </body>
 </html>

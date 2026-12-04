@@ -4,8 +4,8 @@
    choice made here is the one the Mass, the Office and the booklets use. */
 (function () {
   'use strict';
-  var d = document, root = d.getElementById('setBody');
-  if (!root) return;
+  var d = document;
+  // build(root, onChange): the groups of settings into root; onChange(key) after each change
   function el(tag, attrs, kids) {
     var e = d.createElement(tag);
     Object.keys(attrs || {}).forEach(function (k) { if (attrs[k] == null) return; if (k === 'text') e.textContent = attrs[k]; else if (k === 'html') e.innerHTML = attrs[k]; else e.setAttribute(k, attrs[k]); });
@@ -13,7 +13,8 @@
     return e;
   }
   function get(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
-  function put(k, v) { try { if (v === '' || v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+  var changed = null;
+  function put(k, v) { try { if (v === '' || v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} if (changed) changed(k); }
   var saved = el('div', {class: 'set-saved', role: 'status', 'aria-live': 'polite'});
   var savedT = null;
   function done(msg) { saved.textContent = msg || 'Saved'; saved.classList.add('on'); clearTimeout(savedT); savedT = setTimeout(function () { saved.classList.remove('on'); }, 1400); }
@@ -43,6 +44,8 @@
   }
   function group(title, rows) { return el('section', {class: 'set-grp'}, [el('h2', {text: title})].concat(rows)); }
   var html = d.documentElement;
+  function build(root, onChange) {
+  changed = onChange || null;
 
   // ---- you
   var you = group('You', [
@@ -61,15 +64,13 @@
 
   // ---- appearance
   var appear = group('Appearance', [
-    row('Theme', 'Light, or light text on dark for the evening', choice('theme', [['', 'Light'], ['dark', 'Night']], get('theme'), function (v) {
-      put('theme', v); if (v === 'dark') html.setAttribute('data-theme', 'dark'); else html.removeAttribute('data-theme');
-    })),
     row('Text size', 'For the whole site', choice('textSize', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']], get('textSize'), function (v) {
       put('textSize', v); html.classList.remove('ts-l', 'ts-xl'); if (v) html.classList.add('ts-' + v);
     })),
     row('Animations', 'The curtain between pages, the tour’s movement, the chants’ shimmer while they load', toggle('anim', get('anim') !== 'off', function (on) {
       put('anim', on ? '' : 'off'); html.classList.toggle('no-anim', !on);
     })),
+    row('Night', 'Follows your device: dark when your phone or computer is set to dark', el('span', {class: 'set-note', text: html.getAttribute('data-theme') === 'dark' ? 'Dark now' : 'Light now'})),
     row('Practice mode', 'Start the Mass page in practice mode: only the Mass, in larger type, the screen kept on', toggle('practice', get('practice') === '1'))]);
 
   // ---- the Office
@@ -113,5 +114,57 @@
     row('Start again', 'Every setting back to how the site first opens', rst)]);
 
   [you, reading, appear, office, books, app, help, dev].forEach(function (g) { root.appendChild(g); });
-  d.body.appendChild(saved);
+  if (!saved.parentNode) d.body.appendChild(saved);
+  }
+
+  // ---- the site's Settings, always at the foot of the menu (bottom left; on a phone, the gear in the top bar), apart from
+  // each page's own settings, which are in the button at the top right (Joseph, 4 Dec 2026: "The universal settings should
+  // take over the button in the bottom left, and it should always be there. Settings here should affect the whole website.
+  // ... Settings for the mass and stuff should be in the button in the top right")
+  var GEAR = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4L10.6 6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
+  var panel = null, dirty = {};
+  var REDRAW = /^(role|mform|calendar|enMode|readEn|rubrics|study|textSize|practice|officeRite|officeChant|officePriest)$/;
+  function openPanel() {
+    if (!panel) {
+      var back = el('div', {class: 'us-back hide-print'});
+      var inner = el('div', {class: 'us-body'});
+      var x = el('button', {type: 'button', class: 'us-x', 'aria-label': 'Close settings', text: '×'});
+      panel = el('aside', {class: 'us-panel hide-print', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'usTitle'}, [
+        el('div', {class: 'us-head'}, [el('div', null, [el('h2', {id: 'usTitle', text: 'Settings'}), el('small', {text: 'For the whole site, on this device'})]), x]), inner]);
+      build(inner, function (k) { if (REDRAW.test(k)) dirty[k] = 1; });
+      x.addEventListener('click', closePanel); back.addEventListener('click', closePanel);
+      d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel && panel.classList.contains('on')) closePanel(); });
+      panel.back = back;
+      d.body.appendChild(back); d.body.appendChild(panel);
+    }
+    dirty = {};
+    panel.back.hidden = false; panel.hidden = false;
+    requestAnimationFrame(function () { panel.classList.add('on'); panel.back.classList.add('on'); var f = panel.querySelector('.us-x'); if (f) f.focus(); });
+    if (btn) btn.setAttribute('aria-expanded', 'true');
+  }
+  function closePanel() {
+    if (!panel) return;
+    panel.classList.remove('on'); panel.back.classList.remove('on');
+    if (btn) { btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
+    setTimeout(function () { panel.hidden = true; panel.back.hidden = true; }, 280);
+    // what changes how the page is drawn: the page drawn again, where one was
+    if (Object.keys(dirty).length && !/settings\.html$/.test(location.pathname)) { var y = window.scrollY; try { sessionStorage.setItem('usY', String(y)); } catch (e) {} setTimeout(function () { location.reload(); }, 200); }
+  }
+  try { var yy = sessionStorage.getItem('usY'); if (yy) { sessionStorage.removeItem('usY'); window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, +yy); }, 400); }); } } catch (e) {}
+  var btn = null;
+  function wire() {
+    var tools = d.querySelector('.top .top-tools'), inn = d.querySelector('.top .top-in');
+    if (!tools && inn) { tools = el('div', {class: 'top-tools'}); inn.appendChild(tools); }
+    if (tools && !d.getElementById('usBtn')) {
+      btn = el('button', {type: 'button', class: 'us-btn', id: 'usBtn', 'aria-haspopup': 'dialog', 'aria-expanded': 'false', title: 'Settings for the whole site'});
+      btn.innerHTML = GEAR + '<span>Settings</span>';
+      btn.addEventListener('click', openPanel);
+      tools.appendChild(btn);
+    }
+    // the page's own gear in the menu gives way: its settings are in the chip at the top right
+    ['gear', 'gearSet'].forEach(function (id) { var g = d.getElementById(id); if (g) { g.hidden = true; g.style.display = 'none'; } });
+    var root = d.getElementById('setBody'); if (root && !root.firstChild) build(root);
+  }
+  window.OPSettings = {open: function () { wire(); openPanel(); }, close: closePanel, build: build};
+  if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', function () { setTimeout(wire, 0); }); else setTimeout(wire, 0);
 })();

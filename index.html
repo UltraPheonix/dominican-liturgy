@@ -7,7 +7,7 @@
   (function(){try{if(location.hash||/[?&]m\b/.test(location.search)||location.protocol==='file:')return;var r=document.referrer;if(r&&new URL(r).origin===location.origin)return;location.replace('today.html')}catch(e){}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dominican Rite — Mass</title>
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
   <meta name="description" content="The sung propers, readings and Kyriale of the Dominican Rite Mass for any day, in square notation, from the Graduale O.P. (1950).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -134,5 +134,6 @@
   <script src="js/app.js"></script>
 <script src="js/ask.js"></script>
   <script src="js/shell.js"></script>
+<script src="js/settings.js"></script>
 </body>
 </html>

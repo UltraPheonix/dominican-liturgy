@@ -338,7 +338,6 @@
   var selLang = pick('Language', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], function (v) { pushBtn(segLang, v); });
   var selCal = pick('Calendar', [['', '1939'], ['1960', '1960']], function (v) { pushBtn(segCal, v); });
   var sentence = el('p', {class: 'sentence'}, ['I am ', selRole, ' at a ', selForm, ', reading ', selLang, ', by the ', selCal, ' calendar.']);
-  body.appendChild(el('a', {class: 'sh-all', href: 'settings.html', text: 'All settings for the site ›'}));
   body.appendChild(el('section', {class: 'grp grp-sent'}, [sentence, formHint]));
   var hiddenCtl = el('div', {hidden: ''}, [roleSeg, formSeg, segLang, segCal, calHint].filter(Boolean));
   body.appendChild(hiddenCtl);
@@ -357,10 +356,10 @@
     row('Province, diocese, house', function () { return [selText('selProv'), selText('selDioc'), selText('selConv')].filter(Boolean).join(' · ') || 'The whole Order'; },
       ['provField', 'diocField', 'convField'].map(function (id) { return d.getElementById(id); }), 'For the local feasts, patrons, the dedication and title, and the bishop’s name.'),
     row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets for this Mass ›'})]),
-    row('App and offline', function () { return window.OPOffline && OPOffline.saved() ? 'Saved for offline' : ''; }, [window.OPOffline ? OPOffline.card() : null], 'Add the site to your home screen; download it all to use with no connection.'),
-    row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : '', themeIn.checked ? 'Night' : ''].filter(Boolean).join(' · '); },
+    // (the theme follows the device; the app, the tour, the text size and the rest are the site's own Settings, bottom left)
+    row('Display', function () { return [load('rubrics') === 'full' ? 'Full rubrics' : 'Basic rubrics', chkStudyIn.checked ? 'Study' : ''].filter(Boolean).join(' · '); },
       [el('div', {class: 'rl-sub', text: 'Rubrics'}), segRub, el('p', {class: 'sh-hint', text: 'Basic: brief directions in the text. Full: each opens to the whole rubric.'}),
-       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), sw('Night', 'Light text on dark', themeIn), edit, window.OPTour ? OPTour.button() : null])]));
+       sw('Study mode', 'Every rubric of the Mass open in full', chkStudyIn), edit])]));
   var keep = el('div', {hidden: ''});
   [segForm, d.getElementById('selOrdo')].forEach(function (x) { if (x) keep.appendChild(x.closest('.field') && x.id === 'selOrdo' ? x.closest('.field') : x); });
   body.appendChild(keep);
@@ -370,8 +369,6 @@
   if (head) head.textContent = 'Settings';
   headEl.parentNode.insertBefore(body, headEl.nextSibling);
   if (foot) sheet.appendChild(foot);
-  themeIn.checked = d.documentElement.getAttribute('data-theme') === 'dark';
-  themeIn.addEventListener('change', function () { var t = d.getElementById('themeBtn'); if (t) t.click(); else { d.documentElement.setAttribute('data-theme', themeIn.checked ? 'dark' : ''); store('theme', themeIn.checked ? 'dark' : ''); } });
   function refreshVals() { VALS.forEach(function (f) { f(); }); }
   ['change', 'click'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(refreshVals, 60); setTimeout(syncSentence, 120); }); });
   // one gear, one chip: both open this panel (the old gear is wired by ui.js to #sheet)

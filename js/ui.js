@@ -140,11 +140,13 @@
       ['#jump', 'Jump to a part', 'Tap a part (Introit, Epistle, Canon…) to go straight to it. The part you are reading is marked as you scroll.'],
       ['#mass .part .chant', 'Read a chant’s English', 'With Reading set to Latin, tap a passage to show its English underneath; tap again to hide it.'],
       ['#mass details.rx, #mass .o-rub', 'Open a rubric', 'The red lines are the Missal’s directions. Tap one to read the whole rule, with the book and page it comes from.'],
-      ['.tm-chip, #gearSet', 'Change the Mass', 'Tap here for Settings: Low, Sung, Solemn or Conventual; a votive or requiem; the calendar; your province and house; who is present; the Kyriale and Credo; readings sung in English.']]},
+      ['.tm-chip', 'The Mass’s settings', 'Top right: this Mass’s settings. Low, Sung, Solemn or Conventual; another Mass for the day (a votive, a requiem); who is present; the Kyriale and Credo; your province and house.'],
+      ['#usBtn', 'The site’s settings', 'This gear is always here: settings for the whole site. Who you are, language, text size, animations, the calendar, the Office, booklets, the app and offline, and this tour again.']]},
     {id: 'office', name: 'The Office', url: function () { return 'office.html'; }, test: /office\.html$/, steps: [
       ['.hours', 'Choose an Hour', 'Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline: tap one. The page opens at the Hour of the clock.'],
       ['.day-title', 'The Office of the day', 'The feast and its rank, from the Dominican breviary. Change the day with the arrows above, as on the Mass.'],
-      ['#office', 'Pray it', 'Hymns, psalms and antiphons in order, with their chant and the psalm tones, and the English when you want it.']]},
+      ['#office', 'Pray it', 'Hymns, psalms and antiphons in order, with their chant and the psalm tones, and the English when you want it.'],
+      ['.tm-chip', 'The Office’s settings', 'Top right: the breviary (1954 or 1909), Latin or English, the chant in notes, the officiant’s parts, and the day.']]},
     {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
       ['.bld-date', 'Pick the day', 'Choose the day, then the Mass if there is more than one.'],
       ['.bld-books', 'Print a booklet', 'The choir book, the priest’s missal, the people’s booklet and the chanted readings. Tap a name to see it; Print / PDF to print or save it. Each shows its pages and a ✓ when every page fits.'],
@@ -365,31 +367,21 @@
   }
   if (document.readyState !== 'loading') sheetWire(); else document.addEventListener('DOMContentLoaded', sheetWire);
 
-  // Night mode: a moon button in the top bar; remembered per browser. The cappa bar is already dark.
-  var TKEY = 'theme';
-  function theme() { try { return localStorage.getItem(TKEY) === 'dark' ? 'dark' : 'light'; } catch (e) { return 'light'; } }
-  function applyTheme(t) { document.documentElement.setAttribute('data-theme', t); }
+  // Night: as the device is (Joseph, 4 Dec 2026: "dark mode should be toggled by the device that the user is in and whether it
+  // is on dark mode"): the page follows the device's own setting, and changes with it while open. (A booklet stays on paper.)
+  var darkQ = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+  function theme() { return darkQ && darkQ.matches && !/[?&]b=/.test(location.search) ? 'dark' : 'light'; }
+  function applyTheme(t) { if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); else document.documentElement.removeAttribute('data-theme'); }
   // the phone browser's own bar follows the site's bars: cream by day, the night card colour by night
   function themeColor() {
     var m = document.querySelector('meta[name="theme-color"]');
     if (m) m.setAttribute('content', document.documentElement.getAttribute('data-theme') === 'dark' ? '#1a1917' : '#F1EADD');
   }
-  applyTheme(theme()); themeColor();
+  if (!/booklet\.html$/.test(location.pathname) || !/[?&]b=/.test(location.search)) applyTheme(theme());
+  themeColor();
   try { new MutationObserver(themeColor).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']}); } catch (e) {}
-  function themeWire() {
-    var tools = document.querySelector('.top-tools'), inn = document.querySelector('.top .top-in');
-    if (!tools && inn) { tools = document.createElement('div'); tools.className = 'top-tools'; inn.appendChild(tools); }
-    if (!tools || document.getElementById('themeBtn')) return;
-    var b = document.createElement('button');
-    b.type = 'button'; b.id = 'themeBtn'; b.className = 'theme-btn';
-    var mark = function () { var d = theme() === 'dark'; b.setAttribute('aria-pressed', d); b.title = d ? 'Day mode' : 'Night mode'; b.setAttribute('aria-label', b.title);
-      b.innerHTML = d ? '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>'
-        : '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>'; };
-    mark();
-    b.addEventListener('click', function () { var t = theme() === 'dark' ? 'light' : 'dark'; try { localStorage.setItem(TKEY, t); } catch (e) {} applyTheme(t); mark(); });
-    tools.insertBefore(b, tools.firstChild);
-  }
-  if (document.readyState !== 'loading') themeWire(); else document.addEventListener('DOMContentLoaded', themeWire);
+  if (darkQ) { var onDark = function () { applyTheme(theme()); }; if (darkQ.addEventListener) darkQ.addEventListener('change', onDark); else if (darkQ.addListener) darkQ.addListener(onDark); }
+  try { localStorage.removeItem('theme'); } catch (e) {}
 
   // Tap the date at the head of the page: a month calendar opens under it (sets the Options date field, so each page handles it)
   function datePopWire() {

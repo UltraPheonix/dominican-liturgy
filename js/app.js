@@ -1764,6 +1764,10 @@
     var ord = function (k) {
       if (O && STRIP[k] && !(k === 'gl' && !R.gloria) && !(k === 'cr' && !R.credo)) q.push({t: 'ordo', k: STRIP[k]});
       if (O === 'low') { if (k === 'ky' || (k === 'gl' && R.gloria) || (k === 'cr' && R.credo) || k === 'sa' || (k === 'ag' && !m.noAgnus)) q.push({t: 'ordo', k: k + 'Low'}); }
+      // the priest at a sung or solemn Mass says the Kyrie, the Sanctus and the Agnus Dei at the altar while the choir sings
+      // them: the words, not the notes (Joseph, 4 Dec 2026: "The priest also does not need the kyrie chant at the sung mass or
+      // at the solemn mass, remember only give the priest what he needs"); Study shows the chant
+      else if (priestView() && (k === 'ky' || k === 'sa' || (k === 'ag' && !m.noAgnus))) q.push({t: 'ordo', k: k + 'Low'});
       else q.push({t: 'ord', k: k});
     };
     if (HT) {

@@ -230,14 +230,12 @@
       if (!sheet.hidden) [hwRole, hwForm, hwLang, hwRite].forEach(fit);
     }
     var body = el('div', {class: 'tm-body'}, [
-      el('a', {class: 'sh-all', href: 'settings.html', text: 'All settings for the site ›'}),
       hwSent,
       el('div', {hidden: ''}, [RP.roles, RP.forms, segLang, riteSeg].filter(Boolean)),
       group('More', [
         row('Chants', function () { return [selText('selOrd').replace(/\s*\(.*\)$/, ''), load('readEn') === '1' ? 'Readings in English' : ''].filter(Boolean).join(' · '); }, [field('selOrd'), d.getElementById('kypField'), readEnSw()]),
         pm ? row('Print and booklets', function () { return ''; }, [pm, el('a', {href: 'booklet.html', class: 'sh-link', text: 'Make booklets ›'})]) : null,
-        window.OPOffline ? row('App and offline', function () { return OPOffline.saved() ? 'Saved for offline' : ''; }, [OPOffline.card()]) : null,
-        row('Display', function () { return [d.documentElement.getAttribute('data-theme') === 'dark' ? 'Night' : ''].filter(Boolean).join(' · '); }, [window.OPTour ? OPTour.button() : null, nightSw(), edit ? sw('Edit the chants', 'The GABC of each chant, to correct it', edit) : null])])
+        edit ? row('Display', function () { return ''; }, [sw('Edit the chants', 'The GABC of each chant, to correct it', edit)]) : null].filter(Boolean))
     ].filter(Boolean));
     ['click', 'change'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(syncHwSent, 120); }); });
     if (chip) chip.addEventListener('click', function () { setTimeout(syncHwSent, 60); });
@@ -291,12 +289,10 @@
       if (!sheet.hidden) [oBrev, oPriest, oLang, oChant].forEach(fit);
     }
     var body = el('div', {class: 'tm-body'}, [
-      el('a', {class: 'sh-all', href: 'settings.html', text: 'All settings for the site ›'}),
       oSent,
       el('div', {hidden: ''}, [brevSeg, segLang, chant && (chant.closest('label') || chant), priest && (priest.closest('label') || priest)].filter(Boolean)),
       group('More', [
-        row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date]),
-        row('Display', function () { return d.documentElement.getAttribute('data-theme') === 'dark' ? 'Night' : ''; }, [nightSw()])])
+        row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])
     ].filter(Boolean));
     ['click', 'change'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(syncOSent, 120); }); });
     bar.addEventListener('click', function () { setTimeout(syncOSent, 60); });
