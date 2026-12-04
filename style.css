@@ -331,7 +331,7 @@ body:not(.en-tap) .tap-hint { display: none; }
 
 .sheet-back { position: fixed; inset: 0; background: rgba(0,0,0,.35); z-index: 60; }
 .sheet { position: fixed; top: 0; right: 0; bottom: 0; width: min(380px, 100vw); z-index: 61; overflow-y: auto; background: var(--cappa); color: var(--cappa-ink);
-  padding: 0 22px 30px; box-shadow: -8px 0 30px rgba(0,0,0,.25); }
+  padding: 0 calc(22px + env(safe-area-inset-right)) calc(30px + env(safe-area-inset-bottom)) 22px; box-shadow: -8px 0 30px rgba(0,0,0,.25); }
 .sheet[hidden], .sheet-back[hidden] { display: none; }
 .sheet-head { position: sticky; top: 0; background: var(--cappa); display: flex; align-items: center; justify-content: space-between; min-height: 54px;
   font-family: var(--caps); letter-spacing: .12em; font-size: 18px; border-bottom: 1px solid var(--cappa-line); margin-bottom: 6px; z-index: 1; }

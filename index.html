@@ -5,7 +5,7 @@
   <script>/* Today is the home page (design H5): the address with no Mass named, opened from outside the site, goes to Today;
      a link inside the site, a #Mass in the address or ?m keeps the Mass */
   (function(){try{if(location.hash||/[?&]m\b/.test(location.search)||location.protocol==='file:')return;var r=document.referrer;if(r&&new URL(r).origin===location.origin)return;location.replace('today.html')}catch(e){}})();</script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Dominican Rite — Mass</title>
 <script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>

@@ -63,10 +63,13 @@ body.shell #massbar #segForm, body.shell #massbar #segLang { display: none; }
 }
 /* ---- a tab bar on a phone */
 @media (max-width: 999px) {
-  body.shell { padding-bottom: 64px; }
+  /* iPhone (Joe, 4 Dec 2026): the pages use viewport-fit=cover, so the tabs sit above the home bar and clear of the notch on its side */
+  body.shell { padding-bottom: calc(64px + env(safe-area-inset-bottom)); padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
+  body.shell .top { margin: 0 calc(-1 * env(safe-area-inset-right)) 0 calc(-1 * env(safe-area-inset-left));
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left); }
   body.shell .top .nav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; background: var(--cappa); border-top: 1px solid var(--cappa-line);
-    display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; padding-bottom: env(safe-area-inset-bottom); font-size: 13px; letter-spacing: .04em; }
-  body.shell .top .nav a { text-align: center; padding: 14px 0 16px; border: 0; }
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); font-size: 13px; letter-spacing: .04em; }
+  body.shell .top .nav a { text-align: center; padding: 14px 0 calc(16px - min(6px, env(safe-area-inset-bottom))); border: 0; }
   body.shell .top .nav a[aria-current="page"] { color: #fff; box-shadow: inset 0 3px 0 var(--rubric); }
   body.shell .srch-btn .srch-l, body.shell .srch-btn kbd { display: none; }
   body.shell .srch-btn { width: 34px; padding: 0; justify-content: center; }
@@ -910,7 +913,8 @@ html.no-anim .tour-hero rect, html.no-anim .tour-hero .tc { opacity: 1; }
 .us-head small { color: var(--muted); font-style: italic; font-size: 14.5px; }
 .us-x { border: 0; background: none; font-size: 28px; line-height: 1; color: var(--muted); cursor: pointer; width: 36px; height: 36px; border-radius: 50%; }
 .us-x:hover { background: var(--soft); color: var(--ink); }
-.us-body { overflow-y: auto; padding: 14px 16px 40px; flex: 1; -webkit-overflow-scrolling: touch; }
+.us-body { overflow-y: auto; padding: 14px 16px calc(40px + env(safe-area-inset-bottom)); flex: 1; -webkit-overflow-scrolling: touch; }
+.us-panel { padding-left: env(safe-area-inset-left); }
 .us-body .set-grp { padding: 4px 14px; }
 .us-body .set-row { flex-wrap: wrap; }
 .us-body .set-c { flex: 1 1 100%; justify-content: flex-start; }
