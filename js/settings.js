@@ -20,11 +20,12 @@
   function done(msg) { saved.textContent = msg || 'Saved'; saved.classList.add('on'); clearTimeout(savedT); savedT = setTimeout(function () { saved.classList.remove('on'); }, 1400); }
 
   // a row of choices
-  function choice(key, opts, cur, onSet) {
-    var g = el('div', {class: 'set-seg', role: 'radiogroup'});
+  function choice(key, opts, cur, onSet, label) {
+    var g = el('div', {class: 'set-seg', role: 'radiogroup', 'aria-label': label || null});
     opts.forEach(function (o) {
       var b = el('button', {type: 'button', role: 'radio', 'aria-checked': String(cur === o[0]), class: cur === o[0] ? 'on' : null, text: o[1]});
       b.addEventListener('click', function () {
+        if (b.classList.contains('on')) return;
         Array.prototype.forEach.call(g.children, function (x) { x.classList.remove('on'); x.setAttribute('aria-checked', 'false'); });
         b.classList.add('on'); b.setAttribute('aria-checked', 'true');
         if (onSet) onSet(o[0]); else put(key, o[0]);
@@ -34,86 +35,78 @@
     });
     return g;
   }
+  var uid = 0;
   function toggle(key, on, onSet) {
-    var i = el('input', {type: 'checkbox', class: 'set-sw'}); i.checked = on;
+    var i = el('input', {type: 'checkbox', class: 'set-sw', id: 'setSw' + (++uid)}); i.checked = on;
     i.addEventListener('change', function () { if (onSet) onSet(i.checked); else put(key, i.checked ? '1' : '0'); done(); });
     return i;
   }
+  // a setting: its name and a line on what it does, the control beside it (a switch) or under it (a row of choices)
   function row(label, hint, control) {
-    return el('div', {class: 'set-row'}, [el('div', {class: 'set-l'}, [el('b', {text: label}), hint ? el('small', {text: hint}) : null]), el('div', {class: 'set-c'}, [control])]);
+    var sw = control && control.classList && control.classList.contains('set-sw');
+    var name = sw ? el('label', {for: control.id, class: 'set-n', text: label}) : el('b', {class: 'set-n', text: label});
+    return el('div', {class: 'set-row' + (sw ? ' set-row-sw' : '')}, [el('div', {class: 'set-l'}, [name, hint ? el('small', {text: hint}) : null]), el('div', {class: 'set-c'}, [control])]);
+  }
+  // a line that does something (opens, sends, clears): the whole line is the button, a chevron at its end
+  var CHEV = '<svg class="set-chev" width="9" height="15" viewBox="0 0 9 15" aria-hidden="true"><path d="M1.5 1.5 7.5 7.5l-6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function act(label, hint, onClick, href, cls) {
+    var a = el(href ? 'a' : 'button', {class: 'set-act' + (cls ? ' ' + cls : ''), type: href ? null : 'button', href: href || null},
+      [el('span', {class: 'set-l'}, [el('b', {class: 'set-n', text: label}), hint ? el('small', {text: hint}) : null])]);
+    a.insertAdjacentHTML('beforeend', CHEV);
+    if (onClick) a.addEventListener('click', onClick);
+    return a;
   }
   function group(title, rows) { return el('section', {class: 'set-grp'}, [el('h2', {text: title})].concat(rows)); }
   var html = d.documentElement;
+  // Only what holds for the whole site is here (Joseph, 5 Dec 2026: "only settings which apply universally should be in the
+  // universal settings box on the side"). The Mass (I am, the form, the province, rubrics, study, readings in English,
+  // practice), the Office (breviary, chant, the priest's parts) and the booklets (design, rubrics, the Canon) keep theirs
+  // in their own page's Settings, which read and write the same keys.
   function build(root, onChange) {
   changed = onChange || null;
 
-  // ---- you
-  var you = group('You', [
-    row('I am', 'What the Mass page shows you first', choice('role', [['priest', 'Priest'], ['choir', 'Choir'], ['pews', 'In the pews'], ['friar', 'Friar']], get('role'))),
-    row('My usual Mass', 'The form the Mass page opens in', choice('mform', [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']], get('mform') || 'sung')),
-    row('Calendar', 'The Dominican calendar of 1939, or the reformed calendar of 1960', choice('calendar', [['1939', '1939'], ['1960', '1960']], get('calendar') === '1939' ? '1939' : '1960')),
-    row('Province, diocese and house', 'For your local feasts and patrons: set them in a Mass page’s Settings', el('a', {class: 'set-link', href: 'index.html', text: 'Open the Mass ›'}))]);
-
   // ---- reading
-  var langNow = get('enMode') || 'tap';
   var reading = group('Reading', [
-    row('Language', 'Latin (tap a line for its English), both side by side, or English', choice('enMode', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], langNow, function (v) { put('enMode', v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (e) {} })),
-    row('Readings in English', 'Sing the Epistle and Gospel in English on the Dominican tones (beta), on the Mass page and in the booklets', toggle('readEn', get('readEn') === '1')),
-    row('Rubrics', 'Brief directions, or each one open to the whole rule', choice('rubrics', [['', 'Basic'], ['full', 'Full']], get('rubrics'))),
-    row('Study mode', 'Every rubric of the Mass open, and everything shown whoever you are', toggle('study', get('study') === '1'))]);
+    row('Language', 'Latin with the English a tap away, the two side by side, or English', choice('enMode', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], get('enMode') || 'tap', function (v) { put('enMode', v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (e) {} }, 'Language')),
+    row('Calendar', 'The Dominican calendar of 1939, or the reformed calendar of 1960', choice('calendar', [['1939', '1939'], ['1960', '1960']], get('calendar') === '1939' ? '1939' : '1960', null, 'Calendar'))]);
 
   // ---- appearance
+  var mq = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+  var night = el('span', {class: 'set-val'});
+  function nightNow() { night.textContent = html.getAttribute('data-theme') === 'dark' || (mq && mq.matches) ? 'Dark now' : 'Light now'; }
+  nightNow(); if (mq) { if (mq.addEventListener) mq.addEventListener('change', nightNow); else if (mq.addListener) mq.addListener(nightNow); }
   var appear = group('Appearance', [
-    row('Text size', 'For the whole site', choice('textSize', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']], get('textSize'), function (v) {
+    row('Text size', null, choice('textSize', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']], get('textSize'), function (v) {
       put('textSize', v); html.classList.remove('ts-l', 'ts-xl'); if (v) html.classList.add('ts-' + v);
-    })),
-    row('Animations', 'The curtain between pages, the tour’s movement, the chants’ shimmer while they load', toggle('anim', get('anim') !== 'off', function (on) {
+    }, 'Text size')),
+    row('Night', 'Follows your phone or computer', night),
+    row('Animations', 'The curtain between pages, the tour, the chants as they load', toggle('anim', get('anim') !== 'off', function (on) {
       put('anim', on ? '' : 'off'); html.classList.toggle('no-anim', !on);
-    })),
-    row('Night', 'Follows your device: dark when your phone or computer is set to dark', el('span', {class: 'set-note', text: html.getAttribute('data-theme') === 'dark' ? 'Dark now' : 'Light now'})),
-    row('Practice mode', 'Start the Mass page in practice mode: only the Mass, in larger type, the screen kept on', toggle('practice', get('practice') === '1'))]);
-
-  // ---- the Office
-  var office = group('The Office', [
-    row('Breviary', 'The Dominican breviary of 1954, or of 1909', choice('officeRite', [['1954', '1954'], ['1909', '1909']], get('officeRite') === '1909' ? '1909' : '1954')),
-    row('Chant', 'Show the chant of the Office in notes', toggle('officeChant', get('officeChant') === '1')),
-    row('The priest’s parts', 'Show what the officiant says and sings', toggle('officePriest', get('officePriest') === '1'))]);
-
-  // ---- booklets
-  var books = group('Booklets', [
-    row('Design', 'The look of the printed booklets', choice('bkStyle', [['disegno', 'Disegno'], ['classic', 'Classic'], ['fiesole', 'Fiesole'], ['woodcut', 'Woodcut'], ['choirbook', 'Choirbook']], get('bkStyle') || 'disegno')),
-    row('Priest’s rubrics', 'Brief, or the Ritus servandus in full', choice('bkRub', [['basic', 'Basic'], ['full', 'Full']], get('bkRub') === 'basic' ? 'basic' : 'full')),
-    row('The Canon', 'In the book, or in its illuminated border', choice('bkCanon', [['plain', 'In the book'], ['orn', 'Ornamented']], get('bkCanon') || ((get('bkStyle') || 'disegno') === 'disegno' ? 'plain' : 'orn')))]);
+    }))]);
 
   // ---- app and offline
-  var app = group('App and offline', [window.OPOffline ? OPOffline.card() : el('p', {text: 'Not available in this browser.'})]);
+  var app = group('App and offline', [window.OPOffline ? OPOffline.card() : el('p', {class: 'set-note', text: 'Not available in this browser.'})]);
 
   // ---- help
-  var tourB = window.OPTour ? OPTour.button('set-btn') : null;
-  var newB = el('button', {type: 'button', class: 'set-btn', text: 'What’s new'});
-  newB.addEventListener('click', function () { put('seenNew', ''); try { sessionStorage.removeItem('fbAsked'); } catch (e) {} location.reload(); });
   var mail = 'jcampion@friars.providence.edu';
   var help = group('Help', [
-    row('The tour', 'A short walk through the whole site', tourB),
-    row('What’s new', 'This week’s new features', newB),
-    row('Feedback', 'What you like, what you would change, what you would like added', el('a', {class: 'set-btn', href: 'mailto:' + mail + '?subject=' + encodeURIComponent('Feedback on dominicanrite.com'), text: 'Send feedback'})),
-    row('Report an error', 'A mistake in a text, a chant, a rubric or the calendar', el('a', {class: 'set-btn', href: 'mailto:' + mail + '?subject=' + encodeURIComponent('Error on dominicanrite.com'), text: 'Report an error'}))]);
+    window.OPTour ? act('Take the tour', 'A short walk through the whole site', function () { if (panel && panel.classList.contains('on') && closePanel('tour')) return; setTimeout(OPTour.start, 300); }) : null,
+    act('What’s new', 'This week’s new features', function () { put('seenNew', ''); try { sessionStorage.removeItem('fbAsked'); } catch (e) {} location.reload(); }),
+    act('Send feedback', 'What you like, what you would change or add', null, 'mailto:' + mail + '?subject=' + encodeURIComponent('Feedback on dominicanrite.com')),
+    act('Report an error', 'In a text, a chant, a rubric or the calendar', null, 'mailto:' + mail + '?subject=' + encodeURIComponent('Error on dominicanrite.com'))].filter(Boolean));
 
   // ---- this device
-  var clr = el('button', {type: 'button', class: 'set-btn', text: 'Clear'});
-  clr.addEventListener('click', function () { ['srchRecent', 'srchPages', 'libRecent'].forEach(function (k) { put(k, ''); }); done('Cleared'); });
-  var rst = el('button', {type: 'button', class: 'set-btn set-danger', text: 'Reset all settings'});
-  rst.addEventListener('click', function () {
-    if (!window.confirm('Reset every setting on this device to how the site first opens? (Anything downloaded for offline use is kept.)')) return;
-    var keep = {offlineAll: 1, tourDone: 1, seenNew: 1};
-    try { Object.keys(localStorage).forEach(function (k) { if (!keep[k]) localStorage.removeItem(k); }); } catch (e) {}
-    location.reload();
-  });
   var dev = group('This device', [
-    row('History', 'The searches, pages and chants you opened lately', clr),
-    row('Start again', 'Every setting back to how the site first opens', rst)]);
+    act('Clear history', 'The searches, pages and chants you opened lately', function () { ['srchRecent', 'srchPages', 'libRecent'].forEach(function (k) { put(k, ''); }); done('History cleared'); }),
+    act('Reset all settings', 'Everything back to how the site first opens', function () {
+      if (!window.confirm('Reset every setting on this device to how the site first opens? (Anything downloaded for offline use is kept.)')) return;
+      var keep = {offlineAll: 1, tourDone: 1, seenNew: 1};
+      try { Object.keys(localStorage).forEach(function (k) { if (!keep[k]) localStorage.removeItem(k); }); } catch (e) {}
+      location.reload();
+    }, null, 'set-danger')]);
 
-  [you, reading, appear, office, books, app, help, dev].forEach(function (g) { root.appendChild(g); });
+  [reading, appear, app, help, dev].forEach(function (g) { root.appendChild(g); });
+  root.appendChild(el('p', {class: 'set-foot', text: 'The Mass, the Office, Holy Week and the booklets each keep their own settings, under Settings at the top of that page.'}));
   if (!saved.parentNode) d.body.appendChild(saved);
   }
 
@@ -123,14 +116,15 @@
   // ... Settings for the mass and stuff should be in the button in the top right")
   var GEAR = '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.3h-4L10.6 6a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.1 1.6 2 3.5 2.5-1a7.6 7.6 0 0 0 1.7 1l.4 2.6h4l.4-2.6a7.6 7.6 0 0 0 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
   var panel = null, dirty = {};
-  var REDRAW = /^(role|mform|calendar|enMode|readEn|rubrics|study|textSize|practice|officeRite|officeChant|officePriest)$/;
+  var REDRAW = /^(calendar|enMode|textSize)$/;
   function openPanel() {
     if (!panel) {
       var back = el('div', {class: 'us-back hide-print'});
       var inner = el('div', {class: 'us-body'});
-      var x = el('button', {type: 'button', class: 'us-x', 'aria-label': 'Close settings', text: '×'});
+      var x = el('button', {type: 'button', class: 'us-x', 'aria-label': 'Close settings'});
+      x.innerHTML = '<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2 2 12" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
       panel = el('aside', {class: 'us-panel hide-print', role: 'dialog', 'aria-modal': 'true', 'aria-labelledby': 'usTitle'}, [
-        el('div', {class: 'us-head'}, [el('div', null, [el('h2', {id: 'usTitle', text: 'Settings'}), el('small', {text: 'For the whole site, on this device'})]), x]), inner]);
+        el('div', {class: 'us-grip', 'aria-hidden': 'true'}), el('div', {class: 'us-head'}, [el('div', null, [el('h2', {id: 'usTitle', text: 'Settings'}), el('small', {text: 'For the whole site, on this device'})]), x]), inner]);
       build(inner, function (k) { if (REDRAW.test(k)) dirty[k] = 1; });
       x.addEventListener('click', closePanel); back.addEventListener('click', closePanel);
       d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel && panel.classList.contains('on')) closePanel(); });
@@ -142,14 +136,18 @@
     requestAnimationFrame(function () { panel.classList.add('on'); panel.back.classList.add('on'); var f = panel.querySelector('.us-x'); if (f) f.focus(); });
     if (btn) btn.setAttribute('aria-expanded', 'true');
   }
-  function closePanel() {
-    if (!panel) return;
+  // closePanel('tour'): closed for the tour, which then starts (after the page is drawn again, if it must be)
+  function closePanel(why) {
+    if (!panel) return false;
+    var tour = why === 'tour';
     panel.classList.remove('on'); panel.back.classList.remove('on');
-    if (btn) { btn.setAttribute('aria-expanded', 'false'); btn.focus(); }
+    if (btn) { btn.setAttribute('aria-expanded', 'false'); if (!tour) btn.focus(); }
     setTimeout(function () { panel.hidden = true; panel.back.hidden = true; }, 280);
     // what changes how the page is drawn: the page drawn again, where one was
-    if (Object.keys(dirty).length && !/settings\.html$/.test(location.pathname)) { var y = window.scrollY; try { sessionStorage.setItem('usY', String(y)); } catch (e) {} setTimeout(function () { location.reload(); }, 200); }
+    if (Object.keys(dirty).length && !/settings\.html$/.test(location.pathname)) { var y = window.scrollY; try { sessionStorage.setItem('usY', String(y)); if (tour) sessionStorage.setItem('usTour', '1'); } catch (e) {} setTimeout(function () { location.reload(); }, 200); return true; }
+    return false;
   }
+  try { if (sessionStorage.getItem('usTour')) { sessionStorage.removeItem('usTour'); window.addEventListener('load', function () { setTimeout(function () { if (window.OPTour) OPTour.start(); }, 600); }); } } catch (e) {}
   try { var yy = sessionStorage.getItem('usY'); if (yy) { sessionStorage.removeItem('usY'); window.addEventListener('load', function () { setTimeout(function () { window.scrollTo(0, +yy); }, 400); }); } } catch (e) {}
   var btn = null;
   function wire() {
