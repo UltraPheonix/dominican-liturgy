@@ -4005,7 +4005,7 @@
     var mk = function (k, label, vpa) {
       // (the Wednesday votive Mass of St Thomas is his Mass of 7 March in its votive form: js/mrank.js votivePA)
       return el('button', {type: 'button', 'data-k': k, class: 'alt' + (k === r.win ? ' win' : ''), onclick: function () { if (vpa) openVotivePA(k); else showMass(k); markChips(k); }},
-        [el('small', {text: label}), clean(D.masses[k].title).replace(/^\d+ [A-Za-z.]+ — /, '')]);
+        [el('small', {text: label}), titlesOf(k, d).la]);   // (the date's own title: C79s in Advent is "Rorate")
     };
     var R = r.day, head = dayRankLabel(R);
     if (R.office.transferredFrom) head += ' (transferred from ' + R.office.transferredFrom.slice(8) + '.' + R.office.transferredFrom.slice(5, 7) + ')';

@@ -456,6 +456,10 @@
       add(t.key, 'Or: the Mass of the feria (' + (t.label || 'Sunday') + ')', {title: t.label});
     } else if (win.kind === 'temporal') {
       add(t.key, t.label ? t.label : '', {title: t.label || ''});
+      // an option beyond the rubrics (Joseph, 5 Dec. 2026: "Add an option for Saturday of our lady masses in advent in 1960"):
+      // on a Saturday of Advent that is a feria of the III class, the Saturday Mass of Our Lady in its Advent form (Rorate,
+      // M39 pp. 54*-56*), as the 1939 calendar has it; the 1960 rubrics alone give the feria (R. 71, 351: IV class only)
+      if (dow === 6 && t.season === 'adv' && t.cls === 'III' && has('C79s')) add('C79s', 'Or (option, as in 1939): the Saturday Mass of Our Lady in Advent (Rorate); the 1960 rubrics give only the feria (R. 71, 351)', {title: 'Missa votiva de B. Maria Virgine (Rorate)'});
       if (t.keys.length > 1 && /^Dec25/.test(t.key)) { add('Dec25_1', 'At midnight'); add('Dec25_2', 'At dawn'); }
       if (t.cls === 'IV') commems.forEach(memMass);
     } else {

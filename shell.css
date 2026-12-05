@@ -1357,3 +1357,4 @@ main.lbx .lbx-recentv:not(:empty) { margin: 0 0 34px; }
 main.lbx .lbx-langv { margin: 0 0 10px; }
 main.lbx .lbx-langv .pl-lang { margin: 0; }
 @media (max-width: 700px) { main.lbx .lbx-card { min-height: 118px; } }
+.field[hidden] { display: none !important; }   /* the votive field when no votive Mass is allowed (it showed empty) */
