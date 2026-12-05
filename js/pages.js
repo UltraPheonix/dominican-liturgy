@@ -311,7 +311,10 @@
   function library() {
     d.body.classList.add('pg-lib');
     var t = d.querySelector('details.lib-toc');
-    if (t && window.matchMedia('(min-width: 1000px)').matches) t.open = true;
+    // opened at once at load (no folding motion: the page would be seen to grow just after it appears); the class is
+    // taken off two frames later, so a reader's own taps still fold smoothly (shell.css, speed-qol G)
+    if (t && window.matchMedia('(min-width: 1000px)').matches) { t.classList.add('fold-now'); t.open = true;
+      requestAnimationFrame(function () { requestAnimationFrame(function () { t.classList.remove('fold-now'); }); }); }
     // the row of the Library's pages: this page's name in view (on a phone the row scrolls)
     var nav = d.querySelector('.lib-nav'), on = nav && nav.querySelector('a[aria-current="page"]');
     if (on && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = Math.max(0, on.offsetLeft - nav.offsetLeft - 24);

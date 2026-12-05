@@ -267,44 +267,79 @@
   }
   function xParam() { return (P.x ? P.x : ui.X.filter(function (x) { return x.on; }).map(function (x) { return x.id; })).join(','); }
   function bookUrl(b, mode) {
-    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
+    // check: the hidden frame that only counts the pages (js/booklet.js CHECK: laid out the same, without the pictures)
+    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
   }
-  var shown = '', ready = false, timer = null;
+  var shown = '', ready = false, timer = null, pvDone = true, shownAt = 0, stallT = null;
+  // the preview first, then the other booklets one at a time in the hidden frame (speed-qol I, 5 Dec 2026: Joseph, "make
+  // sure that when you go to the booklets page they start generating immediately and the loading wheel and checkmarks work
+  // properly"). Both frames share the page's thread, so two at once only slowed each other and froze a phone the longer.
+  // A preview that has not answered in 20 s (its frame slowed, or out of sight) no longer holds the others back.
+  var STALL = 20000;
   function load() {
     if (!P.view || !st.key) {
       frame.removeAttribute('src'); frame.hidden = true; wait.hidden = false;
       wait.firstChild.textContent = !st.key ? 'No Mass to print for this day.' : 'Choose a booklet.';
-      statusEl.textContent = ''; openA.hidden = true; shown = ''; return;
+      statusEl.textContent = ''; openA.hidden = true; shown = ''; pvDone = true;
+      FIT = {}; stopChecker();
+      Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { sp.textContent = ''; sp.className = 'bld-fit'; });
+      return;
     }
     var url = bookUrl(P.view, 'embed');
     openA.hidden = false; openA.href = bookUrl(P.view, '');
     ui.printAll.textContent = 'Print all ' + ({2: 'two', 3: 'three', 4: 'four'}[chosen().length] || '');
     ui.printAll.disabled = !st.key;
     if (url === shown) return;
+    pvDone = false; shownAt = Date.now();
     checkReset();
     clearTimeout(timer);
     timer = setTimeout(function () {
-      shown = url; ready = false; frame.hidden = false;
+      shown = url; ready = false; frame.hidden = false; shownAt = Date.now();
       wait.hidden = false; wait.firstChild.textContent = 'Laying out the pages…';
       statusEl.textContent = 'Laying out…';
+      // a preview out of sight (below the choices on a phone) is laid out in a frame of no height, shown at its height when
+      // ready: Safari slows to one a second the timers of a frame that is out of sight, and a booklet's chant is drawn a
+      // timer at a time, so that its pages took minutes; a frame of no size is not slowed (the box keeps its place meanwhile)
+      var r = frame.parentNode.getBoundingClientRect();
+      frame.classList.toggle('bld-lay0', r.top > (window.innerHeight || document.documentElement.clientHeight) || r.bottom < 0);
       frame.src = url;
+      clearTimeout(stallT); stallT = setTimeout(checkNext, STALL + 100);
     }, 250);
+  }
+  // the address a frame was opened at, as the frame itself reads it (js/booklet.js tell: o.src), to know its messages
+  function same(src, url) {
+    var a = document.createElement('a'); a.href = url;
+    try { return decodeURIComponent(src) === decodeURIComponent(a.href); } catch (e) { return src === a.href; }
   }
   // the preview tells its height and when it is ready (js/booklet.js tell)
   window.addEventListener('message', function (e) {
     if (e.origin !== location.origin || !e.data || !e.data.opBooklet || e.source !== frame.contentWindow) return;
     var o = e.data;
-    if (o.h) frame.style.height = Math.max(420, o.h + 4) + 'px';
-    if (o.ready) { ready = true; wait.hidden = true; statusEl.textContent = o.none ? 'Not available' : o.pages + ' pages' + (o.over && o.over.length ? ' · check p. ' + o.over.join(', ') : ''); fitShow(P.view, o); checkNext(); }
-    if (o.error) { wait.hidden = false; wait.firstChild.textContent = 'This booklet could not be laid out: ' + o.error; statusEl.textContent = ''; }
+    if (o.src && !same(o.src, shown)) return;   // from the booklet the frame showed before
+    if (o.h && !frame.classList.contains('bld-lay0')) frame.style.height = Math.max(420, o.h + 4) + 'px';
+    if (o.ready) {
+      ready = true; pvDone = true; wait.hidden = true;
+      if (frame.classList.contains('bld-lay0')) { frame.style.height = Math.max(420, o.h + 4) + 'px'; frame.classList.remove('bld-lay0'); }
+      statusEl.textContent = o.none ? 'Not available' : o.pages + ' pages' + (o.over && o.over.length ? ' · check p. ' + o.over.join(', ') : '');
+      fitShow(o.bk || P.view, o, shown); checkNext();
+    }
+    if (o.error) {
+      pvDone = true; frame.classList.remove('bld-lay0');
+      wait.hidden = false; wait.firstChild.textContent = 'This booklet could not be laid out: ' + o.error; statusEl.textContent = '';
+      fitShow(o.bk || P.view, {none: true}, shown); checkNext();
+    }
   });
   // ---- each booklet's pages and whether every page fits (Joseph, 4 Dec 2026: "Booklet builder summary"): the booklet in
   // the preview tells its own; the others are laid out one after another in a hidden frame
   // the results are kept by the booklet's address: changing the booklet in the preview does not lay the others out again
-  var checker = null, checkQ = [], checking = '', FIT = {}, FITU = {}, checkT = null;
-  function fitShow(b, o) {
+  var checker = null, checkQ = [], checking = '', checkUrl = '', checkKey = '', FIT = {}, FITU = {}, checkT = null;
+  // key: the address (embed) of the booklet the result is for; a result for other choices than those now made is only kept
+  function fitShow(b, o, key) {
+    if (key) {
+      if (o && !o.checking) FITU[key] = o;
+      if (!st.key || key !== bookUrl(b, 'embed')) return;
+    }
     FIT[b] = o;
-    if (o && !o.checking && st.key) FITU[bookUrl(b, 'embed')] = o;
     var sp = ui.books.querySelector('.bld-fit[data-b="' + b + '"]'); if (!sp) return;
     if (!o) { sp.textContent = ''; sp.className = 'bld-fit'; return; }
     if (o.checking) { sp.textContent = 'checking the pages…'; sp.className = 'bld-fit wait'; return; }
@@ -314,28 +349,37 @@
     sp.textContent = o.pages + ' pages' + (bad ? ' · check p. ' + o.over.join(', ') : ' · every page fits');
     sp.className = 'bld-fit ' + (bad ? 'bad' : 'ok');
   }
+  function stopChecker() { if (checker) { checker.remove(); checker = null; } checking = ''; checkUrl = ''; checkKey = ''; clearTimeout(checkT); }
   function checkReset() {
     FIT = {}; checkQ = [];
     chosen().forEach(function (b) { var known = st.key && FITU[bookUrl(b, 'embed')]; fitShow(b, known || {checking: true}); });
-    // a booklet being checked whose address is still wanted goes on; else it stops
-    if (checking && !(chosen().indexOf(checking) >= 0 && FIT[checking] && FIT[checking].checking && checker && checker.src.indexOf(bookUrl(checking, 'embed')) >= 0)) { if (checker) { checker.remove(); checker = null; } checking = ''; }
+    // a booklet being checked whose address is still wanted goes on, unless it is now the one shown: the preview lays it
+    // out itself (no work done twice); else it stops
+    if (checking && (checking === P.view || chosen().indexOf(checking) < 0 || !FIT[checking] || !FIT[checking].checking || checkUrl !== bookUrl(checking, 'check'))) stopChecker();
     setTimeout(checkNext, 400);
     Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { if (chosen().indexOf(sp.getAttribute('data-b')) < 0) { sp.textContent = ''; sp.className = 'bld-fit'; } });
   }
   function checkNext() {
-    if (checking) return;
-    var b = chosen().filter(function (x) { return !FIT[x] || FIT[x].checking; }).filter(function (x) { return x !== P.view || ready; })[0];
-    if (!b || !st.key) return;
-    checking = b;
-    if (!checker) { checker = el('iframe', {title: 'Laying out the other booklets', 'aria-hidden': 'true', tabindex: '-1', class: 'bld-checker'}); document.body.appendChild(checker); }
-    checker.src = bookUrl(b, 'embed');
+    if (checking || !st.key) return;
+    var stalled = !pvDone && Date.now() - shownAt >= STALL;
+    if (!pvDone && !stalled) return;   // the preview first
+    var todo = chosen().filter(function (x) { return !FIT[x] || FIT[x].checking; });
+    // the booklet shown is checked here only when its preview does not answer
+    var b = todo.filter(function (x) { return x !== P.view; })[0] || (stalled && todo.indexOf(P.view) >= 0 ? P.view : '');
+    if (!b) { stopChecker(); return; }   // all known: the hidden frame and its pages are let go
+    checking = b; checkUrl = bookUrl(b, 'check'); checkKey = bookUrl(b, 'embed');
+    // the hidden frame has no height (booklet.css .bld-chk0): Safari does not slow the timers of a frame of no size, as it
+    // does those of a frame out of sight (each line of chant is drawn on a timer: minutes for a booklet)
+    if (!checker) { checker = el('iframe', {title: 'Laying out the other booklets', 'aria-hidden': 'true', tabindex: '-1', class: 'bld-checker bld-chk0'}); document.body.appendChild(checker); }
+    checker.src = checkUrl;
     // a booklet that does not answer in four minutes is not waited for
-    clearTimeout(checkT); checkT = setTimeout(function () { if (checking === b) { fitShow(b, {late: true}); checking = ''; checkNext(); } }, 240000);
+    clearTimeout(checkT); checkT = setTimeout(function () { if (checking === b) { fitShow(b, {late: true}); checking = ''; checkUrl = ''; checkKey = ''; checkNext(); } }, 240000);
   }
   window.addEventListener('message', function (e) {
     if (!checker || e.origin !== location.origin || !e.data || !e.data.opBooklet || e.source !== checker.contentWindow) return;
     var o = e.data;
-    if (o.ready || o.error) { fitShow(checking, o.error ? {none: true} : o); checking = ''; setTimeout(checkNext, 50); }
+    if (!checking || (o.src && !same(o.src, checkUrl))) return;   // from a booklet the frame has left
+    if (o.ready || o.error) { clearTimeout(checkT); fitShow(checking, o.error ? {none: true} : o, checkKey); checking = ''; checkUrl = ''; checkKey = ''; setTimeout(checkNext, 50); }
   });
   // all the booklets printed one after another (a computer); a phone prints each with its own button
   function printAll() {

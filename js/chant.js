@@ -97,17 +97,24 @@
         u.parentNode.replaceChild(wrap, u);
       });
     });
+    // speed (4 Dec 2026): the lines are all put in place first, then all measured, then all adjusted, so that the page is
+    // laid out once for the whole chant rather than again for every line (the same measures, the same drawing)
+    var frag = document.createDocumentFragment();
     Array.prototype.forEach.call(lines, function (svg) {
       var w = parseFloat(svg.getAttribute('width')), h = parseFloat(svg.getAttribute('height'));
       if (w && h && !svg.getAttribute('viewBox')) svg.setAttribute('viewBox', '0 0 ' + w + ' ' + h);
       svg.removeAttribute('width'); svg.removeAttribute('height');
-      var div = document.createElement('div');
-      div.className = 'line';
-      div.appendChild(svg);
-      container.appendChild(div);
       // exsurge "hides" the lyric of a bar it carries to the next line (a ℣. after a double bar) at y = Number.MAX_SAFE_INTEGER:
       // that invisible copy made the line unmeasurable and its frame wrong (lines over one another on the iPhone): it is dropped
       Array.prototype.slice.call(svg.querySelectorAll('text')).forEach(function (t) { if (Math.abs(parseFloat(t.getAttribute('y')) || 0) > 1e6) t.parentNode.removeChild(t); });
+      var div = document.createElement('div');
+      div.className = 'line';
+      div.appendChild(svg);
+      frag.appendChild(div);
+    });
+    container.appendChild(frag);
+    var fits = Array.prototype.map.call(lines, function (svg) {
+      var f = {trim: [], box: null};
       // the staff stops at the last sign instead of running empty to the margin
       try {
         Array.prototype.forEach.call(svg.querySelectorAll('.chantLine'), function (ln) {
@@ -117,13 +124,22 @@
             var nb = el.querySelector('.Notations') || el, bb = nb.getBBox();
             if (bb.width) right = Math.max(right, tx + bb.x + bb.width);
           });
-          if (right > 0) Array.prototype.forEach.call(ln.querySelectorAll('.staffLine'), function (sl) {
-            if (parseFloat(sl.getAttribute('x2')) > right + 1) sl.setAttribute('x2', right.toFixed(2));
-          });
+          if (right > 0) f.trim.push([ln, right]);
         });
       } catch (e) {}
+      // (the height of the drawing does not depend on where the staff lines stop, so it is measured in the same pass)
+      try { f.box = svg.getBBox(); } catch (e) {}
+      return f;
+    });
+    Array.prototype.forEach.call(lines, function (svg, i) {
+      fits[i].trim.forEach(function (t) {
+        Array.prototype.forEach.call(t[0].querySelectorAll('.staffLine'), function (sl) {
+          if (parseFloat(sl.getAttribute('x2')) > t[1] + 1) sl.setAttribute('x2', t[1].toFixed(2));
+        });
+      });
       try {
-        var b = svg.getBBox(), vb = svg.getAttribute('viewBox').split(/\s+/).map(Number);
+        var b = fits[i].box, vb = svg.getAttribute('viewBox').split(/\s+/).map(Number);
+        if (!b) throw 0;
         var hh = (b.height > 0 && b.height < vb[3] * 2) ? b.height + 6 : vb[3] + 6;
         if (isFinite(b.y) && b.height > 0 && Math.abs(b.y) < vb[3] * 2) svg.setAttribute('viewBox', [vb[0], (b.y - 3).toFixed(2), vb[2], hh.toFixed(2)].join(' '));
         else {   // not measurable: at least undo exsurge's drift (each later line is drawn 1.5 staff spaces higher in its frame)
@@ -135,9 +151,8 @@
   }
 
   var queue = Promise.resolve();
-  // opts: {mode: '8', label: 'Ant.', keepTP: bool, dropCap: bool}
-  function render(container, gabc, opts) {
-    opts = opts || {};
+  // draw one chant now (in turn with the others): GABC → exsurge → one SVG per staff line
+  function draw(container, gabc, opts) {
     queue = queue.then(function () {
       return new Promise(function (resolve) {
         if (!container.isConnected) { resolve(); return; }
@@ -145,26 +160,180 @@
           var ctxt = makeContext();
           // opts.width: a fixed width, for printing (the printed page is about 670 px wide whatever the screen)
           var width = opts.width || Math.min(container.clientWidth || 600, 720);
-          var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(gabc, opts.keepTP));
-          var dropCap = opts.dropCap !== false;
-          var score = new exsurge.ChantScore(ctxt, mappings, dropCap);
-          if (dropCap && opts.label) {
-            var mode = ROMAN[parseInt(opts.mode, 10)] || '';
-            score.annotation = mode ? new exsurge.Annotations(ctxt, '%' + opts.label + '%', '%' + mode + '%')
-                                    : new exsurge.Annotations(ctxt, '%' + opts.label + '%');
-          }
+          var score = makeScore(ctxt, gabc, opts);
           ctxt.width = width;
           score.performLayoutAsync(ctxt, function () {
             try {
               score.layoutChantLines(ctxt, width);
-              finish(container, score.createSvgNodeForEachLine(ctxt));
-            } catch (e) { showError(container, e); }
+              place(container, score.createSvgNodeForEachLine(ctxt));
+            } catch (e) { showError(container, e); unwait(container); }
             resolve();
           });
-        } catch (e) { showError(container, e); resolve(); }
+        } catch (e) { showError(container, e); unwait(container); resolve(); }
       });
     });
     return queue;
+  }
+  function makeScore(ctxt, gabc, opts) {
+    var mappings = exsurge.Gabc.createMappingsFromSource(ctxt, prepare(gabc, opts.keepTP));
+    var dropCap = opts.dropCap !== false;
+    var score = new exsurge.ChantScore(ctxt, mappings, dropCap);
+    if (dropCap && opts.label) {
+      var mode = ROMAN[parseInt(opts.mode, 10)] || '';
+      score.annotation = mode ? new exsurge.Annotations(ctxt, '%' + opts.label + '%', '%' + mode + '%')
+                              : new exsurge.Annotations(ctxt, '%' + opts.label + '%');
+    }
+    return score;
+  }
+  // the same, at once and in one piece: only for printing, when the page must be complete before the print is made
+  function drawSync(container, gabc, opts) {
+    try {
+      var ctxt = makeContext(), width = Math.min(container.clientWidth || 600, 720);
+      var score = makeScore(ctxt, gabc, opts);
+      ctxt.width = width;
+      score.performLayout(ctxt);
+      score.layoutChantLines(ctxt, width);
+      place(container, score.createSvgNodeForEachLine(ctxt));
+    } catch (e) { showError(container, e); unwait(container); }
+  }
+  function unwait(c) { if (c.classList.contains('chant-wait')) { c.classList.remove('chant-wait', 'chant-far'); if (c.getAttribute('data-est')) { c.style.minHeight = ''; c.removeAttribute('data-est'); } } }
+  // the drawn lines replace the waiting box in one step; a chant drawn above what is being read keeps the reader's
+  // place: what follows it is held where it was on the screen (where the browser does not already do so itself)
+  function place(container, lines) {
+    var r0 = container.getBoundingClientRect(), above = r0.top < 0 && r0.height > 0;
+    finish(container, lines);
+    unwait(container);
+    if (above) {
+      var d = container.getBoundingClientRect().bottom - r0.bottom;
+      if (Math.abs(d) >= 1) window.scrollBy(0, d);
+    }
+  }
+
+  // speed (4 Dec 2026): a page with many chants (the Processionarium has 73) froze a phone for seconds while it drew
+  // them all at load. Now a chant is drawn when it comes near the screen (the screen and about one more below it), and
+  // the rest one at a time while the phone is idle, nearest first, so that in the end all are drawn (find in page,
+  // printing). A waiting chant keeps about its height (the staves of the waiting box in style.css, .chant-wait), so the
+  // page does not jump. opts.now draws at once; a fixed width (printing) always does.
+  var LAZY = typeof IntersectionObserver === 'function' && typeof Promise === 'function';
+  var pend = [], fresh = [], io = null, ro = null, busy = 0, idleOn = false, started = false;
+  // (Safari has no requestIdleCallback; a phone that is never idle still gets on, one chant a second at least)
+  var ric = window.requestIdleCallback ? function (f) { window.requestIdleCallback(f, {timeout: 1000}); } : function (f) { setTimeout(f, 60); };
+
+  // the height a chant will take, foreseen from its length and the width of its column: one staff of about 88 px for
+  // every 5.5 px of words and notes, less 20 px (measured on the 73 chants of the Processionarium: within about 2% on a
+  // phone, 9% on a desktop);
+  // a column wider than 720 px shows the staves drawn at 720 px a little larger, as the drawn chant will be
+  function estimate(gabc, cw) {
+    var b = String(gabc || ''), k = b.indexOf('%%');
+    if (k >= 0) b = b.slice(k + 2);
+    var txt = b.replace(/<[^>]+>|\([^)]*\)/g, '').length, nts = (b.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
+    var w = Math.min(cw, 720);
+    return Math.round(Math.min(4000, (Math.max(1, Math.ceil((txt + nts) * 5.5 / Math.max(200, w))) * 88 - 20) * (cw / w)));
+  }
+  function colWidth(c) { return c.clientWidth || (c.parentNode && c.parentNode.clientWidth) || Math.min(720, window.innerWidth - 32); }
+  // the chants asked for in one go are measured together, then given their waiting height together (one layout, not one each)
+  function settle() {
+    var cs = fresh; fresh = [];
+    var ws = cs.map(function (c) { return c.__opc && !c.querySelector('svg') ? colWidth(c) : 0; });
+    cs.forEach(function (c, i) {
+      if (!c.__opc) return;
+      // (a height the page gave the box itself is kept: the psalm tool's)
+      if (ws[i]) { if (!c.style.minHeight) c.style.minHeight = estimate(c.__opc.g, ws[i]) + 'px'; c.setAttribute('data-est', ws[i]); }
+      // a waiting box far from the screen shows its staves still: the moving light is for the chants about to be drawn
+      // (72 boxes animated at once kept a slow phone from ever being idle)
+      if (!c.querySelector('svg')) c.classList.add('chant-wait', 'chant-far');
+      if (!io) io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) flush(e.target); });
+      }, {rootMargin: '50% 0px 100% 0px'});
+      io.observe(c);
+      if (ro && ws[i]) ro.observe(c);
+    });
+    if (!started) {
+      started = true;
+      if (document.readyState === 'complete') idle();
+      else window.addEventListener('load', function () { idle(); });
+    } else idle();
+  }
+  function take(c) {
+    var j = c.__opc; if (!j) return null;
+    c.__opc = null;
+    if (io) io.unobserve(c);
+    if (ro) ro.unobserve(c);
+    var i = pend.indexOf(c); if (i >= 0) pend.splice(i, 1);
+    return j;
+  }
+  function flush(c) {
+    var j = take(c);
+    if (!j) return Promise.resolve();
+    if (!c.isConnected) { j.done(); return Promise.resolve(); }
+    c.classList.remove('chant-far');
+    busy++;
+    return draw(c, j.g, j.o).then(function () { busy--; j.done(); idle(); });
+  }
+  // the next chant to draw while idle: the nearest below the top of the screen, then those above it, nearest first;
+  // hidden ones (in a closed section) last
+  function next() {
+    var best = null, bs = Infinity;
+    pend.slice().forEach(function (c) {
+      if (!c.isConnected) { var j = take(c); if (j) j.done(); return; }
+      var r = c.getBoundingClientRect();
+      var s = !r.width && !r.height ? 3e7 : r.bottom > 0 ? Math.max(0, r.top) : 1e7 - r.bottom;
+      if (s < bs) { bs = s; best = c; }
+    });
+    return best;
+  }
+  function idle() {
+    if (idleOn || !pend.length) return;
+    idleOn = true;
+    ric(function () {
+      idleOn = false;
+      if (busy) return;   // the chant being drawn asks again when it is done
+      var c = next();
+      if (c) flush(c);
+    });
+  }
+  function render(container, gabc, opts) {
+    opts = opts || {};
+    // a new drawing of the same box replaces one still waiting
+    var old = take(container);
+    if (old) old.done();
+    if (opts.now || opts.width || !LAZY) return draw(container, gabc, opts);
+    return new Promise(function (resolve) {
+      container.__opc = {g: gabc, o: opts, done: resolve};
+      pend.push(container);
+      if (fresh.push(container) === 1) Promise.resolve().then(settle);
+    });
+  }
+  // every chant still waiting, drawn now (in turn, without waiting for the screen or for idle time)
+  function drawAll() { return Promise.all(pend.slice().map(flush)); }
+  if (LAZY) {
+    // printing with the browser's own command: the print is made as soon as this returns, so what is still waiting is
+    // drawn here at once (a box hidden on the screen is left: it does not print either)
+    window.addEventListener('beforeprint', function () {
+      if (fresh.length) settle();
+      pend.slice().forEach(function (c) {
+        if (!c.isConnected || !c.getClientRects().length) return;
+        var j = take(c);
+        drawSync(c, j.g, j.o);
+        j.done();
+      });
+    });
+    // a column that changes width (the phone turned, the page's side menu laid out after the chant was asked for): the
+    // waiting boxes take the height foreseen for the new width
+    var rewidth = function (cs) {
+      cs = cs.filter(function (c) { return c.__opc && c.getAttribute('data-est'); });
+      var ws = cs.map(colWidth);
+      cs.forEach(function (c, i) {
+        if (Math.abs(ws[i] - c.getAttribute('data-est')) < 8) return;
+        c.style.minHeight = estimate(c.__opc.g, ws[i]) + 'px'; c.setAttribute('data-est', ws[i]);
+      });
+    };
+    if (typeof ResizeObserver === 'function') {
+      ro = new ResizeObserver(function (es) { rewidth(es.map(function (e) { return e.target; })); });
+    } else {
+      var rt = 0;
+      window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(function () { rewidth(pend.slice()); }, 200); });
+    }
   }
 
   // the key under which a text is looked up in data/chant/office.json (same as build/gb/build_chant.py)
@@ -186,5 +355,5 @@
       Array.prototype.forEach.call(document.querySelectorAll('svg[data-pw]'), function (svg) { svg.style.width = ''; svg.removeAttribute('data-pw'); });
     });
   }
-  window.OPChant = {render: render, prepare: prepare, key: key};
+  window.OPChant = {render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
 })();

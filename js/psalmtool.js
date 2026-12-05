@@ -122,11 +122,9 @@
   function go() { writeH(); var y = window.scrollY; draw(); window.scrollTo(0, y); }
 
   // ---------------------------------------------------------------- the psalm, set to the tone
-  var io = null;
   function drawPsalm() {
     var out = d.getElementById('pst-out'), x = byId[S.ps], T = tone();
     if (!T) return;
-    if (io) io.disconnect();
     var gospel = !!GOSPEL[S.ps], solemn = gospel && S.sol === '1';
     var a = Math.max(1, +S.a || 1), b = Math.min(x[3].length, +S.b || x[3].length);
     var verses = x[3].slice(a - 1, b).map(function (v) { return {n: v[0], t: v[1]}; });
@@ -136,9 +134,6 @@
     out.appendChild(el('div', {class: 'pst-title'}, [el('h2', {text: x[1]}), el('span', {class: 'pst-tn', text: tname + (x[2] ? ' · ' + x[2] : '') + (a > 1 || b < x[3].length ? ' · verses ' + a + '–' + b : '')})]));
     var list = el('div', {class: 'pst-verses' + (S.v === 'text' ? ' pointed' : '')});
     out.appendChild(list);
-    io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { io.unobserve(e.target); paint(e.target); } });
-    }, {rootMargin: '600px 0px'}) : null;
     verses.forEach(function (v, i) {
       // the intonation on the first verse only, after the antiphon (Harrison p. 36); at every verse of the Benedictus and
       // Magnificat (p. 37), which have no flex
@@ -148,7 +143,7 @@
       if (S.v === 'notes' || i === 0) {
         var box = el('div', {class: 'chant pst-chant', 'data-g': P.verseGabc(pv, T), style: 'min-height:' + (v.t.length > 110 ? 150 : 82) + 'px'});
         row.appendChild(box);
-        if (io) io.observe(box); else paint(box);
+        paint(box);   // js/chant.js draws it when it comes near the screen, or when the phone is idle
       } else row.appendChild(el('p', {class: 'pst-pt', html: (v.n ? '<span class="pst-n">' + esc(v.n.replace(/^\d+:/, '').replace(/[a-z]$/, '')) + '</span> ' : '') + P.verseHtml(pv, esc)}));
       list.appendChild(row);
     });
@@ -186,7 +181,6 @@
     });
   }
   function paint(box) { if (box.getAttribute('data-done')) return; box.setAttribute('data-done', '1'); OPChant.render(box, box.getAttribute('data-g'), {dropCap: false, keepTP: true}).then(function () { box.style.minHeight = ''; }); }
-  window.addEventListener('beforeprint', function () { Array.prototype.forEach.call(d.querySelectorAll('.pst-chant:not([data-done])'), paint); });
 
   // ---------------------------------------------------------------- how the psalms are sung
   function guide() {

@@ -10,6 +10,13 @@
   // tr=facing|below|none (the people's English), paper=a4|letter, skip=<ids> (the day's special rites left out)
   var BUILDER = !params.get('b');
   var EMBED = params.get('embed') === '1', AUTOPRINT = params.get('print') === '1';
+  // chk=1: the builder's hidden frame that lays out the other booklets only to count their pages and see that every page
+  // fits (js/bbuilder.js checkNext). Nobody sees it, so its pictures are not downloaded: each keeps its address in
+  // data-src, and its place on the page is held by its frame's proportions (CSS, PD_DIMS), so the pages break the same.
+  var CHECK = EMBED && params.get('chk') === '1';
+  // the address this booklet was opened at, before js/app.js rewrites it: told to the builder with every message, so that
+  // a message from a booklet the frame has already left is known and set aside (js/bbuilder.js)
+  var HREF = location.href;
   var TRANS = {facing: 'facing', below: 'below', none: 'none'}[params.get('tr')] || 'facing';
   var PAPER = params.get('paper') === 'letter' ? 'letter' : 'a4';
   var SKIP = (params.get('skip') || '').split(',').filter(Boolean);
@@ -36,6 +43,7 @@
     return el('div', {class: 'b-art cover ' + c[1]}, [el('div', {class: 'frame'}, [el('img', {src: 'art/' + c[0] + '.jpg', alt: ''})])]);
   }
   if (document.body) document.body.classList.add('bks-' + STYLE);
+  if (CHECK && document.body) document.body.classList.add('b-chk');
   // the Canon: inside the illuminated border (ornamented), or laid out like the rest of the book (Joseph, 3 Dec 2026:
   // "it can be integrated into the book like the others with an option to ornament it"). ?canon=orn|plain or bkCanon.
   // the priest's rubrics, basic or full (?rub= or bkRub; full unless basic is chosen): full gives each paragraph of the
@@ -64,7 +72,7 @@
     var n = document.createElement(tag);
     if (a) Object.keys(a).forEach(function (k) {
       if (a[k] == null || a[k] === false) return;
-      if (k === 'text') n.textContent = a[k]; else if (k === 'html') n.innerHTML = a[k]; else n.setAttribute(k, a[k]);
+      if (k === 'text') n.textContent = a[k]; else if (k === 'html') n.innerHTML = a[k]; else n.setAttribute(CHECK && k === 'src' && tag === 'img' ? 'data-src' : k, a[k]);
     });
     (kids || []).forEach(function (c) { if (c == null) return; n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c); });
     return n;
@@ -182,7 +190,7 @@
       var b0 = cap.getBBox(), cx = parseFloat(cap.getAttribute('x')), s = Math.max(2 * cx - 6, b0.height);
       var b = {x: cx - s / 2, width: s, y: b0.y + b0.height - s, height: s};
       var img = document.createElementNS('http://www.w3.org/2000/svg', 'image');
-      img.setAttribute('href', 'art/' + file + '.jpg'); img.setAttributeNS('http://www.w3.org/1999/xlink', 'href', 'art/' + file + '.jpg');
+      if (!CHECK) { img.setAttribute('href', 'art/' + file + '.jpg'); img.setAttributeNS('http://www.w3.org/1999/xlink', 'href', 'art/' + file + '.jpg'); }
       img.setAttribute('x', b.x); img.setAttribute('y', b.y); img.setAttribute('width', s); img.setAttribute('height', s);
       img.setAttribute('preserveAspectRatio', 'xMidYMid slice');
       var r = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
@@ -1206,7 +1214,7 @@
   var TAIL = ['pd/aic81258', 'pd/aic3852', 'pd/aic45447', 'pd/aic68', 'pd/aic6993', 'pd/aic55565', 'pd/aic4214', 'pd/aic7076'];
   function tailPiece(root, avail, width) {
     if (STYLE !== 'disegno') return null;
-    var used = {}; Array.prototype.forEach.call(document.querySelectorAll('.b-page img, .b-measure img'), function (im) { used[(im.getAttribute('src') || '').replace(/^art\/|\.jpg$/g, '')] = 1; });
+    var used = {}; Array.prototype.forEach.call(document.querySelectorAll('.b-page img, .b-measure img'), function (im) { used[(im.getAttribute('src') || im.getAttribute('data-src') || '').replace(/^art\/|\.jpg$/g, '')] = 1; });
     var f = TAIL.filter(function (x) { return !used[x]; })[0]; if (!f) return null;
     var dm = PD_DIMS[f.replace('pd/', '')], hMax = Math.min(avail - 40, 105 * MM), w = Math.min(width * 0.62, hMax * dm[0] / dm[1]);
     if (w < 30 * MM) return null;
@@ -1240,16 +1248,21 @@
     };
     newPage();
     var i = 0;
-    while (i < units.length) {
+    // speed-qol I (5 Dec 2026): the units are laid on the pages a few at a time, the browser getting its turn between the
+    // batches (about 40 ms of work each): every unit placed is measured where it lies (realH), and a long booklet laid out
+    // in one go froze a slow phone for eight seconds or more, and the builder's page with it (its frames share the page's
+    // thread). The pages come out the same: only the waiting is cut up. (Each step places one unit or group; a step that
+    // is done returns where the loop went on to the next unit.)
+    var step = function () {
       var u = units[i];
       if ((u.brk === 'section' || u.brk === 'page') && h > 0 && STYLE === 'disegno') {
         // an empty column left on the page takes a picture; so does a column left more than a third empty
         if (colsLeft > 0) { var tp0 = tailPiece(root, cap, geom().w); if (tp0) { newCol(); col.appendChild(tp0); h = cap; } }
         else if (cap - h > cap * 0.38) { var tp = tailPiece(root, cap - h, geom().w); if (tp) { col.appendChild(tp); h = cap; } }
       }
-      if (u.brk === 'section') { sect = u.sect || sect; if (h > 0 || colsLeft < geom().cols - 1 || page._body.childNodes.length > 1) { colsLeft = 0; newPage(); } else { page.remove(); pages.pop(); newPage(); } i++; continue; }
-      if (u.brk === 'page') { colsLeft = 0; newPage(); i++; continue; }
-      if (u.skip) { i++; continue; }
+      if (u.brk === 'section') { sect = u.sect || sect; if (h > 0 || colsLeft < geom().cols - 1 || page._body.childNodes.length > 1) { colsLeft = 0; newPage(); } else { page.remove(); pages.pop(); newPage(); } i++; return; }
+      if (u.brk === 'page') { colsLeft = 0; newPage(); i++; return; }
+      if (u.skip) { i++; return; }
       // the group of units that must stay together
       var j = i, gh = 0;
       while (true) { gh += units[j].skip ? 0 : units[j].h; if (!units[j].keep || j + 1 >= units.length || units[j + 1].brk) break; j++; }
@@ -1266,7 +1279,7 @@
           while (k <= j && h + kh + (units[k].skip ? 0 : units[k].h) <= cap) { kh += units[k].skip ? 0 : units[k].h; if (!units[k].skip && !lead(units[k], k)) last = k; k++; }
           if (gap > cap * 0.25 && last >= i && last < j && kh > gap * 0.5) {
             for (var m = i; m <= last; m++) { if (units[m].skip) continue; col.appendChild(units[m].n); units[m].page = pages.length; h += units[m].h; }
-            i = last + 1; newCol(); continue;
+            i = last + 1; newCol(); return;
           }
           // the first unit that does not fit is cut, when it is a paragraph and the column would otherwise be left with a gap
           if (DBG) console.log('DBG', pages.length, units[i].n.textContent.slice(0, 30), 'gap', gap, 'cap', cap, 'k', k - i, 'j', j - i, 'split?', k <= j && splittable(units[k]));
@@ -1276,7 +1289,7 @@
             if (ub) {
               units.splice(k + 1, 0, ub);
               for (var m3 = i; m3 <= k; m3++) { if (units[m3].skip) continue; col.appendChild(units[m3].n); units[m3].page = pages.length; h += units[m3].h; }
-              i = k + 1; newCol(); continue;
+              i = k + 1; newCol(); return;
             }
           }
           // a group taller than a column only keeps its first two units together
@@ -1294,8 +1307,23 @@
         else h = Math.max(h, real);
       }
       i++;
-    }
-    return pages;
+    };
+    return new Promise(function (done, fail) {
+      var run = function () {
+        try {
+          var t0 = Date.now();
+          while (i < units.length) { step(); if (Date.now() - t0 > 40 && i < units.length) { breathe(run); return; } }
+          done(pages);
+        } catch (e) { fail(e); }
+      };
+      run();
+    });
+  }
+  // the browser's turn between two batches of work: a message to itself, not a timer, because Safari slows the timers of a
+  // frame that is out of sight to one a second (the builder's frames: js/bbuilder.js), where a message comes at once
+  function breathe(f) {
+    if (typeof MessageChannel !== 'function') { setTimeout(f, 0); return; }
+    var ch = new MessageChannel(); ch.port1.onmessage = function () { ch.port1.onmessage = null; f(); }; ch.port2.postMessage(0);
   }
   function measureAll(area) {
     var widths = {one: G.bodyW, two: G.colW, canon: CANON.w}, sect = BOOK === 'priest' ? 'two' : 'one';
@@ -1304,7 +1332,13 @@
       if (u.brk === 'page') { u.h = 0; return; }
       var box = el('div', {class: 'b-col ' + (sect === 'canon' ? 'in-canon' : '') + (sect === 'two' || (sect === 'canon' && !CANON_ORN) ? ' in-two' : ''), style: 'width:' + widths[sect] + 'px'});
       area.appendChild(box); box.appendChild(u.n);
-      u.h = Math.ceil(u.n.getBoundingClientRect().height + parseFloat(getComputedStyle(u.n).marginTop) + parseFloat(getComputedStyle(u.n).marginBottom));
+    });
+    // speed-qol I (5 Dec 2026): all are put in first, then all are measured: one layout of the measuring area, not one for
+    // each unit (each unit stands alone in its own box, so what is beside it does not change its height)
+    units.forEach(function (u) {
+      if (u.brk === 'section' || u.brk === 'page') return;
+      var cs = getComputedStyle(u.n);
+      u.h = Math.ceil(u.n.getBoundingClientRect().height + parseFloat(cs.marginTop) + parseFloat(cs.marginBottom));
     });
   }
   // after drawing, every chant is cut into its lines, each a unit of its own
@@ -1380,7 +1414,7 @@
       return preload(seq);
     }).then(function () {
       if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
-      var area = el('div', {class: 'b-measure'}); document.body.appendChild(area);
+      var area = el('div', {class: 'b-measure'}), held = []; document.body.appendChild(area);
       // chants are drawn in the measuring area, at their column's width
       var sect = BOOK === 'priest' ? 'two' : 'one';
       units.forEach(function (u) {
@@ -1389,11 +1423,23 @@
       });
       return Promise.all(pending).then(function () { return Promise.all(Array.prototype.map.call(document.images, function (im) { return im.complete ? 0 : new Promise(function (r) { im.onload = im.onerror = r; }); })); }).then(function () {
         explodeChants();
+        // the drawn lines of chant are emptied while the pages are measured and laid out, and filled again once they are
+        // (speed-qol I, 5 Dec 2026): a line's size is its frame's (its viewBox at the column's width: booklet.css .b-chant
+        // .line svg), not what is drawn in it, so the pages break the same; but a line moved with its thousand copied notes
+        // had them all styled again at every move (three quarters of a Priest's Missal's time on a phone). The hidden frame
+        // that only checks the pages (CHECK) never fills them again.
+        units.forEach(function (u) {
+          if (u.n.querySelectorAll) Array.prototype.forEach.call(u.n.querySelectorAll('.line > svg'), function (sv) {
+            var f = document.createDocumentFragment(); while (sv.firstChild) f.appendChild(sv.firstChild); held.push([sv, f]);
+          });
+        });
         measureAll(area);
         var cv = el('div', {class: 'b-page cover'}, [cover()]);
         root.appendChild(cv);
-        var pages = paginate(root, area);
+        return paginate(root, area);
+      }).then(function (pages) {
         area.remove();
+        if (!CHECK) held.forEach(function (x) { x[0].appendChild(x[1]); });
         // footers and contents
         var foot = ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '') + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
         pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, [foot, el('span', {class: 'dot', text: ' • '}), String(i + 2)])); });
@@ -1417,9 +1463,15 @@
           if (bad) over.push(pi + 1);
         });
         tell({ready: true, pages: pages.length + 1, over: over});
-        if (AUTOPRINT) setTimeout(function () { window.print(); }, 400);
+        // printed only when the pictures have come (at most 20 s), so that none prints blank on a slow phone
+        if (AUTOPRINT) picturesIn(20000).then(function () { setTimeout(function () { window.print(); }, 400); });
       });
     }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; tell({error: e.message}); if (window.console) console.error(e); });
+  }
+  function picturesIn(cap) {
+    var ims = Array.prototype.slice.call(document.querySelectorAll('#book img'));
+    var all = Promise.all(ims.map(function (im) { return im.complete ? 0 : new Promise(function (r) { im.addEventListener('load', r); im.addEventListener('error', r); }); }));
+    return Promise.race([all, new Promise(function (r) { setTimeout(r, cap); })]);
   }
   // the builder's preview: the pages scaled to the frame's width (not when printed: booklet.css), and the builder told
   function fit() {
@@ -1427,14 +1479,20 @@
     // scaled with a transform, not zoom: Safari lays text out again under zoom, so that lines no longer fit the pages that
     // were measured (Joseph's iPad, 3 Dec 2026: text running into the foot of the page); a transform only shrinks the drawing
     var w = document.documentElement.clientWidth, s = Math.min(1, (w - 12) / G.pageW); if (!(s > 0)) s = 1;
-    root.style.zoom = '';
-    root.style.transformOrigin = 'top center'; root.style.transform = s < 1 ? 'scale(' + s + ')' : '';
+    root.style.zoom = ''; root.style.transform = '';
+    // centred by hand (speed-qol H, 5 Dec 2026): a page wider than the frame starts at the frame's left edge, so scaling it
+    // about the frame's centre left it off to the right and cut it off on a phone; here the scaled page is put in the middle
+    var pg = root.querySelector('.b-page'), rl = root.getBoundingClientRect().left + window.pageXOffset;
+    var L = pg ? pg.getBoundingClientRect().left + window.pageXOffset - rl : (root.offsetWidth - G.pageW) / 2;
+    var tx = Math.round(((w - G.pageW * s) / 2 - rl - L * s) * 10) / 10;
+    root.style.transformOrigin = 'top left';
+    root.style.transform = s < 1 || Math.abs(tx) > 0.5 ? 'translateX(' + tx + 'px) scale(' + s + ')' : '';
     root.style.marginBottom = s < 1 ? (-(root.offsetHeight * (1 - s))) + 'px' : '';
     tell({h: Math.ceil(root.offsetHeight * s) + 24});
   }
   function tell(o) {
     if (!EMBED || window.parent === window) return;
-    o.bk = BOOK; o.h = o.h || document.documentElement.scrollHeight;
+    o.bk = BOOK; o.h = o.h || document.documentElement.scrollHeight; o.src = HREF;
     try { window.parent.postMessage(Object.assign({opBooklet: true}, o), location.origin); } catch (e) {}
   }
   window.OPBook = {build: build, extras: extrasOf, units: function () { return units; }};

@@ -328,3 +328,31 @@ body.bks-disegno{--gold:#1c1c1c;--deep:#6b645a;--harkins:transparent}
 .bld-checker{position:fixed;left:-12000px;top:0;width:1000px;height:800px;border:0;visibility:hidden}
 .bld-fit.wait::before{content:'';display:inline-block;width:9px;height:9px;margin-right:6px;border:1.5px solid currentColor;border-right-color:transparent;border-radius:50%;vertical-align:-1px;animation:bldSpin .8s linear infinite}
 @keyframes bldSpin{to{transform:rotate(360deg)}}
+/* speed-qol H: the builder's hidden checking frame (booklet.html?chk=1, js/booklet.js CHECK) downloads no pictures; the
+   Canon's border is a background, which takes no room on the page, so leaving it out changes no page break */
+body.b-chk .b-page.canon{background-image:none}
+/* dark */
+/* speed-qol J: the builder by night (its own screen only; the booklet's pages stay black on white paper, by night too, on the
+   screen and in print). The light grey round the preview glared on the night page: a dark well instead, so the white pages sit
+   in it as paper on a desk. The preview frame is its own page (booklet.html?b=…&embed=1), which never takes the night theme, so
+   its surround follows the device's own setting, as the site does. */
+@media screen {
+  html[data-theme="dark"] .bld-frame, html[data-theme="dark"] .bld-frame iframe { background: #23201c; }
+  html[data-theme="dark"] .bld-wait { background: rgba(22, 21, 19, .82); color: var(--muted); }
+  html[data-theme="dark"] .bld-wait span { background: var(--pop); box-shadow: 0 6px 20px rgba(0, 0, 0, .5); }
+  html[data-theme="dark"] .bld-empty { color: var(--muted); }
+  html[data-theme="dark"] .bld-sel { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23a9a195' stroke-width='1.6'/%3E%3C/svg%3E"); }
+  html[data-theme="dark"] .bld-chk input:checked { background: var(--rubric-solid); border-color: var(--rubric-solid); }
+}
+@media screen and (prefers-color-scheme: dark) { body.embed { background: #23201c; } }
+/* speed-qol I: the builder's frames laid out at full speed, and its wheels (5 Dec 2026). Safari slows to one a second the
+   timers of a frame that is out of sight, but not those of a frame of no size; a booklet's chant is drawn a timer at a
+   time, so the hidden frame that checks the other booklets has no height, and so has the preview while it is laid out out
+   of sight (js/bbuilder.js); the box keeps its place, with its "Laying out the pages" note, until the pages come. */
+.bld-checker.bld-chk0{height:0}
+.bld-frame iframe.bld-lay0{height:0!important}
+/* the wheel stands still when animations are off (the site's setting, or the device's) */
+html.no-anim .bld-fit.wait::before{animation:none}
+@media (prefers-reduced-motion: reduce){ .bld-fit.wait::before{animation:none} }
+/* the mark "every page fits" in a green that reads on the night page (the day's dark green all but vanished there) */
+@media screen { html[data-theme="dark"] .bld-fit.ok{color:#8fb987} }

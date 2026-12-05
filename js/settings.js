@@ -135,7 +135,9 @@
       d.body.appendChild(back); d.body.appendChild(panel);
     }
     dirty = {};
-    panel.back.hidden = false; panel.hidden = false;
+    // speed-qol G: the backdrop's style is read once while it shows, so its fade-in runs (otherwise it was shown and marked .on in
+    // the same frame and simply appeared); a close still under way is called off, or it would hide the panel just opened
+    clearTimeout(panel.hideT); panel.back.hidden = false; panel.hidden = false; void panel.back.offsetWidth;
     requestAnimationFrame(function () { panel.classList.add('on'); panel.back.classList.add('on'); var f = panel.querySelector('.us-x'); if (f) f.focus(); });
     if (btn) btn.setAttribute('aria-expanded', 'true');
   }
@@ -145,7 +147,7 @@
     var tour = why === 'tour';
     panel.classList.remove('on'); panel.back.classList.remove('on');
     if (btn) { btn.setAttribute('aria-expanded', 'false'); if (!tour) btn.focus(); }
-    setTimeout(function () { panel.hidden = true; panel.back.hidden = true; }, 280);
+    clearTimeout(panel.hideT); panel.hideT = setTimeout(function () { panel.hidden = true; panel.back.hidden = true; }, 320);
     // what changes how the page is drawn: the page drawn again, where one was
     if (Object.keys(dirty).length && !/settings\.html$/.test(location.pathname)) { var y = window.scrollY; try { sessionStorage.setItem('usY', String(y)); if (tour) sessionStorage.setItem('usTour', '1'); } catch (e) {} setTimeout(function () { location.reload(); }, 200); return true; }
     return false;

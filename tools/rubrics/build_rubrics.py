@@ -119,19 +119,48 @@ _ct, _cb = caer.html_parts(mark, INC3_RE, RUBTEXT)
 toc += _ct; body += _cb
 body.append(caer.SOURCES)
 
+# The page is very long (about a million pixels on a phone), so style.css gives each section content-visibility: auto, and the
+# browser lays out and paints only the sections near the screen. A section not yet drawn needs a height close to its real one,
+# or the scrollbar would jump about; so each section gets an estimate here, for a phone (--cp, one column) and for a computer
+# (--cd, Latin and English side by side). The numbers (characters a line, line height, heading) were fitted to the heights of
+# all the sections as Chromium draws them (median error 2-3%); once a section has been drawn the browser keeps its real height.
+_PAIR_RE = re.compile(r'<div class="rb-pair[^"]*"[^>]*><p[^>]*>(.*?)</p><p[^>]*>(.*?)</p></div>')
+def _tlen(h): return len(html.unescape(re.sub(r'<[^>]+>', '', h)))
+def est(sec):
+    hd = 54 if re.search(r'<h[23][ >]', sec) else 0
+    p, dk = hd, hd
+    for la, en in _PAIR_RE.findall(sec):
+        a, b = _tlen(la), _tlen(en)
+        p += (-(-a // 42) + -(-b // 46)) * 25 + 18      # a phone: one column, 42 characters a line (the English, in italic, 46)
+        dk += max(-(-a // 62), -(-b // 65)) * 27 + 14   # a computer: two columns, 62 characters a line (65)
+    return int(round(p, -1)), int(round(dk, -1))
+def with_size(item):
+    if not item.startswith('<section class="rb-sec"'): return item
+    return item.replace('<section class="rb-sec"', '<section class="rb-sec" style="--cp:%dpx;--cd:%dpx"' % est(item), 1)
+body = [with_size(x) for x in body]
+
+# The body carries from the start the classes that js/shell.js (shell: the side menu on a computer, the tab bar on a phone) and
+# js/pages.js (pg-lib: a page of the Library) give it: those scripts run only once the whole page has been read, and the page
+# drawn before them moved when they came.
 page = '''<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Dominican Rite — Rubrics of the Mass</title>
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="shell.css">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Dominican Rite">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#111111">
+  <meta name="theme-color" content="#F1EADD">
   <style>
     .rb main { max-width: 1040px; }
     .rb .rb-src { color: var(--muted); font-style: italic; max-width: 760px; }
@@ -158,7 +187,7 @@ page = '''<!DOCTYPE html>
 %s
   </style>
 </head>
-<body class="rb">
+<body class="rb shell pg-lib">
 <header class="top hide-print">
   <div class="top-in">
     <a class="brand" href="./" aria-label="Dominican Rite, today's Mass"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
@@ -177,12 +206,15 @@ page = '''<!DOCTYPE html>
     <p class="ai-note"><b>The English is an AI translation</b> (made with Claude) and has not yet been checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin. The Latin follows the Missal as printed, including the changes made to it up to
       1939; the later supplements and the reforms of 1955 and after are not included.</p>
     <details class="lib-toc hide-print"><summary>Contents</summary><ol class="rb-toc">%s</ol></details>
+    <script>/* on a computer the contents are open from the first paint (js/pages.js opens them too, but only once the whole page has been read, and then everything under them jumped down) */try{if(matchMedia('(min-width: 1000px)').matches)document.currentScript.previousElementSibling.open=true}catch(e){}</script>
     %s
   </main>
 </div></div>
 <script src="js/ui.js"></script>
-<script src="js/shell.js"></script>
+<script src="js/ask.js"></script>
+  <script src="js/shell.js"></script>
 <script src="js/pages.js"></script>
+<script src="js/settings.js"></script>
 </body>
 </html>
 ''' % (caer.CSS, ''.join(toc), '\n    '.join(body))

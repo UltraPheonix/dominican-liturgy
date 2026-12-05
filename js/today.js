@@ -126,7 +126,9 @@
     el('a', {class: 'td-nx', href: 'office.html#' + hNext + '&d=' + iso(hNext === 'Matutinum' ? add(today, 1) : today)}, [el('span', {class: 'td-nk', text: 'Next'}), el('b', {text: HOURS[hNext]}), el('span', {class: 'td-nt', text: FROM[hNext]})]),
     el('div', {class: 'td-nx td-nm'}, [el('span', {class: 'td-nk', text: 'Mass · ' + mWhen}), el('a', {class: 'td-nmt', href: hwKey && mDay === today ? 'holyweek.html#' + X.key : massHref(mDay, mx), text: mx.en || mx.la || 'The Mass'}),
       el('span', {class: 'td-nl'}, [el('a', {href: massHref(mDay, mx), text: 'Open'}), ' · ', el('a', {href: 'booklet.html#' + (mx.key || '') + '&d=' + iso(mDay), text: 'Booklets'})])])]);
-  tiles.parentNode.insertBefore(nx, tiles);
+  // (into the place today.html keeps for it, so the page below does not move when it comes)
+  var nxSlot = d.getElementById('tdNext'); nx.id = 'tdNext';
+  if (nxSlot) nxSlot.parentNode.replaceChild(nx, nxSlot); else tiles.parentNode.insertBefore(nx, tiles);
   // ---- the site as an app: on Today, until it is installed and saved (js/ui.js OPOffline)
   if (window.OPOffline && !(OPOffline.standalone() && OPOffline.saved())) {
     var calP = d.getElementById('tdCal'); calP.parentNode.insertBefore(OPOffline.card(), calP);
@@ -141,4 +143,23 @@
     if (!w) a.setAttribute('aria-current', 'date');
     days.appendChild(a);
   }
+
+  // ---- the room of each block (speed-qol E): today.html holds it, from the last visit today, before this script has run,
+  // so that nothing moves when the day is drawn; now that it is drawn the blocks take their own height again, and the
+  // heights are kept for the next visit, once the page and its fonts have settled (the same day, width and text size)
+  var HOLD = ['tdDay', 'tdPills', 'tdNext', 'tdTiles', 'tdDays', 'today'];
+  HOLD.forEach(function (id) { var e = d.getElementById(id); if (e) e.style.minHeight = ''; });
+  d.getElementById('tdDay').style.minWidth = '';   // the day, centred: its width too, so it stays where it is
+  function keepHeights() {
+    try {
+      var h = {}, k = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate() + '|' + window.innerWidth + '|' + load('textSize');
+      // the computed height, in the page's own pixels (the larger text sizes zoom the column, and the held height with it)
+      HOLD.forEach(function (id) { var e = d.getElementById(id), v = e ? parseFloat(getComputedStyle(e).height) : NaN; if (v >= 0) h[id] = Math.round(v * 10) / 10; });
+      var w = parseFloat(getComputedStyle(d.getElementById('tdDay')).width);
+      localStorage.setItem('tdHold', JSON.stringify({k: k, h: h, w: w >= 0 ? Math.round(w * 10) / 10 : 0}));
+    } catch (e) {}
+  }
+  var settled = function () { setTimeout(keepHeights, 300); };
+  if (d.readyState === 'complete') settled(); else window.addEventListener('load', settled);
+  if (d.fonts && d.fonts.ready) d.fonts.ready.then(settled);
 })();

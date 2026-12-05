@@ -12,6 +12,16 @@ def txt(t):
     m = DAY.match(t); lead = ''
     if m: lead = '<span class="pr-day">%s</span> ' % E(m.group(1)); t = t[m.end():]
     return lead + E(t).replace('\n', '<br>')
+# style.css gives each prayer content-visibility: auto, so the browser lays out and paints only the prayers near the screen; a
+# prayer not yet drawn takes the height estimated here, for a phone (--cp, one column) and a computer (--cd, two columns), so
+# that the scrollbar keeps still. The numbers were fitted to the heights Chromium draws; once drawn, the real height is kept.
+def est(paras):
+    def lines(t, n): return sum(-(-len(x) // n) for x in t.split('\n') if x) if t else 0
+    p, dk = 94, 82                                                    # the heading and the line naming the translation
+    for a, b in paras:
+        p += (lines(a, 42) + lines(b, 48)) * 28 + 18
+        dk += max(lines(a, 50), lines(b, 57)) * 26 + 14
+    return int(round(p, -1)), int(round(dk, -1))
 toc, body = [], []
 for pid, la, en, rub, items in PARTS:
     sub = []
@@ -32,23 +42,33 @@ for pid, la, en, rub, items in PARTS:
         verse = any('\n' in a for a, b in paras)
         for a, b in paras:
             s.append('<div class="pr-pair%s"><p class="pr-la" lang="la">%s</p><p class="pr-en" lang="en">%s</p></div>' % (' pr-verse' if verse else '', txt(a), txt(b)))
-        s.append('</section>'); body.append(''.join(s))
+        s.append('</section>'); s[0] = s[0].replace('<section class="pr-sec"', '<section class="pr-sec" style="--cp:%dpx;--cd:%dpx"' % est(([r] if r else []) + paras), 1)
+        body.append(''.join(s))
     toc.append('<li class="pr-part"><a href="#%s">%s <span class="pr-toc-en">%s</span></a><ol>%s</ol></li>' % (pid, E(la), E(en), ''.join(sub)))
+# The body carries from the start the classes that js/shell.js (shell: the side menu on a computer, the tab bar on a phone) and
+# js/pages.js (pg-lib: a page of the Library) give it: those scripts run only once the whole page has been read, and the page
+# drawn before them moved when they came.
 page = '''<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Dominican Rite — Prayers of the Priest</title>
-<script>try{if(localStorage.getItem('theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="shell.css">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Dominican Rite">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <meta name="theme-color" content="#111111">
+  <meta name="theme-color" content="#F1EADD">
 </head>
-<body class="pr">
+<body class="pr shell pg-lib">
 <header class="top hide-print">
   <div class="top-in">
     <a class="brand" href="./" aria-label="Dominican Rite, today's Mass"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
@@ -65,12 +85,15 @@ page = '''<!DOCTYPE html>
     <p class="ai-note">Where a published English translation exists it is given, with its source; words in [square brackets] are ours, supplying what a version made for the laity leaves out. The rest is <b>AI translation</b> (made with Claude), marked as such and not yet checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin.
       The rubrics of the vesting are in the <a href="rubrics.html#praeparatio">Rubrics</a>.</p>
     <details class="lib-toc hide-print"><summary>Contents</summary><ol class="pr-toc">%s</ol></details>
+    <script>/* on a computer the contents are open from the first paint (js/pages.js opens them too, but only once the whole page has been read, and then everything under them jumped down) */try{if(matchMedia('(min-width: 1000px)').matches)document.currentScript.previousElementSibling.open=true}catch(e){}</script>
     %s
   </main>
 </div></div>
 <script src="js/ui.js"></script>
-<script src="js/shell.js"></script>
+<script src="js/ask.js"></script>
+  <script src="js/shell.js"></script>
 <script src="js/pages.js"></script>
+<script src="js/settings.js"></script>
 </body>
 </html>
 ''' % (''.join(toc), '\n    '.join(body))

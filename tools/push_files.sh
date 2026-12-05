@@ -24,6 +24,7 @@ git add -A -- "${ADD[@]}" tools/check/mass_sweep.py
 for i in 1 2 3 4 5; do
   v=$(git show origin/main:sw.js | grep -o "propria-v[0-9]*" | head -1 | tr -dc 0-9); n=$((v+1))
   sed -i "s/propria-v[0-9]*/propria-v$n/" sw.js; git add sw.js
+  python3 tools/offline/hashes.py >/dev/null && git add data/hashes.json   # each file's fingerprint for this version: phones download only what changed (sw.js)
   if [ $i = 1 ]; then git -c user.name=UltraPheonix -c user.email=UltraPheonix@users.noreply.github.com commit -q -F "$MSGF"
   else git -c user.name=UltraPheonix -c user.email=UltraPheonix@users.noreply.github.com commit -q --amend --no-edit; fi
   if git -c push.negotiate=true push -q origin HEAD:main 2>/dev/null; then echo "pushed v$n"; git log --oneline -1; break; fi

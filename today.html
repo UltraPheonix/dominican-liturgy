@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Dominican Rite — Today</title>
 <script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
-<script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
+<script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z);if(localStorage.getItem('railCollapsed')==='1')h.classList.add('rail-closed')}catch(e){}</script>
   <meta name="description" content="Today in the Dominican Rite: the feast of the day, its Mass and Office, booklets to print, and the week ahead.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
@@ -20,7 +20,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#F1EADD">
 </head>
-<body class="pg-today">
+<body class="pg-today shell">
 <header class="top hide-print">
   <div class="top-in">
     <a class="brand" href="today.html" aria-label="Dominican Rite, Today"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
@@ -31,7 +31,7 @@
 </header>
 <div class="content">
   <main class="inner td" id="today" aria-live="polite">
-    <header class="td-day">
+    <header class="td-day" id="tdDay">
       <div class="td-date" id="tdDate"></div>
       <h1 class="td-title" id="tdTitle" lang="la"></h1>
       <p class="td-en" id="tdEn"></p>
@@ -45,6 +45,7 @@
       </label>
       <nav class="td-pills" id="tdPills" aria-label="Suggestions"></nav>
     </div>
+    <section class="td-next" id="tdNext" aria-label="Next up"></section>
     <nav class="td-tiles" id="tdTiles" aria-label="Today"></nav>
     <section class="td-week" id="week" aria-labelledby="tdWeekH">
       <h2 class="td-h" id="tdWeekH">This week</h2>
@@ -53,6 +54,10 @@
     <p class="td-cal" id="tdCal"></p>
   </main>
 </div>
+<script>/* The room of each block, as js/today.js measured it on the last visit today at this width and text size (tdHold),
+   held before the scripts below have run, so the page does not move when the day is filled in (js/today.js clears it). */
+try{(function(){var s=JSON.parse(localStorage.getItem('tdHold')||'null'),n=new Date(),k=n.getFullYear()+'-'+(n.getMonth()+1)+'-'+n.getDate()+'|'+innerWidth+'|'+(localStorage.getItem('textSize')||'');
+if(s&&s.k===k&&s.h){for(var id in s.h){var e=document.getElementById(id);if(e)e.style.minHeight=s.h[id]+'px'}if(s.w)document.getElementById('tdDay').style.minWidth=s.w+'px'}})()}catch(e){}</script>
 
   <script src="data/masses.js"></script>
   <script src="data/kalendar39.js"></script>

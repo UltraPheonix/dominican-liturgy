@@ -645,17 +645,24 @@
     return window.OPNames ? OPNames.la(t) : t;
   }
 
+  // while an Hour is on its way, the room of its title and of the page is held (shell.css .o-loading), so that what is
+  // below does not move when it comes (speed-qol E)
+  function loading(on) { var box = $('#office') && $('#office').parentNode; if (box) box.classList.toggle('o-loading', on); }
+
   function draw() {
     var main = $('#office'), d = state.date, key = iso(d);
     if (state.cal) state.cal.set(d);
     $('#date').value = key;
     drawHours();
+    $('#dayMeta').textContent = shortDate(d);   // the day at once, as office.html writes it before the scripts
     if (range && (key < range.from || key > range.to)) {
+      loading(false);
       main.innerHTML = '<p class="o-msg">The Office is ready for every day from ' + range.from + ' to ' + range.to + '. This date is outside that range for now.</p>';
       $('#dayTitle').textContent = ''; $('#dayRank').textContent = ''; $('#dayMeta').textContent = shortDate(d);
       return;
     }
     main.innerHTML = '<p class="o-msg">…</p>';
+    loading(true);
     Promise.all([getJSON(BASE + key.slice(0, 4) + '/' + key.slice(5) + '.json'), common ? null : getJSON(BASE + 'common.json'),
       state.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null])
       .then(function (r) {
@@ -667,6 +674,7 @@
       })
       .then(function (day) {
         if (iso(state.date) !== key) return;
+        loading(false);
         var hour = state.hour, h = HOURS.filter(function (x) { return x[0] === hour; })[0];
         var full = titleOf(day, hour), t = full.split(' ~ ');
         $('#dayTitle').textContent = t[0];
@@ -681,6 +689,8 @@
             esc((rk2.title || 'the day of the Time') + ' (' + rk2.rank + ')') + '. The text below still follows the 1962 calendar of the source; this day is being rebuilt to the pre-1955 Breviary.</p>';
         }
         $('#dayMeta').textContent = shortDate(d);
+        // the title and rank kept for the next visit to this Hour, which office.html writes before the scripts have run
+        try { localStorage.setItem('officeHead', JSON.stringify({k: state.rite + '|' + key + '|' + hour, t: $('#dayTitle').textContent, r: $('#dayRank').textContent})); } catch (er) {}
         var rows = rowsOf(day, hour);
         main.innerHTML = '<header class="o-head"><h1>' + esc(h[1]) + '</h1><p class="o-sub">' + esc(h[2]) + '</p></header>' + note +
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
@@ -689,6 +699,7 @@
         if (state.chant) { drawChants(main); drawPsalms(main); }
       })
       .catch(function () {
+        loading(false);
         main.innerHTML = '<p class="o-msg">The Office for this day could not be loaded. If you are offline, open the day once while online to keep it.</p>';
       });
   }

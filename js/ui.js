@@ -350,28 +350,53 @@
     c.querySelector('.pt-name').textContent = name || '';
     return c;
   }
+  // speed (5 Dec 2026, the same curtain with less waiting): the fall starts in the frame of the click (its style is read
+  // at once, so the transition has a start, instead of waiting two frames for it), and the next page is asked for the moment
+  // the curtain is down (the end of its fade) rather than after a fixed wait; the tour keeps its slower pace
   function curtain(name, then, fast) {
     if (document.documentElement.classList.contains('no-anim')) { then(); return document.createElement('div'); }
     var old = document.querySelector('.pt-curtain'); if (old) old.remove();
     var c = curtainEl(name, false); document.body.appendChild(c);
     try { sessionStorage.setItem('pt', name || ' '); } catch (e) {}
-    requestAnimationFrame(function () { requestAnimationFrame(function () { c.classList.add('on'); }); });
-    setTimeout(then, fast ? 300 : 520);
+    if (!fast) { requestAnimationFrame(function () { requestAnimationFrame(function () { c.classList.add('on'); }); }); setTimeout(then, 520); return c; }
+    var gone = false, go = function () { if (!gone) { gone = true; then(); } };
+    getComputedStyle(c).opacity; c.classList.add('on');
+    c.addEventListener('transitionend', function (e) { if (e.target === c && e.propertyName === 'opacity') go(); });
+    setTimeout(go, 300);   // a fade that never ends (a hidden tab, reduced motion): the old wait
     return c;
   }
   function lift(c, delay) {
-    setTimeout(function () { c.classList.add('lift'); setTimeout(function () { c.remove(); }, 520); }, delay || 0);
+    var go = function () { c.classList.add('lift'); setTimeout(function () { c.remove(); }, 520); };
+    if (delay) setTimeout(go, delay); else go();
   }
   window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
     'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About', 'settings.html': 'Settings'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
+  // the page of the site a link goes to (none for another site, a file, or a link opened elsewhere)
+  function ptLink(t) {
+    var a = t && t.closest && t.closest('a[href]'); if (!a || a.target === '_blank' || a.hasAttribute('download')) return null;
+    var u; try { u = new URL(a.getAttribute('href'), location.href); } catch (er) { return null; }
+    if (u.origin !== location.origin || !/(\.html|\/)$/.test(u.pathname)) return null;
+    return {a: a, u: u};
+  }
+  // speed (5 Dec 2026): the next page is asked for as the finger touches a link (or the mouse rests on it), so that the
+  // service worker, which the phone puts to sleep after a while, is awake and the page at hand when the curtain is down
+  var rawFetch = window.fetch, warmed = {};
+  function warm(e) {
+    if (!rawFetch || (e.type === 'pointerover' && e.pointerType !== 'mouse')) return;
+    var l = ptLink(e.target); if (!l || l.u.pathname === location.pathname || /[?&](embed|print)=1/.test(l.u.search)) return;
+    var k = l.u.origin + l.u.pathname + l.u.search; if (warmed[k] && Date.now() - warmed[k] < 15000) return;
+    warmed[k] = Date.now();
+    try { rawFetch.call(window, k, {credentials: 'same-origin'}).catch(function () {}); } catch (er) {}
+  }
+  document.addEventListener('pointerdown', warm, true);
+  document.addEventListener('pointerover', warm, true);
   // a link to another page of the site, or a search result: the curtain, then the page
   document.addEventListener('click', function (e) {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    var a = e.target.closest && e.target.closest('a[href]'); if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
-    var u; try { u = new URL(a.getAttribute('href'), location.href); } catch (er) { return; }
-    if (u.origin !== location.origin || !/(\.html|\/)$/.test(u.pathname)) return;
+    var l = ptLink(e.target); if (!l) return;
+    var a = l.a, u = l.u;
     if (/[?&](embed|print)=1/.test(u.search) || document.documentElement.classList.contains('no-anim') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
     var same = u.pathname === location.pathname, fromSearch = !!a.closest('.srch');
     if (same && (!fromSearch || u.hash === location.hash)) return;   // on this page: no curtain, but for a search result
@@ -386,17 +411,82 @@
       else location.href = u.href;
     }, true);
   }, false);
-  // this page, come to through the curtain: uncover it once it is drawn
+  // this page, come to through the curtain: uncover it once what is on the screen is drawn
+  // speed (5 Dec 2026): no longer at the load of the whole page (which waits for everything below the screen too, and then
+  // a further eighth of a second), but as soon as the first screen is in its final state: the page read, its fonts in, the
+  // chants and pictures on the screen drawn, what the page fetched (the Hours of the Office, a chant of the library) come in,
+  // read and drawn, and nothing else changed on the screen since the frame before. So the page rises sooner, and never half
+  // drawn: the Office used to rise before its Hour was there (the Hour then filled the screen as the curtain lifted), and the
+  // Mass before the chant at the foot of the screen.
   (function () {
     var name = null; try { name = sessionStorage.getItem('pt'); sessionStorage.removeItem('pt'); } catch (e) {}
     if (!name) { document.documentElement.classList.remove('pt-in'); return; }
     var c = curtainEl(name.trim(), true);
     var add = function () { document.body.appendChild(c); document.documentElement.classList.remove('pt-in'); };
     if (document.body) add(); else document.addEventListener('DOMContentLoaded', add);
-    var st = tState(), tourHere = st && pageIdx() === st.p;
-    var up = function () { lift(c, tourHere ? 500 : 120); if (tourHere) setTimeout(function () { var s2 = tState(); if (s2) OPTour.run(s2.p, s2.s || 0, true); }, 650); };
-    if (document.readyState === 'complete') up(); else window.addEventListener('load', up);
-    setTimeout(function () { if (c.isConnected && !c.classList.contains('lift')) lift(c); }, 3500);   // never kept covered
+    var st = tState(), tourHere = st && pageIdx() === st.p, done = false;
+    var raw = window.fetch, R = window.Response && Response.prototype, rawBody = {}, busy = 0, mo = null, moved = [], changed = true;
+    var read = document.readyState === 'complete';
+    var up = function () {
+      if (done) return; done = true;
+      if (mo) mo.disconnect();
+      if (raw && window.fetch === counted) window.fetch = raw;
+      Object.keys(rawBody).forEach(function (k) { R[k] = rawBody[k]; });
+      lift(c, tourHere ? 500 : 0); if (tourHere) setTimeout(function () { var s2 = tState(); if (s2) OPTour.run(s2.p, s2.s || 0, true); }, 650);
+    };
+    // what the page fetches while it is covered, and the reading of it, is waited for (but not the list of what is new,
+    // which goes to the network each time): the page draws what came in the moment it is read, before the next frame
+    var hold = function (p) { busy++; var end = function () { busy--; changed = true; }; p.then(end, end); return p; };
+    var counted = function (u, o) { var p = raw.apply(window, arguments); return done || (o && o.cache === 'no-store') ? p : hold(p); };
+    if (raw) {
+      window.fetch = counted;
+      if (R) ['json', 'text'].forEach(function (k) {
+        var f = R[k]; if (typeof f !== 'function') return;
+        rawBody[k] = f; R[k] = function () { var p = f.apply(this, arguments); return done ? p : hold(p); };
+      });
+    }
+    // a script or style sheet the page adds (the readings of the Mass come so) is waited for, and a moment after it, as the
+    // page draws itself again a little after such a file comes
+    var file = function (n) {
+      if (!(n.tagName === 'SCRIPT' && n.src && n.async) && !(n.tagName === 'LINK' && /stylesheet/.test(n.rel))) return;   // (one added by a script: those in the page are read before it is)
+      hold(new Promise(function (ok) { var go = function () { setTimeout(ok, 50); }; n.addEventListener('load', go); n.addEventListener('error', go); }));
+    };
+    // a change on the screen holds it one frame more (a chant of the Mass waiting to be drawn has its own mark, .chant-wait,
+    // and the chants drawn below the screen while the first one is read do not hold it)
+    if (window.MutationObserver) {
+      mo = new MutationObserver(function (rs) {
+        for (var i = 0; i < rs.length; i++) {
+          for (var j = 0; j < rs[i].addedNodes.length; j++) if (rs[i].addedNodes[j].nodeType === 1) file(rs[i].addedNodes[j]);
+          var t = rs[i].target; if (t.nodeType !== 1) t = t.parentNode;
+          if (!t || c.contains(t) || (t.closest && t.closest('[data-ln]'))) continue;
+          if (moved.length > 80) changed = true; else moved.push(t);
+        }
+      });
+      mo.observe(document.documentElement, {childList: true, subtree: true, attributes: true, characterData: true});
+    }
+    if (!read) document.addEventListener('DOMContentLoaded', function () { read = true; changed = true; });
+    // the three faces of the text that every page uses are read now, while the page is still being made, and not only
+    // when its text is first laid out (the Office's Hour waited for them after it came)
+    if (document.fonts && document.fonts.load) ['16px "Crimson Text"', 'italic 16px "Crimson Text"', 'bold 16px "Crimson Text"'].forEach(function (f) { document.fonts.load(f).catch(function () {}); });
+    var seen = function (x) { var r = x.getBoundingClientRect(); return r.height > 0 && r.bottom > 0 && r.top < window.innerHeight; };
+    // (a chant on the screen still being drawn, when all else is there, is waited for a quarter of a second at most: its box
+    // already has its staves and its height, so it is drawn in place as the curtain rises, as it was before, on a slow phone)
+    // (and something on the screen that changes in every frame, a moving thing drawn by a script, holds it eight frames at most)
+    var rest = 0, moving = 0;
+    var drawn = function () {
+      var i, w = moved, fresh = changed; moved = []; changed = false;
+      for (i = 0; !fresh && i < w.length; i++) if (w[i].isConnected !== false && seen(w[i])) fresh = true;
+      if (!read || busy > 0 || (document.fonts && document.fonts.status === 'loading')) { rest = 0; moving = 0; return false; }
+      moving = fresh ? moving + 1 : 0;
+      if (moving && moving < 8) { rest = 0; return false; }
+      for (i = 0; i < document.images.length; i++) if (!document.images[i].complete && seen(document.images[i])) { rest = 0; return false; }
+      w = document.querySelectorAll('.chant-wait');
+      for (i = 0; i < w.length; i++) if (seen(w[i])) { if (!rest) rest = performance.now(); return performance.now() - rest > 250; }
+      return true;
+    };
+    var check = function () { if (done) return; if (drawn()) up(); else requestAnimationFrame(check); };
+    requestAnimationFrame(check);
+    setTimeout(up, 3500);   // never kept covered
   })();
   // back to a page from the browser's cache: no curtain left down
   window.addEventListener('pageshow', function (e) { if (e.persisted) Array.prototype.forEach.call(document.querySelectorAll('.pt-curtain'), function (x) { x.remove(); }); });
@@ -450,16 +540,33 @@
       f.innerHTML = 'For private devotion and reference, not an authoritative liturgical text. A private project, not affiliated with the Order of Preachers. <a href="about.html">About</a>';
       sh.appendChild(f);
     }
-    function set(open) {
-      sh.hidden = !open; if (bk) bk.hidden = !open; g.setAttribute('aria-expanded', open);
-      document.body.classList.toggle('sheet-open', open);
-      if (open) { sh.setAttribute('tabindex', '-1'); sh.focus(); }
-      else g.focus();
+    // speed-qol G: the sheet slides in from the right and its backdrop fades, and both go out the same way before the sheet is
+    // hidden. Transform and opacity only, so the compositor runs it without laying the page out again; a press while it is
+    // still moving turns it back from where it is. Off with "animations off" (html.no-anim) and the device's reduced motion.
+    var shOpen = !sh.hidden, shAnim = null;
+    function shMove(open, done) {
+      var still = document.documentElement.classList.contains('no-anim') || !sh.animate || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+      if (shAnim && shAnim[0].playState === 'running') shAnim.forEach(function (a) { a.reverse(); });
+      else if (still) { shAnim = null; done(); return; }
+      else {
+        var o = {duration: open ? 280 : 230, easing: open ? 'cubic-bezier(.2,.8,.2,1)' : 'cubic-bezier(.4,0,.7,.2)', fill: 'both'};
+        shAnim = [sh.animate([{transform: open ? 'translateX(100%)' : 'none'}, {transform: open ? 'none' : 'translateX(100%)'}], o)];
+        if (bk) shAnim.push(bk.animate([{opacity: open ? 0 : 1}, {opacity: open ? 1 : 0}], o));
+      }
+      var mine = shAnim;
+      mine[0].onfinish = function () { if (shAnim !== mine) return; done(); mine.forEach(function (a) { a.cancel(); }); shAnim = null; };
     }
-    g.addEventListener('click', function () { set(sh.hidden); });
+    function set(open) {
+      if (open === shOpen) return;
+      shOpen = open; g.setAttribute('aria-expanded', open);
+      document.body.classList.toggle('sheet-open', open);
+      if (open) { sh.hidden = false; if (bk) bk.hidden = false; sh.setAttribute('tabindex', '-1'); try { sh.focus({preventScroll: true}); } catch (e) { sh.focus(); } shMove(true, function () {}); }
+      else { g.focus(); shMove(false, function () { sh.hidden = true; if (bk) bk.hidden = true; }); }
+    }
+    g.addEventListener('click', function () { set(!shOpen); });
     if (x) x.addEventListener('click', function () { set(false); });
     if (bk) bk.addEventListener('click', function () { set(false); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !sh.hidden) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && shOpen) set(false); });
     // choosing a day closes the sheet, so the Mass or Hour is seen at once
     sh.addEventListener('change', function (e) { if (e.target.id === 'date' || e.target.id === 'selMass') setTimeout(function () { set(false); }, 120); });
     sh.addEventListener('click', function (e) { if (e.target.closest('.cal-day, .alt')) setTimeout(function () { set(false); }, 120); });
@@ -568,9 +675,16 @@
       rb.addEventListener('click', function () {
         var main = document.getElementById('mass'), w0 = main ? main.clientWidth : 0;
         var c = !document.documentElement.classList.contains('rail-closed');
+        // speed-qol G: the page takes its new place in one step, laid out once, and glides there by a transform while the rail
+        // folds beside it; animating the page's padding laid the whole Mass, chant and all, out again on every frame
+        var still = document.documentElement.classList.contains('no-anim') || !document.body.animate || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+        var flow = still ? [] : Array.prototype.filter.call(document.body.children, function (k) {
+          var cs = getComputedStyle(k); return cs.position === 'static' && cs.display !== 'none' && cs.transform === 'none' && !/^(SCRIPT|STYLE|LINK|TEMPLATE)$/.test(k.tagName);
+        }).map(function (k) { return [k, k.getBoundingClientRect().left]; });
         document.documentElement.classList.toggle('rail-closed', c);
         try { localStorage.setItem(RKEY, c ? '1' : '0'); } catch (e) {}
         railMark();
+        flow.forEach(function (f) { var dx = f[1] - f[0].getBoundingClientRect().left; if (Math.abs(dx) > 1) f[0].animate([{transform: 'translateX(' + dx + 'px)'}, {transform: 'none'}], {duration: 240, easing: 'cubic-bezier(.2,.8,.2,1)'}); });
         // the Mass's chants are laid out to the width of the column: drawn again when the column has changed
         setTimeout(function () { if (main && main.children.length && Math.abs(main.clientWidth - w0) > 30 && window.ProprOP && ProprOP.redraw) ProprOP.redraw(); }, 260);
       });

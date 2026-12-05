@@ -430,11 +430,14 @@
   // whole psalm plays
   function drawAll(box) {
     var todo = Array.prototype.filter.call(box.querySelectorAll('.pst-chant[data-g]:not([data-done])'), function () { return true; });
-    if (!todo.length || !window.OPChant) return Promise.resolve();
-    return Promise.all(todo.map(function (c) {
+    if (!window.OPChant) return Promise.resolve();
+    var mine = Promise.all(todo.map(function (c) {
       c.setAttribute('data-done', '1');
-      return Promise.resolve(OPChant.render(c, c.getAttribute('data-g'), {dropCap: false, keepTP: true})).then(function () { c.style.minHeight = ''; });
+      return Promise.resolve(OPChant.render(c, c.getAttribute('data-g'), {dropCap: false, keepTP: true, now: true})).then(function () { c.style.minHeight = ''; });
     }));
+    // verses already asked for but still waiting to come near the screen (js/chant.js draws chants lazily): drawn now too
+    var waiting = OPChant.drawAll && Array.prototype.some.call(box.querySelectorAll('.pst-chant[data-done]'), function (c) { return !c.querySelector('svg'); });
+    return Promise.all([mine, waiting ? OPChant.drawAll() : null]);
   }
   function open(box) {
     if (cur && cur.box === box) { build(); toggle(); return; }

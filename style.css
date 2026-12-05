@@ -412,8 +412,15 @@ body.sheet-open { overflow: hidden; }
   display: inline-flex; align-items: center; justify-content: center; padding: 0; }
 .theme-btn:hover { color: var(--cappa-ink); border-color: var(--cappa-ink); }
 @media screen {
-  html[data-theme="dark"] { --paper: #151412; --card: #1c1a17; --shadow: none; --bar: #1c1a17; --bar-ink: #e6e3dc; --bar-muted: #a09c94; --bar-line: #34322f; --ink: #e6e3dc; --muted: #a09c94; --line: #36332e; --soft: #201e1a; --rubric: #e0707a; color-scheme: dark; }
-  html[data-theme="dark"] .chant svg { filter: invert(.9) hue-rotate(180deg); }
+  /* speed-qol J (5 Dec 2026, Joseph: "dark mode doesn't look great still"): one warm night palette in three levels, the page,
+     the cards a step lighter, and what floats over them (menus, sheets, dialogs) a step lighter again, so that a card never
+     sinks below the page; the ink a warm off-white (13.9:1), the quiet ink 7.1:1, the rubrics a true red rather than a pink
+     (6.3:1); --rubric-solid is the red behind light words (a chosen button, the update banner), 5.4:1 with --on-red. The bar is
+     the colour js/ui.js gives the phone's own top bar (theme-color #1a1917), so the two meet without a seam. The cappa colours
+     (the date's calendar, the older controls) take the same levels instead of a pure black. */
+  html[data-theme="dark"] { --paper: #161513; --card: #1e1c19; --pop: #252320; --soft: #23201c; --shadow: none; --bar: #1a1917; --bar-ink: #e7e0d4; --bar-muted: #a9a195; --bar-line: #302d28;
+    --ink: #e7e0d4; --muted: #a9a195; --line: #3a3630; --rubric: #e27b6e; --rubric-solid: #a8433c; --on-red: #fbf4ea;
+    --cappa: var(--pop); --cappa-ink: var(--ink); --cappa-muted: var(--muted); --cappa-line: #3f3b34; color-scheme: dark; }
   html[data-theme="dark"] .chant-select { background: var(--soft); }
   html[data-theme="dark"] .report-btn { background: var(--soft); color: var(--ink); border-color: var(--line); }
   html[data-theme="dark"] img:not([src$=".svg"]) { filter: brightness(.85); }
@@ -526,7 +533,7 @@ body.en-only .m-tr, body.en-only .reading .r-cols > .en-text, body.en-only .orat
 .o-tr, .o-lp .o-en, .o-pair .o-en { font-style: normal; color: var(--muted); }
 .o-tr { font-size: 15.5px; line-height: 1.55; border-left: 2px solid var(--line); padding-left: 11px; }
 .o-lp .o-en, .o-pair .o-en { font-size: 15px; }
-html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, html[data-theme="dark"] .hw-days button.on { background: rgba(224, 112, 122, .14); }
+html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, html[data-theme="dark"] .hw-days button.on { background: rgba(226, 123, 110, .14); }
 .part .said .said-rub { color: var(--rubric); font-style: italic; font-size: .92em; }
 .rb-sec, .rb-ph, #generales { scroll-margin-top: calc(var(--toph, 54px) + 70px); }
 /* the form of Mass: the long label where there is room */
@@ -839,3 +846,26 @@ html.pt-in::before { content: ''; position: fixed; inset: 0; z-index: 330; backg
 @keyframes ptBar { from { left: -40%; } to { left: 100%; } }
 @media (prefers-reduced-motion: reduce) { .pt-curtain, .pt-in { transition: none; } .pt-in svg, .pt-bar::after { animation: none; } }
 @media print { .pt-curtain, html.pt-in::before { display: none !important; } }
+
+/* speed-qol D: the Rubrics (2.2 MB, about a million pixels tall on a phone) and the Prayers are long pages; each section is laid
+   out and painted only when it comes near the screen. A section not yet drawn takes the height its build script estimated for it
+   (--cp on a phone, one column; --cd on a computer, two columns), so the scrollbar and the jumps to an anchor stay right; "auto"
+   keeps the real height once the section has been drawn. Find in page, links to an anchor and the screen reader still reach the
+   whole text. The larger text sizes (html.ts-l, ts-xl) zoom the page and give more lines, so the estimate grows with them. */
+.rb .rb-sec, .pr .pr-sec { content-visibility: auto; contain-intrinsic-height: auto var(--cd, 1500px); }
+html.ts-l .rb .rb-sec, html.ts-l .pr .pr-sec { contain-intrinsic-height: auto calc(var(--cd, 1500px) * 1.08); }
+html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto calc(var(--cd, 1500px) * 1.17); }
+@media (max-width: 760px) {
+  .rb .rb-sec, .pr .pr-sec { contain-intrinsic-height: auto var(--cp, 3000px); }
+  html.ts-l .rb .rb-sec, html.ts-l .pr .pr-sec { contain-intrinsic-height: auto calc(var(--cp, 3000px) * 1.08); }
+  html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto calc(var(--cp, 3000px) * 1.17); }
+}
+/* printed, every section is drawn */
+@media print { .rb .rb-sec, .pr .pr-sec { content-visibility: visible; } }
+/* a link to one paragraph (the site's search gives about a thousand) put its first lines under the bar at the top of a phone:
+   it now lands where a link to a section does */
+.rb .rb-pair[id] { scroll-margin-top: 70px; }
+/* speed-qol C: a chant waiting far from the screen (js/chant.js draws it when it comes near, or when the phone is idle)
+   shows its faint staves without the moving light, so that a page of many chants is not animating them all at once */
+.chant.chant-wait.chant-far, .chant.chant-wait.chant-far::before { animation: none; }
+.chant.chant-wait.chant-far::before { display: none; }

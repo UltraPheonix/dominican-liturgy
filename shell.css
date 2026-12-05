@@ -460,7 +460,7 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 /* the booklet builder: the page cream like the others (booklet.css keeps --paper white for the booklet's own pages, .b-page) */
 @media screen {
   body[data-page="book"].builder { --paper: #FBF8F2; }
-  html[data-theme="dark"] body[data-page="book"].builder { --paper: #121212; }
+  html[data-theme="dark"] body[data-page="book"].builder { --paper: #161513; }   /* speed-qol J: the night page, warm like the others */
   body[data-page="book"].builder .bld-sel { background-color: var(--card); }
 }
 
@@ -484,8 +484,9 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 }
 /* the computer's rail: ink and a thin red bar for where you are; the ☰ button folds it to a strip of icons */
 @media (min-width: 1000px) {
-  body.shell .top { border-bottom: 0; border-right: 1px solid var(--bar-line); transition: width .18s ease; }
-  body.shell { transition: padding-left .18s ease; }
+  /* speed-qol G: only the rail's width moves; the page steps over at once and js/ui.js glides it there by a transform, since
+     animating body's padding laid the whole page (all the chant) out again on every frame */
+  body.shell .top { border-bottom: 0; border-right: 1px solid var(--bar-line); transition: width .24s cubic-bezier(.2,.8,.2,1); }
   body.shell .nav a { display: flex; align-items: center; gap: 10px; color: var(--bar-muted); }
   body.shell .nav a:hover { color: var(--bar-ink); background: color-mix(in srgb, var(--bar-ink) 5%, transparent); }
   body.shell .nav a[aria-current="page"] { background: none; color: var(--bar-ink); box-shadow: inset 3px 0 0 var(--rubric); border-radius: 0 8px 8px 0; }
@@ -530,7 +531,12 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
    2. a selected button no longer flashes a cream block: a soft red tint with the ink, as the menu's current page
    3. warmer charcoal (style.css), and the notes a warm off-white instead of blue-white */
 @media screen {
-  html[data-theme="dark"] .chant svg { filter: invert(.88) sepia(.12) hue-rotate(180deg) saturate(1.1); }
+  /* speed-qol J: the staff lines and bars are drawn in currentColor, which was the light ink and so came out of the filter
+     almost black: faint staves, and a dark stroke across every note on a line. Black, like the notes, they come out light with
+     them, the staff lines a little quieter than the notes (light on dark looks heavier than dark on light); and the warmth is
+     added after the hue is turned back, so the notes are a warm off-white rather than a blue-white, and the red signs a red */
+  html[data-theme="dark"] .chant svg { color: #000; filter: invert(.87) hue-rotate(180deg) sepia(.1) saturate(1.6); }
+  html[data-theme="dark"] .chant svg .staffLine { stroke: #4a4a4a; }
   html[data-theme="dark"] .chant svg text.lyric, html[data-theme="dark"] .chant svg text.dropCap,
   html[data-theme="dark"] .chant svg text:not([fill]) { fill: #0d0d0d; }
   html[data-theme="dark"] .bld-tab[aria-selected="true"], html[data-theme="dark"] .bld-seg button[aria-checked="true"],
@@ -538,10 +544,10 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   html[data-theme="dark"] .hw-rite button.on, html[data-theme="dark"] body.shell .sheet .hw-rite button.on,
   html[data-theme="dark"] .lib-nav a[aria-current="page"], html[data-theme="dark"] .report-row .report-go,
   html[data-theme="dark"] .td-dcard.on {
-    background: rgba(224, 112, 122, .16) !important; color: var(--ink) !important; border-color: rgba(224, 112, 122, .55) !important; }
-  html[data-theme="dark"] .bld-pbtn { background: transparent; color: var(--rubric); border-color: rgba(224, 112, 122, .6); }
-  html[data-theme="dark"] .bld-pbtn:hover { background: rgba(224, 112, 122, .12); }
-  html[data-theme="dark"] .seg button.on { background: rgba(224, 112, 122, .18); color: var(--ink); }
+    background: rgba(226, 123, 110, .16) !important; color: var(--ink) !important; border-color: rgba(226, 123, 110, .55) !important; }
+  html[data-theme="dark"] .bld-pbtn { background: transparent; color: var(--rubric); border-color: rgba(226, 123, 110, .6); }
+  html[data-theme="dark"] .bld-pbtn:hover { background: rgba(226, 123, 110, .12); }
+  html[data-theme="dark"] .seg button.on { background: rgba(226, 123, 110, .18); color: var(--ink); }
   html[data-theme="dark"] .en-beta { color: var(--muted); }
 }
 
@@ -1036,3 +1042,179 @@ body.shell .sheet .row-sw small { line-height: 1.35; margin-top: 2px; }
 body.shell .sheet .rubopts .ro-chk { flex-direction: row-reverse; justify-content: space-between; align-items: center; gap: 16px;
   border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0; min-height: 30px; }
 body.shell .sheet .rubopts .ro-chk span { font-family: var(--serif); letter-spacing: 0; font-size: 17px; color: var(--ink); text-transform: none; font-variant: normal; }
+
+/* speed-qol G: smoother motion. Every rule here moves only transform and opacity (or, for the folds, the height of a section
+   being opened), and none of it changes how anything looks at rest; html.no-anim (above) and reduced motion turn it all off.
+   1. the site's Settings panel: hidden for real when closed, so it is neither drawn off-screen nor reached by Tab
+      (js/settings.js shows it and reads its style once before it slides in) */
+.us-panel[hidden], .us-back[hidden] { display: none; }
+/* 2. the small pop-ups (I am / Reading, the days of Holy Week, the date) and the search box come in with a short drop and fade */
+.who-list:not([hidden]), .hw-pop:not([hidden]), .date-pop:not([hidden]) { animation: gPop .18s cubic-bezier(.2,.8,.2,1); transform-origin: 30px 0; }
+.srch:not([hidden]) { animation: gFade .18s ease-out; }
+.srch:not([hidden]) > .srch-box { animation: gDrop .24s cubic-bezier(.2,.8,.2,1); }
+@keyframes gPop { from { opacity: 0; transform: translateY(-6px) scale(.98); } }
+@keyframes gFade { from { opacity: 0; } }
+@keyframes gDrop { from { opacity: 0; transform: translateY(-12px) scale(.985); } }
+/* 3. folding sections open and close smoothly where the browser can size to "auto" (Chrome and Edge 131+); elsewhere they
+      open at once, as before */
+@supports (interpolate-size: allow-keywords) {
+  .lib-toc, .sheet details.row, details.hw-fold, details.o-rub.rx { interpolate-size: allow-keywords; }
+  .lib-toc::details-content, .sheet details.row::details-content, details.hw-fold::details-content, details.o-rub.rx::details-content {
+    block-size: 0; overflow: clip; transition: block-size .26s cubic-bezier(.2,.8,.2,1), content-visibility .26s allow-discrete; }
+  .lib-toc[open]::details-content, .sheet details.row[open]::details-content, details.hw-fold[open]::details-content, details.o-rub.rx[open]::details-content { block-size: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .who-list, .hw-pop, .date-pop, .srch, .srch > .srch-box { animation: none !important; }
+  .lib-toc::details-content, .sheet details.row::details-content, details.hw-fold::details-content, details.o-rub.rx::details-content { transition: none !important; }
+}
+html.no-anim .lib-toc::details-content, html.no-anim .sheet details.row::details-content, html.no-anim details.hw-fold::details-content,
+html.no-anim details.o-rub.rx::details-content { transition: none !important; }
+@media print { .lib-toc::details-content, details.o-rub.rx::details-content, details.hw-fold::details-content { transition: none !important; } }
+.lib-toc.fold-now::details-content { transition: none !important; }
+/* speed-qol E: the page drawn in its final shape from the first paint, so nothing jumps once the scripts have run.
+   js/shell.js marks the body .shell, js/ui.js draws the menu's links and the ☰, and js/shell.js adds the search and the
+   Library's row of pages, all at the end of the page: until then the browser had painted the old bar across the top,
+   and the whole page moved (down by the bar, across by the rail) when they came. These rules give the page, until those
+   scripts have run, the shell's own shape (the rules above: "a side rail on a computer", "the iPhone, tidied"), and keep
+   the menu's links and tools out of sight until they are drawn, so they appear in their place and nothing else moves.
+   Today and the Office carry .shell in their HTML, so only the not-yet-drawn parts apply to them. */
+/* 1. the menu's links and tools: hidden until js/ui.js (the ☰ row) and js/shell.js (.shell) have drawn them */
+.top-in > .brand ~ .nav, body:not(.shell) .top .nav, body:not(.shell) .top .top-tools { visibility: hidden; }
+@media (min-width: 1000px) {
+  /* the rail, as body.shell gives it */
+  body:not(.shell) { padding-left: 196px; }
+  body:not(.shell) .top { position: fixed; top: 0; left: 0; bottom: 0; width: 196px; overflow-y: auto; border-bottom: 0; border-right: 1px solid var(--bar-line); }
+  body:not(.shell) .top-in { flex-direction: column; align-items: stretch; gap: 14px; padding: 20px 14px; max-width: none; min-height: 100%; box-sizing: border-box; }
+  body:not(.shell) .brand { padding: 0 6px 6px; }
+  body:not(.shell) .content > .inner { max-width: 1060px; }
+  html.rail-closed body:not(.shell) { padding-left: 56px; }
+  html.rail-closed body:not(.shell) .top { width: 56px; overflow-x: hidden; }
+  html.rail-closed body:not(.shell) .top-in { padding: 12px 6px; align-items: center; gap: 10px; }
+  html.rail-closed body:not(.shell) .brand { padding: 0; }
+  html.rail-closed body:not(.shell) .brand .t1 { display: none; }
+  /* the room of the ☰ above the name (.rail-head: the button, 36px, and a gap of 8px), until js/ui.js puts it there */
+  .top-in > .brand { margin-top: 44px; }
+}
+@media (max-width: 999px) {
+  /* the links become the tab bar at the foot of the screen: out of the bar at the top from the start */
+  body:not(.shell) .top .nav { display: none; }
+  body:not(.shell) { padding-bottom: 64px; }
+  body:not(.shell) .top-in { min-height: 46px; }
+  body:not(.shell) .brand { font-size: 17px; }
+}
+@media (max-width: 600px) {
+  body:not(.shell) .top-in { gap: 10px; padding: 0 12px; }
+  body:not(.shell) .brand .t1 { font-size: 17px; }
+  body:not(.shell) .content { padding: 12px 18px 90px; }
+}
+/* 2. the Library's row of pages (js/shell.js puts it above the page's own text): its room held on the Library's pages,
+      the same height and margins as the row itself (.lib-nav above), so the text does not drop when it comes
+      (it goes before the page's own text, so the room is held only while that text is still the first thing there) */
+.content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { content: ''; display: block; height: 40px; margin: 0 0 22px; }
+@media (max-width: 600px) {
+  .content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { height: 38.5px; margin: -4px 0 16px; }
+}
+/*    and the Library's own look for its long pages (body.pg-lib, put on by js/pages.js once the page has been read), from
+      the start: these are the rules above for body.pg-lib .prose, for the time before it */
+body:not(.pg-lib) .prose .rb-src, body:not(.pg-lib) .prose .pr-src { font-style: normal; font-size: 17px; line-height: 1.5; color: var(--muted); max-width: 46rem; margin: 0 0 16px; }
+body:not(.pg-lib) .prose .ai-note, body:not(.pg-lib) .prose .about-note { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 0 0 18px; max-width: 46rem; box-sizing: border-box; background-color: var(--card); }
+body:not(.pg-lib) .prose .ai-note { font-size: 14.5px; line-height: 1.45; color: var(--muted); }
+body:not(.pg-lib) .prose .about-note { box-shadow: var(--shadow); }
+body:not(.pg-lib) .prose .about-note p { margin: 0 0 8px; } body:not(.pg-lib) .prose .about-note p:last-child { margin: 0; }
+body:not(.pg-lib) .prose .about-note b { font-weight: 600; }
+body:not(.pg-lib) .prose .dedication { border: 0; padding: 0; margin: 0 0 22px; color: var(--muted); max-width: 46rem; }
+@media (max-width: 600px) {
+  body:not(.pg-lib) .prose h1 { font-size: 27px; line-height: 1.12; margin-bottom: 10px; }
+  body:not(.pg-lib) .prose .rb-src, body:not(.pg-lib) .prose .pr-src { font-size: 15.5px; }
+  body:not(.pg-lib) .prose .ai-note { font-size: 14px; }
+}
+/* 3. Today (js/today.js fills it in once the calendar's scripts have run): until then each empty block keeps about the
+      room it will take, a line for each line of the day and the measured height of the others at each width. On a
+      second visit the same day today.html holds the exact heights instead (tdHold); these are for the first. */
+.td-day > :empty::before { content: '\a0'; }
+.td-pills:empty { min-height: 74px; }
+.td-next:empty { min-height: 97px; }
+.td-tiles:empty { min-height: 120px; }
+.td-days:empty { min-height: 119px; }
+@media (max-width: 999px) { .td-tiles:empty { min-height: 139px; } }
+@media (max-width: 760px) { .td-pills:empty { min-height: 64px; } .td-tiles:empty { min-height: 211px; } .td-days:empty { min-height: 279px; } }
+@media (max-width: 700px) { .td-next:empty { min-height: 200px; } }
+@media (max-width: 600px) { .td-pills:empty { min-height: 98px; } .td-tiles:empty { min-height: 228px; } }
+/* 4. the Office: while an Hour is on its way (.o-loading, office.html and js/office.js), a line for its title and for its
+      rank, and the column at least a screen high, so the Hour's tabs stay put and the foot of the page is not seen first */
+.o-loading #dayTitle:empty::before { content: '\a0'; }
+.o-loading #office { min-height: 100vh; }
+@media (min-width: 601px) {
+  body.pg-office .o-loading .daybar { min-height: 33px; }   /* the chip that js/pages.js puts at the end of the bar */
+  body.pg-office .o-loading .day-t .day-sub:empty { display: block; }
+  .o-loading #dayRank:empty::before { content: '\a0'; }
+}
+/* 5. the Settings page (js/settings.js builds its rows just after the page has been read): a screen held for them, so the
+      foot of the page is not seen first and then pushed away */
+#setBody:empty { min-height: 100vh; }
+
+/* ===== speed-qol J: night mode, made even (5 Dec 2026, Joseph: "dark mode doesn't look great still, can you work on that").
+   Night only (every rule under html[data-theme="dark"], on screen); the day look is untouched. The palette is in style.css:
+   the page, the cards a step lighter, and --pop, a step lighter again, for what floats over the page. */
+@media screen {
+  /* 1. what floats (menus, the date's calendar, the search, dialogs, the tour, the feedback card) stands on its own level, with
+        a line round it and a deep shadow, instead of melting into the page (a dark shadow alone does not show on dark) */
+  html[data-theme="dark"] .who-list, html[data-theme="dark"] .pm-list, html[data-theme="dark"] .hw-pop, html[data-theme="dark"] .date-pop,
+  html[data-theme="dark"] .srch-box, html[data-theme="dark"] .report-dlg, html[data-theme="dark"] .new-dlg, html[data-theme="dark"] .tour-card,
+  html[data-theme="dark"] .fb-card {
+    background-color: var(--pop); border: 1px solid var(--line); box-shadow: 0 14px 44px rgba(0, 0, 0, .55), 0 2px 6px rgba(0, 0, 0, .3); }
+  html[data-theme="dark"] body.shell .sheet .pm-list { background: none; border: 0; box-shadow: none; }   /* the list laid flat in Settings */
+  html[data-theme="dark"] .srch, html[data-theme="dark"] .report-dlg::backdrop, html[data-theme="dark"] .new-dlg::backdrop { background: rgba(0, 0, 0, .58); }
+  html[data-theme="dark"] .tour-spot { box-shadow: 0 0 0 4px color-mix(in srgb, var(--rubric) 55%, transparent), 0 0 0 9999px rgba(0, 0, 0, .62); }
+
+  /* 2. a chosen item that was filled with the ink (a cream block on the dark): the soft red tint of the other chosen items */
+  html[data-theme="dark"] .srch-kind.on, html[data-theme="dark"] .lbx-seg.lbx-seasons .lbx-tab.on, html[data-theme="dark"] .cal-day.sel,
+  html[data-theme="dark"] .sbtn.on, html[data-theme="dark"] .en-toggle.on, html[data-theme="dark"] .gear[aria-expanded="true"] {
+    background: rgba(226, 123, 110, .16); color: var(--ink); border-color: rgba(226, 123, 110, .55); }
+  html[data-theme="dark"] .cal-day.sel .cal-dot { box-shadow: none; }
+  html[data-theme="dark"] .cal-day:hover { background: var(--soft); }
+  /* a segmented control's chosen part was the card colour, darker than its track: it now stands a step above it */
+  html[data-theme="dark"] .lbx-seg .lbx-tab.on, html[data-theme="dark"] .set-seg button.on { background: #36332d; color: var(--ink); box-shadow: 0 1px 2px rgba(0, 0, 0, .4); }
+  html[data-theme="dark"] .lbx-types .lbx-tab.on { background: none; box-shadow: inset 0 -2px 0 var(--rubric); color: var(--rubric); }
+  html[data-theme="dark"] .lbx-seg.lbx-seasons .lbx-tab.on { box-shadow: none; }
+
+  /* 3. the one button to press (Next, Got it, Send feedback, Write an email, Add to home screen): the deep red with light words,
+        where it was a cream block; and the light words on the red (the roles, the calendars, the banner) on a red deep enough to
+        read them (the night's light red behind white was 3:1) */
+  html[data-theme="dark"] .tour-row .tour-next, html[data-theme="dark"] .new-ok, html[data-theme="dark"] .fb-row .fb-yes,
+  html[data-theme="dark"] .report-row a.report-go, html[data-theme="dark"] .report-row .report-go, html[data-theme="dark"] .app-btn.app-install {
+    background: var(--rubric-solid) !important; color: var(--on-red) !important; border-color: var(--rubric-solid) !important; }
+  html[data-theme="dark"] .sh-roles button[aria-checked="true"], html[data-theme="dark"] body.shell .sheet .sh-roles button[aria-checked="true"],
+  html[data-theme="dark"] .sheet .seg button[aria-checked="true"], html[data-theme="dark"] body.shell .sheet #segCal button[aria-checked="true"],
+  html[data-theme="dark"] body.shell .sheet .seg-cal button[aria-checked="true"], html[data-theme="dark"] .site-foot .support-btn:not(.alt),
+  html[data-theme="dark"] .sw-toast, html[data-theme="dark"] .set-danger:hover, html[data-theme="dark"] .sheet .sh-seg button.on {
+    background: var(--rubric-solid); border-color: var(--rubric-solid); color: var(--on-red); }
+  html[data-theme="dark"] .sw-toast { box-shadow: 0 8px 28px rgba(0, 0, 0, .5); }
+  html[data-theme="dark"] body.shell .sheet .sh-roles button[aria-checked="true"] small { color: color-mix(in srgb, var(--on-red) 85%, transparent); }
+  /* the small notices filled with the ink (offline, saved): on the floating level, with the ink */
+  html[data-theme="dark"] .off-mark, html[data-theme="dark"] .set-saved { background: var(--pop); color: var(--ink); border: 1px solid var(--line); box-shadow: 0 8px 28px rgba(0, 0, 0, .5); }
+  /* the switch: the knob in the warm ink, not a white disc; on, the deep red */
+  html[data-theme="dark"] .set-sw::after { background: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .5); }
+  html[data-theme="dark"] .set-sw:checked { background: var(--rubric-solid); }
+  html[data-theme="dark"] .set-sw:checked::after { background: var(--on-red); }
+
+  /* 4. outlines in the full ink glared (the report's and the feedback card's buttons): the quieter line, the ink on hover */
+  html[data-theme="dark"] .report-row a, html[data-theme="dark"] .report-row button, html[data-theme="dark"] .fb-row a, html[data-theme="dark"] .fb-row button {
+    border-color: color-mix(in srgb, var(--ink) 32%, transparent); }
+  html[data-theme="dark"] .report-row a:hover, html[data-theme="dark"] .report-row button:hover, html[data-theme="dark"] .fb-row button:hover { border-color: var(--ink); }
+
+  /* 5. the date fields in Settings kept the day's light calendar icon and pop-up */
+  html[data-theme="dark"] body.shell .sheet input[type=date], html[data-theme="dark"] body.shell .sheet .sh-date,
+  html[data-theme="dark"] body.shell .sheet .sh-sel { color-scheme: dark; }
+
+  /* 6. practice mode: the warm ink at its brightest, not a pure white */
+  html[data-theme="dark"] body.practice #mass .la, html[data-theme="dark"] body.practice #mass .o-la, html[data-theme="dark"] body.practice #mass p { color: #f4eee4; }
+}
+@media screen {
+  /* speed-qol J: the liturgical colour's dot (its colour is set by the scripts): the white of a feast a warm white, not a glaring
+     disc; the black of a Requiem or Good Friday, nearly the page's own colour by night, ringed so that it shows */
+  html[data-theme="dark"] .dot.white, html[data-theme="dark"] .td-dot.white { background: #ece6da !important; box-shadow: none; }
+  html[data-theme="dark"] .dot[style*="17, 17, 17"], html[data-theme="dark"] .dot[style*="#111"], html[data-theme="dark"] .td-dot[style*="58, 58, 58"],
+  html[data-theme="dark"] .td-dot[style*="#3a3a3a"], html[data-theme="dark"] .bld-dot[style*="#222"], html[data-theme="dark"] .bld-dot[style*="34, 34, 34"] {
+    box-shadow: inset 0 0 0 1px var(--muted); }
+}
