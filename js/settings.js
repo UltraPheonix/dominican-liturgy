@@ -82,6 +82,9 @@
     row('Night', 'Follows your phone or computer', night),
     row('Animations', 'The curtain between pages, the tour, the chants as they load', toggle('anim', get('anim') !== 'off', function (on) {
       put('anim', on ? '' : 'off'); html.classList.toggle('no-anim', !on);
+    })),
+    row('Play buttons on chants', 'A Play button by each chant, to hear it on an organ or flute in the key you choose', toggle('playBtns', get('playBtns') !== '0', function (on) {
+      put('playBtns', on ? '1' : '0'); if (window.OPPlay && OPPlay.buttons) OPPlay.buttons(on);
     }))]);
 
   // ---- app and offline
