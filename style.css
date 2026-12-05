@@ -786,8 +786,23 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .tour-card.in { animation: none; }
 .tour-card.mid.in { animation: none; }
 @keyframes tourText { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
-.tour.out .tour-spot { transition: all .4s ease-in; width: 0 !important; height: 0 !important; }
+/* the tour, smoother (Joseph, 5 Dec 2026: "make the tour animations better"): the light glides and lands softly, then
+   breathes; the card glides with it and its words come in as it lands; at the end the light draws in to its middle */
+.tour { transition: opacity .4s ease; }
+.tour-spot { transition-property: left, top, width, height; transition-duration: .62s; transition-timing-function: cubic-bezier(.22, 1, .36, 1); will-change: left, top, width, height; }
+.tour-card { transition: left .62s cubic-bezier(.22, 1, .36, 1), top .62s cubic-bezier(.22, 1, .36, 1), width .62s cubic-bezier(.22, 1, .36, 1); will-change: left, top; }
+.tour-spot::after { animation: tourBreathe 2.6s ease-in-out infinite; }
+.tour-spot.moving::after { animation: none; opacity: 0; transition: opacity .15s; }
+.tour-spot.land::after { animation: tourLand .8s cubic-bezier(.22, 1, .36, 1), tourBreathe 2.6s ease-in-out .8s infinite; }
+@keyframes tourBreathe { 0%, 100% { opacity: .3; transform: scale(1); } 50% { opacity: .85; transform: scale(1.02); } }
+@keyframes tourLand { 0% { opacity: 1; transform: scale(1.1); } 100% { opacity: .3; transform: scale(1); } }
+.tour-card.in .tour-n, .tour-card.in h2, .tour-card.in .tour-t, .tour-card.in .tour-dots { animation: tourText .45s cubic-bezier(.22, 1, .36, 1) both; }
+.tour-card.in .tour-n { animation-delay: .04s; } .tour-card.in h2 { animation-delay: .09s; } .tour-card.in .tour-t { animation-delay: .14s; } .tour-card.in .tour-dots { animation-delay: .19s; }
+.tour-card.first { animation: tourCardIn .55s cubic-bezier(.22, 1, .36, 1) both; }
+@keyframes tourCardIn { from { opacity: 0; transform: translateY(16px) scale(.96); } to { opacity: 1; transform: none; } }
+.tour.out .tour-spot { transition: left .45s cubic-bezier(.55, 0, .7, .2), top .45s cubic-bezier(.55, 0, .7, .2), width .45s cubic-bezier(.55, 0, .7, .2), height .45s cubic-bezier(.55, 0, .7, .2); }
 .tour.out .tour-card { transition: opacity .3s, transform .3s; opacity: 0; transform: translateY(10px) scale(.97); }
+@media (prefers-reduced-motion: reduce) { .tour-spot, .tour-card { transition: none; } .tour-spot::after, .tour-spot.land::after, .tour-card.first, .tour-card.in .tour-n, .tour-card.in h2, .tour-card.in .tour-t, .tour-card.in .tour-dots { animation: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .tour-hero line, .tour-hero rect, .tour-hero .tc, .tour-card .tour-n, .tour-card h2, .tour-card .tour-t { animation: none; opacity: 1; stroke-dashoffset: 0; } }
 /* English only: the said propers in English, the Latin hidden (Joseph, 4 Dec 2026: "For the English mode the propers still
    show Latin during a low mass") */
@@ -805,6 +820,7 @@ body.en-only .part .said + .m-tr { display: block !important; color: var(--ink);
 .tour-dots i.past { background: color-mix(in srgb, var(--rubric) 35%, var(--line)); }
 .tour.from-curtain .tour-card { animation-delay: .2s; }
 .tour.leave .tour-card { transition: opacity .25s, transform .25s; opacity: 0; transform: translateY(-8px); }
+.tour-spot.track, .tour-card.track { transition-duration: .16s; transition-timing-function: linear; }   /* following the page as it moves (js/ui.js draw) */
 /* the curtain between pages (js/ui.js curtain; the tour and every page change): the paper, the cross, the page's name and a
    thin line running under it; it falls in a quarter of a second and lifts once the page is drawn */
 html.pt-in::before { content: ''; position: fixed; inset: 0; z-index: 330; background: var(--paper); }

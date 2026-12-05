@@ -98,6 +98,7 @@
     // the list is fetched each time (sw.js never keeps it), and shown when its id is one not seen
     fetch('data/whatsnew.json', {cache: 'no-store'}).then(function (r) { return r.ok ? r.json() : null; }).then(function (W) {
       if (!W || !W.id || W.id === seen || !W.items || !W.items.length || newShown) return;
+      if (document.querySelector('.tour') || tState()) return;   // a tour began meanwhile: the list waits for another visit
       newShown = true; showNew(W);
     }).catch(function () {});
   }
@@ -115,7 +116,8 @@
     dl.addEventListener('cancel', function (e) { e.preventDefault(); done(); });
     dl.addEventListener('click', function (e) { if (e.target === dl) done(); });
     document.body.appendChild(dl);
-    setTimeout(function () { if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, 700);
+    setTimeout(function () { if (document.querySelector('.tour') || tState()) { dl.remove(); return; }   // a tour began meanwhile
+      if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, 700);
   }
   // ---- the tour (Joseph, 4 Dec 2026: "a website tour animation on first open with a button somewhere to play again"): a soft
   // light moves from one part of the page to the next, each with a line on what it is for; Settings and Today play it again
@@ -172,6 +174,10 @@
     },
     run: function (pi, si, fromCurtain) {
       if (document.querySelector('.tour')) return;
+      // never inside a page shown within another (the booklet's preview) or printed: it shares the tour's place in the site
+      if (window.self !== window.top || /[?&](embed|print|autoprint)=1/.test(location.search)) return;
+      // a list opened just before (what is new, report an error) would cover the tour: it waits for another visit
+      Array.prototype.forEach.call(document.querySelectorAll('dialog[open]'), function (d) { try { d.close(); } catch (e) {} if (d.classList.contains('new-dlg')) d.remove(); });
       var P = TPAGES[pi];
       var vis = function (sel) { if (!sel) return null; var els = document.querySelectorAll(sel); for (var i = 0; i < els.length; i++) { var r = els[i].getBoundingClientRect(); if (r.width > 4 && r.height > 4 && getComputedStyle(els[i]).visibility !== 'hidden') return els[i]; } return null; };
       var steps = P.steps.filter(function (t) { return !t[0] || vis(t[0]); });
@@ -188,37 +194,129 @@
       TPAGES.forEach(function (x, k) { var sp = document.createElement('span'); sp.textContent = x.name; if (k === pi) sp.className = 'on'; else if (k < pi) sp.className = 'done'; pg.appendChild(sp); });
       var spot = root.querySelector('.tour-spot'), card = root.querySelector('.tour-card'), i = Math.min(si, steps.length - 1);
       steps.forEach(function () { root.querySelector('.tour-dots').appendChild(document.createElement('i')); });
+      // (4 Dec 2026, reliability, Joseph: "make the tour reliable"): the light waits until the page has stopped scrolling,
+      // follows the thing it shows when the page moves under it (a scroll, a part drawn late, a turned phone), keeps clear
+      // of the bars at the top and foot of the page, and leaves room for the card under a tall part
+      var shown = true, cur = null, busy = false, seq = 0, last = '', drawn = '';
+      var follow = setInterval(function () {
+        if (!shown || busy || !cur) return;
+        if (!cur.isConnected) { cur = vis(steps[i][0]); if (!cur) return; }
+        var r = cur.getBoundingClientRect();
+        if (Math.round(r.left) + ',' + Math.round(r.top) + ',' + Math.round(r.width) + ',' + Math.round(r.height) !== last) draw(true);
+      }, 120);
       var close = function (done) { if (done) { try { localStorage.setItem('tourDone', '1'); } catch (e) {} tSave(null); }
-        root.classList.add('out'); setTimeout(function () { root.remove(); }, 450); document.removeEventListener('keydown', key); window.removeEventListener('resize', place); };
+        shown = false; clearInterval(follow); clearTimeout(landT);
+        var sr = spot.getBoundingClientRect(); spot.classList.remove('track', 'land');
+        spot.style.cssText = 'left:' + (sr.left + sr.width / 2) + 'px;top:' + (sr.top + sr.height / 2) + 'px;width:0;height:0';   // drawn in to its middle
+        root.classList.add('out'); setTimeout(function () { root.remove(); }, 450); document.removeEventListener('keydown', key); window.removeEventListener('resize', onResize); };
+      // what covers the page at its top (the header, the bar of parts) or its foot (the tab bar): fixed or sticky, not holding t
+      var cover = function (t, atFoot) {
+        var vw = window.innerWidth, vh = window.innerHeight, y = atFoot ? vh - 2 : 2, edge = atFoot ? vh : 0;
+        for (var n = 0; n < 4; n++) {
+          var hit = edge;
+          // three points across, at the edge and a little further in (a bar may stick a few pixels below the one above it)
+          [[0.2, 0], [0.5, 0], [0.8, 0], [0.2, 6], [0.5, 6], [0.8, 6]].forEach(function (q) {
+            var els = document.elementsFromPoint(vw * q[0], atFoot ? y - q[1] : y + q[1]);
+            for (var k = 0; k < els.length; k++) {
+              for (var a = els[k]; a && a !== document.body && a !== document.documentElement; a = a.parentElement) {
+                if (root.contains(a)) break;
+                var pos = getComputedStyle(a).position;
+                if (pos === 'fixed' || pos === 'sticky') {
+                  if (!a.contains(t)) { var b = a.getBoundingClientRect(); if (atFoot ? b.top < hit && b.top > vh * 0.6 : b.bottom > hit && b.bottom < vh * 0.4) hit = atFoot ? b.top : b.bottom; }
+                  break;
+                }
+              }
+            }
+          });
+          if (atFoot ? hit >= edge : hit <= edge) break;
+          edge = hit; y = atFoot ? hit - 2 : hit + 2;
+        }
+        return atFoot ? vh - edge : edge;
+      };
+      // until the page stops moving (a smooth scroll, a part still being drawn), then once more
+      var settle = function (t, then) {
+        var k0 = '', still = 0, n = 0, my = seq;
+        (function tick() {
+          if (my !== seq || !shown) return;
+          var r = t.getBoundingClientRect(), k = Math.round(r.top) + ',' + Math.round(r.left) + ',' + Math.round(r.height);
+          still = k === k0 ? still + 1 : 0; k0 = k;
+          if (still >= 5 || ++n > 150) then(); else requestAnimationFrame(tick);
+        })();
+      };
+      var draw = function (track) {
+        var t = cur; if (!t) return;
+        var r2 = t.getBoundingClientRect(), vw = window.innerWidth, vh = window.innerHeight, pad = 8;
+        last = Math.round(r2.left) + ',' + Math.round(r2.top) + ',' + Math.round(r2.width) + ',' + Math.round(r2.height);
+        var h = Math.min(r2.height, vh * 0.42);   // a great block (the Office, the preview): its top only
+        var cw = Math.min(360, vw - 24);
+        card.style.width = cw + 'px'; var ch = card.offsetHeight || 220;
+        var below = r2.top + h + pad + 14 + ch < vh - 8, above = r2.top - pad - 14 - ch > 8;
+        var right = r2.right + 20 + cw < vw, left0 = r2.left - 20 - cw > 0;
+        // a tall part with no room beside it: the light shows less of it, and the card goes under
+        if (!below && !above && !right && !left0) { var h2 = vh - 8 - ch - 14 - pad - r2.top; if (h2 >= 40) { h = h2; below = true; } }
+        var top = below ? r2.top + h + pad + 14 : above ? r2.top - pad - 14 - ch : vh - ch - 16;
+        var left = Math.min(Math.max(12, r2.left + r2.width / 2 - cw / 2), vw - cw - 12);
+        // beside it, where there is no room above or below (a tall column): to the right, or the left
+        if (!below && !above) { if (right) { left = r2.right + 20; top = Math.min(Math.max(12, r2.top), vh - ch - 12); } else if (left0) { left = r2.left - 20 - cw; top = Math.min(Math.max(12, r2.top), vh - ch - 12); } }
+        top = Math.min(Math.max(12, top), vh - ch - 12);
+        spot.classList.toggle('track', !!track); card.classList.toggle('track', !!track);
+        var s = 'left:' + (r2.left - pad) + 'px;top:' + (r2.top - pad) + 'px;width:' + (r2.width + 2 * pad) + 'px;height:' + (h + 2 * pad) + 'px';
+        var c = 'left:' + left + 'px;top:' + top + 'px;width:' + cw + 'px';
+        if (s + c !== drawn) { spot.style.cssText = s; card.style.cssText = c; drawn = s + c; if (!track) moved(); }
+      };
+      // the light while it glides, and once it has landed (a ring that settles, then breathes: style.css)
+      var landT = 0;
+      var moved = function () {
+        spot.classList.remove('land'); spot.classList.add('moving'); clearTimeout(landT);
+        landT = setTimeout(function () { spot.classList.remove('moving'); void spot.offsetWidth; spot.classList.add('land'); }, 560);
+      };
       var place = function () {
-        var st = steps[i], t = vis(st[0]), vw = window.innerWidth, vh = window.innerHeight;
+        var st = steps[i], vw = window.innerWidth, vh = window.innerHeight;
+        seq++; busy = false;
         tSave({p: pi, s: i});
         card.querySelector('.tour-n').textContent = P.name + ' · ' + (i + 1) + ' of ' + steps.length;
         card.querySelector('h2').textContent = st[1]; card.querySelector('.tour-t').textContent = st[2];
         Array.prototype.forEach.call(root.querySelectorAll('.tour-dots i'), function (d0, k) { d0.classList.toggle('on', k === i); d0.classList.toggle('past', k < i); });
         root.querySelector('.tour-back').hidden = i === 0 && pi === 0;
-        var last = i === steps.length - 1;
-        root.querySelector('.tour-next').textContent = last ? (pi < total - 1 ? 'Next: ' + TPAGES[pi + 1].name + ' ›' : 'Finish') : (i === 0 && pi === 0 ? 'Start the tour' : 'Next');
+        var last1 = i === steps.length - 1;
+        root.querySelector('.tour-next').textContent = last1 ? (pi < total - 1 ? 'Next: ' + TPAGES[pi + 1].name + ' ›' : 'Finish') : (i === 0 && pi === 0 ? 'Start the tour' : 'Next');
         card.classList.remove('in'); void card.offsetWidth; card.classList.add('in');
-        if (!t) { spot.style.cssText = 'left:' + vw / 2 + 'px;top:' + vh / 2 + 'px;width:0;height:0'; card.style.cssText = 'left:50%;top:50%;transform:translate(-50%,-50%)'; card.classList.add('mid'); return; }
+        cur = vis(st[0]); drawn = '';
+        if (!cur) {
+          // nothing to show: the light draws in to the middle, the card comes to the middle (in pixels, so that it glides there)
+          spot.classList.remove('track'); card.classList.remove('track'); card.classList.add('mid');
+          var mw = Math.min(380, vw - 24); card.style.width = mw + 'px'; var mh = card.offsetHeight || 300;
+          spot.style.cssText = 'left:' + vw / 2 + 'px;top:' + vh / 2 + 'px;width:0;height:0';
+          card.style.cssText = 'left:' + (vw - mw) / 2 + 'px;top:' + Math.max(12, (vh - mh) / 2) + 'px;width:' + mw + 'px';
+          return;
+        }
         card.classList.remove('mid');
-        var r = t.getBoundingClientRect();
-        if (r.top < 70 || r.top > vh * 0.55) { try { t.scrollIntoView({block: r.height > vh * 0.5 ? 'start' : 'center', behavior: 'smooth'}); } catch (e) { t.scrollIntoView(); } }
-        setTimeout(function () {
-          var r2 = t.getBoundingClientRect(), pad = 8;
-          var h = Math.min(r2.height, vh * 0.42);   // a great block (the Office, the preview): its top only
-          spot.style.cssText = 'left:' + (r2.left - pad) + 'px;top:' + (r2.top - pad) + 'px;width:' + (r2.width + 2 * pad) + 'px;height:' + (h + 2 * pad) + 'px';
-          var cw = Math.min(360, vw - 24);
-          card.style.width = cw + 'px'; var ch = card.offsetHeight || 220;
-          var below = r2.top + h + pad + 14 + ch < vh - 8, above = r2.top - pad - 14 - ch > 8;
-          var top = below ? r2.top + h + pad + 14 : above ? r2.top - pad - 14 - ch : vh - ch - 16;
-          var left = Math.min(Math.max(12, r2.left + r2.width / 2 - cw / 2), vw - cw - 12);
-          // beside it, where there is no room above or below (a tall column): to the right, or the left
-          if (!below && !above) { if (r2.right + 20 + cw < vw) { left = r2.right + 20; top = Math.min(Math.max(12, r2.top), vh - ch - 12); } else if (r2.left - 20 - cw > 0) { left = r2.left - 20 - cw; top = Math.min(Math.max(12, r2.top), vh - ch - 12); } }
-          top = Math.min(Math.max(12, top), vh - ch - 12);
-          card.style.cssText = 'left:' + left + 'px;top:' + top + 'px;width:' + cw + 'px';
-        }, r.top < 70 || r.top > vh * 0.55 ? 450 : 0);
+        var t = cur, r = t.getBoundingClientRect(), topC = cover(t, false), footC = cover(t, true), room = vh - topC - footC;
+        var tall = r.height > room * 0.5;
+        if (r.top < topC + 4 || r.top > topC + room * 0.55 || (!tall && r.bottom > vh - footC - 4)) {
+          busy = true;
+          // to just under the bars at the top (a tall part), or the middle of what is left between the bars
+          var want = tall ? topC + 14 : topC + Math.max(14, (room - r.height) / 2);
+          // (a long way, as to the foot of the library: at once, not a long glide past everything)
+          var reduce = document.documentElement.classList.contains('no-anim') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+          var sc = t.parentElement; while (sc && sc !== document.body && !(sc.scrollHeight > sc.clientHeight + 4 && /(auto|scroll)/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement;
+          try { (sc && sc !== document.body ? sc : window).scrollBy({top: r.top - want, behavior: reduce || Math.abs(r.top - want) > vh * 1.5 ? 'auto' : 'smooth'}); } catch (e) { window.scrollBy(0, r.top - want); }
+          settle(t, function () {
+            // a page that grew while it scrolled (more of a list drawn): once more, at once
+            var r3 = t.getBoundingClientRect();
+            if (r3.bottom < topC || r3.top > vh - footC) { window.scrollBy(0, r3.top - want); r3 = t.getBoundingClientRect(); }
+            // a bar that sticks only once scrolled to (the bar of parts on the Mass): its top clear of it too
+            var topC2 = cover(t, false);
+            if (r3.top < topC2 + 4 && r3.bottom > topC2 + 40) window.scrollBy(0, r3.top - topC2 - 14);
+            requestAnimationFrame(function () { busy = false; draw(false); });
+          });
+        } else {
+          var topC3 = cover(t, false);
+          if (r.top < topC3 + 4 && r.bottom > topC3 + 40) { window.scrollBy(0, r.top - topC3 - 14); busy = true; requestAnimationFrame(function () { busy = false; draw(false); }); }
+          else draw(false);
+        }
       };
+      var onResize = function () { if (!shown) return; if (cur) draw(false); };
       var nextPage = function () {
         if (pi >= total - 1) { close(true); return; }
         tSave({p: pi + 1, s: 0});
@@ -231,8 +329,9 @@
       root.querySelector('.tour-next').addEventListener('click', function () { go(i + 1); });
       root.querySelector('.tour-back').addEventListener('click', function () { go(i - 1); });
       root.querySelector('.tour-skip').addEventListener('click', function () { close(true); });
-      document.addEventListener('keydown', key); window.addEventListener('resize', place);
+      document.addEventListener('keydown', key); window.addEventListener('resize', onResize);
       spot.style.cssText = 'left:' + window.innerWidth / 2 + 'px;top:' + window.innerHeight / 2 + 'px;width:0;height:0';
+      card.classList.add('first'); setTimeout(function () { card.classList.remove('first'); }, 700);
       requestAnimationFrame(function () { root.classList.add('on'); go(i); setTimeout(function () { root.querySelector('.tour-next').focus(); }, 60); });
     },
     // a button that plays it again (Settings, Today)
@@ -322,7 +421,7 @@
     try { if (sessionStorage.getItem('fbAsked')) return; } catch (e) { return; }
     if (/[?&](embed|print|autoprint)=1/.test(location.search) || window.self !== window.top) return;
     setTimeout(function () {
-      if (document.getElementById('fbCard') || newShown) return;
+      if (document.getElementById('fbCard') || newShown || document.querySelector('.tour') || tState()) return;
       var done = function () { try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {} c.classList.add('fb-away'); setTimeout(function () { c.remove(); }, 260); };
       var c = document.createElement('aside');
       c.id = 'fbCard'; c.className = 'fb-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'fbTitle');
