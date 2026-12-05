@@ -742,6 +742,15 @@
       'Strengthen our minds, we beseech You, O Lord, in the mysteries of the true faith, so that confessing Him, who was conceived of a virgin, to be true God and true man, we may, by the power of His saving resurrection, deserve to arrive at everlasting joy: through the same Lord.'],
     pc: ['Grátiam tuam, quǽsumus Dómine, méntibus nostris infúnde: ut qui, Angelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.',
       'Pour forth, we beseech You, O Lord, Your grace into our hearts; that we, to whom the incarnation of Christ Your Son was made known by the message of an angel, may, by His passion and cross, be brought to the glory of His resurrection: through the same Lord.']};
+  // from Christmas to the Purification, the second form (M39 pp. 56*-57*: "II. A Nativitate Domini usque ad Purificationem":
+  // Oratio Deus qui salutis aeternae, Secreta Muneribus nostris, Postcommunio Haec nos communio); English as in the
+  // Orationes ad diversa (data/addiv.js bvmNat)
+  var C79_NAT = {
+    or: ['Deus, qui salútis ætérnæ, beátæ Maríæ virginitáte fecúnda, humáno géneri prǽmia præstitísti: tríbue quǽsumus, ut ipsam pro nobis intercédere sentiámus; per quam merúimus auctórem vitæ suscípere, Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'O God, who by the fruitful virginity of blessed Mary have bestowed on mankind the rewards of eternal salvation, grant, we beseech You, that we may feel her intercession for us, through whom we were found worthy to receive the Author of life, our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, world without end.'],
+    se: ['Munéribus nostris, quǽsumus Dómine, precibúsque suscéptis, intercedénte beáta Dei genitríce María, et cæléstibus nos munda mystériis, et cleménter exáudi. Per Dóminum nostrum Iesum Christum Fílium tuum; qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'Having received our gifts and prayers, O Lord, we beseech You, through the intercession of the blessed Mary, Mother of God, to cleanse us by these heavenly mysteries and mercifully to hear our cry: through our Lord Jesus Christ, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.'],
+    pc: ['Hæc nos commúnio, Dómine, purget a crímine; et intercedénte beáta Vírgine Dei genitríce María, cæléstis remédii fáciat esse consórtes. Per eúndem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.', 'May this communion, O Lord, cleanse us from sin and by the intercession of the blessed virgin Mary, mother of God, make us partakers of the heavenly remedy: through the same Jesus Christ our Lord, Your Son, who lives and reigns with You in the unity of the Holy Spirit, God, forever and ever.']
+  };
+  function inNatBVM(d) { if (!d) return false; var md = (d.getMonth() + 1) * 100 + d.getDate(); return md >= 1225 || md <= 202; }
   function seasonOrations() {
     var m79 = D.masses && D.masses.C79s, o79 = window.ORATIONS && ORATIONS.C79s;
     if (m79 && state.key === 'C79s') {
@@ -751,9 +760,10 @@
       m79.en = adv ? 'Votive Mass of Our Lady in Advent (Rorate)' : m79.base.en;
       if (o79) {
         if (!o79.base79) o79.base79 = {or: o79.or, se: o79.se, pc: o79.pc, src: o79.src, en_src: o79.en_src};
-        ['or', 'se', 'pc'].forEach(function (k) { o79[k] = adv ? C79_ADV[k] : o79.base79[k]; });
-        o79.src = adv ? 'Missale O.P. (1939), pp. 54*-56* (De sancta Maria in Sabbato, I: in Adventu)' : o79.base79.src;
-        o79.en_src = adv ? {or: 'dm', se: 'dm', pc: 'dm'} : o79.base79.en_src;
+        var nat = !adv && inNatBVM(state.date);
+        ['or', 'se', 'pc'].forEach(function (k) { o79[k] = adv ? C79_ADV[k] : nat ? C79_NAT[k] : o79.base79[k]; });
+        o79.src = adv ? 'Missale O.P. (1939), pp. 54*-56* (De sancta Maria in Sabbato, I: in Adventu)' : nat ? 'Missale O.P. (1939), pp. 56*-57* (De sancta Maria in Sabbato, II: a Nativitate Domini usque ad Purificationem)' : o79.base79.src;
+        o79.en_src = adv ? {or: 'dm', se: 'dm', pc: 'dm'} : nat ? {or: 'dm', se: 'ai', pc: 'dm'} : o79.base79.en_src;
       }
     }
     var x = window.ORATIONS && ORATIONS[state.key]; if (!x || !x.tp) return;
@@ -2043,9 +2053,10 @@
   }
   // the title of a Mass on a date, Latin and English, as the head of the Mass page shows it (drawMass; also js/today.js)
   function titlesOf(key, d) {
-    var m = D.masses[key];
-    var latin = clean(m.title).replace(/^\d+ [A-Za-z.]+ — /, '');
-    var english = m.name_en || (isTemporal(key) ? clean(m.en || '') : '');
+    var m = D.masses[key], mb = m.base || m;   // (C79s: seasonOrations changes the drawn Mass's title; the list keeps its own)
+    var latin = clean(mb.title).replace(/^\d+ [A-Za-z.]+ — /, '');
+    var english = mb.name_en || (isTemporal(key) ? clean(mb.en || '') : '');
+    if (key === 'C79s' && d && inAdvent(d)) { latin = 'Missa votiva de B. Maria Virgine (Rorate)'; english = 'Votive Mass of Our Lady in Advent (Rorate)'; }   // M39 p. 55*
     // on a date, a feast takes its title from the 1939 calendar (e.g. "Patrocinium S. Thomæ", "Translatio S. Catharinae",
     // "B. Martini de Porres"): the Mass may be borrowed from another feast, and some titles in the Mass list are later
     var off0 = null; try { off0 = d && window.OPMissalRank ? mr().day(d).office : null; } catch (e) { off0 = null; }
