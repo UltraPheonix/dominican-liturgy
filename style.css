@@ -1039,3 +1039,19 @@ html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto 
    shows its faint staves without the moving light, so that a page of many chants is not animating them all at once */
 .chant.chant-wait.chant-far, .chant.chant-wait.chant-far::before { animation: none; }
 .chant.chant-wait.chant-far::before { display: none; }
+
+/* the Holy Week set, offered on the Holy Week and Booklets pages (holyweek-set.html; Joseph, 5 Dec 2026: easier to find) */
+.hws-promo{display:flex;align-items:center;gap:16px;margin:14px 0 18px;padding:12px 16px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink);text-decoration:none;transition:border-color .15s}
+.hws-promo:hover{border-color:var(--ink)}
+.hws-promo img{width:58px;height:auto;flex:none;box-shadow:0 1px 6px rgba(0,0,0,.2)}
+.hws-promo-t{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.hws-promo-k{font-family:var(--caps);letter-spacing:.2em;text-transform:lowercase;color:var(--rubric);font-size:13px}
+.hws-promo-t b{font-weight:600;font-size:20px;line-height:1.15}
+.hws-promo-t span:last-child{font-size:15px;line-height:1.35;color:var(--muted);font-style:italic}
+.hws-promo-go{flex:none;min-height:40px;display:inline-flex;align-items:center;border-radius:20px;padding:0 16px;background:var(--ink);color:var(--paper);font-family:var(--caps);font-size:15px;letter-spacing:.06em}
+.hws-promo:hover .hws-promo-go{background:var(--rubric);color:#fff}
+.bld-side .hws-promo{flex-wrap:wrap;margin:4px 0 12px;gap:10px 14px}
+.bld-side .hws-promo img{width:48px}
+.bld-side .hws-promo-t{flex-basis:calc(100% - 64px)}
+.bld-side .hws-promo-go{width:100%;justify-content:center;min-height:38px;font-size:14px}
+@media (max-width:600px){.hws-promo{flex-wrap:wrap;gap:12px}.hws-promo-go{width:100%;justify-content:center}}

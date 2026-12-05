@@ -76,7 +76,7 @@
     else { pre = ['Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona']; post = ['Vespera', 'Completorium']; }
     if (rite === '1939' && day.key === 'Quad6h') { if (office === '1954') { pre = []; post = []; } else post = ['Completorium']; }
     if (rite === '1939' && day.key === 'Quad6s') post = ['Completorium'];
-    var keep = which === 'none' ? [] : which === 'main' ? HOURS_MAIN : HOURS_ALL;
+    var keep = hoursList(which);
     var f = function (l) { return l.filter(function (h) { return keep.indexOf(h) >= 0; }); };
     return [f(pre), f(post)];
   }
@@ -90,82 +90,183 @@
   function covered(y, office) { var r = RANGES[office], e = easter(y); return !!r && iso(addDays(e, -7)) >= r.from && iso(e) <= r.to; }
 
   // ------------------------------------------------------------------ the choices
+  // the four books on the page; each opens a window of settings where the reader chooses exactly what goes into it
+  // (Joseph, 5 Dec 2026: "build out a settings window where the user can select exactly what they want for this booklet")
   var PREF = 'hwSet';
   function prefs() { var p = {}; try { p = JSON.parse(localStorage.getItem(PREF) || '{}') || {}; } catch (e) {} return p; }
   function savePrefs(p) { try { localStorage.setItem(PREF, JSON.stringify(p)); } catch (e) {} }
+  var HOUR_NAMES = {Matutinum: ['M', 'Matins'], Laudes: ['L', 'Lauds'], Prima: ['P', 'Prime'], Tertia: ['T', 'Terce'], Sexta: ['S', 'Sext'], Nona: ['N', 'None'], Vespera: ['V', 'Vespers'], Completorium: ['C', 'Compline']};
+  var SHORT = {Quad6: 'Palm Sunday', Quad6m: 'Monday', Quad6t: 'Tuesday', Quad6w: 'Wednesday', Quad6h: 'Thursday', Quad6f: 'Friday', Quad6s: 'Saturday', Pasc0: 'Easter'};
+  var EXTRAS = [['cv', 'Cover'], ['toc', 'Contents'], ['pl', 'A picture for each day'], ['cr', 'Credits']];
+  // the Hours as a list, from the URL (all | main | none | letters, MLPTSNVC)
+  function hoursList(v) {
+    if (Array.isArray(v)) return HOURS_ALL.filter(function (h) { return v.indexOf(h) >= 0; });
+    if (v === 'none') return [];
+    if (v === 'main') return HOURS_MAIN.slice();
+    if (!v || v === 'all') return HOURS_ALL.slice();
+    return HOURS_ALL.filter(function (h) { return v.indexOf(HOUR_NAMES[h][0]) >= 0; });
+  }
+  function hoursParam(l) {
+    if (!l.length) return 'none';
+    if (l.length === HOURS_ALL.length) return 'all';
+    return l.map(function (h) { return HOUR_NAMES[h][0]; }).join('');
+  }
+  // the rubrics of a book: basic or complete (Joseph, 5 Dec 2026: "they should all have rubrics, basic or complete");
+  // the priest's Missal complete unless chosen otherwise, the other books basic
+  function rubOf(b, v) { return v === 'basic' || v === 'full' ? v : b === 'priest' ? 'full' : 'basic'; }
+  function nextYear() { var n = new Date(), y0 = n.getFullYear(); return iso(easter(y0)) >= iso(n) ? y0 : y0 + 1; }
 
   function chooser() {
     var root = $('#hws');
     var p = prefs(), now = new Date();
+    if (q.get('edit') && q.get('y')) {   // back from a book: its own choices
+      ['hw', 'off', 'ordo', 'tr', 'paper', 'psn'].forEach(function (k) { if (q.get(k)) p[k] = q.get(k); });
+      p.y = +q.get('y'); p.hrs = hoursList(q.get('hrs')); p.days = q.get('days') ? q.get('days').split(',') : null;
+      p.ex = {}; EXTRAS.forEach(function (x) { p.ex[x[0]] = q.get(x[0]) !== '0'; });
+      if (/^(basic|full)$/.test(q.get('rub') || '')) { p.rubs = p.rubs && typeof p.rubs === 'object' ? p.rubs : {}; p.rubs[q.get('edit')] = q.get('rub'); }
+    }
     var years = [];
     for (var y = now.getFullYear(); y <= now.getFullYear() + 3; y++) if (iso(easter(y)) >= iso(now) || y > now.getFullYear()) years.push(y);
     Object.keys(RANGES).forEach(function (o) { var t = +RANGES[o].to.slice(0, 4); for (var y2 = now.getFullYear(); y2 <= t; y2++) if (years.indexOf(y2) < 0 && covered(y2, o)) years.push(y2); });
     years.sort();
+    var keys = DAYS.map(function (d) { return d.key; });
     var st = {
       y: years.indexOf(p.y) >= 0 ? p.y : (years.filter(function (y3) { return covered(y3, '1954'); })[0] || years[0]),
-      hw: p.hw === '1959' ? '1959' : '1939', off: p.off === '1909' ? '1909' : '1954', hrs: ['all', 'main', 'none'].indexOf(p.hrs) >= 0 ? p.hrs : 'all',
+      hw: p.hw === '1959' ? '1959' : '1939', off: p.off === '1909' ? '1909' : '1954', hrs: hoursList(p.hrs),
       ordo: ['low', 'sung', 'solemn'].indexOf(p.ordo) >= 0 ? p.ordo : 'solemn', tr: ['facing', 'below', 'none'].indexOf(p.tr) >= 0 ? p.tr : 'facing',
-      paper: p.paper === 'letter' ? 'letter' : 'a4'
+      paper: p.paper === 'letter' ? 'letter' : 'a4',
+      days: Array.isArray(p.days) && p.days.length ? keys.filter(function (k) { return p.days.indexOf(k) >= 0; }) : keys.slice(),
+      psn: p.psn === 'all' ? 'all' : 'first',
+      ex: p.ex && typeof p.ex === 'object' ? p.ex : {},
+      rubs: p.rubs && typeof p.rubs === 'object' ? p.rubs : {}   // the rubrics, basic or complete, for each book
     };
-    var seg = function (name, opts) {
-      var box = el('div', {class: 'bld-seg', role: 'radiogroup'});
-      opts.forEach(function (o) {
-        var b = el('button', {type: 'button', role: 'radio', 'aria-checked': String(st[name] === o[0]), text: o[1]});
-        b.addEventListener('click', function () { st[name] = o[0]; savePrefs(st); draw(); });
-        box.appendChild(b);
-      });
-      return box;
-    };
-    var sec = function (title, small, kids) { return el('section', {class: 'bld-sec'}, [el('h2', null, [title, small ? el('small', {text: small}) : null])].concat(kids)); };
+    EXTRAS.forEach(function (x) { if (st.ex[x[0]] !== false) st.ex[x[0]] = true; });
     function url(b) {
-      return 'holyweek-set.html?b=' + b + '&y=' + st.y + '&hw=' + st.hw + '&off=' + st.off + '&hrs=' + st.hrs + '&ordo=' + st.ordo + '&tr=' + st.tr + '&paper=' + st.paper;
+      var u = 'holyweek-set.html?b=' + b + '&y=' + st.y + '&hw=' + st.hw + '&off=' + st.off + '&hrs=' + hoursParam(st.hrs) + '&ordo=' + st.ordo + '&tr=' + st.tr + '&paper=' + st.paper;
+      if (st.days.length < keys.length) u += '&days=' + st.days.join(',');
+      if (st.psn === 'all') u += '&psn=all';
+      u += '&rub=' + rubOf(b, st.rubs[b]);
+      EXTRAS.forEach(function (x) { if (!st.ex[x[0]]) u += '&' + x[0] + '=0'; });
+      return u;
     }
-    function draw() {
-      var e = easter(st.y), ps = addDays(e, -7);
-      var range = ps.getDate() + (ps.getMonth() !== e.getMonth() ? ' ' + MONTHS[ps.getMonth()] : '') + '–' + e.getDate() + ' ' + MONTHS[e.getMonth()] + ' ' + st.y;
-      var yearSel = el('select', {class: 'bld-sel', id: 'hwsYear', 'aria-label': 'Year'});
-      years.forEach(function (y) { var o = el('option', {value: y, text: 'Holy Week ' + y}); if (y === st.y) o.selected = true; yearSel.appendChild(o); });
-      yearSel.addEventListener('change', function () { st.y = +this.value; savePrefs(st); draw(); });
-      var notes = [];
-      if (st.hrs !== 'none' && !covered(st.y, st.off)) notes.push(el('p', {class: 'bld-note', text: 'The Office of ' + st.off + ' is on the site for ' + (RANGES[st.off] ? RANGES[st.off].from + ' to ' + RANGES[st.off].to : 'other dates') + ': this year’s set has the rites and the Masses, without the Hours.'}));
-      if (st.hrs !== 'none' && st.off === '1909') notes.push(el('p', {class: 'bld-note', text: 'The Office of 1909 for Maundy Thursday to Easter Sunday is still in preparation: those days print as such, and fill in by themselves once they are published.'}));
-      var cards = el('div', {class: 'hws-cards'});
-      BOOKS.forEach(function (b) {
-        var a = el('a', {class: 'hws-card', href: url(b.id)}, [
-          el('div', {class: 'hws-card-art'}, [el('img', {src: 'art/' + b.art + '.jpg', alt: '', loading: 'lazy'})]),
-          el('div', {class: 'hws-card-t'}, [el('span', {class: 'hws-k', text: b.la}), el('b', {text: b.name}), el('span', {text: b.sub}), el('i', {text: b.for + (b.id === 'read' ? ' (no Hours)' : '')})]),
-          el('span', {class: 'hws-open', text: 'Open the set'})]);
-        a.addEventListener('click', function () { savePrefs(st); });
-        cards.appendChild(a);
-      });
-      root.innerHTML = '';
-      root.appendChild(el('div', {class: 'hws-pick'}, [
-        el('div', {class: 'hws-intro'}, [
-          el('p', {class: 'hws-kicker', text: 'Hebdomada Sancta'}),
-          el('h1', {text: 'The Holy Week set'}),
-          el('p', {class: 'bld-lead', text: 'One book for the whole week, from Palm Sunday to Compline of Easter Sunday: the Office, the rites and the Mass of each day, in four versions, with prints and drawings of the masters.'})]),
-        el('div', {class: 'hws-grid'}, [
-          el('div', {class: 'hws-side'}, [
-            sec('Year', range, [yearSel]),
-            sec('Holy Week', 'the rites', [seg('hw', [['1939', '1939'], ['1959', '1959 reformed']])]),
-            sec('Office', 'the Breviary', [seg('off', [['1909', '1909'], ['1954', '1954']])]),
-            sec('Hours', null, [seg('hrs', [['all', 'All'], ['main', 'Main'], ['none', 'None']]), st.hrs === 'main' ? el('p', {class: 'bld-note hws-hint', text: 'Main: Lauds, Vespers and Compline.'}) : null]),
-            sec('Mass', null, [seg('ordo', [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn']])]),
-            sec('English', 'People’s Booklet', [seg('tr', [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']])]),
-            sec('Paper', null, [seg('paper', [['a4', 'A4'], ['letter', 'Letter']])])].concat(notes)),
-          el('div', {class: 'hws-main'}, [cards, el('p', {class: 'hws-fine', text: 'Each set is laid out in your browser, a day at a time; the longer versions take a few minutes. When it is ready, print it or save it as a PDF.'})])])]));
+    var cards = el('div', {class: 'hws-cards'});
+    BOOKS.forEach(function (b) {
+      var a = el('a', {class: 'hws-card', href: url(b.id), 'aria-haspopup': 'dialog'}, [
+        el('div', {class: 'hws-card-art'}, [el('img', {src: 'art/' + b.art + '.jpg', alt: '', loading: 'lazy'})]),
+        el('div', {class: 'hws-card-t'}, [el('span', {class: 'hws-k', text: b.la}), el('b', {text: b.name}), el('span', {text: b.sub}), el('i', {text: b.for + (b.id === 'read' ? ' (no Hours)' : '')})]),
+        el('span', {class: 'hws-open', text: 'Choose and open'})]);
+      a.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); win(b); });
+      cards.appendChild(a);
+    });
+    root.innerHTML = '';
+    root.appendChild(el('div', {class: 'hws-pick'}, [
+      el('div', {class: 'hws-intro'}, [
+        el('p', {class: 'hws-kicker', text: 'Hebdomada Sancta'}),
+        el('h1', {text: 'The Holy Week set'}),
+        el('p', {class: 'bld-lead', text: 'One book for the whole week, from Palm Sunday to Compline of Easter Sunday: the Office, the rites and the Mass of each day, in four versions, with prints and drawings of the masters. Choose a book, then choose exactly what goes into it.'})]),
+      cards,
+      el('p', {class: 'hws-fine', text: 'Each set is laid out in your browser, a day at a time; the longer versions take a few minutes. When it is ready, print it or save it as a PDF.'})]));
+    var open = BOOKS.filter(function (b) { return b.id === q.get('edit'); })[0];
+    if (open) win(open);
+
+    // the window of settings for one book
+    function win(B) {
+      var dlg = el('dialog', {class: 'hws-dlg', 'aria-labelledby': 'hwsDlgT'});
+      var body = el('div', {class: 'hws-dlg-b'}), sum = el('p', {class: 'hws-dlg-sum'}), go = el('a', {class: 'hws-go', href: '#'});
+      var close = el('button', {type: 'button', class: 'hws-x', 'aria-label': 'Close', text: '×'});
+      dlg.appendChild(el('div', {class: 'hws-dlg-h'}, [
+        el('img', {src: 'art/' + B.art + '.jpg', alt: ''}),
+        el('div', null, [el('span', {class: 'hws-k', text: B.la}), el('h2', {id: 'hwsDlgT', text: B.name}), el('p', {text: B.for})]), close]));
+      dlg.appendChild(body);
+      dlg.appendChild(el('div', {class: 'hws-dlg-f'}, [sum, go]));
+      document.body.appendChild(dlg);
+      var shut = function () { dlg.close(); };
+      close.addEventListener('click', shut);
+      dlg.addEventListener('close', function () { dlg.remove(); if (q.get('edit')) history.replaceState(null, '', 'holyweek-set.html'); });
+      dlg.addEventListener('click', function (e) { if (e.target === dlg) shut(); });   // a tap outside the window
+      go.addEventListener('click', function () { savePrefs(st); });
+      var seg = function (name, opts) {
+        var box = el('div', {class: 'bld-seg', role: 'radiogroup'});
+        opts.forEach(function (o) {
+          var b = el('button', {type: 'button', role: 'radio', 'aria-checked': String(st[name] === o[0]), text: o[1]});
+          b.addEventListener('click', function () { st[name] = o[0]; if (name === 'rub') st.rubs[B.id] = o[0]; savePrefs(st); draw(); });
+          box.appendChild(b);
+        });
+        return box;
+      };
+      // several to choose from: each a chip that is in or out
+      var chips = function (list, has, flip) {
+        var box = el('div', {class: 'hws-chips'});
+        list.forEach(function (o) {
+          var b = el('button', {type: 'button', 'aria-pressed': String(has(o[0])), text: o[1]});
+          b.addEventListener('click', function () { flip(o[0]); savePrefs(st); draw(); });
+          box.appendChild(b);
+        });
+        return box;
+      };
+      var quick = function (list) {
+        return el('div', {class: 'hws-quick'}, list.map(function (o) {
+          var b = el('button', {type: 'button', text: o[0]});
+          b.addEventListener('click', function () { o[1](); savePrefs(st); draw(); });
+          return b;
+        }));
+      };
+      var sec = function (title, small, kids) { return el('section', {class: 'bld-sec'}, [el('h3', null, [title, small ? el('small', {text: small}) : null])].concat(kids)); };
+      var toggle = function (arr, v) { var i = arr.indexOf(v); if (i >= 0) arr.splice(i, 1); else arr.push(v); };
+      function draw() {
+        var top = body.scrollTop;
+        st.rub = rubOf(B.id, st.rubs[B.id]);
+        var e = easter(st.y), ps = addDays(e, -7);
+        var range = ps.getDate() + (ps.getMonth() !== e.getMonth() ? ' ' + MONTHS[ps.getMonth()] : '') + '–' + e.getDate() + ' ' + MONTHS[e.getMonth()] + ' ' + st.y;
+        var yearSel = el('select', {class: 'bld-sel', id: 'hwsYear', 'aria-label': 'Year'});
+        years.forEach(function (y) { var o = el('option', {value: y, text: 'Holy Week ' + y}); if (y === st.y) o.selected = true; yearSel.appendChild(o); });
+        yearSel.addEventListener('change', function () { st.y = +this.value; savePrefs(st); draw(); });
+        var office = B.id !== 'read', hasHours = office && st.hrs.length;
+        var notes = [];
+        if (hasHours && !covered(st.y, st.off)) notes.push(el('p', {class: 'bld-note', text: 'The Office of ' + st.off + ' is on the site for ' + (RANGES[st.off] ? RANGES[st.off].from + ' to ' + RANGES[st.off].to : 'other dates') + ': this year’s set has the rites and the Masses, without the Hours.'}));
+        if (hasHours && st.off === '1909') notes.push(el('p', {class: 'bld-note', text: 'The Office of 1909 for Maundy Thursday to Easter Sunday is still in preparation: those days print as such, and fill in by themselves once they are published.'}));
+        body.innerHTML = '';
+        [sec('Year', range, [yearSel]),
+          sec('Days', st.days.length + ' of 8', [
+            chips(DAYS.map(function (d) { return [d.key, SHORT[d.key]]; }), function (k) { return st.days.indexOf(k) >= 0; }, function (k) {
+              toggle(st.days, k); if (!st.days.length) st.days.push(k); st.days.sort(function (a, b) { return keys.indexOf(a) - keys.indexOf(b); });
+            }),
+            quick([['The whole week', function () { st.days = keys.slice(); }], ['The Triduum', function () { st.days = ['Quad6h', 'Quad6f', 'Quad6s', 'Pasc0']; }]])]),
+          sec('Holy Week', 'the rites', [seg('hw', [['1939', '1939'], ['1959', '1959 reformed']])]),
+          sec('Mass', null, [seg('ordo', [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn']])]),
+          office ? sec('Office', 'the Breviary', [seg('off', [['1909', '1909'], ['1954', '1954']])]) : null,
+          office ? sec('Hours', st.hrs.length ? st.hrs.length + ' of 8' : 'none', [
+            chips(HOURS_ALL.map(function (h) { return [h, HOUR_NAMES[h][1]]; }), function (h) { return st.hrs.indexOf(h) >= 0; }, function (h) { toggle(st.hrs, h); st.hrs = hoursList(st.hrs); }),
+            quick([['All', function () { st.hrs = HOURS_ALL.slice(); }], ['Lauds, Vespers, Compline', function () { st.hrs = HOURS_MAIN.slice(); }], ['None', function () { st.hrs = []; }]])]) : null,
+          office && B.id !== 'priest' && st.hrs.length ? sec('Psalms in notes', 'in the tone of their antiphon', [seg('psn', [['first', 'First verse'], ['all', 'Every verse']])]) : null,
+          B.id === 'cong' ? sec('English', null, [seg('tr', [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']])]) : null,
+          sec('Rubrics', st.rub === 'full' ? 'every direction, in full' : 'the first line of each direction', [seg('rub', [['basic', 'Basic'], ['full', 'Complete']])]),
+          sec('In the book', null, [chips(EXTRAS, function (k) { return st.ex[k]; }, function (k) { st.ex[k] = !st.ex[k]; })]),
+          sec('Paper', null, [seg('paper', [['a4', 'A4'], ['letter', 'Letter']])])
+        ].concat(notes).forEach(function (n) { if (n) body.appendChild(n); });
+        body.scrollTop = top;
+        var hn = !office || !st.hrs.length ? 'no Hours' : st.hrs.length === 8 ? 'all the Hours' : st.hrs.map(function (h) { return HOUR_NAMES[h][1]; }).join(', ');
+        sum.textContent = (st.days.length === 8 ? 'The whole week' : st.days.map(function (k) { return SHORT[k]; }).join(', ')) + ' · ' + hn;
+        go.href = url(B.id);
+        go.textContent = 'Make the ' + B.name.replace('’s Missal', '’s Missal').replace(' Booklet', ' Booklet');
+      }
+      draw();
+      dlg.showModal();
     }
-    draw();
   }
 
   // ------------------------------------------------------------------ one version, gathered
   function book() {
     var B = BOOKS.filter(function (b) { return b.id === q.get('b'); })[0] || BOOKS[0];
-    var y = +q.get('y') || (function () { var n = new Date(), y0 = n.getFullYear(); return iso(easter(y0)) >= iso(n) ? y0 : y0 + 1; })(), hw = q.get('hw') === '1959' ? '1959' : '1939', off = q.get('off') === '1909' ? '1909' : '1954';
-    var hrs = ['all', 'main', 'none'].indexOf(q.get('hrs')) >= 0 ? q.get('hrs') : 'all';
+    var y = +q.get('y') || nextYear(), hw = q.get('hw') === '1959' ? '1959' : '1939', off = q.get('off') === '1909' ? '1909' : '1954';
+    var hrs = hoursList(q.get('hrs'));
+    var only = (q.get('days') || '').split(','), days = DAYS.filter(function (d) { return !q.get('days') || only.indexOf(d.key) >= 0; });
+    if (!days.length) days = DAYS.slice();
+    var ex = {}; EXTRAS.forEach(function (x) { ex[x[0]] = q.get(x[0]) !== '0'; });
     var ordo = ['low', 'sung', 'solemn'].indexOf(q.get('ordo')) >= 0 ? q.get('ordo') : 'solemn';
     var tr = ['facing', 'below', 'none'].indexOf(q.get('tr')) >= 0 ? q.get('tr') : 'facing', paper = q.get('paper') === 'letter' ? 'letter' : 'a4';
-    if (B.id === 'read' || !covered(y, off)) hrs = 'none';
+    var chosen = hrs.slice();   // the Hours chosen: those printed within a rite (Holy Thursday) follow them, even where the Office is not on the site
+    if (B.id === 'read' || !covered(y, off)) hrs = [];
     var E = easter(y);
     document.body.classList.add('hws-book', 'bks-disegno', 'bk-' + B.id); document.body.classList.remove('shell'); document.body.setAttribute('data-page', 'book');
     if (paper === 'letter') { document.body.classList.add('paper-letter'); document.head.appendChild(el('style', {text: '@page{size:letter;margin:0}'})); }
@@ -173,55 +274,61 @@
     var root = $('#hws');
     document.body.appendChild(root);
     root.innerHTML = '';
-    var status = el('span', {class: 'b-bar-s', id: 'hwsStatus', text: 'Laying out the pages…'});
-    var printBtn = el('button', {type: 'button', id: 'hwsPrint', disabled: 'disabled', text: 'Print / Save as PDF'});
-    printBtn.addEventListener('click', function () { window.print(); });
-    var bar = el('div', {class: 'b-bar hws-bar'}, [el('span', {class: 'b-bar-t', text: B.name + ' · Holy Week ' + y}), status,
-      el('a', {href: 'holyweek-set.html', text: 'Choices'})].concat(BOOKS.filter(function (b) { return b.id !== B.id; }).map(function (b) {
-        var u = new URLSearchParams(location.search); u.set('b', b.id); return el('a', {href: '?' + u.toString(), text: b.name.replace('’s Missal', '').replace(' Booklet', '').replace(' Book', '')});
-      })).concat([printBtn]));
-    var prog = el('div', {class: 'hws-prog'}, [el('span')]);
-    root.appendChild(bar); root.appendChild(prog);
+    // the bar over the book (Joseph, 5 Dec 2026: "This UI looks really buggy"): back to the choices, the book (any of the four,
+    // with the same choices), what is happening, and the one button, Print, which fills as the days are laid out
+    var status = el('span', {class: 'hws-top-s', id: 'hwsStatus', role: 'status', text: 'Laying out the pages…'});
+    var printBtn = el('button', {type: 'button', id: 'hwsPrint', class: 'hws-print', 'aria-disabled': 'true'}, [el('span', {class: 'hws-print-fill'}), el('span', {class: 'hws-print-t', text: 'Preparing…'})]);
+    printBtn.addEventListener('click', function () { if (printBtn.getAttribute('aria-disabled') !== 'true') window.print(); });
+    var pick = el('select', {class: 'hws-top-sel', 'aria-label': 'Book'});
+    BOOKS.forEach(function (b) { var o = el('option', {value: b.id, text: b.name}); if (b.id === B.id) o.selected = true; pick.appendChild(o); });
+    pick.addEventListener('change', function () { var u = new URLSearchParams(location.search); u.set('b', this.value); location.search = u.toString(); });
+    var back = el('a', {class: 'hws-top-back', href: 'holyweek-set.html?' + (function () { var u = new URLSearchParams(location.search); u.set('edit', B.id); u.delete('b'); return u.toString(); })()}, [el('span', {'aria-hidden': 'true', text: '‹ '}), 'Choices']);
+    var bar = el('div', {class: 'hws-top'}, [back, el('div', {class: 'hws-top-m'}, [pick, el('span', {class: 'hws-top-y', text: 'Holy Week ' + y}), status]), printBtn]);
+    var prog = {firstChild: printBtn.firstChild, remove: function () {}};
+    root.appendChild(bar);
     var pages = el('div', {id: 'book', class: 'hws-pages'});
     root.appendChild(pages);
     var cover = el('div', {class: 'hws-part'}), toc = el('div', {class: 'hws-part'}), body = el('div', {class: 'hws-part'}), end = el('div', {class: 'hws-part'});
     [cover, toc, body, end].forEach(function (x) { pages.appendChild(x); });
 
-    var ps = addDays(E, -7), span = ps.getDate() + (ps.getMonth() !== E.getMonth() ? ' ' + MONTHS[ps.getMonth()] : '') + ' – ' + E.getDate() + ' ' + MONTHS[E.getMonth()] + ' ' + y;
-    cover.appendChild(coverPage(B, span, hw, off, hrs));
+    var ps = addDays(E, days[0].off), pe = addDays(E, days[days.length - 1].off);
+    var span = (days.length > 1 ? ps.getDate() + (ps.getMonth() !== pe.getMonth() ? ' ' + MONTHS[ps.getMonth()] : '') + ' – ' : '') + pe.getDate() + ' ' + MONTHS[pe.getMonth()] + ' ' + y;
+    if (ex.cv) cover.appendChild(coverPage(B, span, hw, off, hrs, days));
 
     var got = [], srcs = [];
     var step = function (n) {
-      prog.firstChild.style.width = (100 * n / DAYS.length) + '%';
+      prog.firstChild.style.width = (100 * n / days.length) + '%';
+      printBtn.lastChild.textContent = days.length > 1 ? 'Preparing… ' + n + ' of ' + days.length : 'Preparing…';
     };
-    var seq = DAYS.reduce(function (pr, day, n) {
+    var seq = days.reduce(function (pr, day, n) {
       return pr.then(function () {
-        status.textContent = 'Laying out ' + day.en + ' (' + (n + 1) + ' of ' + DAYS.length + ')…';
+        status.textContent = 'Laying out ' + day.en + '…';
         step(n);
-        return layDay(B, day, addDays(E, day.off), {hw: hw, off: off, hrs: hrs, ordo: ordo, tr: tr, paper: paper});
+        return layDay(B, day, addDays(E, day.off), {hw: hw, off: off, hrs: hrs, ordo: ordo, tr: tr, paper: paper, psn: q.get('psn') === 'all' ? 'all' : 'first', rub: rubOf(B.id, q.get('rub')), chosen: chosen});
       }).then(function (r) {
         got.push(r);
         (r.src || []).forEach(function (s) { if (srcs.indexOf(s) < 0) srcs.push(s); });
-        body.appendChild(platePage(day, r));
+        if (ex.pl) body.appendChild(platePage(day, r));
+        else r.plate = r.pages[0] || null;
         r.pages.forEach(function (pg) { body.appendChild(pg); });
         fit();
       });
     }, Promise.resolve());
     seq.then(function () {
-      step(DAYS.length);
-      end.appendChild(creditsPage(B, hw, off, hrs, srcs, y));
+      step(days.length);
+      if (ex.cr) end.appendChild(creditsPage(B, hw, off, hrs, srcs, y));
       // the contents, then the page numbers through the book (the cover and the contents are counted, not numbered)
       var rows = [];
       got.forEach(function (r, n) {
-        rows.push({day: true, la: DAYS[n].la, en: DAYS[n].en, page: r, at: 'plate'});
+        rows.push({day: true, la: days[n].la, en: days[n].en, page: r, at: 'plate'});
         var o = r.outline || [], rites = o.filter(function (x) { return x.kind === 'rite'; });
         o.forEach(function (x) {
           if (x.kind === 'hour') rows.push({la: x.la, en: x.en, page: r, at: x.page});
           else if (x.kind === 'rite') rows.push({la: x.la, en: x.en, page: r, at: x.page});
-          else if (x.kind === 'mass' && !rites.length && B.id !== 'read') rows.push(massRow(DAYS[n].key, hw, r, x.page));
+          else if (x.kind === 'mass' && !rites.length && B.id !== 'read') rows.push(massRow(days[n].key, hw, r, x.page));
         });
       });
-      fillToc(rows, B, toc);
+      if (ex.toc) fillToc(rows, B, toc);
       var all = Array.prototype.slice.call(pages.querySelectorAll('.b-page'));
       var foot = 'Holy Week · ' + B.name;
       all.forEach(function (pg, i) {
@@ -239,8 +346,8 @@
         if (!target) for (var k = r.at - 1; k < r.page.byNum.length && !target; k++) if (r.page.pages.indexOf(r.page.byNum[k]) >= 0) target = r.page.byNum[k];
         s.textContent = target ? String(all.indexOf(target) + 1) : '';
       });
-      status.textContent = all.length + ' pages · ready to print';
-      printBtn.removeAttribute('disabled');
+      status.textContent = all.length + ' pages, ready to print';
+      printBtn.removeAttribute('aria-disabled'); printBtn.classList.add('ready'); printBtn.lastChild.textContent = 'Print / Save as PDF';
       prog.remove();
       document.body.classList.add('b-ready');
       fit();
@@ -262,7 +369,7 @@
     var hrs = B.id === 'read' ? [[], []] : hoursOf(day, o.hw, o.off, o.hrs);
     var u = 'booklet.html?b=' + B.id + '&set=1&style=disegno&tr=' + o.tr + '&paper=' + o.paper +
       (hrs[0].length || hrs[1].length ? '&office=' + o.off + '&oh=' + hrs[0].join(',') + '|' + hrs[1].join(',') : '') +
-      '#' + day.key + '&d=' + iso(date) + '&ordo=' + o.ordo + (o.hw === '1959' ? '&hw=1959' : '');
+      (o.psn === 'all' ? '&psn=all' : '') + '&rub=' + o.rub + (B.id === 'read' ? '' : '&xh=' + hoursParam(o.chosen).replace(/^all$/, 'MLPTSNVC').replace(/^none$/, '')) + '#' + day.key + '&d=' + iso(date) + '&ordo=' + o.ordo + (o.hw === '1959' ? '&hw=1959' : '');
     return new Promise(function (ok, no) {
       var f = el('iframe', {class: 'hws-frame', src: u, title: day.en, 'aria-hidden': 'true', tabindex: '-1'});
       document.body.appendChild(f);
@@ -299,15 +406,17 @@
     return el('div', {class: 'b-art plate ' + (cls || '')}, [el('div', {class: 'frame'}, [el('img', {src: 'art/' + file + '.jpg', alt: ''})])]);
   }
   function caption(file) { var a = ART[file]; return a ? a[0] + ', ' + a[1] + (a[2] ? ' (' + a[2] + ')' : '') : ''; }
-  function coverPage(B, span, hw, off, hrs) {
+  function coverPage(B, span, hw, off, hrs, days) {
+    var hn = hrs.map(function (h) { return HOUR_NAMES[h][1]; });
     var what = 'Holy Week of ' + (hw === '1959' ? '1959 (Ordo Hebdomadæ Sanctæ instauratus)' : '1939 (Missale O.P.)') +
-      (hrs === 'none' ? '' : ' · the Office of ' + off + (hrs === 'main' ? ': Lauds, Vespers and Compline' : ''));
+      (!hrs.length ? '' : ' · the Office of ' + off + (hrs.length < 8 ? ': ' + hn.slice(0, -1).join(', ') + (hn.length > 1 ? ' and ' : '') + hn[hn.length - 1] : ''));
+    if (days && days.length < DAYS.length) span = (days.length > 3 && days.every(function (d, i) { return !i || DAYS.indexOf(d) === DAYS.indexOf(days[i - 1]) + 1; }) ? days[0].en + ' to ' + days[days.length - 1].en : days.map(function (d) { return d.en; }).join(', ')) + ' · ' + span;
     return el('div', {class: 'b-page cover hws-cover hws-nofoot'}, [el('div', {class: 'b-cover'}, [
       el('div', {class: 'c-top', text: B.la}),
       el('div', {class: 'c-sub', text: B.id === 'cong' ? 'according to the Rite of the Order of Preachers' : 'juxta ritum Sacri Ordinis Prædicatorum'}),
       plateArt(COVER_ART, 'cover hws-cover-art'),
       el('div', {class: 'c-band'}, [el('div', {class: 'c-date', text: span}), el('div', {class: 'c-feast', text: 'Holy Week'}),
-        el('div', {class: 'c-la', text: 'Hebdomada Sancta · a Dominica in Palmis ad Completorium Dominicæ Resurrectionis'}),
+        el('div', {class: 'c-la', text: 'Hebdomada Sancta' + (!days || days.length === DAYS.length ? ' · a Dominica in Palmis ad Completorium Dominicæ Resurrectionis' : '')}),   // the whole week only
         el('div', {class: 'c-rank', text: B.name + ' · ' + what})]),
       el('div', {class: 'c-note', text: caption(COVER_ART)})])]);
   }
@@ -355,7 +464,7 @@
         '; the Order of Mass and the propers after the Missale O.P. (1939), the Graduale O.P. (1950) and the St Dominic Missal; Epistle and Gospel from the Vulgate, in English from the Douay-Rheims Bible. English translations not from Scripture are AI translations, not yet checked by a human translator.'],
       ['Chant', 'Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950), GABC from GregoBase; the lessons, Passions and orations in the tones of the Processionarium O.P. (1913) and the Missale O.P., Appendix; the chants of the Office as on this site’s Office page. Engraved with Exsurge.']
     ];
-    if (hrs !== 'none' && B.id !== 'read') t.push(['The Office', 'The Office of ' + off + '. ' + srcs.join(' ')]);
+    if (hrs.length && B.id !== 'read') t.push(['The Office', 'The Office of ' + off + '. ' + srcs.join(' ')]);
     t.push(['Art', 'Prints, drawings and panels of the masters, all public-domain works from the open-access collection of The Art Institute of Chicago (CC0): ' + art.filter(function (a, i) { return art.indexOf(a) === i; }).map(function (a) { var x = ART[a]; return x[0] + ', ' + x[1] + ' (' + x[2] + (x[3] ? '; AIC ' + x[3] : '') + ')'; }).join('; ') + '.']);
     t.push(['Please note', 'This is to be used for private devotion and as a useful resource, not as an authoritative liturgical text. Please consult actual liturgical texts if celebrating the Dominican rite. A private project, not affiliated with the Order of Preachers. Liturgical books of the Order: Dominican Liturgy Publications (lulu.com/spotlight/athompsonatdsptdotcom).']);
     t.push(['Edition', 'Set in EB Garamond. Generated by dominicanrite.com for Holy Week ' + y + '.']);

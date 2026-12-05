@@ -137,6 +137,7 @@
     var side = el('div', {class: 'bld-side'}), main = el('div', {class: 'bld-main'});
     side.appendChild(el('h1', {text: 'Booklets'}));
     side.appendChild(el('p', {class: 'bld-lead', text: 'Choose the day and the booklets: they are laid out below as printed pages, ready to print or to save as a PDF.'}));
+    side.insertAdjacentHTML('beforeend', '<a class="hws-promo hide-print" href="holyweek-set.html"><img src="art/pd/aic105719.jpg" alt="" loading="lazy"><span class="hws-promo-t"><span class="hws-promo-k">Hebdomada Sancta</span><b>The Holy Week set</b><span>The whole week in one printed book, Palm Sunday to Easter Compline: for the choir, the priest, the people or the readers.</span></span><span class="hws-promo-go">Make the book</span></a>');   // the Holy Week set (holyweek-set.html; Joseph, 5 Dec 2026: easier to find)
     // the day
     ui.date = el('input', {type: 'date', class: 'bld-date', 'aria-label': 'Date', onchange: function (e) { if (e.target.value) pickDay(fromIso(e.target.value)); }});
     var dayRow = el('div', {class: 'bld-day'}, [

@@ -811,7 +811,7 @@
           var la = cell(row[0], day), en = cell(row[1], day);
           var segs = o.chant ? chantSegs(la.lines, la.head).map(function (g) {
             var m = chantMap && chantMap[g.key];
-            return {s: g.s, e: g.e, kind: g.kind, file: g.file || (m && m[0]) || null, mode: g.mode || (m && m[1]) || '', tp: g.file ? true : !!(m && m[2]), gabc: g.gabc || null, roman: !!(m && m[5] === 'R')};
+            return {s: g.s, e: g.e, kind: g.kind, key: g.key, file: g.file || (m && m[0]) || null, mode: g.mode || (m && m[1]) || '', diff: (m && m[4]) || '', tp: g.file ? true : !!(m && m[2]), gabc: g.gabc || null, roman: !!(m && m[5] === 'R'), whole: !!(m && m[3])};
           }).filter(function (g) { return g.file || g.gabc; }) : [];
           var kc = rite === '1954' && day.k && day.k[row[0]];
           return {head: la.head, headEn: en.head, la: la.lines, en: en.lines, segs: segs, cite: kc || ''};

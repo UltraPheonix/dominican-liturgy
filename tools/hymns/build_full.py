@@ -142,8 +142,9 @@ def elide(words, target, partial=False):
     while i < len(flat) - 1:
         if flat[i][-1].endswith('\u203F'):
             a, b = flat[i], flat[i + 1]
-            b[0] = a[-1][:-1] + '\u203F' + b[0]; a.pop()
-            if not a: flat.pop(i); continue
+            # the two words written as one, the elided syllables joined (Usquequáque‿altíssimo): set apart, the second word's
+            # first syllable stood alone after a space (Usquequá que‿Al tíssimo)
+            flat[i] = a[:-1] + [a[-1][:-1] + '\u203F' + b[0]] + b[1:]; flat.pop(i + 1); continue
         i += 1
     for w in flat:
         for j in range(len(w)): w[j] = w[j].replace('[', '').replace(']', '')
@@ -153,8 +154,7 @@ def elide(words, target, partial=False):
         ea = norm(a[-1]).rstrip(',;:.!?'); sb = norm(b[0])
         if re.search(r'([aeiouy]|m)$', ea) and re.match(r'^h?[aeiouy]', sb) and not re.match(r'^[JjIi][aeiouyáéíóúæœǽ]', re.sub(r'<[^>]+>', '', b[0])) or (False):
             # the last syllable of a and the first of b sung on one note (written with an undertie)
-            b[0] = a[-1] + '\u203F' + b[0]; a.pop()
-            if not a: flat.pop(i); continue
+            flat[i] = a[:-1] + [a[-1] + '\u203F' + b[0]] + b[1:]; flat.pop(i + 1); continue
         i += 1
     return flat if count() == target else (flat if partial else None)
 

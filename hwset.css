@@ -42,10 +42,32 @@
 body.hws-book{background:#e9e6df;margin:0;color:#000;font-family:'EB Garamond',serif}
 body.hws-book > header.top, body.hws-book .report-btn, body.hws-book footer{display:none!important}
 .hws-frame{position:fixed;left:-12000px;top:0;width:1000px;height:900px;border:0;visibility:hidden}
-.hws-bar a{color:#BD9E5E} .hws-bar button{background:#BD9E5E;color:#000}
-.hws-bar button[disabled]{opacity:.45;cursor:default}
-.hws-prog{height:3px;background:#d6d0c3}
-.hws-prog span{display:block;height:100%;width:0;background:#1c1c1c;transition:width .4s}
+body.hws-book{padding:0!important}   /* (shell.css pads every page for the side menu, which the book hides) */
+/* the bar over the book */
+.hws-top{position:sticky;top:0;z-index:6;display:flex;align-items:center;gap:14px;padding:10px max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));background:#161412;color:#eee8dc;font:16px/1.3 'EB Garamond',serif;box-shadow:0 1px 0 rgba(189,158,94,.35)}
+.hws-top-back{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid rgba(189,158,94,.55);border-radius:20px;color:#e9d9b4;text-decoration:none;font-family:'Cormorant SC',serif;font-size:16px;letter-spacing:.05em}
+.hws-top-back span{margin-right:5px}
+.hws-top-back:hover,.hws-top-back:focus-visible{background:rgba(189,158,94,.16);outline:none}
+.hws-top-m{flex:1;min-width:0;display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 12px}
+.hws-top-sel{appearance:none;-webkit-appearance:none;background:transparent url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23BD9E5E' stroke-width='1.6'/%3E%3C/svg%3E") no-repeat right 2px center;border:0;color:#fff;font:600 19px/1.2 'EB Garamond',serif;padding:4px 20px 4px 0;cursor:pointer;max-width:100%;field-sizing:content}
+.hws-top-sel option{color:#000}
+.hws-top-sel:focus-visible{outline:2px solid #BD9E5E;outline-offset:2px;border-radius:3px}
+.hws-top-y{color:#cfc4ad}
+.hws-top-s{color:#a99f8c;font-style:italic;font-size:15px}
+.hws-print{position:relative;flex:none;overflow:hidden;min-height:40px;min-width:184px;padding:0 18px;border:1px solid #BD9E5E;border-radius:20px;background:transparent;color:#e9d9b4;font-family:'Cormorant SC',serif;font-size:16px;letter-spacing:.05em;cursor:progress}
+.hws-print-fill{position:absolute;left:0;top:0;bottom:0;width:0;background:rgba(189,158,94,.32);transition:width .5s ease}
+.hws-print-t{position:relative}
+.hws-print.ready{background:#BD9E5E;color:#161412;cursor:pointer}
+.hws-print.ready .hws-print-fill{display:none}
+.hws-print.ready:hover,.hws-print.ready:focus-visible{background:#d4b778;outline:none}
+@media (max-width:640px){
+  .hws-top{position:relative;flex-wrap:wrap;gap:8px 10px;padding-top:8px;padding-bottom:10px}
+  .hws-top-m{order:-1;flex-basis:100%}
+  .hws-top-sel{font-size:18px}
+  .hws-top-s{flex-basis:100%}
+  .hws-print{flex:1;min-width:0}
+}
+@media print{.hws-top{display:none!important}}
 .hws-pages .hws-part:empty{display:none}
 
 /* the cover: the Man of Sorrows larger than a day's cover */
@@ -97,3 +119,41 @@ body.paper-letter .hws-plate .b-art.plate.hws-big .frame, body.paper-letter .hws
   .hws-frame{display:none}
 }
 
+
+/* ---- the window of settings for one book */
+.hws-pick > .hws-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1180px){.hws-pick > .hws-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hws-dlg{width:min(560px,calc(100vw - 24px));max-height:min(860px,calc(100vh - 32px));padding:0;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);box-shadow:0 18px 60px rgba(0,0,0,.28);display:flex;flex-direction:column;overflow:hidden}
+.hws-dlg:not([open]){display:none}
+.hws-dlg::backdrop{background:rgba(20,16,12,.45)}
+.hws-dlg-h{display:flex;align-items:center;gap:14px;padding:16px 18px 12px;border-bottom:1px solid var(--line)}
+.hws-dlg-h img{width:46px;height:auto;flex:none;box-shadow:0 1px 6px rgba(0,0,0,.2)}
+.hws-dlg-h > div{flex:1;min-width:0}
+.hws-dlg-h .hws-k{font-family:var(--caps);letter-spacing:.2em;text-transform:lowercase;color:var(--rubric);font-size:13px}
+.hws-dlg-h h2{font-family:var(--serif);font-weight:500;font-size:26px;line-height:1.1;margin:2px 0}
+.hws-dlg-h p{margin:0;color:var(--muted);font-style:italic;font-size:15px}
+.hws-x{flex:none;width:40px;height:40px;border:1px solid var(--line);border-radius:20px;background:none;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+.hws-dlg-b{overflow-y:auto;padding:0 18px 6px;flex:1}
+.hws-dlg-b .bld-sec:first-child{border-top:0}
+.hws-dlg-b .bld-sec h3{font-family:var(--caps);font-weight:500;font-size:14px;letter-spacing:.16em;color:var(--rubric);margin:0 0 8px;text-transform:lowercase}
+.hws-dlg-b .bld-sec h3 small{font-family:var(--serif);text-transform:none;letter-spacing:0;color:var(--muted);font-size:14px;font-style:italic;margin-left:6px}
+.hws-chips{display:flex;flex-wrap:wrap;gap:6px}
+.hws-chips button{min-height:38px;padding:0 13px;border:1px solid var(--line);border-radius:19px;background:none;color:var(--ink);font-family:var(--serif);font-size:16px;cursor:pointer}
+.hws-chips button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.hws-quick{display:flex;flex-wrap:wrap;gap:2px 14px;margin-top:6px}
+.hws-quick button{border:0;background:none;padding:4px 0;color:var(--rubric);font-family:var(--serif);font-style:italic;font-size:15px;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.hws-dlg-f{display:flex;align-items:center;gap:12px;padding:12px 18px;border-top:1px solid var(--line);background:var(--paper)}
+.hws-dlg-sum{flex:1;margin:0;color:var(--muted);font-style:italic;font-size:15px;line-height:1.3}
+.hws-go{flex:none;min-height:44px;display:inline-flex;align-items:center;border-radius:22px;padding:0 18px;background:var(--ink);color:var(--paper);font-family:var(--caps);font-size:15px;letter-spacing:.06em;text-decoration:none}
+.hws-go:hover{background:var(--rubric);color:#fff}
+@media (max-width:600px){
+  .hws-dlg{width:100vw;max-width:100vw;max-height:100dvh;height:100dvh;border-radius:0;border:0;margin:0}
+  .hws-dlg-f{flex-direction:column;align-items:stretch;padding-bottom:calc(12px + env(safe-area-inset-bottom))}
+  .hws-go{justify-content:center}
+}
+
+/* the rubrics of every book in the set in the rubric red of the liturgical books, a little larger, so the directions stand
+   apart from the English of the people's book (Joseph, 5 Dec 2026: "they just look confusing") */
+body.hws-book .b-page .b-rub{color:#9c1b26;font-size:9.8pt}
+/* the facing Latin and English set ragged, as the Office's are: justified narrow columns left wide gaps between words */
+body.hws-book .b-page .b-pair p{text-align:left;hyphens:manual}

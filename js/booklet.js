@@ -54,6 +54,22 @@
   // the priest's rubrics, basic or full (?rub= or bkRub; full unless basic is chosen): full gives each paragraph of the
   // Modus et Ritus dicendi Missam (Missale O.P. 1939) where the Mass first reaches it, as the plain Canon does
   var RUBFULL = (function () { var v = params.get('rub'); if (!v) try { v = localStorage.getItem('bkRub'); } catch (e) {} return v !== 'basic'; })();
+  // basic rubrics in every book, asked for by name (?rub=basic, the Holy Week set): each long direction given by its first
+  // sentence, and by its last as well when that one leads into what follows (it ends in a colon); the rest marked by …
+  var RUBSHORT = params.get('rub') === 'basic';
+  function rubShort(t) {
+    if (t.split(/\s+/).length <= 30) return t;
+    var parts = [], last = 0, re = /([.;])\s+(?=[A-ZÁÉÍÓÚÆŒ])/g, m;
+    while ((m = re.exec(t))) {
+      var before = t.slice(last, m.index), word = (/(\S+)$/.exec(before) || ['', ''])[1];
+      if (m[1] === '.' && (word.length <= 3 || /\./.test(word))) continue;   // pp. n. O.P. St.: not the end of a sentence
+      parts.push(t.slice(last, m.index + 1)); last = re.lastIndex;
+    }
+    parts.push(t.slice(last));
+    if (parts.length < 2) return t;
+    var end = parts[parts.length - 1].trim();
+    return parts[0].trim() + (/:$/.test(end) ? ' … ' + end : ' …');
+  }
   var CANON_ORN = (function () { var v = params.get('canon'); if (!v) try { v = localStorage.getItem('bkCanon'); } catch (e) {} return v === 'orn' ? true : v === 'plain' ? false : STYLE !== 'disegno'; })();
   // the plain Canon is laid in the priest's two columns like the rest of his book (Joseph, 3 Dec 2026: "the canon can have
   // two columbs when non ordimented"); the illuminated one keeps its single column inside the border
@@ -96,7 +112,7 @@
     var n = el('div', {class: 'b-head'}, [el('div', {class: 'b-title', text: title}), sub ? el('div', {class: 'b-sub', text: sub}) : null, diamond()]);
     return U(n, {keep: true, toc: o.toc || null});
   }
-  function rubric(t, o) { var u = U(el('p', {class: 'b-rub' + (o && o.left ? ' left' : ''), text: t}), {keep: !(o && o.nokeep)}); if (o && o.nokeep) u.after = true; return u; }
+  function rubric(t, o) { if (RUBSHORT) t = rubShort(t); var u = U(el('p', {class: 'b-rub' + (o && o.left ? ' left' : ''), text: t}), {keep: !(o && o.nokeep)}); if (o && o.nokeep) u.after = true; return u; }
   function posture(t) { return U(el('p', {class: 'b-post', text: t}), {keep: true}); }
   // the pictures inside the booklets, in the Disegno design: prints and drawings of the masters (art/pd/CREDITS.md)
   var ART_D = {init_prophet: 'pd/aic4214', sano_virgin_arch: 'pd/aic45447', tiepolo_arch: 'pd/aic81258', last_supper_arch: 'pd/aic81782',
@@ -135,6 +151,18 @@
     var solo = TRANS === 'none' || !en.trim(), below = TRANS === 'below';
     var n = Math.max(1, Math.ceil((solo ? la.length * 0.55 : below ? (la.length + en.length) * 0.55 : Math.max(la.length, en.length * 0.9)) / 380));
     var a = splitN(la, n), b = splitN(en, n);
+    // facing columns: a part whose English runs much longer or shorter than its Latin (the translation moves a clause across
+    // the cut) is joined to the next part, so the shorter column is not left with a blank under it
+    if (!solo && !below && n > 1) {
+      var join = function (t, x, y) { return x + (t.indexOf(x + '\n') >= 0 || t.indexOf(x.trim() + '\n') >= 0 ? '\n' : ' ') + y; };   // as the text had it
+      var lop = function (x, y) { var l = (x || '').length, e = (y || '').length * 0.9; return Math.abs(l - e) / Math.max(l, e, 1); };
+      for (var j = 0; j < a.length - 1; j++) {
+        if (lop(a[j], b[j]) > 0.25 && Math.max((a[j] + a[j + 1]).length, (b[j] + b[j + 1]).length * 0.9) <= 900) {
+          a.splice(j, 2, join(la, a[j], a[j + 1])); b.splice(j, 2, join(en, b[j], b[j + 1])); j--;
+        }
+      }
+      n = a.length;
+    }
     for (var i = 0; i < n; i++) {
       U(el('div', {class: 'b-pair' + (solo ? ' solo' : below ? ' below' : '') + (i ? ' cont' : '') + (o.cls ? ' ' + o.cls : '')}, [
         el('p', {class: 'la'}, [i ? null : mark(o.mk), a[i] || '']),
@@ -492,14 +520,22 @@
   var PRIEST_G = /tone|Orémus|Dóminus vobíscum|Flectámus|Humiliáte|Sequéntia sancti|Lamentatio/i;
   function hwChoir(sec) {
     if (!sec.cont && sec.la) { var h = heading(hwPlain(sec.la), hwPlain(sec.en || '')); h.toc = tocEntry([hwPlain(sec.la)], h); }
+    // what the choir sings: a heading over nothing it sings (the priest's prayers, the Passion) is left out
+    function sings(b) {
+      if (b.t === 'C') { var c = (S.parts[b.p] || [])[b.i]; return !!(c && c.id); }
+      if (b.t === 'G') return !(b.n && PRIEST_G.test(b.n)) && !/^op-passio/.test(b.id);
+      if (b.t === 'F') return (b.blocks || []).some(sings);
+      return false;
+    }
+    function under(bl, j) { for (var x = j + 1; x < bl.length && bl[x].t !== 'H' && bl[x].t !== 'L'; x++) if (sings(bl[x])) return true; return false; }
     (function blocks(bl) {
-      bl.forEach(function (b) {
+      bl.forEach(function (b, j) {
         if (b.t === 'C') { var c = (S.parts[b.p] || [])[b.i]; if (c && c.id) chant(c.id, {part: b.p}); return; }
         // (the Passion is sung by the three deacons: it is in the Readings booklet, not in the choir's)
-        if (b.t === 'G') { if (!(b.n && PRIEST_G.test(b.n)) && !/^op-passio/.test(b.id)) chant(b.id, {noDrop: true}); return; }
-        if (b.t === 'F') { U(el('p', {class: 'b-hl', text: hwPlain(b.la)}), {keep: true}); blocks(b.blocks || []); return; }
-        if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '')) U(el('p', {class: 'b-hl c', text: hwPlain(b.la)}), {keep: true}); return; }
-        if (b.t === 'L') { U(el('p', {class: 'b-hl', text: hwPlain(b.la).split(' | ')[0]}), {keep: true}); return; }
+        if (b.t === 'G') { if (sings(b)) chant(b.id, {noDrop: true}); return; }
+        if (b.t === 'F') { if (sings(b)) U(el('p', {class: 'b-hl', text: hwPlain(b.la)}), {keep: true}); blocks(b.blocks || []); return; }
+        if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '') && under(bl, j)) U(el('p', {class: 'b-hl c', text: hwPlain(b.la)}), {keep: true}); return; }
+        if (b.t === 'L') { if (under(bl, j)) U(el('p', {class: 'b-hl', text: hwPlain(b.la).split(' | ')[0]}), {keep: true}); return; }
         if (b.t === 'R' || b.t === 'I') rubric(hwPlain(b.en || b.la), {left: true});
       });
     })(sec.blocks || []);
@@ -814,7 +850,12 @@
   // Holy Week (1939): the rites as the Mass page gives them (data/holyweek_text.js, js/app.js drawHwText). At a sung Mass
   // the priest's and ministers' chants (blocks G: the orations, lessons, Epistles, Gospels and Passions set to the
   // Dominican tones, each citing its page) stand in place of the text they set; the choir's chants (C) are given as text
-  function hwPlain(t) { return String(t || '').replace(/\{([^}]*)\}/g, '$1').replace(/\*([^*]*)\*/g, '$1').replace(/\^(\S)/g, '$1').trim(); }
+  function hwPlain(t) {
+    var s = String(t || '').replace(/\{([^}]*)\}/g, '$1').replace(/\*([^*]*)\*/g, '$1').replace(/\^(\S)/g, '$1').trim();
+    // in the Holy Week set: no space before a colon or semicolon (the Missal's French spacing), and the antiphon marked Ant.
+    // as its English is, not by the Missal's abbreviation Aña
+    return SET ? s.replace(/\s+([:;])/g, '$1').replace(/^Aña\b\.?/, 'Ant.') : s;
+  }
   function hwKey(t) { return hwPlain(t).normalize('NFD').replace(/[^A-Za-z]/g, '').toLowerCase().replace(/j/g, 'i').slice(0, 14); }
   // the Holy Week of 1959 (data/holyweek.js, js/app.js massSequence items {t: 'hw'}: sections of lines as the Mass page draws
   // them, drawSection): offered in the builder when Holy Week's rite is 1959 (the Holy Week page's choice; main session's
@@ -1405,6 +1446,12 @@
     XTR = XALL.filter(function (x) { return XP !== null ? XP.split(',').indexOf(x.id) >= 0 : x.on; });
     // the set with the Office of 1909: the Hours of Holy Thursday are that Office's, not the later Office printed with the rite
     if (OFFICE === '1909') XTR = XTR.filter(function (x) { return !x.office; });
+    // the set: the Hours printed within a rite (Holy Thursday) only where chosen (xh=<letters> MLPTSNVC, the set's settings window)
+    var XH = SET ? params.get('xh') : null;
+    if (XH !== null) XTR = XTR.filter(function (x) {
+      var h = x.office && /^Ad (Matutinum|Laudes|Horas|Completorium)/.exec(x.la);
+      return !h || (h[1] === 'Horas' ? /[PTSN]/.test(XH) : XH.indexOf(h[1].charAt(0) === 'M' ? 'M' : h[1].charAt(0)) >= 0);
+    });
     if (!xOn('asp')) ORD.as = null;
     document.title = BOOK_NAME + ' — ' + feastEnglish() + ' ' + iso(S.date);
     document.body.classList.add('bk-' + BOOK);
