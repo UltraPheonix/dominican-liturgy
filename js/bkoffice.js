@@ -267,7 +267,8 @@
       if (ps.tone && isVerse(l)) { psalmVerse(k, l, paired || (PSEN && enOk) ? en[i] : null, ps, book, paired); i++; continue; }
       // a psalm read, not sung, and a lesson, in English where chosen
       if (enOk && ((PSEN && isVerse(l) && isVerse(en[i])) || (lesson && kindOf(l) === 'text' && !split(l).mk && plain(en[i])))) { var se = split(en[i]); k.para(se.t, {mark: se.mk, cls: 'o', en: true}); i++; continue; }
-      if (kind === 'rub') { k.rubric(paired ? plain(en[i]) || plain(l) : plain(l), {left: book !== 'cong'}); i++; continue; }
+      // the rubric in English unless Latin is chosen (Settings: Rubrics in the booklets), where the English is there
+      if (kind === 'rub') { var rla = false; try { rla = localStorage.getItem('rubLang') === 'la'; } catch (e) {} k.rubric(paired ? plain(en[i]) || plain(l) : !rla && enOk && plain(en[i] || '') ? plain(en[i]) : plain(l), {left: book !== 'cong'}); i++; continue; }
       // a hymn without its notes: each stanza as one block of lines, not a line to a paragraph
       var vl = verseRun(la, i);
       if (vl > 2) {

@@ -178,6 +178,9 @@
     });
   }
   // the readings in English: the Holy Week set's choice (rdl=en|la), else the reader's own on the Mass page
+  // the rubrics in English unless the reader chose Latin (Settings, rubLang; ?rubl=la|en for the Holy Week set)
+  function rubLa() { var m = /[?&]rubl=(en|la)\b/.exec(location.search); if (m) return m[1] === 'la'; try { return localStorage.getItem('rubLang') === 'la'; } catch (e) { return false; } }
+  function rubOf(b) { return hwPlain(rubLa() ? (b.la || b.en) : (b.en || b.la)); }
   function readEnOn() { var m = /[?&]rdl=(en|la)\b/.exec(location.search); if (m) return m[1] === 'en'; return SET ? false : !!(A.readEn && A.readEn()); }
   function J(t) {
     return String(t || '').replace(/\b([Ii])(?=[aeouáéóúæ])/g, function (m, c) { return c === 'I' ? 'J' : 'j'; })
@@ -259,10 +262,11 @@
   var FIX = {S1112: ['In Festivitate Omnium Sanctorum Ordinis Prædicatorum', 'Feast of All Saints of the Order of Preachers']};
   function rankLine() {
     var r = M.rank, cls = {I: 'I classis', II: 'II classis', III: 'III classis', IV: 'IV classis'}[r] || '';
-    var form = {solemn: 'Missa solemnis', sung: 'Missa cantata', low: 'Missa lecta'}[S.ordo] || 'Missa solemnis';
-    return (cls ? 'Festum ' + cls + ' · ' : '') + form;
+    var form = {solemn: 'Missa solemnis', sung: 'Missa cantata', low: 'Missa lecta', conv: 'Missa conventualis'}[S.ordo] || 'Missa solemnis';
+    if (S.key === 'Quad6f') form = '';   // Good Friday has no Mass of its own
+    return (cls ? 'Festum ' + cls + (form ? ' · ' : '') : '') + form;
   }
-  function formEn() { return {solemn: 'Solemn Mass', sung: 'Sung Mass', low: 'Low Mass'}[S.ordo] || 'Solemn Mass'; }
+  function formEn() { return {solemn: 'Solemn Mass', sung: 'Sung Mass', low: 'Low Mass', conv: 'Conventual Mass'}[S.ordo] || 'Solemn Mass'; }
 
   var BOOKS_LA = [
     [/^Ad Romanos/, 'Léctio Epístolæ beáti Pauli Apóstoli ad Romános.', 'A Lesson from the Epistle of blessed Paul the Apostle to the Romans.', 'Fratres:', 'Brethren:'],
@@ -545,7 +549,7 @@
         if (b.t === 'F') { if (sings(b)) U(el('p', {class: 'b-hl', text: hwPlain(b.la)}), {keep: true}); blocks(b.blocks || []); return; }
         if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '') && under(bl, j)) U(el('p', {class: 'b-hl c', text: hwPlain(b.la)}), {keep: true}); return; }
         if (b.t === 'L') { if (under(bl, j)) U(el('p', {class: 'b-hl', text: hwPlain(b.la).split(' | ')[0]}), {keep: true}); return; }
-        if (b.t === 'R' || b.t === 'I') rubric(hwPlain(b.en || b.la), {left: true});
+        if (b.t === 'R' || b.t === 'I') rubric(rubOf(b), {left: true});
       });
     })(sec.blocks || []);
   }
@@ -558,7 +562,7 @@
         if (b.t === 'F') { U(el('p', {class: 'b-hl', text: hwPlain(b.en || b.la)}), {keep: true}); blocks(b.blocks || []); return; }
         if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '')) U(el('p', {class: 'b-hl c', text: hwPlain(b.en || b.la)}), {keep: true}); return; }
         if (b.t === 'L') { U(el('p', {class: 'b-hl', text: hwPlain(b.en || b.la).split(' | ')[0]}), {keep: true}); return; }
-        if (b.t === 'R' || b.t === 'I') { rubric(hwPlain(b.en || b.la)); return; }
+        if (b.t === 'R' || b.t === 'I') { rubric(rubOf(b)); return; }
         if (b.t === 'T' && b.la) pair(hwPlain(b.la), hwPlain(b.en || ''));
       });
     })(sec.blocks || []);
@@ -619,6 +623,13 @@
             if (!rd) return;
             if (!inF) {
               var nn = hwPlain(b.n || ''), t = nn.replace(/\s*\(.*$/, '').split(' · ')[0];
+              // sung in English: its heading in English too, not the Latin incipit over the English (Joseph, 5 Dec 2026: "readings will
+              // have english intonations and latin or other way around")
+              var bi = bl.indexOf(b), nx0 = bl[bi + 1], pv0 = bl[bi - 1];
+              if (readEnOn() && !/Passio/.test(b.n || '') && !/^op-passio/.test(b.id) && nx0 && nx0.t === 'T' && nx0.en) {
+                var enT0 = pv0 && pv0.t === 'T' && pv0.en ? hwEnClean(pv0.en) : hwEnClean(nx0.en).split(/[:;.]/)[0];
+                t = enT0.split(/\s+/).length > 9 ? enT0.split(/\s+/).slice(0, 8).join(' ') + '…' : enT0;
+              }
               heading(/Gospel tone/.test(nn) ? 'Evangelium' : /Epistle tone/.test(nn) ? 'Epistola' : 'Lectio', t || null);
             }
             if (!hwEnReading(bl, bl.indexOf(b), b)) chant(b.id, {noDrop: true}); n++;
@@ -931,9 +942,9 @@
         if (b.t === 'C') { var c = (S.parts[b.p] || [])[b.i]; if (p0 !== 'T' && c && c.id && TX['c:' + c.id]) { if (b.n) rubric(hwPlain(b.n), {left: true}); para(TX['c:' + c.id], {cls: 'pr'}); } return; }
         if (b.t === 'F') { U(el('p', {class: 'b-hl', text: hwPlain(b.la)}), {keep: true}); blocks(b.blocks || []); return; }
         if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '')) U(el('p', {class: 'b-hl c', text: hwPlain(b.la)}), {keep: true}); return; }
-        if (b.t === 'I') { rubric(hwPlain(b.la), {left: true}); return; }
+        if (b.t === 'I') { rubric(rubOf(b), {left: true}); return; }
         if (b.t === 'L') { var lp = hwPlain(b.la).split(' | '); U(el('p', {class: 'b-hl'}, [lp[0], lp[1] ? el('span', {class: 'b-hl-ref', text: ' · ' + lp[1]}) : null]), {keep: true}); return; }
-        if (b.t === 'R') { rubric(hwPlain(b.la), {left: true}); return; }
+        if (b.t === 'R') { rubric(rubOf(b), {left: true}); return; }
         if (b.t === 'T' && b.la) { if (p0 === 'x' && readEnOn() && b.en) para(hwEnClean(b.en), {cls: 'pr', en: true}); else para(hwPlain(b.la), {cls: 'pr'}); }
       });
     })(sec.blocks || []);
@@ -1207,7 +1218,7 @@
         coverArt('priest'), band,
         el('div', {class: 'c-toc', id: 'toc'})];
     } else {
-      kids = [el('div', {class: 'c-top', text: 'Holy Mass'}), el('div', {class: 'c-sub', text: 'according to the Rite of the Order of Preachers'}),
+      kids = [el('div', {class: 'c-top', text: S.key === 'Quad6f' ? 'Holy Week' : 'Holy Mass'}), el('div', {class: 'c-sub', text: 'according to the Rite of the Order of Preachers'}),
         coverArt('cong'), band,
         el('p', {class: 'c-intro', text: introText()})];
     }
@@ -1216,11 +1227,11 @@
   function introText() {
     var bits = [];
     if (FIX[S.key] && S.key === 'S1112') return 'Today the Order of Preachers keeps in one feast all its saints and blessed: the friars, nuns, sisters and laity who followed St Dominic in preaching the Gospel for the salvation of souls. The Mass takes its chants from the feast of All Saints; the Collect, Epistle and Gospel are proper to the day, and the Preface is that of our Holy Father St Dominic.';
-    bits.push('This booklet gives the whole ' + formEn().toLowerCase() + ' of ' + feastEnglish() + ' in Latin' + (TRANS === 'none' ? '.' : TRANS === 'below' ? ', with an English translation under it.' : ', with an English translation beside it.'));
+    bits.push('This booklet gives the whole ' + (S.key === 'Quad6f' ? 'solemn liturgy' : formEn().toLowerCase()) + ' of ' + feastEnglish() + ' in Latin' + (TRANS === 'none' ? '.' : TRANS === 'below' ? ', with an English translation under it.' : ', with an English translation beside it.'));
     var pre = XTR.filter(function (x) { return x.proc && !x.after; }).map(function (x) { return x.en.replace(/,? before Mass.*$/, '').replace(/^The /, 'the '); });
     if (pre.length) bits.push('Before Mass: ' + pre.join('; ') + '.');
     var pn = A.prefaceOf(S.key, S.date); if (pn && window.PREFACES && PREFACES[pn]) bits.push('The Preface is ' + PREFACES[pn].en.replace(/^Preface/, 'the Preface') + '.');
-    bits.push(R.gloria ? 'The Gloria is sung' + (R.credo ? ' and the Creed is said.' : '; there is no Creed.') : 'There is no Gloria' + (R.credo ? ', but the Creed is said.' : ' and no Creed.'));
+    if (S.key !== 'Quad6f') bits.push(R.gloria ? 'The Gloria is sung' + (R.credo ? ' and the Creed is said.' : '; there is no Creed.') : 'There is no Gloria' + (R.credo ? ', but the Creed is said.' : ' and no Creed.'));
     return bits.join(' ');
   }
   function creditsUnit() {
@@ -1479,6 +1490,7 @@
     // votive Masses and Commons have no date of their own: print them for today
     if (!S.date) { S.date = new Date(); S.date.setHours(12, 0, 0, 0); }
     if (!S.ordo) S.ordo = params.get('ordo') || 'solemn';
+    if (/^Quad6[hfs]?$/.test(S.key)) S.ordo = 'conv';   // Palm Sunday and the Triduum: the solemn conventual rite only (Joseph, 5 Dec 2026)
     M = D.masses[S.key]; R = api.rubricsOf(S.key, S.date); ORD = Object.assign({}, api.ordinaryIds());
     // the day's special rites kept in this booklet: those the builder ticked (x=<ids>), else those on by default
     var XALL = extrasOf(api), XP = params.get('x');
@@ -1619,5 +1631,6 @@
     o.bk = BOOK; o.h = o.h || document.documentElement.scrollHeight; o.src = HREF;
     try { window.parent.postMessage(Object.assign({opBooklet: true}, o), location.origin); } catch (e) {}
   }
+  window.OPBookRubLa = rubLa;
   window.OPBook = {build: build, extras: extrasOf, units: function () { return units; }};
 })();

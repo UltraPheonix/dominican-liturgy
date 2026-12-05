@@ -133,7 +133,7 @@
     var st = {
       y: years.indexOf(p.y) >= 0 ? p.y : (years.filter(function (y3) { return covered(y3, '1954'); })[0] || years[0]),
       hw: p.hw === '1959' ? '1959' : '1939', off: p.off === '1909' ? '1909' : '1954', hrs: hoursList(p.hrs),
-      ordo: ['low', 'sung', 'solemn'].indexOf(p.ordo) >= 0 ? p.ordo : 'solemn', tr: ['facing', 'below', 'none'].indexOf(p.tr) >= 0 ? p.tr : 'facing',
+      ordo: 'solemn', tr: ['facing', 'below', 'none'].indexOf(p.tr) >= 0 ? p.tr : 'facing',
       paper: p.paper === 'letter' ? 'letter' : 'a4',
       days: Array.isArray(p.days) && p.days.length ? keys.filter(function (k) { return p.days.indexOf(k) >= 0; }) : keys.slice(),
       psn: p.psn === 'all' ? 'all' : 'first',
@@ -236,7 +236,7 @@
             }),
             quick([['The whole week', function () { st.days = keys.slice(); }], ['The Triduum', function () { st.days = ['Quad6h', 'Quad6f', 'Quad6s', 'Pasc0']; }]])]),
           sec('Holy Week', 'the rites', [seg('hw', [['1939', '1939'], ['1959', '1959 reformed']])]),
-          sec('Mass', null, [seg('ordo', [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn']])]),
+          // (no choice of the form of Mass: Holy Week is the solemn conventual rite only, Joseph 5 Dec 2026)
           office ? sec('Office', 'the Breviary', [seg('off', [['1909', '1909'], ['1954', '1954']])]) : null,
           office ? sec('Hours', st.hrs.length ? st.hrs.length + ' of 8' : 'none', [
             chips(HOURS_ALL.map(function (h) { return [h, HOUR_NAMES[h][1]]; }), function (h) { return st.hrs.indexOf(h) >= 0; }, function (h) { toggle(st.hrs, h); st.hrs = hoursList(st.hrs); }),
@@ -268,7 +268,7 @@
     var only = (q.get('days') || '').split(','), days = DAYS.filter(function (d) { return !q.get('days') || only.indexOf(d.key) >= 0; });
     if (!days.length) days = DAYS.slice();
     var ex = {}; EXTRAS.forEach(function (x) { ex[x[0]] = q.get(x[0]) !== '0'; });
-    var ordo = ['low', 'sung', 'solemn'].indexOf(q.get('ordo')) >= 0 ? q.get('ordo') : 'solemn';
+    var ordo = 'solemn';   // (the solemn conventual rite only)
     var tr = ['facing', 'below', 'none'].indexOf(q.get('tr')) >= 0 ? q.get('tr') : 'facing', paper = q.get('paper') === 'letter' ? 'letter' : 'a4';
     var chosen = hrs.slice();   // the Hours chosen: those printed within a rite (Holy Thursday) follow them, even where the Office is not on the site
     if (B.id === 'read' || !covered(y, off)) hrs = [];

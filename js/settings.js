@@ -74,6 +74,9 @@
       if (window.ProprOP && ProprOP.setReadEn) ProprOP.setReadEn(on); else put('readEn', on ? '1' : '0');
       if (changed) changed('readEn');
     })),
+    // the booklets' rubrics in English unless Latin is chosen (Joseph, 5 Dec 2026: "Rubrics should be in english and there should be a
+    // setting to turn them into latin"; js/booklet.js, js/bkoffice.js rubLa)
+    row('Rubrics in the booklets', 'The directions in the printed booklets, in English or in the Latin of the books', choice('rubLang', [['', 'English'], ['la', 'Latin']], get('rubLang') === 'la' ? 'la' : '', function (v) { put('rubLang', v); if (changed) changed('rubLang'); }, 'Rubrics in the booklets')),
     row('Calendar', 'The Dominican calendar of 1939, or the reformed calendar of 1960', choice('calendar', [['1939', '1939'], ['1960', '1960']], get('calendar') === '1939' ? '1939' : '1960', null, 'Calendar'))]);
 
   // ---- appearance

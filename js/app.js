@@ -1480,7 +1480,8 @@
     // Asperges before the principal Mass on Sundays; Vidi aquam from Easter to Pentecost
     var asp = state.asp;
     // (also on Passion and Palm Sunday, with 'Et secundum' for the Gloria Patri: Missale O.P. 1939, p. 33)
-    if (!asp && d && d.getDay() === 0 && !R.requiem) { var f = diffDays(d, easter(d.getFullYear())); asp = (f >= 0 && f <= 49) ? 'vidi' : 'asperges'; }
+    // not at a Low Mass: the Asperges is "ante Missam majorem", the sung principal Mass (Joseph, 5 Dec 2026: "the low mass has the asperges")
+    if (!asp && d && d.getDay() === 0 && !R.requiem && state.ordo !== 'low') { var f = diffDays(d, easter(d.getFullYear())); asp = (f >= 0 && f <= 49) ? 'vidi' : 'asperges'; }
     if (asp && asp !== 'none') o.as = asp === 'vidi' ? D.front[1] : D.front[0];
     if (state.ord === 'none') { if (R.credo && state.credo && state.credo !== 'none') o.cr = find('Credo ' + state.credo); return o; }
     if (R.requiem) { o.ky = find('Kyrie (Requiem)'); o.sa = find('Sanctus (Requiem)') || find('Sanctus VIII'); o.ag = find('Agnus (Requiem)') || find('Agnus VIII'); o.it = find('Requiescant'); o.req = true; return o; }
@@ -1994,7 +1995,8 @@
   // the bar under the title: form of Mass, language, print & share
   function markBar() {
     var f = $('#segForm'), l = $('#segLang');
-    if (f) Array.prototype.forEach.call(f.children, function (b) { var on = (b.getAttribute('data-v') || '') === (state.ordo || ''); b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
+    if (f) Array.prototype.forEach.call(f.children, function (b) { var v = b.getAttribute('data-v') || '', on = v === (state.ordo || ''); b.classList.toggle('on', on); b.setAttribute('aria-checked', on); b.hidden = hwConv(state.key) && /^(low|sung|solemn)$/.test(v); });
+    if ($('#selOrdo')) Array.prototype.forEach.call($('#selOrdo').options, function (o) { o.hidden = o.disabled = hwConv(state.key) && /^(low|sung|solemn)$/.test(o.value); });
     var ro = $('#rubopts');
     if (ro) {
       ro.hidden = !state.ordo;
@@ -2108,8 +2110,14 @@
     }
     return {la: latin, en: english};
   }
+  // Palm Sunday and the Triduum are only ever the solemn conventual rite (Joseph, 5 Dec 2026: "holy week can only be solemn
+  // conventual masses, so theres no point having the option"): any form chosen becomes the Conventual Mass, and the other
+  // forms are hidden while such a day is open (Propers only stays)
+  function hwConv(k) { return /^Quad6[hfs]?$/.test(k || ''); }
   function drawMass() {
     if (BOOKP) return;
+    if (hwConv(state.key) && state.ordo && state.ordo !== 'conv') state.ordo = 'conv';
+    if ($('#segForm')) Array.prototype.forEach.call($('#segForm').children, function (b) { b.hidden = hwConv(state.key) && /^(low|sung|solemn)$/.test(b.getAttribute('data-v') || ''); });
     var need = state.key ? needFor(state.key, state.date) : [];
     if (need.length) {   // the day's data first, then the page (no half-drawn Mass)
       var mm = $('#mass'); if (mm && !mm.querySelector('.part, .loading')) mm.appendChild(el('p', {class: 'loading', text: 'Loading…'}));
@@ -4254,7 +4262,7 @@
   }
   // the Order of Mass section k as the Mass page shows it today (mode, conditions, Requiem, proper Canon, sung lines), unrendered
   function ordoLinesOf(k, it) { var x = {}; Object.keys(it || {}).forEach(function (n) { x[n] = it[n]; }); x.linesOnly = true; return drawOrdo(k, rubricsOf(state.key, state.date), x); }
-  window.ProprOP = {D: D, ordoLinesOf: ordoLinesOf, commRep: commRep, lastGospel39: lastGospel39, lastGospelOf39: lastGospelOf39, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal, cal60: function () { return cal60(); }, redraw: function () { drawMass(); }, setFriars: function (on) { if ((state.fr === '1') === !!on) return; state.fr = on ? '1' : ''; drawMass(); writeHash(); }};
+  window.ProprOP = {hwConv: hwConv, D: D, ordoLinesOf: ordoLinesOf, commRep: commRep, lastGospel39: lastGospel39, lastGospelOf39: lastGospelOf39, rubPlain: rubPlain, moreText: moreText, aspergesGabc: aspergesGabc, tonePrayer: tonePrayer, toneReading: toneReading, dismissGabc: dismissGabc, solemnDay: solemnDay, flectamusDay: flectamusDay, PART_NAME: PART_NAME, clean: clean, prefaceText: prefaceText, prefaceChant: prefaceChant, seasonalReadings: seasonalReadings, chantLatin: chantLatin, trimTPText: trimTPText, paschal: function () { return paschal(); }, stripTP: stripTP, seasonalGabc: seasonalGabc, prefaceChant: prefaceChant, findKyriale: findKyriale, iso: iso, diffDays: diffDays, addDays: addDays, exsurgeGabc: exsurgeGabc, prefaceOf: prefaceOf, autoKyriale: autoKyriale, isMarian: isMarian, paschalKyrie: paschalKyrie, ordinaryIds: ordinaryIds, rubricsOf: rubricsOf, massSequence: massSequence, buildCongregation: buildCongregation, printAs: printAs, gabcText: gabcText, renderInto: renderInto, loadGabc: loadGabc, splitGabc: splitGabc, temporaleKey: temporaleKey, showMass: showMass, massesOf: massesOf, massColor: massColor, massParts: massParts, readingText: readingText, m33Readings: m33Readings, fullIntroit: fullIntroit, state: function () { return state; }, easter: easter, titleText: titleText, feastClass: feastClass, temporalClass: temporalClass, isTemporal: isTemporal, cal60: function () { return cal60(); }, redraw: function () { drawMass(); }, setFriars: function (on) { if ((state.fr === '1') === !!on) return; state.fr = on ? '1' : ''; drawMass(); writeHash(); }};
 
   // the day as the head of the Mass page shows it, for the Today page (js/today.js): the Mass of the day, its titles, colour and rank
   window.ProprOP.setReadEn = setReadEn;
@@ -4284,6 +4292,7 @@
     rr.alts.forEach(function (m) { if (m.key !== k) out.alts.push({key: m.key, label: m.label || '', la: titlesOf(m.key, d).la}); });
     return out;
   };
+  window.ProprOP.partsOf = function (k, d) { var o = state.date, se = state.season; state.date = d; state.season = 'auto'; try { return massParts(k); } finally { state.date = o; state.season = se; } };   // (for tools/check: the chants of a Mass on a date)
   window.OPNamesDate = function () { return state.date || null; };   // the Pope's name by the date of the Mass (js/names.js)
   // a link that names the calendar sets it (and it is then remembered, as a choice made on the page would be)
   function calFromHash() {
