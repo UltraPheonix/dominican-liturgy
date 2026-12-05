@@ -60,6 +60,9 @@ body.shell #massbar #segForm, body.shell #massbar #segLang { display: none; }
   body.shell .content > .inner { max-width: 1060px; }
   body.shell #mass { padding-right: 290px; }
   body.shell #mass details.rx[open] > .rx-full { float: right; clear: right; width: 262px; margin: 0 -290px 12px 0; font-size: 14px; line-height: 1.45; }
+  /* the column sits outside the fold's own box, so the fold must not clip it, or a tap opens nothing (Joseph, 5 Dec 2026: "Tapping to expand the rubrics is broken") */
+  body.shell #mass details.o-rub.rx::details-content { overflow: visible; }
+  body.shell #mass details.rx[open] > .rx-full { animation: gFade .2s ease-out; }
 }
 /* ---- a tab bar on a phone */
 @media (max-width: 999px) {

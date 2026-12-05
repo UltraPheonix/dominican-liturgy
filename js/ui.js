@@ -43,6 +43,14 @@
     if (e.target.closest('a, button, summary, select, input, label, textarea, .no-tap')) return;
     var s = window.getSelection && String(window.getSelection());
     if (s) return;
+    // a sung line of the Mass with its English under it (the choir's and the priest's dialogues and prayers): a tap on the chant or on
+    // its English opens or closes it, as for every other line in Latin only (Joseph, 5 Dec 2026: "Go back to the English tap when it's
+    // in Latin only mode"); a tap on a note while the player is open belongs to the player (js/play.js)
+    var ten = e.target.closest('#mass .tone-en'), ch = !ten && e.target.closest('#mass .chant');
+    if (ch && !(document.body.classList.contains('pl-open') && e.target.closest('.pn'))) {
+      for (var nx = ch.nextElementSibling; nx && !nx.classList.contains('chant'); nx = nx.nextElementSibling) if (nx.classList.contains('tone-en')) { ten = nx; break; }
+    }
+    if (ten && ten.parentElement && ten.parentElement.matches('.part, .asp-after')) { ten.classList.toggle('show-en'); return; }
     var p = e.target.closest(PAIR);
     while (p && !p.querySelector('.o-en, .o-tr, .en-text, .m-tr')) p = p.parentElement && p.parentElement.closest(PAIR);
     if (!p) return;

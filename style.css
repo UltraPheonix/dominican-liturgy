@@ -463,6 +463,10 @@ body.sheet-open { overflow: hidden; }
 body.en-tap .o-resp > .tone-en { display: none; }
 body.en-tap .o-resp.show-en > .tone-en { display: block; animation: en-in .18s ease-out; }
 body.en-tap .o-resp:has(> .tone-en) { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+/* the choir's and the priest's sung lines: in Latin only their English opens on a tap of the chant, as everywhere else (js/ui.js) */
+body.en-tap #mass :is(.part, .asp-after) > .tone-en:not(.show-en) { display: none; }
+body.en-tap #mass :is(.part, .asp-after) > .tone-en.show-en { animation: en-in .18s ease-out; }
+body.en-tap #mass :is(.part, .asp-after) > .chant:has(~ .tone-en), body.en-tap #mass :is(.part, .asp-after) > .tone-en { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 body.en-only .part.ordo .o-line .en-text, body.en-only .preface .pf-text .en-text { color: var(--ink); font-size: 17px; font-style: normal; border-left: 0; padding-left: 0; margin-top: 0; }
 body.en-only .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { font: 18px/1.45 var(--serif); color: var(--ink); margin: 0; padding-left: var(--dg); border-left: 0; }
 body.en-only .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text > .o-mark:first-child { display: inline; position: absolute; left: 0; top: 0; }
@@ -483,7 +487,7 @@ body.en-both .part:has(.o-resp) .r-cols.o-line:has(> .la > .o-mark:first-child) 
 .part.ordo.cont { border-top: 0; margin-top: -8px; padding-top: 0; }
 
 /* English translations: one calm style everywhere (upright, readable size, a thin rule to set them apart) */
-.m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text, .o-resp > .tone-en {
+.m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text, .o-resp > .tone-en, .part.ordo > .tone-en, .asp-after > .tone-en {
   font-style: normal; color: var(--muted); font-size: 15.5px; line-height: 1.55; text-align: left; hyphens: manual;
   border-left: 2px solid var(--line); padding: 1px 0 1px 11px; margin: 10px 0 6px; }
 .part .o-resp > .tone-en { margin: 2px 0 0; }   /* (the answer's English close under its chant, as the priest's line has it) */
@@ -495,7 +499,7 @@ body.en-both .part:has(.o-resp) .r-cols.o-line:has(> .la > .o-mark:first-child) 
 body.en-only .m-tr, body.en-only .reading .r-cols > .en-text, body.en-only .oratio .r-cols > .en-text { border-left: 0; padding-left: 0; color: var(--ink); font-size: 1em; }
 @media (max-width: 600px) {
   .reading .la { text-align: left; hyphens: manual; }       /* justified text left rivers on phones */
-  .m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text, .o-resp > .tone-en { font-size: 15px; padding-left: 9px; }
+  .m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text, .o-resp > .tone-en, .part.ordo > .tone-en, .asp-after > .tone-en { font-size: 15px; padding-left: 9px; }
 }
 
 /* the bar under the title: form of Mass · language · print & share */
@@ -605,7 +609,7 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .part.ordo.rubstrip { border-top: 0; padding: 4px 0 0; }
 .part.ordo.rubstrip .o-rub { margin: 4px 0; }
 @media print { .rubopts, .o-rub.rx summary::after, .rx-go { display: none !important; } }
-[data-theme="dark"] .rx-full { background: rgba(255, 255, 255, .04); color: inherit; }
+[data-theme="dark"] .rx-full { background: rgba(255, 255, 255, .04); }   /* (the text in the page's own ink, as in light: a long rule all in red was hard to read) */
 .rx-p b { font-weight: 600; }
 /* the Prayers page (prayers.html) */
 .pr main { max-width: 1040px; }
