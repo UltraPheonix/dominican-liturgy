@@ -153,8 +153,8 @@
       ['.td-day', 'Today at a glance', 'The day’s feast, its liturgical colour and its rank, as the calendar you follow keeps it. The page changes at midnight, so it is always set for today.'],
       ['.td-box', 'Ask anything', 'Type as you would say it: a day (“next Sunday”), an Hour (“Vespers tonight”), a feast, a chant, a saint or a rubric. The answers come as you type, and a tap takes you there.', {demo: ['Vespers tonight', 'Vespers, today · the Office']}],
       ['.td-next', 'Now and next', 'The Hour for this time of day, the one after it, and today’s Mass. Each opens already set for today, with nothing to look up first.'],
-      ['.td-week', 'The week ahead', 'Every day of this week with its feast and colour. Tap a day to open its Mass.'],
-      ['.td .app-card', 'Use it like an app', '“Add to home screen” opens the site full screen, like an app. “Download everything” keeps every Mass, Hour and chant on this device, so it works with no connection: about 60 MB, best done on Wi‑Fi.']]},
+      ['.td-tiles', 'Where to go', 'The Mass of the day, the Office, the Daily Ordo (the day or the week in short, to print) and the booklets to print. The menu has the rest: Holy Week and the library.'],
+      ['.us-btn, .tb-set', 'Settings', 'Settings for the whole site: text size, animations, and “Download everything” to use the site with no connection.']]},
     {id: 'mass', name: 'The Mass', url: function () { return 'index.html#&d=' + isoToday(); }, test: /(index\.html|\/)$/, steps: [
       ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric of the day’s Mass, in Latin and English, with its chant in notes.'],
       ['.daybar', 'Change the day', '‹ and › go a day back or forward; tap the date to pick any day of the year.', {tap: '.day-step', at: '#nextDay', hint: 'Try it: tap › for tomorrow', ok: 'That’s tomorrow’s Mass. ‹ brings you back.'}],
@@ -602,7 +602,7 @@
   }
   window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
-    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About', 'settings.html': 'Settings'};
+    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
   // the page of the site a link goes to (none for another site, a file, or a link opened elsewhere)
   function ptLink(t) {

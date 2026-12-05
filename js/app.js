@@ -4277,6 +4277,13 @@
     var t = titlesOf(k, d), c = massColor(k, d);
     return {key: k, la: t.la, en: t.en, color: c, colorLa: COLOR_LA[c], hex: COLORS[c], rank: rankLabelOf(k, rr), day: rr.day, lack: false};
   };
+  // the day in short, for the daily Ordo (ordo.html): the Mass of the day, its Gloria, Credo and Preface, and the other Masses allowed
+  window.ProprOP.ordoOf = function (d) {
+    var rr = massesOf(d), info = window.ProprOP.dayInfo(d), k = rr.win, out = {info: info, day: rr.day, alts: []};
+    if (k) { var R = rubricsOf(k, d); out.gloria = !!R.gloria; out.credo = !!R.credo; out.requiem = !!R.requiem; out.dismiss = R.dismiss; out.preface = prefaceOf(k, d); }
+    rr.alts.forEach(function (m) { if (m.key !== k) out.alts.push({key: m.key, label: m.label || '', la: titlesOf(m.key, d).la}); });
+    return out;
+  };
   window.OPNamesDate = function () { return state.date || null; };   // the Pope's name by the date of the Mass (js/names.js)
   // a link that names the calendar sets it (and it is then remembered, as a choice made on the page would be)
   function calFromHash() {

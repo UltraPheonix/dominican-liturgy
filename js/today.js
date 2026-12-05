@@ -68,7 +68,7 @@
   q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); ask(q.value); } });
 
   // ---- suggestions from the day
-  var pills = d.getElementById('tdPills');
+  var pills = d.getElementById('tdPills') || d.createElement('nav');   // (the home page is simple now: no suggestions, Joseph 5 Dec 2026)
   function pill(text, href, title) { var a = el('a', {class: 'td-pill', href: href, text: text}); if (title) a.title = title; pills.appendChild(a); }
   var late = now.getHours() >= 20;
   pill(late ? 'Compline tonight' : 'Vespers tonight', 'office.html#' + (late ? 'Completorium' : 'Vespera') + '&d=' + iso(today));
@@ -94,6 +94,7 @@
     mass: '<svg viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>',
     hour: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>',
     book: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M6 9V3h12v6M6 17H4a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v7H7z"/></svg>',
+    ordo: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" d="M5 3h10l4 4v14H5zM14 3v5h5M8.5 12h7M8.5 15.5h7M8.5 19h4"/></svg>',
     rub: '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 4.5A1.5 1.5 0 0 1 5.5 3H12v18H5.5A1.5 1.5 0 0 1 4 19.5zM20 4.5A1.5 1.5 0 0 0 18.5 3H12v18h6.5a1.5 1.5 0 0 0 1.5-1.5z"/></svg>'
   };
   function tile(icon, title, sub, href) {
@@ -108,10 +109,10 @@
   var massSub = role === 'choir' ? 'Choir · the propers' : role ? RN[role] + ' · ' + FN[mf] : 'Today’s propers';
   var hwKey = /^Quad6[mtwhfs]?$/.test(X.key);
   var hr = hourNow(), tiles = d.getElementById('tdTiles');
-  tiles.appendChild(tile('mass', 'The Mass', hwKey ? 'in Holy Week' : massSub, hwKey ? 'holyweek.html#' + X.key : massHref(today)));
-  tiles.appendChild(tile('hour', 'The Office', 'all the Hours of the day', 'office.html#' + hr + '&d=' + iso(today)));   // the Hour now is in Next up
+  tiles.appendChild(tile('mass', 'The Mass', hwKey ? 'in Holy Week' : 'today’s Mass, as you need it', hwKey ? 'holyweek.html#' + X.key : massHref(today)));
+  tiles.appendChild(tile('hour', 'The Office', 'the Hours of the day', 'office.html#' + hr + '&d=' + iso(today)));
+  tiles.appendChild(tile('ordo', 'Daily Ordo', 'the day in short, to print', 'ordo.html#' + iso(today)));
   tiles.appendChild(tile('book', 'Booklets', 'to print for this Mass', 'booklet.html#' + (X.key || '') + '&d=' + iso(today)));
-  tiles.appendChild(tile('rub', 'Rubrics', 'the Missal, the Cæremoniale', 'rubrics.html'));
 
   // ---- next up (Joseph, 4 Dec 2026: "Next-up card on Today"): the Hour now and the one after it, and the next Mass (today's
   // until one in the afternoon, then tomorrow's), each with its page; the booklets of that Mass
@@ -120,22 +121,22 @@
   var hNext = ORDER[(ORDER.indexOf(hr) + 1) % ORDER.length];
   var mDay = now.getHours() < 13 ? today : add(today, 1), mx = info(mDay);
   var mWhen = mDay === today ? 'Today' : 'Tomorrow';
+  var row = function (k, name, when, href, extra) { return el('div', {class: 'td-nr'}, [el('span', {class: 'td-nk', text: k}), el('a', {class: 'td-nn', href: href, text: name}), when ? el('span', {class: 'td-nt', text: when}) : null, extra || null]); };
   var nx = el('section', {class: 'td-next', 'aria-label': 'Next up'}, [
-    el('a', {class: 'td-nx', href: 'office.html#' + hr + '&d=' + iso(today)}, [el('span', {class: 'td-nk', text: 'Now'}), el('b', {text: HOURS[hr]}), el('span', {class: 'td-nt', text: FROM[hr] + (hr === 'Completorium' ? '' : '')})]),
-    el('a', {class: 'td-nx', href: 'office.html#' + hNext + '&d=' + iso(hNext === 'Matutinum' ? add(today, 1) : today)}, [el('span', {class: 'td-nk', text: 'Next'}), el('b', {text: HOURS[hNext]}), el('span', {class: 'td-nt', text: FROM[hNext]})]),
-    el('div', {class: 'td-nx td-nm'}, [el('span', {class: 'td-nk', text: 'Mass · ' + mWhen}), el('a', {class: 'td-nmt', href: hwKey && mDay === today ? 'holyweek.html#' + X.key : massHref(mDay, mx), text: mx.en || mx.la || 'The Mass'}),
-      el('span', {class: 'td-nl'}, [el('a', {href: massHref(mDay, mx), text: 'Open'}), ' · ', el('a', {href: 'booklet.html#' + (mx.key || '') + '&d=' + iso(mDay), text: 'Booklets'})])])]);
+    row('Now', HOURS[hr], FROM[hr], 'office.html#' + hr + '&d=' + iso(today)),
+    row('Next', HOURS[hNext], FROM[hNext], 'office.html#' + hNext + '&d=' + iso(hNext === 'Matutinum' ? add(today, 1) : today)),
+    row('Mass', mx.en || mx.la || 'The Mass', mWhen.toLowerCase(), hwKey && mDay === today ? 'holyweek.html#' + X.key : massHref(mDay, mx))]);
   // (into the place today.html keeps for it, so the page below does not move when it comes)
   var nxSlot = d.getElementById('tdNext'); nx.id = 'tdNext';
   if (nxSlot) nxSlot.parentNode.replaceChild(nx, nxSlot); else tiles.parentNode.insertBefore(nx, tiles);
   // ---- the site as an app: on Today, until it is installed and saved (js/ui.js OPOffline)
-  if (window.OPOffline && !(OPOffline.standalone() && OPOffline.saved())) {
+  if (false && window.OPOffline && !(OPOffline.standalone() && OPOffline.saved())) {   // (in Settings now: the home page is simple, Joseph 5 Dec 2026)
     var calP = d.getElementById('tdCal'); calP.parentNode.insertBefore(OPOffline.card(), calP);
   }
 
   // ---- the week: seven days from today
   var days = d.getElementById('tdDays');
-  for (var w = 0; w < 7; w++) {
+  for (var w = 0; days && w < 7; w++) {   // (the week is in the Daily Ordo now)
     var dt = add(today, w), x = info(dt);
     var a = el('a', {class: 'td-dcard' + (w ? '' : ' on'), href: massHref(dt, x), title: [x.la, x.en].filter(Boolean).join(' — ')},
       [el('span', {class: 'td-dd', text: WD[dt.getDay()].slice(0, 3) + ' ' + dt.getDate()}), dot(x.color), el('span', {class: 'td-dn', text: shortName(dt, x) || '—'})]);

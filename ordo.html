@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dominican Rite — Daily Ordo</title>
+<script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z);if(localStorage.getItem('railCollapsed')==='1')h.classList.add('rail-closed')}catch(e){}</script>
+  <meta name="description" content="Today in the Dominican Rite: the feast of the day, its Mass and Office, booklets to print, and the week ahead.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Dominican Rite">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F1EADD">
+</head>
+<body class="pg-ordo shell">
+<header class="top hide-print">
+  <div class="top-in">
+    <a class="brand" href="today.html" aria-label="Dominican Rite, Today"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
+      <span class="t1">Dominican Rite</span></a>
+    <nav class="nav" aria-label="Main"><a href="today.html">Today</a><a href="index.html">Mass</a><a href="office.html">Office</a><a href="booklet.html">Booklets</a><a href="rubrics.html">Library</a></nav>
+    <div class="top-tools"></div>
+  </div>
+</header>
+<div class="content">
+  <main class="inner od" id="ordo">
+    <header class="od-head">
+      <h1>Daily Ordo</h1>
+      <p class="od-sub" id="odSub"></p>
+    </header>
+    <div class="od-bar hide-print" role="toolbar" aria-label="Days">
+      <button type="button" class="od-b" id="odPrev" aria-label="Earlier">‹</button>
+      <input type="date" id="odDate" aria-label="From the day">
+      <button type="button" class="od-b" id="odNext" aria-label="Later">›</button>
+      <span class="od-seg" role="group" aria-label="How many days"><button type="button" id="odDay" aria-pressed="false">One day</button><button type="button" id="odWeek" aria-pressed="true">A week</button></span>
+      <button type="button" class="od-b od-print" id="odPrint">Print</button>
+    </div>
+    <div id="odList"></div>
+    <p class="od-foot" id="odFoot"></p>
+  </main>
+</div>
+  <script src="data/masses.js"></script>
+  <script src="data/kalendar39.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/mrank.js"></script>
+  <script src="data/kalendar60.js"></script>
+  <script src="js/mrank60.js"></script>
+  <script src="data/prefaces.js"></script>
+  <script src="data/introit_gp.js"></script>
+  <script src="js/introit.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/ask.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/ordo.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>
