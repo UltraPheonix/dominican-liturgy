@@ -299,7 +299,6 @@ body.shell .sheet .sh-roles button[aria-checked="true"] small { color: rgba(255,
 body.shell .sheet #segCal button { background: var(--paper); color: var(--ink); }
 body.shell .sheet #segCal button small, body.shell .sheet #segCal button span { color: inherit; opacity: .8; }
 body.shell .sheet #segCal button[aria-checked="true"] { background: var(--rubric); border-color: var(--rubric); color: #fff; }
-body.shell .sheet .tm-body label:has(#chkEdit) { display: flex; gap: 10px; align-items: center; border-top: 1px solid var(--line); padding: 12px 0 0; }
 /* the first visit: "Who are you at this Mass?" */
 .role-ask { border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 14px 0 18px; background: var(--paper); }
 .role-ask h2 { font-family: var(--caps); font-weight: 500; letter-spacing: .08em; font-size: 18px; color: var(--rubric); margin: 0 0 4px; }
@@ -535,7 +534,7 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   html[data-theme="dark"] .chant svg text.lyric, html[data-theme="dark"] .chant svg text.dropCap,
   html[data-theme="dark"] .chant svg text:not([fill]) { fill: #0d0d0d; }
   html[data-theme="dark"] .bld-tab[aria-selected="true"], html[data-theme="dark"] .bld-seg button[aria-checked="true"],
-  html[data-theme="dark"] body.shell .sheet .seg button[aria-checked="true"], html[data-theme="dark"] .hours .sbtn.on,
+  html[data-theme="dark"] .hours .sbtn.on,
   html[data-theme="dark"] .hw-rite button.on, html[data-theme="dark"] body.shell .sheet .hw-rite button.on,
   html[data-theme="dark"] .lib-nav a[aria-current="page"], html[data-theme="dark"] .report-row .report-go,
   html[data-theme="dark"] .td-dcard.on {
@@ -955,3 +954,32 @@ html[data-theme="dark"] .us-panel { border-right: 1px solid var(--line); box-sha
 }
 @media print { .us-panel, .us-back, .us-btn { display: none !important; } }
 html.no-anim .us-panel { transition: none; }
+
+/* ===== the Mass and Holy Week Settings in the side panel's manner (5 Dec 2026, Joseph: "Yes"): a choice is a raised
+   button on a soft track, an on/off is a switch, as in .set-seg and .set-sw above; what each does is unchanged */
+body.shell .sheet .seg:not(.seg-cal):not(#segCal) { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 2px; padding: 3px;
+  border: 0; border-radius: 11px; background: color-mix(in srgb, var(--ink) 6%, transparent); overflow: visible; }
+body.shell .sheet .seg:not(.seg-cal):not(#segCal) button { min-height: 36px; border: 0; border-radius: 9px; background: none; color: var(--muted);
+  font: 15px/1.2 var(--caps); letter-spacing: .05em; padding: 7px 8px; cursor: pointer; transition: background-color .15s, color .15s; }
+body.shell .sheet .seg:not(.seg-cal):not(#segCal) button:hover:not([aria-checked="true"]) { color: var(--ink); }
+body.shell .sheet .seg:not(.seg-cal):not(#segCal) button[aria-checked="true"] { background: var(--card); color: var(--ink);
+  box-shadow: 0 1px 3px rgba(60, 40, 20, .16), 0 0 0 .5px rgba(60, 40, 20, .08); }
+body.shell .sheet .seg:not(.seg-cal):not(#segCal) button:focus-visible { outline: 2px solid var(--rubric); outline-offset: 0; }
+html[data-theme="dark"] body.shell .sheet .seg:not(.seg-cal):not(#segCal) { background: color-mix(in srgb, var(--ink) 8%, transparent); }
+html[data-theme="dark"] body.shell .sheet .seg:not(.seg-cal):not(#segCal) button[aria-checked="true"] {
+  background: color-mix(in srgb, var(--ink) 17%, var(--card)); box-shadow: none; }
+body.shell .sheet :is(.row-sw, .ro-chk) > input[type=checkbox] { appearance: none; -webkit-appearance: none; width: 50px; height: 30px; border: 0; border-radius: 15px;
+  background: color-mix(in srgb, var(--ink) 18%, transparent); position: relative; cursor: pointer; transition: background-color .2s; margin: 0; flex: none; }
+body.shell .sheet :is(.row-sw, .ro-chk) > input[type=checkbox]::after { content: ''; position: absolute; left: 2px; top: 2px; width: 26px; height: 26px; border-radius: 50%;
+  background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .25); transition: transform .2s; }
+body.shell .sheet :is(.row-sw, .ro-chk) > input[type=checkbox]:checked { background: var(--rubric); }
+body.shell .sheet :is(.row-sw, .ro-chk) > input[type=checkbox]:checked::after { transform: translateX(20px); }
+body.shell .sheet :is(.row-sw, .ro-chk) > input[type=checkbox]:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+html[data-theme="dark"] body.shell .sheet :is(.row-sw, .ro-chk) > input[type=checkbox]:not(:checked) { background: color-mix(in srgb, var(--ink) 24%, transparent); }
+@media (prefers-reduced-motion: reduce) { body.shell .sheet :is(.row-sw, .ro-chk) > input[type=checkbox], body.shell .sheet :is(.row-sw, .ro-chk) > input[type=checkbox]::after { transition: none; } }
+body.shell .sheet .row-sw { column-gap: 16px; background: none; box-shadow: none; }
+body.shell .sheet .row-sw small { line-height: 1.35; margin-top: 2px; }
+/* "For friars" in "Who is present": the words, then the switch on the right, as the other switch rows */
+body.shell .sheet .rubopts .ro-chk { flex-direction: row-reverse; justify-content: space-between; align-items: center; gap: 16px;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 12px 0; min-height: 30px; }
+body.shell .sheet .rubopts .ro-chk span { font-family: var(--serif); letter-spacing: 0; font-size: 17px; color: var(--ink); text-transform: none; font-variant: normal; }

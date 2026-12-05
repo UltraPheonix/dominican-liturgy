@@ -311,7 +311,9 @@
   var chantF = ['selSeason', 'selOrd', 'selCredo', 'selAsp'].map(function (id) { var x = d.getElementById(id); return x && x.closest('.field'); });
   var kyp = d.getElementById('kypField');
   var pm = d.querySelector('#massbar .pmenu'); if (pm) pm.classList.add('pm-sheet');
-  var edit = d.getElementById('chkEdit'); edit = edit && edit.closest('label');
+  // the page's own checkbox in a switch row, as Holy Week has it (its listeners stay on it); its old label is left hidden
+  var edit = d.getElementById('chkEdit'), editOld = edit && edit.closest('label');
+  if (edit) { edit = sw('Edit the chants', 'The GABC of each chant, to correct it', edit); if (editOld) editOld.hidden = true; }
   var foot = sheet.querySelector('.side-foot');
   var rubRow = segRub && segRub.closest('.ro'); if (rubRow) rubRow.remove();
   var frRow = chkFr && chkFr.closest('label'); if (frRow) frRow.hidden = true;   // set by "I am: Friar"
