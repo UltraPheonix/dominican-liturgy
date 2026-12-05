@@ -123,6 +123,8 @@ body.paper-letter .hws-plate .b-art.plate.hws-big .frame, body.paper-letter .hws
 /* ---- the window of settings for one book */
 .hws-pick > .hws-cards{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media (max-width:1180px){.hws-pick > .hws-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* a phone: one card to a row, the picture beside the words (Joseph, 5 Dec 2026: the two columns squeezed the words off the card) */
+@media (max-width:860px){.hws-pick > .hws-cards{grid-template-columns:1fr}}
 .hws-dlg{width:min(560px,calc(100vw - 24px));max-height:min(860px,calc(100vh - 32px));padding:0;border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);box-shadow:0 18px 60px rgba(0,0,0,.28);display:flex;flex-direction:column;overflow:hidden}
 .hws-dlg:not([open]){display:none}
 .hws-dlg::backdrop{background:rgba(20,16,12,.45)}

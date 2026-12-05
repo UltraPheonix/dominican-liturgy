@@ -87,8 +87,7 @@
   var E = P.easter(today.getFullYear()), toE = P.diffDays(E, today), HWK = ['Quad6', 'Quad6m', 'Quad6t', 'Quad6w', 'Quad6h', 'Quad6f', 'Quad6s'];
   var inHW = toE >= 1 && toE <= 7, inLent = toE >= 1 && toE <= 46;
   if (inLent) pill('Holy Week', 'holyweek.html' + (inHW ? '#' + HWK[7 - toE] : ''));
-  pill('Print the choir booklet', 'booklet.html#' + (X.key || '') + '&d=' + iso(today) + '&view=choir');
-  pill('This week', '#week');
+  // no more: the week is on the page and Booklets is a tile (Joseph, 5 Dec 2026: "I like the cards that we have now, just so cluttered")
 
   // ---- four tiles
   var SVG = {
