@@ -64,3 +64,21 @@ Asked of Joseph (5 Dec 2026), to make the Office exact:
 - 1954 Office: rebuilt from 1924 only for confessors and blesseds; the rest is still from Divinum Officium's later data (to be
   replaced); Matins chant, ~29 Matins hymns, Compline leftovers (tools/TODO.md C, D).
 - No site-wide Office check script yet (tools/TODO.md H31): build it first, it is part of "done".
+
+## Found online (5 Dec 2026), for Joseph to put on the Drive
+
+- Ordo (Polish Province O.P.) **1913**: archive.org/details/dlibra.kul.pl.34310_V-6842_Ordo-Divini-Officii-
+- Ordo **1916**: archive.org/details/dlibra.kul.pl.34311_V-6842_Ordo-Divini-Officii-
+- Ordo **1944**: archive.org/details/dlibra.kul.pl.34313_V-6842_Ordo-Divini-Officii-  (no 1950-55 Dominican Ordo found online)
+- Martyrologium S.O.F.P. **1925** (Theissling): bc.dominikanie.pl/dlibra/publication/309/edition/293 ; 1890 (Larroca): Armarium
+- Officium Hebdomadae Sanctae **1867** (Jandel): bc.dominikanie.pl/dlibra/publication/622/edition/724 ; 1890 (Larroca); Triduo ante
+  Pascha **1910** (Cormier): Armarium; Officium et Cantus in Triduo, Madrid **1830**: imslp.org/wiki/Officium_et_Cantus_(Gregorian_Chant)
+- Vesperarum liber **1900**: bc.dominikanie.pl/dlibra/publication/242/edition/228 ; Supplementum ad Vesperarum librum **1923**:
+  publication/331/edition/299
+- Completorii Libellus **1911** (Cormier): Armarium; 1957 edition: Dominican Liturgy Publications reprint (lulu)
+- Officium B.M.V. S.O.P. **1895**; Ordinarium et Missa pro defunctis **1910**; Formularium benedictionum et absolutionum **1913**;
+  Horae diurnae **1903**; Psalterium cum supplemento Breviarii **1923** (Theissling); Ordinarium S.O.F.P. **1921** (Theissling);
+  Kalendarium perpetuum **1921**; Processionarium **1930** (Gillet, publication/275/edition/259): all in Armarium (bc.dominikanie.pl)
+- Breviarium S.O.P. **1924**: bc.dominikanie.pl/Content/346/download/ (check it is complete: one volume?)
+- Not found online: a Dominican Ordo of 1950-55; a Breviarium S.O.P. of 1952 (exists, Ad S. Sabinam, 1335 pp.: library or purchase);
+  Matins chant beyond the Toni communes (Nocturnale only); any English Dominican Breviary.
