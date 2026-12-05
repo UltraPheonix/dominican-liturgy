@@ -11,7 +11,7 @@
     (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  var LIB = ['rubrics.html', 'prayers.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
+  var LIB = ['rubrics.html', 'caeremoniale.html', 'prayers.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
   var TABS = [['index.html', 'Mass', './'], ['office.html', 'Office', 'office.html'], ['holyweek.html', 'Holy Week', 'holyweek.html'],
     ['booklet.html', 'Booklets', 'booklet.html'], ['library.html', 'Library', 'library.html']];
   function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'library.html' && LIB.indexOf(path) >= 0); }
@@ -23,7 +23,7 @@
   if (LIB.indexOf(path) >= 0) {
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
-    [['library.html', 'Chants'], ['psalms.html', 'Psalm tones'], ['rubrics.html', 'Rubrics of the Missal'], ['rubrics.html#caer', 'Cæremoniale 1869'], ['processions.html', 'Processionarium'],
+    [['library.html', 'Chants'], ['psalms.html', 'Psalm tones'], ['rubrics.html', 'Rubrics of the Missal'], ['caeremoniale.html', 'Cæremoniale 1869'], ['processions.html', 'Processionarium'],
      ['prayers.html', 'Prayers of the priest'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources']].forEach(function (t) {
       var a = el('a', {href: t[0]}); a.innerHTML = t[1];
       if (t[0] === path) a.setAttribute('aria-current', 'page');
@@ -62,7 +62,7 @@
           rows.push(['Hour', h[1], h[0] + ' · the Office of today', 'office.html#' + h[0]]);
         });
         rows.push(['Page', 'Library', 'every chant, the psalm tones, the rubrics, the Cæremoniale', 'library.html'], ['Page', 'Booklets', 'print the choir, priest, people and readings booklets', 'booklet.html'],
-          ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html'], ['Page', 'Settings', 'language, text size, animations, calendar, the app and offline, booklets', 'settings.html']);
+          ['Page', 'Holy Week', 'the rites of Holy Week, 1939 and 1959', 'holyweek.html'], ['Page', 'Rubrics', 'the rubrics of the Missal', 'rubrics.html'], ['Page', 'Cæremoniale', 'the Cæremoniale of the Order, 1869', 'caeremoniale.html'], ['Page', 'Today', 'the day, the Hour now, the week', 'today.html'], ['Page', 'Settings', 'language, text size, animations, calendar, the app and offline, booklets', 'settings.html']);
         for (var pn = 1; pn <= 150; pn++) rows.push(['Psalm tone', 'Psalm ' + pn, 'in any of the psalm tones', 'psalms.html#ps=' + pn]);
         [['232', 'Magnificat'], ['231', 'Benedictus'], ['233', 'Nunc dimittis']].forEach(function (c) { rows.push(['Psalm tone', c[1], 'the canticle in any of the psalm tones', 'psalms.html#ps=' + c[0]]); });
         ok(rows);

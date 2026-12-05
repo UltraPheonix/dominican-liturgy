@@ -161,55 +161,250 @@ def with_size(item):
     return item.replace('<section class="rb-sec"', '<section class="rb-sec" style="--cpb:%dpx;--cdb:%dpx;--cpl:%dpx;--cdl:%dpx;--cpe:%dpx;--cde:%dpx"' % est(item), 1)
 body = [with_size(x) for x in body]
 
-# One chapter at a time (Joseph, 5 Dec 2026: "On an iPhone scrolling freezes, lands in the wrong spot and goes to blank pages").
-# The whole page is about a million pixels tall on a phone, more than Safari will lay out and keep drawn smoothly. So the text is
-# cut into its chapters (each part's opening, each article of the Cæremoniale, each general rubric: one heading h2 to the next),
-# and only one is shown (js/rubrics.js): a link to any paragraph opens its chapter; at the foot of each are the chapters before
-# and after it, and the contents. Without the script (and in print) every chapter is shown, as before.
+# Two pages, each a book of its own (Joseph, 5 Dec 2026: "give the ceremonials and rubrics its own pages", "make the chapters
+# look nicer"): rubrics.html (the Missal's rubrics, 1939) and caeremoniale.html (the Cæremoniale O.P., 1869).
+# Each opens on its contents: the title and the language switch, a word on the book, and its chapters as a list (the
+# Cæremoniale's under its Pars and Caput, as the book has them). A chapter is read alone (one heading h2 to the next, as
+# before: Safari will not keep a page a million pixels tall drawn smoothly), under a bar with the way back to the contents
+# and the switch; it opens on its own heading (the place in the book, the title, and what is in it), and ends with the
+# chapters before and after it. js/rubrics.js shows one or the other; without it (and in print) everything is shown.
+# The paragraphs' ids are unchanged: rubrics.html#caer-... (the Mass page, the search, links kept elsewhere) is sent on to
+# caeremoniale.html from the head of rubrics.html.
 _H2T = re.compile(r'<h2[^>]*>(?:<span class="rb-n">([^<]*)</span> ?)?<span class="rb-h-la">(.*?)</span><span class="rb-h-en">(.*?)</span></h2>', re.S)
-def _first_id(x): return re.search(r' id="([^"]+)"', x).group(1)
-chapters = []
-for x in body:
-    starts = x.startswith('<h2') or x.startswith('<section class="rb-sources"') or re.match(r'<section[^>]*><h2', x)
-    # a part's opening that has no text of its own (its title, a note) goes with the chapter that follows it
-    if (starts and not (chapters and not any(y.startswith('<section class="rb-sec"') for y in chapters[-1]))) or not chapters: chapters.append([x])
-    else: chapters[-1].append(x)
-def _title(ch):
-    m = _H2T.search(ch[0])
-    if not m: return ('Fontes', 'Sources')
-    n = (m.group(1) + ' ') if m.group(1) else ''
-    return (n + m.group(2), n + m.group(3))
-def _pn(cls, ch, arrow):
-    la, en = _title(ch)
-    t = '<span class="rb-pn-k">%s</span><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span>' % (arrow, la, en)
-    return '<a class="%s" href="#%s">%s</a>' % (cls, _first_id(ch[0]), t)
-_body = []
-parts = ['caer' if (' id="caer' in ch[0] or 'id="sources"' in ch[0]) else 'rub' for ch in chapters]
-for i, ch in enumerate(chapters):
-    part = parts[i]
-    # where the chapter stands in its book, over its title: the way back to the contents, the book, the chapter's number
-    n_in = parts[:i + 1].count(part); n_of = parts.count(part) - (1 if part == 'caer' else 0)   # Sources: after the last
-    book = 'Cæremoniale 1869' if part == 'caer' else 'Rubrics of the Missal'
-    where = ('%s · %d of %d' % (book, n_in, n_of)) if 'id="sources"' not in ch[0] else book
-    place = '<p class="rb-place hide-print"><a href="#contents">‹ Contents</a><span>%s</span></p>' % where
-    nav = '<nav class="rb-pn hide-print" aria-label="Chapters">%s%s<a class="rb-pn-c" href="#contents">Contents</a></nav>' % (
-        _pn('prev', chapters[i - 1], '‹ Previous') if i else '<span class="rb-pn-none"></span>',
-        _pn('next', chapters[i + 1], 'Next ›') if i + 1 < len(chapters) else '<span class="rb-pn-none"></span>')
-    _body.append('<div class="rb-ch%s" data-part="%s">%s%s%s</div>' % (' on' if i == 0 else '', part, place, '\n    '.join(ch), nav))
-body = _body
+def _id(x): return re.search(r' id="([^"]+)"', x).group(1)
+ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']
+kc = next(i for i, x in enumerate(body) if ' id="caer"' in x)
+rub_items = body[:kc]
+caer_items = [x for x in body[kc + 2:] if not x.startswith('<section class="rb-sources"')]
+caer_intro = re.sub(r'\s*The English is an AI translation\.', '', re.search(r'<p class="rb-src">(.*?)</p>', body[kc + 1], re.S).group(1))
+_srcli = re.findall(r'<li>.*?</li>', caer.SOURCES, re.S)
 
-# The body carries from the start the classes that js/shell.js (shell: the side menu on a computer, the tab bar on a phone) and
-# js/pages.js (pg-lib: a page of the Library) give it: those scripts run only once the whole page has been read, and the page
-# drawn before them moved when they came.
-page = '''<!DOCTYPE html>
+def split(items):
+    chs = []
+    for x in items:
+        starts = x.startswith('<h2') or re.match(r'<section[^>]*><h2', x)
+        # a part's opening that has no text of its own (its title, a note) goes with the chapter that follows it
+        if (starts and not (chs and not any(y.startswith('<section class="rb-sec"') for y in chs[-1]))) or not chs: chs.append([x])
+        else: chs[-1].append(x)
+    return chs
+
+def k2(la, en, cls='rb-k'):   # a label in Latin and in English, only one of them shown (the English with the page in English)
+    return '<span class="%s-la">%s</span><span class="%s-en">%s</span>' % (cls, la, cls, en)
+
+def chapter(book, ch):
+    """-> dict: the chapter's first id, its number, title (Latin, English), group, the heading h2 taken out, the rest"""
+    first = ch[0]
+    if first.startswith('<h2'):
+        fid, h2, rest = _id(first), first, ch[1:]
+    else:   # <section id=..><h2>..</h2>...
+        m = re.match(r'(<section[^>]*>)(<h2[^>]*>.*?</h2>)(.*)$', first, re.S)
+        fid, h2, rest = _id(first), m.group(2), [m.group(1) + m.group(3)] + ch[1:]
+    m = _H2T.search(h2)
+    n, la, en = (m.group(1) or ''), m.group(2).strip(), m.group(3).strip()
+    c = dict(id=fid, n=n, la=la, en=en, rest=rest, kla='', ken='')
+    if book == 'caer':
+        p = re.match(r'caer-p(\d)-c(\d)-a', fid)
+        ma = re.match(r'^.*?Articulus ([IVX]+)\.\s*(.*)$', la, re.S); me = re.match(r'^.*?Article ([IVX]+(?: \(printed [IVX]+\))?)\.\s*(.*)$', en, re.S)
+        c.update(n=ma.group(1), la=ma.group(2), en=me.group(2), group='p%s-c%s' % p.groups(),
+                 kla='Pars %s · Caput %s · Articulus %s' % (ROMAN[int(p.group(1))], ROMAN[int(p.group(2))], ma.group(1)),
+                 ken='Part %s, Chapter %s, Article %s' % (ROMAN[int(p.group(1))], ROMAN[int(p.group(2))], me.group(1)))
+    else:
+        gen = fid.startswith('tit-') or fid == 'colores'
+        c['group'] = 'gen' if (gen or fid == 'generales') else ''
+        if gen: c.update(kla='Rubricae generales Missarum' + (' · ' + n if n else ''), ken='General rubrics of the Mass' + (' · ' + n if n else ''))
+    # what is in it: its sections (h3), to go straight to one
+    c['secs'] = re.findall(r'<section class="rb-sec"[^>]*? id="([^"]+)"[^>]*><h3 class="rb-h3">(.*?)</h3>', ''.join(rest), re.S)
+    return c
+
+def title_html(c, tag='span'):
+    return ('<span class="rb-n">%s</span>' % c['n'] if c['n'] else '') + '<%s class="rb-tt"><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span></%s>' % (tag, c['la'], c['en'], tag)
+
+CHEV = '<svg class="rb-chev" width="9" height="15" viewBox="0 0 9 15" aria-hidden="true"><path d="M1.5 1.5 7.5 7.5 1.5 13.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+def row(c):
+    return '<li><a class="rb-row" href="#%s">%s%s</a></li>' % (c['id'], title_html(c), CHEV)
+
+CAPUT = {   # the Cæremoniale's parts and chapters, as its own table of contents gives them (tools/caer/toc.md)
+    'p1-c2': ('Pars I · Caput II', 'Part I, Chapter II', 'De ordine Missæ celebrandæ', 'Of the order of the Mass to be celebrated'),
+    'p2-c1': ('Pars II · Caput I', 'Part II, Chapter I', 'De rebus requisitis ad cultum divinum', 'Of the things required for divine worship'),
+    'p2-c2': ('Pars II · Caput II', 'Part II, Chapter II', 'De Cæremoniis quæ communiter ab omnibus aut pluribus fiunt, tam in Officio quam in Missa', 'Of the ceremonies done by all or by many, in the Office and at Mass'),
+    'p3-c1': ('Pars III · Caput I', 'Part III, Chapter I', 'De Cantore et ministris', 'Of the cantor and the ministers'),
+    'p3-c2': ('Pars III · Caput II', 'Part III, Chapter II', 'De Sacerdote', 'Of the priest'),
+    'p4-c1': ('Pars IV · Caput I', 'Part IV, Chapter I', 'De Rubricis propriis tam de tempore quam de Sanctis per anni circulum', 'Of the proper rubrics of the season and of the saints through the year'),
+    'p4-c2': ('Pars IV · Caput II', 'Part IV, Chapter II', 'De Rubricis propriis aliquarum functionum passim occurrentium', 'Of the proper rubrics of some functions that occur from time to time'),
+}
+def contents(book, cs):
+    out, i = [], 0
+    if book == 'rub':
+        out.append('<ol class="rb-list">' + ''.join(row(c) for c in cs if not c['group']) + '</ol>')
+        g = next(c for c in cs if c['id'] == 'generales')
+        out.append('<div class="rb-g"><a class="rb-g-t" href="#generales"><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span>%s</a></div>' % (g['la'], g['en'], CHEV))
+        out.append('<ol class="rb-list">' + ''.join(row(c) for c in cs if c['group'] == 'gen' and c['id'] != 'generales') + '</ol>')
+    else:
+        for key in CAPUT:
+            k = CAPUT[key]; rows = [c for c in cs if c['group'] == key]
+            if not rows: continue
+            out.append('<div class="rb-g"><p class="rb-g-k">%s</p><h2 class="rb-g-t"><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span></h2></div>' % (k2(k[0], k[1]), k[2], k[3]))
+            out.append('<ol class="rb-list">' + ''.join(row(c) for c in rows) + '</ol>')
+    return '<nav class="rb-contents" aria-label="Contents">' + '\n'.join(out) + '</nav>'
+
+BOOK = {
+    'rub': dict(file='rubrics.html', other='caeremoniale.html', la='Rubricae Missalis', en='Rubrics of the Missal', short='Rubrics of the Missal',
+                tla='Dominican Rite — Rubricae Missalis', ten='Dominican Rite — Rubrics of the Missal', key='Language of the Rubrics', h1id='top'),
+    'caer': dict(file='caeremoniale.html', other='rubrics.html', la='Cæremoniale O.P. (1869)', en='The Ceremonial of the Order of Preachers, 1869', short='Cæremoniale 1869',
+                 tla='Dominican Rite — Cæremoniale O.P. 1869', ten='Dominican Rite — The Ceremonial of the Order, 1869', key='Language of the Cæremoniale', h1id='caer'),
+}
+INTRO = {
+    'rub': '''<p class="rb-src">All the rubrics of the <i>Missale juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1939), in the order of the Missal:
+      the defects in celebrating Mass, the preparation, the rite of Low Mass, the ceremonial of the ministers at the solemn and conventual
+      Mass, Holy Communion, the general rubrics and the colours, with an English translation. The <a href="caeremoniale.html"><i>Cæremoniale</i> of the Order (1869)</a> has a page of its own.</p>
+    <p class="ai-note"><b>The English is an AI translation</b> (made with Claude) and has not yet been checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin. The Latin follows the Missal as printed, including the changes made to it up to
+      1939; the later supplements and the reforms of 1955 and after are not included.</p>''',
+    'caer': '<p class="rb-src">' + caer_intro + '''</p>
+    <p class="ai-note"><b>The English is an AI translation</b> (made with Claude) and has not yet been checked by a human translator. The Latin is the text of the <i>Cæremoniale</i> as printed in 1869; where the two differ, follow the Latin.</p>''',
+}
+SOURCES = {'rub': _srcli[0], 'caer': _srcli[1]}
+LEAD = {
+    'rub': 'The rubrics of the Dominican Missal of 1939, in Latin with an English translation made with AI.',
+    'caer': 'The ceremonial of the Order of Preachers, printed in 1869, in Latin with an English translation made with AI.',
+}
+
+def pn(cls, c, arrow, href=None, la=None, en=None):
+    t = '<span class="rb-pn-k">%s</span><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span>' % (
+        arrow, la or ((c['n'] + ' ') if c['n'] else '') + c['la'], en or ((c['n'] + ' ') if c['n'] else '') + c['en'])
+    return '<a class="%s" href="%s">%s</a>' % (cls, href or '#' + c['id'], t)
+
+def build(book):
+    B = BOOK[book]; cs = [chapter(book, ch) for ch in split(rub_items if book == 'rub' else caer_items)]
+    other = BOOK['caer' if book == 'rub' else 'rub']
+    N, out = len(cs), []
+    for i, c in enumerate(cs):
+        kick = ('<span class="rb-kick-t">%s</span>' % k2(c['kla'], c['ken'])) if c['kla'] else ''
+        secs = ''
+        if len(c['secs']) >= 2:
+            secs = ('<details class="rb-in hide-print"><summary><span>In this chapter</span><span class="rb-in-n">%d sections</span></summary><ol>%s</ol></details>'
+                    % (len(c['secs']), ''.join('<li><a href="#%s">%s</a></li>' % (sid, h) for sid, h in c['secs'])))
+        head = ('<header class="rb-chh"><p class="rb-kick">%s<span class="rb-cnt">%s%d of %d</span></p><h2 class="rb-cht"%s>%s</h2>%s</header>'
+                % (kick, '' if kick else 'Chapter ', i + 1, N, (' id="%s"' % c['id']) if not c['rest'] or not c['rest'][0].startswith('<section') or _id(c['rest'][0]) != c['id'] else '',
+                   title_html(c), secs))
+        prev = pn('prev', cs[i - 1], '‹ Previous') if i else (pn('prev', None, '‹ ' + other['short'], other['file'], other['la'], other['en']) if book == 'caer' else '<span class="rb-pn-none"></span>')
+        nxt = pn('next', cs[i + 1], 'Next ›') if i + 1 < N else (pn('next', None, other['short'] + ' ›', other['file'], other['la'], other['en']) if book == 'rub' else '<span class="rb-pn-none"></span>')
+        nav = '<nav class="rb-pn hide-print" aria-label="Chapters">%s%s<a class="rb-pn-c" href="#contents">All chapters</a></nav>' % (prev, nxt)
+        out.append('<article class="rb-ch" data-first="%s">%s\n    %s%s</article>' % (c['id'], head, '\n    '.join(c['rest']), nav))
+    home = '''<section class="rb-home" id="contents">
+    <h1 id="%s"><span class="rb-h-la">%s</span><span class="rb-t-en">%s</span></h1>
+    <p class="rb-lead">%s</p>
+    %s
+    <section class="rb-sources" id="sources"><h2>About this book</h2>%s<ul>%s</ul></section>
+  </section>''' % (B['h1id'], B['la'], B['en'], LEAD[book], contents(book, cs), INTRO[book], SOURCES[book])
+    main = home + '\n  <div class="rb-bar hide-print"><a class="rb-back" href="#contents"><svg width="9" height="15" viewBox="0 0 9 15" aria-hidden="true"><path d="M7.5 1.5 1.5 7.5 7.5 13.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>All chapters</a></div>\n  ' + '\n  '.join(out)
+    # a link to a paragraph of the other book goes to its page
+    mine = set(re.findall(r' id="([^"]+)"', main))
+    main = re.sub(r'href="#([^"]+)"', lambda m: m.group(0) if m.group(1) in mine else 'href="%s#%s"' % (other['file'], m.group(1)), main)
+    return B, main, N
+
+RUBR = r'''if(/^#caer/.test(location.hash))location.replace('caeremoniale.html'+location.hash);'''
+def page(book):
+    B, main, N = build(book)
+    redirect = RUBR if book == 'rub' else ''
+    return TEMPLATE.replace('@TITLE@', B['ten']).replace('@REDIRECT@', redirect).replace('@CSS@', caer.CSS + CSS).replace('@MAIN@', main) \
+        .replace('@TLA@', B['tla']).replace('@TEN@', B['ten']).replace('@KEY@', B['key']).replace('@BOOK@', book), N
+
+CSS = r'''
+    /* ---- the book's contents (its first view) */
+    .rb .rb-home h1 { margin: 0; }
+    .rb .rb-contents { max-width: 760px; margin: 26px 0 10px; }
+    .rb .rb-list { list-style: none; margin: 0 0 8px; padding: 0; border-top: 1px solid var(--line); }
+    .rb .rb-list li { margin: 0; }
+    .rb .rb-row { display: grid; grid-template-columns: 2.6em minmax(0, 1fr) 14px; align-items: center; column-gap: 8px; padding: 12px 6px 12px 0;
+      border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent); text-decoration: none; color: var(--ink); border-radius: 6px; }
+    .rb .rb-row:hover { background: color-mix(in srgb, var(--ink) 4%, transparent); }
+    .rb .rb-row .rb-n { grid-column: 1; min-width: 0; font-size: 15px; letter-spacing: .04em; }
+    .rb .rb-row .rb-tt { grid-column: 2; font-size: 18px; line-height: 1.3; }
+    .rb .rb-row > .rb-tt:first-child { grid-column: 1 / 3; }
+    .rb .rb-row .rb-tt .rb-h-en { font-size: 15.5px; margin-top: 2px; }
+    .rb .rb-chev { grid-column: 3; color: var(--muted); opacity: .7; }
+    .rb .rb-row:hover .rb-chev { color: var(--rubric); opacity: 1; }
+    .rb .rb-row.here { background: color-mix(in srgb, var(--rubric) 7%, transparent); }
+    .rb .rb-row.here .rb-tt { color: var(--rubric); }
+    .rb .rb-g { margin: 30px 0 10px; }
+    .rb .rb-g-k { margin: 0 0 2px; font-family: var(--caps); letter-spacing: .08em; font-size: 13.5px; color: var(--muted); }
+    .rb h2.rb-g-t, .rb a.rb-g-t { display: block; margin: 0; font-family: inherit; font-weight: 500; letter-spacing: 0; font-size: 21px; line-height: 1.3; color: var(--rubric); text-decoration: none; }
+    .rb a.rb-g-t { display: grid; grid-template-columns: minmax(0, 1fr) 14px; align-items: center; column-gap: 8px; padding: 4px 6px 4px 0; }
+    .rb .rb-g-t .rb-h-en { font-size: 16px; margin-top: 1px; }
+    .rb .rb-sources { max-width: 760px; margin: 40px 0 0; border-top: 1px solid var(--line); padding-top: 16px; color: var(--muted); font-size: 15.5px; }
+    .rb .rb-sources h2 { font-size: 15px; margin: 0 0 8px; color: var(--muted); }
+    .rb .rb-sources ul { padding-left: 1.1em; margin: 0; }
+    /* a label in Latin or in English (k2): the Latin, but in English with the page in English */
+    .rb .rb-k-en { display: none; } html.rbl-en .rb .rb-k-la { display: none; } html.rbl-en .rb .rb-k-en { display: inline; }
+
+    /* ---- the bar over a chapter: back to the contents, and the language */
+    .rb .rb-bar { display: none; }
+    html.rbr.rbv-read .rb .rb-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 0 0 22px; }
+    .rb .rb-back { display: inline-flex; align-items: center; gap: 8px; font-family: var(--caps); letter-spacing: .07em; font-size: 15px; color: var(--rubric);
+      text-decoration: none; padding: 6px 0; white-space: nowrap; }
+    .rb .rb-back:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+    /* ---- a chapter's own heading: where it stands in the book, its title, and what is in it */
+    .rb .rb-chh { margin: 0 0 26px; padding: 0 0 18px; border-bottom: 1px solid var(--line); }
+    .rb .rb-kick { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; margin: 0 0 8px;
+      font-family: var(--caps); letter-spacing: .07em; font-size: 14px; color: var(--muted); }
+    .rb .rb-cnt { white-space: nowrap; }
+    .rb h2.rb-cht { margin: 0; font-family: inherit; font-weight: 500; letter-spacing: 0; font-size: 31px; line-height: 1.18; color: var(--ink); }
+    .rb h2.rb-cht .rb-n { display: block; min-width: 0; font-size: 17px; letter-spacing: .08em; margin: 0 0 2px; }
+    .rb h2.rb-cht .rb-tt, .rb .rb-row .rb-tt { display: block; }
+    .rb h2.rb-cht .rb-h-en { font-size: 19px; margin-top: 6px; line-height: 1.3; }
+    html.rbl-en .rb h2.rb-cht .rb-h-en { font-size: inherit; margin: 0; }
+    .rb .rb-in { margin: 16px 0 0; border: 1px solid var(--line); border-radius: 10px; background: var(--card, transparent); }
+    .rb .rb-in > summary { list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 14px; cursor: pointer;
+      font-family: var(--caps); letter-spacing: .07em; font-size: 14.5px; color: var(--rubric); }
+    .rb .rb-in > summary::-webkit-details-marker { display: none; }
+    .rb .rb-in-n { color: var(--muted); display: inline-flex; align-items: center; gap: 8px; }
+    .rb .rb-in-n::after { content: "›"; font-size: 19px; line-height: 1; transition: transform .15s; }
+    .rb .rb-in[open] .rb-in-n::after { transform: rotate(90deg); }
+    .rb .rb-in ol { list-style: none; margin: 0; padding: 4px 14px 10px; border-top: 1px solid var(--line); }
+    .rb .rb-in li { margin: 0; }
+    .rb .rb-in a { display: block; padding: 7px 0; text-decoration: none; color: var(--ink); line-height: 1.3; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); }
+    .rb .rb-in li:last-child a { border-bottom: 0; }
+    .rb .rb-in a:hover { color: var(--rubric); }
+    .rb .rb-in .rb-n { min-width: 2.4em; font-size: 14px; }
+    .rb .rb-in .rb-h-en { font-size: 15px; padding-left: 0; }
+    .rb .rb-ch > .rb-sec:first-of-type > h3:first-child, .rb .rb-chh + .rb-sec > h3:first-child { margin-top: 0; }
+
+    @media (max-width: 760px) {
+      .rb h2.rb-cht { font-size: 26px; } .rb h2.rb-cht .rb-h-en { font-size: 17px; }
+      .rb .rb-row { padding: 11px 2px 11px 0; grid-template-columns: 2.3em minmax(0, 1fr) 12px; }
+      .rb .rb-row .rb-tt { font-size: 17px; } .rb .rb-row .rb-tt .rb-h-en { font-size: 15px; }
+      .rb .rb-g-t, .rb a.rb-g-t { font-size: 19px; }
+      html.rbr.rbv-read .rb .rb-bar { margin-bottom: 18px; }
+      html.rbr.rbv-read .rb .rb-bar .pl-lang { order: 2; }
+    }
+    @media print { .rb .rb-bar, .rb .rb-in { display: none !important; } }
+
+    /* ---- the lead under the title, and the book's particulars at the foot of the contents */
+    .rb .rb-lead { margin: 4px 0 0; color: var(--muted); font-size: 17px; line-height: 1.45; }
+    .rb .rb-sources .rb-src { font-style: normal; font-size: 15.5px; margin: 0 0 12px; }
+    .rb .rb-sources .ai-note { margin: 0 0 14px; }
+    .rb .rb-sources h2 { font-family: var(--caps); letter-spacing: .07em; }
+
+    /* ---- in English the titles are as large as the Latin ones they replace */
+    html.rbl-en .rb .rb-row .rb-tt .rb-h-en, html.rbl-en .rb .rb-g-t .rb-h-en, html.rbl-en .rb .rb-in .rb-h-en { font-size: inherit; margin-top: 0; }
+    /* the chapter's number is in the line over its title */
+    .rb h2.rb-cht > .rb-n { display: none; }
+
+    /* ---- one measure: the contents, and in one language the chapter's heading and foot, as wide as its text (style.css: p 680px) */
+    .rb .rb-home > * { max-width: 680px; }
+    html.rbl-la .rb .rb-bar, html.rbl-en .rb .rb-bar, html.rbl-la .rb .rb-chh, html.rbl-en .rb .rb-chh,
+    html.rbl-la .rb .rb-pn, html.rbl-en .rb .rb-pn { max-width: 680px; }'''
+
+TEMPLATE = '''<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Dominican Rite — Rubrics of the Mass</title>
-<script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+  <title>@TITLE@</title>
+<script>@REDIRECT@try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
-<script>/* the page's language (js/pagelang.js has the same rule): the reader's pick on this page, while Settings > Language is as it was then; otherwise Settings > Language */try{var S={tap:'la',both:'both',en:'en'},s=localStorage.getItem('enMode')||'tap';if(!S[s])s='tap';var m=/^(la|both|en)@(tap|both|en)$/.exec(localStorage.getItem('rbLang')||'');document.documentElement.classList.add('rbl','rbr','rbl-'+(m&&m[2]===s?m[1]:S[s]))}catch(e){document.documentElement.classList.add('rbl','rbr','rbl-both')}</script>
+<script>/* the page's language (js/pagelang.js has the same rule): the reader's pick here, while Settings > Language is as it was then; otherwise Settings > Language. And which view: the contents, or a chapter (js/rubrics.js) */try{var S={tap:'la',both:'both',en:'en'},s=localStorage.getItem('enMode')||'tap';if(!S[s])s='tap';var m=/^(la|both|en)@(tap|both|en)$/.exec(localStorage.getItem('rbLang')||'');document.documentElement.classList.add('rbl','rbl-'+(m&&m[2]===s?m[1]:S[s]))}catch(e){document.documentElement.classList.add('rbl','rbl-both')}document.documentElement.classList.add('rbr',/^#(?!contents$|sources$|caer$|top$)./.test(location.hash)?'rbv-read':'rbv-home')</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="shell.css">
@@ -224,36 +419,26 @@ page = '''<!DOCTYPE html>
   <style>
     .rb main { max-width: 1040px; }
     .rb .rb-src { color: var(--muted); font-style: italic; max-width: 760px; }
-    .rb .rb-toc { columns: 2 320px; padding-left: 0; list-style: none; margin: 18px 0 30px; }
-    .rb .rb-toc li { break-inside: avoid; margin: 0 0 6px; }
-    .rb .rb-toc a { text-decoration: none; color: inherit; }
-    .rb .rb-toc a:hover { color: var(--rubric); }
-    .rb .rb-toc-en { display: block; color: var(--muted); font-style: italic; font-size: .9em; padding-left: 2.2em; }
     .rb .rb-n { display: inline-block; min-width: 2.2em; color: var(--rubric); font-family: var(--caps); }
     .rb h2 { font-family: var(--caps); font-weight: 500; letter-spacing: .06em; font-size: 21px; color: var(--rubric); margin: 40px 0 12px; }
     .rb .rb-h-en { display: block; font-family: inherit; letter-spacing: 0; color: var(--muted); font-style: italic; font-size: 17px; }
-    .rb .rb-sec, .rb .rb-ph { scroll-margin-top: 70px; }
-    .rb h2.rb-ph { font-size: 26px; margin: 56px 0 8px; border-top: 1px solid var(--line); padding-top: 22px; }
     .rb h3.rb-h3 { font-family: var(--caps); font-weight: 500; letter-spacing: .05em; font-size: 19px; color: var(--rubric); margin: 30px 0 10px; }
-    .rb .rb-toc .rb-part { margin: 0 0 14px; } .rb .rb-toc .rb-part > a { font-family: var(--caps); color: var(--rubric); }
-    .rb .rb-toc ol { list-style: none; padding-left: 1em; margin: 4px 0 0; }
     .rb .rb-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 0 0 14px; }
     .rb .rb-pair p { margin: 0; line-height: 1.5; text-align: justify; hyphens: auto; }
     .rb .rb-en { color: var(--muted); font-style: italic; }
     .rb .rb-inc { font-weight: 600; color: var(--ink); }
     .rb .rb-en .rb-inc { font-style: normal; }
     @media (max-width: 760px) { .rb .rb-pair { grid-template-columns: 1fr; gap: 4px; } .rb .rb-en { font-size: .92em; } }
-    @media print { .rb .rb-toc { display: none; } .rb .rb-pair { break-inside: avoid; } }
-    /* the language switch beside the title (js/pagelang.js; shell.css .pl-lang) */
+    @media print { .rb .rb-pair { break-inside: avoid; } }
+    /* the language switch (js/pagelang.js; shell.css .pl-lang): beside the title, and over each chapter */
     .rb .rb-hrow { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 0 0 12px; }
-    .rb .rb-hrow h1 { margin: 0; }
     html.rbl-en .rb .rb-h-la, html:not(.rbl-en) .rb h1 .rb-t-en { display: none; }
-    html.rbl-la .rb .rb-en, html.rbl-la .rb .rb-h-en, html.rbl-la .rb .rb-toc-en { display: none; }
-    html.rbl-en .rb .rb-la, html.rbl-en .rb .rb-toc-la { display: none; }
+    html.rbl-la .rb .rb-en, html.rbl-la .rb .rb-h-en { display: none; }
+    html.rbl-en .rb .rb-la { display: none; }
     html.rbl-la .rb .rb-pair, html.rbl-en .rb .rb-pair { grid-template-columns: minmax(0, 760px); }
     html.rbl-en .rb .rb-en { color: var(--ink); font-style: normal; font-size: 1em; }
     html.rbl-en .rb .rb-h-en { display: inline; font: inherit; letter-spacing: inherit; color: inherit; }
-    html.rbl-en .rb .rb-toc-en { display: inline; padding: 0; color: inherit; font-style: normal; font-size: inherit; }
+    html.rbl-en .rb .rb-tt .rb-h-en, html.rbl-en .rb .rb-pn .rb-h-en { display: block; }
     .rb .rb-pair { row-gap: 2px; }
     @media (min-width: 761px) { html:not(.rbl-la):not(.rbl-en) .rb .rb-pair > .caer-cite { grid-column: 2; } }
     /* the room kept for a section not yet drawn (style.css: --cp, --cd), for the language shown */
@@ -261,18 +446,14 @@ page = '''<!DOCTYPE html>
     html.rbl-la .rb .rb-sec { --cp: var(--cpl); --cd: var(--cdl); }
     html.rbl-en .rb .rb-sec { --cp: var(--cpe); --cd: var(--cde); }
     @media print { .rb .pl-lang { display: none; } }
-    /* one chapter at a time (js/rubrics.js puts the class rbr on <html>; without it, every chapter is shown) */
-    html.rbr .rb .rb-ch { display: none; } html.rbr .rb .rb-ch.on { display: block; }
+    /* the contents, or one chapter (js/rubrics.js puts rbv-home or rbv-read on <html>; without it everything is shown) */
+    html.rbr .rb .rb-ch { display: none; } html.rbr.rbv-read .rb .rb-ch.on { display: block; }
+    html.rbr.rbv-read .rb .rb-home { display: none; }
     html.rbr .rb .rb-sec { content-visibility: visible; }
-    .rb .rb-ch [id], .rb #contents { scroll-margin-top: 70px; } .rb .rb-ch { scroll-margin-top: 62px; }
-    .rb .rb-pn, .rb .rb-place { display: none; }
-    /* over each chapter: the way back to the contents, and the book and the chapter's number (as the chant library's crumbs) */
-    html.rbr .rb .rb-place { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 0 -4px; padding-top: 6px;
-      font-family: var(--caps); letter-spacing: .06em; font-size: 14px; color: var(--muted); }
-    html.rbr .rb .rb-place a { color: var(--rubric); text-decoration: none; white-space: nowrap; }
-    html.rbr .rb .rb-ch > h2.rb-ph:nth-child(2), html.rbr .rb .rb-ch > h2:nth-child(2), html.rbr .rb .rb-ch > .rb-sec:nth-child(2) > h2:first-child { margin-top: 14px; border-top: 0; padding-top: 0; }
+    .rb .rb-ch [id], .rb .rb-home [id] { scroll-margin-top: 70px; }
     /* at its foot: the chapters before and after it, as two cards, and the contents */
-    html.rbr .rb .rb-pn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 44px 0 6px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .rb .rb-pn { display: none; }
+    html.rbr .rb .rb-pn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 48px 0 6px; padding-top: 22px; border-top: 1px solid var(--line); }
     .rb .rb-pn a.prev, .rb .rb-pn a.next { display: block; text-decoration: none; color: var(--ink); line-height: 1.3; padding: 14px 16px 15px;
       border: 1px solid var(--line); border-radius: 12px; background: var(--card, var(--paper)); box-shadow: var(--shadow, none); }
     .rb .rb-pn a.prev:hover, .rb .rb-pn a.next:hover { border-color: var(--rubric); }
@@ -288,14 +469,11 @@ page = '''<!DOCTYPE html>
       .rb .rb-pn .next { order: -1; text-align: left; }
       .rb .rb-pn .rb-pn-none { display: none; }
     }
-    /* the contents: the chapter being read */
-    .rb .rb-toc a.here { position: relative; color: var(--rubric); }
-    .rb .rb-toc a.here::before { content: ""; position: absolute; left: -10px; top: .15em; height: 1.1em; width: 3px; border-radius: 2px; background: var(--rubric); }
-    @media print { html.rbr .rb .rb-ch { display: block; } }
-%s
+    @media print { html.rbr .rb .rb-ch, html.rbr .rb .rb-home { display: block !important; } }
+@CSS@
   </style>
 </head>
-<body class="rb shell pg-lib">
+<body class="rb shell pg-lib" data-book="@BOOK@" data-title-la="@TLA@" data-title-en="@TEN@" data-lang-label="@KEY@">
 <header class="top hide-print">
   <div class="top-in">
     <a class="brand" href="./" aria-label="Dominican Rite, today's Mass"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
@@ -306,16 +484,7 @@ page = '''<!DOCTYPE html>
 </header>
 <div class="content"><div class="inner">
   <main class="prose">
-    <h1><span class="rb-h-la">Rubricae Missalis</span><span class="rb-t-en">Rubrics of the Missal</span></h1>
-    <p class="rb-src">All the rubrics of the <i>Missale juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1939), in the order of the Missal:
-      the defects in celebrating Mass, the preparation, the rite of Low Mass, the ceremonial of the ministers at the solemn and conventual
-      Mass, Holy Communion, the general rubrics and the colours,
-      with an English translation; and the parts of the <i>Cæremoniale</i> of the Order (1869) that concern the Mass.</p>
-    <p class="ai-note"><b>The English is an AI translation</b> (made with Claude) and has not yet been checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin. The Latin follows the Missal as printed, including the changes made to it up to
-      1939; the later supplements and the reforms of 1955 and after are not included.</p>
-    <details class="lib-toc hide-print" id="contents"><summary>Contents</summary><ol class="rb-toc">%s</ol></details>
-    <script>/* on a computer the contents are open from the first paint (js/pages.js opens them too, but only once the whole page has been read, and then everything under them jumped down) */try{if(matchMedia('(min-width: 1000px)').matches)document.currentScript.previousElementSibling.open=true}catch(e){}</script>
-    %s
+  @MAIN@
   </main>
 </div></div>
 <script src="js/ui.js"></script>
@@ -327,10 +496,12 @@ page = '''<!DOCTYPE html>
 <script src="js/rubrics.js"></script>
 </body>
 </html>
-''' % (caer.CSS, ''.join(toc), '\n    '.join(body))
-open(os.path.join(ROOT, 'rubrics.html'), 'w', encoding='utf8').write(page)
+'''
+for book in ('rub', 'caer'):
+    p, N = page(book)
+    open(os.path.join(ROOT, BOOK[book]['file']), 'w', encoding='utf8').write(p)
+    print(BOOK[book]['file'], len(p), N, 'chapters')
 import json
 open(os.path.join(ROOT, 'data', 'rubtext.js'), 'w', encoding='utf8').write(
     '/* The rubrics of the Missale O.P. (1939) in English, by paragraph (ids as in rubrics.html), as HTML with the prayers in bold; built by tools/rubrics/build_rubrics.py.\n'
     '   The Mass page loads this when a direction is opened. */\nwindow.RUBTEXT = ' + json.dumps(RUBTEXT, ensure_ascii=False, separators=(',', ':')) + ';\n')
-print('rubrics.html', len(page))

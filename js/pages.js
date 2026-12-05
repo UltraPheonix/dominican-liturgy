@@ -323,7 +323,7 @@
   function start() {
     if (path === 'holyweek.html') holyWeek();
     else if (path === 'office.html') office();
-    else if (['rubrics.html', 'prayers.html', 'processions.html', 'about.html'].indexOf(path) >= 0) library();
+    else if (['rubrics.html', 'caeremoniale.html', 'prayers.html', 'processions.html', 'about.html'].indexOf(path) >= 0) library();
   }
   // after ui.js has put in the language switch and wired the sheet (both on DOMContentLoaded)
   if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', start); else start();

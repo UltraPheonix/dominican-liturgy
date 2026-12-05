@@ -1,19 +1,22 @@
-# Caeremoniale O.P. 1869: anchors on rubrics.html (FIXED, 3 Dec 2026)
+# Caeremoniale O.P. 1869: anchors on caeremoniale.html (FIXED, 3 Dec 2026; page of its own since 5 Dec 2026)
+
+Since 5 Dec 2026 the Cæremoniale has its own page, caeremoniale.html (tools/rubrics/build_rubrics.py writes both pages).
+The ids did not change. An old link `rubrics.html#caer-...` still works: the page sends it on to `caeremoniale.html#caer-...`.
 
 Book: *Caeremoniale juxta ritum S. Ordinis Praedicatorum* (Mechlin, 1869; Jandel). Its paragraphs carry ONE running number
 through the whole book (1 ... ~2000), so the anchor is simply the number:
 
 | What | Anchor | Example |
 |---|---|---|
-| paragraph n | `rubrics.html#caer-<n>` | `rubrics.html#caer-1281` |
+| paragraph n | `caeremoniale.html#caer-<n>` | `caeremoniale.html#caer-1281` |
 | a further paragraph printed under the same number | `#caer-<n>b`, `#caer-<n>c` | `#caer-1282b` |
 | footnote (k) of n | `#caer-<n>-n<k>` | `#caer-1275-n1` (k = the note's order under that paragraph; the book restarts (1) on each page) |
 | a section (§) | `#caer-p<pars>-c<caput>-a<art>-s<§>` | `#caer-p3-c2-a4-s2` (Missa major, from the beginning to the Gospel) |
 | an Article | `#caer-p<pars>-c<caput>-a<art>` | `#caer-p3-c2-a4` |
-| the whole part | `#caer` | |
+| the book (its contents) | `caeremoniale.html` (or `#caer`) | |
 
 Citation text on the site: **"Caer. O.P. 1869, n. 1281, p. 372"** (pages: "pp. 369-370" when the paragraph runs over a page),
-linked to `rubrics.html#caer-1281`. data/rubtext.js also gets each paragraph's English under the same id (caer-1281), like the
+linked to `caeremoniale.html#caer-1281`. data/rubtext.js also gets each paragraph's English under the same id (caer-1281), like the
 Missal's rubrics, so the Mass page can show it.
 
 Numbers -> pages: see tools/caer/toc.md (start number of every section) and tools/handoff/state/caer.md (what is on the page now).

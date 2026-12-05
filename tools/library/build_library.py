@@ -143,6 +143,18 @@ for x in out:
         x[9] = (x[9] + ' ' if x[9] else '') + 'The other stanzas, from ' + EXTRA[x[0]][0] + ', are printed below: their syllables do not match the melody line for line.'
         x[10] = EXTRA[x[0]][1]
 
+# ---- English for the chants that had none (Joseph, 5 Dec 2026: "make sure all of the chants have a English translation, even
+# if it's an AI translation"): tools/library/en_extra.json, {id: [English, source]}. The source is 'do' (the Office's English
+# on this site, from Divinum Officium), 'site' (English found elsewhere on the site) or 'ai' (AI translation, not yet checked
+# by a human translator); the chant's page says so under the English (ensrc below).
+ENX = json.load(open('tools/library/en_extra.json', encoding='utf-8')) if os.path.exists('tools/library/en_extra.json') else {}
+ensrc = {}
+for x in out:
+    if not x[8] and x[0] in ENX:
+        x[8] = ENX[x[0]][0]
+        if ENX[x[0]][1] in ('do', 'ai'): ensrc[x[0]] = ENX[x[0]][1]
+print('English', sum(1 for x in out if x[8]), 'of', len(out), {k: list(ensrc.values()).count(k) for k in ('do', 'ai')})
+
 types = {}
 for x in out: types[x[2]] = types.get(x[2], 0) + 1
 srcs = {}
@@ -150,8 +162,8 @@ for x in out:
     s0 = re.sub(r',? p+\. .*$', '', x[4]); srcs[s0] = srcs.get(s0, 0) + 1
 open('data/library.js', 'w', encoding='utf-8').write(
     '/* The chant library (library.html), built by tools/library/build_library.py: [id, incipit, type, mode, source, gregobase id,\n'
-    '   file, uses [[mass key or "_page", title]], English]. */\n'
-    'window.LIBRARY = ' + json.dumps({'chants': out}, ensure_ascii=False, separators=(',', ':')) + ';\n')
+    '   file, uses [[mass key or "_page", title]], English]; ensrc: where the English is from, when not the site\'s own. */\n'
+    'window.LIBRARY = ' + json.dumps({'chants': out, 'ensrc': ensrc}, ensure_ascii=False, separators=(',', ':')) + ';\n')
 print('chants', len(out), 'bytes', os.path.getsize('data/library.js'))
 print(sorted(types.items(), key=lambda x: -x[1]))
 print(sorted(srcs.items(), key=lambda x: -x[1])[:15])

@@ -4,7 +4,7 @@
    Data: data/library.js (tools/library/build_library.py). Scores: js/chant.js (OPChant.render, exsurge). */
 (function () {
   'use strict';
-  var d = document, L = (window.LIBRARY || {chants: []}).chants;
+  var d = document, L = (window.LIBRARY || {chants: []}).chants, ENSRC = (window.LIBRARY || {}).ensrc || {};
   var main = d.getElementById('lib');
   if (!main) return;
   function el(tag, attrs, kids) {
@@ -450,6 +450,10 @@
   function enText(c, cls) {
     var box = el('div', {class: 'lbx-en ' + cls, lang: 'en'});
     String(c.en).split(/\s*(?=℣\.)/).forEach(function (t) { if (t) box.appendChild(el('p', {text: t})); });
+    // where the English is from, when it is not the site's own (as the Mass pages mark theirs: js/app.js enSrc)
+    var src = ENSRC[c.id];
+    if (src === 'ai') box.appendChild(el('span', {class: 'tr-src tr-ai', text: 'AI translation, not yet checked by a human translator'}));
+    else if (src === 'do') box.appendChild(el('span', {class: 'tr-src', text: 'English from Divinum Officium'}));
     return box;
   }
   function drawChant(c) {

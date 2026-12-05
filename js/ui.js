@@ -590,7 +590,7 @@
   }
   window.OPCurtain = {go: function (name, href) { curtain(name, function () { location.href = href; }, true); }};
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
-    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About', 'settings.html': 'Settings'};
+    'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About', 'settings.html': 'Settings'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
   // the page of the site a link goes to (none for another site, a file, or a link opened elsewhere)
   function ptLink(t) {
@@ -853,7 +853,7 @@
   // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Booklets gives way
   var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
     ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['booklet.html', 'Booklets', /booklet\.html$/, 'nav-bk'],
-    ['library.html', 'Library', /(library|rubrics|prayers|processions|about)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
+    ['library.html', 'Library', /(library|psalms|rubrics|caeremoniale|prayers|processions|about)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
   // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
   var ICON = {
     Today: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>',

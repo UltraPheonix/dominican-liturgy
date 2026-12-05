@@ -2685,7 +2685,7 @@
   // a direction of the rubrics: the short form always shown; when it rests on paragraphs of the Missal, tapping it opens them (English)
   var COND_LABEL = {tab: 'Tabernacle', exp: 'Exposition', sac: 'Blessed Sacrament', pope: 'The Pope present', bp: 'Prelate present', prel: 'Prelate present', mo: 'Master of the Order', one: 'One acolyte', req: 'Requiem'};
   // a citation "M39 p. 40, n. 2; Caer. O.P. 1869, nn. 683-684, pp. 195-196" as nodes: each Caeremoniale number links to its
-  // paragraph on the Rubrics page (rubrics.html#caer-683; tools/caer/ids.md)
+  // paragraph on its own page (caeremoniale.html#caer-683; tools/caer/ids.md)
   function citeNodes(c) {
     var out = [' ('];
     c.split('; ').forEach(function (part, i) {
@@ -2694,7 +2694,7 @@
       if (!m) { out.push(part); return; }
       out.push(m[1]);
       m[2].split(/(, |-)/).forEach(function (t) {
-        out.push(/^\d+$/.test(t) ? el('a', {class: 'caer-ln', href: 'rubrics.html#caer-' + t, text: t}) : t);
+        out.push(/^\d+$/.test(t) ? el('a', {class: 'caer-ln', href: 'caeremoniale.html#caer-' + t, text: t}) : t);
       });
       out.push(m[3]);
     });

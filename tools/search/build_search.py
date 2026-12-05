@@ -31,11 +31,14 @@ for name in sorted(set(masses['k'])):
         out.append(['Kyriale', name, 'Graduale O.P. 1928', 'index.html#&credo=' + m.group(2)])
     else:
         out.append(['Kyriale', name, 'Missa ' + m.group(2) + ' · Graduale O.P. 1928', 'index.html#&ord=' + m.group(2)])
-rub = open(os.path.join(R, 'rubrics.html'), encoding='utf8').read()
-for m in re.finditer(r'<section class="rb-sec" id="([^"]+)"><h3 class="rb-h3">(?:<span class="rb-n">([^<]*)</span>\s*)?([^<]*)(?:<span class="rb-h-en">([^<]*)</span>)?', rub):
-    sid, n, la, en = m.groups()
-    kind = 'Cæremoniale' if sid.startswith('caer') else 'Rubric'
-    out.append([kind, ((n + ' ') if n else '') + la.strip(), (en or '').strip(), 'rubrics.html#' + sid])
+# the Rubrics of the Missal and the Cæremoniale, each on its page (rubrics.html, caeremoniale.html; tools/rubrics/build_rubrics.py)
+def rubpage(pid): return ('caeremoniale.html#' if pid.startswith('caer') else 'rubrics.html#') + pid
+for f in ('rubrics.html', 'caeremoniale.html'):
+    rub = open(os.path.join(R, f), encoding='utf8').read()
+    for m in re.finditer(r'<section class="rb-sec"[^>]*? id="([^"]+)"[^>]*><h3 class="rb-h3">(?:<span class="rb-n">([^<]*)</span>\s*)?(?:<span class="rb-h-la">)?([^<]*)(?:</span>)?(?:<span class="rb-h-en">([^<]*)</span>)?', rub):
+        sid, n, la, en = m.groups()
+        kind = 'Cæremoniale' if sid.startswith('caer') else 'Rubric'
+        out.append([kind, ((n + ' ') if n else '') + la.strip(), (en or '').strip(), rubpage(sid)])
 try:
     T = json.loads(re.search(r'window\.RUBTEXT\s*=\s*(\{.*\})\s*;?\s*$', open(os.path.join(R, 'data/rubtext.js'), encoding='utf8').read(), re.S).group(1))
     for pid, v in T.items():
@@ -43,7 +46,7 @@ try:
         txt = re.sub(r'<[^>]+>', '', body)[:140]
         kind = 'Cæremoniale' if pid.startswith('caer') else 'Rubric'
         num = pid.split('-')[-1]
-        out.append([kind, (head + ' ' + num).strip(), txt, 'rubrics.html#' + pid])
+        out.append([kind, (head + ' ' + num).strip(), txt, rubpage(pid)])
 except Exception as e:
     print('rubtext skipped:', e)
 for f, kind in (('processions.html', 'Procession'), ('prayers.html', 'Prayers')):
