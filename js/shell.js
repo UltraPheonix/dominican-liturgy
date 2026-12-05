@@ -438,7 +438,7 @@
   chkStudy.addEventListener('change', function () {
     var on = chkStudy.checked;
     d.body.classList.toggle('study', on); store('study', on ? '1' : '0');
-    if (getRole() === 'priest') redraw();   // the priest's own view (only what he needs) or, in Study, everything (js/app.js priestView)
+    if (getRole() === 'priest' || getRole() === 'pews') redraw();   // the priest's and the pews' own view (only what he needs) or, in Study, everything (js/app.js priestView)
     if (on) { if (segRub) click(segRub, 'full'); if (!curForm()) click(segForm, defForm(getRole() === 'choir' ? 'priest' : getRole())); setTimeout(openAll, 400); }
     else mass.querySelectorAll('details.rx[open]').forEach(function (x) { x.open = false; });
   });
