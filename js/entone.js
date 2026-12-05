@@ -15,13 +15,19 @@
   function key(w) { return String(w).toLowerCase().replace(/[^a-z']/g, '').replace(/^'+|'+$/g, ''); }
   // a word not in the data: vowel groups, a silent final e dropped; the stress on the first syllable of two, else
   // the antepenult (the commonest English pattern); it is listed in tools/check/out/en_fallback.txt when it is in a reading
+  var ONSET = /^(bl|br|cl|cr|dr|fl|fr|gl|gr|pl|pr|sc|sk|sl|sm|sn|sp|st|tr|tw|th|ch|sh|ph|wh|qu|wr|kn|str|spr|scr|thr|shr|squ|spl)$/;
   function guess(k) {
     var m = k.match(/[^aeiouy]*[aeiouy]+[^aeiouy]*/g) || [k];
     if (m.length > 1 && /^[^aeiouy]*e$/.test(m[m.length - 1]) && !/le$/.test(k)) { var z = m.pop(); m[m.length - 1] += z; }
-    // a single consonant between two vowel groups opens the next syllable (pa-per, not pap-er)
+    // a single consonant between two vowel groups opens the next syllable (pa-per, not pap-er); of two or more, the longest
+    // that can begin an English syllable goes on (vil-lage, op-po-site, Beth-phage, not vill-age, opp-o-site, Bethph-age:
+    // Joseph, 5 Dec 2026, "the booklets look really messy")
     for (var i = 0; i < m.length - 1; i++) {
       var c = /[^aeiouy]+$/.exec(m[i]);
-      if (c && c[0].length === 1 && /^[aeiouy]/.test(m[i + 1])) { m[i] = m[i].slice(0, -1); m[i + 1] = c[0] + m[i + 1]; }
+      if (!c || !/^[aeiouy]/.test(m[i + 1])) continue;
+      var cc = c[0], mv = cc.length === 1 ? 1 : 0;
+      if (!mv) { for (var L = Math.min(3, cc.length - 1); L >= 2; L--) if (ONSET.test(cc.slice(-L))) { mv = L; break; } if (!mv) mv = /(ck|ng|x)$/.test(cc) ? 0 : 1; }
+      if (mv) { m[i] = m[i].slice(0, -mv); m[i + 1] = cc.slice(-mv) + m[i + 1]; }
     }
     var n = m.length;
     return {parts: m, a: n <= 2 ? 0 : n - 3, sec: -1};
