@@ -456,7 +456,7 @@ body.sheet-open { overflow: hidden; }
 .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .la { font-size: 18px; line-height: 1.45; color: var(--ink); }
 .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .la > .o-mark:first-child { position: absolute; left: 0; top: 0; }
 .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text, .o-resp > .tone-en { margin: 4px 0 0; }
-.part.ordo:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { margin-left: var(--dg); padding-left: 11px; }   /* (the English sits under the Latin, past the ℣ margin, with the site's thin rule) */
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { margin-left: var(--dg); padding-left: 11px; }   /* (the English sits under the Latin, past the ℣ margin, with the site's thin rule) */
 .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text > .o-mark, .o-resp > .tone-en > .o-mark { display: none; }
 /* The English follows the reader's setting, the same for every line (Joseph, 5 Dec 2026: "Go back to the English tap when it's in Latin only mode, mixed mode put the English with everything in the style of the website, English only mode give English everywhere except the response chants where the English will be with it").
    Latin only: tap a line or its answer and both show their English (js/ui.js). Latin and English: every line has its English under it. English only: each line in English, the answer keeps its chant with the English under it. */
@@ -464,17 +464,16 @@ body.en-tap .o-resp > .tone-en { display: none; }
 body.en-tap .o-resp.show-en > .tone-en { display: block; animation: en-in .18s ease-out; }
 body.en-tap .o-resp:has(> .tone-en) { cursor: pointer; -webkit-tap-highlight-color: transparent; }
 body.en-only .part.ordo .o-line .en-text, body.en-only .preface .pf-text .en-text { color: var(--ink); font-size: 17px; font-style: normal; border-left: 0; padding-left: 0; margin-top: 0; }
-body.en-only .part.ordo:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { font: 18px/1.45 var(--serif); color: var(--ink); margin: 0; padding-left: var(--dg); border-left: 0; }
+body.en-only .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { font: 18px/1.45 var(--serif); color: var(--ink); margin: 0; padding-left: var(--dg); border-left: 0; }
 body.en-only .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text > .o-mark:first-child { display: inline; position: absolute; left: 0; top: 0; }
-@media (max-width: 819px) { body.en-both .part:has(.o-resp) .r-cols.o-line:has(> .la > .o-mark:first-child) { display: block; } }   /* (phones: the English under each line, as in the answer) */
-@media (min-width: 820px) {   /* (wide screens: the priest's line Latin left, English right, as everywhere else in this mode; the people's answer keeps its English under its chant, as in every mode, so the music stays full size) */
-  body.en-both .part.ordo:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { margin: 0; }
-  body.en-both .part.ordo .r-cols.o-line > .en-text { margin-top: 0; }   /* (the English starts level with its Latin) */
-}
-.o-resp { display: grid; grid-template-columns: var(--dg) minmax(0, max-content) 1fr 40px; align-items: center; margin: 0 0 20px; max-width: 34rem; }   /* (on a wide screen the Play button stays near its music) */
+/* each exchange reads as one block at every width: the priest's line, its English under it, then the people's answer and its
+   English under the chant (Joseph, 5 Dec 2026, of Latin and English on a computer: "This look terrible on computer") */
+body.en-both .part:has(.o-resp) .r-cols.o-line:has(> .la > .o-mark:first-child) { display: block; }
+@media (min-width: 820px) { body.en-both .part.ordo .r-cols.o-line > .en-text { margin-top: 0; } }   /* (other lines side by side: the English starts level with its Latin) */
+.o-resp { display: grid; grid-template-columns: var(--dg) minmax(0, max-content) auto 1fr; align-items: center; margin: 0 0 20px; }   /* (the Play button just after the music, at every width) */
 .o-resp > .r-lead { grid-column: 1; grid-row: 1; align-self: end; font-size: 18px; line-height: 1; padding-bottom: 8px; }
 .o-resp > .chant { grid-column: 2; grid-row: 1; max-width: 100%; margin: 0; }
-.o-resp > .pl-btn { grid-column: 4; grid-row: 1; justify-self: end; margin: 0; }
+.o-resp > .pl-btn { grid-column: 3; grid-row: 1; justify-self: start; margin: 0 0 0 14px; }
 .o-resp > .tone-en { grid-column: 2 / -1; grid-row: 2; }
 .o-resp.as-text { display: block; }
 /* a one-line chant on the Mass page (js/app.js trimStaff): as long as its staff, the Play button beside it */
@@ -484,9 +483,11 @@ body.en-only .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-t
 .part.ordo.cont { border-top: 0; margin-top: -8px; padding-top: 0; }
 
 /* English translations: one calm style everywhere (upright, readable size, a thin rule to set them apart) */
-.m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .o-resp > .tone-en {
+.m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text, .o-resp > .tone-en {
   font-style: normal; color: var(--muted); font-size: 15.5px; line-height: 1.55; text-align: left; hyphens: manual;
   border-left: 2px solid var(--line); padding: 1px 0 1px 11px; margin: 10px 0 6px; }
+.part .o-resp > .tone-en { margin: 2px 0 0; }   /* (the answer's English close under its chant, as the priest's line has it) */
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { margin: 2px 0 0 var(--dg); }   /* (the priest's line: its English close under it, in line with its words) */
 .reading .en-text .r-title { font-style: italic; }
 .m-tr .r { color: var(--rubric); font-style: normal; }
 .reading .en-text .r-title { display: block; margin-bottom: 2px; }
@@ -494,7 +495,7 @@ body.en-only .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-t
 body.en-only .m-tr, body.en-only .reading .r-cols > .en-text, body.en-only .oratio .r-cols > .en-text { border-left: 0; padding-left: 0; color: var(--ink); font-size: 1em; }
 @media (max-width: 600px) {
   .reading .la { text-align: left; hyphens: manual; }       /* justified text left rivers on phones */
-  .m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .o-resp > .tone-en { font-size: 15px; padding-left: 9px; }
+  .m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text, .o-resp > .tone-en { font-size: 15px; padding-left: 9px; }
 }
 
 /* the bar under the title: form of Mass · language · print & share */

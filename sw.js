@@ -1,6 +1,6 @@
 /* Offline support: the site's own files are kept, and every chant, reading and page that has been
    opened once stays available without a connection. Bump VERSION when the site changes. */
-var VERSION = 'propria-v361';
+var VERSION = 'propria-v362';
 // "Download the whole site" (js/ui.js OPOffline) keeps every file in a cache of its own that outlives the versions:
 // used only when a file is not in this version's cache and the network cannot be reached
 var FILES = 'propria-files';

@@ -578,6 +578,9 @@
                   }
                 } catch (e) {}
               });
+              // the last line's staff stops at the final bar, as in the printed books (exsurge draws it across the whole width,
+              // which left an empty staff running on after the chant; Joseph, 5 Dec 2026: "it needs a lot of polish")
+              if (!BOOKP) trimStaff(lines[lines.length - 1], container, lines.length);
             } catch (e) { showError(container, e); }
             resolve();
           });
@@ -585,6 +588,31 @@
       });
     });
     return renderQueue;
+  }
+  function trimStaff(svg, box, n) {
+    try {
+      if (!svg || !svg.isConnected) return;
+      var right = 0, sl = svg.querySelectorAll('line.staffLine');
+      if (!sl.length) return;
+      svg.querySelectorAll('.ChantNotationElement, text.lyric').forEach(function (n) { var r = n.getBoundingClientRect(); if (r.width) right = Math.max(right, r.right); });
+      if (!right) return;
+      sl.forEach(function (ln) {
+        var pt = svg.createSVGPoint(); pt.x = right + 1; pt.y = 0;
+        var x2 = pt.matrixTransform(ln.getScreenCTM().inverse()).x, was = parseFloat(ln.getAttribute('x2'));
+        if (isFinite(x2) && (!isFinite(was) || x2 < was - 4)) ln.setAttribute('x2', x2.toFixed(1));
+      });
+      // a chant of one line on the Mass page (Orémus, a versicle): its box stops at the final bar too, so that its Play button sits just after
+      // it (js/play.js, style.css .tone-short), as the people's answers do (respLine)
+      if (box && n === 1 && box.closest('#mass .part') && !box.closest('.o-resp')) {
+        var x = 0, vb = (svg.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+        sl.forEach(function (ln) { x = Math.max(x, parseFloat(ln.getAttribute('x2')) || 0); });
+        if (x && vb.length === 4 && x + 2 < vb[2] * 0.9) {
+          var k = svg.getBoundingClientRect().width / vb[2];
+          vb[2] = Math.ceil(x + 2); svg.setAttribute('viewBox', vb.join(' '));
+          box.style.width = (vb[2] * k).toFixed(1) + 'px'; box.classList.add('tone-short');
+        }
+      }
+    } catch (e) { /* the full staff stays */ }
   }
   function showError(container, e) {
     container.innerHTML = '';
@@ -2015,6 +2043,10 @@
       }}));
     });
     nav.hidden = secs.length < 3;
+    // the strip fades at an edge where there are more parts to scroll to, instead of cutting a name in half (style.css .jump.fl/.fr)
+    var edges = function () { var x = nav.scrollLeft, more = nav.scrollWidth - nav.clientWidth; nav.classList.toggle('fl', x > 2); nav.classList.toggle('fr', more - x > 2); };
+    if (!nav.__edges) { nav.__edges = edges; nav.addEventListener('scroll', function () { nav.__edges(); }, {passive: true}); window.addEventListener('resize', function () { nav.__edges(); }); }
+    nav.__edges = edges; edges();
     var th = ($('.top') || {}).offsetHeight || 0;
     document.documentElement.style.setProperty('--toph', th + 'px');
     if (!('IntersectionObserver' in window)) return;
@@ -2614,12 +2646,13 @@
   function respPiece(body, text) {
     var want = plainKey(text), re = /([^()]*)\(([^)]*)\)/g, m, T = [];
     if (!body || !want) return null;
-    while ((m = re.exec(body))) T.push({t: plainKey(m[1]), a: m.index + m[1].length - m[1].replace(/^\s+/, '').length, b: m.index + m[0].length});
+    while ((m = re.exec(body))) T.push({t: plainKey(m[1]), s: m.index === 0 || /^\s/.test(m[1]), a: m.index + m[1].length - m[1].replace(/^\s+/, '').length, b: m.index + m[0].length});
     for (var i = 0; i < T.length; i++) {
-      if (!T[i].t || want.indexOf(T[i].t) !== 0) continue;
+      // whole words only: in a prayer's tone "perpé-tu-a men-tis" also spells "amen" (Joseph, 5 Dec 2026: "this amen is just wrong chant")
+      if (!T[i].t || !T[i].s || want.indexOf(T[i].t) !== 0) continue;
       var acc = '', j = i;
       while (j < T.length && acc.length < want.length) acc += T[j++].t;
-      if (acc !== want) continue;
+      if (acc !== want || (j < T.length && T[j].t && !T[j].s)) continue;
       var cl = body.slice(0, T[i].a).match(/\(([cf]b?[1-4])\)/g), clef = cl ? cl[cl.length - 1] : '(c4)';
       return clef + ' ' + body.slice(T[i].a, T[j - 1].b).replace(/<sp>R\/<\/sp>\.?\s*/g, '') + ' (::)';   // (℟. is on the English line)
     }
@@ -2627,14 +2660,18 @@
   }
   // src: a chant's id, or {gabc: body}; fix: a change made to the chant before it is cut (a Preface's, the dismissal's)
   function respLine(src, la, en, fix) {
+    // one ℟. before the staff, the Play button beside it, the English under it (style.css .o-resp; Joseph, 5 Dec 2026: "in the pews
+    // at a sung mass, some of the responses look awful")
     var w = el('div', {class: 'o-resp'}), cb = el('div', {class: 'chant tone'}), txt = la.replace(/^℟\.\s*/, '');
-    w.appendChild(cb);
-    var asText = function () { cb.replaceWith(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'o-mark', text: '℟. '}), txt]), el('p', {class: 'en-text', lang: 'en'}, [el('span', {class: 'o-mark', text: '℟. '}), (en || '').replace(/^℟\.\s*/, '')])])); var e2 = w.querySelector('.tone-en'); if (e2) e2.remove(); };
+    var lead = el('span', {class: 'o-mark r-lead', 'aria-hidden': 'true', text: '℟.'});
+    w.appendChild(lead); w.appendChild(cb);
+    if (en && !/^Amen\.?$/.test(txt)) w.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'o-mark', text: '℟. '}), en.replace(/^℟\.\s*/, '')]));   // (Amen needs no English)
+    var asText = function () { w.classList.add('as-text'); lead.remove(); Array.prototype.forEach.call(w.querySelectorAll(':scope > .tone-en'), function (x) { x.remove(); }); cb.replaceWith(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'o-mark', text: '℟. '}), txt]), el('p', {class: 'en-text', lang: 'en'}, [el('span', {class: 'o-mark', text: '℟. '}), (en || '').replace(/^℟\.\s*/, '')])])); var e2 = w.querySelector('.tone-en'); if (e2) e2.remove(); };
     // a short staff, as long as the answer (not the whole column): its width foreseen from its letters and notes
     var go = function (body) {
       var pc = respPiece(fix ? fix(body) : body, txt); if (!pc) return asText();
       var nl = pc.replace(/<[^>]+>|\([^)]*\)/g, '').length, nn = (pc.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
-      var mw = document.getElementById('mass'), cw = Math.min((mw && mw.clientWidth) || 600, 720);
+      var mw = document.getElementById('mass'), cw = Math.min(((mw && mw.clientWidth) || 600) - 84, 720);   // (less the ℟. margin and the Play button's column: style.css .o-resp)
       var wd = Math.min(cw, 70 + nl * 13 + nn * 9); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
       // once drawn, the staff stops at the final bar (exsurge draws its lines across the whole width)
       var mo = new MutationObserver(function () {
@@ -2644,7 +2681,11 @@
             var right = 0;
             svg.querySelectorAll('.ChantNotationElement, text.lyric').forEach(function (n) { var r = n.getBoundingClientRect(); if (r.width) right = Math.max(right, r.right); });
             if (!right) return;
-            svg.querySelectorAll('line.staffLine').forEach(function (ln) { var pt = svg.createSVGPoint(); pt.x = right + 1; pt.y = 0; ln.setAttribute('x2', pt.matrixTransform(ln.getScreenCTM().inverse()).x); });
+            var x2 = 0;
+            svg.querySelectorAll('line.staffLine').forEach(function (ln) { var pt = svg.createSVGPoint(); pt.x = right + 1; pt.y = 0; x2 = pt.matrixTransform(ln.getScreenCTM().inverse()).x; ln.setAttribute('x2', x2); });
+            // ... and the box stops there too, so that the Play button sits just after the final bar
+            var vb = (svg.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+            if (x2 && vb.length === 4 && x2 + 2 < vb[2]) { var k = cb.clientWidth / vb[2]; vb[2] = Math.ceil(x2 + 2); svg.setAttribute('viewBox', vb.join(' ')); cb.style.width = (vb[2] * k) + 'px'; }
           } catch (e) { /* the full staff stays */ }
         });
       });
@@ -2652,7 +2693,6 @@
       renderInto(cb, pc, {}, null, {noDrop: true, width: wd});
     };
     if (typeof src === 'string') loadGabc(src).then(function (t) { go(splitGabc(t).body); }, asText); else go(src && src.gabc);
-    if (en && !/^Amen\.?$/.test(txt)) w.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'o-mark', text: '℟. '}), en.replace(/^℟\.\s*/, '')]));   // (Amen needs no English)
     return w;
   }
   // in the pews at a sung Mass: which chant holds each answer of the people in a section of the Order of Mass
