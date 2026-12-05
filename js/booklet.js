@@ -575,7 +575,7 @@
   // for the subdeacon and the deacon (or the lector and the priest at a Sung Mass): each reading in its Dominican tone (js/app.js
   // toneReading: Proc. O.P. 1913 pp. 408-426), the Gospel with its Dóminus vobíscum and title as the Mass page sings them;
   // in Holy Week the lessons, Epistles, Gospels and Passions of the rite (blocks G set to the reading tones)
-  var READ_G = /lesson tone|tone of the Lessons|Epistle tone|Gospel tone|Prophecies|Passio/i;
+  var READ_G = /lesson tone|tone of the Lessons|Epistle tone|Gospel tone|Prophecies|Passio|^Lamentatio/i;
   // A reading of the Holy Week rites sung in English (the set's choice, rdl=en): its English text, the T block that
   // follows its chant, set to the same Dominican tone on the English stresses (js/mtones.js readingProcEn, lessonProcEn,
   // as on the Mass page). The Passion stays in Latin, as it does there. Returns false where it cannot be done.
@@ -618,6 +618,8 @@
     curCols = 1;
     var n = 0;
     seq.forEach(function (it) {
+      // (in Holy Week the Gospel is among the rite's own chants, announcement and all: not a second time from the Order of Mass)
+      if (it.t === 'ordo' && it.k === 'gospel' && seq.some(function (x) { return x.t === 'hwtext'; })) return;
       if (it.t === 'ordo' && it.k === 'gospel' && A.ordoLinesOf) {
         var s = A.ordoLinesOf('gospel', it), ev = EVANGELIST();
         if (!s || !s.lines) return;
@@ -636,11 +638,20 @@
       if (it.t === 'hwtext') {
         (function blocks(bl, inF) {
           bl.forEach(function (b) {
-            if (b.t === 'F') { heading(hwPlain(b.la), hwPlain(b.en || '')); blocks(b.blocks || [], true); return; }
+            // a group (a psalm, the Litany) is headed only when it holds something read: no empty headings (Joseph, 5 Dec 2026:
+            // "the readers booklets for holy week look terrible": every psalm of Tenebrae was headed over nothing)
+            var hasRd = function (x) { return x.t === 'G' ? !!((x.n && READ_G.test(x.n)) || /^op-passio/.test(x.id)) : x.t === 'F' && (x.blocks || []).some(hasRd); };
+            if (b.t === 'F') { if (hasRd(b)) heading(hwPlain(b.la), hwPlain(b.en || '')); blocks(b.blocks || [], true); return; }
             var rd = b.t === 'G' && ((b.n && READ_G.test(b.n)) || /^op-passio/.test(b.id));
             if (!rd) return;
             if (!inF) {
-              var nn = hwPlain(b.n || ''), t = nn.replace(/\s*\(.*$/, '').split(' · ')[0];
+              var nn = hwPlain(b.n || ''), segs = nn.split(' · ').map(function (x) { return x.replace(/\s*\((?:[^)]*(?:Processionarium|Proc\.|pp?\. )[^)]*)\)\s*$/, '').trim(); });
+              // its name: the Gospel by its evangelist ("Secúndum Ioánnem"), a Lesson by its number and book ("Lectio I · Lamentatio",
+              // "Lectio (Exodus 12)"), not "Dóminus vobíscum" or "Lectio" alone
+              var t = (segs.filter(function (x) { return /secúndum/i.test(x); })[0] || segs[0] || '').replace(/^.*?(Sequéntia sancti Evangélii\s+)?(secúndum\s+\S+?)[.:]?$/i, function (m0, a, b0) { return /secúndum/i.test(m0) ? b0.charAt(0).toUpperCase() + b0.slice(1) : m0; });
+              if (/Gospel tone/.test(nn) && !/secúndum/i.test(t)) { var evx = hwEvangelist(bl, bl.indexOf(b)); if (evx) t = 'Secúndum ' + {Matthæus: 'Matthǽum', Marcus: 'Marcum', Lucas: 'Lucam', Joannes: 'Ioánnem'}[evx]; }
+              var bi1 = bl.indexOf(b), Lb = [bl[bi1 - 1], bl[bi1 - 2], bl[bi1 - 3]].filter(function (x) { return x && x.t === 'L'; })[0];
+              if (Lb) { var ll = hwPlain(Lb.la).split(' | ')[0]; if (ll && t.indexOf(ll) < 0) t = ll + (t && t !== 'Lectio' ? ' · ' + t : ''); }
               // sung in English: its heading in English too, not the Latin incipit over the English (Joseph, 5 Dec 2026: "readings will
               // have english intonations and latin or other way around")
               var bi = bl.indexOf(b), nx0 = bl[bi + 1], pv0 = bl[bi - 1];
@@ -1616,7 +1627,8 @@
         var toc = document.getElementById('toc');
         if (toc) {
           var rows = BOOK === 'choir' ? TOC : [];
-          if (BOOK === 'priest' || BOOK === 'read') units.forEach(function (u) { if (u.n.classList && u.n.classList.contains('b-head')) rows.push({label: u.n.querySelector('.b-title').textContent, it: u}); });
+          // (the readers' book: each reading named, "Lectio · Lectio prima", not a column of "Lectio")
+          if (BOOK === 'priest' || BOOK === 'read') units.forEach(function (u) { if (u.n.classList && u.n.classList.contains('b-head')) { var sb = BOOK === 'read' && u.n.querySelector('.b-sub'), lb = u.n.querySelector('.b-title').textContent; if (sb && sb.textContent && sb.textContent.length < 48) lb = sb.textContent.indexOf(lb) === 0 ? sb.textContent : lb + ' · ' + sb.textContent; rows.push({label: lb, it: u}); } });
           rows.forEach(function (r) {
             var pg = r.it && r.it.page ? r.it.page + 1 : '';
             toc.appendChild(el('div', {class: 'toc-row'}, [el('span', {class: 'toc-l'}, [].concat(r.label)), el('span', {class: 'toc-p', text: String(pg)})]));
