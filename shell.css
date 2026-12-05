@@ -748,7 +748,8 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 .pst-row { display: flex; align-items: center; gap: 12px; margin: 0 0 10px; min-width: 0; }
 .pst-row > .lbx-fl { width: 54px; flex: none; }
 .pst-row .lbx-seg { flex: 1; min-width: 0; }
-.pst-row .lbx-seg .lbx-tab { flex: 1 0 auto; padding: 6px 8px; font-size: 15px; }
+.pst-row .lbx-seg .lbx-tab { flex: 1 0 auto; padding: 6px 8px; font-size: 15px; min-width: 32px; }   /* ("I", "G" or "c" alone was under 24px wide to tap on a phone) */
+@media (max-width: 600px) { .pst-tones.lbx-seg .lbx-tab { min-width: 24px; padding-left: 5px; padding-right: 5px; } }   /* (the nine tones still fit on one line) */
 .pst-ends.lbx-seg { flex: 0 1 auto; }
 .pst-sel { flex: 1; min-width: 0; max-width: none; font-size: 16px; padding-top: 8px; padding-bottom: 8px; }
 .pst-num { width: 62px; flex: none; font: inherit; font-size: 16px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--card, var(--paper)); color: var(--ink); text-align: center; }
@@ -756,7 +757,8 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 .pst-view.lbx-seg { flex: none; }
 .pst-view .lbx-tab { font-size: 14px; padding: 5px 10px; }
 .pst-chk { display: inline-flex; align-items: center; gap: 6px; font-size: 16px; cursor: pointer; white-space: nowrap; }
-.pst-chk input { accent-color: var(--rubric); width: 16px; height: 16px; }
+.pst-chk { min-height: 32px; }
+.pst-chk input { accent-color: var(--rubric); width: 20px; height: 20px; margin: 0; }   /* (the box itself 20px, the whole label the tap area) */
 .pst-range { font-size: 16px; color: var(--muted); white-space: nowrap; }
 .pst-vv { width: 58px; font: inherit; font-size: 15px; padding: 4px 6px; border: 1px solid var(--line); border-radius: 7px; background: var(--card, var(--paper)); color: var(--ink); }
 .pst-title { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin: 0 0 8px; }
