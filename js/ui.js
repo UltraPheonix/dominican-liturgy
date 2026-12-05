@@ -98,7 +98,7 @@
     // the list is fetched each time (sw.js never keeps it), and shown when its id is one not seen
     fetch('data/whatsnew.json', {cache: 'no-store'}).then(function (r) { return r.ok ? r.json() : null; }).then(function (W) {
       if (!W || !W.id || W.id === seen || !W.items || !W.items.length || newShown) return;
-      if (document.querySelector('.tour') || tState()) return;   // a tour began meanwhile: the list waits for another visit
+      if (document.querySelector('.tour, .wel') || tState()) return;   // a tour or the welcome began meanwhile: the list waits for another visit
       newShown = true; showNew(W);
     }).catch(function () {});
   }
@@ -116,7 +116,7 @@
     dl.addEventListener('cancel', function (e) { e.preventDefault(); done(); });
     dl.addEventListener('click', function (e) { if (e.target === dl) done(); });
     document.body.appendChild(dl);
-    setTimeout(function () { if (document.querySelector('.tour') || tState()) { dl.remove(); return; }   // a tour began meanwhile
+    setTimeout(function () { if (document.querySelector('.tour, .wel') || tState()) { dl.remove(); return; }   // a tour began meanwhile
       if (dl.showModal) dl.showModal(); else dl.setAttribute('open', ''); }, 700);
   }
   // ---- the tour (Joseph, 4 Dec 2026: "a website tour animation on first open with a button somewhere to play again"): a soft
@@ -126,42 +126,51 @@
   // goes through the site page by page (Today, the Mass, the Office, Booklets, the library), a soft light moving to each thing
   // with a line on how to use it; between pages a curtain falls and rises on the next. Settings and Today play it again.
   function isoToday() { var t = new Date(); return t.getFullYear() + '-' + String(t.getMonth() + 1).padStart(2, '0') + '-' + String(t.getDate()).padStart(2, '0'); }
+  // (5 Dec 2026, Joseph: "make it less boring, just pressing next all the time and make it more descriptive"; "more
+  // informative just animated better and more natural"): each step says what the part is for and how to use it; some ask
+  // you to try it (tap: the light lets that one thing through, and the tour goes on by itself once you have), and the
+  // search steps show a search being typed in the card itself. A step is [what it shows, title, text, {tap, at, hint, ok,
+  // demo: [query, result], when}].
+  // (Joseph, 5 Dec 2026: "Maybe even customize the tour to the person a bit"): a step may say a word more for the reader's own
+  // part, as chosen in the welcome or the Mass's "I am" (localStorage 'role'): {r: {priest, choir, pews, friar}}
+  function myRole() { try { return localStorage.getItem('role') || ''; } catch (e) { return ''; } }
+  function enTap() { try { var m = localStorage.getItem('enMode') || 'tap'; return m === 'tap'; } catch (e) { return true; } }
   var TPAGES = [
     {id: 'today', name: 'Today', url: function () { return 'today.html'; }, test: /today\.html$/, steps: [
-      [null, 'Welcome', 'The Mass, the Office and the chant of the Dominican Rite, for every day of the year, from the Order’s own books. This tour takes you round the whole site: tap Next, or use the arrow keys.'],
-      ['.td-day', 'See today’s feast', 'The feast, its colour and its rank, by the calendar you follow (1939 or 1960).'],
-      ['.td-box', 'Ask anything', 'Type a question as you would say it: “Vespers tonight”, “booklets for Sunday”, “when is Ash Wednesday”, a chant, a saint or a rubric. Tap a result to go there.'],
-      ['.td-next', 'Pray the Hour now', 'Tap the Hour to open it, already set for today. Tap the Mass to open it, or Booklets to print it.'],
-      ['.td-week', 'Plan the week', 'Tap any day to open its Mass.'],
-      ['.td .app-card', 'Install it, use it offline', 'Tap “Add to home screen” to open it like an app. Tap “Download everything” once, on Wi-Fi, to use it with no connection.']]},
+      [null, 'The tour', 'Five short stops: Today, the Mass, the Office, Booklets and the library. Some steps ask you to try a thing for yourself; Next always moves on, and you can leave at any time.', {r: {priest: 'Made for you as a priest: the whole Mass with its rubrics, Practice to prepare, and the priest’s missal to print.', choir: 'Made for you in the choir: the sung propers in order with their chant, and the choir book to print.', pews: 'Made for you in the pews: the Ordinary and the responses to sing, in their notes, and the rest to read in Latin and English.', friar: 'Made for you as a friar: the Mass with the friars’ rubrics, and every Hour of the Office.'}}],
+      ['.td-day', 'Today at a glance', 'The day’s feast, its liturgical colour and its rank, as the calendar you follow keeps it. The page changes at midnight, so it is always set for today.'],
+      ['.td-box', 'Ask anything', 'Type as you would say it: a day (“next Sunday”), an Hour (“Vespers tonight”), a feast, a chant, a saint or a rubric. The answers come as you type, and a tap takes you there.', {demo: ['Vespers tonight', 'Vespers, today · the Office']}],
+      ['.td-next', 'Now and next', 'The Hour for this time of day, the one after it, and today’s Mass. Each opens already set for today, with nothing to look up first.'],
+      ['.td-week', 'The week ahead', 'Every day of this week with its feast and colour. Tap a day to open its Mass.'],
+      ['.td .app-card', 'Use it like an app', '“Add to home screen” opens the site full screen, like an app. “Download everything” keeps every Mass, Hour and chant on this device, so it works with no connection: about 60 MB, best done on Wi‑Fi.']]},
     {id: 'mass', name: 'The Mass', url: function () { return 'index.html#&d=' + isoToday(); }, test: /(index\.html|\/)$/, steps: [
-      ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric of the Mass, in Latin and English, with its chant.'],
-      ['.daybar', 'Change the day', 'Tap ‹ or › to go a day back or forward, or tap the date to pick any day.'],
-      ['.who', 'Choose your part and language', 'Tap “I am”: Priest, Choir, In the pews or Friar, and the page shows what you need. Study shows everything. Tap “Reading” for Latin, both, or English.'],
-      ['.who-altar', 'Practise', 'Tap Practice to hide everything but the Mass, in larger type, with the screen kept on. “Exit practice” in the corner brings you back.'],
-      ['#jump', 'Jump to a part', 'Tap a part (Introit, Epistle, Canon…) to go straight to it. The part you are reading is marked as you scroll.'],
-      ['#mass .part .chant', 'Read a chant’s English', 'With Reading set to Latin, tap a passage to show its English underneath; tap again to hide it.'],
+      ['#mhead h1', 'The Mass of the day', 'Every proper, prayer, reading and rubric of the day’s Mass, in Latin and English, with its chant in notes.'],
+      ['.daybar', 'Change the day', '‹ and › go a day back or forward; tap the date to pick any day of the year.', {tap: '.day-step', at: '#nextDay', hint: 'Try it: tap › for tomorrow', ok: 'That’s tomorrow’s Mass. ‹ brings you back.'}],
+      ['.who', 'Your part and your language', 'Tap “I am” and choose Priest, Choir, In the pews or Friar: the page shows what that person needs and leaves out the rest, and Study shows everything. “Reading” chooses Latin, the two side by side, or English.', {r: {priest: 'You chose Priest: the whole Mass with its rubrics.', choir: 'You chose Choir: the sung propers, in order.', pews: 'You chose In the pews: the Ordinary and the responses to sing, and the rest to read.', friar: 'You chose Friar: the Mass with the friars’ rubrics.'}}],
+      ['.who-altar', 'Practise', 'Practice hides everything but the Mass itself, in larger type, and keeps the screen awake. “Exit practice” in the corner brings you back.', {r: {priest: 'A quiet way to go through the Mass before you celebrate it.'}}],
+      ['#jump', 'Jump to a part', 'Every part of the Mass, in order. The bar stays at the top as you scroll and marks the part you are reading.', {tap: '#jump a', at: '#jump a:nth-of-type(2)', hint: 'Try it: tap a part', ok: 'Straight there.'}],
+      ['#mass .part .chant', 'Read a chant’s English', 'With Reading set to Latin, tap a passage to show its English underneath, and tap it again to hide it.', {when: enTap, r: {pews: 'In the pews, the people’s answers keep their notes, so that you can sing them; what the priest sings is shown as words.'}}],
       ['#mass details.rx, #mass .o-rub', 'Open a rubric', 'The red lines are the Missal’s directions. Tap one to read the whole rule, with the book and page it comes from.'],
-      ['.tm-chip', 'The Mass’s settings', 'Top right: this Mass’s settings. Low, Sung, Solemn or Conventual; another Mass for the day (a votive, a requiem); who is present; the Kyriale and Credo; your province and house.'],
-      ['#usBtn', 'The site’s settings', 'This gear is always here: settings for the whole site. Who you are, language, text size, animations, the calendar, the Office, booklets, the app and offline, and this tour again.']]},
+      ['.tm-chip', 'This Mass’s settings', 'Top right: Low, Sung, Solemn or Conventual; another Mass of the day (a votive, a requiem); who is present; the Kyriale and Credo; your province and house.'],
+      ['#usBtn', 'Settings for the whole site', 'The gear is on every page: who you are, language, text size, the calendar, night and animations, the app and offline, and this tour again.']]},
     {id: 'office', name: 'The Office', url: function () { return 'office.html'; }, test: /office\.html$/, steps: [
-      ['.hours', 'Choose an Hour', 'Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline: tap one. The page opens at the Hour of the clock.'],
-      ['.day-title', 'The Office of the day', 'The feast and its rank, from the Dominican breviary. Change the day with the arrows above, as on the Mass.'],
-      ['#office', 'Pray it', 'Hymns, psalms and antiphons in order, with their chant and the psalm tones, and the English when you want it.'],
-      ['.tm-chip', 'The Office’s settings', 'Top right: the breviary (1954 or 1909), Latin or English, the chant in notes, the officiant’s parts, and the day.']]},
+      ['.hours', 'Choose an Hour', 'Matins, Lauds, Prime, Terce, Sext, None, Vespers and Compline. The page opens at the Hour for this time of day; tap another to pray it instead.', {r: {friar: 'Every Hour from the Dominican breviary, in its 1954 or 1909 form (in the Office’s settings).'}, tap: '#hours button', at: '#hours [data-h="Vespera"]', hint: 'Try it: tap Vespers', ok: 'Vespers, ready to pray.'}],
+      ['.day-title', 'The Office of the day', 'The feast and its rank, from the Dominican breviary. The arrows above change the day, as on the Mass.'],
+      ['#office', 'Pray it', 'The hymns, psalms and antiphons in order, with their chant and the psalm tones, and the English whenever you want it.'],
+      ['.tm-chip', 'The Office’s settings', 'Top right: the breviary (1954 or 1909), Latin or English, the chant in notes, and the officiant’s parts.']]},
     {id: 'book', name: 'Booklets', url: function () { return 'booklet.html'; }, test: /booklet\.html$/, steps: [
       ['.bld-date', 'Pick the day', 'Choose the day, then the Mass if there is more than one.'],
-      ['.bld-books', 'Print a booklet', 'The choir book, the priest’s missal, the people’s booklet and the chanted readings. Tap a name to see it; Print / PDF to print or save it. Each shows its pages and a ✓ when every page fits.'],
+      ['.bld-books', 'Four booklets for each Mass', 'The choir book, the priest’s missal, the people’s booklet and the chanted readings. Tap a name to see it, or Print / PDF to print or save it. A ✓ shows when every page fits.', {r: {choir: 'Yours is the Choir Book: the chants in square notation, the propers, the Ordinary and the responses.', priest: 'Yours is the Priest’s Missal: the Order of Mass with the propers and the rubrics in red.', pews: 'Yours is the People’s Booklet: the whole Mass in Latin and English.'}}],
       ['.bld-pall', 'Print them all', 'One tap prints every booklet, one after another.'],
-      ['.bld-frame', 'See it first', 'The pages exactly as they will print. The options on the left (design, paper, rubrics, the Canon) change it at once.']]},
+      ['.bld-frame', 'See it before you print', 'The pages exactly as they will print. The options beside it (design, paper, rubrics, the Canon) change it as you choose.']]},
     {id: 'lib', name: 'The library', url: function () { return 'library.html'; }, test: /library\.html$/, steps: [
       ['.lib-nav', 'Everything to look up', 'The chants, the psalm tones, the rubrics of the Missal, the Cæremoniale, the Processionarium, the priest’s prayers and Holy Week.'],
-      ['.lbx-q', 'Find a chant', 'Type a few words of a chant, a day or a saint, in Latin or English.'],
-      ['.lbx-groups', 'Narrow it down', 'Mass propers, the Ordinary, hymns, the Office; then the time of the year, the mode and the book.'],
+      ['.lbx-q', 'Find a chant', 'Type a few words of a chant, a day or a saint, in Latin or English.', {demo: ['Puer natus', 'Puer natus est nobis · Introit']}],
+      ['.lbx-groups', 'Narrow it down', 'Mass propers, the Ordinary, hymns or the Office; then the time of year, the mode and the book.', {tap: '.lbx-g', at: '.lbx-g:nth-of-type(4)', hint: 'Try it: tap Hymns', ok: 'Only the hymns now.'}],
       ['.lbx-item', 'Open a chant', 'Its score, its English, the days it is sung, and a button to print it.'],
-      ['.srch-btn', 'Search from any page', 'Tap the magnifying glass (or ⌘K / Ctrl K) and type in English or Latin; a typo is forgiven.'],
-      ['.report-btn', 'Report a mistake', 'Tap “Report an error” at the foot of any page to write to us.'],
-      [null, 'That’s the tour', 'You can play it again any time from Settings, or from the foot of Today. May it serve your prayer.']]}];
+      ['.srch-btn', 'Search from any page', 'The magnifying glass at the top (or ⌘K, Ctrl K) searches the whole site in English or Latin, and forgives a typo.'],
+      ['.report-btn', 'Report a mistake', '“Report an error” at the foot of every page writes to us about anything wrong in a text, a chant, a rubric or the calendar.'],
+      [null, 'That’s the tour', 'You can take it again, or change your starting choices, any time in Settings. May it serve your prayer.']]}];
   function tState() { try { return JSON.parse(sessionStorage.getItem('tour') || 'null'); } catch (e) { return null; } }
   function tSave(o) { try { if (o) sessionStorage.setItem('tour', JSON.stringify(o)); else sessionStorage.removeItem('tour'); } catch (e) {} }
   function pageIdx() { var p = location.pathname; for (var i = 0; i < TPAGES.length; i++) if (TPAGES[i].test.test(p)) return i; return -1; }
@@ -180,35 +189,76 @@
       Array.prototype.forEach.call(document.querySelectorAll('dialog[open]'), function (d) { try { d.close(); } catch (e) {} if (d.classList.contains('new-dlg')) d.remove(); });
       var P = TPAGES[pi];
       var vis = function (sel) { if (!sel) return null; var els = document.querySelectorAll(sel); for (var i = 0; i < els.length; i++) { var r = els[i].getBoundingClientRect(); if (r.width > 4 && r.height > 4 && getComputedStyle(els[i]).visibility !== 'hidden') return els[i]; } return null; };
-      var steps = P.steps.filter(function (t) { return !t[0] || vis(t[0]); });
+      var steps = P.steps.filter(function (t) { return (!t[0] || vis(t[0])) && !(t[3] && t[3].when && !t[3].when()); });
       var total = TPAGES.length;
       var hero = '<svg class="tour-hero" viewBox="0 0 240 64" aria-hidden="true">' + [14, 24, 34, 44].map(function (y, k) { return '<line x1="8" x2="232" y1="' + y + '" y2="' + y + '" style="animation-delay:' + (k * 90) + 'ms"/>'; }).join('') +
         '<path class="tc" d="M14 18h6v4h-3v14h3v4h-6z" style="animation-delay:380ms"/>' +
         [[48, 34], [72, 29], [92, 24], [112, 29], [140, 19], [160, 24], [184, 29], [208, 34]].map(function (n, k) { return '<rect x="' + n[0] + '" y="' + (n[1] - 4) + '" width="10" height="8" rx="1.5" style="animation-delay:' + (520 + k * 140) + 'ms"/>'; }).join('') + '</svg>';
       var root = document.createElement('div'); root.className = 'tour hide-print' + (fromCurtain ? ' from-curtain' : ''); root.setAttribute('role', 'dialog'); root.setAttribute('aria-label', 'Tour of the site');
-      root.innerHTML = '<div class="tour-spot"></div><div class="tour-card" aria-live="polite">' + hero + '<p class="tour-n"></p><h2></h2><p class="tour-t"></p>' +
-        '<div class="tour-pages"></div><div class="tour-dots"></div><div class="tour-row"><button type="button" class="tour-skip">End tour</button><span></span><button type="button" class="tour-back">Back</button><button type="button" class="tour-next">Next</button></div></div>';
+      root.innerHTML = '<div class="tour-spot"></div><span class="tour-tap" aria-hidden="true"></span><div class="tour-card" aria-live="polite"><div class="tour-in">' + hero + '<p class="tour-n"></p><h2></h2><p class="tour-t"></p><p class="tour-you"></p>' +
+        '<div class="tour-demo" aria-hidden="true"><div class="tour-demo-box"><svg width="15" height="15" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg><span class="tour-demo-q"></span><i class="tour-caret"></i></div><div class="tour-demo-res"><span class="tour-demo-a">→</span><span class="tour-demo-r"></span></div></div>' +
+        '<p class="tour-try"><span class="tour-try-i" aria-hidden="true"></span><span class="tour-try-t"></span></p>' +
+        '<div class="tour-pages"></div><div class="tour-dots"></div><div class="tour-row"><button type="button" class="tour-skip">End tour</button><span></span><button type="button" class="tour-back">Back</button><button type="button" class="tour-next">Next</button></div></div></div>';
       document.body.appendChild(root);
       // where in the site: the pages of the tour, this one marked
       var pg = root.querySelector('.tour-pages');
       TPAGES.forEach(function (x, k) { var sp = document.createElement('span'); sp.textContent = x.name; if (k === pi) sp.className = 'on'; else if (k < pi) sp.className = 'done'; pg.appendChild(sp); });
-      var spot = root.querySelector('.tour-spot'), card = root.querySelector('.tour-card'), i = Math.min(si, steps.length - 1);
+      var spot = root.querySelector('.tour-spot'), card = root.querySelector('.tour-card'), inner = root.querySelector('.tour-in'), tap = root.querySelector('.tour-tap'), i = Math.min(si, steps.length - 1);
+      var nextB = root.querySelector('.tour-next'), tryP = root.querySelector('.tour-try'), demo = root.querySelector('.tour-demo');
       steps.forEach(function () { root.querySelector('.tour-dots').appendChild(document.createElement('i')); });
+      var reduce = function () { return document.documentElement.classList.contains('no-anim') || !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); };
+      // (5 Dec 2026, "animated better and more natural"): the light and the card move on springs, not on fixed curves. A spring
+      // keeps its speed when it is sent somewhere new halfway (the page scrolled under it, a quick Next), eases in and out by
+      // itself, and settles with the least overshoot; the card's spring is a little softer, so it follows the light. Its
+      // height moves too, so a longer text grows the card instead of jumping it.
+      var Spring = function (el, k, c, rest) { this.el = el; this.k = k; this.c = c; this.x = {}; this.v = {}; this.t = {}; this.raf = 0; this.rest = rest; };
+      Spring.prototype.to = function (t, o) {
+        var me = this, far = false; o = o || {};
+        Object.keys(t).forEach(function (q) { me.t[q] = t[q]; if (me.x[q] == null || o.jump || reduce()) { me.x[q] = t[q]; me.v[q] = 0; } else if (Math.abs(me.x[q] - t[q]) > 0.5) far = true; });
+        me.kk = o.k || me.k; me.cc = o.c || me.c; me.paint();
+        if (far) { me.went = true; if (!me.raf) { me.last = performance.now(); me.raf = requestAnimationFrame(function f(now) { me.step(now, f); }); } }
+      };
+      Spring.prototype.step = function (now, f) {
+        var me = this, dt = Math.min(0.05, Math.max(0, (now - me.last) / 1000)), n = Math.max(1, Math.ceil(dt * 240)), h = dt / n, live = false; me.last = now;
+        Object.keys(me.t).forEach(function (q) {
+          var x = me.x[q], v = me.v[q] || 0, t = me.t[q];
+          for (var j = 0; j < n; j++) { v += (-me.kk * (x - t) - me.cc * v) * h; x += v * h; }
+          if (Math.abs(x - t) < 0.3 && Math.abs(v) < 4) { x = t; v = 0; } else live = true;
+          me.x[q] = x; me.v[q] = v;
+        });
+        me.paint();
+        if (live) me.raf = requestAnimationFrame(f); else { me.raf = 0; if (me.went) { me.went = false; if (me.rest) me.rest(); } }
+      };
+      Spring.prototype.paint = function () { var me = this; Object.keys(me.x).forEach(function (q) { me.el.style[q] = (q === 'width' || q === 'height' ? Math.max(0, me.x[q]) : me.x[q]) + 'px'; }); };
+      Spring.prototype.stop = function () { cancelAnimationFrame(this.raf); this.raf = 0; };
+      var landT = 0;
+      var sSpot = new Spring(spot, 170, 24, function () { if (!shown) return; spot.classList.remove('moving'); void spot.offsetWidth; spot.classList.add('land'); });
+      var sCard = new Spring(card, 140, 22);
       // (4 Dec 2026, reliability, Joseph: "make the tour reliable"): the light waits until the page has stopped scrolling,
       // follows the thing it shows when the page moves under it (a scroll, a part drawn late, a turned phone), keeps clear
       // of the bars at the top and foot of the page, and leaves room for the card under a tall part
-      var shown = true, cur = null, busy = false, seq = 0, last = '', drawn = '';
+      var shown = true, cur = null, busy = false, seq = 0, last = '', cardH = 0, tryOn = null;
       var follow = setInterval(function () {
         if (!shown || busy || !cur) return;
         if (!cur.isConnected) { cur = vis(steps[i][0]); if (!cur) return; }
         var r = cur.getBoundingClientRect();
         if (Math.round(r.left) + ',' + Math.round(r.top) + ',' + Math.round(r.width) + ',' + Math.round(r.height) !== last) draw(true);
-      }, 120);
+      }, 100);
+      // a step to try: the light lets that one thing through (the page under it can still be scrolled), and nothing else
+      var guard = function (e) {
+        if (!tryOn || !shown) return;
+        var t = e.target;
+        if (card.contains(t)) return;
+        var hit = t && t.closest && t.closest(tryOn.tap);
+        if (hit) { var my = seq; setTimeout(function () { if (my === seq) did(); }, 450); return; }
+        e.preventDefault(); e.stopPropagation();
+      };
+      document.addEventListener('click', guard, true);
       var close = function (done) { if (done) { try { localStorage.setItem('tourDone', '1'); } catch (e) {} tSave(null); }
-        shown = false; clearInterval(follow); clearTimeout(landT);
-        var sr = spot.getBoundingClientRect(); spot.classList.remove('track', 'land');
-        spot.style.cssText = 'left:' + (sr.left + sr.width / 2) + 'px;top:' + (sr.top + sr.height / 2) + 'px;width:0;height:0';   // drawn in to its middle
-        root.classList.add('out'); setTimeout(function () { root.remove(); }, 450); document.removeEventListener('keydown', key); window.removeEventListener('resize', onResize); };
+        shown = false; seq++; clearInterval(follow); clearTimeout(landT); document.removeEventListener('click', guard, true);
+        var sr = spot.getBoundingClientRect(); spot.classList.remove('land'); root.classList.remove('try');
+        sSpot.to({left: sr.left + sr.width / 2, top: sr.top + sr.height / 2, width: 0, height: 0}, {k: 260, c: 32});   // drawn in to its middle
+        root.classList.add('out'); setTimeout(function () { sSpot.stop(); sCard.stop(); root.remove(); }, 450); document.removeEventListener('keydown', key); window.removeEventListener('resize', onResize); };
       // what covers the page at its top (the header, the bar of parts) or its foot (the tab bar): fixed or sticky, not holding t
       var cover = function (t, atFoot) {
         var vw = window.innerWidth, vh = window.innerHeight, y = atFoot ? vh - 2 : 2, edge = atFoot ? vh : 0;
@@ -243,13 +293,33 @@
           if (still >= 5 || ++n > 150) then(); else requestAnimationFrame(tick);
         })();
       };
+      // the card's own height for its new words (measured with its height let go, then put back, so that it can move)
+      var measure = function (w) {
+        var hNow = card.style.height; card.style.height = 'auto'; card.style.width = w + 'px';
+        var hh = card.offsetHeight; card.style.height = hNow; return hh || 220;
+      };
+      // the finger on a step to try: a soft press over the thing to tap
+      var tapAt = function () {
+        if (!tryOn || !shown) { tap.classList.remove('on'); return; }
+        var a = vis(tryOn.at) || vis(tryOn.tap); if (!a) { tap.classList.remove('on'); return; }
+        var r = a.getBoundingClientRect(), vw = window.innerWidth;
+        // off the side of a row that scrolls across (the Hours on a phone): the row brought round to it first
+        if (r.left < 4 || r.right > vw - 4) {
+          var sx = a.parentElement; while (sx && sx !== document.body && !(sx.scrollWidth > sx.clientWidth + 4)) sx = sx.parentElement;
+          if (sx && sx !== document.body && !tryOn.rolled) { tryOn.rolled = true; var sr0 = sx.getBoundingClientRect();
+            try { sx.scrollBy({left: r.left + r.width / 2 - (sr0.left + sr0.width / 2), behavior: reduce() ? 'auto' : 'smooth'}); } catch (e) { sx.scrollLeft += r.left - sr0.left; }
+            var my = seq; setTimeout(function () { if (my === seq) tapAt(); }, 450); return; }
+        }
+        tap.style.left = (r.left + r.width / 2) + 'px'; tap.style.top = (r.top + r.height / 2) + 'px'; tap.classList.add('on');
+      };
       var draw = function (track) {
         var t = cur; if (!t) return;
         var r2 = t.getBoundingClientRect(), vw = window.innerWidth, vh = window.innerHeight, pad = 8;
         last = Math.round(r2.left) + ',' + Math.round(r2.top) + ',' + Math.round(r2.width) + ',' + Math.round(r2.height);
         var h = Math.min(r2.height, vh * 0.42);   // a great block (the Office, the preview): its top only
         var cw = Math.min(360, vw - 24);
-        card.style.width = cw + 'px'; var ch = card.offsetHeight || 220;
+        if (!track || !cardH) cardH = measure(cw);
+        var ch = cardH;
         var below = r2.top + h + pad + 14 + ch < vh - 8, above = r2.top - pad - 14 - ch > 8;
         var right = r2.right + 20 + cw < vw, left0 = r2.left - 20 - cw > 0;
         // a tall part with no room beside it: the light shows less of it, and the card goes under
@@ -259,48 +329,75 @@
         // beside it, where there is no room above or below (a tall column): to the right, or the left
         if (!below && !above) { if (right) { left = r2.right + 20; top = Math.min(Math.max(12, r2.top), vh - ch - 12); } else if (left0) { left = r2.left - 20 - cw; top = Math.min(Math.max(12, r2.top), vh - ch - 12); } }
         top = Math.min(Math.max(12, top), vh - ch - 12);
-        spot.classList.toggle('track', !!track); card.classList.toggle('track', !!track);
-        var s = 'left:' + (r2.left - pad) + 'px;top:' + (r2.top - pad) + 'px;width:' + (r2.width + 2 * pad) + 'px;height:' + (h + 2 * pad) + 'px';
-        var c = 'left:' + left + 'px;top:' + top + 'px;width:' + cw + 'px';
-        if (s + c !== drawn) { spot.style.cssText = s; card.style.cssText = c; drawn = s + c; if (!track) moved(); }
+        card.style.width = cw + 'px';
+        // following the page as it moves: a stiff spring, so the light stays on it; a new step: the softer, gliding one
+        var o = track ? {k: 900, c: 60} : null;
+        sSpot.to({left: r2.left - pad, top: r2.top - pad, width: r2.width + 2 * pad, height: h + 2 * pad}, o);
+        sCard.to({left: left, top: top, height: ch}, o);
+        if (!track) moved();
+        tapAt();
       };
       // the light while it glides, and once it has landed (a ring that settles, then breathes: style.css)
-      var landT = 0;
-      var moved = function () {
-        spot.classList.remove('land'); spot.classList.add('moving'); clearTimeout(landT);
-        landT = setTimeout(function () { spot.classList.remove('moving'); void spot.offsetWidth; spot.classList.add('land'); }, 560);
+      var moved = function () { spot.classList.remove('land'); spot.classList.add('moving'); };
+      // a search typed in the card, letter by letter, and what it finds
+      var typeDemo = function (dm) {
+        var q = demo.querySelector('.tour-demo-q'), res = demo.querySelector('.tour-demo-r'), my = seq, k = 0;
+        demo.classList.remove('found'); q.textContent = ''; res.textContent = dm[1];
+        if (reduce()) { q.textContent = dm[0]; demo.classList.add('found'); return; }
+        setTimeout(function tick() {
+          if (my !== seq || !shown) return;
+          q.textContent = dm[0].slice(0, ++k);
+          if (k < dm[0].length) setTimeout(tick, 55 + Math.random() * 70); else setTimeout(function () { if (my === seq) demo.classList.add('found'); }, 350);
+        }, 750);
+      };
+      // a step tried: a word of thanks, then on by itself
+      var did = function () {
+        if (!tryOn) return;
+        var my = seq;
+        tryP.querySelector('.tour-try-t').textContent = tryOn.ok || 'That’s it.';
+        tryP.classList.add('did'); tap.classList.remove('on'); nextB.textContent = 'Next'; nextB.classList.remove('quiet');
+        tryOn = null; root.classList.remove('try');
+        setTimeout(function () { if (my === seq && shown) go(i + 1); }, 1700);
       };
       var place = function () {
-        var st = steps[i], vw = window.innerWidth, vh = window.innerHeight;
+        var st = steps[i], vw = window.innerWidth, vh = window.innerHeight, opt = st[3] || {};
         seq++; busy = false;
         tSave({p: pi, s: i});
         card.querySelector('.tour-n').textContent = P.name + ' · ' + (i + 1) + ' of ' + steps.length;
         card.querySelector('h2').textContent = st[1]; card.querySelector('.tour-t').textContent = st[2];
+        var you = card.querySelector('.tour-you'), yt = opt.r && opt.r[myRole()]; you.textContent = yt || ''; you.hidden = !yt;
         Array.prototype.forEach.call(root.querySelectorAll('.tour-dots i'), function (d0, k) { d0.classList.toggle('on', k === i); d0.classList.toggle('past', k < i); });
         root.querySelector('.tour-back').hidden = i === 0 && pi === 0;
         var last1 = i === steps.length - 1;
-        root.querySelector('.tour-next').textContent = last1 ? (pi < total - 1 ? 'Next: ' + TPAGES[pi + 1].name + ' ›' : 'Finish') : (i === 0 && pi === 0 ? 'Start the tour' : 'Next');
-        card.classList.remove('in'); void card.offsetWidth; card.classList.add('in');
-        cur = vis(st[0]); drawn = '';
+        nextB.textContent = last1 ? (pi < total - 1 ? 'Next: ' + TPAGES[pi + 1].name + ' ›' : 'Finish') : (i === 0 && pi === 0 ? 'Start the tour' : 'Next');
+        nextB.classList.remove('quiet');
+        // a search shown in the card; a thing to try on the page
+        demo.hidden = !opt.demo; if (opt.demo) typeDemo(opt.demo);
+        tryOn = opt.tap && vis(opt.tap) ? opt : null;
+        tryP.hidden = !tryOn; tryP.classList.remove('did'); root.classList.toggle('try', !!tryOn);
+        if (tryOn) { tryP.querySelector('.tour-try-t').textContent = opt.hint; if (!last1) { nextB.textContent = 'Skip'; nextB.classList.add('quiet'); } }
+        tap.classList.remove('on');
+        inner.classList.remove('in'); void inner.offsetWidth; inner.classList.add('in');
+        cur = vis(st[0]);
         if (!cur) {
-          // nothing to show: the light draws in to the middle, the card comes to the middle (in pixels, so that it glides there)
-          spot.classList.remove('track'); card.classList.remove('track'); card.classList.add('mid');
-          var mw = Math.min(380, vw - 24); card.style.width = mw + 'px'; var mh = card.offsetHeight || 300;
-          spot.style.cssText = 'left:' + vw / 2 + 'px;top:' + vh / 2 + 'px;width:0;height:0';
-          card.style.cssText = 'left:' + (vw - mw) / 2 + 'px;top:' + Math.max(12, (vh - mh) / 2) + 'px;width:' + mw + 'px';
+          // nothing to show: the light draws in to the middle, the card comes to the middle
+          card.classList.add('mid');
+          var mw = Math.min(380, vw - 24), mh = cardH = measure(mw);
+          card.style.width = mw + 'px';
+          sSpot.to({left: vw / 2, top: vh / 2, width: 0, height: 0});
+          sCard.to({left: (vw - mw) / 2, top: Math.max(12, (vh - mh) / 2), height: mh});
           return;
         }
         card.classList.remove('mid');
         var t = cur, r = t.getBoundingClientRect(), topC = cover(t, false), footC = cover(t, true), room = vh - topC - footC;
         var tall = r.height > room * 0.5;
         if (r.top < topC + 4 || r.top > topC + room * 0.55 || (!tall && r.bottom > vh - footC - 4)) {
-          busy = true;
+          busy = true; moved();
           // to just under the bars at the top (a tall part), or the middle of what is left between the bars
           var want = tall ? topC + 14 : topC + Math.max(14, (room - r.height) / 2);
           // (a long way, as to the foot of the library: at once, not a long glide past everything)
-          var reduce = document.documentElement.classList.contains('no-anim') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
           var sc = t.parentElement; while (sc && sc !== document.body && !(sc.scrollHeight > sc.clientHeight + 4 && /(auto|scroll)/.test(getComputedStyle(sc).overflowY))) sc = sc.parentElement;
-          try { (sc && sc !== document.body ? sc : window).scrollBy({top: r.top - want, behavior: reduce || Math.abs(r.top - want) > vh * 1.5 ? 'auto' : 'smooth'}); } catch (e) { window.scrollBy(0, r.top - want); }
+          try { (sc && sc !== document.body ? sc : window).scrollBy({top: r.top - want, behavior: reduce() || Math.abs(r.top - want) > vh * 1.5 ? 'auto' : 'smooth'}); } catch (e) { window.scrollBy(0, r.top - want); }
           settle(t, function () {
             // a page that grew while it scrolled (more of a list drawn): once more, at once
             var r3 = t.getBoundingClientRect();
@@ -316,28 +413,150 @@
           else draw(false);
         }
       };
-      var onResize = function () { if (!shown) return; if (cur) draw(false); };
+      var onResize = function () { if (!shown) return; if (cur) draw(false); else place(); };
       var nextPage = function () {
         if (pi >= total - 1) { close(true); return; }
-        tSave({p: pi + 1, s: 0});
+        tSave({p: pi + 1, s: 0}); seq++; tryOn = null; tap.classList.remove('on');
         root.classList.add('leave');
         curtain(TPAGES[pi + 1].name, function () { location.href = TPAGES[pi + 1].url(); });
       };
       var prevPage = function () { if (pi === 0) return; tSave({p: pi - 1, s: 99}); curtain(TPAGES[pi - 1].name, function () { location.href = TPAGES[pi - 1].url(); }); };
-      var go = function (n) { if (n >= steps.length) { nextPage(); return; } if (n < 0) { prevPage(); return; } i = n; place(); };
-      var key = function (e) { if (e.key === 'Escape') close(true); else if (e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); go(i + 1); } else if (e.key === 'ArrowLeft') go(i - 1); };
-      root.querySelector('.tour-next').addEventListener('click', function () { go(i + 1); });
+      var go = function (n) { if (!shown) return; if (n >= steps.length) { nextPage(); return; } if (n < 0) { prevPage(); return; } i = n; place(); };
+      var key = function (e) { if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return; if (e.key === 'Escape') close(true); else if (e.key === 'ArrowRight' || e.key === 'Enter') { e.preventDefault(); go(i + 1); } else if (e.key === 'ArrowLeft') go(i - 1); };
+      nextB.addEventListener('click', function () { go(i + 1); });
       root.querySelector('.tour-back').addEventListener('click', function () { go(i - 1); });
       root.querySelector('.tour-skip').addEventListener('click', function () { close(true); });
       document.addEventListener('keydown', key); window.addEventListener('resize', onResize);
-      spot.style.cssText = 'left:' + window.innerWidth / 2 + 'px;top:' + window.innerHeight / 2 + 'px;width:0;height:0';
+      sSpot.to({left: window.innerWidth / 2, top: window.innerHeight / 2, width: 0, height: 0}, {jump: true});
       card.classList.add('first'); setTimeout(function () { card.classList.remove('first'); }, 700);
-      requestAnimationFrame(function () { root.classList.add('on'); go(i); setTimeout(function () { root.querySelector('.tour-next').focus(); }, 60); });
+      requestAnimationFrame(function () { root.classList.add('on'); go(i); setTimeout(function () { nextB.focus(); }, 60); });
     },
     // a button that plays it again (Settings, Today)
     button: function (cls) { var b = document.createElement('button'); b.type = 'button'; b.className = cls || 'tour-again'; b.textContent = 'Take the tour'; b.addEventListener('click', function () {
       var sh = document.getElementById('sheet'); if (sh && !sh.hidden) { var x = document.getElementById('sheetX'); if (x) x.click(); }
       setTimeout(OPTour.start, 250); }); return b; }
+  };
+  // ---- the welcome (Joseph, 5 Dec 2026: "On first open as well, the user should get some default options to set defaults.
+  // Make it look inviting and functional"; "The welcome screen should have a Who am I option"): on the first visit, before
+  // the tour, a few choices that set the site up for the reader: who they are, how it reads, the calendar. Each is kept under
+  // the name the pages already read (role, enMode, textSize, calendar), so it is the same choice as the Mass's "I am" and
+  // the site's Settings, where it can be changed again (Settings, Help: "Starting choices" opens this once more).
+  var OPWelcome = window.OPWelcome = {
+    open: function (first) {
+      if (document.querySelector('.wel') || window.self !== window.top) return;
+      Array.prototype.forEach.call(document.querySelectorAll('dialog[open]'), function (d) { try { d.close(); } catch (e) {} if (d.classList.contains('new-dlg')) d.remove(); });
+      var fb = document.getElementById('fbCard'); if (fb) fb.remove();
+      var get = function (k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } };
+      var put = function (k, v) { try { if (v) localStorage.setItem(k, v); else localStorage.removeItem(k); } catch (e) {} };
+      var was = {cal: get('calendar'), en: get('enMode')};
+      var html = document.documentElement;
+      var ico = function (p) { return '<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' + p + '</svg>'; };
+      // the four of the Mass's "I am" (js/pages.js), in its words
+      var ROLES = [['priest', 'Priest', 'The whole Mass with its rubrics', ico('<path d="M6.5 3.5h11c0 5.5-2.5 8.5-5.5 8.5s-5.5-3-5.5-8.5z"/><path d="M12 12v7M8 20.5h8"/>')],
+        ['choir', 'Choir', 'The sung propers, in order', ico('<path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="16.5" cy="16" r="2.5"/>')],
+        ['pews', 'In the pews', 'Sing the Ordinary and responses; read the rest', ico('<path d="M5 9.5h14M6 9.5v10M18 9.5v10M5 14.5h14M7 9.5V5.5h10v4"/>')],
+        ['friar', 'Friar', 'The Mass with the friars’ rubrics', ico('<path d="M3.5 5.5h6a2.5 2.5 0 0 1 2.5 2.5v12a2 2 0 0 0-2-2H3.5zM20.5 5.5h-6A2.5 2.5 0 0 0 12 8v12a2 2 0 0 1 2-2h6.5z"/>')]];
+      var hero = '<svg class="tour-hero" viewBox="0 0 240 64" aria-hidden="true">' + [14, 24, 34, 44].map(function (y, k) { return '<line x1="8" x2="232" y1="' + y + '" y2="' + y + '" style="animation-delay:' + (200 + k * 90) + 'ms"/>'; }).join('') +
+        '<path class="tc" d="M14 18h6v4h-3v14h3v4h-6z" style="animation-delay:580ms"/>' +
+        [[48, 34], [72, 29], [92, 24], [112, 29], [140, 19], [160, 24], [184, 29], [208, 34]].map(function (n, k) { return '<rect x="' + n[0] + '" y="' + (n[1] - 4) + '" width="10" height="8" rx="1.5" style="animation-delay:' + (720 + k * 120) + 'ms"/>'; }).join('') + '</svg>';
+      var seg = function (cls, opts) { return '<div class="wel-seg ' + cls + '" role="radiogroup">' + opts.map(function (o) { return '<button type="button" role="radio" data-v="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>'; };
+      var root = document.createElement('div'); root.className = 'wel hide-print'; root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true'); root.setAttribute('aria-labelledby', 'welT');
+      root.innerHTML = '<div class="wel-card"><div class="wel-top"><button type="button" class="wel-back" aria-label="Back"><svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2 2 8l6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
+        '<div class="wel-dots"><i></i><i></i><i></i><i></i></div><button type="button" class="wel-skip">Skip</button></div><div class="wel-view"><div class="wel-track">' +
+        // 1: welcome, and who you are
+        '<section class="wel-p">' + hero + '<p class="wel-k">Welcome to</p><h2 id="welT" class="wel-h">Dominican Rite</h2>' +
+          '<p class="wel-t">The Mass, the Divine Office and the chant of the Order of Preachers, for every day of the year. Three quick choices, and the site opens the way you need it.</p>' +
+          '<h3 class="wel-q">I am</h3><div class="wel-roles" role="radiogroup" aria-label="I am">' + ROLES.map(function (r) { return '<button type="button" role="radio" data-v="' + r[0] + '">' + r[3] + '<b>' + r[1] + '</b><small>' + r[2] + '</small></button>'; }).join('') + '</div>' +
+          '<button type="button" class="wel-link wel-unsure">Not sure yet: choose later</button></section>' +
+        // 2: how it reads
+        '<section class="wel-p"><p class="wel-k">Step 2 of 3</p><h2 class="wel-h">How should it read?</h2>' +
+          '<h3 class="wel-q">Language</h3>' + seg('wel-lang', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']]) +
+          '<h3 class="wel-q">Text size</h3>' + seg('wel-size', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']]) +
+          '<div class="wel-sample" aria-live="polite"><p class="wel-la" lang="la">Dóminus vobíscum. <span class="r">℟.</span> Et cum spíritu tuo.</p><p class="wel-en">The Lord be with you. <span class="r">℟.</span> And with thy spirit.</p><p class="wel-hint">Tap the Latin to see the English</p></div>' +
+          '<button type="button" class="wel-go">Continue</button></section>' +
+        // 3: the calendar
+        '<section class="wel-p"><p class="wel-k">Step 3 of 3</p><h2 class="wel-h">Which calendar?</h2>' +
+          '<p class="wel-t">Today’s feast, the Mass and the Office all follow it.</p><div class="wel-cal" role="radiogroup" aria-label="Calendar">' +
+          '<button type="button" role="radio" data-v="1960"><b>1960</b><small>The reformed calendar of 1960</small></button>' +
+          '<button type="button" role="radio" data-v="1939"><b>1939</b><small>The Dominican calendar of 1939</small></button></div>' +
+          '<button type="button" class="wel-go">Continue</button></section>' +
+        // 4: all set
+        '<section class="wel-p wel-end"><div class="wel-seal" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>' +
+          '<h2 class="wel-h">You’re all set</h2><div class="wel-sum"></div>' +
+          '<p class="wel-t">A two-minute tour shows you round, and lets you try things as you go. You can change any of these in Settings, the gear at the top of every page.</p>' +
+          '<button type="button" class="wel-go wel-tour">Take the tour</button><button type="button" class="wel-link wel-explore">Start exploring</button></section>' +
+        '</div></div></div>';
+      document.body.appendChild(root);
+      var card = root.querySelector('.wel-card'), view = root.querySelector('.wel-view'), track = root.querySelector('.wel-track'), panels = root.querySelectorAll('.wel-p'), p = 0, busy = false;
+      var mark = function (g, v) { Array.prototype.forEach.call(g.querySelectorAll('[data-v]'), function (b) { var on = b.getAttribute('data-v') === v; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); }); };
+      var langG = root.querySelector('.wel-lang'), sizeG = root.querySelector('.wel-size'), roleG = root.querySelector('.wel-roles'), calG = root.querySelector('.wel-cal'), sample = root.querySelector('.wel-sample');
+      var showLang = function (v) { sample.setAttribute('data-l', v); sample.classList.remove('shown'); };
+      mark(roleG, get('role')); mark(langG, get('enMode') || 'tap'); mark(sizeG, get('textSize')); mark(calG, get('calendar') === '1939' ? '1939' : '1960');
+      showLang(get('enMode') || 'tap'); sample.setAttribute('data-s', get('textSize'));
+      // the panel, and the card's height to it (both glide: style.css)
+      var show = function (n, instant) {
+        p = Math.max(0, Math.min(panels.length - 1, n));
+        Array.prototype.forEach.call(panels, function (x, k) { x.classList.toggle('on', k === p); x.setAttribute('aria-hidden', String(k !== p)); x.inert = k !== p; });
+        if (p === 3) summary();
+        track.style.transform = 'translateX(' + (-100 * p) + '%)';
+        fit();
+        Array.prototype.forEach.call(root.querySelectorAll('.wel-dots i'), function (d0, k) { d0.classList.toggle('on', k === p); d0.classList.toggle('past', k < p); });
+        root.querySelector('.wel-back').classList.toggle('on', p > 0 && p < 3);
+        root.querySelector('.wel-skip').classList.toggle('on', p < 3);
+        if (!instant) setTimeout(function () { card.focus({preventScroll: true}); }, 420);
+      };
+      // the card as tall as the panel shown, now and whenever that panel grows (larger text, the English shown)
+      var fit = function () { view.style.height = panels[p].offsetHeight + 'px'; };
+      if (window.ResizeObserver) { var ro = new ResizeObserver(function () { if (root.isConnected) fit(); }); Array.prototype.forEach.call(panels, function (x) { ro.observe(x); }); }
+      var summary = function () {
+        var r = get('role'), rn = (ROLES.filter(function (x) { return x[0] === r; })[0] || [])[1];
+        var en = {tap: 'Latin', both: 'Latin and English', en: 'English'}[get('enMode') || 'tap'];
+        var ts = {'': 'Normal text', l: 'Large text', xl: 'Larger text'}[get('textSize')] || 'Normal text';
+        var cal = (get('calendar') === '1939' ? '1939' : '1960') + ' calendar';
+        var box = root.querySelector('.wel-sum'); box.innerHTML = '';
+        [rn ? 'I am: ' + rn : 'Part: choose later', en, ts, cal].forEach(function (t, k) { var s = document.createElement('span'); s.textContent = t; s.style.animationDelay = (250 + k * 70) + 'ms'; box.appendChild(s); });
+      };
+      var next = function (wait) { if (busy) return; busy = true; setTimeout(function () { busy = false; show(p + 1); }, wait || 0); };
+      roleG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); put('role', v); mark(roleG, v);
+        // in the pews, the English beside the Latin (as the Mass's "I am" does), unless a language was chosen before
+        if (v === 'pews' && !get('enMode')) { mark(langG, 'both'); showLang('both'); }
+        next(380); });
+      root.querySelector('.wel-unsure').addEventListener('click', function () { put('role', ''); mark(roleG, ''); next(0); });
+      langG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); put('enMode', v); mark(langG, v); showLang(v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (x) {} });
+      sizeG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); put('textSize', v); mark(sizeG, v); sample.setAttribute('data-s', v);
+        html.classList.remove('ts-l', 'ts-xl'); if (v) html.classList.add('ts-' + v); view.style.height = panels[p].offsetHeight + 'px'; });
+      sample.addEventListener('click', function () { if (sample.getAttribute('data-l') === 'tap') { sample.classList.toggle('shown'); view.style.height = panels[p].offsetHeight + 'px'; } });
+      calG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); put('calendar', v); mark(calG, v); next(380); });
+      // the language as it stands is the choice made, when Continue is pressed without a tap
+      Array.prototype.forEach.call(root.querySelectorAll('.wel-p:not(.wel-end) .wel-go'), function (b) { b.addEventListener('click', function () {
+        if (p === 1 && !get('enMode')) put('enMode', langG.querySelector('.on') ? langG.querySelector('.on').getAttribute('data-v') : 'tap');
+        if (p === 2 && !get('calendar')) put('calendar', '1960');
+        next(0); }); });
+      root.querySelector('.wel-back').addEventListener('click', function () { show(p - 1); });
+      var finish = function (tour) {
+        put('welDone', '1'); if (!tour) put('tourDone', '1');
+        try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {}
+        document.removeEventListener('keydown', key);
+        root.classList.add('out');
+        var redraw = get('calendar') !== was.cal || get('enMode') !== was.en;
+        setTimeout(function () {
+          root.remove();
+          // what changes how the page is drawn: the page drawn again (the tour, if chosen, goes on from it: tState)
+          if (redraw) { if (tour) tSave({p: 0, s: 0}); if (tour && pageIdx() !== 0) location.href = TPAGES[0].url(); else location.reload(); return; }
+          if (tour) OPTour.start();
+        }, 420);
+      };
+      root.querySelector('.wel-tour').addEventListener('click', function () { finish(true); });
+      root.querySelector('.wel-explore').addEventListener('click', function () { finish(false); });
+      root.querySelector('.wel-skip').addEventListener('click', function () { show(3); });
+      var key = function (e) { if (e.key === 'Escape') { e.preventDefault(); if (p < 3) show(3); else finish(false); } };
+      document.addEventListener('keydown', key);
+      window.addEventListener('resize', function () { if (root.isConnected) view.style.height = panels[p].offsetHeight + 'px'; });
+      show(0, true);
+      // the card takes the focus (for the keys and a screen reader), not a choice, which would look chosen
+      card.setAttribute('tabindex', '-1');
+      requestAnimationFrame(function () { root.classList.add('on'); setTimeout(function () { card.focus({preventScroll: true}); }, 500); });
+    }
   };
   // between two pages: a curtain falls, names the next page, and rises on it (the next page lifts it: .from-curtain)
   // ---- between pages: a curtain falls, names the page one is going to, and rises on it (Joseph, 4 Dec 2026: "I love that
@@ -497,13 +716,13 @@
   })();
   function feedback() {
     if (tState()) return;   // a tour under way
-    // the first visit of all: the tour (the list of what is new is then not needed until the next one)
-    var first = false; try { first = !localStorage.getItem('tourDone') && !localStorage.getItem('seenNew'); } catch (e) {}
+    // the first visit of all: the welcome, then the tour (the list of what is new is then not needed until the next one)
+    var first = false; try { first = !localStorage.getItem('tourDone') && !localStorage.getItem('seenNew') && !localStorage.getItem('welDone'); } catch (e) {}
     // (on Today, where the site opens: a link to a Mass opened from outside is not taken away; not under automation)
     if (first && !navigator.webdriver && pageIdx() === 0 && !/[?&](embed|print|autoprint)=1/.test(location.search) && window.self === window.top) {
       try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {}
       fetch('data/whatsnew.json', {cache: 'no-store'}).then(function (r) { return r.json(); }).then(function (W) { try { localStorage.setItem('seenNew', W.id); } catch (e) {} }).catch(function () {});
-      setTimeout(OPTour.start, 1200);
+      setTimeout(function () { OPWelcome.open(true); }, 900);   // the welcome first: its last choice is the tour
       return;
     }
     whatsNew();   // the list of what is new, when there is a new one: the feedback card then waits for another visit
@@ -511,7 +730,7 @@
     try { if (sessionStorage.getItem('fbAsked')) return; } catch (e) { return; }
     if (/[?&](embed|print|autoprint)=1/.test(location.search) || window.self !== window.top) return;
     setTimeout(function () {
-      if (document.getElementById('fbCard') || newShown || document.querySelector('.tour') || tState()) return;
+      if (document.getElementById('fbCard') || newShown || document.querySelector('.tour, .wel') || tState()) return;
       var done = function () { try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {} c.classList.add('fb-away'); setTimeout(function () { c.remove(); }, 260); };
       var c = document.createElement('aside');
       c.id = 'fbCard'; c.className = 'fb-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'fbTitle');

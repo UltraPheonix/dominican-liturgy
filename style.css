@@ -828,6 +828,134 @@ body.en-only .part .said + .m-tr { display: block !important; color: var(--ink);
 .tour.from-curtain .tour-card { animation-delay: .2s; }
 .tour.leave .tour-card { transition: opacity .25s, transform .25s; opacity: 0; transform: translateY(-8px); }
 .tour-spot.track, .tour-card.track { transition-duration: .16s; transition-timing-function: linear; }   /* following the page as it moves (js/ui.js draw) */
+/* the tour, a third time (Joseph, 5 Dec 2026: "less boring, just pressing next all the time", "more descriptive", "animated better
+   and more natural"): the light and the card are moved by springs in js/ui.js (no transitions on their place and size here);
+   steps to try let the page through (.tour.try), with a finger pressing the thing to tap; a search is typed in the card */
+.tour-spot, .tour-spot.track, .tour.out .tour-spot { transition: none; }
+.tour-card, .tour-card.track { box-sizing: border-box; overflow: hidden; transition: opacity .3s, transform .3s; will-change: left, top, height; }
+.tour.out .tour-card { opacity: 0; transform: translateY(10px) scale(.97); }
+.tour.try { pointer-events: none; }
+.tour.try .tour-card { pointer-events: auto; }
+.tour-in.in .tour-n, .tour-in.in h2, .tour-in.in .tour-t, .tour-in.in .tour-demo, .tour-in.in .tour-try, .tour-in.in .tour-dots { animation: tourText .5s cubic-bezier(.22, 1, .36, 1) both; }
+.tour-in.in .tour-n { animation-delay: .05s; } .tour-in.in h2 { animation-delay: .1s; } .tour-in.in .tour-t { animation-delay: .15s; }
+.tour-in.in .tour-demo { animation-delay: .2s; } .tour-in.in .tour-try { animation-delay: .24s; } .tour-in.in .tour-dots { animation-delay: .28s; }
+.tour-you { margin: 10px 0 0; padding-left: 11px; border-left: 2px solid var(--rubric); font: italic 15.5px/1.38 var(--serif); color: color-mix(in srgb, var(--rubric) 80%, var(--ink)); }
+.tour-you[hidden] { display: none; }
+.tour-in.in .tour-you { animation: tourText .5s cubic-bezier(.22, 1, .36, 1) .18s both; }
+.tour-card.mid .tour-you { border-left: 0; padding-left: 0; }
+.tour-demo { margin: 12px 0 2px; }
+.tour-demo[hidden], .tour-try[hidden] { display: none; }
+.tour-demo-box { display: flex; align-items: center; gap: 8px; padding: 9px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); font-size: 16px; min-height: 22px; }
+.tour-demo-box svg { flex: none; color: var(--rubric); }
+.tour-demo-q { white-space: nowrap; overflow: hidden; }
+.tour-caret { flex: none; width: 1.5px; height: 1.1em; margin-left: -6px; background: var(--rubric); animation: tourCaret 1s steps(1) infinite; }
+@keyframes tourCaret { 50% { opacity: 0; } }
+.tour-demo-res { display: flex; gap: 8px; align-items: baseline; margin-top: 6px; padding: 8px 12px; border-radius: 10px; background: color-mix(in srgb, var(--rubric) 9%, transparent); font-size: 15px; line-height: 1.3;
+  opacity: 0; transform: translateY(-5px); transition: opacity .35s, transform .5s cubic-bezier(.22, 1, .36, 1); }
+.tour-demo.found .tour-demo-res { opacity: 1; transform: none; }
+.tour-demo-a { color: var(--rubric); }
+.tour-try { display: flex; align-items: center; gap: 10px; margin: 12px 0 0; padding: 9px 12px; border-radius: 12px; background: color-mix(in srgb, var(--rubric) 10%, transparent); color: var(--rubric); font: italic 16px/1.3 var(--serif); }
+.tour-try-i { position: relative; flex: none; width: 18px; height: 18px; border-radius: 50%; border: 1.6px solid currentColor; box-sizing: border-box; transition: background .3s; }
+.tour-try-i::after { content: ''; position: absolute; inset: 3.5px; border-radius: 50%; background: currentColor; animation: tourTryDot 1.8s ease-in-out infinite; }
+.tour-try.did { animation: tourDid .55s cubic-bezier(.22, 1, .36, 1); }
+.tour-try.did .tour-try-i { background: var(--rubric); }
+.tour-try.did .tour-try-i::after { inset: auto; left: 5px; top: 2px; width: 4px; height: 8px; border-radius: 0; background: none; border: solid var(--card); border-width: 0 2px 2px 0; transform: rotate(45deg); animation: tourTick .4s cubic-bezier(.3, 1.6, .5, 1) both; }
+@keyframes tourTryDot { 0%, 100% { transform: scale(.55); opacity: .55; } 50% { transform: scale(1); opacity: 1; } }
+@keyframes tourTick { from { transform: rotate(45deg) scale(0); } }
+@keyframes tourDid { 40% { transform: scale(1.035); } }
+.tour-row .tour-next.quiet { background: none; color: var(--muted); padding: 7px 12px; }
+.tour-tap { position: fixed; z-index: 1; left: 0; top: 0; width: 46px; height: 46px; margin: -23px 0 0 -23px; pointer-events: none; opacity: 0; transition: opacity .35s, left .4s cubic-bezier(.22, 1, .36, 1), top .4s cubic-bezier(.22, 1, .36, 1); }
+.tour-tap.on { opacity: 1; }
+.tour-tap::before { content: ''; position: absolute; inset: 14px; border-radius: 50%; background: color-mix(in srgb, var(--rubric) 75%, white); opacity: .9; box-shadow: 0 2px 8px rgba(0, 0, 0, .3); animation: tourPress 2.2s cubic-bezier(.4, 0, .2, 1) infinite; }
+.tour-tap::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--rubric); opacity: 0; animation: tourRipple 2.2s ease-out infinite; }
+@keyframes tourPress { 0%, 55%, 100% { transform: scale(1); } 25% { transform: scale(.7); } }
+@keyframes tourRipple { 0%, 24% { transform: scale(.35); opacity: 0; } 30% { opacity: .9; } 75%, 100% { transform: scale(1.25); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .tour-in.in > *, .tour-caret, .tour-try-i::after, .tour-try.did, .tour-tap::before, .tour-tap::after { animation: none !important; } .tour-demo-res, .tour-tap { transition: none; } }
+
+/* the welcome, on the first visit (Joseph, 5 Dec 2026: "the user should get some default options to set defaults. Make it look
+   inviting and functional"; "The welcome screen should have a Who am I option"): a card of four panels that slide (js/ui.js) */
+.wel { position: fixed; inset: 0; z-index: 320; display: flex; align-items: center; justify-content: center; padding: 16px; box-sizing: border-box;
+  background: color-mix(in srgb, var(--paper) 45%, rgba(28, 18, 8, .5)); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); opacity: 0; transition: opacity .45s ease; }
+.wel.on { opacity: 1; }
+.wel.out { opacity: 0; transition-duration: .35s; }
+.wel-card { position: relative; width: min(440px, 100%); max-height: calc(100dvh - 32px); overflow-x: hidden; overflow-y: auto; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 22px;
+  box-shadow: 0 24px 70px rgba(28, 18, 8, .28), 0 2px 8px rgba(28, 18, 8, .08); transform: translateY(28px) scale(.965); transition: transform .75s cubic-bezier(.2, 1.15, .36, 1); }
+.wel.on .wel-card { transform: none; }
+.wel-card:focus { outline: none; }
+.wel.out .wel-card { transform: translateY(16px) scale(.98); transition: transform .35s ease-in; }
+.wel-top { display: flex; align-items: center; padding: 12px 14px 0; }
+.wel-back, .wel-skip { border: 0; background: none; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .3s; }
+.wel-back { display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; color: var(--muted); }
+.wel-skip { min-width: 38px; padding: 8px 6px; font: italic 15.5px var(--serif); color: var(--muted); }
+.wel-back.on, .wel-skip.on { opacity: 1; pointer-events: auto; }
+.wel-dots { flex: 1; display: flex; justify-content: center; gap: 6px; }
+.wel-dots i { width: 6px; height: 6px; border-radius: 3px; background: var(--line); transition: width .5s cubic-bezier(.22, 1, .36, 1), background .3s; }
+.wel-dots i.on { width: 22px; background: var(--rubric); }
+.wel-dots i.past { background: color-mix(in srgb, var(--rubric) 40%, var(--line)); }
+.wel-view { overflow: hidden; transition: height .6s cubic-bezier(.22, 1, .36, 1); }
+.wel-track { display: flex; align-items: flex-start; transition: transform .7s cubic-bezier(.22, 1, .36, 1); will-change: transform; }
+.wel-p { flex: 0 0 100%; box-sizing: border-box; padding: 4px 22px 22px; opacity: 0; transition: opacity .45s ease; }
+.wel-p.on { opacity: 1; }
+.wel-p.on > * { animation: welIn .65s cubic-bezier(.22, 1, .36, 1) both; }
+.wel-p.on > :nth-child(2) { animation-delay: .05s; } .wel-p.on > :nth-child(3) { animation-delay: .1s; } .wel-p.on > :nth-child(4) { animation-delay: .15s; }
+.wel-p.on > :nth-child(5) { animation-delay: .2s; } .wel-p.on > :nth-child(6) { animation-delay: .25s; } .wel-p.on > :nth-child(7) { animation-delay: .3s; } .wel-p.on > :nth-child(n+8) { animation-delay: .35s; }
+@keyframes welIn { from { opacity: 0; transform: translateY(12px); } }
+.wel .tour-hero { display: block; margin: 0 auto 2px; }
+.wel-k { margin: 4px 0 0; text-align: center; font: 13px/1 var(--caps); letter-spacing: .16em; color: var(--muted); }
+.wel-h { margin: 6px 0 8px; text-align: center; font: 500 28px/1.1 var(--caps); letter-spacing: .06em; color: var(--rubric); }
+.wel-t { margin: 0 0 6px; text-align: center; font-size: 17px; line-height: 1.42; }
+.wel-q { margin: 16px 0 8px; font: 400 13px/1 var(--caps); letter-spacing: .14em; color: var(--muted); }
+.wel-roles, .wel-cal { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.wel-cal { margin-top: 14px; }
+.wel-roles button, .wel-cal button { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 12px; text-align: left; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--paper); color: var(--ink); font: inherit; cursor: pointer; transition: border-color .25s, background .25s, box-shadow .25s, transform .4s cubic-bezier(.3, 1.5, .5, 1); }
+.wel-roles button svg { margin-bottom: 4px; color: var(--rubric); }
+.wel-roles b, .wel-cal b { font: 500 18.5px/1.15 var(--serif); }
+.wel-cal b { font-size: 22px; }
+.wel-roles small, .wel-cal small { font-size: 14px; line-height: 1.3; color: var(--muted); }
+.wel-roles button:active, .wel-cal button:active, .wel-go:active { transform: scale(.97); }
+.wel-roles button.on, .wel-cal button.on { border-color: var(--rubric); background: color-mix(in srgb, var(--rubric) 7%, var(--card)); box-shadow: inset 0 0 0 1px var(--rubric); }
+.wel-roles button::after, .wel-cal button::after { content: ''; position: absolute; top: 10px; right: 10px; width: 19px; height: 19px; border-radius: 50%; transform: scale(0); transition: transform .4s cubic-bezier(.3, 1.6, .5, 1);
+  background: var(--rubric) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpath d='M2.6 6.3l2.2 2.2 4.6-5' fill='none' stroke='white' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 11px no-repeat; }
+.wel-roles button.on::after, .wel-cal button.on::after { transform: scale(1); }
+.wel-seg { display: flex; gap: 2px; padding: 3px; border-radius: 999px; background: color-mix(in srgb, var(--ink) 7%, transparent); }
+.wel-seg button { flex: 1; padding: 9px 4px; border: 0; border-radius: 999px; background: none; color: var(--ink); font: 15.5px/1.15 var(--serif); cursor: pointer; transition: background .3s, color .3s, box-shadow .3s; }
+.wel-seg button.on { background: var(--card); color: var(--rubric); box-shadow: 0 1px 4px rgba(28, 18, 8, .16); }
+.wel-sample { margin: 16px 0 0; padding: 14px 16px; border: 1px dashed var(--line); border-radius: 14px; background: var(--paper); font-size: 17px; line-height: 1.4; transition: font-size .35s cubic-bezier(.22, 1, .36, 1); }
+.wel-sample[data-s="l"] { font-size: 18.4px; } .wel-sample[data-s="xl"] { font-size: 19.9px; }
+.wel-sample p { margin: 0; }
+.wel-sample .r { color: var(--rubric); }
+.wel-en { color: var(--muted); }
+.wel-sample[data-l="tap"] { cursor: pointer; }
+.wel-sample[data-l="tap"] .wel-en { display: none; }
+.wel-sample[data-l="tap"].shown .wel-en { display: block; margin-top: 6px; animation: welIn .45s cubic-bezier(.22, 1, .36, 1) both; }
+.wel-sample[data-l="en"] .wel-la { display: none; }
+.wel-sample[data-l="both"] { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.wel-hint { display: none; margin-top: 8px !important; font: italic 14.5px var(--serif); color: var(--rubric); }
+.wel-sample[data-l="tap"]:not(.shown) .wel-hint { display: block; }
+.wel-go { display: block; width: 100%; margin: 20px 0 0; padding: 13px 18px; border: 0; border-radius: 999px; background: var(--ink); color: var(--paper); font: 17.5px var(--serif); cursor: pointer; transition: transform .35s cubic-bezier(.3, 1.5, .5, 1); }
+.wel-go.wel-tour { background: var(--rubric); color: #fff; }
+.wel-link { display: block; margin: 10px auto 0; padding: 6px; border: 0; background: none; color: var(--muted); font: italic 15.5px var(--serif); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.wel-end { text-align: center; }
+.wel-seal svg { display: block; width: 62px; height: 62px; margin: 8px auto 6px; }
+.wel-seal circle { fill: none; stroke: var(--rubric); stroke-width: 2; stroke-dasharray: 151; stroke-dashoffset: 151; }
+.wel-seal path { fill: none; stroke: var(--rubric); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 40; stroke-dashoffset: 40; }
+.wel-p.on .wel-seal circle { animation: welDraw .75s .15s cubic-bezier(.65, 0, .35, 1) forwards; }
+.wel-p.on .wel-seal path { animation: welDraw .45s .75s cubic-bezier(.65, 0, .35, 1) forwards; }
+@keyframes welDraw { to { stroke-dashoffset: 0; } }
+.wel-sum { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 6px 0 14px; }
+.wel-sum span { padding: 5px 11px; border-radius: 999px; background: color-mix(in srgb, var(--rubric) 9%, transparent); color: var(--rubric); font-size: 14.5px; animation: welPop .55s cubic-bezier(.3, 1.5, .5, 1) both; }
+@keyframes welPop { from { opacity: 0; transform: scale(.85); } }
+@media (max-width: 520px) {
+  .wel { align-items: flex-end; padding: 0; }
+  .wel-card { width: 100%; max-height: 94dvh; border-radius: 22px 22px 0 0; border-bottom: 0; transform: translateY(60px); }
+  .wel-p { padding: 2px 18px calc(18px + env(safe-area-inset-bottom)); }
+  .wel-h { font-size: 26px; }
+}
+@media (prefers-reduced-motion: reduce) { .wel, .wel-card, .wel-view, .wel-track, .wel-p, .wel-dots i, .wel-sample { transition: none !important; } .wel-p.on > *, .wel-sum span, .wel-sample .wel-en { animation: none !important; } .wel-seal circle, .wel-seal path { animation: none !important; stroke-dashoffset: 0; } }
+html.no-anim .wel, html.no-anim .wel-card, html.no-anim .wel-view, html.no-anim .wel-track, html.no-anim .wel-p { transition: none !important; }
+html.no-anim .wel-seal circle, html.no-anim .wel-seal path { stroke-dashoffset: 0; }
+@media print { .wel { display: none !important; } }
 /* the curtain between pages (js/ui.js curtain; the tour and every page change): the paper, the cross, the page's name and a
    thin line running under it; it falls in a quarter of a second and lifts once the page is drawn */
 html.pt-in::before { content: ''; position: fixed; inset: 0; z-index: 330; background: var(--paper); }
