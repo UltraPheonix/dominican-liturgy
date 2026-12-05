@@ -578,9 +578,6 @@
                   }
                 } catch (e) {}
               });
-              // the last line's staff stops at the final bar, as in the printed books (exsurge draws it across the whole width,
-              // which left an empty staff running on after the chant; Joseph, 5 Dec 2026: "it needs a lot of polish")
-              if (!BOOKP) trimStaff(lines[lines.length - 1], container, lines.length);
             } catch (e) { showError(container, e); }
             resolve();
           });
@@ -588,31 +585,6 @@
       });
     });
     return renderQueue;
-  }
-  function trimStaff(svg, box, n) {
-    try {
-      if (!svg || !svg.isConnected) return;
-      var right = 0, sl = svg.querySelectorAll('line.staffLine');
-      if (!sl.length) return;
-      svg.querySelectorAll('.ChantNotationElement, text.lyric').forEach(function (n) { var r = n.getBoundingClientRect(); if (r.width) right = Math.max(right, r.right); });
-      if (!right) return;
-      sl.forEach(function (ln) {
-        var pt = svg.createSVGPoint(); pt.x = right + 1; pt.y = 0;
-        var x2 = pt.matrixTransform(ln.getScreenCTM().inverse()).x, was = parseFloat(ln.getAttribute('x2'));
-        if (isFinite(x2) && (!isFinite(was) || x2 < was - 4)) ln.setAttribute('x2', x2.toFixed(1));
-      });
-      // a chant of one line on the Mass page (Orémus, a versicle): its box stops at the final bar too, so that its Play button sits just after
-      // it (js/play.js, style.css .tone-short), as the people's answers do (respLine)
-      if (box && n === 1 && box.closest('#mass .part') && !box.closest('.o-resp')) {
-        var x = 0, vb = (svg.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
-        sl.forEach(function (ln) { x = Math.max(x, parseFloat(ln.getAttribute('x2')) || 0); });
-        if (x && vb.length === 4 && x + 2 < vb[2] * 0.9) {
-          var k = svg.getBoundingClientRect().width / vb[2];
-          vb[2] = Math.ceil(x + 2); svg.setAttribute('viewBox', vb.join(' '));
-          box.style.width = (vb[2] * k).toFixed(1) + 'px'; box.classList.add('tone-short');
-        }
-      }
-    } catch (e) { /* the full staff stays */ }
   }
   function showError(container, e) {
     container.innerHTML = '';
@@ -693,7 +665,9 @@
       var fA = diffDays(d, easter(d.getFullYear()));
       if (fA >= 39 && fA <= 48) parts.al = [parts.al[0], ascAl(se.asc.al, parts.al[0])];
     }
-    if (key === 'C79s' && d) {
+    if (key === 'C79s' && d && inAdvent(d)) {   // in Advent, its own form (M39 pp. 54*-56*; Graduale O.P. 1950 pp. 441, 23, 445)
+      parts['in'] = [{id: 5489}]; parts.gr = [{id: 6394}]; parts.al = [{id: 6155}]; parts.tr = []; parts.of = [{id: 4781}]; parts.co = [{id: 6887}];
+    } else if (key === 'C79s' && d) {
       var md = (d.getMonth() + 1) * 100 + d.getDate(), fE = diffDays(d, easter(d.getFullYear()));
       if (md >= 1225 || md <= 202) { parts.of = [{id: 8151}]; parts.co = [{id: 7543}]; }       // a Nativitate usque ad Purificationem
       if (fE >= 39 && fE <= 48 && parts.al.length > 1) parts.al = [parts.al[0], {id: 5526}];  // tempore Ascensionis
@@ -750,7 +724,38 @@
     S0804: {pg: 'pp. 518, 64*-66*', seq: 'op-g50-laudes-ergo'}};
   // 1939: a Mass with its own Collect, Secret and Postcommunion in Paschaltide (orations.js "tp"; the votive Mass of the
   // Holy Cross, M39 pp. 51*-53*: "Extra Tempus Paschale ... Tempore Paschali")
+  // Advent: from the first Sunday of Advent to the 24th of December
+  function inAdvent(d) {
+    if (!d) return false;
+    var y = d.getFullYear(), x25 = new Date(y, 11, 25), a1 = new Date(y, 11, 25 - (x25.getDay() || 7) - 21), t = new Date(y, d.getMonth(), d.getDate());
+    return t >= a1 && t < x25;
+  }
+  // Our Lady on Saturday in Advent (Joseph, 5 Dec 2026: the site gave "Salve sancta parens" in Advent): the Missale O.P. (1939)
+  // prints its own form, pp. 54*-56* ("De sancta Maria in Sabbato ... In Adventu"): Officium Rorate, Oratio Deus qui de beatae
+  // Mariae, Lectio Isaiae 7, Responsorium In sole posuit, Alleluia Virga Jesse, Evangelium Missus est (Luc. 1), Offertorium
+  // Ave Maria ... et benedictus fructus ventris tui, Secreta In mentibus, Praefatio de B. M. V. Et te in veneratione, Communio
+  // Ecce virgo, Postcommunio Gratiam tuam; the English after the St Dominic Missal (1959), pp. 1244-1247
+  var C79_ADV = {
+    or: ['Deus, qui de beátæ Maríæ Vírginis útero, Verbum tuum, Angelo nuntiánte, carnem suscípere voluísti: præsta supplícibus tuis; ut qui vere eam Genetrícem Dei crédimus, ejus apud te intercessiónibus adjuvémur. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.',
+      'O God, who willed that Your Word, at the tidings of an angel, should take flesh in the womb of the blessed virgin Mary; grant to us who beseech You, that we who truly believe her to be the mother of God, may be helped by her prayers to You: through the same Lord.'],
+    se: ['In méntibus nostris, quǽsumus Dómine, veræ fídei sacraménta confírma: ut qui concéptum de Vírgine, Deum verum et hóminem confitémur; per ejus salutíferæ resurrectiónis poténtiam, ad ætérnam mereámur perveníre lætítiam. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.',
+      'Strengthen our minds, we beseech You, O Lord, in the mysteries of the true faith, so that confessing Him, who was conceived of a virgin, to be true God and true man, we may, by the power of His saving resurrection, deserve to arrive at everlasting joy: through the same Lord.'],
+    pc: ['Grátiam tuam, quǽsumus Dómine, méntibus nostris infúnde: ut qui, Angelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur. Per eúmdem Dóminum nostrum Iesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum.',
+      'Pour forth, we beseech You, O Lord, Your grace into our hearts; that we, to whom the incarnation of Christ Your Son was made known by the message of an angel, may, by His passion and cross, be brought to the glory of His resurrection: through the same Lord.']};
   function seasonOrations() {
+    var m79 = D.masses && D.masses.C79s, o79 = window.ORATIONS && ORATIONS.C79s;
+    if (m79 && state.key === 'C79s') {
+      var adv = inAdvent(state.date);
+      if (!m79.base) m79.base = {title: m79.title, en: m79.en, name_en: m79.name_en};
+      m79.title = adv ? 'Missa votiva de B. Maria Virgine (Rorate)' : m79.base.title;
+      m79.en = adv ? 'Votive Mass of Our Lady in Advent (Rorate)' : m79.base.en;
+      if (o79) {
+        if (!o79.base79) o79.base79 = {or: o79.or, se: o79.se, pc: o79.pc, src: o79.src, en_src: o79.en_src};
+        ['or', 'se', 'pc'].forEach(function (k) { o79[k] = adv ? C79_ADV[k] : o79.base79[k]; });
+        o79.src = adv ? 'Missale O.P. (1939), pp. 54*-56* (De sancta Maria in Sabbato, I: in Adventu)' : o79.base79.src;
+        o79.en_src = adv ? {or: 'dm', se: 'dm', pc: 'dm'} : o79.base79.en_src;
+      }
+    }
     var x = window.ORATIONS && ORATIONS[state.key]; if (!x || !x.tp) return;
     if (!x.base) x.base = {or: x.or, se: x.se, pc: x.pc};
     var tp = paschal(); ['or', 'se', 'pc'].forEach(function (k) { x[k] = tp && x.tp[k] ? x.tp[k] : x.base[k]; });
@@ -1718,6 +1723,7 @@
     var sp = D.masses[key] && (D.masses[key].season || {}).pasch;
     if (sp && sp.readings && fE >= 0 && fE <= 55) return sp.readings;
     if (key !== 'C79s') return null;
+    if (inAdvent(d)) return [{type: 'Lesson', ref: 'Isaias 7: 10-15'}, {type: 'Gospel', ref: 'Lucas 1: 26-38'}];   // M39 pp. 54*-55*
     if (md >= 1225 || md <= 202) return [{type: 'Epistle', ref: 'Ad Titum 3: 4-7'}, {type: 'Gospel', ref: 'Lucas 2: 15-19'}];
     if (fE >= 0 && fE <= 55) return [{type: 'Lesson', ref: 'Ecclesiasticus 24: 14-16'}, {type: 'Gospel', ref: 'Joannes 19: 25-27'}];
     return null;
@@ -1999,10 +2005,6 @@
       }}));
     });
     nav.hidden = secs.length < 3;
-    // the strip fades at an edge where there are more parts to scroll to, instead of cutting a name in half (style.css .jump.fl/.fr)
-    var edges = function () { var x = nav.scrollLeft, more = nav.scrollWidth - nav.clientWidth; nav.classList.toggle('fl', x > 2); nav.classList.toggle('fr', more - x > 2); };
-    if (!nav.__edges) { nav.__edges = edges; nav.addEventListener('scroll', function () { nav.__edges(); }, {passive: true}); window.addEventListener('resize', function () { nav.__edges(); }); }
-    nav.__edges = edges; edges();
     var th = ($('.top') || {}).offsetHeight || 0;
     document.documentElement.style.setProperty('--toph', th + 'px');
     if (!('IntersectionObserver' in window)) return;
@@ -2614,18 +2616,14 @@
   }
   // src: a chant's id, or {gabc: body}; fix: a change made to the chant before it is cut (a Preface's, the dismissal's)
   function respLine(src, la, en, fix) {
-    // one ℟. before the staff, the Play button beside it, the English under it (style.css .o-resp; Joseph, 5 Dec 2026: "in the pews
-    // at a sung mass, some of the responses look awful")
     var w = el('div', {class: 'o-resp'}), cb = el('div', {class: 'chant tone'}), txt = la.replace(/^℟\.\s*/, '');
-    var lead = el('span', {class: 'o-mark r-lead', 'aria-hidden': 'true', text: '℟.'});
-    w.appendChild(lead); w.appendChild(cb);
-    if (en && !/^Amen\.?$/.test(txt)) w.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'o-mark', text: '℟. '}), en.replace(/^℟\.\s*/, '')]));   // (Amen needs no English)
-    var asText = function () { w.classList.add('as-text'); lead.remove(); Array.prototype.forEach.call(w.querySelectorAll(':scope > .tone-en'), function (x) { x.remove(); }); cb.replaceWith(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'o-mark', text: '℟. '}), txt]), el('p', {class: 'en-text', lang: 'en'}, [el('span', {class: 'o-mark', text: '℟. '}), (en || '').replace(/^℟\.\s*/, '')])])); var e2 = w.querySelector('.tone-en'); if (e2) e2.remove(); };
+    w.appendChild(cb);
+    var asText = function () { cb.replaceWith(el('div', {class: 'r-cols o-line'}, [el('p', {class: 'la', lang: 'la'}, [el('span', {class: 'o-mark', text: '℟. '}), txt]), el('p', {class: 'en-text', lang: 'en'}, [el('span', {class: 'o-mark', text: '℟. '}), (en || '').replace(/^℟\.\s*/, '')])])); var e2 = w.querySelector('.tone-en'); if (e2) e2.remove(); };
     // a short staff, as long as the answer (not the whole column): its width foreseen from its letters and notes
     var go = function (body) {
       var pc = respPiece(fix ? fix(body) : body, txt); if (!pc) return asText();
       var nl = pc.replace(/<[^>]+>|\([^)]*\)/g, '').length, nn = (pc.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
-      var mw = document.getElementById('mass'), cw = Math.min(((mw && mw.clientWidth) || 600) - 84, 720);   // (less the ℟. margin and the Play button's column: style.css .o-resp)
+      var mw = document.getElementById('mass'), cw = Math.min((mw && mw.clientWidth) || 600, 720);
       var wd = Math.min(cw, 70 + nl * 13 + nn * 9); cb.style.width = wd + 'px';   // (style.css .o-resp: never wider than the column)
       // once drawn, the staff stops at the final bar (exsurge draws its lines across the whole width)
       var mo = new MutationObserver(function () {
@@ -2635,11 +2633,7 @@
             var right = 0;
             svg.querySelectorAll('.ChantNotationElement, text.lyric').forEach(function (n) { var r = n.getBoundingClientRect(); if (r.width) right = Math.max(right, r.right); });
             if (!right) return;
-            var x2 = 0;
-            svg.querySelectorAll('line.staffLine').forEach(function (ln) { var pt = svg.createSVGPoint(); pt.x = right + 1; pt.y = 0; x2 = pt.matrixTransform(ln.getScreenCTM().inverse()).x; ln.setAttribute('x2', x2); });
-            // ... and the box stops there too, so that the Play button sits just after the final bar
-            var vb = (svg.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
-            if (x2 && vb.length === 4 && x2 + 2 < vb[2]) { var k = cb.clientWidth / vb[2]; vb[2] = Math.ceil(x2 + 2); svg.setAttribute('viewBox', vb.join(' ')); cb.style.width = (vb[2] * k) + 'px'; }
+            svg.querySelectorAll('line.staffLine').forEach(function (ln) { var pt = svg.createSVGPoint(); pt.x = right + 1; pt.y = 0; ln.setAttribute('x2', pt.matrixTransform(ln.getScreenCTM().inverse()).x); });
           } catch (e) { /* the full staff stays */ }
         });
       });
@@ -2647,6 +2641,7 @@
       renderInto(cb, pc, {}, null, {noDrop: true, width: wd});
     };
     if (typeof src === 'string') loadGabc(src).then(function (t) { go(splitGabc(t).body); }, asText); else go(src && src.gabc);
+    if (en && !/^Amen\.?$/.test(txt)) w.appendChild(el('p', {class: 'en-text tone-en', lang: 'en'}, [el('span', {class: 'o-mark', text: '℟. '}), en.replace(/^℟\.\s*/, '')]));   // (Amen needs no English)
     return w;
   }
   // in the pews at a sung Mass: which chant holds each answer of the people in a section of the Order of Mass
