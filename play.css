@@ -14,7 +14,9 @@
 .pl-btn.playing { background: var(--rubric); border-color: var(--rubric); color: #fff; }
 html[data-theme="dark"] .pl-btn.playing { color: #1c1a17; }
 .pl-btn.pl-push { margin-left: auto; }
-.part-head .mode + .pl-btn { margin-left: 4px; }
+.part-head .pl-mode { margin-left: auto; display: inline-flex; align-items: baseline; gap: 8px; white-space: nowrap; }
+.part-head .pl-mode .mode { margin-left: 0; }
+.part-head .pl-mode .pl-btn { align-self: center; }
 /* where a chant has no heading row: the button stands at the top right, clear of the first staff */
 .pl-row { display: flex; justify-content: flex-end; margin: 4px 0 0; }
 .lbx-sub.pl-has { display: flex; align-items: center; gap: 12px; }

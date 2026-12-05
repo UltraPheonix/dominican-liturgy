@@ -37,7 +37,7 @@
   if (document.readyState !== 'loading') wire(); else document.addEventListener('DOMContentLoaded', wire);
 
   // English on tap: the smallest passage that has a translation opens or closes
-  var PAIR = '.o-lp, .o-pair, .r-cols, .m-pair, .o-sec';
+  var PAIR = '.o-lp, .o-pair, .r-cols, .m-pair, .o-sec, .o-resp';
   document.addEventListener('click', function (e) {
     if (!document.body.classList.contains('en-tap')) return;
     if (e.target.closest('a, button, summary, select, input, label, textarea, .no-tap')) return;
@@ -47,6 +47,10 @@
     while (p && !p.querySelector('.o-en, .o-tr, .en-text, .m-tr')) p = p.parentElement && p.parentElement.closest(PAIR);
     if (!p) return;
     p.classList.toggle('show-en');
+    // a sung exchange opens as one: the priest's line and the people's answer (js/app.js respLine) show their English together
+    var on = p.classList.contains('show-en'), resp = p.classList.contains('o-resp');
+    var mate = resp ? p.previousElementSibling : p.nextElementSibling;
+    if (mate && (resp ? mate.classList.contains('o-line') : mate.classList.contains('o-resp'))) mate.classList.toggle('show-en', on);
   });
 
   // Report an error: a small button always at the foot of the screen

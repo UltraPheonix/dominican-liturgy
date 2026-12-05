@@ -234,7 +234,7 @@ button { cursor: pointer; }
 .part.ordo .o-line p { margin: 0; line-height: 1.5; }
 .part.ordo .o-line .la { font-size: 17px; }
 .part.ordo .o-line .en-text { color: var(--muted); font-size: 16px; }
-.part.ordo .o-mark { color: var(--rubric); }
+.o-mark, .part.ordo .o-mark { color: var(--rubric); }   /* ℣. and ℟. always in red, as in the books (they were black in the Asperges and the Preface) */
 .part.hw .r { color: var(--rubric); }
 .part.hw .r.ini { font-size: 1.5em; line-height: 1; font-weight: 600; }
 .part.hw .hw-r p { color: var(--rubric); font-style: italic; font-size: 15px; }
@@ -442,12 +442,49 @@ body.sheet-open { overflow: hidden; }
 .reading h3 .src { font-family: var(--serif); font-size: 13px; letter-spacing: 0; color: var(--muted); margin-left: .6em; }
 /* the sung parts of the priest and ministers (tones), with the translation under them */
 .ordo .chant, .reading .chant.tone { margin: 6px 0 2px; }
-.o-resp .chant { max-width: 100%; }   /* the people's answer in notes, in the pews (js/app.js respLine): a staff as long as the answer */
+/* the people's answer in notes, in the pews (js/app.js respLine): ℟. at the margin under the ℣. above it, a staff as long as the
+   answer, the Play button just after the final bar, the English under the staff (Joseph, 5 Dec 2026: the button on a line of its
+   own left a hole before every answer, and the ℟. was black in some places and red in others) */
+/* A dialogue in the pews at a sung Mass: the priest's ℣. line, then the people's ℟. in notes (js/app.js respLine).
+   One layout for every exchange (Joseph, 5 Dec 2026: "in the pews at a sung mass, some of the responses look awful";
+   "That looks really sloppy still"): ℣. and ℟. in one red margin, the Latin, the staff and both English lines on one edge,
+   the English of both in the same quiet italic, the Play buttons in one column at the right, the same space round each. */
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child), .o-resp { --dg: 30px; }
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) { margin: 0 0 8px; }
+.o-line:has(> .la > .o-mark:first-child):has(+ .o-resp) { margin: 20px 0 6px; }
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > p { position: relative; padding-left: var(--dg); margin: 0; }
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .la { font-size: 18px; line-height: 1.45; color: var(--ink); }
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .la > .o-mark:first-child { position: absolute; left: 0; top: 0; }
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text, .o-resp > .tone-en { margin: 4px 0 0; }
+.part.ordo:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { margin-left: var(--dg); padding-left: 11px; }   /* (the English sits under the Latin, past the ℣ margin, with the site's thin rule) */
+.part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text > .o-mark, .o-resp > .tone-en > .o-mark { display: none; }
+/* The English follows the reader's setting, the same for every line (Joseph, 5 Dec 2026: "Go back to the English tap when it's in Latin only mode, mixed mode put the English with everything in the style of the website, English only mode give English everywhere except the response chants where the English will be with it").
+   Latin only: tap a line or its answer and both show their English (js/ui.js). Latin and English: every line has its English under it. English only: each line in English, the answer keeps its chant with the English under it. */
+body.en-tap .o-resp > .tone-en { display: none; }
+body.en-tap .o-resp.show-en > .tone-en { display: block; animation: en-in .18s ease-out; }
+body.en-tap .o-resp:has(> .tone-en) { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+body.en-only .part.ordo .o-line .en-text, body.en-only .preface .pf-text .en-text { color: var(--ink); font-size: 17px; font-style: normal; border-left: 0; padding-left: 0; margin-top: 0; }
+body.en-only .part.ordo:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { font: 18px/1.45 var(--serif); color: var(--ink); margin: 0; padding-left: var(--dg); border-left: 0; }
+body.en-only .part:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text > .o-mark:first-child { display: inline; position: absolute; left: 0; top: 0; }
+@media (max-width: 819px) { body.en-both .part:has(.o-resp) .r-cols.o-line:has(> .la > .o-mark:first-child) { display: block; } }   /* (phones: the English under each line, as in the answer) */
+@media (min-width: 820px) {   /* (wide screens: the priest's line Latin left, English right, as everywhere else in this mode; the people's answer keeps its English under its chant, as in every mode, so the music stays full size) */
+  body.en-both .part.ordo:has(.o-resp) .o-line:has(> .la > .o-mark:first-child) > .en-text { margin: 0; }
+  body.en-both .part.ordo .r-cols.o-line > .en-text { margin-top: 0; }   /* (the English starts level with its Latin) */
+}
+.o-resp { display: grid; grid-template-columns: var(--dg) minmax(0, max-content) 1fr 40px; align-items: center; margin: 0 0 20px; max-width: 34rem; }   /* (on a wide screen the Play button stays near its music) */
+.o-resp > .r-lead { grid-column: 1; grid-row: 1; align-self: end; font-size: 18px; line-height: 1; padding-bottom: 8px; }
+.o-resp > .chant { grid-column: 2; grid-row: 1; max-width: 100%; margin: 0; }
+.o-resp > .pl-btn { grid-column: 4; grid-row: 1; justify-self: end; margin: 0; }
+.o-resp > .tone-en { grid-column: 2 / -1; grid-row: 2; }
+.o-resp.as-text { display: block; }
+/* a one-line chant on the Mass page (js/app.js trimStaff): as long as its staff, the Play button beside it */
+.chant.tone-short { display: inline-block; vertical-align: middle; max-width: calc(100% - 56px); }
+.chant.tone-short + .pl-btn.pl-side { vertical-align: middle; margin-left: 12px; }
 .tone-en { font-size: .9em; margin: 2px 0 10px; }
 .part.ordo.cont { border-top: 0; margin-top: -8px; padding-top: 0; }
 
 /* English translations: one calm style everywhere (upright, readable size, a thin rule to set them apart) */
-.m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text {
+.m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .o-resp > .tone-en {
   font-style: normal; color: var(--muted); font-size: 15.5px; line-height: 1.55; text-align: left; hyphens: manual;
   border-left: 2px solid var(--line); padding: 1px 0 1px 11px; margin: 10px 0 6px; }
 .reading .en-text .r-title { font-style: italic; }
@@ -457,7 +494,7 @@ body.sheet-open { overflow: hidden; }
 body.en-only .m-tr, body.en-only .reading .r-cols > .en-text, body.en-only .oratio .r-cols > .en-text { border-left: 0; padding-left: 0; color: var(--ink); font-size: 1em; }
 @media (max-width: 600px) {
   .reading .la { text-align: left; hyphens: manual; }       /* justified text left rivers on phones */
-  .m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text { font-size: 15px; padding-left: 9px; }
+  .m-tr, .reading .r-cols > .en-text, .reading .tone-en, .oratio .r-cols > .en-text, .oratio .tone-en, .preface .pf-text .en-text, .part.ordo .o-line > .en-text, .o-resp > .tone-en { font-size: 15px; padding-left: 9px; }
 }
 
 /* the bar under the title: form of Mass · language · print & share */
@@ -481,6 +518,11 @@ body.en-only .m-tr, body.en-only .reading .r-cols > .en-text, body.en-only .orat
 .jump { position: sticky; top: var(--toph, 54px); z-index: 30; display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
   background: var(--paper); border-bottom: 1px solid var(--line); margin: 0 -4px 4px; padding: 6px 4px; scroll-padding: 16px; }
 .jump::-webkit-scrollbar { display: none; }
+/* a soft fade over the end that has more to scroll (app.js buildJump sets .fl / .fr); a sticky veil in the bar's own colour, so the page never shows through */
+.jump::before, .jump::after { content: ''; position: sticky; z-index: 1; flex: 0 0 48px; align-self: stretch; pointer-events: none; opacity: 0; transition: opacity .15s; }
+.jump::before { left: 0; margin-right: -50px; transform: translateX(-16px); background: linear-gradient(to right, var(--paper) 16px, transparent); }   /* (moved out over the bar's side padding, 16px at most) */
+.jump::after { right: 0; margin-left: -50px; transform: translateX(16px); background: linear-gradient(to left, var(--paper) 16px, transparent); }
+.jump.fl::before, .jump.fr::after { opacity: 1; }
 .jump[hidden] { display: none; }
 .jump a { flex: 0 0 auto; font-family: var(--caps); letter-spacing: .06em; font-size: 13.5px; color: var(--muted); text-decoration: none; padding: 5px 10px; border-radius: 999px; white-space: nowrap; }
 .jump a:hover { color: var(--rubric); }
@@ -644,7 +686,7 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 
 /* the quiet disclaimer at the foot of each page */
 .site-foot { max-width: 46rem; margin: 2.5rem auto 1.5rem; padding: 0 1rem; font-size: .82rem; line-height: 1.45; color: var(--muted); text-align: center; font-style: italic; }
-.site-foot a { color: inherit; }
+.site-foot a { color: inherit; display: inline-block; padding: 4px 2px; margin: -4px -2px; }   /* a 24px tap area that doesn't move the text (Joseph, 5 Dec 2026: "it should be accessible") */
 .about-note { border-left: 3px solid var(--rubric); padding: .2rem 0 .2rem 1rem; margin: 1.2rem 0; }
 .site-foot .support-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 0 0 1rem; font-style: normal; }
 .site-foot .support-btn { display: inline-block; padding: 9px 18px; border: 1px solid var(--rubric); border-radius: 999px; background: var(--rubric); color: #fff;
@@ -776,7 +818,7 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .tour-row button { border: 0; background: none; font: 15px var(--serif); cursor: pointer; padding: 6px 10px; border-radius: 999px; color: var(--muted); }
 .tour-row .tour-next { background: var(--ink); color: var(--paper); padding: 7px 18px; }
 .tour-row .tour-skip { padding-left: 0; font-style: italic; }
-.tour-again { border: 0; background: none; color: var(--rubric); font: italic 15px var(--serif); text-decoration: underline; cursor: pointer; padding: 0; }
+.tour-again { border: 0; background: none; color: var(--rubric); font: italic 15px var(--serif); text-decoration: underline; cursor: pointer; padding: 4px 2px; margin: -4px -2px; }
 @media (prefers-reduced-motion: reduce) { .tour-spot, .tour-card { transition: none; } .tour-spot::after, .tour-card.in { animation: none; } }
 @media print { .tour { display: none !important; } }
 /* the tour, animated (Joseph, 4 Dec 2026: "The tour should be animated nicely") */

@@ -59,8 +59,8 @@
   function group(title, rows) { return el('section', {class: 'set-grp'}, [el('h2', {text: title})].concat(rows)); }
   var html = d.documentElement;
   // Only what holds for the whole site is here (Joseph, 5 Dec 2026: "only settings which apply universally should be in the
-  // universal settings box on the side"). The Mass (I am, the form, the province, rubrics, study, readings in English,
-  // practice), the Office (breviary, chant, the priest's parts) and the booklets (design, rubrics, the Canon) keep theirs
+  // universal settings box on the side"). The Mass (I am, the form, the province, rubrics, study,
+  // practice; Readings in English is in both, 5 Dec 10:42), the Office (breviary, chant, the priest's parts) and the booklets (design, rubrics, the Canon) keep theirs
   // in their own page's Settings, which read and write the same keys.
   function build(root, onChange) {
   changed = onChange || null;
@@ -68,6 +68,12 @@
   // ---- reading
   var reading = group('Reading', [
     row('Language', 'Latin with the English a tap away, the two side by side, or English', choice('enMode', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], get('enMode') || 'tap', function (v) { put('enMode', v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (e) {} }, 'Language')),
+    // Readings in English here too, for the whole site (Joseph, 5 Dec 2026, 10:42: "put the readings in English in the universal
+    // settings for the website"); the same key as the switch in the Mass page's own Settings (js/app.js ProprOP.setReadEn)
+    row('Readings in English', 'Sing the lessons, Epistles, Gospels and the Passion in English, on the Dominican tones; in the booklets too', toggle('readEn', get('readEn') === '1', function (on) {
+      if (window.ProprOP && ProprOP.setReadEn) ProprOP.setReadEn(on); else put('readEn', on ? '1' : '0');
+      if (changed) changed('readEn');
+    })),
     row('Calendar', 'The Dominican calendar of 1939, or the reformed calendar of 1960', choice('calendar', [['1939', '1939'], ['1960', '1960']], get('calendar') === '1939' ? '1939' : '1960', null, 'Calendar'))]);
 
   // ---- appearance

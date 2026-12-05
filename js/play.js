@@ -505,7 +505,16 @@
       // a Mass part: in its heading, beside the mode, for the part's own chant; the chants that follow in the same part
       // (the versicles after the Asperges, say) each get a line of their own
       var part = box.closest('.part'), head = part && part.querySelector(':scope > .part-head');
-      if (head && part.querySelector('.chant') === box) { var mo = head.querySelector('.mode'); if (mo && mo.nextSibling) head.insertBefore(b, mo.nextSibling); else head.appendChild(b); if (!mo) b.classList.add('pl-push'); }
+      // the people's answer (js/app.js respLine): beside its staff (style.css .o-resp), never in the heading or on a line of its own
+      if (box.parentNode && box.parentNode.classList.contains('o-resp')) { b.classList.add('pl-side'); box.parentNode.insertBefore(b, box.nextSibling); }
+      // a short tone of one line (js/app.js trimStaff): just after its final bar
+      else if (box.classList.contains('tone-short') && box.closest('#mass') && !(head && part.querySelector('.chant') === box)) { b.classList.add('pl-side'); box.parentNode.insertBefore(b, box.nextSibling); }
+      else if (head && part.querySelector('.chant') === box) {
+        // beside the mode, the two kept together, so that on a narrow screen they go to the next line as a pair (play.css .pl-mode)
+        var mo = head.querySelector('.mode');
+        if (mo) { var pair = mo.parentNode.classList.contains('pl-mode') ? mo.parentNode : el('span', {class: 'pl-mode'}); if (!pair.parentNode) { head.insertBefore(pair, mo); pair.appendChild(mo); } pair.appendChild(b); }
+        else { head.appendChild(b); b.classList.add('pl-push'); }
+      }
       else {
         // beside a line that already names the chant, when there is one: the Library's line under the title, an Office
         // psalm's tone; otherwise on a line of its own above the chant, so that it never sits on the notes or the words
