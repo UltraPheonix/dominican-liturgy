@@ -1,0 +1,99 @@
+/* The Holy Week set (holyweek-set.html, js/hwset.js): the choices, in the builder's look (booklet.css .bld-*), and the
+   set's own pages (the cover, a picture for each day, the contents, the credits) in the Disegno design */
+
+/* ---- the choices */
+.hws-wait{text-align:center;color:var(--muted);margin:4em 0}
+.hws-pick{max-width:1180px;margin:0 auto;padding:26px 26px 60px;box-sizing:border-box}
+.hws-intro{max-width:760px;margin:0 0 18px}
+.hws-kicker{font-family:var(--caps);letter-spacing:.24em;text-transform:lowercase;color:var(--rubric);margin:0;font-size:15px}
+.hws-intro h1{font-family:var(--serif);font-weight:500;font-size:40px;line-height:1.1;margin:4px 0 10px}
+.hws-grid{display:grid;grid-template-columns:minmax(290px,350px) 1fr;gap:30px;align-items:start}
+.hws-side{position:sticky;top:8px}
+.hws-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.hws-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:6px;overflow:hidden;color:var(--ink);text-decoration:none;background:var(--paper);transition:border-color .15s,transform .15s}
+.hws-card:hover{border-color:var(--ink);transform:translateY(-2px)}
+.hws-card-art{background:#f4f1ea;display:flex;justify-content:center;align-items:center;height:230px;border-bottom:1px solid var(--line)}
+.hws-card-art img{height:200px;width:auto;box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.hws-card-t{padding:12px 16px 4px;display:flex;flex-direction:column;gap:3px;flex:1}
+.hws-card-t .hws-k{font-family:var(--caps);letter-spacing:.2em;text-transform:lowercase;color:var(--rubric);font-size:14px}
+.hws-card-t b{font-weight:600;font-size:21px}
+.hws-card-t span{color:var(--ink);font-size:16px;line-height:1.35}
+.hws-card-t i{color:var(--muted);font-size:15px}
+.hws-open{margin:10px 16px 16px;align-self:flex-start;min-height:40px;display:inline-flex;align-items:center;border:1px solid var(--ink);background:var(--ink);color:var(--paper);border-radius:20px;padding:0 16px;font-family:var(--caps);font-size:15px;letter-spacing:.06em}
+.hws-card:hover .hws-open{background:var(--rubric);border-color:var(--rubric);color:#fff}
+.hws-fine{color:var(--muted);font-style:italic;font-size:15px;margin:14px 2px 0}
+[data-theme="dark"] .hws-card-art{background:#1f1c18}
+@media (max-width:860px){
+  .hws-pick{padding:16px 14px 50px}
+  .hws-intro h1{font-size:32px}
+  .hws-grid{grid-template-columns:1fr;gap:10px}
+  .hws-side{position:static}
+  .hws-cards{grid-template-columns:1fr}
+  .hws-card{flex-direction:row}
+  .hws-card-art{height:auto;width:96px;flex:none;border-bottom:0;border-right:1px solid var(--line);padding:10px 0}
+  .hws-card-art img{height:auto;width:70px}
+  .hws-card-t{padding:10px 12px 2px}
+  .hws-card-t b{font-size:19px}
+  .hws-card-t span{font-size:15px}
+  .hws-open{display:none}
+}
+
+/* ---- one version, laid out */
+body.hws-book{background:#e9e6df;margin:0;color:#000;font-family:'EB Garamond',serif}
+body.hws-book > header.top, body.hws-book .report-btn, body.hws-book footer{display:none!important}
+.hws-frame{position:fixed;left:-12000px;top:0;width:1000px;height:900px;border:0;visibility:hidden}
+.hws-bar a{color:#BD9E5E} .hws-bar button{background:#BD9E5E;color:#000}
+.hws-bar button[disabled]{opacity:.45;cursor:default}
+.hws-prog{height:3px;background:#d6d0c3}
+.hws-prog span{display:block;height:100%;width:0;background:#1c1c1c;transition:width .4s}
+.hws-pages .hws-part:empty{display:none}
+
+/* the cover: the Man of Sorrows larger than a day's cover */
+/* the cover: centred, the Man of Sorrows larger than a day's cover, between two rules */
+.bks-disegno .hws-cover .b-cover{align-items:center;text-align:center}
+.bks-disegno .hws-cover .b-cover:after{display:block;inset:auto 26mm 15mm 26mm;top:auto;height:0;border:0;border-top:1.2pt solid #1c1c1c}
+.hws-cover .c-top{letter-spacing:.42em}
+.bks-disegno .hws-cover .b-art.plate.cover{align-self:center;margin:9mm auto 0}
+.hws-cover .b-art.plate.cover .frame{width:96mm}
+body.paper-letter .hws-cover .b-art.plate.cover .frame{width:88mm}
+.bks-disegno .hws-cover .c-band{text-align:center;margin:10mm 0 0}
+.hws-cover .c-feast{font-size:48pt}
+.hws-cover .c-note{font-size:9pt;margin-bottom:2mm}
+
+/* a picture for each day */
+.hws-plate-in{position:absolute;inset:0;padding:26mm 26mm 20mm;display:flex;flex-direction:column;align-items:center;text-align:center}
+.hws-plate-in:before{content:'';position:absolute;left:26mm;right:26mm;top:21mm;border-top:1.2pt solid #1c1c1c}
+.hws-pdate{font-variant:small-caps;letter-spacing:.2em;color:#6b645a;font-size:11pt;margin-top:2mm}
+.hws-pfeast{font-size:34pt;line-height:1.05;margin:2mm 0 2mm}
+.hws-pla{font-style:italic;color:#6b645a;font-size:12pt}
+.hws-prank{font-style:italic;font-size:10pt;color:#6b645a;margin-top:1mm}
+.hws-plate .b-art.plate.hws-big{margin:12mm auto 0;align-self:center;flex:1;min-height:0;display:flex;align-items:center;justify-content:center;width:100%}
+.hws-plate .b-art.plate.hws-big .frame{width:auto;height:100%;max-height:178mm;max-width:150mm;display:flex;align-items:center;justify-content:center}
+.hws-plate .b-art.plate.hws-big img{max-height:178mm;max-width:150mm;width:auto;height:auto}
+.hws-pcap{align-self:center;margin-top:5mm;font-style:italic;font-size:9.5pt;color:#6b645a;text-align:center}
+body.paper-letter .hws-plate .b-art.plate.hws-big .frame, body.paper-letter .hws-plate .b-art.plate.hws-big img{max-height:160mm}
+
+/* the contents */
+.hws-toc-in{position:absolute;left:24mm;right:24mm;top:22mm;bottom:22mm}
+.hws-toc-h{text-align:center;font-variant:small-caps;letter-spacing:.2em;font-size:15pt}
+.hws-toc-in .cr-rule{width:30%;height:.6pt;background:#1c1c1c;margin:3mm auto 7mm}
+.hws-toc{font-size:10.5pt;line-height:1.45}
+.hws-toc .toc-row{padding-left:6mm}
+.hws-toc .toc-row i{color:#6b645a}
+.hws-toc .toc-row.day{padding-left:0;margin-top:3.2mm;font-variant:small-caps;letter-spacing:.08em;font-size:12pt;border-bottom:.4pt solid #a8a296;padding-bottom:.6mm;margin-bottom:.8mm}
+.hws-toc .toc-row.day:first-child{margin-top:0}
+.hws-toc .toc-row.day i{font-variant:normal;letter-spacing:0;font-size:10.5pt}
+
+/* the credits */
+.hws-cred-in{position:absolute;left:24mm;right:24mm;top:30mm;bottom:24mm;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.hws-credpage .b-art.plate.hws-tail .frame{width:34mm}
+.hws-credpage .b-credits{font-size:8.5pt;margin-top:10mm}
+
+@media print{
+  body.hws-book{background:#fff}
+  #book.hws-pages{transform:none!important;margin:0!important;width:auto!important}
+  .hws .b-page{break-after:page;page-break-after:always}
+  .hws .hws-part:last-child .b-page:last-child{break-after:auto;page-break-after:auto}
+  .hws-frame{display:none}
+}
+

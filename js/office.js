@@ -778,6 +778,50 @@
     getJSON(BASE + 'range.json').then(function (r) { range = r; }).catch(function () {}).then(function () { setHash(); draw(); });
   }
 
-  window.OfficeOP = {iso: iso, state: function () { return state; }, cell: cell};
+  // one Hour as data, for the printed booklets (js/booklet.js, the Holy Week set): the rows this page draws, with the chants
+  // found in them. The day is read from the Office chosen (1909 or 1954) and given as it stands there, so that a day still
+  // "in præparatione" prints as such and fills in by itself once its Office is published.
+  var SRC = {
+    '1909': 'Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909); English from Divinum Officium where the texts agree.',
+    b24: 'Rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939; the psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, Ordo Praedicatorum – 1962 (MIT licence), until they are read too. English is Divinum Officium’s, and the Missal’s for the prayer.',
+    '1954': 'Text from Divinum Officium, Ordo Praedicatorum – 1962 (MIT licence), adapted to the Dominican books of 1933–1954. English is Divinum Officium’s.'
+  };
+  function hourData(key, hour, o) {
+    o = o || {};
+    var rite = o.rite === '1909' ? '1909' : '1954', h = HOURS.filter(function (x) { return x[0] === hour; })[0];
+    if (!h) return Promise.reject(new Error('no Hour ' + hour));
+    if (state.rite !== rite) { state.rite = rite; BASE = BASES[rite]; cache = {}; common = null; shards = {}; range = null; }
+    var base = BASE, set = function () { state.date = parseIso(key); state.priest = !!o.priest; state.chant = !!o.chant; state.lang = 'both'; };
+    return Promise.all([getJSON(base + 'range.json').catch(function () { return null; }), getJSON(base + key.slice(0, 4) + '/' + key.slice(5) + '.json'),
+      common ? null : getJSON(base + 'common.json'), o.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null])
+      .then(function (r) {
+        var day = r[1];
+        if (r[2]) common = r[2];
+        set();
+        return Promise.all(neededShards(day).filter(function (s) { return !shards[s]; }).map(function (s) {
+          return getJSON(base + 'psalter/' + s + '.json').then(function (j) { shards[s] = j; });
+        })).then(function () { return [day, r[0]]; });
+      })
+      .then(function (r) {
+        var day = r[0];
+        set(); curDay = day;
+        toneCtx = o.chant ? makeToneCtx(day, hour) : null;   // (the tunes chosen by day at Compline; the recited tones only where js/tones.js is loaded)
+        var t = titleOf(day, hour).split(' ~ ');
+        var rows = rowsOf(day, hour).map(function (row) {
+          var la = cell(row[0], day), en = cell(row[1], day);
+          var segs = o.chant ? chantSegs(la.lines, la.head).map(function (g) {
+            var m = chantMap && chantMap[g.key];
+            return {s: g.s, e: g.e, kind: g.kind, file: g.file || (m && m[0]) || null, mode: g.mode || (m && m[1]) || '', tp: g.file ? true : !!(m && m[2]), gabc: g.gabc || null, roman: !!(m && m[5] === 'R')};
+          }).filter(function (g) { return g.file || g.gabc; }) : [];
+          var kc = rite === '1954' && day.k && day.k[row[0]];
+          return {head: la.head, headEn: en.head, la: la.lines, en: en.lines, segs: segs, cite: kc || ''};
+        });
+        return {hour: hour, la: h[1], en: h[2], title: t[0], rank: t[1] || '', rows: rows, rite: rite, range: r[1],
+          src: rite === '1909' ? SRC['1909'] : (day.src === 'b24' || (day.vsrc === 'b24' && hour === 'Vespera')) ? SRC.b24 : SRC['1954']};
+      });
+  }
+  function plainLine(l) { return fmt(l).replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }
+
+  window.OfficeOP = {iso: iso, state: function () { return state; }, cell: cell, hour: hourData, HOURS: HOURS, plain: plainLine};
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();

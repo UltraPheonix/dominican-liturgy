@@ -20,6 +20,11 @@
   var TRANS = {facing: 'facing', below: 'below', none: 'none'}[params.get('tr')] || 'facing';
   var PAPER = params.get('paper') === 'letter' ? 'letter' : 'a4';
   var SKIP = (params.get('skip') || '').split(',').filter(Boolean);
+  // the Holy Week set (holyweek-set.html, js/hwset.js; Joseph, 5 Dec 2026): set=1 lays out a day without its own cover and
+  // credits, for the set to gather; office=1909|1954 with oh=<Hours before the Mass>|<Hours after> adds the Hours of that
+  // Office around the Mass (js/bkoffice.js)
+  var SET = params.get('set') === '1', OFFICE = {'1909': '1909', '1954': '1954'}[params.get('office')] || null;
+  var OH = (params.get('oh') || '').split('|').map(function (x) { return x.split(',').filter(Boolean); });
   // the text block stays 168 mm wide on both papers (the chant is laid out the same); Letter is shorter (279.4 mm)
   var G = PAPER === 'letter' ? {pageW: 215.9 * MM, pageH: 279.4 * MM, top: 19 * MM, bot: 24 * MM, side: 23.95 * MM, gap: 7 * MM}
     : {pageW: 210 * MM, pageH: 297 * MM, top: 19 * MM, bot: 24 * MM, side: 21 * MM, gap: 7 * MM};
@@ -178,7 +183,7 @@
     o = o || {};
     var box = el('div', {class: 'b-chant'}), u = U(box); u.chant = true;
     var w = o.width || colWidth();
-    pending.push(A.renderInto(box, gabc, {}, null, chantCtx({width: w, size: o.size, glyph: o.glyph, noDrop: true})));
+    pending.push(A.renderInto(box, gabc, {}, null, chantCtx({width: w, size: o.size, glyph: o.glyph, noDrop: !o.dropCap})));
     return u;
   }
   // a manuscript initial in place of the drawn initial letter
@@ -393,7 +398,7 @@
       if (/^Ad Missam/.test(sec.la)) return;
       var office = /^Ad (Matutinum|Laudes|Horas|Completorium)/.test(sec.la);
       var i0 = (sec.blocks || []).filter(function (b) { return b.t === 'I' && /Ex |From /.test(b.en || b.la || ''); })[0];
-      out.push({id: 'hw-' + n, hw: n, la: hwPlain(sec.la), en: hwPlain(sec.en || '') + (office ? ' (the Office)' : ''), src: sec.src || (i0 ? hwPlain(i0.en || i0.la).replace(/^From the /, '') : ''), on: true});   // Joseph, 3 Dec 2026 09:20: the Office hours ticked by default too
+      out.push({id: 'hw-' + n, hw: n, la: hwPlain(sec.la), en: hwPlain(sec.en || '') + (office ? ' (the Office)' : ''), src: sec.src || (i0 ? hwPlain(i0.en || i0.la).replace(/^From the /, '') : ''), on: true, office: office});   // Joseph, 3 Dec 2026 09:20: the Office hours ticked by default too
     });
     // the Salve procession after Compline belongs to the Office, not to a Mass booklet (Joseph, 3 Dec 2026, 13:30)
     if (false) out.push({id: 'proc-salve', proc: ['salve'], after: true, la: 'Processio de B. M. V. post Completorium', en: 'The Salve Regina procession after Compline (every day)', src: 'Processionarium O.P. 1913, pp. 89-95', on: true});   // ticked by default (Joseph, 3 Dec 2026 09:20)
@@ -1139,6 +1144,7 @@
     return bits.join(' ');
   }
   function creditsUnit() {
+    if (SET) return;   // (the set prints one page of credits for the whole week)
     var t = [
       ['Texts', 'Order of Mass and rubrics after the Missale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1939); proper texts from the Graduale O.P. (1950) and the St Dominic Missal; Epistle and Gospel from the Vulgate, in English from the Douay-Rheims Bible. The English of the chants is the Douay-Rheims where the chant is Scripture; other English translations are AI translations, not yet checked by a human translator.'],
       ['Chant', 'Graduale juxta ritum Sacri Ordinis Prædicatorum (Rome, 1950), GABC from GregoBase; the priest’s chants (Preface, Pater noster, Pax) transcribed from the Missale O.P., Appendix. Engraved with Exsurge.'],
@@ -1359,6 +1365,23 @@
   }
 
   // ================================================================== build
+  // the set's contents for this day (js/hwset.js): the Hours, the rites of Holy Week by their sections, and where the Mass begins
+  var OFF = null;
+  function setOutline(seq, m0, m1) {
+    var out = [], pg = function (u) { return u && u.page != null ? u.page : null; };
+    units.forEach(function (u, i) { if (u.office) out.push({kind: 'hour', la: u.office[0], en: u.office[1], page: pg(u), i: i}); });
+    var names = [];
+    seq.forEach(function (it) { if (it.t === 'hwtext' && it.s && !it.s.cont && it.s.la) names.push([hwPlain(it.s.la), hwPlain(it.s.en || '')]); });
+    var hit = {}, a = units.indexOf(m0), b = units.indexOf(m1);
+    for (var i = a + 1; i < b; i++) {
+      var u = units[i], t = u.n.classList && u.n.classList.contains('b-head') && u.n.querySelector('.b-title');
+      if (!t) continue;
+      names.forEach(function (nm, k) { if (!hit[k] && t.textContent.indexOf(nm[0]) >= 0) { hit[k] = 1; out.push({kind: 'rite', la: nm[0], en: nm[1], page: pg(u), i: i}); } });
+    }
+    var first = null; for (var j = a + 1; j < b && !first; j++) if (pg(units[j]) != null) first = units[j];
+    if (first) out.push({kind: 'mass', page: pg(first), i: a + 1});
+    return out.sort(function (a, b) { return a.i - b.i; });
+  }
   function build(api) {
     A = api; D = api.D; S = api.state();
     // the Booklets tab: the builder (js/bbuilder.js) is drawn instead of a booklet
@@ -1380,6 +1403,8 @@
     // the day's special rites kept in this booklet: those the builder ticked (x=<ids>), else those on by default
     var XALL = extrasOf(api), XP = params.get('x');
     XTR = XALL.filter(function (x) { return XP !== null ? XP.split(',').indexOf(x.id) >= 0 : x.on; });
+    // the set with the Office of 1909: the Hours of Holy Thursday are that Office's, not the later Office printed with the rite
+    if (OFFICE === '1909') XTR = XTR.filter(function (x) { return !x.office; });
     if (!xOn('asp')) ORD.as = null;
     document.title = BOOK_NAME + ' — ' + feastEnglish() + ' ' + iso(S.date);
     document.body.classList.add('bk-' + BOOK);
@@ -1413,7 +1438,17 @@
       });
       return preload(seq);
     }).then(function () {
+      if (!OFFICE || BOOK === 'read') return null;
+      var load = function (src) { return new Promise(function (ok, no) { var sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = function () { no(new Error(src + ' could not be loaded')); }; document.head.appendChild(sc); }); };
+      return (window.OfficeOP && OfficeOP.hour ? Promise.resolve() : load('js/chant.js').then(function () { return load('js/office.js'); })).then(function () { return window.OPBookOffice ? 0 : load('js/bkoffice.js'); })
+        .then(function () { return OPBookOffice.load(OFFICE, iso(S.date), OH, BOOK); }).then(function (o) { OFF = o; });
+    }).then(function () {
+      var kit = OFF && {U: U, el: el, heading: heading, rubric: rubric, para: para, pair: pair, section: section, gabc: gabcInline, mark: mark, J: J, BOOK: BOOK, TRANS: TRANS, A: A, tocEntry: tocEntry};
+      if (OFF) OFF.before(kit);
+      var m0 = SET ? U(el('div', {class: 'b-mark'})) : null;   // (where the Mass and its rites begin and end, for the set's contents)
       if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
+      var m1 = SET ? U(el('div', {class: 'b-mark'})) : null;
+      if (OFF) OFF.after(kit);
       var area = el('div', {class: 'b-measure'}), held = []; document.body.appendChild(area);
       // chants are drawn in the measuring area, at their column's width
       var sect = BOOK === 'priest' ? 'two' : 'one';
@@ -1436,6 +1471,7 @@
         measureAll(area);
         var cv = el('div', {class: 'b-page cover'}, [cover()]);
         root.appendChild(cv);
+        if (SET) { window.__bkCover = cv.cloneNode(true); cv.remove(); }
         return paginate(root, area);
       }).then(function (pages) {
         area.remove();
@@ -1453,6 +1489,7 @@
           });
           if ((BOOK === 'priest' || BOOK === 'read') && rows.length > 22) toc.classList.add('two');
         }
+        if (SET) window.__bkOutline = setOutline(seq, m0, m1);
         document.getElementById('bStatus').textContent = (pages.length + 1) + ' pages · ready to print';
         document.body.classList.add('b-ready');
         if (EMBED) { fit(); window.addEventListener('resize', fit); }
