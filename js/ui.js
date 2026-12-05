@@ -167,7 +167,7 @@
       ['.lib-nav', 'Everything to look up', 'The chants, the psalm tones, the rubrics of the Missal, the Cæremoniale, the Processionarium, the priest’s prayers and Holy Week.'],
       ['.lbx-q', 'Find a chant', 'Type a few words of a chant, a day or a saint, in Latin or English.', {demo: ['Puer natus', 'Puer natus est nobis · Introit']}],
       ['.lbx-groups', 'Narrow it down', 'Mass propers, the Ordinary, hymns or the Office; then the time of year, the mode and the book.', {tap: '.lbx-g', at: '.lbx-g:nth-of-type(4)', hint: 'Try it: tap Hymns', ok: 'Only the hymns now.'}],
-      ['.lbx-item', 'Open a chant', 'Its score, its English, the days it is sung, and a button to print it.'],
+      ['.lbx-item', 'Open a chant', 'Its score, its English, the days it is sung, and a button to print it.', {late: 1}],
       ['.srch-btn', 'Search from any page', 'The magnifying glass at the top (or ⌘K, Ctrl K) searches the whole site in English or Latin, and forgives a typo.'],
       ['.report-btn', 'Report a mistake', '“Report an error” at the foot of every page writes to us about anything wrong in a text, a chant, a rubric or the calendar.'],
       [null, 'That’s the tour', 'You can take it again, or change your starting choices, any time in Settings. May it serve your prayer.']]}];
@@ -189,7 +189,7 @@
       Array.prototype.forEach.call(document.querySelectorAll('dialog[open]'), function (d) { try { d.close(); } catch (e) {} if (d.classList.contains('new-dlg')) d.remove(); });
       var P = TPAGES[pi];
       var vis = function (sel) { if (!sel) return null; var els = document.querySelectorAll(sel); for (var i = 0; i < els.length; i++) { var r = els[i].getBoundingClientRect(); if (r.width > 4 && r.height > 4 && getComputedStyle(els[i]).visibility !== 'hidden') return els[i]; } return null; };
-      var steps = P.steps.filter(function (t) { return (!t[0] || vis(t[0])) && !(t[3] && t[3].when && !t[3].when()); });
+      var steps = P.steps.filter(function (t) { return (!t[0] || vis(t[0]) || (t[3] && t[3].late)) && !(t[3] && t[3].when && !t[3].when()); });
       var total = TPAGES.length;
       var hero = '<svg class="tour-hero" viewBox="0 0 240 64" aria-hidden="true">' + [14, 24, 34, 44].map(function (y, k) { return '<line x1="8" x2="232" y1="' + y + '" y2="' + y + '" style="animation-delay:' + (k * 90) + 'ms"/>'; }).join('') +
         '<path class="tc" d="M14 18h6v4h-3v14h3v4h-6z" style="animation-delay:380ms"/>' +

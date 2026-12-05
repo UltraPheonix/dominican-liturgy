@@ -253,20 +253,28 @@
   }
 
   // ---------------------------------------------------------------- the list
-  // The page is built once: the title, the search, the kinds of chant and a Filters button (the time of the year, the mode,
-  // the book) that opens a panel; the filters in use show as chips that take them off. Typing changes only the list below,
-  // so the search box (and a phone's keyboard) stays as it is. (Joseph, 5 Dec 2026: "It looks a little cluttered and hard
-  // to understand now")
-  var shown = 150, built = false, R = {}, panelOpen = false;
+  // Two views (Joseph, 5 Dec 2026: "It still looks really cluttered to me; you can be a bit more free with the design").
+  // The library's own page: the title, the search, and the kinds of chant as six cards to open; the times of the year; the
+  // chants opened lately. A list: the kind, the season or the search as its title, how many chants, the search, one row of
+  // filters (each opens its choices under it), and the chants. The search box is one and the same in both, so that typing
+  // from the library's page goes on into the list without the keyboard closing.
+  var shown = 150, built = false, R = {}, panelOpen = null;
   var SHORT = {mass: 'Propers', ord: 'Ordinary', hy: 'Hymns', off: 'Office', rites: 'Rites'};
-  function set(k, v) { S[k] = v; if (k === 'g') S.type = ''; shown = 150; writeH(S); drawList(); }
+  var GDESC = {mass: 'Introits, Graduals, Alleluias, Offertories and Communions', ord: 'Kyries, Glorias, Credos, Sanctus and Agnus Dei',
+    hy: 'The hymns of the Office and the Mass', off: 'Antiphons, responsories and canticles', rites: 'Prefaces, the Pater noster, litanies and Holy Week'};
+  function isHome() { return !(S.q || S.g || S.type || S.mode || S.src || S.l || S.z || S.a); }
+  function set(k, v) { S[k] = v; if (k === 'g') { S.type = ''; if (v) delete S.a; } shown = 150; writeH(S); drawList(); }
+  function go(o) { var q = S.q; S = o; if (q && !('q' in o)) S.q = q; panelOpen = null; shown = 150; R.f0 = true; writeH(S); drawList(); window.scrollTo(0, 0); }
   function build() {
     built = true;
     main.innerHTML = '';
     main.className = 'lib-page lbx';
     document.title = 'Dominican Rite — Chant library';
-    main.appendChild(el('header', {class: 'lbx-head'}, [el('div', {class: 'lbx-hrow'}, [el('h1', {text: 'Chant library'}), langSeg()]),
-      el('p', {class: 'lbx-lede', text: C.length.toLocaleString() + ' chants sung on this site, each with its score, its book and the days it is sung.'})]));
+    // the way back to the library's page (in a list), and the library's language
+    R.back = el('a', {href: '#', class: 'lbx-back lbx-home-a', text: '‹ Chant library'});
+    R.back.addEventListener('click', function (e) { e.preventDefault(); R.q.value = ''; R.x.hidden = true; go({q: ''}); });
+    main.appendChild(R.top = el('div', {class: 'lbx-crow lbx-top'}, [el('nav', {class: 'lbx-crumbs', 'aria-label': 'Back'}, [R.back]), langSeg()]));
+    main.appendChild(el('header', {class: 'lbx-head'}, [R.h1 = el('h1', {text: 'Chant library'}), R.sub = el('p', {class: 'lbx-lede', 'aria-live': 'polite'})]));
     var q = R.q = el('input', {type: 'search', class: 'lbx-q', placeholder: 'Search chants, days, saints', value: S.q || '', 'aria-label': 'Search the chants', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false', enterkeyhint: 'search'});
     var x = R.x = el('button', {type: 'button', class: 'lbx-x', 'aria-label': 'Clear the search', hidden: S.q ? null : ''}, [el('span', {'aria-hidden': 'true', html: '<svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'})]);
     var t0 = null;
@@ -279,26 +287,48 @@
       if (e.key === 'Escape' && q.value) { e.preventDefault(); q.value = ''; x.hidden = true; S.q = ''; writeH(S); drawList(); }
     });
     x.addEventListener('click', function () { q.value = ''; x.hidden = true; S.q = ''; shown = 150; writeH(S); drawList(); q.focus(); });
-    var fb = R.fb = el('button', {type: 'button', class: 'lbx-fbtn', 'aria-expanded': 'false', 'aria-controls': 'lbxPanel'}, [
-      el('span', {'aria-hidden': 'true', html: '<svg viewBox="0 0 24 24" width="17" height="17"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="10" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'}),
-      el('span', {class: 'lbx-fbtn-t', text: 'Filters'}), R.fn = el('span', {class: 'lbx-fbadge', hidden: ''})]);
-    fb.addEventListener('click', function () { panelOpen = !panelOpen; drawList(); });
     main.appendChild(el('div', {class: 'lbx-bar'}, [el('div', {class: 'lbx-qwrap'}, [el('span', {class: 'lbx-qicon', 'aria-hidden': 'true', html: '<svg viewBox="0 0 24 24" width="18" height="18"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'}), q, x])]));
-    main.appendChild(R.groups = el('div', {class: 'lbx-groups', role: 'group', 'aria-label': 'Kind of chant'}));
-    main.appendChild(R.types = el('div', {class: 'lbx-types-w'}));
-    // how many chants, Clear all, and the Filters button; under it the panel and the filters in use
-    R.clr = el('button', {type: 'button', class: 'lbx-clear', text: 'Clear all', hidden: ''});
-    R.clr.addEventListener('click', function () { S = {}; panelOpen = false; R.q.value = ''; R.x.hidden = true; shown = 150; writeH(S); drawList(); });
-    main.appendChild(R.count = el('div', {class: 'lbx-count'}, [R.cn = el('span', {class: 'lbx-cn', 'aria-live': 'polite'}), el('span', {class: 'lbx-cr'}, [R.clr, fb])]));
-    main.appendChild(R.panel = el('div', {class: 'lbx-panel', id: 'lbxPanel', hidden: ''}));
-    main.appendChild(R.chips = el('div', {class: 'lbx-chips'}));
-    main.appendChild(R.list = el('div', {class: 'lbx-list'}));
-    main.appendChild(R.more = el('div'));
+    // the library's page: the kinds of chant as cards (All chants first, so that the Hymns are the fourth, as the tour has them)
+    R.home = el('div', {class: 'lbx-homev'});
+    R.groups = el('div', {class: 'lbx-groups lbx-cards', role: 'group', 'aria-label': 'Kind of chant'});
+    [['all', 'All chants', 'Every chant, from A to Z']].concat(GROUPS.map(function (g) { return [g[0], g[1], GDESC[g[0]]]; })).forEach(function (g) {
+      var n = g[0] === 'all' ? C.length : C.filter(function (c) { return groupOf(c.type) === g[0]; }).length;
+      var b = el('button', {type: 'button', class: 'lbx-g lbx-card' + (g[0] === 'all' ? ' lbx-card-all' : '')}, [
+        el('span', {class: 'lg', text: g[1]}), el('span', {class: 'lbx-cd', text: g[2]}), el('span', {class: 'n', text: n.toLocaleString() + ' chants'})]);
+      b.addEventListener('click', function () { if (g[0] === 'all') go({a: '1'}); else go({g: g[0]}); });
+      R.groups.appendChild(b);
+    });
+    R.home.appendChild(R.groups);
+    var yr = el('div', {class: 'lbx-year'}, [el('h2', {class: 'lbx-h2', text: 'Through the year'})]), yl = el('div', {class: 'lbx-yl'});
+    SEASONS.forEach(function (z) {
+      var b = el('button', {type: 'button', class: 'lbx-yb', text: z[1]});
+      b.addEventListener('click', function () { go({z: z[0]}); });
+      yl.appendChild(b);
+    });
+    yr.appendChild(yl);
+    R.home.appendChild(yr);
+    R.home.appendChild(R.recent = el('div', {class: 'lbx-recentv'}));
+    // the language of the library, at the foot of its page (in a list and on a chant, at the top beside the way back)
+    R.home.appendChild(el('div', {class: 'lbx-langv'}, [el('h2', {class: 'lbx-h2', text: 'Language of the chants'}), langSeg()]));
+    main.appendChild(R.home);
+    // a list: one row of filters, the choices of the one opened, the chants
+    R.listv = el('div', {class: 'lbx-listv'});
+    R.listv.appendChild(R.fbar = el('div', {class: 'lbx-fbar', role: 'group', 'aria-label': 'Filters'}));
+    R.listv.appendChild(R.panel = el('div', {class: 'lbx-panel', id: 'lbxPanel', hidden: ''}));
+    R.listv.appendChild(R.list = el('div', {class: 'lbx-list'}));
+    R.listv.appendChild(R.more = el('div'));
+    main.appendChild(R.listv);
   }
-  function chip(label, onX) {
-    var b = el('button', {type: 'button', class: 'lbx-chip', 'aria-label': 'Remove ' + label}, [label, el('span', {class: 'lbx-chip-x', 'aria-hidden': 'true', text: '×'})]);
-    b.addEventListener('click', onX);
-    return b;
+  function chantRow(c, ranked) {
+    var days = c.uses.filter(function (u) { return u[0] !== '_page'; }), pg = c.uses.filter(function (u) { return u[0] === '_page'; })[0];
+    var use = (ranked && hitDayOf(c)) || days[0];
+    var where = use ? dayOf(use) + (days.length > 1 ? ' and ' + (days.length - 1) + ' more' : '') : pg ? PAGE[pg[1]] || '' : '';
+    var m = c.mode && modeOf(c.mode);
+    return el('a', {class: 'lbx-item', href: '#c=' + encodeURIComponent(c.id), 'data-id': c.id}, [
+      el('span', {class: 'lbx-inc', text: titleOf(c)}),
+      LANG === 'both' && c.eh ? el('span', {class: 'lbx-gloss', text: c.eh}) : null,
+      el('span', {class: 'lbx-meta'}, [el('span', {class: 'lbx-kind', text: kindOf(c)}), where ? el('span', {class: 'lbx-where', text: where}) : null]),
+      m ? el('span', {class: 'lbx-mode', title: 'Mode ' + m, 'aria-label': 'mode ' + m, text: m}) : el('span', {class: 'lbx-mode lbx-mode-0'})]);
   }
   // ONE: the chant shown on its own (null on the list). PLACE: where the list was when a chant was opened from it (the
   // chant's row and how far down the screen it was), so that coming back shows the list as it was left.
@@ -328,85 +358,97 @@
   function keepPlace(fn) { var pl = window.scrollY > 40 ? placeNow() : null; fn(); if (pl) restorePlace(pl); }
   function drawList() {
     document.title = 'Dominican Rite — Chant library';
-    // the kinds: All, then the five groups (with how many each holds for the search and filters in use)
-    var forG = search(filtered(['g', 'type'])).hits, gc = {}; forG.forEach(function (c) { var g = groupOf(c.type); gc[g] = (gc[g] || 0) + 1; });
-    R.groups.innerHTML = '';
-    [['', 'All', 'All', forG.length]].concat(GROUPS.map(function (g) { return [g[0], g[1], SHORT[g[0]], gc[g[0]] || 0]; })).forEach(function (g) {
-      var on = (S.g || '') === g[0];
-      var b = el('button', {type: 'button', class: 'lbx-g' + (on ? ' on' : ''), 'aria-pressed': on ? 'true' : 'false'}, [el('span', {class: 'lg', text: g[1]}), el('span', {class: 'sh', text: g[2]}), el('span', {class: 'n', text: g[3].toLocaleString()})]);
-      if (!on && !g[3] && g[0]) b.disabled = true;
-      b.addEventListener('click', function () { set('g', on && g[0] ? '' : g[0]); });
-      R.groups.appendChild(b);
-    });
-    // the kinds of the group chosen (the hymns are one kind)
-    R.types.innerHTML = '';
-    if (S.g && S.g !== 'hy') {
-      var G = GROUPS.filter(function (g) { return g[0] === S.g; })[0], forT = search(filtered('type')).hits, tc = {}; forT.forEach(function (c) { tc[c.type] = (tc[c.type] || 0) + 1; });
-      R.types.appendChild(seg('lbx-types', [['', 'All', null]].concat(G[2].filter(function (t) { return tc[t] || S.type === t; }).map(function (t) { return [t, nice(t), tc[t] || 0, t]; })), S.type || '', function (v) { set('type', v); }));
+    var home = isHome();
+    R.home.hidden = !home; R.listv.hidden = home; R.top.hidden = home;
+    main.classList.toggle('lbx-is-home', home);
+    var G = S.g ? GROUPS.filter(function (g) { return g[0] === S.g; })[0] : null, Z = S.z ? SEASONS.filter(function (z) { return z[0] === S.z; })[0] : null;
+    R.q.placeholder = G ? 'Search the ' + (S.g === 'mass' ? 'propers' : S.g === 'ord' ? 'Ordinary' : S.g === 'rites' ? 'chants of the rites' : G[1].toLowerCase()) : 'Search chants, days, saints';
+    if (home) {
+      LAST = [];
+      R.h1.textContent = 'Chant library';
+      R.sub.textContent = C.length.toLocaleString() + ' chants, each with its score and its days.';
+      R.panel.hidden = true; panelOpen = null;
+      // the chants opened lately
+      R.recent.innerHTML = '';
+      var rec = recent().slice(0, 5);
+      if (rec.length) {
+        R.recent.appendChild(el('h2', {class: 'lbx-h2', text: 'Opened lately'}));
+        var rl = el('div', {class: 'lbx-list'});
+        rec.forEach(function (id) { rl.appendChild(chantRow(byId[id])); });
+        R.recent.appendChild(rl);
+      }
+      return;
     }
-    // the panel of filters
-    var nf = (S.z ? 1 : 0) + (S.mode ? 1 : 0) + (S.src ? 1 : 0);
-    R.fn.hidden = !nf; R.fn.textContent = nf || '';
-    R.fb.classList.toggle('on', panelOpen || !!nf);
-    R.fb.setAttribute('aria-expanded', panelOpen ? 'true' : 'false');
-    R.panel.hidden = !panelOpen;
+    // the title: the kind, the time of the year, or the whole library
+    R.h1.textContent = G ? G[1] : Z && !S.q ? Z[1] : S.a && !S.q ? 'All chants' : 'Chant library';
+    // the row of filters: each a button that opens its choices under it; one in use is tinted and says what it is
+    var fbtn = function (k, label, val) {
+      var on = panelOpen === k;
+      var b = el('button', {type: 'button', class: 'lbx-fb' + (val ? ' set' : '') + (on ? ' open' : ''), 'aria-expanded': on ? 'true' : 'false', 'aria-controls': 'lbxPanel'}, [el('span', {class: 'lbx-fbl', text: val || label}), el('span', {class: 'lbx-chev', 'aria-hidden': 'true'})]);
+      if (val) b.setAttribute('aria-label', label + ': ' + val);
+      b.addEventListener('click', function () { panelOpen = on ? null : k; drawList(); });
+      return b;
+    };
+    // the row keeps its place as it is drawn again, shows a choice just opened, and goes back to its start for a new list
+    var fx = R.f0 ? 0 : R.fbar.scrollLeft; R.f0 = false;
+    R.fbar.innerHTML = '';
+    R.fbar.appendChild(fbtn('kind', 'Kind', S.type ? nice(S.type) : null));
+    R.fbar.appendChild(fbtn('z', 'Time of year', Z ? Z[1] : null));
+    R.fbar.appendChild(fbtn('mode', 'Mode', S.mode ? 'Mode ' + S.mode : null));
+    R.fbar.appendChild(fbtn('src', 'Book', S.src || null));
+    if (S.l) { var lb = el('button', {type: 'button', class: 'lbx-fb set', 'aria-label': 'Remove the letter ' + S.l.toUpperCase()}, ['Letter ' + S.l.toUpperCase() + ' ×']); lb.addEventListener('click', function () { set('l', ''); }); R.fbar.appendChild(lb); }
+    if (S.type || S.z || S.mode || S.src || S.l) {
+      var rs = el('button', {type: 'button', class: 'lbx-clear', text: 'Reset'});
+      rs.addEventListener('click', function () { S.type = S.z = S.mode = S.src = S.l = ''; if (!S.g && !S.q) S.a = '1'; panelOpen = null; shown = 150; R.f0 = true; writeH(S); drawList(); });
+      R.fbar.appendChild(rs);
+    }
+    R.fbar.scrollLeft = fx;
+    var ob = R.fbar.querySelector('.lbx-fb.open');
+    if (ob) { var fr = R.fbar.getBoundingClientRect(), br = ob.getBoundingClientRect(); if (br.right > fr.right - 24) R.fbar.scrollLeft += br.right - fr.right + 32; else if (br.left < fr.left) R.fbar.scrollLeft -= fr.left - br.left + 8; }
+    // the choices of the filter opened
     R.panel.innerHTML = '';
-    if (panelOpen) {
+    R.panel.hidden = !panelOpen;
+    var pick = function (k, v) { panelOpen = null; S[k] = v; if (isHome()) S.a = '1'; shown = 150; writeH(S); drawList(); };
+    if (panelOpen === 'kind') {
+      // the kinds, and the usages of the kind chosen
+      var forG = search(filtered(['g', 'type'])).hits, gc = {}; forG.forEach(function (c) { var g = groupOf(c.type); gc[g] = (gc[g] || 0) + 1; });
+      R.panel.appendChild(seg('lbx-opts', [['', 'Every kind', forG.length]].concat(GROUPS.map(function (g) { return [g[0], g[1], gc[g[0]] || 0]; })), S.g || '', function (v) {
+        if (!v) { S.g = S.type = ''; S.a = '1'; panelOpen = null; shown = 150; writeH(S); drawList(); return; }
+        if (v !== S.g) set('g', v); else { panelOpen = null; drawList(); }
+      }));
+      if (G && G[2].length > 1) {
+        var forT = search(filtered('type')).hits, tc = {}; forT.forEach(function (c) { tc[c.type] = (tc[c.type] || 0) + 1; });
+        R.panel.appendChild(el('p', {class: 'lbx-fl', text: G[1]}));
+        R.panel.appendChild(seg('lbx-opts', [['', 'All', forT.length]].concat(G[2].filter(function (t) { return tc[t] || S.type === t; }).map(function (t) { return [t, nice(t), tc[t] || 0, t]; })), S.type || '', function (v) { pick('type', v); }));
+      }
+    } else if (panelOpen === 'z') {
       var forZ = search(filtered('z')).hits, zc = {}; forZ.forEach(function (c) { Object.keys(c.seasons).forEach(function (z) { zc[z] = (zc[z] || 0) + 1; }); });
-      var zs = seg('lbx-seasons', [['', 'Any time', null]].concat(SEASONS.map(function (z) { return [z[0], z[1], zc[z[0]] || 0]; })), S.z || '', function (v) { set('z', v); });
+      var zs = seg('lbx-opts', [['', 'Any time', null]].concat(SEASONS.map(function (z) { return [z[0], z[1], zc[z[0]] || 0]; })), S.z || '', function (v) { pick('z', v); });
       Array.prototype.forEach.call(zs.children, function (b, i) { if (i && !zc[SEASONS[i - 1][0]] && S.z !== SEASONS[i - 1][0]) b.disabled = true; });
+      R.panel.appendChild(zs);
+    } else if (panelOpen === 'mode') {
       var forM = search(filtered('mode')).hits, mc = {}; forM.forEach(function (c) { var m = modeOf(c.mode); mc[m] = (mc[m] || 0) + 1; });
-      var modes = seg('lbx-modes', [['', 'Any', null]].concat(ROMAN.slice(1).map(function (m) { return [m, m, null, (mc[m] || 0) + ' chants in mode ' + m]; })), S.mode || '', function (v) { set('mode', v); });
+      var modes = seg('lbx-opts lbx-modes', [['', 'Any', null]].concat(ROMAN.slice(1).map(function (m) { return [m, m, null, (mc[m] || 0) + ' chants in mode ' + m]; })), S.mode || '', function (v) { pick('mode', v); });
       Array.prototype.forEach.call(modes.children, function (b, i) { if (i && !mc[ROMAN[i]] && S.mode !== ROMAN[i]) b.disabled = true; });
+      R.panel.appendChild(modes);
+    } else if (panelOpen === 'src') {
       var forB = search(filtered('src')).hits, bc = {}; forB.forEach(function (c) { bc[c.book] = (bc[c.book] || 0) + 1; });
       if (S.src && !bc[S.src]) bc[S.src] = 0;
-      var bsel = el('select', {class: 'lbx-sel', 'aria-label': 'Book'}, [el('option', {value: '', text: 'All books'})].concat(Object.keys(bc).sort(function (a, b) { return bc[b] - bc[a]; }).map(function (b) { var o = el('option', {value: b, text: b + ' (' + bc[b] + ')'}); if (S.src === b) o.selected = true; return o; })));
-      bsel.addEventListener('change', function () { set('src', bsel.value); });
-      var row = function (lab, ctl) { return el('div', {class: 'lbx-prow'}, [el('span', {class: 'lbx-fl', text: lab}), ctl]); };
-      var done = el('button', {type: 'button', class: 'lbx-pdone', text: 'Done'});
-      done.addEventListener('click', function () { panelOpen = false; drawList(); R.fb.focus(); });
-      var foot = [done];
-      if (nf) { var rs = el('button', {type: 'button', class: 'lbx-preset', text: 'Reset filters'}); rs.addEventListener('click', function () { S.z = S.mode = S.src = ''; shown = 150; writeH(S); drawList(); }); foot.unshift(rs); }
-      R.panel.appendChild(row('Sung in', zs));
-      R.panel.appendChild(row('Mode', modes));
-      R.panel.appendChild(row('Book', bsel));
-      R.panel.appendChild(el('div', {class: 'lbx-pfoot2'}, foot));
+      R.panel.appendChild(seg('lbx-opts lbx-books', [['', 'Every book', null]].concat(Object.keys(bc).sort(function (a, b) { return bc[b] - bc[a]; }).map(function (b) { return [b, b, bc[b]]; })), S.src || '', function (v) { pick('src', v); }));
     }
-    // the filters in use, each a chip that takes it off
-    R.chips.innerHTML = '';
-    if (S.z) R.chips.appendChild(chip((SEASONS.filter(function (z) { return z[0] === S.z; })[0] || [0, S.z])[1], function () { set('z', ''); }));
-    if (S.mode) R.chips.appendChild(chip('Mode ' + S.mode, function () { set('mode', ''); }));
-    if (S.src) R.chips.appendChild(chip(S.src, function () { set('src', ''); }));
-    if (S.l) R.chips.appendChild(chip('Letter ' + S.l.toUpperCase(), function () { set('l', ''); }));
-    R.chips.hidden = !R.chips.childNodes.length;
     // the chants
-    var res = search(filtered()), hits = res.hits, any = S.q || S.g || S.type || S.mode || S.src || S.l || S.z;
+    var res = search(filtered()), hits = res.hits;
     LAST = hits.map(function (c) { return c.id; });
     var what = hits.length.toLocaleString() + ' chant' + (hits.length === 1 ? '' : 's');
-    R.cn.textContent = res.near ? 'No exact match: ' + what + ' with a similar spelling' : what;
-    R.clr.hidden = !any;
+    R.sub.textContent = res.near ? 'No exact match: ' + what + ' with a similar spelling' : what;
     var list = R.list; list.innerHTML = '';
-    var rec = recent();
-    if (!any && rec.length) {
-      var rr = el('div', {class: 'lbx-recent'}, [el('span', {class: 'lbx-fl', text: 'Recently opened'})]);
-      rec.forEach(function (id) { var c = byId[id]; rr.appendChild(el('a', {class: 'lbx-rc', href: '#c=' + encodeURIComponent(id), title: nice(c.type)}, [titleOf(c)])); });
-      list.appendChild(rr);
-    }
-    if (!hits.length) list.appendChild(el('div', {class: 'lbx-none'}, [el('p', {text: 'No chant matches' + (S.q ? ' “' + S.q + '”' : '') + '.'}), el('p', {class: 'lbx-none-s', text: any && (S.g || S.type || S.mode || S.src || S.z || S.l) ? 'Try fewer words, or take off a filter.' : 'Try fewer words, the first words of the chant, or the name of the day.'})]));
+    if (!hits.length) list.appendChild(el('div', {class: 'lbx-none'}, [el('p', {text: 'No chant matches' + (S.q ? ' “' + S.q + '”' : '') + '.'}), el('p', {class: 'lbx-none-s', text: S.type || S.mode || S.src || S.z || S.l ? 'Try fewer words, or reset the filters.' : 'Try fewer words, the first words of the chant, or the name of the day.'})]));
     var ranked = !!(S.q && S.q.trim().length > 1), letter = '', letters = !ranked && hits.length > 40;
     var lim = ranked && shown === 150 ? 60 : shown;   // a search shows its best 60 at first: less to draw as each letter is typed
     hits.slice(0, lim).forEach(function (c) {
       var L0 = (keyOf(c).charAt(0) || '').toUpperCase();
       if (letters && L0 !== letter && /[A-Z]/.test(L0)) { letter = L0; list.appendChild(el('h2', {class: 'lbx-letter', text: L0})); }
-      var days = c.uses.filter(function (u) { return u[0] !== '_page'; }), pg = c.uses.filter(function (u) { return u[0] === '_page'; })[0];
-      var use = (ranked && hitDayOf(c)) || days[0];
-      var where = use ? dayOf(use) + (days.length > 1 ? ' and ' + (days.length - 1) + ' more' : '') : pg ? PAGE[pg[1]] || '' : '';
-      var m = c.mode && modeOf(c.mode);
-      list.appendChild(el('a', {class: 'lbx-item', href: '#c=' + encodeURIComponent(c.id), 'data-id': c.id}, [
-        el('span', {class: 'lbx-inc', text: titleOf(c)}),
-        LANG === 'both' && c.eh ? el('span', {class: 'lbx-gloss', text: c.eh}) : null,
-        el('span', {class: 'lbx-meta'}, [el('span', {class: 'lbx-kind', text: kindOf(c)}), where ? el('span', {class: 'lbx-where', text: where}) : null]),
-        m ? el('span', {class: 'lbx-mode', title: 'Mode ' + m, 'aria-label': 'mode ' + m, text: m}) : el('span', {class: 'lbx-mode lbx-mode-0'})]));
+      list.appendChild(chantRow(c, ranked));
     });
     R.more.innerHTML = '';
     if (hits.length > lim) {
@@ -440,8 +482,9 @@
     V.title.textContent = enT ? c.eh : c.inc;
     V.latin.hidden = !enT; V.latin.textContent = c.inc;
     var la = laKind(c.type);
-    V.kind.textContent = (LANG === 'la' ? la : LANG === 'en' ? nice(c.type) : la + (EN[c.type] && EN[c.type] !== la ? ' · ' + EN[c.type] : '')) + (c.mode && modeOf(c.mode) ? ' · mode ' + modeOf(c.mode) : '');
-    V.typeA.textContent = LANG === 'la' ? la : nice(c.type);
+    // the kind is a link to the list of its chants (it was beside All chants at the top, where a phone had no room for it)
+    V.typeA.textContent = LANG === 'la' ? la : LANG === 'en' ? nice(c.type) : la;
+    V.kindRest.textContent = (LANG === 'both' && EN[c.type] && EN[c.type] !== la ? ' · ' + EN[c.type] : '') + (c.mode && modeOf(c.mode) ? ' · mode ' + modeOf(c.mode) : '');
     V.enTop.hidden = !(c.en && LANG === 'en'); V.enBot.hidden = !(c.en && LANG === 'both');
     V.noEn.hidden = !(LANG === 'en' && !c.en);
     document.title = (enT ? c.eh : c.inc) + ' — Chant library';
@@ -460,18 +503,18 @@
     addRecent(c.id);
     main.innerHTML = '';
     main.className = 'lib-page lbx lbx-one lbx-wait';
-    var back = el('a', {href: '#', class: 'lbx-back', text: '‹ All chants'});
+    var back = el('a', {href: '#', class: 'lbx-back', text: '‹ Chant library'});
     back.addEventListener('click', function (e) { e.preventDefault(); toList(); });
-    var typeA = V.typeA = el('a', {href: '#type=' + encodeURIComponent(c.type), text: nice(c.type)});
+    var typeA = V.typeA = el('a', {href: '#type=' + encodeURIComponent(c.type), class: 'lbx-kinda', title: 'All the chants of this kind', text: nice(c.type)});
     typeA.addEventListener('click', function (e) { e.preventDefault(); PLACE = null; history.pushState(null, '', '#type=' + encodeURIComponent(c.type)); draw(); window.scrollTo(0, 0); });
-    main.appendChild(el('div', {class: 'lbx-crow'}, [el('nav', {class: 'lbx-crumbs'}, [back, ' / ', typeA]), langSeg()]));
+    main.appendChild(el('div', {class: 'lbx-crow'}, [el('nav', {class: 'lbx-crumbs', 'aria-label': 'Back'}, [back]), langSeg()]));
     main.appendChild(V.title = el('h1', {class: 'lbx-title'}));
     main.appendChild(V.latin = el('p', {class: 'lbx-latin', lang: 'la', hidden: ''}));
     // (in English, the English comes first; the line of the kind and the mode stays right above the score, where the
     // Play button sits)
     if (c.en) main.appendChild(V.enTop = enText(c, 'lbx-en-top')); else V.enTop = el('div');
     main.appendChild(V.noEn = el('p', {class: 'lbx-noen', hidden: '', text: 'There is no English for this chant on the site yet: its Latin is shown.'}));
-    main.appendChild(el('p', {class: 'lbx-sub'}, [V.kind = el('span')]));
+    main.appendChild(el('p', {class: 'lbx-sub'}, [V.kind = el('span', null, [typeA, V.kindRest = el('span')])]));
     var score = el('div', {class: 'chant lbx-score'}, [el('p', {class: 'loading', text: 'Loading the score…'})]);
     main.appendChild(score);
     // what is below the score is shown once the score is drawn, so that it does not jump down the page while it is
@@ -501,18 +544,21 @@
     }
     main.appendChild(meta);
     // the GABC
-    var src = el('pre', {class: 'lbx-gabc', hidden: ''});
-    var tg = el('button', {type: 'button', class: 'lbx-btn', text: 'Show GABC'});
-    tg.addEventListener('click', function () { src.hidden = !src.hidden; tg.textContent = src.hidden ? 'Show GABC' : 'Hide GABC'; });
+    var src = el('pre', {class: 'lbx-gabc'});
+    var gw = el('div', {class: 'lbx-gw', id: 'lbxGabc', hidden: ''});
+    var tg = el('button', {type: 'button', class: 'lbx-btn lbx-gt', 'aria-expanded': 'false', 'aria-controls': 'lbxGabc'}, ['GABC', el('span', {class: 'lbx-chev', 'aria-hidden': 'true'})]);
+    tg.addEventListener('click', function () { gw.hidden = !gw.hidden; tg.setAttribute('aria-expanded', gw.hidden ? 'false' : 'true'); });
     var cp = el('button', {type: 'button', class: 'lbx-btn', text: 'Copy GABC'});
     cp.addEventListener('click', function () { try { navigator.clipboard.writeText(src.textContent).then(function () { cp.textContent = 'Copied'; setTimeout(function () { cp.textContent = 'Copy GABC'; }, 1500); }); } catch (e) {} });
     var dl = el('a', {href: c.file, download: (c.id + '.gabc').replace(/[^\w.-]/g, '_'), class: 'lbx-btn', text: 'Download .gabc'});
     var pr = el('button', {type: 'button', class: 'lbx-btn lbx-print', text: 'Print / PDF'});
     pr.addEventListener('click', function () { printScore(c, score); });
-    main.appendChild(el('div', {class: 'lbx-tools'}, [pr, tg, cp, dl]));
+    main.appendChild(el('div', {class: 'lbx-tools'}, [pr, tg]));
     // the foot of the printed page: where the chant comes from
     main.appendChild(el('p', {class: 'lbx-pfoot', text: [c.author, c.src, c.gb ? 'GregoBase ' + c.gb : '', 'dominicanrite.com'].filter(Boolean).join(' · ')}));
-    main.appendChild(src);
+    gw.appendChild(el('div', {class: 'lbx-gtools'}, [cp, dl]));
+    gw.appendChild(src);
+    main.appendChild(gw);
     // the chant before and after it in the list it was opened from
     var ids = LAST.length ? LAST : C.map(function (x) { return x.id; }), at = ids.indexOf(c.id);
     if (at >= 0 && ids.length > 1) {
