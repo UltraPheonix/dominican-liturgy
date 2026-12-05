@@ -664,13 +664,35 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 .lbx-kind { flex: none; font-family: var(--caps); letter-spacing: .05em; font-size: 14px; }
 .lbx-where { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-style: italic; font-size: 15px; }
 .lbx-where::before { content: '·'; font-style: normal; margin: 0 7px; }
-.lbx-mode { grid-column: 2; grid-row: 1 / span 2; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; font-family: var(--caps); font-size: 13px; letter-spacing: .02em; color: var(--muted); box-sizing: border-box; }
+.lbx-mode { grid-column: 2; grid-row: 1 / span 3; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; font-family: var(--caps); font-size: 13px; letter-spacing: .02em; color: var(--muted); box-sizing: border-box; }
 .lbx-mode-0 { border-color: transparent; }
 .lbx-item:hover .lbx-mode { border-color: var(--rubric); color: var(--rubric); }
 .lbx-none { padding: 26px 0 10px; text-align: center; }
 .lbx-none p { margin: 0; font-size: 19px; }
 .lbx-none .lbx-none-s { color: var(--muted); font-style: italic; font-size: 16px; margin-top: 4px; }
 .lbx-list .lbx-recent { margin: 12px 0 4px; }
+/* the library's own language (Latin / Latin + English / English): beside the title, and beside the crumbs on a chant */
+.lbx-hrow, .lbx-crow { display: flex; align-items: center; justify-content: space-between; gap: 8px 14px; flex-wrap: wrap; }
+.lbx-hrow h1 { margin: 0 0 4px; }
+.lbx-crow { margin: 2px 0 12px; } .lbx-crow .lbx-crumbs { margin: 0; }
+.lbx-lang { flex: none; }
+/* a page's own language switch (js/pagelang.js: the Chant library, the Rubrics): three even buttons with their words centred;
+   on a phone it runs the width of the page, under the title */
+.seg.pl-lang { display: inline-flex; flex: none; }
+.seg.pl-lang button { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; min-width: 78px; padding: 1px 16px 0; font-size: 14px; line-height: 1; }
+@media (max-width: 760px) {
+  .seg.pl-lang { display: flex; width: 100%; }
+  .seg.pl-lang button { flex: 1 1 0; min-width: 0; min-height: 40px; padding: 1px 6px 0; }
+}
+.lbx-hrow { margin-bottom: 12px; }
+.lbx-gloss { grid-column: 1; font-style: italic; color: var(--muted); font-size: 16px; line-height: 1.3; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.lbx-latin { margin: 2px 0 12px; font-style: italic; color: var(--muted); font-size: 19px; }
+.lbx-en p { margin: 0 0 6px; } .lbx-en p:last-child { margin-bottom: 0; }
+.lbx-en-top { color: var(--ink); font-style: normal; font-size: 19px; line-height: 1.5; margin: 0 0 16px; }
+.lbx-noen { color: var(--muted); font-style: italic; font-size: 15.5px; margin: 4px 0 6px; }
+/* a chant: what is below the score waits for it, so that nothing jumps down the page while it is drawn */
+.lbx-one.lbx-wait .lbx-score { min-height: 150px; }
+.lbx-one.lbx-wait .lbx-score ~ * { visibility: hidden; }
 @media (max-width: 700px) {
   .lbx-lede { font-size: 16.5px; margin-bottom: 14px; }
   .lbx-q { font-size: 17px; }
@@ -685,7 +707,9 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   .lbx-panel .lbx-sel { max-width: none; }
   .lbx-item { padding: 10px 2px; column-gap: 12px; }
   .lbx-inc { font-size: 18px; }
+  .lbx-gloss { font-size: 15px; }
   .lbx-mode { width: 30px; height: 30px; font-size: 12px; }
+  .lbx-en-top { font-size: 18px; }
 }
 @media (max-width: 700px) {
   .lbx-score { padding: 12px 10px 8px; border-radius: 10px; }
@@ -765,7 +789,7 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 @media print {
   @page { size: A4; margin: 16mm 16mm 18mm; }
   body.shell, body { background: #fff !important; color: #000 !important; }
-  .lbx-one .lbx-crumbs, .lbx-one .lbx-tools, .lbx-one .lbx-pn, .lbx-one .lbx-gabc, .lib-nav, .top, .side, .tabbar, .menu, nav, .srch, .sw-toast { display: none !important; }
+  .lbx-one .lbx-crumbs, .lbx-one .lbx-lang, .lbx-one .lbx-noen, .lbx-one .lbx-tools, .lbx-one .lbx-pn, .lbx-one .lbx-gabc, .lib-nav, .top, .side, .tabbar, .menu, nav, .srch, .sw-toast { display: none !important; }
   .lbx-one .lbx-title { font-size: 26pt; margin: 0 0 2pt; }
   .lbx-one .lbx-sub { font-size: 11pt; margin: 0 0 10pt; color: #555; }
   .lbx-one .lbx-score { border: 0; padding: 0; background: none; border-radius: 0; }

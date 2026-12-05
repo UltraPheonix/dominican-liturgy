@@ -119,25 +119,84 @@ _ct, _cb = caer.html_parts(mark, INC3_RE, RUBTEXT)
 toc += _ct; body += _cb
 body.append(caer.SOURCES)
 
+# The page's own language switch (js/pagelang.js: Latin, Latin and English, English; Joseph, 5 Dec 2026). Each heading and each
+# entry of the contents has its Latin in a span (rb-h-la, rb-toc-la) beside the English one (rb-h-en, rb-toc-en), so either can
+# be hidden; and the Cæremoniale's citation (Caer. O.P. 1869, n., p.) stands after the two paragraphs, not inside the English
+# one, so that it stays when only the Latin is shown (on a computer, with both, it sits under the English as before).
+_HN = re.compile(r'(<h[23][^>]*>)(<span class="rb-n">[^<]*</span> ?)?((?:(?!<span class="rb-h-en">|</h[23]>).)+?)(<span class="rb-h-en">)', re.S)
+_TN = re.compile(r'(<a href="#[^"]*">)(<span class="rb-n">[^<]*</span> )?([^<]+?) (<span class="rb-toc-en">)')
+_CITE = re.compile(r'(<span class="caer-cite">.*?</span>)</p></div>')
+def by_lang(x):
+    x = _HN.sub(lambda m: m.group(1) + (m.group(2) or '') + '<span class="rb-h-la">' + m.group(3) + '</span>' + m.group(4), x)
+    x = _TN.sub(lambda m: m.group(1) + (m.group(2) or '') + '<span class="rb-toc-la">' + m.group(3) + '</span> ' + m.group(4), x)
+    return _CITE.sub(r'</p>\1</div>', x)
+body = [by_lang(x) for x in body]
+toc = [by_lang(x) for x in toc]
+
 # The page is very long (about a million pixels on a phone), so style.css gives each section content-visibility: auto, and the
 # browser lays out and paints only the sections near the screen. A section not yet drawn needs a height close to its real one,
 # or the scrollbar would jump about; so each section gets an estimate here, for a phone (--cp, one column) and for a computer
 # (--cd, Latin and English side by side). The numbers (characters a line, line height, heading) were fitted to the heights of
 # all the sections as Chromium draws them (median error 2-3%); once a section has been drawn the browser keeps its real height.
-_PAIR_RE = re.compile(r'<div class="rb-pair[^"]*"[^>]*><p[^>]*>(.*?)</p><p[^>]*>(.*?)</p></div>')
+_PAIR_RE = re.compile(r'<div class="rb-pair[^"]*"[^>]*><p[^>]*>(.*?)</p><p[^>]*>(.*?)</p>(<span class="caer-cite">.*?</span>)?</div>')
 def _tlen(h): return len(html.unescape(re.sub(r'<[^>]+>', '', h)))
+def _up(n, k): return -(-n // k)
+# For each language of the page's switch (--c?b both, --c?l Latin, --c?e English; the CSS below picks the pair for the language
+# shown): with one language, a computer has one column, 760 px wide.
 def est(sec):
     hd = 54 if re.search(r'<h[23][ >]', sec) else 0
-    p, dk = hd, hd
-    for la, en in _PAIR_RE.findall(sec):
-        a, b = _tlen(la), _tlen(en)
-        p += (-(-a // 42) + -(-b // 46)) * 25 + 18      # a phone: one column, 42 characters a line (the English, in italic, 46)
-        dk += max(-(-a // 62), -(-b // 65)) * 27 + 14   # a computer: two columns, 62 characters a line (65)
-    return int(round(p, -1)), int(round(dk, -1))
+    pb = db = pl = dl = pe = de = hd
+    for la, en, ct in _PAIR_RE.findall(sec):
+        a, b, c = _tlen(la), _tlen(en), _tlen(ct)
+        pb += (_up(a, 42) + _up(b + c, 46)) * 25 + 18      # a phone: one column, 42 characters a line (the English, in italic, 46)
+        db += max(_up(a, 62), _up(b + c, 65)) * 27 + 14    # a computer: two columns, 62 characters a line (65)
+        pl += (_up(a, 42) + (1 if c else 0)) * 25 + 14
+        dl += (_up(a, PL_D) + (1 if c else 0)) * 27 + 14
+        pe += (_up(b, PE_P) + (1 if c else 0)) * 25 + 14
+        de += (_up(b, PE_D) + (1 if c else 0)) * 27 + 14
+    return tuple(int(round(v, -1)) for v in (pb, db, pl, dl, pe, de))
+PL_D, PE_P, PE_D = 92, 40, 88
 def with_size(item):
     if not item.startswith('<section class="rb-sec"'): return item
-    return item.replace('<section class="rb-sec"', '<section class="rb-sec" style="--cp:%dpx;--cd:%dpx"' % est(item), 1)
+    return item.replace('<section class="rb-sec"', '<section class="rb-sec" style="--cpb:%dpx;--cdb:%dpx;--cpl:%dpx;--cdl:%dpx;--cpe:%dpx;--cde:%dpx"' % est(item), 1)
 body = [with_size(x) for x in body]
+
+# One chapter at a time (Joseph, 5 Dec 2026: "On an iPhone scrolling freezes, lands in the wrong spot and goes to blank pages").
+# The whole page is about a million pixels tall on a phone, more than Safari will lay out and keep drawn smoothly. So the text is
+# cut into its chapters (each part's opening, each article of the Cæremoniale, each general rubric: one heading h2 to the next),
+# and only one is shown (js/rubrics.js): a link to any paragraph opens its chapter; at the foot of each are the chapters before
+# and after it, and the contents. Without the script (and in print) every chapter is shown, as before.
+_H2T = re.compile(r'<h2[^>]*>(?:<span class="rb-n">([^<]*)</span> ?)?<span class="rb-h-la">(.*?)</span><span class="rb-h-en">(.*?)</span></h2>', re.S)
+def _first_id(x): return re.search(r' id="([^"]+)"', x).group(1)
+chapters = []
+for x in body:
+    starts = x.startswith('<h2') or x.startswith('<section class="rb-sources"') or re.match(r'<section[^>]*><h2', x)
+    # a part's opening that has no text of its own (its title, a note) goes with the chapter that follows it
+    if (starts and not (chapters and not any(y.startswith('<section class="rb-sec"') for y in chapters[-1]))) or not chapters: chapters.append([x])
+    else: chapters[-1].append(x)
+def _title(ch):
+    m = _H2T.search(ch[0])
+    if not m: return ('Fontes', 'Sources')
+    n = (m.group(1) + ' ') if m.group(1) else ''
+    return (n + m.group(2), n + m.group(3))
+def _pn(cls, ch, arrow):
+    la, en = _title(ch)
+    t = '<span class="rb-pn-k">%s</span><span class="rb-h-la">%s</span><span class="rb-h-en">%s</span>' % (arrow, la, en)
+    return '<a class="%s" href="#%s">%s</a>' % (cls, _first_id(ch[0]), t)
+_body = []
+parts = ['caer' if (' id="caer' in ch[0] or 'id="sources"' in ch[0]) else 'rub' for ch in chapters]
+for i, ch in enumerate(chapters):
+    part = parts[i]
+    # where the chapter stands in its book, over its title: the way back to the contents, the book, the chapter's number
+    n_in = parts[:i + 1].count(part); n_of = parts.count(part) - (1 if part == 'caer' else 0)   # Sources: after the last
+    book = 'Cæremoniale 1869' if part == 'caer' else 'Rubrics of the Missal'
+    where = ('%s · %d of %d' % (book, n_in, n_of)) if 'id="sources"' not in ch[0] else book
+    place = '<p class="rb-place hide-print"><a href="#contents">‹ Contents</a><span>%s</span></p>' % where
+    nav = '<nav class="rb-pn hide-print" aria-label="Chapters">%s%s<a class="rb-pn-c" href="#contents">Contents</a></nav>' % (
+        _pn('prev', chapters[i - 1], '‹ Previous') if i else '<span class="rb-pn-none"></span>',
+        _pn('next', chapters[i + 1], 'Next ›') if i + 1 < len(chapters) else '<span class="rb-pn-none"></span>')
+    _body.append('<div class="rb-ch%s" data-part="%s">%s%s%s</div>' % (' on' if i == 0 else '', part, place, '\n    '.join(ch), nav))
+body = _body
 
 # The body carries from the start the classes that js/shell.js (shell: the side menu on a computer, the tab bar on a phone) and
 # js/pages.js (pg-lib: a page of the Library) give it: those scripts run only once the whole page has been read, and the page
@@ -150,6 +209,7 @@ page = '''<!DOCTYPE html>
   <title>Dominican Rite — Rubrics of the Mass</title>
 <script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
+<script>/* the page's language (js/pagelang.js has the same rule): the reader's pick on this page, while Settings > Language is as it was then; otherwise Settings > Language */try{var S={tap:'la',both:'both',en:'en'},s=localStorage.getItem('enMode')||'tap';if(!S[s])s='tap';var m=/^(la|both|en)@(tap|both|en)$/.exec(localStorage.getItem('rbLang')||'');document.documentElement.classList.add('rbl','rbr','rbl-'+(m&&m[2]===s?m[1]:S[s]))}catch(e){document.documentElement.classList.add('rbl','rbr','rbl-both')}</script>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="shell.css">
@@ -184,6 +244,54 @@ page = '''<!DOCTYPE html>
     .rb .rb-en .rb-inc { font-style: normal; }
     @media (max-width: 760px) { .rb .rb-pair { grid-template-columns: 1fr; gap: 4px; } .rb .rb-en { font-size: .92em; } }
     @media print { .rb .rb-toc { display: none; } .rb .rb-pair { break-inside: avoid; } }
+    /* the language switch beside the title (js/pagelang.js; shell.css .pl-lang) */
+    .rb .rb-hrow { display: flex; align-items: center; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 0 0 12px; }
+    .rb .rb-hrow h1 { margin: 0; }
+    html.rbl-en .rb .rb-h-la, html:not(.rbl-en) .rb h1 .rb-t-en { display: none; }
+    html.rbl-la .rb .rb-en, html.rbl-la .rb .rb-h-en, html.rbl-la .rb .rb-toc-en { display: none; }
+    html.rbl-en .rb .rb-la, html.rbl-en .rb .rb-toc-la { display: none; }
+    html.rbl-la .rb .rb-pair, html.rbl-en .rb .rb-pair { grid-template-columns: minmax(0, 760px); }
+    html.rbl-en .rb .rb-en { color: var(--ink); font-style: normal; font-size: 1em; }
+    html.rbl-en .rb .rb-h-en { display: inline; font: inherit; letter-spacing: inherit; color: inherit; }
+    html.rbl-en .rb .rb-toc-en { display: inline; padding: 0; color: inherit; font-style: normal; font-size: inherit; }
+    .rb .rb-pair { row-gap: 2px; }
+    @media (min-width: 761px) { html:not(.rbl-la):not(.rbl-en) .rb .rb-pair > .caer-cite { grid-column: 2; } }
+    /* the room kept for a section not yet drawn (style.css: --cp, --cd), for the language shown */
+    .rb .rb-sec { --cp: var(--cpb); --cd: var(--cdb); }
+    html.rbl-la .rb .rb-sec { --cp: var(--cpl); --cd: var(--cdl); }
+    html.rbl-en .rb .rb-sec { --cp: var(--cpe); --cd: var(--cde); }
+    @media print { .rb .pl-lang { display: none; } }
+    /* one chapter at a time (js/rubrics.js puts the class rbr on <html>; without it, every chapter is shown) */
+    html.rbr .rb .rb-ch { display: none; } html.rbr .rb .rb-ch.on { display: block; }
+    html.rbr .rb .rb-sec { content-visibility: visible; }
+    .rb .rb-ch [id], .rb #contents { scroll-margin-top: 70px; } .rb .rb-ch { scroll-margin-top: 62px; }
+    .rb .rb-pn, .rb .rb-place { display: none; }
+    /* over each chapter: the way back to the contents, and the book and the chapter's number (as the chant library's crumbs) */
+    html.rbr .rb .rb-place { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin: 0 0 -4px; padding-top: 6px;
+      font-family: var(--caps); letter-spacing: .06em; font-size: 14px; color: var(--muted); }
+    html.rbr .rb .rb-place a { color: var(--rubric); text-decoration: none; white-space: nowrap; }
+    html.rbr .rb .rb-ch > h2.rb-ph:nth-child(2), html.rbr .rb .rb-ch > h2:nth-child(2), html.rbr .rb .rb-ch > .rb-sec:nth-child(2) > h2:first-child { margin-top: 14px; border-top: 0; padding-top: 0; }
+    /* at its foot: the chapters before and after it, as two cards, and the contents */
+    html.rbr .rb .rb-pn { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 44px 0 6px; padding-top: 20px; border-top: 1px solid var(--line); }
+    .rb .rb-pn a.prev, .rb .rb-pn a.next { display: block; text-decoration: none; color: var(--ink); line-height: 1.3; padding: 14px 16px 15px;
+      border: 1px solid var(--line); border-radius: 12px; background: var(--card, var(--paper)); box-shadow: var(--shadow, none); }
+    .rb .rb-pn a.prev:hover, .rb .rb-pn a.next:hover { border-color: var(--rubric); }
+    .rb .rb-pn .next { text-align: right; }
+    .rb .rb-pn .rb-pn-k { display: block; font-family: var(--caps); letter-spacing: .08em; font-size: 13px; color: var(--rubric); margin-bottom: 5px; }
+    .rb .rb-pn .rb-h-la { display: block; font-size: 17px; }
+    .rb .rb-pn .rb-h-en { display: block; color: var(--muted); font-style: italic; font-size: 15px; margin-top: 2px; }
+    html.rbl-en .rb .rb-pn .rb-h-en { color: var(--ink); font-style: normal; font-size: 17px; margin: 0; }
+    .rb .rb-pn .rb-pn-c { grid-column: 1 / -1; justify-self: center; font-family: var(--caps); letter-spacing: .08em; font-size: 14px; color: var(--rubric);
+      text-decoration: none; padding: 8px 14px; }
+    @media (max-width: 560px) {
+      html.rbr .rb .rb-pn { grid-template-columns: 1fr; }
+      .rb .rb-pn .next { order: -1; text-align: left; }
+      .rb .rb-pn .rb-pn-none { display: none; }
+    }
+    /* the contents: the chapter being read */
+    .rb .rb-toc a.here { position: relative; color: var(--rubric); }
+    .rb .rb-toc a.here::before { content: ""; position: absolute; left: -10px; top: .15em; height: 1.1em; width: 3px; border-radius: 2px; background: var(--rubric); }
+    @media print { html.rbr .rb .rb-ch { display: block; } }
 %s
   </style>
 </head>
@@ -198,14 +306,14 @@ page = '''<!DOCTYPE html>
 </header>
 <div class="content"><div class="inner">
   <main class="prose">
-    <h1>Rubricae Missalis</h1>
+    <h1><span class="rb-h-la">Rubricae Missalis</span><span class="rb-t-en">Rubrics of the Missal</span></h1>
     <p class="rb-src">All the rubrics of the <i>Missale juxta ritum Sacri Ordinis Praedicatorum</i> (Rome, 1939), in the order of the Missal:
       the defects in celebrating Mass, the preparation, the rite of Low Mass, the ceremonial of the ministers at the solemn and conventual
       Mass, Holy Communion, the general rubrics and the colours,
       with an English translation; and the parts of the <i>Cæremoniale</i> of the Order (1869) that concern the Mass.</p>
     <p class="ai-note"><b>The English is an AI translation</b> (made with Claude) and has not yet been checked by a human translator. The Latin is the text of the Missal; where the two differ, follow the Latin. The Latin follows the Missal as printed, including the changes made to it up to
       1939; the later supplements and the reforms of 1955 and after are not included.</p>
-    <details class="lib-toc hide-print"><summary>Contents</summary><ol class="rb-toc">%s</ol></details>
+    <details class="lib-toc hide-print" id="contents"><summary>Contents</summary><ol class="rb-toc">%s</ol></details>
     <script>/* on a computer the contents are open from the first paint (js/pages.js opens them too, but only once the whole page has been read, and then everything under them jumped down) */try{if(matchMedia('(min-width: 1000px)').matches)document.currentScript.previousElementSibling.open=true}catch(e){}</script>
     %s
   </main>
@@ -215,6 +323,8 @@ page = '''<!DOCTYPE html>
   <script src="js/shell.js"></script>
 <script src="js/pages.js"></script>
 <script src="js/settings.js"></script>
+<script src="js/pagelang.js"></script>
+<script src="js/rubrics.js"></script>
 </body>
 </html>
 ''' % (caer.CSS, ''.join(toc), '\n    '.join(body))

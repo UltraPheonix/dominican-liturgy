@@ -31,19 +31,16 @@
   </div>
 </header>
 <div class="content"><div class="inner">
-  <main class="lib-page" id="lib" aria-live="polite"><h1>Chant library</h1><p class="loading">Loading…</p></main>
+  <main class="lib-page" id="lib" aria-live="polite" style="min-height: 100vh"><h1>Chant library</h1><p class="loading">Loading the chants…</p></main>
   </div></div>
-<script src="js/exsurge.min.js"></script>
-<script src="js/play.js"></script>
-<script src="js/chant.js"></script>
-<script src="data/library.js"></script>
 <script src="js/ui.js"></script>
 <script src="js/ask.js"></script>
   <script src="js/shell.js"></script>
 <script src="js/pages.js"></script>
-  <script src="data/introit_gp.js"></script>
-  <script src="js/introit.js"></script>
-<script src="js/library.js"></script>
 <script src="js/settings.js"></script>
+<script src="js/pagelang.js"></script>
+<!-- the library's own scripts and its 2,900 chants, after the site's menu: the menu is drawn first and stays put while they
+     load, rather than the bare page showing and then jumping into place (Joseph, 5 Dec 2026: "super glitchy") -->
+<script>['js/exsurge.min.js', 'js/play.js', 'js/chant.js', 'data/library.js', 'data/introit_gp.js', 'js/introit.js', 'js/library.js'].forEach(function (u) { var s = document.createElement('script'); s.src = u; s.async = false; document.body.appendChild(s); });</script>
 </body>
 </html>

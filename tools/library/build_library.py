@@ -29,6 +29,8 @@ KY = [('kyrie', 'Kyrie'), ('gloria', 'Gloria'), ('credo', 'Credo'), ('sanctus', 
 def mtitle(k):
     m = D['masses'].get(k, {}); t = re.sub(r'<[^>]+>', '', m.get('title') or k)
     return re.sub(r'^\d+ [A-Za-z.]+ — ', '', t)
+def etitle(k):   # the Mass's English name, for the library's English (Joseph, 5 Dec 2026: a Latin / English switch in the library)
+    return re.sub(r'<[^>]+>', '', D['masses'].get(k, {}).get('en') or '').strip()
 uses = {}
 for mk, m in D['masses'].items():
     for p, cs in (m.get('parts') or {}).items():
@@ -60,10 +62,10 @@ for cid, c in D['chants'].items():
     elif cid.startswith('op-g50'): src = 'Graduale O.P. (1950)'
     else: src = book.split(',')[0] or 'Dominican books'
     page = c.get('pg') or ''
-    u = [[k, mtitle(k)] for k in dict.fromkeys(uses.get(cid, []))][:8]
+    u = [[k, mtitle(k)] + ([etitle(k)] if etitle(k) and etitle(k) != mtitle(k) else []) for k in dict.fromkeys(uses.get(cid, []))][:8]
     tr = D.get('trans', {}).get(cid) or {}
     add(cid, re.sub(r'\s*\(.*?\)\s*', ' ', c.get('i') or '').strip(), typ, h.get('mode', ''), src + (', p. ' + page if page else ''),
-        cid if re.match(r'^\d+$', cid) else '', f, u, (tr.get('t') or '')[:140])
+        cid if re.match(r'^\d+$', cid) else '', f, u, (tr.get('t') or ''))
 
 seen = set(x[0] for x in out)
 # ---- the chants set or transcribed for this site

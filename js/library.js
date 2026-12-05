@@ -52,7 +52,40 @@
     if (AQUINAS.test(c.key) && (c.type === 'Hymnus' || c.type === 'Sequentia')) c.author = 'St Thomas Aquinas, O.P.';
     return c;
   });
+  // the first words of the English, as a title for the chant in English (the alleluias before the verse left out)
+  function enHead(t) {
+    t = String(t || '').replace(/^\s*((alleluia|allelúia)[,.!;:]?\s*)+/i, '').replace(/^℣\.?\s*/, '');
+    var w = t.split(/([a-z\u00e0-\u00ff])[.;:!?](?=\s|$)|\s℣|\s℟|\s\*/i), m = (w[0] || '') + (w[1] || '');
+    w = m.replace(/[,\s]+$/, '').split(/\s+/).filter(Boolean);
+    return w.length > 9 ? w.slice(0, 8).join(' ').replace(/[,;:]$/, '') + '…' : w.join(' ').replace(/[,;:]$/, '');
+  }
+  C.forEach(function (c) { c.eh = c.en ? enHead(c.en) : ''; c.ekey = c.eh ? norm(c.eh) : c.key; });
   C.sort(function (a, b) { return a.key < b.key ? -1 : a.key > b.key ? 1 : 0; });
+  var CEN = C.slice().sort(function (a, b) { return a.ekey < b.ekey ? -1 : a.ekey > b.ekey ? 1 : 0; });
+
+  // ---------------------------------------------------------------- the language of the library: its own switch, Latin,
+  // Latin and English, or English (Joseph, 5 Dec 2026: "I want an independent library English Latin English Latin switch").
+  // Until it is used, the library follows the site's Language (Settings): English there is English here.
+  var LKEY = 'libLang';
+  // the library's own language (js/pagelang.js): it starts from Settings > Language, and a pick here is kept for the library
+  function readLang() { return window.OPPageLang ? OPPageLang.get(LKEY) : 'both'; }
+  var LANG = readLang();
+  function titleOf(c) { return LANG === 'en' && c.eh ? c.eh : c.inc; }
+  function keyOf(c) { return LANG === 'en' ? c.ekey : c.key; }
+  function laKind(t) { return String(t || '').replace(/ \(.*\)$/, ''); }
+  function kindOf(c) { return (LANG === 'la' ? laKind(c.type) : nice(c.type)) + (c.author ? ' · ' + c.author : ''); }
+  function dayOf(u) { return LANG !== 'la' && u[2] ? u[2] : u[1]; }
+  function langSeg() {
+    var w = OPPageLang.seg(LKEY, 'Language of the library', setLang);
+    w.classList.add('lbx-lang');
+    return w;
+  }
+  function setLang(v) {
+    if (v === LANG) return;
+    LANG = v;
+    memo = null;
+    if (ONE) paintLang(); else keepPlace(drawList);
+  }
   var byId = {}; C.forEach(function (c) { byId[c.id] = c; });
   Object.keys(C.reduce(function (o, c) { o[c.type] = 1; return o; }, {})).forEach(function (t) { if (t && !GROUPS.some(function (g) { return g[2].indexOf(t) >= 0; })) GROUPS[GROUPS.length - 1][2].push(t); });
   // the time of the year a chant is sung in, from the days that use it (Joseph, 4 Dec 2026: "Chant library filters")
@@ -98,18 +131,22 @@
   function index(c) {
     c.ti = toks(c.inc);
     c.tday = [];
-    c.dayNames = c.uses.filter(function (u) { return u[0] !== '_page'; }).map(function (u) { var n = [u[1]].concat(DAY_EN[u[0]] || []); return {u: u, n: n, t: dayToks(n.join(' '))}; });
+    c.dayNames = c.uses.filter(function (u) { return u[0] !== '_page'; }).map(function (u) { var n = [u[1], u[2] || ''].concat(DAY_EN[u[0]] || []); return {u: u, n: n, t: dayToks(n.join(' '))}; });
     c.dayNames.forEach(function (x) { c.tday = c.tday.concat(x.t); });
     var page = c.uses.filter(function (u) { return u[0] === '_page'; })[0];
     if (page) c.tday = c.tday.concat(toks(PAGE[page[1]] || ''));
     c.tz = toks(SEASONS.filter(function (z) { return c.seasons[z[0]]; }).map(function (z) { return z[1]; }).join(' '));
     c.tk = toks([c.type, EN[c.type], c.author].join(' '));
     c.trest = toks([c.en, c.mode && modeOf(c.mode) ? 'mode ' + modeOf(c.mode) + ' ' + c.mode : ''].join(' '));
+    c.te = toks(c.eh);
     c.all = c.ti.concat(c.tday, c.tk, c.tz, c.trest);
-    c.ni = c.ti.join(' ');
+    c.ni = c.ti.join(' '); c.ne = c.te.join(' ');
   }
+  // the words of every chant, gathered when they are first needed (not while the page is being drawn)
+  var indexed = false;
+  function ensureIndex() { if (!indexed) { C.forEach(index); indexed = true; } }
   var PAGE = {'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'index.html': 'The Mass', 'processions.html': 'The processions'};
-  function has(words, w) { for (var i = 0; i < words.length; i++) if (words[i].lastIndexOf(w, 0) === 0) return true; return false; }
+  function has(words, w) { var s = words._s || (words._s = ' ' + words.join(' ')); return s.indexOf(' ' + w) >= 0; }   // the words, joined once
   function hasNear(words, w) {   // one letter wrong, missing or extra, at the start of a word
     if (w.length < 4) return has(words, w);
     for (var i = 0; i < words.length; i++) { var x = words[i]; if (x.length >= w.length - 1 && (lev1(w, x.slice(0, w.length)) || lev1(w, x.slice(0, w.length - 1)) || lev1(w, x.slice(0, w.length + 1)))) return true; }
@@ -132,15 +169,16 @@
     var total = 0;
     for (var i = 0; i < words.length; i++) {
       var w = words[i], best = 0;
-      if (f(c.ti, w)) best = 10; else if (f(c.tday, w)) best = 8; else if (f(c.tk, w)) best = 7; else if (f(c.tz, w)) best = 3; else if (f(c.trest, w)) best = 2;
+      if (f(c.ti, w) || (LANG === 'en' && f(c.te, w))) best = 10; else if (f(c.tday, w)) best = 8; else if (f(c.tk, w)) best = 7; else if (f(c.tz, w)) best = 3; else if (f(c.trest, w)) best = 2;
       if (!best) return 0;
       if (c.all.indexOf(w) >= 0) best += 1;
       total += best;
     }
-    if (c.ni.lastIndexOf(q, 0) === 0) total += 200;
-    else if (phraseIn(c.ti, q)) total += 100;
+    var head = LANG === 'en' && c.ne.lastIndexOf(q, 0) === 0;
+    if (c.ni.lastIndexOf(q, 0) === 0 || head) total += 200;
+    else if (phraseIn(c.ti, q) || (LANG === 'en' && phraseIn(c.te, q))) total += 100;
     // the day whose name holds the most of the words (all of them, if one does)
-    var dw = words.filter(function (w) { return !f(c.ti, w) && !f(c.tk, w); });
+    var dw = words.filter(function (w) { return !f(c.ti, w) && !(LANG === 'en' && f(c.te, w)) && !f(c.tk, w); });
     if (dw.length) {
       var top = 0;
       var ph = dw.join(' '), phr = false;
@@ -154,37 +192,51 @@
   }
   function filtered(skip) {
     var sk = function (k) { return skip && (skip === k || (typeof skip !== 'string' && skip.indexOf(k) >= 0)); };
-    return C.filter(function (c) {
+    return (LANG === 'en' ? CEN : C).filter(function (c) {
       if (!sk('g') && S.g && groupOf(c.type) !== S.g) return false;
       if (!sk('type') && S.type && c.type !== S.type) return false;
       if (!sk('mode') && S.mode && modeOf(c.mode) !== S.mode) return false;
       if (!sk('src') && S.src && c.book !== S.src) return false;
       if (!sk('z') && S.z && !c.seasons[S.z]) return false;
-      if (S.l && c.key.charAt(0) !== S.l.toLowerCase()) return false;
+      if (S.l && keyOf(c).charAt(0) !== S.l.toLowerCase()) return false;
       return true;
     });
   }
-  // the chants that answer the query, best first ({hits, near}: near when only a typo-forgiving search found any)
+  // the chants that answer the query, best first ({hits, near}: near when only a typo-forgiving search found any). Every
+  // chant is scored once for a query (memo), and the kinds, the filters and the list all read those scores: typing
+  // draws the page once, not once for each count (Joseph, 5 Dec 2026: "super glitchy").
+  var memo = null, dayV = 0;
+  function scores(q, words, fz) {
+    var k = q + '|' + LANG + '|' + dayV;
+    if (!memo || memo.k !== k) memo = {k: k};
+    var key = fz ? 'n' : 'x';
+    if (!memo[key]) { var m = memo[key] = {}, n = 0; C.forEach(function (c) { var v = score(c, q, words, fz); if (v) { m[c.id] = [v, c.hitDay]; n++; } }); memo[key + 'n'] = n; }
+    return memo[key];
+  }
+  function hitDayOf(c) { var q = memo && (memo.x || {})[c.id] || memo && (memo.n || {})[c.id]; return q ? q[1] : null; }
   function search(list) {
     var q = norm(S.q || '').trim(), words = q.split(' ').filter(Boolean), near = false;
     if (words.length > 1) { var big = words.filter(function (w) { return SMALL.indexOf(w) < 0; }); if (big.length) words = big; }
     if (!words.length) return {hits: list, near: false};
     var mm = /^mode ([1-8])$/.exec(q);
     if (mm) return {hits: list.filter(function (c) { return modeOf(c.mode) === ROMAN[+mm[1]]; }), near: false};
-    if (q.length === 1) return {hits: list.filter(function (c) { return c.key.charAt(0) === q; }), near: false};   // one letter: the chants that begin with it
-    var run = function (fz) { var out = []; list.forEach(function (c) { var s = score(c, q, words, fz); if (s) out.push([s, c]); }); return out; };
-    var r = run(false);
-    if (!r.length) { r = run(true); near = r.length > 0; }
-    r.sort(function (a, b) { return b[0] - a[0] || (a[1].key < b[1].key ? -1 : a[1].key > b[1].key ? 1 : 0); });
+    if (q.length === 1) return {hits: list.filter(function (c) { return keyOf(c).charAt(0) === q; }), near: false};   // one letter: the chants that begin with it
+    ensureIndex();
+    var pick = function (m) { var out = []; list.forEach(function (c) { if (m[c.id]) out.push([m[c.id][0], c]); }); return out; };
+    // the typo-forgiving search only when the words are found nowhere in the library (not merely not under one filter)
+    var X = scores(q, words, false), r = pick(X);
+    if (!memo.xn) { r = pick(scores(q, words, true)); near = r.length > 0; }
+    r.sort(function (a, b) { var ka = keyOf(a[1]), kb = keyOf(b[1]); return b[0] - a[0] || (ka < kb ? -1 : ka > kb ? 1 : 0); });
     return {hits: r.map(function (x) { return x[1]; }), near: near};
   }
-  C.forEach(index);
-  // the English names of the days come from the site's search index, read after the page is drawn
+  // more English names of the days (Candlemas, Ash Wednesday…) come from the site's search index, read once the page is
+  // drawn and quiet; the list is drawn again only if they change what a search finds
   function loadDays() {
     var done = function () {
       (window.SEARCH || []).forEach(function (r) { var m = /index\.html#([^&]+)$/.exec(r[3] || ''); if (r[0] === 'Mass' && m) (DAY_EN[m[1]] = DAY_EN[m[1]] || []).push(r[2]); });
-      C.forEach(index);
-      if (S.q && built) drawList();
+      if (indexed) C.forEach(index); else ensureIndex();
+      dayV++;
+      if (S.q && built && !ONE) { var before = LAST.join(','); var now = search(filtered()).hits.map(function (c) { return c.id; }).join(','); if (now !== before) keepPlace(drawList); }
     };
     if (window.SEARCH) return done();
     var s = d.createElement('script'); s.src = 'data/search.js'; s.onload = done; d.head.appendChild(s);
@@ -213,7 +265,7 @@
     main.innerHTML = '';
     main.className = 'lib-page lbx';
     document.title = 'Dominican Rite — Chant library';
-    main.appendChild(el('header', {class: 'lbx-head'}, [el('h1', {text: 'Chant library'}),
+    main.appendChild(el('header', {class: 'lbx-head'}, [el('div', {class: 'lbx-hrow'}, [el('h1', {text: 'Chant library'}), langSeg()]),
       el('p', {class: 'lbx-lede', text: C.length.toLocaleString() + ' chants sung on this site, each with its score, its book and the days it is sung.'})]));
     var q = R.q = el('input', {type: 'search', class: 'lbx-q', placeholder: 'Search chants, days, saints', value: S.q || '', 'aria-label': 'Search the chants', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', spellcheck: 'false', enterkeyhint: 'search'});
     var x = R.x = el('button', {type: 'button', class: 'lbx-x', 'aria-label': 'Clear the search', hidden: S.q ? null : ''}, [el('span', {'aria-hidden': 'true', html: '<svg viewBox="0 0 24 24" width="16" height="16"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'})]);
@@ -248,13 +300,32 @@
     b.addEventListener('click', onX);
     return b;
   }
+  // ONE: the chant shown on its own (null on the list). PLACE: where the list was when a chant was opened from it (the
+  // chant's row and how far down the screen it was), so that coming back shows the list as it was left.
+  var ONE = null, PLACE = null;
   function draw() {
     S = readH();
-    if (S.c && byId[S.c]) { built = false; return drawChant(byId[S.c]); }
+    if (S.c && byId[S.c]) { built = false; ONE = byId[S.c]; return drawChant(ONE); }
+    var back = !!ONE; ONE = null;
     if (!built || !R.q || !main.contains(R.q)) build();
     if (R.q.value.trim() !== (S.q || '')) { R.q.value = S.q || ''; R.x.hidden = !S.q; }
     drawList();
+    if (back && PLACE) restorePlace(PLACE);
   }
+  // the row at the top of the screen and its place, kept while the list is drawn again (another language, more English
+  // names), so that what is being read does not move
+  function placeNow(id) {
+    var rows = main.querySelectorAll('.lbx-item'), r = null;
+    if (id) r = main.querySelector('.lbx-item[data-id="' + (window.CSS && CSS.escape ? CSS.escape(id) : id) + '"]');
+    for (var i = 0; !r && i < rows.length; i++) if (rows[i].getBoundingClientRect().bottom > 60) r = rows[i];
+    return {id: r ? r.getAttribute('data-id') : null, top: r ? r.getBoundingClientRect().top : 0, y: window.scrollY};
+  }
+  function restorePlace(pl) {
+    var r = pl.id && main.querySelector('.lbx-item[data-id="' + (window.CSS && CSS.escape ? CSS.escape(pl.id) : pl.id) + '"]');
+    if (r) window.scrollTo(0, Math.max(0, window.scrollY + r.getBoundingClientRect().top - pl.top));
+    else window.scrollTo(0, pl.y || 0);
+  }
+  function keepPlace(fn) { var pl = window.scrollY > 40 ? placeNow() : null; fn(); if (pl) restorePlace(pl); }
   function drawList() {
     document.title = 'Dominican Rite — Chant library';
     // the kinds: All, then the five groups (with how many each holds for the search and filters in use)
@@ -318,28 +389,29 @@
     var rec = recent();
     if (!any && rec.length) {
       var rr = el('div', {class: 'lbx-recent'}, [el('span', {class: 'lbx-fl', text: 'Recently opened'})]);
-      rec.forEach(function (id) { var c = byId[id]; rr.appendChild(el('a', {class: 'lbx-rc', href: '#c=' + encodeURIComponent(id), title: nice(c.type)}, [c.inc])); });
+      rec.forEach(function (id) { var c = byId[id]; rr.appendChild(el('a', {class: 'lbx-rc', href: '#c=' + encodeURIComponent(id), title: nice(c.type)}, [titleOf(c)])); });
       list.appendChild(rr);
     }
     if (!hits.length) list.appendChild(el('div', {class: 'lbx-none'}, [el('p', {text: 'No chant matches' + (S.q ? ' “' + S.q + '”' : '') + '.'}), el('p', {class: 'lbx-none-s', text: any && (S.g || S.type || S.mode || S.src || S.z || S.l) ? 'Try fewer words, or take off a filter.' : 'Try fewer words, the first words of the chant, or the name of the day.'})]));
     var ranked = !!(S.q && S.q.trim().length > 1), letter = '', letters = !ranked && hits.length > 40;
-    hits.slice(0, shown).forEach(function (c) {
-      var L0 = (c.key.charAt(0) || '').toUpperCase();
+    var lim = ranked && shown === 150 ? 60 : shown;   // a search shows its best 60 at first: less to draw as each letter is typed
+    hits.slice(0, lim).forEach(function (c) {
+      var L0 = (keyOf(c).charAt(0) || '').toUpperCase();
       if (letters && L0 !== letter && /[A-Z]/.test(L0)) { letter = L0; list.appendChild(el('h2', {class: 'lbx-letter', text: L0})); }
       var days = c.uses.filter(function (u) { return u[0] !== '_page'; }), pg = c.uses.filter(function (u) { return u[0] === '_page'; })[0];
-      var use = (ranked && c.hitDay) || days[0];
-      var where = use ? use[1] + (days.length > 1 ? ' and ' + (days.length - 1) + ' more' : '') : pg ? PAGE[pg[1]] || '' : '';
-      var kind = nice(c.type) + (c.author ? ' · ' + c.author : '');
+      var use = (ranked && hitDayOf(c)) || days[0];
+      var where = use ? dayOf(use) + (days.length > 1 ? ' and ' + (days.length - 1) + ' more' : '') : pg ? PAGE[pg[1]] || '' : '';
       var m = c.mode && modeOf(c.mode);
-      list.appendChild(el('a', {class: 'lbx-item', href: '#c=' + encodeURIComponent(c.id)}, [
-        el('span', {class: 'lbx-inc', text: c.inc}),
-        el('span', {class: 'lbx-meta'}, [el('span', {class: 'lbx-kind', text: kind}), where ? el('span', {class: 'lbx-where', text: where}) : null]),
+      list.appendChild(el('a', {class: 'lbx-item', href: '#c=' + encodeURIComponent(c.id), 'data-id': c.id}, [
+        el('span', {class: 'lbx-inc', text: titleOf(c)}),
+        LANG === 'both' && c.eh ? el('span', {class: 'lbx-gloss', text: c.eh}) : null,
+        el('span', {class: 'lbx-meta'}, [el('span', {class: 'lbx-kind', text: kindOf(c)}), where ? el('span', {class: 'lbx-where', text: where}) : null]),
         m ? el('span', {class: 'lbx-mode', title: 'Mode ' + m, 'aria-label': 'mode ' + m, text: m}) : el('span', {class: 'lbx-mode lbx-mode-0'})]));
     });
     R.more.innerHTML = '';
-    if (hits.length > shown) {
-      var more = el('button', {type: 'button', class: 'lbx-more', text: 'Show ' + Math.min(400, hits.length - shown).toLocaleString() + ' more'});
-      more.addEventListener('click', function () { shown += 400; drawList(); });
+    if (hits.length > lim) {
+      var more = el('button', {type: 'button', class: 'lbx-more', text: 'Show ' + Math.min(400, hits.length - lim).toLocaleString() + ' more'});
+      more.addEventListener('click', function () { shown = lim + 400; drawList(); });
       R.more.appendChild(more);
     }
   }
@@ -359,20 +431,48 @@
       }, 60);
     });
   }
+  // the parts of the chant's page that change with the language (V): the title, the Latin under an English title, the
+  // kind, and the English above the score (English) or under it (Latin + English); the score itself is not drawn again
+  var V = {};
+  function paintLang() {
+    var c = ONE; if (!c || !V.title) return;
+    var enT = LANG === 'en' && !!c.eh;
+    V.title.textContent = enT ? c.eh : c.inc;
+    V.latin.hidden = !enT; V.latin.textContent = c.inc;
+    var la = laKind(c.type);
+    V.kind.textContent = (LANG === 'la' ? la : LANG === 'en' ? nice(c.type) : la + (EN[c.type] && EN[c.type] !== la ? ' · ' + EN[c.type] : '')) + (c.mode && modeOf(c.mode) ? ' · mode ' + modeOf(c.mode) : '');
+    V.typeA.textContent = LANG === 'la' ? la : nice(c.type);
+    V.enTop.hidden = !(c.en && LANG === 'en'); V.enBot.hidden = !(c.en && LANG === 'both');
+    V.noEn.hidden = !(LANG === 'en' && !c.en);
+    document.title = (enT ? c.eh : c.inc) + ' — Chant library';
+    Array.prototype.forEach.call(main.querySelectorAll('.lbx-pn a[data-id]'), function (a) { var x = byId[a.getAttribute('data-id')]; if (x) a.lastChild.textContent = titleOf(x); });
+  }
+  function enText(c, cls) {
+    var box = el('div', {class: 'lbx-en ' + cls, lang: 'en'});
+    String(c.en).split(/\s*(?=℣\.)/).forEach(function (t) { if (t) box.appendChild(el('p', {text: t})); });
+    return box;
+  }
   function drawChant(c) {
     addRecent(c.id);
     main.innerHTML = '';
-    main.className = 'lib-page lbx lbx-one';
-    document.title = c.inc + ' — Chant library';
+    main.className = 'lib-page lbx lbx-one lbx-wait';
     var back = el('a', {href: '#', class: 'lbx-back', text: '‹ All chants'});
-    back.addEventListener('click', function (e) { e.preventDefault(); delete S.c; writeH(S); draw(); window.scrollTo(0, 0); });
-    var typeA = el('a', {href: '#type=' + encodeURIComponent(c.type), text: nice(c.type)});
-    typeA.addEventListener('click', function (e) { e.preventDefault(); S = {type: c.type}; writeH(S); draw(); window.scrollTo(0, 0); });
-    main.appendChild(el('nav', {class: 'lbx-crumbs'}, [back, ' / ', typeA]));
-    main.appendChild(el('h1', {class: 'lbx-title', text: c.inc}));
-    main.appendChild(el('p', {class: 'lbx-sub'}, [c.type + (EN[c.type] && EN[c.type] !== c.type ? ' · ' + EN[c.type] : ''), c.mode && modeOf(c.mode) ? ' · mode ' + modeOf(c.mode) : '']));
+    back.addEventListener('click', function (e) { e.preventDefault(); toList(); });
+    var typeA = V.typeA = el('a', {href: '#type=' + encodeURIComponent(c.type), text: nice(c.type)});
+    typeA.addEventListener('click', function (e) { e.preventDefault(); PLACE = null; history.pushState(null, '', '#type=' + encodeURIComponent(c.type)); draw(); window.scrollTo(0, 0); });
+    main.appendChild(el('div', {class: 'lbx-crow'}, [el('nav', {class: 'lbx-crumbs'}, [back, ' / ', typeA]), langSeg()]));
+    main.appendChild(V.title = el('h1', {class: 'lbx-title'}));
+    main.appendChild(V.latin = el('p', {class: 'lbx-latin', lang: 'la', hidden: ''}));
+    // (in English, the English comes first; the line of the kind and the mode stays right above the score, where the
+    // Play button sits)
+    if (c.en) main.appendChild(V.enTop = enText(c, 'lbx-en-top')); else V.enTop = el('div');
+    main.appendChild(V.noEn = el('p', {class: 'lbx-noen', hidden: '', text: 'There is no English for this chant on the site yet: its Latin is shown.'}));
+    main.appendChild(el('p', {class: 'lbx-sub'}, [V.kind = el('span')]));
     var score = el('div', {class: 'chant lbx-score'}, [el('p', {class: 'loading', text: 'Loading the score…'})]);
     main.appendChild(score);
+    // what is below the score is shown once the score is drawn, so that it does not jump down the page while it is
+    var shown1 = function () { main.classList.remove('lbx-wait'); };
+    setTimeout(shown1, 4000);
     // a hymn whose later stanzas could not be set in notes: their words, below the notes
     if (c.more && c.more.length) {
       var mo = el('div', {class: 'lbx-more-st'}), stz = el('p');
@@ -380,7 +480,7 @@
       if (stz.childNodes.length) mo.appendChild(stz);
       main.appendChild(mo);
     }
-    if (c.en) main.appendChild(el('p', {class: 'lbx-en', text: c.en + (c.en.length >= 140 ? '…' : '')}));
+    if (c.en) main.appendChild(V.enBot = enText(c, 'lbx-en-bot')); else V.enBot = el('div');
     // the facts
     var meta = el('dl', {class: 'lbx-facts'});
     var row = function (k, v) { if (v) meta.appendChild(el('div', null, [el('dt', {text: k}), el('dd', null, [v])])); };
@@ -413,7 +513,7 @@
     var ids = LAST.length ? LAST : C.map(function (x) { return x.id; }), at = ids.indexOf(c.id);
     if (at >= 0 && ids.length > 1) {
       var nav = el('nav', {class: 'lbx-pn'});
-      var go = function (id, lab, cls) { var x = byId[id]; if (!x) return el('span'); var a = el('a', {href: '#c=' + encodeURIComponent(id), class: cls}, [el('small', {text: lab}), x.inc]); return a; };
+      var go = function (id, lab, cls) { var x = byId[id]; if (!x) return el('span'); var a = el('a', {href: '#c=' + encodeURIComponent(id), class: cls, 'data-id': id}, [el('small', {text: lab}), d.createTextNode(titleOf(x))]); return a; };
       nav.appendChild(at > 0 ? go(ids[at - 1], '‹ Previous', 'prev') : el('span'));
       nav.appendChild(at < ids.length - 1 ? go(ids[at + 1], 'Next ›', 'next') : el('span'));
       main.appendChild(nav);
@@ -430,12 +530,47 @@
         body = OPIntroit.full(body.trim(), {mode: c.mode}, k0);
       }
       lastBody = body.trim();
-      if (window.OPChant) OPChant.render(score, lastBody, chantOpts(c));
-    }).catch(function () { score.innerHTML = ''; score.appendChild(el('p', {class: 'error', text: 'The score could not be loaded.'})); });
+      if (!window.OPChant) return shown1();
+      var pr = OPChant.render(score, lastBody, chantOpts(c));
+      if (pr && pr.then) pr.then(shown1, shown1); else shown1();
+    }).catch(function () { score.innerHTML = ''; score.appendChild(el('p', {class: 'error', text: 'The score could not be loaded.'})); shown1(); });
+    paintLang();
     window.scrollTo(0, 0);
+  }
+  // back to the list: the way it was left, as the browser's own Back would, when the chant was opened from it here
+  function toList() {
+    var n = history.state && history.state.lib;
+    if (n) { history.go(-n); return; }
+    delete S.c; writeH(S); draw(); window.scrollTo(0, 0);
+  }
+  // a chant opened from this page (a row, a recent one, the previous or the next): a step in the browser's history, and
+  // the place in the list kept for the way back
+  main.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="#c="]');
+    if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    var n = ONE ? ((history.state && history.state.lib) || 0) + 1 : 1;
+    if (!ONE) PLACE = placeNow(a.getAttribute('data-id'));
+    history.pushState({lib: n}, '', a.getAttribute('href'));
+    draw();
+  });
+  // the place in the list, kept when the page is left (another page, a reload) and found again when it comes back
+  history.scrollRestoration = 'manual';
+  window.addEventListener('pagehide', function () {
+    try { sessionStorage.setItem('libPlace', JSON.stringify({h: location.hash, one: !!ONE, p: ONE ? PLACE : placeNow(), y: window.scrollY, back: PLACE})); } catch (e) {}
+  });
+  function firstPlace() {
+    try {
+      var o = JSON.parse(sessionStorage.getItem('libPlace') || 'null'); sessionStorage.removeItem('libPlace');
+      if (!o || o.h !== location.hash) return;
+      if (o.one) { PLACE = o.back || null; window.scrollTo(0, o.y || 0); } else if (o.p) restorePlace(o.p);
+    } catch (e) {}
   }
 
   window.addEventListener('hashchange', draw);
   draw();
-  loadDays();
+  firstPlace();
+  // the words of every chant, and then the English names of the days, once the page is drawn and the browser is idle
+  var idle = window.requestIdleCallback || function (f) { return setTimeout(f, 400); };
+  idle(function () { ensureIndex(); idle(loadDays); });
 })();
