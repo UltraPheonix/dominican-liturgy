@@ -138,7 +138,7 @@
   function mark(w) { return w ? el('span', {class: 'b-mk', text: w + ' '}) : null; }
   function para(t, o) {
     o = o || {};
-    t = J(t);
+    t = o.en ? String(t || '') : J(t);   // (English keeps its own spelling)
     chunks(t, o.max || 420).forEach(function (c, i) {
       U(el('p', {class: 'b-p' + (o.cls ? ' ' + o.cls : '') + (i ? ' cont' : '')}, [i ? null : mark(o.mark), c]), {keep: o.keep && i === 0});
     });
@@ -170,6 +170,15 @@
     }
   }
   // the Missal's spelling: consonantal i as j (Jesu, ejus, adjuvándo)
+  // English text, without the Latin spelling of J()
+  function paraEn(t, o) {
+    o = o || {};
+    chunks(String(t || ''), o.max || 420).forEach(function (c, i) {
+      U(el('p', {class: 'b-p' + (o.cls ? ' ' + o.cls : '') + (i ? ' cont' : '')}, [c]), {keep: o.keep && i === 0});
+    });
+  }
+  // the readings in English: the Holy Week set's choice (rdl=en|la), else the reader's own on the Mass page
+  function readEnOn() { var m = /[?&]rdl=(en|la)\b/.exec(location.search); if (m) return m[1] === 'en'; return SET ? false : !!(A.readEn && A.readEn()); }
   function J(t) {
     return String(t || '').replace(/\b([Ii])(?=[aeouáéóúæ])/g, function (m, c) { return c === 'I' ? 'J' : 'j'; })
       .replace(/(q?)([aeouáéóúæ])i(?=[aeouáéóú])/g, function (m, q, v) { return q && /[uú]/.test(v) ? m : q + v + 'j'; }).replace(/\b(ad|con|in|sub|ab|ob)i(?=[uú])/gi, '$1j')   // (not after qu: quia, quiétam)
@@ -316,7 +325,7 @@
     var jobs = [];
     // the plain Canon prints the Missal's own directions in full (data/rubtext.js: Missale O.P. 1939, Modus et Ritus dicendi Missam)
     if (BOOK === 'priest' && RUBFULL && !window.RUBTEXT) jobs.push(new Promise(function (ok) { var sc = document.createElement('script'); sc.src = 'data/rubtext.js'; sc.onload = sc.onerror = ok; document.head.appendChild(sc); }));
-    if ((BOOK === 'priest' || BOOK === 'read') && S.ordo !== 'low' && A.readEn && A.readEn() && A.enLoad) jobs.push(A.enLoad().catch(function () {}));
+    if ((BOOK === 'priest' || BOOK === 'read') && S.ordo !== 'low' && readEnOn() && A.enLoad) jobs.push(A.enLoad().catch(function () {}));
     seq.forEach(function (it) {
       if (it.t === 'read') {
         if (it.r.type === 'Gospel') S._gos = it.r;
@@ -543,7 +552,9 @@
   function hwCong(sec) {
     if (!sec.cont && sec.la) heading(hwPlain(sec.en || sec.la) + (sec.en ? ' · ' + hwPlain(sec.la) : ''), sec.src || null);
     (function blocks(bl) {
-      bl.forEach(function (b) {
+      bl.forEach(function (b, bi) {
+        var rd = readEnOn() && b.t === 'T' && b.en && bi > 0 && bl[bi - 1].t === 'G' && bl[bi - 1].n && READ_G.test(bl[bi - 1].n) && !/Passio/.test(bl[bi - 1].n);
+        if (rd) { para(hwEnClean(b.en), {en: true}); return; }   // a reading in English only (rdl=en)
         if (b.t === 'F') { U(el('p', {class: 'b-hl', text: hwPlain(b.en || b.la)}), {keep: true}); blocks(b.blocks || []); return; }
         if (b.t === 'H') { if (hwKey(b.la) !== hwKey(sec.la || '')) U(el('p', {class: 'b-hl c', text: hwPlain(b.en || b.la)}), {keep: true}); return; }
         if (b.t === 'L') { U(el('p', {class: 'b-hl', text: hwPlain(b.en || b.la).split(' | ')[0]}), {keep: true}); return; }
@@ -558,6 +569,29 @@
   // toneReading: Proc. O.P. 1913 pp. 408-426), the Gospel with its Dóminus vobíscum and title as the Mass page sings them;
   // in Holy Week the lessons, Epistles, Gospels and Passions of the rite (blocks G set to the reading tones)
   var READ_G = /lesson tone|tone of the Lessons|Epistle tone|Gospel tone|Prophecies|Passio/i;
+  // A reading of the Holy Week rites sung in English (the set's choice, rdl=en): its English text, the T block that
+  // follows its chant, set to the same Dominican tone on the English stresses (js/mtones.js readingProcEn, lessonProcEn,
+  // as on the Mass page). The Passion stays in Latin, as it does there. Returns false where it cannot be done.
+  var enNoted = false;
+  function hwEnClean(t) { return hwPlain(String(t || '').replace(/\{[^}]*\}/g, ' ').replace(/\^/g, '')).replace(/\s+/g, ' ').trim(); }
+  function hwEnReading(bl, i, b, o) {
+    var T = window.OPMassTones, nx = bl[i + 1], pv = bl[i - 1];
+    if (!readEnOn() || !b.n || !READ_G.test(b.n) || /Passio/.test(b.n) || /^op-passio/.test(b.id) || !T || !T.readingProcEn || !window.OPEnglish) return false;
+    if (!nx || nx.t !== 'T' || !nx.en) return false;
+    var nn = hwPlain(b.n), gos = /Gospel tone/.test(nn), ep = /Epistle tone/.test(nn), txt = hwEnClean(nx.en);
+    var title = pv && pv.t === 'T' && pv.en ? hwEnClean(pv.en) : '';
+    var g1 = null, g2 = null;
+    try {
+      if (gos) g2 = T.readingProcEn(txt, true);
+      else if (ep) { g1 = title && T.epistleTitleProcEn ? T.epistleTitleProcEn(title) : null; g2 = T.readingProcEn(txt, false); }
+      else g2 = T.lessonProcEn ? T.lessonProcEn(txt, {title: ''}) : T.readingProcEn(txt, false);
+    } catch (e) { return false; }
+    if (!g2) return false;
+    if (!enNoted) { enNoted = true; rubric('The readings in English: the English of the Holy Week page on the same Dominican tone, by the English stresses (an adaptation: the rite sings them in Latin; the Passion stays in Latin).', {left: true}); }
+    if (g1) gabcInline(g1, o || {});
+    gabcInline(g2, o || {});
+    return true;
+  }
   function buildRead(seq) {
     curCols = 1;
     var n = 0;
@@ -587,7 +621,7 @@
               var nn = hwPlain(b.n || ''), t = nn.replace(/\s*\(.*$/, '').split(' · ')[0];
               heading(/Gospel tone/.test(nn) ? 'Evangelium' : /Epistle tone/.test(nn) ? 'Epistola' : 'Lectio', t || null);
             }
-            chant(b.id, {noDrop: true}); n++;
+            if (!hwEnReading(bl, bl.indexOf(b), b)) chant(b.id, {noDrop: true}); n++;
           });
         })(it.s.blocks || [], false);
       }
@@ -892,7 +926,7 @@
       var prev = '';   // the type of the block before: a T right after a G is the text that G sets; a C right after a T is the chant of that text
       bl.forEach(function (b) {
         var p0 = prev; prev = b.t === 'T' && (p0 === 'G' || p0 === 'g') ? 'g' : b.t;
-        if (b.t === 'G') { if (sung) chant(b.id, SM); else prev = 'x'; return; }
+        if (b.t === 'G') { if (sung) { if (!hwEnReading(bl, bl.indexOf(b), b, SM)) chant(b.id, SM); } else prev = 'x'; return; }
         if (b.t === 'T' && sung && (p0 === 'G' || p0 === 'g')) return;
         if (b.t === 'C') { var c = (S.parts[b.p] || [])[b.i]; if (p0 !== 'T' && c && c.id && TX['c:' + c.id]) { if (b.n) rubric(hwPlain(b.n), {left: true}); para(TX['c:' + c.id], {cls: 'pr'}); } return; }
         if (b.t === 'F') { U(el('p', {class: 'b-hl', text: hwPlain(b.la)}), {keep: true}); blocks(b.blocks || []); return; }
@@ -900,7 +934,7 @@
         if (b.t === 'I') { rubric(hwPlain(b.la), {left: true}); return; }
         if (b.t === 'L') { var lp = hwPlain(b.la).split(' | '); U(el('p', {class: 'b-hl'}, [lp[0], lp[1] ? el('span', {class: 'b-hl-ref', text: ' · ' + lp[1]}) : null]), {keep: true}); return; }
         if (b.t === 'R') { rubric(hwPlain(b.la), {left: true}); return; }
-        if (b.t === 'T' && b.la) para(hwPlain(b.la), {cls: 'pr'});
+        if (b.t === 'T' && b.la) { if (p0 === 'x' && readEnOn() && b.en) para(hwEnClean(b.en), {cls: 'pr', en: true}); else para(hwPlain(b.la), {cls: 'pr'}); }
       });
     })(sec.blocks || []);
   }
@@ -933,7 +967,7 @@
         // a rubric printed inside the reading ("Hic genuflectitur:", M39 p. 37 n. 1) is not sung (v[2]: the text without it)
         var laSung = v[2] ? (h.open && !dupOpen ? h.open + ' ' : '') + v[2] : la;
         // Readings in English (beta), as on the Mass page (js/app.js enTone): the same Dominican tone on the English stresses
-        var eg = A.readEn && A.readEn() && /^(Lesson|Epistle|Gospel)$/.test(r.type) && !r.passion && A.enToneOf && A.enToneOf(r, pro);
+        var eg = readEnOn() && /^(Lesson|Epistle|Gospel)$/.test(r.type) && !r.passion && A.enToneOf && A.enToneOf(r, pro);
         if (eg && eg[1]) {
           rubric('In English (beta, for practice): the Dominican tone on the English stresses; the rite sings the readings in Latin.', {left: true});
           if (eg[0]) gabcInline(eg[0], RS);
@@ -943,6 +977,9 @@
         var tr = A.toneReading(J(laSung), {type: r.type, ref: r.ref, title: J(h.la || '')}, pro), tg = tr && tr[0], rg = tr && tr[1];
         if (tg) gabcInline(tg, RS);
         if (rg) gabcInline(rg, RS); else para(la, {cls: 'pr', max: 360});
+      } else if (readEnOn() && enT) {   // read in English (the Holy Week set's choice, rdl=en)
+        if (!gos && h.en) paraEn(h.en, {cls: 'pr i'});
+        paraEn(en, {cls: 'pr', max: 360});
       } else {
         if (!gos) para(h.la, {cls: 'pr i'});
         para(la, {cls: 'pr', max: 360});
@@ -954,8 +991,10 @@
     art(gos ? 'st_matthew_arch' : 'st_paul_arch', {size: 'small'});
     posture(gos ? 'All stand' : 'All sit');
     if (gos) pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. ℣. ' + h.la + ' ℟. Glória tibi, Dómine.', '℣. The Lord be with you. ℟. And with thy spirit. ℣. ' + h.en + ' ℟. Glory be to thee, O Lord.');
+    else if (readEnOn() && enT) paraEn(h.en, {cls: 'i'});
     else pair(h.la, h.en, {cls: 'i'});
-    pair(la, en);
+    if (readEnOn() && enT && !r.passion) paraEn(en, {max: 360});   // the readings in English only (rdl=en)
+    else pair(la, en);
   }
   function preface() {
     var name = A.prefaceOf(S.key, S.date); if (!name) return;
@@ -1487,10 +1526,10 @@
     }).then(function () {
       if (!OFFICE || BOOK === 'read') return null;
       var load = function (src) { return new Promise(function (ok, no) { var sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = function () { no(new Error(src + ' could not be loaded')); }; document.head.appendChild(sc); }); };
-      return (window.OfficeOP && OfficeOP.hour ? Promise.resolve() : load('js/chant.js').then(function () { return load('js/office.js'); })).then(function () { return window.OPBookOffice ? 0 : load('js/bkoffice.js'); })
+      return (window.OfficeOP && OfficeOP.hour ? Promise.resolve() : load('js/chant.js').then(function () { return window.OPTones ? 0 : load('js/tones.js'); }).then(function () { return load('js/office.js'); })).then(function () { return window.OPBookOffice ? 0 : load('js/bkoffice.js'); })
         .then(function () { return OPBookOffice.load(OFFICE, iso(S.date), OH, BOOK); }).then(function (o) { OFF = o; });
     }).then(function () {
-      var kit = OFF && {U: U, el: el, heading: heading, rubric: rubric, para: para, pair: pair, section: section, gabc: gabcInline, mark: mark, J: J, BOOK: BOOK, TRANS: TRANS, A: A, tocEntry: tocEntry};
+      var kit = OFF && {U: U, el: el, heading: heading, rubric: rubric, para: para, pair: pair, section: function (s) { section(s); curCols = s === 'two' ? 2 : 1; }, gabc: gabcInline, mark: mark, J: J, BOOK: BOOK, TRANS: TRANS, A: A, tocEntry: tocEntry};
       if (OFF) OFF.before(kit);
       var m0 = SET ? U(el('div', {class: 'b-mark'})) : null;   // (where the Mass and its rites begin and end, for the set's contents)
       if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
@@ -1526,6 +1565,7 @@
         // footers and contents
         var foot = ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '') + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
         pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, [foot, el('span', {class: 'dot', text: ' • '}), String(i + 2)])); });
+        if (!SET && window.OPBookOffice && OPBookOffice.refs) OPBookOffice.refs(document, function (pg) { var n = pages.indexOf(pg); return n < 0 ? 0 : n + 2; });   // the Hours' references to pages
         var toc = document.getElementById('toc');
         if (toc) {
           var rows = BOOK === 'choir' ? TOC : [];

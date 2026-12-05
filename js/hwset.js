@@ -120,7 +120,7 @@
     var root = $('#hws');
     var p = prefs(), now = new Date();
     if (q.get('edit') && q.get('y')) {   // back from a book: its own choices
-      ['hw', 'off', 'ordo', 'tr', 'paper', 'psn'].forEach(function (k) { if (q.get(k)) p[k] = q.get(k); });
+      ['hw', 'off', 'ordo', 'tr', 'paper', 'psn', 'psl', 'rdl'].forEach(function (k) { if (q.get(k)) p[k] = q.get(k); });
       p.y = +q.get('y'); p.hrs = hoursList(q.get('hrs')); p.days = q.get('days') ? q.get('days').split(',') : null;
       p.ex = {}; EXTRAS.forEach(function (x) { p.ex[x[0]] = q.get(x[0]) !== '0'; });
       if (/^(basic|full)$/.test(q.get('rub') || '')) { p.rubs = p.rubs && typeof p.rubs === 'object' ? p.rubs : {}; p.rubs[q.get('edit')] = q.get('rub'); }
@@ -137,6 +137,7 @@
       paper: p.paper === 'letter' ? 'letter' : 'a4',
       days: Array.isArray(p.days) && p.days.length ? keys.filter(function (k) { return p.days.indexOf(k) >= 0; }) : keys.slice(),
       psn: p.psn === 'all' ? 'all' : 'first',
+      psl: p.psl === 'en' ? 'en' : 'la', rdl: p.rdl === 'en' ? 'en' : 'la',   // the psalms and the readings in Latin or in English
       ex: p.ex && typeof p.ex === 'object' ? p.ex : {},
       rubs: p.rubs && typeof p.rubs === 'object' ? p.rubs : {}   // the rubrics, basic or complete, for each book
     };
@@ -145,6 +146,8 @@
       var u = 'holyweek-set.html?b=' + b + '&y=' + st.y + '&hw=' + st.hw + '&off=' + st.off + '&hrs=' + hoursParam(st.hrs) + '&ordo=' + st.ordo + '&tr=' + st.tr + '&paper=' + st.paper;
       if (st.days.length < keys.length) u += '&days=' + st.days.join(',');
       if (st.psn === 'all') u += '&psn=all';
+      if (st.psl === 'en') u += '&psl=en';
+      if (st.rdl === 'en') u += '&rdl=en';
       u += '&rub=' + rubOf(b, st.rubs[b]);
       EXTRAS.forEach(function (x) { if (!st.ex[x[0]]) u += '&' + x[0] + '=0'; });
       return u;
@@ -238,7 +241,9 @@
           office ? sec('Hours', st.hrs.length ? st.hrs.length + ' of 8' : 'none', [
             chips(HOURS_ALL.map(function (h) { return [h, HOUR_NAMES[h][1]]; }), function (h) { return st.hrs.indexOf(h) >= 0; }, function (h) { toggle(st.hrs, h); st.hrs = hoursList(st.hrs); }),
             quick([['All', function () { st.hrs = HOURS_ALL.slice(); }], ['Lauds, Vespers, Compline', function () { st.hrs = HOURS_MAIN.slice(); }], ['None', function () { st.hrs = []; }]])]) : null,
-          office && B.id !== 'priest' && st.hrs.length ? sec('Psalms in notes', 'in the tone of their antiphon', [seg('psn', [['first', 'First verse'], ['all', 'Every verse']])]) : null,
+          office && st.hrs.length ? sec('Psalms', st.psl === 'en' ? 'Douay-Rheims, on the Dominican tones' : null, [seg('psl', [['la', 'Latin'], ['en', 'English']])]) : null,
+          sec('Readings', st.rdl === 'en' ? (B.id === 'read' || B.id === 'priest' ? 'sung on the Dominican tone; the Passion stays in Latin' : 'the Passion stays in Latin') : null, [seg('rdl', [['la', 'Latin'], ['en', 'English']])]),
+          office && st.hrs.length ? sec('Psalms in notes', 'in the tone of their antiphon', [seg('psn', [['first', 'First verse'], ['all', 'Every verse']])]) : null,
           B.id === 'cong' ? sec('English', null, [seg('tr', [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']])]) : null,
           sec('Rubrics', st.rub === 'full' ? 'every direction, in full' : 'the first line of each direction', [seg('rub', [['basic', 'Basic'], ['full', 'Complete']])]),
           sec('In the book', null, [chips(EXTRAS, function (k) { return st.ex[k]; }, function (k) { st.ex[k] = !st.ex[k]; })]),
@@ -296,6 +301,7 @@
     if (ex.cv) cover.appendChild(coverPage(B, span, hw, off, hrs, days));
 
     var got = [], srcs = [];
+    window.__hwsSeen = {};   // the Office's pieces printed so far (js/bkoffice.js): later printings refer back to their page
     var step = function (n) {
       prog.firstChild.style.width = (100 * n / days.length) + '%';
       printBtn.lastChild.textContent = days.length > 1 ? 'Preparing… ' + n + ' of ' + days.length : 'Preparing…';
@@ -304,7 +310,7 @@
       return pr.then(function () {
         status.textContent = 'Laying out ' + day.en + '…';
         step(n);
-        return layDay(B, day, addDays(E, day.off), {hw: hw, off: off, hrs: hrs, ordo: ordo, tr: tr, paper: paper, psn: q.get('psn') === 'all' ? 'all' : 'first', rub: rubOf(B.id, q.get('rub')), chosen: chosen});
+        return layDay(B, day, addDays(E, day.off), {hw: hw, off: off, hrs: hrs, ordo: ordo, tr: tr, paper: paper, psn: q.get('psn') === 'all' ? 'all' : 'first', psl: q.get('psl') === 'en' ? 'en' : 'la', rdl: q.get('rdl') === 'en' ? 'en' : 'la', rub: rubOf(B.id, q.get('rub')), chosen: chosen});
       }).then(function (r) {
         got.push(r);
         (r.src || []).forEach(function (s) { if (srcs.indexOf(s) < 0) srcs.push(s); });
@@ -340,6 +346,13 @@
         f.appendChild(el('span', {class: 'dot', text: ' • '}));
         f.appendChild(document.createTextNode(String(i + 1)));
       });
+      // the page numbers of the Office's references back to a piece printed earlier (js/bkoffice.js)
+      var first = {};
+      Array.prototype.forEach.call(pages.querySelectorAll('.b-oanchor'), function (a) { var h = a.getAttribute('data-osrc'); if (!first[h]) first[h] = a.closest('.b-page'); });
+      Array.prototype.forEach.call(pages.querySelectorAll('.b-pref[data-oref]'), function (s) {
+        var n = all.indexOf(first[s.getAttribute('data-oref')]);
+        s.textContent = n >= 0 ? 'p. ' + (n + 1) : '';
+      });
       // the page numbers in the contents
       Array.prototype.forEach.call(pages.querySelectorAll('.toc-p[data-k]'), function (s) {
         var r = s._row, target = r.at === 'plate' ? r.page.plate : null;
@@ -369,7 +382,7 @@
     var hrs = B.id === 'read' ? [[], []] : hoursOf(day, o.hw, o.off, o.hrs);
     var u = 'booklet.html?b=' + B.id + '&set=1&style=disegno&tr=' + o.tr + '&paper=' + o.paper +
       (hrs[0].length || hrs[1].length ? '&office=' + o.off + '&oh=' + hrs[0].join(',') + '|' + hrs[1].join(',') : '') +
-      (o.psn === 'all' ? '&psn=all' : '') + '&rub=' + o.rub + (B.id === 'read' ? '' : '&xh=' + hoursParam(o.chosen).replace(/^all$/, 'MLPTSNVC').replace(/^none$/, '')) + '#' + day.key + '&d=' + iso(date) + '&ordo=' + o.ordo + (o.hw === '1959' ? '&hw=1959' : '');
+      (o.psn === 'all' ? '&psn=all' : '') + (o.psl === 'en' ? '&psl=en' : '') + (o.rdl === 'en' ? '&rdl=en' : '') + '&rub=' + o.rub + (B.id === 'read' ? '' : '&xh=' + hoursParam(o.chosen).replace(/^all$/, 'MLPTSNVC').replace(/^none$/, '')) + '#' + day.key + '&d=' + iso(date) + '&ordo=' + o.ordo + (o.hw === '1959' ? '&hw=1959' : '');
     return new Promise(function (ok, no) {
       var f = el('iframe', {class: 'hws-frame', src: u, title: day.en, 'aria-hidden': 'true', tabindex: '-1'});
       document.body.appendChild(f);

@@ -181,16 +181,28 @@
     side.appendChild(sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'for the priest: brief directions, or the Ritus servandus in full'));
     side.appendChild(sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'with its rubrics in the book, or in the illuminated border'));
     // the preview
-    tabsEl = el('div', {class: 'bld-tabs', role: 'tablist', 'aria-label': 'Preview'});
+    // the row: the tabs (role tablist: tabs only), then the page count, the full page and the print button beside them
+    tabsEl = el('div', {class: 'bld-tl', role: 'tablist', 'aria-label': 'Booklet to preview', onkeydown: tabKey});
     statusEl = el('span', {class: 'bld-status', 'aria-live': 'polite'});
     printMain = el('button', {type: 'button', class: 'bld-pbtn', text: 'Print / Save as PDF', onclick: function () { printBook(P.view); }});
     openA = el('a', {class: 'bld-open', target: '_blank', rel: 'noopener', text: 'Open full page ›'});
     frame = el('iframe', {title: 'Preview of the booklet', loading: 'eager'});
     wait = el('div', {class: 'bld-wait', hidden: true}, [el('span', {text: 'Laying out the pages…'})]);
     main.appendChild(el('h2', {class: 'bld-ph', text: 'Preview'}));
-    main.appendChild(el('div', {class: 'bld-tabs-wrap'}, [tabsEl]));
-    main.appendChild(el('div', {class: 'bld-frame'}, [frame, wait]));
+    main.appendChild(el('div', {class: 'bld-tabs-wrap'}, [el('div', {class: 'bld-tabs'}, [tabsEl, el('span', {class: 'bld-br'}), statusEl, openA, printMain])]));
+    main.appendChild(el('div', {class: 'bld-frame', id: 'bld-panel', role: 'tabpanel'}, [frame, wait]));
     box.appendChild(side); box.appendChild(main);
+  }
+
+  // the tabs from the keyboard: arrows (and Home, End) move to the next booklet and show it
+  function tabKey(e) {
+    var t = Array.prototype.slice.call(tabsEl.querySelectorAll('[role=tab]')), i = t.indexOf(document.activeElement);
+    if (i < 0) return;
+    var j = {ArrowRight: i + 1, ArrowDown: i + 1, ArrowLeft: i - 1, ArrowUp: i - 1, Home: 0, End: t.length - 1}[e.key];
+    if (j === undefined) return;
+    e.preventDefault();
+    j = (j + t.length) % t.length;
+    P.view = t[j].getAttribute('data-b'); t[j].focus(); refresh(true);
   }
 
   // the day line, the Masses, the rites, the booklets, then the preview
@@ -256,11 +268,15 @@
     });
     var ch = chosen();
     if (ch.indexOf(P.view) < 0) P.view = ch[0] || '';
+    var hadFocus = tabsEl.contains(document.activeElement);
     tabsEl.innerHTML = '';
     ch.forEach(function (b) {
-      tabsEl.appendChild(el('button', {type: 'button', role: 'tab', class: 'bld-tab', 'aria-selected': b === P.view ? 'true' : 'false', text: BOOKS.filter(function (x) { return x[0] === b; })[0][1], onclick: function () { P.view = b; refresh(true); }}));
+      var on = b === P.view;
+      tabsEl.appendChild(el('button', {type: 'button', role: 'tab', id: 'bld-tab-' + b, class: 'bld-tab', 'aria-selected': on ? 'true' : 'false', 'aria-controls': 'bld-panel', tabindex: on ? '0' : '-1', 'data-b': b, text: BOOKS.filter(function (x) { return x[0] === b; })[0][1], onclick: function () { P.view = b; refresh(true); }}));
     });
-    tabsEl.appendChild(el('span', {class: 'bld-br'})); tabsEl.appendChild(statusEl); tabsEl.appendChild(openA); tabsEl.appendChild(printMain);
+    var panel = document.getElementById('bld-panel');
+    if (P.view) panel.setAttribute('aria-labelledby', 'bld-tab-' + P.view); else panel.removeAttribute('aria-labelledby');
+    if (hadFocus && P.view) document.getElementById('bld-tab-' + P.view).focus();
     printMain.disabled = !P.view || !st.key;
     save();
     load();

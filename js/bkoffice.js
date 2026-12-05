@@ -3,19 +3,27 @@
    pieces: whatever the Office holds for the day is printed, so that a day still "in præparatione" prints as such and fills in
    by itself when its Office is published (Joseph, 5 Dec 2026).
    The choir: the Latin, its antiphons, hymns and responsories in their notes. The people: the same chants with the English
-   under them, the rest in Latin and English. The priest: the Latin of the hebdomadarian's Office, without notes. */
+   under them, the rest in Latin and English. The priest: the hebdomadarian's Office, with every chant he and the choir sing (Joseph, 5 Dec 2026:
+   "The priests booklet doesn't have all the chant it needs for the office"). The common tones (versicles, chapter, prayers,
+   Benedicamus) come from js/tones.js, as on the Office page. */
 (function () {
   'use strict';
   var SRC = [];   // the sources of the Hours printed, for the set's page of credits
 
   function load(rite, day, oh, book) {
-    var chant = book !== 'priest', names = [].concat(oh[0] || [], oh[1] || []);
+    var chant = true, names = [].concat(oh[0] || [], oh[1] || []);
     var got = {};
     // one Hour after another: the Office keeps one day in hand at a time
     var seq = names.reduce(function (p, h) {
       return p.then(function () { return OfficeOP.hour(day, h, {rite: rite, priest: book === 'priest', chant: chant}); })
         .then(function (H) { got[h] = H; }, function (e) { got[h] = {err: e && e.message, hour: h}; });
     }, Promise.resolve());
+    // the psalms in English (the set's choice, psl=en): the stresses of the English words, as the psalm-tone page loads them
+    if (PSEN) seq = seq.then(function () {
+      var add = function (src) { return new Promise(function (ok) { var sc = document.createElement('script'); sc.src = src; sc.onload = ok; sc.onerror = ok; document.head.appendChild(sc); }); };
+      return (window.EN_STRESS ? Promise.resolve() : add('data/en_stress.js')).then(function () { return window.EN_STRESS_PS || /en_stress_ps/.test(Array.prototype.map.call(document.scripts, function (x) { return x.src; }).join(' ')) ? 0 : add('data/en_stress_ps.js'); })
+        .then(function () { return window.OPEnglish ? 0 : add('js/entone.js'); });
+    });
     return seq.then(function () {
       // the notes of every chant, read before the pages are built
       var files = {};
@@ -32,7 +40,8 @@
         .concat(Object.keys(hymns).map(function (f) { return get('gabc/op-hyf-' + (f === 'pange-passio' ? '' : 'o') + f + '.gabc', 'hyf:' + f); }))).then(function () {
         names.forEach(function (h) { var H = got[h]; if (H && H.src && SRC.indexOf(H.src) < 0) SRC.push(H.src); });
         window.__bkOfficeSrc = SRC;
-        return {before: function (k) { if (draw(k, oh[0] || [], got, gabc, book)) k.U(k.el('div'), {brk: 'page'}); }, after: function (k) { draw(k, oh[1] || [], got, gabc, book); }};
+        return {before: function (k) { if (draw(k, oh[0] || [], got, gabc, book)) k.section(book === 'priest' ? 'two' : 'one'); },   // (the Mass after it in its own columns)
+        after: function (k) { draw(k, oh[1] || [], got, gabc, book); }};
       });
     });
   }
@@ -53,10 +62,44 @@
     return {mk: mk, t: plain(body)};
   }
 
+  // A chant or a psalm printed in full once is given later by its first words and the page where it stands (Joseph,
+  // 5 Dec 2026: "for elements that are reused you can just refer back to them using page numbers to shorten the booklets").
+  // What is printed comes from the Office files each time; only its second and later printings in other Hours become a
+  // reference. Across the days of the Holy Week set the pieces already printed are kept by the set (holyweek-set.html,
+  // window.__hwsSeen); the page numbers are filled in once the pages are numbered (refs(), and js/hwset.js).
+  var SEEN = (function () { try { if (window.parent !== window && window.parent.__hwsSeen) return window.parent.__hwsSeen; } catch (e) {} return {}; })();
+  var HOUR = '';
+  function hash(t) { var h = 5381; for (var i = 0; i < t.length; i++) h = ((h * 33) ^ t.charCodeAt(i)) >>> 0; return h.toString(36); }
+  function incipit(ls) {
+    var w = ls.map(function (x) { return split(x).t; }).join(' ').replace(/\s*[*†✠]\s*/g, ' ').replace(/^\s+/, '').split(/\s+/);
+    return w.length > 7 ? w.slice(0, 7).join(' ').replace(/[,;:.]$/, '') + '…' : w.join(' ');
+  }
+  // true where the piece was printed in an earlier Hour: the reference is printed in its place
+  function reused(k, key, ls, min) {
+    if (key.length < min) return false;
+    var h = hash(key), at = SEEN[h];
+    if (!at) { SEEN[h] = HOUR; k.U(k.el('div', {class: 'b-oanchor', 'data-osrc': h}), {keep: true}); return false; }
+    if (at === HOUR) return false;
+    k.U(k.el('p', {class: 'b-oref'}, [k.el('span', {class: 'b-oinc', text: incipit(ls)}), k.el('span', {class: 'lead'}), k.el('span', {class: 'b-pref', 'data-oref': h, text: 'p.'})]));
+    return true;
+  }
+  // the page numbers of the references, once the pages are numbered: num(page) gives a page's number
+  function refs(root, num) {
+    var first = {};
+    Array.prototype.forEach.call(root.querySelectorAll('.b-oanchor'), function (a) { var h = a.getAttribute('data-osrc'); if (!first[h]) first[h] = a.closest('.b-page'); });
+    Array.prototype.forEach.call(root.querySelectorAll('.b-pref[data-oref]'), function (s) {
+      var pg = first[s.getAttribute('data-oref')], n = pg && num(pg);
+      s.textContent = n ? 'p. ' + n : '';
+    });
+  }
+
   function draw(k, hours, got, gabc, book) {
     if (!hours.length) return false;
     style();
-    k.section(book === 'priest' ? 'two' : 'one');
+    // the priest's chant at the size of the rest of his Missal (js/booklet.js: 14, glyph 1/19): the sizes of the notes' words are
+    // set by one stylesheet for the whole page, so one book keeps one size
+    if (book === 'priest') { var k0 = k; k = Object.assign({}, k0, {gabc: function (src, o) { o = Object.assign({}, o || {}); o.size = 14; o.glyph = 1 / 19; return k0.gabc(src, o); }}); }
+    k.section('one');
     var first = true;
     hours.forEach(function (h) {
       var H = got[h];
@@ -64,6 +107,7 @@
       // each of the greater Hours on a new page; the little Hours run on after the one before
       if (!first && /^(Matutinum|Laudes|Vespera|Completorium)$/.test(h)) k.U(k.el('div'), {brk: 'page'});
       first = false;
+      HOUR = book + ':' + H.la + ':' + (H.title || '');
       var u = k.heading(book === 'cong' ? H.en + ' · ' + H.la : H.la, book === 'cong' ? null : H.en);
       u.office = [H.la, H.en];
       if (book === 'choir') u.toc = k.tocEntry([H.la], u);
@@ -79,6 +123,7 @@
     st.textContent = '.b-p.o{text-align:left;hyphens:manual;margin:0 0 1.5pt}' +
       '.b-pair.o p{text-align:left;hyphens:manual}.b-pair.o{margin-bottom:1.5pt}' +
       '.b-p.b-otr{font-style:italic;font-size:9.5pt;color:#555;margin:0 0 4pt;text-align:left}' +
+      '.b-oanchor{height:0;margin:0}.b-oref{display:flex;align-items:baseline;gap:5pt;margin:1pt 0 5pt;font-size:10.5pt}.b-oref .b-oinc{font-style:italic}.b-oref .lead{flex:1;border-bottom:1px dotted #b9b2a5;min-width:12pt}.b-pref{color:#9c1b26;white-space:nowrap}' +
       '.b-rin{color:#9c1b26;font-style:italic;font-weight:normal}.b-verse,.b-pair.b-verse p{text-align:left!important;padding-top:5pt}.b-tone{font-style:italic;font-weight:normal;letter-spacing:0;text-transform:none}.b-pt b{font-weight:600}.b-pt i{font-style:italic}';
     document.head.appendChild(st);
   }
@@ -86,7 +131,7 @@
   // psalms in their tone (Joseph, 5 Dec 2026: "Make sure the chant tones are in there for the psalms, use the psalm tool
   // which we have"): the tone and ending of the antiphon before them (js/psalm.js, as js/office.js drawPsalms and
   // psalms.html); the first verse in notes, the others pointed for the tone (accents bold, preparatory syllables italic)
-  function isVerse(l) { return /^<n>\d+:\d+[a-z]?<\/n>/.test(l.trim()) || /^<r>[℣℟]\.<\/r>\s*(Glória Patri|Sicut erat)/.test(l.trim()); }
+  function isVerse(l) { return /^<n>\d+:\d+[a-z]?<\/n>/.test(l.trim()) || /^<r>[℣℟]\.<\/r>\s*(Glória Patri|Sicut erat|Glory be|As it was)/.test(l.trim()); }
   function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
   // A few antiphon sources run on into a sample of their psalm, written as one run-together
   // syllable and a "[flex]" example. The psalm is set from its tone below, so the chant
@@ -110,13 +155,22 @@
   }
   // every verse in notes where the reader chose it in the set's settings (holyweek-set.html: psn=all)
   var ALLN = /[?&]psn=all\b/.test(location.search);
+  // the psalms, and the lessons of Matins, in English where the reader chose it (holyweek-set.html: psl=en, rdl=en): the
+  // Douay-Rheims lines the Office gives beside the Latin, the psalms on the same Dominican tones by the English stresses
+  // (js/psalm.js pointVerse en, as on the psalm-tone page)
+  var PSEN = /[?&]psl=en\b/.test(location.search), RDEN = /[?&]rdl=en\b/.test(location.search);
   function psalmVerse(k, l, enLine, ps, book, paired) {
     var P = window.OPPsalm, T = ps.tone, cant = ps.cant, first = ps.first;
+    var eng = PSEN && enLine != null && isVerse(enLine) && !!window.OPEnglish;
+    if (eng) { l = enLine; enLine = null; }
     var t = plain(l.trim().replace(/^<n>[^<]*<\/n>\s*/, '').replace(/^<r>[℣℟]\.<\/r>\s*/, ''));
     var heb = '';   // Psalm 118's Hebrew letter: a heading above the notes, not a sung word
     if (first || ALLN) t = t.replace(/^\((Aleph|Beth|Ghimel|Gimel|Daleth|He|Vau|Zain|Heth|Teth|Jod|Caph|Lamed|Mem|Nun|Samech|Ain|Phe|Sade|Coph|Res|Sin|Tau)\)\s*/, function (x, n) { heb = n; return ''; });
-    var pv = P.pointVerse(k.J ? k.J(t) : t, T, {inton: first || cant, solemn: cant});
+    // the English Sicut erat as the psalm-tone page divides it (js/psalmtool.js GLORIA_EN), its mediation after "ever shall be"
+    if (eng && /^As it was in the beginning/.test(t)) t = 'As it was in the beginning, is now, and ever shall be, * world without end. Amen.';
+    var pv = P.pointVerse(eng ? t : k.J ? k.J(t) : t, T, {inton: first || cant, solemn: cant, en: eng});
     var en = paired && enLine != null ? split(enLine).t : '';
+    if (eng) paired = false;
     if (first || ALLN) {
       ps.first = false;
       if (!first) { if (heb) k.U(k.el('p', {class: 'b-hl c', text: heb}), {keep: true}); k.gabc(P.verseGabc(pv, T), {dropCap: false}); if (en) k.U(k.el('p', {class: 'b-p b-otr', text: en})); return; }
@@ -164,6 +218,8 @@
     if (head && !/^Incipit$/.test(head)) k.U(k.el('p', {class: 'b-hl', text: head + (cong && headEn && headEn !== head ? ' · ' + headEn : '')}), {keep: true});
     var la = r.la, en = r.en, same = en.join('\n') === la.join('\n');
     var paired = cong && !same && en.length === la.length;
+    var enOk = !same && en.length === la.length;   // the English, line for line
+    var lesson = RDEN && enOk && /^Lectio\b/.test(r.head || '');
     var at = {};
     r.segs.forEach(function (g) { at[g.s] = g; });
     var i = 0;
@@ -172,7 +228,7 @@
       var g = at[i];
       // Pange, lingua, gloriósi Prœlium certáminis (Passiontide, at Matins), which has no melody of its own on the site: sung
       // to that of Lustris sex, the same hymn continued at Lauds (Joseph, 5 Dec 2026: "Yes"), gabc/op-hyf-pange-passio.gabc
-      if (!g && book !== 'priest' && gabc['hyf:pange-passio'] && PANGE.test(la[i] + '\n' + (la[i + 1] || ''))) {
+      if (!g && gabc['hyf:pange-passio'] && PANGE.test(la[i] + '\n' + (la[i + 1] || ''))) {
         var pe = wholeHymn(la, {s: i, e: i}, gabc['hyf:pange-passio']);
         if (pe) g = {s: i, e: pe, kind: 'hy', file: 'pange-passio', mode: '3', tp: false, whole: true,
           gabc: k.A.splitGabc ? k.A.splitGabc(gabc['hyf:pange-passio']).body : gabc['hyf:pange-passio'].slice(gabc['hyf:pange-passio'].indexOf('%%') + 2)};
@@ -185,8 +241,9 @@
         var src = g.gabc || (k.A.splitGabc ? k.A.splitGabc(gabc[g.file]).body : gabc[g.file]);
         if (g.kind === 'an') src = antOnly(src, la.slice(g.s, Math.max(g.e, g.s + 1)).join(' '));
         if (window.OPChant && OPChant.prepare) src = OPChant.prepare(src, g.tp);
-        k.gabc(src, {dropCap: g.kind !== 'rb' && g.kind !== 'ben'});
-        if (g.kind === 'an' && book !== 'priest') { ps.tone = toneFor(g, gabc); ps.first = true; ps.lab = null; }
+        if (g.kind === 'an') { ps.tone = toneFor(g, gabc); ps.first = true; ps.lab = null; }
+        if (reused(k, 'c:' + book + ':' + src, la.slice(g.s, Math.max(g.e, g.s + 1)), 350)) { i = g.e; continue; }
+        k.gabc(src, {dropCap: g.kind !== 'rb' && g.kind !== 'ben' && g.kind !== 'ln'});
         if (g.roman) k.rubric('Roman melody (Antiphonale Romanum, 1912): the Dominican one is not yet transcribed here.', {left: true});
         if (paired) {
           var tr = en.slice(g.s, g.e).filter(function (x) { return x.trim(); }).map(function (x) { var s0 = split(x); return (s0.mk ? s0.mk + ' ' : '') + s0.t; }).join(g.kind === 'hy' ? ' / ' : ' ');   // a hymn's lines kept apart
@@ -196,9 +253,20 @@
       }
       var l = la[i], kind = kindOf(l);
       if (kind === 'gap') { i++; continue; }
-      if (kind === 'label') { var lab = k.el('p', {class: 'b-hl c', text: plain(l) + (paired && kindOf(en[i]) === 'label' && plain(en[i]) !== plain(l) && plain(en[i]) !== plain(l).replace(/^Psalmus/, 'Psalm').replace(/^Canticum/, 'Canticle') ? ' · ' + plain(en[i]) : '')}); k.U(lab, {keep: true}); ps.lab = /^(Psalmus|Canticum)/.test(plain(l)) ? lab : null; i++; continue; }
+      if (kind === 'label' && /^(Psalmus|Canticum)/.test(plain(l))) {
+        var pj = i + 1;
+        while (pj < la.length && (kindOf(la[pj]) === 'gap' || isVerse(la[pj]))) pj++;
+        var vs = la.slice(i + 1, pj).filter(function (x) { return x.trim(); });
+        if (vs.length >= 5) {
+          var key = 'p:' + book + (PSEN ? 'E' : '') + ':' + (ps.tone ? ps.tone.name + (ps.tone.diff || '') + (ps.first ? 'f' : '') + (ps.cant ? 's' : '') : '') + (ALLN ? 'n' : '') + ':' + la.slice(i, pj).join('\n');
+          if (reused(k, key, PSEN && enOk ? en.slice(i + 1, pj).filter(function (x) { return x.trim(); }) : vs, 0)) { k.U(k.el('p', {class: 'b-hl c', text: PSEN && enOk && kindOf(en[i]) === 'label' ? plain(en[i]) : plain(l)}), {keep: true}); ps.first = false; i = pj; continue; }
+        }
+      }
+      if (kind === 'label') { var lab = k.el('p', {class: 'b-hl c', text: PSEN && enOk && /^(Psalmus|Canticum)/.test(plain(l)) && kindOf(en[i]) === 'label' ? plain(en[i]) : plain(l) + (paired && kindOf(en[i]) === 'label' && plain(en[i]) !== plain(l) && plain(en[i]) !== plain(l).replace(/^Psalmus/, 'Psalm').replace(/^Canticum/, 'Canticle') ? ' · ' + plain(en[i]) : '')}); k.U(lab, {keep: true}); ps.lab = /^(Psalmus|Canticum)/.test(plain(l)) ? lab : null; i++; continue; }
       if (/^<r>Ant\.<\/r>/.test(l.trim())) ps.tone = null;      // an antiphon without its chant: its psalm stays read
-      if (ps.tone && book !== 'priest' && isVerse(l)) { psalmVerse(k, l, paired ? en[i] : null, ps, book, paired); i++; continue; }
+      if (ps.tone && isVerse(l)) { psalmVerse(k, l, paired || (PSEN && enOk) ? en[i] : null, ps, book, paired); i++; continue; }
+      // a psalm read, not sung, and a lesson, in English where chosen
+      if (enOk && ((PSEN && isVerse(l) && isVerse(en[i])) || (lesson && kindOf(l) === 'text' && !split(l).mk && plain(en[i])))) { var se = split(en[i]); k.para(se.t, {mark: se.mk, cls: 'o', en: true}); i++; continue; }
       if (kind === 'rub') { k.rubric(paired ? plain(en[i]) || plain(l) : plain(l), {left: book !== 'cong'}); i++; continue; }
       // a hymn without its notes: each stanza as one block of lines, not a line to a paragraph
       var vl = verseRun(la, i);
@@ -218,5 +286,5 @@
     if (flushEn) en.forEach(function (l) { var kd = kindOf(l); if (kd === 'text') { var s1 = split(l); k.U(k.el('p', {class: 'b-p b-otr'}, [k.mark(s1.mk), s1.t])); } });
   }
 
-  window.OPBookOffice = {load: load};
+  window.OPBookOffice = {load: load, refs: refs};
 })();

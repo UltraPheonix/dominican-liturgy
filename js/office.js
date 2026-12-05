@@ -366,6 +366,14 @@
         segs.push({s: i, e: e3, kind: 're', key: 're' + K(plain(l).slice(2))});
         i = e3 - 1;
       }
+      // a responsory written on one line, its repetition after the * (Ecce vídimus, Holy Thursday): in notes where the
+      // Dominican melody is known (tools/chant/hw_office_chant.py), else left to the tones
+      else if (/^<r>℟\.<\/r>.* \* /.test(l) && /^<r>℣\.<\/r>/.test(lines[i + 1] || '') && chantMap['re' + K(plain(l).slice(2).split('*')[0])]) {
+        var e4 = i + 1;
+        while (e4 < lines.length && lines[e4].trim()) e4++;
+        segs.push({s: i, e: e4, kind: 're', key: 're' + K(plain(l).slice(2).split('*')[0])});
+        i = e4 - 1;
+      }
       else if (/^<r>℟\.br\.<\/r>/.test(l)) {
         var e = i + 1;
         while (e < lines.length && lines[e].trim()) e++;
@@ -390,6 +398,19 @@
         }
         hymnAt = -1;
       }
+    }
+    // a single sung line (tools/chant/hw_office_chant.py, kind ln): the Kyrie litany after the Benedictus of the Triduum,
+    // in notes only when every line of it has its melody (Friday's verses have none yet: the litany then stays as text),
+    // and the ℟. Hæc dies said in place of the Chapter in Easter week (a cell of that one line)
+    var sung = lines.filter(function (l) { return l.trim() && !/^<[hnc]>/.test(l); });
+    var lit = lines.some(function (l) { return /Mortem autem crucis/.test(plain(l)); });
+    if (lit || (sung.length === 1 && /^<r>℟\.<\/r>/.test(sung[0]))) {
+      var ln = [];
+      lines.forEach(function (l, i) {
+        if (!l.trim() || /^<[hnc]>/.test(l) || segs.some(function (g) { return i >= g.s && i < Math.max(g.e, g.s + 1); })) return;
+        ln.push({s: i, e: i + 1, kind: 'ln', key: 'ln' + K(plain(l).replace(/^\s*[℣℟]\.\s*/, ''))});
+      });
+      if (ln.length && ln.every(function (g) { return chantMap[g.key]; })) segs = segs.concat(ln).sort(function (a, b) { return a.s - b.s; });
     }
     segs = segs.filter(function (g) { return chantMap[g.key]; });
     if (toneCtx && toneCtx.hour === 'Completorium') segs.forEach(function (g) {
@@ -496,7 +517,7 @@
     Array.prototype.forEach.call(main.querySelectorAll('.o-chant[data-id]'), function (box) {
       getText('data/chant/op/' + box.getAttribute('data-id') + '.gabc').then(function (g) {
         var kind = box.getAttribute('data-kind'), tp = box.getAttribute('data-tp') === '1';
-        OPChant.render(box, g, {mode: box.getAttribute('data-mode'), label: LABEL[kind], keepTP: tp, dropCap: kind !== 'rb' && kind !== 'ben'});
+        OPChant.render(box, g, {mode: box.getAttribute('data-mode'), label: LABEL[kind], keepTP: tp, dropCap: kind !== 'rb' && kind !== 'ben' && kind !== 'ln'});
       }).catch(function () { box.textContent = ''; });
     });
   }
@@ -811,7 +832,7 @@
           var la = cell(row[0], day), en = cell(row[1], day);
           var segs = o.chant ? chantSegs(la.lines, la.head).map(function (g) {
             var m = chantMap && chantMap[g.key];
-            return {s: g.s, e: g.e, kind: g.kind, key: g.key, file: g.file || (m && m[0]) || null, mode: g.mode || (m && m[1]) || '', diff: (m && m[4]) || '', tp: g.file ? true : !!(m && m[2]), gabc: g.gabc || null, roman: !!(m && m[5] === 'R'), whole: !!(m && m[3])};
+            return {s: g.s, e: g.e, kind: g.kind, key: g.key, file: g.file || (g.ben && g.ben.id) || (m && m[0]) || null, mode: g.mode || (m && m[1]) || '', diff: (m && m[4]) || '', tp: g.file ? true : !!(m && m[2]), gabc: g.gabc || (g.ben && !g.ben.id && g.ben.gabc) || null, roman: !!(m && m[5] === 'R'), whole: !!(m && m[3])};
           }).filter(function (g) { return g.file || g.gabc; }) : [];
           var kc = rite === '1954' && day.k && day.k[row[0]];
           return {head: la.head, headEn: en.head, la: la.lines, en: en.lines, segs: segs, cite: kc || ''};
