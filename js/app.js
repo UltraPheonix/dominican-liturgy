@@ -3770,14 +3770,21 @@
   }
   var READ_LA = {Lesson: 'Lectio', Epistle: 'Epistola', Gospel: 'Evangelium', Psalmus: 'Psalmus', Canticum: 'Canticum'};
   // the Missal's own text (title + opening formula) where tools/m33 read it from the 1933 Missal
+  // Masses said from a Common: their readings are the Common's, as the Missal prints them. S0417b: M39 p. 413, "Officium
+  // Gaudeamus, ut in Communi nec Virg. nec Mart., pag. 36*". The Beati raised after 1939 (not in the Missal): the Common whose
+  // chants the site gives them, all five chants the same (Joseph, 6 Dec 2026: no Roman references)
+  var READ_FROM = {S0417b: 'C36s', S0110b: 'C55s', S0704b: 'C55s', S1209b: 'C55s', S0401b: 'C11s', S0708b: 'C11s', S0508b: 'C25s',
+    S0521b: 'C32s', S0907b: 'C32s', S0620bx: 'C51s', S1119b: 'C51s'};
   function m33Readings(key, rs) {
-    // the 1933 Missal wins (checked in tools/m33); a part it does not give (scan unreadable) keeps the site's reference
-    var M = window.READINGS33 && READINGS33[key]; rs = rs || [];
-    if (!M) return rs;
+    // the 1933 Missal wins (checked in tools/m33); a part it does not give (scan unreadable) keeps the site's reference, but
+    // never one taken from the Roman Missal (masses.js roman: true)
+    var R = window.READINGS33 || {}, M = R[key] || [], F = (READ_FROM[key] && R[READ_FROM[key]]) || [];
+    rs = (rs || []).filter(function (r) { return !r.roman; });
+    if (!M.length && !F.length) return rs;
     var g = function (r) { return r.type === 'Gospel'; }, ng = function (r) { return !g(r); };
     var pick = function (a) { return {type: a.type, ref: a.ref, title: a.title, title_en: a.title_en, la: a.la, en: a.en, p33: a.p33, en_src: a.en_src}; };
-    var pre = M.filter(ng).length ? M.filter(ng).map(pick) : rs.filter(ng);
-    var gos = M.filter(g).length ? M.filter(g).map(pick) : rs.filter(g);
+    var pre = M.filter(ng).length ? M.filter(ng).map(pick) : F.filter(ng).length ? F.filter(ng).map(pick) : rs.filter(ng);
+    var gos = M.filter(g).length ? M.filter(g).map(pick) : F.filter(g).length ? F.filter(g).map(pick) : rs.filter(g);
     return pre.concat(gos);
   }
   // a reading sung at a Sung or Solemn Mass: [title gabc or null, body gabc] or null. Processionarium O.P. (1913):
@@ -3883,7 +3890,7 @@
   }
   function drawReadings(m) {
     var box = el('section', {class: 'readings', id: 'readings'});
-    var rs = m.readings || [];
+    var rs = (m.readings || []).filter(function (r) { return !r.roman; });   // never a Roman Missal reference
     if (!rs.length) return box;
     box.appendChild(el('h2', {class: 'caps-head', text: 'Lectiones'}));
     rs.forEach(function (r) {
