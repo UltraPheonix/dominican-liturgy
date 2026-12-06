@@ -1071,6 +1071,12 @@
       return;
     }
     posture('All stand');
+    if (S.ordo && S.ordo !== 'low') {
+      chant(A.findKyriale(solemn ? 'Ad Praefationem in tono solemni' : 'Ad Praefationem in tono feriali'), {noDrop: true});
+      if (TRANS !== 'none') paraEn('℣. The Lord be with you. ℟. And with thy spirit. ℣. Lift up your hearts. ℟. We have lifted them up to the Lord. ℣. Let us give thanks to the Lord our God. ℟. It is meet and just.', {cls: 'en-under'});
+      pair(P.la, P.tr);
+      return;
+    }
     pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. ℣. Sursum corda. ℟. Habémus ad Dóminum. ℣. Grátias agámus Dómino Deo nostro. ℟. Dignum et justum est.',
       '℣. The Lord be with you. ℟. And with thy spirit. ℣. Lift up your hearts. ℟. We have lifted them up to the Lord. ℣. Let us give thanks to the Lord our God. ℟. It is meet and just.');
     pair(P.la, P.tr);
@@ -1120,9 +1126,13 @@
   // the people's postures: the customary (Roman) lay postures. No Dominican book gives any for the laity (the Caeremoniale
   // 1869, nn. 691-707, has only the friars in choir); Joseph, 3 Dec 2026, 17:28: keep the customary ones, labelled as such
   var POSTURE = {foot: 'All kneel', in: 'All stand', gr: 'All sit', al: 'All sit', of: 'All sit', sa: 'All kneel', co: 'All kneel', post: 'All stand', dismiss: 'All kneel for the blessing', end: 'All stand'};
+  // at a Sung or Solemn Mass the people sing the Ordinary and the responses: their chant (the Kyriale and the Modus respondendi
+  // of the Graduale O.P. 1950, pp. 146*-148*, as the choir's book), with the English below (Joseph, 6 Dec 2026)
+  function congEn(t) { if (TRANS !== 'none' && t) paraEn(t, {cls: 'en-under'}); }
   function buildCong(seq) {
     curCols = 1;
-    var did = {}, LOW = S.ordo === 'low';
+    var did = {}, LOW = S.ordo === 'low', SUNG = !LOW && !!S.ordo;
+    var DV = '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.';
     rubric('The postures given (All stand, All kneel …) are the customary ones: the Dominican books give none for the people.');
     var pairLines = function (k) {
       var s = ordoLines(k); if (!s) return;
@@ -1150,9 +1160,20 @@
         var k = it.k;
         if (k === 'foot' && it.ash60 && it.ash60 !== 'c' && window.ASHES && ASHES.foot60r) { heading('At the Altar', null); posture('All kneel'); rubric((it.ash60 === 'cx' ? ASHES.foot60c : ASHES.foot60r).r); return; }   // 1960: Ash Wednesday (M65 p. 41), Candlemas after the procession (p. 382)
         if (k === 'foot') { heading('Prayers at the Foot of the Altar', null); art('init_last_supper', {size: 'small'}); posture('All kneel'); rubric(LOW ? 'The priest and the server say the preparatory prayers at the foot of the altar. In the Dominican rite there is no Psalm 42; the confession is short.' : 'While the choir sings the Introit, the priest and ministers say the preparatory prayers at the foot of the altar. In the Dominican rite there is no Psalm 42; the confession is short.'); pairLines('foot'); return; }
+        if (k === 'collect' && SUNG) { heading('Collect · Oratio', 'Modus respondendi · p. 146*'); posture('All stand'); chant(A.findKyriale('Ad Orationes I'), {noDrop: true}); congEn(DV); return; }
+        if (k === 'gospel' && SUNG) {
+          heading('At the Gospel · Ad Evangelium', 'Modus respondendi · p. 147*'); posture('All stand');
+          var ev = EVANGELIST();
+          chant(A.findKyriale('Ad Evangelium'), {noDrop: true, fix: function (b) {
+            var r = {'Matthǽum': 'Mat(h)thǽ(g)um.(g)', 'Marcum': 'Mar(g)cum.(g)', 'Lucam': 'Lu(g)cam.(g)', 'Joánnem': 'Jo(h)án(g)nem.(g)'}[ev];
+            return r ? b.replace('Lu(g)cam.(g)', r) : b;
+          }});
+          congEn('℣. The Lord be with you. ℟. And with thy spirit. ℣. The continuation of the holy Gospel … ℟. Glory be to thee, O Lord.');
+          return;
+        }
         if (k === 'collect') { heading('Collect · Oratio', null); posture('All stand'); pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.'); return; }
         if (k === 'collectEnd' || k === 'offertoryEnd' || k === 'postEnd' || k === 'chalice' || k === 'gospel' || k === 'offerDial') {
-          if (k === 'offerDial') pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.');
+          if (k === 'offerDial') { if (SUNG) { chant(A.findKyriale('Ad Orationes I'), {noDrop: true}); congEn(DV); } else pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.'); }
           return;
         }
         if (k === 'afterGospel') { rubric('The sermon may follow; all sit.'); return; }
@@ -1164,13 +1185,16 @@
           return;
         }
         if (k === 'pater') {
-          heading('Pater noster', null); pairLines('pater');
+          heading('Pater noster', SUNG ? 'Modus respondendi · p. 148*' : null); pairLines('pater');
+          if (SUNG) { rubric('Sung:'); chant(A.findKyriale('Ad Pater noster'), {noDrop: true}); congEn('℣. And lead us not into temptation. ℟. But deliver us from evil.'); chant(A.findKyriale('Ad Pax Domini'), {noDrop: true}); congEn('℣. World without end. ℟. Amen. ℣. The peace of the Lord be always with you. ℟. And with thy spirit.'); }
           // both forms of the response: the choir sings it (Graduale O.P. 1928, p. 139*; the Missal's Appendix chant); at a Solemn
           // Mass the deacon and the other ministers also answer it in a low voice (M39 p. 44, De officio ministrorum n. 24; Joseph 17:28)
           if (!LOW) rubric(S.ordo === 'sung' ? 'At a Sung Mass the choir sings ℟. Sed líbera nos a malo (Graduale O.P. 1928, p. 139*).' : 'The choir sings ℟. Sed líbera nos a malo (Graduale O.P. 1928, p. 139*); the deacon and the other ministers answer it in a low voice (Missale O.P. 1939, p. 44, n. 24).');
           return;
         }
         if (k === 'communion') { heading(S.ordo === 'conv' ? 'Communion · Communio' : 'Communion of the Faithful', null); art('last_supper_arch', {size: 'small'}); posture('All kneel'); pairLines('communion'); return; }
+        if (k === 'post' && SUNG) { heading('Postcommunion · Postcommunio', null); posture('All stand'); chant(A.findKyriale('Ad Orationes I'), {noDrop: true}); congEn(DV); return; }
+        if (k === 'rCr') return;   // the priest's own rubric for the Credo (data/ordo.js): nothing for the people
         if (k === 'post') { heading('Postcommunion · Postcommunio', null); posture('All stand'); pair('℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus.', '℣. The Lord be with you. ℟. And with thy spirit. Let us pray.'); return; }
         if (k === 'dismiss') { heading('Dismissal and Blessing', null); pairLines('dismiss'); return; }
         // a proper last Gospel (1939, Rubr. gen. XVI.2, M39 pp. 54-55; js/app.js lastGospelOf39): its reference, no St John
@@ -1224,10 +1248,25 @@
         var low = ordoLines(it.k + 'Low');
         if (it.k === 'it') {
           var dw = window.ORDINARY && ORDINARY[R.requiem ? 'req' : R.dismiss === 'ben' ? 'ben' : ORD.it && /Ite IV/.test(ordName(ORD.it)) ? 'itePasch' : 'ite'];
-          if (dw) { heading(dw.la_name, null); pair(dw.la, dw.en); }
+          if (SUNG && ORD && ORD.it) {
+            heading('Dóminus vobíscum', 'Modus respondendi, In fine · p. 146*'); chant(A.findKyriale('Ad Orationes II'), {noDrop: true}); congEn('℣. The Lord be with you. ℟. And with thy spirit.');
+            heading(dw ? dw.la_name : 'Ite, missa est', ordSub(ORD.it));
+            chant(ORD.it, {part: null, fix: A.dismissGabc ? function (b) { return A.dismissGabc(b, R.dismiss === 'ben'); } : null});
+            if (dw) congEn(dw.en);
+          } else if (dw) { heading(dw.la_name, null); pair(dw.la, dw.en); }
           return;
         }
         if (!low) return;
+        if (SUNG && ORD && ORD[it.k]) {
+          var nm = {ky: 'Kyrie', gl: 'Gloria', cr: 'Credo', sa: 'Sanctus', ag: 'Agnus Dei'}[it.k];
+          heading(nm, ordSub(ORD[it.k]));
+          if (it.k === 'sa') { art('sano_virgin_arch', {size: 'small'}); posture('All kneel'); }
+          if (it.k === 'gl') { posture('All stand'); rubric('The celebrant intones Glória in excélsis Deo; all continue at Et in terra pax.'); }
+          if (it.k === 'cr') { posture('All stand; kneel at Et incarnatus est'); rubric('The celebrant intones Credo in unum Deum; all continue at Patrem omnipoténtem.'); }
+          chant(ORD[it.k], {part: null});
+          congEn(low.lines.filter(function (l) { return !l.r; }).map(function (l) { return l.en; }).join(' '));
+          return;
+        }
         var name = {ky: 'Kyrie', gl: 'Gloria', cr: 'Credo', sa: 'Sanctus', ag: 'Agnus Dei'}[it.k];
         heading(name, null);
         if (it.k === 'sa') { art('sano_virgin_arch', {size: 'small'}); posture('All kneel'); }

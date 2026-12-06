@@ -53,6 +53,7 @@ body[data-page="book"]:not(.builder) > header.top, body[data-page="book"] .sheet
 .b-pair.cont{padding-top:0}
 .b-pair p{margin:0;text-align:justify}
 .b-pair .en{font-style:italic;color:#222}
+.b-p.en-under{font-style:italic;color:#333;font-size:.92em;margin-top:2px}
 /* the builder's choice for the English (tr=): below the Latin, or none */
 .b-pair.below,.b-pair.solo{grid-template-columns:1fr}
 .b-pair.below p.en{padding-top:1pt;color:#3a3a3a}
