@@ -466,11 +466,38 @@
     if (vs.length > 1 && vs[vs.length - 1].length === 1 && vs[vs.length - 1][0].t.split(' ').length <= 1) { var z = vs.pop(); var lv = vs[vs.length - 1]; lv[lv.length - 1].t += ' ' + z[0].t; lv[lv.length - 1].p = z[0].p; }
     return vs;
   }
+  // a long member cut at its comma nearest the middle (both sides of some length), for the pause the text does not mark:
+  // "Regulariter Versus Lectionis subdividitur in tres partes: post quarum primam fit flexio, et post secundam elevatio,
+  // seu mediatio. Si sententia fuerit brevis omittitur flexio, si brevior omittitur etiam mediatio" (n. 3, p. 409); the
+  // Epistle "tantum mediatio in medio Versus" (p. 414). Joseph, 6 Dec 2026: the flex "too early or too late"
+  var LONG = 22, SIDE = 7;
+  function cutAtComma(m) {
+    var ws = m.t.split(' '), tot = syls(m.t).length, best = -1, bd = 1e9, acc = 0;
+    if (tot < LONG) return null;
+    for (var k = 0; k < ws.length - 1; k++) {
+      acc += syls(ws[k]).length;
+      if (!/,$/.test(ws[k]) || acc < SIDE || tot - acc < SIDE) continue;
+      var dv = Math.abs(acc - tot / 2); if (dv < bd) { bd = dv; best = k; }
+    }
+    if (best < 0) return null;
+    return [{t: ws.slice(0, best + 1).join(' '), p: ','}, {t: ws.slice(best + 1).join(' '), p: m.p}];
+  }
+  // lessons: a verse of one member gets its mediation, a mediation part its flex; Epistle and Gospel: the mediation only
+  function shape(vs, flex) {
+    vs.forEach(function (v) {
+      var last = v[v.length - 1];
+      if (last.p === '?') return;
+      if (v.length === 1) { var c = cutAtComma(last); if (c) { v.splice(0, 1, c[0], c[1]); } }
+      if (flex && v.length === 2) { var c2 = cutAtComma(v[0]); if (c2) { c2[1].p = v[0].p; v.splice(0, 1, c2[0], c2[1]); } }
+    });
+    return vs;
+  }
   function lessonProc(text, o) {
     o = o || {};
     var g = '(f3) ';
     if (o.title) g += termL(plain(o.title)) + ' (:) ';
     var vs = verses(plain(String(text || '').replace(/\s*[†‡]/g, ';')).replace(/\s*\d+\s*/g, ' '));
+    if (o.pointing !== 'book') shape(vs, true);
     vs.forEach(function (v, vi) {
       var lastV = vi === vs.length - 1, q = v[v.length - 1].p === '?';
       v.forEach(function (m, mi) {
@@ -539,6 +566,9 @@
   // penultimate accent to it, MI on it (p. 418 Dómi-nus est., In Isra-él.)
   function termE(t) {
     var s = syls(t); if (!s.length) return '';
+    // the elevation is on the penultimate accent "sive grammaticalem sive secundarium" (pp. 414, 417): a long last word gives
+    // its secondary accent (Libri Sá-pi-én-ti-æ, p. 417; ap-pro-pin-quá-vit), as at the end of a mediation (p. 415)
+    if (!EN) medAccents(s);
     var n = fill(s, FA), L = s.length - 1, A2 = lastAcc(s), A1 = prevAcc(s, A2), i;
     // English (BETA): always the one figure, on the last four syllables, FA-SOL, MI, RE, MI (Joseph, 3 Dec 2026, 23:25:
     // "all movements like that should be that, without the extra note or lack of a note sometimes present"): the
@@ -602,7 +632,7 @@
   }
   function readingProc(text, gospel) {
     var t = plain(text).replace(/\s*\d+\s*/g, ' ').trim();
-    var vs = verses(t), g = '(f3) ';
+    var vs = shape(verses(t), false), g = '(f3) ';
     vs.forEach(function (v, vi) {
       var lastV = vi === vs.length - 1, q = v[v.length - 1].p === '?';
       v.forEach(function (m, mi) {
