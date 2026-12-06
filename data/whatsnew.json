@@ -1,39 +1,39 @@
 {
- "id": "2026-12-04",
+ "id": "2026-12-06",
  "title": "What’s new",
- "week": "The week of 30 November 2026",
+ "week": "The week of 7 December 2026",
  "items": [
   {
-   "t": "Your part of the Mass",
-   "d": "Under the title, choose who you are (Priest, Choir, Pews, Friar) and how to read it. The priest sees only what he needs; Study shows everything."
+   "t": "Play any chant aloud",
+   "d": "A round Play button by each chant opens a small player: organ, flute or plain tone, slow or fast, in the key you choose. Each note is lit as it sounds."
   },
   {
-   "t": "Practice mode",
-   "d": "Larger type, and the screen stays on while you practise."
+   "t": "Holy Week in one book",
+   "d": "Palm Sunday to Easter Compline in a single printed book, with a picture for each day, every Hour and rite, and whole hymns. Choose the rite, the Office and the Hours."
   },
   {
-   "t": "Smarter search",
-   "d": "Ask in English or Latin, even with a typo. Filter by kind, and jump straight to a Mass’s booklets."
+   "t": "A simpler home page and the Daily Ordo",
+   "d": "Today shows the day with four large buttons. The new Daily Ordo gives a day or a week in brief: feast, colour, Gloria, Credo, commemorations, ready to print."
   },
   {
-   "t": "Use it like an app",
-   "d": "Add the site to your home screen, and download everything to use it with no connection."
+   "t": "Singing from the pews",
+   "d": "At a Sung or Solemn Mass, the pews view and the people’s booklet give the people’s chant and responses in notes, with English beneath; the priest’s parts as words."
   },
   {
-   "t": "Booklets that fit",
-   "d": "Each booklet shows its pages and checks that every page fits. Print all at once. The priest’s Canon in two columns, with basic or full rubrics."
+   "t": "A calmer Chant library",
+   "d": "Opens on cards for each kind of chant, with one row of filters. Search puts the best match first and knows English feast names. Every chant now has its English."
   },
   {
-   "t": "Readings in English",
-   "d": "Under Chants: the Epistle and Gospel sung in English on the Dominican tones (beta), in the booklets too."
+   "t": "Rubrics and the Cæremoniale",
+   "d": "Each on its own page, one chapter at a time, in Latin, English or both. With full rubrics, the priest’s directions now stand just before the words they govern."
   },
   {
-   "t": "Every hymn whole",
-   "d": "All the hymns in the library now have every verse in notes."
+   "t": "Our Lady on Advent Saturdays",
+   "d": "The Saturday Mass of Our Lady takes its own Advent form, Rorate, and from Christmas its own prayers. The 1960 calendar offers it as an option."
   },
   {
-   "t": "Today",
-   "d": "Next up: the Hour now, the next Hour, and the next Mass with its booklets."
+   "t": "Smoother all round",
+   "d": "Faster pages, a warmer dark mode, one Settings panel for the whole site, and a welcome with a hands-on tour. The reading tones were checked against the Processionarium."
   }
  ]
 }
