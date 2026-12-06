@@ -791,11 +791,9 @@
       if (t) heading(t, sub || null);
       var ev = EVANGELIST();
       s.lines.forEach(function (l) {
-        // full: the rubric in the words of the Modus, each paragraph once in the book
-        if (l.r && RT && l.ref && l.ref.some(function (id) { return /^modus-/.test(id) && RT[id]; })) {
-          l.ref.forEach(function (id) { if (RT_SHOWN[id] || !RT[id]) return; RT_SHOWN[id] = 1; rubric(RT[id][1].replace(/<[^>]+>/g, ''), {left: true}); });
-          return;
-        }
+        // full: the directions of the Ritus servandus split up, each set just before the act it governs (data/ordo.js adv, as on
+        // the Mass page). Printing a whole paragraph of the Modus at its first reference put some directions after the act
+        // (Confitemini, Per omnia sæcula before the Pater noster, da propitius pacem): Joseph, 6 Dec 2026
         if (l.r) { rubric(l.r, {left: true}); return; }
         // a last Gospel given in full (l.r33: Rubr. gen. XVI.2, M39 pp. 54-55), else only its reference
         if (l.read && l.r33 && l.r33.la) { para(A.rubPlain(l.r33.la), {cls: 'pr'}); return; }
@@ -1099,22 +1097,20 @@
     // IX-XI (Missale O.P. 1939; the English as on the Rubrics page), in full where the Canon first reaches it; the
     // directions for the server and the ministers (Varia VI.7, Ministri XV.1) as the Mass page gives them
     var s = ordoLines('canon', RUBFULL && !CANON_ORN ? {full: true} : {basic: true}), first = true, shown = RT_SHOWN, RT = RUBFULL && !CANON_ORN && window.RUBTEXT;
+    // Joseph, 6 Dec 2026: each direction at the very words it governs (js/app.js ORDO_CUES: the Modus IX-XI split at its cues),
+    // no longer whole paragraphs of the Modus at their first reference
     s.lines.forEach(function (l) {
-      if (l.r && RT && l.ref && l.ref.some(function (id) { return /^modus-/.test(id) && RT[id]; })) {
-        l.ref.forEach(function (id) { if (shown[id] || !RT[id]) return; shown[id] = 1; rubric(RT[id][1].replace(/<[^>]+>/g, ''), {left: true}); });
-        return;
-      }
       if (l.r) { rubric(l.r, {left: true}); return; }
       var t = l.la || '';
       if (/^Qui prídie/.test(t)) art('last_supper_arch', {size: 'small'});
-      var cons = /^(Hoc est enim Corpus meum|Hic est enim Calix Sánguinis mei|Hic est enim calix)/.exec(t);
+      var cons = /^(Hoc est enim Corpus meum|Hic est enim Calix Sánguinis mei|Hic est enim calix)/i.exec(t);
       if (cons) {
         var lines = t.split(/(?<=\.)\s+(?=Hæc quotiescúmque)/);
         U(el('div', {class: 'c-cons'}, [diamond(), el('p', {text: lines[0]}), diamond()]), {});
         if (lines[1]) para(lines[1], {cls: 'cn'});
         return;
       }
-      var short = t.length < 50;
+      var short = t.length < 50 || l.cont;   // a prayer cut at a direction goes on without a new initial
       var p = el('p', {class: 'b-p cn' + (first ? ' te' : '') + (short ? ' short' : '')}, short ? [J(t)] : [el('span', {class: 'lettrine', text: t.charAt(0)}), J(t.slice(1))]);
       first = false;
       U(p, {});

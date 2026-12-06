@@ -2442,6 +2442,90 @@
     if (c0 >= 0 && c1 > c0) lines = lines.slice(0, c0).concat(rep, lines.slice(c1 + 1));
     return lines;
   }
+  // ORDO_CUES[section]: drop / rep change a direction of data/ordo.js adv (matched by its opening words); before puts a direction
+  // before the line that opens with those words; at (Latin) and en (English) cut a prayer there, with the direction r between
+  var ORDO_CUES = {
+    canon: [
+      {rep: /^Bowing profoundly, with hands joined, he begins secretly/, by: 'Bowing profoundly, with hands joined before his breast, he begins secretly:'},
+      {line: 'Te ígitur', at: 'uti accépta', en: 'that thou wouldst accept', r: 'He stands erect; at benedicas, his left hand laid on the altar, he signs the whole offering with three crosses (the first three fingers of the right hand extended):'},
+      {line: 'Te ígitur', at: 'in primis, quæ', en: 'which in the first place', r: 'At In primis he joins his hands before his breast:'},
+      {line: 'Te ígitur', at: 'una cum fámulo', en: 'together with thy servant', r: 'At the first N. he names the Pope (left out when the See is vacant); at the second, the Bishop of the diocese:'},
+      {drop: /^At Papa he names the Pope/},
+      {rep: /^With hands joined; after tuarum he pauses/, by: 'With hands joined before his breast he says the Memento of the living:'},
+      {line: 'Meménto, Dómine', at: 'et ómnium circumstántium', en: 'and of all here present', r: 'With hands joined and eyes lowered, he pauses to remember in his mind (not in words) the living whom he wishes to commend to God; then he continues:'},
+      {line: 'Communicántes', at: 'Per eúndem Christum', en: 'Through the same Christ', r: 'He joins his hands and bows his head:'},
+      {rep: /^He makes three crosses over the offerings, then one over the Host/, by: 'His left hand laid on the altar, he makes three crosses over the whole offering:'},
+      {line: 'Quam oblatiónem', at: 'ut nobis Cor', en: 'that it may become for us', r: 'At Corpus one cross over the Host only, at Sanguis one over the chalice only; at Jesu Christi he bows his head:'},
+      {rep: /^He wipes his fingers on the corporal and takes the Host/, by: 'He wipes the thumbs and forefingers on the corporal and takes the Host with the thumb and forefinger of each hand:'},
+      {line: 'Qui prídie', at: 'et elevátis óculis', en: 'and with his eyes lifted up', r: 'He raises his eyes to heaven, and at once lowers them:'},
+      {line: 'Qui prídie', at: 'tibi grátias agens', en: 'giving thanks to thee', r: 'At benedixit, holding the Host in his left hand, he signs it once with the cross:'},
+      {line: 'Qui prídie', at: 'Accípite, et manducáte', en: 'Take and eat', r: 'He takes the Host again with the thumb and forefinger of the right hand:'},
+      {line: 'Qui prídie', at: 'HOC EST ENIM', en: 'FOR THIS IS MY BODY', r: 'Bending a little, not leaning on the altar, he says the words of consecration secretly, attentively and without interruption:'},
+      {rep: /^He uncovers the chalice; taking it in both hands/, by: 'He uncovers the chalice and lightly shakes into it the fingers with which he raised the Host:'},
+      {line: 'Símili modo', at: 'accípiens et hunc', en: 'taking also this excellent chalice', r: 'He takes the chalice by the middle with his right hand and by the foot with his left:'},
+      {line: 'Símili modo', at: 'item tibi grátias agens', en: 'and giving thanks to thee', r: 'He raises his eyes and the chalice a little, and at once sets it down; at benedixit he makes a cross over the chalice:'},
+      {line: 'Símili modo', at: 'Accípite, et bíbite', en: 'Take and drink', r: 'He takes the chalice by the middle with his right hand, tilting it a little towards himself, the left hand under its foot:'},
+      {line: 'Símili modo', at: 'HIC EST ENIM', en: 'FOR THIS IS THE CHALICE', r: 'Standing, with head bowed, he says the words of consecration secretly, attentively and without interruption:'},
+      {drop: /^At Hostiam puram he makes three crosses/},
+      {line: 'Unde et mémores', at: 'hóstiam ✠ puram', en: 'a pure ✠ victim', r: 'His left hand on the corporal, he makes three crosses over the whole offering:'},
+      {line: 'Unde et mémores', at: 'Panem ✠ sanctum', en: 'the holy ✠ Bread', r: 'One cross over the Host only:'},
+      {line: 'Unde et mémores', at: 'et Cálicem ✠ salútis', en: 'and the Chalice ✠', r: 'One over the chalice only:'},
+      {rep: /^Bowing profoundly with arms crossed; rising at ut quotquot/, by: 'Bowing profoundly, his hands crossed before his breast, the left arm beneath the right:'},
+      {line: 'Súpplices', at: 'ut quotquot', en: 'that as many of us', r: 'He rises little by little, and at altaris participatione kisses the corporal, his arms still crossed:'},
+      {line: 'Súpplices', at: 'sacrosánctum Fílii tui', en: 'the most sacred', r: 'Standing erect, his left hand on the corporal, he blesses the Host at Corpus and the chalice at Sanguinem:'},
+      {line: 'Súpplices', at: 'omni benedictióne', en: 'may be filled with every', r: 'He signs himself with the three last fingers, without touching himself:'},
+      {line: 'Súpplices', at: 'Per eúndem Christum', en: 'Through the same Christ', r: 'At Per eumdem he joins his hands before his breast:'},
+      {rep: /^With hands joined; at N\. et N\. he pauses/, by: 'With hands joined before his breast he says the Memento of the dead:'},
+      {line: 'Meménto étiam', at: 'qui nos præcessérunt', en: 'who are gone before us', r: 'With his eyes fixed on the Sacrament he pauses to remember the dead; then he continues with hands extended:'},
+      {line: 'Meménto étiam', at: 'Per eúndem Christum', en: 'Through the same Christ', r: 'At Per eumdem he joins his hands again:'},
+      {line: 'Nobis quoque', at: 'fámulis tuis, de multitúdine', en: 'thy servants, hoping', r: 'With hands extended, secretly:'},
+      {rep: /^He blesses the offerings at sanctificas, vivificas, benedicis/, by: 'He lays his left hand on the altar:'},
+      {line: 'Per quem hæc', at: 'sancti ✠ fícas', en: '✠ sanctify', r: 'He signs the whole offering three times:'},
+      {line: 'Per quem hæc', at: 'Per ip ✠ sum', en: 'Through ✠ him', r: 'He uncovers the chalice and, kneeling, adores; rising, he takes the Host and, holding the foot of the chalice, makes three crosses with it over the chalice:'},
+      {line: 'Per quem hæc', at: 'est tibi Deo Patri', en: 'is unto thee, God the Father', r: 'At Deo Patri a fourth cross before the lip of the chalice:'},
+      {line: 'Per quem hæc', at: 'in unitáte Spíritus', en: 'in the unity of the Holy', r: 'At Spiritus Sancti a cross low before the foot of the chalice; then he lays the Host on the corporal, covers the chalice and adores kneeling:'},
+      {before: 'Per ómnia sǽcula sæculórum', r: 'Laying his hands on the corporal on either side, he says aloud:'}
+    ],
+    pater: [
+      {rep: /^His hands are laid on the corporal; at Pater noster/, by: 'His hands are laid on the corporal:'},
+      {before: 'Pater noster, qui es', r: 'He raises his hands and extends them:'},
+      {line: 'Líbera nos', at: 'da propítius pacem', en: 'mercifully grant peace', r: 'His left hand on the corporal, he signs himself with the paten, kisses it, and lays it aside:'},
+      {line: 'Líbera nos', at: 'et ab omni perturbatióne', en: 'and secure from all disturbance', r: 'He uncovers the chalice and adores kneeling; rising, he takes the Host and holds it over the chalice:'},
+      {line: 'Líbera nos', at: 'Per eúndem Dóminum', en: 'Through the same Jesus Christ', r: 'He breaks the Host in two over the chalice:'},
+      {line: 'Líbera nos', at: 'qui tecum vivit', en: 'who liveth and reigneth', r: 'He breaks off a particle from the half in his right hand:'},
+      {rep: /^At da propitius pacem he signs himself with the paten/, by: 'Holding the parts of the Host as if joined, aloud:'}
+    ]
+  };
+  function cueLines(lines, cues) {
+    var out = [];
+    lines.forEach(function (l) {
+      if (l.r) {
+        if (cues.some(function (c) { return c.drop && c.drop.test(l.r); })) return;
+        var rp = cues.filter(function (c) { return c.rep && c.rep.test(l.r); })[0];
+        out.push(rp ? {r: rp.by, m: l.m, 'if': l['if'], ref: l.ref} : l);
+        return;
+      }
+      var la = l.la || '';
+      cues.forEach(function (c) { if (c.before && la.indexOf(c.before) === 0) out.push({r: c.r, m: l.m, 'if': l['if']}); });
+      var cuts = cues.filter(function (c) { return c.at && la.indexOf(c.line) === 0; });
+      if (!cuts.length) { out.push(l); return; }
+      var en = l.en || '', pl = 0, pe = 0, parts = [];
+      cuts.forEach(function (c) {
+        var a = la.indexOf(c.at, pl + 1), e = en.indexOf(c.en, pe + 1);
+        if (a <= pl || e <= pe) return;   // not in this text: no cut
+        parts.push({la: la.slice(pl, a).trim(), en: en.slice(pe, e).trim(), r: c.r}); pl = a; pe = e;
+      });
+      if (!parts.length) { out.push(l); return; }
+      parts.forEach(function (x, i) {
+        var o = {}; Object.keys(l).forEach(function (n) { o[n] = l[n]; }); o.la = x.la; o.en = x.en;
+        if (i) { delete o.w; o.cont = 1; }
+        out.push(o); out.push({r: x.r, m: l.m, 'if': l['if'], cue: 1});
+      });
+      var last = {}; Object.keys(l).forEach(function (n) { last[n] = l[n]; }); last.la = la.slice(pl).trim(); last.en = en.slice(pe).trim(); delete last.w; last.cont = 1;
+      out.push(last);
+    });
+    return out;
+  }
   function drawOrdo(k, R, it) {
     var O = window.ORDO, sec, lines;
     if (k === 'dismiss') { sec = {la: R.requiem ? 'Requiescant in pace' : R.dismiss === 'ite' ? 'Ite, missa est' : 'Benedicamus Domino', en: 'Dismissal'}; lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; }
@@ -2484,6 +2568,11 @@
         return l;
       });
     }
+    // Full rubrics: each direction at the very words it governs, splitting the prayer there (Joseph, 6 Dec 2026: "put rubrics
+    // where they would be most helpful … look at the canon"). From the Modus et Ritus dicendi Missam, Missale O.P. 1939,
+    // IX-XII (data/rubtext.js modus-ix-1 … modus-xii-3). Only on the Full directions (sec.adv); a cue whose words are not in the
+    // line (a proper Canon text, Holy Week) is left out, so nothing is ever cut in the wrong place.
+    if (sec && lines && sec.adv && lines !== sec.lines && ORDO_CUES[k]) lines = cueLines(lines, ORDO_CUES[k]);
     if (k === 'end') lines = lastGospel39(lines);   // the proper last Gospels, 1939 (Rubr. gen. XVI.2, M39 pp. 54-55)
     if (toned() && k === 'canon') {
       var n = lines.length;
