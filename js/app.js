@@ -2486,6 +2486,19 @@
       {line: 'Per quem hæc', at: 'in unitáte Spíritus', en: 'in the unity of the Holy', r: 'At Spiritus Sancti a cross low before the foot of the chalice; then he lays the Host on the corporal, covers the chalice and adores kneeling:'},
       {before: 'Per ómnia sǽcula sæculórum', r: 'Laying his hands on the corporal on either side, he says aloud:'}
     ],
+    // the Credo said at Low Mass (Modus V.1-2): each gesture at its words
+    rCr: [{drop: /^He continues at the Gospel corner, bowing at Jesum Christum/}, {drop: /^He bows at simul adoratur and signs himself/}],
+    crLow: [
+      {line: 'Credo in unum', at: 'Patrem omnipoténtem', en: 'the Father almighty', r: 'He goes on to the Gospel corner and continues with hands joined:'},
+      {line: 'Credo in unum', at: 'Et in unum Dóminum', en: 'And in one Lord', r: 'He bows his head at Jesum Christum:'},
+      {line: 'Credo in unum', at: 'Et incarnátus', en: 'And became incarnate', trim: ['(Hic genuflectitur.)', '(Here all kneel.)'], r: 'At Et incarnatus est he comes to the middle of the altar and kneels, rising after Homo factus est:'},
+      {line: 'Credo in unum', at: 'Crucifíxus', en: 'He was crucified', r: 'Having risen, he continues:'},
+      {line: 'Credo in unum', at: 'Qui cum Patre', en: 'Who together with', r: 'He bows his head at simul adoratur:'},
+      {line: 'Credo in unum', at: 'Et vitam', en: 'And the life', r: 'He signs himself:'}
+    ],
+    // the Preface dialogue at Low Mass (Modus VIII.1): the hands before the words, not after them
+    offertoryEnd: [{before: 'Dóminus vobíscum', r: 'His hands laid on the altar, he says aloud Per omnia saecula saeculorum, and Dominus vobiscum; at Sursum corda he raises and extends them; at Gratias agamus he joins them and bows:'}],
+    rPf: [{rep: /^His hands lie on the altar for Per omnia saecula/, by: 'With hands extended he says the Preface, joining them at supplici confessione dicentes:', low: 1}],
     pater: [
       {rep: /^His hands are laid on the corporal; at Pater noster/, by: 'His hands are laid on the corporal:'},
       {before: 'Pater noster, qui es', r: 'He raises his hands and extends them:'},
@@ -2500,8 +2513,8 @@
     var out = [];
     lines.forEach(function (l) {
       if (l.r) {
-        if (cues.some(function (c) { return c.drop && c.drop.test(l.r); })) return;
-        var rp = cues.filter(function (c) { return c.rep && c.rep.test(l.r); })[0];
+        if (cues.some(function (c) { return c.drop && c.drop.test(l.r) && (!c.low || state.ordo === 'low'); })) return;
+        var rp = cues.filter(function (c) { return c.rep && c.rep.test(l.r) && (!c.low || state.ordo === 'low'); })[0];
         out.push(rp ? {r: rp.by, m: l.m, 'if': l['if'], ref: l.ref} : l);
         return;
       }
@@ -2513,7 +2526,9 @@
       cuts.forEach(function (c) {
         var a = la.indexOf(c.at, pl + 1), e = en.indexOf(c.en, pe + 1);
         if (a <= pl || e <= pe) return;   // not in this text: no cut
-        parts.push({la: la.slice(pl, a).trim(), en: en.slice(pe, e).trim(), r: c.r}); pl = a; pe = e;
+        var xl = la.slice(pl, a), xe = en.slice(pe, e);
+        if (c.trim) { xl = xl.replace(c.trim[0], ''); xe = xe.replace(c.trim[1], ''); }   // a note the direction now gives
+        parts.push({la: xl.trim(), en: xe.trim(), r: c.r}); pl = a; pe = e;
       });
       if (!parts.length) { out.push(l); return; }
       parts.forEach(function (x, i) {
@@ -2572,7 +2587,8 @@
     // where they would be most helpful … look at the canon"). From the Modus et Ritus dicendi Missam, Missale O.P. 1939,
     // IX-XII (data/rubtext.js modus-ix-1 … modus-xii-3). Only on the Full directions (sec.adv); a cue whose words are not in the
     // line (a proper Canon text, Holy Week) is left out, so nothing is ever cut in the wrong place.
-    if (sec && lines && sec.adv && lines !== sec.lines && ORDO_CUES[k]) lines = cueLines(lines, ORDO_CUES[k]);
+    var fullOn = it && it.basic ? false : it && it.full ? true : fullRub();
+    if (sec && lines && ORDO_CUES[k] && (sec.adv ? lines !== sec.lines : fullOn)) lines = cueLines(lines, ORDO_CUES[k]);
     if (k === 'end') lines = lastGospel39(lines);   // the proper last Gospels, 1939 (Rubr. gen. XVI.2, M39 pp. 54-55)
     if (toned() && k === 'canon') {
       var n = lines.length;
