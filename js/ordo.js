@@ -41,7 +41,7 @@
     else li('Mass', [o.gloria ? 'Gloria' : 'no Gloria', o.credo ? 'Credo' : 'no Credo', o.preface ? 'Preface ' + (/^(Communis|Communi)$/.test(o.preface) ? 'common' : o.preface) : '',
       o.dismiss === 'ite' ? 'Ite, missa est' : o.dismiss === 'ben' ? 'Benedicamus Domino' : ''].filter(Boolean).join(' · '));
     var com = (R.commems || []).map(function (c) { return c.title ? cap(c.title) + (c.privateOnly ? ' (at private Masses only)' : '') : ''; }).filter(Boolean);   // (js/mrank60.js: privateOnly)
-    var mem = ((R.ordo || {}).memoriae || []).map(title).filter(Boolean);
+    var mem = ((R.ordo || {}).memoriae || []).map(title).map(function (t) { return t && String(t).replace(/\s*\((M33|M39|M65):.*$/, ''); }).filter(Boolean);   // a regional Ordo line can carry the page references (Dec 12: 'Memoria feriæ Adventus (M33: 1*; …')
     li('Commemoration' + ((com.length || mem.length) > 1 ? 's' : ''), (com.length ? com : mem).join('; '));
     var off = R.office || {};
     if (off.title && off.key && off.key !== X.key) li('Office', cap(off.title) + (off.rank ? ', ' + off.rank : ''));
