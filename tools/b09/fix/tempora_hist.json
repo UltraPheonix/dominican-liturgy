@@ -326,12 +326,12 @@
       "3": "Lectio iij."
      },
      "lessons": {
-      "1": "Dilígite justítiam, qui judicátis terram. Sentite de Dómino in bonitáte, et in simplicitáte cordis quærite illum: quóniam invenítur ab his, qui non tentant illum: appáret autem eis, qui fidem habent in illum. Pervérsæ enim cogitatiónes séparant a Deo: probáta autem virtus córripit insipiéntes. Quóniam in malévolam ánimam non introíbit sapiéntia, nec habitábit in córpore súbdito peccátis.",
+      "1": "Dilígite justítiam, qui judicátis terram. Sentíte de Dómino in bonitáte, et in simplicitáte cordis quærite illum: quóniam invenítur ab his, qui non tentant illum: appáret autem eis, qui fidem habent in illum. Pervérsæ enim cogitatiónes séparant a Deo: probáta autem virtus córripit insipiéntes. Quóniam in malévolam ánimam non introíbit sapiéntia, nec habitábit in córpore súbdito peccátis.",
       "2": "Spíritus enim sanctus disciplínæ effúgiet fictum, et áuferet se a cogitatiónibus, quæ sunt sine intelléctu, et corripiétur a superveniénte iniquitáte. Benígnus est enim spíritus sapiéntiæ, et non liberábit malédicum a lábiis suis: quóniam renum illíus testis est Deus, et cordis illíus scrutátor est verus, et linguæ ejus audítor. Quóniam spíritus Dómini replévit orbem terrárum: et hoc, quod cóntinet ómnia, sciéntiam habet vocis.",
       "3": "Propter hoc qui lóquitur iníqua, non potest latére, nec prætériet illum corrípiens judícium. In cogitatiónibus enim ímpii interrogátio erit: sermónum autem illíus audítio ad Deum véniet, ad correptiónem iniquitátum illíus. Quóniam auris zeli audit ómnia, et tumúltus murmuratiónum non abscondétur. Custodíte ergo vos a murmuratióne, quæ nihil prodest, et a detractióne párcite linguæ."
      },
      "not_ok": [
-      "Lectio j 'Sentite': the scan shows neither dot nor accent over either i (faint print); written without accent. Needs a look at the printed page.",
+      "Lectio j 'Sentíte': at high zoom on the re-check there is a faint slanted mark over the i, which reads as an accent, so it is written Sentíte; the print is faint, so it needs a look at the printed page.",
       "Lectio j 'Dilígite': drop cap D + small capitals ILIGITE; accent supplied as the book normally prints it (same practice as other drop-cap words). magn_sat 'díligit': the mark over the first i looks like an accent at high zoom, but faint."
      ]
     },
