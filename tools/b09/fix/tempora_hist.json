@@ -1658,7 +1658,7 @@
    "not_ok": []
   },
   "pent67": {
-   "pages": "v2 pdf 281-283 (book p. 199-201)",
+   "pages": "v2 pdf 281-284 (book p. 199-202)",
    "title": "In Octava Corporis Christi. Solemnissimum.",
    "v1": {
     "rubric": "Psalmi, Antiphona super Psalmos, Capitulum et Hymnus ut in secundis Vesperis Festi, pagg. 185-187.",
@@ -1676,12 +1676,24 @@
     "lesson_heads": {
      "1": "De Actibus Apostolórum. Lectio j. Cap. 15.",
      "2": "Lectio ij.",
-     "3": "Lectio iij."
+     "3": "Lectio iij.",
+     "4": "Sermo sancti Augustíni Epíscopi. (Tract. 26. in Joan. post med.) Lectio iv.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 6.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
     },
     "lessons": {
      "1": "Post hæc revértar, et reædificábo tabernáculum David, quod décidit: et díruta ejus reædificábo, et érigam illud: ut requírant céteri hóminum Dóminum, et omnes gentes, super quas invocátum est nomen meum, dicit Dóminus fáciens hæc. Notum a sæculo est Dómino opus suum. Propter quod ego júdico non inquietáre eos, qui ex géntibus convertúntur ad Deum, sed scríbere ad eos ut abstíneant se a contaminatiónibus simulacrórum, et fornicatióne, et suffocátis, et sánguine.",
      "2": "Móyses enim a tempóribus antíquis habet in síngulis civitátibus qui eum prædicent in synagógis, ubi per omne sábbatum légitur. Tunc plácuit Apóstolis, et senióribus cum omni Ecclésia, elígere viros ex eis, et míttere Antióchiam cum Paulo, et Bárnaba, Judam, qui cognominabátur Bársabas, et Silam viros primos in frátribus, scribéntes per manus eórum: Apóstoli et senióres fratres, his, qui sunt Antióchiæ, et Syriæ, et Cilíciæ frátribus ex Géntibus, salútem. Quóniam audívimus quia quidam ex nobis exeúntes, turbavérunt vos verbis, everténtes ánimas vestras, quibus non mandávimus: plácuit nobis colléctis in unum, elígere viros, et míttere ad vos cum caríssimis nostris Bárnaba, et Paulo, homínibus, qui tradidérunt ánimas suas pro nómine Dómini nostri Jesu Christi.",
-     "3": "Misimus ergo Judam, et Silam, qui et ipsi vobis verbis réferent éadem. Visum est enim Spirítui sancto, et nobis nihil ultra impónere vobis óneris quam hæc necessária: ut abstineátis vos ab immolátis simulacrórum, et sánguine, et suffocáto, et fornicatióne, a quibus custodiéntes vos, bene agétis. Valéte. Illi ergo dimíssi, descendérunt Antióchiam: et congregáta multitúdine tradidérunt epístolam."
+     "3": "Misimus ergo Judam, et Silam, qui et ipsi vobis verbis réferent éadem. Visum est enim Spirítui sancto, et nobis nihil ultra impónere vobis óneris quam hæc necessária: ut abstineátis vos ab immolátis simulacrórum, et sánguine, et suffocáto, et fornicatióne, a quibus custodiéntes vos, bene agétis. Valéte. Illi ergo dimíssi, descendérunt Antióchiam: et congregáta multitúdine tradidérunt epístolam.",
+     "4": "Expónens nobis Apóstolus Paulus hunc panem, Unus panis, inquit, unum corpus multi sumus. O sacraméntum pietátis, o signum unitátis, o vínculum caritátis! Qui vult vívere, habet ubi vivat, habet unde vivat: accédat, credat, incorporétur, ut vivificétur. Non abhórreat a compáge membrórum, non sit putre membrum, quod resecári mereátur: non sit distórtum, de quo erubescátur: sit pulchrum, sit aptum, sit sanum: hæreat córpori, vivat Deo de Deo. Nunc labóret in terra, ut póstea regnet in cælo.",
+     "5": "Hunc ítaque cibum, et potum, societátem vult intélligi córporis, et membrórum suórum, quod est sancta Ecclésia in prædestinátis, et vocátis, et justificátis, et glorificátis sanctis, et fidélibus ejus: quorum primum jam factum est, id est, prædestinátio: secúndum, et tértium, et factum est, et fit, et fiet, id est, vocátio, et justificátio: quartum vero nunc in spe est, in re autem futúrum est, id est, glorificátio.",
+     "6": "Hujus rei Sacraméntum, id est, unitátis córporis et sánguinis Christi, alícubi quotídie, alícubi certis intervállis diérum, in Domínica mensa præparátur, et de mensa Domínica súmitur; quibúsdam ad vitam, quibúsdam ad exítium. Res vero ipsa, cujus et Sacraméntum est, omni hómini ad vitam, nulli ad exítium, quicúmque ejus párticeps fúerit.",
+     "7": "Non sicut manducavérunt patres vestri manna, et mórtui sunt. Quare manducavérunt, et mórtui sunt? Quia quod vidébant, credébant: quod non vidébant, non intelligébant. Ideo patres vestri, quia símiles estis illórum. Nam quantum pértinet, fratres mei, ad mortem istam visíbilem et corporálem, numquid nos non mórimur, qui manducámus panem de cælo descendéntem? Sic sunt mórtui et illi, quemádmodum et nos sumus moritúri, quantum áttinet, ut dixi, ad mortem hujus córporis visíbilem atque carnálem.",
+     "8": "Quantum autem pértinet ad illam mortem, de qua terret Dóminus, quia mórtui sunt patres istórum: manducávit manna et Móyses, manducávit manna et Aaron, manducávit manna et Phínees, manducavérunt ibi multi, qui Dómino placuérunt, et mórtui non sunt. Quare? Quia visíbilem cibum spiritáliter intellexérunt, spiritáliter esuriérunt, spiritáliter gustavérunt, ut spiritáliter satiaréntur. Nam et nos hódie accípimus visíbilem cibum: sed áliud est Sacraméntum, áliud est virtus Sacraménti.",
+     "9": "Quam multi de altári accípiunt, et moriúntur, et accipiéndo moriúntur! Unde dicit Apóstolus: Judícium sibi mandúcat, et bibit. Nonne buccélla Domínica venénum fuit Judæ? Et tamen accépit. Et cum accépit, in eum inimícus intrávit: non quia malum accépit, sed quia bonum male malus accépit. Vidéte ergo fratres: panem cæléstem spiritáliter manducáte, innocéntiam ad altáre apportáte. Peccáta, etsi sunt quotidiána, vel non sint mortífera; ántequam ad altáre accedátis, atténdite quod dicátis: Dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Si dimíttis, dimittétur tibi: secúrus accéde, panis est, non venénum."
     },
     "resp": {
      "1": [
@@ -1716,11 +1728,88 @@
        "Et ambulávit.",
        "Usque ad montem Dei."
       ]
+     ],
+     "4": [
+      "Panis, quem ego dabo, caro mea est pro mundi vita. Litigábant ergo Judæi, dicéntes:",
+      "Quómodo potest hic nobis dare carnem suam ad manducándum?",
+      [
+       "Locútus est pópulus contra Dóminum: Anima nostra náuseat super cibo isto levíssimo."
+      ],
+      [
+       "Quómodo potest hic.",
+       false
+      ]
+     ],
+     "5": [
+      "Cenántibus illis, accépit Jesus panem, et benedíxit ac fregit, dedítque discípulis suis, et ait:",
+      "Accípite, et comédite: hoc est corpus meum.",
+      [
+       "Dixérunt viri tabernáculi mei: Quis det de cárnibus ejus, ut saturémur?"
+      ],
+      [
+       "Accípite, et comédite.",
+       false
+      ]
+     ],
+     "6": [
+      "Accépit Jesus cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine:",
+      "Hoc fácite in meam commemoratiónem.",
+      [
+       "Memória memor ero, et tabéscet in me ánima mea."
+      ],
+      [
+       "Hoc fácite in meam commemoratiónem.",
+       "Hoc fácite in meam commemoratiónem."
+      ]
+     ],
+     "7": [
+      "Qui mandúcat meam carnem, et bibit meum sánguinem,",
+      "In me manet, et ego in eo.",
+      [
+       "Non est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Deus noster adest nobis."
+      ],
+      [
+       "In me manet, et ego in eo.",
+       false
+      ]
+     ],
+     "8": [
+      "Misit me vivens Pater, et ego vivo propter Patrem:",
+      "Et qui mandúcat me, vivet propter me.",
+      [
+       "Cibávit eum Dóminus pane vitæ, et intelléctus."
+      ],
+      [
+       "Et qui mandúcat me, vivet propter me.",
+       false
+      ]
+     ],
+     "9": [
+      "Unus panis, et unum corpus multi sumus,",
+      "Omnes, qui de uno pane, et de uno cálice Participámus.",
+      [
+       "Parásti in dulcédine tua páuperi Deus: qui habitáre facis unánimes in domo."
+      ],
+      [
+       "Omnes, qui de uno pane.",
+       "Participámus."
+      ]
      ]
-    }
+    },
+    "n2_rubric": "Antiphonæ, Psalmi et ℣. ex secundo Nocturno Festi, pag. 179.",
+    "n3_rubric": "Antiphonæ, Psalmi et ℣. ex tertio Nocturno Festi, pag. 182.",
+    "gospel_7": "In illo témpore: Dixit Jesus turbis Judæórum: Caro mea, vere est cibus: et sanguis meus, vere est potus. Et réliqua.",
+    "homily_head_7": "Homilia sancti Augustíni Epíscopi. (Tr. 26. in Joan. circa med.)",
+    "ante_laudes_vr": [
+     "Comédi favum cum melle meo, alleluia.",
+     "Bibi vinum meum cum lacte meo, allelúia."
+    ]
    },
-   "note": "IN PROGRESS: typed through Resp. iij (pdf 281-282). Drop-cap words Post, Móyses, Misimus in small capitals; 'Móyses' written with the accent printed in Resp. ij; 'Misimus' has no accent in the book's style for small capitals, written without. As printed: Resp. iij ends 'comédit et bibit.' with a full stop before the star (pent64 has a comma); 'Usque' with a capital U.",
-   "not_ok": []
+   "note": "pdf 281-284 print the whole Office of the Octave day: I Vespers (only the versicle and Magnificat antiphon proper, the rest from II Vespers of the Feast), the Invitatory, and nine lessons with their responsories; Lauds, Hours and II Vespers as on the Feast. The oration is the one printed after the Magnificat antiphon (same as pent61). Drop-cap words Post, Móyses, Misimus, Expónens, Hunc, Hujus, Non, Quantum, Quam in small capitals; 'Móyses' and 'Expónens' written with the accents the book prints elsewhere; 'Misimus' written without an accent (see not_ok). As printed: Resp. iij ends 'comédit et bibit.' with a full stop before the star (pent64 has a comma); 'Usque' with a capital U; Lectio vij head 'Léctio sancti Evangélii' with an accent on the first word; homily head 'Homilia' without accent; Lectio viij and ix 'spiritáliter'; Resp. ix 'Participámus' with a capital P; Ante Laudes ℣. 'alleluia' without accent but ℟. 'allelúia' with one. Small dots before Lectio ix and near the page edges are specks and are left out.",
+   "not_ok": [
+    "Lectio iij first word: the drop cap 'MISIMUS' is in small capitals, so no accent can be seen. Written 'Misimus'. The only other place in the volume (v2 pdf 976, outside the pages I have) reads 'Mísimus' in the OCR, which I could not check on the image. Needs a decision."
+   ],
+   "laud_rubric": "AD LAUDES, HORAS ET II. VESPERAS. Omnia ut in Festo, servato modo Octavæ diei Solemnissimæ."
   }
  },
  "hymns": {}
