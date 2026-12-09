@@ -1,0 +1,63 @@
+{
+ "days": {
+  "pe3-0": {
+   "mat": {
+    "lesson_heads": {
+     "1": "In I. Nocturno. De Epístola secúnda ad Corínthios. Lectio j. Cap. 10.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "In II. Nocturno. De Epístola secúnda ad Corínthios. Lectio iv. Cap. 10.",
+     "5": "Lectio v.",
+     "6": "Lectio vj. Cap. 11.",
+     "7": "In III. Nocturno. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 8.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "gospel7": "In illo témpore: Ascendénte Jesu in navículam, secúti sunt eum discípuli ejus: et ecce motus magnus factus est in mari, ita ut navícula operirétur flúctibus, ipse vero dormiébat. Et réliqua.",
+    "homily7": "Homilía sancti Hierónymi Presbyteri. (Lib. 1. Comm. in c. 8. Matth.)",
+    "lessons": {
+     "1": "Ipse autem ego Paulus óbsecro vos per mansuetúdinem, et modéstiam Christi, qui in fácie quidem húmilis sum inter vos, absens autem confído in vobis. Rogo autem vos ne præsens áudeam per eam confidéntiam, qua exístimor audére in quosdam, qui arbitrántur nos tamquam secúndum carnem ambulémus. In carne enim ambulántes, non secúndum carnem militámus.",
+     "2": "Nam arma milítiæ nostræ non carnália sunt, sed poténtia Deo ad destructiónem munitiónum, consília destruéntes, et omnem altitúdinem extolléntem se advérsus sciéntiam Dei, et in captivitátem redigéntes omnem intelléctum in obséquium Christi, et in promptu habéntes ulcísci omnem inobediéntiam, cum impléta fúerit vestra obediéntia. Quæ secúndum fáciem sunt, vidéte.",
+     "3": "Si quis confídit sibi Christi se esse, hoc cógitet íterum apud se: quia sicut ipse Christi est, ita et nos. Nam, et si ámplius áliquid gloriátus fúero de potestáte nostra, quam dedit nobis Dóminus in ædificatiónem, et non in destructiónem vestram: non erubéscam. Ut autem non exístimer tamquam terrére vos per epístolas: quóniam quidem epístolæ, ínquiunt, graves sunt et fortes: præséntia autem córporis infírma, et sermo contemptíbilis: hoc cógitet qui ejúsmodi est, quia quales sumus verbo per epístolas abséntes, tales et præséntes in facto.",
+     "4": "Non enim audémus insérere, aut comparáre nos quibúsdam, qui seípsos comméndant: sed ipsi in nobis nosmetípsos metiéntes, et comparántes nosmetípsos nobis. Nos autem non in imménsum gloriábimur, sed secúndum mensúram régulæ, qua mensus est nobis Deus, mensúram pertingéndi usque ad vos. Non enim quasi non pertingéntes ad vos, superexténdimus nos: usque ad vos enim pervénimus in Evangélio Christi.",
+     "5": "Non in imménsum gloriántes in aliénis labóribus: spem autem habéntes crescéntis fídei vestræ, in vobis magnificári secúndum régulam nostram in abundántiam, étiam in illa, quæ ultra vos sunt, evangelizáre, non in aliéna régula in iis quæ præparáta sunt gloriári. Qui autem gloriátur, in Dómino gloriétur. Non enim qui seípsum comméndat, ille probátus est: sed quem Deus comméndat.",
+     "6": "Utinam sustinerétis módicum quid insipiéntiæ meæ, sed et supportáte me: æmulor enim vos Dei æmulatióne. Despóndi enim vos uni viro vírginem castam exhibére Christo. Tímeo autem ne sicut serpens Hevam sedúxit astútia sua, ita corrumpántur sensus vestri, et éxcidant a simplicitáte, quæ est in Christo. Nam si is, qui venit, álium Christum prædicat, quem non prædicávimus, aut álium spíritum accípitis, quem non accepístis: aut áliud Evangélium, quod non recepístis: recte paterémini.",
+     "7": "Quintum signum fecit, quando ascéndens navim de Caphárnaum, ventis imperávit, et mari. Sextum, quando in regióne Gerasenórum dedit potestátem dæmónibus in porcos. Séptimum, quando ingrédiens civitátem suam, paralyticum secúndum curávit in léctulo. Primus enim paralyticus, est puer centuriónis.",
+     "8": "Ipse vero dormiébat: et accessérunt ad eum, et suscitavérunt eum, dicéntes: Dómine, salva nos. Hujus signi typum in Jona légimus, quando céteris periclitántibus, ipse secúrus est, et dormit, et suscitátur, et império ac sacraménto passiónis suæ líberat suscitántes. Tunc surgens imperávit ventis, et mari. Ex hoc loco intellígimus, quod omnes creatúræ séntiant Creatórem. Quas enim increpávit, et quibus imperávit, séntiunt imperántem: non erróre hæreticórum, qui ómnia putant animántia, sed majestáte Conditóris, quæ apud nos insensibília, illi sensibília sunt.",
+     "9": "Porro hómines miráti sunt, dicéntes: Qualis est hic, quia venti et mare obédiunt ei? Non discípuli, sed nautæ et céteri, qui in navi erant, mirabántur. Sin autem quis contentióse volúerit eos, qui mirabántur, fuísse discípulos: respondébimus, recte hómines appellátos, qui necdum nóverant poténtiam Salvatóris."
+    }
+   },
+   "note": "Pass 2 (tempora_nat2): lessons i-ix with heads, pdf 401-403. No responsories and no Matins rubric printed for this Sunday: by the general rubric (pe-rubrics) the Historia Dómine ne in ira. of Dominica I is used, with Honor, virtus as resp. ix (pe1-0 mat.resp9_alt)."
+  },
+  "pe4-0": {
+   "mat": {
+    "lesson_heads": {
+     "1": "In I. Nocturno. Incipit Epístola beáti Pauli Apóstoli ad Ephésios. Lectio j. Cap. 1.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "In II. Nocturno. De Epístola ad Ephésios. Lectio iv. Cap. 2.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "In III. Nocturno. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 13.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "gospel7": "In illo témpore: Dixit Jesus turbis parábolam hanc: Símile factum est regnum cælórum hómini, qui seminávit bonum semen in agro suo. Et réliqua.",
+    "homily7": "Homilía sancti Augustíni Epíscopi. (Lib. Quæst. 17. in Evang. secundum Matth. cap. 11.)",
+    "lessons": {
+     "1": "Paulus Apóstolus Jesu Christi per voluntátem Dei, ómnibus sanctis, qui sunt Ephesi, et fidélibus in Christo Jesu. Grátia vobis, et pax a Deo Patre nostro, et Dómino Jesu Christo. Benedíctus Deus et Pater Dómini nostri Jesu Christi, qui benedíxit nos in omni benedictióne spirituáli in cæléstibus in Christo, sicut elégit nos in ipso ante mundi constitutiónem, ut essémus sancti et immaculáti in conspéctu ejus in caritáte.",
+     "2": "Qui prædestinávit nos in adoptiónem filiórum per Jesum Christum in ipsum: secúndum propósitum voluntátis suæ, in laudem glóriæ grátiæ suæ, in qua gratificávit nos in dilécto Fílio suo. In quo habémus redemptiónem per sánguinem ejus, remissiónem peccatórum secúndum divítias grátiæ ejus, quæ superabundávit in nobis in omni sapiéntia, et prudéntia: ut notum fáceret nobis sacraméntum voluntátis suæ, secúndum beneplácitum ejus, quod propósuit in eo, in dispensatióne plenitúdinis témporum, instauráre ómnia in Christo, quæ in cælis, et quæ in terra sunt, in ipso.",
+     "3": "In quo étiam et nos sorte vocáti sumus prædestináti secúndum propósitum ejus, qui operátur ómnia secúndum consílium voluntátis suæ: ut simus in laudem glóriæ ejus nos, qui ante sperávimus in Christo: in quo et vos, cum audissétis verbum veritátis, (Evangélium salútis vestræ) in quo et credéntes signáti estis Spíritu promissiónis sancto, qui est pignus hereditátis nostræ, in redemptiónem acquisitiónis, in laudem glóriæ ipsíus.",
+     "4": "Et vos, cum essétis mórtui delíctis, et peccátis vestris, in quibus aliquándo ambulástis secúndum sæculum mundi hujus, secúndum príncipem potestátis áeris hujus, spíritus, qui nunc operátur in fílios diffidéntiæ, in quibus et nos omnes aliquándo conversáti sumus in desidériis carnis nostræ, faciéntes voluntátem carnis, et cogitatiónum, et erámus natúra fílii iræ, sicut et céteri.",
+     "5": "Deus autem, qui dives est in misericórdia, propter nímiam caritátem suam, qua diléxit nos, et cum essémus mórtui peccátis, convivificávit nos in Christo, (cujus grátia estis salváti) et conresuscitávit, et consedére fecit in cæléstibus in Christo Jesu: ut osténderet in sæculis superveniéntibus abundántes divítias grátiæ suæ in bonitáte super nos in Christo Jesu.",
+     "6": "Grátia enim estis salváti per fidem, et hoc non ex vobis: Dei enim donum est, non ex opéribus, ut ne quis gloriétur. Ipsíus enim sumus factúra, creáti in Christo Jesu in opéribus bonis, quæ præparávit Deus ut in illis ambulémus. Propter quod mémores estóte, quod aliquándo vos gentes in carne, qui dicímini præpútium ab ea, quæ dícitur circumcísio in carne, manu facta: quia erátis illo in témpore sine Christo, alienáti a conversatióne Israel, et hóspites testamentórum, promissiónis spem non habéntes, et sine Deo in hoc mundo. Nunc autem in Christo Jesu vos, qui aliquándo erátis longe, facti estis prope in sánguine Christi.",
+     "7": "Cum negligéntius ágerent præpósiti Ecclésiæ, aut cum dormitiónem mortis accíperent Apóstoli, venit diábolus, et superseminávit eos, quos malos fílios Dóminus interpretátur. Sed quæritur, utrum hærétici sint, an male vivéntes Cathólici. Possunt enim dici fílii mali étiam hærétici: quia ex eódem Evangélii sémine, et Christi nómine procreáti, pravis opiniónibus ad falsa dógmata convertúntur.",
+     "8": "Sed quod dicit eos in médio trítici seminátos, quasi vidéntur illi significári, qui uníus communiónis sunt. Verúmtamen, quóniam Dóminus agrum ipsum, non Ecclésiam, sed hunc mundum interpretátus est: bene intelligúntur hærétici, quia non societáte uníus Ecclésiæ, vel uníus fídei, sed societáte solíus nóminis christiáni in hoc mundo permiscéntur bonis. At illi, qui in eádem fide mali sunt, pálea pótius quam zizánia reputántur: quia pálea étiam fundaméntum ipsum habet cum fruménto, radicémque commúnem.",
+     "9": "In illa plane sagéna, qua concludúntur et mali et boni pisces, non absúrde mali Cathólici intelligúntur. Aliud est enim mare, quod magis mundum istum signíficat: áliud sagéna, quæ uníus fídei, vel uníus Ecclésiæ communiónem vidétur osténdere. Inter hæréticos et malos Cathólicos hoc ínterest, quod hærétici falsa credunt: illi autem vera credéntes, non vivunt ita ut credunt."
+    }
+   },
+   "note": "Pass 2 (tempora_nat2): lessons i-ix with heads, pdf 407-408. No responsories printed for this Sunday: Historia Dómine ne in ira. of Dominica I with Honor, virtus as resp. ix (pe1-0 mat.resp9_alt)."
+  }
+ },
+ "hymns": {}
+}

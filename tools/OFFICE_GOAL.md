@@ -82,3 +82,30 @@ Asked of Joseph (5 Dec 2026), to make the Office exact:
 - Breviarium S.O.P. **1924**: bc.dominikanie.pl/Content/346/download/ (check it is complete: one volume?)
 - Not found online: a Dominican Ordo of 1950-55; a Breviarium S.O.P. of 1952 (exists, Ad S. Sabinam, 1335 pp.: library or purchase);
   Matins chant beyond the Toni communes (Nocturnale only); any English Dominican Breviary.
+
+## Status 9 Dec 2026 (end of session): read this first when Joseph says "continue"
+
+Joseph put the **1909 Office first**. Done today:
+- PR #1 (1909 OCR, both volumes) merged slimmed in tools/b09/ocr_json (about 22 errors per 100 words: a typing aid only).
+- 58 source books added by Joseph to Drive folder "Downloaded Dominican sources (Dec 2026)" (parent 1iLgE1Ztoz1UE98tFFVAwerhssTnLoG99):
+  Vesperale 1900 + Suppl. 1923, Horae diurnae 1903, Psalterium 1922, Off. BMV 1895, Completorii libellus 1849/1911, Kalendarium
+  and Ordinarium 1921, OHS 1867/1890/1927, Triduo 1910/1927, Martyrologium 1890/1925 + an English Martyrology, Ordos 1884, 1890,
+  1913, 1916, 1944, Breviarium S.O.P. 1894, the 1941 Office Book for Dominican Sisters (English: check), and more. Still missing:
+  a 1950-55 Ordo; pre-1955 Matins chant (check Jandel 1862 first); a full English Dominican Breviary. docs/SOURCES.md not yet
+  updated with these 58.
+- **Eye pass of the 1909 Proper of Time** (tools/b09/TEMPORA_EYEPASS.md; helper tool tools/b09/three.py): verified against the page,
+  in tools/b09/fix/tempora_{nat,nat2,quad,pasch,pasch2}.json: 181 day entries, 87 with their Matins. Complete: Christmas Eve to the
+  octave of the Epiphany (except the Circumcision's lessons i-iii: book pp. 232-233 missing from the b1.pdf scan, pdf 318-319 are
+  misbound: need another copy), Holy Week and the Triduum (quad file; the helper was stopped at Easter Thursday, pdf 583-584),
+  Low Sunday, the Sundays after Easter, Ascension, Pentecost, Trinity, Corpus Christi. Pass 1 (short parts) for all Sundays after
+  Pentecost (the book counts them "post Octavam Trinitatis"). Left: the reports of each helper are summarised in the files' notes;
+  see the not_ok lists. Next helpers: Lent ferias (quad), Easter week end, Ascension/Corpus Christi octave days, the Historiae
+  (v2 pdf ~297-408), Epiphany-weeks weekday lessons, Advent Matins.
+- **Build:** tools/b09/build.py reads fix/tempora_*.json (VTP(): oratio of the week, invitatory, Lauds antiphons, Benedictus,
+  Magnificat). NOT yet done: the 41 wholly proper days (hard_proper / proper_day still print "in preparation"), lessons from the
+  tempora files (day_lessons0), the extra keys the helpers added (hymns, per_hebdomadam, feasts, nat-inv, nat-octep, gospel1/8/9,
+  genealogy, nvr_by_feria, Little-Hours responsories). data/office1909 NOT rebuilt yet: nothing of this is live.
+- Mass (live v384): Paschaltide Alleluias of C93s/C64s/C104s; Full-rubric cues for Offertory, Communion, end of Mass.
+  Questions for Joseph: C93s/C64s default (Graduale's chant, Missal's verse as "Vel"?); Offertory: Ordo text vs Modus at
+  Calicem salutaris. Booklets (v383): propers only; five print layouts.
+- Plan document for Joseph: claude.ai artifact "The Dominican Office: plan to completion (1909 and 1954)".

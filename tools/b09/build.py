@@ -135,9 +135,34 @@ def okey(d):
 def TP(d, k):
     v = TP0(d, k)
     return v if v is None or machine_ok(v) else None
+# the Proper of Time read by eye against the page (fix/tempora_*.json, TEMPORA_EYEPASS.md; Joseph 9 Dec 2026): keys as okey()
+VT = {}
+for _f in sorted(glob.glob(os.path.join(HERE, 'fix', 'tempora_*.json'))):
+    try: VT.update(json.load(open(_f, encoding='utf-8')).get('days', {}))
+    except Exception as _e: print('tempora fix file', _f, _e)
+def _dig(e, *ks):
+    for k in ks:
+        e = e.get(k) if isinstance(e, dict) else None
+    return e
+def VTP(d, k):
+    """a piece of the day's Proper of Time from the eye-checked files, or None"""
+    ok = okey(d)
+    if not ok or not VT: return None
+    e = VT.get(ok, {}); w = ok.rsplit('-', 1)[1]; sun = VT.get(ok.rsplit('-', 1)[0] + '-0', {})
+    nx = VT.get(okey(d + datetime.timedelta(days=1)) or '', {})
+    if k == 'oratio_week': return e.get('oratio') or sun.get('oratio')
+    if k == 'invit': return _dig(e, 'mat', 'invit')
+    if k == 'laudes':
+        a = _dig(e, 'laud', 'ants'); return a if isinstance(a, list) and len(a) == 5 else None
+    if k == 'bened': return _dig(e, 'laud', 'bened')
+    if k == 'magn': return _dig(nx, 'v1', 'magn') if w == '6' else _dig(e, 'v2', 'magn')
+    if k == 'oratio_vesp' and w == '6': return nx.get('oratio')
+    return None
 def TP0(d, k):
     x = T['days'].get(tkey(d) or '', {})
     if k in x: return x.get(k)
+    v = VTP(d, k)
+    if v: return v
     ok = okey(d)
     if not ok: return None
     o = OFF.get(ok, {}); w = ok.rsplit('-', 1)[1]
