@@ -106,15 +106,20 @@ def lexicon_fix_token(w: str) -> str:
     known = lexicon()
     if not known or _fold_token(w) in known:
         return w
-    if not re.search(r"z", w, re.I):
-        return w
-    opts = [
-        re.sub("z", "æ", w),
-        re.sub("Z", "Æ", re.sub("z", "æ", w)),
-        re.sub(r"(?i)ze", "æ", w),
-        re.sub(r"(?i)^z", "ae", w),
-        re.sub(r"(?i)^z", "æ", w),
-    ]
+    opts = []
+    if re.search(r"z", w, re.I):
+        opts = [
+            re.sub("z", "æ", w),
+            re.sub("Z", "Æ", re.sub("z", "æ", w)),
+            re.sub(r"(?i)ze", "æ", w),
+            re.sub(r"(?i)^z", "ae", w),
+            re.sub(r"(?i)^z", "æ", w),
+        ]
+    # "seeculum" / "eeternum": doubled e standing for æ, only if that form is known.
+    if "ee" in w.lower():
+        opts.append(re.sub("ee", "æ", w, count=1))
+        opts.append(re.sub("EE", "Æ", w, count=1))
+        opts.append(re.sub("Ee", "Æ", w, count=1))
     for o in opts:
         if o != w and _fold_token(o) in known:
             return o
@@ -125,6 +130,55 @@ def lexicon_fix(text: str) -> str:
     return re.sub(r"[A-Za-zÀ-öø-ÿæœÆŒáéíóúÁÉÍÓÚ]+", lambda m: lexicon_fix_token(m.group(0)), text)
 
 
+# Line-start drop-caps. The big letter is lost and the rest of the word is left.
+# A stub that is itself a Latin word (Agnus, Deus) is restored only with the
+# following words that identify the psalm or prayer.
+_DROP_CAP = [
+    (re.compile(r"(?m)^(ONSERVA)(\s+me\b)"), r"Conserva\2"),
+    (re.compile(r"(?m)^(AUDATE)(\s)"), r"Laudate\2"),
+    (re.compile(r"(?m)^(AUDA)(\s+(?:ánima|anima|Jer[uú]salem))"), r"Lauda\2"),
+    (re.compile(r"(?m)^(UARE)(\s+fremu)"), r"Quare\2"),
+    (re.compile(r"(?m)^(ORTAMUR)(\s+v)"), r"Hortamur\2"),
+    (re.compile(r"(?m)^(ISERERE)(\s+mei\b)"), r"Miserere\2"),
+    (re.compile(r"(?m)^(ONFITEBOR)(\s)"), r"Confitebor\2"),
+    (re.compile(r"(?m)^(ONCEDE)(\s*,)"), r"Concede\2"),
+    (re.compile(r"(?m)^(OMINE)(\s)"), r"Domine\2"),
+    (re.compile(r"(?m)^(ANTATE)(\s+D[oó]min)"), r"Cantate\2"),
+    (re.compile(r"(?m)^(AGNUS)(\s+D[oó]minus,\s+et\s+laud)"), r"Magnus\2"),
+    (re.compile(r"(?m)^(RATIAM)(\s+tuam)"), r"Gratiam\2"),
+    (re.compile(r"(?m)^(CCLESIAM)(\s+tuam)"), r"Ecclesiam\2"),
+    (re.compile(r"(?m)^(MNES)(\s+siti)"), r"Omnes\2"),
+    (re.compile(r"(?m)^(EUS)(\s+(?:jud[ií]cium|in\s+adjut|qui\s+nos))"), r"Deus\2"),
+    (re.compile(r"(?m)^(ULTIFARIAM)\b"), "Multifariam"),
+    (re.compile(r"(?m)^(PPARUIT|ppaRUuIT)\b"), "Apparuit"),
+    (re.compile(r"(?m)^(EMENTO)(\s+D[oó]mine)"), r"Memento\2"),
+    (re.compile(r"(?m)^(ONSOLAMINI)\b"), "Consolamini"),
+    (re.compile(r"(?m)^(ONSURGE)\b"), "Consurge"),
+    (re.compile(r"(?m)^(RUCTAVIT)(\s+cor)"), r"Eructavit\2"),
+    (re.compile(r"(?m)^(UREM)(\s+tuam)"), r"Aurem\2"),
+    (re.compile(r"(?m)^(?:1iXIT|ixXiT|XiT)(\s+D)"), r"Dixit\1"),
+    (re.compile(r"(?m)^:NI(\s+Red)"), r"Veni\1"),
+    (re.compile(r"(?m)^(Crus)(\s+Red)"), r"Jesu\2"),
+]
+
+
+def _strip_page_furniture(text: str) -> str:
+    """Drop running heads that are only small-caps plus a page number."""
+    kept = []
+    for ln in text.splitlines():
+        s = ln.strip()
+        if (
+            s
+            and len(s) < 40
+            and not any(c.islower() for c in s)
+            and re.search(r"\d{2,4}\s*$", s)
+            and not re.search(r"PSALM|ISA|LUC|JOAN|HEBR|CAP|DIE", s)
+        ):
+            continue
+        kept.append(ln)
+    return "\n".join(kept)
+
+
 def latin_cleanup(text: str) -> str:
     """Conservative fixes for systematic OCR mistakes in this book."""
     # Column-rule / ornament noise
@@ -132,6 +186,26 @@ def latin_cleanup(text: str) -> str:
     text = re.sub(r"(?m)^\|\s*", "", text)
     text = re.sub(r"\s+\|$", "", text, flags=re.M)
     text = re.sub(r"(?m)^[—–\-_]{2,}\s*$", "", text)
+    text = _strip_page_furniture(text)
+
+    # Italic "et" is read as ct / cet. The psalm mediant asterisk is read as €.
+    text = re.sub(r"\bcet\b", "et", text)
+    text = re.sub(r"\bCet\b", "Et", text)
+    text = re.sub(r"\bct\b", "et", text)
+    text = re.sub(r"\bCt\b", "Et", text)
+    text = text.replace("€", "*")
+    text = re.sub(r"\bcst\b", "est", text)
+    text = re.sub(r"\bCst\b", "Est", text)
+    text = re.sub(r"\bcjús\b", "ejús", text)
+    text = re.sub(r"\bcjus\b", "ejus", text)
+    text = re.sub(r"\bCjús\b", "Ejús", text)
+    text = re.sub(r"\bCjus\b", "Ejus", text)
+    text = re.sub(r"bencdict", "benedict", text)
+    text = re.sub(r"qu[aeæ]?ssumus", "quæsumus", text)
+    text = re.sub(r"quzesumus", "quæsumus", text)
+
+    for rx, rep in _DROP_CAP:
+        text = rx.sub(rep, text)
 
     for rx, rep in DROP_CAP_FIXES:
         text = rx.sub(rep, text)

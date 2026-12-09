@@ -31,18 +31,23 @@ VOL_SANCT = {
 }
 
 HOUR_SEC = [
-    ("vespers1", re.compile(r"Ad I\.?\s*Vesperas|Ad i\.?\s*Vesperas|In I\.?\s*Vesperis", re.I)),
-    ("matins", re.compile(r"Ad Matutinum", re.I)),
-    ("nocturn1", re.compile(r"In I\.?\s*Nocturno", re.I)),
-    ("nocturn2", re.compile(r"In I[iI]\.?\s*Nocturno", re.I)),
-    ("nocturn3", re.compile(r"In I[iI]{2}\.?\s*Nocturno", re.I)),
-    ("lauds", re.compile(r"Ad Laudes", re.I)),
-    ("prime", re.compile(r"Ad Primam", re.I)),
-    ("terce", re.compile(r"Ad Tertiam", re.I)),
-    ("sext", re.compile(r"Ad Sextam", re.I)),
-    ("none", re.compile(r"Ad Nonam", re.I)),
-    ("vespers2", re.compile(r"(?:Ad|In)\s*I[iI]\.?\s*Vesper(?:as|is)", re.I)),
-    ("octave", re.compile(r"Per Octavam|Infra Octavam|Ad Memóriam|Ad Memoriam", re.I)),
+    ("vespers1", re.compile(r"Ad\s+I\.?\s*Vesperas|In\s+I\.?\s*Vesperis", re.I)),
+    ("compline", re.compile(r"Ad\s+Completorium", re.I)),
+    ("matins", re.compile(r"Ad\s+Matutinum", re.I)),
+    # OCR often glues the numeral: "INII. NOCTURNO", "IN III. NOCTURNO".
+    ("nocturn1", re.compile(r"In\s*I(?!I)\.?\s*Nocturno", re.I)),
+    ("nocturn2", re.compile(r"In\s*II(?!I)\.?\s*Nocturno", re.I)),
+    ("nocturn3", re.compile(r"In\s*III\.?\s*Nocturno", re.I)),
+    ("lauds", re.compile(r"Ad\s+Laudes", re.I)),
+    ("pretiosa", re.compile(r"Ad\s+Pretiosa", re.I)),
+    ("prime", re.compile(r"Ad\s+Primam", re.I)),
+    ("terce", re.compile(r"Ad\s+Tertiam", re.I)),
+    ("sext", re.compile(r"Ad\s+Sextam", re.I)),
+    ("none", re.compile(r"Ad\s+Nonam", re.I)),
+    ("vespers2", re.compile(r"(?:Ad|In)\s*II\.?\s*Vesper(?:as|is)", re.I)),
+    # Line-start only: these words also occur inside Vespers rubrics
+    # ("dicantur ad Vesperas infra Octavam").
+    ("octave", re.compile(r"(?m)^[ \t]*(?:Per\s+Octavam|Infra\s+Octavam|Ad\s+Mem[oó]riam)", re.I)),
 ]
 
 RANKW = re.compile(
@@ -104,15 +109,19 @@ def split_hours(chunk: str) -> OrderedDict:
         for m in rx.finditer(chunk):
             hits.append((m.start(), m.end(), name))
     hits.sort()
-    # keep first occurrence of each name in reading order, but allow nocturns etc.
+    # First occurrence of each hour wins. A second Compline (after second Vespers)
+    # is kept on its own. Later "Per Octavam" labels stay, as before.
     seen = set()
     ordered = []
     for s, e, name in hits:
         key = name
-        if key in seen and key not in ("octave",):
-            continue
+        if key in seen:
+            if key == "compline" and "compline2" not in seen:
+                key = "compline2"
+            elif key != "octave":
+                continue
         seen.add(key)
-        ordered.append((s, e, name))
+        ordered.append((s, e, key))
     ordered.sort()
     hours = OrderedDict()
     if not ordered:
