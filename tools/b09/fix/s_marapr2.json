@@ -219,5 +219,188 @@
   ],
   "note": "Lesson heads: j 'De libro Génesis. Lectio j. Cap. 39.'; ij 'Sermo sancti Bernardíni Senénsis. (Serm. 1. de S. Joseph.) Lectio ij.'; iij 'Lectio iij.'; lesson iij ends '… amen. Tu autem Dómine…' (printed). The three lessons of the Bernardine sermon are the Lent octave day's lessons iv-vi re-divided in two (s_marapr.json 'Octava S. Joseph'). As printed: 'Merito' (small capitals, unaccented), 'mystice' and 'circumdans' unaccented, 'ei dícere' accented (the Lent page has 'dicere'), 'gáudium illud non solum' (no comma), 'Serve bone et fidélis, intra' (comma). Everything not listed (I Vespers, Lauds, Hours, II Vespers) is 'ut in Festo' (see the key 'S. Joseph … — Tempore Paschali').",
   "not_ok": []
+ },
+ "S. Gabriélis Archángeli — Tempore Paschali": {
+  "pages": "v1 pdf 1092-1098 (book pp. 1006-1012)",
+  "title": "IN EODEM FESTO S. GABRIELIS ARCHANGELI, TEMPORE PASCHALI. TOTUM DUPLEX.",
+  "v1.ant": "Ingrésso Zacharía templum Dómini, appáruit ei Gábriel Angelus, stans a dextris altáris incénsi, allelúia.",
+  "v1.cap": [
+   "Apoc. 10.",
+   "Vidi Angelum Dei descendéntem de cælo amíctum nube, et iris in cápite ejus, et fácies illíus sicut sol, et pedes ejus tamquam colúmna ignis: et habébat libéllum apértum in manu sua."
+  ],
+  "v1.resp": [
+   "Gaude María Virgo, cunctas hæreses sola interemísti, quæ Gabriélis Archángeli dictis credidísti,",
+   "Dum Virgo Deum et hóminem genuísti, et post partum Virgo invioláta permansísti, Allelúia.",
+   "Gabriélem Archángelum scimus divínitus te esse affátum: úterum tuum de Spíritu sancto crédimus imprægnátum: erubéscat Judæus infélix, qui dicit Christum ex Joseph sémine esse natum.",
+   "Dum Virgo.",
+   "Allelúia."
+  ],
+  "v1.hymn": [
+   "Gabrielem venerémur / Summi Regis núntium, / Per quem Deus delegávit / Suum ministérium, / Mundo lapso nuntiándo / Jesum Dei Fílium.",
+   "Gabriel Virtus divína / Débiles fortífica: / Ut vincámus inimícum, / Ipse nos corróbora: / Et ut lapsus remittántur / Ipse nobis ímpetra.",
+   "Angelus in mundum missus / Ad Maríæ thálamum, / Te solum Deus elégit / Suum Secretárium: / Nostras preces tu præsénta / Ante cæli Dóminum.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri Filióque, / Inclyto Paráclito: / Qui tot dona condonávit / Gabriéli Archángelo. Amen."
+  ],
+  "v1.vr": [
+   "Appáruit in templo Angelus Dómini, allelúia.",
+   "Stans a dextris altáris incénsi, allelúia."
+  ],
+  "v1.magn": "Pro eo quod non credidísti verbis meis, inquit Angelus Gábriel, eris tacens, et non póteris loqui usque in diem nativitátis ejus, allelúia.",
+  "oratio": "Omnipotens sempitérne Deus, cui Angelórum míllia minístrant: præsta, quæsumus, ut qui beátum Gabriélem Archángelum humánæ Restauratiónis præcípuum minístrum venerámur in terris, ejúsdem suffrágiis fructum nostræ Redemptiónis consequámur in cælis. Per Dóminum.",
+  "mat.invit": "Adorémus Regem Archangelórum, * Qui privilégio Annuntiatiónis Gabriélem illustrávit Archángelum, allelúia.",
+  "psalms": [
+   [
+    8,
+    10,
+    14
+   ]
+  ],
+  "mat.nants": [
+   [
+    "Gábriel fac me intellígere visiónem. Et dixit mihi Angelus: Ego osténdam quæ futúra sunt maledictiónis témpore: quóniam tempus finem habet, allelúia.",
+    "Ecce vir Gábriel cito volans tétigit me, et dócuit me visiónem, allelúia.",
+    "Joánnes vocábitur nomen ejus, inquit Archángelus Gábriel ad Zacharíam: et in nativitáte ejus multi gaudébunt, allelúia."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Stetit Angelus juxta aram templi, allelúia.",
+    "Habens thuríbulum áureum in manu sua, allelúia."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "De Daniéle Prophéta. Lectio j. Cap. 8.",
+   "2": "Sermo sancti Bernárdi Abbátis. (Homil. super Evang. Missus est.) Lectio ij.",
+   "3": "Lectio iij."
+  },
+  "lessons": {
+   "1": "Factum est autem cum vidérem ego Dániel visiónem, et quærerem intelligéntiam: ecce stetit in conspéctu meo quasi spécies viri. Et audivi vocem viri inter Ulai, et clamávit, et ait: Gábriel fac me intelligere istam visiónem. Et venit, et stetit juxta ubi ego stabam: cumque venísset, pavens córrui in fáciem meam, et ait ad me: Intéllige fili hóminis, quóniam in témpore finis complébitur vísio. Cumque loquerétur ad me, collápsus sum pronus in terram: et tétigit me, et státuit me in gradu meo, dixítque mihi: Ego osténdam tibi quæ futúra sunt in novíssimo maledictiónis: quóniam habet tempus finem suum.",
+   "2": "Non árbitror Angelum Gabriélem de minóribus esse, qui quálibet ex causa, crebra sóleant ad terras fungi legatióne. Quod ex ejus nómine palam intélligi datur, quod interpretátum Fortitúdo Dei dícitur: et quia non ab álio áliquo forte excellentióri se, ut ássolet, Spíritu, sed ab ipso Deo mitti perhibétur. Propter hoc ergo pósitum est, A Deo. Vel ídeo dictum est, A Deo, ne cui vel beatórum Spirítuum suum Deus, ántequam Vírgini, revelásse putétur consílium, excépto dumtáxat Archángelo Gabriéle: qui útique tantæ inter suos inveníri potúerit excelléntiæ, ut tali et nómine dignus haberétur et núntio. Nec discórdat nomen a núntio.",
+   "3": "Dei quippe Virtútem Christum quem mélius nuntiáre decébat quam hunc, quem simile nomen honórat? Nam quid est áliud Fortitúdo quam Virtus? Non autem dédecens aut incóngruum videátur Dóminum et núntium commúni censéri vocábulo: cum símilis in utróque appellatiónis, non sit tamen utriúsque símilis causa. Aliter quippe Christus Fortitúdo vel Virtus Dei dícitur, áliter Angelus. Angelus enim tantum nuncupatíve, Christus autem etiam substantíve. Christus Dei Virtus et dícitur et est, quæ forti armáto, qui suum átrium in pace custodíre solébat, fórtior supervéniens, ipsum suo bráchio debellávit: et sic ei vasa captivitátis poténter erípuit. Angelus vero Fortitúdo Dei appellátus est, vel quod hujúsmodi merúerit prærogatívam offícii, quo ejúsdem nuntiáret advéntum Virtútis: vel quia Vírginem natúra pávidam, símplicem, verecúndam, de miráculi novitáte ne expavésceret, confortáre debéret. Quod et fecit Ne tímeas, ínquiens, María, invenísti grátiam apud Deum."
+  },
+  "resp": {
+   "1": [
+    "Missus est Gábriel Angelus ad Maríam Vírginem desponsátam Joseph, núntians ei verbum: et expavéscit Virgo de lúmine. Ne tímeas María, invenísti grátiam apud Dóminum: ecce concípies et páries,",
+    "Et vocábitur Altíssimi Fílius, allelúia.",
+    [
+     "Dabit ei Dóminus Deus sedem David patris ejus, et regnábit in domo Jacob in ætérnum."
+    ],
+    [
+     "Et vocábitur Altíssimi Fílius, allelúia.",
+     false
+    ]
+   ],
+   "2": [
+    "Súscipe verbum Virgo María, quod tibi a Dómino per Angelum Gabriélem transmíssum est: concípies, et páries Deum páriter et hóminem,",
+    "Ut benedícta dicáris inter omnes mulíeres, allelúia.",
+    [
+     "Páries quidem Fílium, et virginitátis non patiéris detriméntum: efficiéris grávida, et eris mater semper intácta."
+    ],
+    [
+     "Ut benedícta dicáris inter omnes mulíeres, allelúia.",
+     false
+    ]
+   ],
+   "3": [
+    "Ave María grátia plena: Dóminus tecum, inquit Angelus Gábriel:",
+    "Spíritus sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi: quod enim ex te nascétur Sanctum vocábitur Fílius Dei, Allelúia.",
+    [
+     "Quómodo fiet istud, quóniam virum non cognósco? Et respóndens Angelus dixit ei."
+    ],
+    [
+     "Spíritus sanctus.",
+     "Allelúia."
+    ]
+   ]
+  },
+  "al": [
+   "Gloriósus apparuísti in conspéctu Dómini, allelúia.",
+   "Proptérea decórem índuit te Dóminus, allelúia."
+  ],
+  "laud.ant": [
+   "Gábriel Archángelus locútus est ad Maríam dicens: Ave grátia plena: Dóminus tecum: benedícta tu inter mulíeres, allelúia.",
+   "Facta est cum Gabriéle Archángelo multitúdo cæléstis exércitus, laudántium et dicéntium: Glória in altíssimis Deo, allelúia.",
+   "Dum Jesus factus in agonía prolíxius oráret, appáruit ei de cælo Angelus confórtans eum, allelúia.",
+   "Ne tímeas María, ait Angelus ad Vírginem: invenísti grátiam apud Dóminum, allelúia.",
+   "Factum est, cum Dániel visiónem vidéret, et quæreret intelligéntiam: Angelus ei Gábriel, ut demonstráret, appáruit, allelúia."
+  ],
+  "laud.cap": [
+   "Apoc. 10.",
+   "Vidi Angelum Dei descendéntem de cælo amíctum nube, et iris in cápite ejus, et fácies illíus sicut sol, et pedes ejus tamquam colúmna ignis: et habébat libéllum apértum in manu sua."
+  ],
+  "laud.hymn": [
+   "O robur Dómini lúcide Gábriel, / Quem de princípibus signat Emmánuel, / A quo proméruit díscere Dániel / Hirci prodígium feri!",
+   "Tu Vatis précibus curris alácriter: / Monstras hebdómadum sacráta témpora, / Quæ nos æthérei gérmine Príncipis / Ditábunt bene gáudiis.",
+   "Baptistæ páriter mira paréntibus / Affers a súperis lætaque núntia: / Quod mater stérili córpore pígnora / Longævo páriet patri.",
+   "Quod Vates réferunt mundi ab orígine, / Hoc sacræ véniens tu plene Vírgini / Longo mystérium pandis ab órdine, / Verum quod páriet Deum.",
+   "Pastores sólymos ínclyte gáudiis / Implésti, réserans cælica núntia: / Et tecum célebrat turba canéntium / Nati mystérium Dei.",
+   "Oranti Dómino nocte novíssima, / Dum sudor mádidum sánguine cónficit, / Astans a súperis, ut cálicem bibat / Assénsum Patris índicas.",
+   "Mentes cathólicas inclyta Trínitas / Confírma fídei múnere cælico: / Da nobis grátiam, nos quoque glóriam / Per cuncta tibi sæcula. Amen."
+  ],
+  "laud.vr": [
+   "Adoráte Deum, allelúia.",
+   "Omnes Angeli ejus, allelúia."
+  ],
+  "laud.bened": "Gábriel Archángele, qui ante Deum semper assístis, admítte preces nostras intra sacrárium exauditiónis, et repórta nobis antídotum divínæ reconciliatiónis, allelúia.",
+  "pretiosa": [
+   "Secúndum Lucam. Cap. 1.",
+   "In illo témpore: Missus est Angelus Gábriel a Deo in civitátem Galilææ, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph de domo David, et nomen Vírginis María. Tu autem Dómine."
+  ],
+  "tert": {
+   "rubric": "Capitulum Vidi Angelum Dei. ut in Laudibus.",
+   "rb": [
+    "Stetit Angelus juxta aram templi, * Allelúia, allelúia. Stetit Angelus. V. Habens thuríbulum áureum in manu sua. Allelúia. Glória. Stetit Angelus."
+   ],
+   "vr": [
+    "Ascéndit fumus arómatum in conspéctu Dómini, allelúia.",
+    "De manu Angeli, allelúia."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Apoc. 17.",
+    "Venit ad me unus de septem Angelis, et locútus est ad me dicens: Veni, et osténdam tibi damnatiónem meretrícis magnæ, cum qua fornicáti sunt reges terræ."
+   ],
+   "rb": [
+    "Ascéndit fumus arómatum in conspéctu Dómini, * Allelúia, allelúia. Ascéndit fumus arómatum. V. De manu Angeli. Allelúia. Glória. Ascéndit fumus arómatum."
+   ],
+   "vr": [
+    "In conspéctu Angelórum psallam tibi Deus meus, allelúia.",
+    "Adorábo ad templum sanctum tuum, et confitébor nómini tuo, allelúia."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Apoc. 18.",
+    "Post hæc vidi Angelum Dei fortem descendéntem de cælo, habéntem potestátem magnam: et terra illumináta est a glória ejus."
+   ],
+   "rb": [
+    "In conspéctu Angelórum psallam tibi Deus meus, * Allelúia, allelúia. In conspéctu. V. Adorábo ad templum sanctum tuum, et confitébor nómini tuo. Allelúia. Glória. In conspéctu."
+   ],
+   "vr": [
+    "Adoráte Deum, allelúia.",
+    "Omnes Angeli ejus, allelúia."
+   ]
+  },
+  "v2.ant": "Gábriel Archángelus locútus est ad Maríam dicens: Ave grátia plena: Dóminus tecum: benedícta tu inter mulíeres, allelúia.",
+  "v2.cap": [
+   "Apoc. 10.",
+   "Vidi Angelum Dei descendéntem de cælo, amíctum nube, et iris in cápite ejus, et fácies illíus sicut sol, et pedes ejus tamquam colúmna ignis: et habébat libéllum apértum in manu sua."
+  ],
+  "v2.hymn": [
+   "Gabrielem venerémur, / Summi Regis núntium, / Per quem Deus delegávit / Suum ministérium, / Mundo lapso nuntiándo / Jesum Dei Fílium.",
+   "Gabriel Virtus divína / Débiles fortífica: / Ut vincámus inimícum, / Ipse nos corróbora: / Et ut lapsus remittántur / Ipse nobis ímpetra.",
+   "Angelus in mundum missus / Ad Maríæ thálamum: / Te solum Deus elégit / Suum Secretárium: / Nostras preces tu præsénta / Ante cæli Dóminum.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri Filióque, / Inclyto Paráclito, / Qui tot dona condonávit / Gabriéli Archángelo. Amen."
+  ],
+  "v2.vr": [
+   "Appáruit in templo Angelus Dómini, allelúia.",
+   "Stans a dextris altáris incénsi, allelúia."
+  ],
+  "v2.magn": "Archángeli Gabriélis intercessióne suffúlti, te Dómine deprecámur ut quem honóre proséquimur contingámus et mente, allelúia.",
+  "note": "Paschaltide form, read from the page images v1 pdf 1092-1098. Rubric p. 1006 (end of the Lent form): 'TEMPORE PASCHALI, in festo S. Gabrielis fiat Officium ut infra notatum est.' Rubrics (verbatim): I Vespers 'Super Psalmos Aña. Ingrésso … allelúia. Psalmus Laudáte púeri. cum ceteris, pag. 145.' Matins: 'Hymnus Gabriélem venerémur. ut in j. Vesperis.'; 'IN NOCTURNO.' one Nocturn, psalms 8, 10, 14 printed in full (key psalms), each antiphon after its psalm; 'Benedictiones secundum ordinem Nocturnorum, scilicet, Feria secunda et Feria quinta, Benedictio Benedictióne perpétua. cum ceteris duabus; Feria tertia et Feria sexta, Benedictio Deus Pater omnípotens. cum ceteris duabus; Feria quarta et Sabbato, Benedictio Ille nos. cum ceteris duabus.' Lauds: 'AD LAUDES ET PER HORAS ANTIPHONÆ.' first antiphon followed by 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'; the oratio is printed again after the Benedictus and after the Magnificat of II Vespers (same text). Ad Tertiam: 'Capitulum Vidi Angelum Dei. ut in Laudibus.' II Vespers: 'Psalmus Dixit Dóminus. cum ceteris ut in festo S. Gabrielis ad ij. Vesperas Tempore Quadragesimæ, pag. 1004.' The hymn Gabrielem venerémur is printed in full at I and II Vespers. Printed as on the page (differences from the Lent form in s_marapr.json are the page's, not errors of transcription): lesson j 'audivi' and 'intelligere' without accents (Lent form 'audívi', 'intellígere'); lesson ij 'se, ut ássolet, Spíritu' (Lent '(ut ássolet)'); lesson iij 'simile' unaccented; v1.hymn 'Inclyto Paráclito:' but v2.hymn 'Inclyto Paráclito,'; v2.hymn 'venerémur,' and 'thálamum:'; v2.cap 'de cælo, amíctum'. The first words of the hymns are in small capitals ('GABRIELEM', 'GABRIEL', 'GLORIA') and written unaccented; 'Omnipotens' (oratio) small capitals. The oratio ends 'Per.' (expanded to 'Per Dóminum.'). After II Vespers (p. 1012) begin the rubrics on the transfer of the Annunciation ('Si dies xxv. Martii in Dominica Passionis occurrerit …'), which belong to the Annunciation.",
+  "not_ok": [
+   "laud.hymn strophe 7 'inclyta': the mark over the i looks like a dot rather than an accent (the Lent form prints 'ínclyta'); transcribed 'inclyta', not certain"
+  ]
  }
 }
