@@ -16,7 +16,7 @@
   function load(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
   var WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  var now, today;   // the moment the page was last drawn, and its day (draw() below)
   function add(dt, n) { return new Date(dt.getFullYear(), dt.getMonth(), dt.getDate() + n); }
   var iso = P.iso, memo = {};
   function info(dt) { var k = iso(dt); if (!memo[k]) { try { memo[k] = P.dayInfo(dt); } catch (e) { memo[k] = {key: '', la: '', en: '', color: '', rank: '', lack: true, day: {}}; } } return memo[k]; }
@@ -26,8 +26,8 @@
   function dot(c) { var s = el('span', {class: 'td-dot' + (c === 'white' ? ' white' : ''), 'aria-hidden': 'true'}); s.style.background = HEX[c] || 'transparent'; if (!c) s.style.visibility = 'hidden'; return s; }
   // the Hour by the clock: as the Office page chooses it when no Hour is named (js/office.js hourNow)
   var HOURS = {Matutinum: 'Matins', Laudes: 'Lauds', Prima: 'Prime', Tertia: 'Terce', Sexta: 'Sext', Nona: 'None', Vespera: 'Vespers', Completorium: 'Compline'};
-  function hourNow() {
-    var h = now.getHours();
+  function hourNow(n) {
+    var h = (n || now).getHours();
     return h < 5 ? 'Matutinum' : h < 8 ? 'Laudes' : h < 9 ? 'Prima' : h < 11 ? 'Tertia' : h < 14 ? 'Sexta' : h < 16 ? 'Nona' : h < 20 ? 'Vespera' : 'Completorium';
   }
   // a short name for the week: the English title; "Feria" on a weekday that takes the Sunday's Mass
@@ -38,7 +38,21 @@
     if (dt.getDay() !== 0 && /^(Adv|Epi|Pent|Pasc|Quad|7a|6a|5a)\d*$/.test(x.key) && /Sunday/.test(t)) return 'Feria';
     return t;
   }
+  // ---- the question box: typing opens the site's search with the words
+  var q = d.getElementById('tdQ');
+  function ask(v) { if (window.OPSearch) { q.value = ''; window.OPSearch.open(v || ''); } }
+  // a question asked on a page without the calendar engine (js/ask.js) arrives here as ?ask=…: answer it at once
+  (function () { var m = /[?&]ask=([^&#]*)/.exec(location.search); if (m) setTimeout(function () { try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) {} ask(decodeURIComponent(m[1].replace(/\+/g, ' '))); }, 300); })();
+  q.addEventListener('input', function () { if (q.value) ask(q.value); });
+  q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); ask(q.value); } });
+
+  // ---- everything that hangs on the day and the hour, drawn again when they change (fresh() below)
+  var drawn = '';
+  function draw() {
+  now = new Date(); today = new Date(now.getFullYear(), now.getMonth(), now.getDate()); drawn = stamp(now);
   var X = info(today);
+  // what an earlier drawing put in (nothing, the first time)
+  ['tdRank', 'tdCal', 'tdPills', 'tdTiles', 'tdDays'].forEach(function (id) { var e = d.getElementById(id); if (e) e.textContent = ''; });
 
   // ---- the day
   d.getElementById('tdDate').innerHTML = '';
@@ -48,6 +62,7 @@
   d.getElementById('tdDate').appendChild(el('span', {class: 'td-yr', text: ' ' + today.getFullYear()}));
   d.getElementById('tdTitle').textContent = X.la || '';
   var en = d.getElementById('tdEn');
+  en.textContent = ''; en.hidden = false;
   if (X.en && X.en !== X.la) en.textContent = X.en; else en.hidden = true;
   var rk = d.getElementById('tdRank');
   if (X.color) rk.appendChild(dot(X.color));
@@ -58,14 +73,6 @@
   cal.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar. '));
   cal.appendChild(el('a', {href: massHref(today), text: 'Change it in the Mass’s Settings'}));
   if (window.OPTour) { cal.appendChild(d.createTextNode(' · ')); cal.appendChild(OPTour.button()); }   // the tour again
-
-  // ---- the question box: typing opens the site's search with the words
-  var q = d.getElementById('tdQ');
-  function ask(v) { if (window.OPSearch) { q.value = ''; window.OPSearch.open(v || ''); } }
-  // a question asked on a page without the calendar engine (js/ask.js) arrives here as ?ask=…: answer it at once
-  (function () { var m = /[?&]ask=([^&#]*)/.exec(location.search); if (m) setTimeout(function () { try { history.replaceState(null, '', location.pathname + location.hash); } catch (e) {} ask(decodeURIComponent(m[1].replace(/\+/g, ' '))); }, 300); })();
-  q.addEventListener('input', function () { if (q.value) ask(q.value); });
-  q.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); ask(q.value); } });
 
   // ---- suggestions from the day
   var pills = d.getElementById('tdPills') || d.createElement('nav');   // (the home page is simple now: no suggestions, Joseph 5 Dec 2026)
@@ -143,6 +150,8 @@
     if (!w) a.setAttribute('aria-current', 'date');
     days.appendChild(a);
   }
+  }
+  draw();
 
   // ---- the room of each block (speed-qol E): today.html holds it, from the last visit today, before this script has run,
   // so that nothing moves when the day is drawn; now that it is drawn the blocks take their own height again, and the
@@ -162,4 +171,20 @@
   var settled = function () { setTimeout(keepHeights, 300); };
   if (d.readyState === 'complete') settled(); else window.addEventListener('load', settled);
   if (d.fonts && d.fonts.ready) d.fonts.ready.then(settled);
+
+  // ---- a page left open (Joseph, 9 Dec 2026: "it's stuck on Wednesday for me and does not update"). The day, the Hour
+  // now and the next Mass were worked out once, when the page was opened: a page left open, kept in the background by the
+  // phone, opened again from the home-screen app or brought back by the browser's Back went on showing the day and the
+  // Hour it was first opened at. Now the page is drawn again whenever the day, the Hour or the next Mass has changed:
+  // when it is seen again, and every half minute while it is on the screen (not in the middle of the tour, which points
+  // at what is drawn; it is drawn after the tour instead).
+  function stamp(n) { var h = n.getHours(); return n.getFullYear() + '-' + n.getMonth() + '-' + n.getDate() + '|' + hourNow(n) + '|' + (h < 13) + '|' + (h >= 20); }
+  function fresh() {
+    if (d.visibilityState === 'hidden' || d.querySelector('.tour')) return;
+    if (stamp(new Date()) !== drawn) draw();
+  }
+  d.addEventListener('visibilitychange', fresh);
+  window.addEventListener('pageshow', fresh);
+  window.addEventListener('focus', fresh);
+  setInterval(fresh, 30000);
 })();
