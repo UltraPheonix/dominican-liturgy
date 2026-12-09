@@ -3677,6 +3677,136 @@
    ],
    "not_ok": [],
    "note": "Begins on pdf 1439 (book p. 133*) under the heading 'IN FERIIS TERTIIS PER ANNUM. OFFICIUM S. P. N. DOMINICI.' and ends half way down pdf 1445 (book p. 139*), where a double rule is followed by 'IN FERIIS QUARTIS PER ANNUM. OFFICIUM S. THOMÆ AQUINATIS.' MISPRINT kept in the page record only: the running head of pdf 1445 (p. 139*) reads 'OFFICIUM S. THOMÆ AQUINATIS.' although the page carries St Dominic's October and November lessons and the closing rubric. As printed (checked at 10x-20x): the Lauds antiphon 'Pie Pater Domínice ... pro tuo cœtu páuperum,' ends with a comma before 'Psalmus Dóminus regnávit.'; the Lauds memorial reads 'Oratio. Deus, qui Ecclésiam. ut supra' with a full stop and no comma after 'Ecclésiam'; 'Trino' at Lauds is NOT in small capitals (at Matins it is); 'lítteris' is accented in the January lesson; the hymn line 'Mundum calcans sub pédi-/bus' is a turned line. Fi/ffi ligatures carry no accent in this book: 'humanitátis officium' (April lesson) and 'Missæ sacrificium' (June lesson) are printed with the ligature and no accent and are written so; 'Divínum Offícium' (June lesson) is printed with separate letters and the accent. Tight spacing in the print, written with normal spaces: 'QUÆSUMUS,Auctorómnium,' (Vespers hymn), 'te constítuam,dicit' (Lauds memorial), 'paupertáte,cónderet' (November lesson). Spaces printed before colons, semicolons, question and exclamation marks are not kept. Stray marks: a speck above the stop of 'cap. 5.' (July heading); a dot over the n of 'vino' (September lesson) is print noise. Psalms are by reference only (feriales, pag. 130; de uno Confessore; Dóminus regnávit. cum ceteris, pag. 17). Lesson headings '(Ex Theodorico de Apoldia. Lib. ... cap. ...)' are kept with each month's lesson. First words in small capitals written with their usual accents: Quasi, Deus (both Orationes), hymn stanzas Gaude, Prædicatórum, Carnis, Fragrans, Quæsumus, Trino, Novus, Consérvans, Mundum, Pugnat, Hymnum, Vergénte, Doctrínam, Hic, chapters Spíritus, Lex, and the lessons Ad, Is, Martyrii, Erant, Ea, Sacras, Reguláris, Gentílium, Inerat, Humilitátis, Quam, Imminéntem. Every line checked twice at 4x, doubtful marks at 8-20x."
+  },
+  "Officium S. Thomæ Aquinatis": {
+   "pages": "v1 pdf 1445-1450 (book p. 139*-144*)",
+   "title": "IN FERIIS QUARTIS PER ANNUM. OFFICIUM S. THOMÆ AQUINATIS.",
+   "rubrics": [
+    "Feria tertia præcedenti in Vesperis Psalmi feriales cum suis Antiphonis, pag. 133.",
+    "Capitulum Diléctus Deo. et Hymnus Iste Conféssor Dómini sacrátus Sóbrius, castus. de Communi unius Confessoris.",
+    "IN NOCTURNO. ... Psalmi novem de Communi unius Confessoris.",
+    "¶ Tempore vero Paschali dicantur tantum tres Psalmi primi Nocturni de eodem Communi.",
+    "Prima et secunda Lectio de Tempore, tertia de his quæ signantur infra, cum his tribus Responsoriis:",
+    "¶ Tempore vero Paschali dicantur tria Responsoria de Communi unius Confessoris ejusdem Temporis.",
+    "Te Deum. dicatur, nisi infra Septuagesimam.",
+    "Ante Laudes ℣. Ora pro nobis beáte Thoma. ℟. Ut digni efficiámur promissiónibus Christi.",
+    "AD LAUDES. Super Psalmos sola Aña Dómine quinque talénta. de Communi unius Confessoris (Tempore vero Paschali, sola Aña Sancti tui. de Communi Sanctorum ejusdem Temporis); Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+    "Capitulum, Hymnus et ℣. de Communi unius Confessoris.",
+    "AD PRETIOSA. Legendum est de Constitutionibus.",
+    "AD PRIMAM. Aña. Dómine quinque talénta. de Communi unius Confessoris (Tempore vero Paschali Aña Sancti tui. de Communi Sanctorum ejusdem Temporis).",
+    "Capitulum Regi sæculórum immortáli., Preces et Oratio In hac hora.",
+    "AD TERTIAM, SEXTAM ET NONAM. Antiphonæ de Communi unius Confessoris (Tempore vero Paschali, Antiphonæ de Communi Sanctorum ejusdem Temporis).",
+    "Capitula, ℟℟. et ℣℣. de Communi unius Confessoris.",
+    "Dicta Nona terminatur hoc Officium.",
+    "¶ Ex consuetudine antiqua et approbata aliquarum Provinciarum, vel Conventuum, in illis fit Feria quarta, vel alia Feria Officium de alio Sancto Ordinis: quæ consuetudo servanda est.",
+    "Pro tertia Lectione dicatur singulis mensibus una ex his ordine infra posito notatis."
+   ],
+   "v1": {
+    "note": "Feria tertia præcedenti in Vesperis Psalmi feriales cum suis Antiphonis, pag. 133.",
+    "cap": "Diléctus Deo. de Communi unius Confessoris",
+    "hymn": "Iste Conféssor Dómini sacrátus (Sóbrius, castus.), de Communi unius Confessoris",
+    "vr": "℣. Ora pro nobis beáte Thoma. ℟. Ut digni efficiámur promissiónibus Christi.",
+    "mag": "O Thoma, laus et glória Prædicatórum Ordinis, nos transfer ad cæléstia, proféssor sacri Núminis.",
+    "oratio": "Deus, qui Ecclésiam tuam beáti Thomæ, Confessóris tui atque Doctóris, mira eruditióne claríficas, et sancta operatióne fecúndas: da nobis, quæsumus, et quæ dócuit intelléctu conspícere, et quæ egit imitatióne complére. Per."
+   },
+   "mat": {
+    "invit": "Regem Confessórum Dóminum * Veníte adorémus.",
+    "hymn": "Iste Conféssor Dómini sacrátus (Sóbrius, castus.), ut in Communi unius Confessoris",
+    "nants": [
+     "Iste Sanctus digne in memóriam vértitur hóminum, qui ad gáudium tránsiit angelórum."
+    ],
+    "psalms_note": "Psalmi novem de Communi unius Confessoris. ¶ Tempore vero Paschali dicantur tantum tres Psalmi primi Nocturni de eodem Communi.",
+    "nvr": "℣. Justus ut palma florébit in domo Dómini. ℟. Sicut cedrus Líbani multiplicábitur.",
+    "lesson_heads": [
+     "Prima et secunda Lectio de Tempore, tertia de his quæ signantur infra, cum his tribus Responsoriis:",
+     "Pro tertia Lectione dicatur singulis mensibus una ex his ordine infra posito notatis.",
+     "MENSE DECEMBRI: (Ex Bulla Canoniz. et probatis Auct. vitæ ejus, et ex Brev. Romano.)"
+    ],
+    "lessons": {
+     "3 MENSE DECEMBRI": "(Ex Bulla Canoniz. et probatis Auct. vitæ ejus, et ex Brev. Romano.) Lectio iij. Illustríssimum christiáni orbis decus, et Ecclésiæ lumen, beatíssimus vir Thomas Aquínas, Landúlpho cómite Aquináte, et Theodóra Theatíni cómitis fília, e gente Carácciola, nobílibus paréntibus natus est. Cum infántulum nutrix vellet ablúere, chártulam e terra sublátam compréssa manu válide ipse retínuit: quam nutrix, ut eum laváre posset, extráhere conáta est. Sed illo ácriter flente, nutrix pietáte commóta importúnior esse nóluit: ac relícta in manu chártula, illum ábluit, remque totam matri ejus indicávit. Quæ ægre tandem manum infántis apériens, chartam, in qua Salutátio Angélica scripta erat, abstráxit: is vero eam plorátu et gestu répetens, mox rédditam deglutívit.",
+     "3 MENSE JANUARIO": "Lectio iij. Quintum annum agens, beátus Thomas mónachis sancti Benedícti Cassinátibus pietáte et primis litterárum rudiméntis imbuéndus tráditur. Inde Neápolim studiórum causa missus, dum adhuc infra pubertátis annos exsísteret, Fratrum Prædicatórum Ordinem suscépit. Sed matre id indígne ferénte, Lutétiam Parisiórum míttitur: quo in itínere per vim a frátribus raptus, et in arcem perdúctus, ibíque várie exagitátus ut sanctum propósitum mutáret, mulíerem étiam, quæ ad labefactándam ejus constántiam introdúcta fúerat, titióne fugávit. Mox flexis génibus ante signum crucis orans, ibíque somno corréptus, per quiétem sentíre visus est sibi ab Angelis constríngi lumbos: quo ex témpore, omni póstea libídinis sensu cáruit.",
+     "3 MENSE FEBRUARIO": "Lectio iij. Emíssus e castro per fenéstram, beátus Thomas Neápolim redúcitur: inde Romam, et póstea Parísios ductus, ac tandem Colóniam a fratre Joánne Teutónico Ordinis Prædicatórum Generáli Magístro missus, Albérto Magno doctóre, philosophíæ ac theologíæ óperam dedit. Vigínti quinque annos natus, Parísiis Magíster est appellátus, publicéque philósophos ac theólogos summa cum laude est interpretátus. Nunquam se lectióni aut scriptióni dedit, nisi post oratiónem. In difficultátibus locórum sacræ Scriptúræ ad oratiónem jejúnium adhibébat. Quin étiam sodáli suo fratri Regináldo dícere solébat, quidquid sciret, non tam stúdio aut labóre suo se peperísse, quam divínitus tráditum accepísse.",
+     "3 MENSE MARTIO": "Lectio iij. Cum Neápoli., quæ est tertia in prima die infra Octavam S. Thomæ.",
+     "3 MENSE APRILI": "Lectio iij. Scribéndis tot libris., quæ est tertia in secunda die infra Octavam S. Thomæ.",
+     "3 MENSE MAIO": "Lectio iij. Multis miráculis., quæ est tertia in tertia die infra Octavam S. Thomæ.",
+     "3 MENSE JUNIO": "Lectio iij. Nullus enarráre suffíceret, quot sanctíssimus Thomas theologórum præcóniis celebrétur: quantúmque ejus illibátæ doctrínæ a summis Pontifícibus fúerit acclamátum. Innocéntius Sextus: Hujus Doctóris, inquit, doctrína præ céteris, excépta canónica, habet proprietátem verbórum, modum dicendórum, veritátem sententiárum: ita ut nunquam, qui eam tenúerit, inveniátur a veritátis trámite deviásse, et qui eam impugnáverit, semper fúerit de veritáte suspéctus. Urbánus Quintus ad Tolosánam académiam: Vólumus, ait, et tenóre præséntium vobis injúngimus, ut beáti Thomæ doctrínam, tamquam verídicam et cathólicam, sectémini: eámque studeátis totis víribus ampliáre.",
+     "3 MENSE JULIO": "Lectio iij. Pius Quintus: Factum est, inquit, omnipoténtis Dei providéntia, ut Angélici Doctóris vi et veritáte doctrínæ, qua apostólicam Ecclésiam infinítis confutátis erróribus illustrávit, ex eo témpore quo cæléstibus cívibus adscríptus fuit, multæ, quæ deínceps exórtæ sunt hæreses, confúsæ et convíctæ dissiparéntur. Quod et ántea, et líquido nuper in sacris Tridentíni concílii decrétis appáruit. Clemens Octávus ad Neapolitános: Pie, ait, prudentérque cogitátis de novo civitáti patróno adsciscéndo, cive vestro, divínæ voluntátis Angélico intérprete, vitæ sanctitáte et miráculis claro, Thoma Aquináte. Hic síquidem honor ejus virtútibus, cum admirábili doctrína conjúnctis, jure óptimo debétur. Ac doctrínæ quidem testis est ingens librórum númerus, quos ille brevíssimo témpore in omni fere disciplinárum génere, singulári órdine, ac mira perspicuitáte sine ullo prorsus erróre conscrípsit.",
+     "3 MENSE AUGUSTO": "Lectio iij. Paulus Quintus: Splendidíssimi, inquit, cathólicæ fídei athlétæ, beáti Thomæ Aquinátis, cujus scriptórum clypeo mílitans Ecclésia hæreticórum tela felíciter elúdit, honórem et veneratiónem in dies magis magísque augéri, plúrimum in Dómino gaudémus. Et Leo Décimus tértius omnes suórum Prædecessórum laudes una compléctens et prætergrédiens, de ipso hæc habet: Ratiónem, ut par est, a fide ápprime distínguens, utrámque tamen amíce consócians, utriúsque tum jura conservávit, tum dignitáti consúluit, ita quidem ut rátio ad humánum fastígium Thomæ pennis evécta jam fere néqueat sublímius assúrgere; neque fides a ratióne fere possit plura aut validióra adjuménta præstolári, quam quæ jam est per Thomam consecúta. Et íterum sanctum Thomam in váriis scientiárum stúdiis, tamquam exémplar cathólicis homínibus propónens atque patrónum, ait: Præclára lúmina ánimi et ingénii, quibus ad imitatiónem sui jure vocet álios, in eo sunt ómnia: doctrína ubérrima, incorrúpta, apte dispósita: obséquium fidei, et cum veritátibus divínitus tráditis mira consénsio: intégritas vitæ cum splendóre virtútum maximárum.",
+     "3 MENSE SEPTEMBRI": "Lectio iij. Doctóre Angélico inter ampléxus et lácrimas monachórum Cisterciénsium Fossæ Novæ e vivis subláto, sacrum ejus corpus ibídem cónditum est: sed mónachis de tanto thesáuro pie sollícitis, sæpius subínde, nunquam vero sine miráculis, loco mutátum. Septem enim post ménsibus, Prióris jussu, clam sepúlcro subdúctum, dum sequénti et intempésta nocte (Superióre a divo Thoma per sómnium dúrius objurgáto) clam restitúitur, ad cæléstis odóris e sacris relíquiis late manántis fragrántiam excitátis mónachis, et ad ecclésiam confluéntibus, fraus detécta prodígio est, aucta sacri pígnoris relígio. Unde septem post annos decentiórem in locum arcámque marmóream solémni ritu translátum, íntegrum adhuc, integrísque véstibus, suavissimúmque spirans odórem, étiam post quatuórdecim annos repértum est; hábitus licet plenióris esset, dum víveret, locóque humidióri fuísset repósitum.",
+     "3 MENSE OCTOBRI": "Lectio iij. Cum septuagínta quinque annis a sancti Thomæ óbitu, sacrum ejus corpus in arcem cómitis Fundénsis delátum esset, ipso sancto Doctóre matrem cómitis nec semel increpánte, quod nisi apud fratres suos libénter non quiésceret; fráterque cómitis ex equo terræ letáliter allíso, et facto de restituéndis relíquiis voto, repénte sanáto, comes graviórem Dei iram pertiméscens, pretiósum pignus Cisterciénsibus mónachis, et tandem Frátribus Prædicatóribus Fundénsibus consignávit. Suis Sanctus ipse relíquiis sæpius fecit fidem. De iis enim, dum adhuc in arce servaréntur, dubitántibus Epíscopo et cómitis Fundénsis matre, palam ab iísdem visus est in hábitu Ordinis e lóculo súrgere, et cum aliquándiu tácitus coram deambulásset, eódem residére: redditóque Ordini córpore, Fratri Raymúndo Fundis ad ejus sepúlcrum oránti appárens, ibídem corpus suum esse contestátus est.",
+     "3 MENSE NOVEMBRI": "Lectio iij. Sacri depósiti jactúram ægre tulére Cisterciénses, de relíquiis sibi a Frátribus Prædicatóribus ablátis apud Urbánum Quintum gráviter conquésti, sed frustra, ut injúria. Placátus enim derepénte, nec sine miráculo, summus Póntifex, ipso festo Córporis Christi, cujus Offícium a sancto Thoma éditum audíerat, Ordini Prædicatórum, ejúsque Generáli Magístro, sancti Doctóris corpus, ejúsque prætérea caput, quod Cisterciénses in castro Pipérni seposúerant, gratulánte sacro Cardinálium collégio, perpétua concessióne donávit. Tolósam ejúsdem auctoritáte et grátia, ad convéntum Ordinis transmíssum, haud fácile dictu, quanta pompa a Tolosátibus excéptum est."
+    },
+    "resp": {
+     "1": [
+      "Justus ut palma florébit: sicut cedrus Líbani multiplicábitur: plantátus in domo Dómini,",
+      "In átriis domus Dei nostri florébit.",
+      [
+       "Glória et divítiæ in domo ejus: et justítia ejus manet in sæculum sæculi."
+      ],
+      [
+       "In átriis domus Dei nostri florébit.",
+       false
+      ]
+     ],
+     "2": [
+      "Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei, et dedit illi sciéntiam sanctórum:",
+      "Honestávit illum in labóribus, et complévit labóres illíus.",
+      [
+       "Immortális est enim memória illíus: quia apud Deum nota est, et apud hómines."
+      ],
+      [
+       "Honestávit illum.",
+       false
+      ]
+     ],
+     "3": [
+      "Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris,",
+      "Et vos símiles homínibus exspectántibus dóminum suum Quando revertátur a núptiis.",
+      [
+       "Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit."
+      ],
+      [
+       "Et vos símiles.",
+       "Quando."
+      ]
+     ]
+    },
+    "resp_note": "¶ Tempore vero Paschali dicantur tria Responsoria de Communi unius Confessoris ejusdem Temporis. Te Deum. dicatur, nisi infra Septuagesimam."
+   },
+   "laud": {
+    "vr_before": "℣. Ora pro nobis beáte Thoma. ℟. Ut digni efficiámur promissiónibus Christi. (Ante Laudes)",
+    "ants": [
+     "Dómine quinque talénta. (sola, de Communi unius Confessoris; Tempore vero Paschali, sola Aña Sancti tui. de Communi Sanctorum ejusdem Temporis)"
+    ],
+    "psalms_note": "Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+    "cap": "Capitulum, Hymnus et ℣. de Communi unius Confessoris.",
+    "ben": "Collaudétur Christus Rex glóriæ, qui per Thomam lumen Ecclésiæ mundum replet doctrína grátiæ."
+   },
+   "pretiosa": {
+    "note": "AD PRETIOSA. Legendum est de Constitutionibus."
+   },
+   "prime": {
+    "ant": "Dómine quinque talénta. de Communi unius Confessoris (Tempore vero Paschali Aña Sancti tui. de Communi Sanctorum ejusdem Temporis)",
+    "cap": "Regi sæculórum immortáli.",
+    "note": "Capitulum Regi sæculórum immortáli., Preces et Oratio In hac hora."
+   },
+   "terce": {
+    "note": "Antiphonæ de Communi unius Confessoris (Tempore vero Paschali, Antiphonæ de Communi Sanctorum ejusdem Temporis). Capitula, ℟℟. et ℣℣. de Communi unius Confessoris."
+   },
+   "sext": {
+    "note": "As Terce: Antiphonæ, Capitula, ℟℟. et ℣℣. de Communi unius Confessoris."
+   },
+   "none": {
+    "note": "As Terce. Dicta Nona terminatur hoc Officium."
+   },
+   "v2": {
+    "note": "None: Dicta Nona terminatur hoc Officium."
+   },
+   "oratio": [
+    "Deus, qui Ecclésiam tuam beáti Thomæ, Confessóris tui atque Doctóris, mira eruditióne claríficas, et sancta operatióne fecúndas: da nobis, quæsumus, et quæ dócuit intelléctu conspícere, et quæ egit imitatióne complére. Per."
+   ],
+   "not_ok": [],
+   "note": "Begins half way down pdf 1445 (book p. 139*) under a double rule with 'IN FERIIS QUARTIS PER ANNUM. OFFICIUM S. THOMÆ AQUINATIS.' and ends at the foot of the left column of pdf 1450 (book p. 144*), whose right column begins the Office of Corpus Christi. No hymn is printed in full: Vespers, Matins and Lauds use 'Iste Conféssor Dómini sacrátus' from the Common of one Confessor (already in 'hymns'). At Vespers the cue is printed 'sacrátus Sóbrius, castus.' with no comma; at Matins 'sacrátus, Sóbrius, castus.' with a comma. The March, April and May lessons are given by cue only, from the Octave of St Thomas ('Cum Neápoli.', 'Scribéndis tot libris.', 'Multis miráculis.'). The December lesson carries the source line '(Ex Bulla Canoniz. et probatis Auct. vitæ ejus, et ex Brev. Romano.)'. Kept as printed (checked at 14x-20x): 'obséquium fidei' (August lesson) has a plain dot and no accent on the i, unlike 'cathólicæ fídei' earlier in the same lesson; 'suavissimúmque' (September lesson) has plain dots on both i's; 'Innocéntius Sextus' (June lesson); invitatory 'Regem Confessórum Dóminum * Veníte adorémus.' with no comma; the ¶ rubric on Paschal-time responsories has a weakly printed T in 'Tempore' (readable). Fi/ffi ligatures carry no accent: 'hoc Officium' and 'Officium de alio Sancto' (rubrics, pdf 1447), 'difficultátibus' (February), 'a fide', 'fi-des' (August), 'fidem' (October). Ligature followed by a separate accented í, written with the accent: 'suffíceret' (June), 'Pontifícibus' (June), 'infinítis' (July, accent before the line break), 'Offícium a sancto Thoma' (November). 'doctrína ubérrima' (August) has an accent, confirmed at 20x against the plain dots of 'ingénii'. Tight spacing written with normal spaces: 'multiplicábitur :plantátus' (℟ j.), 'Antiphonæde Communi' (Terce rubric), 'Parísiosductus,ac' (February), 'injúngimus,ut' (June), 'providéntia,ut' (July), 'ingénii,quibus' (August), 'sæpiussubínde', 'marmóreamsolémniritu' (September), 'transmíssum,haud' (November). Spaces printed before colons and semicolons are not kept. Running heads: p. 140*-143* 'OFFICIUM S. THOMÆ AQUINATIS.'; p. 144* (pdf 1450) already reads 'OFFICIUM CORPORIS CHRISTI.' over the end of the November lesson. Psalms are by reference only (feriales, pag. 133; de Communi unius Confessoris; Dóminus regnávit. cum ceteris, pag. 17). First words in small capitals or under a drop capital written with their usual accents: Deus (Oratio), and the lessons Illustríssimum, Quintum, Emíssus, Nullus, Pius, Paulus, Doctóre, Cum, Sacri. Every line checked twice at 4x, doubtful marks at 10-20x."
   }
  },
  "hymns": {
