@@ -660,6 +660,271 @@
       "skipped_mass": [],
       "not_ok": [],
       "note": "One page, no printed page number (PDF p. 1). Prædicatorum, Ecclésiæ, beátæ, Maríæ, quæ, sæcula, sæculórum, grátiæ, præmium, vitæ and ætérnæ use the printed æ ligature. The sign of the cross is a cross pattée (arms wider at the ends), transcribed ✠. It stands once after Patris in the first and last formulas; in the third formula it stands after Patris, after Fílii, and after Spiritus, and Spiritus there has no accent, with a comma before Sancti. confirmet in the Misereátur has no accent; ópere does. Iesus and Iesu are printed with I. No rubrics, no chant, and no Mass text on this page."
+    },
+    "formularium-1913|FORMULARIUM BENEDICTIONUM ET ABSOLUTIONUM": {
+      "source": "1913_Formularium_benedictionum_et_absolutionum.pdf",
+      "pages": [],
+      "title": "FORMULARIUM BENEDICTIONUM ET ABSOLUTIONUM",
+      "rubrics": [],
+      "parts": [
+        {
+          "type": "heading",
+          "text": "FORMULARIUM",
+          "page": 0
+        },
+        {
+          "type": "heading",
+          "text": "BENEDICTIONUM ET ABSOLUTIONUM",
+          "page": 0
+        },
+        {
+          "type": "heading",
+          "text": "AD USUM",
+          "page": 0
+        },
+        {
+          "type": "heading",
+          "text": "FF. ORDINIS PRÆDICATORUM",
+          "page": 0
+        },
+        {
+          "type": "heading",
+          "text": "Rmi P. F. HYACINTHI M. CORMIER",
+          "page": 0
+        },
+        {
+          "type": "heading",
+          "text": "JUSSU EDITUM",
+          "page": 0
+        }
+      ],
+      "skipped_mass": [],
+      "not_ok": [
+        {
+          "page": 0,
+          "text": "EDITIO QUINTA …",
+          "reason": "The edition line is set in widely letterspaced small caps. EDITIO QUINTA is clear; the words after QUINTA are not certain enough to type."
+        },
+        {
+          "page": 0,
+          "text": "imprint",
+          "reason": "The place-of-printing line at the foot of the title page is covered by a round stamp and was not read letter by letter."
+        },
+        {
+          "page": 0,
+          "text": "O. Josafat Maria D.",
+          "reason": "An ownership inscription stands on the blank leaf before the title and again on the title page. It was not read letter by letter."
+        }
+      ],
+      "note": "Unnumbered title page (PDF p. 3, right-hand page of the spread). PRÆDICATORUM is the printed æ ligature. Rmi has an abbreviation stroke over the m. A Dominican shield is printed under the title; its legend is not transcribed as a formula. The leaf before the title (PDF p. 2) is otherwise blank."
+    },
+    "formularium-1913|APPROBATIO": {
+      "source": "1913_Formularium_benedictionum_et_absolutionum.pdf",
+      "pages": [
+        0
+      ],
+      "title": "APPROBATIO",
+      "rubrics": [],
+      "parts": [
+        {
+          "type": "heading",
+          "text": "APPROBATIO",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "Nos FR. HYACINTHUS M. CORMIER S. Theologiæ Professor ac totius Ordinis FF. Prædicatorum humilis Magister Generalis et servus.",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "Defectu exemplarium libelli, cui titulus Formularium benedictionum et absolutionum ad usum FF. Ordin. Prædicatorum, qui jussu nostrorum Decessorum quater typis mandatus est ; solliciti fuimus de nova ejusdem editione imprimenda. Cumque etiam Nobis constet formulas liturgicas in hocce libello contentas cum iisdem formulis Breviarii, Collectarii ac Missalis nostri, necnon Benedictionalis Romani concordare, auctoritate Officii Nostri volumus ut denuo typis mandetur.",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "In quorum fidem etc.",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "Datum Romæ apud Collegium Angelicum die 25 Junii 1912.",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "Fr. Hyacinthus M. Cormier",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "Magister Generalis",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "L. ✠ S.",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "Reg. pag. 250.",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "Fr. Hieronymus Coderch",
+          "page": 0
+        },
+        {
+          "type": "text",
+          "text": "S. Th. Mag. Prot. Græciæ et Socius.",
+          "page": 0
+        }
+      ],
+      "skipped_mass": [],
+      "not_ok": [
+        {
+          "page": 0,
+          "text": "S. Th. Mag. Prot.",
+          "reason": "A round stamp lies across this line. The words were read through it; the stamp may hide a letter."
+        }
+      ],
+      "note": "Unnumbered leaf facing the first blessing (PDF spread 4, left page). Theologiæ, Prædicatorum, Romæ and Græciæ are the printed æ ligature. The sign between L. and S. is a cross pattée, transcribed ✠. The mention of the Missal is in the approbation, not a Mass text."
+    },
+    "formularium-1913|MODUS BENEDICENDI AQUAM, QUA FIDELES ASPERGUNTUR.": {
+      "source": "1913_Formularium_benedictionum_et_absolutionum.pdf",
+      "pages": [
+        3,
+        4,
+        5
+      ],
+      "title": "MODUS BENEDICENDI AQUAM, QUA FIDELES ASPERGUNTUR.",
+      "rubrics": [
+        "Sacerdos utitur Stola violacea.",
+        "(1) In omni benedictione, sacerdos semper stola utatur.",
+        "Hic ter mittat sal in aquam in modum crucis, dicendo semel :"
+      ],
+      "parts": [
+        {
+          "type": "heading",
+          "text": "BENEDICTIONES VARIÆ (1)",
+          "page": 3
+        },
+        {
+          "type": "heading",
+          "text": "MODUS BENEDICENDI AQUAM, QUA FIDELES ASPERGUNTUR.",
+          "page": 3
+        },
+        {
+          "type": "rubric",
+          "text": "Sacerdos utitur Stola violacea.",
+          "page": 3
+        },
+        {
+          "type": "versicle",
+          "text": "V. Adjutórium nostrum in nómine Dómini.",
+          "page": 3
+        },
+        {
+          "type": "response",
+          "text": "R. Qui fecit cælum et terram.",
+          "page": 3
+        },
+        {
+          "type": "heading",
+          "text": "Exorcismus salis.",
+          "page": 3
+        },
+        {
+          "type": "exorcism",
+          "text": "Exorcízo te, creatúra salis, per Deum ✠ vivum, per Deum ✠ verum, per Deum ✠ sanctum : per Deum, qui te per Eliséum Prophétam in aquam mitti jussit, ut sanarétur sterilitas aquæ : ut efficiáris sal exorcizátum in salútem credéntium : et sis ómnibus suméntibus te sánitas ánimæ et córporis : et effúgiat, atque discédat a loco, in quo aspérsum fúeris, omnis phantásia, et nequítia, vel versútiadiabólicæ fraudis, omnísque spíritus immúndus, adjurátus per eum, qui ventúrus est judicáre vivos et mórtuos, et sæculum per ignem.",
+          "page": 3
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 3
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 3
+        },
+        {
+          "type": "oration",
+          "text": "Imménsam cleméntiam tuam, omnípotens ætérne Deus, humiliter implorámus : ut hanc creatúram salis, quam in usum géneris humáni tribuísti, bene ✠ dícere, et sancti ✠ ficáre tua pietáte dignéris : ut sit ómnibus suméntibus salus mentis et córporis : et quidquid ex eo tactum, vel respérsum fúerit, cáreat omni immundítia, omníque impugnatióné spiritális nequítiæ. Per Dóminum.",
+          "page": 3
+        },
+        {
+          "type": "heading",
+          "text": "Exorcismus aquæ.",
+          "page": 4
+        },
+        {
+          "type": "exorcism",
+          "text": "Exorcízo te creatúra aquæ, in nómine Dei ✠ Patris omnipoténtis, et in nómineJesu ✠ Christi Fílii ejus Dómini nostri, et in virtúte Spíritus ✠ sancti : ut fias aqua exorcizáta ad effugándam omnem potestátem inimíci, et ipsum inimícum eradicáre et explantáre váleas cum ángelis suis apostáticis, per virtútem ejúsdem Dómini nostri Jesu Christi : qui ventúrus est judicáre vivos et mórtuos, et sæculum per ignem.",
+          "page": 4
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 4
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 4
+        },
+        {
+          "type": "oration",
+          "text": "Deus, qui ad salútem humáni géneris máxima quæque sacraménta in aquárum substántia condidísti : adésto propítius invocatiónibus nostris, et eleménto huic multimódis purificatiónibuspræparátovirtútem tuæ bene ✠ dictiónis infúnde : ut creatúra tua mystériis tuis sérviens, ad abigéndos dæmones, morbósquepelléndos divínæ grátiæ sumat efféctum : ut quidquid in dómibus, vel in locis fidélium hæc unda respérserit, cáreat omniimmundítia, liberétur a noxa : non illic resídeat spíritus péstilens, non aura corrúmpens : discédant omnes insídiæ laténtis inimíci : et si quid est, quod aut incolumitáti habitántium invidet, aut quiéti, aspersióne hujus aquæ effúgiat : ut salúbritas per invocatiónem sancti nóminis tui expetíta, ab ómnibus sit impugnatiónibus defénsa. Per Dóminum.",
+          "page": 4
+        },
+        {
+          "type": "rubric",
+          "text": "Hic ter mittat sal in aquam in modum crucis, dicendo semel :",
+          "page": 5
+        },
+        {
+          "type": "text",
+          "text": "Commíxtio salis et aquæ páriter fiat in nómine Pa ✠ tris, et Fí ✠ lii, et Spíritus ✠ sancti.",
+          "page": 5
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 5
+        },
+        {
+          "type": "versicle",
+          "text": "V. Dóminus vobíscum.",
+          "page": 5
+        },
+        {
+          "type": "response",
+          "text": "R. Et cum spíritu tuo.",
+          "page": 5
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 5
+        },
+        {
+          "type": "oration",
+          "text": "Deus invíctæ virtútis auctor, et insuperábilis impérii rex, ac semper magníficus triumphátor : qui advérsæ dominatiónis vires réprimis, qui inimíci rugiéntis sævítiam súperas, qui hostíles nequítias poténter expúgnas : te Dómine, treméntes et súpplices deprecámur, ac pétimus ut hanc creatúram salis et aquæ dignánter aspícias, benígnus illústres, pietátis tuæ rore sanctí ✠ fices : ut ubicúmque fúerit aspérsa, per invocatiónem sancti tui nóminis, omnis infestátio immúndi spíritus abigátur, terrórque venenósi serpéntis procul pellátur, et præséntia sancti Spíritus nobis misericórdiam tuam poscéntibus ubíque adésse dignétur. Per Dóminum... in unitáte ejúsdem.",
+          "page": 5
+        },
+        {
+          "type": "rubric",
+          "text": "(1) In omni benedictione, sacerdos semper stola utatur.",
+          "page": 3
+        }
+      ],
+      "skipped_mass": [],
+      "not_ok": [],
+      "note": "Book pp. 3–5. Page 3 is the right-hand page facing the approbation; the next page is numbered 4 and the one after it 5. VARIÆ, cælum, aquæ, ánimæ, versútiadiabólicæ, nequítiæ, quæque, aquárum, dæmones, divínæ, grátiæ, hæc, insídiæ, invíctæ, advérsæ, sævítiam, tuæ and præséntia use the printed æ ligature. Kept as printed, with no space: versútiadiabólicæ, nómineJesu, purificatiónibuspræparátovirtútem, morbósquepelléndos, omniimmundítia. The cross is the printed cross pattée, transcribed ✠, including where it stands inside benedicere, sanctificare, Patris, Filii, Spiritus and sanctifices. Drop capitals are transcribed as ordinary words. Line-break hyphens are rejoined. The footnote (1) is printed at the foot of p. 3."
     }
   }
 }
