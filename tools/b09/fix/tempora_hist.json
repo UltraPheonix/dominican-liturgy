@@ -1109,6 +1109,45 @@
      "not_ok": [
       "Lectio j, 'in quinta mensis, cum essem' (v2 pdf 388, right column, first line under the drop cap): the mark after 'mensis' is faint and could be a comma or a full stop. Typed as a comma; needs a look at a clearer copy."
      ]
+    },
+    "nov2-0": {
+     "title": "Dominica II. Novembris.",
+     "pages": "v2 pdf 393-394 (book p. 311-312)",
+     "magn_sat": "Muro tuo inexpugnábili circumcínge nos Dómine, et armis tuæ poténtiæ prótege nos semper, Deus noster.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De Ezechiéle Prophéta. Lectio j. Cap. 7.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Et factus est sermo Dómini ad me, dicens: Et tu fili hóminis, hæc dicit Dóminus Deus terræ Israel: Finis venit, venit finis super quátuor plagas terræ. Nunc finis super te, et immíttam furórem meum in te: et judicábo te juxta vias tuas: et ponam contra te omnes abominatiónes tuas. Et non parcet óculus meus super te, et non miserébor: sed vias tuas ponam super te, et abominatiónes tuæ in médio tui erunt: et sciétis quia ego Dóminus. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "2": "Hæc dicit Dóminus Deus: Afflíctio una, afflíctio ecce venit: finis venit, venit finis, evigilávit advérsum te: ecce venit. Venit contrítio super te, qui hábitas in terra: venit tempus, prope est dies occisiónis, et non glóriæ móntium. Nunc de propínquo effúndam iram meam super te, et complébo furórem meum in te: et judicábo te juxta vias tuas, et impónam tibi ómnia scélera tua. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "3": "Et non parcet óculus meus, nec miserébor, sed vias tuas impónam tibi, et abominatiónes tuæ in médio tui erunt: et sciétis quia ego sum Dóminus percútiens. Ecce dies, ecce venit: egréssa est contrítio, flóruit virga, germinávit supérbia: iníquitas surréxit in virga impietátis: non ex eis, et non ex pópulo, neque ex sónitu eórum: et non erit réquies in eis. Venit tempus, appropinquávit dies: qui emit, non lætétur: et qui vendit, non lúgeat: quia ira super omnem pópulum ejus. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis."
+     }
+    }
+   },
+   "rubrics_extra": [
+    "¶ Si mensis Novembris quinque Dominicas habuerit, omnes Lectiones ut signatæ sunt legantur. Si vero quatuor tantum Dominicas habuerit, Lectiones sequentis Dominicæ et Hebdomadæ de Ezechiele dimittantur, et quæ pro tertia Dominica et Hebdomada notatæ sunt, in Dominica et Hebdomada secunda; et quæ pro quarta, in tertia; et quæ pro quinta, in quarta recitentur. (v2 pdf 393, right column, after the Magnificat antiphon of the Saturday before Dominica II. Novembris; 'habuerit,omnes' printed with no space after the comma)"
+   ]
+  },
+  "hist-dan": {
+   "_doc": "Daniel has no Historia of its own: the Sunday responsories, rubric and ℟. ix alternative are those of the Ezechiel Historia 'Vidi Dóminum' (see hist-ezech), which runs until Advent. 'sundays' holds the I-Nocturn lessons and the Saturday Magnificat antiphon. The 'Tu autem.' after each lesson is not copied into the lesson text.",
+   "sundays": {
+    "nov3-0": {
+     "title": "Dominica III. vel II. Novembris.",
+     "pages": "v2 pdf 397-398 (book p. 315-316)",
+     "magn_sat": "Qui cælórum cóntines thronos, et abyssos intuéris, Dómine rex regum, montes pónderas, terram palmo conclúdis: exáudi nos Dómine in gemítibus nostris.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Daniélis Prophétæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Anno tértio regni Jóakim regis Juda, venit Nabuchodónosor rex Babylónis in Jerúsalem, et obsédit eam; et trádidit Dóminus in manu ejus Jóakim regem Juda, et partem vasórum domus Dei: et asportávit ea in terram Sénnaar in domum dei sui, et vasa íntulit in domum thesáuri dei sui. Et ait rex Asphenez præpósito eunuchórum ut introdúceret de fíliis Israel, et de sémine régio et tyrannórum, púeros, in quibus nulla esset mácula, decóros forma, et erudítos omni sapiéntia, cautos sciéntia, et doctos disciplína, et qui possent stare in palátio regis, ut docéret eos lítteras, et linguam Chaldaeórum.",
+      "2": "Et constítuit eis rex annónam per síngulos dies de cibis suis, et de vino unde bibébat ipse, ut enutríti tribus annis, póstea starent in conspéctu regis. Fuérunt ergo inter eos de fíliis Juda, Dániel, Ananías, Mísael, et Azarías. Et impósuit eis præpósitus eunuchórum, nómina: Daniéli, Báltassar: Ananíæ, Sidrach: Misaéli, Misach: et Azaríæ, Abdénago.",
+      "3": "Propósuit autem Dániel in corde suo ne polluerétur de mensa regis, neque de vino potus ejus: et rogávit eunuchórum præpósitum ne contaminarétur. Dedit autem Deus Daniéli grátiam et misericórdiam in conspéctu príncipis eunuchórum. Et ait princeps eunuchórum ad Daniélem: Tímeo ego dóminum meum regem, qui constituit vobis cibum et potum: qui si víderit vultus vestros macilentióres præ céteris adolescéntibus coævis vestris, condemnábitis caput meum regi."
+     },
+     "notes": "Misprints kept as printed: 'Chaldaeórum' with a and e as two letters (Lectio j); 'constituit' without accent in Lectio iij (but 'constítuit' in Lectio ij). Printed 'mácula,decóros' with no space and 'bibébat .ipse' with a stray dot; spacing normalised, the stray dot dropped. 'Mísael' (Lectio ij) is accented on the first syllable as printed. Saturday Vespers prints no ℟, only the Magnificat antiphon (v2 pdf 397)."
     }
    }
   }
