@@ -124,8 +124,9 @@ Eye-checked and saved in tools/b09/fix/ (nothing of it live yet):
   Grok (PR #6, still open, branch eyepass-grok): Office of the Dead (partly not_ok), Septem psalmi, 1 Aug; continuing August.
 - Martyrology 1890 (for Prime): mart1890.json, front matter, 21 movable feasts, 1 Jan - 10 Mar. Continue from 11 Mar (pdf 35R);
   a second copy /tmp/src/mart/1lYITx...pdf (Drive 1lYITxWzgCi-11w9ZM9dnhC6fJNLCeZwG) fills blank patches and the slip of 11 Feb.
-  QUESTION for Joseph: this copy has later printed slips (11 Feb Lourdes, 20 Feb) and hand changes to ranks: follow the print, or
-  the slips (closer to 1909)? The moon's age (Luna) must be computed from the epact (front matter explains the tables).
+  DECIDED by Joseph (9 Dec): follow the 1890 print AS AMENDED by its pasted printed slips (11 Feb Lourdes, 20 Feb) AND by the hand
+  changes to ranks in this copy (option 3). The helpers recorded slips in "pasted_slip"/"note" and hand changes in "note": the build
+  must apply them (text from the slip; ranks as changed by hand), and the eye pass must keep recording both. The moon's age (Luna) must be computed from the epact (front matter explains the tables).
 - Build: branch office1909-build (pushed, NOT merged, UNREVIEWED): build.py +1126 lines reading the tempora files, 97 days rebuilt.
   Review, test (Playwright, every Hour of the sample dates), extend to the Commons/saints/Martyrology files, then merge.
 - Drive: Joseph added ~286 books with a catalogue (Dominican_Drive_catalogue_for_AI.jsonl, Drive 15tUF73vX4f-p9AQE_yX_hJDUTFXSU3bc):
