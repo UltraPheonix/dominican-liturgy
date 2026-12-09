@@ -238,6 +238,22 @@
         "book 193* Erue Dómine ánimas eorum: no accent was seen on eorum; the second Fidélium on that page was not clear"
       ],
       "note": "The Office starts on book 174* after a double rule. The left column and the top of the right column of that page are the end of the preceding Office of the Blessed Virgin and are not part of this Office. No hymn is printed. The antiphon siglum is Aña. (confirmed on Aña. Placébo). Printed without word spaces, kept as printed: occurreritDominica,autfestum; depræcepto,velTotum Duplex,; Anniversarium,dimittaturOratio (vespers copy; the book 193* copy has the spaces); benefactóres,qui; sustinúero,inférnus; etamára; Exsultábuntsancti; aggregéturconsórtio; Jusjurándum,quod; Psalmus66.; Ant.Me was the same class of closed-up type, stored as the antiphon words. clamávi:* compedítos :* suscípiet:* and mea?* are printed with no space before the asterisk. pupíllum,et has no space after the comma. ij. Novembris is printed ij. solemne is printed with one n. ad easdem is e-a-s-d-e-m, not æ. The flex in the psalms is †; two marks in Psalm 5 were read as ‡. Réquiem ætérnam on book 192* is printed with three dots. The running head on book 183* was read ÓFFICIUM, with an accent on the capital; other pages of this Office were read without that accent. Matins psalms 5, 6, 7, 22, 24, 26, 39, 40 and 41, and the Lauds psalms and canticles, are printed in full on these pages and are not all copied into this entry; the verses that were copied are under v1.psalms. A second pass of every remaining verse is still to do."
+    },
+    "septem-psalmi": {
+      "pages": "v1 pdf 1499-1503 (book p. 193*-197*)",
+      "title": "SEPTEM PSALMI POENITENTIALES.",
+      "rubrics": [
+        "The in-text heading is set on two lines: SEPTEM / PSALMI POENITENTIALES. The running head on these pages is printed with separate capitals O and E, not the œ ligature.",
+        "Aña. Ne reminiscáris.",
+        "Aña. Ne reminiscáris Dómine delícta nostra, vel paréntum nostrórum : neque vindictam sumas de peccátis nostris."
+      ],
+      "note": "The heading stands in the right column of book 193*, after a double rule. The left column of that page and the top of the right column still belong to the Office of the Dead. Psalms printed, in order: 6, 31, 37, 50, 101, 129, 142. Psalm 142 is followed by the antiphon in full. Nothing follows it on book 197*: no litany and no further prayers are in this file. Verse bodies were read once from the page images and are not copied into this entry. foenum is printed with separate o and e, not œ, both times in Psalm 101. vindictam in the closing antiphon shows no accent. Two verses of Psalm 50 are printed with no asterisk: Docébo iníquos vias tuas : et ímpii ad te converténtur. and Dómine lábia mea apéries : et os meum annuntiábit laudem tuam. Sacrifícium Deo spiritus contribulátus is printed without an accent on spiritus. No verse numbers are printed.",
+      "not_ok": [
+        "psalm verses 6, 31, 37, 50, 101, 129, 142: single image reading, not copied here and not read a second time",
+        "eorum in Erue Dómine ánimas eorum on book 193*: no accent mark was seen",
+        "the second Fidélium on book 193*: the accent was not clear",
+        "ánima in Et ánima mea turbáta est (Psalm 6): the accent was not isolated on a second pass"
+      ]
     }
   },
   "hymns": {}
