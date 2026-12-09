@@ -2898,5 +2898,14 @@
    "lessons.4: 'trigínta' (p. 534 right col.): accent on the second i doubtful at 700-1300 dpi"
   ],
   "note": "PAPÆ ET CONF. ORD. PRÆD. DUPLEX. Printed: Oratio Deus, qui beátum Innocéntium (h01.json); 'IN I. NOCTURNO. Lectiones Fidélis sermo. de Communi unius Confessoris Pontificis, pag. 70*.'; 'IN II. NOCTURNO.' lessons iv-vj (no source heading); 'IN III. NOCTURNO. Homilia in Evangelium Homo péregre proficíscens. de Communi unius Confessoris Pontificis, pag. 78*.' No responsories or other parts printed. As printed: lesson iv 'cœnobio' unaccented; lesson vj 'Aretii' (small caps), 'Alpibus', 'præstitus' unaccented; 'intermíssum,ex' run together (written with a space)."
+ },
+ "Decem míllium Mártyrum": {
+  "pages": "v2 pdf 617-618 (book pp. 535-536)",
+  "lessons": {
+   "4": "Decem míllium Mártyrum nóbile certámen, quo in monte Arméniæ Ararath pro christiánæ fídei confessióne crúcibus affíxi, claríssimum trophæum sánguinis cælo victóres intulérunt, Ecclésia Latína et Græca pari consénsu, públicis inscúlptum monuméntis, anniversário ritu ac virénti in sempitérnum memória dignis præcóniis célebrat.",
+   "5": "In eórum sane laudes egrégias sancti Patris Ephrem verba mirífice cóncinunt, cum ita Mártyres prædicat: Quibus vos encómiis célebrem, o perfécti Púgiles Christi? aut quo vos nómine appéllem Viri ínclyti, ac ter quatérque beáti? Obstúpuit namque summórum oratórum eloquéntia et philosophórum sapiéntia, dum ádeo mirabília in Christi Servis fíeri cérnerent.",
+   "6": "Tyrannis atque judícibus verba defecérunt, sanctórum Christi Mártyrum fidem atque constántiam alacritatémque cum incredíbili tolerántia atque perseverántia intuéntibus. Quam ergo nos, quæso, dilectíssimi fratres, in die extrémi judicii excusatiónem apud Deum habébimus, qui absque ulla persecutiónis atrocitáte tormentorúmque vi, caritátem Dei vitámque nostram usque ádeo negléximus, atque tam profúndo torpóris atque desídiæ somno demérsi sumus?"
+  },
+  "note": "SS. DECEM MILLIUM MARTYRUM. DUPLEX. Printed: Oratio Deus qui, ad imitándum (h01.json; ends 'Qui vivis.'); 'IN II. NOCTURNO. (Ex Martyrol. Rom. et Græco Menol. et ex Serm. S. Ephrem in Laudibus omnium Mart. tom. 3.' (no closing parenthesis printed) lessons iv-vj; 'IN III. NOCTURNO. Homilia in Evangelium Cum audiéritis prœlia. de Communi plurimorum Martyrum, pag. 60*.' No I Nocturn rubric, responsories or other parts printed. As printed: lesson iv 'Ararath' unaccented; 'Mártyresprædicat' printed run together (written with a space). Lesson vj 'judicii' unaccented (read at 900 dpi)."
  }
 }
