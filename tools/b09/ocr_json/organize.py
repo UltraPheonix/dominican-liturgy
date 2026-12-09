@@ -64,7 +64,10 @@ def bigr(w: str):
 
 
 def load_pages(vol: int):
-    data = json.loads((ROOT / f"v{vol}.json").read_text(encoding="utf-8"))
+    # Prefer the careful re-OCR under perfect/ when present.
+    perfect = ROOT / "perfect" / f"v{vol}.json"
+    path = perfect if perfect.exists() and perfect.stat().st_size > 1000 else ROOT / f"v{vol}.json"
+    data = json.loads(path.read_text(encoding="utf-8"))
     return data["pages"]
 
 
@@ -213,6 +216,185 @@ def page_span_for_offset(pages, lo_pdf: int, offset: int, end_offset: int, full_
     return []  # filled by caller with used pages list
 
 
+ROMAN_VAL = {"i": 1, "v": 5, "x": 10, "l": 50}
+MONTH_NUM = {
+    "JAN": 1, "FEB": 2, "MART": 3, "MAR": 3, "APR": 4, "MAI": 5,
+    "IUN": 6, "JUN": 6, "IUL": 7, "JUL": 7, "AUG": 8, "SEP": 9,
+    "OCT": 10, "NOV": 11, "DEC": 12,
+}
+# Offices that are not headed "DIE …" but "IN NATIVITATE …" and the like.
+SPECIAL_HEADS = [
+    ("12-25", re.compile(r"IN\s+NATIVITATE\s+DOMINI", re.I), re.compile(r"TOTUM\s+DUPLEX|AD\s+I\.?\s*VESPER", re.I)),
+    ("01-01", re.compile(r"IN\s+CIRCUMCISIONE\s+DOMINI", re.I), re.compile(r"AD\s+I\.?\s*VESPER|AD\s+MATUTINUM|TOTUM\s+DUPLEX|Memoria de Octav", re.I)),
+    ("01-06", re.compile(r"PHAN[IÍ1]A\s+DOMINI", re.I), re.compile(r"AD\s+LAUDES|Te\s+Deum|TOTUM\s+DUPLEX|Puer\s+natus", re.I)),
+]
+
+
+def roman_to_int(token: str) -> int | None:
+    total = 0
+    prev = 0
+    for ch in reversed(token.lower()):
+        v = ROMAN_VAL.get(ch)
+        if not v:
+            return None
+        if v < prev:
+            total -= v
+        else:
+            total += v
+            prev = v
+    return total if 1 <= total <= 31 else None
+
+
+def parse_die_date(text: str) -> str | None:
+    """Read a DIE + day + month heading near the top of a page. Returns MM-DD."""
+    head = (text or "")[:500].upper()
+    if "CALENDAR" in head[:80]:
+        return None
+    m = re.search(
+        r"DIE\s+([IVX]{1,6}|\d{1,2})\s*[-.,]*\s*"
+        r"(JAN|FEB|MART|APR|MAI|IUN|JUN|IUL|JUL|AUG|SEP|OCT|NOV|DEC)",
+        head,
+    )
+    if not m:
+        return None
+    tok, mon = m.group(1), m.group(2)
+    day = int(tok) if tok.isdigit() else roman_to_int(tok)
+    month = MONTH_NUM.get(mon)
+    if not day or not month:
+        return None
+    return f"{month:02d}-{day:02d}"
+
+
+def date_anchors(pages: list[dict]) -> list[tuple[int, str]]:
+    """(pdf_page, MM-DD) for pages whose heading names a calendar day. Earliest page per date."""
+    first: dict[str, int] = {}
+    for p in pages:
+        if p["pdf_page"] < 80:
+            continue
+        d = parse_die_date(p.get("text") or "")
+        if not d:
+            continue
+        if d not in first or p["pdf_page"] < first[d]:
+            first[d] = p["pdf_page"]
+    return sorted((pg, d) for d, pg in first.items())
+
+
+def special_anchors(pages: list[dict]) -> list[tuple[int, str]]:
+    found: dict[str, int] = {}
+    for date, head_rx, start_rx in SPECIAL_HEADS:
+        for p in pages:
+            if p["pdf_page"] < 80:
+                continue
+            blob = (p.get("text") or "")[:700]
+            if "VIGILIA" in blob.upper()[:120]:
+                continue
+            if head_rx.search(blob) and start_rx.search(blob):
+                found[date] = p["pdf_page"]
+                break
+    return sorted((pg, d) for d, pg in found.items())
+
+
+def span_text(pages: list[dict], start: int, end: int) -> tuple[str, list[int]]:
+    used = [p for p in pages if start <= p["pdf_page"] <= end and (p.get("text") or "").strip()]
+    text, used = join_pages(pages, start, end)
+    return text, [p["pdf_page"] for p in used]
+
+
+def _title_stems(title: str) -> list[str]:
+    return [w[:6] for w in nrm(title).split() if len(w) > 4 and w not in STOPW]
+
+
+def _feast_start(pages: list[dict], date: str, title: str, dated: dict[str, list[int]]) -> int | None:
+    """Earliest page of this date whose heading also names the feast, else the earliest DIE page."""
+    stems = _title_stems(title)
+    cands = dated.get(date) or []
+    titled = []
+    for p in pages:
+        if p["pdf_page"] not in cands and date not in ("12-25", "01-01", "01-06"):
+            continue
+        if p["pdf_page"] not in cands:
+            continue
+        head = nrm((p.get("text") or "")[:450])
+        if any(s in head for s in stems):
+            titled.append(p["pdf_page"])
+    if titled:
+        return min(titled)
+    return min(cands) if cands else None
+
+
+def assign_by_date(pages: list[dict], wanted: list[tuple[str, str, str]], vol: int) -> dict:
+    """Map calendar feasts onto printed DIE headings. wanted = (date, title, rank)."""
+    dated: dict[str, list[int]] = {}
+    for p in pages:
+        if p["pdf_page"] < 80:
+            continue
+        d = parse_die_date(p.get("text") or "")
+        if d:
+            dated.setdefault(d, []).append(p["pdf_page"])
+    starts: dict[str, int] = {}
+    for md, ti, rk in wanted:
+        pg = _feast_start(pages, md, ti, dated)
+        if pg:
+            starts[f"{md}|{ti}"] = pg
+    for pg, d in special_anchors(pages):
+        # Named temporale heads replace a weak or missing DIE start for that date.
+        keys = [k for k, _ti_pg in ((k, starts[k]) for k in starts) if k.startswith(d + "|")]
+        if not keys:
+            # attach later when we know the calendar title
+            starts[d] = pg
+        else:
+            for k in keys:
+                starts[k] = pg
+    # Calendar titles for special dates that had no DIE page.
+    for md, ti, rk in wanted:
+        key = f"{md}|{ti}"
+        if key not in starts and md in starts:
+            starts[key] = starts[md]
+    ordered_pages = sorted({pg for k, pg in starts.items() if "|" in k})
+    end_at = {}
+    for key, pg in starts.items():
+        if "|" not in key:
+            continue
+        later = [n for n in ordered_pages if n > pg]
+        end = (later[0] - 1) if later else pg + 28
+        if end - pg > 36:
+            end = pg + 36
+        if end < pg:
+            end = pg
+        end_at[key] = end
+    out = {}
+    for md, ti, rk in wanted:
+        key = f"{md}|{ti}"
+        if key not in end_at:
+            continue
+        start, end = starts[key], end_at[key]
+        text, pdfs = span_text(pages, start, end)
+        if len(text) < 80:
+            continue
+        hours = split_hours(text)
+        covered = [p for p in pages if start <= p["pdf_page"] <= end]
+        confs = [p["mean_conf"] for p in covered if p.get("mean_conf") is not None]
+        out[key] = {
+            "date": md,
+            "title": ti,
+            "rank": rk,
+            "volume": vol,
+            "pdf_pages": [pdfs[0], pdfs[-1]] if pdfs else [start, end],
+            "pdf_page_list": pdfs,
+            "chars": len(text),
+            "oratio": find_oratio(text),
+            "mean_conf": round(sum(confs) / len(confs), 2) if confs else None,
+            "needs_eye_check": any(p.get("needs_eye_check") for p in covered),
+            "hours": {k: v for k, v in hours.items()},
+            "text": text.strip() + "\n",
+            "source": {
+                "book": "Breviarium O.P. 1909 (Cormier)",
+                "method": "DIE-date heading (or named temporale head) → page span",
+            },
+        }
+    return out
+
+
 def map_offsets_to_pages(used_pages: list[dict], text: str, start: int, end: int) -> list[int]:
     """Approximate pdf pages covering [start:end) in the joined text."""
     # Reconstruct cumulative char positions matching join_pages
@@ -301,6 +483,27 @@ def build_sanctorale():
             out[key] = entry
             found_mds.add(md)
             print(f"  {md} | {ti[:48]} | hours={list(hours)} | pages={entry['pdf_pages']}", flush=True)
+
+        # Second pass: printed DIE headings (and named temporale heads) fill what the
+        # rank-word aligner missed, and replace an oversized match with a tighter span.
+        i0 = next(i for i, c in enumerate(cal) if c[0] >= spec["cal_start"])
+        order = cal[i0:] + cal[:i0]
+        i1 = max(i for i, c in enumerate(order) if c[0] == spec["cal_stop"])
+        wanted = [
+            (md, ti, rk)
+            for md, ti, rk in order[: i1 + 1]
+            if rk and rk != "Memoria" and not re.match(r"Vig[ií]lia", ti)
+        ]
+        dated = assign_by_date(pages, wanted, vol)
+        for key, entry in dated.items():
+            prev = out.get(key)
+            if prev is None or entry["chars"] < prev.get("chars", 0):
+                out[key] = entry
+                print(
+                    f"  date {entry['date']} | {entry['title'][:40]} | "
+                    f"pages={entry['pdf_pages']} chars={entry['chars']}",
+                    flush=True,
+                )
 
         # record calendar feasts in this span not found
         i0 = next(i for i, c in enumerate(cal) if c[0] >= spec["cal_start"])
@@ -465,7 +668,9 @@ Wire this package by:
 4. Leaving any day “in præparatione” until the text is eye-checked on the scan (project rule).
 
 Sanctorale feasts found: **{len(sanct)}**.  
-Calendar feasts not aligned in these volumes: **{len(missing)}** (listed in `sanctorale.json` → `missing_from_alignment`).
+Calendar feasts not aligned: **{len(missing)}** (listed in `sanctorale.json` → `missing_from_alignment`).
+
+Text comes from the careful re-OCR under `../perfect/` when that file is present (`tessdata_best` Latin, 400 dpi, two columns). Each feast may carry `mean_conf` and `needs_eye_check`. A day with `needs_eye_check` is not ready to go live until someone has compared it with the page image.
 
 ## Source
 
