@@ -1269,6 +1269,136 @@
    "rubric_after": "Feria Quinta. Celebratur festum Corporis Christi, cujus Officium editum est a sancto Thoma Aquinate.",
    "note": "Only the Matins lessons are printed. Invitatory and antiphons from the octave rubric before Feria II (pdf 254, see pent57); everything else ut in Festo (pent56). 'Cogitátio' is printed as a drop cap with small capitals (COGITATIO); written with its usual accent, as the book prints it elsewhere (cogitátio). 'paralytici' is printed without an accent, kept as printed. After this day the book prints the rubric for Feria V (Corpus Christi), kept in rubric_after.",
    "not_ok": []
+  },
+  "pent61": {
+   "pages": "v2 pdf 270-272 (book p. 188-190)",
+   "title": "Feria Sexta infra Oct. Corp. Christi.",
+   "rubrics": [
+    "¶ De Festis ac Memoriis infra Octavam Corporis Christi faciendis vel omittendis dicitur in Rubricis generalibus § xxiij. numero 1. et § xxiv. numeris 4. et 5.",
+    "PER OCTAVAM CORPORIS CHRISTI. Quando infra Octavam Corporis Christi de ipsa agitur, hoc modo fiat Officium, nisi Dominica fuerit.",
+    "AD MATUTINUM. Invitatorium Christum Regem adorémus. et Hymnus Sacris solémniis. ut in Festo, pag. 176.",
+    "IN NOCTURNO. Psalmus Beátus vir, qui non ábiit. cum octo ceteris ut in Festo, pag. 177. et sequentibus.",
+    "Super novem Psalmos una tantum Antiphona juxta ordinem et numerum dierum infra Octavam hic respective notata.",
+    "Versiculus, tres Lectiones et tria Responsoria ut per Ferias suis locis notatum est.",
+    "Dicatur Canticum Te Deum.",
+    "AD LAUDES. Super Psalmos sola Aña. Sapiéntia ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+    "AD HORAS. Omnia dicantur ut in Festo, pag. 185.",
+    "AD VESPERAS. Psalmus Dixit Dóminus. cum ceteris, super Psalmos Aña Sapiéntia.; Capitulum Dóminus Jesus. et Hymnus Pange lingua., ut in ij. Vesperis Festi, pagg. 185-187.",
+    "Benedictio Deus Pater omnípotens. cum duabus reliquis de secundo Nocturno.",
+    "¶ Feria sexta infra Octavam Corporis Christi in Laudibus et Vesperis, Sabbato autem in Laudibus tantum, fiat Memoria de Octava SS. Trinitatis."
+   ],
+   "per_octavam_nants": {
+    "Prima die infra Octavam": "Fructum salutíferum gustándum dedit Dóminus mortis suæ témpore.",
+    "Secunda die infra Octavam": "A fructu fruménti et vini multiplicáti fidéles in pace Christi requiéscunt.",
+    "Tertia die infra Octavam": "Communióne cálicis, quo Deus ipse súmitur, non vitulórum sánguine, congregávit nos Dóminus.",
+    "Quarta die infra Octavam": "Memor sit Dóminus sacrifícii nostri: et holocáustum nostrum pingue fiat.",
+    "Quinta die infra Octavam": "Parátur nobis mensa Dómini advérsus omnes, qui tríbulant nos."
+   },
+   "oratio": "Deus, qui nobis sub Sacraménto mirábili Passiónis tuæ memóriam reliquísti: tríbue, quæsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári, ut redemptiónis tuæ fructum in nobis júgiter sentiámus. Qui vivis.",
+   "mat": {
+    "invit": "Christum Regem adorémus.",
+    "hymn": "Sacris solémniis juncta sint gáudia",
+    "nvr": [
+     [
+      "Cibávit eos ex ádipe fruménti, allelúia.",
+      "Et de petra, melle saturávit eos, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 9.",
+     "2": "Lectio ij.",
+     "3": "De Sermóne sancti Thomæ Aquinátis. Lectio iij. Opusc. 57."
+    },
+    "lessons": {
+     "1": "In Joppe autem fuit quædam discípula, nómine Tabítha, quæ interpretáta dícitur Dorcas. Hæc erat plena opéribus bonis, et eleemósynis, quas faciébat. Factum est autem in diébus illis, ut infirmáta morerétur. Quam cum lavíssent, posuérunt eam in cenáculo. Cum autem prope esset Lydda ad Joppen, discípuli audiéntes quia Petrus esset in ea, misérunt duos viros ad eum, rogántes: Ne pigritéris veníre usque ad nos. Exsúrgens autem Petrus venit cum illis.",
+     "2": "Et cum advenísset, duxérunt illum in cenáculum: et circumstetérunt illum omnes víduæ flentes, et ostendéntes ei túnicas, et vestes, quas faciébat illis Dorcas. Ejéctis autem ómnibus foras: Petrus ponens génua orávit: et convérsus ad corpus, dixit: Tabítha, surge. At illa apéruit óculos suos: et viso Petro, resédit. Dans autem illi manum, eréxit eam. Et cum vocásset sanctos, et víduas, assignávit eam vivam. Notum autem factum est per univérsam Joppen: et credidérunt multi in Dómino.",
+     "3": "Convénit ítaque devotióni fidélium, solémniter recólere institutiónem tam salutíferi, tamque mirábilis Sacraménti: ut ineffábilem modum divínæ præséntiæ in Sacraménto visíbili venerémur; et laudétur Dei poténtia, quæ in Sacraménto eódem tot mirabília operátur: necnon et de tam salúbri, tamque suávi benefício exsolvántur Deo débitæ gratiárum actiónes. Románus autem Póntifex Urbánus Quartus, hujus Sacraménti devotióne afféctus, pie státuit, præfátæ institutiónis memóriam prima quinta Féria post Octávas Pentecóstes a cunctis fidélibus celebrári."
+    },
+    "resp": {
+     "1": [
+      "Panis, quem ego dabo, caro mea est pro mundi vita. Litigábant ergo Judæi dicéntes:",
+      "Quómodo potest hic nobis dare carnem suam ad manducándum?",
+      [
+       "Locútus est pópulus contra Dóminum: Anima nostra náuseat super cibo isto levíssimo."
+      ],
+      [
+       "Quómodo potest hic.",
+       false
+      ]
+     ],
+     "2": [
+      "Cenántibus illis, accépit Jesus panem, et benedíxit ac fregit, dedítque discípulis suis, et ait:",
+      "Accípite, et comédite: hoc est corpus meum.",
+      [
+       "Dixérunt viri tabernáculi mei: Quis det de cárnibus ejus, ut saturémur?"
+      ],
+      [
+       "Accípite, et comédite.",
+       false
+      ]
+     ],
+     "3": [
+      "Accépit Jesus cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine:",
+      "Hoc fácite in meam commemoratiónem.",
+      [
+       "Memória memor ero, et tabéscet in me ánima mea."
+      ],
+      [
+       "Hoc fácite.",
+       "Hoc fácite."
+      ]
+     ]
+    },
+    "ante_laudes_vr": [
+     "Comédi favum cum melle meo, allelúia.",
+     "Bibi vinum meum cum lacte meo, allelúia."
+    ]
+   },
+   "laud": {
+    "ant": "Sapiéntia ædificávit sibi domum: míscuit vinum, et pósuit mensam, allelúia.",
+    "cap": [
+     "1. Cor. 11.",
+     "Dóminus Jesus, in qua nocte tradebátur, accépit panem, et grátias agens fregit et dixit: Accípite, et manducáte: hoc est corpus meum, quod pro vobis tradétur."
+    ],
+    "hymn": "Verbum supérnum pródiens",
+    "vr": [
+     "Pósuit fines tuos pacem, allelúia.",
+     "Et ádipe fruménti sátiat te, allelúia."
+    ],
+    "bened": "Ego sum panis vivus, qui de cælo descéndi: qui mandúcat ex hoc pane vivet in ætérnum."
+   },
+   "pretiosa": {
+    "head": "AD PRETIOSA. Evangelium. Secúndum Joánnem. Cap. 6.",
+    "text": "In illo témpore: Dixit Jesus turbis Judæórum: Caro mea, vere est cibus: et sanguis meus, vere est potus."
+   },
+   "v2": {
+    "vr": [
+     "Panem de cælo præstitísti eis, allelúia.",
+     "Omne delectaméntum in se habéntem, allelúia."
+    ],
+    "magn": "Memóriam fecit mirabílium suórum miséricors et miserátor Dóminus: escam dedit timéntibus se."
+   },
+   "commem": [
+    {
+     "title": "Ad Memoriam de Octava SS. Trinitatis in Laudibus",
+     "ant": "Benedícta sit creátrix et gubernátrix ómnium, sancta et indivídua Trínitas, et nunc, et semper, et per infiníta sæculórum sæcula.",
+     "vr": [
+      "Sit nomen Dómini benedíctum.",
+      "Ex hoc nunc, et usque in sæculum."
+     ],
+     "oratio": "Omnípotens sempitérne Deus, qui dedísti fámulis tuis in confessióne veræ fídei ætérnæ Trinitátis glóriam agnóscere: et in poténtia majestátis adoráre unitátem; quæsumus ut ejúsdem fídei firmitáte ab ómnibus semper muniámur advérsis. Per."
+    },
+    {
+     "title": "Ad Memoriam de Octava SS. Trinitatis in Vesperis",
+     "ant": "Te Deum Patrem ingénitum, te Fílium unigénitum, te Spíritum sanctum Paráclitum, sanctam et indivíduam Trinitátem toto corde et ore confitémur, laudámus atque benedícimus: tibi glória in sæcula.",
+     "vr": [
+      "Benedicámus Patrem et Fílium cum sancto Spíritu.",
+      "Laudémus et superexaltémus eum in sæcula."
+     ]
+    }
+   ],
+   "note": "pdf 270-271 print, before this day, the general block PER OCTAVAM CORPORIS CHRISTI (for every day of the octave that is not Sunday): its rubrics are in 'rubrics', and the five single Matins antiphons, one per day 'juxta ordinem et numerum dierum', are in 'per_octavam_nants' with their printed heads. The book does not say whether Sunday is counted in that numbering, so no antiphon is assigned to a day here. The Lauds, Benedictus ('Ad Benedictus vel ad Memoriam in Laudibus'), oration, Pretiosa Gospel, Vespers V./R. and Magnificat belong to that same block and are copied into this day. Invitatory and Matins hymn are given only by incipit, as printed ('ut in Festo'). Lauds hymn printed in full on pdf 270; same words as 'Verbum supérnum pródiens' in tempora_pasch.json except stanza 3 line 2, printed here 'Carnem dedit et sánguinem' (no comma). Third Tertia-die antiphon printed 'non vitulórum sánguine, congregávit' (comma), whereas the Feast (pent60) has no comma; kept as printed. 'Convénit' and 'Dóminus' (chapter) are drop caps with small capitals, written with their usual accents. Lectio j: 'ad nos' is printed with a stray mark between the words ('ad\\nos'); written 'ad nos'. Resp. j: 'Litigábant ergo Judæi dicéntes' without the comma that the Feast prints. No oration is printed at the Vespers memoria of the Trinity octave; the Lauds one stands above it.",
+   "not_ok": []
   }
  },
  "hymns": {}
