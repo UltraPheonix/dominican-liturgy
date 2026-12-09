@@ -1668,5 +1668,266 @@
   "gospel7": "In illo témpore: Accéssit ad Jesum mater filiórum Zebedæi cum fíliis suis, adórans, et petens áliquid ab eo. Et réliqua.",
   "homily7": "Homilía sancti Hierónymi Presbyteri.",
   "note": "Read from the page. 'Omnia de Communi unius Evangelistæ, pag. 36*. præter hic posita.' I Vespers: Magnificat antiphon and Oratio Deus, qui cónspicis (both in h01.json). Proper here: the nine lessons and responsories. Lesson i 'Ex libro Apocalypsis beáti Joánnis Apóstoli. Cap. 1.'; ii 'Incipit Epístola prima beáti Joánnis Apóstoli. Cap. 1.'; iv-v 'Ex libro sancti Hierónymi Presbyteri contra Joviniánum. Lib. 1.'; vi 'Ex Tractátu S. Augustíni Epíscopi in Joánnem. (Tract. 36. in Joan.)'; Gospel 'secúndum Matthæum. Cap. 20.'; homily '(Lib. 1. Comm. in Matth. Cap. 20.)'. As printed: lesson v 'insula' unaccented (lesson i/ix 'ínsula'), 'Apocalypsim', 'martyrium' unaccented; lesson vi 'tanquam'; lesson iv 'Maria Magdaléna' (Maria unaccented)."
+ },
+ "Octava S. Catharínæ Senénsis O.P.": {
+  "pages": "v2 pdf 512-514 (book pp. 430-432)",
+  "resp": {
+   "1": [
+    "Catharína Virgo Jesu Christo virginitátem perpétuam dicávit:",
+    "Cujus sponsa sanctíssima íllico effécta est.",
+    [
+     "Mariam autem Vírginem adhuc puélla exorávit, ut Fílii sui ancílla fíeret."
+    ],
+    [
+     "Cujus sponsa.",
+     false
+    ]
+   ],
+   "2": [
+    "Virtútis ac ætérnum probitátis munus Catharína sectáta, ea quæ córpori mortáli videréntur ornátui,",
+    "Omnésque mundi fastus abégit.",
+    [
+     "Christo namque Deo nostro se pénitus dedit."
+    ],
+    [
+     "Omnésque.",
+     false
+    ]
+   ],
+   "3": [
+    "Summis est enim Virgo Catharína efferénda láudibus:",
+    "Quóniam sanctíssimum vivéndi modum virgínibus osténdit.",
+    [
+     "Immortálem quidem vitam cælo mérito adépta est."
+    ],
+    [
+     "Quóniam.",
+     "Quóniam."
+    ]
+   ],
+   "4": [
+    "Divínam hæc Virgo vitam semper dégere visa est:",
+    "Et divínum dénique consecúta est præmium.",
+    [
+     "A córporis namque illécebris fórtiter abhórruit."
+    ],
+    [
+     "Et divínum.",
+     false
+    ]
+   ],
+   "5": [
+    "Felix ea Virgo est, quæ Jesu Christo Dómino pro víribus óbsequens,",
+    "Múnera sibi præparat ætérna.",
+    [
+     "Spretis autem humánæ vitæ mortálibus rebus."
+    ],
+    [
+     "Múnera.",
+     false
+    ]
+   ],
+   "6": [
+    "Præcónia tuárum laudum, Catharína Virgo, tua pietáte minóra esse fatémur:",
+    "Quóniam ómnium virtútum génere prædita, humánas laudes exsúperas.",
+    [
+     "Divínis enim ubíque láudibus celebránda vidéris."
+    ],
+    [
+     "Quóniam.",
+     "Quóniam."
+    ]
+   ],
+   "7": [
+    "Nihil huic Vírgini sátius, nihílque dígnius in rerum natúra visum est, quam Jesu Christi præcépta",
+    "Et vitam ætérnam ómnibus persuadére.",
+    [
+     "Dedit enim semper óperam revocáre pérditos."
+    ],
+    [
+     "Et vitam ætérnam.",
+     false
+    ]
+   ],
+   "8": [
+    "Sapiéntia atque doctrína hæc Virgo reférta, códices nonnúllos cóndidit edidítque:",
+    "Ut veram vivéndi ratiónem ómnibus osténderet.",
+    [
+     "His illa humánas fragilésque res spérnere suádet."
+    ],
+    [
+     "Ut veram vivéndi ratiónem.",
+     false
+    ]
+   ],
+   "9": [
+    "Vitam Catharínæ innocentíssimam mirácula illa notíssimam effíciunt,",
+    "Quæ vivens, atque vita functa líquido osténdit.",
+    [
+     "Curávit ægrótos, vitam mórtuis restítuit, et id genus multa fecit."
+    ],
+    [
+     "Quæ vivens.",
+     "Quæ vivens."
+    ]
+   ]
+  },
+  "lessons": {
+   "4": "Sex annos nata beáta Catharína Senénsis, ut Dómino servíret, erémum concupívit; et urbe egréssa, in cavérna loco solitário delítuit: quamvis, jubénte Spíritu, páululum demoráta, domum redíerit. Angélicam Salutatiónem edócta, quóties patérnæ domus scalam ascéndit, tóties per síngulos gradus, flexo genículo, beatíssimam Vírginem Matrem Dómini salutávit. Et anno currénte ætátis suæ séptimo, virginitátem suam consecrávit Christo: quem sua in majestáte sedéntem mirábili visióne contempláta est, et arcána cæléstis aulæ vidit, quæ non potest effári lingua mortális. Mundánas delícias a se omnes abdicávit. Oratióni totam se dedit. Corpúsculum suum vigíliis, jejúniis ac verbéribus afflíxit: coæquáles puéllas ut idem fácerent, edócuit, et suásit. Pubes effécta, scissis crínibus, mortále connúbium recusávit.",
+   "5": "Ancillare officium in patérna domo exércuit: nihil magis cúpiens quam vilis apud hómines et abjécta vidéri. Paupéribus Christi larga manu, permitténte patre suo, subvénit. Ægrotántibus summa diligéntia ministrávit: incarcerátos et oppréssos, quibus váluit modis, consoláta est: nullum ab ea verbum non religiósum, non sanctum éxcidit. Summa hujus Vírginis abstinéntia fuit, et admirábilis vitæ austéritas. Nam cum vini et cárnium usum prorsus abjecísset, nec pulmentáriis ullis uterétur, ad extrémum eo dedúcta est, ut nec legúmina éderet, nec pane vescerétur, nisi cælésti, quem verus Christiánus in Sacraménto sumit altáris. Per annos circiter octo, mínimo herbárum succo, earúmque parum reténto, et Communióne sacra, sustentáta est.",
+   "6": "Ad Communiónem altáris, quæ illi fere quotidiána fuit, quasi ad cæléstes núptias invitáta esset, summa cum alacritáte proficiscebátur. Cilício sub veste utebátur. Lectum sibi ex tábulis confécerat, atque in eo jacens brevíssimum capiébat somnum: raro enim ultra duas horas intérdiu noctúque dormiébat. Réliquum omne tempus vigilándo, orándo, prædicándo, ópera misericórdiæ agéndo consúmpsit. Spissis córdulis carnem suam macerávit: dolóre cápitis pene assídue torquebátur. Fuit in ea Spíritus prophetíæ, et multa prædíxit, ántequam fíerent, et occultíssima revelávit. Rapiebátur sæpe a Spíritu, et in áere suspénsa divínis contemplatiónibus pascebátur: ádeo extra se acta, ut expúncta, percússaque, nihil omníno sentíret: idque frequénter ei contingébat, dum diviníssima reficerétur Eucharistía."
+  },
+  "al": [
+   "Ora pro nobis beáta Catharína.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "octave_days": {
+   "_rubric": "(book p. 430, after the Memoria per Octavam of p. 429) ¶ Quando vero infra Octavam S. Catharinæ de ipsa Octava agitur, sic fiat Officium: Invitatorium et reliqua ut in Festo, servato modo dierum infra Octavam Solemnem, præter hic posita: In Nocturno duæ primæ Lectiones de Scriptura currente, vel de Homilia si qua occurrerit; Lectio iij. una ex propriis Festi per ordinem. Ad Benedictus Aña Det Catharína frui., ut ad Memoriam in Laudibus, pag. 429.; ad Magnificat Aña Ad sedes Regni., ut ad Memoriam in Vesperis, ibidem."
+  },
+  "note": "IN OCTAVA S. CATHARINÆ. SOLEMNE. (book pp. 430-432). Rubrics as printed: AD I. VESPERAS. 'Capitulum, Hymnus, V., Antiphona ad Magnificat et Oratio ut in j. Vesperis Festi, pag. 422.' AD MATUTINUM. 'Invitatorium et Hymnus ut in Festo, pag. 423. ¶ In tribus Nocturnis, quæ hic notata non sunt fiant ut in Festo.' IN I. NOCTURNO. 'Lectiones de Scriptura currente.' (proper RR. j-iij). IN II. NOCTURNO. '(Ex Bulla Canonizationis.)' Lectio iv-vj with proper RR. IN III. NOCTURNO. 'Homilia Dominicalis, si nondum lecta fuerit; secus, Homilia et RR. de Festo, pag. 427.' then proper RR. vij-ix (printed after that rubric; R. ix with Glória). Ante Laudes V. Ora pro nobis beáta Catharína. AD LAUDES HORAS ET II. VESPERAS. 'Omnia ut in Festo, pag. 428. et pag. 429. servato modo Octavæ diei Solemnis.' As printed: R. j 'Mariam' unaccented; lesson v 'Ancillare officium' (small capitals, fi ligature, no accent); page prints 'PaupéribusChristi', 'reténto,et' run together (typesetting), written with a space. Which RR. vij-ix are said when the Dominical homily is read, the page does not say beyond the rubric quoted."
+ },
+ "SS. Philíppi et Jacóbi Apostolórum": {
+  "pages": "v2 pdf 514-517 (book pp. 432-435)",
+  "v1.ant": "Estóte fortes in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum, allelúia.",
+  "v1.cap": [
+   "Ephes. 2.",
+   "Jam non estis hóspites, et ádvenæ: sed estis cives sanctórum, et doméstici Dei: superædificáti super fundaméntum Apostolórum et Prophetárum, ipso summo angulári lápide Christo Jesu."
+  ],
+  "v1.resp": [
+   "Tanto témpore vobíscum sum: et non cognovístis me!",
+   "Philíppe, qui videt me videt et Patrem: non credis quia ego in Patre, et Pater in me est?",
+   "Dómine osténde nobis Patrem, et súfficit nobis.",
+   "Philíppe.",
+   "Philíppe."
+  ],
+  "lessons": {
+   "1": "Jacobus, Dei et Dómini nostri Jesu Christi servus, duódecim tríbubus, quæ sunt in dispersióne, salútem. Omne gáudium existimáte fratres mei, cum in tentatiónes várias incidéritis: sciéntes quod probátio fídei vestræ patiéntiam operátur. Patiéntia autem opus perféctum habet: ut sitis perfécti et íntegri in nullo deficiéntes.",
+   "2": "Si quis autem vestrum índiget sapiéntia, póstulet a Deo, qui dat ómnibus affluénter, et non impróperat: et dábitur ei. Póstulet autem in fide nihil hæsitans: qui enim hæsitat, símilis est flúctui maris, qui a vento movétur et circumfértur. Non ergo æstimet homo ille quod accípiat áliquid a Dómino. Vir duplex ánimo incónstans est in ómnibus viis suis.",
+   "3": "Glorietur autem frater húmilis in exaltatióne sua: dives autem in humilitáte sua, quóniam sicut flos fœni transíbit. Exórtus est enim sol cum ardóre, et arefécit fœnum, et flos ejus décidit, et decor vultus ejus depériit: ita et dives in itinéribus suis marcéscet. Beátus vir, qui suffert tentatiónem: quóniam cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se.",
+   "4": "Philippus Bethsáidæ natus, unus ex duódecim Apóstolis, cujus non semel sacra Evangélia meminérunt, accépto Spíritu sancto, cum ei Scythia ad prædicándum Evangélium obtigísset, omnem fere illam gentem ad christiánam fidem convértit. Postrémo cum Hierápolim Phrygiæ venísset, pro Christi nómine cruci affíxus, lapidibúsque óbrutus est Kaléndis Maii. Ejus corpus ibídem a Christiánis sepúltum, póstea Romam delátum, in basílica duódecim Apostolórum una cum córpore beáti Jacóbi cónditum est.",
+   "5": "Jacobus, frater Dómini, cognoménto Justus, ab ineúnte ætáte vinum et síceram non bibit, carne abstínuit, nunquam tonsus est, nec unguénto, nec bálneo usus, cui étiam assidúitas orándi ita callum génibus obdúxerat, ut durítie caméli pellem imitarétur. Ab Apóstolis post Ascensiónem Dómini Jerosolymórum Epíscopus ordinátus est.",
+   "6": "Cum plures annos illi Ecclésiæ sanctíssime præfuísset, Christum Dei Fílium constantíssime prædicans, lapídibus primum appetítus, mox in altíssimum templi locum addúctus, inde præcipitátur. Qui cum confráctis crúribus adhuc semivívus, tendens in cælum manus, díceret, Dómine ignósce illis, quia nésciunt quid fáciunt; fullónis fuste gráviter in cápite percússus, ánimam Deo réddidit, séptimo Nerónis anno.",
+   "7": "Erigenda est nobis, fratres, ad Deum major inténtio, ut verba sancti Evangélii, quæ modo in nostris áuribus sonuérunt, étiam mente cápere utcúmque possímus. Ait enim Dóminus Jesus: Non turbétur cor vestrum. Créditis in Deum, et in me crédite. Ne mortem tamquam hómines timérent, et ídeo turbaréntur, consolátur eos, étiam se Deum esse contéstans. Créditis, inquit, in Deum, et in me crédite. Cónsequens est enim, ut si in Deum créditis, et in me crédere debeátis: quod non esset cónsequens, si Christus non esset Deus.",
+   "8": "Creditis in Deum, et in eum crédite, cui natúra est, non rapína, esse æquálem Deo: semetípsum enim exinanívit, non tamen formam Dei amíttens, sed formam servi accípiens. Mortem metúitis huic formæ servi? Non turbétur cor vestrum: suscitábit illam forma Dei. Sed quid est, quod séquitur, In domo Patris mei mansiónes multæ sunt: nisi quia et sibi metuébant? Unde audíre debuérunt: Non turbétur cor vestrum. Quis enim eórum non metúeret, cum Petro dictum esset fidentióri atque promptióri, Non cantábit gallus, donec ter me neges?",
+   "9": "Tamquam ergo essent ab illo peritúri, mérito turbabántur. Sed cum áudiunt, In domo Patris mei mansiónes multæ sunt: si quo minus dixíssem vobis: quia vado paráre vobis locum: a perturbatióne recreántur, certi ac fidéntes, étiam post perícula tentatiónum, se apud Deum cum Christo esse mansúros. Quia etsi álius est álio fórtior, álius álio sapiéntior, álius álio jústior, et álius álio sánctior: in domo Patris mei mansiónes multæ sunt. Nullus eórum alienábitur ab illa domo, ubi mansiónem pro suo quisque acceptúrus est mérito."
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Non turbétur cor vestrum. Créditis in Deum, et in me crédite. In domo Patris mei mansiónes multæ sunt. Et réliqua.",
+  "homily7": "Homilía sancti Augustíni Epíscopi.",
+  "resp": {
+   "1": [
+    "Ecce ego mitto vos sicut oves in médio lupórum, dicit Dóminus:",
+    "Estóte ergo prudéntes sicut serpéntes, et símplices sicut colúmbæ.",
+    [
+     "Tradent enim vos in concíliis, et in synagógis suis flagellábunt vos."
+    ],
+    [
+     "Estóte ergo prudéntes.",
+     false
+    ]
+   ],
+   "2": [
+    "Tóllite jugum meum super vos, dicit Dóminus, et díscite a me quia mitis sum, et húmilis corde:",
+    "Jugum enim meum suáve est, et onus meum leve.",
+    [
+     "Et inveniétis réquiem animábus vestris."
+    ],
+    [
+     "Jugum enim meum.",
+     false
+    ]
+   ],
+   "3": [
+    "Dum stetéritis ante reges et præsides, nolíte cogitáre quómodo aut quid loquámini:",
+    "Dábitur enim vobis in illa hora quid loquámini.",
+    [
+     "Non enim vos estis qui loquímini, sed Spíritus Patris vestri, qui lóquitur in vobis."
+    ],
+    [
+     "Dábitur enim vobis.",
+     "Dábitur enim vobis."
+    ]
+   ],
+   "4": [
+    "Vidi conjúnctos viros habéntes spléndidas vestes, et Angelus Dómini locútus est ad me dicens:",
+    "Isti sunt viri sancti, facti amíci Dei.",
+    [
+     "Vidi Angelum Dei volántem per médium cæli, voce magna clamántem et dicéntem."
+    ],
+    [
+     "Isti sunt.",
+     false
+    ]
+   ],
+   "5": [
+    "Isti sunt triumphatóres, et amíci Dei, qui contemnéntes jussa príncipum, meruérunt præmia ætérna:",
+    "Modo coronántur, et accípiunt palmam.",
+    [
+     "Isti sunt, qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni."
+    ],
+    [
+     "Modo coronántur.",
+     false
+    ]
+   ],
+   "6": [
+    "Vos estis lux mundi, dicit Dóminus,",
+    "Qui in patiéntia vestra Possidébitis ánimas vestras.",
+    [
+     "Et ego dispóno vobis sicut dispósuit mihi Pater meus regnum, ut edátis et bibátis super mensam meam in regno meo."
+    ],
+    [
+     "Qui in patiéntia vestra.",
+     "Possidébitis ánimas vestras."
+    ]
+   ],
+   "7": [
+    "Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam.",
+    "Quorum doctrína fulget Ecclésia, ut sole luna.",
+    [
+     "In omnem terram exívit sonus eórum: et in fines orbis terræ verba eórum."
+    ],
+    [
+     "Quorum doctrína.",
+     false
+    ]
+   ],
+   "8": [
+    "Qui sunt isti, qui ut nubes volant,",
+    "Et quasi colúmbæ ad fenéstras suas?",
+    [
+     "Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo."
+    ],
+    [
+     "Et quasi colúmbæ.",
+     false
+    ]
+   ],
+   "9": [
+    "Tanto témpore vobíscum sum: et non cognovístis me!",
+    "Philíppe, qui videt me, videt et Patrem: non credis quia ego in Patre, et Pater in me est?",
+    [
+     "Dómine osténde nobis Patrem, et súfficit nobis."
+    ],
+    [
+     "Philíppe.",
+     "Philíppe."
+    ]
+   ]
+  },
+  "al": [
+   "Dedísti hereditátem.",
+   "Timéntibus nomen tuum Dómine."
+  ],
+  "laud.ant": [
+   "Dómine osténde nobis Patrem, et súfficit nobis.",
+   "Philíppe, qui videt me videt et Patrem meum.",
+   "Tanto témpore vobíscum sum, et non cognovístis me! Philíppe, qui videt me videt et Patrem meum.",
+   "Si cognovissétis me, et Patrem meum útique cognovissétis: et ámodo cognoscétis eum, et vidístis eum.",
+   "Si diligerétis me, gauderétis útique, quia vado ad Patrem: quia Pater major me est."
+  ],
+  "laud.bened": "Si manséritis in me, et verba mea in vobis mánserint, quodcúmque petiéritis fiet vobis.",
+  "v2.ant": "Dómine osténde nobis Patrem, et súfficit nobis.",
+  "v2.magn": "Non turbétur cor vestrum, neque formídet: créditis in Deum, et in me crédite: in domo Patris mei mansiónes multæ sunt.",
+  "note": "Full Office read from the page. Rubrics as printed: I Vespers 'Super Psalmos Aña. Estóte fortes ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'; 'Hymnus Exsúltet cælum láudibus., V. In omnem terram. et Antiphona ad Magnificat Beáti éritis. de Communi Apostolorum, pag. 26*.' AD MATUTINUM: 'Invitatorium Gaudéte. et Hymnus Exsúltet cælum láudibus., pag. 26*. ¶ In tribus Nocturnis, quæ hic posita non sunt dicantur de Communi Apostolorum, pag. 27*. et sequentibus.' Lesson i head 'Incipit Epístola cathólica beáti Jacóbi Apóstoli. Lectio j. Cap. 1.'; II Nocturn '(Ex Romano Breviario.)'; Gospel 'Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 14.'; homily '(Tract. 67. in Joann.)'. Lauds 'AD LAUDES ET PER HORAS ANTIPHONÆ' (five, first with 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'); 'Capitulum Jam non estis hóspites., Hymnus Ætérna Christi múnera Apostolórum glóriam. et V. Annuntiavérunt., pag. 33*.'; Oratio Deus, qui nos ánnua (h01.json; at Lauds the page prints 'méritis instruámur' without the comma of I Vespers). 'AD TERTIAM, SEXTAM ET NONAM. Capitula, RR. et VV. de Communi Apostolorum, pag. 33*.' II Vespers: 'Psalmus Dixit Dóminus. cum ceteris ut in ij. Vesperis de Communi Apostolorum, pag. 34*. Capitulum Jam non estis hóspites., Hymnus Exsúltet cælum láudibus. et V. In omnem terram., ut in j. Vesperis de Communi Apostolorum, pag. 26*.' As printed: lesson iii 'flos fœni', 'fœnum'; R. vij ends 'sempitérnam.' with a full stop before the *; R. ix 'qui videt me, videt' (comma) but I Vespers R. 'qui videt me videt'. Lesson ii 'índiget': accent read at 600 dpi, faint."
  }
 }
