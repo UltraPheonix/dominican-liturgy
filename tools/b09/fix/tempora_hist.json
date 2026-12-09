@@ -1810,6 +1810,181 @@
     "Lectio iij first word: the drop cap 'MISIMUS' is in small capitals, so no accent can be seen. Written 'Misimus'. The only other place in the volume (v2 pdf 976, outside the pages I have) reads 'Mísimus' in the OCR, which I could not check on the image. Needs a decision."
    ],
    "laud_rubric": "AD LAUDES, HORAS ET II. VESPERAS. Omnia ut in Festo, servato modo Octavæ diei Solemnissimæ."
+  },
+  "pent40": {
+   "pages": "v1 pdf 629-632 (book p. 543-546)",
+   "title": "Feria Sexta.",
+   "per_octavam": {
+    "memoria_laudes": {
+     "ant": "Rogábo Patrem meum, et álium Paráclitum dabit vobis, allelúia.",
+     "vr": [
+      "A summo cælo egréssio ejus, allelúia.",
+      "Et occúrsus ejus usque ad summum ejus, allelúia."
+     ],
+     "oratio_ref": "Oratio Concéde, quæsumus. ut supra in ij. Vesperis Festi."
+    },
+    "memoria_vesperis": {
+     "ant": "Eúntes in mundum univérsum prædicáte Evangélium omni creatúræ, allelúia: qui credíderit et baptizátus fúerit salvus erit, allelúia: qui vero non credíderit condemnábitur, allelúia.",
+     "vr": [
+      "Eleváta est magnificéntia tua, allelúia.",
+      "Super cælos Deus, allelúia"
+     ],
+     "oratio": "Concéde, quæsumus omnípotens Deus: ut qui hodiérna die Unigénitum tuum Redemptórem nostrum ad cælos ascendisse crédimus, ipsi quoque mente in cæléstibus habitémus. Per eúmdem."
+    },
+    "rubrics": [
+     "¶ Infra Octavam Ascensionis omittitur Memoria de festo trium Lectionum et de festo habente solam Memoriam.",
+     "¶ Si infra Octavam Ascensionis Officium de ipsa Octava celebrari contigerit, hoc modo fiat, nisi Dominica fuerit."
+    ],
+    "mat": {
+     "invit": "Ascéndit Christus in altum, * Allelúia.",
+     "hymn_ref": "Hymnus Ætérne Rex altíssime., pag. 543.",
+     "nocturn_rubric": "IN NOCTURNO. Antiphona super Psalmos, Psalmi, ℣., Lectiones et ℟℟. prout suis locis pro Feria notatum est.",
+     "ante_laudes_vr": [
+      "Ascéndo ad Patrem meum et Patrem vestrum, allelúia.",
+      "Deum meum et Deum vestrum, allelúia."
+     ]
+    },
+    "laud": {
+     "ant": "Viri Galilæi quid aspícitis in cælum? Hic Jesus, qui assúmptus est a vobis in cælum, sic véniet, allelúia.",
+     "rubric": "Super Psalmos sola Aña. Viri Galilæi. Psalmus Dóminus regnávit. cum ceteris, pag. 17. Capitulum Primum quidem sermónem. et Hymnus Tu Christe nostrum gáudium., ut in Festo, pag. 540.",
+     "vr": [
+      "A summo cælo egréssio ejus, allelúia.",
+      "Et occúrsus ejus usque ad summum ejus, allelúia."
+     ],
+     "bened": "Rogábo Patrem meum, et álium Paráclitum dabit vobis, allelúia.",
+     "oratio_ref": "Oratio Concéde, quæsumus., ut supra."
+    },
+    "pretiosa": "Evangelium Recumbéntibus., ut in Festo, pag. 539. ¶ Si tamen in Nocturno lecta fuerit Homilia Dominicalis, legatur ad Pretiósa. Evangelium Cum vénerit Paráclitus., ut in Dominica, pag. 547.",
+    "horas": "Omnia ut in Festo, pag. 541.",
+    "vesp": {
+     "rubric": "Psalmus Dixit Dóminus. cum ceteris, Aña Viri Galilæi., Capitulum Primum quidem. et Hymnus Ætérne Rex., ut in ij. Vesperis Festi, pagg. 541-543.",
+     "vr": [
+      "Eleváta est magnificéntia tua, allelúia.",
+      "Super cælos Deus, allelúia."
+     ],
+     "magn": "Eúntes in mundum univérsum prædicáte Evangélium omni creatúræ, allelúia: qui credíderit et baptizátus fúerit salvus erit, allelúia: qui vero non credíderit condemnábitur, allelúia.",
+     "oratio_ref": "Oratio Concéde, quæsumus., ut supra."
+    }
+   },
+   "mat": {
+    "nant": "Exaltáre Dómine in virtúte tua: cantábimus et psallémus, allelúia.",
+    "psalms": "Psalmus 20. Dómine in virtúte tua., pag. 15.; Psalmus 29. Exaltábo te Dómine., pag. 49.; Psalmus 46. Omnes gentes pláudite., pag. 66.",
+    "nvr": [
+     [
+      "Ascéndit Deus in jubilatióne, allelúia.",
+      "Et Dóminus in voce tubæ, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "Incipit liber Actuum Apostolórum. Lectio j. Act. 1.",
+     "2": "Lectio ij.",
+     "3": "De Sermóne sancti Leónis Papæ. (Serm. 2. de Ascens. Domini.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Primum quidem sermónem feci de ómnibus o Theóphile, quæ cœpit Jesus fácere, et docére usque in diem, qua præcípiens Apóstolis per Spíritum sanctum, quos elégit, assúmptus est: quibus et præbuit seípsum vivum post Passiónem suam in multis arguméntis, per dies quadragínta appárens eis, et loquens de regno Dei. Et convéscens, præcépit eis ab Jerosólymis ne discéderent, sed exspectárent promissiónem Patris, quam audístis (inquit) per os meum: quia Joánnes quidem baptizávit aqua, vos autem baptizabímini Spíritu sancto non post multos hos dies.",
+     "2": "Igitur qui convénerant, interrogábant eum, dicéntes: Dómine si in témpore hoc restítues regnum Israel? Dixit autem eis: Non est vestrum nosse témpora vel moménta, quæ Pater pósuit in sua potestáte: sed accipiétis virtútem superveniéntis Spíritus sancti in vos, et éritis mihi testes in Jerúsalem, et in omni Judæa, et Samária, et usque ad últimum terræ. Et cum hæc dixísset, vidéntibus illis, elevátus est: et nubes suscépit eum ab óculis eórum.",
+     "3": "Sicut in solemnitáte Pascháli Resurréctio Dómini fuit nobis causa lætándi; ita Ascénsio ejus in cælos præséntium nobis est matéria gaudiórum, recoléntibus illam diem et rite venerántibus, qua natúræ nostræ humílitas in Christo super omnem cæli milítiam, super omnes órdines angelórum, et ultra ómnium altitúdinem Potestátum, ad Dei Patris est provécta conséssum. Quo órdine óperum divinórum nos fundáti, nos ædificáti sumus: ut mirabílior fíeret grátia Dei, cum remótis a conspéctu hóminum, quæ mérito reveréntiam sui sentiebántur indícere, fides non defíceret, spes non fluctuáret, cáritas non tepéret."
+    },
+    "resp": {
+     "1": [
+      "Si enim non abíero, Paráclitus non véniet ad vos: si autem abiero, mittam eum ad vos: cum autem vénerit ille, docébit vos omnem veritátem,",
+      "Allelúia.",
+      [
+       "Non enim loquétur a semetípso: sed quæcúmque áudiet loquétur, et quæ ventúra sunt annuntiábit vobis."
+      ],
+      [
+       "Allelúia.",
+       false
+      ]
+     ],
+     "2": [
+      "Ascéndens Christus in altum, allelúia, captívam duxit captivitátem:",
+      "Dedit dona homínibus, allelúia, allelúia.",
+      [
+       "Ascéndit Deus in jubilatióne, et Dóminus in voce tubæ."
+      ],
+      [
+       "Dedit dona.",
+       false
+      ]
+     ],
+     "3": [
+      "Non relínquam vos órphanos, allelúia: vado, et vénio ad vos:",
+      "Et gaudébit cor vestrum, Allelúia, allelúia.",
+      [
+       "Ego rogábo Patrem, et álium Paráclitum dabit vobis."
+      ],
+      [
+       "Et gaudébit.",
+       "Allelúia, allelúia."
+      ]
+     ]
+    }
+   },
+   "note": "The general block PER OCTAVAM ASCENSIONIS (pdf 629 right column foot to pdf 630) is stored here under per_octavam, as the Corpus Christi block is stored in pent61; it serves pent40-pent45 (not the Sunday). pdf 631-632 print for Friday only the Nocturn: antiphon, psalms, versicle, three lessons with responsories. Running head 'FERIA VI. INFRA OCTAVAM ASCENSIONIS.'. As printed: in the Vespers memoria oration the drop cap CONCEDE is in small capitals (written 'Concéde', as the book prints it in the Laudes and Magnificat references) and 'ascendisse' has no accent, whereas the Feast (pdf 629, pent39) prints 'ascendísse'; the memoria ℟. 'Super cælos Deus, allelúia' has no full stop (the full Vespers ℟. has one); the Laudes memoria reference reads 'Concéde, quæsumus. ut supra' with a full stop, the others 'quæsumus., ut supra'. Resp. j: 'abíero' with an accent the first time, 'abiero' without the second time. Lectio j 'fácere, et docére usque' (the Feast's Capitulum has 'fácere et docére, usque'). Lectio iij 'lætándi;' with a semicolon. Drop-cap words Primum, Igitur, Sicut in small capitals; capital initial vowels carry no accent in this book."
+  },
+  "pent41": {
+   "pages": "v1 pdf 632-633 (book p. 546-547)",
+   "title": "Sabbato.",
+   "rubrics": [
+    "In Vesperis nihil fiat de Dominica."
+   ],
+   "mat": {
+    "nant": "Nimis exaltátus es, allelúia, super cælos Deus, allelúia.",
+    "psalms": "Psalmus 96. Dóminus regnávit, exsúltet., pag. 106.; Psalmus 98. Dóminus regnávit, irascántur., pag. 110.; Psalmus 102. Bénedic ánima mea., pag. 112.",
+    "nvr": [
+     [
+      "Ascéndens Christus in altum, allelúia.",
+      "Captívam duxit captivitátem, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Leónis Papæ. (Serm. 2. de Ascens. Domini.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Et cum compleréntur dies Pentecóstes, erant omnes páriter in eódem loco. Et factus est repénte de cælo sonus, tamquam adveniéntis spíritus veheméntis, et replévit totam domum ubi erant sedéntes. Et apparuérunt illis dispertítæ linguæ tamquam ignis, sedítque supra síngulos eórum. Et repléti sunt omnes Spíritu sancto, et cœpérunt loqui váriis linguis, prout Spíritus sanctus dabat éloqui illis.",
+     "2": "Erant autem in Jerúsalem habitántes Judæi, viri religiósi ex omni natióne, quæ sub cælo est. Facta autem hac voce, convénit multitúdo, et mente confúsa est, quóniam audiébat unusquísque lingua sua illos loquéntes. Stupébant autem omnes, et mirabántur, dicéntes: Nonne ecce omnes isti, qui loquúntur, Galilæi sunt, et quómodo nos audívimus unusquísque linguam nostram, in qua nati sumus?",
+     "3": "Quod Redemptóris nostri conspícuum fuit, in sacraménta transívit: et ut fides excelléntior esset ac fírmior, visióni doctrína succéssit, cujus auctoritátem supérnis illumináta rádiis credéntium corda sequeréntur. Hanc fidem Ascensióne Dómini auctam, et Spíritus sancti múnere roborátam, non víncula, non cárceres, non exsília, non fames, non ignis, non laniátus ferárum, nec exquisíta persequéntium crudelitátibus supplícia terruérunt. Pro hac fide per univérsum mundum non solum viri, sed étiam féminæ, nec tantum impúbes púeri, sed étiam téneræ vírgines usque ad effusiónem sui sánguinis decertárunt."
+    },
+    "resp": {
+     "1": [
+      "Exaltáre Dómine, allelúia,",
+      "In virtúte tua, allelúia.",
+      [
+       "Cantábimus et psallémus."
+      ],
+      [
+       "In virtúte tua, allelúia.",
+       false
+      ]
+     ],
+     "2": [
+      "Ponis nubem ascénsum tuum Dómine,",
+      "Qui ámbulas super pennas ventórum, allelúia.",
+      [
+       "Confessiónem, et decórem induísti: amíctus lúmine sicut vestiménto."
+      ],
+      [
+       "Qui ámbulas.",
+       false
+      ]
+     ],
+     "3": [
+      "Non turbétur cor vestrum: ego vado ad Patrem: et dum assúmptus fúero a vobis, mittam vobis, allelúia, Spíritum veritátis,",
+      "Et gaudébit cor vestrum, Allelúia.",
+      [
+       "Ego rogábo Patrem, et álium Paráclitum dabit vobis."
+      ],
+      [
+       "Et gaudébit.",
+       "Allelúia."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 632-633 print for Saturday only the Nocturn (antiphon, psalms, versicle, three lessons, responsories) and the Vespers rubric; the rest is in the general block stored in pent40. As printed: psalm 96 page number reads 'pag. 1c6.' with a broken 0, written 106; 'Bénedic' with the accent on B; Lectio j 'spíritus' lower case (the wind), then 'Spíritu sancto'; Lectio ij 'natióne' with a faint but present accent; Lectio iij 'Hancfidem' printed without a space, written 'Hanc fidem'. Resp. iij here repeats only one 'Allelúia.' after Glória, while Friday's Resp. iij repeats 'Allelúia, allelúia.'. Drop-cap words Et, Erant, Quod in small capitals."
   }
  },
  "hymns": {}
