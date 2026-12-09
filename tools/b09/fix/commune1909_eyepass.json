@@ -3298,6 +3298,57 @@
    "oratio": [],
    "not_ok": [],
    "note": "Starts under a double rule on pdf 1431 (book p. 125*), after the three general rubrics that end the Paschal Confessor Common, and ends under a double rule on pdf 1432 (p. 126*), where the Common of one holy Martyr only, Tempore Paschali, begins; the running head of p. 126* already names that next Common. The Common is mostly rubrics: only the invitatory, the nocturn antiphon, three responsories (for a Virgin not a Martyr), the versicle before Lauds and the Paschal endings of Jesu corona virginum are printed. No prayer. Printed oddities kept: 'Venite' has no accent in the invitatory and in ℟ j (8x); the hymn cue in the Lauds rubric is printed 'Jesu coróna virginum.' with no comma and no accent on 'virginum' (5x); the Matins hymn cue is 'Vírginis Proles.' with an accent; in the I Vespers rubric 'Glória Patri.' has no comma after it, while the rubric on p. 126* has 'Glória Patri.,' and 'resumptione,' (8x); after 'regi.' in ℟ iij the dash is followed by a small raised dot ('—·', 16x), most likely a stray mark, not stored since the dash is not part of the data. Hymn key 'Jesu, coróna vírginum (Tempore Paschali)': the page prints only the Paschal stanza pairs, to be said in place of the last stanza 'Sit Christe Rex piíssime'. Only what this page prints is stored: the rubric with its cue, then the Paschal pairs. The full hymn is under 'Jesu, coróna vírginum' (Common of one Virgin Martyr, pdf 1392-1404); its first four stanzas are said before these pairs. In those pairs 'Quæsumus Auctor ómnium,' has NO comma after Quæsumus (unlike the Confessor's Paschal pairs), and 'Cum Patre et sancto Spíritu,' and 'Sit nostra in te glória,' HAVE commas here (all 5x). First words in small capitals written with their usual accents: Quæsumus, Glória (twice), Tu. Every line checked twice at 4x, doubtful marks at 8-16x."
+  },
+  "Commune unius Sanctæ Martyris tantum Tempore Paschali": {
+   "pages": "v1 pdf 1432-1433 (book p. 126*-127*)",
+   "title": "COMMUNE UNIUS SANCTÆ MARTYRIS TANTUM TEMPORE PASCHALI.",
+   "rubrics": [
+    "AD I. VESPERAS. Omnia ut in Communi unius Sanctæ Martyris tantum alterius Temporis, addito suis locis Allelúia.",
+    "In ℟. Grata facta est., post Glória Patri., omissa resumptione Et Dóminus., statim dicatur Allelúia.",
+    "AD MATUTINUM. Hymnus Hujus obténtu.",
+    "Tres Psalmi et ℣. ut in Communi unius nec Virginis nec Martyris alterius Temporis, secundum ordinem Nocturnorum, scilicet Dominica, Feria secunda et Feria quinta ex primo Nocturno; Feria tertia et Feria sexta ex secundo Nocturno; Feria quarta et Sabbato ex tertio Nocturno.",
+    "Idem ordo servetur in Benedictionibus ante Lectiones.",
+    "Tria Responsoria ex Communi unius Sanctæ Martyris tantum alterius Temporis, dicantur etiam secundum ordinem Nocturnorum cum Allelúia. In tertio ℟. post Glória Patri., omissa resumptione, subdatur statim Allelúia.",
+    "Ante Laudes ℣. Ora pro nobis beáta N., allelúia. ℟. Ut digni efficiámur promissiónibus Christi, allelúia.",
+    "AD LAUDES, HORAS ET II. VESPERAS. Capitula de Communi unius Sanctæ Martyris tantum alterius Temporis.",
+    "Cetera fiant ut in Communi unius nec Virginis nec Martyris pro Tempore Paschali infra notatur."
+   ],
+   "v1": {
+    "note": "Omnia ut in Communi unius Sanctæ Martyris tantum alterius Temporis, addito suis locis Allelúia."
+   },
+   "mat": {
+    "invit": "Laudémus Deum nostrum * In confessióne beátæ N., allelúia.",
+    "hymn": "Hujus obténtu.",
+    "nants": [
+     "Dum esset rex in accúbitu suo, nardus mea dedit odórem suavitátis, allelúia."
+    ],
+    "nvr": "Tres Psalmi et ℣. ut in Communi unius nec Virginis nec Martyris alterius Temporis, secundum ordinem Nocturnorum (see rubrics).",
+    "lesson_heads": [
+     "Lessons not printed here."
+    ],
+    "resp_note": "Tria Responsoria ex Communi unius Sanctæ Martyris tantum alterius Temporis, cum Allelúia (see rubrics)."
+   },
+   "laud": {
+    "note": "Capitula de Communi unius Sanctæ Martyris tantum alterius Temporis. Cetera ut in Communi unius nec Virginis nec Martyris pro Tempore Paschali."
+   },
+   "prime": {
+    "note": "as laud"
+   },
+   "terce": {
+    "note": "as laud"
+   },
+   "sext": {
+    "note": "as laud"
+   },
+   "none": {
+    "note": "as laud"
+   },
+   "v2": {
+    "note": "as laud"
+   },
+   "oratio": [],
+   "not_ok": [],
+   "note": "Starts under a double rule in the right column of pdf 1432 (book p. 126*) and ends under a double rule on pdf 1433 (p. 127*), where the Common of one holy woman neither Virgin nor Martyr, Tempore Paschali, begins; the running head of p. 127* already names that Common. Only the invitatory, the nocturn antiphon and the versicle before Lauds are printed; everything else is by reference. No prayer. As printed: the invitatory has the asterisk right after 'nostrum' with no space before it ('nostrum*'); written here with the usual spaces. The heading reads 'AD LAUDES,' with a comma, then 'HORAS ET II. VESPERAS.' (10x). The two rubrics on the third responsory differ in wording: I Vespers 'statim dicatur Allelúia', Matins 'subdatur statim Allelúia'. Every line checked twice at 4x, doubtful marks at 8-10x."
   }
  },
  "hymns": {
