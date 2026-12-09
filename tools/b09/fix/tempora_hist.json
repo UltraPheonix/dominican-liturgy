@@ -1468,6 +1468,70 @@
    "not_ok": [
     "Lectio iij 'et, scándalum facit': there is a small mark like a comma after 'et'; written with the comma. Needs a look at the printed page."
    ]
+  },
+  "pent64": {
+   "pages": "v2 pdf 278-279 (book p. 196-197)",
+   "title": "Feria Secunda infra Oct. Corp. Christi.",
+   "rubrics": [
+    "Benedictio Benedictióne perpétua. cum duabus reliquis de primo Nocturno."
+   ],
+   "mat": {
+    "nvr": [
+     [
+      "Panem cæli dedit eis, allelúia.",
+      "Panem angelórum manducávit homo, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 13.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Joánnis Chrysóstomi. (Hom. 60. ad populum Antioch.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Erant autem in ecclésia, quæ erat Antióchiæ, prophétæ, et doctóres, in quibus Bárnabas, et Simon, qui vocabátur Niger, et Lúcius Cyrenénsis, et Mánahen, qui erat Heródis Tetrárchæ collactáneus, et Saulus. Ministrántibus autem illis Dómino, et jejunántibus, dixit illis Spiritus sanctus: Segregáte mihi Saulum, et Bárnabam in opus, ad quod assúmpsi eos. Tunc jejunántes, et orántes, imponentésque eis manus, dimisérunt illos.",
+     "2": "Et ipsi quidem missi a Spíritu sancto abiérunt Seleúciam; et inde navigavérunt Cyprum. Et cum veníssent Salamínam, prædicábant verbum Dei in synagógis Judæórum. Habébant autem et Joánnem in ministério. Et cum perambulássent univérsam ínsulam usque Paphum, invenérunt quemdam virum magum pseudoprophétam, Judæum, cui nomen erat Barjésu, qui erat cum procónsule Sérgio Paulo viro prudénte. Hic, accersítis Bárnaba, et Saulo, desiderábat audíre verbum Dei.",
+     "3": "Unicuíque fidélium Christus semetípsum per mystéria commíscet, et quos génuit, per semetípsum enútrit, nec álteri tradit: per hoc tibi rursum persuádens, quod carnem tuam assúmpsit. Ne torpeámus ígitur, tanta digni caritáte, et honóre putáti. Nonne vidétis quanta promptitúdine párvuli papíllas cápiunt, et quanto ímpetu lábia ubéribus infígunt? Accedámus cum tanta nos quoque alacritáte ad hanc mensam: quinímmo cum longe majóri trahámus, tamquam infántes lacténtes, spíritus grátiam; et unus sit nobis dolor hac esca privári."
+    },
+    "resp": {
+     "1": [
+      "Immolábit hædum multitúdo filiórum Israel ad vésperam Paschæ:",
+      "Et edent carnes, et ázymos panes.",
+      [
+       "Pascha nostrum immolátus est Christus: ítaque epulémur in ázymis sinceritátis et veritátis."
+      ],
+      [
+       "Et edent carnes, et ázymos panes.",
+       false
+      ]
+     ],
+     "2": [
+      "Comedétis carnes, et saturabímini pánibus:",
+      "Iste est panis, quem dedit vobis Dóminus ad vescéndum.",
+      [
+       "Non Móyses dedit vobis panem de cælo: sed Pater meus dat vobis panem de cælo verum."
+      ],
+      [
+       "Iste est panis.",
+       false
+      ]
+     ],
+     "3": [
+      "Respéxit Elías ad caput suum subcinerícium panem: qui surgens comédit et bibit,",
+      "Et ambulávit in fortitúdine cibi illíus Usque ad montem Dei.",
+      [
+       "Si quis manducáverit ex hoc pane, vivet in ætérnum."
+      ],
+      [
+       "Et ambulávit.",
+       "Usque ad montem Dei."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 278-279 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Drop-cap words Erant, Et, Unicuíque in small capitals; 'Unicuíque' written with the accent the book prints elsewhere ('unicuíque'). As printed: Lectio j 'Spiritus sanctus' without accent (Lectio ij has 'Spíritu'); Resp. iij 'Usque' with a capital U.",
+   "not_ok": [
+    "Lectio iij 'ad hanc mensam': the n of 'mensam' is broken in the print (shows as two dots); written 'mensam'. Needs a look at the printed page."
+   ]
   }
  },
  "hymns": {}
