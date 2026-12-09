@@ -1,0 +1,23 @@
+{
+  "date": "04-01",
+  "title": "Octava Annuntiatiónis B. Maríæ Virg.",
+  "rank": "Solemnis",
+  "volume": 1,
+  "pdf_pages": [
+    1128,
+    1128
+  ],
+  "pdf_page_list": [
+    1128
+  ],
+  "chars": 311,
+  "oratio": null,
+  "hours": {
+    "full": "e ipsa fiat Officium ut positum est pag.\n988.\net sequentibus.\nDIE\nI. APRILIS.\nIN OCTAVA\nANNUNTIATIONIS B. M. V.\nSOLEM NE.\nT Si Octava\ndies Annuntiationis B. Mariae Virginis Tempore\nQuadragesima\ncelebranda\nfuerit, omnia\nfiant\nut\npag.\n1029. et sequentibus\nnotatum est.\nT Si vero post Pascha\ncelebranda fuerit, de"
+  },
+  "text": "e ipsa fiat Officium ut positum est pag.\n988.\net sequentibus.\nDIE\nI. APRILIS.\nIN OCTAVA\nANNUNTIATIONIS B. M. V.\nSOLEM NE.\nT Si Octava\ndies Annuntiationis B. Mariae Virginis Tempore\nQuadragesima\ncelebranda\nfuerit, omnia\nfiant\nut\npag.\n1029. et sequentibus\nnotatum est.\nT Si vero post Pascha\ncelebranda fuerit, de\n",
+  "source": {
+    "book": "Breviarium O.P. 1909 (Cormier)",
+    "method": "page OCR JSON → calendar alignment → hour split"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "date": "05-12",
+  "title": "Octava S. Pii Quinti O.P.",
+  "rank": "Simplex",
+  "volume": 1,
+  "pdf_pages": [
+    1245,
+    1245
+  ],
+  "pdf_page_list": [
+    1245
+  ],
+  "chars": 396,
+  "oratio": null,
+  "hours": {
+    "heading": "Oratio\nDeus, qui ad conterendos., ut",
+    "octave": "in\nj. Vesperis\nAna. Pii nomen comprobarunt\npiaj\noperationes,\net\nex\nhoc\nbeatum dicent omnes generatibnes, alleluia.\nf- Ora pro\nnobis beate\nPie,\nalleluia.\nUt\ndigni\nefficiamur\npromissi6nibus\nChristi,\nalleluia.\nOratio.\nTXKUS\nqui,\nad\nconterendos\nEcclesiae\ntuae\nhostes,"
+  },
+  "text": "Oratio\nDeus, qui ad conterendos., ut\nad Memoriam in j. Vesperis.\nEADEM DIE XII. MAII.\nIN OCTAVA\nS. PII QUINTI.\nSIMPLEX.\nAd Memoriam\nin\nj. Vesperis\nAna. Pii nomen comprobarunt\npiaj\noperationes,\net\nex\nhoc\nbeatum dicent omnes generatibnes, alleluia.\nf- Ora pro\nnobis beate\nPie,\nalleluia.\nUt\ndigni\nefficiamur\npromissi6nibus\nChristi,\nalleluia.\nOratio.\nTXKUS\nqui,\nad\nconterendos\nEcclesiae\ntuae\nhostes,\n",
+  "source": {
+    "book": "Breviarium O.P. 1909 (Cormier)",
+    "method": "page OCR JSON → calendar alignment → hour split"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "date": "03-26",
+  "title": "Octava S. Joseph",
+  "rank": "Solemnis",
+  "volume": 1,
+  "pdf_pages": [
+    1128,
+    1128
+  ],
+  "pdf_page_list": [
+    1128
+  ],
+  "chars": 285,
+  "oratio": null,
+  "hours": {
+    "full": "bonus., quod\npag. 1041. in eodem Nocturno\npositum est.\nDIE XXVI. MARTII.\nIN OCTAVA\nS. JOSEPH\nSPONSI\nB. MARLE V.\nSOLEM NE.\n1\nSi Octava\ndies\nS. Joseph\nTempore Quadragesimae celebranda\nfuerit, omnia\nfiant\nut\npag. 981. et sequentibus notatum est.\nT Si vero post Pascha\ncelebranda fuerit, d"
+  },
+  "text": "bonus., quod\npag. 1041. in eodem Nocturno\npositum est.\nDIE XXVI. MARTII.\nIN OCTAVA\nS. JOSEPH\nSPONSI\nB. MARLE V.\nSOLEM NE.\n1\nSi Octava\ndies\nS. Joseph\nTempore Quadragesimae celebranda\nfuerit, omnia\nfiant\nut\npag. 981. et sequentibus notatum est.\nT Si vero post Pascha\ncelebranda fuerit, d\n",
+  "source": {
+    "book": "Breviarium O.P. 1909 (Cormier)",
+    "method": "page OCR JSON → calendar alignment → hour split"
+  }
+}

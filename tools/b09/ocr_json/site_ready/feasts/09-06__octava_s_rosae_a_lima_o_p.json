@@ -1,0 +1,24 @@
+{
+  "date": "09-06",
+  "title": "Octava S. Rosæ a Lima O.P.",
+  "rank": "Simplex",
+  "volume": 2,
+  "pdf_pages": [
+    839,
+    839
+  ],
+  "pdf_page_list": [
+    839
+  ],
+  "chars": 1138,
+  "oratio": null,
+  "hours": {
+    "heading": "uinbi.\nde\nCommuni\nunius\nConfessoris\nnon\nPontificis,\nPag 83*.\nEADEM DIE VL SEPTEMBRIS.\nIN OCTAVA\nS, ROS^ A LIMA.\nSIMPLEX.",
+    "octave": ""
+  },
+  "text": "uinbi.\nde\nCommuni\nunius\nConfessoris\nnon\nPontificis,\nPag 83*.\nEADEM DIE VL SEPTEMBRIS.\nIN OCTAVA\nS, ROS^ A LIMA.\nSIMPLEX.\nAd Memoriam\nin\nj. Vesperis\nAha. Benedicta\ntu a Deo tuo\nRosa\nin omni tabernaculo Jacob, quoniam\nin omni gente,\nquae\naudierit\nnomen\ntuum,\nsuper\nte Deus Israel magnificabitur,\nJT. Ora pro nobis beata Rosa.\nEf. Ut digni effidAmur promissionibus Christi.\nOratio.\nB\nONORUM 6mnium\nlargitor\nomnipotens Deus, qui beatam\nRosam,\ncaelestis\ngratiEK\nrore\nprsevAntam,\nvirginitatis\net\npatientiae decore\nIndis florescere voluisti\n: da\nnobis\nfamulis tuis ut in odorem suavitatis ejus currentes, Christi bonus odor effici mereamur\n: Qui\ntecum vivit\nAd Memoriam\nin\nLaudibus\nAha. Q Rosa odorifera, spargens ubique virtutum odorem,\nfac nos ejus* qua frueris, lucis\nsuavitatisque participes,\nJT« Adducantur regi\nvirgines\npost\neam.\nEy.\nFr6ximae\nejus\nafferantur\ntibi.\nOratio Bonorum dmnium.\nut\nad Memoriam in j. Vesperis.\nAd Memoriam in\nij. Vesperis\nAna. Tu\ngloria Jerusalem, tu\nlaetitia Israel, tu honorificantia\npopuli\nnostri,\no\nRosa\nfecisti\nviriliter,\net\nconfortatum\nest\ncor tuum.\nf. Ora pro\nnobis,\net Oratio\nBonorum omnium,\nut ad Memoriam\n",
+  "source": {
+    "book": "Breviarium O.P. 1909 (Cormier)",
+    "method": "page OCR JSON → calendar alignment → hour split"
+  }
+}

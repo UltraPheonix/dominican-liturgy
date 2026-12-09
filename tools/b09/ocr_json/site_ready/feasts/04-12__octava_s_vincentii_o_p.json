@@ -1,0 +1,23 @@
+{
+  "date": "04-12",
+  "title": "Octava S. Vincéntii O.P.",
+  "rank": "Simplex",
+  "volume": 1,
+  "pdf_pages": [
+    1169,
+    1169
+  ],
+  "pdf_page_list": [
+    1169
+  ],
+  "chars": 524,
+  "oratio": null,
+  "hours": {
+    "full": "o\net 6mnium pastorum sollicitudo cum\ncommendatarum\nsibi\novium\nDIE\nXII. APRILIS.\nIN OCTAVA\nS. VINCENTH FERRERII.\nSIMPLEX.\n1 Si Octava dies S. Vincentii\nFerrer» Tempore\nQuadragecustddia\nperseverat,\net\ncujus .simae celebranda fuerit, omnia\netiam dignitas\nin indigno herede non ddficit.\nLectio ix.\nergo\ncohortationes\n'UM\nnostras\nauribus\nvestrae\nsanctitatis\nadhibemus, ipsum\net sequentibus.\nfiant ut pag. 1066. et sequentibus notatum est.\nT Si vero post Pascha\ncelebranda fuerit, de ipsa fiat Officium ut positum est pag. 1075."
+  },
+  "text": "o\net 6mnium pastorum sollicitudo cum\ncommendatarum\nsibi\novium\nDIE\nXII. APRILIS.\nIN OCTAVA\nS. VINCENTH FERRERII.\nSIMPLEX.\n1 Si Octava dies S. Vincentii\nFerrer» Tempore\nQuadragecustddia\nperseverat,\net\ncujus .simae celebranda fuerit, omnia\netiam dignitas\nin indigno herede non ddficit.\nLectio ix.\nergo\ncohortationes\n'UM\nnostras\nauribus\nvestrae\nsanctitatis\nadhibemus, ipsum\net sequentibus.\nfiant ut pag. 1066. et sequentibus notatum est.\nT Si vero post Pascha\ncelebranda fuerit, de ipsa fiat Officium ut positum est pag. 1075.\n",
+  "source": {
+    "book": "Breviarium O.P. 1909 (Cormier)",
+    "method": "page OCR JSON → calendar alignment → hour split"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "title": "Breviarium O.P. 1909 — site-ready OCR package",
+  "editor": "Hyacinthus Maria Cormier O.P.",
+  "year": 1909,
+  "purpose": "Organized Latin text of the 1909 Dominican Breviary for dominicanrite.com. Wire into data/office1909; do not re-OCR.",
+  "read_first": "HANDOFF.md",
+  "files": {
+    "HANDOFF.md": "Instructions for the website agent",
+    "sanctorale.json": "Proper of Saints: feasts keyed date|title, with hours and full text",
+    "feasts/": "One JSON file per feast",
+    "temporale.json": "Proper of Time blocks",
+    "psalter.json": "Psalter blocks",
+    "commune.json": "Commons",
+    "rubrics.json": "Rubrics",
+    "supplements.json": "Litanies and special offices",
+    "../v1.json": "Raw pages volume 1",
+    "../v2.json": "Raw pages volume 2",
+    "../manifest.json": "Source PDF Drive ids"
+  },
+  "sanctorale_feasts": 224,
+  "sanctorale_missing": 117,
+  "feast_files": 224,
+  "how_to_use_on_the_site": [
+    "Read HANDOFF.md",
+    "Match calendar1909.txt to sanctorale.json feasts by date+title",
+    "Use hours.* Latin; fall back to text or ../vN.json pages",
+    "Cite volume + pdf_pages",
+    "No invented chant; eye-check before going live"
+  ]
+}
