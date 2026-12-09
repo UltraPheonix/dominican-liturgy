@@ -359,6 +359,179 @@
      "notes": "No lessons are printed for Dominica V; the rubric sends back to the lessons of the week before."
     }
    }
+  },
+  "hist-job": {
+   "_doc": "Historia 'Si bona' (Job), Sundays of September. 'sundays' maps sept<N>-0 (N-th Sunday of September as the book counts it) to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Septembris, in the same format as tempora_pasch2.json. Weekday lessons are not part of this pass.",
+   "pages": "v2 pdf 347-352 (book p. 265-270)",
+   "rubrics": [
+    "¶ Hæc Historia Si bona. legatur in hac et in sequenti Dominica, cum de illis agitur. (v2 pdf 348, Dominica I. Septembris, after ℟. j.)",
+    "¶ Hoc ℟. ix. Nocte os meum. semel lecto, loco illius in sequenti Dominica dicatur : (v2 pdf 349; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Antequam cómedam suspíro: et tamquam inundántes aquæ, sic rugítus meus: quia timor, quem timébam, evénit mihi: et quod verébar áccidit. Nonne dissimulávi? nonne sílui? nonne quiévi?",
+    "Et venit super me indignátio tua Dómine.",
+    [
+     "Ecce, non est auxílium mihi in me, et necessárii quoque mei recessérunt a me."
+    ],
+    [
+     "Et venit.",
+     "Et venit."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica I. Septembris (v2 pdf 347), before the Magnificat antiphon. The same text is ℟. ij of the Sunday (pdf 348), there with the repeat 'Et venit super me.' and no Glória.",
+   "resp": {
+    "1": [
+     "Si bona suscépimus de manu Dómini, mala autem quare non sustineámus? Dóminus dedit, Dóminus ábstulit:",
+     "Sicut Dómino plácuit, ita factum est: sit nomen Dómini benedíctum.",
+     [
+      "Nudus egréssus sum de útero matris meæ, et nudus revértar illuc."
+     ],
+     [
+      "Sicut Dómino plácuit",
+      false
+     ]
+    ],
+    "2": [
+     "Antequam cómedam suspíro: et tamquam inundántes aquæ, sic rugítus meus: quia timor, quem timébam, evénit mihi: et quod verébar áccidit. Nonne dissimulávi? nonne sílui? nonne quiévi?",
+     "Et venit super me indignátio tua Dómine.",
+     [
+      "Ecce, non est auxílium mihi in me, et necessárii quoque mei recessérunt a me."
+     ],
+     [
+      "Et venit super me.",
+      false
+     ]
+    ],
+    "3": [
+     "Utinam appenderéntur peccáta mea, quibus iram mérui: et calámitas, quam pátior,",
+     "In statéra.",
+     [
+      "Quasi aréna maris hæc grávior apparéret."
+     ],
+     [
+      "In statéra.",
+      "In statéra."
+     ]
+    ],
+    "4": [
+     "Quare detraxístis sermónibus veritátis? Ad increpándum verba compónitis, et subvértere nitímini amícum vestrum:",
+     "Verúmtamen quæ cogitástis expléte.",
+     [
+      "Quod justum est, judicáte: et non inveniétis in lingua mea iniquitátem."
+     ],
+     [
+      "Verúmtamen.",
+      false
+     ]
+    ],
+    "5": [
+     "Indúta est caro mea putrédine et sórdibus púlveris, cutis mea áruit, et contrácta est:",
+     "Meménto mei Dómine, quia ventus est vita mea.",
+     [
+      "Dies mei sicut umbra declinavérunt: et ego sicut fœnum árui."
+     ],
+     [
+      "Meménto mei Dómine.",
+      false
+     ]
+    ],
+    "6": [
+     "Páucitas diérum meórum finiétur brevi: dimítte me Dómine, ut plangam páululum dolórem meum: ántequam vadam",
+     "Ad terram tenebrósam, et opértam mortis calígine.",
+     [
+      "Remítte mihi, ut refrígerer priúsquam ábeam."
+     ],
+     [
+      "Ad terram.",
+      "Ad terram."
+     ]
+    ],
+    "7": [
+     "Meménto mei Deus, quia ventus est vita mea:",
+     "Nec aspíciet me visus hóminis.",
+     [
+      "Et non revertétur óculus meus ut vídeat bona."
+     ],
+     [
+      "Nec aspíciet me visus hóminis.",
+      false
+     ]
+    ],
+    "8": [
+     "Ne abscóndas me Dómine a fácie tua: manum tuam longe fac a me,",
+     "Et formído tua non me térreat.",
+     [
+      "Córripe me Dómine in misericórdia, et non in furóre tuo, ne forte ad níhilum rédigas me."
+     ],
+     [
+      "Et formído.",
+      false
+     ]
+    ],
+    "9": [
+     "Nocte os meum perforátur dolóribus: et qui me cómedunt, non dórmiunt: a multitúdine eórum consúmitur vestiméntum meum:",
+     "Comparátus sum luto, Et assimilátus sum favíllæ et cíneri.",
+     [
+      "O custos hóminum, quare me posuísti contrárium tibi, et factus sum mihimetípsi gravis? Parce mihi Dómine, nihil enim sunt dies mei."
+     ],
+     [
+      "Comparátus sum luto.",
+      "Et assimilátus sum."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte,",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni sæculórum témpore.",
+     "In perénni sæculórum témpore."
+    ]
+   ],
+   "resp_notes": [
+    "℟. j: the repeat after the verse is printed '— Sicut Dómino plácuit' with no full stop; kept.",
+    "℟. v: the respond's 'mei' is printed with a damaged e (it looks like 'mci'); the repeat prints 'mei' clearly. A small stray mark stands between 'mei' and 'sicut' in the verse; not a letter, left out. 'fœnum' is printed with œ; kept.",
+    "℟. vj: no punctuation printed before the asterisk ('ántequam vadam * Ad terram'); kept.",
+    "℟. ix: 'Et assimilátus' is printed with a capital E inside the repetendum; kept.",
+    "℟. ix Honor, virtus (pdf 349): here a comma is printed before the asterisk ('Trinitáte, * In perénni')."
+   ],
+   "sundays": {
+    "sept1-0": {
+     "title": "Dominica I. Septembris.",
+     "pages": "v2 pdf 347-348 (book p. 265-266)",
+     "magn_sat": "Cum audísset Job nuntiórum verba, sustínuit patiénter et ait: Si bona suscépimus de manu Dómini, mala autem quare non sustineámus? In ómnibus his non peccávit Job lábiis suis, neque stultum áliquid contra Deum locútus est.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Job. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Vir erat in terra Hus, nómine Job, et erat vir ille simplex, et rectus, ac timens Deum, et recédens a malo: natíque sunt ei septem fílii, et tres fíliæ. Et fuit posséssio ejus septem míllia óvium, et tria míllia camelórum, quingénta quoque juga boum, et quingéntæ ásinæ, ac família multa nimis: erátque vir ille magnus inter omnes Orientáles.",
+      "2": "Et ibant fílii ejus, et faciébant convívium per domos, unusquísque in die suo. Et mitténtes vocábant tres soróres suas ut coméderent et bíberent cum eis. Cumque in orbem transíssent dies convívii, mittébat ad eos Job, et sanctificábat illos, consurgénsque dilúculo offerébat holocáusta pro síngulis. Dicébat enim: Ne forte peccáverint fílii mei, et benedíxerint Deo in córdibus suis. Sic faciébat Job cunctis diébus.",
+      "3": "Quadam autem die cum veníssent fílii Dei ut assísterent coram Dómino, ádfuit inter eos étiam Satan. Cui dixit Dóminus: Unde venis? Qui respóndens, ait: Circuívi terram, et perambulávi eam. Dixítque Dóminus ad eum: Numquid considerásti servum meum Job, quod non sit ei símilis in terra, homo simplex, et rectus, ac timens Deum, et recédens a malo? Cui respóndens Satan, ait: Numquid Job frustra timet Deum? Nonne tu vallásti eum, ac domum ejus, universámque substántiam per circúitum?"
+     },
+     "notes": "Lectio iij: 'ádfuit' is printed with a small a after the comma; kept."
+    },
+    "sept2-0": {
+     "title": "Dominica II. Septembris.",
+     "pages": "v2 pdf 352 (book p. 270)",
+     "magn_sat": "In ómnibus his non peccávit Job lábiis suis, neque stultum quid contra Deum locútus est.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro Job. Lectio j. Cap. 27.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Addidit quoque Job, assúmens parábolam suam, et dixit: Vivit Deus, qui ábstulit judícium meum, et Omnípotens, qui ad amaritúdinem addúxit ánimam meam. Quia donec súperest hálitus in me, et spíritus Dei in náribus meis, non loquéntur lábia mea iniquitátem, nec lingua mea meditábitur mendácium. Absit a me ut justos vos esse júdicem: donec defíciam, non recédam ab innocéntia mea.",
+      "2": "Justificatiónem meam, quam cœpi tenére, non déseram: neque enim repréhendit me cor meum in omni vita mea. Sit ut ímpius, inimícus meus: et adversárius meus, quasi iníquus. Quæ est enim spes hypócritæ si aváre rápiat, et non líberet Deus ánimam ejus? Numquid Deus áudiet clamórem ejus, cum vénerit super eum angústia? Aut póterit in Omnipoténte delectári, et invocáre Deum omni témpore?",
+      "3": "Docébo vos per manum Dei quæ Omnípotens hábeat, nec abscóndam. Ecce, vos omnes nostis, et quid sine causa vana loquímini? Hæc est pars hóminis ímpii apud Deum, et heréditas violentórum, quam ab Omnipoténte suscípient. Si multiplicáti fúerint fílii ejus, in gládio erunt, et nepótes ejus non saturabúntur pane. Qui réliqui fúerint ex eo, sepeliéntur in intéritu, et viduæ illíus non plorábunt."
+     },
+     "notes": "magn_sat is printed 'neque stultum quid' (the antiphon before Dominica I has 'stultum áliquid'); kept as printed. The lesson head is 'De libro Job.' (no Incipit). Lectio iij: 'viduæ' printed without accent; kept."
+    }
+   }
   }
  },
  "hymns": {}
