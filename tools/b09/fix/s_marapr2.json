@@ -1045,5 +1045,153 @@
   "not_ok": [
    "resp.2 verse 'mirífica' in the ordinary set (pdf 1163): the accent is not clear in the scan (clear in the homily_form reprint, pdf 1164)"
   ]
+ },
+ "Octava Annuntiatiónis B. Maríæ Virg. — Tempore Quadragesimæ": {
+  "pages": "v1 pdf 1115-1118 (book pp. 1029-1032)",
+  "title": "IN OCTAVA ANNUNTIATIONIS B. M. V. TEMPORE QUADRAGESIMÆ. SOLEMNE.",
+  "rubrics": [
+   "AD I. VESPERAS. Capitulum, Hymnus, ℣., Antiphona ad Magnificat et Oratio ut in j. Vesperis Festi, pag. 1013.",
+   "AD MATUTINUM. Invitatorium et Hymnus ut in Festo, pag. 1014.",
+   "¶ In tribus Nocturnis Antiphonæ, Psalmi et ℣℣. ut in Festo, pag. 1014. et sequentibus; cetera ut infra.",
+   "IN III. NOCTURNO. Homilia Feriæ occurrentis cum his Benedictionibus et Responsoriis.",
+   "Dicatur Canticum Te Deum laudámus.",
+   "AD LAUDES, HORAS ET II. VESPERAS. Omnia ut in Festo, pro Tempore Quadragesimæ, pag. 1022. et pag. 1023. notatum est, servato modo Octavæ diei Solemnis.",
+   "AD PRETIOSA. Evangelium de Nocturno Feriæ occurrentis.",
+   "TEMPORE PASCHALI, in Octava die Annuntiationis fiat Officium ut pag. 1039. et sequentibus notatum est."
+  ],
+  "benedictions": {
+   "1": "Alma Virgo vírginum intercédat pro nobis ad Dóminum. ℟. Amen.",
+   "2": "Sancta Dei Génitrix sit nobis auxiliátrix. ℟. Amen.",
+   "3": "Nos cum Prole pia benedícat Virgo María. ℟. Amen.",
+   "4": "Ab hoste malígno erípiat nos Dei Génitrix Virgo. ℟. Amen.",
+   "5": "Jesus Maríæ Fílius sit nobis clemens et propítius. ℟. Amen.",
+   "6": "Stella María maris succúrrat píissima nobis. ℟. Amen.",
+   "7": "Evangélica léctio sit nobis salus et protéctio. ℟. Amen.",
+   "8": "In omni tribulatióne et angústia subvéniat nobis pia Virgo María. ℟. Amen.",
+   "9": "Ad societátem cívium supernórum perdúcat nos Regína angelórum. ℟. Amen."
+  },
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. De Isaía Prophéta. Lectio j. Cap. 62.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. Sermo sancti Joánnis Damascéni. (Hom. in Annunt. B. M. V.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "1": "Propter Sion non tacébo, et propter Jerúsalem non quiéscam, donec egrediátur ut splendor justus ejus, et salvátor ejus ut lampas accendátur. Et vidébunt gentes justum tuum, et cuncti reges ínclytum tuum: et vocábitur tibi nomen novum, quod os Dómini nominábit. Et eris coróna glóriæ in manu Dómini, et diadéma regni in manu Dei tui.",
+   "2": "Non vocáberis ultra Derelícta: et terra tua non vocábitur ámplius Desoláta; sed vocáberis Volúntas mea in ea, et terra tua Inhabitáta: quia complácuit Dómino in te: et terra tua inhabitábitur. Habitábit enim júvenis cum vírgine, et habitábunt in te fílii tui. Et gaudébit sponsus super sponsam, et gaudébit super te Deus tuus.",
+   "3": "Transite, transíte per portas, præparáte viam pópulo, planum fácite iter, elígite lápides, et eleváte signum ad pópulos. Ecce Dóminus audítum fecit in extrémis terræ, dícite fíliæ Sion: Ecce salvátor tuus venit: ecce merces ejus cum eo, et opus ejus coram illo. Et vocábunt eos, Pópulus sanctus, redémpti a Dómino. Tu autem vocáberis, Quæsíta cívitas, et non Derelícta.",
+   "4": "Jam tempus est, fratres dilectíssimi, ut hac Davídica voce exclamémus: Quam magnificáta sunt ópera tua Dómine! Omnia in sapiéntia fecísti. Etenim præsens solémnitas festivitátum nostrárum inítium est, et nostrárum solemnitátum caput, unde orta est salus nostra, ac lex nostra inítium hábuit. Nos enim erámus prius avítæ ac primigéniæ rebelliónis rei, et adjécto illi ínsuper gravissimórum peccatórum reátu, facti erámus tenebrárum íncolæ ac regiónum mortis, nec ullus ex prophétis a Deo missis et sanctis justis lúmine nos illumináre póterat, rediméndo a peccátis et nequítia prævaricatiónum nostrárum. Quam ob rem, Creátor ipse Redémptor evásit, nosque sui ad nos accéssus lúmine illustrávit, nobísque commíssa sunt secréta advéntus ejus, cum ipse Gabriélem Archángelum misit annuntiatúrum miráculum Incarnatiónis suæ.",
+   "5": "Hodierna dies solemnitátum nostrárum est orígo, et salútis nostræ inítium. Hódie Fílius Dei, qui tempóribus antérior est, hóminis Fílius fit. Hódie inítium est renovatiónis humánæ natúræ. Hódie facta est abolítio peccáti primigénii. Hódie sanctificáta est nostra natúra, Creatóris in ipsa inhabitatióne. Hódie digna evásit ut Archángelis dominarétur. Hódie complétum est tempus, de quo Prophetárum orácula personuérunt. Hódie tempus complétum est, quod sanctórum et electórum mentes desiderábant.",
+   "6": "Hodie Adam Creatóri suo de progénie sua templum ædificávit, in quo tectus habitáret, et quod redímeret: Maríam Vírginem, pretiósam, benedíctam, sanctam, puriórem natúræ Adámicæ partem, et humánæ stirpis Regínam; puram, qua nulla usquam córpore púrior inveniétur in omni génere humáno; sanctam, qua nulla inter creatúras futúras et intellectuáles, quoad ánimam, sánctior; glóriam Israelíticæ gentis, ac stirpis Davídicæ lumen, de qua avus ipsíus David exclámat, prophéticam vocem extolléndo: Audi fília, et vide, et inclína aurem tuam: et oblivíscere pópulum tuum, et domum patris tui: et concupíscet rex spéciem tuam."
+  },
+  "resp": {
+   "1": [
+    "Non auferétur sceptrum de Juda, et dux de fémore ejus, donec véniat qui mitténdus est:",
+    "Et ipse erit exspectátio géntium.",
+    [
+     "Pulchrióres sunt óculi ejus vino, et dentes ejus lacte candidióres."
+    ],
+    [
+     "Et ipse erit exspectátio géntium.",
+     false
+    ]
+   ],
+   "2": [
+    "Missus est Gábriel Angelus ad Maríam Vírginem desponsátam Joseph, núntians ei verbum: et expavéscit Virgo de lúmine. Ne tímeas María, invenísti grátiam apud Dóminum: ecce concípies et páries,",
+    "Et vocábitur Altíssimi Fílius.",
+    [
+     "Dabit ei Dóminus Deus sedem David patris ejus, et regnábit in domo Jacob in ætérnum."
+    ],
+    [
+     "Et vocábitur Altíssimi Fílius.",
+     false
+    ]
+   ],
+   "3": [
+    "Ave María grátia plena: Dóminus tecum:",
+    "Spíritus sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi: Quod enim ex te nascétur Sanctum vocábitur Fílius Dei.",
+    [
+     "Quómodo fiet istud, quóniam virum non cognósco? Et respóndens Angelus dixit ei."
+    ],
+    [
+     "Spíritus sanctus.",
+     "Quod enim ex te nascétur Sanctum."
+    ]
+   ],
+   "4": [
+    "Súscipe verbum Virgo María quod tibi a Dómino per Angelum transmíssum est: concípies, et páries Deum páriter et hóminem,",
+    "Ut benedícta dicáris inter omnes mulíeres.",
+    [
+     "Páries quidem Fílium, et virginitátis non patiéris detriméntum: efficiéris grávida, et eris mater semper intácta."
+    ],
+    [
+     "Ut benedícta dicáris.",
+     false
+    ]
+   ],
+   "5": [
+    "Ecce Virgo concípiet, et páriet Fílium, dicit Dóminus: et vocábitur nomen ejus",
+    "Admirábilis, Deus, Fortis.",
+    [
+     "Super sólium David, et super regnum ejus sedébit in ætérnum."
+    ],
+    [
+     "Admirábilis, Deus, Fortis.",
+     false
+    ]
+   ],
+   "6": [
+    "Egrediétur virga de radíce Jesse, et flos de radíce ejus ascéndet:",
+    "Et erit justítia cíngulum lumbórum ejus: Et fides cinctórium renum ejus.",
+    [
+     "Et requiéscet super eum spíritus Dómini, spíritus sapiéntiæ, et intelléctus."
+    ],
+    [
+     "Et erit justítia.",
+     "Et fides cinctórium renum ejus."
+    ]
+   ],
+   "7": [
+    "Roráte cæli désuper, et nubes pluant justum:",
+    "Aperiátur terra, et gérminet Salvatórem.",
+    [
+     "Emítte Agnum Dómine Dominatórem terræ, de Petra desérti ad montem fíliæ Sion."
+    ],
+    [
+     "Aperiátur terra.",
+     false
+    ]
+   ],
+   "8": [
+    "Nascétur nobis párvulus, et vocábitur Deus, Fortis: ipse sedébit super thronum David patris sui, et imperábit:",
+    "Cujus potéstas super húmerum ejus.",
+    [
+     "In ipso benedicéntur omnes tribus terræ."
+    ],
+    [
+     "Cujus potéstas super húmerum ejus.",
+     false
+    ]
+   ],
+   "9": [
+    "Quómodo fiet istud, respóndens ait María, quia virum non cognósco? Angelus ad hæc:",
+    "Spíritus sanctus supervéniet in te, Et virtus Altíssimi obumbrábit tibi.",
+    [
+     "Ideóque quod nascétur ex te Sanctum vocábitur Fílius Dei."
+    ],
+    [
+     "Spíritus sanctus.",
+     "Et virtus Altíssimi obumbrábit tibi."
+    ]
+   ]
+  },
+  "al": [
+   "Emítte Agnum Dómine Dominatórem terræ.",
+   "De Petra desérti ad montem fíliæ Sion."
+  ],
+  "note": "Lent form of the Octave day, read from the page images (v1 pdf 1115 R - 1118). Antiphons, psalms and versicles of the three Nocturns as on the feast (s_marapr.json 'Annuntiátio B. M. Virg.'); the III Nocturn lessons are the Homily of the occurring Feria (not printed here), with the responsories vij-ix printed. Printed as on the page: R. iv 'Virgo María quod' (no comma) and short repeat '— Ut benedícta dicáris.'; R. ij 'concípies et páries' (no comma); lesson iv 'Quam ob rem, Creátor' (comma) and 'nequítia' accented; R. ix 'Et virtus' with capital E; 'Propter', 'Non', 'Transite', 'Jam', 'Hodierna', 'Hodie' small capitals (written unaccented).",
+  "not_ok": []
  }
 }
