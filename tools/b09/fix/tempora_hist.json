@@ -1532,6 +1532,68 @@
    "not_ok": [
     "Lectio iij 'ad hanc mensam': the n of 'mensam' is broken in the print (shows as two dots); written 'mensam'. Needs a look at the printed page."
    ]
+  },
+  "pent65": {
+   "pages": "v2 pdf 279-280 (book p. 197-198)",
+   "title": "Feria Tertia infra Oct. Corp. Christi.",
+   "rubrics": [
+    "Benedictio Deus Pater omnípotens. cum duabus reliquis de secundo Nocturno."
+   ],
+   "mat": {
+    "nvr": [
+     [
+      "Cibávit eos ex ádipe fruménti, allelúia.",
+      "Et de petra, melle saturávit eos, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 14.",
+     "2": "Lectio ij.",
+     "3": "Ex Epístola sancti Cypriáni Epíscopi et Mártyris ad Cæcílium. (Lib. 2. Epist. 3. sub init.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Et quidam vir Lystris infírmus pédibus sedébat, claudus ex útero matris suæ, qui nunquam ambuláverat. Hic audívit Paulum loquéntem. Qui intúitus eum, et videns quia fidem habéret ut salvus fíeret, dixit magna voce: Surge super pedes tuos rectus. Et exsilívit, et ambulábat. Turbæ autem cum vidíssent quod fécerat Paulus, levavérunt vocem suam, Lycaónice dicéntes: Dii símiles facti homínibus, descendérunt ad nos. Et vocábant Bárnabam Jovem, Paulum vero Mercúrium: quóniam ipse erat dux verbi.",
+     "2": "Sacérdos quoque Jovis, qui erat ante civitátem, tauros, et corónas ante jánuas áfferens, cum pópulis volébat sacrificáre. Quod ubi audiérunt Apóstoli, Bárnabas et Paulus, conscíssis túnicis suis exsiliérunt in turbas clamántes, et dicéntes: Viri, quid hæc fácitis? et nos mortáles sumus, símiles vobis hómines, annuntiántes vobis ab his vanis convérti ad Deum vivum, qui fecit cælum et terram, et mare et ómnia quæ in eis sunt.",
+     "3": "In sacerdóte Melchísedech sacrifícii Domínici sacraméntum præfigurátum vidémus, secúndum quod Scriptúra divína testátur, et dicit: Et Melchísedech rex Salem prótulit panem, et vinum. Fuit autem sacérdos Dei summi, et benedíxit Abraham. Quod autem Melchísedech typum Christi portáret, declárat in Psalmis Spíritus sanctus, ex persóna Patris ad Fílium dicens: Ante lucíferum génui te: Tu es sacérdos in ætérnum secúndum órdinem Melchísedech. Qui ordo útique hic est de sacrifício illo véniens, et inde descéndens, quod Melchísedech sacérdos Dei summi fuit, quod panem et vinum óbtulit, quod Abraham benedíxit."
+    },
+    "resp": {
+     "1": [
+      "Panis, quem ego dabo, caro mea est pro mundi vita. Litigábant ergo Judæi, dicéntes:",
+      "Quómodo potest hic nobis dare carnem suam ad manducándum?",
+      [
+       "Locútus est pópulus contra Dóminum: Anima nostra náuseat super cibo isto levíssimo."
+      ],
+      [
+       "Quómodo potest hic.",
+       false
+      ]
+     ],
+     "2": [
+      "Cenántibus illis, accépit Jesus panem, et benedíxit ac fregit, dedítque discípulis suis, et ait:",
+      "Accipite, et comédite: hoc est corpus meum.",
+      [
+       "Dixérunt viri tabernáculi mei: Quis det de cárnibus ejus, ut saturémur?"
+      ],
+      [
+       "Accípite, et comédite.",
+       false
+      ]
+     ],
+     "3": [
+      "Accépit Jesus cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine:",
+      "Hoc fácite in meam commemoratiónem.",
+      [
+       "Memória memor ero, et tabéscet in me ánima mea."
+      ],
+      [
+       "Hoc fácite in meam commemoratiónem.",
+       "Hoc fácite in meam commemoratiónem."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 279-280 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. The three responsories are those of pent61, printed again here with small differences kept as printed: Resp. j 'Judæi, dicéntes' with a comma; Resp. iij repeats the whole 'Hoc fácite in meam commemoratiónem.' after the verse and after Glória. Drop-cap words Et, Sacérdos, In in small capitals; 'Sacérdos' written with the accent the book prints elsewhere. As printed: Resp. ij 'Accipite' without accent at the star but 'Accípite' in the repeat. Small raised dots between 'Domínici' and 'sacraméntum' and before Resp. iij are specks and are left out.",
+   "not_ok": []
   }
  },
  "hymns": {}
