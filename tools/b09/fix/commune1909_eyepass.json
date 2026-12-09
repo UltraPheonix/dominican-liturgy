@@ -2514,6 +2514,216 @@
     "Lectio vj (pdf 1415, right column): 'fi-dei' shows no accent over the fi ligature, while 'fí-dei' in Lectio iv has one; written 'fidei'."
    ],
    "note": "Begins in the lower half of pdf 1410 under a double rule and ends in the upper half of pdf 1419, whose running head already reads 'COMMUNE APOSTOLORUM TEMPORE PASCHALI'. Psalms are printed in full and are not retyped: Matins Ps 8, 18, 23 / 44, 45, 86 / 95, 96, 97. II Vespers psalms are by reference (Communi unius Virginis, pag. 96*). Each nocturn antiphon is printed after its psalm; no antiphon stands before the first psalm of a nocturn. No Prime section is printed. The hymn 'Hujus obténtu' is printed in full again at I Vespers (pdf 1411) and stored as its own hymn, because it differs from the printing on pag. 101*: here there is a comma after 'obténtu' and none after 'Patri'. The Lauds hymn 'Pia mater et húmilis' is printed in full for the first time here (lowercase 'mater'). Misprint kept: 'símilc' for 'símile' in Lectio vij (see not_ok). Kept as printed (checked at 12x-16x): Lectio vij 'visibilium' with no accent (the Virgin Martyr Common has 'visibílium'); 'Lectio ix' with no full stop; 'Lectio iv. Cap. 14' with no full stop; the None short responsory has no asterisk between 'Adjuvábit eam Deus' and 'Vultu suo' (a wider space only); the None capitulum has 'pulchritúdo, múlier timens Deum' where Lectio iij has 'pulchritúdo: múlier timens Dóminum'; Lectio iij ends 'Date ei de fructu mánuum suárum; et laudent' with a semicolon and no 'Tu autem'; ℟. iij has a capital 'Próspere' after a comma; the Matins invitatory has a comma after 'nostrum' but the Trium Lectionum invitatory has none, and there 'N.' is printed as a small raised N. In this Common the homily is divided differently from the Virgin Martyr Common: the Gospel text 'quem qui ínvenit homo abscóndit ... emit agrum illum' is inside Lectio vij, and Lectio viij begins 'Qua in re hoc quoque notándum est'. The Gospel at Lectio vij stops at 'in agro. Et réliqua.' Stray marks: a dot between 'Super' and 'Psalmos' (I Vespers); a tiny speck after 'fortem' and a speck over the u of 'procul' (I Vespers capitulum); a dot before 'est' at the start of the second line of Lectio ix; a low dot after 'spécies' in the 2nd Lauds antiphon. Tight spacing in the print: 'corda fidélium Deus' (Oratio), 'Aña.O', 'laudábitur.Date' (Lectio iij), 'succídat;parcórum quamdam pártuum' (Lectio v), 'abscóndito in agro com-' (Lectio vij), 'bene tibi erit. — Et laudent eam.' (℟. viij), 'mábit nomen, et super hanc mú-' (5th Lauds antiphon). First words in small capitals written with their usual accents: Mulíerem (I Vespers and Lauds capitula, Lectio j), Hujus, Glória (hymn), Tuórum, Exáudi, Gustávit, Fortitúdo, Agrum, Unde, Símilis, In (Gospel), Cælórum, Qua, Thesáurus, Pia, Te, Sit, Manum (Sext), Multæ (None)."
+  },
+  "Commune unius seu plurium Apostolorum Tempore Paschali": {
+   "pages": "v1 pdf 1419-1422 (book p. 113*-116*)",
+   "title": "COMMUNE SANCTORUM TEMPORE PASCHALI. COMMUNE UNIUS SEU PLURIUM APOSTOLORUM.",
+   "rubrics": [
+    "AD I. VESPERAS. Psalmus Laudáte púeri. cum ceteris, pag. 145.",
+    "AD MATUTINUM. Hymnus Exsúltet cælum láudibus., ut in j. Vesperis.",
+    "IN NOCTURNO. Super Psalmos sola Aña. Tristítia vestra, allelúia, vertétur in gáudium, allelúia.",
+    "Tres Psalmi et ℣. de Communi Apostolorum alterius Temporis secundum ordinem Nocturnorum, scilicet Dominica, Feria secunda et Feria quinta ex primo Nocturno; Feria tertia et Feria sexta ex secundo Nocturno; Feria quarta et Sabbato ex tertio Nocturno.",
+    "Idem ordo servetur in Benedictionibus ante Lectiones.",
+    "Ante Laudes ℣. Dedísti hereditátem, allelúia. ℟. Timéntibus nomen tuum Dómine, allelúia.",
+    "AD LAUDES ET PER HORAS ANTIPHONÆ. (1.) Sancti tui Dómine florébunt sicut lílium, allelúia: et sicut odor bálsami erunt ante te, allelúia. Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+    "Hymnus Ætérna Christi múnera: Duæ ultimæ Strophæ, pro Tempore ut in j. Vesperis, pag. 114*.",
+    "AD TERTIAM. Capitulum Jam non estis hóspites., ut in Laudibus.",
+    "AD II. VESPERAS. Psalmus Dixit Dóminus. cum ceteris de Communi Apostolorum alterius Temporis, pag. 34*.",
+    "Capitulum Jam non estis hóspites., Hymnus Exsúltet. et ℣. In omnem terram., ut in j. Vesperis, pag. 113* et pag. 114*."
+   ],
+   "v1": {
+    "ants": [
+     "Estóte fortes in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum, allelúia."
+    ],
+    "cap": [
+     "Ephes. 2.",
+     "Jam non estis hóspites et ádvenæ: sed estis cives sanctórum, et doméstici Dei: superædificáti super fundaméntum Apostolórum, et Prophetárum, ipso summo angulári lápide Christo Jesu."
+    ],
+    "resp": [
+     "Cándidi facti sunt Nazaræi ejus, allelúia: splendórem Deo dedérunt, allelúia:",
+     "Et sicut lac coaguláti sunt, Allelúia, allelúia.",
+     "In omnem terram exívit sonus eórum, et in fines orbis terræ verba eórum.",
+     "Et sicut lac.",
+     "Allelúia, allelúia."
+    ],
+    "hymn": "Exsúltet cælum láudibus (Tempore Paschali)",
+    "vr": [
+     "In omnem terram exívit sonus eórum, allelúia.",
+     "Et in fines orbis terræ verba eórum, allelúia."
+    ],
+    "magn": "Fíliæ Jerúsalem veníte, et vidéte Mártyrem cum coróna, qua coronávit eum Dóminus in die solemnitátis et lætítiæ, allelúia, allelúia."
+   },
+   "mat": {
+    "invit": "Exsúltent in Dómino Sancti * Allelúia.",
+    "hymn": "Exsúltet cælum láudibus (Tempore Paschali)",
+    "nants": [
+     "Tristítia vestra, allelúia, vertétur in gáudium, allelúia."
+    ],
+    "nvr": "Tres Psalmi et ℣. de Communi Apostolorum alterius Temporis secundum ordinem Nocturnorum (see rubrics).",
+    "lesson_heads": [
+     "Lessons not printed here."
+    ],
+    "resp": {
+     "1": [
+      "Virtúte magna reddébant Apóstoli",
+      "Testimónium resurrectiónis Jesu Christi Dómini nostri, allelúia, allelúia.",
+      [
+       "Repléti quidem Spíritu sancto loquebántur cum fidúcia verbum Dei."
+      ],
+      [
+       "Testimónium.",
+       false
+      ]
+     ],
+     "2": [
+      "Isti sunt agni novélli, qui annuntiavérunt, allelúia: modo venérunt ad fontes:",
+      "Repléti sunt claritáte, allelúia, allelúia.",
+      [
+       "In conspéctu Agni amícti stolis albis, et palmæ in mánibus eórum."
+      ],
+      [
+       "Repléti sunt.",
+       false
+      ]
+     ],
+     "3": [
+      "Cándidi facti sunt Nazaræi ejus, allelúia: splendórem Deo dedérunt, allelúia:",
+      "Et sicut lac coaguláti sunt, Allelúia, allelúia.",
+      [
+       "In omnem terram exívit sonus eórum, et in fines orbis terræ verba eórum."
+      ],
+      [
+       "Et sicut lac.",
+       "Allelúia, allelúia."
+      ]
+     ]
+    }
+   },
+   "laud": {
+    "ants": [
+     "Sancti tui Dómine florébunt sicut lílium, allelúia: et sicut odor bálsami erunt ante te, allelúia.",
+     "Sancti et justi in Dómino gaudéte, allelúia: vos elégit Deus in hereditátem sibi, allelúia.",
+     "In velaménto clamábunt Sancti tui Dómine, allelúia, allelúia, allelúia.",
+     "Spíritus et ánimæ justórum hymnum dícite Deo nostro, allelúia, allelúia.",
+     "In cæléstibus regnis Sanctórum habitátio est, allelúia: et in ætérnum réquies eórum, allelúia."
+    ],
+    "cap": [
+     "Ephes. 2.",
+     "Jam non estis hóspites, et ádvenæ: sed estis cives sanctórum, et doméstici Dei: superædificáti super fundaméntum Apostolórum, et Prophetárum, ipso summo angulári lápide Christo Jesu."
+    ],
+    "hymn": "Ætérna Christi múnera (Tempore Paschali)",
+    "vr": [
+     "Annuntiavérunt ópera Dei, allelúia.",
+     "Et facta ejus intellexérunt, allelúia."
+    ],
+    "bened": "Lux perpétua lucébit Sanctis tuis Dómine, allelúia, et ætérnitas témporum, allelúia, allelúia, allelúia."
+   },
+   "terce": {
+    "cap": "Jam non estis hóspites., ut in Laudibus.",
+    "resp": [
+     "In omnem terram exívit sonus eórum,",
+     "Allelúia, allelúia.",
+     "Et in fines orbis terræ verba eórum.",
+     "Allelúia.",
+     "In omnem."
+    ],
+    "vr": [
+     "Constítues eos príncipes super omnem terram, allelúia.",
+     "Mémores erunt nóminis tui Dómine, allelúia."
+    ]
+   },
+   "sext": {
+    "cap": [
+     "Act. 5.",
+     "Per manus autem Apostolórum fiébant signa et prodígia multa in plebe."
+    ],
+    "resp": [
+     "Constítues eos príncipes super omnem terram,",
+     "Allelúia, allelúia.",
+     "Mémores erunt nóminis tui Dómine.",
+     "Allelúia.",
+     "Constítues eos."
+    ],
+    "vr": [
+     "Nimis honoráti sunt amíci tui Deus, allelúia.",
+     "Nimis confortátus est principátus eórum, allelúia."
+    ]
+   },
+   "none": {
+    "cap": [
+     "Act. 5.",
+     "Ibant Apóstoli gaudéntes a conspéctu concílii, quóniam digni hábiti sunt pro nómine Jesu contuméliam pati."
+    ],
+    "resp": [
+     "Nimis honoráti sunt amíci tui Deus,",
+     "Allelúia, allelúia.",
+     "Nimis confortátus est principátus eórum.",
+     "Allelúia.",
+     "Nimis honoráti sunt."
+    ],
+    "vr": [
+     "Annuntiavérunt ópera Dei, allelúia.",
+     "Et facta ejus intellexérunt, allelúia."
+    ]
+   },
+   "v2": {
+    "ants": [
+     "Sancti tui Dómine florébunt sicut lílium, allelúia: et sicut odor bálsami erunt ante te, allelúia."
+    ],
+    "cap": "Jam non estis hóspites., ut in j. Vesperis, pag. 113*.",
+    "hymn": "Exsúltet cælum láudibus (Tempore Paschali)",
+    "vr": "In omnem terram., ut in j. Vesperis, pag. 114*.",
+    "magn": "In civitáte Dómini clare sonant júgiter órgana Sanctórum: ibi Angeli et Archángeli hymnum decántant ante thronum Dei, allelúia."
+   },
+   "oratio": [],
+   "not_ok": [],
+   "note": "Starts under a double rule in the lower half of pdf 1419 with the section title 'COMMUNE SANCTORUM TEMPORE PASCHALI.' No prayer is printed for this Common. Matins has one antiphon over the three psalms and no lessons; psalms, versicle and blessings come from the Common of Apostles of the other season by weekday (rubrics). The Exsúltet cælum láudibus printed here differs from the one in the Common of Apostles (pdf 1332 on): no comma after 'láudibus', a colon after 'sólvitis', no comma after 'Salus', a colon after 'ómnium', and it ends with the two Paschal stanza pairs (Tempore Resurrectionis / Tempore Ascensionis) in place of 'Deo Patri sit glória'. So it has its own key. The Ætérna Christi múnera printed here has no comma after 'Fílius' (the other printing has one) and gives four stanzas, then the rubric that the last two stanzas are as at I Vespers, pag. 114*; it has its own key with the rubric line kept. The I Vespers capitulum has no comma after 'hóspites'; the Lauds capitulum has 'hóspites, et ádvenæ' (both zoomed). Matins ℟ iij repeats the I Vespers responsory word for word. In the Little Hours' responsories the full first line is repeated before the ℣. ('Allelúia, allelúia. In omnem.'), as printed. The II Vespers capitulum, hymn and versicle are by reference to pag. 113* and 114*. First words in small capitals written with their usual accents: Jam (both capitula), Exsúltet, Vos, Qui, Quorum, Ut, Quæsumus, Glória (twice), Tu, Ætérna, Ecclesiárum, Devóta, In (his), Per, Ibant. Zoomed: exívit (℟ at I Vespers, ℣ at I Vespers, Terce ℟), Audíte (accent clear here), ímpetu, Spíritu, sídera, Fíliæ, veníte, Exsúltent, amícti, prodígia (accent before the line break), concílii, júgiter. 'solemnitátis' is split 'sol-emnitátis' across the line."
+  },
+  "Commune unius Evangelistæ Tempore Paschali": {
+   "pages": "v1 pdf 1422 (book p. 116*)",
+   "title": "COMMUNE UNIUS EVANGELISTÆ. (Tempore Paschali)",
+   "rubrics": [
+    "Omnia fiant ut in Communi Apostolorum Temporis Paschalis, pag. 113* et sequentibus, præter hæc tria Capitula.",
+    "AD UTRASQUE VESPERAS, LAUDES ET TERTIAM. Capitulum. Eccli. 15. Qui timet Deum."
+   ],
+   "v1": {
+    "cap": [
+     "Eccli. 15.",
+     "Qui timet Deum fáciet bona: et qui cóntinens est justitiæ apprehéndet illam, et obviábit illi quasi mater honorificáta."
+    ]
+   },
+   "laud": {
+    "cap": [
+     "Eccli. 15.",
+     "Qui timet Deum fáciet bona: et qui cóntinens est justitiæ apprehéndet illam, et obviábit illi quasi mater honorificáta."
+    ]
+   },
+   "terce": {
+    "cap": "Qui timet Deum. (ut ad Vesperas et Laudes)"
+   },
+   "sext": {
+    "cap": [
+     "Eccli. 15.",
+     "Cibávit illum Dóminus pane vitæ et intelléctus, et aqua sapiéntiæ salutáris potávit illum."
+    ]
+   },
+   "none": {
+    "cap": [
+     "Eccli. 15.",
+     "In médio ecclésiæ apéruit os ejus, et implévit eum Dóminus spíritu sapiéntiæ et intelléctus, et stolam glóriæ índuit eum."
+    ]
+   },
+   "v2": {
+    "cap": [
+     "Eccli. 15.",
+     "Qui timet Deum fáciet bona: et qui cóntinens est justitiæ apprehéndet illam, et obviábit illi quasi mater honorificáta."
+    ]
+   },
+   "oratio": [],
+   "not_ok": [
+    "Capitulum Qui timet Deum (Vespers, Lauds, Terce): 'justitiæ' — the top of the first i is hidden under the tail of the drop-cap Q, so whether it carries an accent cannot be read (written without one)."
+   ],
+   "note": "Printed in the right column of pdf 1422 under a double rule, titled 'COMMUNE / UNIUS EVANGELISTÆ.' Everything else is as in the Paschal Common of Apostles. First words in small capitals written with their usual accents: Qui, Cibávit, In. Zoomed: fáciet, cóntinens, apprehéndet, sapiéntiæ, potávit, spíritu, índuit."
   }
  },
  "hymns": {
@@ -2530,6 +2740,8 @@
   "Virginis Proles, opiféxque matris (non Martyris)": "Virginis Proles, opiféxque matris,\nVirgo quem gessit, peperítque Virgo,\nVírginis festum cánimus beátæ,\nAccipe votum.\n\nHujus obténtu, Deus alme nostris\nParce jam culpis, vítia remíttens:\nQuo tibi puri resonémus almum\nPéctoris hymnum.\n\nGlória Patri, genitæque Proli,\nEt tibi compar utriúsque semper\nSpíritus alme, Deus unus, omni\nTémpore sæcli. Amen.",
   "Hujus obténtu Deus alme nostris": "Hujus obténtu Deus alme nostris\nParce jam culpis, vítia remíttens:\nQuo tibi puri resonémus almum\nPéctoris hymnum.\n\nGlória Patri, genitæque Proli,\nEt tibi compar utriúsque semper\nSpíritus alme, Deus unus, omni\nTémpore sæcli. Amen.",
   "Hujus obténtu, Deus alme nostris (nec Virginis nec Martyris)": "Hujus obténtu, Deus alme nostris\nParce jam culpis, vítia remíttens:\nQuo tibi puri resonémus almum\nPéctoris hymnum.\n\nGlória Patri genitæque Proli,\nEt tibi compar utriúsque semper\nSpíritus alme, Deus unus, omni\nTémpore sæcli. Amen.",
-  "Pia mater et húmilis": "Pia mater et húmilis,\nNatúræ memor frágilis,\nIn hujus vitæ flúctibus\nNos rege tuis précibus.\n\nTe deprecámur, lárgius\nNostris adáuge sénsibus\nNescíre prorsus ómnia\nCorruptiónis vúlnera.\n\nSit Christe rex piíssime\nTibi Patríque glória,\nCum Spíritu Paráclito,\nIn sempitérna sæcula. Amen."
+  "Pia mater et húmilis": "Pia mater et húmilis,\nNatúræ memor frágilis,\nIn hujus vitæ flúctibus\nNos rege tuis précibus.\n\nTe deprecámur, lárgius\nNostris adáuge sénsibus\nNescíre prorsus ómnia\nCorruptiónis vúlnera.\n\nSit Christe rex piíssime\nTibi Patríque glória,\nCum Spíritu Paráclito,\nIn sempitérna sæcula. Amen.",
+  "Exsúltet cælum láudibus (Tempore Paschali)": "Exsúltet cælum láudibus\nResúltet terra gáudiis:\nApostolórum glóriam\nSacra canunt solémnia.\n\nVos sæcli justi júdices\nEt vera mundi lúmina\nVotis precámur córdium,\nAudíte preces súpplicum.\n\nQui cælum verbo cláuditis,\nSerásque ejus sólvitis:\nNos a peccátis ómnibus\nSólvite jussu, quæsumus.\n\nQuorum præcépto súbditur\nSalus et languor ómnium:\nSanáte ægros móribus,\nNos reddéntes virtútibus.\n\nUt cum Judex advénerit\nChristus in fine sæculi,\nNos sempitérni gáudii\nFáciat esse cómpotes.\n\n¶ Tempore Resurrectionis:\n\nQuæsumus, Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\nGlória tibi Dómine,\nQui surrexísti a mórtuis\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\n\n¶ Tempore Ascensionis:\n\nTu esto nostrum gáudium,\nQui es futúrus præmium:\nSit nostra in te glória,\nPer cuncta semper sæcula.\n\nGlória tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.",
+  "Ætérna Christi múnera (Tempore Paschali)": "Ætérna Christi múnera\nApostolórum glóriam,\nLaudes feréntes débitas,\nLætis canámus méntibus.\n\nEcclesiárum príncipes,\nBelli triumpháles duces,\nCæléstis aulæ mílites,\nEt vera mundi lúmina.\n\nDevóta sanctórum fides,\nInvícta spes credéntium,\nPerfécta Christi cáritas\nMundi triúmphat príncipem.\n\nIn his patérna glória,\nIn his volúntas Spíritus,\nExsúltat in his Fílius\nCælum replétur gáudiis.\n\nDuæ ultimæ Strophæ, pro Tempore ut in j. Vesperis, pag. 114*."
  }
 }
