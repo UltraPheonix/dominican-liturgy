@@ -1,0 +1,319 @@
+{
+ "_about": "Eye pass of the 1909 Sanctorale, October-November (helper saints-b2, 2026-12-10). Same format and extra keys as s_marapr.json / s_julsep.json; read from the page images /tmp/b09/b2.pdf (vol 2). Spelling as printed: æ unaccented, small-capital words and fi/ffi ligatures unaccented unless printed; misprints kept and named in note. An oratio already in h00/h01.json is not repeated. Keys = calendar1909.txt titles.",
+ "SS. Eustáchii et Sociórum MM.": {
+  "pages": "v2 pdf 922-923 (book pp. 839-841)",
+  "lessons": {
+   "4": "Eustachius, qui et Plácidus, génere, ópibus et militári glória inter Romános insígnis, sub Trajáno imperatóre Magístri mílitum títulum méruit. Cum vero sese aliquándo in venatióne exercéret, ac fugiéntem miræ magnitúdinis cervum insequerétur, vidit repénte inter consisténtis feræ córnua excélsam atque fulgéntem Christi Dómini e cruce pendéntis imáginem. Cujus voce ad immortális vitæ prædam invitátus, una cum uxóre Theopísta ac duóbus párvulis filiis Agápito et Theopísto, christiánæ milítiæ nomen dedit.",
+   "5": "Mox ad visiónis prístinæ locum, sicut ei Dóminus præcéperat, regréssus, illum prænuntiántem audívit quanta sibi deínceps pro ejus glória perferénda essent. Quocírca incredíbiles calamitátes mira patiéntia perpéssus, brevi in summam egestátem redáctus est. Cumque clam se subdúcere cogerétur, in itínere cónjugem primum, deínde étiam líberos sibi miserabíliter eréptos ingémuit. Tantis obvolútus ærúmnis, in regióne longínqua víllicum agens longo témpore delítuit: donec cælésti voce recreátus, ac nova occasióne a Trajáno conquisítus, iterum bello præfícitur.",
+   "6": "Illa in expeditióne, líberis simul cum uxóre insperáto recéptis, victor Urbem ingénti ómnium gratulatióne ingréditur. Sed paulo post inánibus diis pro parta victória sacrificáre jussus, constantíssime rénuit. Cumque váriis ártibus ad Christi fidem ejurándam frustra tentarétur, una cum uxóre et líberis leónibus objícitur. Horum mansuetúdine concitátus imperátor, æneum in taurum, subjéctis flammis candéntem, eos immítti jubet, ubi divínis in láudibus consummáto martyrio, duodécimo Kaléndas Octóbris ad sempitérnam felicitátem convolárunt. Quorum illæsa córpora, religióse a fidélibus sepúlta, póstmodum ad ecclésiam eórum nómine eréctam honorifice transláta sunt."
+  },
+  "note": "Read from the page images. Oratio and the Memoria of S. Remigius (in j. Vesperis et Laudibus) are in h00.json. III Nocturn: 'Homilia in Evangelium Descéndens Jesus de monte. de Communi plurimorum Martyrum, pag. 65*.' As printed: lesson iv 'aliquándoin' run together (separated here), 'filiis' (fi ligature) unaccented, 'Magístri' capital M; lesson v 'iterum' unaccented, 'præfícitur' with a damaged r; lesson vj 'honorifice' unaccented (across a line break); 'Eustachius', 'Mox', 'Illa' small capitals.",
+  "not_ok": []
+ },
+ "SS. Angelórum Custódum": {
+  "pages": "v2 pdf 923-934 (book pp. 841-852)",
+  "title": "DIE II. OCTOBRIS. SS. ANGELORUM CUSTODUM. TOTUM DUPLEX.",
+  "v1.ant": "Angelis suis Deus mandávit de te, ut custódiant te in ómnibus viis tuis.",
+  "v1.cap": [
+   "Exodi 23.",
+   "Ecce ego mittam Angelum meum, qui præcédat te, et custódiat in via, et introdúcat in locum quem parávi. Obsérva eum, et audi vocem ejus."
+  ],
+  "v1.resp": [
+   "In conspéctu géntium nolíte timére: vos enim in córdibus vestris adoráte et timéte Dóminum:",
+   "Angelus enim ejus vobíscum est.",
+   "Stetit Angelus juxta aram templi, habens thuríbulum áureum in manu sua.",
+   "Angelus.",
+   "Angelus."
+  ],
+  "v1.hymn": [
+   "Custodes hóminum psállimus Angelos, / Natúræ frágili quos Pater áddidit / Cæléstis cómites, insidiántibus / Ne succúmberet hóstibus.",
+   "Nam, quod corrúerit próditor ángelus, / Concéssis mérito pulsus honóribus, / Ardens invídia péllere nítitur / Quos cælo Deus ádvocat.",
+   "Huc Custos ígitur pérvigil ádvola, / Avértens pátria de tibi crédita / Tam morbos ánimi quam requiéscere / Quidquid non sinit íncolas.",
+   "Sanctæ sit Tríadi laus pia júgiter, / Cujus perpétuo númine máchina / Triplex hæc régitur, cujus in ómnia / Regnat glória sæcula. Amen."
+  ],
+  "v1.vr": [
+   "In conspéctu Angelórum psallam tibi Deus meus.",
+   "Adorábo ad templum sanctum tuum, et confitébor nómini tuo."
+  ],
+  "v1.magn": "Omnes sunt administratórii Spíritus, in ministérium missi, propter eos qui hereditátem cápiunt salútis.",
+  "oratio": "Deus, qui ineffábili providéntia sanctos Angelos tuos ad nostram custódiam míttere dignáris: largíre supplícibus tuis et eórum semper protectióne deféndi, et ætérna societáte gaudére. Per Dóminum.",
+  "comm": [
+   {
+    "title": "Memoria de Octava S. Michaelis in Vesperis",
+    "rubric": "¶ Si festum SS. Angelorum propria die, idest secunda Octobris, celebretur, Memoria de Octava S. Michaelis in utrisque Vesperis et Laudibus fiat ut infra suis locis notatum est:",
+    "ant": "Archángeli Michaélis interventióne suffúlti, te Dómine deprecámur ut quos honóre proséquimur contingámus et mente, allelúia.",
+    "vr": [
+     "Stetit Angelus juxta aram templi.",
+     "Habens thuríbulum áureum in manu sua."
+    ],
+    "oratio": "Deus, qui miro órdine Angelórum ministéria hominúmque dispénsas, concéde propítius: ut a quibus tibi ministrántibus in cælo semper assístitur, ab his in terra vita nostra muniátur. Per Dóminum."
+   },
+   {
+    "title": "Ad Memoriam de Octava S. Michaelis in Laudibus",
+    "ant": "Factum est siléntium in cælo, dum draco committeret bellum: et Míchael pugnávit cum eo, et fecit victóriam, allelúia.",
+    "vr": [
+     "In conspéctu Angelórum psallam tibi Deus meus.",
+     "Adorábo ad templum sanctum tuum, et confitébor nómini tuo."
+    ],
+    "oratio": "Deus, qui miro órdine Angelórum ministéria hominúmque dispénsas, concéde propítius: ut a quibus tibi ministrántibus in cælo semper assístitur, ab his in terra vita nostra muniátur. Per Dóminum."
+   },
+   {
+    "title": "Ad Memoriam de Octava S. Michaelis in ii. Vesperis",
+    "ant": "Archángeli Michaélis interventióne suffúlti, te Dómine deprecámur ut quos honóre proséquimur contingámus et mente, allelúia.",
+    "vr": [
+     "Stetit Angelus juxta aram templi.",
+     "Habens thuríbulum áureum in manu sua."
+    ],
+    "oratio": "Deus, qui miro órdine Angelórum ministéria hominúmque dispénsas, concéde propítius: ut a quibus tibi ministrántibus in cælo semper assístitur, ab his in terra vita nostra muniátur. Per Dóminum."
+   }
+  ],
+  "mat.invit": "Regem Angelórum Dóminum * Veníte adorémus.",
+  "mat.hymn": "Custodes hóminum. ut in j. Vesperis",
+  "psalms": [
+   [
+    8,
+    10,
+    14
+   ],
+   [
+    18,
+    23,
+    33
+   ],
+   [
+    95,
+    96,
+    102
+   ]
+  ],
+  "mat.nants": [
+   [
+    "Dóminus Deus cæli et terræ, ipse mittet Angelum suum coram te.",
+    "Deus meus misit Angelum suum, et conclúsit ora leónum, et non nocuérunt mihi.",
+    "Bene ambulétis, et Dóminus sit in itínere vestro, et Angelus ejus comitétur vobíscum."
+   ],
+   [
+    "Cum essem vobíscum, per voluntátem Dei eram: ipsum benedícite, et cantáte ei.",
+    "Tollens se Angelus Dómini, qui præcedébat castra Israel, ábiit post eos.",
+    "Immíttet Angelus Dómini in circúitu timéntium eum: et erípiet eos."
+   ],
+   [
+    "Misit Dóminus Angelum suum, qui percússit omnem virum robústum, et bellatórem, et príncipem exércitus regis Assyriórum.",
+    "Adoráte Dóminum omnes Angeli ejus: audívit, et lætáta est Sion.",
+    "Benedícite Dómino omnes Angeli ejus: poténtes virtúte, faciéntes verbum illíus, ad audiéndam vocem sermónum ejus."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Stetit Angelus juxta aram templi.",
+    "Habens thuríbulum áureum in manu sua."
+   ],
+   [
+    "Ascéndit fumus arómatum in conspéctu Dómini.",
+    "De manu Angeli."
+   ],
+   [
+    "In conspéctu Angelórum psallam tibi Deus meus.",
+    "Adorábo ad templum sanctum tuum, et confitébor nómini tuo."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "De libro Exodi. Lectio j. Cap. 23.",
+   "2": "Ex Zacharía Prophéta. Lectio ij. Cap. 1.",
+   "3": "Lectio iij. Cap. 2.",
+   "4": "Sermo sancti Bernárdi Abbátis. (In Ps. Qui hábitat. Serm. 12.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 18.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "lessons": {
+   "1": "Ecce ego mittam Angelum meum, qui præcédat te, et custódiat in via, et introdúcat in locum quem parávi. Obsérva eum, et audi vocem ejus, nec contemnéndum putes: quia non dimíttet cum peccáveris, et est nomen meum in illo. Quod si audíeris vocem ejus, et féceris ómnia quæ loquor, inimícus ero inimícis tuis, et afflígam affligéntes te. Præcedétque te Angelus meus.",
+   "2": "Factum est verbum Dómini ad Zacharíam fílium Barachíæ, filii Addo, prophétam, dicens: Vidi per noctem, et ecce vir ascéndens super equum rufum, et ipse stabat inter myrtéta, quæ erant in profúndo: et post eum equi rufi, várii et albi. Et dixi: Quid sunt isti, Dómine mi? Et dixit ad me Angelus, qui loquebátur in me: Ego osténdam tibi quid sint hæc. Et respóndit vir, qui stabat inter myrtéta, et dixit: Isti sunt, quos misit Dóminus ut perámbulent terram.",
+   "3": "Et levávi óculos meos, et vidi: et ecce vir, et in manu ejus funículus mensórum. Et dixi: Quo tu vadis? Et dixit ad me: Ut métiar Jerúsalem, et vídeam quanta sit latitúdo ejus, et quanta longitúdo ejus. Et ecce Angelus, qui loquebátur in me, egrediebátur, et Angelus álius egrediebátur in occúrsum ejus. Et dixit ad eum: Curre, lóquere ad púerum istum dicens: Absque muro habitábitur Jerúsalem præ multitúdine hóminum, et jumentórum in médio ejus. Et ego ero ei, ait Dóminus, murus ignis in circúitu: et in glória ero in médio ejus.",
+   "4": "Angelis suis mandávit de te. Mira dignátio, et vere magna diléctio caritátis. Quis enim, quibus, de quo, quid mandávit? Studióse considerémus, fratres, diligénter commendémus memóriæ hoc tam grande mandátum. Quis enim mandávit? cujus sunt Angeli? cujus mandátis obtémperant? cujus obédiunt voluntáti? Nempe Angelis suis mandávit de te, ut custódiant te in ómnibus viis tuis: nec cunctántur, quin étiam in mánibus tollant te. Summa ergo Majéstas mandávit Angelis, et Angelis suis mandávit. Illis útique sublímibus, tam beátis, tam próxime sibi cohæréntibus et vere domésticis Dei mandávit de te.",
+   "5": "Sed quid, putas, mandávit de te? Ut custódiant te. Quantam tibi debet hoc verbum inférre reveréntiam, afférre devotiónem, conférre fidúciam! Reveréntiam pro præséntia, devotiónem pro benevoléntia, fidúciam pro custódia. Caute ámbula, ut vidélicet cui adsunt Angeli, sicut eis mandátum est, in ómnibus viis tuis. In quovis diversório, in quovis ángulo, Angelo tuo reveréntiam habe. Tu ne áudeas illo præsénte, quod vidénte me non audéres. An præséntem esse dúbitas, quem non vides? Si fidem cónsulas, ea tibi angélicam probat præséntiam non deésse.",
+   "6": "Adsunt ígitur Angeli, et adsunt tibi, non modo tecum, sed étiam pro te. Adsunt, ut prótegant: adsunt, ut prosint. Quid sub tantis custódibus timeámus? Nec superári, nec sedúci, minus autem sedúcere possunt, qui custódiunt nos in ómnibus viis nostris. Fidéles sunt, prudéntes sunt, poténtes sunt: quid trepidámus? Tantum sequámur eos, adhæreámus eis, et in protectióne Dei cæli commorémur. Quóties ergo gravíssima cérnitur urgére tentátio, et tribulátio véhemens imminére, ínvoca Custódem tuum, ductórem tuum, adjutórem tuum in opportunitátibus, in tribulatióne. Incláma eum, et dic: Dómine salva nos, perímus.",
+   "7": "Nonnisi revérsos in natúram puerórum introíre regnum cælórum Dóminus docet: id est per simplicitátem puerílem vítia córporum nostrórum animæque revocánda. Púeros autem, credéntes omnes per audiéntiæ fidem nuncupávit. Hi enim patrem sequúntur, matrem amant, próximo velle malum nésciunt, curam opum négligunt: non insoléscunt, non odérunt, non mentiúntur, dictis credunt, et quod áudiunt verum habent. Reverténdum ígitur est ad simplicitátem infántium: quia in ea collocáti, spéciem humilitátis Domínicæ circumferémus.",
+   "8": "Væ huic mundo a scándalis. Humílitas Passiónis, scándalum mundo est. In hoc enim máxime ignorántia detinétur humána, quod sub deformitáte Crucis, ætérnæ glóriæ Dóminum nóluit accípere. Et quid mundo tam periculósum quam non recepísse Christum? Ideo vero necésse esse ait veníre scándala: quia, ad sacraméntum reddéndæ nobis æternitátis, omnis in eo Passiónis humílitas esset explénda.",
+   "9": "Videte ne contemnátis unum de pusíllis istis, qui credunt in me. Arctíssimum vínculum mútui amóris impósuit, ad eos præcípue, qui vere in Dómino credidíssent. Pusillórum enim Angeli quotídie Deum vident: quia Fílius hóminis venit salváre quæ pérdita sunt. Ergo et Fílius hóminis salvat, et Deum Angeli vident, et Angeli pusillórum præsunt fidélium oratiónibus. Præésse Angelos absolúta auctóritas est. Salvatórum ígitur per Christum oratiónes Angeli quotídie Deo ófferunt. Ergo periculóse ille contémnitur, cujus desidéria ac postulatiónes ad ætérnum et invisíbilem Deum ambitióso Angelórum famulátu ac ministério pervehúntur."
+  },
+  "resp": {
+   "1": [
+    "Angelis suis Deus mandávit de te: ut custódiant te in ómnibus viis tuis.",
+    "In mánibus portábunt te: ne unquam offéndas ad lápidem pedem tuum.",
+    [
+     "Míllia míllium ministrábant ei, et décies míllies centéna míllia assistébant ei."
+    ],
+    [
+     "In mánibus portábunt te: ne unquam.",
+     false
+    ]
+   ],
+   "2": [
+    "Respóndit Angelus Dómini, et dixit: Dómine exercítuum",
+    "Usquequo tu non miseréberis Jerúsalem et úrbium Juda, quibus irátus es?",
+    [
+     "Iste enim septuagésimus annus est."
+    ],
+    [
+     "Usquequo.",
+     false
+    ]
+   ],
+   "3": [
+    "In conspéctu géntium nolíte timére: vos enim in córdibus vestris adoráte et timéte Dóminum:",
+    "Angelus enim ejus vobíscum est.",
+    [
+     "Stetit Angelus juxta aram templi, habens thuríbulum áureum in manu sua."
+    ],
+    [
+     "Angelus enim ejus vobíscum est.",
+     "Angelus enim ejus vobíscum est."
+    ]
+   ],
+   "4": [
+    "Vivit ipse Dóminus,",
+    "Quóniam custodívit me Angelus ejus et hinc eúntem, et ibi commorántem, et inde huc reverténtem.",
+    [
+     "Et non permísit me Dóminus ancíllam suam coinquinári."
+    ],
+    [
+     "Quóniam custodívit me Angelus ejus, et.",
+     false
+    ]
+   ],
+   "5": [
+    "Angelus Dómini descéndit cum Azaría et sóciis ejus in fornácem: et excússit flammam ignis de fornáce,",
+    "Et non tétigit eos omníno ignis neque contristávit.",
+    [
+     "Benedíctus Deus eórum, qui misit Angelum suum, et éruit servos suos, qui credidérunt in eum."
+    ],
+    [
+     "Et non tétigit eos.",
+     false
+    ]
+   ],
+   "6": [
+    "In omni tribulatióne eórum non est tribulátus,",
+    "Et Angelus faciéi ejus salvávit eos.",
+    [
+     "In dilectióne sua et indulgéntia sua ipse redémit eos, et portávit eos, et elevávit eos cunctis diébus sæculi."
+    ],
+    [
+     "Et Angelus faciéi ejus.",
+     "Et Angelus faciéi ejus."
+    ]
+   ],
+   "7": [
+    "Machabæus, et qui cum eo erant, cognoscéntes expugnári præsídia,",
+    "Cum fletu et lácrimis rogábant Dóminum, et omnis turba simul, ut bonum Angelum mítteret ad salútem Israel.",
+    [
+     "Cum páriter prompto ánimo procéderent, Jerosólymis appáruit præcédens eos eques in veste cándida."
+    ],
+    [
+     "Cum fletu.",
+     false
+    ]
+   ],
+   "8": [
+    "Tu Dómine, qui misísti Angelum tuum sub Ezechía rege Juda, et interfecísti de castris Sennácherib centum octogínta quinque míllia:",
+    "Et nunc dominátor cælórum mitte Angelum tuum bonum ante nos, in timóre et tremóre magnitúdinis bráchii tui.",
+    [
+     "Ut métuant qui cum blasphémia véniunt advérsus sanctum pópulum tuum."
+    ],
+    [
+     "Et nunc.",
+     false
+    ]
+   ],
+   "9": [
+    "In conspéctu Angelórum psallam tibi, et adorábo ad templum sanctum tuum,",
+    "Et confitébor nómini tuo Dómine.",
+    [
+     "Deus meus es tu, et confitébor tibi: Deus meus es tu, et exaltábo te."
+    ],
+    [
+     "Et confitébor.",
+     "Et confitébor."
+    ]
+   ]
+  },
+  "gospel7": "In illo témpore: Accessérunt discípuli ad Jesum, dicéntes: Quis putas major est in regno cælórum? Et réliqua.",
+  "homily7": "Homilía sancti Hilárii Epíscopi. (Comment. in Matth. cap. 18.)",
+  "al": [
+   "Muro inexpugnábili protectiónis tuæ custódi nos Angele Dei.",
+   "Et armis tuæ poténtiæ prótege nos semper."
+  ],
+  "laud.ant": [
+   "Angelis suis Deus mandávit de te, ut custódiant te in ómnibus viis tuis.",
+   "Laudémus Dóminum, quem laudant Angeli, cui Chérubim et Séraphim Sanctus, Sanctus, Sanctus proclámant.",
+   "Angeli eórum semper vident fáciem Patris mei, qui est in cælis.",
+   "Benedíctus Deus, qui misit Angelum suum, et éruit servos suos, qui credidérunt in eum.",
+   "Laudáte Deum omnes Angeli ejus: laudáte eum omnes Virtútes ejus."
+  ],
+  "laud.cap": [
+   "Exodi 23.",
+   "Ecce ego mittam Angelum meum, qui præcédat te, et custódiat in via, et introdúcat in locum quem parávi. Obsérva eum, et audi vocem ejus."
+  ],
+  "laud.hymn": [
+   "Orbis Patrátor óptime, / Qui quidquid est poténtia / Magna creásti, nec regis / Minóre providéntia:",
+   "Adesto supplicántium / Tibi reórum cœtui, / Lucísque sub crepúsculum / Lucem novam da méntibus:",
+   "Tuúsque nobis Angelus / Eléctus ad custódiam / Hic adsit, a contágio / Ut críminum nos prótegat:",
+   "Nobis dracónis æmuli / Versútias extérminet, / Ne rete frauduléntiæ / Incáuta nectat péctora.",
+   "Metum repéllat hóstium / Nostris procul de fínibus: / Pacem procúret cívium, / Fugétque pestiléntiam.",
+   "Deo Patri sit glória, / Qui quos redémit Fílius, / Et sanctus unxit Spíritus, / Per Angelos custódiat. Amen."
+  ],
+  "laud.hymn_rubric": "¶ Infra Octavam SS. Rosarii, ante ultimam Stropham Deo Patri., dicatur sequens: Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+  "laud.vr": [
+   "Adoráte Deum.",
+   "Omnes Angeli ejus."
+  ],
+  "laud.bened": "Revérsus est Angelus, qui loquebátur in me, et suscitávit me, quasi virum qui suscitátur a somno suo.",
+  "tert": {
+   "rubric": "Capitulum Ecce ego mittam., ut in Laudibus.",
+   "rb": [
+    "Stetit Angelus juxta aram templi, * Allelúia, allelúia. Stetit. V. Habens thuríbulum áureum in manu sua. Allelúia. Glória. Stetit."
+   ],
+   "vr": [
+    "Ascéndit fumus arómatum in conspéctu Dómini.",
+    "De manu Angeli."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Exodi 23.",
+    "Nec contemnéndum putes: quia non dimíttet cum peccáveris, et est nomen meum in illo."
+   ],
+   "rb": [
+    "Ascéndit fumus arómatum in conspéctu Dómini, * Allelúia, allelúia. Ascéndit. V. De manu Angeli. Allelúia. Glória. Ascéndit."
+   ],
+   "vr": [
+    "In conspéctu Angelórum psallam tibi Deus meus.",
+    "Adorábo ad templum sanctum tuum, et confitébor nómini tuo."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Exodi 23.",
+    "Si audíeris vocem ejus, et féceris ómnia quæ loquor, inimícus ero inimícis tuis, et afflígam affligéntes te: præcedétque te Angelus meus."
+   ],
+   "rb": [
+    "In conspéctu Angelórum psallam tibi Deus meus, * Allelúia, allelúia. In conspéctu. V. Adorábo ad templum sanctum tuum, et confitébor nómini tuo. Allelúia. Glória. In conspéctu."
+   ],
+   "vr": [
+    "Adoráte Deum.",
+    "Omnes Angeli ejus."
+   ]
+  },
+  "v2.ant": "Angelis suis Deus mandávit de te, ut custódiant te in ómnibus viis tuis.",
+  "v2.vr": [
+   "In conspéctu Angelórum psallam tibi Deus meus.",
+   "Adorábo ad templum sanctum tuum, et confitébor nómini tuo."
+  ],
+  "v2.magn": "Sancti Angeli Custódes nostri deféndite nos in prœlio, ut non pereámus in treméndo judício.",
+  "note": "Read from the page images v2 pdf 923 R - 934 L. Rubrics (verbatim): I Vespers 'Super Psalmos Aña. Angelis suis … Psalmus Laudáte púeri. cum ceteris, pag. 145.'; Matins 'Hymnus Custódes hóminum., ut in j. Vesperis.'; the nine Matins psalms are printed in full (key psalms; antiphon after each psalm). Lauds 'AD LAUDES ET PER HORAS ANTIPHONÆ.', first antiphon followed by 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'; the hymn rubric for the Octave of the Rosary is in laud.hymn_rubric. II Vespers: 'Psalmi ut in Festo S. Michaelis ad ij. Vesperas, pag. 822. Super Psalmos Aña Angelis suis., Capitulum Ecce ego mittam. et Hymnus Custódes hóminum., ut in j. Vesperis, hujus Festi, pag. 841. et pag. 842.' The oratio is printed at I Vespers, Lauds and II Vespers (same text, ending 'Per.'); the memorials of the Octave of St Michael (I Vespers, Lauds, II Vespers) are in comm, said only if the feast is kept on its own day (2 Oct). Printed as on the page: the short responsories of Terce, Sext and None carry 'Allelúia, allelúia' even outside Paschaltide (kept as printed); v1.resp short repeats '— Angelus. Glória. Angelus.'; R. i repeat '— In mánibus portábunt te: ne unquam.'; R. iv repeat '— Quóniam custodívit me Angelus ejus, et.' (so printed); hymn 'Huc Custos … pérvigil ádvola' and 'Sanctæ sit Tríadi'; lesson ij 'filii Addo' (fi ligature) unaccented; lesson vij 'introíre' and 'tátisDomínicæ' run together (separated); first words in small capitals written unaccented ('Custodes', 'Nam', 'Huc', 'Sanctæ', 'Orbis', 'Adesto', 'Tuúsque', 'Nobis', 'Metum', 'Maria', 'Deo', 'Angelis', 'Sed', 'Adsunt', 'Nonnisi', 'Væ', 'Videte', 'Factum', 'Et', 'Ecce', 'Nec', 'Si').",
+  "not_ok": []
+ }
+}
