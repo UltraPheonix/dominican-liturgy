@@ -34,3 +34,16 @@ New key used by helpers: v1.vr (versicle after the hymn at I Vespers) — suppor
 Printed oddities kept as printed are listed in each entry's note (e.g. Margarita de Hungaria vj 'Póntifem', Catharina vi 'Extasum').
 PDFs: /tmp/b09/v1.pdf, v2.pdf were symlinks to the uploads, now BROKEN (uploads gone after a container restart); the helpers read
 /tmp/b09/b1.pdf, b2.pdf (CMAA scans of the same edition, same pagination — checked: 1577 pages, page 965 identical).
+
+# Eye pass saints-b (branch eyepass-saints-b, 2026-12-10): where it stopped (task changed by the coordinator)
+- DONE commune1909_plural.json: the 1909 Breviary prints NO Commune plurium Confessorum / plurium Virginum (index of Commons,
+  v1 pdf 1556-1557, book pp. 250*-251*: the only plural Common is plurimorum Martyrum, already in commune1909_eyepass.json).
+  Saved instead: the Memoria forms for several Confessors (pdf 1374, 1382) and several Virgins (pdf 1393, 1402; no oratio printed),
+  and the Paschaltide memorial rubric (pdf 1431).
+- DONE s_marapr2.json: 'S. Joseph Conf. Sponsi B. Maríæ Virg. — Tempore Paschali' (pdf 1069-1073, with Per Octavam memorials) and
+  'Octava S. Joseph — Tempore Paschali' (pdf 1074-1076).
+- FIXED s_marapr.json 'Octava S. Joseph' lesson vi: 'in verbo pósito' -> 'in verbo propósito' (pdf 1068, 'pro-|pósito' across a line).
+- STOPPED AT: St Gabriel Tempore Paschali (pdf 1092-1098, book pp. 1006-1012): pages located and OCR read, NOTHING written yet.
+- NOT STARTED: Annunciation T.P. (from book p. 1033) and its octave days (pdf ~1110-1127); St Vincent T.P. (pdf 1155-1163) and its
+  octave days (pdf 1148-1154); s_octnov.json; s_decfeb.json (lists of the feasts still missing: run the calendar check against
+  fix/*.json; note that h00/h01 entries hold only prayers).
