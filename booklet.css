@@ -359,3 +359,18 @@ html.no-anim .bld-fit.wait::before{animation:none}
 @media (prefers-reduced-motion: reduce){ .bld-fit.wait::before{animation:none} }
 /* the mark "every page fits" in a green that reads on the night page (the day's dark green all but vanished there) */
 @media screen { html[data-theme="dark"] .bld-fit.ok{color:#8fb987} }
+
+/* printed and bound (js/booklet.js bindPages, Joseph 9 Dec 2026): a binding margin, or two pages to a side for folding */
+.b-page.gutter > *{transform:translateX(var(--gut))}
+.b-page.gutter.canon{background-position:calc(21mm + var(--gut)) 11mm}
+body.paper-letter .b-page.gutter.canon{background-position:calc(29.45mm + var(--gut)) 11mm}
+.b-sheet{display:flex;margin:0 auto 14px;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.25);overflow:hidden;box-sizing:border-box}
+.b-sheet .b-slot{position:relative;overflow:hidden;flex:none}
+.b-sheet .b-slot + .b-slot{border-left:.3pt dashed #ccc}
+.b-sheet .b-page{margin:0;box-shadow:none;transform-origin:top left}
+@media print{
+  .b-sheet{margin:0;box-shadow:none;break-after:page;page-break-after:always}
+  .b-sheet:last-child{break-after:auto}
+  .b-sheet .b-slot + .b-slot{border-left:0}
+  .b-sheet .b-page{break-after:auto;page-break-after:auto}
+}

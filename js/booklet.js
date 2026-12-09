@@ -20,6 +20,13 @@
   var TRANS = {facing: 'facing', below: 'below', none: 'none'}[params.get('tr')] || 'facing';
   var PAPER = params.get('paper') === 'letter' ? 'letter' : 'a4';
   var SKIP = (params.get('skip') || '').split(',').filter(Boolean);
+  // ord=none: the propers only, without the Ordinary (Kyrie … Ite and the fixed Order of Mass); bind=: how the booklet is
+  // printed and bound (Joseph, 9 Dec 2026: "an option to not include the ordinary … fold them or staple them or spiral them")
+  //   sheets: one page to a side (staple in the corner) · side: single-sided, a binding margin on the left (staple at the side
+  //   or spiral) · side2: double-sided, the margin mirrored · fold: double-sided booklet folded in half, two pages to a side of
+  //   the paper (A4 → A5, Letter → half-Letter, pages reduced) · foldbig: the same at full size on A3 / Tabloid
+  var NOORD = params.get('ord') === 'none';
+  var BIND = {side: 'side', side2: 'side2', fold: 'fold', foldbig: 'foldbig'}[params.get('bind')] || 'sheets';
   // the Holy Week set (holyweek-set.html, js/hwset.js; Joseph, 5 Dec 2026): set=1 lays out a day without its own cover and
   // credits, for the set to gather; office=1909|1954 with oh=<Hours before the Mass>|<Hours after> adds the Hours of that
   // Office around the Mass (js/bkoffice.js)
@@ -1606,6 +1613,10 @@
       seq = seq.filter(function (it) {
         if (it.t === 'chant' && it.p === 'pr') return S.key === 'S0202' ? xOn('proc-purificatio') && !PROC.purificatio : xOn('pr') || !XALL.some(function (x) { return x.id === 'pr'; });
         if (it.t === 'hwtext') { var hx = XALL.filter(function (x) { return x.hw === it.n; })[0]; return !hx || xOn(hx.id); }
+        // propers only: no chant of the Ordinary, and of the fixed Order of Mass only the places of the Collect and Postcommunion
+        // (their headings); Holy Week's own rites are proper and stay
+        if (NOORD && it.t === 'ord') return false;
+        if (NOORD && it.t === 'ordo' && it.k !== 'collect' && it.k !== 'post') return false;
         return true;
       }).map(function (it) {
         // the 1960 foot of the altar (data/ashes.js foot60): without the Confession only when the booklet prints the blessing
@@ -1680,6 +1691,7 @@
           var bad = Array.prototype.some.call(pg.querySelectorAll('.b-col'), function (c) { var lc = c.lastElementChild; return lc && lc.offsetTop - c.offsetTop + lc.offsetHeight > c.clientHeight + 4; });
           if (bad) over.push(pi + 1);
         });
+        bindPages();
         tell({ready: true, pages: pages.length + 1, over: over});
         // printed only when the pictures have come (at most 20 s), so that none prints blank on a slow phone
         if (AUTOPRINT) picturesIn(20000).then(function () { setTimeout(function () { window.print(); }, 400); });
@@ -1707,6 +1719,37 @@
     root.style.transform = s < 1 || Math.abs(tx) > 0.5 ? 'translateX(' + tx + 'px) scale(' + s + ')' : '';
     root.style.marginBottom = s < 1 ? (-(root.offsetHeight * (1 - s))) + 'px' : '';
     tell({h: Math.ceil(root.offsetHeight * s) + 24});
+  }
+  // the printed form (BIND): pages moved for a binding margin, or set two to a side of the paper in folding order
+  function bindPages() {
+    var root = document.getElementById('book'); if (!root || BIND === 'sheets') return;
+    var pgs = Array.prototype.slice.call(root.querySelectorAll(':scope > .b-page'));
+    if (BIND === 'side' || BIND === 'side2') {
+      // 7 mm towards the outer edge: every page (single-sided), or rectos right and versos left (double-sided)
+      pgs.forEach(function (p, i) { p.classList.add('gutter'); p.style.setProperty('--gut', (BIND === 'side' || i % 2 === 0 ? 7 : -7) + 'mm'); });
+      return;
+    }
+    // folding order: the pages padded with blanks to a multiple of four; each sheet's front carries the last and the first page,
+    // its back the second and the second-to-last, and so on (print double-sided, flipped on the short edge, fold in half)
+    while (pgs.length % 4) { var bl = el('div', {class: 'b-page blank'}); root.appendChild(bl); pgs.push(bl); }
+    var N = pgs.length, LET = PAPER === 'letter', big = BIND === 'foldbig';
+    var sheetW = big ? (LET ? 431.8 : 420) : (LET ? 279.4 : 297), sheetH = big ? (LET ? 279.4 : 297) : (LET ? 215.9 : 210);
+    var pw = LET ? 215.9 : 210, ph = LET ? 279.4 : 297, slotW = sheetW / 2, sc = Math.min(slotW / pw, sheetH / ph);
+    document.head.appendChild(el('style', {text: '@page{size:' + sheetW + 'mm ' + sheetH + 'mm;margin:0}'}));
+    var sides = [];
+    for (var i = 0; i < N / 4; i++) { sides.push([N - 1 - 2 * i, 2 * i]); sides.push([2 * i + 1, N - 2 - 2 * i]); }
+    sides.forEach(function (pr) {
+      var sh = el('div', {class: 'b-sheet'}); sh.style.width = sheetW + 'mm'; sh.style.height = sheetH + 'mm';
+      pr.forEach(function (n) {
+        var slot = el('div', {class: 'b-slot'}); slot.style.width = slotW + 'mm'; slot.style.height = sheetH + 'mm';
+        var pg = pgs[n]; pg.style.transform = sc < 1 ? 'scale(' + sc + ')' : ''; pg.style.marginTop = ((sheetH - ph * sc) / 2) + 'mm';
+        pg.style.marginLeft = ((slotW - pw * sc) / 2) + 'mm'; slot.appendChild(pg); sh.appendChild(slot);
+      });
+      root.appendChild(sh);
+    });
+    document.body.classList.add('bound-fold');
+    var s0 = root.querySelector('.b-sheet'); if (s0) G.pageW = s0.offsetWidth;
+    if (EMBED) fit();
   }
   function tell(o) {
     if (!EMBED || window.parent === window) return;

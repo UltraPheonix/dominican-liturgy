@@ -16,6 +16,14 @@
   var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
   var TRS = [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']];
   var PAPERS = [['a4', 'A4'], ['letter', 'Letter']];
+  // Joseph, 9 Dec 2026: the propers without the Ordinary, and the booklet printed to be folded, stapled or spiral-bound
+  var ORDS = [['all', 'With the Ordinary'], ['none', 'Propers only']];
+  var BINDS = [['sheets', 'Loose pages'], ['side', 'Staple or spiral'], ['side2', 'Staple or spiral, both sides'], ['fold', 'Fold in half'], ['foldbig', 'Fold, full size']];
+  var BIND_NOTE = {sheets: 'one page to a sheet: staple in the corner',
+    side: 'printed on one side, with a binding margin on the left for staples or a spiral',
+    side2: 'printed on both sides (flip on the long edge), the binding margin on the inner edge',
+    fold: 'two pages to each side of the paper: print on both sides, flip on the short edge, fold in half and staple at the fold (A4 → A5, Letter → half-Letter, pages reduced)',
+    foldbig: 'the same at full size, on A3 (or Tabloid) paper folded to A4 (or Letter)'};
   // the design of the booklets (Joseph chose Disegno, 3 Dec 2026; the others stay as options) and the Canon's border
   var DESIGNS = [['disegno', 'Disegno'], ['classic', 'Classic'], ['fiesole', 'Fiesole'], ['woodcut', 'Woodcut'], ['choirbook', 'Choirbook']];
   var CANONS = [['plain', 'In the book'], ['orn', 'Ornamented']];
@@ -33,7 +41,7 @@
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
   // the builder's own choices: kept in the address (to share) and in this browser
-  var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: 'a4', x: null, view: 'choir',
+  var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: 'a4', ord: 'all', bind: 'sheets', x: null, view: 'choir',
     style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full'};
   if (!P.canon) P.canon = P.style === 'disegno' ? 'plain' : 'orn';
 
@@ -53,7 +61,7 @@
 
   // ---------------------------------------------------------------- what is chosen, read and kept
   function readPrefs() {
-    try { var s = JSON.parse(localStorage.getItem('bkPrefs') || '{}'); ['ordo', 'tr', 'paper', 'view'].forEach(function (k) { if (s[k]) P[k] = s[k]; }); if (s.books) P.books = s.books; } catch (e) {}
+    try { var s = JSON.parse(localStorage.getItem('bkPrefs') || '{}'); ['ordo', 'tr', 'paper', 'view', 'ord', 'bind'].forEach(function (k) { if (s[k]) P[k] = s[k]; }); if (s.books) P.books = s.books; } catch (e) {}
     var h = decodeURIComponent((window.__bkHash || '').slice(1));
     if (!h) return;
     var bits = h.split('&'), key = bits.shift();
@@ -65,6 +73,8 @@
       if (kv[0] === 'vot') P.vot = v === '1' ? '1' : '';
       if (kv[0] === 'tr' && /^(facing|below|none)$/.test(v)) P.tr = v;
       if (kv[0] === 'paper' && /^(a4|letter)$/.test(v)) P.paper = v;
+      if (kv[0] === 'ord' && /^(all|none)$/.test(v)) P.ord = v;
+      if (kv[0] === 'bind' && /^(sheets|side|side2|fold|foldbig)$/.test(v)) P.bind = v;
       if (kv[0] === 'bk') { P.books = {}; v.split('.').forEach(function (x) { if (/^(choir|priest|cong|read)$/.test(x)) P.books[x] = true; }); }
       if (kv[0] === 'x') P.x = v ? v.split('.') : [];
       if (kv[0] === 'view' && /^(choir|priest|cong|read)$/.test(v)) P.view = v;
@@ -72,8 +82,8 @@
     });
   }
   function save() {
-    try { localStorage.setItem('bkPrefs', JSON.stringify({ordo: P.ordo, tr: P.tr, paper: P.paper, books: P.books, view: P.view})); } catch (e) {}
-    try { history.replaceState(null, '', location.pathname + '#' + massHash() + '&bk=' + chosen().join('.') + '&tr=' + P.tr + '&paper=' + P.paper + '&view=' + P.view + (P.x ? '&x=' + P.x.join('.') : '')); } catch (e) {}
+    try { localStorage.setItem('bkPrefs', JSON.stringify({ordo: P.ordo, tr: P.tr, paper: P.paper, books: P.books, view: P.view, ord: P.ord, bind: P.bind})); } catch (e) {}
+    try { history.replaceState(null, '', location.pathname + '#' + massHash() + '&bk=' + chosen().join('.') + '&tr=' + P.tr + '&paper=' + P.paper + '&ord=' + P.ord + '&bind=' + P.bind + '&view=' + P.view + (P.x ? '&x=' + P.x.join('.') : '')); } catch (e) {}
   }
   // every booklet is offered (Joseph, 3 Dec 2026: no ticks; each has its own Print button); the Readings only at a sung Mass
   function chosen() { return BOOKS.map(function (b) { return b[0]; }).filter(function (b) { return !(b === 'read' && P.ordo === 'low'); }); }
@@ -177,6 +187,9 @@
     side.appendChild(sec('Booklets', [ui.books, ui.printAll, ui.pallNote]));
     side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
     side.appendChild(sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
+    side.appendChild(sec('Ordinary', [seg(ORDS, P.ord, function (v) { P.ord = v; refresh(true); }, 'Ordinary')], 'the Kyrie, Gloria, Credo, Sanctus, Agnus Dei and the Order of Mass, or the day\u2019s propers alone'));
+    ui.bindNote = el('p', {class: 'bld-note', text: BIND_NOTE[P.bind]});
+    side.appendChild(sec('Printing', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(BINDS, P.bind, function (v) { P.bind = v; ui.bindNote.textContent = BIND_NOTE[v]; refresh(true); }, 'Printing')), ui.bindNote]));
     side.appendChild(sec('Design', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(DESIGNS, P.style, function (v) { P.style = v; lsSet('bkStyle', v); refresh(true); }, 'Design'))], 'Disegno: prints and drawings of the masters'));
     side.appendChild(sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'for the priest: brief directions, or the Ritus servandus in full'));
     side.appendChild(sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'with its rubrics in the book, or in the illuminated border'));
@@ -284,7 +297,7 @@
   function xParam() { return (P.x ? P.x : ui.X.filter(function (x) { return x.on; }).map(function (x) { return x.id; })).join(','); }
   function bookUrl(b, mode) {
     // check: the hidden frame that only counts the pages (js/booklet.js CHECK: laid out the same, without the pictures)
-    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
+    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&ord=' + P.ord + '&bind=' + P.bind + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
   }
   var shown = '', ready = false, timer = null, pvDone = true, shownAt = 0, stallT = null;
   // the preview first, then the other booklets one at a time in the hidden frame (speed-qol I, 5 Dec 2026: Joseph, "make
