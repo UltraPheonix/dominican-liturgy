@@ -1,0 +1,151 @@
+[
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C104s",
+   "season",
+   "pasch"
+  ],
+  "op": "add",
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5286,
+     "m39": "pp. 90*-91* (pdf 413)"
+    },
+    {
+     "id": 5433,
+     "m39": "p. 91* (pdf 413)"
+    }
+   ]
+  },
+  "src": "M39 pp. 90*-91* (pdf 413); G50 p. 105*; Rubr. gen. XIII.1, M39 p. 52",
+  "why": "'Temp. Pasch. secundum Allelúia. ℣. Ps. 106 Confiteántur Dómino misericórdiæ ejus' (M39 p. 91*, seen on the scan) and 'Tempore Paschali dicitur II. Alleluia, sequens' (G50 p. 105*): the books agree. Rubr. gen. XIII.1 (M39 p. 52): from the Saturday in Albis to the Octave of Pentecost 'cujus loco [Responsorii] ... dicuntur duo Versus cum quatuor Alleluia'; so in Paschaltide the Responsorium Misit (6504) gives way to the Mass's Alleluia Salvabo (5286) and this second one, Confiteantur Domino (5433, G50 p. 105*). No Ascension verse is printed in either book."
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C93s",
+   "season",
+   "pasch"
+  ],
+  "op": "add",
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5892,
+     "m39": "p. 71* (pdf 403)"
+    },
+    {
+     "id": 5767,
+     "g50": "p. 96* (I: p. 95*; II: p. 225)",
+     "bnote": "The books differ: the Graduale O.P. (1950), p. 96*, sings Surrexit Pastor bonus (Ascendens from the Ascension); the Missale O.P. (1939), p. 71*, prints Scitote quoniam.",
+     "velLabel": "Vel: the Missal’s verse, Scitote (p. 71*)",
+     "vel": {
+      "id": null,
+      "m39": "p. 71* (pdf 403)",
+      "vtext": "Allelúia. ℣. Scitóte quóniam Dóminus ipse est Deus: ipse fecit nos, et non ipsi nos. Allelúia.",
+      "ven": "Alleluia. ℣. Know ye that the Lord he is God: he made us, and not we ourselves. Alleluia.",
+      "vnote": "Missale O.P. (1939), p. 71*: the second Alleluia of Paschaltide (Ps. 99), as the Missal prints it (“Tempore autem Paschali omittitur Graduale, et ejus loco dicitur”); its melody is not in the Dominican chant sources available to this site, and the Graduale O.P. (1950), p. 96*, gives Surrexit Pastor bonus here instead, so the text is given without notes.",
+      "velLabel": "The Graduale’s verse (p. 96*)",
+      "bnote": "The books differ: the Graduale O.P. (1950), p. 96*, sings Surrexit Pastor bonus (Ascendens from the Ascension); the Missale O.P. (1939), p. 71*, prints Scitote quoniam."
+     }
+    }
+   ]
+  },
+  "src": "M39 p. 71* (pdf 403); G50 pp. 95*-96*",
+  "why": "M39 p. 71* (seen on the scan): 'Tempore autem Paschali omittitur Graduale, et ejus loco dicitur: Allelúia, allelúia. ℣. Ps. 99 Jubiláte Deo ... Allelúia. ℣. Scitóte quóniam Dóminus ipse est Deus: ipse fecit nos, et non ipsi nos. Allelúia.' G50 p. 96* (OCR; no scan here): 'Tempore Resurrectionis, II. Alleluia. ℣. Surrexit Pastor bonus, pag. 225. Tempore Ascensionis, II. Alleluia. ℣. Ascendens, pag. 240.' Both: Graduale omitted, I = Jubilate Deo (5892, G50 p. 95*). They differ on II: no Dominican book has a melody for Scitote quoniam. Joseph's rule (RULINGS.md, 3 Dec 2026 09:59: where the books differ, an option for each form): the Graduale's chant, Surrexit Pastor bonus (5767, G50 p. 225), with the Missal's verse as a 'Vel' (text without notes). QUESTION for Joseph: which form should be the default."
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C93s",
+   "season",
+   "asc"
+  ],
+  "op": "add",
+  "old": null,
+  "new": {
+   "al": [
+    {
+     "id": 5526,
+     "g50": "p. 96* (pag. 240)",
+     "bnote": "The books differ: the Graduale O.P. (1950), p. 96*, sings Surrexit Pastor bonus (Ascendens from the Ascension); the Missale O.P. (1939), p. 71*, prints Scitote quoniam.",
+     "velLabel": "Vel: the Missal’s verse, Scitote (p. 71*)",
+     "vel": {
+      "id": null,
+      "m39": "p. 71* (pdf 403)",
+      "vtext": "Allelúia. ℣. Scitóte quóniam Dóminus ipse est Deus: ipse fecit nos, et non ipsi nos. Allelúia.",
+      "ven": "Alleluia. ℣. Know ye that the Lord he is God: he made us, and not we ourselves. Alleluia.",
+      "vnote": "Missale O.P. (1939), p. 71*: the second Alleluia of Paschaltide (Ps. 99), as the Missal prints it (“Tempore autem Paschali omittitur Graduale, et ejus loco dicitur”); its melody is not in the Dominican chant sources available to this site, and the Graduale O.P. (1950), p. 96*, gives Surrexit Pastor bonus here instead, so the text is given without notes.",
+      "velLabel": "The Graduale’s verse (p. 96*)",
+      "bnote": "The books differ: the Graduale O.P. (1950), p. 96*, sings Surrexit Pastor bonus (Ascendens from the Ascension); the Missale O.P. (1939), p. 71*, prints Scitote quoniam."
+     }
+    }
+   ]
+  },
+  "src": "G50 p. 96*; M39 p. 71* (pdf 403)",
+  "why": "G50 p. 96*: 'Tempore Ascensionis, II. Alleluia. ℣. Ascendens, pag. 240' (5526); the Missal prints no Ascension verse (its II stays Scitote quoniam: the 'Vel')."
+ },
+ {
+  "file": "data/masses.js",
+  "path": [
+   "masses",
+   "C64s",
+   "season"
+  ],
+  "op": "add",
+  "old": null,
+  "new": {
+   "pasch": {
+    "al": [
+     {
+      "id": 6861,
+      "m39": "p. 43* (pdf 389)"
+     },
+     {
+      "id": 5767,
+      "g50": "p. 67* (pag. 225)",
+      "bnote": "The books differ: the Graduale O.P. (1950), p. 67*, sings Surrexit Pastor bonus (Ascendens from the Ascension); the Missale O.P. (1939), p. 43*, prints Spiritus Domini super me.",
+      "velLabel": "Vel: the Missal’s verse, Spiritus Domini (p. 43*)",
+      "vel": {
+       "id": null,
+       "m39": "p. 43* (pdf 389)",
+       "vtext": "Allelúia. ℣. Spíritus Dómini super me; propter quod unxit me, evangelizáre paupéribus misit me, sanáre contrítos corde. Allelúia.",
+       "ven": "Alleluia. ℣. The Spirit of the Lord is upon me; wherefore he hath anointed me: to preach the gospel to the poor he hath sent me, to heal the contrite of heart. Alleluia.",
+       "vnote": "Missale O.P. (1939), p. 43*: the second Alleluia of Paschaltide (Luc. 4), as the Missal prints it (“Temp. Pasch. secundum Allelúia”); its melody is not in the Dominican chant sources available to this site, and the Graduale O.P. (1950), p. 67*, gives Surrexit Pastor bonus here instead, so the text is given without notes.",
+       "velLabel": "The Graduale’s verse (p. 67*)",
+       "bnote": "The books differ: the Graduale O.P. (1950), p. 67*, sings Surrexit Pastor bonus (Ascendens from the Ascension); the Missale O.P. (1939), p. 43*, prints Spiritus Domini super me."
+      }
+     }
+    ]
+   },
+   "asc": {
+    "al": [
+     {
+      "id": 5526,
+      "g50": "p. 67* (pag. 240)",
+      "bnote": "The books differ: the Graduale O.P. (1950), p. 67*, sings Surrexit Pastor bonus (Ascendens from the Ascension); the Missale O.P. (1939), p. 43*, prints Spiritus Domini super me.",
+      "velLabel": "Vel: the Missal’s verse, Spiritus Domini (p. 43*)",
+      "vel": {
+       "id": null,
+       "m39": "p. 43* (pdf 389)",
+       "vtext": "Allelúia. ℣. Spíritus Dómini super me; propter quod unxit me, evangelizáre paupéribus misit me, sanáre contrítos corde. Allelúia.",
+       "ven": "Alleluia. ℣. The Spirit of the Lord is upon me; wherefore he hath anointed me: to preach the gospel to the poor he hath sent me, to heal the contrite of heart. Alleluia.",
+       "vnote": "Missale O.P. (1939), p. 43*: the second Alleluia of Paschaltide (Luc. 4), as the Missal prints it (“Temp. Pasch. secundum Allelúia”); its melody is not in the Dominican chant sources available to this site, and the Graduale O.P. (1950), p. 67*, gives Surrexit Pastor bonus here instead, so the text is given without notes.",
+       "velLabel": "The Graduale’s verse (p. 67*)",
+       "bnote": "The books differ: the Graduale O.P. (1950), p. 67*, sings Surrexit Pastor bonus (Ascendens from the Ascension); the Missale O.P. (1939), p. 43*, prints Spiritus Domini super me."
+      }
+     }
+    ]
+   }
+  },
+  "src": "M39 p. 43* (pdf 389); G50 pp. 65*-67*; Rubr. gen. XIII.1, M39 p. 52",
+  "why": "M39 p. 43* (seen on the scan): 'Temp. Pasch. secundum Allelúia. ℣. Luc. 4 Spíritus Dómini super me; propter quod unxit me, evangelizáre paupéribus misit me, sanáre contrítos corde. Allelúia.' G50 p. 67* (OCR; no scan here): 'Tempore Resurrectionis, II. Alleluia. ℣. Surrexit Pastor bonus, pag. 225. Tempore Ascensionis, II. Alleluia. ℣. Ascendens, pag. 240.' Rubr. gen. XIII.1 (p. 52): the Responsorium Spiritus Domini (4762) gives way to two Alleluias; I = Jesus eo quod maneat (6861, G50 p. 65*) in both books. II differs: no Dominican melody for Spiritus Domini super me (6667 is Spiritus Domini replevit, Sap. 1). As C93s: the Graduale's chant (5767; 5526 from the Ascension) with the Missal's verse as a 'Vel'. QUESTION for Joseph: which form should be the default."
+ }
+]

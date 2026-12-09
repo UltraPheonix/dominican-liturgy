@@ -2403,10 +2403,18 @@
   function lastGospel39(lines) {
     var p = lastGospelOf39(state.key, state.date);
     if (!p) return lines;
-    var b = p.g.ref.split(' ')[0];
+    var b = p.g.ref.split(' ')[0], skip = false;
     return lines.reduce(function (a, l) {
-      if (/^Inítium sancti Evangélii/.test(l.la || '')) a.push({r: p.r}, {w: 'P', la: 'Sequéntia sancti Evangélii secúndum ' + (EV_LA[b] || 'N') + '.', en: 'The continuation of the holy Gospel according to ' + (EV_EN[b] || 'N') + '.'});
-      else if (/^In princípio erat Verbum/.test(l.la || '')) a.push({read: p.g.ref, r33: p.g});
+      // with the Full directions John 1 is cut at Et Verbum caro factum est (ORDO_CUES.end): the rest of it and the direction
+      // there go with it (cue 1: a cut's direction; cont: the rest of the cut text)
+      if (skip && (l.cue === 1 || l.cont)) return a;
+      skip = false;
+      if (/^Inítium sancti Evangélii/.test(l.la || '')) {
+        var at = a.length; while (at > 0 && a[at - 1].cue) at--;   // the day's rubric before the direction for Initium (ORDO_CUES.end)
+        a.splice(at, 0, {r: p.r});
+        a.push({w: 'P', la: 'Sequéntia sancti Evangélii secúndum ' + (EV_LA[b] || 'N') + '.', en: 'The continuation of the holy Gospel according to ' + (EV_EN[b] || 'N') + '.'});
+      }
+      else if (/^In princípio erat Verbum/.test(l.la || '')) { a.push({read: p.g.ref, r33: p.g}); skip = true; }
       else a.push(l);
       return a;
     }, []);
@@ -2507,8 +2515,78 @@
       {line: 'Líbera nos', at: 'Per eúndem Dóminum', en: 'Through the same Jesus Christ', r: 'He breaks the Host in two over the chalice:'},
       {line: 'Líbera nos', at: 'qui tecum vivit', en: 'who liveth and reigneth', r: 'He breaks off a particle from the half in his right hand:'},
       {rep: /^At da propitius pacem he signs himself with the paten/, by: 'Holding the parts of the Host as if joined, aloud:'}
+    ],
+    // the Offertory (Modus VII.2-5, data/rubtext.js modus-vii-2 … modus-vii-5). The Dominican Ordo has no Veni sanctificator:
+    // the host and the chalice are offered together with Suscipe sancta Trinitas
+    offertory: [
+      // VII.2: "then he lays his hands on the altar and says Quid retribuam, raising them, and at Calicem salutaris joining them"
+      {rep: /^At the middle he uncovers the chalice and sets the veil aside; laying his hands on the altar, he says/, by: 'At the middle he uncovers the chalice and sets the veil aside; he lays his hands on the altar and says, raising them:'},
+      {line: 'Quid retríbuam', at: 'Cálicem salutáris', en: 'I will take the chalice', r: 'At Calicem salutaris he joins his hands:', ref: ['modus-vii-2']},
+      // VII.3: "he takes the chalice, with the paten and the host upon it, in both hands, and raising it above the corporal to the
+      // height of his breast, holding the middle of the chalice with the right hand and the foot with the left, he says the
+      // prayer with his eyes raised to God"
+      {rep: /^Raising the chalice, with the paten and host on it, to the height of his breast, he offers them/, by: 'Raising the chalice, with the paten and the host upon it, above the corporal to the height of his breast, the right hand at its middle and the left at its foot, he offers them, his eyes raised to God:'},
+      // VII.4: "he begins In spiritu humilitatis, bowing profoundly to the altar, and at et placeat tibi he stands erect"
+      {line: 'In spíritu humilitátis', at: 'et pláceat tibi', en: 'and be pleasing to thee', r: 'At et placeat tibi he stands erect:', ref: ['modus-vii-4']},
+      // VII.5: "Turned to the people, with hands raised and extended, he says in a moderate voice: Orate fratres. With hands joined
+      // before his breast, continuing secretly: ut meum … he completes the circle towards the Gospel corner"; by the tabernacle
+      // or the exposed Sacrament he turns back the way he came (Varia II.10, II.7: the lines these replace)
+      {rep: /^Without kissing the altar he turns to the people, says Orate fratres/, by: 'Without kissing the altar he turns to the people and, with hands raised and extended, says in a moderate voice:'},
+      {rep: /^He steps towards the Gospel side and turns to the people by his right, so as not to turn his back to the tabernacle; he says Orate fratres/, by: 'He steps towards the Gospel side and turns to the people by his right, so as not to turn his back to the tabernacle; with hands raised and extended he says in a moderate voice:'},
+      {rep: /^He genuflects, steps towards the Gospel corner and turns to the people; he says Orate fratres/, by: 'He genuflects, steps towards the Gospel corner and turns to the people; with hands raised and extended he says in a moderate voice:'},
+      {line: 'Oráte, fratres', at: 'ut meum ac vestrum', en: 'that my sacrifice', ref: ['modus-vii-5'], alt: [
+        {'if': '!sac', r: 'With hands joined before his breast he continues secretly, completing the circle:'},
+        {'if': 'tab', r: 'With hands joined before his breast he continues secretly, and returns the same way:'},
+        {'if': 'exp', r: 'With hands joined before his breast he continues secretly, and returns the same way, genuflecting:'}]}
+    ],
+    // the commixtion, the prayer before Communion, the priest's Communion and the ablutions (Modus XIII.1-2, XIV.1-2). The
+    // Dominican priest's Communion has no Panem caelestem, Domine non sum dignus, Quid retribuam (said at the Offertory) or
+    // Sanguis: he receives the Host saying Corpus et Sanguis … custodiant me, then the Blood saying nothing (XIII.2)
+    communion: [
+      // XIII.1: "Then he says secretly: Haec sacrosancta commixtio, and at once reverently lets fall into the chalice the particle
+      // of the Host which he holds in the right hand, continuing the words"
+      {rep: /^Letting the particle fall into the chalice, he says secretly/, by: 'Then he says secretly:'},
+      {line: 'Hæc sacrosáncta', at: 'Córporis et Sánguinis', en: 'of the Body and Blood', r: 'At once he reverently lets fall into the chalice the particle of the Host he holds in his right hand, continuing:', ref: ['modus-xiii-1']},
+      // XIII.2: "With what devotion he can he says the prayer Domine Jesu Christe, Fili Dei vivi; when it is finished he commends
+      // himself to the Lord in a short mental prayer, adding no other prayer, nor does he strike his breast; but with his head
+      // only bowed, holding the chalice in his right hand, he at once takes the sacred Body of Christ"
+      {rep: /^With head bowed, he says with all devotion this one prayer/, by: 'With what devotion he can, he says the prayer:'},
+      {rep: /^Holding the chalice in his right hand, he receives the Host, saying/, by: 'The prayer finished, he commends himself to the Lord in a short mental prayer, adding no other prayer and not striking his breast; then, with his head only bowed and holding the chalice in his right hand, he receives the Host, saying:'},
+      // XIV.1: "carrying the chalice in both hands, he goes to the Epistle corner for the ablution, which is poured of wine alone,
+      // saying nothing … The second ablution, of wine and water, he receives over his fingers, saying secretly: Quod ore
+      // sumpsimus; then he wipes the fingers with the purificator, and afterwards … drinks it, wiping his mouth with the
+      // purificator, and lastly the chalice"; XIV.2: "covering it with the pall and veil; and bowing his head to the cross, he
+      // goes to the Missal (which the server will have carried to the Epistle corner)"
+      {rep: /^He takes the first ablution, of wine, saying nothing/, by: 'Carrying the chalice in both hands, he goes to the Epistle corner and takes the first ablution, of wine alone, saying nothing; at the second, of wine and water poured over his fingers, he says secretly:'},
+      {rep: /^He wipes his fingers and the chalice and covers it; then he goes to the Missal/, by: 'He wipes his fingers with the purificator, drinks the second ablution, and wipes his mouth and the chalice; he covers the chalice and, bowing his head to the cross, goes to the Missal at the Epistle corner and reads the Communion.'}
+    ],
+    // the Placeat, the blessing and the last Gospel (Modus XV.2-3)
+    end: [
+      // XV.2: "bowing profoundly … with hands joined he says secretly: Placeat tibi sancta Trinitas; this said, at Per Christum he
+      // stands erect and kisses the altar. Turned to the people, he gives the blessing with the right hand fully extended,
+      // laying the left on his breast, signing the people with a single cross"
+      {rep: /^Turned back to the altar, bowing profoundly, he says secretly/, by: 'Turned back to the altar, bowing profoundly, with hands joined he says secretly:'},
+      {line: 'Pláceat tibi', at: 'Per Christum', en: 'Through Christ', r: 'At Per Christum he stands erect and kisses the altar:', ref: ['modus-xv-2']},
+      {rep: /^At Per Christum he kisses the altar; then, turning to the people, he blesses them/, by: 'Turned to the people, he blesses them with the right hand fully extended, the left laid on his breast, signing them with a single cross:'},
+      {rep: /^At Per Christum he kisses the altar, and turns towards the Pope/, by: 'He turns towards the Pope; kneeling as if asking leave to bless, he blesses the people on the side away from the Pope:'},
+      {rep: /^At Per Christum he kisses the altar, and turns towards the Bishop/, by: 'He turns towards the Bishop; bowing as if asking leave to bless, he blesses the people on the side away from the Bishop:'},
+      {drop: /^At Per Christum he kisses the altar\.$/},
+      // XV.3: "In saying Dominus vobiscum he signs a cross with his thumb on the altar at the place of the Gospel, or on the book …
+      // In saying Initium, etc., he signs his forehead, mouth and breast with the sign of the cross with his thumb, and his whole
+      // person, as was done at the first Gospel … as he continues the Gospel with hands joined, he looks towards the Gospel
+      // corner … When he comes to Et Verbum caro factum est, he genuflects on the right knee, and at et habitavit in nobis
+      // rises. The server answers: Deo gratias; and the priest signs his whole person as above". (A proper last Gospel,
+      // lastGospel39, takes the place of John 1 with its cut and its genuflexion.)
+      {rep: /^At the Gospel side he signs the altar with his thumb/, by: 'At the Gospel corner, in saying Dominus vobiscum, he signs a cross with his thumb on the altar at the place of the Gospel, or on the book:'},
+      {before: 'Inítium sancti Evangélii', r: 'In saying Initium, etc., he signs his forehead, mouth and breast with his thumb, and his whole person, as at the first Gospel:', ref: ['modus-xv-3']},
+      {before: 'Sequéntia sancti Evangélii', r: 'In saying Initium, etc., he signs his forehead, mouth and breast with his thumb, and his whole person, as at the first Gospel:', ref: ['modus-xv-3']},
+      {before: 'In princípio erat Verbum', r: 'He continues the Gospel with hands joined, looking towards the Gospel corner:', ref: ['modus-xv-3']},
+      {line: 'In princípio erat Verbum', at: 'Et Verbum caro', en: 'And the Word was made flesh', trim: ['(Hic genuflectitur.)', '(Here all genuflect.)'], r: 'At Et Verbum caro factum est he genuflects on the right knee, rising at et habitavit in nobis:', ref: ['modus-xv-3']},
+      {before: 'Deo grátias', r: 'At the answer Deo gratias he signs his whole person as at Initium:', ref: ['modus-xv-3']}
     ]
   };
+  // a Mass with no last Gospel (Holy Week, HW.noLastGospel): the Placeat and the blessing as above
+  ORDO_CUES.endNoGospel = ORDO_CUES.end;
   function cueLines(lines, cues) {
     var out = [];
     lines.forEach(function (l) {
@@ -2519,7 +2597,17 @@
         return;
       }
       var la = l.la || '';
-      cues.forEach(function (c) { if (c.before && la.indexOf(c.before) === 0) out.push({r: c.r, m: l.m, 'if': l['if']}); });
+      // a cue's direction line: its own ref (the Modus paragraph, opened from the direction) when it has one; alt gives one
+      // direction per circumstance ({if, r}: e.g. the way he turns back at the Orate fratres, by the tabernacle or not),
+      // each shown only when its condition and the line's hold
+      var cueOut = function (c, kind) {
+        (c.alt || [{r: c.r}]).forEach(function (v) {
+          var o = {r: v.r, m: l.m, 'if': [l['if'], v['if']].filter(Boolean).join(',') || undefined, cue: kind};
+          if (c.ref) o.ref = c.ref;
+          out.push(o);
+        });
+      };
+      cues.forEach(function (c) { if (c.before && la.indexOf(c.before) === 0) cueOut(c, 'b'); });
       var cuts = cues.filter(function (c) { return c.at && la.indexOf(c.line) === 0; });
       if (!cuts.length) { out.push(l); return; }
       var en = l.en || '', pl = 0, pe = 0, parts = [];
@@ -2528,13 +2616,13 @@
         if (a <= pl || e <= pe) return;   // not in this text: no cut
         var xl = la.slice(pl, a), xe = en.slice(pe, e);
         if (c.trim) { xl = xl.replace(c.trim[0], ''); xe = xe.replace(c.trim[1], ''); }   // a note the direction now gives
-        parts.push({la: xl.trim(), en: xe.trim(), r: c.r}); pl = a; pe = e;
+        parts.push({la: xl.trim(), en: xe.trim(), c: c}); pl = a; pe = e;
       });
       if (!parts.length) { out.push(l); return; }
       parts.forEach(function (x, i) {
         var o = {}; Object.keys(l).forEach(function (n) { o[n] = l[n]; }); o.la = x.la; o.en = x.en;
         if (i) { delete o.w; o.cont = 1; }
-        out.push(o); out.push({r: x.r, m: l.m, 'if': l['if'], cue: 1});
+        out.push(o); cueOut(x.c, 1);
       });
       var last = {}; Object.keys(l).forEach(function (n) { last[n] = l[n]; }); last.la = la.slice(pl).trim(); last.en = en.slice(pe).trim(); delete last.w; last.cont = 1;
       out.push(last);
@@ -2546,6 +2634,8 @@
     if (k === 'dismiss') { sec = {la: R.requiem ? 'Requiescant in pace' : R.dismiss === 'ite' ? 'Ite, missa est' : 'Benedicamus Domino', en: 'Dismissal'}; lines = O.dismiss[R.requiem ? 'req' : R.dismiss === 'ite' ? 'ite' : 'ben']; }
     else if (k === 'endNoGospel') { sec = O.end; var el0 = secLines(O.end); lines = el0.slice(0, el0.findIndex(function (l) { return /^At the Gospel side/.test(l.r || ''); })); }
     else { sec = O[k]; if (!sec) return null; lines = it && it.basic ? sec.lines : it && it.full && sec.adv ? sec.adv : secLines(sec); }   // it.basic / it.full: the booklet's Rubrics setting   // it.full: the booklet's plain Canon, with its rubrics
+    // the Full directions (sec.adv) are in use: noted here, before the changes below make a new list (commRep, a proper Canon)
+    var advOn = k === 'endNoGospel' ? fullRub() && !!O.end.adv : !!(sec && sec.adv && lines === sec.adv);
     if (k === 'foot' && it && it.ash60 && window.ASHES && ASHES.foot60) lines = ASHES.foot60(lines, it.ash60);   // 1960: Ash Wednesday (M65 p. 41), Candlemas (p. 382)
     // the Communion of the faithful: none, the simple rite, or (at a Conventual Mass) the Communion of the friars (commRep)
     if (k === 'communion' && window.ORDO) lines = commRep(lines);
@@ -2588,7 +2678,9 @@
     // IX-XII (data/rubtext.js modus-ix-1 … modus-xii-3). Only on the Full directions (sec.adv); a cue whose words are not in the
     // line (a proper Canon text, Holy Week) is left out, so nothing is ever cut in the wrong place.
     var fullOn = it && it.basic ? false : it && it.full ? true : fullRub();
-    if (sec && lines && ORDO_CUES[k] && (sec.adv ? lines !== sec.lines : fullOn)) lines = cueLines(lines, ORDO_CUES[k]);
+    // (a section with Full directions: only when they are the lines in use, advOn above; the Communion's lines and a proper
+    // Canon are always new lists, so "not the basic list" would also cut the basic prayers)
+    if (sec && lines && ORDO_CUES[k] && (sec.adv ? advOn : fullOn)) lines = cueLines(lines, ORDO_CUES[k]);
     if (k === 'end') lines = lastGospel39(lines);   // the proper last Gospels, 1939 (Rubr. gen. XVI.2, M39 pp. 54-55)
     if (toned() && k === 'canon') {
       var n = lines.length;
@@ -3925,8 +4017,16 @@
       el('span', {class: 'badge warn', title: 'Not in the Graduale O.P.: the melody of the Franciscan Graduale (Graduale Seraphicum)', text: 'Franciscan melody'}) :
       el('span', {class: 'badge warn', title: 'Not in the Graduale O.P. on GregoBase: the melody of the Roman Graduale', text: 'Roman melody'}));
     if (state.edit) { head.appendChild(toggle); head.appendChild(remove); }
+    // where the Missal and the Graduale give different chants (masses.js vel, tools/audit/fixes/M3.json: C93s, C64s in
+    // Paschaltide), each form is offered (RULINGS.md, 3 Dec 2026 09:59: "wherever the books differ on a rite, always add an
+    // option for each form"): a "Vel" button swaps in the other book's form, on this page only, as the Holy Week ones (hwChant)
+    if (c.vel && !state.edit) head.appendChild(el('button', {type: 'button', class: 'hw-vel', text: c.velLabel || 'Vel', onclick: function () {
+      var alt = Object.assign({}, c.vel), back = Object.assign({}, c); delete back.vel; alt.vel = back;
+      if (slot.parentNode) slot.parentNode.replaceChild(drawSlot(part, index, alt), slot);
+    }}));
     slot.appendChild(head);
     slot.appendChild(el('h2', {class: 'print-only', text: partName}));
+    if (c.bnote && !c.vtext) slot.appendChild(el('p', {class: 'hint rubric hide-print', text: c.bnote}));
     slot.appendChild(chantBox);
     var trc = c.id && (D.trans[c.id] || D.trans[String(c.id)]);
     var trDiv = null;
