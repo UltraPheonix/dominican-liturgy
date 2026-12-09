@@ -1,0 +1,70 @@
+{
+  "title": "Breviarium juxta ritum Sacri Ordinis Prædicatorum",
+  "editor": "Hyacinthus Maria Cormier O.P.",
+  "year": 1909,
+  "rite": "Dominican (Ordo Praedicatorum)",
+  "language": "la",
+  "drive_folder": "https://drive.google.com/drive/folders/1FyM6U0TeWvopHxY0t1ueXaqUsx0V_gPC",
+  "drive_subfolder": "Antiphons",
+  "method": "Primary: extract embedded text layer from the cropped Internet Archive PDFs. Fallback: Tesseract 5 Latin (--psm 1) for empty or very thin pages. Section labels are inferred from running heads; book_page when a page number is visible.",
+  "volumes": {
+    "1": {
+      "label": "Pars prior",
+      "source": {
+        "drive_id": "1TCbbT9Zd8XZvWHP1a9Kb7ZZV001rh3OH",
+        "filename": "Breviarium_Cormier_1909_prior_cropped (5.18x6.5) pg 1-1577 (vol. 1)_text.pdf",
+        "page_count": 1577
+      },
+      "stats": {
+        "pages": 1577,
+        "chars": 3860527,
+        "empty": 2,
+        "by_section": {
+          "sanctorale": 978,
+          "temporale": 347,
+          "psalter": 148,
+          "commune": 40,
+          "supplement": 39,
+          "rubrics": 22,
+          "blank": 2,
+          "front": 1
+        },
+        "by_method": {
+          "text_layer": 1575,
+          "blank": 2
+        },
+        "ocr_fallbacks": 0
+      },
+      "file": "v1.json"
+    },
+    "2": {
+      "label": "Pars posterior",
+      "source": {
+        "drive_id": "1Wq-X2172ObfF3Xmvaly-ZE5AGjMvPs5N",
+        "filename": "Breviarium_Cormier_1909_posterior_cropped (5.18x6.5) pg 1-1374 (vol. 2)_text.pdf",
+        "page_count": 1369
+      },
+      "stats": {
+        "pages": 1369,
+        "chars": 3390195,
+        "empty": 0,
+        "by_section": {
+          "sanctorale": 1014,
+          "temporale": 125,
+          "psalter": 95,
+          "commune": 59,
+          "supplement": 47,
+          "rubrics": 28,
+          "front": 1
+        },
+        "by_method": {
+          "text_layer": 1368,
+          "tesseract_lat": 1
+        },
+        "ocr_fallbacks": 1
+      },
+      "file": "v2.json"
+    }
+  },
+  "note": "The embedded text layer is itself OCR and still contains typical scan errors (broken words, confused glyphs). Pages marked method=tesseract_lat were re-read locally. A full high-quality re-OCR of every page is a separate, longer pass."
+}
