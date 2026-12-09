@@ -140,6 +140,12 @@
       "3": "Dixítque Házael: Quid enim sum servus tuus canis, ut fáciam rem istam magnam? Et ait Eliséus: Osténdit mihi Dóminus te regem Syriæ fore. Qui cum recessísset ab Eliséo, venit ad dóminum suum. Qui ait ei: Quid dixit tibi Eliséus? At ille respóndit: Dixit mihi: Recípies sanitátem. Cumque venísset dies áltera, tulit strágulum, et infúdit aquam, et expándit super fáciem ejus: quo mórtuo, regnávit Házael pro eo."
      }
     }
+   },
+   "weekday_ant": {
+    "bened": "Benedictus Dóminus Deus Israel.",
+    "bened_rubric": "(v2 pdf 298, Feria II. after Dominica I. post Oct. Trinitatis, Ad Laudes, after 'Capitulum Nox præcéssit. et ℣. In matutínis. in Laudibus dicantur usque ad Adventum, quoties de Feria agitur.') Ad Benedictus Aña. Benedictus Dóminus Deus Israel. Dicta hac Antiphona, subjungatur: Kyrie eléison. …",
+    "magn": "Each week's ferial Magnificat antiphon of the Historia is the one printed at Saturday Vespers; it is stored per Sunday as 'magn_sat' under 'sundays'.",
+    "note": "The book prints no other weekday Benedictus antiphon in this Historia (v2 pdf 290-332). The Sunday Benedictus and Magnificat antiphons, orations, II-Nocturn and III-Nocturn lessons are printed 'ad calcem Hebdomadæ quintæ Novembris' (rubric on pdf 304) and are outside this pass. No responsories are printed for Sundays II-IX; the set is printed only at Dominica I (see resp_note)."
    }
   }
  },
