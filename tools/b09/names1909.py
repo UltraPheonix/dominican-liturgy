@@ -57,6 +57,7 @@ def names(title):
     """[(words, male)] from a calendar title; [] if none can be read"""
     t = re.sub(r'\s*\((?:translatum|.*?)\)', '', title)
     t = re.sub(r'\bS\. P\. N\.', 'S.', t)   # S. P. N. Domínici = Sancti Patris nostri Domínici
+    if re.match(r'Septem\b', t): return []     # 'Septem Confessórum Ordinis Servórum B. Maríæ Fundatórum': not Our Lady
     m = re.search(r'(?:^|\s)(SS?|BB?)\.\s+(.*)$', t)
     if not m: return []
     body = m.group(2)
@@ -86,7 +87,7 @@ def case_of(before, after):
     before = re.sub(r'</?\w+>', '', before); before = re.sub(r'<\w+>[^<]*$', '', before)
     b = plain(before.split()[-1]) if before.split() else ''
     b2 = plain(' '.join(before.split()[-3:]))
-    if re.search(r'amicus$', b2) or (b == 'beata' and re.match(r'\s*Virgo', after)): return 'nom'
+    if re.search(r'amicus$|hic et fidelis$', b2) or (b == 'beata' and re.match(r'\s*Virgo', after)): return 'nom'
     if b in ('beati', 'beatae', 'sancti', 'sanctae', 'beatissimi') or re.search(r'(?:patris|matris) (?:nostri|nostrae)$', b2): return 'gen'
     if b in ('beatum', 'beatam', 'sanctum', 'sanctam'): return 'acc'
     if b2.endswith('sancto suo') or b2.endswith('beato suo'): return 'dat'
