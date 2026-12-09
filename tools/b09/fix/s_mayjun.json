@@ -3072,5 +3072,280 @@
    "laud": "In Laudibus Memoria S. Leonis Secundi Papæ et Confessoris. Oratio. Deus, qui beátum Leónem Pontíficem, Sanctórum tuórum méritis coæquásti: concéde propítius, ut qui commemoratiónis ejus festa recólimus, vitæ quoque imitémur exémpla. Per."
   },
   "note": "Key '06-28|Vigília' because the calendar title 'Vigília' is not unique (question for Joseph / the build: how to key vigils). The page prints only: Gospel 'Léctio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 21.' with the homily of St Cyril '(In Comm. Joann. 21.)' as lessons j-ij; then 'Sermo sancti Máximi Epíscopi. (Hom. 2. de S. Joann. Bapt.) Lectio iij.' (of the Octave of St John Baptist); then 'In Laudibus Memoria S. Leonis Secundi Papæ et Confessoris.' with its Oratio (h01.json has it too). No rubric about the rest of the Office (presumably of the Octave of St John Baptist). New keys gospel1/homily1 as in the tempora files (gospel of lesson i). As printed: lesson j 'pétitur:ut' run together (written with a space)."
+ },
+ "Commemorátio S. Pauli Apóstoli": {
+  "pages": "v2 pdf 638-645 (book pp. 556-563)",
+  "v1.ant": "Ego plantávi, Apóllo rigávit: Deus autem increméntum dedit, allelúia.",
+  "v1.cap": [
+   "Philipp. 1.",
+   "Magnificábitur Christus in córpore meo, sive per vitam, sive per mortem. Mihi enim vívere Christus est, et mori lucrum."
+  ],
+  "v1.resp": [
+   "Sancte Paule Apóstole, prædicátor veritátis et Doctor Géntium, intercéde pro nobis ad Deum,",
+   "Qui te elégit.",
+   "Ut digni efficiámur grátia Dei.",
+   "Qui te elégit.",
+   "Qui te elégit."
+  ],
+  "v1.vr": [
+   "Tu es vas electiónis, sancte Paule Apóstole.",
+   "Prædicátor veritátis in univérso mundo."
+  ],
+  "v1.magn": "Sancte Paule Apóstole, prædicátor veritátis et Doctor Géntium, intercéde pro nobis ad Deum, qui te elégit.",
+  "mat.invit": "Laudémus Deum nostrum * In solemnitáte Apóstoli Pauli.",
+  "mat.hymn": [
+   "Doctor egrégie Paule mores ínstrue, / Et mente polum nos transférre sátage: / Donec perféctum largiátur plénius, / Evacuáto quod ex parte gérimus.",
+   "Sit Trinitáti sempitérna glória, / Honor, potéstas atque jubilátio, / In unitáte, cui manet impérium, / Ex tunc, et modo, per ætérna sæcula. Amen."
+  ],
+  "mat.nants": [
+   [
+    "Qui operátus est Petro in Apostolátum operátus est et mihi inter Gentes: et cognovérunt grátiam, quæ data est mihi a Christo Dómino.",
+    "Scio cui crédidi, et certus sum quia potens est depósitum meum serváre in illum diem justus Judex.",
+    "Mihi vívere Christus est, et mori lucrum: gloriári me opórtet in Cruce Dómini nostri Jesu Christi."
+   ],
+   [
+    "Bonum certámen certávi, cursum consummávi, fidem servávi.",
+    "Tu es vas electiónis sancte Paule Apóstole, prædicátor veritátis in univérso mundo.",
+    "Magnus sanctus Paulus, vas electiónis, vere digne est glorificándus: qui et méruit thronum duodécimum possidére."
+   ],
+   [
+    "Ter virgis cæsus sum, semel lapidátus sum, ter naufrágium pértuli pro Christo Dómino.",
+    "Repósita est mihi coróna justítiæ, quam reddet mihi Dóminus in illum diem justus judex.",
+    "Ne magnitúdo revelatiónum extóllat me, datus est mihi stímulus carnis meæ ángelus Sátanæ, qui me colaphízet. Propter quod ter Dóminum rogávi ut auferrétur a me: et dixit mihi Dóminus: Súfficit tibi Paule grátia mea."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "In omnem terram exívit sonus eórum.",
+    "Et in fines orbis terræ verba eórum."
+   ],
+   [
+    "Constítues eos príncipes super omnem terram.",
+    "Mémores erunt nóminis tui Dómine."
+   ],
+   [
+    "Nimis honoráti sunt amíci tui Deus.",
+    "Nimis confortátus est principátus eórum."
+   ]
+  ],
+  "lessons": {
+   "1": "Erant autem in ecclésia, quæ erat Antiochíæ, prophétæ, et doctóres, in quibus Bárnabas, et Simon, qui vocabátur Niger, et Lúcius Cyrenénsis, et Mánahen, qui erat Heródis Tetrárchæ collactáneus, et Saulus. Ministrántibus autem illis Dómino, et jejunántibus, dixit illis Spíritus sanctus: Segregáte mihi Saulum, et Bárnabam in opus, ad quod assúmpsi eos. Tunc jejunántes, et orántes, imponentésque eis manus, dimisérunt illos. Et ipsi quidem missi a Spíritu sancto abiérunt Seléuciam, et inde navigavérunt Cyprum.",
+   "2": "Et cum venissent Salamínam, prædicábant verbum Dei in synagógis Judæórum. Habébant autem et Joánnem in ministério. Et cum perambulássent univérsam ínsulam usque Paphum, invenérunt quemdam virum magum pseudoprophétam, Judæum, cui nomen erat Bárjesu, qui erat cum procónsule Sérgio Paulo viro prudénte. Hic, accersítis Bárnaba, et Saulo, desiderábat audíre verbum Dei. Resistébat autem illis Elymas magus, (sic enim interpretátur nomen ejus) quærens avértere procónsulem a fide.",
+   "3": "Saulus autem, qui et Paulus, replétus Spíritu sancto, íntuens in eum, dixit: O plene omni dolo, et omni fallácia, fili diáboli, inimíce omnis justítiæ, non désinis subvértere vias Dómini rectas. Et nunc ecce manus Dómini super te, et eris cæcus, non videns solem usque ad tempus. Et conféstim cécidit in eum calígo, et ténebræ, et circúiens quærébat qui ei manum daret. Tunc procónsul cum vidísset factum, crédidit admírans super doctrína Dómini. Et cum a Papho navigássent Paulus, et qui cum eo erant, venérunt Pergen Pamphyliæ. Joánnes autem discédens ab eis, revérsus est Jerosólymam.",
+   "4": "Sæpe fúlgido cæli globo delectátus óculus, ad spectáculum oppósiti e regióne lúminis sese violénter inténdit: et licet séntiat áciem suam ímparem radiórum esse certámini, desidério tamen illíus pulchérrimi lúminis intuéndi, libénter inaccessíbili radiántis orbis reluctátur corúsco. Tale ígitur quídpiam ego ipse perpétior, qui cum vídeam própriæ mentis óculos ex rádiis Apostólici splendóris hebetári, cúpio tamen Pauli ánimam, miro fulgóre virtútum rutilántem, velut éminus intuéri, et contra importábiles solis micátus contentiósa subíre certámina. Sol enim quidam est homínibus Paulus, qui totum prorsus orbem fulgéntibus linguæ suæ rádiis illuminávit: quique univérsas circumeúndo gentes, cursum omníno solis imitátus est.",
+   "5": "Judices, in prædicatiónem Evangélii sæviéntes, suæ astábant catérvæ. Reges júgiter idípsum bellum gerébant. Audítam Crucem cuncti abominabántur exércitus, quam sapiéntes recípere nesciébant, quasi signum útique damnáti. Sed Paulo totíus hoc mundi bellum omni erat pace jucúndius. Delectábat enim, quicúmque illum propter Evangélium vulnerábat. Hinc est quod ille Græciam atque Barbáriam cum illátis sibi vulnéribus álacer circuíbat, non minus plagis suis gaudens quam régiis triúmphis: haud áliter delectátus naufrágiis quam céteri acquisítis solent gaudére thesáuris.",
+   "6": "Livoribus, quos ei vérbera sæpius inferébant, quasi quibúsdam gloriabátur corónis, tribulatiónibus ut delíciis utebátur, squalóre cárceris ut paradísi amœnitáte gaudébat. Cui te, o beáte Paule, justórum Véteris Testaménti vel Novi áudeam comparáre? Omnium quippe virtútem, quasi in arca quadam, sed cum multo prorsus cúmulo, condidísti. Dénique, étiam si totum contra te áliquis sigillátim justórum appéndat chorum, invéniet trútinam virtútum pondéribus a tua parte depréssam.",
+   "7": "Sic dícere vidétur: Nolíte turbári, si cum vos inter lupos mitto, tamquam oves et colúmbas esse júbeo. Nam etsi possum contrárium quoque præstáre, et non permíttere ut grave quid patiámini, nec lupis tamquam oves subjécti sitis, sed effícere ut leónibus terribilióres evadátis: tamen sic éxpedit fíeri. Hoc et vos quoque illustrióres fáciet, et meam declarábit virtútem. Sic enim póstea dixit Paulo: Súfficit tibi grátia mea: nam virtus mea in infirmitáte perfícitur. Ipse ígitur vos, ut tales essétis, feci.",
+   "8": "Sed inspiciámus quam prudéntiam éxigit: serpéntis certe. Nam quemádmodum serpens totum seípsum tradit, nec mínimum curat, si ipsum quoque corpus incídi necésse sit, dúmmodo caput suum íntegrum servet: eódem tu quoque modo, præter fidem, cétera pérdere non cures, sive pecúnias, sive corpus, sive étiam vitam ipsam profúndere necésse sit. Fides enim caput est, et radix, qua serváta, étiam si ómnia perdas, ómnia tamen rursus majóre cum glória recuperábis.",
+   "9": "Idcirco nec símplices solum jussit esse, nec prudéntes solum; sed ambo hæc in unum míscuit, ut ea in virtútem convertántur. Quod si rebus ipsis id ita fíeri vidére desíderas, lege Actuum Apostolórum librum: perspícies profécto, cum sæpe Judæórum pópulus in Apóstolos insurréxerit ac dentes exacúerit, illos, colúmbæ simplicitátem imitándo, et cum decénti modéstia respondéndo, iram ipsórum superásse, furórem exstinxísse, ímpetum retardásse."
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Ecce ego mitto vos sicut oves in médio lupórum. Et réliqua.",
+  "homily7": "Homilía sancti Joánnis Chrysóstomi.",
+  "resp": {
+   "1": [
+    "Qui operátus est Petro in Apostolátum operátus est et mihi inter Gentes: et cognovérunt grátiam Dei,",
+    "Quæ data est mihi.",
+    [
+     "Grátia Dei in me vácua non fuit: et grátia ejus semper in me manet."
+    ],
+    [
+     "Quæ data est mihi.",
+     false
+    ]
+   ],
+   "2": [
+    "Scio cui crédidi, et certus sum quia potens est depósitum meum serváre",
+    "In illum diem.",
+    [
+     "Repósita est mihi coróna justítiæ, quam reddet mihi Dóminus."
+    ],
+    [
+     "In illum diem.",
+     false
+    ]
+   ],
+   "3": [
+    "Bonum certámen certávi, cursum consummávi, fidem servávi:",
+    "Ideóque repósita est mihi Coróna justítiæ.",
+    [
+     "Grátia Dei sum id quod sum, et grátia ejus in me vácua non fuit."
+    ],
+    [
+     "Ideóque.",
+     "Coróna justítiæ."
+    ]
+   ],
+   "4": [
+    "Repósita est mihi coróna justítiæ, quam reddet mihi Dóminus",
+    "In illum diem justus judex.",
+    [
+     "Scio cui crédidi, et certus sum quia potens est depósitum meum serváre."
+    ],
+    [
+     "In illum diem justus judex.",
+     false
+    ]
+   ],
+   "5": [
+    "Grátia Dei sum id quod sum,",
+    "Et grátia ejus in me vácua non fuit, sed semper in me manet.",
+    [
+     "Qui operátus est Petro in Apostolátum operátus est et mihi inter Gentes."
+    ],
+    [
+     "Et grátia ejus.",
+     false
+    ]
+   ],
+   "6": [
+    "Mihi vívere Christus est, et mori lucrum:",
+    "Gloriári me opórtet In Cruce Dómini nostri Jesu Christi.",
+    [
+     "Per quem mihi mundus crucifíxus est, et ego mundo."
+    ],
+    [
+     "Gloriári me opórtet.",
+     "In Cruce."
+    ]
+   ],
+   "7": [
+    "Damásci præpósitus gentis Arétæ regis vóluit me comprehéndere: a frátribus per murum",
+    "Submíssus sum in sporta, et sic evási manus ejus in nómine Dómini.",
+    [
+     "Deus et Pater Dómini nostri Jesu Christi scit quia non méntior."
+    ],
+    [
+     "Submíssus sum.",
+     false
+    ]
+   ],
+   "8": [
+    "Tu es vas electiónis sancte Paule Apóstole, prædicátor veritátis in univérso mundo:",
+    "Per quem omnes Gentes cognovérunt grátiam Dei.",
+    [
+     "Intercéde pro nobis ad Deum, qui te elégit."
+    ],
+    [
+     "Per quem.",
+     false
+    ]
+   ],
+   "9": [
+    "Sancte Paule Apóstole, prædicátor veritátis et Doctor Géntium, intercéde pro nobis ad Deum,",
+    "Qui te elégit.",
+    [
+     "Ut digni efficiámur grátia Dei."
+    ],
+    [
+     "Qui te elégit.",
+     "Qui te elégit."
+    ]
+   ]
+  },
+  "al": [
+   "Dedísti hereditátem.",
+   "Timéntibus nomen tuum Dómine."
+  ],
+  "laud.ant": [
+   "Ego plantávi, Apóllo rigávit: Deus autem increméntum dedit, allelúia.",
+   "Libénter gloriábor in infirmitátibus meis, ut inhábitet in me virtus Christi.",
+   "Grátia Dei in me vácua non fuit: sed grátia ejus semper in me manet.",
+   "Damásci præpósitus gentis Arétæ regis vóluit me comprehéndere: a frátribus per murum submíssus sum in sporta, et sic evási manus ejus in nómine Dómini.",
+   "Sancte Paule Apóstole, prædicátor veritátis et Doctor Géntium, intercéde pro nobis ad Deum, qui te elégit."
+  ],
+  "laud.cap": [
+   "Philipp. 1.",
+   "Magnificábitur Christus in córpore meo, sive per vitam, sive per mortem. Mihi enim vívere Christus est, et mori lucrum."
+  ],
+  "laud.hymn": [
+   "Ætérna Christi múnera / Apostolórum glóriam, / Laudes feréntes débitas, / Lætis canámus méntibus.",
+   "Ecclesiárum príncipes, / Belli triumpháles duces, / Cæléstis aulæ mílites, / Et vera mundi lúmina.",
+   "Devóta sanctórum fides, / Invícta spes credéntium, / Perfécta Christi cáritas / Mundi triúmphat príncipem.",
+   "In his patérna glória, / In his volúntas Spíritus, / Exsúltat in his Fílius, / Cælum replétur gáudiis.",
+   "Te nunc Redémptor quæsumus / Ut ipsórum consórtio / Jungas precántes sérvulos, / In sempitérna sæcula. Amen."
+  ],
+  "laud.vr": [
+   "Annuntiavérunt ópera Dei.",
+   "Et facta ejus intellexérunt."
+  ],
+  "laud.bened": "Ego enim jam delíbor, et tempus meæ resolutiónis instat: bonum certámen certávi, cursum consummávi, fidem servávi: súperest mihi coróna justítiæ, quam reddet mihi Dóminus in illa die justus judex.",
+  "comm": {
+   "laud": "Fiat Memoria S. Petri (nisi contingat hoc Festum transferri extra Octavam SS. Apostolorum): Aña. Petre amas me? Pasce oves meas. Tu scis Dómine quia amo te. V. Tu es Petrus. R. Et super hanc petram ædificábo Ecclésiam meam. Oratio. Deus, qui beáto Petro Apóstolo tuo, collátis clávibus regni cæléstis, ligándi atque solvéndi pontifícium tradidísti: concéde ut intercessiónis ejus auxílio a peccatórum nostrórum néxibus liberémur. Qui vivis. ¶ Extra Octavam sanctorum Apostolorum de S. Petro nihil fiat. Deinde (nisi hoc Festum transferatur) fiat Memoria de S. Joanne Baptista: Aña. Tu puer Prophéta Altíssimi vocáberis: præíbis ante Dóminum paráre vias ejus. V. Coróna áurea super caput ejus. R. Expréssa signo sanctitátis. Oratio. Deus, qui præséntem diem honorábilem nobis in beáti Joánnis Nativitáte fecísti: da pópulis tuis spirituálium grátiam gaudiórum, et ómnium fidélium mentes dírige in viam salútis ætérnæ. Per.",
+   "v2": "Memoria de Octava die S. Joannis Baptistæ per Aña Pro eo., V. Fuit homo. et Orationem Deus, qui præséntem diem., ut in j. Vesperis ejusdem Octavæ diei, pag. 563. notatum est."
+  },
+  "tert": {
+   "cap": [
+    "Philipp. 1.",
+    "Magnificábitur Christus. (ut in Laudibus)"
+   ],
+   "rb": [
+    "In omnem terram exívit sonus eórum, * Allelúia, allelúia. In omnem terram. V. Et in fines orbis terræ verba eórum. Allelúia. Glória. In omnem terram."
+   ],
+   "vr": [
+    "Constítues eos príncipes super omnem terram.",
+    "Mémores erunt nóminis tui Dómine."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "2. Tim. 1.",
+    "Scio cui crédidi, et certus sum quia potens est depósitum meum serváre in illum diem."
+   ],
+   "rb": [
+    "Constítues eos príncipes super omnem terram, * Allelúia, allelúia. Constítues eos. V. Mémores erunt nóminis tui Dómine. Allelúia. Glória. Constítues eos."
+   ],
+   "vr": [
+    "Nimis honoráti sunt amíci tui Deus.",
+    "Nimis confortátus est principátus eórum."
+   ]
+  },
+  "non": {
+   "cap": [
+    "2. Tim. 4.",
+    "Bonum certámen certávi, cursum consummávi, fidem servávi. In réliquo repósita est mihi coróna justítiæ, quam reddet mihi Dóminus in illa die justus judex."
+   ],
+   "rb": [
+    "Nimis honoráti sunt amíci tui Deus, * Allelúia, allelúia. Nimis honoráti sunt. V. Nimis confortátus est principátus eórum. Allelúia. Glória. Nimis honoráti sunt."
+   ],
+   "vr": [
+    "Annuntiavérunt ópera Dei.",
+    "Et facta ejus intellexérunt."
+   ]
+  },
+  "v2.ant": "Ego plantávi, Apóllo rigávit: Deus autem increméntum dedit, allelúia.",
+  "v2.cap": [
+   "Ephes. 2.",
+   "Jam non estis hóspites et ádvenæ: sed estis cives sanctórum et doméstici Dei: superædificáti super fundaméntum Apostolórum et Prophetárum, ipso summo angulári lápide Christo Jesu."
+  ],
+  "v2.hymn": [
+   "Aurea luce et decóre róseo, / Lux lucis, omne perfudísti sæculum, / Décorans cælos ínclyto martyrio / Hac sacra die, quæ dat reis véniam.",
+   "Janitor cæli, Doctor orbis páriter, / Júdices sæcli, vera mundi lúmina, / Per crucem alter, alter ense triúmphans, / Vitæ senátum laureáti póssident.",
+   "Olivæ binæ pietátis únicæ, / Fide devótos, spe robústos máxime, / Fonte replétos caritátis géminæ, / Post mortem carnis impetráte vívere.",
+   "Sit Trinitáti sempitérna glória, / Honor, potéstas, atque jubilátio, / In unitáte, cui manet impérium, / Ex tunc, et modo, per ætérna sæcula. Amen."
+  ],
+  "v2.vr": [
+   "In omnem terram exívit sonus eórum.",
+   "Et in fines orbis terræ verba eórum."
+  ],
+  "v2.magn": "Isti sunt duæ olívæ, et duo candelábra lucéntia ante Dóminum: habent potestátem cláudere cælum núbibus, et aperíre portas ejus: quia linguæ eórum claves cæli factæ sunt, allelúia.",
+  "v2.oratio": "Deus, qui hodiérnam diem Apostolórum tuórum Petri et Pauli martyrio consecrásti: da Ecclésiæ tuæ eórum in ómnibus sequi præcéptum, per quos religiónis sumpsit exórdium. Per Dóminum.",
+  "transl_v2": {
+   "ant": "Ego plantávi, Apóllo rigávit: Deus autem increméntum dedit, allelúia.",
+   "cap": [
+    "Philipp. 1.",
+    "Magnificábitur Christus in córpore meo, sive per vitam, sive per mortem. Mihi enim vívere Christus est, et mori lucrum."
+   ],
+   "hymn": [
+    "Doctor egrégie Paule mores ínstrue, / Et mente polum nos transférre sátage: / Donec perféctum largiátur plénius, / Evacuáto quod ex parte gérimus.",
+    "Sit Trinitáti sempitérna glória, / Honor, potéstas atque jubilátio, / In unitáte cui manet impérium, / Ex tunc, et modo, per ætérna sæcula. Amen."
+   ],
+   "vr": [
+    "Tu es vas electiónis, sancte Paule Apóstole.",
+    "Prædicátor veritátis in univérso mundo."
+   ],
+   "magn": "Sancte Paule Apóstole, prædicátor veritátis et Doctor Géntium, intercéde pro nobis ad Deum, qui te elégit.",
+   "oratio": "Deus, qui multitúdinem Géntium beáti Pauli Apóstoli prædicatióne docuísti: da nobis, quæsumus, ut cujus natalítia cólimus, ejus apud te patrocínia sentiámus. Per Dóminum."
+  },
+  "note": "IN COMMEMORATIONE S. PAULI APOSTOLI. DUPLEX. Full Office read from the page. AD I. VESPERAS: '¶ Si contingat hoc festum habere j. Vesperas, dicatur super Psalmos Aña. Ego plantávi ...'; 'Hymnus Doctor egrégie., ut ad Matutinum.'; Oratio Deus, qui multitúdinem (h01.json). '¶ Quod si contingat hoc Festum transferri immediate post aliud habens ij. Vesperas integras, fiat de illo Memoria per Antiphonam, V. et Orationem supra designatam pro j. Vesperis. ¶ Si tamen infra Octavam Apostolorum Festum hoc vel habuerit j. Vesperas, vel fieret de illo Memoria, ut dictum est, fiet tunc quoque propter Octavam Memoria de S. Petro per Antiphonam Petre amas me., V. Tu es Petrus. et Orationem Deus, qui beáto Petro. ut in Laudibus, pag. 560. et pag. 561.' AD MATUTINUM: invitatory and hymn printed; I Nocturn first antiphon with 'Psalmus Cæli enárrant glóriam Dei. cum ceteris de Communi Apostolorum, pag. 27*.'; lessons i-iij 'De Actibus Apostolórum. Lectio j. Cap. 13.'; II Nocturn 'Sermo sancti Joánnis Chrysóstomi. (Homilia 8. de Laud. Pauli.)'; Gospel 'secúndum Matthæum. Lectio vij. Cap. 10.', homily '(Homilia 34. in Matth.)'. Lauds 'AD LAUDES ET PER HORAS ANTIPHONÆ', first with 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'; Oratio Deus, qui multitúdinem; then the memoriæ (comm.laud). Terce: 'Capitulum Magnificábitur Christus. ut in Laudibus.' After None: '¶ Si contingat hoc Festum transferri extra Octavam Solemnem, prædicta RR. dicantur absque Allelúia.' AD II. VESPERAS: '¶ Si Commemoratio S. Pauli propria die xxx. Junii celebretur, sic dicantur ij. Vesperæ: Super Psalmos Aña. Ego plantávi ... Psalmus Dixit Dóminus. cum ceteris de Communi Apostolorum, pag. 34*.' then chapter Jam non estis, hymn Aurea luce, V. In omnem terram, Magnificat Isti sunt duæ olívæ, Oratio Deus, qui hodiérnam diem (Peter and Paul: v2.oratio), Memoria of the Octave day of St John Baptist (comm.v2). '¶ Si vero contingat Commemorationem S. Pauli transferri, hoc modo dicantur ij. Vesperæ.' (transl_v2, new key: ant, chapter, hymn Doctor egrégie, V., Magnificat, Oratio), followed on p. 563 by 'De S. Petro nihil fiat, nisi Commemoratio S. Pauli in ...' (continues p. 563, read with July). As printed: lesson ij 'venissent' unaccented, lesson iij 'Pergen Pamphyliæ'; R. iij and R. vj mark the repeat after Glória with a capital ('Coróna justítiæ', 'In Cruce'); Matins ant. 'justus Judex' (capital J) in the I Nocturn but 'justus judex' in the III; II Vespers hymn 'martyrio' unaccented; the I Vespers V. 'Tu es vas electiónis, sancte' with comma, the II Nocturn antiphon without."
  }
 }
