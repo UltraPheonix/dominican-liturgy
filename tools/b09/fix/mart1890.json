@@ -1,0 +1,898 @@
+{
+ "front": {
+  "spacing_convention": "Transcriber's note: words, accents, capitals and punctuation marks are as printed; the book's loose spacing is normalised to one space before ':' and ';' (as the book mostly sets them) and none before ',' and '.'. Drop capitals and small-capital first words are written normally. Per the Lectori note (pdf 5L), ';' marks the flex, ':' the mediation and '.' the end of the sentence for the chant tone, so the punctuation is kept exactly as printed.",
+  "lectori": {
+   "pages": "pdf 5L",
+   "title": "LECTORI.",
+   "text": "Si Martyrologium, initium Evangelii, vel Regulam et Constitutiones in nota Ordinis, more majorum, legi contigerit, id Lector advertat : in hoc libro ad flexionem indicandam positum esse semicolon (;) ad mediationem vero, colon (:) ad sententiæ finem, punctum (.)",
+   "note": "flexionem, mediationem, finem are in italics. The text ends with '(.)' without a further full stop."
+  },
+  "rubricae": {
+   "pages": "pdf 8R (unnumbered page)",
+   "title": "RUBRICÆ MARTYROLOGII.",
+   "text": "Lectio Martyrologii recitatur quotidie in choro post Laudes, vel post Primam, quando Matutinæ in sero præcedenti dicuntur.\nLegitur autem semper præcedenti die Lectio illa, quæ memorias Sanctorum sequentis diei continet, præponendo Kalendas, Nonas, vel Idus, et quantitatem Lunæ ejusdem sequentis diei, ut suis locis describitur.\nLector non petit benedictionem, sed quando dicitur ultimæ Orationis Per Dóminum nostrum Jesum Christum, etc. vadit ad pulpitum in medio chori, et absolute incipit Lectionem de Martyrologio.\nIn fine cujuslibet diei semper additur : Et álibi : aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum. Et respondetur a Choro : Deo grátias.\nFesta mobilia cum singulis annis mutentur, non potuerunt in Martyrologio adscribi, sed hoc loco posita sunt, ut unumquodque post Kalendarum et Lunæ pronuntiationem immediate præponatur Lectioni Martyrologii illius diei, in qua eo anno celebrabitur, hoc modo.",
+   "note": "The movable-feast announcements that follow on pdf 8R-9L are under 'proper'."
+  },
+  "conclusio": {
+   "pages": "pdf 10L (book p. 2), printed after the entry of 1 January",
+   "text": "Et álibi : aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.\n℟. Deo grátias.\nSic semper terminatur Lectio Martyrologii",
+   "note": "The last line is a rubric, printed with no full stop. The response is printed with the sign ℟."
+  },
+  "luna": {
+   "pages": "pdf 5R-7R (front matter, pages v-viii and 5)",
+   "note": "Summary, not a transcription (the explanation 'Explicatio eorum quæ in Martyrologio ad pronuntiationem Lunæ pertinent' and its tables were not transcribed). Under each day's heading the book prints a table of the 30 Martyrology letters (a b c d e f g h i k l m n p q r s t u, then A B C D E F F G H M N P), each with a number under it. To find the age of the moon for a day, take the year's Golden Number or Epact, look up the Martyrology letter that answers to it in the table for that period (1700-1899, 1900-2199, or the 'Tabella temporaria' for 1890-1929 on pdf 7R), and say the number printed under that letter in the day's table ('Luna ...'). When Golden Number 1 is current, the moon is said one day less than printed from 1 January until the end of that lunation (to 4 Kal. Feb.), except under the capital letter P. The perpetual table and the 'Tabula æquationis' (pdf 7L) explain how the tables are made. Beside each heading, in the inner margin, the book prints the Dominical letter (and, where one falls, the epact numeral at which the new moon falls on that day); in the outer margin, the day of the month ('Die 1.', 'Die 2.' ...)."
+  },
+  "patres": {
+   "pages": "pdf 8L",
+   "note": "A page of patristic sayings on the martyrs (S. Cyprianus, S. Ambrosius, S. Augustinus, S. Gregorius Papa) precedes the rubrics; not directions for the reading, so not transcribed."
+  },
+  "bissextile_23": {
+   "pages": "pdf 30L (book p. 40), before the entry of 23 Feb",
+   "text": "In anno Bissextili omittitur Vigília sancti Matthíæ Apóstoli, quia transfertur in sequentem diem, quæ est 24."
+  },
+  "bissextile_24": {
+   "pages": "pdf 30R (book p. 41), between 23 and 24 Feb",
+   "text": "In anno Bissextili bis pronuntiatur : Sexto Kaléndas Mártii : et eadem Luna, scilicet die 24. et 25. Prima die, idest 24. hoc modo, Sexto Kaléndas Mártii : Luna quota fuerit. Deinde : Vigília sancti Matthíæ Apóstoli. Item : commemorátio plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.",
+   "note": "So in a leap year 24 Feb is announced 'Sexto Kaléndas Mártii' with the vigil of St Matthias only, and the entry printed for 24 Feb (St Matthias) is read for the 25th; 'fuerit' and 'Deinde' are printed without accents."
+  }
+ },
+ "days": {
+  "01-01": {
+   "pages": "pdf 9R-10L (book p. 1-2)",
+   "date_line": "Kaléndis Januárii",
+   "letter": "A",
+   "epact": "*",
+   "text": "Circumcisio Dómini nostri Jesu Christi : et Octáva Nativitátis ejúsdem. Festum totum Duplex. Romæ : sancti Almáchii mártyris. Qui, jubénte Alípio Urbis præfécto, cum díceret, Hódie Octávæ domínici diéi sunt, cessáte a superstitiónibus idolórum, et a sacrifíciis pollútis : a gladiatóribus occísus est. Ibídem via Appia : corónæ sanctórum Mílitum trigínta mártyrum sub Diocletiáno imperatóre. Item Romæ : sanctæ Martínæ vírginis. Quæ sub Alexándro imperatóre divérsis tormentórum genéribus cruciáta : tandem gládio martyrii palmam adépta est. Apud Spolétum : sancti Concórdii Presbyteri et mártyris tempóribus Antoníni imperatóris. Qui primo fústibus cæsus, dehinc equúleo suspénsus ; ac póstea in cárcere macerátus, ibíque Angélica visitatióne consolátus : demum gládio vitam finívit. Cæsaréæ in Cappadócia : deposítio sancti Basílii Epíscopi, cujus celébritas décimo octávo Kaléndas Júlii, qua die ordinátus fuit Epíscopus, potíssimum recólitur. In África : beáti Fulgéntii Ecclésiæ Ruspénsis Epíscopi. Qui témpore Wandálicæ persecutiónis, ob Cathólicam fidem, eximiámque doctrínam ab Ariánis multa perpéssus, et in Sardíniam relegátus ; tandem ad própriam Ecclésiam redíre permíssus : vita et verbo clarus, sancto fine quiévit. In território Lugdunénsi, Monastério Jurénsium : sancti Eugéndi Abbátis, cujus vita virtútibus et miráculis plena refúlsit. Apud Silviniacum : sancti Odilónis Abbátis Cluniacénsis. Qui primus Commemoratiónem ómnium Fidélium Defunctórum, prima die post festum ómnium Sanctórum, in suis Monastériis fieri præcépit : quem ritum póstea universális Ecclésia recípiens comprobávit. Alexandríæ : deposítio sanctæ Euphrósynæ vírginis, quæ in Monastério virtúte abstinéntiæ, ac miráculis cláruit.",
+   "closing": "Et álibi : aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.\n℟. Deo grátias.",
+   "note": "Heading printed 'Kaléndis Januárii : Luna' with 'A*' at the right. 'Circumcisio' is a drop capital C + small capitals; 'Jesu Christi' in small capitals. Outer margin 'Die 1.' The closing is followed by the rubric 'Sic semper terminatur Lectio Martyrologii' (see front.conclusio).",
+   "not_ok": [
+    "'cruciáta': a small mark over the final a looks like a second accent (probably a printing blemish; transcribed 'cruciáta')"
+   ]
+  },
+  "01-02": {
+   "pages": "pdf 10L (book p. 2)",
+   "date_line": "Quarto Nonas Januárii",
+   "letter": "B",
+   "epact": "xxix",
+   "text": "Octava sancti Stéphani protomártyris. Tres Lectiones, Romæ : commemorátio plurimórum sanctórum Mártyrum. Qui spreto Diocletiáni imperatóris edícto, quo tradi sacri códices jubebántur : pótius córpora carnifícibus, quam sancta dare cánibus maluérunt. Antiochíæ : pássio beáti Isidóri Epíscopi. Tomis in Ponto : sanctórum trium fratrum Argéi, Narcíssi, et Marcellíni púeri. Qui sub Licínio príncipe inter tirónes comprehénsus ; cum nollet militáre, cæsus ad mortem, et diu in cárcere macerátus, demum in mare mersus : martyrium consummávit. Fratres vero ejus gládio perémpti sunt. In Thebáide : sancti Macárii Alexandríni Abbátis.",
+   "closing": "",
+   "note": "'Octava' is a drop capital O + small capitals. Margins: 'xxix' and 'B' left of the heading; 'Die 2.' outer margin.",
+   "not_ok": [
+    "'Tres Lectiones,' : the mark after 'Lectiones' at the line end looks like a comma (perhaps a damaged full stop); transcribed as it looks",
+    "'Qui spreto': the i of 'Qui' carries a stray mark like an accent (blemish; transcribed 'Qui')"
+   ]
+  },
+  "01-03": {
+   "pages": "pdf 10R (book p. 3)",
+   "date_line": "Tértio Nonas Januárii",
+   "letter": "C",
+   "epact": "xxvi",
+   "text": "Octava sancti Joánnis Apóstoli et Evangelístæ. Tres Lectiones. Romæ via Appia : natális sancti Antéri Papæ. Qui sub Júlio Maximíno passus est : et in cœmetério Callísti sepúltus. Eódem die : sancti Petri, qui apud civitátem Aulónam crucis supplício est interémptus. In Hellespónto : sanctórum mártyrum Cyríni, Primi, et Theógenis. Cæsaréæ in Cappadócia : sancti Górdii centuriónis, de cujus láudibus exstat præclára Basílii Magni orátio in ejus die festo habita. Lutétiæ Parisiórum : sanctæ Genovéfæ vírginis. Quæ a beáto Germáno ; Antisiodorénsi Epíscopo, Christo dicáta : admirándis virtútibus et miráculis cláruit.",
+   "closing": "",
+   "note": "'Octava' drop capital + small capitals. 'Die 3.' in the outer margin. Handwritten marks in this copy over 'Octava'/'sancti' and over 'Lectiones' (not print). 'Germáno ;' is printed with a semicolon (kept).",
+   "not_ok": []
+  },
+  "01-04": {
+   "pages": "pdf 10R-11L (book p. 3-4)",
+   "date_line": "Prídie Nonas Januárii",
+   "letter": "D",
+   "epact": "xxv",
+   "text": "Octava sanctórum Innocéntium. Tres Lectiones. In Creta : natális sancti Titi. Qui ab Apóstolo Paulo Creténsium Epíscopus ordinátus ; post prædicatiónis offícium fidelíssime consummátum, beátum finem adéptus : sepúltus est in Ecclésia, ubi a beáto Apóstolo dignus miníster fúerat constitútus. Romæ : sanctórum mártyrum Prisci Presbyteri, et Priscilliáni Clérici, ac Benedíctæ religiósæ féminæ, qui témpore impiíssimi Juliáni gládio martyrium complevérunt. Item Romæ : beátæ Dafrósæ uxóris sancti Flaviáni mártyris. Quæ post interfectiónem viri sui, primum exsílio relegáta : deinde sub præfáto príncipe cápite plexa est. Bonóniæ : sanctórum Hermétis, Aggæi, et Cáii mártyrum, qui sub Maximiáno imperatóre passi sunt. In Africa : præclarissimórum mártyrum Aquilíni, Gémini, Eugénii, Marciáni, Quincti, Theódoti, et Tryphónis. Apud Língonas : sancti Gregórii Epíscopi, miráculis clari.",
+   "closing": "",
+   "note": "'Die 4.' in the outer margin.",
+   "not_ok": []
+  },
+  "01-05": {
+   "pages": "pdf 11L (book p. 4)",
+   "date_line": "Nonis Januárii",
+   "letter": "E",
+   "epact": "xxvi",
+   "text": "Vigilia Epiphaníæ Dómini. Romæ : sancti Telésphori Papæ, qui sub Antoníno Pio, post multos labóres pro Christi confessióne, illústre martyrium duxit. In Ægypto : commemorátio plurimórum sanctórum Mártyrum, qui in Thebáide, sub persecutióne Diocletiáni, divérso tormentórum génere cæsi sunt. Antiochíæ : sancti Simeónis Mónachi. Qui in colúmna stans multos annos vixit, unde et Stylítæ cognómen accépit : cujus vita et conversátio éxstitit admirábilis. Alexandríæ : sanctæ Syncléticæ, cujus res præcláre gestas sanctus Athanásius litterárum monuméntis commendávit. Romæ : sanctæ Æmiliánæ vírginis, ámitæ sancti Gregórii Papæ. Quæ vocánte Tharsílla soróre, quæ ad Deum præcésserat : hac ipsa die migrávit ad Dóminum.",
+   "closing": "",
+   "note": "'Vigilia' drop capital + small capitals. 'Die 5.' outer margin.",
+   "not_ok": []
+  },
+  "01-06": {
+   "pages": "pdf 11L-11R (book p. 4-5)",
+   "date_line": "Octávo Idus Januárii",
+   "letter": "F",
+   "epact": "xxv",
+   "text": "Epiphania Domini. Festum totum Duplex. In território Rheménsi : pássio sanctæ Macræ vírginis. Quæ in persecutióne Diocletiáni, jubénte Ríctio Varo præside, cum in ignem esset præcipitáta, et permansísset illæsa, dehinc mammíllis abscíssis, et squalóre cárceris afflícta ; super testas étiam acutíssimas, ac prunas volutáta : orans migrávit ad Dóminum. Rhédonis in Gállia : sancti Melánii Epíscopi et Confessóris. Qui post innumerabílium signa virtútum, júgiter cœlo inténtus : gloriósus migrávit a sæculo. Floréntiæ : sancti Andréæ Corsíni Florentíni Carmelítæ Epíscopi Fesuláni. Quem miráculis clarum Urbánus Octávus in Sanctórum númerum rétulit : cujus festívitas prídie nonas Februárii celebrátur. Gerrhis in Ægypto : sancti Nilammónis reclúsi. Qui dum ad Episcopátum traherétur invítus : in oratióne spíritum Deo réddidit.",
+   "closing": "",
+   "note": "'Epiphania Domini.' is a drop capital E + small capitals (no accents). 'Die 6.' outer margin.",
+   "not_ok": []
+  },
+  "01-07": {
+   "pages": "pdf 11R (book p. 5)",
+   "date_line": "Séptimo Idus Januárii",
+   "letter": "G",
+   "epact": "xxiv",
+   "text": "Relatio púeri Jesu de Ægypto. Eódem die : natális beáti Luciáni Antiochénæ Ecclésiæ Presbyteri, et Mártyris. Qui satis clarus doctrína et eloquéntia, passus est Nicomedíæ ob Christi confessiónem in persecutióne Galérii Maximiáni ; sepultúsque est Helenópoli in Bithynia : cujus laudes sanctus Joánnes Chrysóstomus celebrávit. Antiochíæ : sancti Cleri Diaconi. Qui pro confessiónis glória sépties tortus, ac diu in cárcere macerátus : ad últimum decollátus, martyrium consummávit. In civitáte Heracléa : sanctórum mártyrum Felícis et Januárii. Eódem die : sancti Juliáni mártyris. In Dácia : sancti Nicétæ Epíscopi, qui feras, et bárbaras gentes Evangélii prædicatióne mites réddidit, ac mansuétas.",
+   "closing": "",
+   "note": "'Relatio' drop capital R + small capitals; 'Jesu' in small capitals. 'Die 7.' outer margin.",
+   "not_ok": []
+  },
+  "01-08": {
+   "pages": "pdf 12L (book p. 6)",
+   "date_line": "Sexto Idus Januárii",
+   "letter": "A",
+   "epact": "xxiii",
+   "text": "Bellovaci in Gálliis : sanctórum mártyrum Luciáni Presbyteri, Maximiáni, et Juliáni. Quorum duo últimi a persecutóribus gládio perémpti sunt. Beátus autem Luciánus, qui cum sancto Dionysio in Gálliam vénerat, post nímiam cædem, cum Christi nomen viva voce confitéri non timuísset : priórum senténtiam et ipse excépit. Hierápoli in Asia : sancti Apollináris Epíscopi, qui sub Marco Antoníno Vero, sanctitáte atque doctrína flóruit. Neápoli in Campánia : natális sancti Severíni Epíscopi, fratris beáti Victoríni mártyris. Qui post multárum virtútum perpetratiónem : plenus sanctitáte quiévit. Eódem die apud Nóricos : sancti Severíni Abbátis. Qui apud eam gentem Evangélium propagávit : et Noricórum dictus est Apóstolus.",
+   "closing": "",
+   "note": "'Bellovaci' drop capital B + small capitals. 'Die 8.' outer margin. A cross (✝, perhaps by hand, perhaps the printed red cross seen before 'Anniversarium.' on 4 Feb) follows 'Apóstolus.' in this copy.",
+   "not_ok": []
+  },
+  "01-09": {
+   "pages": "pdf 12L-12R (book p. 6-7)",
+   "date_line": "Quinto Idus Januárii",
+   "letter": "B",
+   "epact": "xxii",
+   "text": "Antiochiæ sub Diocletiáno et Maximiáno : natális sanctórum Juliáni mártyris, et Basilíssæ vírginis uxóris ejus. Quæ cum viro suo virginitáte serváta : in pace vitam finívit. Juliánus vero (postquam multitúdo Sacerdótum, et ministrórum Ecclésiæ Christi, quæ propter immanitátem persecutiónis ad eos confúgerat, igne cremáta est) Marciáni præsidis jussu plúrimis torméntis cruciátus : capitálem senténtiam accépit. Cum quo étiam Antónius Présbyter, et Anastásius, quem ipse Juliánus a morte suscitátum, grátiæ Christi partícipem fécerat : et Celsus puer, una cum matre sua Marcionílla, ac septem fratres, aliíque plúrimi passi sunt. In Mauritánia Cæsariénsi : sanctæ Marciánæ vírginis, quæ béstiis trádita martyrium consummavit. Smyrnæ : sanctórum mártyrum Vitális, Revocáti, et Fortunáti. Sebáste in Arménia : sancti Petri Epíscopi, fratris sancti Basílii Magni.",
+   "closing": "",
+   "note": "'Antiochiæ' drop capital A + small capitals (so unaccented). 'Die 9.' outer margin. 'Présbyter' is printed with an accent here. 'consummavit' (Marciana) is printed without an accent (kept as printed).",
+   "not_ok": []
+  },
+  "01-10": {
+   "pages": "pdf 12R (book p. 7)",
+   "date_line": "Quarto Idus Januárii",
+   "letter": "C",
+   "epact": "xxi",
+   "text": "Amaranthi in Lusitánia : beáti Gundisálvi confessóris Ordinis Prædicatórum. Qui plenus spíritu sancti Patris sui Domínici : prædicatiónem Evangélii vitæ exémplo, et miraculórum frequéntia júgiter obsignávit. Festum totum Duplex. In Cypro : beáti Nicánoris Diáconi de septem primis. Qui grátia fídei, et virtúte admirándus : gloriosíssime coronátus est. Romæ : sancti Agathónis Papæ. Qui sanctitáte et doctrína conspícuus : quiévit in pace. Medioláni : sancti Joánnis Boni Epíscopi et confessóris. Constantinópoli : sancti Marciáni Presbyteri.",
+   "closing": "",
+   "note": "'Amaranthi' drop capital A + small capitals. 'Die 10.' outer margin.",
+   "not_ok": []
+  },
+  "01-11": {
+   "pages": "pdf 12R-13L (book p. 7-8)",
+   "date_line": "Tértio Idus Januárii",
+   "letter": "D",
+   "epact": "xx",
+   "text": "Romæ : natális sancti Hygíni Papæ, qui in persecutióne Antoníni glorióse martyrium consummávit. In Africa : beáti Sálvii mártyris, in cujus die natáli sanctus Augustínus sermónem hábuit ad pópulum Carthaginénsem. Alexandríæ : sanctórum mártyrum Petri, Sevéri, et Leúcii. In Cappadócia, vico Magariásso : sancti Theodósii Cœnobiárchæ. Qui multa pro fide Cathólica passus : in pace tandem quiévit. Suppentóniæ apud montem Soráctem : sancti Anastásii Mónachi, et sociórum, qui divínitus vocáti migravérunt ad Dóminum.",
+   "closing": "",
+   "note": "'Romæ' drop capital R + small capitals. 'Die 11.' outer margin.",
+   "not_ok": []
+  },
+  "01-12": {
+   "pages": "pdf 13L (book p. 8)",
+   "date_line": "Prídie Idus Januárii",
+   "letter": "E",
+   "epact": "xix",
+   "text": "Romæ : sanctæ Tatiánæ mártyris. Quæ sub Alexándro imperatóre uncis atque pectínibus laniáta, béstiis expósita, et in ignem projécta, sed nil læsa ; gládio demum percússa migrávit in cœlum. In Acháia : sancti Sátyri mártyris. Qui ante quoddam idólum tránsiens, cum exsufflásset in illud, signans sibi frontem : statim idólum córruit. Ob quam causam decollátus est. Eódem die : sancti Arcádii mártyris, génere et miráculis clari. Ephesi : pássio sanctórum quadragínta duórum Monachórum. Qui ob cultum sanctárum imáginum sub Constantíno Coprónymo sævíssime cruciáti : martyrium complevérunt.",
+   "closing": "",
+   "note": "'Romæ' drop capital R + small capitals. 'Die 12.' outer margin.",
+   "not_ok": []
+  },
+  "01-13": {
+   "pages": "pdf 13L-13R (book p. 8-9)",
+   "date_line": "Idibus Januárii",
+   "letter": "F",
+   "epact": "xviii",
+   "text": "Octava Epiphaníæ. Simplex. Romæ via Lavicána : corónæ sanctórum Mílitum quadragínta, quas sub Galliéno imperatóre pro confessióne veræ fídei percípere meruérunt. Singidóni in Mysia superióri : sanctórum mártyrum Hérmyli, et Stratónici, qui post sæva torménta sub Licínio imperatóre in Istrum flumen demérsi sunt. Córdubæ : sanctórum mártyrum Gumesíndi Presbyteri, et Servidéi Mónachi. Cæsaréæ in Cappadócia : sancti Leóntii Epíscopi, qui sub Licínio advérsus Gentíles, et sub Constantíno advérsus Ariános plúrimum decertávit. Amaséæ in Ponto : sanctæ Gláphyræ vírginis.",
+   "closing": "",
+   "note": "'Octava' drop capital O + small capitals. 'Die 13' outer margin.",
+   "not_ok": []
+  },
+  "01-14": {
+   "pages": "pdf 14R (book p. 9; second scan of the page, without the pasted slip; pdf 13R is the same page with a slip over it)",
+   "date_line": "Decimonóno Kaléndas Februárii",
+   "letter": "G",
+   "epact": "xvii",
+   "text": "Pictavis in Gállia : natális sancti Hilárii Epíscopi et confessóris. Qui ob Cathólicam fidem, quam strénue propugnávit, quadriénnio apud Phrygiam relegátus : inter ália mirácula mórtuum suscitávit. Migrávit in cælum Idibus Januárii : sed ejus festívitas hódie celebrátur. Festum Duplex In Judæa : sancti Malachíæ Prophétæ. In monte Sina : sanctórum trigínta octo Monachórum a Saracénis ob Christi fidem interfectórum. In Ægypto in Raíthi regióne : sanctórum quadragínta trium Monachórum, qui pro Christiána religióne a Blémmiis occísi sunt. In Africa : sancti Euphrásii Epíscopi. In Syria : sancti Juliáni Sabæ senióris, qui Valéntis imperatóris témpore fidem Cathólicam Antiochíæ pene collápsam virtúte miraculórum eréxit. Neocæsaréæ in Ponto : sanctæ Macrínæ discípulæ beáti Gregórii Thaumatúrgi, áviæ sancti Basílii, quæ eúmdem educávit in fide.",
+   "closing": "",
+   "note": "'Pictavis' drop capital P + small capitals. 'Die 14' outer margin. 'Festum Duplex' is printed with no full stop before 'In Judæa' (kept as printed). In the first scan (pdf 13R) a handwritten slip is pasted over the lower part of this entry; it reads (handwriting, not print): 'In urbe Fogan, Imperii Sinensis, passio beati Francisci de Capillas, sacerdotis missionarii ex Ordine Praedicatorum, qui primus omnium inter praecones apostolicos fidem Christi in eodem Imperio sanguine suo obsignavit. Festum totum Duplex. (Evangelium Nisi gr[anum] in pag. 331)'. At the foot of the page a hand has added a star and 'In urbe ... ut supra' beside 15 Jan.",
+   "not_ok": []
+  },
+  "01-15": {
+   "pages": "pdf 14R-15L (book p. 9-10; pdf 13R is a first scan of p. 9)",
+   "date_line": "Décimo octávo Kaléndas Februárii",
+   "letter": "A",
+   "epact": "xvi",
+   "text": "Solemnitas sanctíssimi Nóminis Jesu. Festum totum Duplex. In Judǽa : sanctórum Hábácuc et Michǽæ Prophetárum, quorum córpora sub Theodósio senióre divína revelatióne repérta sunt. In Ægypto : sancti Macárii Abbátis, discípuli beáti Antónii, vita et miráculis celebérrimi. Avérnis in Gállia : sancti Boníti Epíscopi et confessóris In território Andegavénsi : sancti Mauri Abbátis, discípuli sancti Benedícti ; cujus disciplínis ab infántia erudítus, quantum in eis profécerit, inter ália, quæ apud eum pósitus gessit, pédibus super aquas incédens patefécit : in Gállias inde ab eo diréctus, constrúcto ibi célebri Monastério, cui quadragínta annis præfuit, miraculórum glória clarus, in pace quiévit. Memoria. Romæ : sancti Joánnis Calybítæ. Qui aliquándiu in ángulo domus patérnæ, deínde in tugúrio in ínsula Tiberína ignótus paréntibus habitávit ; a quibus in morte ágnitus, clarus miráculis, in eódem loco sepúltus est : ubi póstea in ejus honórem Ecclésia constrúcta est.",
+   "closing": "",
+   "note": "'Solemnitas' drop capital S + small capitals; 'Jesu' small capitals. Outer margin 'Di[e 15]' (clipped). Printed with accented æ: 'Judǽa', 'Michǽæ'; and with two accents 'Hábácuc' (as printed). A handwritten star and 'V' are drawn at the drop capital in this copy. 'sanctíssimi' is accented (clear in the second scan pdf 14R; the accent is lost in the first scan pdf 13R). 'confessóris In território' is printed with no full stop after confessóris (kept). 'Memoria.' (for St Maurus) is printed as a separate word with a full stop.",
+   "not_ok": []
+  },
+  "01-16": {
+   "pages": "pdf 15L-15R (book p. 10-11)",
+   "date_line": "Decimoséptimo Kaléndas Februárii",
+   "letter": "B",
+   "epact": "xv",
+   "text": "In óppido Soncíni diœcésis Cremonénsis : beátæ Stéphanæ de Quinzánis vírginis Ordinis Prædicatórum, quæ quarto Nonas Januárii migrávit ad Sponsum. Festum Duplex. Romæ via Salária : natális sancti Marcélli Papæ et mártyris. Qui ob Cathólicæ fídei confessiónem, jubénte Maxéntio tyránno, primo fústibus cæsus : deínde ad servítium animálium cum custódia pública deputátus ; ibídem serviéndo, amíctu indútus cilícino : defúnctus est. Memoria Maróchii in Africa : pássio sanctórum mártyrum Ordinis Minórum, Berárdi, Petri, Accúrsii, Adjúti, et Othónis. Areláte : sancti Honoráti Epíscopi et confessóris, cujus vita doctrína et miráculis fuit illústris. Rhinocolúræ in Ægypto : sancti Melæ Epíscopi. Qui sub Valénte exsílium, et ália grávia pro fide Catholica passus : in pace quiévit. Fundis in Campánia : sancti Honoráti Abbátis, cujus méminit beátus Gregórius Papa. In Monastério Perónæ : sancti Fúrsei confessóris. Romæ : sanctæ Priscíllæ, quæ se súaque mártyrum obséquio mancipávit.",
+   "closing": "",
+   "note": "'In' drop capital I; 'N' small capital. 'Die 16' outer margin. 'Memoria' (for St Marcellus) is followed directly by 'Maróchii' with no visible stop. 'Catholica' (St Melas) is printed without an accent (kept).",
+   "not_ok": [
+    "'Sponsum. Festum': the stop after 'Sponsum' is hidden under a handwritten bracket mark (a full stop is presumed but not seen); a handwritten comma-like mark also follows 'Duplex.'",
+    "'Memoria Maróchii': no stop is visible after 'Memoria' (in 15 Jan the same word is printed 'Memoria.'); possibly a misprint or a faint stop",
+    "'Ægypto' (Rhinocolúræ): the Æ is damaged and reads like 'Egypto'"
+   ]
+  },
+  "01-17": {
+   "pages": "pdf 15R (book p. 11)",
+   "date_line": "Sextodécimo Kaléndas Februárii",
+   "letter": "C",
+   "epact": "xiv",
+   "text": "In Thebáide : sancti Antónii Abbátis. Qui multórum Monachórum pater, vita et miráculis præclaríssimus vixit : cujus gesta sanctus Athanásius insígni volúmine prosecútus est. Ejus autem sacrum corpus sub Justiniáno imperatóre divína revelatióne repértum, atque Alexandríam delátum : in Ecclésia sancti Joánnis Baptístæ humátum fuit. Festum [...] Duplex Apud Língonas : sanctórum tergeminórum Speusíppi, Eleusíppi, et Meleusíppi. Qui cum ávia sua Leonílla : martyrio coronáti sunt témpore Marci Aurélii imperatóris. Apud Bitúricas : deposítio sancti Sulpítii Epíscopi, cognoménto Pii, cujus vita, et mors pretiósa gloriósis miráculis commendátur. Romæ in Monastério sancti Andréæ : beatórum Monachórum Antónii, Méruli, et Joánnis, de quibus scribit sanctus Gregórius Papa.",
+   "closing": "",
+   "note": "'In' drop capital I, 'N' small capital. 'Die 17' outer margin.",
+   "not_ok": [
+    "'Festum [...] Duplex Apud': an empty space of about one word stands between 'Festum' and 'Duplex' (the word has been erased in this copy; on 21 Jan the same word 'totum' is struck out by hand, so it was probably printed 'Festum totum Duplex'), and no stop is visible after 'Duplex'"
+   ]
+  },
+  "01-18": {
+   "pages": "pdf 15R-16L (book p. 11-12)",
+   "date_line": "Quintodécimo Kaléndas Februárii",
+   "letter": "D",
+   "epact": "xiii",
+   "text": "Cathedra sancti Petri Apóstoli : qua primum Romæ sedit. Festum Duplex. Ibídem : pássio sanctæ Priscæ vírginis et mártyris, quæ sub Cláudio imperatóre post multa torménta martyrio coronáta est. Memoria. In Ponto : natális sanctórum mártyrum Moséi et Ammónii. Qui cum essent mílites, primo ad metálla damnáti : novíssime igni tráditi sunt. Ibídem : sancti Athenógenis antíqui Theólogi. Qui per ignem consummatúrus martyrium : hymnum lætus cécinit, quem et discípulis scriptum relíquit. Turónis in Gállia : sancti Volusiáni Epíscopi. Qui a Gothis captus : in exsílio spíritum Deo réddidit. Ibídem : sancti Leobárdi inclúsi, qui mira abstinéntia, et humilitáte refúlsit. In Británnia : sancti Deícolæ Abbátis, discípuli beáti Columbáni.",
+   "closing": "",
+   "note": "'Cathedra' drop capital C + small capitals. 'Die 18' outer margin. In this copy a hand has written 'tum' in the margin with an insertion mark between 'Festum' and 'Duplex' (i.e. 'Festum totum Duplex'); not print. A cross mark (✠, perhaps by hand, perhaps the printed red cross seen before 'Anniversarium.' on 4 Feb) follows 'Columbáni.' in this copy.",
+   "not_ok": []
+  },
+  "01-19": {
+   "pages": "pdf 16L-16R (book p. 12-13)",
+   "date_line": "Quartodécimo Kaléndas Februárii",
+   "letter": "E",
+   "epact": "xii",
+   "text": "Morbinii in Rhætia : beáti Andréæ Piscariénsis, Prædicatóris insígnis. Qui apud Vallem Tellínam magna sanctitátis, doctrínæ, ac exímiæ caritátis monuménta relíquit : miraculísque cláruit. Festum Duplex. Nolæ in Campánia : natális sancti Felícis Presbyteri. Qui, ut sanctus Paulínus Epíscopus scribit, cum a persecutóribus post torménta in cárcerem mitterétur ; et cóchleis ac téstulis vinctus superpósitus jacéret : nocte ab Angelo solútus, atque edúctus fuit. Póstmodum vero cessánte persecutióne, cum vitæ exémplo, ac doctrína multos ad fidem Christi convertísset ; clarus miráculis in pace quiévit decimonóno Kaléndas Februárii : sed hódie s[...]émni[...]tas ejus ágitur. Memoria. Romæ via Cornélia [...]ncto[...] mártyrum Márii et Marthæ cónjugum, et fili[...]rum Audífacis et Abachum, nobílium Persárum, qui Romam tempóribus Cláudii príncipis ad oratiónem vénerant. E quibus post tolerátos fustes, equúleum, ignes, ungues férreos, manuúmque præcisiónem : Martha in Nympha necáta est, céteri sunt decolláti, et córpora eórum incénsa. Smyrnæ : natális beáti Germánici mártyris. Qui cum primæva ætátis venustáte floréret, sub Marco Antoníno, et Lúcio Aurélio per grátiam virtútis Dei metum corpóreæ fragilitátis exclúdens : sponte præparátam sibi béstiam damnátus a júdice provocávit. Cujus déntibus comminútus : vero pani Dómino Jesu Christo, pro ipso móriens, méruit incorporári. Apud Spolétum : pássio sancti Pontiáni mártyris, témpore Antoníni imperatóris. Quem Fabiánus judex pro Christo vehementíssime virgis cæsum : jussit super carbónes nudis pédibus ambuláre. A quibus nil læsus : equúleo et uncis férreis jussus est suspéndi, et sic in cárcerem trudi, ubi Angélica visitatióne méruit confortári. Post quæ leónibus expósitus ; et plumbo fervénti perfúsus : tandem gládio percússus est.",
+   "closing": "",
+   "note": "'Morbinii' drop capital M + small capitals. 'Die 19' outer margin. In this copy a hand has written 'Semi' in the margin with a mark between 'Festum' and 'Duplex' (i.e. Semiduplex); not print.",
+   "not_ok": [
+    "'hódie s[...]émni[...]tas ejus': blank patches in the scan; only 's', 'émni' and 'tas' are visible (presumably 'solémnitas', not seen whole)",
+    "'via Cornélia [...]ncto[...] mártyrum': blank patch; only 'ncto' visible, and the punctuation after 'Cornélia' cannot be seen (presumably ': sanctórum')",
+    "'fili[...]rum': blank patch over the middle of the word (presumably 'filiórum'; accent not seen)"
+   ]
+  },
+  "01-20": {
+   "pages": "pdf 16R-17L (book p. 13-14)",
+   "date_line": "Tertiodécimo Kaléndas Februárii",
+   "letter": "F",
+   "epact": "xi",
+   "text": "Romæ : natális sancti Fabiáni Papæ. Qui témpore Décii martyrium passus : in cœmetério Callísti sepúltus est. Ibídem ad Catacúmbas : sancti Sebastiáni mártyris. Qui sub Diocletiáno imperatóre cum habéret principátum primæ cohórtis, sub título Christianitátis jussus est ligári in médio campo, et sagittári a milítibus : atque ad últimum fústibus cædi, donec defíceret. Festum [...] Duplex. Nycææ in Bithynia : sancti Neóphyti mártyris. Qui quintumdécimum annum ætátis agens, flagris cæsus, in fornácem immíssus, feris objéctus, cum permanéret illæsus ; et Christi fidem constánter profiterétur : gládio tandem occísus est. Cæsénæ : sancti Mauri Epíscopi scopi, virtútibus et miráculis clari. In Palæstína : natális sancti Euthymii Abbátis, qui zelo Cathólicæ disciplínæ, et virtúte miraculórum, témpore Marciáni imperatóris, in Ecclésia flóruit.",
+   "closing": "",
+   "note": "'Romæ' drop capital R + small capitals. 'Die 20.' outer margin.",
+   "not_ok": [
+    "'Festum [...] Duplex.': 'Festum' looks retouched (darker, ends like 'Festun') and the rest of the line is blank: a word (probably 'totum', as on 21 Jan) has been erased in this copy; 'Duplex.' stands on the next line"
+   ]
+  },
+  "01-21": {
+   "pages": "pdf 17L (book p. 14)",
+   "date_line": "Duodécimo Kaléndas Februárii",
+   "letter": "G",
+   "epact": "x",
+   "text": "Romæ : pássio sanctæ Agnétis vírginis. Quæ sub præfécto Urbis Symphrónio ígnibus injécta, sed iis per oratiónem ejus exstínctis : gládio percússa est. De ea beátus Hierónymus hæc scribit. Omnium géntium lítteris atque linguis, præcípue in Ecclésiis, Agnétis vita laudáta est : quæ et ætátem vicit, et tyránnum, et títulum castitátis martyrio consecrávit. Festum totum Duplex. Athénis : natális sancti Públii Epíscopi. Qui post sanctum Dionysium Areopagítam, Atheniénsium Ecclésiam nobíliter rexit ; et præclárus virtútibus, ac doctrína præfúlgens : ob Christi martyrium glorióse coronátur. Tarracóne in Hispánia : sanctórum mártyrum Fructuósi Epíscopi, Augúrii, et Eulógii Diaconórum. Qui témpore Galliéni, primo in cárcerem trusi, deínde flammis injécti : exústis vínculis, mánibus in modum crucis expánsis. orántes martyrium complevérunt. In quorum die natáli : sanctus Augustínus sermónem ad pópulum hábuit. Trecis : sancti Pátrocli mártyris, qui sub Aureliáno imperatóre martyrii corónam proméruit. Papíæ : sancti Epiphánii Epíscopi et confessóris.",
+   "closing": "",
+   "note": "'Romæ' drop capital R + small capitals. 'Die 21' outer margin. 'totum' in 'Festum totum Duplex' is struck through by hand in this copy (print kept).",
+   "not_ok": [
+    "'expánsis. orántes': the mark after 'expánsis' looks like a full stop, but a lower-case word follows; probably a comma with a broken tail"
+   ]
+  },
+  "01-22": {
+   "pages": "pdf 17R (book p. 15)",
+   "date_line": "Undécimo Kaléndas Februárii",
+   "letter": "A",
+   "epact": "ix",
+   "text": "Valentiæ in Hispánia Tarraconénsi : sancti Vincéntii Levítæ et mártyris. Qui sub Daciáno impiíssimo præside cárceres, famem, equúleum, distorsiónes membrórum, láminas candéntes, cratem férream ignítam, alíaque tormentórum génera perpéssus : ad martyrii præmium evolávit in cælum. Cujus passiónis nóbilem triúmphum Prudéntius luculénter vérsibus exséquitur : et beátus Augustínus ac sanctus Leo Papa summis láudibus comméndant. Festum totum Duplex. Romæ ad Aquas Sálvias : sancti Anastásii Persæ Mónachi. Qui post plúrima torménta cárceris, vérberum, et vinculórum, quæ in Cæsaréa Palæstínæ perpéssus fúerat ; a Chósroe Persárum rege multis pœnis afféctus, ad últimum decollátus est : cum prius septuagínta sócios in fluénta demérsos ad martyrium præmisísset. Ejus caput Romam delátum est, una cum veneránda ejus imágine : cujus aspéctu fugári dæmones, morbósque curári, Acta secúndi Concílii Nicæni testántur. Ebredúni in Gállia : sanctórum mártyrum Vincéntii, Oróntii, et Victóris, qui in persecutióne Diocletiáni martyrio coronáti sunt.",
+   "closing": "",
+   "note": "'Valentiæ' drop capital V + small capitals. 'Die 22' outer margin. 'alíaque' is printed with the accent on the i (kept as printed).",
+   "not_ok": []
+  },
+  "01-23": {
+   "pages": "pdf 17R-18L (book p. 15-16)",
+   "date_line": "Décimo Kaléndas Februárii",
+   "letter": "B",
+   "epact": "viii",
+   "text": "Barcinone in Hispánia : sancti Raymúndi de Péñafort confessóris, tértii generális Magístri Ordinis Prædicatórum, doctrína, sanctitáte, ac miraculórum glória insígnis. Qui Ordinem beátæ Maríæ de Mercéde Redemptiónis Captivórum fundávit ; Jacóbo Aragónum regi auctor fuit, ut sacrum inquisitiónis Officium in suis regnis institúeret : ex ínsula Baleári majóri Barcinónem reversúrus mare trajécit, solo pállio, super aquas expánso, ingénti miráculo vectus ; jánuis clausis Monastérium intrávit, et quadragínta mórtuos suscitásse memorátur : prope centenárius ad cæléstem glóriam evolávit ipso die Epiphaníæ. E cujus sepúlcro, perénni miráculo, ténuis pulvis, matéria semper inexháusta, enáscitur : quo várii languóres curántur. Relátus est in Sanctórum númerum a Cleménte Octávo. Festum totum Duplex. Romæ : sanctæ Emerentiánæ vírginis et mártyris. Quæ adhuc catechúmena, dum oráret ad sepúlcrum sanctæ Agnétis, cujus fúerat collactánea : a Gentílibus lapidáta est. Memoria. Philíppis in Macedónia : sancti Pármenæ, qui fuit unus de septem primis Diáconis. Hic tráditus grátiæ Dei, injúnctum sibi a frátribus offícium prædicatiónis plena fide consúmmans : sub Trajáno martyrii glóriam est adéptus. Cæsaréæ in Mauritánia : sanctórum mártyrum Severiáni, et Aquilæ uxóris ejus, ígnibus combustórum. Apud Antínoum Ægypti urbem : sancti Asclæ mártyris, qui post divérsa torménta pretiósam Deo ánimam, in flumen præcipitátus, réddidit. Ancyræ in Galátia : sancti Cleméntis Epíscopi. Qui sæpius cruciátus : tandem sub Diocletiáno martyrium consummávit. Alexandríæ : sancti Joánnis Eleemosynárii, ejúsdem urbis Epíscopi, misericórdia in páuperes celebérrimi. Toléti : sancti Ildefónsi Epíscopi. Qui ob singulárem vitæ integritátem, susceptámque defensiónem advérsus hæréticos Dei Genitrícis virginitátem impugnántes, ab eádem candidíssima veste donátus est : ac demum sanctitáte célebris in cælum vocátus.",
+   "closing": "",
+   "note": "'Barcinone' drop capital B + small capitals. 'Die 23' outer margin. 'Péñafort' as printed.",
+   "not_ok": []
+  },
+  "01-24": {
+   "pages": "pdf 18R (book p. 17)",
+   "date_line": "Nono Kaléndas Februárii",
+   "letter": "C",
+   "epact": "vii",
+   "text": "Forolivii in Æmília : beáti Marcolíni confessóris Ordinis Prædicatórum. Festum Duplex. Natális sancti Timóthei, discípuli beáti Pauli Apóstoli. Qui ab eódem Ephesi ordinátus Epíscopus, post multos pro Christo agónes : cum Diánæ immolántes argúeret, lapídibus óbrutus, paulo post obdormívit in Dómino. Memoria. Antiochíæ : sancti Bábylæ Epíscopi. Qui in persecutióne Décii, posteáquam frequénter passiónibus suis, ac cruciátibus glorificáverat Deum : gloriósæ vitæ finem sortítus est in vínculis férreis, cum quibus et suum corpus sepelíri mandávit. Referúntur étiam passi cum eo tres púeri : Urbánus, Prilidiánus, et Epolónius, quos ille in fide Christi instrúxerat. Neocæsaréæ : sanctórum mártyrum Mardónii, Musónii, Eugénii, et Metélli. Qui omnes igni tráditi sunt : et eórum relíquiæ in flumen dispérsæ. Bonóniæ : sancti Zamæ primi ejúsdem civitátis Epíscopi. Qui a sancto Dionysio Románo Pontífice ordinátus : illic Christiánam fidem mirífice propagávit. Fulgínii : sancti Feliciáni. Qui a Victóre Papa ejúsdem civitátis Epíscopus ordinátus : post multos labóres in última senectúte sub Décio martyrio coronátur.",
+   "closing": "",
+   "note": "'Forolivii' drop capital F + small capitals. 'Die 24.' outer margin. In this copy a hand has written 'Se[mi]' with an insertion mark between 'Festum' and 'Duplex' (not print).",
+   "not_ok": []
+  },
+  "01-25": {
+   "pages": "pdf 18R-19L (book p. 17-18)",
+   "date_line": "Octávo Kaléndas Februárii",
+   "letter": "D",
+   "epact": "vi",
+   "text": "Conversio sancti Pauli Apóstoli : quæ fuit secúndo vel primo ab Ascensióne Dómini anno. Festum totum Duplex. Apud Damáscum : natális sancti Ananíæ, qui eúmdem Apóstolum baptizávit. Hic cum Damásci, et Eleutherópoli, alibíque Evangélium prædicásset : sub Licínio júdice nervis cæsus, et laniátus, demum lapídibus oppréssus martyrium consummávit. Antiochíæ : sanctórum martyrum Juventíni et Máximi. Qui sub Juliáno Apóstata martyrio coronáti sunt : in quorum die natáli sanctus Joánnes Chrysóstomus sermónem ad pópulum hábuit. Arvérnis : sanctórum Projécti Epíscopi, et Maríni viri Dei, qui a procéribus ejúsdem urbis passi sunt. Tomis in Scythia : sancti Bretanniónis Epíscopi. Qui mira sanctitáte, et zelo Cathólicæ fídei sub Valénte imperatóre Ariáno, cui fórtiter réstitit : in Ecclésia flóruit.",
+   "closing": "",
+   "note": "'Conversio' drop capital C + small capitals. 'Die 25.' outer margin. 'sanctórum martyrum Juventíni' is printed without an accent on martyrum (kept).",
+   "not_ok": []
+  },
+  "01-26": {
+   "pages": "pdf 19L-19R (book p. 18-19)",
+   "date_line": "Séptimo Kaléndas Februárii",
+   "letter": "E",
+   "epact": "v",
+   "text": "In Hungária : beátæ Margarítæ Vírginis Ordinis Prædicatórum, Belæ Quarti, et Maríæ Constantinopolitánæ, Pannóniæ regum fíliæ. Cujus pia mérita, et gloriósa signa sanctus Antonínus commémorat. Festum Duplex. Smyrnæ : natális sancti Polycárpi. Qui beáti Joánnis Apóstoli discípulus, et ab eo ejúsdem civitátis Epíscopus ordinátus : totíus Asiæ princeps fuit. Póstea sub Marco Antoníno, et Lúcio Aurélio Cómmodo, sedénte procónsule, et univérso pópulo in amphitheátro advérsus eum personánte, igni tráditus est : et cum ab eo mínime læderétur, gládio confóssus, martyrii corónam accépit. Cum quo étiam álii duódecim, ex Philadélphia veniéntes : in præfáta urbe martyrio consummáti sunt. Memoria. Hippóne Régio in Africa : sanctórum Theógenis Epíscopi, et aliórum trigínta sex. Qui in persecutióne Valeriáni contemnéntes temporálem mortem : corónam vitæ ætérnæ adépti sunt. Apud Béthlehem Judæ : dormítio sanctæ Paulæ víduæ, matris Eustóchii vírginis Christi. Quæ cum esset e nobilíssimo senatórum génere, renúntians sæculo, et facultátes suas paupéribus distríbuens, ad Præsépe Dómini se recépit : ubi multis virtútibus prædita, et longo coronáta martyrio, ad cæléstia regna transívit. Cujus vitam virtútibus admirándam sanctus Hierónymus scripsit.",
+   "closing": "",
+   "note": "'In' drop capital I, 'N' small capital. 'Die 26.' outer margin. A handwritten 's' is written under 'mérita' in this copy.",
+   "not_ok": []
+  },
+  "01-27": {
+   "pages": "pdf 19R (book p. 19)",
+   "date_line": "Sexto Kaléndas Februárii",
+   "letter": "F",
+   "epact": "iv",
+   "text": "Constantinopoli : sancti Joánnis Epíscopi, propter áureum eloquéntiæ flumen cognoménto Chrysóstomi. Qui verbo et exémplo Christiánæ religióni plúrimum prófuit : et post multos labóres in exsílio vitam finívit. Ejus sacrum corpus sub Theodósio junióre hac die Constantinópolim, inde póstea Romam translátum : in basílica Príncipis Apostolórum cónditum fuit. Festum Duplex. In Africa : sancti Avíti mártyris. Ibídem : sanctórum mártyrum Dátii, Reátri *, et sociórum, qui in persecutióne Wandálica passi sunt. Romæ : sancti Vitaliáni Papæ. In Monastério Bobacénsi : sancti Mauri Abbátis. Apud Cenómanos : deposítio sancti Juliáni, primi ejúsdem urbis Epíscopi, quem sanctus Petrus illuc ad prædicándum Evangélium misit. Memoria",
+   "closing": "",
+   "note": "'Constantinopoli' drop capital C + small capitals. 'Die 27' outer margin. The asterisk after 'Reátri' refers to a printed side-note: '* Alias Reatrii.' The entry ends with 'Memoria' printed without a stop. A handwritten cross mark stands before the heading in this copy.",
+   "not_ok": [
+    "'In Africa' (St Avitus): a faint mark over the A may be an accent ('África', as on 1 Jan) or a speck; not certain"
+   ]
+  },
+  "01-28": {
+   "pages": "pdf 20L (book p. 20)",
+   "date_line": "Quinto Kaléndas Februárii",
+   "letter": "G",
+   "epact": "iii",
+   "text": "Tolosæ : translátio sancti Thomæ de Aquíno. Festum totum Duplex. Romæ : sanctæ Agnétis secúndo. Memoria. Ibídem : sancti Flaviáni mártyris, qui sub Diocletiáno passus est. Apollóniæ : sanctórum mártyrum Thyrsi, Léucii, et Callínici. Qui témpore Décii imperatóris váriis tormentórum genéribus cruciáti ; primus et últimus abscissióne cápitis, médius cælésti voce evocátus spíritum reddens : martyrium consummárunt. Alexandríæ : commemorátio plurimórum sanctórum Mártyrum. Qui hac ipsa die factióne Syriáni ducis Ariáni, dum in Ecclésia synáxim ágerent : divérso mortis génere sunt interémpti. Item : sancti Cyrílli ejúsdem urbis Epíscopi. Qui Cathólicæ fídei præclaríssimus propugnátor : doctrína et sanctitáte illústris quiévit in pace. Cæsaraugústæ : sancti Valérii Epíscopi. Conchæ in Hispánia : natális sancti Juliáni Epíscopi. Qui érogans in páuperes bona Ecclésiæ, ópere mánuum sibi more Apostólico victum quærens : clarus miráculis quiévit in pace. In Monastério Rheménsi : deposítio sancti Joánnis Presbyteri, viri Dei. In Palæstína : sancti Jacóbi Eremítæ. Qui post lapsum diu in sepúlcro pœniténtiæ causa látuit : et clarus miráculis migrávit ad Dóminum.",
+   "closing": "",
+   "note": "'Tolosæ' drop capital T + small capitals. 'Die 28.' outer margin.",
+   "not_ok": []
+  },
+  "01-29": {
+   "pages": "pdf 20L-20R (book p. 20-21)",
+   "date_line": "Quarto Kaléndas Februárii",
+   "letter": "A",
+   "epact": "ii",
+   "text": "Annesii in Subalpínis : sancti Francísci de Salésio Epíscopi et confessóris *. Qui novum Sanctimoniálium Ordinem a Visitatióne beátæ Maríæ nuncupátum instítuit : et multa míllia hæreticórum Cathólicæ fídei aggregávit. Quem Pius Nonus ex sacrórum Rítuum Congregatiónis consúlto, universális Ecclésiæ Doctórem declarávit. Festum Duplex. Romæ via Nomentána : natális sanctórum mártyrum Papíæ et Mauri mílitum, témpore Diocletiáni imperatóris. Quorum ora jussit Laodícius Urbis præféctus ad primam Christi confessiónem lapídibus contúndi, et sic eos in cárcerem trudi, ac póstea fústibus cædi, atque ad últimum plumbátis pércuti : donec exspirárent. Perúsiæ : sancti Constántii Epíscopi et mártyris, qui una cum sóciis sub Marco Aurélio imperatóre ob fídei defensiónem martyrii corónam accépit. In Thebáide : natális beáti Pauli primi Eremítæ. Qui a sextodécimo ætátis suæ anno usque ad centésimum decimumtértium solus in erémo permánsit : cujus ánimam inter Apostolórum et Prophetárum choros ad cælum ferri ab Angelis sanctus Antónius vidit. Obiit quarto Idus Januárii : sed ejus festívitas hac die recólitur. Memoria. Edéssæ in Syria : sanctórum mártyrum Sarbélii, et Bárbeæ soróris ejus. Qui a beáto Barsimæo Epíscopo baptizáti : in persecutióne Trajáni sub Lysia præside martyrio coronáti sunt. In território Tricassíno : sancti Sabiniáni mártyris, qui jubénte Aureliáno imperatóre, pro fide Christi decollátus est. Tréviris : deposítio beáti Valérii Epíscopi, discípuli sancti Petri Apóstoli. Apud Bitúricas : sancti Sulpítii Sevéri Epíscopi, discípuli sancti Martíni, virtútibus et eruditióne conspícui. Item : Octáva sancti Vincéntii Diáconi et mártyris. Memoria.",
+   "closing": "",
+   "note": "'Annesii' drop capital A + small capitals. 'Die 29.' outer margin. The asterisk after 'confessóris' refers to a printed side-note (small type, no accents): '* Ejus natalis est Lugduni quinto Kalendas Januarii.' (not read aloud, presumably).",
+   "not_ok": []
+  },
+  "01-30": {
+   "pages": "pdf 21L (book p. 22)",
+   "date_line": "Tértio Kaléndas Februárii",
+   "letter": "B",
+   "epact": "i",
+   "text": "Romæ : sanctæ Martínæ vírginis. Quæ sub Alexándro imperatóre divérsis tormentórum genéribus cruciáta, tandem gládio martyrii palmam adépt[...] est[...]ujus dies natális est Kaléndis Januárii. Festum S[...]. Antiochíæ : pássio beáti Hippólyti Presbyteri. Qui Nováti schísmate aliquántulum decéptus, sed operánte grátia Christi corréptus, ad unitátem Ecclésiæ rédiit : pro qua et in qua póstea illústre martyrium consummávit. Hic rogátus a suis, quænam secta vérior esset ; exsecrátus dogma Nováti, eam fidem dicens esse servándam, quam Petri Cáthedra custodíret : júgulum præbuit. Edéssæ in Syria : sancti Barsimæi Epíscopi. Qui cum Gentíles plúrimos convertísset ad fidem, et præmisísset ad corónam : eos secútus est sub Trajáno cum palma martyrii. Ibídem : sancti Barsen Epíscopi, grátia curatiónum illústris. Qui a Valénte imperatóre Ariáno in extrémas illíus regiónis oras ob fidem Cathólicam relegátus : vitam finívit. Jerosólymis : natális sancti Matthíæ Epíscopi, de quo mira, et plena fide gesta narrántur. Qui sub Hadriáno multa pro Christo perpéssus : demum in pace quiévit. Papíæ : sancti Armentárii Epíscopi et confessóris. In Malbódio Hannóniæ Monastério : sanctæ Aldegúndis vírginis, témpore Dagobérti regis. Romæ : sancti Felícis Papæ, qui pro fide Cathólica plúrimum laborávit. Item : Octáva sancti Raymúndi confessóris. Simplex.",
+   "closing": "",
+   "note": "'Romæ' drop capital R + small capitals. 'Die 30.' outer margin. In this copy 'Simplex.' at the end is struck through by hand, and handwritten marks stand over 'Antiochíæ' and 'grátia' (not print).",
+   "not_ok": [
+    "'adépt[...] est[...]ujus': blank patches in the scan hide the end of 'adépt[a]', the stop after 'est' and the C of '[C]ujus'",
+    "'Festum S[...].': the rank after 'Festum' is erased/blank in this copy; only an 'S' (perhaps 'Sim[plex]') and the final stop are visible"
+   ]
+  },
+  "01-31": {
+   "pages": "pdf 21R (book p. 23)",
+   "date_line": "Prídie Kaléndas Februárii",
+   "letter": "C",
+   "epact": "*",
+   "text": "Barcinone in Hispánia : sancti Petri Nolásco confessóris. Qui a Deípara Vírgine mónitus : cooperánte sancto Raymúndo de Péñafort, novum Ordinem beátæ Maríæ de Mercéde Redemptiónis captivórum instítuit *. Festum Duplex. Romæ via Portuénsi : sanctórum mártyrum Cyri et Joánnis, qui post multa torménta pro confessióne Christi cápite truncáti sunt. Alexandríæ : natális sancti Metráni mártyris. Qui cum ad jussiónem Paganórum nollet ímpia verba proférre, illi totum ejus corpus fústibus collisérunt ; vultúmque et óculos præacútis cálamis terebrántes, ipsum extra urbem cum cruciátibus expulérunt : ibíque lapídibus oppréssum interemérunt. Ibídem : sanctórum mártyrum Saturníni, Thyrsi, et Victóris. In eádem civitáte : sanctórum mártyrum Tharsícii, Zótici, Cyríaci, et sociórum. Cyzici in Hellespónto : sanctæ Tryphénis mártyris. Quæ plúrimis torméntis superátis, a tauro demum necáta : martyrii palmam proméruit. Romæ : sanctæ Marcéllæ víduæ, cujus præcláras laudes beátus Hierónymus scripsit.",
+   "closing": "",
+   "note": "'Barcinone' drop capital B + small capitals. 'Die 31.' outer margin. Letter 'C' with the epact sign '*' beside the heading. The asterisk after 'instítuit' refers to a printed side-note (small type, no accents): '* Obdormivit Octavo Kalendas Januarii.'",
+   "not_ok": []
+  },
+  "02-01": {
+   "pages": "pdf 22L (book p. 24)",
+   "date_line": "Kaléndis Februárii",
+   "letter": "D",
+   "epact": "xxix",
+   "text": "Natalis sancti Ignátii Epíscopi et mártyris. Qui tértius post beátum Apóstolum Petrum Antiochénam rexit Ecclésiam : atque in persecutióne Trajáni damnátus ad béstias, Romam vinctus míttitur. Ubi circumsedénte senátu, immaníssimis pœnárum supplíciis primo afféctus, leónibus dehinc objícitur : quorum déntibus præfocátus, hóstia Christi effícitur. Festum Duplex. Smyrnæ : sancti Piónii Presbyteri et mártyris. Qui post apologías pro fide Christiána conscríptas, post squalórem cárceris, ubi multos fratrum ad martyrii tolerántiam suis exhortatiónibus roborávit, cruciátibus multis vexátus, clavis confíxus, et ardénti rogo superpósitus : beátum pro Christo finem sortítus est. Cum quo et álii quíndecim passi sunt. Ravénnæ : sancti Sevéri Epíscopi, qui ob præclára mérita signo colúmbæ fuit eléctus. Trecis : sancti Pauli Epíscopi. Cujus vita virtútibus cláruit : et mors pretiósa miráculis commendátur. Eódem die : sancti Ephræm, Edessénæ Ecclésiæ Diáconi. Qui post multos labóres pro fide Christi suscéptos : sub Valénte imperatóre sanctitáte et doctrína conspícuus quiévit in Dómino. In Scótia : sanctæ Brígidæ vírginis. Quæ cum lignum altáris tetigísset in testimónium virginitátis suæ : statim víride factum est.",
+   "closing": "",
+   "note": "'Natalis' is a large ornamental drop capital N + small capitals. 'Die 1.' outer margin.",
+   "not_ok": []
+  },
+  "02-02": {
+   "pages": "pdf 22R (book p. 25)",
+   "date_line": "Quarto Nonas Februárii",
+   "letter": "E",
+   "epact": "xxviii",
+   "text": "Purificatio beátæ Maríæ Vírginis : quæ a Græcis Hypapánte Dómini appellátur. Festum totum Duplex. Prati in Etrúria : sanctæ Catharínæ de Rícciis Vírginis Ordinis Prædicatórum, cujus festum celebrátur Idibus Februárii. Romæ via Salária : pássio sancti Aproniáni commentariénsis. Qui adhuc Gentílis, cum sanctum Sisínium e cárcere edúceret, ut Laodício præfécto præsentáret ; vocémque e cælo factam audíret, Veníte benedícti Patris mei, percípite regnum, quod vobis parátum est a constitutióne mundi : credens baptizátur, et póstea in confessióne Dómini finem vitæ capitáli senténtia accépit. Item Romæ : sanctórum mártyrum Fortunáti, Feliciáni, Firmi et Cándidi. Cæsaréæ in Palæstína : sancti Cornélii centuriónis. Quem beátus Petrus Apóstolus baptizávit : et apud præfátam urbem Episcopáli honóre sublimávit. Aureliánis : sancti Flósculi Epíscopi. Cantuáriæ in Anglia : natális sancti Lauréntii Epíscopi. Qui post sanctum Augustínum eam Ecclésiam gubernávit : et regem ipsum ad fidem convértit.",
+   "closing": "",
+   "note": "'Purificatio' drop capital P + small capitals. 'Die 2.' outer margin.",
+   "not_ok": []
+  },
+  "02-03": {
+   "pages": "pdf 22R-23L (book p. 25-26)",
+   "date_line": "Tértio Nonas Februárii",
+   "letter": "F",
+   "epact": "xxvii",
+   "text": "Sebaste in Arménia : pássio sancti Blásii Epíscopi et mártyris. Qui multórum patrátor miraculórum, sub Agricoláo præside, post diútinam cæsiónem, atque in ligno suspensiónem, ubi férreis pectínibus carnes ejus disrúptæ sunt, post tetérrimum cárcerem, et in lacum demersiónem, unde salvus exívit : jubénte eódem júdice, una cum duóbus púeris cápite truncátur. Ante eum vero septem mulíeres, quæ guttas sánguinis ejus defluéntes, dum torquerétur, colligébant : deprehénsæ, quod essent Christiánæ, post dira torménta gládio percússæ sunt. Festum Simplex. In Africa : sancti Celeríni Diáconi. Qui decem et novem dies custódia cárceris septus : in nervo, et ferro, variísque pœnis gloriósus fuit Christi conféssor. Et dum inexpugnábili firmitáte certáminis sui adversárium vicit : vincéndi céteris viam fecit. Item sanctórum mártyrum Laurentíni ejus pátrui, Ignátii avúnculi, et Celerínæ áviæ : qui ántea martyrio coronáti fúerant. De quorum ómnium gloriósis láudibus exstat beáti Cypriáni Epístola. In óppido Vapíngo : sanctórum Tígidis et Remédii Episcopórum. Eódem die : sancti Anschárii Breménsis Epíscopi, qui Suévos * et Danos ad fidem Christi convértit.",
+   "closing": "",
+   "note": "'Sebaste' drop capital S + small capitals. 'Die 3.' outer margin. 'Simplex' is struck through by hand in this copy (print kept). 'Item sanctórum' is printed with no colon. The asterisk after 'Suévos' refers to a printed side-note: '* Suecos'.",
+   "not_ok": []
+  },
+  "02-04": {
+   "pages": "pdf 23L-23R (book p. 26-27)",
+   "date_line": "Prídie Nonas Februárii",
+   "letter": "G",
+   "epact": "xxvi",
+   "text": "Florentiæ : sancti Andréæ Corsíni Carmelítæ Epíscopi Fesuláni, cujus natális dies est octávo Idus Januárii. Festum Duplex. Romæ : sancti Eutychii mártyris. Qui illústre martyrium consummávit, sepultúsque est in cœmetério Callísti : cujus sepúlcrum sanctus Dámasus Papa vérsibus exornávit. Forosemprónii : sanctórum mártyrum Aquilíni, Gémini, Gelásii, Magni, et Donáti. Thmuis in Ægypto : pássio beáti Phíleæ ejúsdem civitátis Epíscopi, et Philóromi tribúni mílitum. Qui in persecutióne Diocletiáni, cum a cognátis et amícis suadéri non possent ut sibi párcerent : ambo datis cervícibus palmas a Dómino meruérunt. Cum quibus étiam innúmera multitúdo fidélium ex eádem urbe, pastóris sui sequens exémplum : martyrio coronáta est. Eódem die : sancti Rembérti Breménsis Epíscopi. Pelúsii in Ægypto : sancti Isidóri Mónachi, méritis et doctrína conspícui. ✠ Anniversarium.",
+   "closing": "",
+   "note": "'Florentiæ' drop capital F + small capitals. 'Die 4.' outer margin. 'Festum' is struck through by hand in this copy (print kept). The entry ends with a cross ✠ and 'Anniversarium.' printed in the darker (presumably red) ink used for the ranks; transcribed in the text. The running head on book p. 27 is misprinted '7'.",
+   "not_ok": []
+  },
+  "02-05": {
+   "pages": "pdf 23R (book p. 27)",
+   "date_line": "Nonis Februárii",
+   "letter": "A",
+   "epact": "xxv xxiv",
+   "text": "Catanæ in Sicília : natális sanctæ Agathæ vírginis et mártyris. Quæ tempóribus Décii imperatóris sub Quintiáno júdice post álapas et cárcerem, post equúleum et torsiónes ; post mammillárum abscissiónem, post volutatiónem in téstulis, et carbónibus : tandem in cárcere Deum precándo consummáta est. Festum Duplex. In Ponto : commemorátio plurimórum sanctórum Mártyrum. Quorum álii in persecutióne Maximiáni plumbo liquénti perfúsi, álii acútis arundínibus in únguibus cruciáti, ac multis horréndis torméntis vexáti, iisdémque sæpius iterátis : palmas a Dómino, et corónas illústri passióne meruérunt. Viénnæ : beáti Avíti Epíscopi et confessóris. Cujus fide, indústria, atque admirábili doctrína : ab infestatióne Ariánæ hæresis Gálliæ defénsæ sunt.",
+   "closing": "",
+   "note": "'Catanæ' drop capital C + small capitals. 'Die 5.' outer margin. Two epact numerals are printed beside the letter: 'XXV' over 'XXIV'.",
+   "not_ok": []
+  },
+  "02-06": {
+   "pages": "pdf 23R-24L (book p. 27-28)",
+   "date_line": "Octávo Idus Februárii",
+   "letter": "B",
+   "epact": "xxiii",
+   "text": "Cæsareæ in Cappadócia : natális sanctæ Dorótheæ vírginis et mártyris. Quæ sub Saprício illíus provínciæ præside primum equúlei extensióne vexáta, dehinc palmis diutíssime cæsa : ad últimum capitáli senténtia puníta est. In cujus confessióne Theóphilus quidam scholásticus, ad Christi fidem convérsus, et mox equúleo acérrime tortus : novíssime gládio cæsus est. Festum Duplex. Emesæ in Phœnícia : sancti Silváni Epíscopi. Qui, cum eídem Ecclésiæ annis quadragínta præfuísset ; sub Galério Maximiáno imperatóre una cum duóbus áliis objéctus feris, membratímque discérptus : martyrii palmam accépit. Arvérnis in Gállia : sancti Antoliáni mártyris. Eódem die : sanctórum Episcopórum Vedásti et Amándi, quorum vita et mors plúrimis miráculis éxstitit gloriósa. E quibus prior Atrebaténsium : alter vero Trajecténsium rexit Ecclésiam. Memoria.",
+   "closing": "",
+   "note": "'Cæsareæ' drop capital C + small capitals (unaccented). 'Die 6' outer margin. 'Festum Duplex' is struck through by hand in this copy (print kept).",
+   "not_ok": []
+  },
+  "02-07": {
+   "pages": "pdf 24L-24R (book p. 28-29)",
+   "date_line": "Séptimo Idus Februárii",
+   "letter": "C",
+   "epact": "xxii",
+   "text": "Sancti Romuáldi Abbátis Monachórum Camaldulénsium Patris : cujus dies natális ágitur tertiodécimo Kaléndas Júlii. Festum Duplex. Augústæ in Británnia : natális beáti Anguli Epíscopi. Qui ætátis cursum per martyrium explens : ætérna præmia suscípere méruit. In Phrygia : sancti Adáuci mártyris. Qui ex Itália génere clarus, et omni fere dignitátum gradu ab imperatóribus honorátus : dum adhuc quæstóris offício fungerétur, martyrii coróna pro fídei defensióne dignátus est. Item plurimórum sanctórum Mártyrum urbis uníus cívium : quorum dux erat idem Adáucus. Qui cum omnes Christiáni essent, et constánter in fídei confessióne persísterent : a Galério Maximiáno imperatóre igne consúmpti sunt. In Ægypto : sancti Móysis Epíscopi venerábilis. Qui primum in erémo vitam solitáriam duxit ; deínde peténte Máuvia Regína Sarracenórum, Epíscopus factus, gentem illam ferocíssimam magna ex parte ad fidem convértit : et gloriósus méritis quiévit in pace.",
+   "closing": "",
+   "note": "'Sancti' drop capital S + small capitals. 'Die 7.' outer margin. 'Item plurimórum' is printed with no colon.",
+   "not_ok": [
+    "'deínde' (St Moyses): the i shows neither dot nor accent in the scan (an accented í whose accent did not print, or a plain i); elsewhere the book prints 'deínde'"
+   ]
+  },
+  "02-08": {
+   "pages": "pdf 24R (book p. 29)",
+   "date_line": "Sexto Idus Februárii",
+   "letter": "D",
+   "epact": "xxi",
+   "text": "Romæ : sancti Joánnis de Matha Confessóris Ordinis sanctíssimæ Trinitátis Redemptiónis captivórum Institutóris, qui sextodécimo Kaléndas Januárii obdormívit in Dómino. Festum Duplex. In Arménia minóri : natális sanctórum mártyrum Dionysii, Æmiliáni, et Sebastiáni. Alexandríæ : pássio sanctæ * Coínthæ mártyris. Quam Pagáni corréptam, ad idóla perducéntes : adoráre cogébant. Quod cum illa éxsecrans recusáret, pedes ejus vínculis innecténtes ; et eam per platéas civitátis trahéntes : horréndo supplício discerpsérunt. Constantinópoli : natális sanctórum mártyrum Monachórum Monastérii Dii. Qui ob defensiónem fídei Cathólicæ, cum ferrent lítteras sancti Felícis Papæ advérsus Acácium : diríssime cæsi sunt. In Pérside : commemorátio sanctórum Mártyrum, qui sub Cábade rege Persárum ob Christiánam fidem divérsis supplíciis necáti sunt.",
+   "closing": "",
+   "note": "'Romæ' drop capital R + small capitals. 'Die 8.' outer margin. The asterisk before 'Coínthæ' refers to a printed side-note: '* Quintæ'. A handwritten stroke follows 'Duplex.' in this copy.",
+   "not_ok": []
+  },
+  "02-09": {
+   "pages": "pdf 24R-25L (book p. 29-30)",
+   "date_line": "Quinto Idus Februárii",
+   "letter": "E",
+   "epact": "xx",
+   "text": "Catanæ in Sicília : beáti Bernárdi confessóris Ordinis Prædicatórum ex patrícia família de Scammácca, quem Deus cæléstium rerum contemplatióne, et virtútum glória mirábilem effécit. Festum Duplex. Alexandríæ : natális sanctæ Apollóniæ vírginis. Cui persecutóres dentes omnes primum excussérunt ; deínde constrúcto ac succénso rogo, cum comminaréntur vivam se eam incensúros, nisi cum eis ímpia verba proférret : illa páululum intra semetípsam delíberans, repénte se de mánibus impiórum prorípuit, et in ignem, quem paráverant, majóri sancti Spíritus flamma intus accénsa sponte prosilívit ; ita ut perterreréntur étiam ipsi crudelitátis auctóres : quod prómptior invénta esset ad mortem fémina, quam persecútor ad pœnam. Memoria. Soli in Cypro : sanctórum mártyrum Ammónii et Alexándri. Antiochíæ : sancti Nicéphori mártyris. Qui sub Valeriáno imperatóre cápite cæsus : martyrii corónam accépit. In Africa in castéllo Lemelénsi : sanctórum mártyrum Primi et Donáti Diaconórum. Qui cum altáre in ecclésia tutaréntur : a Donatístis occísi sunt. In monastério Fontanéllæ : sancti Ansbérti Rhotomagénsis Epíscopi. Canúsii in Apúlia : sancti Sabíni Epíscopi et confessóris.",
+   "closing": "",
+   "note": "'Catanæ' drop capital C + small capitals. 'Die 9' outer margin. In this copy a hand has written 'Semi' in the margin with a mark between 'Festum' and 'Duplex' (not print). 'delíberans' is printed with this accent (kept).",
+   "not_ok": []
+  },
+  "02-10": {
+   "pages": "pdf 25L-25R (book p. 30-31)",
+   "date_line": "Quarto Idus Februárii",
+   "letter": "F",
+   "epact": "xix",
+   "text": "Apud montem Cassínum : sanctæ Scholásticæ vírginis, soróris sancti Benedícti Abbátis, qui ejus ánimam instar colúmbæ migrántem e córpore in cælum ascéndere vidit. Festum Duplex. Romæ : sanctórum mártyrum Zótici, Irenæi, Hyacínthi, et Amántii. Ibídem via Lavicána : sanctórum decem mílitum mártyrum. Item Romæ via Appia : sanctæ Sotéris vírginis et mártyris. Quæ, ut scribit sanctus Ambrósius, nóbili génere nata, paréntum consulátus et præfectúras ob Christum contémpsit ; jússaque immoláre, non acquiéscens, gráviter et diutíssime álapis cæsa est : et cum cétera quoque pœnárum génera vicísset, percússa gládio, læta migrávit ad Sponsum. In pago Rhotomagénsi : sanctæ Austrebértæ vírginis, miráculis célebris.",
+   "closing": "",
+   "note": "'Apud' drop capital A + small capitals. 'Die 10.' outer margin.",
+   "not_ok": []
+  },
+  "02-11": {
+   "pages": "pdf 25R (book p. 31)",
+   "date_line": "Tértio Idus Februárii",
+   "letter": "G",
+   "epact": "xviii",
+   "text": "[...] In Africa : natális sanctórum mártyrum Saturníni Presbyteri, Datívi, Felícis, Ampélii, et sociórum. Qui conveniéntes ad Domínicum ex more celebrándum : in persecutióne Diocletiáni a milítibus comprehénsi sub Anolíno procónsule passi sunt. In Numídia : commemorátio plurimórum sanctórum mártyrum. Qui in eádem persecutióne comprehénsi, cum juxta imperatóris edíctum divínas Scriptúras trádere noluíssent : gravíssimis excruciáti supplíciis, occísi sunt. Hadrianópoli : sanctórum mártyrum Lúcii Epíscopi, et sociórum ejus. Qui sub Constántio ab Ariánis multa perpéssus : in vínculis martyrium consummávit. Céteri vero nobilióres cívium, cum Ariános in Sardicénsi Concílio tunc damnátos recípere noluíssent : a Philágrio cómite capitálem senténtiam excepérunt. Lugdúni : sancti Desidérii Epíscopi Viennénsis et mártyris. In castro Nantoniénsi : sancti Severíni Abbátis monastérii Agaunénsis. Cujus précibus : cultor Dei rex Clodovéus a diútina infirmitáte liberátus est.",
+   "pasted_slip": "Lapúrdi in Gállia, Apparítio beátæ Maríæ Vírginis Immaculátæ. Festum Totum Duplex,",
+   "closing": "",
+   "note": "'Die 11.' outer margin. In this copy a small printed slip (different, smaller type; a later supplement, not the 1890 text) is pasted over the first lines of the entry: 'Lapúrdi in Gállia, Apparítio beátæ Maríæ Vírginis Immaculátæ. Festum Totum Duplex,' (ends with a comma as printed). Only 'In' of the last covered line shows to the right of the slip. 'commemorátio plurimórum sanctórum mártyrum' has lower-case 'mártyrum' as printed.",
+   "not_ok": [
+    "The opening of the 1890 entry (the drop-capital first line(s), probably the Dominican feast of the day, and its rank) is hidden under the pasted slip; the text resumes with 'In Africa'. This opening must be taken from another copy."
+   ]
+  },
+  "02-12": {
+   "pages": "pdf 26L (book p. 32)",
+   "date_line": "Prídie Idus Februárii",
+   "letter": "A",
+   "epact": "xvii",
+   "text": "Lutetiæ Parisiórum : beáti Regináldi confessóris. Qui cum esset Aurelianénsis Decánus ecclésiæ sancti Aniáni, Romæ de mánibus beáti Patris Domínici hábitum Ordinis Prædicatórum assúmpsit : qualem paulo ante ipsi letáliter in Urbe ægrotánti beatíssima Virgo María demonstrásse perhibétur. Festum Duplex. Barcinóne in Hispánia : sanctæ Euláliæ vírginis. quæ témpore Diocletiáni imperatóris equúleum, úngulas, flammásque perpéssa : demum cruci affíxa gloriósam martyrii corónam accépit. Alexandríæ : sanctórum Modésti et Ammónii infántum. Antiochíæ : sancti Melétii Epíscopi. Qui pro fide cathólica sæpe exsílium passus, demum Constantinópoli migrávit ad Dóminum : cujus virtútes sanctus Joánnes Chrysóstomus et sanctus Gregórius Nyssénus summis láudibus celebrárunt. Constantinópoli : sancti Antónii Epíscopi, témpore Leónis Sexti imperatóris.",
+   "closing": "",
+   "note": "'Lutetiæ' drop capital L + small capitals. 'Die 12.' outer margin. 'vírginis. quæ' is printed with a full stop followed by a lower-case 'quæ' (kept); 'María' and 'cathólica' as printed. Handwritten marks around 'Duplex.' in this copy.",
+   "not_ok": []
+  },
+  "02-13": {
+   "pages": "pdf 26L-26R (book p. 32-33)",
+   "date_line": "Idibus Februárii",
+   "letter": "B",
+   "epact": "xvi",
+   "text": "Prati in Etrúria : sanctæ Catharínæ de Rícciis vírginis Florentínæ Ordinis Prædicatórum, cæléstium donórum cópia insígnis quam Benedíctus Decimusquártus Póntifex Máximus sanctárum Vírginum fastis adscrípsit. Obiit virtútibus et méritis plena quarto nonas Februárii : sed ejus festum hódie celebrátur. Festum totum duplex. Antiochíæ : natális sancti Agabi Prophétæ, de quo beátus Lucas in Actibus Apostólicis scribit. Melitínæ in Arménia : sancti Polyéucti mártyris. Qui in persecutióne Décii imperatóris multa passus : martyrii corónam adéptus est. Romæ : sancti Gregórii Papæ Secúndi. Qui Leónis Isáurici impietáti acérrime réstitit : et sanctum Bonifácium ad prædicándum Evangélium in Germániam misit. Andégavi : deposítio sancti Lucínii Epíscopi, venerábilis sanctitátis viri. Reáte : sancti Stéphani Abbátis, miræ patiéntiæ viri. In cujus tránsitu, ut refert beátus Gregórius Papa : sancti Angeli, céteris étiam vidéntibus, adfuérunt.",
+   "closing": "",
+   "note": "'Prati' drop capital P + small capitals. 'Die 13.' outer margin. 'duplex' is printed with a lower-case d at the top of p. 33 (kept).",
+   "not_ok": []
+  },
+  "02-14": {
+   "pages": "pdf 26R-27L (book p. 33-34)",
+   "date_line": "Sextodécimo Kaléndas Mártii",
+   "letter": "C",
+   "epact": "xv",
+   "text": "Perusii : beáti Nicolái Pálea de Juvenátio confessóris Ordinis nostri, Perusíni et Tranénsis convéntus fundatóris. Qui a beáto Domínico Patre nostro ad Ordinem recéptus, et in prædicatióne verbi Dei comes admíssus ; in ómnium virtútum exercítio mirabíliter resplénduit. Festum Duplex. Romæ : sanctórum Mártyrum Vitális, Felículi, et Zenónis. Interámnæ : sancti Valentíni Epíscopi et mártyris. Qui post diútinam cædem custódiæ mancipátus, cum superári non posset : médiæ noctis siléntio ejéctus de cárcere, decollátus est jussu Plácidi urbis præfécti. Alexandríæ : sanctórum mártyrum Bassi, Antónii, et Protólici, qui demérsi sunt in mare. Item : sanctórum mártyrum Cyriónis Presbyteri, Bassiáni Lectóris, Agathónis Exorcístæ, et Móysis, qui omnes igni combústi evolárunt ad cælum. Ibídem : sanctórum Dionysii et Ammónii decollatórum. Apud Surréntum : sancti Antoníni Abbátis. Qui e monastério Cassinénsi a Longobárdis devastáto in solitúdinem ejúsdem urbis secédens, ibídem sanctitáte célebris obdormívit in Dómino : cujus corpus multis quotídie miráculis, et præsértim in liberándis energúmenis effúlget.",
+   "closing": "",
+   "note": "'Perusii' drop capital P + small capitals. 'Die 14' outer margin. A handwritten mark over 'Duplex' in this copy.",
+   "not_ok": []
+  },
+  "02-15": {
+   "pages": "pdf 27L (book p. 34; the page runs past the middle of the scan)",
+   "date_line": "Quintodécimo Kaléndas Mártii",
+   "letter": "D",
+   "epact": "xiv",
+   "text": "Beati Jordáni festívitas. Qui propter vitæ et doctrínæ probitátem, in gubernatióne Ordinis beáto Patri nostro Domínico dignus hábitus est ut sufficerétur ; et in regímine pósitus, zelo salútis animárum exardéscens Ordinem brevi amplificávit : ac tandem méritis plenus per aquas multas cælo victor intrávit. Festum Duplex. Bríxiæ : natális sanctórum mártyrum Faustíni et Jovítæ. Qui sub Hadriáno imperatóre post multa præclára pro Christi fide suscépta certámina : victrícem martyrii corónam accepérunt. Romæ : sancti Cratónis mártyris. Qui cum uxóre sua, et univérsa domo a beáto Valentíno Epíscopo baptizátus : non multo post una cum illis martyrio consummátus est. Interámnæ : sanctæ Agapis vírginis et mártyris. Vasióne in Gálliis : sancti Quinídii Epíscopi, cujus mortem in conspéctu Dómini pretiósam mirácula crebra testántur. In província Valériæ : sancti Sevéri Presbyteri. De quo beátus Gregórius scribit : quod fusis lácrymis defúnctum revocávit ad vitam. Antiochíæ : sancti Joseph Diáconi.",
+   "closing": "",
+   "note": "'Beati' drop capital B + small capitals. 'Die 15.' outer margin. In this copy commas have been added by hand after 'domo' and after 'post' (not print; transcribed without them).",
+   "not_ok": [
+    "'Agapis': a long thin stroke over the A looks like a pen mark rather than a printed accent; transcribed 'Agapis' (printed 'Ágapis' possible)"
+   ]
+  },
+  "02-16": {
+   "pages": "pdf 27R-28L (book p. 35-36)",
+   "date_line": "Quartodécimo Kaléndas Mártii",
+   "letter": "E",
+   "epact": "xiii",
+   "text": "Aretii in Etrúria : beáti Gregórii Décimi Placentíni. Qui ex Archidiácono Leodiénsi summus Póntifex renuntiátus Concílium Lugdunénse secúndum celebrávit : Græcísque ad unitátem fidei recéptis, compósitis Christianórum dissídiis, Terræ sanctæ recuperatióne institúta, Ecclésiam sanctíssime gubernávit. Festum Duplex. Natális beáti Onésimi : de quo sanctus Paulus Apóstolus ad Philémonem scribit. Quem étiam post sanctum Timótheum Ephesiórum Epíscopum ordinávit : prædicatiónisque verbum illi commísit. Hic vinctus Romam perdúctus, ac pro fide Christi lapidátus, primo ibídem sepúltus fuit : inde ad locum, ubi Epíscopus fúerat ordinátus, corpus ejus delátum est. Cumis in Campánia : translátio sanctæ Juliánæ vírginis et mártyris. Quæ Nicomedíæ sub Maximiáno imperatóre primum a patre suo Africáno gráviter cæsa, deínde ab Evilásio præfécto, cui núbere recusárat, várie cruciáta, et póstmodum in cárcerem detrúsa, ubi palam cum diábolo conflíxit : demum flammas ígnium, et ollam fervéntem súperans, cápitis decollatióne martyrium consummávit. In Ægypto : sancti Juliáni mártyris, cum áliis quinque míllibus. Cæsaréæ in Palæstína : sanctórum mártyrum Ægyptiórum Elíæ, Jeremíæ, Isaíæ, Samuélis, et Daniélis. Qui cum spontánee ministrássent Confessóribus in Cilícia ad metálla damnátis, inde reverténtes comprehénsi, et a Firmiliáno præside sub Galério Maximiáno imperatóre sævíssime torti : gládio demum percússi sunt. Post quos sanctus Porphyrius Pámphili mártyris fámulus, et sanctus Seléucus Cáppadox, qui iterátis certamínibus sæpe vicerant, rursus cruciáti : alter incéndio, gládio alter martyrii corónam acceperunt.",
+   "closing": "",
+   "note": "'Aretii' drop capital A + small capitals (a handwritten accent has been added over the E in this copy; transcribed without it). 'Die 16.' outer margin. 'fidei' (fi ligature) is unaccented here, as printed. 'acceperunt' (last word) is printed without an accent (kept).",
+   "not_ok": [
+    "'gráviter cæsa, deínde': the comma after 'cæsa' has an odd thin slanted shape and may be a pen mark rather than print"
+   ]
+  },
+  "02-17": {
+   "pages": "pdf 28L (book p. 36)",
+   "date_line": "Tertiodécimo Kaléndas Mártii",
+   "letter": "F",
+   "epact": "xii",
+   "text": "In Pérside : natális beáti Polychrónii Epíscopi Babylónis. Qui in persecutióne Décii, ore lapídibus cæso, mánibus exténsis óculos ad cælum élevans : emísit spíritum. Concórdiæ : sanctórum mártyrum Donáti, Secundiáni, et Rómuli, cum áliis octogínta sex ejúsdem corónæ consórtibus. Cæsaréæ in Palæstína : sancti Theóduli senis. Qui ex família præsidis Firmiliáni, mártyrum excitátus exémplo, cum Christum constánter confiterétur, cruci affíxus : martyrii palmam nóbili triúmpho proméruit. Ibídem : sancti Juliáni Cappádocis. Qui exósculans necatórum Mártyrum córpora, ut Christiánus delátus, et ad præsidem ductus : lento igne jussus est combúri. In pago Tarvanénsi : sancti Silvíni Epíscopi Tolosáni. In Scótia : sancti Fintáni Presbyteri et confessóris.",
+   "closing": "",
+   "note": "'In' drop capital I, 'N' small capital. 'Die 17' outer margin. 'élevans' as printed. (No Dominican feast is printed on this day in this edition.)",
+   "not_ok": []
+  },
+  "02-18": {
+   "pages": "pdf 28L-28R (book p. 36-37)",
+   "date_line": "Duodécimo Kaléndas Mártii",
+   "letter": "G",
+   "epact": "xi",
+   "text": "Pistorii in Hetrúria : beáti Lauréntii a Ripafrácta confessóris Ordinis nostri. Qui ascensiónes in corde suo dispónens : ómnibus religiósis virtútibus enítuit. Quem sanctus Antonínus vitæ suæ reguláris institutórem cum habuísset, ejus sanctimóniam perspéctam hábuit : et magnis láudibus éxtulit. Festum Duplex. Jerosólymis : natális beáti Simeónis Epíscopi et mártyris, qui filius Cléophæ, et propínquus Salvatóris secúndum carnem fuísse tráditur. Hic Jerosolymórum Epíscopus post Jacóbum fratrem Dómini ordinátus, in persecutióne Trajáni multis supplíciis afféctus, martyrio consummátus est : ómnibus, qui áderant, et júdice ipso mirántibus, ut centum vigínti annórum senex crucis supplícium fórtiter, constantérque pertulísset. Apud Ostia Tiberína : sanctórum mártyrum Máximi et Cláudii fratrum, et Præpedígnæ uxóris Cláudii, cum duóbus filiis Alexándro et Cútia. Qui cum essent præclaríssimi géneris, jubénte Diocletiáno tenti sunt, atque in exsílium deportáti, deínde incéndio concremáti : odoríferum martyrii sacrificium Deo ipsi obtulérunt. Quorum relíquiæ in flumen projéctæ, et a Christiánis perquisítæ : juxta eámdem civitátem sepúltæ sunt. Constantinópoli : sancti Flaviáni Epíscopi. Qui cum fidem cathólicam Ephesi propugnáret, ab ímpii Dióscori factióne pugnis et cálcibus percússus, atque in exsílium actus : ibídem post tríduum vitam finívit. Toléti : sancti Helládii Epíscopi et confessóris.",
+   "closing": "",
+   "note": "'Pistorii' drop capital P + small capitals. 'Die 18.' outer margin. 'filius', 'filiis', 'sacrificium' are printed with the fi ligature and no accent (kept).",
+   "not_ok": []
+  },
+  "02-19": {
+   "pages": "pdf 28R-29L (book p. 37-38)",
+   "date_line": "Undécimo Kaléndas Mártii",
+   "letter": "A",
+   "epact": "x",
+   "text": "Cordubæ in Hispánia : beáti Alvari confessóris Ordinis Prædicatórum, convéntus Scalæ cæli fundatóris. Festum Duplex. Romæ : natális sancti Gabíni Presbyteri et mártyris. fratris beáti Caii Papæ. Qui a Diocletiáno diu in custódia vínculis afflíctus : pretiósa morte cæli gáudia comparávit. In Africa : sanctórum martyrum Publii, Juliáni, Marcélli, et aliórum. In Palæstína : commemorátio sanctórum Monachórum, et aliórum mártyrum, qui a Sarracénis sub duce Alemúndaro ob fidem Christi sævíssime cæsi sunt. Apud Benevéntum : sancti Barbáti Epíscopi, qui sanctitáte célebris Longobárdos et eórum ducem ad Christum convértit.",
+   "closing": "",
+   "note": "'Cordubæ' drop capital C + small capitals. 'Die 19.' outer margin. As printed: 'mártyris. fratris' (stop + lower case), 'sanctórum martyrum' and 'Publii' without accents. In this copy 'Semi' is written by hand over 'Festum Duplex'. The entry ends with a cross ✠ (as before 'Anniversarium.' on 4 Feb; probably printed in red).",
+   "not_ok": []
+  },
+  "02-20": {
+   "pages": "pdf 29L (book p. 38)",
+   "date_line": "Décimo Kaléndas Mártii",
+   "letter": "B",
+   "epact": "ix",
+   "text": "Octava sanctæ Catharínæ de Rícciis. Simplex. Tyri in Phœnícia : commemorátio beatórum mártyrum, quorum númerum solíus Dei sciéntia cólligit. Qui sub Diocletiáno imperatóre : a Vetúrio mílitum magístro multis tormentórum genéribus sibi ínvicem succedéntibus occísi sunt. Primo quidem flagris toto córpore dilaniáti ; inde divérsis bestiárum genéribus tráditi, sed ab illis divína virtúte nil læsi : post áddita feritáte ignis ac ferri martyrium consummárunt. Horum gloriósam multitúdinem ad victóriam incitábant Tyránnio, Sylvanus, Péleus, et Nilus Epíscopi, ac Zenóbius Présbyter : qui felíci agóne una cum illis martyrii palmam adépti sunt. In Cypro ínsula : sanctórum mártyrum Pothámii et Nemésii. Constantinópoli : sancti Eleuthérii Epíscopi et mártyris. In Pérside : natális sancti Sadoth Epíscopi, et aliórum centum vigínti octo. Qui sub Sápore rege Persárum, cum solem adoráre renuíssent : crudéli nece præcláras sibi corónas comparárunt.",
+   "pasted_slip": "Desponsátio beátæ Maríæ Vírginis cum beáto Joseph. Festum Totum Duplex. Item: Memória sancti Joseph Confessóris, Sponsi ejúsdem beátæ Maríæ Vírginis.",
+   "closing": "",
+   "note": "'Octava' drop capital O + small capitals. 'Die 20' outer margin. 'Présbyter' and 'Sylvanus' as printed. In this copy a small printed slip (later supplement, different type) is pasted below the entry, marked with a star, and a hand has drawn a star and 'V' at the drop capital: 'Desponsátio beátæ Maríæ Vírginis cum beáto Joseph. Festum Totum Duplex. Item: Memória sancti Joseph Confessóris, Sponsi ejúsdem beátæ Maríæ Vírginis.' (not the 1890 text).",
+   "not_ok": [
+    "'Sadoth Epíscopi': the i of 'Episcopi' shows neither dot nor accent in the scan (accent not printed or worn); transcribed 'Epíscopi'"
+   ]
+  },
+  "02-21": {
+   "pages": "pdf 29R (book p. 39)",
+   "date_line": "Nono Kaléndas Mártii",
+   "letter": "C",
+   "epact": "viii",
+   "text": "Saviliani in Pedemóntio : beáti Aimónis Taparélli Confessóris Ordinis nostri. Qui vitæ sanctitáte, atque doctrína, multísque pro cathólicæ fidei conservatióne exantlátis labóribus conspícuus : ad cæléstia regna evéctus est in ipsa solemnitáte assúmptæ in cælum Deíparæ, cujus exímius cultor exstíterat. Festum Duplex. Romæ via Flamínia : natális * beáti Valentíni Presbyteri et mártyris. Qui post multa sanitátum et doctrínæ insígnia, fústibus cæsus : decollátus est sub Cláudio Cæsare. Tres Lectiones. In Sicília : natális sanctórum mártyrum septuagínta novem, qui sub Diocletiáno per divérsa torménta confessiónis suæ corónam percípere meruérunt. Adruméti in Africa : sanctórum mártyrum Véruli, Secundíni, Sirícii, Felícis, Sérvuli, Saturníni, Fortunáti, et aliórum séxdecim, qui in persecutióne Wandálica ob cathólicæ fidei confessiónem martyrio coronáti sunt. Scythópoli in Palæstína : sancti Severiáni Epíscopi et mártyris. Damásci : sancti Petri Maviméni. Qui cum díceret Arábibus quibúsdam ad se ægrótum veniéntibus ; Omnis, qui fidem Christiánam cathólicam non ampléctitur, damnátus est, sicut et Máhumet pseudoprophéta vester : ab illis necátus est.",
+   "closing": "",
+   "note": "'Saviliani' drop capital S + small capitals. 'Die 21.' outer margin. The asterisk after 'natális' refers to a printed side-note: '* Olim xvi Kal. Martii celebr.' The entry ends with a cross ✠ (probably printed in red). 'fidei' with the fi ligature, unaccented.",
+   "not_ok": []
+  },
+  "02-22": {
+   "pages": "pdf 29R-30L (book p. 39-40)",
+   "date_line": "Octávo Kaléndas Mártii",
+   "letter": "D",
+   "epact": "vii",
+   "text": "Antiochiæ : Cáthedra sancti Petri Apóstoli, ubi primum discípuli cognomináti sunt Christiáni. Festum Duplex. Hierápoli in Phrygia : beáti Papíæ ejúsdem civitátis Epíscopi, qui sancti Joánnis senióris audítor fuit. Salamínæ in Cypro : sancti Aristiónis, qui, ut idem Papías testátur, fuit unus de septuagínta duóbus Christi discípulis. Alexandríæ : sancti Abílii Epíscopi. Qui secúndus post beátum Marcum ejúsdem civitátis Epíscopus : sacerdótium virtúte conspícuus ministrávit. Viénnæ : sancti Paschásii Epíscopi, eruditióne et morum sanctitáte præclári.",
+   "closing": "",
+   "note": "'Antiochiæ' drop capital A + small capitals (unaccented). 'Die 22.' outer margin.",
+   "not_ok": []
+  },
+  "02-23": {
+   "pages": "pdf 30L-30R (book p. 40-41)",
+   "date_line": "Séptimo Kaléndas Mártii",
+   "letter": "E",
+   "epact": "vi",
+   "rubric": "In anno Bissextili omittitur Vigília sancti Matthíæ Apóstoli, quia transfertur in sequentem diem, quæ est 24.",
+   "text": "Faventiæ : sancti Petri Damiáni Cardinális, et Epíscopi Ostiénsis, doctrína et sanctitáte célebris. Festum Duplex. Vigília sancti Matthíæ Apóstoli. Apud Sírmium : beáti Siréni Mónachi et mártyris. Qui jubénte Maximiáno imperatóre tentus, cum se Christiánum esse confiterétur : cápite cæsus est. Ibídem : natális sanctórum septuagínta duórum mártyrum, qui martyrii certámen in præfáta urbe consummántes, regna mansúra percepérunt. Romæ : sancti Polycárpi Presbyteri. Qui cum beáto Sebastiáno plúrimos ad fidem Christi convértit : atque ad martyrii glóriam exhortándo perdúxit. Constantinópoli : sancti Lázari Mónachi. Qui, cum sacras imágines píngeret, Theóphili imperatóris Iconoclástæ jussu diris supplíciis excruciátur, et manus ei candénti ferro combúritur ; sed Dei virtúte sanátus abrásas imágines sanctas pingéndo restítuit : ac demum in pace quiévit. Híspali in Hispánia : sancti Florentíni confessóris. In Anglia : sanctæ Milbúrgis vírginis filiæ regis Merciórum. Tudérti : sanctæ Románæ vírginis. Quæ a sancto Silvéstro Papa baptizáta, in antris et spelúncis cæléstem vitam duxit : et miraculórum glória cláruit.",
+   "closing": "",
+   "note": "The rubric (field 'rubric') is printed between the moon table and the entry; it is not part of the reading. 'Faventiæ' drop capital F + small capitals. 'Die 23.' outer margin. 'filiæ' with the fi ligature, unaccented. The entry ends with a cross ✠ (probably printed in red). It is followed by the leap-year rubric for 24 Feb (see front.bissextile_24).",
+   "not_ok": []
+  },
+  "02-24": {
+   "pages": "pdf 30R (book p. 41)",
+   "date_line": "Sexto Kaléndas Mártii",
+   "letter": "F",
+   "epact": "v",
+   "text": "In Judæa : natális sancti Matthíæ Apóstoli. Qui post Ascensiónem Dómini ab Apóstolis in locum Judæ proditóris sorte eléctus : pro Evangélii prædicatióne martyrium passus est. Festum totum Duplex. Cæsaréæ in Cappadócia : sancti Sérgii mártyris, cujus gesta præclára habéntur. In Africa : sanctórum mártyrum Montáni, Lúcii, Juliáni, Victoríci, Flaviáni, et sociórum. Qui fuérunt sancti Cypriáni discípuli : et sub Valeriáno imperatóre martyrium consummárunt. In Anglia : sancti Edilbérti regis Cantiórum, quem sanctus Augustínus Anglórum Epíscopus ad fidem Christi convértit.",
+   "closing": "",
+   "note": "'In' drop capital I, 'N' small capital. 'Die 24' outer margin. A hand has added an accent stroke over the u of 'Judæa' in this copy (not print). In a leap year see front.bissextile_24.",
+   "not_ok": [
+    "'consummárunt. In Anglia': the stop after 'consummárunt' is crowded against the I and not clearly seen"
+   ]
+  },
+  "02-25": {
+   "pages": "pdf 30R-31L (book p. 41-42)",
+   "date_line": "Quinto Kaléndas Mártii",
+   "letter": "G",
+   "epact": "iv",
+   "text": "In Picéno : beáti Constántii de Fabriáno Ordinis Prædicatórum, austeritáte vitæ, jugísque oratiónis dono claríssimi. Cujus corpus Asculi, sacrum vero caput Fabriáni religióse asservátur. Festum Duplex. In Ægypto : natális sanctórum mártyrum Victoríni, Victóris, Nicéphori, Claudiáni, Dióscori, Serapiónis, et Papíæ sub Numeriáno imperatóre. Quorum duo primi pro confessióne fidei exquisíta suppliciórum génera constánter tolerántes, cápite plectúntur ; Nicéphorus post cratículas candéntes, ignésque superátos, minutátim concísus est : Claudiánus et Dióscorus flammis incénsi, Serápion vero et Papías gládio cæsi sunt. Romæ : natális sancti Felícis Papæ Tértii. * Qui sancti Gregórii Magni átavus fuit : de quo is refert, quod sanctæ Tharsíllæ nepti appárens, illam ad cæléstia regna vocávit. Constantinópoli : sancti Tharásii Epíscopi, eruditióne et pietáte insígnis, ad quem exstat Hadriáni Papæ Primi epístola pro defensióne sanctárum imáginum. Naziánzi : sancti Cæsárii, fratris beáti Gregórii Theólogi, quem idem Gregórius inter ágmina Beatórum se vidísse testátur.",
+   "closing": "",
+   "note": "'In' drop capital I, 'N' small capital. 'Die 25.' outer margin. The asterisk after 'Tértii.' refers to a printed side-note: '* Alias Quarti.' In this copy 'Semi' is written by hand over 'Festum Duplex', and a thin stroke (apparently by hand) stands over the A of 'Asculi'. 'fidei' with the fi ligature, unaccented.",
+   "not_ok": [
+    "'Asculi': a thin stroke over the A may be a hand mark or a printed accent ('Ásculi')"
+   ]
+  },
+  "02-26": {
+   "pages": "pdf 31L-31R (book p. 42-43; the page runs past the middle of the scan)",
+   "date_line": "Quarto Kaléndas Mártii",
+   "letter": "A",
+   "epact": "iii",
+   "text": "Perge in Pamphylia : natális beáti Néstoris Epíscopi. Qui in persecutióne Décii, cum die noctúque oratióni insísteret, póstulans ut grex Christi custodirétur ; comprehénsus, ac nomen Dómini mira libertáte et alacritáte conféssus, jussu præsidis Polliónis equúleo crudelíssime tortus est : ac demum, cum se Christo semper adhæsúrum constánter profiterétur, crucis suspéndio victor migrávit in cælum. Alexandríæ : sancti Alexándri Epíscopi, gloriósi senis. Qui post beátum Petrum ejúsdem civitátis Epíscopum, Árium Presbyterum suum hærética impietáte depravátum, et divína veritáte convíctum, de Ecclésia ejécit : ac póstea inter trecéntos decem et octo Patres in Nicæno Concílio eúmdem damnávit. Gazæ in Palæstína : sancti Porphyrii Epíscopi. Qui témpore Arcádii imperatóris Marnam idólum, ejúsque templum evértit : ac multa passus quiévit in Dómino.",
+   "closing": "",
+   "note": "'Perge' drop capital P + small capitals. 'Die 26.' outer margin. 'Árium' is printed with an accented capital. The entry ends with a cross ✠ (probably printed in red).",
+   "not_ok": [
+    "'Petrum ejúsdem': an ink blot sits after 'Petrum'; no comma can be seen there"
+   ]
+  },
+  "02-27": {
+   "pages": "pdf 31R (book p. 43)",
+   "date_line": "Tértio Kaléndas Mártii",
+   "letter": "B",
+   "epact": "ii",
+   "text": "Alexandriæ : pássio sancti Juliáni mártyris. Qui cum ita pódagra constríctus esset, ut neque incédere, neque stare posset : una cum duóbus fámulis, qui eum in sella gestábant, júdici offértur. Quorum alter fidem negávit ; alter nómine Eunus cum Juliáno in confessióne Christi perdúrans, ambo simul camélis impósiti, per totam urbem circumdúci jubéntur, et flagris laniári : ac tandem incénso rogo, hinc inde spectánte pópulo, combúri. Ibídem : sancti Besæ mílitis. Qui cum insultántes in prædíctos mártyres cohibéret, delátus ad júdicem : pro fide constánter agens, cápite truncátus est. Híspali in Hispánia : natális sancti Leándri ejúsdem civitátis Epíscopi. Cujus prædicatióne et indústria : Wisigothórum gens, adjuvánte Reccarédo eórum rege, ab Ariána impietáte ad cathólicam fidem convérsa est. Ejus tamen festívitas in Hispánia : tértio idus Mártii celebrátur. Lugdúni : sancti Baldoméri viri Dei, cujus sepúlcrum crebris miráculis illustrátur.",
+   "closing": "",
+   "note": "'Alexandriæ' drop capital A + small capitals (unaccented). 'Die 27.' outer margin.",
+   "not_ok": []
+  },
+  "02-28": {
+   "pages": "pdf 32L (book p. 44)",
+   "date_line": "Prídie Kaléndas Mártii",
+   "letter": "C",
+   "epact": "i",
+   "text": "Florentiæ : beátæ Villánæ mulíeris Tértii Ordinis sancti Domínici, cujus vita Crucifíxi amóre, admirábili patiéntia, sui abnegatióne, terrenárum rerum contémptu, aliísque virtútibus fuit insígnis. Festum Duplex. Romæ : natális sanctórum mártyrum Macárii, Rufini Justi, et Theóphili. Alexandríæ : commemorátio sanctórum Presbyterórum, Diaconórum, et aliórum plurimórum. Qui témpore Valeriáni imperatóris, cum pestis sævíssima grassarétur, morbo laborántibus ministrántes libentíssime mortem oppetiére : quos velut mártyres religiósa piórum fides venerári consuévit. In território Lugdunénsi, locis Jurénsibus : deposítio sancti Románi Abbátis. Qui primus illic eremíticam vitam duxit : et multis virtútibus ac miráculis clarus, plurimórum póstea Pater éxstitit Monachórum.",
+   "closing": "",
+   "note": "'Florentiæ' drop capital F + small capitals. 'Die 28' outer margin. 'Rufini Justi' is printed with no comma between the names and 'Rufini' with the fi ligature, unaccented (kept). No separate entry is printed for 29 Feb (see front.bissextile_24).",
+   "not_ok": []
+  },
+  "03-01": {
+   "pages": "pdf 32L-32R (book p. 44-45)",
+   "date_line": "Kaléndis Mártii",
+   "letter": "D",
+   "epact": "* (printed as a small dot-like mark)",
+   "text": "[?]abiæ : beáti Christóphori de Medioláno Confessóris Ordinis Prædicatórum, illíus convéntus et ecclésiæ fundatóris. Qui sua prædicatióne multos ad Christum convértit. Festum Duplex. Romæ : sanctórum mártyrum ducentórum sexagínta. Quos jussit primo Cláudius pro Christi nómine damnátos extra portam Saláriam arénam fódere : deínde in amphiteátro mílitum sagíttis intérfici. Massíliæ : sanctórum mártyrum Hermétis et Hadriáni. Eódem die : sanctæ Antonínæ mártyris. Quæ in persecutióne Diocletiáni, cum Gentílium deos irrisísset, post vários cruciátus in vase quodam inclúsa : in palúdem urbis Ceæ demérsa est. Apud civitátem Werdam : sancti Suitbérti Epíscopi, qui témpore Sérgii Papæ apud Frísones, Bátavos, et álios Germániæ pópulos Evangélium prædicávit. Andégavi : sancti Albíni Epíscopi et confessóris, viri præclaríssimæ virtútis et sanctitátis. Tres Lectiones. Perúsiæ : translátio sancti Herculáni Epíscopi et mártyris. Qui jussu Tótilæ Gothórum regis decollátus est : cujus corpus ita cápiti unítum, atque sanum quadragésimo post abscissiónem die (ut scribit sanctus Gregórius Papa) repértum est, ac si nulla ferri incísio illud tetigísset.",
+   "closing": "",
+   "note": "The first word is an ornamental drop capital + small capitals 'ABIÆ'. 'Die 1' outer margin. In this copy a hand has written a word under/over 'Festum Duplex' (perhaps 'Semi'; not print). The entry ends with a cross ✠ (probably printed in red). A small dot after 'confessóris,' and marks over 'Tres Lectiones' look like hand marks.",
+   "not_ok": [
+    "The ornamental drop capital (first letter of '[?]abiæ') is faded/blank in the scan and cannot be read",
+    "The mark before the Dominical letter D is a small dot; presumably the epact sign * badly printed"
+   ]
+  },
+  "03-02": {
+   "pages": "pdf 32R-33L (book p. 45-46)",
+   "date_line": "Sexto Nonas Mártii",
+   "letter": "E",
+   "epact": "xxix",
+   "text": "Ulmæ in Germánia : beáti Henríci Susónis Suévi confessóris Ordinis nostri, regulári observántia célebris, sanctitáte vitæ, et miraculórum fama. Obiit octávo Kaléndas Februárii : sed ejus festívitas hódie celebrátur. Festum Duplex. Romæ via Latína : sanctórum mártyrum Jovíni et Basiléi, qui passi sunt sub Valeriáno et Galliéno imperatóribus. Item Romæ : plurimórum sanctórum mártyrum, qui sub Alexándro imperatore et Ulpiáno præfécto diu cruciáti, ad extrémum capitáli senténtia damnáti sunt. Cæsaréæ in Cappadócia : sanctórum mártyrum Lúcii Epíscopi, Absalónis, et Lórgii. In Campánia : commemorátio sanctórum octogínta mártyrum. Qui cum nollent carnes immolátas comédere, nec caput capræ adoráre : a Longobárdis sævíssime cæsi sunt. Romæ : sancti Simplícii Papæ et confessóris. In Anglia : sancti Ceáddæ Epíscopi Merciórum et Lindisfarnórum, cujus præcláras virtútes Beda commémorat.",
+   "closing": "",
+   "note": "'Ulmæ' drop capital U + small capitals. 'Die 2.' outer margin. 'imperatore' (Alexander) is printed without an accent (kept). In this copy 'Semi' is written by hand over 'Festum Duplex'.",
+   "not_ok": []
+  },
+  "03-03": {
+   "pages": "pdf 33L (book p. 46)",
+   "date_line": "Quinto Nonas Mártii",
+   "letter": "F",
+   "epact": "xxviii",
+   "text": "Cæsareæ in Palæstína : sanctórum mártyrum Maríni mílitis, et Astérii senatóris in persecutióne Valeriáni. Quorum prior accusátus a commilitónibus, quod esset Christiánus ; et interrogátus a júdice, cum Christiánum se esse voce claríssima testarétur : martyrii corónam cápitis abscissióne suscépit. Cumque Astérius corpus mártyris cápite truncátum, subjéctis húmeris et substráta veste, qua induebátur, excíperet : honórem, quem mártyri détulit, contínuo ipse martyr accépit. In Hispánia : natális sanctórum mártyrum Hemitérii et Cheledónii. Qui cum apud Legiónem Galléciæ urbem in castris militárent, exsurgénte persecutiónis procélla, Calagúrrim perdúcti, pro confessióne nóminis Christi plúrimis torméntis afflícti : ibídem martyrio coronáti sunt. Bambérgæ : sanctæ Chunegúndis Augústæ. Quæ Henríco Primo imperatóri nupta, cum virginitátem ipso annuénte servásset, bonórum óperum méritis cumuláta, sancto fine quiévit : et post mortem miráculis cláruit.",
+   "closing": "",
+   "note": "'Cæsareæ' drop capital C + small capitals (unaccented). 'Die 3' outer margin. The entry ends with a cross ✠ (probably printed in red).",
+   "not_ok": []
+  },
+  "03-04": {
+   "pages": "pdf 33R (book p. 47)",
+   "date_line": "Quarto Nonas Mártii",
+   "letter": "G",
+   "epact": "xxvii",
+   "text": "Vilnæ in Lithuánia : beáti Casimíri filii Casimíri regis, quem Leo Décimus Románus Póntifex in Sanctórum númerum rétulit. Festum Duplex. Romæ via Appia : natális sancti Lúcii Papæ et mártyris. Qui primo * sub Gallo et Volusiáno imperatóribus ob Christi fidem exsílio relegátus, et póstmodum divíno nutu ad Ecclésiam suam redíre permíssus ; cum plúrimum advérsus Novatiános laborásset, martyrium cápitis obtruncatióne complévit : quem sanctus Cypriánus summis láudibus celebrávit. Romæ item via Appia : sanctórum mártyrum nongentórum, qui pósiti sunt in cœmetério ad sanctam Cæcíliam. Eódem die : sancti Cáii Palatíni in mare demérsi, et aliórum vigínti septem.",
+   "closing": "",
+   "note": "'Vilnæ' drop capital V + small capitals. 'Die 4.' outer margin. The asterisk after 'primo' refers to a printed side-note: '* Alias in persecutione Valeriani.' 'filii' with the fi ligature. 'Duplex' is struck through by hand in this copy (print kept).",
+   "not_ok": []
+  },
+  "03-05": {
+   "pages": "pdf 33R-34L (book p. 47-48)",
+   "date_line": "Tértio Nonas Mártii",
+   "letter": "A",
+   "epact": "xxvi",
+   "text": "Antiochiæ : natális sancti Phocæ mártyris. Qui post multas, quas pro nómine Redemptóris passus est, injúrias, quáliter de antíquo illo serpénte triumpháverit, hódie quoque pópulis eo miráculo declarátur : quod si quíspiam a serpénte morsus fúerit, ut jánuam basílicæ Mártyris credens attígerit, conféstim evacuáta virtúte venéni sanátur. Cæsaréæ in Palæstína : sancti Hadriáni mártyris. Qui primo in persecutióne Diocletiáni jussu Firmiliáni præsidis ob Christi fidem leóni objéctus : deínde gládio jugulátus, martyrii corónam accépit. Eódem die : pássio sanctórum Eusébii Palatíni, et aliórum novem mártyrum. Cæsaréæ in Palæstína : sancti Theóphili Epíscopi, qui sub Sevéro príncipe sapiéntia et vitæ integritáte conspícuus enítuit. Item in Palæstína ad ripam Jordánis : sancti Gerásimi Anachorétæ, qui témpore Zenónis imperatóris flóruit.",
+   "closing": "",
+   "note": "'Antiochiæ' drop capital A + small capitals (unaccented). 'Die 5.' outer margin.",
+   "not_ok": []
+  },
+  "03-06": {
+   "pages": "pdf 34L (book p. 48)",
+   "date_line": "Prídie Nonas Mártii",
+   "letter": "B",
+   "epact": "xxv",
+   "text": "Pisis : beáti Jordáni confessóris Ordinis nostri, doctrína, prædicatióne, virtútibus, et miraculórum glória insígnis. Festum Duplex. Nicomedíæ : natális sanctórum mártyrum Victóris et Victoríni. Qui per triénnium cum Cláudio, et Bassa uxóre ejus, torméntis multis afflícti, et retrúsi in cárcerem : ibídem vitæ suæ cursum implevérunt. Constantinópoli : sancti Evágrii. Qui témpore Valéntis a Cathólicis eléctus Epíscopus, ab eódem imperatóre in exsílium missus : migrávit ad Dóminum. In Cypro : sancti Conónis mártyris. Qui sub Décio imperatóre pédibus clavis confixis, ante currum jussus cúrrere, in génua procúmbens : in oratióne réddidit spíritum. Bonóniæ : sancti Basílii Epíscopi. Qui a sancto Silvéstro Papa ordinátus : verbo et exémplo créditam sibi Ecclésiam sanctíssime gubernávit.",
+   "closing": "",
+   "note": "'Pisis' drop capital P + small capitals. 'Die 6.' outer margin. 'confixis' with the fi ligature, unaccented. A handwritten mark stands between 'Festum' and 'Duplex' in this copy.",
+   "not_ok": []
+  },
+  "03-07": {
+   "pages": "pdf 34L-34R (book p. 48-49)",
+   "date_line": "Nonis Mártii",
+   "letter": "C",
+   "epact": "xxiv",
+   "text": "In monastério Fossænóvæ prope Tarracínam : sancti Thomæ Aquinátis Confessóris, et Ecclésiæ Doctóris, Ordinis Prædicatórum, nobilitáte géneris, vitæ sanctitáte, et theologíæ sciéntia præclaríssimi. Qui virginitátis decus perpétuo cóluit : et ob exímiam eruditiónis præstántiam Doctóris Angélici nomen jure proméruit. Cujus scripta doctrínæ sólida veritáte conspícua, et Christi Dómini ore commendáta : velut fulgéntia lúmina Cathólicam Ecclésiam, et cunctas orthodóxi orbis académias mirum in modum illústrant. Quem Leo Decimustértius scholárum ómnium catholicárum cæléstem Patrónum declarávit. Festum totum Duplex. Tubúrbi in Mauritánia : natális sanctárum mártyrum Perpétuæ et Felicitátis. Quæ cum esset prægnans, ut sanctus Augustínus ait, exspectáta, juxta leges, ut páreret, dum parturiébat dolébat : objécta feris gaudébat. Passíque sunt cum eis Revocátus, Saturnínus, et Secúndolus ; quorum últimus quiévit in cárcere : réliqui omnes béstiis tráditi sunt sub Sevéro príncipe. Cæsaréæ in Palæstína : pássio sancti Eubúli. Qui cum esset sócius sancti Hadriáni, bíduo post illum laniátus a leónibus, et gládio trucidátus : últimus ómnium in ea civitáte martyrii corónam accépit. In Thebáide : sancti Pauli cognoménto Símplicis.",
+   "closing": "",
+   "note": "'In' drop capital I, 'N' small capital. 'Die 7.' outer margin.",
+   "not_ok": []
+  },
+  "03-08": {
+   "pages": "pdf 34R-35L (book p. 49-50)",
+   "date_line": "Octávo Idus Mártii",
+   "letter": "D",
+   "epact": "xxiii",
+   "text": "Granatæ in Hispánia : sancti Joánnis de Deo Ordinis Fratrum Hospitalitátis infirmórum Institutóris, misericórdia in páuperes, et sui despiciéntia célebris. Festum Duplex. Apud Antínoum Ægypti urbem : natális sanctórum mártyrum Philémonis, et Apollónii Diáconi. Qui tenti, et ad júdicem addúcti, cum constánter idólis sacrificáre renuíssent ; perforátis calcáneis per civitátem horribíliter tracti : novíssime gládio cæsi martyrium complevérunt. Item ibídem : pássio sanctórum Ariáni præsidis, Theótici, et aliórum trium. Quos judex submérsos in mare necávit : sed delphinórum obséquio córpora eórum ad litus deláta sunt. Carthágine : sancti Póntii Diáconi beáti Cypriáni Epíscopi. Qui usque ad diem mortis illíus cum ipso exsílium sústinens ; vitæ et passiónis ejus egrégium volúmen relíquit : atque in suis passiónibus Dóminum semper gloríficans, corónam vitæ proméruit. Toléti in Hispánia : deposítio beáti Juliáni Epíscopi et confessóris, sanctitáte et doctrína celebérrimi. In Anglia : sancti Felícis Epíscopi, qui Orientáles Anglos ad fidem convértit.",
+   "closing": "",
+   "note": "'Granatæ' drop capital G + small capitals. 'Die 8.' outer margin. 'sacrificáre' with the fi ligature. 'judex' is printed without an accent here (kept).",
+   "not_ok": []
+  },
+  "03-09": {
+   "pages": "pdf 35L-35R (book p. 50-51; the page runs past the middle of the scan)",
+   "date_line": "Séptimo Idus Mártii",
+   "letter": "E",
+   "epact": "xxi",
+   "text": "Romæ : sanctæ Francíscæ víduæ, nobilitáte géneris, sanctitáte, et miraculórum glória célebris. Festum Duplex. Apud Sebásten Arméniæ : natális sanctórum quadragínta mílitum Cappádocum. Qui témpore Licínii imperatóris sub præside Agricoláo post víncula, et cárceres tetérrimos, post cæsas lapídibus fácies, frigidíssimo híemis témpore nudi sub dio expósiti * sunt, ubi gelu constrícta eórum córpora disrumpebántur : ac demum crurifrágio martyrium consummárunt. Erant autem inter eos nobilióres Cyrion et Cándidus : quorum ómnium præcláras glórias sanctus Basílius aliíque Patres scriptis suis celebrárunt. Nyssæ : deposítio sancti Gregórii Epíscopi, fratris beáti Basílii Magni, vita et eruditióne claríssimi. Qui ob fidei cathólicæ defensiónem sub Valénte imperatóre Ariáno : civitáte sua pulsus est. Barcinóne in Hispánia : sancti Paciáni Epíscopi, tam vita quam sermóne conspícui. Qui témpore Theodósii príncipis : in ultima senectúte finem vitæ sortítus est. In Morávia : sanctórum Episcopórum Cyrílli et Methódii, qui multas illárum regiónum gentes cum eárum régibus ad fidem Christi perduxérunt.",
+   "closing": "",
+   "note": "'Romæ' drop capital R + small capitals. 'Die 9.' outer margin. The asterisk after 'expósiti' refers to a printed side-note: '* Alias in rigens stagnum missi.' As printed: 'in ultima' without accent; 'fidei' with fi ligature unaccented. The entry ends with a cross ✠ (probably printed in red).",
+   "not_ok": []
+  },
+  "03-10": {
+   "pages": "pdf 35R (book p. 51; the page starts left of the middle of the scan)",
+   "date_line": "Sexto Idus Mártii",
+   "letter": "F",
+   "epact": "xxi",
+   "text": "Panormi in Sicília : beáti Petri de Jeremía confessóris Ordinis Prædicatórum. Qui a sancto Vincéntio Ferrério in ministério verbi Dei confirmátus : salúti animárum totum se dedit. Festum Duplex. Apaméæ in Phrygia : natális sanctórum mártyrum Cáii et Alexándri. Qui, ut scribit Apollináris Hierapolitánus Epíscopus in libro advérsus Cataphrygas hæréticos : in persecutióne Marci Antoníni et Lúcii Veri glorióso martyrio coronáti sunt. In Pérside : pássio sanctórum quadragínta duórum mártyrum. In Africa : sancti Victóris mártyris, in cujus solemnitáte sanctus Augustínus tractátum hábuit. Hierosólymis : sancti Macárii Epíscopi et confessóris. Cujus hortátu loca sancta a Constantíno et Hélena expurgáta, et sacris basílicis illustráta sunt. Lutétiæ Parisiórum : deposítio sancti Droctovéi Abbátis, discípuli beáti Germáni Epíscopi. In monastério Luxoviénsi : sancti Attalæ Abbátis miráculis clari.",
+   "closing": "",
+   "note": "'Panormi' drop capital P + small capitals. 'Die 10.' outer margin. 'Hierosólymis' spelled so here (elsewhere 'Jerosólymis'). In this copy 'Semi' is written by hand over 'Festum Duplex'.",
+   "not_ok": []
+  }
+ },
+ "proper": {
+  "festa_mobilia": {
+   "pages": "pdf 8R-9L (unnumbered pages after the front matter)",
+   "items": [
+    {
+     "read_on": "Dominica intra Oct. Epiphaniæ, vel quando Epiphania in Dominica evenerit, Feria quarta post Epiphaniam.",
+     "text": "Invéntio Dómini nostri Jesu Christi in templo. Festum totum Duplex.",
+     "note": "In this copy the line 'Dominica intra Oct. Epiphaniæ, vel quando ...' is underlined by hand, and a hand has added 'Dominica prima post oct. Epiphaniæ.' below it, with a bracketed note in the margin 'Solemnitas sanctissimi Nominis J[esu] F[estum totum] Duplex' (handwriting, not part of the print)."
+    },
+    {
+     "read_on": "Sabbato ante Dominicam Septuagesimæ.",
+     "text": "Dominica Septuagesimæ : in qua depónitur Cánticum Dómini, Allelúia",
+     "not_ok": [
+      "the end of the line after 'Allelúia' is blank in the scan: the closing punctuation cannot be seen"
+     ]
+    },
+    {
+     "read_on": "Feria tertia post Dominicam Quinquagesimæ.",
+     "text": "Dies Cinerum : et inítium jejúnii sacratissimæ Quadragésimæ."
+    },
+    {
+     "read_on": "Sabbato ante Dominicam Palmarum.",
+     "text": "Dominica Palmarum, quando Dóminus noster Jesus Christus, juxta Zachariæ prophetíam, sedens super pullum ásinæ Jerosólymam intrávit : cui turba cum ramis palmárum óbviam venit.",
+     "not_ok": [
+      "'Zachariæ': only 'Za' and 'aríæ' are visible (a blank patch in the scan covers the middle letters); the accent on the visible part looks like 'ríæ'"
+     ]
+    },
+    {
+     "read_on": "Feria quarta majoris Hebdomadæ.",
+     "text": "Cena Dominica : quando Christus Jesus, prídie quam pro nostra salú[...]figerétur, mystéria Córporis, et Sánguinis sui discípulis trád[...]",
+     "not_ok": [
+      "a blank patch in the scan covers the right end of both lines: 'salú[te cruci]figerétur' and 'trád[idit.]' cannot be read"
+     ]
+    },
+    {
+     "read_on": "In die sancto Paschæ, antequam legantur Ka[...]",
+     "text": "Hac Die, quam fecit Dóminus ; Solémnitas solemnitátum, e[...] Resurrectio Salvatoris nostri Jesu Christi secundum carnem. Festum totum Duplex.",
+     "after": "Deinde pronuntiantur Kalendæ, et Martyrologium sequentis diei.",
+     "not_ok": [
+      "a blank patch in the scan covers the end of the heading ('Ka[lendæ ...]') and most of the second half of the line 'solemnitátum, e[t P...]' (a few letter traces only)"
+     ],
+     "note": "'Resurrectio ... carnem' is in small capitals."
+    },
+    {
+     "read_on": "In Vigilia Ascensionis.",
+     "text": "In Monte olivéti : Ascénsio Dómini nostri Jesu Christi. Festum totum Duplex.",
+     "not_ok": [
+      "'totum': the u is broken and looks like 'totam' in the scan"
+     ]
+    },
+    {
+     "read_on": "In Vigilia Pentecostes.",
+     "text": "Dies Pentecóstes : quando Spíritus sanctus Jerosólymis super discípulos ígneis linguis advénit. Festum totum Duplex."
+    },
+    {
+     "read_on": "Sabbato infra Octavam Pentecostes.",
+     "text": "Festum sanctíssimæ et indivíduæ Trinitátis. Festum totum Duplex."
+    },
+    {
+     "read_on": "Feria quarta post Octavam Pentecostes.",
+     "text": "Festum sanctíssimi Córporis Christi : ab Urbáno Quarto institútum. Festum totum Duplex.",
+     "not_ok": [
+      "the left edge is clipped in the scan: only '[Fe]stum' and '[tot]um Duplex' are visible at the line starts; the last word of the first line shows as 'Festun' (edge)"
+     ],
+     "note": "A small handwritten mark stands above 'quarta'."
+    },
+    {
+     "read_on": "Feria secunda post Dominicam Septuagesimæ.",
+     "text": "Festum Oratiónis Dómini nostri Jesu Christi in Monte Olivéti. Festum totum Duplex.",
+     "not_ok": [
+      "last word of line 1 clipped at the edge ('Festun')"
+     ]
+    },
+    {
+     "read_on": "Feria secunda post Dominicam Sexagesimæ.",
+     "text": "Festum solémnis Commemoratiónis Domínicæ Passiónis. Festum totum Duplex.",
+     "not_ok": [
+      "left edge clipped: '[Fes]tum' and '[D]uplex' partly visible; right edge 'totun' clipped"
+     ]
+    },
+    {
+     "read_on": "Feria quarta ante Dominicam Quinquagesimæ.",
+     "text": "Translátio sanctæ Catharínæ Senénsis Vírginis Ordinis Prædicatórum. Festum totum Duplex."
+    },
+    {
+     "read_on": "Feria quinta post Dominicam primam Quadragesimæ.",
+     "text": "Festum Lánceæ et Clavórum Dómini nostri Jesu Christi. Festum totum Duplex."
+    },
+    {
+     "read_on": "Feria quinta post Dominicam secundam Quadragesimæ.",
+     "text": "Festum sacratíssimæ Síndonis Dómini nostri Jesu Christi. Festum totum Duplex."
+    },
+    {
+     "read_on": "Feria quinta post Dominicam tertiam Quadragesimæ.",
+     "text": "Festum Quinque Vúlnerum Dómini nostri Jesu Christi. Festum totum Duplex."
+    },
+    {
+     "read_on": "Feria quinta post Dominicam quartam Quadragesimæ.",
+     "text": "Festum pretiosíssimi Sánguinis Dómini nostri Jesu Christi. Festum totum Duplex."
+    },
+    {
+     "read_on": "Feria quinta post Dominicam in Passione.",
+     "text": "Festum Compassiónis beatíssimæ semper vírginis Maríæ. Festum totum Duplex."
+    },
+    {
+     "read_on": "Dominica secunda post Octavam Paschæ.",
+     "text": "Festum Patrocínii sancti Joseph, sponsi beatíssimæ Vírginis genitrícis Dei Maríæ. Festum totum Duplex."
+    },
+    {
+     "read_on": "Feria quinta in Octava Corporis Christi.",
+     "text": "Festum sanctíssimi Cordis Jesu. Festum totum Duplex.",
+     "note": "In this copy a hand has corrected the heading to 'Feria sexta post Octavam Corporis Christi' (handwriting, not print)."
+    },
+    {
+     "read_on": "Dominica prima post Octavam Trinitatis.",
+     "text": "Festum puríssimi Cordis beátæ semper vírginis Maríæ. Festum totum Duplex."
+    }
+   ],
+   "note": "Each announcement is read (the day before the feast, under the heading 'read_on') right after the Kalends and the Luna, before the day's Martyrology. On 'sacratissimæ' (Ash Wednesday) no accent is printed. Christmas and any other special announcements will be added from their days."
+  }
+ }
+}
