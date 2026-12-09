@@ -220,5 +220,130 @@
    "6": "Post imménsos labóres pro Dei glória, Ecclésiæ proximorúmque salúte exháustos, sénio tandem morbóque conféctus, Pisáuri anno millésimo quadringentésimo nonagésimo octávo, mensis Septémbris die vigésima prima, sanctitáte, méritis illustribúsque opéribus conspícuus, in Christi crucifíxi ampléxu, in quem præcípuo semper ac singulári dum víveret ferebátur afféctu, pie sanctéque decéssit. Corpus ejus humilióri primum loco tumulátum, dein ad sacratíssimi Rosárii sacéllum, ac sub ejus ara recónditum fuit. Qua quidem in translatióne, quem ab óbitu obtínuerat, christiáni pópuli cultus erga eum est auctus et in dies propagátus, atque ad hæc usque témpora tradúctus. Quem cultum nunquam intermíssum Pius Nonus Póntifex Máximus ex sacræ Rítuum Congregatiónis consúlto probávit, atque ut beáti Marci festum cum Offício et Missa in toto Prædicatórum Ordine, nec non in diœcési Mutinénsi et Nonantulána celebrarétur benígne concéssit."
   },
   "note": "Oratio in h01.json. In I Nocturno: Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*. Lessons iv-vi proper, no source heading. In III Nocturno: Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*. In Laudibus Memoria SS. Processi et Martiniani Martyrum (oratio Deus, qui nos sanctórum in h01.json). First words of lessons iv-vi ('Beatus', 'Evangelizandi', 'Post') in small capitals."
+ },
+ "Octava S. Joánnis Baptístæ": {
+  "pages": "v2 pdf 645-647 (book pp. 562-565)",
+  "v1.magn": "Pro eo quod non credidísti verbis meis, eris tacens, et non póteris loqui usque in diem nativitátis ejus.",
+  "v1.vr": [
+   "Fuit homo missus a Deo.",
+   "Cui nomen erat Joánnes."
+  ],
+  "oratio": "Deus, qui præséntem diem honorábilem nobis in beáti Joánnis Nativitáte fecísti: da pópulis tuis spirituálium grátiam gaudiórum, et ómnium fidélium mentes dírige in viam salútis ætérnæ. Per Dóminum.",
+  "resp": {
+   "1": [
+    "Fuit homo missus a Deo, cui nomen erat Joánnes:",
+    "Hic venit, ut testimónium perhibéret de lúmine, et paráret Dómino plebem perféctam.",
+    [
+     "Erat Joánnes in desérto prædicans baptísmum pœniténtiæ."
+    ],
+    [
+     "Hic venit.",
+     false
+    ]
+   ],
+   "2": [
+    "Elísabeth Zacharíæ magnum virum génuit, Joánnem Baptístam, Præcursórem Dómini:",
+    "Qui viam Dómino præparávit in erémo.",
+    [
+     "Erat quidem infecúnda córpore, sed serváta mystério: caruítque sterilitátis oppróbrio, gignéndo fílium de cælo promíssum."
+    ],
+    [
+     "Qui viam Dómino.",
+     false
+    ]
+   ],
+   "3": [
+    "Priúsquam te formárem in útero, novi te: et ántequam exíres de ventre, sanctificávi te,",
+    "Et prophétam in géntibus dedi te.",
+    [
+     "Ecce dedi verba mea in ore tuo: ecce constítui te super gentes et regna."
+    ],
+    [
+     "Et prophétam.",
+     "Et prophétam."
+    ]
+   ],
+   "4": [
+    "Descéndit Angelus Dómini ad Zacharíam, dicens: Accipe púerum in senectúte tua:",
+    "Et habébit nomen Joánnes Baptísta.",
+    [
+     "Ne tímeas Zacharía, quóniam exaudíta est orátio tua: et Elísabeth uxor tua páriet tibi fílium."
+    ],
+    [
+     "Et habébit nomen Joánnes Baptísta.",
+     false
+    ]
+   ],
+   "5": [
+    "Hic est præcúrsor diléctus, et lucérna lucens ante Dóminum: ipse est enim Joánnes, qui viam Dómino præparávit in erémo: sed et Agnum Dei demonstrábat:",
+    "Et illuminábat mentes hóminum.",
+    [
+     "Erat Joánnes in desérto baptízans, et prædicans baptísmum pœniténtiæ."
+    ],
+    [
+     "Et illuminábat mentes hóminum.",
+     false
+    ]
+   ],
+   "6": [
+    "Innuébant patri ejus, quem vellet vocári eum:",
+    "Et póstulans pugillárem scripsit dicens: Joánnes est nomen ejus.",
+    [
+     "Vicíni quoque et cognáti ejus venérunt circumcídere púerum, et sciscitáti sunt eum, quo nómine vocarétur."
+    ],
+    [
+     "Et póstulans pugillárem.",
+     "Joánnes est nomen ejus."
+    ]
+   ],
+   "7": [
+    "Præcúrsor Dómini venit, de quo ipse testátur:",
+    "Nullus major inter natos mulíerum Joánne Baptísta.",
+    [
+     "Hic est enim prophéta, et plus quam prophéta: de quo Dóminus ait:"
+    ],
+    [
+     "Nullus major.",
+     false
+    ]
+   ],
+   "8": [
+    "Gábriel Angelus appáruit Zacharíæ, dicens: Nascétur tibi fílius, nomen ejus Joánnes vocábitur:",
+    "Et multi in nativitáte ejus gaudébunt.",
+    [
+     "Erit enim magnus coram Dómino: vinum, et síceram non bibet."
+    ],
+    [
+     "Et multi in nativitáte ejus gaudébunt.",
+     false
+    ]
+   ],
+   "9": [
+    "Inter natos mulíerum non surréxit major Joánne Baptísta:",
+    "Qui viam Dómino præparávit in erémo.",
+    [
+     "Fuit homo missus a Deo, cui nomen erat Joánnes."
+    ],
+    [
+     "Qui viam Dómino.",
+     "Qui viam Dómino."
+    ]
+   ]
+  },
+  "lessons": {
+   "4": "Festivitatem præséntis diéi, fratres carissimi, venerándi Joánnis Baptístæ genuina Nativitas consecrávit, qui idcírco in hoc sæculo supérna dispensatióne diréctus est, ut non solum ipse prophetáli sublimarétur glória, sed ut ómnium etiam per eum Prophetárum præcónia firmaréntur. Nec immérito illum præcípuo honóre nunc venerámur, qui speciáli quadam grátia, ob hoc Redemptórem mundi novíssimus prophetávit, ut osténderet eum primus.",
+   "5": "Hic enim solus est prophetárum, qui Dóminum nostrum Jesum Christum, quem álii in longa témpora futúrum præsciérunt, própriis óculis vidére méruit, et annuntiáre præséntem. Hic est ille quem, inspiránte Deo, præscius annúntiat Isaías, dicens: Vox clamántis in desérto: Paráte viam Dómini. Quam cóngrue, fratres caríssimi, beátus Joánnes prædicátus est Vox, qui cæléstis Verbi et præco mittebátur, et testis.",
+   "6": "Hic est ille, cujus per Angelum Gabriélem prænuntiátur natívitas, et nomen, et méritum. Hic est, qui judício cæléstis senténtiæ, cunctis mortálibus antefértur, dicénte Dómino: Non surréxit inter natos mulíerum major Joánne Baptísta. Quam pulchre dictum est, inter natos mulíerum non esse majórem! quia ille omnímode major erat Joánne, qui de Vírgine nascebátur. Quibus prospéctis, advértite, dilectíssimi, quantam huic reveréntiam, quantum devotiónis debeámus impéndere: qui, ut honorábilis sit, a sancto est Spíritu prophetátus, promíssus ab Angelo, laudátus a Dómino, et perpétua sanctæ mortis glória consecrátus."
+  },
+  "al": [
+   "Fuit homo missus a Deo.",
+   "Cui nomen erat Joánnes."
+  ],
+  "v2.magn": "Et factum est in die octávo, venérunt pater et mater et cognáti ejus ad circumcisiónem púeri, et vocábant eum nómine patris sui Zacharíam. Et dixit mater ejus: Nequáquam, sed vocábitur Joánnes.",
+  "v2.vr": [
+   "Fuit homo missus a Deo.",
+   "Cui nomen erat Joánnes."
+  ],
+  "note": "IN OCTAVA S. JOANNIS BAPTISTÆ. SIMPLEX. Printed: IN I. VESPERIS 'Ad Memoriam Aña. Pro eo quod ...' (given as v1.magn), V., Oratio Deus, qui præséntem diem (printed in full; also in h01 for the feast). AD MATUTINUM: 'Invitatorium et Hymnus ut in Festo, pag. 537. ¶ In tribus Nocturnis omnia etiam ut in Festo præter hic posita.' IN I. NOCTURNO: 'Lectiones de Scriptura currente (vel de Apostolo, si Dominica fuerit).' RR. j-iij; IN II. NOCTURNO: 'Sermo S. Máximi Episcopi. (Homil. 3. in Nativ. S. Joan. Baptistæ.)' lessons iv-vj with RR.; IN III. NOCTURNO: '¶ Homilia Dominicæ (si legenda fuerit); secus, Homilia et RR. ut in Festo, pag. 540.' then RR. vij-ix printed (so used with the Dominical homily? the page does not say; question for Joseph). Ante Laudes V. Fuit homo. AD LAUDES ET HORAS: 'Omnia ut in Festo, pag. 541. servato modo Octavæ diei Simplicis infra Octavam Solemnem.' IN II. VESPERIS: 'Ad Memoriam Aña. Et factum est ...' (v2.magn), V., Oratio Deus, qui præséntem diem. As printed: lesson iv 'carissimi' and 'genuina' unaccented (read at 1000 dpi), lesson v 'caríssimi'; R. iv 'Accipe' unaccented; R. vij verse ends 'ait:' before the repeat; R. vj repeat after Glória marked by the capital 'Joánnes'."
  }
 }
