@@ -2056,6 +2056,179 @@
    ],
    "not_ok": [],
    "note": "Only the hymn, the prayer and the nine Matins lessons with their responsories are printed; everything else is taken from the Virgin Martyr Common (rubric). The hymn is a shorter form of 'Virginis Proles' (three stanzas: the first, 'Hujus obténtu' and the doxology), with lower-case 'matris' and 'beátæ' in line 3, stored as its own hymn. Kept as printed: 'Vírginis festum cánimus beátæ' with an accent (the Virgin Martyr hymn has 'Virginis festum cánimus tropæum'); 'spirituáliter' (L4); capital 'Próspere' after a comma in R3; capital 'Veníte' in R7; capital 'In' inside R9; no colon before the asterisk in R3 and R6; 'Homilía' with an accent in the heading but 'Homilia' without in the reference. The dash before the repeat of R5 is printed as '-—'. A stray dot stands after 'mácerant,' in L9. The book prints a space before ':', '?' and '!'; written with no space. Checked at high zoom: contempsísti, introísti, concupívit (R1), spíritu (L3), íntegram (L5), Homilía, 'suis' in L8 (a dot, no accent). Tight spacing written with normal spaces: 'sequentibus,præter' (rubric), 'Vírginisfestumcánimusbeátæ', 'Quotibipuriresonémus', 'Spíritusalme', 'unus,omni' (hymn), 'accipiénteslámpades' (Gospel), 'Veníteomnes' (R7), '*Quem' (R9). First words in small capitals written with their usual accents: Virginis (hymn, as in the hymn's other form), Hujus, Glória, Exaudi, De, Ego, Volo, In, Illa, Profecto, In (Gospel), Sæpe, Ecce, Sunt."
+  },
+  "Commune unius Sanctæ Martyris tantum": {
+   "pages": "v1 pdf 1407-1410 (book p. 101*-104*)",
+   "title": "COMMUNE UNIUS SANCTÆ MARTYRIS TANTUM.",
+   "rubrics": [
+    "Hymnus Hujus obténtu., ut in j. Vesperis.",
+    "Psalmi, Antiphonæ super Psalmos et ℣℣. in tribus Nocturnis sicut in Communi unius Sanctæ nec Virginis nec Martyris, pag. 105* et sequentibus. Cetera ut infra.",
+    "IN I. NOCTURNO. Lectiones Confitébor tibi Dómine rex., ut in Communi unius Virginis et Martyris, pag. 89*. Et dicantur una cum tribus Responsoriis quæ iisdem Lectionibus annexa sunt.",
+    "Ante Laudes ℣. Ora pro nobis beáta N. ℟. Ut digni efficiámur promissiónibus Christi.",
+    "AD LAUDES ET PER HORAS. Aña. Grátia super grátiam. cum ceteris ut in Communi unius Sanctæ nec Virginis nec Martyris, pag. 112*.",
+    "Hymnus Pia Mater et húmilis., ℣. Elégit eam. et ad Benedictus Aña Manum suam., ut in Communi unius Sanctæ nec Virginis nec Martyris. pag. 112*.",
+    "AD TERTIAM. Capitulum Confitébor tibi., ut supra in Laudibus.",
+    "¶ ℟℟. et ℣℣. Horarum ut in Communi unius Sanctæ nec Virginis nec Martyris, p. 112*.",
+    "AD II. VESPERAS. Psalmus Dixit Dóminus. cum ceteris ut in Communi unius Virginis, pag. 96*; Capitulum Confitébor., Hymnus Hujus obténtu. et ℣. Diffúsa est., ut in j. Vesperis, pag. 101*."
+   ],
+   "v1": {
+    "ants": [
+     "Dum esset rex in accúbitu suo, nardus mea dedit odórem suavitátis."
+    ],
+    "cap": [
+     "Eccli. 51.",
+     "Confitébor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne."
+    ],
+    "resp": [
+     "Grata facta est a Dómino in certámine, quia apud Deum et apud hómines glorificáta est: in conspéctu príncipum loquebátur sapiéntiam,",
+     "Et Dóminus ómnium diléxit eam.",
+     "Erécta namque in virtútis cúlmine, torménta derísit, præmia calcávit.",
+     "Et Dóminus.",
+     "Et Dóminus."
+    ],
+    "hymn": "Hujus obténtu Deus alme nostris",
+    "vr": [
+     "Diffúsa est grátia in lábiis tuis.",
+     "Proptérea benedíxit te Deus in ætérnum."
+    ],
+    "magn": "Veni elécta mea, et ponam in te thronum meum: quia concupívit Rex spéciem tuam."
+   },
+   "mat": {
+    "invit": "Laudémus Deum nostrum * In confessióne beátæ N.",
+    "hymn": "Hujus obténtu Deus alme nostris",
+    "nants": "Psalmi, Antiphonæ super Psalmos et ℣℣. in tribus Nocturnis sicut in Communi unius Sanctæ nec Virginis nec Martyris, pag. 105* et sequentibus.",
+    "lesson_heads": [
+     "IN I. NOCTURNO. Lectiones Confitébor tibi Dómine rex., ut in Communi unius Virginis et Martyris, pag. 89* (with their three responsories).",
+     "",
+     "",
+     "IN II. NOCTURNO. Sermo sancti Joánnis Chrysóstomi. (Serm. 67. de div. Novi Test. loc.) Lectio iv.",
+     "Lectio v.",
+     "Lectio vj.",
+     "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 13. — Homilía sancti Gregórii Papæ. (Homil. 11. in Evang.)",
+     "Lectio viij.",
+     "Lectio ix."
+    ],
+    "lessons": {
+     "4": "Ego máxime commemoratiónes díligo Mártyrum, díligo et ampléctor: atque omnes quidem, sed tum præcípue, cum mulíerum certámina proponúntur. Quanto enim infírmius est vas, tanto major est grátia, tanto illústrius est trophæum, tanto insígnior est victória, non ob imbecillitátem sexus athletárum, sed quod per ea, quibus vícerat inimícus, nunc étiam vincátur.",
+     "5": "Per mulíerem vicit, per mulíerem superátus est. Hoc illíus ántea telum erat: hoc illíus nunc cædis factum est instruméntum, hoc vas appáruit insuperábile. Peccávit illa prior, et mórtua est: ista mórtua est, ne peccáret. Illa tum fútilis promíssi spe infláta, Dei leges violávit: hæc vitam præséntem contémpsit, ne fidem in suum benefactórem ejuráret. Quam ígitur deínceps speráre póterunt excusatiónem viri, si molles sint et ignávi? Quam vero véniam, cum fórtiter ac viríliter se gerant mulíeres, cum ádeo se generóse ad certámina pietátis accíngant?",
+     "6": "Fuit illi corpus imbecíllum, et obnóxius sexus injúriæ; verúmtamen ómnium horum imbecillitátem advéniens grátia occultávit. Nihil enim est, nihil plane poténtius est eo, qui magno cum stúdio Dei timórem hábeat in mente defíxum: sed quamvis ignes, quamvis ferrum, quamvis béstias, quamvis áliud quidvis minéntur hostes, ómnia nullo negótio contémnit: quod útique Beáta ista étiam fecit.",
+     "8": "Deprædári ergo desíderat qui thesáurum públice portat in via. Hoc autem dico, non ut próximi ópera nostra bona non vídeant: sed ut sic sit opus in público, quátenus inténtio máneat in occúlto. Rursum cæléste regnum negotiatóri hómini símile dícitur, qui bonas margarítas quærit, sed unam pretiósam ínvenit, quam vidélicet invéntam ómnia vendens emit: quia qui cæléstis vitæ dulcédinem, in quantum possibílitas admíttit, perfécte cognóverit: ea quæ in terrénis amáverat, libénter cuncta derelínquit.",
+     "9": "Recte per Salomónem dícitur: Fortis est ut mors diléctio: quia sicut mors corpus intérimit, sic ab amóre rerum corporálium ætérnæ vitæ cáritas occídit. Nam quem perfécte absorbúerit, ad terréna foris desidéria velut insensíbilem reddit. Nec enim Sancta hæc, cujus hódie natalítia celebrámus, mori pro Dómino potuísset in córpore, si prius a terrénis desidériis mórtua non fuísset in mente. Eréctus namque in virtútis cúlmine ánimus torménta despéxit, præmia calcávit. Quid inter hæc nos barbáti et débiles dícimus, qui ire ad regna cæléstia puéllas per ferrum vidémus, quos ira súperat, supérbia inflat, ambítio pertúrbat, luxúria ínquinat? Qui si adipísci regna cælórum per bella persecutiónum non póssumus, hoc ipsum nobis turpe sit quod Deum nólumus saltem per pacem sequi."
+    },
+    "gospel7": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum thesáuro abscóndito in agro: quem qui ínvenit homo abscóndit, et præ gáudio illíus vadit, et vendit univérsa quæ habet; et emit agrum illum. Et réliqua.",
+    "homily7": "Cælórum regnum, fratres caríssimi, idcírco terrénis rebus símile dícitur, ut ex his, quæ ánimus novit, surgat ad incógnita, quæ non novit: quátenus exémplo visibílium se ad invisibília rápiat, et per ea, quæ usu dídicit, quasi confricátus incaléscat: ut per hoc, quod scit notum dilígere, discat et incógnita amáre. Ecce enim cælórum regnum thesáuro abscóndito in agro comparátur. Qua in re notándum est quod invéntus thesáurus abscónditur, ut servétur: quia stúdium cæléstis desidérii a malígnis spirítibus custodíre non súfficit, qui hoc ab humánis láudibus non abscóndit. In præsénti étenim vita quasi in via sumus, qua ad pátriam pérgimus: malígni autem spíritus iter nostrum quasi quidam latrúnculi óbsident.",
+    "resp": {
+     "4": [
+      "Grata facta est a Dómino in certámine, quia apud Deum et apud hómines glorificáta est: in conspéctu príncipum loquebátur sapiéntiam,",
+      "Et Dóminus ómnium diléxit eam.",
+      [
+       "Erécta namque in virtútis cúlmine, torménta derísit, præmia calcávit."
+      ],
+      [
+       "Et Dóminus ómnium.",
+       false
+      ]
+     ],
+     "5": [
+      "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre beátæ N.",
+      "De cujus passióne gaudent ángeli, et colláudant Fílium Dei.",
+      [
+       "Conféssio, et pulchritúdo in conspéctu ejus: sánctitas, et magnificéntia in sanctificatióne ejus."
+      ],
+      [
+       "De cujus passióne.",
+       false
+      ]
+     ],
+     "6": [
+      "Veni elécta mea, et ponam in te thronum meum:",
+      "Quia concupívit rex spéciem tuam.",
+      [
+       "Spécie tua et pulchritúdine tua inténde, próspere procéde, et regna."
+      ],
+      [
+       "Quia concupívit rex.",
+       "Quia concupívit rex."
+      ]
+     ],
+     "7": [
+      "Hanc amávi, et exquisívi sponsam mihi assúmere,",
+      "Et amátor factus sum formæ illíus.",
+      [
+       "Fortitúdo et decor induméntum ejus, et ridébit in die novíssimo."
+      ],
+      [
+       "Et amátor.",
+       false
+      ]
+     ],
+     "8": [
+      "Fallax grátia, et vana est pulchritúdo:",
+      "Múlier timens Deum ipsa laudábitur.",
+      [
+       "Date ei de fructu mánuum suárum: et laudent eam in portis ópera ejus."
+      ],
+      [
+       "Múlier timens.",
+       false
+      ]
+     ],
+     "9": [
+      "Regnum mundi et omnem ornátum sæculi contémpsi propter amórem Dómini mei Jesu Christi:",
+      "Quem vidi, quem amávi, In quem crédidi, quem diléxi.",
+      [
+       "Eructávit cor meum verbum bonum: dico ego ópera mea regi."
+      ],
+      [
+       "Quem vidi.",
+       "In quem crédidi."
+      ]
+     ]
+    }
+   },
+   "laud": {
+    "ants": "Grátia super grátiam. cum ceteris ut in Communi unius Sanctæ nec Virginis nec Martyris, pag. 112*.",
+    "cap": [
+     "Eccli. 51.",
+     "Confitébor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi: et liberásti corpus meum a perditióne."
+    ],
+    "hymn": "Pia Mater et húmilis. (ut in Communi unius Sanctæ nec Virginis nec Martyris, pag. 112*)",
+    "vr": "Elégit eam. (ibidem)",
+    "bened": "Manum suam. (ibidem)"
+   },
+   "terce": {
+    "cap": "Confitébor tibi., ut supra in Laudibus.",
+    "resp": "℟℟. et ℣℣. Horarum ut in Communi unius Sanctæ nec Virginis nec Martyris, p. 112*."
+   },
+   "sext": {
+    "cap": [
+     "Eccli. 51.",
+     "Liberásti me secúndum multitúdinem misericórdiæ nóminis tui a rugiéntibus, præparátis ad escam, de mánibus quæréntium ánimam meam, et de multis tribulatiónibus quæ circumdedérunt me."
+    ]
+   },
+   "none": {
+    "cap": [
+     "Fccli. 51.",
+     "Laudábit usque ad mortem ánima mea Dóminum: quóniam éruis sustinéntes te, et líberas eos de manu angústiæ, Dómine Deus noster."
+    ]
+   },
+   "v2": {
+    "ants": [
+     "Grátia super grátiam múlier sancta et pudoráta: omnis autem ponderátio non est digna continéntis ánimæ."
+    ],
+    "cap": "Confitébor., ut in j. Vesperis, pag. 101*.",
+    "hymn": "Hujus obténtu Deus alme nostris",
+    "vr": [
+     "Diffúsa est grátia in lábiis tuis.",
+     "Proptérea benedíxit te Deus in ætérnum."
+    ],
+    "magn": "Accínxit fortitúdine lumbos suos, et roborávit bráchium suum: gustávit, et vidit quia bona est negotiátio ejus: non exstinguétur in nocte lucérna ejus."
+   },
+   "oratio": [
+    "Deus, qui inter cétera poténtiæ tuæ mirácula, étiam in sexu frágili victóriam martyrii contulísti: concéde propítius, ut qui beátæ N. Mártyris tuæ natalítia cólimus, per ejus ad te exémpla gradiámur. Per."
+   ],
+   "not_ok": [],
+   "note": "This Common ends in the left column of pdf 1410, under a running head that reads 'COMMUNE UNIUS NEC VIRGINIS NEC MARTYRIS'. Matins Lessons 1-3 and their responsories, the nocturn antiphons and versicles, the Lauds antiphons, hymn, versicle and Benedictus antiphon, and the Little Hours' responsories are by reference only (see rubrics). The hymn 'Hujus obténtu Deus alme nostris' (two stanzas) is printed in full here for the first time as a hymn of its own; it has no comma after 'obténtu', where the other form inside 'Virginis Proles, opiféxque matris' has one. Misprint kept: 'Fccli. 51.' for Eccli. at None. Differences kept as printed: the I Vespers capitulum has 'factus es mihi, et liberásti' but the Lauds capitulum (pdf 1410) has 'factus es mihi: et liberásti'; the Lauds rubric has a lowercase 'cum ceteris' after 'grátiam.' and 'Martyris. pag. 112*'; 'Lectio viij.' has a broken L that looks like 'I.'. Compared with the same homily in the Virgin Martyr Common, this printing has 'dícitur' (accented), no comma after 'desíderat', 'ínvenit homo abscóndit' with no comma, 'habet; et emit', 'turpe sit quod' with no comma; R9 here has 'Regnum mundi et' with no comma. In 'remít-tens' the accent sits before the line break (zoomed). 'mar-tyrii' has no accent (zoomed). All four 'mulí-' forms in L4-L5 carry an accent (zoomed at 16x). A speck sits over the E of 'Evang.' in the homily reference (capital initial, not an accent). A stray dot follows the colon after 'remít-tens' in the hymn and a stray mark follows 'concéde' in the prayer. Tight spacing in the print: 'rex,etcollaudábo' (both capitula), 'resonémusalmum', 'mirácula,étiam', '℣.Erécta', 'virtútiscúlmine' (R4), 'violávit:hæc', 'Decujuspassióne', 'magnificéntiainsanctificatióne', 'Serm.67.dediv.NoviTest.loc.', the Gospel lines ('témpore:Dixit', 'discípulissuisparábolamhanc', 'abscónditoinagro:quem', 'habet;etemit'), 'dicoego', 'mesecúndummul-'. First words in small capitals written with their usual accents: Confitébor (both capitula), Hujus, Glória, Deus, Ego, Per, Fuit, In (Gospel), Cælórum, Deprædári, Recte, Liberásti, Laudábit."
   }
  },
  "hymns": {
@@ -2069,6 +2242,7 @@
   "Jesu Redémptor ómnium (Coróna confiténtium)": "Jesu Redémptor ómnium,\nCoróna confiténtium,\nIn hac die cleméntius\nNostris favéto précibus:\n\nTui sacri qua nóminis\nConféssor almus cláruit,\nCujus celébrat ánnua\nDevóta plebs solémnia.\n\nQui rite mundi gáudia\nHujus cadúca réspuens,\nCum ángelis cæléstibus\nLætus potítur præmiis.\n\nHujus benígnus ánnue\nNobis sequi vestígia:\nHujus precátu sérvulis\nDimítte noxam críminis.\n\nSit Christe Rex piíssime\nTibi Patríque glória,\nCum Spíritu Paráclito,\nIn sempitérna sæcula. Amen.",
   "Virginis Proles opiféxque Matris": "Virginis Proles opiféxque Matris,\nVirgo quem gessit, peperítque Virgo,\nVirginis festum cánimus tropæum,\nAccipe votum.\n\nHæc tua Virgo dúplici beáta\nSorte, dum gestit frágilem domáre\nCórporis sexum, dómuit cruéntum\nCórpore sæclum.\n\nUnde nec mortem, nec amíca mortis\nSæva pœnárum génera pavéscens,\nSánguine fuso méruit sacráta\nScándere cælum.\n\nHujus obténtu Deus alme nostris\nParce jam culpis, vítia remíttens:\nQuo tibi puri resonémus almum\nPéctoris hymnum.\n\nGlória Patri, genitæque Proli,\nEt tibi compar utriúsque semper\nSpíritus alme, Deus unus, omni\nTémpore sæcli. Amen.",
   "Jesu, coróna vírginum": "Jesu, coróna vírginum,\nQuem Mater illa cóncipit,\nQuæ sola virgo párturit,\nHæc vota clemens áccipe.\n\nQui pascis inter lília,\nSeptus choréis vírginum,\nSponsas decórans glória,\nSponsísque reddens præmia.\n\nQuocúmque pergis vírgines\nSequúntur, atque láudibus\nPost te canéntes cúrsitant,\nHymnósque dulces pérsonant.\n\nTe deprecámur, lárgius\nNostris adáuge sénsibus\nNescíre prorsus ómnia\nCorruptiónis vúlnera.\n\nSit Christe Rex piíssime\nTibi Patríque glória,\nCum Spíritu Paráclito,\nIn sempitérna sæcula. Amen.",
-  "Virginis Proles, opiféxque matris (non Martyris)": "Virginis Proles, opiféxque matris,\nVirgo quem gessit, peperítque Virgo,\nVírginis festum cánimus beátæ,\nAccipe votum.\n\nHujus obténtu, Deus alme nostris\nParce jam culpis, vítia remíttens:\nQuo tibi puri resonémus almum\nPéctoris hymnum.\n\nGlória Patri, genitæque Proli,\nEt tibi compar utriúsque semper\nSpíritus alme, Deus unus, omni\nTémpore sæcli. Amen."
+  "Virginis Proles, opiféxque matris (non Martyris)": "Virginis Proles, opiféxque matris,\nVirgo quem gessit, peperítque Virgo,\nVírginis festum cánimus beátæ,\nAccipe votum.\n\nHujus obténtu, Deus alme nostris\nParce jam culpis, vítia remíttens:\nQuo tibi puri resonémus almum\nPéctoris hymnum.\n\nGlória Patri, genitæque Proli,\nEt tibi compar utriúsque semper\nSpíritus alme, Deus unus, omni\nTémpore sæcli. Amen.",
+  "Hujus obténtu Deus alme nostris": "Hujus obténtu Deus alme nostris\nParce jam culpis, vítia remíttens:\nQuo tibi puri resonémus almum\nPéctoris hymnum.\n\nGlória Patri, genitæque Proli,\nEt tibi compar utriúsque semper\nSpíritus alme, Deus unus, omni\nTémpore sæcli. Amen."
  }
 }
