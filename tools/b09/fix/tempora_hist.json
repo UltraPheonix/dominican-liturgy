@@ -2115,6 +2115,108 @@
     "gospel": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me. Tu autem Dómine."
    },
    "note": "pdf 637-638 print I Vespers (references to the Feast and the oration), the Invitatory, the Nocturn (psalms from the Feast), three lessons with responsories, a rubric on the Sunday homily, the Ante Laudes versicle, the Lauds rubric and the Pretiosa gospel. pdf 638 ends after the Pretiosa gospel; anything printed for the Hours and Vespers is on pdf 639, outside the pages I have, so this day may continue there. The oration here prints 'ascendísse' with an accent (the Vespers memoria on pdf 630 has 'ascendisse' without). Drop-cap words CONCEDE, LOQUENTIBUS, Et, HODIE, In in small capitals; 'Concéde', 'Loquéntibus' and 'Hódie' written with the accents the book prints elsewhere (the rubric under Resp. iij prints 'Hódie'). As printed: Lectio j 'audierant' and Lectio ij 'crucifixistis' with plain dots over the i, written without accents; 'audíte' has an accent; Resp. iij 'admirámini aspiciéntes' printed without a space (written with one); in Resp. ij the full repeat is 'Et nomen ejus in ætérnum pérmanet, allelúia.'. The rubric 'duæ primæ Lectiones' refers to the Sunday homily (pent42 in tempora_pasch.json)."
+  },
+  "pent42": {
+   "pages": "v1 pdf 633-635 (book p. 547-549)",
+   "title": "Dominica infra Octavam Ascensionis.",
+   "oratio": "Omnípotens sempitérne Deus: fac nos tibi semper et devótam gérere voluntátem, et majestáti tuæ sincéro corde servíre. Per.",
+   "mat": {
+    "invit": "Allelúia, Christum Dóminum ascendéntem in cælum * Veníte adorémus, allelúia.",
+    "hymn_ref": "Hymnus Ætérne Rex altíssime., pag. 537.",
+    "nocturn_rubric": "IN NOCTURNO. Psalmi, Antiphonæ et Versiculus ut in Festo, pag. 538. et pag. 539.",
+    "lesson_heads": {
+     "1": "Léctio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 15.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "gospel1": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me. Et réliqua.",
+    "homily1": "Homilía sancti Cyrílli Epíscopi. (Comment. in cap. 15. Joann.)",
+    "lessons": {
+     "1": "Identitátem substántiæ Fílii ac Patris osténdens, cum veritátis Spíritum díxerit, a Patre illum procédere asséruit: ut in unam ratiónem Deitátis Trínitas constringerétur. Quando ígitur vénerit Paráclitus, ait, Spíritus veritátis, id est meus, qui a Patre procédit, ille testimónium perhibébit de me. Quómodo autem perhibébit? Magna in vobis et per vos mirácula fáciens, divínæ meæ potestátis atque virtútis testis erit gravíssimus. Spíritus enim meus est, qui operábitur in vobis: sed sicut meus est, sic et Dei Patris.",
+     "2": "Hæc locútus sum vobis, ut non scandalizémini. Si enim, inquit, vobis téstibus, tot tántaque mirabília feci, sic Paráclitus quoque in vobis simília fáciet: nec tamen Judæi ad melióra reducéntur. Nolíte conturbári, si oratióne vestra convértere illos non potéritis; sed mementóte ubíque sermónis mei: non esse discípulum super magístrum, sed nec servum dómino suo majórem.",
+     "3": "Absque synagógis fácient vos: sed venit hora, ut omnis qui intérficit vos arbitrétur obséquium se præstáre Deo. Summum ómnium periculórum prædíxit: non ut formídine ad ignáviam discipulórum redúceret ánimos, sed ut máximus mortis pavor (quóniam præscirétur) contémptus, fortióres ad subeúnda perícula rédderet. Nam qui majus contémnunt, ii quómodo minóra timébunt?"
+    },
+    "resp": {
+     "1": [
+      "Post Passiónem suam per dies quadragínta appárens eis, et loquens de regno Dei, allelúia: et vidéntibus illis elevátus est, allelúia:",
+      "Et nubes suscépit eum ab óculis eórum, allelúia.",
+      [
+       "Et convéscens præcépit eis, ab Jerosólymis ne discéderent, sed exspectárent promissiónem Patris."
+      ],
+      [
+       "Et nubes suscépit eum.",
+       false
+      ]
+     ],
+     "2": [
+      "Omnis pulchritúdo Dómini exaltáta est super sídera: spécies ejus in núbibus cæli,",
+      "Et nomen ejus in ætérnum pérmanet, allelúia.",
+      [
+       "A summo cælo egréssio ejus, et occúrsus ejus usque ad summum ejus."
+      ],
+      [
+       "Et nomen ejus.",
+       false
+      ]
+     ],
+     "3": [
+      "Viri Galilæi quid admirámini aspiciéntes in cælum?",
+      "Quemádmodum vidístis eum ascendéntem in cælum, ita véniet, Allelúia, allelúia, allelúia.",
+      [
+       "Cumque intueréntur in cælum eúntem illum, ecce duo viri astitérunt juxta illos in véstibus albis, qui et dixérunt."
+      ],
+      [
+       "Quemádmodum.",
+       "Allelúia, allelúia, allelúia."
+      ]
+     ]
+    },
+    "ante_laudes_vr": [
+     "Ascéndo ad Patrem meum et Patrem vestrum, allelúia.",
+     "Deum meum Deum et vestrum, allelúia."
+    ]
+   },
+   "laud": {
+    "rubric": "AD LAUDES. Antiphonæ super Psalmos, Psalmi, Capitulum, et Hymnus ut in Festo, pag. 540.",
+    "vr": [
+     "A summo cælo egréssio ejus, allelúia.",
+     "Et occúrsus ejus usque ad summum ejus, allelúia."
+    ],
+    "bened": "Rogábo Patrem meum, et álium Paráclitum dabit vobis, allelúia.",
+    "oratio": "Concéde, quæsumus omnípotens Deus: ut qui hodiérna die Unigénitum tuum Redemptórem nostrum ad cælos ascendisse crédimus, ipsi quoque mente in cæléstibus habitémus. Per eúmdem.",
+    "memoria": {
+     "title": "Ad Memoriam de Dominica in Laudibus",
+     "ant": "Cum vénerit Paráclitus, quem ego mittam vobis, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me, allelúia.",
+     "vr": [
+      "Ascéndit Deus in jubilatióne, allelúia.",
+      "Et Dóminus in voce tubæ, allelúia."
+     ],
+     "oratio": "Omnípotens sempitérne Deus: fac nos tibi semper et devótam gérere voluntátem, et majestáti tuæ sincéro corde servíre. Per."
+    }
+   },
+   "pretiosa": "AD PRETIOSA. Evangelium Cum vénerit Paráclitus., ut in Nocturno pag. 547.",
+   "prima": "AD PRIMAM. Omnia ut in Festo, addito post ultimum Psalmum Symbolo Quicúmque vult salvus esse.",
+   "horas": "AD TERTIAM, SEXTAM ET NONAM. Omnia ut in Festo, pag. 541.",
+   "vesp": {
+    "rubric": "AD VESPERAS. Psalmus Dixit Dóminus. cum ceteris, Antiphona super Psalmos Viri Galilæi., Capitulum Primum quidem sermónem. et Hymnus Ætérne Rex altíssime., ut in ij. Vesperis Festi, pagg. 541-543.",
+    "vr": [
+     "Eleváta est magnificéntia tua, allelúia.",
+     "Super cælos Deus, allelúia."
+    ],
+    "magn": "Eúntes in mundum univérsum prædicáte Evangélium omni creatúræ, allelúia: qui credíderit et baptizátus fúerit salvus erit, allelúia: qui vero non credíderit condemnábitur, allelúia.",
+    "oratio": "Concéde, quæsumus omnípotens Deus: ut qui hodiérna die Unigénitum tuum Redemptórem nostrum ad cælos ascendísse crédimus, ipsi quoque mente in cæléstibus habitémus. Per eúmdem.",
+    "memoria": {
+     "title": "Ad Memoriam de Dominica",
+     "ant": "Hæc locútus sum vobis: ut cum vénerit hora eórum, reminiscámini quia ego dixi vobis, allelúia.",
+     "vr": [
+      "Ascéndens Christus in altum, allelúia.",
+      "Captívam duxit captivitátem, allelúia."
+     ],
+     "oratio": "Omnípotens sempitérne Deus: fac nos tibi semper et devótam gérere voluntátem, et majestáti tuæ sincéro corde servíre. Per."
+    }
+   },
+   "note": "Eye-checked against v1 pdf 633-635. The rubric 'In Vesperis nihil fiat de Dominica.' (pdf 633, after Saturday's Resp. iij) is stored with pent41. Drop-cap words Identitátem, Hæc, Absque, Omnípotens, Concéde in small capitals, written with the accents the book prints elsewhere. As printed: the Lauds oration has 'ascendisse' without accent (as on pdf 630) and the Vespers oration 'ascendísse' with one; Ante Laudes ℟. 'Deum meum Deum et vestrum'. The Lauds memoria antiphon prints 'de me,allelúia' with no space; written with a space. Differences from tempora_pasch.json pent42, all read from the page: Lectio ij 'tántaque' (there 'tantáque'); Lauds oration 'ascendisse' (there 'ascendísse'); homily head 'Epíscopi' (there 'Episcopi'). The rubrics are given in the book's own words.",
+   "not_ok": []
   }
  },
  "hymns": {}
