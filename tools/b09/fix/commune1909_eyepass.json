@@ -3807,6 +3807,151 @@
    ],
    "not_ok": [],
    "note": "Begins half way down pdf 1445 (book p. 139*) under a double rule with 'IN FERIIS QUARTIS PER ANNUM. OFFICIUM S. THOMÆ AQUINATIS.' and ends at the top of the right column of pdf 1450 (book p. 144*), where the November lesson closes with 'cumuláta lætítia.' above a double rule and the Office of Corpus Christi begins. No hymn is printed in full: Vespers, Matins and Lauds use 'Iste Conféssor Dómini sacrátus' from the Common of one Confessor (already in 'hymns'). At Vespers the cue is printed 'sacrátus Sóbrius, castus.' with no comma; at Matins 'sacrátus, Sóbrius, castus.' with a comma. The March, April and May lessons are given by cue only, from the Octave of St Thomas ('Cum Neápoli.', 'Scribéndis tot libris.', 'Multis miráculis.'). The December lesson carries the source line '(Ex Bulla Canoniz. et probatis Auct. vitæ ejus, et ex Brev. Romano.)'. Kept as printed (checked at 14x-20x): 'obséquium fidei' (August lesson) has a plain dot and no accent on the i, unlike 'cathólicæ fídei' earlier in the same lesson; 'suavissimúmque' (September lesson) has plain dots on both i's; 'Innocéntius Sextus' (June lesson); invitatory 'Regem Confessórum Dóminum * Veníte adorémus.' with no comma; the ¶ rubric on Paschal-time responsories has a weakly printed T in 'Tempore' (readable). Fi/ffi ligatures carry no accent: 'hoc Officium' and 'Officium de alio Sancto' (rubrics, pdf 1447), 'difficultátibus' (February), 'a fide', 'fi-des' (August), 'fidem' (October). Ligature followed by a separate accented í, written with the accent: 'suffíceret' (June), 'Pontifícibus' (June), 'infinítis' (July, accent before the line break), 'Offícium a sancto Thoma' (November). 'doctrína ubérrima' (August) has an accent, confirmed at 20x against the plain dots of 'ingénii'. Tight spacing written with normal spaces: 'multiplicábitur :plantátus' (℟ j.), 'Antiphonæde Communi' (Terce rubric), 'Parísiosductus,ac' (February), 'injúngimus,ut' (June), 'providéntia,ut' (July), 'ingénii,quibus' (August), 'sæpiussubínde', 'marmóreamsolémniritu' (September), 'transmíssum,haud' (November). Specks inside the ú of 'effúsus' (November) are print noise. Spaces printed before colons and semicolons are not kept. Running heads: p. 140*-143* 'OFFICIUM S. THOMÆ AQUINATIS.'; p. 144* (pdf 1450) already reads 'OFFICIUM CORPORIS CHRISTI.' over the end of the November lesson. Psalms are by reference only (feriales, pag. 133; de Communi unius Confessoris; Dóminus regnávit. cum ceteris, pag. 17). First words in small capitals or under a drop capital written with their usual accents: Deus (Oratio), and the lessons Illustríssimum, Quintum, Emíssus, Nullus, Pius, Paulus, Doctóre, Cum, Sacri. Every line checked twice at 4x, doubtful marks at 10-20x."
+  },
+  "Officium Corporis Christi": {
+   "pages": "v1 pdf 1450-1456 (book p. 144*-150*), from the right column of pdf 1450 to the foot of the left column of pdf 1456",
+   "title": "FERIIS QUINTIS PER ANNUM. OFFICIUM CORPORIS CHRISTI.",
+   "rubrics": [
+    "Feria quarta præcedenti in Vesperis Psalmi feriales, pag. 134.",
+    "Hic genuflectatur usque ad Genitóri Genitóque. (in the hymn Pange lingua, before Tantum ergo)",
+    "AD COMPLETORIUM. ¶ Extra Tempus Paschale super Psalmos Aña Miserére mihi Dómine, et exáudi oratiónem meam. Hymnus Te lucis. et Hymni ad Primam, Tertiam, Sextam et Nonam sic concludantur: Glória tibi Dómine, / Qui natus es de Virgine, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen.",
+    "¶ Tempore Resurrectionis super Psalmos Aña. Allelúia, allelúia: allelúia, allelúia. Hymnus Jesu nostra redémptio. et Hymni ad Primam, Tertiam, Sextam et Nonam sic concludantur: Quæsumus Auctor ómnium, / In hoc Pascháli gáudio, / Ab omni mortis ímpetu / Tuum defénde pópulum. / Glória tibi Dómine, / Qui natus es..., ut supra.",
+    "IN NOCTURNO. Super Psalmos sola Aña. Psalmi novem ut in Festo Corporis Christi.",
+    "¶ Tempore Resurrectionis tres tantum primi Psalmi, idest Beátus vir., Cum invocárem. et Consérva me. dicantur.",
+    "Duæ primæ Lectiones erunt de Scriptura currente, tertia de Sermonibus inferius positis, tria Responsoria quæ sequuntur:",
+    "Te Deum. dicitur, nisi infra Septuagesimam.",
+    "AD PRETIOSA. Legendum est de Constitutionibus.",
+    "Dicta Nona terminatur hoc Officium.",
+    "Pro tertia Lectione dicitur singulis mensibus una ex sequentibus suo ordine notatis.",
+    "¶ Quando vero, propter impedimentum aliquod, hoc Officium votivum Corporis Christi intermittitur, nihilominus Memoria fit de eo in Vesperis per Añam. Memóriam fecit., ℣. Panem de cælo. et Orationem Deus, qui nobis.; in Laudibus vero per Añam Ego sum panis vivus., ℣. Pósuit fines. et Orationem Deus qui nobis., nisi temporibus signatis in Rubricis generalibus, § xxxij. numero 7."
+   ],
+   "v1": {
+    "note": "Feria quarta præcedenti in Vesperis Psalmi feriales, pag. 134.",
+    "cap": "1. Cor. 11. Dóminus Jesus, in qua nocte tradebátur, accépit panem, et grátias agens fregit, et dixit: Accípite, et manducáte: hoc est corpus meum, quod pro vobis tradétur.",
+    "hymn": "Pange lingua gloriósi (in full in 'hymns'; Hic genuflectatur usque ad Genitóri Genitóque.)",
+    "vr": "℣. Panem de cælo præstitísti eis. ℟. Omne delectaméntum in se habéntem.",
+    "mag": "Memóriam fecit mirabílium suórum, miséricors et miserátor Dóminus: escam dedit timéntibus se.",
+    "oratio": "Deus, qui nobis sub Sacraménto mirábili, Passiónis tuæ memóriam reliquísti: tríbue, quæsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári, ut redemptiónis tuæ fructum in nobis júgiter sentiámus: Qui vivis et regnas."
+   },
+   "compline": {
+    "ant": "Miserére mihi Dómine, et exáudi oratiónem meam.",
+    "hymn_doxology": "Glória tibi Dómine,\nQui natus es de Virgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.",
+    "nunc": "Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.",
+    "tp_ant": "Allelúia, allelúia: allelúia, allelúia.",
+    "tp_hymn": "Jesu nostra redémptio., with the doxology Quæsumus Auctor ómnium, / In hoc Pascháli gáudio, / Ab omni mortis ímpetu / Tuum defénde pópulum. / Glória tibi Dómine, / Qui natus es..., ut supra.",
+    "tp_nunc": "Allelúia, Resurréxit Dóminus, allelúia: sicut dixit vobis, allelúia, allelúia.",
+    "note": "The same doxology closes the hymns at Prime, Terce, Sext and None."
+   },
+   "mat": {
+    "invit": "Christum, panem Angelórum et hóminum, * Veníte adorémus.",
+    "hymn": "Sacris solémniis juncta sint gáudia (in full in 'hymns')",
+    "nants": [
+     "Fructum salutíferum gustándum dedit Dóminus mortis suæ témpore."
+    ],
+    "psalms_note": "Psalmi novem ut in Festo Corporis Christi, scilicet: Psalmus 1. Beátus vir, qui non ábiit., pag. 4. Psalmus 4. Cum invocárem., pag. 149. Psalmus 15. Consérva me., pag. 10. Psalmus 19. Exáudiat te., pag. 14. Psalmus 22. Dóminus regit me., pag. 34. Psalmus 41. Quemádmodum desíderat cervus., pag. 63. Psalmus 42. Júdica me Deus., pag. 70. Psalmus 80. Exsultáte Deo., pag. 99. Psalmus 83. Quam dilécta., pag. 100. ¶ Tempore Resurrectionis tres tantum primi Psalmi, idest Beátus vir., Cum invocárem. et Consérva me. dicantur.",
+    "nvr": "℣. Panem cæli dedit eis. ℟. Panem angelórum manducávit homo.",
+    "lesson_heads": [
+     "Duæ primæ Lectiones erunt de Scriptura currente, tertia de Sermonibus inferius positis, tria Responsoria quæ sequuntur:",
+     "Pro tertia Lectione dicitur singulis mensibus una ex sequentibus suo ordine notatis."
+    ],
+    "lessons": {
+     "3 MENSE DECEMBRI": "Sermo sancti Thomæ Aquinátis. Opusc. 57. Lectio iij. Immensa divínæ largitátis benefícia, exhíbita pópulo christiáno, inæstimábilem ei cónferunt dignitátem. Neque enim est, aut fuit aliquándo tam grandis nátio, quæ hábeat deos appropinquántes sibi, sicut adest nobis Deus noster. Unigénitus síquidem Dei Fílius, suæ divinitátis volens nos esse partícipes, nostram natúram assúmpsit: ut hómines Deos fáceret, factus homo. Et hoc ínsuper, quod de nostro assúmpsit, totum nobis cóntulit ad salútem. Corpus namque suum pro nostra reconciliatióne in ara crucis hóstiam óbtulit Deo Patri; sánguinem suum fudit in prétium simul et lavácrum: ut redémpti a miserábili servitúte, a peccátis ómnibus mundarémur.",
+     "3 MENSE JANUARIO": "De Sermóne sancti Thomæ Aquinátis. Opusc. 57. Lectio iij. Ut autem tanti benefícii jugis in nobis manéret memória, corpus suum in cibum, et sánguinem suum in potum, sub spécie panis et vini suméndum fidélibus derelíquit. O pretiósum et admirándum convívium, salutíferum, et omni suavitáte replétum! Quid enim hoc convívio pretiósius esse potest? in quo non carnes vitulórum et hircórum, ut olim in Lege, sed nobis suméndus propónitur Christus, verus Deus. Quid hoc Sacraménto mirabílius? In ipso namque panis et vinum in Christi Corpus et Sánguinem substantiáliter convertúntur: ideóque Christus Deus, et homo perféctus, sub módici panis et vini spécie continétur.",
+     "3 MENSE FEBRUARIO": "De Sermóne sancti Thomæ Aquinátis. Opusc. 57. Lectio iij. Manducátur ítaque a fidélibus, sed mínime lacerátur: quinímmo, divíso Sacraménto, sub quálibet divisiónis partícula ínteger persevérat. Accidéntia autem sine subjécto in eódem subsístunt: ut fides locum hábeat, dum visíbile invisibíliter súmitur, aliéna spécie occultátum: et sensus a deceptióne reddántur immúnes, qui de accidéntibus júdicant sibi notis. Nullum étiam Sacraméntum est isto salúbrius, quo purgántur peccáta, virtútes augéntur, et mens ómnium spirituálium charísmatum abundántia impinguátur. Offértur in Ecclésia pro vivis, et mórtuis: ut ómnibus prosit, quod est pro salúte ómnium institútum.",
+     "3 MENSE MARTIO": "De Sermóne sancti Thomæ Aquinátis. Opusc. 57. Lectio iij. Convénit ítaque devotióni fidélium, solémniter recólere institutiónem tam salutíferi, tamque mirábilis Sacraménti: ut ineffábilem modum divínæ præséntiæ in Sacraménto visíbili venerémur, et laudétur Dei poténtia, quæ in Sacraménto eódem tot mirabília operátur: necnon et de tam salúbri, tamque suávi benefício exsolvántur Deo débitæ gratiárum actiónes.",
+     "3 MENSE APRILI": "Sermo sancti Joánnis Chrysóstomi. Ex Hom. 60. ad pop. Antioch. Lectio iij. Quot nunc dicunt, Vellem ipsíus Christi formam aspícere, figúram, vestiménta, calceaménta! Ecce eum vides, ipsum tangis, ipsum mandúcas. Et tu quidem vestiménta cupis vidére: ipse vero tibi concédit non tantum vidére, verum et manducáre, et tángere, et intra te súmere. Igitur accédat nemo cum náusea, nemo resolútus: omnes accénsi, omnes fervéntes, et excitáti. Nam si Judæi stantes, et calceaménta in pédibus habéntes, et báculos mánibus gestántes, agnum cum festinatióne comedébant; te multo magis opórtet esse solértem.",
+     "3 MENSE MAIO": "Sermo sancti Joánnis Chrysóstomi. (Ex Hom. 60. ad pop. Antioch.) Lectio iij. Quo non opórtet ígitur esse puriórem, tali fruéntem sacrifício? Quo solári rádio non splendidiórem manum, carnem hanc dividéntem? Os, quod igne spiritáli replétur; linguam, quæ treméndo nimis sánguine rubéscit? Cógita, quali sis insignítus honóre, quali mensa fruáris. Quod Angeli vidéntes horréscunt, neque líbere audent intuéri propter emicántem inde splendórem, hoc nos páscimur, huic nos unímur, et facti sumus unum Christi corpus, et una caro. Quis loquétur poténtias Dómini, audítas fáciet omnes laudes ejus? Quis pastor oves próprio pascit cruóre?",
+     "3 MENSE JUNIO": "Sermo sancti Joánnis Chrysóstomi. (Ex Hom 60. ad pop. Antioch.) Lectio iij. Unicuique fidélium., quæ est tertia in Feria secunda infra Octavam Corporis Christi.",
+     "3 MENSE JULIO": "Ex Epistola sancti Cypriáni Epíscopi et Mártyris ad Cæcílium. (Lib. 2. Epist. 3. sub init. Lectio iij. In sacerdóte Melchísedech., quæ est tertia in Feria tertia infra Octavam Corporis Christi.",
+     "3 MENSE AUGUSTO": "Ex Libro sancti Ambrósii Epíscopi de Sacraméntis. (Lib. 4. cap. 4.) Lectio iij. Auctor Sacramentórum., quæ est tertia in Feria quarta infra Octavam Corporis Christi.",
+     "3 MENSE SEPTEMBRI": "Sermo sancti Augustíni Epíscopi. (Tract. 26. in Joannem.) Lectio iij. Expónens nobis Apóstolus., quæ est prima secundi Nocturni in Octava Corporis Christi.",
+     "3 MENSE OCTOBRI": "De Sermóne sancti Augustíni Epíscopi. (Tract. 26. in Joannem.) Lectio iij. Hunc ítaque cibum., quæ est secunda secundi Nocturni in Octava Corporis Christi.",
+     "3 MENSE NOVEMBRI": "Homilía sancti Augustíni. Epíscopi. (Tract. 26. in Joannem.) Lectio iij. Quam multi de altári., quæ est tertia tertii Nocturni in Octava Corporis Christi."
+    },
+    "resp": {
+     "1": [
+      "Qui mandúcat meam carnem, et bibit meum sánguinem,",
+      "In me manet, et ego in eo.",
+      [
+       "Non est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Deus noster adest nobis."
+      ],
+      [
+       "In me manet.",
+       false
+      ]
+     ],
+     "2": [
+      "Misit me vivens Pater, et ego vivo propter Patrem:",
+      "Et qui mandúcat me, vivet propter me.",
+      [
+       "Cibávit eum Dóminus pane vitæ, et intelléctus."
+      ],
+      [
+       "Et.",
+       false
+      ]
+     ],
+     "3": [
+      "Unus panis, et unum corpus multi sumus,",
+      "Omnes, qui de uno pane, et de uno cálice Participámus.",
+      [
+       "Parásti in dulcédine tua páuperi Deus: qui habitáre facis unánimes in domo."
+      ],
+      [
+       "Omnes.",
+       "Participámus."
+      ]
+     ]
+    },
+    "resp_note": "Te Deum. dicitur, nisi infra Septuagesimam."
+   },
+   "laud": {
+    "vr_before": "℣. Comédi favum cum melle meo. ℟. Bibi vinum meum cum lacte meo. (Ante Laudes)",
+    "ants": [
+     "Sapiéntia ædificávit sibi domum: míscuit vinum, et pósuit mensam, allelúia. (Super Psalmos)"
+    ],
+    "psalms_note": "Psalm. Dóminus regnávit. cum ceteris, pag. 17.",
+    "cap": "Dóminus Jesus., pag. 144*.",
+    "hymn": "Verbum supérnum pródiens (in full in 'hymns')",
+    "vr": "℣. Pósuit fines tuos pacem. ℟. Et ádipe fruménti sátiat te.",
+    "ben": "Ego sum panis vivus, qui de cælo descéndi: qui mandúcat ex hoc pane, vivet in ætérnum.",
+    "oratio": "Deus qui nobis. etc."
+   },
+   "pretiosa": {
+    "note": "AD PRETIOSA. Legendum est de Constitutionibus."
+   },
+   "prime": {
+    "ant": "Sapiéntia ædificávit., ut in Laudibus",
+    "cap": "Regi sæculórum immortáli.",
+    "note": "℟. Jesu Christe. cum ℣. Qui natus es de Vírgine María., Preces et Oratio In hac hora."
+   },
+   "terce": {
+    "ant": "Angelórum esca nutrivísti pópulum tuum, et panem de cælo præstitísti eis, allelúia.",
+    "cap": "Dóminus Jesus., pag. 144*.",
+    "resp": "℟. Panem cæli * Dedit eis. Panem. ℣. Panem Angelórum manducávit homo. Dedit. Glória. Panem.",
+    "vr": "℣. Cibávit eos ex ádipe fruménti. ℟. Et de petra, melle saturávit eos."
+   },
+   "sext": {
+    "ant": "Pinguis est panis Christi, et præbébit delícias régibus, allelúia.",
+    "cap": "1. Cor. 11. Quotiescúmque enim manducábitis panem hunc, et cálicem bibétis: mortem Dómini annuntiábitis donec véniat.",
+    "resp": "℟. Cibávit eos * Ex ádipe fruménti. Cibávit. ℣. Et de petra, melle saturávit eos. Ex ádipe. Glória. Cibávit.",
+    "vr": "℣. Edúcas panem de terra. ℟. Et vinum lætíficet cor hóminis."
+   },
+   "none": {
+    "ant": "Vincénti dabo manna abscónditum, et nomen novum, allelúia.",
+    "cap": "1. Cor. 11. Quicúmque manducáverit panem hunc, vel bíberit cálicem Dómini indígne: reus erit córporis, et sánguinis Dómini.",
+    "resp": "℟. Edúcas panem * De terra. Edúcas. ℣. Et vinum lætíficet cor hóminis. De terra. Glória. Edúcas.",
+    "vr": "℣. Pósuit fines tuos pacem. ℟. Et ádipe fruménti sátiat te.",
+    "note": "Dicta Nona terminatur hoc Officium."
+   },
+   "v2": {
+    "note": "None: Dicta Nona terminatur hoc Officium."
+   },
+   "oratio": [
+    "Deus, qui nobis sub Sacraménto mirábili, Passiónis tuæ memóriam reliquísti: tríbue, quæsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári, ut redemptiónis tuæ fructum in nobis júgiter sentiámus: Qui vivis et regnas."
+   ],
+   "not_ok": [],
+   "note": "Begins in the right column of pdf 1450 (book p. 144*) under a double rule with 'FERIIS QUINTIS PER ANNUM. / OFFICIUM / CORPORIS CHRISTI.' (printed with no 'IN' before FERIIS, unlike St Thomas) and ends at the foot of the left column of pdf 1456 (book p. 150*), where the Office of Our Lady begins in the right column. Three hymns are printed in full and added to 'hymns': Pange lingua gloriósi (Vespers, with the rubric 'Hic genuflectatur usque ad Genitóri Genitóque.' before Tantum ergo), Sacris solémniis juncta sint gáudia (Matins) and Verbum supérnum pródiens (Lauds). At Compline the hymns of Compline and the Little Hours close with 'Glória tibi Dómine, Qui natus es de Virgine' (Tempore Resurrectionis with 'Quæsumus Auctor ómnium' first). The third lesson changes by month. December to May are printed in full (December to March from St Thomas, Opusc. 57; April and May from St John Chrysostom); June to November are given by cue only, from the Octave of Corpus Christi ('Unicuique fidélium.', 'In sacerdóte Melchísedech.', 'Auctor Sacramentórum.', 'Expónens nobis Apóstolus.', 'Hunc ítaque cibum.', 'Quam multi de altári.'). Kept as printed (checked at 9x-22x): 'Qui natus es de Virgine' in the Compline doxology with no accent (pdf 1451, 18x), though 'Ex intácta Vírgine' in Pange lingua and 'de Vírgine María' at Prime are accented; 'cenæ' with plain e (Pange lingua); 'juxta legitima' with no accent (Sacris solémniis, 12x); 'typicum' and 'Presbyteris' with no accent; 'cálice Participámus' with a capital P inside ℟ iij.; the running head on 145* has no stop after CHRISTI; December heading 'Sermo sancti Thomæ' where January to March read 'De Sermóne'; April source line without brackets, May and June with; June '(Ex Hom 60.' with no stop after Hom (misprint, 9x); July '(Lib. 2. Epist. 3. sub init.' with no closing bracket (misprint, 9x); November 'Homilía sancti Augustíni. Epíscopi.' with a stop after Augustíni (misprint); the commemoration rubric prints 'Deus, qui nobis.' and then 'Deus qui nobis.'; Lauds Oratio 'Deus qui nobis. etc.' and Prime 'Aña Sapiéntia' with no stop after Aña. The m of 'ázyma' (Sacris solémniis) is broken in the print and reads like 'ázyına'; written ázyma. Ligatures: 'éfficit', 'súfficit' carry the accent on the first vowel before the ffi ligature (14x); fi/ffi followed by an accented í keeps the accent: 'offícium' (Sacris solémniis, 22x), 'sacrifícium', 'sacrifício', 'salutíferum', 'salutíferi', 'benefícia', 'benefícii', 'benefício', 'ædificávit'; ligatures alone carry none: 'Officium', 'fides', 'Offértur' (accent on é). First words in small capitals or under a drop capital written with their usual accents: Dóminus, Deus, the hymn stanzas (Pange, Nobis, In, Verbum, Tantum, Genitóri, Sacris, Noctis, Post, Dedit, Sic, Panis, Te, In, Quibus, Se, O salutáris, Uni, Glória, Quæsumus), the chapters Quotiescúmque and Quicúmque, and the lessons Immensa, Ut, Manducátur, Convénit, Quot, Quo. Turned lines joined; tight spacing ('timéntibusse', 'Sacramentórum.,quæ') and spaces printed before colons, semicolons and question marks are not kept. Running heads 'OFFICIUM CORPORIS CHRISTI.' on 145*-149*; 150* already reads 'OFFICIUM B. MARIÆ VIRGINIS'. Psalms are by reference only. Every line checked twice at 4x, doubtful marks at 9-22x."
   }
  },
  "hymns": {
@@ -3836,6 +3981,9 @@
   "Pia mater et húmilis (Tempore Paschali)": "In fine vero Hymni Pia mater et húmilis., omissa Stropha Sit Christe Rex piíssime., dicantur, pro Tempore, Strophæ sequentes:\n\n¶ Tempore Resurrectionis:\n\nQuæsumus Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\nGlória tibi Dómine,\nQui surrexísti a mórtuis\nCum Patre et sancto Spíritu\nIn sempitérna sæcula. Amen.\n\n¶ Tempore Ascensionis:\n\nTu esto nostrum gáudium,\nQui es futúrus præmium:\nSit nostra in te glória,\nPer cuncta semper sæcula.\n\nGlória tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.",
   "Gaude mater Ecclésia": "Gaude mater Ecclésia,\nLætam agens memóriam,\nQuæ novæ prolis gáudia\nMittis ad cæli cúriam.\n\nPrædicatórum Ordinis\nDux et Pater Domínicus\nMundi jam fulget términis,\nCivis efféctus cælicus.\n\nCarnis liber ergástulo,\nCæli potítur glória:\nPro paupertátis cíngulo\nStola dotátur régia.\n\nFragrans odor de túmulo,\nCum virtútum frequéntia\nClamat pro Christi fámulo\nSummi Regis magnália.\n\n¶ Tempore Resurrectionis:\n\nQuæsumus, Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\nTrino Deo et símplici\nLaus, honor, virtus, glória,\nQui nos prece Domínici\nDucat ad cæli gáudia. Amen.",
   "Novus athléta Dómini": "Novus athléta Dómini\nCollaudétur Domínicus,\nQui rem confórmat nómini,\nVir factus evangélicus.\n\nConsérvans sine mácula\nVirginitátis lílium,\nArdébat quasi fácula\nPro zelo pereúntium.\n\nMundum calcans sub pédibus\nManum misit ad fórtia,\nNudus occúrrens hóstibus,\nChristi suffúltus grátia.\n\nPugnat verbo, miráculis,\nMissis per orbem frátribus,\nCrebros adjúngens sédulis\nFletus oratiónibus.\n\nQuæsumus Auctor ómnium. (tempore Resurrectionis); et Trino Deo et símplici., ut in j. Vesperis.",
-  "Hymnum novæ lætítiæ": "Hymnum novæ lætítiæ,\nDulci prodúctum cántico,\nNoster deprómat hódie\nChorus sancto Domínico.\n\nVergénte mundi véspere,\nNovum sidus exóritur,\nEt clausis culpæ cárcere\nPræco salútis míttitur.\n\nDoctrínam evangélicam\nSpargens per orbis cárdinem,\nPestem fugat hæréticam\nNovum prodúcens Ordinem.\n\nHic est fons ille módicus\nCrescens in flumen máximum,\nQui mundo jam miríficus\nPotum largítur óptimum.\n\nQuæsumus, Auctor ómnium. (tempore Resurrectionis); et Trino Deo et símplici., ut in j. Vesperis."
+  "Hymnum novæ lætítiæ": "Hymnum novæ lætítiæ,\nDulci prodúctum cántico,\nNoster deprómat hódie\nChorus sancto Domínico.\n\nVergénte mundi véspere,\nNovum sidus exóritur,\nEt clausis culpæ cárcere\nPræco salútis míttitur.\n\nDoctrínam evangélicam\nSpargens per orbis cárdinem,\nPestem fugat hæréticam\nNovum prodúcens Ordinem.\n\nHic est fons ille módicus\nCrescens in flumen máximum,\nQui mundo jam miríficus\nPotum largítur óptimum.\n\nQuæsumus, Auctor ómnium. (tempore Resurrectionis); et Trino Deo et símplici., ut in j. Vesperis.",
+  "Pange lingua gloriósi": "Pange lingua gloriósi\nCórporis mystérium,\nSanguinísque pretiósi,\nQuem in mundi prétium\nFructus ventris generósi\nRex effúdit géntium.\n\nNobis datus, nobis natus\nEx intácta Vírgine,\nEt in mundo conversátus,\nSparso verbi sémine,\nSui moras incolátus\nMiro clausit órdine.\n\nIn suprémæ nocte cenæ\nRecúmbens cum frátribus,\nObserváta lege plene\nCibis in legálibus,\nCibum turbæ duodénæ\nSe dat suis mánibus.\n\nVerbum caro panem verum\nVerbo carnem éfficit,\nFitque Sanguis Christi merum,\nEt si sensus déficit,\nAd firmándum cor sincérum\nSola fides súfficit.\n\nTantum ergo Sacraméntum\nVenerémur cérnui:\nEt antíquum documéntum\nNovo cedat rítui:\nPræstet fides suppleméntum\nSénsuum deféctui.\n\nGenitóri, Genitóque\nLaus et jubilátio,\nSalus, honor, virtus quoque\nSit et benedíctio:\nProcedénti ab utróque\nCompar sit laudátio. Amen.",
+  "Sacris solémniis juncta sint gáudia": "Sacris solémniis juncta sint gáudia,\nEt ex præcórdiis sonent præcónia:\nRecédant vétera, nova sint ómnia,\nCorda, voces, et ópera.\n\nNoctis recólitur cena novíssima,\nQua Christus créditur agnum et ázyma\nDedísse frátribus, juxta legitima\nPriscis indúlta pátribus.\n\nPost agnum typicum, explétis épulis,\nCorpus domínicum datum discípulis,\nSic totum ómnibus, quod totum síngulis,\nEjus fatémur mánibus.\n\nDedit fragílibus Córporis férculum:\nDedit et trístibus Sánguinis póculum,\nDicens: Accípite, quod trado, vásculum,\nOmnes ex eo bíbite.\n\nSic sacrifícium istud instítuit,\nCujus offícium commítti vóluit\nSolis Presbyteris, quibus sic cóngruit,\nUt sumant, et dent céteris.\n\nPanis angélicus fit panis hóminum:\nDat panis cælicus figúris términum:\nO res mirábilis: mandúcat Dóminum\nPauper, servus, et húmilis!\n\nTe trina Déitas únaque póscimus:\nSic nos tu vísita, sicut te cólimus:\nPer tuas sémitas duc nos quo téndimus,\nAd lucem, quam inhábitas. Amen.",
+  "Verbum supérnum pródiens": "Verbum supérnum pródiens,\nNec Patris linquens déxteram,\nAd opus suum éxiens,\nVenit ad vitæ vésperam.\n\nIn mortem a discípulo\nSuis tradéndus æmulis,\nPrius in vitæ férculo\nSe trádidit discípulis.\n\nQuibus sub bina spécie\nCarnem dedit et Sánguinem:\nUt dúplicis substántiæ\nTotum cibáret hóminem.\n\nSe nascens dedit sócium,\nConvéscens in edúlium,\nSe móriens in prétium,\nSe regnans dat in præmium.\n\nO salutáris hóstia,\nQuæ cæli pandis óstium:\nBella premunt hostília,\nDa robur, fer auxílium.\n\nUni trinóque Dómino\nSit sempitérna glória:\nQui vitam sine término\nNobis donet in pátria. Amen."
  }
 }
