@@ -147,6 +147,161 @@
     "magn": "Each week's ferial Magnificat antiphon of the Historia is the one printed at Saturday Vespers; it is stored per Sunday as 'magn_sat' under 'sundays'.",
     "note": "The book prints no other weekday Benedictus antiphon in this Historia (v2 pdf 290-332). The Sunday Benedictus and Magnificat antiphons, orations, II-Nocturn and III-Nocturn lessons are printed 'ad calcem Hebdomadæ quintæ Novembris' (rubric on pdf 304) and are outside this pass. No responsories are printed for Sundays II-IX; the set is printed only at Dominica I (see resp_note)."
    }
+  },
+  "hist-sap": {
+   "_doc": "Historia 'In principio' (Wisdom books: Proverbs, Ecclesiastes, Wisdom, Ecclesiasticus), Sundays of August. 'sundays' maps aug<N>-0 (N-th Sunday of August as the book counts it) to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Augusti, in the same format as tempora_pasch2.json. Weekday lessons are not part of this pass.",
+   "pages": "v2 pdf 332-347 (book p. 250-265)",
+   "rubrics": [
+    "¶ In hoc Sabbato et deinceps in Sabbatis usque ad Adventum dicatur in Vesperis Oratio Dominicæ post Octavam Trinitatis quæ in crastinum occurrerit, ut ad calcem Hebdomadæ quintæ Novembris respective notatum est. (v2 pdf 332-333, Sabbato ante Dominicam I. Augusti)",
+    "¶ Hæc Historia In princípio. legatur hodie, et in aliis sequentibus Dominicis, quando de eis agitur, usque ad j. Dominicam Septembris. (v2 pdf 333, Dominica I. Augusti, after ℟. j.)",
+    "¶ Hoc ℟. ix. Verbum iníquum. semel lecto, loco illius in sequentibus Dominicis hujus mensis dicitur ℟. ix. Honor, virtus … (v2 pdf 334; see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Gyrum cæli circuívi sola, et in flúctibus maris ambulávi: in omni gente, et in omni pópulo primátum ténui:",
+    "Superbórum et sublímium colla própria virtúte calcávi.",
+    [
+     "Ego in altíssimis hábito, et thronus meus in colúmna nubis."
+    ],
+    [
+     "Superbórum.",
+     "Superbórum."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica I. Augusti (v2 pdf 332), before the Magnificat antiphon.",
+   "resp": {
+    "1": [
+     "In princípio Deus ántequam terram fáceret, priúsquam abyssos constitúeret, priúsquam prodúceret fontes aquárum, ántequam montes collocaréntur,",
+     "Ante omnes colles generávit me Dóminus.",
+     [
+      "Quando præparábat cælos, áderam, cum eo cuncta compónens."
+     ],
+     [
+      "Ante omnes colles.",
+      false
+     ]
+    ],
+    "2": [
+     "Gyrum cæli circuívi sola, et in flúctibus maris ambulávi: in omni gente, et in omni pópulo primátum ténui:",
+     "Superbórum et sublímium colla própria virtúte calcávi.",
+     [
+      "Ego in altíssimis hábito, et thronus meus in colúmna nubis."
+     ],
+     [
+      "Superbórum.",
+      false
+     ]
+    ],
+    "3": [
+     "Emítte Dómine sapiéntiam de sede magnitúdinis tuæ, ut mecum sit et mecum labóret,",
+     "Ut sciam quid accéptum sit coram te Omni témpore.",
+     [
+      "Da mihi Dómine sédium tuárum assistrícem sapiéntiam."
+     ],
+     [
+      "Ut sciam.",
+      "Omni témpore."
+     ]
+    ],
+    "4": [
+     "Da mihi, Dómine, sédium tuárum assistrícem sapiéntiam, et noli me reprobáre a púeris tuis:",
+     "Quóniam servus tuus sum ego, et fílius ancíllæ tuæ.",
+     [
+      "Mitte illam de sede magnitúdinis tuæ, ut mecum sit et mecum labóret."
+     ],
+     [
+      "Quóniam.",
+      false
+     ]
+    ],
+    "5": [
+     "Dómine pater, et Deus vitæ meæ, ne derelínquas me in cogitátu malígno: extolléntiam oculórum meórum ne déderis mihi, et desidérium malígnum avérte a me, Dómine: aufer a me concupiscéntiam,",
+     "Et ánimo irreverénti et infruníto ne tradas me, Dómine.",
+     [
+      "Ne derelínquas me, Dómine, ne accréscant ignorántiæ meæ, et multiplicéntur delícta mea."
+     ],
+     [
+      "Et ánimo.",
+      false
+     ]
+    ],
+    "6": [
+     "Super salútem et omnem pulchritúdinem diléxi sapiéntiam, et propósui pro luce habére illam:",
+     "Venérunt mihi ómnia bona páriter cum illa.",
+     [
+      "Dixi sapiéntiæ, soror mea es: et prudéntiam vocávi amícam meam."
+     ],
+     [
+      "Venérunt.",
+      "Venérunt."
+     ]
+    ],
+    "7": [
+     "Inítium sapiéntiæ timor Dómini: intelléctus bonus ómnibus faciéntibus eum:",
+     "Laudátio ejus manet in sæculum sæculi.",
+     [
+      "Diléctio illíus custódia legum est: quia omnis sapiéntia timor Dómini."
+     ],
+     [
+      "Laudátio.",
+      false
+     ]
+    ],
+    "8": [
+     "Magna enim sunt judícia tua Dómine, et inenarrabília verba tua:",
+     "Magnificásti pópulum tuum, et honorásti.",
+     [
+      "Deduxísti sicut oves pópulum tuum, in manu Móysi et Aaron."
+     ],
+     [
+      "Magnificásti.",
+      false
+     ]
+    ],
+    "9": [
+     "Verbum iníquum et dolósum longe fac a me, Dómine:",
+     "Divítias, et paupertátem ne déderis mihi: Sed tantum victui meo tribue necessária.",
+     [
+      "Duo rogávi te, ne déneges mihi ántequam móriar."
+     ],
+     [
+      "Divítias.",
+      "Sed tantum víctui meo."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni.",
+     "In perénni."
+    ]
+   ],
+   "resp_notes": [
+    "℟. vj: the repeat after the Glória is printed 'Glória Patri. Venérunt.'",
+    "℟. ix Verbum iníquum: 'victui' (no accent) in the body, 'víctui' in the repeat after Glória; both as printed.",
+    "℟. ix Honor, virtus (pdf 334): no punctuation printed before the asterisk ('Trinitáte* In perénni'); kept."
+   ],
+   "sundays": {
+    "aug1-0": {
+     "title": "Dominica I. Augusti.",
+     "pages": "v2 pdf 332-333 (book p. 250-251)",
+     "magn_sat": "Omnis sapiéntia a Dómino Deo est, et cum illo fuit semper et est ante ævum.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incípiunt Parábolæ Salomónis. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Parábolæ Salomónis, fílii David, regis Israel. Ad sciéndam sapiéntiam, et disciplínam: ad intelligénda verba prudéntiæ: et suscipiéndam eruditiónem doctrínæ, justítiam, et judícium, et æquitátem: ut detur párvulis astútia, adolescénti sciéntia, et intelléctus. Audiens sápiens, sapiéntior erit: et intélligens, gubernácula possidébit. Animadvértet parábolam, et interpretatiónem, verba sapiéntum, et ænigmata eórum.",
+      "2": "Timor Dómini princípium sapiéntiæ. Sapiéntiam, atque doctrínam stulti despíciunt. Audi, fili mi, disciplínam patris tui, et ne dimíttas legem matris tuæ: ut addátur grátia cápiti tuo, et torques collo tuo. Fili mi, si te lactáverint peccatóres, ne acquiéscas eis. Si díxerint: Veni nobíscum, insidiémur sánguini, abscondámus tendículas contra insóntem frustra: deglutiámus eum sicut inférnus vivéntem, et íntegrum quasi descendéntem in lacum.",
+      "3": "Omnem pretiósam substántiam reperiémus, implébimus domos nostras spóliis. Sortem mitte nobíscum, marsúpium unum sit ómnium nostrum. Fili mi, ne ámbules cum eis, próhibe pedem tuum a sémitis eórum. Pedes enim illórum ad malum currunt, et festínant ut effúndant sánguinem. Frustra autem jácitur rete ante óculos pennatórum. Ipsi quoque contra sánguinem suum insidiántur, et moliúntur fraudes contra ánimas suas."
+     }
+    }
+   }
   }
  },
  "hymns": {}
