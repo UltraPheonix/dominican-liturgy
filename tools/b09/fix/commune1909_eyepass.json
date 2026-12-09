@@ -3349,6 +3349,61 @@
    "oratio": [],
    "not_ok": [],
    "note": "Starts under a double rule in the right column of pdf 1432 (book p. 126*) and ends under a double rule on pdf 1433 (p. 127*), where the Common of one holy woman neither Virgin nor Martyr, Tempore Paschali, begins; the running head of p. 127* already names that Common. Only the invitatory, the nocturn antiphon and the versicle before Lauds are printed; everything else is by reference. No prayer. As printed: the invitatory has the asterisk right after 'nostrum' with no space before it ('nostrum*'); written here with the usual spaces. The heading reads 'AD LAUDES,' with a comma, then 'HORAS ET II. VESPERAS.' (10x). The two rubrics on the third responsory differ in wording: I Vespers 'statim dicatur Allelúia', Matins 'subdatur statim Allelúia'. Every line checked twice at 4x, doubtful marks at 8-10x."
+  },
+  "Commune unius nec Virginis nec Martyris Tempore Paschali": {
+   "pages": "v1 pdf 1433-1434 (book p. 127*-128*)",
+   "title": "COMMUNE UNIUS NEC VIRGINIS NEC MARTYRIS TEMPORE PASCHALI.",
+   "rubrics": [
+    "AD I. VESPERAS. Omnia ut in Communi unius nec Virginis nec Martyris alterius Temporis, addito suis locis Allelúia.",
+    "In R. Fallax grátia., post Glória Patri., omissa resumptione Múlier timens Deum., statim dicatur Allelúia.",
+    "AD MATUTINUM. Hymnus Hujus obténtu., de Communi unius nec Virginis nec Martyris alterius Temporis.",
+    "IN NOCTURNO. Super Psalmos (nisi de una nec Virgine nec Martyre Ordinis Prædicatorum fiat Officium) sola Aña. Hæc est, quæ nescívit torum in delícto: habébit fructum in respectióne animárum sanctárum, allelúia.",
+    "Tres Psalmi et ℣. (nisi de una nec Virgine nec Martyre Ordinis Prædicatorum fiat Officium) de Communi unius nec Virginis nec Martyris alterius Temporis secundum ordinem Nocturnorum, scilicet Dominica, Feria secunda et Feria quinta ex primo Nocturno; Feria tertia et Feria sexta ex secundo Nocturno; Feria quarta et Sabbato ex tertio Nocturno.",
+    "(In festo unius nec Virginis nec Martyris Ordinis Prædicatorum dicantur super Psalmos tres Antiphonæ ex primo Nocturno de Communi unius nec Virginis nec Martyris alterius Temporis, addito singulis Antiphonis Allelúia. Psalmi vero tres ex primo etiam Nocturno ejusdem Communis accipiantur. Post tertiam Antiphonam dicatur ℣. Diffúsa est grátia. cum Allelúia.)",
+    "Ante Lectiones Benedictiones dentur secundum ordinem Nocturnorum.",
+    "Tria Responsoria ex Communi unius nec Virginis nec Martyris alterius Temporis secundum ordinem Nocturnorum semper desumantur, et dicantur cum Allelúia. In tertio ℟. post Glória Patri., omissa resumptione, statim dicatur Allelúia.",
+    "Ante Laudes ℣. Ora pro nobis beáta N., allelúia. ℟. Ut digni efficiámur promissiónibus Christi, allelúia.",
+    "AD LAUDES. Omnia ut in Communi unius nec Virginis nec Martyris alterius Temporis, addito suis locis Allelúia.",
+    "In fine vero Hymni Pia mater et húmilis., omissa Stropha Sit Christe Rex piíssime., dicantur, pro Tempore, Strophæ sequentes: (see hymn Pia mater et húmilis (Tempore Paschali))",
+    "AD HORAS ET II. VESPERAS. Omnia ut in Communi unius nec Virginis nec Martyris alterius Temporis, addito suis locis Allelúia."
+   ],
+   "v1": {
+    "note": "Omnia ut in Communi unius nec Virginis nec Martyris alterius Temporis, addito suis locis Allelúia."
+   },
+   "mat": {
+    "invit": "Laudémus Deum nostrum * In solemnitáte sanctæ N., allelúia.",
+    "hymn": "Hujus obténtu., de Communi unius nec Virginis nec Martyris alterius Temporis.",
+    "nants": [
+     "Hæc est, quæ nescívit torum in delícto: habébit fructum in respectióne animárum sanctárum, allelúia."
+    ],
+    "nvr": "Tres Psalmi et ℣. de Communi unius nec Virginis nec Martyris alterius Temporis secundum ordinem Nocturnorum (see rubrics); for one of the Order, ℣. Diffúsa est grátia. cum Allelúia.",
+    "lesson_heads": [
+     "Lessons not printed here."
+    ],
+    "resp_note": "Tria Responsoria ex Communi unius nec Virginis nec Martyris alterius Temporis, cum Allelúia (see rubrics)."
+   },
+   "laud": {
+    "note": "Omnia ut in Communi unius nec Virginis nec Martyris alterius Temporis, addito suis locis Allelúia.",
+    "hymn": "Pia mater et húmilis (Tempore Paschali)"
+   },
+   "prime": {
+    "note": "AD HORAS ET II. VESPERAS. Omnia ut in Communi unius nec Virginis nec Martyris alterius Temporis, addito suis locis Allelúia."
+   },
+   "terce": {
+    "note": "as prime"
+   },
+   "sext": {
+    "note": "as prime"
+   },
+   "none": {
+    "note": "as prime"
+   },
+   "v2": {
+    "note": "Omnia ut in Communi unius nec Virginis nec Martyris alterius Temporis, addito suis locis Allelúia."
+   },
+   "oratio": [],
+   "not_ok": [],
+   "note": "Starts under a double rule on pdf 1433 (book p. 127*) and ends under a double rule on pdf 1434 (p. 128*), where the Votive Offices begin; the running head of p. 128* already reads 'OFFICIUM S. VINCENTII FERRERII.'. Only the invitatory, the nocturn antiphon, the versicle before Lauds and the Paschal endings of Pia mater et húmilis are printed. No prayer. As printed: the I Vespers rubric has a plain 'R.' with no stroke before 'Fallax grátia.' (14x), kept as 'R.'; the invitatory line is set tight, 'LaudémusDeum', written here with a space. Hymn key 'Pia mater et húmilis (Tempore Paschali)': only what the page prints is stored, the rubric with its cue and the Paschal pairs, which replace the last stanza 'Sit Christe Rex piíssime'; the full hymn is under 'Pia mater et húmilis'. In this printing of the pairs 'Quæsumus Auctor ómnium,' has no comma after Quæsumus; the Resurrection pair has NO comma after 'mórtuis' or 'Spíritu' (7x), while the Ascension pair has 'glória,', 'sídera,' and 'Spíritu,' with commas. First words in small capitals written with their usual accents: Quæsumus, Glória (twice), Tu. Every line checked twice at 4x, doubtful marks at 6-14x."
   }
  },
  "hymns": {
@@ -3374,6 +3429,7 @@
   "Ætérna Christi múnera (Et Mártyrum victórias, Tempore Paschali)": "Ætérna Christi múnera\nEt Mártyrum victórias,\nLaudes feréntes débitas,\nLætis canámus méntibus.\n\nTerróre victo sæculi,\nPœnísque spretis córporis,\nMortis sacræ compéndio\nVitam beátam póssident.\n\nTradúntur igni Mártyres\nEt bestiárum déntibus:\nArmáta sævit úngulis\nTortóris insáni manus.\n\nNudáta pendent víscera,\nSanguis sacrátus fúnditur:\nSed pérmanent immóbiles\nVitæ perénnis grátia.\n\n¶ Tempore Resurrectionis:\n\nQuæsumus Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\nGlória tibi Dómine,\nQui surrexísti a mórtuis,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\n\n¶ Tempore Ascensionis:\n\nTu esto nostrum gáudium,\nQui es futúrus præmium:\nSit nostra in te glória\nPer cuncta semper sæcula.\n\nGlória tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.",
   "Iste Conféssor Dómini sacrátus (Tempore Paschali)": "Iste Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per orbem,\nHódie lætus méruit secréta\nScándere cæli.\n\nQui pius, prudens, húmilis, pudícus,\nSóbrius, castus fuit et quiétus,\nVita dum præsens vegetávit ejus.\nCórporis artus.\n\nOb sacrum cujus méritum frequénter\nMembra languéntum modo sanitáti,\nQuólibet morbo fúerint graváta,\nRestituúntur.\n\nUnde nunc noster chorus in honórem\nIpsius hymnum canit hunc libénter:\nUt piis ejus précibus juvémur,\nOmne per ævum.\n\nSit salus illi, decus atque virtus,\nQui supra cæli résidens cacúmen\nTótius mundi máchinam gubérnat.\nTrinus et unus. Amen.\n\n¶ Si in aliquo die celebretur Officium alicujus Confessoris, et non sit natalis ipsius, præfatus Hymnus ita inchoetur:\n\nIste Conféssor Dómini sacrátus\nSóbrius, castus fuit et quiétus,\nVita dum præsens vegetávit ejus\nCórporis artus.\n\nOb sacrum cujus méritum...",
   "Jesu Redémptor ómnium (Coróna confiténtium, Tempore Paschali)": "Jesu, Redémptor ómnium,\nCoróna confiténtium,\nIn hac die cleméntius\nNostris favéto précibus,\n\nTui sacri qua nóminis\nConféssor almus cláruit,\nCujus celébrat ánnua\nDevóta plebs solémnia.\n\nQui rite mundi gáudia\nHujus cadúca réspuens,\nCum ángelis cæléstibus\nLætus potítur præmiis.\n\nHujus benígnus ánnue\nNobis sequi vestígia:\nHujus precátu sérvulis\nDimítte noxam críminis.\n\n¶ Tempore Resurrectionis:\n\nQuæsumus, Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\nGlória tibi Dómine,\nQui surrexísti a mórtuis,\nCum Patre et sancto Spíritu\nIn sempitérna sæcula. Amen.\n\n¶ Tempore Ascensionis:\n\nTu esto nostrum gáudium,\nQui es futúrus præmium:\nSit nostra in te glória\nPer cuncta semper sæcula.\n\nGlória tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu\nIn sempitérna sæcula. Amen.",
-  "Jesu, coróna vírginum (Tempore Paschali)": "In fine vero Hymni Jesu coróna virginum., omissa Stropha Sit Christe Rex piíssime., dicantur, pro Tempore, Strophæ sequentes:\n\n¶ Tempore Resurrectionis:\n\nQuæsumus Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\nGlória tibi Dómine,\nQui surrexísti a mórtuis,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\n\n¶ Tempore Ascensionis:\n\nTu esto nostrum gáudium,\nQui es futúrus præmium:\nSit nostra in te glória,\nPer cuncta semper sæcula.\n\nGlória tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen."
+  "Jesu, coróna vírginum (Tempore Paschali)": "In fine vero Hymni Jesu coróna virginum., omissa Stropha Sit Christe Rex piíssime., dicantur, pro Tempore, Strophæ sequentes:\n\n¶ Tempore Resurrectionis:\n\nQuæsumus Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\nGlória tibi Dómine,\nQui surrexísti a mórtuis,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\n\n¶ Tempore Ascensionis:\n\nTu esto nostrum gáudium,\nQui es futúrus præmium:\nSit nostra in te glória,\nPer cuncta semper sæcula.\n\nGlória tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.",
+  "Pia mater et húmilis (Tempore Paschali)": "In fine vero Hymni Pia mater et húmilis., omissa Stropha Sit Christe Rex piíssime., dicantur, pro Tempore, Strophæ sequentes:\n\n¶ Tempore Resurrectionis:\n\nQuæsumus Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\nGlória tibi Dómine,\nQui surrexísti a mórtuis\nCum Patre et sancto Spíritu\nIn sempitérna sæcula. Amen.\n\n¶ Tempore Ascensionis:\n\nTu esto nostrum gáudium,\nQui es futúrus præmium:\nSit nostra in te glória,\nPer cuncta semper sæcula.\n\nGlória tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen."
  }
 }
