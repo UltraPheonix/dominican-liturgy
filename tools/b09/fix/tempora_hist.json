@@ -532,6 +532,162 @@
      "notes": "magn_sat is printed 'neque stultum quid' (the antiphon before Dominica I has 'stultum áliquid'); kept as printed. The lesson head is 'De libro Job.' (no Incipit). Lectio iij: 'viduæ' printed without accent; kept."
     }
    }
+  },
+  "hist-tob": {
+   "_doc": "Historia 'Peto Dómine' (Tobias), from Dominica III. Septembris; the rubric (pdf 356) has it said on that Sunday and the two following, which carry the Judith and Esther lessons (see hist-judith, hist-esth). 'sundays' maps sept<N>-0 to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica III. Septembris, in the same format as tempora_pasch2.json.",
+   "pages": "v2 pdf 355-357 (book p. 273-275)",
+   "rubrics": [
+    "¶ Hæc Historia Peto Dómine. dicatur hodie et duabus Dominicis sequentibus, cum de illis agitur. (v2 pdf 356, Dominica III. Septembris, after ℟. j.)",
+    "¶ Hoc ℟. ix. Dómine rex. semel lecto, loco illius in duabus Dominicis immediate sequentibus dicitur : (v2 pdf 357; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Omni témpore bénedic Deum: et pete ab eo, ut vias tuas dírigat,",
+    "Et omni témpore consília tua in ipso permáneant.",
+    [
+     "Inquíre ut fácias quæ plácita sunt illi in veritáte, et in tota virtúte tua."
+    ],
+    [
+     "Et omni.",
+     "Et omni."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica III. Septembris (v2 pdf 355), before the Magnificat antiphon. The same text is ℟. ij of the Sunday (pdf 356), printed there without the comma after 'ab eo', with the repeat 'Et omni témpore.' and no Glória.",
+   "resp": {
+    "1": [
+     "Peto Dómine ut de vínculo impropérii hujus absólvas me, aut certe désuper terram erípias me: ne reminiscáris delícta mea, vel paréntum meórum, neque vindíctam sumas de peccátis meis:",
+     "Quia éruis sustinéntes te, Dómine.",
+     [
+      "Omnia judícia tua justa sunt, et omnes viæ tuæ, misericórdia, et véritas: et nunc Dómine meménto mei."
+     ],
+     [
+      "Quia éruis.",
+      false
+     ]
+    ],
+    "2": [
+     "Omni témpore bénedic Deum: et pete ab eo ut vias tuas dírigat,",
+     "Et omni témpore consília tua in ipso permáneant.",
+     [
+      "Inquíre ut fácias quæ plácita sunt illi in veritáte, et in tota virtúte tua."
+     ],
+     [
+      "Et omni témpore.",
+      false
+     ]
+    ],
+    "3": [
+     "Tempus est ut revértar ad eum, qui me misit: vos autem benedícite Deum,",
+     "Et enarráte ómnia mirabília ejus.",
+     [
+      "Confitémini ei coram ómnibus vivéntibus, quia fecit vobíscum misericórdiam suam."
+     ],
+     [
+      "Et enarráte.",
+      "Et enarráte ómnia mirabília ejus."
+     ]
+    ],
+    "4": [
+     "Adónai Dómine Deus magne et mirábilis, qui dedísti salútem in manu féminæ,",
+     "Exáudi preces servórum tuórum.",
+     [
+      "Benedíctus es Dómine, qui non derelínquis præsuméntes de te: et de sua virtúte gloriántes humílias."
+     ],
+     [
+      "Exáudi preces servórum tuórum.",
+      false
+     ]
+    ],
+    "5": [
+     "Dominátor Dómine cælórum et terræ, creátor aquárum, Rex univérsæ creatúræ tuæ,",
+     "Exáudi oratiónes servórum tuórum.",
+     [
+      "Tu Dómine, cui humílium semper et mansuetórum plácuit deprecátio."
+     ],
+     [
+      "Exáudi oratiónes servórum tuórum.",
+      false
+     ]
+    ],
+    "6": [
+     "Spem in álium nunquam hábui, præter in te, Deus Israel:",
+     "Qui irásceris, et propítius eris, Et ómnia peccáta hóminum in tribulatióne dimíttis.",
+     [
+      "Dómine Deus cæli et terræ, réspice ad humilitátem nostram."
+     ],
+     [
+      "Qui irásceris.",
+      "Et ómnia."
+     ]
+    ],
+    "7": [
+     "Confórta me, Rex sanctórum, principátum tenens:",
+     "Et da sermónem rectum, et bene sonántem in os meum.",
+     [
+      "Da nobis Dómine locum pœniténtiæ, et ne claudas ora canéntium te, Dómine."
+     ],
+     [
+      "Et da sermónem rectum.",
+      false
+     ]
+    ],
+    "8": [
+     "Laudáte Dóminum Deum nostrum,",
+     "Qui non deséruit sperántes in se: et in me adimplévit misericórdiam suam, quam promísit dómui Israel.",
+     [
+      "Laudáte Dóminum omnes gentes: et collaudáte eum omnes pópuli."
+     ],
+     [
+      "Qui non deséruit.",
+      false
+     ]
+    ],
+    "9": [
+     "Dómine rex omnípotens, in ditióne tua cuncta sunt pósita, et non est qui possit resístere voluntáti tuæ: líbera nos",
+     "Propter nomen tuum.",
+     [
+      "Exáudi Dómine oratiónem nostram, et convérte luctum nostrum in gáudium."
+     ],
+     [
+      "Propter nomen tuum.",
+      "Propter nomen tuum."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte,",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni sæculórum témpore.",
+     "In perénni sæculórum témpore."
+    ]
+   ],
+   "resp_notes": [
+    "℟. j: the P of 'Peto' is damaged in print; read from the rubric's 'Peto Dómine.'",
+    "℟. vj: 'Et ómnia' is printed with a capital E inside the repetendum; kept.",
+    "℟. viij: a stray dot stands before the colon in 'in se :'; not punctuation, left out.",
+    "℟. ix: no punctuation printed before the asterisk ('líbera nos * Propter'); kept."
+   ],
+   "sundays": {
+    "sept3-0": {
+     "title": "Dominica III. Septembris.",
+     "pages": "v2 pdf 355-356 (book p. 273-274)",
+     "magn_sat": "Ingréssus Ráphael ángelus ad Tobíam salutávit eum, dicens: Gáudium tibi semper sit. Cui Tobías ait: Quale gáudium mihi erit, qui in ténebris sédeo, et lumen cæli non vídeo? Cui Angelus inquit: Forti ánimo esto, in próximo est ut a Deo curéris.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Tobíæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Tobías ex tribu, et civitáte Néphthali (quæ est in superióribus Galilææ supra Naásson, post viam, quæ ducit ad occidéntem, in sinístro habens civitátem Sephet) cum captus esset in diébus Salmánasar regis Assyriórum, in captivitáte tamen pósitus, viam veritátis non deséruit, ita ut ómnia, quæ habére póterat, quotídie concaptívis frátribus, qui erant ex ejus génere, impertíret. Cumque esset júnior ómnibus in tribu Néphthali, nihil tamen pueríle gessit in opere.",
+      "2": "Dénique cum irent omnes ad vítulos áureos, quos Jeróboam fécerat rex Israel, hic solus fugiébat consórtia ómnium, sed pergébat in Jerúsalem ad templum Dómini, et ibi adorábat Dóminum Deum Israel, ómnia primitíva sua, et décimas suas fidéliter ófferens, ita ut in tértio anno prosélytis et ádvenis ministráret omnem decimatiónem. Hæc et his simília secúndum legem Dei puérulus observábat.",
+      "3": "Cum vero factus esset vir, accépit uxórem Annam de tribu sua, genuítque ex ea fílium, nomen suum impónens ei, quem ab infántia timére Deum dócuit, et abstinére ab omni peccáto. Igitur, cum per captivitátem devenísset cum uxóre sua, et fílio in civitátem Níniven cum omni tribu sua, (cum omnes éderent ex cibis gentílium) iste custodívit ánimam suam, et nunquam contaminátus est in escis eórum."
+     },
+     "notes": "Lectio j: 'opere' printed without accent. Lectio iij: comma printed before the parenthesis ('tribu sua, (cum'); kept."
+    }
+   }
   }
  },
  "hymns": {}
