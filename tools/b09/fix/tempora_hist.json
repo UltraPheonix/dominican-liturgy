@@ -1150,6 +1150,43 @@
      "notes": "Misprints kept as printed: 'Chaldaeórum' with a and e as two letters (Lectio j); 'constituit' without accent in Lectio iij (but 'constítuit' in Lectio ij). Printed 'mácula,decóros' with no space and 'bibébat .ipse' with a stray dot; spacing normalised, the stray dot dropped. 'Mísael' (Lectio ij) is accented on the first syllable as printed. Saturday Vespers prints no ℟, only the Magnificat antiphon (v2 pdf 397)."
     }
    }
+  },
+  "hist-proph": {
+   "_doc": "The Minor Prophets have no Historia of their own: the Sunday responsories, rubric and ℟. ix alternative are those of the Ezechiel Historia 'Vidi Dóminum' (see hist-ezech), which runs until Advent. 'sundays' holds the I-Nocturn lessons and the Saturday Magnificat antiphon.",
+   "sundays": {
+    "nov4-0": {
+     "title": "Dominica IV. vel III. Novembris.",
+     "pages": "v2 pdf 401-402 (book p. 319-320)",
+     "magn_sat": "Sustinúimus pacem, et non venit Dómine: quæsívimus bona, et ecce turbátio: cognóvimus Dómine peccáta nostra: ne in ætérnum obliviscáris nos, Deus Israel.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Osée Prophétæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Verbum Dómini, quod factum est ad Osée fílium Béeri, in diébus Oziæ, Jóathan, Achaz, Ezechíæ regum Juda, et in diébus Jeróboam fílii Joas regis Israel. Princípium loquéndi Dómino in Osée: et dixit Dóminus ad Osée: Vade, sume tibi uxórem fornicatiónum, et fac tibi fílios fornicatiónum: quia fórnicans fornicábitur terra a Dómino. Et ábiit, et accépit Gomer fíliam Debélaim: et concépit, et péperit ei fílium. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "2": "Et dixit Dóminus ad eum: Voca nomen ejus Jézrahel: quóniam adhuc módicum, et visitábo sánguinem Jézrahel super domum Jehu, et quiéscere fáciam regnum domus Israel. Et in illa die cónteram arcum Israel in valle Jézrahel. Et concépit adhuc, et péperit fíliam. Et dixit ei: Voca nomen ejus Absque misericórdia: quia non addam ultra miseréri dómui Israel, sed oblivióne oblivíscar eórum. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "3": "Et dómui Juda miserébor, et salvábo eos in Dómino Deo suo: et non salvábo eos in arcu, et gládio, et in bello, et in equis, et in equítibus. Et ablactávit eam, quæ erat Absque misericórdia. Et concépit, et péperit fílium. Et dixit: Voca nomen ejus, Non pópulus meus: quia vos non pópulus meus, et ego non ero vester. Et erit númerus filiórum Israel quasi aréna maris, quæ sine mensúra est, et non numerábitur. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis."
+     },
+     "notes": "The Saturday Magnificat antiphon is on v2 pdf 401, left column, after the Saturday lessons from Daniel. Saturday Vespers prints no ℟."
+    },
+    "nov5-0": {
+     "title": "Dominica V. vel IV. Novembris.",
+     "pages": "v2 pdf 405-406 (book p. 323-324)",
+     "magn_sat": "Aspice Dómine, quia facta est desoláta cívitas plena divítiis: sedet in tristítia dómina géntium: non est qui consolétur eam, nisi tu Deus noster.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Michææ Prophétæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Verbum Dómini, quod factum est ad Michæam Morasthíten, in diébus Jóathan, Achaz, et Ezechíæ regum Juda: quod vidit super Samáriam, et Jerúsalem. Audíte pópuli omnes, et atténdat terra, et plenitúdo ejus: et sit Dóminus Deus vobis in testem, Dóminus de templo sancto suo. Quia ecce Dóminus egrediétur de loco suo: et descéndet, et calcábit super excélsa terræ. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "2": "Et consuméntur montes subtus eum: et valles scindéntur sicut cera a fácie ignis, et sicut aquæ, quæ decúrrunt in præceps. In scélere Jacob omne istud, et in peccátis domus Israel. Quod scelus Jacob? nonne Samária? et quæ excélsa Judæ? nonne Jerúsalem? Et ponam Samáriam quasi acérvum lápidum in agro cum plantátur vínea: et détraham in vallem lápides ejus, et fundaménta ejus revelábo. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "3": "Et ómnia sculptília ejus concidéntur, et omnes mercédes ejus comburéntur igne, et ómnia idóla ejus ponam in perditiónem: quia de mercédibus meretrícis congregáta sunt, et usque ad mercédem meretrícis reverténtur. Super hoc plangam, et ululábo: vadam spoliátus, et nudus: fáciam planctum velut dracónum, et luctum quasi struthiónum. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis."
+     },
+     "notes": "The Saturday Magnificat antiphon is on v2 pdf 405, left column; 'Dómine,quia' printed with no space after the comma. Saturday Vespers prints no ℟. No Historia for a sixth Sunday of November is printed; the next page after this week (pdf 409) begins the Sunday orations 'Dominica II. post Octavam Trinitatis'."
+    }
+   }
   }
  },
  "hymns": {}
