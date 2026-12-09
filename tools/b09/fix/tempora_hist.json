@@ -958,6 +958,159 @@
      "notes": "Drop-cap words Antíochus and Elátus are in small capitals; accents as the book prints these words elsewhere. No space before the semicolon kept as house style."
     }
    }
+  },
+  "hist-ezech": {
+   "_doc": "Historia 'Vidi Dóminum' (Ezechiel), Sundays of November until Advent. 'sundays' maps nov<N>-0 to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Novembris, in the same format as tempora_pasch2.json. The 'Tu autem.' printed after each lesson is not copied into the lesson text. Weekday lessons are not part of this pass.",
+   "pages": "v2 pdf 388-",
+   "rubrics": [
+    "¶ Hæc Historia Vidi Dóminum. legatur hodie et in aliis sequentibus Dominicis, quando de eis agitur, usque ad Dominicam primam Adventus exclusive. (v2 pdf 388, Dominica I. Novembris, after ℟. j.)",
+    "Hoc ℟. ix. Laudábilis pópulus. semel lecto, loco illius in sequentibus Dominicis dicatur : (v2 pdf 390; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Aspice Dómine de sede sancta tua, et cógita de nobis: inclína Deus meus aurem tuam, et audi.",
+    "Aperi óculos tuos, et vide tribulatiónem nostram.",
+    [
+     "Qui regis Israel inténde: qui dedúcis velut ovem Joseph."
+    ],
+    [
+     "Aperi.",
+     "Aperi."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica I. Novembris (v2 pdf 388, left column), before the Magnificat antiphon. It is ℟. ij of the Sunday, but the two printings differ: here 'inclína' (accented), 'audi.' with a full stop before the asterisk, 'Israel inténde' without comma, and 'Glória. Aperi.' at the end; at ℟. ij 'inclina' (no accent), 'audi:', 'Israel, inténde' and no Glória. Each kept as printed.",
+   "resp": {
+    "1": [
+     "Vidi Dóminum sedéntem super sólium excélsum et elevátum: et plena erat omnis terra majestáte ejus:",
+     "Et ea, quæ sub ipso erant, replébant templum.",
+     [
+      "Séraphim stabant super illud: sex alæ uni, et sex alæ álteri."
+     ],
+     [
+      "Et ea, quæ.",
+      false
+     ]
+    ],
+    "2": [
+     "Aspice Dómine de sede sancta tua, et cógita de nobis: inclina Deus meus aurem tuam, et audi:",
+     "Aperi óculos tuos, et vide tribulatiónem nostram.",
+     [
+      "Qui regis Israel, inténde: qui dedúcis velut ovem Joseph."
+     ],
+     [
+      "Aperi.",
+      false
+     ]
+    ],
+    "3": [
+     "Aspice Dómine quia facta est desoláta cívitas plena divítiis: sedet in tristítia dómina géntium:",
+     "Non est qui consolétur eam, nisi tu Deus.",
+     [
+      "Plorans plorávit in nocte, et lácrimæ ejus in maxíllis ejus."
+     ],
+     [
+      "Non est.",
+      "Non est."
+     ]
+    ],
+    "4": [
+     "Super muros tuos Jerúsalem constítui custódes, tota die, et nocte non tacébunt,",
+     "Laudántes nomen Dómini.",
+     [
+      "Prædicábunt pópulis fortitúdinem meam, et annuntiábunt in géntibus glóriam meam."
+     ],
+     [
+      "Laudántes.",
+      false
+     ]
+    ],
+    "5": [
+     "Muro tuo inexpugnábili circumcínge nos Dómine, et armis tuæ poténtiæ prótege nos semper:",
+     "Líbera, Dómine Deus Israel, clamántes ad te.",
+     [
+      "Erue nos in mirabílibus tuis, et da glóriam nómini tuo."
+     ],
+     [
+      "Líbera.",
+      false
+     ]
+    ],
+    "6": [
+     "Sustinúimus pacem, et non venit: quæsívimus bona, et ecce turbátio: cognóvimus Dómine peccáta nostra:",
+     "Non in perpétuum obliviscáris nos.",
+     [
+      "Peccávimus cum pátribus nostris: injúste égimus, iniquitátem fécimus."
+     ],
+     [
+      "Non in perpétuum.",
+      "Non in perpétuum."
+     ]
+    ],
+    "7": [
+     "Angústiæ mihi sunt úndique, et quid éligam, ignóro:",
+     "Mélius est mihi incídere in manus hóminum, quam derelínquere legem Dei mei.",
+     [
+      "Si enim hoc égero, mors mihi est: si autem non égero, non effúgiam manus vestras."
+     ],
+     [
+      "Mélius.",
+      false
+     ]
+    ],
+    "8": [
+     "Misit Dóminus Angelum suum, et conclúsit ora leónum, et non me contaminavérunt:",
+     "Quia coram eo justítia invénta est in me.",
+     [
+      "Misit Deus misericórdiam suam, et veritátem suam: ánimam meam erípuit de médio catulórum leónum."
+     ],
+     [
+      "Quia coram eo.",
+      false
+     ]
+    ],
+    "9": [
+     "Laudábilis pópulus, quem Dóminus exercítuum benedíxit, dicens: Opus mánuum meárum tu es:",
+     "Heréditas mea Israel.",
+     [
+      "Beáta gens, cujus est Dóminus Deus ejus: pópulus eléctus in hereditátem."
+     ],
+     [
+      "Heréditas mea Israel.",
+      "Heréditas mea Israel."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte,",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni sæculórum témpore.",
+     "In perénni sæculórum témpore."
+    ]
+   ],
+   "resp_notes": "℟. j has no Glória printed after the repeat (as in the other Historiæ). 'Aspice' and 'Aperi' are printed without accent on the capital. ℟. iij: the asterisk stands before 'Non est'.",
+   "sundays": {
+    "nov1-0": {
+     "title": "Dominica I. Novembris.",
+     "pages": "v2 pdf 388-389 (book p. 306-307)",
+     "magn_sat": "Vidi Dóminum sedéntem super sólium excélsum: et plena erat omnis terra majestáte ejus: et ea, quæ sub ipso erant, replébant templum.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Ezechiélis Prophétæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Et factum est in trigésimo anno, in quarto, in quinta mensis, cum essem in médio captivórum juxta flúvium Chobar, apérti sunt cæli, et vidi visiónes Dei. In quinta mensis, ipse est annus quintus transmigratiónis regis Jóachin, factum est verbum Dómini ad Ezechiélem fílium Buzi sacerdótem in terra Chaldæórum, secus flumen Chobar: et facta est super eum ibi manus Dómini. Et vidi, et ecce ventus túrbinis veniébat ab aquilóne: et nubes magna, et ignis involvens, et splendor in circúitu ejus: et de médio ejus quasi spécies eléctri, id est de médio ignis.",
+      "2": "Et in médio ejus similitúdo quátuor animálium: et hic aspéctus eórum, similitúdo hóminis in eis. Quátuor fácies uni, et quátuor pennæ uni. Pedes eórum pedes recti, et planta pedis eórum quasi planta pedis vítuli, et scintíllæ quasi aspéctus æris candéntis. Et manus hóminis sub pennis eórum in quátuor pártibus: et fácies, et pennas per quátuor partes habébant. Junctæque erant pennæ eórum altérius ad álterum.",
+      "3": "Non revertebántur cum incéderent: sed unumquódque ante fáciem suam gradiebátur. Similitúdo autem vultus eórum: fácies hóminis, et fácies leónis a dextris ipsórum quátuor: fácies autem bovis a sinístris ipsórum quátuor, et fácies áquilæ désuper ipsórum quátuor. Fácies eórum, et pennæ eórum exténtæ désuper: duæ pennæ singulórum jungebántur, et duæ tegébant córpora eórum: et unumquódque eórum coram fácie sua ambulábat."
+     },
+     "not_ok": [
+      "Lectio j, 'in quinta mensis, cum essem' (v2 pdf 388, right column, first line under the drop cap): the mark after 'mensis' is faint and could be a comma or a full stop. Typed as a comma; needs a look at a clearer copy."
+     ]
+    }
+   }
   }
  },
  "hymns": {}
