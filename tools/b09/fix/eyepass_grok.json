@@ -507,10 +507,139 @@
         "lessons 4-6: one reading of the page, not a second crop of every line"
       ],
       "note": "Scripture lessons of the first nocturn are de Scriptura currente and are not copied. The homily is de Communi, pag. 111*, and is not copied. The feast ends on book 642 before the double rule and the heading of S. Stephen."
+    },
+    "08-03|DIE III. AUGUSTI. IN INVENTIONE CORPORIS S. STEPHANI PROTOMART.": {
+      "pages": "v2 pdf 723-726 (book p. 642-645)",
+      "title": "DIE III. AUGUSTI. IN INVENTIONE CORPORIS S. STEPHANI PROTOMART.",
+      "rank": "SIMPLEX.",
+      "rubrics": [
+        "AD I. VESPERAS.",
+        "Hymnus Deus tuórum mílitum., pag. 38*.",
+        "¶ Hæc Oratio, si dicatur ad Memoriam, et eam sequatur alia Memoria, sic concludatur: qui novit étiam pro persecutóribus exoráre Christum Dóminum nostrum. R. Amen.",
+        "¶ Ubi hoc Festum Duplex fuerit aut Totum Duplex, dicatur super Psalmos Aña. Lætábitur justus in Dómino, et sperábit in eo, et laudabúntur omnes recti corde.",
+        "AD MATUTINUM. Invitatorium. Adorémus Regem magnum Dóminum, * Qui in Sanctis suis semper est mirábilis.",
+        "Hymnus Deus tuórum mílitum., pag. 38*.",
+        "¶ In tribus Nocturnis fiant quæ hic notata non sunt de Communi unius Martyris, pag. 39*. et sequentibus.",
+        "IN I. NOCTURNO. Lectiones de Scriptura currente.",
+        "IN II. NOCTURNO. (Ex Epístola Luciáni Presbýteri, et Rom. Breviario.)",
+        "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Cap. 23.",
+        "Homilía sancti Hierónymi Presbýteri. (Lib. 23. Comment. in cap. 23. Matthæi.)",
+        "Ante Laudes V. Ora pro nobis beáte Stéphane. R. Ut digni efficiámur promissiónibus Christi.",
+        "AD LAUDES ET PER HORAS ANTIPHONÆ.",
+        "1. Qui me conféssus fúerit coram homínibus, confitébor et ego eum coram Patre meo. Psalmus Dóminus regnávit. cum ceteris, pag. 17."
+      ],
+      "v1": {
+        "cap": [
+          "Act. 6.",
+          "Stéphanus autem plenus grátia et fortitúdine faciébat prodígia et signa magna in pópulo."
+        ],
+        "hymn": "Deus tuórum mílitum",
+        "vr": [
+          "Glória et honóre coronásti eum Dómine.",
+          "Et constituísti eum super ópera mánuum tuárum."
+        ],
+        "magn": "Osténdit sanctus Gamáliél per visum Luciáno sacerdóti tres cálathos áureos rosis refértos, et quartum argénteum croco plenum, et dixit : Hi sunt nostri lóculi et nostræ Relíquiæ : hic autem sanguíneas habens rosas lóculus est sancti Stéphani, qui solus ex nobis martýrio méruit coronári."
+      },
+      "oratio": "Da nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimícos dilígere : quia ejus córporis Inventiónem celebrámus, qui novit étiam pro persecutóribus exoráre : Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit.",
+      "laud": {
+        "ants": [
+          "Qui me conféssus fúerit coram homínibus, confitébor et ego eum coram Patre meo.",
+          "Qui séquitur me non ámbulat in ténebris, sed habébit lumen vitæ, dicit Dóminus.",
+          "Si quis mihi ministráverit, honorificábit eum Pater meus, qui est in cælis, dicit Dóminus.",
+          "Qui mihi mínistrat me sequátur : et ubi sum ego, illic erit et minister meus.",
+          "Volo, Pater, ut ibi ego sum, illic sit et minister meus."
+        ],
+        "cap": [
+          "Act. 6.",
+          "Stéphanus autem plenus grátia et fortitúdine, faciébat prodígia et signa magna in pópulo."
+        ],
+        "hymn": "Martyr Dei, qui únicum",
+        "vr": [
+          "Coróna áurea super caput ejus.",
+          "Expréssa signo sanctitátis."
+        ],
+        "bened": "Ex odóris mira fragrántia sánitas ægrótis emanávit máxima : septuagínta namque et tres tunc a váriis languóribus curáti sunt hómines, in Inventióne córporis Stéphani dilectíssimi Mártyris, Deum benedicéntes."
+      },
+      "al": [
+        "Ora pro nobis beáte Stéphane.",
+        "Ut digni efficiámur promissiónibus Christi."
+      ],
+      "terce": {
+        "cap": "Stéphanus autem., ut in Laudibus.",
+        "resp": [
+          "Glória et honóre",
+          "Coronásti eum Dómine.",
+          [
+            "Et constituísti eum super ópera mánuum tuárum."
+          ],
+          [
+            "Coronásti. Glória Patri. Glória et honóre.",
+            false
+          ]
+        ],
+        "vr": [
+          "Posuísti Dómine super caput ejus.",
+          "Corónam de lápide pretióso."
+        ]
+      },
+      "sext": {
+        "cap": [
+          "Act. 7.",
+          "Cum esset Stéphanus plenus Spíritu sancto, inténdens in cælum, vidit glóriam Dei, et Jesum stantem a dextris Dei."
+        ],
+        "resp": [
+          "Posuísti Dómine super caput ejus.",
+          "Posuísti.",
+          [
+            "Corónam de lápide pretióso."
+          ],
+          [
+            "Super. Glória. Posuísti.",
+            false
+          ]
+        ],
+        "vr": [
+          "Magna est glória ejus in salutári tuo.",
+          "Glóriam et magnum decórem impónes super eum."
+        ]
+      },
+      "none": {
+        "cap": [
+          "Act. 7.",
+          "Pósitis autem génibus, beátus Stéphanus clamávit voce magna dicens : Dómine ne státuas illis hoc peccátum."
+        ],
+        "resp": [
+          "Magna est glória ejus in salutári tuo.",
+          "Magna est.",
+          [
+            "Glóriam et magnum decórem impónes super eum."
+          ],
+          [
+            "In salutári tuo. Glória. Magna est.",
+            false
+          ]
+        ],
+        "vr": [
+          "Coróna áurea super caput ejus.",
+          "Expréssa signo sanctitátis."
+        ]
+      },
+      "mat": {
+        "invit": "Adorémus Regem magnum Dóminum, * Qui in Sanctis suis semper est mirábilis.",
+        "hymn": "Deus tuórum mílitum., pag. 38*.",
+        "gospel7": "In illo témpore : Dicébat Jesus Scribis, et Pharisæis : Ecce ego mitto ad vos prophétas, et sapiéntes, et scribas, et ex illis occidétis, et crucifigétis, et ex eis flagellábitis in synagógis vestris. Et réliqua.",
+        "homily7": "Homilía sancti Hierónymi Presbýteri. (Lib. 23. Comment. in cap. 23. Matthæi.)"
+      },
+      "not_ok": [
+        "matins lessons iv-ix and their responsories: one reading, and the column crop clipped the first letters of some lines, so the bodies are not copied",
+        "the responsory at first vespers, Sancte Dei pretióse: the repeat cues were not re-cropped"
+      ],
+      "note": "When the feast is only a Simplex the super-psalmos antiphon is not the Duplex one. Nocturn pieces not printed here are de Communi unius Martyris, pag. 39*. Lauds psalms are Dóminus regnávit cum ceteris, pag. 17. The Vespers hymn is Deus tuórum mílitum, pag. 38*, and is not copied. Capitulum at vespers is printed Stéphanus with no space after the heading on the repeated cue CapitulumStéphanus autem."
     }
   },
   "hymns": {
     "Jam bone pastor": "Jam bone pastor Petre cle-\nmens áccipe\nVota precántum, et peccáti\nvíncula\nResólve, tibi potestáte trádita,\nQua cunctis cælum verbo cláu-\ndis, áperis.\n\nSit Trinitáti sempitérna\nglória,\nHonor, potéstas, atque jubilá-\ntio,\nIn unitáte, cui manet impé-\nrium,\nEx tunc, et modo, per ætérna\nsæcula. Amen.",
-    "Æterna Christi múnera": "Æterna Christi múnera\nApostolórum glóriam,\nLaudes feréntes débitas,\nLætis canámus méntibus.\n\nEcclesiarum príncipes,\nBelli triumpháles duces,\nCæléstis aulæ mílites,\nEt vera mundi lúmina.\n\nDevóta sanctórum fides,\nInvícta spes credéntium,\nPerfécta Christi cáritas\nMundi tríumphat príncipem.\n\nIn his patérna glória,\nIn his volúntas Spíritus,\nExsúltat in his Fílius,\nCælum replétur gáudiis.\n\nTe nunc Redémptor quæ-\nsumus\nUt ipsórum consórtio\nJungas precántes sérvulos,\nIn sempitérna sæcula.\nAmen."
+    "Æterna Christi múnera": "Æterna Christi múnera\nApostolórum glóriam,\nLaudes feréntes débitas,\nLætis canámus méntibus.\n\nEcclesiarum príncipes,\nBelli triumpháles duces,\nCæléstis aulæ mílites,\nEt vera mundi lúmina.\n\nDevóta sanctórum fides,\nInvícta spes credéntium,\nPerfécta Christi cáritas\nMundi tríumphat príncipem.\n\nIn his patérna glória,\nIn his volúntas Spíritus,\nExsúltat in his Fílius,\nCælum replétur gáudiis.\n\nTe nunc Redémptor quæ-\nsumus\nUt ipsórum consórtio\nJungas precántes sérvulos,\nIn sempitérna sæcula.\nAmen.",
+    "Martyr Dei, qui únicum": "Martyr Dei, qui únicum\nPatris sequéndo Fílium,\nVictis tríumphas hóstibus,\nVictor fruens cæléstibus :\n\nTui precátus múnere\nNostrum reátum dílue,\nArcens mali contágium,\nVitæ repéllens tædium.\n\nSolúta sunt jam víncula\nTui sacráti córporis :\nNos solve vinclis sæculi,\nAmóre Fílii Dei.\n\nDeo Patri sit glória,\nEjúsque soli Fílio,\nCum Spíritu Paráclito,\nEt nunc, et in perpétuum. Amen."
   }
 }
