@@ -2,7 +2,9 @@
   "rites": {
     "unctionis-1949|atque deféndat omnes habitántes": {
       "source": "1949_Forma_unctionis_Suarez.pdf",
-      "pages": [166],
+      "pages": [
+        166
+      ],
       "title": "atque deféndat omnes habitántes",
       "rubrics": [
         "Postea revertantur eo ordine, quo venerunt, ad Sacristiam, exstinctis luminibus, et sine pulsu nolæ: nisi forte in casu, quo Corpus Domini contingeret reportari."
@@ -36,7 +38,17 @@
     },
     "unctionis-1949|DE SACRAMENTO EXTREMÆ UNCTIONIS.": {
       "source": "1949_Forma_unctionis_Suarez.pdf",
-      "pages": [166, 167, 168, 169, 170, 171, 172, 173, 174],
+      "pages": [
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
       "title": "DE SACRAMENTO EXTREMÆ UNCTIONIS.",
       "rubrics": [
         "Ad ungendum infírmum Fratrem fiant signa cum Campana, prout superius dictum est ad Communionem Infirmi pag. 162.; et Sacrista interim provideat de Fratribus, qui Aquam benedictam, cereos, laternam cum lumine, et Crucem sine hasta deferant. Fratribus congregatis, Prælatus, vel ille cui injunctum fuerit, indutus Superpelliceo cum Stola violacea, procedat ad infirmum, præcedente Aqua benedicta, et duobus Ceroferariis in Superpelliceis cum cereis ad Unctionem accendendis: deinde laterna cum lumine, subsequente Cruce : post Crucem sequatur Sacrista, qui Oleum sanctum portet, quod semper sit in Ecclesia, vel Sacristia, et annuatim renovetur. Portet etiam in aliquo vase bombacium, seu gossypium, in sex globulos distinctum; vel tot particulas panni linei ad extergendas uncturas; postea sequatur qui facit Officium cum Libello Processionali; deinde sequatur totus Conventus in silentio, Senioribus præcedentibus.",
@@ -571,7 +583,9 @@
     },
     "unctionis-1949|DE COMMENDATIONE ANIMÆ IN TRANSITU FRATRIS.": {
       "source": "1949_Forma_unctionis_Suarez.pdf",
-      "pages": [174],
+      "pages": [
+        174
+      ],
       "title": "DE COMMENDATIONE ANIMÆ IN TRANSITU FRATRIS.",
       "rubrics": [
         "Cum Frater penitus morti appropinquaverit, crebris ictibus pulsetur tabella in Claustro, et in aliis locis, si necesse fuerit. Et statim Fratres, ubicumque fuerint, accurrant omnes ad morientem, dicentes : Credo in Deum. etc., et prosequantur totum, tam alte ut possit audiri, repetendo quousque ad Infirmum pervenerint. Et si nox fuerit, provideat Sacrista quod candelæ accendantur in via qua itur ad Infirmariam : Custodes tamen remaneant in Ecclesia, in Dormitorio et in Claustro, si necesse fuerit. Sacrista autem deferat Prælato Stolam et Collectarium; et mittat Fratres qui deferant Crucem, si ibi non fuerit, et Aquam benedictam.",
@@ -603,6 +617,49 @@
         }
       ],
       "note": "Book p. 174 (PDF p. 9), after the rule. The running head is DE COMMENDATIONE ANIMÆ. ANIMÆ is the printed æ ligature. velMemóriam is printed with no space. The clause about being at Mass is a rubric of the commendation; this page prints no Mass text. The extract stops mid-word."
+    },
+    "absolutionis-1949|Absolutionis Forma Communius Observanda": {
+      "source": "1949_Forma_absolutionis_Suarez.pdf",
+      "pages": [
+        1
+      ],
+      "title": "Absolutionis Forma Communius Observanda",
+      "rubrics": [],
+      "parts": [
+        {
+          "type": "heading",
+          "text": "Absolutionis Forma Communius Observanda",
+          "page": 1
+        },
+        {
+          "type": "heading",
+          "text": "ab Fratribus Sacri Ordinis Fratrum Prædicatorum",
+          "page": 1
+        },
+        {
+          "type": "text",
+          "text": "Si tenéris áliquo vínculo excommunicatiónis, (suspensiónis), et interdícti, a quo possim te absólvere; ego absólvo te, et restítuo te sanctis sacraméntis Ecclésiæ, communióni et unitáti fidélium. In nómine Patris ✠, et Fílii, et Spíritus Sancti. Amen.",
+          "page": 1
+        },
+        {
+          "type": "text",
+          "text": "Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua, líberet te ab omni malo, salvet, et confirmet in omni ópere bono, et perdúcat te ad vitam ætérnam. Amen.",
+          "page": 1
+        },
+        {
+          "type": "text",
+          "text": "Dóminus noster Iesus Christus, Fílius Dei vivi, per suam piíssimam misericórdiam te absólvat: et auctoritáte ipsíus, qua fungor, ego absólvo te ab ómnibus peccátis tuis, ut sis absolútus hic, et ante tribúnal eiúsdem Dómini nostri Iesu Christi, habeásque vitam ætérnam, et vivas in sæcula sæculórum. In nómine Patris ✠, et Fílii ✠, et Spiritus ✠, Sancti. Amen.",
+          "page": 1
+        },
+        {
+          "type": "text",
+          "text": "Pássio Dómini nostri Iesu Christi, et mérita beátæ Maríæ semper Vírginis, et beáti Domínici Patris nostri et ómnium Sanctórum, et quidquid boni féceris et inténdis fácere, aut mala quæ sústines et sustinébis, sint tibi in remissiónem peccatórum, in augméntum grátiæ et præmium vitæ ætérnæ. In nómine Patris ✠, et Fílii, et Spíritus Sancti. Amen.",
+          "page": 1
+        }
+      ],
+      "skipped_mass": [],
+      "not_ok": [],
+      "note": "One page, no printed page number (PDF p. 1). Prædicatorum, Ecclésiæ, beátæ, Maríæ, quæ, sæcula, sæculórum, grátiæ, præmium, vitæ and ætérnæ use the printed æ ligature. The sign of the cross is a cross pattée (arms wider at the ends), transcribed ✠. It stands once after Patris in the first and last formulas; in the third formula it stands after Patris, after Fílii, and after Spiritus, and Spiritus there has no accent, with a comma before Sancti. confirmet in the Misereátur has no accent; ópere does. Iesus and Iesu are printed with I. No rubrics, no chant, and no Mass text on this page."
     }
   }
 }
