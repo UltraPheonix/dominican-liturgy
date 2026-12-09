@@ -1594,6 +1594,68 @@
    },
    "note": "pdf 279-280 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. The three responsories are those of pent61, printed again here with small differences kept as printed: Resp. j 'Judæi, dicéntes' with a comma; Resp. iij repeats the whole 'Hoc fácite in meam commemoratiónem.' after the verse and after Glória. Drop-cap words Et, Sacérdos, In in small capitals; 'Sacérdos' written with the accent the book prints elsewhere. As printed: Resp. ij 'Accipite' without accent at the star but 'Accípite' in the repeat. Small raised dots between 'Domínici' and 'sacraméntum' and before Resp. iij are specks and are left out.",
    "not_ok": []
+  },
+  "pent66": {
+   "pages": "v2 pdf 280-281 (book p. 198-199)",
+   "title": "Feria Quarta infra Oct. Corp. Christi.",
+   "rubrics": [
+    "Benedictio Ille nos benedícat. cum duabus reliquis de tertio Nocturno."
+   ],
+   "mat": {
+    "nvr": [
+     [
+      "Edúcas panem de terra, allelúia.",
+      "Et vinum lætíficet cor hóminis, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 15.",
+     "2": "Lectio ij.",
+     "3": "Ex libro sancti Ambrósii Epíscopi de Sacraméntis. Lectio iij. (Lib. 4. cap. 4.)"
+    },
+    "lessons": {
+     "1": "Surrexérunt autem quidam de hæresi Pharisæórum, qui credidérunt, dicéntes: Quia opórtet circumcídi eos, præcípere quoque serváre legem Móysi. Convenerúntque Apóstoli, et senióres vidére de verbo hoc. Cum autem magna conquisítio fíeret, surgens Petrus dixit ad eos: Viri fratres, vos scitis quóniam ab antíquis diébus Deus in nobis elégit, per os meum audíre gentes verbum Evangélii, et crédere. Et qui novit corda Deus, testimónium perhíbuit, dans illis Spíritum sanctum, sicut et nobis, et nihil discrévit inter nos et illos, fide puríficans corda eórum.",
+     "2": "Nunc ergo quid tentátis Deum, impónere jugum super cervíces discipulórum, quod neque patres nostri, neque nos portáre potúimus? Sed per grátiam Dómini Jesu Christi crédimus salvári, quemádmodum et illi. Tácuit autem omnis multitúdo: et audiébant Bárnabam, et Paulum narrántes quanta Deus fecísset signa, et prodígia in géntibus per eos. Et postquam tacuérunt, respóndit Jacóbus, dicens: Viri fratres, audíte me. Simon narrávit quemádmodum primum Deus visitávit súmere ex géntibus pópulum nómini suo.",
+     "3": "Auctor Sacramentórum quis est, nisi Dóminus Jesus? De cælo ista Sacraménta venérunt: consílium enim omne de cælo est. Vere autem magnum est, et divínum miráculum, quod pópulo pluit Deus manna de cælo: et non laborábat pópulus, et manducábat. Tu forte dicis: Meus panis est usitátus. Sed panis iste, panis est ante verba sacramentórum: ubi accésserit consecrátio, de pane fit caro Christi. Hoc ígitur astruámus. Quómodo potest, qui panis est, corpus esse Christi? Consecratióne. Consecrátio ígitur quibus verbis est, et cujus sermónibus? Dómini Jesu."
+    },
+    "resp": {
+     "1": [
+      "Qui mandúcat meam carnem, et bibit meum sánguinem,",
+      "In me manet, et ego in eo.",
+      [
+       "Non est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Deus noster adest nobis."
+      ],
+      [
+       "In me manet, et ego in eo.",
+       false
+      ]
+     ],
+     "2": [
+      "Misit me vivens Pater, et ego vivo propter Patrem:",
+      "Et qui mandúcat me, vivet propter me.",
+      [
+       "Cibávit eum Dóminus pane vitæ, et intelléctus."
+      ],
+      [
+       "Et qui mandúcat me, vivet propter me.",
+       false
+      ]
+     ],
+     "3": [
+      "Unus panis, et unum corpus multi sumus,",
+      "Omnes, qui de uno pane et de uno cálice Participámus.",
+      [
+       "Parásti in dulcédine tua páuperi Deus: qui habitáre facis unánimes in domo."
+      ],
+      [
+       "Omnes, qui de uno pane.",
+       "Participámus."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 280-281 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Versicle and responsories are those of pent62, printed again here. Drop-cap words Surrexérunt, Nunc, Auctor in small capitals; 'Surrexérunt' written with the accent the book prints elsewhere. As printed: Lectio j 'hæresi' without accent; Lectio iij head puts 'Lectio iij.' before '(Lib. 4. cap. 4.)'; Resp. iij 'de uno pane et de uno cálice' without the comma that pent62 prints, and 'Participámus' with a capital P.",
+   "not_ok": []
   }
  },
  "hymns": {}
