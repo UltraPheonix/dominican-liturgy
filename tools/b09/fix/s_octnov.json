@@ -315,5 +315,419 @@
   "v2.magn": "Sancti Angeli Custódes nostri deféndite nos in prœlio, ut non pereámus in treméndo judício.",
   "note": "Read from the page images v2 pdf 923 R - 934 L. Rubrics (verbatim): I Vespers 'Super Psalmos Aña. Angelis suis … Psalmus Laudáte púeri. cum ceteris, pag. 145.'; Matins 'Hymnus Custódes hóminum., ut in j. Vesperis.'; the nine Matins psalms are printed in full (key psalms; antiphon after each psalm). Lauds 'AD LAUDES ET PER HORAS ANTIPHONÆ.', first antiphon followed by 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'; the hymn rubric for the Octave of the Rosary is in laud.hymn_rubric. II Vespers: 'Psalmi ut in Festo S. Michaelis ad ij. Vesperas, pag. 822. Super Psalmos Aña Angelis suis., Capitulum Ecce ego mittam. et Hymnus Custódes hóminum., ut in j. Vesperis, hujus Festi, pag. 841. et pag. 842.' The oratio is printed at I Vespers, Lauds and II Vespers (same text, ending 'Per.'); the memorials of the Octave of St Michael (I Vespers, Lauds, II Vespers) are in comm, said only if the feast is kept on its own day (2 Oct). Printed as on the page: the short responsories of Terce, Sext and None carry 'Allelúia, allelúia' even outside Paschaltide (kept as printed); v1.resp short repeats '— Angelus. Glória. Angelus.'; R. i repeat '— In mánibus portábunt te: ne unquam.'; R. iv repeat '— Quóniam custodívit me Angelus ejus, et.' (so printed); hymn 'Huc Custos … pérvigil ádvola' and 'Sanctæ sit Tríadi'; lesson ij 'filii Addo' (fi ligature) unaccented; lesson vij 'introíre' and 'tátisDomínicæ' run together (separated); first words in small capitals written unaccented ('Custodes', 'Nam', 'Huc', 'Sanctæ', 'Orbis', 'Adesto', 'Tuúsque', 'Nobis', 'Metum', 'Maria', 'Deo', 'Angelis', 'Sed', 'Adsunt', 'Nonnisi', 'Væ', 'Videte', 'Factum', 'Et', 'Ecce', 'Nec', 'Si').",
   "not_ok": []
+ },
+ "B. Joánnis Massías Conf. O.P.": {
+  "pages": "v2 pdf 934-936 (book pp. 852-854)",
+  "oratio": "Deus, qui beátum Joánnem Confessórem, grátiæ tuæ ubertáte prævéntum, in húmili vitæ génere morum candóre floréscere voluísti: da nobis, quæsumus, ita ejus vestígia pérsequi, ut ad te puris méntibus perveníre mereámur. Per Dóminum.",
+  "lessons": {
+   "4": "Joannes ex cómpatris nómine, uti fertur, Massías dictus, in óppido Rivéra Palentínæ diœcésis in Hispánia ex Joánne de Arcas et Agnéte Sanchez, avíta nobilitáte claris, sed ob vários instábilis fortúnæ casus mundi honóribus ac divítiis destitútis, morum tamen candóre claríssimis, ortum hábuit anno millésimo quingentésimo octogésimo quinto. Primo ætátis lustro nondum perácto, mentem senílem jam habuísse videbátur. In eo quippe et perféctus ratiónis usus, et moráles virtútes ádeo effulgébant, ut ómnibus esset admiratiónis et gáudii. Spretis enim puerílibus nugis et oblectaméntis, Deíparæ Vírgini Rosárii Regínæ se totum dicávit. Ter in die ejus Psaltérium recitáre ánimo sibi propósuit, pro semetípso scílicet, pro peccatórum conversióne, et pro animábus piaculáribus flammis addíctis. Quem morem toto vitæ suæ cursu, nec sine máximo emoluménto, retínuit. Statim ac per ætátem lícuit, ad Pœniténtiæ et Eucharístiæ Sacraménta accédere ferventíssimo amóris ardóre in delíciis hábuit. Sermónes divínis de rebus libéntius excípiens, eísdem párvulos erúdiens, eórum corda ad pietátem efformábat.",
+   "5": "Parentibus brevi témporis spátio orbátus, sub pátrui disciplína relíctus, in pascéndis óvibus sibi commíssis adolescéntiam perégit. Hoc in húmili vitæ génere, magis magísque ætérno animárum Pastóri placére stúduit, ut inter oves déxteræ suæ perpétuo collocári mererétur. Contemplátis in visióne cæléstis Pátriæ mansiónibus, egréssus de terra et cognatióne sua, permúltis Indiárum regiónibus peragrátis, ubíque relínquens sanctitátis suæ vestígia, Limam regálem urbem tandem pervénit. Abdicátis fortúnæ bonis sudóre vultus sui comparátis, ad cœnóbium sanctæ Maríæ Magdalénæ Pœniténtis convolávit, lácrimis orans ut inter alúmnos, quos Convérsos vocant, sancti Patriárchæ Domínici reciperétur. Voti compos factus, exácto summa cum laude tirocínio, solémnibus votis Deo se árctius mancipávit. Nihil áliud dein optátius in corde hábuit quam perfécta próprii múneris satisfactióne réddere Altíssimo vota sua. Quod ut plénius cónsequi posset, jejúniis, cilíciis, férreis flagéllis corpus suum cruentábat, et mentem diu noctúque divinárum rerum meditatióne fovébat. Mira constántia molestíssimos morbos hominúmque convícia ac injúrias non solum, sed furéntes dæmonum ímpetus per duódecim et ámplius annos ádeo tolerávit, ut semper victor ac triumphátor de eórum nequíssimis ártibus eváserit.",
+   "6": "De proximórum salúte cupidíssimus, a via justítiæ errántes mónitis ac précibus in viam salútis revocábat, et ad Dei amórem excitábat. Míseros, ægrótos ac paupérrimos, quorum bis centum in die alébat, se ipso carióres habens, iis flexis génibus inservíre, véstibus atque emendicáta pecúnia eos recreáre, et humilióra quæque ministéria exércens, opem illis conférre satagébat. Tam sublímis Joánnis sánctitas quidem méruit ut magnífice illustrarétur a Deo. Hinc divíno spíritu afflátus futúra prædíxit, de augústis fídei mystériis, licet illitterátus, sapientíssime loquebátur. Arcána collóquia cum cælitibus frequénter tenére, non raro miránda prodígia operári, et sublátus a terra divínas perfectiónes contemplári sæpe sæpius visus est. Jam vero cælo matúrus, tot ac tantis heróicis virtútibus clarus, gravi morbo corréptus, Ecclésiæ Sacraméntis munítus, prænuntiáto mortis suæ die, férrea ad lumbos præcínctus caténa, óculis in cælum sublátis, et divínæ caritátis igne consúmptus, ex hac ploratiónis valle ad immortálem glóriam advolávit, décimo sexto Kaléndas Octóbris, anno millésimo sexcentésimo quadragésimo quinto, ætátis suæ sexagésimo primo. Quem Gregórius Décimus sextus Póntifex Máximus, ante et post óbitum fulgéntem signis, inter Beatórum fastos solémni ritu adscrípsit, et festum de beáto Joánne cum Offício et Missa ab univérso Fratrum Prædicatórum Ordine, nec non diœcési Limána et Palentína, benígne celebrári indúlsit."
+  },
+  "note": "Read from the page images. Title: 'DIE III. OCTOBRIS. B. JOANNIS MASSIAS CONF. ORD. PRÆD. DUPLEX.' The oratio is printed at the head (ends 'Per.'). Rubrics: 'IN I. NOCTURNO. Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.'; 'IN III. NOCTURNO. Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*.' As printed: lesson iv 'claris … claríssimis', lesson v 'Pastóri' (damaged P), lesson vj 'recreáre, et humilióra' and 'caritátis igne' run together in the print (separated), 'Offício' accented; 'Joannes', 'Parentibus', 'De' small capitals.",
+  "not_ok": []
+ },
+ "S. P. N. Francísci Conf.": {
+  "pages": "v2 pdf 936-945 (book pp. 854-863)",
+  "title": "DIE IV. OCTOBRIS. S. P. N. FRANCISCI CONFESSORIS ORDINIS MINORUM FUNDATORIS. TOTUM DUPLEX.",
+  "rubrics_before": "Si quarta dies Octobris in Dominica evenerit, fiat in ea Officium sanctissimi Rosarii B. Mariæ V., et festum S. P. N. Francisci in crastina die quinta celebretur. Festum vero B. Raymundi a Capua in aliam diem suo ordine transferatur illo anno.",
+  "v1.ant": "Franciscus, vir cathólicus et totus apostólicus, Ecclésiæ tenéri fidem Románæ dócuit, Presbyterósque mónuit præ cunctis reveréri.",
+  "v1.cap": [
+   "Galat. 6.",
+   "Fratres, Mihi autem absit gloriári, nisi in Cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifíxus est, et ego mundo."
+  ],
+  "v1.resp": [
+   "Mihi absit gloriári, nisi in Cruce Dómini nostri Jesu Christi:",
+   "Per quem mihi mundus crucifíxus est, et ego mundo.",
+   "Ego enim stígmata Dómini Jesu in córpore meo porto.",
+   "Per quem.",
+   "Per quem."
+  ],
+  "v1.hymn": [
+   "Proles de cælo pródiit, / Novis utens prodígiis: / Cælum cæcis apéruit, / Siccis mare vestígiis,",
+   "Spoliatis Ægyptiis, / Transit dives: sed páuperis / Nec rem nec nomen pérdidit, / Factus felix pro míseris.",
+   "Assumptus cum Apóstolis / In montem novi lúminis, / In paupertátis prædiis / Christo Francíscus íntulit:",
+   "Fac tria tabernácula: / Petri secútus stúdia, / Cujus exémplo nóbili / Sponte relíquit ómnia.",
+   "Legi, Prophétæ, Grátiæ / Gratum gerens obséquium, / Trinitátis offícium / Festo solémni célebrat,",
+   "Dum réparat virtútibus / Hospes triplex hospítium, / Et beatárum méntium / Dum templum Christo cónsecrat.",
+   "Domum, portam et túmulum / Pater Francísce vísita, / Et Hevæ prolem míseram / A somno mortis éxcita. Amen."
+  ],
+  "v1.hymn_rubric": "¶ Infra Octavam SS. Rosarii, post Stropham Domum, portam., addantur hæ Strophæ: Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege / Et hora mortis súscipe. — Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen.",
+  "v1.vr": [
+   "Ora pro nobis beáte Pater Francísce.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v1.magn": "O stupor et gáudium, o judex homo méntium, tu nostræ milítiæ currus et auríga. Ignea, præséntibus transfigurátum frátribus in solári spécie, vexit te quadríga. In te signis rádians, in te ventúra núntians requiévit spíritus duplex Prophetárum. Tuis asta pósteris Pater Francísce míseris: nam incréscunt gémitus óvium tuárum.",
+  "oratio": "Deus, qui Ecclésiam tuam, beáti Patris nostri Francísci méritis, fetu novæ prolis amplíficas: tríbue nobis ex ejus imitatióne terréna despícere, et cæléstium donórum semper participatióne gaudére. Per Dóminum.",
+  "mat.invit": "Regi, quæ fecit, ópera Christo confiteántur: * Cujus in sancto vúlnera Francísco renovántur.",
+  "mat.hymn": [
+   "In cælésti collégio / Novus colléga cólitur: / In Sanctórum rosário / Novéllus flos prodúcitur.",
+   "Franciscus florens grátia, / Forma factus humílium, / Lætus potítur glória, / Sortis consors sublímium.",
+   "Metit de sparso sémine / Plenæ messis manípulum, / Fallens sub terræ tégmine / Nostræ salútis æmulum.",
+   "Hic carnis supercílium / Legi subjécit spíritus: / Mundum vicit et vítium, / Se victo victor ínclytus.",
+   "Linguæ manus præámbula / Verbo parávit sémitam: / Et amplectúntur sæcula / Doctrínam facto próditam.",
+   "In paupertátis prædio / Minórum plantans víneam, / Osténdit, magistério / Vitæ, vivéndi líneam.",
+   "Ad ætérnas divítias / Turbam alléxit páuperum, / Quos ad cæli delícias / Lingua vocávit óperum.",
+   "Vita, doctrína splénduit, / Respléndet et miráculis: / Sic præfuit, quod prófuit, / Viva lucérna pópulis.",
+   "Summi Regis palátio / Doctor loca discípulos: / Salútis privilégio / Christi præmúni fámulos.",
+   "De ténebris misériæ, / Sequáces stellæ præviæ, / Quærámus Patrem grátiæ, / Consórtes tandem glóriæ. Amen."
+  ],
+  "mat.hymn_rubric": "¶ Infra Octavam SS. Rosarii, post Stropham De ténebris misériæ. etc. adduntur duæ ultimæ Strophæ María Mater grátiæ. et Glória tibi Dómine, Qui natus es de Vírgine, ut in j. Vesperis.",
+  "mat.nants": [
+   [
+    "Hic Vir de vanitátibus dum cógitat frequénter, divínis charismátibus prævéntus est cleménter.",
+    "Excélsi dextræ grátia in dies confortátus, cæli suspírat præmia, quæ tenet nunc beátus.",
+    "Edóctus autem cælitus per visum, per languóres, mundi contémnit pénitus thesáuros et honóres."
+   ],
+   [
+    "Pertráctum domi vérberat plus cunctis furens pater: objúrgans vincit, cárcerat, quem furtim solvit mater.",
+    "Jam liber patris fúriæ non cedit effrenáti, clamans se voluntárie pro Christo mala pati.",
+    "Ductus ad loci Præsulem, sua patri resígnat: nudúsque manens, éxsulem in mundo se desígnat."
+   ],
+   [
+    "Cor verbis novæ grátiæ sollícitus appónit, verbúmque pœniténtiæ simplíciter propónit.",
+    "Pacem, salútem núntiat in spíritus virtúte, veræque paci sóciat longínquos a salúte.",
+    "Ut novis Sancti mérita remuneréntur natis, his nova tradit mónita, viam simplicitátis."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Pósuit me sibi quasi in signum.",
+    "Circúmdedit me lánceis suis."
+   ],
+   [
+    "Sagíttæ tuæ infíxæ sunt mihi.",
+    "Et confirmásti super me manum tuam."
+   ],
+   [
+    "Manus meæ stillavérunt myrrham.",
+    "Et dígiti mei pleni myrrha probatíssima."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "De Epístola beáti Pauli Apóstoli ad Gálatas. Lectio j. Cap. 5. et cap. 6.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "Ex Commentáriis sancti Bonaventúræ Epíscopi. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 11.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "lessons": {
+   "1": "Si spíritu vívimus, spíritu et ambulémus. Non efficiámur inánis glóriæ cúpidi, ínvicem provocántes, ínvicem invidéntes. Fratres, et si præoccupátus fúerit homo in áliquo delícto, vos, qui spirituáles estis, hujúsmodi instrúite in spíritu lenitátis, consíderans teípsum, ne et tu tentéris. Alter altérius ónera portáte, et sic adimplébitis legem Christi. Nam si quis exístimat se áliquid esse, cum nihil sit, ipse se sedúcit. Opus autem suum probet unusquísque, et sic in semetípso tantum glóriam habébit, et non in áltero. Unusquísque enim onus suum portábit. Commúnicet autem is, qui catechizátur verbo, ei, qui se catechízat, in ómnibus bonis.",
+   "2": "Nolite erráre: Deus non irridétur. Quæ enim semináverit homo, hæc et metet. Quóniam qui séminat in carne sua, de carne et metet corruptiónem: qui autem séminat in spíritu, de spíritu metet vitam ætérnam. Bonum autem faciéntes, non deficiámus: témpore enim suo metémus non deficiéntes. Ergo dum tempus habémus, operémur bonum ad omnes, máxime autem ad domésticos fídei. Vidéte quálibus lítteris scripsi vobis mea manu. Quicúmque enim volunt placére in carne, hi cogunt vos circumcídi, tantum ut Crucis Christi persecutiónem non patiántur. Neque enim qui circumcidúntur, legem custódiunt: sed volunt vos circumcídi, ut in carne vestra gloriéntur.",
+   "3": "Mihi autem absit gloriári, nisi in Cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifíxus est, et ego mundo. In Christo enim Jesu neque circumcísio áliquid valet, neque præpútium, sed nova creatúra. Et quicúmque hanc régulam secúti fúerint, pax super illos, et misericórdia, et super Israel Dei. De cétero nemo mihi moléstus sit: ego enim stígmata Dómini Jesu in córpore meo porto. Grátia Dómini nostri Jesu Christi, cum spíritu vestro, fratres, amen.",
+   "4": "Franciscus, de vallis Spoletánæ pártibus civitáte Assísii trahens oríginem, primúmque Joánnes vocátus a matre, dehinc Francíscus a patre, vocatiónis quidem patérnæ vocábulum ténuit, sed et rem matérni nóminis non relíquit. Licet enim inter vanos fúerit hóminum fílios juveníli ætáte nutrítus in vanis, et post aliquálem litterárum notítiam, lucratívis mercatiónum deputátus negótiis: supérno tamen sibi assisténte præsídio, nec inter lascívos júvenes post carnis petulántiam ábiit, nec inter cúpidos mercatóres sperávit in pecúnia et thesáuris. Inerat namque júvenis Francísci præcórdiis divínitus índita, cum lenitáte mansuetúdinis, quædam ad páuperes miserátio liberális: quæ secum ab infántia crescens, tanta cor illíus benignitáte repléverat, ut jam Evangélii non surdus audítor, omni propóneret se peténti tribúere, máxime si divínum allegáret amórem. In ipso namque juventútis flore, firma se Dómino sponsióne constríngens, quod nunquam (si possibílitas áfforet) peténtibus pro amóre Dómini se negáret: dum promíssum tam nóbile usque ad mortem serváre non déstitit, ad copiosióra in Deum dilectiónis et grátiæ increménta pervénit.",
+   "5": "Verum licet huic júgiter in corde ipsíus divíni amóris vigéret ignículus: ignorábat adhuc adoléscens, curis terrénis implícitus, cæléstis allocutiónis arcánum: donec facta manu Dómini super eum, et castigátus fuit extérius prolíxi languóris gravédine, et clarificátus intérius sancti Spíritus unctióne. Corpóreis póstmodum víribus utcúmque resúmptis, ménteque mutáta in mélius, cum mílitem quemdam, nóbilem quidem génere sed ínopem rebus, óbvium insperáto habuísset occúrsu: generósi Regis et páuperis Christi memor efféctus, tanta fuit erga virum pietáte permótus, ut decéntia, quæ sibi de novo paráverat, induménta depóneret, illúmque prótinus, se nudáto, vestíret. Nocte vero sequénti, cum se sopóri dedísset, palátium spatiósum et magnum, cum militáribus armis Crucis signáculo insignítis, is, pro cujus amóre míliti egéno subvénerat, dignatíva sibi revelatióne monstrávit: necnon visa ómnia sua fore militúmque suórum, si Crucis Christi vexíllum constánter assúmeret, sub asseveratiónis certitúdine repromísit.",
+   "6": "Ex tunc a públicæ negotiatiónis tumúltu se súbtrahens, solitária loca quærébat amíca mæróribus. In quibus cum gemítibus inenarrabílibus incessánter inténderet, post longam precum instántiam, qua sibi perfectiónis sémitam a Dómino postulábat osténdi, ad votum exaudíri proméruit. Una quippe diérum, dum sic sequestrátus oráret, appáruit ei Christus Jesus véluti cruci confíxus, eídem tam efficáciter íngerens Evangélicum illud, Qui vult veníre post me ábneget semetípsum et tollat crucem suam et sequátur me, ut mentem ipsíus intrínsecus et incéndio dilectiónis adúreret, et absínthio compassiónis impléret. Nam et ad præmíssæ visiónis contúitum liquefácta est ánima ejus, et memória Passiónis Christi viscéribus cordis ipsíus ádeo impréssa medúllitus: ut et Crucifíxi plagas óculis mentis intérius quasi júgiter cérneret, et vix extérius a lacrimósis gemítibus continéri valéret.",
+   "7": "Confiteor tibi, hic signíficat, Grátias ago tibi. Grátias ago, inquit, quia abscondísti hæc a sapiéntibus et prudéntibus. Sapiéntes autem hic vocat Scribas et Pharisæos. Hæc porro dicit, ut discípulos alacrióres reddat, et osténdat quanta consecúti sint piscatóres, a quibus illi omnes excidérunt. Cum vero Sapiéntes vocat illos, non de vera et laudábili sapiéntia lóquitur, sed de illa, quam videbántur ex gravitáte consecúti: idcírco non dixit, Revelásti stultis, sed, Párvulis, sincéris scílicet, ac simplícibus; ostendítque illos, non solum quod digni non essent, sed jure étiam hæc non esse adéptos. Nosque per ómnia docet ut a supérbia fugiámus, sed simplicitátem sectémur. Deínde cum per ea, quæ díxerat, ipsis desidérium indidísset, suámque ineffábilem poténtiam demonstrásset: tunc vocávit illos dicens: Veníte ad me omnes, qui laborátis et oneráti estis, et ego refíciam vos.",
+   "8": "Venite, non ut pœnas éxpetam, sed ut peccáta solvam: veníte, non quod glória vestra égeam, sed quod salútem vestram sítiam. Ego, inquit, refíciam vos. Non ait, Salvos fáciam: sed quod multo magis est, In omni quiéte constítuam. Tóllite jugum meum super vos, et díscite a me quia mitis sum et húmilis corde: et inveniétis réquiem animábus vestris. Jugum enim meum suáve est, et onus meum leve. Ne timeátis, inquit, cum Jugum audítis: suáve quippe est. Ne formidétis quia dixi, Onus: leve quippe est. Et quómodo supra dixit, Angústa est porta, et arcta via? Nempe si segnis sis, si remíssus; at si supra dicta perféceris, leve erit onus: idcírco nunc illud hujúsmodi esse dixit. Quómodo autem id perfícitur? Si fúeris húmilis, mansuétus et modéstus.",
+   "9": "Jugum enim meum suáve est, et onus meum leve. Ita et Paulus suádet dicens: Momentáneum et leve tribulatiónis mire et supra modum ætérnum glóriæ pondus operátur. Et quómodo leve est onus, ínquies, cum dicat, Nisi quis ódio habúerit patrem et matrem; et, Qui non tollit crucem suam, et séquitur me, non est me dignus; et, Qui non renúntiat ómnibus, quæ póssidet, non potest meus esse discípulus: cum júbeat ipsam quoque ánimam ódio habére? Te Paulus dóceat, dicens: Quis nos separábit a caritáte Christi? Tribulátio, an angústia, an persecútio, an fames, an núditas, an perículum, an gládius? Et, Non sunt condígnæ passiónes hujus témporis ad futúram glóriam, quæ revelábitur in nobis. Dóceant te qui a conséssu Judæórum post mille vérbera redíbant gaudéntes, quia digni hábiti fúerant pro nómine Christi contuméliam pati."
+  },
+  "resp": {
+   "1": [
+    "Francíscus ut in públicum cessat negotiári, in agrum mox Domínicum secédit meditári:",
+    "Invéntum evangélicum thesáurum vult mercári.",
+    [
+     "Deum quid agat únicum consúltans, audit cælicum insígne sibi dari."
+    ],
+    [
+     "Invéntum.",
+     false
+    ]
+   ],
+   "2": [
+    "In Dei fervens ópere, statim ut sua véndidit, paupéribus impéndere pecúniam inténdit:",
+    "Quæ gravi suo póndere cor líberum offéndit.",
+    [
+     "Quam formidánte páupere Presbytero recípere, abjéctam vilipéndit."
+    ],
+    [
+     "Quæ gravi.",
+     false
+    ]
+   ],
+   "3": [
+    "Dum pater hunc perséquitur, latens dat locum iræ; constánter post aggréditur in públicum prodíre:",
+    "Squalénti vultu cérnitur, putátur insaníre.",
+    [
+     "Luto, saxis impétitur: sed pátiens Vir nítitur, ut surdus pertransíre."
+    ],
+    [
+     "Squalénti vultu cérnitur.",
+     "Squalénti vultu cérnitur."
+    ]
+   ],
+   "4": [
+    "Dum seminúdo córpore laudes decántat gállice zelátor novæ legis, latrónibus in némore",
+    "Respóndet sic prophétice: Præco sum magni Regis.",
+    [
+     "Audit in nivis frígore projéctus: Jace rústice, futúrus pastor gregis."
+    ],
+    [
+     "Respóndet.",
+     false
+    ]
+   ],
+   "5": [
+    "Amícum quærit prístinum, qui spretum in cœnóbio tunícula contéxit: contémptu gaudens hóminum",
+    "Leprósis fit obséquio, quos ántea despéxit.",
+    [
+     "Sub typo trium Ordinum, tres, nutu Dei prævio, ecclésias eréxit."
+    ],
+    [
+     "Leprósis fit obséquio.",
+     false
+    ]
+   ],
+   "6": [
+    "Audit in Evangélio quæ suis Christus lóquitur ad prædicándum missis: Hoc, inquit, est quod cúpio:",
+    "Lætánter his innítitur memóriæ commíssis.",
+    [
+     "Non utens virga, cálceo, nec pera, fune cíngitur, duplícibus dimíssis."
+    ],
+    [
+     "Lætánter his innítitur.",
+     "Lætánter his innítitur."
+    ]
+   ],
+   "7": [
+    "Carnis spicam contémptus área Francíscus terens, calcans térrea,",
+    "Granum purum, excússa pálea, Summi Regis intrat in hórrea.",
+    [
+     "Vivo Pani morte junctus, vita vivit vita functus."
+    ],
+    [
+     "Granum purum.",
+     false
+    ]
+   ],
+   "8": [
+    "De paupertátis hórreo sanctus Francíscus sátiat turbam Christi famélicam, in via ne defíciat:",
+    "Iter pandit ad glóriam, et vitæ viam ámpliat.",
+    [
+     "Pro paupertátis cópia regnat dives in Pátria, reges sibi substítuens, quos hic ditat inópia."
+    ],
+    [
+     "Iter pandit ad glóriam.",
+     false
+    ]
+   ],
+   "9": [
+    "Mihi absit gloriári, nisi in Cruce Dómini nostri Jesu Christi:",
+    "Per quem mihi mundus crucifíxus est, et ego mundo.",
+    [
+     "Ego enim stígmata Dómini Jesu in córpore meo porto."
+    ],
+    [
+     "Per quem mihi mundus.",
+     "Per quem mihi mundus."
+    ]
+   ]
+  },
+  "gospel7": "In illo témpore: Respóndens Jesus dixit: Confíteor tibi, Pater, Dómine cæli et terræ, quia abscondísti hæc a sapiéntibus, et prudéntibus, et revelásti ea párvulis. Et réliqua.",
+  "homily7": "Homilía sancti Joánnis Chrysóstomi. (Quæ est 38. alias 39. in Matth. sup. hoc Evang.)",
+  "al": [
+   "Ora pro nobis beáte Pater Francísce.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Sanctus Francíscus, præviis oratiónum stúdiis quid fáciat instrúctus, non sibi soli vívere, sed áliis profícere vult Dei zelo ductus.",
+   "Hic prædicándo círcuit, et quem non homo dócuit, fit doctis in stupórem: virtútum verba lóquitur, novúmque nova séquitur milítia ductórem.",
+   "Tres Ordines hic órdinat: primúmque Fratrum nóminat Minórum: pauperúmque fit Dominárum médius: sed Pœniténtum tértius sexum capit utrúmque.",
+   "Doctus doctríce grátia, doctus experiéntia quæ sunt perfectiónis: hæc fratres docet ómnia, tam factis quam frequéntia melliflui sermónis.",
+   "Laudans laudáre mónuit, laus illi semper ádfuit, laus, inquam, Salvatóris: invítat aves, béstias et creatúras álias ad laudem Conditóris."
+  ],
+  "laud.cap": [
+   "Galat. 6.",
+   "Fratres, Mihi autem absit gloriári, nisi in Cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifíxus est, et ego mundo."
+  ],
+  "laud.hymn": [
+   "Plaude turba paupércula, / Patre ditáta páupere: / Laudis propína pócula / Sacro depréssa úbere.",
+   "Hic simplex, rectus, húmilis, / Pacis cultor amábilis, / Lumen in vase fíctili / Ardens, lucens in frágili,",
+   "Vili contéctus tégmine, / Sancto caléscens Flámine, / Inter cæli charísmata / Christi recépit stígmata.",
+   "Carnem mundúmque cónterens, / Hostes malígnos próterens, / Auream victor méruit / Auréolam dum dócuit.",
+   "Pauper, nudus egréditur, / Cælum dives ingréditur: / Spargit virtútum múnera, / Ægris proflígat vúlnera.",
+   "Verorum Pater páuperum, / Nos páuperes fac spíritu: / Consórtes redde súperum / Eréptos ab intéritu.",
+   "Patri, Nato, Paráclito / Decus, honor et glória: / Sancti sint hujus mérito / Nobis ætérna gáudia. Amen."
+  ],
+  "laud.hymn_rubric": "¶ Infra Octavam SS. Rosarii, ante ultimam Stropham. Patri, Nato., dicatur: Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+  "laud.vr": [
+   "Cor meum et caro mea.",
+   "Exsultavérunt in Deum vivum."
+  ],
+  "laud.bened": "O Martyr desidério Francísce, quanto stúdio compátiens hunc séqueris, quem passum libro réperis quem aperuísti! Tu cóntuens in áere Seraph in cruce pósitum, ex tunc in palmis, látere et pédibus effígiem fers plagárum Christi. Tu gregi tuo próvide, qui post felícem tránsitum, diræ prius et lívidæ, glorificátæ spéciem carnis prætendísti.",
+  "tert": {
+   "rubric": "Capitulum Fratres, Mihi autem. ut in Laudibus.",
+   "rb": [
+    "Pósuit me sibi quasi in signum, * Allelúia, allelúia. Pósuit me. V. Circúmdedit me lánceis suis. Allelúia. Glória. Pósuit me."
+   ],
+   "vr": [
+    "Sagíttæ tuæ infíxæ sunt mihi.",
+    "Et confirmásti super me manum tuam."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Galat. 6.",
+    "Et quicúmque hanc régulam secúti fúerint, pax super illos, et misericórdia, et super Israel Dei."
+   ],
+   "rb": [
+    "Sagíttæ tuæ infíxæ sunt mihi, * Allelúia, allelúia. Sagíttæ. V. Et confirmásti super me manum tuam. Allelúia. Glória. Sagíttæ."
+   ],
+   "vr": [
+    "Manus meæ stillavérunt myrrham.",
+    "Et dígiti mei pleni myrrha probatíssima."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Galat. 6.",
+    "De cétero nemo mihi moléstus sit: ego enim stígmata Dómini Jesu in córpore meo porto. Grátia Dómini nostri Jesu Christi cum spíritu vestro fratres, amen."
+   ],
+   "rb": [
+    "Manus meæ stillavérunt myrrham, * Allelúia, allelúia. Manus meæ. V. Et dígiti mei pleni myrrha probatíssima. Allelúia. Glória. Manus meæ."
+   ],
+   "vr": [
+    "Cor meum et caro mea.",
+    "Exsultavérunt in Deum vivum."
+   ]
+  },
+  "v2.rubric": "Psalmus Dixit Dóminus. cum ceteris de Communi unius Confessoris, pag. 76*. Capitulum Fratres, Mihi autem. ut in Laudibus.",
+  "v2.ant": "Sanctus Francíscus, præviis oratiónum stúdiis quid fáciat instrúctus, non sibi soli vívere, sed áliis profícere vult Dei zelo ductus.",
+  "v2.hymn": [
+   "Decus morum, dux Minórum / Francíscus, tenens præmium, / In te vite datur vitæ, / Christe Redémptor ómnium.",
+   "Plaudat frater, regnat Pater / Concívis cæli cívibus: / Cedat fletus, psallat cœtus, / Exsúltet cælum láudibus.",
+   "Demptum solo, datum polo / Signórum probant ópera: / Ergo vivit, nam adívit / Ætérna Christi múnera.",
+   "Pro terrénis votis plenis / Repórtat dona glóriæ: / Quem decóras, quem honóras, / Summæ Deus cleméntiæ.",
+   "Hunc sequántur, huic jungántur / Qui ex Ægypto éxeunt: / In quo duce, clara luce / Vexílla Regis pródeunt.",
+   "Regis signum ducem dignum / Insígnit manu, látere: / Lux accédit, nox recédit, / Jam lucis orto sídere.",
+   "Est dux fidus, clarum sidus, / Ducit, relúcet, dévia / Devitándo, demonstrándo / Beáta nobis gáudia.",
+   "Mina gregem dux ad Regem, / Collísor hostis cállidi: / Nos condúcas et indúcas / Ad cenam Agni próvidi. Amen."
+  ],
+  "v2.vr": [
+   "Ora pro nobis beáte Pater Francísce.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v2.magn": "O Virum mirábilem in signis et prodígiis, languóres cum dæmóniis quóslibet pelléntem! Dat aurem suis ávium prædicans silvéstrium verbis intendéntem. O vitam laudábilem, qua fidem sic magníficat, sed et multos vivíficat mórtuos defúnctus! Francísce nos cæléstium fac consórtes cívium, quibus es conjúnctus.",
+  "octave_days": {
+   "_rubric": "PER OCT. S. P. FRANCISCI. Ad Memoriam in Laudibus Aña. Sancte Francísce própera, veni Pater, accélera ad pópulum, qui prémitur et téritur sub ónere, pálea, luto, látere: et sepúlto Ægyptio sub sábulo, nos líbera, carnis exstíncto vítio. ℣. Cor meum et caro mea. ℟. Exsultavérunt in Deum vivum. Oratio Deus, qui Ecclésiam tuam., ut supra in ij. Vesperis Festi. Ad Memoriam in Vesperis Aña. Salve sancte Pater, pátriæ lux, forma Minórum, virtútis spéculum, recti via, régula morum: carnis ab exsílio duc nos ad regna polórum. ℣. Ora pro nobis beáte Pater Francísce. ℟. Ut digni efficiámur promissiónibus Christi. Oratio Deus, qui Ecclésiam tuam., ut supra.",
+   "lesson3_infra_octavam": {
+    "rubric": "¶ Si propter translationem, contigerit fieri Officium de S. Francisco infra Octavam ejusdem, Lectio iij. in Nocturno erit sequens.",
+    "text": "Insignis sectátor crucifíxi Jesu vir Dei Francíscus a suæ conversiónis primórdiis tanta disciplínæ rigiditáte carnem crucifigébat cum vítiis, motúsque sensuáles tam stricta frenábat modéstiæ lege, ut vix necessária súmeret sustentatióni natúræ. Nam cocta cibária sanitátis témpore vix admittébat, et raro; admíssa vero, aut commistióne cíneris intérdum faciébat amára, aut áquei superinfusióne liquóris ut plúrimum reddébat insípida. Quam vero districtam in potu parcitátem serváverit, carnem suam a vino ábstrahens, ut transférret ánimam ad sapiéntiæ lucem, hinc líquido valémus advértere, quod et de aqua frígida, cum sitis æstuábat ardóre, vix audébat ad sufficiéntiam bíbere. Nuda humus, ut sæpius, lectus erat lassáto corpúsculo: cervícal, lapis vel lignum; vestísque simplex, rugósa et híspida, teguméntum: pro eo quod experiéntia certa didícerat, hostes malígnos duris et ásperis in fugam convérti; delicátis autem et móllibus ad tentándum fórtius animári."
+   }
+  },
+  "note": "Read from the page images v2 pdf 936-945 L. Rubrics (verbatim): I Vespers 'Super Psalmos Aña. Francíscus … Psalmus Laudáte púeri. cum ceteris, pag. 145.'; hymn rubrics for the Octave of the Rosary in v1.hymn_rubric, mat.hymn_rubric, laud.hymn_rubric; Matins I Nocturn after the first antiphon 'Psalmi de Communi unius Confessoris, pag. 68* et sequentibus.' (the psalms of all three Nocturns de Communi); Lauds 'AD LAUDES ET PER HORAS ANTIPHONÆ.', first antiphon followed by 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'; Ad Tertiam 'Capitulum Fratres, Mihi autem. ut in Laudibus.'; II Vespers in v2.rubric. The oratio is printed at I Vespers, Lauds and II Vespers (ends 'Per.'). rubrics_before = the rubric at the foot of B. Joannis Massias (pdf 936 R) on 4 Oct falling on a Sunday. octave_days holds the Per Octavam memorials and the alternative lesson iij when the feast is kept within its octave by transfer. Printed as on the page: v1.cap/laud.cap 'Fratres, Mihi autem' (capital M after comma); lesson j 'exístimat'; lesson iij ends 'fratres, amen.' followed by 'Tu autem Dómine….' (printed); lesson iv 'áfforet' and '(si possibílitas áfforet)'; lesson v begins 'Verum' and the page break gives 'etcastigátus' run together (separated); v2.hymn strophe 1 'In te vite datur vitæ' ('vite' as printed); Benedictus antiphon 'aperuísti!'; laud ant 5 'invítat'; laud ant 4 'melliflui' (fl ligature, unaccented); R. j short repeat '— Invéntum.'; hymn first words in small capitals written unaccented ('Proles', 'Spoliatis', 'Assumptus', 'Fac', 'Legi', 'Dum', 'Domum', 'Maria', 'Gloria', 'In', 'Franciscus' (Matins hymn strophe 2), 'Metit', 'Hic', 'Linguæ', 'Vita', 'Summi', 'De', 'Plaude', 'Vili', 'Carnem', 'Pauper', 'Verorum', 'Patri', 'Decus', 'Plaudat', 'Demptum', 'Pro', 'Hunc', 'Regis', 'Est', 'Mina'); lesson first words 'Si', 'Nolite', 'Mihi', 'Franciscus', 'Verum', 'Ex', 'Confiteor', 'Venite', 'Jugum', 'Insignis' small capitals (unaccented).",
+  "not_ok": []
+ },
+ "Octava S. P. N. Francísci": {
+  "pages": "v2 pdf 945-948 (book pp. 863-866)",
+  "title": "IN OCTAVA S. P. N. FRANCISCI. SOLEMNE.",
+  "rubrics": [
+   "AD I. VESPERAS. ¶ Si Octava S. P. N. Francisci primas Vesperas a Capitulo habuerit, Capitulum, Hymnus, ℣., Antiphona ad Magnificat et Oratio dicantur ut in primis Vesperis Festi, pag. 854.",
+   "AD MATUTINUM. Invitatorium et Hymnus ut in Festo, pag. 855.",
+   "¶ Quæ in tribus Nocturnis hic posita non sunt fiant ut in Festo.",
+   "IN I. NOCTURNO. Lectiones de Scriptura currente.",
+   "IN III. NOCTURNO. Homilia Dominicæ præcedentis.",
+   "¶ Si vero jam lecta fuerit, dicantur sequentes Lectiones.",
+   "AD LAUDES HORAS ET II. VESPERAS. Omnia ut in Festo, servato modo Octavæ diei Solemnis."
+  ],
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Sanctus Francíscus tránsitum suum longe ante præscívit: diéque óbitus imminénte, dixit frátribus, sui córporis tabernáculum deponéndum in próximo, quemádmodum demonstrátum sibi fúerat a Christo. Biénnio ítaque ab impressióne sacrórum Stígmatum, anno vidélicet a sua conversióne vigésimo, ad sanctam Maríam de Portiúncula se deférri popóscit: ut ubi, per Vírginem Matrem Dei, spíritum concéperat perfectiónis et grátiæ, ibídem mortis solúto débito, ad bravíum perveníret retributiónis ætérnæ. Perdúctus autem ad locum præfátum, ut veritátis exémplo monstráret quod nihil erat ei commúne cum mundo, in illa infirmitáte tam gravi super nudam humum se totum nudátum depósuit: quátenus hora illa extréma, in qua póterat adhuc hostis irásci, nudus luctarétur cum nudo. Décubans sic in terra et púlvere nudátus athléta, manu sinistra dextri láteris vulnus, ne viderétur, obtéxit: faciéque seréna sólito more leváta in cælum, inténdens illi glóriæ totus, magnificáre cœpit Altíssimum, pro eo quod expedítus ab ómnibus, liber jam transíret ad ipsum.",
+   "5": "Hora dénique sui tránsitus jam instánte, omnes fratres exsisténtes in loco ad se fecit vocári, et eos consolatiónis verbis pro sua morte demúlcens, patérno afféctu ad divínum est hortátus amórem. Possessiónem quoque paupertátis et pacis hereditária ipsis successióne relínquens et legans, ut se ad ætérna proténderent, ac contra mundi hujus munírent perícula, vigilánter admónuit: et ad crucifíxi Jesu perfécte sectánda vestígia, omni, qua pótuit, efficácia sermónis indúxit. Circumsedéntibus vero fíliis coram páuperum Patriárcha, cujus jam caligáverant óculi, non senectúte, sed lácrimis, Vir sanctus, cæcútiens et morti jam próximus, exténdit super eos manus in modum crucis bráchiis cancellátis, pro eo quod hoc signum semper amábat: et ómnibus frátribus, tam præséntibus quam abséntibus, in Crucifíxi virtúte ac nómine benedíxit.",
+   "6": "Post hæc Evangélium secúndum Joánnem ab illo loco, Ante diem festum Paschæ, sibi legi popóscit, ut in eo vocem Dilécti pulsántis audíret, a quo solus eum jam páries carnis disjungébat. Tandem cunctis in eum complétis mystériis, orans et psallens, Vir beátus obdormívit in Dómino, et ánima illa sanctíssima, carne solúta, in ætérnæ claritátis abyssum absórpta est. Ipsa tunc hora unus ex frátribus et discípulis ejus, vir útique sanctitáte famósus, ánimam illam felícem conspéxit, sub spécie stellæ præfúlgidæ, cándida subvéctam nubécula, super aquas multas in cælum trámite recto conscéndere: útpote quæ consciéntiæ nitóre candéscens et meritórum prærogatíva refúlgens, tam efficáciter sursum ferebátur affluéntia gratiárum, et deiformitáte virtútum, ut a visióne cæléstis lucis et glóriæ nec módicum retardári valéret."
+  },
+  "resp": {
+   "4": [
+    "Dum seminúdo córpore laudes decántat gállice zelátor novæ legis, latrónibus in némore",
+    "Respóndet sic prophétice: Præco sum magni Regis.",
+    [
+     "Audit in nivis frígore projéctus: Jace rústice, futúrus pastor gregis."
+    ],
+    [
+     "Respóndet sic prophétice.",
+     false
+    ]
+   ],
+   "5": [
+    "Amícum quærit prístinum, qui spretum in cœnóbio tunícula contéxit: contémptu gaudens hóminum",
+    "Leprósis fit obséquio, quos ántea despéxit.",
+    [
+     "Sub typo trium Ordinum, tres, nutu Dei prævio, ecclésias eréxit."
+    ],
+    [
+     "Leprósis fit obséquio.",
+     false
+    ]
+   ],
+   "6": [
+    "Audit in Evangélio quæ suis Christus lóquitur ad prædicándum missis. Hoc, inquit, est quod cúpio:",
+    "Lætánter his innítitur memóriæ commíssis.",
+    [
+     "Non utens virga, cálceo, nec pera, fune cíngitur, duplícibus dimíssis."
+    ],
+    [
+     "Lætánter his innítitur.",
+     "Lætánter his innítitur."
+    ]
+   ]
+  },
+  "homily_alt": {
+   "gospel7": "In illo témpore: Respóndens Jesus dixit: Confíteor tibi Pater, Dómine cæli et terræ, quia abscondísti hæc a sapiéntibus et prudéntibus, et revelásti ea párvulis. Et réliqua.",
+   "homily7": "Homilía sancti Augustíni Epíscopi. (Serm. 12. de Verbis Apostoli, cap. 7. et cap. 8.)",
+   "lessons": {
+    "7": "Discite a me, inquit, quóniam mitis sum et húmilis corde. Quid tamen fecit propter te? Semetípsum exinanívit formam servi accípiens, in similitúdinem hóminum factus, et hábitu invéntus ut homo. Ecce propter te Deus factus est homo: et non te vis agnóscere, cum sis homo? Ecce propter te Deus factus est homo sine peccáto: et non vis te agnóscere cum peccáto, ut vénias ad illum, qui ait, Veníte ad me omnes, qui laborátis, et oneráti estis, et ego vos refíciam?",
+    "8": "Tollite jugum meum super vos. Tulísti hoc jugum? Tulísti? Sentis te habére sessórem? Tulísti hoc jugum? Dicis, Tuli. Sentis te habére sessórem? Sentis te habére rectórem? Séntio, inquis. Illi ergo dic: Gressus meos dírige secúndum verbum tuum. Regit te sub jugo suo et sub sárcina sua. Ut enim sárcina ejus sit tibi levis et jugum ejus suáve: ille tibi amórem inspirávit. Amánti suáve est, non amánti durum est. Amánti suáve est: Dóminus dedit suavitátem.",
+    "9": "An forte, quia venísti áudiens, Veníte ad me: hoc ipsum tibi arrogáre conténdis, quia venísti? Ecce, inquis, veni ad illum arbítrio meo, voluntáte mea. Quia veni, réficit me; quia veni, jugum suum impónit mihi suáve; quia dat amórem, sárcinam suam levem impónit mihi amánti et diligénti. Hæc ómnia fecit in me; sed quia veni ad eum. Ergo hoc sapis, quia venísti: tu tibi hoc præstitísti? Quid enim habes, quod non accepísti? Quómodo venísti? Credéndo venísti, sed nondum pervenísti. Adhuc in via sumus. Vénimus, sed nondum pervénimus. Vis nosse quia et hoc præstitum est tibi? Ipsum audi vocántem: Nemo venit ad me, nisi Pater, qui misit me, tráxerit eum."
+   },
+   "resp": {
+    "7": [
+     "Carnis spicam contémptus área Francíscus terens, calcans térrea,",
+     "Granum purum, excússa pálea, Summi Regis intrat in hórrea.",
+     [
+      "Vivo Pani morte junctus, vita vivit vita functus."
+     ],
+     [
+      "Granum purum.",
+      false
+     ]
+    ],
+    "8": [
+     "De paupertátis hórreo sanctus Francíscus sátiat turbam Christi famélicam, in via ne defíciat:",
+     "Iter pandit ad glóriam, et vitæ viam ámpliat.",
+     [
+      "Pro paupertátis cópia regnat dives in Pátria, reges sibi substítuens, quos hic ditat inópia."
+     ],
+     [
+      "Iter pandit ad glóriam.",
+      false
+     ]
+    ],
+    "9": [
+     "Mihi absit gloriári, nisi in Cruce Dómini nostri Jesu Christi:",
+     "Per quem mihi mundus crucifíxus est, et ego mundo.",
+     [
+      "Ego enim stígmata Dómini Jesu in córpore meo porto."
+     ],
+     [
+      "Per quem mihi.",
+      "Per quem mihi."
+     ]
+    ]
+   }
+  },
+  "al": [
+   "Ora pro nobis beáte Pater Francísce.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "note": "Read from the page images. Everything not printed here is as on the feast (key 'S. P. N. Francísci Conf.'). The III Nocturn is the homily of the preceding Sunday; homily_alt holds the lessons vij-ix (St Augustine) with their responsories, said only if that homily was already read. Printed as on the page: R. iv short repeat '— Respóndet sic prophétice.'; R. vj 'missis. Hoc, inquit,' (full stop; the feast has a colon); gospel 'Confíteor tibi Pater,' (no comma before Pater, unlike the feast); 'Sanctus', 'Hora', 'Post', 'Discite', 'Tollite', 'An' small capitals.",
+  "not_ok": []
  }
 }
