@@ -1985,6 +1985,136 @@
     }
    },
    "note": "pdf 632-633 print for Saturday only the Nocturn (antiphon, psalms, versicle, three lessons, responsories) and the Vespers rubric; the rest is in the general block stored in pent40. As printed: psalm 96 page number reads 'pag. 1c6.' with a broken 0, written 106; 'Bénedic' with the accent on B; Lectio j 'spíritus' lower case (the wind), then 'Spíritu sancto'; Lectio ij 'natióne' with a faint but present accent; Lectio iij 'Hancfidem' printed without a space, written 'Hanc fidem'. Resp. iij here repeats only one 'Allelúia.' after Glória, while Friday's Resp. iij repeats 'Allelúia, allelúia.'. Drop-cap words Et, Erant, Quod in small capitals."
+  },
+  "pent43": {
+   "pages": "v1 pdf 635 (book p. 549)",
+   "title": "Feria Secunda.",
+   "mat": {
+    "nant": "Dóminus in templo sancto suo, Dóminus in cælo, allelúia.",
+    "psalms_rubric": "Psalmi, ℣. et ℟℟. sicut in die Ascensionis, pag. 538. et pag. 539.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Joánnis Chrysóstomi. (Serm. 2. de Ascens. Domini.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Stans autem Petrus cum Undecim levávit vocem suam, et locútus est eis: Viri Judæi, et qui habitátis Jerúsalem univérsi, hoc vobis notum sit, et áuribus percípite verba mea. Non enim, sicut vos æstimátis, hi ébrii sunt, cum sit hora diéi tértia: sed hoc est, quod dictum est per Prophétam Joel: Et erit in novíssimis diébus (dicit Dóminus), effúndam de Spíritu meo super omnem carnem, et prophetábunt fílii vestri, et fíliæ vestræ, et júvenes vestri visiónes vidébunt, et senióres vestri sómnia somniábunt.",
+     "2": "Et quidem super servos meos, et super ancíllas meas in diébus illis effúndam de Spíritu meo, et prophetábunt: et dabo prodígia in cælo sursum, et signa in terra deórsum, sánguinem, et ignem, et vapórem fumi. Sol convertétur in ténebras, et luna in sánguinem, ántequam véniat dies Dómini magnus, et maniféstus. Et erit: omnis, quicúmque invocáverit nomen Dómini, salvus erit.",
+     "3": "Christus ascéndens in cælum, nostræ natúræ primítias óbtulit Patri, et oblátum donum mirátus est Pater, quod et tanta dígnitas offerébat, et quod offerebátur, nulla mácula fœdabátur. Nam et suis mánibus suscépit oblátum, et suæ sedis fecit esse partícipem; et quod plus est, ad partem suæ déxteræ collocávit. Cognóscimus quis est ille, qui audívit, Sede ad déxteram meam: quæ natúra est, cui Deus dixit, Esto meæ párticeps sedis. Illa natúra est, quæ audívit, Terra es, et in terram ibis."
+    }
+   },
+   "note": "pdf 635 prints for Monday only the Nocturn antiphon, a rubric sending psalms, versicle and responsories to the Feast (pag. 538-539), and the three lessons; the rest is in the general block stored in pent40. Drop-cap words Stans, Et, Christus in small capitals. As printed: 'Undecim' with a capital U."
+  },
+  "pent44": {
+   "pages": "v1 pdf 635-636 (book p. 549-550)",
+   "title": "Feria Tertia.",
+   "mat": {
+    "nant": "Exaltábo te Dómine quóniam suscepísti me, allelúia.",
+    "psalms_rubric": "Psalmi, ℣. et ℟℟. sicut in præcedenti Feria vj. pag. 545.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Leónis Papæ. (Serm. 1. de Ascens.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Compuncti sunt corde (Judæi) et dixérunt ad Petrum, et ad réliquos Apóstolos: Quid faciémus, viri fratres? Petrus vero ad illos: Pœniténtiam (inquit) ágite, et baptizétur unusquísque vestrum in nómine Jesu Christi in remissiónem peccatórum vestrórum: et accipiétis donum Spíritus sancti. Vobis enim est repromíssio, et fíliis vestris, et ómnibus, qui longe sunt, quoscúmque advocáverit Dóminus Deus noster.",
+     "2": "Aliis étiam verbis plúrimis testificátus est, et exhortabátur eos, dicens: Salvámini a generatióne ista prava. Qui ergo recepérunt sermónem ejus, baptizáti sunt: et appósitæ sunt in die illa ánimæ círciter tria míllia. Erant autem perseverántes in doctrína Apostolórum, et communicatióne fractiónis panis, et oratiónibus. Fiébat autem omni ánimæ timor: multa quoque prodígia, et signa per Apóstolos in Jerúsalem fiébant, et metus erat magnus in univérsis.",
+     "3": "Quia ígitur Christi Ascénsio, nostra provéctio est, et quo præcéssit glória cápitis, eo spes vocátur et córporis: dignis, dilectíssimi, exsultémus gáudiis, et pia gratiárum actióne lætémur. Hódie enim non solum Paradísi possessóres firmáti sumus, sed étiam cælórum in Christo supérna penetrávimus: amplióra adépti per ineffábilem Christi grátiam, quam per diáboli amiserámus invídiam. Nam quos viruléntus inimícus primi habitáculi felicitáte dejécit, eos sibi concorporátos Dei Fílius ad déxteram Patris collocávit."
+    }
+   },
+   "note": "pdf 635-636 print for Tuesday only the Nocturn antiphon, a rubric sending psalms, versicle and responsories to Friday (pag. 545, stored in pent40), and the three lessons. Drop-cap words Compuncti, Aliis, Quia in small capitals; capital initial vowels carry no accent in this book. As printed: 'penetrávimus:amplióra' with no space after the colon (written with a space)."
+  },
+  "pent45": {
+   "pages": "v1 pdf 636-637 (book p. 550-551)",
+   "title": "Feria Quarta.",
+   "mat": {
+    "nant": "Dóminus in Sion, allelúia, magnus et excélsus, allelúia.",
+    "psalms_rubric": "Psalmi, ℣. et ℟℟. sicut in præcedenti Sabbato, pag. 546.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Joánnis Chrysóstomi. (Serm. 4. de Cruce.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Petrus autem, et Joánnes ascendébant in templum ad horam oratiónis nonam. Et quidam vir, qui erat claudus ex útero matris suæ, bajulabátur: quem ponébant quotídie ad portam templi, quæ dícitur Speciósa, ut péteret eleemósynam ab introeúntibus in templum. Is cum vidísset Petrum, et Joánnem incipiéntes introíre in templum, rogábat ut eleemósynam acciperet. Intuens autem in eum Petrus cum Joánne, dixit: Réspice in nos. At ille intendébat in eos, sperans se áliquid acceptúrum ab eis.",
+     "2": "Petrus autem dixit: Argéntum et aurum non est mihi: quod autem hábeo, hoc tibi do: In nómine Jesu Christi Nazaréni surge, et ámbula. Et apprehénsa manu ejus déxtera. allevávit eum, et prótinus consolidátæ sunt bases ejus, et plantæ. Et exsíliens stetit, et ambulábat: et intrávit cum illis in templum ámbulans, et exsíliens, et laudans Deum.",
+     "3": "Hodiérna die, dilectíssimi fratres, Deo sumus mira reconciliatióne sociáti. Hodiérna die humánum genus cæléstem misericórdiam meruísse cognóscitur. Hódie vetus illud júrgium dissolútum est. Hódie nobis pax miránda donáta est, quæ nunquam sperabátur posse concédi. Nam quæ spes erat, Deum velle humánæ reconciliári natúræ? Non quia crudélis Dóminus; sed quia cóntumax servus. Vis audíre, quod nostro vítio Deus ad commotiónem provocátus est? Delébo, inquit, hóminem, quem feci, a fácie terræ. In tantum enim genus humánum péssime conversabátur, ut ipsius terræ habitatióne carére sperarétur. Sed nos, qui et terra videbámur indígni, hódie eleváti sumus ad cælum, et cælórum transívimus fines, et ipsa sede regáli decorámur."
+    }
+   },
+   "note": "pdf 636-637 print for Wednesday only the Nocturn antiphon, a rubric sending psalms, versicle and responsories to Saturday (pag. 546, stored in pent41), and the three lessons. Drop-cap words Petrus (twice) and HODIERNA in small capitals; 'Hodiérna' written with the accent the book prints in the next sentence. As printed: Lectio ij 'déxtera. allevávit' with a full stop and a small a (kept); 'acciperet' (see not_ok). A raised dot after 'intrávit' in Lectio ij is a speck and is left out.",
+   "not_ok": [
+    "Lectio j 'acciperet': at 600 dpi the mark over the i looks like a round dot, not an accent, so it is written without one. Please confirm on the page (v1 pdf 636, right column)."
+   ]
+  },
+  "pent46": {
+   "pages": "v1 pdf 637-638 (book p. 551-552)",
+   "title": "In Octava Ascensionis. Solemne.",
+   "v1": {
+    "rubric": "Capitulum, Hymnus, ℣. et Antiphona ad Magnificat ut in primis Vesperis Festi, pag. 537."
+   },
+   "oratio": "Concéde, quæsumus omnípotens Deus: ut qui hodiérna die Unigénitum tuum Redemptórem nostrum ad cælos ascendísse crédimus, ipsi quoque mente in cæléstibus habitémus. Per eúmdem.",
+   "mat": {
+    "invit": "Allelúia, Christum Dóminum ascendéntem in cælum * Veníte adorémus, allelúia.",
+    "hymn_ref": "Hymnus Ætérne Rex altíssime., pag. 537.",
+    "n1_rubric": "IN NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Festo, pag. 538. et pag. 539.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 4.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Augustíni Epíscopi. (Serm. 174. de Tempore.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Loquéntibus (Petro et Joánne) ad pópulum, supervenérunt sacerdótes, et magistrátus templi, et Sadducæi, doléntes quod docérent pópulum, et annuntiárent in Jesu resurrectiónem ex mórtuis: et injecérunt in eos manus, et posuérunt eos in custódiam in crástinum: erat enim jam véspera. Multi autem eórum, qui audierant verbum, credidérunt: et factus est númerus virórum quinque míllia. Factum est autem in crástinum, ut congregaréntur Príncipes eórum, et Senióres, et Scribæ in Jerúsalem. Et Annas Princeps sacerdótum, et Cáiphas, et Joánnes, et Alexánder, et quotquot erant de génere sacerdotáli.",
+     "2": "Et statuéntes eos in médio, interrogábant: In qua virtúte, aut in quo nómine fecístis hoc vos? Tunc replétus Spíritu sancto Petrus, dixit ad eos: Príncipes pópuli, et Senióres audíte: Si nos hódie dijudicámur in benefácto hóminis infírmi, in quo iste salvus factus est, notum sit ómnibus vobis, et omni plebi Israel: quia in nómine Dómini nostri Jesu Christi Nazaréni, quem vos crucifixistis, quem Deus suscitávit a mórtuis, in hoc iste astat coram vobis sanus.",
+     "3": "Hódie, fratres, Dóminus Jesus Christus ascéndit in cælum. Ascéndat cum illo et cor nostrum. Sicut enim ille ascéndit, nec recéssit a nobis: sic et nos cum illo ibi jam sumus; quamvis nondum in córpore nostro factum sit, quod promíttitur nobis. Nam propter unitátem, qua caput nostrum est, et nos corpus ejus, cum ascéndit in cælum, nos ab illo non separámur. In hoc ergo ipsi roborémur: in hoc votis ómnibus æstuémus. Fácile corpus levábitur in alta cælórum, si non premat spíritum sárcina peccatórum."
+    },
+    "resp": {
+     "1": [
+      "Post Passiónem suam per dies quadragínta appárens eis, et loquens de regno Dei, allelúia: et vidéntibus illis elevátus est, allelúia:",
+      "Et nubes suscépit eum ab óculis eórum, allelúia.",
+      [
+       "Et convéscens præcépit eis ab Jerosólymis ne discéderent, sed exspectárent promissiónem Patris."
+      ],
+      [
+       "Et nubes suscépit eum.",
+       false
+      ]
+     ],
+     "2": [
+      "Omnis pulchritúdo Dómini exaltáta est super sídera: spécies ejus in núbibus cæli,",
+      "Et nomen ejus in ætérnum pérmanet, allelúia.",
+      [
+       "A summo cælo egréssio ejus: et occúrsus ejus usque ad summum ejus."
+      ],
+      [
+       "Et nomen ejus.",
+       false
+      ]
+     ],
+     "3": [
+      "Viri Galilæi quid admirámini aspiciéntes in cælum?",
+      "Quemádmodum vidístis eum ascendéntem in cælum, ita véniet, Allelúia, allelúia, allelúia.",
+      [
+       "Cumque intueréntur in cælum eúntem illum, ecce duo viri astitérunt juxta illos in véstibus albis, qui et dixérunt."
+      ],
+      [
+       "Quemádmodum.",
+       "Allelúia, allelúia, allelúia."
+      ]
+     ]
+    },
+    "n3_rubric": "¶ Si Homilia Dominicæ infra Octavam Ascensionis lecta non fuerit, neque Feria sexta subsequenti legi possit, in ipsa die Octava Ascensionis duæ primæ Lectiones de Homilia prædictæ Dominicæ dicantur cum ℟. j. Post Passiónem suam. et ℟. ij. Omnis pulchritúdo., ut pag. 547. notatum est. Tertia vero Lectio sit quæ supra posita est De Sermóne sancti Augustíni Epíscopi, Hódie fratres, Dóminus Jesus Christus. cum ℟. iij. Viri Galilæi., ut supra.",
+    "ante_laudes_vr": [
+     "Ascéndo ad Patrem meum et Patrem vestrum, allelúia.",
+     "Deum meum et Deum vestrum, allelúia."
+    ]
+   },
+   "laud_rubric": "AD LAUDES. Omnia ut in Festo, pag. 540. servato modo diei Octavæ Solemnis.",
+   "pretiosa": {
+    "rubric": "AD PRETIOSA. ¶ Si in Nocturno lecta fuerit Homilia Dominicalis, dicatur sequens Evangelium:",
+    "gospel_head": "Secúndum Joánnem. Cap. 15.",
+    "gospel": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me. Tu autem Dómine."
+   },
+   "note": "pdf 637-638 print I Vespers (references to the Feast and the oration), the Invitatory, the Nocturn (psalms from the Feast), three lessons with responsories, a rubric on the Sunday homily, the Ante Laudes versicle, the Lauds rubric and the Pretiosa gospel. pdf 638 ends after the Pretiosa gospel; anything printed for the Hours and Vespers is on pdf 639, outside the pages I have, so this day may continue there. The oration here prints 'ascendísse' with an accent (the Vespers memoria on pdf 630 has 'ascendisse' without). Drop-cap words CONCEDE, LOQUENTIBUS, Et, HODIE, In in small capitals; 'Concéde', 'Loquéntibus' and 'Hódie' written with the accents the book prints elsewhere (the rubric under Resp. iij prints 'Hódie'). As printed: Lectio j 'audierant' and Lectio ij 'crucifixistis' with plain dots over the i, written without accents; 'audíte' has an accent; Resp. iij 'admirámini aspiciéntes' printed without a space (written with one); in Resp. ij the full repeat is 'Et nomen ejus in ætérnum pérmanet, allelúia.'. The rubric 'duæ primæ Lectiones' refers to the Sunday homily (pent42 in tempora_pasch.json)."
   }
  },
  "hymns": {}
