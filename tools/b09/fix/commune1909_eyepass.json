@@ -3404,6 +3404,124 @@
    "oratio": [],
    "not_ok": [],
    "note": "Starts under a double rule on pdf 1433 (book p. 127*) and ends under a double rule on pdf 1434 (p. 128*), where the Votive Offices begin; the running head of p. 128* already reads 'OFFICIUM S. VINCENTII FERRERII.'. Only the invitatory, the nocturn antiphon, the versicle before Lauds and the Paschal endings of Pia mater et húmilis are printed. No prayer. As printed: the I Vespers rubric has a plain 'R.' with no stroke before 'Fallax grátia.' (14x), kept as 'R.'; the invitatory line is set tight, 'LaudémusDeum', written here with a space. Hymn key 'Pia mater et húmilis (Tempore Paschali)': only what the page prints is stored, the rubric with its cue and the Paschal pairs, which replace the last stanza 'Sit Christe Rex piíssime'; the full hymn is under 'Pia mater et húmilis'. In this printing of the pairs 'Quæsumus Auctor ómnium,' has no comma after Quæsumus; the Resurrection pair has NO comma after 'mórtuis' or 'Spíritu' (7x), while the Ascension pair has 'glória,', 'sídera,' and 'Spíritu,' with commas. First words in small capitals written with their usual accents: Quæsumus, Glória (twice), Tu. Every line checked twice at 4x, doubtful marks at 6-14x."
+  },
+  "Officium S. Vincentii Ferrerii": {
+   "pages": "v1 pdf 1434-1438 (book p. 128*-132*)",
+   "title": "PRIMA FERIA SECUNDA, VEL PRIMA FERIA SEXTA NON IMPEDITA MENSIS. OFFICIUM S. VINCENTII FERRERII.",
+   "rubrics": [
+    "OFFICIA VOTIVA TRIUM LECTIONUM. IN Officiis Votivis (præterquam in Officio quotidiano beatæ Mariæ Virginis) Tempore Paschali addatur suis locis Allelúia., ubi notatum non fuerit; ad Vesperas autem super Psalmos feriales hæc sola dicatur Antiphona: Allelúia.",
+    "¶ Si in Feria secunda de S. Vincentio faciendum fuerit Officium, neutras habebit Vesperas",
+    "¶ Si vero Feria sexta faciendum fuerit, Feria quinta præcedenti dicentur Psalmi feriales cum suis Antiphonis, pag. 135.",
+    "Capitulum Diléctus Deo. et Hymnus Iste Conféssor Dómini sacrátus Sóbrius, castus..., de Communi unius Confessoris.",
+    "¶ Quando hæc Oratio dicitur ad Memoriam, et eam sequitur alia Memoria, sic concludatur: præmiatórem habére mereámur in cælis Christum Dóminum nostrum. ℟. Amen.",
+    "Psalmi novem de Communi unius Confessoris.",
+    "¶ Tempore vero Paschali dicantur tantum tres Psalmi primi Nocturni de eodem Communi.",
+    "¶ Si Feria secunda fuerit, dicatur ante Lectiones ℣. Amávit eum Dóminus et ornávit eum. ℟. Stolam glóriæ índuit eum.",
+    "¶ Si vero Feria sexta fuerit, dicatur ℣. Justum dedúxit Dóminus per vias rectas. ℟. Et osténdit illi regnum Dei.",
+    "Prima et secunda Lectio de Tempore; tertia de his quæ signantur infra, cum his tribus Responsoriis.",
+    "¶ Tempore vero Paschali dicantur tria Responsoria de Communi unius Confessoris ejusdem Temporis.",
+    "Te Deum. dicatur, nisi infra Septuagesimam.",
+    "Ante Laudes ℣. Ora pro nobis beáte Vincénti. ℟. Ut digni efficiámur promissiónibus Christi.",
+    "AD PRETIOSA. Legendum est de Constitutionibus.",
+    "Dicta Nona terminatur hoc Officium.",
+    "Pro tertia Lectione dicatur singulis mensibus una ex his ordine infra posito notatis.",
+    "¶ Quod si in nulla Feria secunda vel sexta mensis possit de S. Vincentio Officium fieri, nec de ipso Memoria aliqua facienda est in tali mense."
+   ],
+   "v1": {
+    "note": "Only when the Office falls on Friday: Feria quinta præcedenti dicentur Psalmi feriales cum suis Antiphonis, pag. 135. On Monday there are no Vespers (neutras habebit Vesperas).",
+    "chap": "Diléctus Deo., de Communi unius Confessoris.",
+    "hymn": "Iste Conféssor Dómini sacrátus Sóbrius, castus..., de Communi unius Confessoris.",
+    "vr": "℣. Ora pro nobis beáte Vincénti. ℟. Ut digni efficiámur promissiónibus Christi.",
+    "mag": "Adsit nobis propítius in hujus vitæ véspere ad Christum nos Vincéntius tuto ferens itínere."
+   },
+   "mat": {
+    "invit": "Regem Confessórum Dóminum * Veníte, adorémus.",
+    "hymn": "Iste Conféssor Dómini sacrátus Sóbrius, castus., ut in Communi unius Confessoris.",
+    "nants": [
+     "Iste Sanctus digne in memóriam vértitur hóminum, qui ad gáudium tránsiit angelórum."
+    ],
+    "nvr": {
+     "Feria secunda": "℣. Amávit eum Dóminus et ornávit eum. ℟. Stolam glóriæ índuit eum.",
+     "Feria sexta": "℣. Justum dedúxit Dóminus per vias rectas. ℟. Et osténdit illi regnum Dei."
+    },
+    "lesson_heads": [
+     "Prima et secunda Lectio de Tempore; tertia de his quæ signantur infra (one for each month)."
+    ],
+    "lessons": {
+     "3 MENSE DECEMBRI": "Lectio iij. Vincéntius honésta stirpe., quæ est prima in secundo Nocturno Festi, die v. Aprilis.",
+     "3 MENSE JANUARIO": "Lectio iij. In apostólico múnere, sancti Vincéntii vitæ tenor hic perpétuus fuit. Quotídie Missam summo mane cum cantu celebrávit, quotídie ad pópulum conciónem hábuit. Inviolábile semper jejúnium, nisi urgens adésset necéssitas, servávit. Sancta et recta consília nulli denegávit. Carnes nunquam comédit, nec vestem líneam índuit. Populórum júrgia sedávit, dissidéntia regna pace compósuit: et cum vestis inconsútilis Ecclésiæ diro schísmate scinderétur,ut unirétur et uníta servarétur plúrimum laborávit. Virtútibus ómnibus cláruit, suósque detractóres et persecutóres, in simplicitáte et humilitáte ámbulans, cum mansuetúdine recépit et ampléxus est.",
+     "3 MENSE FEBRUARIO": "Lectio iij. Per sanctum Vincéntium divína virtus, in confirmatiónem..., quæ est tertia secundi Nocturni in Festo S. Vincentii.",
+     "3 MENSE MARTIO ET MENSE APRILI": "Lectio iij. Evangélico múneri., quæ est tertia in prima die infra Octavam S. Vincentii.",
+     "3 MENSE MAIO": "Lectio iij. Sacri Palátii Apostólici Magíster creátus..., quæ est tertia in secunda die infra Octavam.",
+     "3 MENSE JUNIO": "(Ex Bulla Canonizationis.) Lectio iij. Cum in gravíssimum, ac pene desperátum morbum Avenióne incidísset beátus Vincéntius, insígni miráculo integérrimæ sanitáti a Christo restitútus est. A quo conféstim mandátum accépit, ut per divérsas mundi regiónes verbum Dei omni stúdio prædicáret; jamque imminéntem sæculi finem, et extrémum judícii diem nuntiáret. Labóres ejus apostólicos tanta Deus benedictióne cumulávit, ut supra centum perditórum hóminum míllia ad pœniténtiam, vigínti quinque míllia Judæórum ad Christum, octo míllia Saracenórum ad fidem addúxerit. Hispánis, Aragóniis, Catalánis, Británnis, Gallis, et Italis Evangélium prædicávit. Nactus scílicet illud erat, præ céteris, Spíritus sancti donum, ut vernácula gentis suæ lingua usus, a dissónis natiónibus intelligerétur.",
+     "3 MENSE JULIO": "(Ex Bulla Canonizationis.) Lectio iij. Tanta erat beáti Vincéntii fama virtútis, ut palam ab ómnibus, étiam dum víveret, véluti Sanctus haberétur. Quocúmque ad munus apostólicum obeúndum pérgeret, óbviam ire solébat pópulus, suámque públicis significatiónibus veneratiónem et observántiam profitéri. Hos tamen vir Dei sibi delátos honóres summa ánimi modéstia et humilitáte respuébat. Apud reges ac príncipes plúrima auctoritáte valuit, quam ei non favor, aut grátia, sed apostólica plane libértas conciliávit. Eórum vítia infrácta ánimi fortitúdine coárguit, temerários ausus représsit, implacábiles discórdias exstínxit. Deléctus cum áliis judex árbiter, apud Caspénse óppidum, regnum Aragóniæ Ferdinándo infánti Castéllæ adjudicávit.",
+     "3 MENSE AUGUSTO": "(Ex Bulla Canonizationis.) Lectio iij. Perpétuam toto vitæ témpore pœniténtiam egit beátus Vincéntius, ex quo Prædicatórum Ordini nomen dedit. Cilícium ad nudam carnem contínuo gestávit, corpus duro flagéllo síngulis pene diébus edómuit; ultra stata Ordinis jejúnia, semel in die quovis témpore comédit; super stramínibus, ac sæpius ad durum lápidem inclinátus brevem somnum cepit. Matutínas preces vigíliis, ac privátis oratiónibus præoccupáre sólitus erat, ac ultra sólitum Offícium divínum, Psaltérium frequénter recitábat. Tanta fuit ejus honéstas ac modéstia, ut non corpus modo, sed nec pedes nudos per plúrimos annos aspéxerit. Hoc vero præ céteris mirándum, quod annórum ferme quadragínta spátio, quibus apostólicum munus óbiit, ab institúta semel vitæ ratióne nusquam defléxerit.",
+     "3 MENSE SEPTEMBRI": "Lectio iij. Spíritu prophético illustrátus beátus Vincéntius, futúra multa, de extrémo præsértim judício, prædíxit. Callísto Tértio, a quo cælites inter adscríptus est, Pontificátum diu ántea nuntiávit. Patris ac matris óbitum, qua hora cecidérunt, divína revelatióne cognóvit, longo licet locórum tractu ab eis díssitus esset. Secrétas córdium cogitatiónes detéxit. Plúrium post tránsitum animárum statum perspéctum hábuit: eásque, fusis ad Deum précibus, e purgatórii flammis liberávit. Insequéntem numerósam duórum míllium hóminum multitúdinem, post ministrátum evangélicum panem, cælésti miráculo temporáliter pavit, multiplicáta vini ac panis annóna. Ea vero inter concionándum virtúte pollébat, ut hostes fídei vel invíti secretióribus cordis mótibus ad audiéntiam traheréntur.",
+     "3 MENSE OCTOBRI": "Lectio iij. Paupertátem evangélicam beátus Vincéntius ádeo cóluit, ut omni prorsus dimíssa supelléctili, nihil ad usum per dura ac longa itínera deférret, vilissimísque dumtáxat véstibus uterétur. Eum sæpius in oratióne secréto pernoctántem plúrimi observárunt, cælésti, ut créditur, lúmine circumfúsum: quo eum Deus céteris manifestábat, qui sese tanto stúdio ómnium óculis subducébat. Mirum quam frequens, quam multus ad eum undequáque confluéntium hóminum númerus, ad vitæ instituéndæ, et juxta evangélicam normam efformándæ consília peténda: quibus ipse conferéndis semper præsto fuit. Ejus præsértim salutáribus mónitis regebántur Castéllæ et Aragónum reges, Británniæ duces: nihílque magni moménti molíri solébant, nisi collátis cum ipso consíliis.",
+     "3 MENSE NOVEMBRI": "Lectio iij. Non diu a sanctíssimi viri Vincéntii óbitu, de solémni ipsíus canonizatióne actum est. Causam in primis urgére cœpérunt Joánnes ac Petrus Británniæ duces, coram summis Pontifícibus Martíno Quinto, Eugénio Quarto, et Nicoláo Quinto. Idem subínde rogárunt Joánnes Castéllæ, et Alphónsus Aragónum reges. Rem tandem Callístus Tértius anno Pontificátus primo exsecútus est: eúmque sacris fastis adscrípsit. At cum præmatúra morte eréptus diplóma pontifícium non dedísset, hoc Pius Secúndus, succéssor ejus, ultro concéssit. In quo istud observatióne digníssimum occúrrit: tot scílicet virum Dei patrásse mirácula, ut Apostólicis litteris, ne modum excéderent, recenséri non potúerint. Mórtuos quadragínta, partim dum víveret, partim postquam e vivis excéssit, suscitásse perhibétur."
+    },
+    "resp": {
+     "1": [
+      "Justus ut palma florébit: sicut cedrus Líbani multiplicábitur: plantátus in domo Dómini,",
+      "In átriis domus Dei nostri florébit.",
+      [
+       "Glória et divítiæ in domo ejus: et justítia ejus manet in sæculum sæculi."
+      ],
+      [
+       "In átriis domus Dei nostri florébit.",
+       false
+      ]
+     ],
+     "2": [
+      "Justum dedúxit Dóminus per vias rectas, et osténdit illi regnum Dei, et dedit illi sciéntiam sanctórum:",
+      "Honestávit illum in labóribus, et complévit labóres illíus.",
+      [
+       "Immortális est enim memória illíus: quia apud Deum nota est et apud hómines."
+      ],
+      [
+       "Honestávit illum.",
+       false
+      ]
+     ],
+     "3": [
+      "Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris,",
+      "Et vos símiles homínibus exspectántibus dóminum suum Quando revertátur a núptiis.",
+      [
+       "Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit."
+      ],
+      [
+       "Et vos símiles.",
+       "Quando."
+      ]
+     ]
+    },
+    "resp_note": "Tempore vero Paschali dicantur tria Responsoria de Communi unius Confessoris ejusdem Temporis. Te Deum. dicatur, nisi infra Septuagesimam."
+   },
+   "laud": {
+    "note": "Super Psalmos sola Aña Dómine quinque talénta. de Communi unius Confessoris (Tempore vero Paschali, sola Aña Sancti tui. de Communi Sanctorum ejusdem Temporis); Psalmus Dóminus regnávit. cum ceteris, pag. 17. Capitulum, Hymnus et ℣. de Communi unius Confessoris.",
+    "vr": "℣. Ora pro nobis beáte Vincénti. ℟. Ut digni efficiámur promissiónibus Christi. (Ante Laudes)",
+    "ben": "Pérvigil Christi núntius, vocans ad lucis ópera, ad fruénda Vincéntius nos ducat vitæ múnera."
+   },
+   "prime": {
+    "note": "Aña. Dómine quinque talénta. de Communi unius Confessoris (Tempore vero Paschali Aña Sancti tui. de Communi Sanctorum ejusdem Temporis). Capitulum Regi sæculórum mmortáli., Preces et Oratio In hac hora. AD PRETIOSA. Legendum est de Constitutionibus."
+   },
+   "terce": {
+    "note": "AD TERTIAM, SEXTAM ET NONAM. Antiphonæ de Communi unius Confessoris (Tempore vero Paschali, Antiphonæ de Communi Sanctorum ejusdem Temporis). Capitula, ℟℟. et ℣℣. de Communi unius Confessoris."
+   },
+   "sext": {
+    "note": "as terce"
+   },
+   "none": {
+    "note": "as terce. Dicta Nona terminatur hoc Officium."
+   },
+   "v2": {
+    "note": "None: Dicta Nona terminatur hoc Officium."
+   },
+   "oratio": [
+    "Deus, qui géntium multitúdinem mira beáti Vincéntii Confessóris tui prædicatióne ad agnitiónem tui nóminis veníre tribuísti: præsta, quæsumus, ut quem ventúrum Júdicem nuntiávit in terris, præmiatórem habére mereámur in cælis: Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit."
+   ],
+   "not_ok": [],
+   "note": "The Votive Offices begin on pdf 1434 (book p. 128*) under a double rule with the heading 'OFFICIA VOTIVA TRIUM LECTIONUM.' and the general Paschal rubric (first entry of rubrics), which covers all the Votive Offices except the daily Office of Our Lady. This Office ends under a short rule on pdf 1438 (p. 132*). As printed: 'neutras habebit Vesperas' ends with no stop (10x); Prime 'Regi sæculórum mmortáli.' is a MISPRINT for 'immortáli', kept as printed (10x); January lesson 'scinderétur,ut' with no space after the comma; the Monday and Friday versicles are printed before the lessons; ℟. iij. is printed '— Et vos símiles. Glória. Quando.'; the November lesson has 'Apostólicis litteris' with no accent on litteris (14x) and 'Mórtuos' accented; the September lesson runs from pdf 1437 'Cal-' to pdf 1438 'lísto', joined as 'Callísto' (the November lesson spells 'Callístus'). Lessons for December, February, March-April and May are cues only, stored as printed with their references. First words in small capitals written with their usual accents: Deus, In, Cum, Tanta, Perpétuam, Spíritu, Paupertátem, Non. Every line checked twice at 4x, doubtful marks at 8-14x."
   }
  },
  "hymns": {
