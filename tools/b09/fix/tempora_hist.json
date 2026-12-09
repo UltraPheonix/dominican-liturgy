@@ -688,6 +688,55 @@
      "notes": "Lectio j: 'opere' printed without accent. Lectio iij: comma printed before the parenthesis ('tribu sua, (cum'); kept."
     }
    }
+  },
+  "hist-judith": {
+   "_doc": "Judith, Dominica IV. Septembris. No separate Historia or responsories are printed for Judith: by the rubric at Dominica III. Septembris (hist-tob, pdf 356) the Historia 'Peto Dómine' is said on that Sunday and the two following, with ℟. ix 'Honor, virtus' in place of ℟. ix 'Dómine rex' (pdf 357). 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before (here the Ember Saturday).",
+   "pages": "v2 pdf 361-362 (book p. 279-280)",
+   "sundays": {
+    "sept4-0": {
+     "title": "Dom. IV. Septembris.",
+     "pages": "v2 pdf 361-362 (book p. 279-280)",
+     "magn_sat": "Ne reminiscáris Dómine delícta mea, vel paréntum meórum: neque vindíctam sumas de peccátis meis.",
+     "magn_sat_note": "Printed under AD VESPERAS after the Oratio of Sabbato Quatuor Temporum (pdf 361); no Vespers responsory is printed there.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Judith. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij. Cap. 2."
+     },
+     "lessons": {
+      "1": "Arphaxad ítaque, rex Medórum, subjugáverat multas gentes império suo, et ipse ædificávit civitátem potentíssimam, quam appellávit Ecbátanis, ex lapídibus quadrátis et sectis: fecit muros ejus in altitúdinem cubitórum septuagínta, et in latitúdinem cubitórum trigínta, turres vero ejus pósuit in altitúdinem cubitórum centum. Per quadrum vero eárum latus utrúmque vicenórum pedum spátio tendebátur, posuítque portas ejus in altitúdinem túrrium.",
+      "2": "Anno ígitur duodécimo regni sui: Nabuchodónosor rex Assyriórum, qui regnábat in Nínive civitáte magna, pugnávit contra Arphaxad, et obtínuit eum in campo magno, qui appellátur Rágau, circa Euphráten, et Tigrin, et Jádason in campo Erioch regis Elicórum. Tunc exaltátum est regnum Nabuchodónosor, et cor ejus elevátum est.",
+      "3": "Vocavítque omnes majóres natu, omnésque duces, et bellatóres suos, et hábuit cum eis mystérium consílii sui: dixítque cogitatiónem suam in eo esse, ut omnem terram suo subjugáret império. Quod dictum cum placuísset ómnibus, vocávit Nabuchodónosor rex Holoférnem príncipem milítiæ suæ, et dixit ei: Egrédere advérsus omne regnum occidéntis, et contra eos præcípue, qui contempsérunt impérium meum."
+     },
+     "notes": "Lectio ij: 'regni sui: Nabuchodónosor' with a colon as printed. The capital A of 'Assyriórum' carries a faint mark above it; capitals are written without accent. 'Erioch' printed without accent."
+    }
+   }
+  },
+  "hist-esth": {
+   "_doc": "Esther, Dominica V. Septembris. No separate Historia or responsories are printed for Esther: by the rubric at Dominica III. Septembris (hist-tob, pdf 356) the Historia 'Peto Dómine' is said on that Sunday and the two following, with ℟. ix 'Honor, virtus' in place of ℟. ix 'Dómine rex' (pdf 357). 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before.",
+   "pages": "v2 pdf 365 (book p. 282-283)",
+   "sundays": {
+    "sept5-0": {
+     "title": "Dom. V. Septembris.",
+     "pages": "v2 pdf 365 (book p. 282-283)",
+     "magn_sat": "Adónai Dómine Deus magne et mirábilis, qui dedísti salútem in manu féminæ, exáudi preces servórum tuórum.",
+     "magn_sat_note": "Printed under AD VESPERAS of the Saturday (pdf 365); no Vespers responsory is printed there.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Esther. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "In diébus Assuéri, qui regnávit ab India usque Æthiópiam super centum vigínti septem províncias: quando sedit in sólio regni sui, Susan cívitas regni ejus exórdium fuit. Tértio ígitur anno impérii sui fecit grande convívium cunctis princípibus, et púeris suis, fortíssimis Persárum, et Medórum ínclytis, et præféctis provinciárum coram se, ut osténderet divítias glóriæ regni sui.",
+      "2": "Vasthi quoque regína fecit convívium feminárum in palátio, ubi rex Assuérus manére consuéverat. Itaque die séptimo, cum rex esset hilárior, et post nímiam potatiónem incaluísset mero, præcépit Maumam, et Bázatha, et Hárbona, et Bágatha, et Abgatha, et Zethar, et Charchas, septem eunúchis, qui in conspéctu ejus ministrábant, ut introdúcerent regínam Vasthi coram rege, pósito super caput ejus diadémate, ut osténderet cunctis pópulis et princípibus pulchritúdinem illíus: erat enim pulchra valde.",
+      "3": "Quæ rénuit, et ad regis impérium, quod per eunúchos mandáverat, veníre contémpsit. Unde irátus rex, et nímio furóre succénsus, interrogávit sapiéntes, qui ex more régio semper ei áderant, et illórum faciébat cuncta consílio, sciéntium leges, ac jura majórum: cui senténtiæ Vasthi regína subjacéret, quæ Assuéri regis impérium, quod per eunúchos mandáverat, fácere noluísset."
+     },
+     "notes": "Lectio j: the last letter of 'Susan' is damaged in print (it reads like 'Susao'); the same name is printed 'Susan' on pdf 366. Lectio iij: the n of 'consílio' and the first s of 'Assuéri' are damaged in print but readable.",
+     "not_ok": [
+      "Lectio iij 'fácere': a slanted mark stands over the second e (it could be a stray mark or a printed second accent, 'fácére'); typed as 'fácere'. Please check pdf 365, right column, near the end of Lectio iij."
+     ]
+    }
+   }
   }
  },
  "hymns": {}
