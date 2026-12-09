@@ -1187,6 +1187,88 @@
      "notes": "The Saturday Magnificat antiphon is on v2 pdf 405, left column; 'Dómine,quia' printed with no space after the comma. Saturday Vespers prints no ℟. No Historia for a sixth Sunday of November is printed; the next page after this week (pdf 409) begins the Sunday orations 'Dominica II. post Octavam Trinitatis'."
     }
    }
+  },
+  "pent57": {
+   "pages": "v2 pdf 254-255 (book p. 172-173)",
+   "title": "Feria Secunda [per Octavam SS. Trinitatis].",
+   "rubrics": [
+    "¶ Per Octavam Trinitatis omittitur Memoria de festo trium Lectionum et de festo habente solam Memoriam.",
+    "¶ Quando vero de Octava Trinitatis agitur dicatur Invitatorium: Deum verum, unum in Trinitáte, * Venite adorémus.",
+    "Ad Benedictus Aña Benedícta sit creátrix.; ad Magnificat Aña Te Deum Patrem., ut in Festo.",
+    "Cetera omnia fiant secundum ordinem, qui in Rubricis generalibus de Octavis Solemnibus notatus est usque ad Vesperas sequentis Feriæ quartæ exclusive, et dicantur sequentes Lectiones.",
+    "¶ Si in hac Feria secunda et sequentibus aliis duabus contigerit fieri Officium de aliquo Sancto non habente Lectiones proprias aut de Communi in primo Nocturno, legantur duæ Lectiones de Feria; et tertia erit prima ex illis quæ habentur in Communi Sanctorum pro primo Nocturno de Scriptura."
+   ],
+   "mat": {
+    "invit": "Deum verum, unum in Trinitáte, * Venite adorémus.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 5.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Leónis Papæ. (Serm. 2. de Pentecoste.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Per manus autem Apostolórum fiébant signa, et prodígia multa in plebe. Et erant unanímiter omnes in pórticu Salomónis. Ceterórum autem nemo audébat se conjúngere illis: sed magnificábat eos pópulus. Magis autem augebátur credéntium in Dómino multitúdo virórum, ac mulíerum, ita ut in platéas ejícerent infírmos, et pónerent in léctulis ac grabátis, ut, veniénte Petro, saltem umbra illíus obumbráret quemquam illórum, et liberaréntur ab infirmitátibus suis.",
+     "2": "Concurrébat autem et multitúdo vicinárum civitátum Jerúsalem, afferéntes ægros, et vexátos a spirítibus immúndis: qui curabántur omnes. Exsúrgens autem princeps sacerdótum, et omnes, qui cum illo erant (quæ est hæresis Sadducæórum), repléti sunt zelo: et injecérunt manus in Apóstolos, et posuérunt eos in custódia pública.",
+     "3": "Cum ad intelligéndam dignitátem summæ Trinitátis, dilectíssimi, áciem mentis inténdimus, nihil divérsum in illa excelléntia cogitémus: quia in nullo ab unitáte sua díscrepat Divinitátis esséntia. Sempitérnum est Patri consempitérni sibi Fílii sui esse Genitórem. Sempitérnum est Fílio intemporáliter a Patre esse progénitum. Sempitérnum quoque est Spirítui sancto Spíritum esse Patris et Fílii: ut nunquam Pater sine Fílio, nunquam Fílius sine Patre, nunquam Pater et Fílius fúerint sine Spíritu sancto: et ómnibus exsisténtiæ grádibus exclúsis, nulla ibi persóna sit antérior, nulla postérior."
+    }
+   },
+   "laud": {
+    "bened": "Benedícta sit creátrix."
+   },
+   "v2": {
+    "magn": "Te Deum Patrem."
+   },
+   "note": "Only what pdf 254-255 print for the octave weekdays: the octave rubrics (printed once before Feria II) and the Matins lessons. Responsories, antiphons and oration are 'ut in Festo' (pent56). The Benedictus and Magnificat antiphons are given only by incipit, as printed. The Matins lessons have no responsories printed here. Drop-cap words Per, Concurrébat, Cum in small capitals, accents as the book prints them elsewhere. The Memoria of the octave at Lauds and Vespers (printed on pdf 254 for days of other offices) is not repeated here."
+  },
+  "pent58": {
+   "pages": "v2 pdf 255-256 (book p. 173-174)",
+   "title": "Feria Tertia [per Octavam SS. Trinitatis].",
+   "mat": {
+    "invit": "Deum verum, unum in Trinitáte, * Venite adorémus.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 5.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Augustíni Epíscopi. (Lib. 3. de Trinitate.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Ut autem audiérunt hos sermónes magistrátus templi, et príncipes sacerdótum, ambigébant de illis quidnam fíeret. Advéniens autem quidam nuntiávit eis: Quia ecce viri, quos posuístis in cárcerem, sunt in templo stantes, et docéntes pópulum. Tunc ábiit magistrátus cum minístris, et addúxit illos sine vi: timébant enim pópulum ne lapidaréntur.",
+     "2": "Et cum adduxíssent illos, statuérunt in concílio: et interrogávit eos princeps sacerdótum, dicens: Præcipiéndo præcépimus vobis ne docerétis in nómine isto: et ecce repléstis Jerúsalem doctrína vestra: et vultis indúcere super nos sánguinem hóminis istíus. Respóndens autem Petrus, et Apóstoli, dixérunt: Obedíre opórtet Deo magis, quam homínibus.",
+     "3": "Crédimus sanctam Trinitátem, id est Patrem, et Fílium, et Spíritum sanctum unum Deum omnipoténtem, uníus substántiæ, uníus esséntiæ, uníus potestátis, Creatórem ómnium creaturárum, a quo ómnia, per quem ómnia, in quo ómnia. Crédimus Patrem a semetípso, non ab álio: Fílium a Patre génitum, Deum verum de Deo vero, lumen verum de lúmine vero, non tamen duo lúmina, sed unum lumen: Spíritum sanctum a Patre et Fílio æquáliter procedéntem, consubstantiálem, coætérnum Patri et Fílio."
+    }
+   },
+   "laud": {
+    "bened": "Benedícta sit creátrix."
+   },
+   "v2": {
+    "magn": "Te Deum Patrem."
+   },
+   "note": "Only the Matins lessons are printed for this day. Invitatory and the Benedictus and Magnificat antiphons come from the octave rubric printed before Feria II (pdf 254, see pent57); everything else ut in Festo (pent56). 'repléstis' is split over a line as 'replé-stis'.",
+   "not_ok": []
+  },
+  "pent59": {
+   "pages": "v2 pdf 256 (book p. 174)",
+   "title": "Feria Quarta [per Octavam SS. Trinitatis].",
+   "mat": {
+    "invit": "Deum verum, unum in Trinitáte, * Venite adorémus.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 8.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Leónis Papæ. (Serm. 3. de Pentecoste.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Facta est autem in illa die persecútio magna in Ecclésia, quæ erat Jerosólymis, et omnes dispérsi sunt per regiónes Judææ, et Samáriæ præter Apóstolos. Curavérunt autem Stéphanum viri timoráti, et fecérunt planctum magnum super eum. Saulus autem devastábat Ecclésiam per domos intrans, et trahens viros, ac mulíeres, tradébat in custódiam.",
+     "2": "Igitur qui dispérsi erant pertransíbant, evangelizántes verbum Dei. Philíppus autem descéndens in civitátem Samáriæ, prædicábat illis Christum. Intendébant autem turbæ his, quæ a Philíppo dicebántur unanímiter audiéntes, et vidéntes signa quæ faciébat. Multi enim eórum, qui habébant spíritus immúndos, clamántes voce magna, exíbant. Multi autem paralytici, et claudi curáti sunt. Factum est ergo gáudium magnum in illa civitáte.",
+     "3": "Cogitátio de deitáte Trinitátis concépta, nihil per distántiam intélligat, nihil per gradus quærat. At si quid dignum de Deo sénserit, nulli hoc ibi áudeat negáre persónæ. Hanc autem fidem terréna sapiéntia non réperit, nec opínio humána persuásit, sed ipse unigénitus Fílius dócuit, ipse Spíritus sanctus instítuit: de quo nihil est áliter quam de Patre et Fílio sentiéndum: quia licet non sit Pater, non sit Fílius, non tamen est a Patre Filióque divísus."
+    }
+   },
+   "laud": {
+    "bened": "Benedícta sit creátrix."
+   },
+   "v2": {
+    "magn": "Te Deum Patrem."
+   },
+   "rubric_after": "Feria Quinta. Celebratur festum Corporis Christi, cujus Officium editum est a sancto Thoma Aquinate.",
+   "note": "Only the Matins lessons are printed. Invitatory and antiphons from the octave rubric before Feria II (pdf 254, see pent57); everything else ut in Festo (pent56). 'Cogitátio' is printed as a drop cap with small capitals (COGITATIO); written with its usual accent, as the book prints it elsewhere (cogitátio). 'paralytici' is printed without an accent, kept as printed. After this day the book prints the rubric for Feria V (Corpus Christi), kept in rubric_after.",
+   "not_ok": []
   }
  },
  "hymns": {}
