@@ -1,0 +1,608 @@
+{
+  "rites": {
+    "unctionis-1949|atque deféndat omnes habitántes": {
+      "source": "1949_Forma_unctionis_Suarez.pdf",
+      "pages": [166],
+      "title": "atque deféndat omnes habitántes",
+      "rubrics": [
+        "Postea revertantur eo ordine, quo venerunt, ad Sacristiam, exstinctis luminibus, et sine pulsu nolæ: nisi forte in casu, quo Corpus Domini contingeret reportari."
+      ],
+      "parts": [
+        {
+          "type": "text",
+          "text": "atque deféndat omnes habitántes in hoc habitáculo. Per Christum Dóminum nostrum.",
+          "page": 166
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 166
+        },
+        {
+          "type": "rubric",
+          "text": "Postea revertantur eo ordine, quo venerunt, ad Sacristiam, exstinctis luminibus, et sine pulsu nolæ: nisi forte in casu, quo Corpus Domini contingeret reportari.",
+          "page": 166
+        }
+      ],
+      "skipped_mass": [],
+      "not_ok": [
+        {
+          "page": 166,
+          "text": "atque deféndat",
+          "reason": "The scan opens mid-sentence, before the rule and before the title DE SACRAMENTO EXTREMÆ UNCTIONIS. The words that precede atque are not on this page."
+        }
+      ],
+      "note": "Book p. 166 (PDF p. 1). End of the preceding rite. The running head DE SACRAMENTO EXTREMÆ UNCTIONIS. is already printed above it and is not a separate text. nolæ is the printed æ ligature."
+    },
+    "unctionis-1949|DE SACRAMENTO EXTREMÆ UNCTIONIS.": {
+      "source": "1949_Forma_unctionis_Suarez.pdf",
+      "pages": [166, 167, 168, 169, 170, 171, 172, 173, 174],
+      "title": "DE SACRAMENTO EXTREMÆ UNCTIONIS.",
+      "rubrics": [
+        "Ad ungendum infírmum Fratrem fiant signa cum Campana, prout superius dictum est ad Communionem Infirmi pag. 162.; et Sacrista interim provideat de Fratribus, qui Aquam benedictam, cereos, laternam cum lumine, et Crucem sine hasta deferant. Fratribus congregatis, Prælatus, vel ille cui injunctum fuerit, indutus Superpelliceo cum Stola violacea, procedat ad infirmum, præcedente Aqua benedicta, et duobus Ceroferariis in Superpelliceis cum cereis ad Unctionem accendendis: deinde laterna cum lumine, subsequente Cruce : post Crucem sequatur Sacrista, qui Oleum sanctum portet, quod semper sit in Ecclesia, vel Sacristia, et annuatim renovetur. Portet etiam in aliquo vase bombacium, seu gossypium, in sex globulos distinctum; vel tot particulas panni linei ad extergendas uncturas; postea sequatur qui facit Officium cum Libello Processionali; deinde sequatur totus Conventus in silentio, Senioribus præcedentibus.",
+        "Cum autem qui facit Officium pervenerit ad Infirmum, dicat aliquantulum alte :",
+        "Et Conventus respondeat :",
+        "Postea aspergat Infirmum Aqua benedicta, ut supra dictum est, pag. 164; deinde dicat :",
+        "Hac Oratione finita, et responso Amen, Infirmus, ut supra dictum est, pag. 164, ad insinuationem illius qui facit Officium, humiliter roget Prælatum, et ceteros qui astant, ut si quid contra eos deliquit, ei dimittant, nisi hoc factum fuerit ante Communionem. Postea dicat Infirmus Confíteor. etc., ut supra, pag. 164.",
+        "His expeditis, qui facit Officium offerat Infirmo Crucem ad osculandum : quo facto, et Cruce reddita, incipiat Antiphonam Intret orátio. et Psalmum Dómine, ne in furóre.; et Conventus stando prosequatur ipsum, et reliquos Psalmos Pœnitentiales, pag. 6., terminando quemlibet per Glória Patri.",
+        "Dum autem hi Psalmi dicuntur, accedat ad Infirmum Sacerdos, et intincto dextro pollice, Oleo sancto inungat ordinatim singulas partes in formam Crucis, distribuendo verba formæ cujuscúmque Unctionis ad ambas partes quæ unguntur; primo faciens, cum dicto pollice intincto, Crucem in oculis, dicens : Per istam unctiónem. etc.; deinde in auribus, in naribus, in ore clauso exterius, in utraque manu expansa, interius si ungendus non sit Sacerdos : nam si Sacerdos est, ungitur in utraque manu expansa, exterius, seu superius; inungitur etiam in utroque pede superius.",
+        "Quoties vero dicitur : Per istam unctiónem. etc., detergatur unctura ab aliquo Fratre, cui Sacrista innuerit; et mutentur globuli bombacii, seu gossypii, vel panni in qualibet detersione, quos in vase mundo repositos postea Sacrista comburat, et cineres in piscinam projiciat.",
+        "¶ In casu urgenti et veræ necessitátis sufficit forma sequens cum una tantum unctione in fronte vel in alia parte corporis : Per istam sanctam unctiónem indúlgeat tibi Dóminus quidquid deliquísti. Amen. (S. C. Off. 25. April. 1906.)",
+        "Peracta Unctione, Sacerdos detergat pollicem cum sale et pane, et abluat digitos aqua in vase mundo, tergatque manutergio ad hoc ibidem a Sacrista præparato, et ipsa ablutio projiciatur in piscinam.",
+        "Finitis Psalmis, subjungatur Antiphona Intret orátio mea in conspéctu tuo : inclína aurem tuam ad preces nostras Dómine.",
+        "Postea dicat Sacerdos aliquantulum alte, sine nota, Pater noster., et Conventus silenter dicat ipsum.",
+        "¶ Quo finito, dicat Sacerdos alte, ut supra, V. Et ne nos....",
+        "Deinde qui facit Officium, faciat Absolutionem Infirmo sub hac forma :",
+        "Benedictionis impertiendæ in articulo mortis constitutis, ab iis qui facultatem habent a Sede apostolica, præscripta a SS. D. N. Benedicto PP. XIV. in Constitutione 5. Aprilis 1747, quæ incipit : Pia Mater. Quæ formula (ex Brevi Apostolico Quo univérsi. Leonis Papæ XIII. sub die 7. Julii 1882.) retineri debet quoad omnes, etiam Regulares, Tertiarios... atque etiam (ex Const. ejusdem Ubi primum. sub die 2. Octobris 1898.) quoad Confratres SS. Rosarii.",
+        "Tum, dicto ab uno ex adstantibus Confíteor., Sacerdos dicat Misereátur. Deinde :",
+        "¶ Si Infirmus sit adeo morti proximus, ut neque confessionis generalis faciendæ, neque præmissarum precum recitandarum suppetat tempus, statim Sacerdos Benedictionem ei impertiatur, dicendo : Dóminus noster Jesus Christus., ut supra.",
+        "¶ Et si mors proxime urgeat, dicat :",
+        "Expletis Orationibus, et dicta Absolutione, si tunc non est communicandus Infirmus, dicat Sacerdos :",
+        "Postmodum asperso Infirmo Aqua benedicta, relinquatur ibi Crux, et collocetur ita, quod Infirmus possit Crucifixum respicere. Et sic egredientibus Fratribus, Sacerdos et Ministri ad Sacristiam revertantur.",
+        "¶ Si Infirmus communicandus fuerit, finitis Psalmis, interim dum Orationes dicuntur, exeat Sacerdos aliquis, cui Cantor innuerit, et cum duobus Ceroferariis et aliquibus Fratribus, uno ex eis deferente nolam, adferat Communionem. Et facta Absolutione prædicta ille qui facit Unctionis Officium, proposita sibi Eucharistia, communicet Infirmum secundum modum supra, pag. 164. notatum in Communione. Quo facto, dicat :",
+        "Postmodum asperso Infirmo Aqua benedicta, egrediantur Fratres, ut supra.",
+        "Si, antequam terminetur Officium Unctionis, Fratrem mori contigerit, statim cognita ejus morte, intermissis omnibus, incipiatur Commendatio Animæ, post obitum Fratris Subveníte., sicut infra, pag. 182."
+      ],
+      "parts": [
+        {
+          "type": "heading",
+          "text": "DE SACRAMENTO EXTREMÆ UNCTIONIS.",
+          "page": 166
+        },
+        {
+          "type": "rubric",
+          "text": "Ad ungendum infírmum Fratrem fiant signa cum Campana, prout superius dictum est ad Communionem Infirmi pag. 162.; et Sacrista interim provideat de Fratribus, qui Aquam benedictam, cereos, laternam cum lumine, et Crucem sine hasta deferant. Fratribus congregatis, Prælatus, vel ille cui injunctum fuerit, indutus Superpelliceo cum Stola violacea, procedat ad infirmum, præcedente Aqua benedicta, et duobus Ceroferariis in Superpelliceis cum cereis ad Unctionem accendendis: deinde laterna cum lumine, subsequente Cruce : post Crucem sequatur Sacrista, qui Oleum sanctum portet, quod semper sit in Ecclesia, vel Sacristia, et annuatim renovetur. Portet etiam in aliquo vase bombacium, seu gossypium, in sex globulos distinctum; vel tot particulas panni linei ad extergendas uncturas; postea sequatur qui facit Officium cum Libello Processionali; deinde sequatur totus Conventus in silentio, Senioribus præcedentibus.",
+          "page": 166
+        },
+        {
+          "type": "rubric",
+          "text": "Cum autem qui facit Officium pervenerit ad Infirmum, dicat aliquantulum alte :",
+          "page": 166
+        },
+        {
+          "type": "text",
+          "text": "Pax huic dómui.",
+          "page": 166
+        },
+        {
+          "type": "rubric",
+          "text": "Et Conventus respondeat :",
+          "page": 166
+        },
+        {
+          "type": "response",
+          "text": "Et ómnibus habitántibus in ea.",
+          "page": 166
+        },
+        {
+          "type": "rubric",
+          "text": "Postea aspergat Infirmum Aqua benedicta, ut supra dictum est, pag. 164; deinde dicat :",
+          "page": 167
+        },
+        {
+          "type": "versicle",
+          "text": "V. Dóminus vobiscum.",
+          "page": 167
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 167
+        },
+        {
+          "type": "oration",
+          "text": "Dómine Deus, qui per Apóstolum tuum Jacóbum locútus es dicens : Infirmátur quis in vobis, indúcat Presbyteros Ecclésiæ, et orent super eum, ungéntes eum Oleo sancto in nómine Dómini ; et orátio fidei salvábit Infirmum, et alleviábit eum Dóminus ; et si in peccátis sit, dimitténtur ei : quæsumus, Dómine Redémptor noster, grátia Spiritus sancti, cura languóres istius Infirmi, et sana ejus vúlnera, ac dimítte peccáta : atque cunctos dolóres cordis et córporis ab eo expélle, et plenam ei intérius exteriúsque sanitátem misericórditer redde : ut ope misericórdiæ tuæ restitútus et sanátus, ad prístina reparétur officia. Per Christum Dóminum nostrum.",
+          "page": 167
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 167
+        },
+        {
+          "type": "rubric",
+          "text": "Hac Oratione finita, et responso Amen, Infirmus, ut supra dictum est, pag. 164, ad insinuationem illius qui facit Officium, humiliter roget Prælatum, et ceteros qui astant, ut si quid contra eos deliquit, ei dimittant, nisi hoc factum fuerit ante Communionem. Postea dicat Infirmus Confíteor. etc., ut supra, pag. 164.",
+          "page": 167
+        },
+        {
+          "type": "rubric",
+          "text": "His expeditis, qui facit Officium offerat Infirmo Crucem ad osculandum : quo facto, et Cruce reddita, incipiat Antiphonam Intret orátio. et Psalmum Dómine, ne in furóre.; et Conventus stando prosequatur ipsum, et reliquos Psalmos Pœnitentiales, pag. 6., terminando quemlibet per Glória Patri.",
+          "page": 167
+        },
+        {
+          "type": "antiphon",
+          "text": "Intret orátio.",
+          "page": 167
+        },
+        {
+          "type": "psalm",
+          "text": "Dómine, ne in furóre.",
+          "page": 167
+        },
+        {
+          "type": "rubric",
+          "text": "Dum autem hi Psalmi dicuntur, accedat ad Infirmum Sacerdos, et intincto dextro pollice, Oleo sancto inungat ordinatim singulas partes in formam Crucis, distribuendo verba formæ cujuscúmque Unctionis ad ambas partes quæ unguntur; primo faciens, cum dicto pollice intincto, Crucem in oculis, dicens : Per istam unctiónem. etc.; deinde in auribus, in naribus, in ore clauso exterius, in utraque manu expansa, interius si ungendus non sit Sacerdos : nam si Sacerdos est, ungitur in utraque manu expansa, exterius, seu superius; inungitur etiam in utroque pede superius.",
+          "page": 167
+        },
+        {
+          "type": "rubric",
+          "text": "Quoties vero dicitur : Per istam unctiónem. etc., detergatur unctura ab aliquo Fratre, cui Sacrista innuerit; et mutentur globuli bombacii, seu gossypii, vel panni in qualibet detersione, quos in vase mundo repositos postea Sacrista comburat, et cineres in piscinam projiciat.",
+          "page": 168
+        },
+        {
+          "type": "heading",
+          "text": "FORMA SACRAMENTI EXTREMÆ UNCTIONIS.",
+          "page": 168
+        },
+        {
+          "type": "heading",
+          "text": "AD OCULOS.",
+          "page": 168
+        },
+        {
+          "type": "forma",
+          "text": "Per istam unctiónem et suam sanctam ac piíssimam misericórdiam, indúlgeat tibi Deus quidquid deliquísti per visum.",
+          "page": 168
+        },
+        {
+          "type": "heading",
+          "text": "AD AURES.",
+          "page": 168
+        },
+        {
+          "type": "forma",
+          "text": "Per istam unctiónem et suam sanctam ac piíssimam misericórdiam, indúlgeat tibi Deus quidquid deliquísti per audítum.",
+          "page": 168
+        },
+        {
+          "type": "heading",
+          "text": "AD NARES.",
+          "page": 168
+        },
+        {
+          "type": "forma",
+          "text": "Per istam unctiónem et suam sanctam ac piíssimam misericórdiam, indúlgeat tibi Deus quidquid deliquísti per odorátum.",
+          "page": 168
+        },
+        {
+          "type": "heading",
+          "text": "AD OS.",
+          "page": 168
+        },
+        {
+          "type": "forma",
+          "text": "Per istam unctiónem et suam sanctam ac piíssimam misericórdiam, indúlgeat tibi Deus quidquid deliquísti per gustum.",
+          "page": 168
+        },
+        {
+          "type": "heading",
+          "text": "AD MANUS.",
+          "page": 168
+        },
+        {
+          "type": "forma",
+          "text": "Per istam unctiónem et suam sanctam ac piíssimam misericórdiam, indúlgeat tibi Deus quidquid deliquísti per tactum.",
+          "page": 168
+        },
+        {
+          "type": "heading",
+          "text": "AD PEDES.",
+          "page": 169
+        },
+        {
+          "type": "forma",
+          "text": "Per istam unctiónem et suam sanctam ac piíssimam misericórdiam, indúlgeat tibi Deus quidquid deliquísti per gressum.",
+          "page": 169
+        },
+        {
+          "type": "rubric",
+          "text": "¶ In casu urgenti et veræ necessitátis sufficit forma sequens cum una tantum unctione in fronte vel in alia parte corporis : Per istam sanctam unctiónem indúlgeat tibi Dóminus quidquid deliquísti. Amen. (S. C. Off. 25. April. 1906.)",
+          "page": 169
+        },
+        {
+          "type": "rubric",
+          "text": "Peracta Unctione, Sacerdos detergat pollicem cum sale et pane, et abluat digitos aqua in vase mundo, tergatque manutergio ad hoc ibidem a Sacrista præparato, et ipsa ablutio projiciatur in piscinam.",
+          "page": 169
+        },
+        {
+          "type": "rubric",
+          "text": "Finitis Psalmis, subjungatur Antiphona Intret orátio mea in conspéctu tuo : inclína aurem tuam ad preces nostras Dómine.",
+          "page": 169
+        },
+        {
+          "type": "antiphon",
+          "text": "Intret orátio mea in conspéctu tuo : inclína aurem tuam ad preces nostras Dómine.",
+          "page": 169
+        },
+        {
+          "type": "rubric",
+          "text": "Postea dicat Sacerdos aliquantulum alte, sine nota, Pater noster., et Conventus silenter dicat ipsum.",
+          "page": 169
+        },
+        {
+          "type": "rubric",
+          "text": "¶ Quo finito, dicat Sacerdos alte, ut supra, V. Et ne nos....",
+          "page": 169
+        },
+        {
+          "type": "versicle",
+          "text": "V. Salvum fac servum tuum,",
+          "page": 169
+        },
+        {
+          "type": "response",
+          "text": "R. Deus meus, sperántem in te.",
+          "page": 169
+        },
+        {
+          "type": "versicle",
+          "text": "V. Mitte ei, Dómine, auxílium de Sancto;",
+          "page": 169
+        },
+        {
+          "type": "response",
+          "text": "R. Et de Sion tuére eum.",
+          "page": 169
+        },
+        {
+          "type": "versicle",
+          "text": "V. Nihil profíciat inimícus in eo;",
+          "page": 169
+        },
+        {
+          "type": "response",
+          "text": "R. Et fílius iniquitátis non appónat nocére ei.",
+          "page": 169
+        },
+        {
+          "type": "versicle",
+          "text": "V. Esto ei Dómine turris fortitúdinis,",
+          "page": 169
+        },
+        {
+          "type": "response",
+          "text": "R. A fácie inimíci.",
+          "page": 169
+        },
+        {
+          "type": "versicle",
+          "text": "V. Dómine, exáudi oratiónem meam.",
+          "page": 169
+        },
+        {
+          "type": "versicle",
+          "text": "V. Dóminus vobíscum.",
+          "page": 169
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 169
+        },
+        {
+          "type": "oration",
+          "text": "Quæsumus, omnípotens Deus, ut sicut fámulo tuo Ezechiæ ter quinos annos ad vitam donásti, ita et hunc fámulum tuum a lecto ægritúdinis tua poténtia érigas ad salútem. Per Christum Dóminum nostrum.",
+          "page": 169
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 170
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 170
+        },
+        {
+          "type": "oration",
+          "text": "Respice Dómine fámulum tuum infirmitáte córporis laborántem, et ánimam réfove, quam creásti; ut castigatiónibus emendáta, contínuo se séntiat tua medicína salvátam. Per Christum Dóminum nostrum.",
+          "page": 170
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 170
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 170
+        },
+        {
+          "type": "oration",
+          "text": "Deus, qui factúræ tuæ semper pio domináris afféctu, inclína aurem tuam supplicatiónibus nostris, et fámulum tuum ex advérsa valetúdine córporis laborántem placátus réspice et vísita in salutári tuo, et cæléstis grátiæ præsta ei medicínam. Per Christum...",
+          "page": 170
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 170
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 170
+        },
+        {
+          "type": "oration",
+          "text": "Deus,infirmitátis humánæ singuláre præsídium,auxílii tui super Infirmum nostrum osténde virtútem : ut ope misericórdiæ tuæ adjútus, Ecclésiæ tuæ sanctæ incólumis repræsentári mereátur. Per Christum Dóminum nostrum.",
+          "page": 170
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 170
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 170
+        },
+        {
+          "type": "oration",
+          "text": "Deus, qui humáno géneri et salútis remédium, et vitæ ætérnæ præmia contulísti : consérva fámulo tuo tuárum dona virtútum, et concéde ut medélam tuam non solum in córpore, sed étiam in ánima séntiat. Per Christum Dóminum nostrum.",
+          "page": 170
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 170
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 170
+        },
+        {
+          "type": "oration",
+          "text": "Virtutum cæléstium Deus, qui ab humánis corpóribus omnem languórem et omnem infirmitátem præcépti tui potestáte depéllis : adésto propítius·huic fámulo tuo, ut fugátis infirmitátibus, et víribus recéptis, nomen sanctum tuum instauráta prótinus sanitáte benedicat. Per Christum Dóminum nostrum.",
+          "page": 170
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 170
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 171
+        },
+        {
+          "type": "oration",
+          "text": "Dómine sancte, Pater omnípotens, ætérne Deus, qui fragilitátem humánæ conditiónis infúsa virtútis tuæ dignatióne confirmas, ut salutáribus remédiis córpora nostra et membra vegeténtur : super hunc fámulum tuum propitius inténde,ut omni necessitáte corpóreæ infirmitátis exclúsa, grátia in eo prístinæ sanitátis perfécta reparétur. Per Christum Dóminum nostrum.",
+          "page": 171
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 171
+        },
+        {
+          "type": "rubric",
+          "text": "Deinde qui facit Officium, faciat Absolutionem Infirmo sub hac forma :",
+          "page": 171
+        },
+        {
+          "type": "text",
+          "text": "Dóminus Jesus Christus, qui dixit discípulis suis : Quæcúmque ligavéritis super terram, erunt ligáta et in cælis; et quæcumque solvéritis super terram, erunt solúta et in cælis : de quorum número nos, quamvis indígnos, esse vóluit : ipse te absólvat per ministérium nostrum ab ómnibus peccátis tuis, quæcúmque cogitatióne, vel locutióne, atque operatióne negligénter egísti; atque a néxibus peccatórum tuórum absolútum perdúcere dignétur ad regna cælórum : Qui vivit et regnat cum Deo Patre in unitáte Spíritus sancti Deus, per ómnia sæcula sæculórum.",
+          "page": 171
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 171
+        },
+        {
+          "type": "heading",
+          "text": "FORMULA",
+          "page": 171
+        },
+        {
+          "type": "rubric",
+          "text": "Benedictionis impertiendæ in articulo mortis constitutis, ab iis qui facultatem habent a Sede apostolica, præscripta a SS. D. N. Benedicto PP. XIV. in Constitutione 5. Aprilis 1747, quæ incipit : Pia Mater. Quæ formula (ex Brevi Apostolico Quo univérsi. Leonis Papæ XIII. sub die 7. Julii 1882.) retineri debet quoad omnes, etiam Regulares, Tertiarios... atque etiam (ex Const. ejusdem Ubi primum. sub die 2. Octobris 1898.) quoad Confratres SS. Rosarii.",
+          "page": 171
+        },
+        {
+          "type": "versicle",
+          "text": "V. Adjutórium nostrum in nómine Dómini.",
+          "page": 171
+        },
+        {
+          "type": "response",
+          "text": "R. Qui fecit cælum et terram.",
+          "page": 172
+        },
+        {
+          "type": "antiphon",
+          "text": "Ant. Ne reminiscáris Dómine delícta Fámuli tui (vel Ancíllæ tuæ), neque vindíctam sumas de peccátis ejus.",
+          "page": 172
+        },
+        {
+          "type": "text",
+          "text": "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster.",
+          "page": 172
+        },
+        {
+          "type": "versicle",
+          "text": "V. Et ne nos...",
+          "page": 172
+        },
+        {
+          "type": "versicle",
+          "text": "V. Salvum fac Servum tuum (vel Salvam fac Ancíllam tuam.)",
+          "page": 172
+        },
+        {
+          "type": "response",
+          "text": "R. Deus meus, sperántem in te.",
+          "page": 172
+        },
+        {
+          "type": "versicle",
+          "text": "V. Dómine, exáudi oratiónem meam.",
+          "page": 172
+        },
+        {
+          "type": "versicle",
+          "text": "V. Dóminus vobíscum.",
+          "page": 172
+        },
+        {
+          "type": "text",
+          "text": "Orémus.",
+          "page": 172
+        },
+        {
+          "type": "oration",
+          "text": "Clementíssime Deus, Pater misericordiárum, et Deus totíus consolatiónis, qui néminem vis períre in te credéntem atque sperántem, secúndum multitúdinem miseratiónum tuárum réspice propítius Fámulum tuum N. quem tibi vera Fides et Spes christiána comméndant. Vísita eum in salutári tuo, et, per Unigéniti tui Passiónem et Mortem, ómnium ei delictórum suórum remissiónem et véniam cleménter indúlge, ut ejus ánima in hora éxitus sui te Júdicem propitiátum invéniat, et in Sánguine ejúsdem Fílii tui ab omni mácula ablúta, transíre ad vitam mereátur perpétuam. Per eúmdem Christum Dóminum nostrum.",
+          "page": 172
+        },
+        {
+          "type": "response",
+          "text": "R. Amen.",
+          "page": 172
+        },
+        {
+          "type": "rubric",
+          "text": "Tum, dicto ab uno ex adstantibus Confíteor., Sacerdos dicat Misereátur. Deinde :",
+          "page": 172
+        },
+        {
+          "type": "text",
+          "text": "Dóminus noster Jesus Christus Filius Dei vivi, qui beáto Petro Apóstolo suo dedit potestátem ligándi atque solvéndi, per suam piíssimam misericórdiam recípiat confessiónem tuam, et restituat tibi stolam primam, quam in Baptismate recepísti; et ego, facultáte mihi ab Apostólica Sede tribúta, Indulgéntiam plenáriam et remissiónem ómnium peccatórum tibi concédo : In nómine Patris †, et Fílii, et Spíritus sancti. Amen.",
+          "page": 172
+        },
+        {
+          "type": "text",
+          "text": "Per sacrosáncta humánæ reparatiónis mystéria remittat tibi omnípotens Deus omnes præséntis et futúræ vitæ pœnas, Paradísi portas apériat, et ad gáudia sempitérna perdúcat. Amen.",
+          "page": 173
+        },
+        {
+          "type": "text",
+          "text": "Benedicat te omnípotens Deus, Pater †, et Fílius, et Spíritus sanctus. Amen.",
+          "page": 173
+        },
+        {
+          "type": "rubric",
+          "text": "¶ Si Infirmus sit adeo morti proximus, ut neque confessionis generalis faciendæ, neque præmissarum precum recitandarum suppetat tempus, statim Sacerdos Benedictionem ei impertiatur, dicendo : Dóminus noster Jesus Christus., ut supra.",
+          "page": 173
+        },
+        {
+          "type": "rubric",
+          "text": "¶ Et si mors proxime urgeat, dicat :",
+          "page": 173
+        },
+        {
+          "type": "text",
+          "text": "Indulgéntiam plenáriam et remissiónem ómnium peccatórum tibi concédo. In nómine † Patris, et Fílii, et Spíritus sancti. Amen.",
+          "page": 173
+        },
+        {
+          "type": "rubric",
+          "text": "Expletis Orationibus, et dicta Absolutione, si tunc non est communicandus Infirmus, dicat Sacerdos :",
+          "page": 173
+        },
+        {
+          "type": "versicle",
+          "text": "V. Dóminus vobíscum.",
+          "page": 173
+        },
+        {
+          "type": "rubric",
+          "text": "Orémus : Exáudi nos, Dómine sancte Pater., ut supra, pag. 165.",
+          "page": 173
+        },
+        {
+          "type": "rubric",
+          "text": "Postmodum asperso Infirmo Aqua benedicta, relinquatur ibi Crux, et collocetur ita, quod Infirmus possit Crucifixum respicere. Et sic egredientibus Fratribus, Sacerdos et Ministri ad Sacristiam revertantur.",
+          "page": 173
+        },
+        {
+          "type": "rubric",
+          "text": "¶ Si Infirmus communicandus fuerit, finitis Psalmis, interim dum Orationes dicuntur, exeat Sacerdos aliquis, cui Cantor innuerit, et cum duobus Ceroferariis et aliquibus Fratribus, uno ex eis deferente nolam, adferat Communionem. Et facta Absolutione prædicta ille qui facit Unctionis Officium, proposita sibi Eucharistia, communicet Infirmum secundum modum supra, pag. 164. notatum in Communione. Quo facto, dicat :",
+          "page": 173
+        },
+        {
+          "type": "versicle",
+          "text": "V. Dóminus vobíscum.",
+          "page": 173
+        },
+        {
+          "type": "rubric",
+          "text": "Orémus : Exáudi nos., ut supra, pag. 165.",
+          "page": 173
+        },
+        {
+          "type": "rubric",
+          "text": "Postmodum asperso Infirmo Aqua benedicta, egrediantur Fratres, ut supra.",
+          "page": 174
+        },
+        {
+          "type": "rubric",
+          "text": "Si, antequam terminetur Officium Unctionis, Fratrem mori contigerit, statim cognita ejus morte, intermissis omnibus, incipiatur Commendatio Animæ, post obitum Fratris Subveníte., sicut infra, pag. 182.",
+          "page": 174
+        }
+      ],
+      "skipped_mass": [],
+      "not_ok": [],
+      "note": "Book pp. 166–174 (PDF pp. 1–9). EXTREMÆ and the other æ and œ are the printed ligatures. Drop capitals (large initial plus small caps) are transcribed as an ordinary word with an initial capital: Dómine, Respice, Deus, Virtutum, Quæsumus, Clementíssime, Dóminus. Hyphens that only break a word at the end of a line are rejoined, including remittat across the page break 172/173. Kept as printed: laternam and laterna; vobiscum with no accent on p. 167, vobíscum later; Spiritus with no accent in the first oration; Deus,infirmitátis and præsídium,auxílii with no space after the comma; inténde,ut with no space after the comma; propítius·huic with a middle dot and no word space; April. in the 1906 citation; Per Christum... with the printed ellipsis; Et ne nos.... with four dots on p. 169 and Et ne nos... with three dots on p. 172. The cross in the blessings is the printed cross, transcribed †. No music is printed on these pages (the Pater noster rubric says sine nota). The penitential psalms and Glória Patri are cited, not printed, so their texts are not supplied. The FORMULA Benedictionis is printed inside this office and is included here. The rubric on p. 173 that cites Exáudi nos does not print that prayer. The running heads are not transcribed again."
+    },
+    "unctionis-1949|DE COMMENDATIONE ANIMÆ IN TRANSITU FRATRIS.": {
+      "source": "1949_Forma_unctionis_Suarez.pdf",
+      "pages": [174],
+      "title": "DE COMMENDATIONE ANIMÆ IN TRANSITU FRATRIS.",
+      "rubrics": [
+        "Cum Frater penitus morti appropinquaverit, crebris ictibus pulsetur tabella in Claustro, et in aliis locis, si necesse fuerit. Et statim Fratres, ubicumque fuerint, accurrant omnes ad morientem, dicentes : Credo in Deum. etc., et prosequantur totum, tam alte ut possit audiri, repetendo quousque ad Infirmum pervenerint. Et si nox fuerit, provideat Sacrista quod candelæ accendantur in via qua itur ad Infirmariam : Custodes tamen remaneant in Ecclesia, in Dormitorio et in Claustro, si necesse fuerit. Sacrista autem deferat Prælato Stolam et Collectarium; et mittat Fratres qui deferant Crucem, si ibi non fuerit, et Aquam benedictam.",
+        "Si Fratres ad refectionem sederint, et fuerint in principio refectionis, vel in medio, audito signo, velociter exeant omnes, et non dicatur : Tu autem..., Refectorario ad custodiam Refectorii remanente. Si vero sint circa finem refectionis, innuente Priore dicatur : Tu autem. Et dicto breviter Versu Confiteántur., velMemóriam., subjungente Hebdomadario Agimus tibi grátias., vel Benedíctus Deus in donis., etc., absque Psalmo, statim exeant dicentes : Credo in Deum., ut supra. Si autem in Oratorio fuerint ad Missam, vel canonicas Horas, prius exeant illi quibus ipse Prior innuerit : ceteri vero, com-"
+      ],
+      "parts": [
+        {
+          "type": "heading",
+          "text": "DE COMMENDATIONE ANIMÆ IN TRANSITU FRATRIS.",
+          "page": 174
+        },
+        {
+          "type": "rubric",
+          "text": "Cum Frater penitus morti appropinquaverit, crebris ictibus pulsetur tabella in Claustro, et in aliis locis, si necesse fuerit. Et statim Fratres, ubicumque fuerint, accurrant omnes ad morientem, dicentes : Credo in Deum. etc., et prosequantur totum, tam alte ut possit audiri, repetendo quousque ad Infirmum pervenerint. Et si nox fuerit, provideat Sacrista quod candelæ accendantur in via qua itur ad Infirmariam : Custodes tamen remaneant in Ecclesia, in Dormitorio et in Claustro, si necesse fuerit. Sacrista autem deferat Prælato Stolam et Collectarium; et mittat Fratres qui deferant Crucem, si ibi non fuerit, et Aquam benedictam.",
+          "page": 174
+        },
+        {
+          "type": "rubric",
+          "text": "Si Fratres ad refectionem sederint, et fuerint in principio refectionis, vel in medio, audito signo, velociter exeant omnes, et non dicatur : Tu autem..., Refectorario ad custodiam Refectorii remanente. Si vero sint circa finem refectionis, innuente Priore dicatur : Tu autem. Et dicto breviter Versu Confiteántur., velMemóriam., subjungente Hebdomadario Agimus tibi grátias., vel Benedíctus Deus in donis., etc., absque Psalmo, statim exeant dicentes : Credo in Deum., ut supra. Si autem in Oratorio fuerint ad Missam, vel canonicas Horas, prius exeant illi quibus ipse Prior innuerit : ceteri vero, com-",
+          "page": 174
+        }
+      ],
+      "skipped_mass": [],
+      "not_ok": [
+        {
+          "page": 174,
+          "text": "com-",
+          "reason": "The scan ends at the bottom of book p. 174 in the middle of a word, after ceteri vero, com-. The rest of the commendation is not in this PDF."
+        }
+      ],
+      "note": "Book p. 174 (PDF p. 9), after the rule. The running head is DE COMMENDATIONE ANIMÆ. ANIMÆ is the printed æ ligature. velMemóriam is printed with no space. The clause about being at Mass is a rubric of the commendation; this page prints no Mass text. The extract stops mid-word."
+    }
+  }
+}
