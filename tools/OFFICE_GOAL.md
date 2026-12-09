@@ -109,3 +109,26 @@ Joseph put the **1909 Office first**. Done today:
   Questions for Joseph: C93s/C64s default (Graduale's chant, Missal's verse as "Vel"?); Offertory: Ordo text vs Modus at
   Calicem salutaris. Booklets (v383): propers only; five print layouts.
 - Plan document for Joseph: claude.ai artifact "The Dominican Office: plan to completion (1909 and 1954)".
+
+## Status 9 Dec 2026, evening (paused by Joseph): read this first when he says "continue"
+
+Eye-checked and saved in tools/b09/fix/ (nothing of it live yet):
+- Proper of Time, essentially the whole year: tempora_nat, nat2, quad, pasch, pasch2, hist (Claude Duet, PR #2-4), t1 (Septuagesima
+  to Passiontide Matins, Paschaltide weekdays, Rogations), t2 (Advent with Matins and O antiphons, Epiphany-week lessons,
+  pt11-pt22, resumed Sundays res-pe2-0 ... res-pe5-0). Gaps: the Circumcision lessons i-iii (pages missing from the scan: try the
+  1894 Breviary on Drive), pasch2-0 responsories (none printed).
+- Commons: commune1909_eyepass.json (Claude Duet, PR #5): all Commons incl. Paschaltide + Votive Offices of St Vincent, St Dominic,
+  St Thomas. Left: Votive Corpus Christi, Our Lady, Officium quotidianum (vol 1 pdf 1450-1479), promised in a new PR.
+- Saints: s_marapr.json (42 feasts; left: Paschal forms of St Joseph, Gabriel, Annunciation, Vincent; the octave days of the
+  Annunciation and of Vincent); s_mayjun.json (11 feasts, stopped mid-May/June); s_julsep.json (2 feasts, just begun).
+  Grok (PR #6, still open, branch eyepass-grok): Office of the Dead (partly not_ok), Septem psalmi, 1 Aug; continuing August.
+- Martyrology 1890 (for Prime): mart1890.json, front matter, 21 movable feasts, 1 Jan - 10 Mar. Continue from 11 Mar (pdf 35R);
+  a second copy /tmp/src/mart/1lYITx...pdf (Drive 1lYITxWzgCi-11w9ZM9dnhC6fJNLCeZwG) fills blank patches and the slip of 11 Feb.
+  QUESTION for Joseph: this copy has later printed slips (11 Feb Lourdes, 20 Feb) and hand changes to ranks: follow the print, or
+  the slips (closer to 1909)? The moon's age (Luna) must be computed from the epact (front matter explains the tables).
+- Build: branch office1909-build (pushed, NOT merged, UNREVIEWED): build.py +1126 lines reading the tempora files, 97 days rebuilt.
+  Review, test (Playwright, every Hour of the sample dates), extend to the Commons/saints/Martyrology files, then merge.
+- Drive: Joseph added ~286 books with a catalogue (Dominican_Drive_catalogue_for_AI.jsonl, Drive 15tUF73vX4f-p9AQE_yX_hJDUTFXSU3bc):
+  Matins chant for 1909 = Jandel Antiphonarium 1862 (notated, day and night). English references (1967 Breviary, 1955
+  Martyrology, 1948/1959 Missals) probably under copyright: check our translations against them, do not copy.
+- Next: review and merge the build; saints of May-Nov; Martyrology 11 Mar-31 Dec; Votive Offices of Our Lady (Duet); Grok's PR.

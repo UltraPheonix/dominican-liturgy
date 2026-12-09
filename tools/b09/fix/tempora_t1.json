@@ -1,0 +1,2226 @@
+{
+ "days": {
+  "sept1-0": {
+   "mat": {
+    "rubrics": [
+     "IN I. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pagg. 4-9.",
+     "IN II. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pagg. 10-13.",
+     "IN III. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pagg. 13-15."
+    ],
+    "lesson_heads": {
+     "1": "Incipit liber Génesis. Lectio j. Cap. 1.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "Incipit Epístola beáti Pauli Apóstoli ad Colossénses. Lectio iv. Cap. 1.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 20.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "In princípio creávit Deus cælum, et terram. Terra autem erat inánis et vácua, et ténebræ erant super fáciem abyssi: et Spíritus Dei ferebátur super aquas. Dixítque Deus: Fiat lux. Et facta est lux. Et vidit Deus lucem quod esset bona: et divísit lucem a ténebris. Appellavítque lucem Diem, et ténebras Noctem: factúmque est véspere et mane, dies unus. Dixit quoque Deus: Fiat firmaméntum in médio aquárum: et dívidat aquas ab aquis. Et fecit Deus firmaméntum, divisítque aquas, quæ erant sub firmaménto, ab his, quæ erant super firmaméntum. Et factum est ita. Vocavítque Deus firmaméntum, Cælum: et factum est véspere et mane, dies secúndus.",
+     "2": "Dixit vero Deus: Congregéntur aquæ, quæ sub cælo sunt, in locum unum: et appáreat árida. Et factum est ita. Et vocávit Deus áridam, Terram, congregationésque aquárum appellávit Mária. Et vidit Deus quod esset bonum. Et ait: Gérminet terra herbam viréntem, et faciéntem semen, et lignum pomíferum fáciens fructum juxta genus suum, cujus semen in semetípso sit super terram. Et factum est ita. Et prótulit terra herbam viréntem, et faciéntem semen juxta genus suum, lignúmque fáciens fructum, et habens unumquódque seméntem secúndum spéciem suam. Et vidit Deus quod esset bonum. Et factum est véspere et mane, dies tértius.",
+     "3": "Dixit autem Deus: Fiant luminária in firmaménto cæli, et dívidant diem ac noctem, et sint in signa et témpora, et dies et annos: ut lúceant in firmaménto cæli, et illúminent terram. Et factum est ita. Fecítque Deus duo luminária magna: lumináre majus, ut præésset diéi: et lumináre minus, ut præésset nocti: et stellas. Et pósuit eas in firmaménto cæli, ut lucérent super terram, et præéssent diéi ac nocti, et divíderent lucem ac ténebras. Et vidit Deus quod esset bonum. Et factum est véspere et mane, dies quartus.",
+     "4": "Paulus Apóstolus Jesu Christi per voluntátem Dei, et Timótheus frater: eis, qui sunt Colóssis, sanctis et fidélibus frátribus in Christo Jesu. Grátia vobis, et pax a Deo Patre nostro, et Dómino Jesu Christo. Grátias ágimus Deo et Patri Dómini nostri Jesu Christi semper pro vobis orántes: audiéntes fidem vestram in Christo Jesu, et dilectiónem, quam habétis in sanctos omnes propter spem, quæ repósita est vobis in cælis: quam audístis in verbo veritátis Evangélii: quod pervénit ad vos, sicut et in univérso mundo est, et fructíficat, et crescit sicut in vobis, ex ea die, qua audístis, et cognovístis grátiam Dei in veritáte, sicut didicístis ab Epaphra caríssimo consérvo nostro, qui est fidélis pro vobis miníster Christi Jesu, qui étiam manifestávit nobis dilectiónem vestram in spíritu.",
+     "5": "Ideo et nos ex qua die audívimus, non cessámus pro vobis orántes, et postulántes ut impleámini agnitióne voluntátis ejus, in omni sapiéntia et intelléctu spiritáli: ut ambulétis digne Deo per ómnia placéntes: in omni ópere bono fructificántes, et crescéntes in sciéntia Dei: in omni virtúte confortáti secúndum poténtiam claritátis ejus in omni patiéntia, et longanimitáte cum gáudio grátias agéntes Deo Patri, qui dignos nos fecit in partem sortis sanctórum in lúmine.",
+     "6": "Qui erípuit nos de potestáte tenebrárum, et tránstulit in regnum Fílii dilectiónis suæ, in quo habémus redemptiónem per sánguinem ejus, remissiónem peccatórum: qui est imágo Dei invisíbilis, primogénitus omnis creatúræ: quóniam in ipso cóndita sunt univérsa in cælis, et in terra, visibília, et invisibília, sive Throni, sive Dominatiónes, sive Principátus, sive Potestátes: ómnia per ipsum, et in ipso creáta sunt: et ipse est ante omnes, et ómnia in ipso constant. Et ipse est caput córporis Ecclésiæ, qui est princípium, primogénitus ex mórtuis.",
+     "7": "Regnum cælórum hómini patrifamílias símile dícitur, qui ad excoléndam víneam suam operários condúcit. Quis vero patrisfamílias similitúdinem réctius tenet, quam Cónditor noster, qui regit quos cóndidit, et eléctos suos sic in hoc mundo póssidet, quasi subjéctos dóminus in domo? Qui habet víneam, universálem scílicet Ecclésiam, quæ ab Abel justo usque ad últimum eléctum, qui in fine mundi nascitúrus est, quot sanctos prótulit, quasi tot pálmites misit.",
+     "8": "Hic ítaque paterfamílias ad excoléndam víneam suam, mane, hora tértia, sexta, nona, et undécima operários condúcit: quia a mundi hujus inítio usque in finem, ad erudiéndam plebem fidélium, prædicatóres congregáre non déstitit. Mane étenim mundi fuit ab Adam usque ad Noe: hora vero tértia a Noe usque ad Abraham: sexta quoque ab Abraham usque ad Móysen: nona autem a Móyse usque ad advéntum Dómini: undécima vero ab advéntu Dómini usque ad finem mundi. In qua prædicatóres sancti Apóstoli missi sunt, qui mercédem plenam et tarde veniéntes accepérunt.",
+     "9": "Ad erudiéndam ergo Dóminus plebem suam, quasi ad excoléndam víneam suam, nullo témpore déstitit operários míttere: quia et prius per Patres, et póstmodum per legis Doctóres et Prophétas, ad extrémum vero per Apóstolos, dum plebis suæ mores excóluit, quasi per operários in víneæ cultúra laborávit: quamvis in quólibet módulo, vel mensúra, quisquis cum fide recta bonæ prædicátor actiónis éxstitit, hujus víneæ operárius fuit."
+    },
+    "gospel7": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile est regnum cælórum hómini patrifamílias, qui éxiit primo mane condúcere operários in víneam suam. Et réliqua.",
+    "homily7": "Homilía sancti Gregórii Papæ. (Hom. 19. in Evang. post init.)",
+    "resp": {
+     "1": [
+      "In princípio fecit Deus cælum, et terram: et creávit in ea hóminem",
+      "Ad imáginem, et similitúdinem suam.",
+      [
+       "Formávit ígitur Deus hóminem de limo terræ, et inspirávit in fáciem ejus spiráculum vitæ."
+      ],
+      false
+     ],
+     "2": [
+      "In princípio Deus creávit cælum, et terram: et Spíritus Dómini ferebátur super aquas: et vidit Deus cuncta quæ fécerat:",
+      "Et erant valde bona.",
+      [
+       "Igitur perfécti sunt cæli et terra, et omnis ornátus eórum."
+      ],
+      false
+     ],
+     "3": [
+      "Igitur perfécti sunt cæli et terra, et omnis ornátus eórum: complevítque Deus die séptimo opus suum quod fécerat:",
+      "Et requiévit Ab omni ópere quod patrárat.",
+      [
+       "Vidit Deus cuncta quæ fécerat: et erant valde bona."
+      ],
+      [
+       "Et requiévit.",
+       "Ab omni ópere quod patrárat."
+      ]
+     ],
+     "4": [
+      "Formávit ígitur Dóminus hóminem de limo terræ, et inspirávit in fáciem ejus spiráculum vitæ, et factus est homo",
+      "In ánimam vivéntem.",
+      [
+       "In princípio fecit Deus cælum, et terram, et creávit in ea hóminem."
+      ],
+      false
+     ],
+     "5": [
+      "Tulit ergo Dóminus hóminem, et pósuit eum in Paradíso voluptátis,",
+      "Ut operarétur, et custodíret illum.",
+      [
+       "Plantáverat autem Dóminus Deus Paradísum voluptátis a princípio: in quo pósuit hóminem quem formáverat."
+      ],
+      false
+     ],
+     "6": [
+      "Dixit Dóminus Deus: Non est bonum hóminem esse solum:",
+      "Faciámus ei adjutórium símile sibi.",
+      [
+       "Adæ vero non inveniebátur adjútor símilis sibi: dixit quoque Deus."
+      ],
+      [
+       "Faciámus ei.",
+       "Faciámus ei."
+      ]
+     ],
+     "7": [
+      "Immisit Dóminus sopórem in Adam, et tulit unam de costis ejus: et ædificávit costam, quam túlerat de Adam, in mulíerem, et addúxit eam ad Adam, ut vidéret quid vocáret eam:",
+      "Et vocávit nomen ejus Virágo, quia de viro sumpta est.",
+      [
+       "Cumque obdormísset, tulit unam de costis ejus, et replévit carnem pro ea."
+      ],
+      [
+       "Et vocávit nomen ejus Virágo.",
+       false
+      ]
+     ],
+     "8": [
+      "Ecce Adam quasi unus ex nobis factus est, sciens bonum, et malum:",
+      "Vidéte ne forte sumat de ligno vitæ, et vivat in ætérnum.",
+      [
+       "Chérubim collocávit Dóminus, et flámmeum gládium, atque versátilem, ad custodiéndam viam ligni vitæ, et ait."
+      ],
+      [
+       "Vidéte ne forte.",
+       false
+      ]
+     ],
+     "9": [
+      "Ubi est Abel frater tuus? dixit Dóminus ad Cain. Néscio Dómine: numquid custos fratris mei sum ego? Et dixit ad eum: Quid fecísti?",
+      "Ecce vox sánguinis fratris tui Abel clamat ad me de terra.",
+      [
+       "Maledíctus eris super terram, quæ apéruit os suum, et suscépit sánguinem fratris tui de manu tua."
+      ],
+      [
+       "Ecce vox.",
+       "Ecce vox. ℟. Ubi est Abel."
+      ]
+     ]
+    },
+    "note": "Resp i, iv, v: the printed repeats drop the comma of the respond ('Ad imáginem et similitúdinem suam.', 'Ut operarétur et custodíret illum.'). Resp vii 'Immisit' unaccented as printed.",
+    "pages": "v1 pdf 418-421 (book p. 332-335)"
+   }
+  },
+  "sept1-1": {
+   "pages": "v1 pdf 422-423 (book p. 336-337)",
+   "mat": {
+    "rubrics": [
+     "¶ ℟℟. matutinalia præcedentis Dominicæ et aliarum subsequentium usque ad Pascha, dicantur etiam per Hebdomadam in profestis diebus secundum ordinem Nocturnorum et Feriarum qui præscribitur in Rubricis generalibus §. vij. num. 1."
+    ],
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Igitur perfécti sunt cæli et terra, et omnis ornátus eórum. Complevítque Deus die séptimo opus suum quod fécerat: et requiévit die séptimo ab univérso ópere quod patrárat. Et benedíxit diéi séptimo; et sanctificávit illum: quia in ipso cessáverat ab omni ópere suo quod creávit Deus ut fáceret. Istæ sunt generatiónes cæli et terræ, quando creáta sunt, in die quo fecit Dóminus Deus cælum et terram: et omne virgúltum agri ántequam orirétur in terra, omnémque herbam regiónis priúsquam germináret.",
+     "2": "Non enim plúerat Dóminus Deus super terram, et homo non erat qui operarétur terram: sed fons ascendébat e terra, írrigans univérsam superfíciem terræ. Formávit ígitur Dóminus Deus hóminem de limo terræ, et inspirávit in fáciem ejus spiráculum vitæ, et factus est homo in ánimam vivéntem. Plantáverat autem Dóminus Deus Paradísum voluptátis a princípio: in quo pósuit hóminem quem formáverat.",
+     "3": "Produxitque Dóminus Deus de humo omne lignum pulchrum visu, et ad vescéndum suáve: lignum étiam vitæ in médio Paradísi, lignúmque sciéntiæ boni et mali. Et flúvius egrediebátur de loco voluptátis ad irrigándum Paradísum, qui inde divíditur in quátuor cápita. Nomen uni Phison: ipse est qui círcuit omnem terram Hévilath, ubi náscitur aurum: et aurum terræ illíus óptimum est: ibi invenítur bdéllium, et lapis onychínus."
+    }
+   }
+  },
+  "sept1-2": {
+   "pages": "v1 pdf 423 (book p. 337)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Tulit ergo Dóminus Deus hóminem, et pósuit eum in Paradíso voluptátis, ut operarétur, et custodíret illum: præcepítque ei dicens: Ex omni ligno Paradísi cómede: de ligno autem sciéntiæ boni et mali ne cómedas. In quocúmque enim die coméderis ex eo, morte moriéris. Dixit quoque Dóminus Deus: Non est bonum esse hóminem solum: faciámus ei adjutórium símile sibi.",
+     "2": "Formatis ígitur, Dóminus Deus, de humo cunctis animántibus terræ, et univérsis volatílibus cæli, addúxit ea ad Adam, ut vidéret quid vocáret ea. Omne enim quod vocávit Adam ánimæ vivéntis, ipsum est nomen ejus. Appellavítque Adam nomínibus suis cuncta animántia, et univérsa volatília cæli, et omnes béstias terrae. Adæ vero non inveniebátur adjútor símilis ejus.",
+     "3": "Immisit ergo Dóminus Deus sopórem in Adam: cumque obdormísset, tulit unam de costis ejus, et replévit carnem pro ea. Et ædificávit Dóminus Deus costam, quam túlerat de Adam, in mulíerem: et addúxit eam ad Adam. Dixítque Adam: Hoc nunc, os ex óssibus meis, et caro de carne mea: hæc vocábitur Virágo, quóniam de viro sumpta est."
+    },
+    "note": "Lesson ii 'terrae' printed with a and e apart (not the æ ligature): kept as printed."
+   }
+  },
+  "sept1-3": {
+   "pages": "v1 pdf 424 (book p. 338)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Sed et serpens erat callídior cunctis animántibus terræ quæ fécerat Dóminus Deus. Qui dixit ad mulíerem: Cur præcépit vobis Deus ut non comederétis de omni ligno Paradisi? Cui respóndit múlier: De fructu lignórum, quæ sunt in Paradíso, véscimur: de fructu vero ligni, quod est in médio Paradísi, præcépit nobis Deus ne comederémus: et ne tangerémus illud, ne forte moriámur.",
+     "2": "Dixit autem serpens ad mulíerem: Nequáquam morte moriémini. Scit enim Deus quod in quocúmque die comedéritis ex eo, aperiéntur óculi vestri: et éritis sicut Dii, sciéntes bonum et malum. Vidit ígitur múlier quod bonum esset lignum ad vescéndum, et pulchrum óculis, aspectúque delectábile: et tulit de fructu illíus, et comédit: dedítque viro suo, qui comédit. Et apérti sunt óculi ambórum.",
+     "3": "Cumque cognovíssent se esse nudos, consuérunt fólia ficus, et fecérunt sibi perizómata. Et cum audíssent vocem Dómini Dei deambulántis in Paradíso ad auram post merídiem, abscóndit se Adam et uxor ejus a fácie Dómini Dei in médio ligni Paradísi. Vocavítque Dóminus Deus Adam, et dixit ei: Ubi es? Qui ait: Vocem tuam audívi in Paradíso; et tímui, eo quod nudus essem, et abscóndi me."
+    }
+   }
+  },
+  "sept1-4": {
+   "pages": "v1 pdf 424 (book p. 338)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij. Cap. 3. et cap. 4."
+    },
+    "lessons": {
+     "1": "Et ait Dóminus Deus ad serpéntem: Quia fecisti hoc, maledíctus es inter ómnia animántia, et béstias terræ: super pectus tuum gradiéris, et terram cómedes cunctis diébus vitæ tuæ. Inimicítias ponam inter te et mulíerem, et semen tuum et semen illíus: ipsa cónteret caput tuum, et tu insidiáberis calcáneo ejus. Mulíeri quoque dixit: Multiplicábo ærúmnas tuas, et concéptus tuos: in dolóre páries fílios, et sub viri potestáte eris, et ipse dominábitur tui.",
+     "2": "Adæ vero dixit: Quia audísti vocem uxóris tuæ, et comedísti de ligno, ex quo præcéperam tibi, ne coméderes, maledícta terra in ópere tuo: in labóribus cómedes ex ea cunctis diébus vitæ tuæ. Spinas et tríbulos germinábit tibi, et cómedes herbam terræ. In sudóre vultus tui vescéris pane, donec revertáris in terram de qua sumptus es: quia pulvis es, et in púlverem revertéris.",
+     "3": "Et vocávit Adam nomen uxóris suæ, Heva: eo quod mater esset cunctórum vivéntium. Adam vero cognóvit uxórem suam Hevam: quæ concépit et péperit Cain, dicens: Possédi hóminem per Deum. Rursúmque péperit fratrem ejus Abel. Fuit autem Abel pastor óvium, et Cain agrícola."
+    }
+   }
+  },
+  "sept1-5": {
+   "pages": "v1 pdf 425 (book p. 339)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 4.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Factum est autem post multos dies ut offérret Cain de frúctibus terræ múnera Dómino. Abel quoque óbtulit de primogénitis gregis sui, et de adípibus eórum: et respéxit Dóminus ad Abel, et ad múnera ejus. Ad Cain vero, et ad múnera illíus non respéxit: iratúsque est Cain veheménter, et cóncidit vultus ejus.",
+     "2": "Dixitque Dóminus ad eum: Quare irátus es? et cur cóncidit fácies tua? Nonne si bene égeris, recípies: sin autem male, statim in fóribus peccátum áderit? sed sub te erit appetítus ejus, et tu domináberis illíus. Dixítque Cain ad Abel fratrem suum: Egrediámur foras. Cumque essent in agro, consurréxit Cain advérsus fratrem suum Abel, et interfécit eum.",
+     "3": "Et ait Dóminus ad Cain: Ubi est Abel frater tuus? Qui respóndit: Néscio. Num custos fratris mei sum ego? Dixítque ad eum: Quid fecísti? Vox sánguinis fratris tui clamat ad me de terra. Nunc ígitur maledíctus eris super terram, quæ apéruit os suum, et suscépit sánguinem fratris tui de manu tua. Cum operátus fúeris eam, non dabit tibi fructus suos: vagus et prófugus eris super terram."
+    }
+   }
+  },
+  "sept1-6": {
+   "pages": "v1 pdf 425 (book p. 339)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 4.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij. Cap. 5."
+    },
+    "lessons": {
+     "1": "Dixitque Cain ad Dóminum: Major est iníquitas mea, quam ut véniam mérear. Ecce éjicis me hódie a fácie terræ, et a fácie tua abscóndar, et ero vagus et prófugus in terra: omnis ígitur qui invénerit me, occídet me. Dixítque ei Dóminus: Nequáquam ita fiet: sed omnis qui occíderit Cain, séptuplum puniétur. Posuítque Dóminus Cain signum, ut non interficeret eum omnis qui invenísset eum.",
+     "2": "Egressusque Cain a fácie Dómini, habitávit prófugus in terra ad orientálem plagam Eden. Cognóvit autem Cain uxórem suam, quæ concépit, et péperit Henoch, et ædificávit civitátem, vocavítque nomen ejus ex nómine filii sui, Henoch. Porro Henoch génuit Irad, et Irad génuit Mavíael, et Mavíael génuit Mathúsael, et Mathúsael génuit Lamech, qui accépit duas uxóres.",
+     "3": "Hic est liber generatiónis Adam. In die, qua creávit Deus hóminem, ad similitúdinem Dei fecit illum. Másculum et féminam creávit eos, et benedixit illis: et vocávit nomen eórum Adam, in die quo creáti sunt. Vixit autem Adam centum trigínta annis: et génuit fílium ad imáginem et similitúdinem suam, vocavítque nomen ejus Seth."
+    }
+   }
+  },
+  "sept2-0": {
+   "mat": {
+    "pages": "v1 pdf 426-429 (book p. 340-343)",
+    "rubrics": [
+     "IN I. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pag. 4-9.",
+     "IN II. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pagg. 10-13.",
+     "IN III. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pagg. 13-15."
+    ],
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 6.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "De Epístola ad Colossénses. Lectio iv. Cap. 2.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 8.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "Cumque cœpíssent hómines multiplicári super terram, et fílias procreássent, vidéntes fílii Dei fílias hóminum quod essent pulchræ, accepérunt sibi uxóres ex ómnibus, quas elégerant. Dixítque Deus: Non permanébit spíritus meus in hómine in ætérnum, quia caro est: erúntque dies illíus centum vigínti annórum. Gigántes autem erant super terram in diébus illis. Postquam enim ingréssi sunt fílii Dei ad fílias hóminum, illæque genuérunt, isti sunt poténtes a sæculo viri famósi.",
+     "2": "Videns autem Deus quod multa malítia hóminum esset in terra, et cuncta cogitátio cordis inténta esset ad malum omni témpore, pœnítuit eum quod hóminem fecísset in terra. Et tactus dolóre cordis intrínsecus, Delébo, inquit, hóminem, quem creávi, a fácie terræ, ab hómine usque ad animántia, a réptili usque ad vólucres cæli: pœnitet enim me fecísse eos. Noe vero invénit grátiam coram Dómino.",
+     "3": "Hæ sunt generatiónes Noe: Noe vir justus atque perféctus fuit in generatiónibus suis, cum Deo ambulávit. Et génuit tres fílios, Sem, Cham, et Japheth. Corrúpta est autem terra coram Deo, et repléta est iniquitáte. Cumque vidísset Deus terram esse corrúptam, (omnis quippe caro corrúperat viam suam super terram) dixit ad Noe: Finis univérsæ carnis venit coram me: repléta est terra iniquitáte a fácie eórum, et ego dispérdam eos cum terra.",
+     "4": "Volo enim vos scire qualem sollicitúdinem hábeam pro vobis, et pro iis, qui sunt Laodíciæ, et quicúmque non vidérunt fáciem meam in carne; ut consoléntur corda ipsórum, instrúcti in caritáte, et in omnes divítias plenitúdinis intelléctus, in agnitiónem mystérii Dei Patris et Christi Jesu: in quo sunt omnes thesáuri sapiéntiæ, et sciéntiæ abscónditi. Hoc autem dico, ut nemo vos decípiat in sublimitáte sermónum. Nam etsi córpore absens sum, sed spíritu vobíscum sum gaudens, et videns órdinem vestrum, et firmaméntum ejus, quæ in Christo est, fídei vestræ.",
+     "5": "Videte ne quis vos decípiat per philosophíam, et inánem falláciam secúndum traditiónem hóminum, secúndum eleménta mundi, et non secúndum Christum: quia in ipso inhábitat omnis plenitúdo divinitátis corporáliter: et estis in illo repléti, qui est caput omnis principátus, et potestátis: in quo et circumcísi estis circumcisióne non manu facta in exspoliatióne córporis carnis, sed in circumcisióne Christi: consepúlti ei in baptísmo, in quo et resurrexístis per fidem operatiónis Dei, qui suscitávit illum a mórtuis.",
+     "6": "Et vos cum mórtui essétis in delíctis, et præpútio carnis vestræ, convivificávit cum illo, donans vobis ómnia delícta: delens quod advérsus nos erat chirógraphum decréti, quod erat contrárium nobis, et ipsum tulit de médio, affígens illud cruci: et exspólians principátus, et potestátes tradúxit confidénter, palam triúmphans illos in semetípso.",
+     "7": "Lectio sancti Evangélii, quam modo, fratres caríssimi, audístis, expositióne non índiget, sed admonitióne. Quam enim per semetípsam Véritas expósuit, hanc discútere humána fragílitas non præsúmat. Sed est quod sollícite in hac ipsa expositióne Domínica pensáre debeámus: quia, si nos vobis semen verbum, agrum mundum, vólucres dæmónia, spinas divítias significáre dicerémus; ad credéndum nobis mens fórsitan vestra dubitáret.",
+     "8": "Unde et idem Dóminus per semetípsum dignátus est expónere quod dicébat; ut sciátis rerum significatiónes quærere in iis étiam, quæ per semetípsum nóluit explanáre. Exponéndo ergo quod dixit, figuráte se loqui innótuit: quátenus certos nos rédderet, cum vobis nostra fragílitas verbórum illíus figúras aperíret. Quis enim mihi unquam créderet, si spinas divítias interpretári voluíssem, máxime cum illæ pungant, istæ deléctent?",
+     "9": "Et tamen spinæ sunt, quia cogitatiónum suárum punctiónibus mentem lácerant: et cum usque ad peccátum pértrahunt, quasi inflícto vúlnere cruéntant. Quas bene hoc in loco, álio Evangelísta testánte, nequáquam Dóminus divítias, sed falláces divítias appéllat. Falláces enim sunt, quæ nobíscum diu permanére non possunt: falláces sunt, quæ mentis nostræ inópiam non expéllunt. Solæ autem divítiæ veræ sunt, quæ nos dívites virtútibus fáciunt."
+    },
+    "gospel7": "In illo témpore: Cum turba plúrima convenírent, et de civitátibus properárent ad Jesum, dixit per similitúdinem: Exiit qui séminat, semináre semen suum. Et réliqua.",
+    "homily7": "Homilía sancti Gregórii Papæ. (Hom. 15. in Evang.)",
+    "resp": {
+     "1": [
+      "Noe vir justus atque perféctus, cum Deo ambulávit:",
+      "Et fecit ómnia, quæcúmque præcépit ei Deus.",
+      [
+       "Noe autem invénit grátiam ante Dóminum Deum."
+      ],
+      [
+       "Et fecit ómnia.",
+       false
+      ]
+     ],
+     "2": [
+      "Quadragínta dies et noctes apérti sunt cæli, et ex omni carne habénte spíritum vitæ,",
+      "Ingréssi sunt in arcam: et clausit a foris óstium Dóminus.",
+      [
+       "Noe vero et fílii ejus, uxor ejus et uxóres filiórum ejus."
+      ],
+      [
+       "Ingréssi sunt in arcam.",
+       false
+      ]
+     ],
+     "3": [
+      "Requiévit arca mense séptimo super montes Arméniæ:",
+      "Et aquæ ibant et decrescébant usque ad décimum mensem.",
+      [
+       "Décimo enim mense, primo die mensis, cacúmina móntium apparuérunt."
+      ],
+      [
+       "Et aquæ ibant.",
+       "Et aquæ ibant."
+      ]
+     ],
+     "4": [
+      "Volens Noe scire si jam cessássent aquæ, emísit colúmbam: quæ ramum viréntis olívæ in ore suo déferens,",
+      "Ad arcam revérsa est.",
+      [
+       "Déferens autem signum cleméntiæ Dei colúmba in ore suo."
+      ],
+      false
+     ],
+     "5": [
+      "Ædificávit Noe altáre Dómino, ófferens super illud holocáustum: odoratúsque est Dóminus odórem suavitátis, et benedíxit eis dicens:",
+      "Créscite, et multiplicámini, et repléte terram.",
+      [
+       "Ecce ego státuam pactum meum vobíscum, et cum sémine vestro post vos."
+      ],
+      [
+       "Créscite, et multiplicámini.",
+       false
+      ]
+     ],
+     "6": [
+      "Ponam arcum meum in núbibus cæli, dixit Dóminus ad Noe:",
+      "Et recordábor fœderis mei, quod pépigi tecum.",
+      [
+       "Cumque obdúxero núbibus cælum, apparébit arcus meus in núbibus."
+      ],
+      [
+       "Et recordábor fœderis mei, quod pépigi tecum.",
+       "Et recordábor."
+      ]
+     ],
+     "7": [
+      "Per memetípsum jurávi, dicit Dóminus, non adjíciam ultra aquas dilúvii super terram: pacti mei recordábor,",
+      "Ut non perdam aquis dilúvii omnem carnem.",
+      [
+       "Arcum meum ponam in núbibus, et erit signum fœderis inter me, et inter terram."
+      ],
+      [
+       "Ut non perdam.",
+       false
+      ]
+     ],
+     "8": [
+      "Ecce ego státuam pactum meum vobíscum, et cum sémine vestro post vos:",
+      "Neque erit deínceps dilúvium díssipans terram.",
+      [
+       "Erit arcus meus in núbibus, et vidébo illum, et recordábor fœderis mei sempitérni."
+      ],
+      [
+       "Neque erit deínceps.",
+       false
+      ]
+     ],
+     "9": [
+      "Benedícens ergo Deus Noe ait: Nequáquam ultra maledícam terræ propter hóminem:",
+      "Ad imáginem quippe Dei factus est homo.",
+      [
+       "Hoc erit signum fœderis inter me et terram: arcum meum ponam in núbibus cæli."
+      ],
+      [
+       "Ad imáginem.",
+       "Ad imáginem. ℟. Benedícens ergo."
+      ]
+     ]
+    }
+   }
+  },
+  "sept2-1": {
+   "pages": "v1 pdf 430 (book p. 344)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 7.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Fecit ergo Noe ómnia, quæ mandáverat ei Dóminus. Erátque sexcentórum annórum quando dilúvii aquæ inundavérunt super terram. Et ingréssus est Noe et fílii ejus, uxor ejus et uxóres filiórum ejus cum eo in arcam propter aquas dilúvii. De animántibus quoque mundis et immúndis, et de volúcribus, et ex omni, quod movétur super terram, duo et duo ingréssa sunt ad Noe in arcam, másculus et fémina, sicut præcéperat Dóminus Noe.",
+     "2": "Cumque transíssent septem dies, aquæ dilúvii inundavérunt super terram. Anno sexcentésimo vitæ Noe, mense secúndo, septimodécimo die mensis, rupti sunt omnes fontes abyssi magnæ, et cataráctæ cæli apértæ sunt: et facta est plúvia super terram quadragínta diébus et quadragínta nóctibus.",
+     "3": "In artículo diéi illíus ingréssus est Noe, et Sem, et Cham, et Japheth fílii ejus: uxor illíus, et tres uxóres filiórum ejus cum eis in arcam: ipsi et omne ánimal secúndum genus suum, univérsaque juménta in génere suo, et omne quod movétur super terram in génere suo, cunctúmque volátile secúndum genus suum, univérsæ aves, omnésque vólucres ingréssæ sunt ad Noe in arcam."
+    }
+   }
+  },
+  "sept2-2": {
+   "pages": "v1 pdf 431 (book p. 345)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 7.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Factumque est dilúvium quadragínta diébus super terram: et multiplicátæ sunt aquæ, et elevavérunt arcam in sublíme a terra. Veheménter enim inundavérunt: et ómnia replevérunt in superfície terræ: porro arca ferebátur super aquas. Et aquæ prævaluérunt nimis super terram: opertíque sunt omnes montes excélsi sub univérso cælo.",
+     "2": "Quindecim cúbitis áltior fuit aqua super montes, quos operúerat. Consúmptaque est omnis caro quæ movebátur super terram, vólucrum, animántium, bestiárum, omniúmque reptílium, quæ reptant super terram: univérsi hómines, et cuncta, in quibus spiráculum vitæ est in terra, mórtua sunt.",
+     "3": "Et delévit omnem substántiam, quæ erat super terram, ab hómine usque ad pecus, tam réptile quam vólucres cæli: et deléta sunt de terra: remánsit autem solus Noe, et qui cum eo erant in arca. Obtinuerúntque aquæ terram centum quinquagínta diébus."
+    }
+   }
+  },
+  "sept2-3": {
+   "pages": "v1 pdf 431 (book p. 345)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 8.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Cumque transíssent quadragínta dies, apériens Noe fenéstram arcæ, quam fécerat, dimísit corvum: qui egrediebátur, et non revertebátur, donec siccaréntur aquæ super terram. Emísit quoque colúmbam post eum, ut vidéret si jam cessássent aquæ super fáciem terræ. Quæ cum non invenísset ubi requiésceret pes ejus, revérsa est ad eum in arcam: aquæ enim erant super univérsam terram: extendítque manum, et apprehénsam íntulit in arcam.",
+     "2": "Exspectatis autem ultra septem diébus áliis, rursum dimísit colúmbam ex arca. At illa venit ad eum ad vésperam, portans ramum olívæ viréntibus fóliis in ore suo. Intelléxit ergo Noe quod cessássent aquæ super terram. Exspectavítque nihilóminus septem álios dies: et emísit colúmbam, quæ non est revérsa ultra ad eum. Igitur sexcentésimo primo anno, primo mense, prima die mensis imminútæ sunt aquæ super terram.",
+     "3": "Et apériens Noe tectum arcæ, aspéxit, vidítque quod exsiccáta esset superfícies terræ. Mense secúndo, séptimo et vigésimo die mensis arefácta est terra. Locútus est autem Deus ad Noe, dicens: Egrédere de arca, tu et uxor tua, fílii tui et uxóres filiórum tuórum tecum: cuncta animántia, quæ sunt apud te, ex omni carne."
+    }
+   }
+  },
+  "sept2-4": {
+   "pages": "v1 pdf 431-432 (book p. 345-346)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 8.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij. Cap. 9."
+    },
+    "lessons": {
+     "1": "Egressus est ergo Noe, et fílii ejus: uxor illíus, et uxóres filiórum ejus cum eo. Sed et ómnia animántia, juménta, et reptília quæ reptant super terram secúndum genus suum, egréssa sunt de arca. Ædificávit autem Noe altáre Dómino: et tollens de cunctis pecóribus et volúcribus mundis, óbtulit holocáusta super altáre.",
+     "2": "Odoratusque est Dóminus odórem suavitátis, et ait: Nequáquam ultra maledícam terræ propter hómines: sensus enim et cogitátio humáni cordis in malum prona sunt ab adolescéntia sua: non ígitur ultra percútiam omnem ánimam vivéntem sicut feci. Cunctis diébus terræ, seméntis et messis, frigus et æstus, æstas et hiems, nox et dies non requiéscent.",
+     "3": "Benedixitque Deus Noe et fíliis ejus. Et dixit ad eos: Créscite, et multiplicámini, et repléte terram. Et terror vester ac tremor sit super cuncta animália terræ, et super omnes vólucres cæli, cum univérsis quæ movéntur super terram: omnes pisces maris mánui vestræ tráditi sunt. Et omne, quod movétur et vivit, erit vobis in cibum: quasi ólera viréntia trádidi vobis ómnia. Excépto, quod carnem cum sánguine non comedétis."
+    }
+   }
+  },
+  "sept2-5": {
+   "pages": "v1 pdf 432 (book p. 346)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 9.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Dixitque Deus: Hoc signum fœderis quod do inter me et vos, et ad omnem ánimam vivéntem, quæ est vobíscum in generatiónes sempitérnas: Arcum meum ponam in núbibus, et erit signum fœderis inter me, et inter terram. Cumque obdúxero núbibus cælum, apparébit arcus meus in núbibus: et recordábor fœderis mei vobíscum, et cum omni ánima vivénte quæ carnem végetat: et non erunt ultra aquæ dilúvii ad deléndum univérsam carnem.",
+     "2": "Eritque arcus in núbibus, et vidébo illum, et recordábor fœderis sempitérni quod pactum est inter Deum et omnem ánimam vivéntem univérsæ carnis quæ est super terram. Dixítque Deus ad Noe: Hoc erit signum fœderis, quod constítui inter me et omnem carnem super terram. Erant ergo fílii Noe, qui egréssi sunt de arca, Sem, Cham, et Japheth.",
+     "3": "Cœpitque Noe vir agrícola exercére terram, et plantávit víneam. Bibénsque vinum inebriátus est, et nudátus in tabernáculo suo. Quod cum vidísset Cham pater Chánaan, verénda scílicet patris sui esse nudáta, nuntiávit duóbus frátribus suis foras. At vero Sem et Japheth pállium imposuérunt húmeris suis, et incedéntes retrórsum, operuérunt verénda patris sui: faciésque eórum avérsæ erant, et patris virília non vidérunt."
+    }
+   }
+  },
+  "sept2-6": {
+   "pages": "v1 pdf 432-433 (book p. 346-347)",
+   "mat": {
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 11.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Erat autem terra lábii uníus, et sermónum eorúmdem. Cumque proficisceréntur de oriénte, invenérunt campum in terra Sénnaar, et habitavérunt in eo. Dixítque alter ad próximum suum: Veníte, faciámus láteres, et coquámus eos igni. Habuerúntque láteres pro saxis, et bitúmen pro cæménto: et dixérunt: Veníte, faciámus nobis civitátem et turrim, cujus culmen pertíngat ad cælum: et celebrémus nomen nostrum ántequam dividámur in univérsas terras.",
+     "2": "Descendit autem Dóminus ut vidéret civitátem et turrim, quam ædificábant fílii Adam, et dixit: Ecce, unus est pópulus, et unum lábium ómnibus: cœperúntque hoc fácere, nec desístent a cogitatiónibus suis, donec eas ópere cómpleant. Veníte ígitur, descendámus, et confundámus ibi linguam eórum, ut non áudiat unusquísque vocem próximi sui.",
+     "3": "Atque ita divísit eos Dóminus ex illo loco in univérsas terras, et cessavérunt ædificáre civitátem. Et idcírco vocátum est nomen ejus Babel, quia ibi confúsum est lábium univérsæ terræ: et inde dispérsit eos Dóminus super fáciem cunctárum regiónum. Hæ sunt generatiónes Sem: Sem erat centum annórum quando génuit Arphaxad, biénnio post dilúvium."
+    }
+   }
+  },
+  "sept3-0": {
+   "mat": {
+    "pages": "v1 pdf 433-436 (book p. 347-350)",
+    "rubrics": [
+     "IN I. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pagg. 4-9.",
+     "IN II. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pagg. 10-13.",
+     "IN III. NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Psalterio, pagg. 13-15."
+    ],
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 12.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "De Epístola ad Colossénses. Lectio iv. Cap. 3.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 18.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "Dixit autem Dóminus ad Abram: Egrédere de terra tua, et de cognatióne tua, et de domo patris tui, et veni in terram, quam monstrábo tibi. Faciámque te in gentem magnam, et benedícam tibi, et magnificábo nomen tuum, erísque benedíctus. Benedícam benedicéntibus tibi, et maledícam maledicéntibus tibi, atque in te benedicéntur univérsæ cognatiónes terræ. Egréssus est ítaque Abram sicut præcéperat ei Dóminus, et ivit cum eo Lot.",
+     "2": "Septuaginta quinque annórum erat Abram cum egrederétur de Haran. Tulítque Sárai uxórem suam, et Lot fílium fratris sui, universámque substántiam quam posséderant, et ánimas quas fécerant in Haran: et egréssi sunt ut irent in terram Chánaan. Cumque veníssent in eam, pertransívit Abram terram usque ad locum Sichem, usque ad convállem illústrem: Chananæus autem tunc erat in terra.",
+     "3": "Apparuit autem Dóminus Abram, et dixit ei: Sémini tuo dabo terram hanc. Qui ædificávit ibi altáre Dómino, qui apparúerat ei. Et inde transgrédiens ad montem, qui erat contra oriéntem Bethel, teténdit ibi tabernáculum suum, ab occidénte habens Bethel, et ab oriénte Hai. Ædificávit quoque ibi altáre Dómino, et invocávit nomen ejus. Perrexítque Abram vadens, et ultra progrédiens ad merídiem.",
+     "4": "Igitur, si consurrexístis cum Christo: quæ sursum sunt quærite, ubi Christus est in déxtera Dei sedens: quæ sursum sunt sápite, non quæ super terram. Mórtui enim estis, et vita vestra est abscóndita cum Christo in Deo. Cum Christus apparúerit, vita vestra: tunc et vos apparébitis cum ipso in glória. Mortificáte ergo membra vestra, quæ sunt super terram: fornicatiónem, immundítiam, libídinem, concupiscéntiam malam, et avarítiam, quæ est simulacrórum sérvitus: propter quæ venit ira Dei super fílios incredulitátis: in quibus et vos ambulástis aliquándo, cum viverétis in illis.",
+     "5": "Nunc autem depónite et vos ómnia: iram, indignatiónem, malítiam, blasphémiam, turpem sermónem de ore vestro. Nolíte mentíri ínvicem, exspoliántes vos véterem hóminem cum áctibus suis, et induéntes novum eum, qui renovátur in agnitiónem secúndum imáginem ejus, qui creávit illum. Ubi non est Gentílis, et Judæus, circumcísio, et præpútium, Bárbarus, et Scytha, servus, et liber: sed ómnia, et in ómnibus Christus.",
+     "6": "Induite vos ergo sicut elécti Dei, sancti, et dilécti, víscera misericórdiæ, benignitátem, humilitátem, modéstiam, patiéntiam: supportántes ínvicem, et donántes vobismetípsis si quis advérsus áliquem habet querélam: sicut et Dóminus donávit vobis, ita et vos. Super ómnia autem hæc, caritátem habéte, quod est vínculum perfectiónis: et pax Christi exsúltet in córdibus vestris, in qua et vocáti estis in uno córpore: et grati estóte.",
+     "7": "Redemptor noster, prævídens ex Passióne sua discipulórum ánimos perturbándos, eis longe ante, et ejúsdem Passiónis pœnam, et Resurrectiónis suæ glóriam prædíxit: ut cum eum moriéntem, sicut prædíctum est, cérnerent; étiam resurrectúrum non dubitárent. Sed quia carnáles adhuc discípuli nullo modo valébant cápere verba mystérii, venítur ad miráculum. Ante eórum óculos cæcus lumen recépit: ut qui cæléstis mystérii verba non cáperent, eos ad fidem cæléstia facta solidárent.",
+     "8": "Ecce enim, quis juxta históriam cæcus iste fúerit ignorámus: sed tamen quid per mystérium signíficet, nóvimus. Cæcum quippe est genus humánum, quod in parénte primo a Paradísi gáudiis expúlsum, claritátem supérnæ lucis ignórans, damnatiónis suæ ténebras pátitur. Sed tamen per Redemptóris sui præséntiam illuminátur: ut intérnæ lucis gáudia jam per desidérium vídeat, atque in via vitæ boni óperis gressus ponat.",
+     "9": "Notandum vero est, quod cum Jesus Jéricho appropinquáre dícitur, cæcus illuminátur. Jéricho quippe luna interpretátur; luna autem in sacro elóquio pro deféctu carnis pónitur: quia dum ménstruis moméntis decréscit, deféctum nostræ mortalitátis désignat. Dum ígitur Cónditor nostér appropínquat Jéricho, cæcus ad lumen redit: quia dum Divínitas deféctum nostræ carnis suscépit, humánum genus lumen, quod amíserat, recépit. Unde enim Deus humána pátitur, inde homo ad divína sublevátur."
+    },
+    "gospel7": "In illo témpore: Assúmpsit Jesus duódecim, et ait illis: Ecce ascéndimus Jerosólymam, et consummabúntur ómnia, quæ scripta sunt per prophétas de Fílio hóminis. Et réliqua.",
+    "homily7": "Homilía sancti Gregórii Papæ. (Hom. 2. in Evang.)",
+    "resp": {
+     "1": [
+      "Locútus est Dóminus ad Abram dicens: Egrédere de terra tua, et de cognatióne tua, et veni in terram, quam monstrávero tibi: et fáciam te créscere",
+      "In gentem magnam.",
+      [
+       "Benedícens benedícam tibi, et multiplicábo te."
+      ],
+      false
+     ],
+     "2": [
+      "Reverténti Abram a cæde quátuor regum, occúrrit rex Salem Melchísedech, ófferens panem et vinum, erat enim Dei sacérdos:",
+      "Et benedíxit illi.",
+      [
+       "Benedíctus Abram Deo altíssimo, qui creávit cælum et terram."
+      ],
+      false
+     ],
+     "3": [
+      "Dixit autem Dóminus ad Abram: Ego sum, et pactum meum tecum: sanctificétur in vobis omne masculínum:",
+      "Et erit signum inter me, et semen tuum.",
+      [
+       "Ex te namque egrediétur, in quo omnes gentes benedicéntur."
+      ],
+      [
+       "Et erit signum.",
+       "Et erit signum."
+      ]
+     ],
+     "4": [
+      "Dum staret Abraham ad ílicem Mambre, vidit tres viros ascendéntes per viam: tres vidit,",
+      "Et unum adorávit.",
+      [
+       "Cumque elevásset óculos, apparuérunt ei tres viri stantes juxta eum."
+      ],
+      false
+     ],
+     "5": [
+      "Clamor, inquit Dóminus, Sodomórum et Gomórrhæ venit ad me:",
+      "Descéndam, et vidébo utrum clamórem ópere compléverint.",
+      [
+       "Abraham stabat coram Deo, et ait: Absit a te, Dómine, ut perdas justum cum ímpiis."
+      ],
+      [
+       "Descéndam.",
+       false
+      ]
+     ],
+     "6": [
+      "Ascéndens ergo Deus ab Abraham, pluit ignem et sulphur super Sódomam:",
+      "Abraham mane consúrgens stetit, et evérsas urbes a longe conspéxit.",
+      [
+       "Recordátus est Deus Abraham, et liberávit Lot de subversióne Sódomæ."
+      ],
+      [
+       "Abraham.",
+       "Abraham."
+      ]
+     ],
+     "7": [
+      "Tentávit Deus Abraham, et dixit ad eum:",
+      "Tolle fílium tuum, quem díligis, Isaac: et ófferes illum ibi in holocáustum super unum móntium quem díxero tibi.",
+      [
+       "Vocátus quoque a Dómino respóndit: Adsum: et ait ei Dóminus."
+      ],
+      [
+       "Tolle fílium tuum.",
+       false
+      ]
+     ],
+     "8": [
+      "Angelus Dómini vocávit Abraham, dicens:",
+      "Ne exténdas manum tuam super púerum, eo quod tímeas Dóminum.",
+      [
+       "Cumque extendísset manum, ut immoláret fílium, ecce Angelus Dómini de cælo clamávit, dicens."
+      ],
+      [
+       "Ne exténdas.",
+       false
+      ]
+     ],
+     "9": [
+      "Deus dómini mei Abraham, dírige viam meam:",
+      "Ut cum salúte revértar In domum dómini mei.",
+      [
+       "Obsecro Dómine, fac misericórdiam cum servo tuo."
+      ],
+      [
+       "Ut cum salúte.",
+       "In domum. ℟. Deus dómini mei."
+      ]
+     ]
+    },
+    "note": "Lesson ix 'Cónditor nostér' printed with an accent on noster (misprint, kept as printed)."
+   }
+  },
+  "sept3-1": {
+   "mat": {
+    "pages": "v1 pdf 437-438 (book p. 351-352)",
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 13.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Ascendit ergo Abram de Ægypto, ipse et uxor ejus, et ómnia quæ habébat, et Lot cum eo ad austrálem plagam. Erat autem dives valde in possessióne auri et argénti. Reversúsque est per iter, quo vénerat, a merídie in Bethel usque ad locum ubi prius fíxerat tabernáculum inter Bethel et Hai: in loco altáris quod fécerat prius, et invocávit ibi nomen Dómini.",
+     "2": "Sed et Lot qui erat cum Abram, fuérunt greges óvium, et arménta, et tabernácula. Nec póterat eos cápere terra, ut habitárent simul: erat quippe substántia eórum multa, et nequíbant habitáre commúniter. Unde et facta est rixa inter pastóres gregum Abram et Lot. Eo autem témpore Chananæus et Pherezæus habitábant in terra illa.",
+     "3": "Dixit ergo Abram ad Lot: Ne quæso sit júrgium inter me et te, et inter pastóres meos, et pastóres tuos: fratres enim sumus. Ecce univérsa terra coram te est: recéde a me, óbsecro. Si ad sinístram íeris, ego déxteram tenébo: si tu déxteram elégeris, ego ad sinístram pergam. Elegítque sibi Lot regiónem circa Jordánem, et recéssit ab oriénte."
+    }
+   }
+  },
+  "sept3-2": {
+   "mat": {
+    "pages": "v1 pdf 438 (book p. 352)",
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 15.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Factus est sermo Dómini ad Abram per visiónem dicens: Noli timére Abram, ego protéctor tuus sum, et merces tua magna nimis. Dixítque Abram: Dómine Deus, quid dabis mihi? Ego vadam absque líberis: et fílius procuratóris domus meæ iste Damáscus Eliezer. Addidítque Abram: Mihi autem non dedísti semen: et ecce vernáculus meus, heres meus erit.",
+     "2": "Statimque sermo Dómini factus est ad eum, dicens: Non erit hic heres tuus: sed qui egrediétur de útero tuo, ipsum habébis herédem. Eduxítque eum foras, et ait illi: Súspice cælum, et númera stellas, si potes. Et dixit ei: Sic erit semen tuum. Crédidit Abram Deo, et reputátum est illi ad justítiam.",
+     "3": "Dictumque est ad eum: Scito prænóscens quod peregrínum futúrum sit semen tuum in terra non sua, et subjícient eos servitúti, et afflígent quadringéntis annis. Verúmtamen gentem, cui servitúri sunt, ego judicábo: et post hæc egrediéntur cum magna substántia. Tu autem ibis ad patres tuos in pace, sepúltus in senectúte bona. Generatióne autem quarta reverténtur huc."
+    }
+   }
+  },
+  "quad1-0": {
+   "mat": {
+    "pages": "v1 pdf 446-449 (book p. 360-363)",
+    "nvr": [
+     [
+      "Dicet Dómino., pag. 9."
+     ],
+     [
+      "Ipse liberávit me., pag. 13."
+     ],
+     [
+      "Scápulis suis., pag. 15."
+     ]
+    ],
+    "rubrics": [
+     "IN I. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 4-9. ℣. Dicet Dómino., pag. 9.",
+     "IN II. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 10-13. ℣. Ipse liberávit me., pag. 13.",
+     "IN III. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 13-15. ℣. Scápulis suis., pag. 15."
+    ],
+    "lesson_heads": {
+     "1": "De Joéle Prophéta. Lectio j. Cap. 2.",
+     "2": "De Jona Prophéta. Lectio ij. Cap. 3.",
+     "3": "De Isaía Prophéta. Lectio iij. Cap. 58.",
+     "4": "Sermo sancti Basílii Epíscopi. (Hom. 2. de jejunio.) Lectio iv.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 4.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "Canite tuba in Sion, sanctificáte jejúnium, vocáte cœtum, congregáte pópulum, sanctificáte ecclésiam, coadunáte senes, congregáte párvulos, et sugéntes úbera: egrediátur sponsus de cubíli suo, et sponsa de thálamo suo. Inter vestíbulum et altáre plorábunt sacerdótes minístri Dómini: et dicent: Parce Dómine, parce pópulo tuo: et ne des hereditátem tuam in oppróbrium ut dominéntur eis natiónes. Quare dicunt in pópulis: Ubi est Deus eórum? Zelátus est Dóminus terram suam, et pepércit pópulo suo. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+     "2": "Et pervénit verbum ad regem Nínive: et surréxit de sólio suo, et abjécit vestiméntum suum a se, et indútus est sacco, et sedit in cínere. Et clamávit, et dixit in Nínive ex ore regis et príncipum ejus, dicens: Hómines, et juménta, et boves, et pécora non gustent quidquam: nec pascántur, et aquam non bibant. Et operiántur saccis hómines, et juménta, et clament ad Dóminum in fortitúdine, et convertátur vir a via sua mala, et ab iniquitáte, quæ est in mánibus eórum. Quis scit si convertátur, et ignóscat Deus: et revertátur a furóre iræ suæ, et non períbimus?",
+     "3": "Nolite jejunáre sicut usque ad hanc diem, ut audiátur in excélso clamor vester. Numquid tale est jejúnium, quod elégi, per diem afflígere hóminem ánimam suam? Numquid contorquére quasi círculum caput suum, et saccum et cínerem stérnere? Numquid istud vocábis jejúnium, et diem acceptábilem Dómino? Nonne hoc est magis jejúnium, quod elégi? dissólve colligatiónes impietátis, solve fascículos depriméntes, dimítte eos, qui confrácti sunt, líberos, et omne onus dirúmpe. Frange esuriénti panem tuum, et egénos, vagósque induc in domum tuam: cum víderis nudum, óperi eum, et carnem tuam ne despéxeris. Tunc erúmpet quasi mane lumen tuum, et sánitas tua cítius oriétur. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+     "4": "Est quidem omni témpore jejúnium útile voléntibus ipsum. Neque enim dæmonum insúltus jejunántem impétere audet: et custódes vitæ nostræ Angeli libéntius persevérant apud eos, qui ánimam habent per jejúnium purgátam. Nunc vero multo ámplius, cum in omnem terrárum orbem præcónium ipsíus annuntiátur, et neque ínsula áliqua, neque terra firma, non cívitas, non gens, non extrémitas est, ad quam prædicátio ipsíus non pervéniat: sed et exércitus, et viatóres, et navigatóres, et mercatóres, omnes æquáliter et præcéptum áudiunt, et cum gáudio suscípiunt. Quare nemo seípsum ex jejunántium catálogo éximat: in quo ómnia génera, et omnis ætas, et omnes dignitátum differéntiæ recenséntur.",
+     "5": "Angeli sunt, qui per síngulas ecclésias jejunántes descríbunt. Vide ne propter parvam eduliórum voluptátem damnum incúrras: ut ne ab Angelo in númerum adscribáris, et te ipsum críminis desertóris reum apud exércitus lustratórem státuas. Minus perículum esset, si abjécto scuto in ácie fugitívus deprehenderéris, quam si magno scuto jejúnio abjécto appáreas. Dives es? Ne affícias contumélia jejúnium, dedignátus ipsum commensálem suscípere: ne aliquándo te apud jejuniórum Legislatórem accúset. Pauper cavíllis non ímpetat jejúnium, jam olim ipsum contubernále habens. Muliéribus autem velut respiráre, ita étiam jejunáre próprium est, et secúndum natúram. Púeri velut plantæ vírides jejúnii aqua irrigántur. Sénibus assuetúdo ac familiáritas ab antíquo ad ipsum, levem facit labórem.",
+     "6": "Jejunium, Angelórum similitúdo, justórum contubernális, vitæ castigátio. Hoc Móysen legislatórem fecit. Jejúnii fructus est Sámuel. Hoc magnum Samsónem instar nutrícis enutrívit: et donec viro ipsum adhærébat, per milliária hostes cadébant, et portæ inimicórum divellebántur, et leónes mánuum robur non sustinébant. Ubi vero ebríetas et scortátio ipsum apprehendíssent: jam hóstibus captu fácilis erat. Elías jejúnans conclúsit cælum per annos tres, ac menses sex. Cum enim multam injúriam ex satietáte nasci nosset, necessário ipsis invítum ex fame jejúnium indúxit: per quod peccátum ipsórum, jam ad immodéstiam diffúsum, compéscuit ac finívit: per jejúnium, velut per cautérii ustiónem aut sectiónem, mali progréssu amplióre intercépto.",
+     "7": "Dubitari a quibúsdam solet, a quo spíritu ductus sit Jesus in desértum, propter hoc, quod súbditur: Assúmpsit eum diábolus in sanctam civitátem: et rursum: Assúmpsit eum in montem excélsum valde. Sed vere, et absque ulla quæstióne conveniénter accípitur, ut a sancto Spíritu in desértum ductus credátur; ut illuc eum suus Spíritus dúceret, ubi hunc ad tentándum malígnus spíritus inveníret.",
+     "8": "Sed ecce, cum dícitur Deus homo vel in excélsum montem, vel in sanctam civitátem a diábolo assúmptus, mens réfugit crédere, humánæ hoc audíre aures expavéscunt. Qui tamen non esse incredibília ista cognóscimus, si in illo et ália facta pensámus. Certe iniquórum ómnium caput diábolus est: et hujus cápitis membra sunt omnes iníqui. An non diáboli membrum fuit Pilátus? An non diáboli membra Judæi persequéntes, et mílites crucifigéntes Christum fuérunt?",
+     "9": "Quid ergo mirum, si se ab illo permísit in montem duci, qui se pértulit étiam a membris illíus crucifígi? Non est ergo indígnum Redemptóri nostro quod tentári vóluit, qui vénerat occídi. Justum quippe erat, ut sic tentatiónes nostras suis tentatiónibus vínceret, sicut mortem nostram vénerat sua morte superáre. Tentári ergo per suggestiónem pótuit; sed ejus mentem peccáti delectátio non momórdit."
+    },
+    "gospel7": "In illo témpore: Ductus est Jesus in desértum a Spíritu, ut tentarétur a diábolo. Et cum jejunásset quadragínta diébus, et quadragínta nóctibus, póstea esúriit. Et réliqua.",
+    "homily7": "Homilía sancti Gregórii Papæ. (Hom. 16. in Evang.)",
+    "resp": {
+     "1": [
+      "Ecce nunc tempus acceptábile, ecce nunc dies salútis: commendémus nosmetípsos in multa patiéntia, in jejúniis multis,",
+      "Per arma justítiæ virtútis Dei.",
+      [
+       "In ómnibus exhibeámus nosmetípsos sicut Dei minístros, in multa patiéntia."
+      ],
+      [
+       "Per arma.",
+       false
+      ]
+     ],
+     "2": [
+      "In ómnibus exhibeámus nos sicut Dei minístros in multa patiéntia:",
+      "Ut non vituperétur ministérium nostrum.",
+      [
+       "Ecce nunc tempus acceptábile, ecce nunc dies salútis: némini dantes ullam offensiónem."
+      ],
+      [
+       "Ut non vituperétur.",
+       false
+      ]
+     ],
+     "3": [
+      "Emendémus in mélius, quæ ignoránter peccávimus: ne súbito præoccupáti die mortis, quærámus spátium pœniténtiæ, et inveníre non possímus:",
+      "Atténde Dómine, et miserére, quia peccávimus tibi.",
+      [
+       "Peccávimus cum pátribus nostris: injúste égimus, iniquitátem fécimus."
+      ],
+      [
+       "Atténde.",
+       "Atténde."
+      ]
+     ],
+     "4": [
+      "Paradísi portas apériat nobis jejúnii tempus: suscipiámus illud orántes et deprecántes,",
+      "Ut in die Resurrectiónis cum Dómino gloriémur.",
+      [
+       "Ecce nunc tempus acceptábile, ecce nunc dies salútis: commendémus nosmetípsos in multa patiéntia."
+      ],
+      [
+       "Ut in die Resurrectiónis.",
+       false
+      ]
+     ],
+     "5": [
+      "Scíndite corda vestra, et non vestiménta vestra:",
+      "Et convertímini ad Dóminum Deum vestrum, quia benígnus et miséricors est.",
+      [
+       "Revertímini unusquísque a via sua mala, et a péssimis cogitatiónibus vestris."
+      ],
+      [
+       "Et convertímini.",
+       false
+      ]
+     ],
+     "6": [
+      "Abscóndite eleemósynam in sinu páuperis, et ipsa orábit pro vobis ad Dóminum:",
+      "Quia sicut aqua exstínguit ignem, ita eleemósyna exstínguit peccátum.",
+      [
+       "Date eleemósynam, dicit Dóminus: et ecce ómnia munda sunt vobis."
+      ],
+      [
+       "Quia sicut aqua.",
+       "Quia sicut aqua."
+      ]
+     ],
+     "7": [
+      "In jejúnio et fletu orábunt sacerdótes, dicéntes:",
+      "Parce Dómine, parce pópulo tuo: et ne des hereditátem tuam in perditiónem.",
+      [
+       "Inter vestíbulum et altáre plorábunt sacerdótes, dicéntes."
+      ],
+      [
+       "Parce.",
+       false
+      ]
+     ],
+     "8": [
+      "Tribulárer, si nescírem misericórdias tuas Dómine. Tu dixísti: Nolo mortem peccatóris, sed ut convertátur, et vivat:",
+      "Qui Chananæam et Publicánum vocásti ad pœniténtiam.",
+      [
+       "Et Petrum lacrimántem suscepísti, miséricors Dómine."
+      ],
+      [
+       "Qui Chananæam.",
+       false
+      ]
+     ],
+     "9": [
+      "Ductus est Jesus in desértum a Spíritu, ut tentarétur a diábolo:",
+      "Et accédens tentátor dixit ei: Si Fílius Dei es, dic ut lápides isti panes fiant.",
+      [
+       "Et cum jejunásset quadragínta diébus, et quadragínta nóctibus, póstea esúriit."
+      ],
+      [
+       "Et accédens tentátor.",
+       "Si Fílius Dei es. ℟. Ductus est Jesus."
+      ]
+     ]
+    },
+    "note": "Lessons i and iii are printed followed by '℟. Deo grátias.' (after 'Convertímini ad me, et salvi éritis.'); lesson ii is printed ending 'Tu autem.'. Lesson vii: a stray comma-like mark before 'ut a sancto Spíritu' ignored."
+   }
+  },
+  "quad1-1": {
+   "mat": {
+    "pages": "v1 pdf 451 (book p. 365)",
+    "lesson_heads": {
+     "1": "Léctio sancti Evangélii secúndum Matthæum. Lectio j. Cap. 25.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "gospel1": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Fílius hóminis in majestáte sua, et omnes Angeli ejus cum eo, tunc sedébit super sedem majestátis suæ: et congregabúntur ante eum omnes gentes. Et réliqua.",
+    "homily1": "Homilía sancti Augustíni Epíscopi. (Lib. de fide et operibus, cap. 15.)",
+    "lessons": {
+     "1": "Si mandátis non servátis, ad vitam veníri potest per solam fidem, quæ sine opéribus mórtua est: illud deínde quómodo verum erit, quod eis, quos ad sinístram positúrus est, dicet: Ite in ignem ætérnum, qui parátus est diábolo, et ángelis ejus? Nec íncrepat, quia in eum non credidérunt; sed quia bona ópera non fecérunt. Nam proptérea omnes gentes segregatúrum se dixit, quæ permístæ eísdem páscuis utebántur: ut appáreat, eos illi dictúros: Dómine, quando te vídimus illa et illa patiéntem, et non ministrávimus tibi? qui in eum credíderant, sed bona operári non curáverant: tamquam de ipsa fide mórtua ad vitam pervenirétur ætérnam.",
+     "2": "An forte ibunt in ignem ætérnum, qui ópera misericórdiæ non fecérunt: et non ibunt, qui aliéna rapuérunt? vel corrumpéndo in se templum Dei, in se ipsos immisericórdes fuérunt? Quasi ópera misericórdiæ prosint áliquid sine dilectióne, dicénte Apóstolo: Si distríbuam ómnia mea paupéribus, caritátem autem non hábeam, nihil mihi prodest. Aut díligat quisquam próximum sicut seípsum, qui non diligit seípsum? Qui enim díligit iniquitátem, odit ánimam suam.",
+     "3": "Neque illud dici hic póterit, in quo nonnúlli seípsos sedúcunt, ignem ætérnum dictum, non ipsam combustiónem ætérnam. Per ignem quippe, qui ætérnus erit, transitúros arbitrántur eos, quibus propter fidem mórtuam per ignem promíttunt salútem: ut vidélicet ipse ignis ætérnus sit, combústio vero eórum, hoc est, operátio ignis, non sit in eos ætérna: cum et hoc prævídens Dóminus, senténtiam suam conclúsit, ita dicens: Sic ibunt illi in combustiónem ætérnam, justi autem in vitam ætérnam."
+    },
+    "note": "Lesson ii: 'qui non diligit seípsum' unaccented as printed."
+   }
+  },
+  "quad1-2": {
+   "mat": {
+    "pages": "v1 pdf 452-453 (book p. 366-367)",
+    "lesson_heads": {
+     "1": "Léctio sancti Evangélii secúndum Matthæum. Lectio j. Cap. 21.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "gospel1": "In illo témpore: Cum intrásset Jesus Jerosólymam, commóta est univérsa cívitas, dicens: Quis est hic? Et réliqua.",
+    "homily1": "Homilía venerábilis Bedæ Presbyteri. (Hom. 7. in Quadrag.)",
+    "lessons": {
+     "1": "Quod maledicéndo ficum infructuósam per figúram fecit Dóminus, hoc idem mox apértius osténdit, ejiciéndo ímprobos de templo. Neque enim áliquid peccávit arbor, quod esuriénte Dómino poma non hábuit, quorum necdum tempus advénerat: sed peccavére sacerdótes, qui in domo Dómini negótia sæculária gerébant, et fructum pietátis, quem debúerant, quemque in eis Dóminus esuriébat, ferre superséderant.",
+     "2": "Arefecit Dóminus árborem maledícto, ut hómines hoc vidéntes, sive audiéntes, multo magis intellígerent se divíno condemnándos esse judício, si absque óperum fructu, de plausu tantum sibi religiósi sermónis, velut de sónitu et teguménto viridántium blandiréntur foliórum. Verum quia non intellexérunt, in ipsos consequénter districtiónem méritæ ultiónis exércuit: et ejécit commércia rerum humanárum de domo illa, in qua divínas tantum res agi, hóstias et oratiónes Deo offérri, verbum Dei legi, audíri, et decantári præcéptum erat.",
+     "3": "Et quidem credéndum est, quia ea tantum vendi vel emi repérerit in templo, quæ ad ministérium necessária essent ejúsdem templi, juxta hoc, quod álias factum légimus, cum idem templum ingrédiens, invénit in eo vendéntes et eméntes oves, et boves, et colúmbas: quia nimírum hæc ómnia, nonnisi ut offerréntur in domo Dómini, eos, qui de longe vénerant, ab indígenis comparáre credéndum est. Si ergo Dóminus nec ea volébat venúmdari in templo, quæ in templo volébat offérri, vidélicet propter stúdium avarítiæ, sive fraudis, quod próprium solet esse negotiántium fácinus; quanta putas animadversióne puníret, si invenísset ibi áliquos rísui vel vanilóquio vacántes, aut álii cuílibet vítio mancipátos?"
+    }
+   }
+  },
+  "quad2-0": {
+   "mat": {
+    "pages": "v1 pdf 457-460 (book p. 371-374)",
+    "nvr": [
+     [
+      "Dicet Dómino., pag. 9."
+     ],
+     [
+      "Ipse liberávit me., pag. 13."
+     ],
+     [
+      "Scápulis suis., pag. 15."
+     ]
+    ],
+    "rubrics": [
+     "IN I. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 4-9. ℣. Dicet Dómino., pag. 9.",
+     "IN II. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 10-13. ℣. Ipse liberávit me., pag. 13.",
+     "IN III. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 13-15. ℣. Scápulis suis., pag. 15."
+    ],
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 27.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "Ex libro sancti Augustíni Epíscopi contra mendácium. Lectio iv. Cap. 10.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 17.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "Senuit autem Isaac, et caligavérunt óculi ejus, et vidére non póterat: vocavítque Esau fílium suum majórem, et dixit ei: Fili mi? Qui respóndit: Adsum. Cui pater: Vides, inquit, quod senúerim, et ignórem diem mortis meæ. Sume arma tua, pháretram, et arcum, et egrédere foras: cumque venátu áliquid apprehénderis, fac mihi inde pulméntum sicut velle me nosti, et affer ut cómedam: et benedícat tibi ánima mea ántequam móriar.",
+     "2": "Quod cum audísset Rebécca, et ille abiísset in agrum ut jussiónem patris impléret, dixit fílio suo Jacob: Audívi patrem tuum loquéntem cum Esau fratre tuo, et dicéntem ei: Affer mihi de venatióne tua, et fac cibos ut cómedam, et benedícam tibi coram Dómino ántequam móriar. Nunc ergo fili mi, acquiésce consíliis meis: et pergens ad gregem, affer mihi duos hædos óptimos, ut fáciam ex eis escas patri tuo, quibus libénter véscitur: quas cum intúleris, et coméderit, benedícat tibi priúsquam moriátur.",
+     "3": "Cui ille respóndit: Nosti quod Esau frater meus homo pilósus sit, et ego lenis: si attrectáverit me pater meus, et sénserit, tímeo ne putet me sibi voluísse illúdere, et indúcam super me maledictiónem pro benedictióne. Ad quem mater: In me sit, ait, ista maledíctio, fili mi: tantum audi vocem meam, et pergens affer quæ dixi. Abiit, et áttulit, dedítque matri. Parávit illa cibos, sicut velle nóverat patrem illíus. Et véstibus Esau valde bonis, quas apud se habébat domi, índuit eum.",
+     "4": "Jacob, quod matre fecit auctóre, ut patrem fállere viderétur, si diligénter et fidéliter attendátur, non est mendácium, sed mystérium. Quæ si mendácia dixérimus, omnes étiam parábolæ, ac figúræ significandárum quarumcúmque rerum, quæ non per proprietátem accipiéndæ sunt, sed in eis áliud ex álio est intelligéndum, dicéntur esse mendácia: quod absit omníno. Nam qui hoc putat, trópicis étiam tam multis locutiónibus ómnibus potest hanc importáre calúmniam.",
+     "5": "Quæ significántur enim, útique ipsa dicúntur; putántur autem mendácia, quóniam non ea, quæ vere significántur, dicta intelligúntur: sed ea, quæ falsa sunt, dicta esse credúntur. Hoc ut exémplis fiat plánius, idípsum, quod Jacob fecit, atténde. Hædínis certe péllibus membra contéxit. Si causam próximam requirámus, mentítum putábimus: hoc enim fecit, ut putarétur esse, qui non erat. Si autem hoc factum ad illud, propter quod significándum revéra factum est, referátur: per hædínas pelles, peccáta; per eum vero, qui eis se opéruit, ille significátus est, qui non sua, sed aliéna peccáta portávit.",
+     "6": "Verax ergo significátio nullo modo mendácium recte dici potest: ut autem in facto, ita et in verbo. Nam cum ei pater dixísset, Quis es tu fili? ille respóndit: Ego sum Esau primogénitus tuus. Hoc si referátur ad duos illos géminos, mendácium vidébitur: si autem ad illud, propter quod significándum ista gesta dictáque conscrípta sunt; ille est hic intelligéndus in córpore suo, quod est ejus Ecclésia, qui de hac re loquens, ait: Cum vidéritis Abraham, et Isaac, et Jacob, et omnes prophétas in regno Dei, vos autem expélli foras.",
+     "7": "Assumpsit Jesus Petrum, et Jacóbum, et fratrem ejus Joánnem; et conscénso cum eis seórsum monte præcélso, claritátem suæ glóriæ demonstrávit: quia licet intellexíssent in eo majestátem Dei, ipsíus tamen córporis, quo Divínitas tegebátur, poténtiam nesciébant. Et ídeo próprie signantérque promíserat, quosdam de astántibus discípulis non prius gustáre mortem, quam vidérent Fílium hóminis veniéntem in regno suo, id est, in régia claritáte, quam spiritáliter ad natúram suscépti hóminis pertinéntem, his tribus viris vóluit esse conspícuam.",
+     "8": "Nam illam ipsíus Deitátis ineffábilem et inaccessíbilem visiónem, quæ in ætérnam vitam mundis corde servátur, nullo modo, mortáli adhuc carne circúmdati, intuéri póterant et vidére. Dicénte Patre, Hic est Fílius meus diléctus, in quo mihi bene complácui, ipsum audíte: nonne evidénter audítum est, Hic est Fílius meus, cui ex me, et mecum esse sine témpore est? Quia nec génitor génito prior, nec génitus est genitóre postérior. Hic est Fílius meus diléctus, quem a me non séparat Déitas, non dívidit potéstas, non discérnit ætérnitas.",
+     "9": "Hic est Fílius meus, non adoptívus, sed próprius; non aliúnde creátus, sed ex me génitus; nec de ália natúra mihi factus comparábilis, sed de mea esséntia mihi natus æquális. Hic est Fílius meus, per quem ómnia facta sunt, et sine quo factum est nihil: qui ómnia, quæ fácio, simíliter facit, et quidquid óperor, inseparabíliter mecum atque indifferénter operátur. Hunc ergo, in quo mihi per ómnia bene compláceo, et cujus prædicatióne maniféstor, cujus humilitáte claríficor, incunctánter audíte: quia ipse est véritas et vita, ipse virtus mea atque sapiéntia."
+    },
+    "gospel7": "In illo témpore: Assúmpsit Jesus Petrum, et Jacóbum, et Joánnem fratrem ejus, et duxit illos in montem excélsum seórsum: et transfigurátus est ante eos. Et réliqua.",
+    "homily7": "Homilía sancti Leónis Papæ. (Homilia de Transfigur.)",
+    "resp": {
+     "1": [
+      "Tolle arma tua, pháretram, et arcum, et affer de venatióne tua, ut cómedam:",
+      "Et benedícat tibi ánima mea.",
+      [
+       "Cumque venátu áliquid attúleris, fac mihi inde pulméntum, ut cómedam."
+      ],
+      false
+     ],
+     "2": [
+      "Ecce odor fílii mei sicut odor agri pleni, cui benedíxit Dóminus: créscere te fáciat Deus meus sicut arénam maris:",
+      "Et donet tibi de rore cæli benedictiónem.",
+      [
+       "Qui maledíxerit tibi, sit ille maledíctus: et qui benedíxerit tibi, benedictiónibus repleátur."
+      ],
+      [
+       "Et donet tibi.",
+       false
+      ]
+     ],
+     "3": [
+      "Det tibi Deus de rore cæli, et de pinguédine terræ abundántiam: sérviant tibi tribus et pópuli:",
+      "Esto dóminus fratrum tuórum.",
+      [
+       "Et incurvéntur ante te fílii matris tuæ."
+      ],
+      [
+       "Esto dóminus.",
+       "Esto dóminus."
+      ]
+     ],
+     "4": [
+      "Quis ígitur ille est qui dudum captam venatiónem áttulit mihi, et comédi ex ómnibus priúsquam tu veníres?",
+      "Benedixíque ei, et erit benedictus.",
+      [
+       "Dóminum tuum illum constítui, et omnes fratres ejus servitúti illíus subjugávi."
+      ],
+      [
+       "Benedixíque ei, et erit benedíctus.",
+       false
+      ]
+     ],
+     "5": [
+      "Dum exíret Jacob de terra sua, vidit glóriam Dei, et ait: Quam terríbilis est locus iste!",
+      "Non est hic áliud nisi domus Dei, et porta cæli.",
+      [
+       "Vere Deus est in loco isto, et ego nesciébam."
+      ],
+      [
+       "Non est hic áliud.",
+       false
+      ]
+     ],
+     "6": [
+      "Si Dóminus Deus meus fúerit mecum in via ista, per quam ego ámbulo, et custodíerit me, et déderit mihi panem ad edéndum, et vestiméntum quo opériar, et revocáverit me cum salúte:",
+      "Erit mihi Dóminus in refúgium, Et lapis iste in signum.",
+      [
+       "Surgens ergo mane Jacob, tulit lápidem, et eréxit in títulum, fundénsque óleum désuper, ait:"
+      ],
+      [
+       "Erit mihi.",
+       "Et lapis iste in signum."
+      ]
+     ],
+     "7": [
+      "Erit mihi Dóminus in Deum, et lapis iste, quem eréxi in títulum, vocábitur Domus Dei: et de univérsis, quæ déderis mihi,",
+      "Décimas, et hóstias pacíficas ófferam tibi.",
+      [
+       "Si Dóminus Deus meus fúerit mecum in via ista, per quam ego ámbulo, et custodíerit me."
+      ],
+      false
+     ],
+     "8": [
+      "Dixit Angelus ad Jacob: Dimítte me, auróra est. Respóndit ei: Non dimíttam te, nisi benedíxeris mihi.",
+      "Et benedíxit ei in eódem loco.",
+      [
+       "Nequáquam vocáberis Jacob, sed Israel erit nomen tuum."
+      ],
+      false
+     ],
+     "9": [
+      "Orávit Jacob, et dixit: Dómine qui dixísti mihi, Revértere in terram nativitátis tuæ:",
+      "Erue me de manu fratris mei, quia valde eum tímeo.",
+      [
+       "Deus in cujus conspéctu ambulavérunt patres nostri, Dómine qui pascis me a juventúte mea."
+      ],
+      [
+       "Erue me.",
+       "Erue me. ℟. Orávit Jacob."
+      ]
+     ]
+    },
+    "note": "Lesson v 'Hoc ut exémplis fiat plánius' as printed. Resp iv: the respond prints 'benedictus' (unaccented), the repeat 'benedíctus'. Resp vii: the repeat is printed without the comma ('Décimas et hóstias pacíficas ófferam tibi.')."
+   }
+  },
+  "quad2-1": {
+   "mat": {
+    "pages": "v1 pdf 462 (book p. 376)",
+    "lesson_heads": {
+     "1": "Léctio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 8.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "gospel1": "In illo témpore: Dixit Jesus turbis Judæórum: Ego vado, et quærétis me, et in peccáto vestro moriémini. Et réliqua.",
+    "homily1": "Homilía sancti Augustíni Epíscopi. (Tract. 38. in Joann. post init.)",
+    "lessons": {
+     "1": "Locutus est Dóminus Judæis, dicens: Ego vado. Christo enim Dómino mors proféctio fuit illo, unde vénerat. Ego, inquit, vado, et quærétis me: non desidério, sed ódio. Nam illum, posteáquam discéssit ab óculis hóminum, inquisiérunt, et qui óderant, et qui amábant: illi persequéndo, isti habére cupiéndo. In Psalmis ait ipse Dóminus per Prophétam: Périit fuga a me, et non est qui requírat ánimam meam. Et íterum in álio Psalmo: Confundántur et revereántur requiréntes ánimam meam.",
+     "2": "Culpavit qui non requírerent: damnávit requiréntes. Bonum est enim quærere ánimam Christi, sed quo modo eam quæsiérunt discípuli: et malum est quærere ánimam Christi, sed quo modo eam Judæi quæsiérunt: illi enim ut habérent, isti ut pérderent. Dénique istis, quia sic quærébant more malo, corde pervérso, quod séquitur adjúnxit: Quærétis me: et ne putétis quia bene me quærétis, in peccáto vestro moriémini.",
+     "3": "Hoc est Christum male quærere, in peccáto suo mori: hoc est illum odísse, per quem possit solum salvus esse. Cum enim hómines, quorum spes in Deo est, non débeant mala réddere, nec pro malis: reddébant isti mala pro bonis. Prænuntiávit ergo illis Dóminus, dixítque senténtiam præscius, quod in suo peccáto moreréntur. Deínde adjúnxit: Quo ego vado, vos non potéstis veníre. Hoc et discípulis suis álio loco dixit: nec tamen eis dixit, In peccáto vestro moriémini."
+    }
+   }
+  },
+  "quad2-2": {
+   "mat": {
+    "pages": "v1 pdf 462-463 (book p. 376-377)",
+    "lesson_heads": {
+     "1": "Léctio sancti Evangélii secúndum Matthæum. Lectio j. Cap. 23.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "gospel1": "In illo témpore: Locútus est Jesus ad turbas, et ad discípulos suos, dicens: Super cáthedram Móysi sedérunt Scribæ, et Pharisæi. Omnia ergo quæcúmque díxerint vobis, serváte, et fácite: secúndum ópera vero eórum nolíte fácere. Et réliqua.",
+    "homily1": "Homilía sancti Hierónymi Presbyteri. (Lib. 4. Comm. in cap. 23. Matth.)",
+    "lessons": {
+     "1": "Quid mansuétius, quid benígnius Dómino? Tentátur a Pharisæis, confringúntur insídiæ eórum, et secúndum Psalmístam, Sagíttæ parvulórum factæ sunt plagæ eórum: et nihilóminus propter sacerdótii et nóminis dignitátem hortátur pópulos ut subjiciántur eis, non ópera, sed doctrínam considerántes. Quod autem ait, Super cáthedram Móysi sedérunt Scribæ, et Pharisæi: per cáthedram, doctrínam Legis osténdit.",
+     "2": "Ergo et illud, quod dícitur in Psalmo, In cáthedra pestiléntiæ non sedit: et, Cáthedras vendéntium colúmbas evértit: doctrínam debémus accípere. Alligant enim ónera grávia et importabília, et impónunt in húmeros hóminum: dígito autem suo nolunt ea movére. Hoc generáliter advérsus omnes magístros dictum est, qui grávia jubent, et minóra non fáciunt.",
+     "3": "Dilatant enim phylactéria sua, et magníficant fímbrias. Dóminus, cum dedísset mandáta Legis per Móysen, ad extrémum íntulit: Ligábis ea in manu tua, et erunt immóta ante óculos tuos. Et est sensus: Præcépta mea sint in manu tua, ut ópere compleántur: sint ante óculos tuos, ut die ac nocte meditéris in eis. Hoc Pharisæi male interpretántes, scribébant in membránis Decálogum Móysi, id est, decem verba Legis, complicántes ea et ligántes in fronte, et quasi corónam cápiti faciéntes, ut semper ante óculos moveréntur."
+    }
+   }
+  },
+  "quad3-0": {
+   "mat": {
+    "pages": "v1 pdf 467-470 (book p. 381-384)",
+    "nvr": [
+     [
+      "Dicet Dómino., pag. 9."
+     ],
+     [
+      "Ipse liberávit me., pag. 13."
+     ],
+     [
+      "Scápulis suis., pag. 15."
+     ]
+    ],
+    "rubrics": [
+     "IN I. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 4-9. ℣. Dicet Dómino., pag. 9.",
+     "IN II. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 10-13. ℣. Ipse liberávit me., pag. 13.",
+     "IN III. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 13-15. ℣. Scápulis suis., pag. 15."
+    ],
+    "lesson_heads": {
+     "1": "De libro Génesis. Lectio j. Cap. 37.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "Ex libro sancti Ambrósii Epíscopi de sancto Joseph. Lectio iv. Cap. 2.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 11.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "Joseph cum sédecim esset annórum, pascébat gregem cum frátribus suis adhuc puer: et erat cum fíliis Balæ et Zelphæ uxórum patris sui: accusavítque fratres suos apud patrem crímine péssimo. Israel autem diligébat Joseph super omnes fílios suos, eo quod in senectúte genuísset eum: fecítque ei túnicam polymitam. Vidéntes autem fratres ejus quod a patre plus cunctis fíliis amarétur, óderant eum, nec póterant ei quidquam pacífice loqui.",
+     "2": "Accidit quoque ut visum sómnium reférret frátribus suis: quæ causa majóris ódii seminárium fuit. Dixítque ad eos: Audíte sómnium meum quod vidi: putábam nos ligáre manípulos in agro: et quasi consúrgere manípulum meum, et stare, vestrósque manípulos circumstántes adoráre manípulum meum. Respondérunt fratres ejus: Numquid rex noster eris? aut subjiciémur ditióni tuæ? Hæc ergo causa somniórum atque sermónum, invídiæ et ódii fómitem ministrávit.",
+     "3": "Aliud quoque vidit sómnium, quod narrans frátribus, ait: Vidi per sómnium quasi solem, et lunam, et stellas úndecim adoráre me. Quod cum patri suo, et frátribus retulísset, increpávit eum pater suus, et dixit: Quid sibi vult hoc sómnium quod vidísti? Num ego et mater tua, et fratres tui adorábimus te super terram? Invidébant ei ígitur fratres sui: pater vero rem tácitus considerábat.",
+     "4": "Nec libertátem auférre póssumus paréntibus, ne eos plus díligant, quos plus credunt meréri; nec fíliis resecáre debémus stúdium plus placéndi. Dénique et Jacob illum plus amábat, in quo majóra virtútum insígnia prævidébat: ut non tam fílium pater prætulísse videátur, quam prophéta mystérium. Meritóque váriam túnicam fecit ei, quo significáret eum diversárum virtútum amíctu frátribus præferéndum.",
+     "5": "Denique in púero adhuc refúlsit divína grátia: síquidem somniávit, quod cum alligásset (ut sibi videbátur per visum) manípulos cum frátribus suis, surréxerit manípulus ejus, et stéterit eréctus: convérsi autem fratrum manípuli adoráverint manípulum suum. In quo útique Dómini Jesu futúra Resurréctio reveláta est, quem et Jerosólymis cum vidíssent, úndecim adoravére discípuli; et omnes sancti, cum resurréxerint, adorábunt, fructus bonórum óperum proferéntes, sicut scriptum est: Veniéntes autem vénient cum exsultatióne portántes manípulos suos.",
+     "6": "Vidit autem áliud sómnium, et narrávit illud patri suo, et frátribus suis, eo quod sol, et luna, et úndecim stellæ adorárent eum: unde objurgávit eum pater ejus. Quis est ille, quem paréntes et fratres adoravérunt super terram, nisi Christus Jesus, quando eum María et Joseph cum discípulis adoravérunt, Deum verum esse in illo córpore confiténtes? De quo solo dictum est: Laudáte eum sol, et luna: et, Laudáte eum omnes stellæ, et lumen. Objurgátio autem patris quid signíficat, nisi durítiam pópuli Israel, ex quibus Christus secúndum carnem, quem hodiéque Deum esse non credunt, nec volunt adoráre quasi Dóminum?",
+     "7": "Dæmoniacus iste apud Matthæum non solum mutus, sed et cæcus fuísse narrátur: curatúsque dícitur a Dómino, ita ut loquerétur, et vidéret. Tria ergo signa simul in uno hómine perpetráta sunt: cæcus videt, mutus lóquitur, posséssus a dæmone liberátur. Quod et tunc quidem carnáliter factum est, sed et quotídie complétur in conversióne credéntium: ut expúlso primum dæmone, fídei lumen aspíciant: deínde ad laudes Dei tacéntia prius ora laxéntur.",
+     "8": "Quidam autem ex eis dixérunt: In Beélzebub príncipe dæmoniórum éjicit dæmónia. Non hæc áliqui de turba, sed Pharisæi calumniabántur et Scribæ, sicut álii Evangelístæ testántur. Turbis quippe, quæ minus erudítæ videbántur, Dómini semper facta mirántibus: illi contra, vel negáre hæc, vel quæ negáre nequíverant, sinístra interpretatióne pervértere laborábant: quasi non hæc Divinitátis, sed immúndi spíritus ópera fuíssent.",
+     "9": "Et álii tentántes, signum de cælo quærébant ab eo: vel in morem Elíæ ignem de sublími veníre cupiébant: vel in similitúdinem Samuélis témpore æstívo mugíre tonítrua, coruscáre fúlgura, imbres rúere: quasi non possent et illa calumniári, et dícere, ex occúltis et váriis áeris passiónibus accidísse. At tu, qui calumniáris ea quæ óculis vides, manu tenes, utilitáte sentis; quid féceris de iis quæ de cælo vénerint? Utique respondébis, et magos in Ægypto multa signa fecísse de cælo."
+    },
+    "gospel7": "In illo témpore: Erat Jesus ejíciens dæmónium, et illud erat mutum. Et cum ejecísset dæmónium, locútus est mutus, et admirátæ sunt turbæ. Et réliqua.",
+    "homily7": "Homilía venerábilis Bedæ Presbyteri. (Lib. 4. c. 48. in cap. 11. Lucæ.)",
+    "resp": {
+     "1": [
+      "Vidéntes Joseph a longe, loquebántur mútuo fratres, dicéntes: Ecce somniátor venit:",
+      "Veníte, occidámus eum, et videámus si prosint illi sómnia sua.",
+      [
+       "Cumque vidíssent Joseph fratres sui, quod a patre cunctis frátribus plus amarétur, óderant eum, nec póterant ei quidquam pacífice loqui: unde et dicébant."
+      ],
+      [
+       "Veníte.",
+       false
+      ]
+     ],
+     "2": [
+      "Dixit Judas frátribus suis: Ecce Ismaelítæ tránseunt: veníte, venumdétur, et manus nostræ non polluántur:",
+      "Caro enim et frater noster est.",
+      [
+       "Quid enim prodest si occidérimus fratrem nostrum, et celavérimus sánguinem ipsíus? Mélius est enim ut venumdétur."
+      ],
+      false
+     ],
+     "3": [
+      "Videns Jacob vestiménta Joseph, scidit vestiménta sua cum fletu, et dixit:",
+      "Fera péssima devorávit Fílium meum Joseph.",
+      [
+       "Congregátis autem cunctis líberis ejus ut delinírent dolórem patris, nóluit eos audíre, sed dixit."
+      ],
+      [
+       "Fera péssima.",
+       "Fílium meum Joseph."
+      ]
+     ],
+     "4": [
+      "Joseph, dum intráret in terram Ægypti, linguam, quam non nóverat, audívit:",
+      "Manus ejus in labóribus serviérunt, et lingua ejus inter príncipes loquebátur sapiéntiam.",
+      [
+       "Divértit ab onéribus dorsum ejus."
+      ],
+      [
+       "Manus ejus.",
+       false
+      ]
+     ],
+     "5": [
+      "Meménto mei, dum bene tibi fúerit:",
+      "Ut súggeras Pharaóni ut edúcat me de isto cárcere: quia furtim sublátus sum, et hic ínnocens in lacum missus sum.",
+      [
+       "Tres enim adhuc dies sunt, post quos recordábitur Phárao ministérii tui, et restítuet te in gradum prístinum: tunc meménto mei."
+      ],
+      [
+       "Ut súggeras Pharaóni.",
+       false
+      ]
+     ],
+     "6": [
+      "Dixit Ruben frátribus suis: Numquid non dixi vobis, Nolíte peccáre in púerum: et non audístis me?",
+      "En sanguis ejus exquíritur.",
+      [
+       "Mérito hæc pátimur, quia peccávimus in fratrem nostrum, vidéntes angústiam ánimæ ejus, dum deprecarétur nos, et non audívimus."
+      ],
+      [
+       "En sanguis ejus exquíritur.",
+       "En sanguis ejus exquíritur."
+      ]
+     ],
+     "7": [
+      "Mérito hæc pátimur, quia peccávimus in fratrem nostrum, vidéntes angústiam ánimæ ejus, dum deprecarétur nos, et non audívimus:",
+      "Idcírco venit super nos tribulátio.",
+      [
+       "Dixit Ruben frátribus suis: Numquid non dixi vobis: Nolíte peccáre in púerum: et non audístis me?"
+      ],
+      [
+       "Idcírco.",
+       false
+      ]
+     ],
+     "8": [
+      "Tóllite hinc vobíscum múnera, et ite ad dóminum terræ; et dum invenéritis, adoráte eum super terram:",
+      "Deus autem meus fáciat vobis eum placábilem: et remíttat et hunc fratrem vestrum vobíscum, et eum quem tenet in vínculis.",
+      [
+       "Súmite de óptimis terræ frúgibus in vasis vestris, et deférte viro múnera."
+      ],
+      [
+       "Deus autem meus.",
+       false
+      ]
+     ],
+     "9": [
+      "Loquens Joseph frátribus suis, dixit:",
+      "Pax vobis, nolíte timére: Pro salúte enim vestra misit me Dóminus ante vos.",
+      [
+       "Elevavítque vocem cum fletu: quam audiérunt Ægyptii, omnísque domus Pharaónis: et dixit frátribus suis."
+      ],
+      [
+       "Pax vobis.",
+       "Pro salúte enim vestra. ℟. Loquens Joseph."
+      ]
+     ]
+    }
+   }
+  },
+  "quad4-0": {
+   "mat": {
+    "pages": "v1 pdf 477-480 (book p. 391-394)",
+    "nvr": [
+     [
+      "Dicet Dómino., pag. 9."
+     ],
+     [
+      "Ipse liberávit me., pag. 13."
+     ],
+     [
+      "Scápulis suis., pag. 15."
+     ]
+    ],
+    "rubrics": [
+     "IN I. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pagg. 4-9. ℣. Dicet Dómino., pag. 9.",
+     "IN II. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio pagg. 10-13. ℣. Ipse liberávit me., pag. 13.",
+     "IN III. NOCTURNO. Psalmi et Antiphonæ ut in Psalterio, pag. 13-15. ℣. Scápulis suis., pag. 15."
+    ],
+    "lesson_heads": {
+     "1": "De libro Exodi. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "Sermo sancti Basílii Magni. (Hom. 1. de jejunio, ante med.) Lectio iv.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 6.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "Moyses autem pascébat oves Jethro sóceri sui sacerdótis Mádian: cumque minásset gregem ad interióra desérti, venit ad montem Dei Horeb. Apparuítque ei Dóminus in flamma ignis de médio rubi: et vidébat quod rubus ardéret, et non comburerétur. Dixit ergo Móyses: Vadam, et vidébo visiónem hanc magnam, quare non comburátur rubus. Cernens autem Dóminus quod pérgeret ad vidéndum, vocávit eum de médio rubi, et ait: Móyses, Móyses. Qui respóndit: Adsum. At ille: Ne apprópies, inquit, huc: solve calceaméntum de pédibus tuis: locus enim, in quo stas, terra sancta est.",
+     "2": "Et ait: Ego sum Deus patris tui, Deus Abraham, Deus Isaac, et Deus Jacob. Abscóndit Móyses fáciem suam: non enim audébat aspícere contra Deum. Cui ait Dóminus: Vidi afflictiónem pópuli mei in Ægypto, et clamórem ejus audívi propter durítiam eórum qui præsunt opéribus. Et sciens dolórem ejus, descéndi ut líberem eum de mánibus Ægyptiórum, et edúcam de terra illa in terram bonam, et spatiósam, in terram quæ fluit lacte et melle.",
+     "3": "Clamor ergo filiórum Israel venit ad me: vidíque afflictiónem eórum, qua ab Ægyptiis opprimúntur. Sed veni, et mittam te ad Pharaónem, ut edúcas pópulum meum, fílios Israel de Ægypto. Dixítque Móyses ad Deum: Quis sum ego ut vadam ad Pharaónem, et edúcam fílios Israel de Ægypto? Qui dixit ei: Ego ero tecum: et hoc habébis signum, quod míserim te: Cum edúxeris pópulum meum de Ægypto, immolábis Deo super montem istum.",
+     "4": "Moysen per jejúnium nóvimus in montem ascendísse: neque enim áliter ausus esset vérticem fumántem adíre, atque in calíginem íngredi, nisi jejúnio munítus. Per jejúnium mandáta dígito Dei in tábulis conscrípta suscépit. Item supra montem jejúnium legis latæ conciliátor fuit: inférius vero gula ad idololatríam pópulum dedúxit, ac contaminávit. Sedit, inquit, pópulus manducáre, et bíbere, et surrexérunt lúdere.",
+     "5": "Quadraginta diérum labórem ac perseverántiam, Dei servo contínuo jejunánte ac oránte, una tantum pópuli ebríetas cassam irritámque réddidit. Quas enim tábulas Dei dígito conscríptas jejúnium accépit, has ebríetas contrívit; Prophéta sanctíssimo indígnum existimánte, vinoléntum pópulum a Deo legem accípere. Uno témporis moménto, ob gulam, pópulus ille, per máxima prodígia Dei cultum edóctus, in Ægyptíacam idololatríam turpíssime devolútus est.",
+     "6": "Ex quo, si utrúmque simul cónferas, vidére licet, jejúnium ad Deum dúcere, delícias vero salútem pérdere. Quid Esau inquinávit, servúmque fratris réddidit? Nonne esca una, propter quam primogénita véndidit? Samuélem vero nonne per jejúnium orátio largíta est matri? Quid fortíssimum Samsónem inexpugnábilem réddidit? Nonne jejúnium, cum quo in matris ventre concéptus est? Jejúnium concépit, jejúnium nutrívit, jejúnium virum effécit. Jejúnium Prophétas génuit, poténtes confírmat, atque róborat.",
+     "7": "Miracula, quæ fecit Dóminus noster Jesus Christus, sunt quidem divína ópera, et ad intelligéndum Deum de visibílibus ádmonent humánam mentem. Quia enim ille non est talis substántiæ, quæ vidéri óculis possit; et mirácula ejus, quibus totum mundum regit, universámque creatúram adminístrat, assiduitáte viluérunt, ita ut pene nemo dignétur atténdere ópera Dei mira et stupénda in quólibet séminis grano: secúndum ipsam suam misericórdiam servávit sibi quædam, quæ fáceret opportúno témpore præter usitátum cursum ordinémque natúræ: ut non majóra, sed insólita vidéndo stupérent, quibus quotidiána vilúerant.",
+     "8": "Majus enim miráculum est gubernátio totíus mundi, quam saturátio quinque míllium hóminum de quinque pánibus: et tamen hoc nemo mirátur. Illud mirántur hómines, non quia majus est, sed quia rarum est. Quis enim et nunc pascit univérsum mundum, nisi ille, qui de paucis granis ségetes creat? Fecit ergo quo modo Deus: unde enim multíplicat de paucis granis ségetes, inde in mánibus suis multiplicávit quinque panes.",
+     "9": "Potestas enim erat in mánibus Christi; panes autem illi quinque, quasi sémina erant, non quidem terræ mandáta, sed ab eo, qui terram fecit, multiplicáta. Hoc ergo admótum est sénsibus, quo erigerétur mens: et exhíbitum óculis, ubi exercerétur intelléctus: ut invisíbilem Deum per visibília ópera mirarémur; et erécti ad fidem, et purgáti per fidem, étiam ipsum invisíbilem vidére cuperémus, quem de rebus visibílibus invisíbilem noscerémus."
+    },
+    "gospel7": "In illo témpore: Abiit Jesus trans mare Galilææ, quod est Tiberíadis: et sequebátur eum multitúdo magna, quia vidébant signa, quæ faciébat super his, qui infirmabántur. Et réliqua.",
+    "homily7": "Homilía sancti Augustíni Epíscopi. (Tract. 24. in Joannem.)",
+    "resp": {
+     "1": [
+      "Locútus est Dóminus ad Móysen dicens: Descénde in Ægyptum, et dic Pharaóni ut dimíttat pópulum meum: indurátum est cor Pharaónis: non vult dimittere pópulum meum nisi",
+      "In manu forti.",
+      [
+       "Videns vidi afflictiónem pópuli mei, qui est in Ægypto: et gémitum ejus audívi, et descéndi liberáre eum."
+      ],
+      false
+     ],
+     "2": [
+      "Stetit Móyses coram Pharaóne, et dixit: Hæc dicit Dóminus:",
+      "Dimítte pópulum meum ut sacríficet mihi in desérto.",
+      [
+       "Dóminus Deus Hebræórum misit me ad te, dicens:"
+      ],
+      [
+       "Dimítte pópulum meum.",
+       false
+      ]
+     ],
+     "3": [
+      "Cantémus Dómino: glorióse enim honorificátus est, equum et ascensórem projécit in mare.",
+      "Adjútor, et protéctor factus est mihi Dóminus In salútem.",
+      [
+       "Dóminus quasi vir pugnátor, omnípotens nomen ejus."
+      ],
+      [
+       "Adjútor.",
+       "In salútem."
+      ]
+     ],
+     "4": [
+      "In mari via tua, et sémitæ tuæ in aquis multis: deduxísti sicut oves pópulum tuum,",
+      "In manu Móysi et Aaron.",
+      [
+       "Transtulísti illos per Mare rubrum, et transvexísti eos per aquam nímiam."
+      ],
+      false
+     ],
+     "5": [
+      "Qui persequebántur pópulum tuum Dómine, demersísti eos in profúndum:",
+      "Et in colúmna nubis ductor eórum fuísti.",
+      [
+       "Deduxísti sicut oves pópulum tuum in manu Móysi et Aaron."
+      ],
+      [
+       "Et in colúmna nubis.",
+       false
+      ]
+     ],
+     "6": [
+      "Móyses fámulus Dómini jejunávit quadragínta diébus et quadragínta nóctibus:",
+      "Ut legem Dómini mererétur accípere.",
+      [
+       "Ascéndit Móyses in montem Sínai."
+      ],
+      [
+       "Ut legem Dómini.",
+       "Ut legem Dómini."
+      ]
+     ],
+     "7": [
+      "Spléndida facta est fácies Móysi, dum aspíceret in eum Dóminus:",
+      "Vidéntes senióres claritátem vultus ejus, admirántes timuérunt valde.",
+      [
+       "Descéndit Móyses de monte, portans duas tábulas lapídeas in mánibus suis, scriptas utrásque dígito Dei."
+      ],
+      [
+       "Vidéntes senióres.",
+       false
+      ]
+     ],
+     "8": [
+      "Ecce mitto Angelum meum, qui præcédat te, et custódiat semper: obsérva, et audi vocem meam: et inimícus ero inimícis tuis, et affligéntes te afflígam:",
+      "Et præcédet te Angelus meus.",
+      [
+       "Israel, si me audíeris, non erit in te Deus recens, neque adorábis Deum aliénum: ego enim Dóminus."
+      ],
+      false
+     ],
+     "9": [
+      "Audi Israel præcépta Dómini, et ea in corde tuo quasi in libro scribe:",
+      "Et dabo tibi terram fluéntem lac et mel.",
+      [
+       "Obsérva ígitur, et audi vocem meam: et inimícus ero inimícis tuis."
+      ],
+      [
+       "Et dabo tibi.",
+       "Et dabo tibi. ℟. Audi Israel."
+      ]
+     ]
+    },
+    "note": "Matins begins directly with the Invitatory (no 'Ad Matutinum' heading). Resp i 'non vult dimittere' unaccented as printed."
+   }
+  },
+  "pass1-0": {
+   "mat": {
+    "pages": "v1 pdf 488-491 (book p. 402-405)",
+    "nants": [
+     [
+      "Quid molésti estis., pag. 9."
+     ],
+     [
+      "Mittens hæc múlier., pag. 13."
+     ],
+     [
+      "Magíster dicit., pag. 15."
+     ]
+    ],
+    "nvr": [
+     [
+      "Erue a frámea., pag. 10."
+     ],
+     [
+      "De ore leónis., ibidem."
+     ],
+     [
+      "Ne perdas cum ímpiis., ibidem."
+     ]
+    ],
+    "rubrics": [
+     "IN I. NOCTURNO. Psalmi ut in Psalterio, pagg. 4-9.; super Psalmos sola Aña Quid molésti estis., pag. 9., ℣. Erue a frámea., pag. 10.",
+     "IN II. NOCTURNO. Psalmi ut in Psalterio, pagg. 10-13.; super Psalmos sola Aña Mittens hæc múlier., pag. 13., ℣. De ore leónis., ibidem.",
+     "IN III. NOCTURNO. Psalmi ut in Psalterio, pagg. 13-15.; super Psalmos sola Aña Magíster dicit., pag. 15., ℣. Ne perdas cum ímpiis., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "Incipit liber Jeremíæ Prophétæ. Lectio j. Cap. 1.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "Sermo sancti Leónis Papæ. (Serm. 9. de Quadragesima.) Lectio iv.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 8.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "Verba Jeremíæ fílii Helcíæ, de sacerdótibus, qui fuérunt in Anathoth, in terra Bénjamin. Quod factum est verbum Dómini ad eum in diébus Josíæ fílii Amon regis Juda, in tertiodécimo anno regni ejus. Et factum est in diébus Jóakim fílii Josíæ regis Juda, usque ad consummatiónem undécimi anni Sedecíæ fílii Josíæ regis Juda, usque ad transmigratiónem Jerúsalem, in mense quinto. Et factum est verbum Dómini ad me, dicens: Priúsquam te formárem in útero, novi te: et ántequam exíres de vulva, sanctificávi te, et prophétam in géntibus dedi te. Hæc dicit Dóminus Deus: Convertímini ad me et salvi éritis.",
+     "2": "Et dixi, A a a, Dómine Deus: ecce néscio loqui, quia puer ego sum. Et dixit Dóminus ad me: Noli dícere, Puer sum: quóniam ad ómnia, quæ mittam te, ibis: et univérsa, quæcúmque mandávero tibi, loquéris. Ne tímeas a fácie eórum: quia tecum ego sum ut éruam te, dicit Dóminus. Et misit Dóminus manum suam, et tétigit os meum: et dixit Dóminus ad me: Ecce dedi verba mea in ore tuo: ecce constítui te hódie super gentes, et super regna, ut evéllas, et déstruas, et dispérdas, et díssipes, et ædífices, et plantes. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+     "3": "Et factum est verbum Dómini ad me, dicens: Quid tu vides Jeremía? Et dixi: Virgam vigilántem ego vídeo. Et dixit Dóminus ad me: Bene vidísti, quia vigilábo ego super verbo meo ut fáciam illud. Et factum est verbum Dómini secúndo ad me, dicens: Quid tu vides? Et dixi: Ollam succénsam ego vídeo, et fáciem ejus a fácie aquilónis. Et dixit Dóminus ad me: Ab aquilóne pandétur malum super omnes habitatóres terræ. Quia ecce ego convocábo omnes cognatiónes regnórum aquilónis, ait Dóminus. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+     "4": "In ómnibus, dilectíssimi, solemnitátibus christiánis, non ignorámus Paschále sacraméntum esse præcípuum; cui condígne et cóngrue suscipiéndo, totíus quidem nos témporis institúta refórmant: sed devotiónem nostram præséntes vel máxime dies éxigunt, quos illi sublimíssimo divínæ misericórdiæ sacraménto scimus esse contíguos. In quibus mérito a sanctis Apóstolis per doctrínam Spíritus sancti majóra sunt ordináta jejúnia; ut per commúne consórtium crucis Christi, étiam nos áliquid in eo, quod propter nos gessit, agerémus, sicut Apóstolus ait: Si compátimur, et conglorificábimur.",
+     "5": "Certa atque secúra est exspectátio promíssæ beatitúdinis, ubi est participátio Domínicæ Passiónis. Nemo est, dilectíssimi, cui per conditiónem témporis socíetas hujus glóriæ denegétur, tamquam tranquíllitas pacis vácua sit occasióne virtútis. Apóstolus enim prædicat, dicens: Omnes, qui pie volunt vívere in Christo, persecutiónem patiéntur. Et ídeo nunquam deest tribulátio persecutiónis, si nunquam desit observántia pietátis.",
+     "6": "Dominus enim in exhortatiónibus suis dicit: Qui non áccipit crucem suam, et séquitur me, non est me dignus. Nec dubitáre debémus hanc vocem non solum ad discípulos Christi, sed ad cunctos fidéles, totámque Ecclésiam pertinére, quæ salutáre suum in his, qui áderant, universáliter audiébat. Sicut ergo totíus est córporis pie vívere, ita totíus est témporis crucem ferre: quæ mérito ferri unicuíque suadétur, quia própriis modis atque mensúris ab unoquóque tolerátur.",
+     "7": "Pensate, fratres caríssimi, mansuetúdinem Dei. Relaxáre peccáta vénerat, et dicébat: Quis ex vobis árguet me de peccáto? Non dedignátur ex ratióne osténdere se peccatórem non esse, qui ex virtúte Divinitátis póterat peccatóres justificáre. Sed terríbile est valde quod súbditur: Qui ex Deo est, verba Dei audit. Proptérea vos non audítis, quia ex Deo non estis. Si enim ipse verba Dei audit, qui ex Deo est, et audíre verba ejus non potest, quisquis ex illo non est: intérroget se unusquísque, si verba Dei in aure cordis pércipit; et intélliget unde sit.",
+     "8": "Cælestem pátriam desideráre Véritas jubet, carnis desidéria cónteri, mundi glóriam declináre, aliéna non appétere, própria largíri. Penset ergo apud se unusquísque vestrum, si hæc vox Dei in cordis ejus aure conváluit; et quia jam ex Deo sit, agnóscet. Nam sunt nonnúlli, qui præcépta Dei nec aure córporis percípere dignántur. Et sunt nonnúlli, qui hæc quidem córporis aure percípiunt, sed nullo ea mentis desidério complectúntur. Et sunt nonnúlli, qui libénter verba Dei suscípiunt, ita ut étiam in flétibus compungántur; sed post lacrimárum tempus ad iniquitátem rédeunt. Hi profécto verba Dei non áudiunt, qui hæc exercére in ópere contémnunt.",
+     "9": "Vitam ergo vestram, fratres caríssimi, ante mentis óculos revocáte, et alta consideratióne pertiméscite hoc, quod ex ore Veritátis sonat: Proptérea vos non audítis, quia ex Deo non estis. Sed hoc, quod de réprobis Véritas lóquitur, ipsi hoc de semetípsis réprobi iníquis suis opéribus osténdunt: nam séquitur: Respondérunt ígitur Judæi, et dixérunt ei: Nonne bene dícimus nos quia Samaritánus es tu, et dæmónium habes?"
+    },
+    "gospel7": "In illo témpore: Dicébat Jesus turbis Judæórum: Quis ex vobis árguet me de peccáto? Si veritátem dico vobis, quare non créditis mihi? Et réliqua.",
+    "homily7": "Homilía sancti Gregórii Papæ. (Homilia 18. in Evang.)",
+    "resp": {
+     "1": [
+      "Isti sunt dies, quos observáre debétis tempóribus suis.",
+      "Quartadécima die ad vésperum, Pascha Dómini est: et in quintadécima solemnitátem celebrábitis altíssimo Dómino.",
+      [
+       "Locútus est Dóminus ad Móysen, dicens: Lóquere fíliis Israel, et dices ad eos."
+      ],
+      [
+       "Quartadécima.",
+       false
+      ]
+     ],
+     "2": [
+      "Multiplicáti sunt qui tríbulant me, et dicunt: Non est salus illi in Deo ejus:",
+      "Exsúrge Dómine, salvum me fac Deus meus.",
+      [
+       "Nequándo dicat inimícus meus: Præválui advérsus eum."
+      ],
+      [
+       "Exsúrge Dómine.",
+       false
+      ]
+     ],
+     "3": [
+      "Qui custodiébant ánimam meam, consílium fecérunt in unum, dicéntes:",
+      "Deus derelíquit eum, persequímini et comprehéndite eum: quia non est qui líberet eum. Deus meus ne elongéris a me: Deus meus in adjutórium meum inténde.",
+      [
+       "Omnes inimíci mei advérsum me cogitábant mala mihi: verbum iníquum mandavérunt advérsum me, dicéntes."
+      ],
+      [
+       "Deus derelíquit eum. ℟. Qui custodiébant.",
+       false
+      ]
+     ],
+     "4": [
+      "Deus meus es tu, ne discédas a me:",
+      "Quóniam tribulátio próxima est, et non est qui ádjuvet.",
+      [
+       "Deus Deus meus réspice in me."
+      ],
+      [
+       "Quóniam.",
+       false
+      ]
+     ],
+     "5": [
+      "Tota die contristátus ingrediébar, Dómine: quóniam ánima mea impléta est illusiónibus:",
+      "Et vim faciébant qui quærébant ánimam meam.",
+      [
+       "Et qui inquirébant mala mihi, locúti sunt vanitátes: et dolos tota die meditabántur."
+      ],
+      [
+       "Et vim faciébant.",
+       false
+      ]
+     ],
+     "6": [
+      "Deus meus éripe me de manu peccatóris, et de manu contra legem agéntis et iníqui:",
+      "Quóniam tu es patiéntia mea.",
+      [
+       "Eripe me de inimícis meis Deus meus: et ab insurgéntibus in me líbera me."
+      ],
+      [
+       "Quóniam. ℟. Deus meus.",
+       false
+      ]
+     ],
+     "7": [
+      "Adjútor, et suscéptor meus es tu Dómine: et in verbum tuum sperávi:",
+      "Declináte a me malígni: et scrutábor mandáta Dei mei.",
+      [
+       "Iníquos ódio hábui: et legem tuam diléxi."
+      ],
+      [
+       "Declináte.",
+       false
+      ]
+     ],
+     "8": [
+      "In te jactátus sum ex útero: de ventre matris meæ Deus meus es tu, ne discédas a me:",
+      "Quóniam tribulátio próxima est, et non est qui ádjuvet.",
+      [
+       "Salva me ex ore leónis: et a córnibus unicórnium humilitátem meam."
+      ],
+      [
+       "Quóniam.",
+       false
+      ]
+     ],
+     "9": [
+      "In próximo est tribulátio mea Dómine, et non est qui ádjuvet: ut fódiant manus meas et pedes meos: líbera me de ore leónis:",
+      "Ut enárrem nomen tuum frátribus meis.",
+      [
+       "Erue a frámea Deus ánimam meam: et de manu canis únicam meam."
+      ],
+      [
+       "Ut enárrem. ℟. In próximo est.",
+       false
+      ]
+     ]
+    },
+    "note": "Lessons i-iii each printed followed by '℟. Deo grátias.'. Lesson i 'Convertímini ad me et salvi éritis' (no comma) as printed. No Glória Patri at the responsories (Passiontide)."
+   }
+  },
+  "tri5": {
+   "mat": {
+    "pages": "v1 pdf 585-587 (book p. 499-501)",
+    "psalms": [
+     "Psalmus 18. Cæli enárrant glóriam Dei",
+     "Psalmus 19. Exaudiat te Dóminus",
+     "Psalmus 20. Domine in virtúte tua"
+    ],
+    "nants": [
+     "Surréxit Christus, et illúxit pópulo suo, quem redémit sánguine suo, allelúia."
+    ],
+    "nvr": [
+     [
+      "Surréxit Dóminus vere, allelúia.",
+      "Et appáruit Simóni, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "Léctio sancti Evangélii secúndum Matthæum. Lectio j. Cap. 28.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "gospel1": "In illo témpore: Undecim discípuli abiérunt in Galilæam in montem, ubi constitúerat illis Jesus. Et réliqua.",
+    "homily1": "Homilía sancti Hierónymi Presbyteri. (Lib. 4. Com. in Matth. in fine.)",
+    "lessons": {
+     "1": "Post Resurrectiónem Jesus in monte Galilææ conspícitur, ibíque adorátur: licet quidam dúbitent, et dubitátio eórum nostram áugeat fidem. Tunc maniféstius osténditur Thomæ: et latus láncea vulnerátum, et manus fixas demónstrat clavis. Accédens Jesus locútus est eis, dicens: Data est mihi omnis potéstas in cælo, et in terra. Illi potéstas data est, qui paulo ante crucifíxus, qui sepúltus in túmulo, qui mórtuus jacúerat, qui póstea resurréxit. In cælo autem, et in terra potéstas data est: ut qui ante regnábat in cælo, per fidem credéntium regnet in terra.",
+     "2": "Euntes autem docéte omnes gentes: baptizántes eos in nómine Patris, et Fílii, et Spíritus sancti. Primum docent omnes gentes, deínde doctas intíngunt aqua. Non enim potest fieri, ut corpus baptísmi recípiat sacraméntum, nisi ante ánima fídei suscéperit veritátem. Baptizántur autem in nómine Patris, et Fílii, et Spíritus sancti: ut quorum una est divínitas, una sit largítio: noménque Trinitátis, unus Deus est.",
+     "3": "Docentes eos serváre ómnia, quæcúmque mandávi vobis. Ordo præcípuus: jussit Apóstolis, ut primum docérent omnes gentes: deínde fídei intíngerent sacraménto: et post fidem, ac baptísma, quæ essent observánda præcíperent. Ac ne putémus lévia esse, quæ jussa sunt, et pauca, áddidit: Omnia quæcúmque mandávi vobis: ut quicúmque credíderint, qui in Trinitáte fúerint baptizáti, ómnia fáciant, quæ præcépta sunt. Et ecce ego vobíscum sum usque ad consummatiónem sæculi."
+    },
+    "resp": {
+     "1": [
+      "Surréxit Dóminus de sepúlcro, allelúia,",
+      "Qui pro nobis pepéndit in ligno, allelúia.",
+      [
+       "Læténtur cæli, et exsúltet terra ante fáciem Dómini."
+      ],
+      [
+       "Qui pro nobis.",
+       false
+      ]
+     ],
+     "2": [
+      "Tulérunt Dóminum meum: et néscio ubi posuérunt eum. Dicit ei Angelus: Noli flere María:",
+      "Surréxit sicut dixit: præcédet vos in Galilæam: ibi eum vidébitis, allelúia, allelúia.",
+      [
+       "Dum ergo fleret, inclinávit se, et prospéxit in monuméntum: et vidit duos Angelos in albis sedéntes, qui dicunt ei."
+      ],
+      [
+       "Surréxit sicut dixit.",
+       false
+      ]
+     ],
+     "3": [
+      "Expurgáte vetus ferméntum, ut sitis nova conspérsio: étenim Pascha nostrum immolátus est Christus:",
+      "Itaque epulémur in Dómino, Allelúia.",
+      [
+       "Non in ferménto malítiæ et nequítiæ: sed in ázymis sinceritátis et veritátis."
+      ],
+      [
+       "Itaque epulémur.",
+       "Allelúia."
+      ]
+     ]
+    },
+    "note": "IN NOCTURNO: the three psalms are printed in full (not retyped here); the antiphon Surréxit Christus and the ℣. are printed only after Psalm 20. Gospel 'Undecim' unaccented as printed. 'fieri' written unaccented: in this fount f+i is a ligature that leaves no visible accent (compare 'fídei', where the accent shows); all occurrences look identical."
+   }
+  },
+  "tri6": {
+   "mat": {
+    "pages": "v1 pdf 588-590 (book p. 502-504)",
+    "psalms": [
+     "Psalmus 22. Dominus regit me",
+     "Psalmus 23. Domini est terra",
+     "Psalmus 25. Judica me Dómine"
+    ],
+    "nants": [
+     "Surréxit Christus, et illúxit pópulo suo, quem redémit sánguine suo, allelúia."
+    ],
+    "nvr": [
+     [
+      "Surréxit Dóminus de sepúlcro, allelúia.",
+      "Qui pro nobis pepéndit in ligno, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "Léctio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 20.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "gospel1": "In illo témpore: Una sábbati, María Magdaléne venit mane, cum adhuc ténebræ essent, ad monuméntum. Et réliqua.",
+    "homily1": "Homilía sancti Gregórii Papæ. (Homil. 22. in Evangel.)",
+    "lessons": {
+     "1": "Lectio sancti Evangélii, quam modo, fratres, audístis, valde in superfície histórica est apérta: sed ejus nobis sunt mystéria sub brevitáte requirénda. María Magdaléne, cum adhuc ténebræ essent, venit ad monuméntum. Juxta históriam notátur hora: juxta intelléctum vero mysticum, requiréntis signátur intelligéntia. María enim Auctórem ómnium, quem in carne víderat mórtuum, quærébat in monuménto: et quia hunc mínime invénit, furátum crédidit.",
+     "2": "Adhuc ergo erant ténebræ, cum venit ad monuméntum. Cucúrrit cítius, discipulísque nuntiávit: sed illi præ céteris cucurrérunt, qui præ céteris amavérunt, vidélicet Petrus, et Joánnes. Currébant autem duo simul; sed Joánnes præcucúrrit cítius Petro, et venit prior ad monuméntum, et íngredi non præsúmpsit. Venit ergo postérior Petrus, et intrávit. Quid, fratres, quid cursus iste signíficat? Numquid hæc tam subtílis Evangelístæ descríptio a mystériis vacáre credénda est? Mínime. Quid ergo per Joánnem, nisi Synagóga: quid per Petrum, nisi præsens Ecclésia designátur?",
+     "3": "Nec mirum esse videátur, quod per juniórem Synagóga, per seniórem vero Ecclésia signári perhibétur: quia etsi ad Dei cultum prior est Synagóga quam Ecclésia Géntium; ad usum tamen sæculi prior est multitúdo Géntium quam Synagóga, Paulo attestánte, qui ait: Quia non prius quod spiritále est, sed quod animále. Per seniórem ergo Petrum significátur Ecclésia Géntium: per juniórem vero Joánnem Synagóga Judæórum. Venit Synagóga prior ad monuméntum, sed mínime intrávit: quia Legis quidem mandáta percépit, prophetías de Incarnatióne, ac Passióne Domínica audívit: sed crédere in mórtuum nóluit."
+    },
+    "resp": {
+     "1": [
+      "Ecce vicit Leo de tribu Juda, radix David, aperíre librum et sólvere septem signácula ejus:",
+      "Allelúia, allelúia, allelúia.",
+      [
+       "Et unus de senióribus dixit mihi: Ne fléveris: dignus est Agnus, qui occísus est, accípere virtútem et fortitúdinem."
+      ],
+      false
+     ],
+     "2": [
+      "Si consurrexistis cum Christo: quæ sursum sunt quærite, ubi Christus est in déxtera Dei sedens:",
+      "Quæ sursum sunt sápite, non quæ super terram, allelúia.",
+      [
+       "Mórtui enim estis, et vita vestra abscóndita est cum Christo."
+      ],
+      [
+       "Quæ sursum sunt sápite.",
+       false
+      ]
+     ],
+     "3": [
+      "Surréxit Pastor bonus, qui pósuit ánimam suam pro óvibus suis,",
+      "Et pro suo grege mori dignátus est, Allelúia, allelúia.",
+      [
+       "Etenim Pascha nostrum immolátus est Christus."
+      ],
+      [
+       "Et pro suo grege.",
+       "Allelúia, allelúia."
+      ]
+     ]
+    },
+    "note": "IN NOCTURNO: the three psalms are printed in full (not retyped); the antiphon and the ℣. are printed only after Psalm 25. Resp ii 'consurrexistis' unaccented as printed."
+   }
+  },
+  "pasch0-1": {
+   "pages": "v1 pdf 595-596 (book p. 509-510)",
+   "title": "Feria Secunda (infra Hebdom. Dom. in Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 26. Dóminus illuminátio., pag. 47.; Psalmus 27. Ad te Dómine clamábo., pag. 48.; Psalmus 28. Afférte Dómino fílii Dei., ibidem.",
+     "¶ Hodie incipit Historia Dignus es., nisi festa impediant: et recitatur hac Hebdomada et duabus sequentibus, cum de Tempore agitur."
+    ],
+    "lesson_heads": {
+     "1": "Incipit liber Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 1.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Apocalypsis Jesu Christi, quam dedit illi Deus palam fácere servis suis, quæ opórtet fieri cito: et significávit, mittens per Angelum suum servo suo Joánni, qui testimónium perhíbuit verbo Dei, et testimónium Jesu Christi, quæcúmque vidit. Beátus, qui legit, et audit verba prophetíæ hujus: et servat ea, quæ in ea scripta sunt: tempus enim prope est.",
+     "2": "Joannes septem ecclésiis, quæ sunt in Asia. Grátia vobis, et pax ab eo, qui est, et qui erat, et qui ventúrus est: et a septem spirítibus, qui in conspéctu throni ejus sunt: et a Jesu Christo, qui est testis fidélis, primogénitus mortuórum, et princeps regum terræ, qui diléxit nos, et lavit nos a peccátis nostris in sánguine suo, et fecit nos regnum, et sacerdótes Deo et Patri suo: ipsi glória, et impérium in sæcula sæculórum: Amen.",
+     "3": "Ecce venit cum núbibus, et vidébit eum omnis óculus, et qui eum pupugérunt. Et plangent se super eum omnes tribus terræ. Etiam: Amen. Ego sum alpha, et oméga, princípium, et finis, dicit Dóminus Deus: qui est, et qui erat, et qui ventúrus est, omnipotens. Ego Joánnes frater vester, et párticeps in tribulatióne, et regno, et patiéntia in Christo Jesu: fui in ínsula, quæ appellátur Patmos, propter verbum Dei, et testimónium Jesu."
+    },
+    "resp": {
+     "1": [
+      "Dignus es Dómine accípere librum, et aperíre signácula ejus: quóniam occísus es, et redemísti nos Deo",
+      "In sánguine tuo, allelúia.",
+      [
+       "Fecísti enim nos Deo nostro regnum, et sacerdótes."
+      ],
+      false
+     ],
+     "2": [
+      "Ego sicut vitis fructificávi suavitátem odóris, allelúia:",
+      "Transíte ad me omnes qui concupíscitis me, et a generatiónibus meis adimplémini, allelúia, allelúia.",
+      [
+       "Ego diligéntes me díligo, et qui mane vigiláverint ad me, invénient me."
+      ],
+      [
+       "Transíte.",
+       false
+      ]
+     ],
+     "3": [
+      "Audívi vocem in cælo tamquam vocem tonítrui magni, allelúia: Regnábit Deus noster in ætérnum, allelúia:",
+      "Quia facta est salus, et virtus, et potéstas Christi ejus, Allelúia, allelúia.",
+      [
+       "Et vox de throno exívit, dicens: Laudem dícite Deo nostro omnes sancti ejus: et qui timétis Deum pusílli, et magni."
+      ],
+      [
+       "Quia.",
+       "Allelúia, allelúia."
+      ]
+     ]
+    },
+    "note": "Resp iii: the G of 'Glória' is not printed (broken type: ' lória'); read as Glória. The general rubrics 'Ferialibus diebus ab Octava Paschæ usque ad Ascensionem' (pdf 594-595) are not transcribed here. 'fieri' written unaccented: in this fount f+i is a ligature that leaves no visible accent (compare 'fídei', where the accent shows); all occurrences look identical."
+   }
+  },
+  "pasch0-2": {
+   "pages": "v1 pdf 596-597 (book p. 510-511)",
+   "title": "Feria Tertia (infra Hebdom. Dom. in Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 38. Dixi: Custódiam. pag. 61.; Psalmus 39. Exspéctans exspectávi. pag. 62.; Psalmus 40. Beátus qui intélligit. pag. 63."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 2.",
+     "2": "Lectio ij",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Angelo Ephesi ecclésiæ scribe: Hæc dicit, qui tenet septem stellas in déxtera sua, qui ámbulat in médio septem candelabrórum aureórum: Scio ópera tua, et labórem, et patiéntiam tuam, et quia non potes sustinére malos: et tentásti eos, qui se dicunt Apóstolos esse, et non sunt: et invenísti eos mendáces: et patiéntiam habes, et sustinuísti propter nomen meum, et non defecísti. Sed hábeo advérsum te, quod caritátem tuam primam reliquísti.",
+     "2": "Et Angelo Smyrnæ ecclésiæ scribe: Hæc dicit primus, et novíssimus, qui fuit mórtuus, et vivit: Scio tribulatiónem tuam, et paupertátem tuam, sed dives es: et blasphemáris ab his, qui se dicunt Judæos esse, et non sunt, sed sunt synagóga Sátanæ. Nihil horum tímeas quæ passúrus es. Ecce missúrus est diábolus áliquos ex vobis in cárcerem ut tentémini: et habébitis tribulatiónem diébus decem.",
+     "3": "Et Angelo Pérgami ecclésiæ scribe: Hæc dicit, qui habet romphæam utráque parte acútam: Scio ubi hábitas, ubi sedes est Sátanæ: et tenes nomen meum, et non negásti fidem meam. Et in diébus illis Antípas testis meus fidélis, qui occísus est apud vos, ubi Sátanas hábitat. Sed hábeo advérsus te pauca: quia habes illic tenéntes doctrínam Bálaam."
+    },
+    "resp": {
+     "1": [
+      "Locútus est ad me unus de septem Angelis, dicens: Veni, osténdam tibi novam nuptam sponsam Agni.",
+      "Et vidi Jerúsalem descendéntem de cælo, ornátam monílibus suis, allelúia, allelúia, allelúia.",
+      [
+       "Et sústulit me in spíritu in montem magnum, et altum."
+      ],
+      [
+       "Et vidi.",
+       false
+      ]
+     ],
+     "2": [
+      "Audívi vocem in cælo Angelórum multórum dicéntium:",
+      "Timéte Dóminum, et date claritátem illi: et adoráte eum, qui fecit cælum, et terram, mare, et fontes aquárum, allelúia, allelúia.",
+      [
+       "Vidi Angelum Dei volántem per médium cæli, voce magna clamántem, et dicéntem."
+      ],
+      [
+       "Timéte Dóminum.",
+       false
+      ]
+     ],
+     "3": [
+      "Osténdit mihi Angelus fontem aquæ vivæ: et dixit ad me, allelúia:",
+      "Hic Deum adóra, Allelúia, allelúia, allelúia.",
+      [
+       "Postquam audíssem, et vidissem, cécidi, ut adorárem ante pedes Angeli, qui mihi hæc ostendébat: et dixit."
+      ],
+      [
+       "Hic Deum adóra.",
+       "Allelúia."
+      ]
+     ]
+    },
+    "note": "Lesson ii heading printed 'Lectio ij' without the full stop. Resp iii verse 'et vidissem' unaccented as printed."
+   }
+  },
+  "pasch0-3": {
+   "pages": "v1 pdf 597-598 (book p. 511-512)",
+   "title": "Feria Quarta (infra Hebdom. Dom. in Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 52. Dixit insípiens. pag. 73.; Psalmus 54. Exáudi Deus oratiónem. pag. 74.; Psalmus 55. Miserére mei Deus, quóniam. pag. 75."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij. Cap. 3."
+    },
+    "lessons": {
+     "1": "Angelo Thyatíræ ecclésiæ scribe: Hæc dicit Fílius Dei, qui habet óculos tamquam flammam ignis, et pedes ejus símiles aurichálco: Novi ópera tua, et fidem, et caritátem tuam, et ministérium, et patiéntiam tuam, et ópera tua novíssima plura prióribus. Sed hábeo advérsus te pauca: quia permíttis mulíerem Jézabel, quæ se dicit prophéten, docére, et sedúcere servos meos, fornicári, et manducáre de idolóthytis.",
+     "2": "Vobis autem dico, et céteris qui Thyatíræ estis: Quicúmque non habent doctrínam hanc, et qui non cognovérunt altitúdines Sátanæ, quemádmodum dicunt, non mittam super vos áliud pondus: tamen id, quod habétis, tenéte donec véniam. Et qui vícerit, et custodíerit usque in finem ópera mea, dabo illi potestátem super gentes.",
+     "3": "Et Angelo ecclésiæ Sardis scribe: Hæc dicit, qui habet septem spíritus Dei, et septem stellas: Scio ópera tua, quia nomen habes quod vivas, et mórtuus es. Esto vígilans, et confírma cétera, quæ moritúra erant. Non enim invénio ópera tua plena coram Deo meo. In mente ergo habe quáliter accéperis, et audíeris, et serva, et pœniténtiam age. Si ergo non vigiláveris, véniam ad te tamquam fur, et néscies qua hora véniam ad te."
+    },
+    "resp": {
+     "1": [
+      "Vidi portam civitátis ad oriéntem pósitam, et Apostolórum nómina, et Agni super eam scripta:",
+      "Et super muros ejus Angelórum custódiam, allelúia.",
+      [
+       "Vidi civitátem sanctam Jerúsalem descendéntem de cælo, ornátam tamquam sponsam viro suo."
+      ],
+      [
+       "Et super.",
+       false
+      ]
+     ],
+     "2": [
+      "Vidi Jerúsalem descendéntem de cælo, ornátam auro mundo,",
+      "Et lapídibus pretiósis intéxtam, allelúia, allelúia.",
+      [
+       "Ab intus in fímbriis áureis circumamícta varietáte."
+      ],
+      [
+       "Et lapídibus.",
+       false
+      ]
+     ],
+     "3": [
+      "In diadémate cápitis Aaron lápides pretiósi fulgébant,",
+      "Dum perficerétur opus Dei, Allelúia, allelúia, allelúia.",
+      [
+       "Coróna áurea super caput ejus, expréssa signo sanctitátis."
+      ],
+      [
+       "Dum perficerétur.",
+       "Allelúia."
+      ]
+     ]
+    }
+   }
+  },
+  "pasch0-4": {
+   "pages": "v1 pdf 598-599 (book p. 512-513)",
+   "title": "Feria Quinta (infra Hebdom. Dom. in Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 68. Salvum me fac. pag. 85.; Psalmus 69. Deus in adjutórium. pag. 87.; Psalmus 70. In te Dómine. ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et Angelo Philadelphíæ ecclésiæ scribe: Hæc dicit Sanctus et Verus, qui habet clavem David: qui áperit, et nemo claudit: claudit, et nemo áperit: Scio ópera tua. Ecce dedi coram te óstium apértum, quod nemo potest cláudere: quia módicam habes virtútem, et servásti verbum meum, et non negásti nomen meum. Ecce dabo de synagóga Sátanæ, qui dicunt se Judæos esse, et non sunt, sed mentiúntur.",
+     "2": "Ecce fáciam illos ut véniant, et adórent ante pedes tuos: et scient quia ego diléxi te. Quóniam servásti verbum patiéntiæ meæ, et ego servábo te ab hora tentatiónis, quæ ventúra est in orbem univérsum tentáre habitántes in terra. Ecce vénio cito: tene quod habes, ut nemo accípiat corónam tuam. Qui vícerit, fáciam illum colúmnam in templo Dei mei, et foras non egrediétur ámplius: et scribam super eum nomen Dei mei, et nomen civitátis Dei mei novæ Jerúsalem, quæ descéndit de cælo a Deo meo, et nomen meum novum.",
+     "3": "Qui habet aurem, áudiat quid Spíritus dicat ecclésiis. Et Angelo Laodicíæ ecclésiæ scribe: Hæc dicit: Amen, testis fidélis, et verus, qui est princípium creatúræ Dei: Scio ópera tua: quia neque frígidus es, neque cálidus: útinam frígidus esses, aut cálidus: sed quia tépidus es, et nec frígidus, nec cálidus, incípiam te evómere ex ore meo."
+    },
+    "note": "No responsories are printed after the lessons of this day (nor on Friday and Saturday of this week)."
+   }
+  },
+  "pasch0-5": {
+   "pages": "v1 pdf 599 (book p. 513)",
+   "title": "Feria Sexta (infra Hebdom. Dom. in Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 80. Exsultáte Deo. pag. 99.; Psalmus 81. Deus stetit. ibidem; Psalmus 82. Deus, quis símilis. pag. 100."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 4.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Post hæc vidi: et ecce óstium apértum in cælo, et vox prima, quam audívi tamquam tubæ loquéntis mecum, dicens: Ascénde huc, et osténdam tibi quæ opórtet fieri post hæc. Et statim fui in spíritu: et ecce sedes pósita erat in cælo, et supra sedem sedens. Et qui sedébat símilis erat aspéctui lápidis jáspidis, et sárdinis: et iris erat in circúitu sedis símilis visióni smarágdinæ.",
+     "2": "Et in circúitu sedis sedília vigínti quátuor: et super thronos vigínti quátuor senióres sedéntes, circumamícti vestiméntis albis, et in capítibus eórum corónæ áureæ. Et de throno procedébant fúlgura, et voces, et tonítrua: et septem lámpades ardéntes ante thronum, qui sunt septem spíritus Dei. Et in conspéctu sedis tamquam mare vítreum símile crystállo: et in médio sedis, et in circúitu sedis quátuor animália plena óculis ante et retro.",
+     "3": "Et ánimal primum símile leóni, et secúndum ánimal símile vítulo, et tértium ánimal habens fáciem quasi hóminis, et quartum ánimal símile áquilæ volánti. Et quátuor animália, síngula eórum habébant alas senas: et in circúitu, et intus plena sunt óculis: et réquiem non habébant die ac nocte dicéntia: Sanctus, Sanctus, Sanctus Dóminus Deus omnípotens, qui erat, et qui est, et qui ventúrus est."
+    },
+    "note": "No responsories printed. 'fieri' written unaccented: in this fount f+i is a ligature that leaves no visible accent (compare 'fídei', where the accent shows); all occurrences look identical."
+   }
+  },
+  "pasch0-6": {
+   "pages": "v1 pdf 599-600 (book p. 513-514)",
+   "title": "Sabbato (infra Hebdom. Dom. in Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 97. Cantáte. pag. 110.; Psalmus 98. Dóminus regnávit, irascántur. ibidem; Psalmus 99. Jubiláte Deo. pag. 111."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 5.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et vidi in déxtera sedéntis supra thronum, librum scriptum intus et foris, signátum sigíllis septem. Et vidi Angelum fortem, prædicántem voce magna: Quis est dignus aperíre librum et sólvere signácula ejus? Et nemo póterat neque in cælo, neque in terra, neque subtus terram aperíre librum, neque respícere illum. Et ego flebam multum, quóniam nemo dignus invéntus est aperíre librum, nec vidére eum.",
+     "2": "Et unus de senióribus dixit mihi: Ne fléveris: ecce vicit leo de tribu Juda, radix David, aperíre librum, et sólvere septem signácula ejus. Et vidi: et ecce in médio throni et quátuor animálium, et in médio seniórum, Agnum stantem tamquam occísum, habéntem córnua septem, et óculos septem: qui sunt septem spíritus Dei, missi in omnem terram. Et venit: et accépit de déxtera sedéntis in throno librum.",
+     "3": "Et cum aperuísset librum, quátuor animália, et vigínti quátuor senióres cecidérunt coram Agno, habéntes sínguli cítharas, et phíalas áureas plenas odoramentórum, quæ sunt oratiónes sanctórum: et cantábant cánticum novum, dicéntes: Dignus es Dómine accípere librum, et aperíre signácula ejus: quóniam occísus es, et redemísti nos Deo in sánguine tuo."
+    },
+    "note": "No responsories printed."
+   }
+  },
+  "pasch1-1": {
+   "pages": "v1 pdf 603-604 (book p. 517-518)",
+   "title": "Feria Secunda (infra Hebd. Dom. I. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 29. Exaltábo te., pag. 49.; Psalmus 30. In te Dómine sperávi., ibidem; Psalmus 31. Beáti quorum., pag. 50."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 6.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et vidi quod aperuísset Agnus unum de septem sigíllis, et audívi unum de quátuor animálibus, dicens, tamquam vocem tonítrui: Veni, et vide. Et vidi: et ecce equus albus, et qui sedébat super illum habébat arcum, et data est ei coróna, et exívit vincens ut vínceret. Et cum aperuísset sigíllum secúndum, audívi secúndum ánimal, dicens: Veni, et vide.",
+     "2": "Et exívit álius equus rufus: et qui sedébat super illum, datum est ei ut súmeret pacem de terra, et ut ínvicem se interfíciant, et datus est ei gládius magnus. Et cum aperuísset sigíllum tértium, audívi tértium ánimal, dicens: Veni, et vide. Et ecce equus niger: et qui sedébat super illum, habébat statéram in manu sua. Et audívi tamquam vocem in médio quátuor animálium dicéntium: Bílibris trítici denário, et tres bílibres hórdei denário, et vinum, et óleum ne læseris.",
+     "3": "Et cum aperuísset sigíllum quartum, audívi vocem quarti animális dicéntis: Veni, et vide. Et ecce equus pállidus: et qui sedébat super eum, nomen illi Mors, et inférnus sequebátur eum, et data est illi potéstas super quátuor partes terræ, interfícere gládio, fame, et morte, et béstiis terræ."
+    }
+   }
+  },
+  "pasch1-2": {
+   "pages": "v1 pdf 604 (book p. 518)",
+   "title": "Feria Tertia (infra Hebd. Dom. I. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 41. Quemádmodum. pag. 63.; Psalmus 43. Deus áuribus. pag. 64.; Psalmus 44. Eructávit cor meum. pag. 65."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 8.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et vidi septem Angelos stantes in conspéctu Dei: et datæ sunt illis septem tubæ. Et álius Angelus venit, et stetit ante altáre habens thuríbulum áureum: et data sunt illi incénsa multa, ut daret de oratiónibus sanctórum ómnium super altáre áureum, quod est ante thronum Dei. Et ascéndit fumus incensórum de oratiónibus sanctórum de manu Angeli coram Deo.",
+     "2": "Et accépit Angelus thuríbulum, et implévit illud de igne altáris, et misit in terram, et facta sunt tonítrua, et voces, et fúlgura, et terræmótus magnus. Et septem Angeli, qui habébant septem tubas, præparavérunt se ut tuba cánerent. Et primus Angelus tuba cécinit, et facta est grando, et ignis, mista in sánguine, et missum est in terram.",
+     "3": "Et tértia pars terræ combústa est, et tértia pars árborum concremáta est, et omne fœnum víride combústum est. Et secúndus Angelus tuba cécinit: et tamquam mons magnus igne ardens missus est in mare, et facta est tértia pars maris sanguis, et mórtua est tértia pars creatúræ eórum, quæ habébant ánimas in mari, et tértia pars návium intériit."
+    }
+   }
+  },
+  "pasch1-3": {
+   "pages": "v1 pdf 604-605 (book p. 518-519)",
+   "title": "Feria Quarta (infra Hebd. Dom. I. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 56. Miserére mei Deus, miserére. pag. 75.; Psalmus 57. Si vere útique. ibidem; Psalmus 58. Eripe me de inimícis. pag. 76."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 10.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et vidi álium Angelum fortem descendéntem de cælo amíctum nube, et iris in cápite ejus, et fácies ejus erat ut sol, et pedes ejus tamquam colúmnæ ignis: et habébat in manu sua libéllum apértum: et pósuit pedem suum dextrum super mare, sinístrum autem super terram: et clamávit voce magna, quemádmodum cum leo rugit. Et cum clamásset, locúta sunt septem tonítrua voces suas.",
+     "2": "Et cum locúta fuíssent septem tonítrua voces suas, ego scriptúrus eram: et audívi vocem de cælo dicéntem mihi: Signa quæ locúta sunt septem tonítrua: et noli ea scríbere. Et Angelus, quem vidi stantem super mare, et super terram, levávit manum suam ad cælum: et jurávit per vivéntem in sæcula sæculórum, qui creávit cælum, et ea quæ in eo sunt: et terram, et ea quæ in ea sunt: et mare, et ea quæ in eo sunt: Quia tempus non erit ámplius.",
+     "3": "Sed in diébus vocis séptimi Angeli, cum cœperit tuba cánere, consummábitur mystérium Dei, sicut evangelizávit per servos suos prophétas. Et audívi vocem de cælo íterum loquéntem mecum, et dicéntem: Vade, et áccipe librum apértum de manu Angeli stantis super mare, et super terram. Et ábii ad Angelum, dicens ei, ut daret mihi librum."
+    }
+   }
+  },
+  "pasch1-4": {
+   "pages": "v1 pdf 605 (book p. 519)",
+   "title": "Feria Quinta (infra Hebd. Dom. I. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 71. Deus judícium., pag. 88.; Psalmus 72. Quam bonus., pag. 89.; Psalmus 73. Ut quid., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 11.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et datus est mihi cálamus símilis virgæ, et dictum est mihi: Surge, et metíre templum Dei, et altáre, et adorántes in eo. Atrium autem, quod est foris templum, éjice foras, et ne metiáris illud: quóniam datum est géntibus, et civitátem sanctam calcábunt ménsibus quadragínta duóbus.",
+     "2": "Et dabo duóbus téstibus meis, et prophetábunt diébus mille ducéntis sexagínta, amícti saccis. Hi sunt duæ olívæ, et duo candelábra in conspéctu Dómini terræ stantes. Et si quis volúerit eos nocére, ignis éxiet de ore eórum, et devorábit inimícos eórum: et si quis volúerit eos lædere, sic opórtet eum occídi.",
+     "3": "Hi habent potestátem claudéndi cælum, ne pluat diébus prophetíæ ipsórum: et potestátem habent super aquas converténdi eas in sánguinem, et percútere terram omni plaga quotiescúmque volúerint. Et cum finíerint testimónium suum, béstia, quæ ascéndit de abysso, fáciet advérsum eos bellum, et vincet illos, et occídet eos."
+    }
+   }
+  },
+  "pasch1-5": {
+   "pages": "v1 pdf 605-606 (book p. 519-520)",
+   "title": "Feria Sexta (infra Hebd. Dom. I. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 83. Quam dilécta., pag. 100. Psalmus 84.; Benedixísti Dómine., pag. 101.; Psalmus 85. Inclína Dómine aurem., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 11. et cap. 12.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et apértum est templum Dei in cælo: et visa est arca testaménti ejus in templo ejus, et facta sunt fúlgura, et voces, et terræmótus, et grando magna. Et signum magnum appáruit in cælo: Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim: et in útero habens, clamábat partúriens, et cruciabátur ut páriat.",
+     "2": "Et visum est áliud signum in cælo: et ecce draco magnus rufus habens cápita septem, et córnua decem: et in capítibus ejus diadémata septem, et cauda ejus trahébat tértiam partem stellárum cæli, et misit eas in terram, et draco stetit ante mulíerem, quæ erat paritúra: ut cum peperísset, fílium ejus devoráret.",
+     "3": "Et péperit fílium másculum, qui rectúrus erat omnes gentes in virga férrea: et raptus est fílius ejus ad Deum, et ad thronum ejus, et múlier fugit in solitúdinem ubi habébat locum parátum a Deo, ut ibi pascant eam diébus mille ducéntis sexagínta."
+    },
+    "note": "Psalm rubric printed with the semicolon after 'Psalmus 84.' (as printed)."
+   }
+  },
+  "pasch1-6": {
+   "pages": "v1 pdf 606 (book p. 520)",
+   "title": "Sabbato (infra Hebd. Dom. I. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 100. Misericórdiam., pag. 111.; Psalmus 101. Dómine exáudi., ibidem; Psalmus 102. Bénedic ánima mea. pag. 112."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 13.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et vidi de mari béstiam ascendéntem, habéntem cápita septem, et córnua decem, et super córnua ejus decem diadémata, et super cápita ejus nómina blasphémiæ. Et béstia, quam vidi, símilis erat pardo, et pedes ejus sicut pedes ursi, et os ejus sicut os leónis. Et dedit illi draco virtútem suam, et potestátem magnam.",
+     "2": "Et vidi unum de capítibus suis quasi occísum in mortem: et plaga mortis ejus curáta est. Et admiráta est univérsa terra post béstiam. Et adoravérunt dracónem, qui dedit potestátem béstiæ: et adoravérunt béstiam dicéntes: Quis símilis béstiæ? et quis póterit pugnáre cum ea? Et datum est ei os loquens magna, et blasphémias: et data est ei potéstas fácere menses quadragínta duos.",
+     "3": "Et apéruit os suum in blasphémias ad Deum, blasphemáre nomen ejus, et tabernáculum ejus, et eos, qui in cælo hábitant. Et est datum illi bellum fácere cum sanctis, et víncere eos. Et data est illi potéstas in omnem tribum, et pópulum, et linguam, et gentem, et adoravérunt eam omnes, qui inhábitant terram: quorum non sunt scripta nómina in libro vitæ Agni, qui occísus est ab orígine mundi."
+    }
+   }
+  },
+  "pasch2-1": {
+   "pages": "v1 pdf 608 (book p. 522)",
+   "title": "Feria Secunda (infra Hebd. Dom. II. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 32. Exsultáte justi in Dómino., pag. 51.; Psalmus 33. Benedícam Dóminum., ibidem.; Psalmus 34. Júdica Dómine., pag. 52."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 18.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Vidi álium Angelum descendéntem de cælo, habéntem potestátem magnam: et terra illumináta est a glória ejus. Et exclamávit in fortitúdine dicens: Cécidit, cécidit Bábylon magna: et facta est habitátio dæmoniórum, et custódia omnis spíritus immúndi, et custódia omnis vólucris immúndæ, et odíbilis: quia de vino iræ fornicatiónis ejus bibérunt omnes gentes: et reges terræ cum illa fornicáti sunt: et mercatóres terræ de virtúte deliciárum ejus dívites facti sunt.",
+     "2": "Et audívi áliam vocem de cælo, dicéntem: Exíte de illa pópulus meus: ut ne partícipes sitis delictórum ejus, et de plagis ejus non accipiátis. Quóniam pervenérunt peccáta ejus usque ad cælum, et recordátus est Dóminus iniquitátum ejus. Réddite illi sicut et ipsa réddidit vobis: et duplicáte duplícia secúndum ópera ejus. In póculo, quo míscuit, miscéte illi duplum.",
+     "3": "Quantum glorificávit se, et in delíciis fuit, tantum date illi torméntum et luctum: quia in corde suo dicit: Sédeo regína: et vídua non sum: et luctum non vidébo. Ideo in una die vénient plagæ ejus, mors, et luctus, et fames, et igne comburétur: quia fortis est Deus, qui judicábit illam. Et flebunt, et plangent se super illam reges terræ."
+    }
+   }
+  },
+  "pasch2-2": {
+   "pages": "v1 pdf 608-609 (book p. 522-523)",
+   "title": "Feria Tertia (infra Hebd. Dom. II. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 45. Deus noster., pag. 66.; Psalmus 46. Omnes gentes., ibidem.; Psalmus 47. Magnus Dóminus., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 19.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Audivi quasi vocem turbárum multárum in cælo dicéntium: Allelúia: salus, et glória, et virtus Deo nostro est: quia vera, et justa judícia sunt ejus, qui judicávit de meretríce magna, quæ corrúpit terram in prostitutióne sua, et vindicávit sánguinem servórum suórum de mánibus ejus. Et íterum dixérunt: Allelúia. Et fumus ejus ascéndit in sæcula sæculórum.",
+     "2": "Et cecidérunt senióres vigínti quátuor, et quátuor animália, et adoravérunt Deum sedéntem super thronum, dicéntes: Amen: allelúia. Et vox de throno exívit, dicens: Laudem dícite Deo nostro omnes servi ejus: et qui timétis eum pusílli, et magni.",
+     "3": "Et audívi quasi vocem turbæ magnæ, et sicut vocem aquárum multárum, et sicut vocem tonitruórum magnórum dicéntium: Allelúia: quóniam regnávit Dóminus Deus noster omnipotens. Gaudeámus, et exsultémus: et demus glóriam ei: quia venérunt núptiæ Agni, et uxor ejus præparávit se. Et datum est illi ut coopériat se byssino splendénti, et cándido. Byssinum enim justificatiónes sunt Sanctórum."
+    }
+   }
+  },
+  "pasch2-3": {
+   "pages": "v1 pdf 609 (book p. 523)",
+   "title": "Feria Quarta (infra Hebd. Dom. II. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 59. Deus, repulísti., pag. 77.; Psalmus 60. Exáudi Deus deprecatiónem., ibidem.; Psalmus 61. Nonne Deo subjécta., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 20.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et vidi Angelum descendéntem de cælo, habéntem clavem abyssi, et caténam magnam in manu sua. Et apprehéndit dracónem, serpéntem antíquum, qui est diábolus, et Sátanas, et ligávit eum per annos mille: et misit eum in abyssum, et clausit, et signávit super illum ut non sedúcat ámplius gentes, donec consumméntur mille anni: et post hæc opórtet illum solvi módico témpore.",
+     "2": "Et vidi sedes, et sedérunt super eas, et judícium datum est illis: et ánimas decollatórum propter testimónium Jesu, et propter verbum Dei, et qui non adoravérunt béstiam, neque imáginem ejus, nec accepérunt charactérem ejus in fróntibus, aut in mánibus suis, et vixérunt, et regnavérunt cum Christo mille annis.",
+     "3": "Ceteri mortuórum non vixérunt, donec consumméntur mille anni. Hæc est resurréctio prima. Beátus, et sanctus, qui habet partem in resurrectióne prima: in his secúnda mors non habet potestátem: sed erunt sacerdótes Dei et Christi, et regnábunt cum illo mille annis."
+    }
+   }
+  },
+  "pasch2-4": {
+   "pages": "v1 pdf 609-610 (book p. 523-524)",
+   "title": "Feria Quinta (infra Hebd. Dom. II. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 74. Confitébimur., pag. 90.; Psalmus 75. Notus in judæa Deus., pag. 91.; Psalmus 76. Voce mea ad Dóminum., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 21.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et vidi cælum novum, et terram novam. Primum enim cælum, et prima terra ábiit, et mare jam non est. Et ego Joánnes vidi sanctam civitátem Jerúsalem novam descendéntem de cælo a Deo, parátam, sicut sponsam ornátam viro suo. Et audívi vocem magnam de throno dicéntem: Ecce tabernáculum Dei cum homínibus, et habitábit cum eis.",
+     "2": "Et ipsi pópulus ejus erunt, et ipse Deus cum eis erit eórum Deus. Et abstérget Deus omnem lácrimam ab óculis eórum: et mors ultra non erit, neque luctus, neque clamor, neque dolor erit ultra, quia prima abiérunt. Et dixit qui sedébat in throno: Ecce nova fácio ómnia.",
+     "3": "Et dixit mihi: Scribe, quia hæc verba fidelíssima sunt, et vera. Et dixit mihi: Factum est. Ego sum alpha, et oméga: inítium, et finis. Ego sitiénti dabo de fonte aquæ vitæ, gratis. Qui vícerit, possidébit hæc, et ero illi Deus, et ille erit mihi fílius."
+    }
+   }
+  },
+  "pasch2-5": {
+   "pages": "v1 pdf 610 (book p. 524)",
+   "title": "Feria Sexta (infra Hebd. Dom. II. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 86. Fundaménta ejus., pag. 102.; Psalmus 87. Dómine Deus salútis meæ. ibidem; Psalmus 88. Misericórdias Dómini., pag. 103."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 21.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et sústulit me in spíritu in montem magnum, et altum, et osténdit mihi civitátem sanctam Jerúsalem descendéntem de cælo a Deo, habéntem claritátem Dei: et lumen ejus símile lápidi pretióso tamquam lápidi jáspidis, sicut crystállum. Et habébat murum magnum, et altum, habéntem portas duódecim: et in portis Angelos duódecim, et nómina inscrípta, quæ sunt nómina duódecim tríbuum filiórum Israel.",
+     "2": "Et erat structúra muri ejus ex lápide jáspide: ipsa vero cívitas aurum mundum símile vitro mundo. Et fundaménta muri civitátis omni lápide pretióso ornáta. Fundaméntum primum, jaspis: secúndum, sapphírus: tértium, chalcedónius: quartum, smarágdus: quintum, sárdonyx: sextum, sárdius: séptimum, chrysólithus: octávum, beryllus: nonum, topázius: décimum, chrysóprasus: undécimum, hyacínthus: duodécimum, amethystus.",
+     "3": "Et duódecim portæ, duódecim margarítæ sunt, per síngulas: et síngulæ portæ erant ex síngulis margarítis: et platéa civitátis aurum mundum, tamquam vitrum perlúcidum. Et templum non vidi in ea. Dóminus enim Deus omnípotens templum illíus est, et Agnus. Et cívitas non eget sole, neque luna, ut lúceant in ea: nam cláritas Dei illuminávit eam, et lucérna ejus est Agnus."
+    }
+   }
+  },
+  "pasch2-6": {
+   "pages": "v1 pdf 610-611 (book p. 524-525)",
+   "title": "Sabbato (infra Hebd. Dom. II. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 103. Bénedic ánima., pag. 113.; Psalmus 104. Confitémini Dómino., pag. 114.; Psalmus 105. Confitémini Dómino., pag. 116."
+    ],
+    "lesson_heads": {
+     "1": "De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 22.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Et dixit mihi: Hæc verba fidelíssima sunt, et vera. Et Dóminus Deus spirítuum prophetárum misit Angelum suum osténdere servis suis quæ opórtet fieri cito. Et ecce vénio velóciter. Beátus, qui custódit verba prophetíæ libri hujus. Et ego Joánnes, qui audívi, et vidi hæc. Et postquam audíssem, et vidissem, cécidi ut adorárem ante pedes Angeli, qui mihi hæc ostendébat.",
+     "2": "Et dixit mihi: Vide ne féceris: consérvus enim tuus sum, et fratrum tuórum prophetárum, et eórum, qui servant verba prophetíæ libri hujus: Deum adóra. Et dicit mihi: Ne signáveris verba prophetíæ libri hujus: tempus enim prope est. Qui nocet, nóceat adhuc: et qui in sórdibus est, sordéscat adhuc: et qui justus est, justificétur adhuc: et sanctus, sanctificétur adhuc.",
+     "3": "Ecce vénio cito, et merces mea mecum est, réddere unicuíque secúndum ópera sua. Ego sum alpha, et oméga, primus, et novíssimus, princípium, et finis. Beáti, qui lavant stolas suas in sánguine Agni: ut sit potéstas eórum in ligno vitæ, et per portas intrent in civitátem."
+    },
+    "note": "'fieri' written unaccented: in this fount f+i is a ligature that leaves no visible accent (compare 'fídei', where the accent shows); all occurrences look identical."
+   }
+  },
+  "pasch3-1": {
+   "pages": "v1 pdf 613-614 (book p. 527-528)",
+   "title": "Feria Secunda (infra Hebd. Dom. III. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 35. Dixit injústus., pag. 53.; Psalmus 36. Noli æmulári., pag. 54.; Psalmus 37. Dómine ne in furóre., pag. 55.",
+     "℟. j. Si oblítus. pag. 526.",
+     "℟. ij. Vidérunt., pag. 526.",
+     "℟. iij. Narrábo nomen., pag. 526."
+    ],
+    "resp_ref": {
+     "1": "Si oblítus. pag. 526.",
+     "2": "Vidérunt., pag. 526.",
+     "3": "Narrábo nomen., pag. 526."
+    },
+    "lesson_heads": {
+     "1": "Incipit Epístola Cathólica beáti Jacóbi Apóstoli. Lectio j. Cap. 1.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Jacobus, Dei et Dómini nostri Jesu Christi servus, duódecim tríbubus, quæ sunt in dispersióne, salútem. Omne gáudium existimáte, fratres mei, cum in tentatiónes várias incidéritis: sciéntes quod probátio fídei vestræ patiéntiam operátur. Patiéntia autem opus perféctum habet: ut sitis perfécti et íntegri in nullo deficiéntes.",
+     "2": "Siquis autem vestrum índiget sapiéntia, póstulet a Deo, qui dat ómnibus affluénter, et non impróperat: et dábitur ei. Póstulet autem in fide nihil hæsitans: qui enim hæsitat, símilis est flúctui maris, qui a vento movétur et circumfértur. Non ergo æstimet homo ille quod accípiat áliquid a Dómino. Vir duplex ánimo incónstans est in ómnibus viis suis.",
+     "3": "Glorietur autem frater húmilis in exaltatióne sua: dives autem in humilitáte sua, quóniam sicut flos fœni transíbit. Exórtus est enim sol cum ardóre, et arefécit fœnum, et flos ejus décidit, et decor vultus ejus depériit: ita et dives in itinéribus suis marcéscet. Beátus vir, qui suffert tentatiónem: quóniam cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se."
+    },
+    "note": "The responsories are only referred to (to the Sunday, pag. 526): kept in 'resp_ref' and 'rubrics'. Lesson ii begins 'Siquis' (drop capital S + small capitals IQUIS, one word as printed)."
+   }
+  },
+  "pasch3-2": {
+   "pages": "v1 pdf 614 (book p. 528)",
+   "title": "Feria Tertia (infra Hebd. Dom. III. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 48. Audíte hæc., pag. 67.; Psalmus 49. Deus deórum., pag. 68.; Psalmus 51. Quid gloriáris., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De Epístola beáti Jacóbi Apóstoli. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Nolite plures magístri fieri fratres mei, sciéntes quóniam majus judícium súmitis. In multis enim offéndimus omnes. Si quis in verbo non offéndit, hic perféctus est vir, potest étiam freno circumdúcere totum corpus. Si autem equis frena in ora míttimus ad consentiéndum nobis, et omne corpus illórum circumférimus.",
+     "2": "Ecce et naves, cum magnæ sint, et a ventis válidis minéntur, circumferúntur a módico gubernáculo ubi ímpetus dirigéntis volúerit. Ita et lingua módicum quidem membrum est, et magna exáltat. Ecce quantus ignis quam magnam silvam incéndit! Et lingua ignis est, univérsitas iniquitátis.",
+     "3": "Lingua constitúitur in membris nostris, quæ máculat totum corpus, et inflámmat rotam nativitátis nostræ inflammáta a gehénna. Omnis enim natúra bestiárum, et vólucrum, et serpéntium, et ceterórum domántur, et dómita sunt a natúra humána: linguam autem nullus hóminum domáre potest: inquiétum malum, plena venéno mortífero."
+    },
+    "resp": {
+     "1": [
+      "In toto corde meo, allelúia, exquisívi te, allelúia:",
+      "Ne repéllas me a mandátis tuis, allelúia, allelúia.",
+      [
+       "Benedíctus es tu Dómine: doce me justificatiónes tuas."
+      ],
+      [
+       "Ne repéllas.",
+       false
+      ]
+     ],
+     "2": [
+      "In ecclésiis benedícite Deo Dómino, de fóntibus Israel,",
+      "Allelúia, allelúia.",
+      [
+       "Cantáte Dómino cánticum novum: cantáte Dómino omnis terra."
+      ],
+      [
+       "Allelúia.",
+       false
+      ]
+     ],
+     "3": [
+      "Hymnum cantáte nobis, allelúia.",
+      "Quómodo cantábimus cánticum Dómini in terra aliéna? Allelúia, allelúia.",
+      [
+       "Illic interrogavérunt nos, qui captívos duxérunt nos, verba cantiónum."
+      ],
+      [
+       "Quómodo.",
+       "Allelúia."
+      ]
+     ]
+    },
+    "note": "Resp iii: 'Glória Patri.' printed in full before the repeat 'Allelúia.'. 'fieri' written unaccented: in this fount f+i is a ligature that leaves no visible accent (compare 'fídei', where the accent shows); all occurrences look identical."
+   }
+  },
+  "pasch3-3": {
+   "pages": "v1 pdf 614-615 (book p. 528-529)",
+   "title": "Feria Quarta (infra Hebd. Dom. III. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 63. Exáudi Deus., pag. 78.; Psalmus 65. Jubiláte Deo., ibidem; Psalmus 67. Exsúrgat Deus., pag. 79."
+    ],
+    "lesson_heads": {
+     "1": "De Epístola prima beáti Petri Apóstoli. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Carissimi, óbsecro vos tamquam ádvenas et peregrínos abstinére vos a carnálibus desidériis, quæ mílitant advérsus ánimam, conversatiónem vestram inter gentes habéntes bonam: ut in eo, quod detréctant de vobis tamquam de malefactóribus, ex bonis opéribus vos considerántes, gloríficent Deum in die visitatiónis.",
+     "2": "Subjecti ígitur estóte omni humánæ creatúræ propter Deum: sive regi quasi præcellénti: sive dúcibus tamquam ab eo missis ad vindíctam malefactórum, laudem vero bonórum. Quia sic est volúntas Dei, ut benefaciéntes obmutéscere faciátis imprudéntium hóminum ignorántiam. Quasi líberi, et non quasi velámen habéntes malítiæ libertátem, sed sicut servi Dei.",
+     "3": "Omnes honoráte: fraternitátem dilígite: Deum timéte: regem honorificáte. Servi súbditi estóte in omni timóre dóminis, non tantum bonis et modéstis, sed étiam dyscolis. Hæc est enim grátia, si propter Dei consciéntiam sústinet quis tristítias, pátiens injúste. Quæ enim est glória, si peccántes, et colaphizáti suffértis? Sed si bene faciéntes patiénter sustinétis: hæc est grátia apud Deum."
+    },
+    "resp": {
+     "1": [
+      "Deus cánticum novum cantábo tibi, allelúia:",
+      "In psaltério decem chordárum psallam tibi, allelúia, allelúia.",
+      [
+       "Deus meus es tu, et confitébor tibi: Deus meus es tu, et exaltábo te."
+      ],
+      [
+       "In psaltério.",
+       false
+      ]
+     ],
+     "2": [
+      "Allelúia: audívimus eam in Ephrata: invénimus eam in campis silvæ:",
+      "Introíbimus in tabernáculum ejus: adorábimus in loco, ubi stetérunt pedes ejus, allelúia, allelúia.",
+      [
+       "Surge Dómine in réquiem tuam, tu et arca sanctificatiónis tuæ."
+      ],
+      [
+       "Introíbimus.",
+       false
+      ]
+     ],
+     "3": [
+      "Deduc me in sémitam mandatórum tuórum, allelúia: quóniam ipsam vólui, allelúia.",
+      "Inclína cor meum in testimónia tua, Allelúia, allelúia, allelúia.",
+      [
+       "Avérte óculos meos ne vídeant vanitátem: in via tua vivífica me."
+      ],
+      [
+       "Inclína.",
+       "Allelúia."
+      ]
+     ]
+    },
+    "note": "Resp iii: 'Glória Patri.' printed in full before the repeat 'Allelúia.'."
+   }
+  },
+  "pasch3-4": {
+   "pages": "v1 pdf 615-616 (book p. 529-530)",
+   "title": "Feria Quinta (infra Hebd. Dom. III. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 77. Atténdite., pag. 92.; Psalmus 78. Deus venérunt., pag. 94.; Psalmus 79. Qui regis., pag. 95."
+    ],
+    "lesson_heads": {
+     "1": "De Epístola prima beáti Petri Apóstoli. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij. Cap. 4."
+    },
+    "lessons": {
+     "1": "Christus semel pro peccátis nostris mórtuus est, justus pro injústis, ut nos offérret Deo, mortificátus quidem carne, vivificátus autem spíritu. In quo et his, qui in cárcere erant, spirítibus véniens prædicávit: qui incréduli fúerant aliquándo, quando exspectábant Dei patiéntiam in diébus Noe, cum fabricarétur arca: in qua pauci, id est octo ánimæ salvæ factæ sunt per aquam.",
+     "2": "Quod et vos nunc símilis formæ salvos facit baptísma: non carnis deposítio sórdium, sed consciéntiæ bonæ interrogátio in Deum per Resurrectiónem Jesu Christi, qui est in déxtera Dei, deglútiens mortem ut vitæ ætérnæ herédes efficerémur: proféctus in cælum subjéctis sibi Angelis, et Potestátibus, et Virtútibus.",
+     "3": "Christo ígitur passo in carne, et vos eádem cogitatióne armámini: quia qui passus est in carne, désiit a peccátis: ut jam non desidériis hóminum, sed voluntáti Dei, quod réliquum est in carne vivat témporis. Súfficit enim prætéritum tempus ad voluntátem géntium consummándam his, qui ambulavérunt in luxúriis, desidériis, vinoléntiis, comessatiónibus, potatiónibus, et illícitis idolórum cúltibus."
+    }
+   }
+  },
+  "pasch3-5": {
+   "pages": "v1 pdf 616 (book p. 530)",
+   "title": "Feria Sexta (infra Hebd. Dom. III. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 93. Deus ultiónum., pag. 105.; Psalmus 95. Cantáte Dómino., pag. 106.; Psalmus 96. Dóminus regnávit., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De Epístola prima beáti Joánnis Apóstoli. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Videte qualem caritátem dedit nobis Pater, ut fílii Dei nominémur et simus. Propter hoc mundus non novit nos: quia non novit eum. Caríssimi, nunc fílii Dei sumus: et nondum appáruit quid érimus. Scimus quóniam cum apparúerit, símiles ei érimus: quóniam vidébimus eum sícuti est. Et omnis, qui habet hanc spem in eo, sanctíficat se, sicut et ille sanctus est.",
+     "2": "Omnis, qui facit peccátum, et iniquitátem facit: et peccátum est iníquitas. Et scitis quia ille appáruit ut peccáta nostra tólleret: et peccátum in eo non est. Omnis, qui in eo manet, non peccat: et omnis, qui peccat, non vidit eum, nec cognóvit eum. Filíoli, nemo vos sedúcat. Qui facit justítiam, justus est: sicut et ille justus est.",
+     "3": "Qui facit peccátum, ex diábolo est: quóniam ab inítio diábolus peccat. In hoc appáruit Fílius Dei, ut dissólvat ópera diáboli. Omnis, qui natus est ex Deo, peccátum non facit: quóniam semen ipsíus in eo manet, et non potest peccáre, quóniam ex Deo natus est. In hoc manifésti sunt fílii Dei, et fílii diáboli."
+    }
+   }
+  },
+  "pasch3-6": {
+   "pages": "v1 pdf 616-617 (book p. 530-531)",
+   "title": "Sabbato (infra Hebd. Dom. III. post Oct. Paschæ)",
+   "mat": {
+    "rubrics": [
+     "Psalmus 106. Confitémini Dómino., pag. 117.; Psalmus 107. Parátum cor meum., pag. 119.; Psalmus 108. Deus laudem., ibidem."
+    ],
+    "lesson_heads": {
+     "1": "De Epístola prima beáti Joánnis Apóstoli. Lectio j. Cap. 4.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Carissimi, nolíte omni spirítui crédere, sed probáte spíritus si ex Deo sint: quóniam multi pseudoprophétæ exiérunt in mundum. In hoc cognóscitur spíritus Dei: omnis spíritus qui confitétur Jesum Christum in carne venísse, ex Deo est: et omnis spíritus, qui solvit Jesum, ex Deo non est, et hic est Antichrístus, de quo audístis quóniam venit, et nunc jam in mundo est.",
+     "2": "Vos ex Deo estis filíoli, et vicístis eum, quóniam major est qui in vobis est, quam qui in mundo. Ipsi de mundo sunt: ídeo de mundo loquúntur, et mundus eos audit. Nos ex Deo sumus. Qui novit Deum, audit nos: qui non est ex Deo, non audit nos: in hoc cognóscimus Spíritum veritátis, et spíritum erróris.",
+     "3": "Carissimi, diligámus nos ínvicem: quia cáritas ex Deo est. Et omnis, qui díligit, ex Deo natus est, et cognóscit Deum. Qui non díligit, non novit Deum: quóniam Deus cáritas est. In hoc appáruit cáritas Dei in nobis, quóniam Fílium suum unigénitum misit Deus in mundum, ut vivámus per eum."
+    }
+   }
+  },
+  "pasch4-1": {
+   "mat": {
+    "pages": "v1 pdf 619 (book p. 533)",
+    "lessons": {
+     "1": "Amicus, ad quem média nocte venítur, ipse Deus intellígitur: cui in média tribulatióne supplicáre, et tres panes, id est, intelligéntiam Trinitátis, qua præséntis vitæ sublevéntur labóres, efflagitáre debémus. Quod si amícus homo surgit de lecto et dat, non amicítia sed tædio compúlsus; quanto magis Deus, qui sine tædio largíssime donat quod pétitur! Nam Salvátor noster ad cæléstis regni gáudia nos pervenire desíderans, éadem a se pétere dócuit: et se peténtibus datúrum esse promísit."
+    },
+    "note": "t1: only lesson i added (lessons ii-iii are in tempora_pasch). 'pervenire' unaccented as printed."
+   }
+  },
+  "pasch4-2": {
+   "pages": "v1 pdf 620-621 (book p. 534-535)",
+   "title": "Feria Tertia in Rogationibus.",
+   "rubrics": [
+    "Antiphona ad Benedictus, cum Oratione Laudum, et Antiphona ad Magnificat cum Oratione Dominicæ ut in præcedenti Feria secunda, pag. 534.",
+    "¶ Si vero in hac Feria de aliquo Festo aut de aliqua Octava Officium celebrari contigerit, sic fiat Memoria Feriæ: In Laudibus Aña. Pétite, et dábitur vobis: quærite et inveniétis: pulsáte et aperiétur vobis, allelúia. ℣. Gavísi sunt discípuli, allelúia. ℟. Viso Dómino, allelúia. Oratio. Præsta, quæsumus omnípotens Deus: ut qui in afflictióne nostra de tua pietáte confídimus, contra advérsa ómnia, tua semper protectióne muniámur. Per. In Vesperis Aña. Omnis, qui petit, áccipit: et qui quærit, invenit: et pulsánti aperiétur, allelúia. ℣. Mane nobíscum Dómine, allelúia. ℟. Quóniam advesperáscit, allelúia. Oratio. Deus, a quo bona cuncta procédunt: largíre supplícibus tuis ut cogitémus te inspiránte quæ recta sunt, et te gubernánte éadem faciámus. Per."
+   ],
+   "mat": {
+    "rubrics": [
+     "Psalmus 38. Dixi: Custódiam., pag. 61.; Psalmus 39. Exspéctans exspectávi., pag. 62.; Psalmus 40. Beátus qui intélligit., pag. 63."
+    ],
+    "lesson_heads": {
+     "1": "Incipit Epístola secúnda beáti Joánnis Apóstoli. Lectio j. Cap. 1.",
+     "2": "(Ex S. Sidonio Apoll. Ep. Arvern., l. 7. Epist. 1. et l. 5. Epist. 14. et B. Alcimo Avito Ep. Vienn. Hom. de Rog.) Lectio ij.",
+     "3": "Lectio iij."
+    },
+    "lessons": {
+     "1": "Senior Eléctæ dóminæ, et natis ejus, quos ego díligo in veritáte, et non ego solus, sed et omnes, qui cognovérunt veritátem, propter veritátem, quæ pérmanet in nobis, et nobíscum erit in ætérnum. Sit vobíscum grátia, misericórdia, pax a Deo Patre, et a Christo Jesu Fílio Patris in veritáte, et caritáte. Gavísus sum valde, quóniam invéni de fíliis tuis ambulántes in veritáte, sicut mandátum accépimus a Patre. Et nunc rogo te dómina, non tamquam mandátum novum scribens tibi, sed quod habúimus ab inítio, ut diligámus altérutrum.",
+     "2": "Cum Rogatiónum usus in Ecclésia antiquíssimus esse noscátur, celebrióres tamen illæ hábitæ sunt, ac ferme ab ómnibus Ecclésiis recéptæ, quas sanctus Mamértus Viennénsis Epíscopus in Gálliis instítuit. Ejus síquidem tempóribus apud Viénnam Gálliæ contigérunt incéndia crebra, terræmótus assídui, noctúrni sónitus; populósis hóminum convéntibus feræ silvéstres se ingerébant, pávidi cervi per angústa portárum usque ad fori lata penetrábant. Tracta sunt hæc inter timóres públicos, et rumóres privátos, usque ad noctem Vigiliárum Domínicæ Resurrectiónis: quam omnes labórum opem, et malórum finem commúnibus ánimis opperiebántur.",
+     "3": "Sed ea nocte ædes pública, quam præcélso civitátis vértici sublímitas in imménsum fastigiáta prætúlerat, flammis terribílibus conflagráre crepúsculo cœpit. Interpolátur ítaque jucúnditas solemnitátis: pleno timóris pópulo ecclésia vacuátur. Pérstitit tamen coram festívis altáribus invictus Antístes sanctus Mamértus, et calórem fídei suæ accéndens, flúmine lacrimárum permíssam ígnibus potestátem incéndio abscedénte compéscuit. Atque ibi tunc cum Deo tácitus definívit, quidquid hódie Psalmis ac précibus mundus inclámat."
+    },
+    "note": "No responsories printed. The source note '(Ex S. Sidonio …)' is printed before 'Lectio ij.'."
+   }
+  },
+  "pasch4-3": {
+   "mat": {
+    "pages": "v1 pdf 621-622 (book p. 535-536)",
+    "rubrics": [
+     "Psalmus 52. Dixit insípiens., pag. 73.; Psalmus 54. Exáudi Deus., pag. 74.; Psalmus 55. Miserére mei Deus., pag. 75.",
+     "¶ Si festum Simplex vel majus, vel dies Octava Solemnis in hac Vigilia venerit, Homilia Vigiliæ omittitur illo anno."
+    ],
+    "lesson_heads": {
+     "2": "Lectio ij.",
+     "3": "Lectio ij."
+    },
+    "lessons": {
+     "1": "Poterat Dóminus noster, unigénitus et coætérnus Patri, in forma servi, et ex forma servi, si hoc opus esset, oráre siléntio: sed ita se Patri exhibére vóluit precatórem, ut meminísset nostrum se esse doctórem. Proínde eam, quam fecit oratiónem pro nobis, notam fecit et nobis: quóniam tanti magístri non solum ad ipsos sermocinátio, sed étiam ipsíus pro ipsis ad Patrem orátio, discipulórum est ædificátio.",
+     "2": "Quapropter hoc, quod ait, Pater venit hora, clarífica Fílium tuum: osténdit omne tempus, et quid quando fáceret, vel fieri síneret, ab illo esse dispósitum, qui témpori súbditus non est. Quóniam quæ futúra erant per síngula témpora, in Dei sapiéntia causas efficiéntes habent, in qua nulla sunt témpora. Non ergo credátur hæc hora fato urgénte venísse, sed Deo pótius ordinánte. Nec sidérea necéssitas Christi connéxuit Passiónem: absit enim ut sídera mori cógerent síderum Conditórem.",
+     "3": "Clarificatum a Patre Fílium nonnúlli accípiunt in hoc, quod ei non pepércit, sed pro nobis ómnibus trádidit eum. Sed si Passióne clarificátus dícitur, quanto magis Resurrectióne? Nam in Passióne magis ejus humílitas quam cláritas commendátur, Apóstolo teste, qui dicit: Humiliávit semetípsum, factus obédiens usque ad mortem, mortem autem crucis. Deínde séquitur, et de ejus clarificatióne jam dicit: Propter quod et Deus illum exaltávit, et donávit ei nomen, quod est super omne nomen."
+    },
+    "note": "t1: lessons i-iii added (gospel, homily head and lesson i head are in tempora_pasch). Misprint kept: the third lesson is headed 'Lectio ij.' (for iij). No responsories printed. 'fieri' written unaccented: in this fount f+i is a ligature that leaves no visible accent (compare 'fídei', where the accent shows); all occurrences look identical."
+   }
+  }
+ },
+ "hymns": {},
+ "per_hebdomadam": {}
+}

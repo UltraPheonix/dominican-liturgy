@@ -2047,7 +2047,7 @@
    ]
   },
   "pent46": {
-   "pages": "v1 pdf 637-638 (book p. 551-552)",
+   "pages": "v1 pdf 637-639 (book p. 551-553)",
    "title": "In Octava Ascensionis. Solemne.",
    "v1": {
     "rubric": "Capitulum, Hymnus, ℣. et Antiphona ad Magnificat ut in primis Vesperis Festi, pag. 537."
@@ -2112,9 +2112,13 @@
    "pretiosa": {
     "rubric": "AD PRETIOSA. ¶ Si in Nocturno lecta fuerit Homilia Dominicalis, dicatur sequens Evangelium:",
     "gospel_head": "Secúndum Joánnem. Cap. 15.",
-    "gospel": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me. Tu autem Dómine."
+    "gospel": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me. Tu autem Dómine.",
+    "rubric_2": "¶ Si vero in Nocturno lecta non fuerit Homilia Dominicalis, dicatur hoc Evangelium.",
+    "gospel_head_2": "Secúndum Marcum. Cap. 16.",
+    "gospel_2": "In illo témpore: Recumbéntibus úndecim discípulis, appáruit illis Jesus: et exprobrávit incredulitátem eórum et durítiam cordis: quia iis, qui víderant eum resurrexísse, non credidérunt. Tu autem Dómine."
    },
-   "note": "pdf 637-638 print I Vespers (references to the Feast and the oration), the Invitatory, the Nocturn (psalms from the Feast), three lessons with responsories, a rubric on the Sunday homily, the Ante Laudes versicle, the Lauds rubric and the Pretiosa gospel. pdf 638 ends after the Pretiosa gospel; anything printed for the Hours and Vespers is on pdf 639, outside the pages I have, so this day may continue there. The oration here prints 'ascendísse' with an accent (the Vespers memoria on pdf 630 has 'ascendisse' without). Drop-cap words CONCEDE, LOQUENTIBUS, Et, HODIE, In in small capitals; 'Concéde', 'Loquéntibus' and 'Hódie' written with the accents the book prints elsewhere (the rubric under Resp. iij prints 'Hódie'). As printed: Lectio j 'audierant' and Lectio ij 'crucifixistis' with plain dots over the i, written without accents; 'audíte' has an accent; Resp. iij 'admirámini aspiciéntes' printed without a space (written with one); in Resp. ij the full repeat is 'Et nomen ejus in ætérnum pérmanet, allelúia.'. The rubric 'duæ primæ Lectiones' refers to the Sunday homily (pent42 in tempora_pasch.json)."
+   "note": "pdf 637-638 print I Vespers (references to the Feast and the oration), the Invitatory, the Nocturn (psalms from the Feast), three lessons with responsories, a rubric on the Sunday homily, the Ante Laudes versicle, the Lauds rubric and the Pretiosa gospel. pdf 639 (book p. 553) ends the day: the second Pretiosa gospel (Mark 16) for when the Sunday homily was not read, and the rubric for the Hours and II Vespers. Drop-cap word IN in small capitals. 'Homilia' and 'Dominicalis' print without accent, as written. The oration here prints 'ascendísse' with an accent (the Vespers memoria on pdf 630 has 'ascendisse' without). Drop-cap words CONCEDE, LOQUENTIBUS, Et, HODIE, In in small capitals; 'Concéde', 'Loquéntibus' and 'Hódie' written with the accents the book prints elsewhere (the rubric under Resp. iij prints 'Hódie'). As printed: Lectio j 'audierant' and Lectio ij 'crucifixistis' with plain dots over the i, written without accents; 'audíte' has an accent; Resp. iij 'admirámini aspiciéntes' printed without a space (written with one); in Resp. ij the full repeat is 'Et nomen ejus in ætérnum pérmanet, allelúia.'. The rubric 'duæ primæ Lectiones' refers to the Sunday homily (pent42 in tempora_pasch.json).",
+   "horas": "AD HORAS ET II. VESPERAS. Omnia ut in Festo, pag. 541. servato modo diei Octavæ Solemnis."
   },
   "pent42": {
    "pages": "v1 pdf 633-635 (book p. 547-549)",
