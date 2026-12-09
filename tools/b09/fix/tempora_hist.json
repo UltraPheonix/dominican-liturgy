@@ -737,6 +737,163 @@
      ]
     }
    }
+  },
+  "hist-mach": {
+   "_doc": "Historia 'Adapériat' (Machabees), Sundays of October. 'sundays' maps oct<N>-0 (N-th Sunday of October as the book counts it) to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Octobris, in the same format as tempora_pasch2.json. Weekday lessons are not part of this pass.",
+   "pages": "v2 pdf 368-",
+   "rubrics": [
+    "¶ Hæc Historia Adapériat Dóminus. legatur hodie, et in aliis sequentibus Dominicis, quando de eis agitur, usque ad primam Dominicam Novembris exclusive. (v2 pdf 369, Dominica I. Octobris, after ℟. j.)",
+    "¶ Hoc ℟. ix. Ornavérunt. semel lecto, loco illius in sequentibus Dominicis dicatur : (v2 pdf 370; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Tua est poténtia, tuum regnum Dómine: tu es super omnes gentes:",
+    "Da pacem Dómine In diébus nostris.",
+    [
+     "Creátor ómnium Deus, terríbilis, et fortis, justus, et miséricors."
+    ],
+    [
+     "Da pacem.",
+     "In diébus nostris."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica I. Octobris (v2 pdf 368), before the Magnificat antiphon (pdf 369). The same text, with the same repeats, is ℟. iij of the Sunday (pdf 369).",
+   "resp": {
+    "1": [
+     "Adapériat Dóminus cor vestrum in lege sua, et in præcéptis suis, et fáciat pacem in diébus vestris:",
+     "Concédat vobis salútem, et rédimat vos a malis.",
+     [
+      "Exáudiat Dóminus oratiónes vestras, et reconciliétur vobis, nec vos déserat in témpore malo."
+     ],
+     [
+      "Concédat vobis salútem.",
+      false
+     ]
+    ],
+    "2": [
+     "Exáudiat Dóminus oratiónes vestras, et reconciliétur vobis,",
+     "Nec vos déserat in témpore malo.",
+     [
+      "Det vobis cor ómnibus ut colátis eum, et faciátis ejus voluntátem."
+     ],
+     [
+      "Nec vos déserat in témpore malo.",
+      false
+     ]
+    ],
+    "3": [
+     "Tua est poténtia, tuum regnum Dómine: tu es super omnes gentes:",
+     "Da pacem Dómine In diébus nostris.",
+     [
+      "Creátor ómnium Deus, terríbilis, et fortis, justus, et miséricors."
+     ],
+     [
+      "Da pacem.",
+      "In diébus nostris."
+     ]
+    ],
+    "4": [
+     "Congregáti sunt inimíci nostri, et gloriántur in virtúte sua: cóntere fortitúdinem illórum, Dómine, et dispérge illos:",
+     "Ut cognóscant quia non est álius, qui pugnet pro nobis, nisi tu Deus noster.",
+     [
+      "Dispérge illos in virtúte tua: et depóne eos protéctor noster Dómine."
+     ],
+     [
+      "Ut cognóscant.",
+      false
+     ]
+    ],
+    "5": [
+     "Impetum inimicórum ne timuéritis: mémores estóte quómodo salvi facti sunt patres nostri:",
+     "Et nunc clamémus in cælum: et miserébitur nostri Deus noster.",
+     [
+      "Mementóte mirabílium ejus, quæ fecit Pharaóni et exercítui ejus in Mari rubro."
+     ],
+     [
+      "Et nunc.",
+      false
+     ]
+    ],
+    "6": [
+     "Refúlsit sol in clypeos áureos, et resplenduérunt montes ab eis:",
+     "Et fortitúdo géntium dissipáta est.",
+     [
+      "Erat enim exércitus magnus valde, et fortis: et appropiávit Judas, et exércitus ejus in prœlium."
+     ],
+     [
+      "Et fortitúdo.",
+      "Et fortitúdo."
+     ]
+    ],
+    "7": [
+     "Dixit Judas Simóni fratri suo: Elige tibi viros, et vade libera fratres tuos in Galilæam: ego autem, et Jónathas frater meus íbimus in Galaadítim:",
+     "Sicut fúerit volúntas in cælo, sic fiat.",
+     [
+      "Accíngimini, et estóte fílii poténtes: quóniam mélius est nobis mori in bello, quam vidére mala gentis nostræ, et sanctórum."
+     ],
+     [
+      "Sicut fúerit volúntas in cælo, sic fiat.",
+      false
+     ]
+    ],
+    "8": [
+     "In hymnis et confessiónibus benedicébant Dóminum,",
+     "Qui magna fecit in Israel, et victóriam dedit illis Dóminus omnípotens.",
+     [
+      "Ornavérunt fáciem templi corónis áureis, et dedicavérunt altáre Dómino."
+     ],
+     [
+      "Qui magna fecit.",
+      false
+     ]
+    ],
+    "9": [
+     "Ornavérunt fáciem templi corónis áureis, et dedicavérunt altáre Dómino:",
+     "Et facta est lætítia magna In pópulo.",
+     [
+      "In hymnis et confessiónibus benedicébant Dóminum."
+     ],
+     [
+      "Et facta est.",
+      "In pópulo."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte,",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni sæculórum témpore.",
+     "In perénni sæculórum témpore."
+    ]
+   ],
+   "resp_notes": [
+    "℟. iij and the Saturday ℟.: 'In diébus nostris' is printed with a capital I inside the repetendum; the repeat after Glória is 'In diébus nostris.' Kept.",
+    "℟. v: the accent on 'Pharaóni' is printed malformed (a hooked mark over the o); read as ó.",
+    "℟. vj: 'clypeos' printed without accent; kept.",
+    "℟. vij: 'libera' printed without accent; kept.",
+    "℟. ix: 'In pópulo' is printed with a capital I inside the repetendum; the repeat after Glória is 'In pópulo.' Kept."
+   ],
+   "sundays": {
+    "oct1-0": {
+     "title": "Dominica I. Octobris.",
+     "pages": "v2 pdf 369 (book p. 287)",
+     "magn_sat": "Adapériat Dóminus cor vestrum in lege sua, et in præcéptis suis, et fáciat pacem.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber primus Machabæórum. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Et factum est, postquam percússit Alexánder Philíppi Mácedo, qui primus regnávit in Græcia, egréssus de terra Cethim, Daríum regem Persárum, et Medórum: constítuit prœlia multa, et obtínuit ómnium munitiónes, et interfécit reges terræ, et pertránsiit usque ad fines terræ: et accépit spólia multitúdinis géntium: et síluit terra in conspéctu ejus.",
+      "2": "Et congregávit virtútem, et exércitum fortem nimis: et exaltátum est, et elevátum cor ejus: et obtínuit regiónes géntium, et tyránnos: et facti sunt illi in tribútum. Et post hæc décidit in lectum, et cognóvit quia morerétur. Et vocávit púeros suos nóbiles, qui secum erant nutríti a juventúte: et divísit illis regnum suum, cum adhuc víveret. Et regnávit Alexánder annis duódecim, et mórtuus est.",
+      "3": "Et obtinuérunt púeri ejus regnum, unusquísque in loco suo: et imposuérunt omnes sibi diadémata post mortem ejus, et fílii eórum post eos annis multis, et multiplicáta sunt mala in terra. Et éxiit ex eis radix peccátrix, Antíochus illústris, fílius Antíochi regis, qui fúerat Romæ obses: et regnávit in anno centésimo trigésimo séptimo regni Græcórum."
+     },
+     "notes": "Lectio j: 'Daríum' and 'Mácedo' as printed."
+    }
+   }
   }
  },
  "hymns": {}
