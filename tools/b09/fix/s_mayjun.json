@@ -2130,5 +2130,83 @@
   "gospel7": "In illo témpore: Ibat Jesus in civitátem, quæ vocátur Naim: et ibant cum eo discípuli ejus, et turba copiósa. Et réliqua.",
   "homily7": "Homilía sancti Augustíni Epíscopi.",
   "note": "DUPLEX. 'Omnia de Communi unius nec Virginis nec Martyris pag. 104* et sequentibus, præter hic posita.' Oratio Deus mæréntium (h01.json). 'IN I. NOCTURNO. Lectiones de Scriptura currente.' II Nocturn lessons iv-vj (no source heading). III Nocturn 'Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 7.'; homily '(Serm. 44. de verb. Domini, circa init.)'. No responsories or other parts printed."
+ },
+ "Octava S. Petri Mart. O.P.": {
+  "pages": "v2 pdf 503-504 (book pp. 421-422)",
+  "v1.magn": "Ad sancti Petri túmulum frequens lux descéndit, in cujus laudis títulum lámpades accéndit.",
+  "v1.vr": [
+   "Ora pro nobis beáte Petre.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.bened": "Petrus novus íncola cælos laureátus ascéndit, auréola tríplici dotátus.",
+  "laud.vr": [
+   "Coróna áurea super caput ejus.",
+   "Expréssa signo sanctitátis."
+  ],
+  "v2.magn": "Ad sancti Petri túmulum frequens lux descéndit, in cujus laudis títulum lámpades accéndit.",
+  "oratio": "Præsta, quæsumus omnípotens Deus: ut beáti Petri Mártyris tui fidem cóngrua devotióne sectémur, qui pro ejúsdem fídei dilatatióne martyrii palmam méruit obtinére. Per Dóminum.",
+  "note": "Memoria only (as the entry 'Octava S. Raymúndi' in b03.json: the memoria antiphons under v1.magn / laud.bened / v2.magn, with their VV. under v1.vr / laud.vr). Printed: p. 422 'IN OCTAVA S. PETRI M. SIMPLEX. Ad Memoriam in utrisque Vesperis et in Laudibus Antiphonæ et VV. ut in Festo. (In Laudibus tamen, si de aliquo Martyre factum fuerit Officium, mutetur V. ut de Memoria infra Octavam notatum est, pag. 421.)'. The antiphons and VV. are those of 'PER OCTAVAM S. PETRI M.' p. 421-422: 'Ad Memoriam in Laudibus Aña. Petrus novus íncola ... V. Coróna áurea super caput ejus. R. Expréssa signo sanctitátis. (Si in Laudibus de aliquo Martyre factum fuerit Officium, ad Memoriam de Octava S. Petri M. dicatur V. Magna est glória ejus in salutári tuo. R. Glóriam et magnum decórem impónes super eum.) Oratio Præsta, quæsumus., ut in Laudibus. Ad Memoriam in Vesperis Aña. Ad sancti Petri túmulum ... V. Ora pro nobis beáte Petre. R. Ut digni efficiámur promissiónibus Christi. Oratio. Præsta, quæsumus omnípotens Deus ... Per.' (oratio printed in full on p. 422). The page says 'in utrisque Vesperis', so the Vespers antiphon is given for both I and II Vespers. As printed: 'martyrii' unaccented."
+ },
+ "Apparítio S. Michaélis Archángeli": {
+  "pages": "v2 pdf 534-535 (book pp. 452-453)",
+  "lessons": {
+   "4": "Gelasio Primo Pontífice Máximo, in Apúlia in vértice Gargáni montis, ad cujus radíces íncolunt Sipontíni, Archángeli Michaélis fuit illústris apparítio. Factum est enim, ut ex grégibus armentórum Gargáni, cujúsdam taurus longe discéderet: quem diu conquisítum, in áditu spelúncæ hæréntem invenérunt. Cum vero quidam ex illis, ut taurum confígeret, sagíttam emisísset, retórta sagítta in ipsum récidit sagittárium.",
+   "5": "Quæ res cum præséntes, ac deínceps céteros tanto timóre affecísset, ut ad eam spelúncam própius accédere nemo audéret, Sipontíni Epíscopum consúlunt: qui, indícto trium diérum jejúnio, et oratióne, rem a Deo respóndit quæri oportére. Post tríduum Míchael Archángelus Epíscopum monet in sua tutéla esse eum locum, eóque indício demonstrásse, velle ibi cultum Deo in sui et Angelórum memóriam adhibéri.",
+   "6": "Quare Epíscopus una cum cívibus ad eam spelúncam ire pergit. Quam cum in templi cujúsdam similitúdinem conformátam vidíssent, locum illum divínis offíciis celebráre cœpérunt: qui multis póstea miráculis illustrátus est. Hodiérnus ígitur dies Archángeli Michaélis Apparitióni consecrátus est."
+  },
+  "resp": {
+   "4": [
+    "Venit Míchael Archángelus cum multitúdine Angelórum, cui trádidit Deus ánimas Sanctórum:",
+    "Ut perdúcat eas in Paradísum exsultatiónis.",
+    [
+     "Data est potéstas Archángelo Michaéli super ánimas Sanctórum."
+    ],
+    [
+     "Ut perdúcat eas.",
+     false
+    ]
+   ],
+   "5": [
+    "Archángeli Michaélis interventióne suffúlti, te Dómine deprecámur",
+    "Ut quos honóre proséquimur contingámus et mente.",
+    [
+     "Perpétuum nobis Dómine tuæ miseratiónis præsta subsídium, quibus et angélica præstitísti suffrágia non deésse."
+    ],
+    [
+     "Ut quos honóre proséquimur.",
+     false
+    ]
+   ],
+   "6": [
+    "Fidélis sermo, et omni acceptióne dignus: Míchael Archángelus pugnávit cum diábolo:",
+    "Grátia Dei ille victor in cælis éxstitit, Et illi hosti antíquo pátuit ruína magna.",
+    [
+     "Gaudent Angeli, lætántur Archángeli, et colláudant in cælis Fílium Dei."
+    ],
+    [
+     "Grátia Dei.",
+     "Et illi hosti antíquo."
+    ]
+   ]
+  },
+  "note": "TOTUM DUPLEX. 'Omnia quæ hic notata non sunt fiant sicut in præcipuo festo S. Michaelis, die xxix. Septembris.' Only the II Nocturn is printed: '(Ex Romano Breviario.)' lessons iv-vj with RR. iv-vj. As printed: R. vj 'éxstitit, Et illi hosti antíquo' (capital E marks the repeat after Glória: '— Grátia Dei. Glória. Et illi hosti antíquo.'); R. v has no colon before the *."
+ },
+ "S. Gregórii Nazianzéni Ep. Conf. et Eccl. Doct.": {
+  "pages": "v2 pdf 535-536 (book pp. 453-454)",
+  "lessons": {
+   "4": "Gregorius, nóbilis Cáppadox, ex singulári divinárum litterárum sciéntia Theólogi cognómen consecútus, Naziánzi natus, Athénis in omni disciplinárum génere una cum sancto Basílio erudítus, cum eódem sacris lítteris in cœnóbio se per áliquot annos exércuit. Domum revérsus, primum Sasimórum Epíscopus creátus est: deínde Nazianzénam Ecclésiam ad breve tempus administrávit. Ad Ecclésiam Constantinopolitánam regéndam accersítus, eam civitátem, hæresum purgátam erróribus, ad cathólicam fidem tradúxit.",
+   "5": "Sed cum, exardescénte invídia, propter eum inter Epíscopos magna esset exórta sedítio, sponte cessit Episcopátu, ac Naziánzum revérsus est: cui Ecclésiæ cum Eulálium præficiéndum curásset, totum se ad contemplatiónem, et scriptiónem divinárum rerum cóntulit.",
+   "6": "Scripsit autem multa, et solúta oratióne et cármine, mirábili pietáte et eloquéntia. Consubstantialitátis Fílii fuit acérrimus propugnátor: illibátam a puerítia virginitátem ad óbitum usque servávit. Demum sénio et labóribus fractus, imperatóre Theodósio, ad cæléstem vitam evolávit: splendidíssimum sciéntiæ et doctrínæ jubar semper hábitus."
+  },
+  "note": "DUPLEX. Printed: Oratio (h01.json); 'IN I. NOCTURNO. Lectiones Beátus vir, qui in sapiéntia morábitur. de Communi unius Doctoris, pag. 79*.'; 'IN II. NOCTURNO. (Ex Romano Breviario.)' lessons iv-vj; 'IN III. NOCTURNO. Homilia in Evangelium Vos estis sal terræ. de Communi unius Doctoris, pag. 80*.' Nothing else printed (the machine reading's v1.magn / laud.ant / v2 for this date belong to S. Antoninus, which follows on p. 454)."
+ },
+ "S. Stanislái Ep. Mart.": {
+  "pages": "v2 pdf 543-544 (book pp. 461-462)",
+  "lessons": {
+   "4": "Stanislaus Polónus, apud Cracóviam nóbili génere natus, ac paréntibus, qui per trigínta annos stériles fúerant, divínitus datus, vitæ monásticæ desidério amplum patrimónium paupéribus distríbuit. Sed Dei providéntia primum Canónicus, deínde Epíscopus Cracoviénsis elígitur; quo in múnere ómnium pastorálium virtútum laude, et præcípue misericórdia in páuperes enítuit. Cum Bolesláum regem ob libídinem árguens offendísset, in judícium coram eo vocátur, tamquam pagum occupáret, quem Ecclésiæ suæ nómine coémerat. Quod cum neque tábulis probáre posset, et testes veritátem dícere timérent, spondet Epíscopus se Petrum pagi venditórem, qui triénnio ántea obíerat, intra dies tres in judícium adductúrum.",
+   "5": "Conditione cum risu accépta, Vir Dei toto tríduo jejúniis et oratióni incúmbit. Ipso sponsiónis die, post oblátum Missæ sacrifícium, Petrum e sepúlcro súrgere jubet: qui statim redivívus, Epíscopum ad régium tribúnal eúntem séquitur; ibíque rege, et céteris stupóre attónitis, de agro a se véndito, et prétio rite sibi ab Epíscopo persolúto testimónium dicit: atque íterum in Dómino obdormívit.",
+   "6": "At Bolesláum frustra sæpe admónitum, Stanisláus tandem a fidélium communióne rémovet. Ille iracúndia furens, Sacerdótem Dei, Hóstiam immaculátam ad altáre offeréntem, sua manu obtrúncat. Corpus membrátim concísum, et per agros projéctum Canónici Cracoviénses, noctúrni de cælo splendóris indício, cólligunt, et suis locis apte membra dispónunt: quæ súbito ita inter se copuláta sunt, ut nulla vúlnerum vestígia exstárent. Multis deínde miráculis Virum Dei coruscántem, Innocéntius Quartus in sanctórum Mártyrum númerum rétulit."
+  },
+  "note": "DUPLEX. Printed: Oratio Deus, pro cujus honóre (h01.json); 'IN I. NOCTURNO. Lectiones de Scriptura currente.'; 'IN II. NOCTURNO. (Ex Romano Breviario.)' lessons iv-vj; 'IN III. NOCTURNO. Homilia in Evangelium Ego sum vitis vera. de Communi unius Martyris, pag. 51*.' Nothing else printed."
  }
 }
