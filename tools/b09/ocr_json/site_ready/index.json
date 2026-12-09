@@ -1,0 +1,27 @@
+{
+  "title": "Breviarium O.P. 1909 — site-ready OCR package",
+  "editor": "Hyacinthus Maria Cormier O.P.",
+  "year": 1909,
+  "purpose": "Organized Latin text of the 1909 Dominican Breviary for dominicanrite.com. Another agent should wire these files into data/office1909 without re-deriving structure.",
+  "files": {
+    "sanctorale.json": "Proper of Saints: each feast keyed date|title, with hours and full text",
+    "temporale.json": "Proper of Time page-blocks with hour splits where labels appear",
+    "psalter.json": "Psalter page-blocks",
+    "commune.json": "Commons",
+    "rubrics.json": "Rubricae generales",
+    "supplements.json": "Litanies, suffrages, special offices",
+    "../v1.json": "Raw page dump volume 1 (pdf_page order)",
+    "../v2.json": "Raw page dump volume 2 (pdf_page order)",
+    "../manifest.json": "Source PDF Drive ids and extraction stats"
+  },
+  "sanctorale_feasts": 318,
+  "sanctorale_missing": 14,
+  "how_to_use_on_the_site": [
+    "1. Prefer sanctorale.json feasts[date|title].hours for Office content of a saint's day.",
+    "2. Map calendar1909.txt ranks/titles to feast keys (same date+title).",
+    "3. For hours still empty, fall back to feasts[...].text and split, or to ../vN.json pages in pdf_pages.",
+    "4. Cite volume + pdf_pages (and book running heads) on the Office page source line.",
+    "5. Do not invent chant; this package is text only.",
+    "6. Eye-check against the page image before marking a day live (Joseph's rule)."
+  ]
+}

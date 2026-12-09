@@ -17,12 +17,17 @@ CMA = https://media.churchmusicassociation.org/dominican/ ; dlibra = https://bc.
 | Kyriale O.P. 1950 (GABC) | the Ordinary chants | dl/drive/kyriale-1950-gabc.zip | Drive 1QG2Z-1Bzhot72mB-0EMIzovpwAVnkTrB |
 | Appendix Gradualis S.O.P. 2002 (Sandhofe) | propers of saints added later (St Martin de Porres …) | dl/drive/appendix-gradualis-2002-sandhofe.pdf | Drive 1cWc_yz-KXhRhZp86CyrOyvyLh1JE1rNR |
 | Processionarium O.P. 1913 (Cormier) | processions, litanies, the tones of versicles and prayers | dl/proc/p.pdf (pdf page = printed + 16) | CMA |
-| Officium hebdomadae sanctae 1927 (Paredes) | Holy Week, 1939 | /home/claude/books/ohs (djvu) | dlibra 247; Drive 1KGMBqoILKPORI0v3W2RHywYycy5bgQ3x |
+| Officium hebdomadae sanctae 1927 (Paredes) | Holy Week, 1939: the site's Holy Week is built from this book | /tmp/dl/tri.pdf (= CMA officium-hedomadae-sanctae-1927-paredes.pdf, 203 pp., no text layer) | CMA |
+| Officium hebdomadae sanctae 1890 (Larroca, Rome) | Holy Week before 1909: the 1909 Tenebrae | Drive zip 1KGMBqoILKPORI0v3W2RHywYycy5bgQ3x (195 pp.; dlibra 247) | dlibra 247 |
+| Officium hebdomadae sanctae 1965 (Fernández) | AFTER the 1955 reform: never a source for 1909/1939/1954; its chant only as a cross-check where it agrees with 1927 (GregoBase source 21) | /home/claude/books/ohs (djvu, 165 pp.) | — |
 | Hebdomada sancta 1959 | the 1955 reform, for reference | dl/caer/hebdomada-sancta-1959.pdf | CMA |
 | Passio D.N.I.C. | the Passions | — | dlibra 1055; Drive 1pQNfDSONe5K7CqoDH8PherZmLyVpOxnp |
 | Caeremoniale O.P. 1869 (Jandel) | ceremonies, friars' rubrics (rubrics page) | dl/caer/caer1869.pdf; missing leaves from the dlibra djvu copy | CMA; dlibra 349 |
 | Dominican Ceremonial for Mass and Benediction | ceremonies (reference) | dl/caer/bc.pdf | CMA |
 | Ordo O.P. 1944 | the 1939 calendar as kept that year | tools/ordo44 | — |
+| Ordo O.P. 1913 and 1916 (Polish Province) | the day-by-day check of the 1909 Office | /tmp/src/ordo/ordo_1913.pdf, ordo_1916.pdf (88 and 108 pp., text layer) | archive.org dlibra.kul.pl.34310, .34311 |
+| Ordo O.P. 1944 (scan) | as above, the scan itself | /tmp/src/ordo/ordo_1944.pdf (160 pp., text layer) | archive.org dlibra.kul.pl.34313 |
+| Breviarium O.P. 1962 (Browne), 2 parts | AFTER 1960: reference only (clean scans; saints added 1924-1954) | — | Drive 1JiJ6u53CIrpEnShbrCPV4-UiPVspE-Vx, 1Jq-Te7fZjKeggi9zKtwrxucmbm2LU50d (shared by olotac) |
 | Calendar / Ordo for the Dominican Rite 2026 (Western Province) | cross-checks of the calendar | dl/drive/calendar-dominican-rite-2026.pdf, -general.pdf, ordo-dominican-rite-mass-2026.pdf | Drive 1YLQ1XPVdLMEbImFMiLWKjblLkRAKUZ3H, 1-UqX8jM5o2k-uyVFdnApcFJ42ZlQEYSV, 14wCnORw2Vg7X1YUVKR0yfw60jCaXNFbz |
 | St Dominic Missal 1959 (Latin-English) | English of the Mass texts | dl/caer/dm.pdf | CMA |
 | Missal for the Order of Preachers (English) | English (reference) | dl/caer/pi.pdf | CMA |
