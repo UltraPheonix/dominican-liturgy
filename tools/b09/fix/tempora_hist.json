@@ -4,7 +4,7 @@
    "_doc": "Historia Regum (Books of Kings), Sundays after the Octave of Trinity until the first Sunday of August. 'sundays' holds, for each Sunday, the I-Nocturn lessons as printed in the week's pages and 'magn_sat' = the antiphon ad Magnificat printed at Vespers of the Saturday before that Sunday. Keys pt<N>-0 as in build.py (N = Sunday after the Octave of Trinity). Weekday Matins lessons are not part of this pass.",
    "pages": "v2 pdf 290-332 (book p. 208-250)",
    "rubrics": [
-    "¶ Hæc Historia, RR. scilicet Deus ómnium. etc. legi debet in hac Dominica, et in sequentibus usque ad Dominicam primam Augusti exclusive, quando de Dom. agitur. Si autem omnes Dominicæ impeditæ fuerint, distribuenda erit per Ferias, ut notatur in Rubricis generalibus § VII. (v2 pdf 291, Dominica I. post Oct. Trinitatis)",
+    "¶ Hæc Historia, ℟℟. scilicet Deus ómnium. etc. legi debet in hac Dominica, et in sequentibus usque ad Dominicam primam Augusti exclusive, quando de Dom. agitur. Si autem omnes Dominicæ impeditæ fuerint, distribuenda erit per Ferias, ut notatur in Rubricis generalibus § VII. (v2 pdf 291, Dominica I. post Oct. Trinitatis)",
     "¶ Lectiones de Apostolo pro secundo Nocturno, Homiliæ pro tertio Nocturno, Antiphonæ ad Benedictus, Orationes, Antiphonæ ad Magnificat dicendæ, tam in hac Dominica quam successive in omnibus aliis Dominicis post Octavam Trinitatis, ponuntur inferius ad calcem Hebdomadæ quintæ Novembris. (v2 pdf 304, Dominica II. post Oct. Trinitatis)"
    ],
    "resp_note": "The nine Sunday responsories of this Historia (Deus ómnium …) are printed at Dominica I. post Oct. Trinitatis, v2 pdf 290-294, and were already eye-checked in tempora_pasch2.json pt1-0 mat.resp (with resp_ix_alt Honor, virtus.). They are not repeated here.",
