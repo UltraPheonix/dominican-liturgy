@@ -137,7 +137,7 @@ def TP(d, k):
     return v if v is None or machine_ok(v) else None
 # the Proper of Time read by eye against the page (fix/tempora_*.json, TEMPORA_EYEPASS.md; Joseph 9 Dec 2026): keys as okey()
 VT = {}
-for _f in sorted(glob.glob(os.path.join(HERE, 'fix', 'tempora_*.json'))):
+for _f in sorted(glob.glob(os.path.join(HERE, 'fix', 'tempora_*.json')), key=lambda f: ('tempora_hist' in f, f)):   # hist last: its pent42/pent63 corrected the earlier files' slips (PR #3)
     try: VT.update(json.load(open(_f, encoding='utf-8')).get('days', {}))
     except Exception as _e: print('tempora fix file', _f, _e)
 def _dig(e, *ks):
