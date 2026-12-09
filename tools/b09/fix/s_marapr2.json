@@ -608,5 +608,119 @@
   "not_ok": [
    "al: 'Emitte' (Ante Laudes) — the mark over the i looks like a dot, not an accent (the Lent form prints 'Emítte'); transcribed 'Emitte', not certain"
   ]
+ },
+ "Octava Annuntiatiónis B. Maríæ Virg. — Tempore Paschali": {
+  "pages": "v1 pdf 1125-1128 (book pp. 1039-1042)",
+  "title": "IN OCTAVA ANNUNTIATIONIS B. M. V. TEMPORE PASCHALI. SOLEMNE.",
+  "rubrics": [
+   "AD I. VESPERAS. Capitulum, Hymnus, ℣., Antiphona ad Magnificat et Oratio ut in j. Vesperis Festi, Tempore Paschali, pag. 1033.",
+   "AD MATUTINUM. Invitatorium et Hymnus ut in Festo Tempore Paschali, pag. 1034.",
+   "IN NOCTURNO. Tres Antiphonæ, tres Psalmi et Versiculus ut in Nocturno Festi Tempore Paschali, pag. 1034. et pag. 1035.",
+   "Benedictiones, Lectiones (nisi legenda fuerit Homilia Dominicalis) et Responsoria erunt quæ hic ponuntur.",
+   "¶ Si Feria secunda aut quinta fuerit, Benedictio j. Alma Virgo vírginum intercédat pro nobis ad Dóminum. ℟. Amen.",
+   "¶ Si Feria tertia aut sexta fuerit, Benedictio j. Ab hoste malígno erípiat nos Dei Génitrix Virgo. ℟. Amen.",
+   "¶ Si Feria quarta aut Sabbatum fuerit, Benedictio j. Oret voce pia pro nobis Virgo María. ℟. Amen.",
+   "¶ Si Feria secunda aut quinta fuerit, Benedictio ij. Sancta Dei Génitrix sit nobis auxiliátrix. ℟. Amen.",
+   "¶ Si Feria tertia aut sexta fuerit, Benedictio ij. Jesus Maríæ Fílius sit nobis clemens et propítius. ℟. Amen.",
+   "¶ Si Feria quarta aut Sabbatum fuerit, Benedictio ij. In omni tribulatióne et angústia subvéniat nobis pia Virgo María. ℟. Amen.",
+   "¶ Si Feria secunda aut quinta fuerit, Benedictio iij. Nos cum Prole pia benedícat Virgo María. ℟. Amen.",
+   "¶ Si Feria tertia aut sexta fuerit Benedictio iij. Stella María maris succúrrat píissima nobis. ℟. Amen.",
+   "¶ Si Feria quarta aut Sabbatum fuerit, Benedictio iij. Ad societátem cívium supernórum perdúcat nos Regína angelórum. ℟. Amen.",
+   "AD LAUDES, HORAS ET II. VESPERAS. Omnia ut in Festo Tempore Paschali, pag. 1037. et pag. 1038.; servato modo Octavæ diei Solemnis.",
+   "AD PRETIOSA. ¶ Si in Nocturno lecta non fuerit Homilia Dominicalis, dicatur hoc Evangelium: Secúndum Lucam. Cap. 1. In illo témpore: Missus est Angelus Gábriel a Deo in civitátem Galilææ, cui nomen Názareth, ad Vírginem desponsátam viro, cui nomen erat Joseph, de domo David, et nomen Vírginis María. Tu autem Dómine. ¶ Si vero lecta fuerit in Nocturno Homilia Dominicalis, dicatur ad Pretiósa. Evangelium Dixit Jesus Pharisæis: Ego sum pastor bonus., quod pag. 1041. in eodem Nocturno positum est."
+  ],
+  "lesson_heads": {
+   "1": "De Isaía Prophéta. Lectio j. Cap. 62.",
+   "2": "Lectio ij.",
+   "3": "Sermo sancti Joánnis Damascéni. (Hom. in Annunt. B. M. V.) Lectio iij."
+  },
+  "lessons": {
+   "1": "Propter Sion non tacébo, et propter Jerúsalem non quiéscam, donec egrediátur ut splendor justus ejus, et salvátor ejus ut lampas accendátur. Et vidébunt gentes justum tuum, et cuncti reges ínclytum tuum: et vocábitur tibi nomen novum, quod os Dómini nominábit. Et eris coróna glóriæ in manu Dómini, et diadéma regni in manu Dei tui.",
+   "2": "Non vocáberis ultra Derelícta: et terra tua non vocábitur ámplius Desoláta; sed vocáberis Volúntas mea in ea, et terra tua Inhabitáta: quia complácuit Dómino in te: et terra tua inhabitábitur. Habitábit enim júvenis cum vírgine, et habitábunt in te fílii tui. Et gaudébit sponsus super sponsam, et gaudébit super te Deus tuus.",
+   "3": "Jam tempus est, fratres dilectíssimi, ut hac Davídica voce exclamémus: Quam magnificáta sunt ópera tua Dómine! Omnia in sapiéntia fecísti. Etenim præsens solémnitas festivitátum nostrárum inítium est, et nostrárum solemnitátum caput, unde orta est salus nostra, ac lex nostra inítium hábuit. Nos enim erámus prius avítæ ac primigéniæ rebelliónis rei, et adjécto illi ínsuper gravissimórum peccatórum reátu, facti erámus tenebrárum íncolæ ac regiónum mortis: nec ullus ex prophétis a Deo missis et sanctis justis lúmine nos illumináre póterat, rediméndo a peccátis et nequitia prævaricatiónum nostrárum. Quam ob rem Creátor ipse Redémptor evásit, nosque sui ad nos accéssus lúmine illustrávit: nobísque commíssa sunt secréta advéntus ejus, cum ipse Gabriélem Archángelum misit annuntiatúrum miráculum Incarnatiónis suæ."
+  },
+  "resp": {
+   "1": [
+    "Missus est Gábriel Angelus ad Maríam Vírginem desponsátam Joseph, núntians ei verbum: et expavéscit Virgo de lúmine. Ne tímeas María, invenísti grátiam apud Dóminum: ecce concípies, et páries,",
+    "Et vocábitur Altíssimi Fílius, allelúia.",
+    [
+     "Dabit ei Dóminus Deus sedem David patris ejus, et regnábit in domo Jacob in ætérnum."
+    ],
+    [
+     "Et vocábitur Altíssimi Fílius, allelúia.",
+     false
+    ]
+   ],
+   "2": [
+    "Ave María grátia plena: Dóminus tecum:",
+    "Spíritus sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi: quod enim ex te nascétur Sanctum vocábitur Fílius Dei, allelúia.",
+    [
+     "Quómodo fiet istud quóniam virum non cognósco? Et respóndens Angelus dixit ei."
+    ],
+    [
+     "Spíritus sanctus.",
+     false
+    ]
+   ],
+   "3": [
+    "Quómodo fiet istud, respóndens ait María, quia virum non cognósco? Angelus ad hæc:",
+    "Spíritus sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi, Allelúia.",
+    [
+     "Ideóque quod nascétur ex te Sanctum vocábitur Fílius Dei."
+    ],
+    [
+     "Spíritus sanctus.",
+     "Allelúia."
+    ]
+   ]
+  },
+  "homily_form": {
+   "rubric": "¶ Si vero legenda fuerit Homilia Dominicæ primæ post Octavam Paschæ, dabuntur Benedictiones et dicentur Lectiones cum Responsoriis, ut hic notatum est.",
+   "benedictions": {
+    "1": "Evangélica léctio sit nobis salus et protéctio. ℟. Amen.",
+    "2": "In omni tribulatióne et angústia subvéniat nobis pia Virgo María. ℟. Amen.",
+    "3": "Ad societátem cívium supernórum perdúcat nos Regína angelórum. ℟. Amen"
+   },
+   "lesson_heads": {
+    "1": "Léctio sancti Evangélii secúndum Joánnem. Lectio j. Cap. 10. … Homilía sancti Gregórii Papæ. (Homil. 14. in Evang.)",
+    "2": "Lectio ij.",
+    "3": "Lectio iij. Sermo sancti Joánnis Damascéni. Jam tempus est. et ℟. iij. Quómodo fiet istud. ut pag. 1040."
+   },
+   "gospel1": "In illo témpore: Dixit Jesus Pharisæis: Ego sum Pastor bonus. Bonus Pastor ánimam suam dat pro óvibus suis. Et réliqua.",
+   "lessons": {
+    "1": "Audistis, fratres caríssimi, ex lectióne evangélica eruditiónem vestram: audístis et perículum nostrum. Ecce enim is, qui non ex accidénti dono, sed essentiáliter bonus est, dicit: Ego sum Pastor bonus. Atque ejúsdem bonitátis formam, quam nos imitémur, adjúngit, dicens: Bonus Pastor ánimam suam ponit pro óvibus suis.",
+    "2": "Fecit quod mónuit: osténdit quod jussit. Bonus Pastor pro óvibus suis ánimam suam pósuit, ut in Sacraménto nostro corpus suum et sánguinem vérteret; et oves, quas redémerat, carnis suæ aliménto satiáret. Osténsa nobis est ígitur de contémptu mortis via, quam sequámur: appósita est forma, cui imprimámur. Primum nobis est exterióra nostra misericórditer óvibus ejus impéndere: postrémum vero, si necésse sit, étiam mortem nostram pro eísdem óvibus ministráre. A primo autem hoc mínimo pervenítur ad postrémum majus."
+   },
+   "resp": {
+    "1": [
+     "Missus est Gábriel Angelus ad Maríam Vírginem desponsátam Joseph, núntians ei verbum: et expavéscit Virgo de lúmine: Ne tímeas María, invenísti grátiam apud Dóminum: ecce concípies, et páries,",
+     "Et vocábitur Altíssimi Fílius, allelúia.",
+     [
+      "Dabit ei Dóminus Deus sedem David patris ejus, et regnábit in domo Jacob in ætérnum."
+     ],
+     [
+      "Et vocábitur Altíssimi Fílius, allelúia.",
+      false
+     ]
+    ],
+    "2": [
+     "Ave María grátia plena: Dóminus tecum:",
+     "Spíritus sanctus supervéniet in te, et virtus Altíssimi obumbrábit tibi: quod enim ex te nascétur Sanctum vocábitur Fílius Dei, allelúia.",
+     [
+      "Quómodo fiet istud, quóniam virum non cognósco? Et respóndens Angelus dixit ei."
+     ],
+     [
+      "Spíritus sanctus.",
+      false
+     ]
+    ]
+   }
+  },
+  "al": [
+   "Emítte Agnum Dómine Dominatórem terræ, allelúia.",
+   "De Petra desérti ad montem fíliæ Sion, allelúia."
+  ],
+  "note": "Read from the page images. The rubrics hold the directions verbatim (I Vespers, Matins, the benedictions by weekday, Lauds/Hours/II Vespers, Pretiosa). Lessons j-ij 'De Isaía Prophéta.' (Cap. 62.), iij 'Sermo sancti Joánnis Damascéni. (Hom. in Annunt. B. M. V.)'. The alternative set when the Sunday homily (Dominica prima post Octavam Paschæ) is read is in homily_form (its lesson iij and R. iij are those of the ordinary set). Printed as on the page: R. ij verse 'Quómodo fiet istud quóniam' (no comma; in homily_form 'istud, quóniam'); homily_form R. j 'de lúmine: Ne tímeas' (colon); lesson iij 'nequitia' unaccented; benediction iij of homily_form ends 'Amen' without a full stop; rubric 'Si Feria tertia aut sexta fuerit Benedictio iij.' without comma; Ante Laudes 'Emítte' accented here; 'Propter', 'Non', 'Jam', 'Audistis', 'Fecit' small capitals (written unaccented).",
+  "not_ok": []
  }
 }
