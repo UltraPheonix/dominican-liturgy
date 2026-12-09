@@ -1273,7 +1273,7 @@
    "not_ok": []
   },
   "pent61": {
-   "pages": "v2 pdf 270-272 (book p. 188-190)",
+   "pages": "v2 pdf 270-273 (book p. 188-191)",
    "title": "Feria Sexta infra Oct. Corp. Christi.",
    "rubrics": [
     "¶ De Festis ac Memoriis infra Octavam Corporis Christi faciendis vel omittendis dicitur in Rubricis generalibus § xxiij. numero 1. et § xxiv. numeris 4. et 5.",
@@ -1396,11 +1396,78 @@
      "vr": [
       "Benedicámus Patrem et Fílium cum sancto Spíritu.",
       "Laudémus et superexaltémus eum in sæcula."
-     ]
+     ],
+     "oratio_ref": "Oratio Omnípotens sempitérne Deus., ut supra ad Memoriam de Octava SS. Trinitatis in Laudibus."
     }
    ],
-   "note": "pdf 270-271 print, before this day, the general block PER OCTAVAM CORPORIS CHRISTI (for every day of the octave that is not Sunday): its rubrics are in 'rubrics', and the five single Matins antiphons, one per day 'juxta ordinem et numerum dierum', are in 'per_octavam_nants' with their printed heads. The book does not say whether Sunday is counted in that numbering, so no antiphon is assigned to a day here. The Lauds, Benedictus ('Ad Benedictus vel ad Memoriam in Laudibus'), oration, Pretiosa Gospel, Vespers V./R. and Magnificat belong to that same block and are copied into this day. Invitatory and Matins hymn are given only by incipit, as printed ('ut in Festo'). Lauds hymn printed in full on pdf 270; same words as 'Verbum supérnum pródiens' in tempora_pasch.json except stanza 3 line 2, printed here 'Carnem dedit et sánguinem' (no comma). Third Tertia-die antiphon printed 'non vitulórum sánguine, congregávit' (comma), whereas the Feast (pent60) has no comma; kept as printed. 'Convénit' and 'Dóminus' (chapter) are drop caps with small capitals, written with their usual accents. Lectio j: 'ad nos' is printed with a stray mark between the words ('ad\\nos'); written 'ad nos'. Resp. j: 'Litigábant ergo Judæi dicéntes' without the comma that the Feast prints. No oration is printed at the Vespers memoria of the Trinity octave; the Lauds one stands above it. Pretiosa Gospel: the book closes it with 'Tu autem Dómine.', not copied into 'text'.",
+   "note": "pdf 270-271 print, before this day, the general block PER OCTAVAM CORPORIS CHRISTI (for every day of the octave that is not Sunday): its rubrics are in 'rubrics', and the five single Matins antiphons, one per day 'juxta ordinem et numerum dierum', are in 'per_octavam_nants' with their printed heads. The book does not say whether Sunday is counted in that numbering, so no antiphon is assigned to a day here. The Lauds, Benedictus ('Ad Benedictus vel ad Memoriam in Laudibus'), oration, Pretiosa Gospel, Vespers V./R. and Magnificat belong to that same block and are copied into this day. Invitatory and Matins hymn are given only by incipit, as printed ('ut in Festo'). Lauds hymn printed in full on pdf 270; same words as 'Verbum supérnum pródiens' in tempora_pasch.json except stanza 3 line 2, printed here 'Carnem dedit et sánguinem' (no comma). Third Tertia-die antiphon printed 'non vitulórum sánguine, congregávit' (comma), whereas the Feast (pent60) has no comma; kept as printed. 'Convénit' and 'Dóminus' (chapter) are drop caps with small capitals, written with their usual accents. Lectio j: 'ad nos' is printed with a stray mark between the words ('ad\\nos'); written 'ad nos'. Resp. j: 'Litigábant ergo Judæi dicéntes' without the comma that the Feast prints. At the Vespers memoria of the Trinity octave the oration is given by reference only, at the top of pdf 273: 'Oratio Omnípotens sempitérne Deus., ut supra ad Memoriam de Octava SS. Trinitatis in Laudibus.' (kept in 'oratio_ref'); the pages are therefore 270-273. Pretiosa Gospel: the book closes it with 'Tu autem Dómine.', not copied into 'text'.",
    "not_ok": []
+  },
+  "pent62": {
+   "pages": "v2 pdf 273-274 (book p. 191-192)",
+   "title": "Sabbato infra Oct. Corp. Christi.",
+   "rubrics": [
+    "Benedictio Ille nos benedícat. cum duabus reliquis de tertio Nocturno.",
+    "Fiat Memoria de Octava Trinitatis in Laudibus tantum, ut pag. 190.",
+    "In Vesperis nihil fiat de Dominica."
+   ],
+   "mat": {
+    "nvr": [
+     [
+      "Edúcas panem de terra, allelúia.",
+      "Et vinum lætíficet cor hóminis, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 11.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Cyrílli Epíscopi. (Lib. 3. in Joan. cap. 6.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Et illi quidem, qui dispérsi fúerant a tribulatióne, quæ facta fúerat sub Stéphano, perambulavérunt usque Phœnícen, et Cyprum, et Antióchiam, némini loquéntes verbum, nisi solis Judæis. Erant autem quidam ex eis viri Cyprii, et Cyrenæi, qui cum introíssent Antióchiam, loquebántur et ad Græcos, annuntiántes Dóminum Jesum. Et erat manus Dómini cum eis: multúsque númerus credéntium convérsus est ad Dóminum.",
+     "2": "Pervénit autem sermo ad aures ecclésiæ, quæ erat Jerosólymis super istis: et misérunt Bárnabam usque ad Antióchiam. Qui cum pervenísset, et vidísset grátiam Dei, gavísus est: et hortabátur omnes in propósito cordis permanére in Dómino: quia erat vir bonus, et plenus Spíritu sancto, et fide. Et appósita est multa turba Dómino. Proféctus est autem Bárnabas Tarsum, ut quæreret Saulum: quem cum invenísset, perdúxit Antióchiam.",
+     "3": "Sciant ígitur baptizáti hómines, et divínæ grátiæ partícipes facti, si rárius in ecclésiam proficiscántur, et longo témporum spátio propter simulátam religiónem mystice communicáre Christo recúsent, ab ætérna se vita procul depéllere. Quippe recusátio hujúsmodi, quamvis ex religióne proficísci videátur, et, scándalum facit, et láqueos ínstruit. Quare opórtet ómnibus víribus a peccáto mundári, et recte vivéndi jactis fundaméntis, magna cum fidúcia ad suméndam vitam concúrrere. Sed váriae sunt diáboli multiplicésque ad decipiéndum insídiæ. Quare demus óperam modo, ut vínculis ejus abrúptis, et jugo servitútis peccatórum excússo, in timóre Dómini serviámus: et ut carnis voluptáte per continéntiam superáta, ad cæléstem grátiam accedámus."
+    },
+    "resp": {
+     "1": [
+      "Qui mandúcat meam carnem, et bibit meum sánguinem,",
+      "In me manet, et ego in eo.",
+      [
+       "Non est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Deus noster adest nobis."
+      ],
+      [
+       "In me manet, et ego in eo.",
+       false
+      ]
+     ],
+     "2": [
+      "Misit me vivens Pater, et ego vivo propter Patrem:",
+      "Et qui mandúcat me, vivet propter me.",
+      [
+       "Cibávit eum Dóminus pane vitæ, et intelléctus."
+      ],
+      [
+       "Et qui mandúcat me, vivet propter me.",
+       false
+      ]
+     ],
+     "3": [
+      "Unus panis, et unum corpus multi sumus,",
+      "Omnes, qui de uno pane, et de uno cálice Participámus.",
+      [
+       "Parásti in dulcédine tua páuperi Deus: qui habitáre facis unánimes in domo."
+      ],
+      [
+       "Omnes, qui de uno pane.",
+       "Participámus."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 273-274 print for this day only the Matins versicle, the Benediction rubric, the three lessons with their responsories, and the rubrics for the Trinity memoria and for Vespers (kept in 'rubrics'). Everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Drop-cap words Et, Pervénit, Sciant in small capitals, written with the accents the book prints elsewhere ('Pervénit' as in 'pervenísset'). As printed: 'Cyprii' and 'mystice' without accent; 'ínstruit' with an accent; 'váriae' with a and e apart (not æ); Resp. iij 'Participámus' with a capital P.",
+   "not_ok": [
+    "Lectio iij 'et, scándalum facit': there is a small mark like a comma after 'et'; written with the comma. Needs a look at the printed page."
+   ]
   }
  },
  "hymns": {}
