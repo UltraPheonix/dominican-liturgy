@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1112,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "xosó PER OCTAVAM ANNUNTI/\n\nCapitulum, Hymnus, y.,Antiphona ad Benedictus et Oratio ut in Festo, pag. 1022.\n\nAD PRETIOSA.\n\nEvangelium de Nocturno Fcride occurrentis.\n\nAD PRIMAM.\n\nAna. Missus est Gábriel Angelus ad Maríam Vírginem\ndesponsátam Joseph. .\n\nCapitulum Regi sæculórum.\n\nE. Jesu Christe. Y'. Qui natus\nes de Virgine María.\n\nOmittantur Preces, et dicatur\nOratio In hac hora.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nOmnia ut in Festo, pag. 1022.\net pag. 1023.\n\nAD VESPERAS.\n\n1 Si Vespere integræ de\nOctava fuerint, omnia fiant ut\nin secundis Vesperis Festi,\npag. 1023., servato modo dici\ninfra Octavam Solemnem.\n\n4 Si in crastino de Dominica\nagendum fuerit Officium, ante\nVesperas dici dicantur Vespera de B. Maria V., pag. 170*.;\nad Vesperas autem diei sic fiat\nOfficium :\n\nSuper Psalmos Ana. Missus\nest Gábriel Angelus ad Mariam Virginem desponsátam\nJoseph. Psalmus Dixit Dóminus. cum ceteris ut in Communi unius Virginis, pag. 96*.\nCapitulum, R., Hymnus, Y.,\nAntiphona ad Magnificat et\nOratio de sequenti Dominica.\nAd Memoriam de Octava\nAnnuntiationis Ana, Hæc est\ndies quam fecit Dóminus : hódie Dóminus afflictiónem pó-\n\nATIONIS E. M. V. TEMP. QUADR\n\n. LI , . M uut.\npuli sui respéxit, et Redem.\nptiónem misit : hódie mortem\nquam fémina íntulit, fémina\nfugávit : hódie Deus homo\nfactus id quod fuit permángi\n\net quod non erat assumpsit,\nErgo exórdium nostræ Redem.\nptiónis devóte recolámus, et\nexsultémus dicéntes : Glória\ntibi Dómine.\n\nY. Roráte cæli désuper, et\nnubes pluant justum. H. Ape.\nriátur terra, et gérminet Sal.\nvatórem. Oratio,\n\nDeus, qui de beátæ Maríæ\n\nVírginis utero Verbum\ntuum, Angelo nuntiánte, car.\nnem suscipere voluísti : praesta\nsupplicibus tuis ut qui vere\neam Genitrícem Dei crédimus,\nejus apud te intercessiónibus\nadjuvémur. Per cumdem.\n\nAD COMPLETORIUM,\n\n1 Si fiat Officium de Octava\naut de aliquo Festo, omnia\nfiant ut in Annuntiatione,\npag. 1014. nisi aliter notatum\nfuerit.\n\n4. Si vero Sabbatum fuerit et\nsequens Dominica primas Vesperas a Capitulo habuerit,\ndicatur in Completorio super\nPsalmos Afa Miserérc., ante\nTempus Passionis Rr. In pace.\ncum Glória Patri,, Tempore\nvero Passionis Ej. In manus\ntuas. absque Glória Patri. lu\nHymno, omissis Sirophis María Mater. et Glória tibi. dicatur ultima Stropha Præsta Pater omnípotens.; ad Nunc dimittis Ana pro Tempore signata pag. 152. aut pag. 153.\ndeinde Preces, pag. 151.\nData Benedictione, recitetur\nCompletorium de B. Maria\n\nV., pag. 173*. -—",
+ "chars": 2427,
+ "word_count": 405,
+ "mean_conf": 89.9,
+ "weak_pct": 7.65,
+ "weak_words": [
+  [
+   10.3,
+   "xosó"
+  ],
+  [
+   55.5,
+   "ride"
+  ],
+  [
+   37.2,
+   "Ana."
+  ],
+  [
+   46.2,
+   "."
+  ],
+  [
+   56.7,
+   "E."
+  ],
+  [
+   32.9,
+   "1022."
+  ],
+  [
+   45.5,
+   "integree"
+  ],
+  [
+   21.4,
+   "fuerint,"
+  ],
+  [
+   21.4,
+   "omnia"
+  ],
+  [
+   49.1,
+   "Vespe-"
+  ],
+  [
+   66.7,
+   "ra"
+  ],
+  [
+   58.7,
+   "riam"
+  ],
+  [
+   14.1,
+   "Virginem"
+  ],
+  [
+   65.9,
+   "ceteris"
+  ],
+  [
+   34.2,
+   "afflictiónem"
+  ],
+  [
+   63.0,
+   "——"
+  ],
+  [
+   65.1,
+   "E."
+  ],
+  [
+   51.3,
+   "LI"
+  ],
+  [
+   48.3,
+   ","
+  ],
+  [
+   46.1,
+   "M"
+  ],
+  [
+   24.1,
+   "uut."
+  ],
+  [
+   55.5,
+   "|"
+  ],
+  [
+   47.2,
+   "permángi"
+  ],
+  [
+   42.3,
+   "czeli"
+  ],
+  [
+   57.4,
+   "cümdem."
+  ],
+  [
+   46.6,
+   "Afa"
+  ],
+  [
+   59.7,
+   "Rr."
+  ],
+  [
+   38.6,
+   "Ej."
+  ],
+  [
+   69.8,
+   "Sirophis"
+  ],
+  [
+   66.3,
+   "153."
+  ],
+  [
+   37.6,
+   "151."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

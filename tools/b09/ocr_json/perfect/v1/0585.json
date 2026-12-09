@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 585,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "ru RR\nFERIA Vl. INFRA HEE\n\nmonumentum, vidi Dóminum\nmeum, Alleluia, Y, Recedéntibus discípulis non recedébam ; *t amoris ejus igne succénsa,ardébam desidério.— Et\ndum flerem ad monuméntum.\nGlória. Alleluia.\n\nAnte Laudes V. In Resur-\nrectióne tua. Christe, alleluia.\nR. Caeli et terra keténtur, al- ,\nlelàia.\n\nAD LAUDES.\n\nSuper Psalmos sola Ana. Angelus autem Dómini descéndit\nde cælo : et accédens revólvit\nlápidem, et sedébat super eum,\nallelàia, alleluia. Psalmus Dóminus regnávit. cum ceteris,\npag. 17Ad Benedictus Ana. María\nstabat ad monuméntum, plorans : et vidit duos Angelos in\nalbis, sedéntes, et sudárium,\nquod fuerat super caput Jesu,\nalleluia.\nOratio.\n\nDeus, qui diversitátem gén-\n\ntium in confessióne tui\nnóminis adunásti : da ut renátis fonte baptismatis una sit\n(ides méntium, et pietas actiónum, Per.\n\nIN VESPERIS.\n\nAd Magnificat Ana. Tulérunt\nDóminum meum, et néscia ubi\nposuérunt eum : 5i tu sustulísti\neum, dicito mihi, allelàia : et\nego eum tollam, alleluia.\n\nOratio Deus, qui diversitátem., ut in Laudibus.\n\nPostea fiat Memoria de Cru-\n&& ut Feria quarta, pag. 496.\n\nOmittatur Memoria de B. Ma-\n\"la Virgine,\n\nFERIA SEXTA.\nAD MATUTINUM.\n\nInvitatorium. Surréxit Dóminus vere, * Alleluia.\nIN NOCTURNO.\nPsa]mus 18.\n\nAL1 enárrant glóriam Dei,*\nC et ópera mánuum ejus annuntiat firmamentum.\n\nDies diéi eructat verbum, *\net nox nocti indicat sciéntiam.\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum.\n\nIn omnem terram exívit sonus eórum : * et in fines orbis\nterræ verba eórum.\n\nIn sole pósuit tabernáculum\nsuum : * et ipse tamquam\nsponsus procédens de thálamo\nsug :\n\nExsultávit ut gigas ad curréndam viam, * a summo ccelo\negréssio ejus :\n\nEt occursus ejus usque ad\nsummum ejus : * nec est qui\nse abscóndat a calóre ejus.\n\nLex Dómini immaculáta con-\n\nvértens ánimas : * testimónium Dómini fidéle, sapiéntiam præstans párvulis.\n\nJustitiae Dómini rectæ, letificántes corda : * præcéptum\nDómini Jucidum, illuminans\nóculos.\n\nTimor Dómini sanctus, pérmanens in sæculum saeculi : *\njudicia Dómini vera, justificáta\nin semetipsa.\n\nDesiderabilia super aurum *t\nlápidem pretiósum multum : *\net dulcióra super mel et favum. E\n\nEtenim servus tuus custódit\nea, * in custodiéndis illis retri-\n; butio multa.",
+ "chars": 2230,
+ "word_count": 386,
+ "mean_conf": 87.89,
+ "weak_pct": 9.59,
+ "weak_words": [
+  [
+   29.7,
+   "ru"
+  ],
+  [
+   40.9,
+   "RR"
+  ],
+  [
+   27.9,
+   "monumentum,"
+  ],
+  [
+   61.5,
+   "Allelüia,"
+  ],
+  [
+   47.5,
+   ";"
+  ],
+  [
+   39.3,
+   "ejus"
+  ],
+  [
+   60.4,
+   "igne"
+  ],
+  [
+   24.4,
+   "cénsa,ardébam"
+  ],
+  [
+   27.4,
+   "alleluia."
+  ],
+  [
+   51.3,
+   "keténtur,"
+  ],
+  [
+   60.2,
+   "lelàia."
+  ],
+  [
+   27.7,
+   "allelàia,"
+  ],
+  [
+   12.4,
+   "stabat"
+  ],
+  [
+   66.4,
+   "allelüia."
+  ],
+  [
+   69.6,
+   "(ides"
+  ],
+  [
+   66.9,
+   "actió-"
+  ],
+  [
+   46.3,
+   "allelàia"
+  ],
+  [
+   52.2,
+   "diversitá-"
+  ],
+  [
+   49.4,
+   "tem.,"
+  ],
+  [
+   45.0,
+   "&&"
+  ],
+  [
+   46.5,
+   "J]DOMADAM"
+  ],
+  [
+   33.1,
+   "Psa]mus"
+  ],
+  [
+   27.4,
+   "AL1"
+  ],
+  [
+   0.0,
+   "firmamentum."
+  ],
+  [
+   56.2,
+   "loquélz,"
+  ],
+  [
+   67.8,
+   "eórum."
+  ],
+  [
+   50.1,
+   "sug"
+  ],
+  [
+   51.6,
+   "ccelo"
+  ],
+  [
+   58.8,
+   "ejus"
+  ],
+  [
+   62.3,
+   "vértens"
+  ],
+  [
+   42.1,
+   "leti-"
+  ],
+  [
+   31.1,
+   "przecéptum"
+  ],
+  [
+   60.5,
+   "Jücidum,"
+  ],
+  [
+   65.7,
+   "judicia"
+  ],
+  [
+   66.1,
+   "semetipsa."
+  ],
+  [
+   36.7,
+   "E"
+  ],
+  [
+   53.2,
+   ";"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

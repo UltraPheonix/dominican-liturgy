@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 153,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "t\nFERIA TERTIA AI\n\n(psi vidéntes sic admiráti\nsunt, conturbáti sunt, commóti |:\nsunt : * tremor apprehéndit |:\n\neos.\n\nIbi dolóres ut parturiéntis, *\nin spiritu veheménti cónteres\nnaves Tharsis.\n\nSicut audivimus, sic vidimus\nin civitáte Dómini virtutum,\nin civitàte Dei nostri : * Deus\nfundávit eam in ætérnum.\n\nSuscépimus Deus misericórdiam tuam, * in médio templi\ntui.\n\nSecundum nomen tuum Deus,\nsic et laus tua in fines terre : *\njustitia plena est déxtera tua.\n\nLætétur mons Sion, et exsultent fíliae Judae, * propter\njudicia taa Dómine.\nCircumdate Sion, et complectímini eam : * narráte in turribus ejus.\n\nPónite corda vestra in virtute\nejus : * et distribuite domos\nejus, ut enarrétis in progénie\náltera.\n\nQuóniam hic est Deus, Deus\nnoster in ætérnum, et in saeculum sæculi : * ipse regret nos in\nsæcula.\n\nPsalmus 4$.\n\nUDITE hæc omnes gente\náuribus percípite omnes,\nqui habitátis orbem :\n\nQuique terrígenæ, et fílii hóminum : *simul in unum dives\net pauper.\n\nOs meum loquétur sapiéntiam : *et meditátio cordis mei\nprudéntiam.\n\nInclinábo in parábolam aurem meam : * apériam in psaltério propositiónem meam.\n\nCur timébo in die mala? *\niniquitas calcánei mei circumdabit me :\n\nS:*\n\nQui confidunt in virtute sua : *\net in multitudine divitiárum\nsuárum gloriántur.\n\nFrater non rédimit, * rédimet\nhomo : * non dabit Deo placationem suam.\n\nEt prétium redemptiónis ánimae suz : * et laborábit in\nætérnum, et vivet adhuc in\nfinem.\n\nNon vidébit intéritum, cum\nviderit sapiéntes moriéntes : *\nsimul insípiens, et stultus peribunt.\n\nEt relínquent aliénis divitias\nsuas : * et sepulcra eórum domus illórum in cetérnum.\n\nTabernácula eórum in progénie, et progénie : * vocavérunt\nnómina sua in terris suis.\n\nEt homo, cum in honóre esset, non intelléxit : * comparátus est juméntis insipiéntibus, et símilis factus est illis.\n\nHzc via illórum scándalum\nipsis : * et póstea in ore suo\ncomplacébunt.\n\nSicut oves in inférno pósiti\nsunt : * mors depáscet eos.\n\nEt dominabuntur eórum justi\nin matutino ; * et auxilium\neórum veteráscet in inférno a\nglória eórum.\n\nVerumtamen Deus rédimet\nánimam meam de manu ínferi, * cum accéperit me.\n\nNe timueris cum dives factus\nfuerit homo : * et cum multiplicáta fuerit glória domus ejus.\n\nQuóniam cum interierit, non\nsumet ómnia : * neque descéndet cum eo glória ejus.\n\nQuia ánima ejus in vita ipsius\nbenedicétur : * confitébitur tibi\ncum beneféceris ei. ;\n\nIntroibit usque in progénies\npatrum suórum : * et usque in\nætérnum non vidébit lumen.",
+ "chars": 2466,
+ "word_count": 438,
+ "mean_conf": 89.61,
+ "weak_pct": 6.62,
+ "weak_words": [
+  [
+   6.8,
+   "t"
+  ],
+  [
+   61.1,
+   "TERTIA"
+  ],
+  [
+   61.9,
+   "(psi"
+  ],
+  [
+   53.7,
+   "admiráti"
+  ],
+  [
+   0.0,
+   "vidimus"
+  ],
+  [
+   20.9,
+   "virtütum,"
+  ],
+  [
+   6.4,
+   "terre"
+  ],
+  [
+   52.6,
+   "Lztétur"
+  ],
+  [
+   43.4,
+   "Judae,"
+  ],
+  [
+   23.0,
+   "ctímini"
+  ],
+  [
+   10.8,
+   "áltera."
+  ],
+  [
+   0.0,
+   "saecu-"
+  ],
+  [
+   63.7,
+   "regret"
+  ],
+  [
+   67.9,
+   "szecula."
+  ],
+  [
+   68.1,
+   "haec"
+  ],
+  [
+   46.1,
+   ":"
+  ],
+  [
+   46.1,
+   "*et"
+  ],
+  [
+   31.5,
+   "iniquitas"
+  ],
+  [
+   43.5,
+   "S:*"
+  ],
+  [
+   40.4,
+   ":"
+  ],
+  [
+   40.4,
+   "*"
+  ],
+  [
+   64.6,
+   "€"
+  ],
+  [
+   11.0,
+   "eetérnum,"
+  ],
+  [
+   68.3,
+   "viderit"
+  ],
+  [
+   36.8,
+   "progé-"
+  ],
+  [
+   58.3,
+   "Hzc"
+  ],
+  [
+   65.1,
+   ":"
+  ],
+  [
+   65.1,
+   "*"
+  ],
+  [
+   45.9,
+   ";"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

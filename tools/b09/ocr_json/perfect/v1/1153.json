@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1153,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "pm\nIN OCTAVA 8S. VINCENTI!\n\n—M— .\n\n« Hzc Oratio, quande eam\nsequitur aliqua. Memoria, sic\nconcludatur : przaemiatórem\nhabére mereámur in celis :\nChristum Dóminum nostrum.\n. Amen.\n\nAd Memoriam in Laudibus\nAna. Cujus vitae sincéra puritas virgináli candóre nituit,\nsalutáris doctrínae véritas przedicándo ubíque  cláruit, illi\nsumma Bónitas géminam pro\nméritis corónam tribuit.\nVersiculus de Communi unius\nConfessoris.\n\nOratio Deus, qui géntium\nmultitudinem. ut ad Memoriam in j. Vesperis, pag. 1066.\nAd Memoriam in ij. Vesperis\nAua. Glorióse Pater o Vincénti, cui arcem scandénti polórum cum  honóre óbvius\ningénti plaudens venit chorus\nangelórum : canéntes te duc\nlaude frequénti ad amcena\nregna Beatórum.\n\nY. Ora pro nobis. et Oratio\nDeus, qui géntium. ut ad\nMemoriam in  j. Vesperis.\npag. 1066.\n\ng vero in Octava die S. Vin-\n) centii, Tempore Quadragesime, de ipsa Octava die\nagendum fuerit, dicatur Officium quotidianum B. Marice V.,\npag. 159*. et sequentibus; in\nOfficio autem de Octava die\nfiant quæ hic notata non sunt\nut in Festo,pag.1054.et sequentibus, servato modo Octavæ\ndiei Simplicis infra Quadragesimam; cetera ut hic signatum est :\n\nIN I. NOCTURNO.\n\nLectiones et R] Ry. ut in Festo,\n\nPag. 1056. et pag. 1057.\n\nd —\n\nIN II. NOCTURNO.\nLectio iv.\nS URITU prophético illustrá-\n) tus beátus Vincéntius, futura multa, de extrémo prasértim Judício, praedíxit. Callisto Tértio, a quo Cælites\ninter adscriptus est, Pontificátum diu ántea nuntiávit. Patris\nac matris óbitum, qua hora\ncecidérunt, divina revelatióne\ncognóvit, longo licet locorum\ntractu ab eis dissitus essct.\nSecrétas córdium cogitatiónes\ndetéxit. Plurium, post tránsitum, animárum statum perspéctum hábuit, eásque fusis ad\nDeum précibus e Purgatórii\nflammis liberávit. Insequéntem numerósam duórum míllium hóminum multitudinem,\npost ministrátum evangélicum\npanem, cælésti miráculo temporáliter pavit, multiplicáta\nvini ac panis annóna. Ea vero\ninter concionándum virtute\npollébat, ut hostes fídei vel invíti secretióribus cordis mótibus ad audiéntiam traheréntur.\nK. iv. Nocte sacris incumbens lítteris, contemplátur\nvigil in studio: mane pulchri\nad instar sideris, miro lucet\ndoctrínæ rádio : * Morbos\nomnis véspere géneris salutári\npellens remédio. X. Nulla\npraeterit hora témporis, quo\nnon recti quid agat óperis. —\nMorbos omnis véspere géneris.\nLectio v.\nAUPERTATEM evangélicam\nP ádeo cóluit, ut omni prorsus dimissa supelléctili, nihil\nad usum per dura ac longa\nitinera deférret, vilissimisque\ndumtáxat véstibus uterétur.",
+ "chars": 2497,
+ "word_count": 400,
+ "mean_conf": 88.0,
+ "weak_pct": 8.5,
+ "weak_words": [
+  [
+   43.7,
+   "pm"
+  ],
+  [
+   59.5,
+   "8S."
+  ],
+  [
+   32.1,
+   "VINCENTI!"
+  ],
+  [
+   32.4,
+   "—M—"
+  ],
+  [
+   68.0,
+   "Hzc"
+  ],
+  [
+   38.4,
+   "sequitur"
+  ],
+  [
+   5.4,
+   "przaemiatórem"
+  ],
+  [
+   69.2,
+   "celis"
+  ],
+  [
+   27.1,
+   "prze-"
+  ],
+  [
+   68.5,
+   "multitüdinem."
+  ],
+  [
+   64.5,
+   " honóre"
+  ],
+  [
+   69.1,
+   "óbvius"
+  ],
+  [
+   0.7,
+   "Marice"
+  ],
+  [
+   27.5,
+   "tibus,"
+  ],
+  [
+   38.9,
+   "Octavze"
+  ],
+  [
+   17.0,
+   "R]"
+  ],
+  [
+   21.0,
+   "Ry."
+  ],
+  [
+   42.5,
+   "—————"
+  ],
+  [
+   0.0,
+   "d"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   25.5,
+   "S"
+  ],
+  [
+   25.5,
+   "URITU"
+  ],
+  [
+   20.2,
+   "Czlites"
+  ],
+  [
+   23.4,
+   "locorum"
+  ],
+  [
+   10.9,
+   "dissitus"
+  ],
+  [
+   62.5,
+   "czelésti"
+  ],
+  [
+   41.5,
+   "K."
+  ],
+  [
+   59.2,
+   "lítteris,"
+  ],
+  [
+   13.8,
+   "sideris,"
+  ],
+  [
+   67.8,
+   ":"
+  ],
+  [
+   0.0,
+   "pellens"
+  ],
+  [
+   51.6,
+   "praeterit"
+  ],
+  [
+   38.9,
+   "dimissa"
+  ],
+  [
+   29.7,
+   "——"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

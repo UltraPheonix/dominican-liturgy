@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 251,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "DOMINICA TI.\n\n—ÓÁ—\ncábunt eum, Dóminus justus\nnoster. Y. In diébus illis salvá-\nbitur Juda, et Israel habitábit\nconfidénter. — Et hoc est nomen. Glória. Dóminus justus\nnoster. Rj. Ecce dies véniunt.\n\n* Non dicitur Te Deum. per\ntotum Adventum, quando fit\nOfficium de Adventu; sed nonum R..usque ad Y .exclusive in\nomnibus Dominicis repetatur.\n\nAnte Laudes Y. Emitte\nAgnum Dómine Dominatórem terre. E. De Petra de-|\nsérti ad montem filiæ Sion.\n\n* Hic Y. dicatur quotidie\nper Adventum ante Laudes,\ncum de Tempore agitur.\n\nAD LAUDES\nET PER HORAS ANTIPHON.E,\n\ni, [In illa die stillábunt montes dulcédinem, et colles fluent\nlac et mel, alleluia. Psalmus\nDóminus regnávit. cum ceteris, pag. 17.\n\n2. Jucundáre filia Sion, et\nexsulta satis fília Jerusalem,\nalleluia.\n\n3. Ecce Dóminus véniet,et omnes sancti ejus cum eo : et erit\nin die illa lux magna, alleluia.\n\n4. Omnes sitiéntes veníte ad\naquas: quærite Dóminum,dum\ninveníri potest, alleluia.\n\n5. Ecce véniet Prophéta magnus, et ipse renovábit Jerusalem, alleluia.\n\nCapitulum Ecce dies véniunt.\net Hymnus Vox clara ecce íntonat, pag. 20.\n\nY. Vox clamántis in desérto.\nNH. Paráte viam Dómini...\n\nAd Benedictus Ana. Spíritus\nsanctus in te descéndet María :\nne tímeas, habébis in utero\nFílium Dei, alleluia.\n\nSA\n\nOratio.\nE quaesumus Dómine,\npoténtiam tuam, et veni :\nut ab imminéntibus peccatórum nostrórum perículis te\nmereámur protegénte éripi, te\nliberánte salvári. Qui vivis.\n\nAd Memoriam de B. Maria V\nAna. Sub tuum., Y. Post partum Virgo. et Oratio Prótege.,\npag. 23.\n\nAD PRIMAM.\n\nR. Jesu Christe Fili Dei vivi\n* Miserére nobis. Jesu Christe.\nY. Qui venturus esin mundum.\nMiserére nobis. Glória. Jesu\nChriste.\n\ny. Exsurge Dómine, ádjuva\nnos. Kj. Et líbera nos propter\nnomen tuum.\n\n* Versus Qui venturus es in\nmundum. dicatur, ad Primam\nper totum Adventum, etiam\nin festis Sanctorum, nisi aliter\nnotetur.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\nCapitula, Responsoria et Versiculi de Adventu, ut in Psalterio ad ipsas Horas respective\n\nnotatum est.\nAD VESPERAS.\n\nAntiphonæ super Psalmos et\nPsalmi ut in Dominicis per\nannum, pag. 124. (\n\nCapitulum Ecce dies véniunt.,\net Hymnus Cónditor alme síderum., pag. 127-\n\ny. Roráte celi désuper, et\nnubes pluant justum. K. Aperiátur terra, et gérminet Salvatórem. villis\n\nAd Magnificat Ana. Ne timeas María, invenisti gratiam\napud Dóminum : ecce Concipies, et páries filium, alleluia.",
+ "chars": 2359,
+ "word_count": 397,
+ "mean_conf": 89.48,
+ "weak_pct": 8.31,
+ "weak_words": [
+  [
+   63.4,
+   "TI."
+  ],
+  [
+   7.4,
+   "—ÓÁ—"
+  ],
+  [
+   64.6,
+   "|"
+  ],
+  [
+   30.8,
+   "Rj."
+  ],
+  [
+   25.5,
+   "R..usque"
+  ],
+  [
+   67.7,
+   "Y"
+  ],
+  [
+   67.7,
+   ".exclusive"
+  ],
+  [
+   57.4,
+   "Y."
+  ],
+  [
+   64.0,
+   "Emitte"
+  ],
+  [
+   60.8,
+   "terre."
+  ],
+  [
+   63.8,
+   "Y."
+  ],
+  [
+   0.0,
+   "ANTIPHON.E,"
+  ],
+  [
+   44.0,
+   "i,"
+  ],
+  [
+   58.2,
+   "tonat,"
+  ],
+  [
+   44.7,
+   "NH."
+  ],
+  [
+   63.4,
+   "Dómini..."
+  ],
+  [
+   54.6,
+   "Ana."
+  ],
+  [
+   43.7,
+   "SA"
+  ],
+  [
+   64.7,
+   "E"
+  ],
+  [
+   29.7,
+   "Aia"
+  ],
+  [
+   69.8,
+   "23."
+  ],
+  [
+   28.3,
+   "R."
+  ],
+  [
+   30.9,
+   "Jesu"
+  ],
+  [
+   34.6,
+   "Y."
+  ],
+  [
+   34.6,
+   "Qui"
+  ],
+  [
+   49.9,
+   "Exsürge"
+  ],
+  [
+   53.9,
+   "Kj."
+  ],
+  [
+   48.6,
+   "K."
+  ],
+  [
+   57.4,
+   "gérminet"
+  ],
+  [
+   22.1,
+   "villis"
+  ],
+  [
+   68.0,
+   "Magnificat"
+  ],
+  [
+   66.0,
+   "invenisti"
+  ],
+  [
+   29.7,
+   "Conci-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

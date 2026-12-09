@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1322,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "16* IN ANNIVERSARIO DE\n\nDómine virtutum, beátus homo, qui sperat in te. -\nAna. Non est hic áliud, nisi\ndomus Dei, et porta cæli.\nT. P. Alleluia.\n\nPsalmus 84.\nENEDIXISTI Dómine terram\ntuam : * avertisti captivitatem Jacob.\n\nRemisisti iniquitàtem plebis\ntuc :* operuísti ómnia peccáta\neórum.\n\nMitigásti omnem iramtuam:*\navertisti ab ira indignatiónis\ntuae.\n\nConvérte nos Deus salutáris\nnoster : * et avérte iram tuam\nit nobis.\n\nNumquid in ætérnum irascéris nobis? * aut exténdes iram\ntuam a generatióne in generatiónem?\n\nDeus tu convérsus vivificábis\nnos : * et plebs tua lætábitur\nin tc.\n\nOsténde nobis Dómine misericórdiam tuam : * et salutáre\ntuum da nobis,\n\nAudiam quid loquátur in mc\nDóminus Deus : * quóniam loquétur pacem in plebem suam.\n\nÉt super sanctos suos : * et\nin eos qui convertuntur ad cor.\nVerumtamen prope timéntes\neum salutáre ipsius : * ut inhábitet glória in terra nostra.\n\nMisericórdia, et véritas obviavérunt sibi : * justitia, et\npax osculátae sunt,\n\nVéritas de terra orta est : *\net justítia de ccelo prospéxit. |.\n\nXtenim Dóminus dabit beni- |,\ngnitátem : * et terra nostral\ndabit fructum suum. :\nJustítia ante eum ambulàábit : * et ponet in via gressus |.\n\nSuOs,\n\n—\nÍDICATIONIS ECCLESIE,\n\nAna. Eréxit Jacob l4 id\nin títulum, fundens óleum en\nsuper. T. P. Alleluia,\n\nPsalmus $6.\nUNDAMENTA ejus in móg.\ntibus sanctis : * diligit pa.\nminus portas Sion Super óm.\nnia tabernácula Jacob.\n\nGloriósa dicta sunt de te, *\ncivitas Dei.\n\nMemor ero Rahab, et Baby.\nlónis * sciéntium me.\n\nEcce alienigenæ, et Tyrus,\net pópulus æthíopum, * fi\nfuérunt illic.\n\nNumquid Sion dicet : Ho.\nmo, et homo natus est in ea:*\net ipse fundávit eam Altíssi.\nmus?\n\nDóminus narrábit in scripti.\nris populórum, et príncipum:*\nhorum, qui fuérunt in ea.\nSicut laetántium | ómnium *\nhabitátio est in te.\n\nAna. Erit mihi Dóminus in\nDeum, et lapis iste vocábitur\nDomus Dei. T. P. Alleluia,\nY. Hac est domus Dómini\nfirmiter ædificáta. T. P. Alleluia. R. Bene fundáta est su.\npra firmam petram. T. P. Al\n\nleluia.\n\nSermo sancti Augustíni\nEpiscopi.\n(Serm. 252. de Temp.)\nLectio iv.\nUOTIESCUMQUE fratres carissimi, altáris vel templi\nfestivitáàtem cólimus, si fidéliter ac diligénter atténdimus,\net sancte ac juste vívimus,\nquidquid in templis manufáctis ágitur, totum in nobis spiritáli zedificatióne complétur.\nNon enim mentitus est ille,\nqui dixit : Templum Dei san-\n\nctum est, quod estis vos Bt",
+ "chars": 2381,
+ "word_count": 415,
+ "mean_conf": 89.71,
+ "weak_pct": 7.23,
+ "weak_words": [
+  [
+   63.9,
+   "-"
+  ],
+  [
+   64.5,
+   "Ana."
+  ],
+  [
+   61.2,
+   "tatem"
+  ],
+  [
+   51.5,
+   "iniquitàtem"
+  ],
+  [
+   45.7,
+   "it"
+  ],
+  [
+   52.5,
+   "lzetábitur"
+  ],
+  [
+   18.0,
+   "ccelo"
+  ],
+  [
+   0.0,
+   "Xtenim"
+  ],
+  [
+   66.9,
+   "nostral"
+  ],
+  [
+   56.8,
+   ":"
+  ],
+  [
+   63.7,
+   "ante"
+  ],
+  [
+   44.3,
+   "ambulàá-"
+  ],
+  [
+   64.8,
+   "SuOs,"
+  ],
+  [
+   0.0,
+   "ÍDICATIONIS"
+  ],
+  [
+   24.3,
+   "ECCLESIE,"
+  ],
+  [
+   63.2,
+   "óleum"
+  ],
+  [
+   45.3,
+   "Allelüia,"
+  ],
+  [
+   63.3,
+   "pa."
+  ],
+  [
+   44.9,
+   "Baby."
+  ],
+  [
+   54.4,
+   "fi"
+  ],
+  [
+   59.4,
+   "Altíssi."
+  ],
+  [
+   55.6,
+   "scripti."
+  ],
+  [
+   36.6,
+   "laetántium"
+  ],
+  [
+   26.6,
+   "|"
+  ],
+  [
+   63.9,
+   "Allelüia,"
+  ],
+  [
+   2.0,
+   "R."
+  ],
+  [
+   38.5,
+   "su."
+  ],
+  [
+   51.4,
+   "fratres"
+  ],
+  [
+   47.6,
+   "festivitáàtem"
+  ],
+  [
+   64.5,
+   "vos"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

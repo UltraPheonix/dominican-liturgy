@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 181,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "FERTA SEXTA ;\n\n* Pridictum Invitatorium\ndicatur Feria sexta ad Matutinum, quando de Tempore agitur, ab Octava  Epiphaniæ\nusque ad Feriam sextam post\nDominicam quartam Quadragesimae inclusive, et ab Octava\nTrinitatis usque ad Adventum\nexclusive,\n\nHymnus, qui pro Tempore ad\nMatutinum Dominicæ in Psalterio notatus fuerit.\n\nIN NOCTURNO.\n\n4 Sequentes Psalmi et sequentes Antiphonæ super Psalmos\nin Nocturno dicantur, quando\nde Feria sexta agitur ab Octava Epiphaniæ usque ad Feriam\nsextam post Dominicam in\nPassione inclusive, et ab Octavà Trinitatis usque ad Nativitatem Domini.\n\n7 Psalmi de Nocturno bini et\nbini terminentur per Y. Glória\nPatri.\n\nPsalmus 8o.\n\nIur Deo adjutóri no-\n,stro : * jubiláte Deo Jacob.\nSumite psalmum, et date tympanum : * psaltérium jucundum cum cíthara.\n, Bucináte in Neoménia tuba, *\nin insigni die solemnitátis vestrae ;\n\nQuia pracéptum in Israel\nest : * et judícium Deo Jacob.\n, lestimónium in Joseph pósuit\nillud, cum exiret de terra /ægypti : * linguam quam non. nóverat, audívit.\n\nDivértit ab onéribus dorsum\nejus : * manus ejus in cóphino\nServiérunt,\n\nIn tribulatióne invocásti me,\n*t liberávi te : *exaudívi te in\n\nE —\n\nabscóndito tempestátis : probávi te apud aquam contradictiónis,\n\nAudi pópulus meus, et contestábor te : * Israel si audíeris\nme, non erit in te deus recens,\nneque adorábis deum aliénum.\n\nEgo enim sum Dóminus Deus\ntuus, qui eduxi te de terra\nægypti : * diláta os tuum, et\nDER illud.\n\nEt non audivit pópulus meus\nvocem meam : * et Israel non\ninténdit miht.\n\nEt dimísi eos secundum desidéria cordis eórum, * ibunt ín\nadinventiónibus suis,\n\nSi pópulus meus audiísset\nme : * Israel si in viis meis\nambulásset :\n\nPro níhilo fórsitan inimícos\neórum humiliássem : * et super tribulántes eos misíssem\nmanum meam.\n\nInimici Dómini mentíti sunt\nei : * et erit tempus eórum in\nscecula.\n\nEt cibávit eos ex ádipe fruménti : * et de petra, melle saturávit eos,\n\nPsalmus 81.\n\nDeus Stetit in synagóga\ndeórum : * in médio autem deos dijudicat.\n\nUsquequo judicátis iniquitátem : * et fácies peccatórum\nsumitis?\n\nJudicáte egéno, et pupillo : *\nhumilem, et páuperem justificáte.\n\nErípite páuperem : * et egénum de manu peccatoris liberáte.\n\nNesciérunt, neque intellexérunt, * in ténebris ámbulant : *\nmovebuntur ómnia fundaménta terrae,",
+ "chars": 2268,
+ "word_count": 403,
+ "mean_conf": 89.38,
+ "weak_pct": 7.2,
+ "weak_words": [
+  [
+   60.8,
+   "FERTA"
+  ],
+  [
+   55.9,
+   "Pridictum"
+  ],
+  [
+   50.0,
+   " Epiphanize"
+  ],
+  [
+   38.1,
+   "gesimae"
+  ],
+  [
+   23.2,
+   "Iur"
+  ],
+  [
+   43.3,
+   ",stro"
+  ],
+  [
+   62.9,
+   "strae"
+  ],
+  [
+   44.0,
+   ";"
+  ],
+  [
+   49.7,
+   ","
+  ],
+  [
+   49.7,
+   "lestimónium"
+  ],
+  [
+   21.2,
+   "/ZEgy-"
+  ],
+  [
+   66.3,
+   ":"
+  ],
+  [
+   66.3,
+   "*"
+  ],
+  [
+   63.4,
+   "linguam"
+  ],
+  [
+   31.7,
+   "cjus"
+  ],
+  [
+   32.0,
+   "E"
+  ],
+  [
+   21.5,
+   "—"
+  ],
+  [
+   58.4,
+   "|abscóndito"
+  ],
+  [
+   48.6,
+   "ctiónis,"
+  ],
+  [
+   13.4,
+   "DER"
+  ],
+  [
+   16.3,
+   "audivit"
+  ],
+  [
+   66.3,
+   "secündum"
+  ],
+  [
+   56.2,
+   "Si"
+  ],
+  [
+   54.2,
+   "audiísset"
+  ],
+  [
+   62.6,
+   "Stetit"
+  ],
+  [
+   29.6,
+   "peccatoris"
+  ],
+  [
+   14.6,
+   "€"
+  ],
+  [
+   14.6,
+   "in"
+  ],
+  [
+   20.9,
+   "terrae,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

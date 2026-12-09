@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 385,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "R—Ó—\nDOMINICA I. POST OC\n\n« Aliis Temporibus (exceptis\n\nuatuor Dominicis post Octavam Pascha) dicantur in Laudibus Dominicae super Psalmos\n\nuinque Antiphonæ. Idem fiat\nin Festis Simplicibus ac supra,\net in diebus Octavis Simplicibus ac supra.\n\n* In Dominicis vero Adventus, et in predictis Festis aut\ndiebus Octavis Simplicibus ac\nsupra, ad Primam dicatur Antiphona prima Laudum, ad\nTertiam secunda, ad Sextam\ntertia, ad Nonam quinta (przetermissa quarta).\n\nPsalmus Dóminus regnávit.\ncum ceteris, ut in Psalterio,\npag. 17.\n\n* Psalmus Dóminus regnávit, Psalmus Jubiláte., Psalmus Deus misereátur nostri. et\nPsalmus Laudáte Dóminum in\nsanctis ejus. terminentur cum\ny. Glória Patri. Post reliquos\nvero Psalmos Laudum et post\nCanticum Benedicite. Y. Glória Patri. non dicatur.\n\nf Quando predicti Psalmi,\nquando vero alii in Laudibus\ndicendi sint, in Psalterio,\npag. 17. et alibi passim suis\nlocis notatum est.\n\nCapitulum. Apoc. 7.\nENEDICTIO, et cláritas, et\nsapiéntia, et gratiárum\n\náctio, honor, virtus, et fortitu-.\ndo Deo nostro in secula sæculórum, amen. K. Deo grátias.\n\n1 Hoc Capitulum Benedictio.\ndicatur omnibus Dominicis ab\nOctava die Epiphaniæ usque\nad Quadragesimam exclusive,\net a Dominica j. post Octavam\nTrinitatis usque ad Adventum\nexclusive, quando de Dominica\nagitur.\n\n—UUn& —\n\nHymnus Ecce jam noctis.,\npag. 2t.\n\nY. Dóminus regnávit. R. Decórem índuit,\n\n* Hic Y. in Dominicis dicatur ad Laudes usque ad Septuagesimam exclusive, et ín\nDominica j. post Octavam Trinitatis ac deinceps in Dominicis usque ad Adventum exclusive, quando de Dominica agitur.\n\nPost Y. statim sequitur Canticum Benedictus, pag. 23.\nquod per totum annum quotidie dicitur in Laudibus, moxque subjungitur\n\nAd Benedictus Ana. Nuptiæ\nfactæ sunt in Cana Galileeze :\net erat ibi Jesus cum María\nmatre ejus. Oratio,\n\nOmnipotens sempitérne\n\nDeus, qui cæléstia simul\net terréna moderáris : supplicatiónes pópuli tui cleménter\nexáudi, et pacem tuam nostris\nconcéde tempóribus. Per.\n\n* In omnibus Dominicis per\ntotum annum, quando de simplici Dominica agitur, fiat Memoria de B. Maria Virgine in\nLaudibus, ut in Psalterio,\npag. 23. notatum cest; exceptis\nDominicis infra Octavas Simplices ejusdem beatæ Virginis,\nin quibus Antiphona, s. et\nOratio sunt de Octava.\n\nAD PRETIOSA.\n\nPostea legatur Lectio de Martyrologio; qua finita, et responso Deo grátias, dicatur\nPretiósa., ut pag. 25. notatum\nest, preter hic posita.\n\nEvangelium.\n\nSecundum Joánnem. Cap. 2.\n\nN illo témpore : Nuuptize fa-\n\nctæ sunt in Cana Galilaeæ :\n\n—",
+ "chars": 2494,
+ "word_count": 409,
+ "mean_conf": 90.18,
+ "weak_pct": 6.85,
+ "weak_words": [
+  [
+   0.0,
+   "R—Ó—"
+  ],
+  [
+   67.5,
+   "Temporibus"
+  ],
+  [
+   37.4,
+   "Dominicae"
+  ],
+  [
+   66.9,
+   "Antiphonz."
+  ],
+  [
+   3.1,
+   "predictis"
+  ],
+  [
+   53.8,
+   "Dóminus"
+  ],
+  [
+   53.8,
+   "regnávit."
+  ],
+  [
+   20.6,
+   "predicti"
+  ],
+  [
+   12.9,
+   "fortitü-."
+  ],
+  [
+   17.4,
+   "secula"
+  ],
+  [
+   29.9,
+   "szecu-"
+  ],
+  [
+   50.2,
+   "K."
+  ],
+  [
+   58.1,
+   "Epiphaniz"
+  ],
+  [
+   30.2,
+   "exclusive,"
+  ],
+  [
+   30.2,
+   "quando"
+  ],
+  [
+   20.6,
+   "—UÜn&"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   45.4,
+   "\"CTAVAM"
+  ],
+  [
+   43.8,
+   "2t."
+  ],
+  [
+   41.1,
+   "R."
+  ],
+  [
+   49.6,
+   "índuit,"
+  ],
+  [
+   6.0,
+   "Benedictus,"
+  ],
+  [
+   45.0,
+   "Galileeze"
+  ],
+  [
+   47.3,
+   "moderáris"
+  ],
+  [
+   33.3,
+   "s."
+  ],
+  [
+   24.9,
+   "preter"
+  ],
+  [
+   39.9,
+   "Nuüptize"
+  ],
+  [
+   40.4,
+   "Galilaeze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

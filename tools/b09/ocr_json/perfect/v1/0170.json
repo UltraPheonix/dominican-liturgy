@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 170,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "84 FERIA QUAR'I\n\nQuia ipse dixit, et facta\n\nsunt : * ipse mandávit, et creáta sunt.\n\nStátuit ea in aetérnum, et in\nseculum sæculi : * praecéptum pósuit, et non præteribit.\n\nLaudáte Dóminum de terra, *\ndracónes, et omnes abyssi.\n\nIgnis, grando, nix, glácies,\nspiritus procellárum : * qua\nfáciunt verbum ejus :\n\nMontes, et omnes colles : *\nligna fructifera, et omnes\ncedri.\n\nBéstiæ, et univérsa pécora : *\nserpéntes, et vólucres penná..\ntae:\n\nReges terrae, et omnes pópuli : * principes, et omnes judices terrae.\n\nJuvenes, et vírgines : senes\ncum junióribus laudent nomen\nDómini : * quia exaltátum est ;\nnomen ejus solíus.\n\nConféssio ejus super cœlum,\net terram : * et exaltávit cornu pópuli sui,\n\nHymnus ómnibus sanctis\nejus : * filiis Israel, pópulo appropinquánti sibi.\n\nHic non dicitur Glória Patri.\n\nPsalmus 149.\n\nCos Dómino cánticum\nnovum : * laus ejus in ecclésia sanctórum.\n\nLætétur Israel in eo, qui fecit\neum : * et filii Sion exsuuitent\nin rege suo.\n\nLaudent nomen ejus in choro : * in tympano, et psaltério\npsallant ei :\n\nQuia beneplácitum est Dómino in pópulo suo : * et\nexaltábit mansuétos in salutem.\n\nExsultábunt sancti in glóe\nl' ^ AD LYXUDES,\n\n. Fia : * lætabuntur in Cubilibus\n. Suis.\n\nExaltatiónes Dei in gutture\neórum : * et gládii ancipites in\nmánibus eórum :\n\nAd faciéndam vindictam in\nnatiónibus : * increpatiónes in\npópulis.\n\nAd f esndes reges eórum\nin compédibus : * et nóbiles\neórum in mánicis férreis.\n\nUt fáciant in eis judícium\nconscriptum : * glória hæc est\nómnibus sanctis ejus.\n\nHic non dicitur Glória Patri.\n\nPsalmus 150.\n\nqure Dóminum in sanctis ejus : * laudáte eum in\nfirmaménto virtutis ejus.\n\nLaudáte eum in virtutibus\nejus : * laudáte eum secundum\n\n,multitudinem ^ magnitudinis\nejus.\n\nLaudáte eum in sono tub :*\nlaudáte eum in psaltério, et\ncithara.\n\nLaudáte eum in tympano, et\nchoro : * laudáte eum in chordis, et órgano.\n\nLaudáte eum in cymbalis benesonántibus ; * laudáte eum\nin cymbalis jubilatiónis : * om-\n\nnis spiritus laudet Dóminum.\n\nAna. Caeli caelórum laudáte\nDeum.\n\nCapitulum, Hymnus et Y.,\npro Temporum varietate, ut\nnotantur Feria secunda ad\nLaudes in Psalterio, pag. 6o.\n\nIN ADVENTU :\n\nAd Benedictus Antiphona\npropria; Preces feriales ut\npag. 6r. et Oratio Dominice,\npraeterquam Feria quarta Quatuor Temporum, in qua dicitur\nOratio propria Feriæ.",
+ "chars": 2299,
+ "word_count": 405,
+ "mean_conf": 88.88,
+ "weak_pct": 7.9,
+ "weak_words": [
+  [
+   58.6,
+   "mandávit,"
+  ],
+  [
+   58.1,
+   "aetérnum,"
+  ],
+  [
+   21.5,
+   "seculum"
+  ],
+  [
+   32.6,
+   ":"
+  ],
+  [
+   32.6,
+   "*"
+  ],
+  [
+   0.0,
+   "fructifera,"
+  ],
+  [
+   69.9,
+   "Béstize,"
+  ],
+  [
+   43.5,
+   "penná.."
+  ],
+  [
+   36.4,
+   "terrae."
+  ],
+  [
+   52.3,
+   "Cos"
+  ],
+  [
+   26.7,
+   "exsuüitent"
+  ],
+  [
+   28.5,
+   "e"
+  ],
+  [
+   42.8,
+   "LYXUDES,"
+  ],
+  [
+   63.3,
+   "Fia"
+  ],
+  [
+   64.8,
+   "lzetabüntur"
+  ],
+  [
+   68.5,
+   "eórum"
+  ],
+  [
+   4.6,
+   "f"
+  ],
+  [
+   0.0,
+   "esndes"
+  ],
+  [
+   48.0,
+   "qure"
+  ],
+  [
+   69.2,
+   "virtütis"
+  ],
+  [
+   63.6,
+   "laudáte"
+  ],
+  [
+   65.3,
+   "^"
+  ],
+  [
+   19.0,
+   "tub"
+  ],
+  [
+   49.9,
+   ":*"
+  ],
+  [
+   60.8,
+   "cithara."
+  ],
+  [
+   41.2,
+   "€"
+  ],
+  [
+   67.7,
+   ":"
+  ],
+  [
+   67.7,
+   "*"
+  ],
+  [
+   7.7,
+   "Y.,"
+  ],
+  [
+   54.0,
+   "varietate,"
+  ],
+  [
+   47.3,
+   ":"
+  ],
+  [
+   0.0,
+   "Dominice,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.0
+}

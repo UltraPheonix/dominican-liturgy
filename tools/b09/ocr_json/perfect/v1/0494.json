@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 494,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "408 INFRA HEBDOM\n\nLectio iij.\n\nUANDO claudus ille, qui\n\nsedébat ad portam, ad\nvocem Petri surréxit, et suis\npédibus ambulávit, ita ut hómines miraréntur, sic eos allocutus est Petrus : Quia non in\nsua potestate ista fecit, sed in\nvirtute illius, quem ipsi occidérunt. Multi compuncti dixérunt : Quid faciémus? Vidérunt\nenim se ingénti crímine impietátis adstrictos, quando illum\noccidérunt, quem venerári et\nadoráre debuérunt : et hoc putábant esse inexpiábile. Magnum enim fácinus erat, cujus\nconsiderátio illos fáceret desperáre : sed non debébant desperáre, pro quibus in cruce\npendens Dóminus dignátus est\noráre.\n\nAd Benedictus Ana. In die\nmagno festivitátis stabat Jesus, et clamábat, dicens : Si\nquis sitit, véniat ad me, et\nbibat. Oratio.\n\nANCTIFICA, quaesumus Dó-\n\nmine, nostra jejunia; et\ncunctárum nobis indulgéntiam\npropitius largíre culpárum.\nPer.\nAD HORAS.\n\n* Auz et reliqua diebus Profestis usque ad Cenam Domini\nad Horas ante Orationem dicenda ponuntur in Psalterio\npost Psalmos cujuslibet Horæ.\n\nIN VESPERIS.\n\nAd Magnificat Ana. Si quis\nsitit, véniat ad. me, et bibat :\net de ventre ejus fluent aquæ\nvivae. Oratio.\nD^ quaesumus Dómine, pó-\n\npulo tuo salutem mentis\net corporis : ut bonis opéribus\ninhæréndo, tua semper mereátur protectióne deféndi. Per.\nIADAM PASSIONIS.\nAM\n\nFERIA TERTIA.\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio j. Cap. ;.\nI illo témpore : Ambulábat\n4& Jesus in Galilæam : nog\nenim volébat in Judæam am.\nbuláre, quia quaerébant eum\nJudaei interfícere. Et réliqua.\nHomilía sancti Augustini\nEpíscopi.\n(Tract. 28. in Joann. ab initio.)\nN isto Evangélii capítulo,\nfratres, Dóminus noster Je.\nsus Christus secundum hómi-\n,nem se plurimum commendá.\nvit fídei nostrae. Etenim semper hoc egit dictis et factis\nsuis, ut Deus credátur, et ho.\nmo : Deus, qui nos fecit : homo,\nqui nos quæsívit : Deus cum\nPatre semper, homo nobíscum\nex témpore. Non enim quareret quem fécerat, nisi fíeret\nipse quod fécerat. Verum hoc\nmenientóte, et de córdibus vestris nolíte dimittere : sic esse\nChristum hóminem factum, ut\nnon destiíterit Deus esse.\nLectio ij.\nANENS Deus accépit hóminem, qui fecit hóminem. Quando ergo látuit ut\nhomo, non poténtiam perdidísse putándus est, sed exémplum infirmitáti preebuísse. Ille\nenim, quando vóluit, deténtus\nest; quando vóluit, occísus est.\nSed quóniam futura erant\nmembra ejus, id est, fidéles\nejus, qui non habérent illam\npotestátem,quam habébat ipse\nDeus noster : quod latébat,\nquod se, tamquam ne occiderétur, occultábat; hoc indicabat factura esse membra Sua,\nin quibus utique membris su\nipse erat.\n\n—",
+ "chars": 2562,
+ "word_count": 430,
+ "mean_conf": 89.6,
+ "weak_pct": 6.98,
+ "weak_words": [
+  [
+   67.2,
+   "Afia."
+  ],
+  [
+   12.5,
+   "propitius"
+  ],
+  [
+   54.7,
+   "*"
+  ],
+  [
+   39.8,
+   "Aüz"
+  ],
+  [
+   66.8,
+   "ad."
+  ],
+  [
+   37.4,
+   "aquze"
+  ],
+  [
+   64.9,
+   "quaesumus"
+  ],
+  [
+   10.8,
+   "corporis"
+  ],
+  [
+   24.6,
+   "AM"
+  ],
+  [
+   22.4,
+   "Evangélii"
+  ],
+  [
+   55.2,
+   "I"
+  ],
+  [
+   40.8,
+   "|4&"
+  ],
+  [
+   55.9,
+   "nog"
+  ],
+  [
+   66.3,
+   "|enim"
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   0.0,
+   "Judaei"
+  ],
+  [
+   47.4,
+   "réliqua."
+  ],
+  [
+   64.7,
+   "Joann."
+  ],
+  [
+   46.7,
+   "secündum"
+  ],
+  [
+   67.9,
+   "commendá."
+  ],
+  [
+   64.0,
+   "fídei"
+  ],
+  [
+   58.8,
+   "Deus,"
+  ],
+  [
+   58.8,
+   "qui"
+  ],
+  [
+   48.2,
+   "dimittere"
+  ],
+  [
+   68.3,
+   "destiíterit"
+  ],
+  [
+   19.9,
+   "preebuísse."
+  ],
+  [
+   19.9,
+   "Ille"
+  ],
+  [
+   54.5,
+   "ejus,"
+  ],
+  [
+   0.0,
+   "su"
+  ],
+  [
+   14.1,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

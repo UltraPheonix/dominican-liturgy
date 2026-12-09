@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 197,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "SABBATO AD\n\n Móyses, et Aaron in sacerdótibus ejus : * et Sámuel inter eos, qui ínvocant nomen\n\nejus :\n\nInvocábant Dóminum, etipse\nexaudiébat eos : * in columna\nnubis loquebátur ad eos.\n\nCustodiécbant testimónia\nejus, * et precéptum quod\ndedit illis.\n\nDómine Deus noster tu exaudiébas eos : * Deus tu propitius fuisti eis, et ulcíscens\nin omnes adinv entiónes eórum.\n\nExaltáte Dóminum Deum\nnostrum, * et adoráte in monte\nsancto ejus : * quóniam sanctus Dóminus Deus noster. .\n\nAna. Quia mirabilia fecit Dóminus.\n\nPsalmus 99.\n\nUBILATE Deo omnis terra : *\nservite Dómino in letitia.\nIntroite in conspéctu ejus, *\n\nin exsultatióne.\n\nScitóte quóniam Dóminus\nipse est Deus : * ipse fecit nos,\net non ipsi nos :\n\nPópulus ejus, et oves páscuæ\nejus : * introíte portas ejus in\nconfessióne, * átria ejus in\nhymnis : confitémini illi.\n\nLaudáte nomen ejus : quóniam suávis est Dóminus, $i in\nætérnum misericórdia ejus, *\net usque in generatiónem et\ngeneratiónem véritas ejus.\n\nPsalmus roo.\n\nISERICORDIAM, et judicium * cantábo tibi Dómine :\n\nPsallam, et intélligam in via\nimmaculáta, * quando vénies\nad me.\n\nPerambulábam in innocéntia\nMATUTINUM. III\n\ncordis mei, * in médio domus\nmezae.\n\nNon proponébam ante óculos meos rem injustam : * faciéntes prævaricatiónes odivi.\n\nNon adhzssit mihi cor pravum : * declinántem a me malignum non cognoscébam.\n\nDetrahéntem secréto próximo suo, * hunc persequébar.\n\nSupérbo óculo, et insatiábili\ncorde, * cum hoc non edébam.\n\nOculi mei ad fidéles terrae ut\nsédeant mecum : * ámbulans\nin via immaculáta, hic mihi\nministrábat.\n\nNon habitábit in médio domus mez qui facit supérbiam:*\nqui lóquitur iniqua, non diréxit\nin conspéctu oculórum mceórum.\n\nIn matutíno  interficiébam\nomnes peccatóres terrae : * ut\ndispérderem de civitáte Dómini omnes operántes iniquitátem.\n\nAna. Jubiláte Deo omnis terra.\n\nPsalmus 101.\n\nDomine exáudi oratiónem\nmeam : * et clamor meus\nad te véniat.\n\nNon avértas fáciem tuam a\nme : * in quacumque die tríbulor, inclina ad me aurem\ntuam.\n\nIn quacumque dieinvocávero\nte, * velóciter exáudi me.\n\nQuia defecérunt sicut fumus\ndies mei : * et ossa mea sicut\ncrémium aruérunt.\n\nPercussus sum ut fcenum, et\náruit cor meum : * quia oblitus\nsum comédere panem meum.\n\nA voce gémitus mei * adhæsit os meum carni meæ.",
+ "chars": 2252,
+ "word_count": 396,
+ "mean_conf": 90.37,
+ "weak_pct": 5.56,
+ "weak_words": [
+  [
+   30.7,
+   " Móyses,"
+  ],
+  [
+   50.5,
+   "exaudiébat"
+  ],
+  [
+   50.2,
+   "Custodiécbant"
+  ],
+  [
+   46.1,
+   "pitius"
+  ],
+  [
+   66.8,
+   "."
+  ],
+  [
+   45.0,
+   "UBILATE"
+  ],
+  [
+   56.9,
+   "servite"
+  ],
+  [
+   0.0,
+   "letitia."
+  ],
+  [
+   17.3,
+   "Introite"
+  ],
+  [
+   62.3,
+   "páscuze"
+  ],
+  [
+   0.0,
+   "eetérnum"
+  ],
+  [
+   60.8,
+   "adhzssit"
+  ],
+  [
+   59.7,
+   "insatiábili"
+  ],
+  [
+   57.6,
+   "ministrábat."
+  ],
+  [
+   57.4,
+   "supérbiam:*"
+  ],
+  [
+   67.1,
+   "iniqua,"
+  ],
+  [
+   59.2,
+   "mceó-"
+  ],
+  [
+   62.2,
+   " interficiébam"
+  ],
+  [
+   64.5,
+   "Ana."
+  ],
+  [
+   0.0,
+   "101."
+  ],
+  [
+   0.0,
+   "inclina"
+  ],
+  [
+   1.1,
+   "oblitus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

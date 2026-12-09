@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 454,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "368 INFRA HEBDOM.\n\nOratio.\n\nRECES nostras, quaesumus\nP Dómine, cleménter exáudi;\net contra cuncta nobis adversántia déxteram tuae majestátis exténde. Per.\n\nAd Magnificat Ana. Sicut\nfuit Jonas in ventre ceti tribus\ndiébus et tribus nóctibus, ita\nerit Fílius hóminis in corde\nterrae. Oratio.\n\nENTES nostras, quaesumus\nM Dómine, lumine tuæ claritátis illustra; ut vidére possímus quæ agénda sunt, et quie\nrecta sunt ágere valeámus. Per.\n\nFERIA QUINTA.\nLéctio sancti Evangélii\nsecundum Matthæum.\nLectio j. Cap. 15.\nne illo témpore : Egréssus Jesus secéssit in partes Tyri,\net Sidónis, Et réliqua.\nHomilía sancti Hierónymi\nPresbyteri.\n(Lib. 2. Comm. in c. 15. Matth.)\nCRIEIS et Pharisæis calumniatóribus derelíctis, transgréditur in partes Tyri et Sidónis, ut Tyrios Sidoniósque\ncuráret. Mulier autem Chanancea egréditur de fínibus prístinis, ut clamans filiæ ímpetret sanitátem. Obsérva quod\nin quintodécimo loco fília Chananzze sanétur. Miserére mei\nDómine fili David. Inde novit\nvocáre filium — David, quia\negréssa jam fuerat de fínibus\nsuis, et errórem Tyriórum ac\nSidoniórum, loci ac fídei commutatióné dimiserat.\nLectio ij.\nILIA mca male a dæmónio\nvexátur. Ego fíliam Chananaxe puto ánimas esse creIl. QUADRAGESIM/E,\n\ndéntium, quæ male 4 dzemp.\n\nnio vexabántur, Ignorántes\n\nCreatórem, et adorántes lápi.\ndem. Qui non respóndit ej ver.\nbum. Non de supérbia Phari.\nsáica, nec de Scribárum super.\ncilio : sed ne ipse Senténti\nsuæ viderétur esse contrárius\nper quam jusserat : In. viam\nGéntium ne abiéritis, et in civi.\ntátes Samaritanórum ne intra.\nvéritis.\n\nLectio iij.\n\nOLEBAT enim occasiónem\ncalumniatóribusdare:per.\nfectámque salutem Géntium\n\nPassióniscet Resurrectiónistém.\npori reservábat. Et accedéntes\ndiscipuli ejus rogábant eum dicéntes: Dimítte eam : quia clamat post nos. Discipuli illo adhuc témpore mystéria Dómini\nnescióntes, vel misericórdia\ncommóti,rogábant pro Chananæa mulíere,quam alter Evangelista Syrophoeníssam appéllat.\n\nAd Benedictus Ana. Egrés.\nsus Jesus secéssit in partes\nTyri, et Sidónis : et ecce mulier Chananæa a fínibus illis\negréssa clamábat dicens : Miserére mei fili David.\n\nOratio. 4\nEVOTIONEM pópuli tul,\nquaesumus Dómine, beni-\n\ngnus inténde : ut qui per abstinéntiam macerántur in córpore, per fructum boni óperis\nreficiántur in mente. Per.\n\nAd Magnificat Ana. O mulier, magna est fides tua : fiat\ntibi sicut petísti. Oratio.\n\nA, quæsumus Dómine, pó-\n\npulis christiánis et qu&\nprofiténtur agnóscere; et c&-\nléste munus diligere, quod frequéntant. Per.",
+ "chars": 2489,
+ "word_count": 395,
+ "mean_conf": 88.49,
+ "weak_pct": 9.37,
+ "weak_words": [
+  [
+   1.2,
+   "quaesumus"
+  ],
+  [
+   10.6,
+   "terrae."
+  ],
+  [
+   42.8,
+   "tuze"
+  ],
+  [
+   62.0,
+   "quz"
+  ],
+  [
+   36.3,
+   "quie"
+  ],
+  [
+   49.8,
+   "ne"
+  ],
+  [
+   53.0,
+   "ncea"
+  ],
+  [
+   56.8,
+   "nanzze"
+  ],
+  [
+   62.5,
+   "—"
+  ],
+  [
+   8.3,
+   "dimiserat."
+  ],
+  [
+   10.7,
+   "dzemónio"
+  ],
+  [
+   69.6,
+   "Il."
+  ],
+  [
+   31.8,
+   "QUADRAGESIM/E,"
+  ],
+  [
+   65.3,
+   "quae"
+  ],
+  [
+   51.7,
+   "dzemp."
+  ],
+  [
+   49.9,
+   "nio"
+  ],
+  [
+   66.5,
+   "Ignorántes"
+  ],
+  [
+   29.3,
+   "ver."
+  ],
+  [
+   7.9,
+   "Senténti"
+  ],
+  [
+   62.1,
+   "contrárius"
+  ],
+  [
+   63.0,
+   "In."
+  ],
+  [
+   61.9,
+   "intra."
+  ],
+  [
+   37.5,
+   "Passióniscet"
+  ],
+  [
+   56.3,
+   "reservábat."
+  ],
+  [
+   59.7,
+   "Discipuli"
+  ],
+  [
+   60.6,
+   "Syrophoeníssam"
+  ],
+  [
+   37.6,
+   "appél-"
+  ],
+  [
+   48.5,
+   "Egrés."
+  ],
+  [
+   11.9,
+   "mü-"
+  ],
+  [
+   58.3,
+   "4"
+  ],
+  [
+   65.1,
+   "pópuli"
+  ],
+  [
+   68.0,
+   "tul,"
+  ],
+  [
+   29.6,
+   "Per."
+  ],
+  [
+   67.6,
+   "qu&"
+  ],
+  [
+   61.1,
+   "c&-"
+  ],
+  [
+   61.2,
+   "diligere,"
+  ],
+  [
+   63.3,
+   "——"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

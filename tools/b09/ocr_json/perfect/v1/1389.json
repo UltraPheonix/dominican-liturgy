@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1389,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "COMMUNE UNIUS CONFES\n\nT 4 , .\nHomilía sancti Joánnis\nChrysóstomi.\n\n(Hom. 39. in Matth.)\nvop hic, Confiteor, dixit, |i\nidem valet quod Grátias\nago. Grátias, inquit, tibi ago,\nquóniam à prudéntibus, et|\nsapiéntibus hæc .celásti.. An\nigitur perditióne illórum gaudére ipsum dicémus, et quóniam illi hæc non didicére?\nMínime. Non ergo quia sapiéntes non cognovérunt, gaudet: sed quia párvuli percepérunt, laetátur. Ita et Paulus\ndicit : Grátias ago Deo meo,\nuóniam fuistis servi peccáti :\nobedistis autem ex corde in\nquam tráditi estis formam doctríinae. Non ergo Paulus proptérea gaudet, quia erant servi peccáti; sed quia, cum *ssent hujusmodi, veritátis cultóres facti sunt.\nLectio viij.\nD'EpiNuss autem hic Scribas et Pharisæos appéllat: quibus verbis alacrióres\nreddit discípulos : cum intélligant illa se piscatóres esse\nconsecutos, a quibus illi summi, ut videbántur, viri excidérunt. Cum autem Sapiéntes\ndíxerit : non illam veram laudábilem sapiéntiam intélligit :\nsed hanc, quæ saeculári doctrína præstátur. Idcirco étiam\nnon dixit, Stultis revelásti, sed\nPárvulis : quasi non formátis\nadhuc, sed simplicibus.\nLectio ix.\nTA Osténdit non indigne\nillos, sed jure his rebus fuisse\nprivátos : ac per ómnia nos\ndocet flatum supérbiæ omníno\nesse fugiéndum, ac simplicitátem æmulándam. Quod Pau-\n'SSORIS NON PON'TIFICIS. — 83*\n\nlus amplióribus verbis scribit,\ndicens : Si quis in vobis vidétur in hoc sæculo sápiens esse,\nis fiat stultus, ut sápiens efficiátur : sic enim grátia Dei\nmonstrátur. Cur vero grátias\nagit Patri, cum ipse illud fécerit? Sicut orat et intercédit\npro nobis ad Deum, magnam\nerga nos declárans caritátem,\nsic étiam et hoc ex caritàátis\nfervóre péragit.\n\n* Aliud Evangelium.\nLéctio sancti Evangélii\nsecundum Lucam.\nLectio vij. Cap. 12.\n\nN illo témpore : Dixit Jesus\nI discípulis suis : Sint lumbi\nvestri praecincti, et lucérnae\nardéntes in mánibus vestris,\net vos similes hominibus exspectántibus dóminum, suum\nquando revertátur a nuptiis.\nEt réliqua.\nHomilía sancti Gregórii Papae.\n(Homil. 15. in Evang.)\nANcTI Evangélii, fratres\ncarissimi, apérta vobis est\nIéctio recitáta : sed ne alíquibus ipsa ejus planities alta\nfortásse videátur, eam sub brevitáte transcurrimus : quátenus ejus expositio ita nesciéntibus fiat cógnita, ut tamen\nsciéntibus non sit onerósa.\nLumbórum nómine luxuria\ndesignátur, cum Dóminus di-\ncit, Sint lumbi vestr! pracincti. Lumbos enim praecingtmus, cum carnis luxuriam per\ncontinéntiam coarctamus.\nLectio viij.\n;| CEP quia minus est mala non\n) ágere, nisi ctiam quisque\n-|studeat et bonis opéribus In-\n.Isudáre, prótinus ádditur :",
+ "chars": 2578,
+ "word_count": 425,
+ "mean_conf": 89.63,
+ "weak_pct": 7.29,
+ "weak_words": [
+  [
+   29.0,
+   "T"
+  ],
+  [
+   57.2,
+   "4"
+  ],
+  [
+   60.8,
+   ","
+  ],
+  [
+   63.2,
+   "Joánnis"
+  ],
+  [
+   65.7,
+   "ago."
+  ],
+  [
+   56.3,
+   "Grátias,"
+  ],
+  [
+   46.0,
+   ".celásti.."
+  ],
+  [
+   8.5,
+   "fuistis"
+  ],
+  [
+   69.3,
+   "ctríinae."
+  ],
+  [
+   38.7,
+   "€s-"
+  ],
+  [
+   0.0,
+   "D'EpiNuss"
+  ],
+  [
+   54.8,
+   "Phariszos"
+  ],
+  [
+   38.4,
+   "saeculári"
+  ],
+  [
+   53.4,
+   "Osténdit"
+  ],
+  [
+   66.0,
+   "indigne"
+  ],
+  [
+   53.3,
+   "supérbize"
+  ],
+  [
+   42.5,
+   "'SSORIS"
+  ],
+  [
+   28.1,
+   "PON'TIFICIS."
+  ],
+  [
+   34.1,
+   "—"
+  ],
+  [
+   48.6,
+   "83*"
+  ],
+  [
+   46.7,
+   "caritàátis"
+  ],
+  [
+   63.9,
+   "Evangélii"
+  ],
+  [
+   63.6,
+   "et"
+  ],
+  [
+   51.9,
+   "ANcTI"
+  ],
+  [
+   46.4,
+   "Iéctio"
+  ],
+  [
+   11.9,
+   "||cit,"
+  ],
+  [
+   65.7,
+   "vestr!"
+  ],
+  [
+   66.1,
+   "CEP"
+  ],
+  [
+   67.2,
+   "ctiam"
+  ],
+  [
+   40.7,
+   "In-"
+  ],
+  [
+   4.0,
+   ".Isudáre,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 183,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "FERIA QUINTA\n\npro níhilo habéntur, eórum anni erunt.\n\nMane sicut herba tránseat, *\nmane flóreat, et tránseat : *\nvéspere décidat, induret et\naréscat.\n\nuia defécimus in ira tua, *\net in furóre tuo turbáti sumus.\n\nPosuísti iniquitátes nostras in\nconspéctu tuo : * sceculum nostrum in illuminatióne vultus\ntui.\n\nQuóniam omnes dies nostri\ndefecérunt : * et in ira tua defécimus.\n\nAnni nostri sicut aránea meditabuntur : * dies annórum\nnostrórum in ipsis, septuaginta\nanni.\n\nSi autem in potentátibus,\noctogínta anni : * et ámplius\neórum, labor et dolor.\n\nuóniam supervénit mansuetudo : * et corripiémur.\n\nQuis novit potestàtem ire\ntuæ :* et prae timóre tuo iram\ntuam dinumeráre?\n\nDéxteram tuam sic notam\nfac : * et eruditos corde in sapiéntia.\n\nConvértere Dómine (usquequo? * et deprecábilis esto super servos tuos.\n\nRepléti sumus mane misericórdia tua : * et exsultávimus,\net delectáti sumus ómnibus diébus nostris.\n\nLaetáti sumus pro diébus, quibus nos humiliásti : * annis,\nquibus vidimus mala.\n\n,Réspice in servos tuos, et in\nópera tua : * et dirige filios\neórum.\n\nEt sit splendor Dómini Dei\nnostri super nos, et ópera mánuum nostrárum dirige super\nnos :* et opus mánuum nostrárum dírige.\n\nPRAÁD. — 4\n\nAna ij. Dómine refugium factus es nobis.\n\nPsalmus 62. Deus Deus meus.\net Psalmus 66. Deus misereátur nostri., pag.82. et pag. 85.\nAna iij In matutínis Dó-\n\nmine meditábor in te.\n\nCanticum Moysis. Exodi 15.\n\nQs Dómino : glorióse enim magnificátus est, *\nequum et ascensórem dejécit\nin mare.\n\nFortituido mea, et laus mea\nDóminus, * et factus est mihi in\nsalutem :\n\nIste Deus meus, et glorificábo\neum : * Deus patris mei, et\nexaltábo eum.\n\nDóminus quasi vir pugnátor,\nOmnípotens nomen ejus.* Currus Pharaónis et exércitum\nejus projécit in mare :\n\nElécti príncipes ejus submérsi\nsunt in Mari rubro. * Abyssi\noperuérunt eos, * descendérunt\nin profundum quasi lapis.\n\nDéxtera tua Dómine magnificáta est in fortitudine :$ déxtera tua Dómine percussit inimícum. * Et in multitudine\nglóriae tuæ deposuísti adversários tuos :\n\nMisísti iram tuam, quæ devorávit eossicut stípulam. * Et in\nspíritu furóris tui congregata\nsunt aquæ : .\n\nStetit unda fluens, *congregatæ sunt abyssi in médio mari.\n\nDixit inimicus : Pérsequar et\ncomprehéndam, * dívidam spolia, * implébitur ánima mea :\n\nEvaginábo gládium meum, *\ninterfíciet eos manus mea.\n\nFlavit spíritus tuus, et opéruit\neos mare : * submérsi sunt\nquasi plumbum in aquis veheméntibus.",
+ "chars": 2422,
+ "word_count": 426,
+ "mean_conf": 91.04,
+ "weak_pct": 5.63,
+ "weak_words": [
+  [
+   66.8,
+   "sceculum"
+  ],
+  [
+   41.2,
+   "potestàtem"
+  ],
+  [
+   28.1,
+   "ire"
+  ],
+  [
+   49.2,
+   "tuze"
+  ],
+  [
+   49.1,
+   "prae"
+  ],
+  [
+   40.1,
+   "eruditos"
+  ],
+  [
+   14.7,
+   "(üsque-"
+  ],
+  [
+   21.4,
+   "vidimus"
+  ],
+  [
+   59.2,
+   ",Réspice"
+  ],
+  [
+   38.4,
+   "dirige"
+  ],
+  [
+   58.1,
+   ":*"
+  ],
+  [
+   50.8,
+   "dírige."
+  ],
+  [
+   35.3,
+   "PRAÁD."
+  ],
+  [
+   28.9,
+   "matutínis"
+  ],
+  [
+   67.5,
+   "meditábor"
+  ],
+  [
+   53.1,
+   "Qs"
+  ],
+  [
+   48.8,
+   "Fortitüido"
+  ],
+  [
+   49.3,
+   "€"
+  ],
+  [
+   69.7,
+   ":$"
+  ],
+  [
+   34.8,
+   "congregata"
+  ],
+  [
+   53.5,
+   "aquze"
+  ],
+  [
+   67.1,
+   "*congrega-"
+  ],
+  [
+   67.8,
+   "spo-"
+  ],
+  [
+   47.3,
+   "mea."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 795,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "Ó—RÓR———\nDIE XXI. AUGUSTI. S.\n\nLectio vj.\n\nULTA Scripsit, in quibus\nM appáret eum  doctrína\npótius divinitus trádita quam\nlabóre comparáta instructum\nfuisse. Exorátus a máximis\n\nrincíipibus de eórum componéndis controvérsiis et de ecclesiásticis rebus constituéndis,\nsæpius in Itáliam venit. Innocéntium item Secundum Pontíicem Máximum in confutándo schismate Petri Leónis, cum\napud imperatórem et Henricum Anglia regem, tum in\nconcílio Pisis coácto egrégie\nadjuvit, Dénique sexaginta et\ntres annos natus, obdormivit\nin Dómino : ac miráculis illustris,ab Alexándro Tértio Papa\ninter Sanctos relátus est. Pius\nvero Octávus Póntifex Máximus, ex sacrórum Rítuum Congregatiónis consilio, sanctum\nBernárdum universális Ecclésie Doctórem declarávit et\nconfirmávit; nec non Missam\net Officium de Doctóribus ab\nómnibus recitári jussit, atque\nIndulgéntias plenárias quotánnis in. perpétuum Ordinis\nCisterciénsium  ecclésias visitántibus die hujus Sancti festo\nconcéssit.\n\nIN HI. NOCTURNO.\n\nHomilia in Evangelium Vos\nestis sal terræ. de Communi\nunius Doctoris, pag. $o*.\n\nDIE XXI. AUGUSTI.\n\nS. JOANNE FRANCISC;E\nFREMIOT DE CHANTAL\nVIDUJAE,\n\nDUPLEX. : / Oratio.\nOmnipotens et miséricors\nDeus, qui beátam Joán-\n\nDam Franciscam, tuo amóre\nJOANNE FRANCISCA. 713\n\nsuccénsam, admirabili spiritus\nfortitudine per omnes vitae\nsémitas in via perfectiónis donásti, quique per illam illustráre Ecclésiam tuam nova\nprole voluisti : ejus méritis et\nprécibus concéde ut qui infirmitátis nostrae cónscit de tua\nvirtute  confídimus,  cæléstis\ngrátiæ;: auxilio cuncta nobis\nadversántia vincámus. Per.\n\nIN II. NOCTURNO,\nLectio iv.\n\nOANNA Francísca Fremiot\n\nde Chantal, Divióne in Burgundia clarissimis orta natálibus, ab ineunte ætáte exímiae\nsanctitátis non obscuras édidit significatiónes. Eam enim\nvix quinquénnem,  nóbilem\nquemdam Calvinistam sólida\nsuper ætátem argumentatióne\nperstrinxisse ferunt, collatumque ab eo munusculum flammis illico tradidisse in hæc\nverba : En quómodo herétici\napud ínferos comburéntur, qui\nloquénti Christo fidem detréctant. Matre orbáta, Deíparæ\nVirginis tutélze se commendávit, et fámulam, quæ ad mundi amórem eam alliciébat, ab\nse rejécit. Nihil puerile jin móribus éxprimens, a seculi\ndeliciis abhórrens, martyriumque anhélans, religióni ac pietàáti impénse studébat. Baróni\nde Chantal nuptui patre trádita, virtutibus ómnibus excoléndis óperam dedit, liberos,\nfámulos aliósque sibi subjéctos, in [dei doctrina bonisque\nmóribus imbuere sátagens.\nProfusa liberalitáte páuperum\ninópiam sublevábat,annónadivínitus non raro multiplicáta :",
+ "chars": 2544,
+ "word_count": 373,
+ "mean_conf": 87.18,
+ "weak_pct": 8.58,
+ "weak_words": [
+  [
+   0.0,
+   "Ó—RÓR———"
+  ],
+  [
+   62.0,
+   "S."
+  ],
+  [
+   41.5,
+   "fuisse."
+  ],
+  [
+   45.1,
+   "máximis"
+  ],
+  [
+   68.5,
+   "rincíipibus"
+  ],
+  [
+   68.0,
+   "seepius"
+  ],
+  [
+   46.0,
+   "schismate"
+  ],
+  [
+   44.4,
+   "sexaginta"
+  ],
+  [
+   22.0,
+   "ac"
+  ],
+  [
+   54.2,
+   "Máxi-"
+  ],
+  [
+   39.6,
+   " ecclésias"
+  ],
+  [
+   42.3,
+   "concéssit."
+  ],
+  [
+   0.0,
+   "terree."
+  ],
+  [
+   0.0,
+   "JOANNE"
+  ],
+  [
+   8.5,
+   "FRANCISC;E"
+  ],
+  [
+   32.5,
+   "VIDUJAE,"
+  ],
+  [
+   32.1,
+   ":"
+  ],
+  [
+   0.0,
+   "/"
+  ],
+  [
+   46.9,
+   "Joán-"
+  ],
+  [
+   0.0,
+   "JOANNE"
+  ],
+  [
+   60.8,
+   " confídimus,"
+  ],
+  [
+   33.7,
+   " czeléstis"
+  ],
+  [
+   14.4,
+   "grátiz;:"
+  ],
+  [
+   67.0,
+   "Lectio"
+  ],
+  [
+   60.0,
+   "Calvinistam"
+  ],
+  [
+   62.0,
+   "collatüm-"
+  ],
+  [
+   39.5,
+   "herétici"
+  ],
+  [
+   66.8,
+   "martyriüm-"
+  ],
+  [
+   39.4,
+   "tàáti"
+  ],
+  [
+   0.0,
+   "[dei"
+  ],
+  [
+   59.7,
+   "móribus"
+  ],
+  [
+   39.7,
+   "Profusa"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.6
+}

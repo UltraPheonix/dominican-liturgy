@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 428,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "346 DOMINICA XIV. POST\n\nálii vero et facta miráti, et intellécta assecuti. Tales nos in\nschola Christi esse debémus.\n\nAd Benedictus Ana. [bat Jesus in civitátem, quæ vocátur\nNaim : et ecce defunctus efferebátur filius unicus matris suæ.\n\nOratio.\nEcclesiam tuam Dómine\nmiserátio continuáta mundet et muniat : et quia sine te\nnon potest salva consistere,\ntuo semper munere gubernétur. Per.\n\nAd Magnificat Aba. Accépit\nautem omnes timor : et magnificábant Deum dicéntes : Quia\nprophéta magnus surréxit in\nnobis : et quia Deus visitávit\nplebem suam.\n\nDOMINICA XIV.\nPOST OCTAVAM TRINITATIS.\n\nOratio.\n\nUA nos, quaesumus Dómine, grátia semper et prævéniat, et sequátur; ac bonis\nopéribus jugiter præstet esse\ninténtos. Per.\nIN II. NOCTURNO\nDe Epistola prima beáti Pauli\nApóstoli ad Thessalonicénses.\nLectio iv. Cap. 2.\nMORES enim estis fratres\nlabóris nostri, et fatigatiónis : nocte ac die operántes,\nne quem vestrum gravarémus,\npraedicávimus in vobis Evangélium Dei. Vos testes estis,\net Deus, quam sancte, et juste,\net sine queréla, vobis, qui credidistis, fuimus : sicut scitis,\nquáliter unumquémque  vestrum (sicut pater fílios suos)deprecántes vos, et consolántes,\ntestificáti sumus, ut ambularéOCTAVAM TRINITATIS,\n\nEE\ntis digne Deo, qui vocávit vos\nin suum regnum, et glóriam.\n\nLectio v.\n\nDEO et nos grátias Ágimus\nDeo sine intermissióne\nquóniam cum accepissétis a\nnobis verbum audítus Dei, ac.\ncepístis illud, non ut verbum\nhóminurn, sed (sicut est vere)\nverbum Dei, qui operátur in\nvobis, qui credidistis. Vos enim\nimitatóres facti estis, fratres,\necclesiárum Dei, quæ sunt in\nJudaea in Christo Jesu : quia\ncadem passi estis et vos a contribulibus vestris, sicut et ipsi\na Jud:æis : qui et Dóminum\noccidérunt Jesum, et prophétas, et nos persecuti sunt, et\n\nDeo non placent.\nLectio vj.\n0S autem, fratres, desoláti\na vobis ad tempus horæ,\naspéctu, non corde, abundántius festinávimus fáciem vestram vidére cum multo desidério : quóniam voluimus venire\nad vos: ego quidem Paulus,\net semel, et iterum, sed impedivit nos Sátanas. Quie est\nenim noslra spes, aut gáudium, aut coróna glóriæ? Nonne vos ante Dóminum nostrum\nJesum Christum estis in ad-\nvéntu ejus? Vos enim Est\nglória nostra et gáudium.\n\nIN III. NOCTURNO.\nLéctio sancti Evangelii\nsecundum Lucam.\nLectio vij. Cap. 14.\n\nN illo S pere ; Cum intra\nret Jesus in domum cujus\ndam principis Pharisaeórum\nsábbato manducáre panem, et\nlipsi observábant eum, Et ecce\nhomo quidam hydrópicus erat\n\nante illum. Et réliqua.\n\na mnc",
+ "chars": 2473,
+ "word_count": 415,
+ "mean_conf": 88.82,
+ "weak_pct": 8.67,
+ "weak_words": [
+  [
+   59.1,
+   "Afia."
+  ],
+  [
+   48.0,
+   ":"
+  ],
+  [
+   22.6,
+   "et"
+  ],
+  [
+   22.6,
+   "ecce"
+  ],
+  [
+   21.8,
+   "ünicus"
+  ],
+  [
+   17.1,
+   "consistere,"
+  ],
+  [
+   55.4,
+   "Aba."
+  ],
+  [
+   13.0,
+   "ficábant"
+  ],
+  [
+   53.8,
+   "quaesumus"
+  ],
+  [
+   59.6,
+   "inténtos."
+  ],
+  [
+   48.0,
+   "Epistola"
+  ],
+  [
+   15.0,
+   "Apóstoli"
+  ],
+  [
+   46.7,
+   "praedicávimus"
+  ],
+  [
+   37.0,
+   "EE"
+  ],
+  [
+   57.2,
+   "Ágimus"
+  ],
+  [
+   47.0,
+   "hóminurn,"
+  ],
+  [
+   0.0,
+   "Judaea"
+  ],
+  [
+   15.5,
+   "cadem"
+  ],
+  [
+   23.6,
+   "Jud:zeis"
+  ],
+  [
+   67.5,
+   "prophé-"
+  ],
+  [
+   43.0,
+   "desoláti"
+  ],
+  [
+   68.0,
+   "vos:"
+  ],
+  [
+   67.4,
+   "impe-"
+  ],
+  [
+   61.3,
+   "Quie"
+  ],
+  [
+   25.7,
+   "gáu-"
+  ],
+  [
+   48.3,
+   "Est"
+  ],
+  [
+   22.5,
+   "Evangelii"
+  ],
+  [
+   26.1,
+   "S"
+  ],
+  [
+   28.7,
+   "pere"
+  ],
+  [
+   36.6,
+   "intra"
+  ],
+  [
+   35.7,
+   "Pharisaeórum"
+  ],
+  [
+   67.2,
+   "lipsi"
+  ],
+  [
+   43.6,
+   "|"
+  ],
+  [
+   43.6,
+   "homo"
+  ],
+  [
+   17.5,
+   "a"
+  ],
+  [
+   15.6,
+   "mnc"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.52
+}

@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1347,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "COMMUNE UNIUS MA\n\n— —————\n\ngnum decórem impónes super\n\neum. — In sæculum sæculi.\nLectio iij.\n\nT nunc ecce ego scio quia\n\námplius non vidébitis fáciem meam vos omnes, per\nquos transívi praedicans regnum Dei. Quaprópter contéstor vos hodiérna die, quia\nmundus sum a sánguine ómnium. Non enim subterfugi,\nquóminus annuntiárem omne\nconsilium Dei vobis. Atténdite\nvobis, et univérso gregi, in quo\nvos Spiritus sanctus pósuit\nEpíscopos régere Ecclésiam\nDei, quam acquisivit sánguine\nsuo.\n\n. ijj. Glória et honóre coronásti eum Dómine, et constituísti eum superópera mánuum\ntuárum : * Omnia subjecíisti\nsub pédibus ejus. V. Quóniam\nelevata est magnificéntia tua\nsuper cælos Deus. — Omnia\nsubjecísti. Glória. Omnia subjecisti.\n\nIN II. NOCTURNO.\nPsalmus 4.\nUM invocárem exaudivit\nme Deus justítiae meæ : *\nin tribulatióne dilatásti mihi.\n\nMiserére mei, * et exáudi\noratiónem meam.\n\nFilii hóminum usquequo gravi corde? * ut quid diligitis\nvanitátem, et quaeritis mendácium ?\n\nEt scitóte quóniam mirificávit Dóminus sanctum suum : *\nDóminus exáudiet me cum clamávero ad eum. /\n\nIrascímini, et nolite peccare : * quæ dícitis in córdibus\nvestris, in cubilibus vestris\ncompungimini.\n\nSacrificáte sacrifícium justí-\n\n—\n\n(RTYRIS PONTIFICIS. 41*\n\ntiæ, * et speráte in Dómino : *\nmulti dicunt : Quis osténdit\nnobis bona?\n\nSignátum est super nos lumen\nvultus tui Dómine : * dedísti\nlaetitiam in corde meo.\n\nA fructu fruménti, vini, et\nólei sui * multiplicáti sunt.\n\nIn pace in idipsum * dórmiam, et requiéscam :\n\nQuóniam tu Dómine singuláriter in spe * constituisti me.\n\nAna. Filii hóminum scitóte\nquia Dóminus sanctum suum\nmirificávit.\nPsalmus 5.\nERLI'A mca àáuribus pércipe\nDómine, * intéllige clamórem meum.\n\nInténde voci oratiónis meae,*\nrex meus et Deus meus.\n\nQuóniam ad te orábo : * Dómine mane exáudies vocem\nmeam.\n\nMane astábo tibi et vidébo : *\nquóniam non Deus volens iniquitátem tu es.\n\nNeque habitábit juxta te malígnus : * neque permanébunt\ninjusti ante óculos tuos.\n\nOdísti omnes, qui operántur\niniquitátem : * perdes omnes,\nqui loquuntur mendácium.\n\nVirum sánguinum et dolósum abominábitur Dóminus : *\nego autem in multitudine misericórdiæ tuæ.\n\nIntroibo in domum tuam : *\nadorábo ad templum sanctum\ntuum in timóre tuo.\n\nDómine deduc me in justítia\ntua : * propter inimícos meos\ndírige in conspéctu tuo viam\nmeam. ,\n\nQuóniam non est in ore eórum véritas : * cor eórum va-\n\nnum est.",
+ "chars": 2378,
+ "word_count": 407,
+ "mean_conf": 90.1,
+ "weak_pct": 6.39,
+ "weak_words": [
+  [
+   20.5,
+   "—"
+  ],
+  [
+   9.4,
+   "—————"
+  ],
+  [
+   69.4,
+   "eum."
+  ],
+  [
+   69.1,
+   "seeculum"
+  ],
+  [
+   67.0,
+   "szeculi."
+  ],
+  [
+   65.4,
+   "praedicans"
+  ],
+  [
+   54.6,
+   "tuísti"
+  ],
+  [
+   66.3,
+   "subjecíisti"
+  ],
+  [
+   44.5,
+   "elevata"
+  ],
+  [
+   48.1,
+   "usquequo"
+  ],
+  [
+   28.8,
+   "/"
+  ],
+  [
+   46.3,
+   "quae"
+  ],
+  [
+   17.6,
+   "cubilibus"
+  ],
+  [
+   51.4,
+   "Sacrificáte"
+  ],
+  [
+   29.6,
+   "(RTYRIS"
+  ],
+  [
+   46.4,
+   ":"
+  ],
+  [
+   46.4,
+   "*"
+  ],
+  [
+   22.9,
+   "laetitiam"
+  ],
+  [
+   42.6,
+   "ERLI'A"
+  ],
+  [
+   22.4,
+   "àáuribus"
+  ],
+  [
+   60.1,
+   ":"
+  ],
+  [
+   60.1,
+   "*"
+  ],
+  [
+   52.9,
+   "Odísti"
+  ],
+  [
+   67.4,
+   "abominábitur"
+  ],
+  [
+   38.9,
+   "sericórdize"
+  ],
+  [
+   50.4,
+   "Introibo"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

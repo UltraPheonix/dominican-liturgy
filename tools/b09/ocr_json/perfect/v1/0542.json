@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 542,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "456 FERIA VI. IN\n\nIn me transiérunt iræ tuæ : *\net terróres tui conturbavérunt\nme.\n\nCircumdedérunt me sicut\naqua tota die : * circumdedérunt me simul.\n\nElongásti a me amícum, et\npróximum : * et notos meos a\nmiséria.,\n\nAna. Longe fecísti notos\nmeos a me : tráditus sum, et\nnon egrediébar.\n\nPsalmus 93.\n\nDeus ultiónum Dóminus : *\nDeus ultiónum libere egit.\nExaltáre qui judicas terram : * redde retributiónem\nsupérbis.\nUsquequo peccatóres Dómine : * usquequo peccatóres\ngloriabuntur :\n\nEffabuntur, et loquéntur iniquitátem : * loquéntur omnes,\nqui operántur injustítiam?\n\nPópulum tuum Dómine humiliavérunt : * et hereditátem\ntuam vexavérunt.\n\nViduam, et ádvenam interfecérunt : * et pupillos occidérunt.\n\nEt dixérunt : Non vidébit\nDóminus, * nec intélliget Deus\nJacob.\n\nIntellígite insipiéntes in pópulo : * et stulti aliquándo\nsapite,\n\nQui plantávit aurem, non\náudiet ? * aut qui finxit óculum,\nnon considerat ?\n\nQui córripit gentes, non árguet : * qui docet hóminem\nsciéntiam ?\n\nDóminus scit cogitatiónes hóminum, * quóniam vanæ sunt.\n\nBeátus homo, quem tu erudieris Dómine : * et de lege\ntua docueris eum.\n———ÓÁÓA\nPARASCEVE.\n\nUt mítiges ei a diébus malis\ndonec fodiátur peccatóri fóvea\n\nQuia non repéllet Dóminy;\nplebem suam : * et herediti.\ntem suam non derelínquet.\n\nQuoadusque justítia conver.\ntátur in judícium : * et qj\njuxta illam omnes qui recto\nsunt corde.\n\nQuis consurget mihi advérsus\nmalignántes? * aut quis stabit\nmecum  advérsus Ooperántes\niniquitátem ?\n\nNisi quia Dóminus adjàvit\nme : * paulo minus habitasset\nin inférno ánima mea.\n\n51 dicébam : Motus est pes\nmeus : * misericórdia tua Dómine adjuvábat me.\nSecundum multitudinem dolórum meórum in corde meo :*\nconsolatiónes tuæ laetificavérunt ánimam meam.\n\nNumquid adhæret tibi sedes\niniquitátis : * qui fingis labórem in præcépto?\n\nCaptábunt in ánimam justi : *\net sánguinem innocéutem con-\n\n demnábunt.\n\n. Et factus est mihi Dóminus\nin refugium : * et Deus meus\nin adjutórium spei meæ.\n\nEt reddet illis iniquitatem\nipsórum :* et in malítia eórum\ndispérdet eos : * dispérdet illos\nDóminus Deus noster.\n\nAna, Captábunt in ánimam\njusti : et sánguinem innocéntem condemnábunt.\n\nY.Locuti sunt advérsum me\nlingua dolósa. HS Et sermóntbus ódii circumdedérunt me.\n\nPater noster. secreto.\n\nSermo sancti Leónis PapzLectio vij. (Serm. $.)\nXCESSIT quidem Piláti culpam fácinus Judæórum,\n- —Ó————",
+ "chars": 2351,
+ "word_count": 399,
+ "mean_conf": 88.87,
+ "weak_pct": 8.27,
+ "weak_words": [
+  [
+   67.9,
+   ":"
+  ],
+  [
+   67.9,
+   "*"
+  ],
+  [
+   35.3,
+   "miséria.,"
+  ],
+  [
+   34.9,
+   "libere"
+  ],
+  [
+   66.7,
+   "gloriabüntur"
+  ],
+  [
+   58.4,
+   "Intellígite"
+  ],
+  [
+   57.6,
+   "sapite,"
+  ],
+  [
+   53.0,
+   "áudiet"
+  ],
+  [
+   53.0,
+   "?"
+  ],
+  [
+   2.2,
+   "———ÓÁÓA"
+  ],
+  [
+   61.8,
+   "mítiges"
+  ],
+  [
+   67.9,
+   "ei"
+  ],
+  [
+   32.5,
+   "malis"
+  ],
+  [
+   9.9,
+   "Dóminy;"
+  ],
+  [
+   9.5,
+   "herediti."
+  ],
+  [
+   59.7,
+   "derelínquet."
+  ],
+  [
+   50.1,
+   "qj"
+  ],
+  [
+   34.9,
+   "Ooperántes"
+  ],
+  [
+   67.1,
+   ":*"
+  ],
+  [
+   61.9,
+   "laetificavé-"
+  ],
+  [
+   68.6,
+   "Captábunt"
+  ],
+  [
+   69.5,
+   "sánguinem"
+  ],
+  [
+   57.4,
+   ":"
+  ],
+  [
+   57.4,
+   "*"
+  ],
+  [
+   47.6,
+   "meze."
+  ],
+  [
+   70.0,
+   "illis"
+  ],
+  [
+   0.0,
+   "iniquitatem"
+  ],
+  [
+   69.2,
+   "noster."
+  ],
+  [
+   52.2,
+   "Y.Locuti"
+  ],
+  [
+   0.0,
+   "HS"
+  ],
+  [
+   49.6,
+   "sermónt-"
+  ],
+  [
+   21.2,
+   "Judzórum,"
+  ],
+  [
+   57.8,
+   "—Ó————"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

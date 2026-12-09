@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 1244,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "139* OFFICIUM S. VIN\n\nAD LAUDES.\n\nSuper Psalmos sola Ana Dómine quinque talénta. de Communi unius Confessoris (Tem-\n\nore vero Paschali, sola Ana\n\nancti tui. de Communi San-\nctorum ejusdem Temporis);\nPsalmus Dóminus regnávit.\ncum ceteris, pag. 17.\n\nCapitulum, Hymnus et Y. de\nCommuni unius Confessoris.\n\nAd Benedictus Ana, Pérvigil\nChristi nuntius, vocans ad lucis ópera, ad fruénda Vincéntius nos ducat vitae munera.\n\nAD PRETIOSA.\nLegendum est de Constitutio-\n\nnibus.\nAD PRIMAM.\n\nAna. Dómine quinque talénta.\nde Communi unius Confessoris (Tempore vero Paschali\nAna Sancti tui. de Communi\nSanctorum ejusdem Temporis).\n\nCapitulum Regi sæculórum\nmmortáli., Preces et Oratio\nIn hac hora.\n\nAD TEKTIAM,\nSEXTAM ET NONAM.\nAntiphonae de Communi\nunius Confessoris (Tempore\nvero Paschali, Antiphonae de\nCommuni Sanctorum ejusdem\n\nlemporis).\n\nCapitula, KR. et X Y. de Communi unius Confessoris,\n\nDicta Nona terminatur hoc\nOfficium.\n\nPro tertia Lectione dicalur\nsimgulis mensibus una ex his\nordine infra posito notatis,\n\nMENSE DECEMBRI.\nLectio iij.\n\nViucéntius honésta stirpe.,\nquæ est prima in secundo Nocturno Festi, die v. Aprilis,\nICEN'TTIE FERRERII.\n\nMENSE JANUARIO.\nLectio iij.\nN apostólico munere, sancti\n: I Vincéntii vitae tenor hic\n.| perpétuus fuit. Quotidie Missam summo mane cum cantu\ncelebrávit, quotidie ad pó.\npulum conciónem hábuit, In-\nviolábile semper jejunium,\nnist urgens adésset necéssitas,\nservávit. Sancta et recta consilia nulli denegávit, Carnes\nnunquam comédit, nec vestem\nlineam induit. Populórum jurgia sedávit, dissidéntia regna\nace compósuit : et cum vestis\ninconsutilis Ecclesiæ diro schísmate scinderétur,ut unirétur et\nunita servarétur plurimum laborávit. Virtutibus ómnibus\ncláruit, suósque detractóres et\npetsecutóres, in simplicitáte et\nhumilitàte | Áámbulans, cum\nmansuetudine recépit et ampléxus est.\n\nMENSE FEBRUUARIO.\nLectio iij.\nPer sanctum Vincéntium divína virtus, in confirmatió-\n\nnem..., quæ est tertia secundi\nNocturni in Festo S, Vincentii.\n\nMENSE MARTIO\nET MENSE APRILI.\nLectio iij.\nEvangélico muneri., quæ est\ntertia in prima die infra Octavan S. Vincentii.\n\nMENSE MAIO.\nLectio iij.\nSacri Palátii Apostólici Magister creátus..., quæ est tertia\nin secunda die infra Octavam.",
+ "chars": 2210,
+ "word_count": 338,
+ "mean_conf": 87.62,
+ "weak_pct": 9.76,
+ "weak_words": [
+  [
+   56.2,
+   "PRETIOSA."
+  ],
+  [
+   34.3,
+   "Ana."
+  ],
+  [
+   40.6,
+   "talénta."
+  ],
+  [
+   65.3,
+   "szeculórum"
+  ],
+  [
+   0.0,
+   "Oratio"
+  ],
+  [
+   48.3,
+   "Antiphonae"
+  ],
+  [
+   37.9,
+   "Communi"
+  ],
+  [
+   61.5,
+   "unius"
+  ],
+  [
+   0.0,
+   "Antiphonae"
+  ],
+  [
+   46.0,
+   "KR."
+  ],
+  [
+   55.6,
+   "Y."
+  ],
+  [
+   55.6,
+   "de"
+  ],
+  [
+   45.8,
+   "simgulis"
+  ],
+  [
+   46.3,
+   "ICEN'TTIE"
+  ],
+  [
+   31.3,
+   "|"
+  ],
+  [
+   31.3,
+   "N"
+  ],
+  [
+   15.8,
+   ":"
+  ],
+  [
+   52.4,
+   ".|"
+  ],
+  [
+   67.0,
+   "Quotidie"
+  ],
+  [
+   61.6,
+   "|violábile"
+  ],
+  [
+   36.2,
+   "jejunium,"
+  ],
+  [
+   4.3,
+   "Virtutibus"
+  ],
+  [
+   47.0,
+   "petsecutóres,"
+  ],
+  [
+   29.9,
+   "|humilitàte"
+  ],
+  [
+   67.6,
+   "|"
+  ],
+  [
+   24.7,
+   "Áámbulans,"
+  ],
+  [
+   61.4,
+   "FEBRUÜARIO."
+  ],
+  [
+   54.7,
+   "quae"
+  ],
+  [
+   64.2,
+   "Evangélico"
+  ],
+  [
+   63.5,
+   "van"
+  ],
+  [
+   37.8,
+   "Vincentii."
+  ],
+  [
+   69.3,
+   "quee"
+  ],
+  [
+   22.0,
+   "Octavam."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

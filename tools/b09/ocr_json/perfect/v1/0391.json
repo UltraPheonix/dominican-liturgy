@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 391,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "* ÓS\nINFRA HEBD. DOM, 1. P\n\nul ind *\nOrémus. Oratio.\n\nDeus, cui próprium est miseréri semper, et párcere,\nsuscipe  deprecatiónem — nostram : ut quos delictórum caténa constringit, miserátio Luze\nietátis cleménter absólvat,\nPer Christum Dóminum nostrum. R.. Amen.\n\npausàáG Gà.\n\nFERIA TERTIA.\n\nAD MATUTINUM.\nInvitatorium, Psalmi, Antiphonzs et Y, ut in Psalterio,\npag. 6r.\n\nDe Epístola prima ad\nCorinthios.\n\nLectio j. Cap. 10,\n\nCur mihi, fugite ab;\n\nidolórum cultura : ut pru-.\ndéntibus loquor, vos ipsi judicáte quod dico. Calix benedictiónis, cui benedícimus,\nnonne communicátio sánguinis Christi est? et panis, quem\nfrángimus, nonne participátio\ncórporis Dómini est? Quóniam\nunus panis, unum corpus multi\nsumus, omnes, qui de uno pane\nparticipámus.  Vidéte lsrael\nsecundum carnem : nonne qui\nedunt hóstias, participes sunt\naltáris?\n\nR. j. Auribus pércipe Dómine\nlácrimas meas : ne sileas a me,\nremitte mihi : * Quóniam íncola ego sum apud te, et peregrinus. Y. Dixi : Custódiam\nvias meas : ut non delínquam\nin lingua mea. — Quóniam.\n\nLectio ij.\nQu ergo? dico quod idólis immolátum sit áliquid?\naut quod idólum sit áliquid?\nSed qua immolant gentes,\n\ndæmóniis ímmolant, et non\nDeo. Nolo autem vos sócios\nfieri dæmoniórum : non potéstis cálicem Dómini bibere, et\ncálicem damoniórum : non\n potéstis mense Dómini participes esse, et mensæ daemoniórum. An aemulàmur Dóminum? Numquid fortióres illo\nsumus?\nK. ij. Státuit Dóminus super\npetram pedes meos : et diréxit\ngressus meos Deus meus :* Et\nimmísit in os meum cánticum\nnovum. Y, Exspéctans exspectávi Dóminum, et respéxit\nme, — Et immiísit.\nLectio iij.\n\nMNIA mihi licent, sed non\nQ ómnia expédiunt, Omnia\nmihi licent, sed non ómnia\nzediíficant, Nemo quod suum\nest quaerat, sed quod altérius.\nOmne, quod in macéllo vzeuit,\nmanducáte, nihil interrogántes\npropter consciéntiam. Dómini\nest terra, et plenitudo ejus. Si\nquis vocat vos infidélium, et\nvultis ire : omne, quod vobis\nappónitur, manducáte, nihil\ninterrogántes propter consciéntiam. .\n\nR.iij Ego dixi : Dómine miserére mei : * Sana ánimam\nmeam, quia peccávi tibi.V. Dómine ne in ira tua árguas me,\nneque in furóre tuo corriptas\nme. — Sana. Glória Patri. Sana.\n\nAD LAUDES.\nPsalmi et Antiphonae ut in\nPsalterio, pag. 69.\nAD VESPERAS.\n\nPsalmi et Antiphonæ ut in\nPsalterio, pag. 133.",
+ "chars": 2283,
+ "word_count": 391,
+ "mean_conf": 86.29,
+ "weak_pct": 12.79,
+ "weak_words": [
+  [
+   0.0,
+   "€"
+  ],
+  [
+   0.0,
+   "ÓS"
+  ],
+  [
+   58.1,
+   "1."
+  ],
+  [
+   46.8,
+   "ul"
+  ],
+  [
+   52.1,
+   "ind"
+  ],
+  [
+   69.9,
+   "*"
+  ],
+  [
+   57.3,
+   "Orémus."
+  ],
+  [
+   49.1,
+   "seréri"
+  ],
+  [
+   61.9,
+   "párcere,"
+  ],
+  [
+   27.1,
+   "—"
+  ],
+  [
+   27.1,
+   "no-"
+  ],
+  [
+   48.7,
+   "Luze"
+  ],
+  [
+   57.1,
+   "ietátis"
+  ],
+  [
+   41.6,
+   "absólvat,"
+  ],
+  [
+   5.7,
+   "R.."
+  ],
+  [
+   0.0,
+   "pausàáG"
+  ],
+  [
+   66.2,
+   "Gà."
+  ],
+  [
+   39.4,
+   "phonzs"
+  ],
+  [
+   53.3,
+   "Cur"
+  ],
+  [
+   25.4,
+   "pru-."
+  ],
+  [
+   62.9,
+   " Vidéte"
+  ],
+  [
+   4.0,
+   "lsrael"
+  ],
+  [
+   44.2,
+   "secündum"
+  ],
+  [
+   65.2,
+   "ne"
+  ],
+  [
+   65.2,
+   "sileas"
+  ],
+  [
+   67.8,
+   "remitte"
+  ],
+  [
+   47.9,
+   "pere-"
+  ],
+  [
+   0.0,
+   "in"
+  ],
+  [
+   0.0,
+   "lingua"
+  ],
+  [
+   48.8,
+   "qua"
+  ],
+  [
+   44.8,
+   "immolant"
+  ],
+  [
+   59.1,
+   "EPIPHANLE,"
+  ],
+  [
+   6.6,
+   "deemoniórum"
+  ],
+  [
+   38.8,
+   "cálicem"
+  ],
+  [
+   32.1,
+   "damoniórum"
+  ],
+  [
+   0.0,
+   " potéstis"
+  ],
+  [
+   42.8,
+   "mense"
+  ],
+  [
+   67.8,
+   "mensze"
+  ],
+  [
+   10.3,
+   "aemulàmur"
+  ],
+  [
+   55.4,
+   "K."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.24
+}

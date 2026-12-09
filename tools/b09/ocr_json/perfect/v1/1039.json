@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1039,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "A RÓM ERU\npIE VII. MARTII. S. T\n\nHymnus.\nHOMAS insignis génere, —\nClaram ducens originem,\n\nSubit ætátis ténerae\n\nPraedicatórum Ordinem.\n\nTvyPUM gessit luciferi,\n\nSplendens in ccetu nubium,\n\nPlusquam doctores céteri\n\nPurgans dogma Gentílium.\n\nPROFUNDA scrutans fluminum,\n\nIn lucem pandit ábdita,\n\nDum supra sensus hóminum\n\nObscura facit cógnita.\n\nFrr Paradísi fluvius\n\nQuadripartíte pérvius :\n\nFit Gedeónis gládius,\n\nTuba, lagéna, rádius.\n\nLaus Patri sit ac Génito,\n\nSimulque sancto Flámini,\n\nQui sancti Thomae mérito\n\nNosczli jungat ágmini. Amen.\n\nIN I. NOCTURNO.\n\nAna. Doctor Thomas replétus grátia, praemonstrátus sacris oráculis, mundi, carnis,\nhostísque vítia fugat, exémplar\ndatum saeculis. Psalmi de\nCommuni unius Confessoris,\npag. 68*. et sequentibus.\n\nAna. Mentis innocéntia, flosque puritátis, exstitérunt prævia luci veritátis.\n\nAna. Ope Doctóris cælici tota\ngaudet Ecclésia : fulget Ordo\nDomínici peculiári glória.\n\nY. Amávit eum Dóminus et\nornávit eum. Rr. Stolam glóriæ\ninduit eum.\n\nDe libro Ecclesiástici.\nLectio j. Cap. 39.\nAPIENTIAM Ómnium anti-\n\nquórum exquiret sápiens,\net in prophétis vacábit. Narratiónem  virórum nominató-\n\nTum conservábit, et in versu-\n\ntias parabolárum simul introibit Occulta proverbiórum\nexquiret, et in abscónditis parabolárum conversábitur. In\nmédio magnatórum ministrábit, et in conspéctu præsidis\napparébit. In terram alienigenárum géntium pertránsiet :\nbona enim et mala in homínibus tentábit.\n\nNy. j. Sancti viri verbum prophéticum przemonstrávit mundo miríficum sanctum Thomam Doctórem cælicum, * Sectaturum sanctum  Domínicum. Y. Nam vir sanctus hunc\nmatri grávidae ducem prompsit doctrínae lucidze.— Sectaturum sanctum Domínicum.\n\nLectio i].\n\nOR suum tradet ad vigi-\nlándum diluculo ad Dóminum, qui fecit illum, et in\nconspéctu Altissimi deprecábitur. Apériet os suum in oratióne, et pro delictis suis deprecábitur. Si enim Dóminus\nmagnus voluerit, spíritu intelligéntiæ replébit illum : et ipse\ntamquam imbres mittet elóquia sapiéntiae suæ, et in oratióne confitébitur Dómino : et\nipse díriget consilium ejus, et\ndisciplinam, et in abscónditis\nsuis consiliábitur.\n\nR.. ij. Christi pia tractus dulcédine, mundum linquens probátur turbine : * Pugil fortis\nraptus de Ordine, vicit prorsus\npulsa libídine. Y. Orat pressa\ncruce mirifica : renes cingit\nmanus angélica.— Pugil fortis.\n\nLectio iij.\nPSE palam fáciet disciplínam doctrínæ suce, et in\nlege testaménti Dómini gloriábitur. Collaudábunt multi",
+ "chars": 2447,
+ "word_count": 380,
+ "mean_conf": 88.44,
+ "weak_pct": 8.42,
+ "weak_words": [
+  [
+   22.4,
+   "A"
+  ],
+  [
+   48.8,
+   "RÓM"
+  ],
+  [
+   37.2,
+   "ERU"
+  ],
+  [
+   65.8,
+   "Praedicatórum"
+  ],
+  [
+   39.1,
+   "TvyPUM"
+  ],
+  [
+   45.5,
+   "Gentílium."
+  ],
+  [
+   37.5,
+   "Thomae"
+  ],
+  [
+   54.8,
+   "Nosczli"
+  ],
+  [
+   18.3,
+   "saeculis."
+  ],
+  [
+   17.5,
+   "pag."
+  ],
+  [
+   17.5,
+   "68*."
+  ],
+  [
+   12.0,
+   "czelici"
+  ],
+  [
+   67.9,
+   "Ómnium"
+  ],
+  [
+   34.2,
+   "et"
+  ],
+  [
+   25.9,
+   "ratiónem"
+  ],
+  [
+   25.9,
+   " virórum"
+  ],
+  [
+   69.6,
+   "'HOM/E"
+  ],
+  [
+   12.8,
+   "Occülta"
+  ],
+  [
+   36.6,
+   "Ny."
+  ],
+  [
+   63.8,
+   "czelicum,"
+  ],
+  [
+   68.5,
+   "prom-"
+  ],
+  [
+   67.5,
+   "türum"
+  ],
+  [
+   47.3,
+   "Altissimi"
+  ],
+  [
+   52.1,
+   "deprecá-"
+  ],
+  [
+   20.5,
+   "delictis"
+  ],
+  [
+   0.0,
+   "su:e,"
+  ],
+  [
+   23.3,
+   "disciplinam,"
+  ],
+  [
+   69.9,
+   "consiliábitur."
+  ],
+  [
+   13.8,
+   "R.."
+  ],
+  [
+   53.0,
+   "mirifica"
+  ],
+  [
+   56.6,
+   "doctrínze"
+  ],
+  [
+   34.8,
+   "suce,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

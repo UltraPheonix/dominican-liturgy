@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 325,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "IN CIRCUMCISI(\n\nOratio.\nEcclesiam tuam  Dómine|\nbenignus illustra : ut beáti\noánnis Apóstoli tui et Evangelístae illumináta doctrinis, ad\ndona pervéniat sempitérna.\nPer.\nMemoria de SS. Innocentibus :\nAua. Heródes irátus occidit\nmultos pueros in Béthlehem\nJudæ civitáte David.\nf. Mirábilis Deus. R.. In Sanctis suis. Oratio.\nDeus,cujus hodiérna die praecónium [nnocéntes Martyres, non loquéndo sed moriéndo, conféssi sunt : ómnia in\nnobis vitiórum mala mortifica;\nut fidem tuam, quam lingua\nnostra lóquitur, étiam móribus\nvita fateátur. Per.\n\nAD PRIMAM.\n\nK. Jesu Christe. Y. Qui natus\nes de Virgine Maria.\n\nAD TERTIAM.\nCapitulum. Multifáriam., ut\nin Laudibus.\n\nK. Verbum caro factum est,\n* Alleluia, alleluia. Verbum.\nV. Et habitávit in nobis. Alleluia. Glória. Verbum. ;\n\nY. Notum fecit Dóminus.\nB. Salutáre suum.\n\nAD SEXTAM.\n\nCapitulum. Tit. 5.\nAU RU benignitas, et hu-\n\n- mánitas Salvatóris nostri\n\nDei : non ex opéribus justitiae,\nque fécimus nos, sed secundum suam misericórdiam salvOS nos fecit.\n\nBH. Notum fecit Dóminus,\n* Alleluia, alleluia. Notum feWt. V. Salutáre suum. Alleluia. Glória. Notum fecit.\n\nY.lIpse invocábit me. Kk. Pater meus es tu.\n\nAD NONAM.\n\nCapitulum. Tit. 2.\n\nApparuit grátia Dei Salvatóris nostri ómnibus homínibus, erudiens nos, ut abnegántes impietátem, et sæculària desidéria : sóbrie, et juste,\net pie vivámus in hoc sæculo.\n\nk. Ipse invocábit me, * Allcluia, alleluia. Ipse invocábit\nme. X. Pater meus es tu. Alleluia. Glória. Ipse invocábit me.\n\nY. Benedictus qui venit in\nnómine Dómini. kc. Deus Dóminus, et illuxit nobis.\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. O admirábile commércium! Creátor\ngéneris humáni animátum corpus sumens de Virgine nasci\ndignátus est : et procédens\nhomo sine sémine largitus est\nnobis suam Deitátem. Psalmus\nDixit Dóminus. cum ceteris ut\nin Communi unius Virginis,\npag. 96*.\n\nCapitulum Multifáriam.,\nHymnus Veni Redémptor géntium.,et Y. Tamquam sponsus.,\nut in j. Vesperis, pag. 228. et\n\nag. 229.\n\ny Maznificat Ana. Magnum\nhereditátis mystérium : templum Dei factus est uterus n&-\nsciens virum : non est pollutus\nex ea carnem assumens : Onnes gentes vénient dicéntes :\nGlória tibi Dómine. | Oratio.\nKUS, qui nobis nati Salva-\n\nD tóris diem celebráre concédis octávum : fac nos, quaesumus, ejus perpétua Divinitàte muníri, cujus sumus carnáli\ncommércio reparáti : Qui. tecum vivit.",
+ "chars": 2343,
+ "word_count": 394,
+ "mean_conf": 89.19,
+ "weak_pct": 7.61,
+ "weak_words": [
+  [
+   31.0,
+   "CIRCUMCISI("
+  ],
+  [
+   62.9,
+   "CCLESIAM"
+  ],
+  [
+   70.0,
+   "gelístae"
+  ],
+  [
+   48.1,
+   "R.."
+  ],
+  [
+   57.8,
+   "Capitulum."
+  ],
+  [
+   26.1,
+   "K."
+  ],
+  [
+   67.5,
+   ";"
+  ],
+  [
+   64.3,
+   "Tit."
+  ],
+  [
+   66.4,
+   "5."
+  ],
+  [
+   41.0,
+   "AU"
+  ],
+  [
+   23.3,
+   "RU"
+  ],
+  [
+   31.3,
+   "benignitas,"
+  ],
+  [
+   63.9,
+   "-"
+  ],
+  [
+   68.1,
+   "que"
+  ],
+  [
+   68.0,
+   "vOS"
+  ],
+  [
+   64.4,
+   "BH."
+  ],
+  [
+   44.2,
+   "Wt."
+  ],
+  [
+   63.5,
+   "———"
+  ],
+  [
+   37.8,
+   "Y.lIpse"
+  ],
+  [
+   38.7,
+   "Kk."
+  ],
+  [
+   47.3,
+   "gántes"
+  ],
+  [
+   38.0,
+   "szeculo."
+  ],
+  [
+   37.8,
+   "k."
+  ],
+  [
+   35.6,
+   "kc."
+  ],
+  [
+   42.6,
+   "largitus"
+  ],
+  [
+   5.4,
+   "Maznificat"
+  ],
+  [
+   0.0,
+   "n&-"
+  ],
+  [
+   47.7,
+   "On-"
+  ],
+  [
+   58.0,
+   "|"
+  ],
+  [
+   42.6,
+   ":"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

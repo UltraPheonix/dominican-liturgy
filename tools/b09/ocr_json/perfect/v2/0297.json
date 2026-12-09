@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 297,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "\"\n\nINFRA HEBD. DOM. I. FC\n\nAD NONAM.\nHymnus Rerum Deus tenax\nvigor., Ps. Mirabíilia,, Clamávi.,\nPrincipes, Ana Ex quo ómnia.,; Capitulum Tres sunt.,\nE. Clamávi,, et X. Ab occultis, pagg. 43-46.\n* Predicti tres Hymni ad\nTertiam, Sextam et Nonam\nsemper dicantur, nisi in die\nAnimarum : Psalmi vero quo-\ntidie dicantur, Capitula quoque,\nRE. et VY. Horarum dicenda\nsunt omnibus Dominicis usque\nad Adventum, quando de Dominica agitur.\n\nAD VESPERAS,\n\n*. Psalmi et Antiphonae in hac\nDominica et in aliis ad Vesperas dicendi quando de simplici\nDominica agitur, ponuntur per\nextensum in Psalterio, page.\n124-137.\n\nT In reliquis vero festis, tam.\nde Tempore quam de Sanctis,\nsemper in secundis Vesperis\ndicenda est super Psalmos Antiphona prima Laudum.\nCapitulum Dóminus dirigat,\nHymnus Lucis Creátor óptime.\ncum Y. Dirigátur., pag. 127.\n* Et dicantur omnibus Dominicis in secundis Vesperis, et\nper Ferias, quando de TempoTÉ agitur,\n\nAd Magnificat Ana. Quz\nmulier habens drachmas de-\n\ncem, ét si perdiderit drach-\n\nmam unam, nonne accéndit\nlucérnam, et evérrit domum,\n\n*t querit diligénter donec in-\n\nvéniat? Oratio.\n\nD*erscros in te sperántium\n\n-, Deus, sine quo nihil est válidum, nihi] Sanctum; multi-\n\nPlica super nos misericórdiam\num NNNM\n\ntuam : ut te rectóre, te duce,\nsic transeámus per bona temporália, ut non  amittámus\nætérna. Per.\nMem. B. Mariæ V. pag. 130.\nAD COMPLETORIUM.\nOmnia fiant ut in Psalterio\npag. 148. ac sequentibus; et\npost Anam Salva nos, in Dominicis non dicantur Preces,\nAD LITANIAS SANCTORUM.\nDe tempore et modo quo in\nChoro post Completorium dicendze sunt Litaniæ Sanctorum\ndictum est in Rubricis generalibus $ xxxviij.\n\nLitanie vero, cum Psalmo\nDeus in adjutórium. ante ipsas\ndicendo, ponuntur pag. 156.\n\n\" Circa Prostrationes super\nformas, quando sunt faciendæ et quibus diebus intermittendze, dicitur pariter in\niisdem Rubricis generalibus.\n\nFERIA SECUNDA,\n\nAD MATUTINUM.\nInvitatorium, Psalmi, Antiphonæ et V. ut in Psalterio,\nPag. 47.\n\nDe libro primo Regum.\nLectio j. fm l.\nE: factum est post círculum\n\ndiérum, concépit Anna, et\npéperit filium, vocavitque nomen ejus Sámuel : eo quod\na Dómino postulásset eum.\nAscéndit autem vir ejus Elcana, et omnis domus ejus, ut\nimmoláret Dómino hóstiam\nsolémnem, et votum suum, et\nAnna non ascéndit : dixit enim\nviro suo : Non vadam, donec\nablactétur infans, et ducam\neum, ut appáreat ante conspé-\nctum Dómini, et máneat ibi\njugiter,",
+ "chars": 2395,
+ "word_count": 406,
+ "mean_conf": 88.45,
+ "weak_pct": 9.11,
+ "weak_words": [
+  [
+   50.8,
+   "\""
+  ],
+  [
+   67.8,
+   "FC"
+  ],
+  [
+   40.4,
+   "Mirabíilia,,"
+  ],
+  [
+   42.1,
+   "nia.,;"
+  ],
+  [
+   56.2,
+   "X."
+  ],
+  [
+   41.9,
+   "Predicti"
+  ],
+  [
+   46.4,
+   "Hymni"
+  ],
+  [
+   17.6,
+   "tidie"
+  ],
+  [
+   17.6,
+   "dicantur,"
+  ],
+  [
+   51.7,
+   "VY."
+  ],
+  [
+   0.0,
+   "*."
+  ],
+  [
+   0.0,
+   "Antiphonae"
+  ],
+  [
+   35.2,
+   "T"
+  ],
+  [
+   17.8,
+   "dirigat,"
+  ],
+  [
+   49.2,
+   "Dirigátur.,"
+  ],
+  [
+   29.7,
+   "Ana."
+  ],
+  [
+   33.3,
+   "Quz"
+  ],
+  [
+   9.8,
+   "cem,"
+  ],
+  [
+   14.0,
+   "querit"
+  ],
+  [
+   66.8,
+   "véniat?"
+  ],
+  [
+   0.0,
+   "D*erscros"
+  ],
+  [
+   69.0,
+   "-,"
+  ],
+  [
+   45.2,
+   "um"
+  ],
+  [
+   27.7,
+   "NNNM"
+  ],
+  [
+   51.3,
+   "JST"
+  ],
+  [
+   34.4,
+   "eetérna."
+  ],
+  [
+   53.6,
+   "Pag."
+  ],
+  [
+   5.8,
+   "fm"
+  ],
+  [
+   42.8,
+   "E:"
+  ],
+  [
+   54.2,
+   "filium,"
+  ],
+  [
+   60.5,
+   "vocavitque"
+  ],
+  [
+   47.9,
+   "ejus"
+  ],
+  [
+   25.3,
+   "hóstiam"
+  ],
+  [
+   68.4,
+   "|"
+  ],
+  [
+   64.5,
+   "ctum"
+  ],
+  [
+   48.9,
+   "Dómini,"
+  ],
+  [
+   29.7,
+   "jügiter,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

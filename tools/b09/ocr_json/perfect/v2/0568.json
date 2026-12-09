@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 568,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "486 DIE XXIV. MAIL. B, MARIA\n\nDIE XXIV, MAII.\n\nB. MARLE VIRGINIS\nAUXILII CHRISTIANORUM.\n\nTOTUM DUPLEX,\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Dum\nesset rex in accubitu suo, nardus mea dedit odórem suavitátis, Psalmus Laudáte pueri.\ncum ceteris, pag. !45.\n\nCapitulum. Eccli. 24.\n\nB inítio, et ante ssecula\n\nCreáta sum, et usque ad\nfuturum saculum non désinam, et in habitatióne sancta\ncoram ipso ministrávi.\n\nRr Stirps Jesse virgam produxit, vírgeaque florem : * Et\nsuper hunc florem Requiéscit\nSpiritus almus, X. Virgo Dei\nGénitrix virga est, flos Filius\nejus. — Et super hunc florem.\nGlória. Requiéscit Spiritus almus,\n\nHynnus\n\nPE dum Christi pópulus\nS cruéntis\nHostis inféusi premerétur armis,\nVenit adjutrix pia Virgo, cælo\nLapsa seréno.\nPRISCA sic Patrum monuménta narrant, :\nTempla testánturspóliis opimis\nClara, votívo repetíta cultu — i\nFesta quotánnis.\nEN novi grates líceat María\nCàntici letis módulis reférre\nPro novis donis, resonánte\nplausu.\nUrbis et orbis.\nO nprES felix, memoránda\nfastis,\nQua Petri Sedes fidei Magistrum i\nAR *\nE V, AUXILII CHRISTIANORUM.\n\nTriste post lustrum réducem\nbeáta\nSorte recépit !\nVIRGINIS castae puerique\npuri,\nGéstiens clerus populusque\ngrato\nCorde Regínæ celebráre caeli\nMunera certent.\nViRGINUM Virgo, benedicta\nJesu\nMater, hæc auge bona ; fac,\nprecámur,\nUt gregem Pastor pius ad sa.\nlutis\nPáscua ducat.\nTE per atérnos venerémur\nannos,\nTrinitas summo  celebránda\nplausu :\nTe fide mentes, resonóque linguae\nCármine laudent. Amen,\n*. Ora pro nobis sancta Dei\nGénitrix. E. Ut digni efficiámur promissiónibus Christi.\nAd Magnificat Ana, Ecce\nMaría erat spes nostra, ad\nquam confugimus in auxilium,\nut liberáret nos : et venit in\nadjutórium nobis, ^ Oratio.\nOmnipotens et miséricors\nO Deus, qui, ad defensiónem\npópuli christiáni, in beatissima\nVirgine Maria perpétuum auxilium mirabiliter constituisti :\nconcéde propitius ut tali præsidio muniti certántes in vita,\nvictóriam de hoste malígnocónsequi valcámus in morte. Per.\n\nAD UTRUMQUECOMPLETOR.\n\nSuper Psalmos Ana. Virgo\nMaría, non est tibi similis nata\nin mundo inter mulieres, flotens ut rosa, fragrans sicut\nlilium : ora pro nobis sancta\nDei Génitrix.\n\n—MÀ",
+ "chars": 2147,
+ "word_count": 345,
+ "mean_conf": 88.01,
+ "weak_pct": 9.57,
+ "weak_words": [
+  [
+   44.5,
+   "Ana."
+  ],
+  [
+   59.0,
+   "tátis,"
+  ],
+  [
+   38.7,
+   "ssecula"
+  ],
+  [
+   30.4,
+   "saculum"
+  ],
+  [
+   36.1,
+   "Rr"
+  ],
+  [
+   32.9,
+   "vírgeaque"
+  ],
+  [
+   60.8,
+   "Hynnus"
+  ],
+  [
+   0.0,
+   "PE"
+  ],
+  [
+   42.9,
+   "czelo"
+  ],
+  [
+   31.3,
+   ":"
+  ],
+  [
+   57.7,
+   "María"
+  ],
+  [
+   67.4,
+   "Càntici"
+  ],
+  [
+   4.0,
+   "letis"
+  ],
+  [
+   51.9,
+   "nprES"
+  ],
+  [
+   66.4,
+   "fidei"
+  ],
+  [
+   53.1,
+   "i"
+  ],
+  [
+   13.6,
+   "AR"
+  ],
+  [
+   13.6,
+   "€"
+  ],
+  [
+   66.2,
+   "castae"
+  ],
+  [
+   53.0,
+   "caeli"
+  ],
+  [
+   63.7,
+   ";"
+  ],
+  [
+   54.0,
+   "lütis"
+  ],
+  [
+   21.8,
+   "Trinitas"
+  ],
+  [
+   68.7,
+   "guae"
+  ],
+  [
+   67.2,
+   "E."
+  ],
+  [
+   33.7,
+   "efficiá-"
+  ],
+  [
+   38.8,
+   "^"
+  ],
+  [
+   59.0,
+   "christiáni,"
+  ],
+  [
+   0.0,
+   "beatissima"
+  ],
+  [
+   49.5,
+   "xilium"
+  ],
+  [
+   45.9,
+   "constituisti"
+  ],
+  [
+   65.6,
+   "valcámus"
+  ],
+  [
+   17.0,
+   "—MÀ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

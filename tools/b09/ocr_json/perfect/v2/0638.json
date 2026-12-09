@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 638,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "556 — DIE XXX. JUNII. IN COMI\n\nDIE XXX. JUNI.\nIN COMMEMORATIONE\nS. PAULI APOSTOLI.\nDUPLEX.\n\nAD I. VESPERAS.\n\n* Si contingat hoc festum\nhabere j. Vesperas, dicatur super Psalmos Ana. Ego plantávi, Apóllo rigávit : Deus autem\nincreméntum dedit, alleluia.\n\nCapitulum. Philipp. 1.\n\nAGNIFICABITUR Christus\n\nin córpore meo, sive per\nvitam, sive per mortem. Mihi\nenim vivere Christus est, et\nmori lucrum.\n\nHE. Sancte Paule Apóstole,\nprasdicátor veritátis et Doctor\nGéntium, intercéde pro nobis\nad Deum, * Qui te elégit.\nY. Ut digni efficiamur grátia\nDei, — Qui te elégit. Glória.\nQui te elégit.\n\nHymnus Doctor egrégie., ut\nad Matutinum.\n\nV. Tu es vas electiónis, sancte Paule Apóstole. E. Prædicátor veritátis in univérso\nmundo.\n\nAd Magnificat Ana. Sancte\nPaule Apóstole, prædicator\nveritátis et. Doctor Géntium,\nintercéde pro nobis ad Deum,\nqui te elégit. Oratio.\n\nDeus, qui multitudinem Gén-\n\ntium beáti Pauli Apóstoli\npradicatióne docuisti : da nobis, quaesumus, ut cujus natalitia cólimus, ejus apud te patrocínia sentiámus, Per.\n\n5 Quod si contingat hoc Festum transferri immediate post\naliud habens ij. Vesperas inte-\n&£ras, fiat de illo Memoria per\nAntiphonam, Y. et Orationem\n—— M\nMEM, S, PAULI APOSTOLI.\n\nsupra designatam pro j. Vesperis.\n\n* Si tamen infra Octavam\nApostolorum Festum hoc vel\nhabuerit j. Vesperas, vel fieret\nde illo Memoria, ut dictum est\nfiet tunc quoque propter Octa.\nvam Memoria de S. Petro per\nAntiphonam Petre amas me.,\nNW. Tu es Petrus, et Orationem\nDeus, qui beáto Petro. ut in\nLaudibus, pag.56o. et pag. [38\n\nAD MATUTINUM.\n\nInvitatorium. Laudémus\nDeum nostrum * In solemni.\ntáte Apóstoli Pauli.\n\nHymnus,\nTyres egrégie Paule mores instrue,\n\nEt mente polum nos transférre\nsátage :\n\nDonec  perféctum  largiátur\nplénius,\n\nEvacuáto quod ex parte gérimus,\n\nSrr Trinitáti sempitérna gló-\n\n. Fia,\n\nHonor, potéstas atque jubilátio,\n\nIn unitáte, cui manet impérium,\n\nEx tunc, et modo, per ætérna\nsecula. Amen.\n\nIN I. NOCTURNO.\n\nAna. Qui operátus est Petro\nin Apostolátum operátus est et\nmihi inter Gentes : et cognovérunt grátiam, quæ data est\nmihi a Christo Dómino. Psalmus Celi enárrant glóriam\nDei. cum ceteris de Communi\nApostolorum, pag. 27*.\n\nAna. Scio cui crédidi, et cerlus sum quia potens est depo-\n\nsitum meum serváre in illum\ndiem justus Judex.",
+ "chars": 2272,
+ "word_count": 380,
+ "mean_conf": 89.49,
+ "weak_pct": 8.68,
+ "weak_words": [
+  [
+   45.5,
+   "—"
+  ],
+  [
+   35.2,
+   "JUNII."
+  ],
+  [
+   65.9,
+   "JUNI."
+  ],
+  [
+   49.4,
+   "1."
+  ],
+  [
+   40.7,
+   "vivere"
+  ],
+  [
+   55.3,
+   "HE."
+  ],
+  [
+   9.1,
+   "prasdicátor"
+  ],
+  [
+   68.2,
+   "veritátis"
+  ],
+  [
+   66.5,
+   "Paule"
+  ],
+  [
+   51.4,
+   "Apóstole,"
+  ],
+  [
+   10.2,
+   "przdicator"
+  ],
+  [
+   68.8,
+   "EUS,"
+  ],
+  [
+   60.0,
+   "beáti"
+  ],
+  [
+   26.1,
+   "pradicatióne"
+  ],
+  [
+   68.3,
+   "sentiámus,"
+  ],
+  [
+   62.5,
+   "5"
+  ],
+  [
+   52.9,
+   "&£ras,"
+  ],
+  [
+   58.6,
+   "Y."
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   0.0,
+   "M"
+  ],
+  [
+   66.9,
+   "S,"
+  ],
+  [
+   54.9,
+   "j."
+  ],
+  [
+   13.1,
+   "NW."
+  ],
+  [
+   65.2,
+   "[38"
+  ],
+  [
+   44.7,
+   "Tyres"
+  ],
+  [
+   64.2,
+   "Srr"
+  ],
+  [
+   41.1,
+   "|."
+  ],
+  [
+   69.7,
+   "Fia,"
+  ],
+  [
+   54.8,
+   "impé-"
+  ],
+  [
+   0.0,
+   "secula."
+  ],
+  [
+   63.8,
+   "quze"
+  ],
+  [
+   43.0,
+   "Celi"
+  ],
+  [
+   58.2,
+   "Ana."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

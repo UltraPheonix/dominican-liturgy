@@ -1,0 +1,108 @@
+{
+ "volume": 2,
+ "pdf_page": 110,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "28 AD PI\n\nDko Patri sit glória,\nEjusque soli Fílio,\nCum Spíritu Paráclito,\nEt nunc, et in perpétuum.\nAmen.\n\nPsalmus 55.\n\nDeus in nómine tuo salvum\nme fac : * et in virtute tua\njudica me.\n\nDeus exáudi oratiónem meam : * áuribus pércipe verba\noris mei.\n\nQuóniam aliéni insurrexérunt\nadvérsum me, et fortes quaesiérunt ánimam meam : * et\nnon proposuérunt Deum ante\nconspéctum suum.\n\nEcce enim Deus ádjuvat me:*\net Dóminus suscéptor est ánimæ meae.\n\nAvérte mala inimícis meis : *\net inveritáte tua dispérde illos.\nVoluntárie sacrificábo tibi, *\net confitébor nómini tuo Dómine : quóniam bonum est :\nQuóniam ex omni tribulatióne eripuísti me : * et super\ninimícos meos despéxit óculus\nmeus.\n\nPsalmus 118.\nEATI immaculáti in via : *\nqui ámbulant in lege Dómini.\n\nBeáti, qui scrutántur testimónia ejus : * in toto corde exquírunt eum.\n\nNon enim qui operántur iniquitátem, * in viis ejus ambulavérunt.\n\nTu mandásti * mandáta tua\ncustodíri nimis.\n\nUtinamdirigántur viae meæ, *\nad custodiéndas justificatiónes\ntuas.\n\nTunc non confundar, * cum\nperspéxero in ómnibus mandátis tuis.\nRIMAM.\n\nConfitébor tibi in directióne\ncordis : * in eo quod dídicj\njudicia justítiæ tuæ.\n\nJustificatiónes tuas  custó\ndiam : * non me derelínquas\nusquequáque.\n\nIn quo córrigit adolescéntior\nviam suam? * in custodiéndo\nsermónes tuos.\n\nIn toto corde meo exquisivi\nte : * ne repéllas me a mandátis tuis.\n\nIn corde meo abscóndi elóquia tua : * ut non peccem\ntibi.\n\nBenedictus es Dómine : *\ndoce me justificatiónes tuas.\n\nIn lábiis meis, * pronuntiávi\nómnia judícia oris tui.\n\nIn via testimoniórum tuórum\ndelectátus sum, * sicut in ómnibus divitiis.\n\nIn mandátis tuis exercébor :*\net considerábo vias tuas. ]\n\nIn justificatiónibus tuis meditábor : * non oblivíscar sermónes tuos.\n\nETRIBUE servo tuo, vivifica\nme :*et custódiam sermónes tuos.\n\nRevéla óculos meos : * et\nconsiderábo mirabília de lege\ntua.\n\nIncola ego sum in terra : *\nnon abscóndas a me mandáta\ntua. :\n\nConcupívit ánima mea destderáre justificatiónes tuas, * in\nomni témpore,\n\nIncrepásti supérbos : * male\ndícti qui declínant a mandátis\ntuis. .\n\nAufer a me oppróbrium, *t\ncontémptum : * quia testim\nnia tua exquisívi. — .\n\nEtenim sedérunt príncipes, *\net advérsum me loquebán-",
+ "chars": 2206,
+ "word_count": 387,
+ "mean_conf": 90.41,
+ "weak_pct": 5.94,
+ "weak_words": [
+  [
+   52.8,
+   "Patri"
+  ],
+  [
+   66.0,
+   "exáudi"
+  ],
+  [
+   21.0,
+   "quae-"
+  ],
+  [
+   51.9,
+   "meae."
+  ],
+  [
+   59.4,
+   "eripuísti"
+  ],
+  [
+   59.2,
+   "immaculáti"
+  ],
+  [
+   52.8,
+   "dídicj"
+  ],
+  [
+   61.6,
+   "justítize"
+  ],
+  [
+   34.9,
+   " custó"
+  ],
+  [
+   45.0,
+   "córrigit"
+  ],
+  [
+   8.5,
+   "Benedictus"
+  ],
+  [
+   56.7,
+   "]"
+  ],
+  [
+   43.4,
+   "ETRIBUE"
+  ],
+  [
+   54.3,
+   "tuos."
+  ],
+  [
+   46.1,
+   ":"
+  ],
+  [
+   59.3,
+   "dest-"
+  ],
+  [
+   41.0,
+   "male"
+  ],
+  [
+   57.5,
+   "€t"
+  ],
+  [
+   60.7,
+   "exquisívi."
+  ],
+  [
+   35.7,
+   "—"
+  ],
+  [
+   35.7,
+   "."
+  ],
+  [
+   68.4,
+   "*"
+  ],
+  [
+   44.8,
+   "loquebán-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.02
+}

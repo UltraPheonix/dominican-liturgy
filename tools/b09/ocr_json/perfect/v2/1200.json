@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 1200,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "s6* COMMUNE UNIUS VY\n\nEt quia non sufficit tantum\nrelinquere, jungit quod perféctum est : Et secuti sumus te.\nFécimus quod jussisti : quid\nigitur nobis dabis praemii? Jesus autem dixit illis : Amen\ndico vobis, quod vos, qui secáti\nestis me, in regeneratióne\ncum séderit Filius hóminis in\nsede majestátis suæ, sedébitis\net vos super sedes duódecim,\njudicántes duódecim — tribus\nIsrael.\nLectio viij.\n\nON dixit, Qui reliquistis\n\nómnia : hoc enim et Crates fecit philósophus, et multi\nálii divitias contempsérunt :\nsed, Qui secuti estis me : quod\npróprie Apostolórum est, atque credéntium. In regeneratióne cum séderit Filius hóminis in sede majestátis suæ\n(quando et mórtui de corruptióne resurgent incorrupti),\nsedébitis et vos in sóliis judi-\n\nCOMA\nUNIUS VIRGI^\n\nAD ]. VESPERAS.\n\nSuper Psalmos Ana. Veniénte\nSponso, prudens Virgo prieparáta introivit cum eo ad nuptias.\n\nCapitulum. Eccli. 51.\nONFITEEOR tibi Dómine\nrex,et collaudábo te Deum\n\nsalvatórem meum. Confitébor\nnómini tuo : quóniam adjutor\net protéctor factus es mihi, et\nlibérásti corpus meum a perditione,\n\"RGINIS MARTYRIS,\n\ncántium, condemnántes duóde.\ncim tribus Israel, quia vobis\npete ili crédere no.\nluérunt.\nLectio ix.\nE: omnis, qui reliquerit domum, vel fratres, aut soró-\n\nres, aut patrem, aut matrem,\naut uxórem, aut fílios, aut\n\nagros propter nomen meum,\ncéntuphum accipiet, et vitam\nætérnam possidébit. Locus i iste\ncum illa senténtia cóngruit, in\nqua Salvátor lóquitur : Non\nveni pacem mittere, sed gládium. Veni enim separáre\nhóminem à patre suo, et matrem a filia, ét nurum a socru ;\net inimici hóminis doméstici\nejus. Qui ergo propter fidem\nChristi, et — prædicatiónem\nEvangelii, omnes afféctus contémpserint, atque divitias et\nsceculi voluptátes : : isti céntuplum recipient, et vitam cetérnam possidébunt.\n\n[UNE\n\niIS MARTYRIS.\n\nHN. Regnum mundi et omnem\nornátum sæculi contémpsi propter amórem Dómini mei Jesu\nChristi, * Quem vidi, quem\namávi, In quem crédidi, quem\ndiléxi. Y. Eructávit cor meum\nverbum bonum, dico ego Ópera\nmea regi.— — Quem vidi. Glória.\nIn quem crédidi.\n\nHymnus.\n1RGINIS Proles opiféxque\nMatris,\nVirgo quem gessit, peperítque\nVirgo,\n\ne —ÀMÓ—H",
+ "chars": 2139,
+ "word_count": 352,
+ "mean_conf": 88.75,
+ "weak_pct": 8.52,
+ "weak_words": [
+  [
+   37.9,
+   "s6*"
+  ],
+  [
+   62.7,
+   "VY"
+  ],
+  [
+   35.6,
+   "sumus"
+  ],
+  [
+   11.8,
+   "jussisti"
+  ],
+  [
+   64.3,
+   "divitias"
+  ],
+  [
+   39.2,
+   "credéntium."
+  ],
+  [
+   54.2,
+   "VIRGI^"
+  ],
+  [
+   68.4,
+   "]."
+  ],
+  [
+   9.2,
+   "priepa-"
+  ],
+  [
+   67.0,
+   "adjütor"
+  ],
+  [
+   30.2,
+   "\"RGINIS"
+  ],
+  [
+   41.6,
+   "duóde."
+  ],
+  [
+   28.0,
+   "pete"
+  ],
+  [
+   63.4,
+   "E:"
+  ],
+  [
+   57.8,
+   "soró-"
+  ],
+  [
+   25.3,
+   "zetérnam"
+  ],
+  [
+   65.5,
+   "i"
+  ],
+  [
+   50.2,
+   "enim"
+  ],
+  [
+   58.2,
+   ";"
+  ],
+  [
+   68.8,
+   "—"
+  ],
+  [
+   52.6,
+   "Evangelii,"
+  ],
+  [
+   57.6,
+   ":"
+  ],
+  [
+   0.0,
+   "recipient,"
+  ],
+  [
+   39.4,
+   "[UNE"
+  ],
+  [
+   55.1,
+   "iIS"
+  ],
+  [
+   42.2,
+   "szeculi"
+  ],
+  [
+   60.4,
+   "Ópera"
+  ],
+  [
+   45.8,
+   "1RGINIS"
+  ],
+  [
+   10.0,
+   "e"
+  ],
+  [
+   13.1,
+   "—ÀMÓ—H"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

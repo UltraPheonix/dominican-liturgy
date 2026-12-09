@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1036,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "950 DIE VI. MARTII. 1j.\n\nDIE IV. MARTII.\n\nS. CASIMIRI\nCONFESSOR IS.\nDUPJ.EX. Oratio.\n\nDeus qui inter regáles deD licias et mundi illécebras\nsanctum  Casimírum  virtutc\nconstántiæ roborásti : quæsumus ut ejus intercessióne fidéles tui terréna despiciant, et ad\ncæléstia semper aspirent. Per.\n\nIN I. NOCTURNO.\n\nPost Cineres, Lectiones Beátus vir. de Communi unius\nConfessoris non Pontificis,\npag. 81*.\n\nIN II. NOCTURNO.\nLectio iv. sili:\n\nASIMIRUS, patre Casimiro,\n\nmatre Elisabétha Austriaca Polóniæ régibus ortus, a\npuerítia sub óptimis magistris\npietáte et bonis ártibus instructus, juveníles artus áspero\ndomábat cilicio, et assíduis extenuábat jejuniis. Régii spreta\nlecti mollítie, dura cubábat\nhumo : et clam intempésta\nnocte, prae fóribus templórum\npronus in terra, divinam exorábat cleméntiam. In Christi contemplánda Passióne assiduus,\nMissárum solémniis ádeo erécta in Deum mente solébat adésse, ut extra se rapi viderétur.\n\nLectio v.\n\nATHOLICAM promovére fiQC summópere studuit,\net Ruthenórum schisma abolére : quaprópter Casimírum\npatrem induxit ut legem ferret, ne schismátici nova templa construerent, nec vétera\ncollabéntia restaurárent. Erga\npáuperes et calamitátibus oppréssos benéficus et miséricors, patris et defensóris egenorum nomen obtínuit. Virgi-\nJORDANI A PISIS.\n\nnitátem dénique, ab incunj.\nbulis usque ad extrémum vitæ\nspiritum, íntegram intemera.\ntámque servávit : gravi enim\npressus infirmitáte, mori pg.\ntius quam castitátis jacturam\nex medicórum consílio subíre\nconstánter decrévit.\nLectio vj.\nONSUMMATUS in brevi, vir.\nC tutibus et méritis plenus,\nprenuntiáto mortis die, inter\nSacerdótum et Religiosórum\nchoros spíritum Deo réddidit,\nanno ætátis vigésimo quinto,\nCorpus Vilnam delátum, mul.\ntis claret miráculis. Etenim,\npretérquam quod puélla de.\nfuncta vitam, cæci visum,\nclaudi gressum, et vàrii infirmi\nsanitátem ad ejus sepulcrum\nrecuperárunt : Lithuànis exíguo numero ad potentissimi\nhostis insperátam irruptiónem\ntrepidántibus in áere appárens,\ninsignem tribuit victóriam.\nQuibus permótus Leo Déci\nmus, eumdem Sanctórum catálogo adscripsit.\nIN III. NOCTURNO.\n\nHomilia in Evangelium Sint\nlumbi vestri. de Communi\nunius Confessoris non Pontificis, pag. 83*.\n\nDIE VI. MARTII.\n\nB. JORDANI A PISIS\n\nCONF. ORD. PRJED.\nDUPLEX. Oratio.\nDeus, qui beátum Jordánum, Confessórem tuum,\nevangélicæ prædicatiónis dignum minístrum effecísti : *x\nejus nobis imitatióne tríbue\noperári quæ præcipis, ut æter.\nnze mercédis fructum cónsequ!\nvaleámus. Per.\n\neei",
+ "chars": 2478,
+ "word_count": 369,
+ "mean_conf": 89.11,
+ "weak_pct": 7.32,
+ "weak_words": [
+  [
+   37.3,
+   "1j."
+  ],
+  [
+   62.3,
+   "DUPJ.EX."
+  ],
+  [
+   68.8,
+   " Casimírum"
+  ],
+  [
+   56.0,
+   "constántize"
+  ],
+  [
+   55.5,
+   "sili:"
+  ],
+  [
+   30.6,
+   "Polónize"
+  ],
+  [
+   69.3,
+   "domábat"
+  ],
+  [
+   69.3,
+   "pronus"
+  ],
+  [
+   69.3,
+   "in"
+  ],
+  [
+   0.0,
+   "terra,"
+  ],
+  [
+   0.0,
+   "divinam"
+  ],
+  [
+   0.0,
+   "assiduus,"
+  ],
+  [
+   56.8,
+   "QC"
+  ],
+  [
+   61.4,
+   "summópere"
+  ],
+  [
+   48.6,
+   "norum"
+  ],
+  [
+   63.0,
+   "|"
+  ],
+  [
+   31.2,
+   "incunj."
+  ],
+  [
+   29.8,
+   "pg."
+  ],
+  [
+   41.1,
+   "zetátis"
+  ],
+  [
+   63.2,
+   "pretérquam"
+  ],
+  [
+   36.7,
+   "NOCTURNO."
+  ],
+  [
+   53.1,
+   "PRJED."
+  ],
+  [
+   0.0,
+   "evangélicze"
+  ],
+  [
+   66.2,
+   "przedicatiónis"
+  ],
+  [
+   45.8,
+   "quae"
+  ],
+  [
+   57.2,
+   "zeter."
+  ],
+  [
+   35.8,
+   "eei"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

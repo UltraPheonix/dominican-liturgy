@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1000,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "918 DIE XXVII. OCTOBRIS. IN\n\nIN II. NOCTURNO.\n\nLectio iv.\n\nAMIANUS Finárii in. Ligu-\n\nria ex nóbili seque ac locuplete familia de Furchériis\nsæculo décimo quinto ineunte\nnatus est. Quis futurus esset\npuer iste, ex ipsa ejus infántia\nDeus insigni prodigio testátum vóluit : nam a deménte\nsubréptus, et diu a paréntibus\nconquisitus, tandem  ccelésti\nindicio invéntus fuit. Adolescéntiam lugréssus, eam juste\n, sanctéque perégit, et réliquo\nvite témpore nunquam ab institito declinávit. Ut autem\nfacilius bena cæléstia, quibus\ninhiábat, assequerétur, mundi\nopes et illécebras contémnens,\nPraedicatórum Ordini nomen\ndedit.\n\nLectio v.\n\nQHOLAN perfectiónis ingréssus, in excoléndis ómnibus\nvirtutibus totus fuit. Hinc sólide» sanctitátis. fundaménta\njáciens, in humilitáte profunde\nse exércuit : jejunio et abstinéntia corpus spiritui subjécit.\nDevotióne præcipuus, oratióni\nstuduit pro viribus, ac omnimoda morum honestáte praefulsit, Nil igitur mirum, si in\ncarne præter carnem vivens,\ncaritáte erga Deum exárserit,\nUt autem concréditi sibi a Dómino talénti lucrum cáperet,\ndiu noctuque sacris litteris talem dedit óperam, ut sciéntia\nclarus eváserit, et brevíssimo\ntémpore, licet gravissimo in-\n' cómmodo, nonnullos scripserit codices pla unctióne refértos.\n—À2Í——\n\nVIGILIA SS. SIMONIS ET JUDg,\n\nA,\nLectio vj.\nUM vero evangelizándi mu.\nnus Damiáno commissum\nfuisset, apostólico zelo incén.\nsus, pluribus in locis verbum\nDei annuntiávit, multósque e\nvitiórum cceno ad honéstam\nvitæ ratiónen  traduxit, Tan.\ndem suæ préedicatiónis cursu\nconsummáto, Régii Lépidi de.\ncumbens, magno fervóris spi.\nritu et devotióne ómnia christiánæ religiónis adjuménta\nsuscépit, ac méritis onustus,\nmortálen! vitam cum :;etérna\ncommutávit, anno  Démini\nmillésimo | quadringentésimo\nOctogésimo quarto. Sepultus\nin ecclésia ccenóbii sui Ordi-\nnis, miráculis coruscáre ccepit.\nQuaprópter ejus Relíquiis in\nvárias regiones delátis, exinde\npublicum ecclesiásticum cultum obtinuit, Quem ad hzc\nusque témpora propagátum\nPius Nonus Póntifex Máximus\nex sacrórum Rítuum Congregatiónis consálto approbavit,\net ut ejus festum cum Officioet\nMissa in univérso Prædicatórum Ordine celebrarétur benigne indulsit.\nIN III. NOCTURNO.\nHomilia in Evangelium Sint\n\nlumbi. de Communi unius\nConfessoris non Pontificis,\n\npag. 83*.\n\nDIE XXVII. OCTOBRIS.\nIN VIGILIA\nSS. SIMONIS ET JUDA\nAPOSTOLORUM.\nHomilia in Evangelium Ego\nsum vitis vera,, ut in Communt\nunius Martyris, pag. 51*.",
+ "chars": 2431,
+ "word_count": 368,
+ "mean_conf": 86.35,
+ "weak_pct": 11.41,
+ "weak_words": [
+  [
+   50.5,
+   "Finárii"
+  ],
+  [
+   69.5,
+   "in."
+  ],
+  [
+   16.5,
+   "seque"
+  ],
+  [
+   60.4,
+   "familia"
+  ],
+  [
+   41.5,
+   "szeculo"
+  ],
+  [
+   0.0,
+   "insigni"
+  ],
+  [
+   59.1,
+   "testá-"
+  ],
+  [
+   0.0,
+   " ccelésti"
+  ],
+  [
+   50.3,
+   "lugréssus,"
+  ],
+  [
+   1.3,
+   "vite"
+  ],
+  [
+   67.1,
+   "stitito"
+  ],
+  [
+   68.4,
+   "declinávit."
+  ],
+  [
+   52.4,
+   "czeléstia,"
+  ],
+  [
+   7.0,
+   "Praedicatórum"
+  ],
+  [
+   10.6,
+   "QHOLAN"
+  ],
+  [
+   11.7,
+   "lide»"
+  ],
+  [
+   60.3,
+   "sanctitátis."
+  ],
+  [
+   67.8,
+   "exércuit"
+  ],
+  [
+   4.6,
+   "spiritui"
+  ],
+  [
+   58.5,
+   "fülsit,"
+  ],
+  [
+   52.9,
+   "cáperet,"
+  ],
+  [
+   51.8,
+   "'"
+  ],
+  [
+   30.2,
+   "nonnullos"
+  ],
+  [
+   0.0,
+   "—À2Í——"
+  ],
+  [
+   0.0,
+   "JUDg,"
+  ],
+  [
+   28.9,
+   "A,"
+  ],
+  [
+   52.0,
+   "ratiónen"
+  ],
+  [
+   52.0,
+   " tradüxit,"
+  ],
+  [
+   63.9,
+   "suze"
+  ],
+  [
+   67.1,
+   "préedicatiónis"
+  ],
+  [
+   69.1,
+   "de."
+  ],
+  [
+   67.4,
+   "spi."
+  ],
+  [
+   43.2,
+   "onüstus,"
+  ],
+  [
+   0.0,
+   "mortálen!"
+  ],
+  [
+   43.2,
+   ":;etérna"
+  ],
+  [
+   68.4,
+   " Démini"
+  ],
+  [
+   52.4,
+   "|"
+  ],
+  [
+   33.4,
+   "ccenóbii"
+  ],
+  [
+   12.1,
+   "regiones"
+  ],
+  [
+   57.7,
+   "beni-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 174,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "88 FERLA QUINTA -\n\nEt usque in senéctam et sénium : * Deus ne derelínquas\nme,\n\nDonec annuntiem bráchium\ntuum * generatióni omni, quæ\nventura est :\n\nPoténtiam tuam, et justitiam\ntuam Deus usque in altissima,\nquæ fecisti magnália : * Deus\nquis sínilis tibi ?\n\nQuantas ostendisti mihi tribulatiónes multas et malas : *\net convérsus vivificásti me : *\net de abyssis terrae iterum reduxisti me :\n\nMultiplicásti magnificéntiam\ntuam : * et convérsus consolátus es me.\n\nNam et ego confitébor tibi in\nvasis psalmi veritátem tuam : *\nDeus psallam tibi in cithara,\nsanctus Israel.\n\nExsultábunt lábia mea cum\ncantávero tibi : * et ánima\nmea, quam redemisti.\n\nSed et lingua mea tota die\nmeditábitur justítiam tuam : *\ncum confusi et revériti fuerint\nqui quærunt mala mihi.\n\nPsalmus 71.\nDs judicium tuum regi\nda : * et justítiam tuam\nfilio regis :\n\nJudicáre pópulum tuum in\njustitia, * et páuperes tuos in\njudicio.\n\nSuscipiant montes pacem pópulo : * et colles justitiam.\n\nJudicábit páuperes pópuli, £et\nsalvos fáciet filios páuperum : *-\net humiliábit calumniatórem.\n\nEt permanébit cum sole, et\nante lunam, * in generatióne\net generatiónem.\n\nDescéndet sicut pluvia in vel-.\nlus : * et sicut stillicídia stillántia super terram.\nAD MATUTINUM. E\n\nOriétur in diébus ejus justitia\net abundántia pacis : * doncc\nauferátur luna.\n\nEt dominábitur a mari usque\nad mare : * et a flumine usque\nad términos orbis terrárum.\n\nCoram illo prócident ZEthi.\nopes : * et inimíci ejus terram\nlingent.\n\nReges Tharsis, et ínsulæ mu.\nnera ófferent : * reges Ara.\nbum, et Saba dona adducent :\n\nEt adorábunt eum omnes re.\nges terrde : * omnes gentes\nsérvient ei :\nQuia liberábit páuperem a\n\npoténte :*etpáuperem, cui non\nerat adjutor.\n\nParcet páuperi et ínopi : * et\nánimas páuperum salvas fáciet.\n\nEx usuris et iniquitáte réd-\nimet ánimas eórum : * et honorábile nomen eórum coram\nillo. .\n\nEt vivet, et dábitur ei de auro Arábiæ, * et adorábunt de\nipso semper : * tota die benedícent ei.\n\nEt erit firmaméntum in terra\nin summis móntium, $ superextollétur super Libanum fructus ejus : * et floréóbunt de civitáte sicut foenum terrae.\n\nSit nomen ejus benedictum in\nsaecula : * ante solem pérmanet nomen ejus.\n\nEt benedicéntur in ipso omnes\ntribus terræ : * omnes gentes\nmagnificábunt cum.\n\nBenedictus Dóminus Deus\nIsrael, * qui facit mirabilia\nsolus : 4\n\nEt benedictum nomen majestátis ejus in ætérnum : et\nreplébitur majestáte ejus omnis\nterra : * fiat, fiat. ud\n\nAna. Esto mihi Dómine in\nDeum protectórem.\n\num. E: —M",
+ "chars": 2479,
+ "word_count": 447,
+ "mean_conf": 89.08,
+ "weak_pct": 6.94,
+ "weak_words": [
+  [
+   68.4,
+   "FERLA"
+  ],
+  [
+   33.8,
+   "-"
+  ],
+  [
+   63.2,
+   "quae"
+  ],
+  [
+   36.3,
+   "fecisti"
+  ],
+  [
+   46.8,
+   "sínilis"
+  ],
+  [
+   0.0,
+   "iterum"
+  ],
+  [
+   0.0,
+   "redemisti."
+  ],
+  [
+   22.9,
+   "Ds"
+  ],
+  [
+   58.9,
+   "Judicáre"
+  ],
+  [
+   63.3,
+   "*-"
+  ],
+  [
+   20.9,
+   "vel-."
+  ],
+  [
+   25.3,
+   "E"
+  ],
+  [
+   50.2,
+   "justitia"
+  ],
+  [
+   65.4,
+   "doncc"
+  ],
+  [
+   45.1,
+   "ZEthi."
+  ],
+  [
+   27.0,
+   "ófferent"
+  ],
+  [
+   16.9,
+   "terrde"
+  ],
+  [
+   55.4,
+   "|"
+  ],
+  [
+   55.4,
+   ":*etpáuperem,"
+  ],
+  [
+   26.9,
+   "floréóbunt"
+  ],
+  [
+   0.0,
+   "terrae."
+  ],
+  [
+   0.0,
+   "benedictum"
+  ],
+  [
+   66.7,
+   "saecula"
+  ],
+  [
+   37.3,
+   "terree"
+  ],
+  [
+   68.5,
+   "magnificábunt"
+  ],
+  [
+   47.9,
+   "4"
+  ],
+  [
+   44.9,
+   "zetérnum"
+  ],
+  [
+   17.2,
+   "et"
+  ],
+  [
+   38.9,
+   "um."
+  ],
+  [
+   0.0,
+   "E:"
+  ],
+  [
+   60.0,
+   "—M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

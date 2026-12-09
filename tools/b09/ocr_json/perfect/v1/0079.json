@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 79,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 230.0,
+ "text": "INDEX ALPHABETICUS.\n\nPii Quinti PP. C. O. P. 5 Maii. Temp. Pasch. .\nPost Tri\n\nPlacidi et Sociorum MM. 5 Oct.\n\nPolycarpi E. M. 26 Jan.\n\nPræsentatio B. Mariæ V. 21 Nox.\n\nPraxedis V. 21 Jul. . 2 à .\n\nPrimi et Feliciani MM. 9 Jun. Temp. Pasch. .\n\nPost Trin.\n\nPrisce V. M. 18 Jan\nProcessi et Martiniani MM. 3 Jul.\nProcopii Abbatis. 11 Jul.\nProti et Hyacinthi MM. 1l Jul. 3\nPudentianæ V. 19 Maii. Temp. pasch.\n\nPost Tri\nPurificatio B. Mariæ V. 2 Febr.\n\nuatuor Coronatorum MM. 10 Nov.\nuintini M. 31 Oct\nuirici et Julittæ M. 16 Jun.\n\nRaphaclis Archangeli. 24 Oct. .\nRaymundi a Capua C. O. P. 5 Oct.\nRaymundi Nonnati C. 31 Aug.\nRaymundi de Pennafort C. o p.23 Jan. .\nReginaldi C. O. P. 12 Febr. :\nReliquiarum atc ÉD 30 ex.\nRemigii E. C. 1 Oct.\n\nRochi C. 18 Aug.\n\nRomualdi Abbatis. 7 Febr. 4\n\nRose a Lima V. O. P. 30 Aug. .\n\nRose a Viterbio V. 7 Sept.\n\nRosarii B. M.V. Dom. in \"calendis vel hu post calendas\nRufi E. M. 27 Aug. :\n\nSabinæ Mart. 29 Aug.\nSadoc et Sociorum MM. O. P. 2 Jun. Temp. Pasch.\nPost Trin. .\nSanguinis D. N. Jesu Christi (Prefiosissiimi. Rer\npost Dom. iv. Quadragesima. :\nSaturnini E. M. 29 Nov. j\n\nScholasticee V. 10 Febr...\nSebastiani Maggi C. O. P. 16 Dec.\nSeptem Fratrum MM. 10 Jul. .\nSeptem Fundatorum Ordinis Servorum B. M. V.17\nSergii, Bacchi. Marcelli et Apulei MM. 20 9a.\nServatii E. C. 22 Maii. Temp. Pasch.\nPost Trin.\nSibylline V. O. P. 18 Mart.\nSilvestri PP. C. 31lDec. .\nSimonis et Juda: Apostolorum. 28 Oct.\nSimonis Ballacchii C. O. P. 3 Nov. .\nSindonis D. N. Jesu Christi (Sanctissima). Feria Ly\nDom. ij. Quadragesimæ . ;\nS. Sixti. Vide Xysti .\nStanislai E. M. 11 Maii. Temp. Pasch.\nPost Trin. .\nIxxiij.\n\nPARTE\nI\n. H\n\nsOct. 1\n\nria vj.\n\nFebr. I\n\nPAGINA",
+ "chars": 1676,
+ "word_count": 327,
+ "mean_conf": 88.97,
+ "weak_pct": 10.7,
+ "weak_words": [
+  [
+   52.2,
+   "."
+  ],
+  [
+   67.9,
+   "V."
+  ],
+  [
+   67.9,
+   "21"
+  ],
+  [
+   40.6,
+   "à"
+  ],
+  [
+   31.1,
+   "."
+  ],
+  [
+   66.9,
+   "3"
+  ],
+  [
+   16.5,
+   "pasch."
+  ],
+  [
+   65.0,
+   "M."
+  ],
+  [
+   33.5,
+   "o"
+  ],
+  [
+   36.4,
+   "p.23"
+  ],
+  [
+   61.2,
+   "Jan."
+  ],
+  [
+   61.2,
+   "."
+  ],
+  [
+   34.7,
+   ":"
+  ],
+  [
+   52.2,
+   "atc"
+  ],
+  [
+   41.7,
+   "ÉD"
+  ],
+  [
+   60.8,
+   "ex."
+  ],
+  [
+   60.8,
+   "4"
+  ],
+  [
+   69.2,
+   "Rose"
+  ],
+  [
+   29.5,
+   "\"calendis"
+  ],
+  [
+   17.5,
+   "hu"
+  ],
+  [
+   0.0,
+   "(Prefiosissiimi."
+  ],
+  [
+   63.0,
+   "Rer"
+  ],
+  [
+   62.6,
+   "Quadragesima."
+  ],
+  [
+   31.9,
+   ":"
+  ],
+  [
+   56.0,
+   "j"
+  ],
+  [
+   61.4,
+   "Scholasticee"
+  ],
+  [
+   37.6,
+   "Febr..."
+  ],
+  [
+   38.6,
+   "Ly"
+  ],
+  [
+   55.1,
+   "Quadragesimz"
+  ],
+  [
+   55.1,
+   "."
+  ],
+  [
+   30.5,
+   ";"
+  ],
+  [
+   66.7,
+   "."
+  ],
+  [
+   66.7,
+   "H"
+  ],
+  [
+   58.5,
+   "sOct."
+  ],
+  [
+   52.6,
+   "1"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.34
+}

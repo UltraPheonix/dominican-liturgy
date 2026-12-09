@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 673,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "er —— —À\n\nORATIONIS\n\nIN III. NOCTURNO.\nPsalmus 5.\n\nDomine quid  multiplicáti\nDis qui tribulant me? *\nmulti insurgunt advérsum me,\nMulti dicunt ánimae meæ :*\nNon est salus ipsi in Deo\nejus.\n\nTu autem Dómine suscéptor\nmeus es, * elória mea, et exáltans caput meum.\n\nVoce mea ad Dóminum clamávi : * et exaudivit me de|\nmonte sancto suo,\n\nEgo dormívi, et soporátus\nsum : * et exsurréxi, quia Dóminus suscépit me.\n\nNon timébo millia pópuli\nCircumdántis me : * exsurge\n\nDómine, salvum me fac Deus\nmeus,\n\nQuóniam tu percussísti omnes adversántes mihi sine\ncausa : * dentes peccatórum\ncontrivisti.\n\nDómini est salus : * et super\npópulum tuum benedictio tua.\n\nAna, Tribulátio, et angustia\ninvenérunt me : mandáta tua\nmeditátio mea est.\n\nPsalmus r2.\nsQUEQUO Dómine oblivisceris me in finem? * Us.\n\nquequo avértis fáciem tuam a\nme?\n\nQuámdiu ponam consilia in\n\nnima mea, * dolórem in corde\nmco per diem?\n\nUsquequo exaltábitur inimiCus meus super me? * réspice,\net exáudi me Dómine Deus\nmeus,\n\nIllámina óculos meos ne unquam obdórmiam in morte : *\nnéquándo dicat inimicus meus:\nPreválui advérsus eum.\n\nQui tríbulant me, exsultá-'\n\nbunt si motus fuero : * ego autem in misericórdia tua sperávi,\n\nExsultábit cor meum in salutáàri tuo : * cantábo Dómino\nqui bona tríbuit mihi : * et\npsallam nómini Dómini altíssimi.\n\nAna. Sustínui qui simul contristarétur, et non fuit : et qui\nconsolarétur, et non invéni,\n\nPsalmus 87.\n\nXs Deus salutis meæ : *\nin die clamávi, et nocte\ncoram te.\n\nIntret in conspéctu tuo orátio mea : * inclina aurem tuam\nad precem meam :\n\nQuia repléta est malis ánima\nmea : * et vita mea inférno\nappropinquá vit.\n\nA:stimátus sum cum descendéntibus in lacum : * factus\nsum sicut homo sine adjutório, inter mórtuos liber :\n\nSicut vulneráti dormiéntes\nin sepulcris, * quorum non es\nmemor amplius : * et ipsi de\nmanu tua repulsi sunt,\n\nPosuérunt me in lacu inferióri : * in tenebrósis, et iu\numbra mortis.\n\nSuper me confirmátus est\nfuror tuus : * et omnes fluctus\ntuos induxisti super me.\n\nLonge fecisti notos meos a\nme : * posuérunt me abominaLiónem sibi.\n\nTráditus sum, et non egrediébar : * óculimei languérunt\nprae inópia.\n\nClamávi ad te Dómine tota\ndie : * expándi ad te manus\nnteas,\n\nNumquid mórtuis fácies mirabília : * aut médici suscitábunt, et confitebuntur tibi?",
+ "chars": 2271,
+ "word_count": 421,
+ "mean_conf": 89.46,
+ "weak_pct": 6.89,
+ "weak_words": [
+  [
+   19.9,
+   "er"
+  ],
+  [
+   20.9,
+   "——"
+  ],
+  [
+   66.0,
+   "quid"
+  ],
+  [
+   69.1,
+   " multiplicáti"
+  ],
+  [
+   55.1,
+   "Dis"
+  ],
+  [
+   21.5,
+   "tribulant"
+  ],
+  [
+   46.4,
+   "Circumdántis"
+  ],
+  [
+   67.7,
+   "exsürge"
+  ],
+  [
+   36.3,
+   "Dómine"
+  ],
+  [
+   39.7,
+   "mco"
+  ],
+  [
+   31.7,
+   "Illámina"
+  ],
+  [
+   23.0,
+   "inimicus"
+  ],
+  [
+   35.4,
+   "exsultá-'"
+  ],
+  [
+   58.2,
+   "rávi,"
+  ],
+  [
+   24.3,
+   "táàri"
+  ],
+  [
+   60.0,
+   "Afia."
+  ],
+  [
+   52.2,
+   "Xs"
+  ],
+  [
+   49.1,
+   ":"
+  ],
+  [
+   49.1,
+   "*"
+  ],
+  [
+   14.5,
+   "appropinquá"
+  ],
+  [
+   14.5,
+   "vit."
+  ],
+  [
+   0.0,
+   "A:stimátus"
+  ],
+  [
+   32.2,
+   "vulneráti"
+  ],
+  [
+   53.0,
+   "€"
+  ],
+  [
+   67.7,
+   "amplius"
+  ],
+  [
+   41.9,
+   "rióri"
+  ],
+  [
+   41.8,
+   ":"
+  ],
+  [
+   41.8,
+   "*"
+  ],
+  [
+   59.4,
+   "nteas,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

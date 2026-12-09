@@ -1,0 +1,124 @@
+{
+ "volume": 2,
+ "pdf_page": 171,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "—\n\nFERIA QUINTA A\n\nPsalmus 72.\n\nUAM bonus Israel Deus *|\nhis, qui recto sunt corde!\n\nMei autem pene moti sunt pe-\ndes : * pene effusi sunt gressus\nmei,\n\nQuia zelávi super iníquos, »|\npacem peccatórum videns.\nQuia non est respéctus morti\neórum : * et firmaméntum in\n\nplaga eórum.\n\n[nlabóre hóminum non sunt, *\net cum hominibus non flagellabuntur :\n\nIdeo ténuit eos supérbia, *\nopérti sunt iniquitáte et impietáte sua.\n\nPródiit quasi ex ádipe iaíquitas eórum : * transiérunt in\nafféctum cordis.\n\nCogitavérunt, et locuti sunt\nnequitiam : * iniquitàtem in\nexcelso locuti sunt.\n\nPosuérunt in cœlum os suum :* et lingua eórum traunsivit in terra.\n\nIdeo  convertétur pópulus\nmeus hic : * et dies pleni inveniéntur in eis.\n\nEt dixérunt : Quómodo scit\nDeus, * et si est sciéntia in\nexcélso?\n\nEcce ipsi peccatóres, et abun-\n\ndántes in seculo, * obtinué-\n\nrunt divítias.\n.Et dixi : * Ergo sine causa\nJustificávi cor meum, * et\nlavi inter innocéntes manus\nmeas:\n\nEt fui flagellátus tota die, *\net castigátio mea in matutinis.\n5i dicébam : Narrábo sic : *\necce natiónem filiórum tuórum\nreprobávi,\n\nExistimábam ut cognóscerem\n\nhoc, * labor est ante me :\nDonec intrem in Sanctuárium\n\np MATUTINUM. 89\n\nDei : * et intélligam in novíssimis eórum.\n\nVerumtamen propter dolos\nposuisti eis : * dejecísti eos\ndum allevaréntur.\n\nQuómodo facti sunt in desolatiónem, subito defecérunt :*\nperiéruat propter iniquitátem\nsuam.\n\nVelut sómnium surgéntium\nDómine, * in civitáte tua imáginem ipsórum ad níhilum rédiges.\n\nQuia inflammátum est cor\nmeum, * et renes mei commutáti sunt : * et ego ad nihilum\nredáctus sum, et nescívi.\n\nUt juméntum factus sum apud\nte : * et ego semper tecum.\n\n\"Tenuísti manum déxteram\nmeam : * et in voluntáte tua\ndeduxisti me, * et cum glória\nsuscepisti me.\n\nQuid enim mihi est in caelo? *\netate quid vólui super terram?\n\nDefécit caro mea, et cor\nmeum : * Deus cordis mei, et\npars mea Deus in ætérnum.\n\nQuia ecce, qui elóngant se a\nte, peribunt : * perdidisti omnes, qui fornicántur abs te.\n\nMihi autem adhærére Deo\nbonum est: * pónere in Dómino Deo spem meam :\n\nUt annuntiem omnes prædicatiónes tuas, * in portis filiæ\nSion.\n\nPsalmus 73.\nT TT quid Deus repulisti in finem : * irátus est furor\ntuus super oves páscuac tuæ?\n\nMemor esto congregationis\ntuæ, * quam possedisti ab initio. '\n\nRedemísti virgam hereditátis\ntuæ : * mons Sion, in quo habitásti in eo.",
+ "chars": 2354,
+ "word_count": 432,
+ "mean_conf": 89.47,
+ "weak_pct": 6.25,
+ "weak_words": [
+  [
+   55.7,
+   "—"
+  ],
+  [
+   11.3,
+   "Israel"
+  ],
+  [
+   63.9,
+   ":"
+  ],
+  [
+   58.0,
+   "»|"
+  ],
+  [
+   69.7,
+   "[nlabóre"
+  ],
+  [
+   0.0,
+   "hominibus"
+  ],
+  [
+   31.1,
+   "iniquitàtem"
+  ],
+  [
+   25.1,
+   "excelso"
+  ],
+  [
+   7.5,
+   "locuti"
+  ],
+  [
+   55.4,
+   "trauns-"
+  ],
+  [
+   41.9,
+   "seculo,"
+  ],
+  [
+   69.1,
+   "meas:"
+  ],
+  [
+   30.5,
+   "p"
+  ],
+  [
+   35.9,
+   "periéruat"
+  ],
+  [
+   51.9,
+   "nescívi."
+  ],
+  [
+   64.9,
+   ":"
+  ],
+  [
+   64.9,
+   "*"
+  ],
+  [
+   44.4,
+   "\"Tenuísti"
+  ],
+  [
+   64.0,
+   "€"
+  ],
+  [
+   26.8,
+   "peribunt"
+  ],
+  [
+   52.4,
+   "adhzerére"
+  ],
+  [
+   62.8,
+   "fi-"
+  ],
+  [
+   45.8,
+   "páscuac"
+  ],
+  [
+   40.7,
+   "tuze?"
+  ],
+  [
+   0.0,
+   "congregationis"
+  ],
+  [
+   60.8,
+   "tio."
+  ],
+  [
+   49.2,
+   "'"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

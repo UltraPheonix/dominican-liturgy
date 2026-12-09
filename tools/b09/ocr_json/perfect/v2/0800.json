@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 800,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "718 EADEM DIE XXIII. AUGUS\n\nIn utrisque Vesperis et Laudibus Memoria de Octava die\nSimplici S. Hyacinthi, ut infra\nsub titulo Eadem die xxiij. Augusti, pag. 718. et pag. 719.\nnotatuin est,\n\nIN I. NOCTURNO.\n\nLectiones Beátus vir. de Communi unius Confessoris non\nPontificis, pag. 81*.\n\nIN II. NOCTURNO,\nLectio iv,\nEATUS Jacóbus, Mevánire\nin Umbria piis nobilibusque ortus paréntibus, quantus\nin adulta ætáte futurus esset,\nporténta caeléstia preemonstrárunt. Adoléscens Spoléti Prædicatórum Ordinem ampléxus,\ninter prima Religiónis tirocinia miráculis clarére cepit,\nbrevique compéndio simul ad\nsanctitátis et litteraturze ápicem pervénit, ádeo ut vigésimo quinto ætátis anno concréditum ei fuerit munus apostólicæ praedicatiónis. Nec sine\nfructu : nam renascéntem in\nUmbria Nicolaitárum hæresim\nfunditus profligávit : ipsumque tandem Ortinéllum pestiferae sectae coryphaeum ad publicam erróris detestatiónem\nperduxit,\nLectio v.\nOMNI parcissimus, ad exémplum sancti Patris sui Domínici, ter singulis nóctibus\naspérrimo flagéllo corpusculum suum cruentábat. Caténam\nférream ita lumbis astrinxerat,\nut deinceps avélli non potuerit. Virginea puritas, doctrinae\nfama, vitæ innocéntia, coruscátio tot miraculórum, plausus et admirátio pópuli Jacóbo\nanxium ztérng damnatiónis\nSTI. IN OCT. S. HYACINTHI\n\nmenm ádeo non Alleviárung\nut vix non succubuerit desolàá.\ntus, donec imágo Crucifíxi c,\nlateráli vulnere Servum Dei\ncopióso sánguinis imbre totum\nperfudisset, áddita caelésti hac\nvoce : Sanguis iste sit in s.\ngnum tuæ salutis,\nLectio vj.\nA fORIENTI visibiles astité.\nrunt Christus Salvátor\n\nVirgo Deípara, sancti Geór.\ngius Martyr, et Patriárcha Do.\nmínicus. Sub commendatióne\nánimæ vox désuper insónuit :\nNon Deum pro ipso, sed ipsum\npro vobis invocáte, Defuncii\ncorpus intra trecéntos ab óbitu\nannos ter in locum decentiórem translátum, tótidem vici-\nbus repértum fuit integrum et\nincorruptum ; illádque primis\ndiébus Maii pie inviséntibus\nBonifácius Nonus Indulgéntias\nbenigne concéssit, ac dénique\nClemens Papa Décimus ex sacrórum Rítuum Sentus consulto solémnem hujus Beáti\nfestivitátem ad totum Prædicatórum Ordinem exténdit.\n\nIN III. NOCTURNO.\nHomilia in Evangelium Respóndens Jesus dixit : Confiteor tibi Pater. de Communi\nunius Confessoris non Pontifi\ncis, pag. 82*.\n\n—\n\nEADEM DIE XXLI. AUGUSTI.\nIN OCTAVA S. HYACINTHI.\nSIMPLEX,\n\nAd Memoriam in j. Vespens\nAna., Magnus præco llyactm\nthus ad justitiam erudivit mul-\ntos : Christi subégit légibus\ndivérsos natiónum pópulos.\n\nDEZ",
+ "chars": 2481,
+ "word_count": 383,
+ "mean_conf": 87.12,
+ "weak_pct": 9.4,
+ "weak_words": [
+  [
+   52.2,
+   "Mevánire"
+  ],
+  [
+   28.1,
+   "nobilibus-"
+  ],
+  [
+   55.0,
+   "caeléstia"
+  ],
+  [
+   29.3,
+   "cepit,"
+  ],
+  [
+   53.4,
+   "ádeo"
+  ],
+  [
+   40.1,
+   "con-"
+  ],
+  [
+   30.9,
+   "stólicze"
+  ],
+  [
+   37.6,
+   "sectae"
+  ],
+  [
+   42.7,
+   "coryphaeum"
+  ],
+  [
+   50.0,
+   "cruentábat."
+  ],
+  [
+   41.4,
+   "potüe-"
+  ],
+  [
+   52.1,
+   "Virginea"
+  ],
+  [
+   0.0,
+   "ztérng"
+  ],
+  [
+   59.9,
+   "STI."
+  ],
+  [
+   36.1,
+   "HYACINTHI"
+  ],
+  [
+   27.4,
+   "menm"
+  ],
+  [
+   13.0,
+   "Alleviárung"
+  ],
+  [
+   29.2,
+   "desolàá."
+  ],
+  [
+   34.7,
+   "c,"
+  ],
+  [
+   66.9,
+   "Dei"
+  ],
+  [
+   26.6,
+   "totum"
+  ],
+  [
+   57.1,
+   "perfudisset,"
+  ],
+  [
+   56.9,
+   "voce"
+  ],
+  [
+   37.5,
+   "s."
+  ],
+  [
+   63.9,
+   "fORIENTI"
+  ],
+  [
+   46.7,
+   "integrum"
+  ],
+  [
+   53.1,
+   "illádque"
+  ],
+  [
+   40.5,
+   "benigne"
+  ],
+  [
+   0.0,
+   "Sentus"
+  ],
+  [
+   50.0,
+   "festivitátem"
+  ],
+  [
+   68.4,
+   "exténdit."
+  ],
+  [
+   69.0,
+   "Pontifi"
+  ],
+  [
+   56.1,
+   "XXLI."
+  ],
+  [
+   33.1,
+   "Aha,"
+  ],
+  [
+   9.1,
+   "llyactm"
+  ],
+  [
+   34.8,
+   "DEZ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

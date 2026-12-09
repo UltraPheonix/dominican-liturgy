@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1487,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM DEI\n\nLectio j. Job 7.\naRcE mihi Dómine, nihil\np enim sunt dies mei. Quid\nest homo, quia magnificas\neum? aut quid appónis erga\neum cor tuum ? Vísitas eum diluculo, et subito probas illum.\nUsquequo non parcis mihi,\nnec dimíttis me ut glutiam saliram meam? Peccávi, quid\n(àciam tibi o custos hóminum?\nQuare posuísti me contrárium\ntibi, et factus sum mihimetipsi\ngravis? Cur non tollis peccátum meum, et quare non aufers iniquitátem meam? Ecce,\nnunc in pulvere dórmiam : et\ns mane me Qquzesieris, non\nsubsistam. . .\n* Lectiones terminentur sine\nTu autem.vel alia conclusione.\nE.j. Credo quod Redémptor\nmeus vivit, et in novissimo die\nde terra surrecturus sum : et\nin carne mea vidébo Deum\n* Salvatórem meum. Y. Quem\nvisurus sum ego ipse, et non\nálius, et óculi mei conspectuuri\nsunt, — Salvatórem meum.\nLectio ij. Job ro.\nt eorr ánimam meam vitae\nmez, dimittam advérsum\nme elóquium meum, loquar in\namaritudine ánimæ meæ. Dicam Deo : Noli me condemnáre : índica mihi cur me ita\nJudices. Numquid bonum tibi\nvidétur, si calumniéris me, et\nOpprimas me opus mánuum\ntuárum, et consilium  impiórum ádjuves? Numquid óculi\ncárnei tibi sunt : aut sicut videt homo, et tu vidébis? Numquid sicut dies hóminis dies\ntui, et anni tui sicut humána\nSunt témpora, ut qu:zeras iniquitàtem meam, et peccátum\n\n—Á\nFUNCTORUM. 181*\n\nmeum scrutéris? Et scias quia\nnihil impium fécerim, cum sit\nnemo qui de manu tua possit\neruere.\nEy.ij. Qui Lázarum resuscitásti\namonuméntofcetidum: *Tu eis\nDóminedonaréquiem,etlocum\nindulgéntiae. Y. Qui venturus\nes judicáre vivos et mórtuos, et\nsaeculum per ignem. — Tu eis.\nLectio iij. Job 10.\nANUS tuæ, Dómine, fecérunt me, et plasmavérunt me totum in circuitu : et\nsic repénte præcipitas me?\nMeménto quaso quod sicut\nlutum féceris me, et in pulverem reduces me. Nonne sicut\nlac mulsísti me,et sicut cáseum\nme coagulásti ? Pelle et cárnibus vestisti me : Óssibus et nervis compegisti me. Vitam et\nmisericórdiam tribuisti mihi,\net visitátio tua custodivit spíritum meum.\nly. iij. Dómine, quando véneris judicáre terram, ubi me\nabscóndam a vultu iræ tuae :\n* Quia peccávi nimis in vita\nmea? V. Commíssa mea pavésco, et ante te erubésco : dum\nvéneris judicáre, noli me condemnáre. — Quia.\n\nIN II. NOCTURNO.\nPsalmus 22.\n\nOMINUS regit me, et nihil\nD mihi déerit : * in loco páscuæ ibi me collocávit.\n\nSuper aquam refectiónis educávit me : * ánimam meam\ncon vértit. .\n\nDeduxit me super sémitas justítiæ, * propter nomen suum.\n\nNam, et si ambulávero in\nmédio umbrae mortis, non timébo mala : * quóniam tu mecum es.",
+ "chars": 2523,
+ "word_count": 452,
+ "mean_conf": 90.29,
+ "weak_pct": 6.64,
+ "weak_words": [
+  [
+   30.7,
+   "aRcE"
+  ],
+  [
+   29.5,
+   "lüculo,"
+  ],
+  [
+   68.5,
+   "parcis"
+  ],
+  [
+   49.9,
+   "(àciam"
+  ],
+  [
+   45.3,
+   "Qquzesieris,"
+  ],
+  [
+   60.7,
+   "E.j."
+  ],
+  [
+   0.0,
+   "novissimo"
+  ],
+  [
+   67.7,
+   "óculi"
+  ],
+  [
+   62.9,
+   "conspectuüri"
+  ],
+  [
+   68.6,
+   "t"
+  ],
+  [
+   51.2,
+   "eorr"
+  ],
+  [
+   38.7,
+   "ánimze"
+  ],
+  [
+   0.0,
+   "Jüdices."
+  ],
+  [
+   41.3,
+   " impió-"
+  ],
+  [
+   22.6,
+   "qu:zeras"
+  ],
+  [
+   63.0,
+   "quitàtem"
+  ],
+  [
+   30.4,
+   "—Á"
+  ],
+  [
+   35.6,
+   "impium"
+  ],
+  [
+   16.2,
+   "Ey.ij."
+  ],
+  [
+   65.2,
+   "amonuméntofcetidum:"
+  ],
+  [
+   19.9,
+   "indulgéntiae."
+  ],
+  [
+   65.9,
+   "tu:e,"
+  ],
+  [
+   35.9,
+   "przcipitas"
+  ],
+  [
+   51.4,
+   "mulsísti"
+  ],
+  [
+   57.0,
+   "coagulásti"
+  ],
+  [
+   57.0,
+   "?"
+  ],
+  [
+   41.3,
+   "Óssibus"
+  ],
+  [
+   62.2,
+   "ly."
+  ],
+  [
+   63.0,
+   "iij."
+  ],
+  [
+   13.9,
+   "collocávit."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

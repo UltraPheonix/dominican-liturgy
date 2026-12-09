@@ -1,0 +1,80 @@
+{
+ "volume": 1,
+ "pdf_page": 1362,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "56* COMMUNE PLURIN\n\nIN II. NOCTURNO.\n\nPsalmus 14.\nDomine quis habitàábit in\ntabernaculo tuo? * aut\nquis requiéscet in monte sancto tuo?\n\nQui ingréditur sine mácula, *\net operátur justitiam :\n\nQui lóquitur veritátem in\ncorde suo, * qui non egit dolum in lingua sua :\n\nNec fecit próximo suo malum, * et oppróbrium non accépit — advérsus — próximos\nSuos.\n\nAd níhilum deductus est in\nconspéctu ejus malignus : *\ntiméntes autem Dóminum glorificat :\n\nQui jurat próximo suo, et\nnon décipit, $ qui pecuniam\nsuam non dedit ad usuram, *\net munera super innocéntem\nnon accépit :\n\nQui facit hæc, * non movébitur in ætérnum. ,\nAna. Dabo Sanctis meis locum nominátum in regno Patris mei, dicit Dóminus.\n\nPsalmus 15.\nCos me Dómine, quóniam sperávi in te. * Dixi\nDómino : Deus meus es tu,\nquóniam bonórum meórum\nnon eges.\n\nSanctis, qui sunt in terra\nejus, * mirificávit omnes voluntátes meas in eis.\nMultiplicátae sunt infirmitátes eórum : * póstea acceleravérunt.\n\nNon congregábo conventicula eórum de sanguínibus : *\nnec memor ero nóminum eórum per lábia mca.\n\nDóminus pars  hereditátis\nde m\n\nIORUM MARTYRUM.\n\nmeæ, et cálicis mei :* ty &\nqui  restítues — hereditátem\nmeam mihi,\n\nFunes cecidérunt mihi in prz.\ncláris : * étenim heréditas mea\npræclára est mihi.\n\nBenedícam | Dóminum, qui\ntribuit mihi intelléctum : *\ninsuper et usque ad noctem\nincrepuérunt me renes mei.\n\nProvidébam Dóminum in\nconspéctu meo semper : * quó.\nniam a dextris est mihi, ne\ncommóvear.\n\nPropter hoc lætátum est cor\nmeum, et exsultávit lingua\nmea : * insuper et caro mea\nrequiéscet in spe.\n\nQuóniam non derelínques\nánimam meam in inférno : *\nnec dabis sanctum tuum vidére\ncorruptiónem.\n\nNotas mihi fecísti vias vitæ, t\nadimplébis me lætítia cum\nvultu tuo : * delectatiónes in\ndéxtera tua usque in finem.\nAna. Sanctis, qui in terra\nsunt ejus, mirificávit omnes\nvoluntátes meas inter illos.\n\nPsalmus 23.\n\nOMINI est terra, et pleni-\n\ntudo ejus : * orbis terrárum, et univérsi, qui hábitant\nin eo.\n\nQuia ipse super mária fundávit eum : * et super flumina\npraparávit cum.\n\nQuis ascéndet in montem Dómini? * aut quis stabit in loco\nsancto ejus?\n\nInnocens mánibus et mundo\ncorde, * qui non accépit in\nvano ánimam suam, * nec jurávit in dolo próximo suo.\n\nHic accípiet benedictiónem a\nDómino : * et misericórdiam a\nDeo salutári suo.\n\nzi",
+ "chars": 2288,
+ "word_count": 414,
+ "mean_conf": 91.5,
+ "weak_pct": 3.86,
+ "weak_words": [
+  [
+   69.7,
+   "habitàábit"
+  ],
+  [
+   48.4,
+   "Cos"
+  ],
+  [
+   65.3,
+   "Multiplicátae"
+  ],
+  [
+   37.6,
+   "accelera-"
+  ],
+  [
+   67.2,
+   "vérunt."
+  ],
+  [
+   68.1,
+   "de"
+  ],
+  [
+   39.1,
+   "m"
+  ],
+  [
+   61.0,
+   ":*"
+  ],
+  [
+   19.2,
+   "&"
+  ],
+  [
+   2.4,
+   "hereditátem"
+  ],
+  [
+   50.5,
+   "prz."
+  ],
+  [
+   62.1,
+   "preeclára"
+  ],
+  [
+   56.7,
+   "leetátum"
+  ],
+  [
+   55.5,
+   "lzetítia"
+  ],
+  [
+   55.8,
+   "€"
+  ],
+  [
+   67.5,
+   "zi"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

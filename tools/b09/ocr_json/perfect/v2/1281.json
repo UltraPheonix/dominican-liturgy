@@ -1,0 +1,96 @@
+{
+ "volume": 2,
+ "pdf_page": 1281,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "OFFICIUM QUOTID4\n\nHymnus Meménto salutis\nAuctor., pag. 165*.\nPsalmus 122.\np te levávi óculos meos, *\nA qui hábitas in cælis.\n\nEcce sicut óculí servórum, *\n\nin mánibus dominórum suórum.\nSicut óculi ancíllæ in manibus\ndóminae suæ : * ita óculi nostri\nad Dóminum Deum nostrum,\ndonec misereátur nostri.\n\nMiserére nostri Dómine, miserére nostri : * quia multum\nrepléti sumus despectióne :\n\nQuia multum repléta est ánima nostra : * oppróbrium\nabundántibus, et despéctio supérbis.\n\nGlória Patri.\n\nPsalmus 123.\nN5 quia Dóminus erat in\nnobis, dicat nunc Israel: *\nnisi quia Dóminus erat in nobis,\n\nCum exsurgerent hómines in\nnos, * forte vivos deglutissent\nnos ;\n\nCum irascerétur furor eórum\nin nos, * fórsitan aqua absot--\nbuisset nos,\n\nTorréntem pertransívit ánima nostra : * fórsitan pertrans-\n\net ánima nostra aquam intolerábilem.\n\nBenedictus Dóminus * qui\nnon dedit nos in captiónem\ndéntibus eórum.\n\nAnima nostra sicut passer\nerépta est * de láqueo venántium :\n\nLáqueus contrítus est, * et\nnos liberáti sumus.\n\nAdjutórium nostrum in nómi-\n\nné Dómini, * qui fecit caelum\n*t terram.\n\nGlória Patri.\nd.\n[ANUM E, MARLE V, 1675.\n\nPsalmus 124.\nUI confídunt in Dómino,\nQ sicut mons Sion : * non\ncommovébitur in ætérnum,\nqui hábitat in Jerusalem.\nMontes in circuitu ejus : * et\nDóminus in circuitu pópuli sui,\nex hoc nunc et usque in szecuIum.\nQuia non relínquet Dóminus\nvirgam peccatórum super sortem justórum : * ut non exténdant justi ad iniquitátem manus Suas.\nBénefac Dómine bonis, * et\nrectis corde.\nDeclinántes autem in obligatiónes adducet Dóminus cum\noperántibus iniquitátem : *\npax super Israel.\nGlória Patri.\n\nAna., Gaude María Virgo,\ncunctas haereses sola interemísti in univérso mundo,\n\nCapitulum, Eccli. 24.\nT sic in Sion firmáta sum, et\nin civitáte sanctificáta similiter requiévi, et in Jerusalem potéstas mea. Ej. Dco grátias,\n\nEy. Sancta María Mater Christi, * Audi rogántes sérvulos.\nSancta Maria, V. Et impetrátam nobis cælitus tu defer indulgéntiam, — Audi. Glória.\nSancta María.\n\nY. Ora pro nobis sancta Dei\nGénitrix. Ey. Ut digni efficiámur promissiónibus Christi.\n\nDóminus vobíscum. RH. Et\ncum spiritu tuo.\n\nPER ADVENTUM :\n\nOrémus. Oratio,\n\nDeus, qui de beátæ Maríæ\nD Virginis utero Verbum\ntuum, Angelo nuntiánte, carnem suscipere voluisti : praesta",
+ "chars": 2260,
+ "word_count": 388,
+ "mean_conf": 90.34,
+ "weak_pct": 5.15,
+ "weak_words": [
+  [
+   61.6,
+   "salütis"
+  ],
+  [
+   59.5,
+   "manibus"
+  ],
+  [
+   61.9,
+   "dóminae"
+  ],
+  [
+   67.7,
+   "N5"
+  ],
+  [
+   69.8,
+   "absot--"
+  ],
+  [
+   64.4,
+   "tolerábilem."
+  ],
+  [
+   61.1,
+   "sumus."
+  ],
+  [
+   34.2,
+   "caelum"
+  ],
+  [
+   69.6,
+   "d."
+  ],
+  [
+   33.1,
+   "MARLE"
+  ],
+  [
+   0.0,
+   "1675."
+  ],
+  [
+   41.7,
+   "zetérnum,"
+  ],
+  [
+   52.7,
+   "Aha,"
+  ],
+  [
+   10.9,
+   "haereses"
+  ],
+  [
+   67.6,
+   "Maria,"
+  ],
+  [
+   50.9,
+   "V."
+  ],
+  [
+   63.2,
+   "—"
+  ],
+  [
+   42.8,
+   "RH."
+  ],
+  [
+   23.6,
+   "suscipere"
+  ],
+  [
+   51.1,
+   "praesta"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

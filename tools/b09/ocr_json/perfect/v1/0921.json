@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 921,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "DIE XXI. JANUA\n\nceteris de Communi unius Virginis et Martyris. pag. 88*. et\nsequentibus. J^.\n\nAna. Anulo suo subarrhávit\nme Dóminus meus Jesus Christus : et tamquam sponsam\ndecorávit me coróna.\n\nAna. Déxteram meam et\ncollum meum cinxit lapidibus\npretiósis : trádidit áuribus meis\ninæstimábiles margaritas.\n\nY. Diffusa est grátia in lábiis\ntuis. Ij. Proptérea benedixit te\nDeus in ætérnum.\n\nDe libro Ecclesiástici.\n\nLectio j. Cap. 51.\n\nONFITEPROR tibi Dómine\n\nrex, et collaudábo te Deum\nsalvatórem meum. Confitébor\nnómini tuo : quóniam adjutor\net protéctor factus es mihi, et\nliberásti corpus meum a perditióne, a láqueo linguæ iníquæ,\net a lábiis operántium mendácium, et in conspéctu astántium factus es mihi adjutor. Et\nliberásti me secundum multitudinem misericórdiæ nóminis\ntui a rugiéntibus, præparátis\nad escam, de mánibus quæréntium ánimam meam, et de\nportis tribulatiónum quæ circumdedérunt me : a pressura\nflammæ, quæ circumdedit me,\net in médio ignis non sum\n&sluáta; de altitudine ventris\ninferi, et a lingua coinquináta,\net a verbo mendácii, a rege\niniquo, et a lingua injusta.\n\nKR. j. Diem festum sacratiíssun? Virginis celebrémus\nquáliter passa sit beáta Agnes,\nad memóriam revocémus : tertiodécimo ætátis suæ anno\nmortem pérdidit, et vitam invenit :* Quia. solum vitæ diléxit Auctórem. y. Infántia qui-\n\n—\n\ndem computabátur in annis,\nsed erat senéctus mentis 1mménsa. — Quia solum vitae\ndiléxit Auctórem.\nLectio ij.\nAUDARIT usque ad mortem\n\nI?95-5 mea Dóminum, et\n\nvita mea appropínquans erat\nin inférno deórsum. Circumdedérunt me undique, et non\nerat, qui adjuváret. Respíciens\neram ad adjutórium hóminum,\net non erat. Memoráta sum\nmisericórdizde tuæ Dómine, et\noperatiónis tuæ, quæ a sæculo\nsunt : quóniam éruis sustinéntes te Dómine, et líberas eos\nde mánibus géntium.\n\nE. ij Déxteram meam et\nE. meum cinxit lapidibus\npretiósis : trádidit 4áuribus\nmeis inszstimábiles margaritas : * Et circumdedit me vernántibus atque coruscántibus\ngemmis. Y. Induit me Dóminus\ncyclade auro texta, et imménsis monilibus ornávit me. — Et\ncircumdedit me.\n\nLectio iij.\n\nXALTASTI super terram ha-\n\nbitatiónem meam, et pro\nmorte defluénte deprecáta sum.\nInvocávi Dóminum patrem\nDómini mei, ut non derelínquat me in die tribulatiónis\nmea, et in témpore superbórum sine adjutório. Laudábo\nnomen tuum assidue, et collaudábo illud in confessióne, et\nexaudíta est orátio mea. Et\nliberásti me de perditióne, et\neripuísti me de témpore iníquo.\nProptérea confitébor, et laudem dicam tibi, et benedícam\nnómini Dómini.",
+ "chars": 2505,
+ "word_count": 411,
+ "mean_conf": 89.37,
+ "weak_pct": 7.79,
+ "weak_words": [
+  [
+   18.3,
+   "J^."
+  ],
+  [
+   0.0,
+   "Ana."
+  ],
+  [
+   11.5,
+   "lapidibus"
+  ],
+  [
+   0.0,
+   "margaritas."
+  ],
+  [
+   59.4,
+   "Ij."
+  ],
+  [
+   52.4,
+   "zetérnum."
+  ],
+  [
+   42.8,
+   "ONFITEPROR"
+  ],
+  [
+   62.4,
+   "secündum"
+  ],
+  [
+   67.4,
+   "przeparátis"
+  ],
+  [
+   54.6,
+   "quz"
+  ],
+  [
+   61.5,
+   "&sluáta;"
+  ],
+  [
+   60.5,
+   "iniquo,"
+  ],
+  [
+   3.5,
+   "sun?"
+  ],
+  [
+   46.0,
+   "zetátis"
+  ],
+  [
+   29.1,
+   ":*"
+  ],
+  [
+   59.5,
+   "vitze"
+  ],
+  [
+   53.9,
+   "«RII."
+  ],
+  [
+   26.4,
+   "vitae"
+  ],
+  [
+   62.4,
+   "AUDARIT"
+  ],
+  [
+   0.0,
+   "I?95-5"
+  ],
+  [
+   41.0,
+   "misericórdizde"
+  ],
+  [
+   59.0,
+   "mánibus"
+  ],
+  [
+   54.1,
+   "E."
+  ],
+  [
+   50.3,
+   "E."
+  ],
+  [
+   69.8,
+   "lapidibus"
+  ],
+  [
+   67.6,
+   "pretiósis"
+  ],
+  [
+   64.1,
+   ":"
+  ],
+  [
+   64.1,
+   "trádidit"
+  ],
+  [
+   35.6,
+   "4áuribus"
+  ],
+  [
+   65.2,
+   "inszstimábiles"
+  ],
+  [
+   40.5,
+   "patrem"
+  ],
+  [
+   43.0,
+   "eripuísti"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

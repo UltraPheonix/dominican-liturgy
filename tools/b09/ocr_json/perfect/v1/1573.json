@@ -1,0 +1,84 @@
+{
+ "volume": 1,
+ "pdf_page": 1573,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "DIE VIII. MAH.\n\ntyrii causa ablegátos, ac ibi váriis torméntis consumptos esse,\nfestíne ad illud óppidum se cón- |.\ntulit, turpe putans veteránum\nin tam pulchra victória a tyrónibus vinci. Comprehénsus sístitur Aquilíno praefécto. Qui\ncum in confessióne Jesu Christi constánter perseveráret,\nprafécti jussu, fustibus semel\natque íterum caeditur in scápulis, deínde ferro acuto gráviter\nverberátur. Ad extrémum saxo ad collum appénso, in fluvium Anasum déjici jubétur. *\nGaudens ibat a conspéctu judicis Floriánus. Ad pontem ubi\nvenit, íÍmpetrat oratiónis tempus;inqua cum tota hora commorarétur, audácior quidam\naccurrit ac Mártyrem in fluvium dejécit, in quem conféstim cécidit caligo et ténebrae.\nSed ecce Dei servis sérviunt\nómnia ; depórtat fluvius Sancti\ncorpus, et ad saxum expónit.\nMíttitur a Deo inusitátae magnitudinis áquila, quæ corpus\nSancti ab omni protéxit injària. Appáret demum in somnis\npiae cuidam mulieri Valériae,\nac, ut,corpus suum condat, ádmonet. Romam póstea transfértur, ac cum Principibus Diáconis Stéphano et Lauréntio\ncollocátur magno Urbis solátio\nac præsídio. Nam ejusadvéntu\nomnis barbarórum furor, qui\ntunc Urbem, ac univérsam Itáliam vexábat, resédit, paxque,\noptáta restituta est.\nLectio iij.\n\nANDEM anno Dómini mil-\n\nlésimo centésimo octuagésimo tértio, Casimírus bello et\npace clarus, Polóniae Princeps,\nuna cum Gedeóne Epíscopo\nCracoviénsi, ad Lucium TérS. STANISLAI. 9\n\ntium Summum Pontificem mittunt, precántes, ut illis alicujus e sanctis Martyribus ossa\nimpertiátur, qui genti et urbibus contra Prussos, Tártaros,\naliásque bárbaras gentes, pro\nmuro et vallo esset. Mittuntur\nergo per ZEgídium Epíscopum\nMutinénsem sacra ossa. Gens\ntota cum rege suo ad septem\nmilliária tanto hóspiti óbviam\neffusa prodit. Depónitur honorífice Martyr in templo a Casimíro extructo, pars córporis\nin primárium templum defértur, ac in marmóreo altàári includitur. Et sicut Jerosólyma\nStéphano, Roma Lauréntio,\nita suo gaudet Polónia Floriáno.\n\nIn Pretiósa Evang. Ego sum\nvitis vera, de Com. Mart.\n\nDIE VIII. MAII.\nIn Festo\nS. STANISLAI.\n\nEPISC. ET MART. P. R. P.\nTOTUM DUPLEX.\nOmnia ut xj. Maii, preter hic\n\nposita.\nHymnus.\nComposit. a F. Vinc. de Kietze\nOrd. Praed.\nAd Vesperas dicatur totus, in\nMatutinis dividatur.\nAUDE, mater Polónia,\nProle fcecunda nóbili,\nSummi Regis magnália\nLaude frequénta vígili.\nCujus benígna grátia\nStanislái Pontificis\nPassiónis insígnia —\nSignis fulgent miríficis.\nHic certans pro justitia,\nRegis non cedit furiæ :\nStat pro plebis injuria,\nChristi miles in ácie,",
+ "chars": 2514,
+ "word_count": 396,
+ "mean_conf": 91.37,
+ "weak_pct": 4.29,
+ "weak_words": [
+  [
+   60.8,
+   "MAH."
+  ],
+  [
+   69.9,
+   "tyrii"
+  ],
+  [
+   33.7,
+   "flü-"
+  ],
+  [
+   52.1,
+   "íÍmpetrat"
+  ],
+  [
+   44.4,
+   "flü-"
+  ],
+  [
+   65.2,
+   "caligo"
+  ],
+  [
+   64.1,
+   "flüvius"
+  ],
+  [
+   64.1,
+   "mulieri"
+  ],
+  [
+   0.0,
+   "Principibus"
+  ],
+  [
+   65.2,
+   "przesídio."
+  ],
+  [
+   54.3,
+   "impertiátur,"
+  ],
+  [
+   54.7,
+   "rífice"
+  ],
+  [
+   33.0,
+   "altàári"
+  ],
+  [
+   0.0,
+   "preter"
+  ],
+  [
+   69.3,
+   "Praed."
+  ],
+  [
+   47.6,
+   "—"
+  ],
+  [
+   38.5,
+   "miríficis."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

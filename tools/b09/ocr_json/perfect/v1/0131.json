@@ -1,0 +1,84 @@
+{
+ "volume": 1,
+ "pdf_page": 131,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "AD NOI\n\nSépties in die laudem dixi tibi, * super judicia justítiae tuae.\nPax multa diligéntibus legem\ntuam : * et non est illis scándalum.\n\nExspectábam salutáre tuum\nDómine : * et mandáta tua\ndiléxi.\n\nCustodivit ánima mea testimónia tua : * et diléxit ea veheménter.\n\nServávi mandáta tua, et testimónia tua : * quia omnes\nviæ meæ in conspéctu tuo.\n\nAppropínquet deprecátio\nmea in conspéctu tuo Dómine : * juxta elóquium tuum\nda mihi intelléctum.\n\nIntret postulátio mea in conspéctu tuo : * secundum elóquium tuum éripe mc.\n\nEructábunt lábia mea hymnum, * cum docueris me justificatiónes tuas.\n\nPronuntiábit lingua mea clóquium tuum : * quia ómnia\nmandáta tua aequitas.\n\nFiat manus tua ut salvet\nme : * quóniam mandáta tua\nelégi.\n\nConcupívi salutáre tuum Dómine : * et lex tua meditátio\nmea est.\n\nVivet ánima mea, et laudábit\nte : * et judícia tua adjuvábunt me.\n\nErrávi, sicut ovis, qua\npériit : * quære servum tuum,\nquia mandáta tua non sum\noblítus.\n\nA DOMINICA I. ADVENTUS\nAD VIGILIAM NATIVITATIS\nDOMINI :\n\n* Dominicis diebus.\n\nAntiphona propria. scilicet\nv. Laudum.\n\nCapitulum. Isa. 2.\n\nE in novissimis diébus\n\npraparátus mons domus\nDómini in vértice móntium, et\nelevábitur super colles, et fluent\nad eum omnes gentes.\n\nR. Super te Jerusalem * Oriétur Dóminus. Super te. Y. Et\n\nglória ejus in te vidébitur.\nOriétur. Glória. Super tc.\n\nY. Dómine Deus virtutum\nconvérte nos. R. Et osténde\nfáciem tuam, et salvi érimus.\n\nDóminus vobíscum. Orémus.\nOratio propria.\n\n* Ferialibus diebus.\n\nAna. In tuo advéntu érue nos\nDómine.\n\nCapitulum, R., Y. ut Dominicis diebus. Dicto Y. Dómine\nDeus virtutum., subditur : Kyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.\nEt ne nos. Dóminus vobiscum.\nOrémus. Oratio Dominicae.\n\n* In omni Sabbato et in Vigilia cujuslibet festi novem Lectionum, post Y. Dómine Deus\nvirtutum., omisso Kyrie eléison.et Pater noster. statim dicitur Dóminus vobiscum. cum\n\nI Oratione.\n\nAB OCTAVA EPIPHANLE\n\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\n\nAD ADVENTUM :\n\n* Dominicis diebus.\nAntiphona, Ex quo ómnia,\ner quem ómnia, in quo omnia,\n\nipsi glória in sæcula.\nCapitulum. I. Joan. 5.\nRES sunt, qui testimónium\ndant in cælo : Pater, Verbum, et Spíritus sanctus : et hi\ntres unum sunt.",
+ "chars": 2207,
+ "word_count": 385,
+ "mean_conf": 90.58,
+ "weak_pct": 4.42,
+ "weak_words": [
+  [
+   61.7,
+   "justítiae"
+  ],
+  [
+   21.9,
+   "tuae."
+  ],
+  [
+   45.3,
+   "aequitas."
+  ],
+  [
+   54.8,
+   "tua"
+  ],
+  [
+   20.1,
+   "super"
+  ],
+  [
+   20.1,
+   "colles,"
+  ],
+  [
+   65.9,
+   "R."
+  ],
+  [
+   36.3,
+   "Orié-"
+  ],
+  [
+   0.0,
+   "R."
+  ],
+  [
+   6.4,
+   "*"
+  ],
+  [
+   0.0,
+   "vobiscum."
+  ],
+  [
+   40.0,
+   "Dominicae."
+  ],
+  [
+   45.8,
+   "*"
+  ],
+  [
+   0.0,
+   "noster."
+  ],
+  [
+   0.0,
+   "statim"
+  ],
+  [
+   48.8,
+   "I"
+  ],
+  [
+   65.5,
+   "Ex"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.9
+}

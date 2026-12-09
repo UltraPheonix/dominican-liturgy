@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 307,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 169.0,
+ "text": "DOMINICA INFRA OCTAVA.\n\nOratio.\n\nConcede, quaesumus omní- |.\nC potens Deus : ut nos Uni- |.\n&niti tui nova per carnem\n\nNativitas liberet, quos sub peccáti jugo vetusta sérvitus tenet. Per eumdem.\nMemoria de S. Stephano :\n\nAna. Ecce vídeo cælos apértos, et Jesum stantem a dextris Dei.\n\ny. Coróna áurea super caput |.\nejus. Rr. Expréssa signo sanctitátis. Oratio.\n\nA nobis, quaesumus Dómi-\n\nne, imitári quod cólimus,\nut discámus et inimícos dilígere : quia ejus natalitia celebrámus, qui novit étiam pro\npersecutóribus exoráre Chrisum — Dóminum nostrum.\n\nR. Amen.\n\nMemoria de S. Joanne :\nAna. Hic est discipulus ille,\nqui testimónium pérhibet de\nhis : et scimus quia verum est\ntestimónium ejus.\nV. Annuntiavérunt ópera\nDei. . Et facta ejus intellexérunt. Oratio.\nEcclesiam tuam Dómine\nbenígnus illustra : ut beáti\nJoánnis Apóstoli tui et Evangeliste illumináta doctrínis,\nad dona pervéniat sempitérna.\nr.\n\nPe\n\nMemoria de SS. Innocentibus :\n\nAna. Heródes irátus occidit\nmultos pueros in Béthlehem\nJudæ civitáte David.\n\nY. Mirábilis Deus. Rr. [n Sanctis suis, Oratio.\nDs cujus hodiérna die\n\npraecónium — Innocéntes\nMártyres, non loquéndo sed\nmoriéndo, conféssi sunt : ómnia |n nobis vitiórum mala\n\n———— —nS\n\nmortífica; ut fidem tuam,\nquam lingua nostra lóquitur,\nétiam móribus vita fateátur.\nPer.\nDeinde fiat Memoria\nde Dominica :\n\nAna. Dum médium siléntium\ntenérent ómnia, et nox in suo\ncursu médium iter perágerct,\nomnípotens sermo tuus Dómine a regálibus sédibus venit,\nalleluia.\n\nY. Notum fecit Dóminus.\nHK. Salutáre suum. — Oratio.\n\nOmnipotens sempitérne\n\nDeus, dírige actus nostros\nin beneplácito tuo; ut in nómine dilécti Filii tui mereámur bonis opéribus abundáre :\nQui tecum vivit.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap. 2.\nI5 illo témpore : Erant Jo-\n\nseph et María mater Jesu\nmirántes super his, quce dicebántur de illo. Tu autem Dómine.\n\nAD TERTIAM.\n\nCapitulum. Hebr. 1.\nMultifariam,  multísque\nmodis olim Deus loquens\npátribus in prophétis : novíssime diébus istis locutus est nobis in Filio, quem constituit\nherédem — universórum, — per\nquem fecit et sæcula.\n. Verbum caro factum est,\n* Alleluia, alleluia. Verbum.\ny. Et habitávit in nobis. Alleluia. Glória. Verbum. '\nV. Notum fecit Dóminus.\nR;. Salutáre suum.\nOratio Concéde, quaesumus.,\nut supra; et sic ad Sextam,\nNonam et ij. Vesperas.",
+ "chars": 2309,
+ "word_count": 389,
+ "mean_conf": 89.07,
+ "weak_pct": 8.74,
+ "weak_words": [
+  [
+   66.0,
+   "|."
+  ],
+  [
+   51.8,
+   "&niti"
+  ],
+  [
+   39.7,
+   "cáti"
+  ],
+  [
+   33.8,
+   "Rr."
+  ],
+  [
+   21.6,
+   "quaesumus"
+  ],
+  [
+   23.7,
+   "natalitia"
+  ],
+  [
+   55.6,
+   "persecutóribus"
+  ],
+  [
+   58.8,
+   "discipulus"
+  ],
+  [
+   68.5,
+   "."
+  ],
+  [
+   52.4,
+   "geliste"
+  ],
+  [
+   52.4,
+   "illumináta"
+  ],
+  [
+   42.6,
+   "occidit"
+  ],
+  [
+   30.6,
+   "Judze"
+  ],
+  [
+   65.8,
+   "ctis"
+  ],
+  [
+   48.4,
+   "Ds"
+  ],
+  [
+   38.4,
+   "praecónium"
+  ],
+  [
+   39.1,
+   "nia"
+  ],
+  [
+   42.3,
+   "————"
+  ],
+  [
+   60.5,
+   "perágerct,"
+  ],
+  [
+   42.3,
+   "HK."
+  ],
+  [
+   58.7,
+   "I5"
+  ],
+  [
+   51.2,
+   "quce"
+  ],
+  [
+   22.1,
+   "dice-"
+  ],
+  [
+   64.8,
+   " multísque"
+  ],
+  [
+   69.2,
+   "Filio,"
+  ],
+  [
+   15.5,
+   "constituit"
+  ],
+  [
+   11.8,
+   "—"
+  ],
+  [
+   54.2,
+   "universórum,"
+  ],
+  [
+   65.0,
+   "—"
+  ],
+  [
+   59.3,
+   "szecula."
+  ],
+  [
+   58.9,
+   "Allelüia,"
+  ],
+  [
+   17.7,
+   "'"
+  ],
+  [
+   38.7,
+   "R;."
+  ],
+  [
+   69.0,
+   "quaesumus.,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

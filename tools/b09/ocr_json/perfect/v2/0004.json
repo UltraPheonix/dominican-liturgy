@@ -1,0 +1,48 @@
+{
+ "volume": 2,
+ "pdf_page": 4,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 153.0,
+ "text": "ij. LITTER/E RE!\nValete, Nostriq\norationibus memo\nDatum Rom ;:\ntyris, in Vigilia\nAnno Domini M.D:\nVERENDISSIMI MAGISTRI ORDINIS.\n\njue ac Sociorum Nostrorum in vestris\n\nres estote.\n\napud Cellam sancti Sebastiani MarPentecostes, iv. Kalendas Junii,\n\nCCCC.Ix., Assumptionis Nostra sexto.\n\nFr. HyaAciNTHUS MaRiA\nCORMIER\nMAGISTER ORDINIS.\n\nReg. pag. 252.\nFr CESLAUS M» HANSEN\nMag. Provincialis Scotiæ et Socius.",
+ "chars": 406,
+ "word_count": 58,
+ "mean_conf": 88.17,
+ "weak_pct": 13.79,
+ "weak_words": [
+  [
+   62.3,
+   "LITTER/E"
+  ],
+  [
+   55.9,
+   "Rom"
+  ],
+  [
+   67.2,
+   ";:"
+  ],
+  [
+   67.2,
+   "Nostra"
+  ],
+  [
+   52.3,
+   "HyaAciNTHUS"
+  ],
+  [
+   40.3,
+   "MaRiA"
+  ],
+  [
+   48.1,
+   "M»"
+  ],
+  [
+   58.2,
+   "Scotiz"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.09
+}

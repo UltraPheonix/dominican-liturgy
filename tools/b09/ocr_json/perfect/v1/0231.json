@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 231,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "IN TOTIS DUPLICIBU:\n\nAntiphona ad Magnificat et\nOratio propriae.\n\nSABBATO ANTE DOMINICAM\nIN ALBIS ET QUATUOR\nSABBATIS IMMEDIATE\n\nSUBSEQUENTIDBDUS :\n\nCapitulum Christus  resur- |.\n\ngens., pag. 128.; Hymnus Ad\ncenam Agni., Y. Mane nobíscum., pag. 129.; Antiphona\nad Magnificat et Oratio proprie. (Sabbato ante Dominicam iij. post Octavam Paschae,\nante Hymnum dicitur etiam\nKR. proprium). Memoria Crucis,\nut pag. 129.\n\nASABDATO ANTE DOMINICAM I.\nPOST OCTAVAM TRINITATIS\nAD ADVENTUM :\n\nCapituluni Benedíctus., pag.\n144-; R. proprium (si dicendum\noccurrerit); Hymnus O lux. et\ny. Vespertina orátio., pag. 144.;\nAntiphona ad Maguificat et\nOratio propriæ.\n\nIN TOTIS DUPLICIBUS\nAD I. VESPERAS.\n\n* Sequentes Psalmi dicuntur\nin omni festo Toto Duplici ad\nprimas Vesperas, nisi aliter notatum fuerit suis locis.\n\nPsalmus 112.\n\nLaudate pueri Dóminum :*\nlaudáte nomen Dómini.\nSit nomen Dómini benedíctum, * ex hoc nunc, et usque\nin seculum. .\nA solis ortu usque ad occasum, * laudábile nomen Dó-\n\nmini.\nExculsus super omnes gentes\n\n—\n\nDóminus, * et super cælos glória ejus.\n\nQuis sicut Dóminus Deus noster, qui in altis hábitat, * et\nhumilia réspicit in ccelo et in\nterra?\n\nSuscitans a terra ínopem, *\net de stércore érigens páuperem :\n\nUt cóllocet eum cum principibus, * cum principibus pópuli sui.\n\nQui habitáre facit stérilem in\ndomo, * matrem filiórum lætántem,\n\nPsalmus 116.\n\n[e Dóminum omnes\ngentes: * laudáte eum omnes pópuli :\n\nQuóniam confirmáta est super nos misericórdia ejus : * et\nvéritas Dómini manet in ætérnum.\n\nPsalmus 145.\n\nLauda ánima mea Dómi-\n\nnum, * laudábo Dóminum\nin vita mea : * psallam Deo\nmco quámdiu fuero.\n\nNolíte confídere in principibus : * in filiis hóminum, in\nquibus non est salus.\n\nExíbit spíritus ejus, et revertétur in terram suam : * in illa\ndie períbunt omnes cogitatiónes eórum.\n\nBeátus, cujus Deus Jacob adjutor ejus, $ spes ejus in Dó-\n\nmino Deo ipsius : * qui fecit\ncœlum et terram, mare, et Óómnia quæ in eis sunt. /\n\nQui custódit veritátem in Sceculum, * facit judicium inju-\n\n.| riam patiéntibus : * dat escam\n. | esuriéntibus.\n\nDóminus solvit compeditos :*\n;| Dóminus illuminat caecos.",
+ "chars": 2119,
+ "word_count": 375,
+ "mean_conf": 89.19,
+ "weak_pct": 8.0,
+ "weak_words": [
+  [
+   64.7,
+   "Magnificat"
+  ],
+  [
+   27.5,
+   "propriae."
+  ],
+  [
+   35.3,
+   "SABBATO"
+  ],
+  [
+   55.0,
+   "ALBIS"
+  ],
+  [
+   64.5,
+   "SABBATIS"
+  ],
+  [
+   53.3,
+   "SUBSEQUENTIDBDUS"
+  ],
+  [
+   65.8,
+   " resür-"
+  ],
+  [
+   70.0,
+   "Paschae,"
+  ],
+  [
+   39.4,
+   "KR."
+  ],
+  [
+   36.1,
+   "R."
+  ],
+  [
+   22.3,
+   "orátio.,"
+  ],
+  [
+   22.3,
+   "pag."
+  ],
+  [
+   58.1,
+   "144.;"
+  ],
+  [
+   65.2,
+   "112."
+  ],
+  [
+   38.8,
+   "seculum."
+  ],
+  [
+   10.9,
+   "Excülsus"
+  ],
+  [
+   39.1,
+   "—"
+  ],
+  [
+   35.9,
+   "ccelo"
+  ],
+  [
+   53.7,
+   "páupe-"
+  ],
+  [
+   55.2,
+   "lze-"
+  ],
+  [
+   30.4,
+   "[e"
+  ],
+  [
+   54.8,
+   "€"
+  ],
+  [
+   62.6,
+   "|"
+  ],
+  [
+   62.6,
+   "mino"
+  ],
+  [
+   43.7,
+   "Óóm-"
+  ],
+  [
+   39.4,
+   "Sce-"
+  ],
+  [
+   54.2,
+   "€"
+  ],
+  [
+   9.7,
+   "injü-"
+  ],
+  [
+   61.7,
+   "compeditos"
+  ],
+  [
+   29.1,
+   "caecos."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.92
+}

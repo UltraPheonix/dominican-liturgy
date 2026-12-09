@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 152,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "66 FERIA TERTIA .\n\nAdducéntur regi vírgines post\neam : * próximæ ejus afferéntur tibi.\n\nAfferéntur in laetítià et exsultatióne : * adducéntur in\ntemplum regis. j\n\nPro pátribus tuis nati sunt tibi fílii : * constítues eos príncipes super omnem terram.\n\nMémores erunt nóminis tui *\nin omni generatióne et generatiónem.\n\nProptérea pópuli confitebuntur tibi in ætérnum : * et in\nsaeculum sæculi.\n\nAna. Eructávit cor meum verbum bonum.\n\nPsalmus 45.\n\nDeus noster refugium, et\n\nvirtus : * adjutor in tribulatiónibus, quæ invenérunt nos\nnimis.\n\nProptérea non timébimus\ndum turbábiturterra :*et transfcréntur montes in cor maris.\n\nSonuérunt, et turbátæ sunt\naqua eórum : * conturbáti\nsunt montes in  fortitudine\nejus.\n\nFluminis impetus lætíficat civitátem Dei : * sanctificávit tabernáculum suum Altíssimus.\n\nDeus in médio ejus, non commovébitur : * adjuvábit cam\nDeus mane diluculo.\n\nConturbátæ sunt gentes, et\ninclináta sunt regna : * dedit\nvocem suam, mota est terra.\n\nDóminus  virtutum — nobíscum : * suscéptor noster Deus\nJacob.\n\nVeníte, et vidéte ópera Dómini, $ qua pósuit prodigia.\nsuper terram : * áuferens bella\nusque ad finem terrae.\n\nArcum cónteret et confrínget\narma: * et scuta comburet igni:\nAD MATUTINUM.\n\nVacáte, et vidéte quóniam\n\n.| ego sum Deus : * exaltábor in\ngéntibus, et exaltábor in terra,\n\nDóminus  virtutum  nobís.\n\n.|cum : * suscéptor noster Deus\nJacob.\nPsalmus 46.\nMNES gentes pláudite màà nibus : * jubiláte Dco in\nvoce exsultatiónis.\n] Quóniam Dóminus excélsus,\nterríbilis : * Rex magnus super\n! omnem terram.\n\nSubjécit pópulos nobis : * et\n\ngentes sub pédibus nostris.\n\nElégit nobis  hereditátem\nsuam :* spéciem Jacob, quam\ndiléxit.\n\nAscéndit Deus in jubilo ; *\net Dóminus in voce tubae.\n\nPsállite Deo nostro, psállite:*\npsállite Regi nostro, psállite.\n\nQuóniam Rex omnis terra\nDeus : * psállite sapiénter.\n\nRegnábit Deus super gentes : * Deus sedet super sedem\nsanctam suam.\n\nPríncipes populórum congregáti sunt cum Deo Abraham :*\nquóniam dii fortes terrae, veheménter eleváti sunt.\n\nAna. Adjutor in tribulatiónibus.\n\nPsalmus 47.\nI AGNUS Dóminus, et laudábilis nimis * in civitáte\nDei nostri, in monte sancto\nejus.\nFundátur exsultatióne uni-\n, Vérse terræ mons Sion, * látera aquilónis, civitas Regis magni.\nDeus in dómibus ejus cognoscétur, * cum suscípiet eam.\nQuóniam ecce reges terrae\ncongregáti sunt : * convené-\n\nrunt in unum.",
+ "chars": 2356,
+ "word_count": 402,
+ "mean_conf": 89.71,
+ "weak_pct": 5.22,
+ "weak_words": [
+  [
+   63.2,
+   "laetítià"
+  ],
+  [
+   9.1,
+   "Afia."
+  ],
+  [
+   44.3,
+   "—"
+  ],
+  [
+   17.5,
+   "$"
+  ],
+  [
+   36.0,
+   "qua"
+  ],
+  [
+   44.5,
+   "áuferens"
+  ],
+  [
+   3.2,
+   "o"
+  ],
+  [
+   29.2,
+   "————"
+  ],
+  [
+   18.2,
+   " virtütum"
+  ],
+  [
+   18.2,
+   " nobís."
+  ],
+  [
+   31.1,
+   ".|cum"
+  ],
+  [
+   52.3,
+   "|"
+  ],
+  [
+   17.8,
+   "!"
+  ],
+  [
+   61.2,
+   ";"
+  ],
+  [
+   0.0,
+   "terra"
+  ],
+  [
+   51.4,
+   "Afia."
+  ],
+  [
+   60.6,
+   "I"
+  ],
+  [
+   60.5,
+   "laudá-"
+  ],
+  [
+   50.5,
+   "Fundátur"
+  ],
+  [
+   38.6,
+   "Vérse"
+  ],
+  [
+   32.6,
+   "terrae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

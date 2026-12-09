@@ -1,0 +1,120 @@
+{
+ "volume": 2,
+ "pdf_page": 769,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "DIE XiV. AUGUS'\n\n———M * -\n\nAsculun Emygdius pervénit,\ndaemones, e simulácris idolórum per cuncta fana ejulátibus\néditis, Peregrínum dolóris sui\ncausam indicárunt. Quem cum\nconcitáta plebs ad caedem\nquæreret, excítus tumultu Polymius civitális praeses, eum\nad se vocátum multis, sed irritis, verbis ad Jovis et Angáriae\ndeze Asculi patrónze veneratiónem hortátur, promíssis étiam\nin premium nuptiis próprice\n\nlig Polysize : quam Emyg-|\ndius ad Christum convérsam\nbaptizávit, et post eam mille\n\net sexapínta hómines, educta |.\nesaxo per ingens miráculum\n\naquàárum cópia. His in rábiem\n\nactus Polymius sancto Epísco-\npo caput abscidit : quo facto,\ntruncus ejus mirabiliter eréctus abjéctum humo próprium\ncaput attóllens mánibus, per\nspátium tercentórum pássuum\n\nad oratórium portávit. Inde ad\ntemplum máximum translátus\nest, ubi magna religióne Asculáni pópuli et concursu exterórum hanc usque in diem cólitur. Incidit ejus beáta mors,\npersecutióne  Diocletiáni duránte.\n\nIN III. NOCTURNO.\nHomilia in Evangelium Si\nquis venit ad me, et non odit\npatrem suun., de Communi\nunius — Martyris — Pontificis,\npag. 44*.\n\nIn Laudibus Memoria S. Eusebii Presbyteri et Confessoris.\nOratio.\n\nDs qui nos beáti Eusébii\n\nConfessóris tui àánnua solemnitáte lætíficas : concéde\npropitius ut cujus natalitia cólimus, per ejus ad te exémpla\ngradiámur. Per.",
+ "chars": 1333,
+ "word_count": 216,
+ "mean_conf": 86.96,
+ "weak_pct": 12.04,
+ "weak_words": [
+  [
+   10.5,
+   "———M"
+  ],
+  [
+   59.8,
+   "-"
+  ],
+  [
+   59.8,
+   "Asculun"
+  ],
+  [
+   65.0,
+   "daemones,"
+  ],
+  [
+   33.3,
+   "éditis,"
+  ],
+  [
+   36.3,
+   "Peregrínum"
+  ],
+  [
+   63.9,
+   "caedem"
+  ],
+  [
+   58.4,
+   "queereret,"
+  ],
+  [
+   65.2,
+   "ad"
+  ],
+  [
+   65.2,
+   "se"
+  ],
+  [
+   47.4,
+   "Angáriae"
+  ],
+  [
+   44.9,
+   "premium"
+  ],
+  [
+   32.4,
+   "próprice"
+  ],
+  [
+   29.9,
+   "lig"
+  ],
+  [
+   47.6,
+   "sexapínta"
+  ],
+  [
+   42.8,
+   "edücta"
+  ],
+  [
+   21.4,
+   "aquàárum"
+  ],
+  [
+   47.5,
+   "exte-"
+  ],
+  [
+   39.4,
+   "persecutióne"
+  ],
+  [
+   39.4,
+   " Diocletiáni"
+  ],
+  [
+   68.0,
+   "patrem"
+  ],
+  [
+   50.8,
+   "suun.,"
+  ],
+  [
+   61.0,
+   "—"
+  ],
+  [
+   38.9,
+   "Ds"
+  ],
+  [
+   49.7,
+   "àánnua"
+  ],
+  [
+   59.4,
+   "gradiámur."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.31
+}

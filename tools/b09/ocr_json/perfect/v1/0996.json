@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 996,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "9g1O DIE XIII. FEBRUARII. S.\n\nNK. viij Vidi prævaricantes,\net tabescébam : deféctio ténuit me, * Pro peccatóribus\nderelinquéntibus legem tuam.\nV. Optábam ego ipsa anáthema esse a Christo pro frátribus\nmeis. — Pro peccatóribus.\n\nLectio ix.\nTIAM ipsas virgines, et\n\nE cercate! lámpades, álias\ndixit prudéntes, álias stultas.\nUnde intuémur? Unde discérnimus? De óleo. Aliquid magnum significat óleum : valde\nmagnum. Putas, non cáritas\nest? Apóstolus dicit : Adhuc\nsupereminentiórem vobis viam\ndemónstro : si linguis hómi-\n\nnum loquar, et Angelórum,\n\ncaritátem autem non hábeam,\nfactus sum craméntum sonans, aut cymbalum tínniens.\n\nIpsa est superéminens via, id\nest cáritas, quæ mérito óleo significátur : ómnibus enim humóribus óleum superéminet.\n\nK. ix. O Sponsa Christi amábilis, quce sacra Sponsi stiígmata expréssa refers córpore,\nejusque charismátibus pleno\nredándas spíritu : * Nos te\ncoléntes prótege, £t quæ precámur óbtine. Y, Fac Crucifixi\nvulnera recogitémus pérpetim,\nejusque mortis prétio tuum\nassequámur praemium. — Nos\nte coléntes prótege. Glória. Et\nqua precámur óbtine.\n\nAnte Laudes Y. Ora pro nobis beáta Catharína. EK. Ut\ndigni efficiámur promissiónibus Christi.\n\nAD LAUDES\nET PER HORAS ANTIPHON E.\n\n1. Indue te decóre sempi-\n\ntérne glórie : Deus enim\nosténdet splendórem suum in\nCATHARIN/E DE RICCIIS,\n\nte. Psalmus Dóminus regni.\nvit. cum ceteris, pag. r7,\n\n2. Fasciculus myrrha di.\nctus meus mihi, inter ubera\nmea commorábitur.\n\n3.Sub umbra illíus, quem de.\nsideráveram, sedi : et fructus\nejus dulces gutturi meo.\n\n4. Quid sunt plagæ istæ in\nmédio mánuum tuárum? His\nplagáta sum in domo ejus qui\ndiligébat me.\n\n5. Veni de Líbano sponsa,\nveni, coronáberis.\n\nCapitulum. Apoc. 16.\n\nEGNAVIT Dóminus Deus\n\nnoster omnipotens : gau-\n\ndeámus, et exsultémus : et\n\ndemus glóriam ei : quia vené-\n\nrunt nuptiæ Agni, et uxor ejus\npræparávit se.\n\nHymnus.\nAM noctis umbras Lucifer\n\nFugat, diémque prævenit,\n\nQuae Catharínæ méritis\n\nCoruscat et prodígiis.\n\nAVE Crucis discipula,\n\nEt Passiónis æmula :\n\nDivíni amóris víctima,\n\nCasti pudóris lílium.\n\nFac te sequámur régiam\nPer caritátis sémitam :\n\nEt quibus ardes, ignibus\nAccénde nostra péctora.\n\nQuis tibiSponsus sánguinum\nDedit, salutis symbola\nInsculpe nostris méntibus,\nNostrísque fige córdibus.\n\nT& Sponse Jesu Vírginum,\nCastze Paréntis Unice,\nLaudent beáti Spíritus\nIn saeculórum sæcula. Amen.\n\nY. Adducéntur regi vírgines\npost eam. E. Próxim:ze ejus\nafferéntur tibi. :\nAd Benedictus Ana. Visitávit\nex alto Dóminus Sponsam\nsuam in sanctitáte et justítia",
+ "chars": 2511,
+ "word_count": 392,
+ "mean_conf": 89.46,
+ "weak_pct": 7.14,
+ "weak_words": [
+  [
+   45.9,
+   "9g1O"
+  ],
+  [
+   33.2,
+   "NK."
+  ],
+  [
+   54.0,
+   "preevaricantes,"
+  ],
+  [
+   52.9,
+   "cercate!"
+  ],
+  [
+   65.6,
+   "lámpades,"
+  ],
+  [
+   22.4,
+   "craméntum"
+  ],
+  [
+   41.9,
+   "quce"
+  ],
+  [
+   62.1,
+   "stií-"
+  ],
+  [
+   35.0,
+   "redándas"
+  ],
+  [
+   69.7,
+   "£t"
+  ],
+  [
+   40.4,
+   "qua"
+  ],
+  [
+   56.9,
+   "EK."
+  ],
+  [
+   57.8,
+   "efficiámur"
+  ],
+  [
+   28.0,
+   "ANTIPHON"
+  ],
+  [
+   28.0,
+   "E."
+  ],
+  [
+   57.2,
+   "regni."
+  ],
+  [
+   68.2,
+   "commorábitur."
+  ],
+  [
+   54.5,
+   "4."
+  ],
+  [
+   56.1,
+   "uxor"
+  ],
+  [
+   56.1,
+   "ejus"
+  ],
+  [
+   34.6,
+   "preeparávit"
+  ],
+  [
+   58.3,
+   "AVE"
+  ],
+  [
+   62.4,
+   "ignibus"
+  ],
+  [
+   55.4,
+   "Quis"
+  ],
+  [
+   44.8,
+   "saeculórum"
+  ],
+  [
+   29.3,
+   "Próxim:ze"
+  ],
+  [
+   62.8,
+   ":"
+  ],
+  [
+   69.9,
+   "suam"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

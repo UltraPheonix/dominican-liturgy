@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 1271,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "OFFICIUM E. MAKI/E VI\n\nMENSE AUGUSTO.\nEx sancto Joánne Damascéno.\n\n(Orat. 3. in Dormit.\n\nB. Virginis.)\nLectio iij.\n\nQuoMOoDO fons vitæ ad|\nOQ vitam média tráhitur morte? O quómodo ea, quie in\npartu naturae leges excésserat,\nipsius demum légibus cedit,\ncorpusque immaculátum morti\nsubjicitur? Opórtet enim corruptiblle hoc induere incorruptiónem : praesértim cum ne\nipse quidem naturæ Dóminus\nmortis perículum fácere recusárit. Etenim carne móritur,\nac morte mortem de médio\ntollit : incorruptiónem donat,\nac mortem resurrectiónis fontem éflicit, O quómodo sanctam illam ánimam e tabernáculo, quod Deum suscéperat,\nemigrántem, suis mánibus, ille\nómnium rerum parens et efféctor, excépit! Legitime enim\neam honórans, quam natura\nquidem ancillam, sed grátiae\ndispensatióne matrem effécit :\nvere scilicet incarnátus, ac non\nvelut przestigis  quibusdam\nhumanitátem effingens.\n\nMENSE SEPTEMBRI.\n\nEx sancto Bernárdo.\n(Serm. de Nativitate beate\nMarice Virginis.)\nLectio iij.\n\nNTUEAMINI, fratres, quanto\n\ndevotiónis afféctu a nobis\nMaríam voluerit honorári, qui\ntotius boni plenitudinem pósuit in María : ut proinde, si\nquid sper imn. nobis est, si quid\nBratim, si quid salutis, ab ea\n\nIRGINIS IN SABBATO. 157*\n\nnovérimus redundáre, quæ\nascéndit deliciis áffluens. Hortus plane deliciárum, quem\nnon modo afflàverit véniens,\nsed et perfláverit supervéniens\nAuster ille divinus, ut undique\nfluant, et éffluant arómata\nejus, charismata scilicet gratárum, Totis ergo meduullis\ncórdium, totis przecordiórum\nafféctibus, et votis ómnibus\nMariam hanc venerémur : quia\nsic est voluntas ejus, qui totum\nnos habére vóluit per Mariam.\n\nMENSE OCTOBRI.\n\nEx sancto Ambrósio.\n(Lib. z. de Virgin. cap. 2.)\nLectio ii].\n\nALIS fuit Virgo Maria, ut\n\nejus vita ómnium sit disciplína. Si igitur auctor non displicet, opus probémus, ut quizecumque sibi ejus exóptat praemium, imitétur exémplum.\nQuantæ in una Virgine spécies virtutum emicant ! Secrétum verecundiæ, vexillum fidei, devotiónis obséquium;\nvirgo intra domum, comes ad\nministérium, mater ad templum. O quantis illa virginibus\nOccurret, quantas compléxa\nad Dóminum trahet, dicens :\nHæc torum filii mei, hæc thálamos nuptiáles immaculáto\npudóre servávit ! Quemádmodum eas ipse Dóminus commendábit Patri, nimirum illud\nrépetens suum : Pater juste,\nmundus me non cognócit : istae\nautem me cognovérunt, et\nmundum cognóscere noluérunt!\nQuanta tunc Angelórum lætítia plaudéntium, quod habitáre Virgo mereátur in caelo, quæ\ncælésti vita vixit in saeculo!",
+ "chars": 2475,
+ "word_count": 383,
+ "mean_conf": 88.35,
+ "weak_pct": 8.62,
+ "weak_words": [
+  [
+   69.1,
+   "E."
+  ],
+  [
+   40.1,
+   "MAKI/E"
+  ],
+  [
+   21.2,
+   "QuoMOoDO"
+  ],
+  [
+   33.3,
+   "vitz"
+  ],
+  [
+   70.0,
+   "quie"
+  ],
+  [
+   61.3,
+   "ruptiblle"
+  ],
+  [
+   0.0,
+   "ancillam,"
+  ],
+  [
+   27.5,
+   "przestigis"
+  ],
+  [
+   52.2,
+   " quibüsdam"
+  ],
+  [
+   21.7,
+   "beate"
+  ],
+  [
+   12.5,
+   "Marice"
+  ],
+  [
+   67.1,
+   "pó-"
+  ],
+  [
+   62.7,
+   "Bratim,"
+  ],
+  [
+   56.0,
+   "salütis,"
+  ],
+  [
+   69.2,
+   "IRGINIS"
+  ],
+  [
+   59.7,
+   "SABBATO."
+  ],
+  [
+   59.4,
+   "quee"
+  ],
+  [
+   67.4,
+   "afflàverit"
+  ],
+  [
+   26.6,
+   "meduüllis"
+  ],
+  [
+   64.1,
+   "przecordiórum"
+  ],
+  [
+   68.4,
+   "Ambrósio."
+  ],
+  [
+   0.0,
+   "quize-"
+  ],
+  [
+   60.9,
+   "prae-"
+  ],
+  [
+   64.8,
+   "Quantze"
+  ],
+  [
+   35.1,
+   "emicant"
+  ],
+  [
+   64.2,
+   "!"
+  ],
+  [
+   66.3,
+   "mendábit"
+  ],
+  [
+   54.7,
+   "cognócit"
+  ],
+  [
+   23.8,
+   "leetí-"
+  ],
+  [
+   62.7,
+   "in"
+  ],
+  [
+   48.0,
+   "caelo,"
+  ],
+  [
+   48.6,
+   "quee"
+  ],
+  [
+   52.7,
+   "czelésti"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.52
+}

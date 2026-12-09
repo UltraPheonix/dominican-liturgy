@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 1106,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "1020 DIE XXV. MARTII. IN A\n\nTunc exsultábunt ómnialigna\nsilvárum a fácie Dómini, quia\nvenit : * quóniam venit judicáre terram.\n\nJudicábit orbem terra in\naequitáte, * et pópulos in veritáte sua.\n\nAna. Veni in hortum meum,\nsoror mea sponsa : méssui\nmyrrham meam cum aromátibus meis.\n\nPsalmus 96.\nOMINUS regnávit, exsultct\nterra : * laeténtur ínsulae\nmultae.\n\nNubes, et calígo in circuitu\nejus : * justítia, et judícium corréctio sedis ejus.\n\nIgnis ante ipsum præcédet, *\net inflammábit in circuitu inimícos ejus.\n\nIlluxérunt fulgura ejus orbi\nterræ : * vidit, et comméóta est\nterra.\n\nMontes, sicut cera fluxérunt\na fácie Dómini : * a fácie Dómini omnis terra.\n\nAnnuntiavérunt caeli justítiam ejus, * et vidérunt omnes pópuli glóriam ejus.\nConfundántur omnes, qui\nadórant sculptília : * et qui gloriántur in simulácris suis.\nAdoráte eum omnes Angeli\nejus : * audivit, et laetáta est\nSion.\n\nEt exsultavérunt fíliae Judæ,*\npropter judícia tua, Dómine :\n\nQuóniam tu Dóminus altíssimus super omnem terram : *\nnimis exaltátus es super omnes\ndeos,\n\nQui diligitis Dóminum, odíte\nmalum : * custódit Dóminus\nánimas sanctórum suórum, de\nmanu peccatóris liberábit eos.\n\nLux orta est justo, * et rectis\ncorde laetitia.\nINNNUNTIATIONE B. M. v,\n\nLetámini justi in Dóming x\net confitémini memóriæ san.\nctificatiónis ejus.\nAna. Comédi favum «ug\nmelle meo, bibi vinum meum\ncum lacte meo.\nPsalmus 97.\n\nAPERIA Dómino cánticum\nnovum : * quia mirabilia\nfecit.\n\nSalvávit sibi déxtera ejus :*\net bráchium sanctum ejus,\n\nNotum fecit Dóminus salutáre\nsuum : * in conspéctu géntium\nrevelávit justítiam suam.\n\nRecordátus est misericórdie\nsux, * et veritátis suæ dómui\nIsrael.\n\nVidérunt omnes términi terra * salutáre Dei nostri.\n\nJubiláte Deo omnis terra :*\ncantáte, et exsultáte, et psál.\nlite.\n\nPsállite Dómino in cithara,\nin cíthara et voce psalmi :* in\ntubis ductílibus, et voce tubae\ncórneæ.\n\nJubiláte in conspéctu regis\nDómini : $ moveátur mare, et\nplenitudo ejus : * orbis terrárum, et qui hábitant in eo.\n\nFlumina plaudent manu, 5\nsimul montes exsultábunt a\nconspéctu Dómini : * quóniam venit judicáre terram. -\n\nJudicábit orbem terrárum in\njustitia, * et pópulos in aequitáte.\n\nAna. Talis est diléctus meus,\net ipse est amícus meus, filie\nJerusalem.\n\nY. Egrediétur Dóminus de\nloco sancto suo. Ky, Véniet, ut\nsalvet pópulum suum.\n\nBenedictio, Evangélica léctio\n\nsit nobis salus et protéctio.\nNK. Amen.\n\ne —'",
+ "chars": 2385,
+ "word_count": 402,
+ "mean_conf": 89.97,
+ "weak_pct": 5.47,
+ "weak_words": [
+  [
+   36.0,
+   "aequitáte,"
+  ],
+  [
+   55.4,
+   "ínsulae"
+  ],
+  [
+   44.5,
+   "inflammábit"
+  ],
+  [
+   58.2,
+   "comméóta"
+  ],
+  [
+   51.7,
+   "justí-"
+  ],
+  [
+   16.3,
+   "diligitis"
+  ],
+  [
+   7.2,
+   "laetitia."
+  ],
+  [
+   29.2,
+   "INNNUNTIATIONE"
+  ],
+  [
+   64.2,
+   "M."
+  ],
+  [
+   0.0,
+   "x"
+  ],
+  [
+   67.3,
+   "«ug"
+  ],
+  [
+   37.9,
+   "APERIA"
+  ],
+  [
+   0.0,
+   "misericórdie"
+  ],
+  [
+   54.0,
+   ":*"
+  ],
+  [
+   37.1,
+   "tubae"
+  ],
+  [
+   34.1,
+   "córneze."
+  ],
+  [
+   56.3,
+   "5"
+  ],
+  [
+   64.5,
+   "-"
+  ],
+  [
+   66.4,
+   "Ky,"
+  ],
+  [
+   57.7,
+   "NK."
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "—'"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

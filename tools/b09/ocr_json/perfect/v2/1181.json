@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 1181,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "COMMUNE UNIUS CON\n\nP el\n\nLectio ix.\n\niCO autem vobis amicis\nD meis : Ne terreámini ab\nhis, qui occidunt corpus, et\npost hæc non habent quid fáciant. Si persecutóres Sanctórum, occisis corpóribus, non\nhabent ámplius quid contra\nillos agant : ergo supervácua\nfurunt insánia, qui máórtua\nMártyrum membra feris avi-\n\nCOMMUN\n\nCONFESSORIS\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Iste Sanctus digne in memóriam vértitur hóminum, qui ad gáudium\ntránsiit angelórum.\n\nCapitulum. Eccli. 45.\nDu Deo, et homini-\n\nbus, cujus memória in benedictióne est : símilem illum\nfecit in glória sanctórum,\n\nE. Sancte N, Christi Conféssor audi rogántes sérvulos :\n* Ef impetrátam caelitus Tu\ndefer indulgéntiam. Y. O sancte N. sidus áureum, Dómini\ngrátia, servórum gémitus só-|\nlita suscipe cleméntia. — Et\nimpetrátam. Glória. Tu defer.\n\nHymnus,\nSTE Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per\norbem,\nHódie lætus méruit secréta\nScándere celi.\n—— l\nIFESSORIS PON'TIFICIS, 67*\nbusque discerpénda projíciunt :\ncum nequáquam omnipoténtiz& Dei, quin ea resuscitándo\nvivificet, obsistere possint. Et\nquia duo sunt génera persecutórum, unum palam sæviéntium, áàlterum ficte fraudulentérque blandiéntium ; contra\nutrumque nos muníre volens\nSalvátor, et ab hypócrisi Phariseeórunm atténdere, et a caede\ncarnificum przecipitnon timére,\n\n'E UNIUS\n5: PONTIFICIS.\n\nQui pius, prudens, humilis,\npudícus,\nSóbrius, castus fuit et quiétus,\nVita dum praesens vegetàávit\nejus -\nCórporis artus.\n\nOB sacrum cujus méritum\nfrequénter\nMembra languéntum modo sa-\n. nitáti,\nQuólibet morbo fuerint graváta,\nRestituuntur.\nUxDnkE nunc noster chorus in\nhonórem\nIpsius hymnum canit hunc\nlibénter :\nUt piis ejus précibus juvémur,\nOmne per cevum.\nSiT salus illi, decus atque\nvirtus,\nQui supra cæli résidens cacumen,\nTótius mundi máchinam gubérnat\nTrinus et unus,  Aimen.",
+ "chars": 1822,
+ "word_count": 289,
+ "mean_conf": 86.49,
+ "weak_pct": 12.46,
+ "weak_words": [
+  [
+   65.0,
+   "P"
+  ],
+  [
+   47.9,
+   "el"
+  ],
+  [
+   36.1,
+   "iCO"
+  ],
+  [
+   0.0,
+   "amicis"
+  ],
+  [
+   48.0,
+   "heec"
+  ],
+  [
+   50.3,
+   "máórtua"
+  ],
+  [
+   60.7,
+   "Afia."
+  ],
+  [
+   56.9,
+   "Du"
+  ],
+  [
+   67.2,
+   "est"
+  ],
+  [
+   67.2,
+   ":"
+  ],
+  [
+   12.6,
+   "caelitus"
+  ],
+  [
+   49.1,
+   "STE"
+  ],
+  [
+   58.8,
+   "lzetus"
+  ],
+  [
+   30.3,
+   "l"
+  ],
+  [
+   62.0,
+   "|"
+  ],
+  [
+   34.1,
+   "IFESSORIS"
+  ],
+  [
+   64.5,
+   "PON'TIFICIS,"
+  ],
+  [
+   56.1,
+   "tiz&"
+  ],
+  [
+   56.8,
+   "resuscitándo"
+  ],
+  [
+   69.5,
+   "quia"
+  ],
+  [
+   0.0,
+   "s:evién-"
+  ],
+  [
+   29.5,
+   "áàlterum"
+  ],
+  [
+   47.8,
+   "riseeórunm"
+  ],
+  [
+   67.8,
+   "przecipitnon"
+  ],
+  [
+   49.8,
+   "timére,"
+  ],
+  [
+   42.3,
+   "'E"
+  ],
+  [
+   46.1,
+   "5:"
+  ],
+  [
+   46.7,
+   "vegetàávit"
+  ],
+  [
+   66.8,
+   "cujus"
+  ],
+  [
+   26.3,
+   "."
+  ],
+  [
+   9.4,
+   "UxDnkE"
+  ],
+  [
+   64.7,
+   "canit"
+  ],
+  [
+   64.7,
+   "hunc"
+  ],
+  [
+   63.6,
+   "cacü-"
+  ],
+  [
+   66.3,
+   "gu-"
+  ],
+  [
+   28.1,
+   " Aimen."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.7
+}

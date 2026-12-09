@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1344,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "38* COMMUNE UNIUS M\n\nAd Magnificat Ana. Tua sunt\nhæc Christe ópera,qui Sanctos\ntuos ita glorificas, ut étiam dignitátis grátia in eis futuræ,\npraeíre mirácula fácias : tu insignes Evangélii praedicatóres\n\nCOMI\nUNIUS MARTVYI\n\nAD I. VESPERAS.\n\nSuper Psalmos Atia. Lætábitur justus in Dómino, et speràábit in eo, et laudabuntur omnes recti corde.\n\nCapitulum. Jac. r.\nEATUS vir, qui suffert tentatiónem : quóniam, cum\n\nprobátus fuerit, accipiet corónam vitzte, quam repromísit\nDeus diligéntibus se.\n\nIv. Gloriósus Dei amicus N.,\nJesu Dómini confessióne fundátus, inter tormentórum supplícia stetit impertérritus\n* Ac demum, triumpháli morte\ninsígnis, Cælos petivit sánguine laureátus. Y. Felíci commércio, pro terrénis cæléstia,\npro perituris ætérna commuu-\n\ntans. — Ac demum. Glória.\nCaelos petívit.\nHymnus.\n\nDeus tuórum mílitum\n\nCoróna, sors et praemium,\nLaudes canéntes Mártyris\nAbsólve nexu críminis.\n\nHiC nempe, mundi gáudia\nEt blandiménta nóxia\nCaduca rite députans,\nPervénit ad caeléstia.\n\nP«ENAS cucurrit fórtiter\nEt sustulit viriliter :\n\nPro te profundens sánguinem\n^Etérna dona póssidet. *\nIARTYRIS PONTIFICIS. —\n\nPME\nanimalium cæléstium admirá.\nbili figura prasignásti : hi;\nnamque caléste munus collá.\n\ntum gloriósis indíciis es dignàá.\ntus osténdere : hinc laus, hinc\nglória tibi résonet in sæcula.\n\nMUNE\n3IS. PONTIFICIS,\n\nO5 hoc precátu supplici\n\nTe póscimus piissime :\n\nIn hoc triumpho Mártyris\nDimítte noxam sérvulis.\n\nLAUS et perénnis glória\n\nDeo Patri cum Filio,\n\nSancto simul Paráclito,\n\nIn sempitérna sæcula. Amen,\n\nX. Glória et honóre coronásti\neum Dómine. K. Et constituisti eum super ópera mánuum\ntuárum.\n\nAd Magnificat Ana. Hic est\nvere Martyr, qui pro Christi\nnómine sánguinem suum fudit : qui minas judicum non\ntímuit, nec terrénae dignitátis\nglóriam quaesivit, sed ad cæléstia regna feliciter pervénit.\n\nOratio.\nT/rerus Ecclésia tua Deus\nbeáti N. Mártyris tui atque\nPontíficis confísa suffrágiis :\natque ejus précibus gloriósis\net devóta perroáneat, et secura\nconsistat. Per.\n\n* Alia Oratio.\n\nA, quaesumus omnípotens\nD Deus : ut qui beàti N.\nMártyris tui atque Pontíficis\nsolémnia cólimus, ejus apu\nte intercessiónibus adjuvémur.\n\nPer.",
+ "chars": 2158,
+ "word_count": 334,
+ "mean_conf": 87.72,
+ "weak_pct": 10.18,
+ "weak_words": [
+  [
+   68.3,
+   "fácias"
+  ],
+  [
+   34.7,
+   "speràá-"
+  ],
+  [
+   52.5,
+   "accipiet"
+  ],
+  [
+   46.9,
+   "vitzte,"
+  ],
+  [
+   59.6,
+   "Iv."
+  ],
+  [
+   30.7,
+   "stetit"
+  ],
+  [
+   68.8,
+   "Czelos"
+  ],
+  [
+   42.7,
+   "petivit"
+  ],
+  [
+   67.4,
+   "czeléstia,"
+  ],
+  [
+   47.5,
+   "zetérna"
+  ],
+  [
+   51.1,
+   "commuü-"
+  ],
+  [
+   55.7,
+   "Hymnus."
+  ],
+  [
+   66.6,
+   "caeléstia."
+  ],
+  [
+   51.2,
+   "P«ENAS"
+  ],
+  [
+   69.2,
+   "viriliter"
+  ],
+  [
+   33.1,
+   "^Etérna"
+  ],
+  [
+   53.0,
+   "PONTIFICIS."
+  ],
+  [
+   21.6,
+   "—"
+  ],
+  [
+   1.5,
+   "PME"
+  ],
+  [
+   1.6,
+   "||"
+  ],
+  [
+   1.6,
+   "animalium"
+  ],
+  [
+   58.4,
+   "prasignásti"
+  ],
+  [
+   50.6,
+   "dignàá."
+  ],
+  [
+   46.2,
+   "szecula."
+  ],
+  [
+   47.8,
+   "O5"
+  ],
+  [
+   20.6,
+   "piissime"
+  ],
+  [
+   66.8,
+   "X."
+  ],
+  [
+   69.1,
+   "K."
+  ],
+  [
+   51.9,
+   "constitui-"
+  ],
+  [
+   48.1,
+   "quaesivit,"
+  ],
+  [
+   4.1,
+   "feliciter"
+  ],
+  [
+   0.0,
+   "T/rerus"
+  ],
+  [
+   43.5,
+   "perroáneat,"
+  ],
+  [
+   58.8,
+   "beàti"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.96
+}

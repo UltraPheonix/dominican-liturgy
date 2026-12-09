@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1222,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "1136 DIE V. MAI.\n\nAn incolátu daemonum\nObséssa purgans córpora :\nA retiáclo criminum\nSolvit reórum péctora. :\nQUANTO magis nunc duuplices\nSibi favóres spóndeant\nNomen Pii qui supplices\nVotis frequénter invocant!\n\n* Tempore Resurrectionis :\n\nQu/ESUMUS,Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\n'Tuum deféude pópulum.\nGLOR1A tibi Dómine,\nQui surrexísti a mórtuis,\nCum Patre et sancto Spiritu,\nIn sempitérna sæcula. Amen.\n\n* Tempore Ascensionis :\n\nTu esto nostrum gáudium,\nQui es futurus praemium :\nSit nostra in te glória,\nPer cuncta semper sæcula.\nGLORtA tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spiritu\nIn sempitérna sæcula. Amen.\n\nV. Ora pro nobis beáte Pie,\nalleluia. k.Ut digni efficiámur\npromissiónibus Christi, alleluia.\n\nAd Magnificat Ana. Pii nomen comprobárunt piæ operatiónes : et ex hoc beátum dicent omnes gencratiónes, alleluia. ; Oratio.\n\nDeus, qui ad conteréndos\n\nEcclésia tuæ hostes, et\nad divínum cultum reparándum, beátum Pium Pontificem\nMáximum elígere dignátus es:\nfac nos ipsíus deféndi praesídiis, et ita tuis inhærére obséquiis, ut ómnium hóstium superátis insidiis, perpétua pace\nletémur. Per.\n—— —\nS. PII QUINTI.\n\nAD MATUTINUM. ^\nInvitatorium. Christum ig\nPio fámulo rite collaudémus .\n\n* Pium in Christo Dómino pie\n\n.| celebrémus, alleluia.\nHymnus.\nNES fuget calíginem\nPii corusca glória :\nDepéllat et formídinem\nTanti ducis victória,\nIs a tenéllis unguibus\nChristi jugo se subdidit :\nMox igne sancti Spíritus\nTotis inedullis férbuit.\nADH.;ESIT innocéntiæ\n\nCandor Pii virtutibus,\nNitórque consciéntiae\nLetális expers criminis.\n\nINTACTA carnis puritas\n\nMonstrátur in fragrántia,\nInfrácta mentis fírmitas\nIn péctoris constántia.\n\nTANTIS gradátim dótibus\n\nParátur ad sublímia :\n\nDonec subit divínitus\nApostolátus culmina.\n\nDua ultimze Strophe, sive\nTempore Resurrectionis, sive\nTempore Ascensionis ut in\nHymno primarum Vesperarum.\n\nIN NOCTURNO.\n\nAna. Fidem zelans in cáthedra ætérnæ Sapiéntiæ, forti\ncontrívit déxtera cáthedram\npestiléntiæ, allelíia. Psalmi\nex j. Nocturno de Communi\nunius Confessoris, pag. 68*.\nAna. Spe loricátus praevalet,\ncum fremuérunt gentes : fregit in virga férrea meditántes inánia Christumque persequéntes, alleluia.\n\nAna. Pii cáritas orántis dum\nprastat auxília, pópuli me\ncircumdántis non timébo millia, alleluia,\n\nY. Amávit eum Dóminus, et\n\n— MÓ—À—M",
+ "chars": 2338,
+ "word_count": 356,
+ "mean_conf": 89.04,
+ "weak_pct": 7.87,
+ "weak_words": [
+  [
+   46.7,
+   "daemonum"
+  ],
+  [
+   40.6,
+   ":"
+  ],
+  [
+   64.2,
+   "duüpli-"
+  ],
+  [
+   68.6,
+   "Pascháli"
+  ],
+  [
+   64.0,
+   "GLOR1A"
+  ],
+  [
+   59.3,
+   "*"
+  ],
+  [
+   0.0,
+   "GLORtA"
+  ],
+  [
+   64.2,
+   "k.Ut"
+  ],
+  [
+   26.6,
+   "Ana."
+  ],
+  [
+   53.6,
+   ";"
+  ],
+  [
+   57.8,
+   "Ecclésia"
+  ],
+  [
+   23.6,
+   "quiis,"
+  ],
+  [
+   69.7,
+   "insidiis,"
+  ],
+  [
+   13.8,
+   "——"
+  ],
+  [
+   13.8,
+   "—"
+  ],
+  [
+   65.9,
+   "NES"
+  ],
+  [
+   40.0,
+   "victória,"
+  ],
+  [
+   28.6,
+   "Christi"
+  ],
+  [
+   43.9,
+   "inedüllis"
+  ],
+  [
+   40.5,
+   "ADH.;ESIT"
+  ],
+  [
+   67.9,
+   "TANTIS"
+  ],
+  [
+   4.5,
+   "Strophe,"
+  ],
+  [
+   38.7,
+   "pestiléntize,"
+  ],
+  [
+   33.3,
+   "allelíia."
+  ],
+  [
+   23.0,
+   "praevalet,"
+  ],
+  [
+   61.2,
+   "allelüia,"
+  ],
+  [
+   65.6,
+   "—"
+  ],
+  [
+   41.0,
+   "MÓ—À—M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.06
+}

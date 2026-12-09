@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 670,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "588 . DIEIX. JULII. SS. JOANI\n\nAd Magnificat Ana. In poténtia bráchii tui Dómine\ndispérgens supérbos, respexísti\nhumilitátem Servórum tuórum:\net ecce beátos eos dicent omnes generatiónes, Oratio.\n\nDeus, qui beatórum Márty-\n\nrum tuórum Joánnis et\nSociórum ejus gloriósum pro\nfide tua certámen «æternitátis\nláurea decorásti : concéde propitius ut eórum méritis et 1mitalióne certántes in terris, cum\nipsis coronári mereámur in\ncaelis. Per.\n\nMemoria de Octava die Visitionis B. Marie Virginis, si\nhodie occurrerit : Ana. Beatíssimæ Virginis Maríæ Visitatiónem devotissime celebrémus :\nut ipsa pro nobis intercédat ad\nDóminum Jesum Christum,\n\nX. Ora pro nobis sancta Dei\nGénitrix, E. Ut digni efficiámur promissiónibus Christi,\n\nOratio.\n\nOmnipotens et miséricors\n\nDeus, majestátem tuam\nsuppliciter exorámus : ut sicut\nUnigénitum tuum per Visitatiónem et salutatiónem Genitrícis ejus puero clauso in utero\nrevelásti, ita, méritis ejusdem\nGenitríciset précibus, ipsum nos\nfácias reveláta fácie perpétuo\ncontemplári. Qui tecum vivit.\n\nAD MATUTINUM.\n\nInvitatorium. Deum, qui suos\nMártyres ætérnis corónis decorávit, * Venite adorémus.\n\nHymnus.\nJERESUM surgunt nova\nmonstra : crescit\n\nMilitum Christi pietas et ar-\n\ndor,\n\nScutaqueinvictz fideitenéntes,\n\nFórtiter instant.\n— MH *\nNIS ORD. PR/ED. ET SOC,\n\nTu Deus, clamant, hámini\nparasti\nCælicum panem, solidaque in\narce,\nChriste, tu Petro Fídei dedisti\nEsse Magistrum.\nJ^M phalanx pergit gene.\n\nrósa morti\nObviam; Jesum vocat hic\nMariam ,\nAlter implórat, moriénte Ma.\nirem\n\nOre salutans.\nSic diem fortes óbeunt sy.\nprémum,\nHostis insáni fera vis triumphat,\nMembra sparguntur temeráta,\nlerram\nSanguis inundat.\nSir Patri virtus, honor et\npotéstas,\nFilio sit laus párilis per ævum,\nFlámini sancto résonent perénni\nCántica voce. Amen,\nIN I. NOCTURNO.\nAna. Non abiérunt in consilio\nimpiórum : sed in lege Dómini\nfuit voluntas eórum. Psalmi de\nCommuni plurimorum Martyrum, pag. 54*. et sequentibus,\nAna. Super Sion montem\n[sanctum Dómini prædicábant\npracéptum ejus.\nAna. Oculi Dómini in páuperes respiciunt : quóniam justus\nDóminus et justitias dilexit.\nWX. Latámini in. Dómino, et\nexsultáte justi, Ry. Et gloriámini omnes recti corde.\nDe libro Sapiéntiae.\nLectio j. Cap. 3-\nTUSTORUM ánimæ in manu\nJ Dei sunt, et non tanget illos\ntorméntum mortis. Visi sunt\nóculis insipiéntium mori : *t",
+ "chars": 2322,
+ "word_count": 365,
+ "mean_conf": 87.59,
+ "weak_pct": 9.59,
+ "weak_words": [
+  [
+   60.0,
+   "588"
+  ],
+  [
+   33.1,
+   "."
+  ],
+  [
+   68.8,
+   "Joánnis"
+  ],
+  [
+   0.0,
+   "«zeternitátis"
+  ],
+  [
+   51.8,
+   "eórum"
+  ],
+  [
+   55.6,
+   "Marie"
+  ],
+  [
+   31.2,
+   "Maríze"
+  ],
+  [
+   54.1,
+   "E."
+  ],
+  [
+   68.6,
+   "Oratio."
+  ],
+  [
+   48.6,
+   "Genitríciset"
+  ],
+  [
+   0.0,
+   "précibus,"
+  ],
+  [
+   0.0,
+   "ipsum"
+  ],
+  [
+   60.8,
+   "JERESUM"
+  ],
+  [
+   47.0,
+   "Scütaqueinvictz"
+  ],
+  [
+   49.7,
+   "instant."
+  ],
+  [
+   0.0,
+   "MH"
+  ],
+  [
+   27.6,
+   "€"
+  ],
+  [
+   48.2,
+   "ORD."
+  ],
+  [
+   64.4,
+   "hámini"
+  ],
+  [
+   31.5,
+   ","
+  ],
+  [
+   64.7,
+   "lerram"
+  ],
+  [
+   63.2,
+   "Amen,"
+  ],
+  [
+   66.5,
+   "Ana."
+  ],
+  [
+   42.5,
+   "|"
+  ],
+  [
+   42.5,
+   "impiórum"
+  ],
+  [
+   53.1,
+   "voluntas"
+  ],
+  [
+   27.3,
+   "[sanctum"
+  ],
+  [
+   47.4,
+   "pracéptum"
+  ],
+  [
+   69.6,
+   "Ana."
+  ],
+  [
+   2.9,
+   "respiciunt"
+  ],
+  [
+   40.8,
+   "dilexit."
+  ],
+  [
+   65.4,
+   "WX."
+  ],
+  [
+   49.2,
+   "Ry."
+  ],
+  [
+   40.0,
+   "Sapiéntiae."
+  ],
+  [
+   44.9,
+   "ánimze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

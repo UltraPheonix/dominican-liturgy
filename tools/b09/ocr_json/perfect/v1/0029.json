@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 29,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 159.0,
+ "text": "[\n\nCyclus Litt. Dies\nEpact. Dom. mensi:\nxx c| vij id. | 9j\n\nxix |d| vj.id. |10|\n\nxviij e v.id.  11lj\nxvi] |f| iv. id. ;12\n\nxvj |B| ijid. |l3\nxv [A] Pnd.id. |14|\nxiv |b| Idibus |15|\nxij |c| xvij. cal.\nJUNII. |16|\nxij d| xvj. cal. |17|\n\nxj e| xv.cal. |18|\nX f! xiv. cal. |19|\nix j xiij. cal. |20|\nviij xij. cal. |21|\nvij |b| xjcal. |22|\nvj c| x.cal |23\n\nY d| ix.cal. |24\n\niv e| viij. cal. |25|\n\nuj |£| vij.cal. |26|\nij B! vj.cal |27\n\ni À| v.cal. |28\n* b| iv.cal. |29\n\nxxix |c| iij cal. |30\nxxviij; d | Pridie cal |31\n\nxxvij| e, Calendis | 1\n25.xxvj | f | iv. non. | 2\nxxv.xxiv g| iij. non. | 3\nxxijj | À| Prid. non.| 4\n\nxxij |b| Nonis 5\nxxj !c| viij. id. | 6\nCALENDARIUM. XXV.\n\ns.\nS. Gregorii Nazianzeni Ep. Conf. et Eccl.\n. Doct. Duplex.\nS. Antonini Ep. Conf. O. P. Totum Duplex.\nSS. Gordiani et Epimachi MM. Memoria.\nAnte non venit Ignis.\nS. Stanislai Ep. Mart. Duplex.\nB. Joannae de Lusitania Virg. O. P. Duplex.\nOctava S. Pii Quinti O. P. Simpiex.\nSS. Nerei, Achillei et Pancratii MM.\nMemoria.\nB. Alberti a Bergomo Conf. O. P. Duplex.\nB. JEgidii Conf. O. P. Duplex.\nConversio S. Augustini Ep. Conf. et Eccl.\n.. Doct. Duplex.\nS. Joannis Nepomuceni Mart. Duplex.\nB. Andreae Abellonii Conf. O. P. Duplex.\nOctava S. Antonini O. P. Simplex.\nS. Venantii Mart. Simplex.\nS. Petri Culestini Pape et Conf. Duplex.\n. S. Pudentianæ Virg. Memoria.\nB. Columbæ Virg. O. P. Duplex.\nS. Bernardini Senensis Conf. Simplex.\nAnte non erit Corpus.\nS. Servatii Ep. et Conf. Totum Duplex.\nB. Ludovici Marie Grignon de Montfort\nConf. O. P. Duplex.\nB. Mariæ Virg. titulo Auxilium Christianorum. Totum Duplex.\n\"Franslatio S. P. N. Dominici Conf. ''otum\nDuplex.\nS. T de Pazzis Virg. Memoria.\nS. Urbani Pape Mart. Memoria.\nS. Philippi Nerii Conf. \"Totum Duplex.\nBB. Petri Sanæ Ep. et Sociorum MM. O. P.\nDuplex.\nB. Mariæ Bartholoma:z Virg. O. P. Duplex.\nB. Guillelmi O. P. et Sociorum MM. Duplex.\n\nB. Jacobi Salomonii Conf. O. P. Duplex.\nS. Petronille Virg. Memoria.\n\nJUNIUS.\n\nBB. Alphonsi Navarrete O. P. et Sociorum\nMM. Duples.\nBB. Sadoc et Sociorum MM. O. P. Duplex.\nSS. Marcellini Presbyteri et Petri Exorciste MM. Memoria.\nPost non erit Ascensus.\n\"Translatio S. Petri Mart. O. P. Totum\nDuplex.\nS. Francisci Caracciolo Conf. Duplex.\nS. Norberti Ep. et Conf. Duplex.",
+ "chars": 2241,
+ "word_count": 416,
+ "mean_conf": 86.39,
+ "weak_pct": 12.74,
+ "weak_words": [
+  [
+   26.1,
+   "["
+  ],
+  [
+   54.3,
+   "vij"
+  ],
+  [
+   54.3,
+   "id."
+  ],
+  [
+   34.8,
+   "9j"
+  ],
+  [
+   9.8,
+   "|10|"
+  ],
+  [
+   32.5,
+   " 11lj"
+  ],
+  [
+   69.4,
+   "|f|"
+  ],
+  [
+   54.5,
+   "|B|"
+  ],
+  [
+   46.0,
+   "|l3"
+  ],
+  [
+   44.4,
+   "[A]"
+  ],
+  [
+   56.4,
+   "|15|"
+  ],
+  [
+   47.0,
+   "|c|"
+  ],
+  [
+   49.6,
+   "JUNII."
+  ],
+  [
+   60.2,
+   "f!"
+  ],
+  [
+   43.2,
+   "j"
+  ],
+  [
+   51.4,
+   "|20|"
+  ],
+  [
+   36.4,
+   "|22|"
+  ],
+  [
+   58.3,
+   "|25|"
+  ],
+  [
+   37.1,
+   "|£|"
+  ],
+  [
+   53.8,
+   "vij.cal."
+  ],
+  [
+   31.3,
+   "B!"
+  ],
+  [
+   69.9,
+   "vj.cal"
+  ],
+  [
+   24.2,
+   "xxviij;"
+  ],
+  [
+   0.0,
+   "|31"
+  ],
+  [
+   43.1,
+   "|"
+  ],
+  [
+   43.1,
+   "2"
+  ],
+  [
+   14.9,
+   "xxv.xxiv"
+  ],
+  [
+   66.7,
+   "g|"
+  ],
+  [
+   38.4,
+   "xxijj"
+  ],
+  [
+   67.0,
+   "À|"
+  ],
+  [
+   0.0,
+   "viij."
+  ],
+  [
+   0.0,
+   "id."
+  ],
+  [
+   6.4,
+   "."
+  ],
+  [
+   59.0,
+   "P."
+  ],
+  [
+   59.0,
+   "Totum"
+  ],
+  [
+   42.7,
+   "Memoria."
+  ],
+  [
+   42.7,
+   "Joannae"
+  ],
+  [
+   54.1,
+   "Nerei,"
+  ],
+  [
+   37.1,
+   "JEgidii"
+  ],
+  [
+   57.5,
+   ".."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.77
+}

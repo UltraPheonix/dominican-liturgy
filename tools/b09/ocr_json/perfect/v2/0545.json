@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 545,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "vM\nDIE XI]. MAIL B, Ji\nIN IH. NOCTURNO.\nLectio iv.\nOANKA, Alphónsi Quinti Lu-\nsitánre regis filia, tanta divini amóris flamma prævénta\nfuit, ut ab ipsa puerítia, rerum\ncaducárum pertaesa, solo caeléstis Pátriæ desidério flagráret. Erga Dominicæ Passiónis\nmystérium mirífice affécta, vix\nAliquid de illo loqui vel audire\n«ine lácrimis póterat : cumque\nin ejusdem meditatióne fere\nsemper defíxa viderétur, Ma-\njóris tamen hebdómadæ dies,\nomnésque sextas Férias solo\npane et aqua conténta, in oratiónibus et vigiliis devotíssime\ntransigébat, Mira fuit in pàuperes pietáte et liberalitáte :\nbis in die per fidéles adminístros de illis diligentissime inquirens, Adolescéntiam  ingréssa, ut im Dei láudibus et\ncaritátis officiis magis se rédderet expeditam, carnem suam\ncontínua ferme abstinéntia, et\ncruéntis flagellatiónibus afllígere coepit, Nonnisi duro léctulo ad brevem somnum utebátur, ac pretiósis véstibus\nasperum tegens cilicium, láneam étiam et rudem intérulam ne quidem in ferventióri--\nbus calóribus depónere consuévit. Hanc. insólitam ádeo in\nrégia Virgine vivéndi ratióhem non modo Joánna prudénti dissimulatióne celáre conabátur, ut securius retinéret,\nsed étiam Deus ipse, aucto in\ndies insígnis formae, decóre\ncomprobáre visus est.\n\nLectio v\nA crus Európæ prinÀ Cipibus expetita, terrénas\nnuptias constantissime réspuit,\nA ——— —\n\nfrustra illam urgentibus Alphónso patre et Joánne fratre, quorum moléstam nimis\nimportunitátem, accépta divinitus, ut fertur, futurl sponsi\nmorte, feliciter superávit, Carnis igitur et sánguinis victrix\nin Aveyrénse monastérium\nOrdinis sancti Domínici se recépit, ubi, relictis ómnibus, ad\npedes Prioríssee provoluta, religiósum hàábitum suppliciter\npétii. Voti compos effécta,\nquibus ante virtutibus inter\naulae blandiéntis illécebras\nádeo floruerat, multo magis\nin ccenóbio eminére visa fuit,\neo progréssu, ut in ipso tirocinio provectióribus esset exémplo. Reguláris Instituti obser-\n'antíssima, ne a vilióribus quidem Sorórum exercitiis abstinébat, tam perfécta obediéntia\net humilitáte, ut régii sánguinis prorsus oblita viderétur.\nLicet autem Superiórum con-\nsilio solémnem professiónem\ninvíta distulerit, advérsa plerumque valetudine, ac obniténtibus una cum fratre regni\ntotius ordinibus, ab incépto\nnihilóminus  dimovéri — nunquam pótuit.\nLectio vj.\nUOD oratióni supérerat\ntempus, áliis pietátis impendébat offíciis: et animárum\nzelo flagrans, non modo Soróres omnes verbo et exémplo\nad  perfectiónem — accéndere\nsatagébat, sed éxteris quoque\nprodésse non déstitit, assíduas\nad Deum preces ac voluntários offerens córporis cruciátus\npro peccalórum conversióne.\nAfricanórum captivórum plurimos, adhibitis verbi Dei ministris, Ecclésie aggregávit;",
+ "chars": 2696,
+ "word_count": 413,
+ "mean_conf": 86.29,
+ "weak_pct": 11.86,
+ "weak_words": [
+  [
+   46.5,
+   "vM"
+  ],
+  [
+   0.0,
+   "XI]."
+  ],
+  [
+   66.1,
+   "B,"
+  ],
+  [
+   63.1,
+   "IH."
+  ],
+  [
+   5.8,
+   "przevénta"
+  ],
+  [
+   55.9,
+   "cae-"
+  ],
+  [
+   23.2,
+   "mystérium"
+  ],
+  [
+   54.8,
+   "Aliquid"
+  ],
+  [
+   48.9,
+   "audire"
+  ],
+  [
+   58.9,
+   "«ine"
+  ],
+  [
+   45.9,
+   "pàu-"
+  ],
+  [
+   48.4,
+   "stros"
+  ],
+  [
+   48.2,
+   "Adolescéntiam"
+  ],
+  [
+   55.2,
+   " in-"
+  ],
+  [
+   64.4,
+   "im"
+  ],
+  [
+   33.1,
+   "expeditam,"
+  ],
+  [
+   11.3,
+   "afllí-"
+  ],
+  [
+   21.3,
+   "Nonnisi"
+  ],
+  [
+   64.3,
+   "ferventióri--"
+  ],
+  [
+   69.7,
+   "Hanc."
+  ],
+  [
+   69.2,
+   "hem"
+  ],
+  [
+   52.7,
+   "crus"
+  ],
+  [
+   41.3,
+   "Európze"
+  ],
+  [
+   10.0,
+   "A"
+  ],
+  [
+   10.0,
+   "———"
+  ],
+  [
+   28.7,
+   "LUSITANJAE."
+  ],
+  [
+   28.3,
+   "Al-"
+  ],
+  [
+   35.5,
+   "|"
+  ],
+  [
+   35.5,
+   "importunitátem,"
+  ],
+  [
+   23.9,
+   "Prioríssee"
+  ],
+  [
+   33.9,
+   "hàábitum"
+  ],
+  [
+   44.9,
+   "pétii."
+  ],
+  [
+   59.3,
+   "inter"
+  ],
+  [
+   41.5,
+   "blandiéntis"
+  ],
+  [
+   42.1,
+   "illécebras"
+  ],
+  [
+   65.3,
+   "'antíssima,"
+  ],
+  [
+   48.3,
+   "|silio"
+  ],
+  [
+   44.0,
+   "nihilóminus"
+  ],
+  [
+   67.6,
+   " dimovéri"
+  ],
+  [
+   34.5,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.76
+}

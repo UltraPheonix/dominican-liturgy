@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 349,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "p[—— IIl. DIE INFRA OCT47\n\n——À . - L\n\n« Feria tertia et Feria sexta\nR. iij. Magi véniunt ab Oriénte\nJerosólymam,quæréntes, et dicéntes : Ubi est qui natus est,\ncujus stellam vidimus, * Et\nvénimus adoráre Dóminum?\n*. Vídimus stellam ejus in\nOriénte.— Et vénimus adorá- |.\nre Dóminum. Glória. Et vénimus adoráre Dóminum.\n\n* Feria quarta et Sabbato\n; ij. Tria sunt munera pre-\ntíósa, quæ obtulérunt Magi\nDómino in die ista, et habent\nin se divina mystéria : * In|\nauro osténditur Regis poténtia : in thure Sacerdótem magnum considera, Et in myrrha\nDomínicam sepulturam. Y. Salátis nostrae Auctórem Magi\nveneráti sunt in cunábulis, et\nde thesáuris suis mysticas ei\nmunerum spécies obtulérunt.\n— In auro ostérditur. Glória.\nEt in myrrha Domínicam sepulturam.\n\nDicatur Canticum Te Deum\nlaudámus.\n\nAnte Laudes V. Vídimus\nstellam ejus in Oriénte. Ry. Et\nvénimus adoráre eum.\n\nAD LAUDES,\nHORAS, VESPERAS,\nET COMPLETORIUM.\n\nOmnia fiant ut per Octavam,\npag. 259. et seq. notatum est.\n\nSECUNDA DIE\nINFRA OCTAVAM EPIPHANUE.\n\nIN NOCTURNO.\n\nSuper 'salmos sola Ana. Fluminis impetus lætíficat, allelia, civitátem Dei, alleluia.\nPsalmi novem ut in Festo\n(pag. 247. et sequentibus), excepto Psalmo Veníte, exsulté-\n\nLt\n\nmus., qui omitti debet; et loco\nillius dicendus est Psalmus\nFundaménta ejus., ut pag.253.\nnotatum est.\n\nVersiculussecundum Feriam,\nscilicet :\n\n* Feria secunda et Feria\nquinta Y. Reges Tharsis et ínsulae munera ófferent. R. Reges Arabum et Saba dona adducent.\n\n* Feria tertia et Feria sexta\ny. Omnes de Saba vénient.\nki. Aurum et thus deferéntes.\n\n* Feria quarta et Sabbato\ny. Omnis terra adóret te Deus,\net psallat tibi. Ej. Psalmum\ndicat nómini tuo.\nDe Epístola ad Romános.\n\nLectio j. Cap. 14.\n\nT NFIRMUM autem in fide assumite, non in disceptatiónibus  cogitatiónum. — Alius\nenim credit se manducáre ómnia : qui autem infírmus est,\nolus manducet. Is, qui manducat, non manducántem non\nspernat : et qui non manducat,\nmanducántem non judicet\n\nDeus enim illum assumpsit.\nTu quis es, qui judicas aliénum\nservum? Dómino suo stat, aut\ncadit : stabit autem : potens\nest enim Deus statuere illum.\n\nResponsoria dicantur secundum Feriam, scilicet :\n\n* Feria secunda et Feria\nquinta Ry. j. Hódie in Jordáne\nbaptizáto Dómino apérti sunt\ncæli : et sicut columba super\neum Spíritus mansit, et vox\n\nPatris intónuit : * Hic est Filius meus diléctus, in quo mihi\nbene complácui. i. Descéndit\nSpíritus sanctus corporáli spécie sicut columba in ipsum, et\nvox de caelo facta est. — Hic\nest Fílius meus diléctus.",
+ "chars": 2495,
+ "word_count": 433,
+ "mean_conf": 89.35,
+ "weak_pct": 6.47,
+ "weak_words": [
+  [
+   25.5,
+   "p[——"
+  ],
+  [
+   23.5,
+   "OCT47"
+  ],
+  [
+   2.4,
+   "——À"
+  ],
+  [
+   53.2,
+   "L"
+  ],
+  [
+   63.6,
+   "R."
+  ],
+  [
+   2.5,
+   "Dóminum?"
+  ],
+  [
+   2.5,
+   "|"
+  ],
+  [
+   51.8,
+   "tíósa,"
+  ],
+  [
+   41.2,
+   "divina"
+  ],
+  [
+   55.6,
+   "considera,"
+  ],
+  [
+   21.3,
+   "látis"
+  ],
+  [
+   27.4,
+   "'salmos"
+  ],
+  [
+   0.0,
+   "impetus"
+  ],
+  [
+   3.4,
+   "lia,"
+  ],
+  [
+   63.8,
+   "Veníte,"
+  ],
+  [
+   50.7,
+   "Lt"
+  ],
+  [
+   39.3,
+   "EPIPHAKIZE."
+  ],
+  [
+   52.3,
+   "sulae"
+  ],
+  [
+   60.2,
+   "R."
+  ],
+  [
+   65.8,
+   "ki."
+  ],
+  [
+   19.1,
+   "Ej."
+  ],
+  [
+   39.5,
+   "—"
+  ],
+  [
+   20.1,
+   "es,"
+  ],
+  [
+   20.1,
+   "qui"
+  ],
+  [
+   17.2,
+   "Ry."
+  ],
+  [
+   63.2,
+   "baptizáto"
+  ],
+  [
+   69.9,
+   "czeli"
+  ],
+  [
+   60.2,
+   "i."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

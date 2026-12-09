@@ -1,0 +1,108 @@
+{
+ "volume": 2,
+ "pdf_page": 242,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "166 AD DISC\nl\n\nAD DISCIPLINAS.\n\nQuando Disciplinæ recipiendie fuerint, terminatis Orationibus post Litanias, vel, si\nhze dicend:ze non sint, terminatis Orationibus post Psalmum Deus in adjutórium., di-\ncatur a Conventu :\n\nConfiteor Deo omnipoténC ti, et beátæ Mariae semper !\nVirgini, et beáto Dominico\nPatri nostro, et ómnibus San- '\nctis, et tibi Pater : quia peccávi nimis cogitatióne,locutióne,\nópere et omissióne, mea culpa:\nprecor te oráre pro mc.\n\nSubjungat Hebdomadarius :\n\nISEREATUR vestri omni-\n\npotens Deus, et dimittat\nvobis ómnia peccáta vestra :\nlíberet vos ab omni malo, salvet, et confirmet in omni ópere\nbono, et perducat vos ad vitam\ncetérnam. E. Amen.\n\nDeinde Hebdomadarius incipiat Psalmun 5o. Miserére mei\nDeus., pag. 81., qui dicatur\nalternatim, ita quod Hebdomadarius solus dicat unum\nVersum, et Conventus alium.\n\nPost Psalmum, dicto Glória\n—\nZLPLINAS.\n\nPatri., subjungatur communi.\nter ab omnibus : Kyrie eléison,\nChriste eléison, Kyrie eléison,\nPater noster. Secreto,\n\nQuo finito, dicat Ilebdoma.\ndarius :\n\nEt ne nos inducas in tentatiónem. Ig. Sed libera nos a\nmalo.\n\nY. Salvos fac servos tuos.\nHr. Deus meus sperántes in te.\nDóminus vobiscum, Ej. Etcum\nspíritu tuo.\n\nOrémus. Oratio.\nDs cui próprium est mi-\n\nseréri semper et párcert,\n\nsuscipe deprecatiónem — no-\n\n'stram :ut quos delictórum caténa constríngit miserátio tuc\npietátis cleménter absólvat.\nPer Christum.\n\n« Quod si post Completorium\nDiscipline in Choro dari non\npossint, propter seculares,\ndentur in Sacristia vel in Capitulo, aut si tunc fuerit grave\nimpedimentum, relinquantur\npost Matutinas. p\n\n* Fratres vero qui Disciplinis\nnon intersunt tenentur recitare\nPsalmum Miserére, cum Oratione.",
+ "chars": 1682,
+ "word_count": 271,
+ "mean_conf": 88.16,
+ "weak_pct": 8.49,
+ "weak_words": [
+  [
+   62.7,
+   "DISC"
+  ],
+  [
+   59.9,
+   "l"
+  ],
+  [
+   66.9,
+   "die"
+  ],
+  [
+   2.4,
+   "dicend:ze"
+  ],
+  [
+   56.7,
+   "|"
+  ],
+  [
+   61.1,
+   "mc."
+  ],
+  [
+   34.5,
+   "cetérnam."
+  ],
+  [
+   66.6,
+   "81.,"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   13.5,
+   "ZLPLINAS."
+  ],
+  [
+   52.7,
+   "Ilebdoma."
+  ],
+  [
+   56.7,
+   "Ig."
+  ],
+  [
+   70.0,
+   "libera"
+  ],
+  [
+   42.2,
+   "Hr."
+  ],
+  [
+   6.0,
+   "Ds"
+  ],
+  [
+   34.8,
+   "párcert,"
+  ],
+  [
+   70.0,
+   "süscipe"
+  ],
+  [
+   37.4,
+   "—"
+  ],
+  [
+   37.4,
+   "no-"
+  ],
+  [
+   47.1,
+   "pietátis"
+  ],
+  [
+   0.0,
+   "Discipline"
+  ],
+  [
+   10.9,
+   "seculares,"
+  ],
+  [
+   60.9,
+   "p"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.47
+}

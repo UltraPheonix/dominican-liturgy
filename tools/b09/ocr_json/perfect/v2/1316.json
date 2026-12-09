@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 1316,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "202* ORATIO PRO CAI\n\nPsalmus Miserére mei Deus.,\npag. rgs* : et in fine dicatur\nGlória Patri.\n\nKyrie eléison. Christe eléison.\nKyrie eléison, Pater noster.\nsecreto. Et ne nos inducas in\ntentatiónem. K.Sed libera nos\na malo.\n\nX. Dispérsit. et reliqua omnia\ndicantur quie post prandium\ndici consueverunt, ut pag 201*\nnotatum est.\n\n* Quando sedentibus ad refcclionem — Fratribus | auditum\nfuerit signum, quod fieri solet\ncum Frater penitus morti appropinquaverit, si fuerint in\nprincipio refectionis aut in medio, velociter exeant omnes,\nomisso Tu autem. et accurrant\nad morientem dicentes : Credo\nin Deum, et prosequantur totum tam alte ut possit audiri,\nrepetendo quousque ad infirmum pervenerint. Completis\nautem queede Commendatione\nanimzge in transitu existentis,\nde Suffragiis egressa anima\ndicendis etc., pag. 240* et sc-\n\nuentibus notata sunt, ad reectionem redeant, ita tamen\nut nola non pulsetur, nec\nBenedictio repetatur; sed Lector incipiat ubi dimiserat.\nQuod etiam fiat in Quadragesima.\n\n* Si vero, audito Signo przedicto, circa finem refectionis\nfuerint, innuente Priore dicatur Tu autem, Et dicto breviter Versu Confiteántur. vel\nMemóriam., subjungente Hcbdomadario Agimus tibi grátias, vel Benedictus Deus in\ndonis suis, absque Psalmo,\nstatim exeant dicentes Credo\nin Deum., ut supra.\nPITULO GENERALI.\n\nDE COLLA'TIONE,\n\nPraumissoa Benedicite, detur\nBenedictio : Largítor ómnium\nbonórum bene »H dícat potum\nservórum suórum. k. Amen.\n\nl'inita Collatione dicatur Y,\nAdjutórium nostrum in nómine\nDómini. kk. Qui fecit cselum\net terram.\n\nORATIO\nPRO CAPITULO GENERALI\nET EUNTIBUS AD ILLUD.\n\nAnno quo celebrandum fuerit Capitulum generale, Feria\nsecunda post Octavam Paschæ\net deinceps usque ad sextam\nFeriam ante Pentecosten inclusive, omni die, uisi sit\nfestum Totum Duplex, finito\nPater noster, quod dicitur post\nNonam, vel post Officium De-\n(unctorum, si fiat a Conventu\nimmediate post Nonam, dicatur Psalmus Ad te levávi, ab\nutroque Choro alternatim,\nCantore ex parte Hebdomadaril incipiente.\n\nPsalmus 122.\n\nD te levávi óculos meos, *\nqui hábitas in cælis.\n\nEcce sicut óculi servórum, *\nin mánibus dominórum suórum,\n\nSicut óculi ancíllae in mánibus dóminæ suæ : * ita Óculi\nnostri ad Dóminum Deum nostrum, donec misereátur nostri.\n\nMiserére nostri Dómine, miserére nostri : * quia multum\nrepléti sumus despectióne :\n\nQuia multum repléta est ánima nostra:* oppróbrium abundántibus, et despéctio supérbis.\n\nGlória Patri.., Sicut erat...",
+ "chars": 2446,
+ "word_count": 393,
+ "mean_conf": 88.54,
+ "weak_pct": 8.14,
+ "weak_words": [
+  [
+   20.8,
+   "rgs*"
+  ],
+  [
+   45.9,
+   ":"
+  ],
+  [
+   0.0,
+   "dicatur"
+  ],
+  [
+   50.4,
+   "Glória"
+  ],
+  [
+   33.1,
+   "K.Sed"
+  ],
+  [
+   46.3,
+   "X."
+  ],
+  [
+   46.3,
+   "Dispérsit."
+  ],
+  [
+   42.8,
+   "notatum"
+  ],
+  [
+   65.1,
+   "refc-"
+  ],
+  [
+   44.0,
+   "—"
+  ],
+  [
+   46.9,
+   "queede"
+  ],
+  [
+   36.3,
+   "animzge"
+  ],
+  [
+   40.6,
+   "sc-"
+  ],
+  [
+   64.6,
+   "refectionis"
+  ],
+  [
+   57.6,
+   "Confiteántur."
+  ],
+  [
+   22.4,
+   "Hcb-"
+  ],
+  [
+   67.5,
+   "Psalmo,"
+  ],
+  [
+   60.2,
+   "COLLA'TIONE,"
+  ],
+  [
+   11.2,
+   "Praumissoa"
+  ],
+  [
+   0.0,
+   "Benedicite,"
+  ],
+  [
+   12.5,
+   "»H"
+  ],
+  [
+   28.4,
+   "k."
+  ],
+  [
+   24.9,
+   "kk."
+  ],
+  [
+   15.0,
+   "cselum"
+  ],
+  [
+   61.4,
+   "Anno"
+  ],
+  [
+   37.3,
+   "Paschze"
+  ],
+  [
+   50.7,
+   "(unctorum,"
+  ],
+  [
+   39.6,
+   "daril"
+  ],
+  [
+   44.6,
+   "czelis."
+  ],
+  [
+   15.1,
+   "Óculi"
+  ],
+  [
+   49.4,
+   "nostri"
+  ],
+  [
+   49.4,
+   "ad"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

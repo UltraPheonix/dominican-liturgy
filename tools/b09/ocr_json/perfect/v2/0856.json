@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 856,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "774 DIE XIV. SEPTEMBRIS. IN\n\nHymnus.\nALVE Crux sancta, salve\nmundi glória,\nVera spes nostra, vera ferens\ngáudia,\nSignum salutis, salus in periculis,\nVitále lignum vitam ferens\nómnium.\n'TE adorándam, te Crucem\nvivificam,\nPer te redémpti, dulce decus\nsceculi,\nSemper laudámus, semper tibi\ncánimus :\nPer lignum servi, per te sumus\nliberi.\nSir Deo Patri laus in Cruce\nFilii,\nSit cocequális laus sancto Spiritui :\nCívibus summis gàudium sit\n\nángelis,\nHonor sit mundo Crucis Exal--\ntatio. Amen. .\n\nY. Hoc signum Crucis erit in\ncelo. E. Cum Dóminus ad judicándum vénerit,\n\nAd Magnificat Ana. Crux\nfidélis, inter omnes arbor una\nnóbilis : nulla silva talem profert fronde, flore, gérmine :\ndulce lignum dulces clavos,\ndulce pondus sustinuit.\n\nOratio.\n\nDeus, qui nos hodiérna die\n\nExaltatiónis sanctæ Crucis ánnua solemnitáte lzxtificas : prasta, quisumus, ut\ncujus mystérium in terra cognóvimus, ejus redemptiónis\nin cælo praemia consequámur.\nPer eumdem.\n\nAD MATUTINUM.\n\nInvitatorium. Regem Dóminum, qui per Crucis mystérium\n— —*——MÁ—O\"UÀ\nEXALTATIONE 5, CRUCIS,\n\nredémit mundum, * Venig,\nadorémus,\n\nHymnus Salve Crux sancta,\nut in j. Vesperis, !\nIN I. NOCTURNO.\nPsalmus 8.\n\nDomine Dóminus noster, *\nquam admirábile est Domen tuum in univérsa terra!\n\nQuóniam eleváta est magni.\nficéntia tua, * super cælos,\n\nEx ore infántium et lactég.\ntium perfecísti laudem propter\ninimicos tuos, * ut déstruas\ninimicum et ultórem.\n\nQuóniam vidébo celos tuos,\nópera digitórum tuórum ; *\nlunam et stellas, quæ tu fundasti,\n\nQuid est homo, quod memor\nes ejus? * aut fílius hóminis,\nquóniam vísitas eum?\n\nMinuisti eum paulo minus\nab Angelis, * glória et honóre\ncoronásti eum : * et constituísti eum super Ópera mánuum tuárum. :\n\n: Omnia subjecísti sub pédibus\nejus, * oves et boves univérsas : ínsuper et pécora campl.\n\nVólucres caeli, et pisces maris, * qui perámbulant sémitas\nmaris. :\n\nDómine Déóminus noster,\nquam admirábile est nomen\ntuum in univérsa terra!\n\nAna. Adorámus te Christe,\net benedicimus tibi : quia pef\nCrucem tuam redemísti mun\ndum.\n\n*\n\nPsalmus 2o.\nTxoMINE in virtute tua l&-\ntábitur rex : * et super\nsalutáre tuum exsultábit vehe\nménter, ) '\nDesidérium cordis ejus t\n.| buísti ei : * et voluntáte labi\nrum ejus non fraudásti eum.",
+ "chars": 2222,
+ "word_count": 376,
+ "mean_conf": 88.26,
+ "weak_pct": 8.51,
+ "weak_words": [
+  [
+   37.0,
+   "sceculi,"
+  ],
+  [
+   11.2,
+   "cocequális"
+  ],
+  [
+   55.2,
+   "gàudium"
+  ],
+  [
+   31.0,
+   "celo."
+  ],
+  [
+   45.9,
+   "E."
+  ],
+  [
+   34.8,
+   "sanctze"
+  ],
+  [
+   58.8,
+   "solemnitáte"
+  ],
+  [
+   0.0,
+   "lzxtifi-"
+  ],
+  [
+   23.7,
+   "prasta,"
+  ],
+  [
+   7.0,
+   "quisumus,"
+  ],
+  [
+   5.0,
+   "—€——MÁ—O\"UÀ"
+  ],
+  [
+   0.0,
+   "Venig,"
+  ],
+  [
+   44.0,
+   "Dóminus"
+  ],
+  [
+   69.8,
+   "Do-"
+  ],
+  [
+   27.6,
+   "lactég."
+  ],
+  [
+   65.8,
+   ";"
+  ],
+  [
+   59.3,
+   "fílius"
+  ],
+  [
+   64.7,
+   "€"
+  ],
+  [
+   0.0,
+   ":"
+  ],
+  [
+   66.4,
+   "subjecísti"
+  ],
+  [
+   36.5,
+   "nomen"
+  ],
+  [
+   67.4,
+   "terra!"
+  ],
+  [
+   66.4,
+   "|"
+  ],
+  [
+   69.1,
+   "|"
+  ],
+  [
+   2.4,
+   "TxoMINE"
+  ],
+  [
+   44.4,
+   "l&-"
+  ],
+  [
+   63.1,
+   "vehe"
+  ],
+  [
+   38.7,
+   "ménter,"
+  ],
+  [
+   0.0,
+   ")"
+  ],
+  [
+   32.9,
+   "'"
+  ],
+  [
+   64.8,
+   "labi"
+  ],
+  [
+   52.6,
+   "||"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

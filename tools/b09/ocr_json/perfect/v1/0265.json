@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 265,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "m\nDOMINICA III.\n\nLectio vj.\nCIMUS autem quóniam qua- |.\ncumque lex lóquitur, iis, | :\nqui in lege sunt, lóquitur : ut\nomne os obstruátur, et subdi- |.\ntus fiat omnis mundus Deo :|\nuia ex opéribus legis non ju- |.\nstificábitur omnis caro coram\nillu. Per legem enim cognitio\neccáti. Nunc autem sine lege\njustítia Dei manifestáta est :\ntestificáta a lege et prophétis.\nustitia autem Dei per fidem\nJesu Christi in omnes, et super\nomnes, qui credunt in eum :\nnon enim est distinctio.\nR. vj. Prope est ut véniat\ntempus ejus, et dies ejus non\nelongabuntur : * Miserébitur\nDóminus Jacob, Et Israel salvábitur. y, Qui venturus est\nvéniet, e£ non tardábit : jam\nnon erit timor in fínibus nostris. — Miserébitur Dóminus\nBest. Glória. Et Israel salváitur.\nIN III. NOCTURNO.\nPsalmi ut in Psalterio, pagg.\n13-15.; super Psalmos sola Ana\nNox praecéssit., pag. 15.; V.\nEgrediétur Dóminus., ibidem.\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio vij. Cap. 1.\nI5 illo témpore : Misérunt\nJudai ab Jerosólymis sacerdótes et Levítas ad Joánnem ut interrogárent eum :\nTu quis es? Et réliqua.\nHomilía sancti Gregórii Papae.\n(Homil. 7. in Evang.)\nEX hujus nobis lectiónis ver21 bis, fratres caríssimi, Joánnis humílitas commendatur :\nqui cum tantæ virtutis csset,\nut Christus credi potuísset, elégit sólide subsístere in se, ne\n\nhumána opinióne raperétur\ninániter super se. Nam conféssus est, et non negávit : et\nconféssus est : Quia non sum\nego Christus. Sed cum ex lectióne ália Redemptóris nostri\nsenténtiaad mentem reducitur,\nex hujus lectiónis verbis nobis\nquaestio valde impléxa generátur.\n\nER. M Descéndet Dóminus\nsicut pluvia in vellus : * Oriétur in diébus ejus justitia, et\nabundántia pacis. Y. Et adorábunt eum omnes reges, omnes\ngentes sérvient ei. — Oriétur\nin diébus ejus.\n\nLectio viij.\nAte quippe in loco inquisitus a discipulis Dóminus\nde Elíae advéntu, respóndit :\n\nElías jam venit, et non cognovérunt eum, sed fecérunt in\neum quaecumque voluérunt :\net, si vultis scire, Joánnes ipse\nest Elías. Requisítus autem\nJoánnes dicit : Non sum Elías.\nQuid est hoc, fratres caríssimi,\nquia quod Véritas affirmat,\n\nhoc Prophéta Veritátis negat?\n\nValde namque inter se divérsa\n\nsunt, Ipse est; et, Non sum.\n\nQuómodo crgo Prophéta Veri-\n\ntátis est, si ejusdem Veritátis\n\nsermónibus concors non est?\nR.. viij. Veni Dómine, et noli\ntardáre : reláxa facínora plebis tuæ, * Et révoca dispérsos\nin terram suam. Y. Excita\n\nDómine poténtiam tuam, et\n\nveni, ut salvos fácias nos. --\n\nEt révoca.\n\nLectio ix.\n\ne^ Ep si subtiliter véritas ipsa\nS requirátur, hoc quod inter\n- |secontrárium sonat, quómodo\n. | contrárium non sit, invenitur.",
+ "chars": 2610,
+ "word_count": 453,
+ "mean_conf": 90.57,
+ "weak_pct": 6.4,
+ "weak_words": [
+  [
+   55.6,
+   "m"
+  ],
+  [
+   56.1,
+   "III."
+  ],
+  [
+   59.9,
+   "CIMUS"
+  ],
+  [
+   1.1,
+   "qua-"
+  ],
+  [
+   53.0,
+   "|."
+  ],
+  [
+   59.2,
+   "|."
+  ],
+  [
+   68.8,
+   "testificáta"
+  ],
+  [
+   52.6,
+   "ustitia"
+  ],
+  [
+   36.3,
+   "Best."
+  ],
+  [
+   66.2,
+   "praecéssit.,"
+  ],
+  [
+   49.5,
+   "Joán-"
+  ],
+  [
+   64.8,
+   "Evang.)"
+  ],
+  [
+   50.6,
+   "EX"
+  ],
+  [
+   40.7,
+   "21"
+  ],
+  [
+   32.7,
+   "commendatur"
+  ],
+  [
+   30.9,
+   "redücitur,"
+  ],
+  [
+   64.2,
+   "quaestio"
+  ],
+  [
+   38.6,
+   "ER."
+  ],
+  [
+   41.8,
+   "adorá-"
+  ],
+  [
+   68.5,
+   "Ate"
+  ],
+  [
+   34.3,
+   "quaecümque"
+  ],
+  [
+   67.0,
+   "Elías."
+  ],
+  [
+   48.2,
+   "R.."
+  ],
+  [
+   42.6,
+   "Y."
+  ],
+  [
+   12.4,
+   "e^"
+  ],
+  [
+   12.4,
+   "Ep"
+  ],
+  [
+   40.9,
+   "-"
+  ],
+  [
+   40.9,
+   "|secontrárium"
+  ],
+  [
+   34.5,
+   "."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

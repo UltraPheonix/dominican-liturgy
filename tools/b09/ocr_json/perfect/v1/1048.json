@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1048,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "962 DIE IX. MARTII. S. E\n\nLectio ix.\n\nS! ergo diligere Deum, di-\n\nlígere próximum est (nam\nSi diligis me o Petre, inquit,\npasce oves meas) : si étiam diléctio próximi facit ut mandáta\ncustódias : mérito ait in his\ntotam Legem et Prophétas\npendére. Et. quemádmodum\nin superióribus, cum de resurrectióne  interrogarétur, plus\ndócuit quam tentántes petébant : sic in hoc loco de primo\ninterrogátus mandáto, secundum étiam non valde quam\nprimum inférius, sponte áttulit : secundum enim est primo\nsimile. Ita occulte insinuávit\nódio illos ad quaréndum incitári. Cáritas enim, inquit, non\nsemulátur.\n\nDIE IX. MARTII.\nS. FRANCISCæ ROMANJE\nVIDUAE.\n\nDUPLEX. Oratio.\n\nD qui beátam Francí-\n\nscam fámulam tuam, inter cétera grátiæ tuæ dona,\nfamiliári Angeli consuetudine\ndecorásti : concéde, quasumus, ut intercessiónis ejus auxílio Angelórum consórtium cónsequi mereámur. Per.\n\nIN I. NOCTURNO.\n\nPost Cineres, Lectiones Mulierem fortem. de Communi\nunius nec Virginis nec Martyris, pag. 106*.\n\nIN II. NOCTURNO.\n(Ex Romano Breviario.)\nLectio iv.\n\nRANCISCA, nóbilis matróna\n\nRomána, ab ineunte cetáte\nillustria dedit virtutum exémpla : étenim pueríles ludos et\nillécebras mundi réspuens, so-\n—\nFRANCISC/E ROMANAE.\n\nlitudine et oratióne magno.\npere delectabátur. Undecim\nannos nata, virginitátem suam\nDeo consecráre et monas.\nrium íngredi propósuit. p4.\nréntum tamen voluntáti humj.\nliter obtémperans, Lauréntio\nde Pontiánis, juveni æque dj.\nviti ac nóbili, nupsit. In matri.\nmónio arctióris vitæ propósi.\ntum, quantum Jlícuit, semper\nretínuit : a spectáculis, con.\nviviis alifsque hujusmodi ob.\nlectaméntis abhórrens, lánea\nac vulgári veste utens, et quid.\nquid a domésticis curis supérerat témporis, oratióni aut\nproximórum utilitáti tríbuens;\nin id vero máxima sollicitudine incumbens, ut matrónas\nRománas a pompis saeculi\net ornátus vanitáte revocáret.\nQuaprópter domum  Oblatárum, sub Régula sancti Bene.\ndicti, Congregatiónis Montis\nOlivéti, adhuc viro alligáta, in\nUrbe instítuit. Viri exsilium,\nbonórum jacturam ac uni\nvérse domus mzerórem non\nmodo constantíssime tolerávit,\nsed grátias agens, cum beáto\nJob illud frequénter usurpábat : Dóminus dedit, Dóminus\nábstulit : sit nomen Dómini\nbenedíctum.\nLectio v.\n\nVue defuncto, ad przedi-\n\nctam Oblatárum domum\ncónvolans, nudis pédibus, fune\nad collum alligáto, humi pro:\nstráta, multis cum  lácrimis\neárum numero adscríbi suppliciter postulávit. Voti compos\nfacta, licet esset ómnium mater, non álio tamen quam ancílle vilissimaeque féminæ et\nimmundítiæ vásculi título gloriabátur. Quam vilem sui ext-\n\ne —!",
+ "chars": 2547,
+ "word_count": 394,
+ "mean_conf": 88.57,
+ "weak_pct": 7.87,
+ "weak_words": [
+  [
+   66.2,
+   "Et."
+  ],
+  [
+   26.1,
+   "rectióne"
+  ],
+  [
+   26.1,
+   " interrogarétur,"
+  ],
+  [
+   20.5,
+   "secündum"
+  ],
+  [
+   38.4,
+   "semulátur."
+  ],
+  [
+   39.6,
+   "FRANCISCZE"
+  ],
+  [
+   36.5,
+   "VIDUAE."
+  ],
+  [
+   43.5,
+   "D"
+  ],
+  [
+   28.0,
+   "grátiee"
+  ],
+  [
+   40.9,
+   "quasu-"
+  ],
+  [
+   24.1,
+   "cetáte"
+  ],
+  [
+   56.1,
+   "—"
+  ],
+  [
+   24.4,
+   "ROMANAE."
+  ],
+  [
+   45.5,
+   "monas."
+  ],
+  [
+   50.8,
+   "propósuit."
+  ],
+  [
+   17.8,
+   "p4."
+  ],
+  [
+   60.1,
+   "Lauréntio"
+  ],
+  [
+   32.4,
+   "Jlícuit,"
+  ],
+  [
+   53.5,
+   "supér-"
+  ],
+  [
+   3.4,
+   "saeculi"
+  ],
+  [
+   65.5,
+   "revocáret."
+  ],
+  [
+   42.5,
+   "vérse"
+  ],
+  [
+   51.3,
+   "mzerórem"
+  ],
+  [
+   19.8,
+   "humi"
+  ],
+  [
+   26.4,
+   "pro:"
+  ],
+  [
+   58.6,
+   " lácrimis"
+  ],
+  [
+   34.9,
+   "cílle"
+  ],
+  [
+   62.3,
+   "vilissimaeque"
+  ],
+  [
+   69.7,
+   "ext-"
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "—!"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

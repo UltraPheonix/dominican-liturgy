@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 543,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "e o Md\nDIE Xl. MAII.\n\nTERTIA DIE\nINFRA OCTAVAM S. ANTONINI.\n\n(Ex Bulla Canonizationis.)\nLectio iij.\n\nUM primum ArchiepíscoC pus inaugurátus est beàtus Antonínus, virtutum ómnium exémplar commisso sibi\ngregi se praebuit. Nihil prorsus de ténui illo, ac símplici\nvictu, quo per quadraginta\nquáteor annos in Religione\nusus fuerat, immutávit. Ipsámque paupertátem, quam véluti\nsponsam caríssimam semper\ndiléxerat, constantissime retinuit : quin étiam sibi semper\nde necessáriis àliquid detráxit,\nut lárgior erga páuperes, ac\nliberálior esse posset. Iostituéndis xenodochiis, erigendísque piis sodalitiis ad erogánda\npaupéribus verecándis secréta\nsubsidia, Cosmo Medicéo auctor fuit, et in expensárum\npartem venit,\n\nIN OCTAVA S. ANTONINT.\nSIMPLEX.\n\nQuae hic notata non sunt\nfiant ut in Festo, servato modo\nOctavae diei Simplicis.\n\nIN I. NOCTURNO.\nLectiones de Scriptura currente,\n\nIN II. NOCTURNO.\n\nDuz Lectiones ex propositis\npro diebus infra Octavam,\nquà lecta» non fuerint.\n\n(Ex Bulla Canonizationis.)\n\nLectio «j.\nBus, Antoninus pravos\ncommissi sibi gregis mores\nstudióse emendavit : ludos\nProhibitos ac damnátos susA —\n\ntulit, supérfluos mulierum ornátus restrínxit, omniumque\nfere córdibus devotiónem ac\npietátem inséruit. His eximiis\nánimi virtutibus annis quadraginta quátuor Ordinem suum,\nEcclésiam vero Florentínam\nannis trédecim ornávit. Demum suscéptis de more summa cum devotióne Sacraméntis, bonis ómnibus, si qua tunc\nilli supérerant, inter Christi\npáuperes distributis, ampléxa\ncum lácrimis Christi crucifixi\nimágine, ac saepius iis repetítis verbis : Servíre Deo regnáre\nest : orántibus ac fléntibus circumquáque frátribus suis, immaculátam ánimam réddidit\nConditóri.\nIN HII. NOCTURNO,\n\nHomilia Dominice praecedentis, si nondum lecta fuerit :\nsecus, ut in die.\n\nDIE XI. MAII.\nS. STANISLAI\nEPISC. ET MART.\nDUPLEX, Oratio.\nDeus, pro cujus honóre gloriósus Pontifex Stanisláus\ngládis impiórum occubuit :\npresta, quaesumus, ut. omnes,\nqui ejus implórant auxilium,\npetitiónis suæ salutárem consequántur efféctum. Per.\nIN I. NOCTURNO.\nLectiones de Scriptura currente.\nIN II. NOCTURNO,\n(Ex Romano Breviario.)\nLectio iv.\nTANISLAUS Polónus, apud\nCracóviam nóbili genere\nnatus, ac paréntibus, qui per\ntriginta annos stériles fuerant,",
+ "chars": 2234,
+ "word_count": 341,
+ "mean_conf": 87.24,
+ "weak_pct": 9.68,
+ "weak_words": [
+  [
+   43.3,
+   "e"
+  ],
+  [
+   30.7,
+   "o"
+  ],
+  [
+   47.5,
+   "Md"
+  ],
+  [
+   59.0,
+   "Archiepísco-"
+  ],
+  [
+   51.6,
+   "óm-"
+  ],
+  [
+   3.5,
+   "commisso"
+  ],
+  [
+   66.3,
+   "ac"
+  ],
+  [
+   41.7,
+   "quáteor"
+  ],
+  [
+   45.9,
+   "Religione"
+  ],
+  [
+   47.3,
+   "àliquid"
+  ],
+  [
+   57.6,
+   "Iosti-"
+  ],
+  [
+   47.6,
+   "erigendís-"
+  ],
+  [
+   20.0,
+   "verecándis"
+  ],
+  [
+   60.1,
+   "ANTONINT."
+  ],
+  [
+   67.1,
+   "Quae"
+  ],
+  [
+   47.0,
+   "Octavae"
+  ],
+  [
+   54.9,
+   "Octavam,"
+  ],
+  [
+   17.2,
+   "quà"
+  ],
+  [
+   11.8,
+   "Bus,"
+  ],
+  [
+   0.0,
+   "emendavit"
+  ],
+  [
+   26.3,
+   "A"
+  ],
+  [
+   26.3,
+   "—"
+  ],
+  [
+   17.1,
+   "$."
+  ],
+  [
+   25.7,
+   "STANISLAI."
+  ],
+  [
+   14.7,
+   "mulierum"
+  ],
+  [
+   57.9,
+   "saepius"
+  ],
+  [
+   59.7,
+   "Conditóri."
+  ],
+  [
+   56.6,
+   "HII."
+  ],
+  [
+   0.0,
+   "Dominice"
+  ],
+  [
+   42.7,
+   "praece-"
+  ],
+  [
+   68.5,
+   "MART."
+  ],
+  [
+   0.0,
+   "Pontifex"
+  ],
+  [
+   66.4,
+   "sequántur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 177,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "FERIA QUINTA .\n\nin finem : * accendétur velut\nignis zelus tuus?\n\nEffunde iram tuam in gentes,\nquæ te non novérunt ; * et in\nregna, quæ nomen tuum non\ninvocavérunt :\n\nQuia comedérunt Jacob : * et\nlocum ejus desolavérunt.\n\nNe memíneris iniquitátum\nnostrárum antiquárum, * cito\nantíicipent nos  misericórdicze\ntuæ : * quia páuperes facti sunius nimis.\n\nAdjuva nos Deus salutàáris\nnoster : * et propter glóriam\nnóminis tui Dómine libera\nnos : * et propitius esto peccáts nostris, propter nomen\ntuum :\n\nNe forte dicant in géntibus :\nUbi est Deus eórum? * et innotéscat in natiónibus coram\nóculis nostris.\n\nUltio sánguinis servórum tuórum, qui effusus est : * intróeat\nin conspéctu tuo gémitus conipeditórum.\n\nSecundum magnitudinem\nbráchii tui, * pósside filios\nmortificatórum.\n\nEt redde vicinis nostris séptuplum in sinu eórum : * impropérium ipsórum, quod exprobravérunt tibi Dómine.\n\nNos autem pópulus tuus, et\nOves páscuæ tuz, * confitébimur tibi in sæculum :\n\nIn generatiónem et generatiónem * annuntiábimus laudem tuam.\n\nPsalmus 79.\n\nUt regis Israel inténde : *\n\nqui deducis velut ovem\nOseph.\nQui sedes super Chérubim, *\nmanifestáre coram Ephraim,\nBénjamin, et Manásse.\n\n* *—— ÓÓ—\n\nExcita potéutiam tuam, et\nveni, * ut salvos fácias nos.\n\nDeus convérte nos : * et\n\nosténde fáciem tuam, et salvi\nérimus,\n\nDómine Deus virtutum, *\nquousque irascéris super oratiónem servi tui?\n\nCibábis nos pane lacrimárum :* et potum dabis nobis\nin láàcrimis in mensura?\n\nPosuísti nos in contradictiónem vicínis nostris : * et inimici\nnostri subsannavérunt nos.\n\nDeus virtutumconvérte nos :*\net osténde fáciem tuam, et\nsalvi érimus.\n\nVineam de /Egypto transtulísti :* ejecisti gentes, et plantásti eam.\n\nDux itíneris fuísti in conspé-\n*tu ejus : * plantásti radices\nejus, et implévit terram.\n\nOpéruit montes umbra ejus : *\net arbusta ejus cedros Dei.\n\nExténdit pálmites suos usque\nad mare : *et usque ad flumen\npropágines ejus.\n\nUt quid destruxísti macériam\nejus : * et vindémiant eam\nomnes, qui prætergrediuntur\nvian?\n\nExterminávit eam aper de\nsilva : * et singuláris ferus depástus est eam.\n\nDeus virtutum convértere : *\nréspice de ccelo, et vide, et vísita vineam istam.\n\nEt pérfice eam, quam plantávit déxtera tua : * et super\nfilium hóminis, quem confirmasti tibi.\n\nIncénsa igni, et suffóssa * ab\nincrepatióne vultus tui peribunt.\n\nFiat manus tua super virum\ndéxteræ tuæ : * et super filium\nhóminis, quem confirmásti tibi.",
+ "chars": 2408,
+ "word_count": 417,
+ "mean_conf": 89.1,
+ "weak_pct": 7.43,
+ "weak_words": [
+  [
+   49.8,
+   "———"
+  ],
+  [
+   44.8,
+   "quee"
+  ],
+  [
+   62.5,
+   "tuum"
+  ],
+  [
+   66.0,
+   "antíicipent"
+  ],
+  [
+   22.4,
+   " misericórdicze"
+  ],
+  [
+   44.3,
+   "salutàáris"
+  ],
+  [
+   46.2,
+   "ts"
+  ],
+  [
+   17.5,
+   "coni-"
+  ],
+  [
+   26.8,
+   "magnitüdinem"
+  ],
+  [
+   18.8,
+   "páscu:e"
+  ],
+  [
+   62.2,
+   "dedücis"
+  ],
+  [
+   48.3,
+   "Oseph."
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   0.0,
+   "€——"
+  ],
+  [
+   21.9,
+   "ÓÓ—"
+  ],
+  [
+   62.9,
+   "|osténde"
+  ],
+  [
+   65.7,
+   "irascéris"
+  ],
+  [
+   55.4,
+   ":*"
+  ],
+  [
+   47.6,
+   "láàcrimis"
+  ],
+  [
+   7.6,
+   "mensura?"
+  ],
+  [
+   62.9,
+   "€tu"
+  ],
+  [
+   60.6,
+   ":"
+  ],
+  [
+   60.6,
+   "*et"
+  ],
+  [
+   47.0,
+   "przetergrediuntur"
+  ],
+  [
+   67.8,
+   "ccelo,"
+  ],
+  [
+   52.3,
+   "ví-"
+  ],
+  [
+   36.6,
+   "filium"
+  ],
+  [
+   56.4,
+   "masti"
+  ],
+  [
+   67.1,
+   "per-"
+  ],
+  [
+   51.7,
+   "*"
+  ],
+  [
+   51.7,
+   "et"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.31
+}

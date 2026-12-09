@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 112,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "3o AD Pl\n\nSpiritus sanctus a Patre et Filio : * non factus, nec creatus,\nnec génitus, sed procédens.\n\nUnus ergo Pater, non tres\nPatres : * unus Filius, non tres\nFilii : * unus Spíritus sanctus,\nnon tres Spiritus sancti.\n\nEt in hac Trinitáte nihil prius\naut postérius, $ nihil majus aut\nminus : * sed totze tres persónæ cozetérnze sibi sunt, et cozequáles,\n\nIta ut per ómnia, sicut jam\nsupra dictum est, * et unitas\nin Trinitáte, et Trínitas in unitáte veneránda sit.\n\nQui vult ergo salvus esse, * ita\nde Trinitáte séntiat.\n\nSed necessárium est ad aetérnam salutem, * ut Incarnatiónem quoque Dómini nostri\nJesu Christi fidéliter credat.\n\nEst ergo fides recta, ut credámus et confiteámur, * quia\nDóminus noster Jesus Christus,\nDei Fílius, Deus et homo est.\n\nDeus est ex substántia Patris\nante sæcula génitus : * et homo est ex substántia matris in\nsseeculo natus.\n\nPerféctus Deus, perféctus homo : * ex ánima rationáli, et\nhumána carne subsistens.\n\næquális Patri secundum divinitátem : * minor Patre se-\n\ncándum humanitátem.\n\nQui, licet Deus sit et homo, *\nnon duo tamen, sed unus est\nChristus.\n\nUnus autem non conversióne\ndivinitátis in carnem : * sed\nassumptióne humanitátis in\nDeum.\n\nUnus omníno, non confusióne\nsubstántiæ, * sed unitáte per-\n\n1 sóna.\n\nNam sicut ánima rationális\n\net caro unus est homo : * ita\nRIMAM,.\n\nDeus et hono unus est Chri.\nstus.\n\nQui passus est pro salute no.\nstra : * descéndit ad ínferos :*\ntértia die resurréxit a mórtuis,\n\nAscéndit ad caelos, * sedet ad\ndéxteram Dei Patris omnipoténtis : * inde venturus est ju.\ndicáre vivos et mórtuos.\n\nAd cujus advéntum omnes\nhómines resurgere habent cum\ncorpóribus suis : * et reddituri\nsunt de factis própriis ratiónem.\n\nEt qui bona egérunt ibunt in\nvitam ætérnam :; * qui vero\nmala in ignem ætérnum.\n\nHec est fides cathólica, *\nquam nisi quisque fidéliter firmitérque crediderit, salvus esse non poterit.\n\nGlória Patri, et Filio... Sicut\nerat...\n\nA DOMINICA I, ADVENTUS\nAD VIGILIAM NATIVITATIS\nDOMINI :\n\n* Doniinicis diebus.\nAna. propria, scilicet j. Lau\n\ndum.\n\n* Ferialibus diebus.\nAna. Veni et líbera nos, Deus\nnoster.\n\nAB OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AB OCTAVYA TRINITATIS\nAD ADVENTUM :\n* Dominicis diebus.\nAna. Glória tibi Trínitas\næquális una  Déitas, et ante\nómnia ssecula, et nunc, et II!\nperpétuum.\n* Ferialibus diebus.\nAna. Deus exáudi oratiónem\nmeam : Auribus pércipe verbà\n\noris mei.\nlcm nU\"",
+ "chars": 2380,
+ "word_count": 417,
+ "mean_conf": 89.2,
+ "weak_pct": 7.91,
+ "weak_words": [
+  [
+   53.8,
+   "creatus,"
+  ],
+  [
+   61.8,
+   "$"
+  ],
+  [
+   67.0,
+   "táte"
+  ],
+  [
+   40.7,
+   "aetér-"
+  ],
+  [
+   1.5,
+   "sseeculo"
+  ],
+  [
+   0.0,
+   "subsistens."
+  ],
+  [
+   51.2,
+   "cándum"
+  ],
+  [
+   57.5,
+   "substántize,"
+  ],
+  [
+   53.2,
+   "1"
+  ],
+  [
+   50.2,
+   "RIMAM,."
+  ],
+  [
+   58.5,
+   "hono"
+  ],
+  [
+   65.4,
+   "Chri."
+  ],
+  [
+   34.0,
+   "ínferos"
+  ],
+  [
+   44.7,
+   ":*"
+  ],
+  [
+   49.2,
+   "caelos,"
+  ],
+  [
+   57.3,
+   "€"
+  ],
+  [
+   60.9,
+   "nem."
+  ],
+  [
+   65.9,
+   "zetérnam"
+  ],
+  [
+   44.2,
+   ":;"
+  ],
+  [
+   46.2,
+   "zetérnum."
+  ],
+  [
+   69.1,
+   "crediderit,"
+  ],
+  [
+   45.5,
+   "poterit."
+  ],
+  [
+   0.0,
+   "*"
+  ],
+  [
+   37.2,
+   "Aia"
+  ],
+  [
+   45.2,
+   "Lau"
+  ],
+  [
+   38.6,
+   "OCTAVYA"
+  ],
+  [
+   34.9,
+   "zquális"
+  ],
+  [
+   58.6,
+   "ssecula,"
+  ],
+  [
+   62.8,
+   "II!"
+  ],
+  [
+   40.9,
+   ":"
+  ],
+  [
+   34.4,
+   "Auribus"
+  ],
+  [
+   51.5,
+   "lcm"
+  ],
+  [
+   0.0,
+   "nU\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

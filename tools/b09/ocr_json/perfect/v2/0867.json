@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 867,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "\npIE XV. SEPT. COMMEM. 5. P. !\n\nT\n« Si in crastino Exaltattonis\nsanctae Crucis celebrandum\nfuerit festum SS. Nominis Marie, Memoria de Octava die\nNativitatis ejusdem omittatur\nin ij Vesperis Exaltationis\nsanctæ Crucis,\n\nDIE XV. SEPTEMERIS.\nIN COMMEMORATIONE\nS.P.N. DOMINICI IN SURIANO.\n\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Gaude.\n\nfelix parens Hispánia, nova\nprolis dans mundo gáudia : sed\ntu magis plaude Bonónia, tanti\n\nPatris dotáta glória : lauda\n\ntota mater Écclesia, novae lau-\n\ndis agens solémnia.\n\nCapitulum. Eccli, so.\nUASI stella matutina in\nmédio nébule, et quasi\n\nluna plena in diébus suis, et\n\nquasi sol refulgens, sic iste\neffulsit in templo Dei.\n\nE. O spem miram, quam dedisti mortis hora te fléntibus,\ndum post mortem promisisti te\nprofuturum frátribus! * Imple\nPater quod dixísti, nos tuis\njuvans précibus. W. Qui tot signis claruisti in aegrórum corpóribus, nobis opem ferens\nChristi, aegris medére móribus. — Imple. Glória. Imple.\n\nHymnus.\nAUDE mater Ecclésia,\nLztam agens memóriam,\nQuie novae prolis gáudia\nMittis ad caeli curiam.\nPREDICATORUM Ordinis\nDux et Pater Domínicus\nMundi jam fulget términis,\nCivis efféctus caelicus.\n\ne —\n\nCARNIS liber ergástulo,\nCeli potítur glória :\nPro paupertátis cíngulo\nStola dotátur régia.\nFRAGRANS odor de tumulo,\nCum virtutum frequéntia,\nClamat pro Christi fámulo\nSummi Regis magnálta.\nT&iiNO Deo et simplici\nLaus, honor, virtus, glória,\nQui nos prece Domínici\nDucat ad cœli gáudia.\nAmen.\nV. Ora pro nobis beáte Pater\nDominice, Ey. Ut digni efficiá-\nmur promissiónibus Christi.\nAd Magnificat vel ad Memo- -\nriam in j. Vesperis Ana. Magne\nPater sancte Domínice mortis\nhora nos tecum suscipe, et hic\nsemper nos pie réspice.\nOratio,\nDeus, qui Ecclésiam tuam\nbeáti Domínici Confessóris tui, Patris nostri, illumináre\ndignátus es méritis et doctríinis : concéde ut ejus intercessióne temporálibus non destituátur auxiliis, et spirituálibus\nsemper proficiat increméntis,\nPer.\n\n* 5i Commemoratio S. P. N.\n\nDominici in Suriano ipsa die\nxv. Septembris celebretur, in\nutrisque Vesperis et Laudibus\nfiat Memoria de Octava die\nSimplici Nativitatis B. Ma- !\nriz V. ut infra suis locis notatum est.\n\n* Siveroob concursum SS. No-\n\nminis B. Marie V. transferenda fuerit Commentoratio\nS. P. N. Dominici in Suriano,\nde Octava die Nativitatis\nB. Marie V, nihil fiat illo\nanno.",
+ "chars": 2328,
+ "word_count": 384,
+ "mean_conf": 88.39,
+ "weak_pct": 8.59,
+ "weak_words": [
+  [
+   36.4,
+   "———"
+  ],
+  [
+   50.6,
+   "pIE"
+  ],
+  [
+   34.4,
+   "T"
+  ],
+  [
+   56.3,
+   "sanctae"
+  ],
+  [
+   68.7,
+   "Crucis"
+  ],
+  [
+   65.6,
+   "SS."
+  ],
+  [
+   63.5,
+   "SEPTEMERIS."
+  ],
+  [
+   59.4,
+   "Hispánia,"
+  ],
+  [
+   0.0,
+   "nova"
+  ],
+  [
+   0.0,
+   "tu"
+  ],
+  [
+   0.0,
+   "magis"
+  ],
+  [
+   43.3,
+   "glória"
+  ],
+  [
+   64.8,
+   "so."
+  ],
+  [
+   41.0,
+   "E."
+  ],
+  [
+   27.0,
+   "aegris"
+  ],
+  [
+   65.1,
+   "Lztam"
+  ],
+  [
+   42.1,
+   "Quie"
+  ],
+  [
+   49.3,
+   "PREDICATORUM"
+  ],
+  [
+   22.0,
+   "e"
+  ],
+  [
+   26.0,
+   "—"
+  ],
+  [
+   12.2,
+   "Celi"
+  ],
+  [
+   31.1,
+   "magnálta."
+  ],
+  [
+   9.7,
+   "T&iiNO"
+  ],
+  [
+   24.1,
+   "cceli"
+  ],
+  [
+   61.1,
+   "beáte"
+  ],
+  [
+   57.2,
+   "Ey."
+  ],
+  [
+   13.5,
+   "semper"
+  ],
+  [
+   59.4,
+   "Domínici"
+  ],
+  [
+   51.7,
+   "doctríi-"
+  ],
+  [
+   69.1,
+   "!"
+  ],
+  [
+   0.0,
+   "riz"
+  ],
+  [
+   0.0,
+   "Marie"
+  ],
+  [
+   61.0,
+   "Suriano,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

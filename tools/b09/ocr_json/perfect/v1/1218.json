@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1218,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "1132 DIE IIl. MAH. IN IN:\n\nDe Epístola beáti Pauli\nApóstoli ad Colossénses.\nLectio j. Cap. 2.\n\nN Christo inhábitat omnis\n\nplenitudo Divinitátis corporáliter : et estis in illo repléti,\nqui est caput omnis principátus, et potestátis : in quo et\ncircumcisi estis circumcisióne\nnon manufácta in exspoliatióne córporis carnis, sed in\ncircumcisióne Christi : consepulti ei in baptismo, in quo et\nresurrexístis per fidem opceratiónis Dei, qui suscitávit illum\n\na mórtuis. Et vos cum mórtui\n\nessétis in delictis, et praeputio\n\ncarnis vestra, convivificávit\ncum illo, donans vobis ómnia\ndelicta : delens quod advérsus\nnos erat chirógraphum decréti, quod erat contrárium nobis, et ipsum tulit de médio,\naffigens illud cruci : et exspólians principátus, et potestátes traduxit confidénter, palam triumphans illos in semet-\n\nÍpso.\n\nH. j. Dulce lignum, dulces\nclavos, dulce pondus sustinuit, *Ouce digna fuit portáre\nprénum hujus seculi, alleláia.\n\n. Hoc signum Crucis erit in\ncaelo, cum Dóminus ad judicándum vénerit.— Quæ digna\nuit,\n\n(Ex S. Ambrosio, S. Paulino,\nSevero Sulpicio et aliis, ac\nex Rom. Brev.) k\n\nLectio ij.\nHEksa Constantíni imperatóris mater, in. somnis\nadmónita, conquirénda: Dominicæ Crucis studio Jerosólymam venit : ubi marmóream\n\nVéneris státuam, in Crucis\n\nloco a Géntibus collocátam\n\nad tolléndam Christi Dómini\n\nVENTIONE S. CRUCIS.\n\nPassiónis memóriam, post ey.\ntum círciter octogínta annos\neverténdam  curávit, ]ta ue\nloco Crucis purgáto, alte de.\nfóssæ tres cruces érutze sunt,\nrepertusque seórsum ab illi;\nCrucis Domínicæ títulus : qui\ncum ex tribus, cui affixus\nfuisset, non apparéret, eam\ndubitatiónem —sustulit mirà.\nculum. Nam recens hóminis\ncadáver affértur, jacénti una\net áltera de crucibus admo.\nvétur : sed cárum ligna mors\nsprevit. Adhibétur Crux Do.\nmínica, et statim homo surréxit vivus.\n\nK. ij. Ecce Crucem Dómini :\nfugite partes advérsæ : vicit\nLeo de tribu Juda, * Radix\nDavid, alleluia. Y. Crux be.\nnedícta, in qua triumphávit\n\nRex Angelórum. — Radix\nDavid, alleluia.\nLectio iij.\n\nELENA igitur, salutári\nCruce invénta, magnif.\ncentíssimam ibi exstruxit ecclésiam, in qua partem Crucis\nrelíquit thecis argénteis inclusam : partem Constantino filio\ndétulit, quæ Romæ repósita\nfuit in ecclésia sanctæ Crucis\nin Jerásalem. Clavos étiam\náttulit filio, quibus sanctíssimum Jesu Christi corpus fixum\nfuerat. Céterum insigne illud\nin ligno vivíficae Crucis miráculum divínitus fieri sólitum,\nut quamvis ex eo plures particulze scinderéntur, nullam inde\ndiminutiónem jacturámve sentíret, beátus Cyríllus Jerosolymitánus et sanctus Paulínus\nNolánus Epíscopi mérito admirántur.\nB. iij. Per tuam Crucem salva\n\nnos Christe Redémptor, qui",
+ "chars": 2656,
+ "word_count": 421,
+ "mean_conf": 89.47,
+ "weak_pct": 6.89,
+ "weak_words": [
+  [
+   62.3,
+   "MAH."
+  ],
+  [
+   38.9,
+   "IN:"
+  ],
+  [
+   57.1,
+   "praepütio"
+  ],
+  [
+   20.3,
+   "delicta"
+  ],
+  [
+   34.3,
+   "*Ouce"
+  ],
+  [
+   0.0,
+   "prénum"
+  ],
+  [
+   16.2,
+   "seculi,"
+  ],
+  [
+   28.3,
+   "cándum"
+  ],
+  [
+   12.8,
+   "Paulino,"
+  ],
+  [
+   59.8,
+   "k"
+  ],
+  [
+   0.0,
+   "HEksa"
+  ],
+  [
+   44.6,
+   "————"
+  ],
+  [
+   58.1,
+   "S."
+  ],
+  [
+   0.0,
+   "ey."
+  ],
+  [
+   61.8,
+   " curávit,"
+  ],
+  [
+   65.5,
+   "sunt,"
+  ],
+  [
+   60.8,
+   "—süstulit"
+  ],
+  [
+   23.1,
+   "mirà."
+  ],
+  [
+   69.1,
+   "cárum"
+  ],
+  [
+   40.6,
+   "surré-"
+  ],
+  [
+   38.4,
+   "advérsze"
+  ],
+  [
+   55.5,
+   "allelüia."
+  ],
+  [
+   45.5,
+   "magnif."
+  ],
+  [
+   57.0,
+   "quee"
+  ],
+  [
+   68.6,
+   "Romze"
+  ],
+  [
+   51.5,
+   "filio,"
+  ],
+  [
+   53.0,
+   "B."
+  ],
+  [
+   60.3,
+   "salva"
+  ],
+  [
+   60.0,
+   "qui"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.43
+}

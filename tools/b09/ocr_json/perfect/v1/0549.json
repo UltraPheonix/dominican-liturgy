@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 549,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "nmFRTCUETES\nFERIA VI, IN\n\n\"em Fratres ante gradus dicant ; Kyrie eléison. Et Cho-\nnis ; Kyrie eléison. Et Fratres\nante gradus : Kyrie eléison.\nDeinde duo Fratres in medio\nChori stantes dicant : Dómine\nmiserére. Et Chorus respon-|\ndeat : Christus Dóminus factus\nest obédiens usque ad mortem,\n[tem Fratres ante gradus dicant alta voce : Mortem autem\ncrucis.\n[nterim dum hcec cantantur,\nFratres sint versi ad Altare.\nFinito Versu Mortem autem\ncrucis, prosternant se omnes,\net dicto Pater noster. secreto,\nConventus mediocri voce alternatim. dicat Psalmum 5o.\nMiserére mei Deus., pag. 458.\nDeinde, absque Dóminus vobíiscum. et absque Orémus.,\ndicatur Oratio.\nRn. quaesumus Dómine,\nsuperhanc familiam tuam:\npro qua Dóminus noster Jesus\n, Christus non dubitávit máni-\nbus tradi nocéntium, et crucis\nsubíre torméntum.\nPater noster. secreto.\n\nAD PRIMAM,\n\nFratres prostrati super for-\nmas, dicto Pater noster. et\nCredo in Deum., surgant, et\npostquam versis ad Altare\nvultibus se signaverint, absque\nY. Deus in adjutórium. et absqué Hymno dicant tres Psalnos consuetos voce mediocri.\nSuper Psalmos Ana. Christus\nfactus est pro nobis obédiens\n\"Sque ad mortem, mortem aulém crucis,\nNon dicatur Capitulum, nec\ntsponsorium, nec VersicuUs, néc Confiteor; sed finita\nPost Psalmos Antiphona, pro-\n— —\n\nsternant se omnes, et dicto\nPater noster, secreto, Conventus mediocri voce alternatim\ndicat Psalmum so. Miserére\nmei Deus., pag. 458.\n\nDeir.de, absque Dóminus vobíscum. et absque Orémus.,\ndicatur Oratio.\n\nESPICE, quæsumus Dómine, super hanc familiam\ntuam: pro qua Dóminus noster\nJesus Christus non dubitávit\nmánibus tradi nocéntium, et\ncrucis subire torméntum.\nAD PRETIOSA.\n\nPronuntiatis Luna et quæ de\nCalendario et Martyrologio\npronuntianda sunt, Pretiósa.\ndicatur ut in die Cena, pag.44 3.\nnotatum est, cum Lectione tamen de Constitutionibus, præmissa Benedictione : Reguláribus disciplinis ínstruat nos\nMagister caeléstis. Ey; Amen.\n\n* Extra Chorum autem vel\nCapitulum dicatur\n\nLectio. Prolog.\n\nUONIAM ex præcépto Ré-\n\nQ gula jubémur habére cor\nunum et ánimam unam in Dómino : justum est ut qui sub\nuna Régula et unius professiónis voto vívimus, unifórmes in\nobservántiis canónicze Religiónis inveniámur. Tu autem\nDómine miserére nostri. EJ.\nDeo grátias.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nFratres prostrati super formas, dicto Pater noster., surgant, et postquam versis ad\nAltare vultibus se signaverint,\nabsque Y. Deus in adjutórium.\net absque Hymno, dicant tres\nPsalmos consuetos voce mediocri.",
+ "chars": 2482,
+ "word_count": 400,
+ "mean_conf": 88.36,
+ "weak_pct": 9.25,
+ "weak_words": [
+  [
+   0.0,
+   "nmFRTCUETES"
+  ],
+  [
+   50.8,
+   "\"em"
+  ],
+  [
+   34.5,
+   "miserére."
+  ],
+  [
+   49.8,
+   "Et"
+  ],
+  [
+   49.1,
+   "hcec"
+  ],
+  [
+   0.0,
+   "crucis,"
+  ],
+  [
+   39.8,
+   "ternatim."
+  ],
+  [
+   53.6,
+   "Dóminus"
+  ],
+  [
+   41.9,
+   "bíiscum."
+  ],
+  [
+   0.0,
+   "Rn."
+  ],
+  [
+   51.1,
+   "quaesumus"
+  ],
+  [
+   54.0,
+   "superhanc"
+  ],
+  [
+   54.0,
+   "familiam"
+  ],
+  [
+   31.1,
+   "máni-"
+  ],
+  [
+   65.4,
+   "PRIMAM,"
+  ],
+  [
+   61.9,
+   "versis"
+  ],
+  [
+   45.2,
+   "adjutórium."
+  ],
+  [
+   35.1,
+   "nos"
+  ],
+  [
+   37.9,
+   "\"Sque"
+  ],
+  [
+   12.5,
+   "lém"
+  ],
+  [
+   3.1,
+   "tsponsorium,"
+  ],
+  [
+   63.8,
+   "Versicu-"
+  ],
+  [
+   63.3,
+   "Us,"
+  ],
+  [
+   0.0,
+   "Confiteor;"
+  ],
+  [
+   62.3,
+   "—"
+  ],
+  [
+   65.3,
+   "quzesumus"
+  ],
+  [
+   68.4,
+   "Dómi-"
+  ],
+  [
+   57.6,
+   "quae"
+  ],
+  [
+   17.3,
+   "Cena,"
+  ],
+  [
+   63.4,
+   "caeléstis."
+  ],
+  [
+   57.0,
+   "przecépto"
+  ],
+  [
+   11.9,
+   "gula"
+  ],
+  [
+   18.5,
+   "unius"
+  ],
+  [
+   52.9,
+   "observántiis"
+  ],
+  [
+   33.3,
+   "EJ."
+  ],
+  [
+   34.6,
+   "signaverint,"
+  ],
+  [
+   32.4,
+   "diocri."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

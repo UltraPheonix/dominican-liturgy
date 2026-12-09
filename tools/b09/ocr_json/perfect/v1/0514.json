@@ -1,0 +1,84 @@
+{
+ "volume": 1,
+ "pdf_page": 514,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "428 FERIA V. IN\n\nDeleántur de Libro vivéntium : * et cum justis non\nscribántur.\n\nEgo sum pauper et dolens : *\nsalus tua Deus suscépit me.\nLaudábo nomen Dei cum\ncántico : * et magnificábo eum\nin laude :\n\nEt placébit Deo super vitulum novéllum : * córnua producéntem et ungulas.\n\nVídeant páuperes et læténtur : * quærite Deum, et vivet\nánima vestra :\n\nQuóniam exaudívit páuperes\nDóminus : * et vinctos suos\nnon despéxit.\n\nLaudent illum cæli et terra, *\nmare, et ómnia reptilia in\neis.\n\nQuóniam Deus salvam fáciet\nSion : * et ædificabuntur civitátes Juda.\n\nEt inhabitábunt ibi, * et hereditáte acquírent eam.\n\nEt semen servórum ejus possidébit eam, * et qui diligunt\nnomen ejus, habitábunt in\nea,\n\n* Non dicatur Glória Patri.\nin fine Psalmorum et Canticorum.\n\nAa. Zelus domus tuæ comédit me : et oppróbria exprobrántium tibi cecidérunt super me.\n\nPsalmus 69.\n\nDs in adjutórium meum\ninténde : * Dómine ad\nadjuvándum me festína.\n\nConfundántur, et revereántur, * qui quarunt ánimam\nmeam :\n\nAvertántur retrórsum, et erubéscant, * qui volunt mihi\nmala :\n\nAvertántur statim erubescén- |.\n\nCENA DOMINI.\n\ntes, * qui dicunt mihi\neuge.\n\nExsultent et læténtur in te\nomnes qui quaerunt te, * et\ndicant semper : Magnificétur\nDóminus : qui diligunt saly.\ntáre tuum.\n\nEgo vero egénus, et pauper\nsum : * Deus ádjuva me.\nAdjutor meus, et liberátor\nmeus es tu : * Dómine ne mo.\nréris.\n\nAna. Avertántur retrórsum,\net erubéscant, qui cógitant\nmihi mala.\n\n: Euge,\n\nPsalmus 7o.\nN te Dómine sperávi, non\nconfundar in ætérnum :*\nin justítia tua líbera me, et\néripe me.\n\nInclína ad me aurem tuam, *\net salva me.\n\nEsto mihi in Deum  protectórem, * et in locum munitum : * ut salvum me fácias,\n\nQuóniam firmaméntum meum, *et refugium meum es tu,\n\nDeus meus éripe me de manu\npeccatóris, * et de manu contra legem agíéntis et iníqui :\n\nQuóniam tu es patiéntia mea\nDómine : * Dómine spes mea\na juventute mea.\n\nIn te confirmátus sum ex\nutero : * de ventre matris mez\ntu es protéctor meus :\n\nIn te cantátio mea semper :*\ntamquam prodígium factus\nsum multis : et tu adjutor\nfortis.\n\nRepleátur os meum laude,\nut cantem glóriam tuam :\ntota die magnitudinem tuam.\nNe projícias me in témpore\nsenectutis ; * cum defécerit\nvirtus mea, ne derelínquas\nme.\n\n—s\n\n-\n\n-",
+ "chars": 2221,
+ "word_count": 414,
+ "mean_conf": 91.35,
+ "weak_pct": 4.11,
+ "weak_words": [
+  [
+   58.8,
+   "vitu-"
+  ],
+  [
+   58.1,
+   "lzetén-"
+  ],
+  [
+   49.0,
+   "quzerite"
+  ],
+  [
+   33.1,
+   "fáciet"
+  ],
+  [
+   58.3,
+   "in"
+  ],
+  [
+   63.2,
+   "*"
+  ],
+  [
+   13.2,
+   "Aa."
+  ],
+  [
+   15.6,
+   "Ds"
+  ],
+  [
+   46.7,
+   "quarunt"
+  ],
+  [
+   33.8,
+   "—————"
+  ],
+  [
+   12.1,
+   "quaerunt"
+  ],
+  [
+   40.0,
+   "diligunt"
+  ],
+  [
+   61.8,
+   ":*"
+  ],
+  [
+   67.1,
+   "€"
+  ],
+  [
+   48.9,
+   "agíéntis"
+  ],
+  [
+   13.2,
+   "—s"
+  ],
+  [
+   45.0,
+   "-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.05
+}

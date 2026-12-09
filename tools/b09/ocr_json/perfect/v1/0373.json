@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 373,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "DIE XIV,\n\nalleluia. Reges Tharsis. Y. Res Arabum et Saba dona adducent. Alleluia.Glória. Reges\nTharsis.\ny. Omnes de Saba vénient.\nE. Aurum et thus deferéntes.\n\nAD SEXTAM.\n\nCapitulum. Isa. 6o.\n\nUPER te Jerusalem oriétur\n$ Dóminus, et glória ejus in\nte vidébitur. Et ambulábunt\ngentes in lumine tuo, et reges\nin splendóre ortus tui.\n\nk. Omnes de Saba vénient,\n* Alleláia, alleluia. Omnes.\nV. Aurum et thus deferéntes.\nAlleluia. Glória. Omnes.\n\n*. Omnis terra adóret te\nDeus, et psallat tibi. Ey. Psalmum dicat nómini tuo.\n\nAD NONAM.\nCapitulum. Isa. 5o.\nMNES de Saba vénient, aurum et thus deferéntes, et\nlaudem Dómino annuntiántes.\nHN. Omnis terra adóret te\nDeus, et psallat tibi, * Alleluia, alleluia. Omnis. Y. Psalmum dicat nómini tuo. Alleluia. Glória. Omnis.\nV. Adoráte Dóminum. K. In\naula sancta ejus.\n\nAD II. VESPERAS.\nPsalmi ut in ij. Vesperis Epiphaniæ; Antiphona super Psalmos, Capitulum, Responsorium, Hymnus, Y. Antiphona\nad Magnificat et Oratio de\nJ. Vesperis S. Hilarii.\n\n* Si tamen dies Octava Epiphaniæ Dominica fuerit, super\nPsalmos de ij. Vesperis Epiphaniæ dicetur Ana Véterem hóminem. et Officium S. Hilarii\nincipiet a Capitulo.\n\nAd Memoriam de Octava die\nAna. Fontes aquárum sanctificáti sunt, Christo apparénte\nin glória. Orbis terrárum hauríte aquas de fóntibus Salvatóris : sanctificávit enim nunc\nomnem creaturam Christus\nDeus noster.\n\nX. Reges Tharsis et ínsulæ\nmuncra ófferent. HN. Reges\nArabum et Saba dona adducent. Oratio.\nD's cujus Unigénitus in\n\nsubstántia nostrae carnis\nappáruit : præsta, quaesumus,\nut per eum, quem similem nobis foris agnóvimus, intus reformári mereámur : Qui tecum\nvivit.\n\nNon fiat Memoria de B. Maria Virgine.\n\nAD COMPLETORIUM.\n\nAntiphonae super Psalmos et\nad Nunc dimittis ut infra Octavam Epiphaniae; Kl. In manus.\ncum duplici Alleluia.\n\nIn fine Hymni dicatur Stropha Glória tibi Dómine, Qui\napparuísti hódie.\n\nOmittantur Preces.\n\nDIE XIV. JANUARII.\nCelebratur festum S. Hilarii,\nin cujus primo Nocturno, si\nextra Dominicam evenerit, di-\n\ncentur sequentes Lectiones :\nDe Epístola prima ad\nCorínthios.\n\nLectio j. Cap. 3..\nE: ego, fratres, non ,pótui\nvobis loqui quasi spirituálibus, sed quasi carnálibus. Tamquam párvulis in Christo, lac\nvobis potum dedi, non escam :\nnondum enim poterátis : sed\nnec nunc quidem potéstis :\nadhuc enim carnáles estis.",
+ "chars": 2303,
+ "word_count": 384,
+ "mean_conf": 90.97,
+ "weak_pct": 6.25,
+ "weak_words": [
+  [
+   24.3,
+   "XIV,"
+  ],
+  [
+   23.3,
+   "allelüia."
+  ],
+  [
+   69.4,
+   "Allelüia.Glória."
+  ],
+  [
+   56.6,
+   "E."
+  ],
+  [
+   63.7,
+   "lümine"
+  ],
+  [
+   56.5,
+   "k."
+  ],
+  [
+   55.3,
+   "Alleláia,"
+  ],
+  [
+   54.4,
+   "alleluia."
+  ],
+  [
+   0.0,
+   "Alleluia."
+  ],
+  [
+   60.4,
+   "5o."
+  ],
+  [
+   62.8,
+   "HN."
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   41.1,
+   "J."
+  ],
+  [
+   61.9,
+   "nize"
+  ],
+  [
+   57.7,
+   "Salvató-"
+  ],
+  [
+   60.5,
+   "enim"
+  ],
+  [
+   66.4,
+   "X."
+  ],
+  [
+   41.4,
+   "HN."
+  ],
+  [
+   55.4,
+   "D's"
+  ],
+  [
+   50.1,
+   "nostrae"
+  ],
+  [
+   28.4,
+   "Kl."
+  ],
+  [
+   0.0,
+   "Alleluia."
+  ],
+  [
+   58.4,
+   "E:"
+  ],
+  [
+   36.4,
+   ",pótui"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

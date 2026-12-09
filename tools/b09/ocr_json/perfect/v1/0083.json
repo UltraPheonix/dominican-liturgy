@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 83,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "PSALMORU\nNUME!]\n\nNUM. PAG.\nl. Beatus vir, qui nonabiit . 4|\n2. Quare fremuerunt gentes .  $|\n3. Domine, quid multiplicati . 4|\n4. Cum invocarem . a . 149].\n\nf. Verba'mea auribus . . &l!\n6. Domine ne in furore... Mi-\n\nserere mei Domine. \"E\n7. Domine Deus meus . \"E\n$8. Domine Dominus noster . (6\n9. Confitebor tibi... narrabo . 6\n\n10. In Domino confido \"\n\nll. Salvum me fac Domine . 96$\n\n]2. Usquequo Domine  . . ^8\n\n13. Dixit insipiens in corde . 8\n\n14. Domine quis habitabit . 9\n\n15. Conserva me Domine. . 10\n16. Exaudi Domine justitiam . 10\n17. Diligam te Domine . 11\n\n18. Cali enarrant . : . 123\n19. Exaudiat te Dominus. . M\n20. Domine in virtute tua. . 19\n21. Deus, Deus meus respice . 35\n22. Dominus regit me . . 8\n\n923. Domini est terra - . 84\n24. Ad te Domine levavi . . 85\n25. Judica me Domine . . 9\n26. Dominus illuminatio . . HN\n927. Ad te Domine clamabo  . 49\n28. Afferte Domine . . . 48\n99. Exaltabo te Dontine . . 49\n\n30. In te Domine speravi . . 49\n31. Beati quorum . : *\n\n32. Exsultate justi. - . 9l\n33. Benedicam Dominum. . 5l\n\n34. Judica Domine . r . 8\n95. Dixit injustus . : . 53\n36. Noli emulari  . \" . 95\n37. Domine ne in furore . . 135\n38. Dixi : Custodiam Jj . 61\n39. Exspectans exspectavi . 62\n40. Beatus qui intelligit . — . 63\n41. Quemadmodum desiderat . 63\n42. Judica me Deus. .\n\n43. Deus auribus  . é . 64\n44. Eructavit cor meum . . 6\n45. Deus noster refugium. . 66\nIxxvij.\n\nJM INDEX\nRICUS\n\nNUM. rYAG.\n16. Omnes gentes . . 66\n47. Magnus Dominus, et. . 06\n\n48. Audite hec omnes gentes . 67\n49. Deus deorum Dominus\n\n50. Miserere... secundum . 294\n51. Quid gloriaris \" 68\n52. Dixitinsipiens in cordesuo. 73\n53. Deus in nomine tuo . . 28\n\n54. Exaudi Deus... et ne . . 74\n55. Miserere mei Deus, que\nniam . \"5\n56. Miserere mei Deus, \"miserere. . , e . 75\n57. Si vere utique . E \"E\n58. Eripe me de inimicis . . \"6\n59. Deus repulisti nos . 7i\n60. Exaudi Deus deprecationem. . 71\n61. Nonne Deo subjecta : . d\n\n62. Deus, Deus meus ad te . 18\n63. Exaudi Deus... cum deprecor. E . 3278\n64. Te decet hymnus \" . IS\n65. Jubilate Deo..., psalmum . 78\n66. Deus misereatur nostri  . 18\n67. Exsurgat Deus . - . 7\n68. Salvum me fac . : -.\n69. Deus in adjutorium . . 8\n70. In te Domine speravi . . 8\n71. Deus judicium . . 88\n72. Quam bonus Israel Deus . 89\n73. Ut quid Deus repulisti . 89\n74. Confitebimur tibi . . 90\n75. Notus in Judæa Deus. . 91\n76. Voce mea... ad Deum. . 9\n7j. Attendite popule meus . 92\n78. Deus venerunt gentes . 9\n79. Qui regis Israel . : . 95\n80. Exsultate Deo . . 939\n81. Deus stetit in sy nagoga . 98\n82. Deus quis similis — . . 100\n83. Quam dilecta  . : . 100\n84. Benedixisti Domine . . 101\n85. Inclina Domine . : . 101\n86. Fundamenta ejus « . 102\n187. Damine Deus salutis . . 102",
+ "chars": 2713,
+ "word_count": 594,
+ "mean_conf": 85.86,
+ "weak_pct": 12.79,
+ "weak_words": [
+  [
+   56.1,
+   "NUME!]"
+  ],
+  [
+   58.7,
+   "4|"
+  ],
+  [
+   42.2,
+   " $|"
+  ],
+  [
+   17.6,
+   "a"
+  ],
+  [
+   68.0,
+   "f."
+  ],
+  [
+   32.7,
+   "\"E"
+  ],
+  [
+   56.6,
+   "\"E"
+  ],
+  [
+   55.8,
+   "96$"
+  ],
+  [
+   61.6,
+   "17."
+  ],
+  [
+   59.8,
+   "Cali"
+  ],
+  [
+   62.0,
+   "enarrant"
+  ],
+  [
+   62.0,
+   "."
+  ],
+  [
+   47.8,
+   ":"
+  ],
+  [
+   53.4,
+   "Domine"
+  ],
+  [
+   62.5,
+   "35"
+  ],
+  [
+   24.4,
+   "8"
+  ],
+  [
+   62.2,
+   "84"
+  ],
+  [
+   35.0,
+   "85"
+  ],
+  [
+   68.1,
+   "9"
+  ],
+  [
+   39.1,
+   "HN"
+  ],
+  [
+   36.7,
+   "clamabo"
+  ],
+  [
+   36.7,
+   " ."
+  ],
+  [
+   46.3,
+   ":"
+  ],
+  [
+   64.6,
+   "*"
+  ],
+  [
+   66.7,
+   "justi."
+  ],
+  [
+   46.3,
+   "-"
+  ],
+  [
+   34.4,
+   "5l"
+  ],
+  [
+   5.1,
+   "r"
+  ],
+  [
+   55.7,
+   "95."
+  ],
+  [
+   53.8,
+   "injustus"
+  ],
+  [
+   39.5,
+   ":"
+  ],
+  [
+   4.1,
+   "emulari"
+  ],
+  [
+   4.1,
+   " ."
+  ],
+  [
+   36.5,
+   "\""
+  ],
+  [
+   65.3,
+   "135"
+  ],
+  [
+   28.5,
+   "Jj"
+  ],
+  [
+   63.4,
+   "—"
+  ],
+  [
+   66.2,
+   "."
+  ],
+  [
+   57.5,
+   "Deus"
+  ],
+  [
+   57.5,
+   "auribus"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.36
+}

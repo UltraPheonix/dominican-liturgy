@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1182,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "1096 PER OCTAVA!\n\nPER OCTAVAM S. AGNETIS.\n\nAd Memoriam in Laudibus\nAna. Agnes Soror nostra\nDeum pro nobis ínvoca\nAgnes Agni Sponsa salutem\nnobis ímpetra, alleluia.\n\nY. de Communi unius Virginis cum Alleluia. Oratio.\n\nDeus, qui beátam Agnétem\nVirginem tuam cælésti\n\nrore sepe perfundere, et oratiónis ejus loca divérsis enátis\nflóribus decoráre dignátus es :\nconcéde propítius ut ejus précibus, perpétuo tux benedictiónis rore conspérsi, æternitátis fructus percípere mereámur. Per. e\nAd Memoriam in Vesperis\nAna. Tuam laudántes glóriam\nAgnes beáta réspice : cæléstis\nAgni grátiam benigna nobis\nóbtine, alleluia.\n\nV. Ora pro nobis beáta Agnes,\nalleluia. E. Ut digni efficiámur promissiónibus Christi,\nalleluia.\n\nOratio Deus, qui beátam\nAgnétem. ut supra.\n\nveroiníraOctavamS.Agne-\n\nS s. Tempore Paschali, de\nipsa Octava agatur Officium,\nomnia fiant ut hic notatum est.\n\nAD MATUTINUM.\n\nInvitatorium et Hymnus ut\n\nin Festo, pag. 1092.\nIN NOCTURNO.\n\nTres Psalmi de Communi\nunius Virginis alterius Temporis, secundum ordinem Nocturnorum, scilicet : Feria secunda et Feria quinta ex primo\nNocturno; Feria tertia et Feria\nsexta ex secundo Nocturno;\nFeria quarta et Sabbato ex\ntertio Nocturno.\nM S. AGNETIS.\n\n—\n\nSuper Psalmos una tantu;\nAntiphona, quæ pro prima vel\nsecunda die respective suo loco\n\nnotata fuerit.\n\nVersiculus secundum Feriam\n\nscilicet : í\n\n4 Feria secunda et Feria\nquinta, Y. Diffusa est grátia\nin lábiis tuis, alleluia. E. Proptérea benedíxit te Deus in\nætérnum, alleluia,\n\n1 Feria tertia et Feria sexta,\nV. Spécie tua et pulchritudine\ntua, alleluia. Ej. Inténde, pró.\nspere procéde, et regna, alleluia.\n\nT Feria quarta et Sabbato,\nY. Adjuvábit eam Deus vultu\nsuo, alleluia. Ey. Deus in médio ejus, non commovébitur,\nalleluia.\n\n* Benedictiones ante Lectio.\nnes, nisi legenda fuerit Homilia, dentur secundum ordinem\nNocturnorum, scilicet : Feria\nsecunda et Feria quinta, Benedictio Benedictióne perpétua.\ncum ceteris duabus; Feria tertia et Feria sexta, Benedictio\nDeus Pater omnipotens. cum\nceteris duabus; Feria quarta\net Sabbato, Benedictio Ille\nnos benedicatcum ceteris duabus. Si vero legenda fuerit\nHomilia, detur Benedictio\nEvangélica léctio.cum ceteris\nduabus tertii Nocturni. -\nLectio prima et Lectio se\ncunda erunt de Scriptura currente, vel de Homilia (si qua\nlegenda fuerit). Lectio tertia\nerit, prima die infra Octavam\nBeáta Agnes.(pag. 1098), s*\ncunda vero die Modéstiam.\n(pag 1099).\n\nTria Responsoria ex hic post\ntis secundum Feriam rd",
+ "chars": 2458,
+ "word_count": 388,
+ "mean_conf": 90.11,
+ "weak_pct": 6.44,
+ "weak_words": [
+  [
+   41.2,
+   "Virginem"
+  ],
+  [
+   45.3,
+   "tux"
+  ],
+  [
+   37.1,
+   "zeterni-"
+  ],
+  [
+   19.5,
+   "mereá-"
+  ],
+  [
+   50.0,
+   "Ana."
+  ],
+  [
+   51.7,
+   "E."
+  ],
+  [
+   34.7,
+   "veroiníraOctavamS.Agne-"
+  ],
+  [
+   67.8,
+   "—"
+  ],
+  [
+   4.1,
+   "tantu;"
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   0.0,
+   "secunda"
+  ],
+  [
+   52.1,
+   "loco"
+  ],
+  [
+   7.1,
+   "eetérnum,"
+  ],
+  [
+   60.3,
+   "allelüia,"
+  ],
+  [
+   65.8,
+   "et"
+  ],
+  [
+   52.5,
+   "Ej."
+  ],
+  [
+   19.8,
+   "lüia."
+  ],
+  [
+   64.2,
+   "Y."
+  ],
+  [
+   28.0,
+   "omnipotens."
+  ],
+  [
+   67.7,
+   "benedicatcum"
+  ],
+  [
+   65.9,
+   "ceteris"
+  ],
+  [
+   69.3,
+   "-"
+  ],
+  [
+   30.4,
+   "s€"
+  ],
+  [
+   8.9,
+   "post"
+  ],
+  [
+   45.9,
+   "rd"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

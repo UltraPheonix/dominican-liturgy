@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 180,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "94 FERIA QUINTA\n\nEt percussit omne primogénitum in terra ægypti : * primitias omnis labóris eórum in\ntabernáculis Cham.\n\nEt ábstulit sicut oves pópulum suum : * et perduxit eos\ntamquam gregem in desérto.\n\nEt deduxit eos in spe, et non\ntimuérunt : * et inimicos eórum opéruit mare.\n\nEt induxit eos in montem\nsanctificatiónis suæ, * montem, quem acquisivit déxtera\nejus.\n\nEt ejécit a fácie eórum\ngentes : * et sorte divísit eis\nterram in funículo distributiónis.\n\nEt habitáre fecit in tabernáculis eórum * tribus Israel.\n\nEt tentavérunt, et exacerbavérunt Deum excélsum : * et\ntestimónia ejus non custodiérunt.\n\nEt avertérunt se, et non servavérunt pactum : * quemádmodum patres eórum, convérsi sunt in arcum pravum.\n\nIn iram concitavérunt eum\nin cóllibus suis : * et in sculptílibus suis ad aemulatiónem\neum provocavérunt.\n\nAudivit Deus, et sprevit : *et\nad nihilum redégit valde Israel.\n\nEt répulit tabernáculum Silo, * tabernáculum suum, ubi\nhabitávit in homínibus.\n\nEt trádidit in captivitátem\nvirtutem eórum : * et pulchritudinem eórum in manus inimíci.\n\nEt conclásit in gládio pópulum suum : * et hereditátem\nsuam sprevit.\n\n.Juvenes eórum — comédit\nignis : * et virgines eórum non\nsunt lamentátae.\nAD MATUTINUM. e EI\n\nSacerdótes eórum in gláig\ncecidérunt : * et víduæ eórum\nnon plorabántur.\n\nEt excitátus est tamquam\ndórmiens Dóminus, *tamquam\npotens crapulátus a vino.\n\nEt percussit inimícos suos in\nposterióra : * oppróbrium sem.\npitérnum dedit illis.\n\nEt répulit tabernáculum Joseph : * et tribum Ephraim\nnon elégit :\n\nSed elégit tribum Juda, *\nmontem Sion quem diléxit.\n\nEt ædificávit sicut unicórnium\nsanctifícium suum in terra, *\nquam fundávit in sæcula.\n\nEt celégit David servum\nsuum, * et sustulit eum de grégibus óvium : * de post fetántes accépit eum.\n\nPáscere Jacob servum suum,*\net Israel hereditátem suam :\n\nEt pavit eos in innocéntia\ncordis sui : * et in intelléctibus\nmánuum suárum deduxit eos.\n\nAna. Tu es Deus qui facis mirabilia.\n\nPsalmus 78.\n\nDeus venérunt gentesin hereditátem tuam, * polluérunt templum sanctum tuum:*\nposuérunt Jerusalem in pomorum custódiam. ,\nPosuérunt morticína servo\nrum tuórum, escas volatilibus\ncæli : * carnes sanctórum tuorum béstiis terræ. .\nEffudérunt sánguinem corum\ntamquam aquam in circuitu\nJerusalem : * et non erat qu!\nsepeliret. al\nFacti sumus oppróbrium vklnis nostris : * subsannátio et\n.|illusio his, qui in circuitu no\nStro sunt. as\nUsquequo Dómine irasctr5\nPoss\"",
+ "chars": 2425,
+ "word_count": 423,
+ "mean_conf": 89.52,
+ "weak_pct": 6.62,
+ "weak_words": [
+  [
+   64.6,
+   "|"
+  ],
+  [
+   60.6,
+   "primogéni-"
+  ],
+  [
+   3.9,
+   "inimicos"
+  ],
+  [
+   26.0,
+   "acquisivit"
+  ],
+  [
+   59.0,
+   "lamentátae."
+  ],
+  [
+   37.6,
+   "e"
+  ],
+  [
+   41.2,
+   "EI"
+  ],
+  [
+   53.1,
+   "gláig"
+  ],
+  [
+   44.0,
+   "Juda,"
+  ],
+  [
+   40.3,
+   "diléxit."
+  ],
+  [
+   63.6,
+   "zedificávit"
+  ],
+  [
+   55.6,
+   "szecula."
+  ],
+  [
+   25.6,
+   "celégit"
+  ],
+  [
+   69.3,
+   "Afia."
+  ],
+  [
+   47.0,
+   ","
+  ],
+  [
+   10.8,
+   "servo"
+  ],
+  [
+   56.4,
+   "volatilibus"
+  ],
+  [
+   65.8,
+   "tuo-"
+  ],
+  [
+   54.9,
+   "."
+  ],
+  [
+   43.1,
+   "circuitu"
+  ],
+  [
+   56.4,
+   "al"
+  ],
+  [
+   15.8,
+   "vkl-"
+  ],
+  [
+   47.4,
+   ".|illüsio"
+  ],
+  [
+   37.4,
+   "|"
+  ],
+  [
+   37.4,
+   "|Stro"
+  ],
+  [
+   69.8,
+   "as"
+  ],
+  [
+   24.4,
+   "irasctr5"
+  ],
+  [
+   13.3,
+   "Poss\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

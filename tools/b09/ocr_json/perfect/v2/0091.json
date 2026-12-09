@@ -1,0 +1,96 @@
+{
+ "volume": 2,
+ "pdf_page": 91,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "DOMINICA AD\n\nnon est qui fáciat bonum, non\nest usque ad unum. :\n\nDóminus de cælo prospéxit\nsuper filios hóminum, * ui\nvídeat si est intélligens, aut\nrequirens Deum.\n\nOmnes declinavérunt, * simul inutiles facti sunt : * non\nest qui fáciat bonum, non est\nusque ad unum.\n\nSepulcrum patens est guttur\neórum : * linguis suis dolóse\nagébant, * venénum áspidum\nsub lábiis eórum.\n\nQuorum os maledictióne et\namaritudine plenum est : *\nvelóces pedes eórum ad effundéndum sánguinem.\n\nContrítio et infelicitas in viis\neórum, * et viam pacis non\ncognovérunt : * non est timor\nDei ante óculos eórum.\n\nNonne cognóscent omnes qui\noperàntur iniquitátem, * qui|\ndévorant plebem meam sicut\nescam panis? :\nDóminum noninvocavérunt,*\nillic trepidavérumt timóre, ubi\nnon erat timor.\n\nQuóniam Dóminus in generatióne justa est, cousilium\ninopis confudistis : * quóniam\nDóminus spes ejus est.\n\nQuis dabit ex Sion salutáre\nIsrael ?* cum avérterit Dóminus\ncaptivitátem plebis suæ, exsultábit Jacob,et lætábitur Israel.\n\nPsalmus r4.\nDomine quis habitábit in\nD tabernáculo tuo? * aut quis\nrequiéscet in monte sancto\ntuo?\nQui ingréditur sine mácula,*\net operatur justitiam :\nQui lóquitur veritàátem in\ncorde suo, * qui non egit do-\n\" | tam in lingua sua :\nMATUTINUM. 9\n\nNec fecit próximo suo malum, * et oppróbrium non accépit advérsus próximos suos,\n\nAd níhilum deductus est in\nconspéctu ejus malignus : *\ntiméntes autem Dóminum glorificat :\n\nQui jurat próximo suo, et\nnon décipit, * qui pecuniam\nsuam non dedit ad usuram, *\net munera super innocéntem\nnon accépit.\n\nQui facit hæc, * non movébitur in ætérnum. Glória...\n\nA DOMINICA I. ADVENTUS\nAD NATIVITATEM DOMINI :\n\nSuper Psalmos Ana. Sciéntes\nquia hora est jam nos de somno surgere; nunc enim própior\nest nostra salus quam cum credídimus : nox præcéssit, dies\nautem appropinquávit.\n\nY. Ex Sion spécies decóris\nejus. kj. Deus noster maniféste\nvéniet,\n\nA DOMINICA I, POST OCTAVAM\nEPIPHANI/E AD DOMINICAM\nIN PASSIONE :\n\nSuper Psalmos Ana. Tu Dómine servábis nos, et custódies\n\nnos,\n\nT Usque ad Quadragesimam\n\ny. Memor fui nocte nóminis\ntui Dómine. &. Et custodivi\nlegem tuam,\n\n* A Dominica j. Quadragesi-\n\nmae usque ad Dominicam in\nPassione Y. Dicet Dómino :\nSuscéptor meus es tu. Ry. Et\nrefugium meum Deus meus.\n\nDOMINICIS IN PASSIONE\nET IN RAMIS PALMARUM :\nSuper Psalmos Ana. Quid molésti estis huic mulieri? Opus\nenim bonum operata est in me.",
+ "chars": 2365,
+ "word_count": 406,
+ "mean_conf": 91.11,
+ "weak_pct": 4.93,
+ "weak_words": [
+  [
+   69.7,
+   "ui"
+  ],
+  [
+   57.0,
+   "Contrítio"
+  ],
+  [
+   40.0,
+   "operàntur"
+  ],
+  [
+   67.3,
+   ":"
+  ],
+  [
+   56.2,
+   "noninvocavérunt,*"
+  ],
+  [
+   31.6,
+   "inopis"
+  ],
+  [
+   41.7,
+   "confudistis"
+  ],
+  [
+   38.8,
+   "Jacob,cet"
+  ],
+  [
+   58.9,
+   "tuo?"
+  ],
+  [
+   58.9,
+   "*"
+  ],
+  [
+   55.4,
+   "mácula,*"
+  ],
+  [
+   35.8,
+   "veritàátem"
+  ],
+  [
+   57.8,
+   "rificat"
+  ],
+  [
+   63.6,
+   "dídimus"
+  ],
+  [
+   15.3,
+   "kj."
+  ],
+  [
+   57.6,
+   "véniet,"
+  ],
+  [
+   58.5,
+   "&."
+  ],
+  [
+   59.5,
+   "legem"
+  ],
+  [
+   40.3,
+   "mulieri?"
+  ],
+  [
+   0.0,
+   "operata"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

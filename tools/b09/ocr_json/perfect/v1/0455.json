@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 455,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "pu EEEES\nINFRA HEEDOM. t.\n\ne\nFERIA SEXTA\nQUATUOR TEMPORUM,\n\nLéctio sancti Evangeélii\nsecundum Joánnem.\n\nLectio J. Cap. 5.\ns ilo témpore : Erat dies|\nfestus Judæórum, et ascén-|\n\ndit Jesus Jerosólymam. Et ré-\n\nliqua.\nHomilia sancti Augustíni\nEpíscopi.\n(Tract. 17. in Joan. post init.)\nIDEAMUS quid vóluit significáre in illo uno, quem\nétiam ipse, servans unitátis\nmystérium,de tot languéntibus\nunum sanáre dignátus est. Invénit in annis ejus numerum\nquemdam languóris. Triginta\net octo annos habébat in infirmitàte. Hic numerus quómodo magis ad languórem pertineat quam ad sanitátem, paulo diligéntius exponéndunm est.\n\nInténtos vos volo : áderit Dó-\n\nminus, ut cóngrue loquar, et\n\nsufficiénter audiátis.\nLectio i].\nUADRAGENARIUS numerus\n\nQ sacrátus nobis in quadam\nperfectióne commendátur. Notum esse árbitror caritáti vestrae : testántur sæpissime divinæ Scripturæ : jejunium hoc\nnumero consecrátum esse bene nostis. Sive ergo in Lege,\nsive in Prophétis, sive in Evangélio, quadragenárius numerus\nnobis in jejunio commendátur.\nJejónium autem. magnum et\ngenerále est abstinére ab iniquitátibus, Cáritas implet Lcgem : ad plenitudinem Legi:\nin ómnibus opéribus pértinet\nquadragenárius numerus.\n\n, Lectio iij.\nN caritáte autem duo przÀ cépta nobis commendántur:\nDiliges Dóminum Deum tuum\nex toto corde tuo, et ex tota\nánima tua, et ex tota mente\nLua: et, Diliges próximum tuum\nsicut. teipsum. In his duóbus\npraecéptis tota Lex pendet, et\nProphétæ. Si ergo quadragenárius numerus habet perfectiónem Legis, et Lex nonimplétur nisi in gémino præcépto\ncaritátis : quid miráris quia\nlanguébat, qui ad quadraginta,\nduo minus habébat?\n\nAd Benedictus Ana. Angelus\nDómini descendébat de cælo,\net movebátur aqua, et sanabátur unus.\n\nOratio.\n\nsro Dómine propitius plebi\ntue : et quam tibi facis\nesse devótam, benigno réfove\nmiserátus auxilio. Per.\nAd Magnificat Ana. Qui me\nsanum fecit, ille mihi praecé-\npit : Tolle grabátum tuum, et\námbula in pace.\nOratio.\n409 xat'ni nos miséricors Deus;\nE et méntibus nostris grátiæ\n'|tuæ lumen osténde. Per.\n\n: SABBATO\n\nQUATUOR TEMPORUM.\n\n: Léctio sancti Evangélii\nsecundum Matthaeum.\n\nLectio ]. Cap 17.\n\nLy N illo témpore : Assumpsit\n\n- I Jesus Petrum, et Jacóbum,\n\net'Joánnem fratrem ejus, et\n\ns|duxit illos in montem excél-\n\nt|sum seórsum : et transfiguratus est ante eos, Et réliqua.",
+ "chars": 2312,
+ "word_count": 379,
+ "mean_conf": 88.33,
+ "weak_pct": 9.5,
+ "weak_words": [
+  [
+   13.1,
+   "pu"
+  ],
+  [
+   0.0,
+   "EEEES"
+  ],
+  [
+   1.0,
+   "e"
+  ],
+  [
+   45.4,
+   "Evangeélii"
+  ],
+  [
+   65.0,
+   "Cap."
+  ],
+  [
+   65.0,
+   "5."
+  ],
+  [
+   40.3,
+   "s"
+  ],
+  [
+   60.7,
+   "ilo"
+  ],
+  [
+   64.8,
+   "unitátis"
+  ],
+  [
+   58.0,
+   "Triginta"
+  ],
+  [
+   45.1,
+   "exponéndunm"
+  ],
+  [
+   63.6,
+   "strae"
+  ],
+  [
+   67.5,
+   "vinze"
+  ],
+  [
+   62.0,
+   ":"
+  ],
+  [
+   54.8,
+   "autem."
+  ],
+  [
+   46.6,
+   "——"
+  ],
+  [
+   52.3,
+   ","
+  ],
+  [
+   51.7,
+   "prz-"
+  ],
+  [
+   60.2,
+   "Diliges"
+  ],
+  [
+   58.7,
+   "praecéptis"
+  ],
+  [
+   55.1,
+   "Prophétze."
+  ],
+  [
+   68.9,
+   "perfe-"
+  ],
+  [
+   63.9,
+   "Ana."
+  ],
+  [
+   33.0,
+   "tue"
+  ],
+  [
+   51.0,
+   "benigno"
+  ],
+  [
+   33.1,
+   "Per."
+  ],
+  [
+   65.6,
+   "Ana."
+  ],
+  [
+   61.8,
+   "409"
+  ],
+  [
+   26.1,
+   "xat'ni"
+  ],
+  [
+   55.1,
+   "'|tuze"
+  ],
+  [
+   40.7,
+   "|"
+  ],
+  [
+   11.4,
+   ":"
+  ],
+  [
+   47.5,
+   "]."
+  ],
+  [
+   35.1,
+   "Ly"
+  ],
+  [
+   59.4,
+   "Assümpsit"
+  ],
+  [
+   47.5,
+   "et"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 271,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "FERIA VI. INFRA OCTAV.\n\nUni trinóque Dómino\nSit sempitérna glória :\nQui vitam sine término\n\nNobis donet in pátria. Amen.\ny. Pósuit fines tuos pacem,\nalleluia. Ej, Et ádipe fruménti\nsátiat te, alleluia.\n\nAd Benedictus vel ad Memoriam in Laudibus Ana. Ego\nsum panis vivus, qui de caelo\ndescéndi : qui manducat ex\nhoc pane vivet in ætérnum.\n\nOratio.\n\nDeus, qui nobis sub Sacra-\n\nménto mirábili Passiónis\ntue memóriam reliquisti : tribue, quaesumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári, ut redemptiónis\ntuce fructum in nobis Jugiter\nsentiàmus. Qui vivis,\n\nAD PRETIOSA.\nEvangelium.\nSecándum Joánnem.Cap. 6.\n\nN illo témpore : Dixit Tesus\n\nturbis Judæórum : Caro mea,\nvere est cibus : et sanguis\nmeus, vere est potus. Tu autem\n\nDómine.\n\nAD HORAS,\nOmnia dicantur ut in Festo,\nPag. t&5,\nAD VESPERAS.\n\nPsalmus Dixit Dóminus. eum\nceteris, super Psalmos Ana Sa-\npiéntia.; Capitulum Dóminus\nJesus. et Hymnus Pange linSua, ut in ij. Vesperis Festi,\nPagg. 185-187.\n\n*. Panem de cielo praestitisti\neis, allehuia. Er. Omne delectamentum in se habéntem, alleluia.\n\nAd Magnificat Ana. Memóriam fecit mirabílium suórum\nmiséricors et miserátor Dóminus : escam dedit timéntibus se.\n\nOratio.\n\nDeus, qui nobis sub SacraD ménto mirábili Passiónis\ntuæ memóriam reliquisti : tri-\nbue, quaesumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári, ut redemptiónis\ntue fructum in nobis jugiter\nsentiámus. Qui vivis.\n\nFERIA SEXTA\nINFRA OCT. CORP. CHRISTI.\n\nY. Cibávit eos ex adipe fru-\n ménti, alleluia. R. Et de petra,\nmelle saturávit eos, alleluia.\n\nBenedictio Deus Pater omnípotens. cum duabus reliquis de\nsecundo Nocturno,\n\nDe Actibus Apostolórum.\nLectio j. Cap. 9.\nI5 ]oppe autem fuit quædam\n\ndiscípula, nómine Tabitha,\n\nquæ interpretáta dícitur Dorcas, Hæc erat plena opéribus\nbonis, et eleemósynis, quas\nfaciébat. Factum est autem in\ndiébus illis, ut infirmáta morerétur. Quam cum lavissent,\nposuérunt eam in cenáculo.\nCum autem prope esset Lydda\nad Joppen, discipuli audiéntes\nquia Petrus esset in ea, misérunt duos viros ad eum, rogántes : Ne pigritéris veníre usque\nadinos, Exsurgens autem Petrus\nvenit cum illis.\n\nRr. j. Panis, quem ego dabo,\ncaro mea est pro mundi vita.\nLitigábant ergo Judaei dicéntes : * Quómodo potest hic\nnobis dare carnem suam ad\nmanducándum?Y. Locutus est\npópulus contra Dóminum\nAnima nostra náuseat super\ncibo isto levíssimo. — Quómodo\npotest hic.",
+ "chars": 2383,
+ "word_count": 397,
+ "mean_conf": 88.97,
+ "weak_pct": 7.81,
+ "weak_words": [
+  [
+   60.7,
+   "pátria."
+  ],
+  [
+   45.0,
+   "Ej,"
+  ],
+  [
+   52.7,
+   "tue"
+  ],
+  [
+   14.0,
+   "tuce"
+  ],
+  [
+   54.4,
+   "sentiàmus."
+  ],
+  [
+   29.3,
+   "Secándum"
+  ],
+  [
+   69.6,
+   "HORAS,"
+  ],
+  [
+   15.3,
+   "t&5,"
+  ],
+  [
+   51.5,
+   "Psalmos"
+  ],
+  [
+   66.8,
+   "piéntia.;"
+  ],
+  [
+   43.8,
+   "Pagg."
+  ],
+  [
+   62.6,
+   "*."
+  ],
+  [
+   66.3,
+   "cielo"
+  ],
+  [
+   52.6,
+   "allehüia."
+  ],
+  [
+   62.5,
+   "riam"
+  ],
+  [
+   62.5,
+   "mirabílium"
+  ],
+  [
+   58.3,
+   "nus"
+  ],
+  [
+   15.3,
+   "tuze"
+  ],
+  [
+   16.4,
+   "quaesumus,"
+  ],
+  [
+   30.2,
+   "tue"
+  ],
+  [
+   4.5,
+   " ménti,"
+  ],
+  [
+   54.4,
+   "allelüia."
+  ],
+  [
+   20.5,
+   "R."
+  ],
+  [
+   53.6,
+   "allelüia."
+  ],
+  [
+   69.6,
+   "]oppe"
+  ],
+  [
+   64.1,
+   "quae"
+  ],
+  [
+   23.9,
+   "lavissent,"
+  ],
+  [
+   0.0,
+   "discipuli"
+  ],
+  [
+   28.6,
+   "Rr."
+  ],
+  [
+   40.1,
+   "Locütus"
+  ],
+  [
+   38.7,
+   "cibo"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

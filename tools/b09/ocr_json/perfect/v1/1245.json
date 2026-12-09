@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1245,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "—\n\n-\n\nDIE XIII. MAII. B. A\n\nme 0 E LU . .\n\ninvicta patiéntia tólerans, suscéptis devotíssime Sacraméntis, innocéntem ánimam Deo\nrddidit, quarto ldus Maii,\nannoSalutis millésimoquadringentésimo nonagésimo, zetáfis vero suæ trigésimo nono.\nEjus sanctitátis opínio longe\nlatéque diffusa, miraculórum\nétiam fama statim post óbitum\ncaréscere ccepit. Tandem Innocéntius Duodécimus, ut in\ntoto Portugállize regno ac univérso. Praedicatórum Ordine\npossit de beáta Joánna anniversária ejus dormitiónis die.\nOfficium recitári ac Missa celebrári de Communi Vírginum\nindulsit.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Matthaeum. Cap. 25.\nI illo témpore : Dixit Jesus\ndiscipulis suis parábolam\nhanc : Símile erit regnum caelórum decem virgínibus, quæ\naccipiéntes lámpades suas exiérunt Óbviam sponso et spon-\n\nse. Tu autem Dómine.\n\nEADEM DIE XII. MAI.\nIN OCTAVA S. PII QUINTI.\nSIMPLEX.\n\nAd Memoriam in j. Vesperis\nAna. Pii nomen comprobárunt\npi operatiónes, et ex hoc\nbeátum dicent omnes generatiónes, alleluia.\n\nV. Ora pro nobis beáte Pie,\nalleluia. &. Ut digni efficiámur promissiónibus Christi,\nalleluia. Oratio.\n\nDeus qui, ad conteréndos\nEcclesiæ tuae hostes, et\nad divínum cultum reparán-\ndum, beátum Pium Pontíficem\n\nMáximum eligere dignátus es:\nfac nos ipsíus deféndi præsidiis, et ita tuis inhærére obséquiis, ut ómnium hóstium superátis insídiis, perpétua pace\nlætémur. Per.\n\nAd Memoriam in Laudibus\nAna. Pie, pastor mirífice, tuárum memor óvium, sta coram\nsummo ]Judice pro pártibus\nfidélium, alleluia.\n\nX. Justus germinábit sicut\nlilium, alleluia. R. Et florébit\nin ætérnum ante Dóminum,\nalleluia. (Si vero jam dictus\nfuerit hic Y., dicatur sequens\nad Memoriam S. Pii : Y. Justus\nut palma florébit in domo Dómini, alleluia. Hj. Sicut cedrus\nLibani multiplicábitur, alleluia.)\n\nOratio Deus, qui ad conteréndos., ut supra.\n\nAd Memoriam in ij. Vesperis\nAna. Qui exáltat humiles Pium\nexaltávit, et in Apostólica\nSede collocávit, alleluia.\n\nY. Ora pro nobis. et Oratio\nDeus, qui ad conteréndos., ut\nad Memoriam in j. Vesperis.\n\nDIE XIII. MAII.\nB. ALBERTI A BERGOMO\nCONF. ORD. PR/ED.\n\nDUPLEX. Oratio.\nDeus, qui in humili vitae\nD génere beátum Albértum\nConfessórem tuum exímia sanctitáte claréscere voluisti : fac\nnos ita ejus sectári vestigia,\nut ássequi mereámur et pramia. Per.\nIN NOCTURNO.\n. Lextio j. Beátus vir. de Communi unius Confessoris non\nPontificis, pag. 91*.",
+ "chars": 2357,
+ "word_count": 383,
+ "mean_conf": 88.68,
+ "weak_pct": 8.36,
+ "weak_words": [
+  [
+   61.3,
+   "me"
+  ],
+  [
+   14.4,
+   "0"
+  ],
+  [
+   20.6,
+   "E"
+  ],
+  [
+   25.6,
+   "LU"
+  ],
+  [
+   44.4,
+   "rddidit,"
+  ],
+  [
+   53.4,
+   "suze"
+  ],
+  [
+   67.5,
+   "caréscere"
+  ],
+  [
+   56.7,
+   "Vírginum"
+  ],
+  [
+   55.8,
+   "Secündum"
+  ],
+  [
+   9.2,
+   "Matthaeum."
+  ],
+  [
+   9.2,
+   "Cap."
+  ],
+  [
+   44.2,
+   "discipulis"
+  ],
+  [
+   44.7,
+   "cae-"
+  ],
+  [
+   53.7,
+   "quae"
+  ],
+  [
+   50.5,
+   "Óbviam"
+  ],
+  [
+   63.7,
+   "se."
+  ],
+  [
+   54.5,
+   "MAI."
+  ],
+  [
+   36.1,
+   "allelüia."
+  ],
+  [
+   0.0,
+   "&."
+  ],
+  [
+   60.4,
+   "allelüia."
+  ],
+  [
+   54.3,
+   "Ecclésize"
+  ],
+  [
+   21.5,
+   "LBRERTI"
+  ],
+  [
+   55.9,
+   "lzetémur."
+  ],
+  [
+   43.5,
+   "]Jüdice"
+  ],
+  [
+   54.3,
+   "allelüia."
+  ],
+  [
+   61.7,
+   "Hj."
+  ],
+  [
+   48.9,
+   "lüia.)"
+  ],
+  [
+   46.4,
+   "alleluia."
+  ],
+  [
+   54.5,
+   "vitae"
+  ],
+  [
+   65.8,
+   "pra-"
+  ],
+  [
+   65.4,
+   "|."
+  ],
+  [
+   23.7,
+   "91*."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

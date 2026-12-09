@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 24,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 223.0,
+ "text": "XX.\n\nFESTA MOBI.\nQUJE ABSUNT A CALE\n\nFeria iij. post Dom. Septuas. Oratio D. N.\nMonte Oliveti. :\n\nFeria iij. post Dom. Sog. Commemoratio\n\nFeria v. post Dom. Sexe. Transatio S.\nSenensis V. O. P. \"\n\nFeria vj. post Dom. a Quadra SS. Lancer et\nD.N.J.C. .\n\nFeria vj. post Dom. ij. Quads. SS.  Sindonis 1\n\nFeria vj. post Dom. s. Quadrag. SS. Quinque\nD. N. J. C.\n\nFeria vj. post Dom. iv. Quadrag Pretosissimi\nD. N. J. C. :\n\nFeria vj. post Dom. i in Passione. Goniilassio B. .\n\nPascha Resurrectionis : : 2 d\n\nDominica ij. post Octavam Pascha. Patrociniu\nscph Confessoris Sponsi B. Mariae Virginis .\n\nSi tamen post \"Trinitatem trar\n\nAscensio Domini\n\nPentecoste. é\n\nFestum SS. Trinitatis\n\nFestum SS. Corporis Christi\n\nFeria vj. post festum Gers Christi. Festum\ndis Jesu .\n\nDominica j. Rost Oct. \"Trinitatis. Purissimi Core\nrie V. - ,\n\nDedicatio Ecclesie\n\n-o4p A^ /\n— »6- »0«\nA vA LU\nLIA\n:NDARIO.\n\nFARTE | PACINA -\n\n, J. *. in\n\nPassionis\n, s . 1 502\nCatharina\n: a 606\nClavorum\n\nVulnerum\n\nSanguinis\nMaris. . 1 662\n. s. d 450\n\nim S. Jos . 8 677\nnsferatur. II 367\n\nSS. Cor-\n. n 374\n\ndis B. MaII 388\n\n11*",
+ "chars": 1089,
+ "word_count": 234,
+ "mean_conf": 79.92,
+ "weak_pct": 24.79,
+ "weak_words": [
+  [
+   46.4,
+   "MOBI."
+  ],
+  [
+   0.0,
+   "Septuas."
+  ],
+  [
+   41.7,
+   ":"
+  ],
+  [
+   0.0,
+   "Sog."
+  ],
+  [
+   45.9,
+   "Commemoratio"
+  ],
+  [
+   0.0,
+   "Sexe."
+  ],
+  [
+   49.6,
+   "Transatio"
+  ],
+  [
+   49.1,
+   "a"
+  ],
+  [
+   0.0,
+   "Quadra"
+  ],
+  [
+   58.5,
+   "Lancer"
+  ],
+  [
+   27.2,
+   "Quads."
+  ],
+  [
+   25.8,
+   " Sindonis"
+  ],
+  [
+   29.6,
+   "s."
+  ],
+  [
+   65.9,
+   "Quadrag"
+  ],
+  [
+   40.1,
+   "Pretosissimi"
+  ],
+  [
+   19.5,
+   ":"
+  ],
+  [
+   64.9,
+   "Passione."
+  ],
+  [
+   3.0,
+   "Goniilassio"
+  ],
+  [
+   38.4,
+   "B."
+  ],
+  [
+   38.4,
+   "."
+  ],
+  [
+   59.8,
+   ":"
+  ],
+  [
+   46.7,
+   ":"
+  ],
+  [
+   48.0,
+   "d"
+  ],
+  [
+   50.5,
+   "Patrociniu"
+  ],
+  [
+   49.8,
+   "Mariae"
+  ],
+  [
+   21.0,
+   "\"Trinitatem"
+  ],
+  [
+   63.5,
+   "é"
+  ],
+  [
+   40.8,
+   "Gers"
+  ],
+  [
+   22.8,
+   "Rost"
+  ],
+  [
+   67.8,
+   "rie"
+  ],
+  [
+   28.1,
+   "-"
+  ],
+  [
+   39.1,
+   ","
+  ],
+  [
+   67.1,
+   "Ecclesie"
+  ],
+  [
+   43.4,
+   "-o4p"
+  ],
+  [
+   26.2,
+   "A^"
+  ],
+  [
+   0.0,
+   "/"
+  ],
+  [
+   59.5,
+   "—"
+  ],
+  [
+   44.8,
+   "»6-"
+  ],
+  [
+   30.7,
+   "»0«"
+  ],
+  [
+   65.8,
+   "vA"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.7
+}

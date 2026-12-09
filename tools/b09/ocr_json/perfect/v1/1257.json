@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 1257,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "DIE XX. MAII. E. (\n\nAD PRETIOSA.\nEvangelium.\nSecundum Matthaeum. Cap.19.|\ny illo témpore : Dixit Petrus\n[ii Jesum : Ecce nos relíquimus ómnia, et secuti sumus te :\nquid ergo erit nobis? Tu autem\nDómine.\nDIE XX. MAU.\nB. COLUMEB;E\nVIRG. ORD. PR/ED.\nDUPLEX. Oratio.\nDeus, qui beátam Columbam Vírginem tuam, puritáte et innocéntia cándidam,\nsupérnis fulgóribus illustráre\ndignátus es : concéde, quaesumus, ut ejus intercessióne,\npuris tibi méntibus serviéntes\nin terris, splendóre glóriæ tuæ\npérfrui mereámur in cælis. Per.\n\nIN NOCTURNO,\nLectio j. De virginibus. de\nCommuni unius Virginis non\nMartyris, pag. 98*.\nLectio ij.\n\nOLUMPA, Reáte in Umbria\n\nhonéstis orta paréntibus,\na columba, qua super caput\nejus, dum baptizarétur, appáruit, nomen accépit. In ipsis\ncunis réliquae vitæ suæ felíciter praeludens, inter ália, quæ\nfuturæ sanctitátis indicia præbuit, síngulis sextis Fériis matérnum lac non nisi semel suRébat. Crescénte dein aetáte,\nvirtutes quoque crevérunt et\nópera. Pietáti ac oratiónibus\naddícta, virginitátem suam\nadhuc  decénnis — virginum\nSponso consecrávit. Nuptias\nSibi a paréntibus oblátas intrépide recusans, eórum moléstias\n\npatiénter sustínuit. Daemones\nétiam, qui obscénis speciébus\nobjéctis illam a propósito retráhere conabántur, impávide\nprofligávit. Dénique post multa\nsuperáta certámina, hábitum\nTértii Ordinis sancti Patris\nDomínici,quem diu expetiíerat,\nsumma cum exsultatióne suscépit.\nLectio iij.\nTy contemplatiónis capta dulcédine, atque in\néxtasim sæpius rapta, visiónibus cæléstibus recreabátur.\nSíngulis diébus ánimum suum\nsacra Communióne reficiébat :\ntantáque suavitáte perfundebátur, ut vel prae gáudio lácrimis inundáret, vel præ nímio\namóris aestu languéret. Vírginis hujus probitátem Deus ipse\nvóluit esse mundo conspícuam:\nnunc eam stellis supérne fulgéntibus índicans, nunc flámmeo ignitóque rádio caput ejus\nexórnans. Spiritu prophético\nfutura multa praedixit : vitæque suæ términum, Dómino\nrevelánte, cognóvit. Tandem\nvirtutibus ac méritis plena, die\nvigésima Maii, anno Salutis\nmillésimo quingentésimo primo, aetátis vero suce ineunte\ntrigésimo quarto, Perusii mi-\ngrávit ad Dóminum. Pluribus\nin vita et post mortem cla-\nruísse miráculis perhibetur.\nEjus cultum approbávit Urbá-\n.||nus Papa Octávus. Ut autem\nfestum ejus cum Officio et\nMissa, tam in univérso Praedi-\n;|catórum Ordine quam in Civii| tátibus Perusína et Reatína, a\ntoto illárum Clero possit cele-\n; | brári, Benedictus Décimus tér-\n. | tius Ordinis Prædicatórum be5! nígne concéssit.",
+ "chars": 2491,
+ "word_count": 384,
+ "mean_conf": 87.69,
+ "weak_pct": 9.11,
+ "weak_words": [
+  [
+   66.4,
+   "E."
+  ],
+  [
+   45.6,
+   "y"
+  ],
+  [
+   53.8,
+   "[ii"
+  ],
+  [
+   9.4,
+   "COLUMEB;E"
+  ],
+  [
+   69.2,
+   "quaesu-"
+  ],
+  [
+   48.3,
+   "98*."
+  ],
+  [
+   63.0,
+   "praelüdens,"
+  ],
+  [
+   1.0,
+   "indicia"
+  ],
+  [
+   15.1,
+   "aetáte,"
+  ],
+  [
+   54.4,
+   "adhuc"
+  ],
+  [
+   54.4,
+   " decénnis"
+  ],
+  [
+   35.4,
+   "COLUMB/E"
+  ],
+  [
+   44.1,
+   "iij."
+  ],
+  [
+   7.7,
+   "Ty"
+  ],
+  [
+   33.3,
+   "seepius"
+  ],
+  [
+   22.7,
+   "aestu"
+  ],
+  [
+   41.1,
+   "Spiritu"
+  ],
+  [
+   11.5,
+   "praedixit"
+  ],
+  [
+   56.5,
+   "suce"
+  ],
+  [
+   65.3,
+   "Perüsii"
+  ],
+  [
+   69.2,
+   "|grávit"
+  ],
+  [
+   0.0,
+   "perhibetur."
+  ],
+  [
+   28.2,
+   "|"
+  ],
+  [
+   28.2,
+   "Ejus"
+  ],
+  [
+   42.5,
+   ".||nus"
+  ],
+  [
+   50.0,
+   "autem"
+  ],
+  [
+   56.7,
+   "|"
+  ],
+  [
+   38.9,
+   ";|catórum"
+  ],
+  [
+   38.7,
+   "i|"
+  ],
+  [
+   65.1,
+   "tátibus"
+  ],
+  [
+   64.4,
+   "Perusína"
+  ],
+  [
+   45.1,
+   "||"
+  ],
+  [
+   26.3,
+   "Benedictus"
+  ],
+  [
+   55.2,
+   "Przedicatórum"
+  ],
+  [
+   56.9,
+   "5!"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

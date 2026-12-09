@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 457,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "SACRATISSIMI :\n\n\"Deus meus clamábo per\ndiem, et non exàáudies:* et\nnocte, et non ad insipiéntiam\nihi.\n\nL^ autem in sancto hábitas,*\nlaus Israel.\n\nIn te speravérunt patres nostri : * speravérunt, et liberásti\n[3 \"\nAd te clamavérunt, et salvi\nfacti sunt ; * in te speravérunt,\net non sunt confusi.\n\nEgo autem sum vermis, et\nnon homo : * oppróbrium hóminum, et abjéctio plebis. —\nOmnes vidéntes me, derisérunt me : * locuti sunt lábiis,\n&t movérunt caput.\n\nSperávit in Dómino, erípiat\neum : * salvum fáciat eum,\nquóniam vult eum.\n\nQuóniam tu es, qui extraxisti me de ventre :* spes mea\nab ubéribus matris me:ze.\n\nIn te projéctus sum ex utero: * de ventre matris meæ\nDeus meus es tu, * ne discés-\nsensa me:\n\nQuóniam tribulátio próxima\nest: * quóniam non est qui\nadjuvet,\n\nCircumdedérunt me vituli\nmulti: * tauri pingues obsedérunt me,\n\nAperuérunt super ume os\nsuum, * sicut leo rápiens et\nTugiens,\n\nSicut aqua effusus sum : *\n*t dispérsa sunt ómnia ossa\nmea,\n\nFactum est cor meum tamquam cera liquéscens * in mé-\n\n10 ventris mei.\n\nÀruit tamquam testa virtus\nméa, et lingua mea adhæsit\nFAucibus meis: * et in pulve-\n'em mortis deduxísti me.\nuóniam circumdedérunt me\n\ncanes multi : * concilium malignántium obsédit me.\n\nFodérunt manus meas et\npedes meos: * dinumeravérunt ómnia ossa mea.\n\nIpsi vero consideravérunt et\ninspexérunt me : * divisérunt\nsibi vestiménta mea, et super\nvestem meam misérunt sortem.\n\nTu autem Dómine ne elongáveris auxilium tuum a me:* ad\ndefensiónem meam cónspice.\n\nErue a frámea Deus ánimam\nmeam: * et de manu canis\nunicam meam.\n\nSalva me ex ore leónis : * et\na córnibus unicórnium humilitàitem meam.\n\nNarrábo nomen tuum frátribus meis : * in média ecciési& laudábo te.\n\nQui timétis Dóminum  laudáte eum : * univérsunt semen\nJacob glorificáte eum :\n\nTimeat eum omne semen\nIsrael : * quóniam non sprevit, neque despéxit deprecatiónem páuperis :\n\nNec avértit fáciem suam a\nme: * et cum clamárem ad\neum exaudivit me.\n\nApud te laus mea in ecclésia\nmagna :* vota mea reddam\nin conspéctu timéntium eum.\n\nEdent páuperes, et saturabuntur: $ et laudabunt Dóminum qui requirunt eum : * vivent corda eórum in saeculum\nsæculi.\n\nReminiscéntur et converténtur ad Dóminum * univérsi\nfines terrae :\n\nEt adorábunt in conspéctu\nejus * univérsæ familiae géntium,\n\nQuóniam Dómini est regnum ; *et ipse dominábitur\ngéntium,",
+ "chars": 2322,
+ "word_count": 424,
+ "mean_conf": 89.24,
+ "weak_pct": 8.02,
+ "weak_words": [
+  [
+   27.0,
+   "exàáudies:*"
+  ],
+  [
+   17.6,
+   "ihi."
+  ],
+  [
+   60.8,
+   "[3"
+  ],
+  [
+   43.4,
+   ";"
+  ],
+  [
+   58.8,
+   "*"
+  ],
+  [
+   55.2,
+   "—"
+  ],
+  [
+   56.5,
+   "derisé-"
+  ],
+  [
+   65.2,
+   "&t"
+  ],
+  [
+   59.6,
+   ":*"
+  ],
+  [
+   64.5,
+   "meze"
+  ],
+  [
+   42.0,
+   "sensa"
+  ],
+  [
+   42.0,
+   "me:"
+  ],
+  [
+   18.9,
+   "adjuvet,"
+  ],
+  [
+   66.2,
+   "ume"
+  ],
+  [
+   39.7,
+   "Tügiens,"
+  ],
+  [
+   64.4,
+   "€t"
+  ],
+  [
+   35.6,
+   "Àruit"
+  ],
+  [
+   68.6,
+   "lingua"
+  ],
+  [
+   57.6,
+   "FAucibus"
+  ],
+  [
+   68.4,
+   "'em"
+  ],
+  [
+   47.8,
+   "uóniam"
+  ],
+  [
+   62.9,
+   ":"
+  ],
+  [
+   44.8,
+   "litàitem"
+  ],
+  [
+   69.6,
+   " lau-"
+  ],
+  [
+   60.1,
+   "univérsunt"
+  ],
+  [
+   8.7,
+   "magna"
+  ],
+  [
+   8.7,
+   ":*"
+  ],
+  [
+   49.1,
+   "saeculum"
+  ],
+  [
+   27.6,
+   "szeculi."
+  ],
+  [
+   42.4,
+   "terrae"
+  ],
+  [
+   67.4,
+   "cjus"
+  ],
+  [
+   50.2,
+   "familiae"
+  ],
+  [
+   43.8,
+   "gnum"
+  ],
+  [
+   43.8,
+   ";"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

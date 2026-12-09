@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 1023,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "M\n\npiE 11. NOV, IN COMMEM. OMN]|\n\nmea, et a delícto meo munda\nme: quia tibi soli peccávi. —\nldeo  déprecor  majestátem\ntuam.\nIN HI. NOCTURNO.\nLectio vij.\n\nT hec quidem fácere posE sent, etiámsi tálibus locis\neos humáre non possent. Sed\nnon ob áliud vel Memóriæ vel\nMonuménta dicuntur ea, quiae\ninsignita fiunt, sepulera mortuórum, nisi quia eos, qui vivéntium óculis morte subtrácti\nsunt, ne oblivióne étiam córdibus subtrahántur, in memóriam révocant, et admonéndo\nfáciunt cogitári. Nam et Memórie nomen id apertissime\nosténdit, et Monuméntum, eo\nquod móneat mentem, id est\nadmóneat, nuncupátur.\nkc. vij. Peccántem me quotiídie, et non me poniténtem,\ntimor mortis conturbat me :\n* Quia in inférno nulla est\nredémptio, miserére mei Deus,\netsalva me. Y. Deus in nómine\ntuo salvum me fac, et in virtute tua libera me. — Quia in\ninférno.\n\nLectio viij. Cap. 4. et cap. s.\n(Ux itaque récolit ánimus\nubi sepultum sit carissimi\ncorpus, et occurrit locus nómine Mártyris venerábilis : eidem Mártyri ánimam diléctam\ncomméndat recordántis el precantis afféctus. Qui cum defunctis a fidélibus caríssimis\n\nexhibétur, eum prodésse non\ndubium est iis, qui cum in córOre viverent, tália sibi post\nanc vitam prodésse meruéunt. Cum ergo fidélis mater\ndélis filii defuncti corpus despderávit in basilica Mártyris\n\nc\nIUM FIDELIUM DEFUNCT. 94r\n\nponi (siquidem crédidit ejus\nánimam méritis Mártyris adjuvári) hoc quod ita crédidit,\nsupplicátio quædam fuit : et\nhiec prófuit, si quid prófuit.\n\nE. viip Meménto mei Deus:\nquia ventus est vita mea,* Nec\naspicicet me visus hóminis.\ny. Et non revertétur óculus\nmeus, ut vídeat bona. — Nec\naspíciet me visus hóminis.\n\nLectioix. — ^ Cap. 18.\n\nU/E cum 1ta sint, non exi-\n\nstimémus ad mórtuos, pro\nquibus curam gérimus, pervenire, nisi quod pro eis, sive\naltáris, sive oratiónum, sive\neleemosynárum sacrifíciis solémniter supplicámus : quamvis non pro quibus fiunt ómnibus prosint, sed iis tantum,\nquibus dum vivunt, comparátur ut prosint. Sed quia non\ndiscérnimus qui sint : opórtet\nea pro regenerátis ómnibus\nfácere, ut nullus eórum prætermittátur, ad quos hæc benefícia possint et débeant pervenire. Mélius enim supérerunt\nista eis, quibus nec obsunt, nec\nprosunt, quam eis déerunt,\nquibus prosunt.\n\nHy ix. Libera me Dómine\nde morte ætérna, in die illa\ntreménda : * Quando cieli movéndi sunt, et terra : * Dum\nvéneris judicáre seculum per\nignem.\n\ny. j. Dies illa, dies iræ, calamitátis et misériæ, dies magna\net amára valde. — Quando\nCieli. usque ad. Dum véneris.\nexclusive.\n\nX. ij Tremens factus sum\nego, et tímeo, dum discussio\nvéncrit, atque ventura ira, —\nDum véneris judicáre sæculum per ignem.",
+ "chars": 2622,
+ "word_count": 452,
+ "mean_conf": 88.79,
+ "weak_pct": 8.19,
+ "weak_words": [
+  [
+   6.3,
+   "M"
+  ],
+  [
+   60.7,
+   "11."
+  ],
+  [
+   22.2,
+   "OMN]|"
+  ],
+  [
+   69.2,
+   "me:"
+  ],
+  [
+   69.2,
+   "quia"
+  ],
+  [
+   66.6,
+   "ldeo"
+  ],
+  [
+   53.2,
+   "kc."
+  ],
+  [
+   69.9,
+   "quotií-"
+  ],
+  [
+   39.6,
+   "poniténtem,"
+  ],
+  [
+   50.4,
+   "inférno"
+  ],
+  [
+   16.2,
+   "libera"
+  ],
+  [
+   50.4,
+   "et"
+  ],
+  [
+   50.4,
+   "cap."
+  ],
+  [
+   64.7,
+   "sepültum"
+  ],
+  [
+   0.0,
+   "c"
+  ],
+  [
+   49.9,
+   "94r"
+  ],
+  [
+   43.9,
+   "quzedam"
+  ],
+  [
+   59.2,
+   "E."
+  ],
+  [
+   57.2,
+   "viip"
+  ],
+  [
+   50.4,
+   "aspicicet"
+  ],
+  [
+   68.0,
+   "aspíciet"
+  ],
+  [
+   50.0,
+   "—"
+  ],
+  [
+   60.7,
+   "^"
+  ],
+  [
+   0.0,
+   "Cap."
+  ],
+  [
+   0.0,
+   "18."
+  ],
+  [
+   48.3,
+   "U/E"
+  ],
+  [
+   61.6,
+   "non"
+  ],
+  [
+   49.4,
+   "enim"
+  ],
+  [
+   49.4,
+   "supérerunt"
+  ],
+  [
+   69.6,
+   "ista"
+  ],
+  [
+   29.6,
+   "Hy"
+  ],
+  [
+   24.7,
+   "ztérna,"
+  ],
+  [
+   21.1,
+   "seculum"
+  ],
+  [
+   61.1,
+   "y."
+  ],
+  [
+   39.4,
+   "Quando"
+  ],
+  [
+   57.8,
+   "véneris."
+  ],
+  [
+   33.8,
+   "ventüra"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.58
+}

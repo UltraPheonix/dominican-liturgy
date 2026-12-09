@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 572,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "—\n\n496 FERIA II. INFRA HE!\n\nSuper Psalmos Aua. Alleluia,\nalleluia, alleluia, alleluia.\nDicantur tres Psalmi, videlicet Cum invocárem., In te Dómine sperávi. et Ecce nunc benedicite Dóminum.\n\nFinita post Psalmos Antiphona, statim sequitur\nER. Hzc dies, quam fecit Dóminus : exsultémus, et laetémur\nin ea,\n\nDeinde Canticum Nunc dimittis.\n\nAd Nunc dimittis Ana. Alleluja, Resurréxit Dóminus, alleluia : sicut dixit vobis, allel&ia, alleluia.\n\nDóminus vobiscum. HN. Et\ncum spíritu tuo,\n\nOrémus. Oratio,\n\nPIRITUM nobis Dómine tue\ncaritátis infunde : ut quos\nsacraméntis Paschálibus satiásti, tua fácias pietáte concórdes. Per Dóminum.\n\nDóminus vobíscum. K. Et\ncum spiritu tuo.\n\nBenedicámus Dómino. Ej. Deo\ngrátias.\n\nData Benedictione, Ana Salve\nRegina. et reliqua more solito\ndicantur, addito suis locis Alleláia. et Completorium terminetur ui pag. I51. notatum est,\n\n1 Idem modus dicendi Completorium servetur usque ad\nSabbatum subsequens exclusive, nisi quod Oratio Spiritum\nnobis, duobus tantum diebus\nsequentibus dicetur.\n\nFERIA SECUNDA.\nTOTUM DUPLEX.\nAD MATUTINUM.\n\nInvitatorium. Surréxit Dóminus vere, * Alleluia.\nEE os\nBDOMADAM PASCHE,\ns E RÉÁÉA\nIN NOCTURNO.\nPsalmus 4.\nUM invocárem exaudivit\nme Deus justítiae mee : *\nin tribulatióne dilatásti mihi.\n\nMiserére mei, * et exáuji\norationem mean.\n\nFílii hóminum usquequo era.\nvi corde? * ut quid dilíeitis\nvanitátem, et quaeritis mendácium?\n\nEt scitóte quóniam mirificávit Dóminus sanctum suum ;*\nDóminus exáudiet me cum\nclamávera ad eum.\n\nIrascímini, et nolite peccáre : * quæ dicitis in córdibus\nvestris, in cubilibus vestris\ncompungimini.\n\nSacrificáte sacrificium  justitiæ, * et speráte in Dómino :*\nmulti dicunt : Quis osténdit\nnobis bona?\n\nSignátum est super nos lu\nmen vultus tui Dómine : * dedísti lætítiam in corde meo.\n\nA fructu fruménti, vini, et\nólei sui * multiplicáti sunt.\n\nIn pace in idípsum * dór\nmiam, et requiéscam :—\n\nuóniam tu Dómine singu\nláriter in spe * constituisti me.\nPsalmus 5.\nERPA mea áuribus pércipe\nDómine, * intéllige clamorem meum.\n\nInténde voci oratiónis mez,*\nrex meus et Deus meus.\n\nQuóniam ad te orábo :\nDómine mane exáudies vocem\nmeam. ,\n\nMane astábo tibi et vidé\nbo : * quóniam non Deus vc\nlens iniquitátem tu es.\n\nNeque habitábit juxta te ma\nlígnus : * neque permanébunt\ninjusti ante óculos tuos.\n\n*",
+ "chars": 2289,
+ "word_count": 381,
+ "mean_conf": 85.63,
+ "weak_pct": 13.39,
+ "weak_words": [
+  [
+   59.6,
+   "—"
+  ],
+  [
+   14.8,
+   "allelüia,"
+  ],
+  [
+   17.5,
+   "alleluia,"
+  ],
+  [
+   6.1,
+   "allelüia."
+  ],
+  [
+   33.0,
+   "mittis."
+  ],
+  [
+   54.9,
+   "lüja,"
+  ],
+  [
+   0.0,
+   "l&ia,"
+  ],
+  [
+   36.8,
+   "HN."
+  ],
+  [
+   45.3,
+   "tue"
+  ],
+  [
+   43.0,
+   "pietáte"
+  ],
+  [
+   13.9,
+   "K."
+  ],
+  [
+   54.9,
+   "Ej."
+  ],
+  [
+   0.0,
+   "Ana"
+  ],
+  [
+   0.0,
+   "Salve"
+  ],
+  [
+   50.4,
+   "láia."
+  ],
+  [
+   48.7,
+   "1"
+  ],
+  [
+   15.0,
+   "Spiritum"
+  ],
+  [
+   47.2,
+   "EE"
+  ],
+  [
+   29.2,
+   "os"
+  ],
+  [
+   37.8,
+   "PASCHE,"
+  ],
+  [
+   0.0,
+   "E"
+  ],
+  [
+   0.0,
+   "RÉÁÉA"
+  ],
+  [
+   52.7,
+   "justítiae"
+  ],
+  [
+   49.3,
+   "mee"
+  ],
+  [
+   63.3,
+   "exáuji"
+  ],
+  [
+   34.0,
+   "orationem"
+  ],
+  [
+   65.1,
+   "mean."
+  ],
+  [
+   55.0,
+   "üsquequo"
+  ],
+  [
+   56.7,
+   "era."
+  ],
+  [
+   35.7,
+   "dilíeitis"
+  ],
+  [
+   20.7,
+   "quaeritis"
+  ],
+  [
+   47.9,
+   "mirificá-"
+  ],
+  [
+   60.4,
+   ";*"
+  ],
+  [
+   54.2,
+   "exáudiet"
+  ],
+  [
+   53.9,
+   "clamávera"
+  ],
+  [
+   6.8,
+   "cubilibus"
+  ],
+  [
+   56.8,
+   " justi-"
+  ],
+  [
+   67.5,
+   "osténdit"
+  ],
+  [
+   60.1,
+   "lu"
+  ],
+  [
+   53.5,
+   "ólei"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.21
+}

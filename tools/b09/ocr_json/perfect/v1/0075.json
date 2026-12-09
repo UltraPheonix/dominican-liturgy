@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 75,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 225.0,
+ "text": "INDEX ALPHABETICUS.\n\nEustachii et Sociorum MM. 1 Oct. .\nExaltatio sanctæ Crucis. l$& Sept. . E\nExspectatio Partus B. Marie V. 18 Dec. .\n\nFabiani PP. et Sebastiani MM. 20 Jan.\n\nFelicis Presbyteri M. 19 Jan. . ;\n\nFelicis et Adaucti MM. 30 Aug.\n\nFelicis, Simplicii et Beatricis MM. 29 9 Jul.\n\nFelicis 'de Valois C. 20 Nov.\n\nFrancisce Romanæ Vid. 9 Mart.\n\nFrancisci ab Assisio C. P. N. 4 Oct. \"\n\nFrancisci Caracciolo C. 5 Jun. Temp. Pasch.\nPost Trin.\n\nFrancisci a Paula C. 2 April. .\n\nFrancisci de Possadas C. O. P. ?0 Sep t.\n\nFrancisci Salesii E. C. Eccl. Doct. 29 Tan\n\nFrancisci Xaverii C. 3 Dec. .\n\nGabrielis Archangeli 24 Mart. [n Quadragesima\n\"Temp. Pasch.\n\nGeorgii M. 23 April. .\n\nGermani Autissiodorensis E. C. 31 Jul.\n\nGervasii et Protasii MM.19 Jun. .\n\nGordiani et Epimachi MM. 10 Maii. Temp. Pasch.\nPost Trin.\n\nGorgonii M. 9 Sept. :\n\nGregorii Decimi PP. C.l6Febr. .\n\nGregorii Magni PP. C. Eccl. Doct. 1» Mart. .\n\nGregorii Nazianzeni E. C. et Eccl. D. 9 Maii. Temp.\n\nPost ']\n\nGregorii Edw i E. C. 17 Nov. :\n\nGualz E. C\n\nGuillelmi O. 9. P SS See O. p.29 ) Maii. Temp,\n\nGundisalvi C. O. P. 10 Jan.\n\nHenrici Imperatoris C. 15 Jul.\n\nHenrici Susonis C. O. P. 2 Mart.\n\nHermenegildi Regis M. l5 April. In Quadrag. vel\nPost Trin.\n\nHieronymi Presbyteri C. 1r Doct. 30 Sept. .\n\nHieronymi ZErmiliani C. 21 Jul\n\nHieronymi Hermosilla, Valentini et Soc. MN. ó. P.\n\nHilarii E. C. Eccl. Doct. 14 Jan.\n\nHilarionis Abbatis 22. Oct. .\n\nHippolyti et Sociorum MM. 13 Aug. *,\n\nHyacinthi C. O. P. J6Aug.  . :\n\nIgnatii E. M. 1 Febr.\n\nlgnatii Delgado, Dominici Henares. 'EE. 0. P. et\nrum MM. 11 Jul. .\n\nIgnatii a Loyola C. 31 Jul.\n\nImeldz V. O. P. 16 Sept.\n\nInnocentii Quinti PP. C. O. P. Es Jun.\n\nInnocentium MM. 28 Dec. .\n\nPRAD, —d\nxix.\n\nPARTE PAGINA\n\nII\no 833\n. Rh 831\nnu 631\nHi 990\nn B8»\n\n. a 515\n\nn 634\nHu 533\n\nn 4540\n\n. nl \"65\n\n.Pasch r | 1llàl\nl'rin. II 453\n\nPasc. J 1190\n\nrin. . I 502\n\n: Jh. 805\n\n$ » dl 395\n\n: hi 824\n\n.6Nov. Hn 950\n\nHi 699\n\nSocio-\n\n: II *j89",
+ "chars": 1947,
+ "word_count": 452,
+ "mean_conf": 84.18,
+ "weak_pct": 17.26,
+ "weak_words": [
+  [
+   10.9,
+   "l$&"
+  ],
+  [
+   40.0,
+   "."
+  ],
+  [
+   39.3,
+   "E"
+  ],
+  [
+   46.1,
+   "Marie"
+  ],
+  [
+   51.2,
+   "\""
+  ],
+  [
+   58.5,
+   "Trin."
+  ],
+  [
+   60.6,
+   "29"
+  ],
+  [
+   43.1,
+   "3"
+  ],
+  [
+   43.1,
+   "Dec."
+  ],
+  [
+   39.4,
+   "Quadragesima"
+  ],
+  [
+   0.0,
+   "\"Temp."
+  ],
+  [
+   47.0,
+   "MM.19"
+  ],
+  [
+   47.0,
+   "Jun."
+  ],
+  [
+   59.8,
+   "C.l6Febr."
+  ],
+  [
+   69.0,
+   "']"
+  ],
+  [
+   50.4,
+   "Edw"
+  ],
+  [
+   50.7,
+   "i"
+  ],
+  [
+   52.9,
+   ":"
+  ],
+  [
+   64.2,
+   "Gualz"
+  ],
+  [
+   50.8,
+   "P"
+  ],
+  [
+   0.0,
+   "See"
+  ],
+  [
+   31.8,
+   "p.29"
+  ],
+  [
+   38.4,
+   "Temp,"
+  ],
+  [
+   55.7,
+   "l5"
+  ],
+  [
+   18.0,
+   "1r"
+  ],
+  [
+   52.6,
+   "ZErmiliani"
+  ],
+  [
+   61.8,
+   "MN."
+  ],
+  [
+   69.2,
+   "ó."
+  ],
+  [
+   29.1,
+   "*,"
+  ],
+  [
+   22.1,
+   "J6Aug."
+  ],
+  [
+   22.1,
+   " ."
+  ],
+  [
+   0.0,
+   ":"
+  ],
+  [
+   57.8,
+   "0."
+  ],
+  [
+   22.1,
+   "Es"
+  ],
+  [
+   48.2,
+   "PRAD,"
+  ],
+  [
+   17.7,
+   "xix."
+  ],
+  [
+   69.0,
+   "73"
+  ],
+  [
+   47.1,
+   "A5"
+  ],
+  [
+   0.0,
+   "o"
+  ],
+  [
+   51.3,
+   "Rh"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.87
+}

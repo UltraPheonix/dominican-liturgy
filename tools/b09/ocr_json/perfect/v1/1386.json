@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1386,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "8o* COMMUNE UN\n\nAdhuc doctrínam quasi prophetíam effundam, et relínquam illam quaréntibus sapiéntiam,et non désinam in progénies illórum usque in aevum\nsanctum. Vidéte quóniam non\nsoli mihi laborávi, sed ómnibus\nexquiréntibus vcritátem.\n\nIN II. NOCTURNO.\n\nEx libro Morálium sancti\nGregórii Papae.\n\nLectio iv. — (Lib. 9. cap. 6.,\nUi post Oríonas Hyadum\nnómine, nisi Doctóres sán-\n\nctae Ecclesiæ designántur? Qui\nsubductis Martyribus eo jam\ntémpore ad mundi notítiam\nvenérunt, quo fides clárius elucet : et représsa infidelitátis\nhieme, áltius per corda fidélium sol veritátis calet. Qui\nremóta tempestáte persecutiónis, explétis longis nóctibus\ninfidelitátis, tunc sanctæ Ecclésie orti sunt, cum ei jam\nper credulitátis vernum lucídior annus aperitur.\n\nLectio v. (Cap. 8.)\n\nNE immérito Doctóres san-\n\ncti Hyadum nuncupatió.\nne signántur. Greco quippe\nelóquio hyetos pluvia vocátur,\net Hyades nomen a pluviis accepérunt : quia ortæ proculdubio imbres ferunt. Bene ergo\nHyadum appellatióne expréssi\nsunt, qui ad statum universális Ecclesiæ, quasi in cæli fáciem deduucti, super aréntem\nterram humáni péctoris sancte prædicatiónis imbres fudérunt. Si enim prædicatiónis\nsermo pluvia non esset, Móyses mínime dixísset : ExspeCtétur sicut pluvia elóquium\nmeum : et nequáquam per\nIsaíam Véritas diceret : Man-\n\nIUS DOCTORI*.\n\n—\n\n,dábo nubibus meis, ne pluant\nsupeream imbrem : atque hoc\nquod paulo ante protulimus -\nQuamobrem prohibitæ sug\n\nstellae pluviárum.\nLectio vj.\n\nD' ergo Hyades cum pli.\n\nviis véniunt, ad cæli Spátia altióra sol ducitur : quia\napparénte Doctórum sciéntia,\ndum mens nostra imbre pra:\ndicatiónis infunditur, fídei ca.\nlor augétur. Et períusa terra\nad fructum próficit, cum lumen\naetheris ignéscit : quia ubérius\nfrugem boni óperis réddimus,\ndum per sacre eruditiónis\nflammam in corde clárius ardémus. Dumque per eos diébus síngulis magis magísque\nsciéntia cæléstis osténditur,\nquasi intérni nobis luminis\nvernum tempus aperitur : ut\nnovus sol nostris méntibus rutilet, et eórum verbis nobis cógnitus, seípso quotídie clárior\nmicet. Urgénte étenim mundi\nfine, supérna sciéntia próficit,\net lárgius cum témpore excréscit.\n\nIN III. NOCTURNO.\nLéctio sancti Evangélii\nsecundum Matthaeum.\n\nLectio vij. Cap. 5.\nE illo témpore : Dixit Jesus\ndiscípulis suis : Vos estis sal\nterræ. Quod si sal evanduerit,\nin quo saliétur? Et réliqua.\nHomilía sancti Joánnis\nChrysóstomi.\n(Hom. 15. in Matth, sub med.)\n. A TTENDITE quid díxerit, Vos\nA estis sal terræ : per quod\nosténdit quam necessário ista\npracípiat. Non enim de vestra,\ninquit, tantámmodo vita, sed\nde univérso orbe vobis rátio",
+ "chars": 2586,
+ "word_count": 414,
+ "mean_conf": 88.9,
+ "weak_pct": 6.52,
+ "weak_words": [
+  [
+   52.4,
+   "8o*"
+  ],
+  [
+   67.6,
+   "quaréntibus"
+  ],
+  [
+   25.2,
+   "aevum"
+  ],
+  [
+   42.6,
+   "—"
+  ],
+  [
+   23.0,
+   "ctae"
+  ],
+  [
+   0.0,
+   "clésie"
+  ],
+  [
+   12.2,
+   "aperitur."
+  ],
+  [
+   20.5,
+   "NE"
+  ],
+  [
+   38.9,
+   "Ecclésize,"
+  ],
+  [
+   54.0,
+   "deduücti,"
+  ],
+  [
+   58.3,
+   "terram"
+  ],
+  [
+   0.0,
+   "cte"
+  ],
+  [
+   33.1,
+   "——"
+  ],
+  [
+   39.7,
+   "DOCTORI*."
+  ],
+  [
+   49.9,
+   ",dábo"
+  ],
+  [
+   30.9,
+   "pli."
+  ],
+  [
+   68.8,
+   "quia"
+  ],
+  [
+   0.0,
+   "pra:"
+  ],
+  [
+   36.8,
+   "aetheris"
+  ],
+  [
+   61.4,
+   "per"
+  ],
+  [
+   0.0,
+   "sacre"
+  ],
+  [
+   22.0,
+   "dié-"
+  ],
+  [
+   58.4,
+   "magísque"
+  ],
+  [
+   47.4,
+   "E"
+  ],
+  [
+   69.5,
+   "evandüerit,"
+  ],
+  [
+   32.3,
+   "|."
+  ],
+  [
+   32.3,
+   "A"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.41
+}

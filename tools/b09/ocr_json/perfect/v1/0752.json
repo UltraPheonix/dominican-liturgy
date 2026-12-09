@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 752,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "666 FERIA VI. POST ]\n\nMagna est enim velut mare\ncontritio tua : quis medébitur\ntui? Fecit Dóminus quæ cogitávit, complévit sermónem\nsuum, quem præcéperat a diébus antiquis : destruxit, et non\npepércit, et laetificávit super\nte Inimícum, et exaltávit cornu\nhóstium tuórum. Deduc quasi\ntorréntem lácrimas per diem,\net noctem : non des réquiem\ntibi, neque táceat pupilla óculi\ntui,\n\nE. ijj Vox in excélso audita\nest lamentatiónis, luctus, et\nfletus Rachel plorántis fílios.\nsuos, * Et noléntis consolári\nsuper eis, Quia non sunt.\nV. Quiéscat vox tua a plorátu,\net óculi tui a lácrimis : quia\nest merces óperi tuo. — Et noléntis consolári, Glória. Quia\nnon sunt.\n\nIN II. NOCTURNO.\nPsalmus 37.\nDomine ne in furóre tuo\nárguas me, * neque in ira\ntua corripias me.\n\nQuóniam sagiíttae tuæ infíxæ\nsunt mihi : * et confirmásti super mé manum tuam.\n\nNon est sánitas in carne mea\na fácie iræ tuæ : * non est pax\nóssibus meis a fácie peccató- |.\nrum meórum,\n\nQuóniam iniquitátes meæ supergréssæ sunt caput meum : * |,\n*t sicut onus grave gravátæ\nsunt super me,\n\nPutruérunt et corruptae sunt\ncicatrices meæ, * a fácie insi-\n\npiéntize meæ.\n\nMiser factus sum, et curváLus sum usque in finem : *|;\nteta die contristátus ingredicbar.\n\nQuóniam lumbi mei impléti\nDOM. IN PASSIONE,\n\n: [sunt illusiónibus : * et non eq\n'|sánitas in carne mea,\n\n.| Afflictus sum, et humiliátug\nsum nimis : * rugiébam a gémitu cordis mei. í\nDómine, ante te omne desi.\ndérium meum : * et gémitus\nmeus a te non est abscónditus,\n\nCor meum conturbátum est,\ndereliquit me virtus mea : *et\nlumen oculórum meórum, et\nipsum non est mecum.\n\nAmíci mei, et próximi mei *\nadvérsum me appropinquavérunt, et stetérunt.\n\nEt qui juxta me erant, de\nlonge stetérunt : * et vim fa.\nciébant qui quærébant ánimam meam,\n\nEtquiinquirébant mala mihi,\nlocuti sunt vanitátes : * et do.\nlos tota die meditabántur.\n\nEgo autem tamquam surdus\nnon audiébam : * et sicut mutus non apériens os suum.\n\nEt factus sum sicut homo non\nAudiens : * et non habens in\nore suo redargutiónes.\n\nQuóniam in te Dómine sperávi : * tuexáudies me Dómine\nDeus meus,\n\nQuia dixi : Nequándo super-\n£áudeant mihi inimíci mei: * et\ndum commovéntur pedes mei,\nsuper me magna locuti sunt.\n\nQuóniam ego in flagélla paratus sum : * et dolor meus in\nconspéctu meo semper.\n\nQuóniam iniquitátem meam\nannuntiábo : *et cogitábo pro\npeccáto meo.\n\nInimíci autem mei vivunt, et\nconfirmáti sunt super me : *et\nmultiplicáti sunt qui odérunt\nme inique.\n\nQui retríbuunt mala pro bo115, detrahébant mihi : * quó-\n\"fam sequébar bonitàtem. d\n\n—o—",
+ "chars": 2529,
+ "word_count": 463,
+ "mean_conf": 89.11,
+ "weak_pct": 7.99,
+ "weak_words": [
+  [
+   43.3,
+   "quz"
+  ],
+  [
+   6.2,
+   "laetificávit"
+  ],
+  [
+   66.6,
+   ":"
+  ],
+  [
+   18.2,
+   "pupilla"
+  ],
+  [
+   55.1,
+   "E."
+  ],
+  [
+   60.9,
+   "fílios."
+  ],
+  [
+   69.0,
+   "quia"
+  ],
+  [
+   69.3,
+   "infíxze"
+  ],
+  [
+   62.4,
+   ":"
+  ],
+  [
+   62.4,
+   "*"
+  ],
+  [
+   48.5,
+   "iniquitátes"
+  ],
+  [
+   56.9,
+   "pergréssze"
+  ],
+  [
+   69.6,
+   ":"
+  ],
+  [
+   69.6,
+   "*"
+  ],
+  [
+   54.8,
+   "sicut"
+  ],
+  [
+   48.2,
+   "corrüptae"
+  ],
+  [
+   52.9,
+   "piéntize"
+  ],
+  [
+   50.0,
+   "meze."
+  ],
+  [
+   61.0,
+   "Lus"
+  ],
+  [
+   46.1,
+   ":"
+  ],
+  [
+   65.3,
+   "[sunt"
+  ],
+  [
+   55.4,
+   "eq"
+  ],
+  [
+   66.1,
+   "'|sánitas"
+  ],
+  [
+   50.2,
+   "humiliátug"
+  ],
+  [
+   14.8,
+   "í"
+  ],
+  [
+   50.1,
+   "Dómine,"
+  ],
+  [
+   28.8,
+   "gémitus"
+  ],
+  [
+   55.6,
+   "est,"
+  ],
+  [
+   26.7,
+   "dereliquit"
+  ],
+  [
+   60.0,
+   "stetérunt."
+  ],
+  [
+   42.6,
+   "quzrébant"
+  ],
+  [
+   11.8,
+   "inique."
+  ],
+  [
+   22.1,
+   "115,"
+  ],
+  [
+   56.9,
+   "\"fam"
+  ],
+  [
+   14.7,
+   "bonitàtem."
+  ],
+  [
+   62.8,
+   "d"
+  ],
+  [
+   35.3,
+   "—o—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1311,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "IN FESTIS E. M,\n\ne — ÁÓ \" $3 i\nvestiméntis tuis, a dómibus\neburneis : * ex quibus delectavérunt te fíliae regum in honóre\ntuo. , , zs\n\nAstitit regína a dextris tuis in\nvestitu deauráto : * circumdata varietáte.\n\nAudi filia, et vide, et inclina\naurem tuam : * et oblivíscere\npópulum tuum, et domum patris tui.\n\nEt concupiscet rex decórem ,\ntuum : * quóniam ipse est Dóminus Deus tuus, et adorábunt\neum.\n\nEt filiae Tyri in munéribus *\nvultum tuum deprecabuntur :\nomnes divites plebis.\n\nOmnis glória ejus filiae regis\nab intus, * in fimbriis áureis\ncirrumamícta varietátibus.\n\nAdducéntur regi virgines,\npost eam : * próxime ejus\nafferéntur tibi.\n\nAfferéntur in laetítia et exsultatióne : * adducéntur in templum regis.\n\nPro pátribus tuis nati sunt\ntibi filii : * constítues eos prín-\n«apes super omnem terram.\n, Mémores erunt. nóminis tui *\nin omni generatióne et generatiónem.\n\nProptérea pópuli confitebuntur tibi in ætérnum : * et in\nseculum sæculi.\n\nAna. Emissiónes tuæ, paradiSus malórum punicórum cum\n\npomórum fructibus.\n4\n\nPsalmus 45. I\n\nDs noster rcfugium, et,\n^, Virtus : * adjutor in tribulatiónibus, quæ invenérunt nos ,\n\nnimis,\n\nProptérea non  timébimus\ndum turbábitur terra :*ettransferéntur montes in cor maris.\nARLE VIRGINIS. g*\n\nSonuérunt, et turbátæ sunt\naque eórum : * conturbáti\nsunt montes in fortitudine\nejus.\n\nFluminis ímpetus lætíficat\ncivitatem Dei : * sanctificávit\ntabernáculum suum Altíssimus.\n\nDeus in médio ejus, non commovébitur : * adjuvábit eam\nDeus mane diluculo.\n\n, Conturbátæ sunt gentes, et\ninclináta sunt regna : * dedit\nvocem suam, mota estterra.\n\nDóminus  virtutum — nobíscum : * suscéptor noster Deus\nJacob.\n\n, Venite, et vidéte ópera Dómini, * quie pósuit prodigia\nsuper terram :* áuferens bella\n\nusque ad finem terrae.\n\n; Arcum cónteret, et confringet arma : * etscuta comburet\nigni :\n\nVacáte, et vidéte quóniam\nego sum Deus : * exaltábor in\n\n! géntibus, et exaltábor in terra.\n\nDóminusvirtutum nobiscum:*\nsuscéptor noster Deus Jacob.\n\nAna. Fons hortórum, puteus\naquárum vivéntium,quæ fluunt\nimpetu de Líbano.\n\nPsalmus 86.\nF UNDAMENTA ejus in mónti-\nbus sanctis : * diligit Dóminus portas Sion super ómnia tabernácula Jacob.\nGloriósa dicta sunt de te, *\ncivitas Dei.\nMemor ero Rahab, et Baby-\n.lónis * sciéntium mc.\nEcce alienigenæ et Tyrus, et\n! pópulus /Ethíopum, * hi fuérunt illic. ;\nNumquid Sion dicet: Homo,*\net homo natus est 1n ea :*et\nipse fundávit eam Altissimus?",
+ "chars": 2411,
+ "word_count": 420,
+ "mean_conf": 88.45,
+ "weak_pct": 8.1,
+ "weak_words": [
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   2.3,
+   "ÁÓ"
+  ],
+  [
+   33.3,
+   "$3"
+  ],
+  [
+   5.0,
+   "i"
+  ],
+  [
+   51.1,
+   ","
+  ],
+  [
+   33.6,
+   "zs"
+  ],
+  [
+   56.7,
+   "decórem"
+  ],
+  [
+   56.7,
+   ","
+  ],
+  [
+   62.9,
+   "adorábunt"
+  ],
+  [
+   28.2,
+   "filiae"
+  ],
+  [
+   68.0,
+   "virgines,"
+  ],
+  [
+   32.2,
+   "próxime"
+  ],
+  [
+   57.4,
+   "constítues"
+  ],
+  [
+   27.6,
+   "«apes"
+  ],
+  [
+   51.6,
+   "terram."
+  ],
+  [
+   68.2,
+   "seculum"
+  ],
+  [
+   63.3,
+   "Ana."
+  ],
+  [
+   68.7,
+   "Sus"
+  ],
+  [
+   50.8,
+   "4"
+  ],
+  [
+   55.6,
+   "I"
+  ],
+  [
+   36.9,
+   "Ds"
+  ],
+  [
+   36.1,
+   "^,"
+  ],
+  [
+   66.2,
+   "terra"
+  ],
+  [
+   27.8,
+   ":*ettrans-"
+  ],
+  [
+   61.8,
+   "ARLE"
+  ],
+  [
+   50.8,
+   "adjuvábit"
+  ],
+  [
+   38.3,
+   ","
+  ],
+  [
+   60.8,
+   "—"
+  ],
+  [
+   57.6,
+   ","
+  ],
+  [
+   66.8,
+   "quie"
+  ],
+  [
+   63.2,
+   "combüret"
+  ],
+  [
+   60.4,
+   "|"
+  ],
+  [
+   52.7,
+   ".lónis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

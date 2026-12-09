@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1171,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "DIE XIV. APRILIS. B\n\n—— . Po í|\nhábitum sanct! Dominici suscépit. Margarítæ corpus, dum\naromátibus condítur, ex incíso\nlátere instar bálsami vim tantam odoriferi liquóris effudit,\nut complures inde implétæ\nfuerint ampullee, quarum áliquot in hodiérnum diem conservántur. wr\n\nLectio vj.\n\nNNO millésimo quingentéAno octogésimo octávo,\napérto támulo, corpus Margarite integérrimum  undcquáque, ac si tunc recénter\nsepultum fuisset, mirificáque\nsuaveoléntia fragrans invéntum est. Itaque Prior loci, obténta Superiórum licéntia, illud\nnovis indutum véstibus, assisténte gubernatóre civitátis,\ncollégio ecclésiae cathedrális,\nmagistrátu ac populóso multitudinis confluxu, tránstulit in\nlocum honorificentiórem. Exinde crebrescéntibus  dénuo\nmiráculis, Tifernátes erga Tuteláàrem suam studio gratitudinis accénsi, tria Ordinis\nPredicatórum comítia generália adiérunt, eníxe flagitántes ut de beata Margarita in\nalbum Vírginum beatárum solémniter adscribénda supplici\napud Apostólicam Sedem inSntia tractarétur. Tandem\nAltíssimo disponénte, Paulus\nQuintus Póntifex Máximus,\ndie déci ma nona Octóbris,anno\nSalutis millésimo sexcentésimo nono, tot supplicum préGbus ánnuens, indulsit quod\nbeátæ Margarita festivitas\napud Tifernátes quotánnis cum\nflicio et Missa de Commáuni\nWginis rite peragátur. Quam\nBràtiam deinde Clemens Déci-\n\nmus Póntifex Máximus, sup-\n\nplicánte Magístro Ordinis, ad\nunivérsam sancti Patris Dominici Religiónem cleménter exténdit.\n\nIN III. NOCTURNO.\n\nHomilia in Evangelium Símile erit regnum caelótum decem virginibus. de Communi\nunius Virginis non Martyris,\npag. 100*.\n\nEMPORE PASCHALI, Lectio\n\nprima De virgínibus., secunda vero et tertia erunt\nquarta et quinta de suprapositis signatæ *.\n\nDIE XIV. APRILIS.\n\nB. PETRI GONZALEZ\nCONF. ORD. PR/ED.\nDUPLEX. Oratio.\n\nDeus, qui in maris periculis\n\nconstitutis beáti Petri\nopem singulárem Oosténdis :\nejus nobis intercessióne concéde ut in hujus vitæ procéllis\ntue grátiæ lumen semper affugeat, quo ætérne salutis\nportuminvenire valeámus.Per.\n\nIN I. NOCTURNO.\nLectiones Beátus vir. de Communi unius Confessoris non\nPontificis, pag. 81*.\n\nIN II. NOCTURNO.\nLectio iv. *\nETRUS González, sanctus\nTelmus vulgo appellátus,\nFromestzee in Hispánia apud\nPaléntiam piis ac nobilibus\nparéntibus ortus est. Adoléscens, sub Episcopi Palentíni avunculi sui cura, ingénuis ártibus et philosophíæ\nóperam dedit, ingénio ad\npraclára quaeque aptissimo.",
+ "chars": 2392,
+ "word_count": 353,
+ "mean_conf": 86.26,
+ "weak_pct": 12.75,
+ "weak_words": [
+  [
+   49.7,
+   "——"
+  ],
+  [
+   52.0,
+   "."
+  ],
+  [
+   15.3,
+   "Po"
+  ],
+  [
+   0.0,
+   "í|"
+  ],
+  [
+   56.3,
+   "Dominici"
+  ],
+  [
+   56.3,
+   "sus-"
+  ],
+  [
+   50.2,
+   "ampüllee,"
+  ],
+  [
+   61.7,
+   "wr"
+  ],
+  [
+   52.6,
+   "vj."
+  ],
+  [
+   50.5,
+   "Ano"
+  ],
+  [
+   29.1,
+   "támulo,"
+  ],
+  [
+   14.3,
+   "garite"
+  ],
+  [
+   25.8,
+   "integérrimum"
+  ],
+  [
+   25.8,
+   " undc-"
+  ],
+  [
+   57.8,
+   "quáque,"
+  ],
+  [
+   45.5,
+   "fuisset,"
+  ],
+  [
+   39.0,
+   "ecclésiae"
+  ],
+  [
+   50.2,
+   "inde"
+  ],
+  [
+   40.7,
+   " dénuo"
+  ],
+  [
+   28.4,
+   "teláàrem"
+  ],
+  [
+   63.8,
+   "Sntia"
+  ],
+  [
+   57.4,
+   "Quintus"
+  ],
+  [
+   53.1,
+   "Salütis"
+  ],
+  [
+   0.0,
+   "beátze"
+  ],
+  [
+   13.9,
+   "Margarita"
+  ],
+  [
+   23.6,
+   "festivitas"
+  ],
+  [
+   52.6,
+   "apud"
+  ],
+  [
+   52.6,
+   "Tifernátes"
+  ],
+  [
+   45.9,
+   "Bràtiam"
+  ],
+  [
+   7.9,
+   "deinde"
+  ],
+  [
+   57.9,
+   "Magístro"
+  ],
+  [
+   63.3,
+   "virginibus."
+  ],
+  [
+   57.1,
+   "virgínibus.,"
+  ],
+  [
+   64.2,
+   "*."
+  ],
+  [
+   67.2,
+   "Petri"
+  ],
+  [
+   22.7,
+   "Oosténdis"
+  ],
+  [
+   63.4,
+   "tue"
+  ],
+  [
+   47.5,
+   "grátize"
+  ],
+  [
+   58.9,
+   "fügeat,"
+  ],
+  [
+   37.7,
+   "zetérne"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.3
+}

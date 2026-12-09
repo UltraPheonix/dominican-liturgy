@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 1214,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "100* COMMUNE UNIUS VIR\n\nLectio vj.\n\nROFECCrO  habébuut | ma-\n\ngnum áliquid praeter céteros in illa commuuni immortalitáte, qui habent áliquid jam\nnon carnis in carne. Cum enim\ndixisset Dóminus de spadónibus, Dabo eis in domo mea\nlocum nominátum multo meliórem quam filiórum atque\nfiliárum : continuo subjécit ;\n\nNomen :;etérmnum dabo eis;\nquod utique glóriam quamdam própriam excellentémque\nsignificat.\n\nH. vj Afferéntur regi virgi-.\nnes post eam : próxima ejus\nafferéntur tibi * In laetitia et\nexsultatióne. Y. Prudéntes virgines aptate lámpades vestras :\necce sponsus venit, exite óbviam ei, — In lætítia. Glória.\n[n laetitia.\n\nIN III. NOCTURNO.\nLéctio sancti Evangélii\nsecundum Matthaeum.\n\nLectio vij. Cap. 25.\nI illo témpore : Dixit Jesus\ndiscipulis suis parábolam\nhanc : Simile erit regnum cælórum decem virgínibus : quæ\naccipiénteslámpades suas exiérunt óbviam sponso, et sponsae, Et réliqua.\nHomilía sancti Gregórii Papæ.\n(Homilia 12, in Evang.)\njJ*PE vos, fratres carissimi,\nadmóneo prava ópera fágere, mundi hujus inquinaménta devitáre : sed hodiérna\nsancti Evangélii lectióne compéllor dícere, uL el bona, quæ\nagitis, cum magna cautéla teneátis; ne per hoc, quod a vobis rectum géritur, favor, aut\ngrátia humána requirátur :\n*— M\n'GINIS NON. MAKTYRIS.\n\nappetitus laudis subrépat, et\nquod foris osténditur, intus a\nmercéde vacuétur,\n\nR. vij. Audívi vocem de celo\nveniéntem : Veníte omnes vírgines sapientíssimæ, * Oleum\nrecóndite in vasis vestris, dum\nsponsus advénerit. Y. Média\nnocte clamor factus est : Ecce\nsponsus venit. — Oleum re.\ncóndite.\n\nLectio viij.\n\nCCE enim Redemptóris voce\n\ndecem virgines, et omnes\ndicuntur vírgines, et tamen\nintra beatitudinis jánuam non\nomnes recéptæ sunt : quia eárum quaedam, dum de virginitàte sua glóriam foris éxpetunt, in vasis suis óleum habére noluérunt. Sed sciéndum\nnobis est, quod sæpe in sacro\nelóquio regnum caelórum prazséntis témporis Ecclésia dicitur : quæ quia ex utróque sexu\nfidélium colligitur, decem virgínibus símilis esse denuntiàtur. In qua quia mali cum benis, et réprobi cum eléctis commísti sunt, recte similis virginibus prudéntibus et fátuis\nesse perhibétur.\n\nHE. viij Veni elécta mea, et\nponam in te thronum meum :\n* Quia concupivit rex spéciem\n\ntuam. Y, Spécie tua et pulchri-\ntudine tua inténde, próspere\nprocéde, et regna. — Quia.\n\nLectio ix.\n\nUNT namque plerique continéntes, qui ab exterióri se\nappetitu custódiunt, et spe ad\ninterióra rapiuntur; carnem\nmácerant, et toto desidério ad\nsupérnam pátriam anhélant :\nætérna præmia éxpetunt, pro\nlabóribus suis recípere huma-\n\n—",
+ "chars": 2552,
+ "word_count": 424,
+ "mean_conf": 88.13,
+ "weak_pct": 8.73,
+ "weak_words": [
+  [
+   22.1,
+   "100*"
+  ],
+  [
+   0.0,
+   "ROFECCrO"
+  ],
+  [
+   50.5,
+   "|"
+  ],
+  [
+   50.5,
+   "ma-"
+  ],
+  [
+   33.7,
+   "carnis"
+  ],
+  [
+   67.1,
+   ";"
+  ],
+  [
+   55.4,
+   ":;etérmnum"
+  ],
+  [
+   0.0,
+   "virgi-."
+  ],
+  [
+   22.3,
+   "próxima"
+  ],
+  [
+   39.0,
+   "laetitia"
+  ],
+  [
+   44.6,
+   "aptate"
+  ],
+  [
+   60.6,
+   "ób-"
+  ],
+  [
+   51.4,
+   "leetítia."
+  ],
+  [
+   40.6,
+   "laetitia."
+  ],
+  [
+   46.8,
+   "Matthaeum."
+  ],
+  [
+   68.5,
+   "Simile"
+  ],
+  [
+   66.4,
+   "sae,"
+  ],
+  [
+   25.1,
+   "jJ€PE"
+  ],
+  [
+   27.9,
+   "carissimi,"
+  ],
+  [
+   48.5,
+   "fá-"
+  ],
+  [
+   47.1,
+   "Evangélii"
+  ],
+  [
+   57.3,
+   "aut"
+  ],
+  [
+   0.0,
+   "€—"
+  ],
+  [
+   0.0,
+   "M"
+  ],
+  [
+   62.9,
+   "'GINIS"
+  ],
+  [
+   57.3,
+   "NON."
+  ],
+  [
+   51.9,
+   "R."
+  ],
+  [
+   49.2,
+   "celo"
+  ],
+  [
+   64.8,
+   "CCE"
+  ],
+  [
+   55.6,
+   "virgines,"
+  ],
+  [
+   2.8,
+   "caelórum"
+  ],
+  [
+   32.2,
+   "prazs-"
+  ],
+  [
+   66.1,
+   "denuntià-"
+  ],
+  [
+   69.1,
+   "appetitu"
+  ],
+  [
+   25.4,
+   "zetérna"
+  ],
+  [
+   21.1,
+   "huma-"
+  ],
+  [
+   13.6,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 669,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "ORATIGNIS\n\nhe cem -f\n\nDóminus adjutor meus, et\nprotéctor meus : * in ipso sperávit cor meum, et adjutus\nsur.\n\nEt reflóruit caro mea : * et\nex voluntáte mea confitébor ei,\nDóminus  fortitudo — plebis\nsue : * et protéctor salvatiónum Christi sui est.\n\nSalvum fac pópulum tuum\nDómine, * et bénedic hereditáti tuæ : * et rege eos, et extólle illos usque in ætérnum.\nAna. Non impediáris oráre\nsemper, et ne vereáris usque\nad mortem justificári.\n\nPsalmus r41.\n\nOCE mea ad Dóminum clamávi : * voce mea ad Dóminum deprecátus sum :\n\nEffundo in conspéctu ejus|\neratiónem meam, * et tribulatiónem meam ante ipsum pronuntio.\n\nIn deficiéndo ex me spíritum\nmeum, * et tu cognovisti sémitas meas.\n\nIn via hac, qua ambulàbam,*\nabscondérunt láqueum mihi.\n\nConsiderábam ad déxteram,\net vidébam :* et non erat qui\ntognósceret me.\n\nPériit fuga a me, * et non est\nQui requírat ánimam meam.\n\nClamávi ad te Dómine, *\ndixi: Tu es spes mea, pórtio\nmea in terra vivéntium.\nInténde ad deprecatiónem\nmeam : * quia humiliátus sum\nnimis,\n\nLibera me a persequéntibus\nme :* quia confortáti sunt super me,\n\nEduc de custódia ánimam\nmeam ad confiténdum nómini\nlO : * me exspéctant justi,\n\ndonec retribuas mihi.\nQR\n\nAna. Omnia quæcumque petiéritis in oratióne credéntes,\naccipietis,\n\nY. Tristis est ánima mea.\nE. Usque ad mortem.\n\nDe libro Tobiæ,\nLectio j. Cap. I2.\nB ONA Est orátio cum jejunio,\net eleemósyna magis quam\n\nthesáuros auri recóndere\nquóniam eleemósyna a morte\nliberat, et ipsa est, quæ purgat\npeccáta, et facit invenire misericórdiam et vitam ætérnam.\nQui autem fáciunt peccátum,\net iniquitátem, hostes sunt\nánimæ suc, Manifésto ergo\nvobis veritátem,et non abscóndam a vobis occultum sermónem. Quando orábas cum lárimis, et sepeliébas mórtuos,\net derelinquébas | prándium\ntuum, et mórtuos abscondébas\nper diem in domo tua, et nocte sepeliébas eos, ego óbtuli\noratiónem tuam Dómino. Et\nquia accéptus eras Deo, necésse fuit ut tentátio probáret te.\n\nR.. j. In ómnibus grátias ágite :* Sine intermissióne oráte.\ny. Hæc est enim voluntas Dei\nin Christo Jesu in ómnibus\nvobis, — Sine intermissióne\noráte,\n\nDe Epístola beáti Jacóbi\nApóstoli.\nLectio ij. Cap. 5.\nRATE pro Ínvicem ut salvé-\n\nO mini : multum enim valet\ndeprecátio Justi assídua. Elías\nhomo erat símilis nobis passíbilis : et oratióne orávit ut non\nplueret super terram, *t non\npluit annos tres, et menses\nsex. Et rursum Oravit : et\ncœlum — dedit  pluviam, et\nterra dedit fructum suum.",
+ "chars": 2419,
+ "word_count": 431,
+ "mean_conf": 89.55,
+ "weak_pct": 6.03,
+ "weak_words": [
+  [
+   53.9,
+   "ORATIGNIS"
+  ],
+  [
+   43.8,
+   "he"
+  ],
+  [
+   52.8,
+   "cem"
+  ],
+  [
+   0.0,
+   "-f"
+  ],
+  [
+   65.8,
+   ":"
+  ],
+  [
+   62.1,
+   "—"
+  ],
+  [
+   67.0,
+   "tognósceret"
+  ],
+  [
+   31.3,
+   "meam"
+  ],
+  [
+   23.9,
+   "lO"
+  ],
+  [
+   0.0,
+   "QR"
+  ],
+  [
+   5.7,
+   "accipietis,"
+  ],
+  [
+   69.3,
+   "Y."
+  ],
+  [
+   16.6,
+   "Tobize,"
+  ],
+  [
+   32.6,
+   "j."
+  ],
+  [
+   60.9,
+   "Est"
+  ],
+  [
+   43.3,
+   "thesáuros"
+  ],
+  [
+   60.0,
+   "ánimz"
+  ],
+  [
+   64.3,
+   "suc,"
+  ],
+  [
+   0.0,
+   "occultum"
+  ],
+  [
+   44.9,
+   "rimis,"
+  ],
+  [
+   55.2,
+   "|"
+  ],
+  [
+   26.6,
+   "R.."
+  ],
+  [
+   62.8,
+   "Justi"
+  ],
+  [
+   35.7,
+   "Oravit"
+  ],
+  [
+   59.6,
+   "czelum"
+  ],
+  [
+   43.4,
+   " plüviam,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

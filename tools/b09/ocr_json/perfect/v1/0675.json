@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 675,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "etm\nORA'LEONIS\n\nma mea, et vita mea inférno\n\nappropinguávit. — Inclína au-\n\nrem tuam ad precem meam.\nLectio ix.\n\nENIQUE ait : Percutiam.\nD pastórem, et dispergéntur\noves gregis. Tristis erat, quia\nnos párvulos relinquébat. Céterum, quam constánter se\nmorti obtulerit, consequéntia\ndeclárant : | quandóquidem\nquaréntibus occurrit, turbátos\nconfirmávit, trépidos provocávit, proditórem ósculi dignatióne suscépit. Nec illud distat a\nvero, si tristis erat pro persecutóribus suis, quos sciébat\nimmánis sacrilégii pcenas daturos. Et ideo dixit: Transfer\nhunc cálicem a me. Non quia\nDeus, Dei Filius, mortem timébat : sed quia nec malos\npro se perire volébat.\n\nK. ix. In monte Olivéti orávit ad Patrem : Pater, si fieri\npotest, tránseat a me calix\nIste. Spíritus quidem promptus\nest, caro autem infirma : * Fiat\nvoluntas tua. Y, Verumtamen\nnon sicut ego volo, sed sicut tu\nvis. — Fiat volántas tua. Glória, Fiat voluntas tua.\n\nAntec Laudes Y. Christus factus in agonía. Ey. Prolíxius\norábat.\n\nAD LAUDES\n\nET PER HORAS ANTIPHON,KE.\n\nt. Venit Jesus cum discipulis\nSuis in villam, quæ dicitur\nGethsémani, et dixit illis : Sedéte hic, donec vadam illuc et\norem. Psalmus Dóminus reBEnàvit, cum ceteris, pag. 17.\n\n2. Et assumpto Petro et duóbus fíliis Zebedzei, coepit contristári et mæstus esse.\n\n3, Tunc ait illis: Tristis est\nanima mea usque ad mortem:\n\nsustinéte hic, et vigiláte mecum,\n\n4. Et progréssus pusillum,\nprócidit in fáciem suam, orans,\net dicens : Pater mi, si possíbile\nEst, tránseat a me calix iste.\n\n5. Pater mi, si non potest hic\ncalix transíre nisi bibam illum,\nfiat voluntas tua.\n\nCapitulum. Matth. 26.\nY UNT Jesus ad discipulos\n\nsuos, et invénit eos dormiéntes, et dicit Petro : Sic\nnon potuistis una hora vigiláre\nmecum? Vigiláte, et oráte ut\nnon intrétis in tentatiónem.\nHyninus,\nENIT e cælo Mediátor alto,\nQuem sacri dudum cecinére vates :\nParce  maróri  lacrimísque\namáris,\nFilia 5ion.\nATTULIT mortem vetus hor-\n\ntus, unde\n\nCulpa prodivit : novus iste vitam\n\nHortus en affert, ubi nocte\nJesus\n\nPérmanet orans.\nVisDiCEM placat Genitóris\niram : :\nRéprimit forti jaciénda dextra\nFulmina : occurrit scéleri expiándo\nSponte Redémptor.\nSic teret duros láqueos\n: Avérni,\nEt diu clausam reserábit aulam :\nNos ad aetérna révocans beáti\nGáudia regni.\nLaus, honor Patri, genitæque Proli,\nCui datum nomen super omne\nnomen,\nEt Paracléto decus atque virtus\nOmne per aevum. Ámen.",
+ "chars": 2378,
+ "word_count": 408,
+ "mean_conf": 89.03,
+ "weak_pct": 7.6,
+ "weak_words": [
+  [
+   17.0,
+   "etm"
+  ],
+  [
+   37.8,
+   "Percütiam."
+  ],
+  [
+   33.3,
+   "|"
+  ],
+  [
+   33.3,
+   "quandóquidem"
+  ],
+  [
+   51.9,
+   "quaréntibus"
+  ],
+  [
+   66.9,
+   "pcenas"
+  ],
+  [
+   43.5,
+   "K."
+  ],
+  [
+   43.5,
+   "ix."
+  ],
+  [
+   68.2,
+   "infirma"
+  ],
+  [
+   68.2,
+   "Y,"
+  ],
+  [
+   60.4,
+   "ego"
+  ],
+  [
+   52.0,
+   "volántas"
+  ],
+  [
+   46.9,
+   "Antec"
+  ],
+  [
+   62.5,
+   "Prolíxius"
+  ],
+  [
+   0.0,
+   "ANTIPHON,KE."
+  ],
+  [
+   69.8,
+   "quz"
+  ],
+  [
+   12.1,
+   "BEnàvit,"
+  ],
+  [
+   14.6,
+   "pag."
+  ],
+  [
+   19.2,
+   "17."
+  ],
+  [
+   21.5,
+   "3,"
+  ],
+  [
+   55.6,
+   "T"
+  ],
+  [
+   60.3,
+   "T."
+  ],
+  [
+   62.3,
+   "Est,"
+  ],
+  [
+   14.7,
+   "Y"
+  ],
+  [
+   14.7,
+   "UNT"
+  ],
+  [
+   69.8,
+   "czelo"
+  ],
+  [
+   60.3,
+   " maróri"
+  ],
+  [
+   55.7,
+   "VisDiCEM"
+  ],
+  [
+   63.7,
+   "láqueos"
+  ],
+  [
+   38.8,
+   ":"
+  ],
+  [
+   10.7,
+   "Ámen."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

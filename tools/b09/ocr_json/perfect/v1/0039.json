@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 39,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "ANNIVERSARI\n\nDie 25. Ob. V. F. Nicolái Rodílfii Florentini, Quinquagesimiquínti\nMagistri Ordinis.\n\nJUNIO.\n\nDie 7. Ob. V. F. Simónis Lingomiénsis Vigesimiprimi Magistri Orinis.\n\nDie 11. Ob. V. F. Antoníni Bremond Massiliénsis, Sexagesimitértii Magistri Ordinis.\n\nDie 13. Ob. V. F. Joánnis Thome\nde Roccabérti Hispáni, QuinquageSsimioctávi Magistri Ordinis. P.\n\nDie 16. Ob. V. F. Sixti Fabri\nLucénsis, Quinquagésimi Magístri\nOrdinis.\n\nDie 20. Ob. VV. FF. Eliæ Petragoricénsis Tolosáni, Vigesimisecándi Magístri Ordinis : et Baltha-\nsáris de Quinónes 'Toletani, Sexagesimiquinti Magistri Ordinis.\n\nDie 25. Ob. V. F. Leonárdi Man-\n\nsuéti Perusini, Trigesimiprími Magístri Ordinis.\n\nJULIO.\n\nDie 6. Ob. V. F. Joánnis de Fenàário, Quadragesimisecundi Magistri Ordinis.\n\nDie 9. Ob. V. F. Thomas Hyacinthi Cipollétti Asculáni, Septuapésimi Magistri Ordinis.\n\nDie 12. Anniversárium ómnium\n\nsepultórum | in QCometériis nostris. — Novem Lectiones.\n\nDie 14. Ob. V. F. Humbíérti de\nRománis, Quinti Magistri Ordinis.\n\nDie 20. Ob. V. F. Francísci Romzi, Quadragesimiquinti Magistri\nOrdinis.\n\nDie 27. Ob. V. F. Gerárdi de\nAdaumário, Decimiséptimi Magístri\nOrdinis : qui fuit Sancte Románae\nEcclesiæ dinális.\n\nDie 29. Ob. V. F. Bárnabæ Sáxoni de Neápoli, 'Trigesimiquárti Magistri Ordinis.\nIA ET OBITUS. XXXV.\n\nAUGUSTO\n\nDie 1. Ob. V. F. Jóachim Turriáni Véneti, Trigesimiquinti Magistri Ordinis.\n\nDie 3. Ob. V. F. Hippólyti Maríe Beccaris de Monte Regáili,\nQuinqvagesimiprimi Magistri Or-\n\ninis.\n\nDie 4.Ob. V. F. Bartholomæi de\nComátiis Bononiénsis, Trigesimitértii Magistri Ordinis.\n\nDie 7. Ob. V. F. Thomae Firmáni, Vigesimiquárti Magístri Ordinis.\n\nDie 8. Ob. V. F. Hugónis Vaussemáni Galli, Sextidécimi Magistri\nOrdinis.\n\n.,Die 9. Ob. VV. FF. Hervzi\nNatális Britonis, Quartidécimi Magístri Ordinis : et Joánnis Claré\nGalli \"Trigesimiséptimi — Magistri\nOrdinis.\nDie 27. Ob. V. F. Vincéntii Bandélli Lombárdi, Trigesimiséxti Ma-\n gistri Ordinis.\n\nDie 28. Ob. V. F. Albérti Clávari Genuénsis, Décimi Magistri Ordinis.\n\nDie 29.Ob. V. F. Angeli Dominici Ancaráni Faventíni, Septua-\nBesimiprími Magistri Ordinis.\n\n. Die30.Ob. V. F. Augustíni Galamíni, Quinquagesimitertii Magistri Ordinis : qui fuit sanctæ. Románæ Ecclésiæ Cardinális. P.\n\nSEPTEMBRI.\n\nDic 1. Ob. V. F. Berengárii de\nLandóra, 'lertiidécimi ^ Magistri\nOrdinis. P.\n\nDie 5.Anniversárium familiárium\net benefactórum Ordinis nostri.\nNovem Lectiones.\n\nDie 9. Ob. V. F. Thomæ de Vio\nCajetáni, Trigesimioctávi Magistri\nOrdinis : qui fuit Sancte. Románæ\nEcclésiæ Cardinális. P.",
+ "chars": 2514,
+ "word_count": 393,
+ "mean_conf": 88.27,
+ "weak_pct": 8.65,
+ "weak_words": [
+  [
+   0.0,
+   "miénsis"
+  ],
+  [
+   32.4,
+   "V."
+  ],
+  [
+   32.4,
+   "F."
+  ],
+  [
+   39.4,
+   "Thome"
+  ],
+  [
+   59.2,
+   "Ssimioctávi"
+  ],
+  [
+   24.7,
+   "cándi"
+  ],
+  [
+   53.3,
+   "Quinónes"
+  ],
+  [
+   31.5,
+   "'Toletani,"
+  ],
+  [
+   69.9,
+   "Magistri"
+  ],
+  [
+   33.6,
+   "nàário,"
+  ],
+  [
+   47.4,
+   "Thomas"
+  ],
+  [
+   42.1,
+   "Hyacin-"
+  ],
+  [
+   28.4,
+   "Septuapési-"
+  ],
+  [
+   56.6,
+   "|"
+  ],
+  [
+   4.0,
+   "QCometériis"
+  ],
+  [
+   62.0,
+   "Humbíérti"
+  ],
+  [
+   12.7,
+   "Románae"
+  ],
+  [
+   63.9,
+   "Ecclésize"
+  ],
+  [
+   30.4,
+   "Magi-"
+  ],
+  [
+   10.0,
+   "Beccaris"
+  ],
+  [
+   44.4,
+   "Regáili,"
+  ],
+  [
+   28.6,
+   "Quinqvagesimiprimi"
+  ],
+  [
+   69.5,
+   "Thomae"
+  ],
+  [
+   42.4,
+   "\"Trigesimiséptimi"
+  ],
+  [
+   63.4,
+   " gistri"
+  ],
+  [
+   37.2,
+   "Magistri"
+  ],
+  [
+   46.0,
+   "Besimiprími"
+  ],
+  [
+   40.6,
+   "sanctze."
+  ],
+  [
+   29.6,
+   "'lertiidécimi"
+  ],
+  [
+   33.8,
+   "^"
+  ],
+  [
+   14.7,
+   "Die"
+  ],
+  [
+   14.7,
+   "5.Anniversárium"
+  ],
+  [
+   68.0,
+   "benefactórum"
+  ],
+  [
+   45.5,
+   "Thomz"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

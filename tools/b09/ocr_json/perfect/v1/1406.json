@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1406,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "100* COMMUNE UNIUS VIR\n\nLectio v].\n\nROFECTO  habébunt  ma-\n\ngnum áliquid praeter céteros in illa communi immortalitáte, qui habent áliquid jam\nnon carnis in carne. Cum enim\ndixisset Dóminus de spadónibus, Dabo eis in domo mea\nlocum nominátum multo melióorem quam filiórum atque\nfiliárum : contínuo subjécit :\nNomen ætérnum dabo eis;\nquod utique glóriam quamdam própriam excellentémque\nsignificat. :\nM. vj. Afferéntur regi virgines post eam : próximæ ejus\nafferéntur tibi * In lætítia et\nexsultatióne. Y. Prudéntes virgines aptáte làmpades vestras :\necce sponsus venit, exíte óbviam ei. — In laetítia. Glória.\nIn lætítia.\n\nIN III. NOCTURNO.\nLéctio sancti Evangeélii\nsecundum Matthaeum.\n\nLectio vij. Cap. 25.\n\nN illo témpore : Dixit Jesus.\nI discipulis suis parábolam\nhanc : Simile erit regnum cælórum decem virgínibus : quæ\naccipiénteslámpades suas exiérunt óbviam sponso, et sponsæ. Et réliqua.\n\nHomilia sancti Gregórii Papæ.\n(Homilia 12. in Evang.)\nSr vos, fratres caríssimi,\n\nadmóneo prava ópera fugere, mundi hujus inquinaménta devitáre : sed hodiérna\nsancti Evangélii lectióne compellor dicere, ut et bona, quæ\nágitis, cum magna cautéla teneátis; ne per hoc, quod a vobis rectum géritur, favor, aut\ngrátia humána requirátur : ne\n\n'GINIS NON. MARTYRIS,\n\nappetitus laudis subrépat, q\nquod foris osténditur, intus a\nmercéde vacuétur.\n\nR.. vij. Audivi vocem de cado\nveniéntem : Venite omnes virgines sapientíssimæ, * Oleum\nrecóndite in vasis vestris, dum\nsponsus advénerit. Y, Média\nnocte clamor factus est : Ecce\nsponsus venit. — Oleum re.\ncóndite.\n\nLectio viij.\n\nE CCE enim Redemptóris voce\ndecem virgines, et omnes\ndicuntur vírgines, et tamen\nintra beatitudinis jJánuam non\nomnes recéptae sunt : quia cárum quaedam, dum de virginitáte sua glóriam foris éxpetunt, in vasis sufs óleum habére noluérunt, Sed sciéndum\nnobis est, quod sæpe in sacro\nelóquio regnum cælórum præséntis témporis Ecclésia dicitur : quæ quia ex utróque sexu\nfidélium colligitur, decem virgínibus símilis esse denuntiátur. In qua quia mali cum bo-\nnis, et réprobi cum eléctis commísti sunt, recte similis virginibus prudéntibus et fátuis\n\nesse perhibétur.\n\nK. viij. Veni elécta mea, et\nponam in te thronum meum :\n* Quia concupívit rex spéciem\ntuam. Y. Spécie tua et pulchritudine tua inténde, próspere\nprocéde, et regna. — Quia.\n\nLectio ix.\n\nUNT namque plerique continéntes, qui ab exterióri se\nappetitu custódiunt, et spe ad\ninterióra rapiuntur; carnem\nmácerant,-et toto desidério ad\nSupérnam pátriam anhélant :\ng&etérna praemia éxpetunt, pro\nlabóribus suis recípere humá-",
+ "chars": 2547,
+ "word_count": 422,
+ "mean_conf": 89.28,
+ "weak_pct": 7.82,
+ "weak_words": [
+  [
+   58.6,
+   " ma-"
+  ],
+  [
+   57.9,
+   "áliquid"
+  ],
+  [
+   40.2,
+   "praeter"
+  ],
+  [
+   64.8,
+   "commüni"
+  ],
+  [
+   59.6,
+   "nominátum"
+  ],
+  [
+   35.5,
+   "ztérnum"
+  ],
+  [
+   26.2,
+   ":"
+  ],
+  [
+   57.0,
+   "M."
+  ],
+  [
+   43.9,
+   "làmpades"
+  ],
+  [
+   49.3,
+   "lzetítia."
+  ],
+  [
+   53.8,
+   "Evangeélii"
+  ],
+  [
+   69.2,
+   "Jesus."
+  ],
+  [
+   6.8,
+   "discipulis"
+  ],
+  [
+   3.9,
+   "s:e."
+  ],
+  [
+   37.9,
+   "Homilia"
+  ],
+  [
+   60.7,
+   "Sr"
+  ],
+  [
+   61.0,
+   "vos,"
+  ],
+  [
+   65.9,
+   "dicere,"
+  ],
+  [
+   52.3,
+   "cautéla"
+  ],
+  [
+   37.5,
+   "——————"
+  ],
+  [
+   47.9,
+   "'GINIS"
+  ],
+  [
+   49.6,
+   "q"
+  ],
+  [
+   51.8,
+   "R.."
+  ],
+  [
+   4.4,
+   "Audivi"
+  ],
+  [
+   41.7,
+   "Venite"
+  ],
+  [
+   66.3,
+   "virgines,"
+  ],
+  [
+   60.4,
+   "jJánuam"
+  ],
+  [
+   24.1,
+   "quaedam,"
+  ],
+  [
+   35.6,
+   "sufs"
+  ],
+  [
+   33.7,
+   "colligitur,"
+  ],
+  [
+   50.9,
+   "mácerant,-et"
+  ],
+  [
+   0.0,
+   "g&etérna"
+  ],
+  [
+   33.7,
+   "humá-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 590,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "508 DIE II. JUNII. BE. SADOC\n\nLectio ix.\n\nS» usque in finem perseve-\n\nrántibus salus reserváta est :\nac tum per omnes orbis partes viris apostólicis dispérsis,\nEvangélii véritas prædicábitur. Et cum univérsis fuerit\ncognitio sacraménti caléstis\ninvécta, tum Jerusalem occásus et finis incumbet : ut prædicatiónis fidem et infidélium\npoena et metus civitatis érutze\nconsequatur. Hæc igitur in\neam, ut fuerant prædicta, perfécta sunt : et lapidátis, fugàátis, perémptis Apostolis, fame,\nbello, captivitáte consuámpta\nest. Ac tum fuit digna non\nesse, cum ejéctis prædicatóribus Christi, indignam Dei prædicatióne se præbuit.\n\nDIE 1L. JUNII.\nHB. SADOC\nET SOCIORUM XLVIII\nMARTYRUM ORD. PE;ED.\nDUPLEX,\n\nIn utrisque Vesperis et ante\nLaudes Y. Ora pro nobis beáte\nSadoc cum Sóciis tuis, Ez. Ut\ndigni efficiàámur promissiónibus Christi. Oratio.\n\nSTENDAT te nobis Dómine\n\nJesu, post hoc exsilium,\nclemens et pia Virgo María\nMater tua : quam beáti Sadócus et Sócii inter hostiles infidélium impetus incessánti voce\nsalutántes, præoptátam martyrii palmam à te recipere\nmeruérunt. Qui vivis.\n\nIn j. Vesperis et Laudibus\nMemoria SS. Marcellini Pres-\nbyteri et Petri Exorcistæ Martyrum.\n\" Omm mu.\nET SOC. XLVIII MARTYRUM.\n\nEL LCHRSRhAUER\nOratio.\n\nDeus, qui nos ánnua beato.\nD rum Mártyrum  tuórum\nMarcellíni et Petri solemnitáte\nletificas : præsta, quaesumus\nut quorum £audémus méritis\n\nprovocémur exémplis, Per,\n\nIN I, NOCTURNO.\nLectiones Existimo. de Com.\nmuni plurimorum Martyrum,\npag. 35*.\nIN II. NOCTURNO,\n(Ex actis sinc. et prob. auct.)\nLectio iv.\nUM sanctíssimus Pater Domínicus, comitiis Bonóniæ\nsecundo celebrátis satóres fidei, et sui Ordinis propagatóres in várias orbis partes\ndirígeret, beátus Sadoc adhuc\njuvenis, vir tamen máximæ\nperfectiónis, in  Pannóniam\ncum sóciis missus est, Patris\nbenedictióne percépta, duce\nPaulo Hungaro Cumanórum\napóstolo, et provinciæ ejusdem Ordinis in Hungária fundatóre, egréssi præcónes fidei,\nin Ipso itinere alios ad vitæ\nevangélicæ tirocinia aggregárunt, Sadoc autem, divinis\npraestans munéribus, noctu vidit dæmones crescéntis familiae sanctitáte turbátos, ac de\nanimárum ad Christum conversióne prævisa cum ejulátu\ndoléntes audívit. Qua re in\nfídei propagatiónem vitiorumque reprehensiónem alácrius\nincénsus, viam indeféssus ctucurrit mandatórum Institutóris sui, et nullis térritus períiculis vel ærumnis, Evangélit\nsparsit respersitve sémina in\nHungarórum — vicinorumque\nterris, quæ in id sibi fuerant",
+ "chars": 2440,
+ "word_count": 381,
+ "mean_conf": 86.81,
+ "weak_pct": 12.07,
+ "weak_words": [
+  [
+   56.6,
+   "II."
+  ],
+  [
+   61.0,
+   "|"
+  ],
+  [
+   57.8,
+   "apostólicis"
+  ],
+  [
+   66.4,
+   "przedicábi-"
+  ],
+  [
+   50.9,
+   "caléstis"
+  ],
+  [
+   33.7,
+   "poena"
+  ],
+  [
+   0.0,
+   "civitatis"
+  ],
+  [
+   37.0,
+   "consequatur."
+  ],
+  [
+   40.5,
+   "fugàá-"
+  ],
+  [
+   52.2,
+   "consüámpta"
+  ],
+  [
+   63.0,
+   "Ez."
+  ],
+  [
+   53.8,
+   "efficiàámur"
+  ],
+  [
+   19.0,
+   "Jesu,"
+  ],
+  [
+   0.0,
+   "hostiles"
+  ],
+  [
+   32.8,
+   "impetus"
+  ],
+  [
+   44.1,
+   "preeoptátam"
+  ],
+  [
+   70.0,
+   "à"
+  ],
+  [
+   66.9,
+   "Exorcistze"
+  ],
+  [
+   57.6,
+   "\""
+  ],
+  [
+   50.6,
+   "Omm"
+  ],
+  [
+   47.6,
+   "mu."
+  ],
+  [
+   23.9,
+   "XLVIII"
+  ],
+  [
+   21.7,
+   "EL"
+  ],
+  [
+   0.0,
+   "LCHRSRhAUER"
+  ],
+  [
+   55.8,
+   "beato."
+  ],
+  [
+   34.4,
+   " tuórum"
+  ],
+  [
+   40.0,
+   "quaesumus"
+  ],
+  [
+   68.5,
+   "35*."
+  ],
+  [
+   33.3,
+   "mínicus,"
+  ],
+  [
+   67.6,
+   "beátus"
+  ],
+  [
+   59.0,
+   "máximz"
+  ],
+  [
+   65.0,
+   "missus"
+  ],
+  [
+   28.8,
+   "Cumanórum"
+  ],
+  [
+   62.9,
+   "Hungária"
+  ],
+  [
+   31.6,
+   "alios"
+  ],
+  [
+   59.0,
+   "vitz"
+  ],
+  [
+   61.5,
+   "tirocinia"
+  ],
+  [
+   59.5,
+   "aggre-"
+  ],
+  [
+   52.1,
+   "divinis"
+  ],
+  [
+   51.4,
+   "dzemones"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.52
+}

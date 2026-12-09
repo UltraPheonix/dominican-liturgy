@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 97,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "DOMINICA AD\n\nA DOMINICA I, POST OCTAVAM\nEPIPHANI/E AD DOMINICAM\nIN PASSIONE :\n\nSuper Psalmum Ana. Exàáudiat te Dóminus in die tribulatiónis.\n\nA DOMINICA I. POST OCTAVAM\nTRINITATIS AD ADVENTUM :\n\nSuper Psalmum Aa. Auxilium nobis Salvátor mitte salutis : et tribuas vitam témpore\nperpétuo.\n\nPsalmus zo.\nOMINEin virtutetua laetábitur rex: * et super salutáre\ntuum exsultábit veheménter,\n\nDesidérium cordis ejus tribuísti ei : * et voluntáte labiórum ejus non fraudásti eum.\nQuóniam praevenísti eum in\nbenedictiónibus dulcédinis : *\nposuisti in cápite ejus corónam\nde lápide pretióso.\n\nVitam pétiit a te : * et tribuisti ei longitadinem diérum\nin seculum, et in seculum\nsceculi.\n\nMagna est glória ejus in salutári tuo : * glóriam et magnum decórem impónes super\neum.\n\nQuóniam dabis eum in benedictiónem in sæculum seculi :*\nlætificábis eum in gáudio cum\nvultu tuo.\n\nQuóniam rex sperat in Dómino : * et in misericórdia Altíssimi non commovébitur.\n\nInveniátur manus tua ómnibus inimícis tuis : * déxtera tua\ninvéniat omnes,qui te odérunt.\n, Pones eos ut clibanum ignis\nin témpore vultus tui : * Dóminus in ira sua conturbábit\neos, et devorábit eos ignis.\n\nm ructum eórum de terra perMATUTINUM. 15\n\ndes : * et semen eórum a filiis\nhóminum.\n\nQuóniam declinavérunt in te\nmala; * cogitavérunt consilia,\nquæ non potuérunt stabilire.\n\nQuóniam pones eos dorsum: *\nin relíquiis tuis praeparábis\nvultum eórum.\n\nExaltáre Dómine in virtute\ntua : * cantábimus et psallémus virtutes tuas.\n\nA DOMINICA I. ADVENTUS\nAD NATIVITATEM DOMINI :\nSuper Psalmos Ana. Nox\npréecéssit, dies autem appropinquávit : abjiciámus ergo\nópera tenebrárum, et induámur arma lucis, sicut in die\nhonéste ambulémus.\n\ny. Egrediétur Dóminus de\nloco sancto suo. ky. Véniet, ut\nsalvet pópulum suum.\n\nA DOMINICA I, POST OCTAVAM\nEPIPHANLE AD DOMINICAM\nIN PASSIONE :\n\nSuper Psalmum Ana. Dómine\n\nin virtute tua Izetábitur Rex.\n\n\"7 Usque ad Quadragesimam\nY. Exaltáre Dómine in virtute\ntua, R. Cantábimus, et psallémus virtutes tuas.\n\n\"A Dominica j. Quadra-\n\ngesimee usque ad Dominicam\nin Passione Y. Scápulis suis\nobumbrábit tibi. Ej. Et sub\npennis ejus sperábis.\nDOMINICIS IN PASSIONE\nEF IN RAMIS PALMARUM :\n\nSuper Psalmos Ana. Magister\ndicit : Tempus meum prope\nest : apud te fácio Pascha cum\n\ndiscipulis meis,\n\nWX. Ne perdas cum ímpiis\nDeus ánimam meam. E. Et\ncum viris sánguinum vitam\nmeam.",
+ "chars": 2340,
+ "word_count": 400,
+ "mean_conf": 89.45,
+ "weak_pct": 8.0,
+ "weak_words": [
+  [
+   54.5,
+   "Exàáu-"
+  ],
+  [
+   0.0,
+   "Aa."
+  ],
+  [
+   37.0,
+   "tribuas"
+  ],
+  [
+   26.7,
+   "OMINEin"
+  ],
+  [
+   44.1,
+   "laetábi-"
+  ],
+  [
+   60.3,
+   "labió-"
+  ],
+  [
+   48.2,
+   "posuisti"
+  ],
+  [
+   46.5,
+   "buisti"
+  ],
+  [
+   69.9,
+   "longitadinem"
+  ],
+  [
+   44.1,
+   "seculum"
+  ],
+  [
+   43.8,
+   "sceculi."
+  ],
+  [
+   41.5,
+   "seculi"
+  ],
+  [
+   45.1,
+   ":*"
+  ],
+  [
+   68.0,
+   "commovébitur."
+  ],
+  [
+   59.5,
+   "m"
+  ],
+  [
+   67.0,
+   ":"
+  ],
+  [
+   41.3,
+   "quae"
+  ],
+  [
+   9.6,
+   "stabilire."
+  ],
+  [
+   68.5,
+   "dorsum:"
+  ],
+  [
+   69.3,
+   "relíquiis"
+  ],
+  [
+   43.0,
+   "praeparábis"
+  ],
+  [
+   65.6,
+   "préecéssit,"
+  ],
+  [
+   65.2,
+   "EPIPHANLE"
+  ],
+  [
+   55.3,
+   "Izetábitur"
+  ],
+  [
+   40.0,
+   "\"7"
+  ],
+  [
+   0.0,
+   "R."
+  ],
+  [
+   31.7,
+   "virtutes"
+  ],
+  [
+   54.5,
+   "|gesimee"
+  ],
+  [
+   38.9,
+   "Ej."
+  ],
+  [
+   58.8,
+   "||"
+  ],
+  [
+   55.3,
+   "WX."
+  ],
+  [
+   51.3,
+   "ímpiis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

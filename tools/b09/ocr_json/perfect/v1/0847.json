@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 847,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "— MR\nDIE XXVIIL DECEMBRI\n\nOratio.\nEcclesiam tuam Dómine |1\nE benignus illustra : ut beáti\noánnis Apóstoli tui et Evanclístae illumináta doctrínis, ad |.\ndona pervéniat sempitérna.|\nPer Dóminum.\n\nI\nPER OCTAVAM S. JOANNIS. —\nDe S. Joanne fiat quotidie Memoria in Laudibus et Vesperis,\nut fusius suis locis notatum est,\n\nDIE XXVIII, DECEMBRIS.\nSS. INNOCENTIUM\nMARTYRUM. SIMPLEX.\n\nIN I. VESPERIS.\n\nAd Memoriam Ana. Ambulábunt mecum in albis,quóniam\ndigni sunt : et non delébo nómina eórum de Libro vitæ.\n\nY. Laetámini in Dómino, et\nexsultáte justi. Rp. Et gloriámini omnes recti corde.\n\nOratio.\n\nDeus, cujus hodiérna die\npraecónium Innocéntes\nMártyres, non loquéndo sed\nmoriéndo, conféssi sunt: ómnia\nin nobis vitiórum mala mortifica; ut fidem tuam, quam lingua\nnostra lóquitur, étiam móribus\n\nvita fateátur. Per Christum.\n\nMemoria de Nativitate :\n\nAna. Gaudeámus omnes fidéles, Salvátor noster natus est\nin mundo : hódie processit\nproles magnifici gérminis, et\npersevérat pudor virginitátis.\n\nV. Tamquam sponsus. Er. Dóminus procédens de thalamo\nsuo. Oratio.\n\nConcede, quaesumus omni-\n\n- potens Deus : ut nos Unigéniti tui nova per carnem\nNatívitas liberet, quos sub\n\nL\n\npeccáti jugo vetusta sérvitus\ntenet. Per eumdem Christum.\nMemoria de S. Stephano :\nAna. Stéphanus vidit caelos\napértos, vidit, et introivit\nbeátus homo, cui celi patébant.\nY. Glória et honóre coronásti\neum Dómine, Ej. Et constituisti eum super ópera mánuum\ntuárum. Oratio.\nA nobis, quæsumus Dómine, imitári quod cólimus, ut discámus et inimicos\ndiligere : quia ejus natalitia\ncelebrámus, qui novit étiam\npro persecutóribus exoráre :\nDóminum nostrum fesum Christum Fílium tuum, qui tecum\nvivit...\n\nAD MATUTINUM.\nInvitatorium. Veníte adorémus Regem regum : * Qui\nbeátis Martyribus corónam dedit glória.\n\nHymnus.\nUE vox, quæ póterit lingua\nretéxere\nQuie tu Martyribus munera\npræparas?\nRubri nam fluido sánguine,\nláureis\nDitántur bene fulgidis.\nTE summa Déitas unaque\npóscimus\nUt culpas ábluas, nóxia subtrahas :\nDes pacem fámulis, nos quoque\nglóriam\nPer cuncta tibi saecula, Amen.\nIN I. NOCTURNO.\nPsalmus 1.\nEATUS vir, qui non ábiit in\nconsilio impiórum, * et in\n.|via peccatorum non stetit, *\nlet in cáthedra pestiléntiæ nom\n», sedit :",
+ "chars": 2201,
+ "word_count": 365,
+ "mean_conf": 87.87,
+ "weak_pct": 9.59,
+ "weak_words": [
+  [
+   59.0,
+   "—"
+  ],
+  [
+   16.8,
+   "MR"
+  ],
+  [
+   33.9,
+   "XXVIIL"
+  ],
+  [
+   62.4,
+   "tuam"
+  ],
+  [
+   68.2,
+   "|1"
+  ],
+  [
+   45.0,
+   "clístae"
+  ],
+  [
+   37.3,
+   "sempitérna.|"
+  ],
+  [
+   48.5,
+   "I"
+  ],
+  [
+   44.8,
+   "—"
+  ],
+  [
+   49.7,
+   "Rp."
+  ],
+  [
+   45.4,
+   "gloriá-"
+  ],
+  [
+   68.9,
+   "Oratio."
+  ],
+  [
+   43.3,
+   "praecónium"
+  ],
+  [
+   0.0,
+   "processit"
+  ],
+  [
+   65.6,
+   "V."
+  ],
+  [
+   65.6,
+   "Er."
+  ],
+  [
+   26.2,
+   "thalamo"
+  ],
+  [
+   0.0,
+   "liberet,"
+  ],
+  [
+   0.0,
+   "L"
+  ],
+  [
+   40.4,
+   "[S."
+  ],
+  [
+   61.3,
+   "5S."
+  ],
+  [
+   0.0,
+   "celi"
+  ],
+  [
+   63.9,
+   "Ej."
+  ],
+  [
+   65.8,
+   "quzsumus"
+  ],
+  [
+   32.3,
+   "Dó-"
+  ],
+  [
+   31.0,
+   "glória."
+  ],
+  [
+   29.9,
+   "UE"
+  ],
+  [
+   42.3,
+   "münera"
+  ],
+  [
+   67.5,
+   "preeparas?"
+  ],
+  [
+   17.6,
+   "unaque"
+  ],
+  [
+   65.2,
+   ".|via"
+  ],
+  [
+   0.0,
+   "peccatorum"
+  ],
+  [
+   1.2,
+   "|let"
+  ],
+  [
+   63.4,
+   "pestiléntiee"
+  ],
+  [
+   25.9,
+   "»,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

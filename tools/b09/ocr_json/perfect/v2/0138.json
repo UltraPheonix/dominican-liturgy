@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 138,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "56 FERIA SECUNDA\n\nCor meum conturbátum est,\ndereliquit me virtus mea : * et\nlumen oculórum meórum, et\nipsum non est mecum.\n\nAmíci mei, et próximi mei *\nadvérsum me appropinquavérunt, et stetérunt.\n\nEt qui juxta me erant, de longe stetérunt : * et vim faciébant qui quaerébant ánimam\nmeam,\n\nEt qui inquirébant mala mihi,\nlocuti sunt vanitátes : * et dolos tota die meditabántur.\n\nEgo autem tamquam surdus\nnon audiébam : * et sicut mutus non apériens os suum.\n\nEt factus sum sicut homo non\náudiens : * et non habens in\nore suo redargutiónes,\n\nQuóniam in te;Dómine sperávi : * tu exáudies me Dómine\nDeus meus,\n\nQuia dixi : Nequándo supergáudeant mihi inimici mei : *\net dum commovéntur pedes\nmei, super me magna locuti\nsunt.\n\nQuóniam ego in flagélla parátus sum : * et dolor meus in\nconspéctu meo semper.\n\nQuóniam iniquitátem meam\nannuntiábo :* et cogitábo pro\npeccáto meo,\n\nInimici autem mei vivunt, et\nconfirmáti sunt super me : * et\nmultiplicáti sunt qui odérunt\nme inique.\n\nQui retríibuunt mala pro bonis, detrahébant mihi : * quóniam sequébar bonitátem.\n\nNe derelínquas me Dómine\nDeus meus : * ne discésseris a\nme.\n\nInténdeinadjutórium meum,*\nDómine Deus salutis meæ.\n\nAna. Revéla Dómino viam\ntuam.\n. AD MATUTINUM,\nEE mer 7]\n\nIN ADVENTU :\nNX. Ex Sion spécies decóris\nejus, R;, Deus noster maniféste\nvéniet.\n\nAB OCTAVA EPIPHANLE\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM ;\nY. Dómine in caelo misericórdia tua. KR. Et véritas tua\nusque ad nubes.\n\nIN QUADRAGESIMA :\nV. Dicet Dómino : Suscéptor\n\nmeus es tu. R. Et refugium\nmeum, Deus meus.\n\nTEMPORE PASSIONIS :\nV. Erue a frámea Deus áni-\n\nmam meam. ER. Et de manu\ncanis unicam meam.\n\nVERSICULI ANTE LAUDES.\nIN ADVENTU :\n\nAnte Laudes Y. Emitte\nAgnum Dómine Dominatórem\nterræ, ly. De Petra desérti ad\nmontem filiae Sion.\n\nAB OCTAVA EPIPHANLE\n\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\nAnte Laudes V. Fiat misericórdia tua Dómine super nos.\nly. Quemádmodumsperávimus\nin te.\n\nIN QUADRAGESIMA :\nAnte Laudes V. In. mánibus\nportábunt te. Jy. Ne forte\n\nofféndas ad lápidem pedem\ntuum.\n\nTEMPORE PASSIONIS :\nAnte Laudes X. Inténde am.\nmae mese, etlíbera eam. Ej. Propter inimicos meos éripe mé.\n\nAuó«—)n—99Á228",
+ "chars": 2172,
+ "word_count": 385,
+ "mean_conf": 88.99,
+ "weak_pct": 8.57,
+ "weak_words": [
+  [
+   0.0,
+   "dereliquit"
+  ],
+  [
+   36.9,
+   "quaerébant"
+  ],
+  [
+   49.8,
+   "meam,"
+  ],
+  [
+   68.1,
+   "locüti"
+  ],
+  [
+   49.3,
+   "redargutiónes,"
+  ],
+  [
+   49.7,
+   "inimici"
+  ],
+  [
+   62.6,
+   "mei,"
+  ],
+  [
+   55.8,
+   ":"
+  ],
+  [
+   55.8,
+   "*"
+  ],
+  [
+   53.4,
+   "me"
+  ],
+  [
+   61.0,
+   "retríibuunt"
+  ],
+  [
+   65.6,
+   "tuam."
+  ],
+  [
+   46.8,
+   "MATUTINUM,"
+  ],
+  [
+   44.4,
+   "EE"
+  ],
+  [
+   37.7,
+   "mer"
+  ],
+  [
+   43.2,
+   "7]"
+  ],
+  [
+   15.0,
+   "R;,"
+  ],
+  [
+   56.4,
+   ";"
+  ],
+  [
+   48.6,
+   "KR."
+  ],
+  [
+   58.9,
+   "véritas"
+  ],
+  [
+   36.0,
+   "ER."
+  ],
+  [
+   25.0,
+   "filiae"
+  ],
+  [
+   49.1,
+   "EPIPHANLE"
+  ],
+  [
+   68.0,
+   "V."
+  ],
+  [
+   45.0,
+   "córdia"
+  ],
+  [
+   32.9,
+   "ly."
+  ],
+  [
+   58.5,
+   "Quemádmodumsperávimus"
+  ],
+  [
+   64.7,
+   "In."
+  ],
+  [
+   54.2,
+   "am."
+  ],
+  [
+   32.3,
+   "mese,"
+  ],
+  [
+   34.1,
+   "Ej."
+  ],
+  [
+   67.6,
+   "mé."
+  ],
+  [
+   11.1,
+   "Aüó«—)n—99Á228"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

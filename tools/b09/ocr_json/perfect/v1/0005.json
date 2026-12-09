@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 5,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 147.0,
+ "text": "IN DEI\nUNIVERSIS ET S\nPATRIBUS,\n\nFR. HYACIN\n\nS. THEOLOSULE PRO]\nHUMILIS MA(\nSalutem,\n\nvocil\n\nRODIT tandem\nP viarium, dilig\nprincipis, probatar\ncretorum sinceram\nribus a meritissim:\nnuncupata 'Tornac\nsumus eo vobis\npromptu et per mx\nin ejusdem molis ai\nsine legentium tac\npericulo, passim qi\nFaciliorem inde :\nsolvendi rationem\ntionis magnificate,\ncivitatem, quæ sur\nplena modulis in lau\nUnicumque cum fe\n\nNN\nes\n\nFILIO SIBI DILECTIS\nINGULIS PR.EDICATORUM ORDINIS\n\nFRATRIBUS AC SORORIBUS\n\nTHUS MARIA CORMIER\nFESSOR TOTIUSQUE EJUSDEM ORDINIS\nGISTER GENERALIS ET SERYUS\n\net suave sonantis Ecclesiæ\n\nbus vehementer affici.\n\nin lucem novam Ordinis nostri Brcjenti cura recognitum, ad codicis\num editionum, pontificiorumque de-\nfidem exactum et nitidis charactea Societate S. Joannis Evangelista\n4| excusum. Hanc editionem rati\nfore acceptiorem, quod multa in\nodum continui prebeat, quæ prius\nut forma voluminibus dispersa, non\ndio immo et devotionis amittendz:\nuzerebantur.\n\nsacrum Officium integro studio pernacti, Altissimum labiis exsulta-\n, llam Deo sacram et dilectam\nsum est, emulantes in terris, qua\nide et canoro jubilo, 'Trinum Deum\nrvore prædicat.",
+ "chars": 1151,
+ "word_count": 175,
+ "mean_conf": 86.84,
+ "weak_pct": 14.29,
+ "weak_words": [
+  [
+   66.5,
+   "S"
+  ],
+  [
+   56.3,
+   "THEOLOSULE"
+  ],
+  [
+   63.1,
+   "PRO]"
+  ],
+  [
+   49.9,
+   "|"
+  ],
+  [
+   66.8,
+   "vocil"
+  ],
+  [
+   50.8,
+   "probatar"
+  ],
+  [
+   13.1,
+   "'Tornac"
+  ],
+  [
+   61.2,
+   "mx"
+  ],
+  [
+   43.9,
+   "tac"
+  ],
+  [
+   65.6,
+   "tionis"
+  ],
+  [
+   39.2,
+   "NN"
+  ],
+  [
+   49.7,
+   "THUS"
+  ],
+  [
+   45.0,
+   "SERYUS"
+  ],
+  [
+   53.6,
+   "Brc-"
+  ],
+  [
+   63.9,
+   "jenti"
+  ],
+  [
+   14.8,
+   "4|"
+  ],
+  [
+   55.4,
+   "quz"
+  ],
+  [
+   13.5,
+   "forma"
+  ],
+  [
+   50.1,
+   "amittendz:"
+  ],
+  [
+   57.8,
+   "uzerebantur."
+  ],
+  [
+   66.8,
+   "labiis"
+  ],
+  [
+   37.0,
+   "llam"
+  ],
+  [
+   0.0,
+   "emulantes"
+  ],
+  [
+   30.7,
+   "'Trinum"
+  ],
+  [
+   34.3,
+   "przdicat."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.95
+}

@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 195,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "SABUATO AD A\n\nMiserátor, et miséricors Dó- |:\nminus : * longánimis, et mul- |:\ntum miséricors.\n\nNon in perpétuum irascétur: * |:\nneque in ætérnum comminábitur.\n\nNon secundum peccáta nostra fecit nobis : * neque secundum iniquitátes nostras retribuit nobis.\n\nQuóniam secundum altitudinem caeli a terra :* corroborávit misericórdiam suam super\ntiméntes se,\n\nQuantum distat ortus ab occidénte : * longe fecit a nobis\niniquitátes nostras.\n\nQuómodo miserétur pater filiórum, * misértus est Dómi-\nnus timéntibus se : * quóniam\nipse cognóvit figméntum nostrum.\n\nRecordátus est quóniam pulvis sumus : * homo, sicut faenum dies ejus, * tamquam flos\nagri sic efllorébit.\n\nQuóniam spíritus pertransibit\n\nin illo, et non subsistet : * et\n\nnon cognóscet ámplius locum\nsuuni.\n\nMisericórdia autem Dómini\nab ætérno, * et usque in ætérnum super timéntes eum.\n\nEt justitia illius in fílios filiórum, * his qui servant testaméntum ejus :\n\nEt mémores sunt mandató-.\nrum ipsius, * ad faciéndum\nea.\n\nDóminus in caelo parávit sedem suam : * et regnum ipsíus\nómnibus dominábitur.\n\nBenedicite Dómino omnes\nAngeli ejus : * poténtes virtute, faciéntes verbum illius, ad\naudiéndam vocem sermónum\nejus,\n\nBenedicite Dómino omnes\n\nvirtutes ejus : * minístri ejus,\nqui fácitis voluntátem ejus.\n\nBenedicite Dómino ómnia\nÓpera ejus : * in omni loco dominatiónis ejus, bénedic ánima\nmea Dómino.\n\nAua. Clamor meus ad te véniat Deus,\n\nPsalmus 103.\n\nno : * Dómine Deus meus\nmagnificátus es veheménter.\n\nConfessiónem, et decórem induísti : * amíctus limine sicut\nvestiménto :\n\nExténdens cœlum sicut pellem :* qui tegis aquis superióra ejus,\n\nQui ponis nubem ascénsum\ntuum : * qui ámbulas super\npennas ventórum.\n\nQui facis Angelos tuos, spiritus : * et ministros tuos, ignem\nuréntem.\n\nQui fundásti terram super stábilitátem suam : * non inclinábitur in seculum seculi.\n\nAbyssus, sicut vestiménttum,\namíctus ejus : * super montes\nstabunt aquae.\n\nAb increpatióne tua fugient:*\na voce tonitrui tui. formidábunt.\n\nAscéndunt montes : et descéndunt campi * in locum,\nquem fundásti eis.\n\nTérminum posuisti, quem non\ntransgrediéntur : * neque converténtur operíre terram.\n\nQui emíttis fontes in convállibus : * inter médium móntium pertransibunt aquae.\n\nPotábunt omnes béstice agri:*\nexspectábunt ónagri insiti sua.\n\nSuper ea vólucres caeli habitábunt : * de médio petrárum\n\ndabunt vàces.\n\nCS ánima mea Dómi-",
+ "chars": 2360,
+ "word_count": 405,
+ "mean_conf": 87.99,
+ "weak_pct": 8.64,
+ "weak_words": [
+  [
+   41.8,
+   "SABUATO"
+  ],
+  [
+   63.9,
+   "|:"
+  ],
+  [
+   53.5,
+   "|:"
+  ],
+  [
+   27.7,
+   "zetérnum"
+  ],
+  [
+   66.2,
+   "comminá-"
+  ],
+  [
+   65.4,
+   ":*"
+  ],
+  [
+   39.5,
+   "Quóniam"
+  ],
+  [
+   51.9,
+   "Et"
+  ],
+  [
+   47.3,
+   "mandató-."
+  ],
+  [
+   59.1,
+   "illius,"
+  ],
+  [
+   14.6,
+   "ejus,"
+  ],
+  [
+   47.7,
+   "Benedicite"
+  ],
+  [
+   69.1,
+   "113"
+  ],
+  [
+   24.1,
+   "virtütes"
+  ],
+  [
+   67.7,
+   ":"
+  ],
+  [
+   67.7,
+   "*"
+  ],
+  [
+   29.5,
+   "limine"
+  ],
+  [
+   66.4,
+   "czelum"
+  ],
+  [
+   55.7,
+   "ejus,"
+  ],
+  [
+   53.3,
+   "ámbulas"
+  ],
+  [
+   45.9,
+   "spiri-"
+  ],
+  [
+   1.3,
+   "ministros"
+  ],
+  [
+   41.1,
+   "stá-"
+  ],
+  [
+   65.5,
+   ":"
+  ],
+  [
+   65.5,
+   "*"
+  ],
+  [
+   36.8,
+   "seculum"
+  ],
+  [
+   51.7,
+   "seculi."
+  ],
+  [
+   45.5,
+   "vestiménttum,"
+  ],
+  [
+   7.5,
+   "tonitrui"
+  ],
+  [
+   25.4,
+   "béstice"
+  ],
+  [
+   53.6,
+   "agri:*"
+  ],
+  [
+   17.7,
+   "caeli"
+  ],
+  [
+   19.2,
+   "vàces."
+  ],
+  [
+   52.3,
+   "|"
+  ],
+  [
+   17.0,
+   "CS"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

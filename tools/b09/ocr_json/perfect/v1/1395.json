@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1395,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "-—— án ontntÓMÓMÀ\nCOMMUNE UNIUS VI\n\n—Ó\nuia ipse super mária fundávit eum : * et super flumina\nrzeparávit eum.\nuis ascéndet in montem Dómini? * aut quis stabit in loco\nsancto ejus?\n\nInnocens mánibus et mundo\ncorde, * qui non accépit in\nvano ánimam suam, * nec jurávit in dolo próximo suo.\n\nHic accípiet benedictiónem a\nDómino : * et misericórdiam a\nDeo salutári suo.\n\nHæc est generátio quæréntium eum, * quaréntium fáciem Dei Jacob.\n\nAttóllite portas principes vestras, * et elevámini portae\nvternáles : * et introíbit rex\nglóriæ.\n\nQuis est iste rex glóriae? *\nDóminus fortis et potens : Dóminus potens in proelio.\n\nAttóllite portas principes vestras, * et elevámini portae\neternáles : * et introibit rex\nglória.\n\nQuis est iste rex glórie? *\nDóminus virtutum ipse est rex\nglóriae.\n\nAna. O quam pulchra est casta generátio cum claritáte!\n\nY. Diffusa est grátia in lábiis.\ntuis, E. Proptérea benedixit te\nDeus in ætérnum.\n\nDe libro Ecclesiástici.\n\nLectio j. Cap. 5t.\n\nNFITEDOR tibi Dómine\nrex,et collaudábo te Deum\nsalvatórem meum. Confitébor\nnómini tuo : quóniam adjutor\net protéctor factus es mihi, et\nliberásti corpus meum a perditióne, a láqueo linguae iniquae,\net a lábiis operántium mendácium, et in conspéctu astán-\ntium factus es mihi adjutor.\nIRGINIS MARTYRIS. 89*\n\nEt liberásti me secundum multitudinem misericórdiæ nóminis tui a rugiéntibus, praeparátis ad escam, de mánibus\nquaréntium ánimam meam,\net de portis tribulatiónum quæ\nCircumdedérunt me : a pressura flammæ, quæ circumdedit me, et in médio ignis non\nsum aestuáta : de altitudine\nventris ínferi, et a lingua coinquináta, et a verbo mendácii,\na rege iníquo, et a lingua injusta.\n\nR. j. Veni sponsa Christi, áccipe corónam, quam tibi Dóminus praeparávit : * Pro cujus amóre sánguinem tuum\nfudísti, et cum ángelis in paradísum introísti. V. Veni elccta mea, et ponam in te thronum meum, quia concupívit rex\nspéciem tuam. — Pro cujus.\n\nLectio ij.\n\nAUDARIT usque ad mortem\n\nánima mea Dóminum, et\nvita mea appropínquans erat\nin inférno deórsum. Circumdedérunt me undique, et non\nerat qui adjuváret. Respiciens\neram ad adjutórium hóminum,\njet, non erat. Memoráta sum\nmisericórdiæ tuæ Dómine, et\noperatiónis tuae, quæ a sceculo\nsunt : quóniam éruis sustinéntes te Dómine, et liberas eos\n! de mánibus géntium.\n\nK. ij. Propter veritátem et\nmansuetudinem, et justitiam :\n* Et deducet te mirabiliter\ndéxtera tua. y. Audi filia, et\nvide, et inclína aurem tuam.\n— Et dedáucet tc.\n\nLectio iij.\nXALTASTI super terram habitatiónem meam, et pro\n,morte defluénte deprecáta sum.",
+ "chars": 2526,
+ "word_count": 441,
+ "mean_conf": 89.29,
+ "weak_pct": 7.26,
+ "weak_words": [
+  [
+   37.7,
+   "-——"
+  ],
+  [
+   0.0,
+   "án"
+  ],
+  [
+   0.0,
+   "ontntÓMÓMÀ"
+  ],
+  [
+   56.7,
+   "rzeparávit"
+  ],
+  [
+   0.0,
+   "vternáles"
+  ],
+  [
+   57.4,
+   "glóriae?"
+  ],
+  [
+   39.5,
+   "eternáles"
+  ],
+  [
+   15.5,
+   "glória."
+  ],
+  [
+   45.7,
+   "glórie?"
+  ],
+  [
+   44.1,
+   "Ana."
+  ],
+  [
+   0.0,
+   "lábiis."
+  ],
+  [
+   61.5,
+   "E."
+  ],
+  [
+   56.8,
+   "benedixit"
+  ],
+  [
+   68.3,
+   "linguae"
+  ],
+  [
+   63.1,
+   "secündum"
+  ],
+  [
+   48.1,
+   "misericórdize"
+  ],
+  [
+   25.3,
+   "praepa-"
+  ],
+  [
+   28.3,
+   "quaréntium"
+  ],
+  [
+   50.3,
+   "quae"
+  ],
+  [
+   34.0,
+   "Circumdedérunt"
+  ],
+  [
+   32.8,
+   "quae"
+  ],
+  [
+   63.5,
+   "ínferi,"
+  ],
+  [
+   67.1,
+   "R."
+  ],
+  [
+   42.5,
+   "praeparávit"
+  ],
+  [
+   45.3,
+   "elc-"
+  ],
+  [
+   15.8,
+   "Respiciens"
+  ],
+  [
+   0.0,
+   "tuze"
+  ],
+  [
+   51.2,
+   "tuae,"
+  ],
+  [
+   56.6,
+   "quae"
+  ],
+  [
+   66.9,
+   "ij."
+  ],
+  [
+   52.1,
+   "Et"
+  ],
+  [
+   46.2,
+   "dedáücet"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

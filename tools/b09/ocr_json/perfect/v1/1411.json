@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1411,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "y\n\nCOMMUNE UNIUS NKC VI\n\nHymnus.\njus obténtu, Deus alme\nnostris\n\nParce jam culpis, vítia remíttens :\n\nuo tibi puri resonémus almum\n\nPéctoris hymnum.\nGrioniA Patri genitæque\nProli, ;\nEt tibi compar utriusque semper\nSpíritus alme, Deus unus, omni\nTémpore sæcli. Amen.\n\ny. Diffusa est grátia in lábiis\ntuis. y. Proptérea benedixit te\nDeus in aetérnum.\n\nAd Magnificat Aiua. Veni\nelcta mea, et ponam in te\nthronum meum : quia concupívit Rex spéciem tuam.\n\nOratio.\n\nUORUM corda fidéliumDeus\nmiserátor illustra : et beá-\n\ntee N. précibus gloriósis fac nos\npróspera mundi despícere, et\ncclésti semper consolatióne\ngaudére. Per.\n\n* Alia Oratio.\n\nxaAupi nos Deus salutáris\nnoster : ut sicut de beáta\n\nN. festivitáte gaudémus, ita\npiæ devotiónis erudiámur afféctu, Per.\n\nAD MATUTINUM.\n\nInvitatorium. Laudémus\nDeum nostrum, * In solemnitàte sanctae N.\n\nHymnus Hujus obténtu., ut\nsupra.\n\nIN I. NOCTURNO.\n\nPsalmus 8.\noxixE, Dóminus noster, *\nquam admirábile est no-\n\nmen tuum in univérsa terra!\n\nQuóniam eleváta est magnificéntia tua * super caelos.\n(Ex ore infántium et lacténRGINIS NEC MARTYRIS. I05*\n\ntium perfecisti laudem propter\ninimicos tuos, * ut déstruas\ninimícum et ultórem.\n\n. Quóniam vidébo cælos tuos,\nópera digitórum tuórum : *\nlunam et stellas, quæ tu fundásti.\n\n. Quid est homo, quod memor\nes ejus? * aut filius hóminis,\nquóniam vísitas eum?\n\nMinuisti eum paulo minus ab\n\nAngelis, v glória et honóre coronásti eum : * et constituísti\neum super ópera mánuum tuárum.\n\nOmnia subjecísti sub pédibus\nejus,* oves et boves univérsas :\ninsuper et pécora campi.\n\nVólucres caeli, et pisces maris, * qui perámbulant sémitas\nmaris.\n\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra!\n\nAna. O quam pulchra est casta generátio cum claritáte!\n\nPsalmus 18.\n\nA1 enárrant glóriam Dei,*\net ópera mánuum ejus annuntiat firmaméntum.\n\nDies diéi eructat verbum, * et\nnox nocti índicat sciéntiam.\n\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum. ;\n\nIn omnem terram exívit SOnus eórum : * et in fines orbis\nterrae verba eórum. ,\n\nIn sole pósuit tabernáculum\nsuum: * et ipse tamquam sponsus procédens de thálamo suo :\n\nExsultávit ut gigas ad curréndam viam, * a summo caelo\negréssio ejus: .\n\nEt occursus ejus usque ad\nsummum ejus : * nec est qui\nse abscóndat a calóre ejus.",
+ "chars": 2295,
+ "word_count": 397,
+ "mean_conf": 89.21,
+ "weak_pct": 7.81,
+ "weak_words": [
+  [
+   47.7,
+   "y"
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   21.9,
+   "GrioniA"
+  ],
+  [
+   48.2,
+   "geniteeque"
+  ],
+  [
+   36.8,
+   ";"
+  ],
+  [
+   26.2,
+   "szecli."
+  ],
+  [
+   65.5,
+   "|"
+  ],
+  [
+   42.5,
+   "y."
+  ],
+  [
+   20.9,
+   "y."
+  ],
+  [
+   31.8,
+   "Aiüa."
+  ],
+  [
+   37.5,
+   "elcta"
+  ],
+  [
+   56.3,
+   "tee"
+  ],
+  [
+   41.8,
+   "cclésti"
+  ],
+  [
+   49.4,
+   "xaAupi"
+  ],
+  [
+   51.0,
+   "beáta"
+  ],
+  [
+   54.3,
+   "tàte"
+  ],
+  [
+   48.2,
+   "oxixE,"
+  ],
+  [
+   32.6,
+   "(Ex"
+  ],
+  [
+   44.3,
+   "I05*"
+  ],
+  [
+   57.7,
+   "quze"
+  ],
+  [
+   18.3,
+   "v"
+  ],
+  [
+   45.3,
+   "insuper"
+  ],
+  [
+   25.7,
+   "generátio"
+  ],
+  [
+   0.0,
+   "A1"
+  ],
+  [
+   0.0,
+   "enárrant"
+  ],
+  [
+   32.3,
+   ";"
+  ],
+  [
+   61.2,
+   "SO-"
+  ],
+  [
+   45.0,
+   "eórum."
+  ],
+  [
+   45.0,
+   "caelo"
+  ],
+  [
+   63.4,
+   "ejus:"
+  ],
+  [
+   63.4,
+   "."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.01
+}

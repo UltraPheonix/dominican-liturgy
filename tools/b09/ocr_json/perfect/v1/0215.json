@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 215,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 167.0,
+ "text": "— ——\n\nDOMINICA AL\n\nHymnus.\np cenam Agni próvidi\nEt stolis albis cándidi,\nlost tránsitum Maris rubri,\nChristo canámus principi.\nCUJUS corpus sanctíssimum,\nIn ara crucis tórridum :\nCruóre ejus rósco\nGustándo vivimus Deo.\nPRorECTI Paschæ véspere. :\nA devastántc Angelo,\nErépti de duríssimo ;\nPharaónis império.\nJa Pascha nostrum Christus est,\nQui immolátus Agnus est :\nSinceritátis ázyma\nCaro ejus obláta est.\nO vERE digna hóstia,\nPer quam fracta sunt tártara,\nRedémpta plebs captiváta,\nRéddita vitæ praemia !\nCoNsunarir Christustumulo,\nVictor redit de bárathro,\nTyránnum trudens vínculo,\nEt réserans Paradisum.\nQu;ESUMUS,Auctorómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\nGron1aA tibi Dómine,\nQui surrexisti a mórtuis\nCum Patre et sancto Spiritu,\nIn sempitérna saecula. Amen.\nX. Mane nobíscum Dómine,\nalleluia. Rr. Quóniam advesperáscit, alleluia.\n\nCanticum B. Mariæ V.\nLuce r.\nAGNIFICAT * ánima mea\nDóminum :\n\nEt exsuitávit spíritus meus *\nin Deo salutári meo.\n\nQuia respéxit humilitátem\nancíllæ suae : * ecce enim ex\nhoc beátam me dicent omnes\ngeneratiónes.\n\nPR/ED. — 5$\n\nQuia fecit mihi magna qui\npotens est : * et sanctum nomen ejus.\n\nEt misericórdia ejus a progénie in progénies * timéntibus\neum.\n\nFecit poténtiam in bráchio\nSuo : * dispérsit supérbos\nmente cordis sui.\n\nDepósuit poténtes de sede, *\net exaltávit humiles.\n\nEsuriéntes implévit bonis : *\net divites dimísit inánes.\n\nSuscépit Israel puerum suum, * recordátus misericórdiae\nsuae.\n\nSicut locutus est ad patres\nnostros, * Abraham, et sémini\nejus in sæcula.\n\n* Canticum Magnificat. per\ntotum annum dicitur in Vesperis.\n\nAntiphona ad Magnificat et\nOratio prout suis locis notatum\nfuerit.\n\nAD MEMORIAM DE CRUCE\nTEMPORE RESURRECTIONIS :\n\nSabbato infra Hebdlomadam\nPaschae et deinceps usque ad\nVigiliam Ascensionis exclusive, de Cruce facienda est\nMemoria quotidic in Vesperis,\nexceptis festis Duplicibus et\nTotis Duplicibus :\n\nAna. Crucem sanctam subiit\nqui inférnum confrégit : accínctus est poténtia, surréxit die\ntértia, alleluia.\n\nV. Dicite in natiónibus, alleluia. N. Quia Dóminus regnávit a ligno, alleluia.\n\nOratio.\nDeus, qui pro nobis Filium\nD tuum Crucis patibulum\nsubíre voluisti, ut inimici a\nnobis expélleres potestátem,\n\n—",
+ "chars": 2226,
+ "word_count": 353,
+ "mean_conf": 88.88,
+ "weak_pct": 8.22,
+ "weak_words": [
+  [
+   60.0,
+   "——"
+  ],
+  [
+   44.8,
+   "lost"
+  ],
+  [
+   26.6,
+   "CUJUS"
+  ],
+  [
+   50.7,
+   "rósco"
+  ],
+  [
+   69.6,
+   "PRorECTI"
+  ],
+  [
+   36.2,
+   "véspere."
+  ],
+  [
+   57.0,
+   ":"
+  ],
+  [
+   67.2,
+   "devastántc"
+  ],
+  [
+   35.4,
+   ";"
+  ],
+  [
+   5.4,
+   "Ja"
+  ],
+  [
+   47.4,
+   "vERE"
+  ],
+  [
+   19.0,
+   "CoNsunarir"
+  ],
+  [
+   26.1,
+   "Qu;ESUMUS,Auctorómnium,"
+  ],
+  [
+   42.7,
+   "Gron1aA"
+  ],
+  [
+   38.3,
+   "surrexisti"
+  ],
+  [
+   63.3,
+   "saecula."
+  ],
+  [
+   42.3,
+   "Rr."
+  ],
+  [
+   0.0,
+   "ancíllze"
+  ],
+  [
+   64.5,
+   "suae"
+  ],
+  [
+   55.1,
+   "PR/ED."
+  ],
+  [
+   53.8,
+   "5$"
+  ],
+  [
+   36.9,
+   "dispérsit"
+  ],
+  [
+   36.9,
+   "supérbos"
+  ],
+  [
+   25.1,
+   "misericórdiae"
+  ],
+  [
+   63.9,
+   "Hebdlomadam"
+  ],
+  [
+   49.2,
+   "Paschae"
+  ],
+  [
+   48.5,
+   "N."
+  ],
+  [
+   5.2,
+   "voluisti,"
+  ],
+  [
+   19.1,
+   "inimici"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.07
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 1317,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "OFFICIUM IN ELECTIO\n\nl'ostea dicatur Ana. Veni\nsancte Spíritus : reple tuórum\ncorda fidélium, et tui amóris\nin eis ignem accénde : qui per\ndiversitátem linguárum multárum gentes in unitáte fidei\ncongregásti.\n\nKyrie eléison, Christe eléison,\nKyrie eléison. Pater noster.\nsecreto. Et ne nos inducas in\ntentatiónem. E. Sed libera\nnos a malo.\n\nY, Emitte Spiritum tuum, et\ncreabuntur. Ri. Et renovábis\nfáciem terrae.\n\nY. Salvos fac servos tuos.\n. Deus meus sperántes in te.\nóminus vobiscum. k. Et\n\ncum spíritu tuo.\n\nOrémus. Oratio.\n\nDeus,qui corda fidélium sanDaispiiwus illustratióne docuisti : da nobis in eódem Spíiritu recta sápere, et de ejus\nsemper consolatióne gaudére.\n\nOratio.\n\nAre Dómine supplicatiónibus nostris, et viam\nfamulórum tuórum in salutis\ntum prosperitáte dispóne : ut\ninter omnes viæ et vitae hujus\nvarietátes, tuo semper prote-\ngántur auxilio. Per Christum\nDóminum nostrum. RH. Amen.\n.T Fratres vero qui non sunt\nin Choro nihilominus dicere\n\ndehent idem.\n\nOFFICIUM FACIENDUM\nIN ELECTIONIDBUS.\nL. IN ELECTIONE MAGISTRI\nORDINIS,\n\nCompleta Missa de Spiritu\nsancto in Conventu ubi celebratur electio, Electores inclu3,1, antequam procedant ad\nelectionem, dicant flexis geni-\n\ni —\nNE MAGISTRI ORDINIS.  203*\n\n[bus sine cantu Hymnum Veni\nCreátor Spíritus. Priore Pro-\nvinciali, qui primum locum\ntenuerit, dicente unum Ver-\nsum Hymni, et aliis omnibus\nalium.\nHymnus.\nENI Creátor Spíritus,\nMentes tuórum vísita,\nImple supérna grátia\nQuae tu creasti péctora.\n\nQui Paráclitus diceris,\nDonum Dei altissimi,\n\nFons vivus, ignis, cáritas,\nEt spiritális unctio.\n\nTu septifórmis munere,\nDextræ Dei tu digitus,\n\nTu rite promíssum Patris,\nSermóne ditans guttura,\n\nACCENDE lumen sénsibus,\nInfunde amórem córdibus\nInfirma nostri córporis\nVirtute firmans pérpeti.\n\nHosTEM repéllas lóngius,\nPacémque dones prótinus :\nDuctóre sic te prævio,\nVitémus omne nóxium,\n\nPER te sciámus da Patrem,\nNoscámus atque Filium,\n\nTe utrisque Spíritum\nCredámus omni témpore.\n\nSiT laus Patri cum Filio,\nSancto simul Paráclito :\nNobisque mittat Filius\nCharisma sancti Spiritus,\n\nAmen.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster,\n\nDicat Prior Provincialis prædictus :\n\nEt ne nos inducas in tentatiónem. Ic, Sed libera nos a malo.\n\ny. Emítte Spíritum tuum et\ncreabuntur. k. Et renovábis\nfáciem terræ.\n\nDóminus vobiscum. H. Et\ncum spíritu tuo.",
+ "chars": 2333,
+ "word_count": 358,
+ "mean_conf": 88.49,
+ "weak_pct": 8.1,
+ "weak_words": [
+  [
+   48.7,
+   "ELECTIO"
+  ],
+  [
+   55.3,
+   "Veni"
+  ],
+  [
+   41.1,
+   "fidei"
+  ],
+  [
+   0.0,
+   "inducas"
+  ],
+  [
+   34.3,
+   "Ri."
+  ],
+  [
+   49.3,
+   "Daispiiwus"
+  ],
+  [
+   33.8,
+   "Spíi-"
+  ],
+  [
+   5.4,
+   "Are"
+  ],
+  [
+   40.6,
+   "RH."
+  ],
+  [
+   31.3,
+   ".T"
+  ],
+  [
+   45.9,
+   "L."
+  ],
+  [
+   31.6,
+   "Completa"
+  ],
+  [
+   65.8,
+   "3,1,"
+  ],
+  [
+   27.8,
+   "i"
+  ],
+  [
+   42.0,
+   "—"
+  ],
+  [
+   38.9,
+   "NE"
+  ],
+  [
+   39.5,
+   " 203*"
+  ],
+  [
+   67.1,
+   "|vinciali,"
+  ],
+  [
+   40.4,
+   "Creátor"
+  ],
+  [
+   48.4,
+   "Quae"
+  ],
+  [
+   20.6,
+   "creasti"
+  ],
+  [
+   61.5,
+   "Dei"
+  ],
+  [
+   63.8,
+   "digitus,"
+  ],
+  [
+   64.7,
+   "nóxium,"
+  ],
+  [
+   0.0,
+   "utrisque"
+  ],
+  [
+   60.7,
+   "Kyrie"
+  ],
+  [
+   62.3,
+   "prze-"
+  ],
+  [
+   2.4,
+   "inducas"
+  ],
+  [
+   40.8,
+   "k."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

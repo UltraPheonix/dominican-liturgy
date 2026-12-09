@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 524,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "438 FERIA V. IN (\n\nTunc acceptábis sacrificium\njustitiae, oblatiónes et holocáusta : * tunc imponent super\naltáre tuum vítulos.\n\nAna. Justificéris Dómine in\nsermónibus tuis, et vincas cum\njudicáris.\n\nPsalmus 89.\nOALNE, refugium factus es\nnobis : * a generatióne in\ngeneratiónem.\n\nPriusquam montes fíerent,\naut formarétur terra, et orbis : * a sæculo et usque in\nsæculum tu es Deus.\n\nNe avértas hóminem in humilitátem : * et dixísti : Convertimini filii hóminum.\n\nQuóniam mille anni ante\nóculos tuos, * tamquam dies\nhestérna, quæ prætériit,\n\nEt custódia in nocte, * quæ\npro níhilo habéntur, eórum\nanni crunt.\n\nMane sicut herba tránseat, *\nmane flóreat, et tránseat : *\nvéspere décidat, induret, et\naréscat.\n\nQuia defécimus in ira tua, *\net in furóre tuo turbáti sumus.\n\nPosuísti iniquitátes nostras\nin conspéctu tuo : * seculum\nnostrum in illuminatióne vultus tui.\n\nQuóniam omnes dies nostri\ndefecérunt : * et in ira tua defécimus.\n\nAnni nostri sicut aránea meditabuntur : * dies annórum\nnostrórum in ipsis, septuaginta\nanni.\n\nSi autem in potentátibus,\noctoginta anni : * et ámplius\neórum, labor et dolor.\n\nQuóniam supervénit mansuetudo : * et corripiémur.\nCENA DOMINI. IN j\n\nP\" . M\n\nQuis novit potestátem ira\n\ntuæ : * et prae timóre tuo iram\ntuam dinumeráre?\n\nDéxteram tuam sic notam\nfac : * et eruditos corde in sa.\npiéntia.\n\nConvértere Dómine usque.\nquo? * et deprecábilis esto su.\nper servos tuos.\n\nRepléti sumus mane misericórdia tua : * et exsultávi\nmus, et delectáti sumus ómnibus diébus nostris.\n\nLaetáti sumus pro diébus,\nquibus nos humiliásti : * annis, quibus vídimus mala.\n\nRéspice in servos tuos, et in\nópera tua : * et dirige filios\neórum.\n\nEt sit splendor Dómini Dei\nnostri super nos, et ópera mánuum nostrárum dirige super\nnos : * et opus mánuum nostrárum dírige.\n\nAna. Dóminus tamquam ovis\nad víctimam ductus est, et non\napéruit os suum.\n\nPsalmus 62.\n\nDeus Deus meus * ad te de\nluce víigilo.\nSitívitinteánima mea, *quam\nmultipliciter tibi caro mca.\nIn terra desérta, et ínvia,\net inaquósa : * sic in sancto\nappárui tibi, * ut vidérem\nvirtutem tuam, et glóriam\ntuam. V\nQuóniam mélior est muserr\ncórdia tua super vitas : * lábia\nmea laudábunt te. ,\nSic benedicam te in vifa !\nmea : * et in nómine tuo leva\nbo manus meas. ;\nSicut àádipe et pinguédine\nrepleátur ánima mea : * *!\nlábiis exsultatiónis laudábit\nos meum.",
+ "chars": 2329,
+ "word_count": 418,
+ "mean_conf": 88.82,
+ "weak_pct": 8.85,
+ "weak_words": [
+  [
+   55.6,
+   "altáre"
+  ],
+  [
+   69.0,
+   "Ana."
+  ],
+  [
+   12.3,
+   "OALNE,"
+  ],
+  [
+   63.5,
+   "montes"
+  ],
+  [
+   45.1,
+   "vertimini"
+  ],
+  [
+   64.9,
+   "quae"
+  ],
+  [
+   58.5,
+   "€"
+  ],
+  [
+   0.0,
+   "seculum"
+  ],
+  [
+   30.5,
+   "octoginta"
+  ],
+  [
+   67.7,
+   "suetüdo"
+  ],
+  [
+   52.1,
+   "IN"
+  ],
+  [
+   1.4,
+   "j"
+  ],
+  [
+   44.8,
+   "P\""
+  ],
+  [
+   58.9,
+   "."
+  ],
+  [
+   9.2,
+   "M"
+  ],
+  [
+   68.1,
+   "ira"
+  ],
+  [
+   40.7,
+   "üsque."
+  ],
+  [
+   42.5,
+   "deprecábilis"
+  ],
+  [
+   37.9,
+   "Laetáti"
+  ],
+  [
+   43.5,
+   "filios"
+  ],
+  [
+   33.3,
+   "víigilo."
+  ],
+  [
+   18.5,
+   "mea,"
+  ],
+  [
+   18.5,
+   "*quam"
+  ],
+  [
+   50.6,
+   "multipliciter"
+  ],
+  [
+   49.7,
+   "€"
+  ],
+  [
+   59.6,
+   "virtütem"
+  ],
+  [
+   69.5,
+   "muserr"
+  ],
+  [
+   14.6,
+   ","
+  ],
+  [
+   61.5,
+   "benedicam"
+  ],
+  [
+   0.0,
+   "vifa"
+  ],
+  [
+   68.3,
+   "leva"
+  ],
+  [
+   67.9,
+   ";"
+  ],
+  [
+   51.0,
+   "àádipe"
+  ],
+  [
+   61.3,
+   "pinguédine"
+  ],
+  [
+   52.6,
+   "lábiis"
+  ],
+  [
+   52.6,
+   "exsultatiónis"
+  ],
+  [
+   31.2,
+   "--—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

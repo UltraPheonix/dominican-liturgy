@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 897,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "DIÉ X. JANUARII,\n\nillis majóra facit, Psalmus Dóminus regnávit. cum ceteris,\npag. 17.\n\nz. In hymnis confiteantur Dómino Lusitáni, quia patrónus\nsingulári grátia datus est\nillis.\n\n3. Lábia Prædicatórum laudent Dóminum : cumulum\nenim et ornaméntum accépit\nsacer Ordo máximum.\n\n4. Sacerdótes Dómini Dómino\nbenedicant, et presbyterórum\nnormam célebrent Gundisálvurm.\n\ns. In ecclésia sanctórum laus\nDómini et cánticum frequentétur, et cum gáudio Viri sanctíssimi ánnua colátur memóra.\n\nCapitulum. Eccli. 49.\n\nIRECTUS est divinitus in\n\npoeniténtiam gentis, et\ntulit abominatiónes impietátis.\nEt gubernávit ad Dóminum cor\nipstus, et in diébus peccatórum\ncorroborávit pietátem.\n\nHymnus.\n\nELLIT e calo rubicundus\numbram\nLucifer crassam, próperans reférre\nOb diem sancti bona Gundisalvi\nGáudia mundo.\nJuriLo mentis, bona lux\nIbéris\nFulget extrémis, mérito colénda :\nNunc decet festa redimire\npassos\nFronde capíllos.\nNumwc decet postes operire\n. lauris,\nEt maris rorem gracilésque\nmyrtos\nB. GUNDISALVI. EU\n\nPer fores passim pátulas locáre,\nMore triumphi.\nNuwC et aulis decoráta\npictis\nTempla divínos résonent honóres :\nCrebra de plenis óleant acérris\nThura per aras.\nSic honorátur pietas, et\nistud\nPremium donant áditi labóres\nPro Deo : vitæ tribuit molc-\n\nsta\nTália Christus.\nLAUS sit eetérnze pia Trinitáti,\nCujus e cælo párilis potéstas,\nQuidquid est, quidquid viget\nac movétur,\nOmne gubérnat. Amen.\n\ny. Justus germinábit sicut\nlilium. Rr. Et florébit in ætérnum ante Dóminum,\n\nAd Benedictus Ana. Transcurso vite hujus currículo,\nconfessiónis suae praemio potítus est in calis, et est in\nterris gloriósum —sepulcrum\nejus. Uratio.\n\nDeus, qui beáti Gundisálvi\n\nConfessóris tui mentem\nsancti nóminis tui amóre mirabiliter inflammásti : concéde,\nquaesumus, ut illius vestigiis\ninhæréntes semper te cogitémus, et quæ tibi grata sunt\ninflammáto stuádio faciámus.\nPer.\n\nMemoria de Octava Epiphania :\n\nAna. Descéndit Spiritus sanctus corporáli spécie sicut columba in ipsum, et vox de\ncælo facta est : Hic est Filius\nmeus diléctus, alleluia.\n\nY. Adoráte Dóminum. R.. In\naula sancta ejus.",
+ "chars": 2071,
+ "word_count": 326,
+ "mean_conf": 86.59,
+ "weak_pct": 11.04,
+ "weak_words": [
+  [
+   0.0,
+   "pag."
+  ],
+  [
+   0.0,
+   "17."
+  ],
+  [
+   13.1,
+   "confiteantur"
+  ],
+  [
+   49.4,
+   "vurm."
+  ],
+  [
+   41.7,
+   "s."
+  ],
+  [
+   41.2,
+   "gáudio"
+  ],
+  [
+   48.4,
+   "divinitus"
+  ],
+  [
+   28.2,
+   "poeniténtiam"
+  ],
+  [
+   60.9,
+   "impietátis."
+  ],
+  [
+   26.8,
+   "salvi"
+  ],
+  [
+   66.0,
+   "Gáudia"
+  ],
+  [
+   52.0,
+   "JuriLo"
+  ],
+  [
+   66.1,
+   "Numwc"
+  ],
+  [
+   62.7,
+   "GUNDISALVI."
+  ],
+  [
+   31.0,
+   "EU"
+  ],
+  [
+   68.0,
+   "triümphi."
+  ],
+  [
+   1.9,
+   "aulis"
+  ],
+  [
+   49.1,
+   "Sic"
+  ],
+  [
+   20.0,
+   "pietas,"
+  ],
+  [
+   37.1,
+   "Premium"
+  ],
+  [
+   13.3,
+   "tribuit"
+  ],
+  [
+   68.9,
+   "molc-"
+  ],
+  [
+   48.0,
+   "sta"
+  ],
+  [
+   36.6,
+   "eetérnze"
+  ],
+  [
+   59.2,
+   "y."
+  ],
+  [
+   27.7,
+   "Justus"
+  ],
+  [
+   34.2,
+   "Rr."
+  ],
+  [
+   7.2,
+   "suae"
+  ],
+  [
+   25.6,
+   "calis,"
+  ],
+  [
+   61.6,
+   "quaesumus,"
+  ],
+  [
+   0.0,
+   "inhzeréntes"
+  ],
+  [
+   48.5,
+   "quz"
+  ],
+  [
+   55.3,
+   "stüádio"
+  ],
+  [
+   62.0,
+   "lümba"
+  ],
+  [
+   20.4,
+   "Y."
+  ],
+  [
+   27.8,
+   "R.."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

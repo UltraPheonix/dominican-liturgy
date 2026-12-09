@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 778,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "696 DIE XV. AUGUSTI. IN\n\nJudicábit orbem terrárum in\njustitia, * et pópulos in æquitáte.\n\nAna. Talis est diléctus meus,\net ipse est amícus meus, fílíæ\nJerusalem.\n\nW.Speciósa facta es et suávis.\nE-.In delíciis tuis sancta Dei\nGénitrix,\n\nBenedictio. Evangélica léctio\nsit nobis salus et protéctio.\nE. Amen.\n\nLéctio sancti Evangélii\nsecundum Lucam.\nLectio vij. Cap. ro.\nI illo témpore : Intrávit\n\nJesus in quoddam castél--\nlum : et mulier quædam Martha nómine, excépit illum in\ndomum suam. Et réliqua,\n\nHomilía sancti Ambrósii\nEpiscopi.\n\n(Comm. in Luc, 10.)\n\nARTH.E et Mariæ exém-\n\nplo, altérius | opéribus\nactuósa devótio, altérius religiósa mentis inténtio Dei verbo, exprimitur : quæ si cum\nfide cóngruat, étiam ipsis opéribus antefértur, juxta quod\nscriptum est : Maria óptimam\npartem sibi elégit, quæ non\nauferétur illi. Studeámus igitur\net nos habére, quod nemo nobis possit auférre : non ut perfunctória, sed diligens audiéntia deferátur. Solent enim\nétiam ipsius sémina verbi cieléstis auférri, si secus viam\nsint semináta.\n\nHy. vij Hédie María Virgo\ncælos ascéndit : * Qaudéte,\nquia cum Christo regnat in\n&térnum. Y, Regina mundi\nhódie de sæculo nequam erípitur. — Gaudéte.\nASSUMPTIONE B. M. v,\n\nBenedictio. In omni tribui\ntióne et angustia subvéniat no.\nbis pia Virgo Maria, Er, Amen,\nLectio viij.\nAS. te, sicut Mariam, de.\n: sidérium sapiéntiæ, Hoc\nenim majus, hoc perféctiu.\nopus. Nec ministérii cura a\ncognitióne verbi cæléstis avér.\ntat : nec árguas eos, et otii.\nsos judices, quos vídeas studé.\nre sapiéntiæ. Hanc enim sibi\ncohabitántem — Sálamon ille\npacificus adscívit. Nec Martha\ntamen in bono ministério re.\nprehénditur : sed María, quod\nmeliórem partem sibi elégerit,\nantefértur. Jesus enim multis\nabundat, et multa largitur. Et\nídeo sapiéntior judicátur, quia\nquod principále advértit, elégit.\nH. viij Beátam me dicent\nomnes generatiónes : quia fecit mihi Dóminus magna:\n* Qui potens est, et sanctum\nnomen ejus. Y. Magníficat\nánima mea Dóminum : et exsultávit spiritus meus in Deo\nsalutári meo. — Qui potens\nest, et sanctum nomen ejus.\nBenedictio. Ad societátem\ncívium supernórum perducat\nnos Regína angelórum.\nE. Amen.\nLectio ix.\nENIQUE Apóstoli óptimum\nnon putavérunt relinquere\nDei verbum, et ministráre\nmensis : sed utrumque munus\nsapiéntiæ est, Nam et Stéphanus plenus sapiéntia miníster\neléctus est : ídeo qui ministrat,\ndoctóri déferat; et ministrat\ntem doctor invítet et próvocet. Unum enim corpus ÉEcclésite, et si divérsa membra :\n\n— ns",
+ "chars": 2464,
+ "word_count": 408,
+ "mean_conf": 88.13,
+ "weak_pct": 8.58,
+ "weak_words": [
+  [
+   56.6,
+   "fílíze"
+  ],
+  [
+   51.3,
+   "W.Speciósa"
+  ],
+  [
+   23.1,
+   "E-.In"
+  ],
+  [
+   55.0,
+   "I"
+  ],
+  [
+   40.7,
+   "castél--"
+  ],
+  [
+   58.0,
+   "réliqua,"
+  ],
+  [
+   62.6,
+   "ARTH.E"
+  ],
+  [
+   60.5,
+   "altérius"
+  ],
+  [
+   41.5,
+   "|"
+  ],
+  [
+   65.5,
+   "tia"
+  ],
+  [
+   53.0,
+   "cie-"
+  ],
+  [
+   64.5,
+   "czelos"
+  ],
+  [
+   0.0,
+   "&térnum."
+  ],
+  [
+   64.4,
+   "AS."
+  ],
+  [
+   39.6,
+   ":"
+  ],
+  [
+   0.0,
+   "perféctiu."
+  ],
+  [
+   62.2,
+   "ministérii"
+  ],
+  [
+   57.5,
+   "avér."
+  ],
+  [
+   37.3,
+   "otii."
+  ],
+  [
+   17.6,
+   "studé."
+  ],
+  [
+   20.1,
+   "sapiéntize."
+  ],
+  [
+   38.1,
+   "cohabitántem"
+  ],
+  [
+   44.3,
+   "—"
+  ],
+  [
+   67.4,
+   "ille"
+  ],
+  [
+   0.0,
+   "pacificus"
+  ],
+  [
+   55.5,
+   "ídeo"
+  ],
+  [
+   38.2,
+   "viij"
+  ],
+  [
+   64.1,
+   "cit"
+  ],
+  [
+   27.6,
+   "magna:"
+  ],
+  [
+   63.6,
+   "Ad"
+  ],
+  [
+   66.3,
+   "ministráre"
+  ],
+  [
+   0.0,
+   "ministrat"
+  ],
+  [
+   17.5,
+   "ÉEcclé-"
+  ],
+  [
+   49.9,
+   "site,"
+  ],
+  [
+   22.3,
+   "ns"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

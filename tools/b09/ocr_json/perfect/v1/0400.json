@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 400,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "314 INFRA HEBD. DOM. Il.\n\nmulto magis quod manet, in\nglóriaest. Habéntesigiturtalem\nspem, multa fiducia utimur : et\nnon sicut Móyses ponébat velámen super fáciem suam, ut\nnon inténderent filii Israel in\nfáciem ejus, quod evacuátur,\nsed obtusi sunt sensus eórum.\n\nFERIA QUINTA.\nDe Epístola secunda ad\nCorínthios.\nLectio j. Cap. 5.\nCIMUS enim quóniam si terréstris domus nostra hujus\nhabitatiónis dissolvátur, quod\nsedificatiónem ex Deo habémus, domum non manufá-\n,Ctam, ætérnam in cælis. Nam\net in hoc ingemíscimus, habitatiónem nostram, quie de\ncælo est, superíndui cupiéntes :\nsi tamen vestíti, non nudi inveniámur. Nam et qui sumus\nin hoc tabernáculo, ingemíscimus graváti : eo quod nólumus\nexspoliári, sed supervestiri, ut\nabsorbeátur quod mortále est,\nà vita.\nLectio ij.\nUDENTES ígitur semper,\nsciéntes quóniam dum sumus in córpore, peregrinámur\na Dómino : (per fidem enim\nambulámus, et non per spéciem) audémus autem, et bonam voluntátem habémus magis peregrinári a córpore, et\npraesséntes esse ad Dóminum.\nEt ídeo conténdimus sive abséntes, sive præséntes placére\nilli. Omnes enim nos manifestári opórtet ante tribunal\nChristi, ut réferat unusquísque\nprópria córporis, prout gessit,\nsive bonum, sive malum.\nPOST OCT. EPIPHANILZ,\n\nLectio iij.\nqas ergo timórem Dg.\n! mini hominibus suadémus\nDeo autem manifésti sumus\nSpero autem et in consciéntii\nvestris maniféstos nos ess\nNon iterum commendámus no;\nvobis, sed occasiónem damus\nvobis gloriándi pro nobis : ut\nhabeátis ad eos, qui in fácie\ngloriántur, et non in corde.\nSive enim mente excédimus\nDeo : sive sóbrii sumus, vobis,\nCáritas enim Christi urget nos.\n\nFERIA SEXTA.\n\nDe Epístola secunda ad\nCorínthios.\nLectio j. Cap. 7.\nH*5 ergo habéntes promis\nsiónes caríssimi, mundémus nos ab omni inquinaménto carnis, et spíritus, perficiéntes sanctificatiónem in timóre\nDei. Cápite nos. Néminem lesimus,néminem corrupimus,néminem circum vénimus. Non ad\ncondemnatiónem vestramdico: '\nprædiximus enim quod in córdibus nostris estis ad commoriéndum, et ad convivéndum.\nLectio ij.\n\nULTA mihi fiducia est apud\nM vos, multa mihi gloriatio\npro vobis, replétus sum conso\nlatióne, superabundo gáudio\nin omni tribulatióne nostra.\nNam et cum venissémus In\nMacedóniam, nullam réquiem\nhábuit caro nostra, sed om.\nnem tribulatiónem passt SU\nmus : foris pugnae, intus timo\nres. Sed qui consolátur humt\nles, consolátus est nos Deus\nin advéntu Titi.\n\ne —\"",
+ "chars": 2387,
+ "word_count": 387,
+ "mean_conf": 89.23,
+ "weak_pct": 7.75,
+ "weak_words": [
+  [
+   68.0,
+   "filii"
+  ],
+  [
+   48.8,
+   "sedificatiónem"
+  ],
+  [
+   5.8,
+   "zetérnam"
+  ],
+  [
+   44.1,
+   "quie"
+  ],
+  [
+   58.7,
+   "cupiéntes"
+  ],
+  [
+   58.7,
+   ":"
+  ],
+  [
+   55.0,
+   "ígitur"
+  ],
+  [
+   14.3,
+   "praesséntes"
+  ],
+  [
+   64.6,
+   "illi."
+  ],
+  [
+   0.0,
+   "EPIPHANILZ,"
+  ],
+  [
+   47.1,
+   "qas"
+  ],
+  [
+   45.5,
+   "Dg."
+  ],
+  [
+   45.9,
+   "sumus"
+  ],
+  [
+   56.8,
+   "consciéntii"
+  ],
+  [
+   55.3,
+   "ess"
+  ],
+  [
+   63.7,
+   "commendámus"
+  ],
+  [
+   31.8,
+   "damus"
+  ],
+  [
+   66.7,
+   "7."
+  ],
+  [
+   67.2,
+   "H*5"
+  ],
+  [
+   61.0,
+   "promis"
+  ],
+  [
+   51.1,
+   "le-"
+  ],
+  [
+   3.6,
+   "circum"
+  ],
+  [
+   3.6,
+   "vénimus."
+  ],
+  [
+   66.3,
+   "preediximus"
+  ],
+  [
+   20.2,
+   "conso"
+  ],
+  [
+   60.8,
+   "In"
+  ],
+  [
+   56.0,
+   "om."
+  ],
+  [
+   66.0,
+   "SU"
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "—\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

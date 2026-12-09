@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 1485,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM DEF\n\ncórum tríbue peccatórum : ut\nindulgéntiam, quam semper\noptavérunt, pus supplicatiónibus consequántur. Qui vivis\net regnas cum Deo Patre in\nunitáte Spíritus sancti Deus,\ner ómnia secula saeculórum.\nNK. Amen. í\n\nVinita ultima Oratione, non\nsubdatur Dóminus vobíscum.,\nneque Benedicámus Dómino.,\naeque Fidélium., sed tantum :\nRequiéscant in pace. Ej. Amen.\nPostea dicatur Pater noster.,\nnisi immediate dicendum fuerit Matutinum Defunctorum,\naut Completorium diei.\n\nAD MATUTINUM.\nNon dicatur Pater noster.,\nneque Credo., neque Dómine\nlábia mea  apéries., neque\nDeus in adjutórium., neque\nVenite exsultémus., sed absolute inchoetur.\n\nIN I. NOCTURNO.\nPsalmus 5.\nERBA mea áuribus pércipe\nDómine, * intéllige clamórem meum.\n\nInténde voci oratiónis meæ, *\nrex meus et Deus meus.\n\nQuóniam ad te orábo : *\nDómine mane exáudies vocem\nmeam.\n\nMane astábo tibi et vidébo : *\nquóniam non Deus volens iniquitátem tu es.\n\nNeque habitábit juxta te malignus : * neque permanébunt\ninjusti ante óculos tuos.\n\n, Odísti omnes, qui operántur\niniquitátem : * perdes omnes,\nqui loquuntur mendácium.\n\nVirum sánguinum et dolósum\nabominábitur Dóminus : * ego\nautem in multitudine miseriCórdiæ tuæ.\nFUNCTORUM. 179*\n\nIntroíbo in domum tuam : *\nadorábo ad templum sanctum\ntuum in timóre tuo.\n\nDómine deduc me in justitia\ntua : * propter inimicos meos\ndirige in conspéctu tuo viam\nmeam.\n\nQuóniam non est in ore\neórum véritas : * cor eórum\nvanum est.\n\nSepulcrum patens est guttur\neórum, * linguis suis dolóse\nagébant, * judica illos Deus.\n\nDécidant a  cogitatiónibus\nsuis, * secundum multitudinem impietátum eórum ex pélle\neos, * quóniam irritavérunt te\nDóminc.\n\nEt læténtur omnes, qui sperant in te, * in ætérnum exsultábunt : et habitábis in eis.\n\nEt gloriabuntur in te omnes,\nqui díligunt nomen tuum, *\nquóniam tu benedices justo.\n\nDómine, ut scuto bonae voluntátis tuæ * coronásti nos.\n\nAna. Dírige Dómine Deus\nmeus in conspéctu tuo viam\nmeam.\n\nPsalmus 6.\n\nOMINE, ne in furóre tuo\nárguas me, * neque in ira\ntua corripias me.\n\nMiserére mei Dómine quóniam infírmus sum : * sana\nme Dómine quóniam conturbáta sunt ossa mea.\n\nEt ánima mea turbáta est\nvalde : * sed tu Dómine usquequo? : -\n\nConvértere Dómine, et éripe\nánimam meam : * salvum me\nfac propter  misericórdiam\ntuam, :\n\nQuóniam non est in morte\nqui memor sit tui : * in inférno\nautem quis confitébitur tibi?",
+ "chars": 2345,
+ "word_count": 397,
+ "mean_conf": 90.65,
+ "weak_pct": 5.54,
+ "weak_words": [
+  [
+   15.9,
+   "77777"
+  ],
+  [
+   52.5,
+   "córum"
+  ],
+  [
+   0.0,
+   "saeculórum."
+  ],
+  [
+   29.9,
+   "NK."
+  ],
+  [
+   0.0,
+   "í"
+  ],
+  [
+   32.7,
+   "Vinita"
+  ],
+  [
+   60.8,
+   "sed"
+  ],
+  [
+   69.7,
+   "Matutinum"
+  ],
+  [
+   53.1,
+   " apéries.,"
+  ],
+  [
+   53.4,
+   "Venite"
+  ],
+  [
+   67.3,
+   "orábo"
+  ],
+  [
+   57.8,
+   "Córdize"
+  ],
+  [
+   48.1,
+   "tuze."
+  ],
+  [
+   56.0,
+   "justitia"
+  ],
+  [
+   46.0,
+   "ex"
+  ],
+  [
+   46.0,
+   "pélle"
+  ],
+  [
+   43.6,
+   "Dóminc."
+  ],
+  [
+   61.3,
+   "benedices"
+  ],
+  [
+   65.9,
+   "coronásti"
+  ],
+  [
+   30.0,
+   "corripias"
+  ],
+  [
+   48.0,
+   ":"
+  ],
+  [
+   38.4,
+   ":"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

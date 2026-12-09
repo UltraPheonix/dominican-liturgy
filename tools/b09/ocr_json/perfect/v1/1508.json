@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1508,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "202* ORATIO PRO CAI\n\nPsalmus Miserére mei Deus.,\npag. 195* : et in fine. dicatuc\nGlória Patri.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.\nsecreto, Et ne nos inducas in\ntentatiónem. hy. Sed líbera nos\na malo.\n\nX. Dispérsit. et reliqua omnia\ndicantur quæ post prandium.\ndici consueverunt, ut pag.201*\nnotatum est.\n\n* Quando sedentibus ad refectionem Fratribus auditum\nfuerit signum, quod fieri solet\ncum Frater penitus morti appropinquaverit, si fuerint in\nprincipio refectionis aut in medio, velociter exeant omnes,\nomisso Tu autem. et accurrant\nad morientem dicentes : Credo\nin Deum, et prosequantur totum tam alte ut possit audiri,\nrepetendo quousque ad infirmum pervencrint. Completis\nautem quæ deCommendatione\nanime in transitu existentis,\nde Suffragiis egressa anima\ndicendis ctc., pag. 240* et seuentibus notata sunt, ad reectionem redeant, ita tamen\nut nola non pulsetur, nec\nBenedictio repetatur; sed Lector incipiat ubi dimiserat.\n\nQuod etiam fiat in Quadragesima.\n\n* Si vero, audito signo przedicto, circa finem refectionis\nfuerint, innuente Priore dica-\ntur Tu autem. Et dicto brcvi-\nter Versu Confiteántur. vel\nMemóriam., subjungente Heb-\ndomadario Agimus tibi grá-\ntias, vel Benedíctus Deus in\ndonis suis, absque l'salmo,\nStatim exeant dicentes Credo |.\n1n Deum., ut supra.\nPITULO GENERALI.\n\n—\n\nDE COLLATIONE.\n\nPrammisso Benedícite., detur\nBenedictio : Largítor ómnium\nbonórum bene »1* dícat potum\nservórum suórum. h. Amen.\n\nFinita Collatione dicatur y,\nAdjutórium nostrum in nómine\nDómini. NK. Qui fecit cœlum\net terram.\n\nORATIO\n\nPRO CAPITULO GENERALI\n\nET EUNTIBUS AD ILLUD.\n\nAnno quo celebrandum fuerit Capitulum generale, Feria\nsecunda post Octavam Paschæ\net deinceps usque ad sextam\nFeriam ante Pentecosten inclusive, omni die, nisi sit\nfestum Totum Duplex, finito\nPater noster. quod dicitur post\nNonam, vcl post Officium Defunctorum, si fiat a Conventu\nimmediate post Nonam, dicatur Psalmus Ad te levávi. ab\nutroque Choro alternatim,\nCantore ex parte Hebdomadarii incipiente.\n\nPsalmus 122.\n\nA? te levávi óculos meos, *\nqui hábitas in celis.\n\n, Ecce sicut óculi servórum, *\nin mánibus dominórum suórum.\n\nSicut óculi ancíllae in mánibus dóminæ suæ : * ita óculi\nnostri ad Dóminum Deum nostrum, donec misereátur nostri.\n\nMiserére nostri Dóminc, miserére nostri : * quia multum\nrepléti sumus despectióne :\nQuia multum repléta est ánima nostra:* oppróbrium abundántibus, et despéctio supérbis.\n\nGlória Patri... Sicut erat...",
+ "chars": 2455,
+ "word_count": 395,
+ "mean_conf": 90.15,
+ "weak_pct": 7.09,
+ "weak_words": [
+  [
+   25.4,
+   "dicatuc"
+  ],
+  [
+   0.0,
+   "eléison."
+  ],
+  [
+   0.0,
+   "Christe"
+  ],
+  [
+   41.3,
+   "hy."
+  ],
+  [
+   54.7,
+   "X."
+  ],
+  [
+   33.8,
+   "sedentibus"
+  ],
+  [
+   62.5,
+   "quae"
+  ],
+  [
+   53.4,
+   "anime"
+  ],
+  [
+   65.4,
+   "egressa"
+  ],
+  [
+   64.9,
+   "prze-"
+  ],
+  [
+   41.3,
+   "brcvi-"
+  ],
+  [
+   57.1,
+   "|"
+  ],
+  [
+   60.1,
+   "l'salmo,"
+  ],
+  [
+   60.1,
+   "|"
+  ],
+  [
+   68.3,
+   "Statim"
+  ],
+  [
+   60.7,
+   "1n"
+  ],
+  [
+   50.8,
+   "—"
+  ],
+  [
+   48.2,
+   "Prammisso"
+  ],
+  [
+   68.2,
+   "Benedícite.,"
+  ],
+  [
+   22.5,
+   "»1*"
+  ],
+  [
+   51.2,
+   "h."
+  ],
+  [
+   27.8,
+   "Finita"
+  ],
+  [
+   57.4,
+   "NK."
+  ],
+  [
+   53.5,
+   "Feria"
+  ],
+  [
+   60.3,
+   "Pasch:e"
+  ],
+  [
+   67.8,
+   "celis."
+  ],
+  [
+   25.8,
+   "nostri"
+  ],
+  [
+   25.8,
+   "ad"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

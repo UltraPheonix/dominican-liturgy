@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 193,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "SABBATO AD :\n\nMóyses, et Aaron in sacerdotibus ejus : * et Sámuel inter eos, qui invocant nomen\n\n£]us :\n\nInvocábant Dóminum, etipse\nexaudiébat eos : * in columna\nnubis loquebátur ad eos.\n\nCustodiébant testimónia\nejus, * et pracéptum quod\ndedit illis.\n\nDómine Deus noster tu exaudiébas eos : * Deus tu propitius fuísti eis, et ulciscens\nin omnes adinventiónes eórum.\n\nExaltáte Dóminum Deum\nnostrum, * et adoráte in monte\nsancto ejus : * quóniam sanctus Dóminus Deus noster.\n\nAna. Quia mirabilia fecit Dóminus.\n\nPsalmus o9.\n\nUBILATE Deo omnis terra : *\nservite Dómino in lætitia.\nIntroíte in conspéctu ejus, *\n\nin exsultatióne.\n.Scitóte quóniam Dóminus\nipse est Deus : * ipse fecit nos,\net non ipsi nos :\n\nPópulus ejus, et oves páscuce\nejus : * introíte portas ejus in\nconfessióne, * átria ejus in\nhymnis : confitémini illi.\n\nLaudáte nomen ejus : quóniam suávis est Dóminus, * in\ndtérnum misericórdia ejus, *\net usque in generatiónem et\ngeneratiónem véritas ejus.\n\nPsalmus 1oa.\n\nMP'SiRIcoRDIsM. et judiYÀ cium * cantábo tibi Dómine :\n\n, Psallam, et intélligam in via\nimmaculáta, * quando vénies\nad me,\n\nPerambulábam in innocéntia\n\n——— — —.\n—\n\nMATUTINUM. 11I\n\ncordis mei, * in médio domus\nmese,\n\nNon proponébam ante óculos meos rem injustam : * faciéntes prævaricatiónes odívi.\n\nNon adhosit mihi cor pravum : * declinántem a me malignum non cognoscébam.\n\nDetrahéntem secréto próximo suo, * hunc persequébar.\n\nSupérbo óculo, et insatiábili\ncorde, * cum hoc non edébam.\n\nOculi mei ad fidéles terræ ut\nsédeant mecum : * ámbulans\nin via immaculáta, hic mihi\nministrábat.\n\nNon habitábit in médio domus meæ qui facitsupérbiam:*\nqui lóquitur iníqua, non diréxit\nin conspéctu oculórum meórum,\n\nIn matutíno interficióbam\nomnes peccatóres terrae : * ut\ndispérderem de civitáte Dómini omnes operántes iniquitátem.\n\nAna. Jubiláte Deo omnis terra.\n\nPsalmus 1or.\n\nDomine exáudi oratiónem\nmeam : * et clamor meus\nad te véniat.\n\nNon avértas fáciem tuam a\nme : * in quacumque die tríbulor, inclina ad me aurem\ntuam.\n\nIn quacumque dieinvocávero\nte, * velóciter exáudi me.\n\nQuia defecérunt sicut fumus\ndies mei : * et ossa mea sictit\ncrémium aruérunt.\n\nPercuussus sum ut fcenum, et\náruit cor meum : * quia oblitus\nsum comédere panem meum.\n\nA voce gémitus mei * adhæsit os meum carni meæ.\n\nb\n*\nLI",
+ "chars": 2273,
+ "word_count": 403,
+ "mean_conf": 89.0,
+ "weak_pct": 7.69,
+ "weak_words": [
+  [
+   10.8,
+   "dotibus"
+  ],
+  [
+   52.6,
+   "£]us"
+  ],
+  [
+   67.3,
+   "pracéptum"
+  ],
+  [
+   52.7,
+   "pitius"
+  ],
+  [
+   68.0,
+   "eó-"
+  ],
+  [
+   63.1,
+   "€"
+  ],
+  [
+   44.4,
+   "UBILATE"
+  ],
+  [
+   37.2,
+   ":"
+  ],
+  [
+   69.2,
+   "*"
+  ],
+  [
+   19.4,
+   "servite"
+  ],
+  [
+   29.4,
+   "lzetitia."
+  ],
+  [
+   60.2,
+   "Introíte"
+  ],
+  [
+   38.2,
+   ".Scitóte"
+  ],
+  [
+   69.7,
+   "páscuce"
+  ],
+  [
+   38.5,
+   "introíte"
+  ],
+  [
+   59.2,
+   "€"
+  ],
+  [
+   17.5,
+   "dtérnum"
+  ],
+  [
+   55.2,
+   "et"
+  ],
+  [
+   38.3,
+   "1oa."
+  ],
+  [
+   0.0,
+   "MP'SiRIcoRDIsM."
+  ],
+  [
+   45.5,
+   "———"
+  ],
+  [
+   52.6,
+   "—"
+  ],
+  [
+   32.9,
+   "—."
+  ],
+  [
+   29.5,
+   "odívi."
+  ],
+  [
+   54.6,
+   "adhosit"
+  ],
+  [
+   63.2,
+   "lignum"
+  ],
+  [
+   18.3,
+   "quacumque"
+  ],
+  [
+   58.6,
+   "Percuüssus"
+  ],
+  [
+   62.0,
+   "b"
+  ],
+  [
+   59.8,
+   "*"
+  ],
+  [
+   48.5,
+   "LI"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

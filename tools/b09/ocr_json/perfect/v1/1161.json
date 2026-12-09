@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1161,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "IN OCTAVA S. VINCENTI\n\nLO aur . .\n\nPsalmi tres et Versiculus (cui\naddatur Alleluia.) de Com- |:\nmuni unius Confessoris secundum ordinem Nocturnorum.\nAnte Lectiones, nisi legenda\nfuerit Homilia, dentur Benedictiones secundum ordinem\nNocturnorum, ut pag. 1071.\nnotatum est. Si vero legenda\nfuerit Homilia, detur Benedictio Evangélica léctio. cum\nduabus sequentibus tertii Nocturni.\n\nLectio prima et Lectio secunda (nisi legenda fuerit Homilia) erunt de Scriptura currente; secus, erunt de Homilia\nDominicali.\n\nPrima die infra Octavam erit\ntertia Lectio Evangélico muneri, ut pag. roó6s. secunda vero die Sacri Palátii. ut\npag. 1066.\n\nTria Responsoria dicantur\nsecundum Feriam,ut pag.1062.\naddito suis locis Allelua.\n\nIn tertio Responsorio post\nGlória Patri. non repetatur\nresumptio, quæ est notata post\nVersum, sed resumatur tantum Alleluia.\n\nNon reincipiatur tertium Responsorium, sed dicatur Canticum Te Deum laudámus.\n\n1 Tempore Resurrectionis, de\nCruce fiat Memoria in Laudibus et Vesperis :\n\nAd Memoriam de Cruce in\nLaudibus Ana. Crucifixus surréxit a mórtuis, et redémit\nnos, alleluia, alleluia.\n\nY. Dicite in natiónibus, alleluia. E. Quia Dóminus regnávita ligno, alleláia. Oratio.\nDs qui pro nobis Filium\n\ntuum Crucis patibulum\n\nSubíre voluisti, ut inimici à\n\nnobis expélleres potestátem,\nconcéde nobis fámulis tuis ut\nResurrectiónis grátiam consequámur. Per eumdem.\n\nAd Memoriam de Cruce in\nVesperis Ana.Crucem sanctam\nsubiit qui inférnum confrégit :\naccínctus est poténtia, surrécxit die tértia, alleluia.\n\ny. Dícite in natiónibus. et\nOratio Deus, qui pro nobis., ut\nad Memoriam in Laudibus.\n\nCetera ut per Octavam S.Vincentii infra Quadragesimam,\naddito suis locis Alleluia.\n\nIN OCTAVA S. VINCENTII\nTEMPORE PASCHALI.\nSIMPLEX.\n\n1 Octava dies S. Vincentii\n\nimpedita fuerit, de ipsa fiat\nMemoria in utrisque Vesperis\net Laudibus.\n\nAd Memoriam de Octava dic\nS. Vincentii in jJ. Vesperis Ana.\nQui prophético fretus lumine\nmira de mundi fine dócuit, in\noccíduo terrae cárdine ut sol\nVincéntius occubuit : et septus\nangelórum ágmine, lucidas\ncieli sedes ténuit, alleluia.\n\nY. Ora pro nobis. et Oratio\nDeus, qui géntium. ut in ij.\nVesperis Festi, pag. 1074-\n\nAd Memoriam in Laudibus\nAna. Cujus vitae sincéra purttas virgináli candóre nituit,\nsalutáris doctrínæ véritas przedicándo ubíque cláruit, illi\nsumma Bónitas géminam pro\n\nméritis corónam tribuit, alleluia.\n\nVersiculus de Communi unius\nConfessoris, cumAlleluia., Oratio Deus, qui géntium ut in ij.\nVesperis Festi, pag. 1074-",
+ "chars": 2482,
+ "word_count": 394,
+ "mean_conf": 89.61,
+ "weak_pct": 6.85,
+ "weak_words": [
+  [
+   41.6,
+   "LO"
+  ],
+  [
+   0.0,
+   "aur"
+  ],
+  [
+   60.0,
+   "(cui"
+  ],
+  [
+   60.0,
+   "|"
+  ],
+  [
+   0.0,
+   "Alleluia.)"
+  ],
+  [
+   52.5,
+   "Com-"
+  ],
+  [
+   52.5,
+   "|:"
+  ],
+  [
+   67.9,
+   "Bene-"
+  ],
+  [
+   64.2,
+   "ordinem"
+  ],
+  [
+   64.2,
+   "|"
+  ],
+  [
+   58.8,
+   "roó6s."
+  ],
+  [
+   9.2,
+   "Crucifixus"
+  ],
+  [
+   4.3,
+   "réxit"
+  ],
+  [
+   51.2,
+   "a"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   29.8,
+   "lüia."
+  ],
+  [
+   41.6,
+   "E."
+  ],
+  [
+   63.4,
+   "alleláia."
+  ],
+  [
+   43.3,
+   "Ds"
+  ],
+  [
+   65.6,
+   "Subíre"
+  ],
+  [
+   35.4,
+   "surréc-"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   48.2,
+   "PASCHALI."
+  ],
+  [
+   65.3,
+   "ágmine,"
+  ],
+  [
+   16.6,
+   "cieli"
+  ],
+  [
+   16.7,
+   "Ana."
+  ],
+  [
+   61.6,
+   "prze-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

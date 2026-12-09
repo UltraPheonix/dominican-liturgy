@@ -1,0 +1,56 @@
+{
+ "volume": 1,
+ "pdf_page": 3,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 210.0,
+ "text": "BREVIAR\n\nJUXTA RIT\n\nS. ORDINIS PRæT\nAPOSTOLICA AUCTORITATI\nREVERENDISSIMI\n\nFRATRIS HYACINTHI M\nEJUSDEM ORDINIS MAGIS!\n\nJUSSU RECOGNITUM\n\nANNO DOMINI M.D!\n\nPARS PRI\n\nROMJE\n\nIN HOSPITIO REVERENDISSIMI\nJUM\n\nUM\n\nJICATORUM\n\nE APPROBATUM\n\nPATRIS\n\nARILE CORMIER\n\nl'RI GENERALIS\nET EDITUM\n\nCCCC.IX.\n\nOR\n\n. MAGISTRI ORDINIS.",
+ "chars": 315,
+ "word_count": 44,
+ "mean_conf": 79.73,
+ "weak_pct": 22.73,
+ "weak_words": [
+  [
+   35.7,
+   "PRZET"
+  ],
+  [
+   13.3,
+   "HYACINTHI"
+  ],
+  [
+   52.2,
+   "MAGIS!"
+  ],
+  [
+   30.8,
+   "M.D!"
+  ],
+  [
+   10.7,
+   "PRI"
+  ],
+  [
+   19.1,
+   "JUM"
+  ],
+  [
+   67.8,
+   "|"
+  ],
+  [
+   8.9,
+   "ARILE"
+  ],
+  [
+   67.5,
+   "l'RI"
+  ],
+  [
+   59.9,
+   "."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.07
+}

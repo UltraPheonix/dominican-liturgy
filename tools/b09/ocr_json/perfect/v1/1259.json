@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1259,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "pue\n\nDIE XXII. MAIL. S. SERY\nM a\nDIE XXII. MAII.\nS. SERVATII\nEPISC. ET CONF.\nTOTUM DUPLEX. Oratio.\n«AUDI, quæsumus Dómine,\npreces nostras, quas in\nbeáti Servátii Confessóris tui\natque Pontíficis solemnitáte\ndeférimus : ut qui tibi digne\nméruit famulári, ejus intercedéntibus méritis, ab ómnibus\nnos absólvas peccátis. Per.\n\nIN NOCTURNO.\nDe libro secundo\nMachabaórum.\nLectio j. Cap. 15.\nACHAB/EUS autem semper\nconfidébat cum omni spe\nauxilium sibi a Deo adfuturum. Et hortabátur suos ne\nformidárent ad advéntum natiónum, sed in mente habérent\nadjutória sibi a Deo facta. Síngulos autem illórum armávit\nsermónibus óptimis, expósito\ndigno fide sómnio, per quod\nunivérsos lætificávit. Erat autem hujuscémodi visus: Oníam,\nqui fuerat Summus Sacérdos,\nmanus protendéntem, oráre\npro omni pópulo Judaeórum.\nPost hoc apparuisse et álium\nvirum ætáte et glória mirábilem, et magni decóris habitudine circa illum. Respondéntem vero Oníam dixísse : Hic\nest fratrum amátor, et pópuli\nIsrael : hic est, qui multum\norat pro pópulo, et univérsa\nsancta civitáte, Jeremías prophéta Dci.\n\nLectio ij.\nERVATIUS e generósa virórum stirpe éditus, nobíliter\n\nDatus, nobiliusque conversátus est. Tungrénsis Episcopus\ncreatus, sanctitáte et doctrína\n\nsuo témpore flóruit. Intérfuit\nconcilio Sardicénsi, ubi fides\nNicænæ synodi confirmáta est,\net in Ariminénsi constantissimus est hábitus. Missus a Magnéntio tyránno, una cum\nsancto Maximino Treverénsi\nEpíscopo, ad Constántium imperatórem legátus, cum Alexandriam appulísset, a sancto\nAthanásio honorifice excéptus\nest Rédiens in Gállias, oves\nDomínicas ab insidiatóre lupo\nprotéxit : et pro eísdem, etsi\ngládius persecutóris défuit,\nparátus tamen erat perférre\nmartyrium. Nam ex quo erat,\nut testátur Gregórius Turonénsis, eximiæ sanctitátis Epíscopus, vigiliis et jejuniis vacans,\ncrebro lacrimárum imbre perfusus Dómini misericórdiam\nprecabátur ne unquam bárbaras gentes in Gálliam veníre\npermítteret.\nLectio iij.\nVOD sancti Przesulis singuláre patrocinium étiam\nOrdini Praedicatórum, postquam in Beatórum collégio\nadscriptus fuit, mirábili plane\nmodo pátuit. Nam cum Ludovícus Bávarus, Ecclésiæ ac\neidem Ordini infensissimus,\ncertiorátus esset de Frátribus\nin suis ditiónibus convocátis\npro capítulo generáli habéndo,\nut eos interficeret molítus est\ninsídias. Servátius, in somnis\ncuidam ex nostris appárens,\nuti nionuménta testántur, admónitos Fratres vóluit ut ad\náliam fugerent civitátem : atque ita illos ab inevitábili caede liberávit. Unde ob vindicàtum Ordinem ab imminénti\ntanto perículo, Patres decrevérunt ut de sancto Servátio\n\n4",
+ "chars": 2567,
+ "word_count": 395,
+ "mean_conf": 89.74,
+ "weak_pct": 6.58,
+ "weak_words": [
+  [
+   44.8,
+   "pue"
+  ],
+  [
+   49.2,
+   "XXII."
+  ],
+  [
+   45.6,
+   "M"
+  ],
+  [
+   36.6,
+   "a"
+  ],
+  [
+   32.2,
+   "«AUDI,"
+  ],
+  [
+   69.7,
+   "atque"
+  ],
+  [
+   54.4,
+   "solemnitáte"
+  ],
+  [
+   23.6,
+   "Machabaórum."
+  ],
+  [
+   18.5,
+   "auxilium"
+  ],
+  [
+   2.2,
+   "lzetificávit."
+  ],
+  [
+   63.9,
+   "Judaeórum."
+  ],
+  [
+   67.3,
+   "apparuisse"
+  ],
+  [
+   69.1,
+   "orat"
+  ],
+  [
+   69.3,
+   "nobíliter"
+  ],
+  [
+   0.0,
+   "Episcopus"
+  ],
+  [
+   50.4,
+   "creatus,"
+  ],
+  [
+   36.9,
+   "Epíscopo,"
+  ],
+  [
+   64.3,
+   "honorifice"
+  ],
+  [
+   46.0,
+   "eximize"
+  ],
+  [
+   55.4,
+   "Epísco-"
+  ],
+  [
+   45.0,
+   "VOD"
+  ],
+  [
+   44.7,
+   "Ecclésiee"
+  ],
+  [
+   0.0,
+   "cuidam"
+  ],
+  [
+   65.7,
+   "cae-"
+  ],
+  [
+   56.0,
+   "vindicà-"
+  ],
+  [
+   41.6,
+   "Servátio"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

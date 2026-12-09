@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 133,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "FERIA SECUNDA .\n\nIntelléctum tibi dabo, et\ninstruam te in via hac, qua\ngradiéris : * firmábo super te\nóculos meos.\n\nNolite fieri sicut equus et\nmulus, * quibus non est intel.\nléctus.\n\nIn camo et freno maxillas\neórum constrínge, * qui non\nappróximant ad te.\n\nMulta flagélla peccatóris, *\nsperántem autem in Dómino\nmisericórdia circumdabit.\n\nLzatámini in Dómino et exsultáte justi, * et gloriámini\nomnes recti corde.\n\nAna. In tua justítia libera me\nDómine.\n\nPsalmus 32.\nXSULTATE justi in Dómino : * rectos decet collaudaátio.\n\nConfitémini Dómino in cithara : * in psaltério decem chordárum psálhte illi.\n\nCantáte ei cánticum novum:*\nbene psállite ei in vociferatióne.\n\nQuia rectum est verbum Dómini, * et ómnia ópera ejus in\nfide.\n\nDiligit misericórdiam et judicium : * misericórdia Dómini\nplena est terra.\n\nVerbo Dómini caeli firmáti\nsunt : * et spíritu oris ejus\nomnis virtus eórum.\n\nCóngregans sicut in utre\naquas maris : * ponens in thesauris abyssos.\n\nTimeat Dóminum omnis terrà:*abeoautem commoveántur omnes inhabitántes orbem.\n\nQuóniam ipse dixit, et facta\nsunt : * ipse mandávit, et creáta sunt.\n\nDóminus díssipat consilia\n\ngéntium : * réprobat autem\ncogitatiónes populórum, et réprobat consilia principum.\n\nConsílium autem Dómini in\naetérnum manet : * cogitatiónes cordis ejus in generatióne\net generatiónem.\n\nBeáta gens, cujus est Dóminus Deus ejus: * pópulus, quem\nelégit in hereditátem sibi.\n\nDe caelo respéxit Dóminus :*\nvidit omnes filios hóminum.\n\nDe praparáto  habitáculo\nsuo * respéxit super omnes,\nqui hábitant terram.\n\nQui finxit singillátim corda\neórum : * qui intélligit ómnia\nópera eórum.\n\nNon salvátur rex per multam\nvirtutem : * et gigas non salvábitur in multitudine virtutis\nsuæ.\n\nFallax equus ad salutem :\nin abundántia autem virtutis\nsuæ non salvábitur.\n\nEcce óculi Dómini super mctuéntes eum : * et in eis, qui\nsperant super misericórdia\nejus.\n\nUt éruat a morte ánimas eórum : * et alat eos in fame.\n\nAnima nostra sustinet Dóminum : * quóniam adjutor et\nprotéctor noster est.\n\nQuia in eo lætábitur cor nostrum : * et in nómine sancto\nejus sperávimus,\n\nFiat misericórdia tua Dómine super nos : * quemádmodum sperávimus in te.\n\n*\n\nPsalmus 33.\nENEDICAM Dóminum in\nomni témpore : * semper\n\nlaus ejus in ore meo.\n\nIn Dómino laudábitur ánima\nmea : * áudiant mansuéti, et\nlæténtur.",
+ "chars": 2301,
+ "word_count": 399,
+ "mean_conf": 89.93,
+ "weak_pct": 6.27,
+ "weak_words": [
+  [
+   0.0,
+   "dabo,"
+  ],
+  [
+   48.3,
+   ":"
+  ],
+  [
+   32.6,
+   "Nolite"
+  ],
+  [
+   61.2,
+   "intel."
+  ],
+  [
+   45.9,
+   "Lzatámini"
+  ],
+  [
+   65.4,
+   "Dómine."
+  ],
+  [
+   57.1,
+   "daátio."
+  ],
+  [
+   56.4,
+   "Cantáte"
+  ],
+  [
+   13.8,
+   "caeli"
+  ],
+  [
+   59.3,
+   "omnis"
+  ],
+  [
+   61.6,
+   "utre"
+  ],
+  [
+   68.9,
+   "sauris"
+  ],
+  [
+   27.2,
+   ":"
+  ],
+  [
+   27.2,
+   "*"
+  ],
+  [
+   40.9,
+   "Dómini"
+  ],
+  [
+   55.6,
+   "aetérnum"
+  ],
+  [
+   10.9,
+   "caelo"
+  ],
+  [
+   69.1,
+   ":*"
+  ],
+  [
+   0.0,
+   "omnes,"
+  ],
+  [
+   40.1,
+   "eó-"
+  ],
+  [
+   50.3,
+   "süstinet"
+  ],
+  [
+   67.9,
+   "noster"
+  ],
+  [
+   65.3,
+   ":"
+  ],
+  [
+   65.3,
+   "*"
+  ],
+  [
+   66.5,
+   "lzeténtur."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

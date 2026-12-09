@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 678,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "593 FERIA Jil. POST D\n\nO Dómine quia ego servus\ntuus : * ego servus tuus, et filius ancillae tuæ.\n\nDirupisti víncula mea : * tibi\nsacrificábo hóstiam laudis, et\nnomen Dómini invocábo.\n\nVota mea Dómino reddam in\nconspéctu omnis pópuli ejus: *\nin átriis domus Dómini, in\nmédio tui Jerusalem.\n\nAntiphona super Psalmos,\nCapitulum et Hymnus ut in\nj. Vesperis, pag. 58r.\n\nFactus est sudor ejus.\nKR. Sicut guttæ sánguinis,\n\nAd Magnificat Ana, Ecce,\nappropinquavit hora, et Fílius\nhóminis tradétur in manus\npeccatórum. Oratio.\nDy Jesu Christe, qui in\n\nhorto verbo et exémplo\nnos oráre docuísti ad tentatiónum pericula superánda : concéde propítius ut nos, oratióni\nsemper inténti, ejus copiósum\nfructum cónsequi mereámur.\nQui vivis,\n\nFERIA 1IIl. POST DOM. SEXAG.\n\nIN COMMEMOR. PASSIONIS\nD. N, JESU CHRISTI.\n\nTOTUM DUPLEX.\nAD IL VESPERAS.\n\nSuper Psalmos Ana., Cálicem\nsalutáris accipiam : et nomen\nDómini invocábo. Psalmus\nCrédidi. cum ceteris ut in secundis Vesperis, pag. 604.\n\nCapitulum. Philipp. 2.\n\nRATRES, Hoc enim sentíte\n\nin vobis, quod et in Christo\nJesu : qui cum in forma Dei\nesset, non rapinam arbitrátus\nEst esse se aequálem Deo : sed\nsemetipsum exinanivit formam servi accípiens, in similiJOM. SEXAGESINLE.\n\ntudinem hóminum factus, et\nhábitu invéntus ut homo, Hy.\nmiliávit semetipsum factus\nobédiens usque ad mortem,\nmortem autem crucis.\n\nv. Vinea mea elécta, ego te\nplantávi, dicit Dóminus : et ty\nfacta es mihi nimis amára,\n* Quia parásti crucem Salvatór1 tuo. Y. Pópule meus,\nquid feci tibi, aut in quo contristáàvi te? respónde mihi. —\nQuia. Glória. Quia.\n\nHymnus.\nARENTES Oculi spárgite\nlácrimas,\nEt luctu résonent intima córdium :\nIllátas réfero Numini ab impiis\nPoenas et fera vulnera.\nAcCINCTA heu! gládiis turba satéllitum —\nArréptum Dóminum fustibus\nimpetit :\nNunc cædit cólaphis, nunc\nquatit hórridis\nDivinum caput ictibus.\nHAUD finis scéleri : tráditur\nimprobo\nChristus carniífici; nec mora,\nbárbarus\nIn Regem superum non timet impio\nAusu vértere déxteram.\nAuDITE o pópuli : Numen\namábile,\nManánte ex humeris ándique\nsánguine,\nLictóris rábidi sustinet impetum,\nEt vocem premit innocens.\nQuis non illácrimet? Jam\nnova cóndidit\nTorménta indómita gentis\niniquitas :\nInfigit cérebro, proh dolor:\néfferis\nSertum vépribus ásperum.\n\n- ER",
+ "chars": 2247,
+ "word_count": 366,
+ "mean_conf": 88.26,
+ "weak_pct": 9.02,
+ "weak_words": [
+  [
+   38.3,
+   "Jil."
+  ],
+  [
+   0.0,
+   "Jerusalem."
+  ],
+  [
+   8.0,
+   "KR."
+  ],
+  [
+   51.1,
+   "appropinquavit"
+  ],
+  [
+   0.0,
+   "Dy"
+  ],
+  [
+   44.1,
+   "docuísti"
+  ],
+  [
+   32.7,
+   "1IIl."
+  ],
+  [
+   56.2,
+   "IL"
+  ],
+  [
+   68.7,
+   "604."
+  ],
+  [
+   39.0,
+   "sentíte"
+  ],
+  [
+   34.5,
+   "rapinam"
+  ],
+  [
+   54.2,
+   "exinanivit"
+  ],
+  [
+   53.9,
+   "JOM."
+  ],
+  [
+   48.1,
+   "SEXAGESINLE."
+  ],
+  [
+   42.8,
+   "tór1"
+  ],
+  [
+   60.1,
+   "tristáàvi"
+  ],
+  [
+   43.0,
+   "Oculi"
+  ],
+  [
+   51.6,
+   "luctu"
+  ],
+  [
+   51.7,
+   "Illátas"
+  ],
+  [
+   56.5,
+   "—"
+  ],
+  [
+   67.4,
+   "czdit"
+  ],
+  [
+   50.0,
+   "HAUD"
+  ],
+  [
+   39.6,
+   "carniífici;"
+  ],
+  [
+   66.3,
+   "AuDITE"
+  ],
+  [
+   23.0,
+   "rábidi"
+  ],
+  [
+   0.0,
+   "innocens."
+  ],
+  [
+   61.9,
+   "|"
+  ],
+  [
+   0.0,
+   "indómita"
+  ],
+  [
+   37.7,
+   "gentis"
+  ],
+  [
+   26.1,
+   "iniquitas"
+  ],
+  [
+   37.9,
+   "dolor:"
+  ],
+  [
+   29.9,
+   "-"
+  ],
+  [
+   48.7,
+   "ER"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

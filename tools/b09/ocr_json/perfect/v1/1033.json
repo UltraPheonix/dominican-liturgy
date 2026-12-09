@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1033,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "E uc RR\nDIE 1i. MARTII. E.\n\n—\nríque, quo tutum sub tanto\nmagístro ad christiánam perfecuónem iter arríperent, Ordini dato nómine, illi se discíulos adjunxerint. Divini cul.\ntus imprimis sollícitus, dispósuit ut qui per hebdómadam\ndirectióni ecclesiástici officii\ndeputabántur, ad instar priórum sacerdótum templo inserviéntium, non possent domo\négredi, neque in áliis occupári,\nsed cultui unice mancipári, pro\ncéteris frátribus, áliis deténtis\nministériis, sequéstres apud\nDeum manérent. Bonórum\nstudiórum vindex formam dedit, qua fratres, sepósitis profánis aut parum utilibus investigatiónibus, in assídua sacrárum Scripturárum lectióne, et\nPatrum, presértim vero Doctóris Angélici commentáriis\ndiu noctuque versári debérent.\nPlura scripsit religiósis maximéque prædicatóribus ádmodum utília, quæ, uti illíus\ndoctrinae ac zeli animárum\nillástria monuménta,apud ejus\nsodáles adhuc asservántur.\nLectio vj.\n\nPIRITU prophetíae a Deo di-\n\ntátum tradunt, ac multa\npraedixísse, quæ post ejus\nmortem evéntu probáta, sanctitátis illius famam in finítimis pópulis summópere auxérunt. Dénique, longzva licet\nvtáte, eódem semper actus\nsalutis animárum zelo, dum\nPigni, quod  Vintimiliénsis\ndicecésis oppidulum est, Quadragesimáli prædicatióni vacaret, morbo corréptus, vóluit\nquantócius ad suos deférri, ac\nubi ccenóbium ingréssus, statim generáli confessióne przeHENRICI SUSONIS. 947\n\nmíssa, Sacramentisque summa\ncum devotióne suscéptis, orans\net psallens, fratribusque plorántibus, ad caeléstem Pátriam\nevéctus est. Accidit ejus beáta\nmors anno millésimo quadringentésimo octogésimo quarto,\na fundatióne convéntus quarto\nsupra vigésimum. Ejus corpus\nhumili primum loco cónditum,\n'ac succrescénte de die in diem\nmiraculórum fama, quæ ad\nServi sui fidélis invocatiónem\noperabátur Deus, paucos post\nannos in arcam marmóream\nillátum, cultu  ecclesiástico\nexinde coli ccepit. Quem cultum, ad nos usque propagátum, Pius Nonus Péóntifex\nMáximus de consulto sacrae\nRítuum Congregatiónis ratuin\nhábuit, indulsítque ut ánnua\nde beáto Christóphoro ab univérso Praedicatórum Ordine\nmemória cum Officio et Missa\ncelebrétur.\n\nIN II. NOCTURNO.\nHomilia in Evangelium Sint\nlumbi vestri. de Communi\nunius Confessoris non Pontificis, pag. 85*.\n\nDIE II. MARTII.\nB. HENRICI SUSONIS\nCONF, ORD. PRJED.\nDUPLEX. Oratio.\n\nDeus, qui beátum Henrí-\n\ncum, Confessórem tuum,\ncórporis mortificatióne et caritàte mirábilem effecisti :\nconcéde ut Christum crucifixum ópere in nobis exprímere, et corde dilígere valeámus : Qui tecum vivit.",
+ "chars": 2496,
+ "word_count": 366,
+ "mean_conf": 89.24,
+ "weak_pct": 7.92,
+ "weak_words": [
+  [
+   22.8,
+   "E"
+  ],
+  [
+   41.5,
+   "uc"
+  ],
+  [
+   34.8,
+   "RR"
+  ],
+  [
+   29.9,
+   "1i."
+  ],
+  [
+   68.6,
+   "E."
+  ],
+  [
+   48.5,
+   "discí-"
+  ],
+  [
+   60.7,
+   "tus"
+  ],
+  [
+   68.8,
+   "égredi,"
+  ],
+  [
+   69.7,
+   "ünice"
+  ],
+  [
+   57.6,
+   "przedicatóribus"
+  ],
+  [
+   51.1,
+   "quee,"
+  ],
+  [
+   62.3,
+   "doctrinae"
+  ],
+  [
+   31.6,
+   "prophetíae"
+  ],
+  [
+   0.0,
+   "longzva"
+  ],
+  [
+   34.3,
+   "vtáte,"
+  ],
+  [
+   34.5,
+   "salütis"
+  ],
+  [
+   36.0,
+   "dicecésis"
+  ],
+  [
+   48.8,
+   "ccenóbium"
+  ],
+  [
+   61.9,
+   "hümili"
+  ],
+  [
+   58.8,
+   "illátum,"
+  ],
+  [
+   40.2,
+   "cultu"
+  ],
+  [
+   40.2,
+   " ecclesiástico"
+  ],
+  [
+   52.4,
+   "Péóntifex"
+  ],
+  [
+   58.5,
+   "indulsítque"
+  ],
+  [
+   61.2,
+   "Praedicatórum"
+  ],
+  [
+   51.9,
+   "II."
+  ],
+  [
+   64.2,
+   "II."
+  ],
+  [
+   46.2,
+   "PRJED."
+  ],
+  [
+   55.7,
+   "effecisti"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

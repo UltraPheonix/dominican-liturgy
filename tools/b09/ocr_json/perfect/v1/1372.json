@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1372,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "66* COMMUNE PLURIM\n\nPrius enim unusquísque sanándus est, ut paulátim virtutibus procedéntibus ascéndere\npossit ad montem. Et ídeo\nunumquémque in inferióribus\nsanat, hoc est, a libidine révocat, injuriam cæcitátis avértit,\nad vulnera nostra descéndit :\nut usu quodam et cópia suae\nnatura, compartícipes nos fàciat esse rcgni cæléstis.\n\nLectio viij. (Paulo post.)\n\nEATI páuperes : quia ve-\n\nstrum est regnum Dei.\nQuátuor tantum beatitudines\nsanctus Lucas domínicas pósuit, octo vero sanctus Matthaeus : sed in istis octo, illae\nquátuor sunt, et in quátuor\nistis, illae octo. Hic enim quátuor velut virtutes ampléxus\nest cardináles : ille in illis octo\nmysticum numerum reserávit.\nPro octáva enim multi scribuntur Psalmi : et mandátum\náccipis octo illis partem dare,\nfortásse benedictiónibus. Sicut\nenim spei nostræ octáva perféctio est, ita octáva summa\nvirtutum est.\n\nLectio ix\n\ngm prius quæ sunt amplióra\n? videámus. Beáti, inquit,\npáuperes spíritu : quóniam\nIpsórum est regnum caelórum.\nPrimam benedictiónem hanc\nutérque Evangelísta pósuit.\nOrdine enim prima est, et parens quadam  generatióque\nvirtutum : quia qui contémpserit sæculária, ipse merébitur sempitérna : nec potest\nquisquam méritum regni cæléstis adipisci, qui mundi cu--\npiditáte posséssus, emergéndi\nnon habet facultátem.\n—\nIORUM MARTYRUM.\n\n]—M—Ó ÁÓÁ\n* Aliud Evangelium,\nLéctio sancti Evangélii\nsecundum Lucam.\nLectio vij. Cap. 12.\nN illo témpore : Dixit Jesus\ndiscipulis suis : Atténdite 4\nferménto Pharisæórum, quod\nest hypócrisis. Et réliqua.\n\nHomilía venerábilis Beda\nPresbyteri.\n(Lib. 4. in Luc. Cap. 52.)\n\nj D: hoc ferménto Apóstolus\nprecipit : Itaque epulc.\nmur, non in ferménto véteri,\nneque in ferménto malítiæ et\nnequitiæ, sed in ázymis sinceritátis, et veritátis. Nam sicut\nmódicum ferméntum totam\nfarínæ, cui injícitur, massam\ncorrumpit, universámque mox\nconspersiónem suo sapóre commáculat : sic nimírum simulátio, cujus semel ánimum imbuerit, tota virtutum sinceritáte et veritáte fraudábit.\nLectio viij.\nST ergo sensus : Atténdite\nne emulémini simulatóres : quia véniet profécto tempus, in quo et vestra virtus\nómnibus, et eórum revelétur\nhypócrisis. Verum quod séquitur, Quóniam quæ in ténebris\ndixistis, in lumine dicéntur :\nnon solum in futuro, quando\ncuncta córdium  abscóndita\nproferéntur ad lucem; sed et in\nprasénti témpore potest congruénter áccipi : quóniam,\nquie inter ténebras quondam\npressurárum,carcerumqueumbras, vel locuti vel passi sunt\nApóstoli, nunc clarificáta pef\norbem Ecclésia, lectis eórum\n! Actibus publice praedicántur.",
+ "chars": 2525,
+ "word_count": 396,
+ "mean_conf": 88.28,
+ "weak_pct": 8.33,
+ "weak_words": [
+  [
+   28.1,
+   "c:ecitátis"
+  ],
+  [
+   49.1,
+   "suae"
+  ],
+  [
+   3.3,
+   "natüra,"
+  ],
+  [
+   66.1,
+   "fà-"
+  ],
+  [
+   4.7,
+   "czeléstis."
+  ],
+  [
+   15.9,
+   "Dei."
+  ],
+  [
+   18.1,
+   "nostrz"
+  ],
+  [
+   61.2,
+   "gm"
+  ],
+  [
+   66.2,
+   "quee"
+  ],
+  [
+   44.6,
+   "?"
+  ],
+  [
+   56.2,
+   "caelórum."
+  ],
+  [
+   43.8,
+   "adipisci,"
+  ],
+  [
+   44.0,
+   "cu--"
+  ],
+  [
+   28.0,
+   "|"
+  ],
+  [
+   44.0,
+   "—"
+  ],
+  [
+   10.6,
+   "]—M—Ó"
+  ],
+  [
+   26.4,
+   "ÁÓÁ"
+  ],
+  [
+   0.0,
+   "Evangelium,"
+  ],
+  [
+   62.4,
+   "secündum"
+  ],
+  [
+   54.0,
+   "discipulis"
+  ],
+  [
+   57.8,
+   "quod"
+  ],
+  [
+   27.4,
+   "Beda"
+  ],
+  [
+   64.6,
+   "j"
+  ],
+  [
+   49.2,
+   "D:"
+  ],
+  [
+   37.4,
+   "epulc."
+  ],
+  [
+   54.8,
+   "veritátis."
+  ],
+  [
+   39.4,
+   "emulémini"
+  ],
+  [
+   43.3,
+   "quz"
+  ],
+  [
+   30.7,
+   "dixistis,"
+  ],
+  [
+   55.8,
+   "córdium"
+  ],
+  [
+   55.8,
+   " abscóndita"
+  ],
+  [
+   39.4,
+   "prasénti"
+  ],
+  [
+   33.9,
+   "quie"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 172,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "86 FERIA QUINTA\n\nExtráneus factus sum frátribus meis, * et peregrínus filiis\nmatris meae.\n\nQuóniam zelus domus tuae\ncomédit me : * et oppróbria\nexprobrántium tibi, cecidérunt\nsuper me.\n\nEt opérui in jejunio ánimam\nmeam : * et factum est in oppróbrium mihi.\n\nEt pósui vestiméntum meum\ncilicium : * et factus sum illis\nin parábolam.\n\nAdvérsum me loquebántur\nqui sedébant in porta : * et in\nme psallébant qui bibébant vinum.\n\nEgo vero oratiónem meam\nad te Dómine : * tempus benepláciti Deus.\n\nIn multituádine misericórdiae\ntuæ exáudi me, * in veritáte\nsalutis tuae :\n\nEripe me de luto, ut non infigar : * libera me ab iis, qui\nodérunt me, et de profundis\naquárum.\n\nNon me demérgat tempéstas\naqua, * neque absórbeat me\nprofundum : * neque urgeat super me puteus os\nsuum.\n\nExáudi me Dómine, quóniam\nbenigna est misericórdia tua :*\nsecundum multitudinem miseratiónum tuárum réspice in\nme. :\n\nEt ne avértas faciem tuam a\npuero tuo : * quóniam tríbulor, velóciter exáudi mc.\n\nInténde ánimæ me:ze, et líbera eam : * propter inimícos\nmeos éripe me.\n\nTu scis impropérium meum,\net confusiónem meam, * et reveréntiam meam.\n\nIn conspéctu tuo sunt omnes\nqui tríbulant me, * impropéAD MATUTINUM.\n\n. , . MM\nrium exspectávit cor meum, et\nmisériam.\n\nEt sustínui qui simul contri.\nstarétur, et non fuit : * e\nqui consolarétur, et non in.\nvéni.\n\nEt dedérunt in escam meam\nfel : * et in siti mea potavérunt me acéto.\n\nFiat mensa eórum coram\nipsis in láqueum, * et in retributiónes, et in scándalum.\n\nObscuréntur óculi eórum ne\nvideant : * et dorsum eórum\n! semper incurva.\n\nEffundesupereosiramtuam:*\net furor irae tuæ comprehéndat eos.\n\nFiat habitátio eórum desér.\nta : * et in tabernáculis eórum\nnon sit qui inhábitet.\n\nQuóniam quem tu percussísti,\npersecuti sunt : * et super dolórem vulnerum meórum addidérunt.\n\nAppóne iniquitátem super\niniquitátem eórum : * et non\nintrent in justítiam tuam.\n\nDeleántur de Libro vivéntium : * et cum justis non scribántur.\n\nEgo sum pauper et dolens :*\nsalus tua Deus suscépit me.\n\nLaudábo nomen Dei cum\ncántico : * et magnificábo eum\nin laude :\n\nEt placébit Deo super vitulum novéllum : * córnua prcducéntem et ungulas.\n\nVídeant páuperes et læténtur : * quaerite Deum, et vivet\nánima vestra :\n\nQuim exaudívit páupertes\nDóminus : * et vinctos suos\nnon despéxit.\n\nLaudent illum celi et terra, *\nmare, et ómnia reptília in\neis.",
+ "chars": 2339,
+ "word_count": 426,
+ "mean_conf": 90.45,
+ "weak_pct": 5.4,
+ "weak_words": [
+  [
+   14.3,
+   "meae."
+  ],
+  [
+   44.2,
+   "tuae"
+  ],
+  [
+   59.6,
+   "multitüádine"
+  ],
+  [
+   56.6,
+   "tuae"
+  ],
+  [
+   11.3,
+   "aqua,"
+  ],
+  [
+   11.3,
+   "€"
+  ],
+  [
+   57.3,
+   "püteus"
+  ],
+  [
+   59.3,
+   ":*"
+  ],
+  [
+   41.1,
+   "multitüdinem"
+  ],
+  [
+   54.2,
+   "ánimze"
+  ],
+  [
+   62.7,
+   "me:ze,"
+  ],
+  [
+   57.9,
+   "—————"
+  ],
+  [
+   39.5,
+   "MM"
+  ],
+  [
+   61.3,
+   "e"
+  ],
+  [
+   59.1,
+   "véni."
+  ],
+  [
+   68.0,
+   "tuze"
+  ],
+  [
+   42.5,
+   "bántur."
+  ],
+  [
+   66.3,
+   ":"
+  ],
+  [
+   66.3,
+   "*"
+  ],
+  [
+   50.5,
+   "leetén-"
+  ],
+  [
+   7.5,
+   "Quim"
+  ],
+  [
+   47.2,
+   "páupertes"
+  ],
+  [
+   10.5,
+   "celi"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

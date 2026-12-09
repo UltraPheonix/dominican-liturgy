@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 85,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "ORA\nDICENDA ANT\n\nAperi Dómine os meum ad\n\nbenedicéndum nomen sanctum tuum : munda cor meum\nab ómnibus vanis, pervérsis,\net aliénis cogitatiónibus : intelléctum illumina, afféctum inflàmma, ut digne, atténte, ac\ndevóte hoc Officium recitáre\n\nORA\n\nDICENDA POS\n\nOrationem sequentem devote\npost Officium recitantibus Leo\nPapa X. defectus et culpas in\neo persolvendo ex humana fragilitate contractas indulsit.\n\nACROSANCTAE et indivíduze\n\nTrinitáti, crucifixi Dómini\nnostri Jesu Christi humanitáti, beatíssimæ ac gloriosíssimz sempérque Virginis Mariæ fecundze integritáti, et ómnium Sanctórum universitáti,\nsit sempitérna laus, honor,\nvirtus, et glória ab omni creatura, nobisque remíssio ómnium peccatórum, per infinita\nssecula sæculórum. Amen.\n\ny.Beáta viscera Maríæ Virginis, quæ portavérunt cetérni\nPatris Fílium. Ey. Et beáta\nubera, quæ lactavérunt Chri-.\nstum Dóminum.\nTIO\n\"E OFFICIUM\n\nváleam, et exaudiri mérear\nante conspéctum divinse majestátis tuæ, Per Christum Dóminum nostrum, E Amen.\n\nDómine, in unióne illius divínae intentiónis, qua ipse in\nterris laudes Deo persolvísti,\nhas tibi horas persólvo,\n\nTIO\n\nST OFFICIUM\n\nDicitur pro statu summi Pontificis, et Ecclesiæ :\n\nPE noster, qui es in cælis:\nsanctificétur nomen tuum.\n\nAdvéniat regnum tuum.\n\nFiat voluntas tua, sicut in\ncaelo, et in terra.\n\nPanem nostrum quotidiánum\nda nobis hódie.\n\nEt dimitte nobis débita nostra, sicut et nos dimíttimus\ndebitóribus nostris.\n\nEt ne nos inducas in tentatiónem.\n\nSed libera nos a malo. Amen.\n\nvg Maria, grátia plena :\nDóminus tecum : benedi-\n\ncta tu in muliéribus, et benedictus fructus ventris tui, Jesus.\nSancta María, Mater Dei, ora\npro nobis peccatóribus, nunc et\nin hora mortis nostrae. Amen.",
+ "chars": 1694,
+ "word_count": 267,
+ "mean_conf": 87.84,
+ "weak_pct": 8.24,
+ "weak_words": [
+  [
+   53.0,
+   "PERI"
+  ],
+  [
+   65.3,
+   "Officium"
+  ],
+  [
+   6.8,
+   "POS"
+  ],
+  [
+   0.0,
+   "Virginis"
+  ],
+  [
+   45.4,
+   "fecündze"
+  ],
+  [
+   68.0,
+   "ssecula"
+  ],
+  [
+   1.5,
+   "viscera"
+  ],
+  [
+   30.3,
+   "Maríze"
+  ],
+  [
+   10.6,
+   "cetérni"
+  ],
+  [
+   16.5,
+   "quae"
+  ],
+  [
+   15.2,
+   "Chri-."
+  ],
+  [
+   60.2,
+   "\"E"
+  ],
+  [
+   0.0,
+   "divinse"
+  ],
+  [
+   19.8,
+   "E"
+  ],
+  [
+   19.8,
+   "Amen."
+  ],
+  [
+   59.8,
+   "illius"
+  ],
+  [
+   6.6,
+   "TIO"
+  ],
+  [
+   40.5,
+   "Ecclesiz"
+  ],
+  [
+   0.0,
+   "PE"
+  ],
+  [
+   49.0,
+   "tuum."
+  ],
+  [
+   67.5,
+   "caelo,"
+  ],
+  [
+   62.8,
+   "libera"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.56
+}

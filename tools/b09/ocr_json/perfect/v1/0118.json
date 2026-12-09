@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 118,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "2 AD ri\n\nChorus autem dicat :\n\nSEREATUR tui omnípo-\n\ntens Deus, et dimittat tibi\nómnia peccáta tua : líberet tc\nab omni malo, salvet, et confirmet in omni ópere bono, et\nperducat te ad vitam ætérnam.\nRespondeat Praelatus : Amen.\n\nPostea Chorus replicet :\n\nConfiteor Deo omnipotén-\n\nti, et beátae Marícze semper\nVírgini, et beáto Domínico\nPatri nostro, et ómnibus Sanctis, et tibi Pater : quia peccávi nimis cogitatióne, locutióne,\nópere et omissióne, mea culpa:\nprecor te oráre pro me.\n\nQuo finito, Prælatus dicat\nAbsolutionem :\n\nISEREATUR vestri onní-\n\npotens Deus, et dimittat\nvobis ómnia peccáta vestra :\nliberet vos ab omni malo, salvet, et confirmet in omni ópere\nbono, et perducat vos ad vitam\natérnam. Ri. Amen.\n\n4 Quando autem Frater solus\ndicit Primam, vel Completorium, dicat sic :\n\nAMORES Deo omnipoténti, et beátæ Maríæ semper\nVirgini, et beáto Domínico\nPatri nostro, et ómnibus Sanctis : quia peccávi nimis cogitatióne, locutióne, ópere et\nomissióne, mea culpa : precor\nbeátam Maríam semper Virginem, et beátum Domínicum\n'atrem nostrum, et omnes\nSanctos oráre pro me.\n\nMERC NIUR mei omnípoVÀ tens Deus, et dimittat\nmihi ómnia peccáta mea : líberet me ab omni malo, salRIMAM.\n\n———.\n\n, . . - pg\nvet, et confirmet in omni Ópere\nbono, et perducat me ad vj.\n\ntam azetérnam. Amen.\n\nDeinde dicatur :\n\nDóminus vobíscum. R, Et\ncum spiritu tuo.\n\nOrémus. Oratio,\n\nN hac hora hujus diéi tua nos\nIbómine reple misericórdia :\nut per totum diem exsultántes\nin tuis láudibus jugiter delecté.\nmur : Per Dóminum nostrum...\n\nDóminus vobíscum. N. Et\ncum spiritu tuo.\n\nBenedicámus Dómino. R.. Deo\ngrátias.\n\nMODUS DICENDI PRECES\nAD PRIMAM :\n\nDicto Y. Exsurge Dómine,\nádjuva nos. cum R. Et líbera\nnos propter nomen tuum., sequitur :\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster...\nEt ne nos inducas in tentatiónem. KR. Sed libera nosa malo.\n\nY. Vivet ánima mea, et laudábit te. Rz. Et judícia tua adjuvábunt me.\n\nY.Errávi sicut ovis, quæ pérut. ly. Quare servum tuum\nDómine, quia mandáta tua\nnon sum oblitus.\n\nCredo in Deum... Carnis resurrectiónem. Hj. Vitam czetérnam. Amen.\n\nDeinde Confíteor. et Misereátur., ut supra.\n\nV. Dignáre Dómine die isto.\nE Sine peccáto nos custodíre.\n\nóminus vobíscum. N. Et\n\ncum spíritu tuo. Orémus.\n\n* Si dictum fuerit Capitulum\nRegi sæculórum., dicatur Oratio In hac hora, ut supra.\n\n—",
+ "chars": 2324,
+ "word_count": 404,
+ "mean_conf": 88.3,
+ "weak_pct": 8.42,
+ "weak_words": [
+  [
+   42.0,
+   "ópere"
+  ],
+  [
+   62.8,
+   ":etérnam."
+  ],
+  [
+   24.5,
+   "Praelatus"
+  ],
+  [
+   27.3,
+   "Marícze"
+  ],
+  [
+   69.3,
+   "Pater"
+  ],
+  [
+   57.1,
+   "confirmet"
+  ],
+  [
+   15.6,
+   "Ri."
+  ],
+  [
+   53.7,
+   "4"
+  ],
+  [
+   12.2,
+   "AMORES"
+  ],
+  [
+   0.0,
+   "MERC"
+  ],
+  [
+   0.0,
+   "NIUR"
+  ],
+  [
+   58.8,
+   "VÀ"
+  ],
+  [
+   51.4,
+   "lí-"
+  ],
+  [
+   50.7,
+   "———."
+  ],
+  [
+   49.2,
+   "-"
+  ],
+  [
+   42.7,
+   "pg"
+  ],
+  [
+   47.0,
+   "confirmet"
+  ],
+  [
+   25.7,
+   "azetérnam."
+  ],
+  [
+   46.6,
+   "R,"
+  ],
+  [
+   28.5,
+   "Ibómine"
+  ],
+  [
+   52.9,
+   "delecté."
+  ],
+  [
+   0.0,
+   "N."
+  ],
+  [
+   24.3,
+   "R.."
+  ],
+  [
+   47.5,
+   "KR."
+  ],
+  [
+   62.1,
+   "dábit"
+  ],
+  [
+   18.4,
+   "Rz."
+  ],
+  [
+   50.5,
+   "Y.Errávi"
+  ],
+  [
+   58.8,
+   "ly."
+  ],
+  [
+   30.5,
+   "surrectiónem."
+  ],
+  [
+   49.6,
+   "Hj."
+  ],
+  [
+   38.6,
+   "czetér-"
+  ],
+  [
+   18.1,
+   "E"
+  ],
+  [
+   49.9,
+   "óminus"
+  ],
+  [
+   0.0,
+   "hora,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 995,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "DIE XIII. FEBRUARII. S. (\n\n— M ÀÀBÓBmE T [\ndiléctus meus, inter ubera mea [:\ncommorábitur : * Ténui eum, |.\nnec dimittam. V. Ego autem\nexsultábo, et gaudébo in Deo|\nesu meo. — Ténui eum, nec\ndimittam. Glória. Ténui eum,\nnec dimittam.\nIN IIl. NOCTURNO.\n\nAna. Annuntiáte inter gentes\nCatharínage glóriam, in ómnibus pópulis mirabilia ejus.\n\nAna. Annuntiavérunt caeli\njustitiam ejus : et vidérunt\nomnes pópuli glóriam sanctitátis ejus.\n\nAna. In conspéctu géntium\nrevelavit Dóminus mirabilia\nSponsa suæ.\n\n\". Adjuvábit eam Deus vultu\nsuo. R. Deus in médio ejus,\nnon commovébitur.\n\nLéctio sancti Evangélii\nsecundum Matthaeum.\n\nLectio vij. Cap. 25.\n\nN illo témpore : Dixit Jesus\n\ndiscipulis suis parábolam\nhanc : Simile erit regnum\ncwlórum decem virgínibus :\nque  accipiéntes  lámpades\nsuas exiérunt óbviam sponso,\net sponsæ, Et réliqua.\n\nHomilía sancti Augustíni\nEpiscopi.\n\n(Serm. 95. de verbis Ev. c. 2.)\n[V iLlens, carissimi, ad\nomnes nos, id est ad univérsam | omnino  Ecclésiam\npertinére istam  parábolam.\nQuare ergo quinque, et quinque vírgines? Istæ quinque,\net quinque vírgines, omnes\nomnino sunt ánimæ Christianórum, non qualescumque\nánimæ, sed tales ánimæ, quie\nkatent cathólicam fidem, et\nabére vi :\ne vidéntur bona ópera\n\nin Ecclésia Dei : et tamen ex\nipsis quinque sunt prudéntes,\net quinque fátuae. Quare ergo\nappellátæ sunt quinque, et\nquare virgines, prius videàmus : et deínde cétera considerémus. Omnis ánima in córpore ídeo quinário numero censétur, quia quinque sénsibus\nutitur. Qui ergo se ábstinet ab\nillícito visu, ab illicito auditu,\nab illicito odorátu, ab illicito\ngustátu, ab illicito tactu, propter ipsam integritátem, Virginis nomen accépit.\n\nHW. vij Mihi absit gloriári\nnisi in Cruce Dómini nostri\nJesu Christi : * Per quem mihi\nmundus crucifíxus est, et ego\nmundo. X. Sicut abundant\npassiónes Christi in nobis, ita\net per Christum abundat consolátio nostra. — Per quem.\n\nLectio viij.\n\nED si bonum est abstinére\nab illicitis sentiéndi mótibus, et ídeo unaquaque ánima christiána Virginis nomen\naccépit, quare quinque admittuntur, et quinque repelluntur? Et vírgines sunt, et\nrepelluntur. Parum est, quia\nvirgines sunt, et lámpades habent. Virgines propter abstinéntiam ab illícitis sénsibus,\nlámpades habent propterópera\nbona; de quibus opéribus Dóminus dicit : Luceant ópera\nvestra coram homínibus, ut\nvideant bona facta vestra, et\ngloríficent Patrem vestrum,\nqui in cælis est. Item discipu-\nlis dicit : Sint lumbi vestri\npræcíncti, et lucérnæ ardén-\ntes. In lumbis accinctis virgí-\nnitas, in lucérnis ardéntibus\n\nópera bona.",
+ "chars": 2549,
+ "word_count": 417,
+ "mean_conf": 87.44,
+ "weak_pct": 9.83,
+ "weak_words": [
+  [
+   55.0,
+   "XIII."
+  ],
+  [
+   66.5,
+   "—"
+  ],
+  [
+   56.8,
+   "M"
+  ],
+  [
+   10.1,
+   "ÀÀBÓBmE"
+  ],
+  [
+   61.4,
+   "T"
+  ],
+  [
+   57.0,
+   "["
+  ],
+  [
+   12.5,
+   "autem"
+  ],
+  [
+   12.5,
+   "|"
+  ],
+  [
+   23.7,
+   "Catharínage"
+  ],
+  [
+   12.7,
+   "mirabilia"
+  ],
+  [
+   32.4,
+   "caeli"
+  ],
+  [
+   54.7,
+   "Aha."
+  ],
+  [
+   22.1,
+   "revelavit"
+  ],
+  [
+   34.8,
+   "Sponsa"
+  ],
+  [
+   35.4,
+   "\"."
+  ],
+  [
+   38.8,
+   "R."
+  ],
+  [
+   59.2,
+   "cwlórum"
+  ],
+  [
+   36.9,
+   " lámpades"
+  ],
+  [
+   0.9,
+   "[V"
+  ],
+  [
+   0.0,
+   "iLlens,"
+  ],
+  [
+   32.6,
+   "|"
+  ],
+  [
+   53.8,
+   " parábolam."
+  ],
+  [
+   55.6,
+   "vírgines,"
+  ],
+  [
+   66.5,
+   "ánimze"
+  ],
+  [
+   58.4,
+   "qualescümque"
+  ],
+  [
+   64.1,
+   "ánimze,"
+  ],
+  [
+   26.5,
+   "ánimze,"
+  ],
+  [
+   54.0,
+   "quie"
+  ],
+  [
+   0.0,
+   "katent"
+  ],
+  [
+   0.0,
+   ":"
+  ],
+  [
+   67.3,
+   "videà-"
+  ],
+  [
+   4.6,
+   "illicito"
+  ],
+  [
+   42.9,
+   "HW."
+  ],
+  [
+   39.5,
+   "solátio"
+  ],
+  [
+   0.0,
+   "illicitis"
+  ],
+  [
+   60.6,
+   "ídeo"
+  ],
+  [
+   60.3,
+   "unaquaque"
+  ],
+  [
+   40.9,
+   "|lis"
+  ],
+  [
+   35.9,
+   "|przecíncti,"
+  ],
+  [
+   53.4,
+   "lucérnze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

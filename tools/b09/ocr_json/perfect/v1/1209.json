@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1209,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "PER OCTAVAM S. CA7\n\ntui nóminis inconcusse permanére tribuisti : concéde, quaesumus, ut ejus imitatióne calcáta mundi nequitia et ómnium hóstium superátis insídiis, ad tuam secure glóriam\ntranseámus. Per.\nAD PRETIOSA.\nEvangelium.\n\nSecándum Matthaeum.Cap. 13.\n\nN illo témpore : Dixit Jesus\nI turbis parábolam hanc : Símile est regnum calórum\ngrano sinápis, quod accípiens\nhomo seminávit in agro suo.\nTu autem Dómine.\n\nAD TERTIAM.\n\nCapitulum Hanc amávi., ut\nin Laudibus.\n1 Eh. et VY. Horarum de\nCommuni unius Virginis, pag. -\n96*.\nAD SEXTAM.\n\nCapitulum. Sap. 8.\nDons ómnium  diléxit\n\nillam : doctrix est enim\ndisciplínæ Dei, et eléctrix óperum illíus.\n\nAD NONAM.\n\nCapitulum. Eccli. 11.\nREVIS in volatilibus est\napis, et inítium dulcóris\n\nhabet fructus illíus.\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. Omnipot nti Virgo Catharina Dei\nFilio solum óbsequi atque servíre constítuit, alleluia. Psalmus Dixit Dóminus.cum ceteris de Communi unius Virginis, pag. 96*.\n\nCapitulum Hanc amávi. et\nHymnus Hæc tue Virgo.,\nut in j. Vesperis, pag. 1118.\n\nY. Ora pro nobis beáta Catharína, alleluia. Rr. Ut digni\nefficiámur promissiónibusChristi, alleluia.\n\nAd Magnificat Ana. O Virgo máxima glória præstans,\ncujus sacra stata orbis univérsus hodiérna die célebrat,\nquam ángeli cum  làáudibus\néfferunt, ac céteri supérni cives\nadmirántur : age apud Deum,\nquo mentes nostre semper\ndivinis praecéptis obtémperent,\nnosque virtutibus aliisque bonis áugeat, alleluia.\n\nPER OCTAVAM\n\nS. CATHARINæ SENENSIS.\n\nAd Memoriam in Laudibus\nAna. Det Catharína frui nos\nvero lumine Christi, et sóciet\nsuperis Virgo beáta choris,\nalleluia.\n\nY. Adducéntur regi vírgines\n\npost eam, alleluia. Ey. Próximæ ejus afferéntur tibi, alleluia.  -\n(Si in Laudibus de aliqua\nVirgine factum fucrit Officium\nad Memoriam de Octava S.Catharinæ dicatur Y. Adjuvábit\neam Deus vultu suo, alleluia.\nK. Deus in médio ejus, non\ncommovébitur, alleluia.)\n\nOratio Deus, qui beátae Catharínæ., ut in Laudibus Festi.\n\nAd Memoriam in Vesperis\nAfa. Ad sedes regni fáciat\ntransire supérni Virgo fovens\n.| méritis nos Catharína suis, al-\n\nleluia.\n\n.| y. Ora pro nobis beáta Ca-\n.| tharína, alleluia. &. Ut digni\nefficiamur promissiónibusChristi, alleluia.\n\nOratio Deus, qui beátæ Catharinæ. ut in Laudibus Festi.",
+ "chars": 2242,
+ "word_count": 363,
+ "mean_conf": 89.11,
+ "weak_pct": 7.44,
+ "weak_words": [
+  [
+   68.0,
+   "CA7"
+  ],
+  [
+   27.8,
+   "tribuisti"
+  ],
+  [
+   64.8,
+   "quae-"
+  ],
+  [
+   49.9,
+   "Secándum"
+  ],
+  [
+   63.5,
+   "calórum"
+  ],
+  [
+   6.7,
+   "Dómine."
+  ],
+  [
+   49.6,
+   "Eh."
+  ],
+  [
+   57.7,
+   "pag."
+  ],
+  [
+   24.2,
+   "-"
+  ],
+  [
+   40.4,
+   "Dons"
+  ],
+  [
+   63.8,
+   " diléxit"
+  ],
+  [
+   0.0,
+   "volatilibus"
+  ],
+  [
+   69.2,
+   "Ana."
+  ],
+  [
+   63.4,
+   "Catharina"
+  ],
+  [
+   54.4,
+   "Filio"
+  ],
+  [
+   32.5,
+   "tue"
+  ],
+  [
+   35.0,
+   "Rr."
+  ],
+  [
+   0.0,
+   " làáudibus"
+  ],
+  [
+   8.8,
+   "divinis"
+  ],
+  [
+   0.0,
+   "aliisque"
+  ],
+  [
+   14.7,
+   "CATHARINZE"
+  ],
+  [
+   69.9,
+   "Ey."
+  ],
+  [
+   69.7,
+   "m:e"
+  ],
+  [
+   33.4,
+   "Officium"
+  ],
+  [
+   24.5,
+   "|Afa."
+  ],
+  [
+   66.2,
+   ".|"
+  ],
+  [
+   29.9,
+   "&."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.96
+}

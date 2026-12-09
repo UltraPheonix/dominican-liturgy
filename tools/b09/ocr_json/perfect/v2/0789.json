@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 789,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DIE XVII. AUGUSTI. E.\n\ndie 5. Laurentii in utrisque\nVesperis et Laudibus ut iníra\nsub titulo Eadem die xvij.\nAugusti.,;, pag. 708. notatum\nest.\nIN I. NOCTURNO.\n\nLectiones De virgínibus. de\nCommuni unius Virginis non\nMartyris, pag. 98*.\n\nIN II. NOCTURNO.\nLectio iv.\n\nMILIA, Vercéllis nóbili\n\nzénere orta, vel ab ipsis\nætátis primórdiis pietátem in\nDeum et paréntes impénse\ncóluit. Patre defuncto, in eam,\nquam ántea inferat, sancte ac\ninnocénter vivéndi ratiónem\nalácrius incumbere — ccepit.\nQuare ópibus, partitióne patérnzee hereditátis sibi obveniéntibus, monastérium sanct: Margaritæ prope Vercéllas edificávit, quo cum áliquot\nnobilibus puéllis se recépit, ut\nquod in votis jam habuerat,\nDeo sub Régula sancti Augustíni ac 1nstitutis Sorórum de\nFeniténtia sancti Domínici libérius inserviret. Anno post,\nqui fuit ætátis suæ décimus\nnonus, se per religiósam professionem caelésti Sponso árcttus. obstrinxit, vitam inde\nactura, quam nec terrenárum\nrérum sollicitudo, nec saeculi\nblandiménta violárent.\n\nLectio v.\n\nUND! contémptum con-\n\ntémptui sui ipsíus, et perféctæ abnegatióni perpétuo\nfcedere sociávit. Ut puritátem, quam Deo dicáverat,\nWibátam custodiret, crebris\nflagellatiónibus, cilício, ac jeJuniiss carnem  jupgiter affli-\n\n£&ens, eam spiritui servire\ncoégit. Tanta fuit humilitáte,\nut nedum vilióra quæque domus ministéria laetíssima obíret, sed étiam, quamvis ómnium mater haberétur, nonnisi aegre adduci potuerit ut\ncéteris præésset. Quod sane\nmunus  singulári prudéntia\nac zelo pluries gessit. Oratióni summópere addícta, una\ncæléstium  mysteriórum contemplatióne — integros dies\nquandóque transégit. Hinc de\nipsa præclárum illud fertur ad\nSoróres mónitum : Sanctimoniálem, quæ in hoc orándi gé-\nnere non fuerit valde exercitáta, ad instar esse ádvenæ, urhem ad coeméndas merces ingrediéntis, ac nesciéntis cum\nquibus de hoc agat, vel quo\nprétio eas váleat comparáre.\n\nLectio vj.\n\nRGINEM Deiparam, ceu\n\nmatrem — amantíssimam,\npraecipuo pietátis afféctu venerabátur. Tanta autem in\nDomáínicze Passiónis mystéria\nerat devotióne, ac ita illíus\nmentem cruciátuum, quos pértulit Christus, oblectábat contemplátio, ut eorumdem se\nétiam participem fieri veheménter optáret. Tandem cum\nannos octo et quinquazinta in\nmonastério pie justéque exegisset, méritis ac virtutibus\nplena migrávit ad Sponsum\ndie tértia Máil, vivificae Crucis\nInventióne solémni, anno millésimo tercentésimo quartodécimo, ætátis suce septuagésimo sexto. Cultum eidem delátum, ac præsértim post priórem illius córporis translatiónem auctum propagatumque,",
+ "chars": 2534,
+ "word_count": 390,
+ "mean_conf": 86.79,
+ "weak_pct": 11.28,
+ "weak_words": [
+  [
+   38.3,
+   "Augusti.,;,"
+  ],
+  [
+   32.7,
+   "ztátis"
+  ],
+  [
+   64.3,
+   "inferat,"
+  ],
+  [
+   46.1,
+   "alácrius"
+  ],
+  [
+   18.6,
+   "térnzee"
+  ],
+  [
+   61.0,
+   "hereditátis"
+  ],
+  [
+   69.8,
+   "sibi"
+  ],
+  [
+   27.7,
+   "ct:"
+  ],
+  [
+   67.0,
+   "Margaritze"
+  ],
+  [
+   26.5,
+   "edificávit,"
+  ],
+  [
+   69.7,
+   "puéllis"
+  ],
+  [
+   45.6,
+   "1nstitütis"
+  ],
+  [
+   41.9,
+   "Feniténtia"
+  ],
+  [
+   64.4,
+   "fessionem"
+  ],
+  [
+   39.2,
+   "cttus."
+  ],
+  [
+   63.6,
+   "obstrinxit,"
+  ],
+  [
+   26.7,
+   "saeculi"
+  ],
+  [
+   25.9,
+   "féctee"
+  ],
+  [
+   6.8,
+   "fcedere"
+  ],
+  [
+   55.4,
+   "Wibátam"
+  ],
+  [
+   0.0,
+   "custodiret,"
+  ],
+  [
+   26.1,
+   "Jüniiss"
+  ],
+  [
+   37.6,
+   " jüpgiter"
+  ],
+  [
+   19.0,
+   "affli-"
+  ],
+  [
+   45.1,
+   "/EMILI/E"
+  ],
+  [
+   10.0,
+   "£&ens,"
+  ],
+  [
+   60.8,
+   "laetíssima"
+  ],
+  [
+   53.6,
+   "obí-"
+  ],
+  [
+   65.3,
+   "nium"
+  ],
+  [
+   65.1,
+   "nisi"
+  ],
+  [
+   43.7,
+   "aegre"
+  ],
+  [
+   34.3,
+   "czeléstium"
+  ],
+  [
+   34.3,
+   " mysteriórum"
+  ],
+  [
+   62.1,
+   "quae"
+  ],
+  [
+   67.0,
+   "gé-"
+  ],
+  [
+   67.0,
+   "|"
+  ],
+  [
+   64.5,
+   "ádvenz,"
+  ],
+  [
+   40.4,
+   "Domáínicze"
+  ],
+  [
+   23.6,
+   "cruciátuum,"
+  ],
+  [
+   32.7,
+   "eorümdem"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.64
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 1263,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "OFFICIUM CORP\n\nómnium spirituálium charísmatum abundántia impinguátur. Offértur in Ecclésia pro\nvivis, et mórtuis : ut ómnibus\nprosit, quod est pro salute\nómnium institutum.\n\nMENSE MAKTIO.\nDe Sermóne sancti Thomæ\nAquinátis.\nOpusc. 57. Lectio iij.\nONVENIT itaque devotióni\nfidélium, solémniter recó-\nlere institutiónem tam saluti- |.\nferi, tamque mirábilis Sacra- |.\nménti : ut ineffabilem modum\ndivínæ praséntie in Sacraménto visibili venerémur, et\nlaudétur Dei poténtia, quæ in\nSacraménto eódem tot mirabilia operátur : necnon et de tam\nsalubri, tamque suávi beneficio exsolvántur Deo débita\ngratiárum actiónes.\n\nMENSE APRILI.\nSermo sancti Joánnis\nChrysóstomi,\nEx Hom. 6o. ad pop. Antioch.\nLectio iij.\n\nVOT nunc dicunt, Vellem\nQ ipsius Christi formam\naspicere, figuram, vestiménta,\ncalceaménta! Ecce eum vides,\nipsum tangis, ipsum manducas. Et tu quidem vestiménta |.\ncupis vidére : ipse vero tibi|\nconcédit non tantum vidére,\nverum et manducáre, et tánRere, et intra te sumere. Izitur accédat nemo cum náusea,\nnemo resolutus : omnes accensi, omnes fervéntes, et exCitáti. Nam si Judæi stantes,\net calceaménta in pédibus habéntes, et báculos mánibus\nKestántes, agnum cum festi- |:\nnatióne comedébant; te multo |.\n\nmagis opórtet esse solértem,\nORIS CHRISTI. 149*\n\nMENSE MAIO.\n\nSermo sancti Joánnis\nChrysóstomi.\n\n(Ex Hom. 6o. ad pop. Antioch.!\nLectio iij.\n\nUO non oportet igitur esse\n\npuriórem, tali fruéntem\nsacrifício ? Quo solári rádio\nnon splendidiórem manum,\ncarnem hanc dividéntem ? Os,\nquod igne spiritáli replétur;\nlinguam, quæ treméndo nimis\nsánguine  rubéscit? Cógita,\nquali sis insignitus honóre,\nquali mensa fruáris. Quod Angeli vidéntes horréscunt, neque libere audent intuéri propter emicántem inde splendórem, hoc nos páscimur, huic\nnos unímur, et facti sumus\nunum Christi corpus, et una\ncaro. Quis loquétur poténtias\nDómini, audítas fáciet omnes\nlaudes ejus? Quis pastor oves\npróprio pascit cruóre?\n\nMENSE JUNIO.\nSermo sancti Joánnis\nChrysóstomi.\n(Ex Hom 6o. ad pop. Antioch.)\nLectio iij.\nUnicuique fidélium., quæ est\ntertia in. Feria secunda infra\nOctavam Corporis Christi.\n\nMENSE JULIO,\nEx Epistola sancti Cypriáni\n\nEpiscopi et Mártyris ad Cze-\n\ncilium,\n\n(Lib. 2. Epist. 3. sub init.\nLectio iij.\n\nIn sacerdóte Melchísedech.,\nquie est tertia in Feria tertia\ninfra Octavam Corporis Christt.",
+ "chars": 2305,
+ "word_count": 361,
+ "mean_conf": 88.64,
+ "weak_pct": 8.03,
+ "weak_words": [
+  [
+   26.5,
+   "CORP"
+  ],
+  [
+   40.8,
+   "salute"
+  ],
+  [
+   55.7,
+   "MAKTIO."
+  ],
+  [
+   60.2,
+   "itaque"
+  ],
+  [
+   36.9,
+   "devotióni"
+  ],
+  [
+   12.6,
+   "praséntie"
+  ],
+  [
+   0.0,
+   "débita"
+  ],
+  [
+   63.1,
+   "gratiárum"
+  ],
+  [
+   22.2,
+   "VOT"
+  ],
+  [
+   67.7,
+   "Christi"
+  ],
+  [
+   63.0,
+   "mandü-"
+  ],
+  [
+   64.3,
+   "|."
+  ],
+  [
+   56.7,
+   "tán-"
+  ],
+  [
+   55.9,
+   "Izi-"
+  ],
+  [
+   49.2,
+   "náusea,"
+  ],
+  [
+   48.2,
+   "censi,"
+  ],
+  [
+   48.7,
+   "Citáti."
+  ],
+  [
+   42.7,
+   "Kestántes,"
+  ],
+  [
+   16.7,
+   "Antioch.!"
+  ],
+  [
+   53.3,
+   "Lectio"
+  ],
+  [
+   61.5,
+   "manum,"
+  ],
+  [
+   68.2,
+   " rubéscit?"
+  ],
+  [
+   51.5,
+   "Cógita,"
+  ],
+  [
+   35.2,
+   "sis"
+  ],
+  [
+   45.0,
+   "audítas"
+  ],
+  [
+   63.6,
+   "in."
+  ],
+  [
+   51.2,
+   "Epistola"
+  ],
+  [
+   45.6,
+   "Cze-"
+  ],
+  [
+   46.5,
+   "tertia"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

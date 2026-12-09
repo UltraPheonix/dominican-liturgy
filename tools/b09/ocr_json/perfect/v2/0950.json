@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 950,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "868 DIE YI. OCTOBRIS.\n\nutrisque Vesperis et in Laudibus ejusdem festi Memoria dc\nOctava die S. Michaelis, ut\ninfra post Lectiones iij Nocturni notatum est, sub titulo\nEadem die vj. Octobris.\n\nIN II. NOCTURNO.\n\nLectio iv.\n\nDose Carthusiánze — Religiónis Institutor, Colóniae\nAgrippinae natus est. Ab ipsis\nincunabulis spécimen futurae\nsanctitátis praeferens, morum\ngravitáte, puerilia illíus ætátis, divina favénte grátia, declinans, ádeao excélluit, ut jam\ninde monachórum Pater viteque anachoréticee futurus\ninstaurátor agnoscerétur. A\n\nparéntibus génere ac virtute\nclaris Lutétiam — Parisiórum\nmissus, tantum ibi in philosophía ac theologiae studiis profécit, ut doctóris ac magistri\nmunus in utráque facultáte sit\nadéptus, nec multo post, ob\negrégias ipsíus virtutes, Ecclésiae Rheménsis canonicátu\npotitus.\n\nLectio v.\n\nLAPSIS Áliquot annis, cum\n\nsex áliis familiáribus mundo renuntians, sanctum Hugónem Episcopum Gratianopolitánum ádiit. Qui causa eórum\nadvéntus cógnita, eosdémque\nintélligens esse, quos eadem\nnocte véluti septem stellas ad\nsuospedes corruéntes in somnis\nvíderat, montes suae dicecésis\naspérrimos, quos Carthusiános\nappéllant, illis concéssit. Illuc\nBruno cum sóciis, ipso Hugóne comitánte, secédens, cum\nper áliquot annos eremíticam\n\nS. BRUNONIS CONF,\n\nvitam egísset, ab Urbáno Sc.\ncundo, qui ejusdem Brunópj;\ndiscipulus fuerat, Romam ac.\ncersitur. Ejus consiliis ac do.\nctrina Póntifex in tot ilis\nEcclesiæ calamitátibus per àlj.\nquot annos usus est, donec\nBruno, recusáto  Rhegiéns\nArchiepiscopátu, discedéndi\nfacultátem obtinuit,\nLectio vj.\nGITUR solitudinis amóre eré.\nmum quamdam apud Squillacum in Calábria fíníbus pétiit. Quo in loco, cum ipsum\noràántem Rogérius comes Calábrize inter venándum, latrántibus ad illius speluncam\ncánibus, reperísset, sanctitáte\nViri permótus, illum ac sócios\nfovére et cólere impénse capit.\nNec liberálitas sine præmio\nfuit. Cum enim idem Rogérius\nCápuam  obsidéret, eummque\nSérgius quidam excubiárum\nmagister pródere statuisset,\nBruno adhuc in dicta erémo\nvivens, in somnis illi ómnia\napériens, ab imminénti periculo cómitem liberávit. Tandem virtutibus ac méritis plenus, nec sanctitáte minus quam\ndoctrípnze fama clarus, obdor-\nmívit in Dómino, sepultusque\nest in monastéria sancti Sté-\nphani ab ipso Rogério com\nstructo, ubi háctenus honor\nfice cólitur.\n\nIN III. NOCTURNO.\nLéctio sancti Evangélii\nsecundum Lucam.\nLectio vij. Cap. 12.\nTN illo témpore : Dixit Jesus\ndiscipulis suis : Sint lumbi\nvestri præcincti, et lucérne\nardéntes in mánibus vestris\n\net vos similes homínibus exNEM m",
+ "chars": 2548,
+ "word_count": 390,
+ "mean_conf": 85.22,
+ "weak_pct": 13.59,
+ "weak_words": [
+  [
+   59.5,
+   "868"
+  ],
+  [
+   51.2,
+   "OCTOBRIS."
+  ],
+  [
+   26.5,
+   "Dose"
+  ],
+  [
+   66.3,
+   "Carthusiánze"
+  ],
+  [
+   48.5,
+   "incunabulis"
+  ],
+  [
+   31.8,
+   "futurae"
+  ],
+  [
+   57.1,
+   "illíus"
+  ],
+  [
+   49.9,
+   "zetá-"
+  ],
+  [
+   40.1,
+   "ádeao"
+  ],
+  [
+   0.6,
+   "teque"
+  ],
+  [
+   0.0,
+   "anachoréticee"
+  ],
+  [
+   63.9,
+   "A"
+  ],
+  [
+   42.5,
+   "phía"
+  ],
+  [
+   60.8,
+   "theologiae"
+  ],
+  [
+   59.0,
+   "clésiae"
+  ],
+  [
+   53.9,
+   "ádiit."
+  ],
+  [
+   41.1,
+   "eadem"
+  ],
+  [
+   0.0,
+   "dicecésis"
+  ],
+  [
+   44.0,
+   "———"
+  ],
+  [
+   58.7,
+   "BRUNONIS"
+  ],
+  [
+   44.4,
+   "Brunópj;"
+  ],
+  [
+   64.8,
+   "consiliis"
+  ],
+  [
+   37.5,
+   "ctrina"
+  ],
+  [
+   37.5,
+   "Póntifex"
+  ],
+  [
+   47.9,
+   "àlj."
+  ],
+  [
+   51.3,
+   " Rhegiéns"
+  ],
+  [
+   35.2,
+   "discedéndi"
+  ],
+  [
+   57.4,
+   "eré."
+  ],
+  [
+   0.0,
+   "Calábria"
+  ],
+  [
+   47.0,
+   "oràántem"
+  ],
+  [
+   29.2,
+   "illius"
+  ],
+  [
+   59.8,
+   "capit."
+  ],
+  [
+   68.3,
+   "Rogérius"
+  ],
+  [
+   66.2,
+   "eümmque"
+  ],
+  [
+   64.6,
+   "ómnia"
+  ],
+  [
+   23.0,
+   "|apériens,"
+  ],
+  [
+   32.1,
+   "doctrípnze"
+  ],
+  [
+   67.8,
+   "||"
+  ],
+  [
+   57.8,
+   "mívit"
+  ],
+  [
+   36.2,
+   "est"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.56
+}

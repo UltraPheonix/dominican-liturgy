@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 245,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "T mmt RR\nLITANIæ SA\n\n*\n\nmundi, Kj. Exáudi nos Dómine.\n\nAgnus Dei, qui tollis peccáta\nmundi. N. Miserére nobis.\nKyrie eléison. Christe eléison.\n\nKyrie eléison.\n\nPater noster. Secreto. Et nei\nnos inducas in tentatiónem.\nKr. Sed líbera nos a malo. '\nV. Post partum Virgo invioláta permansísti.\n\nK Dei Génitrix intercéde pro\nnobis.\n\nf. Ora pro nobis beáte Patec\nDominice.\n\nR. Ut digni efficiámur promissiónibus Christi.\n\nY. Sapiéntiam | Sanctórum\nnarrent pópuli. i\nKW. Et laudem eórum nuntiet\n\necclésia.\nY. Memor esto congregatiónis tuxe.\nR. Quam possedísti ab inítio.\nV. Salvos fac servos tuos et\nancillas tuas.\nKR. Deusmeus, sperántes in te.\nY. Esto nobis Dómine turris\nfortitudinis.\nR. A fácie inimici.\nY. Fiat pax in virtute tua.\nR. Et abundántia in turribus\ntuis.\nDóminus vobíscum. Ry. Etcum\nspiritu tuo.\nOrémus.\nROTEGE Dómine fámulos\ntuos subsidiis pacis, et beátæ Marice semper Vírginis patrocíniis confidéntes a cunctis\nhóstibus redde securos.\n\nConcede, quaesumus omní-\n\npotens Deus : ut qui peccatórum nostrórum póndere\nprémimur, beáti Domínici\nConfessóris tui, Patris nostri,\npatrocínio sublevémur.\n\nConcede, quaesumus omnípotens Deus : ut ad meliórem vitam Sanctórum Ordinis\nnostri exémpla nos próvocent ;\nquinos quorum memóriam\nagimus étiam actus imitémur.\n\nNEFFABILEM misericórdiam\n\ntuam Dómine nobis cleménter osténde : ut simul nos et a\npeccátis ómnibus éxuas, et a\npoenis quas pro his merémur\nerípias.\n\n TyREETENDE Dómine fámulis\net famulábus tuis déxteram\ncæléstis auxilii : ut te toto\ncorde perquírant, et quæ digne póstulant assequántur.\n\n' T^ CCLESLE tua, quaesumus\nDómine, preces placátus\nadmitte : ut destructis adversitátibus et erróribus univérsis,\nsecura tibi sérviat libertáte.\n\nDeus, a quo sancta desidc-\n\nria, recta consilia, et justa\nsunt ópera : da servis tuis illam, quam mundus dare non\npotest, pacem :ut et corda no-\n(Stra mandátis tuis dédita, et\nhóstium  subláta formidine,\ntémpora sint tua protectióne\n,tranquilla. Per Christum Dóminum nostrum. Ey. Amen.\n\n* [n tribus diebus Rogatio-\n, num (si fiat de Feria) et in Vi-\ngilia Pentecostes, in sero præ-\n., cedenti post Completorium di-\n' citur Psalmus Deus in adjutó-\nrium. et statim subditur :\nKyrie eléison. Christe eléi-\n. son. Kyrie eléison., Pater no-\n.! ster.secreto. Et ne nos. Y. Post\n.partum., cum ceteris YyY. et\n; Orationibus ut supra, absque\nLitaniis, que ante Missam sunt\ncantandee.",
+ "chars": 2375,
+ "word_count": 390,
+ "mean_conf": 86.09,
+ "weak_pct": 12.82,
+ "weak_words": [
+  [
+   10.6,
+   "T"
+  ],
+  [
+   51.0,
+   "mmt"
+  ],
+  [
+   38.8,
+   "RR"
+  ],
+  [
+   44.2,
+   "Kj."
+  ],
+  [
+   51.0,
+   "N."
+  ],
+  [
+   69.9,
+   "Kyrie"
+  ],
+  [
+   2.4,
+   "eléison."
+  ],
+  [
+   68.2,
+   "Secreto."
+  ],
+  [
+   34.3,
+   "Kr."
+  ],
+  [
+   43.9,
+   "K"
+  ],
+  [
+   46.8,
+   "f."
+  ],
+  [
+   69.7,
+   "Patec"
+  ],
+  [
+   50.5,
+   "|"
+  ],
+  [
+   67.3,
+   "i"
+  ],
+  [
+   22.8,
+   "KW."
+  ],
+  [
+   47.9,
+   "tuxe."
+  ],
+  [
+   53.1,
+   "R."
+  ],
+  [
+   53.1,
+   "Quam"
+  ],
+  [
+   66.3,
+   "ancillas"
+  ],
+  [
+   25.3,
+   "KR."
+  ],
+  [
+   65.9,
+   "R."
+  ],
+  [
+   32.9,
+   "R."
+  ],
+  [
+   60.1,
+   "Ry."
+  ],
+  [
+   4.9,
+   "subsidiis"
+  ],
+  [
+   35.0,
+   "Marice"
+  ],
+  [
+   55.0,
+   "quaesumus"
+  ],
+  [
+   55.7,
+   "beáti"
+  ],
+  [
+   26.5,
+   "nostri,"
+  ],
+  [
+   0.0,
+   "NNCTORUM."
+  ],
+  [
+   68.5,
+   "quaesumus"
+  ],
+  [
+   38.8,
+   "quinos"
+  ],
+  [
+   13.4,
+   "agimus"
+  ],
+  [
+   9.2,
+   " TyREETENDE"
+  ],
+  [
+   5.4,
+   "czeléstis"
+  ],
+  [
+   58.6,
+   "corde"
+  ],
+  [
+   65.8,
+   "perquírant,"
+  ],
+  [
+   67.2,
+   "T^"
+  ],
+  [
+   69.7,
+   "desidc-"
+  ],
+  [
+   0.0,
+   "sunt"
+  ],
+  [
+   26.9,
+   "(Stra"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.09
+}

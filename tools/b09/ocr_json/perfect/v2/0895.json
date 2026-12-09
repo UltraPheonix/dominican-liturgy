@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 895,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "DIE XXIX. S\nS MICHAELIS\n\nTOTUM I\n\nAD I. VESPERAS,\n\nSuper Psalmos Ana. Dum\ncommitteret bellum draco cum\nMichaéle Archángelo, audita\nest vox millia millium dicéntium : Salus Deo nostro.\nPsalmus Laudáte pueri. cum\nceteris, pag. 145.\n\nCapitulum. Apoc. 1.\n1GNIFICAVIT Deus quie opórtet fieri cito, loquens per\n\nAngelum suum servo suo\n\nJoánni, qui testimónium per-\n\nhíbuit verbo Dei, et testimó-\n\nnium [esu Christi, quæcumque\nvidit,\n\nE. Te sanctum Dóminum in\nexcélsis laudant omnes Angeli\ndicéntes : * Te decet laus Et\nhonor Dómine. Y. Chérubim\nquoque et Séraphim Sanctus\nproclámant, et omnis caelicus\n\nordo, dicéntes. — Te decet\nlaus, Glória. Et honor Dómine.\nHymnus.\n\n1E1 Christe splendor Patris,\nVita, virtus córdium,\nIn conspéctu Angelórum\nVotis, voce psállimus :\nAlternántes concrepándo\nMelos damus vócibus.\nCOLLAUDAMUS venerántes\nOmnes caeli milites,\nSed præcípue Primátem\nCieléstis exércitus\nMichaélem, in virtute\nConteréntem Zàábulum.\n\n'EPTEMBRIS.\nARCHANGELI.\n\nDUPLEX.\n\nQuo custode, procul pelle\nRex Christe piissime\nOmne nefas inimici :\nMundo corde et córpore\nParadiso redde tuo\nNos sola cleméntia.\nGLORIAM Patri melódis\nPersonémus vocibus :\nGlóriam Christo canámus,\nGlóriam Paráclito :\nQui trinus et unus Deus\nExstat ante sæcula,\nAmen.\n\nY, Stetit Angelus juxta aram\ntempli. R. Habens thuribulum\náureum in manu sua.\n\nAd Magnificat Ara. Dum sacrum mystériumcérneret Joàn-\nnes, Archángelus Michael tuba\ncécinit ; Dignus es Dómine\nDeus noster accipere librum,\net sólvere signácula ejus, alleluia.\n\nOratio.\n\nDeus, qui miro órdine AnD'zabrm ministéria hominumque dispénsas, concéde\npropitius : ut a quibus tibl mtnistrántibus in ccelo semper\nassistitur, ab his in terra vita\nnostra niuniátur, Per.\n\nAD MATUTINUM.\nInvitatorium. Regem Angelórum Dóminum * Venite adorémus. .\nHymnus Tibi Christe splendor Patris, ut in jJ. Vesperis.",
+ "chars": 1826,
+ "word_count": 284,
+ "mean_conf": 87.95,
+ "weak_pct": 10.92,
+ "weak_words": [
+  [
+   36.8,
+   ":"
+  ],
+  [
+   51.4,
+   "pueri."
+  ],
+  [
+   54.8,
+   "1GNIFICAVIT"
+  ],
+  [
+   61.5,
+   "quie"
+  ],
+  [
+   56.6,
+   "Joánni,"
+  ],
+  [
+   69.8,
+   "quzecümque"
+  ],
+  [
+   30.5,
+   "Sanctus"
+  ],
+  [
+   0.0,
+   "1E1"
+  ],
+  [
+   60.4,
+   "caeli"
+  ],
+  [
+   17.3,
+   "Cieléstis"
+  ],
+  [
+   36.2,
+   "Zàábulum."
+  ],
+  [
+   32.6,
+   "$13"
+  ],
+  [
+   59.3,
+   "custode,"
+  ],
+  [
+   40.1,
+   "piissime"
+  ],
+  [
+   32.0,
+   "inimici"
+  ],
+  [
+   0.0,
+   "GLORIAM"
+  ],
+  [
+   37.0,
+   "vocibus"
+  ],
+  [
+   61.4,
+   "szecula,"
+  ],
+  [
+   69.5,
+   "templi."
+  ],
+  [
+   65.4,
+   "R."
+  ],
+  [
+   49.2,
+   "thuribulum"
+  ],
+  [
+   68.1,
+   "in"
+  ],
+  [
+   66.9,
+   "Magnificat"
+  ],
+  [
+   47.2,
+   "Ara."
+  ],
+  [
+   65.6,
+   ";"
+  ],
+  [
+   35.4,
+   "D'zabrm"
+  ],
+  [
+   28.7,
+   "ccelo"
+  ],
+  [
+   50.1,
+   "niuniátur,"
+  ],
+  [
+   69.0,
+   "MATUTINUM."
+  ],
+  [
+   43.1,
+   "."
+  ],
+  [
+   37.1,
+   "Patris,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.71
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1240,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "125* COMMUNE UNIUS SANCT:;\n\ntyris alterius l'emporis secundum ordinem Nocturnorum\ndesumantur; et dicantur cum\nAlieláia. In tertio y. post Glória Patri., omissa resumptione,\nstatim dicatur Alleluia.\n\n7 Si vero de Virgine non\nMartyre fiat Officium, semper\ndicantur hæc Responsoria :\n\nFR. Audivi vocem de caelo\nveniéntem: Venite omnes vírgines sapientissimæ, * Oleum\nrecóndite in vasis vestris, dum\nsponsus  advénerit, alleluia,\nY Média nocte clamor factus\nest ; Ecce sponsus venit. —\nOleum recóndite.\n\nI. ij. Veni elécta mea, et ponam in te thronum meum :\n* Quia concupivit rex spéciem\ntuam, alleluia. V. Spécie tua\net pulchritudine tua inténde,\npróspere procéde, et regna. —\nQuia concupívit rex.\n\nEK. iij. Regnum mundi et omnem ornátum seculi contémpsi\npropter amórem Dómini mei\nJesu Christi : * Quem vidi,\nquem amavi, in quem crédidi,\nquem diléxi, Alleluia. Y. Eructávit cor meum verbum bonum : dico ego ópera mea\nregi. — Quem vidi. Glória.\nAlleluia.\n\nAnte Laudes X. Ora pro nobis beáta N., alleluia. Hk. Ut\ndigni effuciámur promissiónibus Christi, alleluia.\n\nAD LAUDES.\n\nOmnia ut in Communi unius\nVirginis alterius Temporis,\naddito suis locis Alleluia,\n\nIn fine vero Hymni Jesu coróna virginum.,omissa Stropha\nSit Christe Rex piíssime., dicantur, pro Tempore, Strophæ\nsequentes :\n—-' MÁS c e\nCE OMART. TANTUM TEMP. PASCH,\n\n4,5 Tempore Resurrectionis :\nQUAESUMUS Auctor ómnium\n1In hoc Pascháli gáudio, :\nAb omni mortis impetu\nTuum defénde pópulum.,\nGLORIA tibi Dómine,\nQui surrexísti a mórtuis,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\n* Tempore Ascensionis :\nTv esto nostrum gáudium,\nQui es futurus praemium : ^\nSit nostra in te glória,\nPer cuncta semper sæcula,\nGLoR1A tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\nAD HORAS ET II. VESPERAS.\nOmnia ut in Communi unius\nVirginis alterius Temporis,\naddito suis locis Alleluia.\n\nCOMNUNE UNIUS SANCT/E\n\nMARTYRIS TANTUM\n\nTEMPORE P^ASCHALI.\n\nAD I. VESPERAS.\nOmnia ut in Communi unius\nSanctæ Martyris tantuni alterus Temporis, addito suis\nlocis Alleluia.\n\nIn E. Grata facta est., post\nGlória Patri. omissa resumptione Et Dóminus., statim\ndicatur Alletuia,\n\nAD MATUTINUM. |.\n\nInvitatorium. Laudémus\nDeum nostrum* In confessióne\nbeátæ N., alleluia.\n\nHymnus Hujus obténtu.\n\nIN NOCTURNO.\n\nSuper Psalmos Ana, Dum esset rex in accubitu suo, nardus\nmea dedit odórem suavitátis,\nalleluia.",
+ "chars": 2389,
+ "word_count": 390,
+ "mean_conf": 85.59,
+ "weak_pct": 16.41,
+ "weak_words": [
+  [
+   30.8,
+   "COMMUNE"
+  ],
+  [
+   14.5,
+   "SANCT:;"
+  ],
+  [
+   52.8,
+   "Alieláia."
+  ],
+  [
+   58.6,
+   "y."
+  ],
+  [
+   66.9,
+   "resumptione,"
+  ],
+  [
+   65.9,
+   "Allelüia."
+  ],
+  [
+   47.9,
+   "haec"
+  ],
+  [
+   4.1,
+   "FR."
+  ],
+  [
+   27.2,
+   "caelo"
+  ],
+  [
+   27.2,
+   " advénerit,"
+  ],
+  [
+   62.1,
+   "allelüia,"
+  ],
+  [
+   62.8,
+   ";"
+  ],
+  [
+   59.7,
+   "I."
+  ],
+  [
+   0.0,
+   "concupivit"
+  ],
+  [
+   63.2,
+   "allelüia."
+  ],
+  [
+   0.0,
+   "pulchritüdine"
+  ],
+  [
+   4.0,
+   "EK."
+  ],
+  [
+   4.0,
+   "iij."
+  ],
+  [
+   69.9,
+   "seculi"
+  ],
+  [
+   53.5,
+   "Dómini"
+  ],
+  [
+   66.9,
+   "amavi,"
+  ],
+  [
+   23.6,
+   "Allelüia."
+  ],
+  [
+   37.5,
+   "Hk."
+  ],
+  [
+   31.2,
+   "effüciámur"
+  ],
+  [
+   21.4,
+   "allelüia."
+  ],
+  [
+   69.2,
+   "Virginis"
+  ],
+  [
+   63.4,
+   "alterius"
+  ],
+  [
+   63.4,
+   "Temporis,"
+  ],
+  [
+   30.6,
+   "Allelüia,"
+  ],
+  [
+   58.3,
+   "Rex"
+  ],
+  [
+   58.3,
+   "piíssime.,"
+  ],
+  [
+   63.1,
+   "|"
+  ],
+  [
+   44.7,
+   "—-'"
+  ],
+  [
+   15.8,
+   "MÁS"
+  ],
+  [
+   52.9,
+   "c"
+  ],
+  [
+   45.6,
+   "e"
+  ],
+  [
+   54.0,
+   "CE"
+  ],
+  [
+   54.0,
+   "OMART."
+  ],
+  [
+   46.9,
+   "4,5"
+  ],
+  [
+   63.0,
+   "|"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.45
+}

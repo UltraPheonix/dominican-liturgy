@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 351,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "* —\nINFRA HEBD. DOM\n\nmes\nréret : unde et verba mea dolóre sunt plena : quia sagíttæ\nDómini in me sunt, quarum\nindignátio — ébibit spiritum |.\nmeum, et terróres Dómini nmi- |:\nlitant contra me.\nLectio i].\nvMQUID rugiet ónager\nN cum habuerit herbam? aut\nmugiet bos cum ante priesépe\nplenum stéterit? aut póterit\ncómedi insulsum, quod non\nest sale conditum? aut potest\náliquis gustáre, quod gustátum\naffert mortem? Quæ prius nolébat tàngere ánima niea, nunc\npræ angustia, cibi mei sunt.\nLectio ii].\nQ det ut véniat petítio\n!mea : et quod exspécto,\ntribuat mihi Deus? Et qui ccpit, ipse me cónterat : solvat\nmanum suam, et succidat me?\nEt hzc. mihi sit consolátio, ut\nafligens me dolóre, non parcat, nec contradicam sermónibus Sancti. Quæ est enim fortitido mea ut sustíneam ? aut\nquis finis meus, ut patiénter\nagam?\n\nFERIA SEXTA.\nDe libro Job.\n\nLectio j. Cap. 7Mime est vita hóminis\nNl super terram : et sicut\ndies mercenárii, dies ejus. Sicut\nServus desiderat umbram, et\nsicut mercenárius praestolátur\nfinem Operis sui : sic et ego\nhábui menses vácuos, et noctes\nlaboriósas enumerávi mihi. Si\ndormiero, dicam : Quando consurgam? et rursum exspectábo\nvésperam,et replébor dolóribus\nusque ad ténebras.\n. l. SEPTEMBRIS. 2609\n\nLectio ij.\nNDUTA est caro mea putrédine et sórdibus pulveris,\ncutis mea áruit, et contrácta\nest. Dies mei velócius transiérunt quam a texénte tela succiditur, et consumpti sunt absque\nulla spe. Meménto quia ventus\nest vita mea, et non revertétur\nóculus meus ut videat bona.\nNec aspíciet me visus hóminis :\nóculi tui in me, et non subsistam.\nLectio ii].\nICU'T consumitur nubes, et\npertránsit : sic qui descénderit ad ínferos, non ascéndet.\nNec revertétur ultra in domum\nsuam, neque cognóscet eum\nAmplius locus ejus. Quaprópter\net ego non parcam ori meo,\nloquar in tribulatióne spíritus\nmei : confabulábor cum amaritudine ánimæ meæ.\n\nSABBATO.\nDe libro Job.\nLectio j. Cap. 9.\nE respondens Job, ait : Vere\nscio quod ita sit, et quod\nnon justificétur homo compósitus Deo. Si voluerit conténdere cum eo, non póterit ei\nrespondére unum pfo mille.\nSápiens corde est, et fortis ró-\nbore : quis réstitit ei, et pacem\nhábuit? Qui tránstulit montes,\net nesciérunt hi quos subvértit\nin furóre suo.\nLectio ij.\nv1 cómmovet terram de\nloco suo, et columnae\nejus concutiuntur. Qui præcipit\n.|soli, et non óritur : et stellas\nclaudit quasi sub signáculo.\nj| Qui exténdit cælos solus, et\ngráditur super fluctus maris.",
+ "chars": 2418,
+ "word_count": 426,
+ "mean_conf": 88.51,
+ "weak_pct": 7.51,
+ "weak_words": [
+  [
+   7.0,
+   "€"
+  ],
+  [
+   52.3,
+   "mes"
+  ],
+  [
+   37.5,
+   "réret"
+  ],
+  [
+   52.5,
+   "|."
+  ],
+  [
+   60.8,
+   "nmi-"
+  ],
+  [
+   8.5,
+   "priesépe"
+  ],
+  [
+   11.0,
+   "angustia,"
+  ],
+  [
+   53.2,
+   "Q"
+  ],
+  [
+   49.8,
+   "cc-"
+  ],
+  [
+   28.3,
+   "succidat"
+  ],
+  [
+   37.8,
+   "hzc."
+  ],
+  [
+   49.9,
+   "afligens"
+  ],
+  [
+   64.2,
+   "sustíneam"
+  ],
+  [
+   64.2,
+   "?"
+  ],
+  [
+   38.3,
+   "Mime"
+  ],
+  [
+   3.9,
+   "Nl"
+  ],
+  [
+   3.9,
+   "super"
+  ],
+  [
+   66.7,
+   "Servus"
+  ],
+  [
+   64.6,
+   "praestolátur"
+  ],
+  [
+   65.1,
+   "dormiero,"
+  ],
+  [
+   2.4,
+   "pulveris,"
+  ],
+  [
+   62.8,
+   "consumpti"
+  ],
+  [
+   68.0,
+   ":"
+  ],
+  [
+   66.4,
+   "ínferos,"
+  ],
+  [
+   56.4,
+   "E"
+  ],
+  [
+   14.2,
+   "respondens"
+  ],
+  [
+   28.5,
+   "colümnae"
+  ],
+  [
+   46.8,
+   "|"
+  ],
+  [
+   46.8,
+   "ejus"
+  ],
+  [
+   20.3,
+   "claudit"
+  ],
+  [
+   26.1,
+   "j|"
+  ],
+  [
+   56.9,
+   "Qui"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

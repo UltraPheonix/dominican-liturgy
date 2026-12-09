@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 167,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "FERIA QUARTA\n\nAB OCTAVA EPIPHANLE\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAnte Laudes V. Fiat miseri- |.\ncórdia uua Dómine super nos.\nE. Quemádmodum sperávimus in te.\n\nIN QUADRAGESIMA :\n\nAnte Laudes Y. In mánibus\nportábunt te. Kk. Ne forte of-\n(éndas ad lápidem pedem\ntuum.\n\nTEMPORE PASSIONIS :\n\nAnte Laudes V. Inténde ánimie mea, et líbera eam.\nN;. Propter inimicos meos éripe me.\n\nAD LAUDES.\n\n* Scquentes Psalmi et Canticum  Exsultávit cor meum.\ndicantur in Feriis quartis quando de Feria agitur extra Tempus Paschale.\n\n* Antiphona vero dicantur\nquando in Feriis quartis de\nFeria agitur ab Octava Epiphaniæ ad Feriam quartam\npost Dominicam in Passionc\ninclusive, et ab Octava Trinitatis usque ad Feriam in qua\nincipiuntur Antiphonæ Laudum notate ante Vigiliam\nNativitatis Domini exclusive.\n\nPsalmus 5o.\nMiserere mei Deus, * secundum magnam miseri-\n\ncórdiam tuam.\n\nEt secundum multitudinem\nmiseratiónum tuárum, * dele\niniquitátem meam.\n\nAmplius lava me ab iniquitáte mea : * et a peccáto meo\nmunda me.\nJ AD. LAUDES. 8i\n\nQuóniam iniquitátem meam\nego cognósco : * et peccàtum meum contra me est\nsemper.\n\n(Tibi soli peccávi, et malum\ncoram te feci : * ut justificéris\nin sermónibus tuis, et vincas\ncum judicáris.\n\nEcce enim in iniquitátibus\nconcéptus sum : * et in peccátis concépit me mater mea.\n\nEcce enim veritátem dilexisti : * incérta, et occulta sapiéntiae tuæ manifestásti mihi.\n\nAspérges me hyssópo, et\nmundábor : * lavabis me, et\nsuper nivem dealbábor.\n\nAuditui meo dabis gáudium\net lætítiam : * et exsultábunt\nossa humiliáta.\n\nAvérte fáciem tuam a peccátis meis : * et omnes iniquitátes meas dele.\n\nCor mundum crea in me\nDeus : * et spiritum rectum ínnova in viscéribus meis.\n\nNe projícias me a fácie tua :*\net spíritum sanctum tuum n*\náuferas a me.\n\nRedde mihi lætítiam salutáris\ntui : * et spíritu principáli confirma me.\n\nDocébo iníquos vias tuas : *\net impii ad te converténtur.\n\nLíbera me de sanguinibus\nDeus, Deus salutis meæ : *\net exsultábit lingua mea justitiam tuam.\n\nDómine, lábia mea apéries : *\n.||et os meum annuntiábit lau-\n.| dem tuam.\n\nuóniam si voluísses sacrifi-\ncium, dedíssem utique : * ho-\nlocáustis non delectáberis.\n\nSacrificium Deo spiritus contribulátus : * cor contrítum,\nlet humiliatum Deus non de-\n\nspícies.",
+ "chars": 2260,
+ "word_count": 398,
+ "mean_conf": 89.61,
+ "weak_pct": 6.03,
+ "weak_words": [
+  [
+   7.9,
+   "Kk."
+  ],
+  [
+   48.2,
+   "(éndas"
+  ],
+  [
+   0.0,
+   "N;."
+  ],
+  [
+   49.5,
+   "Antiphona"
+  ],
+  [
+   60.0,
+   "phanize"
+  ],
+  [
+   10.0,
+   "Antiphonze"
+  ],
+  [
+   66.2,
+   "notate"
+  ],
+  [
+   57.7,
+   "iniquitátem"
+  ],
+  [
+   6.8,
+   "J"
+  ],
+  [
+   67.7,
+   "8i"
+  ],
+  [
+   36.6,
+   "(Tibi"
+  ],
+  [
+   67.3,
+   "hyssópo,"
+  ],
+  [
+   38.7,
+   "lztítiam"
+  ],
+  [
+   27.9,
+   "iniquitá-"
+  ],
+  [
+   57.3,
+   "spiritum"
+  ],
+  [
+   60.3,
+   ":*"
+  ],
+  [
+   52.9,
+   "lzetítiam"
+  ],
+  [
+   15.2,
+   "firma"
+  ],
+  [
+   64.2,
+   "impii"
+  ],
+  [
+   57.8,
+   ".||et"
+  ],
+  [
+   63.1,
+   "sacrifi-"
+  ],
+  [
+   57.7,
+   "||"
+  ],
+  [
+   52.7,
+   "|"
+  ],
+  [
+   0.0,
+   "let"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.0
+}

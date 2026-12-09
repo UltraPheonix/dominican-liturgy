@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 253,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "INFRA HEBDOM.\nIN VESPERIS.\nAd Magnificat Ana. Jerusa-\n\nlem réspice ad oriéntem, et\nvide, alleluia.\n\nFERIA TERTIA.\n\nDe Isaía Prophéta.\nLectio j. . Cap. 3.\nES enim dominátor Dó-\n\nminus exercítuum áuferet\na Jerusalem, et a Juda válidum et fortem, omne robur\npanis, et omne robur aque :\nfortem, et virum bellatórem,\njudicem, et prophétam, et aríolum,et senem : príncipem super |!\nquinquagínta, et honorábilem\nvultu,etconsiliárium,et sapiéntem de architéctis, et prudéntem elóquii mystici. Hæc dicit\nDóminus Deus : Convertímini\nad me, et salvi éritis.\nK. Deo grátias.\n\nLectio ij.\n\nT dabo pueros príncipes\n\neórum, et effemináti dominabuntur eis. Et irruet pópulus, vir ad virum, et unusquísque ad próximum suum :\ntumultuábitur puer contra senem, et ignóbilis contra nóbilem. Apprchéndet enim vir fratrem suum domésticum patris |,\nsui : Vestiméntum tibi est,\nprinceps esto noster, ruina autem hæc sub manu tua. Hæc\ndicit ...\n\nLectio iij.\n\nBrsrownenm in die illa, di-\n\ncens: Non sum médicus,\net in domo mea non est panis,\nneque vestiméntum : nolite\nconstituere me príncipem pópuli. Ruit enim Jerusalem, et\nudas cóncidit : quia lingua\neórum et adinventiónes eórum\ncontra Dóminum, ut provocá-\n\n*\n\nrent óculos majestátis ejus.\nHec dicit ... J xs\n\nAd Benedictus Ana. Leva Jerusalem óculos, et vide poténtiam Regis : ecce Salvátor\nvenit sólvere te a vínculo.\n\nAd Magnificat Ana. Qucerite\nDóminum, dum inveniri potest : invocáte eum, dum prope\nest, alleluia.\n\n—A'\n\nFERIA QUARTA.\nDe Isaía Prophéta.\nLectio Cap. 5.\nANTABO dilécto meo cánticum patruélis mei vineae\nsuce, Vínea facta est dilécto\nmeo in cornu fílio ólei. Et sepivit eam, et lápides elégit ex\nilla, et plantávit eam cléctam,\net ædificávit turrim in médio\nejus, et tórcular exstruxit in\nea : et exspectávit ut fáceret\nuvas, et fecit labruscas. Nunc\nergo habitatóres Jerusalem, et\nviri Juda, judicáte inter me et\nvineam meam. Hæc dicit Dóminus Deus : Convertímini ad\nme, et salvi éritis.\nEy. Deo grátias.\nLectio ij.\nUID est quod débui ultra\nfácere vineæ meæ, et non\nfeci ei? an quod exspectávi\nut fáceret uvas, et fecit labruscas? Et nunc osténdam vobis\nquid ego fáciam vineæ mee :\náuferam sepem ejus, et erit in\ndireptiónem : diruam macériam ejus, et erit in conculcatiónem. Et ponam eam desértam : non putábitur, et non\nfodiétur : et ascéndent vepres\net spinæ : et. nubibus mandábo ne pluant super eam imbrem. Hæc dicit ...",
+ "chars": 2370,
+ "word_count": 417,
+ "mean_conf": 90.24,
+ "weak_pct": 5.76,
+ "weak_words": [
+  [
+   64.8,
+   "VESPERIS."
+  ],
+  [
+   69.8,
+   "ES"
+  ],
+  [
+   54.0,
+   "aque"
+  ],
+  [
+   55.1,
+   "K."
+  ],
+  [
+   54.7,
+   "püeros"
+  ],
+  [
+   44.6,
+   "Apprchéndet"
+  ],
+  [
+   69.7,
+   "|,"
+  ],
+  [
+   43.0,
+   "ruina"
+  ],
+  [
+   28.9,
+   "haec"
+  ],
+  [
+   6.1,
+   "Brsrownenm"
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   68.1,
+   "Hec"
+  ],
+  [
+   52.2,
+   "xs"
+  ],
+  [
+   44.7,
+   "Aia."
+  ],
+  [
+   1.3,
+   "Qucerite"
+  ],
+  [
+   0.0,
+   "inveniri"
+  ],
+  [
+   54.4,
+   "—A'"
+  ],
+  [
+   65.8,
+   "5."
+  ],
+  [
+   43.6,
+   "vineae"
+  ],
+  [
+   48.9,
+   "labrüscas."
+  ],
+  [
+   0.6,
+   "vineam"
+  ],
+  [
+   54.4,
+   "Haec"
+  ],
+  [
+   46.7,
+   "vineze"
+  ],
+  [
+   55.0,
+   "vineze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

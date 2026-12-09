@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1010,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "924 DIE XVII. FEER. SS. SEPTI\n\n2. Sancti et justi in Dómino\ngaudéte, alleluia : vos elégit\nDeus in hereditátem sibi, alleluia.\n\n3. In velaménto clamábunt\nSancti tui Dómine, alleluia,\nalleláia, alleluia.\n\n4. Spiritus et ànimae justórum\nhymnum dícite Deo nostro,\nalleluia, alleluia.\n\n5. In cæléstibus regnis Sanctórum habitátio est, alleluia :\net in ætérnum réquies eórum,\nalleluia.\n\nCapitulum. Hebr. t1.\n\nANCTI per fidem vicérunt regna, operáti sunt justitiam,\nadépti sunt repromissiónes, in\nChristo Jesu Dómino nostro.\nHymnus.\nATRIS sub alme numine\nSepténa proles náscitur :\nIpsa vocánte, ad árduum\nTendit Senári vérticem.\nQuos terra fructus próferet,\nDum sacra proles gérminat,\nUvis repénte turgidis\nOnista vitis praemonet.\nVIRTUTE claros nóbili\nMors sancta cælo cónsecrat :\nTenent Olympi límina\nServi fidéles Virginis.\nConons beáta, Numinis\nRegno potíta, réspice\nQuos hinc recédens fráudibus\nCinctos relinquis hóstium.\nERGO per almae vulnera\nMatris rogámus supplices,\nMentis tenébras disjice,\nCordis procéllas cómprime.\n1 Penultima Stropha Tempore\nResurrectionis :\nQU/ESUMUS, Auctor ómnium,\nIn hoc Pascháli gáudio\nAb omni mortis impetu\nTuum defénde pópulum.\nEM FUNDAT. TEMPORE PAsci\n\nT Penultima Stropha Tempore\nAscensionis :\n\nTU esto nostrum gáudium\nQui es futurus præmium :\n5it nostra in te glória,\n\nPer cuncta semper sæcula,\nUltima Stropha utroque\nTempore :\n\nTu nos beáta Trínitas\nPerfunde sancto róbore,\nPossimus ut feliciter\nExémpla Patrum subsequi,\n\nAmen,\nX. Mirábilis Deus, alleluia,\nE. In Sanctis suis, alleluia.\nAd Benedictus Ana, Lux\nperpétua lucébit Sanctis tuis\nDómine, alleluia, et ætérnitas\ntémporum, alleluia, alleluia,\nalleluia. :\nOratio.\nDos Jesu Christe, qui\nad recoléndam memóriam\ndolórum sanctíssimæ Genitricis tuae, per septem beátos\nPatres nova Servórum ejus\nfamilia Ecclésiam tuam fecundásti : concéde propiítius ita\nnos eórum consociári flétibus,\nut perfruámur et gáudiis. Qui\nvivis,\nAD PRETIOSA.\nEvangelium.\nSecundum Matthæum. Cap.19.\nIp illo témpore : Dixit Petrus\nad Jesum : Ecce nos relíquimus ómnia, et secuti sumus\nte : quid ergo erit nobis? Tu\nautem Dómine.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nCapitula, KK. et X Y. ut in\n\nCommuni plurimorum Mar\ntyrum Temporis Paschalis\nPag. 121*.\n\n* —M Hát",
+ "chars": 2219,
+ "word_count": 339,
+ "mean_conf": 88.12,
+ "weak_pct": 9.14,
+ "weak_words": [
+  [
+   64.8,
+   "alleláia,"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   32.9,
+   "ànimae"
+  ],
+  [
+   52.5,
+   "dícite"
+  ],
+  [
+   52.8,
+   "alleluia."
+  ],
+  [
+   55.2,
+   "ceeléstibus"
+  ],
+  [
+   50.5,
+   "justitiam,"
+  ],
+  [
+   7.9,
+   "alme"
+  ],
+  [
+   38.6,
+   "praemonet."
+  ],
+  [
+   69.5,
+   "claros"
+  ],
+  [
+   30.8,
+   "Virginis."
+  ],
+  [
+   62.1,
+   "relinquis"
+  ],
+  [
+   48.9,
+   "almae"
+  ],
+  [
+   0.0,
+   "supplices,"
+  ],
+  [
+   49.4,
+   "disjice,"
+  ],
+  [
+   52.5,
+   "1"
+  ],
+  [
+   58.0,
+   "PAsci"
+  ],
+  [
+   0.4,
+   "Benedictus"
+  ],
+  [
+   67.3,
+   "zetérnitas"
+  ],
+  [
+   22.9,
+   "alleluia,"
+  ],
+  [
+   49.7,
+   "Dos"
+  ],
+  [
+   57.9,
+   "tuae,"
+  ],
+  [
+   49.2,
+   "propiítius"
+  ],
+  [
+   60.5,
+   "Ip"
+  ],
+  [
+   54.8,
+   "relí-"
+  ],
+  [
+   45.2,
+   "secüti"
+  ],
+  [
+   67.9,
+   "Mar"
+  ],
+  [
+   64.5,
+   "121*."
+  ],
+  [
+   28.4,
+   "€"
+  ],
+  [
+   28.4,
+   "—M"
+  ],
+  [
+   59.9,
+   "Hát"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.92
+}

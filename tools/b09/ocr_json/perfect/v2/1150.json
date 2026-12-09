@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 1150,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "36* COMMUNE UNIL\n\nCOMMUNE\n\nUNIUS EVANGELIST/ZE.\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Estóte\n\nfortes in bello, et pugnate cum\nantíquo serpénte : et accipiétis\nregnum  ætérnum, alleluia.\n\nPsalmus Laudáte pueri. cum\n\nceteris, pag. 145.\n\nCapitulum. Eccli. r5.\nUI timet Deum, fáciet bona : et qui cóntinens est\n\njustitiae, apprehéndet illam, et\nobviábit illi quasi mater honorificáta,\n\n\". Vos estis lux mundi, dicit\nDóminus, * Qui in patiéntia\nvestra Possidébitis ánimas vestras. Y. Et ego dispóno vobis\nsicut disposuit miht Pater meus\nregnum, ut edátis et bibatis\nsuper mensam meam in regno\nmco. — Qui in patiéntia vestra. Glória. Possidébitis áni-\n\nmas vestras,\n\nHymnus.\n\nXSULTET c:zelum láudibus,\n\nResuultet terra gáudiis :\nApostolórum glóriam\nSacra canunt solémnia.\n\nVos sæcli justi judices\nEt vera mundi Iàmina,\n\nVotis precámur córdium,\nAudite preces sápplicum.\n\nQui celum verbo cláuditis,\nSerásque ejus sólvitis,\n\nNos a peccátis ómnibus\nSólvite jussu, quæsumus.\n\nQUORUM præcépto subditur\nSalus et languor ómnium,\nSanáte aegros móribus,\n\nNos reddéntes virtutibus,\n\nUT cum Judex advénerit\nChristus in fine sæculi,\n\nNos sempitérni gáudii\n\nFáciat esse cómpotes,\nIS EVANUGELIST E.\n\n—Ó—\n\nD&o Patri sit glória,\nEjusque soli Filio,\nCum Spiritu Paráclito\nEt nunc, et in perpétuum.\nAmen.\nV. In omnem terram exivit\nsonus eórum. NH. Et in fines\norbis terræ verba eórum.\nAd Magnificat Ana, Ecceego\nJoánnes vidi óstium apértum\nin cælo, et ecce sedes pósita\nerat in eo, et in médio sedis,\net in circuitu ejus quátuor api-\nmália plena óculis ante et re-\ntro : et dabant glóriam, et\nhonórem, et benedictiónem sedénti super thronum, vivénti\nin sæcula sæculórum.\nAD MATUTINUM.\nInvitatorium. Regem Evangelistárum Dóminum * Venite\nadorémus.\nHymnus Exsultet caelum làu-\nibus., ut in j. Vesperis.\n* In tribus Nocturnis Antiphonæ, Psalmi, Versiculi et\nResponsoria ut in. Communi\nApostolorum, pag. 27* et sequentibus; Lectiones propria.\nAnte Laudes Y. Dedisti hereditátem. Er. Timéntibus nomen\ntuum Dómine,\n\nAD LAUDES\n\nET PER HORAS ANTIPHONJK.\n\n1, Hoc est praecéptum meum,\nut diligátis invicem, sicut diléxi\nvos. Psalmus Dóminus regnávit. cum ceteris, pag. 17.\n\n2. Majórem caritátem nemo\n\n'| habet, ut ánimam suam ponat\n\nquis pro amícis suis,\n\n3. Vos amíci mei estis, si feccritis quæ. præcípio vobis, dicit\nDóminus.\n\n4. Beáti pacífici, beáti mundo\ncorde : quóniam ipsi Deum vtdébunt.\n\n— o",
+ "chars": 2365,
+ "word_count": 382,
+ "mean_conf": 87.84,
+ "weak_pct": 8.9,
+ "weak_words": [
+  [
+   43.3,
+   "EVANGELIST/ZE."
+  ],
+  [
+   64.3,
+   ":"
+  ],
+  [
+   62.7,
+   "regnum"
+  ],
+  [
+   62.7,
+   " zetérnum,"
+  ],
+  [
+   59.1,
+   "allelüia."
+  ],
+  [
+   0.4,
+   "justitiae,"
+  ],
+  [
+   60.2,
+   "Y."
+  ],
+  [
+   57.8,
+   "disposuit"
+  ],
+  [
+   44.3,
+   "vestras,"
+  ],
+  [
+   35.4,
+   "c:zelum"
+  ],
+  [
+   60.4,
+   "Iàmina,"
+  ],
+  [
+   24.6,
+   "celum"
+  ],
+  [
+   51.4,
+   "—Ó—"
+  ],
+  [
+   0.1,
+   "D&o"
+  ],
+  [
+   40.1,
+   "|"
+  ],
+  [
+   60.9,
+   "V."
+  ],
+  [
+   56.2,
+   "NH."
+  ],
+  [
+   55.4,
+   "|"
+  ],
+  [
+   7.7,
+   "et"
+  ],
+  [
+   41.1,
+   "|mália"
+  ],
+  [
+   55.1,
+   "seecula"
+  ],
+  [
+   33.9,
+   "Venite"
+  ],
+  [
+   14.7,
+   "Hymnus"
+  ],
+  [
+   27.9,
+   "|"
+  ],
+  [
+   27.9,
+   "ibus.,"
+  ],
+  [
+   25.7,
+   "*"
+  ],
+  [
+   42.3,
+   "phonz,"
+  ],
+  [
+   44.9,
+   "Y."
+  ],
+  [
+   65.3,
+   "Er."
+  ],
+  [
+   19.8,
+   "ANTIPHONJK."
+  ],
+  [
+   30.7,
+   "vos."
+  ],
+  [
+   68.4,
+   "estis,"
+  ],
+  [
+   49.2,
+   "fecc-"
+  ],
+  [
+   65.5,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

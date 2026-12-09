@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 249,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "DOMINICA 1.\n\nES . .\nejus, et regnábit in domo Ja- [s\ncob in ætérnum. — Et vocá- | I\npitur Altíssimi Fílius. Glória. |:\n\nEt vocábitur Altíssimi Filius. |.\nIN II. NOCTURNO.\nPsalmi ut in Psalterio, pagg.\n10-13.; SUper Psalmos sola Ana\nHora est, pag. 13., V. Egre- |.\ndiétur virga., ibidem.\nIncipit Epistola beáti Pauli\n\nApóstoli ad Romános.\nLectio iv. Cap. r.\npus servus Jesu Christi,\nvocátus Apóstolus, segregátus in Evangélium Dei, quod\nante promíserat per prophétas\nsuos in Scripturis sanctis de\nFilio suo, qui factus est ei ex\nsémine David secundum carnem, qui praedestinátus est\nFilius Dei in virtute secundum\nspiritum sanctificatiónis ex resurrectióne mortuórum Jesu\nChristi Dómini nostri : per\nquem accépimus grátiam, et\nApostolátum ad obediéndum\nfidei in ómnibus géntibus pro\nnómine ejus, in quibus estis et\nvos vocáti Jesu Christi : ómnibus qui sunt Romæ, diléctis\nDei, vocátis sanctis. Grátia vobis, et pax a Deo Patre nostro,\net Dómino Jesu Christo. Tu\nautem Dómine miserére nostri.\nN.iv. Ave María grátia ple--\nna : Dóminus tecum : * Spíritus sanctus supervéniet in te,\net virtus Altíssimi obumbrábit\ntibi : quod enim ex te nascétur Sanctum, vocábitur Fílius\nDei. V. Quomódo fiet istud,\nquóniam virum non cognósco?\nÉt respóndens Angelus dixit\nei. -— Spíritus sanctus.\nLectio v.\npusus quidem grátias ago\nDeo meo per Jesum ChriADVENTUS. 163\n\nstum pro ómnibus vobis : quia\nfides vestra annuntiátur in\nunivérso mundo, Testis enim\nmihi est Deus, cui sérvio in\nspiritu meo in Evangelio Fílii\nejus, quod sine intermissióne\nmemóriam vestri fácio semper\nin oratiónibus meis : óbsecrans, si quo modo tandem\naliquándo prósperum iter hábeam in voluntáte Dei veniéndi\nad vos. Desídero enim vidére\nvos : ut áliquid impértiar vobis grátiæ spirituális ad confirmándos vos : id est, simul\nconsolári in vobis per eam,\nqua ínvicem est, fidem vestram, atque meam.\n\nR.. v. Salvatórem exspectámus, Dóminum Jesum Christum, * Qui reformábit corpus\nhumilitátis nostrae, configurátum córpori claritátis suæ.\nY. Sóbrie, et juste, et pie vivámus in hoc seculo, exspectántes beátam spem, et advéntum glóriæ magni Dei. —\nQui reformábit.\n\nLectio vj.\n\nOLO autem vos ignoráre\n\nfratres : quia sepe propósui veníre ad vos, (et prohibitus sum usque adhuc) ut\náliquem fructum hábeam et in\nvobis, sicut et in céteris géntibus. Graecis, ac Bárbaris, sapiéntibus, et insipiéntibus débitor sum : ita (quod in me)\npromptum est et vobis, qui\n\nRomæ estis, evangelizárc. Non\nenim erubésco Evangélium.\nVirtus enim Dei est in salutem\nomni credénti, Judæo primum,\net Græco. Justitia enim Dei in\neo revelátur ex fide in fidem :\nsicut scriptum est : Justus au-\n.| tem ex fide vivit.",
+ "chars": 2641,
+ "word_count": 458,
+ "mean_conf": 91.36,
+ "weak_pct": 5.02,
+ "weak_words": [
+  [
+   46.0,
+   "ES"
+  ],
+  [
+   66.4,
+   "."
+  ],
+  [
+   36.5,
+   "zetérnum."
+  ],
+  [
+   60.5,
+   "I"
+  ],
+  [
+   67.8,
+   "|."
+  ],
+  [
+   49.2,
+   "II."
+  ],
+  [
+   55.2,
+   "V."
+  ],
+  [
+   47.8,
+   "Egre-"
+  ],
+  [
+   47.8,
+   "|."
+  ],
+  [
+   69.9,
+   "pus"
+  ],
+  [
+   34.5,
+   "secündum"
+  ],
+  [
+   20.3,
+   "N.iv."
+  ],
+  [
+   51.1,
+   "ple--"
+  ],
+  [
+   69.5,
+   "Spíri-"
+  ],
+  [
+   68.6,
+   "pusus"
+  ],
+  [
+   32.7,
+   "Evangelio"
+  ],
+  [
+   49.1,
+   "Fílii"
+  ],
+  [
+   66.1,
+   "R.."
+  ],
+  [
+   30.3,
+   "seculo,"
+  ],
+  [
+   64.5,
+   "glórize"
+  ],
+  [
+   59.6,
+   "hibitus"
+  ],
+  [
+   31.7,
+   "Judeeo"
+  ],
+  [
+   50.7,
+   "||"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.44
+}

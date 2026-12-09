@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 1481,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "uEEETEUETUU\nOFFICIUM DEF\n\n—Mrl a Tw :\nter Officium diei Animarum,\nad easdem Vigilias persolven-\ndas, Et notandum, quod An-|\nniversarium quodlibet eo die,\nuo positum est in Breviario,\ndebet celebrari : nisi in illo die\noccurrerit Dominica,aut festum\ndeprzecepto, vel Totum Duplex,\nquod ceteris ejusdem ritus in\nconcomitantia sit praeponendum, aut Feria iv. Cinerum :\nuo in casu Anniversarium\ntransfertur in sequentem diem\nsimiliter non impeditam.\n\n* Si in Hora canonica immediate praecedenti factæ sunt in\nchoro Prostrationes, fiant quoque in Officio Defunctorum,\netiam si solemne fuerit. Finita\npost Canticum Magníficat. in\nVesperis, vel post Canticum\nBenedictus. in Laudibus Antiphona, Fratres prostrati dicant secreto Pater noster. et\nvoce mediocri Psalmum Lauda\nánima mea. in Vesperis, in\nLaudibus vero Psalmum De\nprofundis. Post primam Orationem se erigant, et ad Pater\nnoster. post Requiéscant in\npace. iterum se prosternant.\n\nf Si autem Prostrationes non\nfiant, inclinet Chorus contra\nChorum ad utrumque Pater\nnoster. et ad primam Orationem. Psalmus vero Lauda ánima mea. et Psalmus De profundis. a Fratribus erectis toti\ndicendi sunt.\n\nAD VESPERAS.\nAbsque Pater noster. absolute\ninchoetur :\n\nPsalmus 114.\nILEXI, quóniam exáudiet\n-/ Dóminus * vocem oratiónis meæ.\nFUNCTORUM. zs\n\nQuia inclinávit aurem suam\nmihi : * et in diébus meis invocábo.\n\nCircumdedérunt me dolóres\nmortis : * et perícula inférni\ninvenérunt me.\n\nTribulatiónem et dolórem invéni : * et nomen Dómini invocávi.\n\nO Dómine libera ánimam\nmeam :* miséricors Dóminus,\net justus, et Deus noster miserétur.\n\nCustódiens párvulos Dóminus : * humiliátus sum, et liberávit me.\n\nConvértere ánima mea in réquiem tuam : * quia Dóminus\nbenefécit tibi.\n\nQuia erípuit ánimam meam\nde morte : * óculos meos a lácrimis, pedes meos a lapsu.\n\nPlacébo Dómino * in regióne\nvivórum.\n\nRéquiem ætérnam dona eis\nDómine : * et lux perpétua\nluceat eis. f Iste V. dicatur in\nfine singulorum Psalmorum et\nCanticorum, nisi aliter notatum fuerit.\n\nAna. Placébo Dómino in regióne vivórum.\n\nPsalmus 119.\n\nAA Dóminum cum tribulárer\nclamávi:* et exaudivit me.\nDómine libera ánimam meam\na lábiis iniquis, * eta lingua\ndolósa. .\nQuid detur tibi, aut quid\napponátur tibi * ad linguam\ndolósam ?\nSagittæ poténtis acutæ,\ncum carbónibus desolatóriis.\nHeu mihi, quia incolátus\nmeus prolongátus est : * habitávi cum habitántibus Cedar :\nmultum íncola fuit ànima mca.\n\n*",
+ "chars": 2396,
+ "word_count": 398,
+ "mean_conf": 90.71,
+ "weak_pct": 5.28,
+ "weak_words": [
+  [
+   0.0,
+   "uEEETEUETUU"
+  ],
+  [
+   35.0,
+   "DEF"
+  ],
+  [
+   0.0,
+   "—Mrl"
+  ],
+  [
+   50.5,
+   "a"
+  ],
+  [
+   66.1,
+   "Tw"
+  ],
+  [
+   4.0,
+   "Breviario,"
+  ],
+  [
+   59.3,
+   "praecedenti"
+  ],
+  [
+   0.0,
+   "zs"
+  ],
+  [
+   61.3,
+   "inclinávit"
+  ],
+  [
+   68.2,
+   "vocávi."
+  ],
+  [
+   34.0,
+   "lá-"
+  ],
+  [
+   65.4,
+   "119."
+  ],
+  [
+   62.8,
+   "AA"
+  ],
+  [
+   21.1,
+   "Dómine"
+  ],
+  [
+   58.2,
+   "libera"
+  ],
+  [
+   66.4,
+   "a"
+  ],
+  [
+   66.4,
+   "lábiis"
+  ],
+  [
+   61.4,
+   "dolósam"
+  ],
+  [
+   61.4,
+   "?"
+  ],
+  [
+   24.1,
+   "Sagittze"
+  ],
+  [
+   50.0,
+   "ànima"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1454,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "148* OFFICIUM COR\n\nCapitulum. 1. Cor. a1.\nUICUMQUE manducáverit\npanem hunc, vel biberit\n\ncálicem Dómini indigne : reus\nerit córporis, et sánguinis Dómini.\n\nIj. Educas panem * De terra.\nEducas. X. Et vinum lætificet\ncor hóminis. De terra. Glória.\nEducas.\n\nY. Pósuit fines tuos pacem.\nE. Et ádipe fruménti sátiat te.\n\nDicta Nona terminatur hoc\nOfficium.\n\nPro tertia Lectione dicitur\n\nsingulis mensibus una ex\nsequentibus suo ordine notatis.\n\nMENSE DECEMBRI.\nSermo sancti Thomae\nAquinátis.\nOpusc. 57. Lectio iij.\nESSE divinae largitátis\nbeneficia, exhibita pópulo\nchristiáno, inzestimábilem ei\ncónferunt dignitátem. Neque\nenim est, aut fuit aliquándo\ntam grandis nátio, quæ hábeat\ndeos appropinquántes sibi, sicut adest nobis Deus noster.\nUnigénitus siquidem Dei Filius, suæ divinitátis volens nos\nesse participes, nostram naturam assumpsit : ut hómines\nDeos fáceret, factus homo.\nEt hoc insuper, quod de nostro\nassumpsit, totum nobis cóntulit ad salutem. Corpus namque suum pro nostra reconciliatióne in ara crucis hóstiam\nóbtulit Deo Patri; sánguinem\nsuum fudit in prétium simul et\nlavácrum : ut redémpti a miserábili servitute, a peccátis !\nómnibus mundarémur. l\n.PORIS CH ws.\n\nMENSE JANUARIO.,\n\nDe Sermóne sancti Thomæ\n^ Aquinátis.\n\" Opusc. 57. Lectio iij.\nU: autem tanti beneficii ju.\nfisin nobis manéret me.\nmória, corpus suum in cibum\net sánguinem suum in potum,\nsub spécie panis et vini sumén.\ndum fidélibus derelíquit. O pre.\ntiósum et admirándum convi.\nvium, salutiferum, et omni\n, suavitáte replétum! Quid enim\nhoc convivio pretiósius esse\npotest? in quo non carnes vitulórum et hircórum, ut olim\nin Lege, sed nobis suméndus\npropónitur Christus, verus\nDeus. Quid hoc Sacraménto\nmirabilius? In ipso namque\npanis et vinum in Christi Corpus et Sánguinem substantiáliter convertuntur : ideóque\nChristus Deus, et homo perféctus, sub módici panis et vini\nspécie continétur.\n\nMENSE FEBRUARIO.\n\nDe Sermóne sancti Thomæ\nAquinátis.\n\nOpusc. 57. Lectio iij.\nMAbUckTus itaque a fidélibus, sed mínime lacerá-\n\ntur : quinimmo, divíso Sacra\nménto, sub quálibet divisiónis\npartícula ínteger persevérat.\nAccidéntia autem sine subjécto in eódem subsístunt : ut\nfides locum hábeat, dum vistbile invisibiliter sumitur, aliéna\nspécie occultátum : et sensusa\ndeceptióne reddántur immunes, qui de accidéntibus judicant sibi notis. Nullum étiam\nSacraméntum est isto salu-\n brius, quo purgántur peccáta,\nvirtutes augéntur, et mens\nmt—",
+ "chars": 2416,
+ "word_count": 382,
+ "mean_conf": 89.36,
+ "weak_pct": 6.81,
+ "weak_words": [
+  [
+   61.0,
+   "a1."
+  ],
+  [
+   56.0,
+   "Edücas"
+  ],
+  [
+   63.1,
+   "lzetificet"
+  ],
+  [
+   58.6,
+   "Edücas."
+  ],
+  [
+   61.2,
+   "E."
+  ],
+  [
+   63.9,
+   "Et"
+  ],
+  [
+   62.3,
+   "singulis"
+  ],
+  [
+   66.4,
+   "mensibus"
+  ],
+  [
+   35.9,
+   "ESSE"
+  ],
+  [
+   0.0,
+   "divinae"
+  ],
+  [
+   52.2,
+   "exhibita"
+  ],
+  [
+   58.0,
+   "inzestimábilem"
+  ],
+  [
+   4.8,
+   "participes,"
+  ],
+  [
+   49.6,
+   "l"
+  ],
+  [
+   33.3,
+   "ws."
+  ],
+  [
+   48.5,
+   "——"
+  ],
+  [
+   44.8,
+   "JANUARIO.,"
+  ],
+  [
+   49.5,
+   "^"
+  ],
+  [
+   20.7,
+   "\""
+  ],
+  [
+   8.3,
+   "fisin"
+  ],
+  [
+   27.1,
+   "convi."
+  ],
+  [
+   0.0,
+   "MAbUckTus"
+  ],
+  [
+   26.4,
+   "Sacra"
+  ],
+  [
+   39.7,
+   "salü-"
+  ],
+  [
+   61.2,
+   " brius,"
+  ],
+  [
+   0.0,
+   "mt—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 14,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "x. DE ANNO ET ]\n\n\"Tabella litterarum Do:ninicalium a\n1582. (detractis prius decem diebu\n\nee | (e s\n\nede | b | *5* I i\n\nUsus hujus tabella hic est. Anno\ncorrectionis 1582 post Idus Octobris (detractis prius decem diebus)\ntribuatur littera c. primi cellula;\net sequenti anno 1553 littera b, secundæ, et anno 1584 dentur litterae\nA, g, tertiæ cellulz, et sic deinceps\naliis annis suo ordine alic litteræ\nalis cellulis tribuantur, donec ad\nannum propositum perventum sit,\nredeundo ad principium tabelle,\n\nuotiescumque eam  percurreris.\nNam cellula, in quam annus propositus cadit, dummodo minor sit\n\nuam annus 1700, dabit litteram\n\nominicalem propositi anni. Que\nsi unica occurrerit, annus erit\ncommunis; si vero duplex, Bissextilis : et tunc superior littera\nDominicam diem ostendet in Kalendario a principio anni, usque\nad festum sancti Matthiæ Apostoli,\ninferior autem ab hoc festo usque\nad finem anni. Exempli gratia :\nSi sit invenienda littera Dominicalis anno 1587. Numera ab anno\n1582 quem tribue primæ littere c.\nusque annum 1587, tribuendo singulis cellulis singulos annos (computando geminas litteras quascumque, superiorem, et inferiorem pro\nuna cellula) cadetque annus 1587 in\n\n\"Tabella Epactarum respondentii\ninclusive usque ad a\n\nAurei num. 10. 1l. 12.\n\nEpactz. ix. xx. j\n19. l. o. 3. 4.\nxviij. — *. xj. xxij iij.\n\nAb anno 1900. inclusive usque :\nregit sequ\nAurei num.  ]. 9 3.\n\nEpactz. xxix. x. xxj.\n\n10. 1. 12. 33. 14.\nvij. xix. hb: xj. xxi].\n* —\n\nEJUS PARTIBUS.\n\nib Idibus Octobris anni correctionis\n1S) usque ad annum 1700 exclusive.\n\n^**| : rA r\n\n[seri 9 i\n\nlitteram d, qui sextum locum in\ntabella occupat. Fuit ergo toto eo\nanno littera Dominicalis d, annus\nque communis erat, cum littera\nsimplex occurrat. Rursus si sit\njinvestiganda littera  Dominicalis\nanno 1616, numera ab anno 1582\n'ut dictum est, usque ad annum\n1616 redeundo ad principium ta-\n. belle, postquam eam percurreris,\n! perveniesque ad duas hasce litteras c, b, septimo loco positas. Fuit\nlergo annus ille Bissextilis, cum\n., duplex littera occurrat, superiorque littera c, Dominicam diem\n' indicavit a principio anni illius\nusque ad festum sancti Matthia,\ninferior autem b, in reliqua parte\n'anni.\n'Tabella suprapositz tam  Epa-\nctarum cum Aureis numeris, quam\nLitterarum Dominicalium hic con-\nservantur, ut facile per eas ascendi\npossit ad annum correctionis Gregoriane Kalendarii. Quia tamen\nannus 1700 (qui non fuit Bissextus,\nfropterengse unam tantum Litt.\nminicalem habuit, nempe c) imedivit, ne ultra deservire possent,\nidcirco novæ alie usui futuri tem-\n! fois accommodatz illis subjiciun-\n! tur.\n\num Aureis numeris ab anno 1700.\ninnum 1900. exclusive.\n\nXij xxiij iv. xv. xxvj. vij.\n5. 6. 7. 8. 9.\n\nxiv. xxv. vj  sxvij. xxviij.\n\nad annum 2199. pariter inclusive,\n1ens tabella.\n4. M B. 9.\ni. xiij. xxiv. v. xvj. xxvij.\nl5. 16. 17. 18. 19.\nHj — xiv. 35 vj  svij.\n\n——À",
+ "chars": 2856,
+ "word_count": 494,
+ "mean_conf": 85.45,
+ "weak_pct": 15.18,
+ "weak_words": [
+  [
+   66.6,
+   "]"
+  ],
+  [
+   50.4,
+   "\"Tabella"
+  ],
+  [
+   57.1,
+   "ee"
+  ],
+  [
+   53.0,
+   "|"
+  ],
+  [
+   20.4,
+   "(e"
+  ],
+  [
+   19.7,
+   "s"
+  ],
+  [
+   48.7,
+   "b"
+  ],
+  [
+   45.1,
+   "*5*"
+  ],
+  [
+   67.6,
+   "i"
+  ],
+  [
+   0.0,
+   "tabella"
+  ],
+  [
+   41.2,
+   "primi"
+  ],
+  [
+   26.7,
+   "cellula;"
+  ],
+  [
+   52.5,
+   "litterae"
+  ],
+  [
+   37.6,
+   "cellulz,"
+  ],
+  [
+   13.3,
+   "alic"
+  ],
+  [
+   45.3,
+   "tabelle,"
+  ],
+  [
+   0.0,
+   "littere"
+  ],
+  [
+   50.6,
+   "\"Tabella"
+  ],
+  [
+   39.9,
+   "10."
+  ],
+  [
+   53.3,
+   "o."
+  ],
+  [
+   62.2,
+   "xviij."
+  ],
+  [
+   49.6,
+   "xj."
+  ],
+  [
+   42.9,
+   "num."
+  ],
+  [
+   42.9,
+   " ]."
+  ],
+  [
+   53.2,
+   "Epactz."
+  ],
+  [
+   64.1,
+   "xxix."
+  ],
+  [
+   69.1,
+   "1."
+  ],
+  [
+   49.6,
+   "33."
+  ],
+  [
+   7.1,
+   "hb:"
+  ],
+  [
+   7.7,
+   "€"
+  ],
+  [
+   23.1,
+   "PARTIBUS."
+  ],
+  [
+   57.5,
+   "1700"
+  ],
+  [
+   57.5,
+   "exclusive."
+  ],
+  [
+   0.0,
+   ":"
+  ],
+  [
+   30.0,
+   "rA"
+  ],
+  [
+   42.0,
+   "r"
+  ],
+  [
+   27.8,
+   "[seri"
+  ],
+  [
+   38.9,
+   "9"
+  ],
+  [
+   41.0,
+   "i"
+  ],
+  [
+   35.8,
+   "litteram"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.71
+}

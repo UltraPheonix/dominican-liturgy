@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 144,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "62 FERIA TERTIA\n\nConcáluit cor meum intra\nme :* et in meditatióne mea\nexardéscet ignis.\n\nLocutus sum in lingua mea: *\nNotum fac mihi Dómine finem\nmeum,\n\nEt numerum diérum meórum\nquis est : * ut sciam quid desit\nmihi.\n\nEcce mensurábiles posuisti\ndies meos : * et substántia\nméa tamquam níhilum ante\nte.\n\nVerumtamen univérsa váni.\ntas, * omnis homo vivens.\n\nVerumtamen in imágine pertránsit homo : * sed et frustra\nconturbátur.\n\nThesaurízat :* et ignórat cui\ncongregábit ea,\n\nEt nunc qua est exspectátio\nmea? nonne Dóminus? * et\nsubstántia mea apud te est.\n\nómnibus  iniquitàátibus\nmeis érue me : * oppróbrium\ninsipiénti dedísti me.\n\nObmutui, et non apérui os\nmeum, quóniam tu fecisti : *\námove a me plagas tuas.\n\nA fortituline manus tuae ego\ndeféci in increpatiónibus : *\npropter iniquitátem corripuísti\nhóminem.\n\nEt tabéscere fecísti sicut aráneam ánimam ejus : * verumtamen vane conturbátur omnis\nhomo.\n\nExáudi  oratiónem meam\nDómine, et deprecatiónem\nmeam : * áuribus pércipe lácrimas meas.\n\nNe sileas : quóniam ádvena\nego sum apud te, et peregrinus, * sicut omnes patres\nmei.\n\nRemitte mihi, ut refrigerer\npriusquam ábeam, * et Ámplius\nnon ero,\nAD MATUTINUM.\n\ni Psalmus 39.\nXSPECTANS exspectávi Dj.\nminum, * et inténdit mihi,\n\n. Et exaudivit preces meas : *\net eduxit me de lacu misériæ,\n\net de luto fæcis,\n\nEtstátuit super petram pedes\nmeos : * et diréxit gressus\n\n.| meos.\n\nEt immisit in os meum cánticum novum, * carmen Deo\nnostro.\n\nVidébunt multi, et timébunt :*et sperábunt in Dómino.\nBeátus vir, cujus est nomen\nDómini spes ejus : * et non\nrespéxit in vanitátes et insánias falsas.\n\nMulta fecisti tu Dómine Deus\nmeus mirabilia tua : * et cogitatiónibus tuis non est qui símilis sit tibi,\n\nAnnuntiávi et locutus sum:* -\nmultiplicáti sunt super numerum.\n\nSacrificium | et oblatiónem\nnoluisti : * aures autem perfecísti mihi.\n\nHolocáustum et pro peccáto\nnon postulásti : * tunc dixi:\nEcce vénio.,\n\nIn cápite libri scriptum est de\nme ut fácerem voluntatem\ntuam : * Deus meus vólui, et\nlegem tuam in médio cordis\nmei. 4\n\nAnnuntiávi justítiam tuam In\necclésia magna, * ecce lábia\nmea non prohibébo : Dómine\ntu scisti. \"\njustitiam tuam non abscondi\nin corde meo : * veritatem\ntuam et salutáre tuum dixi.\nNon abscóndi misericórdiam\ntuam, et veritátem tuam * ?\nconcilio multo.\n\nTu autem Dómine ne longe\n\nMT — rmi",
+ "chars": 2311,
+ "word_count": 410,
+ "mean_conf": 89.07,
+ "weak_pct": 6.1,
+ "weak_words": [
+  [
+   33.5,
+   "TERTIA"
+  ],
+  [
+   56.3,
+   "váni."
+  ],
+  [
+   50.2,
+   "Et"
+  ],
+  [
+   44.3,
+   " iniquitàátibus"
+  ],
+  [
+   16.5,
+   "tuae"
+  ],
+  [
+   59.9,
+   "iniquitátem"
+  ],
+  [
+   54.3,
+   "corripuísti"
+  ],
+  [
+   65.6,
+   "Ámplius"
+  ],
+  [
+   38.1,
+   "i"
+  ],
+  [
+   33.3,
+   "Dj."
+  ],
+  [
+   8.1,
+   "exaudivit"
+  ],
+  [
+   58.7,
+   "||"
+  ],
+  [
+   58.0,
+   "-"
+  ],
+  [
+   56.1,
+   "rum."
+  ],
+  [
+   58.9,
+   "|"
+  ],
+  [
+   41.0,
+   "císti"
+  ],
+  [
+   66.7,
+   "vénio.,"
+  ],
+  [
+   9.0,
+   "voluntatem"
+  ],
+  [
+   63.4,
+   "4"
+  ],
+  [
+   39.8,
+   "lábia"
+  ],
+  [
+   13.6,
+   "Dómine"
+  ],
+  [
+   4.3,
+   "justitiam"
+  ],
+  [
+   44.4,
+   "abscondi"
+  ],
+  [
+   0.0,
+   "MT"
+  ],
+  [
+   51.5,
+   "rmi"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 667,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "\nFERIA Ill. POST DOM. SE\na $——\n\nFER. [H. POST DOM. SEPTUAC,\nORATIONIS D. N. J. C.\nIN MONTE OLIVETI.\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\n\nSuper Psalmos Afa. Venit\nJesus cum discipulis suis in villam, quæ dicitur Gethsémani,\net dixit illis: Sedéte hic, donec vadam illuc et orem. l'salmus Laudáte pueri. cum ceteris, pag. 145.\n\nCapitulum. Matth. 26.\nENIT Jesus ad discipulos\nsuos, et invénit eos dor-\n\nmiéntes, et dicit Petro : Sic\n\nnon potuístis una hora vigiláre mecum? Vigiláte, et orate\nut non intrétis in tentatiónenm.\n\nN. In monte Olivéti orávit\nad Patrem : Pater, si fieri polest, tránseat a me calix iste.\n\nSpiritus quidem promptus est,\ncaro autem infírma : * Fiat\nvoluntas tua. Y. Verumtamen\nnon sicut ego volo, sed sicut\ntu vis. — Fiat voluntas tua.\nGlória. Fiat voluntas tua.\n\nHymnus.\nAE ut Verbum Patris a\nsupérnis\n\nSédibus clemens et amóre fla-\n\n,grans\nPérditis culpa génitis medéri\n\nPergit Adámi.\n\nFLEHBILEM mundi míserans\n\nruínam,\nEt volens nostros reparáre\nCasus,\nUrat et prona véniam precátur\nFronte Magister.\nLUCTUAT, secun tot acér- |:\nba volvens :\nunc, ait supplex, cálicem\ndolóris\nE:\n\nMi Pater transfer; tua sed voluntas,\nNon mea, fiat.\nCuM premat tristis pavor\nima cordis,\nDéficit languens Dóminus; per\nartus\nSánguinis sudor fluit, atque\nguttis\nTerra madéscit.\nAT celer summo véniens\nClympo\nAngelus Jesum récreat jacéntem :\nCórpori vires rédeunt, novóque\nRóbore surgit.\nLAUS, honor Patri, genitaeque Proli,\nCui datum nomen super omne\nnomen,\nEt Paracléto decus atque vir-\ntus\nOmne per ævum. Amen.\n\nV. Tristis est ánima mea,\nEr. Usque ad mortem.\n\nAd Magnificat Ana, Pósitis\ngénibus orábat dicens : Pater,\nsi vis, transfer cálicem istum\na me: verumtamen non mea\nvoluntas, sed tua fiat.\n\nOratio.\n\nD9w- Jesu Christe, qui in\n\nhorto verbo et exémplo\nnos oráre docuisti ad tentatiónum pericula superánda : concéde propítius ut nos, oratióni\nSemper inténti, ejus copiósum\nfructum cónsequi mereámur.\nQui vivis.\n\nAD MATUTINUM.\n\nInvitatorium. Christum ]esum in monte Olivárum orántem * Venite adorémus.\n\nHymnus Aspice ut Verbum.,\nut in j. Vesperis.",
+ "chars": 2051,
+ "word_count": 359,
+ "mean_conf": 89.13,
+ "weak_pct": 6.69,
+ "weak_words": [
+  [
+   62.5,
+   "——"
+  ],
+  [
+   45.2,
+   "FERIA"
+  ],
+  [
+   0.0,
+   "a"
+  ],
+  [
+   0.0,
+   "$——"
+  ],
+  [
+   0.0,
+   "[H."
+  ],
+  [
+   30.6,
+   "discipulis"
+  ],
+  [
+   30.5,
+   "l'sal-"
+  ],
+  [
+   51.5,
+   "tentatiónenm."
+  ],
+  [
+   38.9,
+   "fieri"
+  ],
+  [
+   32.9,
+   "lest,"
+  ],
+  [
+   8.1,
+   "AE"
+  ],
+  [
+   34.2,
+   ",grans"
+  ],
+  [
+   60.1,
+   "Adámi."
+  ],
+  [
+   15.0,
+   "FLEHBILEM"
+  ],
+  [
+   65.8,
+   "precá-"
+  ],
+  [
+   43.9,
+   "Magister."
+  ],
+  [
+   68.4,
+   "unc,"
+  ],
+  [
+   35.3,
+   "E:"
+  ],
+  [
+   14.7,
+   ".PTUAG."
+  ],
+  [
+   60.0,
+   "581"
+  ],
+  [
+   65.9,
+   "Er."
+  ],
+  [
+   9.6,
+   "D9w-"
+  ],
+  [
+   60.9,
+   "pericula"
+  ],
+  [
+   42.5,
+   "]e-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.98
+}

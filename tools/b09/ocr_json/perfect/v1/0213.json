@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 213,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 167.0,
+ "text": "DOMINICA AD\n\nBenedicti vos a Dómino, * qui |.\nfecit caelum, et terram.\n\nCaelum caeli Dómino : * terram autem dedit fíliis hómi-\n\nnum.\n\nNon mórtui laudábunt te Dó- |.\nmine : * neque omnes, qui descéndunt in inférnum.\n\nSed nos qui vivimus, benedícimus Dómino, * ex hoc nunc\net usque in seculum.\n\nAna. Nos qui vivimus, bencdicimus Dómino.\n\n* Tempore Resurrectionis ad\nVesperas Dominicis diebus\nsuper omnes Psalmos dicatur\nhec sola Ana : Alleluia, alleláia, alleluia, alleluia.\n\nIN DOMINICIS ADVENTUS :\n\nCapitulum. Jer. 23.\n\nCCE dies véniunt, dicit Dó-\n\nminus, et suscitábo David\ngermen justum : et regnábit rex, et sápiens erit : et\nfáciet judícium et justítiam in\nterra.\n\nHymnus.\n\nONDITOR alme síderum,\n\nætérna lux credéntium,\nChriste Redémptor ómnium,\nExáudi preces supplicum,\n\nQui cóndolens intéritu\nMortis períre saeculum,\n\nSalvásti mundum lánguidum,\nDonans reis remédium.\n\nVERGENTE mundi véspere,\nUti sponsus de thálamo,\nEgréssus honestíssima\nVirginis matris cláusula.\n\nCujus forti poténtiæ\nGenu curvántur ómnia,\nCæléstia, terréstria,\n\nNutu faténtur subdita.\n\nTE deprecámur ágie,\n\nVenture judex sæculi,\n\nConsérva nos in témpore\nHostis a telo pérfidi.\nLAUS, honor, virtus, glória\n\nDeo Patri, et Fílio,\nSancto simul Paráclito,\n\nIn sempitérna sæcula.\n\nAmen.\n\nY. Roráte celi désuper, et\nnubes pluant justum. E. Aperiátur terra, et gérminet Salvatórem.\n\nAB OCTAVA EPIPHANL/E\nAD QUADRAGESIMAM\nET AD OCTAVA TRINITATIS\nAD ADVENTUM :\n\nCapitulum. 2. Thess. 3.\n\nOMINUS dirigat corda et\n* córpora nostra in caritáte\nDei, et patiéntia Christi.\n\nHymnus.\n\n1589s Creátor óptime,\nLucem diérum próferens,\nPrimórdiis lucis novæ\nMundi parans oríginem :\nQui mane junctum vésperi\nDiem vocári præcipis :\n'Tetrum chaos illábitur,\nAudi preces cum flétibus.\nNE mens graváta crimine\nVitæ sit exsul munere :\nDum nil perénne cógitat,\nSeséque culpis illigat.\nCAELORUM pulset íntimum,\nVitále tollat praemium :\nVitémus omne nóxium,\nPurgémus omne péssimum.\nPnasTA Pater piíssime,\nPatríque compar Unice,\nCum Spíritu Paráclito,\nRegnans per omne saeculum.\nAmen.\nY. Dirigátur Dómine orátio\nmea. I. Sicut incénsum in conspéctu tuo.",
+ "chars": 2095,
+ "word_count": 329,
+ "mean_conf": 88.32,
+ "weak_pct": 8.51,
+ "weak_words": [
+  [
+   0.0,
+   "Dómino,"
+  ],
+  [
+   0.0,
+   "*"
+  ],
+  [
+   51.2,
+   "|."
+  ],
+  [
+   41.1,
+   "Caelum"
+  ],
+  [
+   61.7,
+   "caeli"
+  ],
+  [
+   11.4,
+   "vivimus,"
+  ],
+  [
+   50.3,
+   "seculum."
+  ],
+  [
+   49.8,
+   "Afia."
+  ],
+  [
+   12.9,
+   "Ana"
+  ],
+  [
+   0.0,
+   "Alleluia,"
+  ],
+  [
+   67.4,
+   "allelüia,"
+  ],
+  [
+   58.1,
+   "ZEtérna"
+  ],
+  [
+   50.9,
+   "VERGENTE"
+  ],
+  [
+   50.5,
+   "Ceeléstia,"
+  ],
+  [
+   20.2,
+   "TE"
+  ],
+  [
+   67.0,
+   "Y."
+  ],
+  [
+   13.0,
+   "E."
+  ],
+  [
+   29.9,
+   "EPIPHANL/E"
+  ],
+  [
+   5.2,
+   "|OMINUS"
+  ],
+  [
+   48.7,
+   "*"
+  ],
+  [
+   52.0,
+   "1589s"
+  ],
+  [
+   35.8,
+   "Qui"
+  ],
+  [
+   41.9,
+   "crimine"
+  ],
+  [
+   51.4,
+   "CAELORUM"
+  ],
+  [
+   63.0,
+   "praemium"
+  ],
+  [
+   5.6,
+   "PnasTA"
+  ],
+  [
+   48.4,
+   "saeculum."
+  ],
+  [
+   57.3,
+   "I."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.94
+}

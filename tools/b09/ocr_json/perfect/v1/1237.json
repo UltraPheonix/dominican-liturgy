@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1237,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DIE IX. MAII. S. GRE\n\nOratio.\n\nDeus, qui miro órdine AnD elórum ministéria hominumque dispénsas, concéde\npropitius : ut a quibus tibi ministrántibus in caelo semper\nassistitur, ab his in terra vita\nnostra muniátur. Per.\n\nDIE IX. MAII.\n\nS. GREGORII NAZIANZENI\nEPISC. CONF. ET ECCL. DOCT.\nDUPLEX. Oratio.\n\nDeus, qui pópulo tuo ætér-\n\nnae salutis beátum Gregórium minístrum tribuísti :\npresta, quæsumus, ut quem\ndoctórem vitae habuimus in\nterris, intercessórem  habére\nmercámur in caelis, Per.\n\nIN NOCTURNO.\n\nDe libro Ecclesiástici.\nLectio j. Cap. 50.\n\nCCE sacérdos magnus, qui\n\nin vita sua suffulsit domum, et in diébus suis corroborávit templum. Templi\nétiam altitudo ab ipso fundáta\nest, duplex ædificátio et excélsi\nparietes templi. In diébus\nIpsius emanavérunt putei aquáTum, et quasi mare adimpléti\nSunt supra modum. Qui curáVit gentem. suam, et liberávit\ntam a perditióne. Qui praeváluit amplificáre civitátem, qui\nadéptus est glóriam in converSatióne gentis : et ingréssum\ndomus et átrii amplificávit.\nJast stella matutína in mé10 nébulæ, et quasi luna ple-\n\"à in diébus suis lucet. Ft\n\nQuasi so] refulgens, sic ille\ntfl in templo Dei.\n:\"GORII NAZIANZENI. II5I\n\n(Ex ejus scriptis, ex Gregorio\nPresbyt. aliisque antiquis\nAuctor. et Rom. Brev.)\n\nLectio ij.\n\nGomes nóbilis Cáppa-\n\ndox, ex singulári diviná-\n\nrum litterárum sciéntia Theólogi cognómen consecutus,\n\nNaziánzi natus, Athénisin om-\n\nni disciplinárum génere una\n\ncum sancto Basilío eruditus,\ncum eódem sacris lítteris in\nccenóbio se per áliquot annos\nexércuit. Domum  revérsus,\nprimum Sasimórum Episcopus\ncreátus est : deinde Nazianzénam Ecclésiam ad breve tempus administrávit. Ad Ecclésiam — Constantinopolitánam\nregéndam accersitus, eam civitátem, haeresum purgátam\nerróribus, ad cathólicam fidem\ntraduxit.\nLectio iij.\n\nED cum, exardescénte inví-\n\ndia, propter eum inter Episcopos magna esset exórta\nseditio, sponte cessit Episcopátu, ac Naziánzum revérsus\nest : cui Ecclésiae cum Eulálium praficiéndum curásset,\ntotum se ad contemplatiónem\net scriptiónem divinárum rerum cóntulit. Scripsit autem\nmulta, et soláta oratióne et\ncármine, mirábili pietáte et\neloquéntia. Consubstantialitátis Filii fuit acérrimus propugnátor. lllibátam a pueritia\nvirginitátem ad óbitum usque\nservávit, Demum sénio et labóribus fractus, imperatóre\n\nTheodósio, ad cæléstem vitam\n\nevolávit :  splendidíssimum\n\nsciéntiae et doctríne jubar\nsemper hábitus.",
+ "chars": 2395,
+ "word_count": 366,
+ "mean_conf": 89.22,
+ "weak_pct": 7.38,
+ "weak_words": [
+  [
+   36.4,
+   "numque"
+  ],
+  [
+   19.7,
+   "propitius"
+  ],
+  [
+   55.9,
+   "nae"
+  ],
+  [
+   38.8,
+   "quzesumus,"
+  ],
+  [
+   60.1,
+   "vitae"
+  ],
+  [
+   10.1,
+   "habuimus"
+  ],
+  [
+   55.7,
+   " habére"
+  ],
+  [
+   3.1,
+   "caelis,"
+  ],
+  [
+   27.8,
+   "étiam"
+  ],
+  [
+   46.3,
+   "eedificátio"
+  ],
+  [
+   61.4,
+   "Satióne"
+  ],
+  [
+   16.5,
+   "Jast"
+  ],
+  [
+   47.2,
+   "tfl"
+  ],
+  [
+   51.2,
+   ":\"GORII"
+  ],
+  [
+   46.1,
+   "II5I"
+  ],
+  [
+   38.8,
+   "Gomes"
+  ],
+  [
+   65.8,
+   "nóbilis"
+  ],
+  [
+   55.4,
+   "consecütus,"
+  ],
+  [
+   49.0,
+   "exércuit."
+  ],
+  [
+   67.1,
+   "Constantinopolitánam"
+  ],
+  [
+   55.0,
+   "inví-"
+  ],
+  [
+   62.7,
+   "Ecclésiae"
+  ],
+  [
+   51.8,
+   "Eulá-"
+  ],
+  [
+   32.3,
+   "soláta"
+  ],
+  [
+   49.2,
+   "servávit,"
+  ],
+  [
+   66.2,
+   "Theodósio,"
+  ],
+  [
+   61.1,
+   "doctríne"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

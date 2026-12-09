@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 26,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 148.0,
+ "text": "xxij.\n\nCyclus Litt. I\nEpact. Dom. me\nij A| iv. cal.\n\nj b| iij. cal.\n\n* IPridie cal.\n\nxxix | d| Calendis\n\nxxviij e| iv. non.\n\nxxvij f| iij. non.\n25.xxvj , g | Pridienon.\n\nxxv.xxiv|A | Nonis\nxxiijj |b viij. id.\n\nxxi |c' vij. id.\nxxXj |d  vj.id.\nXx e v. id.\n\nxix |r iv. id.\nxviij ;g]| iij id. '\n\nXvij |A| Pridie id.\nxvj |b| Idibus\nxv *| xvj. cal.\n: MARTII.\nXiv [|d| xv.cal.\n*X\") je] xiv. cal.\nxu) f| xiij. cal.\n\nxj &| xij. cal.\nx A| xj.cal.\nix b; x.cal.\n\nvij |c  ix.cal.\n\nvi |d| viij. cal.\n\nv] e| vij. cal.\n\nv f| vj.cal.\nLOCUS\n\n: BISSEXTI.\n\niv 8| v.cal.\n\nnj A| iv.cal\n\ni b lij cal.\n) * 'Pridie cal. :\nCALENDARIUM.\n\nDies\nensis.\n29|S. Francisci Salesii Ep. Conf. et Eccl. Doct,\nDuplex. -\nOctava S. Vincentii Mart. Memoria.\nS. Pauli primi Eremitæ. Memoria.\n30|S. Martinæ Virg. et Mart. Sin\nOctava S. Raymundi Conf. O. P. Simplex,\n31,S. Petri Nolasco Conf. Duplex.\n\nFEBRUARIUS.\n\n1'S. Ignatii Ep. et Mart Duplex.\n2|Purificatio B. Marie Virg. Totum Duplex.\n3S. Blasii Ep. et Mart. Simplex.\n4'S. Andreæ Corsini Ep. et Conf. Duplex.\nAnniversarium Patrum et Matrum. Novem\nLectiones.\nAnte non erit Cinis.\n5 S. Agathe Virg. et Mart. Duplex.\n6;S. Dorothee Virg. et Mart. Duplex.\nSS. Vedasti et Amandi Confessorum. Memoria.\n7 S. Romualdi Abbatis. Duplex.\n8,S. Joannis de Matha Conf. Duplex.\n9,B. Bernardi Scammacca Conf. O. P. Duplex.\nS. Apollonie Virg. et Mart. Memoria.\n10|S. Scholasticae Virg. Duplex.\n'l1|Desponsatio B. Marice Virg. Totum Duplex.\nS. Joseph Conf. et Sponsi B. Mariæ Virg.\nMemoria.\n12, B. Reginaldi Conf. O. P. Duplex.\n13, S.Catharinæ de Ricciis V.O.P.Totum Duplex.\n\n14|B. Nicolai Palea Conf. O. P. Duplex.\n15|B. Jordani Saxonis Conf. O. P. Duplex.\n16|B. Gregorii Pape X. Conf. Duplex.\nl7|Septem Confessorum Ordinis Servorum B.\nMariæ Fundatorum. Duplex.\n185|B. Laurentii a Ripafracta Conf. O. P. Duplex.\n19|B. Alvari Cordubensis Conf. O. P. Duplex.\n20|Octava S. Catharinæ de Ricciis Virg. O. P.\nSimplex.\n2] B. Aimonis Taparelli Conf. O. P. Duplex.\nS. Valentini Mart. Memoria.\nPost non erit Septuagesima.\n22 Cathedra Antiochena S. Petri. Duplex.\n23S. Petri. Damiani Ep. Conf, et Eccl. Doct\n: Duplex. . Vigilia.\n24,S. Mathiz Apostoli. Totum Duplex.\n\nm B. Constantii a Fabriano Conf, O. P. Duplex.\n\n2?5'B. Villanz de Bottis Vid. O. P. Duplex.",
+ "chars": 2242,
+ "word_count": 396,
+ "mean_conf": 86.65,
+ "weak_pct": 13.64,
+ "weak_words": [
+  [
+   61.6,
+   "me"
+  ],
+  [
+   69.7,
+   "IPridie"
+  ],
+  [
+   67.3,
+   "xxviij"
+  ],
+  [
+   49.6,
+   ","
+  ],
+  [
+   43.1,
+   "|"
+  ],
+  [
+   43.1,
+   "Pridienon."
+  ],
+  [
+   36.7,
+   "xxiijj"
+  ],
+  [
+   52.6,
+   "|b"
+  ],
+  [
+   62.5,
+   "xxi"
+  ],
+  [
+   48.0,
+   "xxXj"
+  ],
+  [
+   28.9,
+   "|r"
+  ],
+  [
+   15.0,
+   ";g]|"
+  ],
+  [
+   50.3,
+   "Xvij"
+  ],
+  [
+   67.1,
+   ":"
+  ],
+  [
+   56.9,
+   "MARTII."
+  ],
+  [
+   67.0,
+   "Xiv"
+  ],
+  [
+   64.8,
+   "[|d|"
+  ],
+  [
+   55.4,
+   "*X\")"
+  ],
+  [
+   9.0,
+   "je]"
+  ],
+  [
+   22.2,
+   "xiv."
+  ],
+  [
+   22.2,
+   "cal."
+  ],
+  [
+   30.3,
+   "xu)"
+  ],
+  [
+   58.7,
+   "b;"
+  ],
+  [
+   69.6,
+   "x.cal."
+  ],
+  [
+   68.1,
+   " ix.cal."
+  ],
+  [
+   61.9,
+   "v]"
+  ],
+  [
+   62.1,
+   "b"
+  ],
+  [
+   46.2,
+   "lij"
+  ],
+  [
+   52.7,
+   "cal."
+  ],
+  [
+   25.2,
+   ":"
+  ],
+  [
+   34.3,
+   "29|S."
+  ],
+  [
+   28.2,
+   "-"
+  ],
+  [
+   63.3,
+   "Martinz"
+  ],
+  [
+   32.0,
+   "Sin"
+  ],
+  [
+   51.7,
+   "1'S."
+  ],
+  [
+   13.5,
+   "Marie"
+  ],
+  [
+   69.9,
+   "3S."
+  ],
+  [
+   0.0,
+   "Dorothee"
+  ],
+  [
+   46.3,
+   "Confessorum."
+  ],
+  [
+   49.5,
+   "Me-"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.83
+}

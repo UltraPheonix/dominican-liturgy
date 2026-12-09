@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 168,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "82 FERIA QUAR\n\nBenigne fac Dómine in bona\nvoluntáte tua Sion : * ut zedifi.\ncéntur muri Jerusalem.\n\nTunc acceptábis sacrifícium\njustitiae, oblatiónes, et holocáuSta : * tunc impónent super\naltáre tuum vitulos. :\n\nAna. Ampliuslava me Dónine ab injustitia mea.\n\nPsalmus 64.\n\nE decet hymnus Deus in\n\nT Sion : * et tibi reddétur\nvotum in Jerusalem.\n\nExáudi oratiónem meam : *\nad te omnis caro véniet.\n\nVerba iniquórum praevaluérunt super nos : * et impictátibus nostris tu propitiáberis.\n\nBeátus, quem elegísti, et assumpsísti : * inhabitábit in\nátriis tuis.\n\nReplébimur in bonis domus\ntuæ : * sanctum est templum\ntuum, mirábile in æquitáte.\n\nExáudi nos Deus salutáris\nnoster, * spes ómnium finium\nterræ, et in mari longe.\n\nPraparans montes in virtute\ntua, accínctus poténtia : * qui\nconturbas profundum maris,\nsonum fluctuum ejus.\n\nTurbabuntur gentes, et timébunt qui hábitant términos a\nsiguis tuis : * éxitus matutíni\net véspere delectábis.\n\nVisitásti terram, et inebriásti\neam : * multiplicásti locupletáre eam,\n\nFlumen Dei replétum est\naquis, parásti cibum illórum : *\nquóniam ita est præparátio\nejus,\n\nRivos ejus inébria, multipli- | ;\nCa genimina ejus : * in stil. |.\nlicídiis ejus lætábitur gérmi- |.\nnans.\n\nBenedíces corónæ anni beni- !]\n\nTAA AD LAUDES.\n\n* . NN ame\ni| gnitátis tue : * et Campi tuj\n- | replebuntur ubertate.\n\nPinguéscent speciósa desár.\nti : * et exsultatióne colles ac-\n- | cingéntur.\n\"| Induti sunt aríetes Óvium,\n\net valles abundábunt frumén.\n[to : * clamábunt, étenim hymnum dicent,\n\nAna. Te decet hymnus Deus\n\nin Sion.\nd Psalmus 62.\n\nDeus Deus meus * ad te de\n\nluce vígilo.\n\nSitivit in te ánima mea, *\nquam multiplíciter tibi caro\nmea.\n\nIn terra desérta, et invia, et\ninaquósa : * sic in sancto\nappárui tibi, * ut vidérem\nvirtutem tuam, et glóriam\ntuam.\n\nQuóniam mélior est misericórdia tua super vitas : * lábia\nmea laudábunt te.\n\nSic benedícam te in vita\nmea :* et in nómine tuo levábo\nmanus meas.\n\nSicut ádipe et pinguédine repleátur ánima mea : * et lábiis exsultatiónis laudábit os\nmeum.\n\nSi memor fui tui super stratum meum, * in matutinis meditábor in te : * quia fuísti adjutor meus.\n\nEt in velaménto alárum tuárum exsultábo, * adhæsit ánima mea post te : * me suscépit déxtera tua. .\n\nIpsi vero in vanum quæsiérunt ánimam meam, £ introibunt in inferióra terræ : *tradénturin manus gládii, partes\nvulpium erunt.\n\nRex vero lætábitur in Deo,\nlaudabuntur omnes qui jerant",
+ "chars": 2403,
+ "word_count": 434,
+ "mean_conf": 88.93,
+ "weak_pct": 7.37,
+ "weak_words": [
+  [
+   59.6,
+   "QUAR"
+  ],
+  [
+   65.1,
+   "zedifi."
+  ],
+  [
+   4.8,
+   "justitiae,"
+  ],
+  [
+   44.4,
+   "vitulos."
+  ],
+  [
+   65.6,
+   "praevalué-"
+  ],
+  [
+   40.1,
+   "impictá-"
+  ],
+  [
+   24.1,
+   "finium"
+  ],
+  [
+   15.3,
+   "delectábis."
+  ],
+  [
+   52.7,
+   ":"
+  ],
+  [
+   52.7,
+   "*"
+  ],
+  [
+   40.2,
+   "ejus,"
+  ],
+  [
+   30.3,
+   "multipli-"
+  ],
+  [
+   66.5,
+   "Ca"
+  ],
+  [
+   50.2,
+   "——"
+  ],
+  [
+   64.5,
+   "TAA"
+  ],
+  [
+   55.4,
+   "*"
+  ],
+  [
+   37.6,
+   "NN"
+  ],
+  [
+   44.5,
+   "ame"
+  ],
+  [
+   23.4,
+   "tue"
+  ],
+  [
+   60.5,
+   "ubertate."
+  ],
+  [
+   32.7,
+   "desár."
+  ],
+  [
+   46.1,
+   "|"
+  ],
+  [
+   50.9,
+   "\"|"
+  ],
+  [
+   26.1,
+   "Óvium,"
+  ],
+  [
+   58.7,
+   "frumén."
+  ],
+  [
+   39.7,
+   "[to"
+  ],
+  [
+   0.0,
+   "Aia."
+  ],
+  [
+   68.6,
+   "d"
+  ],
+  [
+   65.1,
+   "invia,"
+  ],
+  [
+   49.2,
+   "€"
+  ],
+  [
+   41.4,
+   "Ipsi"
+  ],
+  [
+   27.2,
+   "jerant"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

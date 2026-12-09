@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 1287,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM QUOTIDI\n\nAD COMPLETORIUM.\n\nData Benedictione in fine\nCompletorii de Tempore vel de\nSancto, dicitur Completorium\nde beata Virgine, si ea die dicendum fuerit.\n\ny. Ave María grátia plena :\nDóminus tecum. [y, Benedicta\ntu in muliéribus, et benedíctus\nfructus ventris tui Jesus.\n\ny. Convérte nos Deus salutáris noster. Rp, Et avérte iram\ntuam a nobis.\n\nV. Deus in adjutórium meum\ninténde. E. Dómine ad adjuvándum me festina.Glória Patri... Sicut erat... Alleluia. vel\nLaus tibi Dómine...\n\nPsalmus 131.\nMemento Dómine David, *\net omnis mansuetudinis\nejus :\n\nSicut jurávit Dómino, * votum\nvovit Deo Jacob :\n\nSi introiero in tabernaculum\ndomus mez, * si ascéndero in\nlectum strati mei :\n\nSi dédero somnum óculis\nmeis, * et pálpebris meis dormitatiónem :\n\nEt réquiem tempóribus meis :\ndonec invéniam locum Dómino, * tabernáculum Deo Jacob.\nEcceaudivimus eam in Ephrata : * invénimus eam in campis silvae.\n\nIntroíbimus in tabernáculum\nejus : * adorábimus in loco,\nubi stetérunt pedes ejus.\n\nSurge Dómine in réquiem\ntuam, * tu et arca sanctificatiónis tuae.\n\nSacerdótes tui induántur justitiam : * et sancti tui. exsultent.\n\nPropter David servum tuum, *\nnon avértas fáciem Christi tui.\n\nM\nI[ANUM EB, MARL/E V, I73*\n\nJurávit Dóminus David veritátem, et non frustrábitur\neam : * de fructu ventris tui\nponam super sedem tuam.\n\nS1 custodíerint filii tui testaméntum meum, * et testimónia\nmea hæc, quæ docébo eos :\n\nEt filii eórum usque in sæculum, * sedébunt super sedem '\ntuam. l\n\nQuóniam  elégit Dóminus\nSion : * elégit eam in habitatiónem sibi.\nHec réquies mea in saeculum\n[seculi : * hic habitábo quó-\nniam elégi eam.\n\nVíduam ejus benedícens benedicam : * páuperes ejus saturábo pánibus.\n\nSacerdótes ejus induam salutári : * et sancti ejus exsulta-\n\ntióne exsultábunt.\n\nIlluc producam cornu David,*\nparávi lucérnam Christo meo.\n\nInimicos ejus índuam confusióne : * super ipsum autem\nefilorébit sanctificátio mea.\n\nGlória Patri.\n\nPsalmus 132.\n\nCCE quam bonum, et quam\nE jucundum * habitáre fratres in unum :\n\nSicut unguéntum in cápite, *\nquod descéndit in barbam,\nbarbam Aaron,\n\nQuod descéndit in oram vestiménti ejus : * sicut ros Hermon, qui descéndit in montem\nSion.\n\nQuóniam illic mandávit Dó-\nminus benedictiónem, * et vitam usque in sæculum.\n\nGlória Patri.\n\nPsalmus 1353.\n\nCCE nunc benedicite Dóminum, * omnes servi Dómini :",
+ "chars": 2327,
+ "word_count": 405,
+ "mean_conf": 89.23,
+ "weak_pct": 7.9,
+ "weak_words": [
+  [
+   46.6,
+   "QUOTIDI"
+  ],
+  [
+   68.8,
+   "Benedictione"
+  ],
+  [
+   67.2,
+   "fuerit."
+  ],
+  [
+   32.4,
+   "[y,"
+  ],
+  [
+   58.9,
+   "V."
+  ],
+  [
+   46.0,
+   "E."
+  ],
+  [
+   46.8,
+   "erat..."
+  ],
+  [
+   0.0,
+   "Allelüia."
+  ],
+  [
+   68.1,
+   "Dómine..."
+  ],
+  [
+   66.9,
+   "David,"
+  ],
+  [
+   66.9,
+   "*"
+  ],
+  [
+   23.7,
+   "Dómino,"
+  ],
+  [
+   23.7,
+   "*"
+  ],
+  [
+   69.3,
+   "Dómi-"
+  ],
+  [
+   47.2,
+   "Ecceaudivimus"
+  ],
+  [
+   61.6,
+   "silvae."
+  ],
+  [
+   27.3,
+   "tuae."
+  ],
+  [
+   58.4,
+   "tuum,"
+  ],
+  [
+   58.4,
+   "*"
+  ],
+  [
+   25.3,
+   "M"
+  ],
+  [
+   22.3,
+   "I[ANUM"
+  ],
+  [
+   66.2,
+   "MARL/E"
+  ],
+  [
+   26.1,
+   "I73*"
+  ],
+  [
+   63.4,
+   "quze"
+  ],
+  [
+   55.1,
+   "l"
+  ],
+  [
+   56.2,
+   ":"
+  ],
+  [
+   54.3,
+   "Hec"
+  ],
+  [
+   66.9,
+   "saeculum"
+  ],
+  [
+   63.7,
+   "[seculi"
+  ],
+  [
+   60.4,
+   "jucündum"
+  ],
+  [
+   31.5,
+   "seeculum."
+  ],
+  [
+   0.0,
+   "benedicite"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

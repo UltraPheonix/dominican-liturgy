@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1107,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "^  qEMPORE QU/\n\n—\nLéctio sancti Evangélii\nsecundum Lucam.\nLectio vij. Cap. 1.\n\nw illo témporc : Missus est\n\nAngelus Gábriel a Deo in\ncivitátem Galilaeæ, cui nomen\n\nNázareth, ad Virginem desponsátam viro, cui nomen\nerat Joseph, de domo David,\net nomen Vírginis María, Et\nréliqua.\n\nHomilía sancti Ambrósii\nEpiscopi.\n(Lib. 2. in Lucam, in initio.)\nATENT quidem divína my-\n\nl sero, nec fácile, juxta\nprophéticum dictum, quisquam\nhóminum potest scire consilium Dei. Sed tamen ex céteris\nfactis atque praecéptis Dómini\nSalvatóris póssumus intelligere, et hoc propensióris fuisse\nconsilii; quod ea potíssimum\nelécta est ut Dóminum páreret, quæ erat desponsáta viro.\nCur autem non ántequam desponsarétur impléta est? Fortasse ne dicerétur quod concéperat ex adultério.\n\nR. vij. Roráte cæli désuper, et\nnubes pluant justum : * Aperiátur terra, et gérminet Salvatórem. Y. Emitte Agnum\nDómine Dominatórem terræ,\nde Petra desérti ad montem\nfilie Sion. — Aperiátur terra.\n\nBenedictio. In omni tribulalióne et angustia subvéniat nobispia Virgo María. lj. Amen.\nLectio viij.\n(Longius post prædicta.)\nE Ingréssus ad eam Angelus. Disce vírginem móribus, disce vírginem verecundia, disce oráculo, disce mySério. Trepidáre vírginum est,\n—— —À\n\net ad omnes viri ingréssus\npavere, omnes viri affátus vereri. Discant mulíeres propósitum. pudóris imitári, Sola in\npenetrálibus, quam nemo virórum vidéret, soius Angelus\nreperíret : sola sine cómite,\nsola sine teste, ne quo degénéri depravarétur afíátu, ab\nAngelo salutátur.\n\nR. viij. Nascétur nobis párvulus, et vocábitur Deus, Fortis : ipse sedébit super thronum David patris sui, et imperábit : *Cujus potéstas super\nhumerum ejus. Y. 1n ipso benedicéntur omnes tribus terræ.\n— Cujus potéstas super humerum ejus.\n\nBenedictio. Ad societátem civium supernórum perducat nos\nRegína Angelórum. R.. Amen.\n\nLectio ix.\n\n(Longius post prædicta.)\nANTI namque mandáti mystérium non hóminis fuit\nsed Angeli ore proméndum.\n\nHódie primum auditur : Spiritus sanctus supervéniet in te.\nEt audítur, et créditur. Dénique : Ecce, inquit, ancílla Dómini : contíngat mihi secundum verbum tuum. Vidc humilitátem, vide devotiónem. Ancillam se dicit Dómini, quce\nMater elígitur : nec repentíno\nexaltáta promísso est. —\n\nE. ix. Quómodo fiet istud,\nrespóndens ait María, quia virum non cognósco? Angelus\nad hzc : * Spíritus sanctus\nsupervéniet in te, Et virtus\nAltíssimi obumbrábit — tibi.\nY. Ideóque quod nascétur ex\nte Sanctum vocábitur Fílius\nDei. — Spíritus sanctus. Glória. Et virtus Altissimi.",
+ "chars": 2501,
+ "word_count": 414,
+ "mean_conf": 89.66,
+ "weak_pct": 6.04,
+ "weak_words": [
+  [
+   32.5,
+   "^"
+  ],
+  [
+   7.4,
+   " qEMPORE"
+  ],
+  [
+   39.3,
+   "—"
+  ],
+  [
+   38.1,
+   "Virginem"
+  ],
+  [
+   38.9,
+   "l"
+  ],
+  [
+   38.9,
+   "sero,"
+  ],
+  [
+   65.2,
+   "consilii;"
+  ],
+  [
+   37.6,
+   "Emitte"
+  ],
+  [
+   63.0,
+   "lióne"
+  ],
+  [
+   41.0,
+   "lj."
+  ],
+  [
+   45.5,
+   "Sério."
+  ],
+  [
+   25.0,
+   "ADRAGESIMJE,"
+  ],
+  [
+   30.0,
+   "1021"
+  ],
+  [
+   8.7,
+   "reri."
+  ],
+  [
+   59.2,
+   "R."
+  ],
+  [
+   41.8,
+   "Y."
+  ],
+  [
+   41.8,
+   "1n"
+  ],
+  [
+   57.9,
+   "terrze."
+  ],
+  [
+   45.5,
+   "R.."
+  ],
+  [
+   0.0,
+   "auditur"
+  ],
+  [
+   58.1,
+   "quce"
+  ],
+  [
+   58.4,
+   "est."
+  ],
+  [
+   58.4,
+   "—"
+  ],
+  [
+   66.3,
+   "E."
+  ],
+  [
+   0.0,
+   "obumbrábit"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

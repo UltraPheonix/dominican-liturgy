@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 721,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "SACRATISSIM/E SIN\n\naumemCRET LI\n\nCapitulum. Isaiæ 63.\n\nvis est iste, qui venit de\nEdom, tinctis véstibus de\nBosra? Iste formósus in stola\nsj, grádiens in multitudine\nfortitudinis suæ. Ego, qui loquor justítiam, et propugnátor\nsum ad salvándum.\nHymnus.\n\nEsU, dulcis amor meus,\n\n! Ac si praesens sis, accédo :\nTe compléctor cum afféctu,\nTuórum memor vulnerum.\n\nO QUAM nudum hic te cerno,\nVulnerátum, et disténtum,\nInguinátum, involutum\nIn hoc sacráto tégmine !\n\nSALVE caput cruentátum\nSpinis, cujus dulcis vultus\nImmutávit suum florem,\n\nQuem caeli tremit curia.\n\nSALVE latus Salvatóris,\nSalve mitis apertura,\n\nSuper rosam rubicunda,\nMedéla salutifera.\n\nMaNus sauctze, vos avéte,\n\nDirís clavis perforátae :\n\nNe repéllas me Salvátor\n\nDe tuis sanctis pédibus.\nAmen.\n\nV. Dóminus regnávit, decórem induit, Ey. Induit Dóminus fortitudinem, et præcínxit\nse virtute.\n\nAd Benedictus Ana. Joseph\nnóbilis decurio, exspéctans et\nipse regnum Dei, mercátus est\nsitdonem, et depónens corpus\nJesu, invólvit illud in síndone.\n\nOratio.\nDus qui nobis in sancta\nSiíndone, qua corpus tuum\nsacratissimum, e cruce depósitum, a Toseph involutum fuit,\nassiónis tuæ vestigia reliqui3: concéde propítius ut per\nmortem et sepulturam tuam\nP — —\n\nad resurrectiónis glóriam perducámur. Qui vivis.\nAD TERTIAM.\n\nCapitulum. Quis est iste., ut\nin Laudibus,\n\nHN. Tuam Síndonem * Venerámur Dómine. Tuam Sindonem. V. Tuam recólimus Passiónem. Venerámur Dómine.\nGlória. Tuam Síndonem.\n\ny. Adorámus te Christe, et\nbenedicimus tibi. Eg. Quia per\nmortem tuam redemisti mundum.\n\nAD SEXTAM.\n\nCapitulum. Isaig 63.\nUARE ergo rubrum est induméntum tuum, et vestiménta tua sicut calcántium in\ntorculári? Tórcular calcávi solus, et de géntibus non est vir\nmecum.\n. R. Adorámus te Christe, * El\nbenedicimus tibi. Adorámus\nte Christe. Y. Quia per moriem tuam redemisti mundum.\nEt benedicimus tibi. Glória.\nAdorámus te Christe.\nY. Omnis terra adóret te, et\npsallat tibi. Rz, Psalmum dicat\nnómini tuo Dómine.\n\nAD NONAM.\nCapitulum. Isaiæ 63.\nIRCUMSPEXI, et non erat\nauxiliátor: quæsivi, et non\nfuit qui adjuváret : et salvávit\nmihi bráchium meum, et indignátio mea ipsa auxiliáta est\nmihi.\nE. Omnis terra adóret te,\n* Et psallat tibi. Omnis terra\nadóret te. Y, Psalmum dicat\nnómini tuo Dómine. Et psallat tibi, Glória, Omnis terra\nadóret te.",
+ "chars": 2285,
+ "word_count": 375,
+ "mean_conf": 88.79,
+ "weak_pct": 8.0,
+ "weak_words": [
+  [
+   0.0,
+   "aumemCRET"
+  ],
+  [
+   66.7,
+   "LI"
+  ],
+  [
+   42.6,
+   "sj,"
+  ],
+  [
+   62.5,
+   "fortitüdinis"
+  ],
+  [
+   51.9,
+   "suze."
+  ],
+  [
+   50.3,
+   "EsU,"
+  ],
+  [
+   12.6,
+   "!"
+  ],
+  [
+   53.2,
+   "Immutávit"
+  ],
+  [
+   17.9,
+   "caeli"
+  ],
+  [
+   68.7,
+   "sauctze,"
+  ],
+  [
+   62.4,
+   "Dirís"
+  ],
+  [
+   56.8,
+   "perforátae"
+  ],
+  [
+   56.0,
+   "V."
+  ],
+  [
+   61.7,
+   "Ana."
+  ],
+  [
+   42.7,
+   "Joseph"
+  ],
+  [
+   48.8,
+   "Siíndone,"
+  ],
+  [
+   5.5,
+   "sacratissimum,"
+  ],
+  [
+   36.9,
+   "3:"
+  ],
+  [
+   58.9,
+   "mortem"
+  ],
+  [
+   0.0,
+   "P"
+  ],
+  [
+   1.0,
+   "—"
+  ],
+  [
+   12.4,
+   "—"
+  ],
+  [
+   28.0,
+   "/DONIS"
+  ],
+  [
+   49.0,
+   "HN."
+  ],
+  [
+   24.8,
+   "benedicimus"
+  ],
+  [
+   69.6,
+   "dum."
+  ],
+  [
+   54.6,
+   "Isaig"
+  ],
+  [
+   62.5,
+   "UARE"
+  ],
+  [
+   18.3,
+   "."
+  ],
+  [
+   50.7,
+   "Rz,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

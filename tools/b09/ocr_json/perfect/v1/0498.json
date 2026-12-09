@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 498,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "412 INFRA HEBDOM,\n\nOratio.\n\nConcede, quaesumus omníC potens Deus : ut qui protectiónis tuæ grátiam quærimus;\nliberáti a malis ómnibus, secuura tibi mente serviámus. Per.\n\nSABBATO.\n\nLéctio sancti Evangelii\nsecundum Joánnem.\nLectio j. Cap. 12.\nI^ illo témpore : Cogitavé-\n\nrunt Príncipes sacerdótum\nut et Lázarum interficerent :\nquia multi propter illum abibant ex Judaeis, et credébant\nin Jesum. Et réliqua.\nHomilia sancti Augustini\nEpiscopi.\n(Tract. 5o. in Joan. in fine.)\n1S0 Lázaro resuscitáto,quia\ntantum miráculum Dómini tanta erat cvidéntia diffamátum, tanta manifestatióne\ndeclarátum, ut non possent vel\noccultáre quod factum est, vel\nnegáre : quid invenérunt vidéte. Cogitavérunt autem Príncipes sacerdótum ut et Lázarum interficerent. O stulta cogitátio, et cæca saevitia! Dóminus Christus, qui suscitáre\npótuit mórtuum, non posset\noccísum? Quando Lázaro inferebátis necem, numquid auferebátis Dómino potestátem ?\nSi áliud vobis vidétur mórtuus,\náliud occísus : ecce Dóminus\nutrumque fecit, et Lázarum\nmórtuum, et seípsum suscitávit occisum.\nLectio ij.\n(Tract. 51. in Joannem.)\nN crástinum autem turba\nmulta, quæ vénerat ad diem\nfestum, cum audissent quia\nvenit Jesus Jerosólymam : accepérunt ramos palmárum, et.\nADAM PASSIONIS.\n\nprocessérunt óbviam ei, et di.\nmábant : Hosánna! Benegj.\nctus, qui venit in nómine Di.\nmini, Rex Israel. Rami palm;.\nrum laudes sunt, significántes\n\nvictóriam : quia erat Dóminus\n\nmortem moriéndo superatuns\net trophæo crucis de diábolo\nmortisprincipe triumphatuurus,\n\nLectio iij.\n\nAS ei laudes turba dict.\nbat : Hosánna! Benedi.\nctus, qui venit in nómine Dé.\nmini, Rex Israel. Quam crucem\nmentis invidéntia príncipum\nJudaórum pérpeti potuerat,\nquando Regem suum Christum\ntanta  multitudo clamábat?\n\nSed quid fuit Dómino, Regem\n\nesse Israel ? Quid magnum fuit\n\nRegi saeculórum, regem fíeri\nhóminum? Non enim Rex Israel\n\nChristus ad exigéndum tribu-\n\ntum, vel exércitum ferro ar-\n\nmándum, hostésque visibiliter\ndebellándos; sed Rex Israel,\nquod mentes regat, quod in\naetérnum cónsulat, quod in regnum cælórum credéntes, sperántes, amantésque perducat.\nAd Benedictus Ana. Desidério desiderávi hoc Pascha\nmanducáre vobíscum, antc\nquam pátiar. Oratio.\nROFICIAT, quaesumus Dómine, plebs tibi dicáta pi\ndevotiónis afféctu : ut sacris\nactiónibus erudita, quanto majestáti tuæ fit grátior, tanto\ndonis potióribus augeátur. Per.\nAD VESPERAS.\nCapitulum. Jer. 11.\nU autem Dómine Sábaoth,\nqui judicas juste, et pro\n\nbas renes et corda, vídeam u*\n\ntiónem tuam ex eis : tibi entm\n\nrevelávi causam meam, Do\nmine Deus meus.",
+ "chars": 2544,
+ "word_count": 397,
+ "mean_conf": 89.51,
+ "weak_pct": 7.56,
+ "weak_words": [
+  [
+   61.0,
+   "quzerimus;"
+  ],
+  [
+   63.7,
+   "secüu-"
+  ],
+  [
+   26.1,
+   "Evangelii"
+  ],
+  [
+   59.9,
+   "Episcopi."
+  ],
+  [
+   29.6,
+   "saevitia!"
+  ],
+  [
+   49.5,
+   "ferebátis"
+  ],
+  [
+   65.9,
+   "et"
+  ],
+  [
+   21.2,
+   "occisum."
+  ],
+  [
+   67.9,
+   "di."
+  ],
+  [
+   9.5,
+   "Benegj."
+  ],
+  [
+   20.6,
+   "|"
+  ],
+  [
+   20.6,
+   "ctus,"
+  ],
+  [
+   60.9,
+   "Di."
+  ],
+  [
+   50.8,
+   "|"
+  ],
+  [
+   51.2,
+   "palm;."
+  ],
+  [
+   68.0,
+   "diábolo"
+  ],
+  [
+   55.4,
+   "triumphatuürus,"
+  ],
+  [
+   57.7,
+   "Hosánna!"
+  ],
+  [
+   20.8,
+   "|Judaórum"
+  ],
+  [
+   54.3,
+   " multitüdo"
+  ],
+  [
+   35.7,
+   "Israel"
+  ],
+  [
+   56.1,
+   "visibiliter"
+  ],
+  [
+   31.9,
+   "aetérnum"
+  ],
+  [
+   68.9,
+   "Afia."
+  ],
+  [
+   66.5,
+   "rio"
+  ],
+  [
+   66.5,
+   "desiderávi"
+  ],
+  [
+   37.3,
+   "quaesumus"
+  ],
+  [
+   36.2,
+   "Dó-"
+  ],
+  [
+   51.2,
+   "u*"
+  ],
+  [
+   70.0,
+   "Do"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

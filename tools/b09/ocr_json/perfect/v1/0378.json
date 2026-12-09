@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 378,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "292 DOMINICA I. POST O\n\nCenæ, et deinceps usque ad\nCompletorium Sabbati sancti\nexclusive, et nisi in die Animarum, et post Officium Defunctorum, in cujus fine dicendum est Requiéscant in\npace. K. Amen.\n\n* Quando vero plures Horae\nsimul sunt dicendae, tunc solum\nin fine ultimae Horae dicatur\nFidélium., nisi aliter notetur.\nDicto Fidélium., subjungatur secreto Pater noster. et\ndeinde Ana Salve Regina.,\nAna Pie Pater Dominice.,\ny. Post partum., V. Ora pro\nnobis, Y. Fiat pax., Dóminus\nvobiscum., Oratio Prótege.,\nOratio Concéde, quæsumus.,\nOratio Ecclésie tua, ut\npag. 147. notatum est.\nDictoque secreto Pater noster.; terminetur illa Hora;\nqua finita, Conventus recedit\na choro, tam de die quam de\nnocte, excepto Completorio,\net praterquam a Matutinis\nFeriæ quintze in Cena Domini\nusque ad Vesperas Sabbati\nsancti inclusive.\n\nAD COMPLETORIUM.\n\nDicto Jube domne benedicere., subjungatur\n\nBenedictio. Noctem quiétam\net finem perféctum tríbuat nobis omnipotens et miséricors\nDóminus. Kk. Amen.\n\nPostea sequitur\n\nLectio. 1. Petri s.\n\nRATRES : Sóbrii estóte, et\n\nvigiláte : quia adversárius\nvester diábolus tamquam leo\nrugiens círcuit, quærens quem\ndévoret : cui resistite fortes in\nfide. Tu autem Dómine miserére nostri. R. Deo grátias.\n'CTAVAM EPIPHANIæ,\n\n, Postea dicat qui praeesty,, Aq.\njutórium nostrum in nómin,\nDómini. Er. Qui fecit caelum e\nterram, Deinde dicto Pate;\nnoster. secreto, dicatur a Pra.\nlato:\nConfiteor Deo Oomnipo.\nténti, et beátae Mariæ sem.\nper Vírgini, et beáto Dominico\nPatri nostro, et ómnibus San.\nctis, et vobis fratres : quia\npeccávi nimis cogitatióne, lo.\ncutióne, ópere et omissióne,\nmea culpa : precor vos oráre\npro me.\n\nChorus autem dicat :\n\nISEREATUR tui omniípo-\n\ntens Deus, et dimittat\ntibi ómnia peccáta tua : liberet te ab omni malo, salvet,\net confirmet in omni ópere\nbono, et perducat te ad vitam\naetérnam. Respondeat | Prælatus : Amen.\n\nPostea Chorus replicet : Con.\nfíiteor. etc. et loco vobis fratres., dicat tibi Pater., et loco\nprecor vos., dicat precor te.\nQuo finito, Praelatus dicat Absolutionem : Misereátur.; et\nloco tui, dicat vestri., et loco\ntibi; dicat vobis, et loco te, di\ncat vos.\n\n* Quando autem frater solus\ndicit Completorium vel Pri\nmam, dicat : )\n\nConfiteor Deo Oomnipo-\n\nténti, et beátae Maríæ semper Vírgini, et beáto Domínico\nPatri nostro, et ómnibus San\nctis : quia peccávi nimis cogi\ntatióne, locutióne, ópere et\nomissióne, mea culpa : precor\nbeátam Maríam semper Virgnem, et beátum Domínicum\nPatrem nostrum, et omnes\n\nSanctos oráre pro me.",
+ "chars": 2506,
+ "word_count": 412,
+ "mean_conf": 88.53,
+ "weak_pct": 8.98,
+ "weak_words": [
+  [
+   66.8,
+   "I."
+  ],
+  [
+   4.3,
+   "Horae"
+  ],
+  [
+   0.0,
+   "sunt"
+  ],
+  [
+   0.0,
+   "dicendae,"
+  ],
+  [
+   16.0,
+   "ultimae"
+  ],
+  [
+   45.2,
+   "y."
+  ],
+  [
+   48.1,
+   "quassumus.,"
+  ],
+  [
+   60.3,
+   "tua,"
+  ],
+  [
+   64.2,
+   "ster.;"
+  ],
+  [
+   45.7,
+   "Kk."
+  ],
+  [
+   66.8,
+   "quzerens"
+  ],
+  [
+   42.0,
+   "R."
+  ],
+  [
+   61.8,
+   "'CTAVAM"
+  ],
+  [
+   39.3,
+   "EPIPHANIZE,"
+  ],
+  [
+   43.6,
+   "praeesty,,"
+  ],
+  [
+   2.3,
+   "nómin,"
+  ],
+  [
+   54.6,
+   "Pate;"
+  ],
+  [
+   51.2,
+   "|lato:"
+  ],
+  [
+   29.9,
+   "Oomnipo."
+  ],
+  [
+   34.2,
+   "omniípo-"
+  ],
+  [
+   8.7,
+   "aetérnam."
+  ],
+  [
+   38.2,
+   "|"
+  ],
+  [
+   63.4,
+   "Przela-"
+  ],
+  [
+   62.1,
+   "Amen."
+  ],
+  [
+   47.3,
+   "fíiteor."
+  ],
+  [
+   64.0,
+   "Praelatus"
+  ],
+  [
+   7.3,
+   "tibi;"
+  ],
+  [
+   7.3,
+   "dicat"
+  ],
+  [
+   43.5,
+   "di"
+  ],
+  [
+   47.7,
+   "Pri"
+  ],
+  [
+   10.6,
+   ")"
+  ],
+  [
+   36.9,
+   "Oomnipo-"
+  ],
+  [
+   14.1,
+   "Maríze"
+  ],
+  [
+   50.8,
+   "San"
+  ],
+  [
+   67.3,
+   "cogi"
+  ],
+  [
+   31.6,
+   "Virg-"
+  ],
+  [
+   67.6,
+   "omnes"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 264,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "182 IN FESTO COR\n\nK. vj. Accépit Jesus cálicem,\npostquam cenávit, dicens : Hic\ncallx novum testaméntum est\nin meo sánguine : * Hoc fácite.\nin meam commemoratiónem.,\nV.Memória memor ero, et tabéscet in me ánima mea. —\nHoc fácite in meam commcemoratiónem. Glória. Hoc fácite in meam commemoratiónem.\n\nIN III. NOCTURNO.\nPsalmus 42.\n\nUDICA me Deus, et discérne\nJ causam meam de gente non\nsancta, * ab hómine iniquo, et\ndolóso érue me.\n\nQuia tu es Deus fortitudo\nmea : * quare me repulísti? et\nquare tristis incédo, dum affiigit me inimicus?\n\n\"Emitte lucem tuam et veritátem tuam ; * ipsa me deduxérunt, et adduxérunt in montem\nSanctum tuum, et in tabernácula tua.\n\nEt introibo ad altáre Dei :\nad Deum, qui lætí&cat juventutem meam.\n\nConfitébor tibi in cíthara Deus\nDeus meus : * quare tristis es\nánima mea? et quare conturbas me?\n\nSpera in Deo, quéniam adhuc\nconfitébor illi : * salutáre vultus mei, et Deus meus,\n\nAna. [ntroibo ad altáre Dei :\nsumam Christum, qui rénovat\njuventutem meam.\n\nPsalmus 8o.\n\nTuNSuLTAT* Dco adjutóri nostro : * jubiláte Deo Jacob.\n\nSumite psalmum, et date tympanum: * psaltérium jucundum\ncum cithara.\n—\n.PORIS CHRISTI,\n\nBucináte in Neoménia tuba *\nin insígni die solemnitátis ve.\nstrae :\n\nQuia præcéptum in Israel\nest : * et judícium Deo Jacob,\nTestimónium in Joseph pósuit\nillud,cum exiret de terra 4Egypti : * linguam, quam non néverat, audivit.\n\nDivértit ab onéribus dorsum\nejus : * manus ejus in cóphino\nserviérunt.\n\nIn tribulatióne invocásti me,\net liberávt te : * exaudivi te in\n\nabscóndito tempestátis : probávi te apud aquam contradictiónis.\n\nAudi populus meus, et contestábor te : * Israel si audieris me, non erit in te deus\nrecens, neque adorábis deum\naliénum.\n\nEgo enim sum Dóminus Deus\ntuus,qui eduxi te de terra/Egypti: * diláta os tuum, et implébo illud.\n\nEt non audivit pópulus meus\nvocem meam : * et Israel non\ninténdit mihi. j\nEt dimísi eos secundum desidéria cordis eórum, * ibunt 1n\nadinventiónibus suis.\n\nSi pópulus meus audísset me :*\nIsrael si in viis meis ambulàásset : PY\n\nPro níhilo fórsitan inimicos\neórum humiliássem : * et super\ntribulántes eos misíssem manum meam. \"\nInimíci Dómini mentiti sunt\nei : * et erit tempus eórum 1n\nsecula.\n\nEt cibávit eos ex ádipe fruménti : * et de petra, melle sa\nturávit eos. : '\n\nAna. Cibávit nos Dóminus *x\nádipe fruménti : et de pet?\n\nmellesaturávit nos. —",
+ "chars": 2344,
+ "word_count": 432,
+ "mean_conf": 89.04,
+ "weak_pct": 8.33,
+ "weak_words": [
+  [
+   45.7,
+   "commemoratiónem.,"
+  ],
+  [
+   67.8,
+   "affii-"
+  ],
+  [
+   14.3,
+   "\"Emitte"
+  ],
+  [
+   61.9,
+   ";"
+  ],
+  [
+   47.5,
+   "Sanctum"
+  ],
+  [
+   33.1,
+   "lzetí&cat"
+  ],
+  [
+   0.0,
+   "TuNSuLTAT*"
+  ],
+  [
+   54.6,
+   "psalmum,"
+  ],
+  [
+   54.6,
+   "et"
+  ],
+  [
+   61.1,
+   "—"
+  ],
+  [
+   68.1,
+   ".PORIS"
+  ],
+  [
+   44.5,
+   "tuba"
+  ],
+  [
+   44.5,
+   "*"
+  ],
+  [
+   60.7,
+   "solemnitátis"
+  ],
+  [
+   66.4,
+   "przecéptum"
+  ],
+  [
+   28.1,
+   "Testimónium"
+  ],
+  [
+   53.2,
+   "exiret"
+  ],
+  [
+   38.8,
+   "né-"
+  ],
+  [
+   65.5,
+   "audivit."
+  ],
+  [
+   51.1,
+   "ctiónis."
+  ],
+  [
+   43.6,
+   "populus"
+  ],
+  [
+   19.8,
+   "terra/Egy-"
+  ],
+  [
+   64.7,
+   "illud."
+  ],
+  [
+   52.6,
+   "1n"
+  ],
+  [
+   62.1,
+   "me"
+  ],
+  [
+   62.1,
+   ":*"
+  ],
+  [
+   31.0,
+   "ambulàás-"
+  ],
+  [
+   60.4,
+   "PY"
+  ],
+  [
+   16.0,
+   "misíssem"
+  ],
+  [
+   69.6,
+   "\""
+  ],
+  [
+   0.0,
+   "secula."
+  ],
+  [
+   64.0,
+   "sa"
+  ],
+  [
+   39.7,
+   ":"
+  ],
+  [
+   12.1,
+   "'"
+  ],
+  [
+   48.2,
+   "pet?"
+  ],
+  [
+   50.0,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

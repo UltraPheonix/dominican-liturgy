@@ -1,0 +1,168 @@
+{
+ "volume": 1,
+ "pdf_page": 235,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 170.0,
+ "text": "AD COMPLI\n\nLom 4 .\n\n« A Septuagesima vero ad\nCenam Domini, omisso Alleluia., dicitur : Laus tibi Dómine, Rex eetérnze gloriae.\n\nPsalmus 4.\n\nUM invocárem exaudiívit\nme Deus justítiae meæ : *\nin tribulatióne dilatásti mihi.\n\nMiserére mei, * et exáudi\noratiónem meam.\n\nFilii hóminum usquequo gravi corde? * ut quid diligitis\nvanitátem, et quæritis mendácium?\n\nEt scitóte quóniam mirificávit Dóminus sanctum suum : *\nDóminus exáudiet me cum clamávero ad eum.\n\nIrascímini, et nolite peccáre : * quæ dicitis in córdibus\nvestris, in cubilibus vestris\ncompungiímini.\n\nSacrificáte sacrificium  justítie, * et speráte in Dómino : *\nmulti dicunt : Quis osténdit\nnobis bona?\n\nSignátum est super nos lumen vultus tui Dómine : * dedísti lætítiam in corde meo.\n\nA fructu fruménti, vini, et\nólei sui * multiplicáti sunt.\n\nIn pace in idipsum *dórmiam,\net requiéscam :\n\nQuóniam tu Dómine singuláriter in spe * constituísti me.\n\nPsalmus 3o.\n\nN te Dómine sperávi, non\nX confundar in ætérnum : *\nIn justítia tua libera me.\n\nInclína ad me aurem tuam, *\naccélera ut éruas me.\n\nEsto mihi in Deum protectórem : * etin domum refugii, *\nut salvum me fácias.\n\nQuóniam fortitudo mea, et\nrefugium meum estu: * et pro-\n\n* —a*\n\n—\n\npter nomen tuum deduces me,\net entries me.\n\nEduces me de láqueo hoc,\nquem abscondérunt mihi : *\nquóniam tu es protéctor meus.\n\nIn manus tuas comméndo\nspíritum meum : * redemísti\nme Dómine Deus veritátis.\n\nPsalmus 9o.\n\nUt hábitat in adjutório AItíssimi, * in protectióne\nDei cœli commorábitur.\n\nDicet Dómino : Suscéptor\nmeus estu, etrefugiummeum:*\nDeus meus sperábo in eum.\n\nQuóniam ipse liberávit me de\nláqueo venántium, * et a verbo áspero.\n\nScápulis suis obumbrábit tibi : * et sub pennis ejus sperábis.\n\nScuto circumdabit te véritas\nejus : * non timébis a timóre\nnocturno.\n\nA sagitta volánte in die, $ a\nnegótio perambulánte in ténebris : * ab incursu, et daemónio meridiáno.\n\nCadent a látere tuo mille, *\net decem míllia a dextris tuis: *\nad te autem non appropinquábit.\n\nVerumtamen óculis tuis considerábis : * et rctributiónem\npeccatórum vidébis. .\n\nQuóniam tu es Dómine spes\nmea : * Altissimum posuisti\nrefugium tuum.\n\nNon accédet ad te malum :*\net flagéllum non appropinquabit tabernáculo tuo.\n\nQuóniam Angelis suis mandávit de te : * ut custódiant te\nin ómnibus viis tuis.\n\nIn mánibus portábunt te : *\nne forte offéndas ad lápidem\npedem tuum.",
+ "chars": 2350,
+ "word_count": 424,
+ "mean_conf": 88.17,
+ "weak_pct": 8.96,
+ "weak_words": [
+  [
+   59.1,
+   "-—"
+  ],
+  [
+   62.6,
+   "7777770"
+  ],
+  [
+   66.5,
+   "Lom"
+  ],
+  [
+   59.2,
+   "lüia.,"
+  ],
+  [
+   10.6,
+   "gloriae."
+  ],
+  [
+   33.2,
+   "exaudiívit"
+  ],
+  [
+   49.7,
+   "meam."
+  ],
+  [
+   40.7,
+   "usquequo"
+  ],
+  [
+   67.2,
+   ":"
+  ],
+  [
+   67.2,
+   "*"
+  ],
+  [
+   6.3,
+   "dicitis"
+  ],
+  [
+   35.4,
+   "cubilibus"
+  ],
+  [
+   43.5,
+   "compungiímini."
+  ],
+  [
+   46.5,
+   "Sacrificáte"
+  ],
+  [
+   39.3,
+   " justí-"
+  ],
+  [
+   48.9,
+   "tie,"
+  ],
+  [
+   42.3,
+   ":"
+  ],
+  [
+   42.3,
+   "*"
+  ],
+  [
+   52.7,
+   "zetérnum"
+  ],
+  [
+   27.3,
+   "domum"
+  ],
+  [
+   68.8,
+   "*"
+  ],
+  [
+   68.8,
+   "et"
+  ],
+  [
+   12.0,
+   "€"
+  ],
+  [
+   0.0,
+   "—a€"
+  ],
+  [
+   55.8,
+   "—"
+  ],
+  [
+   0.0,
+   "entries"
+  ],
+  [
+   27.4,
+   "láqueo"
+  ],
+  [
+   50.5,
+   "cceli"
+  ],
+  [
+   48.0,
+   "etrefügiummeum:*"
+  ],
+  [
+   3.4,
+   "sagitta"
+  ],
+  [
+   54.7,
+   "€"
+  ],
+  [
+   51.0,
+   "rctributiónem"
+  ],
+  [
+   53.2,
+   "."
+  ],
+  [
+   46.0,
+   "Altissimum"
+  ],
+  [
+   57.7,
+   ":*"
+  ],
+  [
+   49.3,
+   "dávit"
+  ],
+  [
+   37.3,
+   "ómnibus"
+  ],
+  [
+   51.3,
+   "lápidem"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

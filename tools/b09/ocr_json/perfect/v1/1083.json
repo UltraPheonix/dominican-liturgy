@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1083,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "[ xx. MARTII. S. GABRIE\n\nE c - XU . . U\nejus : * et vita. in voluntáte\nejus. J\n\nAd vésperum demorábitur\nfletus: * et ad matutínum lætítia. TV\n\nEgo autem dixi in abundántia mea : * Non movébor in\ngetérnum.\n\nDómine in voluntáte tua, *\npraestitisti decóri meo virtutem.\n\nAvertisti fáciem tuam a me, *\net factus sum conturbátus.\n\nAd te Dómine clamábo : * et\nad Deum meum deprecábor.\n\nQue utilitas in sánguine\nmeo, * dum descéndo in corruptiónem ?\n\nNumquid  confitébitur tibi\npulvis, * aut annuntiábit veritátem tuam?\n\nAudivit Dóminus, et misértus est mei : * Dóminus factus\nest adjutor meus.\n\nConvertísti planctum meum\nin gáudium mihi : * conscidísti saccum meum, et circumdedísti me laetítia :\n\nUt cantet tibi glória mea, et\nnon compungar : * Dómine\nDeus meus in aetérnum confitébor tibi.\n\nAna. Gábriel Archángelus\nnuntius est eléctus a Dómino,\natque inter Angelos magis diléctus.\n\nPsalmus 33.\nENEDICAM Dóminum in\nomni témpore : * semper\n\nlaus ejus in ore meo.\n\nIn Dómino laudábitur ánima\nmca : * áudiant mansuéti, et\nleténtur.\n\nMagnificáte Dóminum meCum : * et exaltémus nomen\n&jus in idipsum.\n\nExquisivi Dóminum, et ex-\n\naudivit me :* et ex ómnibus |.\n\ntribulatiónibus meis eripuit\nme.\n\nAccédite ad eum, et illuminámini : *et fácies vestrae non\nconfundéntur.\n\nIste pauper clamávit, et Dóminus exaudivit eum : * et de\nómnibus tribulatiónibus ejus\nsalvávit eum.\n\nImmiíittet Angelus Dómini in\ncircuitu timéntium eum : * et\nerípiet eos.\n\nGustáte, et vidéte quóniam\nsuávis est Dóminus : * beátus\nvir, qui sperat in eo.\n\nTiméte Dóminum omnes sancti ejus : * quóniam non est\ninópia timéntibus eum.\n\nDivites eguérunt et esuriérunt : * inquiréntes autem Dóminum non minuéntur omni\nbono.\n\nVenite filii, audíte me : * timórem Dómini docébo vos.\n\nQuis est homo qui vult vitam : * diligit dies vidére bonos?\n\nPróhibe linguam tuam a\nmalo : *et lábia tua ne loquántur dolum.\n\nDivérte a malo, et fac bonum : * inquíre pacem, et perséquere eam.\n\nOculi Dómini super justos : *\net aures ejus in preces eórum.\n\nVultus autem Dómini super\nfaciéntes mala : * ut perdat de\nterra memóriam eórum.\nClamavérunt justi, et Dóminus exaudivit eos : * et ex\nómnibus tribulatiónibus eórum\nliberávit eos.\njuxta est Dóminus iis, qui\ntribuláto sunt corde : * et humiles spíritu salvábit.\n\nMultæ  tribulatiónes justórum :* et de ómnibus his liberábit eos Dóminus,",
+ "chars": 2324,
+ "word_count": 428,
+ "mean_conf": 89.57,
+ "weak_pct": 7.01,
+ "weak_words": [
+  [
+   0.3,
+   "xx."
+  ],
+  [
+   17.3,
+   "E"
+  ],
+  [
+   42.5,
+   "c"
+  ],
+  [
+   42.1,
+   "-"
+  ],
+  [
+   48.4,
+   "XU"
+  ],
+  [
+   47.3,
+   "U"
+  ],
+  [
+   0.0,
+   "J"
+  ],
+  [
+   53.2,
+   "demorábitur"
+  ],
+  [
+   43.6,
+   "getérnum."
+  ],
+  [
+   33.6,
+   "praestitisti"
+  ],
+  [
+   63.7,
+   "Que"
+  ],
+  [
+   23.3,
+   "utilitas"
+  ],
+  [
+   49.5,
+   "Audivit"
+  ],
+  [
+   48.5,
+   "laetítia"
+  ],
+  [
+   69.0,
+   "Gábriel"
+  ],
+  [
+   38.3,
+   "leténtur."
+  ],
+  [
+   36.4,
+   "Magnificáte"
+  ],
+  [
+   17.9,
+   "&jus"
+  ],
+  [
+   61.6,
+   "audivit"
+  ],
+  [
+   23.2,
+   "ómnibus"
+  ],
+  [
+   23.2,
+   "|."
+  ],
+  [
+   53.0,
+   "eripuit"
+  ],
+  [
+   50.7,
+   "Immiíittet"
+  ],
+  [
+   53.7,
+   "*et"
+  ],
+  [
+   53.7,
+   "lábia"
+  ],
+  [
+   19.6,
+   "hü-"
+  ],
+  [
+   7.7,
+   "Multze"
+  ],
+  [
+   7.7,
+   " tribulatiónes"
+  ],
+  [
+   48.5,
+   "justó-"
+  ],
+  [
+   63.8,
+   ":*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

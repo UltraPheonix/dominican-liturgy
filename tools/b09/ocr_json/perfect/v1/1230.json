@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 1230,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "II144 DIE VIII. MAII. IN APP,\n\nnec Homilia Rogationum, nec\nHomilia Vigiliæ; sed in Feria\nsecunda et in Feria quarta,\nLectio prima erit ut in Festo,\npag. 1120. in Feria vero tertia\nLectio prima erit de Scriptura\ncurrente. Lectio autem secunda, Lectio tertia et tria Ry E.\ndicantur ut pag. 1142. et pag.\n1143. notatum est.\n\nAnte Laudes Y. Ora pro nobis beáta Catharína, alleluia.\n\n. Ut digni efficiámur promissiónibus Christi, alleluia.\n\nAD LAUDES\nHORAS ET II. VESPERAS.\n\nOmnia ut in Festo, servato\n\nmodo Octavæ diei Solemnis.\nAD PRETIOSA.\n\n* Si lecta fuerit in Nocturno\nHomilia Dominicalis, dicatur\nad Pretiósa. Evangelium Dominicæ.\n\n1 Si vero Homilia lecta non\nfuerit, dicatur ad Pretiósa. sequens Evangelium :\nSecundum Matthaeum. Cap.15.\nIb illo témpore : Dixit Jesus\n\nturbis parábolam hanc : Símile est regnum cælórum granO sinápis, quod accípiens\nhomo seminávit in agro suo.\nTu autem Dómine.\n\nDIE VIII. MAI.\nIN APPARITIONE\nS. MICHAELIS ARCHANGELI.\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Dum\ncommitteret bellum draco cum\nMichaéle Archángelo, audita\nest vox millia míllium dicéntium : Salus Deo nostro, alleluia. Psalmus Laudáte pueri.\ncum ceteris, pag. 145.\nARITIONE S. MICHAELIS,\n\nCapitulum. —— Api\nIGNIFICAVIT Deus qua\nopórtet fíeri cito, loquens\n\nper Angelum suum servo sug\nJoánni : qui testimónium per.\nhíbuit verbo Dei, et testimá.\nnium Jesu Christi, quæcumque\nvidit.\n\nE. Te sanctum Dóminum in\nexcélsis laudant omnes Angeli\ndicéntes : * Te decet laus et ho.\nnor Dómine, Alleluia. Y. Che.\nrubim quoque et Séraphim\nSanctus proclámant, et omnis\ncelicus ordo, dicéntes, -.. Te\ndecet laus. Glória. Alleluia.\n\nHymnus.\n\n\"s Christe, splendor Pa.\n\ntris,\nVita, virtus córdium,\nIn conspéctu Angelórum\nVotis, voce psállimus :\nAlternántes concrepándo\nMelos damus vócibus.\n\nCOLLAUDAMUS venerántes\nOmnes cæli mílites,\n\nSed præcípue Primátem\nCæléstis exércitus\nMichaélem, in virtute\nConteréntem Zábulum.\n\nQuo custóde, procul pelle\nRex Christe piíssime\nOmne nefas inimíci :\n\nMundo corde et córpore\nParadíso redde tuo\nNos sola cleméntia.\n\nGLORIAM Patri melódis\nPersonémus vócibus :\nGlóriam Christo canámus,\nGlóriam Paráclito :\n\nQui trinus et unus Deus\nExstat ante sæcula. Amen.\n\nV. Stetit Angelus juxta aram\ntempli, alleluia. H. Habens\nthuribulum áureum in manu\nsua, alleluia.\n\nAd Magnificat Ana. Dum\nsacrum mystérium cémeret",
+ "chars": 2326,
+ "word_count": 367,
+ "mean_conf": 87.87,
+ "weak_pct": 9.81,
+ "weak_words": [
+  [
+   13.6,
+   "II144"
+  ],
+  [
+   44.6,
+   "APP,"
+  ],
+  [
+   45.4,
+   "Rogationum,"
+  ],
+  [
+   43.0,
+   "Vigilize;"
+  ],
+  [
+   62.1,
+   "pag."
+  ],
+  [
+   62.1,
+   "1120."
+  ],
+  [
+   0.0,
+   "Ry"
+  ],
+  [
+   0.0,
+   "E."
+  ],
+  [
+   62.8,
+   "."
+  ],
+  [
+   68.3,
+   "II."
+  ],
+  [
+   51.2,
+   "Octavze"
+  ],
+  [
+   43.3,
+   "minicze."
+  ],
+  [
+   0.0,
+   "Matthaeum."
+  ],
+  [
+   0.0,
+   "Cap.15."
+  ],
+  [
+   62.4,
+   "Ib"
+  ],
+  [
+   29.4,
+   "committeret"
+  ],
+  [
+   38.3,
+   "——"
+  ],
+  [
+   28.0,
+   "Api"
+  ],
+  [
+   65.8,
+   "sug"
+  ],
+  [
+   12.2,
+   "testimá."
+  ],
+  [
+   50.0,
+   "quzecümque"
+  ],
+  [
+   36.8,
+   "*"
+  ],
+  [
+   36.8,
+   "Te"
+  ],
+  [
+   46.7,
+   "Che."
+  ],
+  [
+   7.8,
+   "celicus"
+  ],
+  [
+   36.1,
+   "dicéntes,"
+  ],
+  [
+   33.1,
+   "-.."
+  ],
+  [
+   15.1,
+   "\"s"
+  ],
+  [
+   30.0,
+   "Ceeléstis"
+  ],
+  [
+   65.8,
+   "V."
+  ],
+  [
+   33.4,
+   "H."
+  ],
+  [
+   16.9,
+   "thuribulum"
+  ],
+  [
+   68.8,
+   "sacrum"
+  ],
+  [
+   68.8,
+   "mystérium"
+  ],
+  [
+   23.3,
+   "cémeret"
+  ],
+  [
+   62.5,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

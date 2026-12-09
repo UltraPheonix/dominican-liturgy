@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1093,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "e-\n\ne-\n\n—\nIN FESTO S. GABRIELI:\n\n-— 7 - -\nAd Magnificat Ana. Pro eo\nquod non credidisti verbis\nmeis, inquit Angelus Gábriel,\neris tacens, et non póteris loqui usque in diem nativitátis\nejus, alleluia. Oratio.\nOmnipotens . sempitérne.\nDeus, cui Angelórum miíllia ministrant : praesta, quaesumus, ut qui beátum Gabriélem Archàngelum  humánæ\nRestauratiónis præcipuum ministrum venerámur in terris,\nejusdem suffrágiis fructum nostrae Redemptiónis consequámur in cælis. Per.\n\nAD MATUTINUM.\n\nInvitatorium. Adorémus Regem Archangelórum, * Qui\nprivilégio Annuntiatiónis Gabriélem illustrávit Archángelum, alleluia.\n\nHymnus Gabriélem venerémur. ut in j. Vesperis.\n\nIN NOCTURNO.\nl'salmus 8.\nDomine Dóminus noster, *\nquam admirábile est nomen tuum in univérsa terra !\n\nQuóniam eleváta est magnificéntia tua, * super cælos.\n\nEx ore infántium et lacténtium perfecísti laudem propter\ninimícos tuos, * ut déstruas\ninimícum et ultórem.\n\nQuóniam vidébo caelos tuos,\nópera digitórum tuórum : * lunam et stellas, quæ tu fundásti.\n\nQuid est homo, quod memor\n*s ejus? * aut fílius hóminis,\nquoniam vísitas eum?\n\nMinuísti eum paulo minus ab\nAngelis, * glória et honóre\nCoronásti eum : * et constituísti eum super ópera mánuum tuárum.\n\n——M\nS, TEMPORE PASCHALI. )0c7\n\nOmnia subjecísti sub pédibus\nejus, * oves et boves univérsas : insuper et pécora campi.\n\nVólucres caeli, et pisces maris, * qui perámbulant sémitas\nmaris.\n\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra!\n\nAna. Gábriel fac me intelligere visiónem. Et dixit mihi\nAngelus : Ego osténdam quæ\nfutura sunt maledictiónis témpore : quóniam tempus finem\nhabet, alleluia.\n\nPsalmus 1o.\n\nb Dómino confído :quómodo\ndícitis àánimae meae:* Tránsmigra in montem sicut passer?\nQuóniam ecce peccatóres intendérunt arcum, $ paravérunt\nsagittas suas in pháretra, * ut\nsagittent in obscuro rectos\ncorde.\n\nQuóniam quæ perfecísti, destruxérunt : * justus autem\nquid fecit?\n\nDóminus in templo sancto\nsuo, * Dóminus in caelo sedes\nejus :\n\nOculi ejus in páuperem respiciunt : * pálpebræ ejus intérrogant filios hóminum,\n\nDóminus intérrogat justum\net impium : * qui autem diligit iniquitátem, odit ánimam\nsuam.\n\nPluet super peccatóres láqueos : * ignis, et sulphur, et\n\nSpiritus procellárum pars cálicis eórum.\n\nQuóniam justus Dóminus et\njustítias diléxit : * æquitátem\nvidit vultus ejus.\nAna. Ecce vir Gábriel cito\n.| volans tétigit me, et dócuit me\n\nvisiónem, alleluia.",
+ "chars": 2415,
+ "word_count": 400,
+ "mean_conf": 89.33,
+ "weak_pct": 8.0,
+ "weak_words": [
+  [
+   35.8,
+   "—"
+  ],
+  [
+   43.6,
+   "-—"
+  ],
+  [
+   43.3,
+   "7"
+  ],
+  [
+   1.2,
+   "."
+  ],
+  [
+   62.9,
+   "sempitérne."
+  ],
+  [
+   50.2,
+   "ministrant"
+  ],
+  [
+   40.1,
+   "quae-"
+  ],
+  [
+   56.5,
+   "Archàngelum"
+  ],
+  [
+   64.8,
+   " humánze"
+  ],
+  [
+   32.8,
+   "preecipuum"
+  ],
+  [
+   69.2,
+   "ceelis."
+  ],
+  [
+   60.6,
+   "briélem"
+  ],
+  [
+   69.6,
+   "l'salmus"
+  ],
+  [
+   31.5,
+   "caelos"
+  ],
+  [
+   27.9,
+   "stellas,"
+  ],
+  [
+   27.9,
+   "quae"
+  ],
+  [
+   33.5,
+   "——M"
+  ],
+  [
+   53.6,
+   ")0c7"
+  ],
+  [
+   58.4,
+   "insuper"
+  ],
+  [
+   24.1,
+   "Ana."
+  ],
+  [
+   60.8,
+   "quae"
+  ],
+  [
+   60.2,
+   "1o."
+  ],
+  [
+   65.4,
+   "b"
+  ],
+  [
+   39.8,
+   "àánimae"
+  ],
+  [
+   0.0,
+   "sagittas"
+  ],
+  [
+   67.2,
+   "caelo"
+  ],
+  [
+   63.3,
+   "pálpebrze"
+  ],
+  [
+   27.0,
+   "|Spiritus"
+  ],
+  [
+   66.8,
+   "justítias"
+  ],
+  [
+   61.5,
+   "|"
+  ],
+  [
+   66.2,
+   ".|"
+  ],
+  [
+   52.3,
+   "alleluia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

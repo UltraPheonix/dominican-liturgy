@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 155,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "FERIA QUARTA\n\nLaudáte eum in tympano, et\nchoro : * laudáte eum in chordis et órgano.\n\nLaudáte eum in cymbalis benesonántibus : $ laudáte eum\nin cymbalis jubilatiónis : * omnis spiritus laudet Dóminum.\n\nAna. Omnes Angeli ejus laudáte Dóminum de cælis,\n\nCapitulum, Hymnus et Y. pro\nTemporum varietate ut notantur Feria secunda ad Laudes in Psalterio pag. 6o.\n\nIN ADVENTU :\n\nAd Benedictus Antiphona\npropria; Preces ferjales, ut\npag. 61r. et Oratio Dominicæ.\n\nAB OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AB OCTAVYA TRINITATIS\nAD ADVENTUM :\n\nAd Benedictus Ana. Eréxit\nDéminus nobis cornu salutis,\nin domo David pueri sui.\n\nPreces ut pag. 6r, Oratio\nDominicæ. i\n\nASEPTUAGESIMA AD CINERES :\n\nAd Benedictus Antiphona\nquæ per hebdomadam dicenda\nproprio loco notata fuerit;\nPreces, ut pag. 61. et Oratio\nDominicæ.\nIN QUADRAGESIMA\nET TEMPORE PASSIONIS :\n\nAd Benedictus Antiphona\nPropria, Preces ut pag. 6r. et\nOratio propria.\n\nQuæ hic notata non sunt fiant.\nut Feria secunda in Psalterio\nnotatum est.\n\nP\n\nFERIA QUARTA.\nAD MATUTINUM.\n\nInvitatorium. In manu tua\nDómine * Omnes fines terrae.\n\n7 Predictum Invitatorium\ndicatur Feria quarta ad Matutinum, quando de Tempore\nagitur, ab Octava Epiphaniæ\nusque ad Feriam quartam\npost Dominicam quartam Quadragesimæ inclusive, et ab\nOctava Trinitatis usque ad\nAdventum exclusive.\n\nHymnus, qui pro Tempore ad\nMatutinum Dominicæ in Psalterio notatus fuerit.\n\nIN NOCTURNO.\n\nT Sequentes Psalmi et sequentes — Antiphonæ — super\nPsalmos in Nocturno dicantur\nquando de Feria quarta agitur\nab Octava Epiphania usque\nad Feriam quartam Majoris\nhebdomade inclusive, et ab\nOctava Trinitatis usque ad\nNativitatem Domini.\n^ Psalmi de Nocturno bini et\nbini terminantur per V. Glória\nPatri.\n\nPsalmus 52.\nIXIT insipiens in corde\nD suo : * Non est Deus.\n\nCorrupti sunt,et abominábiles\nfacti sunt in iniquitátibus : *\nnon est qui fáciat bonum.\n\nDeus de caelo prospéxit super\nfilios hóminum : * ut videat\nsi est intélligens, aut requírens\nDeum.\n\nOmnes ieclinavérunt, * simul\ninutiles facti sunt : * non est\nqui fáciat bonum, non est\nusque ad unum.\n\nNonne scient omnes qui operántur iniquitátem, * qui dévorant plebem meam ut cibum panis?\n\nDeum non invocavérunt : *\nillic trepidavérunt timóre, ubi\nnon erat timor.",
+ "chars": 2217,
+ "word_count": 374,
+ "mean_conf": 89.03,
+ "weak_pct": 8.56,
+ "weak_words": [
+  [
+   27.4,
+   "FERIA"
+  ],
+  [
+   62.3,
+   ":"
+  ],
+  [
+   21.1,
+   "Ana."
+  ],
+  [
+   57.4,
+   "dáte"
+  ],
+  [
+   33.2,
+   "czelis,"
+  ],
+  [
+   67.4,
+   "Benedictus"
+  ],
+  [
+   66.0,
+   "ferjales,"
+  ],
+  [
+   6.5,
+   "Dominicze."
+  ],
+  [
+   48.3,
+   "OCTAVYA"
+  ],
+  [
+   48.7,
+   "Benedictus"
+  ],
+  [
+   38.5,
+   "i"
+  ],
+  [
+   51.2,
+   "Benedictus"
+  ],
+  [
+   67.7,
+   "Dominicze."
+  ],
+  [
+   33.2,
+   "P"
+  ],
+  [
+   15.5,
+   "terrae."
+  ],
+  [
+   8.3,
+   "MATUTINUM."
+  ],
+  [
+   55.7,
+   "7"
+  ],
+  [
+   17.4,
+   "Predictum"
+  ],
+  [
+   58.0,
+   "Feriam"
+  ],
+  [
+   61.6,
+   "dragesimze"
+  ],
+  [
+   64.7,
+   "Trinitatis"
+  ],
+  [
+   36.5,
+   "T"
+  ],
+  [
+   60.3,
+   "Antiphonze"
+  ],
+  [
+   27.6,
+   "Epiphania"
+  ],
+  [
+   0.0,
+   "hebdomade"
+  ],
+  [
+   0.0,
+   "^"
+  ],
+  [
+   65.8,
+   "insipiens"
+  ],
+  [
+   8.3,
+   "caelo"
+  ],
+  [
+   32.5,
+   "ieclinavérunt,"
+  ],
+  [
+   69.1,
+   "€"
+  ],
+  [
+   15.4,
+   "|"
+  ],
+  [
+   15.4,
+   "qui"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.43
+}

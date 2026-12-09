@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1195,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 174.0,
+ "text": "7 pu xxvi. APRILIS. BB.\n\ntio rectórum benedicétur. —\n\nIn mandátis ejus cupit nimis,\n\nalleláia, allelia, alleluia.\nLectio i].\n\nEAT! Domínicus et Gregóp rius Ordinis Prædicatórum, qui in regno Aragóniae\nHispaniárum circa finem sæculi décimi tértii floruére, sancti Patris Domínici vestigia\npreméntes, ac proximórum salutiszelo flagrántes, apostólico\nministério per Evangélii prædicatiónem se totos dedicàbant. Dum autem quadam die\nPerárruam versus iter perágerent, gravi obórta áeris procella, eam declinaturi sub rupem\nse recepérunt : quæ concussa\net repénte córruens Dei Servos\noppréssit. Omnípotens autem\npretiósam eórum mortem delitéscere non permísit. Miro\nquippe apparénte indício, íncole vicinórum locórum accurréntes, amotísque saxis, sub\nquibus Beatórum córpora latébant, sacras exuvias invenérunt : quæ ad óppidum nómine Besiáns dicecésis Barbastrénsis delátae, in ecclésia\nparochiáli honorifice repósitae\nsunt. Ex tunc beáti Domínicus\net Gregórius Sanctórum cultum obtinuére, et eórum in\nadvérsis patrocínium | íncolæ\nmploráre coepérunt. Quem\ncultum, ad hæc usque témpora\npropagátum et nunquam intermissum, Pius Nonus Póntifex Máximus ex consulto sacrórum Rítuum Congregatiónis\nprobávit, indulsítque ut eórum\nfestum cum Offício et Missa\nab univérso Praedicatórum\nOrdine quotánnis celebrétur.\n\n.l. De ore prudéntis pro-\n\nédit mel, alleluia : dulcédo\n\nmellis est lingua ejus, alleluia :\n* Favus distillans lábia ejus,\nalleluia, alleluia. X. Sapiéntia\nrequiéscit in corde ejus, et prudéntia in sermóne oris illius.\n— Favus distillans.\n\nSermo sancti Joánnis\nChrysóstomi.\n(Serm. de Mart.)\nLectio iij.\n\nU1 Sanctórum mérita reliQ giósa caritáte  mirátur,\nquique justórum glórias frequénti laude collóquitur,eórum\nmores sanctos atque justítiam\nimitétur : quóniam quem deléctat Sancti alicujus méritum,\ndelectáre debet par circa cultum Dei obséquium. Quare, aut\nimitári debet si laudat, aut\nlaudáre non debet si imitári\ndetréctat. Nam si proptérea\njustos fidelésque diligimus,\nquod in ipsis justítiam fidémque suspícimus, póssumus nos\nquoque esse quod sunt, si faciámus ipsi quod fáciunt.\n\n;. iij. Filiæ Jerusalem veníte,\net vidéte Mártyrem cum coróna, qua coronávit eum Dóminus * In die solemnitátis et\nlætítiae, Alleluia. y. Induit\nillum Dóminus stolam glóriæ,\net coronávit eum. — In dic.\nGlória. Alleluia.\n\nAnte Laudes Y. Oráte pro\nnobis beáti Domínice et Gregóri, alleluia. Ey. Ut dignt efficiámur promissiónibus Christi.\nalleluia.\nAD LAUDES\n\nET PER HORAS ANTIPHON/E.\n1, Sancti tui. Dómine florébunt sicut lílium, alleluia : et\nsicut odor bálsami erunt ante\nte, alleluia. Psalmus Dóminus\nregnávit. cum ceteris, pag. 17.",
+ "chars": 2623,
+ "word_count": 409,
+ "mean_conf": 89.13,
+ "weak_pct": 7.58,
+ "weak_words": [
+  [
+   57.6,
+   "7"
+  ],
+  [
+   65.8,
+   "pu"
+  ],
+  [
+   24.6,
+   "xxvi."
+  ],
+  [
+   50.8,
+   "alleláia,"
+  ],
+  [
+   1.7,
+   "allelia,"
+  ],
+  [
+   57.1,
+   "i]."
+  ],
+  [
+   53.4,
+   "EAT!"
+  ],
+  [
+   55.6,
+   "Przdicató-"
+  ],
+  [
+   52.4,
+   "Aragóniae"
+  ],
+  [
+   65.9,
+   "cti"
+  ],
+  [
+   0.0,
+   "vestigia"
+  ],
+  [
+   49.2,
+   "dedicà-"
+  ],
+  [
+   40.3,
+   "procel-"
+  ],
+  [
+   60.6,
+   "cole"
+  ],
+  [
+   45.4,
+   "honorifice"
+  ],
+  [
+   25.5,
+   "|"
+  ],
+  [
+   63.9,
+   "íncolze"
+  ],
+  [
+   26.8,
+   "mploráre"
+  ],
+  [
+   26.8,
+   "coepérunt."
+  ],
+  [
+   67.7,
+   "Praedicatórum"
+  ],
+  [
+   62.7,
+   ".l."
+  ],
+  [
+   39.9,
+   "édit"
+  ],
+  [
+   64.6,
+   "GRECORH."
+  ],
+  [
+   32.6,
+   "Sanctórum"
+  ],
+  [
+   64.2,
+   " mirátur,"
+  ],
+  [
+   52.8,
+   "diligimus,"
+  ],
+  [
+   44.8,
+   ";."
+  ],
+  [
+   68.5,
+   "iij."
+  ],
+  [
+   50.3,
+   "lzetítiae,"
+  ],
+  [
+   67.9,
+   "ANTIPHON/E."
+  ],
+  [
+   67.3,
+   "tui."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

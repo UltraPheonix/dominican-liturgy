@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 718,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "65 DIE I. AUGUSTI, S.\n\nAd Magnificat Ana. Tu es\nPastor óvium, Princeps Apostolórum : tibi tráditæ sunt\nclaves regni cælórum.\n\nOratio.\n\nDeus, qui beátum Petrum\n\nApóstolum a vínculis absolutum illæsum abire fecísti :\nnostrórum, quæsumus, absólve\nvincula peccatórum, et ómnia\nmala a nobis propitiátus exclude. Per.\n\nAD MATUTINUM.\n\nInvitatorium. Tu es Pastor\nóvium, Princeps — Apostolórum : * Tibi trádidit Deus claves regni cælórum.\n\nHymnus Jam bone pastor.,\nut in j. Vesperis.\n\n* In tribus Nocturnis Antiphonæ, Psalmi et Versiculi de\nCommuni Apostolorum, pag.\n27* et sequentibus; Lectiones\net Responsoria ut infra.\n\nIN I. NOCTURNO.\nDe Actibus Apostolórum.\n\nLectio j. Cap. i2.\n\nisIT Heródes rex manus,\n\nut affligeret quosdam de\nEcclésia. Occídit autem Jacóbum fratrem Joánnis gládio.\nVidens autem quia placéret\nJudaeis, appósuit ut apprehénderet et Petrum. Erant autem\ndies Azymórum. Quem cum\napprehendisset, misit in cárcerem, tradens quátuor quaterniónibus militum — custodiéndum, volens post Pascha producere eum pópulo. Et Petrus\nquidem servabátur in cárcere.\nOrátio autem fiébat sine intermissióne ab Ecclésia ad Deum\npro eo.\n\nE. j. Simon Petre, ántequam\nde nàvi vocárem te, novi te :\nPETRI AD VINCULA,\n\n[et super plebem meam prín.\ncipem te constítui, * Et qu.\nves regni cælórum trádidi tib;\nY. Quodcumque ligáveris sy.\nper terram erit ligátum et jn\ncelis : et quodeumque sólveris\nsuper terram erit solutum et\nin ccelis. — Et claves,\nLectio ij.\nC autem producturus eum\nesset Heródes, in ipsa no.\ncte erat Petrus dórmiens inter\nduos milites, vinctus caténis\nduábus : et custódes ante\nóstium custodiébant cárcerem,\nEt ecce Angelus Dómini ásti.\ntit: et lumen refulsit in habi.\ntáculo : peércussóque látere\nPetri, excitávit eum, dicens :\nsurge velóciter. Et cecidérunt\ncaténæ de mánibus ejus. Dixit\nautem Angelus ad eum : Pricingere, et cálcea te cáligas\ntuas, Et fecit sic. Et dixit illi :\nCircumda tibi vestiméntum\ntuum, et séquere me.\nE. ij Si diligis me, Simon\nPetre, pasce oves meas, Dómine tu nosti quia amo te :\n* Et ánimam meam pono pro\nte. Y. Si oportuerit me mori\ntecum, non te negábo. — Et\nánimam meam pono pro te.\nLectio iij.\n\nT éxiens sequebátur eum,\nE et nesciébat quia verum\nest, quod fiébat per Angelum:\nexistimabat autem se visumvidére, Transeuntes autem pri\nmam et secundam custódiam, '\nvenérunt ad portam férream,\nquæ ducit ad civitátem : qu£\nultro apérta est eis. Et exeun\ntes processérunt vicum unum:\net contínuo discéssit Angelus\nab eo. Et Petrus ad se rever\nsus, dixit : Nunc scio vere quià\n\n—",
+ "chars": 2514,
+ "word_count": 433,
+ "mean_conf": 89.64,
+ "weak_pct": 7.39,
+ "weak_words": [
+  [
+   30.1,
+   "tráditee"
+  ],
+  [
+   64.9,
+   "propitiátus"
+  ],
+  [
+   63.4,
+   "phon:e,"
+  ],
+  [
+   38.2,
+   "isIT"
+  ],
+  [
+   43.6,
+   "Judaeis,"
+  ],
+  [
+   48.2,
+   "militum"
+  ],
+  [
+   25.7,
+   "servabátur"
+  ],
+  [
+   61.8,
+   "E."
+  ],
+  [
+   66.3,
+   "prín."
+  ],
+  [
+   68.3,
+   "Et"
+  ],
+  [
+   53.4,
+   "qu."
+  ],
+  [
+   52.1,
+   "ves"
+  ],
+  [
+   67.1,
+   "Y."
+  ],
+  [
+   62.1,
+   "jn"
+  ],
+  [
+   18.4,
+   "celis"
+  ],
+  [
+   36.8,
+   "quodeümque"
+  ],
+  [
+   50.3,
+   "ccelis."
+  ],
+  [
+   5.8,
+   "Heródes,"
+  ],
+  [
+   0.0,
+   "milites,"
+  ],
+  [
+   47.2,
+   "habi."
+  ],
+  [
+   54.8,
+   "peércussóque"
+  ],
+  [
+   59.3,
+   "caténze"
+  ],
+  [
+   25.8,
+   "Pri-"
+  ],
+  [
+   46.4,
+   "E."
+  ],
+  [
+   54.6,
+   "meam"
+  ],
+  [
+   52.0,
+   "oportuerit"
+  ],
+  [
+   63.5,
+   "mori"
+  ],
+  [
+   40.5,
+   "visum-"
+  ],
+  [
+   31.9,
+   "'"
+  ],
+  [
+   31.8,
+   "exeun"
+  ],
+  [
+   48.8,
+   "rever"
+  ],
+  [
+   20.6,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

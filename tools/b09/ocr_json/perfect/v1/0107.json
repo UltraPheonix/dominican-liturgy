@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 107,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "DOMINICA A\n\nSECUNDO ut cum fulserit,\nMundumque horror cínxerit,\nNon pro reátu puniat,\n\nSed pius nos tunc prótegat.\n\nLavus, honor, virtus, glória\nDeo Patri et Filio,\n\nSancto simul Paráclito,\n\n[n sempitérna scecula. Amen.\ny. Vox clamántis in desérto.\nKR. Paráte viam Dómini.\n\nDOMINICIS AB. OCTAVA\nEPIPHANLIE AD SEPTUAGES.\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\nCapitulum. Apoc. 7.\nENEDICTIO, et cláritas, et\nsapiéntia, et gratiárum\náctio, honor, virtus, et fortitudo Deo nostro in sæcula sæculórum. Amen. E. Deo grátias.\nHymnus.\nCCE jam noctis tenuátur\numbra,\nLucisauróra rutilans coruscat :\nNísibus totis rogitémus omnes\nCunctipoténtem.\nUT Deus noster miserátus\nomnem\nPellat languórem, tríbuat salutem,\nDonet et nobis, pietáte Patris,\nRegna polórum.\nPR«srET hoc nobis Déitas\nbeáta\nPatris, ac Nati, paritérque sancti\nSpíritus, cujus réboat in omni\nGlória mundo. Amen.\nY. Dóminus regnávit. Rr. Dccórem induit.\n\nDOMINICIS IN SEPTUAGESIMA,\nIN SEXAGESIMA ET IN\nQUINQUAGESIMA :\nCapitulum — Benedíctio. et\nHymnus Ecce jam noctis., ut\n\nsupra.\n\nV. Dómine refugium factus\nes nobis. Rr. A generatióne et\nprogénie.\n\nDOMINICA 1. QUADRAGESIM/E\nET SEQUENTIBUS USQUE AD\nDOMINICAM IN PASSIONE :\nCapitulum. 2. Cor. 6.\nHortamur voOs ne in vàcuum grátiam Dei recipiátis. Ait enim : Témpore accépto exaudivi te, el in die\nsalutis adjuvi te.\nHymnus.\nAM, Christe sol justitiae,\nI Mentis dehíscant ténebræ,\nirtutum ut lux rédeat,\nTerris diem cum réparas.\nDa tempus acceptábile,\nEt poenitens cor tribue :\nConvértat ut benígnitas\nQuos longa suffert píetas.\nQUIDDAMQUE poeniténtiae\na ferre, quamvis grávium,\nMajóre tuo munere,\nQuo démptio fit críminum.\nDikS venit, dies tua,\nIn qua reflórent ómnia :\nLætémur in hac, ad tuam\nPer hanc reducti grátiam.\nTE rerum univérsitas\nClemens adóret Trínitas :\nEt nos novi per véniam,\nNovum canámus cánticum.\nAmen.\nY. Scuto circumdabit te véritas ejus. E. Non timébis a timóre nocturno.\n\nDOMINICIS IN PASSIONE\nET IN RAMIS PALMARUM :\nCapitulum. Jer. 11.\nv autem Dómine Sábaoth,\nT qui judicas juste, et probas\nrenes et corda, vídeam ultiót| nem tuam ex eis : tibi enim rct| velávi causam meam Dóminc\nDeus meus.",
+ "chars": 2115,
+ "word_count": 346,
+ "mean_conf": 90.76,
+ "weak_pct": 5.2,
+ "weak_words": [
+  [
+   50.8,
+   "Lavus,"
+  ],
+  [
+   47.6,
+   "KR."
+  ],
+  [
+   39.7,
+   "EPIPHANLIE"
+  ],
+  [
+   55.8,
+   "gratiárum"
+  ],
+  [
+   36.5,
+   "E."
+  ],
+  [
+   43.1,
+   "corüscat"
+  ],
+  [
+   61.7,
+   "UT"
+  ],
+  [
+   25.1,
+   "PR«srET"
+  ],
+  [
+   62.4,
+   "—"
+  ],
+  [
+   41.1,
+   "voOs"
+  ],
+  [
+   60.7,
+   "salütis"
+  ],
+  [
+   64.4,
+   "I"
+  ],
+  [
+   33.7,
+   "Terris"
+  ],
+  [
+   56.3,
+   "DikS"
+  ],
+  [
+   47.4,
+   "TE"
+  ],
+  [
+   63.6,
+   "circümdabit"
+  ],
+  [
+   40.6,
+   "E."
+  ],
+  [
+   57.4,
+   "rc-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.91
+}

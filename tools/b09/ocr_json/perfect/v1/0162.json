@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 162,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "76 FERIA QUARTA\n\nEtenim in corde iniquitátes\noperámini : * in terra. injustiítias manus vestrae concínnant.\n\nAlienáti sunt peccatóres a\nvulva, * erravérunt ab utero: *\nlocuti sunt falsa.\n\nFuror illis secundum similitudinem serpéntis : * sicut áspidis surdæ, et obturántis aures\nsuas, .\n\nQue non exáudiet vocem incantántium, * et venéfici incantántis sapiénter.\n\nDeus cónteret dentes eórum\nin ore ipsórum : * molas lcónum confringet Dóminus.\n\nAd nihilum devénient tamquam aqua decurrens : * inténdit arcum suum donec infirméntur.\n\nSicut cera, quæ fluit, auferéntur : * supercécidit ignis, et\nnon vidérunt solem.\n\nPriusquam intellígerent spina vestrae rhamnum : * sicut\nvivéntes, sic in ira absórbet\neos.\n\nLætábitur justus cum víderit\nvindictam : * manus suas lavábit in sánguine peccatóris.\n\nEt dicet homo : * Si utique\nest fructus justo : * utique est\nDeus judicans eos in terra.\n\nPsalmus 58.\nRIPE me de inimícis meis\nDeus meus : * et ab insurgéntibus in me libera me.\n\nEripe me de operántibus iniquitatem : * et de viris sánguinum salva me.\n\nQuia ecce cepérunt ánimam\nmeam : * irruérunt in me fortes.\n\nNeque iníquitas mea, neque\npeccátum meum Dómine : *\nsine. iniquitáte cucurri, et diréxi.\nAD MATUTINUM.\n\n—\n\nExsurge in occursum meum,\n\net vide : * et tu Dómine Dey\nvirtutum, Deus Israel,\n\nInténde ad visitándas omnes\ngentes : * non misereáris óm.\nnibus, qui operántur iniquitá.\ntem.\n\nConverténtur ad vésperam:t\net famem patiéntur ut canes, *\net circuibunt civitátem,\n\nEis loquéntur in ore suo, :\nládius in lábiis eórum :\nniam quis audivit?\n\nTt tu Dómine deridébis cos:*\nad níhilum deduces omues\ngentes.\n\nFortitudinem meam ad te\ncustódiam, * quia Deus suscéptor meus es : * Deus meus misericórdia ejus prævéniet me.\n\nDeus osténdet mihi super inimicos meos, ne occídas eos :*\nnequándo obliviscántur pópuli\nmei.\n\nDispérge illos in virtute tua:*\net depóne eos protéctor meus\n\n! Dómine :\n\nDelíctum oris eórum, sermónem labiórum ipsórum : * et\ncomprehendántur in supérbia\nsua.\n\nEt de exsecratióne et mendácio annuntiabuntur in consummatióne : * in ira consummatiónis, et non erunt.\n\nEt scient quia Deus dominábitur Jacob : * et fínium\nterrae.\n\nConverténtur ad vésperam, * :\net famem patiéntur ut canes: *\net circuibunt civitátem.\n\nIpsi dispergéntur ad manducándum : * si vero non fuerint\nsaturáti, et murmurábunt.\n\nEgo autem cantábo fortitudinem tuam : * et exsultábo\nmane misericórdiam tuam.\n\nQuia factus es susceptor\n\nP — MÀ",
+ "chars": 2421,
+ "word_count": 423,
+ "mean_conf": 90.41,
+ "weak_pct": 4.73,
+ "weak_words": [
+  [
+   45.3,
+   "injustií-"
+  ],
+  [
+   33.5,
+   "Que"
+  ],
+  [
+   35.7,
+   "lcó-"
+  ],
+  [
+   66.4,
+   "Priüsquam"
+  ],
+  [
+   39.9,
+   "vestrae"
+  ],
+  [
+   64.8,
+   "Leetábitur"
+  ],
+  [
+   60.2,
+   "libera"
+  ],
+  [
+   61.9,
+   "guinum"
+  ],
+  [
+   42.0,
+   "—"
+  ],
+  [
+   58.5,
+   "Dey"
+  ],
+  [
+   39.7,
+   "omnes"
+  ],
+  [
+   54.5,
+   "Eis"
+  ],
+  [
+   53.4,
+   ":"
+  ],
+  [
+   33.9,
+   "Tt"
+  ],
+  [
+   56.4,
+   "Fortitüdinem"
+  ],
+  [
+   67.5,
+   "mendá-"
+  ],
+  [
+   51.4,
+   ":"
+  ],
+  [
+   66.2,
+   "exsultábo"
+  ],
+  [
+   0.0,
+   "P"
+  ],
+  [
+   0.0,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

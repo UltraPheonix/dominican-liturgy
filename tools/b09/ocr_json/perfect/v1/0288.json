@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 288,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "202 IN NATIVIT.:\n\nTunc loquétur ad eos in ira\nsua, * et in furóre suo conturbábit eos. —-\n\nEgo autem constitutus sum\nrex ab eo super Sion montem\nsanctum ejus, * praedicans praecéptum ejus. ;\nDóminus dixit ad me : * Filius meus es tu, cgo hódie génui te. '\nPóstula a mc, et dabo tibi\ngentes hereditátem tuam, * et\npossessiónem tuam términos\nterrae.\n\nReges cos in virga férrea, *\net tamquam vas fíeuli confringes cos.\n\nEt nunc reges intelligite : *\nerudímini qui judicátis terram.\nServíte Dómino in timóre : *\net exsultáte ei cum tremóre.\nApprehéndite disciplínam nequando irascátur Dóminus, *\net pereátis de via justa.\n\nCum exárserit in. brevi ira\nejus, * beáti omnes, qui confídunt in eo.\n\nAna. Dóminus dixit ad me :\nFilius meus es tu, cgo hódie\ngénui te.\n\nPsalmus 18.\n«L1 enárrant glóriam Dci, *\net ópera mánuum ejus annuntiat firmaméntum. .\n\nDies diéi eructat verbum, *\net nox nocti índicat sciéntiam.\n\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum.\n\nIn omnem terram exívit sonus eórum : * et in fines orbis:\nterræ verba eórum.\n\nIn sole pósuit tabernáculum\nsuum :* et ipse tamquam sponsus procédens de thálamo suo :\n\nExsultávit ut gigas ad cur.\nréndam viam, * a summo cælo\negréssio ejus :\n—Ó—M\nA'TE DOMINI.\n\nEt occursus ejus usque aj\nsummum ejus : * nec est Qui se\nabscóndat a calóre ejus,\n\nLex Dómini immaculáta con.\nvértens ánimas : * testimónium\nDómini fidéle, sapiéntiam pra.\nstans párvulis.\n\nJustítie Dómini rectæ, Læti.\nficántes corda : * precéptum\nDómini lucidum, illuminans\nóculos.\n\nTimor Dómini sanctus, pér.\nmanens in sæculum sæculi : *\njudícia Dómini vera, justificáta\nin semetípsa.\n\nDesiderabília super aurum et\nlápidem pretiósum multum : *\net dulcióra super mel et favum,\n\nEtenim servus tuus custódit\nca, * in custodiéndis illis retributio multa.\n\nDelícta quis intélligit? * ab\noccultis meis munda me : * et\nab aliénis parce servo tuo.\n\nSi mei non fucrint domináti,\ntunc immaculátus ero : * et\nemundábor a delícto máximo.\n\nEt crunt ut compláceant elóquia oris mei : * et meditátio\ncordis mei in conspéctu tuo\nsemper.\n\nDómine adjutor meus, * et\nredémptor meus.\n\nAna. Tamquam sponsus Dóminus procédens de thálamo\nsuo.\n\nPsalmus 44.\nEructavit cor meum verbum bonum : * dico ego\n\nópera mca regi. .\n\nLingua mea cálamus scribæ,*\nvelóciter scribéntis. ,\n\nSpeciósus forma præ filiis hóminum, * diffusa est grátia in !\nlábiis tuis : * proptérea bene-\n\n; dixit te Deus in ætérnum.\nAccíngere gládio tuo super\nfemur tuum, * potentíssime,\nMENS 0 odii",
+ "chars": 2474,
+ "word_count": 443,
+ "mean_conf": 89.99,
+ "weak_pct": 4.74,
+ "weak_words": [
+  [
+   33.6,
+   "NATIVIT.:"
+  ],
+  [
+   9.0,
+   "—-"
+  ],
+  [
+   3.1,
+   "praedicans"
+  ],
+  [
+   1.5,
+   ";"
+  ],
+  [
+   65.6,
+   "fíeuli"
+  ],
+  [
+   64.2,
+   "confrin-"
+  ],
+  [
+   63.6,
+   "hódie"
+  ],
+  [
+   53.6,
+   "18."
+  ],
+  [
+   34.2,
+   "suum"
+  ],
+  [
+   34.2,
+   ":*"
+  ],
+  [
+   5.7,
+   "—Ó—M"
+  ],
+  [
+   32.6,
+   "Justítie"
+  ],
+  [
+   35.7,
+   "Lzeti."
+  ],
+  [
+   28.4,
+   "precéptum"
+  ],
+  [
+   61.9,
+   "scribze,*"
+  ],
+  [
+   59.5,
+   "filiis"
+  ],
+  [
+   60.0,
+   "proptérea"
+  ],
+  [
+   69.7,
+   ";"
+  ],
+  [
+   41.0,
+   "MENS"
+  ],
+  [
+   41.2,
+   "0"
+  ],
+  [
+   0.0,
+   "odii"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

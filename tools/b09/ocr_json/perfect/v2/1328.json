@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1328,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "2i4* BENEDICTIO D. PAPAE\n[55r ew nobis Dómine\n\nmisericórdiam tuam  cleménter osténde : ut simul nos\net a peccátis ómnibus éxuas,\net a paenis quas pro his merémur erípias.\n\nDeus, qui culpa offénderis,\n\npæniténtia placáris; preces pópuli tui supplicántis propitius réspice, et flagella tuae\niracundie, quæ pro peccátis\nnostris merémur, avérte, Per\nChristum Dóminum nostrum,\nEH. Amen.\n\nDicto deinde Confiteor. etc.\nSacerdos prosequitur ; Misereátur vestri. etc., Indulgéntiam, absolutiónem, etc.\n\nOMINUS noster Jesus Christus, qui beáto Petro A póstolo dedit potestátem ligándi\natque solvéndi, ille vos absól--\nvat ab omni vínculo delictórum, ut habeátis vitam aetérnam, et vivátis in saecula sæculórum. Amen.\nER sacratíssimam  Passiónem et mortem Dómini\nnostri Jesu Christi, précibuset\nméritis  beatissimæ — semper\nVirginis Marie,  beatórum\nApostolórum Petri et Pauli,\nbeáti Patris nostri N. et ómnium Sanctórum, auctoritáte\n4 Summis Pontificibus mihi\ncommíssa, plenáriam [ndulgéntiam ómnium peccatórum\nvestrórum vobis impértior. In\nnómine Patris E et Filii, et\nSpiritus sancti. Ámen.\n\n7 Si autem hzc. Indulgentia\nuni tantum post sacramentalem Absolutionem elargienda\nfuerit (et potest dari a quolibet Confessario), reliquis omiss15, dicat Sacerdos :\nNOMINE IMPERTIENDA,\n\ne —\nT3O0MINUS noster Jesus ChriL7 stus, qui beáto Petro Apo.\nstolo dedit potestátem ligándi\natque solvendi, ille te absólvat\nab omni vínculo delictórum, ut\nhábeas vitam ætérnam, et vi.\nvas in secula  sæculórum.\nAmen.\nER sacratissimam  Passióném et mortem Dómini\nnostri Jesu Christi, précibus\net méritis beatissimae semper\nVirginis Maríæ,  beatórum\nApostolórum Petri et Pauli,\nbeáti Patris nostri N, et ómnium Sanctórum, auctoritáte\na Summis Pontifícibus mihi\ncommíssa, plenáriam Indulgéntiam ómnium peccatórum\ntuórum tibi impértior. In nómine Patris »1« et Fílii, et Spiritus sancti. Amen.\n\nBENEDICTIO D. PAPE\nNOMINE IMPER'TIENDA,\n\nAdmoneatur populus de Indulgentia a Sede Apostolica\nconcessa, de praeceptis operibus pro ea lucrifacienda, de\nJie quo visitanda est designata\nEcclesia, de hora denique qua\ndabitur Pontificia Benedictio.\nDe quibus quatenus opus sit,\netiam schedis impressis, et consuetis locis palam affixis, certior fiat.\n\nPostquam statutis die et hora\npopulus ad Ecclesiam convenerit, lectis alta voce litteris\nApostolicis quibus Indulgentia\nconceditur una cum potestate\nBenedictionem — Apostolican\nsuper populum effundendi, et\n\nin vulgarem sermonem conversis, pio breyvique sermone\nad suorum scelerum detestationem populus excitetur. Post\nquæ Sacerdos, nullis circunt-",
+ "chars": 2555,
+ "word_count": 389,
+ "mean_conf": 86.62,
+ "weak_pct": 11.83,
+ "weak_words": [
+  [
+   39.9,
+   "2i4*"
+  ],
+  [
+   43.0,
+   "PAPAE"
+  ],
+  [
+   0.0,
+   "[55r"
+  ],
+  [
+   0.0,
+   "ew"
+  ],
+  [
+   57.9,
+   "éxuas,"
+  ],
+  [
+   61.5,
+   "EUS,"
+  ],
+  [
+   3.6,
+   "flagella"
+  ],
+  [
+   42.8,
+   "iracündie,"
+  ],
+  [
+   65.6,
+   "peccátis"
+  ],
+  [
+   54.7,
+   "EH."
+  ],
+  [
+   49.0,
+   ";"
+  ],
+  [
+   63.3,
+   "etc.,"
+  ],
+  [
+   61.3,
+   "A"
+  ],
+  [
+   61.3,
+   "pó-"
+  ],
+  [
+   60.2,
+   "absól--"
+  ],
+  [
+   38.9,
+   "aetér-"
+  ],
+  [
+   12.7,
+   "saecula"
+  ],
+  [
+   51.3,
+   "méritis"
+  ],
+  [
+   51.3,
+   " beatissimze"
+  ],
+  [
+   65.0,
+   "Virginis"
+  ],
+  [
+   65.0,
+   "Marie,"
+  ],
+  [
+   50.0,
+   "[ndul-"
+  ],
+  [
+   34.4,
+   "E"
+  ],
+  [
+   24.4,
+   "hzc."
+  ],
+  [
+   54.7,
+   "Sacerdos"
+  ],
+  [
+   62.1,
+   "IMPERTIENDA,"
+  ],
+  [
+   42.3,
+   "e"
+  ],
+  [
+   23.1,
+   "T3O0MINUS"
+  ],
+  [
+   52.8,
+   "zetérnam,"
+  ],
+  [
+   43.4,
+   " szeculórum."
+  ],
+  [
+   26.4,
+   "Dómini"
+  ],
+  [
+   0.0,
+   "beatissimae"
+  ],
+  [
+   61.5,
+   "Virginis"
+  ],
+  [
+   45.3,
+   "Maríze,"
+  ],
+  [
+   38.9,
+   "commíssa,"
+  ],
+  [
+   65.0,
+   "Indul-"
+  ],
+  [
+   0.0,
+   "»1«"
+  ],
+  [
+   0.0,
+   "PAPE"
+  ],
+  [
+   9.7,
+   "concessa,"
+  ],
+  [
+   55.8,
+   "praeceptis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.58
+}

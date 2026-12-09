@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 831,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "pop\nDIE XXI. DECEMBRIS.\n\nMETTE\nIN II. NOCTURNO.\n\n(Ex Sophron. ac Rom.\nMartyrol. et Brev.)\nLectio iv.\n\nHOMAs Apóstolus, qui et\n'T Didymus. Galilaeus, post\naccéptum Spiritum sanctum in\nmultas provincias proféctus\nest ad prasdicándum Christi\nEvangélium. Parthis, Medis,\nPersis, Hyrcàánis, et Bactris\nchristiánæ fidei et vitae præcépta trádidit. Postrémo ad\nIndos se cónferens, eos in christiána religióne erudivit. Qui\nad extrémum, vitae doctrinæque sanctitáte, et miraculórum\nmagnitudine, cum céteris ómnibus sui admiratiónem, et\nJesu Christi amórem commovisset, illius gentis regem, idolórum cultórem, magis ad iram\naccéndit : cujus senténtia copdemnátus, telisque confóssus,\nCalaminæ: Apostolátus honórem martyrii coróna decorávit.\n\nE. iv. Vidi conjunctos viros\nhabéntes spléndidas vestes, et\nAngelus Dómini locutus est ad\nme dicens : * Isti sunt viri\nsancti facti amíci Dei. Y. Vidi\nAngelum Dei volántem per\nmédium cæli, voce magna clamántem, et dicéntem. — Isti\nsunt viri sancti.\n\nSermo sancti Gregórii Papae.\n(Homil. 3o. in Evang.\npost medium.)\n\nLectio v.\n\nCRIPTUM est : Spíritus Dó-\n\nmini ornávit caelos. Ornaménta enim cælórum sunt virtutes praedicántium, Quae vidélicet ornaménta Paulus enumerat, dicens : Alii datur per\nSpiritum sermo sapiéntiæ\nálii sermo sciéntiæ secándum\n\n*\n\neumdem Spiritum : álteri fides\nin eódem Spiritu : álii grátia\nsanitátum in uno Spiritu : àlii\noperátio virtutum, àlii prophetía, álii discrétio spirituum,\nálii génera linguárum, àlii interpretátio sermónum. Hec\nautem ómnia operátur unus\natque idem Spíritus, dividens\nsingulis prout vult.\nEj. v. Isti sunt triumphatóres\net amíci Dei, qui contemnéntes\njussa príncipum  meruérunt\npriemia ætérna : * Modo coronántur, et accipiunt palmam.\nV. Isti sunt qui venérunt ex\nmagna tribulatióne, et lavérunt stolas suas in sánguine\nAgni. — Modo coronántur.\nLectio vj.\nUOT ergo sunt bona prædicántium, tot sunt ornaménta caelórum. Hinc rursus\nscriptum est : Verbo Dómini\nczmli firmáti sunt. Verbum\nenim Dómini, Fílius est Patris,\nSed eósdem caelos, vidélivet\nsanctos Apóstolos, ut tota simul sancta Trinitas ostendátur\noperáta, repénte de sancti Spíritus divinitáte adjungitur : Et\nspíritu oris ejus omnis virtus\neórum. Celórum ergo virtus\nde Spíritu sumpta est : quia\nmundi hujus potestátibus contraíire non praesumerent, nisi\neos sancti Spíritus fortitudo\nsolidásset. ;\nNH. vj. Vos estis lux mundi,\ndicit Dóminus :* Qui in patiéntia vestra Possidébitis ánimas\nvestras. Y. Et ego dispóna vobis, sicut dispósuit mihi Pater\nmeus, regnum, ut edátis et\nbibátis super mensam meam\nlin regno meo. — Qui in patiéntia vestra. Glória. Possidébitis ánimas vestras.",
+ "chars": 2625,
+ "word_count": 423,
+ "mean_conf": 87.73,
+ "weak_pct": 9.69,
+ "weak_words": [
+  [
+   26.8,
+   "pop"
+  ],
+  [
+   47.2,
+   "|"
+  ],
+  [
+   37.2,
+   "METTE"
+  ],
+  [
+   62.5,
+   "Didymus."
+  ],
+  [
+   65.2,
+   "Spiritum"
+  ],
+  [
+   40.2,
+   "prasdicándum"
+  ],
+  [
+   67.4,
+   "Christi"
+  ],
+  [
+   53.9,
+   "Hyrcàánis,"
+  ],
+  [
+   47.7,
+   "prze-"
+  ],
+  [
+   20.8,
+   "eos"
+  ],
+  [
+   61.4,
+   "vitae"
+  ],
+  [
+   67.9,
+   "sanctitáte,"
+  ],
+  [
+   55.0,
+   "cop-"
+  ],
+  [
+   29.0,
+   "Calaminz:"
+  ],
+  [
+   50.3,
+   "Papae."
+  ],
+  [
+   55.0,
+   "praedicántium,"
+  ],
+  [
+   62.0,
+   "secándum"
+  ],
+  [
+   49.1,
+   "———"
+  ],
+  [
+   63.5,
+   "THOM/E"
+  ],
+  [
+   35.3,
+   "àlii"
+  ],
+  [
+   65.3,
+   "álii"
+  ],
+  [
+   56.7,
+   "spirituum,"
+  ],
+  [
+   3.9,
+   "àlii"
+  ],
+  [
+   57.3,
+   "Ej."
+  ],
+  [
+   22.0,
+   "príncipum"
+  ],
+  [
+   22.0,
+   " meruérunt"
+  ],
+  [
+   0.0,
+   "priemia"
+  ],
+  [
+   0.0,
+   "accipiunt"
+  ],
+  [
+   63.0,
+   "V."
+  ],
+  [
+   38.5,
+   "caelórum."
+  ],
+  [
+   40.4,
+   "czmli"
+  ],
+  [
+   9.0,
+   "Verbum"
+  ],
+  [
+   45.6,
+   "caelos,"
+  ],
+  [
+   20.6,
+   "adjungitur"
+  ],
+  [
+   17.8,
+   "Celórum"
+  ],
+  [
+   63.5,
+   "traíire"
+  ],
+  [
+   5.8,
+   ";"
+  ],
+  [
+   32.8,
+   "NH."
+  ],
+  [
+   36.6,
+   "Dóminus"
+  ],
+  [
+   36.6,
+   ":*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.55
+}

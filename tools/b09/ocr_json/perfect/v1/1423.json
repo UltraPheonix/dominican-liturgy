@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1423,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "-\n\n*TTC\nCOMMUNE UNIUS MARTYR\n\n. De ore prudéntis procédit\nmel, alleláia : dulcédo mellis\nest lingua ejus, alleluia, * Favus distíllans lábia ejus, Alleluia, alleluia. Y. Sapiéntia requiéscit in corde ejus, et prudéntia in sermóne oris illius.\n— Favus distíllans. Glória. Alleluia, alleluia.\n\nHymnus.\n\nDeus tuórum mílitum\nD Coróna, sors et praemium,\nLaudes canéntes Mártyris\nAbsólve nexu críminis.\n\nHic nempe, mundi gáudia\nEt blandiménta nóxia\nCaduca rite députans,\nPervénit ad caeléstia.\n\nPaENAS cucirrit fórtiter\nEt sustulit viriliter :\n\nPro te profundens sánguinem\nAEtérna dona póssidet.\n\nOn hoc precátu supplici\nTe póscimus piissime :\n\nIn hoc triuámpho Mártyris\nDimitte noxam sérvulis.\nf Tempore Resurrectionis :\n\nQU/ESUMUS Auctor ómnium,\nIn hoc Pascháli gáudio,\n\nAb omni mortis impetu\n\nTuum defénde pópulum.\nGLoR1A tibi Dómine,\n\nQui surrexísti a mórtuis,\n\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\n* Tempore Ascensionis :\nTU esto nostrum gáudium,\n\nQui es futurus praemium :\nSit nostra in te glória,\nPer cuncta semper secula.\n\nGLon1A tibi Dómine,\n\nQui scandis supra sídera,\nCum Patre et sancto Spiritu,\nIn sempitérna sæcula. Amen.\nX. Glória et honóre coronásti\neum Dómine, alleluia. Ey. Et\nI8 TEMPORE PASCHALI. I117*\n\nconstituísti eum super ópera\nmánuum tuárum, alleluia.\n\nAd Magnificat Ana. Filiæ Jerusalem venite, et vidéte Màrtyrem cum coróna, qua coronávit eum Dóminus in die solemnitátis et lætítiæ, alleluia,\nalleluia.\n\nAD MATUTINUM.\n\n[nvitatorium.Exsultent in Dómino Sancti, * Alleluia.\n\nHymnus Deus tuórum mílitum.,ut in j. Vesperis.\n\nIN NOCTURNO.\n\nSuper Psalmos (nisi de Martyre Ordinis Prædicatorum fiat\n\nfcium) sola Ana. Tristítia\nvestra, alleluia, vertétur in\ngáudium, alleluia.\n\nTres Psalmi et Y. (nisi de\nMartyre Ordinis Przaedicatorum fiat Officium) de Communi\nunius Martyris alterius Temporis secundum ordinem Nocturnorum, scilicet Dominica,\nFeria secunda et Feria quinta\nex primo Nocturno; Feria tertia et Feria sexta ex secundo\nNocturno; Feria quarta et Sabbato ex tertio Nocturno.\n\n(In festo unius Martyris Ordinis Predicatorum dicantur super Psalmos tres Antiphonæ,\nvel propria, si habentur, vel\nex primo Nocturno de Communi unius Martyris alterius\nTemporis, addito singulis Antiphonis Alleluia. Psalmi vero\ntres ex primo etiam Nocturno\nejusdem Communis accipiantur. Post tertiam Antiphonam\ndicatur X. Glória et honóre.\ncun Alleluuia.!\n\nAnte Lectiones Benedictiones\ndentur secundum ordinem Nocturnorum.",
+ "chars": 2440,
+ "word_count": 375,
+ "mean_conf": 88.76,
+ "weak_pct": 7.2,
+ "weak_words": [
+  [
+   2.0,
+   "€TTC"
+  ],
+  [
+   56.6,
+   "."
+  ],
+  [
+   37.5,
+   "alleláia"
+  ],
+  [
+   36.6,
+   "distíllans"
+  ],
+  [
+   29.1,
+   "illius."
+  ],
+  [
+   7.6,
+   "PaENAS"
+  ],
+  [
+   38.4,
+   "cucirrit"
+  ],
+  [
+   38.9,
+   "AEtérna"
+  ],
+  [
+   29.8,
+   "piissime"
+  ],
+  [
+   48.8,
+   "triüámpho"
+  ],
+  [
+   66.2,
+   "f"
+  ],
+  [
+   45.9,
+   "Spíritu,"
+  ],
+  [
+   13.5,
+   "secula."
+  ],
+  [
+   49.6,
+   "GLon1A"
+  ],
+  [
+   21.2,
+   "szecula."
+  ],
+  [
+   23.5,
+   "X."
+  ],
+  [
+   23.5,
+   "Glória"
+  ],
+  [
+   50.2,
+   "allelüia."
+  ],
+  [
+   48.1,
+   "I8"
+  ],
+  [
+   23.0,
+   "I117*"
+  ],
+  [
+   35.0,
+   "Màr-"
+  ],
+  [
+   62.6,
+   "[nvitatorium.Exsültent"
+  ],
+  [
+   49.1,
+   "fcium)"
+  ],
+  [
+   33.0,
+   "Przaedicato-"
+  ],
+  [
+   8.6,
+   "Predicatorum"
+  ],
+  [
+   0.0,
+   "propria,"
+  ],
+  [
+   12.9,
+   "Alleluüia.!"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

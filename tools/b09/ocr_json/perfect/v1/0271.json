@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 271,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 170.0,
+ "text": "\nINFRA HEEBDOM.\n\n—\nsermónes. María in domo sera,\nfestina in páblico, mansit apud\ncognátam suam tribus ménsibus. Didicístis, virgines, pudórem Maríce; díscite humilitátem. Venit propínqua ad pró- |.\nximam, junior ad seniórem :\nnec solum venit, sed étiam\nprior salutávit. Decet enim, ut |.\nquanto cástior virgo, tanto humilior Sit.\nR. iij. Vidébunt gentes justum\ntuum, et cuncti reges ínclytum\ntuum : * Et vocábitur tibi nomen novum, quod os Dómini\nnominávit. Y. Et eris coróna\nglória in manu Dómini, et\ndiadéma regni in manu Dei\ntui. — Et. Glória Patri. Et.\nAd Benedictus Ana, Ex quo\nfacta est vox salutatiónis tuae\nin áuribus meis, exsultávit in\ngáudio infans in utero meo,\nalleluia.\nOratio.\nXCITA, quaesumus Dómine,\npoténtiam tuam, et veni :\nut hi, qui in tua pietáte confidunt, ab omni citius adversitáte liberéntur : Qui vivis.\nAd Magnificat Ana. Beáta es\nMaría, quæ credidísti : perficiéntur in te quæ dicta sunt\ntibi a Dómino, alleluia. Vel\nAna O. Oratio.\nAurem tuam, quasumus\nDómine, précibus nostris\naccómmoda; et mentis nostrae\nténebras grátia tuae visitatiónis illustra. Qui vivis.\n\nSABBATO\nQUATUOR TEMPORUM.\n\n. AD MATUTINUM.\nInvitatorium. Prope est jam\n\nDóminus : * Venite adorémus.\nIIl. ADVENTUS. 185\n\nLéctio sancti Evangelii\nsecundum Lucam.\n\nLectio j. Cap. 3.\nAU quintodécimo impérii\nTibérii Cesaris, procuránte Póntio Piláto Judæam.\nEt réliqua.\n\nHomilía sancti Gregórii Papae.\n(Homilia 20. in Evang.)\n\nEDEMPTORIS nostri Pra-\n\n: cursor, quo témpore prædicatiónis officium accéperit,\nmemoráto Román: reipublicae príncipe, et Judaece régibus, designátur. Quia enim\nillum prædicáre veniébat, qui\net ex Judaea quosdam, et multos ex Géntibus redempturus\nerat : per regem Géntium et\nprincipes Judaeórum praedicatiónis ejus témpora designántur.\n\nE. j. Emitte Agnum Dómine\ndominatórem terræ, de Petra\ndesérti * Ad montem fiílize\nSion. Y. Ex Sion spécies decóris ejus : Deus noster maniféste véniet. — Ad.\n\nLectio ij.\n\nU1A autem Gentílitas colligénda erat, et Judea\npro culpa perfídiæ dispergénda, ipsa quoque descríptio terréni principátus osténdit : quóniam et in Romána repiublica\nunus praefuísse descríbitur, et\nin Judaeæ regno per quartam\npartem plurimi principabántur. Voce étenim nostri Redemptóris dícitur : Omne regnum in seipsum divísum desolábitur. Liquet ergo quod ad\nfinem regni Judcea pervéne-\nrat, que tot régibus divísa\n\nsubjacébat.",
+ "chars": 2351,
+ "word_count": 387,
+ "mean_conf": 89.5,
+ "weak_pct": 8.01,
+ "weak_words": [
+  [
+   37.6,
+   "——"
+  ],
+  [
+   44.0,
+   "HEEBDOM."
+  ],
+  [
+   63.7,
+   "—"
+  ],
+  [
+   33.4,
+   "festina"
+  ],
+  [
+   38.7,
+   "páblico,"
+  ],
+  [
+   68.6,
+   "Maríce;"
+  ],
+  [
+   41.1,
+   "|."
+  ],
+  [
+   51.9,
+   "glória"
+  ],
+  [
+   59.8,
+   "Dei"
+  ],
+  [
+   59.2,
+   "Ana,"
+  ],
+  [
+   65.5,
+   "citius"
+  ],
+  [
+   36.2,
+   ":"
+  ],
+  [
+   37.9,
+   "quae"
+  ],
+  [
+   18.2,
+   "."
+  ],
+  [
+   62.0,
+   "IIl."
+  ],
+  [
+   41.8,
+   "Evangelii"
+  ],
+  [
+   30.1,
+   "Cesaris,"
+  ],
+  [
+   35.3,
+   "Pra-"
+  ],
+  [
+   51.8,
+   ":"
+  ],
+  [
+   46.3,
+   "cae"
+  ],
+  [
+   43.5,
+   "principes"
+  ],
+  [
+   59.2,
+   "Emitte"
+  ],
+  [
+   67.3,
+   "fiílize"
+  ],
+  [
+   50.6,
+   "U1A"
+  ],
+  [
+   25.0,
+   "Judea"
+  ],
+  [
+   51.9,
+   "perfídize"
+  ],
+  [
+   69.6,
+   "Judaeze"
+  ],
+  [
+   62.8,
+   "re-"
+  ],
+  [
+   27.6,
+   "seipsum"
+  ],
+  [
+   0.0,
+   "Judcea"
+  ],
+  [
+   56.5,
+   "|rat,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

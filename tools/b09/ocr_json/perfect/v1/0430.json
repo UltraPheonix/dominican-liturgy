@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 430,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "344 INFRA HEEDOMA]\n\nCapitulum. 1. Joan. 5.\nRES sunt qui testimónium\ndant in cælo : Pater, Ver-\n\nbum, et Spíritus sanctus : et hi\ntres unum sunt.\n\nE. Educ de cárcere ánimam\nmeam, * Ut confiteátur nómini\ntuo Dómine. Y. Périit fuga a\nme, et non est qui requirat ánimam meam. Ut confiteátur.\nGlória. Educ.\n\nY. Ab occultis meis munda\nme Dómine. Ey. Et ab aliénis\nparce servo tuo.\n\nAD VESPERAS.\n\nAntiphonæ super Psalmos et\nPsalmi ut in Dominicis per an--\nnum, pag. 124.\n\nCapitulum Dóminus dirigat.\net Hymnus Lucis Creátor óptime., pag. 127. . :\nY. Dirigatur Dómine orátio\nmea. KR. Sicut incénsum in\nconspéctu tuo.\n\nAd Magnificat Ana. Vobis\ndatum est nosse mystérium\nregni Dei, céteris autem in parábolis, dixit Jesus discípulis\nsuis.\n\nOratio. Deus, qui cónspicis.,\npag. 543.\n\nPER HEBDOMADAM,\nQUANDO DE TEMPOREAGITUR.\n\nAd Benedictus Ana. Semen\nest verbum Dei, sator autem\nChristus : omnis qui audit eum\nmanébit in ætérnum.\n\nAd Magnificat Ara. Quod autem cécidit in terram bonam :\nhi sunt, qui in corde bono et\nóptimo verbum rétinent, et\nfructum áfferunt in patiéntia.\nDAM SEÉXAGESIM A,\nM\nFERIA SECUNDA,\n\nDe libro Génesis,\nLectio ja Cap. 7.\nECIT ergo Noe ómnia, Quz\nL mandáverat ei Dóminus\nErátque sexcentórum annórum\nquando diluvii aquae inunda.\nvérunt super terram. Et in.\ngréssus est Noe et filii ejus\nuxor ejus et uxóres filiórum\nejus cum eo in arcam propter\naquas diluvii. De animántibu,\nquoque mundis et immundis,\net de volucribus, et ex omni,\nquod movétur super terram,\nduo et duo ingréssa sunt ad\nNoe in arcam, másculus et fc.\nmina, sicut præcéperat Dóminus Noc.\nLectio ij.\n\nUMQUE transissent septem\nC dies, aquae diluvii inundavérunt super terram. Anno\nsexcentésimo vitae Noe, mense\nsecundo, septimodécimo die\nmensis, rupti sunt omnes fon.\ntes abyssi. magnae, et cataràctae caeli apértæ sunt : et facta\nest pluvia super terram quadragínta diébus et quadraginta nóctibus.\n\nLectio iij.\n\nN artículo diéi illíus ingrés\n\nsus est Noe, et Sem, et\nCham, et Japheth filii ejus:\nuxor illius, et tres uxores filiórum ejus cum eis in arcam:\nipsi et omne ánimal secundum\ngenus suum, univérsaque JUménta in génere suo, et omnc\nquod movétur super terram in\ngénere suo, cunctumque volatile secundum genus suut,\nunivérse aves, omnésque y\nlucres ingrésszee sunt ad Noe\nin arcam.\n — EM.",
+ "chars": 2268,
+ "word_count": 392,
+ "mean_conf": 89.31,
+ "weak_pct": 7.4,
+ "weak_words": [
+  [
+   54.1,
+   "HEEDOMA]"
+  ],
+  [
+   46.0,
+   "an--"
+  ],
+  [
+   44.6,
+   ":"
+  ],
+  [
+   38.8,
+   "KR."
+  ],
+  [
+   64.1,
+   "fructum"
+  ],
+  [
+   32.8,
+   "SEÉXAGESIM"
+  ],
+  [
+   61.1,
+   "A,"
+  ],
+  [
+   5.8,
+   "M"
+  ],
+  [
+   42.1,
+   "ja"
+  ],
+  [
+   28.9,
+   "L"
+  ],
+  [
+   47.2,
+   "Dóminus"
+  ],
+  [
+   57.0,
+   "Et"
+  ],
+  [
+   22.1,
+   "cjus"
+  ],
+  [
+   5.5,
+   "diluvii."
+  ],
+  [
+   36.6,
+   "animántibu,"
+  ],
+  [
+   65.9,
+   "immündis,"
+  ],
+  [
+   68.7,
+   "przecéperat"
+  ],
+  [
+   47.4,
+   "Dómi-"
+  ],
+  [
+   62.4,
+   "dilüvii"
+  ],
+  [
+   42.0,
+   "vitae"
+  ],
+  [
+   34.5,
+   "catarà-"
+  ],
+  [
+   69.8,
+   "caeli"
+  ],
+  [
+   28.3,
+   "apértze"
+  ],
+  [
+   38.2,
+   "filii"
+  ],
+  [
+   41.4,
+   "JU-"
+  ],
+  [
+   35.2,
+   "suut,"
+  ],
+  [
+   20.7,
+   "ingrésszee"
+  ],
+  [
+   23.8,
+   " —"
+  ],
+  [
+   50.0,
+   "EM."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

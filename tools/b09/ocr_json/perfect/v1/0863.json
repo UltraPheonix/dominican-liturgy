@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 863,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "DIE XXXI. DECEMLE!]!\n\n—Ó— ^ * *\nAgnum secutus est, ét accepit\nalmam. Oratto Deus, pro cuJus Ecclésia. ut ad Tertiam.\nMemoria de Nativitate :\n\nAna. Gaudeámus omnes fidéles, Salvátor noster natus est\nin mundo : hédie procéssit\nproles magnífici gérminis, et\nersevérat pudor virginitátis.\nY. Tamquam sponsus. hr. Dóminus procédens de thálamo\nsuo. Oratio.\nConcede, quaesumus omnípotens Deus : ut nos Unigéniti tui nova per carnem\nNativitas líberet, quos sub\npeccáti jugo vetusta sérvitus\ntenet, Per eumdem Christum.\nMemoria de S. Stephano :\n\nAna. Stéphanus vidit caelos\napértos, vidit, et introivit\nbeátus homo, cui caeli patébant.\n\nY. Posuísti Dómine super\ncaput ejus. M. Corónam de\nlápide pretióso. Oratio.\nD^ nobis, qusesumus Dómi-\n\nne,imitári quod cólimus,ut\ndiscámus et inimicos diligere :\nquia ejus natalitia celebramus,\nqui novit étiam pro persecutóribus exoráre Christum Dóminum nostrum. Ei. Amen.\nMemoria de S. Joanne :\n\nAna. Valde honorándus est\nbeátus Joánnes, qui supra pectus Dómini in cena recubuit.\n\nY. In omnem terram exívit\n\nSonus eórum, KR; Et in fines\n\nOrbis terræ verba eórum.\n\nOratio.\nEcclesiam tuam Dómine\n; benignus illustra : ut beáti\n\nJoánnis Apóstoli tui et Evangelistae illumináta doctrínis, ad\ndona pervéniat sempitérna. er\nChristum.\n\na *—\n\nMemoria de SS. Innocentibus :\n\nAna. A bimátu et infra occídit multos pueros Heródes\npropter Dóminum.\n\nY. Lætámini in Dómino, et\nexsultáte justi. Ey. Et gloriámini omnes recti corde.\n\nOratio.\n\nDeus, cujus hodiérna die\n\nprecónium — Innocéntes\nMártyres, non loquéndo sed\nmoriendo, conféssi sunt : ómnia in nobis vitiórum mala\nmortifica; ut fidem tuam, quam\nlingua nostra lóquitur, étiam\nmóribus vita fateátur. Per Dóminum.\n\n* incrastino S. Thomæ Episcopi et Martyris, si Dominica\nfuerit, fiat Officium ut pag.\n217.; si neque Dominica fuerit,\nneque Sabbatum, fiat ut pag.\n222.; si vero Sabbatum fuerit,\nfiat ut pag. 226. notatum est.\n\nDIE XXXl, DECEMBRIS.\nS. SILVESTRI\nPAPJE ET CONFESSORIS,\nSIMPLEX,\n\nAD I. VESPERAS.\nAntiphonæ super Psalmos et\nPsalmi ut in ij. Vesperis Nativitatis Domini, pag. 214.\nCapitulum. Eccli. 45.\nILECTUS Deo, et homiínibus, cujus memória in benedictióne est : similem illum\nfecit in glória sanctórum.\nHymnus.\nsTE Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per\norbem,\nHódie laetus méruit secréta\nScándere caeli.",
+ "chars": 2307,
+ "word_count": 380,
+ "mean_conf": 88.4,
+ "weak_pct": 8.95,
+ "weak_words": [
+  [
+   28.6,
+   "DECEMLE!]!"
+  ],
+  [
+   40.1,
+   "—Ó—"
+  ],
+  [
+   30.0,
+   "^"
+  ],
+  [
+   17.8,
+   "*"
+  ],
+  [
+   55.4,
+   "*"
+  ],
+  [
+   37.8,
+   "Aia."
+  ],
+  [
+   61.5,
+   "hr."
+  ],
+  [
+   38.4,
+   "Oratio."
+  ],
+  [
+   66.1,
+   "eümdem"
+  ],
+  [
+   69.2,
+   "introivit"
+  ],
+  [
+   15.6,
+   "caeli"
+  ],
+  [
+   21.4,
+   "M."
+  ],
+  [
+   64.4,
+   "D^"
+  ],
+  [
+   26.7,
+   "qusesumus"
+  ],
+  [
+   56.2,
+   "discámus"
+  ],
+  [
+   46.2,
+   "diligere"
+  ],
+  [
+   6.9,
+   "natalitia"
+  ],
+  [
+   49.3,
+   "Sonus"
+  ],
+  [
+   18.2,
+   "KR;"
+  ],
+  [
+   47.7,
+   ";"
+  ],
+  [
+   33.2,
+   "gelistae"
+  ],
+  [
+   68.6,
+   "er"
+  ],
+  [
+   0.0,
+   "a"
+  ],
+  [
+   0.0,
+   "€—"
+  ],
+  [
+   53.0,
+   "Ana."
+  ],
+  [
+   53.7,
+   "—"
+  ],
+  [
+   0.0,
+   "moriendo,"
+  ],
+  [
+   39.2,
+   "incrastino"
+  ],
+  [
+   39.6,
+   "XXXl,"
+  ],
+  [
+   68.3,
+   "CONFESSORIS,"
+  ],
+  [
+   56.0,
+   "homiíni-"
+  ],
+  [
+   69.1,
+   "sacrá-"
+  ],
+  [
+   68.4,
+   "|"
+  ],
+  [
+   0.0,
+   "laetus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

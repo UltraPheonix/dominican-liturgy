@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1235,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "DIE VIII. MAII. IN APPAJ\n\nlia. . Adorábo ad templum\nsanctum. tuum, et confitébor\nnómini tuo, alleluia.\n\nAD NONAM.\n\nCapitulum. Apoc. 5.\n\nUDIVI vocem Angelórum\n\nmultórum in circuitu throni, et animálium, et seniórum:\net erat numerus eórum millia\nmíllium, voce magna dicéntium : Salus Deo nostro,\n\nR. In conspéctu Angelórum\npsallam tibi Deus meus, * AIleluia, alleluia. In. conspéctu\nAngelórum. Y. Adorábo ad\ntemplum sanctum tuum, et\nconfitébor nómini tuo. Allelóia. Glória. In conspéctu An-\n\nelórum.\n\ny. Adoráte Deum, alleluia.\n&. Omnes Angeli ejus, alleuia.\n\nAD II. VESPERAS.\nPsalmus 109.\nixrr Dóminus Dómino\nmeo : * Sede a dextris\nmeis :\n\nDonec ponam inimícos tuos, *\nscabéllum pedum tuórum.\n\nVirgam virtutis tuae emittet\nDóminus ex Sion : * domináre in médio inimicórum tuórum.\n\nTecum principium in die virtutis tue in splendóribus sanctórum : * ex utero ante lucíferum génui te.\n\nJurávit Dóminus, et non pcenitébit eum : * Tu es sacérdos\nin etérnum secundum órdinem\nMelchisedech.\n\nDóminus a dextris tuis, * confrégit in die iræ suæ reges.\nJudicábit in natiónibus, imPlébit ruínas : * conquassábit\nCápita in terra multórum.\n\n* torrénte in via bibet : *\nProptérea exaltábit caput.\n\nPsalmus 110.\nONFITEEOR tibi Dómine in\ntoto corde meo : * in consilio justórum, et congregatióne.\n\nMagna ópera Dómini : * exquisíita in omnes voluntàátes\nejus.\n\nConféssio et maguificéntia\nopus ejus : * et justítia ejus\nmanet in saeculum sæculi.\n\nMemóériam fecit mirabilium\nsuórum, * miséricors, et miserátor Dóminus : * escam dedit\ntiméntibus se.\n\nMemor erit in seculum testaménti sui : * virtutem óperum\nsuórum annuntiàábit pópulo\nSuo :\n\nUt det illis hereditátem géntium : * ópera mánuum ejus\nvéritas et judícium.\n\nFidélia ómnia mandáta ejus:\nconfirmáta in sæculum sæculi, * facta in veritáte et aequitàáte.\n\nRedemptiónem misit pópulo\nsuo : * mandávit in ætérnum\ntestaméntum suum.\n\nSanctum et terribile nomen\nejus : * initium sapiéntiæ timor\nDómini.\n\nIntelléctus bonus ómnibus faciéntibus eum : * laudátio ejus\nmanet in sæculum sæculi.\n\nPsalmus 111.\nEATUS vir, qui timet Dóminum : * in mandátis ejus\nvolet nimis.\n\nPotens in terra erit semen\nejus : * generátio rectórum\nbenedicétur.\n\nGlória, et divítiæ in domo\nejus : * et justítia ejus manet\nin seculum sæculi.\n\nExórtum est in ténebris lumen rectis : * miséricors, et\nmiserátor, et justus.",
+ "chars": 2321,
+ "word_count": 403,
+ "mean_conf": 89.09,
+ "weak_pct": 7.69,
+ "weak_words": [
+  [
+   65.8,
+   "VIII."
+  ],
+  [
+   38.6,
+   "lia."
+  ],
+  [
+   22.5,
+   "."
+  ],
+  [
+   69.8,
+   "sanctum."
+  ],
+  [
+   0.0,
+   "circuitu"
+  ],
+  [
+   18.0,
+   "et"
+  ],
+  [
+   18.0,
+   "erat"
+  ],
+  [
+   56.4,
+   "míllium,"
+  ],
+  [
+   41.6,
+   ":"
+  ],
+  [
+   60.5,
+   "AI-"
+  ],
+  [
+   27.0,
+   "lelüia,"
+  ],
+  [
+   58.0,
+   "In."
+  ],
+  [
+   65.8,
+   "confitébor"
+  ],
+  [
+   51.9,
+   "lóia."
+  ],
+  [
+   0.0,
+   "&."
+  ],
+  [
+   66.3,
+   "ixrr"
+  ],
+  [
+   62.6,
+   "meis"
+  ],
+  [
+   55.2,
+   "tue"
+  ],
+  [
+   49.7,
+   "——"
+  ],
+  [
+   46.6,
+   "quisíita"
+  ],
+  [
+   56.6,
+   "voluntàátes"
+  ],
+  [
+   62.0,
+   "Memóériam"
+  ],
+  [
+   7.0,
+   "seculum"
+  ],
+  [
+   45.9,
+   "annuntiàábit"
+  ],
+  [
+   41.3,
+   "ejus:"
+  ],
+  [
+   60.3,
+   "szecu-"
+  ],
+  [
+   57.0,
+   "aequi-"
+  ],
+  [
+   24.4,
+   "tàáte."
+  ],
+  [
+   44.8,
+   "mandátis"
+  ],
+  [
+   0.0,
+   "divítize"
+  ],
+  [
+   51.8,
+   "seculum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

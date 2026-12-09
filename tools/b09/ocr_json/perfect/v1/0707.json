@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 707,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "Ss. LANCE;E ET CLA\n\nx ^ P TS - [\n\nQui diligitis Dóminum, odite ,\nmalum : * custódit Dóminus\nàinimas sanctórum  suórum,\nde manu peccatóris liberábit\n\ne orta est justo, * et rectis\ncorde lætítia. — —\n\nLætámini justi in Dómino: *\net confitémini memóriae san-\nctificatiónis ejus.\n\nAna, Nisi videro in mánibus\nejus fixuram clavórum, et mittam dígitum meum in locum\ndavórum, et mittam manum\nmeam in latus ejus, non credam.\n\nPsalmus 97.\n\nCantate Dómino cánticum\n(ON: * quia mirabilia\nfecit.\n\nSalvávit sibi déxtera ejus : *\net bráchium sanctum ejus.\n\nNotum fecit Dóminus salutáre suum : * in conspéctu\ngéntium  revelávit justitiam\nsnam.\n\nRecordátus est misericordiae\n\nsu, * et veritátis suce dómui\nIsrael,\nVidérunt omnes términi terre * salutáre Dei nostri.\nJubiláte Deo omnis terra : *\nFAntÁte, et exsultáte, et psálite,\n.Psállite Dómino in cithara,\nin cithara et voce psalmi : *\nin tubis ductilibus, et voce tu-\n* córneæ.\n\nJubiláte in conspéctu regis\nDómini : * moveátur mare, et\nplenitudo ejus : * orbis terrárum, et qui hábitant in eo.\nFlumina plaudent manu, *\nSimul montes exsultábunt a\nconspéctu Dómini : * quóniam\nvenit judicáre terram.\n\nJudicábit orbem terrárum in\n—— -\n\njustitia : * et pópulos in æquitate.\n\nAna. Infer digitum tuum huc,\net vide manus meas, et affer\nmanum tuam, et mitte in latus\nmeum.\n\nY. Disciplína pacis nostre\nsuper eum. EH, Et livóre ejus\nsanáti sumus.\n\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio vij. Cap. 19.\n\nN illo témpore : Sciens Jesus\n\nquia ómnia consummáta\nsunt, ut consummarétur Scriptura, dixit : Sitio, Et réliqua.\n\nHomilía sancti Augustini\n\nEpíscopi.\n(Tract. 120. in Joannem.)\nNUS mílitum làáncea latus\nejus apéruit, et continua\nexivit sanguis, et aqua. Vigilánti verbo Evangelista usus\nest, ut non diceret, Latus ejus\npercussit, aut vulnerávit, aut\nquid áliud : sed, Apéruit; ut\nillic quodámmodo vitae óstium\npanderétur, unde sacraménta\nEcclésiae manavérunt, sine\nquibus ad vitam, qua vera\nvita est, non intrátur. Ille sanguis, qui fusus est, in remissiónem fusus est peccatórum.\nAqua illa salutáre témperat\npóculum; bac et lavácrum\nprestat, et potum. Hoc praenuntiábat, quod Noe in látere\narcae óstium fácere jussus est,\nquo intrárent animália, quæ\nnon erant diluvio peritura,\nquibus praefigurabátur Ecclésia.\n\nK. vij Facta sunt hæc ut\nScriptura implerétur : Os non\ncomminuétis ex eo. Et iterum\nália Scriptura dicit: * Vidébunt in quem transfixérunt.",
+ "chars": 2392,
+ "word_count": 411,
+ "mean_conf": 86.36,
+ "weak_pct": 12.41,
+ "weak_words": [
+  [
+   40.1,
+   "x"
+  ],
+  [
+   35.9,
+   "^"
+  ],
+  [
+   12.2,
+   "P"
+  ],
+  [
+   51.8,
+   "TS"
+  ],
+  [
+   67.2,
+   "["
+  ],
+  [
+   48.7,
+   "diligitis"
+  ],
+  [
+   30.0,
+   "àinimas"
+  ],
+  [
+   15.6,
+   "e"
+  ],
+  [
+   65.7,
+   "lzetítia."
+  ],
+  [
+   29.1,
+   "—"
+  ],
+  [
+   29.1,
+   "—"
+  ],
+  [
+   34.8,
+   "Lzetámini"
+  ],
+  [
+   68.5,
+   "memóriae"
+  ],
+  [
+   66.5,
+   "ctificatiónis"
+  ],
+  [
+   67.0,
+   "fixüram"
+  ],
+  [
+   45.9,
+   "davórum,"
+  ],
+  [
+   33.9,
+   "(ON:"
+  ],
+  [
+   19.0,
+   "géntium"
+  ],
+  [
+   19.0,
+   " revelávit"
+  ],
+  [
+   0.0,
+   "misericordiae"
+  ],
+  [
+   68.5,
+   "su,"
+  ],
+  [
+   40.4,
+   "suce"
+  ],
+  [
+   66.8,
+   "Jubiláte"
+  ],
+  [
+   0.0,
+   "FAntÁte,"
+  ],
+  [
+   53.4,
+   ".Psállite"
+  ],
+  [
+   17.5,
+   "cithara,"
+  ],
+  [
+   48.7,
+   "€"
+  ],
+  [
+   35.5,
+   "córneze."
+  ],
+  [
+   62.9,
+   "plenitüdo"
+  ],
+  [
+   24.7,
+   "Simul"
+  ],
+  [
+   54.3,
+   "conspéctu"
+  ],
+  [
+   63.3,
+   "——"
+  ],
+  [
+   4.7,
+   "VORUM"
+  ],
+  [
+   62.5,
+   "621"
+  ],
+  [
+   65.5,
+   "meum."
+  ],
+  [
+   68.3,
+   "Y."
+  ],
+  [
+   0.0,
+   "nostre"
+  ],
+  [
+   25.7,
+   "EH,"
+  ],
+  [
+   67.1,
+   "làáncea"
+  ],
+  [
+   0.0,
+   "Evangelista"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.24
+}

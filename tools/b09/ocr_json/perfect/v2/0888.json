@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 888,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "Bo6 . DIE XXVI. SEPTEMBRIS.\n\net rectam vitæ morumque normam a Dómino vehementissime póstulans. Quare divíno\ninstínctu Eremitárum sancti\nAugustini ampléxus est Institutum.\n\nLectio v.\n\nELIGIONEM proféssus, ómR nibus religtósi hóminis virtutibus et ornaméntis excélluit,\nhumilitáte, patiéntia, continéntia, sed ardentissima caritáte\nsumme conspícuus;inter vários\net assíduos labóres, oratióni\nrerumque divinárum meditatióni invícto spíritu semper\ninténtus, Praedicándi onus, uátpote sanctimónia et doctrina\npraestans, subire jussus, caelésti aspiránte grátia, innumerábiles e vitiórum cano in\nviam salutis eduxit. Regéndis\ndeinde frátribus admótus, prudéntiam, cequitátem et mansuetudinem pari cum sedulitáte\nac severitáte conjunxit : ádeo\nut priscam sui Ordinis disciplinam multis in locis vel firmáverit, vel restituerit.\n\nLectio vj.\n\n(a ESSIS Archiepisco-\n\npus designátus, mira humilitáte et constántia insigne\nmunpus rejécit. Verum non\nmulto post Valentinam Ecclésiam, Superiórum auctoritáte\ncoáctus, gubernándam suscépit: quam annis ferme undecim ita rexit, ut sanctíssimi et\nvigilantissimi pastóris partes\nexpléverit, Céterum consuéta\nvivéndi ratióne nihil ádmodum\nimmutáta, inexplébili caritáti\nmulto magis indulsit, cum amplos Ecclesiæ réditus in egénos\ndispérsit, ne léctulo quidem\n, B. DALMATII MONERII.\n\nsibi relícto : nam 'eum, in quo\ndecumbébat, cum in clum\nevocarétur, ab eódem commo.\ndátum hábuit, cui paulo ante\neleemósynæ loco donáverat,\nObdormivit in Dómino, sexto\nIdus Septémbris, annos natus\nocto et sexaginta. Servi sj\nsanctitátem adhuc vivéntis, et\nexinde post mortem, miraculis\nDeus testátam vóluit : przesér.\ntim cum hórreum, fruménto\npaupéribus distributo, pénitus\nvácuum, repénte plenum in.\nvéntum est; et cum ad ejus\nsepulcrum puer mórtuus revixit. Quibus aliisque non paucis\nfulgéntem signis Alexánder\nSéptimus Póntifex Máximus\nSanctórum numero adscripsit,\natque ejus memóriam quartodécimo Kaléndas Octóbris celebrári mandávit.\n\nIN III. NOCTURNO.\n\nHomilia in Evangelium Ho-\n\nmo péregre proficiscens. de\nCommuni unius Confessoris\nPontificis, pag. 78*.\n\nDIE XXVI. SEPTEMBRIS.\nB. DALMATII MONERH\n\nCONF. ORD. PRJED.\n\nDUPLEX. Oratio.\nDeus, qui humilem fámulum\n\nD tuum Dalmátium multis\nsignis atque virtutibus deco-\nrásti, ac mirabiliter in tue\namóre, spretis temporálibus,\ninflammásti : tríbue nobis,\nquaesumus, ut ejus interces\nsióne a terrénis afféctibus &xpedíti et a cunctis adversita-\ntibus liberáti, sola coelestia\nappetámus. Per.",
+ "chars": 2456,
+ "word_count": 354,
+ "mean_conf": 87.27,
+ "weak_pct": 9.32,
+ "weak_words": [
+  [
+   52.9,
+   "Bo6"
+  ],
+  [
+   54.3,
+   "."
+  ],
+  [
+   44.7,
+   "instínctu"
+  ],
+  [
+   49.1,
+   "v."
+  ],
+  [
+   30.4,
+   "religtósi"
+  ],
+  [
+   0.0,
+   "rerumque"
+  ],
+  [
+   60.4,
+   "Praedicándi"
+  ],
+  [
+   56.6,
+   "üát-"
+  ],
+  [
+   37.6,
+   "doctrina"
+  ],
+  [
+   54.1,
+   "cano"
+  ],
+  [
+   16.9,
+   "cequitátem"
+  ],
+  [
+   0.0,
+   "(a"
+  ],
+  [
+   0.0,
+   "ESSIS"
+  ],
+  [
+   21.5,
+   "insigne"
+  ],
+  [
+   46.8,
+   "munpus"
+  ],
+  [
+   58.1,
+   "annis"
+  ],
+  [
+   55.0,
+   "ünde-"
+  ],
+  [
+   52.4,
+   "immutáta,"
+  ],
+  [
+   65.9,
+   "MONERII."
+  ],
+  [
+   65.6,
+   "quo"
+  ],
+  [
+   7.7,
+   "clum"
+  ],
+  [
+   58.6,
+   "Servi"
+  ],
+  [
+   56.7,
+   "sj"
+  ],
+  [
+   29.6,
+   "miraculis"
+  ],
+  [
+   61.7,
+   "vóluit"
+  ],
+  [
+   49.8,
+   "przesér."
+  ],
+  [
+   4.7,
+   "adscripsit,"
+  ],
+  [
+   24.8,
+   "MONERH"
+  ],
+  [
+   43.7,
+   "|quaesumus,"
+  ],
+  [
+   40.3,
+   "&x-"
+  ],
+  [
+   27.8,
+   "adversita-"
+  ],
+  [
+   0.0,
+   "||tibus"
+  ],
+  [
+   21.1,
+   "coelestia"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 873,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "-\n\n—— M\n\npIE 1H. JAN. IN OCT. S. STEPH A1\n\nOratio.\nA nobis, quesumus Dótmine, imitári quod cólimus,\nut discámus et inimicos dilígere : quia ejus natalitia celebrámus, qui novit étiam pro persecutóribus exoráre : Dóminum\nnostrumJesum Christum Fílium\ntuum, qui tecum vivit.\nMemoria de Octava die\nS. Joannis Evangelistæ :\nAna. Valde honorándus est\nbeátus Joánnes, qui supra pectus Dómini in cena recubuit,\nY. In omnem terram exívit\nsonus eórum. ly. Et in fines\norbis terrae verba eórum.\nOratio.\nEcclesiam tuam Dómine\nbenígnus iltustra : ut beáti\nJoánnis Apóstoli tui et Evan-.\ngelístae illumináta doctrinis, ad\ndona pervéniat sempitérna. Per\nChristum.\nMemoria de SS. Innocentibus :\nAna. A bimátu et infra occídit\nmultos pueros Heródes propter\nDóminum.\nY. Laetámini in Dómino, et\nexsultáte justi, Ri. Et gloriámini omnes recti corde.\nOratio.\nDeus, cujus hodiérna die\npraecónium — Innocéntes\nMártyres, non loquéndo sed\nmoriéndo, conféssi sunt : ómnia\nin nobis vitiórum mala mortífica; ut fidem tuam, quam lingua nostra lóquitur, étiam móribus vita fateátur. Per Christum.\nAd Memoriam de B. Maria\nirgine in Vesperis Ana. Germinávit radix Jesse : orta est\nstella ex Jacob : Virgo péperit\nSalvatórem : te laudámus\nDeus noster.\n\nV. Tamquam sponsus. Ez. Dóminus procédens de tWlamo\nuo. Oratio.\n\nDeus, qui salutis aetérnae,\n\nbeáte Mariæ virginitáte\nfecunda, humáno géneri præmia praestitisti : tribue, quaesumus, ut ipsam pro nobis intercédere sentiámus, per quam\nmeruimus auctórem vitæ suscipere : Dóminum nostrum\n\nJesum Christum Fílium tuum...\n\nAD COMPLETORIUM.\n\nSuper Psalmos Afa. Natus\n\nest nobis hódie Salvátor, qui\nest Christus Dóminus, in civitáte David.\nAd Nunc dimittis Ana. Alleluia, Verbum caro factum est,\nalleluia : et habitávit in nobis,\nalleluia, alleluia.\n\nEADEM DIÉ II. JANUARII.\nIN OCTAVA S. STEPHANI.\nSI DOMINICA NON FUERIT.\n\nTRES LECTIONES.\n\nNon dicitur Officium quoti-\n\ndianum B. Mariæ Virginis.\n\nIN I. VESPERIS.\nAd Memoriam Ana Tu principátum tenes, Y. Glória et\nhonóre. et Oratio Da nobis.\n\npag. 240.\nMemoria de S. Joanne et de\nSS. Innocentibus, ibidem.\n\nAD MATUTINUM.\nInvitatorium Christum natum,\nqui beátum hódie coronavit\nStéphanum, * Veníte adorémus, Hymnus. Deus tuórum\n\nIN NOCTURNO.\nSuper Psalmos sola Ana. Beátus Stéphanus jugi legis Dei",
+ "chars": 2256,
+ "word_count": 379,
+ "mean_conf": 88.78,
+ "weak_pct": 8.71,
+ "weak_words": [
+  [
+   55.9,
+   "——"
+  ],
+  [
+   58.2,
+   "M"
+  ],
+  [
+   10.1,
+   "pIE"
+  ],
+  [
+   61.3,
+   "1H."
+  ],
+  [
+   60.2,
+   "STEPH"
+  ],
+  [
+   50.9,
+   "A1"
+  ],
+  [
+   63.3,
+   "quesumus"
+  ],
+  [
+   64.8,
+   "Dótmi-"
+  ],
+  [
+   34.4,
+   "natalitia"
+  ],
+  [
+   33.3,
+   "Evangelistee"
+  ],
+  [
+   62.7,
+   "recübuit,"
+  ],
+  [
+   62.9,
+   "iltüstra"
+  ],
+  [
+   0.0,
+   "Evan-."
+  ],
+  [
+   44.3,
+   "Ri."
+  ],
+  [
+   66.8,
+   "praecónium"
+  ],
+  [
+   41.6,
+   "stum."
+  ],
+  [
+   55.8,
+   "Ez."
+  ],
+  [
+   10.5,
+   "tWlamo"
+  ],
+  [
+   7.8,
+   "uo."
+  ],
+  [
+   29.2,
+   "aetérnae,"
+  ],
+  [
+   49.0,
+   "beáte"
+  ],
+  [
+   24.1,
+   "Mariz"
+  ],
+  [
+   45.4,
+   "quae-"
+  ],
+  [
+   40.4,
+   "vitz"
+  ],
+  [
+   1.6,
+   "Jesum"
+  ],
+  [
+   1.6,
+   "Christum"
+  ],
+  [
+   45.0,
+   "Afa."
+  ],
+  [
+   56.2,
+   "alleluia"
+  ],
+  [
+   54.9,
+   "habitávit"
+  ],
+  [
+   66.1,
+   "allelüia,"
+  ],
+  [
+   69.3,
+   "S."
+  ],
+  [
+   16.0,
+   "nobis."
+  ],
+  [
+   33.7,
+   "Hymnus."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

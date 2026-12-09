@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 1560,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "In nominibus ZAexazdra et\nvero ZucAarístia antepenulti\nvero éraviu» penultimam\nsoluta oratio fuerit; ubi vero\nconditione carminis, utere.\n\nAlia, eaque fortasse gravi\nerrata, quæ non tibi soli in tu«\ncorrigas, sed Fratribus editori\n\nMUTANDA 1I\n\nSolemnitas sanctissimi Nom\nOctavam Epiphaniæ deincep\nDie vero decima quinta Janua\nMartyre O. P. fiet Officium cu\n\nDie undecima Februarii, :\nDesponsatione B. Mariæ Vir\nagetur Officium, ut in priore p\ntum est.\n\nDie vigesima octava Noven\nB. Zedislava O. P. quod in pr\npositum est.\n\nPag. 233* : col. 2. lin. 28...\ndicto Per Ascensiónem tuam |]\nsanctissimae Eucharistiæ instit\n\nPag. 235*. Post Litantas S.\nS. Joseph.\n\nLITANLE S. JOSEPH\nYRIE eléison.\nChriste, eléison.\nKyrie, eléison.\nChriste, audi nos.\nChriste, exáudi nos.\nPater de caelis, Deus, miserére\n. Dobis.\nFili, Redémptor mundi, Deus,\nmiserére nobis.\nSpíritus sancte Deus, miserére.\nnobis.\nSancta Trínitas, unus Deus,\nmiserére nobis.\nSancta María, ora pro nobis.\nSancte Joseph, ora.\nProles David ínclyta, ora.\nLumen Patriarchárum, — ora.\nDei Genitrícis Sponse, ora.\nCustos pudíce Virginis, ora.\n\nLA utiochía penultimam, in voce\nimam acue syllabam, In voce\nicue syllabam, quandocumque\nrythmica, licentia poetica, pro\n\niora, Lector benevole, notabis\no Breviarii exemplo, quaesumus,\nibus indicare digneris.\n\nET ADDENDA\n\ninis Jesu Dominica prima post\n's in toto Ordine celebrabitur.\nrii, de B. Francisco de Capillas\nim Memoria S. Mauri Abbatis,\nunandata in diem vigesimam\nginis, de Apparitione ejusdem\njarte Breviarii, pag. 1211. nota-\n\nnbris legendum erit Officium de\niore parte Breviarii, pag. 1210.\n\nzm Litamus SS. Nominis Jesu,\nlibera nos Jesu., adda£uz - Per\ntutiónem tuam líbera nos Jesu.\n\ns. Cordis Jesu, addesis Litanias\n\nSPONSI B. MARLE V.\n\nFilii Dei nutrítie, ora.\nChristi defénsor sédule, ora.\nAlmae Famíliæ praeses, — ora.\n\nJoseph justíssime, ora.\nJoseph castíssime, ora.\nJoseph prudentíssime, ^ ora.\nJoseph fortissime, ora.\nJoseph obedientíssime, — ora.\nJoseph fidelissime, ora.\nSpéculum patiéntiæ, ora.\nAmátor paupertátis, ora.\nExémplar opíficum, ora.\nDomésticæ vitæ decus, ora.\nCustos vírginum, ora.\nFamiliárum cólumen, ora.\nSolátium miserórum, ora.\nSpes ægrotántium, ora.\nl'atróne moriéntium, ora.\n\nTerror dæmonum, ora.",
+ "chars": 2229,
+ "word_count": 331,
+ "mean_conf": 86.92,
+ "weak_pct": 10.88,
+ "weak_words": [
+  [
+   5.3,
+   "ZAexazdra"
+  ],
+  [
+   9.0,
+   "ZucAarístia"
+  ],
+  [
+   60.4,
+   "soluta"
+  ],
+  [
+   49.0,
+   "quze"
+  ],
+  [
+   54.4,
+   "tu«"
+  ],
+  [
+   21.7,
+   "Epiphanize"
+  ],
+  [
+   62.4,
+   "28..."
+  ],
+  [
+   61.4,
+   "|]"
+  ],
+  [
+   26.2,
+   "Litantas"
+  ],
+  [
+   40.4,
+   "S."
+  ],
+  [
+   25.9,
+   "Joseph."
+  ],
+  [
+   49.0,
+   "caelis,"
+  ],
+  [
+   37.2,
+   "."
+  ],
+  [
+   37.2,
+   "Dobis."
+  ],
+  [
+   20.5,
+   "miserére."
+  ],
+  [
+   55.0,
+   "pudíce"
+  ],
+  [
+   0.0,
+   " ——"
+  ],
+  [
+   45.1,
+   "LA"
+  ],
+  [
+   0.0,
+   "utiochía"
+  ],
+  [
+   52.8,
+   "licentia"
+  ],
+  [
+   50.9,
+   "quaesumus,"
+  ],
+  [
+   65.4,
+   "'s"
+  ],
+  [
+   3.8,
+   "rii,"
+  ],
+  [
+   37.9,
+   "unandata"
+  ],
+  [
+   25.7,
+   "ginis,"
+  ],
+  [
+   0.0,
+   "Nominis"
+  ],
+  [
+   30.0,
+   "-"
+  ],
+  [
+   24.9,
+   "s."
+  ],
+  [
+   42.0,
+   "addesis"
+  ],
+  [
+   48.8,
+   "MARLE"
+  ],
+  [
+   67.0,
+   "nutrítie,"
+  ],
+  [
+   49.1,
+   "Almae"
+  ],
+  [
+   14.2,
+   "fortissime,"
+  ],
+  [
+   33.9,
+   "Joseph"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   32.1,
+   "Domésticze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.87
+}

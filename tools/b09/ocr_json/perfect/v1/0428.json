@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 428,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "342 DOMINICA IN\n\nY. Cumque obduxero nubibus\ncœlum, apparébit arcus meus\nin nubibus. — Et recordábor\nfoederis mei, quod pépigi tecum. Glória. Et recordábor.\n\nIN IIl. NOCTURNO.\n\nPsalmi, Antiphonæ et Y. ut\nin Psalterio, pagg. 13-15.\n\nLéctio sancti Evangélii\nsecundum Lucam.\n\nLectio vij. Cap. 8.\nN illo témpore : Cum turba\n\nI plurima convenírent, et de\ncivitátibus properárent ad Jesum, dixit per similitudinem :\nExiit qui séminat, semináre\nsemen suum. Et réliqua.\nHomilía sancti Gregórii Papae.\n\n(Hom. rs. in Evang.) *\nECTIO sancti  Evangélii,\nquam modo, fratres carís-\n\nsimi, audistis, expositióne\nnon índiget, sed admonitióne.\nQuam enim per semetípsam\nVéritas expósuit, hanc discutere humána fragilitas non\nprassumat. Sed est quod sollícite in hac ipsa expositióne\nDomínica pensáre debeámus :\nquia, si nos vobis semen verbum, agrum mundum, vólucres daemónia, spinas divitias\nsignificáre dicerémus ; ad credéndum nobis mens fórsitan\nvestra dubitáret.\n\nB. vij. Per memetípsum jurá.\nvi,dicit Dóminus, non adjiciam\nultra aquas diluvii super terram : pacti mei recordábor,\n*Ut non perdam aquis diluvii\nomnem carnem. Y. Arcum\nmeum ponam in nubibus, et\nerit signum fcederis inter me,\net inter terram. — Ut non per- |.\ndam.\n*— ÀÀ\nSEXAGESIMA.\n\nLectio viij.\nNDE et idem Dóminus\n\nU semetípsum dignátus est\nexpónere quod dicébat ; ut\nsciátis. rerum significatióne;\nquaerere in iis étiam, quæ per\nsemetipsum nóluit explanáre,\nExponéndo ergo quod dixit\nfiguráte se loqui innótuit : quátenus certos nos rédderet, cum\nvobis nostra fragilitas verbi.\nrum illíus figuras aperiret.\nQuis enim mihi unquam cr.\nderet, si spinas divítias inter.\npretári voluíssem,máxime cum\nIllae pungant, istae deléctent?\n\nKR. viij. Ecce ego státuam pactum meum vobiscum, et cum\nsémine vestro post vos : * Neque erit deínceps diluvium dissipans terram. Y. Erit arcus\nmeus in nubibus, et vidébo il.\nlum, et recordábor fcederis mei\nsempitérni. — Neque erit deínceps.\n\nLectio ix.\n\n17 tamen spinae sunt, quia\nE cogitatiónum suárum punctiónibus mentem lácerant : et\ncum usque ad peccátum pértrahunt, quasi inflícto vulnere\ncruéntant. Quas bene hoc in\nloco, álio Evangelísta testánte,\nnequáquam Dóminus divítias,\nsed falláces divítias appéllat.\nFalláces enim sunt, quæ nobíscum diu permanére non possunt : falláces sunt, quæ mentis nostrae inópiam non expéllunt. Solae autem divítiæ veræ\nsunt, quie nos divites virtutibus fáciunt.\n\nNr. ix. Benedícens ergo Deus\nNoe ait : Nequáquam ultra\nmaledícam terrae propter hóminem : * Ad imáginem quippe Dei factusest homo. Y. Hoc\n\nrr —\"",
+ "chars": 2529,
+ "word_count": 416,
+ "mean_conf": 89.13,
+ "weak_pct": 7.45,
+ "weak_words": [
+  [
+   39.7,
+   "czelum,"
+  ],
+  [
+   64.5,
+   "IIl."
+  ],
+  [
+   48.3,
+   "*"
+  ],
+  [
+   2.1,
+   "índiget,"
+  ],
+  [
+   43.1,
+   "prassümat."
+  ],
+  [
+   50.7,
+   "dubitáret."
+  ],
+  [
+   36.9,
+   "B."
+  ],
+  [
+   67.6,
+   "me,"
+  ],
+  [
+   67.6,
+   "|"
+  ],
+  [
+   20.7,
+   "€—"
+  ],
+  [
+   40.4,
+   "ÀÀ"
+  ],
+  [
+   45.6,
+   "sciátis."
+  ],
+  [
+   25.5,
+   "significatióne;"
+  ],
+  [
+   44.8,
+   "quaerere"
+  ],
+  [
+   50.8,
+   "quz"
+  ],
+  [
+   42.5,
+   "verbi."
+  ],
+  [
+   0.0,
+   "cr."
+  ],
+  [
+   56.1,
+   "KR."
+  ],
+  [
+   64.7,
+   "vobiscum,"
+  ],
+  [
+   61.9,
+   "spinae"
+  ],
+  [
+   47.9,
+   "nostrae"
+  ],
+  [
+   62.4,
+   "expél-"
+  ],
+  [
+   44.9,
+   "Solae"
+  ],
+  [
+   47.8,
+   "quie"
+  ],
+  [
+   39.0,
+   "virtuti-"
+  ],
+  [
+   52.6,
+   "fáciunt."
+  ],
+  [
+   50.1,
+   "Nr."
+  ],
+  [
+   47.8,
+   "quip-"
+  ],
+  [
+   27.6,
+   "Y."
+  ],
+  [
+   0.0,
+   "rr"
+  ],
+  [
+   0.0,
+   "—\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

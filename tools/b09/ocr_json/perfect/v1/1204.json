@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1204,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "I118 DIE XXX. APRILIS. S.\n\ncium, ad Memoriam de Octava\nS. Petri M. dicatur Y. Magna\nest glória ejus in salutári tuo,\nalleluia. EH. Glóriam et magnum decórem impónes super\neum, alleluia.) Oratio.\nRJESTA, quaesumus omnípotens Deus : ut beáti Petri\nMártyris tui fidem cóngrua\ndevotióne sectémur, qui pro\nejusdem fidei dilatatióne, martyrii palmam méruit obtinére.\nPer.\nAd Memoriam in Vesperis\nAna. Ad sancti Petri tumulum frequens lux descéndit, in\n\nDIE XXX.\nS. CATHARIN.\n\nVIRGINIS ORDINIS\nTOTUM 1|\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Immortáli laude Catharina Virgo Senénsis est efferénda : quandóquidem suæ sanctitátis præstántia univérso géneri humáno innótuit, alleláia. Psalmus\nLaudáte pueri. cum ceteris,\npag. 145.\n\nCapitulum. Sap. 8.\nANC amávi, et exquisivi a\njuventute mea, et quæsivi\n\nsponsam mihi eam assumere,\net amátor factus sum formae\nillius, dicit Dóminus omnípotens.\n\nkN. Vitam Catharinae innocentíssimam mirácula illa notíssimam effíciunt, * Quæ viCATHARIN/E SENENSIS.\n\n. . ] —ablLIETE\ncujus laudis títulum lámpade,\naccéndit, alleluia.\n\nV.Ora pro nobis beáte Petre\nalleluia. ky. Ut digni efficiámu;\npromissiónibus Christi, alleluia\n\nOratio Praesta, quaesumus, \"\nad Memoriam in Laudibus,\n\n4 Si contigerit de die Octava\nS. Petri fieri Officium, Lectio.\nnes erunt, duae primæ de Scri.\nptura Feriæ currentis, et pro\niij. repetatur quæ est iij. pro\ndie festi : reliqua vero omnia\ndicantur prout 1n Festo, pag.\n1113. et sequentibus, servato\nmodo Octavæ diei Simplicis\n\nAPRILIS.\n/E SENENSIS\n\n. PREDICATORUM.\nDUPLEX.\n\nvens atque vita functa líquido\nosténdit, Alleluia. Y. Curávit\nsegrótos, vitam mórtuis restítuit, et id genus multa fecit.—\nQu:ze vivens. Glória. Alleluia.\nHymnus.\nH^ tuæ Virgo monuménta\nlaudis, ,\nQue tuis læti Catharína sacris\nHoc quidem pacto modulámur\nomnes,\nPerfer Olympo.\nSi satis digne néqueant T*\nférri, ;\nAnnuas nobis véniam, precántur :\nNon sumus tanti ingénii, fatémur,\nOptima Virgo.",
+ "chars": 1917,
+ "word_count": 306,
+ "mean_conf": 87.09,
+ "weak_pct": 11.11,
+ "weak_words": [
+  [
+   32.0,
+   "allelüia."
+  ],
+  [
+   59.0,
+   "omnípo-"
+  ],
+  [
+   61.0,
+   "1|"
+  ],
+  [
+   0.0,
+   "Aia."
+  ],
+  [
+   63.0,
+   "suze"
+  ],
+  [
+   43.6,
+   "alleláia."
+  ],
+  [
+   7.2,
+   "formae"
+  ],
+  [
+   5.1,
+   "kN."
+  ],
+  [
+   47.8,
+   "Catharinae"
+  ],
+  [
+   67.0,
+   "."
+  ],
+  [
+   0.0,
+   "—ablLIETE"
+  ],
+  [
+   56.2,
+   "lámpade,"
+  ],
+  [
+   43.9,
+   "V.Ora"
+  ],
+  [
+   18.7,
+   "allelüia."
+  ],
+  [
+   55.8,
+   "ky."
+  ],
+  [
+   16.5,
+   "efficiámu;"
+  ],
+  [
+   32.6,
+   "quaesumus,"
+  ],
+  [
+   51.5,
+   "\""
+  ],
+  [
+   56.5,
+   "Octava"
+  ],
+  [
+   11.7,
+   "duae"
+  ],
+  [
+   62.2,
+   "Scri."
+  ],
+  [
+   52.3,
+   "quae"
+  ],
+  [
+   49.4,
+   "|"
+  ],
+  [
+   43.7,
+   "/E"
+  ],
+  [
+   35.5,
+   "."
+  ],
+  [
+   41.7,
+   "PREDICATORUM."
+  ],
+  [
+   62.1,
+   "restí-"
+  ],
+  [
+   38.5,
+   "Qu:ze"
+  ],
+  [
+   65.6,
+   "H^"
+  ],
+  [
+   67.4,
+   ","
+  ],
+  [
+   26.8,
+   "Que"
+  ],
+  [
+   31.6,
+   "lzeti"
+  ],
+  [
+   25.5,
+   ";"
+  ],
+  [
+   37.2,
+   "ntur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.68
+}

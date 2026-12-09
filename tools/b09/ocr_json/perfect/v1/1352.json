@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1352,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "46* COMMUNE UNIUS N\n\nCapitulum. Jac. 1.\nEATUS vir, qui suffert tentatiónem : quóniam cum\n\nprobátus fuerit, accipiet co1ónam vita, quam repromísit\nDeus diligéntibus se.\n\nHymnus.\n\nARTYR Dei, qui unicum\nM Patris sequéndo Fílium,\nVictis triumphas hóstibus,\nVictor fruens caeléstibus :\n\nTu1 precátus muncre\nNostrum reátum dilue,\nArcens mali contágium,\nVitae repéllens taedium.\n\nSOLUTA sunt jam víncula\nTui sacráti córporis :\n\nNos solve vinclis sæculi,\nAmóre Fílii Dei.\n\nDko Patri sit glória,\n\nEjusque soli Fílio,\n\nCum Spíritu Paráclito,\n\nEt nunc, et in perpétuum.\nAmen.\n\nV. Coróna áurea super caput\nejus. Ey. Expréssa signo sanctitàtis.\n\nAd Benedictus Afa.Qui vult\nveníre post me ábneget semetípsum, et tollat crucem suam,\net sequátur me.\n\n* Si contingat fieri plures\nMemorias de alii singulis\nMartyribus in Laudibus,\n\nPro j. Memoria dicatur Ana\nqui séquitur me., quæ est ij.\n\naudum;\n\nPro ij. Memoria dicatur Ana\nSi quis, quæ est iij. Laudum;\n\nPro iij. Memoria dicatur Ana\nVolo Pater.,quæ est v. Laudum.\n\n* Versiculi autem hoc ordine\ndicantur :\n\nI. Y. Magna est glória ejus in\nsalutári tuo. HE. Glóriam et\nmagnum decórem impóncs super eum.\no —M MM\nIARTYRIS PONTIFICIS,\n\nIl. X. Posuisti Dómine super\ncaput ejus. HN. Corónam de\nlápide pretióso.\n\nIH. Y. Glória et honóre coro.\nnásti eum Dómine. HN. Et con.\nstituíisti eum super ópera má.\nnuum tuárum.\n\nAD TERTIAM.\n\nCapitulum  Beátus vir, qui\nsuffert., ut in Laudibus.\n\nH. Glória et honóre * Coro.\nnásti eum Dómine. Glória et\nhonóre. V. Et constituísti eum\nsuper ópera mánuum tuárum,\nCoronásti. Glória Patri. Glória\net honórc.\n\nY. Posuisti Dómine super caput ejus. kj. Corónam de lápide pretióso.\n\nAD SEXTAM.\nCapitulum. Sap. 10.\n\nUSTODiVIT illum Dóminus\n\nab inimícis, et a seductóribus tutávit eum, et certámen\nforte dedit illi ut vínceret.\n\nKy. Posuísti Dómine * Super\ncaput ejus. Posuisti. Y. Corónam de lápide pretióso. Super.\nGlória. Posuísti.\n\nX. Magna est glória ejus in\nsalutári tuo. Ej. Glóriam et\nmagnum decórem impóncs super eum.\n\nAD NONAM.\nCapitulum. Eccli. 4.\nP justítia agonizáre pro\n\nánima tua, et usque ad\n\nmortem certa pro justítia.\n\nly. Magna est glória ejus * In\nsalutári tuo. Magna est. V. Glóriam et magnum decórem impónes super eum. In salutári\ntuo. Glória. Magna est.\n\nV. Coróna áurea super caput\nejus. ly. Expréssa signo sanctitátis.",
+ "chars": 2297,
+ "word_count": 383,
+ "mean_conf": 89.31,
+ "weak_pct": 7.83,
+ "weak_words": [
+  [
+   40.0,
+   "accipiet"
+  ],
+  [
+   54.9,
+   "co1ó-"
+  ],
+  [
+   69.4,
+   "vita,"
+  ],
+  [
+   63.5,
+   "Tu1"
+  ],
+  [
+   68.3,
+   "reátum"
+  ],
+  [
+   44.0,
+   "Ey."
+  ],
+  [
+   64.5,
+   "ctitàtis."
+  ],
+  [
+   50.5,
+   "Afa.Qui"
+  ],
+  [
+   56.2,
+   "Ana"
+  ],
+  [
+   16.9,
+   "séquitur"
+  ],
+  [
+   58.9,
+   "quz"
+  ],
+  [
+   63.3,
+   "*"
+  ],
+  [
+   51.0,
+   "I."
+  ],
+  [
+   61.0,
+   "HE."
+  ],
+  [
+   12.9,
+   "o"
+  ],
+  [
+   12.9,
+   "—M"
+  ],
+  [
+   58.4,
+   "MM"
+  ],
+  [
+   0.0,
+   "HN."
+  ],
+  [
+   32.6,
+   "HN."
+  ],
+  [
+   54.4,
+   "stituíisti"
+  ],
+  [
+   67.1,
+   "H."
+  ],
+  [
+   64.2,
+   "honórc."
+  ],
+  [
+   68.4,
+   "Y."
+  ],
+  [
+   0.0,
+   "Posuisti"
+  ],
+  [
+   32.9,
+   "kj."
+  ],
+  [
+   20.2,
+   "USTODiVIT"
+  ],
+  [
+   22.6,
+   "Ky."
+  ],
+  [
+   63.8,
+   "Ej."
+  ],
+  [
+   36.4,
+   "P"
+  ],
+  [
+   57.2,
+   "ly."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

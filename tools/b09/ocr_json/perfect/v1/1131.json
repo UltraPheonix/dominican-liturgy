@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1131,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 171.0,
+ "text": "DIE 1I]. APR. SACR. STIGM. S.\n\n*— áÓU - , PET ,\nAd Magnificat Ana. Vírginis |.\nCatharínæ hæc dies est dicáta |!\nsacris, ut nunquam tantae sanctitátis praestántia. mortálium\nmemória excídere queat, et\ncunctis celebérrima perpétuo\nfat. T. P. Alleluia. Oratio.\n\nEus, qui beátzee Cathari-\n\nnze, virginitátis et patiéntiæ speciáli privilégio decoráte, malignántium spirituum\ncertámina víncere, et in amóre\ntui nóminis inconcusse permanére tribuisti : concéde, quæsumus, ut ejus imitatióne, calcáta mundi nequítia et ómnium\nhóstium superatis insidiis, ad\ntuam secure glóriam transeámus. Per.\n\nAD MATUTINUM.\nInvitatorium. Christum Regem regum supplices adorémus : * Qui immortáli glória\nVirginem  Senénsem dotávit\nCatharinam. T. P. Alleluia.\n\nHymnus.\nAUDIBUS Virgo nimis efferénda\nJure censéris, quóniam triumphos\nIpsa cælórum, probitáte mira,\nNacta refulges.\nPRAEMIUM sancte tamen\nipsa vitæ\nEt simul munus probitátis almae\nAccipis caelo, cumuláta cunctis\nDénique rebus.\nTu gravem sacris méritis\nrefértum,\nOrbis exémplar, pietáte plenum\nPredicatórum veneráta Patrem,\n: Ordine fulges.\nNuLLA jam rerum plácuit\nvoluptas,\nMÀ\n\nNullusornátus, nitoreccenullus\nCórporis, semper fugiens iníquae\nCármina vitæ.\nS/&PIUS corpus dómitans\nacérbe,\nQuam pie flagris cruor hinc et\ninde\nFluxerat rivis, hominumque\ndemum\nCrímina flebas!\nQui per ingéntes variósque\ncasus,\nOrbe terrárum cruciántur omnes,\nQuotque vel curis agitántur\nipsi\nUndique diris.\nSuPPETENT nobis tótidem\ncanénda,\nSi tuæ laudes repetántur omnes:\nTu quidem longe pictáte cunctis\nInclyta praestas.\nGRATIAS summas habeámus\nomnes\nFílio magui Genitóris almo :\nSpíritum sanctum venerémur,\net sit\nLaus tamen una. Amen.\n\nIN I. NOCTURNO.\n\nAna. Admirábilem Dei nostri\ncleméntiam contemplári máxima Catharínæ constántia nos\nsemperefficiet. Psalmi de Communi unius Virginis, pag. 88*.\net sequentibus.\n\nAna. Misericórdia summa\nerga egénos atque cgrótos\nsummópere affécta, ipsórum\nærumnas deflére hæc Virgo\nsolébat. ^\n\nAna. Christiános quidem tanta caritáte prosequebátur, ut\neórum amóre incénsa diu noctuque flagráret.",
+ "chars": 2048,
+ "word_count": 311,
+ "mean_conf": 86.75,
+ "weak_pct": 10.93,
+ "weak_words": [
+  [
+   40.7,
+   "DIE"
+  ],
+  [
+   18.7,
+   "1I]."
+  ],
+  [
+   2.0,
+   "€—"
+  ],
+  [
+   0.0,
+   "áÓU"
+  ],
+  [
+   41.0,
+   "PET"
+  ],
+  [
+   8.0,
+   ","
+  ],
+  [
+   33.4,
+   "Vírginis"
+  ],
+  [
+   33.4,
+   "|."
+  ],
+  [
+   10.9,
+   "Catharínee"
+  ],
+  [
+   43.7,
+   "tantae"
+  ],
+  [
+   39.2,
+   "Allelüia."
+  ],
+  [
+   33.7,
+   "beátzee"
+  ],
+  [
+   59.6,
+   "speciáli"
+  ],
+  [
+   50.1,
+   "malignántium"
+  ],
+  [
+   66.4,
+   "spirituum"
+  ],
+  [
+   64.3,
+   "superatis"
+  ],
+  [
+   60.5,
+   "insidiis,"
+  ],
+  [
+   48.9,
+   " Senénsem"
+  ],
+  [
+   61.3,
+   "dotávit"
+  ],
+  [
+   16.2,
+   "Alleluia."
+  ],
+  [
+   35.8,
+   "PRAEMIUM"
+  ],
+  [
+   68.1,
+   "mae"
+  ],
+  [
+   54.9,
+   "caelo,"
+  ],
+  [
+   66.2,
+   "sacris"
+  ],
+  [
+   32.4,
+   ":"
+  ],
+  [
+   9.4,
+   "MÀ"
+  ],
+  [
+   51.7,
+   "."
+  ],
+  [
+   65.9,
+   "vitze."
+  ],
+  [
+   67.8,
+   "corpus"
+  ],
+  [
+   37.6,
+   "tuze"
+  ],
+  [
+   36.5,
+   "praestas."
+  ],
+  [
+   69.4,
+   "Catharínze"
+  ],
+  [
+   27.5,
+   "cgrótos"
+  ],
+  [
+   69.5,
+   "zerümnas"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.8
+}

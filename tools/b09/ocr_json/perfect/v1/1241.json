@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1241,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "—\n\nDIE X. MAII. S. ANTO\n\nregnáre est, Alleluia. Glória.\nAlleláia.\n\nAnte Laudes Y. Ora pro nobis beáte Antoníne, alleluia.\nk.. Ut digni efficiámur promissiónibus Christi, alleluia.\n\nAD LAUDES\nET PER HORAS ANTIPHON/E.\ni. Beátus Antoninus, ad przesulátum quasi ad cruciátum\nraptus, doctrína et móribus\ngregem suum pavit, alleluia.\nPsalmus Dóminus regnávit.\ncum ceteris, pag. 17.\n?. Pater eram pàuperum :\nóculus fui cæco et pes claudo,\nalleluia.\n3. Constánti péctore pro lege\nDei advérsus ímpios murum\nse válidum oppósuit, alleluia.\n,4. Accépi disciplinam, et non\npecuniam : doctrinam magis\nquam aurum elégi, alleluia.\n5. In humilitáte magnus, in\npaupertáte dives, in córpore\nángelus : o. beáte Antoníne,\nora pro nobis quaesumus, alleluia.\nCapitulum. Eccli. 44.\nCCE sacérdos magnus, qui\nin diébus suis plácuit Deo, -\net invéntus est justus : et in.\n\ntémpore iracundiæ factus est.\nreconciliátio.\nHymnus.\n(CUN Sol ad cursum próperat,\n/ Ad te Praesul confugimus :\nQui tuas laudes cánimus\nTuas sub alas prótege.\nTv, qui tot à corpóribus\nMorbos depéllis hóminum,\nasus afflíctos míserans,\nEménda nostras ánimas.\nTor jam malis attérimur,\nIn tot lapsus incídimus,\nt pene spes nos déserat,\n*xtram nisi porréxeris.\n\nViRGO perpurga córpora,\nDoctor ánimos ínstrue,\nPastor egénos réfice :\n\nTibi cuncta debébimus.\n\n* Tempore Resurrectionis :\nQUAESUMUS, Auctor ómnium,\n\nIn hoc Pascháli gáudio,\n\nætérnae mortis jáculum\n\nEjus vitémus précibus.\nGLoR1A tibi Dómine,\n\nQui surrexisti a mórtuis\n\nCum Patre et sancto Spíritu,\n\nIn sempitérna saecula. Amen.\n\n* Tempore Ascensionis :\n\nTu esto nostrum gáudium,\n\nQui es futurus praemium :\n\nSit nostra in te glória,\n\nPer cuncta semper sæcula.\nGLoR1A tibi Dómine,\n\nQui scandis supra sídera,\n\nCum Patre et sancto Spiritu,\n\nIn sempitérna sæcula. Amen.\n\ny. Justus germinábit sicut lilium, alleluia. Ey. Et florébit\nin aetérnum. ante Dóminum,\nalleluia.\n\nAd Benedictus Ara. Sanctus\nAntonínus vere est glorificándus, cui morbi cedunt, eleménta parent, et mors inexorábilis ad ejus nutum tremit,\nalleluia. Oratio.\n\nANCTI Antoníni, Dómine,\n$ Confessóris tui atque Pontíficis méritis adjuvémur : ut\nsicut te in illo mirábilem praedicámus, ita in nos misericórdem fuísse gloriémur. Per.\n\nAd Memoriam SS. Gordiani\net Epimachi Matyrum in Laudibus Ana. Lux perpétua lucébit Sanctis tuis Dómine, alleluia, et ætérnitas témporum,\nalleluia, alleluia, alleluia. .\n\ny. Mirábilis Deus, alleluia.\nR.. In Sanctis suis, alleluia.",
+ "chars": 2423,
+ "word_count": 387,
+ "mean_conf": 89.3,
+ "weak_pct": 8.01,
+ "weak_words": [
+  [
+   44.3,
+   "Alleláia."
+  ],
+  [
+   52.3,
+   "k.."
+  ],
+  [
+   32.2,
+   "ANTIPHON/E."
+  ],
+  [
+   63.9,
+   "prze-"
+  ],
+  [
+   3.3,
+   "Psalmus"
+  ],
+  [
+   63.1,
+   "?."
+  ],
+  [
+   38.9,
+   "pàuperum"
+  ],
+  [
+   67.4,
+   ",4."
+  ],
+  [
+   41.4,
+   "pecuniam"
+  ],
+  [
+   41.9,
+   "doctrinam"
+  ],
+  [
+   49.1,
+   "ángelus"
+  ],
+  [
+   63.7,
+   "Deo,"
+  ],
+  [
+   63.7,
+   "-"
+  ],
+  [
+   45.8,
+   "à"
+  ],
+  [
+   67.6,
+   "€xtram"
+  ],
+  [
+   64.9,
+   "ViRGO"
+  ],
+  [
+   65.9,
+   "*"
+  ],
+  [
+   11.1,
+   "QUAESUMUS,"
+  ],
+  [
+   36.8,
+   "ZEtérnae"
+  ],
+  [
+   63.6,
+   "jáculum"
+  ],
+  [
+   50.2,
+   "GLoR1A"
+  ],
+  [
+   29.4,
+   "GLoR1A"
+  ],
+  [
+   43.5,
+   "szecula."
+  ],
+  [
+   12.9,
+   "aetérnum."
+  ],
+  [
+   53.9,
+   "tíficis"
+  ],
+  [
+   69.4,
+   "prae-"
+  ],
+  [
+   65.7,
+   "Per."
+  ],
+  [
+   66.7,
+   "in"
+  ],
+  [
+   66.0,
+   "."
+  ],
+  [
+   24.0,
+   "alleluia."
+  ],
+  [
+   43.6,
+   "R.."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

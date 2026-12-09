@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 270,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "184 INFRA HEBDOM\n\nLectio iij.\n\nT omnem, qui invocat no-\n\nmen meum, in glóriam\nmeam creávi eum, formávi\neum, et feci eum. Educ foras\npópulum caecum, et óculos\nhabéntem : surdum, et aures\nei sunt. Omnes gentes congregátæ sunt simul, et colléctae\nsunt tribus : quis in vobis annuntiet istud, et quæ prima\nsunt audire nos fáciet? dent\ntestes eórum, justificéntur, et\náudiant, et dicant : Vere. Hæc\ndicit ...\n\nAd Benedictus Ana. Vigiláte\nánimo : in próximo est Dóminus Deus noster.\n\nAd Magnificat Ana. Laetámini cum Jerusalem, et exsultáte in ea omnes, qui dilígitis\neam, in aetérnum. Vel Ana O.\n\nFERIA SEXTA\nQUATUOR TEMPORUM.\nAD MATUTINUM.\nInvitatorium. Prope est jam\nDóminus : * Venite adorémus.\nLéctio sancti Evangélii\nsecundum Lucam.\n\nLectio j. Cap. 1.\nI illo témpore : Exsurgens\n\nMaría ábiit in montána cum\nfestinatióne in civitátem Juda.\nEt intrávit in domum Zacharice, et salutávit Elísabeth. Et\nréliqua.\n\nHomilía sancti Ambrósii\n\n. Epíscopi.\n(Lib. 2. in Lucam.)\nV est ómnibus, ut\n4 qui fidem éxigunt, fidem\nastruant. Et ídeo Angelus, cum\nabscóndita nuntiáret, ut fidem\nastrueret exémplo, senióris féminæ sterilísque concéptum\nVirgini Maríæ nuntiávit : ut\nl. Ill. ADVENTUS.\n\npossibile Deo omne, quod d\n\nplacuerit, asséreret. Ubi audi.\nvit hoc María, non quasi in.\ncrédula de oráculo, nec quasi\nincérta de nuntio, nec quasi\ndubitans de exémplo;sed Quasi\nleta pro voto, religiósa pro\nofficio, festína præ gáudio, in\nmontána perréxit.\n\nRE j. Praecursor pro nobis in.\ngréditur Agnus sine mácula :\nsecundum órdinem Melchise.\ndech * Póntifex factus est in\nætérnum, et in saeculum saculi. Y. Ipse est Rex justítiæ,\ncujus generátio non habet\nfinem. — Póntifex.\n\nLectio ij.\n\nUO enim jam Deo plena,\nQi ad superióra cum festinatióne conténderet? Nescit\ntarda molímina sancti Spiritus\ngrátia. Díscite et vos, sanctæ\nmulieres, sedulitátem, quam\npregnántibus debeatis exhibére cognátis. Maríam, quæ\nante sola in íntimis penetrálibus versabátur, non a publico\nvirginitátis pudor, non a studio aspéritas móntium, non\nab officio prolíxitas itíneris retardávit. In. montána Virgo\ncum festinatióne, Virgo officii\nmemor, injuriae immemor,\nafféctu urgénte, non sexu, relícta perréxit domo. ni\n\n. ij. Modo véniet dominátor\nDóminus : * Et nomen ejus\nEmmánuel vocábitur. y. Oriétur in diébus ejus justitia, et\nabundántia pacis. — Et.\n\nLectio iij.\nDer virgines non circumcursáre per aliénas\nædes, non demorári in platéis,\nnon áliquos in publico miscére\n\nP",
+ "chars": 2432,
+ "word_count": 400,
+ "mean_conf": 89.66,
+ "weak_pct": 7.75,
+ "weak_words": [
+  [
+   53.8,
+   "caecum,"
+  ],
+  [
+   63.8,
+   "aetérnum."
+  ],
+  [
+   52.7,
+   "Ana"
+  ],
+  [
+   66.4,
+   "rice,"
+  ],
+  [
+   48.1,
+   "."
+  ],
+  [
+   26.4,
+   "V"
+  ],
+  [
+   0.0,
+   "4"
+  ],
+  [
+   52.7,
+   "ídeo"
+  ],
+  [
+   5.5,
+   "fé-"
+  ],
+  [
+   54.0,
+   "minze"
+  ],
+  [
+   63.5,
+   "sterilísque"
+  ],
+  [
+   0.0,
+   "Virgini"
+  ],
+  [
+   60.4,
+   "Ill."
+  ],
+  [
+   56.5,
+   "d"
+  ],
+  [
+   66.8,
+   "officio,"
+  ],
+  [
+   50.8,
+   "RE"
+  ],
+  [
+   10.8,
+   "eetérnum,"
+  ],
+  [
+   25.3,
+   "saeculum"
+  ],
+  [
+   27.2,
+   "sa-"
+  ],
+  [
+   53.5,
+   "justítiz,"
+  ],
+  [
+   67.5,
+   "habet"
+  ],
+  [
+   68.0,
+   "UO"
+  ],
+  [
+   63.1,
+   "Spiritus"
+  ],
+  [
+   56.2,
+   "pregnántibus"
+  ],
+  [
+   67.2,
+   "íntimis"
+  ],
+  [
+   63.0,
+   "In."
+  ],
+  [
+   68.5,
+   "relí-"
+  ],
+  [
+   27.7,
+   "Der"
+  ],
+  [
+   28.6,
+   "virgines"
+  ],
+  [
+   66.1,
+   "platéis,"
+  ],
+  [
+   0.0,
+   "P"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

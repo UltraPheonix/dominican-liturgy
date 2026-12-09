@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 943,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "———M—\nDIE XXV. JANUARII. IN C\n\nDE\nAna. Vade Ananía, et quaere\nSaulum : ecce enim orat : quia | :\nvas electiónis est mihi, ut por- |!\ntet nomen meum coram Géntibus, et régibus, et filiis Israel.\ny. Nimis honoráti sunt amici\ntui Deus. Rj. Nimis confortátus |.\nest principátus córum.\n\nLéctio sancti Evangélii\nsecundum Matthaeum.\nLectio vij. Cap. 19.\nN illo témpore : Dixit Petrus\n\nad Jesum : Ecce nos relíquimus ómnia, et secuti sumus\nte : quid ergo erit nobis? Et\nréliqua.\n\nHomilía venerábilis Bedae\nPresbyteri.\n(Hom. in Natali S. Benedicti.)\n\nERFECTUS ille est, qui ábiens\nDt ómnia quæ habet,\net dat paupéribus, ac véniens\nséquitur Christum. Habébit\nenim thesáurum non deficiéntem in cælis. Unde bene, interrogánte Petro, dixit tálibus\nJesus : Amen dico vobis, quod\nvos, qui secuti estis me, in\nregeneratióne cum séderit Fílius hóminis in sede majestátis\nsue, sedébitis et vos super\nsedes duódecim,  judicántes\nduódecim tribus Israel. In hac\nquippe vita pro ejus nómine\nlaborántes, in ália praemium\nsperáre dócuit : id est in regeneratióne, cum vidélicet in\nvitam immortálem fuérimus\nresurgéndo regeneráti, qui in\nvitam caducam mortáliter erámus géniti.\n\nE. vij. Tu es vas electiónis\nsancte Paule Apóstole, prædicátor veritátis in univérso\nmundo : * Per quem omnes\n\nGentes cognovérunt grátiam\n\nDei. Y. Intercéde pro nobis\nad Deum, qui te elégit. — Per\nquem.\n\nLectio viij.\n\nE. justa prorsus retributio,\n\nut qui hic pro Christo\nhumánæ glóriam celsitudinis\nneglexérunt, illic a Christo jàdices glorificáti, singuláriter\ncum eo assídeant, qui a sequéndis ejus vestigiis nulla ratióne\npóterant avélli. Nemo autem\nputet duódecim tantum Apóstolos (quia pro Juda prevaricánte Mathías eléctus est)\ntunc esse judicaturos; sicut nec\nduódecim solae sunt tribus\nIsrael judicánda : alióquin\ntribus Levi, que tertiadécima\nest, injudicáta recédet.\n\nNH. viij Sancte Paule Apóstole, praedicátor veritátis, et\ndoctor Géntium, intercéde pro\nnobis ad Deum, * Qui te elégit. Y. Ut digni efficiámur grátia Dei. — Qui te elégit.\n\nLectio ix.\n\nT Paulus, qui tertiusdécimus est Apóstolus, judicándi sorte privábitur, cum\nipse dicat, Nescítis quóniam\nángelos judicábimus, quanto\nmagis seculária? Sciéndum\nnamque est omnes, qui ad\nexémplum Apostolórum sua\nreliquérunt ómnia, et secuti\nsunt Christum, judices cum\neo venturos, sicut étiam omne\nmortálium genus esse judicándum. Quia enim duodenário\nsepe numero solet in Scripturis univérsitas designári, per\nduódecim sedes Apostolórum,\nómnium numerósitas judicántium, et per duódecim tribus\nIsrael, univérsitas eórum, qui\n\njudicándi sunt, osténditur.",
+ "chars": 2567,
+ "word_count": 422,
+ "mean_conf": 89.52,
+ "weak_pct": 6.64,
+ "weak_words": [
+  [
+   0.0,
+   "———M—"
+  ],
+  [
+   65.9,
+   "DIE"
+  ],
+  [
+   0.0,
+   "DE"
+  ],
+  [
+   57.0,
+   "|"
+  ],
+  [
+   43.4,
+   "Dt"
+  ],
+  [
+   59.6,
+   "quee"
+  ],
+  [
+   67.5,
+   "Habébit"
+  ],
+  [
+   56.6,
+   "czelis."
+  ],
+  [
+   35.3,
+   " judicántes"
+  ],
+  [
+   28.6,
+   "przedi-"
+  ],
+  [
+   55.0,
+   "cátor"
+  ],
+  [
+   44.0,
+   "univérso"
+  ],
+  [
+   62.2,
+   "E."
+  ],
+  [
+   0.0,
+   "vestigiis"
+  ],
+  [
+   47.2,
+   "prevari-"
+  ],
+  [
+   63.9,
+   "solae"
+  ],
+  [
+   57.4,
+   "NH."
+  ],
+  [
+   30.0,
+   "viij"
+  ],
+  [
+   39.9,
+   "Ut"
+  ],
+  [
+   39.9,
+   "digni"
+  ],
+  [
+   36.1,
+   "ángelos"
+  ],
+  [
+   58.1,
+   "seculária?"
+  ],
+  [
+   58.1,
+   "Sciéndum"
+  ],
+  [
+   17.4,
+   "sepe"
+  ],
+  [
+   56.8,
+   "|duódecim"
+  ],
+  [
+   10.8,
+   "|"
+  ],
+  [
+   10.8,
+   "ómnium"
+  ],
+  [
+   0.0,
+   "tium,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.41
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1572,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "8 DIE IV. MAII.\n\nCumque jussu Pontíficis iterum\nad illos rediret, tres fratres suos\nab eis cæsos esse cognóscit.\nPragénsem ergo viam praeclusam sibi, mentésque illórum\na se alienátas esse videns, Deo\ngrátiis actis, converténdi gentes, quod Románus Póntifex\nprobáverat, institutum suum\nproséquitur. Hungáriam cum\nRege Giéza, ejusque filio sancto Stéphano in fide Christi\nconfírmat; Polóniam vicinam,\ncognatámque  Bohémis suis\ngentem, salutáribus praecéptis\ncopiósius ínstruit. Post triénnium autem Radzino fratre in\nArchiepiscopátum Gnesnénsem\nsuffécto, ipse in Prussiam, idólis adhuc et dæmónibus serviéntem, proficiscitur. Ibi dum\nreligiónem christiánam dissemináret, apud Fischáusum, si-\n. nus venétici óppidum, inter sa-\n;crificándum confóssus, et in\npartes disséctus est. Corpus\nejus a Bolesláo Chabro príncipe Polónice póstea redémptum,\net in Treménse monastérium\nprius, deínde Gnesnam Metrópolim honorífice translátum\nest.\nIn Pretiósa Evang. Ego sum,\nPastor bonus, ut in Dom. $\"\npost Oct. Paschae.\n\nAD LAUDES.\n\nHymnus.\nO CHRISTE,robur Mártyrum,\n7 Decus, coróna, praemium,\nFirmans Adalbértus fidem\nPro teste fudit sánguinem.\nPASTOR bonus Christi gregis\nDepérditas quaerens oves,\nIn innocénti sánguine\nPro víctima vitam dedit.\nQui tot labóres pértulit,\nUt ad salutis páscua\n. S. FLORIANI.\n\nOves reducat pérditas\nFidéque servet créditas,\nNuNc efficácem grátiam,\nPetat suis fidélibus,\nNoscat gregem semper suum,\nQuem prótegat, pascat, regat,\nPRzsur Bohémis, qui prius\nSevérus et mitis fuit,\nNunc mítius det ómnibus\nCoeléste desidérium.\nViGILIIS, jejuniis\nCarnem WETEN spíritu,\nDiscámus et nos sénsuum\nIn spiritu custódiam.\nA vanitáte saeculi\nCor atque sensus liberet,\nQucerámus, ut semper Deum\nJesumque, cordis gáudium.\nQUAESUMUS Auctor ómnium, etc.\nPRESA, beáta Trínitas, ut\nin Vesp.\n\nDIE IV. MAH.\nIn Festo\nS. FLORIANI.\nMARTYRIS.\nTOTUM DUPLEX.\nOratio.\nDeus, qui nos beáti Floriáni Mártyris tui solemnitáte lætíficas; concéde propítius : ut cujus gloriósum triumphum venerámur in terris, SOcietátis ejus lætítiam adipisci\nmereámur in ccelis, Per Dóminum.\nIN NOCTURNO.\nLectio ij.\nEFOPUs: Martyr passus\nsub Diocletiáno et Maximiáno Imperatóribus, persecutióne décima, eáque iultima.\nCum Théciz audivisset, quadragínta milites, qui sub ejus\nsignis aliquándo stipéndia merébant, Lauréacum Noríci mar-",
+ "chars": 2298,
+ "word_count": 342,
+ "mean_conf": 87.69,
+ "weak_pct": 9.94,
+ "weak_words": [
+  [
+   55.6,
+   "IV."
+  ],
+  [
+   59.3,
+   "prae-"
+  ],
+  [
+   36.1,
+   "clüsam"
+  ],
+  [
+   66.4,
+   "Radzino"
+  ],
+  [
+   9.4,
+   "dzemónibus"
+  ],
+  [
+   56.3,
+   "mináret,"
+  ],
+  [
+   51.2,
+   "."
+  ],
+  [
+   43.4,
+   ";crificándum"
+  ],
+  [
+   45.1,
+   "Polónice"
+  ],
+  [
+   31.8,
+   "$\""
+  ],
+  [
+   68.6,
+   "Paschae."
+  ],
+  [
+   41.4,
+   "7"
+  ],
+  [
+   61.7,
+   "praemium,"
+  ],
+  [
+   10.1,
+   "quaerens"
+  ],
+  [
+   68.7,
+   "NuNc"
+  ],
+  [
+   0.0,
+   "PRzsur"
+  ],
+  [
+   22.4,
+   "ómnibus"
+  ],
+  [
+   20.9,
+   "ViGILIIS,"
+  ],
+  [
+   9.2,
+   "WETEN"
+  ],
+  [
+   44.7,
+   "saeculi"
+  ],
+  [
+   16.0,
+   "liberet,"
+  ],
+  [
+   0.0,
+   "Qucerámus,"
+  ],
+  [
+   53.9,
+   "QUAESUMUS"
+  ],
+  [
+   0.0,
+   "PRESA,"
+  ],
+  [
+   69.9,
+   "IV."
+  ],
+  [
+   45.1,
+   "lztíficas;"
+  ],
+  [
+   52.4,
+   "SO-"
+  ],
+  [
+   64.7,
+   "adipisci"
+  ],
+  [
+   0.0,
+   "EFOPUs:"
+  ],
+  [
+   63.4,
+   "miáno"
+  ],
+  [
+   26.5,
+   "iültima."
+  ],
+  [
+   47.7,
+   "audivisset,"
+  ],
+  [
+   18.1,
+   "milites,"
+  ],
+  [
+   68.7,
+   "rébant,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.93
+}

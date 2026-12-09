@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 1250,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "1356* OFFICIUM S. P.\n\nMENSE JANUARIO.\n\n(Ex Theodorico de Apoldia.\nLib. r, cap. 2 et 8)\nLectio iij.\n\nerat sanctissimi Patris Do-\n\nmínici salutis animárum zelus, ut Christi Salvatóris exémplo ad eam promovéndam,\nánimam ultro tráderet. Cum\nenim virum hæréticum verbis\nac signis ad fidem revocáre\nconarétur; eumque nonnísi spe\nlucri, quod ad vitae sustentatiónem a céteris obtinébat,\nsuo in erróre detinéri nósceret;\nseipsum venálem exhibuit, ut\nejus inópiam subieváret, virumque redimeret venumdatum sub peccáto. Tantæ in míseros caritáti ac beneficéntiæ,\nténera adhuc ætáte preeludere\nvisus est. Etenim quo témpore\nPaléntize litteris dabat óperam, grassánte per univérsam\npene Hispániam fame, libros,\nceteráque próprio usui consecráta distráxit, pretiumque in\npáuperes erogávit.\n\nMENSE FEBRUARIO.\n\n(Ex Theodorico de Apoldia,\nLib. 1. cap. 8.)\nLectio iij.\n\nIARTYRII desidérium et\nhumilitátis studium miro\nfcedere beátus Dominicus sociávit. Ab heréticis non semel\nquaesitus ad necem, eo se\nprorsus indignum honóre proféssus est, ut pro Christo Salvatóre mortem oppéteret. Loca, ubi structas sibl insidias\ncerto nóverat, infrácta fiducia\nfrequentábat. Quare in. admiratiónem | adducti satéllites,\nquid acturus esset, interrogábant, si ipsórum in manus inN. DOMINICI.\n\ncidísset. Quibus ille martyrio\nflagrans, Rogássem, inquit,\nvos, ne compéndio célerem\nmihi mortem  afferrétis, sed\npracísa minutátim — síngula\ncórporis membra meis óculis\nobjicerétis;atque ad extrémum\nevulsis luminibus, mutilátum\ncorpus suo in sánguine volutári sinerétis. Urbem ingressurus, Deum scélerum vindicem\nenixe rogábat ne eam ad tanti\npeccatóris ingréssum subvérteret,\n\nMENSE MARTIO.\n(Ex Theodorico de Apoldia.\nLib. 2. cap. 6.^\nLectio iij.\n\nRANT aliquàndo in capitulo\nE monastérii sancti Xysti\nbeátus Dominicus et tres sanctte Román: Ecclesise Cardináles : cum subito vir quidam\ningénti ejulátu nuntiat Napoleónem — nepótem — Stéphani\nCardinális, qui ibi tunc áderat,\nex equo lapsum efflásse ánimam. Cardinális acerbitáte\nmæróris exsánguis in bráchia\nsancti Patris córruit. Egréssi\ncernunt triste spectáculum,\nmembra adolescéntis horribilem in modum dissipáta. Jubet\nSanctus sibi parári aitáre,\nMissam cum ingénti devotióne, et lacrimárum imbre célebrat : áderant Cardináles et\nálii plurimi : vident ipsum,\ncum corpus Dómini viséndum\npópulo osténderet, cubiti altitudine in áera attólli. Sacro\n perácto, progréditur ad corpus\njacéntis, mmánibus  quassàáta\nmembra compónit; mox in nómine Démini jubet adolescéntem surgere : qui ífllico vivus;\nsanus et integer resilivit.\n\nM",
+ "chars": 2543,
+ "word_count": 385,
+ "mean_conf": 87.11,
+ "weak_pct": 8.31,
+ "weak_words": [
+  [
+   62.6,
+   "2"
+  ],
+  [
+   0.0,
+   "salutis"
+  ],
+  [
+   41.8,
+   "eümque"
+  ],
+  [
+   0.0,
+   "vitae"
+  ],
+  [
+   0.0,
+   "exhibuit,"
+  ],
+  [
+   39.6,
+   "subieváret,"
+  ],
+  [
+   56.0,
+   "grassánte"
+  ],
+  [
+   20.9,
+   "Apoldia,"
+  ],
+  [
+   56.2,
+   "iij."
+  ],
+  [
+   48.3,
+   "IARTYRII"
+  ],
+  [
+   60.6,
+   "stüdium"
+  ],
+  [
+   68.4,
+   "Dominicus"
+  ],
+  [
+   3.0,
+   "heréticis"
+  ],
+  [
+   35.5,
+   "quaesitus"
+  ],
+  [
+   14.6,
+   "ca,"
+  ],
+  [
+   24.8,
+   "|"
+  ],
+  [
+   30.7,
+   " afferrétis,"
+  ],
+  [
+   64.2,
+   "pracísa"
+  ],
+  [
+   68.2,
+   "—"
+  ],
+  [
+   35.9,
+   "subvér-"
+  ],
+  [
+   32.7,
+   "6.^"
+  ],
+  [
+   43.0,
+   "aliquàndo"
+  ],
+  [
+   66.0,
+   "ctte"
+  ],
+  [
+   10.2,
+   "Román:"
+  ],
+  [
+   0.0,
+   "Ecclesise"
+  ],
+  [
+   34.1,
+   "álii"
+  ],
+  [
+   30.1,
+   "corpus"
+  ],
+  [
+   47.9,
+   " perácto,"
+  ],
+  [
+   11.5,
+   "mmánibus"
+  ],
+  [
+   31.4,
+   " quassàáta"
+  ],
+  [
+   53.8,
+   "ífllico"
+  ],
+  [
+   5.2,
+   "M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.64
+}

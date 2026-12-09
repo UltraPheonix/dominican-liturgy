@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1266,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "1180 DIE XXIV. MAII. B. M. V.\n\nNiL truces possunt furia\n\nnocére\n\nMéntibus castis, prece quas\nvocáta\n\nAnnuens Virgo fovet et supérno\n\nRóbore firmat.\nTANTA si nobis fáveat Patróna,\n\nBéllici cessat scéleris tumultus,\nMille sternuntur fugiuntve tur-\n\nma,\nMille cohórtes. \"\nToLLiT ut sancta caput in\nSióne\n\nTurris, arx firmo fabricáta\n\nmuro,\n\nCivitas David, clypeis et acri\n\nMilite tuta :\nViRGO Sic, fortis Dómini poténti\n\nDéxtera, cœli cumuláta donis,\nA piis longe fámulis repéllit\n\nDaemonis ictus.\nTE per aetérnos venerémur\nannos,\n\nTrínitas summo  celebránda\n\nplausu :\n\nTe fide mentes, resonóque lin--\nguae\n\nCármine laudent. Amen.\n\nV. Elégit eam Deus, et præelégit eam, alleluia. N. Et\nhabitáre eam facit in tabernáculo suo, alleluia.\n\nAd Benedictus Ana. Ad te o\nsancta Dei Génitrix clamávimus, et per te venit Dómini auxilium nobis, alleláia. Oratio.\nQuuremss et miséricors\n\nDeus, qui ad defensiónem\npópuli Christiáni in beatíssima\nVirgine María perpétuum auxílium mirabiliter constituísti :\nconcéde propítius ut tali praesidio muníti certántes in vita, victóriam de hoste malígno cónsequi valeámus in morte. Per.\nAUXILII CHRISTIANORUM,\n\n——— ÉE*—\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap,\nN illo témpore : Loquénte\nJesu ad turbas, extóllen,\nvocem quædam mulier de turba, dixit illi : Beátus venter\nqui te portávit, et ubera, qua:\nsuxísti. Tu autem Dómine,\nAD PRIMAM.\n* Antepenultima Stropha Hy.\nmni Tempore Resurrectionis :\nQU/ESUMUS, Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\n1 Antepenultima Stropha\nHymni Tempore Ascensionis :\nTU esto nostrum gáudium,\nQui es futurus praemium :\nSit nostra in te glória,\nPer cuncta semper sæcula.\nDuæ ultimze Strophae Hymni\nutroque Tempore:\nMaR1A, Mater grátiæ,\nMater misericórdiæ,\nTu nos ab hoste prótege,\nEt hora mortis suscipe.\n: GLORIA tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\n\n* Eodem modo concludantur\nHymni ad Tertiam, Sextam et\nNonam.\n\nkN. Jesu Christe. Y. Qui natus\nes de Vírgine María.\n\nAD TERTIAM.\nCapitulum. Eccli. 24.\nA! inítio, et ante saecula\n\ncreáta sum, et usque ad\nfuturum sæculum non dés\nnam, et in habitatióne sancta\ncoram ipso ministrávi.\n\nN. Sancta Dei Génitrix, Virg?",
+ "chars": 2222,
+ "word_count": 359,
+ "mean_conf": 90.01,
+ "weak_pct": 6.69,
+ "weak_words": [
+  [
+   5.4,
+   "furia"
+  ],
+  [
+   69.1,
+   "ma,"
+  ],
+  [
+   65.2,
+   "\""
+  ],
+  [
+   34.3,
+   "lin--"
+  ],
+  [
+   56.7,
+   "alleláia."
+  ],
+  [
+   28.5,
+   "Quuremss"
+  ],
+  [
+   44.2,
+   "praesi-"
+  ],
+  [
+   0.0,
+   "———"
+  ],
+  [
+   19.4,
+   "ÉE€—"
+  ],
+  [
+   54.8,
+   "PRETIOSA."
+  ],
+  [
+   67.4,
+   "|"
+  ],
+  [
+   35.7,
+   "Secündum"
+  ],
+  [
+   0.0,
+   "Cap,"
+  ],
+  [
+   67.2,
+   "extóllen,"
+  ],
+  [
+   54.8,
+   "mülier"
+  ],
+  [
+   55.9,
+   "MaR1A,"
+  ],
+  [
+   49.5,
+   "GLORIA"
+  ],
+  [
+   48.6,
+   "Spíritu,"
+  ],
+  [
+   23.7,
+   "kN."
+  ],
+  [
+   68.1,
+   "A!"
+  ],
+  [
+   29.5,
+   "szeculum"
+  ],
+  [
+   58.7,
+   "dés"
+  ],
+  [
+   64.1,
+   "N."
+  ],
+  [
+   69.1,
+   "Virg?"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.97
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 247,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "IN FESTO SANCTISS\n\nsunt : * tremor apprehéndit\neos. y\n\nIbi dolóres ut parturiéntis, *\nin spiritu veheménti cónteres\nnaves Tharsis.\n\nSicut audivimus, sic vídimus\nin civitáte Dómini virtutum, $\nin civitáte Dei nostri : *\nDeus fundávit eam in ætérnum.\n\nSuscépimus Deus misericórdiam tuam, * in médio templi\ntui.\n\nSecundum nomen tuum Deus,\nsic et laus tua in fines terrae :* justitia plena est déxtera\ntua.\n\nLaetétur mons Sion, et exsultent filiæ Judæ, * propter judícia tua Dómine.\n\nCircumdate Sion, et complectímini eam : * narráte in turribus ejus.\n\nPónite corda vestra in virtute\nejus : * et distribuite domos\nejus, ut enarrétis in progénie\náltera,\n\nQuóniam hic est Deus, Deus\nnoster in ætérnum, et in sæculum seculi : * ipse reget nos\nin saecula.\n\nAna, Spes nostra, salus nostra, honor noster, o beáta\nTrinitas,\n\nPsalmus 71.\n\nDos judícium tuum regi\nda : * et justítiam tuam\nfilio regis :\n\n,Judicáre pópulum tuum in\nJustitia, * et páuperes tuos in\njudício,\n\nSuscípiant montes pacem pópulo : * et colles justítiam.\n\nJudicábit páuperes pópuli, *\net salvos fáciet filios páupeTum : * et humiliábit calumniatórem,\nNCEROEE nu 0\n\nEt permanébit cum sole, et\nante lunam, * in generatióne\net generatiónem.\n\nDescéndet sicut pluvia in\nvellus : * et sicut stillicidia\nstillántia super terram.\n\nOriétur in diébus ejus justitia\net abundántia pacis : * donec\nauferátur luna.\n\nEt dominábitur a mari usque\nad mare : * et a flumine\n\nusque ad términos orbis terrárum.\n\nCoram illo prócident /Ethiopes : * et inimici ejus terram\nlingzent.\n\nReges Tharsis, et ínsulae. munera ófferent : * reges Arabum, et Saba dona adducent :\n\nEt adorábunt eum omnes\nreges terræ ; * omnes gentes\nsérvient ei :\n\nQuia liberábit páuperem a\npoténte : * et páuperem, cui\nnon erat adjutor.\n\nParcet páuperi et ínopi\net ánimas páuperum salvas\nfáciet.\n\nEx usuris et iniquitáte rédimet ánimas eórum : * et honorábile nomen eórum coram\nillo.\n\nEt vivet, et dábitur ei de auro\nArábiæ, * et adorábunt de ipso\nsemper : * tota die benedicent\nei.\n\nEt erit firmaméntum in terra\nin summis móntium, * superextollétur super Libánum fructus ejus : * et florébunt de\ncivitáte sicut foenum terræ.\n\nSit nomen ejus benedictum\nin secula : * ante solem pérmanet nomen ejus.\n\nEt benedicéntur in ipso omnes\ntribus terræ : * omnes gentes\nmagnificábunt eum.\n\nDO",
+ "chars": 2290,
+ "word_count": 415,
+ "mean_conf": 88.21,
+ "weak_pct": 8.19,
+ "weak_words": [
+  [
+   68.2,
+   "virtütum,"
+  ],
+  [
+   52.5,
+   "ter-"
+  ],
+  [
+   57.8,
+   "rae"
+  ],
+  [
+   29.9,
+   "Laetétur"
+  ],
+  [
+   2.5,
+   "filiee"
+  ],
+  [
+   61.9,
+   "Circümdate"
+  ],
+  [
+   48.8,
+   "áltera,"
+  ],
+  [
+   4.8,
+   "szecu-"
+  ],
+  [
+   18.6,
+   "seculi"
+  ],
+  [
+   21.5,
+   "saecula."
+  ],
+  [
+   57.8,
+   "Psalmus"
+  ],
+  [
+   48.5,
+   "Dos"
+  ],
+  [
+   33.1,
+   ",Judicáre"
+  ],
+  [
+   50.8,
+   "judício,"
+  ],
+  [
+   62.7,
+   "*"
+  ],
+  [
+   55.4,
+   "tórem,"
+  ],
+  [
+   20.0,
+   "NCEROEE"
+  ],
+  [
+   36.1,
+   "nu"
+  ],
+  [
+   30.2,
+   "0"
+  ],
+  [
+   39.7,
+   "SIM;E"
+  ],
+  [
+   15.2,
+   "justitia"
+  ],
+  [
+   25.3,
+   "/Ethi-"
+  ],
+  [
+   20.9,
+   "lingzent."
+  ],
+  [
+   29.6,
+   "Tharsis,"
+  ],
+  [
+   27.9,
+   "ínsulae."
+  ],
+  [
+   54.6,
+   "omnes"
+  ],
+  [
+   35.2,
+   "terree"
+  ],
+  [
+   0.0,
+   "adjutor."
+  ],
+  [
+   64.9,
+   "fáciet."
+  ],
+  [
+   50.2,
+   "€"
+  ],
+  [
+   32.2,
+   "terrze."
+  ],
+  [
+   34.8,
+   "benedictum"
+  ],
+  [
+   9.1,
+   "secula"
+  ],
+  [
+   47.1,
+   "DO"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

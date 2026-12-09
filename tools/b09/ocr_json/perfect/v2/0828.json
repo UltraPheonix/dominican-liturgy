@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 828,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "746 DIE Il. SEPTEMBRIS. S. ST:\n\nÁctaqueac genus martyrii,quod\nipsa fecit, obscura perstitisse.\nCéterum, ubi primum sacrum\nhoc corpus, ex beneficéntia Pii\nSéptimi initio pontificátus ejus\naccéptum, cultui fidélis pópuli\npropósitum fuit Mugnáni in\nNolána dicecési, ingens íllico\nfamæ celébritas ac religio erga\nsanctam Mártyrem percrébuit,\npraesértim ob signa, quæ ejusdem praesidio accessisse undique ferebántur. Hinc factum\nest ut complurium Antístitum\ncultorumque Mártyris postulatiónibus permótus Gregórius Décimus sextus Póntifex\nMáximus, univérsa rei ratióne\nmature perpénsa, festum ejusdem cum Officio et Missa in\nmemoráta Nolána dicecési et\nálibi agendum benigne permiserit.\nSermo sancti Máximi\nEpíscopi.\n(Homil. de S, Agnete.)\nLectio v.\nQU in toto mundo virgíneus flos Marie immarcescíbiles corónas innéctat, et\nsceptrigeram pudóris aulam\nimmaculáto consérvet afféctu :\neo usque intégritas perseverávit ad palmam, ut in puéllis.\ntrophaeum sanctitátis arríperet, et per vestigia Matris Virginis ad cæléstem thálamum\nperveniret. O quam imitábile\nvirginibus, Virgo, tui amóris\ntradidísti exémplum, contemnéndo mundi divitias, exsecrándo carnis concupiscéntias,\net solam Christi pulchritudinem adamando.\nLectio vj.\nEATISSIMA hæc Virgo maD enum de se pudicitiae excitávit exémplum, cum virEPHAN(Í HUNGARIE REGIS,\n\nPEE t\nginitátem prætulit vitæ, tro.\nphaeum Crucis Christi arrípuit\net tam contra libidines quam\nétiam contra supplicia univér.\nsa, fide pótius armáta quam\nferro, fórtiter dimicávit et vj.\ncit. Nescit amáre àliquid, quod\ntransit : et dum nimis virgini.\ntátem diligit, nec ludibria, nec\nflammas, nec supplícia, nec\ncarnífices métuit : postrémo\nnec gládium furéntis percussó.\nris expávit.\nIN 1H. NOCTURNO.\nHomilia in Evangelium Si.\nmile est regnum cælórum thesáuro abscondito. de Communi\nunius Virginis et Martyris,\npag. 94*.\n\nDIE 1I. SEPTEMERIS.\n\nS. STEPHANI\nHUNGARLE REGIS\nCONFESSORIS.\nDUPLEX. Oratio.\n\nConcede, quesumus, Ec-\n\nclésize  tuz& omnipotens\nDeus : ut beátum Stéphanum\nConfessórem tuum, quem regnántem in terris propagatórem hábuit, propugnatórem\nhabére mereátur gloriósum 1n\nccelis. Per.\n\nIN II. NOCTURNO.\nLectio iv.\n\nTEPHANUS in Hungáriam\nChristi fidem et régium nomen invéxit. Régia coróna à\nRománo Pontifice impetráta,\nejusque jussu in Regem inunctus, regnum Sedi Apostólice\nóbtulit. Vária pietátis domi\ncilia Rom,  Hierosólymis,\nConstantinópoli, in Hungária\nt",
+ "chars": 2389,
+ "word_count": 352,
+ "mean_conf": 86.43,
+ "weak_pct": 11.36,
+ "weak_words": [
+  [
+   46.5,
+   "ejüs-"
+  ],
+  [
+   32.9,
+   "praesidio"
+  ],
+  [
+   67.1,
+   "Mártyris"
+  ],
+  [
+   5.0,
+   "agendum"
+  ],
+  [
+   66.8,
+   "virgí-"
+  ],
+  [
+   1.3,
+   "Marie"
+  ],
+  [
+   64.2,
+   "cescíbiles"
+  ],
+  [
+   56.8,
+   "eo"
+  ],
+  [
+   44.8,
+   "trophaeum"
+  ],
+  [
+   66.7,
+   "czléstem"
+  ],
+  [
+   64.9,
+   "perveniret."
+  ],
+  [
+   69.9,
+   "pulchritudi-"
+  ],
+  [
+   56.4,
+   "adamando."
+  ],
+  [
+   52.1,
+   "EPHAN(Í"
+  ],
+  [
+   51.1,
+   "PEE"
+  ],
+  [
+   42.3,
+   "t"
+  ],
+  [
+   0.0,
+   "|ginitátem"
+  ],
+  [
+   0.1,
+   "phaeum"
+  ],
+  [
+   60.3,
+   "supplicia"
+  ],
+  [
+   58.4,
+   "carnífices"
+  ],
+  [
+   58.4,
+   "métuit"
+  ],
+  [
+   68.5,
+   "expávit."
+  ],
+  [
+   3.2,
+   "abscondito."
+  ],
+  [
+   61.1,
+   "DIE"
+  ],
+  [
+   32.4,
+   "SEPTEMERIS."
+  ],
+  [
+   0.0,
+   "quesumus,"
+  ],
+  [
+   27.9,
+   "clésize"
+  ],
+  [
+   27.7,
+   " tuz&"
+  ],
+  [
+   40.5,
+   "ccelis."
+  ],
+  [
+   66.2,
+   "no-"
+  ],
+  [
+   48.1,
+   "impetráta,"
+  ],
+  [
+   15.3,
+   "ejusque"
+  ],
+  [
+   55.7,
+   "inun-"
+  ],
+  [
+   26.4,
+   "Apostólice"
+  ],
+  [
+   31.8,
+   "domi"
+  ],
+  [
+   47.7,
+   "cilia"
+  ],
+  [
+   0.0,
+   "Rom,"
+  ],
+  [
+   59.6,
+   " Hierosólymis,"
+  ],
+  [
+   65.2,
+   "Hungária"
+  ],
+  [
+   45.7,
+   "t"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.44
+}

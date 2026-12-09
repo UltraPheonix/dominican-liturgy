@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 291,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 171.0,
+ "text": "A— uóU IN. NATIVITA:\n\n—  INII. NOCTURNO.\nPsalmus 47.\nMagnus Dóminus, et laudábilis nimis * in civitáte\nDei nostri, in monte saucto\nejus. , É\n\nFundátur exsultatióne uni-|\nvérse terræ mons Sion, *\nlátera aquilónis, cívitas Regis\nmagni.\n\nDeus in dómibus ejus cognoscétur, * cum suscípiet eam.\n\nQuóniam ecce reges terrae\ncongregáti sunt : * convenérunt 1n unum.\n\nIpsi vidéntes sic admiráti\nsunt, conturbáti sunt, commóti\nsunt : * tremor apprehéndit eos.\n\nIbi dolóres ut parturiéntis, *\nin spíritu veheménti cónteres\nnaves Tharsis.\n\nSicut audivimus, sic vidimus |.\nin civitàte Dómini virtutum, $\nin civitáte Dei nostri.: * Deus|\nfundávit eam in ætérnum.\n\nSuscépimus Deus misericórdiam tuam, * in médio templi\ntui.\n\nSecundum nomen tuum Deus,\nsic et laus tua in fines terrae : *\njustitia plena est déxtera tua.\n\nLætétur mons Sion, et exsultent filie Judae, * propter judicia tua Dómine.\n\nCircumdate Sion, et complectímini eam : * narráte in turribus ejus.\n\nPónite corda vestra in virtute\nejus : * et distribuite domos\n*jJus, ut enarrétis in progénie\náltera.\n\nQuóniam hic est Deus, Deus\nnoster in ætérnum, et in saeculum. seculi : * ipse reget nos\nin sæcula.\n\nAa. Suscépimus Deus misericórdiam tuam, in médio templi tui.\n\n—\n\nPsalmus 71.\nDeus judícium tuum regi\n\nL7 da : * et justitiam tuam\nfilio regis :\n\nJudicáre pópulum tuum in justítia, * et páuperes tuos in\njudicio.\n\nSuscipiant montes pacem pópulo : * et colles justítiam.\n\nJudicábit páuperes pópuli, *\net salvos fácict fílios páupcrum : * et humiliábit calumniatórem.\n\nEt permanébit cum sole, et\nante lunam, * in generatióne\net generatiónem.\n\nDescéndet sicut pluvia in vellus : * et sicut stillicidia stillántia super terram.\n\nOriétur in diébus ejus justítia\net abundántia pacis : * donec\nauferátur luna.\n\nEt dominábitur a mari usque\nad mare :* et a flumine usque\nad términos orbis terrárum.\n\nCoram illo prócident /Ethíopes : * et inimici ejus terram\nlingent.\n\nReges Tharsis, et ínsulae munera ófferent : * reges Arabum,\net Saba dona adducent :\n\nEt adorábunt eum omnes reges terre : * omnes gentes\nsérvient ci :\n\nQuia liberábit páuperem a\npoténte : * et páuperem, cui\nnon erat adjutor.\n\nParcet páuperi et ínopi : * et\nánimas páuperum salvas fáciet.\n\nEx usuris et iniquitáte rédimet ánimas eórum : * et honorábile nomen eórum coram\nillo.\n\nEt vivet, et dábitur ei de auro\n Arábiæ, * et adorábunt de ipso\nsemper : * tota die benedicent\nei.",
+ "chars": 2384,
+ "word_count": 429,
+ "mean_conf": 89.69,
+ "weak_pct": 6.06,
+ "weak_words": [
+  [
+   23.1,
+   "üóÜ"
+  ],
+  [
+   48.2,
+   "NATIVITA:"
+  ],
+  [
+   69.4,
+   ","
+  ],
+  [
+   15.8,
+   "É"
+  ],
+  [
+   53.8,
+   "látera"
+  ],
+  [
+   57.3,
+   "terrae"
+  ],
+  [
+   67.8,
+   "1n"
+  ],
+  [
+   23.9,
+   "sic"
+  ],
+  [
+   0.0,
+   "*"
+  ],
+  [
+   0.0,
+   "tremor"
+  ],
+  [
+   50.7,
+   "veheménti"
+  ],
+  [
+   30.4,
+   "justitia"
+  ],
+  [
+   69.7,
+   "progénie"
+  ],
+  [
+   62.3,
+   "seculi"
+  ],
+  [
+   60.9,
+   "Aa."
+  ],
+  [
+   45.8,
+   "mise-"
+  ],
+  [
+   42.9,
+   "ricórdiam"
+  ],
+  [
+   42.3,
+   "—"
+  ],
+  [
+   69.1,
+   "71."
+  ],
+  [
+   64.1,
+   "L7"
+  ],
+  [
+   26.6,
+   "Judicáre"
+  ],
+  [
+   40.5,
+   "sole,"
+  ],
+  [
+   55.3,
+   "stillicidia"
+  ],
+  [
+   52.8,
+   "/Ethío-"
+  ],
+  [
+   44.2,
+   "inimici"
+  ],
+  [
+   48.6,
+   " Arábize,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

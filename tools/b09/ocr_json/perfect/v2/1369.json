@@ -1,0 +1,80 @@
+{
+ "volume": 2,
+ "pdf_page": 1369,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "LITANLE 5, JOSE]\n\nProtéctor sancte  Ecclésiæ,\nora pro nobis,\n\nAgnus Dei, qui tollis peccáta\nmundi, parce nobis Dómine.\n\nAgnus Dei, qui tollis peccáta\nmundi, exáudi nos Dómine.\n\nAguus Dei, qui, tollis peccáta\nmundi, miserére nolis.\n\ny. Constítuit eum dóminum\n\ndomus suae. E. Et príncipem\n\noninis possessiónis suae,\nPH SPONSI B. M. V,\n\nOrémus, Oratio.\nDeus, qui ineffábili provi-\n, déntia beátum Joseph san-\netíssimae Genitrícis tuse Spon-\nsum eligere dignátus es : præ-\nSta, quaesumus, ut quem pro-\n.|tectórem venerámur in terris,\nintercessórem habére mereá-\nmur in celis : Qui vivis et re-\ngnas per ómnia sæcula sæculórum, E. Amen.",
+ "chars": 631,
+ "word_count": 103,
+ "mean_conf": 84.4,
+ "weak_pct": 15.53,
+ "weak_words": [
+  [
+   51.9,
+   "LITANLE"
+  ],
+  [
+   65.1,
+   "JOSE]"
+  ],
+  [
+   53.2,
+   "nolis."
+  ],
+  [
+   30.2,
+   "suae."
+  ],
+  [
+   40.0,
+   "E."
+  ],
+  [
+   0.0,
+   ","
+  ],
+  [
+   57.1,
+   "|etíssimae"
+  ],
+  [
+   0.0,
+   "||"
+  ],
+  [
+   0.0,
+   "sum"
+  ],
+  [
+   61.2,
+   "|Sta,"
+  ],
+  [
+   17.3,
+   ".|tectórem"
+  ],
+  [
+   63.0,
+   "|mur"
+  ],
+  [
+   54.9,
+   "celis"
+  ],
+  [
+   64.1,
+   "|gnas"
+  ],
+  [
+   59.3,
+   "szecu-"
+  ],
+  [
+   51.4,
+   "E."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.25
+}

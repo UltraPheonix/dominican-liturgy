@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 329,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "IN VIGILIA EPIPHANLE,\na tÓÓ\nAD LAUDES\nANTIPHONA.\n\n, O  admirábile commércium ! Creátor géneris humáni\nanimátum corpus sumens de\nVirgine nasci dignátus est : et\nrocédens homo sine sémine\nlargitus est nobis suam Deitàátem. Psalmus Dóminus regnávit. cum ceteris, pag. 17.\n\n2. Quando natus es ineffabiliter ex Virgine, tunc implétae\nsunt Scripturae : sicut. pluvia\nin vellus, descendísti, ut salvum fáceres genus humánum:\nte laudámus Deus noster.\n\n, Rubum, quem víderat\nMóyses incombustum, conservátam agnóvimus tuam laudábilem virginitátem : Dei Génitrix intercéde pro nobis.\n\n4. Germinávit radix Jesse :\norta est stella ex Jacob : Virgo\npéperit Salvatórem : te laudámus Deus noster.\n\n5. Ecce María génuit nobis\nSalvatórem, quem Joánnes videns exclamávit dicens : Ecce\nAgnus Dei, ecce qui tollit peccáta mundi, alleluia.\nCapitulum. Hebr. 1.\n\nMultifariam,  multísque\n\n«1 modis olim Deus loquens\npátribus in prophétis : novíssime diébus istis locutus est nobis in Fílio, quem constiítuit\nherédem — universórum, per\nquem fecit et secula.\n\nHymnus.\nSOLIS ortus cárdine\nAd usque terræ límitem\n\nChristum canámus príncipem\nNatum María Virgine.\n\n, BEATUS Auctor sæculi\nServíle corpus índuit :\n\nUt carne carnem líberans.\nNe pérderet quos cóndidit.\n\nCasTA paréntis víscera\nCaeléstis intrat grátia :\nVenter puéllæ bájulat\nSecréta quce non nóverat.\n' Dowus pudiíci péctoris\nTemplum repénte fit Dei :\nIntácta nésciens virum\nVerbo concépit Filium.\n\nENIXA est puérpera\nQuem Gábriel praedixerat,\nQuem matris alvo géstiens\nClausus Joánnes sénserat.\n\nFckNO jacére pértulit,\nPraesépe non abhórruit,\nParvóque lacte pastus est\nPer quem nec ales ésurit.\n\nGAUDET chorus cæléstium,\nEt ángeli canunt Deo :\nPalámque fit pastóribus\nPastor, creátor ómnium.\n\nGLOoR1A tibi Dómine,\nQui natus es de Virgine,\nCum Patre et sancto Spiritu,\nIn sempitérna saecula. Amen.\n\nY. Benedictus, qui venit in\nnómine Dómini. EK. Deus Dóminus et illuxit nobis.\n\nAd Benedictus Ana. Revértere in terram Juda : mórtui\nsunt enim qui quærébant. ánimam Pueri. Oratio.\n\nORDA nostra, quaesumus\nDómine, venturæ festivi-\ntátis splendor illustret : quo\nmundi hujus ténebris carére\nvaleámus, et perveniámus ad\ntriam claritátis aetérnæ. Per.\n\nNon fit Memoria B. Mariæ V.\n\nAD PRETIOSA.\nEvangelium.\n\nSecundum Matthæum. Cap. 2.\n\nN illo témpore : Defuncto\nHeróde, ecce Angelus Dómini appáruit in somnis Joseph\nin ægypto dicens : Surge et\náccipe Puerum et Matrem\nejus, et vade in terram Israel.\n\nTu autem Dómine.",
+ "chars": 2442,
+ "word_count": 395,
+ "mean_conf": 88.44,
+ "weak_pct": 8.35,
+ "weak_words": [
+  [
+   6.9,
+   "a"
+  ],
+  [
+   0.0,
+   "tÓÓ"
+  ],
+  [
+   45.8,
+   "ANTIPHONA."
+  ],
+  [
+   0.0,
+   ","
+  ],
+  [
+   0.0,
+   "O"
+  ],
+  [
+   0.0,
+   " admirábile"
+  ],
+  [
+   38.6,
+   "Deitàá-"
+  ],
+  [
+   67.1,
+   "Virgine,"
+  ],
+  [
+   51.8,
+   "Scriptürae"
+  ],
+  [
+   62.3,
+   "humánum:"
+  ],
+  [
+   0.0,
+   ","
+  ],
+  [
+   61.7,
+   "«1"
+  ],
+  [
+   52.2,
+   "constiítuit"
+  ],
+  [
+   25.8,
+   "secula."
+  ],
+  [
+   61.3,
+   "81"
+  ],
+  [
+   54.5,
+   "Caeléstis"
+  ],
+  [
+   38.8,
+   "quce"
+  ],
+  [
+   36.3,
+   "'"
+  ],
+  [
+   38.7,
+   "pudiíci"
+  ],
+  [
+   65.4,
+   "Intácta"
+  ],
+  [
+   35.2,
+   "praedixerat,"
+  ],
+  [
+   67.0,
+   "FckNO"
+  ],
+  [
+   43.8,
+   "GLOoR1A"
+  ],
+  [
+   29.9,
+   "Spiritu,"
+  ],
+  [
+   61.4,
+   "saecula."
+  ],
+  [
+   60.1,
+   "EK."
+  ],
+  [
+   65.0,
+   "quzerébant."
+  ],
+  [
+   33.2,
+   "ventürze"
+  ],
+  [
+   4.5,
+   "|"
+  ],
+  [
+   4.5,
+   "mundi"
+  ],
+  [
+   41.9,
+   "triam"
+  ],
+  [
+   60.4,
+   "aetérnze."
+  ],
+  [
+   41.3,
+   "N"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

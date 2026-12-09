@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 256,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "174 PER OCTAVAM S\n\nFilium a Patre génitum, Deum |:\nverum de Deo vero, lumen\nverum de lumine vero, nonj|\ntamen duo lumina, sed unum\nlumen : Spiritum sanctum à\nPatre et Fílio æquáliter procedéntem,  consubstantiálem,\ncoczetérnum Patri et Fílio.\n\nFERIA QUARTA.\nDe Actibus Apostolórum.\nLectio j. Cap. 8.\nACTA est autem in illa die\npersecutio magna in Ecclésia, quæ erat Jerasólymus, et\nomnes dispérsi sunt per regiónes Judææ, et Samáriæ praeter\nApóstolos. Curavérunt autem\nStéphanum viri timoráti, et\nfecérunt planctum magnum\nsuper eum. Saulus autem devastábat Ecclésiam per domos\nintrans, et trahens viros, ac\nmulíeres, tradébat in custódiam.\nLectio 1j.\nGITUR qui dispérsi erant per-.\ntransibant, evangelizántes\nverbum Dei, Philippus autem\ndescéndens in civitátem Samáriæ, prædicábat illis Christum.\nIntendébant autem turbæ his,\nque a Philippo dicebántur\nSS. TRINITATIS.\n\n* UU — P—\nunanimiter audiéntes, et vidén.\ntes signa quæ faciébat. Multi\nenim eórum, qui habébant spi.\nritus  immundos, clamántes\nvoce magna, exíbant,. Multi\nautem paralytici, et claudi\ncuráti sunt. Factum est ergo\ngáudium magnum in illa civitàte.\n\nSermo sancti Leónis Papa.\n(Serm. 3. de Pentecoste.)\nLectio iij.\nOGITATIO de deitáte Trinitátis concépta, nihil per\ndistántiam intélligat, nihil per\ngradus quaerat. At si quid\ndignum de Deo sénserit, nulli\nhoc ibi áudeat negáre persónx. Hanc autem fidem terréna\nsapiéntia non réperit, nec opínio humána persuásit, sed ipse\nunigénitus Fílius dócuit, ipse\nSpíritus sanctus instituit : de\nquo nihil est áliter quam de\nPatre et Filio sentiéndum :\nquia licet non sit Pater, nen\nsit Filius, non tamen est à\nPatre Filióque divísus.\n\nFERIA QUINTA.\n\nCelebratur festum Corporis\nChristi, cujus Officium editum\nlest a sancto Thoma Aquinate.",
+ "chars": 1744,
+ "word_count": 279,
+ "mean_conf": 88.01,
+ "weak_pct": 10.04,
+ "weak_words": [
+  [
+   12.8,
+   "vero,"
+  ],
+  [
+   25.7,
+   "nonj|"
+  ],
+  [
+   38.7,
+   "Spiritum"
+  ],
+  [
+   49.8,
+   " consubstantiálem,"
+  ],
+  [
+   29.0,
+   "coczetérnum"
+  ],
+  [
+   60.6,
+   "quae"
+  ],
+  [
+   41.3,
+   "Jerasólymus,"
+  ],
+  [
+   55.6,
+   "Judzeze,"
+  ],
+  [
+   60.5,
+   "praeter"
+  ],
+  [
+   64.2,
+   "planctum"
+  ],
+  [
+   0.0,
+   "per-."
+  ],
+  [
+   63.4,
+   "Samá-"
+  ],
+  [
+   69.6,
+   "que"
+  ],
+  [
+   59.5,
+   "SS."
+  ],
+  [
+   0.0,
+   "UU"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   0.0,
+   "P—"
+  ],
+  [
+   57.0,
+   "ritus"
+  ],
+  [
+   57.0,
+   " immundos,"
+  ],
+  [
+   45.7,
+   "exíbant,."
+  ],
+  [
+   57.0,
+   "tàte."
+  ],
+  [
+   46.9,
+   "quaerat."
+  ],
+  [
+   63.9,
+   "nx."
+  ],
+  [
+   65.8,
+   "opí-"
+  ],
+  [
+   48.5,
+   "instituit"
+  ],
+  [
+   44.0,
+   ":"
+  ],
+  [
+   54.0,
+   "est"
+  ],
+  [
+   41.4,
+   "———"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.55
+}

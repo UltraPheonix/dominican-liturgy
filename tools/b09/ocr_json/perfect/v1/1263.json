@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1263,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "DIE XXIV. MAII. P. M. V. Al\n\n—MÓÓ je . . ^\n\nAd Nunc dimittis Ana. Sub\ntuum praesídium confugimus\nsancta Dei Génitrix : nostras\ndeprecatiónes ne despícias in\nnecessitátibus, sed a periculis\ncunctis libera nos semper Virgo\npenedícta, alleluia.\n\nAD MATUTINUM.\n\nInvitatorium. Sancta María\nDei Génitrix Virgo, * Inter-\n\ncéde pro nobis, alleluia.\n\nHymnus Sæpe dum Christi.,\nut in j. Vesperis.\n\nIN NOCTURNO.\n\nAna. Benedícta tu in muliéribus, et benedictus fructus\nventris tui, alleluia. Psalmus\nDómine Dóminus noster. cum\nceteris duobus ut in j. Nocturno Festorum B. Maria V.,\n\nag. 2*.\n\nAna. Sicut myrrha elécta\nodórem dedisti suavitátis sancta Dei Génitrix, alleláia.\n\nAna. Ante torum hujus Virginis frequentáte nobis dulcia\ncantica drámatis, alleluia.\n\nY. Sancta Dei  Génitrix\nVirgo semper María, alleluia.\nKR. Intercéde pro nobis ad Dóminum Deum nostrum, alleluia.\n\n* Si hoc festum in Dominicza.\naut in Feria secunda aut in\nl'eria quinta celebrari contigerit, ante primam Lectionem\ndetur Benedictio Alma Virgo\nvirginum intercédat pro nobis\nad Dóminum. N. Amen.\n\n* In Feria tertia aut in Feria\nsexta, Benedictio Ab hoste\nmaligno erípiat nos Dei Génitrix Virgo. fy. Amen.\n\n1 In Feria quarta aut in\nSabbato, Benedictio Oret voce\nPia pro nobis Virgo María.\nN. Amen.\n\nDe libro Proverbiórum.\n\nLectio j. Cap. 8\n\nGO Sapiéntia hábito in con-\n\nsilio, et eruditis intérsum\ncogitatiónibus. Timor Dómini\nodit malum : arrogántiam, et\nsupérbiam, et viam pravam, et\nos bilingue detéstor. Meum est\nconsilium, et æquitas, mea est\nprudéntia, mea est fortitudo.\nPer me reges regnant, et legum conditóres justa decérnunt. Per me principes imperant, et poténtes decérnunt\njustitiam. Ego diligéntes me\ndiligo : et qui mane vígilant\nad me, invénient me.\n\nK. j. Stirps Jesse virgam produxit, vírgaque florem : * Et\nsuper hunc florem requiéscit\nSpiritus almus, alleluia. Y. Virgo Dei Génitrix virga est, flos\nFilius ejus, — Et super hunc\nflorem.\n\n* In Dominica, in Feria secunda, aut in Feria quinta,\nBenedictioSancta Dei Génitrix\nsit nobis auxiliátrix. N. Amen.\n\n« In Feria tertia, aut in Feria\nsexta, Benedictio Jesus Maríæ\nFilius sit nobis clemens et propítius. E. Amen.\n\n« [n Feria quarta aut in Sabbato, Benedictio In omni tribulatióne et angustia subvéniat nobis pia Virgo Maria.\nHN. Amen. \"\n\nSermo sancti Bernárdi\nAbbátis. .\n(Ex Sermone de 12 Stellis.)\nLectio ij.\nEHEMENTER quidem nobis, dilectíssimi, vir unus\net mulier una nocuére : sed\ngrátias Deo, per unum nihilóminus virum et mulierem\nunam ómnia restaurántur, nec\nsine magno fénore gratiárum.",
+ "chars": 2525,
+ "word_count": 425,
+ "mean_conf": 90.59,
+ "weak_pct": 6.12,
+ "weak_words": [
+  [
+   32.9,
+   "—MÓÓ"
+  ],
+  [
+   17.3,
+   "je"
+  ],
+  [
+   29.6,
+   "^"
+  ],
+  [
+   46.6,
+   "tuum"
+  ],
+  [
+   46.6,
+   "praesídium"
+  ],
+  [
+   59.2,
+   "confügimus"
+  ],
+  [
+   7.4,
+   "alleluia."
+  ],
+  [
+   61.5,
+   "benedictus"
+  ],
+  [
+   58.3,
+   "Maria"
+  ],
+  [
+   24.3,
+   "Ana."
+  ],
+  [
+   46.1,
+   "dedisti"
+  ],
+  [
+   33.2,
+   "alleláia."
+  ],
+  [
+   47.1,
+   "Aha."
+  ],
+  [
+   56.9,
+   "KR."
+  ],
+  [
+   28.9,
+   "Dominicza."
+  ],
+  [
+   65.0,
+   "N."
+  ],
+  [
+   68.3,
+   "*"
+  ],
+  [
+   11.8,
+   "bilingue"
+  ],
+  [
+   0.0,
+   "principes"
+  ],
+  [
+   68.7,
+   "impe-"
+  ],
+  [
+   67.7,
+   "K."
+  ],
+  [
+   67.7,
+   "j."
+  ],
+  [
+   48.9,
+   "N."
+  ],
+  [
+   52.8,
+   "HN."
+  ],
+  [
+   51.3,
+   "\""
+  ],
+  [
+   30.8,
+   "mulier"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 202,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "116 SABBATO AL\n\nEt eduxit pópulum suum in\nexsultatióne, * et eléctos suos\nin lætítia. A A\n\nEt dedit illis regiónes géntium : * et labóres populórum\npossedérunt : .\n\nUt custódiant justificatiónes\nejus, * et legem ejus requirant.\nAna. Bénedic ánima mea Dómino.\n\nPsalmus 105.\n\nCorm Dómino quóniam bonus : * quóniam\nin sæculum misericórdia ejus.\n\nQuis loquétur poténtias Dómini, * auditas fáciet omnes\nlaudes ejus ?\n\nBeáti, qui custódiunt judicium, * et fáciunt justítiam in\nomni témpore.\n\nMeménto nostri Dómine in\nbeneplácito pópuli tui : * vísita\nnos in salutári tuo :\n\nAd vidéndum in bonitáte electórum tuórum, £ad lætándum\nin lætítia gentis tuae : * ut laudéris cum hereditáte tua.\n\nPeccávimus cum pátribus nostris : * injuste égimus, iniquitátem fécimus.\n\nPatres nostri in /Egypto non\nintellexérunt mirabilia tua : *\nnon fuérunt mémores multitudinis misericórdiæ tuæ.\n\n. Et irritavérunt ascendéntes\nin mare, * Mare rubrum.\n\nEt salvávit eos propter nomen suum : * ut notam fáceret\npoténtiam suam.\n\nEt incrépuit Mare rubrum, et\nexsiccátum est : * et deduxitl\ncos in abyssis sicut in de-|\nsérto.\n\nEt salvávit eos de manu\nodiéntium : * et redémit eos|\nde manu inimíci.\n\nEt opéruit aqua tribulántes\n\n) MATUTINUM.\n\n*\n1| eos : * unus ex eis non remán.\nj| sit.\n\nEt credidérunt verbis ejus :\n\net laudavérunt laudem ejus,\n\n. Cito fecérunt, obliti sunt Óperum ejus : * et non sustinué.\n\nrunt consilium ejus.\n\nEt concupiérunt concupiscén.\n\ntiam in desérto : * et tentaye.\nrunt Deum in inaquóso.\n\nEt dedit eis petitiónem ipso.\nrum : * et misit saturitátem in\nánimas eórum.\n\nEt irritavérunt Móysen in ca.\nstris, * Aaron sanctum Dómi.\nni.\n\nApérta est terra, et deglutivit\nDathan : * et opéruit super\ncongregatiónem Abíron.\n\nEt exársit ignis in synagóga\neórum : * flamma combissit\npeccatóres.\n\nEt fecérunt vítulum in Horeb : * et adoravérunt sculptile.\n\nEt mutavérunt glóriam suam * in similitudinem vituli\ncomedéntis foenum.\n\nOblíti sunt Deum, qui salvávit eos, * qui fecit magnália\nin ægypto, mirabilia in terra\nCham : * terribília in Mari\nrubro.\n\nEt dixit ut dispérderet eos : *\nSi non Móyses eléctus ejus stetísset in confractióne in conspéctu ejus : \"\n\nUt avérteret iram ejus ne dispérderet eos:* et pro níhilo habuérunt terram desiderábilem:\n\nNon credidérunt verbo ejus,\net murmuravérunt in tabernáculis suis : * non exaudiérunt\nvocem Dómini.\n\nEt elevávit manum suam super eos : * ut prostérneret cos\nin desérto :\n\nEt ut dejiceret semen eóim",
+ "chars": 2432,
+ "word_count": 434,
+ "mean_conf": 89.47,
+ "weak_pct": 7.14,
+ "weak_words": [
+  [
+   55.4,
+   "AL"
+  ],
+  [
+   63.5,
+   "lzetítia."
+  ],
+  [
+   7.7,
+   "A"
+  ],
+  [
+   62.7,
+   "A"
+  ],
+  [
+   49.3,
+   "."
+  ],
+  [
+   31.1,
+   "Corm"
+  ],
+  [
+   65.0,
+   "seeculum"
+  ],
+  [
+   46.0,
+   "Beáti,"
+  ],
+  [
+   67.6,
+   ":"
+  ],
+  [
+   67.6,
+   "*"
+  ],
+  [
+   63.2,
+   "/Egypto"
+  ],
+  [
+   65.5,
+   "Et"
+  ],
+  [
+   37.6,
+   "dedüxitl"
+  ],
+  [
+   58.6,
+   "inimíci."
+  ],
+  [
+   49.3,
+   "———"
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   33.1,
+   "j|"
+  ],
+  [
+   46.4,
+   ":"
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   60.4,
+   "obliti"
+  ],
+  [
+   56.0,
+   "||"
+  ],
+  [
+   64.4,
+   "|"
+  ],
+  [
+   0.0,
+   "tentaye."
+  ],
+  [
+   39.1,
+   "inaquóso."
+  ],
+  [
+   50.7,
+   "ca."
+  ],
+  [
+   46.4,
+   "exársit"
+  ],
+  [
+   48.4,
+   "combissit"
+  ],
+  [
+   44.8,
+   "scül-"
+  ],
+  [
+   41.8,
+   "mirabilia"
+  ],
+  [
+   29.9,
+   "\""
+  ],
+  [
+   2.9,
+   "eóim"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

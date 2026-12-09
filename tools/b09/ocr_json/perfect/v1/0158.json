@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 158,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "72 FERIA TUERTI.Y\n\n—\n\nVivens vivens ipse confitébitur tibi, sicut et ego hódie : *,\npater filiis notam fáciet veritatcm tuam.\n\nDómine salvum me fac, * et\npsalmos nostros cantábimus\ncunctis diébus vitae nostrae in\ndomo Dómini.\n\nAna. Cunctis diébus vitæ nostræ salvos nos fac Dómine.\n\nPsalmus 148.\n\nLaudate Dóminum de calis : * laudáte eum in excélsis.\n\nLaudáte eum omnes Angeli\nejus : * laudáte eum omnes virtutes ejus.\n\nLaudáte eum sol, et luna : *\nlaudáte eum omnes stellæ, et\nlumen.\n\nLaudáte eum cæli cælórum : *\net aquæ omnes, qua super cælos sunt, laudent nomen Dómini.\n\nQuia ipse dixit, et factasunt :*\nipse mandávit, et creáta sunt.\n\nStátuit ea in ætérnum, et in\nsaeculum saeculi : * praecéptum\npósuit, et non praeteríbit.\n\nLaudáte Dóminum de terra, *\ndracónes, et omnes abyssi.\n\nIgnis, grando, nix, glácies,\nspiritus procellárum : * que\nfáciunt verbum ejus :\n\nMontes, et omnes colles : *\nligna fructifera, et omnes cedri.\n\nBéstiæ, et univérsa pécora : *\nserpéntes, et vólucres pennátæ:\n\nReges terræ, et omnes pópu-\n\nli : * príncipes, et omnes judi-\n\nces terræ.\n\n'Juvenes, et vírgines : senes\n\ncum junióribus laudent nomen\n\nDómini : * quia exaltátum est\n\nnomen ejus solíus.\n\nConféssio ejus super cœlum,\nAD LAUDES. ———\n\net terram ; * et exaltávit cornu\npópuli sui.\n\nHymnus Ómnibus sanctis\nejus : * filiis Israel, pópulo appropinquánti sibi.\n\nHic non dicitur Glória Patri,\n\nPsalmus 149.\n\nCantate Dómino cánticum\nnovum : * laus ejus in ecclésia sanctórum.\n\nLætétur Israel in eo qui fecit\neum : * et filii Sion exsultent in\nrege suo.\n\nLaudent nomen ejus in choro : * in tympano, et psaltério\npsallant ei :\n\nQuia beneplácitum est Dómino in pópulo suo : * et exaltábit mansuétos in salutem.\n\nExsultábunt sancti in glória : * lætabuntur in cubilibus\nsuis.\n\nExaltatiónes Dei in gutture\neórum : * et gládii ancipitesin\nmánibus eórum :\n\nAd faciéóndam vindíctam in\nnatiónibus : * increpatiónes in\npópulis.\n\nAd alligándos reges eórum\nin compédibus : * et nóbiles\neórum in mánicis férreis.\n\nUt fáciant in eis judícium\nconscríptum : * glória hæc est\nómnibus sanctis ejus. ;\n\nHic non dicitur Glória Patri.\n\nPsalmus r 50.\n\nIusns Dóminum in sanctis ejus : * laudáte eum m\nfirmaménto virtutis ejus.\n\nLaudáte eum in virtutibus\nejus : *laudáte eum secundum\nmultitudinem ^ magnitudinis\nejus.\n\nLaudáte eum in sono tuba :*\nlaudáte eum in psaltério, et\ncithara.\n\n—M",
+ "chars": 2347,
+ "word_count": 414,
+ "mean_conf": 89.59,
+ "weak_pct": 7.0,
+ "weak_words": [
+  [
+   28.9,
+   "TUERTI.Y"
+  ],
+  [
+   67.0,
+   "—"
+  ],
+  [
+   64.2,
+   "ca-"
+  ],
+  [
+   48.1,
+   "czelórum"
+  ],
+  [
+   50.1,
+   "qua"
+  ],
+  [
+   40.4,
+   "Quia"
+  ],
+  [
+   51.1,
+   "saeculum"
+  ],
+  [
+   17.9,
+   "saeculi"
+  ],
+  [
+   68.5,
+   "praecéptum"
+  ],
+  [
+   22.9,
+   "praeteríbit."
+  ],
+  [
+   43.8,
+   "que"
+  ],
+  [
+   61.0,
+   ":"
+  ],
+  [
+   61.0,
+   "*"
+  ],
+  [
+   67.8,
+   "tee:"
+  ],
+  [
+   49.2,
+   "'Jüvenes,"
+  ],
+  [
+   3.1,
+   "ccelum,"
+  ],
+  [
+   0.0,
+   "———"
+  ],
+  [
+   36.3,
+   "Ómnibus"
+  ],
+  [
+   55.4,
+   "filiis"
+  ],
+  [
+   57.5,
+   "149."
+  ],
+  [
+   51.6,
+   "lzetabüntur"
+  ],
+  [
+   45.7,
+   "faciéóndam"
+  ],
+  [
+   0.0,
+   "Iusns"
+  ],
+  [
+   64.3,
+   "laudáte"
+  ],
+  [
+   56.3,
+   "virtütis"
+  ],
+  [
+   53.6,
+   "*laudáte"
+  ],
+  [
+   56.7,
+   "tuba"
+  ],
+  [
+   43.4,
+   "cithara."
+  ],
+  [
+   31.2,
+   "—M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

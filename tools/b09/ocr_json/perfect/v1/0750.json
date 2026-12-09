@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 750,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "664 FERIA VI. POST 1\n\nExsultábit cor meum in salutàri tuo : * cantabo Dómino\nqui bona tribuit mihi : * et\npsallam nómini Dómini altissimi.\n\nAna. Usquequo exaltábitur\ninimícus meus super me? réspice, et exáudi me Dómine Deus\nmeus.\n\nPsalmus ki\n\nI: te Dómine sperávi, non\n\nconfundar in ;etérnum : *\nin justitia tua libera me.\n\nInclína ad me aurem tuam, *\naccélera ut éruas me.\n\nEsto mihi in Deum protectórem : é et in domum refugii, *\nut salvum me fácias,\n\nQuóniam fortitudo mea, et\nrefugium meum es tu : * et\npropter nomen tuum deduces\nme, et enutries me.\n\nEduces me de láqueo hoc,\nquem abscondérunt mihi : *\nquóniam tu es  protéctor\nmeus,\n\nln manus tuas comméndo\nspiritum meum : * redemísti\nme Dómine Deus veritátis.\n\nOdisti observántes  vanitàtes, * supervácue.\n\nEgo autem in Dómino sperávi : * exsultábo, et lætábor\nin misericórdia tua.\n\nQuóniam respexísti humilitátem meam, * salvásti de ne-\ncessitátibus ánimam meam.\n\nNec conclusísti me in mánibus inimici : * statuísti in loco\nspatióso pedes meos.\nMiserére mei Dómine quó-|\nniam tríbulor : * conturbátus\nest in ira óculus meus, ánima |.\nmea, et venter meus :\nQuóniam defécit in dolóre\nvita mea : * et anni mei in\ngemitibus,\n——————.\nDOM. IN PASSIONE,\n\n—ÓÁ\n.| Infirmáta est in paupertáte\nvirtus mea : * et ossa thea\n.| conturbáta sunt.\n\nSuper omnes inimícos meg,\nfactus sum oppróbrium et vj.\ncinis meis valde : * et timor\n\nnotis meis,\nQui vidébant me, foras fug.\nrunt a me : * oblivióni datus\n\nsum, tamquam  mórtuus a\n\ncorde.\n\nFactus sum tamquam vas\npérditum : * quóniam audivi\nvituperatiónem multórum com.\nmorántium in circuitu :\n\nIn eo dum convenirent simul\nadvérsum me, * accipere ánimam méam consiliáti sunt,\n\nEgo autem in te sperávi Dómine ; * dixi : Deus meus es\ntu : in manibus tuis sortes\nmere.\n\nEripe me de manu inimicórum meórum, * et a persequéntibus me.\n\nDIlustra fáciem tuam super\nservum tuum, £ salvum me fac\nin misericórdia tua : * Dómine\nnon confundar, quóniam invocávi te.\n\nErubéscant ímpii, et deducántur in inférnum : * muta\nhant lábia dolósa.\n\nQuæ loquuntur advérsus justum iniquitátem, * in supéerbia, et in abusióne.\n\nQuam magna multitudo dulcédinis tuæ Dómine, * quam\nabscondiísti timéntibus te! :\n\nPerfecísti eis, qui sperant in\nte, * in conspéctu filiórum hóminum.\n\nAbscóndes eos in abscóndito\nfaciéi tuæ * à conturbatióne\nhóminum.\n\nPróteges eos in tabernáculo\n\ntuo * a contradictióne linguárum,\nM -—",
+ "chars": 2377,
+ "word_count": 438,
+ "mean_conf": 87.27,
+ "weak_pct": 9.59,
+ "weak_words": [
+  [
+   69.0,
+   "1"
+  ],
+  [
+   54.9,
+   "tàri"
+  ],
+  [
+   46.0,
+   "€"
+  ],
+  [
+   68.9,
+   "cantabo"
+  ],
+  [
+   42.7,
+   "Ana."
+  ],
+  [
+   48.4,
+   "ki"
+  ],
+  [
+   25.6,
+   ";etérnum"
+  ],
+  [
+   55.4,
+   "libera"
+  ],
+  [
+   14.0,
+   "é"
+  ],
+  [
+   39.1,
+   "fácias,"
+  ],
+  [
+   52.5,
+   "abscondérunt"
+  ],
+  [
+   64.1,
+   "es"
+  ],
+  [
+   12.5,
+   "spiritum"
+  ],
+  [
+   48.5,
+   "Odisti"
+  ],
+  [
+   48.5,
+   "observántes"
+  ],
+  [
+   46.8,
+   " vanità-"
+  ],
+  [
+   13.7,
+   "ánimam"
+  ],
+  [
+   20.0,
+   "máni-"
+  ],
+  [
+   64.7,
+   "meos."
+  ],
+  [
+   36.8,
+   "——————."
+  ],
+  [
+   57.8,
+   "PASSIONE,"
+  ],
+  [
+   14.5,
+   "—ÓÁ"
+  ],
+  [
+   40.6,
+   "thea"
+  ],
+  [
+   42.7,
+   ".|"
+  ],
+  [
+   15.6,
+   "meg,"
+  ],
+  [
+   49.1,
+   "|"
+  ],
+  [
+   68.0,
+   "vj."
+  ],
+  [
+   13.4,
+   "|"
+  ],
+  [
+   13.4,
+   "notis"
+  ],
+  [
+   0.0,
+   "fug."
+  ],
+  [
+   34.4,
+   "audivi"
+  ],
+  [
+   11.8,
+   "manibus"
+  ],
+  [
+   44.4,
+   "DIlüstra"
+  ],
+  [
+   25.4,
+   "£"
+  ],
+  [
+   29.3,
+   "cávi"
+  ],
+  [
+   29.2,
+   "supéer-"
+  ],
+  [
+   30.1,
+   "abscondiísti"
+  ],
+  [
+   69.3,
+   "te!"
+  ],
+  [
+   48.9,
+   ":"
+  ],
+  [
+   63.3,
+   "à"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

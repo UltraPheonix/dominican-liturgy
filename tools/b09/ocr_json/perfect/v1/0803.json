@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 803,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "T7770 0\nDIE X. DEC. IN TRANSL. ALMAE\n\nMens\nmanifestissime asserebátur, ,\naugére, honestáre, et cultum |:\njam institutum omni ope pro- |i\n'movére, amplificáre, sive ero- |:\ngátis Indulgéntiis, sive facul- |:\ntáte tributa civitátibus, provinciis regnisque, ut Deíparam sub ||\ntitulo immaculátae Conceptiónis Patrónam sibi deligerent,\nàive comprobátis sodalitátibus, |.\ncongregatiónibus, — religiosísue familiis ad immaculátæ\nConceptiónis honórem institutis, sive láudibus eórum pietáti\ndelátis, qui monastéria, xenodochía, altária, templa sub immaculáti Concéptus título eréxerint, aut sacraménti religióne\ninterpósita immaculátam Deipare Conceptiónem strénue\npropugnáre spopónderint.\n\nDIE X. DECEMBRIS.\nIN TRANSLATIONE\nALM.E DOMUS LAURETAN.E\nV. MARLE VIRG.\nTOTUM DUPLEX.\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Domum\ntuam Dómine decet sanctitudoin longitudinem diérum. Psal-.\nmus Laudáte pueri. cum ceteris, pag. 145.\n\nCapitulum, Eccli. 24.\nI» ómnibus réquiem quaesívi,\n\net in hereditáte Dómini morábor. Tunc præcépit, et dixit\nmihi Creátor ómnium : et qui\ncreávit me requiévit in tabernáculo meo.\n\nE. Felix namque es Sacra\nVirgo María, et omni laude\ndignissima : * Quia ex te ortus\nest Sol justitiae Christus Deus\nnoster. y. Ora pro pópulo,\n\niarerveni pro clero, intercéde\n\npro devóto femíneo sexu\nsentiant omnes tuum juvámen,\nquicumque  célebrant tuam\nSolemnitátem. — Quia, Glória.\nChristus Deus noster.\n\nHymnus Ave maris stella.,\npag. 703.\n\ny. Domum tuam Dómine dccet sanctitudo. Er. In longitudinem diérum.\n\nAd Magnificat Ana. Sanctificávit Dóminus tabernáculum\nsuum ; hæc est domus Dómini,\nin qua invocétur nomen ejus,\nde quo scriptum est : Erit\nnomen meum ibi, dicit Dóminus, Oratio.\nDs qui beátæ Mariæ Vir-\n\nginis Domum per incarnáti\n\nVerbi mystérium misericórditer consecrásti, eámque in simu\n\nEcclesiæ tuæ mirabiliter collocásti : concéde ut segregáti a\n\ntabernáculis peccatórum, digni\nefficiamur habitatóres domus\n\nsanctæ tuæ. Per eumdem.\n\n* Hodie in utrisque Vesperis\net Laudibus omittitur Memoria\nde Octava Immaculatae Conceptionis,\n\nAD UTRUMQUE\nCOMPLETORIUM.\n\nSuper Psalmos Ana. Virgo\nMaria. et duæ ultimze Strophe\nHymni María Mater grátiæ.\net Glória tibi Dómine. (qui\ndicantur etiam ad Primam,\nTertiam, Sextam et Nonam)\nut in Conceptione immaculata\nB. M. V., pag. 703. Et pag. 704-\n\nAd Nunc dimittis Àna. Sub\n\ntuum prasídium confugimus\nsancta Dei Génitrix : nostras\ndeprecatiónes ne despicias in\n.| necessitátibus : sed a periculis\ncunctis libera nos semper Vir-\n.| go benedicta.",
+ "chars": 2488,
+ "word_count": 393,
+ "mean_conf": 86.44,
+ "weak_pct": 11.96,
+ "weak_words": [
+  [
+   50.0,
+   "T7770"
+  ],
+  [
+   50.3,
+   "0"
+  ],
+  [
+   52.3,
+   "ALMAE"
+  ],
+  [
+   38.6,
+   "Mens"
+  ],
+  [
+   0.0,
+   "manifestissime"
+  ],
+  [
+   44.1,
+   "asserebátur,"
+  ],
+  [
+   45.3,
+   "|:"
+  ],
+  [
+   69.2,
+   "pro-"
+  ],
+  [
+   69.2,
+   "|i"
+  ],
+  [
+   33.8,
+   "|'movére,"
+  ],
+  [
+   32.4,
+   "tributa"
+  ],
+  [
+   66.9,
+   "|"
+  ],
+  [
+   13.6,
+   "àive"
+  ],
+  [
+   43.0,
+   "—"
+  ],
+  [
+   50.8,
+   "religiosís-"
+  ],
+  [
+   51.8,
+   "immaculátze"
+  ],
+  [
+   46.7,
+   "delátis,"
+  ],
+  [
+   68.3,
+   "Dei-"
+  ],
+  [
+   69.8,
+   "Ana."
+  ],
+  [
+   59.1,
+   "sanctitüdo-"
+  ],
+  [
+   42.8,
+   "Psal-."
+  ],
+  [
+   6.5,
+   "I»"
+  ],
+  [
+   51.4,
+   "quaesívi,"
+  ],
+  [
+   52.3,
+   "náculo"
+  ],
+  [
+   10.1,
+   "dignissima"
+  ],
+  [
+   69.4,
+   "justitiae"
+  ],
+  [
+   0.0,
+   "iarerveni"
+  ],
+  [
+   49.1,
+   ";"
+  ],
+  [
+   5.1,
+   "sentiant"
+  ],
+  [
+   42.1,
+   "quicümque"
+  ],
+  [
+   32.1,
+   " célebrant"
+  ],
+  [
+   69.4,
+   "dc-"
+  ],
+  [
+   23.7,
+   "Er."
+  ],
+  [
+   27.0,
+   "Ds"
+  ],
+  [
+   7.8,
+   "|"
+  ],
+  [
+   7.8,
+   "efficiamur"
+  ],
+  [
+   60.0,
+   "ultimze"
+  ],
+  [
+   23.2,
+   "Strophe"
+  ],
+  [
+   55.6,
+   "grátiz."
+  ],
+  [
+   47.9,
+   "(qui"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

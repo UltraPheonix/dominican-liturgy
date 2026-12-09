@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1003,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "piE XVII. FEBR. SS. SEPTEM FUNI\n\nHymnus.\nip Patres vitam péragunt|\nin umbra, x d .\nLilia ut septem nivei decóris,\nVirgini excélsae bene grata,\nPetro\nVisa nitére.\nJamQuE divina rapiénte\nflamma,\nCursitant urbes, loca quoque\nobérrant,\nSi queant cunctis ánimis dolóres\nFígere Matris.\nHiNC valent iras domuisse\ncazecas,\nNéscia et pacis fera corda jungunt,\nErigunt maestos, révocant nocéntes\nDicta piórum.\nATsuos Virgo comitáta Servos\nEvehit tandemsuperas ad oras:\nGémmeis sertis décorat per\navum\nOmne beátos.\nEiA nunc coetus gémitum\nprecántis\nAudiant,duros vídeantlabóres,\nSemper et nostris fáveant benigno\nLumine votis.\nSir decus Patri, genitaeque\nProli,\nEt tibicompar utriusque Virtus\nSpiritus semper, Deus unus,\nomni\nTémporis evo. Amen.\n\" Antiphonæ et Psalmi trium\nNocturnorum de Communi\nunius Confessoris, pag. 68*. et\nsequentibus; cetera ut infra.\nIN J. NOCTURNO.\nY. Lætámini in Dómino, et\nexsultáte justi. ky. Et gloriámini omnes recti corde.\n\n—\n\n* Ante Cineres, dicantur Lectiones de Scriptura currente.\n\n* Post Cineres vero, dicantur\nLectiones sequentes :\n\nDe Epístola beáti Pauli\nApóstoli ad Romános.\n\nLectio j. Cap. 8.\n\n[usus quod non sunt\ncondignae passiónes hujus\ntémporis ad futuram glóriam,\nquæ revelábitur in nobis. Nam\nexspectátio creaturæ, revelatiónem filiórum Dei exspéctat.\nVanitáti enim creatura subjécta est non volens, sed propter euni, qui subjécit eam in\nspe : quia et ipsa creatura\nliberábitur a servitute corruptiónis in libertátem glóriæ\nfiliórum Dei.\n\nK. j. Euge serve bone et\nfidélis, quia in pauca fuísti\nfidélis, supra multa te constítuam : * Intra in gáudium\ndómini tui. Y. Dómine quinque talénta tradidísti mihi,\necce ália quinque superlucrátus sum. — Intra in gáudium\ndómini tui.\n\nLectio ij.\n\nCIMUS enim quod omnis\n\ncreatura ingemíscit et párturit usque adhuc. Non solum\nautem illa, sed et nos ipsi primítias spiritus habéntes : et\nipsi intra nos gémimus adoptiónem filiórum Dei exspectántes, redemptiónem córporis nostri. Spe enim salvi facti\nsumus. Spes autem, quæ vidétur, non est spes : nam quod\nvidet quis, quid sperat? Si autem quod non vidémus sperámus : per patiéntiam exspectámus.",
+ "chars": 2119,
+ "word_count": 352,
+ "mean_conf": 89.84,
+ "weak_pct": 6.82,
+ "weak_words": [
+  [
+   57.3,
+   "XVII."
+  ],
+  [
+   24.4,
+   "FUNI"
+  ],
+  [
+   64.6,
+   "péragunt|"
+  ],
+  [
+   63.4,
+   "x"
+  ],
+  [
+   67.2,
+   "nivei"
+  ],
+  [
+   5.8,
+   "excélsae"
+  ],
+  [
+   34.4,
+   "JamQuE"
+  ],
+  [
+   12.2,
+   "divina"
+  ],
+  [
+   63.8,
+   "Cürsitant"
+  ],
+  [
+   28.9,
+   "domuisse"
+  ],
+  [
+   39.1,
+   "cazecas,"
+  ],
+  [
+   38.0,
+   "maestos,"
+  ],
+  [
+   65.1,
+   "EiA"
+  ],
+  [
+   17.3,
+   "coetus"
+  ],
+  [
+   33.4,
+   "genitaeque"
+  ],
+  [
+   37.9,
+   "Amen."
+  ],
+  [
+   47.2,
+   "\""
+  ],
+  [
+   69.6,
+   "Nocturnorum"
+  ],
+  [
+   67.7,
+   "ky."
+  ],
+  [
+   22.8,
+   "[usus"
+  ],
+  [
+   25.2,
+   "condignae"
+  ],
+  [
+   65.3,
+   "quze"
+  ],
+  [
+   0.0,
+   "creatura"
+  ],
+  [
+   43.7,
+   "quae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.93
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 276,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "104 — DOMINICA INFRA OCTAV\n\nEj. vj. Accépit Jesus cálicem,\npostquam cenávit, dicens : Hic\ncalix novum testaméntum est\nin meo sánguine :* Hoc fácite\nin mean commemoratiónem.\nXY. Memória memor ero, et tabéscet in me ánima mea. —\nHoc fácite. Glória. Hoc fácite.\n\nIN IIL NOCTURNO.\n\nAntiphonæ, Psalmi et Y. ex\ntertio NocturnoFesti, pag. 182.\n\nLéctio sancti Evangélii\nsecundum Lucam.\nLectio vij. Cap. 14.\n\nN illo témpore : Dixit Jesus\n\nPharisæis parábolam hanc :\nHomo quidam fecit cenam magnam, et vocávit multos. Et\nréliqua,\n\nHomilia sancti Gregórii Papae.\n(Hom. 36. in Evang.)\nOC distáre, fratres caríssimi, inter delícias córpofis et cordis solet : quod corporáles deliciae, cum non habéntur, grave in se desidérium\naccéndunt : cum vero hábitæ\neduntur, comedéntem prótinus\nin fastidium per satietátem\nvertunt. At contra spiritáles\ndelíciæ, cum non habéntur, in\nfastidio sunt : cum vero habéntur, in desidério : tantóque a\ncomedénte ámplius esurmintur,\nquanto et ab esuriénte amplius\ncomeduuntur. In illis appetitus\nplacet, experiéntia dísplicet\nin istis appetítus vilis est, et\nexperiéntia magis placet.\n\nEK. vij. Qui manducat meam\ncarnem, et bibit meum sánguinem, * In me manet, et ego in\neo. Y. Non est ália nátio tam\ngrandis, quæ hábeat deos ap-\n/ANML CORPORIS cun, —\n\npropinquántes sibi, sicut Deus\nnoster adest nobis. — In me\nmanet, et ego in eo.\nLectio viij.\nAj SENT enim spiritáles deli.\ncize desidérium in mente,\ndum sátiant : quia quanto niais eárum sapor percipitur, eo\namplius cognóscitur quod avidius amétur : et idcirco non\nhábitæ amàri non possunt,quia\neárum sapor ignorátur. Quis\nenim amáre váleat quod ignórat? Proinde Psalmista nos\nádmonet dicens : Gustáte, et\nvidéte quóniam suávis est Dóminus. Acsi apérte dicat :Suavitátem ejus non cognóscitis,\n5i hanc mínime gustátis : sed\ncibum vitæ ex paláto cordis\ntángite; ut probàántes ejus dul-\n cédinem, amáre valeátis.\n R.viij Misit me vivens Pater, et ego vivo propter Patrem : * Et qui manducat me,\nvivet propter me. X. Cibávit\neum Dóminus pane vite, el\nintelléctus. — Et qui mandi\ncat me, vivet propter me.\n\nLectio ix. M\nAS autem homo delicias\nl tunc amisit, cum in para--\ndíso peccávit : extra éxiit, cum\nos a cibo ætérnæ dulcédinis\nclausit, Unde nos quoque nati\nin hujus peregrinatiónis arum.\nna, huc fastidiósi jam vénimus\nnescímus, quid desideráre debeámus : tantóque se ámplus\nfastidii nostri morbus exagR\"\nrat, quanto se magis 3 ,\nillus dulcédinis ánimus elóngat. Eteo jam intérnas adis\nnon áppetit, quo eas comte\ndiu longéque dissuévit. Fa v\ndio ergo nostro tabéscimu» ó\nlonga inédize peste fatigamurpni aude",
+ "chars": 2578,
+ "word_count": 439,
+ "mean_conf": 86.12,
+ "weak_pct": 11.85,
+ "weak_words": [
+  [
+   58.6,
+   "104"
+  ],
+  [
+   68.3,
+   "Ej."
+  ],
+  [
+   44.9,
+   "mea."
+  ],
+  [
+   54.4,
+   "réliqua,"
+  ],
+  [
+   3.6,
+   "Papae."
+  ],
+  [
+   66.7,
+   "delícize,"
+  ],
+  [
+   22.0,
+   "fastidio"
+  ],
+  [
+   26.6,
+   "esurmintur,"
+  ],
+  [
+   0.5,
+   "amplius"
+  ],
+  [
+   60.9,
+   "comeduüntur."
+  ],
+  [
+   38.9,
+   "EK."
+  ],
+  [
+   21.6,
+   "/ANML"
+  ],
+  [
+   27.1,
+   "cun,"
+  ],
+  [
+   57.1,
+   "Deus"
+  ],
+  [
+   0.0,
+   "Aj"
+  ],
+  [
+   0.0,
+   "SENT"
+  ],
+  [
+   59.1,
+   "deli."
+  ],
+  [
+   2.2,
+   "nia-"
+  ],
+  [
+   19.0,
+   "percipitur,"
+  ],
+  [
+   51.9,
+   "amplius"
+  ],
+  [
+   15.6,
+   "amàri"
+  ],
+  [
+   22.9,
+   "eárum"
+  ],
+  [
+   2.4,
+   "Proinde"
+  ],
+  [
+   18.5,
+   "Psalmista"
+  ],
+  [
+   58.1,
+   "suávis"
+  ],
+  [
+   48.3,
+   ":Sua-"
+  ],
+  [
+   49.9,
+   "probàántes"
+  ],
+  [
+   45.6,
+   " cédinem,"
+  ],
+  [
+   65.9,
+   "valeátis."
+  ],
+  [
+   46.5,
+   " R.viij"
+  ],
+  [
+   68.2,
+   "Pa-"
+  ],
+  [
+   52.0,
+   "Cibávit"
+  ],
+  [
+   47.5,
+   "vite,"
+  ],
+  [
+   58.4,
+   "para--"
+  ],
+  [
+   66.1,
+   "nati"
+  ],
+  [
+   32.3,
+   "peregrinatiónis"
+  ],
+  [
+   29.0,
+   "arum."
+  ],
+  [
+   68.6,
+   "beámus"
+  ],
+  [
+   68.6,
+   ":"
+  ],
+  [
+   2.9,
+   "ámplus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.55
+}

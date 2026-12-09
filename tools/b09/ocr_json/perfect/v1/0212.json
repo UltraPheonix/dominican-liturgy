@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 212,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "—\n\n126 DOMINICA A]\n\nPsalmus I12.\n\nLaudate pueri Dóminum : *\nlaudáte nomen Dómini.\n\nSit nomen Dómini benedíctum, * ex hoc nunc, et usque\nin saeculum.\n\nA solis ortu usque ad occásum, * laudábile nomen Dómini.\n\nExcélsus super omnes gentes\nDóminus, * et super cælos glória ejus.\n\nQuis sicut Dóminus Deus noster, qui in altis hábitat, * et\nhumilia réspicit in cælo et in\nterra?\n\nSuscitans a terra ínopem, *\net de stércore érigens páuperem :\n\nUt cóllocet eum cum princípibus, * cum princípibus pópuli sui.\n\nQui habitáre facit stérilem in\ndomo, * matrem filiórum laetántem.\n\nAna.Sit nomen Dómini benedíctum in saecula.\n\nPsalmus 113.\n\nN éxitu Israel de 7ægypto, *\ndomus Jacob de pópulo bárbaro :\n\nFacta est Judæa sanctificátio\nejus, * Israel potéstas ejus.\n\nMare vidit, et fugit : *\nJordánis convérsus est retrórsum.\n\nMontes exsultavérunt ut aríetes : * et colles sicut agni\nóvium.\n\nQuid est tibi mare quod fugísti? * et tu Jordánis, quia convérsus es retrórsum?\n\nMontes exsultástis sicut aríetes,*et collessicut agni óvium?\n\nA fácie Dómini mota est terra, * a fácie Dei Jacob,\nD VESPERAS. ——\n\nHL Cu——\n\nQui convértit petram in sta.\ngna aquárum, * et rupem in\nfontes aquárum.\n\nNon nobis Dómine, non no.\nbis: * sed nómini tuo da glóriam.\n\nSuper misericórdia tua, et ve.\nritáte tua : * nequándo dicant\ngentes : Ubi est Deus eórum?\n\nDeus autem noster in caelo :*\nómnia quaecumque vóluit, fe.\ncit.\n\nSimulácra géntiumargéntum,\net aurum, * ópera mánuum hó.\nminum.\n\nOs habent, et non loquéntur:*\nóculos habent, et non vidébunt.\n\nAures habent, et non àudient : * nares habent, et non\nodorábunt.\n\nManus habent, et non palpàábunt : * pedes habent, et non\nI ambulábunt : * non clamábunt\nin gutture suo.\n\nSimiles illis fiant qui fáciunt\nea : * et omnes qui confídunt\nin eis.\n\nDomus Israel sperávit in Dómino : * adjutor eórum et protéctor eórum est.\n\nDomus Aaron sperávit in Dómino : * adjutor eórum et pro\ntéctor eórum est. :\n\nQui timent Dóminum, speravérunt in Dómino : * adjutor eórum et protéctor eórum\nest.\n\nDóminus memor fuit nostri:*\net benedixit nobis :\n\nBenedixit dómui Israel : * be-\n\nnedíxit dómui Aaron. i\nBenedixit ómnibus, qui t\nment Dóminum, * pusíllis\ncum majóribus.\nAdjiciat Dóminus super v os;\nsuper vos, et super fílios v\nstros.\n\npu EE i",
+ "chars": 2235,
+ "word_count": 416,
+ "mean_conf": 89.09,
+ "weak_pct": 8.65,
+ "weak_words": [
+  [
+   45.9,
+   ":"
+  ],
+  [
+   45.9,
+   "*"
+  ],
+  [
+   64.3,
+   "benedí-"
+  ],
+  [
+   21.6,
+   "czelos"
+  ],
+  [
+   9.4,
+   "humilia"
+  ],
+  [
+   65.8,
+   "ínopem,"
+  ],
+  [
+   52.5,
+   "páu-"
+  ],
+  [
+   45.3,
+   "lae-"
+  ],
+  [
+   34.9,
+   "saecula."
+  ],
+  [
+   21.7,
+   "7ZEgypto,"
+  ],
+  [
+   62.5,
+   "fugí-"
+  ],
+  [
+   48.2,
+   "retrórsum?"
+  ],
+  [
+   40.1,
+   "——"
+  ],
+  [
+   52.0,
+   "HL"
+  ],
+  [
+   0.0,
+   "Cu——"
+  ],
+  [
+   30.3,
+   "caelo"
+  ],
+  [
+   69.3,
+   "fe."
+  ],
+  [
+   56.9,
+   "àu-"
+  ],
+  [
+   45.4,
+   "palpàá-"
+  ],
+  [
+   47.8,
+   "I"
+  ],
+  [
+   28.5,
+   ":"
+  ],
+  [
+   28.5,
+   "*"
+  ],
+  [
+   37.0,
+   "pro"
+  ],
+  [
+   65.8,
+   ":"
+  ],
+  [
+   46.9,
+   "adjü-"
+  ],
+  [
+   56.3,
+   "|"
+  ],
+  [
+   56.3,
+   "nedíxit"
+  ],
+  [
+   65.5,
+   "i"
+  ],
+  [
+   68.0,
+   "t"
+  ],
+  [
+   66.6,
+   "majóribus."
+  ],
+  [
+   56.2,
+   "os;"
+  ],
+  [
+   44.1,
+   "super"
+  ],
+  [
+   36.1,
+   "v"
+  ],
+  [
+   15.2,
+   "pu"
+  ],
+  [
+   15.2,
+   "EE"
+  ],
+  [
+   57.9,
+   "i"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.0
+}

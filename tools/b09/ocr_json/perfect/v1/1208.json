@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 1208,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "1122 DIE XXX. APRILIS. S.\n\nAnte Laudes Y. Ora pro nobis beáta Catharina, alleluia.\nK.Ut digni efficiámur promissiónibus Christi, alleluia.\n\nAD LAUDES\nET PER HORAS ANTIPHONA.\n1. Omnipoténti Virgo Catharia Dei Fílio solum óbsequi\natque servíre constituit, alleláia. Psalmus Dóminus regnávit. cum ceteris, pag. 17.\n\n2. Exsultabunda cœli munera\ncontemplabátur, quæ cunctis\nrebus máxime præpósuit, alleluia.\n\n3. Divínis namque oblectáta\nrebus, diu noctuque oratiónibus atque vigiliis óperam dabat, alleluia.\n\n4- Rerum ómnium Conditóri\nCatharína  benedicébat, qui\nbeatitudinis sémitam mortálibus osténdit, alleluia.\n\n5. Laudávit Catharína semper Dóminum, et ab eo in excélsis exaltáta est, alleluia.\n\nCapitulum, Sap. 8.\n\nANC amávi, et exquisívi a\n\njuventute mea, et quaesivi\nsponsam mihi eam assumere,\net amátor factus sum formæ\nillius, dicit Dóminus omnípotens.\n\nHymnus.\nJ ferox miles tibi sspe\ncessit,\nEt duces iras posuére szevas :\nHi necem diram pópulo mináti\nSaepe Senénsi.\nQuip! Quod et sacris studiis frequénter\nViribus summis óperam dedisti,\nLítteræ 'doctæ lepidzeque claris\nUrbibus exstant.\n\nCATHARIN/E SENENSIS.\n\n- —— e\nNITERIS verbis revocáre |a.\npsos,\nNiteris rectum suadére cup.\nctis ;\nSic ais : Tantum próbitas bea.\ntos\nEfficit omnes.\nJURA tu saevae tremebunda\n\nmortis\n\nFórtiter temnens, nihil exti.\nméscens,\n\nPraemium nostra?  vocitàre\nvitæ\n\nSæpe solébas.\nUNDE cum tempus properá.\nret ipsum,\nQuo sacros artus cinerésque\nbusto\nLínqueres, cælos aditura, flentes\nIpsa docébas.\nSic sacrum Christi veneráta\n\nCorpus,\n\nHóstiam libans, lácrimis obórtis,\n\nDixeras cunctis documénta\nvitæ\n\nVoce supréma.\nGRATIAS summas habeámus\nomnes\nFilio magni Genitóris almo :\nSpiritum sanctum venerémur,\net sit\nLaus tamen una. Amen.\nY. Adducéntur regi vírgines\npost eam, alleluia. R*. Próxime\nejus afferéntur tibi, alleluia.\nAd Benedictus Ana. Máxima\nest Catharínæ Virginis Senénsis praestántia, quæ incolumitátem languéntibus et vitam\nmórtuis restituere pótuit, alle\nluia. Oratio.\nDeus, qui beátæ Catharínæ,\nD virginitátis et patienti\nspeciáli privilégio decorátæ.\nmalignántium spirítuum ceftámina víncere, et in amár",
+ "chars": 2103,
+ "word_count": 320,
+ "mean_conf": 86.67,
+ "weak_pct": 11.56,
+ "weak_words": [
+  [
+   43.4,
+   "S."
+  ],
+  [
+   0.0,
+   "Catharina,"
+  ],
+  [
+   65.5,
+   "K.Ut"
+  ],
+  [
+   0.0,
+   "ANTIPHONA."
+  ],
+  [
+   58.2,
+   "ria"
+  ],
+  [
+   50.4,
+   "constituit,"
+  ],
+  [
+   66.0,
+   "quae"
+  ],
+  [
+   55.7,
+   "vigiliis"
+  ],
+  [
+   54.5,
+   " benedicébat,"
+  ],
+  [
+   56.8,
+   "5."
+  ],
+  [
+   0.0,
+   "quaesivi"
+  ],
+  [
+   43.6,
+   "assumere,"
+  ],
+  [
+   0.2,
+   "illius,"
+  ],
+  [
+   11.7,
+   "J"
+  ],
+  [
+   51.0,
+   "sspe"
+  ],
+  [
+   61.4,
+   "szevas"
+  ],
+  [
+   68.4,
+   "disti,"
+  ],
+  [
+   69.6,
+   "Lítterze"
+  ],
+  [
+   45.7,
+   "————"
+  ],
+  [
+   57.6,
+   "——"
+  ],
+  [
+   64.5,
+   "cup."
+  ],
+  [
+   69.1,
+   ";"
+  ],
+  [
+   60.3,
+   "bea."
+  ],
+  [
+   0.0,
+   "saevae"
+  ],
+  [
+   11.1,
+   "Praemium"
+  ],
+  [
+   69.1,
+   "nostra?"
+  ],
+  [
+   0.0,
+   "R*."
+  ],
+  [
+   63.6,
+   "alleluia."
+  ],
+  [
+   61.1,
+   "Virginis"
+  ],
+  [
+   69.5,
+   "praestántia,"
+  ],
+  [
+   31.3,
+   "alle"
+  ],
+  [
+   47.2,
+   "Catharínz,"
+  ],
+  [
+   0.0,
+   "patienti"
+  ],
+  [
+   58.0,
+   "speciáli"
+  ],
+  [
+   64.6,
+   "decorátz."
+  ],
+  [
+   69.1,
+   "cef-"
+  ],
+  [
+   52.0,
+   "amár"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.87
+}

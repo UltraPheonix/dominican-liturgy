@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 285,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 172.0,
+ "text": "IN NATIVITA\n\nTOTUM LT\n\nAD I. VESPERAS.\n\nPsalmus 112.\nLaudate pueri Dóminum : *\n\nLiaudáte nomen Dómini.\n\nSit nomen Dómini benedictum, * ex hoc nunc, et usque\nin saeculum.\n\nA solis ortu usque ad occásum, * laudábile nomen Dómini.\n\nExcélsus super omnes gentes\nDóminus, * et super cælos glória ejus.\n\nQuis sicut Dóminus Deus no-\nster, qui in altis hábitat, * et\nhumília réspicit in cælo, et in\nterra?\n\nSuscitans a terra ínopem, * et\nde stércore érigens páuperem :\n\nUt cóllocet eum cum princípibus, * cum principibus pópuli sui.\n\nQui habitáre facit stérilem in\ndomo, * matrem filiórum lætántem.\n\nAna. Rex pacíficus magnificátus est : cujus vultum desiderat univérsa terra.\n\nPsalmus 116.\n\nLaudate Dóminum omnes\ngentes : * laudáte cum omnes pópuli :\n\nQuóniam confirmáta est super nos misericórdia ejus : * et\nvéritas Dómini manet in aetérnum.\n\nAna. Magnificátus est Rex\nPacificus super omnes reges\nunivérsæ terræ.\n\n——M  —\n\n[E DOMINI.\n\n)UPLEX.\n\nPsalmus 145.\nLauda ánima mea DómiAL, num, * laudábo Dóminum\nin vita mea : * psallam Deo\nmeo quámdiu fuero.\n\nNolíte confídere in princípibus : * in fíliis hóminum, in\nquibus non est salus.\n\nExíbit spiritus ejus, et revertétur in terram suam :* in illa\ndie períbunt omnes cogitatiónes eórum.\n\nBeátus, cujus Deus Jacob adjutor ejus, * spes ejus in Dómino Deo ipsíus : * qui fecit cae-\n\nlum et terram, mare, et ómnia\nquæ in eis sunt.\n\nQui custódit veritátem in sceculum, * facit judícium injuriam patiéntibus : * dat escam\nesuriéntibus.\n\nDóminus solvit compeditos :*\nDóminus illuminat cæcos.\n\nDóminus érigit elísos, * Dóminus diligit justos.\n\nDóminus custódit ádvenas, 9\npupillum et víduam suscipiet :*\net vias peccatórum  dispérdet.\n\nRegnábit Dóminus in sæcula, * Deus tuus Sion, * in generatiónem et generatiónem.\n\nAna. Scitóte quia prope est\nregnum Dei : amen dico vobis\nquia non tardábit.\n\nPsalmus 146.\nAuDATE Dóminum quóniam\nbonus est psalmus : * Deo\nnostro sit jucunda, decóraque\nlaudátio.",
+ "chars": 1928,
+ "word_count": 343,
+ "mean_conf": 89.52,
+ "weak_pct": 6.12,
+ "weak_words": [
+  [
+   67.4,
+   "LT"
+  ],
+  [
+   0.0,
+   "Liaudáte"
+  ],
+  [
+   26.5,
+   "desi-"
+  ],
+  [
+   25.0,
+   "aetér-"
+  ],
+  [
+   0.0,
+   "Pacificus"
+  ],
+  [
+   48.5,
+   "——M"
+  ],
+  [
+   48.3,
+   " —"
+  ],
+  [
+   32.6,
+   "[E"
+  ],
+  [
+   62.8,
+   ")UPLEX."
+  ],
+  [
+   55.5,
+   "AL,"
+  ],
+  [
+   59.8,
+   "€"
+  ],
+  [
+   42.7,
+   "spiritus"
+  ],
+  [
+   63.5,
+   "no"
+  ],
+  [
+   28.5,
+   "sce-"
+  ],
+  [
+   67.3,
+   "€"
+  ],
+  [
+   0.0,
+   "diligit"
+  ],
+  [
+   45.0,
+   "9"
+  ],
+  [
+   35.0,
+   "szcu-"
+  ],
+  [
+   22.0,
+   "generatiónem."
+  ],
+  [
+   45.4,
+   "Ana."
+  ],
+  [
+   41.0,
+   "AuDATE"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.71
+}

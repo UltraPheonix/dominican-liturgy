@@ -1,0 +1,168 @@
+{
+ "volume": 1,
+ "pdf_page": 1076,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 206.0,
+ "text": "990 -DIE XXI. MARTII. S.\n\n* Si vero legenda fuerit Homilia Dominicalis, dentur Benedictiones tertii Nocturni,\nscilicet Evangélica léctio. cum\nduabus sequentibus. Prima\nautem Lectio et secunda dicantur de ipsa Homilia, cum\nER. j Dicit Mater Jesu. et\nHK. ij. Descéndit Jesus. ut supra. Tertia vero Lectio erit\nsecunda de supra positis Sermo\nsancti Bernardíni Senénsis.\nOmnium singulárium gratiárum. cum K. iij. Angelus Dómini., ut supra.\n\nAnte Laudes Y. Constituit\neum dóminum domus sua,\nalleláia. R;. Et príncipem omnis possessiónis suæ, alleluia.\n\nAD LAUDES,\nHORAS ET II. VESPERAS.\nOmnia ut in Festo pro Tempore Paschali, pag. 986. et\npag. 987. notatum est, servato\nmodo Octavæ diei Solemnis.\n\nAD PRETIOSA.\n\n* Si in Nocturno lecta fuerit\nHomilia Dominicalis, dicatur\nEvangelium Dominicae.\n\n* Si vero in Nocturno lecta\nnon fuerit Ilomilia Dominicalis, dicatur hoc Evangelium :\nSecundum Matthæum. Cap. r.\nC esset desponsáta Mater\n\nJesu María Joseph, ántequam convenirent, invénta\nest in utero habens de Spíritu\nsancto. Tu autem Dómine.\n\nDIE XXI. MARTII.\nS. BENEDICTI\nABBATIS.\nDUPLEX. Oratio.\n[55 Essio nos, quæsumus\nDómine, beáti Benedícti Abbátis comméndet : ut quod\n. BENEDICTI ABBATIS,\n\n— . e. —A———\nnostris méritis non valému\nejus patrocínio assequámi,\nPer. .\n\nIN I. NOCTURNO.\nDe libro Proverbiórum,\nLectio j. * Cap. 4.\nUDITE filii disciplínam patris, et atténdite ut sciátis\nprudéntiam. Donum bonumtri.\nbuam vobis, legem meam ne\nderelinquátis. Nam et ego\nfílius fui patris mei, tenéllus\net unigénitus coram matre\nmea : et docébat me, atque\ndicébat : Suscípiat verba mea\ncor tuum, custódi præcépta\nmea, et vives.\nLectio ij.\nOSSIDE sapiéntiam, pósside\nprudéntiam : ne obliviscá.\nris, neque declínes a verbis\noris mei. Ne dimíttas eam, et\ncustódiet te : dilige eam, e\nconservábit te. Princípium sapiéntiæ, pósside sapiéntiam,\net in omni possessióne tua ac\nquíre prudéntiam : árripe il\nlam, et exaltábit te : glorificá-\nberis ab ea, cum eam fuers\namplexátus. Dabit cápiti tuo\naugménta gratiárum, et Co\nróna ínclyta próteget te.\nLectio iij.\nUDI fili mi, et suscipe verba\nmea, ut multiplicéntur tbi\nanni vitae, Viam  sapiénti&\nmonstrábo tibi, ducam te [Xf\nsémitas aequitátis : quas cum\ningréssus fueris, non arctabuntur gressus tui, et currens no?\nhabébis offendículum. Tenei\ndisciplínam, ne dimíttas ean :\ncustódi illam, quia ipsa\nvita tua.",
+ "chars": 2338,
+ "word_count": 385,
+ "mean_conf": 87.77,
+ "weak_pct": 9.87,
+ "weak_words": [
+  [
+   43.5,
+   "*"
+  ],
+  [
+   22.3,
+   "ER."
+  ],
+  [
+   49.7,
+   "HK."
+  ],
+  [
+   64.6,
+   "ij."
+  ],
+  [
+   62.6,
+   "Constituit"
+  ],
+  [
+   27.7,
+   "alleláia."
+  ],
+  [
+   8.1,
+   "R;."
+  ],
+  [
+   7.5,
+   "alleluia."
+  ],
+  [
+   66.0,
+   "*"
+  ],
+  [
+   11.6,
+   "Ilomilia"
+  ],
+  [
+   68.7,
+   "convenirent,"
+  ],
+  [
+   14.5,
+   "[55"
+  ],
+  [
+   0.0,
+   "Essio"
+  ],
+  [
+   44.1,
+   "ABBATIS,"
+  ],
+  [
+   56.0,
+   "—"
+  ],
+  [
+   46.7,
+   "."
+  ],
+  [
+   27.7,
+   "e."
+  ],
+  [
+   21.5,
+   "—A———"
+  ],
+  [
+   40.5,
+   "valému"
+  ],
+  [
+   21.1,
+   "assequámi,"
+  ],
+  [
+   0.0,
+   "."
+  ],
+  [
+   54.0,
+   "4."
+  ],
+  [
+   23.8,
+   "|"
+  ],
+  [
+   23.8,
+   "mea,"
+  ],
+  [
+   68.4,
+   "obliviscá."
+  ],
+  [
+   62.8,
+   "il"
+  ],
+  [
+   51.9,
+   "glorificá-"
+  ],
+  [
+   69.0,
+   "Co"
+  ],
+  [
+   58.0,
+   "UDI"
+  ],
+  [
+   36.4,
+   "vitae,"
+  ],
+  [
+   13.6,
+   " sapiénti&"
+  ],
+  [
+   29.1,
+   "[Xf"
+  ],
+  [
+   33.2,
+   "aequitátis"
+  ],
+  [
+   57.3,
+   "arctabun-"
+  ],
+  [
+   66.2,
+   "no?"
+  ],
+  [
+   5.8,
+   "Tenei"
+  ],
+  [
+   51.5,
+   "||"
+  ],
+  [
+   59.4,
+   "ipsa"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

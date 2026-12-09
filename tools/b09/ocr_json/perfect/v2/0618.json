@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 618,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "536 DIE XXIV. JUNII. IN NAT\n\nLectio v. -\nN eórum sane laudes egré-\n\n&gias sancti Patris Ephrem\nverba mirifice cóncinunt, cum\nita Martyres prædicat : Quibus\nvos encómiis célebrem, o perfécti Pugiles Christi ? aut quo\nvos nómine appéllem Viri inclyti, ac ter quatérque beáti ?\nObstupuit namque summórum\noratórum eloquéntia et philosophórum sapiéntia, dum ádeo\nmirabilia in Christi Servis fíeri\ncérnerent.\n\nLectio vj.\n\nVRANNIS atque judicibus\nT verba defecérunt, sanctórum Christi Mártyrum fidem\natque constántiam  alacrita-\n\nDIE XXI\nIN NAT]\nS. JOANNIS\n\nTOTUM ]\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Ingrésso\nZacharia templum Dómini,\nappáruit ei Gábriel Angelus,\nstans a dextris altáris incénsi.\nPsalmus Laudáte pueri. cum\nceteris, pag. 145.\n\nCapitulum. Jerem. 1.\nPu te formárem in\n\nutero, novi te: et ántequam\n\nexires de vulva, sanctificávi\nie, et prophétam in géntibus\ndedi te.\n\nE. Inter natos mulierum non\nsurréxit major Joánne Baptista : * Qui viam Dómino\n—*M——\nIVITATE S. JOANNIS BAPTjsT a\n\ntémque cum incredibili toc.\nrántia atque perseverántia\nintuéntibus. Quam *rgo n\nquaeso, dilectissimi fratres, in\n[die extrémi judicii excusatió.\nnem apud Deum habébimus\nqui absque ulla persecutiónis\natrocitáte tormentorumque vj\ncaritátem Dei vitámque no.\nstram usque ádeo negléximus,\natque tam profundo torpóris\naique desidiae somno demérsi\nsumus z\nIN III. NOCTURNO.\nHomilia in Evangelium Cum\naudiéritis prcelia. de Com-\n\nmuni plurimorum Martyrum,\npag. 6o*,\n\nV. JUNII.\nIVITATE\nBAPTISTAE.\n\nDUPLEX.\n\npreparávit in erémo. Y. Fuit\nhomo missus a Deo, cul no-\n\nmen erat Joánnes. — Qui\n\nviam. Glória. Qui viam.\n\n! Hymnus.\n\nU' queant laxis resonáre\nfibris\n\nMira gestórum fámuli tuórum,\nSolve polluti lábii reátum\nSancte Joánnes.\nNuNTIUS celso  véniens\nOlympo\nTe patri magnum fore nascituruni,\nNomen et vitæ sériem gerénda\nOrdine promit,",
+ "chars": 1820,
+ "word_count": 287,
+ "mean_conf": 86.62,
+ "weak_pct": 12.89,
+ "weak_words": [
+  [
+   22.8,
+   "-"
+  ],
+  [
+   58.9,
+   "&gias"
+  ],
+  [
+   26.2,
+   "Martyres"
+  ],
+  [
+   64.6,
+   "Pugiles"
+  ],
+  [
+   27.6,
+   "in-"
+  ],
+  [
+   54.6,
+   "cérnerent."
+  ],
+  [
+   58.8,
+   " alacrita-"
+  ],
+  [
+   61.9,
+   "Aria."
+  ],
+  [
+   23.4,
+   "Angelus,"
+  ],
+  [
+   58.7,
+   "Pu"
+  ],
+  [
+   36.5,
+   "E."
+  ],
+  [
+   37.4,
+   "Joánne"
+  ],
+  [
+   62.2,
+   "Ba-"
+  ],
+  [
+   14.8,
+   "—€M——"
+  ],
+  [
+   42.3,
+   "IVITATE"
+  ],
+  [
+   51.4,
+   "BAPTjsT"
+  ],
+  [
+   57.9,
+   "a"
+  ],
+  [
+   5.3,
+   "incredibili"
+  ],
+  [
+   50.0,
+   "toc."
+  ],
+  [
+   58.3,
+   "|rántia"
+  ],
+  [
+   57.6,
+   "perseverántia"
+  ],
+  [
+   49.9,
+   "|"
+  ],
+  [
+   47.5,
+   "intuéntibus."
+  ],
+  [
+   56.0,
+   "€rgo"
+  ],
+  [
+   58.1,
+   "|quaeso,"
+  ],
+  [
+   37.9,
+   "[die"
+  ],
+  [
+   44.0,
+   "atrocitáte"
+  ],
+  [
+   54.4,
+   "no."
+  ],
+  [
+   14.0,
+   "demérsi"
+  ],
+  [
+   66.8,
+   "sumus"
+  ],
+  [
+   58.0,
+   "z"
+  ],
+  [
+   42.2,
+   "III."
+  ],
+  [
+   64.5,
+   "audiéritis"
+  ],
+  [
+   38.4,
+   "prcelia."
+  ],
+  [
+   56.2,
+   "Com-"
+  ],
+  [
+   11.0,
+   "!"
+  ],
+  [
+   49.0,
+   "U'"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.77
+}

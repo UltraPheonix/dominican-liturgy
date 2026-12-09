@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 563,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "oem EET E\n\nSABBATO\n\n—— 7 Pl -\n\nItem Fratres qui sunt ante\ngradus cantent, Versum : Qui\npassurus ad venísti propter nos.\nFt Chorus dicat : Christe eléison.\n\nItem Fratres ante gradus\n\" Qui expánsis in cruce mánibus traxisti ómnia ad te sæcula. Item Chorus : Christe\neléison.\n\nItem. Fratres ante gradus\nY. Qui prophétice prompsísti :\nEro mors tua o mors, Item\nChorus : Christe eléison,\nDeinde duo Fratres in medio\nChori stantes dicant : Dómine\nmiserére, Et Chorus respondeat : Christus Dóminus factus\nest obédiens usque ad mortem.\nItem Fratres ante gradus dirant: Kyrie eléison. Et Choris : Kvrie eléison, Et Fratres\nante gradus : Kyrie eléison.\nDeinde duo Fratres in medio\nChori stantes dicant : Dómine\nmiserére. Et Chorus respondeat : Christus Dóminus factus\nest obédiens usque ad mortem.\n\nItem Fratres ante gradus dicant alta voce : Mortem autem\ncrucis,\n\nInterim dum hæc cantantur,\nFratres sint versi ad Altare.\n\nFinito Versu Mortem autem\nCTucis., prosternant se omnes,\net dicto Pater noster. secreto,\nConventus mediocri voce alternatim. dicat Psalmum 5o.\nMiserére mei Deus., pag. 473.\nDeinde, absque Dóminus vobíscum. et absque Orémus.,\ndicatur Oratio.\n\nESPICE, quæsumus Dómine, super hanc familiam\ntiam : pro qua. Dóminus noster Jesus Christus non dubitáVit mánibus tradi nocéntium,\n\n*t erucis subire torméntum.\nEe acis st\nNon dicatur Qui tecum vivit.,\nneque Amen, neque Benedicamus Dómino., neque FidéJium.; sed dicto post Orationem Pater noster, secreto, et\nfacto signo a Praelato, surgant\nomnes, et sic Matutinae terminentur.\n\nAD PRIMAM,\n\nFratres prostrati super formas, dicto Pater noster. et\nCredo in Deum, surgant, et\npostquam versis ad Altare vultibus se signaverint, absque\nY. Deus in adjutórium. et absque Hymno dicant tres Psal-\nmos consuetos voce mediocri.\n\nSuper Psalmos Ana. Christus\nfactus est pro nobis obédiens\nusque ad mortem, mortem autem crucis.\n\nNon dicatur Capitulum, nec\nResponsorium, nec Versiculus,\nnec Confiteor.; sed finita post\nPsalmos Antiphona, prosternant se omnes, et dicto Pater\nnoster. secreto, Conventus mediocri voce alternatim dicat\nPsalmum 50. Miserére mei\nDeus, pag. 473.\n\nDeinde, absque Dóminus vobíscum. et absque Orémus.,\ndicatur Oratio.\n\nESPICE, quæsumus Dómi-\n\nne, super hanc familiam\ntuam : pro qua Dóminus noster Jesus Christus non dubitávit mánibus tradi nocéntium,\net crucis subire torméntum.\n\nAD PRETIOSA.\n\nPronuntiatis Luna et quæ de\nCalendario et Martyrologio\npronuntianda sunt, Prctiósa.\ndicatur ut in die Cena,\npag. 443. notatum est, cum\nsequenti tamen Evangelio :",
+ "chars": 2518,
+ "word_count": 418,
+ "mean_conf": 89.42,
+ "weak_pct": 8.13,
+ "weak_words": [
+  [
+   35.1,
+   "oem"
+  ],
+  [
+   52.0,
+   "EET"
+  ],
+  [
+   61.7,
+   "E"
+  ],
+  [
+   44.5,
+   "——"
+  ],
+  [
+   41.6,
+   "7"
+  ],
+  [
+   42.7,
+   "Pl"
+  ],
+  [
+   68.2,
+   "cantent,"
+  ],
+  [
+   37.8,
+   "Item"
+  ],
+  [
+   8.6,
+   "\""
+  ],
+  [
+   58.2,
+   "Item"
+  ],
+  [
+   15.1,
+   "Item."
+  ],
+  [
+   63.4,
+   "Y."
+  ],
+  [
+   57.6,
+   "eléison,"
+  ],
+  [
+   62.2,
+   "Kyrie"
+  ],
+  [
+   64.7,
+   "Item"
+  ],
+  [
+   66.1,
+   "voce"
+  ],
+  [
+   0.0,
+   "CTucis.,"
+  ],
+  [
+   46.8,
+   "ternatim."
+  ],
+  [
+   12.0,
+   "quzesumus"
+  ],
+  [
+   58.6,
+   "tiam"
+  ],
+  [
+   60.9,
+   "Vit"
+  ],
+  [
+   17.2,
+   "Ee"
+  ],
+  [
+   17.2,
+   "acis"
+  ],
+  [
+   19.1,
+   "st"
+  ],
+  [
+   9.0,
+   "neque"
+  ],
+  [
+   53.5,
+   "Dómino.,"
+  ],
+  [
+   37.9,
+   "Praelato,"
+  ],
+  [
+   39.0,
+   "Matutinae"
+  ],
+  [
+   38.6,
+   "Deum,"
+  ],
+  [
+   65.2,
+   "Y."
+  ],
+  [
+   43.2,
+   "Confiteor.;"
+  ],
+  [
+   32.3,
+   "quzesumus"
+  ],
+  [
+   52.8,
+   "Prctiósa."
+  ],
+  [
+   48.5,
+   "Cena,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.48
+}

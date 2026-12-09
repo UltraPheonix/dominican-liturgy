@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1373,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "-\n\nP\nCOMMUNE UNIUS CON\n\nLectio ix.\n\nico autem vobis amícis\n\nmeis : Ne terreámini ab\nhis, qui occídunt corpus, et\nost hæc non habent quid fáciant. Si persecutóres Sanctórum, occisis corpóribus, non\nhabent ámplius quid contra\nillos agant : ergo supervácua\nfurunt insánia, qui mórtua\nMártyrum membra feris avi-\n\n—\n\nCOMMUN\n\nCONFESSORI*\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Iste San-\n\nctus digne in memóriam vérti-\ntur hóminum, qui ad gáudium\ntránsiit angelórum.\n\nCapitulum. Eccli. 45...\nDu Deo, et homíni-\n\nbus, cujus memória in benedictióne est : similem illum\nfecit in glória sanctórum.\n\nR. Sancte N. Christi Conféssor audi rogántes sérvulos :\n* Et impetrátam cælitus Tu\ndefer indulgéntiam. X. O sancte N. sidus áureum, Dómini\ngrátia, servórum gémitus sóiita suscipe clementia. — E\nimpetrátam. Clória. Tu defer.\n\nHymnus.\n\nsTE Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per\norbem,\nHódie lætus méruit secréta\nScándere caeli.\n\n— *\nFESSORIS PONTIFICIS. 62*\nbusque discerpénda projiciunt :\ncum nequáquam omnipoténtie Dei, quin ea resuscitándo\nvivificet, obsistere possint. Et\nquia duo sunt génera persecutórum, unum palam sæviéntium, álterum ficte fraudulentérque blandiéntium : contra\nutrumque nos munire volens\nSalvátor, et ab hypócrisi Pharisecórum atténdere, et a ccede\ncarnificum præcipit non timére.\n\n(E UNIUS\n\n5 PONTIFICIS.\n\nQui pius, prudens, humilis,\npudicus,\nSóbrius, castus fuit et quiétus,\nVita dum praesens vegetávit\nejus\nCórporis artus.\nOB sacrum cujus méritum\nfrequénter\nMembra languéntum modo sanitáti,\nQuólibet morbo fuerint graváta,\nRestituuntur.\nUNDE nunc noster chorus in\nhonórem '\nIpsius hymnum canit hunc\nlibénter : -\nUt piis ejus précibus juvemur,\nOmne per aevum.\nSir salus illi, decus atque\nvirtus,\n\nQui supra cæli résidens cacu-\nmen, A\nTótius mundi máchinam gubérnat\n\nTrinus et unus. Amen.",
+ "chars": 1818,
+ "word_count": 292,
+ "mean_conf": 88.52,
+ "weak_pct": 8.22,
+ "weak_words": [
+  [
+   43.5,
+   "P"
+  ],
+  [
+   70.0,
+   "haec"
+  ],
+  [
+   66.7,
+   "fá-"
+  ],
+  [
+   13.0,
+   "occisis"
+  ],
+  [
+   60.1,
+   "—"
+  ],
+  [
+   57.8,
+   "45..."
+  ],
+  [
+   53.8,
+   "Du"
+  ],
+  [
+   22.9,
+   "similem"
+  ],
+  [
+   23.8,
+   "R."
+  ],
+  [
+   0.0,
+   "clementia."
+  ],
+  [
+   38.3,
+   "caeli."
+  ],
+  [
+   34.4,
+   "€"
+  ],
+  [
+   33.7,
+   "62*"
+  ],
+  [
+   18.9,
+   "tie"
+  ],
+  [
+   43.5,
+   "szevién-"
+  ],
+  [
+   54.2,
+   "utrümque"
+  ],
+  [
+   4.3,
+   "risecórum"
+  ],
+  [
+   47.6,
+   "ccede"
+  ],
+  [
+   44.9,
+   "praesens"
+  ],
+  [
+   47.6,
+   "'"
+  ],
+  [
+   42.8,
+   "-"
+  ],
+  [
+   1.1,
+   "aevum."
+  ],
+  [
+   58.1,
+   "Sir"
+  ],
+  [
+   53.1,
+   "A"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.69
+}

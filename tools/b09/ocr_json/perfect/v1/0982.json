@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 982,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "896 DIE X. FEBRUARII. S. S\n\nad Superos, ut repósitam opéribus justítiae corónam accíperet, anno millésimo quadringentésimo octogésimo sexto\nfelíciter evolávit. Ejus tránsitus pervulgáta fama, magnus\nad ejus corpus, venerándi causa, factus est civium concursus.\nAlíquibus transáctis annis, de\nipsius córporis in decentiórem\nlocum translatióne actum fuit :\nquod quidem fervéntius ac devótius complétum est, cum\n'Íntegrum, sicut etiámnum appáret, fuerit repértum. Multis\nin vita et post mortem miráculis claruísse tráditur. Cultum\nvero religiósum ab ejus óbitu\neídem constánter tributum, et\nad hæc usque témpora nunquam intermíssum, Leo Duodécimus Póntifex Máximus ex\nsacrae Rituum Congregatiónis\nconsulto probávit, et ut in univérso Prædicatórum Ordine,\nac civitáte et dicecési Catanénsi de beáto Bernárdo Officium recitári, ac Missa celebrári possit, benigne concéssit.\nIN III. NOCTURNO.\nHomilia in Evangelium Sint\nlumbi. de Communi unius Confessoris non Pontificis, pag.83*.\n\nDIE X. FEBRUARII.\nS. SCHOLASTIC;E\nVIRGINIS.\n\nDUPLEX. Oratio.\nD*55 qui ánimam beátæ\nVirginis tuæ Scholásticzo,\nad ostendéndam innocéntiæ\nviam, in columbæ spécie cœlum penetráre fecisti : da nobis\nejus méritis et précibus ita innocénter vivere, ut ad ætérna\n\nquereduiur gáudia pervenire.\ner.\nSCHOLASTIC;E VIRGINIS.\n\nIN I. NOCTURNO.\n\nPost Cineres, Lectiones p\nvirginibus. de Communi unius\nVirginis non Martyris, pag. o8*\n\n' IN Il. NOCTURNO.\n\nEx libro secundo Dialogórum\nsancti Gregórii Papæ,\nLectio iv. Cap. 35.\n\nCHOLASTICA venerábilis Pa.\nS tris Benedicti soror, omni.\npoténti Dómino ab ipso infán.\ntiæ témpore dedicáta, ad eum\nsemel per annum venire con.\nsuéverat, ad quam Vir Dei non\nlonge extra jánuam in posses.\nsióne monastérii descendébat,\nQuadam vero die venit ex\nmore, atque ad eam cum discipulis venerábilis ejus descéndit\nfrater : qui totum diem in Dei\nláudibus, sacrísque collóquiis\nducéntes, incumbéntibus jam\nnoctis ténebris, simul accepérunt cibum. Cumque adhuc ad\nmensam sedérent, et inter sacra\ncollóquia tárdior se hora protráheret, éadem sanctimoniális\nfémina, soror ejus, eum rogávit, dicens : Quaeso te, ut ista\nnocte me non déseras, ut usque\nmane de cæléstis vitae gáudiis\nloquámur. Cui ille respóndit :\nQuid est, quod lóqueris soror?\nManére extra cellam nullátenus possum. Tanta vero erat\ncæli serénitas, ut nulla in áere\nnubes apparéret. Sanctimoniàlis autem fémina, cum verba\nfratris negántis audivísset, Insértas digitis manus super\nmensam pósuit, et caput !n\nmánibus, omnipoténtem Dóminum rogatura, declinávit.\nCumque leváret de mensa ca\nput, tanta coruscatiónis et tonitrui virtus, tántaque inundátio\n\nn!",
+ "chars": 2605,
+ "word_count": 406,
+ "mean_conf": 88.82,
+ "weak_pct": 7.39,
+ "weak_words": [
+  [
+   66.6,
+   "octogésimo"
+  ],
+  [
+   15.5,
+   "civium"
+  ],
+  [
+   42.1,
+   "'Íntegrum,"
+  ],
+  [
+   59.1,
+   "claruísse"
+  ],
+  [
+   25.7,
+   "sacrae"
+  ],
+  [
+   20.7,
+   "Przedicatórum"
+  ],
+  [
+   66.9,
+   "Pontificis,"
+  ],
+  [
+   40.5,
+   "D*55"
+  ],
+  [
+   13.3,
+   "qui"
+  ],
+  [
+   60.8,
+   "beátze"
+  ],
+  [
+   44.9,
+   "tuze"
+  ],
+  [
+   62.7,
+   "Scholásticzo,"
+  ],
+  [
+   18.9,
+   "fecisti"
+  ],
+  [
+   0.0,
+   "quereduiur"
+  ],
+  [
+   40.6,
+   "pervenire."
+  ],
+  [
+   55.2,
+   "p"
+  ],
+  [
+   47.3,
+   "|"
+  ],
+  [
+   0.0,
+   "Martyris,"
+  ],
+  [
+   0.0,
+   "pag."
+  ],
+  [
+   49.3,
+   "o8*"
+  ],
+  [
+   33.1,
+   "'"
+  ],
+  [
+   0.0,
+   "venire"
+  ],
+  [
+   42.3,
+   "sanctimoniális"
+  ],
+  [
+   31.7,
+   "Sanctimonià-"
+  ],
+  [
+   65.8,
+   "autem"
+  ],
+  [
+   65.8,
+   "fémina,"
+  ],
+  [
+   22.3,
+   "super"
+  ],
+  [
+   53.1,
+   "!n"
+  ],
+  [
+   28.2,
+   "Dó-"
+  ],
+  [
+   46.7,
+   "n!"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

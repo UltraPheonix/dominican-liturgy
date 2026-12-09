@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 617,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "DOMINICA IY. POST\n\nxudit nos : in hoc cognóscimus\nSpiritum veritatis, et spiritum\nerróris. :\n\nLectio iij.\n\nARISSIMI, diligámus nos\nC invicem : quia cáritas ex\nDeo est. Et omnis, qui diligit,\nex Deo natus est, et coenóscit\nDeum. Qui non diligit, non\nnovit Deum : quóniam Deus\ncáritas est. In hoc appáruit\ncáritas Dei in nobis, quoniam\nFilium suum unigénitum misit\nDeus in mundum, ut vivámus\n\nper eum.\nAD VESPERAS,\n\nCapitulum Christus resurgens.\npag. 138. et Hymnus Ad cenam Agni providi., pag. 129.\n\nV. Mane nobíscum Dómine,\nallelàia. E; Quóniam advesperáscit, alleluia.\n\nAd Magnificat Ana. Ille me\nclarificábit : quia de meo accípiet, et annuntiábit vobis, alleluia. Oratio.\n\nDeus, a quo bona cuncta\nprocédunt : largire supplicibus tuis ut cogitémus te inspiránte quæ recta sunt, et te gubernánte éadem faciámus. Per.\nMemoria de Cruce, pag. 129.\n\nDOMINICA IV.\nPOST OCTAVAM PASCH/E.\n\nAD MATUTINUM.\nInvitatorium et Hymnus ut\nin Dominica j. post Octavam\nlPaschze, pag. $14.\n\nIN NOCTURNO.\n\nTres Psalmi, Antiphona super\nPsalmos et y. ut in eadem\nDominica, pag. 514. et seq.\nLectiones et &ly. ut infra.\nx cu\n\nLéctio sancti Evangélii\nsecundum Joánnem\nLectio j. Cap. 16.\nIb illo témpore : Dixit Jesus\n. discipulis suis : Amen, amen\ndico vobis : sí quid petiéritis\nPatrem in nómine meo, dabit\nvobis, Et réliqua.\n\nHomilia sancti Augustíni\nEpiscopi.\n(Tract. 102. in Joann. post\ninitium.)\nAM dictum est in superióribus hujus Dominici sermónis\npártibus, propter eos, qui nonnulla petunt a Patre in Christi\nnómine, nec accípiunt : non\npeti in nómine Salvatóris,\nquidquid pétitur contra ratiónem salutis. Non enim sonum\nlitterárum ac syllabárum, sed\nquod sonus ipse significat et\nquod eo sono recte ac veráciter\nintelligitur, hoc accipiéndus est\ndicere, dum dicit, In nómine\nmeno.\nR.j. Sioblítus fuero tui, alleluia, obliviscátur mei déxtera\nmea : * Adhæreat lingua mea\nfáucibus meis, si non memínero tui, allelàia, alleluia. Y. Super flumina Babylónis illic sédimus et fiévimus, dum recordarémur tui, Sion. — Adhæreat lingua mea.\nLectio ij.\nNDE, qui hoc sentit de\nChristo, quod non est de\nunico Dei Filio sentiéndum,\nnon petit in ejus nómine,\netiàmsi non táceat litteris ac\nsyllabis Christum : quóniam in\nejus nómine petit, quem cógitat, cum petit. Qui vero quod\nest de illo sentiéóndum sentit,",
+ "chars": 2280,
+ "word_count": 394,
+ "mean_conf": 89.86,
+ "weak_pct": 7.36,
+ "weak_words": [
+  [
+   19.8,
+   "xudit"
+  ],
+  [
+   55.5,
+   "veritatis,"
+  ],
+  [
+   59.0,
+   ":"
+  ],
+  [
+   67.3,
+   "diligámus"
+  ],
+  [
+   62.1,
+   "Deus"
+  ],
+  [
+   28.3,
+   "allelàia."
+  ],
+  [
+   63.7,
+   "E;"
+  ],
+  [
+   67.2,
+   "Afia."
+  ],
+  [
+   55.8,
+   "lelüia."
+  ],
+  [
+   44.3,
+   "faciámus."
+  ],
+  [
+   64.0,
+   "lPaschze,"
+  ],
+  [
+   61.0,
+   "y."
+  ],
+  [
+   32.4,
+   "&ly."
+  ],
+  [
+   61.4,
+   "x"
+  ],
+  [
+   34.3,
+   "cu"
+  ],
+  [
+   61.1,
+   "OCTAVAM"
+  ],
+  [
+   11.5,
+   " PASCH/E."
+  ],
+  [
+   40.7,
+   "831"
+  ],
+  [
+   54.7,
+   "Ib"
+  ],
+  [
+   58.3,
+   "Augustíni"
+  ],
+  [
+   8.7,
+   "Episcopi."
+  ],
+  [
+   67.2,
+   "meno."
+  ],
+  [
+   6.9,
+   "lüia,"
+  ],
+  [
+   0.0,
+   "allelàia,"
+  ],
+  [
+   25.5,
+   "alleluia."
+  ],
+  [
+   35.9,
+   "flumina"
+  ],
+  [
+   56.9,
+   "Adhz-"
+  ],
+  [
+   63.7,
+   "syllabis"
+  ],
+  [
+   61.4,
+   "sentiéóndum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

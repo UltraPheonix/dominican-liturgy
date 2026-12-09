@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 657,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "N [.— mem Il. INFRA HERBDI\n\nCDUDUM sacráta péctora\nTua replésti grátia :\n\nDimitte nunc peccámina,\n\nEt da quiéta témpora.\n\nSir laus Patri cum Filio,\nSancto simul Paráclito :\nNobisque mittat Filius\nCharisma sancti Spíritus,\n\nAmen.\n\nf. Repléti sunt omnes Spíritu\nsancto, alleluia. Hj. Et coepérunt loqui, alleiuia.\n\nAd Magnificat Ana. Héódie\ncompléti sunt dies Pentecóstes,\nalleluia : hódie Spiritus sanctus in igne discipulis appáruit : et tribuens eis charismatum dona misit eos in univérsum mundum  pradicáre, et\ntestificárl : Qui crediderit, et\nbaptizátus fuerit, salvus erit,\nalleliia. Oratio.\nD EUS, qui hodiérnadie corda\n\nfidélium sancti Spiritus illustratióne docuisti : da nobis\nin eódem Spiritu recta sápere,\net de ejus semper consolatióne\ngaudére. Per Dóminum... in\nunitáte ejusdem.\n\n* Idem modus servetur in\nVesperis quotidie usque ad\nVesperas Sabbati sequentis\nexclusive, nisi quod Antiphona\nad Magnificat et Oratio de\nFeria Occurrente dicentur, ut\nsuis locis notatum est.\n\nFERIA SECUNDA.\nTOTUM DUPLEX.\n\n, AD MATUTINUM.\nInvitatorium, Repléti sunt\nomnes Spiritu sancto, * Alleluia.\n\nHymnus Jam Christus astra\nascénderat., pag. 563.\n. . IN NOCTURNO.\nSuper Psalmos sola Aua. Fa-\n: ctus est repénte de cælo sonus\n—\n\nadveniéntis spiritus veheméntis, alleluia, alleluia. Psalmi ut\nin Nocturno Festi, pag. 563.\n\nX. Replétisunt omnes Spiritu\nsancto, alleluia. Ey, Et ccepérunt loqui, alleluia.\n\nLéctio sancti Evangelii\nsecundum Joánnem.\n\nLectio j. Cap. 3.\n\nIE illo témpore : Dixit Jesus\n\nNicodémo :Sic Deus diléxit\nmundum, ut Fílium suum unigénitum daret : ut omnis, qui\ncredit in eum, non péreat, sed\nhábeat vitam ætérnam. Et réliqua.\n\nHomilía sancti Augustini\nEpiscopi.\n\n(Tract. t2. in Joann.)\nOSTIS, fratres, quia invidia diáboli mors intrávit\nin mundum. Jesus autem Fiílius Dei mortem suscépit, et\nmortem suspéndit in cruce, et\nde ipsa morte liberántur mortáles, Sicut, inquit, Moyses\nexaltávit serpéntem in desérto, ita exaltári opórtet Filium\nhóminis, Magnum sacraméntum, Quéómodo, qui intuebántur illum serpéntem, non perÍbant mórsibus serpéntum ;\nsic, qui intuéntur fide mortem\nChristi, sanántur a mórsibus\npeccatórum. Sed illi sanabán-\ntur ad vitam temporàálem; hi\n\nautem ad vitam ætérnam.\n\nRi. j. Jam non dicam vos servos, sed amicos meos, quia\nómnia cognovístis, quæ operátus sum in médio vestri, alleluia, * Accipite Spiritum sanctum in vobis Paráclitum : ipse\nest, quem Pater mittet vobis,\nalleiáia. Y, Quorum remiseritis peccáta, remittuntur eis, —\nAccipite Spiritum sanctum.",
+ "chars": 2491,
+ "word_count": 403,
+ "mean_conf": 86.53,
+ "weak_pct": 11.17,
+ "weak_words": [
+  [
+   0.0,
+   "[.—"
+  ],
+  [
+   2.4,
+   "mem"
+  ],
+  [
+   30.4,
+   "HERBDI"
+  ],
+  [
+   1.7,
+   "CDUDUM"
+  ],
+  [
+   12.4,
+   ":"
+  ],
+  [
+   41.5,
+   "Sir"
+  ],
+  [
+   36.1,
+   "Filio,"
+  ],
+  [
+   69.7,
+   "Charisma"
+  ],
+  [
+   22.2,
+   "alleluia."
+  ],
+  [
+   28.3,
+   "alleiüia."
+  ],
+  [
+   58.5,
+   "Héódie"
+  ],
+  [
+   39.0,
+   "allelüia"
+  ],
+  [
+   56.3,
+   ":"
+  ],
+  [
+   49.4,
+   " pradicáre,"
+  ],
+  [
+   0.5,
+   "alleliia."
+  ],
+  [
+   31.5,
+   "docuisti"
+  ],
+  [
+   60.8,
+   "ejüsdem."
+  ],
+  [
+   4.6,
+   "omnes"
+  ],
+  [
+   60.3,
+   "Spiritu"
+  ],
+  [
+   58.0,
+   "sancto,"
+  ],
+  [
+   58.0,
+   "*"
+  ],
+  [
+   57.4,
+   "ascénderat.,"
+  ],
+  [
+   32.2,
+   ":"
+  ],
+  [
+   66.2,
+   "ctus"
+  ],
+  [
+   43.8,
+   "|"
+  ],
+  [
+   43.8,
+   "————"
+  ],
+  [
+   36.2,
+   "alleluia,"
+  ],
+  [
+   65.5,
+   "563."
+  ],
+  [
+   49.8,
+   "X."
+  ],
+  [
+   56.2,
+   "ccepé-"
+  ],
+  [
+   21.0,
+   "allelüia."
+  ],
+  [
+   2.2,
+   "Evangelii"
+  ],
+  [
+   31.1,
+   "IE"
+  ],
+  [
+   61.2,
+   "Joann.)"
+  ],
+  [
+   41.9,
+   "Fií-"
+  ],
+  [
+   12.0,
+   "Moyses"
+  ],
+  [
+   40.2,
+   "Quéómodo,"
+  ],
+  [
+   60.1,
+   "mórsibus"
+  ],
+  [
+   39.6,
+   "temporàálem;"
+  ],
+  [
+   0.0,
+   "Ri."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.63
+}

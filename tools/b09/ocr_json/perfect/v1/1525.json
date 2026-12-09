@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1525,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "BENEDICTIONES\n\n[*\nBENEDICTIO AQU/E\nCUM RELIQUIIS S. PETRI\nMARTYRIS.\n\nSacerdos stolam deferens di-\n\nt:\n\nd Adjutórium nostrum in\n\nnómine Dómini. K. Qui fecit\n\ncelum et terram.\n\nDóminus vobíscum.ly. Et cum\n\nspíritu tuo.\n\nOrémus. Oratio.\nDeus, qui ad salutem humáni géneris, máxima\n\nquaeque sacraménta in aquá-\n\nrum substántia condidisti, adésto propitius invocatiónibus\nnostris, et eleménto huic aquae,\nquod beáti Petri Mártyris tui\nvirtute consignámus, virtutem\ntuæ bene» dictiónis infunde :\nut per intervéntum ejusdem\nMártyris tui, sit fidélibus tuis\nin remédium salutáre, dæmones ab eis ejíciens, morbos ac\ninfirmitátes córporis et ánimae\nrepéllens : et praesta, ut quicumque eam sumpserint, vel\nea aspérsi fuerint, ab omni adversitáte ánimæ et córporis\nliberéntur, et utriusque hóminis recipiant sanitátem. Per\n\nChristum Dóminum nostrum.\n\nK. Amen.\n\nOrémus. Oratio.\n\nMMENSAM cleméntiam tuam,\nomnipotens ætérne Deus,\nhumiliter implorámus : ut hos\nfidéles tuos, ad reliquias beáti\nPetri Mártyris devóte accedéntes, et ejus suffrágia postulántes, tua ineffábili virtute\nbene *dícere dignéris : ut\nper intervéntum ejuisdem Mártyris tui ab omni ægritudine\nmentis et córporis liberáti,\ntuáque hic et ubíque miseriCórdia custoditi, et grátia sal-\n\n* —\nRERUM VARI, 219*\n\nváti, post hujus quoque viæ ac\nvitae cursum, ad ætérna mereántur gáudia pervenire. Per\nChristum Dóminum nostrum.\nK. Amen.\n\nBENEDICTIO OLIVARUM\nIN FESTO S. PETRI MARTYRIS.\n\nSacerdos stolam deferens dieat :\n\nXY. Adjutórium nostrum in\nnómine Dómini. K. Qui fecit\ncœlum et terram.\n\nDóminus vobíscum. K.Et cum\nspíritu tuo.\n\nOrémus. Oratio.\nDo Jesu Christe, Fili\n\nDei vivi, béne »I«dic olívas istas supplicatiónibus nostris : et infunde eis, Dómine,\nper virtutem sanctae Cru »I«cis,\net per intercessiónem beáti Petri Mártyris, benedictiónem\ncæléstem, qui eas ad repelléndas ténebras humáno géneri\ntribuísti : talémque benedictiónemsignáculosanctze Cru»I«cis\naccípiant, ut in quibuscuómque\nlocis pósitæ fuerint, discédant\nprincipes tenebrárum, et contremíscant, et fugiant pávidi,\ncum ómnibus minístris suis, dc\nlocis vel habitatiónibus illis :\nnon ibi nóceant fulmina, et\ntempestátes; non fructus terrae\nconsumat, aut depérdat ulla\nintempéries eleménti; nihilque\ninquiétet aut moléstet serviéntes tibi omnipoténti Deo : Qui\nvivis et regnas per ómnia sæcula sæculórum. ly. Amen.\n\nAspergantur aqua benedicta.\nBENEDICTIO PALMARUM\nVEL ALIORUM RAMORUM\nIN EODEM FESTO.\n\nSacerdos stolam deferens di-\n\ncat :",
+ "chars": 2456,
+ "word_count": 372,
+ "mean_conf": 87.63,
+ "weak_pct": 8.87,
+ "weak_words": [
+  [
+   35.0,
+   "[*"
+  ],
+  [
+   46.9,
+   "d"
+  ],
+  [
+   69.6,
+   "celum"
+  ],
+  [
+   17.4,
+   "vobíscum.ly."
+  ],
+  [
+   60.7,
+   "propitius"
+  ],
+  [
+   0.0,
+   "nostris,"
+  ],
+  [
+   0.0,
+   "et"
+  ],
+  [
+   55.9,
+   "aquae,"
+  ],
+  [
+   43.3,
+   "bene»"
+  ],
+  [
+   60.8,
+   "dzemo-"
+  ],
+  [
+   9.8,
+   "ánimae"
+  ],
+  [
+   8.6,
+   "utriüsque"
+  ],
+  [
+   30.5,
+   "zetérne"
+  ],
+  [
+   12.0,
+   "*dícere"
+  ],
+  [
+   59.8,
+   "ejüisdem"
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   51.5,
+   "—"
+  ],
+  [
+   0.0,
+   "VARI,"
+  ],
+  [
+   45.3,
+   "vobíscum."
+  ],
+  [
+   45.3,
+   "K.Et"
+  ],
+  [
+   50.3,
+   "Do"
+  ],
+  [
+   47.7,
+   "»I«dic"
+  ],
+  [
+   37.6,
+   "infunde"
+  ],
+  [
+   39.8,
+   "sanctae"
+  ],
+  [
+   11.1,
+   "»I«cis,"
+  ],
+  [
+   53.2,
+   "tri"
+  ],
+  [
+   33.4,
+   "Cru»I«cis"
+  ],
+  [
+   56.2,
+   "quibuscüómque"
+  ],
+  [
+   0.0,
+   "principes"
+  ],
+  [
+   31.0,
+   "terrae"
+  ],
+  [
+   14.9,
+   "nihilque"
+  ],
+  [
+   50.3,
+   "seeculórum."
+  ],
+  [
+   60.4,
+   "ly."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

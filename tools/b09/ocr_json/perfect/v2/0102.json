@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 102,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "20 DOMINICA\n\nHymnus ómnibus sanctis\nejus : * filiis Israel, pópulo appropinquánti sibi.\n\nHic non dicitur Glória Patri.\n\nP3almus-149,\n\nCantate Dómino canticum\nnovum : * laus ejus in ecclésia sanctórum.\n\nLætétur Israel in eo qui fecit\neum : * et filii Sion exsultent in\nrege suo.\n\nLaudent nomen ejus in choro : * in tympano, et psaltério\npsallant ei :\n\nQuia beneplácitum est Dómino in pópulo suo : * et exaltábit mansuétos in salutem.\n\nExsultábunt sancti in glória : * lætabuntur in cubílibus\nsuis.\n\nExaltatiónes Dei in gutture\neórum : *et gládii ancípites in\nmánibus eórum :\n\nAd faciéndam vindíctam in\nnatiónibus : * increpatiónes in\npópulis.\n\nAd alligándos reges eórum in\ncompédibus:*et nóbiles eórum\nin mánicis férreis.\n\nUt fáciant in eis judícium\nconscriptum : * glória hæc est\nómnibus sanctis ejus.\n\nHic non dicitur Glória Patri.\n\nPsalmus\nLaudate Dóminum, in sanctis ejus : * laudáte eum in\nfirmaménto virtutis ejus.\n\nLaudáte eum in virtutibus\nejus : * laudáte cum secundum\nmultitudinem — magnitudinis\nejus.\n\nLaudáte eum in sono tubæ :*\nlaudáte eum in psaltério, et cíthara.\n\nLaudáte eum in tympano, et\nchoro : * laudàte eum in chordis et órgano.\nAD LAUDES.\n\nLaudáte eum in cymbalis be.\n\nnesonántibus : * laudáte eum\n\nin cy mbalis jubilatiónis : * omnis spíritus laudet Dóminum.\n\nDOMINICIS AB. OCTAVA\nEPIPHANI/E AD SEPTUAGES,\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nSuper Psalmos Laudum sola\nAna. Regnávit Dóminus pra\ncínctus fortitudine cum decóre\nvirtutum : cujus sedes paráta\nest in ætérnum.\n\nQUATUOR DOMINICIS\n\nPROXIMIS POST OCT. PASCHAE :\n\nSuper Psalmos Laudum sola\nAna. Alleluia, alleluia. * Pradicta Antiphona dicatur ad\nLaudes super Psalmos etiam\nferialibus diebus inter diem\nOctavam Paschæ et Ascensionem Domini, quando de Tempore agitur.\n\nIN DOMINICIS ADVENTUS :\nCapitulum. Jer. 25.\nCCE dies véniunt, dicit Dóminus, et suscitábo David\ngermen justum : et regnábit\nrex, et sápiens erit : et fáciet\njudicium et justítiam in terra.\nEH. Deo fiis. * Sicque ad\nomnia Capitula respondetur\nsemper : Deo grátias.\nHymnus.\nOX clara ecce íntonat,\nObscura quæque íncrepat:\nPellántur éminus sómnia,\nAb æthere Christus prómicat.\n\nMENS jam resurgat tórpida,\nQuæ sorde exstat sáucia :\nSidus refulget jam novum,\n\nUt tollat omne nóxium.\n\nE SURSUM Agnus míttitur\nLaxáre gratis débitum :\nOmnes proindulgéntia\nVocem demus cum lácrimis:",
+ "chars": 2324,
+ "word_count": 389,
+ "mean_conf": 90.0,
+ "weak_pct": 6.43,
+ "weak_words": [
+  [
+   42.2,
+   "P3almus-149,"
+  ],
+  [
+   41.7,
+   ":"
+  ],
+  [
+   41.7,
+   "*"
+  ],
+  [
+   50.7,
+   "filii"
+  ],
+  [
+   64.0,
+   "*et"
+  ],
+  [
+   50.4,
+   "multitüdinem"
+  ],
+  [
+   41.6,
+   "laudàte"
+  ],
+  [
+   53.7,
+   "||"
+  ],
+  [
+   54.6,
+   "Laudáte"
+  ],
+  [
+   54.6,
+   "eum"
+  ],
+  [
+   65.0,
+   "cy"
+  ],
+  [
+   65.0,
+   "mbalis"
+  ],
+  [
+   68.3,
+   "AB."
+  ],
+  [
+   53.3,
+   "pra"
+  ],
+  [
+   58.3,
+   "fortitüdine"
+  ],
+  [
+   19.0,
+   "PASCHAE"
+  ],
+  [
+   24.2,
+   "Allelüia,"
+  ],
+  [
+   58.9,
+   "25."
+  ],
+  [
+   50.2,
+   "fáciet"
+  ],
+  [
+   66.2,
+   "EH."
+  ],
+  [
+   0.0,
+   "fiis."
+  ],
+  [
+   26.9,
+   "zethere"
+  ],
+  [
+   36.5,
+   "nóxium."
+  ],
+  [
+   48.9,
+   "proindulgéntia"
+  ],
+  [
+   53.3,
+   "lácrimis:"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

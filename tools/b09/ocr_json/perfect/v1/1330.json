@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 1330,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "24* IN ANNIVERSARIO DE\n\nad salutem. Hzc est post\nSynagógam quidem vocáta,\nsed ante Synagógam promiíssa.\nHec enim jam in primo hómine praefiguráta est. Nam sicut\nex Ade látere fabricáta est\nHeva, ita ex córpore Christi\net vulnere redémpta crevit\nEcclésia.\n\nQUARTA DIE.\nSermo sancti Bernárdi\nAbbátis.\n(Serm. 76. in Ps. Qui hábitat.)\nLectio iij.\n\nESTANTUR sacre litterae,\nT olim pósitum in Paradíso\nprimum Adam, ut operarétur .\net custodiret illum. Sic secundus Adam in ecclésia sanctórum, in congregatióne suórum,\nin horto deliciárum, (síquidem\ndelíciæ suæ esse cum fíliis hóminum) ita, inquam, et ipse\nDóminus est in loco isto, ut\noperétur atque custódiat. Porro Angelos ascendéntes et descendéntes esse in loco isto,\npatriarchális ipsa vísio maniféstat. Ascendéntes, ut vídeant\nfáciem Patris; descendéntes,\nut provídeant nobis.\n\nQUINTA DIE.\nSermo S. Bernárdi Abbátis.\n(Serm. 4. in Dedic. Ecclesiae.)\nLectio iij.\n\nUIS Ecclésia paríetes san-\n\nctos dicere vereátur, quos|\nmánus  sacrátæ Pontificum\ntantis sanctificavére mystériis?\nEx tunc quoque, et deínceps,\nsanctárum ínibi lectiónum resultáre frequéntia, sanctárum\noratiónum devóta murmuráre\nsusurria, sanctárum reliquiárum honorári beáta præséntia, |.\nsanctórum spirítuum indeféssa |.\nnóscitur custódia vigiláre. i\nDICATIONIS ECCLESIE.\n\nSEXTA DIE.\nSermo S. Bernárdi Abbátis,\n(Serm. 1. de ead. festiy.\nLectio iij.\n\nTE ws hodiérna, fratres\n\ntanto nobis debet esse qe.\nvótior, quanto familiárior est,\nNam céteras quidem Sanctó.\nrum solemnitátes cum iliis\nEcclésiis habémus communes :\nhæc vero nobis sic própria est,\nut necésse sit vel a nobis eam,\nvel a némine celebrári. Nostra\nest, quia de Ecclésia nostra :\nmagis autem nostra, quia de\nnobis ipsis.\n\nIN OCTAVA\nDEDICA'TTIONIS ECCLESLE.\nSIMPLEX.\n\nQuæ hic notata non sunt fiant\nut in Festo, servato modo\nOctava diei Simplicis.\n\nIN I. NOCTURNO.\n\nLectiones de Feria currente.\n\nIN II. NOCTURNO.\nSermo sancti Bernárdi\nAbbátis.\n\n(Serm. 2. de festiv. Dedic.)\nLectio iv.\n\nLIM rex gloriósus, et proO phéta Dómini David sanctus, religiósa quadam coepit\ncogitatióne movéri : indignum\njudicans, quod nullam adhuc\nDóminus Sábaoth domum habéret in terris : ipse vero domum inhabitáret régiæ dignitátis. Hoc ipsum, fratres, nos\nquoque decet cogitáre fidéliter, et viriliter efféctui mancipáre. Nam quod, licet Deo\nplacuerit cogitátio illa Pro-\n\nphétze, opus tamen reservátum\nest Salomóni, ália rátio et",
+ "chars": 2385,
+ "word_count": 371,
+ "mean_conf": 90.75,
+ "weak_pct": 5.39,
+ "weak_words": [
+  [
+   66.5,
+   "promiíssa."
+  ],
+  [
+   50.2,
+   "praefiguráta"
+  ],
+  [
+   43.7,
+   "Ade"
+  ],
+  [
+   60.8,
+   "Paradíso"
+  ],
+  [
+   38.3,
+   "."
+  ],
+  [
+   22.6,
+   "suze"
+  ],
+  [
+   2.6,
+   "Ecclésia"
+  ],
+  [
+   49.3,
+   "mánus"
+  ],
+  [
+   0.3,
+   " sacrátee"
+  ],
+  [
+   57.7,
+   "i"
+  ],
+  [
+   45.7,
+   "ECCLESIE."
+  ],
+  [
+   17.4,
+   "festiy."
+  ],
+  [
+   48.5,
+   "TE"
+  ],
+  [
+   38.5,
+   "ws"
+  ],
+  [
+   44.9,
+   "iliis"
+  ],
+  [
+   49.2,
+   "DEDICA'TTIONIS"
+  ],
+  [
+   66.8,
+   "Octava"
+  ],
+  [
+   20.4,
+   "jüdicans,"
+  ],
+  [
+   49.9,
+   "et"
+  ],
+  [
+   49.9,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

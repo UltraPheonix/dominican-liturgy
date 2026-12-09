@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 180,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "98 FERIA SEXTA .\n\nQuis similis tui in fórtibus Dómine? * quis símilis tui, magníficus in sanctitáte, terribilis\natque laudabilis, fáciens nirabilia ?\n\nExtendisti manum tuam, 9 et\ndevorávit eos terra. * Dux fuísti in misericórdia tua pópulo\nquem redemísti :\n\nEt portásti eum in fortitudine\ntua, * ad habitáculum sanctum\ntuum.\n\nAscendérunt pópuli, et iráti\nsunt : * dolóres obtinuérunt\nhabitatóres Philisthiim.\n\nTunc conturbáti sunt príncipes Edom, robustos Moab obtinuit tremor : * obriguérunt\nomnes habitatóres Chánaan.\nIrruat super eos formído et\n\npavor,*in magnitudine bráchii\ntui :\n\nFiant immóbiles quasi lapis, *\ndonec  pertránseat —pópulus\ntuus Dómine, * donec pertránseat pópulus tuus iste, quem\npossedisti.\n\nIntroduces cos, et plantábis in\nmonte hercditátis tuae, * firmíssimo habitáculo tuo quod operátus es Dómine :\n\nSanctuárium tuum Dómine,\nquod firmavérunt manus tuæ, *\nDóminus regnábit in aetérnum\net ultra.\n\nIngréssus est enim eques Phárao cum curribus et equitibus\nejus in mare : * et reduxit\nsuper eos Dóminus aquas\nmaris :\n\nFilii autem Israel ambulavérunt per siccum * in médio\nejus.\n\nAua iv. In aetérnum Dóminus\nregnábit, et ultra.\n\nPs. 148. Laudáte Dóminum de\ncmlis.,, et ceteri, pag. 83. et\npag. 84.\nAD MATUTINUM,\n\nx — ——\nAna v. In sanctis ejus laudáte\nDeum.\nCapitulum, Hymnus et Y. pro\nTemporum varietate, ut no.\ntantur Feria secunda ad Lay.\ndes in Psalterio, pag. 6o,\n\nIN ADVENTU :\nAd Benedictus Antiphon\npropria; Preces feriales, ut\npag. 61,; Oratio Dominicae.\n\nAH OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AU OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAd Benedictus, Ana. In sanctitáte serviámus Dómino, et\nliberábit nos ab inimícis nosíris.\n\nPreces ut pag. 61.; Oratio Dominicae,\n\nFERIIS QUINTIS\nPOST SEPTUAGESIMAM\nET SEXAGESIMAM :\n\nAd Benedictus Antiphona\nquæ per hebdomadam dicenda\nproprio Ioco notata fuerit; Preces ut pag. 6r.; Oratio Dominicae.\n\nA FERTA QUINTA POST CINERES\nAD FERIAM QUINTAM POST\nDOMINICAM IN PASSIONE\n\nINCLUSIVE :\n\nAd Benedictus Antiphona\npropria; Preces ut pag. 6r\nOratio propria.\n\nQuæ hic notata non sunt fiant\n\nut Feria secunda in Psalteno\n\nnotatum est. Te\n——————-—7\n\nFERIA SEXTA.\nAD MATUTINUM.\n\nInvitatorium, Dóminum, qu\nfecit nos, * Veníte adorému»\nTE sd",
+ "chars": 2191,
+ "word_count": 364,
+ "mean_conf": 87.97,
+ "weak_pct": 8.52,
+ "weak_words": [
+  [
+   14.1,
+   "similis"
+  ],
+  [
+   53.7,
+   "magní-"
+  ],
+  [
+   51.3,
+   "laudabilis,"
+  ],
+  [
+   50.8,
+   "9"
+  ],
+  [
+   16.8,
+   "magnitudine"
+  ],
+  [
+   26.0,
+   "—pópulus"
+  ],
+  [
+   23.7,
+   "Dómine,"
+  ],
+  [
+   23.7,
+   "*"
+  ],
+  [
+   62.3,
+   "hercditátis"
+  ],
+  [
+   41.9,
+   "tuae,"
+  ],
+  [
+   0.0,
+   "Dómine,"
+  ],
+  [
+   53.9,
+   "tuze,"
+  ],
+  [
+   65.1,
+   "redüxit"
+  ],
+  [
+   57.2,
+   "Aüa"
+  ],
+  [
+   38.9,
+   "cmlis.,,"
+  ],
+  [
+   0.0,
+   "MATUTINUM,"
+  ],
+  [
+   38.2,
+   "x"
+  ],
+  [
+   65.4,
+   "—"
+  ],
+  [
+   42.7,
+   "——"
+  ],
+  [
+   46.4,
+   "|"
+  ],
+  [
+   52.5,
+   "AH"
+  ],
+  [
+   46.8,
+   "AU"
+  ],
+  [
+   50.1,
+   "Benedictus"
+  ],
+  [
+   1.6,
+   "QUINTA"
+  ],
+  [
+   28.5,
+   "Quze"
+  ],
+  [
+   41.6,
+   "Te"
+  ],
+  [
+   10.9,
+   "——————-—7"
+  ],
+  [
+   44.3,
+   "qu"
+  ],
+  [
+   53.2,
+   "adorému»"
+  ],
+  [
+   43.3,
+   "TE"
+  ],
+  [
+   43.3,
+   "sd"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

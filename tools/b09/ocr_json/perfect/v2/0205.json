@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 205,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "SABBATO /\n\nVidit Dóminus, et ad iracundiam concitátus est : * quia\nprovocavérunt eum fílii sui et\nfiliae.\n\nEt ait : * Abscóndam fáciem\nmeam ab eis, * et considerábo\nnovíssima eórum :\n\nGenerátio enim pervérsa est,*\net infidéles filii.\n\nIpsi me provocavérunt in eo,\nqui non erat Deus, * et irritavérunt in vanitátibus suis :\n\nEt ego provocábo cos in eo,\nqui non est pópulus, * et in\ngente stulta irritábo illos.\n\nIgnis succénsus est in furóre\nmeo, * et ardébit usque ad inférni novissima :\n\nDevorabitque terram cum\ngérmine suo, * et móntium fundaménta combuuret.\nCongregábo super eos mala, *\net sagíttas meas complébo in\neis.\n\nConsuméntur fame, * et devorábunt eos aves morsu amarissimo :\n\nDentes bestiárum immiíttam\nIn Cos, * cum furóre trahéntium. Super terram, atque serpéntium. j\n\n, Foris vastábit eos gládius, et\nintus pavor, * juvenem simul\naC virginem, lacténtem cum\nhómine sene.\n\nDixi : Ubinam sunt? * cessáre fáciam ex homínibus memóriam eórum.\n\n*ed propter iram inimicórum\ndístuli : * ne forte superbírent\nhostes eórum,\n\nEt dicerent : Manus nostra\n*xcélsa, et non Dóminus, * feCet hæc ómnia.\n\nGens absque consilio est, et\n\nSine prudéntia, * Utinam sápe-\n\nlent, et intellígerent, ac novís- |-\n\n*5ima  providérent.\nWu 2 M\n\nQuómodo persequátur unus\nmille, * et duo fugent decem\nmillia ?\n\nNonne ideo, quia Deus suus\nvéndidit eos, * et Dóminus conclusit illos?\n\nNon enim est Deus noster ut\ndii eórum : * et inimíci nostri\nsunt judices.\n\nDe vínea Sodomórum, vínea\neórum, * et de suburbánis Gomórrhæ :\n\nUva eórum uva fellis, * et botri amarissimi.\n\nFel dracónum vinum eórum, *\net venénum áspidum insanàbile.\n\nNonne hzc cóndita sunt apud\nme, * et signáta in thesáuris\nmeis?\n\nMea est ultio, et ego retribuam in témpore, * ut labátur\npes eórum :\n\nJuxta est dies perditiónis, * et\nadésse festinant témpora.\n\nJudicábit Dóminus pópulum\nsuum, * et in servis suis miserébitur :\n\nVidébit quod infirmáta sit\nmanus, * et clausi quoque defecérunt, * residuíque consumpti\n\nsunt.\n\nEt dicet : Ubi sunt dii eórum, *\nin quibus habébant fidáciam?\n\nDe quorum víctimis comedébant ádipes, * et bibébant vinum libáminum :\n\nSurgant, etopituléntur vobis,*\netin necessitáte vos prótegant.\n\nVidéte quod ego sim solus, *\net non sit álius Deus praeter me:\n\nEgo occidam, et ego vívere\nfáciam : * percutiam, et ego sanábo, * et non est qui de manu mea possit eruerc,\n\nLevábo ad calum manum\nmcam, et dicam : * Vivo ego\nin zerérnum.",
+ "chars": 2401,
+ "word_count": 436,
+ "mean_conf": 88.68,
+ "weak_pct": 7.34,
+ "weak_words": [
+  [
+   16.9,
+   "filiae."
+  ],
+  [
+   66.6,
+   "filii."
+  ],
+  [
+   65.1,
+   "irrita-"
+  ],
+  [
+   63.8,
+   "meo,"
+  ],
+  [
+   54.2,
+   "daménta"
+  ],
+  [
+   64.6,
+   "combuüret."
+  ],
+  [
+   35.5,
+   "Dentes"
+  ],
+  [
+   38.3,
+   "immiíttam"
+  ],
+  [
+   59.1,
+   "In"
+  ],
+  [
+   69.3,
+   "Cos,"
+  ],
+  [
+   46.0,
+   "j"
+  ],
+  [
+   65.1,
+   "intus"
+  ],
+  [
+   9.1,
+   "virginem,"
+  ],
+  [
+   36.3,
+   "lacténtem"
+  ],
+  [
+   12.8,
+   "dicerent"
+  ],
+  [
+   50.8,
+   "Cet"
+  ],
+  [
+   42.2,
+   "consilio"
+  ],
+  [
+   36.0,
+   "Sine"
+  ],
+  [
+   68.7,
+   "intellígerent,"
+  ],
+  [
+   43.0,
+   "*5ima"
+  ],
+  [
+   43.0,
+   " providérent."
+  ],
+  [
+   4.9,
+   "Wu"
+  ],
+  [
+   51.9,
+   "2"
+  ],
+  [
+   29.5,
+   "M"
+  ],
+  [
+   56.0,
+   "millia"
+  ],
+  [
+   47.3,
+   "ideo,"
+  ],
+  [
+   0.0,
+   "judices."
+  ],
+  [
+   38.2,
+   "insanà-"
+  ],
+  [
+   17.8,
+   "Nonne"
+  ],
+  [
+   17.8,
+   "hzc"
+  ],
+  [
+   27.2,
+   "praeter"
+  ],
+  [
+   10.7,
+   "zerérnum."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

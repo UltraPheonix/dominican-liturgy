@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 925,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "n n\nDIE Ii. OCTOELRIS. 5S, AP\n\nv\n\nópera digitórum tuórum : *\nlunam et stellas, quæ tu fundásti.\nuid est homo, quod memor\nes ejus? * aut filius hóminis,\nuóniam visitas eum ?\n\nMinuisti eum paulo minus ab\nAngelis, $ glória et honóre coronásti eum ; * et constituisti\neum super ópera mánuum tuárum.\n\nOmnia subjecísti sub pédibus\nejus, * oves et boves univérsas :\ninsuper et pécora campl.\n\nVólucres caeli, et pisces maris, * qui perámbulant sémitas\nmaris.\n\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra!\n\nAna. Dóminus Deus cili et\nterræ, ipse mittet Angelum\nsuum coram te.\n\nPsalmus to.\n: Dómino confído : quómodo dicitis ánimæ mee : *\nTránsmigra in montem sicut\npasser?\n\nQuóniam ecce peccatóres intendérunt arcum, $ paravérunt\nsagittas suas in pháretra, * ut\nsagittent in obscuro rectos\ncorde.\n\nQuóniam qu;e perfecísti, destruxérunt : * justus autem\nquid fecit?\n\nDóminus in templo sancto\nsuo, * Dóminus in caelo sedes\nejus :\n\nOculi ejus in páuperem respíiciunt : * pálpebrae ejus intérrogant filios hóminum.\n\nDóminus intérrogat justum\net impium : * qui autem diligit iniquitátem, odit ánimam.\nsuam.\n\nPluet super peccatóres láqueos : * jgnis, et sulphur, et\n\nmdi\n\nspiritus procellárum pars càlicis eórtim,\n\nQuóniam justus Dóminus et\njustitias diléxit : * æquitátem\nvidit vultus ejus,\n\nAna. Deus meus misit Angcelum suum, et conclusit ora leónum, et non nocuérunt mihi,\n\nPsalmus t4.\nDomine quis habitabit in\ntabernáculo tuo? * aut\nquis requiéscet in monte sancto tuo?\n\nQui ingréditur sine mácula, *\net operatur justitiam :\n\nQui lóquitur veritátem in\ncorde suo, * qui non egit dolum in lingua sua :\n\nNec fecit próximo suo malum, * et oppróbrium non accépit advérsus próximos suos.\n\nAd níhilum deductus est in\nconspéctu ejus malígnus : *\ntiméntes autem Dóminum gloríficat :\n\nQui jurat próximo suo, et\nnon décipit, $ qui pecuniam\nsuam non dedit ad usuram, *\net munera super innocéntem\nnon accépit.\n\nQui facit hæc, * non. movébitur in cetérnum.\n\nAna. Bene ambulétis, et Dóminus sit in itínere vestro, et\nAngelus ejus comitétur vobiscum.\n\nV. Stetit Angelus juxta aram\ntempli. Ei. Habens thuribulum\náureum in mant sua.\n\nDe libro Exodi,\nLectio j. Cap. 23.\n\nCCE ego mittam Angelum\nputs qui præcédat te, et\ncustódiat in via, et introdácat\nin locum quem parávi. Obsér-\nva eum, et audi vocem ejus,\nnec contemnéndum putes :",
+ "chars": 2332,
+ "word_count": 419,
+ "mean_conf": 88.81,
+ "weak_pct": 8.35,
+ "weak_words": [
+  [
+   56.7,
+   "n"
+  ],
+  [
+   48.2,
+   "n"
+  ],
+  [
+   46.0,
+   "OCTOELRIS."
+  ],
+  [
+   68.0,
+   "5S,"
+  ],
+  [
+   0.0,
+   "v"
+  ],
+  [
+   59.4,
+   ":"
+  ],
+  [
+   42.0,
+   "$"
+  ],
+  [
+   18.4,
+   "constituisti"
+  ],
+  [
+   11.3,
+   "ánimze"
+  ],
+  [
+   41.5,
+   "mee"
+  ],
+  [
+   57.9,
+   "obscüro"
+  ],
+  [
+   11.2,
+   "qu;e"
+  ],
+  [
+   45.2,
+   "perfecísti,"
+  ],
+  [
+   29.2,
+   "caelo"
+  ],
+  [
+   38.3,
+   "respíi-"
+  ],
+  [
+   51.8,
+   "ciunt"
+  ],
+  [
+   57.9,
+   ":"
+  ],
+  [
+   53.3,
+   "mdi"
+  ],
+  [
+   40.9,
+   "spiritus"
+  ],
+  [
+   63.0,
+   "càli-"
+  ],
+  [
+   61.2,
+   "eórtim,"
+  ],
+  [
+   69.3,
+   "justitias"
+  ],
+  [
+   33.8,
+   "Angce-"
+  ],
+  [
+   19.1,
+   "conclüsit"
+  ],
+  [
+   64.2,
+   "t4."
+  ],
+  [
+   0.0,
+   "habitabit"
+  ],
+  [
+   0.9,
+   "justitiam"
+  ],
+  [
+   50.8,
+   "veritátem"
+  ],
+  [
+   69.5,
+   "in"
+  ],
+  [
+   66.9,
+   "sua"
+  ],
+  [
+   19.6,
+   ":"
+  ],
+  [
+   62.1,
+   "ríficat"
+  ],
+  [
+   38.6,
+   "Aia."
+  ],
+  [
+   41.0,
+   "vobis-"
+  ],
+  [
+   46.2,
+   "puts"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

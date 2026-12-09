@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 207,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 167.0,
+ "text": "—— ——\n\nSABBATO AD\n\n—\n\nAB OCTAVA EPIPHANLE\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAnte Laudes X. Fiat misericórdia tua Dómine super nos.\nE. Quemádmodum sperávimus\nin te.\n\nIN QUADRAGESIMA :\n\nAnte Laudes X. In mánibus\nportábunt te. Rv. Ne forte\nofféndas ad lápidem pedem\ntuum.\n\nSABBATO POST DOMINICAM\nIN PASSIONE :\n\nAnte Laudes Y. Inténde\nánimae mez, et líbera eam.\nKR. Propter inimícos meos\néripe me.\n\nAD LAUDES.\n\n* Sequentes Psalmi et Canticum Audite caeli. dicantur in\nSabbatis, quando de Sabbato\nagitur ab Octava Epiphaniae\nusque ad Sabbatum post Dominicam in Passione inclusive,\net ab Octava Trinitatis usque\nad Vigiliam Nativitatis Domini exclusive.\n\nT Antiphonæ vero dicantur,\nquando de Sabbato agitur, ab\nOctava Epiphaniæ usque ad\nSabbatum post Dominicam in\nPassione inclusive, et ab Octava Trinitatis usque ad Feriam\nI| qua incipiuntur Antiphona Laudum notatze ante Vigiliam Nativitatis Domini exclusive. í\n\nPsalmus 50. Miserérc. pag. 81.\n\nAna. j. Benigne fac in bona\nvoluntáte tua Dómine.\n\nPsalmus 9r.\n\npow est confitéri Dómino : * et psállere nómini\ntuo Altíssime.\n\nAd annuntiándum mane misericórdiam tuam : * et veritátem tuam per noctem.\n\nIn decachórdo, psaltério : *\ncum cántico, in cithara.\n\nQuia delectásti me Dómine\nin factura tua : * et in opéribus mánuum tuárum exsultábo.\n\nQuam magnificáta sunt ópera\ntua Dómine ! * nimis profundæ\nfactae sunt cogitatiónes tuæ.\n\nVir insipiens non cognóscet : * et stultus non intélliget\nhæc.\n\nCum exórti fucrint peccatóres\nsicut foenum : * et apparuerint\nomnes, qui operántur iniquitátem :\n\nUt intéreant in sæculum sæculi : * tu autem Altissimus in\naetérnum Dómine.\n\nQuóniam ecce inimíci tui Dómine, $ quóniam ecce inimíci\ntui peribunt : * et dispergéntur\nomnes, qui operántur iniquitátem.\n\nEt exaltábitur sicut unicórnis\ncornu meum : * et senéctus mea\nin misericórdia uberi. :\n\nEt despéxit óculus meus inimícos meos : * et in insurgéntibus in me malignántibus àudiet auris mea.\n\nJustus, ut palma florébit : *\nsicut cedrus Libani multiplicábitur. aims.\n\nPlantáti in domo Dómini, * in\nátriis domus Dci nostri florébunt. .\n\nAdhuc multiplicabuntur in Senécta uberi : * et bene patién-\ntes erunt, ut annuntient :",
+ "chars": 2175,
+ "word_count": 378,
+ "mean_conf": 89.64,
+ "weak_pct": 5.82,
+ "weak_words": [
+  [
+   29.2,
+   "——"
+  ],
+  [
+   55.8,
+   "——"
+  ],
+  [
+   69.6,
+   "E."
+  ],
+  [
+   57.6,
+   "Rv."
+  ],
+  [
+   57.6,
+   "Inténde"
+  ],
+  [
+   61.6,
+   "ánimae"
+  ],
+  [
+   67.8,
+   "mez,"
+  ],
+  [
+   43.0,
+   "KR."
+  ],
+  [
+   29.7,
+   "Domi-"
+  ],
+  [
+   8.0,
+   "Antiphonze"
+  ],
+  [
+   45.1,
+   "I|"
+  ],
+  [
+   38.7,
+   "na"
+  ],
+  [
+   32.1,
+   "Miserérc."
+  ],
+  [
+   5.1,
+   "pag."
+  ],
+  [
+   5.1,
+   "81."
+  ],
+  [
+   0.0,
+   "cithara."
+  ],
+  [
+   0.0,
+   "insipiens"
+  ],
+  [
+   45.5,
+   "iniquitá-"
+  ],
+  [
+   57.4,
+   "szeculum"
+  ],
+  [
+   45.6,
+   "sze-"
+  ],
+  [
+   39.4,
+   "aims."
+  ],
+  [
+   46.3,
+   "Plantáti"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.04
+}

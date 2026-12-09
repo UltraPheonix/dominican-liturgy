@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 650,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 201.0,
+ "text": "564 DOMINICA P\n\nExsultáte in conspectu ejus, *\nturbabuntur a fácie ejus, patris\norphanórum, et judicis viduárum.\n\nDeus in loco sancto suo: *\nDeus qui inhabitáre facit unius\nmoris in domo :\n\nQui educit vinctos in fortitudine, * similiter eos, qui exásperant, qui hábitant in sepulcris.\n\nDeus cum egrederéris in conspéctu pópuli tui, * cum pertransires in desérto :\n\nTerra mota est, étenim caeli\ndistillavérunt a fácie Dei Sinai, * a fácie Dei Israel.\n\nPliviam voluntáriam segregábis Deus hereditáti tuæ : et\ninfirmáta est, * tu vero perfecisti eam.\n\nAnimália tua habitábunt in\nea : * parásti in dulcédine tua\npàuperi, Deus,\n\nDóminus dabit verbum evangelizántibus, * virtute multa.\n\nRex virtutum dilécti dilé-\ncti: * et speciéi domus divi-\ndere spólia.\n\nSi dormiátis inter médios cle-\nTOS, pennae columbæ deargentátæ, * et posterióra dorsi ejus\nin pallóre auri.\n\nDum discérnit cæléstis reges\nsuper eam, nive dealbabuntur\nin Seimon : * mons Dei, mons\npinguis.\n\nMons coagulátus, mons pinguis : * ut quid suspicámini\nmontes coagulátos?\n\nMons, in quo beneplácitum\nest Deo habitáre in eo : * étenim Dóminus habitábit in|.\nfinem.\n\nCurrus Dei decem míllibus\nmultiplex, millia laetántium :*\nDóminus in eis in Sina in\nsancto.\n\nAscendísti in altum, * cepisti\n—\n'ENTECOSTES.\n\ncaptivitátem : * accepisti dong\n\nin hominibus :\n\nEtenim \"on credéntes, * in.\nhabitáre Dóminum Deum.\n\nBenedictus Dóminus die quo.\ntidie : * prósperum iter fáciet\nnobis Deus salutárium nostro.\nrum.\n\nDeus noster, Deus salvos fa.\nciéndi : * et Dómini, Dómini\néxitus mortis,\n\nVerumtamen Deus confringet\ncápita inimicórum suórum.*\nvérticem capilli perambulántium in delictis suis,\n\nDixit Dóminus : Ex Basan\nconvértam, * convértam in\nprofundum maris :\n\nUt intingátur pes tuus in sánguine : *lingua canum tuórum\nex inimícis, ab ipso.\n\n Vidérunt ingréssus tuos\nDeus, * ingréssus Dei mei :\nregis mei qui est in sancto.\n\nPrævenérunt principes conjáncti psalléntibus, * in. médio\njuvenculárum — tympanistriárum.\n\nIn ecclésiis benedicite Deo\nDómino, * de fóntibus Israel.\n\nIbi Bénjamin  adolescéntulus, * in mentis excéssu. .\n\nPrincipes ]uda, duces eórum : * principes Zabulon,\nprincipes Néphtali.\n\nManda Deus virtuti tuc : *\nconfírma hoc Deus, quod ope\nrátus es in nobis.\n\nA templo tuo in Jerusalem, *\ntibi ófferent reges munera.\n\nIncrepa feras arundinis, *\ncongregátio taurórum in váccis populórum : * ut excludant\n*0s, qui probáti sunt argénto.\n\nDissipa gentes, quæ hella volunt : $ vénient legáti ex /EgJpto: * JEthiópia prævéniet\nmanus ejus Deo.\n\n— M *!",
+ "chars": 2508,
+ "word_count": 425,
+ "mean_conf": 87.27,
+ "weak_pct": 10.35,
+ "weak_words": [
+  [
+   24.6,
+   "similiter"
+  ],
+  [
+   29.5,
+   "caeli"
+  ],
+  [
+   68.2,
+   "a"
+  ],
+  [
+   68.2,
+   "fácie"
+  ],
+  [
+   67.2,
+   "voluntáriam"
+  ],
+  [
+   51.4,
+   "dilé-"
+  ],
+  [
+   48.6,
+   "TOS,"
+  ],
+  [
+   57.3,
+   "pennae"
+  ],
+  [
+   67.1,
+   "tátze,"
+  ],
+  [
+   64.4,
+   "Seimon"
+  ],
+  [
+   9.3,
+   "Dóminus"
+  ],
+  [
+   10.8,
+   "multiplex,"
+  ],
+  [
+   69.7,
+   "millia"
+  ],
+  [
+   56.9,
+   "laetántium"
+  ],
+  [
+   60.1,
+   ":*"
+  ],
+  [
+   65.7,
+   "€"
+  ],
+  [
+   41.3,
+   "—"
+  ],
+  [
+   38.3,
+   "'ENTECOSTES."
+  ],
+  [
+   63.8,
+   ":"
+  ],
+  [
+   0.0,
+   "hominibus"
+  ],
+  [
+   67.8,
+   "\"on"
+  ],
+  [
+   15.4,
+   "rum."
+  ],
+  [
+   38.9,
+   "suórum.*"
+  ],
+  [
+   35.9,
+   " Vidérunt"
+  ],
+  [
+   56.3,
+   "tuos"
+  ],
+  [
+   42.4,
+   "Przvenérunt"
+  ],
+  [
+   43.2,
+   "principes"
+  ],
+  [
+   59.5,
+   "jáncti"
+  ],
+  [
+   69.4,
+   "in."
+  ],
+  [
+   11.7,
+   "."
+  ],
+  [
+   15.6,
+   "Zabulon,"
+  ],
+  [
+   35.0,
+   "virtüti"
+  ],
+  [
+   16.4,
+   "tuc"
+  ],
+  [
+   62.8,
+   "ope"
+  ],
+  [
+   27.1,
+   "münera."
+  ],
+  [
+   18.4,
+   "vác-"
+  ],
+  [
+   35.2,
+   "€0s,"
+  ],
+  [
+   37.1,
+   "quae"
+  ],
+  [
+   59.1,
+   ":"
+  ],
+  [
+   33.0,
+   "$"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

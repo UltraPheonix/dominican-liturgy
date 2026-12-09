@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1023,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "[ ms XXIII. FEBRUARII\n\nvina cónferant, quasi egréssæ\nde corpóribus ánimæ carnáles\ncibos requirant. —\n\nR.. iij. Quodcumque ligáveris\nsuper terram erit ligátum et\nin cælis : * Et quodcumque\nsólveris super terram erit solutum et in cælis, Alleluia.\ny. Et ego dico tibi quia tu es\nPetrus, et super hanc petram\nedificábo Ecclésiam meam.\n— Et quodcumque sólveris.\nGlória. Alleluia.\n\nAnte Laudes X. Exáltent eum\nin ecclésia plebis, alleluia.\nNH. Et in cáthedra seniórum\nlaudent eum, alleluia.\n\nAD LAUDES\nET PER HORAS.\n\nAna Sancti tui. cum ceteris\nut in Communi Apostolorum\nTempore Paschali, pag. 115*.\n\nCapitul. Diléctus Deo., Hymnus Jesu Redémptor ómnium.\net Y. Justus germinábit. ut in\nCommuni unius Confessoris\n\n[empore Paschali, pag. :23*.\n\nAd Benedictus Ana. Quodcumque ligáveris super terram\nerit ligátum et in celis et\nquodcumque  sólveris super\nterram erit solutum et in cælis,\ndixit Dóminus Simóni Petro,\nalleluia. Oratio.\nD qui beáto Petro Apó-\n\nstolo tuo, collátis clávibus\nregni cæléstis, ligándi atque\nsolvéndi pontifícium tradidísti : concéde ut intercessiónis\n*jus auxílio, a peccatórum noStrórum  néxibus liberémur.\nQui vivis.\n\nAD PRETIOSA.\nEvangelium.\nSecuóndum Matthaeum. Cap. 16.\n\nN illo témpore : Venit Jesus\n\nin partes Caesáreæ Philippi :\n\net interrogábat discípulos suos,\ndicens : Quem dicunt hómines\nesse Filium hóminis? Tu autem\nDómine.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\nCapitula, ER. et Yy. utin\nCommuni unius Confessoris\n' Tempore Paschali, pag. 124*.\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. Sancti\ntui Dómine florébunt sicut\nlilium, alleluia : et sicut odor\nbálsami erunt ante te, alleluia.\nPsalmus Dixit Dóminus. cum\nceteris ut in Communi unius\nConfessoris extra Tempus Paschale, pag. 76*.\n\nCapitulum. Eccli. 45.\nILECTUS Deo et homínibus, cujus memória in be-\n\nnedictióne est : símilem illum\nfecit in glória sanctórum.\n\nHymnus Jam bone Pastor.,\n\na\n\nPA T Tus es Petrus, alleluia.\n. Et super hanc petram ædificábo Ecclésiam meamy,alleluia.\n\nAd Magnificat Ana. Simon Bar\n\nJonatu vocáberis Cephas,quod\ninterpretátur Petrus : Jánitor\ncadi pulsántibus áperi : supra\nmodum peccávimus omnes : dimitte septuágies sépties, allel.\n\nDIE XXIII. FEBRUARII.\n\nS. PETRI DAMIANI\nEPISC. CONF. ET ECCL. DOCT.\nDUPLEX. Oratio.\n\nONCEDE nos, quasumus\n\nomnípotens Deus, beáti\nPetri, Confessóris tui atque\nPontificis, mónita et exémpla\nsectári : ut per terréstrium rerum contémptum, ætérna gáudia consequámur. Per.",
+ "chars": 2403,
+ "word_count": 382,
+ "mean_conf": 89.01,
+ "weak_pct": 8.12,
+ "weak_words": [
+  [
+   53.9,
+   "["
+  ],
+  [
+   47.3,
+   "ms"
+  ],
+  [
+   33.5,
+   "egréssze"
+  ],
+  [
+   58.0,
+   "ánimze"
+  ],
+  [
+   59.6,
+   "R.."
+  ],
+  [
+   62.0,
+   "czelis,"
+  ],
+  [
+   52.9,
+   "meam."
+  ],
+  [
+   0.0,
+   "Alleluia."
+  ],
+  [
+   41.8,
+   "NH."
+  ],
+  [
+   54.3,
+   "germinábit."
+  ],
+  [
+   55.5,
+   ":23*."
+  ],
+  [
+   0.0,
+   "celis"
+  ],
+  [
+   56.8,
+   "D"
+  ],
+  [
+   57.7,
+   "tradidí-"
+  ],
+  [
+   43.8,
+   "Strórum"
+  ],
+  [
+   43.8,
+   " néxibus"
+  ],
+  [
+   12.5,
+   "Secüóndum"
+  ],
+  [
+   16.5,
+   "Matthaeum."
+  ],
+  [
+   35.1,
+   "Caesáreze"
+  ],
+  [
+   43.7,
+   "———"
+  ],
+  [
+   0.0,
+   "'"
+  ],
+  [
+   0.0,
+   "Tempore"
+  ],
+  [
+   4.1,
+   "lilium,"
+  ],
+  [
+   23.1,
+   "alleluia."
+  ],
+  [
+   58.6,
+   "homíni-"
+  ],
+  [
+   47.8,
+   "PA"
+  ],
+  [
+   39.3,
+   "Tus"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   54.5,
+   "meamy,allelüia."
+  ],
+  [
+   64.9,
+   "cadi"
+  ],
+  [
+   69.5,
+   "nos,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

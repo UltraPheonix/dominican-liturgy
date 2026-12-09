@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 1161,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "COMMUNE UNIUS AL\n\ni| -——\n\nAD II. VESPERAS.\nPsalmus 109.\nixirT Dóminus Dómino\nD meo : * Sede a dextris\nmeis :\n\nDonec ponam inimícos tuos, *\nscabéllum pedum tuórum.\n\nVirgam virtutis tuae emittet\nDóminus ex Sion : * dominàáre\nin médio inimicórum tuórum.\n\n\"'l'ecum principium in die virtutis tuæ in splendóribus san--\nctórum : * ex utero ante luciferum génul tc.\n\nurávit Dóminus, et non pcaenitébit eum : * Tu es sacérdos\nin ætérnum secundum órdinem\nMelchisedech.\n\nDóminus a dextris tuis, * confrégit in die iræ suce reges.\n\njJudicábit in natiónibus, implébit ruinas : * conquassábit\ncápita in terra multórum.\n\nDe torrénte in via bibet: *\nproptérea exaltábit caput,\n\nPsalmus 111.\nEATUS vir, qui timet Dóminum : * in mandátis ejus\nvolet nimis.\n\nPotens in terra crit semen\nejus : * generátio rectórum\nbenedicétur.\n\nGlória, et divitiæ in domo\nejus : * et justítia ejus manct\nin seculum sæculi.\n\nExórtum est in téncbris lumen rectis; * miséricors, et miserátor, et justus.\n\nJucundus homo quí miserétur\net cómmodat, * dispónet sermóncs suos in judicio : * quia in\natérnum non commovebitur.\n\nin memória aetérna erit justus : * ab auditióne mala non\ntimébit.\n\nParátum cor ejus speráre in\nDómino, * confirmátum est\nARTYRIS PONTIFICIS, 47*\n\ncor ejus : * non commovébitur donec despíciat inimicos\nsuos.\n\nDispérsit, dedit paupéribus : 9\njustitia ejus manet in seculum\nsæculi, * cornu ejus exaltábitur\nin glória.\n\nPeccátor vidébit, et irascétur, * déntibus suis fremet et\ntabéscet : * desidérium peccatórum peribit.\n\nPsalmus rt2.\nLaudate pueri Dóminum : *\nL laudáte nomen Dómini.\n\nSit nomen Dómini benedictum, * ex hoc nunc, et usque\nin saeculum.\n\nA solis ortu usque ad occásum, * laudábile nomen Dómini.\n\nExcélsus super omnes gentes\nDóminus, * et super caelos\nglória ejus.\n\nQuis sicut Dóminus Deus noster, qui in altis hábitat, * et\nhumilia réspicit in. cælo et in\nterra ?\n\nSuscitans a terra inopem, *\net de stércore érigens páuperem :\n\nUt cóllocet cum cum principibus, * cum principibus pópuli sui.\n\nQui habitáre facit stérilem in\ndomo, * matrem filiórum lætántem.\n\nPsalmus 115.\nREDIDI, propter quod locutus sum : * ego autem\n\nhumiliátus sum nimis.\n\nEgo dixi in excéssu meo : *\nOmnis homo mendax.\n\nQuid retribuam Dómino, *\npro ómnibus que retribuit\nmihi?\n\nCálicem salutáris accípiam : *\net nomen Dómini invocábo.",
+ "chars": 2298,
+ "word_count": 407,
+ "mean_conf": 88.06,
+ "weak_pct": 8.85,
+ "weak_words": [
+  [
+   68.0,
+   "|"
+  ],
+  [
+   50.0,
+   "i|"
+  ],
+  [
+   24.8,
+   "-——"
+  ],
+  [
+   66.9,
+   "II."
+  ],
+  [
+   39.1,
+   "ixirT"
+  ],
+  [
+   56.4,
+   "dominàáre"
+  ],
+  [
+   19.3,
+   "inimicórum"
+  ],
+  [
+   38.4,
+   "\"'l'ecum"
+  ],
+  [
+   33.8,
+   "principium"
+  ],
+  [
+   44.5,
+   "tuze"
+  ],
+  [
+   38.0,
+   "urávit"
+  ],
+  [
+   68.1,
+   "pcae-"
+  ],
+  [
+   8.8,
+   "Melchisedech."
+  ],
+  [
+   60.8,
+   "suce"
+  ],
+  [
+   45.5,
+   "jJudicábit"
+  ],
+  [
+   33.2,
+   "diviti:e"
+  ],
+  [
+   34.5,
+   "seculum"
+  ],
+  [
+   51.1,
+   "szeculi."
+  ],
+  [
+   45.5,
+   "téncbris"
+  ],
+  [
+   55.9,
+   "ser-"
+  ],
+  [
+   0.0,
+   "atérnum"
+  ],
+  [
+   39.2,
+   "commovebitur."
+  ],
+  [
+   53.7,
+   ":"
+  ],
+  [
+   46.5,
+   "suos."
+  ],
+  [
+   39.2,
+   "9"
+  ],
+  [
+   0.0,
+   "seculum"
+  ],
+  [
+   60.8,
+   "seeculi,"
+  ],
+  [
+   35.2,
+   "rt2."
+  ],
+  [
+   61.8,
+   ":"
+  ],
+  [
+   61.8,
+   "*"
+  ],
+  [
+   41.6,
+   "Dómini"
+  ],
+  [
+   40.0,
+   "saeculum."
+  ],
+  [
+   53.7,
+   "caelos"
+  ],
+  [
+   0.0,
+   "humilia"
+  ],
+  [
+   56.0,
+   "lz-"
+  ],
+  [
+   28.1,
+   "retribuit"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 240,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "158 LITANLE 5A\n\nAb immundis cogitatiónibus,\nlibera nos Dómine.\n\nA ciecitáte cordis, libera.\n\nA fulgureettempestáte, libera.\n\nA peste, fame et bello, libera.\n\nA flagéllo terraemótus, libera.\n\nAb omni malo, libera.\nPer mystérium sanctae Incarnatiónis tuæ, libera.\nPer Passiónem et Crucem\ntuam, libera.\nPer gloriósam Resurrectiónem\ntuam, libera.\nPer admirábilem Ascensiónem\ntuam, libera.\nPer grátiam sancti Spiritus\nParácliti, líbera.\nIn die Judicii, libera.\n\nPeccatóres, Ej. Te rogámus,\naudi nos.\n\nUt pacem nobis dones, te rogámus.\n\nUt misericórdia et píetas tua\nnos custódiat, te rogámus,\naudi nos.\n\nUt Ecclésiam tuam sanctam\nrégere et conserváre dignéris, te rogámus, audi nos.\n\nUt Domnum Apostólicum, et\nomnes gradus Ecclésim in\nsancta religióne conserváre\ndignéris, te rogámus, audi\nnos.\n\nUt Epíscopos et Praelátos nostros et cunctas congregatiónes illis commissas in tuo\nsancto servítio conserváre\ndignéris, ie rogámus.\n\nUt inimícos sanctæ Ecclésiae\nhumiliáre dignéris, te rogámus, audi nos.\n\nUt Régibus et Principibus\nnostris pacem et veram\nconcórdiam atque  victàáriam donáre dignéris, te rogámus, audi nos.\n\nUt cunctum pópulum christiànum pretióso Sánguine tuo\n(NCTORUM.\n\nredémptum conserváre di.\ngneéris, te rogámus, audi nos.\nUt ómnibus benefactóribus no.\nstris sempitérna bona retri.\nbuas, te rogámus, audi nos,\nUt ánimas nostras et parén.\ntum mnostrórum ab :ætérna\ndamnatióne erípias, te rogàmus, audi nos.\n\nUt fructus terræ dare, et conserváre dignéris, te rogàámus, audi nos.\n\nUt óculos misericórdiæ tuz\nsuper nos reducere dignéris,\nte rogámus, audi nos.\n\nUtobséquiumservitutis nostre\nrationábile fácias, te rogàmus, audi nos.\n\nUt mentes nostras ad cceléstia\ndesidéria érigaas, te rogamus.\n\nUt misérias pàuperum et captivórum intuéri et releváre\ndignéris, te rogamus.\n\nUt loca nostra et omnes habitántes in eis visitáre et\nconsolári dignéris, te rogamus, audi nos.\n\nUt civitátem istam et omnem\npópulum ejus protégere e\nconserváre dignéris, t& ro\ngámus, audi nos. — ,\n\nUt omnes fidéles navigánteset\nitinerántes ad portum sali\n\ntis perducere dignéris, tero\n\ngámus, audi nos. — ,\n\nUt reguláribus disciplinis no\ninstruere dignéris, te TOS?\nmus, audi nos. -\n\nUt ómnibus fidélibus defunclis\nréquiem ætérnam dones, f*\nrogámus, audi noS. , .\n\nUt nos exandns dignéns,\n\ndunus,audinos. —,\n\nFili Dei, te rogám\n\nAgnus Dei, qui tollis pecca\nmundi. B. Parce nobis\nmine.\n\nAgnus Dei, qui tollis peccál\ntanzt mE",
+ "chars": 2405,
+ "word_count": 374,
+ "mean_conf": 86.06,
+ "weak_pct": 12.57,
+ "weak_words": [
+  [
+   67.6,
+   "A"
+  ],
+  [
+   49.5,
+   "gloriósam"
+  ],
+  [
+   12.9,
+   "libera."
+  ],
+  [
+   48.8,
+   "Judicii,"
+  ],
+  [
+   68.2,
+   "Ej."
+  ],
+  [
+   0.0,
+   "Ecclésim"
+  ],
+  [
+   68.7,
+   "Praelátos"
+  ],
+  [
+   38.5,
+   " victàá-"
+  ],
+  [
+   42.1,
+   "(NCTORUM."
+  ],
+  [
+   47.4,
+   "gneéris,"
+  ],
+  [
+   44.0,
+   "rogámus,"
+  ],
+  [
+   56.7,
+   "mnostrórum"
+  ],
+  [
+   27.0,
+   ":zetérna"
+  ],
+  [
+   58.4,
+   "erípias,"
+  ],
+  [
+   68.2,
+   "rogà-"
+  ],
+  [
+   62.2,
+   "te"
+  ],
+  [
+   56.9,
+   "rogàá-"
+  ],
+  [
+   54.7,
+   "cceléstia"
+  ],
+  [
+   50.7,
+   "érigaas,"
+  ],
+  [
+   45.8,
+   "rogamus."
+  ],
+  [
+   58.0,
+   "civitátem"
+  ],
+  [
+   51.6,
+   "t&"
+  ],
+  [
+   14.7,
+   "ro"
+  ],
+  [
+   66.7,
+   "—"
+  ],
+  [
+   66.7,
+   ","
+  ],
+  [
+   26.1,
+   "sali"
+  ],
+  [
+   61.0,
+   "tero"
+  ],
+  [
+   61.0,
+   "|"
+  ],
+  [
+   60.9,
+   "—"
+  ],
+  [
+   61.2,
+   ","
+  ],
+  [
+   62.1,
+   "no"
+  ],
+  [
+   0.0,
+   "TOS?"
+  ],
+  [
+   44.0,
+   "defünclis"
+  ],
+  [
+   21.8,
+   "f*"
+  ],
+  [
+   50.1,
+   "noS."
+  ],
+  [
+   64.4,
+   ","
+  ],
+  [
+   12.3,
+   "."
+  ],
+  [
+   0.0,
+   "exandns"
+  ],
+  [
+   63.7,
+   "dignéns,"
+  ],
+  [
+   59.0,
+   "—,"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.38
+}

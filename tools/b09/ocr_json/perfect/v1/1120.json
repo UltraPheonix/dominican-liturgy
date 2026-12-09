@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1120,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "1054 IN ANNUNTIATIONE E. M\n\nAD COMPLETORIUM.\n\nSuper Psalmos Ana. Ecce\nVirgo eoncípiet, et páriet Fílium, et vocábitur nomen ejus\nEmmánuecl, alleláia, alleluia.\n\nIn Hymno Jesu nostra redémptio., dicta Stropha lpsa te\ncogat píetas., subdantur tres\nsequentes :\n\nQU/ESUMUS, Auctor ómnium,\n\nIn hoc Pascháli gáudio,\n\nAb omni mortis impetu\nTuum defénde pópulum.\n\nMaARiA Mater grátiæ,\n\nMater misericórdiæ,\n\nTu nos ab hoste prótege\nEt hora mortis suscipe.\n\nGLOR1A tibi Dómine,\n\nQui natus es de Virgine,\n\nCum Patre et sancto Spíritu\nIn sempitérna sæcula. Amen.\n\nAd Nunc dimittis Ana. Ecce\nancílla Dómini : fiat mihi secundum verbum tuum, alleluia.\n\n1 Sic dicatur Completorium\nper totam Octavam Annuntiationis, etiam in festis Sanctorum.\n\nAD MATUTINUM.\n\nInvitatorium. Ave María grátia plena : * Dóminus tecum,\nalleluia.\n\nHymnus.\nUEM terra, pontus, æthera\nColunt, adórant, prædicant,\nTrinam regéntem máchinam\nClaustrum María bájulat.\n- Cur luna, sol et ómnia\nDesérviunt per témpora,\nPerfusa cæli grátia,\nGestant puéllæ víscera.\nBEATA Mater munere,\nCujus supérnus Artifex,\n— ———\nI. V. TEMPORE PASCHALI,\n\ne GM\nMundum pugillo cóntinens,\nVentris sub arca clausus est.\nBEATA cœli nuntio,\nFecunda sancto Spíritu,\nDesiderátus géntibus\nCujus per alvum fusus est,\nQU/ESUMUS Auctor ómnium,\nMaRiA Mater grátiæ., GLoniA\ntibi Dómine. ut in Completo.\nrio.\n\n.IN NOCTURNO.\n\nPsalmus $.\n\nDomine Dóminus noster, *\nD quam admirábile est no.\nmen tuum in univérsa terra!\n\nQuóniam eleváta est magnifi.\ncéntia tua, * super cælos.\n\nEx ore infántium et lacténtium perfecísti laudem propter\ninimicos tuos, * ut déstruas\ninimicum et ultórem.\n\nQuóniam vidébo cælos tuos,\nópera digitórum tuórum : *\nlunam et stellas, quæ tu fundásti.\n\nQuid est homo, quod memor\nes ejus : * aut fílius hóminis,\nquóniam vísitas eum?\n\nMinuisti eum paulo minus ab\nAngelis, $ glória et honóre\ncoronásti eum : * et constituísti eum super ópera má\nnuum tuárum.\n\nOmnia subjecísti sub pédibus\nejus, * oves et boves univérsas : ínsuper et pécora\ncampi.\n\nVólucres caeli, et pisces maris, * qui perámbulant sémitas\nmaris.\n\nDómine Dóminus noster,\nquam admirábile est nomen\ntuum in univérsa terra!\n\nAna.Ecce Virgo concípiet, et\npáriet Fílium, et vocábitur nomen ejus Emmánucl, alleluia,\nalleluia.\n\nZ\" - —— HÀ\n\n*",
+ "chars": 2238,
+ "word_count": 363,
+ "mean_conf": 88.81,
+ "weak_pct": 8.82,
+ "weak_words": [
+  [
+   68.7,
+   "E."
+  ],
+  [
+   46.7,
+   "Emmánuecl,"
+  ],
+  [
+   35.3,
+   "alleláia,"
+  ],
+  [
+   23.1,
+   "alleluia."
+  ],
+  [
+   59.9,
+   "QU/ESUMUS,"
+  ],
+  [
+   34.2,
+   "impetu"
+  ],
+  [
+   48.0,
+   "MaARiA"
+  ],
+  [
+   27.8,
+   "suscipe."
+  ],
+  [
+   47.0,
+   "GLOR1A"
+  ],
+  [
+   45.2,
+   "lüia."
+  ],
+  [
+   60.7,
+   "1"
+  ],
+  [
+   61.0,
+   "przedi-"
+  ],
+  [
+   66.9,
+   "María"
+  ],
+  [
+   46.9,
+   "—"
+  ],
+  [
+   43.9,
+   "———"
+  ],
+  [
+   46.3,
+   "PASCHALI,"
+  ],
+  [
+   67.0,
+   "e"
+  ],
+  [
+   36.5,
+   "GM"
+  ],
+  [
+   64.7,
+   "pugillo"
+  ],
+  [
+   4.4,
+   "cceli"
+  ],
+  [
+   55.8,
+   "MaRiA"
+  ],
+  [
+   0.0,
+   "GLoniA"
+  ],
+  [
+   50.1,
+   "quze"
+  ],
+  [
+   52.8,
+   "má"
+  ],
+  [
+   69.7,
+   "caeli,"
+  ],
+  [
+   56.2,
+   "Aia.Ecce"
+  ],
+  [
+   59.3,
+   "Emmánucl,"
+  ],
+  [
+   0.0,
+   "alleluia,"
+  ],
+  [
+   21.7,
+   "Z\""
+  ],
+  [
+   41.4,
+   "-"
+  ],
+  [
+   45.3,
+   "——"
+  ],
+  [
+   55.1,
+   "HÀ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.06
+}

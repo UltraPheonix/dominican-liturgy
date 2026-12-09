@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1326,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "20* IN ANNIVERSARIO DE\n\nluia. Y. Domum tuam Dómine\ndecet sanctitudo in longitudinem diérum. — In ea omnis\nqui petit, áccipit: et qui quaerit,\ninvenit.\nLectio ix.\n\nT ecce vir nómine Zachæus,\n\nZachaus in sycómoro, cæcus in via : quorum álterum\nDóminus miseraturus exspéctat, Álterum mansiónis sux\nclaritáte nobílitat; álterum sanaturus intérrogat, apud álterum se non invitátus invitat.\nSciébat enim uberem hospitii\nsui esse mercédem. Sed tamen,\netsi nondum vocem invitántis\naudíerat, jam víderat afféctum.\n\nR. ix. Terribilis est locus iste.\n\nNon est hic áliud, nisi domus\nDei, et porta cali : * Vere\nétenim Dóminus est in loco\nisto, Et ego nesciécbam. T. P.\nAlleluia. Y. Cumque evigilásset Jacob quasi de gravi somno, ait. — Vere, Glória. Et\nego nesciébam. T. P. Alleluia.\nAnte Laudes Y. Dómine diléxidecórem domustuze. T. P. A1leluia. Rr. Et locum habitatiónis glóriæ tuæ. T. P. Alleluia.\n\nAD LAUDES\n\nET PER HORAS ANTIPHONA.\n\n1. Domum tuam Dómine decet sanctitudo in longitudinem\ndiérum. T. P. Alleluia. Psalmus Dóminus regnávit. cum\nceteris, pag. 17.\n\n2. Hzc est domus Dómini\nfirmiter ædificáta : bene fundáta est supra firmam petram.\nT. P. Alleluia.\n\n3. Domus mea Domus oratiónis vocábitur. T. P. Alleluia.\n\n4. Bene fundáta est domus\n\nDómini supra firmam petram.\nT. F. Alleluia.\n2DICATIONIS ECCLESIE.\n\n, x . .\nS. Lápides pretiósi onines\n-| muri tul z: et turres Jerusalem\n'|gemmis ædificabuntur, T, p\nAlleluia.\nCapitulum. Apoc. 21,\n\nIDI civitátem sanctam Jerusalem novam descen.\ndéntem de cælo a Deo, para.\ntam, sicut sponsam ornatam\nviro suo.\nHymnus.\n\nNGULARIS fundaméntum\nA Lapis Christus missus est,\nQui parietum compáge\nIn utróque néctitur :\nQuem Sion sancta suscépit,\nIn quo credens pérmanet,\nOuNiS illa Deo sacra\nEt dilécta civitas,\nPlena módulis in laude\nEt canóro jubilo,\nTrinum Deum unicumque\nCum fervóre prædicat.\nHoc in templo summe Deus\nExorátus ádveni,\nEt cleménti bonitáte\nPrecum vota suscipe :\nLargam benedictiónem\nHic infunde jugiter.\nHic promereántur omnes\nPetíta acquírere\nEt adépta possidére\nCum sanctis perénniter,\nParadísum introire\nTransláti in réquiem.\nGLonia et honor Deo\nUsquequáque altíssimo,\nUna Patri Filióque,\nInclyto Paráclito,\nCui laus est et potéstas\nPer ætérna szezula. Amen.\nY. Domus mea. T. P. Alleluia. y. Domus oratiónis vocábitur. T. P. Alleluia.\nAd Benedictus Ana. Mane\nsurgens Jacob crigébat lápidem in títulum, fundens óleum\n\n—— e",
+ "chars": 2373,
+ "word_count": 393,
+ "mean_conf": 89.06,
+ "weak_pct": 7.89,
+ "weak_words": [
+  [
+   68.3,
+   "Y."
+  ],
+  [
+   53.6,
+   "Zachzeus,"
+  ],
+  [
+   60.5,
+   "Zachaus"
+  ],
+  [
+   55.2,
+   "Álterum"
+  ],
+  [
+   55.2,
+   "mansiónis"
+  ],
+  [
+   36.2,
+   "sux"
+  ],
+  [
+   57.1,
+   "sa-"
+  ],
+  [
+   42.5,
+   "R."
+  ],
+  [
+   22.6,
+   "nesciécbam."
+  ],
+  [
+   55.9,
+   "Vere,"
+  ],
+  [
+   62.6,
+   "A1-"
+  ],
+  [
+   54.0,
+   "Rr."
+  ],
+  [
+   66.4,
+   "Hzc"
+  ],
+  [
+   65.3,
+   "Alleluia."
+  ],
+  [
+   58.8,
+   "Alleluia."
+  ],
+  [
+   40.2,
+   "2DICATIONIS"
+  ],
+  [
+   0.0,
+   "ECCLESIE."
+  ],
+  [
+   62.3,
+   "x"
+  ],
+  [
+   37.2,
+   "||"
+  ],
+  [
+   37.3,
+   "onines"
+  ],
+  [
+   48.5,
+   "z:"
+  ],
+  [
+   63.6,
+   "'|gemmis"
+  ],
+  [
+   64.9,
+   "zedificabüntur,"
+  ],
+  [
+   9.3,
+   "ornatam"
+  ],
+  [
+   11.4,
+   "OuNiS"
+  ],
+  [
+   6.9,
+   "introire"
+  ],
+  [
+   50.8,
+   "szezula."
+  ],
+  [
+   49.0,
+   "y."
+  ],
+  [
+   69.5,
+   "P."
+  ],
+  [
+   55.0,
+   "——"
+  ],
+  [
+   0.0,
+   "e"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

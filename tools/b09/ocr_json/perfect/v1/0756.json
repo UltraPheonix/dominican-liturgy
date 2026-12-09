@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 756,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "670 FERIA VI. POST E\n\nConfortáti sunt qui persecuti\nsunt me inimici mei injuste : *\nquæ non rápui, tunc exsolvébam.\n\nDeus tu scis insipiéntiam\nmeam : * et delicta mea a te\nnon sunt abscóndita.,\n\nNon erubéscant in me qui exspéctant te Dómine, * Dómine\nvirtutum.\n\nNon confundántur super me *\nqui quaerunt te, Deus Israel.\nQuóniam propter te sustinui\noppróbrium : * opéruit confusio fáciem meam.\n\nExtráneus factus sum frátribus meis, * et peregrínus filiis\nmatris meæ,\n\nQuóniam zelus domus tuæ\ncomédit me : * et oppróbria\nexprobrántium tibi, cecidérunt.\nsuper me,\n\nEt opérui in jejunio ánimam.\nmeam : * et factum est in oppróbrium mihi,\n\nEt pósui vestiméntum meum\ncilícium : * et factus sum illis\nin parábolam.\n\nAdvérsum me loquebántur\nqui sedébant in porta : * et in\nme psallébant qui bibébant\nvinum.\n\nEgo vcro oratiónem meam ad\nte Dómine : * tempus benepláciti Deus,\n\nIn multitádine misericórdia\ntue exáudi me, * in veritáte\nsalutis tuæ :\n\nEripe me de luto, ut non infigar : * libera me ab iis, qui\nOdérunt me, et de profundis\naquárum.\n\nNon me demérgat tempéstas\naqua, $ neque absórbeat me\nprofundum : * neque urgeat\nSuper me puteus os suum.\n\nExáudi me Dómine, quóniam\nbenigna est misericórdia tua : *\n——— — —.\nJOM. IN PASSIONE,\n\nsecundum multitudinem mise.\nratiónum tuárttm réspice in me,\n\nEt ne avértas fáciem tuam a\npuero tuo : * quóniam tríbylor, velóciter exáudi me.\n\nInténde ánimae mee, et libe.\nra eam : * propter inimicos\nmeos éripe ine.\n\nTu scis impropérium meum,\net confusiónem meam, * et\nreveréntiam meam.\n\nIn conspéctu tuo sunt omnes\nqui tríbulant me, * impropé.\nrium exspectávit cor meum, et\nmisériam.\n\nEt sustínui qui simul contristarétur, et non fuit : * et qui\nconsolarétur, et non invéni,\n\nEt dedérunt in escam meam\nfel : *et in siti mea potavérunt\nme acéto.\n\nFiat mensa eórum coram ipsis\nin láqueum, * et in retributiónes, et in scándalum.\n\nObscuréntur óculi eórum ne\nvídeant : * et dorsum eórum\nsemper incurva.\n\nEffunde super eos iram\ntuam : * et furor iræ tuae comprehéndat eos,\n\nFiat habitátio eórum desérta :* et in tabernáculis eórum\nnon sit qui inhábitet. .\n\nQuóniam quem tu percussísti,\npersecuti sunt : * et super dolórem vulnerum meórum addidérunt. hd\nAppóne iniquitátem super iniquitátem córum : * et non íntrent in justitiam tuam. ———\nDeleántur de Libro vivéntium : * et cum justis non scribántur.\n\nEgo sum pauper et dolens : *\nsalus tua Deus suscépit me.\n\nLaudábo nomen Dei cum cántico : * et magnificábo eum in\nlaude :\n\nM",
+ "chars": 2451,
+ "word_count": 449,
+ "mean_conf": 89.37,
+ "weak_pct": 7.57,
+ "weak_words": [
+  [
+   59.4,
+   "E"
+  ],
+  [
+   66.1,
+   "me"
+  ],
+  [
+   47.8,
+   "abscóndita.,"
+  ],
+  [
+   27.3,
+   "sustinui"
+  ],
+  [
+   32.1,
+   "cecidérunt."
+  ],
+  [
+   26.7,
+   "jejünio"
+  ],
+  [
+   69.4,
+   "ánimam."
+  ],
+  [
+   28.1,
+   "parábolam."
+  ],
+  [
+   64.5,
+   "qui"
+  ],
+  [
+   64.7,
+   "multitádine"
+  ],
+  [
+   25.3,
+   "misericórdia"
+  ],
+  [
+   52.8,
+   "tue"
+  ],
+  [
+   68.6,
+   "aqua,"
+  ],
+  [
+   23.7,
+   "benigna"
+  ],
+  [
+   58.0,
+   "———"
+  ],
+  [
+   56.7,
+   "—"
+  ],
+  [
+   63.7,
+   "—."
+  ],
+  [
+   67.7,
+   "JOM."
+  ],
+  [
+   56.2,
+   "IN"
+  ],
+  [
+   61.3,
+   "secundum"
+  ],
+  [
+   0.0,
+   "multitudinem"
+  ],
+  [
+   58.6,
+   "ánimae"
+  ],
+  [
+   31.1,
+   "mee,"
+  ],
+  [
+   44.8,
+   "libe."
+  ],
+  [
+   56.0,
+   "invéni,"
+  ],
+  [
+   36.4,
+   "acéto."
+  ],
+  [
+   3.8,
+   "incurva."
+  ],
+  [
+   68.9,
+   "eos"
+  ],
+  [
+   25.7,
+   "hd"
+  ],
+  [
+   13.1,
+   "justitiam"
+  ],
+  [
+   62.6,
+   "tuam."
+  ],
+  [
+   9.0,
+   "———"
+  ],
+  [
+   44.1,
+   "me."
+  ],
+  [
+   64.0,
+   "M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

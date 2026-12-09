@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 382,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "300 INFRA HEBD. DC\n\nédere contra fas carnes porcínas, flagris, et táureis cruciátos, Unus autem ex illis, qui\nerat primus, sic ait : Quid\nquaeris, et quid vis discere a\nnobis? paráti sumus mori,\nmagis, quam pátrias Dei le-\nges pravaricári. Irátus ítaque\nrex jussit sartágines, et ollas\næneas succéndi : quibus statim succénsis, jussit cei, qui\nprior fuerat locutus, amputàri\nlinguam : et, cute cápitis abstrácta, summas queque manus et pedes ei præscindi,\ncéteris ejus frátribus, et matre inspiciéntibus,\n\nLectio ij.\n\nE* cum jam per ómnia\ninutilis factus esset, jussit ignem admovéri, et adhuc\nspirántem torréri in sartágine :\nin qua cum diu cruciarétur,\ncéteri una cum matre ínvicem\nse hortabántur mori fórtiter,\ndicéntes : Dóminus Deus aspíciet veritátem, et consolábitur\nin nobis quemádmodum in\nprotestatióne cántici declarávit Móyses : Et in servis suis\nconsolábitur.\nLectio iij.\n[ORTUO Ítaque illo primo,\nhoc modo, sequéntem deducébant ad illudéndum : et,\ncute cápitis ejus cum capillis\nabstrácta, interrogábant, si\nmanducáret prius, quam toto\ncórpore per membra síngula\npunirétur. At ille, respóndens\npàátria voce, dixit : Non fáciam. Propter quod et iste,\n\nsequénti loco, primi torménta\nsuscépit,\nJM. IV. OCTORRIS,\n\nFERIA QUARTA,\n\nDe libro secundo\nMachabæórum,\nLectio j. Cap. 7.\nPose tértius illuditur,\net linguam postulátus cito\nprótulit, et manus constánter\nexténdit : et cum fiducia ait :\nE caelo ista possídeo, sed pro.\npter Dei leges nunc hzc ipsa\ndespício, quóniam ab ipso me\nea recepturuml spero : ita ut\nrex, et qui cum ipso erant,\nmiraréntur adolescéntis ánimium, quod tamquam níhilum\nduceret cruciátus.\nLectio ij.\nT hoc ita defuncto, quartum vexaábant similiter torquéntes. Et, cum jam esset\nad mortem, sic ait : Pótius est\nab hominibus morti datos\nspem exspectáre a Deo, iterum\nab ipso resuscitàndos : tibi\nenim resurréctio ad vitam non\nerit. Et cum admovissent quintum, vexábant eum. At ille,\nrespiciens in eum, dixit : Potestátem inter hómines habens,\ncum sis corruptibilis, facis\nquod vis : noli autem putàre\ngenus nostrum a Deo esse derelictum. Tu autem patiénter\nsustine, et vidébis magnam\npotestátem ipsius, quáliter te,\net semen tuum torquébit.\nLectio 1j.\nOsT hunc ducébant sextum,\net is, mori incipiens, SiC\nait : Noli frustra erráre : nos\neninr propter nosmetípsos hæc\npátimur, peccántes in Deum\nnostrum, et digna admiratione\nfacta sunt in nobis : tu autem\nne exístimes tibi impune futtrum, quod contra | eum pu",
+ "chars": 2438,
+ "word_count": 410,
+ "mean_conf": 89.17,
+ "weak_pct": 8.29,
+ "weak_words": [
+  [
+   60.1,
+   "porcí-"
+  ],
+  [
+   68.1,
+   "tos,"
+  ],
+  [
+   43.9,
+   "quaeris,"
+  ],
+  [
+   21.6,
+   "discere"
+  ],
+  [
+   56.5,
+   "pravaricári."
+  ],
+  [
+   45.4,
+   "ollas"
+  ],
+  [
+   37.3,
+   "eeneas"
+  ],
+  [
+   68.7,
+   "cei,"
+  ],
+  [
+   45.9,
+   "amputàri"
+  ],
+  [
+   26.2,
+   "przscindi,"
+  ],
+  [
+   52.9,
+   "Lectio"
+  ],
+  [
+   64.9,
+   "E*"
+  ],
+  [
+   60.5,
+   "Ítaque"
+  ],
+  [
+   51.4,
+   "pàátria"
+  ],
+  [
+   67.4,
+   "OCTORRIS,"
+  ],
+  [
+   3.2,
+   "secundo"
+  ],
+  [
+   64.9,
+   "Machabzeórum,"
+  ],
+  [
+   69.1,
+   "7."
+  ],
+  [
+   0.0,
+   "Pose"
+  ],
+  [
+   59.0,
+   "illüditur,"
+  ],
+  [
+   0.0,
+   "fiducia"
+  ],
+  [
+   53.2,
+   "despício,"
+  ],
+  [
+   47.4,
+   "receptüruml"
+  ],
+  [
+   42.4,
+   "mium,"
+  ],
+  [
+   9.3,
+   "vexaábant"
+  ],
+  [
+   41.0,
+   "resuscitàndos"
+  ],
+  [
+   50.7,
+   "admovissent"
+  ],
+  [
+   50.3,
+   "putàre"
+  ],
+  [
+   0.0,
+   "relictum."
+  ],
+  [
+   0.0,
+   "1j."
+  ],
+  [
+   57.2,
+   "SiC"
+  ],
+  [
+   57.5,
+   "futt-"
+  ],
+  [
+   67.6,
+   "pu"
+  ],
+  [
+   64.2,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

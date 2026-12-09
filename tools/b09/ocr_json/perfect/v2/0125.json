@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 125,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "ADNM\n\njejuniis multis, per arma justítie.\n\nCapitulum. Isa. 55.\n\nERELINQUAT Impius viam\nD suam, et vir iniquus cogitatiónes suas, et revertátur ad\nDóminum, et miserébitur ejus :\net ad Deum nostrum, quóniam\nmultus est ad ignoscéndum.\n\nResponsorium et Versiculus\nDominicæ.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster. Et\nne nos. Dóminus vobiscum.\nOrémus. Oratio Feriae.\n\nA FERL& SECUNDA PORT\nDOMINICAM IN PASSIONE\nAD CENAM DOMINI :\n\nFerialibus diebus.\nAna. Pópule meus, quid feci\n\ntibi, aut quid moléstus fui?\nrespónde mihi.\n\nCapitulum. Isa. 50.\n\nTu meam non avérti ab\nincrepántibus,et conspuéntibus in me : Dóminus Deus\nauxiliátor meus, ideo non sum\nconfusus.\n\nE. De ore leónis líbera me\nDómine : * Et a córnibus unicórnium humilitátem meam.\nY. Erue a frámea Deus ánimam meam : et de manu canis\nunicam meam, Et a córnibus.\nKk. De ore.\n\nY. Ne perdas cum ímpiis\nDeus ánimam meam. H. Et\ntum viris sánguinum vitam\nmeam,\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster. Et\nné nos, Dóminus vobíscum.\nOrémus, Oratio Feriae.\n\nTEMPORE RESURRECTIONIS :\nDominicis et Ferialibus diebus.\n\nAna, Ecce ego vobrscum sum,\nAlicia, ómnibus diébus, alleuia\n\nCapitulum. Coloss. 3.\n\n1 consurrexístis cum Christo:\n\nS quæ sursum sunt querite,\n\nubi Christus est in déxtera Dei\n\nsedens : quæ sursum sunt sáptte, non quæ super terram.\n\nSurréxit Dóminus vere,\n\n* Alleláia, alleluia. Surréxit.\n\nV. Et appáruit Simóni. Alle-\n\nláia, Glórta. Surréxit.\n\nV. Surréxit Dóminus de sepiles, alleláia. Ep, Qui pro nois pepéndit in ligno, alleluia.\nDóminus vobiscum. Orémus.\n\nOratio propria Domiuicze.\n\nAD NONAM.\n\nHymnus.\n\nERUM Deus tenax vigor,\nImmótus in te pérmanens,\nLucis diurnze témpora\nSuccéssibus detérminans :\nLARGIRE clarum véspere,\nQuo vita nusquam décidat :\nSed praemium mortis sacrae\nPerénnis instet glória.\nPiEsTA Pater piissime,\nPatrique compar Unice,\nCum Spiritu Paráclito,\nKegnans per omne sæculum.\nAmen.\n\nIRABEILIA testimónia tua: *\nÍídeo scrutátaest ea ánima\nmea. s\n\nDeclarátio sermónum tuórum\nilláminat : * et intelléctum dat\npárvulis,\n\nOs meum apérui, et attráxi\nspiritum : * quia mandáta tua\ndesiderábam.",
+ "chars": 2113,
+ "word_count": 337,
+ "mean_conf": 86.95,
+ "weak_pct": 10.39,
+ "weak_words": [
+  [
+   36.7,
+   "ADNM"
+  ],
+  [
+   5.0,
+   "stítie."
+  ],
+  [
+   38.3,
+   "iniquus"
+  ],
+  [
+   56.5,
+   "Feriae."
+  ],
+  [
+   46.2,
+   "respónde"
+  ],
+  [
+   42.9,
+   "Tu"
+  ],
+  [
+   6.6,
+   "confusus."
+  ],
+  [
+   65.9,
+   "Y."
+  ],
+  [
+   51.7,
+   "Kk."
+  ],
+  [
+   63.4,
+   "tum"
+  ],
+  [
+   57.3,
+   "eléison."
+  ],
+  [
+   49.5,
+   "Feriae."
+  ],
+  [
+   0.0,
+   "LOINAM.,"
+  ],
+  [
+   24.3,
+   "RESURRECTIONIS"
+  ],
+  [
+   9.6,
+   "Alicia,"
+  ],
+  [
+   38.1,
+   "querite,"
+  ],
+  [
+   61.3,
+   "quae"
+  ],
+  [
+   42.4,
+   "quae"
+  ],
+  [
+   45.2,
+   "allelüia."
+  ],
+  [
+   48.6,
+   "Alle-"
+  ],
+  [
+   55.6,
+   "láia,"
+  ],
+  [
+   20.9,
+   "piles,"
+  ],
+  [
+   69.2,
+   "Ep,"
+  ],
+  [
+   53.6,
+   "diürnze"
+  ],
+  [
+   69.1,
+   "praemium"
+  ],
+  [
+   51.3,
+   "sacrae"
+  ],
+  [
+   13.4,
+   "PiEsTA"
+  ],
+  [
+   16.6,
+   "piissime,"
+  ],
+  [
+   37.9,
+   "Kegnans"
+  ],
+  [
+   29.8,
+   "szeculum."
+  ],
+  [
+   62.2,
+   "IRABEILIA"
+  ],
+  [
+   42.3,
+   "Íídeo"
+  ],
+  [
+   18.3,
+   "mea."
+  ],
+  [
+   53.1,
+   "|"
+  ],
+  [
+   1.7,
+   "spiritum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

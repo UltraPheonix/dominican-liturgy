@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 1514,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "208* ORATIONES I'\n\nin modum veniz, Sacerdos,\nqui major est inter Fratres domus, stans prope prostratos,\nincipiat Psalmum Levávi óculos meos in montes., pag. 205*\net Conventus eum prosequatur\nhoc modo quod Sacerdos solus\ndicat unum Versum et totus\nConventus alium.\n\nPost Glória Patri. et Sicut\nerat. dicatur ab omnibus : Kyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.\nSecreto.\n\nEt subjungat Sacerdos pradictus :\n\nEt ne nos inducas in tentatiónem. hk. Sed líbera nos a\nmalo.\n\nY. Salvos fac servos tuos.\nKR. Deus meus sperántes in te.\nDóminus vobiscum. Ej. Et\ncum spíritu tuo.\n\nOrémus. Oratio.\n\nAESTO Dómine supplicatiónibus nostris, et viam\nfamulórum tuórum in salutis\ntuæ prosperitáte dispóne : ut\ninter omnes viæ et vitæ hujus\nvarietátes tuo semper protegántur auxilio. Per Christum\nDóminum nostrum. hr. Amen.\n\nSacerdos postmodum ipsos\nerectos aspergat aqua benedicta.\n\nQuo peracto, detur pax Fratribus a Magistro Ordinis,\nomissis aliis supradictis de intrando Capitulum, et de ccemeterio et de infirmis visitandis, nisi de mandato suo aliud\nfiat.\n\n* Circa Benedictionem quoque Prioris Provincialis recedentis observetur quod dictum\nest circa Benedictionem recedentis Magistri Ordinis.\nTINERANTIUM.\n\nORATIONES ITINERANTIUM.\nI. ITINERARIUM\nSEU ORATIONES IN IPSO\n\nITINERIS INGRESSU DICEND/E,\n\nIn viam pacis dirige nos Dómine.\n\nCanticum Benedíctus Dómi.\nnus Deus Israel., pag. 25.\n\nAna. In viam pacis et prosperitátis dirigat nos omnípotens\net miséricors Dóminus : et An-\n\nelus Ráphael comitétur noSe in via, ut cum pace,\nsalute et gáudio revertámur\nad própria.\n\nAna. Dómine non secundum\npeccáta nostra fácias nobis :\nneque secundum  iniquitátes\nnostras retribuas nobis.\n\nAna. Dómine ne memíneris\niniquitátum nostrárum antiquárum : cito antícipent nos\nmisericórdizte tuae, quia páuperes facti sumus nimis.\n\nAna. Adjuva nos Deus salutáris noster : et propter glóriam nóminis tui Dómine libera nos : et propitius esto peccátis nostris propter nomen\ntuum.\n\nAna. Sub tuum presídium\nconfugimus, sancta Dci Génitrix : nostras deprecatiónes ne\ndespícias in necessitátibus, sed\na periculis cunctis libera nos\nsemper, Virgo benedícta.\n\nAna. Angeli, Archángeli,\nThroni, et Dominatiónes, Principátus, et Potestátes, Virtutes\ncelórum, laudáte Dóminum\nde cælis, et oráte pro nobis.\nAna. Magne Pater sancte\nDomínice, mortis hora nos tecum suscipe, et hic semper\nnOs pic réspice.\n\nAna. Christi pia grátia Sanctos sublimávit quos Patris",
+ "chars": 2431,
+ "word_count": 387,
+ "mean_conf": 90.79,
+ "weak_pct": 5.68,
+ "weak_words": [
+  [
+   62.7,
+   "I'"
+  ],
+  [
+   55.3,
+   "Sacerdos"
+  ],
+  [
+   44.2,
+   "Ky-"
+  ],
+  [
+   11.7,
+   "pra-"
+  ],
+  [
+   47.9,
+   "hk."
+  ],
+  [
+   32.0,
+   "KR."
+  ],
+  [
+   69.3,
+   "vobiscum."
+  ],
+  [
+   50.8,
+   "Ej."
+  ],
+  [
+   0.0,
+   "AESTO"
+  ],
+  [
+   22.5,
+   "tuze"
+  ],
+  [
+   27.4,
+   "hr."
+  ],
+  [
+   44.2,
+   "cce-"
+  ],
+  [
+   51.9,
+   "*"
+  ],
+  [
+   42.4,
+   "DICEND/E,"
+  ],
+  [
+   62.4,
+   ":"
+  ],
+  [
+   62.4,
+   "et"
+  ],
+  [
+   14.8,
+   "Se"
+  ],
+  [
+   20.1,
+   "misericórdizte"
+  ],
+  [
+   50.2,
+   "tuae,"
+  ],
+  [
+   51.0,
+   "presídium"
+  ],
+  [
+   15.7,
+   "libera"
+  ],
+  [
+   61.1,
+   "ctos"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

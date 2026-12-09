@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 1016,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "934 DIE L. NOV. IN FESTIVIT/\n\nPsalmus 83.\n\nUAM dilécta tabernácula\n\ntua Dómine virtutum : *\nconcupiscit, et déficit ánima\nmea in átria Dómini.\n\nCor meum, et caro mea *\nexsultavérunt in Deum vivum.\n\nEtenim passer invénit sibi\ndomum : * et turtur nidum\nsibi, ubi ponat pullos stios,\nAltária tua Dómine virtutum : * rex meus, et Deus\nmeus.\n\nBeáti, qui hábitant in domo\ntua Dómine : * in s:cula smculórum laudábunt te.\n\nBeátus vir, cujus est auxilium\nabs te : * ascensiónes in corde suo dispósuit, in valle lacrimárum in loco, quem pósuit,\n\nEtenim benedictiónem dabit\nlegislátor, * ibunt de virtute in\nvirtutem : * vidébitur Deus\ndeórum in Sion,\n\nDómine Deus virlutum exáudi oratiónem meam : * áuribus pércipe Deus Jacob.\nProtéctor noster  áspice\nDeus: * et réspice in fáciem\nChristi tui ;\n\nQuia mélior est dies una in\nátriis tuis, * super millia.\nElégi abjéctus esse in domo\nDei mei : * magis quam habitáre in tabernáculis peccató-\nrum, à\nQuia misericórdiam, et veri-\ntátem diligit Deus : * grátiam, et glóriam dabit Dóminus.\n\nNon privábit bonis eos, qui\námbulant in innocéntia : * Dómine virtátum, beátus homo,\nqui sperat in te.\n\nAna. Laudem dícite Deo noATE OMNIUM SANCTORUM,\n\nstro omnes Sancti ejus ; et qui\ntimétis Deum pusilli et ma.\ngni : quóniam regnávit Dómi.\nnus Deus noster omnipotens :\ngaudeámus, et exsultémus, et\ndemus glóriam ei.\n\nW. Justi autem in perpétuum\nvivent. E. Et apud Dóminum\nest merces eórum.\n\nBenedictio. Ille nos benedi.\ncat, qui sine fine vivit et re.\ngnat. ly. Amen.\n\nLectio vij.\nPSIS quoque Sacerdótibus\natque Doctóribus sive Confessóribus hujus festivitátem\ndiéi non ignótam esse crédi-\n\nmus : qui corda fidélium imbribus irrigárunt cæléstibus,\nut proférre immarcescibilem\nbonórum óperum fructum possent. Hi talénta sibi crédita,\ncum usura sine fraude amplificáre procuravérunt : quia\nbonum, quod didicére, subjectórum méntibus, arguéndo,\nobsecrándo, increpándo, insé-\nrere nitebántur. Horum mens\nlucidissima, manus vero plenæ\nmunditia sunt : eo quod sacrosáncta mystéria celebrántes,\nhóstiam vivam Deo semetipsos\nofférre sine mácula pravi\nóperis non desístunt, Et li\net persecutórum non sénserint gládrum, tamen per vitæ\nméritum martyrio non privántur.\n\nE. vij. Sint lumbi vestri præcincti, et lucérnæ ardéntes 1n\nmánibus vestris, * Et vos si\nmiles hominibus exspectántibus dóminum suum quan*o\nrevertátur a nuptiis. Y. Vir iláte ergo, quia nescitis qr à\nhora Dóminus vester ventur us\nsit. — Et vos,",
+ "chars": 2427,
+ "word_count": 423,
+ "mean_conf": 89.36,
+ "weak_pct": 8.27,
+ "weak_words": [
+  [
+   62.5,
+   "virtütum"
+  ],
+  [
+   70.0,
+   "Altária"
+  ],
+  [
+   0.0,
+   "s:cula"
+  ],
+  [
+   63.4,
+   "sm-"
+  ],
+  [
+   55.5,
+   "virlütum"
+  ],
+  [
+   10.5,
+   "noster"
+  ],
+  [
+   0.0,
+   " áspice"
+  ],
+  [
+   51.4,
+   "à"
+  ],
+  [
+   69.4,
+   "tátem"
+  ],
+  [
+   55.1,
+   "Aha."
+  ],
+  [
+   69.3,
+   "dícite"
+  ],
+  [
+   49.6,
+   "nus"
+  ],
+  [
+   49.3,
+   "omnipotens"
+  ],
+  [
+   65.9,
+   "glóriam"
+  ],
+  [
+   60.9,
+   "E."
+  ],
+  [
+   2.7,
+   "benedi."
+  ],
+  [
+   54.8,
+   "ly."
+  ],
+  [
+   49.0,
+   "Sacerdótibus"
+  ],
+  [
+   66.7,
+   "czeléstibus,"
+  ],
+  [
+   63.9,
+   "méntibus,"
+  ],
+  [
+   68.5,
+   "obsecrándo,"
+  ],
+  [
+   54.3,
+   "plenze"
+  ],
+  [
+   69.8,
+   "mácula"
+  ],
+  [
+   44.4,
+   "li"
+  ],
+  [
+   66.8,
+   "non"
+  ],
+  [
+   60.9,
+   "gládrum,"
+  ],
+  [
+   63.6,
+   "E."
+  ],
+  [
+   42.0,
+   "si"
+  ],
+  [
+   58.9,
+   "exspectánti-"
+  ],
+  [
+   64.8,
+   "quan*o"
+  ],
+  [
+   40.9,
+   "Vir"
+  ],
+  [
+   48.5,
+   "nescitis"
+  ],
+  [
+   53.3,
+   "qr"
+  ],
+  [
+   69.8,
+   "à"
+  ],
+  [
+   41.4,
+   "ventur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

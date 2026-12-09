@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1456,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "iso OFFICIUM FP. MARI/E V\n\nMENSE AUGUSTO.\n\nEx Libro sancti Ambrósii Epi-\n\nscopi de Sacraméntis.\n\nLib. 4. cap. 4.)\nLectio iij.\n\nAuctor Sacramentórum.,quæ\nest tertia in Feria quarta infra\nOctavam Corporis Christi.\n\nMENSE SEPTEMBRI.\nSermo sancti Augustíni\nEpiscopi.\n\n(Tract. 26. in T ngeni)\nLectio iij.\n\nExpónens nobis Apóstolus.,\nquæ est prima secundi Noctur--\nni in Octava Corporis Christi.\n\nMENSE OCTOBRI.\nDe Sermóne sancti Augustíni\nEpiscopi.\n(Tract. 26. in Joannem.)\nLectio iij.\n\nHunc ítaque cibum., quæ est\nsecunda secundi Nocturni in\nOctava Corporis Christi.\n\nMENSE NOVEMBRI.\nHomilía sancti Augustini.\nEpíscopi.\n\n(Tract. 26. in Joannem.)\nLectio iij.\n\nQuam multi de altári., quæ\nest tertia tertii Nocturni in\nOctava Corporis Christi.\n\n* Quando vero, propter impedimentum aliquod, hoc Officium votivum Corporis Christi. intermittitur, nihilominus\nMemoria fit de eo in Vesperis\nper Anam. Memóriam fecit.,\nV. Panem de cælo. et Orationem Deus, qui nobis.; in Iaudibus vero per Aham Ego sum\npanis vivus, Y. Pósuit fines.\net Orationem Deus qui nobis.,\nnisi temporibus signatis in\nRubricis generalibus, $ xxxij.\nnumero 7,\n'IRGINIS IN SABBATO,\n\nIN SABBATIS PER ANNUM\n\nOFFICIUM\nB. MARLE VIRGINIS.\n^ —\nFeria sexta praecedenti in\nVesperis Psalmi feriales cum\nsuis Antiphonis, pag. 135.\nCapitulum. Eccli. 24.\nICUT cinnamómum et bálsa.\nmum aromatizans odórem\ndedi : quasi myrrha elécta\ndedi suavitátem odoris,\nHymnus Ave maris stella.,\npag. 1*. 1\nY. Ora pro nobis sancta Dei\nGénitrix. ly. Ut digni efficiá.\nmur promissiónibus Christi,\nPER ADVENTUM :\n\nAd Magnificat vel ad Memo.\nriam in Vesperis Ana. O Virgo\nvirginum, quómodo fiet istud?\nQuia nec primam similem visa\nes, nec habére sequéntem. Fíliae Jerusalem, quid me admirámini? Divínum est mystérium hoc quod cérnitis.\n\nOratio.\n\nDeus, qui de beátas Maríæ\n\nVirginis utero Verbum\ntuum, Angelo nuntiánte, carnem suscipere voluisti, praesta\nsupplícibus tuis : ut qui vere\neam Genitrícem Dei crédimus,\nejus apud te intercessiónibus\nadjuvémur. Per eumdem.\n\nAB OCTAVA EPIPHANL/E\n\nAD FESTUM PURIFICATIONIS :\n\nAd Magnificat vel ad Memoriam in Vesperis Ana. O admirábile commércium! Creátor\ngéneris humáni, animátum\nCorpus sumens, de Vírgine\nnasci dignátus est : et proce\ndens homo sine sémine largttus est nobis suam Deitátem.",
+ "chars": 2260,
+ "word_count": 357,
+ "mean_conf": 89.45,
+ "weak_pct": 8.4,
+ "weak_words": [
+  [
+   62.9,
+   "iso"
+  ],
+  [
+   61.3,
+   "MARI/E"
+  ],
+  [
+   51.5,
+   "T"
+  ],
+  [
+   0.0,
+   "ngeni)"
+  ],
+  [
+   62.6,
+   "Noctur--"
+  ],
+  [
+   51.9,
+   "Episcopi."
+  ],
+  [
+   27.6,
+   "Memóriam"
+  ],
+  [
+   8.6,
+   "Iau-"
+  ],
+  [
+   45.2,
+   "Ego"
+  ],
+  [
+   45.2,
+   "sum"
+  ],
+  [
+   66.5,
+   "vivus,"
+  ],
+  [
+   63.0,
+   "Pósuit"
+  ],
+  [
+   58.0,
+   "—————"
+  ],
+  [
+   45.0,
+   "^"
+  ],
+  [
+   67.0,
+   "—"
+  ],
+  [
+   65.6,
+   "cinnamómum"
+  ],
+  [
+   0.0,
+   "odoris,"
+  ],
+  [
+   45.0,
+   "stella.,"
+  ],
+  [
+   32.3,
+   "Y."
+  ],
+  [
+   68.8,
+   "ly."
+  ],
+  [
+   56.0,
+   "efficiá."
+  ],
+  [
+   25.7,
+   "similem"
+  ],
+  [
+   68.7,
+   "Fí-"
+  ],
+  [
+   0.0,
+   "beátas"
+  ],
+  [
+   49.4,
+   "Maríze"
+  ],
+  [
+   46.1,
+   "Virginis"
+  ],
+  [
+   54.7,
+   "suscipere"
+  ],
+  [
+   13.2,
+   "voluisti,"
+  ],
+  [
+   58.1,
+   "crédimus,"
+  ],
+  [
+   66.4,
+   "géneris"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.07
+}

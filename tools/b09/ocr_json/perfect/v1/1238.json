@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1238,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 201.0,
+ "text": "\n1152 DIE X. MAII. S. ANTO\n\nAD PRETIOSA.\nEvangelium.\nSecundum Matthaeum. Cap. s.\n\nN illo témpore : Dixit Jesus\nI discipulis suis : Vos estis sal\nterrae. Quod si sal evanuerit,\nin quo saliétur? Tu autem\nDómine.\n\nDIE X. MAII.\nS. ANTONINI\nEPISC. ET CONF. ORD. PR/ED,\nTOTUM DUPLEX.\nAD I. VESPERAS.\n\nSuper Psalmos Ana. O virgo,\no doctor, o vigil et bone pastor, vota nostra et voces ne\ndéspice : sed qui te láudibus\néfferunt, pietátis sinu compléctere, alleluia. Psalmus Laudáte pueri. cum ceteris, pag.\n145.\n\nCapitulum, Eccli. 44. .\nEZ sacérdos magnus, qui\n\nin diébus suis placuit Deo,\net invéntus est justus : et in\ntémpore iracundiæ factus est\nreconciliátio.\n\nE. Vir Dei Antonínus, cum\nbonum certámen  certásset,\ncursum consummásset, fidem\nservásset, in agóne mortis pósitus lzetánter dixit : * Servíre\nDeo regnáre est, Alleluia.\nV. De réliquo repósita est mihi\ncoróna justítiæ.— Servíre Deo.\nGlória. Alleluia.\n\nHymnus.\nU' Antoníni glóriam\nConcinámus ubérius,\nAffláre nunc pectóribus\nNostris, Deus omnípotens.\n\nIs, téneris ab unguibus\nSacros edóctus cánones,\nMundi spretis illécebris,\nChristi se jugo subdidit.\n-\n\n)NINI EPISC. ET CONF,\n\nERR\nPR/EDICATORUM Ordinem\nDelégit inter céteros,\nUt litteris et móribus\nIncumberet ardéntius,\n. SED non bene sub módio\nLumen ardens occulitur :\nAd praesulátum tráhitur,\nLucens, infláàmmans pópulos,\n1 Tempore Resurrectionis .\nQU/ESUMUS, Auctor óm.\nnium,\nIn hoc Pascháli gáudio,\nætérnae mortis jáculum\nEjus vitémus précibus.\nGLOR1A tibi Dómine,\nQui surrexísti a mórtuis\nCum Patre et sancto Spiritu,\nIn sempitérna sæcula. Amer,\n* Tempore Ascensionis :\nTU esto nostrum gáudium,\nQui es futurus praemium :\nSit nostra in te glória,\nPer cuncta semper sczcula.\nGLOR1A tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen.\nY. Ora pro nobis beáte Antonine, alleluia. Ky. Ut digni effi\nciámur promissiónibus Christi,\nalleluia. í\nAd Magnificat Ana. Te Vir.\nginum chorus laudat, te Do\nctórum coetus prædicat, te\nunánimi voce sancti Praesules\nPraesulem admirántur : o beáte\nAntoníne, nos te quoque lau\ndántes patérnis semper óculis\nintuére, alleluia. Oratio.\nANCTI Antoníni, Dómine,\nConfessóris tui atque Pontíficis méritis adjuvémur : ut\nsicut te in illo mirábilem pr&-\ndicámus, ita in nos misericórdem fuísse gloriémur. Per.\nIn j. Vesperis et Laudibus\nfiat Memoria SS. Gordiani\nEpimachi Martyrum.",
+ "chars": 2360,
+ "word_count": 375,
+ "mean_conf": 89.14,
+ "weak_pct": 7.47,
+ "weak_words": [
+  [
+   19.9,
+   "———"
+  ],
+  [
+   54.0,
+   "discipulis"
+  ],
+  [
+   17.5,
+   "evanüerit,"
+  ],
+  [
+   67.0,
+   "PR/ED,"
+  ],
+  [
+   63.6,
+   "EZ"
+  ],
+  [
+   38.5,
+   "E."
+  ],
+  [
+   34.6,
+   "lzetánter"
+  ],
+  [
+   39.3,
+   "Allelüia."
+  ],
+  [
+   33.9,
+   "U'"
+  ],
+  [
+   26.9,
+   "ERR"
+  ],
+  [
+   21.1,
+   "litteris"
+  ],
+  [
+   52.5,
+   "SED"
+  ],
+  [
+   30.4,
+   "occülitur"
+  ],
+  [
+   56.4,
+   "infláàmmans"
+  ],
+  [
+   45.6,
+   "1"
+  ],
+  [
+   41.6,
+   "ZEtérnae"
+  ],
+  [
+   31.9,
+   "szecula."
+  ],
+  [
+   34.5,
+   "sczcula."
+  ],
+  [
+   36.5,
+   "GLOR1A"
+  ],
+  [
+   69.6,
+   "Y."
+  ],
+  [
+   58.5,
+   "effi"
+  ],
+  [
+   57.7,
+   "Vir."
+  ],
+  [
+   38.9,
+   "Praesules"
+  ],
+  [
+   38.4,
+   "Praesulem"
+  ],
+  [
+   25.3,
+   "lau"
+  ],
+  [
+   40.3,
+   "tíficis"
+  ],
+  [
+   54.2,
+   "pr&-"
+  ],
+  [
+   40.6,
+   "Gordiani"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

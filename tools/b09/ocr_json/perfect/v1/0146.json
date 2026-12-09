@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 146,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "60 FERIA SECUN\n\nOuia beneplácitum est Dómino in pópulo suo : * et exaltábit mansuétos in salutem.\n\nExsultábunt sancti in glória : * lætabuntur in cubílibus\nSuis.\n\nExaltatiónes Dei in gutture\neórum : * et gládii ancípites in\nmánibus eórum :\n\nAd faciéndam vindictam in\nnatiónibus : * increpatiónes in\npópulis.\n\nAd alligándos reges eórum in\ncompédibus:*et nóbiles eórum\nin mánicis férreis.\n\nUt fáciant in eis judícium\nconscriptum : * glória hæc est.\nómnibus sanctis ejus.\n\nHic non dicitur Glória Patri.\n\nPsalmus 1:50.\n]/Unwr Dóminum in sanctis ejus : * laudáte eum in\nfirmaménto virtutis ejus.\n\nLaudáte eum in virtutibus\nejus : *laudáte eum secundum\nmultitudinem — magnitudinis\nejus.\n\nLaudáte eum in sono tubæ : *\nlaudáte eum in psaltério, et\ncithara.\n\nLaudáte eum in tympano, et\nchoro : * laudáte eum in chordis, et órgano.\n\nLaudáte eum in cymbalis benesonántibus : * laudáte eum\nin cymbalis jubilatiónis : *\nomnis spíritus laudet Dóminum.\n\nGlória Patri... Sicut erat...\nAna. Laudáte Dóminum de\nccelis.\n\nIN ADVENTU :\nCapitulum Ecce dies véniunt.,\nHymnus Vox clara. et V, Vox\nclamántis., pag. 20.\nAd Benedictus Antiphona\npropria,\n\nDA AD LAUDES.\n\no U—— M\n\nAB OCTAVA EPIPHANLE\n\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\nCapitulum. Rom. r5,\n! OX præcéssit, dies autem\nappropinquávit. Abjiciá.\nmus ergo ópera tenebrárum,\net induàmur arma lucis, Sicut\nin die honéste ambulémus.\n\nHymnus. Ecce jam noctis,\npag. 2r.\n\nY. In matutínis Dómine me.\nditábor in te. Ej. Quia fuísti\nadjutor meus.\n\nAd Benedictus Ana. Benedictus Dóminus Deus Israel.\n\n^4 SEPTUAGESIMA AD CINERES:\n\nOmnia ut post Octavam Epiphaniæ, praeter Antiphonas ad\nBenedictus, quæ suis locis ponuntur per hebdomadam dicendae.\n\n^ DOMINICA I. QUADRAGESIMA:\nAD DOMINICAM IN PASSIONE :\n\nCapitulum. Joel. 2.\n\nONVERTIMINI ad me in toto corde vestro in jejunio,\net fletu, et planctu : et scíndite\ncorda vestra, et non vestiménta vestra, ait Dóminus omnípotens.\nHymnus Jam Christe sol justitide et V. Scuto circumdabit\nte., pag. 21.\nAd Benedictus Antiphona\npropria.\n\nA DOMINICA IN PASSIONE AD\nCENAM DOMINI :\nCapitulum Tu autem Dómine\nSábaoth., Hymnus Lustris sex.\net Y. Eripe me de inimicis\n\nmeis.,pag. 21.\nAd Benedictus Antiphona\npropria.\n—À",
+ "chars": 2197,
+ "word_count": 368,
+ "mean_conf": 88.98,
+ "weak_pct": 8.15,
+ "weak_words": [
+  [
+   41.0,
+   "leetabüntur"
+  ],
+  [
+   43.8,
+   ":"
+  ],
+  [
+   43.8,
+   "*"
+  ],
+  [
+   37.0,
+   "vindictam"
+  ],
+  [
+   55.0,
+   "pópulis."
+  ],
+  [
+   69.2,
+   "férreis."
+  ],
+  [
+   19.3,
+   "haec"
+  ],
+  [
+   0.0,
+   "]/Unwr"
+  ],
+  [
+   57.8,
+   "*laudáte"
+  ],
+  [
+   41.0,
+   "—"
+  ],
+  [
+   8.7,
+   "cithara."
+  ],
+  [
+   33.2,
+   "Ana."
+  ],
+  [
+   39.1,
+   "ccelis."
+  ],
+  [
+   38.8,
+   "—————"
+  ],
+  [
+   61.0,
+   "DA"
+  ],
+  [
+   24.3,
+   "o"
+  ],
+  [
+   0.0,
+   "U——"
+  ],
+  [
+   39.1,
+   "M"
+  ],
+  [
+   62.5,
+   "EPIPHANLE"
+  ],
+  [
+   66.2,
+   "AB"
+  ],
+  [
+   64.8,
+   "!"
+  ],
+  [
+   52.4,
+   "przcéssit,"
+  ],
+  [
+   64.7,
+   "me."
+  ],
+  [
+   39.8,
+   "Ej."
+  ],
+  [
+   38.9,
+   "Epi-"
+  ],
+  [
+   54.8,
+   "praeter"
+  ],
+  [
+   37.8,
+   "omní-"
+  ],
+  [
+   50.7,
+   "tide"
+  ],
+  [
+   0.0,
+   "inimicis"
+  ],
+  [
+   0.0,
+   "—À"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.99
+}

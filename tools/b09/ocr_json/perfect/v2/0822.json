@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 822,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "740 DIE XXX. AUGUSTI.\n\nK. ijj Ego quasi storax et\ngálbanus, et quasi Libanus non\nincisus vaporávi habitatiónem\nmeam. * Quasi bálsamum non\nmistum Odor meus. Y. Dedit\nIndica Rosa odórem suavitátis,\net domus impléta est ex odóre\nunguénti. — Quasi bálsamum\nnon mistum. Glória. Odor\nmeus.\n\nIN II. NOCTURNO.\n\nAua, Omnis glória Rose ab\nintus, in vestítu deauráto, circumamicta varietáte : ideo con-\ncupivit Rex spéciem ejus.\n\nAna. Adjuvit Rosam Dóminus mane diluculo, et in médio cordis ejus non commové-\nbitur.\n\nAna. Fundaménta Ross in|\nmóntibus sanctis : et ipse fundávit eam Altissimus super\nómnia tabernácula Jacob.\n\nY. Spécie tua et pulchritudine tua. Ej. Inténde, próspere\nprocéde, et regna.\n\n(Ex Actis, et Bulla Beatificat.)\nLectio iv.\n\nRIMUS Américæ Meridio-\n\nnàális flos sanctitátis Virgo\nRosa, christiánis paréntibus\nLimæ progénita, mox ab incunábulis cláruit futurae sanctimóniæ indiciis. Nam vultus\ninfántis mirabiliter in rosæ\neffigiem  transfiguràátus, huic\nnómini occasiónem dedit, cui\npóstea Virgo Deipara cognómen adjécit, jubens vocári deinceps Rosam a sancta María,\nQuinquénnis votum perpétuæ\nvirginitátis emísit, Adultior,\nne a paréntibus ad nuptias\ncogerétur, clam sibimet venustissimam — cápitis cczesáriem\nprescidit, [ejuniis supra humánum modum addicta, ínte-\n. &, ROSJE A LIMA,\n\ngras Quadragésimas transégit\npane ábstinens, ac diétim solis\nquinque gránulis mali cítrini\nvictitarns.\n\nEy. iv. Non conferétur hzc\nRosa tinctis Indiae colóribus\nnec dáàbitur aurum obrizum\npro ea : * Quóniam omne au.\nrum in comparztióne illius,\naréna est exigua. Y, Glória et\ndivitiæ in domo ejus : et justitia ejus manet in sæculum sa\nculi. — Quóniam omne aurum,\n\nLectio v.\n\nAEITU Tértii Ordinis san-\n\nL cti Patris nostri Dominici\nassumpto, pristinas vitæ austeritátes duplicávit. Oblóngo\nasperrimóque cilício sparsim\nminuusculas acus innéxuit : sub\nvelo corónam densis aculcis\nintrórsus obarmátam intérdiu\nnoctuque  gestávit, Sancte\nCatharinæ Senénsis árdua premens vestigia, caténa férrea,\ntriplici nexu circeumducta, lumbos cinxit. Léctulum sibi *\ntruncis nodósis compéósuit, horumque vácuas commissuras\nfragminibus testáruim implévit.\nCélulam sibi angustissimam\nstruxit in extrémo horti ángulo, ubi cæléstium contemplatiónt dédita, crebris disciplinis,\ninédia, vigiliis corpusculum\nexténuans, at spiritu vegetáta,\nlarvas daemonum, frequénti\ncertámine victrix, impávide\nprotrivit, ac superávit.\n\nEr. v. Fecit sibi secrétum cubiculum, in quo clausa morabátur, et habens super lumbos suos cilícium, * Jejunábat\nómnibus diébus vitæ SIE.\ny. Virgo Rosa cogitábat que\nDómini sunt, ut esset sancta\ncórpore et spíritu. — Jejunehat.\n\n—— MÀ! ÁU",
+ "chars": 2634,
+ "word_count": 404,
+ "mean_conf": 85.78,
+ "weak_pct": 12.87,
+ "weak_words": [
+  [
+   49.3,
+   "K."
+  ],
+  [
+   61.0,
+   "ijj"
+  ],
+  [
+   56.4,
+   "incisus"
+  ],
+  [
+   62.1,
+   "Glória."
+  ],
+  [
+   51.4,
+   "Aüa,"
+  ],
+  [
+   28.5,
+   "Rose"
+  ],
+  [
+   49.6,
+   "ejus."
+  ],
+  [
+   69.8,
+   "bitur."
+  ],
+  [
+   45.0,
+   "Ross"
+  ],
+  [
+   59.8,
+   "móntibus"
+  ],
+  [
+   62.8,
+   "Y."
+  ],
+  [
+   16.3,
+   "RIMUS"
+  ],
+  [
+   1.6,
+   "Américze"
+  ],
+  [
+   60.7,
+   "nàális"
+  ],
+  [
+   7.1,
+   "christiánis"
+  ],
+  [
+   53.6,
+   "futürae"
+  ],
+  [
+   26.1,
+   "effigiem"
+  ],
+  [
+   37.8,
+   " transfiguràátus,"
+  ],
+  [
+   68.2,
+   "de-"
+  ],
+  [
+   57.5,
+   "virginitátis"
+  ],
+  [
+   29.9,
+   "—"
+  ],
+  [
+   70.0,
+   "cápitis"
+  ],
+  [
+   0.0,
+   "cczesáriem"
+  ],
+  [
+   65.6,
+   "prescidit,"
+  ],
+  [
+   20.4,
+   "."
+  ],
+  [
+   18.7,
+   "&,"
+  ],
+  [
+   10.7,
+   "ROSJE"
+  ],
+  [
+   59.7,
+   "Quadragésimas"
+  ],
+  [
+   59.8,
+   "ábstinens,"
+  ],
+  [
+   37.2,
+   "solis"
+  ],
+  [
+   64.9,
+   "victitarns."
+  ],
+  [
+   47.8,
+   "Indiae"
+  ],
+  [
+   63.2,
+   "dáàbitur"
+  ],
+  [
+   67.8,
+   ":"
+  ],
+  [
+   33.7,
+   "szeculum"
+  ],
+  [
+   19.7,
+   "sa"
+  ],
+  [
+   52.8,
+   "minuüsculas"
+  ],
+  [
+   48.5,
+   "acülcis"
+  ],
+  [
+   46.5,
+   "intrórsus"
+  ],
+  [
+   66.3,
+   "noctüque"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.57
+}

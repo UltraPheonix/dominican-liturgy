@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1113,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "pIE 1. ET DIE Il. INFRA OCT. A?\n\nPRIMA DIE\n(KFRA OCT. ANNUNTIATIONIS\nB. MARLE VIRGINIS\nTEMPORE QUADRAGESIMA.\n\nIN NOCTURNO.\n\nSuper Psalmos sola A na. Ecce\nvirgo concípiet, et pariet Filium : et vocábitur nomen ejus\nEmmánuel. Psalmus Dómine\nDóminus noster. cum octo ceteris ut in Festo, pag. 1014. et\nsequentibus. 4\n\nVersiculus secundum Feriam,\npag. 1024. ; ;\n\nBenedictio Evangélica léctio.\ncum duabus sequentibus, ibidem.\n\nLectio prima et Lectio secunda de Homilia Feriae occurrentis; Lectio tertia Rex cceléstis. ut infra.\n\nResponsoria tria secundum\nFeriam, pag. 1024. aut pag.\n1025.\n\nEx sancto Joánne\nDamascéno.\n(In Annuntiatione B. M. V.)\nLectio iij.\n\nEX cæléstis misit ad Viírginem ministrum suum\nGabrielem, ut ipsam salutatióne lætítiae compelláret, certioémque fáceret esse se a\nCreatóre eléctam, dicéndo :\nAve grátia plena : Dóminus\ntécum : benedícta tu in muliéribus. Et quómodo benedicta\nnon esset et grátia plena, cum\nqua creaturárum Dóminus fuit,\ncopulándo sibi ex ea templum,\nquo opem géneris ipsíus afférret? Hódie, qui format res\nomnes visíbiles et invisibiles,\nCUlunxit sibi imáginem humánam. Hódie, qui producit om-\n\"fS creaturas spirituáles et\n\nnteridles prodixit sibi carnis\n\nfigiram. O misericórdiæ Creatóris abyssum, et excelléntiam\ndescénsus ejus!\n\nCetera fiant ut pag. 1025. et\npag. ro26. notatum est.\n\nSECUNDA DIE\nINFRA OCT. ANNUNTIATIONIS\nB. MARI/E VIRGINIS\nTEMPORE QUADRAGESIM/E.\n\nIN NOCTURNO.\n\nSuper Psalmos sola Ana.\nBeáta es María, quæ credidisti : perficiéntur in te qua dicta sunt tibi a Dómino. Psalmus Dómine Dóminus noster.\n*um octo ceteris ut in Festo,\npag. 1014. et sequentibus.\n\nVersiculus secundum Feriam.\npag. 1024.\n\nBenedictio Evangélica léctio.\ncum duabus ceteris, ibidem.\n\nLectio prima et Lectio secunda de Homilia Feriæ occurrentis; Lectio tertia Quando Angelum vidit, ut infra.\n\nResponsoria tria secundum\nFeriam, pag. 1024. aut pag.\n10235.\n\nEx sancto Joánne\nDamascéno.\n(In Annuntiatione B. M. V.)\nLectio iij.\nUANDO Angelum vidit María, turbáta est ob sermónem ejus, secumque cogitáre\nccepit undenam esset ista salutátio. Angelus vero dixit ei :\n\nNe tímeas María, nacta es\ngrátiam Dei. Ecce concipies\nin utero, et páries Filium, et\nvocábis nomen ejus Jesum.\nProfécto gloriósa hæc et illustris inter mulieres grátiam nacta est apud Deum, cum ab eo\nelécta est ut corpus ex ipsa",
+ "chars": 2316,
+ "word_count": 389,
+ "mean_conf": 90.1,
+ "weak_pct": 6.68,
+ "weak_words": [
+  [
+   56.2,
+   "|"
+  ],
+  [
+   0.0,
+   "(KFRA"
+  ],
+  [
+   46.0,
+   "MARLE"
+  ],
+  [
+   0.0,
+   "QUADRAGESIMA."
+  ],
+  [
+   54.6,
+   "pariet"
+  ],
+  [
+   41.6,
+   ";"
+  ],
+  [
+   56.1,
+   ";"
+  ],
+  [
+   65.9,
+   "Evangélica"
+  ],
+  [
+   26.3,
+   "ccelé-"
+  ],
+  [
+   38.7,
+   "ceeléstis"
+  ],
+  [
+   36.7,
+   "Gabrielem,"
+  ],
+  [
+   52.4,
+   "tioémque"
+  ],
+  [
+   61.9,
+   "Ave"
+  ],
+  [
+   24.2,
+   "CUlünxit"
+  ],
+  [
+   70.0,
+   "\"fS"
+  ],
+  [
+   69.0,
+   "|"
+  ],
+  [
+   0.0,
+   "nteridles"
+  ],
+  [
+   1.0,
+   "prodixit"
+  ],
+  [
+   51.5,
+   "figiram."
+  ],
+  [
+   20.8,
+   "QUADRAGESIM/E."
+  ],
+  [
+   59.9,
+   "Ana."
+  ],
+  [
+   67.3,
+   "qua"
+  ],
+  [
+   41.6,
+   "do"
+  ],
+  [
+   48.5,
+   "ündenam"
+  ],
+  [
+   53.3,
+   "sa-"
+  ],
+  [
+   62.8,
+   "ex"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.98
+}

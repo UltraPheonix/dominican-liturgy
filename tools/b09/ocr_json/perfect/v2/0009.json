@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 9,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "DE ANNO ET E\n\nNNUS menses habet duodecim;\n\nhebdomadas duas, et quinquaginta, et diem unum : dies vero trecentos sexaginta quinque, et fere\nsex horas; tanto enim temporis intervallo Sol Zodiacum perlustrat.\nQuater autem sex hora, singulis\nquaternis annis diem constituunt :\nhinc annus ille intercalaris, Bissextus, vel Bissextilis dicitur.\n\nDE ANNI CORRECTIONE,\n\nEJUSQUE NECESSITATE, AC KALENDARIO GREGORIANO.\n\nUOD dictum est, annum conti-\n\n-— nere trecentos et sexaginta\nquinque dies, et fere sex horas,\nintelligendum est, sex horas non\nesse integras, cum ad earum complementum aliqua minuta deficiant.\nEx quorum minutorum neglectu\nprogressum est, ac si annus ultra\ndies 305 contineret integras sex\nhoras : et factum est, ut minuta,\nquæ ultra debitam quantitatem annis\nsingulis tribuebantur, tractu temporis ita excreverint, ut invicem juntta constituerint dies decem, qui\ncausam dederunt, ut /Équinoctium\nvernum sedem suam mutaverit.\n\nCui malo occurrens Gregorius\nXIII. non solum AEquinoctium vernum restituit in pristinam sedem\n(a qua jam a Concilio Nicæno decem circiter diebus in anno correctionis 1582 praecedendo recesserat,\nquod a Concilio ad xij. kalend.\nAprilis fuerat constitutum; et xiv.\nLunam Paschalem suo in loco rCpOSuit; sed viam quoque tradidit, et\nrationem, qua cavetur ut in posterum et ;Equinoctium vernum, et\nxiv. Luna Paschalis a propriis sedibus numquam removerentur.\n\nUt enim ;Equinoctium vernum\nad xij. kal. Aprilis restitueretur,\nstatuit, ut dicti decem dies in mense Octobris ipsius anni 1582 eximerentur, et post quartam diem\nOctobr. S. Francisco sacram, sequens dies non esset quinta, sed\n*\n\nvij.\n\n:JUS PARTIBUS.\n\ndecima quinta Oct. Et ita error.\n\n.| qui in preteritum tot annorum circulis irrepserat, in momento temporis fuit correctus.\n\nUt autem in posterum idem error\nvitaretur, ne a xij kal. Aprilis\nJEquinoctium vernum recederet,\nstatuit idem Gregorius, Bissextum\nquarto quoque anno (uti mos est)\ncontinuari debere, praterquam in\ncentesimis annis qui quamvis Bis-\n\nsextiles antea semper fucrint, qualem etiam esse voluit annum 1600\nanno correctionis proximum, post\neum tamen, qui deinceps consequentur centesimi, non omnes Bissextiles essent, sed in quadringentis\nquibusque antiis primi quique tres\ncentesimi sine Bissexto transigerentur, quartus vero quisque centesimus esset Bissextilis : ita ut\nannus 1700, 1800, et 1900 Bissextiles non sint, sed communes; anno\nvero 2000 more consueto dies BisSextus intercaletur, Februario dies\n29) continente : idemque ordo intercalandique Bissextum diem in quadringentis quibusque annis perpe-\ntuo conservaretur.\n\nQUATUOR TEMPORA.\n\nUATUOR tempora celebrantur\n\nquarta, et sexta Feria, ac Sabbato post tertiam Dominicam Adventus, post primam Dominicam\nQuadragesimæ, post Dominicam\nPentecostes, et post Festum Exaltationis sancta? Crucis.\n\nNUPTLE\nQUANDO CELEBRARI NON POSSINT, JUXTA DECRETUM CONCILII TRIDENTINI.\n\nA DOMINICA prima Adventus,\nusque in diem Epiphanis, et\na Feria iv. Cinerum, usque in Octav.\nPaschatis inclusive, sancta Synodus\nsolemnitates Nuptiarum prohibet.\nIn aliis vero temporibus, Nuptias\nsolemniter celebrari permittit.",
+ "chars": 3111,
+ "word_count": 480,
+ "mean_conf": 91.57,
+ "weak_pct": 5.21,
+ "weak_words": [
+  [
+   7.3,
+   "-—"
+  ],
+  [
+   19.6,
+   "sexaginta"
+  ],
+  [
+   42.8,
+   "/Équinoctium"
+  ],
+  [
+   32.1,
+   "AEquinoctium"
+  ],
+  [
+   67.8,
+   "corre-"
+  ],
+  [
+   49.1,
+   "praecedendo"
+  ],
+  [
+   40.2,
+   "recesserat,"
+  ],
+  [
+   25.8,
+   "rCpO-"
+  ],
+  [
+   42.2,
+   "xij."
+  ],
+  [
+   38.6,
+   "*"
+  ],
+  [
+   69.8,
+   ":JUS"
+  ],
+  [
+   28.3,
+   "||"
+  ],
+  [
+   51.8,
+   "preteritum"
+  ],
+  [
+   54.9,
+   "JEquinoctium"
+  ],
+  [
+   37.3,
+   "Gregorius,"
+  ],
+  [
+   57.8,
+   "praterquam"
+  ],
+  [
+   52.2,
+   "correctionis"
+  ],
+  [
+   6.6,
+   "antiis"
+  ],
+  [
+   69.8,
+   "Bissexto"
+  ],
+  [
+   10.7,
+   "communes;"
+  ],
+  [
+   18.8,
+   "sancta?"
+  ],
+  [
+   36.5,
+   "LII"
+  ],
+  [
+   47.1,
+   "DOMINICA"
+  ],
+  [
+   49.1,
+   "prima"
+  ],
+  [
+   10.9,
+   "Epiphanis,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 5.02
+}

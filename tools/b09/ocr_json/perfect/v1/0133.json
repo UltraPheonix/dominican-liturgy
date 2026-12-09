@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 133,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "FERIA SECUNDA /\n\nEt ne nos, Dóminus vobiscum.\nOrémus. Oratio l'eriae.\n\nTEMPORE RESURRECTIONIS :\n\nDominicis et Ferialibus diebus.\nAna.Noli flere María, alleluia:\n\nresurréxit Dóminus, alleluia,\n\nCapitulum. Coloss, 3.\nC autem Christus appa-\n\nruerit, vita vestra : tunc\net vos apparébitis cum ipso in\nglória.\n\nE. Surréxit Dóminus de sepulero, * Alleluia, alleluia.\nSurréxit. Y. Qui pro nobis pepéndit in ligno. Alleluia. Giória, Surréxit.\n\nY. Gavisi sunt discipuli, alleluia. Ey. Viso Dómino, alleluia.\n\nDóminus vobíscum. Orémus. ,\nOratio propria Dominicae.\n\nFERIA SECUNDA,\nAD MATUTINUM.\nInvitatorium, Venite, * Exsultémus Dómino. Quo dicto,\nsequitur in Psalmo X. Jubilémus Deo salutári nostro. etc.\n* Predictum | [Invitatorium\ndicatur Feria secunda ad Matutinum, quando de Tempore\nagitur, ab Octava Epiphaniæ\nad Feriam secundam post Dominicam quartam Quadragesimæ inclusive, et ab Octava\nTrinitatis ad Adventum exclusive.\nHymnus qui pro Tempore ad\nMatutinum Dominicae in Psalterio notatus fuerit.\n\nIN NOCTURNO.\n* Sequentes Psalmi et sequentes Antiphonæ super Psal-\n\nmos in Nocturno dicantur\nquando de Feria secunda agiAD MATUTINUM. 47\n\ntur ab Octava Epiphanie ad\nFeriam secundam Majoris hebdomadæ inclusive, et ab Octava Trinitatis ad Nativitatem\nDomini exclusive.\n*' Psalmi de Nocturno bini et\nbini terminantur per Y. Glória\nPatri.\nPsalmus 26.\nONINUS illuminátio mea,et\nsalus mea,* quem timébo?\n\nDóminus  protéctor  vitæ\nmez, * a quo trepidábo?\nDum apprópiant super me\nnocéntes, * ut edant carnes\nmeas :\n\nQui tribulant me inimici\nmei, * ipsi infirmáti sunt et ce-\n\n' cidérunt.\n\nSi consístant advérsum me\ncastra, *non timébitcor meum.\n\nSi exsurgat advérsum me\nproelium, * in hoc ego sperábo.\n\nUnam pétii a Dómino, hanc\n\nrequiram, * ut inhábitem in\ndomo Dómini ómnibus diébus\nvitæ meae :\n\nUt vídeam voluptátem Dómini, * et visitem templum\nejus.\n\nQuóniam abscóndit me in tabernáculo suo : * in die malórum protéxit me in abscóndito\ntabernáculi sui.\n\nIn petra exaltávit me : * et\nnunc exaltávit caput meum\nsuper inimicos meos.\n\nCircuivi, et immolávi in tabernáculo ejus hóstiam vociferatiónis : * cantábo, et psalmum dicam Dómino.\n\nExàudi Dómine vocem meam, qua clamávi ad te : * miserére mei, et exáudi me.\n\n(Tibi dixit cor meum, * exquisivit te fácies mea : * fáciem\ntuam Dómine requiram.",
+ "chars": 2284,
+ "word_count": 379,
+ "mean_conf": 88.94,
+ "weak_pct": 8.71,
+ "weak_words": [
+  [
+   50.2,
+   "l'eriae."
+  ],
+  [
+   54.8,
+   "María,"
+  ],
+  [
+   54.8,
+   "allelüia:"
+  ],
+  [
+   0.0,
+   "alleluia,"
+  ],
+  [
+   60.8,
+   "C"
+  ],
+  [
+   62.8,
+   "Allelüia,"
+  ],
+  [
+   39.5,
+   "allelüia."
+  ],
+  [
+   0.0,
+   "Alleluia."
+  ],
+  [
+   53.5,
+   "Surréxit."
+  ],
+  [
+   43.9,
+   "alle-"
+  ],
+  [
+   42.2,
+   "lüia."
+  ],
+  [
+   42.2,
+   "Ey."
+  ],
+  [
+   63.2,
+   "alleluia."
+  ],
+  [
+   57.2,
+   "Orémus."
+  ],
+  [
+   26.7,
+   ","
+  ],
+  [
+   52.8,
+   "Dominicae."
+  ],
+  [
+   62.6,
+   "[Invitatorium"
+  ],
+  [
+   37.2,
+   "simze"
+  ],
+  [
+   39.2,
+   "Dominicae"
+  ],
+  [
+   48.8,
+   "*"
+  ],
+  [
+   69.4,
+   "Epiphanie"
+  ],
+  [
+   48.7,
+   "domad:e"
+  ],
+  [
+   40.4,
+   "*'"
+  ],
+  [
+   10.4,
+   "Psalmus"
+  ],
+  [
+   42.2,
+   "ONINUS"
+  ],
+  [
+   64.3,
+   "'"
+  ],
+  [
+   63.5,
+   "requiram,"
+  ],
+  [
+   64.1,
+   "meae"
+  ],
+  [
+   49.9,
+   "Circuivi,"
+  ],
+  [
+   13.4,
+   "Exàudi"
+  ],
+  [
+   54.2,
+   "exáudi"
+  ],
+  [
+   69.3,
+   "quisivit"
+  ],
+  [
+   61.9,
+   ":"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

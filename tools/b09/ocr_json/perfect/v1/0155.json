@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 155,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "FERIA TERTIA\n\nradícem tuam de terra vivéntium.\n\nVidébunt justi, et timébunt, *\net super eum ridébunt, et dicent : * Ecce homo, qui non\npósuit Deum adjutórem suum :\n\nSed sperávit in multitudine\ndivitiárum suárum : * et præváluit in vanitáte sua.\n\nEgo autem, sicut olíva fructifera in domo Dei, * sperávi in\nmisericórdia Dei in aetérnum :\net in saeculum saeculi.\n\nConfitébor tibi in sacculum\nquia fecísti : * et exspectábo\nnomen tuum, quóniam bonum\nest in conspéctu Sanctórum,\ntuórum.\n\nAna. Deus deórum Dóminus!\nlocutus est.\n\nIN ADVENTU :\n\nY. Egrediétur virga de radice\nJesse. R. Et flos de radice ejus\nascéndet.\n\nAB OCTAVA EPIPHANLAE\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nY. Immola Deo sacrificium\nlaudis. HN. Et redde Altíssimo\nvota tua.\n\nIN QUADRAGESIMA :\n\nY. Ipse liberávit me de láqueo\nvenántium. kN, Et a verbo\náspero.\n\nTEMPORE PASSIONIS :\nX.De ore lcónis libera me\n\nDómine. K. Et a córnibus unicórnium humilitátem meam.\n\nVERSICULI ANTE LAUDES.\n\nIN ADVENTU :\n\nAnte Laudes y. Emítte\nAgnum Dómine Dominatórem terræ. K. De Petra desérti\nad montem filiae Sion.\n\nAE OCTAVA EPIPHANLA\nAD QUADRAGESIMAM\nET Ab. OCTAVA TRINITATIS\nAD ADVENTUM :\nAnte Laudes Y. Fiat misericórdia tua Dómine super nos.\nRB. Quemádmodumsperávimus\nin te.\n\nIN QUADRAGESIMA :\n\nAnte Laudes Y. In mánibus\nportábunt te. ky. Ne forte offéndas ad lápidem pedem tuum.\nTEMPORE PASSIONIS :\n,Ante Laudes y. Inténde\nánimæ mez, et libera eam.\nN. Propter inimícos meos\n!éripe me.\n\nAD LAUDES.\n* Scequentes Psalmi et Canti-\n\ncum Ego dixi. dicantur in Feris tertiis quando de Feria\nagitur extra Tempus Paschale.\n* Antiphonæ vero dicantur\nquando in Feriis tertiis de Feria agitur ab Octava Epiphanite ad Feriam tertiam post\nDominicam in Passione inclusive, et ab Octava Trinitatis\nusque ad Feriam in qua incipiuntur Antiphonae Laudum\nnotatze ante Vigiliam Nativitatis Domini exclusive.\nPsalmus 5o.\nMiserere mei Deus, * secundum magnam misericórdiam tuam.\nEt secundum multitádinem\nmiseratiónum tuárum, * dele\niniquitàtem meam. — —\nAmplius lava me ab iniquitate mea : * et a peccáto meo\nmunda me.\nQuóniam iniquitátem meam\nego cognósco : * et peccátum\nmeum contra me est semper.",
+ "chars": 2146,
+ "word_count": 375,
+ "mean_conf": 89.99,
+ "weak_pct": 7.73,
+ "weak_words": [
+  [
+   52.8,
+   "prze-"
+  ],
+  [
+   62.6,
+   "vanitáte"
+  ],
+  [
+   39.6,
+   "sacculum"
+  ],
+  [
+   14.7,
+   "Sanctórum,"
+  ],
+  [
+   15.3,
+   "Dóminus!"
+  ],
+  [
+   61.0,
+   "Y."
+  ],
+  [
+   59.3,
+   "R."
+  ],
+  [
+   62.2,
+   "EPIPHANLAE"
+  ],
+  [
+   29.8,
+   "HN."
+  ],
+  [
+   40.7,
+   "Y."
+  ],
+  [
+   56.2,
+   "kN,"
+  ],
+  [
+   52.6,
+   "X.De"
+  ],
+  [
+   54.3,
+   "K."
+  ],
+  [
+   69.6,
+   "y."
+  ],
+  [
+   62.4,
+   "Emítte"
+  ],
+  [
+   64.7,
+   "Dómine"
+  ],
+  [
+   64.5,
+   "|."
+  ],
+  [
+   64.5,
+   "Ab."
+  ],
+  [
+   41.0,
+   "RB."
+  ],
+  [
+   67.1,
+   "ky."
+  ],
+  [
+   62.5,
+   "|"
+  ],
+  [
+   49.1,
+   "N."
+  ],
+  [
+   48.2,
+   "Scequentes"
+  ],
+  [
+   57.9,
+   "Antiphonze"
+  ],
+  [
+   41.5,
+   "nite"
+  ],
+  [
+   20.8,
+   "Antiphonae"
+  ],
+  [
+   64.1,
+   "multitádinem"
+  ],
+  [
+   0.5,
+   "—"
+  ],
+  [
+   69.2,
+   "iniquita-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.05
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 358,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "272 IN INVENTIONE D. N. J.\n\nEtenim servus tuus custódit\nea, * in custodiéndis illis retributio multa. \"-\n\nDelícta quis intélligit? * ab\noccultis meis munda me : * et\nab aliénis parce servo tuo.\nSi mei non fuerint domináti,\ntunc immaculátus ero : * et\nemundábor a delicto máximo.\n\nEt erunt ut compláceant elóquia oris mei : * et meditàátio cordis mei in conspéctu tuo\nsemper.\n\nDómine adjutor meus, * et\nredémptor meus.\n\nAna. Elóquia Dómini justificáta in semetípsa, dulcióra\nsuper mel et favum.\n\nPsalmus 44.\n\nEructavit cor meum verbum bonum : * dico ego\nÓpera mea regi.\n\nLingua mea cálamus scribæ, * velóciter scribéntis.\n\nSpeciósus forma prz filiis\nhóminum, * diffusa est grátia\nin lábiis tuis : * proptérea\nbenedíxit te Deus in «ætérnum.\n\nAccingere gládio tuo super\nfemur tuum, * potentíssime,\n\nSpécie tua et pulchritudine\ntua * inténde, próspere procéde, et regna,\n\nPropter veritátem et mansuetudinem, et justítiam : *et\ndeducet te mirabiliter déxtera\ntua.\n\nSagíttæ tuæ acutæ, * pópuli\nsub te cadent, * in corda inimicórum regis.\n\nSedes tua Deus in seculum\nseculi : * virga directiónis\nvirga regni tui.\n\n, Dilexísti justitiam, et odisti\niniquitátem : * proptérea unxit\n.C. IN MEDIO DOCTORUM,\n\nte Deus Deus tuus óleo laci.\ntiæ præ consórtibus tuis.\n\nMyrrha, et gutta, et cásia a\nvestiméntis tuis, a dómibu,\neburneis : * ex quibus delecta.\nvérunt te filiæ regum in ho.\nnóre tuo.\n\nAstitit regína a dextris tuisin\nvestitu deauráto : * circumda.\nta varietáte.\n\nAudi filia, et vide, et inclína\naurem tuam : * et oblivíscere\npópulum tuum, et domum pa.\ntris tui.\n\nEt concupiscet rex decórem\ntuum : * quóniam ipse est Dó.\nminus Deus tuus, et adorábunt\neum.\n\nEt filie Tyri in munéribus *\nvultum tuum deprecabuntur :\nomnes divites plebis.\n\nOmnis glória ejus fiílize regis ab intus, * in fímbriis\naureis circrumamícta varietátibus.\n\nAdducéntur regi — vírgines\npost eam : * próximæ ejus\nafferéntur tibi.\n\nAfferéntur in lætítia et exsultatióne : * adducéntur in templum regis.\n\nPro pátribus tuis nati sunt\ntibi tílii : * constítues eos príncipes super omnem terram...\n\nMémores erunt nóminis tui *\nin omni generatióne et generatiónem. à\nProptérea pópuli confitebuntur tibi in ætérnum : * et in\nsæculum sæculi. .\n\nAna. Diffusa est grátia in làbiis pueri Jesu :ídeo stupébant\n\nomnes, et mirabántur in verbis\ngráti:, quæ procedébant de\nore ejus. . ;\n\nY. Écce testem pópulis dedi\neum. RK. Ducem ac praeceptórem géntibus.\n\n—",
+ "chars": 2406,
+ "word_count": 424,
+ "mean_conf": 89.42,
+ "weak_pct": 6.84,
+ "weak_words": [
+  [
+   55.3,
+   "\"-"
+  ],
+  [
+   38.5,
+   "meditàá-"
+  ],
+  [
+   0.0,
+   "«zetér-"
+  ],
+  [
+   69.6,
+   "procé-"
+  ],
+  [
+   65.2,
+   "suetüdinem,"
+  ],
+  [
+   64.8,
+   "acütze,"
+  ],
+  [
+   0.0,
+   "seculum"
+  ],
+  [
+   63.0,
+   "seculi"
+  ],
+  [
+   58.4,
+   "justitiam,"
+  ],
+  [
+   53.1,
+   "odisti"
+  ],
+  [
+   33.8,
+   "laci."
+  ],
+  [
+   37.4,
+   "|"
+  ],
+  [
+   37.4,
+   "tize"
+  ],
+  [
+   25.5,
+   "dómibu,"
+  ],
+  [
+   66.0,
+   "ho."
+  ],
+  [
+   59.0,
+   "tuisin"
+  ],
+  [
+   64.8,
+   "vestitu"
+  ],
+  [
+   69.4,
+   "varietáte."
+  ],
+  [
+   36.4,
+   "fiílize"
+  ],
+  [
+   55.1,
+   "circrumamícta"
+  ],
+  [
+   24.7,
+   "—"
+  ],
+  [
+   36.8,
+   "terram..."
+  ],
+  [
+   54.5,
+   "à"
+  ],
+  [
+   12.9,
+   "gráti:,"
+  ],
+  [
+   29.6,
+   "."
+  ],
+  [
+   27.2,
+   ";"
+  ],
+  [
+   49.2,
+   "RK."
+  ],
+  [
+   58.2,
+   "praeceptó-"
+  ],
+  [
+   64.5,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

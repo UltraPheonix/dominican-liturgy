@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 339,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "INFRA HEDBD. DO?\n\nFERIA QUARTA. i:\nDe libro Ecclesiástæ.\nLectio j. Cap. 7..\nuID necésse est homini\nQ majóra se querere, cum\nignóret quid conducat sibi in\nvita sua numero diérum peregrinatiónis suse, et témpore,\nquod velut umbra praeterit?\nAut quis ei póterit indicáre\nquid post eum futurum sub\nsole sit? Mélius est nomen bonum, quam unguénta pretiósa :\net dies mortis die nativitátis.\nLectio ij.\nELIUS est ire ad domum\nluctus, quam ad domum\nconvivii : in ila enim finis\ncunctórum admonétur hóminum, et vivens cógitat quid\nfuturum sit. Mélior est ira risu :\nquia per tristitiam vultus corngitur ánimus delinquéntis.\nCor sapiéntium ubi tristitia est,\net cor stultórum ubi lætítia.\nLectio ii].\nMuy est a sapiénte córripi, quam stultórum adulatióne décipi : quia sicut sónitus spinárum ardéntium sub\nOlla, sic risus stulti : sed et\nhoc vánitas. Calumnia conturbat sapiéntem, et perdet\nrobur cordis illius. Mélior est\nlinis oratiónis, quam  princípium. Mélior est pátiens arrogante.\n\nFERIA QUINTA.\nDe libro Ecclesiástæ.\n\nLectio j. Cap. 9.\nQus justi atque sapiéntes,\nDer. ópera eórum in manu\n! : et tamen nescit homo\nutrum amóre, an ódio dignus\n9 : sed ómnia in futurum serM. H. AUGUSTI. 257\n\nvántur incérta, eo quod univérsa æque evéniant justo et\nimpio, bono et malo, mundo et\nimmuundo, immolàánti víctimas,\net sacrificia contemnénti.\nLectio ij.\nSeuT bonus, sic et peccátor :\nut perjurus, ita et ille qui\nverum déjerat. Hoc est péssimum inter ómnia, quæ sub\nsole fiunt, quia éadem cunctis\nevéniunt. Unde et corda filiórum hóminum impléntur malitia, et contémptu in vita sua,\net post hæc ad inferos deducéntur. Nemo est qui semper\nvivat, et qui hujus rei hábeat\nfiduciam.\nLectio iij.\n\nz;LIOR est canis vivus\n\nleóne mórtuo. Vivéntes\nenim sciunt se esse morituros,\nmórtui vero nihil novérunt\nAmplius, nec habent ultra mercédem : quia oblivióni trádita\nest memória eórum. Amor\nquoque, et ódium, et invídiæ\nsimul periéruut, nec habent\npartem in hoc sæculo, et in\nópere, quod sub sole géritur.\n\nFERIA SEXTA.\n\nDe libro Ecclesiástæ.\nLectio j. Cap. 10.\nx r5 tibi terra, cujus rex puer\n\nest, et cujus príncipes mane\ncómedunt. Beáta terra, cujus\nrex nóbilis est, et cujus príncipes vescuntur in témpore suo\nad reficiéndum, et non ad luxuriam. In pigrítiis humiliábitur contignátio : et in infirmitáte mánuum  perstillábit\ndemus. In risum fáciunt panem et vinum, ut epuléntur\nviventes : et pecuniæ obédiunt\nómnia.",
+ "chars": 2397,
+ "word_count": 417,
+ "mean_conf": 88.64,
+ "weak_pct": 8.15,
+ "weak_words": [
+  [
+   42.3,
+   "HEDBD."
+  ],
+  [
+   24.2,
+   "i:"
+  ],
+  [
+   30.0,
+   "Ecclesiástee."
+  ],
+  [
+   20.5,
+   "homini"
+  ],
+  [
+   18.8,
+   "querere,"
+  ],
+  [
+   42.0,
+   "praeterit?"
+  ],
+  [
+   16.2,
+   "nativitátis."
+  ],
+  [
+   17.7,
+   "cunctórum"
+  ],
+  [
+   66.7,
+   "futürum"
+  ],
+  [
+   63.6,
+   "delinquéntis."
+  ],
+  [
+   37.2,
+   "tristitia"
+  ],
+  [
+   51.7,
+   "lzetítia."
+  ],
+  [
+   39.7,
+   "Muy"
+  ],
+  [
+   42.3,
+   "Qus"
+  ],
+  [
+   66.3,
+   "Der."
+  ],
+  [
+   59.7,
+   "utrum"
+  ],
+  [
+   59.2,
+   "9"
+  ],
+  [
+   10.4,
+   "zeque"
+  ],
+  [
+   65.8,
+   "immuündo,"
+  ],
+  [
+   28.2,
+   "immolàánti"
+  ],
+  [
+   7.6,
+   "SeuT"
+  ],
+  [
+   56.2,
+   "quz"
+  ],
+  [
+   64.6,
+   "evéniunt."
+  ],
+  [
+   17.4,
+   "inferos"
+  ],
+  [
+   0.0,
+   "fiduciam."
+  ],
+  [
+   0.0,
+   "z;LIOR"
+  ],
+  [
+   69.8,
+   "est"
+  ],
+  [
+   0.7,
+   "Amplius,"
+  ],
+  [
+   37.9,
+   "periéruut,"
+  ],
+  [
+   52.9,
+   "szculo,"
+  ],
+  [
+   51.5,
+   "Ecclesiástze."
+  ],
+  [
+   38.0,
+   "|"
+  ],
+  [
+   43.6,
+   "r5"
+  ],
+  [
+   0.0,
+   "viventes"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.31
+}

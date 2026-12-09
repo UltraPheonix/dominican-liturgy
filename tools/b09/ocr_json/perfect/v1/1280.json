@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1280,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 205.0,
+ "text": "II94 DIE lI. JUNtI. EE. ALPHON\n\nplene cessáverat. Xongusáma\nvero, patérnam immanitátem |.\nlonge praetergréssus, legem\ntulit ut omne in suo regno,\nchristiánæ religiónis vestigium ,\nabolerétur, sacerdótes religio-\nsíque omnes, indicta extrémi\nsupplícii pcena, exsulárent, et\nsi quæ eos domus recepisset,\ndelerétur. o0.\nLectio 1j.\nNDE Servi Dei, ne fidélium\nnecessitátibus deéssent, adigebántur diu noctuque inter\nmáxima versári pericula, hac\nillac errántes, in fame et nuditáte, in plagis supra modum, et in mórtibus frequénter. Sed ea caritáte acti, quæ\nnovit fácere de tentatióne provéntum, copiósum ádeo fructum in hórrea Dómini congessérunt, ut in passióne sócios habuerint ex vernáculis\ncentum círciter ad nostrum\nOrdinem pertinéntes : novem\nnimírum clericórum conversorumve hábitu indutos, atque\nInstititum | ipsum  proféssos,\nquibus in tradénda catéchesi,\nvel Sacraméntis administrándis, adjutóribus usi fuerant;\nceterósque Tértii Ordinis, una\ncum eórum filiis, nec non con--\nfrátres in Rosárii societátem\nadscitos,quorum pleríqueerant\nrégio sánguine prognáti, qui\navítze nobilitáti Crucis humilitátem przeferéntes, pro summo\nducébant honóre fídei magistris, vel catechistárum munia,\nvel quódpiam áliud christiánae\ncaritátis offícium impléntes,\nsédulo deservíre. Passi sunt\ninclyti Dei Mártyres partim\nNangasáchi et partim Vómure, et una cum illis plures álii\nJaponénses utriusque sexus,\nSI NAVARRETE ET SOCIORUM\n\n. LA ————ÀÀ\ncujusque conditiónis ac etátis\nChristifidéles, quos inter puerj\nac puélla quátuor et trium\nétiam annórum recenséntur\nHuic  exsultánti Mártyrum\ncohórti praeibant álii vigínti\nnovem Viri apostólici ex Ordi.\nnibus sancti Francísci, Ere.\nmitárum sancti Augustini, et\nSocietátis Jesu. Stetérunt iia.\nque fortes Athlétze Christi, et\nsuis tortóribus inexpugnábi.\nlem fidem opposuérunt. Pér.\nperam tyránnicus furor exquisitíissima quaeque torménta in\neos adhíbuit, quæ meminísse\nánimus, nedum enarráre, refor.\nmídat. Aliis enim in crucem\nactis transverberátum ferro\nlatus fuit; álii invérso cápite\ncruce affíxi; plures fcedíssime\ndilaniáti ac membrátim casi;\npleríque lento igne combusti;\nnon pauci sulphureis vel gé\nlidis demérsi aquis mortem\nobiérunt poenárum  diuturnitáte acerbissimam;álii dénique\nfame, siti, verbéribus et squa\nlóre cárceris afflicti, enécti\nmortálem hanc vitam cum,\nimmortáli ac beáta commutárunt. Tantam vero suppliciórum atrocitátem ánimo Sl\nerécto atque álacri perpés!\nsunt, ut priscórum Écclésit\nMártyrum robur ac firmitátem\nplane retulerint. Mérito ígitur\n\nPius Nonus Póntifex Máx\n\nmus tantam demirátus virtu\ntem, causam hanc, quam feli-\ncis memóriæ Benedictus ^*\n\ncimus quartus celebérrimam\n'vocáverat, ex sacræ Rituum\n. Congregatiónis consulto feli-\n'citer absólvit, atque ínclytós\nChristi Mártyres numero\nlcéntum et quinque, quor\nsplusquam dimídia pats 2",
+ "chars": 2808,
+ "word_count": 404,
+ "mean_conf": 86.24,
+ "weak_pct": 12.62,
+ "weak_words": [
+  [
+   59.1,
+   "JUNtI."
+  ],
+  [
+   64.1,
+   "EE."
+  ],
+  [
+   61.9,
+   "praetergréssus,"
+  ],
+  [
+   24.3,
+   "regno,"
+  ],
+  [
+   59.9,
+   ","
+  ],
+  [
+   42.6,
+   "|"
+  ],
+  [
+   16.7,
+   "o0."
+  ],
+  [
+   41.7,
+   "1j."
+  ],
+  [
+   41.8,
+   "pericula,"
+  ],
+  [
+   42.3,
+   "indutos,"
+  ],
+  [
+   34.1,
+   "Instititum"
+  ],
+  [
+   60.7,
+   "|"
+  ],
+  [
+   58.1,
+   "una"
+  ],
+  [
+   64.5,
+   "con--"
+  ],
+  [
+   66.2,
+   "pleríqueerant"
+  ],
+  [
+   16.5,
+   "caritátis"
+  ],
+  [
+   65.1,
+   "impléntes,"
+  ],
+  [
+   60.3,
+   "re,"
+  ],
+  [
+   60.8,
+   "SOCIORUM"
+  ],
+  [
+   61.4,
+   "."
+  ],
+  [
+   28.7,
+   "LA"
+  ],
+  [
+   46.9,
+   "————ÀÀ"
+  ],
+  [
+   6.9,
+   "etátis"
+  ],
+  [
+   65.9,
+   "püerj"
+  ],
+  [
+   63.4,
+   "puélla"
+  ],
+  [
+   46.2,
+   "recenséntur"
+  ],
+  [
+   63.4,
+   " exsultánti"
+  ],
+  [
+   0.0,
+   "iia."
+  ],
+  [
+   28.6,
+   "exqui-"
+  ],
+  [
+   3.8,
+   "enarráre,"
+  ],
+  [
+   3.8,
+   "refor."
+  ],
+  [
+   65.4,
+   "actis"
+  ],
+  [
+   38.7,
+   "fcedíssime"
+  ],
+  [
+   65.0,
+   " diuturni-"
+  ],
+  [
+   43.2,
+   "acerbissimam;álii"
+  ],
+  [
+   55.8,
+   "squa"
+  ],
+  [
+   59.5,
+   "enécti"
+  ],
+  [
+   48.5,
+   "commutá-"
+  ],
+  [
+   59.4,
+   "Sl"
+  ],
+  [
+   60.9,
+   "perpés!"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.73
+}

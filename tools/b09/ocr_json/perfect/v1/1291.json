@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1291,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "mÓ—MáMEEMTS\nDIE IX. JUNII. BE. DIAN:\n\nIn j. Vesperis et Laudibus\nMemoria SS. Primi et Feliciani\nMartyrum. Oratio.\nAC nos, quaesumus Dómine,\nE sanctórum Mártyrum tuórum Primi et Feliciani semper\nfesta sectári, et eórum suftrágiis protectiónis tuæ dona sentire. Per.\nIN NOCTURNO.\nLectio j. De virgínibus. de\nCommuni unius Virginis non\nMartyris, pag. 98*.\nLectio ij.\nIANA, patre Andalo seu\nAndréolo, a quo inter\npósteros nóbilis Carbonésiae\nstirpis Andalórum agnómen\ndicitur propagátum, Bonóniæ\nsub initium sæculi décimi tértii orta est. Adolescéntula patri persuásit ut primis Ordinis\nPredicatórum sodálibus Bonóniam missis locum prope\necclésiam, quam obtinuerant,\nsancti Nicolái, et quæ póstea\nsancti Domínici est dicta, concéderet, ubi aptióres Frátribus\n&des construere posset beátus Regináldus Aurelianénsis,\nad cujus prædicatiónem pius\nPuélle  ánimus perfectiónis\nevangélicæ studio mirabiliter\narserat. Hinc Bonóniam adveniénte sancto Patriárcha Dominico, tanto devotiónis afféctu ipsum cólere ccepit, ut mox\nspreta, qua erat, insigni formae\nelegántia ceterísque, quibus\naffluébat nature ac fortunæ\ndonis, in mánibus ejus ad aram\nsancti Nicolái, non virginitátis\nsolum, sed et religiónis votum\nfécerit, astántibus beátis Regi-\nnáldo et Guala cum áliis FráJbus ac nonnullis étiam urbis matrónis. Exínde durióres\n\nipsas monásticæ vitæ asperitátes ultro domi ampléxa est.\nNam sub pretiósis véstibus\nférrea caténa lumbos cinxit,\nac secréto clausa cubículo, ad\nplures quotídie horas piis meditatiónibus ^et  oratiónibus\nóperam dabat. Interim, probánte sancto Domínico, de\naedificàándo Sorórum Ordinis\nPraedicatórum monastério impénse agébat. Repugnántibus\nvero obfirmáte  paréntibus,\nDiána, ut emíssum religiónis\nvotum  utcumque  impléret,\ncóntulit se in propínquum\nRonzáni collem, ceu antiquióris cujusdam instituti sanctimoniáles illic degéntes in festo\nsanctæ Mariæ Magdalénæ visitatura. At monastérium vix\ningréssa, dimísso nóbili comitátu, eárum hábitum pétiit et\naccépit. Re Bonóniæ nuntiáta,\ncognáti, amíci, populáres monastérium  invádunt, eóque\nDiánam tam incleménter abripiunt, ut costam ipsi perfrégerint. Ob hoc Dei Serva annum\nfere jácuit infírma in doméSstico pene cárcere, non consoláta, nisi lítteris idéntidem\nrecéptis a benignióre Patre\nsancto Domínico. Sed vix póterat assurgere, et en acérbius\néxcipit vulnus ob mortem,\nquæ tunc áccidit, sanctissimi\nViri. Te\nLectio 11J. .\nLLI tamen cessit angóri\nVirgo fortissima. Nam\nreparátis víribus, ad illud\nipsum monastérium. aufugit\niterum, ac tam invícta constántia demum  obtínuit ut\nde religióso statu amplecténdo líberum sibi arbitrium a\nconsanguineis permitterétur.",
+ "chars": 2629,
+ "word_count": 395,
+ "mean_conf": 87.32,
+ "weak_pct": 10.89,
+ "weak_words": [
+  [
+   0.0,
+   "mÓ—MáMEEMTS"
+  ],
+  [
+   68.1,
+   "DIAN:"
+  ],
+  [
+   44.9,
+   "quaesumus"
+  ],
+  [
+   67.4,
+   "E"
+  ],
+  [
+   34.6,
+   "pósteros"
+  ],
+  [
+   34.3,
+   "nóbilis"
+  ],
+  [
+   15.8,
+   "Carbonésiae"
+  ],
+  [
+   38.3,
+   "stirpis"
+  ],
+  [
+   3.2,
+   "dicitur"
+  ],
+  [
+   4.3,
+   "przedicatiónem"
+  ],
+  [
+   58.9,
+   "Puélle"
+  ],
+  [
+   28.0,
+   " ánimus"
+  ],
+  [
+   61.8,
+   "perfectiónis"
+  ],
+  [
+   34.1,
+   "elegántia"
+  ],
+  [
+   69.3,
+   "ceterísque,"
+  ],
+  [
+   47.9,
+   "affluébat"
+  ],
+  [
+   46.5,
+   "natüre"
+  ],
+  [
+   0.0,
+   "fortünze"
+  ],
+  [
+   65.0,
+   "náldo"
+  ],
+  [
+   13.1,
+   "nonnullis"
+  ],
+  [
+   52.7,
+   "CJECILL"
+  ],
+  [
+   26.9,
+   "AMAT/E."
+  ],
+  [
+   46.1,
+   "monásticee"
+  ],
+  [
+   69.4,
+   "férrea"
+  ],
+  [
+   68.0,
+   "^et"
+  ],
+  [
+   28.9,
+   "aedificàándo"
+  ],
+  [
+   59.1,
+   "Praedicatórum"
+  ],
+  [
+   53.0,
+   "obfirmáte"
+  ],
+  [
+   65.2,
+   "propínquum"
+  ],
+  [
+   52.3,
+   "sanctze"
+  ],
+  [
+   66.0,
+   "Marize"
+  ],
+  [
+   30.7,
+   "eárum"
+  ],
+  [
+   69.9,
+   "nastérium"
+  ],
+  [
+   69.9,
+   " invádunt,"
+  ],
+  [
+   44.9,
+   "Sstico"
+  ],
+  [
+   36.0,
+   "quae"
+  ],
+  [
+   43.9,
+   "Te"
+  ],
+  [
+   44.9,
+   "11J."
+  ],
+  [
+   3.6,
+   "."
+  ],
+  [
+   0.0,
+   "fortissima."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.55
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 689,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "CM\nDIE XIX. JULII. 5. VI\n\nbat infidelitátis error et ignorántia, mitterétur. Voti compos\nfactus, primum Pragam Bohemórum meéetrópolim se cóntulit, ibique cum ubérrimo animárum lucro verbum Dei prædicávit, et totam illam urbem\nin suí admiratiónem  rápuit.\nDein totam Silésiam, prædicatiónis causa, pédibus circumcursans, relicto ^ ubique\nsuavíssimo  virtutum — odóre,\nerrántes veritátem edócuit, car-\nnáles afféctus dissipávit, peccatóres ad pæniténtiam pelléxit,\nfrigida hóminum péctora divino amóre inflammávit, copiosumque fructum in hórrea Dómini, ad cujus glóriam jugiter\net unice anhelabat, convéxit.\nDum Tártari Polóniam et Silésiam ferro flammáque devastàárent, pie créditum est, Cesláum,\nqui sæviénte hóstium furóre,\nin castrum Wratislaviénse una\ncum illis Christifidélibus confugerat, précibus suis ac lácrimis ad Deum effusis, hanc urbém defendisse. Tandem plenus\nméritis óbiit Wratislávize in\nmonastério sui Ordinis, anno\nmillésimo ducentésimo quadragésimo secundo. Ad ejus sepulcrum  pópulus, veneratiónis\nergo, certátim confluere, eique\ncepit exhibére cultum, quem\nin sacra Rituum Congregatióne\nmaturo exámine A RR\nClemens Undécimus Póntifex\nMáximus approbávit, et univérso Pradicatórum Ordini\nconcéssit ut Offícium de beáto\nCesláo celebráret.\nIN III. NOCTURNO.\nHomilia in Evangelium Desi-\n&návit Dóminus. de Communi\nunius Confessoris non Pontifi-\nEls, pag. 8 4*.\n\nDIE XIX. JULII.\nS. VINCENTII A PAULO\nCONFESSORIS,\nDUPLEX. Oratio.\nDeus, qui ad evangelizánD dum paupéribus, et ecclesiástici órdini decórem promovéndum, beátum  Vincéntium apostólica virtute roborásti : presta, quaesumus, ut\ncujus pia mérita venerámur,\nvirtutum quoque instruámur\nexémplis. Per.\n\nIN II. NOCTURNO.\nLectio iv.\n\nNCENTIUS a Paulo natióne\n\nGallus, Pódii non procul\nab Aquis Tarbéllis in Aquitánia natus, jam tum a puero\neximiam in páuperes caritátem præ se tulit, A custódia\npatérni gregis ad lítteras evocátus, humánas Aquis, divinas\ncum Tolósze tum Czesarauguustee didicit. Sacerdótio initiátus, ac theologiæ láurea insignitus, in Turcas incidit, qui\ncaptivum in Africam abduxérunt. Sed in captivitáte pósitus, herum ipsum Christo rursus lucrifécit. Cum eo igitur ex\nbárbaris oris, opitulánte Deipara, sese proripiens, ad Apostólica limina iter instituit.\nUnde in Gálliam revérsus,\nClippiaci primum, mox Castelliónis  pàrcecias — sanctissime\nrexit. Renuntiátus a rege primárius sacrórum miníster in\nGálliæ trirémibus, mirum quo\nzelo, et ducum, et rémigum\nsaluti óperam posuerit. Moniálibus Visitatiónis a sancto\nFrancisco Salésio præpósitus,\ntanta prudéntia per annos círciter quadraginta eam curam",
+ "chars": 2589,
+ "word_count": 402,
+ "mean_conf": 87.27,
+ "weak_pct": 10.45,
+ "weak_words": [
+  [
+   48.4,
+   "CM"
+  ],
+  [
+   59.7,
+   "XIX."
+  ],
+  [
+   59.1,
+   "JULII."
+  ],
+  [
+   60.3,
+   "VI"
+  ],
+  [
+   57.4,
+   "meéetrópolim"
+  ],
+  [
+   59.5,
+   "suí"
+  ],
+  [
+   57.4,
+   " rápuit."
+  ],
+  [
+   27.2,
+   "^"
+  ],
+  [
+   61.1,
+   " virtütum"
+  ],
+  [
+   67.4,
+   "—"
+  ],
+  [
+   26.0,
+   "peeniténtiam"
+  ],
+  [
+   70.0,
+   "flammáque"
+  ],
+  [
+   39.3,
+   "devastàá-"
+  ],
+  [
+   27.5,
+   "Wratislávize"
+  ],
+  [
+   67.4,
+   "gésimo"
+  ],
+  [
+   65.8,
+   "veneratiónis"
+  ],
+  [
+   61.3,
+   "Rituum"
+  ],
+  [
+   61.3,
+   "Congregatióne"
+  ],
+  [
+   27.1,
+   "A"
+  ],
+  [
+   29.6,
+   "RR"
+  ],
+  [
+   32.7,
+   "vérso"
+  ],
+  [
+   32.7,
+   "Pradicatórum"
+  ],
+  [
+   63.9,
+   "III."
+  ],
+  [
+   20.0,
+   "&návit"
+  ],
+  [
+   0.0,
+   "Dóminus."
+  ],
+  [
+   60.1,
+   "Els,"
+  ],
+  [
+   54.8,
+   "4*."
+  ],
+  [
+   25.1,
+   "órdini"
+  ],
+  [
+   4.3,
+   "presta,"
+  ],
+  [
+   33.0,
+   "virtütum"
+  ],
+  [
+   69.9,
+   "exémplis."
+  ],
+  [
+   47.0,
+   "Czesarauguü-"
+  ],
+  [
+   41.2,
+   "stee"
+  ],
+  [
+   6.7,
+   "incidit,"
+  ],
+  [
+   57.1,
+   "captivitáte"
+  ],
+  [
+   62.4,
+   "opitulánte"
+  ],
+  [
+   48.9,
+   "liónis"
+  ],
+  [
+   48.9,
+   " pàrcecias"
+  ],
+  [
+   53.7,
+   "—"
+  ],
+  [
+   28.6,
+   "zelo,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.66
+}

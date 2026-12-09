@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 639,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "\nFERIA VI, POST OCT\n\nTS\n* Sj vero in Nocturno lecta\nnon fuerit Homilia Dominicalis, dicatur hoc Evangelium.\nSecundum Marcum. Cap. 16.\nN illo témpore : RecumbénTous undecim — discípulis,\nappáruit illis Jesus : et exprobrávit incredulitátem eórum\net durítiam cordis : quia iis,\nqui víderant eum resurrexisse,\nnon credidérunt. Tu autem\nDómine.\n\nAD HORAS ET II. VESPERAS.\n\nOmnia ut in Festo, pag. 541.\nservato modo diei Octava\nSolemnis,\n\nFERIA SEXTA\nPOST OCTAVAM ASCENSIONIS.\nDicatur Officium  quotidianum B. Marie V\nNon fiant Prostrationes ad\nullas Horas, nec dicantur Preces nisi ad Primam et Completorium.\nAD MATUTINUM.\nInvitatorium. Alleluia, allelia, * Alleluàia.\nHymnus ætérne Rex altíssime., pag. 543.\nIN NOCTURNO.\nEi Psalmos Ana. Regnáeus super gentes: Deus\nn super sedem sanctam\nSuam, alleluia.\nPsalmi, Y. et IpEr. ut in Feria vj. praecedenti. pag. 545.\nDe Actibus Apostolórum.\nLectio j. Cap. 4.\nD (Petrus, et Joánnes)\nvenérunt ad suos: et annuntiavérunt eis quanta ad\n*os Príncipes sacerdótum, et\nSenióres dixissent. Qui cum\n\ne\n\naudissent, unanimiter levavérunt vocem ad Deum, et dixérunt : Dómine, tu es qui fecísti\ncalum, et terram, mare, et\nómnia, quæ in eis sunt : qui\nSpiritu sancto per os patris nostri David, pueri tui, dixisti :\nQuare fremuérunt gentes, et\npópuli meditáti sunt inánia ?\nAstitérunt reges terrae, et prin-\ncipes convenérunt in unum\nadvérsus Dóminum, et advérsus Christum ejus.\nLectio ij.\nONVENERUNT enim vere\nin civitáte ista advérsus\nsanctum puerum tuum Jesum,\nquem  unxísti, Heródes, et\nPóntius Pilátus cum géntibus,\net pópulis Israel, fácere quæ\nmanus tua, et consilium tuum\ndecrevérunt fieri. Et nunc Dómine réspice in minas eórum,\net da servis tuis cum omni\nfiducia loqui verbum tuum, in\neo quod manum tuam exténdas ad sanitátes, et signa, et\nprodigia fieri per nomen sancti Filii tui Jesu.\nLectio iij.\nT cum orássent, motus est\nlocus, in quo erant congregáti : et repléti sunt omnes\nSpiritu sancto, et loquebàntur\nverbum Dei cum fiducia. Multitudinis autem  credéntium\nerat cor unum et ánima una :\nnec quisquam eórum, quæ possidébat, áliquid suum esse dicébat, sed erant illis ómnia\ncommunia. Et virtute magna\nreddébant Apóstoli testimó-\nnium Resurrectiónis Jesu Chri-\nsti Dómini nostri : et grátia\nmagna erat in ómnibus illis.\nNeque enim quisquam egens\nerat inter illos.",
+ "chars": 2306,
+ "word_count": 398,
+ "mean_conf": 89.34,
+ "weak_pct": 8.29,
+ "weak_words": [
+  [
+   0.0,
+   "———"
+  ],
+  [
+   41.4,
+   "TS"
+  ],
+  [
+   62.0,
+   "N"
+  ],
+  [
+   50.7,
+   "Tous"
+  ],
+  [
+   56.8,
+   "—"
+  ],
+  [
+   65.3,
+   "eórum"
+  ],
+  [
+   36.4,
+   "Octava"
+  ],
+  [
+   66.9,
+   " quotidia-"
+  ],
+  [
+   0.0,
+   "Marie"
+  ],
+  [
+   15.0,
+   "lia,"
+  ],
+  [
+   61.3,
+   "Allelüàia."
+  ],
+  [
+   25.5,
+   "ZEtérne"
+  ],
+  [
+   67.6,
+   "sime.,"
+  ],
+  [
+   58.1,
+   "pag."
+  ],
+  [
+   23.9,
+   "Ei"
+  ],
+  [
+   63.6,
+   "gentes:"
+  ],
+  [
+   29.9,
+   "n"
+  ],
+  [
+   30.7,
+   "alleluia."
+  ],
+  [
+   28.7,
+   "IpEr."
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   26.8,
+   "ASCENSIONIS.,"
+  ],
+  [
+   11.4,
+   "unanimiter"
+  ],
+  [
+   54.6,
+   "calum,"
+  ],
+  [
+   50.4,
+   "stri"
+  ],
+  [
+   62.5,
+   "terrae,"
+  ],
+  [
+   57.2,
+   "prin-"
+  ],
+  [
+   64.0,
+   "enim"
+  ],
+  [
+   59.8,
+   "puerum"
+  ],
+  [
+   67.1,
+   " unxísti,"
+  ],
+  [
+   49.9,
+   "fidücia"
+  ],
+  [
+   46.3,
+   "loquebàntur"
+  ],
+  [
+   30.1,
+   "quae"
+  ],
+  [
+   32.8,
+   "commünia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

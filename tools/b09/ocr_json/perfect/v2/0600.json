@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 600,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "518 DIE VH. JUNI. S.\n\nDIE VIII, JUNII.\nS. ANGEL.E MERICLE\nVIRGINIS,\n\nDUPLEX. Oratio.\nDeus, qui novum per beátam Angelam sacrárum\n\nvirginum collégium in Ecclésia\ntua floréscere voluísti : da nobis ejus intercessióne angélicis\nmóribus vivere; ut terrénis ómnibus abdicátis, gáudiis pérfrui\nmereámur ætérnis. Per.\n\nIn j. Vesperis et Laudibus\nMemoria 5. Medardi Episcopi\net Confessoris, Oratio.\n\nXAUDI, quaesumus Dómine,\nE preces nostras, quas in\nbeáti Medárdi Confessóris tui\natque Pontificis solemnitáte\ndeférimus : ut qui tibi digne\nméruit famulari, ejus intercedéntibus méritis, ab ómnibus\nnos absólvas peccátis. Per.\n\nIN IL. NOCTURNO.\nLectio iv.\n\nNGELA Merícia Decentiàáni\nA Veronénsis dicecésis óppido ad lacum Benácum in\nditióne Véneta, piis orta paréntibus, a prima ætáte virginitátis lilium, quod perpétuo\nserváre statuerat, sédula sepsit,\nAb omni mulíebri ornátu abhórrens, egrégiam vultus formam pulchrámque cesáriem .\nstudióse foedávit, ut caelésti\ndumtáxat animárum Sponso\nplacéret. In ipso autem adolescéntiæ flore paréntibus orbáta, austerióris vitæ desidério\nin desértum locum aufugere\ntentávit; sed ab avunculo prohibita, novit præstáre domi\nqued in solitudine non licuit.\nCilicio ac flagellis frequénter\nusa, carnem nonnisi infirma\nEE A -—---p oo\nANGEL/E MERICI.£,\n\n* 3: : T——\nvaletudine, vinum in Nativi.\ntátis et. Resurrectiónis Domi.\nnicze tantum celebritáte, com.\nplures vero dies nihil omníng\ndegustávit. Oratióni dédita\nbrevissimum humi carpébat\nsomnum. Dzemonem vero sub\nlucéntis ángeli forma sibi illudere conántem agnóvit próti.\n\nnus et conjécit in fugam. Tan.\ndem patérnis bonis abdicátis,\net hábitum ac régulam Tértii\nOrdinis sancti Francísci am-\npléxa, evangélicam  paupertátem virginitátis laudi con.\njunxit. .\nLectio v.\nINN pietátis officium\nerga próximos omtittens,\npaupéribus quidquid sibi ex\nmendicáto victu  superésset\nlargiebátur. Libénter ministrábat ægrótis, pláraque cum magna sanctitátis fama peragrávit loca, ut vel solátio esset\nafflictis, vel reis véniam impetráret, vel infénsos ínvicem reconciliáret ánimos, vel e vitiórum caeno sceléstos revocáret.\nAngelórum pane, quem unice\nesuricbat, frequentissime refécta, tanta caritátis vi ferebátur\nin Deum, ut sæpius extra sensus raperétur. Sacra Palesti\nnze loca summa cum religióne\nObivit : quo in itinere, et vijsum, quem ad Cydónias ap-\npulsa oras amiserat, eódem\nregréssa recuperavit, et barbarórum captivitátem ac nmaufrágium imminens divinitus\nevásit. Romamdénique firmam\nEcclésie Petram veneratura,\net amplissimze Jubilæi Véniz\npercupida, sedénte Cleménte\nSéptimo accéssit; quam Summus Póntifex allocutus, epus\ndem sanctimóniam  suspéxit\n\n—",
+ "chars": 2633,
+ "word_count": 394,
+ "mean_conf": 85.18,
+ "weak_pct": 13.71,
+ "weak_words": [
+  [
+   33.9,
+   "VH."
+  ],
+  [
+   13.8,
+   "JUNI."
+  ],
+  [
+   58.2,
+   "S."
+  ],
+  [
+   0.0,
+   "VIII,"
+  ],
+  [
+   69.2,
+   "JUNII."
+  ],
+  [
+   17.8,
+   "S."
+  ],
+  [
+   12.7,
+   "beá-"
+  ],
+  [
+   48.1,
+   "mereámur"
+  ],
+  [
+   3.7,
+   "quaesumus"
+  ],
+  [
+   0.0,
+   "Pontificis"
+  ],
+  [
+   38.1,
+   "Decentiàáni"
+  ],
+  [
+   55.8,
+   "A"
+  ],
+  [
+   40.5,
+   "lilium,"
+  ],
+  [
+   50.8,
+   "cesáriem"
+  ],
+  [
+   62.5,
+   "."
+  ],
+  [
+   53.8,
+   "foedávit,"
+  ],
+  [
+   21.0,
+   "caelésti"
+  ],
+  [
+   50.1,
+   "scéntiz"
+  ],
+  [
+   63.2,
+   "orbá-"
+  ],
+  [
+   6.7,
+   "flagellis"
+  ],
+  [
+   39.9,
+   "nonnisi"
+  ],
+  [
+   56.7,
+   "EE"
+  ],
+  [
+   38.9,
+   "A"
+  ],
+  [
+   24.1,
+   "-—---p"
+  ],
+  [
+   31.6,
+   "oo"
+  ],
+  [
+   19.4,
+   "MERICI.£,"
+  ],
+  [
+   53.3,
+   ":"
+  ],
+  [
+   21.6,
+   "T——"
+  ],
+  [
+   56.4,
+   "Nativi."
+  ],
+  [
+   3.5,
+   "Domi."
+  ],
+  [
+   60.8,
+   "omníng"
+  ],
+  [
+   3.8,
+   "carpébat"
+  ],
+  [
+   53.0,
+   "Dzemonem"
+  ],
+  [
+   61.1,
+   "illü-"
+  ],
+  [
+   50.5,
+   "Tan."
+  ],
+  [
+   52.7,
+   " pauper-"
+  ],
+  [
+   53.4,
+   "."
+  ],
+  [
+   0.0,
+   "INN"
+  ],
+  [
+   41.9,
+   "omtittens,"
+  ],
+  [
+   67.9,
+   "caeno"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.67
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 1279,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "OFFICIUM QUOTIDI.\n\ny. Exsultábunt Sancti in glória. E, Laetabuntur in cubilibus suis. Oratio.\n\nNCEDE, quaesumus omniCOS Deus, ut ad meliórem vitam Sanctórum Ordinis\nnostri exémpla nos próvocent:\nquátenus quorum memóriam\nágimus étiam actus imitémur.\nPer Christum.\n\nAd Memoriam omnium Sanctorum Ana. Sancti Dei omnes\nintercédere dignémini pro nostra omniumque saluute.\n\ny. Oráte pro nobis omnes\nSancti Dei. ly, Ut digni efficiámur promissiónibus Christi.\n\nOratio.\nT quaesumus Dómine, omnes Sanctos tuos\njugiter pro nobis oráre, et eos\ncleménter exaudíre dignéris.\nPer Christum.\n\nAd Memoriam de Pace Aa.\nDa pacem Dómine in diébus\nnostris, quia non est álius qui\npugnet pro nobis, nisi tu Deus\nnoster,\n\nW. Fiat pax in virtute tua.\nE. Et abundántia in turribus\ntuis. Oratio.\n\nDeus, a quo sancta desidéria, recta consilia, et justa\nsunt Ópera, da servis tuis illam,\nquam mundus dare non potest,\npacem : ut et corda nostra\nmandátis tuis dédita,et hóstium\nsubláta formídine témpora sint\ntua protectióne tranquílla. Per\nominum nostrum Jesum Christum Fílium tuum, qui tecum\nvivit,\n\nDóminus vobíscum. KR. Et\ncum spiritu tuo.\n\nBenedicámus Dómino. R.Deo\ngrátias,\n\nV.Ave María grátia plena,\n\nminus tecum. Ey. Benedícta\n\nANUM HB, MARLZE V. 165*\n\ntu in muliéribus, et benedictus\nfructus ventris tui Jesus.\n\nAD PRIMAM.\n\nY. Ave María grátia plena,\nDóminus tecum. Ey. Benedicta\ntu. etc.\n\nW. Deus in adjutórium meum\ninténde. E. Dómine ad adjuváàndum mc festína. Glória\nPatri. Alleluia. vel Laus tibi\nDómine...\n\nHymnus.\nEMENTO salutis Auctor,\nQuod nostri quondam\ncórporis\nEx illibáta Vírgine\nNascéndo formam sumpserts.\nManiA mater gratia,\nMater misericórdiæ,\nTu nos ab hoste prótege,\nEt hora mortis suscipe.\nGLoRIA tibi Dómine,\nQui natus es de Virgine,\n\num Patre et sancto Spiritu,\n\nIn sempitérna secula. Amen.\nPsalmus 119.\n\np Dóminum cum tribulárer\n\n. clamávi : * et exaudivit\n\nme. :\n\nDómine libera ánimam meam\na lábiis iniquis, * et a lingua\ndolósa.\n\nQuid detur tibi, aut quid apponátur tibi * ad linguam dolósam?\n\nSagittæ poténtis acutae, *\ncum carbónibus desolatóriis.\n\nHeu mihi, quia incolátus\nmeus prolongátus est : * habitávi cum habitántibus Cedar :\nmultum íncola fuit ánima\nmea.\n\nCum his, qui odérunt pacem,\neram pacificus :* cum loquébar\nillis; impugnábant me gratis.\n\nGlória Patri.",
+ "chars": 2271,
+ "word_count": 368,
+ "mean_conf": 88.17,
+ "weak_pct": 9.24,
+ "weak_words": [
+  [
+   58.3,
+   "E,"
+  ],
+  [
+   36.9,
+   "Laetabüntur"
+  ],
+  [
+   42.2,
+   "quaesumus"
+  ],
+  [
+   48.4,
+   "COS"
+  ],
+  [
+   58.0,
+   "próvocent:"
+  ],
+  [
+   27.1,
+   "omniumque"
+  ],
+  [
+   63.8,
+   "saluüte."
+  ],
+  [
+   40.1,
+   "ly,"
+  ],
+  [
+   48.1,
+   "quaesumus"
+  ],
+  [
+   66.2,
+   "Dómi-"
+  ],
+  [
+   36.2,
+   "Aa."
+  ],
+  [
+   27.7,
+   "E."
+  ],
+  [
+   27.7,
+   "Et"
+  ],
+  [
+   63.2,
+   "Fílium"
+  ],
+  [
+   19.0,
+   "KR."
+  ],
+  [
+   42.4,
+   "R.Deo"
+  ],
+  [
+   29.3,
+   "——"
+  ],
+  [
+   30.5,
+   "MARLZE"
+  ],
+  [
+   60.0,
+   "Ey."
+  ],
+  [
+   41.5,
+   "E."
+  ],
+  [
+   42.2,
+   "váàndum"
+  ],
+  [
+   65.1,
+   "ManiA"
+  ],
+  [
+   64.8,
+   "gratia,"
+  ],
+  [
+   43.8,
+   "misericórdize,"
+  ],
+  [
+   55.8,
+   "GLoRIA"
+  ],
+  [
+   0.0,
+   "secula."
+  ],
+  [
+   67.7,
+   "exaudivit"
+  ],
+  [
+   0.0,
+   "tibi,"
+  ],
+  [
+   0.0,
+   "aut"
+  ],
+  [
+   9.5,
+   "acutae,"
+  ],
+  [
+   45.5,
+   "incolátus"
+  ],
+  [
+   58.5,
+   "íncola"
+  ],
+  [
+   29.7,
+   "ánima"
+  ],
+  [
+   23.7,
+   "pacificus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

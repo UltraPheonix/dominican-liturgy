@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 386,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "304 INFRA HEED, D\n\nLectio ij.\nT ego in infirmitáte constitutus, vestri autem memor\nbenigne, revérsus de Pérsidis\nlocis, et infirmitáte gravi apprehénsus, necessárium duxi pro\ncommuni utilitáte curam habére : non despérans memetipsum, sed spem multam habens effugiéndi infirmitátem.\nLectio iij.\n\nESPICIENS autem quod et\n\npater meus, quibus tempóribus in locis superióribus\nducébat exércitum, osténdit\nqui post se susciperet princi-\npátum : ut si quid contrárium\naccideret, aut difficile nuntiarétur, sciéntes hi, qui in regiónibus erant, cui esset rerum\nsumma derelícta, non turbarentur. Ad hæc, considerans\nde próximo poténtes quosque,\net vicinos tempóribus insidiántes, et evéntum exspectántes,\ndesignávi filium meum Antiochum regem.\n\nFERIA QUARTA.\n\nDe libro secundo\nMachabaeórum.\n\nLectio j. Cap. 14.\nT Machabæus, videns sccum austérius ágere Nicá-\n\nnorem, et consuétum occursum\nferócius exhibéntem, intélligens non ex bono esse austeritátem istam, paucis suórum\ncongregátis, occultávit se a\nNicánore, Quod cum ille coguóvit fórtiter se a viro prævéntum, venit ad máximum\net sanctissimum templum : et\nsacerdótibus sólitas hóstias offeréntibus, jussit sibi tradi virum.\no\nOM, V. OCTOBRIS,\n—*—Ó—MÁÁ——\nLectio ij.\n\nUIBUS cum juraménto di.\ncéntibus nescíre se ub\n[esset qui quærebátur, extén.\n\ndens manum ad templum, jurávit, dicens : Nisi Judam mihi\nvinctum tradidéritis, istud Dej\nfanum in planítiem deducam,\net altáre effódiam, et templum\nhoc Líbero patri consecrábo.\nEt his dictis ábiit.\n\nLectio iij.\nACERDOTES autem protendéntes manus in caelum,\n\nivocábant eum, qui semper\npropugnátor esset gentis ipsó.\nrum, hzc dicéntes : Tu Dómine universórum, qui nullius\nindiges, voluísti templum habitatiónis tuæ fieri in nobis, Ft\nnunc sancte sanctórum ómnium Dómine, consérva in\nætérnum impollitam domum\nistam, que nuper mundáta\nest,\n\nFERIA QUINTA.\n\nDe libro secundo\nMachabaórum.\nLectio j. Cap. 15.\nN ICANOR autem, ut cómperit Judam esse in locis\nSamáriæ, cogitávit cum omni\nimpetu die sábbati committere\nbellum. Judaeis vero, qui illum\nper necessitátem sequebántur,\ndicéntibus : Ne ita feróciter, et\nbárbare féceris, sed honórem\ntribue diéi sanctificatiónis, et\nhonóra eum, qui universa\nconspicit : ille infélix interrogávit, si est potens in cælo,\nqui imperávit agi diem sabbatórum.",
+ "chars": 2276,
+ "word_count": 361,
+ "mean_conf": 88.4,
+ "weak_pct": 8.31,
+ "weak_words": [
+  [
+   52.0,
+   "HEED,"
+  ],
+  [
+   25.2,
+   "locis,"
+  ],
+  [
+   25.2,
+   "et"
+  ],
+  [
+   67.8,
+   "commüni"
+  ],
+  [
+   37.3,
+   "rentur."
+  ],
+  [
+   51.2,
+   "sc-"
+  ],
+  [
+   59.2,
+   "Nicánore,"
+  ],
+  [
+   66.2,
+   "viro"
+  ],
+  [
+   5.1,
+   "o"
+  ],
+  [
+   28.6,
+   "—€—Ó—MÁÁ——"
+  ],
+  [
+   56.2,
+   "nescíre"
+  ],
+  [
+   61.4,
+   "ub"
+  ],
+  [
+   13.7,
+   "[esset"
+  ],
+  [
+   24.9,
+   "quzerebátur,"
+  ],
+  [
+   0.0,
+   "extén."
+  ],
+  [
+   50.5,
+   "dedücam,"
+  ],
+  [
+   33.7,
+   "Dó-"
+  ],
+  [
+   29.8,
+   "nullius"
+  ],
+  [
+   62.8,
+   "óm-"
+  ],
+  [
+   41.6,
+   "zetérnum"
+  ],
+  [
+   36.8,
+   "impollitam"
+  ],
+  [
+   61.5,
+   "secündo"
+  ],
+  [
+   62.5,
+   "Machabaórum."
+  ],
+  [
+   31.5,
+   "Samárize,"
+  ],
+  [
+   69.1,
+   "Judaeis"
+  ],
+  [
+   36.6,
+   "sequebántur,"
+  ],
+  [
+   26.0,
+   "universa"
+  ],
+  [
+   0.0,
+   "conspicit"
+  ],
+  [
+   55.2,
+   "tórum."
+  ],
+  [
+   27.5,
+   "——"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

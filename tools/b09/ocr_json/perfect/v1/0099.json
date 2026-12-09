@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 99,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "DOMINICA AD !\n\nEt præcinxisti me virtute ad\nbellum : * et supplantásti in- | ]\nsurgéntes in me subtus me. :\n\nEt inimícos meos dedísti mihi\ndorsum, * et odiéntes me dis-\nperdidisti.\n\nClamavérunt, nec erat qui\nsalvos fáceret, ad Dóminum : *\nnec exaudivit eos.\n\nEt commínuam eos, ut pul-|\nverem ante fáciem venti : *\nut lutum plateárum delébo |:\ncos.\n\nErípies me de contradictiónibus pópuli : * constítues me\nin caput géntium.\n\nPópulus, quem non cognóvi,\nservivit mihi : * in auditu auris obedivit mihi.\n\nFilii aliéni mentíti sunt mihi, $\nfilii alióni inveteráti sunt, *\net claudicavérunt a sémitis\nsuis.\n\nVivit Dóminus, et benedictus\nDeus meus, * et exaltétur Deus\nsalutis meæ.\n\nDeus qui das vindíctas mihi, *\net subdis pópulos sub me, *\nliberátor meus de inimícis meis\niracundis.\n\nEt ab insurgéntibus in me\nexaltábis me : * a viro iniquo\neripies me.\n\nProptérea confitébor tibi in\nnatiónibus Dómine : * et nómini tuo psalmum dicam,\n\nMagnificans salutes regis\nejus, * et fáciens misericórdiam\nchristo suo David, * et sémini\nejus usque in sæculum.\n\n^ DOMINICA I. ADVENTUS\nAD NATIVITATEM DOMINI :\n\nSuper Psalmos Ana. lora\nest Jam nos de somno surgere,\net apérti sunt óculi nostri sur-\n\nere ad Christum : quia lux\nvera est fulgens in mundo.\n\ny. Egrediétur virga de radíce\nJesse. ly. Et flos de radíce ejus\nascéndet.\n\nA DOMINICA I. POST OCTAVAM\nEPIPHANI/E AD DOMINICAM\nIN PASSIONE :\n\nSuper Psalmum Ana. Dóminus firmaméntum meum, et\n\nrefugium meum.\n\n* Usque ad Quadragesimam\nY. Média nocte surgébam ad\nconfiténdum tibi. ly. Super\njudícia justificatiónis tuæ.\n\n* A Dominica j. Quadraesimze usque ad Dominicam\nin Passione Y. Ipse liberávit\nme de láqueo venántium. Ry. Et\na verbo áspero.\n\nDOMINICIS IN PASSIONE\nET IN RAMIS PALMARUM :\nSuper Psalmos Ana. Mittens\nhæc mulier in corpus meum\nhoc unguéntum, ad sepelién-\n\ndum me fecit.\n\ny. De ore leónis libera me\nDómine. Ry. Et a córnibus unicórnium humilitátem meam.\n\nA DOMINICA I. POST OCTAVAM\nTRINITATIS AD ADVENTUM :\nSuper Psalmum Ana. Tu pópulum  humilem salvásti a\nmorte Redémptor : atque supérba tuo colla premis jáculo.\n\ny. Média nocte surgébam ad\nconfiténdum tibi. R. Super Judícia justificatiónis tuæ.\n\nIN III. NOCTURNO.\n\nPsalmus 18.\nCeu enárrant glóriam Dei,*\net ópera mánuum ejus annuntiat firmaméntum.\nDies diéi eructat verbum, *\net nox nocti índicat sciéntiam.",
+ "chars": 2308,
+ "word_count": 409,
+ "mean_conf": 90.11,
+ "weak_pct": 6.36,
+ "weak_words": [
+  [
+   38.5,
+   ":"
+  ],
+  [
+   66.4,
+   "pül-|"
+  ],
+  [
+   69.3,
+   "delébo"
+  ],
+  [
+   69.3,
+   "|:"
+  ],
+  [
+   26.3,
+   "servivit"
+  ],
+  [
+   62.7,
+   "mentíti"
+  ],
+  [
+   44.0,
+   "filii"
+  ],
+  [
+   30.6,
+   "meze."
+  ],
+  [
+   64.1,
+   "€"
+  ],
+  [
+   66.1,
+   "seeculum."
+  ],
+  [
+   58.5,
+   "lora"
+  ],
+  [
+   45.9,
+   "Egrediétur"
+  ],
+  [
+   59.1,
+   "ly."
+  ],
+  [
+   43.1,
+   "EPIPHANI/E"
+  ],
+  [
+   32.0,
+   "tuze."
+  ],
+  [
+   37.4,
+   "Ipse"
+  ],
+  [
+   59.8,
+   "venántium."
+  ],
+  [
+   58.8,
+   "Ry."
+  ],
+  [
+   11.9,
+   "haec"
+  ],
+  [
+   65.9,
+   "meum"
+  ],
+  [
+   49.5,
+   "Ry."
+  ],
+  [
+   65.8,
+   " hümilem"
+  ],
+  [
+   43.2,
+   "já-"
+  ],
+  [
+   67.1,
+   "Ju-"
+  ],
+  [
+   43.4,
+   "tuze."
+  ],
+  [
+   59.6,
+   "Ceu"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.06
+}

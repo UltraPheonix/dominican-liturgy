@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 359,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "\nIN INVENTIONE D. N. jJ. *\n\nDe libro Exodi.\n\nLectio j. Cap. 23.\n\nocurus est Dóminus ad\nL Móysen, dicens : Tribus\nvicibus per síngulos annos mihi festa celebrábitis. Solemnitátem azymórum  custódies.\nSeptem diébus cómedes ázyma,\nsicut praecépi tibi, témpore\nmensis  novórum, quando\negréssus es de /Egyptoa : non\napparébis in conspéctu meo\nvácuus. Et solemnitátem messis primitivórum óperis tui,\nquaecumque seminàáveris in\nagro : solemnitátem quoque\nin éxitu anni, quando congregáveris omnes fruges tuas de\nagro. Ter in anno apparebit\nomne masculinum tuum coram Dómino Deo tuo.\n\nK. j. Ibant Paréntes Jesu per\nomnes annos in Jerusalem, in\ndie solémni Pasche, * Ut\nadimplérent quod præcéperat\nDóminus in Lege Máysi. Y. Tribus vícibus per annum apparébit omne masculinum tuum\nin conspéctu Dómini Dei tui\nin loco quem elégerit, — Ut\nadimplérent.\n\nLectio 1j. Cap. 34S LEMNITATEM | azymórum\n\ncustódies. Septem diébus\nvescéris ázymis, sicut præcépi\nlibi, in témpore mensis novórum : mense enim verni tém-\nporis egréssus es de /Egypto.\n! Solemnitátem hebdomadárum\nfácies tibi in primitiis frugum\nmessis tuæ tritíceæ, et solemnitátem, quando redeunte anni\ntémpore cuncta conduuntur.\nTribus tempóribus annt apparébit omne masculinum tuum\nin conspectu omnipoténtis Dómini Dei Israel.\n\nE. ij. Remánsit puer Jesus in\nJerusalem, et non cognovérunt\nParéntes ejus, Existimántes autem illum esse in comitátu,\nvenérunt iter diéi,* Et requirébant eum inter cognátos, et\nnotos, Y. Surgam, et circuíbo\ncivitátem : per vicos et platéas\nquieram quem diligit anima\nmea. — Et requirébant eum.\n\nDe libro Deuteronómii.\nLectio iij. Cap. 16.\nEO témpore locutus est\n\nDóminus ad Móysen : Tribus vicibus per annum apparébit omne masculinum tuum\nin conspéctu Dómini Dei tui\nin loco quem elégerit : in solemnitáte azymórum, in solemnitáte hebdomadárum, et in\nsolemnitáte tabernaculórum.\nNon apparebit ante Dóminum\nvácuus : sed ófferet unusquísque secundum quod habuerit\njuxta benedictiónem Dómini\nDei sui, quam déderit ei.\n\nR. iij. Non inveniéntes Jesum Paréntes ejus, * Regréssi\nsunt in Jerusalem, Requiréntes eum, Y, Quo ábiit diléctus\ntuus? Et quærémus eum tecum. — Regréssi sunt. Glória.\nRequiréntes eum.\n\nIN If. NOCTURNO.\nPsalmus 47.\nMagnus Dóminus, et laudábilis nimis * in civitáte\n\nDei nostri, in monte sancto\nejus. .\n\nFundátur exsultatióne univérsæ terre mons Sion, *látera\naquilónis, civitas Regis magni.\n\nDeus in dómibus ejus cognoscétur, * cum suscipiet eam.\n\nQuóniam ecce reges terra\ncongregáti sunt : * convenérunt in unum.",
+ "chars": 2501,
+ "word_count": 417,
+ "mean_conf": 87.43,
+ "weak_pct": 11.03,
+ "weak_words": [
+  [
+   0.0,
+   "——"
+  ],
+  [
+   65.2,
+   "jJ."
+  ],
+  [
+   58.9,
+   "Tribus"
+  ],
+  [
+   51.6,
+   "tátem"
+  ],
+  [
+   49.5,
+   " custódies."
+  ],
+  [
+   68.8,
+   "Septem"
+  ],
+  [
+   68.8,
+   "diébus"
+  ],
+  [
+   57.7,
+   "ázyma,"
+  ],
+  [
+   20.6,
+   "praecépi"
+  ],
+  [
+   53.6,
+   "/Egyptoa"
+  ],
+  [
+   23.3,
+   "quaecümque"
+  ],
+  [
+   9.3,
+   "seminàáveris"
+  ],
+  [
+   0.0,
+   "apparebit"
+  ],
+  [
+   29.1,
+   "masculinum"
+  ],
+  [
+   55.3,
+   "Pasche,"
+  ],
+  [
+   0.0,
+   "Máysi."
+  ],
+  [
+   0.0,
+   "Y."
+  ],
+  [
+   59.3,
+   "Tri-"
+  ],
+  [
+   68.3,
+   "elégerit,"
+  ],
+  [
+   37.6,
+   "|"
+  ],
+  [
+   48.6,
+   "ázymis,"
+  ],
+  [
+   35.6,
+   "przecépi"
+  ],
+  [
+   53.1,
+   "libi,"
+  ],
+  [
+   68.3,
+   "frugum"
+  ],
+  [
+   65.3,
+   "conduüntur."
+  ],
+  [
+   59.7,
+   ","
+  ],
+  [
+   65.9,
+   "Jesus"
+  ],
+  [
+   65.9,
+   "in"
+  ],
+  [
+   69.4,
+   "Y."
+  ],
+  [
+   51.9,
+   "circuíbo"
+  ],
+  [
+   48.9,
+   "quieram"
+  ],
+  [
+   0.0,
+   "EO"
+  ],
+  [
+   69.3,
+   "tabernaculórum."
+  ],
+  [
+   0.0,
+   "apparebit"
+  ],
+  [
+   67.6,
+   "unusquís-"
+  ],
+  [
+   60.6,
+   "iij."
+  ],
+  [
+   36.1,
+   "Jerüsalem,"
+  ],
+  [
+   52.4,
+   "Requirén-"
+  ],
+  [
+   30.7,
+   "quzrémus"
+  ],
+  [
+   58.5,
+   "te-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.51
+}

@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 222,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "136 FERIA QUINTA\n\nSi dédero somnum óculis\nmeis, * et pálpebris meis dormitatiónem :\n\nEt réquiem tempóribus meis:\ndonec invéniam locum Dómino, * tabernáculum Deo Jacob.\n\nEcce audivimus eam in\nEphrata : * invénimus eam in ,\ncampis silvae.\n\nIntroibimus in tabernáculum ,\nejus : * adorábimus in loco,\nubi stetérunt pedes ejus.\n\nSurge Dómine in réquiem\ntuam, * tu et arca sanctificatiónis tuae.\n\nSacerdótes tui induántur ju- ,\nstitiam : * et sancti tui exsiltent. l\n\nPropter Davidservum tuum,* ,\nnon avértas fáciem Christi tui. :\n\nurávit Dóminus David veri-\ntátem, et non frustrábitur\neam :* de fructu ventris tui ponam super sedem tuam.\n\nSi custodierint fílii tui testaméntum meum, * et testimónia\nmea hæc, quæ docébo eos :\n\nEt filii eórum usque in sæculum, * sedébunt super sedem\ntuam.\n\nQuóniam elégit Dóminus\nSion : * elégit eam in habitatiónem sibi.\n\nHæc réquies mea in sæculum\nsceculi: * hichabitábo quóniam\nelégi eam.\n\nViduam ejus benedicens benedícam : * páuperes ejus saturábo pánibus.\n\nSacerdótes ejus índuam salutári : * et sancti ejus exsultatióne exsultábunt.\n\nIlluc prodácam cornu David, * parávi lucérnam Christo\nneo.\n\nInimícos e us iínduam confuSióne : * super ipsum autem\nefflorébit sanctificátio mea.\nAD VESPERAs. mr\n\nAna, Et omnis mansuetudinis\nejus.\n\nPsalmus 132.\n\nE quam bonum, et quam\njucundum * habitáre fra.\ntres in unum :\nSicut unguéntum in cápite, *\nquod descéndit in barbam\nbarbam Aaron,\nQuod descéndit in oram ve-\n'stiménti ejus: * sicut ros Hermon, qui descéndit in montem\nSion.\n\nQuóniam illic mandávit Dóminus benedictiónem, * et vitam usque in saeculum.\n\n, Ana. Ecce quam bonum, et\nquam jucundum.\n\nPsalmus 134.\n\n(y AUDATE nomen Dómini, *\nlaudáte servi Dóminum.\n\n. Qui statis in domo Dómini, *\n\nin átriis domus Dei nostri.\n\nLaudáte Dóminum, quia bonus Dóminus :* psállite nómini ejus, quóniam suáve.\n\nQuóniam Jacob elégit sibi\nDóminus, * Israel in possessiónem sibi.\n\nQuia ego cognóvi quod magnus est Dóminus, * et Deus\nnoster prae ómnibus diis.\n\nOmnia quæcumque vóluit,Dóminusfecit in cælo, et in terra,*\nin mari, et in ómnibus abyssis.\n\nEducens nubes ab extréno\n\nterræ : * fulgura in. pluviam\nfecit.\n. Qui producit ventos de thesáuris suis : * qui percussit primogénita ægypti ab hómine\nusque ad pecus. b bd\n\nEt misit signa et prodigia !n\nmédio tui ægypte : * in Pharaónem, et in omnes servo\nejus.\n\n—À",
+ "chars": 2327,
+ "word_count": 418,
+ "mean_conf": 89.29,
+ "weak_pct": 7.18,
+ "weak_words": [
+  [
+   64.6,
+   "|"
+  ],
+  [
+   59.5,
+   "Ecce"
+  ],
+  [
+   39.6,
+   "Dómine"
+  ],
+  [
+   52.0,
+   "ju-"
+  ],
+  [
+   52.0,
+   ","
+  ],
+  [
+   13.2,
+   "exsil-"
+  ],
+  [
+   49.5,
+   "l"
+  ],
+  [
+   65.8,
+   "filii"
+  ],
+  [
+   49.4,
+   "Viduam"
+  ],
+  [
+   68.9,
+   "Illuc"
+  ],
+  [
+   32.3,
+   "iínduam"
+  ],
+  [
+   45.2,
+   "VESPERAs."
+  ],
+  [
+   62.2,
+   "mr"
+  ],
+  [
+   65.6,
+   "mansuetüdinis"
+  ],
+  [
+   37.5,
+   "E"
+  ],
+  [
+   45.5,
+   "barbam"
+  ],
+  [
+   27.4,
+   "'stiménti"
+  ],
+  [
+   63.0,
+   "minus"
+  ],
+  [
+   53.4,
+   ","
+  ],
+  [
+   57.5,
+   "."
+  ],
+  [
+   68.3,
+   ":*"
+  ],
+  [
+   62.7,
+   "Jacob"
+  ],
+  [
+   62.3,
+   "prae"
+  ],
+  [
+   56.6,
+   "quzecümque"
+  ],
+  [
+   69.8,
+   "extréno"
+  ],
+  [
+   39.7,
+   "terree"
+  ],
+  [
+   66.7,
+   "plüviam"
+  ],
+  [
+   41.4,
+   "b"
+  ],
+  [
+   65.7,
+   "bd"
+  ],
+  [
+   17.4,
+   "—À"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

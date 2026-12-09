@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 805,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "RII\nDIE X. DEC. IN TRANSL. ALMJ\n\nE CN Lit \"\nfumi ex aromátibus myrrha\net thuris? — Et sicut dies verni. |:\n\nBenedictio. Sancta Dei Géni- |:\ntrix sit nobis auxiliátrix.\n\nR. Amen.\n\nLectio ij.\n\n1 fugerit pópulus tuus Israel\n$ inimícos suos (quia peccatárus est tibi), et agéntes pceniténtiam, et confiténtes nómini\ntuo, vénerint, et oráverint, et\ndeprecáti te fuerint in domo\nhac : exáudi in cælo, et dimitte\npeccátum pópuli tui Israel, et\nreduces eos in terram, quam\ndedisti pátribus eórum. Si clausum fuerit caelum, et non pluerit propter peccáta eórum, et\norántes in loco isto, pceniténtiam égerint nómini tuo, et a\npeccátis suis convérsi fuerint\npropter afflictiónem suam :\nexáudi eos in cælo, et dimitte\npeccáta servórum tuórum, et\npópuli tui Israel : et osténde\neis viam bonam per quam ámbulent, et da pluviam super\nterram tuam, quam dedisti\npópulo tuo in possessiónem.\n\nE. ij. Que est ista, quæ\nascéndit sicut auróra consurgens, pulchra ut luna, elécta\nut sol, * Terríbilis ut castrórum\nácies ordináta? Y. Filia Sion\ntota formósa et suávis es, pulchra ut luna, elécta ut sol. —\nTerribilis ut castrórum ácies\nordináta.\n\nBenedictio. Nos cum Prole\npia benedícat Virgo Maria.\nER. Amen.\n\nLectio ii].\nS quis cognóverit plagam\nCOrdis sul, et expánderit\nmanus suas in domo hac, tu\nexáudies in cælo in loco habitatiónis tuæ, et repropitiábe-\n\nM\n\nris, et fácies ut des unicuique\nsecundum omnes vias suas,\nsicut videris cor ejus (quia tu\nnosti solus cor ómnium filiórum hóminum), ut tímeant te\ncunctis diébus, quibus vivunt\nsuper fáciem terræ, quam dedísti pátribus nostris. Insuper\net alienígzena, qui non est de\npópulo tuo Israel, cum vénerit\nde terra longinqua propter nomen tuum (audiétur enim nomen tuum magnum, et manus\ntua fortis, et bráchium tuum\nexténtum ubíque) cum vénerit\nergo, et oráverit in hoc loco,\ntu exáudies in ccelo, in firmaménto habitáculi tui, et fácies\nómnia, pro quibus invocáverit\nte alienigena : ut discant univérsi pópuli terrárum nomen\ntuum timére, sicut pópulus\ntuus Israel, et probent quia\nnomen tuum invocátum est\nsuper domum hanc.\n\nEr. iij Quæ est ista, quæ pro-\ncéssit sicut sol, et formósa\ntamquam Jerusalem? * Vidérunt eam filiae Sion, et beátam\ndixérunt, et regínæ laudavérunt eam. X. Et sicut dies\nverni circumdabant eam flores\nrosárum, et lilia convállium.\n— Vidérunt eam. Glória. Vidérunt eam.\n\nIN II. NOCTURNO.\n\nAna. Diffusa est grátia in\nlábiis tuis : proptérea benediíxit te Deus in ætérnum, et in\nsaeculum sæculi.\n\nABa. Sanctificávit tabernáculum suum Altissimus.\n\nAna.Homo natus est in ea : et\nipse fundávit eam Altissimus.\n\ny. Hæc est domus Dómini firmiter ædificáta. Ey. Bene fundáta est supra firmam petram.",
+ "chars": 2648,
+ "word_count": 467,
+ "mean_conf": 89.45,
+ "weak_pct": 7.49,
+ "weak_words": [
+  [
+   0.0,
+   "RII"
+  ],
+  [
+   14.5,
+   "ALMJ"
+  ],
+  [
+   13.5,
+   "E"
+  ],
+  [
+   49.0,
+   "CN"
+  ],
+  [
+   62.1,
+   "Lit"
+  ],
+  [
+   68.5,
+   "\""
+  ],
+  [
+   56.5,
+   "myrrha"
+  ],
+  [
+   56.5,
+   "|"
+  ],
+  [
+   16.8,
+   "R."
+  ],
+  [
+   42.6,
+   "tárus"
+  ],
+  [
+   43.6,
+   "reduces"
+  ],
+  [
+   37.6,
+   "caelum,"
+  ],
+  [
+   60.1,
+   "pcenitén-"
+  ],
+  [
+   59.0,
+   "afflictiónem"
+  ],
+  [
+   60.9,
+   "osténde"
+  ],
+  [
+   61.5,
+   "possessiónem."
+  ],
+  [
+   59.4,
+   "quae"
+  ],
+  [
+   45.6,
+   "ER."
+  ],
+  [
+   60.4,
+   "S"
+  ],
+  [
+   60.6,
+   "COrdis"
+  ],
+  [
+   57.2,
+   "sul,"
+  ],
+  [
+   65.2,
+   "exáudies"
+  ],
+  [
+   24.4,
+   "M"
+  ],
+  [
+   51.8,
+   "alienígzena,"
+  ],
+  [
+   23.9,
+   "ccelo,"
+  ],
+  [
+   44.1,
+   "ómnia,"
+  ],
+  [
+   63.0,
+   "Er."
+  ],
+  [
+   63.5,
+   "iij"
+  ],
+  [
+   26.7,
+   "filiae"
+  ],
+  [
+   55.5,
+   "regínze"
+  ],
+  [
+   69.6,
+   "X."
+  ],
+  [
+   63.1,
+   "lilia"
+  ],
+  [
+   61.7,
+   "benedií-"
+  ],
+  [
+   47.5,
+   "saeculum"
+  ],
+  [
+   15.2,
+   "Haec"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.69
+}

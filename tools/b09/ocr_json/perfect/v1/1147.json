@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1147,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 171.0,
+ "text": "Emm\nPER OCTAVAM S. VINCE\n\nsumus, ut quem venturum Judicem nuntiávit in terris, praemiatórem habére mereámur\nin caelis : Dóminum nostrum\n\nesum Christum Fílium tuum,\n\nui tecum vivit...\n\n* Quando hæc Oratio dicitur\nad Memoriam et eam sequitur\nalia Memoria, sic concludatur:\npræmiatórem habére mereámur in cælis : Christum Dóminum nostrum. RH. Amen.\n\nAD TERTIAM.\n\nCapitulum Mihi ómnium Sanctórum mínimo., ut in Laudibus.\n\n1 KR. et YY. Horarum de\nCommuni unius Confessoris,\n\npag. 76*.\nAD SEXTAM.\nCapitulum. Apoc. 10.\n\nPORTET te íterum propheO áre géntibus, et pópulis,\net linguis, et régibus multis.\n\nAD NONAM.\n\nCapitulum. Isa. 45.\nNU timére, quia ego te-\n\ncum sum : ab oriénte\nadducam semen tuum, et ab\noccidénte congregábo te. Dicam aquilóni, Da : et austro,\nNoli prohibére : affer filios\nmeos de longínquo, et fílias\nmeas ab extrémis terræ.\n\nAD II. VESPERAS.\n\nSuper. Psalmos Ana. Festíva\nvox psalléntium colláudet ReRem glóriæ, qui cum Sanctis\nVincéntium glorificávit hódie.\nPsalmus Dixit Dóminus. cum\nCeteris de Communi unius\n\nonfessoris, pag. 76*.\n\nCapitulum Mihi ómnium sanCórum mínimo. et Hymnus|\nMente jucunda. ut in j. VespeNTI!I TEMPORE QUADR.  1to6t\n\nV. Ora pro nobis beáte Vincénti. NH. Ut digni efficiámur promissiónibus Christi.\nAd Magnificat Ana. Glorióse\nPater o Vincénti, cui arcem\nscagdénti polórum cum honóre\nÓbvius ingénti plaudens venit\nchorus angelórum : canéntes\nte duc laude frequénti ad\namcena regna Beatórum.\n\nEMPORE PASCHALI, in Fe-\n\nsto S. Vincentii Ferrerii\n\nfiat Officium ut pag. 1069. notatum est.\n\nPER OCTAVAM\nS. VINCENTIH FERRERII\nTEMPORE QUADRAGESIMA,\n\n1infra Octavam S, Vincentii,\n\nTempore Quadragesimæ,\nde Dominica aut de aliquo\nfesto agatur Officium, fiat Memoria de Octava in Laudibus\net Vesperis ut sequitur :\n\nAd Memoriam in Laudibus\nAna. Pérvigil Christi nuntius,\nvocans ad lucis ópera, ad\nfruénda Vincéntius nos ducat\nvitae munera.\n\nY. de Communi unius Confessoris.\n\nOratio Deus, qui géntium. ut\nin Laudibus Festi, pag. 1060.\n\nAd Memoriam in Vesperis\nAna. Adsit nobis propitius in\nhujus vitae véspere ad Christum nos Vincéntius tuto ferens itínerc. j ;\n\nY. Ora pro nobis beáte Vincénti. &. Ut digni efficiámur\npromissiónibus Christi.\n\nOratio Deus, qui géntium. ut\nin Laudibus Festi.\n\n* Quando tamen Dominica\nin Ramis Palmarum infra",
+ "chars": 2268,
+ "word_count": 372,
+ "mean_conf": 89.34,
+ "weak_pct": 7.53,
+ "weak_words": [
+  [
+   35.0,
+   "Emm"
+  ],
+  [
+   52.7,
+   "RH."
+  ],
+  [
+   45.8,
+   "YY."
+  ],
+  [
+   55.6,
+   "O"
+  ],
+  [
+   0.0,
+   "áre"
+  ],
+  [
+   0.0,
+   "NU"
+  ],
+  [
+   40.1,
+   "occidénte"
+  ],
+  [
+   8.3,
+   "filios"
+  ],
+  [
+   59.7,
+   "fílias"
+  ],
+  [
+   68.2,
+   "Super."
+  ],
+  [
+   3.2,
+   "glóriee,"
+  ],
+  [
+   3.4,
+   "Sanctis"
+  ],
+  [
+   3.4,
+   "|"
+  ],
+  [
+   70.0,
+   "Ceteris"
+  ],
+  [
+   65.5,
+   "Córum"
+  ],
+  [
+   19.8,
+   "NTI!I"
+  ],
+  [
+   0.0,
+   " 1to6t"
+  ],
+  [
+   43.3,
+   "NH."
+  ],
+  [
+   55.7,
+   "VINCENTIH"
+  ],
+  [
+   45.6,
+   "|"
+  ],
+  [
+   5.2,
+   "QUADRAGESIMA,"
+  ],
+  [
+   61.6,
+   "Tempore"
+  ],
+  [
+   66.0,
+   "Quadragesimze,"
+  ],
+  [
+   68.9,
+   "Laudibus"
+  ],
+  [
+   9.8,
+   "vitae"
+  ],
+  [
+   58.1,
+   ";"
+  ],
+  [
+   42.1,
+   "&."
+  ],
+  [
+   48.8,
+   "Christi."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.07
+}

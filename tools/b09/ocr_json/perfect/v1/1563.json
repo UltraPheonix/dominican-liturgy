@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1563,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DIE XV. JAN. B. FRANCIS(\n\n—\n\nDOMINICA PRIMA\nPOST OCTAVAM EPIPHANILA.\n\nSS. NOMINIS JESU.\n\nTOTUM DUPLEX.\nOmnia ut in j. parte die xv.\nJanuarii notatum erat, omissa\ntamen Memoria S. Mauri Abbatis.\n\nDIE XV. JANUARII.\n\nB. FRANCISCI DE CAPILLAS\nMART. ORD. PRZED.\nTOTUM DUPLEX. Oratio.\nD55 qui beáti Mártyris tui\n\nFrancísci fidem mirábili\nconstántia roborásti : concéde\npropítius Ecclesiæ tuae ut ejus\nprécibus adjuta, novos ubíque\nfidei triumphos celebráre mereátur. Per.\n\nIn j. Vesperis et Laudibus\nMemoria S. Mauri Abbatis.\nOratio.\n1 esso nos, quaesumus\nDómine, beáti Mauri Abbátis comméndet : ut quod nostris méritis non valémus, ejus\npatrocínio assequámur. Per.\n\nIN I. NOCTURNO.\nLectiones Exístimo. de Communi unius Martyris non Pontificis, pag. 49*.\n\nIN HI. NOCTURNO.\nLectio iv.\nDiaNeiscus, qui primus, in-\n\nter praecónes apostólicos,\nfidem Christi in Sinénsi Império sánguine suo erat obsignaturus, in óppido Baquerin de\nCampos, Palentinze dicecésis,\npiis nobilibusque paréntibus\nnatus est. A puerítia ad virtutem institutus, décimo séptimo\netátis anno, perfectióris vitae\n\ne —— POE\n\nPRAD. 1, (APPEND.)\nCI DE CAPILLAS M. O. P. I\n\ncupidus, Ordinem Prædicatórum ingréssus, in ccnóbio\nsancti Pauli Vallisoletáno tyrocínii cursum et studia explévit. Vix diáconus, cum novísset sacros operários desiderári\nin insulis Philippínis, eam missiónem pétiit et impetrávit.\nItaque Manílam conténdit :\ninde sacerdótio auctus, missus\nest ad provínciam Cagaian, ubi\nper annos decem apostólicæ\nvitae labóres cum fidelíssima\nlegum sui Ordinis observántia\nconjunxit. Ac si martyrium\npraesentíret, corpus vário tormentórum génere, praeter assíduum jejunium,afflictábat.Dies\nétiam noctésque versabátur in\nvaletudinário, a frátribus Prædicatóribus erécto, ut aegrótos\njuváret. Demum ardentissimi\nsui voti compos factus, ad Sinénse Impérium perréxit, ibique, in província Fokiénsi, cum\nsóciis nulli parcens labóri, innumeras ánimas Deo lucrifécit.\n\nLectio v.\n\nAC inter, pace turbáta,\n\nTártari, occupáta per vim\nlatíssima étiam província Fokiénsi, ab infidélibus Sinénsibus provocáti, bellum atrox\nchristiánæ fídei indixérunt.Captus proínde Dei Servus, qui\nse pro animárum salute Deo\nvictimam géstiens obtulerat,\nad magistrátum fuit deductus.\nInterrogátus primum de fide,\nmox de prætório in prætórium\npulsus, pluribus calumniis ac\nprobris impetítus, Christum\nconstánter conféssus est. Inhumánum porro supplícium,\nquo pedum malléoli duplici\nasse constringuntur usque\nad óssium disjunctiónem, tam\n\nc—",
+ "chars": 2474,
+ "word_count": 370,
+ "mean_conf": 89.49,
+ "weak_pct": 6.76,
+ "weak_words": [
+  [
+   23.0,
+   "EPIPHANILA."
+  ],
+  [
+   0.2,
+   "PRZED."
+  ],
+  [
+   56.2,
+   "1"
+  ],
+  [
+   48.1,
+   "esso"
+  ],
+  [
+   0.0,
+   "DiaNeiscus,"
+  ],
+  [
+   66.1,
+   "praecónes"
+  ],
+  [
+   61.8,
+   "Palentinze"
+  ],
+  [
+   69.0,
+   "paréntibus"
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   0.0,
+   "POE"
+  ],
+  [
+   65.3,
+   "ccnóbio"
+  ],
+  [
+   61.1,
+   "vitae"
+  ],
+  [
+   49.9,
+   "conjünxit."
+  ],
+  [
+   64.7,
+   "praesentíret,"
+  ],
+  [
+   62.6,
+   "assí-"
+  ],
+  [
+   56.6,
+   "Fokiénsi,"
+  ],
+  [
+   56.6,
+   "cum"
+  ],
+  [
+   53.8,
+   "indixérunt.Ca-"
+  ],
+  [
+   49.2,
+   "victimam"
+  ],
+  [
+   48.0,
+   "przetório"
+  ],
+  [
+   46.0,
+   "preetórium"
+  ],
+  [
+   69.0,
+   "probris"
+  ],
+  [
+   63.3,
+   "impetítus,"
+  ],
+  [
+   6.8,
+   "c—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

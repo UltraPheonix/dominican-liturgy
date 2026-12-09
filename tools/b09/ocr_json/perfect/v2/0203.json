@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 203,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "SABBATO A\n\n—— -\n\nAB OCTAVA EPIPHANLE\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nADr ADV ENTUM :\n\nAnte Laudes X. Fiat misericórdia tua Dómine super nos.\nE. Quemádmodumsperá vimus\n\nin te.\n\nIN QUADRAGESIMA :\n\nAnte Laudes Y. In mánibus.\nportábunt te. Kk. Ne forte\noffíndas ad lápidem pedem\ntuum,\n\nSABBATO POST DOMINICAM\nIN PASSIONE ;\n\nAnte Laudes X. Inténde\nánimae mea, et libera eam.\nE. Propter inimícos meos\néripe me.\n\nAD LAUDES.\n\n1 Sequentes Psalmi et Canticum Audíte cæli. dicantur in\nSabbatis, quando de Sabbato\nagitur ab Octava Epiphaniæ\nusque ad Sabbatum post Dominicam in Passione inclusive,\net ab Octava Trinitatis usque\nàd Vigiliam Nativitatis Domini exclusive,\n\n1T Antiphona: vero dicantur,\nquando de Sabbato agitur, ab\nOctava Epiphaniæ usque ad\nSabbatum post Dominicam in\nl'assione inclusive, et ab Octava Trinitatis usque ad Feriam\nI| qua incipiuntur Antipho-\nnz Laudum notatze ante Vigi-\nliam Nativitatis Domini exclusive,\n\nPsalmus 50. Miserére. pag.81.\n\nnà J. Benigne fac in bona\nvoluntáte tua Dómine.\n\nJD LAUDES, I21l\n\nPsalmus gi.\n\npom est confitéri Dómino ; * et psállere nómini\ntuo Altíssime.\n\nAd annuntiándum mane misericórdiam tuam : * et veritátem tuam per noctem.\n\n, In decachórdo, psaltério : *\n\ncum cántico, in cithara.\n\nQuia delectásti me. Dómine\nin factura tua : * et in opéribus mánuum tuárum exsultábo.,\n\nQuam magnificáta sunt ópera\ntua Dómine ! * nimis profundæ\nfactæ sunt cogitatiónes tuæ.\n\nVir insípiens non cognóscet : * et stultus non intélliget\nhæc.\n\nCum exórti fuerint peccatóres\nsicut foenum : * et apparuerint\nomnes, qui operántur iniquitátem :\n\nUt intéreant in sæculum sæculi : * tu autem Altissimus in\nætérnum Dómine.\n\nQuóniam ecce inimíci tui Dómine, $ quóniam ecce inimici\ntui peribunt : * et dispergéntur\nomnes, qui operántur iniquitátem.\n\nEt exaltábitur sicut unicórnis\ncornu meum : * et senéctus mea\nin misericórdia uberi,\n\nEt despéxit óculus meus inimícos meos : * et in insurgéntibus in me malignántibus áudiet auris mea.\n\nJustus, ut palma florébit : *\nSicut cedrus Líbani multiplicábitur.\n\nPlantàti in domo Dómini, * in\nátriis domus Dei nostri florébunt.\n\nAdhuc multiplicabuntur in senécta uberi : * et bene patiéntes erunt, ut annuuntient :",
+ "chars": 2182,
+ "word_count": 377,
+ "mean_conf": 88.52,
+ "weak_pct": 9.02,
+ "weak_words": [
+  [
+   64.7,
+   "——"
+  ],
+  [
+   53.6,
+   "EPIPHANLE"
+  ],
+  [
+   41.7,
+   "ADr"
+  ],
+  [
+   0.0,
+   "ADV"
+  ],
+  [
+   0.0,
+   "ENTUM"
+  ],
+  [
+   48.1,
+   ":"
+  ],
+  [
+   63.5,
+   "E."
+  ],
+  [
+   42.6,
+   "Quemádmodumsperá"
+  ],
+  [
+   42.6,
+   "vimus"
+  ],
+  [
+   54.6,
+   "Y."
+  ],
+  [
+   45.4,
+   "mánibus."
+  ],
+  [
+   51.2,
+   "Kk."
+  ],
+  [
+   48.9,
+   "offíndas"
+  ],
+  [
+   57.8,
+   "Inténde"
+  ],
+  [
+   59.4,
+   "ánimae"
+  ],
+  [
+   68.1,
+   "ni"
+  ],
+  [
+   40.5,
+   "Antiphona:"
+  ],
+  [
+   69.4,
+   "Epiphaniz"
+  ],
+  [
+   62.6,
+   "sive,"
+  ],
+  [
+   66.8,
+   "pag.81."
+  ],
+  [
+   67.0,
+   "nà"
+  ],
+  [
+   9.7,
+   "————"
+  ],
+  [
+   40.6,
+   "JD"
+  ],
+  [
+   55.4,
+   "I21l"
+  ],
+  [
+   49.7,
+   "pom"
+  ],
+  [
+   56.3,
+   "confitéri"
+  ],
+  [
+   52.7,
+   "me."
+  ],
+  [
+   56.1,
+   "tábo.,"
+  ],
+  [
+   56.0,
+   "heec."
+  ],
+  [
+   49.1,
+   "seeculum"
+  ],
+  [
+   0.0,
+   "zetérnum"
+  ],
+  [
+   46.8,
+   "überi,"
+  ],
+  [
+   56.4,
+   "átriis"
+  ],
+  [
+   63.9,
+   "annuüntient"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

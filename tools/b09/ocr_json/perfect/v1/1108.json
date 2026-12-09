@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 1108,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "1022 DIE XXV. MARTII. IN A\n\nAnte Laudes. Emítte Agnum\nDómine Dominatórem terrae.\nKR. De Petra desérti ad montem fíliæ Sion.\n\nAD LAUDES\nET PER HORAS ANTIPHON/E.\n\n1. Missus est Gábriel Angelus\nad Mariam Vírginem desponsátam Joseph. Psalmus Dóminus regnávit. cum ceteris,\npag. 17. .\n\n2. Ave María grátia plena :\nDóminus tecum : benedicta tu\nin muliéribus.\n\n3. Ne timeas María, invenísti\ngrátiam apud Dóminum : ecce\nconcipies, et páries Fílium.\n\n4. Dabit ei Dóminus sedem\nDavid patris ejus, et regnábit\nin ætérnum.\n\n5. Ecce ancílla Dómini, fiat\nmihi secundum verbum tuum.\nCapitulum. Isa. 7.\nES Virgo concípiet, et pá-\n\nriet Filium,et vocábitur nomen ejus Emmánuel. Butyrum\net mel cómedet, ut sciat reprobáre malum, et eligere bonum.\n\nHymnus.\nO GLORIOSA Dómina,\nExcélsa supra sídera :\n\nQui te creávit próvide\nLactásti sacro uberc.\n\nQuop Heva tristis ábstulit\nTu reddis almo gérmine :\nIntrent ut astra flébiles,\n\nCæli fenéstra facta es.\n\nTu Regis alti jánua\nEt porta lucis fulgida :\n\nVitam datam per Vírginem\nGentes redémptæ pláudite.\n\nMaRiA Mater grátiæ,\nMater misericórdiæ,\n\nTu nos ab hoste prótegc,\n\nEt hora mortis suscipe.\nGLOR1A tibi Dómine,\n\nQui natus es de Virgine,\n—\nINNUNTIATIONE B. M. Vv,\n\n. Cum Patre et sancto Spiritu\nIn sempitérna sæcula. Amer\n\n* Przedictze duæ ultimze Stro.\nphe María Mater grátiæ, «\nGlória tibi Dómine, Qui natus\nes. dicantur in fine omnium\nHymnorum ejusdem metri per\ntotam Octavam Annuntiatio.\nnis, nisi fiat Officium de Tem.\npore infra Quadragesimam,\nvel nisi aliter proprio loco sit\nnotatum.\n\nY. Elégit eam Deus, et pra.\nelégit eam. Rz. Et habitáre eam\nfacit in tabernáculo suo.\n\nAd Benedictus Ara.Quómodo\nfiet istud, Angele Dei, quia\nvirum in concipiéndo non pértuli? Audi María Virgo Chri\nsti. : Spíritus sanctus supervénict in te, et virtus Altissimi\nobumbrábit tibi. Oratio,\n\nDeus, qui de beátæ Maríce\n\nVirginis utero Verbum\ntuum, Angcelo nuntiánte, carnem suscípere voluisti : praesta\nsupplícibus tuis ut qui vere eam\nGenitricem Dei crédimus, ejus\napud te intercessiónibus adjuvémur. Per eumdem.\n\nAD PRIMAM.\n\nly. Jesu Christe. X. Qui natus\nes de Vírgine María.\n\n* Iste Y. dicatur per totam\nOctavam, etiam in festis, nisi\naliter notetur, vel nisi de Do.\nminica fiat Officium infra Quadragesimam.\n\nAD TERTIAM.\n\nCapitulum Ecce Virgo concipiet. ut in Laudibus. '\n\nK. Sancta Dei Génitrix, * Virgo semper María. Sancta Dei\nGénitrix. Y. Intercéde pro no\nbis ad Dóminum Deum ne\nstrum. Virgo semper María\nGlória. Sancta Dei Génitrix.",
+ "chars": 2458,
+ "word_count": 408,
+ "mean_conf": 89.2,
+ "weak_pct": 8.58,
+ "weak_words": [
+  [
+   0.0,
+   "Laudes."
+  ],
+  [
+   66.0,
+   "terrae."
+  ],
+  [
+   48.1,
+   "KR."
+  ],
+  [
+   37.7,
+   "ANTIPHON/E."
+  ],
+  [
+   16.7,
+   "Mariam"
+  ],
+  [
+   20.7,
+   "."
+  ],
+  [
+   52.8,
+   "timeas"
+  ],
+  [
+   38.8,
+   "ES"
+  ],
+  [
+   13.0,
+   "eligere"
+  ],
+  [
+   47.3,
+   "C:eli"
+  ],
+  [
+   63.3,
+   "fulgida"
+  ],
+  [
+   47.9,
+   "MaRiA"
+  ],
+  [
+   41.9,
+   "prótegc,"
+  ],
+  [
+   49.3,
+   "GLOR1A"
+  ],
+  [
+   52.7,
+   "—"
+  ],
+  [
+   31.5,
+   "INNUNTIATIONE"
+  ],
+  [
+   25.3,
+   "."
+  ],
+  [
+   48.4,
+   "Spiritu"
+  ],
+  [
+   64.5,
+   "Amer"
+  ],
+  [
+   31.7,
+   "Przedictze"
+  ],
+  [
+   42.2,
+   "«"
+  ],
+  [
+   62.4,
+   "Rz."
+  ],
+  [
+   52.3,
+   "Ara.Quómodo"
+  ],
+  [
+   33.7,
+   "Chri"
+  ],
+  [
+   68.4,
+   "sti."
+  ],
+  [
+   1.7,
+   "Altissimi"
+  ],
+  [
+   42.2,
+   "Maríce"
+  ],
+  [
+   63.2,
+   "ütero"
+  ],
+  [
+   52.7,
+   "Angcelo"
+  ],
+  [
+   63.3,
+   "praesta"
+  ],
+  [
+   41.1,
+   "Do."
+  ],
+  [
+   66.8,
+   "conci-"
+  ],
+  [
+   65.6,
+   "Dei"
+  ],
+  [
+   22.9,
+   "Y."
+  ],
+  [
+   67.2,
+   "no"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

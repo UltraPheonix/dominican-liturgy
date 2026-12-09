@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 493,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "-\n\nGlória Patri.\n\nINFRA HEBDOM,\n\ndiem afflictiónis, et duuplici\ncontritióne cóntere eos Dómine Deus noster.\n\nR. Príncipes persecuti sunt\nme gratis, et a verbis tuis formidávit cor meum :* Lætábor\nego super elóquia tua. Y. Quasi\nqui invénit spólia multa. Lætábor. R.. Príncipes.\n\ny. Eripe me de inimícis meis\nDeus meus. E. Et ab insurgéntibus in me libera me.\n\nAD VESPERAS.\n\nAntiphonæ super Psalmos et\n\nPsalmi ut in Dominicis per\nannum, pag. 124.\n\nCapitulum Tu autem Dómine\nSábaoth. et Hymnus Vexilla\nRegis pródeunt., pag. 128.\n\nY. Eripe me Dómine ab hómine malo. R. A viro iniquo\néripe me.\n\nAd Magnificat Ana. Tulérunt\nlápides Judaei, ut jácerent in\neum : Jesus autem abscóndit\nse, et exivit de templo.\n\nOratio Quaesumus omnípotens, ut in Laudibus.\n\n1 Praedicta Capitula, Hymni,\n\nYY. et RH. ad Horas, dicuntur usque ad Cenam Domini\nexclusive, cum de Tempore\nagitur.\n\nFERIA SECUNDA.\nAD MATUTINUM.\n\nInvitatorium. Adorémus Dóminum,* Qui nos redémit per\ncrucem.\n\n\" Hoc Invitatorium deinceps\nquotidie dicatur usque ad Cenam Domini ferialibus diebus :\net in fine Psalmi Veníte. bis ex\nIntezro repetatur, praetermisso\n\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio j. Cap. 7.\nI illo témpore : Misérunt\n4& príncipes, et Pharisai mi-\n\nnístros ut apprehénderent Jcsum. Et réliqua.\n\nHomilía sancti Augustini\nEpíscopi.\n(Tract. 31. in Joan. circa med.)\n\nUOMODO apprehénderent\n\nadhuc  noléntem? Quia\nergo non póterant apprehéndere noléntem, missi sunt ut\naudirent docéntem. Quid do.\ncéntem? Dixit ergo eis Jesus :\nAdhuc módicum tempus vobíscum sum. Quod modo vultis\nfácere, facturi estis; sed non\nmodo, quia modo nolo. Quare\nadhuc modo nolo? Quia adhuc módicum tempus vobiíscum sum, et tunc vado ad\neum, qui me misit. Implére\ndébeo dispensatiónem meam,\net sic perveníre ad Passiónem\nmeam.\n\nLectio ij.\n\nU/ERETIS me, et non inve-\n\nniétis : et ubi sum ego,\nvos non potéstis venire. Hic\njamResurrectiónemsuam prædixit. Noluérunt enim eum\nagnóscere præséntem, et póstea quasiérunt, cum vidérent\nin eum multitudinem jam credéntem. Magna enim signa facta sunt, étiam cum Dóminus\nresurréxit, et ascéndit in caelum. Tunc per discípulos facta\nsunt signa magna : sed ille per\nillos, qui et per seipsum. Ipse\nquippe illis dixerat : Sine me\nnihil potéstis fácere.",
+ "chars": 2239,
+ "word_count": 376,
+ "mean_conf": 91.26,
+ "weak_pct": 5.32,
+ "weak_words": [
+  [
+   54.2,
+   "afflictiónis,"
+  ],
+  [
+   66.9,
+   "multa."
+  ],
+  [
+   48.4,
+   "R.."
+  ],
+  [
+   64.6,
+   "E."
+  ],
+  [
+   46.5,
+   "R."
+  ],
+  [
+   52.8,
+   "Quaesumus"
+  ],
+  [
+   49.7,
+   "YY."
+  ],
+  [
+   57.7,
+   "RH."
+  ],
+  [
+   52.0,
+   "Veníte."
+  ],
+  [
+   57.7,
+   "Intezro"
+  ],
+  [
+   30.2,
+   "|4&"
+  ],
+  [
+   38.0,
+   "Pharisai"
+  ],
+  [
+   29.5,
+   "Jc-"
+  ],
+  [
+   27.6,
+   " noléntem?"
+  ],
+  [
+   53.0,
+   "vobiís-"
+  ],
+  [
+   48.9,
+   "U/ERETIS"
+  ],
+  [
+   65.8,
+   "venire."
+  ],
+  [
+   64.7,
+   "dixit."
+  ],
+  [
+   50.8,
+   "przeséntem,"
+  ],
+  [
+   59.6,
+   "cae-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 150,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "64 FERIA TERTIA 4\n\nFuérunt mihi lácrimae meæ\npanes die ac nocte : * dum\ndicitur mihi quotidie : Ubi est\nDeus tuus?\n\nHæc recordátus sum, et effudiin me ánimam meam : * quó--\nniam transíbo in locum taber--\nnáculi admirábilis, usque ad\ndomum Dei :\n\nIn voce exsultatiónis, et confessiónis : * sonus epulántis.\n\nQuare tristises ánima mea? *\net quare conturbas me?\n\nSpera in Deo, quóniam adhuc\nconfitébor illi : * salutáre vultus\nmei, et Deus meus.\n\nAd meipsum ánima mea conturbáta est : * proptérea memor ero tui de terra Jordànis, et Hermóniim a monte\nmódico.\n\nAbyssus abyssum ínvocat, *\nin voce cataractárum  tuárum.\n\nOmnia excélsa tua, et fluctus tui * super me transiérunt.\n\nIn die mandávit Dóminus misericórdiam suam, * et nocte\ncánticum ejus.\n\nApud me orátio Deo vitae\nmea, * dicam Deo : Suscéptor\nmeus es,\n\nQuare oblítus es mei? * et\nquare contristátus incédo, dum\naffligit me inimicus?\n\nDum  confringuntur ossa\nmea, * exprobravérunt mihi\nqui tribulant me inimici mei :\n\nDum dicunt mihi per singulos\ndies : Ubi est Deus tuus? * quare tristises ánima mea? et quare conturbas me?\n\nSpera in Deo, quóniam adhuc\nconfitébor illi : * salutáre vultus mei, et Deus meus.\n\nAua. Sana Dómine ánimam\nmeam : quia peccávi tibi.\nAD MATUTINUM.\n\nPsalmus 43.\n\nDeus áuribus nostris audivi.\nmus : * patres nostri an.\nnuntiavérunt nobis.\n\nOpus, quod operátus es in dié.\nbus eórum : * et in diébus an-\n\n! tíquis.\n\nManus tua gentes dispérdidit,\net plantásti eos : * afllixísti\n\npópulos, et expulisti eos :\n\nNec entm in gládio suo possedérunt terram, * et bráchium\neórum non salvávit eos :\n\nSed déxtera tua, et bráchium\ntuum, et illuminátio vultus\ntui : * quóniam complacuísti\nin eis.\n\nTu es ipse rex meus et Deus\nmeus : * qui mandas saluutes\nJacob.\n\nIn te inimícos nostros venti-\n\nl'ábimus cornu, * et in nómine\ntuo spernémus insurgéntes in\nnobis.\n\nNon enim in arcu meo sperábo : * et gládius meus non\nsalvábit me.\n\nSalvásti enim nos de aflligéntibus nos : * et odiéntes nos\nconfudisti.\n\nIn Deo laudábimur tota die : *\net in nómine tuo confitébimur\nin seculum.\n\n. Nunc autem repulisti et confudísti nos : * et non egrediéris Deus in virtutibus nostris.\n\nAvertísti nos retrórsum post\ninimícos nostros : * et qui odé-\n\n! runt nos, diripiébant sibi.\n\nDedísti nos tamquam oves\nescárum : * et in géntibus dispersisti nos. :\n\nVendidísti pópulumtuumsine\nprétio : *et non fuit multitudo\nin commutatiónibus eórum.\n\nPosuísti nos oppróbrium vicinis nostris, * subsannatióncm\n\n—",
+ "chars": 2444,
+ "word_count": 446,
+ "mean_conf": 90.78,
+ "weak_pct": 5.38,
+ "weak_words": [
+  [
+   16.5,
+   "lácrimae"
+  ],
+  [
+   43.1,
+   "Haec"
+  ],
+  [
+   0.0,
+   "effüdi-"
+  ],
+  [
+   32.7,
+   "quó--"
+  ],
+  [
+   45.2,
+   "taber--"
+  ],
+  [
+   55.3,
+   "Jordà-"
+  ],
+  [
+   67.3,
+   "vitae"
+  ],
+  [
+   55.4,
+   " confringüntur"
+  ],
+  [
+   50.2,
+   "inimici"
+  ],
+  [
+   55.6,
+   "singulos"
+  ],
+  [
+   31.6,
+   "audivi."
+  ],
+  [
+   66.4,
+   "!"
+  ],
+  [
+   33.4,
+   "plantásti"
+  ],
+  [
+   61.7,
+   "afllixísti"
+  ],
+  [
+   66.6,
+   "entm"
+  ],
+  [
+   49.5,
+   "saluütes"
+  ],
+  [
+   42.1,
+   "l'ábimus"
+  ],
+  [
+   0.0,
+   "seculum."
+  ],
+  [
+   0.0,
+   "."
+  ],
+  [
+   68.4,
+   "fudísti"
+  ],
+  [
+   59.1,
+   "Dedísti"
+  ],
+  [
+   0.0,
+   ":"
+  ],
+  [
+   65.9,
+   "subsannatióncm"
+  ],
+  [
+   63.1,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

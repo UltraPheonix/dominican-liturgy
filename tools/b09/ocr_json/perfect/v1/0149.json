@@ -1,0 +1,72 @@
+{
+ "volume": 1,
+ "pdf_page": 149,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "FERIA TERTIA 4\n\nfácias miseratiónes tuas a me:*\nmisericórdia tua et véritas tua\nsemper suscepérunt me.\n\nQuóniam circumdedérunt me\nmala, quorum non est numerus : * comprehendérunt me\niniquitátes meæ, et non pótui\nut vidérem.\n\nMultiplicátæ sunt super capíllos cápitis mei : * et cor\nmeum derelíquit me.\nCompláceat tibi Dómine ut\néruas me : * Dómine, ad adjuvándum me réspice.\nConfundántur et revereántur\nsimul, qui quaerunt ánimam\nmeam, * ut áuferant eam.\nConvertántur retrórsum, et\nrevereántur * qui volunt mihi mala.\n\nFerant conféstim confusiónem suam, * qui dicunt mihi :\nEuge, euge.\n\nExsultent et læténtur superi\nte omnes quaréntes te : * et.\ndicant semper : Magnificétur\nDóminus : qui diligunt salutáre tuum.\n\nEgo autem mendícus sum,\net pauper : * Dóminus sollícitus est mei.\n\nAdjutor meus, et protéctor\nmeus tu es : * Deus meus ne\ntardáveris.\n\nAna. Ut non delínquam in\nlingua mea.\n\nPsalmus 40.\n\n[EU qui intélligit super\negénum, et páuperem : D*\n\nin die mala liberábit eum Dóminus,\nDóminus consérvet eum, et\nvivificet eum, $ et beátum. fáciat eum in terra :*etnon tradat eum in ánimam inimicó-.\nrum ejus.\nDóminus opem ferat illi suAD MATUTINUM. 63\n\nper lectum dolóris ejus : * univérsum stratum ejus versásti\nin infirmitáte ejus.\n\nEgo dixi : Dómine miserére\nmei : * sana ánimam meam,\nquia peccávi tibi.\n\nInimíci mei dixérunt mala\nmihi : * Quando moriétur, et\nperíbit nomen ejus?\n\nEt si ingrediebátur ut vidéret,\nvana loquebátur, * cor ejus\ncongregávit iniquitátem sibi.\n\nEgrediebátur foras, * et loquebátur in idipsum.\n\nAdvérsum me susurrábant\nomnes inimíci mei : * advérsum me cogitábant mala mihi.\n\nVerbum iniquum constituérunt advérsum me : * Numquid\nqui dormit non adjíciet ut resurgat?\n\nEtenim homo pacis mee, in\nquo sperávi : * qui edébat panes meos, magnificávit super\nme supplantatiónem.\n\nTu autem Dómine miserére\nmei, et resuscita me : * et retribuam eis.\n\nIn hoc cognóvi quóniam volusti me : * quóniam non gaudébit inimicus meus super me.\n\nMe autem propter innocéntiam suscepisti : * et confirmà-\nsti me in conspéctu tuo in\naetérnum.\n\nBenedíctus Dóminus Deus\nIsrael a sæculo, et usque in\nseculum : * fiat, fiat.\n\nPsalmus 41.\n\nUEMADMODUM desiderat\n\ncervus ad fontes aquárum: * ita desiderat ánima mea\nad te Deus.\n\nSitívit ànima mea ad Deum\nfortem vivum : * quando véniam et apparébo ante fáciem\nDei?",
+ "chars": 2311,
+ "word_count": 410,
+ "mean_conf": 91.59,
+ "weak_pct": 3.41,
+ "weak_words": [
+  [
+   41.3,
+   "Multiplicátze"
+  ],
+  [
+   64.9,
+   "píllos"
+  ],
+  [
+   28.9,
+   "superi"
+  ],
+  [
+   57.3,
+   "salu-"
+  ],
+  [
+   47.4,
+   "[EU"
+  ],
+  [
+   69.6,
+   "super"
+  ],
+  [
+   6.5,
+   "inimicó-."
+  ],
+  [
+   57.0,
+   "su-"
+  ],
+  [
+   50.5,
+   "mee,"
+  ],
+  [
+   14.9,
+   "lusti"
+  ],
+  [
+   64.0,
+   "confirmà-"
+  ],
+  [
+   68.4,
+   "Israel"
+  ],
+  [
+   0.0,
+   "seculum"
+  ],
+  [
+   59.0,
+   "desiderat"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

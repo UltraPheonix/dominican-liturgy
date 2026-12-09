@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 1024,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "938 DIE XXIII. FEBRUAR\n\nIN 1. NOCTURNO.\nPost Cineres, Lectiones Fidélis sermo. de Communi unius\nConfessoris Pontificis, pag. 70*.\n\nIN II. NOCTURNO.\nLectio iv.\n\nETRUS Ravénnc honéstis\n\nparéntibus natus, adhuc\nlactens a matre numerósae\nprolis pertzeesa abjicitur : sed\ndomésticæ mulíeris ópera semivivus excéptus ac recreátus, genitrici ad humanitàátis\nsensum  revocáte  rédditur.\nUtróque orbátus parénte, tamquam vile mancípium sub\náspera fratris tutéla duram\nservitutem exércuit. Religiónis in Deum ac pietátis erga\npatrem, egrégium tunc spécimen dedit : invéntum síquidem forte nummum, non própriae inédiae sublevándae, sed\nSacerdóti, qui divínum Sacri--\nfícium ad illíus expiatiónem\nofférret, erogávit. A Damiáno\nfratre, a quo, uti fertur, cognoméntum accépit, benigne recéptus, ejus cura lítteris eruditur, in quibus brevi tantum\nprofécit, ut magístris admiratióni esset. Cum autem liberálibus sciéntiis floréret et\nnómine, eas cum laude dócuit.\nInterim,ut corpus ratióni subderet, sub móllibus véstibus\ncilícium adhibuit, jejuniis, vigilis et oratiónibus solérter\ninsístens. Calénte juvénta dum\ncarnis stímulis ácriter urgerétur, insultántium  libídinum\nfaces rigéntibus fluvii mersus\naquis noctu exstinguécbat; tum\nvenerabília quæque loca obíre,\ntotumque Psaltérium recitáre\nconsuéverat. Ope assídua páuperes levábat, quibus frequéndH. S. PETRI DAMIANI.\n\nter pastis convívio própriis\nipse mánibus ministrábat,\nLectio v.\nERFICIEND/E magis vita\ncausa, in Avellanénsi Eu.\ngubínze dicecésis ceenóbio Or.\ndini monachórum sanctae Cry.\ncis Fontis Avellánze, a beáto\nLodulpho, sancti Romuáli\ndiscipulo, fundáto, nomen\ndedit. Non ita multo post, in\nmonastérium | Pomposiánum,\nmox in ccenóbium sancti Vin.\ncéntii Petrae Pertuscze ab Ab.\nbáte suo missus, utrumque\nascetérium verbo sacro, pracláris institutiónibus et móri\nbus excóluit. Ad suos revocátus, post Præsidis óbitum,\nAvellanitárum | familie. praficitur, quam novis, váriis in\nlocis, exstructis domiciliis et\nsanctíssimis institutis ita auxit,\nut alter ejus Ordinis Parens,\nac precipuum ornaméntum\njure sit hábitus. Salutárem Petri sollicitudinem ália quoque\ndivérsi instituti ccenóbia, Canonicórum convéntus, et pópuli sunt expérti. Urbináti\ndicecési non uno nómine prófuit. Theuzóni Epíscopo in\ncausa  gravíssima — assédit,\nipsumque in recte administrándo episcopátu consílio et\nópera juvit. Divinórum contemplatióne, córporis maceratiónibus, ceterísque spectátz\nsanctimóniæ exémplis excélluit. His motus Stéphanus Nonus Póntifex Máximus eum\nlicet invítum et reluctántem\nsanctæ Románæ Ecclesiæ Cardinálem creávit, et Ostiénsem\nEpiscopum. Quas Petrus dignitátes splendidissimis virtu-\n\ntibus et consentáneis episcopáli ministério opéribus gessi.",
+ "chars": 2699,
+ "word_count": 390,
+ "mean_conf": 86.95,
+ "weak_pct": 8.97,
+ "weak_words": [
+  [
+   63.4,
+   "Cineres,"
+  ],
+  [
+   22.2,
+   "Ravénnc"
+  ],
+  [
+   42.2,
+   "numerósae"
+  ],
+  [
+   10.3,
+   "pertzeesa"
+  ],
+  [
+   26.7,
+   "domésticee"
+  ],
+  [
+   42.4,
+   "humanitàátis"
+  ],
+  [
+   16.0,
+   "inédiae"
+  ],
+  [
+   44.8,
+   "sublevándae,"
+  ],
+  [
+   43.1,
+   "Sacri--"
+  ],
+  [
+   46.7,
+   "benigne"
+  ],
+  [
+   39.6,
+   "cilícium"
+  ],
+  [
+   0.0,
+   "adhibuit,"
+  ],
+  [
+   12.5,
+   "exstinguécbat;"
+  ],
+  [
+   58.2,
+   "dH."
+  ],
+  [
+   50.6,
+   "ministrábat,"
+  ],
+  [
+   61.2,
+   "dicecésis"
+  ],
+  [
+   14.4,
+   "ceenóbio"
+  ],
+  [
+   60.7,
+   "sanctae"
+  ],
+  [
+   51.5,
+   "Cry."
+  ],
+  [
+   56.7,
+   "beáto"
+  ],
+  [
+   17.8,
+   "Romuáli"
+  ],
+  [
+   45.4,
+   "fundáto,"
+  ],
+  [
+   35.8,
+   "|"
+  ],
+  [
+   43.1,
+   "Petrae"
+  ],
+  [
+   29.1,
+   "Pertüscze"
+  ],
+  [
+   59.6,
+   "móri"
+  ],
+  [
+   46.3,
+   "Avellanitárum"
+  ],
+  [
+   46.3,
+   "|"
+  ],
+  [
+   0.0,
+   "familie."
+  ],
+  [
+   51.8,
+   "pra-"
+  ],
+  [
+   36.7,
+   "hábitus."
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   0.0,
+   "spectátz"
+  ],
+  [
+   0.0,
+   "Episcopum."
+  ],
+  [
+   9.1,
+   "virtu-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

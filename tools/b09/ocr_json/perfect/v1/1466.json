@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1466,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "160* OFFICIUM QUOTIDI\n\nX. Hódie si vocem ejus audiéritis, nolíte obduráre corda\nvestra, sicut in exacerbatióne\nsecundum diem tentatiónis in\ndesérto : ubi tentavérunt me\npatres vestri, probavérunt et\nvidérunt ópera mea.\n\nVenite adorémus.\n\nY. Quadragínta annis próximus fui generatióni huic, et\ndixi : Semper hi errant corde :\nipsi vero non cognovérunt vias\nmeas, quibus jurávi in ira mea:\nSi introibuntin réquiem meam.\nRegem Virginis Filium Venite adorémus.\n\nY. Glória Patri, etc. Sicut\nerat. , etc.\n\nVenite adorémus.\n\nRegem Vírginis Fílium Venite adorémus.\n\nHymnus.\n\nUEM terra, pontus, æthera\nQr Count, adórant, prædicant,\nTrinam regéntem máchinam\nClaustrum Maríæ bájulat.\n\nCui luna, sol, et ómnia\nDesérviunt per témpora,\nPerfusa caeli grátia,\n\nGestant puéllas viscera.\n\nBEA'TA mater munere,\nCujus supérnus Artifex,\nMundum pugillo cóntinens,\nVentris sub arca clausus est.\n\nBEATA cæli nuntio,\nFecunda sancto Spiritu,\nDesiderátus géntibus\nCujus per alvum fusus est.\n\nMARIA mater grátiæ,\n\nMater misericórdiæ,\nTu nos ab hoste prótege,\nEt hora mortis suscipe.\n\nGLORIA tibi Dómine,\nQui natus es de Virgine,\n\nCum Patre et sancto Spiritu |:\n1n sempitérna sæcula. Amen. !:\n—ÀÀ— M\nIANUM HE. MARIA V,\n\nIN NOCTURNO.\nPsalmus $.\nDomine Dóminus noster, *\nquam admirábile est no.\nmen tuum in univérsa terra!\n\nQuóniam eleváta est magni.\n, ficéntia tua, * super celos.\n\nEx ore infántium et lactén.\ntium perfecísti laudem propter\ninimícos tuos, * ut déstruas inimícum et ultórem.\n\nQuóniam vidébo cælos tuos,\nópera digitórum tuórum : *\nlunam et stellas, quæ tu fun.\ndásti.\n\nQuid est homo, quod memor\nes ejus? * aut filius hóminis,\nquóniam vísitas eum?\n\nMinufsti eum paulo minus ab\nAngelis, glória et honóre coronásti eum: * et constituisti eum\nsuper ópera mánuum tuárum.,\n\nOmnia subjecísti sub pédibus\nejus, * oves et boves univérsas:\ninsuper et pécora campi.\nVólucres cali, et pisces maris, * qui perámbulant sémitas\nmaris.\n\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra!\n\nGlória Patri.\nPsalmus 18.\n\n(orosutsantstériun Dei,*\n\net ópera mánuum ejus annuntiat firmaméntum.\n\nDies diéi eructat verbum, * et\nnox nocti índicat sciéntiam.\n\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum.\n\nIn omnem terram exívit sonus eórum : * et in fines orbis\nterræ verba eórum.\n\nIn sole pósuit tabernáculum\nsuum : *et ipse tamquam sponsus procédens de thálamo suo :",
+ "chars": 2375,
+ "word_count": 385,
+ "mean_conf": 89.67,
+ "weak_pct": 6.23,
+ "weak_words": [
+  [
+   37.2,
+   "nolíte"
+  ],
+  [
+   69.2,
+   "in"
+  ],
+  [
+   69.2,
+   "ira"
+  ],
+  [
+   63.6,
+   "erat."
+  ],
+  [
+   63.6,
+   ","
+  ],
+  [
+   18.8,
+   "Qr"
+  ],
+  [
+   56.8,
+   "Count,"
+  ],
+  [
+   34.7,
+   "Cui"
+  ],
+  [
+   43.2,
+   "caeli"
+  ],
+  [
+   45.1,
+   "puéllas"
+  ],
+  [
+   0.0,
+   "viscera."
+  ],
+  [
+   63.1,
+   "BEA'TA"
+  ],
+  [
+   7.5,
+   "Spiritu,"
+  ],
+  [
+   42.1,
+   "grátize,"
+  ],
+  [
+   48.0,
+   "GLORIA"
+  ],
+  [
+   0.0,
+   "—ÀÀ—"
+  ],
+  [
+   0.0,
+   "M"
+  ],
+  [
+   54.6,
+   "HE."
+  ],
+  [
+   11.1,
+   "magni."
+  ],
+  [
+   29.9,
+   ","
+  ],
+  [
+   44.4,
+   "imícum"
+  ],
+  [
+   61.6,
+   "tuárum.,"
+  ],
+  [
+   32.8,
+   "cali,"
+  ],
+  [
+   0.0,
+   "(orosutsantstériun"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

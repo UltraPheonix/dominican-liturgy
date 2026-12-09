@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 631,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "DIE XXIX. JUNIL, SS. AP(\n\nMEX\nAd Memoriam de Octava\ns, Joannis Baptiste Ana. Inter natos mulierum non surréxit major Joánne Baptista.\ny. Fuit homo missus a Deo.\ng. Cui nomen erat ]oànnes.\n\nOratio,\nDeus, qui præséntem diem\n\nD honorábilem nobis in beáti\ncánnis Nativitáte fecisti : da\npópulis tuis spiritualium grá-\ntiam gaudiórum, et ómnium\nfidélium mentes dirige 1m viam\nsalutis ætérnae, Per.\n\nAD MATUTINUM.\n\nInvitatorium. Christum  Kegem regum adorémus Dóminum, * Qui martyrio crucis\nbeátum  glorificávit Petrum\nApóstolum.\n\nHymnus.\n\nUREA luce et decóre ró-\n. Seo,\nLux lucis, omne perfudiísti sæculum,\nDécorans celos inclyto martyrio\nHac sacra die, quæ dat reis\nvéniam.\nJaNiroR cæli, Doctor orbis\npáriter,\nJudices sæcli, vera mundi láminá,\nPer crucem alter, alter ense\ntriumphans,\nVite senátum laureáti póssident.\nSiT Trinitáti  sempitérna\nglória,\nHenn potéstas, atque jubilá-\n. tio,\nIn unitáte, cui manet impérium,\nX tunc, et modo, per ætérna\nsecula, Amen.\n\n—\n\nIN I. NOCTURNO.\n\nAna, In platéis ponebántur\ninfírmi in léctulis, ut veniénte\nPetro, saltem umbra illíus\nobumbráret quemquam illórum, et liberaréntur ab iufirmitátibus suis. Psalmus Cæli\nenárrant glóriam Dei. cum\nceteris de Communi Apostolorum, pag. 27*. ét sequentibus.\n\nAna, Ait Petrus principibus\nsacerdótum : Jesum, quem vos\ninteremístis, suspendéntes in\nligno, hunc Deus suscitávit : et\nPríncipem et Salvatórem exaltávit ad dandam poeniténtiam\nin remissiónem peccatórum.\n\nAna. Petrus Apóstolus dixit\nparalytico ;: /Enéa, sanet te\nDóminus Jesus Christus :\nsurge, et sterne tibi. Qui contínuo surréxit : et omnes, qui\nvidérunt, convérsi sunt ad Dóminum,\n\nY. In omnem terram exivit\nsonus eórum. Ep Et in fines\norbis terræ verba eórum.\n\nDe Actibus Apostolórum.\nLectio j. Cap. 3.\nDES autem et Joánnes\n\nascendébant in templum\nad horam oratiónis nonam. Et\nquidam vir, qui erat claudus\nex utero matris suce, bajulabátur; quem ponébant quotídie\nad portam templi, quæ dicitur\nSpeciósa, ut péteret eleemósy-\nnam ab introeuntibus in templum. Is cum vidísset Petrum,\net [oánnem  incipiéntes introíre in templum, rogábat ut\neleemósynam acciperet. Intuens autem in eum Petrus\ncum ]oánne, dixit : Réspice\nin nos, At ille intendébat in\neos, sperans se áliquid accepturum ab eis.",
+ "chars": 2227,
+ "word_count": 369,
+ "mean_conf": 86.39,
+ "weak_pct": 11.65,
+ "weak_words": [
+  [
+   42.5,
+   "AP("
+  ],
+  [
+   30.7,
+   "MEX"
+  ],
+  [
+   2.2,
+   "Baptiste"
+  ],
+  [
+   45.5,
+   "réxit"
+  ],
+  [
+   31.0,
+   "]oànnes."
+  ],
+  [
+   48.1,
+   "cánnis"
+  ],
+  [
+   16.5,
+   "spiritualium"
+  ],
+  [
+   31.3,
+   "grá-"
+  ],
+  [
+   18.9,
+   "salutis"
+  ],
+  [
+   39.4,
+   "zetérnae,"
+  ],
+  [
+   33.2,
+   " Ke-"
+  ],
+  [
+   47.9,
+   "beátum"
+  ],
+  [
+   43.4,
+   "perfudiísti"
+  ],
+  [
+   53.0,
+   "celos"
+  ],
+  [
+   0.0,
+   "JaNiroR"
+  ],
+  [
+   4.7,
+   "seecli,"
+  ],
+  [
+   32.9,
+   "lá-"
+  ],
+  [
+   28.2,
+   "miná,"
+  ],
+  [
+   69.2,
+   "triümphans,"
+  ],
+  [
+   34.2,
+   "SiT"
+  ],
+  [
+   12.4,
+   "Trinitáti"
+  ],
+  [
+   12.4,
+   " sempitérna"
+  ],
+  [
+   36.9,
+   "Henn"
+  ],
+  [
+   49.4,
+   "—"
+  ],
+  [
+   69.8,
+   "illíus"
+  ],
+  [
+   63.6,
+   "iufir-"
+  ],
+  [
+   66.1,
+   "ét"
+  ],
+  [
+   42.9,
+   "principibus"
+  ],
+  [
+   63.1,
+   "|"
+  ],
+  [
+   50.4,
+   "poeniténtiam"
+  ],
+  [
+   20.3,
+   "Aha."
+  ],
+  [
+   46.1,
+   ";:"
+  ],
+  [
+   53.8,
+   "/Enéa,"
+  ],
+  [
+   68.5,
+   "minum,"
+  ],
+  [
+   65.3,
+   "terree"
+  ],
+  [
+   7.3,
+   "DES"
+  ],
+  [
+   23.0,
+   "suce,"
+  ],
+  [
+   68.5,
+   "quze"
+  ],
+  [
+   0.0,
+   "dicitur"
+  ],
+  [
+   50.3,
+   "[oánnem"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 1331,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "IN ANNIVERSARIO DED\n\nLectio v.\nJam vero, o ánima, tu quidem sublími in domo hàbi- |:\ntas, que a Deo tibi fabricáta\nest ; corpus hoc, dico, quod\nsic compégit, quod sic aptávit,\nuod sic ornávit et ordinávit,\nut glorióse in eo, et delectabíliter inhabitáres. Sed et córori domum fecit excélsam,\naptíssimam, et decóram. Dico\nqutem sensibilem hunc, et inhabitábilem mundum. Nonne\nergo indignum réputas, ut tibi\nipse fécerit domum, tu vero ei\ntemplum ædificáre dissímules?\nLectio vj.\nEp ubi invenítur hujus ædifícii locus? Tribulàrer valde, et anxiarétur super me\nspiritus meus, nisi quod áudio\neum de quodam dicéntem :\nQuia ego, et Pater ad eum\nveniémus, et mansiónem apud\neum faciémus. Itaque jam scio\nubi praeparánda sit domus ei;\nquóniam non capit eum, nisi\nimágo sua.\n\nIN III. NOCTURNO.\nHomilia ut in die, vel Homilia Dominicæ, si nondum lecta\nfuerit.\n\n« Si festum Dedicationis Ecclesiæ, vel Anniversarium ejusdem contingat celebrari infra\nTempus Paschale, sic fiet Officium. In primis V esperis omnia fiant, prout in die. Ad MaICATIONIS ECCLESUE. 25*\n\ntutinum Invitatorium, H ymnus\nut supra, et tres Psalmi cum\ntotidem Antiphonis, Versiculo\net tribus Responsoriis secundum Feriam et ordinem Nocturnorum; dimissaque Homilia legentur tres Lectiones de\nsuprapositis : videlicet pro\nprima legatur illa qua est\nprima de Scriptura; pro secunda et tertia assumantur\nquarta et quinta, quæ sunt de\nSermone. Post Glória Patri.\ntertii. Responsorii immediate\nrepetatur Alleluia.\n\nLaudes, Hore et secunda\nVesperae dicantur sicut notatur supra. Omnes vero Antiphonæ, Versiculi et Responsoria terminentur cum Alleluia.\n\n* [dem servetur Tempore\nPaschali per totam Octavam,\nnisi quod in diebus infra Octavam in Nocturno una sola dicatur Antiphona super Psalmos, quæ erit ex iis quæ in\nNocturnis Festi notantur inci-\n\niendo a prima. Lectiones vero\nin iis diebus erunt duce de Feria currente, et tertia de Ser-\n\nmone pro illis supra posita.\n\n* |n Octava autem die, Lectiones erunt duæ deScriptura,\n\nquæ sunt secunda et tertia po-\nsitæ pro Festo; et pro tertia\nlassumatur de Sermone, quie\n.l est sexta in ordine, cum titulo :\n. Sermo sancti Augustíni Epi-\n- | scopi.",
+ "chars": 2146,
+ "word_count": 367,
+ "mean_conf": 90.7,
+ "weak_pct": 6.27,
+ "weak_words": [
+  [
+   63.1,
+   "o"
+  ],
+  [
+   63.8,
+   "que"
+  ],
+  [
+   60.1,
+   "delectabí-"
+  ],
+  [
+   30.7,
+   "qutem"
+  ],
+  [
+   21.7,
+   "sensibilem"
+  ],
+  [
+   27.3,
+   "dissímules?"
+  ],
+  [
+   54.5,
+   "ei;"
+  ],
+  [
+   59.1,
+   "«"
+  ],
+  [
+   58.9,
+   "25*"
+  ],
+  [
+   31.3,
+   "Invitatorium,"
+  ],
+  [
+   31.3,
+   "H"
+  ],
+  [
+   42.6,
+   "qua"
+  ],
+  [
+   68.1,
+   "Hore"
+  ],
+  [
+   12.8,
+   "Vesperae"
+  ],
+  [
+   54.1,
+   "phonz,"
+  ],
+  [
+   67.2,
+   "[dem"
+  ],
+  [
+   68.7,
+   "|n"
+  ],
+  [
+   34.1,
+   "|sitze"
+  ],
+  [
+   0.0,
+   "lassumatur"
+  ],
+  [
+   54.8,
+   "quie"
+  ],
+  [
+   33.1,
+   ".l"
+  ],
+  [
+   34.7,
+   "Epi-"
+  ],
+  [
+   57.5,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.82
+}

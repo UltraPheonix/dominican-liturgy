@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 651,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "ue\nDOMINICA PI\n\n\"Regna terræ, cantáte Deo :*\nsallite Dómino :.\npsállite Deo, qui ascéndit surcaelum cæli, * ad oriéntem.\nEcce dabit voci suæ vocem\n\nvirtutis, * date glóriam Deo\nsuper Israel, * magnificéntia\nejus, et virtus ejus in nubibus.\n\nMirábilis Deus in sanctis\nsuis, * Deus Israel ipse dabit\nvirtitem, et fortitudinem plebi\naie, * benedíctus: Deus.\n\nAna. Confírma hoc Deus,\nquod operátus es in nobis:a\ntemplo sancto tuo, quod est in\nJerusalem, alleláia, alleluia.\n\nPsalmus 103.\n\nENEDIC ánima mea Dómino: * Dómine Deus meus\nmagnificátus es veheménter.\n\nConfessiónem, et decórem induísti : * amíctus lámine sicut\nvestimento :\n\nExténdens caelum sicut pellem : * qui tegis aquis superióra ejus,\n\nQui ponis nubem ascénsum\ntuum : * qui ámbulas super\npennas ventórum.\n\nQui facis Angelos tuos, spíritus : * et minístros tuos ignem\nuréntem.\n\nQui fundásti terram super\nstabilitátem suam : * non indinábitur in saeculum sæculi,\n\nAbyssus, sicut vestiméntum,\namictus ejus : * super montes\nstabunt aquæ.\n\nÁb increpatióne tua  fuBlent : * a voce tonitrui tui |.\nlormidábunt.\n\nAscéndunt montes : et deSéndunt campi * in locum,\nquem fundásti eis.\n\nérminum posuisti, quem\nTon transgrediéntur : * neque |!\nCnverténtur operíre terram. ||\n——— M\n\nQui emíttis fontes in convállibus: * inter médium móntium pertransibunt aquæ.\n\nPotábunt ^ omnes  béstiæ\nagri : * exspectábunt ónagri in\nsiti Sua.\n\nSuper ea vólucres cæli habitábunt : * de médio petrárum\ndabunt voces,\n\nRigans montes de superióribus suis: * de fructu óperum\ntuórum satiabitur terra :\n\nProducens fcenum  juméntis, * et herbam servituti hóminum :\n\nUt educas panem de terra : *\net vinum lætificet cor hóminis:\n\nUt exhilaret  fáciem — in\nóleo: * et panis cor hóminis\nconfirmet,\n\nSaturabuntur ligna campi, *\net cedri Libani, quas plantá-\n\nvit : * illic pásseres nidificábunt.\n\nHeródii domus dux est eórum : * montes excélsi cervis: *\npetra refugium herináciis.\n\n. Fecit lunam in témpora : *\nsol cognóvit occásum suum.\n\n. Posuisti ténebras, et facta est\nnox: * in ipsa pertransibunt\nomnes béstiæ silvæ,\n\nCátuli leónum rugiéntes, ut\nrápiant, * et quaerant a Deo\nescam sibi.\n\nOrtus est sol, et congregáti\nsunt : * et in cubilibus suis collocabuntur.\n\nExibit homo ad opus suum : *\net ad operatiónem suam usque\nad vésperum.\n\nQuam magnificáta sunt ópera\ntua. Dómine ! * ómnia in sapiéntia fecísti : * impléta est\nterra possessióne tua.\n\nHoc mare magnum, et spatiósum mánibus : * illic reptilia, quorum non est nuámerus.",
+ "chars": 2454,
+ "word_count": 429,
+ "mean_conf": 86.51,
+ "weak_pct": 12.12,
+ "weak_words": [
+  [
+   47.0,
+   "ue"
+  ],
+  [
+   2.8,
+   "terree,"
+  ],
+  [
+   23.7,
+   ":."
+  ],
+  [
+   58.2,
+   "rcaelum"
+  ],
+  [
+   30.6,
+   "virtutis,"
+  ],
+  [
+   35.3,
+   "virtitem,"
+  ],
+  [
+   62.6,
+   "fortitüdinem"
+  ],
+  [
+   50.2,
+   "benedíctus:"
+  ],
+  [
+   44.2,
+   "alleluia."
+  ],
+  [
+   54.8,
+   "lámine"
+  ],
+  [
+   52.3,
+   "vestimento"
+  ],
+  [
+   39.2,
+   ":"
+  ],
+  [
+   60.1,
+   "nubem"
+  ],
+  [
+   65.9,
+   "uréntem."
+  ],
+  [
+   68.1,
+   "stabilitátem"
+  ],
+  [
+   61.2,
+   "dinábitur"
+  ],
+  [
+   0.0,
+   "saeculum"
+  ],
+  [
+   56.1,
+   "szeculi,"
+  ],
+  [
+   41.3,
+   "amictus"
+  ],
+  [
+   41.4,
+   "stabunt"
+  ],
+  [
+   51.3,
+   "Áb"
+  ],
+  [
+   49.2,
+   " fü-"
+  ],
+  [
+   46.4,
+   "Blent"
+  ],
+  [
+   37.8,
+   "posuisti,"
+  ],
+  [
+   24.3,
+   "|!"
+  ],
+  [
+   57.6,
+   "||"
+  ],
+  [
+   60.2,
+   "———"
+  ],
+  [
+   48.4,
+   "pertransibunt"
+  ],
+  [
+   64.5,
+   "^"
+  ],
+  [
+   49.1,
+   " béstize"
+  ],
+  [
+   64.6,
+   "*"
+  ],
+  [
+   64.6,
+   "exspectábunt"
+  ],
+  [
+   62.1,
+   "czeli"
+  ],
+  [
+   58.9,
+   "suis:"
+  ],
+  [
+   58.9,
+   "*"
+  ],
+  [
+   69.0,
+   "satiabitur"
+  ],
+  [
+   37.1,
+   "fcenum"
+  ],
+  [
+   54.2,
+   " jumén-"
+  ],
+  [
+   19.9,
+   "servituti"
+  ],
+  [
+   36.2,
+   ":"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.35
+}

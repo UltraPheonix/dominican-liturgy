@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 978,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "892 DIE VII. FEBRUARII.\n\nDIE VII. FEBRUARII.\nS. ROMUALDI\nABBATIS. :\nDUPLEX. Oratio.\nNTERCESSIO nos, quaesumus\nDómine, beáti Romuáldi\nAbbátis comméndet : ut quod\nnostris méritis non valémus\nejus patrocínio assequámur.\nPer.\nIN I. NOCTURNO.\n* Ante Cineres, dicantur Lectiones de Scriptura currente.\n* Post Cineres vero, dicantur\nLectiones sequentes :\n\nDe libro Proverbiórum.\nLectio j. Cap. 4.\nAue filii disciplinam pa-\n\ntris, et atténdite ut sciátis\nprudéntiam. Donum bonum\ntribuam vobis, legem meam ne\nderelinquátis Nam et ego filius fui patris mei, tenéllus, et\nunigénitus coram matre mea :\net docébat me, atque dicébat :\nSuscipiat verba mea cor tuum :\ncustódi præcépta mea, et vives.\nLectio ij.\nposor sapiéntiam, pósside\nL prudéntiam : ne obliviscárni, neque declínes a verbis\noris mei. Ne dimíttas eam, et\ncustódiet te : dilige eam, et\nconservábit te. Principium sapiéntiæ, pósside sapiéntiam, et\nin omni possessióne tua acquíre prudéntiam : árripe illam,\net exaltábit te : glorificáberis\nab ea, cum eam fueris amplexátus. Dabit cápiti tuo augménta gratiárum, et coróna\nínclyta próteget te.\nLectio iij.\nAUS fili mi, et suscipe verFX ba mea, ut multiplicéntur\nlbi anni vitæ, Viam sapiéntiæ\nS. ROMUALDI AEBDATIS.\n\nmonstrábo tibi, ducam te per\n\nsémitas aequitátis : quas cum\ningréssus fueris, non arctabun.\ntur gressus tui, et currens non\nhabébis offendículum. Ten;\ndisciplínam, ne dimíttas eam .\ncustódi illam, quia ipsa est vita\ntua.\n\nIN II. NOCTURNO.\n\n(Ex Actis ejus a B. Petro Da.\nmiano conscriptis, et ex Ro.\nmano Breviario.)\n\nLectio iv.\n\nOMUALDUS Ravénnæ ey\n\nillustríssima ducum familia\n\nnatus, cum adoléscens in mo.\nnastérium Classénse poenitén.\ntiæ causa secessísset, religiósi\nhóminis hortátu, et nocturnoin\necclésia, sicut ille promiserat,\nbeáti Apollináris aspéctu, ad\nmónachi vitam impéllitur. Mox\nad Marínum, vitae sanctitáte,\nac severióri disciplina in fínibus Venetórum eo témpore\ncélebrem, se cóntulit, ut ad\narctam et sublímem perfectiónis viam eo magístro ac duce\nuterétur : cum quo altérnis\nvícibus Psalmos récitans, et\nnon satis expedite legens, ob\nid sæpíssime ad sinístram cápitis sui partem verberátus,\nadvértens illinc se jam auditum pérdere, senem humiliter\nrogávit ut deinceps ad déxteram aurículam percuterétur :\nquam ejus patiéntiam admirátus ille, a sevéra impósterum\ndisciplina abstínuit.\n\nLectio v.\nULTIS Sátanæ insídiis, et\nhóminum invídia opptgnátus, tanto humilior se assiduis jejuniis et oratiónibusexercébat : et rerum cæléstium\n\nmeditatióne, vim lacrimárum",
+ "chars": 2491,
+ "word_count": 394,
+ "mean_conf": 89.08,
+ "weak_pct": 7.87,
+ "weak_words": [
+  [
+   54.0,
+   "FEBRUARII."
+  ],
+  [
+   8.9,
+   ":"
+  ],
+  [
+   44.8,
+   "Aue"
+  ],
+  [
+   0.0,
+   "tribuam"
+  ],
+  [
+   34.3,
+   "przecépta"
+  ],
+  [
+   33.1,
+   "posor"
+  ],
+  [
+   57.1,
+   "L"
+  ],
+  [
+   69.1,
+   "rni,"
+  ],
+  [
+   62.1,
+   "dimíttas"
+  ],
+  [
+   63.7,
+   "Principium"
+  ],
+  [
+   24.7,
+   "acquí-"
+  ],
+  [
+   59.4,
+   "AUS"
+  ],
+  [
+   38.0,
+   "FX"
+  ],
+  [
+   38.0,
+   "ba"
+  ],
+  [
+   0.0,
+   "lbi"
+  ],
+  [
+   62.6,
+   "sapiéntize"
+  ],
+  [
+   29.3,
+   "AEBDATIS."
+  ],
+  [
+   68.2,
+   "aequitátis"
+  ],
+  [
+   31.6,
+   "arctabün."
+  ],
+  [
+   37.8,
+   "offendículum."
+  ],
+  [
+   64.6,
+   "Ten;"
+  ],
+  [
+   11.9,
+   "Ravénnze"
+  ],
+  [
+   26.4,
+   "vitae"
+  ],
+  [
+   66.5,
+   "quo"
+  ],
+  [
+   56.4,
+   "szepíssime"
+  ],
+  [
+   10.5,
+   "deinceps"
+  ],
+  [
+   18.3,
+   "disciplina"
+  ],
+  [
+   67.6,
+   "oppt-"
+  ],
+  [
+   68.0,
+   "oratiónibusexer-"
+  ],
+  [
+   34.0,
+   "cébat"
+  ],
+  [
+   16.4,
+   "ceeléstium"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

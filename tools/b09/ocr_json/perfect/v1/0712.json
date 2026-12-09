@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 712,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "626 FERIA VI. POST DOM\n\nCapitulum. Isa. 63.\nUis est Iste, qui venit de\nEdom, tinctis véstibus de\n\nBosra? Iste formósus in stola\nsua, grádiens in multitudine\nfortitudinis suæ. Ego, qui loquer justítiam, et propugnátor sum ad salvándum.\n\nR. Accépto Dómini córpore,\nJoseph involvit illud in sindone munda, et pósuit illud in\nmonuménto suo novo, * Quod\nexciderat in petra. Y. Et advólvit saxum magnum ad\nóstium monuménti. — Quod\nexciderat. Glória. Quod exciderat.\n\nHymnus.\nLORIAM sacræ celebrémus\nomnes\nSindonis : latis recolámus\nhymnis\nEt piis votis monuménta nostrae\nCerta salutis :\nQu. refert semper veneránda Sindon\nSánguine impréssis decoráta\nsignis,\nDum cruce ex alta tulit involutum\nCorpus Iésu,\nREDDIT hzc szvos ánimo\ndolóres,\nQuos tulit, casum miserátus\na,\nChristus humáni géneris Redémptor,\nMerte perémpta.\nSAUCIUM ferro latus, atque\npalmas\nEt pedes clavis,laceráta flagris\nMembra, et infíxam cápiti corónam\nMonstrat imágo.\nQuis pius, siccis óculis et\nabsque\nIntimi cordis gémitu, notáta\n—\nI. IT. QUADRAGESIMA,\n\nVivaque indignze simulácra\nmortis\nCérnere possit ?\nNOSTRA cum solum tib\nChriste culpa\nCausa tantórum fuerit malo.\nrum,\nNostra debétur tibi vita: vitam\nDédimus ipsam.\nST tibi Fili decus atque vir.\n\ntus,\n\nQui tuo mundum  rédimis\ncruóre,\n\nQuique cum summo Genitóre\net almo\n\nFlámine regnas. Amen,\n\nY. Tuam Síndonem venerá.\nmur Dómine. Rr. Tuam recólimus Passiónem,\n\nAd Magnificat Ana, Joseph,\nvir bonus et justus, accéssit ad\nPilátum, et pétiit corpus Jesu:\nquo accépto, invólvit illud in\nsindone munda. Oratio.\n\nUs, qui nobis in sancta\n\nSindone, qua corpus tuum\nsacratissimum, e cruce depósitum, a Joseph involutum fuit,\nPassiónis tuæ vestigia reliquisti : concéde propitius ut\nper mortem et sepulturam\ntuam ad resurrectiónis glóriam\nperducámur. Qui vivis.\n\nAD MATUTINUM.\nInvitatorium. Christum Dóminum, qui Passiónis suce memóriam in sacra Sindone rénovat, * Venite adorémus.\nHymnus.\nMIERIUN mirábile\nHac luce nobis pánditur,\nVerus Dei cum Filius\nMortem cruéntam sustinet.\nCAUSAM tuéndo sérvuli,\nRefque formam véstiens,\nPro servo herus suspénditur,\nPro sonte justus pléctitur.",
+ "chars": 2092,
+ "word_count": 330,
+ "mean_conf": 88.98,
+ "weak_pct": 7.58,
+ "weak_words": [
+  [
+   67.2,
+   "Iste,"
+  ],
+  [
+   63.5,
+   "salvándum."
+  ],
+  [
+   68.4,
+   "R."
+  ],
+  [
+   60.6,
+   "involvit"
+  ],
+  [
+   54.6,
+   "exci-"
+  ],
+  [
+   66.1,
+   "Sindonis"
+  ],
+  [
+   19.4,
+   "latis"
+  ],
+  [
+   41.9,
+   "Qu."
+  ],
+  [
+   59.3,
+   "Iésu,"
+  ],
+  [
+   53.7,
+   "szvos"
+  ],
+  [
+   65.3,
+   "absque"
+  ],
+  [
+   16.2,
+   "—"
+  ],
+  [
+   32.6,
+   "QUADRAGESIMA,"
+  ],
+  [
+   37.0,
+   "indignze"
+  ],
+  [
+   69.9,
+   "ipsam."
+  ],
+  [
+   0.0,
+   "ST"
+  ],
+  [
+   68.8,
+   "Y."
+  ],
+  [
+   44.1,
+   "venerá."
+  ],
+  [
+   55.1,
+   "Rr."
+  ],
+  [
+   29.5,
+   "tuze"
+  ],
+  [
+   19.5,
+   "suce"
+  ],
+  [
+   0.0,
+   "Hymnus."
+  ],
+  [
+   0.0,
+   "MIERIUN"
+  ],
+  [
+   19.7,
+   "mirábile"
+  ],
+  [
+   68.8,
+   "Refque"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.94
+}

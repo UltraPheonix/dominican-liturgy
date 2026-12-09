@@ -159,7 +159,113 @@ _DROP_CAP = [
     (re.compile(r"(?m)^(?:1iXIT|ixXiT|XiT)(\s+D)"), r"Dixit\1"),
     (re.compile(r"(?m)^:NI(\s+Red)"), r"Veni\1"),
     (re.compile(r"(?m)^(Crus)(\s+Red)"), r"Jesu\2"),
+    # The ornamental capital is gone and the stub is not itself a Latin word.
+    (re.compile(r"(?m)^EUS\b"), "Deus"),
+    (re.compile(r"(?m)^UIDAM\b"), "Quidam"),
+    (re.compile(r"(?m)^RIMUM\b"), "Primum"),
+    (re.compile(r"(?m)^TERNE\b"), "Aeterne"),
+    (re.compile(r"(?m)^ATER(\s+noster\b)"), r"Pater\1"),
+    (re.compile(r"(?m)^PERI(\s+D[oó]mine\b)"), r"Aperi\1"),
+    (re.compile(r"(?m)^ONFITEOR\b"), "Confiteor"),
+    (re.compile(r"(?m)^ENEDICTIONE\b"), "Benedictione"),
+    (re.compile(r"(?m)^AM(\s+vero\b)"), r"Jam\1"),
 ]
+
+
+# Printed page spans, checked against the re-OCR heads.
+# Pars prior: rubrics, psalter, temporale through the spring, sanctorale
+# from late November, commune, then the back-matter offices.
+# Pars posterior: the same front, temporale from Trinity, sanctorale
+# from mid-April, commune, then the same back matter.
+SECTION_RANGES = {
+    1: [
+        (1, 40, "front"),
+        (41, 84, "rubrics"),
+        (85, 246, "psalter"),
+        (247, 768, "temporale"),
+        (769, 1331, "sanctorale"),
+        (1332, 1479, "commune"),
+        (1480, 1577, "supplement"),
+    ],
+    2: [
+        (1, 38, "front"),
+        (39, 80, "rubrics"),
+        (81, 242, "psalter"),
+        (243, 476, "temporale"),
+        (477, 1139, "sanctorale"),
+        (1140, 1287, "commune"),
+        (1288, 1369, "supplement"),
+    ],
+}
+
+
+def section_for(vol: int, pdf_page: int) -> str:
+    for lo, hi, name in SECTION_RANGES.get(vol, []):
+        if lo <= pdf_page <= hi:
+            return name
+    return "unknown"
+
+
+def infer_running_head(text: str) -> str:
+    """First short heading line, skipping a bare page number."""
+    for ln in (text or "").splitlines()[:14]:
+        s = ln.strip()
+        letters = re.sub(r"[^A-Za-zÆŒæœÁÉÍÓÚáéíóú]", "", s)
+        if len(letters) < 6:
+            continue
+        if sum(1 for c in letters if c.isupper()) / len(letters) < 0.72:
+            continue
+        if re.fullmatch(r"[IVXLCDM.\s*]+", s, re.I):
+            continue
+        return s[:120]
+    lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip()]
+    return lines[0][:120] if lines else ""
+
+
+def _fix_colon_ae(text: str) -> str:
+    """The æ ligature is often read as ':e'. A real colon before 'et' is kept."""
+    known = lexicon()
+
+    def in_lex(word: str) -> bool:
+        # Reject scraps such as "aet", which is in the word list and would
+        # turn the conjunction ":et" into "æt".
+        folded = _fold_token(word)
+        return bool(known) and len(folded) >= 4 and folded in known
+
+    # æ read as "a" plus ":e" (la:etitia -> lætitia). Only when that word is known,
+    # so "Octava:et…" stays a colon before the conjunction.
+    def repl_a_colon(m: re.Match) -> str:
+        trial = m.group(1) + "æ" + m.group(2)
+        return trial if in_lex(trial) else m.group(0)
+
+    text = re.sub(
+        r"([A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ]*)a:e([A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ]*)",
+        repl_a_colon,
+        text,
+    )
+
+    # ultim:e, ætérn:e, hebdomad:e
+    text = re.sub(
+        r"(?<=[A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ]):e(?![A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ])",
+        "æ",
+        text,
+    )
+
+    def repl_inword(m: re.Match) -> str:
+        trial = m.group(0).replace(":e", "æ")
+        return trial if in_lex(trial) else m.group(0)
+
+    text = re.sub(r"[A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ]*:e[A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ]+", repl_inword, text)
+
+    def repl_lead(m: re.Match) -> str:
+        trial = "æ" + m.group(1)
+        return trial if in_lex(trial) else m.group(0)
+
+    text = re.sub(r":e([A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ]+)", repl_lead, text)
+    # Remaining ':et' is the conjunction, sometimes glued to the next word.
+    text = re.sub(r":et(?=[A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ])", ": et ", text)
+    text = re.sub(r":et(?![A-Za-zÀ-ÿæœÆŒáéíóúÁÉÍÓÚ])", ": et", text)
+    return text
 
 
 def _strip_page_furniture(text: str) -> str:
@@ -203,6 +309,12 @@ def latin_cleanup(text: str) -> str:
     text = re.sub(r"bencdict", "benedict", text)
     text = re.sub(r"qu[aeæ]?ssumus", "quæsumus", text)
     text = re.sub(r"quzesumus", "quæsumus", text)
+
+    # Antiphona is printed "Ana." The n is read as fi, ii, h, or ri.
+    text = re.sub(r"\b(?:Afia|Aiia|Aha|Aia|Aria)\b\.?", "Ana.", text)
+    text = re.sub(r"[oó]dize\b", "ódiæ", text)
+    text = re.sub(r"[OÓ]dize\b", "Ódiæ", text)
+    text = _fix_colon_ae(text)
 
     for rx, rep in _DROP_CAP:
         text = rx.sub(rep, text)
@@ -474,8 +586,8 @@ def assemble_volume_json(vol: int) -> None:
             {
                 "pdf_page": rec["pdf_page"],
                 "book_page": None,
-                "section": "unknown",
-                "running_head": (rec.get("text") or "").splitlines()[0][:120] if rec.get("text") else "",
+                "section": section_for(vol, rec["pdf_page"]),
+                "running_head": infer_running_head(rec.get("text") or ""),
                 "text": rec.get("text") or "",
                 "method": rec.get("method"),
                 "chars": rec.get("chars") or 0,
@@ -495,9 +607,13 @@ def assemble_volume_json(vol: int) -> None:
         "stats": json.loads((OUT / f"v{vol}_status.json").read_text()) if (OUT / f"v{vol}_status.json").exists() else {},
         "pages": pages,
     }
+    from collections import Counter
+
+    tally = Counter(p["section"] for p in pages)
+    out["stats"]["by_section"] = dict(tally)
     path = OUT / f"v{vol}.json"
     path.write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"wrote {path} ({path.stat().st_size // 1024} KB)", flush=True)
+    print(f"wrote {path} ({path.stat().st_size // 1024} KB) {dict(tally)}", flush=True)
 
 
 def postpass_volume(vol: int) -> None:

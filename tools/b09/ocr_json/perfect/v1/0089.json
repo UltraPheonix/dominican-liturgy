@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 89,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "DOMINICA AD.\n\nS1 rénuis, quis tribuet?\n[nduulge, quia potens es :\nTe corde rogáre mundo\nFac nos, precámur Dómine.\nERGO nuncaccépta nostrum,\nQui sacrásti jejunium :\nQuo mystice Paschália\nCapiámus sacraménta.\nSUMMA nobis hoc cónferat\nIn Deitáte Trinitas,\nIn qua gloriátur unus -\nPer cuncta secula Deus.\nAmen.\n\nDOMINICIS IN PASSIONE\nET IN RAMIS PALMARUM :\n\nlymnus.\n-TT)ANGE lingua gloriósi\nPrælium certáminis,\nEt super crucis trophaeum\nDic triámphum nóbilem,\nQuáliter Redémptor orbis\nImmolátus vícerit.\n\nD& paréntis protoplásti\nFraude Factor cóndolens,\nQuando poni noxiális\nMorsu in mortem córruit,\nIpse lignum tunc notávit\nDamna ligni ut sólveret.\n\nHoc opus nostre salutis\nOrdo depopóscerat, .\nMultifórmis proditóris\nArs ut artem fálleret,\n\nEt medélam ferret inde\nHostis unde læserat.\n\nQUANDO venit ergo sacri\nPlenitudo témporis,\n\nMissus est ab arce Patris\nNatus orbis Cónditor,\nAc de ventre virgináli\nCaro factus pródiit.\n\nVarr infans inter arcta\nCónditus praesépia :\nMembra pannis involuta\nVirgo mater álligat,\nEt manus, pedésque et crura\nStricta cingit fáscia.\nMATUTINUM. 3\n\nGLon1A et honor Deo\nUsquequáque altissimo,\nUna Patri, Filióque\nInclyto Paráclito,\n\nCui laus est et potéstas\nPer cetérna saecula.\nAmen.\n\nDOMINICA IN ALBIS\nET QUATUOR DOMINICIS\nPROXIME SEQUENTIBUS :\n\nHymnus.\n\nURORA lucis rutilat,\n\nCaelum láudibus intonat,\nMundus exsultans jubilat,\nGemens inférnus ululat :\n\nCuM Rex ille fortíssimus,\nMortis conífráctis viribus,\nPede conculcans tártara,\nSolvit a pcena míseros.\n\nILLE, qui clausus lápide\nCustoditur sub milite,\n'l'riumphans pompa nóbili\nVictor surgit de funere.\n\nSoLuTis jam gemitibus\nEt inférni doloribus,\n\nQuia surréxit Dóminus\nKespléndens clamat Angelus.\n\nTRISTES erant Apóstoli\nDe nece sui Dómini,\n\nQuem pcena mortis crudéli\n\nServi damnárant impii.\nQuuESUMUS, Auctor óm-\n\nnium,\n\nIn hoc Pascháli gáudio,\n\nAb omni mortis Ímpetu\n\nTuum defénde pópulun.\nGLORIA tibi Dómine,\n\nQui surrexisti a mórtuis,\n\nCum Patre, et sancto Spiritu\n\nIn sempitérna saecula.\n\nAmen.\n\n« Hoc signum gindicat flexionem in priori parte Versus.\nAsteriscus autem * indicat metrum seu pausam in medio\n\nVersus.",
+ "chars": 2103,
+ "word_count": 309,
+ "mean_conf": 88.17,
+ "weak_pct": 9.06,
+ "weak_words": [
+  [
+   63.1,
+   "AD."
+  ],
+  [
+   48.4,
+   "[nduülge,"
+  ],
+  [
+   60.1,
+   "precámur"
+  ],
+  [
+   26.8,
+   "jejünium"
+  ],
+  [
+   15.0,
+   "Paschália"
+  ],
+  [
+   43.8,
+   "Trinitas,"
+  ],
+  [
+   0.0,
+   "secula"
+  ],
+  [
+   0.2,
+   "lymnus."
+  ],
+  [
+   0.0,
+   "-TT)ANGE"
+  ],
+  [
+   32.7,
+   "Preelium"
+  ],
+  [
+   12.0,
+   "triámphum"
+  ],
+  [
+   59.3,
+   "notávit"
+  ],
+  [
+   28.3,
+   "nostre"
+  ],
+  [
+   49.0,
+   "Varr"
+  ],
+  [
+   63.7,
+   "crura"
+  ],
+  [
+   67.5,
+   "GLon1A"
+  ],
+  [
+   68.4,
+   "cetérna"
+  ],
+  [
+   51.2,
+   "URORA"
+  ],
+  [
+   49.4,
+   "Caelum"
+  ],
+  [
+   66.2,
+   "exsültans"
+  ],
+  [
+   58.3,
+   "conífráctis"
+  ],
+  [
+   0.0,
+   "doloribus,"
+  ],
+  [
+   58.8,
+   "Kespléndens"
+  ],
+  [
+   13.3,
+   "QuuESUMUS,"
+  ],
+  [
+   42.2,
+   "Auctor"
+  ],
+  [
+   67.8,
+   "Ímpetu"
+  ],
+  [
+   0.0,
+   "Spiritu"
+  ],
+  [
+   60.3,
+   "saecula."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.93
+}

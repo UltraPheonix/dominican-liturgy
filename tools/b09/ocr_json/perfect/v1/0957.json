@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 957,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "DIE XXX. JANU\n\nEADEM DIE XXIX. JANUARII.\nIN OCTAVA S. VINCENTII M.\n\nMEMORIA IN I. VESPERIS\nET LAUDIBUS.\n\nAd Memoriam in j. Vesperis\nAna. Sacram præséntis diéi\nsolemnitátem humili celebrémus devotióne : qua invíctus\nChristi Martyr Vincéntius, tyránno devícto, insignem victórie palmam cælo gaudens íntulit. Jae\n\ny. Glória et honóre coronásti\neum Dómine. R;. Et constituísti\neum super ópera mánuum tuárum. Oratio.\n\npEsrO Domine supplicaA tiónibus nostris : ut qui ex\niniquitáte nostra reos nos esse\ncognóscimus, beáti Vincéntii\nMártyris tui intercessióne liberémur. Per.\n\nAd Memoriam in Laudibus\nAna. Egrégius Dei Martyr\nVincéntius, diris tormentórum\nsupplíciis pro Christo alácriter\nsuperátis, ac felícis pugna\nagóne constánter expléto, tandem pretiósam resolutus in\nmortem caelo triumphans spíritum réddidit.\n\nV. Coróna àurea super caput\nejus. i. Expréssa signo sanctitatis,\n\nOratio Adésto Dómine., ut\nsupra.\n\nDIE XXX. JANUARII.\nS. MARTINæ\nVIRG. ET MART.\nSIMPLEX. Oratio.\nD*55 qui inter cétera po7 téntiie tuæ — mirácula,\nétiam in sexu frágili victóriam\n\nmartyrii contulísti : concéde\nDATty\n\npropitius ut qui beátae Martínæ Vírginis et Mártyris tuæ\nnatalítia cólimus, per ejus ad\nte exémpla gradiámur. Per.\nIn utrisque Vesperis et Laudibus Memoria de Octava die\nS.Raymundi de PennafortConfessoris Ordinis Praedicatorum\n(nisi transferenda fuerit) ut in-\nfra sub titulo Eadem die xxx.\nJanuarii.notatum est, pag. 872.\n\nIN I. NOCTURNO.\nPost Cineres, Lectiones Confitébor tibi. de Communi unius\nVirginis et Martyris, pag. 89*.\n\nIN II. NOCTURNO.\n\nLectio iv.\nARTINA Virgo Romána,\npatre consulári, illástri\ngénere nata, téneris adhuc\nannis orbáta paréntibus, christiánæ pietátis ardóre succénsa, divítias, quibus aflluébat,\nmira in páuperes liberalitáte\ndistribuit. Sub Alexándro prín-\ncipe, cum deos inánes cólere juberétur, immáne fácinus summa libertáte detestátur. Quaprópter iterum atque íterum\naffécta verbéribus, uncis, ungulis férreis, testárum fragmén-\ntis laceráta, acutissimis gládiis\nmembrátim concísa, ádipe fervénti peruncta, demum in\namphitheátro damnátur ad\nbéstias : a quibus illæsa divinitus evádens, in ardéntem\nrogum injécta, incólumis pari\n\nbenefício servátur.\n\nLectio v.\nE ejus tortóribus nonnulli\nmiráculi novitáte corrépti,\nDei aspiránte grátia, Christi\nfidem ampléxi, post cruciátus\ngloriósam martyrii palmam cápitis abscissióne promeruére.",
+ "chars": 2357,
+ "word_count": 361,
+ "mean_conf": 89.23,
+ "weak_pct": 6.65,
+ "weak_words": [
+  [
+   32.6,
+   "Ana."
+  ],
+  [
+   34.7,
+   "przeséntis"
+  ],
+  [
+   44.6,
+   "rie"
+  ],
+  [
+   34.5,
+   "Jae"
+  ],
+  [
+   68.9,
+   "R;."
+  ],
+  [
+   43.6,
+   "pEsrO"
+  ],
+  [
+   68.9,
+   "caelo"
+  ],
+  [
+   37.8,
+   "triumphans"
+  ],
+  [
+   53.0,
+   "spí-"
+  ],
+  [
+   51.3,
+   "àurea"
+  ],
+  [
+   51.7,
+   "i."
+  ],
+  [
+   7.7,
+   "MARTINZE"
+  ],
+  [
+   53.7,
+   "D*55"
+  ],
+  [
+   62.6,
+   "téntiie"
+  ],
+  [
+   41.6,
+   "tuze"
+  ],
+  [
+   41.6,
+   "—"
+  ],
+  [
+   2.4,
+   "DATty"
+  ],
+  [
+   39.8,
+   "nee"
+  ],
+  [
+   21.8,
+   "Praedicatorum"
+  ],
+  [
+   51.1,
+   "illástri"
+  ],
+  [
+   50.0,
+   "stiánze"
+  ],
+  [
+   22.0,
+   "|"
+  ],
+  [
+   22.0,
+   "cipe,"
+  ],
+  [
+   61.1,
+   "|membrátim"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

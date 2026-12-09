@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 396,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "310 DOMINICA II. POST C\n\nOratio.\nOmnipotens — sempitérne\nDeus, infirmitátem  no-\n\nstram propitius réspice; atque\nad protegéndum nos déxteram tuae majestátis exténde.\nPer.\n\nDOMINICA SECUNDA\nPOST OCTAVAM EPIPHANILZE.\n\nIN I. NOCTURNO.\n\nDe Epístola prima ad\nCorínthios.\n\nLectio j. Cap. 15.\nOTUM autem vobis fácio,\nfratres, Evangélium, quod\npradicávi vobis, quod et accepístis, in quo et statis, per\nquod et salvámini :qua ratióne\nprædicáverim vobis, si tenétis,\nnisi frustra credidistis. Trádidi enim vobis in primis quod\net accépi : quóniam Christus\nmórtuus est pro peccátis nostris secundum Scripturas : et\nquia sepultus est, et quia resurréxit tértia die secundum\nScripturas : et quia visus est\n\nCephæ, et post hoc undecim.\nEHE. ex Dominica przece-\n\ndenti.\nLectio ij.\n\nEINDE visus est plus quam\nquingéntis frátribussimul:\n\nex quibus multi manent usque\nadhuc, quidam autem dormiérunt : deinde visus est Jacóbo,\ndeínde Apóstolis ómnibus : novíssime autem ómnium tamquam abortivo, visus est et\nmihi. Ego enim sum mínimus\nApostolórum, qui non sum\ndignus vocári Apóstolus, quóniam persecutus sum Ecclésiam Dei, Grátia autem Dei\nOCTAVAM EPIPHANIZA.\n\nsum id quod sum, et £rátia\nejus in me vácua non fuit, seq\nabundántius illis ómnibus la.\nborávi : non ego autem «\ngrátia Dei dim i Gus\nLectio iij.\nS enim ego, sive illi :Sic\nprædicámus, et sic credidj.\nstis. Si autem Christus praedi.\ncátur quod resurréxit a mór.\ntuis, quómodo quidam dicunt\nin vobis, quóniam resurréctio\nmortuórum non est? Si autem\nresurréctio mortuórum non est:\nneque Christus resurréxit. Si\nautem Christus non resurréxit,\ninánis est ergo prædicátio nostra, inánis est et fides vestra :\ninvenimur autem et falsi testes\nDei : quóniam testimónium\ndiximus advérsus Deum quod\nsuscitáverit Christum, quem\nnon suscitávit, si mórtui non\nresurgunt.\n\nIN II. NOCTURNO.\nDe Epístola prima ad\nCorínthios.\n\nLectio iv. Cap. 15.\nAM si mórtul non resirgunt, neque Christus re-\n\nsurréxit. Quod si Christus non\nresurréxit, vana est fides ve\nstra, adhuc enim estis in peccátis vestris. Ergo et qui dor\nmiérunt in Christo, periérunt.\nSi in hac vita tantum in Chrt\nSto sperántes sumus, miserabilióres sumus ómnibus homtnibus. Nunc autem Christus\nresurréxit a mórtuis primiti&\ndormiéntium, quóniam quidem\nper hóminem mors, et per hóminem resurréctio mortuorum.\nLectio v.\n\nT sicut in Adam omnes mo-\n\nriuntur, ita et in Christo\nomnes vivificabuntur. Unus",
+ "chars": 2389,
+ "word_count": 389,
+ "mean_conf": 90.94,
+ "weak_pct": 5.4,
+ "weak_words": [
+  [
+   31.3,
+   "tuae"
+  ],
+  [
+   57.8,
+   "EPIPHANILZE."
+  ],
+  [
+   26.8,
+   "credidistis."
+  ],
+  [
+   63.2,
+   "dormié-"
+  ],
+  [
+   38.0,
+   "EPIPHANIZA."
+  ],
+  [
+   52.2,
+   "£rátia"
+  ],
+  [
+   57.9,
+   "ómnibus"
+  ],
+  [
+   47.1,
+   "dim"
+  ],
+  [
+   46.7,
+   "i"
+  ],
+  [
+   44.2,
+   "Gus"
+  ],
+  [
+   47.4,
+   "preedicámus,"
+  ],
+  [
+   15.2,
+   "credidj."
+  ],
+  [
+   68.8,
+   "Si"
+  ],
+  [
+   50.4,
+   "praedi."
+  ],
+  [
+   67.2,
+   "a"
+  ],
+  [
+   63.5,
+   "przedicátio"
+  ],
+  [
+   56.6,
+   "ve"
+  ],
+  [
+   53.1,
+   "Chrt"
+  ],
+  [
+   64.6,
+   "homt-"
+  ],
+  [
+   0.0,
+   "primiti&"
+  ],
+  [
+   62.1,
+   "hó-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

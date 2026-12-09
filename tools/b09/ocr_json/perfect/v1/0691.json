@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 691,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "IN COMMEMORATIONE\n\nEm.\n\"Dirgátur orátio mea sicut\nincénsum in conspéctu tuo : *\nelevátio mánuum meárum sacrifícium vespertinum.\nPone Dómine custódiam ori\nmeo ; * et óstium circumstánti lábiis meis.\n\nNon declínes cor meum in\nverba malitiæ, * ad excusándas excusatiónes in peccátis.\n\nCum hominibus operántibus\niniqiitàtem : * et non communicábo cum eléctis eórum.\n\nCorripiet me justus in misericórdia et increpábit me : *\nuleum autem peccatóris non\nimpinguet caput meum.\n\nQuóniam adhuc et orátio mea\n\nin beneplácitis eórum : * absérpti sunt juncti petrae judices eórum.\n\nAudient verba mea quóniam\npotuérunt : * sicut crassitudo\nterre erupta est super terram.\n\nDissipáta sunt ossa nostra\nsecus inférnum : $ quia ad te\nDémine, Dómine óculi mei : *\nin te sperávi, non áuferas ánimam meam.\n\nCustódi me a láqueo, quem\nstatuérunt mihi: * et a scán-\n\ndatis operántium iniquitátem.\n\nCadent in retiáculo ejus peccatóres : * singuláriter sum\ntgo donec tránseam.\n\nPsalmus 141.\n\nOCE mea ad Dóminum cla-\n. mávi : * voce mea ad Dàminum deprecátus sum :\nEffundo in conspéctu ejus\neratiónem meam, * et tribulaliónem meam ante ipsum pronuntio.\nIn deficiéndo ex me spíritum\nmeum, * et tu cognovisti sé-\n\nmitas meas,\nE M\n\nIn via hac, qua ambulábam, *\nabscondérunt láqueum mihi.\n\nConsiderábam ad déxteram,\net vidébam : * et non erat qui\ncognósceret me.\n\nPériit fuga a. me, * et non est\nqui requirat ánimam meam.\n\nClamávi ad te Dómine, *\ndixi : Tu es spes mea, pórtio\nmea in terra vivéntium.\n\nInténde ad deprecatiónem\nmeam : * quia humiliátus sum\nnimis.\n\nLibera me a persequéntibus\nme : * quia confortáti sunt super me.\n\nEduc de custódia ánimam\nmeam ad confiténdum nómini\ntuo: * me exspéctant justi,\ndonec retríbuas mihi.\n\nAna. Fui flagellátus tota die:\net castigátio mea in matutinis.\n\nCapitulum. Philipp. 2.\n\nRATRES, Hoc enim sentite\n\nin vobis, quod et in Christo\nJesu : qui cum in forma Dei\nesset, non rapínam arbitrátus\nest esse se æquálem Deo : sed\nsemetipsum exinanivit formam\nservi accipiens, in similitudinem hóminum factus, et hàbitu invéntus ut homo. Humiliávit semetípsum factus obédiens usque ad mortem, mortem autem crucis.\n\nHymnus.\n\nJERENTES óÓculi spárgite\nM lácrimas, .\nEt luctu résonent intima cor-\n\ndium : : .\nHlátas réfero Numini ab imiis\n\nPeenas et fera vulnera.\n\nAcciNCTA heu! gládiis turba\nsatéllitum",
+ "chars": 2299,
+ "word_count": 411,
+ "mean_conf": 88.97,
+ "weak_pct": 8.76,
+ "weak_words": [
+  [
+   21.3,
+   "Em."
+  ],
+  [
+   30.5,
+   "\"Dirgátur"
+  ],
+  [
+   62.2,
+   "elevátio"
+  ],
+  [
+   54.3,
+   "vespertinum."
+  ],
+  [
+   66.0,
+   "ti"
+  ],
+  [
+   35.9,
+   "iniqiitàtem"
+  ],
+  [
+   69.7,
+   "üleum"
+  ],
+  [
+   68.0,
+   "|"
+  ],
+  [
+   61.1,
+   "sérpti"
+  ],
+  [
+   57.7,
+   "terre"
+  ],
+  [
+   41.5,
+   "Dissipáta"
+  ],
+  [
+   66.2,
+   "mihi:"
+  ],
+  [
+   43.4,
+   "mea"
+  ],
+  [
+   57.1,
+   "eratiónem"
+  ],
+  [
+   52.0,
+   "meum,"
+  ],
+  [
+   52.6,
+   "E"
+  ],
+  [
+   42.2,
+   "M"
+  ],
+  [
+   37.9,
+   "605"
+  ],
+  [
+   47.5,
+   "a."
+  ],
+  [
+   26.3,
+   "me,"
+  ],
+  [
+   26.3,
+   "*"
+  ],
+  [
+   36.2,
+   "requirat"
+  ],
+  [
+   57.7,
+   "flagellátus"
+  ],
+  [
+   62.9,
+   "in"
+  ],
+  [
+   62.9,
+   "matuti-"
+  ],
+  [
+   28.8,
+   "zequálem"
+  ],
+  [
+   63.7,
+   "hà-"
+  ],
+  [
+   45.3,
+   "obé-"
+  ],
+  [
+   45.3,
+   "mortem,"
+  ],
+  [
+   56.8,
+   "óÓculi"
+  ],
+  [
+   59.4,
+   "lácrimas,"
+  ],
+  [
+   52.4,
+   "."
+  ],
+  [
+   55.0,
+   "cor-"
+  ],
+  [
+   32.6,
+   "."
+  ],
+  [
+   59.0,
+   "Hlátas"
+  ],
+  [
+   53.3,
+   "Peenas"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

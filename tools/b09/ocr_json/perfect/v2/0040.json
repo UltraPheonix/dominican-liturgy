@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 40,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "xxxviij.\nRUBRICAZE *\n\nTAM DE TEMPORE QU:\nRITUM B\n\nFF. SAC. ORD. P\n\n& I.\nDe modo dicendi Officium\nde Tempore.\n\nPE totum annum Officium tam\ndiei, quam noctis est de Tem--\npore celebrandum, exceptis festis,\net Octavis Sanctorum, que in Calendario notantur : et certis Feriis,\n\nuibus de SS. Sacramento, de D.\n\n\"'irgine, de Sanctis Ordinis, aut\naliis agendum praescribitur, vel per-\nmittitur.\n\n2. Modus autem, et ordo dicendi.\nhujusmodi Officium de Tempore,\nper totum annum servetur, prout in\nDominica prima post Octavam Epiphanim, et per ejus Hebdomadam\ndisponitur. Dus igitur suis propriis\nlocis non sunt adnotata, in praefata\nDominica, et infra ejus Hebdomadam requirantur.\n\n3. Quando vero de \"Tempore est\ncelebrandum, in omnibus Dominicis, extra tempus Paschale, dicendz sunt novem Lectiones in Matutinis. In profestis autem, seu ferialibus diebus per totum annum (præterquam in triduo ante Pascha, et\nin die Animarum) tres tantum dicantur.\n\nS II.\nDe tempore Paschali.\n\n\"qus Paschale vocatur a Missa Sabbati Sancti in Vigilia,\nPaschæ, usque ad primas Vesperas\nTrinitatis exclusive. Et tunc sive\nfiat de Tempore, sive de Sanctis,\ndicendi sunt tantum tres Psalmi,\nsinguli cum GLORIA PATRI. et tres\nLectiones ad Matutinum : in fine\nInvitatorii, et omnium Antiphonarum, Versiculorum, et Responsoriorum, additur ALLELUIA, et in\n3ENERALES\n\nAM DE SANCTIS JUXTA\nREVIARII\n\nRæDICATORUM.\n\nResponsoriis Horarum duplex ALLELUIA apponitur. Reliqua suis\nlocis notata sunt.\n\n$ III.\nDe die Dominica\ncelebranda.\n\nIES Dominica festis Duplicibus\nzquipolleat; et ita per totum\nannum cum solemnitate festi Duplicis ab omnibus celebretur : ita tamen, ut dicta solemnitas a Matutinis tantummodo incipiat. Officium\nautem de Dominica, propter nullum\nfestum Duplici minus, et propter\nquascumque Octavas non Solemnes\nin ea occurrentes, non dimittatur.\nExceptis Octavis S. Stephani, S.\nJoannis Evangelistæ,, SS. Innocentium, et Epiphaniæ. Exceptis ctiam\naliis diebus octavis Simplicibus, et\nfestis Simplicibus, cum occurrerint\nin Dominica infra Octavas Solemnes, juxta inferius dicenda S XXI.\nnum. 7. et S XXII. num. 8.\n\n2. Hujusmodi autem dies Octava,\net festa Simplicia, quæ in Dominica\ncelebrantur, debent similiter cum\nsolemnitate Dominice celebrari,\nnempe cum solemnitate festi Duplicis a Matutinis; et in concomitantia\ncu: festo contingente in Feria secunda, debet observari quemadmo-\n\n! dum si de Dominica Officium ficret.\n\n3. Quæcumque festa, etiam. Du-\n\nlicia, et majora, tam in Dominicis\nDiebus Adventus, quam in Domirnicis a Septuagesima usque ad Dominicam in Albis occurrerint, 1mpedita censeantur, et in sequentem\ndiem (non vero in Sabbato pracedenti, ut antiquitus fiebat) sunt\ntransferenda; aut in alterum proxi\nmiorem subsequentem non occupa-\n\n^s S—Á",
+ "chars": 2736,
+ "word_count": 434,
+ "mean_conf": 90.71,
+ "weak_pct": 7.37,
+ "weak_words": [
+  [
+   60.4,
+   "RUBRICAZE"
+  ],
+  [
+   59.9,
+   "QU:"
+  ],
+  [
+   66.9,
+   "&"
+  ],
+  [
+   39.7,
+   "Tem--"
+  ],
+  [
+   62.3,
+   "et"
+  ],
+  [
+   2.7,
+   "\"'irgine,"
+  ],
+  [
+   48.5,
+   "praescribitur,"
+  ],
+  [
+   39.7,
+   "|"
+  ],
+  [
+   60.7,
+   "dicendi."
+  ],
+  [
+   63.2,
+   "Tempore,"
+  ],
+  [
+   52.9,
+   "phanim,"
+  ],
+  [
+   54.5,
+   "Dus"
+  ],
+  [
+   63.4,
+   "\"Tempore"
+  ],
+  [
+   35.4,
+   "libus"
+  ],
+  [
+   65.1,
+   "II."
+  ],
+  [
+   0.0,
+   "\"qus"
+  ],
+  [
+   0.0,
+   "ALLELUIA,"
+  ],
+  [
+   13.3,
+   "RZEDICATORUM."
+  ],
+  [
+   63.2,
+   "$"
+  ],
+  [
+   65.0,
+   "Epiphaniz."
+  ],
+  [
+   46.8,
+   "quz"
+  ],
+  [
+   16.4,
+   "Dominice"
+  ],
+  [
+   54.6,
+   "cu:"
+  ],
+  [
+   36.9,
+   "se-"
+  ],
+  [
+   25.1,
+   "!"
+  ],
+  [
+   65.1,
+   "Quzcumque"
+  ],
+  [
+   17.0,
+   "Diebus"
+  ],
+  [
+   43.9,
+   "Domir-"
+  ],
+  [
+   46.8,
+   "prace-"
+  ],
+  [
+   0.0,
+   "proxi"
+  ],
+  [
+   0.0,
+   "^s"
+  ],
+  [
+   0.0,
+   "S—Á"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.71
+}

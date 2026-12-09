@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 178,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "92 FERIA QUINTA\n\nNotam fecísti in pópulis virtutem tuam : * redemísti in\nbráchio tuo pópulum tuum,\nfilios Jacob, et Joseph.\n\nVidérunt te aqua Deus, *\nvidérunt te aquæ : *et timuérunt, et turbátæ sunt abyssi.\n\nMultitudo sónitus aquárum: *\nvocem dedérunt nubes.\n\nEtenim sagittae tuce tránseunt : * vox tonítrui tui in\nrota.\n\nIlluxérunt coruscatiónes tuæ\norbi terræ : * commóta est et\ncontrémuit terra.\n\nIn mari via tua, et sémitae\ntue in aquis multis : * et vestigia tua non cognoscéntur.\n\nDeduxísti sicut oves pópulum\ntuum, * in manu Móysi et\nAaron.\n\nPsalmus 77.\n\nTTENDITE pópule meus leA sem meam : * inclináte\naurem vestram in verba oris\nmei.\n\nApériam in  parábolis os\nmeum : * loquar propositiónes\nab initio.\n\nQuanta audivimus et cognóvimus ea : * et patres nostri\nnarravérunt nobis.\n\nNon sunt occultáta a filiis\neórum, * in generatióne áltera.\n\nNarrántes laudes Dómini, et\nvirtutes ejus, * et mirabilia\nejus que fecit.\n\nEt suscitávit testimónium in\nJacob : * et legem pósuit in\n[srael.\n\nQuanta mandávit pátribus\nnostris nota fácere ea filiis\nsuis : * ut cognóscat generátio\náltera.\n\nFílii qui nascéntur, et exsurgent, * et narrábunt filiis suis,\n\nUt ponant in Deo spem\nAD MATUTINUM.\n\n7 ——\nsuam, $ et non obliviscántur\noperum Dei : * et mandáta\nejus exquírant :\n\nNe fiant sicut patres eórum :*\ngenerátio prava et exásperans,\n\nGenerátio, quæ non diréxit\ncor suum : * et non est crédi.\ntus cum Deo spiíritus ejus,\n\nFilii Ephrem intendéntes et\nmitténtes arcum : * convérsi\nsunt in die belli.\n\nNon custodiérunt testaméntum Dei : * et in lege ejus no.\nluérunt ambulàáre.\n\nEt obliti sunt benefactórum\nejus, * et mirabilium ejus qua\nosténdit eis,\n\nCoram pátribus eórum fecit\nmirabilia in terra ægypti, *in\ncampo Táneos.\n\nInterrupit mare, et perduxit\neos : * et státuit aquas quasi\nin utre.\n\nEt deduxit eos in nube di£i :*\net tota nocte in illuminatióne\nignis.\n\nInterrupit petram in erémo:*\net adaquávit eos velut in abysso multa.\n\nEt eduxit aquam de petra :*\net deduxit tamquam flumina\naquas.\n\nEt apposuérunt adhuc peccáre ei : * in iram excitavérunt\nExcélsum in inaquóso.\n\nEt tentavérunt Deum in córdibus suis : * ut péterent escas\nanimábus suis.\n\nEt male locuti sunt de Dco:*\ndixérunt : Numquid póterit\nDeus paráre mensam in desérto?\n\nQuóniam percussit petram,\net fluxérunt aque, * et torréntes inundavérunt. .\n\nNumquid et panem póteril\ndare, * aut paráre mensam\npópulo suo?\n\nM",
+ "chars": 2374,
+ "word_count": 417,
+ "mean_conf": 89.8,
+ "weak_pct": 6.0,
+ "weak_words": [
+  [
+   4.7,
+   "filios"
+  ],
+  [
+   64.5,
+   "aquz"
+  ],
+  [
+   9.1,
+   "turbátee"
+  ],
+  [
+   50.0,
+   "tuce"
+  ],
+  [
+   54.0,
+   "tonítrui"
+  ],
+  [
+   27.4,
+   "terree"
+  ],
+  [
+   60.1,
+   "tue"
+  ],
+  [
+   64.5,
+   "Deduxísti"
+  ],
+  [
+   56.5,
+   "sem"
+  ],
+  [
+   44.1,
+   "MATUTINUM."
+  ],
+  [
+   59.5,
+   "7"
+  ],
+  [
+   48.7,
+   "——"
+  ],
+  [
+   60.1,
+   "$"
+  ],
+  [
+   2.9,
+   "eórum"
+  ],
+  [
+   2.9,
+   ":*"
+  ],
+  [
+   49.7,
+   "spiíritus"
+  ],
+  [
+   59.7,
+   "testamén-"
+  ],
+  [
+   65.6,
+   "mirabilium"
+  ],
+  [
+   36.9,
+   "mirabilia"
+  ],
+  [
+   58.1,
+   "di£i"
+  ],
+  [
+   26.9,
+   "abys-"
+  ],
+  [
+   0.9,
+   "aque,"
+  ],
+  [
+   41.2,
+   "póteril"
+  ],
+  [
+   53.2,
+   "mensam"
+  ],
+  [
+   7.1,
+   "M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

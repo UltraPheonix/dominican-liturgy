@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 160,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "74 FERIA QUARTA\n\nQuóniam Deus dissipávit ossa eórum qui homínibus placent : * confusi sunt, quóniam\nDeus sprevit eos.\n\nQuis dabit ex Sion salutáre\nIsrael? * cum convérterit Deus\ncaptivitátem plebis suae, exsultabit Tacob, et lætábitur Israel.\n\nPsalmus 54.\n\nXAUDI Deus oratiónem\n\nmeam, £ et ne despéxeris\ndeprecatiónem meam ; * inténde mihi, et exáudi me.\n\nContristátus sum in exercitatióne mea : * et conturbátus\nsum a voce inimici, et a tribulatióne peccatóris.\n\nQuóniam declinavéruntin me\niniquitátes : * et in ira molésti\nerant mihi.\n\nCor meum conturbátum est in\nme : * et formido mortis cécidit\nsuper me.\n\nTimor et tremor venérunt super me : * et contexérunt me\nténebrae :\n\nEt dixi : * Quis dabit mihi\npennas sicut columbæ, * et\nvolábo, et requiéscam?\n\nEcce elongávi fugiens : * et\nmansi in solitudine.\n\nExspectábam cum, qui sal-\n\nvum me fecit * a pusillanimitáte spíritus, et tempestáte.\n, Precipita Dómine, dívide\nlinguas eórum :* quóniam vidi\niniquitátem, et contradictiónem in civitáte.\n\nDie ac nocte circumdabit eam\nsuper muros ejus iniquitas : *\net labor in médio ejus, et injustitia.\n\nEt non defécit de plateis\nejus * usura, et dolus.\n\nQuóniam si inimicus meus\nmaledixísset mihi, * sustinuís-\n\nsem utique.\nAD MATUTINUM.\n\n——— —.\n\nEt si is, qui óderat me, super\nme magna locutus fuisset : *\nabscondissem me fórsitan ap\neo.\n\nTu vero homo unánimis, *\n\ndux meus, et notus meus:\n\nQui simul mecum dulces ca.\npiébas cibos : * in domo Dei\nambulávimus cum consénsu.\n\nVéniat mors super illos : * e\ndescéndant in inférnum vivéntes :\n\nQuóniam nequitiæ in habitáculis eórum : * in médio\neórum.\n\nEgo autem ad Deum clamávi : * et Dóminus salvábit me.\n\nVéspere, et mane, et merídie\nnarrábo et annuntiábo : * et\nexáudiet vocem meam.\n\nRédimet in pace ánimam\nmeam ab his, qui appropínquant mihi : * quóniam inter\nmultos erant mecum.\n\nExáudiet Deus, et humiliábit\nillos, * qui est ante sæcula.\n\nNon enim est illis commutátio, * et non timuérunt Deum:*\nexténdit manum suam in retribuéndo.\n\nContaminavérunt testaméntum ejus, * divísi sunt ab ira\nvultus ejus : * et appropinquávit cor illius. :\n\nMollíti sunt sermónes ejus\nsuper óleum : * et ipsi sunt\njácula.\n\nJacta super Dóminum curam\ntuam, Z et ipse te enutriet : *\nnon dabit in ætérnum fluctuatiónem justo.\n\nTu vero Deus deduces eos, *\nin puteum intéritus.\n\nViri sánguinum, et dolósi non\ndimidiábunt dies suos : * ego\nautem sperábo in te Dómine.\n\nAna. Avértit Dóminus captivitátem plebis suae.",
+ "chars": 2434,
+ "word_count": 436,
+ "mean_conf": 90.94,
+ "weak_pct": 5.73,
+ "weak_words": [
+  [
+   62.6,
+   "dissipávit"
+  ],
+  [
+   42.7,
+   "suae,"
+  ],
+  [
+   61.0,
+   "tabit"
+  ],
+  [
+   17.3,
+   "Deus"
+  ],
+  [
+   66.1,
+   ":"
+  ],
+  [
+   66.1,
+   "*"
+  ],
+  [
+   57.6,
+   "colümbze,"
+  ],
+  [
+   53.5,
+   ","
+  ],
+  [
+   67.5,
+   ":*"
+  ],
+  [
+   37.5,
+   "iniquitas"
+  ],
+  [
+   47.6,
+   "stitia."
+  ],
+  [
+   5.1,
+   "plateis"
+  ],
+  [
+   56.1,
+   "inimicus"
+  ],
+  [
+   45.7,
+   "———"
+  ],
+  [
+   59.9,
+   "—."
+  ],
+  [
+   39.0,
+   "————"
+  ],
+  [
+   22.4,
+   "fuisset"
+  ],
+  [
+   59.5,
+   ":"
+  ],
+  [
+   58.3,
+   ":"
+  ],
+  [
+   58.3,
+   "*"
+  ],
+  [
+   62.9,
+   "nequitize"
+  ],
+  [
+   46.5,
+   "Exáudiet"
+  ],
+  [
+   46.7,
+   "€"
+  ],
+  [
+   54.1,
+   ":"
+  ],
+  [
+   33.4,
+   "Z"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

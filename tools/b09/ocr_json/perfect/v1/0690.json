@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 690,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "604 FERIA III. POST I\n\nAD II. VESPERAS.\nPsalmus 115.\nCin DI, propter quod locu-\n\ntus sum : * ego autem humiliátus sum nimis.\n\nEgo dixi in excéssu meo : *\nOmnis homo mendax.\n\nQuid retribuam Dómino, *\npro ómhuibus, quæ retribuit\nmihi?\n\nCálicem salutáris accipiam: *\net nomen Dómini invocábo.\n\nVota mea Dómino reddam\ncoram omni pópulo ejus: *\npretiósa in conspéctu Dómini\nmors Sanctórum ejus :\n\nO Dómine quia ego servus\ntuus : * ego servus tuus, et fílius ancillæ tuæ.\n\nDirupisti vincula mca : * tibi\nsacrificábo hóstiam laudis, et\nnomen Dómini invocábo.\n\nVota mea Dómino reddam\nin conspéctu omnis pópuli\nejus : * in átriis domus Dómini, in médio tui Jerusalem.\n\nPsalmus 119.\n\nAP Dóminum cum tribulárer clamávi : * et exaudivit me,\n\nDómine libera ánimam meam\na lábiis iniquis, * et a lingua\ndolósa.\n\nQuid detur tibi, aut quid apponátur tibi * ad linguam dolósam ?\n\nSagíttæ poténtis acutæ, *\ncum carbónibus desolatóriis,\n\nHeu mihi, quia incolátus\nmeus prolongátus est : * habitávi cum habitántibus Cedar :\nmultum  íncola fuit ánima\nmea,\n\nCum his, qui odérunt pacem,\neram pacificus :* cum loquébar\nillis, impugnábant me gratis.\nDOM. SEXAGESIM.E,\n\nPsalmus r39.\nRIPE me Dómine ab hómine\n\nE malo : * a viro iníquo éripe\nme.\n\nQui cogitavérunt iniquitátes\nin corde : * tota die constitué.\nbant prcelia.\n\nAcuérunt linguas suas sicut\nserpéntis : * venénum áspidum\nsub lábiis eórum.\n\nCustódi me Dómine de manu\npeccatóris : * et ab homínibus\niniquis éripe me.\n\nQui cogitavérunt supplantáre\ngressus meos : * abscondérunt\nsupérbi láqueum mihi :\n\nEt funes extendérunt in là-\nqueum: * juxta iter scándalum posuérunt mihi.\n\nDixi Dómino : Deus meus es\ntu : * exáudi Dómine vocem\ndeprecatiónis meæ.\n\nDómine, Dómine virtus salutis mez : * obumbrásti super\ncaput meum: in die belli :\n\nNe tradas me Dómine a desidério meo peccatóri : * cogitavérunt contra me, ne derelinquas me,ne forte exalténtur.\n\nCaput circuitus eórum :*labor\nlabiórum ipsórum opériet eos.\n\nCadent super cos carbónes, *\nin ignem dejícies eos : * in misériis non subsistent.\n\nVir linguósus non dirigétur\nin terra : * virum injustum\nmala cápient in intéritu.\n\nCognóvi quia fáciet Dóminus\njudicium ínopis : * et vindíctam páuperum.\n\nVerumtamem justi confitebuntur nómini tuo : * et habitábunt recti cum vultu tuo.\n\nPsalmus 140.\nDomine clamávi ad te, ex-\náudi me :* inténde vocl\nméæ, cum clamávero ad te.",
+ "chars": 2346,
+ "word_count": 419,
+ "mean_conf": 89.26,
+ "weak_pct": 7.64,
+ "weak_words": [
+  [
+   68.8,
+   "115."
+  ],
+  [
+   42.0,
+   "Cin"
+  ],
+  [
+   47.8,
+   "DI,"
+  ],
+  [
+   63.8,
+   "meo"
+  ],
+  [
+   0.0,
+   "ómhüibus,"
+  ],
+  [
+   63.4,
+   "quae"
+  ],
+  [
+   69.9,
+   "mihi?"
+  ],
+  [
+   67.7,
+   "AP"
+  ],
+  [
+   65.0,
+   "dolósa."
+  ],
+  [
+   43.8,
+   "ponátur"
+  ],
+  [
+   60.0,
+   "Sagíttze"
+  ],
+  [
+   69.8,
+   "acütze,"
+  ],
+  [
+   22.2,
+   "carbónibus"
+  ],
+  [
+   52.7,
+   " íncola"
+  ],
+  [
+   55.7,
+   "fuit"
+  ],
+  [
+   62.3,
+   "Cum"
+  ],
+  [
+   40.0,
+   "pacificus"
+  ],
+  [
+   39.6,
+   "SEXAGESIM.E,"
+  ],
+  [
+   67.3,
+   "homínibus"
+  ],
+  [
+   58.9,
+   "mihi."
+  ],
+  [
+   41.6,
+   "salü-"
+  ],
+  [
+   70.0,
+   ":"
+  ],
+  [
+   14.9,
+   "eórum"
+  ],
+  [
+   14.9,
+   ":*labor"
+  ],
+  [
+   60.4,
+   "*"
+  ],
+  [
+   37.4,
+   "subsistent."
+  ],
+  [
+   39.9,
+   "intéritu."
+  ],
+  [
+   48.4,
+   "140."
+  ],
+  [
+   42.6,
+   "ex-"
+  ],
+  [
+   57.6,
+   ":*"
+  ],
+  [
+   66.2,
+   "vocl"
+  ],
+  [
+   50.3,
+   "méze,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

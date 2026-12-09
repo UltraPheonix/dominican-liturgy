@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 600,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 201.0,
+ "text": "514 DOMINICA 1. POST\n\nLectio iij.\n\nT cum aperuisset librum,\nE quàtuor animália, et viginti quátuor senióres cecidérunt coram Agno, habéntes\nsinguli cítharas, et phíalas áureas plenas odoramentórum,\nquæ sunt oratiónes sanctórum :\net cantábant cánticum novum,\ndiccutes : Dignus es Dómine\naccipere librum, et aperíre signácula ejus : quóniam occisus es, et redemisti nos Deo in\nsánguine tuo\n\nAD VESPERAS.\n\nPsalmus Benedictus Dómi--\nnus Deus meus, cum ceteris,\nut in Sabbatis per annum,\npag. 141.\n\nSuper Psalmos sola Ana. AIleluia, alleluia, alleluia.\n\nCapitulum Christus resurgens. et Hymnus ÀÁd cenam\nAgni próvidi, pag. 128. et\npag. 129.\n\nY.Mane nobiscum Dómine,\nalleluia. Ej. Quóniam advesperáscit, alleluia.\n\nAd Magnificat Ana. Hzc\nautem scripta sunt, ut credátis quia Jesus est Christus Filus Dei : et ut credéntes vitam\nhabeátis in nómine ipsíus, aileluia.\n\nOratio.\n\nD qui in Filii tui humilitáte jacéntem mundum\nerexisti, fidélibus tuis perpétuam concéde Letitiam : ut\nquos perpétuae mórtis eripuisti cásibus, gáudiis fácias pérfrui sempitérnis. Per eumdem,\n\nFit Memoria de Cruce ut in\nPsalterio, pag. 129.\nOCTAYAM PASCH \"IN\n— m ÓÁ—ÁR!\n\nDOMINICA I.\nPOST OCTAVAM PASCI,\n\nAD MATUTINUM.\nInvitatorium,  Alleluia, Sur.\nréxit Dóminus vere : * Venite\nadorémus, alleluia,\nHymnus.\nURORA lucis rutilat,\nCaelum láudibus íntonat,\nMundus exsultans juubilat,\nGemens inférnus ululat :\n\nCun Rex ille fortissimus,\nMortis confráctis viribus,\nPede conculcans tártara,\nSolvit a pcena míseros.\n\nItLE, qui clausus lápide\nCustoditur sub milite,\nTriuimphans pompa nóbili\nVictor surgit de funere.\n\nSoLuTIs jam gemitibus\nEt inférni dolóribus,\n\nQuia surréxit Dóminus\nRespléndens clamat Angelus.\n'l'A15TES erant Apóstoli\n\nDe nece sui Dómini,\n\nQuem pcena mortis crudeli\n\nServi damnàrant impii.\nQuASUMUS, Auctor ónr\n\nnium,\n\nIn hoc Pascháli gáudio,\n\nAb omni mortis impetu\n\nTuum defénde pópulum.\n\nGLoR1A tibi Dómine,\n\nQui surrexísti a mórtuis,\nCum Patre, et sancto Spiritu\nIn sempitérna saecula. Amen.\nIN NOCTURNO.\nPsalmus r. J\nDYEATUS vir, qui non ábiit In\nconsilio impiórum, 9 et in\nvia peccatórum non stetit, * el\nin cáthedra pestiléntiae non\nsedit : \"\nSed in lege Dómini voluntas\nejus, * et in lege ejus meditabitur die ac nocte.\nlc a",
+ "chars": 2209,
+ "word_count": 356,
+ "mean_conf": 84.42,
+ "weak_pct": 16.57,
+ "weak_words": [
+  [
+   44.6,
+   "aperuisset"
+  ],
+  [
+   45.7,
+   "quae"
+  ],
+  [
+   13.0,
+   "diccutes"
+  ],
+  [
+   40.6,
+   "si-"
+  ],
+  [
+   42.3,
+   "occi-"
+  ],
+  [
+   63.2,
+   "es,"
+  ],
+  [
+   66.7,
+   "redemisti"
+  ],
+  [
+   66.0,
+   "Benedictus"
+  ],
+  [
+   52.3,
+   "Dómi--"
+  ],
+  [
+   66.6,
+   "ceteris,"
+  ],
+  [
+   44.2,
+   "lelüia,"
+  ],
+  [
+   24.0,
+   "alleluia,"
+  ],
+  [
+   44.1,
+   "alleluia."
+  ],
+  [
+   46.2,
+   "resür-"
+  ],
+  [
+   61.9,
+   "ÀÁd"
+  ],
+  [
+   68.4,
+   "alleluia."
+  ],
+  [
+   59.8,
+   "Hzc"
+  ],
+  [
+   64.9,
+   "lus"
+  ],
+  [
+   60.3,
+   "lelüia."
+  ],
+  [
+   51.5,
+   "Letitiam"
+  ],
+  [
+   56.4,
+   "perpétuae"
+  ],
+  [
+   41.9,
+   "frui"
+  ],
+  [
+   42.8,
+   "eum-"
+  ],
+  [
+   40.4,
+   "\"IN"
+  ],
+  [
+   0.0,
+   "m"
+  ],
+  [
+   0.0,
+   "ÓÁ—ÁR!"
+  ],
+  [
+   0.0,
+   "PASCI,"
+  ],
+  [
+   66.5,
+   "Invitatorium,"
+  ],
+  [
+   28.8,
+   " Allelüia,"
+  ],
+  [
+   30.4,
+   "Venite"
+  ],
+  [
+   30.1,
+   "alleluia,"
+  ],
+  [
+   65.2,
+   "juübilat,"
+  ],
+  [
+   44.9,
+   "ululat"
+  ],
+  [
+   51.6,
+   "viribus,"
+  ],
+  [
+   52.2,
+   "míseros."
+  ],
+  [
+   68.0,
+   "ItLE,"
+  ],
+  [
+   4.2,
+   "Triüimphans"
+  ],
+  [
+   68.0,
+   "SoLuTIs"
+  ],
+  [
+   37.1,
+   "gemitibus"
+  ],
+  [
+   0.0,
+   "'l'A15TES"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.05
+}

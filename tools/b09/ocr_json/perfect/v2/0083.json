@@ -1,0 +1,96 @@
+{
+ "volume": 2,
+ "pdf_page": 83,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "PSALTERI\n\nDOMINICIS DIEBUS\nAD MATUTINUM.\n\nOratio Dominica.\nPater noster, qui es in caelis, sanctificétur nomen\ntuum. Advéniat regnum tuum.\n\nFiat voluntas tua, sicut in caelo\net in terra. Panem nostrum\nquotidiánum da nobis hódic.\ntt dimitte nobis débita nostra;\nsicut et nos dimittimus debitóribus nostris. Et ne nos inducas in tentatiónem. Sed\nlibera nos a malo. Anien.\n\nSymbolum Apostolorum.\nREDO in Deum Patrem\n\nC omnipoténtem, — Crcatórem celi et terrae, Et in Jesum Christum Filium ejus\nunicum, Dóminum nostrum,\nQui concéptus est de Spíritu\nsancto, natus ex María Viírgine, Passus sub Póntio Piláto, crucifíxus, mórtuus et scpultus; Descéndit ad ínferos,\ntértia die resurréxit a mórtuis : Ascéndit ad cælos, sedet\nad déxteram Dei Patris omnipoténtis : Inde venturus est\njudicáre vivos et  mórtuos.\nCredo in Spíritum sanctum,\nSanctam Ecclésiam  cathólicam, sanctórum communióncm, Remissiónem peccatórum, Carnis resurrectiónem,\nVitam aetérnam. Amen.\n\nY. Dómine làábia mea apéries. Ej. Et os meum annuntiábit laudem tuam.\n\nY.Deus in adjutórium meum\ninténde. E. Dómine ad adjuvándum me festína: Glória\n\nPRAED.-— I\nUM DAVID.\n\nPatri, et Filio, et Spirítui sancto. Sicut erat in princípio, et\nnunc, et semper, et in sæcula\nsæculórum. Amen. Alleluia.\n\n* A Septuagesima vero usque ad Feriam quintam in\nCena Domini exclusive, omisso Alleluia. dicitur : Laus tibi\nDómine, Rex cetérnze glóriæ.\n\nDOMINICIS AB OCTAVA\nEPIPHANI/E AD SEPTUAGES.\nET AB OCTAVA TRINITATIS\n\nAD ADVENTUM ;\nInvitatorium.\n\nENITE, exsultémus Dómino : * Jubilémus Deo salutári nostro.\nQuo dicto sequitur\n\nY. Praeoccupémus fáciem\nejus in confessióne, et in psalmis jubilémus ci.\n\nDeinde repetitur : Veníte,\nexsultémus Dómino : Jubilémus Dco salutári nostro.\n\nY. Quóniam Deus magnus\nDóminus, et Rex magnus super omnes deos : quóniam\nnon repéllet Dóminus plebem\nsuam : quia in manu ejus sunt\nomnes fines terrae, et altitudines móntium ipse cónspicit.\njubilémus Deo salutári nostro.\n\nY. Quóniam ipsius est mare,\net ipse fecit illud, et áridam\nfundavérunt manus ejus : vcnite adorémus, et procidámus\nante Deum : plorémus coram\nDómino, qui fecit nos : quia\nipse est Dóminus Deus noster : nos autem pópulus ejus,\net oves páscuæ ejus.",
+ "chars": 2187,
+ "word_count": 365,
+ "mean_conf": 89.77,
+ "weak_pct": 5.48,
+ "weak_words": [
+  [
+   0.0,
+   "tua,"
+  ],
+  [
+   0.0,
+   "sicut"
+  ],
+  [
+   42.1,
+   "caelo"
+  ],
+  [
+   57.8,
+   "tt"
+  ],
+  [
+   38.7,
+   "dimitte"
+  ],
+  [
+   44.5,
+   "resurréxit"
+  ],
+  [
+   64.5,
+   "a"
+  ],
+  [
+   28.4,
+   "làábia"
+  ],
+  [
+   36.9,
+   "PRAED.-—"
+  ],
+  [
+   53.1,
+   "Filio,"
+  ],
+  [
+   24.5,
+   "seecula"
+  ],
+  [
+   63.1,
+   "seeculórum."
+  ],
+  [
+   44.0,
+   "Cena"
+  ],
+  [
+   60.5,
+   "cetérnze"
+  ],
+  [
+   4.6,
+   "Praeoccupémus"
+  ],
+  [
+   0.0,
+   "repetitur"
+  ],
+  [
+   40.7,
+   "Veníte,"
+  ],
+  [
+   69.6,
+   "terrae,"
+  ],
+  [
+   55.5,
+   "jubilémus"
+  ],
+  [
+   41.0,
+   "páscuze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

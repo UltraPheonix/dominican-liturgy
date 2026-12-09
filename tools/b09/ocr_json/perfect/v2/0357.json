@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 357,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "[INFRA HEBD. DOM.\n\n* Et da sermónem re-'r\n\nnens : I I\nctum, et bene sonántem in Os|*\nmeum. Y. Da nobis Dómine 3\n\nlocum peeniténtize, et ne clau- |1\ndas ora canéntium te, Dómine. |t\n—— Et da sermónem rectum. t\nviij Laudáte Dóminum |!\nDeum nostrum, * Qui non de- |I\nséruit sperántes in se: et in|I\nme adimplévit misericórdiam |!\nsuam, quam promísit dómui |:\nIsrael. Y. Laudáte Dóminum\nomnes gentes : eL collaudáte\ncum omnes pópuli. — Qui non\ndeséruit.\nE. ix. Dómine rex omnípotens, in ditióne tua cuncta sunt\nposita, et non est qui possit\nresistere voluntáti tuæ : libera\nnos * Propter nomen tuum.\ny. Exáudi Dómine oratiónem\nnostram, et convérte luctum\nnostrum in gáudium. — Propter nomen tuum. Glória. Proter nomen tuum.\n* Hoc R. ix. Dómine rex.\nsemel lecto, loco illius in. duabus Dominicis immediate sequentibus dicitur :\nB. ix. Honor, virtus, et potéstas, et. impérium sit Trinitati in Unitáte, Unitáti in Trinitáte, *In perénni sseculórum\ntémpore. Y. Trinitáti lux perénnis, Unitáti sit decus pérpetim, — In perénni sæculórum\ntémpore. Glória. In perénni\nSeculórum témpore.\n\nFERIA SECUNDA.\nDe libro Tobiae.\nLectio j. Cap. 2.\nosr hec vero, cum esset\ndies festus Dómini, et factum esset prándium bonuir\nn domo Tobíæ, dixit filio suo.\nSede,et adduc áliquos de tribt\n\nvostra, timéntes Deum, ut\nepuléntur nobíscum. Cumque\nibiísset, revérsus nuntiávit ei,\nunum ex filis Israel jugulátum jacére in platéa. Statimque\nexsiliens de accubitu suo, relinquens  prándium, jejunus\npervénit ad corpus : tollénsque\nillud portávit ad domum suam\nocculte, ut dum sol occubuisset, caute sepelíret eum.\nLectio ij.\nUMQUE occultásset corpus,\nmanducávit panem cum\nluctu et tremóre, mémorans\nillum sermónem, quem dixit\nDóminus per Amos prophétam : Dies festi vestri converténtur in lamentatiónem et\nluctum. Cum vero sol occubuisset, ábiit, et sepelivit eum.\nArguébant autem eum omnes\npróximi ejus, dicéntes : Jam\nhujus rei causa interfici jussus\nes, et vix effugisti mortis impérium, et iterum sépelis mór-\ntuos?\nLectio iij.\nED Tobías plus timens Deum,\nquam regem, rapiébat córpora occisórum, et occultábat\nin domo sua, et médiis nóctibus sepeliébat ea. Cóntigit\nlautem ut quadam die fatigátus\n[a sepultura, véniens in domum\nsuam, jactásset se juxta paríe-\n.|tem, et obdormísset, et ex nido\nhirindinum dormiénti illi cálida stércora inciderent super\nóculos ejus, fierétque caecus.\np m ÁÀ\nFERIA TERTIA.\nt De libro Tobíae.\n.| Lectio j. Cap. 4.\nil vorruR cum Tobías putáret\n: I oratiónem suam exaudiri ut\n1i'mori potuisset, vocávit ad se\n\ne — —",
+ "chars": 2517,
+ "word_count": 438,
+ "mean_conf": 85.12,
+ "weak_pct": 14.16,
+ "weak_words": [
+  [
+   48.2,
+   "[INFRA"
+  ],
+  [
+   1.5,
+   "re-'r"
+  ],
+  [
+   52.2,
+   "I"
+  ],
+  [
+   60.3,
+   "Os|€"
+  ],
+  [
+   0.0,
+   "3"
+  ],
+  [
+   43.8,
+   "——"
+  ],
+  [
+   49.1,
+   "t"
+  ],
+  [
+   31.8,
+   "|I"
+  ],
+  [
+   40.2,
+   "séruit"
+  ],
+  [
+   27.0,
+   "se:"
+  ],
+  [
+   55.5,
+   "in|I"
+  ],
+  [
+   64.3,
+   "quam"
+  ],
+  [
+   44.3,
+   "deséruit."
+  ],
+  [
+   43.7,
+   "posita,"
+  ],
+  [
+   32.9,
+   "|"
+  ],
+  [
+   32.9,
+   "nos"
+  ],
+  [
+   57.8,
+   "se-"
+  ],
+  [
+   48.1,
+   "B."
+  ],
+  [
+   67.9,
+   "téstas,"
+  ],
+  [
+   0.0,
+   "sseculórum"
+  ],
+  [
+   51.5,
+   "seeculórum"
+  ],
+  [
+   45.9,
+   "Seculórum"
+  ],
+  [
+   24.9,
+   "Tobiae."
+  ],
+  [
+   42.0,
+   "j."
+  ],
+  [
+   45.9,
+   "hec"
+  ],
+  [
+   39.3,
+   "ctum"
+  ],
+  [
+   60.9,
+   "bonuir"
+  ],
+  [
+   59.7,
+   "n"
+  ],
+  [
+   59.7,
+   "domo"
+  ],
+  [
+   69.1,
+   "filio"
+  ],
+  [
+   59.2,
+   "suo."
+  ],
+  [
+   0.0,
+   "Sede,et"
+  ],
+  [
+   36.1,
+   "vostra,"
+  ],
+  [
+   42.6,
+   "epuléntur"
+  ],
+  [
+   37.8,
+   "ibiísset,"
+  ],
+  [
+   6.5,
+   "exsiliens"
+  ],
+  [
+   63.9,
+   " prándium,"
+  ],
+  [
+   0.0,
+   "occulte,"
+  ],
+  [
+   51.2,
+   "occubuis-"
+  ],
+  [
+   46.2,
+   "interfici"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.5
+}

@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1282,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "1196 DIE 1V. JUNI. IN TRANS\n\nincénsus, viam indeféssus cucurrit mandatórum Institutóris sui : et nullis térritus perículis vel ærumnis, Evangelii\nsparsit respersítve sémina in\nHungarórum — vicinorumque\nterris, quæ in id sibi fuerant\ndemandátze. Sandomiria dehinc in Polónia regéndis Frátribus admótus, a verbi tamen\nministério mínime cessans, disciplínis eos reguláribus, prout\na sancto Præceptóre audierat,\nsédulo instituit, exemplísque\nsalutáribus pavit.\nLectio iij.\nH5 pie ímmorans Vir beátus, ab immaníssimis Tártaris fídei ódio pércitis trucidátur cum Sóciis octo et quadraginta, qui sanctórum Patrum,\nHyacinthi præsértim non ante\ntriénnium humánis rebus exémpti, vestígiis instábant. Prídie autem, ut tráditum est,\nsuis inténtos láudibus przemonuerat Deus, áureis in Martyrológio apparéntibus lítteris,\nfuturi certáminis victorizeque\npranuntiis. Tam insuéta lectióne stupéntes, ad gloriósam\npro Christo mortem hortátur\ndevotíssimus Præses, Sacrísque\nexpiátos martyrii sic cupidos\ncernit, ut veniéntis diéi moras\nunice non amárent. Dum tandem  Misericórdiæ Matrem,\nmore Ordinis, rite salutárent,\nirruéntium impiórum frámeis\ninterémpti, quod solémniter in\nsancti Jacóbi templo coeperant, cánticum læti perfícere\nmeruérunt ante sedem Dei et\nAgni, cujus fuérunt sánguine\ndealbáti.\nAD PRETIOSA.\nEvangelium Ego sum vitis,\nvos pálmites.,uthéri, pag. 1 195.\nLATIONE S. PETRI MARTYRIS\n\n——M'\nDIE 1V. JUNII.\nIN TRANSLATIONE S, PETRI\nMART. ORD. PRJED.\nTOTUM DUPLEX.\nAD I. VESPERAS.,\nSuper Psalmos Aa. Colla.\ntétur turba fidélium trium.\nphántis Athlétze gáudio, qui\nconsérvans pudóris lílium et\ncoruscans doctrínæ rádio, dum\npro fide subit martyrium, trino\nfelix potítur bravio, alleluia,\nPsalmus Laudáte pueri. cum\nceteris, pag. 145.\nCapitulum. Jac. 1.\nB^ vir, qui suffert ten.\ntatiónem : quóniam, cum\nprobátus fuerit, accípiet coró-\nnam vitæ, quam repromísit\nDeus diligéntibus se.\nEH. Dum Samsónis vulpes\nquarit, ab iníquis cæditur :\ncaput sacrum lictor ferit, justi\nsanguis funditur :* Sic trrimphi palmam gerit, dum pro\nfide móritur. Alleluia. Y. Stat\ninvictus pugil fortis : constans\nprofert hora mortis fidem, pro\nqua pátitur. — Sic triumphi.\nGlória. Alleluia.\nHymnus.\nAGN;E dies lætitiae\nNobis illuxit cælitus :\nPetrus ad thronum glóriæ\nMartyr pervénit ínclytus.\nPUER in fide cláruit,\nParéntum carens nébula :\nDeo servire stáduit\nSub paupertátis régula.\nCARNEM afllixit Jugiter\nIn labóre multiplici,\nViam sequens humiliter\nPatris sui Domínici. — .\nVITA, mors, signa vária,\nCælum frequénti lumine,\nDant Petro testimónia\nDe sanctitátis culmine.",
+ "chars": 2542,
+ "word_count": 382,
+ "mean_conf": 89.17,
+ "weak_pct": 7.85,
+ "weak_words": [
+  [
+   15.2,
+   "Evangelii"
+  ],
+  [
+   44.3,
+   "—"
+  ],
+  [
+   62.1,
+   "demandátze."
+  ],
+  [
+   66.2,
+   "Frá-"
+  ],
+  [
+   67.2,
+   "ímmorans"
+  ],
+  [
+   51.3,
+   "pranüntiis."
+  ],
+  [
+   54.1,
+   "irruéntium"
+  ],
+  [
+   37.8,
+   "coepe-"
+  ],
+  [
+   0.0,
+   "——M'"
+  ],
+  [
+   64.9,
+   "1V."
+  ],
+  [
+   37.7,
+   "JUNII."
+  ],
+  [
+   36.0,
+   "PRJED."
+  ],
+  [
+   55.2,
+   "VESPERAS.,"
+  ],
+  [
+   56.2,
+   "Aa."
+  ],
+  [
+   37.3,
+   "Athlétze"
+  ],
+  [
+   59.2,
+   "B^"
+  ],
+  [
+   63.5,
+   "vitze,"
+  ],
+  [
+   41.1,
+   "EH."
+  ],
+  [
+   53.7,
+   "trrim-"
+  ],
+  [
+   42.4,
+   "Allelüia."
+  ],
+  [
+   35.8,
+   "invictus"
+  ],
+  [
+   42.0,
+   "AGN;E"
+  ],
+  [
+   60.9,
+   "leetitiae"
+  ],
+  [
+   64.4,
+   "czelitus"
+  ],
+  [
+   16.1,
+   "PUER"
+  ],
+  [
+   65.8,
+   "stáduit"
+  ],
+  [
+   0.0,
+   "multiplici,"
+  ],
+  [
+   67.7,
+   "sui"
+  ],
+  [
+   64.5,
+   "."
+  ],
+  [
+   0.0,
+   "Ceelum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.44
+}

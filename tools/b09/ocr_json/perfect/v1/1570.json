@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 1570,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "6 DIE XXIII. APRIL\n\nLectio vj.\n\nUAESIVIT Clavos, quibuscru-\n\ncifízus est Dóminus, et\ninvénit. De uno clavo fraenos\nfíeri præcépit, de áltero diadéma intéxuit : unum ad decórem, álterum ad devotiónem\nvertit : visitáta est María, ut\nEvam liberáret : visitáta est\nHélena ut Imperatóres redimeréntur. Misit ítaque fílio suo\nConstantíno diadéma gemmis\ninsignítum, quas pretiósior ferroinnéxas Crucis redemptiónis\ndivína gemma connécteret,\nmisit et fraenum. Utróque usus\nest Constantinus, et fidem\ntransmísit ad pósteros reges.\nPrincípium itaque credénuum\nImperatórum sanctum est,\nquod super fraenum : ex illo fides, ut persecutio ,cessáret, devótio succéderet. Sápiens Hélena, quæ Crucem in cápite regum levávit etlocávit, ut Crux\nChristi in régibus adorarétur.\nNon insoléntia ista, sed pietas\nest, cum defértur sacrae redemptióni. Bonus ítaque clavus\nRománi Impérii, qui totum regit orbem, ac vestit príncipum\nfrontem, ut sint praedicatóres,\nqui persecutóres esse consuevérunt.\nIn iij. Nocturno Homilia in\nEvang. Símile est regnum ccelórum thesáuro, de gnum nec\nVirg. nec Mart.\n\nDIE XXIII. APRILIS.\n\nIn Festo\nS. ADALBERTI\nEPISC. ET MART. TOTUM DUPL.\nIN UTRISQUE VESPERIS.\n\nHymnus.\n\nO MARTYR invictíssime,\n\nEx fórtibus fortíssime,\nJIS. S. ADALBERTI.\n\nQuis glorióso cántico\n.| Nomen tuum sat cóncinat?\nAFFLATUS almo numine,\nOras adis Pannónize\nIbíque regem dógmate,\nProlémque firmas chrísmate.\nURBES Polóniæ petis\nVeræ salutis nuntius,\nPastor bonus Christi fidem\nVerbo Dei doces pridem.\nTANDEM Poruussis fínibus\nPonis triumpho términum,\nGentes rebélles ínferi\nIn te furórem suscitant.\nSTANT veritátis invidi,\nDum Sacra ad aram pérfi\ncis,\nFódere corpus láncea\nManus feróces non pavent.\nHic semivívi córporis\nIn frusta membra díssecant,\nCaput triumpho glóriæ\nCcelis in hasta sublevant.\nO victor ergo nóbilis!\nDum te coléntes psállimus,\nTuus triumphális dies\nImplóret indulgéntiam.\nE Christiánis pártibus\nBelli timóres éxcute,\nPacem, precámur, ímpetra,\nDonum tui sit Sáoguinis.\nQU/ESUMUS Auctor ómnium etz.\nPRAESTA, beáta Trinitas,\nDivína dones Unitas,\nNobis Adalbérti prece\nCceli meréri glóriam.\nAmen.\nOratio.\nlb e nobis indulgéntiam,\nquaesumus Dómine, beátus\nAdalbértus Epíscopus et Martyr implóret, ut et delícta nobis cleménter ignóscas, et benefícia desideráta concédas.\nPer Dóminum.",
+ "chars": 2279,
+ "word_count": 349,
+ "mean_conf": 90.09,
+ "weak_pct": 5.73,
+ "weak_words": [
+  [
+   67.4,
+   "vj."
+  ],
+  [
+   41.1,
+   "UAESIVIT"
+  ],
+  [
+   44.5,
+   "cifízus"
+  ],
+  [
+   34.2,
+   "divína"
+  ],
+  [
+   60.5,
+   "fraenum."
+  ],
+  [
+   63.8,
+   "Constantinus,"
+  ],
+  [
+   35.1,
+   "sanctum"
+  ],
+  [
+   66.8,
+   "persecütio"
+  ],
+  [
+   5.7,
+   "pietas"
+  ],
+  [
+   59.0,
+   "sacrae"
+  ],
+  [
+   11.3,
+   "ADALBERTI."
+  ],
+  [
+   67.5,
+   "|"
+  ],
+  [
+   62.2,
+   "Verze"
+  ],
+  [
+   67.2,
+   "invidi,"
+  ],
+  [
+   12.1,
+   "Hic"
+  ],
+  [
+   55.2,
+   "Ccelis"
+  ],
+  [
+   58.0,
+   "Sáoguinis."
+  ],
+  [
+   2.3,
+   "PRAESTA,"
+  ],
+  [
+   52.1,
+   "lb"
+  ],
+  [
+   52.4,
+   "e"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.01
+}

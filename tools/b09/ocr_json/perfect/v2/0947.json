@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 947,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "IN OCTAVA 5.\n\nLéctio sancti Evangélii\nsecundum Matthæum.\nLectio vij. Cap. r1.\nN illo témpore : Respóndens\nJesus dixit : Confiteor tibi\nPater, Dómine cælj et terræ,\nquia abscondisti hæc a sapiéntibus et prudéntibus, et revelásti ea párvulis. Et réliqua.\nHomilía sancti Augustini\nEpiscopi.\n(Serm. 12. de Verbis Apostoli,\ncap. 7. et cap. 8.) :\nISCITE a me, inquit, quóniam mitis sum et humilis corde. Quid tamen fecit\npropter te? Semetipsum exinanivit formam servi accipiens,\nin similitàdinem hóminum fa-\nctus, et hábitu invéntus ut\nhomo. Ecce propter te Deus\nfactus est homo : et non te vis\nagnóscere, cum sis homo? Ecce\npropter te Deus factus est\nhomo sine peccáto : et non vis\nte agnóscere cum peccáto, ut.\nvénias ad illum, qui ait, Venite ad me omnes, qui laborá-.\ntis, et oneráti estis, et ego vos.\nreficiam ?\nK. vij. Carnisspicam contém-\nptus área Franciscus terens,.\ncalcans térrea, * Granum pu-.\nruni, excussa pálea, Summi Re--\ngis intrat in hórrea. Y. Vivo\nPani morte junctus, vita vivit\nvita functus.— Granum purum,\nLectio viij.\nOLLITE jugum meum super vos, Tulisti hoc ju-\n&um? Tulísti? Sentis te habére\nsessórem? Tulísti hoc jugum?\nDicis, Tuli. Sentis te habére\nSessórem? Sentis te habére rectórem? Séntio, inquis. [li\nergo dic : Gressus meos dirige\nsecundum verbum tuum. Regit te sub jugo suo et sub sárP. FRANCISCI. 865\n\ncina sua, Ut enim sárcina ejus\nsit tibi levis et jugum ejus suáve : ille tibi amórem inspirávit,\nAmánti suáve est, non amánti\ndurum est, Amánti suàáve est :\nDóminus dedit suavitátem.\n\nE. viij. De paupertátis hórreo\nsanctus Francíscus sátiat turbam Christi famélicam, in via\nne deficiat : * Iter pandit ad\n\nlóriam, et vitae viam ámpliat,\n\n. Pro paupertátiscópia regnat\ndives in Pátria, reges sibi substituens, quos hic ditat inópia.\n— Iter pandit ad glóriam.\n\nLectio ix.\n\nN forte, quia venísti àu-\n\ndiens, Venite ad me : hoc\nipsum tibi arrogáre conténdis,\nquia venísti ? Ecce, inquis, veni\nad illum arbitrio meo, voluntáte mea. Quia veni, réficit\nme; quia veni, jugum suum\nimpónit mihi suáve; quia dat\namórem, sárcinam Suam ]levem impónit mihi amánti et\ndiligénti. Hæc ómnia fecit in\nme; sed quia veni ad eum.\n\nErgo hoc sapis, quia venisti :\ntu tibi hoc præstitisti? Quid\nenim habes, quod non ep\nsti ? Quómodo venisti ? Credén-\n[do venisti, sed nondum pervenísti, Adhuc in via sumus.\nVénimus, sed nondum pervénimus. Vis nosse quia et hoc\npraestitum est tibi? Ipsum audt\nvocántem : Nemo venit ad\nme, nisi Pater, qui misit me,\ntráxerit eum. /\n\nHR. ix. Mihi absit gloriári,\nnisi in Cruce Dómini nostri\n\nJesu Christi : * Per quem mihi\nmundus crucifixus est, et ego\nmundo, Y. Ego enim stígmata\nDómini Jesu in córporé meo\nporto. — Per quem mihi, Glória. Per quem mihi.",
+ "chars": 2693,
+ "word_count": 483,
+ "mean_conf": 90.58,
+ "weak_pct": 5.18,
+ "weak_words": [
+  [
+   13.1,
+   "5."
+  ],
+  [
+   68.9,
+   "Evangélii"
+  ],
+  [
+   66.9,
+   "secündum"
+  ],
+  [
+   54.3,
+   "terrze,"
+  ],
+  [
+   37.0,
+   "réliqua."
+  ],
+  [
+   60.0,
+   "similitàdinem"
+  ],
+  [
+   46.4,
+   "laborá-."
+  ],
+  [
+   0.0,
+   "K."
+  ],
+  [
+   56.5,
+   "área"
+  ],
+  [
+   33.8,
+   "terens,."
+  ],
+  [
+   22.8,
+   "pu-."
+  ],
+  [
+   51.5,
+   "Re--"
+  ],
+  [
+   64.7,
+   "Sessórem?"
+  ],
+  [
+   66.8,
+   "[li"
+  ],
+  [
+   25.8,
+   "suàáve"
+  ],
+  [
+   51.4,
+   "E."
+  ],
+  [
+   52.2,
+   "ámpliat,"
+  ],
+  [
+   53.1,
+   "Iter"
+  ],
+  [
+   67.2,
+   "àu-"
+  ],
+  [
+   48.6,
+   "Suam"
+  ],
+  [
+   10.9,
+   "przestitisti?"
+  ],
+  [
+   34.8,
+   "ep"
+  ],
+  [
+   30.4,
+   "[do"
+  ],
+  [
+   0.0,
+   "/"
+  ],
+  [
+   34.2,
+   "HR."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.76
+}

@@ -1,0 +1,76 @@
+{
+ "volume": 1,
+ "pdf_page": 175,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "FERIA QUINTA A\n\nPsalmus 72.\n\nUAM bonus Israel Deus *\nhis, qui recto sunt corde!\n\nMei autem pene moti sunt pedes : * pene effusi sunt gressus .\nmei.\n\nQuia zelávi super iníquos, *,\npacem peccatórum videns.\nQuia non est respéctus morti\neórum : * et firmaméntum in\nplaga eórum.\n\nInlabóre hóminum non sunt, * ,\net cum hominibus non flagellabuntur :\n\nIdeo ténuit eos supérbia, *\nopérti sunt iniquitáte et impietáte sua.\n\nPródiit quasi ex ádipe iníquitas eórum : * transiérunt in\nafféctum cordis.\n\nCogitavérunt, et locuti sunt\nnequitiam : * iniquitátem in\nexcélso locuti sunt.\n\nPosuérunt in caelum os suum : * et lingua eórum transivit in terra.\n\nIdeo  convertétur pópulus\nmeus hic : * et dies pleni invcniéntur in eis.\n\nEt dixérunt : Quómodo scit\nDeus, * et si est sciéntia in\nexcélso?\n\nEcce ipsi peccatóres, et abun--\ndántes in saeculo, * obtinuérunt divitias.\n\nEt dixi : * Ergo sine causa\njustificávi cor meum, * et\nlavi inter innocéntes manus\nmeas :\n\nEt fui flagellátus tota dic, *\net castigátio mea in matutinis.\n\nSi dicébam : Narrábo sic : *\necce natiónem filiórum tuórum\nreprobávi.\n\nExistimábam ut cognóscerem\nhoc, * labor est ante me :\n\nDonec intrem in Sanctuárium\n\nDei : * et intélligam in novíssimis eórum.\n\nVerumtamen propter dolos\nposuisti eis : * dejecisti eos\ndum allevaréntur.\n\nQuómodo facti sunt in desolatiónem, subito defecérunt :*\nperiérunt propter iniquitátem\nsuam.\n\nVelut sómnium surgéntium\nDómine, * in civitáte tua imáginem ipsórum ad níhilum rédges.\n\nQuia inflammátum est cor\nmeum, * et renes mei commutáti sunt : * et ego ad níhilum\nredáctus sum, et nescivi.\n\nUt juméntum factus sumapud\nte : * et ego semper tecum.\n\nTenuísti manum déxteram\nmeam : * et in voluntáte tua\ndeduxísti me, * et cum glória\nsuscepisti me.\n\nQuid enim mihi est in caelo? *\neta te quid vólui super terram?\n\nDefécit caro mea, et cor\nmeum : * Deus cordis mei, et\npars mea Deus in ætérnum.\n\nQuia ecce, qui elóngant se a\nte, períbunt : * perdidisti om-\n\nnes, qui fornicántur abs tc.\n\nMihi autem adharére Deo\n\nbonum est : * pónere in Dó-\n\nmino Deo spem mcam :\n\n' Ut annuntiem omnes przedi-\n! catiónes tuas, * in portis filiæ\nSion. 1\n\nPsalmus 73.\nU': quid Deus repulisti in finem : * irátus est furor\ntuus super oves páscuæ tuae?\nMemor esto congregatiónis\ntuæ, * quam possedísti ab initio.\nRedemísti virgam hereditátis\ntuæ : * mons Sion, in quo habitásti in eo.",
+ "chars": 2345,
+ "word_count": 433,
+ "mean_conf": 91.47,
+ "weak_pct": 3.46,
+ "weak_words": [
+  [
+   38.6,
+   "caelum"
+  ],
+  [
+   58.3,
+   "abun--"
+  ],
+  [
+   61.2,
+   "obtinué-"
+  ],
+  [
+   49.5,
+   "reprobávi."
+  ],
+  [
+   67.4,
+   "novís-"
+  ],
+  [
+   54.6,
+   "dejecisti"
+  ],
+  [
+   53.4,
+   ":*"
+  ],
+  [
+   16.8,
+   "ges."
+  ],
+  [
+   66.0,
+   "Tenuísti"
+  ],
+  [
+   0.0,
+   "caelo?"
+  ],
+  [
+   63.3,
+   "przedi-"
+  ],
+  [
+   58.5,
+   "1"
+  ],
+  [
+   60.3,
+   "U':"
+  ],
+  [
+   58.6,
+   "Redemísti"
+  ],
+  [
+   60.0,
+   "hereditátis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.05
+}

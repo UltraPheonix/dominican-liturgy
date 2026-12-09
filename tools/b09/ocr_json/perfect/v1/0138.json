@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 138,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "52 FERIA SECUNDA\n\nMagnificáte Dóminum mecum : * et exaltémus nomen\nejus in idípsum.\n\nExquisivi Dóminum, et exaudivit me : * et ex ómnibus tribulatiónibus meis eripuit me.\nAccédite ad eum, et illuminàmini : * et fácies vestrae non\nconfundéntur.\n\nIste pauper clamávit, et Dóminus exaudivit eum : * et de\nómnibus tribulatiónibus ejus\nsalvávit eum.\n\nImmittet Angelus Dómini in\ncircuitu timéntium eum : * et\nerípiet eos.\n\nGustáte, et vidéte quóniam\nsuávis est Dóminus : * beátus\nvir, qui sperat in eo.\n\nTiméte Dóminum omnes\nsancti ejus : * quóniam non\nest inópia timéntibus eum.\nDivites eguérunt et esuriérunt : * inquiréntes autem\nDóminum non minuéntur omni bono.\n\nVenite filii, audíte me : * timórem Dómini docébo vos.\nQuis est homo qui vult vitam:*diligitdies vidére bonos?\nPróhibe linguam tuam a malo : * et lábia tua ne loquàntur\ndolum.\n\nDivérte a malo, et fac bonum : * inquire pacem, et perséquere eam.\n\nOculi Dómini super justos : *\net aures ejus in preces eórum.\n\nVultus autem Dómini super\nfaciéntes mala : * ut perdat de\nterra memóriam eórum,\nClamavérunt justi, et Dóminus exaudivit eos : * et ex ómnibus tribulatiónibus eórum liberávit eos.\n\nJuxta est Dóminus iis, qui\ntribuláto sunt corde : * et humiles spíritu salvábit.\n. AD MATUTINUM.\n\nMultæ tribulatiónes  justó.\nrum : *et de ómnibus his |i.\nberábit eos Dóminus.\n\nCustódit Dóminus ómnia ossa\neórum : * unum ex his non\nconterétur.\n\nMors peccatórum péssima : *\net qui odérunt justum delín.\nquent.\n\nRédimet Dóminus ánimas\nservórum suórum : * et non\ndelínquent omnes qui sperant\nin eo.\n\nAna. Rectos decet collaudá.\ntio.\n\nPsalmus 34.\n\nbiCA Dómine  nocéntes\n\nES * expugna impugnán-\n\nes me.\n\nApprehénde arma et scutum : * et exsurge in adjutórium mihi.\n\nEffunde frámeam, et conclude advérsus eos, qui persequuntur me : * dic ánime\nmez : Salustua ego sum.\n\nConfundántur et revereántur, * quaréntes ánimam\nmeam.\n\nAvertántur retrórsum, et confundántur * cogitántes mihi\nmala.\n\nFiant tamquam pulvis ante\nfáciem venti : * et Angelus\nDómini coárctans eos.\n\nFiat via illórum ténebræ et\nlubricum : * et Angelus Dómini pérsequens eos.\n\nQuóniam gratis abscondérunt\nmihi intéritum láquei sui : *\nsupervácue — exprobravérunt\nánimam meam.\n\nVéniat illi láqueus, quen\nignórat : * et cáptio, quan\nabscóndit, apprehéndat eum: *\net in láqueum cadat in ipsum.\n\nAnima autem mea exsultábit",
+ "chars": 2322,
+ "word_count": 409,
+ "mean_conf": 91.28,
+ "weak_pct": 4.89,
+ "weak_words": [
+  [
+   41.0,
+   "Magnificáte"
+  ],
+  [
+   30.8,
+   "fácies"
+  ],
+  [
+   55.7,
+   "vestrae"
+  ],
+  [
+   51.8,
+   "Immittet"
+  ],
+  [
+   52.9,
+   "tam:*diligitdies"
+  ],
+  [
+   60.5,
+   ":"
+  ],
+  [
+   60.5,
+   "*"
+  ],
+  [
+   65.9,
+   "loquàntur"
+  ],
+  [
+   41.7,
+   "hü-"
+  ],
+  [
+   59.4,
+   "Multze"
+  ],
+  [
+   25.1,
+   "tribulatiónes"
+  ],
+  [
+   61.0,
+   "|i."
+  ],
+  [
+   40.9,
+   "collaudá."
+  ],
+  [
+   63.2,
+   "biCA"
+  ],
+  [
+   63.1,
+   "ES"
+  ],
+  [
+   37.7,
+   "conclü-"
+  ],
+  [
+   54.1,
+   "ánime"
+  ],
+  [
+   46.9,
+   "revereán-"
+  ],
+  [
+   58.9,
+   "ánimam"
+  ],
+  [
+   58.2,
+   "láquei"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

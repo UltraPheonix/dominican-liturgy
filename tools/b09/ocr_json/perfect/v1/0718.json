@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 718,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "632 FERIA VI. POST DOM\n\nE. vj. Christus passus est pro\nnobis, vobis relinquens exémplum ut sequámini vestigia\nejus: *Qui peccátum non fecit,\nnec invéntus est dolus in ore\nejus. V, Qui cum maledicerétur, non maledicébat : cum paterétur, non comminabátur. —\nQui peccátum non fecit. Glória. Qui peccátum non fecit.\n\nIN III. NOCTURNO.\nPsalmus 53.\nDeus in nómine tuo salvum\nme fac: * et in virtute\ntua judica me.\n\nDeus  exáudi —oratiónem\nmeam : * áuribus pércipe verba oris mei.\n\nQuóniam aliéni insurrexérunt\nadvérsum me, et fortes quæsiérunt ánimam meam .: * et\nnon proposuérunt Deum ante\nconspéctum suum,\n\nEcce enim Deus adjuvat\nme: * et Dóminus suscéptor\nest ánimæ meæ.\n\nAvérte mala inimícis meis : *\net in veritáte tua dispérde illos.\n\nVoluntárie sacrificábo tibi, *\net confitébor nómini tuo Dómine : quóniam bonum est :\n\nQuóniam ex omni tribulatióne eripuisti me : * et super\ninimicos meos despéxit óculus\nmeus,\n\nAna. Caro mea requiéScét In spe : quia non dabis\nsanctum tuum vidére corruptiónem,\n\nPsalmus 75.\nNUS in Tudea Deus: *\n\n. N in Israel magnum nomen\nejus.\n\nEt factus est in pace locus\nejus : * et habitátio ejus in\nSion.\n\nIbi confrégit poténtias árE Ó——— M\n. Il. QUADRAGESIM,JE.\n\nLO ume\ncuum, * scutum, gládium, e\nbellum. !\n\nIlláminans tu mirabiliter a\nmóntibus ætérnis: * turbág\nsunt omnes insipiéntes corde,\n\nDormiérunt somnum suum.:*\net nihil invenérunt omnes virj\ndivitiárum in mánibus suis,\n\nAb increpatióne tua Deus\nJacob, * dormitavérunt qui\nascendérunt equos.\n\nTu terribilis es, et quis resístet tibi? * ex tunc ira tua.\n\nDe cælo auditum fecisti ju.\ndicium : * terra trémuit et\nquiévit,\n\nCum exsurgeret in judicium\nDeus, * ut salvos fáceret omnes mansuétos terræ.\n\nQuóniam cogitátio hóminis\nconfitébitur tibi : * et relíquia\ncogitatiónis diem festum agent\ntibi.\n\nVovéte, et réddite Dómino\nDeo vestro: * omnes qui in\ncircuitu ejus affértis munera.\n\nTerribili et ei qui aufert spiritum príncipum, * terribili\napud reges terrae.\n\nAna. Convertisti planctum\nmeum in gáudium mihi : con-\nscidisti saccum meum, et circumdedísti me lætítia.\n\nPsalmus 87.\n\nOMINKE Deussalutis mez:*\nin die clamávi, et nocte\ncoram te, '\nIntret in conspéctu tuo orátio mea :* inclína aurem (uam\nad precem meam : d\nQuia repléta est malis ánima mea :* et vita mea inférno\nappropinquavit.\n4Estimátus sum cum descendéntibus in lncum : * factus\nsum sicut homo sine adjutó-\n\nrio, inter mórtuos liber :\n—M asd",
+ "chars": 2388,
+ "word_count": 419,
+ "mean_conf": 88.51,
+ "weak_pct": 8.83,
+ "weak_words": [
+  [
+   67.9,
+   "in"
+  ],
+  [
+   67.9,
+   "virtüte"
+  ],
+  [
+   61.0,
+   "—oratiónem"
+  ],
+  [
+   53.1,
+   ".:"
+  ],
+  [
+   0.0,
+   "adjuvat"
+  ],
+  [
+   62.4,
+   "ánimze"
+  ],
+  [
+   61.7,
+   "requié-"
+  ],
+  [
+   52.6,
+   "ptiónem,"
+  ],
+  [
+   62.4,
+   "NUS"
+  ],
+  [
+   37.5,
+   "Tudea"
+  ],
+  [
+   69.3,
+   "E"
+  ],
+  [
+   0.0,
+   "Ó———"
+  ],
+  [
+   26.5,
+   "M"
+  ],
+  [
+   47.8,
+   "."
+  ],
+  [
+   8.4,
+   "QUADRAGESIM,JE."
+  ],
+  [
+   59.4,
+   "LO"
+  ],
+  [
+   42.2,
+   "ume"
+  ],
+  [
+   24.9,
+   "!"
+  ],
+  [
+   61.6,
+   "Illáminans"
+  ],
+  [
+   28.3,
+   "zetérnis:"
+  ],
+  [
+   55.9,
+   "turbág"
+  ],
+  [
+   34.6,
+   "suum.:*"
+  ],
+  [
+   38.9,
+   "czlo"
+  ],
+  [
+   0.0,
+   "fecisti"
+  ],
+  [
+   43.1,
+   "cogitátio"
+  ],
+  [
+   65.8,
+   "cumdedísti"
+  ],
+  [
+   52.2,
+   "lzetítia."
+  ],
+  [
+   41.7,
+   "OMINKE"
+  ],
+  [
+   62.6,
+   "mez:*"
+  ],
+  [
+   62.0,
+   "'"
+  ],
+  [
+   61.9,
+   "orá-"
+  ],
+  [
+   61.7,
+   "(uam"
+  ],
+  [
+   9.8,
+   "appropinquavit."
+  ],
+  [
+   0.0,
+   "4Estimátus"
+  ],
+  [
+   46.6,
+   "lncum"
+  ],
+  [
+   45.0,
+   "—M"
+  ],
+  [
+   50.9,
+   "asd"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

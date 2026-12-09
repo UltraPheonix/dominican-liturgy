@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 1497,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM DEF\n\n«— PHÓ . c\nFxsultábuntsancti in glória:*\nketabuntur in cubílibus suis.\nExaltatiónes Dei in gutture\n\neórum :* et gládii ancípites in\nmánibus eórum :\n\nAd faciéndam vindictam in\nnatiónibus : * increpatiónes in\n\nópulis.\n\nAd alligándos reges eórum in |.\ncompédibus : * et nóbiles eórum in mánicis férreis.\n\nUt fáciant in eis judicium\nconscríptum : * glória hæc est\nómnibus sanctis ejus.\n\nHic non dicitur Réquiem.\n\nPsalmus i50.\nLaudate Dóminum in sanctis ejus : * laudáte eum in\nfirmaménto virtutis ejus.\n\nLaudáte eum in virtutibus\nejus : Klaudáte eum secundum\nmultitudinem ^ magnitudinis\nejus.\n\nLaudáte eum in sono tubae : *\n\n' Jaudáte eum in psaltério, et cíthara.\n\nLaudáte eum in tympano,\net choro : * laudáte eum in\nchordis, et órgano.\n\nLaudáte eum in cymbalis benesonántibus : * laudáte eum\nin cymbalis jubilatiónis : * omnis Spíritus laudet Dóminum.\n\nAna. Omnis spíritus laudet\nDóminum.\n\n[Immediate sequitur\n\nCanticum Zachariæ.\nLuc r.\nENEDICTUS Dóminus Deus\nIsrael, * quia visitávit, et\nfecit redemptiónem plebis suæ:\n\nEt eréxit cornu salutis nobis : * in domo David pueri\nSui.\n\nSicut locuátus est per os sanCtórum, * qui a saeculo sunt,\nprophetárum ejus :\n\n\"UNCTORUM. 191*\n\nSalutem ex inimícis nostris, *\net de manu ómnium, qui odérunt nos :\n\nAd faciéndam misericórdiam\ncum pátribus nostris : * et memorári testaménti sui sancti.\n\nJusjurándum,quod jurávit ad\nAbraham patrem nostrum, *\ndaturum se nobis :\n\nUt sine timóre, de manu inimicórum nostrórum liberáti, *\nserviámus illi.\n\nIn sanctitáte, et justítia coram ipso, * ómnibus diébus\nnostris.\n\nEt tu puer, prophéta Altissimi vocáberis : * praeibis enim\nante fáciem Dómini paráre\nvias ejus :\n\nAd dandam sciéntiam salutis\nplebi ejus : * in remissiónem\npeccatórum eórum :\n\nPer víscera misericórdiæ Dei\nnostri : * in quibus visitávit\nnos, óriens ex alto :\n\nIllumináre his, qui in ténebris, et in umbra mortis sedent : * ad dirigéndos pedes\nnostros in viam pacis.\n\nRéquiem aetérnam dona eis\nDómine : * et lux perpétua luceat eis.\n\nAna. Ego sum resurréctio et\nvita : qui credit in me, étiam\nsi mórtuus fuerit, vivet : et\nomnis, qui vivit et credit in\nme, non moriétur in ætérnum.\n\nFinita post Canticum Antiphona, dicatur secreto Pater\nnoster., deinde legendo voce\nmediocri :\n\nPsalmus 129.\nE profundis clamávi ad te\nDómine :* Dómine exaudi vocem meam :\n\nFiant aures tue intendéntes, * in vocem deprecatiónis\nmeæ.",
+ "chars": 2371,
+ "word_count": 416,
+ "mean_conf": 90.08,
+ "weak_pct": 5.53,
+ "weak_words": [
+  [
+   29.0,
+   "«—"
+  ],
+  [
+   7.0,
+   "PHÓ"
+  ],
+  [
+   48.8,
+   "c"
+  ],
+  [
+   22.3,
+   "Fxsultábuntsancti"
+  ],
+  [
+   41.4,
+   "ketabüntur"
+  ],
+  [
+   53.8,
+   "suis."
+  ],
+  [
+   49.7,
+   "gütture"
+  ],
+  [
+   49.7,
+   "|"
+  ],
+  [
+   65.7,
+   ":*"
+  ],
+  [
+   19.5,
+   "i50."
+  ],
+  [
+   69.9,
+   "Klaudáte"
+  ],
+  [
+   37.2,
+   "^"
+  ],
+  [
+   20.0,
+   "Luc"
+  ],
+  [
+   65.0,
+   "Israel,"
+  ],
+  [
+   24.7,
+   "locüátus"
+  ],
+  [
+   0.9,
+   "saeculo"
+  ],
+  [
+   40.1,
+   "prophetárum"
+  ],
+  [
+   44.1,
+   "191*"
+  ],
+  [
+   66.3,
+   "salütis"
+  ],
+  [
+   44.1,
+   "aetérnam"
+  ],
+  [
+   57.3,
+   "exau-"
+  ],
+  [
+   40.3,
+   "tue"
+  ],
+  [
+   41.8,
+   "meze."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

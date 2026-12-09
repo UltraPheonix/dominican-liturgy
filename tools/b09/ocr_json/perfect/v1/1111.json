@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 1111,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "E sucum\npER OCTAVAM ANNUNTIATIONI\n\n\"- Et ipse erit exspectátio\néntium. \"wn\n. jj. Missus est Gábriel An-\n\nS d ad Maríam Vírginem\ndesponsátam Joseph, nuntians\nci verbum : et expavéscit Virgo\nde lumine. Ne tímeas María,\ninvenisti grátiam apud Dóminum : ecce concípies, et páries, * Et vocábitur Altissimi\nFilius. Y. Dabit ei Dóminus\nDeus sedem David patris ejus,\net regnábit in domo Jacob in\netérnum. — Et vocábitur Altissimi Filius.\n\nR. ij Ave María grátia plena : Dóminus tecum : * Spíritus sanctus supervéniet in te,\net virtus Altíssimi obumbrábit\ntibi: Quod enim ex te nascétur\nSanctum vocábitur Fílius Dci.\ny. Quómodo fiet istud, quóniam virum non cognósco? Et\nrespondens Angelus dixit ei. —\nSpiritus sanctus. Glória. Quod\nenim ex te nascétur Sanctum.\nf Feria tertia et Feria sexta.\n\nRW. j. Suscipe verbum Virgo\nMaría, quod tibi a Dómino\nper Angelum transmíssum est :\nconcípies, et páries Deum pàriter et hóminem, * Ut benedicta dicáris inter omnes mulieres. Y. Páries quidem Fílium,\net virginitátis non patiéris detriméntum : efficiéris grávida,\net eris mater semper intácta.\n— Ut benedicta dicáris inter\nomnes mulieres.\n\nR. ij Ecce Virgo concípiet,\net páriet Fílium, dicit Dóminus:\net vocábitur nomen ejus * Admirábilis, Deus, Fortis. X. Super sólium David et super regnum ejus sedébit in ætérnum.\n— Admirábilis, Deus, Fortis.\n\nN. ij. Egrediétur virga de\nradíce Jesse, et flos de radice\n\n—— —\nPRAD. i. — 33\n\nejus ascéndet : * Et erit justitia cíngulum lumbórum ejus :\nEt fidescinctórium renum ejus.\nY. Et requiéscet super eum\nspiritus Dómini : spiritus sapiéntiæ, et intelléctus. — Et\nerit justítia. Glória. Et fides\ncinctórium renum ejus.\n\n* Feria quarta et Sabbato.\nKR. j. Roráte cœli désuper, et\nnubes pluant justum : * Aperiátur terra, et gérminet Salvatórem. Y. Emitte Agnum\nDómine Dominatórem terræ,\n\nde Petra desérti ad montem\nfiliae Sion. — Aperiátur terra,\net gérminet Salvatórem.\n\nR. ij. Nascétur nobis párvulus, et vocábitur Deus, Fortis : ipse sedébit super thronum\nDavid patris sui, et imperábit :\n* Cujus potéstas super humerum ejus. X.. In ipso benedicéntur omnes tribus terrae.— Cujus\npotéstas super humerum ejus.\n\nRr. iij Quómodo fiet istud,\nrespóndens ait María, quia\nvirum non cognósco? Angelus\nad hæc : * Spíritus sanctus\nsupervéniet in te, Et virtus\nAltísimi —obumbrábit tibi.\nY. Ideóque quod nascétur ex\nte Sanctum vocábitur Filius\nDei. — Spíritus sanctus. Glória. Et virtus Altíssimi obumbrábit tibi.\n\nDicatur Canticum Te Deum\nlaudámus.\n\nAnte Laudes y. EmítteAgnum\nDómine Dominatórem terræ.\nR. De Petra desérti ad montem fíliæ Sion.\n\nAD LAUDES.\n\nSuper Psalmos sola Ana.Missus est Gábriel Angelus ad\nMariam Vírginem desponsatam Joseph. Psalmus Dóminus\nregnávit. cum ceteris, pag. 17-",
+ "chars": 2709,
+ "word_count": 469,
+ "mean_conf": 88.61,
+ "weak_pct": 7.46,
+ "weak_words": [
+  [
+   22.4,
+   "E"
+  ],
+  [
+   28.5,
+   "sucum"
+  ],
+  [
+   49.2,
+   "\"-"
+  ],
+  [
+   64.6,
+   "\"wn"
+  ],
+  [
+   34.9,
+   "."
+  ],
+  [
+   21.3,
+   "S"
+  ],
+  [
+   49.2,
+   "d"
+  ],
+  [
+   9.0,
+   "ci"
+  ],
+  [
+   9.0,
+   "verbum"
+  ],
+  [
+   0.0,
+   "Altissimi"
+  ],
+  [
+   55.5,
+   "etérnum."
+  ],
+  [
+   69.3,
+   "tissimi"
+  ],
+  [
+   47.7,
+   "obumbrábit"
+  ],
+  [
+   7.6,
+   "respondens"
+  ],
+  [
+   20.8,
+   "RW."
+  ],
+  [
+   36.6,
+   "pà-"
+  ],
+  [
+   46.7,
+   "Y."
+  ],
+  [
+   46.7,
+   "Páries"
+  ],
+  [
+   17.6,
+   "benedicta"
+  ],
+  [
+   65.0,
+   "R."
+  ],
+  [
+   51.1,
+   "Fílium,"
+  ],
+  [
+   54.4,
+   "gnum"
+  ],
+  [
+   28.9,
+   "eetérnum."
+  ],
+  [
+   49.0,
+   "Jesse,"
+  ],
+  [
+   51.2,
+   "——"
+  ],
+  [
+   44.4,
+   "i."
+  ],
+  [
+   39.6,
+   "spiritus"
+  ],
+  [
+   43.7,
+   "KR."
+  ],
+  [
+   0.0,
+   "Rr."
+  ],
+  [
+   2.1,
+   "—obumbrábit"
+  ],
+  [
+   57.1,
+   "tibi."
+  ],
+  [
+   52.7,
+   "Ideóque"
+  ],
+  [
+   24.3,
+   "terree."
+  ],
+  [
+   35.6,
+   "Ana.Mis-"
+  ],
+  [
+   50.2,
+   "desponsa-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

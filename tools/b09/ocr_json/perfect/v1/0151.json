@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 151,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "C\nFERIA TERTIA AI\net derísum his, qui sunt in circuitu nostro.\n\nPosuisti nos in similitudinem\ngéntibus : * commotiónem cápitis in pópulis.\n\nTota die verecundia mea contra me est, * et confusio facici\nmeae coopéruit mc.\n\nA voce exprobrántis, et obloquéntis : * a fácie inimici, et\npersequéntis. :\n\nHæc ómnia venérunt super\nnos, nec oblíti sumus te : * et\ninique non égimus in testaménto tuo.\n\nEt non recéssit retro cor nostrum : * et declinásti sémitas\nnostras a via tua :\n\nQuóniam humiliàsti nos in\nloco afllictiónis, * et coopéruit\nnos umbra mortis.\n\nSi oblíti sumus nomen Dei\nnostri, * et si expándimus manusnostras ad deum aliénum :\n\nNonne Deus requíret ista? *\nipse enim novit abscóndita\ncordis.\n\nQuóniam propter te mortificámur tota die : * æstimáti sumus sicut oves occisiónis.\n\nExsurge, quare obdórmis Dó--\nmine? * exsurge, et ne repel\nlas in finem.\n\nQuare fáciem tuam avértis, *\noblivisceris inópiæ nostre et\ntribulatiónis nostræ?\n\nQuóniam humiliáta est in\npulvere ánima nostra : * conglutinátus est in terra venter\nnoster.\n\nExsurge Dómine, ádjuva\nnos :* et rédime nos propter\nnomen tuum.\n\nPsalmus 44.\n\nEructavit cor meum verbum bonum : * dico ego\nópera mea regi.\n\nrROED. — 3\n\nLingua mea cálamus scribæ,*\nvelóciter scribéntis.\n\nSpeciósus forma præ filiis hóminum, $ diffusa est grátia in\nlábiis tuis : * proptérea benediíxit te Deus in aetérnum.\n\nAccingere gládio tuo super\nfemur tuum, * potentíssime,\n\nSpécie tua et pulchritudine\ntua * inténde, próspere procéde, et regna,\n\nPropter veritátem et mansuetudinem, et justitiam : * et deducet te mirabiliter déxtera\ntua.\n\nSagíttæ tuæ acutæ, * pópuli\nsub te cadent, * in corda inimicórum regis.\n\nSedes tua Deus in saeculum\nseculi : * virga directiónis\nvirga regni tui.\n\nDilexísti justitiam, et odisti\niniquitátem : * proptérea unxit\nte Deus Deus tuus óleo lætítiæ præ consórtibus tuis.\n\nMyrrha, et gutta, et cásia a\nvestiméntis tuis, a dómibus\neburneis : * ex quibus delectavérunt te fíliæ regum in honóre tuo.\n\nAstitit regina a dextris tuis in\nvestítu deauráto : * circumdata\nvarietáte.\n\nAudi filia, et vide, et inclína\naurem tuam : * et obliviscere\npópulum tuum, et domum patris tuis.\n\nEt concupiscet rex decórem\ntuum : * quóniam ipse est Dóminus Deus tuus, et adoràbunt eum.\n\nEt filiæ Tyri in munéribus *\nvultum tuum deprecabuntur :\nomnes divites plebis.\n\nOmnis glória ejus filiæ rc-\ngis ab intus, * in fímbriis\naureis circumamícta varietá-\n\ntibus.",
+ "chars": 2404,
+ "word_count": 427,
+ "mean_conf": 90.02,
+ "weak_pct": 6.56,
+ "weak_words": [
+  [
+   23.6,
+   "C"
+  ],
+  [
+   54.1,
+   "Posuisti"
+  ],
+  [
+   60.3,
+   "facici"
+  ],
+  [
+   35.0,
+   "meae"
+  ],
+  [
+   57.8,
+   ":"
+  ],
+  [
+   47.1,
+   "humiliàsti"
+  ],
+  [
+   61.1,
+   "Dó--"
+  ],
+  [
+   0.0,
+   "repel"
+  ],
+  [
+   52.9,
+   "inópize"
+  ],
+  [
+   60.8,
+   ":*"
+  ],
+  [
+   0.0,
+   "rROED."
+  ],
+  [
+   65.5,
+   "scribze,*"
+  ],
+  [
+   27.7,
+   "$"
+  ],
+  [
+   54.9,
+   "benedií-"
+  ],
+  [
+   34.2,
+   "saeculum"
+  ],
+  [
+   0.0,
+   "justitiam,"
+  ],
+  [
+   61.9,
+   ":"
+  ],
+  [
+   61.9,
+   "*"
+  ],
+  [
+   54.5,
+   "fílize"
+  ],
+  [
+   69.2,
+   "deauráto"
+  ],
+  [
+   69.2,
+   ":"
+  ],
+  [
+   43.5,
+   "circümdata"
+  ],
+  [
+   69.3,
+   "varietáte."
+  ],
+  [
+   53.0,
+   "obliviscere"
+  ],
+  [
+   3.9,
+   "divites"
+  ],
+  [
+   68.6,
+   "rc-"
+  ],
+  [
+   27.8,
+   "||"
+  ],
+  [
+   27.8,
+   "aureis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

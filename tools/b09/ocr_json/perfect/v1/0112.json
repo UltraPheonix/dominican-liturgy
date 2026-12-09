@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 112,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "26 AD PRI\n\nnoster... Et ne nos inducas in\ntentatiónem. Rr. Sed libera nos\na malo.\n\ny. Réspice Dómine in servos\ntuos, et in ópera tua, et dirige\nfílios eórum. Rr. Et sit splendor\nDómini Dei nostri super nos,\net ópera mánuum nostrárum\ndirige super nos : et opus mánuum nostrárum diírige.\n\nOratio absque Orémus.\n\nIRIGERE et sanctificáre diD gnéris Dómine sancte, Pater omnípotens, ætérne Deus,\nhódie corda et córpora nostra\nin lege tua, et in opéribus mandatórum tuórum; ut hic, et in\naetérnum, te auxiliánte, semper salvi esse mereámur : Per\nChristum Dóminum nostrum.\nHy. Amen.\n\nPostea dicto Jube Domne\nbenedícere,, si de Evangelio\nlegendum fuerit, detur Benedictio : Divinum auxilium\nmáneat semper nobiscum.\nHN. Amen.\n\n4 Si vero de Constitutionibus,\ndetur Benedictio : Reguláribus\ndisciplínis ínstruat nos Magiíster cæléstis. Ij. Amen.\n\nData Benedictione, sequitur\nLectio de Evangelio, vel de\nConstitutionibus.\n\n« Fratres qui extra Chorum\naut Capitulum sunt, si Evangelium proprium in promptu\nnon habuerint, dicant :\n\nSecundum Joánnem. Cap. 1.\n\nnh princípio erat Verbum, et\nVerbum erat apud Deum, et\nDeus erat Verbum. Hoc erat\nin princípio apud Deum. Omnia per ipsum facta sunt : et\nETIOSA.\n———— —————————\n\nsine ipso factum est nihil. Tu\nautem Dómine miserére nostri.\nRy. Deo grátias.\n\n* De Constitutionibus extra\nChorum aut Capitulum dicatur\n\nLectio. Prolog.\n\nUONIAM ex pracépto Ré-\n\ngulae jubémur habére cor\nunum et ánimam unam in Dómino : justum est ut qui sub\nuna Régula et unius professiónis voto vivimus, unifórmesin\nobservántiis canóniczee Religiónis inveniámur. Tu autem\nDómine miserére nostri. Ry.\nDeo grátias.\n\nFinita Lectione de Evangelio\nvel de Constitutionibus, dicatur :\n\nCommemorátio Fratrum, Sorórum, Familiárium, Benefactórum defunctórum Ordinis\nnostri.\n\nRequiéscant in pace. E.\nAmen.\n\nPsalmus t16.\n\nLaudate Dóminum omnes\ngentes : * laudáte eum omnes pópuli.\n\nQuóniam confirmáta est super nos misericórdia ejus : * et\nvéritas Dómini manet in ætérnum.\n\nGlória Patri, et Fílio... Sicut\nerat...\n\nY. Osténde nobis Dómine misericórdiam tuam. Rr. Et salutáre tuum da nobis.\n\nDóminus vobíscum. H. Et\ncum spiritu tuo.\n\nOrémus. Oratio.\n\nAfnesss nostras,quaesumus\n.À. Dómine,aspirándo praeveni et adjuvándo proséquere :\nut cuncta nostra operátio a te\n\nP ——ÓÀ—!",
+ "chars": 2266,
+ "word_count": 369,
+ "mean_conf": 89.12,
+ "weak_pct": 7.86,
+ "weak_words": [
+  [
+   4.6,
+   "Rr."
+  ],
+  [
+   17.9,
+   "libera"
+  ],
+  [
+   61.9,
+   "fílios"
+  ],
+  [
+   13.2,
+   "dirige"
+  ],
+  [
+   55.6,
+   "diírige."
+  ],
+  [
+   9.8,
+   "zetérne"
+  ],
+  [
+   16.1,
+   "aetérnum,"
+  ],
+  [
+   27.8,
+   "Hy."
+  ],
+  [
+   46.2,
+   "benedícere,,"
+  ],
+  [
+   0.0,
+   "Divinum"
+  ],
+  [
+   48.9,
+   "HN."
+  ],
+  [
+   58.1,
+   "4"
+  ],
+  [
+   30.9,
+   "Magií-"
+  ],
+  [
+   52.3,
+   "ceeléstis."
+  ],
+  [
+   45.1,
+   "Ij."
+  ],
+  [
+   35.8,
+   "nh"
+  ],
+  [
+   40.4,
+   "————"
+  ],
+  [
+   22.9,
+   "—————————"
+  ],
+  [
+   56.2,
+   "Ry."
+  ],
+  [
+   43.8,
+   "pracépto"
+  ],
+  [
+   41.9,
+   "Dó-"
+  ],
+  [
+   26.4,
+   "canóniczee"
+  ],
+  [
+   54.6,
+   "E."
+  ],
+  [
+   65.1,
+   "Rr."
+  ],
+  [
+   28.1,
+   "Afnesss"
+  ],
+  [
+   16.8,
+   ".À."
+  ],
+  [
+   40.2,
+   "praeve-"
+  ],
+  [
+   10.7,
+   "P"
+  ],
+  [
+   0.0,
+   "——ÓÀ—!"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

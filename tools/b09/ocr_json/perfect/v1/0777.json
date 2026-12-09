@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 777,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "DIE Hl. DECEMBRIS. E. ]\n\nmo loco cum aromátibus sepe-\nlívit.\n\ns.Qui persequebántur justum,\ndemersisti eos Dómine in pro-\n(ándum : et in ligno crucis dux\njusti fuísti. .\nCapitulum Jam non estis hóspites., Hymnus ætérna Christi\nmunera.et Y. Annuntiavérunt.\nde Communi Apostolorum,\npag. 33^.\nAd Benedictus Ana. Concéde\nnobis hóminem justum, redde\nnobis hóminem sanctum : ne\ninterfícias hóminem Deo carum, justum, mansuétum et\npium. Oratio.\nMajestatem tuam Dómine\nsuppliciter exorámus : ut\nsicut Ecclesiæ tuæ beátus An-\n\ndréas Apóstolus éxstitit prædicátor et rector, ita apud te sit\n\npro nobis perpétuus intercéssor. Per.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\nCapitula, E E. et XY. de Communi Apostolorum, pag. 45*,\nOratio Majestátem tuam., ut\nin Laudibus.\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. Salve\ncrux pretiósa, suscipe disciípulum ejus, qui pepéndit in te\nmagíster meus Christus. Psalmus Dixit Dóminus. cum ceteris de Communi Apostolorum,\npag. 34*.\n\nCapitulum Jam non estis hóspites.,HymnusExsultet caelum\nlaudibus. et V. In omnem terram. ut in j. Vesperis de eodem\nCommuni, pag. 26*.\n\nAd Magnificat Ana. Cum pervenisset beátus Andréas ad\nlocum ubi crux paráta erat,\nexclamávit et dixit : O bona\n\n—M M\nJOANNIS A VERCELLIS. — 601\n\ncrux, diu desideráta, et jam\nconcupiscénti ánimo præparáta, securus et gaudens vénio\nad te : ita et tu exsultans suscipias me discipulum ejus, qui\npepéndit in te,\n\nOratio Majestátem tuam. ut\nin Laudibus.\n\nPER OCTAVAM S. ANDREJE.\n\nAd Memoriam in Laudibus\nAua. Biíduo vivens pendébat in\ncruce proChristi nómine beátus\nAndréas, et docébat pópulum.\n.. V. Annuntiavérunt ópera Dei.\nEr. Et facta ejus intellexérunt,\n\nOratio Majestátem tuam. ut\nin Laudibus Festi.\n\nAd Memoriam in Vesperis\nAna. Beátus Andréas orábat\ndicens : Dómine Rex atérna\nglóriæ, suscipe me pendéntem\nin patibulo.\n\nY. Diléxit Andréam Dóminus.\nE. In odórem suavitátis.\n\nOratio Majestátem tuam. ut\nsupra in Laudibus Festi.\n\n? Octava die S. Catharinæ\nD vizivis et Martyris fiat\nMemoria in utrisque Vesperis\net Laudibus B. Joannis a Vercellis, ut suo loco ponitur. Si\ntamen Dominica j. Adventus\nin die ij. Decembris evenerit,\nMémoria de Octava die S. Catharinæ fiat illo anno in Officio\nDominice. Memoria vera de\nS. Bibiana Virgine et Martyre\nsemper fiat in Officio B. Joannis ad j. Vesperas et Laudes.\n\nDIE II. DECEMBRIS.\nB. JOANNIS A VERCELLIS\nCONF. ORD. PRJED, DUPLEX,\nQuæ hic notata non sunt fiant\nde Communi unius Confessoris.",
+ "chars": 2415,
+ "word_count": 409,
+ "mean_conf": 90.09,
+ "weak_pct": 7.33,
+ "weak_words": [
+  [
+   21.9,
+   "E7777"
+  ],
+  [
+   60.2,
+   "Hl."
+  ],
+  [
+   6.3,
+   "DECEMBRIS."
+  ],
+  [
+   49.6,
+   "—--"
+  ],
+  [
+   57.5,
+   "|"
+  ],
+  [
+   49.1,
+   "lívit."
+  ],
+  [
+   67.4,
+   "(ándum"
+  ],
+  [
+   39.5,
+   "fuísti."
+  ],
+  [
+   68.0,
+   "."
+  ],
+  [
+   52.6,
+   "Hymnus"
+  ],
+  [
+   52.6,
+   "ZEtérna"
+  ],
+  [
+   63.3,
+   "münera.et"
+  ],
+  [
+   22.1,
+   "33^."
+  ],
+  [
+   44.2,
+   "E"
+  ],
+  [
+   52.6,
+   "XY."
+  ],
+  [
+   63.3,
+   "Ana."
+  ],
+  [
+   26.3,
+   "disciípu-"
+  ],
+  [
+   13.2,
+   "spites.,HymnusExsültet"
+  ],
+  [
+   58.1,
+   "Afia."
+  ],
+  [
+   32.7,
+   "—M"
+  ],
+  [
+   50.0,
+   "M"
+  ],
+  [
+   60.0,
+   "—"
+  ],
+  [
+   68.2,
+   "Oratio"
+  ],
+  [
+   52.8,
+   "Aüa."
+  ],
+  [
+   52.5,
+   "Biíduo"
+  ],
+  [
+   28.4,
+   ".."
+  ],
+  [
+   40.8,
+   "atérna"
+  ],
+  [
+   23.2,
+   "?"
+  ],
+  [
+   64.6,
+   "vizivis"
+  ],
+  [
+   49.0,
+   "ORD."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

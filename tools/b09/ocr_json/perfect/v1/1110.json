@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1110,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "1024 PER OCTAVAM ANNUNTI^\n\nAd Memoriam in Vesperis\nAna. Hzc est dies, quam fecit\nDóminus : hódie Dóminus aftflictiónem pópuli sui respéxit, et\nRedemptiónem misit : hódie\nmortem, quam fémina íntulit,\nfémina fugávit : hódie Deus\nhomo factus id quod fuit permánsit, et quod non erat assumpsit. Ergo exórdium nostræ Redemptiónis devóte recolámus, et exsultémus dicéntes : Glória tibi Dóminc.\n\nY. Roráte caeli désuper, et nubes pluant justum. RH. Aperiátur terra, et gérminet Salvatórem. Oratio.\n\nDeus, qui de beátæ Mariæ\n\nVírginis utero Verbum\ntuum, Angelo nuntiánte, carnem suscípere voluisti : praesta\nsupplicibus tuis ut qui vere\neam Genitricem Dei crédimus,\nejus apud te intercessiónibus\nadjuvémur. Per eumdem.\n\n* Quando tamen Dominica in\nRamis Palmarum infra Octavam Annuntiationis B. Mariae\nVirginis evenerit, Memoria de\nipsa Octava in Laudibus ac\nVesperis Dominicæ et subsequentium Feriarum omittatur\nillo anno.\n\n1 veroinfra Octavam Annuntiationis B. Mariæ V., Tempore Quadragesimæ, de ipsa\nOctava agatur Officium,omnia\nfiant ut hic notatum est.\nAD MATUTINUM.\nInvitatorium Ave María. et\nHymnus Quem terra. ut in\nlF'esto, pag. 1014.\nIN NOCTURNO.\nSuper novem Psalmos de Festo (pag. 1014. et sequentibus)\nsingulis diebus una tantum\nATIONIS P. M. V. TEMP, QUADR\n\n. ——\nAntiphona, qua pro prima\nsecunda, tertia vel quarta die\nrespective suoloco posita fuerit.\nVersiculus ante Lectiones se.\ncundum Ordinem Nocturno.\nrum, scilicet :\nfT Feria secunda et Feria\nquinta Y. Ex Sion spécies de.\ncóris ejus. y. Deus noster ma.\nniféste véniet.\n\n* Feria tertia et Feria sexta\nY. Egrediétur virga de radice\nJesse. E. Et flos de radice ejus\nascéndet.\n\n* Feria quarta et Sabbato\nY.Egrediétur Dóminus deloco\nsancto suo. Ey. Véniet ut salvet\npópulum suum.\n\nAnte Lectiones dentur quotidie tres sequentes Benedictiones.\n\nAnte j. Lectionem Benedictio.\n\nEvangeélica léctio sit nobis salus et protéctio. ly. Amen.\nAnte ij. Lectionem Benedi-\nctio. In omni tribulatióne et\nangustia subvéniat nobis pia\nVirgo María. Ey. Amen.\nAnte iij. Lectionem Benedi-\nctio. Ad societátem cívium su-\npernórum perducat nos Regina\nangelórum. ly. Amen.\nLectio prima et Lectio se-\ncunda de Homilia Feriæ occurrentis; tertia proprio loco\nnotata pro prima, secunda,\ntertia vel quarta die respective.\nResponsoria tria ex sequentibus secundum Feriam, scilicet:\n* Feria secunda et Feria\nquinta ER. j. Non auferétur\nsceptrum de Juda, et dux de\nfémore ejus, donec véniat qu!\nmitténdus est : * Et ipse ent\nexspectátio géntium. Y. Puk\nchrióres sunt óculi ejus vinO,\n/ et dentes ejus lacte candidióulame—M",
+ "chars": 2549,
+ "word_count": 420,
+ "mean_conf": 90.41,
+ "weak_pct": 6.67,
+ "weak_words": [
+  [
+   43.7,
+   "ANNUNTI^"
+  ],
+  [
+   68.6,
+   "Hzc"
+  ],
+  [
+   36.9,
+   "aftfli-"
+  ],
+  [
+   67.2,
+   "Deus"
+  ],
+  [
+   54.3,
+   "stree"
+  ],
+  [
+   56.7,
+   "RH."
+  ],
+  [
+   58.5,
+   "Marize"
+  ],
+  [
+   62.3,
+   "voluisti"
+  ],
+  [
+   1.4,
+   "praesta"
+  ],
+  [
+   57.0,
+   "Dominicze"
+  ],
+  [
+   39.2,
+   "Quadragesimze,"
+  ],
+  [
+   62.6,
+   "lF'esto,"
+  ],
+  [
+   69.9,
+   "diebus"
+  ],
+  [
+   67.5,
+   "P."
+  ],
+  [
+   37.9,
+   "|respective"
+  ],
+  [
+   54.8,
+   "y."
+  ],
+  [
+   67.7,
+   "radice"
+  ],
+  [
+   31.4,
+   "Evangeélica"
+  ],
+  [
+   66.7,
+   "Ey."
+  ],
+  [
+   15.2,
+   "nos"
+  ],
+  [
+   15.2,
+   "Regina"
+  ],
+  [
+   55.1,
+   "Ferize"
+  ],
+  [
+   39.3,
+   "sequenti-"
+  ],
+  [
+   22.3,
+   "ER."
+  ],
+  [
+   23.1,
+   "vinO,"
+  ],
+  [
+   40.5,
+   "/"
+  ],
+  [
+   0.0,
+   "ulame—M"
+  ],
+  [
+   58.3,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

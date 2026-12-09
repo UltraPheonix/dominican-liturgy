@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1187,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "DIE XXIV. APRILIS. SS. CO\n\nEN -—\nmigrávit ad Christum. Ejus\nvenerándum caput Romae servátur ad Velum áureum; quod\nZacharías Papa in theca repértum cum greca inscriptióne\nibdeem recóndidit. Rédditus\nest hic sanctus Martyr toti\nOriénti et Occidénti váriis miráculis clarissimus, a régibus\nétiam in bello sæpius invocátus. Romána quoque Ecclésia\ninter Sanctos, quos præcipue\nadvérsus fídei hostes invocáre\nconsuévit, sanctum Geórgium\ncumprímis ut singulárem patrónum venerátur.\n* Tempore Resurrectionis,\nMemoria de Cruce in Laudibus, si de S. Georgio fiat Officium Simplex extra Octavam\nSolemnem.\nAua. Crucifíxus surréxit a\nmórtuis, et redémit nos, alleluia, alleluia.\nY. Dicite in natiónibus. et\nOratio Deus, qui pro nobis.,\nut supra ad Memoriam de\nCruce in Vesperis.\n\nAD PRETIOSA.\nEvangelium Ego sum vitis\nvera., pag. 1100.\n\n! festum sanctissimæ Coronie spineze Domini impeditum fuerit, nec sit intra Tempus Paschale aliqua Feria vacans in quam transferri queat,\ndie iv. Maii celebrabitur, et\nfestum S. Monicæ transferetur\nsuo ordine in aliquam l'eriam\nvacantem.\nDIE XXIV. APRILIS.\nSS. CORONJE SPINE/E\nDOMINI.\nTOTUM DUPLEX.\nSuper Psalmos ABa. Summum Regem glóriæ spinis coJRON/E SPINE/E DOMINI. I10I\n\nronátum ridet plebs perfidiæ\nmorti condemnátum, alleluia.\nPsalmus Laudáte pueri. cum\nceteris, pag. 148.\n\nCapitulum. Cant. 35.\nGREDIMINI et vidéte filice\nSion regem Salomónem in\n\ndiadémate, quo coronávit illum mater sua.\n\nHN. Felix Spina, cujus aculei\nguttis rubent roris sanguinei,\n* Vires frangunt regis tartárei,\nseras pandunt regni sidérei,\nAlleluia. V. O Spinárum imménsa glória, quæ tot nobis\n\nprastant remédia. — Vires\nfrangunt. Glória. Alleluia.\nHymnus.\n\nTERNO Regi glóriæ\nDevóta laudum cántica\nFidéles solvant hódie\nPro Coróna Domínica.\n\nCoRoNaT Regem ómnium\nCoróna contuméliæ,\n\nCujus nobis oppróbrium\nCorónam confert glóriæ.\n\nDE spinárum aculeis\nChristi Coróna pléctitur,\nQua minístris tartáreis\nMundi potéstas tóllitur.\n\nConoNA Christi cápitis\nSacro perfusa sánguine,\nPanis solutis débitis,\n\nReos purgat a crímine.\n\n* Penultima Stropha\n'Tempore Resurrectionis :\nQu/EsUMUS, Auctorómnium,\n\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\n\n*Tlenultima Stropha\n\nTempore Ascensionis :\n\nTU esto nostrum gáudium,\nQui es futurus praemium :\nSit nostra in te glória,\n\nPer cuncta semper sæcula.\n\n—",
+ "chars": 2316,
+ "word_count": 350,
+ "mean_conf": 89.11,
+ "weak_pct": 8.0,
+ "weak_words": [
+  [
+   47.7,
+   "EN"
+  ],
+  [
+   27.5,
+   "-—"
+  ],
+  [
+   55.5,
+   "greca"
+  ],
+  [
+   34.9,
+   "ibdeem"
+  ],
+  [
+   47.2,
+   "clarissimus,"
+  ],
+  [
+   58.8,
+   "Aüa."
+  ],
+  [
+   64.0,
+   "Ego"
+  ],
+  [
+   52.6,
+   "|!"
+  ],
+  [
+   60.7,
+   "l'eriam"
+  ],
+  [
+   55.4,
+   "CORONJE"
+  ],
+  [
+   58.8,
+   "glórize"
+  ],
+  [
+   26.1,
+   "JRON/E"
+  ],
+  [
+   54.6,
+   "condemnátum,"
+  ],
+  [
+   29.4,
+   "filice"
+  ],
+  [
+   56.6,
+   "HN."
+  ],
+  [
+   33.4,
+   "aculei"
+  ],
+  [
+   48.0,
+   "Glória."
+  ],
+  [
+   48.4,
+   "CoRoNaT"
+  ],
+  [
+   68.6,
+   "contumélize,"
+  ],
+  [
+   8.9,
+   "aculeis"
+  ],
+  [
+   66.1,
+   "minístris"
+  ],
+  [
+   38.9,
+   "ConoNA"
+  ],
+  [
+   67.8,
+   "Panis"
+  ],
+  [
+   61.0,
+   "'Tempore"
+  ],
+  [
+   23.5,
+   "Qu/EsUMUS,"
+  ],
+  [
+   23.5,
+   "Auctorómnium,"
+  ],
+  [
+   0.0,
+   "*Tlenultima"
+  ],
+  [
+   67.1,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.03
+}

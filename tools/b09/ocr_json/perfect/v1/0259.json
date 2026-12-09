@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 259,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "INFRA HEBDOM.\n\nAD LAUDES\n\nET PER HORAS ANTIPHON/E,\n1. Ecce. in. nubibus cæli Dóminus véniet cum potestáte\nmagna, alleluia. Psalmus Dóminus regnávit. cum ceteris,\n\nar. 17.\n\nPAR eis fortitudinis nostrae\nSion Salvátor, ponétur in ea\nmurus et antemurále : aperíte\nportas, quia nobíscum Deus,\nalleluia.\n\n; Ecce apparébit Dóminus,\net non mentiétur : si moram\nfécerit, exspécta eum, quia\nvéniet, et non tardábit, alleluia.\n\n4. Montes et colles cantábunt\ncoram Deo laudem, et ómnia\nligna silvárum plaudent mánibus : quóniam véniet dominátor Dóminus in regnum ætérnum, alleluia, alleluia.\n\ns. Ecce Dóminus noster cum\nvirtáte véniet, et illuminábit\nóculos servórum suórum, alleluia.\n\nCapitulum Ecce dies véniunt.,\nHymnus Vox clara ecce intonat et Y. Vox clamántis.,\npag. 20. et pag. 21.\n\nAd Benedictus Ana. Joánnes\nautem, cum audisset in vínculis ópera Christi, mittens duos\nex discípulis suis, ait illi : Tu\nes qui venturus es, an álium\nexspectámus? Oratio.\n\nXcITA, Dómine, corda no-\n\nstra ad præparándas Unigéniti tui vias : ut per ejus\nadvéntum purificátis tibi méntibus servíre mereámur : Qui\ntecum vivit.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\nCapitula, K;K. et XY. de Adventu, ut in Psalterio.\nIl. ADVENTUS. 173\n\n, AD VESPERAS.\n\nAntiphona super Psalmos et\nPsalmi ut in Dominicis per\nannum, pag. 124.\n\nCapitulum Ecce dies véniunt.\net Hymnus Cónditor alme siderum., pag. 127.\n\nV. Roráte celi désuper, et\nnubes pluant justum. E. Aperiátur terra et gérminet Salvatórem.\n\nAd Magnificat Ana. Ite, dícite Joánni : Cæci vident, et\nsurdi áudiunt : claudi curántur, leprósi mundántur.\n\nOratio Excita Dómine corda\nnostra., ut in Laudibus.\n\nFERIA SECUNDA.\n\nDe Isaía Prophéta.\nLectio j. Cap. 16.\nTre Agnum Dómine do-\n\nminatórem terræ, de Petra desérti ad montem filiæ\nSion. Et erit : sicut avis fugiens, et pulli de nido avolántes, sic erunt filie Moab in\ntranscénsu Arnon. Ini consílium, coge concilium : pone\nquasi noctem umbram tuam\nin merídie : abscónde fugiéntes, et vagos ne prodas. Habitábunt apud te prófugi mei :\nMoab esto latíbulum eórum a\nfácie vastatóris. Hæc dicit\nDóminus Deus : Convertímini\nad me, et salvi éritis.\nE. Deo grátias.\nLectio ij.\nINITUS est enim pulvis,\nconsummátus est miser :\ndefécit qui conculcábat terram. Et praeparábitur in misericórdia sólium, et sedébit super illud in veritáte in tabernáculo David, judicans et\nquaerens judícium, et velóciter reddens quod justum cest.",
+ "chars": 2378,
+ "word_count": 405,
+ "mean_conf": 90.67,
+ "weak_pct": 4.44,
+ "weak_words": [
+  [
+   4.0,
+   "ANTIPHON/E,"
+  ],
+  [
+   60.4,
+   "1."
+  ],
+  [
+   63.2,
+   "czeli"
+  ],
+  [
+   18.3,
+   "PAR"
+  ],
+  [
+   13.6,
+   "eis"
+  ],
+  [
+   0.0,
+   ";"
+  ],
+  [
+   67.7,
+   "s."
+  ],
+  [
+   64.3,
+   "virtáte"
+  ],
+  [
+   53.2,
+   "exspectámus?"
+  ],
+  [
+   18.0,
+   "géniti"
+  ],
+  [
+   0.0,
+   "K;K."
+  ],
+  [
+   14.2,
+   "XY."
+  ],
+  [
+   65.5,
+   "Antiphona"
+  ],
+  [
+   68.9,
+   "E."
+  ],
+  [
+   61.8,
+   "Tre"
+  ],
+  [
+   0.0,
+   "filie"
+  ],
+  [
+   64.7,
+   "fácie"
+  ],
+  [
+   62.0,
+   "praeparábitur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

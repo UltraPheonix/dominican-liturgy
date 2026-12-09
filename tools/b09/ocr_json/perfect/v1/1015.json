@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 1015,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "ge ÀÓÓEET\nDIE XXI. FEBRUAI\n\ndimíttam. Glória. Ténui eum, |:\nnec dimittam.\nIN III. NOCTURNO.\nHomilia ut in Festo, pag. 909. |.\nnisi legenda fuerit aliqua IHo- |.\nmilia de Tempore.\nTria E'R.. ut in Festo, ibidem. |.\n*« infra Septuagesimam,\nreincipiatur Ey. ix. O sponsa\nChristi.,et omittatur Canticum\nTe Deum laudámus.\n\nDIE XXI. FEBRUARII.\nB. AIMONIS\nCONF. ORD. PR/ED.\n\nDUPLEX. Oratio.\n\nOmnipotens et miséricors\n\nDeus, cui servíre regnáre\nest : per mérita et intercessiónem beáti Aimónis Confessóris\ntui, quem eximium fidei propugnatórem effecisti, concéde\nut mandátis tuis fidéliter serviéntes in terris, ætérno regno\npérfrui cum ipso mereámur in\ncelis. Per.\n\nIn j. Vesperis et Laudibus\nMemoria S. Valentini Martyris, Oratio.\n\nRAESTA, quaesumus omnipotens Deus : ut qui beáti\n\nValentini Mártyris tui natalítia cólimus, a cunctis malis\nImminéntibus ejus intercessióne liberémur. Per.\n\nIN I. NOCTURNO.\nLectiones Beátus vir. de Communi unius Confessoris non\nPontificis, pag. 81*.\n\nIN II. NOCTURNO.\nLectio iv.\nAo Taparéllus SavilianénSis, exeunte sæculo déci-\n\nmo quarto ex clarissima Laan 2\n\ngnásci cómitum stirpe progénitus, piéque ac liberáliter\ninstitutus, ab adolescéntia córporis animique dótibus ornátus appáruit. Confirmáta ætáte, blandiénti mundo nuntium\nremíttens, Praedicatórum Ordinis Institutum ampléxus est.\nUt autem idóneus evangélicae\nmessis Operárius eváderet,\nmortificatióni carnis, humilitáti, paupertáti, mansuetudini\nceterisque apostólico hómine\ndignis virtutibus excoléndis\nmagnam curam impéndit. Ex\nsacris vero studiis talem sibi\neruditiónem comparávit, ut\ndeinceps, non privátim modo\ndocére, verum étiam in Taurinénsi Universitáte divínas lítteras summa cum laude profitéri potuerit. Ad hæc férvidis\nad pópulum sermónibus cathólicam fidem bonósque mores\ntuéri ccepit, ac Dómino benedicénte, multos peccatóres ad\npæniténtiam, plures étiam hæreticórum, qui per ea témpora\nSubalpinas terras intercursárent, ad Ecclésiae sinum revocávit. Hinc beátus Amadéus\nSabáudiæ dux, Viri doctrína\net sanctitáte permótus, eum\nsibi a sacris conciónibus esse\njussit; immo consciéntiæ quoque árbitrum idéntidem adscivisse perhibétur.\nLectio v.\n\nEATO Bartholomaeo Cervé-\n\nrio ab hæréticis perémpto,\nAimo in ejus locum sacrae Inquisitiónis Commissárius ac\ngenerális Vicárius Saviliáni\nconstitutus est, ut cathólicæ\nfídei incolumitáti tum ibi, tum\nvero Albae Pompéiae, Clarásci,\nMonteregáli, Salutiis ac Valle",
+ "chars": 2406,
+ "word_count": 369,
+ "mean_conf": 88.38,
+ "weak_pct": 9.76,
+ "weak_words": [
+  [
+   25.0,
+   "ge"
+  ],
+  [
+   0.0,
+   "ÀÓÓEET"
+  ],
+  [
+   47.8,
+   "|."
+  ],
+  [
+   43.1,
+   "IHo-"
+  ],
+  [
+   66.2,
+   "|."
+  ],
+  [
+   0.0,
+   "E'R.."
+  ],
+  [
+   46.7,
+   "*«"
+  ],
+  [
+   45.6,
+   "PR/ED."
+  ],
+  [
+   37.2,
+   "fidei"
+  ],
+  [
+   0.0,
+   "eetérno"
+  ],
+  [
+   53.7,
+   "celis."
+  ],
+  [
+   61.9,
+   "malis"
+  ],
+  [
+   61.9,
+   "|"
+  ],
+  [
+   53.7,
+   "Imminéntibus"
+  ],
+  [
+   65.3,
+   "II."
+  ],
+  [
+   56.5,
+   "Ao"
+  ],
+  [
+   59.4,
+   "szeculo"
+  ],
+  [
+   56.5,
+   "an"
+  ],
+  [
+   33.4,
+   "2"
+  ],
+  [
+   30.4,
+   "PRAED.,"
+  ],
+  [
+   53.9,
+   "RH."
+  ],
+  [
+   52.0,
+   "remíttens,"
+  ],
+  [
+   61.9,
+   "evangélicae"
+  ],
+  [
+   42.0,
+   "Operárius"
+  ],
+  [
+   61.8,
+   "peeniténtiam,"
+  ],
+  [
+   64.8,
+   "Sabáudize"
+  ],
+  [
+   65.0,
+   "consciéntize"
+  ],
+  [
+   58.7,
+   "visse"
+  ],
+  [
+   19.2,
+   "Bartholomaeo"
+  ],
+  [
+   51.8,
+   "hzeréticis"
+  ],
+  [
+   0.0,
+   "sacrae"
+  ],
+  [
+   65.3,
+   "generális"
+  ],
+  [
+   65.3,
+   "Vicárius"
+  ],
+  [
+   57.3,
+   "incolumitáti"
+  ],
+  [
+   50.6,
+   "Albae"
+  ],
+  [
+   59.2,
+   "Pompéiae,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 311,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "\nINFRA HERD, DOM. IV. POS\n\nDOMINICA IV.\nPOST OCT. TRINITATIS.\n\nIN IL. NOCTURNO.\nIncipit liber secundus Regum.\nLectio J. Cap. i.\nACTUM est autem, postquam\n* mórtuus est Saul, ut David\nreverterétur a cæde Amalec,\net manéret in Siceleg duos\ndies, In die autem tértia appáruit homo véniens de castris\nSaul veste conscíssa, et pulvere\nconspérsus caput. Et ut venit\nad David, cécidit super fáciem\nsuam, et adorávit. Dixitque\nal eum David : Unde venis?\nQui ait ad eum : De castris\n\nIsrael fugi. /\nLectio ij.\nT dixit ad eum David\nQuod est verbum quod\nfactum est? indica mihi. Qui\nait : Fugit pópulus ex proelio,\net multi corruéntes e pópulo\nméórtui sunt : sed et Saul, et\nJónathas filius ejus interiérunt.\nDixitque David ad adolescéntem, qui nuntiábat ei : Unde\nscis quia mórtuus est Saul, et\nJónathas fílius ejus? Et ait\nadoléscens, qui nuntiábat ei :\nCasu veni in montem Gélboe,\ne&t Saul incumbébat super hastam suam : porro currus et\nequites appropinquábant ei, et\nConvérsus post tergum suum,\nvidénsque me vocávit.\nLectio iij.\nUI cum respondissem\n Adsum : dixit mihi : Quisnam es tu? Et aio ad eum :\nAmalecites ego sum. Et locutus est mihi : Sta super me, et\nIntérfice me : quóniam tenent\nme angusti;e, et adhuc tota\nanima mea in me est. Stansque\n[ Suger eum, occídi illum : scié--\n\nbam enim quod vivere non\npóterat post ruínam : et tuli\ndiadéma quod erat in cápite\nejus, et armillam de bráchio\nillius, et áttuli ad te dóminum\nmeum huc.\n\nFERIA SECUNDA.\nDe libro secundo Regum.\nLectio j. Cap. 2.\nGITUR post hzc consuluit\nDavid Dóminum, dicens :\nNum ascéndam in unam de\ncivitátibus Juda? Et ait Dóminus ad eum : Ascénde. Dixitque David : Quo ascéndam?\nEt respóndit ei : In Hebron.\nAscéndit ergo David, et duæ\nuxóres ejus, Achínoanm T\nhelítes, et Abigail uxor Nabal\nCarméli : sed et viros, qui erant\ncum *o, duxit David síngulos\ncum domo sua : et mansérunt\nin óppidis Hebron.\n\nLectio 1.\n;NERUNTQUE viri Juda, et\nunxérunt ibi David, ut\n\nregnáret super domum Juda.\nEt nuntiátum est David, quod\nviri Jabes Gálaad sepelissent\nSaul. Misit ergo David nuntios\nad viros Jabes Gálaad, dixitque\nad eos : Benedícti vos a. Dómino, qui fecístis misericórdiam hanc cum dómino vestro\nSaul, et sepelístis eum,\n\nLectio iij.\n\nT nunc rétribuet vobis quiE dem Dóminus misericórdiam et veritátem : sed et ego\nreddam grátiam, eo quod fecistis verbum istud. Confor-\nténtur manus vestrae, et estóte\nfilii fortitudinis. Licet enim\nmórtuus sit dóminus vester\nSaul, tamen me unxit domus\n; Juda in regem sihi.",
+ "chars": 2473,
+ "word_count": 452,
+ "mean_conf": 89.69,
+ "weak_pct": 7.52,
+ "weak_words": [
+  [
+   43.6,
+   "———"
+  ],
+  [
+   61.6,
+   "HERD,"
+  ],
+  [
+   35.6,
+   "IL."
+  ],
+  [
+   60.9,
+   "J."
+  ],
+  [
+   53.5,
+   "i."
+  ],
+  [
+   69.7,
+   "czede"
+  ],
+  [
+   59.4,
+   "In"
+  ],
+  [
+   67.5,
+   "die"
+  ],
+  [
+   39.6,
+   "/"
+  ],
+  [
+   61.0,
+   "e&t"
+  ],
+  [
+   43.5,
+   "equites"
+  ],
+  [
+   68.4,
+   "Convérsus"
+  ],
+  [
+   69.4,
+   "locü-"
+  ],
+  [
+   51.8,
+   "tus"
+  ],
+  [
+   48.9,
+   "me"
+  ],
+  [
+   0.0,
+   "angüsti;e,"
+  ],
+  [
+   46.8,
+   "anima"
+  ],
+  [
+   34.8,
+   "["
+  ],
+  [
+   0.0,
+   "Suger"
+  ],
+  [
+   46.0,
+   "scié--"
+  ],
+  [
+   26.0,
+   "illius,"
+  ],
+  [
+   45.9,
+   "hzc"
+  ],
+  [
+   30.1,
+   ":"
+  ],
+  [
+   46.7,
+   "duze"
+  ],
+  [
+   43.4,
+   "Achínoanm"
+  ],
+  [
+   62.8,
+   "T"
+  ],
+  [
+   60.5,
+   "1."
+  ],
+  [
+   15.6,
+   ";NERUNTQUE"
+  ],
+  [
+   66.1,
+   "Juda,"
+  ],
+  [
+   57.2,
+   "sepelissent"
+  ],
+  [
+   38.2,
+   "fecístis"
+  ],
+  [
+   38.2,
+   "misericór-"
+  ],
+  [
+   39.0,
+   "vestrae,"
+  ],
+  [
+   47.3,
+   ";"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

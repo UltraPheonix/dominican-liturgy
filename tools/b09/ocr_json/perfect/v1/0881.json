@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 881,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "p m\npiE HII. JAN. IN OCT. S, JOANN\n\nA um\nAD COMPLETORIUM.\n\nSuper Psalmos Ana. Natus\nest nobis hódie Salvátor, qui |!\nest Christus Dóminus, in civi- |*\ntate David.\nAd Nunc dimittis Ana. Alle- |!\nluia, Verbum caro factum est,\nalleluia : et habitávit in nobis,\nalleluia, alleluia.\n\nEADEM DIE III. JANUARII,\nIN OCTAVA S. JOANNIS,\nSI DOMINICA NON FUERIT.\nTRES LECTIONES.\n\nNon dicitur Officium quoti-\ndianum B. Marice Virginis.\n\nIN I. VESPERIS.\n\nAd Memoriam Aua, Valde\nhonorándus est., Y. In omnem\nterram. et Oratio Ecclésiam\ntuam. ut in ij. Vesperis Octavie diei S. Stephani, pag. 787.\n\nMemoria de SS. Innocentibus et de B. Maria Virgine,\nibidem.\n\nAD MATUTINUM.\n\nInvitatorium. Adorémus Regem Apostolórum : * Qui privilégio amóris Joánnem diléxit.\nApóstolum.\n\nHymnusExstltet caelum láudibus., pag. 794.\n\nIN NOCTURNO,\nSuper Psalmos sola Ana.\nJoánnes Apóstolus et Evangelista virgo est eléctus a Dómino, atque inter céteros magis\ndiléctus. Psalmus Cali enaàrrant glóriam Dei cum Octo\nceteris de Communi Apostolorum, pag. 27*. et sequentibus.\nX. Nimis honoráti sunt amíci\ntui Deus. ER. Nimis confortátus\n\nest principatus eórum.\n\n\" Benedictiones secundum\nFeriam, scilicet Feria secunda et Feria quinta Benedictio Benedictióne perpétua.\ncum ceteris duabus; Feria\ntertia et Feria sexta Benedictio\nDeus Pater omnipotens. cum\nceteris duabus; Feria quarta\net Sabbato Benedictio Ille nos\nbenedicat. cum ceteris duabus.\n\nDe Epístola prima beáti\n\nJoánnis Apóstoli.\nLectio j. Cap. 2.\n\nCRIPO vobis filíoli, quoniam\n\nremittuntur vobis peccáta\npropter nomen ejus. Scribo\nvobis patres, quóniam cognovistis eum, qui ab initio est.\nScribo vobis — adolescéntes,\nquóniam vicístis malignum.\nScribo vobis infántes, quóniam\ncognovistis Patrem. Scribo vobis juvenes, quóniam fortes\nestis, et verbum Dei manet in\nvobis, et vicístis malignim.\n\nR. j. In illa die suscípiam te\nservum meum : et ponam te\nsicut signáculum in conspéctu\nmeo : * Quóniam ego elégi te,\ndicit Dóminus. Y. Esto fidélis\nusque ad mortem, et dabo tibi\ncorónam vitæ, — Quóniam\nego elégi te, dicit Dóminus.\n\nLectio ij.\n\nLITE diligere mundum,\nneque ea, quæ in mundo\nsunt. Si quis diligit mundum,\nnon est cáritas Patris in eo :\nquóniam omne, quod est in\nmundo, concupiscéntia carnis\n.|est, et concupiscéntia oculó-\nrum, et supérbia vitae ; qua\n-| non est ex Patre, sed ex mundo\n.| est. Et mundus transit, et con-\ncupiscéntia ejus. eu autem\n;| facit voluntátem Dei, manet\n\nin zgetérnum.",
+ "chars": 2418,
+ "word_count": 405,
+ "mean_conf": 89.13,
+ "weak_pct": 8.4,
+ "weak_words": [
+  [
+   31.1,
+   "p"
+  ],
+  [
+   43.0,
+   "m"
+  ],
+  [
+   57.0,
+   "HII."
+  ],
+  [
+   34.7,
+   "A"
+  ],
+  [
+   36.1,
+   "um"
+  ],
+  [
+   57.0,
+   "qui"
+  ],
+  [
+   57.0,
+   "|!"
+  ],
+  [
+   55.2,
+   "tate"
+  ],
+  [
+   64.7,
+   "|!"
+  ],
+  [
+   59.3,
+   "allelüia"
+  ],
+  [
+   58.0,
+   "alleluia."
+  ],
+  [
+   66.9,
+   "SI"
+  ],
+  [
+   40.5,
+   "Marice"
+  ],
+  [
+   60.0,
+   "Aüa,"
+  ],
+  [
+   69.7,
+   "Re-"
+  ],
+  [
+   39.1,
+   "diléxit."
+  ],
+  [
+   14.9,
+   "Super"
+  ],
+  [
+   28.9,
+   "lista"
+  ],
+  [
+   41.6,
+   "enaàr-"
+  ],
+  [
+   48.4,
+   "ER."
+  ],
+  [
+   59.6,
+   "principatus"
+  ],
+  [
+   59.1,
+   "715,"
+  ],
+  [
+   59.8,
+   "\""
+  ],
+  [
+   66.0,
+   "CRIPO"
+  ],
+  [
+   48.9,
+   "vistis"
+  ],
+  [
+   63.8,
+   "—"
+  ],
+  [
+   0.0,
+   "malignum."
+  ],
+  [
+   55.9,
+   "malignim."
+  ],
+  [
+   54.0,
+   "oculó-"
+  ],
+  [
+   58.5,
+   ".|"
+  ],
+  [
+   0.0,
+   "||cupiscéntia"
+  ],
+  [
+   25.4,
+   "eu"
+  ],
+  [
+   16.1,
+   ";|"
+  ],
+  [
+   60.6,
+   "zgetérnum."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 37,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "ANNIVERSARI\n\nDie 25 Ob. V. F. Nicolái Rodulfii Florentini, Quinquagesimiquinti\nMagistri Ordinis.\n\nJUNIO.\n\nt\n\nDie 7. Ob. V. F. Simónis Lingoniénsis Vigesimiprimi Magístri Ordinis. P.\n\nDie 11. Ob. V. F. Antoníni Bremond Massiliénsis, Sexagesimitértij Magistri Ordinis.\n\nDie 13. Ob. V. F. Joánnis Thomæ\nde Roccabérti Hispáni, Quinquagesimioctávi Magistri Ordinis. P.\n\nDie 16. Ob. V. F. Sixti Fabri\nLucénsis, Quinquagésimi Magistri\nOrdinis.\n\nDie 20. Ob. VV. FF. Eliæ Petragoricénsis Tolosáni, Vigesimisecundi Magistri Ordinis : et Balthasáris de Quinónes Toletani, Sexagesimiquinti Magistri Ordinis.\n\nDie 25. Ob. V. F. Leonárdi Mansuéti Perusini, Trigesimiprími Magistri Ordinis.\n\nJULIO.\n\nDie 6. Ob. V. F. Joánnis de Fe-\nnário, Quadrapesiisecingi Magistri Ordinis.\n\nDie 9. Ob. V. F. Thoma: Hyacin-\n\nthi Cipollétti Asculàni, Septuagési-\nmi Magistri Ordinis. I\n\nDie 12. Anniversárium ómnium\nsepultórum | in Cametériis no.\nstris. — Novem Lectiones.\n\nDie 14, Ob. V. F. Humbérti de\nRomànis, Quinti Magistri Ordinis.\n\nDie 20. Ob. V. F. Francísci Romai, Quadragesimiquínti Magistri\nOrdinis.\n\nDie 27. Ob. V. F. Gerárdi de\nAdaumário, Decimiséptimi Magistri\nOrdinis : qui fuit Sancte. Románæ\nEcclesiæ Cardinális.\n\n, Dic 29. Ob. V. F. Bárnabe Sàxoni de Neápoli, 'Trigesimiquàrti Magistri Ordinis.\nIA ET OBITUS. XXXV.\n\nAUGUSTO\n\nDie 1. Ob. V. F. Jóachim Turriáni Véneti, Trigesimiquinti Magistri Ordinis.\n\nDie 3. Ob. V. F. Hippólyti Mariæ: Beccarie de Monte Regili,\nQuinquagesimiprimi Magistri Ordinis.\n\nDie 4. Ob. V. F. Bartholomæi de\nComátiis Bononiénsis, Trigesimitértii Magistri Ordinis.\n\nDie 7. Ob. V. F. Thomae Firmáni, Vigesimiquárti Magistri Ordinis.\n\nDie 8. Ob. V. F. Hugónis Vaussemáni Galli, Sextidécimi Magistri\nOrdinis.\n\nDie 9. Ob. VV. FF. Hervzi\nNatális Britonis, Quartidécimi Magistri Ordinis : et Joánnis Clarc ,\nGali \"Trigesimiséptimi — Magistri\nOrdinis.\n\nDie ?7. Ob. V. F. Vincéntii Bandélli Lombárdi, Trigesimiséxti Magistri Ordinis.\n\nDie 28. Ob. V. F. Albérti Clàvari Genuénsis, Décimi Magistri Ordinis.\n\nDie 29. Ob. V. F. Angeli Dominici Ancaráni Faventini, Septua-\ngesimiprimi Magístri Ordinis.\n\nDie 30. Ob. V. F. Augustini Galamíni, Quinquagesimitértii Magistri Ordinis : qui fuit sancte Románæ Ecclésiæ Cardinális. P.\n\nSEPTEMBRL\n\nDie 1. Ob. V. F. Berengárii de\nLandóra, \"Tertiidécimi — Magistri\nOrdinis, P\n\nDie5.Anniversárium familiárium\net benefactórum Ordinis nostri.\nNovem Lectiones.\n\nDie 9. Ob. V. F. 'Thomæ de Vio\nCajetáni, 'Trigesimioctávi Magistri\nOrdinis : qui fuit Sanct». Romànæ\nEcclésie Cardinális. P.",
+ "chars": 2519,
+ "word_count": 404,
+ "mean_conf": 88.84,
+ "weak_pct": 8.17,
+ "weak_words": [
+  [
+   45.4,
+   "t"
+  ],
+  [
+   3.9,
+   "Magistri"
+  ],
+  [
+   61.0,
+   "simioctávi"
+  ],
+  [
+   61.9,
+   "Quinquagésimi"
+  ],
+  [
+   41.9,
+   "Magistri"
+  ],
+  [
+   61.1,
+   "Toletani,"
+  ],
+  [
+   59.5,
+   "|"
+  ],
+  [
+   0.3,
+   "Quadrapesiisecingi"
+  ],
+  [
+   46.7,
+   "Hyacin-"
+  ],
+  [
+   54.3,
+   "Asculàni,"
+  ],
+  [
+   42.2,
+   "I"
+  ],
+  [
+   52.5,
+   "|"
+  ],
+  [
+   28.2,
+   "Cametériis"
+  ],
+  [
+   63.8,
+   "mai,"
+  ],
+  [
+   65.7,
+   "Sancte."
+  ],
+  [
+   13.1,
+   "Ecclésize"
+  ],
+  [
+   61.2,
+   ","
+  ],
+  [
+   21.9,
+   "Sàxo-"
+  ],
+  [
+   58.2,
+   "'Trigesimiquàrti"
+  ],
+  [
+   38.5,
+   "OBITUS."
+  ],
+  [
+   32.9,
+   "Beccarie"
+  ],
+  [
+   52.2,
+   "Thomae"
+  ],
+  [
+   51.3,
+   "Hervzi"
+  ],
+  [
+   65.5,
+   "\"Trigesimiséptimi"
+  ],
+  [
+   0.0,
+   "sancte"
+  ],
+  [
+   42.8,
+   "Ecclésiz"
+  ],
+  [
+   69.4,
+   "de"
+  ],
+  [
+   67.5,
+   "—"
+  ],
+  [
+   64.5,
+   "Die5.Anniversárium"
+  ],
+  [
+   25.4,
+   "'Trigesimioctávi"
+  ],
+  [
+   55.6,
+   "Sanct»."
+  ],
+  [
+   16.6,
+   "Ecclésie"
+  ],
+  [
+   52.8,
+   "Cardinális."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

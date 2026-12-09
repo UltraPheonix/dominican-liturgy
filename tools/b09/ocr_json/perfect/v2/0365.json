@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 365,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "\nINFRA HEHBD. DOM.\n\nLectio ij. i\n\ncum hæc dixisset, accéssit | !\n\nad columnam, qua erat ad |!\ncaput léctuli ejus, et pugiónem\nejus, qui in ea ligátus pendé-|\nbat, exsólvit. Cumque evagt\nnásset illum, apprehéndit comam cápitis ejus, et ait ; Confirma me Dómine Deus in hac\nhora. Et percussit bis in cervicem ejus, et abscidit caput\nejus, et ábstulit conopéum ejus\n4 columnis, et evólvit corpus\nejus truncum.\n\nLectio iij.\n\nT post pusillum exivit, et\n\ntrádidit caput Holoférnis\nancillas suae, et jussit ut mitteret illud in peram suam. Et\nexiérunt duæ, seciindum consuetudinem suam, quasi ad\noratiónem, et transiérunt càsra, et gyrántes vallem, venérunt ad portam civitátis. Et\ndixit Judith a longe custódibus\nmurórum : A perite portas, quóniam nobíscum est Deus, qui\nfecit virtutem in Israel.\n\nAD VESPERAS.\nAd Magnificat Ana. Adónai\nDómine Deus magne et mirábilis qui dedísti salutem in\nmanu féminæ, exáudi preces\nservórum tuórum.\n\nDOM. Y. SEPTEMBRIS.\nIN I. NOCTURNO.\nIncipit liber Esther.\n\nLectio j. Cap. 1.\nT\" diébus Assuéri, qui regná-\n. Vit àb India usque ZEthióPlàm super centum viginti\nSeptem provincias : quandc\n*dit in sólio regni sui, Susao\nEiritas regni ejus exórdiuim\nuit. Tértio ígitur anno impéri\n\nsui fecit grande convivium cunctis princípibus, et pueris suis,\nfortíssimis Persárum, et Medórum ínclytis, et præféctis provinciárum coram se, ut osténderet divitias glóriæ regni sui,\nLectio ij.\nASTHI quoque regina fecit\nconvivium feminárum in\npalátio, ubi rex Assuérus manére consuéverat. Itaque die\nséptimo, cum rex esset hilárior,\net post nimiam potatiónem\nincaluisset mero,  præcépit\nMaumam, et Bázatha, et Hárbona, et Bágatha, et Abgatha,\net Zethar, et Charchas, septem\neuntuchis, qui in conspéctu ejus\nministrábant, ut introducerent\nregínam Vasthi coram rege,\npósito super caput ejus diadémate, ut osténderet cunctis pópulis et principibus pulchritudinem illius : erat enim pulchra valde.\nLectio iij.\nU& rénuit, et ad regis impérium, quod per eunuchos mandáverat, venire contémpsit. Unde irátus rex, et\nnimio furóre succénsus, interrogávit sapiéntes, qui ex more\nrégio semper ei aderant, et\nlillórum faciébat cuncta cofisílio, sciéntium leges, ac jura\nmajórum : cui senténtiæ Vasthi\nregina subjacéret, quæ A5suéri\nregis impérium, quod per eunuchos mandáverat, fácére noluisset.\n\n—\n\n: FERIA SECUNDA.\n\ni De libro Esther.\n\nj| Lectio j. Cap. 2.\n) I5 gestis, postquam regis\nD Assuéri indignátio deferi |buerat, recordátus est Vasthi,",
+ "chars": 2443,
+ "word_count": 411,
+ "mean_conf": 87.4,
+ "weak_pct": 10.71,
+ "weak_words": [
+  [
+   1.5,
+   "———"
+  ],
+  [
+   47.7,
+   "HEHBD."
+  ],
+  [
+   65.3,
+   "i"
+  ],
+  [
+   66.3,
+   "!"
+  ],
+  [
+   47.6,
+   "exsólvit."
+  ],
+  [
+   24.5,
+   "evagt"
+  ],
+  [
+   66.9,
+   ";"
+  ],
+  [
+   39.5,
+   "firma"
+  ],
+  [
+   0.0,
+   "percussit"
+  ],
+  [
+   62.4,
+   "cervi-"
+  ],
+  [
+   52.6,
+   "abscidit"
+  ],
+  [
+   64.3,
+   "ábstulit"
+  ],
+  [
+   61.6,
+   "T"
+  ],
+  [
+   27.5,
+   "seciindum"
+  ],
+  [
+   68.6,
+   "suam,"
+  ],
+  [
+   40.8,
+   "oratiónem,"
+  ],
+  [
+   19.5,
+   "cà-"
+  ],
+  [
+   56.1,
+   "A"
+  ],
+  [
+   56.1,
+   "perite"
+  ],
+  [
+   40.5,
+   "regná-"
+  ],
+  [
+   40.4,
+   "."
+  ],
+  [
+   45.9,
+   "àb"
+  ],
+  [
+   60.5,
+   "ZEthió-"
+  ],
+  [
+   60.9,
+   "*dit"
+  ],
+  [
+   61.4,
+   "Susao"
+  ],
+  [
+   40.4,
+   "Eiritas"
+  ],
+  [
+   66.0,
+   ","
+  ],
+  [
+   48.1,
+   "preeféctis"
+  ],
+  [
+   0.5,
+   "nimiam"
+  ],
+  [
+   57.2,
+   " przecépit"
+  ],
+  [
+   38.4,
+   "Hár-"
+  ],
+  [
+   48.1,
+   "euntüchis,"
+  ],
+  [
+   61.5,
+   "U&"
+  ],
+  [
+   15.9,
+   "nimio"
+  ],
+  [
+   38.3,
+   "more"
+  ],
+  [
+   49.9,
+   "aderant,"
+  ],
+  [
+   56.4,
+   "cofisí-"
+  ],
+  [
+   69.6,
+   "regina"
+  ],
+  [
+   49.1,
+   "—"
+  ],
+  [
+   42.5,
+   "j|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

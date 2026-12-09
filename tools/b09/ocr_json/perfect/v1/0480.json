@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 480,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "394 DOMINICA IV. !\n\nLectio viij.\n\nM? enim miráculum est\n\ngubernátio totíus mundi,\nquam saturátio quinque millium hóminum de quinquc\npánibus : et tamen hoc nemo\nmirátur. lllud mirántur hómines, non quia majus est, sed\nquia rarum est. Quis enim et\nnunc pascit univérsum mundum, nisi ille, qui de paucis\ngranis ségetes creat? Fecit\nergo quo modo Deus : unde\nenim multiplicat de paucis\ngranis ségetes, inde in mánibus suis multiplicávit quinque\npanes.\n\nEy. viij. Ecce mitto Angelum\nmeum, qui præcédat te, et custódiat semper : obsérva, et\naudi vocem meam : et inimicus\nero inimícis tuis, et aflligéntes\nte affligam : * Et præcédet te\nAngelus meus. Y. Israel, si\nme audieris, non erit in te\nDeus recens, neque adorábis\nDeum aliénum : ego enim\nDóminus. — Et præcédet te\nAngelus meus.\n\nLectio ix.\n\nOTESTAS enim erat in mánibus Christi; panes autem illi quinque, quasi sémina\nerant, non quidem terræ mandáta, sed ab eo, qui terram\nfecit, multiplicáta. Hoc ergo\nadmótum est sénsibus, quo\nerigerétur mens : et exhibitum\nOculis, ubi exercerétur intelléctus : ut invisibilem Deum per\nvisibilia ópera mirarémur; et\nerécti ad fidem, et purgáti per\nfidem, étiam ipsum invisibilem\nvidére cuperémus, quem de\nrebus visibilibus | invisibilem\n\nnoscerémus.\nN. ix. Audi Israel præcépta\nQUADRAGESIALE. —\n\n. . CH\nDómini, et ea in corde t\nquasi in libro scribe ; * p,\ndabo tibi terram fluéntem |a\net mel. Y. Obsérva igitur, et\naudi vocem meam : et inimi.\ncus ero inimicis tuis, — pi\ndabo tibi. Glória. Et dabo tibi,\nR. Audi Israel.\nAnte Laudes Y. In mánibus\nportábunt te. Rr. Ne forte\nofféndas ad lápidem pedem\ntuum.\n\nAD LAUDES\nANTIPHONA:\n\ni. Tunc acceptábis sacrifi.\ncium justítiæ, si avérteris fà.\nciem tuam a peccátis meis,\nPsalmus Miserére. cum ceteris,\npag. 24.\n\n2. Bonum est speráre in Dómino quam speráre in principibus.\n\n3. Benedícat nos Deus, Deus\nnoster, bencdícat nos Deus.\n\n4. Potens es Dómine eripere\nnos de manu mortis : líbera\nnos Deus noster.\n\n5. Reges terrae et omnes pópuli laudáte Deum.\n\nCapitulum Hortámur vos,\nHymnus Jam Christe, sol justítiæ. et X. Scuto circumdabit te., pag. 21. \"\n\nAd Benedictus Ana. Abiit\nJesus trans mare CGalilzz,\nquod est Tiberíadis : et seque\nbátur eum multitudo magna,\nquia vidébant signa super his,\nqui infirmabàntur. Subiit ergo\nin montem Jesus : et ibi sedébat cum discipulis suis. Erat\nautem próximum Pascha die\nfestus Judæórum. Oratio.\n\nConcede, quaesumus omni\n\npotens Deus : ut qui *x\nmérito nostrae actiónis aflligt\nmur, tuæ grátiæ consolatióne\nrespirémus. Per.",
+ "chars": 2490,
+ "word_count": 432,
+ "mean_conf": 89.74,
+ "weak_pct": 6.94,
+ "weak_words": [
+  [
+   46.5,
+   "IV."
+  ],
+  [
+   14.3,
+   "!"
+  ],
+  [
+   69.7,
+   "Ey."
+  ],
+  [
+   49.6,
+   "przecédet"
+  ],
+  [
+   12.1,
+   "quinque,"
+  ],
+  [
+   4.4,
+   "exhibitum"
+  ],
+  [
+   0.0,
+   "Oculis,"
+  ],
+  [
+   38.6,
+   "|"
+  ],
+  [
+   54.3,
+   "QUADRAGESIALE."
+  ],
+  [
+   5.0,
+   "—"
+  ],
+  [
+   31.9,
+   "CH"
+  ],
+  [
+   65.8,
+   "t"
+  ],
+  [
+   52.3,
+   "|a"
+  ],
+  [
+   63.4,
+   "pi"
+  ],
+  [
+   52.5,
+   "R."
+  ],
+  [
+   31.0,
+   "Rr."
+  ],
+  [
+   5.9,
+   "ANTIPHONA:"
+  ],
+  [
+   50.8,
+   "sacrifi."
+  ],
+  [
+   22.1,
+   "eripere"
+  ],
+  [
+   49.4,
+   "terrae"
+  ],
+  [
+   60.6,
+   "Abiit"
+  ],
+  [
+   15.7,
+   "CGalilzz,"
+  ],
+  [
+   60.3,
+   "infirmabàntur."
+  ],
+  [
+   48.9,
+   "Sübiit"
+  ],
+  [
+   67.8,
+   "die"
+  ],
+  [
+   31.7,
+   "omni"
+  ],
+  [
+   18.0,
+   "nostrae"
+  ],
+  [
+   46.8,
+   "aflligt"
+  ],
+  [
+   67.5,
+   "grátize"
+  ],
+  [
+   47.9,
+   "respirémus."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

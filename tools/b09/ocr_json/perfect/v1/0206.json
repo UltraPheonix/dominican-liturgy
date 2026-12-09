@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 206,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "120 SABBATO AD\n\nDómini : * et peccátum matris\nejus non deleátur. .\n\nFiant contra Dóminum semper, * et dispéreat de terra memória eórum : * pro eo quod\nnon est recordátus fácere misericórdiam.\n\nEt persecutus est hóminem\ninopem, et mendícum, * et\ncompunctum corde mortificáre.\n\nEt diléxit maledictiónem, et\nvéniet ei : * et nóluit benedictiónem, et elongábitur ab eo.\n\nEt induit maledictiónem sicut\nvestiméntum, * et intrávit sicut aqua in interióra ejus, et\nsicut óleum in óssibus ejus.\nFiat ei sicut vestiméntum,quo\noperitur : * et sicut zona, qua\nsemper præcíngitur.\n\nHoc opus eórum, qui détrahunt mihi apud Dóminum: * et\n\nui loquuntur mala advérsus\nrods meam.\n\nEt tu Dómine, Dómine, fac\nmecum propter nomen tuum:*\nquia suávis est misericórdia\ntua.\n\nLíbera me quia egénus, et\npauper ego sum : * et cor\nmeum conturbátum est intra\nme.\n\nSicut umbra cum declínat,\nablátussum :* et excussus sum\nsicut locustæ.\n\n, Génua mea infirmáta sunt a\njejunio : *et caro mea immutáta est propter óleum.\n\nEtego factussum oppróbrium\nillis : * vidérunt me, et movérunt cápita sua.\n\nAdjuva me Dómine Deus\nmeus : * salvum me fac secundum misericórdiam tuam.\n\nEt sciant quia manus tua\n\nhzc : * et tu Dómine fecisti\neam.\n\nMATUTINUM.\n\nMaledicent illi, et tu benedi.\nces : * qui insurgunt in me\nconfundántur : * servus aute\ntuus lætábitur.\n\nInduántur qui détrahunt mihi, pudóre : * et operiántur sic.\nut diplóide confusióne sua.\n\nConfitébor Dómino nimis in\nore meo : * et in médio mul\ntórum laudábo eum :\n\nQuia ástitit a dextris páupc.\nris, * ut salvam fáceret a per.\nsequéntibus ánimam meam.\n\nAna. Confitébor Dómino ni.\nmis in ore meo.\n\nIN ADVENTU ;\nV.Egrediétur Dóminus deloco sancto suo. KR. Véniet, ut\n\nsalvet pópulum suum.\n\nAB OCTAVA EPIPHANIAX\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM ;\n\nY. Dómine exáudi oratiónem\nmeam. HR. Et clamor meus ad\nte véniat.\n\n! IN QUADRAGESIMA :\n\n. V. Scápulis suis obumbrábit\ntibi. Iy. Et sub pennis ejus spe\nrábis,\n\nSABBATO POST DOMINICAM\nIN PASSIONE :\nY. Ne perdas cum impiis\nDeus ánimam meam. k. Et\ncum viris sánguinum vitam\nmeam.\n\nVERSICULI AN'TE LAUDES.\n\nIN ADVENTU :\n\nAnte Laudes y. Emitte\nAgnum Dómine Dominatórem\nterræ. K. De Petra desérti ad\nmontem filiæ Sion.\n\n- BEIDE.",
+ "chars": 2202,
+ "word_count": 391,
+ "mean_conf": 88.96,
+ "weak_pct": 8.44,
+ "weak_words": [
+  [
+   65.5,
+   "120"
+  ],
+  [
+   13.9,
+   "€"
+  ],
+  [
+   68.4,
+   "inopem,"
+  ],
+  [
+   2.1,
+   "induit"
+  ],
+  [
+   55.5,
+   "ei"
+  ],
+  [
+   55.5,
+   "sicut"
+  ],
+  [
+   21.1,
+   "rods"
+  ],
+  [
+   64.0,
+   "meam."
+  ],
+  [
+   69.6,
+   ":*"
+  ],
+  [
+   64.0,
+   ","
+  ],
+  [
+   32.6,
+   "——————"
+  ],
+  [
+   61.4,
+   "Maledicent"
+  ],
+  [
+   50.3,
+   "benedi."
+  ],
+  [
+   53.8,
+   "me"
+  ],
+  [
+   33.7,
+   "aute"
+  ],
+  [
+   37.3,
+   "ástitit"
+  ],
+  [
+   41.4,
+   "meam."
+  ],
+  [
+   31.3,
+   "KR."
+  ],
+  [
+   41.1,
+   "EPIPHANIAX"
+  ],
+  [
+   28.0,
+   "ET"
+  ],
+  [
+   19.6,
+   "AB"
+  ],
+  [
+   19.6,
+   "OCTAVA"
+  ],
+  [
+   42.7,
+   ";"
+  ],
+  [
+   44.6,
+   "HR."
+  ],
+  [
+   68.0,
+   "!"
+  ],
+  [
+   41.0,
+   "."
+  ],
+  [
+   62.2,
+   "spe"
+  ],
+  [
+   26.6,
+   "k."
+  ],
+  [
+   47.7,
+   "Emitte"
+  ],
+  [
+   32.0,
+   "terree."
+  ],
+  [
+   33.2,
+   "K."
+  ],
+  [
+   37.2,
+   "-"
+  ],
+  [
+   31.6,
+   "BEIDE."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

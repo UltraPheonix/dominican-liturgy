@@ -1,0 +1,172 @@
+{
+ "volume": 1,
+ "pdf_page": 773,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "DIE XXX. NOV, S, A?\n\nAd Magnificat Ana. Ambulans Jesus juxta mare Galilææ\nvidit Petrum et Andréam fratrem ejus, et ait illis : Veníte\npost me, fáciam vos fíeri piscatóres hóminum. At illi, relictis\nrétibus et navi, secuti sunt\neum. Oratio,\n\nQuæsumus omnípotens\n\nDeus : ut beátus Andréas\nApóstolus, cujus praevenímus\nfestivitàtem, tuum pro nobis\nimplóret auxilium; ut a nostris\nreátibus absoluti, a cunctis\nétiam periculis eruámur. Per.\n* Si festum hoc propter Domi-\n\nnicam transferatur, in primis\n\nVesperis dicatur hæc Oratio :\n\nMajestatem tuam Dómine\nsuppliciter exorámus : ut\nsicut Ecclesiæ tuæ beátus Andréas Apóstolus éxstitit prædicátor et rector, ita apud te\nsit pro nobis perpétuus intercéssor. Per.\n\nAD MATUTINUM.\n\nInvitatorium. Adorémus victoriosissimum Regem Christum : *Qui victórem per crucis trophæum coronávit beátum Andréam Apóstolum.\nHymnus Exsultet cœlum laudibus, ut in primis Vesperis\nde Communi Apostolorum,\npag. 26*.\n\nIN I. NOCTURNO.\n\nAua, Vidit Dóminus Petrum\net Andréam, et vocávit eos.\nPsalmi de Communi Apostolorum, pag. 27*. J\n\nAna. Veníte post me, dicit\nDóminus, fáciam vos fieri piscatóres hóminum.\n\nAna. Relictis rétibus suis, secuti sunt -Dóminum Redemptórem,\n\nM os\n\nX. In omnem terram exívit\nsonus eórum. E, Et in fines orbis terre: verba eórum.\n\nDe Epistola beáti Pauli\nApóstoli ad Romános.\nLectio j. Cap. 10.\n\nFinis legis, Christus, ad justítiam | omni  credénti.\nMóvyses enim scripsit, quóniam\njustitiam, quæ ex lege est, qui\nfécerit homo, vivet in ea. Quae\nautem ex fide est justitia, sic\ndicit : Ne dixeris in corde tuo :\nQuis ascérdet in cœlum? id\nest, Christum deducere : Aut\nquis descéndet in abyssum?\nhoc est, Christum a mórtuis\nrevocáre. Sed quid dicit Scriptura? Prope est verbum in\nore tuo, et in corde tuo : hoc\nest verbum fidei, quod praedicámus.\nEj. j. Cum perambuláret Dóminus juxta mare secus litus\nGalilææ, vidit Petrum et Andréam rétia mitténtes in mare,\net vocávit eos dicens : * Veníte post me, fáciam vos piscatóres hóminum. Y. Erant enim\npiscatóres : et ait illis, — Venite post me.\nLectio ij.\nMNIS enim, quicumque invocáverit nomen Dómini,\nsalvus erit. Quómodo ergo invocábunt, in quem non credidérunt? Aut quómodo credent\nci, quem non audiérunt? Quómodo autem audient sine prædicánte? Quómodo vero prædicábunt nisi mittántur? sicut\nscriptum est : Quam speciósi\npedes evangelizántium pacem,\nevangelizántium bona! Sed\nnon omnes obédiunt Evangélio. Isaías enim dicit : Dómine\nquis crédidit auditui nostro?",
+ "chars": 2458,
+ "word_count": 426,
+ "mean_conf": 88.11,
+ "weak_pct": 9.15,
+ "weak_words": [
+  [
+   0.0,
+   "o"
+  ],
+  [
+   0.0,
+   "———"
+  ],
+  [
+   61.4,
+   "ejus,"
+  ],
+  [
+   42.4,
+   "UjESUMUS"
+  ],
+  [
+   60.5,
+   "praevenímus"
+  ],
+  [
+   26.4,
+   "auxilium;"
+  ],
+  [
+   45.6,
+   "reátibus"
+  ],
+  [
+   60.6,
+   "nicam"
+  ],
+  [
+   9.9,
+   "haec"
+  ],
+  [
+   13.7,
+   "suppliciter"
+  ],
+  [
+   25.2,
+   "Ecclésize"
+  ],
+  [
+   18.0,
+   "prze-"
+  ],
+  [
+   41.7,
+   "trophazeum"
+  ],
+  [
+   42.4,
+   "J"
+  ],
+  [
+   66.4,
+   "Relictis"
+  ],
+  [
+   0.0,
+   "cuti"
+  ],
+  [
+   41.0,
+   "M"
+  ],
+  [
+   41.9,
+   "os"
+  ],
+  [
+   32.8,
+   "NDRE/E£"
+  ],
+  [
+   49.2,
+   "E,"
+  ],
+  [
+   0.0,
+   "terre:"
+  ],
+  [
+   64.3,
+   "10."
+  ],
+  [
+   41.7,
+   "INIS"
+  ],
+  [
+   27.7,
+   "|"
+  ],
+  [
+   69.4,
+   "omni"
+  ],
+  [
+   69.4,
+   " credénti."
+  ],
+  [
+   41.2,
+   "Móvyses"
+  ],
+  [
+   65.4,
+   "Quae"
+  ],
+  [
+   16.5,
+   "justitia,"
+  ],
+  [
+   47.2,
+   "ccelum?"
+  ],
+  [
+   53.9,
+   "Christum"
+  ],
+  [
+   25.9,
+   "fidei,"
+  ],
+  [
+   63.0,
+   "cámus."
+  ],
+  [
+   52.7,
+   "Ej."
+  ],
+  [
+   27.6,
+   "tóres"
+  ],
+  [
+   27.6,
+   "hóminum."
+  ],
+  [
+   44.7,
+   "audient"
+  ],
+  [
+   51.5,
+   "prze-"
+  ],
+  [
+   24.0,
+   "evangelizántium"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

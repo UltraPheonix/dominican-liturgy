@@ -1,0 +1,68 @@
+{
+ "volume": 2,
+ "pdf_page": 16,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "xiv. DE ANNO ET E\n\nautem addatur unus, cadet Septuagesima in diem 12 Februarii, quæ\nest Dominica, et dies Cinerum in\ndiem 29 Februarii, quæ est Feria\nquarta. Pascha autem et reliqua.\nFesta in eos dies cadent, qui in\ntabula expressi sunt. Item anno\n4088 Bissextili Epacta erit xxiv et\nlitteræ Dominicales d, c. Si igitur\nper litteram c, qua: posterior est,\ninquirantur l'esta mobilia, invenietur Septuagesima dic 21 Februarii,\net si addatur unus dies, cadet in\ndiem 22 Februarii, que est Dominica. Dies autem Cinerum cadet in\ndiem 10 Martii, quare nihil additur,\netc. Rursus anno 3784 BissextiliEpacta erit xxv et littera: Dominicales d, c, ergo iterum per posteriorem c, reperietur Septuagesima\ndie 21 Februarii, hoc est, addita\nuna, die 22, Quod si per priorem\nlitteram d, in utroque horum duorum annorum agendum esset, nihil\nefficeretur, cum infra Epactas xxiv\net xxv littera d, indicet Septuagesimam die 15 Februarii, quod falsum esset, cum ceo anno posterior\nlittera c Pascha offerat die 25\nAprilis, ac proinde Septuagesima\ndie 22 Februarii celebranda sit, ut\nliquido constat, si a die Paschæ,\nDominica retro numerentur usque\nad Septuagesimam.\n\nIn priori porro tabula Paschali\nantiqua reformata, Epactis ad sinistram praposuimus Aureos numeros eodem ordine, quo ante emendationem Kalendarii collocari solebant, ut ex iis Festa mobilia,\ninvenirentur. Hoc autem idcirco a\nEJUS PARTIBUS.\n\nnobis factum est ut Pascha, czteraque Festa mobilia, a Concilio Nicæno usque ad annum 1382\nquilibet indagare possit. Eodem\nautem prorsus artificio ex Aurcis\nnumeris ita distributis Festa rnobilia eruuntur, quo ex Epactis.\nSit enim explorandum, exempli\ncausa, quando festa hæc celebrata\nfuerint anno 1450. Quoniam eo\nanro Aureus numerus fuit 7 et littera Dominicalis d, si Aureus numerus 7 in sinistro latere accipiatur, et prima littera d, infra cum\noccurrens, reperietur e regione hujus litterae d, Septuagesima die 1\n\nebruarii, dies Cinerum 18 Februarii, Pascha die 5 Aprilis, etc.\n\nAdventus Domini celebratur semper die Dominico, qui propinquior\nest festo S. Andrex Apostoli, nempe\na die 27 Novembris inclusive, usque\nad diem 3 Decembris inclusive,\nita ut littera Dominicalis currens,\nquæ reperitur in Kalendario a die\n27 Novembris, usque ad diem 3 Decembris, indicet Dominicam Adventus. Ut, verbi gratia, si littera\nDominicalis est g, Dominica Adventus cadet in diem 2 Decembris,\nquia ibi est littera g in Kalendario,\netc.\n\nAd finem tandem tabularum PaSchalium apposita est tabula temporaria multorum annorum, e regione quorum omnia Festa mobilia\ninveniuntur : quæ quidem tabula\nex tabulis Paschalibus excerpta\nest, ex quibus infinitæ alie erui\npossunt pro quibuscumque annis.",
+ "chars": 2670,
+ "word_count": 441,
+ "mean_conf": 93.09,
+ "weak_pct": 2.95,
+ "weak_words": [
+  [
+   67.4,
+   "29"
+  ],
+  [
+   48.7,
+   "qua:"
+  ],
+  [
+   20.5,
+   "Bissextili-"
+  ],
+  [
+   51.5,
+   "reperietur"
+  ],
+  [
+   40.6,
+   "Paschz,"
+  ],
+  [
+   7.5,
+   "Dominica"
+  ],
+  [
+   54.5,
+   "cz-"
+  ],
+  [
+   54.4,
+   "Niczeno"
+  ],
+  [
+   63.5,
+   "Aurcis"
+  ],
+  [
+   48.1,
+   "haec"
+  ],
+  [
+   30.8,
+   "litterae"
+  ],
+  [
+   69.7,
+   "excerpta"
+  ],
+  [
+   0.0,
+   "alie"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.58
+}

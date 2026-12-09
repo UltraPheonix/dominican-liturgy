@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1399,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "COMMUNE UNIUS VI\n\nsilvárum à fácie Dómini, quia\nvenit :*quóniam venit judicáre |:\nterram.\n\nudicábit orbem terre in\nequitáte, * et pópulos in veri- |:\ntáte sua. s |!\nAua. Dum esset rex in accu-\nbitu suo, nardus mea dedit\nodórem suavitátis.\n\nPsalmus 96.\nOMINUS regnávit, exsultet\nterra : * læténtur ínsulae\nmultae.\n\nNubes, et calígo in circuitu\nejus : * justítia, et judícium\ncorréctio sedis ejus.\n\nIgnis ante ipsum præcédet, * |.\net inflammábit in circuitu inimícos ejus.\n\nllluxérunt fulgura ejus orbi\nterræ : * vidit, et commóta est\nterra.\n\nMontes, sicut cera fluxérunt a\nfácie Dómini : * a fácie Dómini\nomnis terra.\n\nAnnuntiavérunt caeli justítiam ejus : * et vidérunt omnes\npópuli glóriam ejus.\n\nConfundántur omnes, qui\nadórant sculptília : * et qui\ngloriántur in simulácris suis.\n\nAdoráte eum omnes Angeli\nejus : * audivit, et lætáta est\nSion.\n\nEt exsultavérunt fíliæ Judæ, * propter judícia tua Dómine :\n\nQuóniam tu Dóminus aitíssimus super omnem terram : *\nnimis exaltátus es supcr omnes\ndeos,\n\nQui diligitis Dóminum, odíte\nmalum : * custódit Dóminus\nánimas sanctórum suórum, de\nmanu peccatóris liberábit cos.\n\nLux orta est justo, * et rectis\ncorde lætitia.\nIKGINIS MARTYRIS. 93*\n\nLætámini justi in Dómino : *\net confitémini memóriæ sanctificatiónis ejus.\n\nAna. Hæc est, quæ nescívit\ntorum in delicto : habébit fructum in respectióne animárum\nsanctárum.\n\nPsalmus gr.\nCantate Dómino cánticum\nnovum : * quia mirabilia\nfecit.\n\nSalvávit sibi déxtera ejus : *\net bráchium sanctum ejus.\n\nNotum fecit Dóminus salutáre suum : * in conspéctu\ngéntium revelávit justitiam\nsuam.\n\nRecordátus est misericórdiæ\nsuæ, * et veritátis sue dómui\nIsrael.\n\nVidérunt omnes términi terrae * salutáre Dei nostri.\n\nJubiláte Deo omnis terra : *\ncantáte, et exsultáte, et psállite.\n\nPsállite Dómino in cíthara,\nin cíthara et voce psalmi : * in\ntubis ductílibus, et voce tubæ\ncórnea.\n\nJubiláte in conspéctu regis\nDómini : * moveátur marce,\net plenitudo ejus : * orbis\nterrárum, et qui hábitant in\neo.\n\nFlumina plaudent manu, $\nsimul montes exsultábunt a\nconspéctu Dómini :* quóniam\nvenit judicáre terram. j\n\nudicábit orbem terrárum in\njustítia, * et pópulos in &equitáte. . jii.\n\nAna. Hæc est Virgo sapiens\natque gloriósa, quia Dóminus\nómnium diléxit eam.\n\ny. Adjuvábit eam Deus vultu\nsuo. EK. Deus 1n médio ejus,\nnon commovébitur.",
+ "chars": 2307,
+ "word_count": 390,
+ "mean_conf": 88.91,
+ "weak_pct": 7.69,
+ "weak_words": [
+  [
+   57.6,
+   "silvárum"
+  ],
+  [
+   40.9,
+   ":*quóniam"
+  ],
+  [
+   27.5,
+   "equitáte,"
+  ],
+  [
+   5.4,
+   "s"
+  ],
+  [
+   39.0,
+   "|!"
+  ],
+  [
+   62.1,
+   "Aüa."
+  ],
+  [
+   31.7,
+   "lzeténtur"
+  ],
+  [
+   6.9,
+   "ínsulae"
+  ],
+  [
+   31.3,
+   "llluxérunt"
+  ],
+  [
+   55.7,
+   "omnes,"
+  ],
+  [
+   23.2,
+   "audivit,"
+  ],
+  [
+   66.0,
+   "fílize"
+  ],
+  [
+   55.9,
+   "Ju-"
+  ],
+  [
+   20.5,
+   "lzetitia."
+  ],
+  [
+   52.8,
+   "IKGINIS"
+  ],
+  [
+   55.0,
+   "Lzetámini"
+  ],
+  [
+   65.8,
+   "Afia."
+  ],
+  [
+   14.7,
+   "gr."
+  ],
+  [
+   64.2,
+   "revelávit"
+  ],
+  [
+   0.0,
+   "sue"
+  ],
+  [
+   43.8,
+   "rae"
+  ],
+  [
+   68.5,
+   "€"
+  ],
+  [
+   43.8,
+   "$"
+  ],
+  [
+   25.6,
+   ":*"
+  ],
+  [
+   42.9,
+   "j"
+  ],
+  [
+   0.0,
+   "&equi-"
+  ],
+  [
+   40.8,
+   "jii."
+  ],
+  [
+   61.6,
+   "Haec"
+  ],
+  [
+   67.0,
+   "sapiens"
+  ],
+  [
+   46.5,
+   "EK."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.96
+}

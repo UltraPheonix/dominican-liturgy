@@ -1,0 +1,104 @@
+{
+ "volume": 2,
+ "pdf_page": 1125,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "IN. DEDICATIO!\n\nH. Speciósa facta es, et suávis, * Alleluia, alleluia. Speciósa. Y. In deliciis tuis sancta\nDei Génitrix. Alleluia. Glória.\nSpeciósa.\n\nY, Elégit eam Deus, et præelégit eam. Ey. Et habitáre eam\nfacit in tabernáculo suo.\n\nAD II. VESPERAS.\nSuper Psalmos Ana. Solém-\nnitas glorióse Virginis Ma-\nrige ex sémine Abrahæ ortæ\nde tribu Juda, clara ex stirpe\nDavid. Psalmus Dixit Dómi-\n\nIN DEDICATIO\n\nTOTUM\n\nOTANDUM quod primo anN no Dedicationis Ecclesiæ\nOffcium inchoatur in Missa.\nIn Hora vero quæ sequitur\nMissam, et deinceps in omni--\nbus Horis usque ad Completo--\nrium sequentis diei inclusive,\nfiat Ofucrum Totum Duplex; et.\ndicatur Oratio Deus qui invisibiliter., ut infra, ad omnes\nHoras, præterquam ad. Completorium et Primam.\n\nIn Vesperis diei quo Ecclesia\ndedicata est cantetur Responsorium, et die sequenti in Matutinis fiant novem Lectiones,\nvel tres Tempore Paschali.\nOctava vero, si celebranda fuerit, celebrabitur revoluta Hebdomada, eo die quo Dedicatio\nfacta fuerit, ad instar OctavaNE ECCLESIA. [n*\n\nnus. cum ceteris de Communi\nunius Virginis, pag. 96*.\n\nCapitulum Ego quasi vitis.,\nHymnus Ave maris stella., et\nWV. Ora pro nobis, ut in j. Vesperis.\n\nAd Magnificat Ana. Solémnitas tua Dei Génitrix Virgo\ngáudium annuntiávit univérso\nmundo : ex te enim ortus est\nSol justitiae Christus Deus noster : qui solvens maledictiónem dedit benedictiónem, ei\nconfundens mortem donávit\nnobis vitam sempitérnam.\n\nNE ECCLESL/.\n\nDUPLEX.\n\nrum Simplicium, et dicetur\nOratio Deus, qui invisibiliter.\nquotidie per Octavam, quando\nde ipsa agendum fuerit.\nOratio.\nDeus, qui invisibiliter ómnia\ncóntines, et tamen pro salute géneris humáni signa tuae\npoténtiæ visibiliter. osténdis;\ntemplum hoc poténtia tu:ze inhabitatiónis illástra : et concéde ut omnes qui huc deprecaturi convénitnt, ex quacumque tribulatióne ad te clamáverint, consolatiónis tuæ beneficia consequántur. Per.\nCetera, sive in die sive per\nOctavam fiant ut in. Anniversario Dedicationis, et per ejusdem Octavam, pag. :2* et sequentibus notatum est.",
+ "chars": 2022,
+ "word_count": 332,
+ "mean_conf": 89.09,
+ "weak_pct": 6.63,
+ "weak_words": [
+  [
+   68.8,
+   "IN."
+  ],
+  [
+   37.1,
+   "DEDICATIO!"
+  ],
+  [
+   1.3,
+   "H."
+  ],
+  [
+   63.9,
+   "Allelüia."
+  ],
+  [
+   26.2,
+   "rige"
+  ],
+  [
+   22.0,
+   "Abrahze"
+  ],
+  [
+   60.7,
+   "ortze"
+  ],
+  [
+   23.6,
+   "Ecclesize"
+  ],
+  [
+   23.0,
+   "Offcium"
+  ],
+  [
+   63.2,
+   "omni--"
+  ],
+  [
+   63.9,
+   "Completo--"
+  ],
+  [
+   62.8,
+   "sibiliter.,"
+  ],
+  [
+   52.5,
+   "Ecclesia"
+  ],
+  [
+   0.0,
+   "[n*"
+  ],
+  [
+   44.9,
+   "WV."
+  ],
+  [
+   69.8,
+   "ei"
+  ],
+  [
+   21.3,
+   "ECCLESL/."
+  ],
+  [
+   46.2,
+   "tuae"
+  ],
+  [
+   47.5,
+   "tu:ze"
+  ],
+  [
+   58.6,
+   "catüri"
+  ],
+  [
+   48.3,
+   "convénitnt,"
+  ],
+  [
+   0.0,
+   "ficia"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

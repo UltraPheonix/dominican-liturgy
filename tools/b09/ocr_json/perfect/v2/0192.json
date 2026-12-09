@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 192,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "a 10 SABBATO AD\n\nA FERIA SEXTA POST CINERES\nAD FERIAM SEXTAM POST\nDOMINICAM IN PASSIONE\nINCLUSIVE :\n\nAd Benedictus Antiphona\npropria; Preces ut pag. 6r.;\nOratio propria.\n\nQua hic notata non sunt\nfiant ut Feria secunda in Psalterio notatum est,\n\nSABBATO,\nAD MATUTINUM.\n\nInvitatorium. DóminumDeum\nnostrum * Venite, adorémus.\n\n\" Prædictum Invitatorium\ndicatur Sabbato ad Matutinum, quando de Tempore agitur, ab Octava Epiphanre\nusque ad Sabbatum post Dominicam quartam Quadragesimae inclusive, et ab Octava\nTrinitatis usque ad Adventum\nexclusive.\n\nHymnus,qui pro Tempore ad\nMatutinum Dominicæ in Psalterio notatus fuerit,\n\nIN NOCTURNO.\n\n* Sequentes Psalmi et sequentes Antiphonæ super Psalmos jin Nocturno dicantur,\nquando de Sabbato agitur, ab\nOctava Epiphaniæ usque ad\nSabbatum post Dominicam in\nPassione inclusive, et ab Octava Trinitatis ad Nativitatem\nDomini.\n\n* Psalmi de Nocturno bini et [.\nbini terminentur per Y. Glória\nPatri.\n\nPsalmus 97.\n\n(Cyr Dómino cánticum\nnovum : * quia mirabilia\nfecit.\n*\nALVTUTINUM.\n\nSalvávit sibi déxtera ejus : *\net bráchium sanctum ejus,\n\nNotum fecit Dóminus salut4.\nre suum : * in conspéctu géntium revelávit justítiam suam,\n\nRecordátus est misericórdiæ\nsuæ, * et veritátis suæ dómui\nIsrael.\n\nVidérunt omnes términi terrae * salutáre Dei nostri.\n\nJubiláte Deo omnis terra :*\ncantáte, et exsultáte, et psállite.\n\nPsállite Dómino in cithara,\nin cíthara et voce psalmi ; *\nin tubis ductilibus, et voce tubæ córneæ.\n\nJubiláte in conspéctu regis\nDómini : * moveátur mare, et\nplenitudo ejus : * orbis terrárum, *t qui hábitant in eo.\n\nFlimina plaudent manu,\nsimul montes exsultábunt a\nconspéctu Dómini : * quóniam\nvenit judicáre terram. ,\n\nJudicábit orbem terrárum in\njustitia, * et pópulos in æquitáte.\n\nPsalmus 98.\n\nOMINUS regnávit, irascánD tur pópult : * qui sedet\nsuper Chérubim, moveatur\nterra.\n\nDóminus in Sion magnus :*\net excélsus super omnes pópulos.\n\nConfiteántur nómini tuo magno : * quóniam terríbile, et\nsanctum est : * et honor regis\njudicium diligit. :\n\n'Tu parásti directiónes : * Ju\ndícium et justítiam in Jace\ntu fecisti.\n\nExaltáte Dóminum Deum\nnostrum, * et adoráte scabéllum pedum ejus : * quóniam\nsanctum est,\n\nE. atem\n\n—",
+ "chars": 2172,
+ "word_count": 365,
+ "mean_conf": 89.21,
+ "weak_pct": 7.67,
+ "weak_words": [
+  [
+   67.3,
+   "a"
+  ],
+  [
+   57.7,
+   ":"
+  ],
+  [
+   27.5,
+   "6r.;"
+  ],
+  [
+   0.0,
+   "Przdictum"
+  ],
+  [
+   36.1,
+   "Epiphanre"
+  ],
+  [
+   24.5,
+   "Epiphanize"
+  ],
+  [
+   54.2,
+   "(Cyr"
+  ],
+  [
+   67.2,
+   ":"
+  ],
+  [
+   15.8,
+   "€"
+  ],
+  [
+   42.1,
+   "ALVTUTINUM."
+  ],
+  [
+   54.9,
+   ":"
+  ],
+  [
+   54.9,
+   "*"
+  ],
+  [
+   68.3,
+   "salut4."
+  ],
+  [
+   40.1,
+   "suze,"
+  ],
+  [
+   8.4,
+   "cithara,"
+  ],
+  [
+   24.4,
+   "córneze."
+  ],
+  [
+   57.5,
+   ","
+  ],
+  [
+   31.4,
+   "Chérubim,"
+  ],
+  [
+   57.5,
+   "moveatur"
+  ],
+  [
+   68.0,
+   "pó-"
+  ],
+  [
+   44.7,
+   ":"
+  ],
+  [
+   29.4,
+   "Ju"
+  ],
+  [
+   51.0,
+   "fecisti."
+  ],
+  [
+   69.4,
+   "quóniam"
+  ],
+  [
+   26.6,
+   "E."
+  ],
+  [
+   2.5,
+   "atem"
+  ],
+  [
+   36.3,
+   "——"
+  ],
+  [
+   67.9,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

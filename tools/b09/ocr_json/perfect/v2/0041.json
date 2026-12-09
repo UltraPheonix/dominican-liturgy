@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 41,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "RUBRIC/E C\n\ntum, si in primo aut altero evenerit\nfestum Simplex, et supra.\n\n4. Excipitur festum Purificationis\nB. M. V. quod semper suo die celebrabitur. Gum autem festum Purificationis in Dominicam Septuagesims inciderit, tunc Homilia dominicalis Septuagesimæ omittitur illo\nanno propter festa occurrentia.\n\n5. Excipitur quoque festum sancti Patroni principalis loci de præcepto, Dedicationis Ecclesiæ et sancti Tituli principalis Ecclesiæ nostre\nnecnon E nie immaculatæ\nB. M. V. die 8. Decembris, S. Thom: Aquinatis die 7. Martii, S. Patriarchæ Joseph, universalis Ecclesix Patroni, die 19. Martii, et Annuntiationis B. M. V. die 25 Martii : qui celebranda sunt, ctiam\nquacumque die Dominica; nisi evenerint prima Dominica Adventus,\naut prima Quadragesimæ, vel Dominica in Passione, vcl a Dominica\nin Ramis Palmarum, usque ad Dominicam in Albis inclusive.\n\n6. De Dominica infra Octavas\nSoleimnes vide S XXII. n. 5. et n. 6.\n\ne Quenedo autem celebrandum\nsit Officium, si Dominica SeptuageSimae venerit in prima, vel altera\nDominica post Octavam Epiphaniæ;\nvide in Breviario in Rubrica de Dominica prima post Oct. Epiph. Similiter si Dominic: post Octavam\n\"Trinitatis fuerint places, vel pauciores quam viginti duz; vide in Breviario in Rubrica post Dominicam\nXx. et xxj. post Oct. Trinitatis.\n\n&SIV.\n\nDe Dominica prima\nmensis.\n\nOMINICA illa, quæ incidit in\n— Calendas mensis, vel quæ propinquior est ipsis Calendis, seu\nprecedat, seu subsequatur, ipsa\nerit Dominica prima mensis. Unde\nsi Calendæ fuerint in secunda, vcl\ntertia, vel quarta Feria, tunc præcedens Dominica erit prima mensis,\netinchoabitur Historia.Si in quinta,\nvel sexta Feria, vel Sabbato Calendæ fuerint, tunc sequens Dominica\nerit prima mensis, in qua et dominicalis Historia inchoabitur.\nGENERALES. xxxix.\n\ns V.\n\nDe Oratione dominicali.\n\nOratio Dominice dicenda est\n\nin Sabbato præcedenti ad Vesperas : excepto Sabbato Dominice\ninfra Octavas Nativitatis, Epiphaniæ, Ascensionis, et Corporis Christi, in quibus ad Vesperas Sabbati\nneque Memoria Dominicæ fit. Dicenda etiam est ad Laudes, ad\n'Tertiam, Sextam, Nonam, et Vesperas ipsius Dominicae. In Prima\nautem et Completorio semper dicuntur Orationes propriæ, nisi aliter notetur.\n\n2. Dicenda item est eadem dominicalis Oratio ad singulas przedictas\nHoras in singulis ejusdem Hebdomadæ Feriis usque ad Sabbati se-\n\nuentis Vesperas exclusive, cum de\n\nempore agitur : nisi recitanda\nfuerit Oratio alterius Dominice\npropter Homiliam transferendam,\nac interponendam, ut contingit\nquando Dominiczaliquae post Octav.\nEpiphaniæ fuerint omissze, incidente Dominica Septuagesima in primam, vel alteram Domin. post\nOctav. Epiphaniæ, et non possunt\nresumi gost Octavas Trinitatis; vel\nquando Dominica post Octav. TTrinit. sunt pauciores quam viginti\ndus : in his enim casibus Oratio\nillius Dominice, cujus et Homilia\nlecta fuerit, dicetur tantum in Laudibus, et Vesperis; ad reliquas vero\nHoras dici, dicetur Oratio Dominicx immediate pracedentis.\n\n3. Dicenda etiam non est Oratio\nDominice in Feriis ejusdem Hebdomadæ, sed Orationes propriæ\nFeriarum, si Feriæ? eas habuerint :\nut contingit in Quadragesima, ubi\na quarta Feria Cinerum, usque ad\nDominicam in Albis exclusive: similiter in Vigilia Nativitatis Domini, Epiphania, Ascensionis, et Pentecostes, et per Hebdomadam PaSschz et Pentecostes, singulis dicbus propria est Oratio assignata,\nqui in Laudibus, et Horis dici, ac\netiam Vesperis recitari debet. In\njejuniis autem Quatuor Temporum\nAdventus, et Septembris, et in duobus primis diebus Rogationum.",
+ "chars": 3516,
+ "word_count": 557,
+ "mean_conf": 90.66,
+ "weak_pct": 6.28,
+ "weak_words": [
+  [
+   49.2,
+   "evenerit"
+  ],
+  [
+   25.7,
+   "sims"
+  ],
+  [
+   18.6,
+   "nostre"
+  ],
+  [
+   25.4,
+   "E"
+  ],
+  [
+   31.9,
+   "nie"
+  ],
+  [
+   3.7,
+   "die"
+  ],
+  [
+   3.7,
+   "8."
+  ],
+  [
+   69.1,
+   "Tho-"
+  ],
+  [
+   62.6,
+   "m:"
+  ],
+  [
+   42.4,
+   "Soleimnes"
+  ],
+  [
+   7.8,
+   "e"
+  ],
+  [
+   17.4,
+   "Quenedo"
+  ],
+  [
+   69.7,
+   "Simae"
+  ],
+  [
+   8.3,
+   "Epiphanize;"
+  ],
+  [
+   49.5,
+   "Dominic:"
+  ],
+  [
+   40.7,
+   "&SIV."
+  ],
+  [
+   42.9,
+   "OMINICA"
+  ],
+  [
+   58.8,
+   "—"
+  ],
+  [
+   60.2,
+   "vcl"
+  ],
+  [
+   66.9,
+   "dz"
+  ],
+  [
+   55.2,
+   "Dominice"
+  ],
+  [
+   55.9,
+   "Dominice"
+  ],
+  [
+   22.1,
+   "Dominicae."
+  ],
+  [
+   66.5,
+   "Hebdo-"
+  ],
+  [
+   67.4,
+   "Dominice"
+  ],
+  [
+   56.0,
+   "ac"
+  ],
+  [
+   42.1,
+   "Dominiczaliquae"
+  ],
+  [
+   0.0,
+   "Septuagesima"
+  ],
+  [
+   0.0,
+   "Dominica"
+  ],
+  [
+   64.4,
+   "TTri-"
+  ],
+  [
+   41.9,
+   "dus"
+  ],
+  [
+   41.1,
+   "pracedentis."
+  ],
+  [
+   1.0,
+   "Feriz?"
+  ],
+  [
+   2.4,
+   "Epiphania,"
+  ],
+  [
+   55.8,
+   "Sschz"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 5.56
+}

@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 227,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "p^\nSABBATO AD\n\npim\nPsalmus 141.\nockE mea ad Dóminum claV mávi : * voce mca ad Dóminum deprecátus sum :\n\nEffundo in conspéctu ejus\noratiónem meam, * et tribulatiónem meam ante ipsum pronuntio.\n\nIn deficiéndo ex me spiritum\nmeum, * et tu cognovisti sémitas meas.\n\nIn via hac, qua ambulábam, *\nabscondérunt láqueum mihi.\n\nConsiderábam ad déxteram,\net vidébam : * et non erat qui\ncognósceret me.\n\nPériit fuga a me, * et non est\nqui requírat ánimam meam.\n\nClamávi ad te Dómine, * dixi : Tu es spes mea, pórtio mea\nin terra vivéntium.\n\nInténde ad deprecatiónem\nmeam : * quia humiliátus sum\nnimis.\n\nLíbera me a persequéntibus\nme : * quia confortáti sunt super me.\n\nEduc de custódia ánimam\nmeam ad confiténdum nómini\ntuo : * me exspéctant justi, donec retribuas mihi.\n\n.Afa. Pórtio mea Dómine sit\nin terra vivéntium.\n\nAB OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAd Magnificat Ara. Suscépit\nDeus Israel puerum suum, sicut locutus est Abraham et sémini ejus : et exaltávit humiles\nusque in sæculum.\n\nCetera pro Tempore ut in Vesperis Feriae secundae, pag.13let pag. 132.\n\nSABBATO AD VESPERAS.\nPsalmus t43.\nDoe: Dóminus Deus\n\nmeus,quidocet manus meas\nad praelium, * et digitos meos\nad bellum.\n\nMisericórdia mea, et refugium\nmeum : * suscéptor meus et liberátor meus :\n\nProtéctor meus, et in ipso sperávi : * qui subdit pópulum\nmeum sub me.\n\nDómine quid est homo, quia\ninnotuísti ei? * aut filius hóminis, quia réputas eum?\n\nHomo vanitáti similis factus\nest :*dies ejus sicut umbra praetéreunt.\n\nDómine inclina caelos tuos, et\ndescénde : * tange montes, et\nfumigábunt.\n\nFulgura coruscatiónem, et\ndissipábis eos : * emitte sagittas tuas, et conturbábis eos :\n\nEmítte manum tuanr de alto, * éripe me, et libera me\nde aquis multis : * de manu\nfiliórum alienórum.\n\nQuorum os locutum est vanitátem :*et déxtera eórum, déxtera iniquitátis.\n\nDeus cánticum novum cantábo tibi : * in psaltério, decachórdo psallam tibi.\n\nQui das salutem régibus : t qui\nredemísti David servum tuum *\nde gládio malígno : éripe me.\n\nEt érue me de manu filiórum\nalienórum, * quorum os locutum est vanitátem : * et\ndéxtera eórum, déxtera iniquitátis :\n\nQuorum filii, sicut novélla:\nplantatiónes * in juventute sua.\n\nFíliaa eórum compósitæ : *\ncircumornátæ ut similitudo\ntempli.",
+ "chars": 2267,
+ "word_count": 409,
+ "mean_conf": 90.08,
+ "weak_pct": 5.87,
+ "weak_words": [
+  [
+   42.5,
+   "p^"
+  ],
+  [
+   33.9,
+   "pim"
+  ],
+  [
+   2.8,
+   "ockE"
+  ],
+  [
+   66.9,
+   "deficiéndo"
+  ],
+  [
+   43.6,
+   "spiritum"
+  ],
+  [
+   53.7,
+   "ánimam"
+  ],
+  [
+   69.7,
+   ".Afa."
+  ],
+  [
+   34.5,
+   "Feriae"
+  ],
+  [
+   36.3,
+   "pag.13l-"
+  ],
+  [
+   40.0,
+   "141"
+  ],
+  [
+   41.3,
+   "Doe:"
+  ],
+  [
+   21.4,
+   "similis"
+  ],
+  [
+   60.2,
+   "emitte"
+  ],
+  [
+   63.4,
+   ":*et"
+  ],
+  [
+   64.9,
+   "eórum,"
+  ],
+  [
+   64.9,
+   "déx-"
+  ],
+  [
+   54.5,
+   "t"
+  ],
+  [
+   59.6,
+   "tuum"
+  ],
+  [
+   59.6,
+   "*"
+  ],
+  [
+   39.7,
+   "€"
+  ],
+  [
+   51.1,
+   "novélla:"
+  ],
+  [
+   58.6,
+   "Fíliaa"
+  ],
+  [
+   34.8,
+   "compósitze"
+  ],
+  [
+   0.0,
+   "circumornátze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 553,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "2 ann\nSABHATO\n\nacti sunt cibus eárum in contritióne filiae pópuli mei, —\nCaph. Complévit , Dóminus\nfurórem suum, effudit iram\nindignatiónis suæ : et succéndit ignem in Sion, et devorávit\nfundaménta ejus.\nLamed. Non credidérunt reterrae, et univérsi. habitawres orbis, quóniam ingredepétur hostis et inimicus per\nortas Jerusalem.\nJerusalem, Jerusalem, convértere ad. Dóminum Deum\ntuum. | M d\nEK. ijj Plange quasi virgo\nplebs mea : ululáte pastóres\nin cínere, et cilicio : * Quia\nvéniet dies Dómini magna, et\namára valde. Y. Ululàáte pasóres, et clamáte : aspérgite\nvos cínere, — Quia véniet.\nE. Plange quasi virgo.\n\nIN II. NOCTURNO.\nPsalmus 23.\n\nIm est terra, et plenitudo ejus : * orbis terrárum, et univérsi, qui hábitant\nin eo.\n\nQuia ipse super mári^ fundávit eum : * et super flumina\npreparávit eum.\n\nQuis ascéndet in montem\nDómini? * aut quis stabit in\nIoco sancto ejus?\n\nInnocens mánibus et mundo\ntorde, * qui non accépit in vano\n\nánimam suam, * nec jurávit in\ndolo próximo suo.\n\nHic accípiet benedictiónem a\nDómino : * et misericórdiam\nà Deo salutári suo.\n\nHæc est generátio quaerénuum eum, * quæréntium fàuem Dei Tacob.\n\nAttóllite portas príncipes ve-\n\nstras, $ et elevámini portæ\næternáles : * et introibit rex\nglóriæ.\n\nQuis est iste rex glórise? *\nDóminus fortis et potens : Dóminus potens in proelio.\n\nAttóllite portas principes vestras, * et elevámini portæ\nceternáles : * et introibit rex\nglóriæ.\n\nQuis est iste rex glórie? *\nDóminus virtutum ipse est rex\nglóriæ.\n\nAfla. Elevámini portæ æternáles : et introibit rex glória.\n\nPsalmus 26.\n\nOMINUS illuminátio mea,\net salus mea, * quem timébo?\n\nDóminus  protéctor vitae\nmeae, * a quo trepidábo?\n\nDum apprópiant super me\nnocéntes, * ut edant carnes\nmeas :\n\nQui tribulant me inimici\nmei, * ipsi infirmáti sunt et\ncecidérunt.\n\nSi consistant advérsum me\ncastra, * non timébit cor\nmeum.\n\nSi exsurgat advérsum me\nprælium, * in hoc ego sperábo.\n\nUnam pétii a Dómino, hanc\nrequiram, * ut inhábitem in\ndomo Dómini ómnibus diébus\nvitae meæ :\n\nUt videam voluptátem Dómini, * et vísitem templum\nejus. .\n\nQuóniam abscóndit me in\ntabernáculo suo : * in die malórum protéxit me in abscóndito tabernáculi sui.\n\nIn petra exaltávit me : * et\nnunc exaltávit caput meum\nsuper inimicos meos.",
+ "chars": 2229,
+ "word_count": 400,
+ "mean_conf": 87.29,
+ "weak_pct": 11.0,
+ "weak_words": [
+  [
+   0.3,
+   "2"
+  ],
+  [
+   37.6,
+   "ann"
+  ],
+  [
+   0.0,
+   "acti"
+  ],
+  [
+   13.9,
+   "tritióne"
+  ],
+  [
+   65.5,
+   "filiae"
+  ],
+  [
+   68.7,
+   "mei,"
+  ],
+  [
+   68.7,
+   "—"
+  ],
+  [
+   49.5,
+   ","
+  ],
+  [
+   49.8,
+   "furórem"
+  ],
+  [
+   66.5,
+   "dit"
+  ],
+  [
+   66.5,
+   "ignem"
+  ],
+  [
+   27.1,
+   "terrae,"
+  ],
+  [
+   56.4,
+   "univérsi."
+  ],
+  [
+   61.8,
+   "wres"
+  ],
+  [
+   27.5,
+   "pétur"
+  ],
+  [
+   62.7,
+   "Jerüsalem,"
+  ],
+  [
+   55.1,
+   "Jerüsalem,"
+  ],
+  [
+   39.4,
+   "|"
+  ],
+  [
+   53.8,
+   "M"
+  ],
+  [
+   47.3,
+   "d"
+  ],
+  [
+   36.8,
+   "EK."
+  ],
+  [
+   60.4,
+   "ijj"
+  ],
+  [
+   56.2,
+   "Ululàáte"
+  ],
+  [
+   69.9,
+   "sóres,"
+  ],
+  [
+   68.2,
+   "véniet."
+  ],
+  [
+   44.4,
+   "Im"
+  ],
+  [
+   47.4,
+   "tüdo"
+  ],
+  [
+   52.2,
+   "€"
+  ],
+  [
+   32.7,
+   "quaerén-"
+  ],
+  [
+   35.1,
+   "uum"
+  ],
+  [
+   55.6,
+   "üem"
+  ],
+  [
+   17.4,
+   "glórise?"
+  ],
+  [
+   42.6,
+   "principes"
+  ],
+  [
+   27.0,
+   "ceternáles"
+  ],
+  [
+   56.7,
+   "glórie?"
+  ],
+  [
+   64.0,
+   "virtütum"
+  ],
+  [
+   40.3,
+   "Afla."
+  ],
+  [
+   65.1,
+   "zeter-"
+  ],
+  [
+   64.8,
+   "glória."
+  ],
+  [
+   52.5,
+   " protéctor"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

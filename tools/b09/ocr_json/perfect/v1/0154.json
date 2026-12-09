@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 154,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "68 FERIA TERTIA .\n\nHomo, cum in honóre esset,\nnon intelléxit : * comparatus\nest juméntis insipiéntibus, et\nsimilis factus est illis. ;\n\nAna. Auribus percípite, qui\nhabitátis orbem.\n\nPsalmus 49.\n\nDeus deórum Dóminus locutus est : * et vocávit terram.\n\nA solis ortu usque ad occásum : * ex Sion spécies decóris\nejus.\n\nDeus maniféste véniet : *\nDeus noster et non silébit.\n\nIgnis in conspéctu ejus exardéscet : * et in circuitu ejus\ntempéstas válida.\n\nAdvocábit ceelumdesursum : *\net terram discérnere pópulum\nsuum.\n\nCongregáte illi sanctosejus :*\nqui órdinant testaméntum ejus\nsuper sacrifícia.\n\nEt annuntiábunt cœli justitiam ejus : * quóniam Deus judex est.\n\nAudi pópulus meus, et loquar : * Israel, et testificábor\ntibi : * Deus Deus tuus ego\nsum.\n\nNon in sacrificiis tuis árguam\nte : * holocáusta autem tua in\nconspéctu meo sunt semper.\n\nNon accípiam de domo tua\nvítulos : * neque de grégibus\ntuis hircos.\n\nQuóniam meæ sunt omnes fera silvárum, *juménta in móntibus et boves.\n\nCognóvi ómnia volatilia cæli :* et pulchritudo agri mecum est,\n\nSi esuriero, non dicam tibi : *\nmeus est enim orbis terræ, et\nplenitudo ejus.\n\nNumquid manducábo carnes\nAD MATUTINUM.\n\n——Ó—\ntaurórum? * aut sánguinem\nhircórum potábo?\n\nImmola Deo sacrifícium lau.\ndis : * et redde Altissimo vota\ntua.\n\nEt ínvoca me in die tribula.\ntiónis : * éruam te, et honori.\nficábis me.\n\nPeccatóri autem dixit Deus:*\nQuare tu enárras justítias\nmeas, et assumis testaméntum\nmeum per os tuum?\n\nTu vero odisti disciplínam : *\net projecisti sermónes meos\nretrórsum :\n\nSi vidébas furem, currébas\ncum eo : * et cum adiulteris\nportiónem tuam ponébas.\n\nOs tuum abundávit malitia : *\netlinguatua concinnábatdolos,\n\nSedensadvérsusfratremtuum\nloquebáris, $ et advérsus filium\nmatris tuæ ponébas scándalum : * hæc fecisti, et tácui.\n\nExistimásti inique quod ero\ntui similis : * árguam te, et\nstátuam contra fáciem tuam.\n\nIntellígite hæc qui obliviscimini Deum : * nequándo ràpiat, et non sit qui eripiat.\n\nSacrificium laudis honorificábit me : * et illic iter, quo\nosténdam illi salutáre Dei.\n\nPsalmus 51.\n\nQu gloriáris in malitia, *\nqui potens es in iniquitáte?\n\nTota die injustítiam cogitávit\nlingua tua : * sicut novácula\nacuta fecísti dolum.\n\nDilexísti malitiam super benignitátem :* iniquitátem magis quam loqui æquitátem. .\n\nDilexísti ómnia verba præcipitatiónis, * lingua dolósa. .\n\nProptérea Deus déstruet te in\nfinem, * evéllet te, et emigrábit te de tabernáculo tuo : * et\n\n— —",
+ "chars": 2438,
+ "word_count": 422,
+ "mean_conf": 88.68,
+ "weak_pct": 8.06,
+ "weak_words": [
+  [
+   65.4,
+   "comparatus"
+  ],
+  [
+   10.4,
+   "illis."
+  ],
+  [
+   58.6,
+   ";"
+  ],
+  [
+   51.3,
+   "vocávit"
+  ],
+  [
+   28.8,
+   "ceelumdesürsum"
+  ],
+  [
+   34.3,
+   ":"
+  ],
+  [
+   34.3,
+   "*"
+  ],
+  [
+   66.8,
+   ":*"
+  ],
+  [
+   37.5,
+   "cceli"
+  ],
+  [
+   69.2,
+   "ra"
+  ],
+  [
+   47.2,
+   "pulchritüdo"
+  ],
+  [
+   33.4,
+   ":"
+  ],
+  [
+   33.4,
+   "*"
+  ],
+  [
+   44.8,
+   "——Ó—"
+  ],
+  [
+   0.0,
+   "Altissimo"
+  ],
+  [
+   0.0,
+   "honori."
+  ],
+  [
+   61.2,
+   "enárras"
+  ],
+  [
+   11.7,
+   "odisti"
+  ],
+  [
+   38.3,
+   ":"
+  ],
+  [
+   38.3,
+   "*"
+  ],
+  [
+   69.7,
+   "projecisti"
+  ],
+  [
+   39.3,
+   "eo"
+  ],
+  [
+   63.4,
+   "adiülteris"
+  ],
+  [
+   64.2,
+   "heec"
+  ],
+  [
+   13.3,
+   "fecisti,"
+  ],
+  [
+   13.5,
+   "similis"
+  ],
+  [
+   60.2,
+   "rà-"
+  ],
+  [
+   50.0,
+   "eripiat."
+  ],
+  [
+   23.6,
+   "Sacrificium"
+  ],
+  [
+   68.5,
+   "honorificá-"
+  ],
+  [
+   64.4,
+   "Qu"
+  ],
+  [
+   6.8,
+   "acuta"
+  ],
+  [
+   61.2,
+   "—"
+  ],
+  [
+   0.0,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

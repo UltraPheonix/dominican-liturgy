@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 1445,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 201.0,
+ "text": "PS\n\nOFFICIUM S. THC\n\nMENSE OCTOBRI.\n\n(Ex Theodorico de Apoldia.\nLib. 4. cap. 6. et 9.)\nLectio iij.\n\nUAM assidua, tam potens\n\napud Deum beáti Domínici orátio. [In ecclésiis pernóctans, modo in génua procumbens, modo toto córpore prostrátus orábat. Si quid vero\nquiétis fatiscénti naturæ indulgébat invítus, ante altáre nuda\nhumo cubábat : brevíque degustáto somno, mox novas in\npreces ánimum erigébat. Eo\ntémpore — sacras —excubias\nagens, multas daemonum infestatiónes tulit, multósque ex\neis Christi virtute triumphos\nreportávit. Nihil unquam a\nDeo pétiit, quod pro votis non\nsit adéptus. Singulári erga\nDeíparam Vírginem devotiónis afféctu ducebátur; cujus\nsibi, ac univérso Prædicatórum Ordini impénsum patrocínium frequéntibus miráculis comprobávit.\n\nMENSE NOVEMBRI.\n(Ex Theodorico de Apoldia.\nLib. 4. cap. 12.)\n\nLectio iij.\nMMINENTEM Óbitus diem\nbeátus Pater Dominicus\n\ndivína revelatióne cognóvit :\nut extrémæ voluntátis testaméntum, legáta fíliis caritáte,\nhumilitáte, ac voluntária paupertáte,cónderet. Huic étenim\nlárgiter flenti, et caeléstium\nbonórum desidério zestuánti,\nelegántis speciéi juvenis ástitit, in hæc verba : Veni dilécte, veni, et in vera gáudia\ningrédere. O suávem, et omni\ncaritátis dulcédine plenam vocem, qua non ad vana, sedad\nvera sempitérnaque gáudia\ninvitátur! O vere felícem hóminem, qui accitus non pétiit\ninducias, quasi judicem reformídans; nec veníre jussus ad\ncenam moras excusatiónibus :\nnéxuit : sed pracínctos habens lumbos, et lucérnas ardéntes in mánibus, pulsánti\nincunctánter apéruit, venientique Dómino letus óbviam\nproperávit!\n\n* Quando, propter aliquod\nimpedimentum  intermittitur\nhoc Officium in Feria tertia,\nfiat de eo Memoria in Vesperis per Anam Magne Pater.,\nV. Ora pro nobis. et Orationem\nDeus, qui Ecclésiam tuam.; in\nLaudibus vero per Anam Benedíctus Redémptor ómnium.,\nY. de Communi unius Confessoris et Orationem Deus, qui\nEcclésiam tuam. exceptis diebus signatis in Rubricis generalibus &. xxxij. numero 7.\n\nIN FERIIS QUARTIS\nPER ANNUM.\n\nOFFICIUM S. THOM;E\nAQUINATIS.\n\nFeria tertia. praecedenti in\nVesperis Psalmi feriales cum\nsuis Antiphonis, pag. ! B»\n\nCapitulum Diléctus Deo. et\nHymnus Iste Conféssor Dómini sacrátus Sóbrius, cas de\n\"ommuni unius Confessoris.\nty. Ora pro nobis beáte Thoma. kK. Ut digni efficiámur\n\nromissiónibus Christi.\n\nAd Magnificat Ana. O Thoma, laus et glória Prædicatórum Ordinis, nos transfer ad\ncæléstia, proféssor sacri Nu-\n\nminis.",
+ "chars": 2421,
+ "word_count": 380,
+ "mean_conf": 89.93,
+ "weak_pct": 5.79,
+ "weak_words": [
+  [
+   29.9,
+   "PS"
+  ],
+  [
+   28.8,
+   "—"
+  ],
+  [
+   67.1,
+   "—excübias"
+  ],
+  [
+   45.8,
+   "Przedicató-"
+  ],
+  [
+   0.0,
+   "Dominicus"
+  ],
+  [
+   0.0,
+   "extrémze"
+  ],
+  [
+   18.8,
+   "lárgiter"
+  ],
+  [
+   50.3,
+   "caeléstium"
+  ],
+  [
+   17.1,
+   "accitus"
+  ],
+  [
+   61.8,
+   "letus"
+  ],
+  [
+   0.0,
+   "Anam"
+  ],
+  [
+   55.7,
+   "&."
+  ],
+  [
+   57.2,
+   "tertia."
+  ],
+  [
+   49.1,
+   "praecedenti"
+  ],
+  [
+   23.1,
+   "B»"
+  ],
+  [
+   44.1,
+   "cas"
+  ],
+  [
+   60.4,
+   "\"ommuni"
+  ],
+  [
+   43.9,
+   "ty."
+  ],
+  [
+   31.4,
+   "kK."
+  ],
+  [
+   61.2,
+   "Przedicató-"
+  ],
+  [
+   43.6,
+   "czeléstia,"
+  ],
+  [
+   45.2,
+   "Nü-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

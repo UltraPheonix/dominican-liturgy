@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1064,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 203.0,
+ "text": "978 PER OCTAVAM S. JOSEPH,\n\n* Quando tamen Dominica in\nRamis Palmarum infra Octavam S. Joseph evenerit, Memoria de ipsa Octava in Laudibus\nac Vesperis Dominicae et subsequentium Feriarum omittatur illo anno.\n\n1 vero infra Octavam S. Jo-\n\nseph, Tempore Quadragesimce de ipsa Octava agatur\nOfficium, omnia fiant ut hic\nnotatum est.\n\nAD MATUTINUM.\n\nInvitatorium Christum Dei\nFílium. et Hymnus Cælitum\nJoseph. ut in Festo, pag. 972.\n\nIN NOCTURNO.\n\nSuper novem Psalmos de\nCommuni unius Confessoris\n(pag. 68*. et sequentibus) sinzulis diebus una tantum Antiphona, quæ pro prima vel secunda die respective pag. 980.\nposita fuerit.\n\nVersiculus secundum  ordinem Nocturnorum, scilicet :\n\nT Feria secunda et Feria\nquinta Y. Amávit eum Dóminus et ornávit eum. Ly. Stolam\nglóriæ índuit eum.\n\n1 Feria tertia et Feria sexta\nX. Justum deduxit Dóminus\nper vias rectas. Ej. Et osténdit\nilli regnum Dei.\n\nT Feria quarta et Sabbato\nY. Justus ut palma florébit in\ndomo Dómini. R.. Sicut cedrus\nLibani multiplicábitur.\n\nLectio prima et Lectio secunda de Homilia Ferice occurrentis; tertia de Sermone\nS. Bernardi Abbatis proprio\nloco notata pro prima vel secunda die respective.\nTEMPORE QUADRAGESI M,E,\n\nResponsoria tria ex Sequenti.\nbussecundum Feriam, Scilicet.\n\n* Feria secunda et Feria\n[Quinta :\n\nR. j. Fuit Dóminus cum js.\nseph, et dedit ei grátiam jn\nconspéctu príncipis cárceris\n* Qui trádidit in manu illis\nunivérsos vinctos. Y, Quidquid\nfiébat, sub ipso erat : Dóminus\nenim erat cum illo, et ómnia\nópera ejus dirigébat. — Qui\ntrádidit in manu illíus univér.\nsos vinctos.\n\nN. ij. Esuriénte terra ZEgy. :\npti, clamávit pópulus ad regem ,\naliménta petens : quibus ille :\nrespóndit : * Ite ad Joseph : et '\nquidquid vobis dixerit facite, :\nY. Crescébat quotidie fames\nin omni terra : aperuítque Jo-\nseph univérsa hórrea, et vendébat ægyptiis. — Ite ad\nJoseph.\n\nA. ij. Fecit me Dóminu\nquasi patrem regis et dóminum univérse domus ejus :\nnolite pavére : * Pro salute\nenim vestra misit me Deus\nante vos in ægyptum. y, Ve\nníte ad me : et ego dabo vobis\nómnia bona ægypti, et comedétis medullam terræ. — Pro\nsalute enim vestra. Glória. Pro\nsalute enim vestra misit me\nDeus ante vos.\n\n* Feria tertia et Feria sexta :\n\nly. j. Ascéndit Joseph a Galilea de civitáte Názareth in\nJudeam in civitátem David,\nquæ vocátur Béthlehem : * Eo\nquod esset de domo et familia\nDavid. Y. Ut profiterétur cum\nMaría desponsáta sibi uxórt.\n— Eo quod esset de domo et\n\nfamilia David. PET.",
+ "chars": 2444,
+ "word_count": 432,
+ "mean_conf": 90.27,
+ "weak_pct": 7.18,
+ "weak_words": [
+  [
+   61.1,
+   "Dominicae"
+  ],
+  [
+   62.2,
+   "zulis"
+  ],
+  [
+   41.5,
+   "980."
+  ],
+  [
+   22.9,
+   "Ly."
+  ],
+  [
+   25.1,
+   "Ej."
+  ],
+  [
+   24.9,
+   "R.."
+  ],
+  [
+   36.3,
+   "Ferice"
+  ],
+  [
+   47.5,
+   "|"
+  ],
+  [
+   0.0,
+   "M,E,"
+  ],
+  [
+   31.6,
+   "|bussecundum"
+  ],
+  [
+   39.1,
+   "[Quinta"
+  ],
+  [
+   59.5,
+   "R."
+  ],
+  [
+   46.8,
+   "js."
+  ],
+  [
+   42.4,
+   "grátiam"
+  ],
+  [
+   61.6,
+   "jn"
+  ],
+  [
+   56.3,
+   "Dóminus"
+  ],
+  [
+   69.0,
+   "enim"
+  ],
+  [
+   24.1,
+   "N."
+  ],
+  [
+   67.8,
+   "ZEgy."
+  ],
+  [
+   67.8,
+   ":"
+  ],
+  [
+   52.9,
+   "facite,"
+  ],
+  [
+   64.6,
+   ":"
+  ],
+  [
+   48.5,
+   "|"
+  ],
+  [
+   45.9,
+   "ZEgyptiis."
+  ],
+  [
+   66.1,
+   "Ite"
+  ],
+  [
+   35.5,
+   "A."
+  ],
+  [
+   49.5,
+   "nolite"
+  ],
+  [
+   44.8,
+   "ly."
+  ],
+  [
+   68.2,
+   "j."
+  ],
+  [
+   25.5,
+   "Judeam"
+  ],
+  [
+   40.6,
+   "et"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

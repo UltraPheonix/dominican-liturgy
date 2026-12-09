@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 481,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "[ DOMINICA IV. Qi\n\nAD PRIMAM.\nAna. Accépit ergo Jesus panes : et cum grátias egisset,\ndistribuit discumbéntibus.Psalmus Deus Deus meus réspice\nin me. cum ceteris, pag. 33.\n\nAD TERTIAM.\n\nAna. De quinque pánibus et\nduóbus piscibus saturávit Dóminus quinque millia hóminum.\nCapitulum. 2. Cor. 6.\nflus vos ne in vácuum grátiam Dei recipitis Ait enim : Témpore|\naccépto exaudivi te, et in die\nsalutis adjuvi te.\nEK. Bonum mihi Dómine quod\nhumiliásti me : * Bonum mihi\nlex oris tui super míllia auri\net argénti. Y. Manus tuæ fecérunt me, et plasmavérunt\nme: da mihi intelléctum, ut\ndiscam mandáta tua. Bonum\nmihi lex oris tui. Glória. Bonum mihi Dómine, quod humiliásti me.\nY. Dicet Dómino : Suscéptor\nmeus es tu, E. Et refugium\nmeum Deus meus.\n\nAD SEXTAM.\n\nAna. Satiávit Dóminus quinquemilliahóminum de quinque\npánibus et duóbus píscibus.\n\nCapitulum. 2. Cor. 6.\nEse nunc tempus acceptá-\n\nLL bile, ecce nunc dies saluls: némini dantes ullam offensiónem, ut non vituperétur\nministérium nostrum.\n\n- Servus tuus ego sum :\n* Da mihi intelléctum Dómine. Y. Ut discam mandáta\ntua. Da mihi. Glória Patri.\n\nServus.\n—— — d\n\nV. Ipse liberávit me de láqueo venántium. ky. Et a verbo áspero.\n\nAD NONAM.\n\nAna. Illi ergo hómines, cum\nvidissent signum, quod factum\nfuerat, glorificábant Deum, et\ndicébant : Quia hic est Salvátor mundi.\n\nCapitulum. 2. Cor. 6.\n\nN ómnibus exhibeámus nos-\n\nmetípsos sicut Dei miníStros, in multa patiéntia, in\njejuniis multis, per arma justítie.\n\nE. Declára super nos Deus\n* 'Tuam misericórdiam. Y. Declarátio sermónum tuórum dat\nintelléctum Dómine. Tuam\nmisericórdiam. — Glória. Declára.\n\nY. Scápulis suis obumbrabit\ntibi. y. Et sub pennis ejus sperábis.\n\nAD VESPERAS.\n\nAntiphonæ super Psalmos et\nPsalmi ut in Dominicis per\nannum, pag. 124.\n\nCapitulum Hortámur vos. et\nHymnus Audi benigne Cónditor., pag. 128.\n\nY. Angelis suis Deus mandàávit de te. ky. Ut custódiant te\nin ómnibus viis tuis.\n\nAd Magnificat Ana. Cum\nsublevásset óculos Jesus, et\nvidisset máximam multitudinem veniéntem ad se, dixit ad\nPhilippum : Unde emémus\npanes, ut manducent hi? Hoc\nautem dicébat tentans eum :\nipse enim sciébat quid esset\nfacturus.\n\nOratio Concéde, quaesumus.,\nut in Laudibus.",
+ "chars": 2174,
+ "word_count": 383,
+ "mean_conf": 88.66,
+ "weak_pct": 8.62,
+ "weak_words": [
+  [
+   48.8,
+   "["
+  ],
+  [
+   68.6,
+   "Afia."
+  ],
+  [
+   16.6,
+   "egisset,"
+  ],
+  [
+   18.3,
+   "distribuit"
+  ],
+  [
+   27.4,
+   "piscibus"
+  ],
+  [
+   48.9,
+   "millia"
+  ],
+  [
+   61.0,
+   "6."
+  ],
+  [
+   30.4,
+   "flus"
+  ],
+  [
+   58.7,
+   "grátiam"
+  ],
+  [
+   23.7,
+   "pitis"
+  ],
+  [
+   46.9,
+   "míllia"
+  ],
+  [
+   14.7,
+   "Ese"
+  ],
+  [
+   20.2,
+   "ls:"
+  ],
+  [
+   52.8,
+   "Dó-"
+  ],
+  [
+   20.7,
+   "——"
+  ],
+  [
+   57.4,
+   "—"
+  ],
+  [
+   37.8,
+   "d"
+  ],
+  [
+   5.3,
+   "UADRAGESIM"
+  ],
+  [
+   5.3,
+   "A,"
+  ],
+  [
+   53.2,
+   "ky."
+  ],
+  [
+   48.2,
+   "ergo"
+  ],
+  [
+   62.8,
+   "vidissent"
+  ],
+  [
+   10.5,
+   "tie."
+  ],
+  [
+   40.5,
+   "Dómine."
+  ],
+  [
+   54.8,
+   "—"
+  ],
+  [
+   33.1,
+   "obumbrabit"
+  ],
+  [
+   52.7,
+   "y."
+  ],
+  [
+   60.4,
+   "Antiphonze"
+  ],
+  [
+   48.2,
+   "benigne"
+  ],
+  [
+   14.1,
+   "mandàá-"
+  ],
+  [
+   46.4,
+   "ky."
+  ],
+  [
+   46.9,
+   "vidisset"
+  ],
+  [
+   63.0,
+   "quaesumus.,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

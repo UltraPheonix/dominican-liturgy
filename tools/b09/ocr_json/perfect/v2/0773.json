@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 773,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "pue 007\nDIE XV. AUGUSTT. !N\n\n—— Ran. , *\nAutóllite portas principes vesras, 6 et elevámini portae\nzxernáles : * et introibit rex\nglórie. :\nuis est iste rex glórie? *\nDóminus virtutum ipse est rex\nglóriæ. adi\n\"Ana. Hortus conclusus es Dei\nGénitrix, hortus  conclusus,\nfons signátus : surge, própera\namica mea, et veni.\n. Y. Sancta Dei Génitrix Virgo\nsemper María. HN. Intercéde\npro nobis ad Dóminum Deum\nnostrum.\nBenedictio. Alma Virgo vírginum intercédat pro nobis ad\nDóminum. H. Amen.\n\nDe Cánticis canticórum.\nLectio j. Cap. 3. et cap. 4.\nUJE est ista, quæ ascéndit\nper desértum sicut vírgula\nfumi ex aromátibus myrrhæ,\net thuris, et univérsi pulveris\npigmentárii ? Quam pulchra es\namica mea, quam pulchra es!\nOculi tui columbárum, absque\ncà, quod intrinsecus latet. Capilli tui sicut greges caprárum,\nquæ ascendérunt de monte Gàlaad. Dentes tui sicut greges\ntonsárum, quæ ascendérunt de\nlavácro, omnes geméllis fétibus, et stérilis non est inter eas.\nRy. j. Vidi speciósam sicut columbam, ascendéntem désuper\nnvos aquárum : cujus inæstimabilis odor erat nimis in vestiméntis ejus. * Et sicut dies\nverni circumdabant eam flores\nTOsarum et lilia convállium.\n: Quæ est ista, quæ ascéndit\nPér desértum sicut vírgula\numt éx aromátibus myrrha\n*t thuris? — Et sicut dies\nverni,\n——Á Ea!\n\nBenedictio. Sancta Dei Génitrix sit nobis auxiliátrix.\nEr. Amen.\n\nLectio ij.\n\nQucuT vitta coccínea, lábia\ntua : et elóquium tuum,\ndulce. Sicut fragmen mali punici, ita gene tuæ, absque eo,\nquod inirinsecus latet. Sicut\nturris David collum tuum, quæ\nedificáta est cum propugnáculis : mille clypei pendent ex\nea, omnis armatura fórtium.\n\nDuo ubera tua, sicut duo hinnuli cápreæ gemélli, qui pascuntur in liliis. Donec aspiret\ndies, et inclinéntur umbræ,\nvadam ad montem myrrhæ, et\nad collem thuris. Tota pulchra\nes amíca mea, et mácula non\nest in te.\n\nEy. ij. Sicut cedrus exaltáta\nsum in Líbano, et sicut cypréssus in monte Sion : quasi\nmyrrha elécta * Dedi suavitátem odóris, Y. Sicut cinnamómum, et bálsamum aromatizans. — Dedi suavitátem odóris.\n\nBenedictio. Nos cum  Prole\npia benedicat Virgo María.\nRH. Amen.\n\nLectio iij.\n\nNI de Libano sponsa mea,\n\nveni de Libano, veni : co-\nrenáberis de cápite Amana,\nde vértice Sanir et Hermon,\nde cubílibus leónum, de món-\ntibus pardórum.  Vulnerásti\ncor meum soror mea sponsa,\nvulnerásti cor meum in uno\noculórum tuórum, et in uno\ncrine colli tui. Quam pulchræ\nsunt mammæ tuse soror mea\nsponsa! pulchrióra sunt ubera\ntua vino, et odor unguentórum\ntuórum super ómnia arómata,",
+ "chars": 2498,
+ "word_count": 436,
+ "mean_conf": 87.34,
+ "weak_pct": 9.63,
+ "weak_words": [
+  [
+   0.0,
+   "pue"
+  ],
+  [
+   0.0,
+   "007"
+  ],
+  [
+   33.3,
+   "——"
+  ],
+  [
+   41.1,
+   "Ran."
+  ],
+  [
+   52.9,
+   "Autóllite"
+  ],
+  [
+   37.1,
+   "6"
+  ],
+  [
+   23.5,
+   "zxernáles"
+  ],
+  [
+   27.2,
+   "glórie."
+  ],
+  [
+   0.0,
+   "adi"
+  ],
+  [
+   55.1,
+   "\"Afia."
+  ],
+  [
+   51.1,
+   "hortus"
+  ],
+  [
+   51.1,
+   " conclüsus,"
+  ],
+  [
+   67.7,
+   "amica"
+  ],
+  [
+   44.3,
+   "HN."
+  ],
+  [
+   66.1,
+   "Alma"
+  ],
+  [
+   64.8,
+   "H."
+  ],
+  [
+   26.9,
+   "UJE"
+  ],
+  [
+   37.5,
+   "cà,"
+  ],
+  [
+   43.5,
+   "quae"
+  ],
+  [
+   17.9,
+   "Ry."
+  ],
+  [
+   31.0,
+   "aquárum"
+  ],
+  [
+   67.0,
+   "ve-"
+  ],
+  [
+   58.2,
+   "Quee"
+  ],
+  [
+   60.5,
+   "quae"
+  ],
+  [
+   46.7,
+   "Pér"
+  ],
+  [
+   35.7,
+   "sicut"
+  ],
+  [
+   33.3,
+   "myrrha"
+  ],
+  [
+   38.4,
+   "——Á"
+  ],
+  [
+   5.3,
+   "Ea!"
+  ],
+  [
+   57.5,
+   "B."
+  ],
+  [
+   64.8,
+   "Er."
+  ],
+  [
+   28.0,
+   "QucuT"
+  ],
+  [
+   12.6,
+   "gene"
+  ],
+  [
+   51.9,
+   "quae"
+  ],
+  [
+   28.1,
+   "edificáta"
+  ],
+  [
+   34.1,
+   "suavitátem"
+  ],
+  [
+   48.5,
+   "RH."
+  ],
+  [
+   54.1,
+   "pardórum."
+  ],
+  [
+   12.2,
+   "|cor"
+  ],
+  [
+   69.1,
+   "mamm:e"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.58
+}

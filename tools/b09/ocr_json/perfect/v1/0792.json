@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 792,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "jo06 DIE VIII. DEC. IN CONCI\n\nBenedictio, Alma Virgo virginum intercédat pro nobis ad\nDóminum. Ej Amen.\n\nDe libro Génesis.\n\nLectio j. Cap. 3.\nERPENS erat callidtor cunctis\nanimántibus terrae quæ fé-\n\ncerat Dóminus Deus. Qui dixit\nad mulierem : Cur præcépit\nvobis Deus ut non comederétis\nde omni ligno paradisi? Cui\nrespóndit mulier : De fructu\nlignórum, quæ sunt in paradiso, véscimur : de fructu vero\nligni, quod est in médio paradisi, praecépit nobis Deus ne.\ncomederémus : et ne tangerémus illud, ne forte moriámur.\n\nDixit autem serpens ad mulíerem : Nequáquam morte moriémini. Scit enim Deus quod\nin quocumque die comedéritis\nex eo, aperiéntur óculi vestri :\net éritis sicut dii, sciéntes bonum et malum.\n\nE. j. Per unum hóminem\npeccátum in hunc mundum\nintrávit, in quo omnes peccavérunt. * Ne tímeas Maria,\ninvenísti grátiam apud Deum.\nY. Erípuit Dóminus ánimam\ntuam de morte, et contra inimícum factus est protéctor\ntuus. — Ne tímeas María,\n\nBenedictio, Sancta Dei Génitrix sit nobis auxiliátrix.\nEj. Amen.\n\nLectio ij.\n\nIDtT ígitur mulier quod\n\nbonum esset lignum ad\nvescéndum,et pulchrum óculis,\naspectuque delectábile : et tulit\nde fructu illius, et comédit :\ndedítque viro suo, qui comédit.\nEt apérti sunt óculi ambórum :\ncumque cognovissent se esse|\nnudos, consuérunt fólia ficus, |.\nEPTIONE IMMAC. E. M. vy,\n\net fecérunt sibi perizómata, p,\ncum audíssent vocem Déómip\nDei deambulántis in paradiso\nad auram post merídiem, abs.\ncóndit se Adam et uxor ejus a\nfácie Dómini Dei in médio ligni\nparadisi.\n\nEr. ij. Transíte ad me omnes,\nqui concupiscitis me : * py\nnarrábo vobis quanta fecit\nDeus ánima mez. Y, Vivit\nDóminus, quóniam adimplévit\nin me misericórdiam suam,\n— Et narrábo vobis,\nBenedictio. Nos cum Prole\npia benedicat Virgo María,\nE. Amen.\n\nLectio iij.\nOCAVITQUE Dóminus Deus\nAdam, et dixit ei : Ubi es?\n\nQui ait : Vocem tuam auditi\nin paradíso : et tímui, eo quod\nnudus essem, et abscóndi me.\nCui dixit : Quis enim indicávit\n\ntibi quod nudus esses, nisi quod\nex ligno de quo pracéperam\ntibi ne coméderes, comedisti?\nDixitque Adam : Mulier, quam\n\ndedisti mihi sóciam, dedit mihi\nde ligno, et comédi. Et dixit\nDóminus Deus ad mulierem :\nQuare hoc fecísti? Quæ respóndit : Serpens decépit me,\net comédi Et ait Dóminus\nDeus ad serpéntem : Quia fecísti hoc, maledíctus es inter\nómnia animántia, et béstias\nterrae ; super pectus tuum gradiéris, et terram cómedes cunctis diébus vitæ tuæ.Inimicitias\nponam inter te et mulierem,\net semen tuum et semen illius :\nipsa cónteret caput tuum, et tu\ninsidiáberis calcáneo ejus. -\nH. iij Elécta mca cándida\nsicut nix in Líbano; sicut favus\ndistíllans lábia ejus.: * Mel et\n\n—",
+ "chars": 2626,
+ "word_count": 460,
+ "mean_conf": 91.03,
+ "weak_pct": 4.78,
+ "weak_words": [
+  [
+   47.7,
+   "jo06"
+  ],
+  [
+   44.8,
+   "VIII."
+  ],
+  [
+   54.8,
+   "Ej"
+  ],
+  [
+   29.0,
+   "terrae"
+  ],
+  [
+   67.1,
+   "quae"
+  ],
+  [
+   58.4,
+   "przcépit"
+  ],
+  [
+   52.3,
+   "comederétis"
+  ],
+  [
+   42.0,
+   "paradisi?"
+  ],
+  [
+   54.9,
+   "praecépit"
+  ],
+  [
+   65.6,
+   ":"
+  ],
+  [
+   57.2,
+   "Maria,"
+  ],
+  [
+   65.4,
+   "IDtT"
+  ],
+  [
+   61.3,
+   "ígitur"
+  ],
+  [
+   48.3,
+   "illius,"
+  ],
+  [
+   64.6,
+   "óculi"
+  ],
+  [
+   63.9,
+   "p,"
+  ],
+  [
+   55.7,
+   "Déómip"
+  ],
+  [
+   69.2,
+   "pracéperam"
+  ],
+  [
+   67.8,
+   ";"
+  ],
+  [
+   58.4,
+   "tuze.Inimicitias"
+  ],
+  [
+   45.4,
+   "-"
+  ],
+  [
+   49.4,
+   "distíllans"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

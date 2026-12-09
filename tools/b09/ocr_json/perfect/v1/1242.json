@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1242,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "1156 PER OCTAVAM\n\nOratio.\nA, quazesumus omnípotens\nDeus: ut qui beatórum\nMártyrum tuórum Gordiáni et\nEpímachi solémnia cólimus,\neorum apud te intercessiónibus\nadjuvémur. Per.\n\nAD PRETIOSA.\nEvangelium.\nSecundumMatthaeum. Cap.24.\n\nN illo témpore: Dixit Jesus diI scipulis suis : Vigilate, quia\nnescitis qua hora Dóminus\nvester venturus sit. Tu autem.\n\nAD TERTIAM.\n\nCapitulum. Eccli. 44.\n\nCCE sacérdos magnus, qui\n\nin diébus suis plácuit Deo,\net invéntus est justus : et in\ntémpore iracundia factus est\nreconciliátio.\n\n4 EE. et Y y. Horarum de\nCommuni unius Confessoris,\npag. 124*. Oratio.\n\nANCTI Antoníni, Dómine,\n\nConfessóris tui atque Pontíficis méritis adjuvémur : ut\nsicut te in illo mirábilem prædicámus, ita in nos misericórdem fuísse gloriémur. Per.\n\nAD SEXTAM.\n\nCapitulum. Eccli. 45.\n\nEDIT illi coram præcépta,\n\netlegem vitzeet disciplinae:\net beatificávit illum in glória.\nAD NONAM.\n\nCapitulum. Eccli. so.\n\nURAVIT gentem suam, et\n\nliberávit eam a perditióne:\net adéptus est glóriam in conversatióne gentis.\n\nAD II. VESPERAS.\nSuper Psalmos Ana. Beátus\nAntoninus, ad  przesulátum\nquasi ad cruciátum raptus,\n\ndoctrína et móribus gregem\nSuum pavit, alleluia. Psalmus\n. S. ANTONINI.\n\nDixit Dóminus. cum cag\nde Communi unius Confess\nris, pag. 76*.\n\nCapitulum, Hymnus et y, y\nin j. Vesperis, pag. 1152.\n\nAd Magnificat Ana, Duy\nfidei, pietátis doctor, mund;\nlampas, sacerdótum decor\nfecísti quæ docébas, despiciens carnem, adhzerens Deo\npermanénti : beáte Antoníne,\ncum ascendénte Christo clos\nascendísti : ne derelínquas nes!\nórphanos in hoc exsilio, alle.\nluia, alleluia.\n\nPER OCTAVAM S. ANTONINL\n\nAd Memoriam in Laudibus\nAna. Pater eram páuperum:'\nóculus fui cæco et pes claudo, !\nalleluia.\n\nY. de Communi unius Corfessoris cum Alleluia.\n\nOratio Sancti Antoníni, ut\nsupra.\n\nAd Memoriam in Vesperis\nAna. In humilitáte magnus\nin paupertáte dives, in córpore !\nángelus : o beáte Antoníne ora\npro nobis, quæsumus, alleluia.\n\nY. Ora pro nobis beáte Anto-\nníne, alleluia. Ky. Ut digni eff\nciámur promissiónibus Christi,\nalleluia. j\nOratio Sancti Antoníni. ai\n\nsupra.\n\nf In utrisque Vesperis et in\nLaudibus Ascensionis, si infra\nOctavam vel in die Octava\nS. Antonini evenerit, de S. An\ntonino non fiat Memoria. l\n\n1 Si vero infra Octavam aut\nin die Octava S. Antonini V\ngilia aut Festum Pentecoste\nevenerit, de S. Antonino fct\nMemoria in Laudibus Vigili",
+ "chars": 2348,
+ "word_count": 372,
+ "mean_conf": 89.71,
+ "weak_pct": 7.8,
+ "weak_words": [
+  [
+   0.0,
+   "quazesumus"
+  ],
+  [
+   25.4,
+   "Epímachi"
+  ],
+  [
+   10.6,
+   "Evangelium."
+  ],
+  [
+   11.9,
+   "Y"
+  ],
+  [
+   11.9,
+   "y."
+  ],
+  [
+   57.3,
+   "fuísse"
+  ],
+  [
+   53.4,
+   "vitzeet"
+  ],
+  [
+   67.4,
+   "disciplinae:"
+  ],
+  [
+   53.4,
+   " przesulátum"
+  ],
+  [
+   64.0,
+   "|."
+  ],
+  [
+   25.0,
+   "cag"
+  ],
+  [
+   46.3,
+   "Confess"
+  ],
+  [
+   50.6,
+   "y"
+  ],
+  [
+   61.3,
+   "mund;"
+  ],
+  [
+   66.5,
+   "despi-"
+  ],
+  [
+   20.2,
+   "clos"
+  ],
+  [
+   64.7,
+   "alle."
+  ],
+  [
+   45.4,
+   "páuperum:'"
+  ],
+  [
+   59.7,
+   "claudo,"
+  ],
+  [
+   55.5,
+   "!"
+  ],
+  [
+   66.1,
+   "magnus"
+  ],
+  [
+   53.5,
+   "alleluia."
+  ],
+  [
+   53.7,
+   "j"
+  ],
+  [
+   68.6,
+   "ai"
+  ],
+  [
+   42.8,
+   "Octava"
+  ],
+  [
+   42.4,
+   "An"
+  ],
+  [
+   11.7,
+   "Octavam"
+  ],
+  [
+   17.2,
+   "V"
+  ],
+  [
+   59.7,
+   "fct"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.07
+}

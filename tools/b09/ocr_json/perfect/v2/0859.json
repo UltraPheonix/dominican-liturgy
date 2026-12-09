@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 859,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "t —\nDIE XIV. SEPTEMBRIS, 1N\n\nuod salutis sumpsimus sacraméntum, — Per quod diábolus. Glória. Et mundus Christi\nsánguine redémptus.\n\nIN II. NOCTURNO.\nPsalmus 29.\n\nXALTABO te Dómine quóE niani suscepísti me : * nec\ndelectásti inimícos meos super me.\n\nDómine Deus meus clamávi\nad te, * et sanásti me.\n\nDómine eduxisti ab inférno\nánimam meam : * salvásti me\na descendéntibus in lacum.\n\nPsállite Dómino sancti ejus : *\net confitémini memória sanctitátis ejus.\n\nQuóniam ira in indignatióne\nejus : * et vita in voluntáte\nejus.\n\nAd vésperum  demorábitur\nfletus : * et ad matutínum Letitia.\n\nEgo autem dixi in abundántia mea : * Non movébor in\nstérnum,\n\nDómine in voluntáte tua, *\npraestitisti decóri meo virtutem.\n\nAvertisti fáciem tuam a me, *\net factus sum conturbátus.\n\nAd te Dómine clamábo : * et\nad Deum meum deprecábor.\nQue utilitas in sánguine\nmeo, * dum descéndo in corruptiónem ?\n\n: Numquid confitébitur tibipul.\nVI$, * aut annuntiábit veritátem tuam?\n\nAudivit Dóminus, et misértus est mei : * Dóminus factus\nest ad)utor meus,\n\nConvertísti planctum meum\nin gáudium mihi : * conscidisti saccum meum, et circumdedísti me lætítia :\n\nV — — o À—Ó\n\nUt cantet tibi glória mea, et\nnon compungar : * Dómine\nDeus meus in ætérnum confitébor tibi.\nAna. Salva nos Christe Sal.\nvátor per virtutem sanctae\nCrucis : qui salvásti Petrum in\nmari, miserére nobis.\n\nPsalmus 46.\n( X4MNES gentes pláudite mánibus : * jubiláte Deo in\nvoce exsultatiónis.\n\nQuóniam Dóminus excélsus,\nterribilis : * Rex magnus super\nomnem terram,\n\nSubjécit pópulos nobis : * et\ngentes sub pédibus nostris.\n\nElégit nobis Mhereditátem\nsuam : * spéciem Jacob, quam\ndiléxit.\n\nAscéndit Deus in jubilo : * et\nDóminus in voce tubæ.\n\nPsállite Deo nostro, psállite :*\npsállite Regi nostro, psállite.\n\nQuóniam Rex omnis terr\nDeus : * psállite sapiénter.\n\nRegnábit Deus super gentes : * Deus sedet super sedem\nsanctam suam.\n\nPrincipes populórum congregáti sunt cum Deo Abraham : *\nquóniam dii fortes terræ, veheménter eleváti sunt.\n\nAna. Salvátor mundi salva\nnos, qui per Crucem et sánguinem redemisti nos : auxiliáre\nnobis, te deprecámur, Deus\n\nnoster.\n\nPsalmus 6s.\n\n'BILATE Deo omnis terra, *\nJ'osamonaicitenóminiejus\nate glóriam laud! ejus.\n\nDicite Deo : quam terribilia\nsunt ópera tua Dómine! * in\nmultitudine virtutis tuæ mentiéntur tibi inimíci tui.",
+ "chars": 2302,
+ "word_count": 411,
+ "mean_conf": 88.33,
+ "weak_pct": 8.27,
+ "weak_words": [
+  [
+   0.0,
+   "t"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   59.9,
+   "1N"
+  ],
+  [
+   65.5,
+   "niani"
+  ],
+  [
+   41.8,
+   "ánimam"
+  ],
+  [
+   61.8,
+   "memória"
+  ],
+  [
+   32.6,
+   "Le-"
+  ],
+  [
+   0.0,
+   "stérnum,"
+  ],
+  [
+   54.3,
+   "praestitisti"
+  ],
+  [
+   68.3,
+   "virtü-"
+  ],
+  [
+   67.9,
+   "utilitas"
+  ],
+  [
+   35.7,
+   "ruptiónem"
+  ],
+  [
+   35.7,
+   "?"
+  ],
+  [
+   56.5,
+   "VI$,"
+  ],
+  [
+   6.0,
+   "ad)ütor"
+  ],
+  [
+   60.1,
+   "lzetítia"
+  ],
+  [
+   22.2,
+   "V"
+  ],
+  [
+   56.2,
+   "—"
+  ],
+  [
+   4.0,
+   "o"
+  ],
+  [
+   8.4,
+   "À—Ó"
+  ],
+  [
+   68.8,
+   "zetérnum"
+  ],
+  [
+   69.7,
+   "sanctae"
+  ],
+  [
+   15.9,
+   "X4MNES"
+  ],
+  [
+   60.8,
+   ":"
+  ],
+  [
+   60.8,
+   "*"
+  ],
+  [
+   39.3,
+   "Mhereditátem"
+  ],
+  [
+   24.9,
+   "terr"
+  ],
+  [
+   68.5,
+   "psállite"
+  ],
+  [
+   60.9,
+   "Principes"
+  ],
+  [
+   68.7,
+   "redemisti"
+  ],
+  [
+   51.7,
+   "'BILATE"
+  ],
+  [
+   44.9,
+   "€"
+  ],
+  [
+   0.0,
+   "J'osamonaicitenóminiejus"
+  ],
+  [
+   43.1,
+   "Dicite"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

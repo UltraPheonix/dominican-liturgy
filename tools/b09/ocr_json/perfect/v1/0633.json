@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 633,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "*— MM\nDOAXIINICA INFRA OC\"\n\n\"M\nR. iij Non turbétur cor vesirum : ego vado ad Patrem :\net dum assumptus fuero a vobis, mittam vobis, alleluia,\nSpiritum veritátis, * Et gaudébit cor vestrum, Alleluia.\nt. Ego rogábo Patrem, et\nAlium Paráclitum dabit vobis.\n— Et gaudébit, Glória. Alleluia.\n\nIn Vesperis nihil fiat de Dominica.\n\nDOMINICA\nINFRA OCTAVAM ASCENSIOXIS,\n\nAD MATUTINUM.\nInvitatorium. Alleluia, Christum Dóminum ascendéntem\nin cœlum * Venite adorémus,\nalleláia.\n\nHymnus ætérne Rex altissime., pag. 537.\nIN NOCTURNO.\nPsalmi, Antiphonæ et Versiculus ut in Festo, pag. 538. et\nPag. 539.\n\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio j. Cap. t5.\n\nN illo témpore : Dixit Jesus\n\ndiscipulis suis : Cum vénerit\nParáclitus, quem ego mittam\nvobis a Patre, Spiritum veritátis, qui a Patre procédit, ille\ntestimónium perhibébit de me.\nEt réliqua.\n\nHomilia sancti Cyrílli\nEpíscopi.\n(Comment. in cap. 15. Joann.)\nDENTITATEM substántiæ Filii ac Patris osténdens, cum\nventátis Spiritum diíxerit, a\nPatre illum procédere asséTut : ut in unam ratiónem\n\nM\n\nDeitátis Trínitas constringerétur. Quando igitur vénerit\nParáclitus, ait, Spiritus veritátis, id est meus, qui a Patre\nprocédit, ille testimónium perhibébit de me. Quómodo autem  perhibébit? Magna in\nvobis et per vos mirácula fàáciens, divinge mee potestátis\natque virtutis testis erit gravíssimus. Spíritus enim meus\nest, qui operábitur in vobis :\nsed sicut meus est, sic et Dei\n\nPatris.\n\nRE. j. Post Passiónem suam\nper dies quadragínta appárens\neis, et loquens de regno Dei,\naleluia : et widéntibus illis\nelevátus est, alleluia : * Et nubes suscépit eum ab óculis\neórum, alleluia. Y. Et convéscens præcépit eis, ab Jerosólymis ne discéderent, sed exspectárent promissiónem Patris, — Et nubes suscépit eum.\n\nLectio ij.\n;EC locutus sum vobis, ut\nnon scandalizémini. Si\nenim, inquit, vobis téstibus,\ntot tántaque mirabília feci, sic\n\nParáclitus quoque in vobis simília fáciet : nec tamen Judaei\nad melióra reducéntur. Nolite\nconturbári, si oratióne vestra\nconvértere illos non potéritis;\nsed mementóte ubíque sermónis mei : non esse discipulum\nsuper magistrum, sed nec servum dómino suo majórem.\n\nR.. ij. Omnis pulchritudo Dómini exaltáta est super sidera:\nspécies ejus in nubibus cœli,\n* Et nomen ejus in ætérnum\npérmanet, alleluia. Y. À summo calo egréssio ejus, *t oCcursus ejus usque ad summum\nejus, — Et nomen ejus. ur",
+ "chars": 2369,
+ "word_count": 401,
+ "mean_conf": 88.18,
+ "weak_pct": 8.48,
+ "weak_words": [
+  [
+   9.3,
+   "€—"
+  ],
+  [
+   0.0,
+   "MM"
+  ],
+  [
+   33.5,
+   "DOAXIINICA"
+  ],
+  [
+   41.7,
+   "OC\""
+  ],
+  [
+   22.3,
+   "\"M"
+  ],
+  [
+   5.1,
+   "R."
+  ],
+  [
+   5.1,
+   "iij"
+  ],
+  [
+   62.7,
+   "Alium"
+  ],
+  [
+   56.6,
+   "gaudébit,"
+  ],
+  [
+   62.9,
+   "ASCENSIOXIS,"
+  ],
+  [
+   40.5,
+   "Allelüia,"
+  ],
+  [
+   55.5,
+   "alleláia."
+  ],
+  [
+   34.9,
+   "ZEtérne"
+  ],
+  [
+   49.1,
+   "sime.,"
+  ],
+  [
+   27.0,
+   "Jesus"
+  ],
+  [
+   29.6,
+   "discipulis"
+  ],
+  [
+   69.6,
+   "Homilia"
+  ],
+  [
+   38.2,
+   "diíxerit,"
+  ],
+  [
+   46.2,
+   ":"
+  ],
+  [
+   0.4,
+   "M"
+  ],
+  [
+   60.4,
+   "ASCENSIONIS,"
+  ],
+  [
+   57.5,
+   "fàá-"
+  ],
+  [
+   38.0,
+   "divinge"
+  ],
+  [
+   62.1,
+   "mee"
+  ],
+  [
+   46.3,
+   "víssimus."
+  ],
+  [
+   42.3,
+   "RE."
+  ],
+  [
+   33.8,
+   "widéntibus"
+  ],
+  [
+   41.5,
+   "Y."
+  ],
+  [
+   64.0,
+   ";EC"
+  ],
+  [
+   49.7,
+   "scandalizémini."
+  ],
+  [
+   50.4,
+   "R.."
+  ],
+  [
+   49.8,
+   "cceli,"
+  ],
+  [
+   47.3,
+   "oC-"
+  ],
+  [
+   13.0,
+   "ur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

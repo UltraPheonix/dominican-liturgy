@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 179,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "FERIA QUINTA Al\n\npL\n\nIdeo audivit Dóminus, et dístulit : * et ignis accénsus est\nin Jacob, et ira ascéndit in\nIsrael :\n\nuia non credidérunt in\nDeo, * nec speravérunt in salutári ejus :\n\nEt manudávit nubibus désuer, * et jánuas cæli apéruit.\nEt pluit illis manna ad manducándum, * et panem celi\ndedit eis.\n\nPanem Angeiórum manducávit homo : * cibária misit eis\nin abundántia.\n\nTránstulit Austrumde cælo:*\net induxit in virtute sua Africum.\n\nEt pluit super eos sicut pulverem carnes : * et sicut arénam maris volatilia pennáta.\n\nEt cecidérunt in médio castrórum suórum : * circa tabernácula eórum.\n\nEt manducavérunt et saturáti sunt nimis, * et desidérium\neórum áttulit eis : * non sunt\nfraudáti a desidério suo.\n\nAdhuc esce eórum erant in\nore ipsórum : * et ira Dei\nascéndit super eos.\n\nEt occídit pingues eórum, *\net eléctos Israel impedivit.\n\nIn ómnibus his peccavérunt\nadhuc :* et non credidérunt\nin mirabilibus ejus.\n\nEt defecérunt in vanitáte dies\neórum : * et anni eórum cum\nfestinatióne.\n\nCum occideret eos, quarébant eum :* et revertebántur,\net diluculo veniébant ad eum.\n\nEt rememoráti sunt quia\nDeus adjutor est eórum : * et\nDeus excélsus redémptor eórum est.\n\nEtdilexérunt eum in ore suo, *\net lingua sua mentiti sunt ei :\n\nl—\n\nCor autem eórum non erat\nrectum cum eo : * nec fidéles hábiti sunt in testaménto\nejus.\n\nIpse autem est miséricors, 9 et\npropitius fiet peccátis eórum: *\net non dispérdet eos.\n\nFt abundávit ut avérteret\niram suam : * et non accéndit\nomnem iram suam :\n\nEt recordátus est quia caro\nsunt : *spíritus vadens, et non\nrédiens.\n\nQuóties exacerbavérunt eum\nin 'desérto, * in iram concitavérunt eum in inaquóso?\n\nEt convérsi sunt, et tentavérunt Deum : * et sanctum\nIsrael exacerbavérunt.\n\nNon sunt recordáti manus\nejus, * die qua redémit eos de\nmanu tribulàántis,\n\nSicut pósuit in ZEgyptosigna\nsua, * et prodígia sua in campo Táneos.\n\nEt convértit in sánguinem\nflumina eórum, * et imbres eórum, ne biberent.\n\nMisit in eos ccenomyiam, et\ncomédit eos : * et ranam, et\ndispérdidit eos.\n\nEt dedit ærugini fructus eórum : * et labóres eórum locustæ.\n\nEt occídit in grándine vineas\neórum : * et moros córum in\npruina.\n\nEt trádidit grándini juménta\neórum : * et possessiónem eóirum igni. \"\nMisit in eos iram indignatio-\n\nnis suæ : * indignatiónem, et\n\niram, et tribulatiónem :* qmmissiónes per ángelos malos.\n\nViam fecit sémitæ irae suæ, *\net non pepércit a morte arni-\n\n,mábus eórum : * et juménta\neórum in morte conclusit.",
+ "chars": 2446,
+ "word_count": 451,
+ "mean_conf": 90.46,
+ "weak_pct": 5.1,
+ "weak_words": [
+  [
+   50.1,
+   "pL"
+  ],
+  [
+   54.2,
+   "Israel"
+  ],
+  [
+   58.6,
+   "manudávit"
+  ],
+  [
+   52.1,
+   "celi"
+  ],
+  [
+   41.4,
+   "czelo:*"
+  ],
+  [
+   36.8,
+   "suo,"
+  ],
+  [
+   36.8,
+   "*"
+  ],
+  [
+   27.9,
+   "mentiti"
+  ],
+  [
+   22.1,
+   "l—"
+  ],
+  [
+   25.2,
+   "9"
+  ],
+  [
+   44.1,
+   "Ft"
+  ],
+  [
+   55.4,
+   "tribulàántis,"
+  ],
+  [
+   50.3,
+   "biberent."
+  ],
+  [
+   15.2,
+   ":"
+  ],
+  [
+   65.6,
+   "*"
+  ],
+  [
+   52.8,
+   "pruina."
+  ],
+  [
+   25.9,
+   "€"
+  ],
+  [
+   62.4,
+   ":*"
+  ],
+  [
+   51.6,
+   "qm-"
+  ],
+  [
+   33.9,
+   "irae"
+  ],
+  [
+   18.7,
+   "*"
+  ],
+  [
+   53.7,
+   "arni-"
+  ],
+  [
+   28.4,
+   "eórum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

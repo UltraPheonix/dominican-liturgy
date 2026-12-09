@@ -1,0 +1,52 @@
+{
+ "volume": 1,
+ "pdf_page": 91,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "DOMINICA AD\n\nQuóniam tu percussísti omnes\nadversántes mihi sine causa : *\ndentes peccatórum contrivísti.\n\nDómini est salus : * et super\npópulum tuum benedíctio tua.\n\nPsalmus 6.\nOMINF, ne in furóre tuo\nárguas me, * neque in ira\ntua corripias me.\n\nMiserére mei Dómine quóniam infírmus sum : * sana me\nDómine quóniam conturbáta\nsunt ossa mea.\n\nEt ánima mea turbáta est\nvalde : * sed tu Dómine usquequo?\n\nConvértere Dómine, et éripe\nánimam meam : * salvum me\nfac propter  misericórdiam\ntuam,\n\nQuóniam non est in morte\nqui memor sit tui ; * in inférno\nautem quis confitébitur tibi?\n\nLaborávi in gémitu meo, $\nlavábo per síngulas noctes lectum meum : * lácrimis meis\nstratum meum rigábo.\n\nTurbátus est a furóre óculus\nmeus : * inveterávi inter omnes inimícos meos.\n\nDiscédite a me omnes qui\noperámini iniquitátem : * quóniàm exaudivit Dóminus vocem fletus mei.\n\nExaudivit Dóminus deprecatiónem meam, * Dóminus\noratiónem meam suscépit.\n\nErubéscant, et conturbéntur\nveheménter omnes  inimíci\nmei : * convertántur et erubéscant valde velóciter. Glória...\nA DOMINICA I. POS't OCTAVAM\n\nEPIPHANI/E AD DOMINICAM\n\nIN PASSIONE :\n\nSuper Psalmos Ana. Servíte\nDómino in timóre, et exsultáte\nei cum tremóre.\nMATUTINUM. 5\n\nA DOMINICA I. POST OCTAVAM\n\nTRINITATIS AD ADVENTUM :\n\nSuper Psalmos Ana. Pro fídei\n\nnéritis vocitátur jure beátus,\n\nlegem qui Dómini meditátur\nnocte diéque.\n\nPsalmus 7.\n\nDomine Deus meus in te\n\nsperávi : * salvum me fac\n\nex ómnibus persequéntibus me,\net líbera me.\n\nNequándo rápiat ut leo ánimam meam, * dum non est\nqui rédimat, neque qui salvum\nfáciat.\n\nDómine Deus meus, si feci\nistud, * si est iniquitas in mánibus meis :\n\nSi réddidi retribuéntibus mihi\nmala, * décidam mérito ab\ninimícis meis inánis.\n\nPersequátur inimícus ánimam meam,et comprehéndat,*\net conculcet in terra vitam\nmeam, * et glóriam meam in\npulverem deducat.\n\nExsurge Dómine in ira tua : *\net exaltáre in finibus inimicórum meórum.\n\nEt exsurge Dómine Deus\nmeus in praecépto quod mandásti : * et synagóga populórum circumdabit te.\n\nEt propter hanc in altum\nregrédere : * Dóminus judicat\npópulos.\nJudica me Dómine secundum\njustítiam meam, * et secundum innocéntiam meam super\nme.\n\nConsumétur nequítia peccatórum, et diriges justum, *\nscrutans corda et renes Deus.\n\nJustum adjutórium meum a\nDómino, * qui salvos facit rectos corde.\n\nDeus judex justus, fortis, et",
+ "chars": 2333,
+ "word_count": 399,
+ "mean_conf": 92.21,
+ "weak_pct": 2.26,
+ "weak_words": [
+  [
+   54.7,
+   "EPIPHANI/E"
+  ],
+  [
+   38.8,
+   "vocitátur"
+  ],
+  [
+   49.6,
+   "si"
+  ],
+  [
+   6.2,
+   "comprehéndat,€"
+  ],
+  [
+   58.5,
+   ":"
+  ],
+  [
+   58.5,
+   "*"
+  ],
+  [
+   32.7,
+   "finibus"
+  ],
+  [
+   69.6,
+   "praecépto"
+  ],
+  [
+   37.5,
+   "justítiam"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

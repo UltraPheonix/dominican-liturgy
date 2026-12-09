@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 127,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "— E\n\nAD SEX\n\nTuus sum ego, salvum me\nfac : * quóniam justificatiónes\ntuas exquisivi.\n\nMe exspectavérunt peccatóres ut pérderent me : * testimónia tua intelléxi.\n\nOmnis consummatiónis vidi\nfinem : * latum mandátum\ntuum nimis.\n\nvoMoDodiléxi legem tuam\nDómine? * tota die meditátio mea est,\n\nSuper inimícos meos prudéntem me fecisti mandáto tuo : *\nquia in ætérnum mihi est.\n\nSuper omnes docéntes me\nintelléxi : * quia testimónia\ntua meditátio mea est.\n\nSuper senes intelléxi : * quia\nmandáta tua quæsívi.\n\nAb omni via mala prohibui\npedes meos : * ut custódiam\nverba tua.\n\nA judiciis tuis non declinávi:*\nquia tu legem posuisti mihi.\n\nQuam dulcia fáucibus meis elóquia tua, * super mel ori meo!\n\nA mandátis tuis intelléxi : *\nproptérea odívi omnem viam\niniquitátis.\n\nLucérna pédibus meis verbum\ntuum, * et lumen sémitis meis.\n\nJurávi, et státui * custodire\njudícia justítiæ tuae.\n\nHumiliátus sum usquequáque\nDómine : * vivifica me secundum verbum tuum.\n\nVoluntária oris mei beneplácita fac Dómine : * et judicia\ntua doce me.\n\nAnima mea in mánibus meis\nsemper : * et legem tuam non\nsum oblítus.\n\nPosuérunt  peccatóres láqueum mihi : * et de mandátis tuis non errávi. \"\n\nHcreditáte acquisivi testimó-\n\nnia tua in æternum : * quia\nexsultátio cordis mei sunt.\nInclinávi cor meum ad faciéndas justificatiónes tuas in ætérnum, * propter retributiónem.\n\nNIQUOS ódio hábui : * et leI gem tuam diléxi.\n\nAdjutor, et suscéptor meus es\ntu: * et in verbum tuum supersperávi.\n\nDeclináte a me maligni : * et\nscrutábor mandáta Dei mei.\n\nSuscipe me secundum elóquium tuum, et vivam : * et\nnon confundas me ab exspe-\nctatióne mea.\n\nAdjuva me, et salvus ero : *et\nmeditábor in justificatiónibus\ntuis semper.\n\nSprevísti omnes discedéntes a\njudiciis tuis : * quia injusta cogitátio eórum.\n\nPrævaricántes reputávi omnes peccatóres terræ : * ideo\ndiléxi testimónia tua.\n\nConfíge timóre tuo carnes\nmeas : * a judiciis enim tuis\ntimui,\n\nFeci judícium et justitiam : *\nnon tradas me calumniántibus\nme.\n\nSuscipe servum tuum in bonum : * non calumniéntur me\nsupérbi.\n\nOculi mei defecérunt in salutáre tuum : * et in elóquium\njustitiæ tuae.\n\nFac cum servo tuo secundum\nmisericórdiam tuam : * et justificatiónes tuas doce me.\n\nServus tuus sum ego : * da\nmihi intelléctum, ut sciam testimónia tua.\n\nTempus faciéndi Dómine : *\ndissipavérunt legem tuam.\n\nIdeo diléxi mandáta tua, *\nsuper aurum et topázion.",
+ "chars": 2370,
+ "word_count": 425,
+ "mean_conf": 90.41,
+ "weak_pct": 5.41,
+ "weak_words": [
+  [
+   0.0,
+   "E"
+  ],
+  [
+   60.8,
+   "salvum"
+  ],
+  [
+   34.8,
+   "voMoDodiléxi"
+  ],
+  [
+   58.0,
+   "zetérnum"
+  ],
+  [
+   24.9,
+   "qu:esívi."
+  ],
+  [
+   58.7,
+   "judiciis"
+  ],
+  [
+   31.2,
+   "posuisti"
+  ],
+  [
+   44.3,
+   "justítize"
+  ],
+  [
+   35.0,
+   "vivifica"
+  ],
+  [
+   41.3,
+   "beneplá-"
+  ],
+  [
+   61.1,
+   "oblítus."
+  ],
+  [
+   65.4,
+   "\""
+  ],
+  [
+   28.0,
+   "testimó-"
+  ],
+  [
+   29.7,
+   "(TAM."
+  ],
+  [
+   34.3,
+   "ódio"
+  ],
+  [
+   68.4,
+   "tu:"
+  ],
+  [
+   41.6,
+   "maligni"
+  ],
+  [
+   13.4,
+   "secundum"
+  ],
+  [
+   67.3,
+   "salvus"
+  ],
+  [
+   67.3,
+   "ero"
+  ],
+  [
+   63.8,
+   "a"
+  ],
+  [
+   63.8,
+   "judiciis"
+  ],
+  [
+   63.1,
+   "calumniántibus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.98
+}

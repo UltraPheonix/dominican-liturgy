@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 808,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "26 DIE XXVII AUGUSTI. 5.\n\nOratio.\npnESTO Dómine supplicatióA nibus nostris : ut qui ex\niniquitáte nostra reos nos esse\ncognóscimus, beáti Rufi Mártyris tui atque Pontificis intercessióne liberémur, Per.\nIN II. NOCTURNO.\nLectio iv.\nOSEPHUS Calasánctius a Matre Dei, Petráltze in Aragónia nóbili génere natus, a\nténeris annis futuræ in pueros\ncaritátis et eórum instituliónis\nindícia praebuit. Nam adhuc\npárvulus eos, ad se convocátos, in mystériis fidei et sacris\nprécibus erudiébat. Humánis\ndivinisque litteris egrégie doctus, cum studiis theológicis\nValéatize óperam daret, nóbilis\npotentisque féminæ illécebris\nfortiter superátis, virginitátem, quam Deo vóverat, inoflénsam insigni victória servávit. Sacérdos ex voto factus,\na compluribus Episcopis in\nCastélle Novæ, Aragóniæ, et\nCataláunisze regnis, in partem\nlabóris adscitus, exspectatiónem ómnium vicit, pravis ubi-.\nque móribus emendátis, eccle-.\nsiástica disciplina restituta,\ninimicitiis cruentisque factiónibus mirifice exstinctis. At\ncælésti visióne et Dei voce\nfrequénter admónitus, Romam\nproféctus est.\nLectio v.\nN Urbe summa vite asperitáte, vigiliis et jejuniis\ncorpus affligens, in oratiónibus\net celéstium rerum contemplatióne dies noctésque versabátur, septem ejusdem Urbis\necclésias singulis fere nóctibus\nabire sólitus : quem inde morem complures annos servávit,\n. JOSEPHI CALASANCTII,\n\nDato piis sodalitátibus nóminz\nmirum quanto ardóre páupe.\nres, infirmos potissimum aut\ncarcéribus deténtos, cleemósy.\nnis omnique pietátis officio\nsubleváret. Lue Urbem depo.\npulánte, una cum sancto (a.\nmillo tanto fuit actus ímpetu\ncaritátis, ut prater subsídia\nægrótis paupéribus large col.\nláta, ipsa étiam defunctórum\ncadávtra suis humeris tumu.\nlánda transférret. Verum cum\ndivinitus accepísset se ad in.\nformándos intelligéntiae ac pietátis spiritu  adolescéntulos,\npracípue páuperes, destinári,\nOrdinem Clericórum Regulárium pàuperum Matris Dei\nScholárum piárum fundávit,\nqui peculiárem curam circa\npuerórum eruditiónem ex próprio instituto profiteréntur :\nipsuámque Ordinem a Cleménte\nOctávo, a Paulo Quinto aliisque Summis Pontificibus magnópere probátum, brevi témpore per plurimas Europae províncias et regna mirabiliter\npropagávit. In hoc autem tot\nlabóres perpéssus est, ac tot\naerimnas invicto animo talerávit, ut ómnium voce miráculum fortitudinis et sancti Jobi\nCxémplum dicerétur.\nLectio v].\nUAMVIS Ordini univérso\npraeésset, totísque viribus\nad'animárum salutem incumberet, nunquam tamen intermísit pueros, praesértim pauperióres, erudire, quorum scholas vérrere, eósque domum\ncomitári consuévit. In eo summæ patiéntiae et humilitátis\nmunere, valetudine étiam infirma, duos etquinguagintaannos\nperseverávit :dignus proptérea,\nLap",
+ "chars": 2705,
+ "word_count": 389,
+ "mean_conf": 86.12,
+ "weak_pct": 11.57,
+ "weak_words": [
+  [
+   45.8,
+   "5."
+  ],
+  [
+   39.6,
+   "pnESTO"
+  ],
+  [
+   28.7,
+   "Dómine"
+  ],
+  [
+   39.9,
+   "iniquitáte"
+  ],
+  [
+   41.0,
+   "Pontificis"
+  ],
+  [
+   53.4,
+   "instituliónis"
+  ],
+  [
+   34.5,
+   "fortiter"
+  ],
+  [
+   3.8,
+   "Episcopis"
+  ],
+  [
+   50.5,
+   "Castélle"
+  ],
+  [
+   8.8,
+   "Cataláunisze"
+  ],
+  [
+   17.8,
+   "ubi-."
+  ],
+  [
+   36.9,
+   "eccle-."
+  ],
+  [
+   64.1,
+   "siástica"
+  ],
+  [
+   47.8,
+   "cruentisque"
+  ],
+  [
+   47.9,
+   "czelésti"
+  ],
+  [
+   31.4,
+   "vite"
+  ],
+  [
+   12.8,
+   "jejuniis"
+  ],
+  [
+   33.1,
+   "celéstium"
+  ],
+  [
+   68.7,
+   "nóminz"
+  ],
+  [
+   65.4,
+   "aut"
+  ],
+  [
+   32.9,
+   "cleemósy."
+  ],
+  [
+   63.2,
+   "subleváret."
+  ],
+  [
+   63.7,
+   "ímpetu"
+  ],
+  [
+   52.9,
+   "zegrótis"
+  ],
+  [
+   28.2,
+   "cadávtra"
+  ],
+  [
+   47.1,
+   "tumu."
+  ],
+  [
+   62.8,
+   "spiritu"
+  ],
+  [
+   40.0,
+   " adolescéntulos,"
+  ],
+  [
+   62.8,
+   "pracípue"
+  ],
+  [
+   23.5,
+   "Regulá-"
+  ],
+  [
+   65.8,
+   "pàuperum"
+  ],
+  [
+   53.9,
+   "Matris"
+  ],
+  [
+   53.9,
+   "Dei"
+  ],
+  [
+   43.2,
+   "fundávit,"
+  ],
+  [
+   37.9,
+   "ipsüámque"
+  ],
+  [
+   0.0,
+   "Europae"
+  ],
+  [
+   50.4,
+   "víncias"
+  ],
+  [
+   37.1,
+   "aerimnas"
+  ],
+  [
+   46.6,
+   "talerá-"
+  ],
+  [
+   42.8,
+   "Cxémplum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.57
+}

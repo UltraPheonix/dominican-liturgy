@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1055,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "ÓÓMMÀ\nDIE XVIII. MARTII. .\n\n—\nIN Il. NOCTURNO.\nLectio iv.\n\nATRITIUS Hibernórum ApóPots, sanctitáte insignis,\ndoctrína exímius, signis mirábilis fuit, natióne Brito, génere. nóbilis, sancti Martini\nex soróre nepos. Ab ineunte\nætáte litteris incubuit, adolcscénsque adhuc, a pirátis in\nHibérniam abductus et vénditus, ibi servire coáctus est.\nExácto, summa cum patiéntia, ea in captivitáte sexénnio;\nrepérto, cæli munere,thesáuro,\nin prístinam se libertátem vindicávit, ad suósque revérsus,\nprimum sancto Martíno avunculo suo, a quo Cléricus factus\nes, demum sancto Germáno\nAutissiodorénsi Epíscopo sacris litteris instituéndum se\npraebuit.\n\nLectio v.\n\nS his magistris a mundi\n\nillécebris ad rerum divinárum meditatiónem  ceelestísque sapiéntiae studium plane\ntranslátus est. Divina ínterim\nvisióne admónitus, Hibernórum conversiónem, quorum\ncecitátem et misériam Jugibus\nlácrimis deplorábat, ardentissimo zelo ccepit deperíre :\nRomámque proféctus, Czelesino Primo Summo Pontifici\npro eórum salute per Evangélii praedicatiónem procuránda\nsupplex factus, ipse ad apostólicum hoc munus a Cælestíno\ndelegátur, primus Hibérnize\n\nPiscopus consecrátus.\n\nLectio vj.\nEC mora, in Hibérniam\nenávigans, divíno óperi,\ntanto fervóre tantáque grátia\nincubuit, ut primum ipsos fe-\n* MáÁ—\n\nrócis gentis reges, ipsámque\nmox gentem, príncipum suórum exémpla certátim secutam, ad fidem convérterit,\nexcussáque daemonis, miris\nártibus et przestigiis illudéntis, tyránnide, divína virtute\npoténtior P'atrítius, Christi jugo\nverbis, exémplis, miráculis subjécerit : adeóque felíciter, ut\nquæ tot scculis dæmonum\nsedes fuerat Hibérnia, Sanctórum póstmodum ínsula dicerétur. Tandem, postquam sexaginta annos per multos labóres\nmultaque prodígia Ecclésiam\nhanc sapiénter rexísset et in\nfide confirmásset, plenus annis\net méritis plácida morte quiévit, anno Salutis quadringentésimo nonagésimo primo.\n\nIN III. NOCTURNO.\nHomilia in Evangelium Ho-\n\nmo péregre. de Communi\nunius Confessoris Pontificis,\npag. 78*.\n\nEMPORE PASCHALI, Lectio\n\nj. erit de Scriptura currente; pro ij. Lectione sumantur\niv. et v. simul junctae; iij. vero\nLectio erit vj. supraposita.\n\nDIE XVIII. MARTII.\nB. SIBYLLINZE\nVIRG. ORD. PR/ED.\nDUPLEX. Oratio.\nD qui beátæ Sibyllínze\nVirginis, corporálibus lumínibus orbatze, mentem admirábili claritátis fulgóre illustráre voluísti : ejus intercessióne nobis concéde ut supérna\nluce illumináti terréna despiciámus, et ætérna efficáciter\nexquirámus. Per.",
+ "chars": 2440,
+ "word_count": 360,
+ "mean_conf": 88.93,
+ "weak_pct": 6.94,
+ "weak_words": [
+  [
+   0.0,
+   "ÓÓMMÀ"
+  ],
+  [
+   0.0,
+   "XVIII."
+  ],
+  [
+   26.0,
+   "."
+  ],
+  [
+   53.1,
+   "Pots,"
+  ],
+  [
+   65.8,
+   "nere."
+  ],
+  [
+   33.5,
+   "litteris"
+  ],
+  [
+   64.0,
+   "meditatiónem"
+  ],
+  [
+   53.3,
+   " ceelestís-"
+  ],
+  [
+   67.9,
+   "cecitátem"
+  ],
+  [
+   64.8,
+   "Czele-"
+  ],
+  [
+   23.4,
+   "sino"
+  ],
+  [
+   41.8,
+   "Ceelestíno"
+  ],
+  [
+   22.8,
+   "Hibérnize"
+  ],
+  [
+   52.2,
+   "tanto"
+  ],
+  [
+   63.2,
+   "incübuit,"
+  ],
+  [
+   45.2,
+   "€"
+  ],
+  [
+   13.0,
+   "MáÁ—"
+  ],
+  [
+   69.2,
+   "secu-"
+  ],
+  [
+   40.8,
+   "P'atrítius,"
+  ],
+  [
+   7.0,
+   "scculis"
+  ],
+  [
+   69.0,
+   "dzemonum"
+  ],
+  [
+   63.1,
+   "junctae;"
+  ],
+  [
+   21.4,
+   "PR/ED."
+  ],
+  [
+   18.7,
+   "orbatze,"
+  ],
+  [
+   61.6,
+   "zetérna"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

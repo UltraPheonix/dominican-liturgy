@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 898,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "$12 DIE X. JANUARII\n\nOratio.\n\nDeus, qui hodiérna die Uni-\n\ngénitum tuum Géntibus\nstella duce revelásti : concéde\npropitius ut qui jam te ex fide\ncognóvimus, usque ad contem-\nplándam spéciem tuæ celsitudinis perducámur. Per eumdem.\n\nAD PRIMAM.\n\nE. Jesu Christe. X Qui appa-\nruisti hódie.\n\nAD TERTIAM.\n\nCapitulum. Eccli. 49.\n\nIRECTUS est divinitus in\npoeniténtiam — gentis, et.\ntulit abominatiónes impietátis.\nEt gubernávit ad Dóminum.\ncor ipsíus, et in diébus peccatórum corroborávit pietátem,\n\"U EE.et YY. Horarum de\nCommuni unius Confessoris,\npag. 76*. Oratio,\nDES qui beáti Gundisálvi\n\nConfessóris tui mentem\nsancti nóminis tui amóre mirabiliter inflammásti : concéde,\nquasumus, ut illius vestígiis\ninhæréntes semper te cogitémus, et quæ tibi grata sunt\ninflammáto studio faciámus.\nPer.\n\nAD SEXTAM.\n\nCapitulum. Eccli. 47.\n\nD?\" in celebratiónibus decus, et ornávit témpora\nsua usque ad consummatiónem\nvitæ, ut laudárent nomen sanctum Dómini, et amplificárent\nDei sanctitátem,\nOratio Deus, qui beáti Gundisálvi. ut ad Tertiam,\n—\nI. B. GUNDISALVI.\n\n——MMárÓ\nAD NONAM.\nCapitulum. Eccli. 48.\n\nNS superavit illum verbum\n: áliquod, et mórtuum pro.\nphetávit corpus ejus. [n vita\n[sua fecit monstra, et in morte\nmirabilia operátus est.\nOratio Deus, qui beáti Gun.\ndisálvi, ut ad Tertiam.\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. Testi.\nmónia sua fecit Dóminus cre.\ndibilia, dum ópera, quæ fecit\nipse servus ejus fecit, et illis\nmajóra facit. Psalmus Díxit\nDóminus. cum ceteris de\nCommuni unius Confessoris,\npag. 76*.\n\nCapitulum — Diréctus est,\nHymnus Ad sacerdótis. et\nV. Ora pro nobis, ut in j. Vesperis, pag. $05.\n\nAd Magnificat Ana. O admirábilis Christi Conféssor, o\nindefésse veritátis praeco Gundisálve, te canéntibus clemens\nsuffragáre, et apud zsetérne\nmajestátis tribunal piis précibus nos Pater ádjuva.\n\nOratio Deus, qui beáti Gundisálvi. ut ad Tertiam.\n\nMemoria de Octava Epiphaniæ :\n\nAna. Vidéntes stellam Magi\ngavísi sunt gáudio magno : et\nintrántes. domum | obtulérurit\nDómino aurum, thus et myrrham,\n\nV. Reges Tharsis et ínsulæ\nmunera éófferent. EK. Reges\nArabum et Saba dona adducent,\n\nOratio Deus, qui hodiérna\ndie, ut supra.\n\nM",
+ "chars": 2134,
+ "word_count": 347,
+ "mean_conf": 88.46,
+ "weak_pct": 9.8,
+ "weak_words": [
+  [
+   52.4,
+   "Géntibus"
+  ],
+  [
+   49.9,
+   "E."
+  ],
+  [
+   56.4,
+   "ruisti"
+  ],
+  [
+   42.9,
+   "poeniténtiam"
+  ],
+  [
+   68.0,
+   "—"
+  ],
+  [
+   67.1,
+   "Dóminum."
+  ],
+  [
+   45.8,
+   "\"Ü"
+  ],
+  [
+   56.7,
+   "EE.et"
+  ],
+  [
+   63.9,
+   "YY."
+  ],
+  [
+   66.4,
+   "Oratio,"
+  ],
+  [
+   34.8,
+   "nóminis"
+  ],
+  [
+   58.8,
+   "quasumus,"
+  ],
+  [
+   29.6,
+   "illius"
+  ],
+  [
+   40.7,
+   "D?\""
+  ],
+  [
+   28.4,
+   "sanctitátem,"
+  ],
+  [
+   63.8,
+   "—"
+  ],
+  [
+   39.6,
+   "I."
+  ],
+  [
+   0.0,
+   "——MMárÓ"
+  ],
+  [
+   10.6,
+   "NS"
+  ],
+  [
+   61.3,
+   ":"
+  ],
+  [
+   60.1,
+   "[sua"
+  ],
+  [
+   0.0,
+   "mirabilia"
+  ],
+  [
+   63.1,
+   "76*."
+  ],
+  [
+   65.5,
+   "sacerdótis."
+  ],
+  [
+   62.9,
+   "V."
+  ],
+  [
+   41.1,
+   "zsetérne"
+  ],
+  [
+   65.3,
+   "nize"
+  ],
+  [
+   46.8,
+   "intrántes."
+  ],
+  [
+   51.2,
+   "|"
+  ],
+  [
+   46.0,
+   "obtulérurit"
+  ],
+  [
+   30.3,
+   "ínsulz"
+  ],
+  [
+   65.4,
+   "éófferent."
+  ],
+  [
+   43.7,
+   "EK."
+  ],
+  [
+   8.8,
+   "M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

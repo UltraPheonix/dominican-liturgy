@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 1555,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "*—ÀÓÓRÓEÁ\nDE DELATIONE CORPO\n\nHoras suas suis temporibus,\n\nPsalterium intermittentes, di- |;\nligenter cantent; et expletis |i\nHoris, incipiant in Psalterio\nubi dimiserant.\nSi tali hora obierit ut pro eo |:\nMissa celebrari possit in Conventu, eo die sepeliatur : sin\nautem, in crastinum reserve-\ntur; vel eodem die sepeliatur\npost Vesperas, maxime in\nestate. Si autem in hora vespertina moriatur, in crastinum reservetur.\n\nCum vero in crastinum reservatur, agantur in nocte circa\neum Vigiliæ, hoc modo : Sacrista noctem dividat in duas\nVigilias communiter, prout\npoterit. In prima Vigilia vigilet dexter Chorus, dicendo\nPsalterium; et circa finem prime Vigiliae, cum eis visum\nfuerit, dicant Matutinas suas\nlegendo. Quibus dictis, cum\nprima Vigilia transacta fuerit,\npulsentur Matutinas; et aliis\nFratribus in Chorum venientibus, eant dormitum, qui vigilaverant. Qui vero illa hora\nsurrexerint, Matutinarum Officium cantando expleant diligenter. Quo finito, et dicto\nPretiósa., vigilent, sicut primi, dicendo Psalterium.\n\nNullus Fratrum mittatur extra, usquequo Defunctus sepeliatur, nist. magna necessitas\nimmineat. Quamdiu etiam\nCorpus est in Choro, non sedeant Fratres in cellis, vel in\nlocutorio, sed stent circa Corpus et dicant Psalterium. Qui\nOfficiis deputati sunt, assistant\nDefuncto quantum poterunt.\nRIS AD ECCLESIAM. 249*\n\nSi competenter fieri potest,\npriusquam Frater sepeliatur,\ndebet pro eo in Conventu celebrari Missa.Si non, quam citius\ncommode poterit, celebretur\nsolemniter pro co.\n\nDebent etiam pro ipso fieri\nVigilia Mortuorum (totum\nOfficium Defunctorum) ipsa\ndie qua sepelitur, si pro eo factæ non fuerint a Conventu,\nantequam sepeliatur. Quod si\nnec ipsa die possint, fiant quam\ncitius temporis opportunitas\noccurrerit. Preedictae Vigiliae\nsufficiant pro obligatione Hebdomadæ, neque Fratres ad\nalias illa Hebdomada teneantur.\n\nQuæ superius scripta sunt,\nservanda sunt circa l'ratrem a\nConventu in quo moritur, sive\nin suo, sive in Conventu alieno\nmoriatur. Si extra Conventum\nsuum Frater obierit, audita\nmorte ipsius, fiant nihilominus\npro eo dictæ Vigiliæ in suo\nConventu, et Missa similiter\ncelebretur. Quæ etiam facienda sunt pro Magistro Ordinis\nper totum Ordinem, et pro\nPriore Provinciali in quolibet\nConventu Provinciæ sibi commissae, audita morte ipsorum.\nMissam pro Fratre defuncto,\nsi commode potest, debet Prælatus major cantare, et totum\nOfficium facere. Fratres hospites et infirmi, qui commode\npossunt, ad exitum morientis\net ad sepulturam veniant, et\nstent in ordine suo.\n\n« Officium vero sepulturae fiat\nut in Processionario notatum\nest.",
+ "chars": 2577,
+ "word_count": 399,
+ "mean_conf": 92.93,
+ "weak_pct": 4.51,
+ "weak_words": [
+  [
+   0.0,
+   "€—ÀÓÓRÓEÁ"
+  ],
+  [
+   66.9,
+   "Psalterium"
+  ],
+  [
+   64.9,
+   "intermittentes,"
+  ],
+  [
+   58.9,
+   "|;"
+  ],
+  [
+   35.0,
+   "estate."
+  ],
+  [
+   60.5,
+   "me"
+  ],
+  [
+   40.8,
+   "Vigiliae,"
+  ],
+  [
+   22.2,
+   "Matutinas;"
+  ],
+  [
+   67.7,
+   "nist."
+  ],
+  [
+   22.0,
+   "RIS"
+  ],
+  [
+   55.2,
+   "non,"
+  ],
+  [
+   55.2,
+   "quam"
+  ],
+  [
+   68.7,
+   "Vigilia"
+  ],
+  [
+   68.7,
+   "Mortuorum"
+  ],
+  [
+   65.5,
+   "Preedictae"
+  ],
+  [
+   44.2,
+   "domadze,"
+  ],
+  [
+   65.7,
+   "Vigilize"
+  ],
+  [
+   1.9,
+   "sepulturae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

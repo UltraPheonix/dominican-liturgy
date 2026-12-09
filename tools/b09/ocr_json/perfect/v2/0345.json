@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 345,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "INFRA HEBD. DO\n\nenarrábunt sensum illius. In\nthesáuris sapiéntiae significátio\ndisciplinae ; exsecrátio autem\npeccatóri, cultura Dei. Fij\nconcupiscens sapiéntiam, con- |.\nsérva justitiam, et Deus prz-\nbébit illam tibi.\nLectio iij.\nAPIENTIA enim et disciplina |.\ntimor Dómini : et quod|\nbeneplácitum est illi, fides, et «\nmansuetudo, et adimplébit the-\nsáuros illius. Ne sis incredibilis\ntimóri Dómini : et ne accésseris ad illum duplici corde. Ne\nfueris hypócrita in conspéctu\nhóminum, et non scandalizéris ^\nin lábiis tuis. Atténde in illis, |.\nne forte cadas, et adducas\nánimæ tuæ inhonoratiónem.\n\nFERIA TERTIA.\nDe libro Ecclesiástici.\nLectio . Cap. 2.\nTUENTES Dóminum sustinéte misericórdiam ejus:\net non deflectátis ab illo, ne\ncadátis. Qui timétis Dóminum,\ncrédite illi : et non evacuábitur merces vestra. Qui timétis\nDóminum, speráte in illum : et\nin oblectatiónem véniet vobis\nmisericórdia. Qui timétis Dóminum, diligite illum, et illuminabuntur corda vestra.\nLectio ij.\nESPICITE filii natiónes hóminum : et scitóte quia\nnullus sperávit in Dómino, et.\nCOnfusus est. Quis enim permansit in mandátis ejus, et\nderelictus est? aut quis invocáV eum, et despéxit illum?\nuoniam pius et miséricors\n*st Deus, et remittet in die tribulatiónis peccáta : et protéctor est ómnibus exquiréntibus\n3e In veritáte.\n—M———\n\nLectio iij.\n\nV4 duplici corde, et lábiis\n\nsceléstis, et mánibus malefaciéntibus, et peccatóri terram ingrediénti duábus viis.\nVze dissolutis corde, qui non\ncredunt Deo : et ídeo non\nprotegéntur ab eo. Vae his, qui\nperdidérunt sustinéntiam, et\nqui dereliquérunt vias rectas,\net divertérunt in vias pravas.\n\nFERIA QUARTA.\nDe libro Ecclesiástici.\n\nLectio j. Cap. 3.\nILII sapiéntiæ, ecclésia justórum : et nátio illórum,\nobediéntia et diléctio. Judícium patris audite filii, et sic\nfácite ut salvi sitis. Deus enim\nhonorávit patrem in filiis : et\njudicium matris exquírens,\nfirmávit in filios. Qui diligit\nDeum, exorábit pro peccátis,\net continébit se ab illis, et im\n\noratióne diérum exaudiétur.\n\nLectio 1].\nE. sicut qui thesaurizat, ita\net qui honoriíficat matrem\nsuam. Qui honórat patrem\nsuum, jucundábitur in filiis, et\nin die oratiónis suæ exaudiétur. Qui honórat patrem suum,\nvita vivet longióre : et qui obédit patri, refrigerábit matrem.\nQui timet Dóminum honórat\nparéntes, et quasi dóminis sérviet his, qui se genuérunt.\nLectio iij.\n\nN ópere et sermóne, et omni\npatiéntia honóra patrem\ntuum, ut supervénial tibi benedictio ab eo, et benedictio illius\nin novissimo máneat. Benedi-\nctio patris firmat domos filiórum : maledictio autem matris\neradicat fundaménta. Ne gloriéris in centumélia patris tui :",
+ "chars": 2617,
+ "word_count": 433,
+ "mean_conf": 89.5,
+ "weak_pct": 6.47,
+ "weak_words": [
+  [
+   0.0,
+   "illius."
+  ],
+  [
+   34.2,
+   ";"
+  ],
+  [
+   64.2,
+   "Fij"
+  ],
+  [
+   66.4,
+   "|."
+  ],
+  [
+   68.1,
+   "prz-"
+  ],
+  [
+   67.5,
+   "|"
+  ],
+  [
+   43.2,
+   "quod|"
+  ],
+  [
+   13.5,
+   "«"
+  ],
+  [
+   52.1,
+   "illius."
+  ],
+  [
+   40.9,
+   "^"
+  ],
+  [
+   49.4,
+   "."
+  ],
+  [
+   27.7,
+   "minum"
+  ],
+  [
+   63.6,
+   "COnfüsus"
+  ],
+  [
+   22.5,
+   "mansit"
+  ],
+  [
+   56.7,
+   "V"
+  ],
+  [
+   60.6,
+   "miséricors"
+  ],
+  [
+   58.8,
+   "3e"
+  ],
+  [
+   0.0,
+   "—M———"
+  ],
+  [
+   44.3,
+   "viis."
+  ],
+  [
+   60.7,
+   ":"
+  ],
+  [
+   35.0,
+   "judicium"
+  ],
+  [
+   54.9,
+   "matris"
+  ],
+  [
+   25.5,
+   "honoriíficat"
+  ],
+  [
+   0.0,
+   "filiis,"
+  ],
+  [
+   68.1,
+   "ópere"
+  ],
+  [
+   44.0,
+   "dictio"
+  ],
+  [
+   1.4,
+   "benedictio"
+  ],
+  [
+   61.8,
+   "novissimo"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

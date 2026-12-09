@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 281,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 171.0,
+ "text": "P... --cÁ—4c:\nIN VIGILIA NATIVITATIS DOMT:\n\nsuper cam quasi fluvium pacis,\net quasi torréntem  inundántem. glóriam géntium, quam\nsgétis. Hæc dicit. Dóminus |,\nDeus : Convertímini ad me, et\n\nsalvi éritis. Ej. Deo grátias.\nLectio ij.\n\np ubera portabímini, et su-\n\nper génua blandiéntur vobis Quómodo si cui mater\nblandiátur, ita ego consolábor\nvos et in Jerusalem consolabímini. Vidébitis, et gaudébit\ncor vestrum, et ossa vestra\nquasi herba germinábunt, et\ncognoscétur manus Dómini\nservis ejus, et indignábitur inimícis suis. Quia ecce Dóminus\nin igne vénict, et quasi turbo\nquadrígæ ejus : réddere in indignatióne furórem suum, et\nincrepatiónem suam in flamma\nignis. Hæc dicit ...\n\nLectio iij.\n\nUIA sicut cæli novi,et terra\nQ nova, quæ ego fácio stare\ncoram me, dicit Dóminus : sic\nstabit semen vestrum, et nomen vestrum. Et crit mensis\nex mense, et sábbatum ex sábbato : véniet omnis caro ut\nadóret coram fácie mea, dicit\nDóminus. Et cgrediéntur, et\nvidébunt cadávera virórum,\nqui praevaricáti sunt in me :\nvermis córum non moriétur, et\niguis eórum non exstinguétur :\n*t erunt usque ad satietátem\nvisiónis omni carni. Hæc diCit...\n\nAd Benedictus Ana. Dies Dómini, sicut fur in nocte, ita véniet : et vos estóte paráti, quia\nqua hora non putátis, Filius\n\nóminis véniet.\n\nAd Magnificat Ana O.\n\n—\n\nIN VIG. NATIV. DOMINI,\nSI DOMINICA NON FUERIT.\nNon dicatur Officium quotidianum beatæ Mariæ Virginis.\n\nAD MATUTINUM.\nNon fiant Prostrationes.\nInvitatorium. Hódie sciétis\nquia véniet Dóminus : * Et\nmane vidébitis glóriam ejus.\nHymnus.\nERBUM supérnum pródiens,\nA Patre olim éxiens,\nQui natus orbi subvenis\nCursu declivi témporis :\nILLUMINA nunc péctora,\nTuóque amóre cóncrema,\nAudito ut praecónio,\nSint pulsa tandem lubrica.\nJUbEXQUE cum post áderis\nRimári facta péctoris,\nReddens vicem pro ábditis,\nJustísque regnum pro bonis :\nNoN demum arctémur malis\nPro qualitáte criminis :\nSed cum beátis cómpotes\nSimus perénnes caelibes.\nLAUS, honor, virtus, glória\nDeo Patri, et Fílio,\nSancto simul Paráclito\nIn sempitérna sæcula. Amen.\nIN NOCTURNO.\nAntiphonæ et Psalmi feriales\nut in Psalterio, pro Feria currente.\ny.Hódie sciétis quia véniet\nDóminus. R.. Et mane vidébitis glóriam ejus.\nLéctio sancti Evangélii\nsecundum Matthæum.\nLectio j. (vel vij., si Dominica\nfuerit.) — Cap. 1.\nUN esset desponsáta mater\nC Jesu María Joseph, ántequam convenírent, invénta est\nin utero habens de Spíritu sancto. Et réliqua.",
+ "chars": 2396,
+ "word_count": 398,
+ "mean_conf": 89.57,
+ "weak_pct": 6.53,
+ "weak_words": [
+  [
+   41.5,
+   "P..."
+  ],
+  [
+   34.9,
+   "--cÁ—4c:"
+  ],
+  [
+   42.5,
+   "DOMT:"
+  ],
+  [
+   25.0,
+   "torréntem"
+  ],
+  [
+   25.0,
+   " inundán-"
+  ],
+  [
+   69.6,
+   "glóriam"
+  ],
+  [
+   44.9,
+   "Haec"
+  ],
+  [
+   61.2,
+   "|,"
+  ],
+  [
+   51.8,
+   "salvi"
+  ],
+  [
+   67.1,
+   "éritis."
+  ],
+  [
+   51.8,
+   "Ej."
+  ],
+  [
+   65.3,
+   "portabímini,"
+  ],
+  [
+   59.9,
+   "quae"
+  ],
+  [
+   28.4,
+   "igüis"
+  ],
+  [
+   52.0,
+   "€t"
+  ],
+  [
+   34.1,
+   "Cit..."
+  ],
+  [
+   31.4,
+   "Magnificat"
+  ],
+  [
+   56.2,
+   "Invitatorium."
+  ],
+  [
+   67.9,
+   "Hódie"
+  ],
+  [
+   36.3,
+   "Hymnus."
+  ],
+  [
+   58.9,
+   "JUbEXQUE"
+  ],
+  [
+   5.0,
+   "criminis"
+  ],
+  [
+   25.3,
+   "R.."
+  ],
+  [
+   52.6,
+   "Matthzeum."
+  ],
+  [
+   15.0,
+   "Dominica"
+  ],
+  [
+   65.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

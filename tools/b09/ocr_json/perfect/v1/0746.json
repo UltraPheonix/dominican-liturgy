@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 746,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "666 FERIA VI. POST DOM\n\nR.Sangui Jesu Christi. Filii\nDei * Emundat nos. Sanguis.\ny. Abomni peccáto. Emundat\nnos. Glória. Sanguis. '\n\ny'. Christus diléxit nos. Ry. Et\nlavit nos in Sánguine suo.\n\nAD NONAM,\nCapitulum, Hebr. 9.\nAStniess Móyses sángui-\n\nnem vitulórum, et hircórum cum aqua, et lana coccínea,\net hyssópo : ipsum quoque\nlibrum, et omnem pópulum\naspérsit, dicens : Hic sanguis\ntestaménti, quod mandavit ad\nvos Dcus.\n\nE. Christus diléxit nos, et\nlavit nos * In Sánguine suo.\nChristus. y. Et fecit nos regnum, et sacerdótes Deo, et\nPatri, In Sánguine suo. Glória.\nChristus,\n\ny. Justificáti in Sánguine\nChristi. Rr. Salvi érimus ab ira\nper ipsum.\n\nAD II. VESPERAS.\n\nPsalmus 109.\n\niXiT Dóminus Dómino\nmeo : * Sede a dextris\nmeis :\n\nDonec ponam inimícos tuos, *\nscabéllum pedum tuórum.\n\nVirgam virtutis tue emittet\nDóminus ex Sion : * domináre in médio inimicórum tuórum. ,\n\nTecum principium in die vir-\ntutis tuæ in splendóribus sanctórum : * ex utero ante lucíferum génui te.\n\nJurávit Dóminus, et non poenitébit eum : * Tu es sacérdos\nin ætérnum secundum órdinem\nMelchisedech.\n[, IV. QUADRAGESIAMLE,\n\ni| Dóminusa dextris tuis, * cog.\nfrégit in die irae suæ reges,\n\n.| Judicábit in natiónibus, im.\nplébit ruinas : * conquassábit\ncápita in terra multórum.\n\nDe torrénte in via bibet : *\nproptérea exaltábit caput.\n\nPsalmus t10.\nONFITEEOR tibi Dómine in\nC toto corde meo : * in con-\nsilio justórum, et congrega.\ntione.\n\nMagna ópera Dómini : * ex.\nquisita in omnes voluntátes\nejus.\n\nConféssio et magnificéntia\nopus ejus : * et justitia ejus\nmanet in sceculum sæculi.\n\nMemóriam fecit mirabilium\nsuórum, $ miséricors et miserátor Dóminus : * escam dedit\ntiméntibus se,\n\nMemor erit in sceculum testaménti sui : * virtutem óperum\nsuórum  annuntiábit populo\nSuo :\n\nUt det illis hereditátem géntium : * ópera mánuum ejus\nvéritas, et judícium.\n\nFidélia ómnia mandáta ejus:t\nconfirmáta in sæculum saeculi, * facta in veritáte et æquitáte.\n\nRedemptiónem misit pópulo\nsuo : * mandávit in. ætérnum\ntestaméntum suum.\n\nSanctum, et terríbile nomen\nejus : * initium sapiéntiæ timor\nDómini.\n\nIntelléctus bonus ómnibus faciéntibus eum : * laudátio ejus\nmanet in sæculum sæculi.\n\nPsalmus 111.\nEATUS vir, qui timet Dómtnum : * in mandátis ejus\nvolet nimis.\n\n—",
+ "chars": 2241,
+ "word_count": 388,
+ "mean_conf": 87.67,
+ "weak_pct": 9.28,
+ "weak_words": [
+  [
+   54.8,
+   "666"
+  ],
+  [
+   62.1,
+   "Christi."
+  ],
+  [
+   67.1,
+   "Emündat"
+  ],
+  [
+   55.8,
+   "Ry."
+  ],
+  [
+   0.0,
+   "AStniess"
+  ],
+  [
+   68.9,
+   "Móyses"
+  ],
+  [
+   0.0,
+   "aqua,"
+  ],
+  [
+   0.0,
+   "ct"
+  ],
+  [
+   63.1,
+   "Dcus."
+  ],
+  [
+   33.9,
+   "Justificáti"
+  ],
+  [
+   66.6,
+   "in"
+  ],
+  [
+   54.0,
+   "Rr."
+  ],
+  [
+   58.3,
+   "iXiT"
+  ],
+  [
+   63.1,
+   "Dóminus"
+  ],
+  [
+   52.5,
+   "tue"
+  ],
+  [
+   44.2,
+   ","
+  ],
+  [
+   60.8,
+   "te."
+  ],
+  [
+   58.3,
+   "poe-"
+  ],
+  [
+   33.3,
+   "[,"
+  ],
+  [
+   38.5,
+   "QUADRAGESIAMLE,"
+  ],
+  [
+   64.6,
+   "cog."
+  ],
+  [
+   56.6,
+   "Judicábit"
+  ],
+  [
+   31.6,
+   "|silio"
+  ],
+  [
+   27.6,
+   "congrega."
+  ],
+  [
+   32.9,
+   "sceculum"
+  ],
+  [
+   66.2,
+   "$"
+  ],
+  [
+   35.0,
+   "sceculum"
+  ],
+  [
+   35.4,
+   "mandáta"
+  ],
+  [
+   14.1,
+   "szeculum"
+  ],
+  [
+   51.3,
+   "mandávit"
+  ],
+  [
+   63.6,
+   "in."
+  ],
+  [
+   60.0,
+   "laudátio"
+  ],
+  [
+   62.4,
+   "111."
+  ],
+  [
+   69.8,
+   "Dómt-"
+  ],
+  [
+   58.4,
+   "mandátis"
+  ],
+  [
+   62.4,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.05
+}

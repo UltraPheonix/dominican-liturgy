@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 143,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "FERIA SECUNDA\n\nAD LAUDES.\n\n« Sequentes Psalmi et Can- |*\nticum Confitébor. dicantur in t\nFeriis secundis, quando de\nFeria agitur extra Tempus\nPaschale.\n* Antiphonæ vero dicantur, ,\nquando in Feriis secundis de\nFeria agitur, ab Octava Epi-!\nphani& ad Feriam secundam!\nost Dominicam in Passione\ninclusive, et ab Octava Trini-\ntatis usque ad Feriam in qua\nincipiuntur Antiphonæ Laudum notatz ante Vigiliam'\nNativitatis Domini exclusive.\n\nI\n\n:\nr\n\nPsalmus 50.\n\nMERE mei Deus, * secundum magnam misericórdiam tuam.\n\nEt secundum  multitudinem\nmiseratiónum tuárum, * dele\niniquitátem meam.\n\nAmplius lava me ab iniquitáte mea : * et a peccáto meo;\nmunda me.\n\nQuóniam iniquitátem meam\nego cognósco : * et peccátum meum contra me est\nsemper.\n\nTibi soli peccávi, et malum\ncoram te feci : * ut justificéris\nin sermónibus tuis, et vincas\ncum judicáris.\n\nEcce enim in iniquitátibus\nconcéptus sum : * et in peccátis\nconcépit me mater mea.\n\nEcce enim veritátem dilexisti : * incérta, et occulta sapiéntiæ tuæ manifestásti mihi.\n\nAspérges me hyssópo, etmundábor : * lavábis me, et super\nnivem dealbábor.\n\nAuditui meo dabis gáudium\net lætítiam : * et exsultábunt\nossa humiliáta.\n\nAvérte faciem tuam a pecCátis meis : * et omnes iniquiLátes meas dele.\n\nCor mundum crea in me\nDeus : * et spiritum rectum ínnova in viscéribus meis.\n\nNe projícias me a fácie tua :*\net spiritum sanctum tuum ne\nauferas a me.\n\nRedde mihi lætítiam salutáris\ntui : *et spíritu principáli confirma me.\n\nDocébo iníquos vias tuas : *\net impii ad te converténtur.\n\nLíbera me de sanguinibus\nDeus, Deus salutis meæ : * et\nexsultábit lingua mea justitiam\ntuam.\n\nDómine, lábia mea apéries : *\netos meumannuntiábit laudem\ntuam.\n\nQuóniam si voluísses sacrifícium, dedíssem utique : *\nholocáustis non  delectáberis.\n\nSacrifícium Deo spíritus con-\ntribulátus : * cor contritum, et\n\nhumiliátum Deus non despi-\n\ncies.\n\nBenigne fac Dómine in bona\nvoluntáte tua Sion : * ut ædificéntur muri Jerusalem.\n\nTunc acceptábis sacrifícium\njustitiae, oblatiónes et holocáusta : * tunc impónent super\naltáre tuum vítulos.\n\nAntiphona.  Miserére mei\n\nDeus.\nPsalmus 5.\nERBA mea áuribus pércipe\nDómine, * intéllige clamó-\nrem meum.\nInténde voci oratiónis meæ, *\nrex meus et Deus meus.\nQuóniam ad te orábo :* Dómine mane exáudies vocem\n! meam.",
+ "chars": 2268,
+ "word_count": 395,
+ "mean_conf": 89.9,
+ "weak_pct": 7.34,
+ "weak_words": [
+  [
+   65.3,
+   "«"
+  ],
+  [
+   63.8,
+   "|"
+  ],
+  [
+   12.3,
+   "phani&"
+  ],
+  [
+   42.2,
+   "Lau-"
+  ],
+  [
+   59.8,
+   "notatz"
+  ],
+  [
+   60.7,
+   "Vigiliam'"
+  ],
+  [
+   45.9,
+   ":"
+  ],
+  [
+   27.5,
+   "MERE"
+  ],
+  [
+   66.9,
+   " multitüdinem"
+  ],
+  [
+   59.0,
+   ":"
+  ],
+  [
+   59.0,
+   "*"
+  ],
+  [
+   66.8,
+   "meo;"
+  ],
+  [
+   47.6,
+   "hyssópo,"
+  ],
+  [
+   47.6,
+   "etmun-"
+  ],
+  [
+   32.4,
+   "faciem"
+  ],
+  [
+   39.0,
+   "Cátis"
+  ],
+  [
+   37.6,
+   "Látes"
+  ],
+  [
+   51.3,
+   "spiritum"
+  ],
+  [
+   60.9,
+   ":*"
+  ],
+  [
+   39.1,
+   "auferas"
+  ],
+  [
+   44.2,
+   "salutáris"
+  ],
+  [
+   47.8,
+   "firma"
+  ],
+  [
+   44.3,
+   "ütique"
+  ],
+  [
+   56.2,
+   "|"
+  ],
+  [
+   68.4,
+   "tribulátus"
+  ],
+  [
+   36.5,
+   "humiliátum"
+  ],
+  [
+   31.1,
+   "Benigne"
+  ],
+  [
+   31.9,
+   "ERBA"
+  ],
+  [
+   45.8,
+   ":*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.04
+}

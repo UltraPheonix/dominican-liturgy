@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 260,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "174 INFRA HEBDO!\n\nAudívimus supérbiam Moab,\nsupérbus est valde : supérbia\nejus et arrogántia ejus, et indignátio ejus plus quam fortitudo ejus. Hæc dicit ...\nLectio iij.\n\nbCIRCO ululábit Moab ad\n\nMoab, univérsus ululàábit :\nhis, qui laetántur super muros\ncocti láteris, loquimini plagas\nsuas. Quóniam suburbána Hésebon desérta sunt, et víneam\nSábama dómini géntium excidérunt : flagélla ejus usque ad\nJazer pervenérunt : erravérunt.\nin desérto, propágines ejus relictæ sunt, transiérunt mare.\nHzc dicit ...\n\nAd Benedictus Afra. De caelo\nvénietdominátor Dóminus,etin\nmanu ejus honor et impérium.\n\nAd Magnificat Ana, Ecce véniet Rex Dóminus terre, et\nipse áuferet jugum captivitátis\nnostrae,\n\nFERIA TERTIA.\nDe Isaía Prophéta.\nLectio j. Cap. 19.\n\nNUS /Egypti. Ecce Dóminus ascéndet super nubem\nlevem, et ingrediétur JEgyptum,etcommovebuntur simulácra ægypti a fácie ejus, et\ncor ægypti tabéscet in médio\nejus. Et concurrere fáciam\nægyptios advérsus ZE £yptios:\net pugnábit vircontra fratrem\nsuuni, et vir contra amicum\nsuum, cívitas advérsus civitátem,regnum advérsus regnum.\nHzc dicit Dóminus Deus ;\nConvertímini ad me, et salvi\n\néritis. E. Deo grátias.\n\n, Lectio ij.\n\nT dirumpétur spíritus ZEgyPu in viscéribus ejus, et\nconsilium ejus præcipitábo : et\n—— —\nM. II. ADVENTUS.\n\ninterrogábunt simulácra sua\net divinos suos, et pythónes\net aríolos. Et tradam ZEgy.\nptum in manu dominórum cru.\ndélium, et rex fortis domina.\nbitur eórum, ait Dóminus Deus\nexercítuum. Et aréscet aqua\nde mari, et fluvius desolábitur,\natque siccábitur. Et deficient\nflhumina : attenuabuntur, et\nsiccabuntur rivi  ággerum.\nHec dicit...\nLectio iij.\n\ngn príncipes Táneos, sa-\n\npiéntes consiliárii Pharaónis dedérunt consilium insi\npiens : quómodo dicétis Pharaóni : Filius sapiéntium ego,\nfilius regum antiquórum? Ubi\nnunc sunt sapiéntes tui? annuntient tibi, et indicent quid\ncogitáverit Dóminus exercituum super ægyptum. Stulti\nfacti sunt principes Táneos,\nemarcuérunt príncipes Mémpheos, decepérunt /Egyptum,\nangulum populórum ejus.Hæc\ndicit ...\n\nAd Benedictus Ana. Super te\nJerusalem oriétur Dóminus, et\nglória ejus in te vidébitur.\n\nAd Magnificat Ana. Vox clamántis in desérto : Paráte viam\nDómini, rectas fácite sémitas\nDei nostri.\n\nFERIA QUARTA.\nDe Isaía Prophéta.\nLectio j. Cap. 25.\nDomine Deus meus es tu,\nexaltábo te, et confitébor\nnómini tuo : quóniam fecísti\nmirabília, cogitatiónes antíquas fidéles, amen. Quia posuísti civitátem in tumulum,\nurbem fortem in ruínam, domum alienórum : ut non Sit\ncivitas, et in sempitérnum non",
+ "chars": 2508,
+ "word_count": 394,
+ "mean_conf": 89.09,
+ "weak_pct": 7.87,
+ "weak_words": [
+  [
+   49.3,
+   "iij."
+  ],
+  [
+   52.4,
+   "bCIRCO"
+  ],
+  [
+   44.5,
+   "ululàábit"
+  ],
+  [
+   67.1,
+   "loquimini"
+  ],
+  [
+   19.9,
+   "erravérunt."
+  ],
+  [
+   38.3,
+   "Afra."
+  ],
+  [
+   41.4,
+   "caelo"
+  ],
+  [
+   63.6,
+   "Ana,"
+  ],
+  [
+   0.0,
+   "terre,"
+  ],
+  [
+   42.9,
+   "áuferet"
+  ],
+  [
+   64.6,
+   "Prophéta."
+  ],
+  [
+   45.2,
+   "JEgy-"
+  ],
+  [
+   44.3,
+   "ZEgyptios"
+  ],
+  [
+   18.6,
+   "suuni,"
+  ],
+  [
+   38.1,
+   "amicum"
+  ],
+  [
+   56.9,
+   ";"
+  ],
+  [
+   26.3,
+   "E."
+  ],
+  [
+   44.9,
+   "ZEgy-"
+  ],
+  [
+   57.5,
+   "preecipitábo"
+  ],
+  [
+   50.7,
+   "|interrogábunt"
+  ],
+  [
+   51.3,
+   "ZEgy."
+  ],
+  [
+   56.6,
+   "domina."
+  ],
+  [
+   61.5,
+   "flhümina"
+  ],
+  [
+   14.2,
+   "Hec"
+  ],
+  [
+   48.4,
+   "gn"
+  ],
+  [
+   56.6,
+   "insi"
+  ],
+  [
+   57.6,
+   "Ubi"
+  ],
+  [
+   63.3,
+   "glória"
+  ],
+  [
+   48.9,
+   "Aia."
+  ],
+  [
+   20.7,
+   "civitas,"
+  ],
+  [
+   67.4,
+   "non"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

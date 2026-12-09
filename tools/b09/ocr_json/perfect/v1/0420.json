@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 420,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "334 DOMINICA IN\n\nvisibília, et invisibilia, sive\nThroni, sive Dominatiónes,sive\nPrincipátus, sive Potestátes :\nómnia per ipsum, et in ipso\ncreáta sunt : et ipse est ante\nomnes, et ómnia 1n ipso constant. Et ipse est caput córporis Ecclésie, qui est princípium, primogénitus ex mórtuis. à\n\nE. vj. Dixit Dóminus Deus :\nNon est bonum hóminem esse\nsolum : * Faciámus ei adjutórium símile sibi. Y. Adae vero.\nnon inveniebátur adjutor similis sibi : dixit quoque Deus. —\nFaciámus ei. Glória. Faciámus ei.\n\nIN III. NOCTURNO.\n\nPsalmi, Antiphonæ et Y. ut\nin Psalterio, pagg. 13-15.\nLéctio sancti Evangélii\nsecundum Matthæum.\nLectio vij. Cap. 20.\nI: illo témpore : Dixit Jesus\ndiscipulis suis parábolam\nhanc : Símile est regnum cælórum hómini patrifamilias,\nqui éxiit primo mane conducere operários in víneam suam.\nEt réliqua.\n\nHomilía sancti Gregórii Papae.\n(Hom. 1o. in Evang. post init.)\nRess celórum  hómini\n\npatrifamilias simile dicitur, qui ad excoléndam viíneam suam operários conducit. Quis vero patrisfamilias\nsimilitidinem  réctius tenet,\nquam Cónditor noster, qui re-\n£it quos cóndidit, et eléctos\nsuos sic in hoc mundo póssidet,\nquasi subjéctos dóminus in domo? Qui habet víneam, universálem scílicet Ecclésiam,\nqu& ab Abel justo usque ad\n—\nSEPTUAGESIMA.\n\n\"-- SE\nultimum eléctum, Qui in fine\nmundi nasciturus est, quo,\nsanctos prótulit, quasi tot pál.\nmites misit.\nE. vij. Immisit Dóminus so.\npórem in Adam, et tulit unam\nde costis ejus : et ædificávit\ncostam,quam tulerat de Adam,\nin mulierem, et adduxit eam\nad Adam, ut vidéret quid vo.\ncáret eam : * Et vocávit no.\nmen ejus Virágo, quia de viro\nsumpta est. Y. Cumque obdor.\nmisset, tulit unam de costis\nejus, et replévit carnem pro\nea. — Et vocávit nomen ejus\nVirágo. ,\nLectio viij.\n1C itaque paterfamilias ad\nexcoléndam víneamsuam,\nmane, hora tértia, sexta, nona,\net undécima operários condi.\ncit : quia a mundi hujus initio\nusque in finem, ad erudiéndam plebem fidélium, prædicatóres congregáre non déstitit. Mane étenim mundi fuit\nab Adam usque ad Noe : hora\nvero tértia a Noe usque ad\nAbraham : sexta quoque ab\nAbraham usque ad Móysen:\nnona autem a Móyse usque ad\nadvéntum Dómini : undécima\n'vero ab advéntu Dómini usque\nad finem mundi. In qua predicatóres sancti Apóstoli missi\nsunt, qui mercédem plenam et\ntarde veniéntes accepérunt.\nE. viij. Ecce Adam quasi unu\nex nobis factus est, sciens bonum, et malum : * Vidéte ne\nforte sumat de ligno vitæ, e\nvivat in ætérnum. y. Chéru\nbim collocávit Dóminus, et\nflàmmeum gládium, atque versátilem, ad custodiéndam viam\nligni vitae, et ait. — Vidéte ne\nforte.\n\nM",
+ "chars": 2564,
+ "word_count": 447,
+ "mean_conf": 89.19,
+ "weak_pct": 7.83,
+ "weak_words": [
+  [
+   67.1,
+   "à"
+  ],
+  [
+   37.6,
+   "E."
+  ],
+  [
+   61.3,
+   "Adae"
+  ],
+  [
+   55.2,
+   "vero."
+  ],
+  [
+   34.8,
+   "discipulis"
+  ],
+  [
+   49.6,
+   "condü-"
+  ],
+  [
+   68.0,
+   "Papae."
+  ],
+  [
+   41.5,
+   "1o."
+  ],
+  [
+   33.6,
+   "Ress"
+  ],
+  [
+   26.5,
+   "celórum"
+  ],
+  [
+   49.1,
+   "simile"
+  ],
+  [
+   51.7,
+   "vií-"
+  ],
+  [
+   68.7,
+   "neam"
+  ],
+  [
+   42.2,
+   "similitidinem"
+  ],
+  [
+   42.2,
+   " réctius"
+  ],
+  [
+   55.8,
+   "suos"
+  ],
+  [
+   59.9,
+   "qu&"
+  ],
+  [
+   14.9,
+   "\"--"
+  ],
+  [
+   53.7,
+   "SE"
+  ],
+  [
+   49.6,
+   "|"
+  ],
+  [
+   66.4,
+   "nasciturus"
+  ],
+  [
+   38.6,
+   "sanctos"
+  ],
+  [
+   36.2,
+   "pál."
+  ],
+  [
+   42.7,
+   "|"
+  ],
+  [
+   69.8,
+   "tülerat"
+  ],
+  [
+   51.8,
+   ","
+  ],
+  [
+   39.4,
+   "víneamsuam,"
+  ],
+  [
+   0.0,
+   "condi."
+  ],
+  [
+   53.7,
+   "pre-"
+  ],
+  [
+   19.1,
+   "Apóstoli"
+  ],
+  [
+   49.0,
+   "Chéru"
+  ],
+  [
+   67.3,
+   "flàmmeum"
+  ],
+  [
+   31.5,
+   "ver-"
+  ],
+  [
+   13.1,
+   "vitae,"
+  ],
+  [
+   0.0,
+   "M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.44
+}

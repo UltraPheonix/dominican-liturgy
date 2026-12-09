@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1155,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "IN FESTO S. VINCENTII F\n\ntem felices ánimæ prosequuntur jucundis láudibus, * Te\nláureze corónant plurimæ Sublimem in regnis caeléstibus.\ny. Tu Christi potens grátia,\nnos tuis fove précibus, quem\nadscripsit Ecclésia sacris Sanctórum caetibus. — Te láureze. |.\nGlória. Sublímem in regnis\ncxléstibus. Reincipiatur b.\nPredicátor o Vincénti.\n\nNon dicatur Canticum Te\nDeum\nAnte Laudes Y. Ora pro nobis\nbeáte Vincénti. Ut digni efficiámur promissiónibus Christi.\n\nAD LAUDES,\n\nHORAS ET II. VESPERAS.\nOmnia ut in Festo Tempore\nQuadragesimae, pag. 1060. et\nsequentibus, servato modo\nOctavæ diei Simplicis.\n\nAD PRETIOSA.\n\nEvangelium ut in Nocturno\nl'eriae occurrentis.\n\nEMPORE  PASCHALI, in\n\nOctava die S. Vincentii\nFerrerii fiat Officium ut pag.\n1076. et sequentibus notatum\nest.\n\nIN FESTO\nS. VINCENTII FERRERII\nTEMPORE PASCHALI.\n\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\nSuper Psalmos Ana. Diem\nnova laudis et glóriæ laetum\nducat coetus fidélium, quo\nSublíme decus Hespérize, gratulánte turba cceléstium, à\nPrincipe supérnzae curiæ bini sumpsit corónae praemium,\nalleláia, Psalmus — Laudáte\n\n[Poeti cum ceteris, pag. 145.\n\nCapitulum. Ephes. 3.\n1H1 ómnium sanctórum\n1VÀ minimo data est grátia\nhæc : in Géntibus evangelizáre\ninvestigábiles divitias Christi,\net illumináre omnes, quæ sit\ndispensátio sacraménti abscónditi a sæculis in Deo.\n\nH.. Quátuor vecta rotis ágitur mirábilis quadriga Dómini:\nVincéntius cum Christo jungitur trino Praedicatórum cárdini, * Quorum virtute fides\nrégitur : divíno sit pia laus\nnómini, Alleluia. Y. Ducunt\nhi rhedam Evangélii, velut\nequi fortes et várii. — Quorum virtute fides régitur : divino sit pia laus nómini, Alleluia. Glória. Alleluia.\n\nHymnus.\nENTE jucunda jubilent\nfidéles,\nVócibus hymnos résonent canéntes :\nNam datus mundo novus est\nprecátor\n\nAnte Tonántem.\nALME Vincénti, veneránda\ncujus\nHæc dies totum cólitur per\norbem,\nQuas tibi cantat chorus hic\nfidélis,\n\nAccipe laudes. \"\nRiE mox annis téneris\nperáctis, m\n\nPraedicatórum sítiens adísti\nOrdinem, servans documenta\nPatrum\nMente pudica.\n\nTACTUS e ccelis óperam dedísti '\nLítteris sacris utriusque Legis:\nQuas docens verbo, fidei re-\n\nplésti\nLumine mundum.",
+ "chars": 2133,
+ "word_count": 332,
+ "mean_conf": 87.99,
+ "weak_pct": 9.94,
+ "weak_words": [
+  [
+   68.2,
+   "felices"
+  ],
+  [
+   68.8,
+   "plürimze"
+  ],
+  [
+   66.8,
+   "limem"
+  ],
+  [
+   58.3,
+   "caetibus."
+  ],
+  [
+   45.8,
+   "láureze."
+  ],
+  [
+   1.9,
+   "cxléstibus."
+  ],
+  [
+   35.7,
+   "b."
+  ],
+  [
+   54.5,
+   "Vincénti."
+  ],
+  [
+   64.7,
+   "Octavze"
+  ],
+  [
+   64.7,
+   "l'eriae"
+  ],
+  [
+   63.9,
+   "in"
+  ],
+  [
+   27.9,
+   "glórize"
+  ],
+  [
+   53.5,
+   "cceléstium,"
+  ],
+  [
+   64.7,
+   "à"
+  ],
+  [
+   30.8,
+   "supérnzae"
+  ],
+  [
+   51.5,
+   "ni"
+  ],
+  [
+   0.0,
+   "praemium,"
+  ],
+  [
+   31.7,
+   "alleláia,"
+  ],
+  [
+   0.0,
+   "[Poeti"
+  ],
+  [
+   45.4,
+   "1VÀ"
+  ],
+  [
+   63.2,
+   "illumináre"
+  ],
+  [
+   57.4,
+   "quz"
+  ],
+  [
+   0.0,
+   "H.."
+  ],
+  [
+   68.8,
+   "Praedicatórum"
+  ],
+  [
+   65.7,
+   "várii."
+  ],
+  [
+   61.2,
+   "lüia."
+  ],
+  [
+   67.3,
+   "jübilent"
+  ],
+  [
+   63.8,
+   "Hzec"
+  ],
+  [
+   51.0,
+   "laudes."
+  ],
+  [
+   43.4,
+   "\""
+  ],
+  [
+   39.1,
+   "RiE"
+  ],
+  [
+   0.0,
+   "documenta"
+  ],
+  [
+   45.6,
+   "ccelis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.92
+}

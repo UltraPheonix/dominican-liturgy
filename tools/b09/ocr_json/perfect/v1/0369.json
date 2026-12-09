@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 369,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "IN OCTAVA E\n\nerue\n\ndésie Dei, quæ est Corínthi,\nsanctificátis 1n Christo Jesu,\nvocátis sanctis, cum ómnibus, (\nui invocant. nomen Dómini\nnostri Jesu. Christi, in omni\nloco ipsórum, et nostro. Grá- |,\ntia vobis, et pax a Deo Patre\nnostro, et Dómino Jesu Chri- |,\nsto.\nj- Hódie in Jordáne baptizáto Dómino, apérti sunt cæli :\net sicut columba super eum,,\nSpiritus mansit, et vox Patris ;\nintónuit : * Hic est Filius\nmeus diléctus,in quo mihi bene\ncomplácui. y. Descéndit Spi- |.\nritus sanctus corporáli spécie |.\nsicut columba in ipsum, et vox\nde caelo facta est. — Hic est\nFilius meus diléctus.\nLectio ij.\n\nRATIAS ago Deo meo sem-\n\nper pro vobis in grátia\nDei, quæ data est vobis in\nChristo Jesu : quod in ómnibus divites facti estis in illo, in\nomni verbo, et in omni sciéntia : sicut testimónium Christi\nconfirmátum est in vobis : ita\nut nihil vobis desit in ulla grátia, exspectántibus revelatiónem Dómini nostri Jesu Chrisi, qui et confirmábit vos\nusque in finem sine crimine,\nin die advéntus Dómini nostri\nJesu Christi. Fidélis Deus : per\nquem vocáti estis in societátem Filii ejus Jesu Christi Dómini nostri.\n\nR. ij.In columbæ spécie Spiritus sanctus visus est, patérna\nvox audíta est : *Hic est Fílius\nmeus diléctus, in quo mihi\nbene complácui. X.Celi apérli sunt super eum, et vox Patris intónuit. — Hic est Filius\nmeus diléctus.\n\n[\nLU\n\nLectio iij.\n\nQuse autem vos fratres\n\nper nomen Dómini nostri\nJesu Christi : ut idípsum dicális omnes, et non sint in vobis\nschísmata : sitis autem perfécti in eódem sensu, et in eádem\nsenténtia. Significátum est\nenim mihi de vobis fratres\nmei ab iis, qui sunt Chloes,\nquia contentiónes sunt inter\nvos. Hoc autem dico, quod\nunusquísque vestrum dicit\nEgo quidem sum Pauli : ego\nautem Apóllo : ego vero Cepha : ego autem Christi. Divísus est Christus? Numquid\nPaulus crucifixus est pro vobis? aut in nómine Pauli baptizáti estis?\n\nK-. dij. Reges Tharsis et ínsulæ munera ófferent : * Reges\nArabum et Saba dona Dómino Deo adducent. Y. Omnes\nde Saba vénient, aurum et\nthus deferéntes. — Reges Arabum. Glória. Reges Arabum.\n\nIN II. NOCTURNO.\n\nSermo sancti Gregórii\nNazianzéni.\n(Orat. in sancta Lumina.)\nLectio iv.\nON possum cohibére lætitiae voluptátem, sed mente extóllor, et affícior : et própriae pusillitátis oblítus, offícium magni Joánnis, inimo pótius famulátum subire contén-\n' do, ac géstio : et licet non sim\npraecursor, de erémo tamen\nvénio. Christus ergo illuminátur, immo pótius fulgóre suo\nnos illuminat. Christus bapti-\n.| zátur : simul et nos descendámus, ut cum ipso páriter ascen-\n\ndamus.",
+ "chars": 2544,
+ "word_count": 462,
+ "mean_conf": 90.4,
+ "weak_pct": 6.93,
+ "weak_words": [
+  [
+   33.5,
+   "erue"
+  ],
+  [
+   55.8,
+   "quae"
+  ],
+  [
+   61.7,
+   "Jesu."
+  ],
+  [
+   36.2,
+   "j-"
+  ],
+  [
+   48.2,
+   "záto"
+  ],
+  [
+   40.0,
+   "eum,,"
+  ],
+  [
+   66.1,
+   ";"
+  ],
+  [
+   38.2,
+   "|"
+  ],
+  [
+   60.1,
+   "|."
+  ],
+  [
+   16.5,
+   "|."
+  ],
+  [
+   67.6,
+   "colümba"
+  ],
+  [
+   36.1,
+   "caelo"
+  ],
+  [
+   64.5,
+   "quae"
+  ],
+  [
+   61.8,
+   "colümbze"
+  ],
+  [
+   64.4,
+   "X.Celi"
+  ],
+  [
+   54.9,
+   "LU"
+  ],
+  [
+   8.3,
+   "Quse"
+  ],
+  [
+   54.8,
+   "idípsum"
+  ],
+  [
+   59.9,
+   ":"
+  ],
+  [
+   59.9,
+   "sitis"
+  ],
+  [
+   20.7,
+   "cti"
+  ],
+  [
+   20.7,
+   "in"
+  ],
+  [
+   25.5,
+   "crucifixus"
+  ],
+  [
+   0.0,
+   "K-."
+  ],
+  [
+   47.5,
+   "dij."
+  ],
+  [
+   37.1,
+   "ín-"
+  ],
+  [
+   48.4,
+   "sulze"
+  ],
+  [
+   53.4,
+   "lzeti-"
+  ],
+  [
+   14.7,
+   "tiae"
+  ],
+  [
+   58.4,
+   "inimo"
+  ],
+  [
+   58.0,
+   "pó-"
+  ],
+  [
+   56.3,
+   "illuminá-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

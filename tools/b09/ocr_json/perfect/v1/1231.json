@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1231,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "P conn\nDIE VIII. MAII. IN APPA]\n\nloánnes, Archángelus Míchael\ntuba cécinit : Dignus es D$5- |.\nmine Deus noster accipere librum,et sólvere signácula ejus, |:\nalleluia. ; Oratio.\nDeus, qui miro órdine AnD gelórum ministéria homi- |.\nnumque dispénsas, concéde|\nropitius : ut a quibus tibi ministrántibus in caelo semper |:\nassístitur, ab his in terra vita |.\nnostra muniátur. Per. '\n\nAD MATUTINUM.\n\nInvitatorium. Regem Ange-\nlórum Dóminum * Veníte ado-\nrémus, alleluia.\n\nHymnus Tibi Christe splen- |.\ndor Patris., ut in j. Vesperis. |.\n\nIN NOCTURNO.\nPsalmus 5.\n\nUE mea àuribus pércipe\nDómine, * intéllige cla-\nmórem meum.\n\nInténde voci oratiónis meæ, *\nrex meus et Deus meus.\n\nQuóniam ad te orábo: * Dó-\nmine mane exáudies vocem\nmcam.\n\nMane astábo tibi et vidébo : *\nquóniam non Deus volens ini-\nquitátem tu es,\n\nNeque habitábit juxta te ma-\nlignus : * neque permanébunt\nInjusti ante óculos tuos.\n, Odísti omnes, qui operántur\nIniquitátem : * perdes omnes, |:\nqui loquuntur mendácium.\n\nVirum sánguinum et dolósum\nabominábitur Dóminus : * ego\nautem in multitudinc miseri- |.\ncórdize tuæ, !\n\nIntroíbo in domum tuam : *\nadorábo ad templum sanctunt\ntuum in timóre tuo.\n\nómine deduc me in justítia\ntuà : * propter inimícos meos\n\nM — áÀ—— —\n\ndírige in conspéctu tuo viam\nmeam.\n\nQuóniam non est in ore eórum véritas : * cor eórum vanum est.\n\nSepulcrum patens est guttur\neórum, * linguis suis dolóse\nagébant, * judica illos Deus.\n\nDécidant a cogitatiónibus\nsuis, * secundum multitudinem\nimpietátum eórum  expélle\neos, * quóniam irritavérunt te\nDómine.\n\nEt laeténtur omnes, qui sperant in te, * in ætérnum exsultábunt : et habitábis in eis.\n\nEt gloriabuntur in te omnes,\nqui diligunt nomen tuum, *\nquóniam tu benedices justo.\n\nDómine, ut scuto bona voluntátis tuæ * coronásti nos.\nAna. Stetit Angelus juxta\naram templi, habens thuribulum áureum in manu sua, alleluia.\n\nPsalmus 8.\n\noMINE Dóminus noster, *\nquam admirábile est nomen tuum in univérsa terra !\n\nQuóniam eleváta est magnificéntia tua, * super caelos.\n\nEx ore infántium et lacténtium perfecísti laudem propter\ninimicos tuos, * ut déstruas\ninimícum et ultórem.\n\nQuóniam vidébo cælos tuos,\nópera digitórum tuórum\nlunam et stellas, quæ tu. fundásti.\n\nQuid est homo, quod memor\nes ejus? * aut fílius hóminis,\n\nuóniam vísitas eum ?\n\nMinuísti eum paulo minus ab\nAngelis, * glória et honóre\ncoronásti eum : * et constituísti eum super ópera máànuum tuárum.",
+ "chars": 2398,
+ "word_count": 435,
+ "mean_conf": 89.32,
+ "weak_pct": 6.9,
+ "weak_words": [
+  [
+   25.2,
+   "P"
+  ],
+  [
+   53.6,
+   "conn"
+  ],
+  [
+   12.0,
+   "D$5-"
+  ],
+  [
+   61.8,
+   "|:"
+  ],
+  [
+   31.5,
+   ";"
+  ],
+  [
+   66.8,
+   "|."
+  ],
+  [
+   47.2,
+   "'"
+  ],
+  [
+   67.7,
+   "|."
+  ],
+  [
+   39.7,
+   "UE"
+  ],
+  [
+   41.9,
+   "àuribus"
+  ],
+  [
+   65.4,
+   "|"
+  ],
+  [
+   41.7,
+   "Injüsti"
+  ],
+  [
+   64.2,
+   "|:"
+  ],
+  [
+   33.9,
+   "córdize"
+  ],
+  [
+   45.0,
+   "!"
+  ],
+  [
+   54.3,
+   "Introíbo"
+  ],
+  [
+   0.0,
+   "M"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   50.0,
+   "áÀ——"
+  ],
+  [
+   38.0,
+   "€"
+  ],
+  [
+   37.1,
+   "diligunt"
+  ],
+  [
+   0.0,
+   "bona"
+  ],
+  [
+   47.3,
+   "Ana."
+  ],
+  [
+   2.1,
+   "caelos."
+  ],
+  [
+   27.4,
+   "inimicos"
+  ],
+  [
+   63.8,
+   "tu."
+  ],
+  [
+   65.4,
+   "fun-"
+  ],
+  [
+   64.4,
+   "€"
+  ],
+  [
+   67.7,
+   "ópera"
+  ],
+  [
+   68.6,
+   "máà-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

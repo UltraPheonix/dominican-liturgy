@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 42,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "xxxviij.\nRUBRICAE *\n\nTAM DE TEMPORE QU.\nRITUM B.\n\nFF. SAC. ORD. PI\n\n&1I.\nDe modo dicendi Officium\nde Tempore.\n\nP totum annum Officium tam\ndiei, quam noctis est de \"T'empore celebrandum, exceptis festis,\net Octavis Sanctorum, quæ in Calendario notantur : et certis Feriis,\nquibus de SS. Sacramento, de B.\nVirgine, de Sanctis Ordinis, aut\naliis agendum praescribitur, vc] permittitur.\n\n2. Modus autem, et ordo dicendi\nhujusmodi Officium de \"Tempore,\nper totum annum servetur, prout in\nDominica prima post Octavam Epiphanig, et per ejus Hebdomadam\ndisponitur. N igitur suis propriis\nlocis non sunt adnotata, in prafata\nDominica, et infra ejus Hebdoinadam requirantur.\n\n3. Quando vero de Tempore est\ncelebrandum, in omnibus Dominicis, extra tempus Paschale, dicendz sunt novem Lectiones in Matutinis. In profestis autem, seu ferialibus diebus per totum annum (præterquam in triduo ante Pascha, et\nin die Animarum) tres tantum dicantur.\n\n& n.\nDe tempore Paschali.\n\nd ''\" Paschale vocatur a Missa Sabbati Sancti in Vigilia,\nPaschæ, usque ad primas Vesperas\nTrinitatis exclusive. Et tunc sivc |.\nfiat de \"Tempore, sive de Sanctis,\ndicendi sunt tantum tres Psalmi,\nsinguli cum GLORIA PATRI. et tres]:\nLectiones ad Matutinum : in fine\nInvitatorii, et omnium Antiphona- | .\nrum, Versiculorum, et Responso- | :\nriorum, additur ArLELU!A, et in!.\n;ENERALES\n\nAM DE SANCTIS JUXTA\nREVIARII\n\nRAEDICATORU M.\n\nResponsoriis Horarum duplex A1.\nLELUIA apponitur. Reliqua suis\nlocis notata sunt.\n\n8 III.\nDe die Dominica\ncelebranda.\n\nD IES Dominica festis Duplicibus\nvquipolleat; et ita per totum\nannum cum solemnitate festi Duplicis ab omnibus celebretur : ita tamen, ut dicta solemnitas a Matutinis tantummodo incipiat. Officium\nautem de Dominica, propter nullum\nfestum Duplici minus, et propter\nquascumque Octavas non Solemnes\nin ca occurrentes, non dimittatur.\nExceptis Octavis S. Stephani, S.\nJoannis Evangelistæ, SS. Innocentium, et Epiphaniæ. Exceptis etiam\naliis diebus octavis Simplicibus, et\nfestis Simplicibus, cum occurrerint\nin Dominica infra Octavas Solemnes, juxta inferius dicenda S XXI.\nnum. 7. et S XXII. num. 8.\n\n2. Hujusmodi autem dies Octava,\net festa Simplicia, quæ in Dominica\ncelebrantur, debent similiter cum\nsolemnitate Dominice cclebrari,\nnempe cum solemnitate festi Duplicis a Matutinis; et in concomitantia\ncun festo contingente in Feria secunda, debet observari quemadmodum si de Dominica Officium ficret.\n\n3. Quæcumque festa. etiam. Duplicia, et majora, tam in Dominicis\ndiebus Adventus, quam in Dominicis a Septuagesima usque ad Dominicam in Albis occurrerint, impedita censeantur, et in sequentem\ndiem (non vero in Sabbato præcedenti, ut antiquitus fiebat! sunt\ntransferenda; aut in alterum proximiorem subsequentem non occupa-",
+ "chars": 2736,
+ "word_count": 438,
+ "mean_conf": 89.75,
+ "weak_pct": 7.99,
+ "weak_words": [
+  [
+   53.1,
+   "QU."
+  ],
+  [
+   69.7,
+   "PI"
+  ],
+  [
+   30.4,
+   "&1I."
+  ],
+  [
+   41.9,
+   "P"
+  ],
+  [
+   52.7,
+   "\"T'em-"
+  ],
+  [
+   18.2,
+   "praescribitur,"
+  ],
+  [
+   45.5,
+   "phanig,"
+  ],
+  [
+   1.8,
+   "N"
+  ],
+  [
+   64.1,
+   "prafata"
+  ],
+  [
+   56.4,
+   "Tempore"
+  ],
+  [
+   14.1,
+   "tempore"
+  ],
+  [
+   41.0,
+   "d"
+  ],
+  [
+   5.1,
+   "''\""
+  ],
+  [
+   0.0,
+   "\"Tempore,"
+  ],
+  [
+   30.7,
+   "GLORIA"
+  ],
+  [
+   12.8,
+   "PATRI."
+  ],
+  [
+   16.3,
+   "tres]:"
+  ],
+  [
+   56.7,
+   "|"
+  ],
+  [
+   53.0,
+   "."
+  ],
+  [
+   62.8,
+   "ArLELU!A,"
+  ],
+  [
+   54.5,
+   "in!."
+  ],
+  [
+   9.9,
+   "RAEDICATORU"
+  ],
+  [
+   0.0,
+   "A1."
+  ],
+  [
+   67.3,
+   "Solemnes"
+  ],
+  [
+   69.9,
+   "Evangelistz,"
+  ],
+  [
+   54.9,
+   "Epiphaniz."
+  ],
+  [
+   52.0,
+   "Octava,"
+  ],
+  [
+   28.3,
+   "quze"
+  ],
+  [
+   61.7,
+   "Dominice"
+  ],
+  [
+   57.8,
+   "cclebrari,"
+  ],
+  [
+   10.2,
+   "cun"
+  ],
+  [
+   49.3,
+   "contingente"
+  ],
+  [
+   57.6,
+   "observari"
+  ],
+  [
+   52.6,
+   "etiam."
+  ],
+  [
+   0.0,
+   "censeantur,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.44
+}

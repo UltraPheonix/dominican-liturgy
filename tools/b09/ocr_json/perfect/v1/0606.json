@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 606,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "520 INFRA HEBD. DOM. II.\n\nDe libro Apocalypsis beáti\nJoánnis Apóstoli,\nLectio j. Cap. tr. etcap. t2.\nT apértum est templum Dei\nE: cælo : et visa est arca\ntestamenti ejus in templo ejus,\net facta sunt fulgura, *t voces,\net terræmótus, et grando magna. Et signum magnum appáruit in cælo : Mulier amicta\nsole, et luna sub pédibus ejus,\net in cápite ejus coróna stellárum duédecim : et in utero\nhabens, clamábat parturiens,\net cruciabátur ut pàáriat.\nLectio ij.\nE: visum est áliud signum\nin cælo : et ecce draco magnus rufus habens cápita septem, et córnua decem : et in\ncapitibus ejus diadémata septem, et cauda ejus trahébat\ntértiam partem stellárum caeli,\net misit eas in terram, et dra-\n! CO stetit ante mulierem, quæ\nerat paritura : ut cum peperísset, filium ejus devoraret.\nLectio iij.\nE péperit filium másculum,\nqui recturus erat omnes\ngentes in virga férrea : et\nraptus est filius ejus ad Deum,\net ad thronum ejus, et muliec\nfugit in solitudinem ubi habébat locum parátum a Deo, ut\nibi pascant eam diébus mille\nducéntis sexaginta.\n\nSABBATO.\n\nPsalmus 100. Misericórdiam.,\npag. 111,; Psalmus ro:. Dómine exáudi., ibidem; Psalmus roz, Bénedic ánima mea.\npag. 112.\n—\n. POST OCT. PASCH,E,\n\nDe libro Apocalypsis beáti\nJoánnis Apóstoli,\nLectto J. Cap. 13.\nT vidi de mari béstiam\n- ascendéntem, habéntem\ncápita septem, et córnua de.\ncem, et super córnua ejus decem diadémata, et super càpita ejus nómina blasphémiæ,\nEt béstia, quam vidi, símilis\nerat pardo, et pedes ejus sicut\npedes ursi, et os ejus sicut os\nleónis. Et dedit illi draco vir.\ntutem suam, et potestátem magnam.\n\nLectio ij.\n\nT vidi unum de capitibus\n\nsuis quasi occisum in mortem : et plaga mortis ejus curáta est. Et admiráta est univérsa terra post béstiam. Ft\nadoravérunt dracónem, qui\ndedit potestátem béstie : et\nadoravérunt béstiam dicéntes :\nQuis similis béstiæ? et quis póterit pugnáre cum ea? Et datum est ei os loquens magna, et\nblasphémias : et data est ci\npotéstas fácere menses quadraginta duos.\n\nLectio iij.\n\nT apéruit os suum in blas\nE phémias ad Deum, blas\nphemáre nomen ejus, et tabernáculum ejus, et eos, qui m\nccelo hábitant. Et est datum illi\nbellum fácere cum sanctis, et\nvincere eos. Et data est illi potéstas in omnem tribum, et\npulum, et linguam, et gentém,\net adoravérunt eam omnes, qui\ninhábitant terram : quorum\nnon sunt scripta nómina in\nlibro vitae Agni, qui occisus est\nab origine mundi.\n\nn ——————",
+ "chars": 2388,
+ "word_count": 432,
+ "mean_conf": 89.96,
+ "weak_pct": 6.25,
+ "weak_words": [
+  [
+   36.8,
+   "HEBD."
+  ],
+  [
+   65.8,
+   "E:"
+  ],
+  [
+   51.9,
+   "testamenti"
+  ],
+  [
+   55.5,
+   "terreemótus,"
+  ],
+  [
+   47.5,
+   "Mülier"
+  ],
+  [
+   38.2,
+   "amicta"
+  ],
+  [
+   25.8,
+   "pàáriat."
+  ],
+  [
+   50.9,
+   "E:"
+  ],
+  [
+   9.7,
+   "!"
+  ],
+  [
+   19.5,
+   "müliec"
+  ],
+  [
+   54.9,
+   "sexaginta."
+  ],
+  [
+   38.5,
+   "ro:."
+  ],
+  [
+   47.6,
+   "roz,"
+  ],
+  [
+   44.5,
+   "—"
+  ],
+  [
+   40.5,
+   "PASCH,E,"
+  ],
+  [
+   50.4,
+   "J."
+  ],
+  [
+   62.0,
+   "-"
+  ],
+  [
+   25.6,
+   "cà-"
+  ],
+  [
+   51.6,
+   "blasphémiz,"
+  ],
+  [
+   2.5,
+   "béstie"
+  ],
+  [
+   61.7,
+   "Et"
+  ],
+  [
+   63.5,
+   "iij."
+  ],
+  [
+   51.5,
+   "blas"
+  ],
+  [
+   54.4,
+   "ccelo"
+  ],
+  [
+   20.1,
+   "linguam,"
+  ],
+  [
+   8.9,
+   "n"
+  ],
+  [
+   9.9,
+   "——————"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1435,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "iml\n\nOFFICIUM S. VIN(\n\nY. Ora pro nobis beáte Vincénti. KE. Ut digni efficiámur\n\nromissiónibus Christi.\n\nAd Magnificat Aua. Adsit\nnobis propitius in hujus vitae\nvéspere ad Christum nos Vincéntius tuto ferens itinere.\n\nOratio.\n\nDeus, qui géntium multitu-\n\ndinem mira beáti Vincéntii Confessóris tui praedicatióne\nad agnitiónem tui nóminis venire tribuisti : praesta, quaesumus, ut quem venturum Judicem nuntiávit in terris, præmiatórem habére mereámur\nin cælis : Dóminum nostrum\nJesum Christum Fílium tuum,\nqui tecum vivit.\n\n1 Quando hæc Oratio dicitur\nad Memoriam, et eam sequitur alia Memoria, sic concludatur : praemiatórem habére\nmereámur in ccelis Christum\nDóminum nostrum. E. Amen.\n\nAD MATUTINUM.\n\nInvitatorium. Regem Confessórum Dóminum * Venite,\nadorémus.\n\nHymnus Iste Conféssor Dómini sacrátus Sóbrius, castus., ut\nin Communi unius Confessoris.\n\nIN NOCTURNO.\n\nSuper Psalmos Ana. Iste Sanctus digne in memóriam vértitur hóminum, qui ad gáudium tránsiit angelórum.\n\nPsalmi novem de Communi\nunius Confessoris.\n\n7T Tempore vero Paschali dicantur tantum tres Psalmi\nprimi Nocturni de codem\nCommuni.\n\nT Si Feria secunda fucrit, dicaturante Lectiones Y. Amávit\neum Dóminus et ornávit eum.\nK. Stolam glóriæ induit eum.\n\nFRAED. — E\nCENTII FERRERII. 129*\n\n4 Si vero Feria sexta fuerit,\n.dicatur XY. Justum deduxit\n\nDóminus per vias rectas. Rr. Et\nosténdit illi reynum Dei.\n\nPrima et secunda Lectio de\nTempore; tertia de his quæ\n\n' signantur infra, cum his tribus\n\nResponsoriis.\n\nE. j Justus ut palma florébit : sicut cedrus Libani multiplicábitur : plantátus in domo\n! Dómini, * In átriis domus Dei\nnostri florébit. Y. Glória et divítiæ in domo ejus : et justitia\nejus manet in sæculum sæculi.\n— In átriis domus Dei nostri\nflorébit.\n\nE. ij. Justum deduxit Dóminus per vias rectas, et osténdit\nilll regnum Dei, et dedit illi\nsciéntiam sanctórum : * Hone-\n.Stávit illum in labóribus, et\ncomplévit labóres illíus. Y. Im-\n! mortális est enim memória illius : quia apud Deum nota\nest et apud hómines. — Hone-\n. Stávit illum.\n\n. FR. iij. Sint lumbi vestri præ-\n\ncincti, et lucérnæ ardéntes in\nmánibus vestris, * Et vos similes homínibus exspectántibus dóminum suum Quando\nrevertátur a nuptiis. Y. Vigiláte ergo, quia nescitis qua\n; hora Dóminus vester venturus\nsit — Et vos símiles. Glória.\nQuando.\n\n* Tcampore vero Paschali dicantur tria Responsoria de\nCommuni unius Confessoris\n' ejusdem Temporis. '\n\n'Te Deum. dicatur, nisi infra\nSeptuagesimam.\n\nAnte Laudes Y. Ora pro nobis beáte Vincénti. Ey. Ut digni efficiámur promissiónibus\nChristi.",
+ "chars": 2533,
+ "word_count": 425,
+ "mean_conf": 88.94,
+ "weak_pct": 8.0,
+ "weak_words": [
+  [
+   50.9,
+   "iml"
+  ],
+  [
+   67.3,
+   "S."
+  ],
+  [
+   0.0,
+   "Y."
+  ],
+  [
+   0.0,
+   "Ora"
+  ],
+  [
+   0.0,
+   "KE."
+  ],
+  [
+   9.0,
+   "itinere."
+  ],
+  [
+   59.6,
+   "ve-"
+  ],
+  [
+   37.5,
+   "mereámur"
+  ],
+  [
+   45.6,
+   "1"
+  ],
+  [
+   47.2,
+   "ccelis"
+  ],
+  [
+   55.5,
+   "Afia."
+  ],
+  [
+   68.2,
+   "7T"
+  ],
+  [
+   51.8,
+   "T"
+  ],
+  [
+   2.8,
+   "FRAED."
+  ],
+  [
+   34.1,
+   ".dicatur"
+  ],
+  [
+   62.3,
+   "Justum"
+  ],
+  [
+   46.8,
+   "Rr."
+  ],
+  [
+   16.1,
+   "reynum"
+  ],
+  [
+   6.4,
+   "Tempore;"
+  ],
+  [
+   49.9,
+   "quae"
+  ],
+  [
+   68.2,
+   "signantur"
+  ],
+  [
+   52.7,
+   "vítize"
+  ],
+  [
+   3.4,
+   "justitia"
+  ],
+  [
+   69.3,
+   "E."
+  ],
+  [
+   5.1,
+   ".Stávit"
+  ],
+  [
+   33.9,
+   "."
+  ],
+  [
+   50.1,
+   "."
+  ],
+  [
+   41.8,
+   "FR."
+  ],
+  [
+   47.0,
+   "prze-"
+  ],
+  [
+   37.9,
+   "cincti,"
+  ],
+  [
+   50.6,
+   "nescitis"
+  ],
+  [
+   46.6,
+   "Tcampore"
+  ],
+  [
+   65.7,
+   "'"
+  ],
+  [
+   56.9,
+   "Y."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

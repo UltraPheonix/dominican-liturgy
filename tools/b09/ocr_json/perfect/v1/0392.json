@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 392,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "306 INFRA HEDPD. DOM. I.\n\nFERIA QUARTA.\nAD MATUTINUM.\n\nInvitatorium, Psalmi, Anti\nphonz, et Y. ut in Psalterio,\npag. 73.\n\nDe Epístola prima ad\nCorinthios.\n\nLectio j. Cap. t1.\n\nMITATORES mei estóte, sicut\n\net ego Christi. Laudo autem vos fratres quod per ómnia\nmei mémores estis : et sicut\ntrádidi vobis, praecépta mea\ntenétis. Volo autem vos scire\nquod omnis viri caput, Chri-\n\nstus est : caput autem mulícris, vir : caput vero Christi,\nDeus. Omnis vir orans, aut\nprophétans veláto cápite, deturpat caput suum. Omnis autem mulier orans, aut prophétans non veláto cápite, detur\npat caput suum : unum enim\nest ac si decalvétur.\nB. j. Ne perdíderis me, Dómine, cum iniquitátibus meis :\n* Neque in finem irátus resérves mala mea. Y. Miserére mei\nDeus, miserére mei : quóniam\nin te confidit ánima mea. —\nNeque. '\nLectio ij.\nAM Si non velátur mulier,\ntondeátur. Si vero turpe\nest mulíeri tondéri, aut decalvári, velet caput suum. Vir\nquidem non debet veláre caput suum : quóniam imágo et\nglória Dei est, mulier autem\nglória viri est. Non enim vir\n*x muliere est, sed mulier ex\nviro. Etenim non est creátus\nvir propter mulierem, sed muulier propter virum. Ideo debet!\nmulier potestátem habére su-\npra caput propter Angelos.\n. POST OCT. M —\n\nHN. ij Parátum cor\n\n! Deus, parátum cor m\n\n* Cantábo, et psalmum dicag,\n\n.| Dómino. Y. Exsurge £lória\n\n,, mea, exsurge psaltérium et ci.\n\nthara : exsurgam diluculo, ...\nCantábo.\n\nmeum\neum .\n\nLectio iij.\nL'a EN neque vir sine\nmuliere : neque mulier\nsine viro in Dómino. Nan\nsicut mulier de viro, ita et vir\nPer mulierem : ómnia autem\n(*x Deo. Vos ipsi judicáte :\ndecet mulierem non velátam\n,Oráre Deum? Nec ipsa natura\n' docet vos, quod vir quidem si\ncomam nutriat, ignomínia est\nilli : mulier vero si comam nàitriat, glória est illi : quóniam\ncapilli pro velámineei dati sunt,\nE. iij. Adjutor meus tibi psal.\nlam, quia Deus suscéptor meus\nes : * Deus meus misericórdia\nmea. Y. Eripe me de inimicis\nmeis Deus meus : et ab insurgéntibus in me líbera me. —\nDeus. Glória. Deus.\n\nAD LAUDES.\nPsalmi et Antiphonæ ut in\nPsalterio, pag. 81.\nAD VESPERAS.\n\nPsalmi et Antiphonæ ut in\nPsalterio, pag. 134.\n\nFERIA QUINTA.\nAD MATUTINUM.\n\nInvitatorium, Psalmi, Antiphonæ et Y. ut in Psalterio,\npag. 85. ;\n\nDe Epístola prima ad\nCorinthios.\nLectio j. Cap. 12.\nE spirituálibus autem, nolo\nvos ignoráre fratres. Scitis\nquóniam cum gentes essétis,",
+ "chars": 2360,
+ "word_count": 432,
+ "mean_conf": 89.03,
+ "weak_pct": 7.18,
+ "weak_words": [
+  [
+   3.8,
+   "HEDPD."
+  ],
+  [
+   60.2,
+   "MATUTINUM."
+  ],
+  [
+   41.3,
+   "Anti"
+  ],
+  [
+   69.9,
+   "Y."
+  ],
+  [
+   41.4,
+   "praecépta"
+  ],
+  [
+   18.4,
+   "detur"
+  ],
+  [
+   49.5,
+   "B."
+  ],
+  [
+   45.8,
+   "confidit"
+  ],
+  [
+   0.0,
+   "'"
+  ],
+  [
+   59.6,
+   "mulier,"
+  ],
+  [
+   48.7,
+   "mülier"
+  ],
+  [
+   41.0,
+   "debet!"
+  ],
+  [
+   13.6,
+   "M"
+  ],
+  [
+   48.6,
+   "—"
+  ],
+  [
+   29.4,
+   "HN."
+  ],
+  [
+   4.5,
+   "dicag,"
+  ],
+  [
+   48.2,
+   ",,"
+  ],
+  [
+   66.3,
+   "..."
+  ],
+  [
+   0.0,
+   "L'a"
+  ],
+  [
+   0.0,
+   "sine"
+  ],
+  [
+   0.0,
+   "Dómino."
+  ],
+  [
+   40.5,
+   "sicut"
+  ],
+  [
+   69.1,
+   "|Per"
+  ],
+  [
+   0.0,
+   "(€x"
+  ],
+  [
+   19.1,
+   "nài-"
+  ],
+  [
+   28.6,
+   "E."
+  ],
+  [
+   55.3,
+   "iij."
+  ],
+  [
+   54.4,
+   "insur-"
+  ],
+  [
+   9.0,
+   ";"
+  ],
+  [
+   28.9,
+   "spirituálibus"
+  ],
+  [
+   20.2,
+   "gentes"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

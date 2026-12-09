@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 398,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "312 INFRA HEBD. DOM. 1l.\n\nErat enim lege praecéptum, ut\nqui mundáti fuerant a lepra,\nofférrent munera sacerdótibus.\nDeinde, ut mundátum vidéntes\nleprósum, aut créderent Salvatóri, aut non créderent : si\ncréderent, salvaréntur : si non\ncréderent, inexcusábiles forent. Et simul, ne (quod in eo\nsæpíssime criminabántur) legem viderétur infríngerc.\n\nAd Benedictus Ana. Cum\nautem descendisset Jesus de\nmonte, ecce leprósus véniens\nadorábat eum dicens : Dómine, si vis, potes me mundáre.\nEt exténdens manum, tétigit\neum dicens : Volo. Mundáre.\n\nOratio.\n\nOmnipotens X sempitérne.\n\nDeus, infirmitátem  nostram propitius réspice; atque\nad protegéndum nos déxteram tuæ majestátis exténde.\nPer.\nAd Magnificat Ana. Dómine,\nSi vis, potes me mundáre. Et\nait Jesus : Volo. Mundáre.\n\nFERIA SECUNDA.\n\nDe Epístola prima ad\nCorinthios.\nLectio j. Cap. 16.\n\nD: colléctis autem, quæ\n\nfiunt in sanctos, sicut ordinávi ecclésiis Galátiæ, ita et\nvos fácite. Per unam sábbati\nunusquísque vestrum apud se\nsepónat, recóndens quod ei\nbene placuerit : ut non, cum\nvénero, tunc colléctæ fiant.\nCum autem praesens fuero :\nquos probavéritis per epístolas, hos mittam perférre grátam vestram in Jerusalem.\n. POST OCT. EPIPHANILXx,\n\n. . \"—- nu— —— n\nQuod si dignum fuerit q et\nego eam, mecum ibunt.\nLectio ij.\nENIAM autem ad VOS, Cum\nMacedóniam pertransíero.\nnam Macedóniam pertransibo\nApud vos autem fórsitan m.\nnébo, vel étiam hiemábo : ut\nvos me deducátis quocumque\niero. Nolo enim vos modo in\ntránsitu vidére, spero enim me\naliquántulum témporis manére\napud vos, si Dóminus permíse.\nrit. Permanébo autem Ephesi\nusque ad Pentecósten. Ostium\nenim mihi apértum est ma.\ngnum, et évidens : et adver.\nsárii multi.\nLectio iij.\n\n1 autem vénerit Timótheus,\nS vidéte ut sine timóre sit\napud vos : opus enim Dómini\noperátur, sicut et ego. Ne quis\nergo illum spernat : deducite ,\nautem illum in pace, ut véniat\nad me : exspécto enim illum\ncum frátribus. De Apóllo autem fratre vobis notum fácio,\nquóniam multum rogávi eum\nut veníret ad vos cum frátribus: et utique non fuit veli\ntas ut nunc veniret : véniet autem, cum ei vácuum fuerit.\n\n—\n\nFERIA TERTIA.\n\nIncipit Epístola secunda beáti\nPauli Apóstoli ad Corínthios.\nLectio j. Cap. 1.\nP AULUS Apóstolus Jesu Christi per voluntátem Dei, et\nTimótheus frater, ecclésiæ Dei,\nquæ est Corínthi cum ómnibus\nsanctis, qui sunt in univérsa\nAcháia. Grátia vobis, et pax\na Deo Patre nostro, et Dómt-\n\ne",
+ "chars": 2398,
+ "word_count": 406,
+ "mean_conf": 89.12,
+ "weak_pct": 7.39,
+ "weak_words": [
+  [
+   61.6,
+   "1l."
+  ],
+  [
+   23.6,
+   "Deinde,"
+  ],
+  [
+   57.3,
+   "seepíssime"
+  ],
+  [
+   35.5,
+   "X"
+  ],
+  [
+   23.0,
+   "sempitérne."
+  ],
+  [
+   66.0,
+   "infirmitátem"
+  ],
+  [
+   0.0,
+   "tuze"
+  ],
+  [
+   68.8,
+   "D:"
+  ],
+  [
+   0.0,
+   "praesens"
+  ],
+  [
+   69.0,
+   "füero"
+  ],
+  [
+   0.0,
+   "EPIPHANILXx,"
+  ],
+  [
+   69.9,
+   "."
+  ],
+  [
+   8.8,
+   "\"—-"
+  ],
+  [
+   0.0,
+   "nu—"
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   0.0,
+   "n"
+  ],
+  [
+   52.9,
+   "q"
+  ],
+  [
+   38.6,
+   "pertransíero."
+  ],
+  [
+   45.2,
+   "m."
+  ],
+  [
+   57.4,
+   ":"
+  ],
+  [
+   57.4,
+   "ut"
+  ],
+  [
+   48.3,
+   "permíse."
+  ],
+  [
+   19.4,
+   "Dómini"
+  ],
+  [
+   67.2,
+   "quis"
+  ],
+  [
+   51.3,
+   "veli"
+  ],
+  [
+   51.3,
+   "|"
+  ],
+  [
+   65.5,
+   "au-"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   51.9,
+   "quz"
+  ],
+  [
+   9.3,
+   "e"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

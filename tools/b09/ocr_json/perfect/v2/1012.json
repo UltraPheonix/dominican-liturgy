@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 1012,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "930 DIE L NOV. IN FESTIVIT:\n\nIn Dómino laudabitur ánima\nmea :* áudiant mansuéti, et\nlaeténtur.\n\nMagnificáte Dóminum  mecum : * et exaltémus nomen\nejus in idipsum.\n\nExquisivi Dóminum, et exaudivit me : * et ex ómnibus\ntribulatiónibus meis eripuit\nme.\n\nAccédite ad eum, et illuminámini : * et fácies vestræ non\nconfundéntur.\n\nIste pauper clamávit, et Dóminus exaudivit eum : * et de\nómnibus tribulatiónibus ejus\nsalvávit eum.\n\nImmittet Angelus Dómini in\ncircuitu timéntium eum : * et\neripiet eos.\n\nGustáte, et vidéte quóniam\nsuávis est Dóminus : * beátus\nvir, qui sperat in eo.\n\nTiméte Dóminum omnes sancti ejus : * quóniam non est\ninópia timéntibus eum,\nDivites eguérunt et esurié-\n\nrunt :* inquiréntes autem Dóminum non minuéntur omni\nbono.\n\nVenite filii, audite me : *\ntimórem Dómini docébo vos.\n\nQuis est homo qui vult. vitam : * diligit dies vidére bonos?\n\nPróhibe linguam tuam a malo : * et lábia tua ne loquántur dolum,\n\nDivérte a malo, et fac bonum : * inquíre pacem, et perséquere cam.\n\nOculi Dómini super justos : *\net aures ejus in preces eórum.\n\nVultus autem Dómini super.\nfaciéntes mala : * ut perdat de\nterra memóriam eórum.\nClamavérunt justi, et Dóminus exaudívit eos : * et ex\n——M— *\nATE OMNIUM SANCTORUM.\n\nómnibus tribulatiónibus eórum\nliberávit eos,\n\nJuxta est Dóminus iis, qui\ntribuláto sunt corde ; * et hi.\nmiles spíritu salvábit,\n\nMultæ— tribulatiónes justérum : * et de ómnibus his libe.\nrábit eos Dóminus,\n\nCustódit Dóminus ómnia ossa\neórum : * unum ex his non\nconterétur.\n\nMors peccatórum péssima : *\net qui odérunt justum delinquent.\n\nRédimet Dóminus animas\nservórum suórum : * et non\ndelinquent omnes qui sperant\nIn eo.\n\nAua,. Estóte fortes in bello,\net pugnáte cum antíquo serpénte : et accipiétis regnum\ncetérnum, alleluia.\n\nPsalmus 45.\n\nDeus noster refugium, et\nD virtus : * adjutor in tribulatiónibus, quæ invenérunt nós\nnimis.\n\nProptérea non  timébimus\ndum turbábitur terra : * et\ntransferéntur montes in cor\nmaris.\n\nSonuérunt, et turbátæ sunt\naquæ eórum : * conturbáti\nsunt montes in  fortitudine\nejus. '\n\nFluáminis ímpetus ketificat\ncivitátem Dei : * sanctificavit\ntabernáculum suum —Altíssimus.\n\nDeus in médio ejus, non commovébitur : * adjuvábit eam\nDeus mane diluculo.\nConturbátæ sunt gentes, et\ninclináta sunt regna : * dedit\nvocem suam, mota est terra.\n\nDóminus  virtutum — nobíscum : * suscéptor noster Deus\nJacob.\n\nM À— Mt\"",
+ "chars": 2362,
+ "word_count": 416,
+ "mean_conf": 88.66,
+ "weak_pct": 7.69,
+ "weak_words": [
+  [
+   31.2,
+   "FESTIVIT:"
+  ],
+  [
+   59.4,
+   ":*"
+  ],
+  [
+   44.5,
+   "laeténtur."
+  ],
+  [
+   61.6,
+   " me-"
+  ],
+  [
+   69.7,
+   "meis"
+  ],
+  [
+   29.5,
+   "eripiet"
+  ],
+  [
+   45.6,
+   "suávis"
+  ],
+  [
+   66.1,
+   ":"
+  ],
+  [
+   50.3,
+   "inópia"
+  ],
+  [
+   51.5,
+   "autem"
+  ],
+  [
+   27.4,
+   "€"
+  ],
+  [
+   67.5,
+   "eórum"
+  ],
+  [
+   62.3,
+   ";"
+  ],
+  [
+   62.3,
+   "*"
+  ],
+  [
+   68.5,
+   "salvábit,"
+  ],
+  [
+   55.1,
+   "Multze—"
+  ],
+  [
+   57.5,
+   "libe."
+  ],
+  [
+   13.6,
+   "animas"
+  ],
+  [
+   58.3,
+   "Aüa,."
+  ],
+  [
+   31.7,
+   "cetérnum,"
+  ],
+  [
+   42.4,
+   "adjütor"
+  ],
+  [
+   41.4,
+   "turbátze"
+  ],
+  [
+   65.9,
+   "in"
+  ],
+  [
+   33.2,
+   " fortitüdine"
+  ],
+  [
+   40.4,
+   "Flüáminis"
+  ],
+  [
+   6.3,
+   "ketificat"
+  ],
+  [
+   67.6,
+   "sanctificavit"
+  ],
+  [
+   29.6,
+   " virtütum"
+  ],
+  [
+   30.8,
+   "—"
+  ],
+  [
+   64.4,
+   "M"
+  ],
+  [
+   0.0,
+   "À—"
+  ],
+  [
+   0.0,
+   "Mt\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.43
+}

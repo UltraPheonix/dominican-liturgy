@@ -1,0 +1,172 @@
+{
+ "volume": 2,
+ "pdf_page": 680,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "598 DIE XI, JULIL E.\n\nIN HII. NOCTURNO.\nLéctio sancti Evangelii\nsecundum Matthaeum.\n\nLectio vij. Cap. 5.\nIb illo témpore : Dixit Jesus\ndiscipulis suis : Audistis quia\ndictum est : Diliges próximum\ntuum, et ódio habébisinimicum\ntuum. Et réliqua.\n\nHomilía sancti Hierónymi\n\nPresbyteri.\n(Lib. i. Comm. in Matth. c. 5.)\nGO autem dico vobis : DiliI gite inimicos vestros : benéfácite iis, qui odérunt vos.\nMulti præcépta Dei imbecillitáte sua, non sanctórum viribus æstimántes, putant esse\numpossibilia, quæ praecépta\nsunt, et dicunt sufficere virtutibus, non odísse inimicos :\ncéterum dilígere plus przecipi\nquam humána natura patiátur.\nSciéndum est ergo Christum\nnon impossibilia praecipere,\nsed perfécta. Quæ fecit David\nin Saul, et in Absalom : Stéphanus quoque Martyr pro inimicis lapidántibus deprecátus\nest : et Paulus anáthema cupit\nesse pro persecutóribus suis.\nHæc autem Jesus et dócuit, et\nfecit, dicens : Pater ignósce\nillis : quod enim fáciunt, nésciunt.\n\nLectio viij.\n\nI réliquis opéribus bonis in-\n\ntérdum potest áliquis qualemcumque excusatiónem przténdere : ad habéndam vero\ndilectiónem nullus se poterit\nexcusáre, Potest mihi áliquis\ndícere, Non possum jejunáre :\nnumquid potest dicere, Non\npossum amáre? Potest áliquis\ndicere, Virginitátem non possum serváre, non possum res\n— M\nJACOBI A VORAGINF.\n\ntotas véndere et paupéribus\nerogáre ;: numquid potest dj.\ncere, Non possum diligere ini.\nmícos?\nLectio ix.\n\nON enim ibi aut pe\n\nlabórant curréndo, es\naudiéndo, aut manus operándo\nlaxántur, ut nos per ipsam\nexcusatiónem  liberáre coné.\nmur. Non nobis dícitur, Ite\nad Oriéntem, et quærite caritátem : navigáte ad Occidén.\ntem, et inveniétis dilectiónem,\nIntus in nostro corde est, ubi\nredire jubémur, dicénte Prophéta, Rediíte prævaricatóres\nad cor. Non enim in longínquis regiónibus invenitur quod\na nobis pétitur.\n\nDIE XIIL JULH.\n\nB. JACOBI A VORAGINE\nEPISC. ET CONF. ORD, PR/ED.\nDUPLEX. Oratio.\nD EUS, qui beátum Jacóbum,\n\nConfessórem atque Pontificem, exímium veritátis præcónem et pacis conciliatórem\neffecisti : ejus nobis interces-.\nsióne concéde ut pacem et veritátem diligámus, et ad te, in\nquo pax summa est ét pura\nvéritas, perveniámus. Per.\n\nIN I. NOCTURNO.\nLectiones Fidélis .sermo. de\nCommuni unius Confessoris\nl'ontificis, pag. 70*.\n\nIN II. NOCTURNO.\n\nLectio iv.\n\nACOBUS a natáli solo, quod\nI est óppidum dioaecésis Savo-\nnénsis, a Vorágine dictus,\nineunte adolescéntia Génue",
+ "chars": 2401,
+ "word_count": 386,
+ "mean_conf": 87.98,
+ "weak_pct": 10.1,
+ "weak_words": [
+  [
+   0.0,
+   "XI,"
+  ],
+  [
+   10.6,
+   "Evangelii"
+  ],
+  [
+   68.6,
+   "Ib"
+  ],
+  [
+   39.6,
+   "Audistis"
+  ],
+  [
+   38.4,
+   "i."
+  ],
+  [
+   69.7,
+   "5.)"
+  ],
+  [
+   37.9,
+   "GO"
+  ],
+  [
+   32.1,
+   "gite"
+  ],
+  [
+   48.0,
+   "néfácite"
+  ],
+  [
+   61.6,
+   "przecépta"
+  ],
+  [
+   35.6,
+   "zestimántes,"
+  ],
+  [
+   62.1,
+   "umpossibilia,"
+  ],
+  [
+   60.3,
+   "quae"
+  ],
+  [
+   0.0,
+   "sufficere"
+  ],
+  [
+   64.0,
+   "odísse"
+  ],
+  [
+   35.0,
+   "inimicos"
+  ],
+  [
+   18.3,
+   "praecipere,"
+  ],
+  [
+   63.2,
+   "Sté-"
+  ],
+  [
+   57.6,
+   "prz-"
+  ],
+  [
+   60.5,
+   "dicere,"
+  ],
+  [
+   22.1,
+   "—"
+  ],
+  [
+   22.1,
+   "M"
+  ],
+  [
+   53.6,
+   "paupéribus"
+  ],
+  [
+   41.7,
+   ";:"
+  ],
+  [
+   63.1,
+   "es"
+  ],
+  [
+   55.8,
+   " liberáre"
+  ],
+  [
+   53.1,
+   "coné."
+  ],
+  [
+   68.9,
+   "Ite"
+  ],
+  [
+   61.4,
+   "quzerite"
+  ],
+  [
+   53.2,
+   "Rediíte"
+  ],
+  [
+   53.5,
+   "przvaricatóres"
+  ],
+  [
+   57.2,
+   "invenitur"
+  ],
+  [
+   51.9,
+   "JULH."
+  ],
+  [
+   55.1,
+   "PR/ED."
+  ],
+  [
+   48.0,
+   "interces-."
+  ],
+  [
+   14.9,
+   "l'ontificis,"
+  ],
+  [
+   56.3,
+   "|"
+  ],
+  [
+   0.0,
+   "dioaecésis"
+  ],
+  [
+   65.6,
+   "|nénsis,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

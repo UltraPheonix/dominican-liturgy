@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1346,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "40* COMMUNE UNIUS M\n\nServite Dómino in timóre : *\net exsultáte ei cum tremóre.\n\nApprehéndite disciplinam nequàndo irascátur Dóminus, *\net pereátis de via justa.\n\nCum exárserit in brevi ira\nejus, * beáti omnes, qui confídunt in eo.\n\nAna, Praedicans praecéptum\nDómini, constitutus est in\nmonte sancto ejus.\n\nPsalmus 3.\n\nDomine quid multiplicati\nD sunt qui tribulant me? *\nmulti insurgunt advérsum me.\n\nMulti dicunt ánimae meæ : *\nNon est salus ipsi in Deo ejus.\n\nTu autem Dómine suscéptor\nmeus es, * glória mea, et exáltans caput meum.\n\nVoce mea ad Dóminum clamávi : * et exaudívit me de\nmonte sancto suo.\n\nEgo dormívi, et soporátus\nsum : * et exsurréxi, quia Dóminus suscépit me.\n\nNon timébo millia pópuli circumdántis me:*exsurge Dómine, salvum me fac Deus meus.\n\nQuóniam tu percussísti omnes adversántes mihi sine causa : * dentes peccatórum contrivísti.\n\nDómini est salus : * et super\npópulum tuum benedictio tua.\n\nAna. Voce mea ad Dóminum\nclamávi : et exaudívit me de\nmonte sancto suo.\n\nY. Glória et honóre coronásti\neum Dómine. HE. Et constituísti eum super ópera mánuum tuárum.\n\nDe Actibus Apostolórum.\n\nLectio j. Cap. 20.\n\nMiLErO Paulus mittens\n\nEphesum, vocávit majóres natu ecclésiae, Qui cum\n\n—\n\nIARTYRIS PONTIFICIS.\n\nvenissent ad eum, et simul\nessent, dixit eis : Vos scitis a\nprima die, qua ingréssus sum\nin Asiam, quáliter vobíscum\nper omne tempus fuerim, sér.\nviens Dómino cum omni hu.\nmilitáte, et lácrimis, et tenta.\ntiónibus, quæ mihi accidérunt\nex insídiis Judaeórum : quo.\nmodo nihil subtráxerim uti.\nlium, quo minus annuntiárem\nvobis, et docérem vos publice,\net per domos, testíficans Ju.\ndaeis,atque Gentilibus in Deum\npæniténtiam, et fidem in Dó-\n\nminum nostrum Jesum Christum.\n\nR. j. Iste Sanctus pro lege\nDei sui certávit usque ad mortem, et a verbis impiórum non\ntímuit : * Fundátus enim erat\nsupra firmam petram. Y. Munímine régio septus, nullátenus est ab adversáriis superátus. — Fundátus enim.\n\nLectio ij.\nE nunc ecce alligátus ego\nspíritu, vado in Jerusalem,\nquie in ea ventura sint mihi,\nignórans : nisi quod Spíritus\nsanctus per omnes civitates\nmihi protestátur, dicens : quóniam víncula, et tribulatiónes\nJerosólymis me manent. Sed\nnihil horum véreor : nec fácio\nánimam meam pretiosiórem\nquam me, dummodo consummem cursum meum, et mintstérium verbi, quod accépi a\nDómino Jesu, testificári Evan-\n\ngélium grátiæ Dei.\n\nE. ij. Posuisti Dómine super\ncaput ejus corónam de lápide\npretióso : vitam pétiit a te, et\ntribuisti ei * In saeculum s&-\nculi. Y. Magna est glória ejus\nin salutári tuo : glóriam et ma-",
+ "chars": 2533,
+ "word_count": 440,
+ "mean_conf": 90.96,
+ "weak_pct": 5.68,
+ "weak_words": [
+  [
+   68.2,
+   "quàndo"
+  ],
+  [
+   36.0,
+   "exárserit"
+  ],
+  [
+   50.4,
+   "Ana,"
+  ],
+  [
+   43.8,
+   "Praedicans"
+  ],
+  [
+   31.1,
+   "praecéptum"
+  ],
+  [
+   35.8,
+   "multiplicati"
+  ],
+  [
+   66.2,
+   "percussísti"
+  ],
+  [
+   65.9,
+   "adversántes"
+  ],
+  [
+   65.5,
+   "benedictio"
+  ],
+  [
+   46.7,
+   "MiLErO"
+  ],
+  [
+   65.9,
+   "ecclésiae,"
+  ],
+  [
+   36.7,
+   "———"
+  ],
+  [
+   56.8,
+   "Judaeórum"
+  ],
+  [
+   56.2,
+   "uti."
+  ],
+  [
+   47.1,
+   "peeniténtiam,"
+  ],
+  [
+   69.5,
+   "R."
+  ],
+  [
+   47.4,
+   "E"
+  ],
+  [
+   48.4,
+   "Jerüsalem,"
+  ],
+  [
+   69.1,
+   "quie"
+  ],
+  [
+   0.0,
+   "civitates"
+  ],
+  [
+   51.5,
+   "meam"
+  ],
+  [
+   58.6,
+   "mint-"
+  ],
+  [
+   16.1,
+   "tribuisti"
+  ],
+  [
+   59.1,
+   "saeculum"
+  ],
+  [
+   33.0,
+   "s&-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

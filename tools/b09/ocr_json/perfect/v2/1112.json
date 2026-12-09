@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 1112,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "\nAPPE\nPRO FRATRIBUS RO:\n\nDIE XXV. JUNIL.\nIN FESTO 5. GALLICANI\nMARTYRIS.\n\nDUPLEX. Oratio.\nDs qui beátum Gallicá-\n\nnum Mártyrem ad tui cognitiónem mirabiliter perduxisti, et per eum novo Ecclesiam\ntuam caritátis exémplo illustráre dignátus es : concéde\npropitius ut ejusdem précibus\net imitatióne, promíssa misericórdibus praemia consequámur, Per.\n\nIN I. NOCTURNO.\n\nLectiones de Scriptura currente (vel de Apostolo, si\nDominica fuerit.)\n\nIN II. NOCTURNO.\nLectio iv.\n\nALLICANUS, vir consulàris\n\net triumpháli honóre claríssimus, sua virtute et militári\nglória Constantini Augusti\nsibi grátiam conciliávit. Magis\nautem quæ Dei sunt quærens,\nà sanctis Joánne et Paulo caelésti Juce perfusus et Evangélii\ndoctrína eruditus, Jesu Christi\nfidem ore simul atque ópere\nprofitéri ccepit. Nam cum sancto Hilaríno ad Ostia Tiberína\nsecédens, peregrinórum atque\ninfrmórum curæ et servituti\nse totum addixit. Cujus rei\nfama toto orbe divulgáta,\nmulti undique illuc confluéntes\nvidébant Virum ex patrítio et\ncónsule lavántem páuperum\niNDIX\nMJE COMMORANTIBUS.\n\npedes, ponéntem mensam,\naquam mánibus effundéntem,\nlanguéntibus sollicite ministrántem; dénique tamquam\nChristo ipsi, mínimis ejus, scílicet. mendicis et peregrinis\nofficia étiam humillima exhi-\n\n.| béntem.\n\nLectio v.\n\nIs misericórdiæ opéribus,\nquæ frátribus exhíbuit,\n,;, Patris celéstis misericórdiam\nproméritus est, et passióne\n. Christo Filio Dei consociári.\n\nCum enim impérium impius\napóstata — Juliánus — adéptus\nesset, Gallicánus ex illa mise-\nricórdize sede et páuperum ac\nperegrinórum hospitio pulsus,\nAlexandríam perréxit : ubi\neum Rauciánus judex sacrificáre daemóniis, idest ethnicórum diis, imperávit, Verum\nChristi Miles, judicis minas\ncontémnens, nec curans illéce-\nbras, nullum honórem idólis\ngéntium, tamquam  mórtuis\nsimulácris, sed Deo vivo tribuéndum docens, torméntis et\nmorti se parátum exhibuit. Itaque gládio percussus, vitam\npáuperum servítio nóbilem\nglorióso martyrio consumma-\nvit.\nEx Oratióne sancti Gregórii\nNysséni.\n(App. Gretseri, sive tomo iij.\n\nOperum S. Gregorii.)\n\nLectio vj.\nT2RANGE  esuriénti panem\ntuum, et egénos sine tecto\ninduc in domum tuam, Mul-\n\n— Part!",
+ "chars": 2142,
+ "word_count": 321,
+ "mean_conf": 88.44,
+ "weak_pct": 9.03,
+ "weak_words": [
+  [
+   61.6,
+   "JUNIL."
+  ],
+  [
+   68.1,
+   "5."
+  ],
+  [
+   67.9,
+   "Oratio."
+  ],
+  [
+   44.9,
+   "Ds"
+  ],
+  [
+   0.0,
+   "Ecclesiam"
+  ],
+  [
+   33.0,
+   "consulàris"
+  ],
+  [
+   64.5,
+   "Augüsti"
+  ],
+  [
+   59.0,
+   "quzerens,"
+  ],
+  [
+   63.5,
+   "ündique"
+  ],
+  [
+   38.1,
+   "iNDIX"
+  ],
+  [
+   68.1,
+   "MJE"
+  ],
+  [
+   69.5,
+   "mini-"
+  ],
+  [
+   67.5,
+   "scí-"
+  ],
+  [
+   57.3,
+   "licet."
+  ],
+  [
+   63.6,
+   "mendicis"
+  ],
+  [
+   53.9,
+   "humillima"
+  ],
+  [
+   68.7,
+   ".|"
+  ],
+  [
+   29.6,
+   "misericórdize"
+  ],
+  [
+   39.8,
+   ",;,"
+  ],
+  [
+   34.5,
+   "celéstis"
+  ],
+  [
+   63.6,
+   "peregrinórum"
+  ],
+  [
+   69.7,
+   " mórtuis"
+  ],
+  [
+   65.3,
+   "|simulácris,"
+  ],
+  [
+   63.1,
+   "percussus,"
+  ],
+  [
+   49.8,
+   "consumma-"
+  ],
+  [
+   50.6,
+   "|T2RANGE"
+  ],
+  [
+   30.6,
+   " esuriénti"
+  ],
+  [
+   61.8,
+   "—"
+  ],
+  [
+   39.2,
+   "Part!"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

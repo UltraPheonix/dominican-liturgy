@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 356,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "270 IN INVENTIONE D. N. J.\n\nDOMINICA\nINFRA OCTAVAM EPIPHANIæ.\n\nIN INVENTIONE\nD. N. JESU CHRISTI\nIN MEDIO DOCTORUM.\n\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Ibant\nParéntes Jesu per omnes annos\nin Jerusalem, in die solémni\nPaschae. Psalmus Laudáte pueri. cum ceteris., pag. 145.\n\nCapitulum. Isa. 55.\nOmnes sitiéntes venite ad\naquas : et qui non habétis\n\nargéntum, properáte, émite,\net comédite : veníte, émite\nabsque argénto, et absque ulla\ncommutatióne vinum et lac.\n\nly. Descéndit Jesus cum Pa--\nréntibus, et venit Názareth :\net erat subditus illis. Et Mater\nejus conservábat ómnia verba\nhec in corde suo. *Et Jesus\nproficiébat sapiéntia, et ætáte, et grátia apud Deum et\nhómines. Y. Honóra patrem\ntuum et matrem tuam : sic\npracéperat Dóminus Deus in\nLege Móysi, et ita in Filio suo\nexémplum nobis præbuit.— Et\nJesus. Glória. Et Jesus.\n\nHymnus.\n\nESU magister córdium,\nServos replens dulcédine,\n\nui te labórant quærere,\nEt inveníre géstiunt :\n\nMEMENTO summi gáudii,\nQuo recreásti péctora\nCastze Paréntis Virginis\nEt ejus almi Cónjugis,\n\nNON lingua nostra dícere,\nNec mens valet pernóscere\nQuanto dolórc sáucii\nNatum requírunt unicum.\nC. IN MEDIO DOCTORUN.\n\nAMISSUS in templo puer\nAuges Paréntum gáudia,\nInvéntus in templo sedens\nIntérque doctóres docens.\n\nIN hoc vagántes sæculo\nSi cæcus error tráxerit,\n\nFac rite nos te quærere\n\nEt te repérto pérfrui.\n\nJESv tibi sit glória,\n\n.| Qui te revélas ánxiis,\nCum Patre et almo Spíritu,\nIn sempitérna sæcula. Amen,\n\n* Hæc Stropha Jesu tibi. dici.\ntur in fineomnium Hymnorum,\n\nY. Ecce testem pópulis dedi\neum. E. Ducem ac præceptó.\nrem géntibus.\n\nAd Magnificat Ana.Remánsit\npuer Jesus in Jerusalem, et non\ncognovérunt Paréntes ejus, existimántes illum esse in comitátu : et requirébant eum inter\ncognátos et notos. Oratio.\nDs qui humilem Filii tui\n\npueritiam cælésti clarére\nsapiéntia voluísti; praesta ut\nspiritu prudéntiæ repléti sincéra tibi humilitáte placeámus.\nPer eumdem.\n\nDeinde fiat Memoria de\nOctava Epiphaniæ :\nAna. Vidéntes stellam Magi\ngavisi sunt gáudio magno : et\nintrántes domum obtulérunt\nDómino aurum, thus et myr-\n\nrham.\n\nY. Reges Tharsis et insule\nmunera ófferent. R. Reges\nArabum et Saba dona adducent. Oratio.\nIUS qui hodiérna die Uni-\n\ngénitum tuum Géntibus\nstella duce revelásti : concéde\npropitius ut qui jam te ex fide\ncognóvimus, usque ad conten\nplándam spéciem tuæ celsitudinisperducámur. Pereumdem.\n\n—",
+ "chars": 2382,
+ "word_count": 385,
+ "mean_conf": 89.78,
+ "weak_pct": 6.75,
+ "weak_words": [
+  [
+   53.1,
+   "INVENTIONE"
+  ],
+  [
+   57.2,
+   "Paschae."
+  ],
+  [
+   68.9,
+   "püe-"
+  ],
+  [
+   63.9,
+   "Isa."
+  ],
+  [
+   52.8,
+   "venite"
+  ],
+  [
+   55.0,
+   "ly."
+  ],
+  [
+   33.3,
+   "Pa--"
+  ],
+  [
+   47.6,
+   "pracéperat"
+  ],
+  [
+   45.9,
+   "Filio"
+  ],
+  [
+   41.9,
+   "|"
+  ],
+  [
+   43.1,
+   "gáudii,"
+  ],
+  [
+   24.6,
+   "Virginis"
+  ],
+  [
+   55.5,
+   "dolórc"
+  ],
+  [
+   46.1,
+   ".|"
+  ],
+  [
+   30.8,
+   "|"
+  ],
+  [
+   17.5,
+   "|"
+  ],
+  [
+   17.5,
+   "In"
+  ],
+  [
+   56.1,
+   "E."
+  ],
+  [
+   41.3,
+   "Ds"
+  ],
+  [
+   53.2,
+   "praesta"
+  ],
+  [
+   65.6,
+   "Epiphanize"
+  ],
+  [
+   65.6,
+   ":"
+  ],
+  [
+   67.8,
+   "Oratio."
+  ],
+  [
+   63.6,
+   "IUS"
+  ],
+  [
+   31.3,
+   "conten"
+  ],
+  [
+   56.1,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

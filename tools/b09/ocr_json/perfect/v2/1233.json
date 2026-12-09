@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 1233,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "COMMUNE PLURIMORUM MA\n\ns Magna est glória ejus in\nsalutári tuo, * Alleluia, alleliia. Magna est. Kf. Glóriam\net magnum decórem impónes\nsuper eum. Alleiuia. Glória.\nMagna est.\n\ny. Coróna áurea super caput\nejus, alleluia. Ey Expréssa signo sanctitátis, alleluia.\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. Sancti\ntui Dómine florébunt sicut\nIflium, alleluia : et sicut odor\nbálsami erunt ante te, alleluia.\n\nCOMM\n\nPLURIMORUV\n\nTEMPORE\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana, Hi sunt,\nqui venérunt ex magna tribulatióne, et lavérunt stolas suas\nin sánguine Agni, alleluia.\n\nCapitulum. Hebr. i11.\n\nANCTI per fidem vicérunt\n\nregna, operáti sunt justitiam, adépti sunt repromissiónes, in Christo Jesu Dómino\nnostro.\n\nEy. Lux perpétua lucébit Sanctis tuis Dómine, et ætérnitas\ntémporum, * Alleluia, alleluia.\nX. Loatítia sempitérna super\ncápita eórum : gáudium et laetítiam obtinébunt. Alleluia, alleluia. Glória. Alleluia, alleluia.\n\nHymnus.\nS CUORUN méritis inclyta\ngáudia\nPangámus sócii géstaque fór-\n\nua:\n[\nKRTYRUM TEMP, PASCH.  119*\n\nPsalmus Dixit Dóminus, cum\nceteris de Communi unius\nMartyris alterius. Temporis,\npag. 47*.\n\nCapitulum  Beátus vir, qui\nsuffert., Hymnus Deus tuórum\nmílitum. et Y. Glória et honóre., ut in j. Vesperis,\npag. 116*, et pag. 117*.\n\nAd Magnificat Ana. In civitáte Dómini clare sonant jugiter órgana Sanctórum :; ibi\nAngeli et Archángeli hymnum\ndecántant ante thronum Dei,\nalleluia.\n\nMUIKE\n\nI MARTYRUM\n\nPASCHALI.\n\nNam gliscit ánimus prómere\ncántibus\nVictórum genus óptimum.\nHi sunt, quos rétinens mundus inhórruit :\nIpsum nam stérili flore peráridum\nSprevére pénitus, teque secuti\nsunt\nRex Christe bone cælitus,\nHi pro te furias atque feró-\nca\nCalcárunt hóminum savaque\nvérbera :\nCessit his lácerans fórtiter ungula,\nNec carpsit penetrália.\nC/EDUNTUR gládiis more bidéntium :\nNon murmur résonat, non querimónia,\nSed corde tácito mens bene\ncónscia\nConsérvat patiéntiam.",
+ "chars": 1883,
+ "word_count": 297,
+ "mean_conf": 86.95,
+ "weak_pct": 10.77,
+ "weak_words": [
+  [
+   14.8,
+   "s"
+  ],
+  [
+   65.8,
+   "Allelüia,"
+  ],
+  [
+   33.2,
+   "liia."
+  ],
+  [
+   33.8,
+   "Kf."
+  ],
+  [
+   49.3,
+   "Alleiüia."
+  ],
+  [
+   53.7,
+   "Ey"
+  ],
+  [
+   0.0,
+   "Iflium,"
+  ],
+  [
+   64.6,
+   "et"
+  ],
+  [
+   57.3,
+   "COMM"
+  ],
+  [
+   56.3,
+   "Ey."
+  ],
+  [
+   7.0,
+   "Loatítia"
+  ],
+  [
+   60.9,
+   "lae-"
+  ],
+  [
+   37.0,
+   "Allelüia,"
+  ],
+  [
+   25.7,
+   "S"
+  ],
+  [
+   0.0,
+   "CUORUN"
+  ],
+  [
+   68.5,
+   "üa:"
+  ],
+  [
+   44.7,
+   "["
+  ],
+  [
+   37.4,
+   "KRTYRUM"
+  ],
+  [
+   47.5,
+   "PASCH."
+  ],
+  [
+   68.1,
+   "Capitulum"
+  ],
+  [
+   68.1,
+   " Beátus"
+  ],
+  [
+   40.7,
+   "órgana"
+  ],
+  [
+   38.2,
+   ":;"
+  ],
+  [
+   33.3,
+   "alleluia."
+  ],
+  [
+   6.1,
+   "MUIKE"
+  ],
+  [
+   11.3,
+   "secuti"
+  ],
+  [
+   47.2,
+   "czelitus,"
+  ],
+  [
+   54.5,
+   "Calcárunt"
+  ],
+  [
+   63.0,
+   "savaque"
+  ],
+  [
+   50.8,
+   "ün-"
+  ],
+  [
+   22.8,
+   "C/EDUNTUR"
+  ],
+  [
+   52.9,
+   "murmur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.77
+}

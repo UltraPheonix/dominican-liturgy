@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1059,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "—R\npIE XIX. MARTII. S. JOSEPI\n\n—Ó— .\njudaeam in civitátem David, |.\nue vocátur Béthlehem, ut|:\nprofiterétur cum María. Psal-\nmus Beátus vir. cum ceteris de\nCommuni unius Confessoris,\n»ag. 68*. et sequentibus.\n\nAna. Venérunt pastóres festinántes : et invenérunt Maríam et Joseph et Infántem\npósitum in praesépio. -\n\nAua. Ecce Angelus Dómini\nappáruit in somnis Joseph, dicens : Surge, et áccipe Puerum\net Matrem ejus, et fuge in\nJEgyptum.\n\ny. Amávit eum Dóminus, et\nornávit eum. Rj.Stolam glóriæ\nínduit eum.\n\nDe libro Génesis.\n\nLectio j. Cap. 39.\n\nOSEPH igitur ductus est in\n\nJEgyptum, emítque eum\nutiphar euntichus Pharaónis,\nprinceps exércitus, vir ægyptius, de manu Ismaelitárum,\na quibus perductus erat. Fuitque Dóminus cum eo, et erat\nvir in cunctis próspere agens :\nhabitavítque in domo dómini\nsui, qui óptime nóverat Dóminum esse cum eo, et ómnia,\nque géreret, ab eo dirigi in\nmanu illius. Invenítque Joseph grátiam coram dómino\nsuo, et ministrábat ei : a quo\nprepósitus ómnibus gubernábat créditam sibi domum, et\nunivérsa quæ ei trádita fuerant : benedixítque Dóminus\ndómui ægyptii propter ]Joseph.\n\nNH. j. Fuit Dóminus cum Joseph, et dedit ei grátiam in\nConspéctu principis cárceris :\n\nQui trádidit in manu illius\nunivérsos vinctos. Y. Quidquid\nfiébat, sub ipso erat : Dóminus\n\nenim erat cum illo, et ómnia\nópera ejus dirigébat. — Qui\ntrádidit in manu illius.\n\nLectio ij. Cap. 41.\nLACUIT Pharaóni consilium\nJoseph, et cunctis ministris\n\nejus : locutusque est ad eos :\nNum invenire potérimus talem\nvirum, qui Spiritu Dei plenus\nsit? Dixit ergo ad Joseph :\nQuia osténdit tibi Deus ómnia\nquæ locutus es, numquid sapientiórem et consímilem tui\ninveníre pótero? Tu eris super\ndomum meam, et ad tui oris\nimpérium cunctus pópulus\nobédiet : uno tantum regni\nsólio te præcédam.\n\nkK. ij Esuriénte terra ZEgy-\n\npti, clamávit pópulus ad regem aliménta petens : quibus\nille respondit : * Ite ad Joseph,\net quidquid vobis dixerit fácite. . Crescébat quotídie fames in omni terra : apcruítque Joseph univérsa hórrea,\net vendébat Z7Egyptiis. — Ite\nad Joseph.\nLectio iij.\n\nD'Em rursus Phárao ad\n\nJoseph : Ecce, constitui te\nsuper univérsam terram /Egypti. Tulítque ánulum de manu\nsua, et dedit eum in manu\nejus : vestivitque eum stola\nbyssina, et collo torquem áuream circumpósuit. Fecítque\neum ascéndere super currum\nsuum  secundum, clamánte\npracóne ut omnes coram eo\ngenu flécterent, et praepósitum\nesse scirent univérsæ terrae\n\nægypti. Dixit quoque rex ad\n\nJoseph : Ego sum Phárao :\n\nabsque tuo império non mo-\n\nvébit quisquam manum aut\npedem in omni terra ægypti.",
+ "chars": 2557,
+ "word_count": 441,
+ "mean_conf": 89.48,
+ "weak_pct": 6.35,
+ "weak_words": [
+  [
+   58.5,
+   "—R"
+  ],
+  [
+   40.1,
+   "—Ó—"
+  ],
+  [
+   31.5,
+   "judaeam"
+  ],
+  [
+   45.9,
+   "Ana."
+  ],
+  [
+   36.6,
+   "praesépio."
+  ],
+  [
+   59.8,
+   "JEgyptum."
+  ],
+  [
+   10.1,
+   "Rj.Stolam"
+  ],
+  [
+   43.9,
+   "ZEgy-"
+  ],
+  [
+   49.0,
+   "habitavítque"
+  ],
+  [
+   55.2,
+   "óptime"
+  ],
+  [
+   59.3,
+   "ZEgyptii"
+  ],
+  [
+   37.5,
+   "]Jo-"
+  ],
+  [
+   14.4,
+   "NH."
+  ],
+  [
+   23.4,
+   "Conspéctu"
+  ],
+  [
+   27.3,
+   "illius."
+  ],
+  [
+   0.0,
+   "ministris"
+  ],
+  [
+   69.1,
+   "pópulus"
+  ],
+  [
+   34.3,
+   "preecédam."
+  ],
+  [
+   54.9,
+   "kK."
+  ],
+  [
+   0.2,
+   "respondit"
+  ],
+  [
+   23.0,
+   "."
+  ],
+  [
+   59.8,
+   "apcruít-"
+  ],
+  [
+   3.3,
+   "Z7Egyptiis."
+  ],
+  [
+   0.0,
+   "D'Em"
+  ],
+  [
+   38.6,
+   "/Egy-"
+  ],
+  [
+   66.2,
+   "vestivitque"
+  ],
+  [
+   30.9,
+   "pracóne"
+  ],
+  [
+   34.6,
+   "univérsze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

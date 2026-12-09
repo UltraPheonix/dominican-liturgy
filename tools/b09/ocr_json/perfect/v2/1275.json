@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 1275,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM QUOTIDI/\n\nExsultávit ut gigas ad curréndam viam, * a summo celo\negréssio ejus: —\n\nEt occursus ejus usque ad\nsummum ejus : * nec est qui se\nabscóndat a calóre ejus.\n\nLex Dómini immaculáta convértens ánimas: * testimónium\nDómini fidéle, sapiéntiam præstans párvulis.\n\nJustitiae Dómini rectæ, lætificántes corda : * praecéptum\nDómini lucidum, illuminans\nóculos.\n\nTimor Dómini sanctus, pérmanens in sæculum sæculi : *\njudícia Dómini vera, justificáta in semetípsa.\n\nDesiderabilia super aurum et\nlápidem pretiósum multum : *\net dulcióra super mel et favum.\n\nEtenim servus tuus custódit\nea, * jn custodiéndis illis retributio multa.\n\nDelicta quis intélligit? ab\noccultis meis munda me : * et\nab aliénis parce servo tuo.\n\nSi mei non fuerint domináti,\ntunc immaculátus ero : * et\nemundábor a delicto máximo.\n\nEt erunt ut compláceant eláquia oris mei ; * et meditátio\ncordis mei in conspéctu tuo\nsemper.\n\nDómine adjutor meus, * et\nredémptor meus,\n\nGlória Patri.\n\nPsalmus 23.\n\nDou: est terra, et plenitu-\ndo ejus : * orbis terrárum,\net univérsi, qui hábitant in eo.\nQuia ipse super mária fundáVit eum : * et super flumina\nPræparávit eum.\nQuis ascéndet in montem Dó-\n\nmin * aut quis stabit in loco\njancto ejus ?\nSaDO J\n\nPRAED, — p\nANUM B. MARLE V. 161*\n\nInnocens mánibus et mundo\ncorde, qui non accépit in vano\nánimam suam, * nec jurávit in\ndolo próximo suo.\n\nHic accipiet benedictiónem a\nDónuno :*et misericórdiam a\nDeo salutári suo.\n\nHzc est generátio quæréntium eum, * quæréntium fáciem Dei Jacob.\n\nAttóllite portas principes vestras, et elevámini portæ æternáles : * et introibit rex glóriæ.\nQuis est iste rex glórizg? *\nDóminus fortis et potens : Dóminus potens in proelio.\n\nAttóllite portas principes vestras, et elevámini portæ æternáles : * et introfbit rex glóriæ.\n\nQuis est iste rex glórig? *\nDóminus virtutum ipse est rex\nglóriæ.\n\nGlória Patri.\n\nAna. Benedícta tu in muliéribus, et benedictus fructus ventris tui.\n\nY. Diffusa est grátia in lábiis\ntuis, ly. Proptérea benedixit te\nDeus in ætérnum.\n\nPater noster, secreto,\n\nEt ne nos inducas in tentatiónem. E. Sed líbera nos a\nmalo.\n\nJube domne benedicere.\n\nBenedictio. Alma Virgo virginum intercédat pro nobis ad\nDóminum. Ej. Amen.\n\nLectio j.\n\nANCTA María Virgo vírginum, mater et filia Regis\nregum ómnium, tuum nobis\nimpénde solátium : ut cceléstis\nregni per te mereámur habére\npraemium, et cum eléctis Dei\nregnáre in perpétuum. Tu autem Dómine miserére nostri.\n\nK. Deo grátias.",
+ "chars": 2438,
+ "word_count": 429,
+ "mean_conf": 89.7,
+ "weak_pct": 6.99,
+ "weak_words": [
+  [
+   36.6,
+   "celo"
+  ],
+  [
+   38.7,
+   "szeculi"
+  ],
+  [
+   60.0,
+   ":"
+  ],
+  [
+   64.4,
+   "emundábor"
+  ],
+  [
+   52.6,
+   "elá-"
+  ],
+  [
+   59.0,
+   ";"
+  ],
+  [
+   45.7,
+   "adjütor"
+  ],
+  [
+   46.1,
+   "Dou:"
+  ],
+  [
+   51.5,
+   "fundá-"
+  ],
+  [
+   59.2,
+   "flümina"
+  ],
+  [
+   42.3,
+   "Przparávit"
+  ],
+  [
+   55.9,
+   "min"
+  ],
+  [
+   32.2,
+   "aut"
+  ],
+  [
+   41.5,
+   "jancto"
+  ],
+  [
+   0.0,
+   "SaDO"
+  ],
+  [
+   32.4,
+   "PRAED,"
+  ],
+  [
+   64.4,
+   "161*"
+  ],
+  [
+   63.8,
+   "Dónuno"
+  ],
+  [
+   67.8,
+   "Hzc"
+  ],
+  [
+   28.3,
+   "principes"
+  ],
+  [
+   18.6,
+   "glórizg?"
+  ],
+  [
+   51.5,
+   "proelio."
+  ],
+  [
+   69.0,
+   "glórig?"
+  ],
+  [
+   67.4,
+   "virtütum"
+  ],
+  [
+   58.9,
+   "glórize."
+  ],
+  [
+   62.2,
+   "ly."
+  ],
+  [
+   68.5,
+   "ómnium,"
+  ],
+  [
+   37.0,
+   "cceléstis"
+  ],
+  [
+   37.6,
+   "eléctis"
+  ],
+  [
+   63.9,
+   "K."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1080,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 205.0,
+ "text": "994 DIE XXIV. MARTH. S. GAH\n\nGLoRiA et honor Deo\n\nUsquequáque altíssimo,\n\nUna Patri Filióque, '\nInclyto Paráclito,\n\nQui tot dona condonávit\nGabriéli Archángelo. Amen.\n\nV. Appáruit in templo Angelus Dómini. ly. Stans a dextris altáris incénsi.\n\nAd Magnificat Ana. Pro eo\nquod non credidísti verbis\nmeis, inquit Angelus Gabriel,\neris tacens, et non póteris loqui usque in diem nativitátis\nejus. Oratio.\n\nOmnipotens  Jsempitérne\n\nDeus, cui Angelórum míllia ministrant : praesta, quaesumus, ut qui beátum Gabriélem\nArchángelum humáne  Restaurationis præcípuum minístrum venerámur in terris,\nejusdem suffrágiis fructum nostre Redemptiónis consequámur in cælis. Per.\n\nAD MATUTINUM.\nInvitatorium. Adorémus Regem Archangelórum:* Qui privilégio Annuntiatiónis Gabriélem illustrávit Archángelum.\nHymnus Gabriélem venerémur., ut in j. Vesperis, p. 993.\n\nIN I. NOCTURNO.\nPsalmus 8.\nDomine Dóminus noster, *\nquam admirábile est nomen tuum in univérsa terra !\nQuóniam eleváta est magnificéntia tua, * super cælos.\nEx ore infántium et lacténtium perfecísti laudem propter\ninimícos tuos, * ut déstruas\ninimícum et ultórem.\nQuóniam vidébo celos tuos,\nópera digitórum tuórum : * lunam et stellas,quæ tu fundásti.\nQuid est homo, quod memor\nSRIELIS, TEMPORE QUADRACG.\n\n. \"t\nes ejus? * aut fílius hóminis\np c vísitas eum? :\n\nMinuísti eum paulo min\n\nab Angelis, $ glória et honór\ncoronasti eum : * et consi.\ntuísti eum super ópera mi.\nnuum tuárum.\n\nOmnia subjecísti sub pégi\n\nbus ejus, * Oves et boves uni.\nvérsas : insuper et pécora\ncampi.\n\nVólucres cæli, et pisces ma.\nris, * qui perámbulant sémitas\nmaris.\n\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra! '\n\nAna. Gábriel fac me intelli.\n\ngere visiónem. Et dixit mihi\nAngelus : Ego osténdam que\nfutura sunt maledictiónis tém.\npore : quóniam tempus finem\nhabet.\nPsalmus 10.\nN Dómino confído : quómodo dicitis ánimae mez:*\nTránsmigra in montem sicut\npasser?\n\nQuóniam ecce peccatóres in-\n\ntendérunt arcum, $ paravérunt\n\nSagíttas suas in pháretra, * ut\nsagittent in obscuro rectos\ncorde.\n\nQuóniam quæ perfecísti, de-\n\nstruxérunt : * justus autem\nquid fecit?\n\nDóminus in templo sancto\n\nsuo, * Dóminus in cælo sedes\nejus: i\n\nOculi ejus in páuperem respi-\n[ciunt : * pálpebræ ejus intér-\nrogant filios hóminum.\nDóminus intérrogat justum\n\net ímpium : * qui autem dili\ngit iniquitátem, odit ánimam\nSuam.\n\nPluet super peccatóres là-\nqueos : * ignis, et sulphur, e\n\nDEM Ul",
+ "chars": 2418,
+ "word_count": 408,
+ "mean_conf": 86.91,
+ "weak_pct": 11.27,
+ "weak_words": [
+  [
+   44.3,
+   "MARTH."
+  ],
+  [
+   45.5,
+   "GAH"
+  ],
+  [
+   44.0,
+   "GLoRiA"
+  ],
+  [
+   56.5,
+   "Archángelo."
+  ],
+  [
+   64.3,
+   "ly."
+  ],
+  [
+   44.5,
+   "credidísti"
+  ],
+  [
+   15.7,
+   "Gabriel,"
+  ],
+  [
+   19.1,
+   " Jsempitérne"
+  ],
+  [
+   57.1,
+   "míl-"
+  ],
+  [
+   0.0,
+   "ministrant"
+  ],
+  [
+   46.1,
+   "quaesu-"
+  ],
+  [
+   41.8,
+   "humáne"
+  ],
+  [
+   40.0,
+   "przecípuum"
+  ],
+  [
+   63.2,
+   "strum"
+  ],
+  [
+   62.2,
+   "venerámur"
+  ],
+  [
+   0.0,
+   "celos"
+  ],
+  [
+   0.0,
+   "SRIELIS,"
+  ],
+  [
+   33.1,
+   "QUADRACG."
+  ],
+  [
+   41.8,
+   "\"t"
+  ],
+  [
+   54.6,
+   "c"
+  ],
+  [
+   50.0,
+   ":"
+  ],
+  [
+   55.5,
+   "min"
+  ],
+  [
+   0.0,
+   "honór"
+  ],
+  [
+   52.7,
+   "consi."
+  ],
+  [
+   39.7,
+   "pégi"
+  ],
+  [
+   48.8,
+   "uni."
+  ],
+  [
+   69.8,
+   "|vérsas"
+  ],
+  [
+   55.1,
+   "||"
+  ],
+  [
+   67.5,
+   "|ris,"
+  ],
+  [
+   36.5,
+   "'"
+  ],
+  [
+   18.7,
+   "futura"
+  ],
+  [
+   60.0,
+   "peccatóres"
+  ],
+  [
+   33.1,
+   "$"
+  ],
+  [
+   56.2,
+   "obscüro"
+  ],
+  [
+   44.7,
+   "quze"
+  ],
+  [
+   38.4,
+   "|ejus:"
+  ],
+  [
+   33.9,
+   "respi-"
+  ],
+  [
+   47.1,
+   "[ciunt"
+  ],
+  [
+   43.5,
+   "filios"
+  ],
+  [
+   11.0,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

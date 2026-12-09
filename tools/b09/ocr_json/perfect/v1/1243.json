@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1243,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "o\nDIE XI. MAII. S. STANI\n\n*\nDe eo autem in j. Vesperis|\npentecostes et deinceps jam\nnon fict Memoria.\n\nDIE XI. MAII.\n\nS. STANISLAI\n\nEPISC. ET MART.\n\nDUPLEX. Oratio.\nDeus, pro cujus honóre gloriósus Póntifex Stanisláus\n\ngládiis impiórum  occubuit :.\npresta, quaesumus, ut omnes!\nqui ejus implórant auxílium,\n\npetitiónis suæ salutárem con-\n\nsequántur efféctum. Per.\n\nIN NOCTURNO.\n\n1 Si hoc festum in aliqua Dominica, aut in Feria secunda\nRogationum aut in Vigilia\nAscensionis celebrari contigerit, dicatur prima Lectio de\nCommuni unius Martyris Pontificis A Miléto., pag. 40*.\n\n(Ex Rom. Dreviario.)\nLectio ij.\n\nTANISLAUS Polónus, apud\n\nCracóviam nóbili génere\nnatus, ac paréntibus, qui per\ntriginta annos stériles fuerant,\ndivinitus datus, vitae monástic& desidério amplum patrimontium paupéribus distribuit.\nSed Dei providéntia primum\nCanónicus, deínde Epíscopus\nCracoviénsis eligitur; quo in\nmunere ómnium pastorálium\nVirtutum. laude et praecípue\nmisericórdia in páuperes enituit. Cum Bolesláum regem ob\nlibidinem árguens offendísset,\nin Judícium coram eo vocátur,\ntamquam pagum occupáret,\nquem Ecclésia suæ nómine\nCoémerat, Quod cum neque\ntábulis probáre posset, et te-\n\nstes veritátem dícere timérent,\nspondet Epíscopus se Petrum\npagi venditórem, qui triénnio\nantea obíerat, intra dies tres\nin judicium adducturum. Conditióne cum risu accépta, Vir\nDei toto triduo jejuniis et oratióni incumbit.\nLectio iij.\nI PSO sponsiónis die, post oblátum Missæ sacrifícium, Petrum e sepulcro surgere jubet :\nqui statim redivívus, Epíscopum ad régium tribunal euntem séquitur; ibíque rege et\ncéteris stupóre attónitis, de\nagro a se véndito et prétio\nrite sibi ab Episcopo persoluto testimónium dicit : atque\niterum in Dómino obdormívit.\nAt Bolesláum, frustra sæpe admónitum, Stanisláus tandem a\nfidélium communióne rémovet. Ille iracundia furens, Sacerdótem Dei, hóstiam immaculátam ad altáre offeréntem,\nsua manu obtruncat. Corpus\nmembrátim concísum et per\nagros projéctum Canónici Cracoviénses, nocturni de caelo\nsplendóris indicio, cólligunt,\net suis locis apte membra dispónunt : quæ subito ita inter\nse copuláta sunt, ut nulla vulnerum vestigia exstárent. Multis deinde miráculis Virum\nDei coruscántem, Innocéntius\nQuartus in sanctórum Mártyrum numerum rétulit.\n\nAD PRETIOSA.\nEvangelium.\nSecándum Joánnem. Cap. 15.\nI illo témpore : Dixit Je-\n\nsus discípulis suis : Ego\nsum vitis vera : et Pater meus\nagrícola est. Tu autem Dómine.",
+ "chars": 2423,
+ "word_count": 382,
+ "mean_conf": 89.01,
+ "weak_pct": 7.33,
+ "weak_words": [
+  [
+   0.0,
+   "o"
+  ],
+  [
+   47.6,
+   "€"
+  ],
+  [
+   19.9,
+   "——————"
+  ],
+  [
+   61.4,
+   "DUPLEX."
+  ],
+  [
+   64.9,
+   " occübuit"
+  ],
+  [
+   46.8,
+   "suze"
+  ],
+  [
+   51.4,
+   "1"
+  ],
+  [
+   33.0,
+   "Feria"
+  ],
+  [
+   2.7,
+   "40*."
+  ],
+  [
+   66.7,
+   "Dreviario.)"
+  ],
+  [
+   31.3,
+   "vitae"
+  ],
+  [
+   20.2,
+   "montium"
+  ],
+  [
+   0.0,
+   "distribuit."
+  ],
+  [
+   0.0,
+   "eligitur;"
+  ],
+  [
+   60.1,
+   "laude"
+  ],
+  [
+   62.7,
+   "et"
+  ],
+  [
+   43.2,
+   "praecípue"
+  ],
+  [
+   63.4,
+   "offendísset,"
+  ],
+  [
+   50.8,
+   "Judícium"
+  ],
+  [
+   35.5,
+   "Ecclésia"
+  ],
+  [
+   56.8,
+   "Coémerat,"
+  ],
+  [
+   49.8,
+   "——"
+  ],
+  [
+   62.3,
+   "Missze"
+  ],
+  [
+   46.1,
+   "trum"
+  ],
+  [
+   17.7,
+   "surgere"
+  ],
+  [
+   2.9,
+   "eun-"
+  ],
+  [
+   41.3,
+   "deinde"
+  ],
+  [
+   69.0,
+   "Secándum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

@@ -1,0 +1,108 @@
+{
+ "volume": 2,
+ "pdf_page": 747,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "DIE VI. AUGUSTI. IN TR/\n\nQui diligitis Dóminum, odite malum : * custódit Dóminus\nánimas sanctórum suórum, de\nmanu peccatóris liberábit eos.\n\nLux orta est justo, * et rectis\ncorde laetítia.\n\nLietámini justi in Dómino : *\net confitémini memóriæ sanctificatiónis ejus.\n\nAna. Lux orta est justo, et\nrectis corde lætítia.\n\nPsalmus 103.\nENEDIC ánima mea Dómino;:* Dómine Deus meus\nmagnificátus es veheménter.\n\nConfessiónem, et decórem induísti : * amictus lumine sicut\nvestiménto :\n\nExténdens caelum sicut pellem: * qui tegis aquis superióra\nejus.\n\nQui ponis nubem ascénsum\ntuum : * qui ámbulas super\npennas ventórum.\n\nQui facis Angelos tuos, spírtus : * et minístros tuos\nignem uréntem,\n\nQui fundásti terram super\nstabilitátem suam : * non inclinábitur in seculum seculi.\nAbyssus, sicut vestiméntum,\namictus ejus : * super montes\nstabunt aquæ.\n\nAbincrepatióne tua fugient:*\nà voce tonítrui tui formidábunt.\n\nAscéndunt montes : et de-\n&éndunt campi * in locum,\nquem fundasti eis,\n\nl'érminum posuisti, quem non\ntransgrediéntur ; * neque converténtur operire terram.\n\nQui emittis fontes in conválibus: * inter médium móntium pertransíbunt aquae,\nPotábunt omnes béstiæ agri:*\nexspectábunt ónagri in siti sua. |.\n\nuper ea vólucres cæli habi- |.\n\ntábunt : * de médio petrárum\n;| dabunt voces,\nRigans montes de superió-\n\nribus suis : * de fructu óperum\ntuórum satiábitur terra ;\nProducens foenum juméntis, *\net herbam servituti hóminum :\n\nUt educas panem de terra : *\net vinum Letificet cor hóminis :\n\nUt exhílaret fáciem in óleo :*\net panis cor hóminis confírmet.\n\nSaturabuntur ligna campi, et\ncedri Libani, quas plantávit : *\nillic pásseres nidificábunt.\n\nHeródii domus dux est eórum : $ montes excélsi cervis: *\npetra refugium herináciis.\n\nFecit lunam in témpora : *\nsol cognóvit occásum suum.\n\nPosuisti ténebras, et facta est\nnox: * in ipsa pertransibunt\nomnes béstiæ silvae.\nCátuli leónum rugiéntes, ut\nrápiant, * et quærant a Deo\nescam sibi.\n\nOrtus est sol, et congregáti\nsunt : * et in cubilibus suis collocabuntur.\n\nExíbit homo ad opus suum: *\net ad operatiónem suam usque\nad vésperum.\n\nQuam magrnificáta sunt ópera\ntua Dómine! * ómnia in sapiéntia fecísti : * impléta est\nterra possessióne tua.\n\nHoc mare magnum, et spatiósum mánibus : * illic reptilia, quorum non est numerus,\n\nAnimália pusílla cum magnis: * illic naves pertransibunt :\n\nDraco iste, quem formásti ad\nilludéndum ei : * ómnia a te\nexspéctant ut des illis escam\nin témpore.\n\nDante te illis, cólligent : *\naperiénte te manum tuam,\nómnia implebuntur bonitáte.",
+ "chars": 2519,
+ "word_count": 437,
+ "mean_conf": 89.94,
+ "weak_pct": 5.26,
+ "weak_words": [
+  [
+   64.9,
+   "laetítia."
+  ],
+  [
+   45.1,
+   "no;:*"
+  ],
+  [
+   54.9,
+   "lumine"
+  ],
+  [
+   42.7,
+   "seculum"
+  ],
+  [
+   14.6,
+   "seculi."
+  ],
+  [
+   27.0,
+   "&éndunt"
+  ],
+  [
+   60.5,
+   "|"
+  ],
+  [
+   31.0,
+   "fundasti"
+  ],
+  [
+   38.1,
+   "posuisti,"
+  ],
+  [
+   55.3,
+   "verténtur"
+  ],
+  [
+   44.7,
+   "operire"
+  ],
+  [
+   53.1,
+   "|"
+  ],
+  [
+   57.6,
+   ";"
+  ],
+  [
+   31.9,
+   "foenum"
+  ],
+  [
+   46.2,
+   "Letificet"
+  ],
+  [
+   65.0,
+   ":*"
+  ],
+  [
+   18.1,
+   "campi,"
+  ],
+  [
+   41.1,
+   "Libani,"
+  ],
+  [
+   61.4,
+   "Heródii"
+  ],
+  [
+   33.0,
+   "béstize"
+  ],
+  [
+   65.3,
+   "quzerant"
+  ],
+  [
+   48.7,
+   "magrnificáta"
+  ],
+  [
+   62.7,
+   "ibunt"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.54
+}

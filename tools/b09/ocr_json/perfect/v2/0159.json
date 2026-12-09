@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 159,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "FERLA QUARTA\n\nmeus, * et refugium meum, in\ndie tribulatiónis meæ.\nAdjutor meus tibi psallam, *\nquia Deus suscéptor meus es: *\nDeus meus misericórdia mea.\nAna. Justa judicáte filii hóminum.\n\nPsalmus 59.\n\nDeus, repulisti nos, et destruxísti nos : * irátus es,\net misértus es nobis.\n\nCommovisti terram, et conturbásti eam : * sana contri-\ntiónes ejus, quia commóta est.\n\nOstendisti pópulo tuo dura : *\npotásti nos vino compunctiónis.\n\nDedisti metuéntibus te significatiónem : * ut fugiant a fácle arcus :\n\nUt liberéntur dilécti tui : *\nsalvum fac déxtera tua, et\nexáudi me,\n\nDeus locutus est in sancto\nsuo : * Lætábor, et partibor\nSichimam : et convállem tabernaculórum metibor.\n\nMeus est Gálaad, et meus est\nManásses : * et Ephraim fortitudo cápitis mei.\n\nJuda rex meus : * Moab olla\nspei meæ,\n\nIn Idumæam exténdam calceaméntum meum : * mihi\nalienigenæ subditi sunt.\n\nQuis deducet me in civitátem\nmunitam? * quis deducet me\nusque in Idumæam?\n\nNonne tu Deus, qui repulísti\nnos : *et non egrediéris Deus\nin virtutibus nostris?\n\nDa nobis auxilium de tribuatióne : * quia vana salus hóminis,\nIn Deo faciémus virtutem : *|.\n*t Ipse ad nihilum deducet tri- | :\nulantes nos.\n\n* —\n\nPsalmus 6o.\nE UDI Dcus deprecatiónem\nméam : * inténde oratióni\nmee.\n\nA fínibus terræ ad te clamávi : * dum anxiarétur cor\nmeum, in petra exaltásti me.\n\nDeduxisti me, quia factus es\nspes mea : * turris fortitudinis\na fácie inimici,\n\nInhabitábo in tabernáculotuo\nin sæcula : * prótegar in velaménto alárum tuárum.\n\nQuóniam tu Deus meus exaudisti oratiónem meam : * dedísti hereditátem timéntibus\nnomen tuum.\n\nDies super dies regis adjicies : * annos ejus usque in\ndiem generatiónis et generatiónis.\n\nPérmanet in ætérnum in conspéctu Dei : * misericórdiam\net veritátem ejus quis requiret?\n\nSic psalmum dicam nómini\ntuo in seculum saeculi : * ut\nreddam vota mea de die in\ndiem,\n\nAna. Da nobis Dómine auxílium de tribulatióne.\n\nPsalmus 61.\nONNE Deo subjécta erit\nánima mea? * ab ipso\nenim salutáre meum.\n\nNam et ipse Deus meus, et\nsalutáris meus : * suscéptor\nméus, non movébor ámplius.\nQuousque irruitis in hóminem? ? interfícitis univérsi\nvos : * tamquam parieti inclinato et macériæ depulsae?\nVerumtamen prétium meum\ncogitavérunt rcpéllere, * cucurri in siti : * ore suo benedicébant, et corde suo maledicébant.",
+ "chars": 2281,
+ "word_count": 420,
+ "mean_conf": 89.14,
+ "weak_pct": 7.14,
+ "weak_words": [
+  [
+   35.1,
+   "judicáte"
+  ],
+  [
+   30.0,
+   "struxísti"
+  ],
+  [
+   67.5,
+   "contri-"
+  ],
+  [
+   58.8,
+   "|"
+  ],
+  [
+   55.6,
+   "tiónes"
+  ],
+  [
+   69.8,
+   "|"
+  ],
+  [
+   55.7,
+   "Lzetábor,"
+  ],
+  [
+   62.0,
+   "Sichimam"
+  ],
+  [
+   66.6,
+   "Idumzeam"
+  ],
+  [
+   14.1,
+   "munitam?"
+  ],
+  [
+   69.4,
+   "in"
+  ],
+  [
+   58.0,
+   "atióne"
+  ],
+  [
+   63.9,
+   "*|."
+  ],
+  [
+   67.0,
+   "nihilum"
+  ],
+  [
+   67.7,
+   "dedücet"
+  ],
+  [
+   12.3,
+   "€"
+  ],
+  [
+   12.3,
+   "—"
+  ],
+  [
+   44.6,
+   "MATUTINUAL,"
+  ],
+  [
+   25.6,
+   "E"
+  ],
+  [
+   0.0,
+   "mee."
+  ],
+  [
+   29.1,
+   "szecula"
+  ],
+  [
+   27.4,
+   "cies"
+  ],
+  [
+   48.5,
+   "genera-"
+  ],
+  [
+   50.2,
+   "Dómine"
+  ],
+  [
+   38.9,
+   "ámplius."
+  ],
+  [
+   13.4,
+   "?"
+  ],
+  [
+   68.5,
+   "interfícitis"
+  ],
+  [
+   54.1,
+   "vos"
+  ],
+  [
+   57.5,
+   "nato"
+  ],
+  [
+   66.7,
+   "€"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.43
+}

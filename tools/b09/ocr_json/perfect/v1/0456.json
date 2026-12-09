@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 456,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "370 DOMINICA Il. Q\n\nHomilía sancti Leónis\nPapæ.\n\n(Homil. de Transfig. Domini.)\nVANGELICA léctio, dilectíssimi, quæ per aures córpo-\n\nris interiórem méntium nostrá-\n\nrum pulsávit audítum, ad magni sacraménti nos intelligéntiam vocat : quam, aspirante\ngrátia Dei, facilius assequémur, Si consideratiónem nostram ad ea, quæ paulo supérius sunt narráta, referámus.\n\nSalvátor enim humáni géneris\n\nJesus Christus, condens eam\n\nfidem, quæ et impios ad justi-\n\ntiam, et mórtuos révocat ad vi-\n\ntam, ad hoc discipulos suos\n\ndoctríinzde mónitis et óperum\nmiráculis imbuébat, ut idem\n\nChristus, et Unigénitus Dei,\n\net hóminis Filius crederétur.\n\nLectio ij.\nAM unum horum sine áltero non próderat ad salutem : et æquális erat periculi,\n\nDóminum Jesum Christum,\n\naut Deum tantummodo sine\n\nhómine, aut sine Deo solum\nhóminem credidisse; cum\nutrumque esset páriter confiténdum : quia sicut Deo vera\nhumánitas, ita hómini ínerat\nvera divinitas. Ad confirmándam ergo hujus fídei salubérrimam cognitiónem interrogáverat discipulos suos Dóminus,\ninter divérsas aliórum opiniónes quid ipsi de eo créderent,\nquidve sentirent.\nLectio iij.\n\nU*\" Petrus Apóstolus, per re-\n\n'elatiónem summi Patris\ncorpórea superans, et humána\ntranscéndens, vidit mentis óculis Filium Dei vivi, et conféssus est glóriam Deitátis : quia\nnon ad solam respéxit substánJUADRAGESIM;E,\n\ntiam carnis et sánguinis, Tay.\ntumque in hac fídei sublimiti.\nte complácuit, ut beatitudinis\nfelicitáte donátus, sacram in.\nviolábilis petrae accíperet fir.\nmitátem : super quam fundáta\nEcclésia, portis inferi et mortis\nlégibus praevaléret : nec in\nsolvéndis aut ligándis quorum.\ncumque causis, áliud ratum\nesset in cælis quam quod Pe.\ntri sedísset arbitrio.\n\nAd Benedictus Ana. Assum.\npsit Jesus discipulos suos, et\nascéndit in montem : et trans.\nfigurátus est ante eos. Oratio.\nDesutun tuum, quæsumus\n\nDómine, propitius réspice;\natque ab co flagélla tuæ ira.\ncundiae cleménter avérte. Per,\n\nAD VESPERAS.\n\nE.. Det tibi Deus de rore cali\net de pinguédine terræ abundántiam : sérviant tibi tribus\net pópuli : * Esto dóminus fratrum tuórum. X. Et incurvéntur ante te filii matris tux.\n— Esto. Glória. Esto.\n\nAd Magnificat Ana. Dómine,\nbonum est nos hic esse : si vis,\nfaciámus hic tria tabernácula,\ntibi unum, Móysi unum, et\nElíae unum. Oratio.\n\nDeus, qui cónspicis omni nos\nD virtute destitui; intérius\nexteriusque custódi : ut ab ómnibus adversitátibus muniámur\nin córpore, et a pravis cogitatiónibus mundémur in mente.\nPer.\n\nLM\n\nDOM. II. QUADRAGESIME.\nAD MATUTINUM.\nInvitatorium. Quóniam Deus\nmagnus Dóminus, * Et Rex\n\nmagnus super omnes deos.\ns LUMÍ",
+ "chars": 2590,
+ "word_count": 414,
+ "mean_conf": 89.67,
+ "weak_pct": 6.28,
+ "weak_words": [
+  [
+   33.6,
+   "Papee."
+  ],
+  [
+   17.7,
+   "facilius"
+  ],
+  [
+   14.0,
+   "doctríinzde"
+  ],
+  [
+   11.4,
+   "periculi,"
+  ],
+  [
+   12.4,
+   "Jesum"
+  ],
+  [
+   48.7,
+   "confi-"
+  ],
+  [
+   57.4,
+   "U*\""
+  ],
+  [
+   13.9,
+   "'elatiónem"
+  ],
+  [
+   61.2,
+   "Deitátis"
+  ],
+  [
+   7.3,
+   "JUADRAGESIM;E,"
+  ],
+  [
+   63.6,
+   "Tay."
+  ],
+  [
+   21.0,
+   "sublimiti."
+  ],
+  [
+   61.4,
+   "|"
+  ],
+  [
+   61.4,
+   "mitátem"
+  ],
+  [
+   58.8,
+   "inferi"
+  ],
+  [
+   39.2,
+   "praevaléret"
+  ],
+  [
+   42.0,
+   "Desutun"
+  ],
+  [
+   26.9,
+   "quzesumus"
+  ],
+  [
+   33.3,
+   "tuze"
+  ],
+  [
+   66.7,
+   "tux."
+  ],
+  [
+   52.0,
+   "Elíae"
+  ],
+  [
+   15.4,
+   "LM"
+  ],
+  [
+   42.5,
+   "DOM."
+  ],
+  [
+   65.9,
+   "QUADRAGESIME."
+  ],
+  [
+   50.6,
+   "s"
+  ],
+  [
+   19.1,
+   "LUMÍ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.48
+}

@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 822,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "736 DIE XVIII. DEC. IN EXSPE\n\nAD MATUTINUM.\n\nInvitatorium. Ave María grátia plena : * Dóminus tecum.\n\nHymnus.\nUEM terra, pontus, æthera\nColunt,adórant,prædicant,\nTrinam regéntem máchinam\nClaustrum Mariæ bájulat.\nCur luna, sol et ómnia\nDesérviunt per témporz,\nPerfusa cæli grátia,\nGestant puéllae víscera.\nBEATA Mater munere\nCujus supérnus Artifex,\nMundum pugíllo cóntinens,\nVentris sub arca clausus est.\nBrATA cæli nuntio,\nFecunda sancto Spiritu,\nDesiderátus géntibus\nCujus per alvum fusus est.\nMaRiA Mater grátiae,\nMater misericórdiæ,\n'Tu nos ab hoste prótege,\nEt hora mortis suscipe.\nLAus, honor, virtus, glória\nDeo Patri et Filio,\nSancto simul Paráclito,\n\nIn sempitérna sæcula. Amen.\nIN I. NOCTURNO.\nPsalmus 8.\n\nDomine Dóminus noster, *\nquam admirábile est nomen tuum in univérsa terra!\nQuóniam eleváta est magnificéntia tua, * super caelos.\nEx ore infántium et lacténtium perfecisti laudem propter\ninimicos tuos, * ut déstruas\ninimicum et ultórem,\nQuóniam vidébo cielos tuos,\nópera digitórum tuórum : *\nlunam et stellas, quæ tu fundasti,\nQuid est homo, quod memor\nes ejus? * aut fílius hóminis,\nquóniam vísitas eum?\nCTATIONE PARTUS E. M, V,\n\nMC RC\nMinuísti eum paulo minusab\nAngelis, * glória et honóre\ncoronásti eum : * et consti.\ntuisti eum super ópera má.\nnuum tuárum.\n. Omnia subjecísti sub pédibus\nejus, * oves et boves univér.\nsas : insuper *t pécora campi,\nVólucres cœli et pisces ma.\nris, * qui perámbulant sémitas\nmaris.\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra!\nAna. Ecce Virgo concípiet,\net páriet filium, et vocábitur\nnomen ejus Emmánucl,\n\nPsalmus 18.\nrLrenárrant glóriam Dei,*\nC et ópera mánuum ejus\nannuntiat firmamentum.\n\nDies diéi eructat verbum, *\net nox nocti indicat sciéntiam.\n\nNon sunt loquélæ, neque sermónes, * quorum non audiàntur voces eórum,\n\nIn omnem terram exivit sonus eórum : * et in fines orbis\nterrae verba eórum.\n\nIn sole pósuit tabernáculum\nsuum : * et ipse tamquam\nsponsus procédens de thálamo\nsuo :\n\nExsultávit ut gigas ad cur-\n\nréndam viam, * a summo cælo\negréssio ejus :\n\nEt occursus ejus usque ad\nsummum ejus : * nec est qui\nse abscóndat a calóre ejus.\n\nLex Dómini immaculáta convértens ánimas : * testimónium\nDómini fidéle, sapiéntiam pr&-\nstans párvulis. \"\n\nJustitiæ Dómini rectae, leti\nficántes corda : * praecéptum\nDómini lucidum, illuminans\nóculos.",
+ "chars": 2329,
+ "word_count": 383,
+ "mean_conf": 89.31,
+ "weak_pct": 6.53,
+ "weak_words": [
+  [
+   58.9,
+   "Perfüsa"
+  ],
+  [
+   54.1,
+   "BEATA"
+  ],
+  [
+   0.0,
+   "BrATA"
+  ],
+  [
+   63.3,
+   "süscipe."
+  ],
+  [
+   39.2,
+   "szecula."
+  ],
+  [
+   53.5,
+   "dasti,"
+  ],
+  [
+   62.8,
+   "E."
+  ],
+  [
+   50.9,
+   "MC"
+  ],
+  [
+   27.9,
+   "RC"
+  ],
+  [
+   53.5,
+   "Minuísti"
+  ],
+  [
+   49.1,
+   "tuisti"
+  ],
+  [
+   59.8,
+   "má."
+  ],
+  [
+   41.1,
+   "||."
+  ],
+  [
+   0.0,
+   "ejus,"
+  ],
+  [
+   43.2,
+   "cceli"
+  ],
+  [
+   65.6,
+   "Emmánucl,"
+  ],
+  [
+   0.0,
+   "rLrenárrant"
+  ],
+  [
+   38.3,
+   "annuntiat"
+  ],
+  [
+   0.0,
+   "firmamentum."
+  ],
+  [
+   58.1,
+   "eórum,"
+  ],
+  [
+   45.0,
+   "con-"
+  ],
+  [
+   65.7,
+   "pr&-"
+  ],
+  [
+   42.0,
+   "\""
+  ],
+  [
+   53.1,
+   "Justitize"
+  ],
+  [
+   51.4,
+   "leti"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

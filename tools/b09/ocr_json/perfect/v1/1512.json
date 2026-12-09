@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1512,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "206* BENEDI\n\nEt ne nos inducas in tentatiónem. K. Sed libera nos a\nmalo.\n\nY. Salvos fac servos tuos.\nK. Deus meus sperántes in te.\nDóminus vobíscum. Kk. Et\ncum spiritu tuo. ,\nOrémus. Oratio.\n\nDESTO Dómine supplicatióA nibus nostris, et viam famulórum tuórum in salutis\ntuæ prosperitáte dispóne : ut\ninter omnes viæ et vitae hujus\nvarietátes tuo semper protegántur auxilio. Per Christum.\nDóminum nostrum. K. Amen.\n\nSacerdos postmodum ipsos\nerectos aspergat aqua benedicta.\n\nII. BENEDICTIO\nFRATRUM ADVENIENTUM.\nFratres advenientes accipiant\nBenedictionem a Przelato aut\nab aliquo Sacerdote hoc modo:\nProstratis Fratribus advenientibus in modum venize in\nChoro, vel ante aliquod Altare, vel ante Crucifixum in Capitulo, Sacerdos qui daturus\nest Benedictionem incipiat\nPsalmum Ad te  levávi.\nPag. 202*; et qui astant eum\nprosequantur hoc modo, quod\nSacerdos solus dicat unum\nVersum et omnes astantes\n\nalium,\n\nPost Glória Patri. et Sicut\nerat. dicatur ab omnibus :\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster. |.\nsecreto. Et subjungat Sacer-\ndos prædictus :\nEt ne nos inducas in tenta. li\ntiónem. Hk. Sed líbera nos a\nmalo.\n\nY. Salvos fac servos tuos. | i\nN. Deus meus sperántes in te.\nICT IONES.\n\nL [1 e m\n-| Dóminus vobíscum. kN. Et\ncum spiritu tuo.\n\nOrémus. Oratio.\n\nISERERE, quæsumus D.\nmine, fámulis tuis : et\nquidquid eis in via subrípuit\nvisus vel audítus malae rei,\naut otiósi sermónis, totum tua\nineffábili cleméntia, et méritis\nbeatíssimæ Matris tuæ María\net sancti Patris nostri Domínici, déleas et abstérgas. Qui vivis et regnas per ómnia sacula sæculórum. Ki. Amen.\nSacerdos postmodum ipsos\nerectos aspergat aqua benedicta.\n\nIIl. BENEDICTIO\nMAGISTRI ORDINIS,\nPRIORIS PROVINCIALIS\nET PRIORIS CONVENTUALIS.\n\nSi Magister Ordinis de novo\npost susceptum magisterium\nvenit ad domum, vel etiam\npost longum tempus ex quo\nnon fuit in domo, przescito adventu Suo, cum appropinquat\nad domum, convocandi sunt\nFratres cum campana Capituli\nad Ecclesiam, ubi collocantes\nse ordinate in Choro inferiori,\nreverenter cum recipiant. Magistro Ordinis et Fratribus cum\n*o advenientibus prostratis in\nChoro in modum veniae, Sacerdos, qui major est inter\nFratres domus, stans prope\nprostratos, incipiat Psalmum\nAd te levávi., pag. 202* et\nConventus eum prosequatur\nhoc modo quod Sacerdos solus\ndicat unum Versum et totus\nConventus alium.\n\nPost Glória Patri. et Sicut\nerat. dicatur ab omnibus : Kyrit. cléison. Christe eléison.\nKyrie eléison. Pater noster.",
+ "chars": 2456,
+ "word_count": 402,
+ "mean_conf": 89.85,
+ "weak_pct": 7.21,
+ "weak_words": [
+  [
+   55.6,
+   "BENEDI"
+  ],
+  [
+   61.5,
+   "Y."
+  ],
+  [
+   32.3,
+   "Kk."
+  ],
+  [
+   15.6,
+   ","
+  ],
+  [
+   64.8,
+   "Ad"
+  ],
+  [
+   4.4,
+   "secreto."
+  ],
+  [
+   5.7,
+   "Hk."
+  ],
+  [
+   49.5,
+   "tuos."
+  ],
+  [
+   68.7,
+   "i"
+  ],
+  [
+   0.0,
+   "ICT"
+  ],
+  [
+   0.0,
+   "IONES."
+  ],
+  [
+   55.1,
+   "L"
+  ],
+  [
+   27.4,
+   "[1"
+  ],
+  [
+   12.3,
+   "e"
+  ],
+  [
+   51.1,
+   "m"
+  ],
+  [
+   60.1,
+   "kN."
+  ],
+  [
+   69.3,
+   "||"
+  ],
+  [
+   0.0,
+   "malae"
+  ],
+  [
+   67.4,
+   "|"
+  ],
+  [
+   62.8,
+   "beatíssimze"
+  ],
+  [
+   34.1,
+   "María"
+  ],
+  [
+   64.2,
+   "sa-"
+  ],
+  [
+   66.3,
+   "szeculórum."
+  ],
+  [
+   36.9,
+   "CONVENTUALIS."
+  ],
+  [
+   0.0,
+   "reverenter"
+  ],
+  [
+   66.3,
+   "€o"
+  ],
+  [
+   51.2,
+   "veniae,"
+  ],
+  [
+   49.4,
+   "Ky-"
+  ],
+  [
+   44.7,
+   "rit."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

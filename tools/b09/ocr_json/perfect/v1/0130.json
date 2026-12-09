@@ -1,0 +1,168 @@
+{
+ "volume": 1,
+ "pdf_page": 130,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "y* \"T\n\nAspice in me, et miserére\nmei, * secundum judicium diligéntium nomen tuum.\n\nGressus meos dirige secundum elóquium tuum : * et\nnon dominétur mei omnis injustitia. EE\n\nRédime me a calumniis hóminum : * ut custódiam mandáta tua.\n\nFáciem tuam illàmina super\nservum tuum : * et doce me\njustificatiónes tuas.\n\nExitus aquárum deduxérunt\nóculi mei : * quia non custodiérunt legem tuam.\n\nJustus es Dómine: * et rectum\njudícium tuum.\n\nMandásti justitiam testimónia\ntua :* et veritátem tuam nimis.\n\nTabéscere me fecit zelus\nmeus :* quia obliti sunt verba\ntua inimici mei.\n\nIgnítum elóquium tuum veheménter : * et servus tuus diléxit illud.\n\nAdolescéntulus sum ego, et\ncontémptus : * justificatiónes\ntuas non sum oblitus.\n\nJustítia tua, justitia in ætérnum : * et lex tua véritas.\n'Tribulátio, etangustia invenérunt me : * mandáta tua meditátio mca est.\n\nJEquitas testimónia tua in\natérnum : * intelléctum da\nmihi, et vivam.\n\nLAMAVI in toto corde meo,\nexáudi me Dómine : * justificatiónes tuas requíram.\n\nClamávi ad te, salvum me\nfac : * ut custódiam mandáta\ntua.\n\nPrævéni in maturitáte, et clamávi : * quia in verba tua\nsupersperávi.\n\nPraevenérunt óculi mei ad te\n\nIONAM,\n\ndiluculo : * ut meditaárer eló.\n.| quia tua.\n\nVocem meam audi secundum\nmisericórdiam tuam  Dómi.\nne : * et secundum judícium\n\n.|tuum vivifica me.\n\nAppropinquavérunt ^ perse.\nquéntes me iniquitáti : * a lege\n. autem tua longe facti sunt.\n\nPrope es tu Dómine : * et\n\nomnes viæ tuae véritas.\n\nInitio cognóvi de testimóniis\ntuis : * quia in ætérnum fun.\ndásti ea.\n\nVide humilitátem meam, et\néripe me : * quia legem tuam\nnon sum oblitus.\n\nJudica judícium meum, et\nrédime me : * propter elóquium tuum vivifica me.\n\nLonge a peccatóribus salus : *\n\nquia justificatiónes tuas non\nexquisiérunt.\n\nMisericórdiæ tuæ multæ Dómine : * secundum judícium\ntuum vivífica me.\n\nMulti qui persequuntur me,\n\net tribulant me : * a testimóniis tuis non declinávi.\n\nVidi praevaricántes, et tabescébam : * quia elóquia tua\n\nnon custodiérunt.\n\nVide quóniam mandáta tua\ndiléxi Dómine : * in misericórdia tua vivifica me.\n\nPrincipium verbórum tuórum,\nvéritas : * in ætérnum ómnia\njudícia justítiae tuae.\n\nRINCIPES persecuti sunt me\ngratis : * et a verbis tuis\nformidávit cor meum. :\nLetábor ego super elóquia\ntua : * sicut qui invénit spólia\nmulta.\nIniquitátem ódio hábui, et\nabominátus sum : * legem\n[autem tuam diléxi.",
+ "chars": 2359,
+ "word_count": 421,
+ "mean_conf": 88.39,
+ "weak_pct": 9.03,
+ "weak_words": [
+  [
+   62.4,
+   "y*"
+  ],
+  [
+   58.7,
+   "tuum."
+  ],
+  [
+   42.3,
+   "EE"
+  ],
+  [
+   15.2,
+   "illàmina"
+  ],
+  [
+   69.2,
+   "Mandásti"
+  ],
+  [
+   29.8,
+   "justitia"
+  ],
+  [
+   48.4,
+   "'Tribulátio,"
+  ],
+  [
+   44.8,
+   "etangüstia"
+  ],
+  [
+   52.7,
+   "JEquitas"
+  ],
+  [
+   47.9,
+   "atérnum"
+  ],
+  [
+   44.3,
+   "Praevenérunt"
+  ],
+  [
+   6.0,
+   "—————"
+  ],
+  [
+   7.7,
+   "IONAM,"
+  ],
+  [
+   3.0,
+   "—————————"
+  ],
+  [
+   61.2,
+   "|"
+  ],
+  [
+   68.9,
+   "dilüculo"
+  ],
+  [
+   25.4,
+   "meditaárer"
+  ],
+  [
+   64.6,
+   "tuam"
+  ],
+  [
+   66.9,
+   " Dómi."
+  ],
+  [
+   57.5,
+   ".|tuum"
+  ],
+  [
+   38.4,
+   "^"
+  ],
+  [
+   36.0,
+   "|quéntes"
+  ],
+  [
+   67.8,
+   "."
+  ],
+  [
+   27.6,
+   "omnes"
+  ],
+  [
+   39.7,
+   "tuae"
+  ],
+  [
+   58.2,
+   "Initio"
+  ],
+  [
+   43.7,
+   "oblitus."
+  ],
+  [
+   66.9,
+   ":"
+  ],
+  [
+   66.9,
+   "*"
+  ],
+  [
+   22.2,
+   "praevaricántes,"
+  ],
+  [
+   34.1,
+   "justítiae"
+  ],
+  [
+   22.6,
+   "tuae."
+  ],
+  [
+   59.6,
+   "tuis"
+  ],
+  [
+   35.1,
+   "Letábor"
+  ],
+  [
+   28.6,
+   "|"
+  ],
+  [
+   28.6,
+   "multa."
+  ],
+  [
+   41.2,
+   "ódio"
+  ],
+  [
+   0.0,
+   "———"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

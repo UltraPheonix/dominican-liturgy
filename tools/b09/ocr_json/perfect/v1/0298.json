@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 298,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "212 IN. NATIVIT.\n\nautem génuit Salmon. Salmon\nautem génuit Booz de Rahab.\nBooz autem génuit Obed ex\nRuth. Obed autem génuit Jesse. Jesse autem génuit David\nregem, David autem rex génuit Salomónem cx ea, quæ\nfuit Uríæ, Sálomon autem génuit Róboam. Róboam autem\ngénuit Abíam. Abías autem\ngénuit Asa. Asa autem génuit\nJósaphat. Jósaphat autem génuit Joram. Joram autem génuit Ozíam. Ozias autem génuit Jóatham. Jóatham autem.\ngénuit Achaz. Achaz autem\ngénuit Ezechíam. Ezechias autem génuit Manássen. Manásses autem génuit Amon. Amon\nautem génuit Josíam. Josías\nautem génuit Jechoníam, et\nfratres ejus in transmigratióne\nBabylónis. Et post transmigratiónem Babylónis : Jechonías génuit Saláthiel, Saláthiel\nautem génuit Zoróbabel. Zoróbabel autem génuit Abiud.\nAbiud autem génuit Elíacim.\nEliacim autem génuit Azor.\nAzor autem génuit Sadoc. Sadoc autem génuit Achim.\nAchim autem génuit Eliud.\nEliud autem génuit Eléazar.\nEléazar autem génuit Mathan.\nMathan autem génuit Jacob.\nJacob autem génuit Joseph\nvirum Maríæ, de qua natus est\nJesus, qui vocátur Christus,\nCanticum Te Deum., pag.16.\n.\" Finito Te Deum., si Missa\nimmediate non sequatur, dicatur:\n\nY. Puer natus est nobis.\nkr. Et filius datus est nobis,\n. X. Deus in adjutórium meum\ninténde, ly. Dómine ad adjuvándum .me festína. Glória\nPatri... Sicut erat... Alleluia.\nATE DOMINI.\n\nAEG\nAD LAUDES\n\nET PER HORAS ANTIPHON.,\n\n1. Quem vidístis pastóres qr.\ncite : annuntiáte nobis in terris\nquis appáruit. Natum vídimus\net choros Angelórum collau:\ndántes Dóminum, alleluia, aj.\nleluia. Psalmus Dóminus re.\ngnávit. cum ceteris, pag. 1.\n\n2. Génuit puérpera Regem,\ncui nomen zaetérnum : et gáudia matris habens cum virginitátis honóre, nec primam si.\nmilem visa est, nec habére se.\nquéntem, alleluia.\n\n3. Angelus ad pastóres ait :\nAnnuntio vobis gáudium magnum : quia natus est vobis\nhódie Salvátor mundi, alleluia.\n\n4. Facta est cum Angelo\nmultitudo cæléstis exércitus,\nlaudántium Deum, et dicéntium : Glória in excélsis Deo,\net in terra pax homínibus bona voluntátis, alleluia.\n\n5. Párvulus filius hódic natus\nest nobis, et vocábitur Deus,\nFortis, alleluia, alleluia.\n\nNon dicatur Capitulum, neque\nHymnus neque Y., sed immediate post quintam Antiphonam dicatur ad Benedictus\nAna. Glória in excélsis Deo,\net in terra pax homínibus bonae voluntátis, alleluia, alleluia.\n\nDóminus vobíscum. HN. Ft\ncum spiritu tuo.\n\nOrémus, Oratio.\n\n( ^CONCEDE, quaesumus omní-\n\npotens Deus : ut nos Unigéniti tui nova per carnem\nNatívitas liberet, quos sub\npeccáti jugo vetusta sérvitus\ntenet. Per eumdem.\n\no —À",
+ "chars": 2537,
+ "word_count": 414,
+ "mean_conf": 89.26,
+ "weak_pct": 7.97,
+ "weak_words": [
+  [
+   65.2,
+   "quz"
+  ],
+  [
+   64.2,
+   "Ozias"
+  ],
+  [
+   52.8,
+   "autem."
+  ],
+  [
+   67.2,
+   "nías"
+  ],
+  [
+   67.2,
+   "Eliud"
+  ],
+  [
+   53.7,
+   ".\""
+  ],
+  [
+   69.9,
+   "tur:"
+  ],
+  [
+   54.9,
+   "kr."
+  ],
+  [
+   45.3,
+   "."
+  ],
+  [
+   58.2,
+   "X."
+  ],
+  [
+   66.3,
+   "meum"
+  ],
+  [
+   59.0,
+   "inténde,"
+  ],
+  [
+   32.6,
+   "AEG"
+  ],
+  [
+   35.3,
+   "ANTIPHON.,"
+  ],
+  [
+   48.1,
+   "vidístis"
+  ],
+  [
+   69.3,
+   "qr."
+  ],
+  [
+   43.6,
+   "vídimus"
+  ],
+  [
+   14.1,
+   "collau:"
+  ],
+  [
+   58.9,
+   "lelüia."
+  ],
+  [
+   54.7,
+   "zaetérnum"
+  ],
+  [
+   53.9,
+   "czeléstis"
+  ],
+  [
+   62.5,
+   "exércitus,"
+  ],
+  [
+   25.4,
+   "allelüia,"
+  ],
+  [
+   29.9,
+   "Capitulum,"
+  ],
+  [
+   29.9,
+   "neque"
+  ],
+  [
+   57.7,
+   "imme-"
+  ],
+  [
+   31.1,
+   "nae"
+  ],
+  [
+   68.7,
+   "HN."
+  ],
+  [
+   51.8,
+   "("
+  ],
+  [
+   43.5,
+   "^CONCEDE,"
+  ],
+  [
+   61.2,
+   "omní-"
+  ],
+  [
+   10.0,
+   "o"
+  ],
+  [
+   10.0,
+   "—À"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 1355,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "COMMUNE UNIUS MART\n\nCOMMUNE\nUNIUS MARTYRIS\n\nNON PONTIFICIS.\n\nOmnia ut in Communi unius\nMartyris Pontificis, praeter hic\nposita. .\nOratio.\n\npESTO Dómine supplicatió-\n\nnibus nostris : ut qui ex\n\niniquitáte nostra reos nos esse\ncognóscimus, beáti N, Mártyris tui intercessióne liberémur.\nPer. * Alia Oratio.\n\nRJESTA, quaesumus omnípoP tens Deus : ut qui beáti N.\nMártyris tui natalítia cólimus,\na cunctis malis imminéntibus\nejus intercessióne  liberémur.\nPer.\n\nIN I. NOCTURNO.\n\nDe Epistola beáti Pauli\nApóstoli ad Romános.\nLectio j. Cap. 8.\n\nXISTIMO quod non sunt\ncondigna passiónes hujus\ntémporis ad futuram glóriam,\nquæ revelábitur in nobis. Nam\nexspectátio creaturæ revelationem filiorum Dei exspéctat.\nVanitáti enim creatura subjécta est non volens, sed propter\neum, qui subjécit eam in spe :\nquia et ipsa crcatura liberábitur a servitute corruptiónis in\nlibertátem glóriæ filiórum Dei.\nLectio ij. .\n\nSONUS enim quod omnis\ncreatura ingemiscit, et pàárturit usque adhuc. Non solum\nautem illa, sed et nos ipsi primítias spíritus habentes : et ipsi\nintra nos gémimus adoptiónem filiórum Dei exspectántes,\nredemptiónem córporis nostri.\nSpe enim salvi facti sumus.\n\nLI.\nYRIS NON PONTIFICIS. — 49*\n\nSpes autem, quæ vidétur, non\nest spes : nam quod videt quis,\nquid sperat? Si autem quod\nnon vidémus, sperámus : per\npatiéntiam exspectámus.\nLectio iij.\n\nTER autem et Spiritus\n\nádjuvat infirmitátem nostram : nam quid orémus, sicut\nopórtet, nescímus : sed ipse\nSpíritus póstulat pro nobis gemítibus inenarrabilibus. Qui\nautem scrutátur corda, scit\nquid desideret Spíritus : quia\nsecundum Deum póstulat pro\nsanctis. Scimus autem quóniam diligéntibus Deum ómnia\ncooperántur in bonum, iis, qui\nsecundum propósitum vocáti\nsunt sancti.\n\nIN II. NOCTURNO.\n\nSermo sancti Augustíni\nEpíscopi.\n(Serm. 44. de Sanctis.)\nLectio iv.\nRIUMPHALIS beáti Mártyris N. dies hódie nobis anniversária celebritáte recurrit :\ncujus glorificatióni sicut congáudet Ecclésia, sic ejus propónit sequénda vestigia. Si\nenim compátimur, et conglorificábimur. In cujus glorióso\nagóne duo nobis praecipue\nconsideránda sunt : induráta\nvidélicet tortóris saevitia, et\nMártyris invícta patiéntia. Saevítia tortóris, ut eam detestémur : patiéntia Mártyris, ut\neam imitémur.\n\nLectio v.\nLoRiosus Christi athléta\nnon exhórruit cárcerem :\nad imitatiónem Cápitis sui tolerávit probra, sustínuit irrisiónes, flagélla non timuit :",
+ "chars": 2376,
+ "word_count": 370,
+ "mean_conf": 90.85,
+ "weak_pct": 6.22,
+ "weak_words": [
+  [
+   0.0,
+   "-—"
+  ],
+  [
+   61.0,
+   "Mártyris"
+  ],
+  [
+   64.5,
+   "intercessióne"
+  ],
+  [
+   61.5,
+   " liberémur."
+  ],
+  [
+   66.5,
+   "Epistola"
+  ],
+  [
+   66.3,
+   "quae"
+  ],
+  [
+   8.8,
+   "creatürze"
+  ],
+  [
+   68.9,
+   "filiorum"
+  ],
+  [
+   62.8,
+   "crcatüra"
+  ],
+  [
+   67.4,
+   "liberábi-"
+  ],
+  [
+   0.0,
+   "."
+  ],
+  [
+   42.4,
+   "SONUS"
+  ],
+  [
+   59.8,
+   "pàár-"
+  ],
+  [
+   28.6,
+   "habentes"
+  ],
+  [
+   45.9,
+   "LI."
+  ],
+  [
+   64.1,
+   "—"
+  ],
+  [
+   17.9,
+   "TER"
+  ],
+  [
+   64.1,
+   "no-"
+  ],
+  [
+   69.3,
+   "II."
+  ],
+  [
+   46.9,
+   "praecipue"
+  ],
+  [
+   57.3,
+   "detesté-"
+  ],
+  [
+   40.0,
+   "LoRiosus"
+  ],
+  [
+   69.0,
+   "Cápitis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

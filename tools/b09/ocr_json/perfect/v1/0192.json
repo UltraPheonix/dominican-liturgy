@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 192,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "106 FERIA SEXTA /\n\nDóminum, qui fecit nos. *\nQuia ipse est Dóminus Deus\nnoster : j\n\nEt nos pópulus páscuæ ejus,\net oves manus ejus. * Hódie si\nvocem ejus audiécritis, nolíte\nobduráre corda vestra;\n\nSicut in irritatióne secundum\ndiem tentatiónis in desérto : *\nubi tentavérunt me patres vestri, * probavérunt me, et vidérunt ópera mea.\n\nQuadragínta annis offénsus\nfui generatióni illi, * et dixi :\nSemper hi errant corde.\n\nEt isti non cognovérunt vias\nmeas : 9 ut jurávi in ira\nmea : * Si introíbunt in réquiem meam.\n\nPsalmus 9s.\n\nCantate Dómino cánticum.\nC novum :* cantáte Dómino\nomnis terra.\n\nCantáte Dómino, et benedícite nómini ejus : * annuntiáte de die in diem salutáre\nejus.\n\nAnnuntiáte inter gentes glóriam ejus, * in ómnibus pópulis mirabilia ejus.\n\nQuóniam magnus Dóminus,\net laudábilis nimis : * terríbilis\nest super omnes deos.\n\nQuóniam omnes dii géntium\ndaemónia : * Dóminus autem\nccelos fecit.\n\nConféssio, et pulchritudo in\nconspéctu ejus : * sanctimónia,\net magnificéntia in sanctificatióne ejus.\n\nAfférte Dómino pátriæ géntium, * afférte Dómino glóriam\net honórem : * afférte Dómino\nglóriam nómini ejus.\n\nTóllite hóstias, et introíte in\nátria ejus : *adoráte Dóminum\nin átrio sancto ejus.\n^D MATUTINUM. e]\na —O— M\n\nCommoveátur a fácie eju;\nunivérsa terra : * dicite jn\ngéntibus quia Dóminus re.\ngnávit.\n\nEtenim corréxit orbem terra\nqui non commovébitur : * judicábit pópulos in æquitáte.\n\nLæténtur celi, et exsultet terra, $ commoveátur mare, et\nplenitudo ejus : * gaudébunt\ncampi, et ómnia, qua in eis\nsunt.\n\nTunc exsultábunt ómnia ligna\nsilvárum a fácie Dómini, quia\nvenit :*quóniam venit judicáre\nterram.\n\nJudicábit orbem terre in\nequitáte, * et pópulos in veritáte sua.\n\nPsalmus 96.\n\nOMINUS regnávit, exsuultet\nterra : * lceténtur ínsule\nmultae.\n\nNubes, et calígo in circuitu\nejus : * justitia, et judicium\ncorréctio sedis ejus.\n\nIgnis ante ipsum pr:zecédet, *\net inflammábit in circuitu inimícos ejus.\n\nIlluxérunt fulgura ejus orbi\nterræ : * vidit, et commóta est\nterra.\n\nMontes, sicut cera fluxérunt a\nfácie Dómini : * a fácie Dómini\nomnis terra.\n\nAnnuntiavérunt caeli justitiam ejus : * et vidérunt omnes\npópuli glóriam ejus. '\nConfundántur omnes, qu!\nadórant sculptília : * et qui\ngloriántur in simulácris suis. .\nAdoráte eum omnes Angeli\nejus : * audívit, et laetáta est\nSion.\n\nEt exsultavérunt fíliae Judæ, * propter judícia tua D\nmine :",
+ "chars": 2363,
+ "word_count": 406,
+ "mean_conf": 88.71,
+ "weak_pct": 7.64,
+ "weak_words": [
+  [
+   33.2,
+   "/"
+  ],
+  [
+   40.2,
+   "j"
+  ],
+  [
+   44.3,
+   "páscuze"
+  ],
+  [
+   44.7,
+   "audiécritis,"
+  ],
+  [
+   62.0,
+   "9"
+  ],
+  [
+   61.5,
+   "cánticum."
+  ],
+  [
+   32.6,
+   "daemónia"
+  ],
+  [
+   23.0,
+   "ccelos"
+  ],
+  [
+   19.7,
+   "pátriz"
+  ],
+  [
+   50.3,
+   "€"
+  ],
+  [
+   45.0,
+   "^D"
+  ],
+  [
+   40.1,
+   "e]"
+  ],
+  [
+   42.4,
+   "a"
+  ],
+  [
+   0.0,
+   "—O—"
+  ],
+  [
+   25.7,
+   "M"
+  ],
+  [
+   64.6,
+   "eju;"
+  ],
+  [
+   66.1,
+   "zequitáte."
+  ],
+  [
+   69.5,
+   "Lzeténtur"
+  ],
+  [
+   9.6,
+   "celi,"
+  ],
+  [
+   0.0,
+   "equitáte,"
+  ],
+  [
+   52.8,
+   "exsuültet"
+  ],
+  [
+   33.7,
+   "lceténtur"
+  ],
+  [
+   14.5,
+   "ínsule"
+  ],
+  [
+   45.1,
+   "judicium"
+  ],
+  [
+   20.1,
+   "pr:zecédet,"
+  ],
+  [
+   14.7,
+   "caeli"
+  ],
+  [
+   0.0,
+   "'"
+  ],
+  [
+   45.1,
+   "omnes,"
+  ],
+  [
+   53.4,
+   "."
+  ],
+  [
+   44.4,
+   "laetáta"
+  ],
+  [
+   15.7,
+   "fíliae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

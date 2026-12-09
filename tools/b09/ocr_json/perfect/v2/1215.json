@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 1215,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "COMMUNE UNIUS SANCT.\n\nnas laudes nolunt. Hi nimirum\nglóriam suam non in ore hóminum ponunt, sed intra consciéntiam cóntegunt. Et sunt|.\nplerique, qui corpus per abstinéntiam affligunt, sed de ipsa |.\nsua abstinéntia humános favóres éxpetunt.\n\nRi. ix. Regnum mundi, et omnem ornátum saeculi contém- |.\npsi propter amórem Dómini\nmei Jesi Christi : *Quem vidi, |:\nquem amávi, In quem crédidi,\nquem diléxi. Y. Éructávit cor\nmeum verbum bonum : dico|:\nego ópera mea regi. — Quem\nvidi. Glória. In quem crédidi.\n\n* Hic eadem Homilia dici:\npotest in festo unius Virginis|\n\nf et Martyris.\n\nCOMMUNE UNIUS SANCT,E\n\nMARTYRIS TANTUM.\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Dum es- |.\n\nset rex in accubitu suo, nardus |:\nmea dedit odórem suavitátis.\n\nCapitulum. Eccli. 51.\n\nONFITEEOR tibi Dómine\nrex,etcollaudábo te Deum\nsalvatórem meum. Confitébor\nnómini tuo : quóniam adjutor\net protéctor factus es mihi, et\nliberásti corpus meum a perditióne.\n\nK. Grata facta est a Dómino\nin certámine, quia apud Deum\net apud hómines glorificáta\nest : in conspéctu príncipum\nloquebátur sapiéntiam, * Et\nDóminus ómnium diléxit eam. | :\nV. Erécta namque in virtutis|-\nculmine, torménta derisit, prae- |-\nmia calcávit. — Et Dóminus.\nClória. Et Dóminus, :\n\nJE MARTVRIS TANTUM. ror*\n\nHymnus,\nHs obténtu Deus alme\nnostris\nParce jam culpis, vitia remittens :\nQuo tibi puri resonémusalmum\nPéctoris hymnum.\nGLORIA Patri, genitæque\nProli,\nEt tibi compar utriusque semper\nSpiritus alme, Deus unus, omni\nTémpore sæcli. Amen.\n\nY. Diffusa est grátia in lábiis\ntuis. E, Proptérea benedixit te\nDeus in zetérmuim.\n\nAd Magnificat Ana. Veni\nelécta mea, et ponam in te\nthronum meum : quia concupivit Rex spéciem tuam.\n\nOratio.\nDs qui inter cétera poténticze tuæ mirácula,étiam\nin sexu frágili victóriam martyrii contulisti : concéde propitius, ut qui beatae. N. Mártyris\ntuæ natalítia cólimus, per ejus\nad te exémpla gradiámur. Per.\nAD MATUTINUM.\n\nInvitatorium. Laudémus\nDeum nostrum * In confessióne beátæ N.\n\nHymnus Hujus obténtu.; ut\nin j. Vesperis.\n\nPsalmi, Antiphon: super\nPsalmos et YY. in tribus Nocturnis sicut in Communi unius\nSanctae nec Virginis nec Martyris, pag. 105* et sequentibus.\n\netera ut infra.\n\nIN I. NOCTURNO,\n\nLectiones Confitébor tibi Dómine rex., ut in Communi\nunius Virginis et Martyris,\npag.89*. Et dicantur una cum\ntribus Responsoriis quæ lisdem\nLectionibus annexa sunt.",
+ "chars": 2347,
+ "word_count": 392,
+ "mean_conf": 89.08,
+ "weak_pct": 7.65,
+ "weak_words": [
+  [
+   45.2,
+   "sciéntiam"
+  ],
+  [
+   45.2,
+   "cóntegunt."
+  ],
+  [
+   35.8,
+   "sunt|."
+  ],
+  [
+   30.5,
+   "Ri."
+  ],
+  [
+   67.0,
+   "ix."
+  ],
+  [
+   55.7,
+   "saeculi"
+  ],
+  [
+   61.5,
+   "Jesi"
+  ],
+  [
+   65.3,
+   "|:"
+  ],
+  [
+   52.4,
+   "Y."
+  ],
+  [
+   68.2,
+   "Éructávit"
+  ],
+  [
+   19.9,
+   "dici:"
+  ],
+  [
+   44.6,
+   "f"
+  ],
+  [
+   58.8,
+   "SANCT,E"
+  ],
+  [
+   53.8,
+   "|:"
+  ],
+  [
+   10.5,
+   "K."
+  ],
+  [
+   54.2,
+   "virtütis|-"
+  ],
+  [
+   58.2,
+   ":"
+  ],
+  [
+   69.7,
+   "|"
+  ],
+  [
+   0.0,
+   "ror*"
+  ],
+  [
+   61.3,
+   "Hs"
+  ],
+  [
+   7.3,
+   "GLORIA"
+  ],
+  [
+   32.5,
+   "Y."
+  ],
+  [
+   67.9,
+   "E,"
+  ],
+  [
+   38.7,
+   "zetérmuim."
+  ],
+  [
+   36.6,
+   "pivit"
+  ],
+  [
+   34.7,
+   "Ds"
+  ],
+  [
+   54.9,
+   "ténticze"
+  ],
+  [
+   0.0,
+   "beatae."
+  ],
+  [
+   35.5,
+   "Antiphon:"
+  ],
+  [
+   56.4,
+   "Sanctae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

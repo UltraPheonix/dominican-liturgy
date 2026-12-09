@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 789,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "DIE VIII. D\n\nIN CONCEPTION\n\nB. MARLE\nTOTUM DL\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Tota\npulchra es María, et mácula\noriginális non est in te. Psalmus Laudáte pueri. cum ceteris, pag. 145. i\nCapitulum. Prov. 8.\nOMINUS possédit me in iniD tio viárum suárum, àntequam quidquam fáceret a principio. Ab aetérno ordináta sum,\net ex antíquis ántequam terra\nfieret. Nondum erant abyssi,\net ego jam concépta eram.\nE. Elégit Maríam Deus, et\nreelégit eam, et creávit eam\nIn Spiritu sancto :* Ideo nihil\ninquinátum in eam incurrit.\nY. Dedit Maríae Dóminus protectiónem salutis suæ, et déxtera sua suscépit eam, — Ideo.\nGlória. Ideo.\nHymnus.\nHiz genuflectitur\nusque ad Sumens illud Avc.\nVE maris stella,\nDei Mater alma,\nAtque semper Virgo,\nFelix ezeli porta.\nSUMENS illud Ave\nabriélis ore,\nFunda nos in pace,\nutans nomen Hevæ.\nSOLVE vincla reis,\nFrofer lumen cæcis :\nMala nostra pelle,\nona cuncta posce.\n\nE ne\n\nECEMBRIS.\n\nHIMMACULATA\n\nVIRGINIS.\n)UPLEX.\n\nMONSTRA te esse matrem :\nSumat per te preces\nfui pro nobis Natus\nulit esse tuus.\n\nVinco singuláris,\n\nInter omnes mitis,\nNos culpis solutos\nMites fac et castos.\n\nVITAM praesta puram,\n\nlter para tutum :\n\nUt vidéntes Jesum\nSemper collazetémur.\n\nSiT laus Deo Patri,\nSummo Christo decus,\nSpiritui sancto,\n\nTribus honor unus. — Amen.\n\nY. Immaculáta Concéptio est\nhódie sanctae Mariæ Virginis.\nE. Quz serpéntis caput virgineo pede contrivit.\n\nAd Magnificat Ana. Beátam\nme dicent omnes generatiónes :\nquia fecit mihi magna qui potens est, alleluia. Oratio.\n\nDeus, qui Unigéniti tui Ma-\n\ntrem ab origináli culpa in\nsua Conceptióne mirabiliter\npraeservásti : da, quaesumus, ut\nsua nos intercessióne munitos,\ncorde mundos fácias suae interéssc festivitáti, Per etuimdem.\n\nAD COMPLETORIUM.\nSuper Psalmos Afua. Virgo\nMaría, non est tibi símilis nata\nin mundo inter mulíeres, florens ut rosa, fragrans sicut lílium : ora pro nobis sancta Dei\nGénitrix.",
+ "chars": 1878,
+ "word_count": 318,
+ "mean_conf": 89.39,
+ "weak_pct": 8.18,
+ "weak_words": [
+  [
+   54.4,
+   "DL"
+  ],
+  [
+   58.5,
+   "originális"
+  ],
+  [
+   51.1,
+   "i"
+  ],
+  [
+   65.8,
+   "ini-"
+  ],
+  [
+   39.8,
+   "reelégit"
+  ],
+  [
+   49.8,
+   "genuflectitur"
+  ],
+  [
+   68.6,
+   "Frofer"
+  ],
+  [
+   55.4,
+   "ona"
+  ],
+  [
+   50.4,
+   "E"
+  ],
+  [
+   20.5,
+   "ne"
+  ],
+  [
+   36.5,
+   "|Sumat"
+  ],
+  [
+   29.3,
+   "fui"
+  ],
+  [
+   32.2,
+   "ulit"
+  ],
+  [
+   49.7,
+   "|"
+  ],
+  [
+   66.2,
+   "VITAM"
+  ],
+  [
+   64.3,
+   "praesta"
+  ],
+  [
+   13.3,
+   "collazetémur."
+  ],
+  [
+   47.7,
+   "SiT"
+  ],
+  [
+   63.7,
+   "Spiritui"
+  ],
+  [
+   51.5,
+   "alleluia."
+  ],
+  [
+   54.0,
+   "|praeservásti"
+  ],
+  [
+   67.1,
+   "éssc"
+  ],
+  [
+   14.4,
+   "etüimdem."
+  ],
+  [
+   57.0,
+   "Afüa."
+  ],
+  [
+   47.3,
+   "lí-"
+  ],
+  [
+   66.1,
+   "lium"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.66
+}

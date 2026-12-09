@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 945,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "IN OCTAVA S. PF.\n\nLectio iij.\nTNsIGNIS sectátor crucifixi\nTies vir Dei Franciscus a\n\nsue conversiónis primórdiis\n\ntanta disciplinæ rigiditáte car-\nnem crucifigébat cum  vítiis,\n\nmotusque sensuáles tam stri-\n\ncta frenábat modéstiæ lege,\n\nut vix necessária sumeret sus-\n\ntentatióni naturæ. Nam cocta\n\ncibária sanitátis témpore vix\n\nadmittébat, et raro; admíssa|\nvero, aut commistióne cineris\nintérdum faciébat amára, aut\náqguei superinfusióne liquóris\nut plárimum reddébat insipida. Quam vero districtam in\npotu parcitátem serváverit,\ncarnem suam a vino ábstrahens, ut. transférret ánimam\nad sapiéntiæ lucem, hinc líquido valémus advértere, quod\net de aqua frígida, cum sitis\nestuábat ardóre, vix audébat\nad sufficiéntiam bibere. Nuda\nhumus, ut ssepius, lectus erat\nlassáto corpusculo : cervical,\nlapis vel lignum; vestísque\nsimplex, rugósa et hispida,\n\nteguméntum : pro ea quod experiéntia certa didicerat, hostes malígnos duris et ásperis\nin fugam convérti; delicátis\nautem et móllibus ad tentándum fórtius animári.\n\nIN OCTAVA S.P.N. FRANCISCI.\nSOLEMNE.\nAD I. VESPERAS.\n\n* Si Octava S. P. N. Francisci\nprimas Vesperas a Capitulo\nhabuerit, Capitulum, Hymnus,\nW., Antiphona ad Magnificat\net Oratio dicantur ut in primis\nVesperis Festi, pag. 554.\n\nAD MATUTINUM.\nInvitatorium et Hymnus ut\nin Festo, pag. 855.\n\n7 Qua in tribus Nocturnis hic\nposita nonsunt fiant ut in Festo.\nIN I. NOCTURNO.\nLectiones de Scriptura cur-\n\nrente.\n\nIN II. NOCTURNO.\n\nLectio iv.\n\nANCTUS Franciscus tráns-\n\nitum: suum longe ante praescivit : diéque óbitus imminénte, dixit frátribus, sui córporis tabernáculum deponéndum in próximo, quemádmodum demonstrátum sibi fuerat\na Christo. Biénnio ítaque ab\nimpressióne sacrórum  Stigmatum, anno vidélicet a sua\nconversióne vigésimo, ad sanctam Mariam de Portiuncula\nse deférri popóscit : ut ubi, per\nVirginem Matrem Dei, spiritum concéperat perfectiónis et\ngrátiæ, ibidem mortis soluto\ndébito, ad bravium perveniret\nretributiónis ætérnæ, Perductus autem ad locum przefátum, ut veritátis exémplo\nmonstráret quod nihil erat ei\ncommuune cum mundo, in illa\ninfirmitáte tam gravi super\nnudam humum se totum nudátum depósuit : quatenus\nhora illa extréma, in qua póterat adhuc hostis irásci, nudus\nluctarétur cum nudo. Décubans sic in terra et pulvere nudátus athléta, manu sinistra\ndextri láteris vulnus, ne viderétur, obtéxit : faciéque seréna\nsólito more leváta in cœlum,iriténdens illiglórizetotus,magnifcáre ccepit. Altissimum, pro\neo quod expeditus ab ómnibus,\nliber jam transiret ad ipsum.",
+ "chars": 2503,
+ "word_count": 391,
+ "mean_conf": 88.88,
+ "weak_pct": 8.7,
+ "weak_words": [
+  [
+   59.3,
+   "PF."
+  ],
+  [
+   33.1,
+   "TNsIGNIS"
+  ],
+  [
+   61.0,
+   "rigiditáte"
+  ],
+  [
+   57.1,
+   "crucifigébat"
+  ],
+  [
+   68.8,
+   "modéstize"
+  ],
+  [
+   51.1,
+   "natürze."
+  ],
+  [
+   45.5,
+   "admíssa|"
+  ],
+  [
+   58.7,
+   "áqguei"
+  ],
+  [
+   67.6,
+   "serváverit,"
+  ],
+  [
+   65.4,
+   "advértere,"
+  ],
+  [
+   56.8,
+   "estuábat"
+  ],
+  [
+   60.5,
+   "ssepius,"
+  ],
+  [
+   39.8,
+   "et"
+  ],
+  [
+   51.6,
+   "didicerat,"
+  ],
+  [
+   4.6,
+   "S.P.N."
+  ],
+  [
+   4.6,
+   "FRANCISCI."
+  ],
+  [
+   53.1,
+   "N."
+  ],
+  [
+   63.8,
+   "Hymnus,"
+  ],
+  [
+   37.3,
+   "554."
+  ],
+  [
+   65.1,
+   "."
+  ],
+  [
+   53.9,
+   "7"
+  ],
+  [
+   53.5,
+   "Qua"
+  ],
+  [
+   62.2,
+   "Festo."
+  ],
+  [
+   9.4,
+   "itum:"
+  ],
+  [
+   65.0,
+   " Stig-"
+  ],
+  [
+   0.0,
+   "perveniret"
+  ],
+  [
+   50.7,
+   "zetérnze,"
+  ],
+  [
+   65.2,
+   "prze-"
+  ],
+  [
+   44.0,
+   "commuüne"
+  ],
+  [
+   55.8,
+   "infirmitáte"
+  ],
+  [
+   0.0,
+   "quatenus"
+  ],
+  [
+   60.0,
+   "czelum,iri-"
+  ],
+  [
+   55.0,
+   "illiglórizetotus,magni-"
+  ],
+  [
+   53.5,
+   "fcáre"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.66
+}

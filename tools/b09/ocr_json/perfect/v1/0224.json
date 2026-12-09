@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 224,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 201.0,
+ "text": "138 FERIA SEXTA\n\nEt Og regem Basan : * quóniam in ætérnum misericórdia\nejus.\n\nEt dedit terram córum hereditátem : * quóniam in ætérnum misericórdia ejus.\nHereditátem — Israel servo\nsuo : * quóniam in ætérnum\nmisericórdia ejus.\n\nQuia in humilitáte nostra memor fuit nostri : * quóniam in\naetérnum misericórdia ejus. —\n\nEt redémit nos ab inimícis nóstris : * quóniam in ætérnum\nmisericórdia ejus.\n\nQui dat escam omni carni : *\nquóniam in cetérnum misericórdia ejus.\n\nConfitémini Deo celi : * quóniam in ætérnum misericórdia\nejus.\n\nConfitémini Dómino dominórum : * quóniam in ætérnum\nmisericórdia ejus.\n\nAua. Quóniam in ætérnum\nmisericórdia ejus.\n\nPsalmus 136.\n\nUPER flumina Babylónis, il- '\n\nlic sédimus et flévimus : *\n\ncum recordarémur Sion :\n\nIn salícibus in médio ejus, *\nsuspéndimus órgana nostra.\n\nQuiaillicinterrogavérunt nos,\nqui captívos duxérunt nos, *\nverba cantiónum :\n\nEt qui abduxérunt nos : *\nHymnum cantáte nobis decánticis Sion.\n\nQuómodo cantábimus cánticum Dómini * in terra aliéna ?\n\nSi oblítus fuero tui Jerusalem, * oblivióni detur déxtera\nmea.\n\nAdhæreat lingua mea fáucibus meis, * si non memínero\ntui :\n\nSi non proposuero Jeruusa-\n—X\nAD VESPERAS.\n\nlem, * in princípio letitia,\nmeæ.\n\nMemor esto Dómine filiórum\nEdom, * in die Jerusalem :\n\nQui dicunt : Exinanite, exina.\nnite * usque ad fundaméntum\nin ea.\n\nFilia Babylónis mísera : * be4.\ntus, qui retribuet tibi retribu.\ntiónem tuam, quam retribuisti\nnobis.\n\nBeátus qui tenébit, * et al.\nlidet párvulos tuos ad pe.\ntram.\n\nAna. Hymnum cantáte nobis\nde cánticis Sion.\n\nAB OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAd Maguificat Ana. Depósuvit\npoténtes sanctos persequéntes:\net exaltávit humiles Christum\nconfiténtes.\n\nCetera pro Tempore ut in Vesperis Feriæ secundæ pag. 131.\n\n, et pag. 132.\n\nFERIA SEXTA\nAD VESPERAS.\nPsalmus 137.\nC'oxnos tibi Dómine in\ntoto corde meo :* quóniam\naudisti verba oris mei.\n\nIn conspéctu Angelórum psallam tibi : * adorábo ad templum sanctum tuum, et confitébor nómini tuo.\n\nSuper misericórdia tua, et vcritáte tua : *quóniam magnificásti super omne, nomen sanctum tuum.\n\nIn quacumque die invocávero\nte, exáudi me : * multiplicábis\nin ánima mea virtutem.\n\n—",
+ "chars": 2186,
+ "word_count": 373,
+ "mean_conf": 89.11,
+ "weak_pct": 6.7,
+ "weak_words": [
+  [
+   19.9,
+   "aetérnum"
+  ],
+  [
+   35.0,
+   "—"
+  ],
+  [
+   21.4,
+   "celi"
+  ],
+  [
+   20.4,
+   "zetérnum"
+  ],
+  [
+   62.0,
+   "'"
+  ],
+  [
+   61.6,
+   "in"
+  ],
+  [
+   61.6,
+   "terra"
+  ],
+  [
+   51.3,
+   "aliéna"
+  ],
+  [
+   51.3,
+   "?"
+  ],
+  [
+   4.5,
+   "Jeruüsa-"
+  ],
+  [
+   59.9,
+   "—X"
+  ],
+  [
+   43.0,
+   "letitia,"
+  ],
+  [
+   59.0,
+   "Jerüsalem"
+  ],
+  [
+   22.1,
+   ":"
+  ],
+  [
+   22.1,
+   "*"
+  ],
+  [
+   9.0,
+   "lidet"
+  ],
+  [
+   26.9,
+   "Depósuvit"
+  ],
+  [
+   0.0,
+   "C'oxnos"
+  ],
+  [
+   45.9,
+   "meo"
+  ],
+  [
+   45.9,
+   ":*"
+  ],
+  [
+   0.0,
+   "audisti"
+  ],
+  [
+   36.0,
+   "vc-"
+  ],
+  [
+   64.8,
+   ":"
+  ],
+  [
+   64.8,
+   "*"
+  ],
+  [
+   35.4,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.99
+}

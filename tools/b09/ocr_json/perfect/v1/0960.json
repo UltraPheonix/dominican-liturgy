@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 960,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "874 DIE I. FEBRUARII. S. K\n\nsimo sexto. Cujus festivitátem\nAlexánder Séptimus die trigésima prima Januárii celebrári\npræcépit.\nIN HI. NOCTURNO.\nHomilia in Evangelium Nolite timére pusillus grex. de\nCommuni unius Confessoris\nnon Pontificis, pag. 84*.\n\nDIE I. FEBRUARII.\nS. IGNATII\nEPISCOPI ET MARTYRIS.\nDUPLEX. Oratio.\nA, quaesumus, omnipotens\nDeus, ut qui beáti Ignátii,\nMártyris tui atque Pontíficis,\nsolémnia cólimus, ejus apud te.\nintercessiónibus — adjuvémur.\nPer.\n\nIN I. NOCTURNO.\n\nPost Cineres, Lectiones A\nMiléto. de Communi unius.\nMartyris Pontificis, pag. 40*.\n\nIN II. NOCTURNO.\n\nEx sancto Hierónymo, Libro\nde Scriptóribus ecclesiásticis.\nLectio iv.\n\nGNATIUS, Antiochénæ Ecclé-\n\nsic tértius post Petrum\nApóstolum Epíscopus, commovénte persecutiónem Trajàáno, damnátus ad béstias,\nRomam vinctus míttitur. Cumque návigans Smyrnam venísset, ubi Polycárpus, auditor\nJoánnis, Epíscopus erat, scripsit unam epistolam ad Ephésios, álteram ad Magnesiános,\ntértiam ad Trallénses, quartam\nad Romános, in qua nóbile\nRomána  Ecclésie  testimónium pérhibet, eam sanctificátam, illuminátam, Deo dignam, castissimam,  beatifiGNATII EPISC. ET MART.\n\ncándam, Spíritu sancto\nappéllaus. Inde sancte pen\npsit ad Philadelphíos, et ;4\nSmyrnzeos, *t própriam ad\nPolycárpum, comméndans ili\nAntiochénsem Ecclésiam tn\nqua et de Evangélio, quoq\nnuper a me translátum es\nsuper persóna Christi ponit\ntestimónium.\nLectio v.\n\nIGNUM autem vidétur, quia\n\ntanti Viri fécimus mentiónem, et de epístola ejus, quam\nad Romános scribit, pauca\npónere : De Syria usque ad\nRomam pugno ad béstias, in\nmari et in terra, nocte diéque\nligátus cum decem leopárdis,\nhoc est, militibus, qui me custódiunt : quibus et cum beneféceris, pejóres fiunt. Iníquitas\nautem eórum mca doctrína\nest; sed non idcirco justificátus\nsum. Utinam fruar béstiis,\nquæ mihi sunt præparáta!\nquas et oro mihi velóces esse\nad intéritum, et ad supplicia,\net állici ad comedéndum me,\nne sicut et aliórum Mártyrum,\nnon áudeant corpus attingere.\nQuod si venire noluerint, ego\nvim fáciam, ego me urgébo, ut\ndévorer. Ignóscite mihi, filíoli :\nquid mihi prosit, ego scio.\n\nLectio vj.\n\nUNC incipio Christi esse\n\ndiscípulus, nihil de his.\nquæ vidéntur, desiderans, ut\nJesum Christum — invéniam.\nIgnis, crux, béstiæ, confráctio\nóssium, membrórum divisio &\ntotius córporis contrítio, et\ntota torménta diáboli in me\nvéniant : tantum ut Christo\nfruar. Cumque jam damnatus\nessct ad béstias, et ardórc pa-\n— EBENE",
+ "chars": 2435,
+ "word_count": 375,
+ "mean_conf": 87.84,
+ "weak_pct": 10.93,
+ "weak_words": [
+  [
+   58.0,
+   "DIE"
+  ],
+  [
+   69.7,
+   "przecépit."
+  ],
+  [
+   64.2,
+   "lite"
+  ],
+  [
+   64.4,
+   "pusillus"
+  ],
+  [
+   68.8,
+   "I."
+  ],
+  [
+   39.3,
+   "omnipotens"
+  ],
+  [
+   54.3,
+   "te."
+  ],
+  [
+   69.5,
+   "A"
+  ],
+  [
+   56.2,
+   "40*."
+  ],
+  [
+   38.2,
+   "Scriptóribus"
+  ],
+  [
+   25.9,
+   "Antiochénze"
+  ],
+  [
+   53.5,
+   "sic"
+  ],
+  [
+   37.6,
+   "jàáno,"
+  ],
+  [
+   66.7,
+   "venís-"
+  ],
+  [
+   65.6,
+   "Joánnis,"
+  ],
+  [
+   33.9,
+   "Romána"
+  ],
+  [
+   63.9,
+   " Ecclésie"
+  ],
+  [
+   31.1,
+   "castissimam,"
+  ],
+  [
+   31.1,
+   " beatifi-"
+  ],
+  [
+   41.3,
+   "sancte"
+  ],
+  [
+   0.0,
+   "pen"
+  ],
+  [
+   69.4,
+   "ad"
+  ],
+  [
+   69.4,
+   "Philadelphíos,"
+  ],
+  [
+   0.0,
+   ";4"
+  ],
+  [
+   57.3,
+   "Smyrnzeos,"
+  ],
+  [
+   66.8,
+   "€t"
+  ],
+  [
+   68.4,
+   "comméndans"
+  ],
+  [
+   42.7,
+   "tn"
+  ],
+  [
+   60.5,
+   "es"
+  ],
+  [
+   42.9,
+   "Romános"
+  ],
+  [
+   64.6,
+   "Utinam"
+  ],
+  [
+   0.0,
+   "fruar"
+  ],
+  [
+   60.3,
+   "quee"
+  ],
+  [
+   31.2,
+   "venire"
+  ],
+  [
+   40.6,
+   "quae"
+  ],
+  [
+   26.8,
+   "divisio"
+  ],
+  [
+   68.0,
+   "&"
+  ],
+  [
+   67.7,
+   "me"
+  ],
+  [
+   69.2,
+   "damnatus"
+  ],
+  [
+   36.1,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

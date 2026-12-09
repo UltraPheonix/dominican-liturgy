@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1404,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "98* COMMUNE UNIUS VIF\n\nPro ij. Memoria dicatur Ana\nVeniénte Sponso., ut infra, in\nNocturno festi Trium Lectionum;\n\nPro iij. Memoria dicatur Ana\nMédia nocte., quæ est iv. Laudum, pag. 9s*.\n\n4 ds autem hoc ordine\ndicantur :\n\nI. X. Diffusa est grátia in lábiis tuis. y. Proptérea benedíxit te Deus in ætérnum.\n\nII. Y. Spécie tua et pulchritudine tua. Ey. Inténde, próspere procéde, et regna.\n\nIII. XY. Adjuvábit eam Deus\nvultu suo. NH. Deus in médio\nejus, non commovébitur.\n\ní IN FESTO\nTRIUM LECTIONUM.\n\nAD MATUTINUM.\n\nInvitatorium. Regem Virginum Dóminum * Venite adorémus.\n\nIN NOCTURNO.\n\nSuper Psalmos Ana. Veniénte\nSponso, prudens Virgo præparáta introivit cum eo ad nuptias.\n\nCOMMUNE\n\nUNIUS VIRGINIS\n\nNON MARTYRIS.\n\nOmnia fiant ut in Communi\nunius Virginis et Martyris,\npag. 86* et sequentibus, praeter\nhic posita.\n\nIN UTRISQUE VESPERIS\nET AD MATUTINUM.\nHymnus.\n\nIRGINIS Proles, opiféxque\n\n/ matris,\n\nVirgo quem gessit, peperitque\nVirgo,\nVirginisfestum cánimusbeátze,\nAccipe votum.\n\nRGINIS NON. MARTYRIS,\nij. HUJUS obténtu, Deus alme\nnostris\n.| Parce jam culpis, vítia remit.\ntens :\nQuotibi puriresonémus almum\nPéctoris hymnum.\nGLoRiA Patri, genitæque\n: Proli,\nEt tibi compar utriusque sem.\nper\nSpíritus alme, Deus unus,omni\nTémpore sæcli. Amen.\n\nOratio.\n\nEN nos Deus salutáris\n\nnoster : ut sicut de beáte\n\nN, Virginis tuæ festivitáte gaudémus, ita piæ devotiónis erudiámur afféctu. Per.\n\nIN I. NOCTURNO.\n\nDe Epístola prima beáti Pauli\nApóstoli ad Corínthios.\nLectio j. Cap. 7.\n\nE virginibus praecéptum\nDómini non hábeo : consilium autem do, tamquam\nmisericórdiam — consecutus a\n\nDómino, ut sim fidélis. Exístimo ergo hoc bonum esse propter instántem necessitátem,\nquóniam bonum est hómini sic\nesse. Alligátus es uxóri? noli\nquaerere solutiónem. Solutus\nes ab uxóre? noli quærere uxórem. Si autem accéperis uxórem : non peccásti. Et si nu-\n\nserit virgo, non peccávit : triIW REPAS tamen carnis habé-\nbunt hujusmodi. ,\n\nKy. j. Veni sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit : * Pro cujus\namóre seculum contempsisti,\net cum ángelis in paradisum\nintroisti. Y. Veni elécta mea, et\nponam in te thronum meum :\nquia concupivit rex spéciem\n\ntuam. — Pro cujus amóre.",
+ "chars": 2177,
+ "word_count": 366,
+ "mean_conf": 89.18,
+ "weak_pct": 8.2,
+ "weak_words": [
+  [
+   29.7,
+   "quae"
+  ],
+  [
+   69.9,
+   "9s*."
+  ],
+  [
+   58.9,
+   "4"
+  ],
+  [
+   25.6,
+   "ds"
+  ],
+  [
+   67.2,
+   "y."
+  ],
+  [
+   35.0,
+   "zetérnum."
+  ],
+  [
+   44.2,
+   "NH."
+  ],
+  [
+   61.5,
+   "í"
+  ],
+  [
+   41.5,
+   "prze-"
+  ],
+  [
+   67.5,
+   "Virginisfestum"
+  ],
+  [
+   45.5,
+   "cánimusbeátze,"
+  ],
+  [
+   50.3,
+   "-————"
+  ],
+  [
+   62.6,
+   "ij."
+  ],
+  [
+   56.6,
+   "alme"
+  ],
+  [
+   56.6,
+   ".|"
+  ],
+  [
+   43.8,
+   "GLoRiA"
+  ],
+  [
+   52.4,
+   ":"
+  ],
+  [
+   47.3,
+   "EN"
+  ],
+  [
+   56.4,
+   "beáte"
+  ],
+  [
+   53.2,
+   "Virginis"
+  ],
+  [
+   62.6,
+   "tuze"
+  ],
+  [
+   44.7,
+   "praecéptum"
+  ],
+  [
+   51.2,
+   "silium"
+  ],
+  [
+   34.8,
+   "—"
+  ],
+  [
+   27.3,
+   "IW"
+  ],
+  [
+   29.6,
+   "REPAS"
+  ],
+  [
+   69.5,
+   "Ky."
+  ],
+  [
+   0.0,
+   "Y."
+  ],
+  [
+   0.0,
+   "Veni"
+  ],
+  [
+   46.6,
+   "mea,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.0
+}

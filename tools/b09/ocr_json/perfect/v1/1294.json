@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1294,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "1208 DIE XI. JUNII. S. I\n\ncum publica et priváta ómnia\naccuráte prosecutus esset, subito véluti somno arréptus,\nangélicis, uti fertur, comitátus\nobséquiis obdormivit in Dómino. Fuit Joánnes potens in\nópere et sermóne coram Deo\net omni pópulo, qui sciéntiæ\net sapiéntiæ sermóne effulsit in\nEcclésia Dei. Ad ejus funus\ncomméta est univérsa cívitas,\natque ex históricis monuméntis habétur multas ad sepulcrum exstáre imágines prodigiórum testimónia referéntes,\nquæ fidéles a Deo hujus beáti\nViri méritis sunt assecuti. Quaprópter ecclesiásticum immemorábilem beáti Joánnis cultum, quem illic aliisque in\nlocis proméruit, quique constánter usque ad nos devénit,\nGregórius Décimus sextusPóntifex Máximus rite probávit,\nejusque festum in univérso\nPraedicatórum Ordine cum Offício et Missa celebrári indulsit.\nAD PRETIOSA.\nEvangelium.\nSecundum Matthaeum. Cap. 25.\nIp Allo témpore : Dixit Jesus\ndiscípulis suis parábolam\nhanc : Homo péregre proficiScens vocávit servos suos, et\ntrádidit illis bona sua. Tu autem Dómine.\n\nDIE XI. JUNII.\nS. BARNABJE\nAPOSTOLI.\n\nTOTUM DUPLEX. Oratio.\nU/ESUMUS omnipotens\nDeus : ut beátus Bárna-\n\nbas Apóstolus tuum pro nobis\nimplóret auxílium : ut a nostris\nreatibus absoluti, a cunctis\netiam perículis eruámur. Per.\nDARNAB/E APOSTOLI.\n\n— À\nIN NOCTURNO.\nEx Actibus Apostolórum,\nLectio j. Cap. i1\nC dimissa esset synagi.\n£a, secuti sunt multi Ju.\ndeeórum, et coléntium advena.\n\nrum, Paulum, et Bárnabam .\nqui loquéntes suadébant ej;\nut permanérent in grátia Dei,\nSequénti vero sábbato pene\nunivérsa cívitas convénit ay.\ndíre verbum Dei. Vidéntes ay.\ntem turbas Judæi, repléti sunt\nzelo, et contradicébant his,\nque à Paulo dicebántur, blas.\nphemántes.\n\nE. j. Virtute magna redde.\nbant Apóstoli * Testimónium\nResurrectiónis Jesu Christi Dómini nostri, alleluia, alleluia.\nY. Repléti quidem Spíritu sancto loquebántur cum fiducia\n\nverbum Dei. — Testimónium\nResurrectiónis.\nLectio ij.\n\nB'ssans Levites, Cyprius\ngénere, qui et Joseph, cum\nPaulo Géntium Apostolus ordinátus est ad prædicándum\nJesu Christi Evangélium. ls,\nagro véndito, quem habébat,\nredáctam ex eo pecuniam áttulit Apóstolis. Missus autem\nAntiochíam prædicatiónis cau\nsa, cum ibi multos ad Christi\nDómini fidem corvérsos ess\ncomperísset, incredibíliter l&-\ntátus, eos hortabátur ut In\nChristi fide permanérent. Qua\ncohortatióne multum proficiébat, quod ab ómnibus vir bonus et Spíritu sancto plenus\nhabebátur. '\nhr. ij. Isti sunt agni novélli\nqui annuntiavérunt, allelutà :\nmodo venérunt ad fontes:\n* Repléti sunt claritáte, alle\n——Ó",
+ "chars": 2515,
+ "word_count": 391,
+ "mean_conf": 87.94,
+ "weak_pct": 8.18,
+ "weak_words": [
+  [
+   0.0,
+   "prosecutus"
+  ],
+  [
+   50.2,
+   "sü-"
+  ],
+  [
+   47.8,
+   "comméta"
+  ],
+  [
+   43.2,
+   "in"
+  ],
+  [
+   38.7,
+   "Matthaeum."
+  ],
+  [
+   5.3,
+   "Cap."
+  ],
+  [
+   5.3,
+   "25."
+  ],
+  [
+   44.1,
+   "Ip"
+  ],
+  [
+   36.1,
+   "Allo"
+  ],
+  [
+   69.1,
+   "omnipotens"
+  ],
+  [
+   40.3,
+   "etiam"
+  ],
+  [
+   51.2,
+   "DARNAB/E"
+  ],
+  [
+   58.6,
+   "APOSTOLI."
+  ],
+  [
+   58.7,
+   "—"
+  ],
+  [
+   68.7,
+   "i1"
+  ],
+  [
+   66.3,
+   "dimissa"
+  ],
+  [
+   43.8,
+   "synagi."
+  ],
+  [
+   33.2,
+   "£a,"
+  ],
+  [
+   66.6,
+   "deeórum,"
+  ],
+  [
+   66.0,
+   "advena."
+  ],
+  [
+   69.8,
+   "ay."
+  ],
+  [
+   61.9,
+   "que"
+  ],
+  [
+   39.7,
+   "redde."
+  ],
+  [
+   0.5,
+   "B'ssans"
+  ],
+  [
+   4.9,
+   "Apostolus"
+  ],
+  [
+   26.2,
+   "cau"
+  ],
+  [
+   10.4,
+   "corvérsos"
+  ],
+  [
+   22.1,
+   "'"
+  ],
+  [
+   62.0,
+   "hr."
+  ],
+  [
+   67.6,
+   "allelutà"
+  ],
+  [
+   27.3,
+   "alle"
+  ],
+  [
+   5.4,
+   "——Ó"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

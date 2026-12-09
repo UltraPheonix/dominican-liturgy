@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 347,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "DOMINICA I, :\n\nSABBATO.\nDe libro Ecclesiástici.\nLectio ]. Cap. 5.\nOLI atténdere ad possesN siónes iníquas, et ne dixeris : Est mihi sufficiens vita : |,\nnihil enim próderit in témpore |,\nvindictae *t obductiónis. Ne\nsequáris in fortitudine tua con- |.\ncupiscéntiam cordis tui : et ne '\ndixeris : Quómodo pótui? aut\nquis me subjiciet propter facta\nmea? Deus enim víndicans vindicábit. Ne dixeris : Peccávi, et\nquid mihi áccidit triste? Altíssmus enim est pátiens rédditor.\nLectio ij.\nE propitiáto peccáto noli\nJesse sine metu, néque\nadjicias peccátum super peccátum. Et ne dicas : Miserátio\nDómini magna est, multitudinis peccatórum meórum miserébitur. Misericórdia enim et\nira ab illo cito próximant, et in\npeccatóres réspicit ira illius.\nNon tardes convérti ad Dóminum, et ne differas de die in\ndiem : subito enim véniet ira\nillius, et in témpore vindíctæ\ndispérdet te,\nLectio iij.\nOLI ánxius esse in divitiis\ninjistis : non enim. próderunt tibi in die obductiónis\net vindictae, Non véntiles te in\nonem ventum, et non eas in\nomnem viam : sic enim omnis\nPeccátor probátur in duplici\nlingua. Esto firmus in via|\nDómini, et in veritáte sensus\nus & sciéntia, et prosequátur\n* verbum pacis et justitiæ.\n\nAD VESPERAS.\nAd Magnificat Ana. Ego in\n\naltissimis hábito, et thronus\nmeus in columna nubis.\n\nDOMINICA V. AUGUSTI.\nSi mensis Augusti habuerit\nquinque Dominicas, in quinta\nrepetantur Lectiones Hebdomadæ praecedentis, vel quæ\nsuperfuerint propter festa habentia Lectiones proprias.\n\nSABBATO\nANTE DOM. ], SEPTEMBRIS.\n\nAD VESPERAS.\n\nR. Antequam cómedam suspiro : et tamquam inundántes\naquae, sic rugitus meus : quia\ntimor, quem timébam, evénit\nmihi : et quod verébar accidit.\nNonne dissimulávi? nonne silui? nonne quiévi? * Et venit\nsuper me indignátio tua Dómine. Y. Ecce, non est auxilium mihi in me, et necessárii\nquoque mei recessérunt à\nme. — Et venit. Glória, Et\nvenit,\n\nAd Magnificat Ana. Cum audisset Job nuntiórum verba,\nsustinuit patiénter et ait : Si\nbona suscépimus de manu Dómini, mala autem quare non\nsustineámus? In ómnibus his\nnon peccávit Job lábiis suis,\nneque stultum àliquid contra\nDeum locutus est.\n\nDOM. I. SEPTEMBRIS.\nIN I. NOCTURNO.\nIncipit liber Job.\nLectio j. Cap. 1.\nVi erat in terra Hus, nómine Job, et erat vir ille\nsimplex, et rectus, ac timens\nDeum, et recedens a malo :",
+ "chars": 2297,
+ "word_count": 402,
+ "mean_conf": 89.01,
+ "weak_pct": 8.71,
+ "weak_words": [
+  [
+   33.9,
+   ":"
+  ],
+  [
+   16.1,
+   "]."
+  ],
+  [
+   60.6,
+   "N"
+  ],
+  [
+   60.6,
+   "siónes"
+  ],
+  [
+   42.8,
+   "di-"
+  ],
+  [
+   41.6,
+   "Ne"
+  ],
+  [
+   40.0,
+   "|"
+  ],
+  [
+   0.0,
+   "'"
+  ],
+  [
+   23.0,
+   "víndicans"
+  ],
+  [
+   57.9,
+   "dixeris"
+  ],
+  [
+   48.5,
+   ":"
+  ],
+  [
+   50.8,
+   "propitiáto"
+  ],
+  [
+   16.3,
+   "illius."
+  ],
+  [
+   31.2,
+   "dispérdet"
+  ],
+  [
+   66.1,
+   "injistis"
+  ],
+  [
+   56.5,
+   "enim."
+  ],
+  [
+   54.7,
+   "vindictae,"
+  ],
+  [
+   51.3,
+   "onem"
+  ],
+  [
+   54.6,
+   "duplici"
+  ],
+  [
+   29.7,
+   "Esto"
+  ],
+  [
+   49.0,
+   "us"
+  ],
+  [
+   42.3,
+   "&"
+  ],
+  [
+   69.5,
+   "€"
+  ],
+  [
+   66.9,
+   "Ana."
+  ],
+  [
+   65.2,
+   "SEPTEMBRIS,"
+  ],
+  [
+   53.2,
+   "altissimis"
+  ],
+  [
+   21.8,
+   "praecedentis,"
+  ],
+  [
+   24.2,
+   "],"
+  ],
+  [
+   15.0,
+   "aquae,"
+  ],
+  [
+   66.4,
+   "sic"
+  ],
+  [
+   32.2,
+   "accidit."
+  ],
+  [
+   59.1,
+   "Job"
+  ],
+  [
+   39.4,
+   "àliquid"
+  ],
+  [
+   53.9,
+   "Vi"
+  ],
+  [
+   53.2,
+   "recedens"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

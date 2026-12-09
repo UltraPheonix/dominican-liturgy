@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1306,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "1220 DIE XX. FEBR. IN OCTA\n\nSUPPLICUM, Virgo, miseráta\ncasus,\n\nSemper o nostros réfove labó-\n\nres,\n\nImpetrans maestis bona sem-\n\npitérnae\nGáudia vitæ.\nSir decus Patri genitaeque\nProli 4\nEt tibi compar utriusque virtus\nSpiritus semper, Deus unus\nomni\nTémporis evo. Amen\n\nY. Ora pro nobis sancta Dei\nGénitrix. ky. Ut digni efficiámur promissiónibus Christi.\n\nAd Magnificat Ana. Hódie\ngloriósa cæli Regína in terris\nappáruit; hódie pópulo suo\nverba salutis et pígnora pacis áttulit; hódie Angelórum\net fidélium chori Immaculátam Conceptiónem celebrántes\ngáudio exsultant.\n\n4 Ante Septuagesimam addatur Alleluia.\n\nDIE XX. FEBRUARII.\n\nIN DESPONSATIONE\n\nB. MARLE VIRGINIS.\nTOTUM DUPLEX.\n\nQua hic posita non sunt\nfiant ut in Breviario de ipsa\nDesponsatione et de Memoria\n$. Joseph die xj. Februarii.\nnotatum est, pag. 897. et sequentibus.\n\nT Si Desponsatio B. Mariæ\net Octava dies S. Catharinae\nde Ricciis in die xx. Februarii\npariter evenerint, de Octava\ndie prædicta fiat Memoria in\nutrisque Vesperis Desponsationis post Memoriam S. Joseph,\nque primo omnino loco fa-.\nciendaest(et post aliamaltioris -\nRR\nVA S. CATHARINA DE RICCIIs\n\n. B Tem\nritus quæ eadem die forte oc.\ncurrerit) ut infra signatum est.\n\nEADEM DIE XX. FEBRUARII,\n\nIN OCTAVA\nS. CATHARINJE DE RICCIIs,\nSIMPLEX.\n\nAd Memoriam in j. Vesperis\nAna.Exsultávit ánima mea in\nDeo meo, quia índuit me ve.\n\nstiménto salutis et induménto\njustítiae, quasi sponsam orná.\ntam monilibus suis.\n\nY. Ora pro nobis beáta Ca.\ntharína. H. Ut digni efficiá.\nmur promissiónibus Christi,\n\nOratio.\n\nDomine Jesu Christe, qui\n\nbeátam Catharinam Virginem, tui amóre succénsam,\nPassiónis contemplatióne claréscere voluisti : ejus inter\ncessióne concéde ut Passiónis\nmystéria devóte recoléntes,\nejus fructum percipere mereámur. Qui vivis.\n\nAd Memoriam in Laudibus\nAna.Visitávit ex alto Dóminus\nSponsam suam in sanctitáte el\njustítia incedéntem coram ipso\nómnibus diébus vitæ suce.\n\nY. Adducéntur regi vírgines\npost eam. Hk. Próxima ejus\nafferéntur tibi.\n\nOratio Dómine Jesu Christe.,\nut supra.\n\nAd Memoriam in ij. Vespe\nris Ana. O supérni Sponsa\namóris, Christi plagis deco\nráta, ante thronum Redemptóris esto supplex advocáta pro\nccetu fidélium. .\nY. Ora pro nobis. et Oratio\nDómine Jesu Christe.,ut supra\nad Memoriam in j. Vesperis.\n\n*—",
+ "chars": 2267,
+ "word_count": 360,
+ "mean_conf": 89.76,
+ "weak_pct": 7.22,
+ "weak_words": [
+  [
+   41.3,
+   "maestis"
+  ],
+  [
+   54.5,
+   "pitérnae"
+  ],
+  [
+   49.3,
+   "ky."
+  ],
+  [
+   65.3,
+   "exsültant."
+  ],
+  [
+   49.2,
+   "4"
+  ],
+  [
+   64.5,
+   "se-"
+  ],
+  [
+   58.2,
+   "T"
+  ],
+  [
+   36.8,
+   "Desponsatio-"
+  ],
+  [
+   49.9,
+   "Joseph,"
+  ],
+  [
+   16.2,
+   "fa-."
+  ],
+  [
+   30.4,
+   "RR"
+  ],
+  [
+   18.5,
+   "RICCIIs"
+  ],
+  [
+   36.8,
+   "."
+  ],
+  [
+   66.6,
+   "B"
+  ],
+  [
+   33.1,
+   "Tem"
+  ],
+  [
+   60.7,
+   "quee"
+  ],
+  [
+   0.0,
+   "o"
+  ],
+  [
+   0.0,
+   "——————"
+  ],
+  [
+   44.9,
+   "RICCIIs,"
+  ],
+  [
+   25.8,
+   "monilibus"
+  ],
+  [
+   51.3,
+   "H."
+  ],
+  [
+   47.9,
+   "percipere"
+  ],
+  [
+   61.4,
+   "Y."
+  ],
+  [
+   62.0,
+   "Próxima"
+  ],
+  [
+   59.8,
+   "Vespe"
+  ],
+  [
+   59.0,
+   "Afia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

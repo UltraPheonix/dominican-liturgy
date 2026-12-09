@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 259,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "IN FESTO CORIX\n\nSic totum ómnibus, quod totum\nsingulis,\nEjus fatémur mánibus.\nDgbiT fragilibus córporis\nférculum :\nDedit et tristibus sánguinis\npóculum,\nDicens : Accipite, quod trado,\nvásculum,\nOmnes ex eo bibite.\nSic sacrifícium istud instítuit,\nCujus officium committi vóluit\nSolis Presbyteris, quibus sic\ncóngruit\nUt sumant, et dent céteris.\nPawis angélicus fit panis\nhóminum :\nDat panis cælicus figuris términum :\nO res mirábilis : manducat\nDóminum\nPauper, servus, et humilis!\nTk trina Déitas uánaque pó-\n\nscimus :\nSic nos tu visita, sicut te cólimus :\nPer tuas sémitas duc nos quo\nténdimus,\nAd lucem, quam inhábitas, Amen.\n\nIN I. NOCTURNO,\n\nl'salmus rt.\nEATUS vir, qui non àábiit in\n\nJ consilio impiórum, * et in\nvia peccatórum non stetit, * et\nim cáthedra pestiléntiae non\nsedit :\n\nSed in lege Dómini voluntas\nejus, * et in lege ejus meditá-\n\n!tur die ac nocte.\n\nEterit tamquam lignum, quod\nPlantátum est secus decursus\naquarum, * quod fructum suum\ndabit in témpore suo :\n\n] Et fólium ejus non défluet : *\na  ÓÓÀ -\n\net ómnia quacumque fáctet,\nprosperabuntur.\n\nNon sic ímpii, non sic ; * sed\ntamquam pulvis, quem prójicit\nventus a fácie terrae.\n\nIdeo non resárgent impii in\njudicio ; * neque peccatóres in\nconcilio justórum.\n\nQuóniam novit Dóminus viam\njustórum : * et iter impiórum\nperibit.\n\nAna. Fructum  salutiferum\ngustándum — dedit Dóminus\nmortis suæ témpore,\n\nPsalmus 4.\n\nUM invocárem exaudivit\nme Deus justítiæ meæ : *\nin tribulatióne dilatásti mihi.\n\nMiserére mei, * et exaudi\n\noratiónem meam.\n\nFilii hóminum usquequo gravi\ncorde? * ut quid dilígitis vani-\ntátem, et quaeritis mendácium?\n\nEt scitóte quóniam mirificávit Dóminus sanctum suum : *\nDóminus exáudiet me cum clamaávero ad eum.\n\nIrascímini, et nolíte peccáre : * quæ dícitis in córdibus\nvestris, in cubilibus vestris\ncompungimini.\n\nSacrificàte. sacrifícium | justitiæ, * et speráte in Dómino : *\nmulti dicunt : Quis osténdit\nnobis bona ?\n\nSignátum est super nos lumen\nvultus tui Dómine : * dedisti\nLetítiam in corde meo.\n\nA fructu fruménti, vini, et\nólei sui * multiplicáti sunt.\n\nIn pace in idípsum * dórmiam,\net requiéscam :\n\nQuóniam tu Dómine singuláriter in spe * constituisti me.\n\nAna. A fructu fruménti et\nvini multiplicati fidéles in pace\n\nChristi requiéscunt,",
+ "chars": 2240,
+ "word_count": 384,
+ "mean_conf": 88.39,
+ "weak_pct": 8.33,
+ "weak_words": [
+  [
+   32.7,
+   "singulis,"
+  ],
+  [
+   35.3,
+   "mánibus."
+  ],
+  [
+   35.9,
+   "DgbiT"
+  ],
+  [
+   65.1,
+   "Accipite,"
+  ],
+  [
+   9.6,
+   "committi"
+  ],
+  [
+   17.1,
+   "üánaque"
+  ],
+  [
+   63.3,
+   "l'salmus"
+  ],
+  [
+   55.1,
+   "àábiit"
+  ],
+  [
+   30.8,
+   "consilio"
+  ],
+  [
+   65.4,
+   "im"
+  ],
+  [
+   66.4,
+   "!tur"
+  ],
+  [
+   67.3,
+   "nocte."
+  ],
+  [
+   44.7,
+   "Eterit"
+  ],
+  [
+   66.6,
+   "fólium"
+  ],
+  [
+   1.3,
+   "a"
+  ],
+  [
+   0.0,
+   " ÓÓÀ"
+  ],
+  [
+   55.9,
+   "fáctet,"
+  ],
+  [
+   68.2,
+   "Ana."
+  ],
+  [
+   48.7,
+   "Fructum"
+  ],
+  [
+   51.8,
+   " salutiferum"
+  ],
+  [
+   21.5,
+   "Dóminus"
+  ],
+  [
+   61.5,
+   "exaudi"
+  ],
+  [
+   54.1,
+   "quaeritis"
+  ],
+  [
+   39.3,
+   "maávero"
+  ],
+  [
+   0.0,
+   "Sacrificàte."
+  ],
+  [
+   69.1,
+   "|"
+  ],
+  [
+   67.9,
+   "bona"
+  ],
+  [
+   67.9,
+   "?"
+  ],
+  [
+   44.1,
+   "dedisti"
+  ],
+  [
+   44.1,
+   "Letítiam"
+  ],
+  [
+   69.2,
+   "idípsum"
+  ],
+  [
+   0.0,
+   "multiplicati"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.0
+}

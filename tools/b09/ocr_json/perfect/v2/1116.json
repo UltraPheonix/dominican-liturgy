@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 1116,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "2* IN FESTIS B. À\n\nAD MATUTINUM.\nInvitatorium. Solemnitátem\nVirginis Mariæ celebrémus :\n* Christum ejus Fílium adorémus Dóminum.\n\nHymnus.\n\nUEM terra, pontus, æthera\nColunt, adórant, prædicant,\nTrinam regéntem máchinam\nClaustrum Maríæ bájulat.\nCur luna, sol et ómnia\nDesérviunt per témpora,\nPerfusa cæli grátia,\nGestant puellae víscera.\nBEATA mater munere\nCujus supérnus Artifex,\nMundum pugíllo cóntinens,\nVentris sub arca clausus est,\nBEATA celi nuntio,\nFecunda sancto Spiritu :\nDesiderátus géntibus\nCujus per alvum fusus est.\nMARIA, mater grátiæ,\nMater misericórdia,\nTu nos ab hoste prótege,\nEt hora mortis suscipe.\nGLORIA tibi Dómine,\nQui natus es de Virgine,\nCum Patre et sancto Spiritu,\nIn sempitérna ssecula, Amen.\n\nIN I. NOCTURNO.\nPsalmus 8,\nyos Dóminus noster, *\n\nquam admirábile est nomen tuum in univérsa terra!\n\nQuóniam eleváta est magnificéntia tua, * super caelos.\n\nEx ore infántium et lacténtium perfecísti laudem propter\ninimicos tuos, * ut déstruas inimícum et ultórem.\n\nQuóniam vidébo cælos tuos,\nópera digitórum tuórum . *\nlunam et stellas, quæ tu fundásti.\n\nMFARLE VIRGINES.\n\nQuid est homo, quod memor\nTS ejus? * aut filius hóminis,\n.| quóniam visitas eum?\nMinulisti eum paulo minus ab\n\nAngelis, * glória et honóre co.\n\nronásti eum : * et constituísti\n\neum super ópera mánuum tuà-\nrum.\n\n.|. Omnia subjecisti sub pédibus\nejus, * oves et boves univérsas : insuper et pécora campi :\n\nVólucres cœli et pisces maris, * qui perámbulant sémitas\nmaris.\n\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra!\n\nAna. Ecce tu pulchra esamica mea, ecce tu pulchra, óculi\ntui columbárum.\n\nPsalmus 18,\n\nALIenárrant glóriam Dei,*\net ópera mánuum ejus annuntiat firmaméntum.\n\nDies diéi eructat verbum, * et\nnox nocti indicat sciéntiam.\n\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum.\n\nIn omnem terram exívit sonus eórum : * et in fines orbis\nterræ verba eórum.\n\nIn sole pósuit tabernáculum\nsuum : * et ipse tamquam sponsus procédens de thálamo suo :\n\nExsultávit ut gigas ad curréndam viam, * à summo cælo\negréssio ejus :\n\nEt occursus ejus usque ad\n\nsummum ejus : * nec est qui se\nabscóndat a calóre ejus.\n\nLex Dómini immaculáta convértens ánimas:* testimónium\nDómini fidéle, sapiéntiam præ5tans párvulis. :\n\nJustitizie Dómini rectæ, lætificántes corda : * præcéptum\n\n—",
+ "chars": 2313,
+ "word_count": 391,
+ "mean_conf": 87.94,
+ "weak_pct": 8.7,
+ "weak_words": [
+  [
+   54.7,
+   "preedi-"
+  ],
+  [
+   63.3,
+   "Maríze"
+  ],
+  [
+   0.0,
+   "puellae"
+  ],
+  [
+   39.3,
+   "BEATA"
+  ],
+  [
+   11.4,
+   "celi"
+  ],
+  [
+   26.5,
+   "misericórdia,"
+  ],
+  [
+   41.4,
+   "ssecula,"
+  ],
+  [
+   2.4,
+   "yos"
+  ],
+  [
+   36.0,
+   "men"
+  ],
+  [
+   17.3,
+   "caelos."
+  ],
+  [
+   41.3,
+   "perfecísti"
+  ],
+  [
+   16.5,
+   "inimicos"
+  ],
+  [
+   51.1,
+   "dásti."
+  ],
+  [
+   25.5,
+   "———"
+  ],
+  [
+   0.0,
+   "MFARLE"
+  ],
+  [
+   54.7,
+   ".|"
+  ],
+  [
+   63.4,
+   "eum?"
+  ],
+  [
+   56.8,
+   "Minulisti"
+  ],
+  [
+   64.8,
+   "co."
+  ],
+  [
+   65.9,
+   ".|."
+  ],
+  [
+   36.2,
+   "insuper"
+  ],
+  [
+   48.8,
+   "cceli"
+  ],
+  [
+   1.1,
+   "Ana."
+  ],
+  [
+   26.8,
+   "ALIenárrant"
+  ],
+  [
+   47.9,
+   "eórum."
+  ],
+  [
+   50.8,
+   "tamquam"
+  ],
+  [
+   66.7,
+   "à"
+  ],
+  [
+   49.4,
+   "summum"
+  ],
+  [
+   49.5,
+   "ánimas:*"
+  ],
+  [
+   27.2,
+   "prze-"
+  ],
+  [
+   7.7,
+   "Justitizie"
+  ],
+  [
+   0.0,
+   "lzeti-"
+  ],
+  [
+   51.0,
+   "preecéptum"
+  ],
+  [
+   28.0,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

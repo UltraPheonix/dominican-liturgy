@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1489,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "-\n[7 ÓFFICIUM DEI\n\nCoe A .\n\nDóminus protéctor vitæ\nmez, * a quo trepidábo?\n\nDum apprópiant super me\nnocéntes, * ut edant carnes\nmeas :\n\nui tríbulant me inimici\nmei, * ipsi infirmáti sunt et cecidérunt.\n\nSiconsístant advérsum me castra, * non timébit cor meum.\n\nSi exsurgat advérsum me\nprelium, * in hoc ego sperábo.\n\nUnam pétii a Dómino, hanc\nrequiram, * ut inhábitem in|\ndomo Dómini ómnibus diébus\nvite meae :\n\nUt vídeam voluptátem Dómini, * et vísitem templum ejus.\n\nQuóniam abscóndit me in tabernáculo suo : * in die malórum protéxit me in abscóndito\ntabernáculi sui.\n\nIn petra exaltávit me : * et\nnunc exaltávit caput meum\nsuper inimícos meos.\n\nCircuívi, et immolávi in tabernáculo ejus hóstiam vociferatiónis : * cantábo, et psalmum dicam Dómino.\n\nExáudi Dómine vocem meam,\nqua clamavi ad te : * miserére\nmei, et exáudi me.\n\nTibi dixit cor meum, * exquisivit te fácies mea : * fáciem\ntuam Dómine requiram.\n\nNe avértas fáciem tuam a\nme :* ne declínes in ira a servO tuo.\n\nAdjutor meus esto : * ne derelinquas me, neque despícias\nme Deus salutáris meus.\n\nQuóniam pater meus, et mater mea dereliquérunt me : *\nDóminus autem assumpsit me.\n\nLegem pone mihi Dómine in\nVà tua : * et dírige me in sémitam rectam propter inimíCOS meos.\n\nFUNCTORUM. 183*\n\nNe tradíderis me in ánimas\ntribulántium me : * quóniam\nmnsurrexérunt in me testes\niniqui, et mentita est iniquitas\nsibi.\n\nCredo vidére bona Dómini *\nin terra vivéntium.\n\nExspécta Dóminum, viríliter\nage : * et confortétur cor tuum,\net sustine Dóminum.\n\nAna. Credo vidére bona Dómini in terra vivéntium.\n\nY.In memória ætérna erunt\njusti. E. Ab auditióne mala\nnon timébunt.\n\nPater noster. Et ne nos inducas in tentatiónem. Ej. Sed\nlibera nos a malo.\n\nLectio iv. Job 1:3.\nESPONDE mihi. Quantas\nhábeo iniquitátes et peccáta, scélera mea et delicta\nosténde mihi. Cur fáciem tuam\nabscóndis, et arbitráris me inimícum tuum ? Contra fólium,\nquod vento rápitur, osténdis\npoténtiam tuam, et stipulam\nsiccam — perséqueris. Scribis\nenim contra me amaritudines,\net consumere me vis peccátis\nadolescéntiae meæ. Posuísti in\nnervo pedem meum, et observásti omnes sémitas meas, et\nvestígia pedum meórum considerásti : Oui quasi putrédo\nconsuméndus sum, et quasi\nvestiméntum, quod coméditur\natiínea.\n\nEK. iv. Heu mihi, Dómine,\nquia peccávi nimis in vita mea.\nQuid fáciam miser? ubi fugiam, nisi ad te Deus meus?\nMiserére mei, dum véneris * In\nnovíssimo die. Y. Anima mea\nturbáta est valde, sed tu Domine succurre ei. — In novissimo die.",
+ "chars": 2467,
+ "word_count": 441,
+ "mean_conf": 90.17,
+ "weak_pct": 6.58,
+ "weak_words": [
+  [
+   11.4,
+   "[7"
+  ],
+  [
+   36.5,
+   "Coe"
+  ],
+  [
+   59.7,
+   "A"
+  ],
+  [
+   23.8,
+   "vit:e"
+  ],
+  [
+   65.9,
+   "mez,"
+  ],
+  [
+   0.0,
+   "prelium,"
+  ],
+  [
+   53.6,
+   "requiram,"
+  ],
+  [
+   48.1,
+   "vite"
+  ],
+  [
+   53.9,
+   "vísitem"
+  ],
+  [
+   66.1,
+   "clamavi"
+  ],
+  [
+   70.0,
+   "€"
+  ],
+  [
+   59.0,
+   "Và"
+  ],
+  [
+   44.9,
+   "mitam"
+  ],
+  [
+   61.8,
+   "——"
+  ],
+  [
+   21.5,
+   "mnsurrexérunt"
+  ],
+  [
+   17.9,
+   "mentita"
+  ],
+  [
+   68.3,
+   "vivéntium."
+  ],
+  [
+   34.8,
+   "süstine"
+  ],
+  [
+   38.1,
+   "E."
+  ],
+  [
+   50.3,
+   "timébunt."
+  ],
+  [
+   48.9,
+   "Ej."
+  ],
+  [
+   41.3,
+   "1:3."
+  ],
+  [
+   69.0,
+   "delicta"
+  ],
+  [
+   29.0,
+   "stipulam"
+  ],
+  [
+   63.4,
+   "—"
+  ],
+  [
+   42.5,
+   "adolescéntiae"
+  ],
+  [
+   69.8,
+   "meze."
+  ],
+  [
+   46.7,
+   "vásti"
+  ],
+  [
+   38.0,
+   "meas,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

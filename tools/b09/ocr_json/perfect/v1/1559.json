@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 1559,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 230.0,
+ "text": "ERRATA\nIN PSALTERIO\nPag. 9. cel. 1. lin. 26.\ntrepidavérumt\nPag. 51. col. 2. lin. 1Ó.\nsingillátim\nIN I. PARTE\nPag. r9ó. col. 1. lin. 15.\nséquiturut\nPag. 201. col. 2. lin. 7.\nEx Patri\nPag. 242. col. r1. lin. 26.\nEx noc loco\nPag. 29r. col. r. lin. &.\npropria\n\nPag. 295. col. z. lin. 3. et lta\net nisi in Officio Defunctorum. Pe«edzcta ver\nPag. &6r. col. 2. lin. 21.\nPóntifem\nPag. 1047. col. 1. lin. penui\nvidedátur\nIN II. PARTE\nPag. 170. col. 2. lin. 10.\nfirmát sunt\nPag. r5. col. 1. lin. 34.\nJesu Christi\nPag. 1&6. col. 1. lin. 26.\n\nMiséricos\nPag. 476. col. 2. lin. 23.\nDUPLEX\nPag. 486. col. 2. lin. j.\nVirginis\nPag. 603. col. 2. lin. 51.\nMaría\n\nM\n\nRAD.\nCORRIGE\n\ntrepidavérunt\n\nsigillátim\n\nséquitur ut\nEx Patre\n\nEx hoc loco\n\nprima\n\n1. 4.\n\n\"ba sunt omittenda.\nPóntifex\n\n/.\nvidebátur\n\nfirmáti sunt\nJesu Christe\nMiséricors\nSIMPLEX\nVirgines\n\nMariam -",
+ "chars": 844,
+ "word_count": 157,
+ "mean_conf": 85.7,
+ "weak_pct": 13.38,
+ "weak_words": [
+  [
+   40.0,
+   "9."
+  ],
+  [
+   28.7,
+   "lin."
+  ],
+  [
+   61.9,
+   "51."
+  ],
+  [
+   68.9,
+   "lin."
+  ],
+  [
+   45.5,
+   "1Ó."
+  ],
+  [
+   29.0,
+   "r9ó."
+  ],
+  [
+   69.8,
+   "lin."
+  ],
+  [
+   64.7,
+   "lta"
+  ],
+  [
+   16.1,
+   "Pe«edzcta"
+  ],
+  [
+   13.4,
+   "&6r."
+  ],
+  [
+   59.8,
+   "1047."
+  ],
+  [
+   45.0,
+   "penui"
+  ],
+  [
+   0.7,
+   "r5."
+  ],
+  [
+   69.0,
+   "26."
+  ],
+  [
+   55.8,
+   "486."
+  ],
+  [
+   0.0,
+   "j."
+  ],
+  [
+   53.5,
+   "51."
+  ],
+  [
+   44.3,
+   "M"
+  ],
+  [
+   0.0,
+   "RAD."
+  ],
+  [
+   62.4,
+   "\"ba"
+  ],
+  [
+   64.7,
+   "-"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.36
+}

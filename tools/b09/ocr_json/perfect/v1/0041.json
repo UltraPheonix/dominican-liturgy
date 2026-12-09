@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 41,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "INDEX RU.\n\n$ I. De modo dicendi Officium de\n' Tempore.\n\n$ II.de Tempore Paschali,\n\n$ II1. De Die Dominica celebranda,\n$ IV. De Dominica prima mensis.\n$ V.De Oratione dominicali.\n\n$ VI.De Homilia dominicali, quando legenda, vel transfcrenda, vel\nomnino dimittenda.\n\n8 VII. De divisione Historiæ dominicalis per Ferias.\n\n$ VIII. Que sit Dominica prima\nAdventus.\n\nS IX.De festoru m celebratione.\n\n$ X. De Officio, et Lectionibus recitandis in festivitatibus Sanctorum.\n\n8 XI. Dé diversitate festivitatum.\n\n$ XII. Dec festo haberte solam Memoriam.\n\n$ XIII. De festo trium Lectionum.\n\n8 XIV. De festo Simplici.\n\n8 XV. De festo Duplici.\n\n$ XVI. De festo \"Toto Duplici.\n\n$ XVII. De festis vctivis, vel qua\ncelebrantur per hebdomadam.\n\n$ XVIII. De divisione Octavarum.\n\n$ XIX. De Octavis cum sola Memoria.\n\n$ XX. De Octavis trium Lectio-\nnum.\n\n$8 XXI. De Octavis Simplicibus.\n\nS XXI. De Octavis Solemnibus |:\n\nl' ED. — *\nxxxvij.\n\nBRICARUM.\n\n8 XXIIL. De. Octavis Solemnissimis. .\n\n8 XXIV. De translatione festivitatum.\n\n$ XXV.Dc concomitantia festivitatum.\n\n8$ XXVI. De festivitatibus extraordinariis.\n\n$ XXVII. De festo sancti Patroni.\n\n8$ XXVIII. De festo Dedicationis\nEcclesia.\n\n8 XXIX. De festo sancti Tituli\nprincipalis Ecclesi: nostra.\n\n8 XXX. De festo Sancti, cujus corpus, vel insignis rcliquia condita\nsunt in nostris Ecclesiis.\n\n$ XXXI. Dc aliis festis locorum, et\nSanctorum, quæ auctoritate Apostolica de novo celebranda approbantur.\n\n$ XXXIII. Dc Mcmoriis faciendis.\n\n$8 XXXIII. De ordine Memoriarum.\n\n8 XXXIV. De Orationibus in festis\net Vigiliis Sanctorum.\n\n$ XXXV. De Homiliain Vigiliis\nSanctorum.\n\n8$ XXXVI. De Matutinis ia sero\npost Completorium dicendis.\n\n8 XXXVII. De Officio quotidiano\nB. M. V.\n\n$8 XXXVIIIL. De Litaniis Sanctorum, et de prestrationibus super\nformas.\n\n$ XXXIX. De Precibus.\n\n—",
+ "chars": 1804,
+ "word_count": 297,
+ "mean_conf": 87.03,
+ "weak_pct": 11.11,
+ "weak_words": [
+  [
+   34.2,
+   "$"
+  ],
+  [
+   34.2,
+   "I."
+  ],
+  [
+   28.9,
+   "Officium"
+  ],
+  [
+   1.5,
+   "'"
+  ],
+  [
+   1.5,
+   "Tempore."
+  ],
+  [
+   57.0,
+   "II.de"
+  ],
+  [
+   59.3,
+   "Paschali,"
+  ],
+  [
+   68.7,
+   "II1."
+  ],
+  [
+   17.3,
+   "IV."
+  ],
+  [
+   17.3,
+   "De"
+  ],
+  [
+   57.9,
+   "8"
+  ],
+  [
+   48.4,
+   "8"
+  ],
+  [
+   62.0,
+   "8"
+  ],
+  [
+   53.5,
+   "\"Toto"
+  ],
+  [
+   48.9,
+   "l'"
+  ],
+  [
+   68.5,
+   "€"
+  ],
+  [
+   70.0,
+   "XXIIL."
+  ],
+  [
+   63.8,
+   "XXV.Dc"
+  ],
+  [
+   61.0,
+   "8$"
+  ],
+  [
+   68.3,
+   "8$"
+  ],
+  [
+   62.8,
+   "Ecclesia."
+  ],
+  [
+   0.0,
+   "Ecclesi:"
+  ],
+  [
+   59.3,
+   "nostra."
+  ],
+  [
+   63.2,
+   "festo"
+  ],
+  [
+   52.0,
+   "auctoritate"
+  ],
+  [
+   1.6,
+   "XXXIII."
+  ],
+  [
+   33.0,
+   "Mcmoriis"
+  ],
+  [
+   45.7,
+   "$8"
+  ],
+  [
+   61.4,
+   "8$"
+  ],
+  [
+   69.2,
+   "sero"
+  ],
+  [
+   59.2,
+   "$8"
+  ],
+  [
+   43.7,
+   "XXXVIIIL."
+  ],
+  [
+   0.0,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.41
+}

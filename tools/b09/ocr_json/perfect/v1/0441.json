@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 441,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "apa ———\nFERIA 1V.\n\nAD PRETIOSA.\n\nEvangelium Cum jejunátis.,\nut in Nocturno, pag. 353.\n\nAD PRIMAM.\n\nAna. Deus exáudi oratiónem\nmeam : áuribus pércipe verba\noris mel. ;\n\nPsalmi consueti Deus in nómine tuo., Beáti immaculáti.,\nRetríbue.\n\nCapitulum Pacem., Preces et\nOratio Dómine Deus omnípotens.\n\nAD TERTIAM.\n\nAna. Deduc me Dómine in\nsémitam mandatórum tuórum.\n\nCapitulum Convertímini., ut\nin Laudibus.\n\nNH. Sana ánimam meam,\n* Quia peccávi tibi. Sana.\nX. Ego dixi : Dómine miserére\nmei. Quia. Glória. Sana.\n\nX. Adjutor meus esto Dómine : ne derelínquas me. ky. Neque despícias me Deus salutáris meus.\n\nKyrie eléison. et reliqua ut in\nl.audibus.\n\nAD SEXTAM.\n\nAua. Adjuva me, et salvus\n\nero Dómine.\n\nCapitulum. Isa. $5.\nERELINQUAT ímpius viam\nsuam, et vir iníquus cogi-\n\ntatiónes suas, et revertátur ad\n\nDóminum, et miserébitur ejus:\n\net ad Deum nostrum, quóniam\nmultus est ad ignoscéndum.\n\nRN. Benedícam Dóminum *\n\nIn omni témpore. Benedicam.\n\nY. Semper laus ejus in ore\nmeo. In omni. Glória. Benedicam.\n\nY. Dóminus regit me, et nihil\n\nmihi déerit. j. In loco páscuae\n\nibi me collocávit.\n\nCINERUM. a55\n\nKyrie eléison., et reliqua ut in\nLaudibus.\n\nAD NONAM.\n\nARna.Aspice in me Dómine,\net miserére mei,\n\nCapitulum. Isa. 58.\nRANGE  esuriénti panem\ntuum, et egénos, vagósque\n\ninduc in domum tuam : cum\nvíderis nudum, óperi eum, et\ncarnem tuam ne despéxeris,\nait Dóminus omnípotens.\n\nE. Rédime me Dómine, * Et\nmiserére mei. Rédime me.\nY. Pes enim meus stetit in via\nrecta : in ecclésiis benedícam\nte Dómine. Et miserére mei.\nGlória. Rédime me.\n\nY Ab occultis meis munda\nme Dómine. RH. Et ab aliénis\nparce servo tuo.\n\nKyrie eleison., et reliqua ut\nin Laudibus.\n\n* Ab hac die usque ad Feriam iv. ante Cenam Domini\ninclusive, quando fit Officium\nde Feria, non omittantur Preces (sc. Kyrie eléison. Christe\neléison. Kyrie eléison. Pater\nnoster.) ad Nonam, etiam in\nSabbato et in Vigilia festi novem Lectionum.\n\nHodie, finita Nona, Fratres in\nchoro prostrati dicant septem\nPsalmos Pcenitentiales, terminando quemlibet per Glória\nPatri., et in fine Anam Ne reminiscáris., uti pag. 193*. habetur. Exsistentes vero extra\nchorum ad eos recitandos non\nteneantur. Deinde dicatur :\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.\nQuo finito dicat Prior. Et ne\nnos inducas. cum Y Y., Oratione et Absolutione, ut pag.198*.\nnotatum est.",
+ "chars": 2327,
+ "word_count": 390,
+ "mean_conf": 91.42,
+ "weak_pct": 5.38,
+ "weak_words": [
+  [
+   6.9,
+   "apa"
+  ],
+  [
+   61.5,
+   "———"
+  ],
+  [
+   28.8,
+   "Ana."
+  ],
+  [
+   47.1,
+   "Ana."
+  ],
+  [
+   68.8,
+   "X."
+  ],
+  [
+   29.6,
+   "ky."
+  ],
+  [
+   65.0,
+   "Dómine."
+  ],
+  [
+   25.0,
+   "ímpius"
+  ],
+  [
+   60.9,
+   "iníquus"
+  ],
+  [
+   55.0,
+   "RN."
+  ],
+  [
+   0.0,
+   "Benedicam."
+  ],
+  [
+   22.9,
+   "j."
+  ],
+  [
+   55.0,
+   "——"
+  ],
+  [
+   60.4,
+   "ARna.Aspice"
+  ],
+  [
+   61.2,
+   "mei,"
+  ],
+  [
+   52.4,
+   "E."
+  ],
+  [
+   34.5,
+   "occultis"
+  ],
+  [
+   34.0,
+   "RH."
+  ],
+  [
+   65.4,
+   "eleison.,"
+  ],
+  [
+   6.3,
+   "Pcenitentiales,"
+  ],
+  [
+   60.2,
+   "termi-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

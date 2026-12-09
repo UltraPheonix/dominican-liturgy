@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1020,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "938 DIE 1L. NOV. IN COMMEM\n\nnotatum est, cum sola Oratione Fidélium Deus ómnium.,\npag. 178*. Non fiant Prostrationes.\n\n1 Festivitas Omnium San-\n\nctorum Sabbato evenerit,\ndicta in ij. Vesperis Oratione\nOmnipotens sempitérne Deus.,\nut supra, fiat Memoria Dominice :\n\nAna. Vidi: Dóminum sedéntem super sólium excélsum : et\nplena erat omnis terra majestáte ejus : et ea quæ sub ipso\nerant, replébant templum.\n\nDIE II. NC\nIN COMME\nOMNIUM FIDEL\n\nNOVEM LE\n\nAd Matutinum et ad Horas\nnon fiant prostrationes.\n\nAD MATUTINUM,\n\nNon dicatur Dómine lábia\nmea apéries, neque Deus in\nadjutórium., neque Veníte exsultémus.,, neque Hymnus; sed\ndicto Pater noster. et Credo.,\npestquam signaverint se fratres signo Crucis, versis vultibus ad altare (quod et ad alias\nHoras erit observandum), sta-\ntim incipiatur primum Nocturnumi.\n\n1 Intribus Nocturnis Psalmi,\nAntiphona et Versiculi ut in];\nOfficio Defunctorum, pag.179*.\n— *\n. OMNIUM FIDELIUM DEFUNCT\n\n.|. FK. Vespertína orátio ascéndat\nad te Dómine. E. Et desceg.\ndat super nos misericórdia iua,\n\nOratio Dominicæ OCccurrentis\n\npost Octavam Trinitatis, vej\npost Octavam Epiphaniæ re.\nSspective.\n\nDóminus vobiscum. k. Et\ncun spiritu tuo. Benedicámus\n\nDómino. Ey. Deo grátias,\n\nIn crastino totum Officium\ntam diei quam noctis de Domi.\nnica infra Octavam erit, ut\npag. 944- notatum est. Et tunc\nin eadem die Dominica post\nVesperas de Octava, dicantur\nVesperæ Defunctorum,\n\n)VEMBRIS.\nMORATIONE\nJUM DEFUNCT.\nECTIONES.\n\net sequentibus; cetera ut infra.\nIN I, NOCTURNO.\n\n\"1 Novem Lectiones sequentes legantur sine Benedictione,\net sine titulo. Sed dicto Pater\nnoster... Et ne nos inducas\nin tentatiónem, K. Sed libera\nnos a malo., incipiatur\n(S. August, in Enchir. cap. 169.\n\net seq. et lib, De cura pro\n\nmort. cap. 2.)\n\nLectio j.\n\"| 5Nrus, quod inter hóminjs\nmortem et ultimam resufrectiónem  interpósitum | esft,\nánimas ábditis receptáculfis\n\n—",
+ "chars": 1871,
+ "word_count": 307,
+ "mean_conf": 86.07,
+ "weak_pct": 13.03,
+ "weak_words": [
+  [
+   46.6,
+   "178*."
+  ],
+  [
+   56.6,
+   "fiant"
+  ],
+  [
+   63.2,
+   "Omnipotens"
+  ],
+  [
+   67.9,
+   "nice"
+  ],
+  [
+   2.8,
+   "COMME"
+  ],
+  [
+   57.9,
+   "sultémus.,,"
+  ],
+  [
+   31.2,
+   "1"
+  ],
+  [
+   68.8,
+   "Antiphona"
+  ],
+  [
+   64.8,
+   "in];"
+  ],
+  [
+   64.9,
+   "—"
+  ],
+  [
+   49.9,
+   "."
+  ],
+  [
+   28.4,
+   "——"
+  ],
+  [
+   32.3,
+   "FK."
+  ],
+  [
+   44.5,
+   "Vespertína"
+  ],
+  [
+   45.0,
+   "|ad"
+  ],
+  [
+   34.6,
+   "E."
+  ],
+  [
+   7.8,
+   "desceg."
+  ],
+  [
+   31.2,
+   "|dat"
+  ],
+  [
+   49.2,
+   "OCccurrentis"
+  ],
+  [
+   46.0,
+   "|post"
+  ],
+  [
+   58.9,
+   "vej"
+  ],
+  [
+   65.2,
+   "Epiphanize"
+  ],
+  [
+   42.9,
+   "|Sspective."
+  ],
+  [
+   31.2,
+   "k."
+  ],
+  [
+   54.1,
+   "Ey."
+  ],
+  [
+   38.5,
+   "Domi."
+  ],
+  [
+   45.8,
+   ")VEMBRIS."
+  ],
+  [
+   67.7,
+   "JUM"
+  ],
+  [
+   27.4,
+   "tentatiónem,"
+  ],
+  [
+   22.2,
+   "libera"
+  ],
+  [
+   29.2,
+   "Enchir."
+  ],
+  [
+   29.2,
+   "cap."
+  ],
+  [
+   0.0,
+   "5Nrus,"
+  ],
+  [
+   35.9,
+   "hóminjs"
+  ],
+  [
+   12.5,
+   "resuf-"
+  ],
+  [
+   33.1,
+   "rectiónem"
+  ],
+  [
+   33.1,
+   " interpósitum"
+  ],
+  [
+   68.3,
+   "|"
+  ],
+  [
+   35.3,
+   "ábditis"
+  ],
+  [
+   39.2,
+   "receptáculfis"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.73
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 437,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "—À—ÁÁ\nINFRA HEBDOMADAN\n\nAD PRIMAM.\n\nAna. Iter faciénte Jesu, dum\nappropinquáret Jéricho,caecus\nclamábat ad eum, ut lumen recipere  mererétur. Psalmus\nDeus Deus meus réspice in me.\ncum ceteris, pag. 33.\n\nAD TERTIAM.\n\nAna. Transeunte Dómino,\nclamábat cæcus ad eum : Miserére mei Fili David.\n\nCapitulum. 1. Joan. 4.\n\nDeus cáritas est : et qui manet in caritáte, in Deo\nmanet, et Deus in eo.\n\nK. Spes mea Dómine * A juventute mea. Y. In te confirmátus sum ex utero : de ventre matris meæ tu. es meus\nprotéctor. A juventute mea.\nGlória. Spes mea Dómine a\njuventute mea.\n\nY. Adjutor meus esto Dómi- ,\nne : ne derelínquas me. Ey. Neque despicias me Deus salutáris meus.\n\nAD SEXTAM.\n\nAua. Cacus sedébat secus\nviam et clamábat : Miserére\nmei fili David.\n\nCapitulum. 2. Cor. 13.\nRATIA Dómini nostri Jesu\nChristi, et cáritas Dei, et\n\ncommunicátio sancti Spíritus\n\nsit semper cum ómnibus vobis.\n\nAmen,\n\nKk. Esto nobis Dómine * Turris fortitudinis. Y. A fácie inimíci. Turris. Glória. Esto.\n\nY. Dóminus regit me, et nihil\nmihi déerit. Rr. In loco páscuæ\nibi me collocávit.\n\nAD NONAM.\n\nAna. Cæcus magis ac magis\nClamábat, ut eum Dóminus\nillumináret.\n\nCapitulum, 1. Joan. s.\nT'5 sunt qui testimónium\ndant in ccelo : Pater, Verbum, et Spiritus sanctus : et\nhi tres unum sunt,\n\nEduc de cárcere ánimam\nmeam, * Ut confiteátur nómini tuo Dómine. Y. Périit fuga\na me, et non est qui requirat\nánimam meam. Ut confiteátur. Glória. Educ.\n\nY. Ab occultis meis munda\nme Dómine. Ry. Et ab aliénis\nparce servo tuo.\n\nAD VESPERAS.\n\nAntiphonæ super Psalmos et\nPsalmi ut in Dominicis per annum, pag. 124.\n\nCapitulum Dóminus dirigat.\net Hymnus Lucis Creátor ópti-\n\nme. pag. 127.\n\ny. Dirigátur Dómine orátio\nmea. HK. Sicut incénsum in\nconspéctu tuo.\n\nAd Magnificat Ana. Stans\n\nautem Jesus jussit cæcum ad-\n\nduci ad se, et ait illi : Quid vis\n\nut fáciam tibi? Dómine ut vi-\n\ndeam. Et Jesus ait illi : Ré-\n\nspice, fides tua te salvum fecit. Et conféstim vidit, et sequebátur illum magníficans\n\nDeum.\n\nFERIA SECUNDA.\nDe libro Génesis.\n\nLectio j. Cap. 13.\nscENDIT ergo Abram de\nJEgypto, ipse et uxor\n\nejus, et ómnia que habébat,\net Lot cum eo ad austrálem\nplagam. ELrat autem dives\nvalde in possessióne aur! et\nargénti. Reversusque est per\niter, quo vénerat, a meridie in\nBethel usque ad locum ubi",
+ "chars": 2259,
+ "word_count": 411,
+ "mean_conf": 90.78,
+ "weak_pct": 7.06,
+ "weak_words": [
+  [
+   48.6,
+   "—À—ÁÁ"
+  ],
+  [
+   57.8,
+   "HEBDOMADAN"
+  ],
+  [
+   66.6,
+   "Ana."
+  ],
+  [
+   63.7,
+   " mererétur."
+  ],
+  [
+   37.8,
+   "Aha."
+  ],
+  [
+   65.0,
+   "K."
+  ],
+  [
+   59.6,
+   "tu."
+  ],
+  [
+   56.9,
+   "Ey."
+  ],
+  [
+   56.9,
+   "Ne-"
+  ],
+  [
+   56.2,
+   "Aüa."
+  ],
+  [
+   35.5,
+   "Kk."
+  ],
+  [
+   50.2,
+   "Tur-"
+  ],
+  [
+   56.4,
+   "ini-"
+  ],
+  [
+   52.1,
+   "míci."
+  ],
+  [
+   49.3,
+   "Rr."
+  ],
+  [
+   42.7,
+   "Aia."
+  ],
+  [
+   55.3,
+   "illumináret."
+  ],
+  [
+   61.0,
+   "QUINQUAGESIMA:."
+  ],
+  [
+   60.4,
+   "Capitulum,"
+  ],
+  [
+   68.9,
+   "s."
+  ],
+  [
+   23.4,
+   "T'5"
+  ],
+  [
+   56.8,
+   "ccelo"
+  ],
+  [
+   65.0,
+   "Spiritus"
+  ],
+  [
+   65.4,
+   "Périit"
+  ],
+  [
+   44.5,
+   "Ry."
+  ],
+  [
+   5.5,
+   "mea."
+  ],
+  [
+   24.4,
+   "HK."
+  ],
+  [
+   56.1,
+   "que"
+  ],
+  [
+   34.3,
+   "ELrat"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1225,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "— TEES\nDIE V. MAII. S\n\nDeo: Pax. justítiæ, et honor\njetátis.\npetat Hymnus.\nRORA caeli purpura\nA spérge rorem flóribus :\nPii triumphos éxplica\nCircumdatos fulgóribus.\nZELOSUS iste Phínees\nSacris stetit pro mcenibus,\nUt bárbaros acinaces\nArcéret a fidélibus.\nHic disciplínam móribus\n. | Cura revéxit sédula,\nEt impiis erróribus\nObjécit hic repágula.\nPii talénta lárgitas\nNon vinxit in sudário :\nNecessitátes publicas\nToto juvans ærário.\nPATER benignus páuperum,\nManus habens tornátiles,\nPavit greges famélicos\nEffusióne munerum.\nf Tempore Resurrectionis :\nQu/EsUMUSAuctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\nGLOnR1A tibi Dómine,\nQui surrexísti a mórtuis,\nCum Patre et sancto Spíritu,\nIn sempitérna saecula. Amen.\n\"* Tempore Ascensionis :\nTu esto nostrum gáudium,\nQui es futurus praemium :\nSit nostra in te glória,\nPer cuncta semper sæcula.\nGLOR1A tibi Dómine,\nui scandis supra sídera,\nCum Patre et sancto Spíritu\nIn sempitérna sæcula. Amen.\n,^- Justus germinábit sicut lílium, alleluia. K. Et florébit\nIn ætérnum ante Dóminum,\nalleluia,\nAd Benedictus Aa. Pie, paStor mirifice, tuárum memor\nOvium, sta coram summo Ju-\n\ndice pro pártibus fidélium,\nalleluia. Oratio.\nD55 qui, ad conteréndos\n: Ecclesiæ tuæ hostes, et\nad divínum cultum reparándum, beátum Pium Pontificem\nMáximum eligere dignátus es:\nfac nos ipsius deféndi præsídiis, et ita tuis inhærére obséquiis, ut ómnium hóstium superátis insidiis, perpétua pace\nlætémur. Per.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap. 10.\np illo témpore : Dixit Jesus\n\ndiscipulis suis : Qui vos audit\nme audit : et qui vos spernit\nme spernit. Tu autem Dómine.\nAD TERTIAM.\nCapitulum  Circumdabit te\nDeus., ut in Laudibus.\n1 EH. et YY. Horarum de\nCommuni unius Confessoris,\npag. 124*.\nAD SEXTAM. .\nCapitulum. Eccli. 49.\nPSE est diréctus divinitus in\npæniténtiam gentis : princeps fratrum, firmaméntum\ngregis, stabiliméntum pópuli.\nAD NONAM.\nCapitulum. Eccli. 47.\nE omni corde suo laudávit\nD Dóminum, et  diléxit\nDeum, qui fecit illum : et dedit illi contra inimícos poténtiam.\nAD II. VESPERAS..\nSuper Psalmos Ana. Pie, secundum nomentuum ita et laus\ntua sit : laudat grex Pastórem\nsuum, nec laudáre sufficit, alleláia. Psalmi de Communi\nunius Confessoris, pag. 76*.\nCapitulum, Hymnus et Y. ut\nin j. Vesperis, pag. 1135.",
+ "chars": 2295,
+ "word_count": 375,
+ "mean_conf": 88.98,
+ "weak_pct": 9.07,
+ "weak_words": [
+  [
+   9.4,
+   "TEES"
+  ],
+  [
+   63.8,
+   "Pax."
+  ],
+  [
+   63.8,
+   "justítize,"
+  ],
+  [
+   42.8,
+   "petat"
+  ],
+  [
+   27.3,
+   "caeli"
+  ],
+  [
+   41.2,
+   "A"
+  ],
+  [
+   0.0,
+   "spérge"
+  ],
+  [
+   30.2,
+   "triumphos"
+  ],
+  [
+   60.8,
+   "Circümdatos"
+  ],
+  [
+   54.4,
+   "|"
+  ],
+  [
+   68.7,
+   "|."
+  ],
+  [
+   62.4,
+   "sudário"
+  ],
+  [
+   52.6,
+   "Necessitátes"
+  ],
+  [
+   49.7,
+   "GLOnR1A"
+  ],
+  [
+   0.0,
+   "saecula."
+  ],
+  [
+   64.3,
+   "\"*"
+  ],
+  [
+   57.7,
+   ",^-"
+  ],
+  [
+   66.6,
+   "allelüia."
+  ],
+  [
+   35.9,
+   "zetérnum"
+  ],
+  [
+   68.8,
+   "Ovium,"
+  ],
+  [
+   60.7,
+   "——"
+  ],
+  [
+   60.8,
+   "-"
+  ],
+  [
+   61.4,
+   "D55"
+  ],
+  [
+   14.7,
+   ":"
+  ],
+  [
+   67.9,
+   "Pontificem"
+  ],
+  [
+   65.6,
+   "lzetémur."
+  ],
+  [
+   56.1,
+   "p"
+  ],
+  [
+   32.8,
+   "EH."
+  ],
+  [
+   48.2,
+   "divinitus"
+  ],
+  [
+   50.3,
+   "peeniténtiam"
+  ],
+  [
+   60.1,
+   "VESPERAS.."
+  ],
+  [
+   62.9,
+   "Aia."
+  ],
+  [
+   68.8,
+   "Y."
+  ],
+  [
+   68.8,
+   "ut"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.04
+}

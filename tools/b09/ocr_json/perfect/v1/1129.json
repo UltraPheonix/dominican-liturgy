@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1129,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "DIE II. APRILIS. S. FR\n\namplexátus. Dabit cápiti tuo\naugménta gratiárum, et co-|!\nróna inclyta próteget te.\nLectio iij.\nvDi fili mi, et suscipe ver-\nba mea, ut multiplicéntur\ntibi anni vitae. Viam sapiéntiae\nmonstrábo tibi, ducam te per\nsemitas dequitátis : quas cum\ningréssus fueris, non arctabun-\ntur gressus tul, et currens non\nhabébis offendículum. Tene\ndisciplínam, ne dimittas eam :\ncustódi illam, quia ipsa est\nvita tua.\n\nIN II. NOCTURNO.\n\n(Ex Bulla Canonizationis\nejus, et ex Rom. Brev.)\nLectio iv. *\n\nRANCISCUS Paulae, quod est\nCalábriee óppidum, loco\nhumili natus est : quem paréntes, cum diu prole caruissent,\nvoto facto, beáti Francísci précibus suscepérunt. Is adolésens divíno ardóre succénsus,\nin erémum secéssit, ubi aunis\nsex victu ásperam, sed meditatiónibus cæléstibus suávem\nvitam duxit. Sed cum virtutum ejus fama lóngius manáret, multique ad eum pietátis\nstudio concurrerent, fratérnee\nCaritátis causa c solitudine\negréssus, ecclésiam prope Paulam ædificávit, ibique prima\nsui Ordinis fundaménta jecit.\nLectio v.\n[e in eo mirífica loquéndi\n14 grátia. Perpétuam virginitàtem. servávit. Humilitátem\nsic cóluit, ut se ómnium mínimum dícercet, suósque alumnos\nlinimos appellári voluerit.\nNudis pédibus per glácies, niVes, montes et acuta saxa, vePres spinásque absque lzesióne.\n——— —\ntANCISCI DE PAULA. 1043\n\nincedébat. Rudi amictu utebátur, humi cubábat. Cibi abstinéntia fuit admirábili; nam semel in die post solis occásum\nreficiebátur, et ad panem et\naqua potum vix áliquid ejusmodi obsónii adhibébat, quo\nvesci in Quadragésima licet.\nQuam consuetudinem ut Fratrés sui toto anni témpore\nretinérent, quarto eos voto\nastrínxit. Multa étiam futura\nprophético spíritu praedixit.\nLectio vj. *\nLURIMIS quoque miráculis\nServi sui sanctitátem Deus\ntestári vóluit : quorum illud in\nprimis célebre, quod a nautis\nrejéctus, Sicíliae fretum, strato\nsuper fluctibus pállio, cum sócio transmísit. A Ludovico\nUndécimo Francórum rege expetitus magnóque in honóre\nhábitus est. Dénique, annum\ncírciter nonagésimum primum\nagens, vitæque suae finem jam\npróximum divína inspiratióne\nprospíciens, ómnibus ecclesiásticis. Sacraméntis et signo\nCrucis communitus, przelécta\ncoram eo Domínica Passióne,\ndie secunda Aprilis, quæ fuit\nParascéves, circa horam, qua\nChristus est passus, Turónis\nmigrávit ad Dóminum, anno\nSalutis millésimo quingentésimo séptimo. Ejus corpus, dies\nundecim insepultum, ita incorruptum: permánsit, ut suivem\nétiam odórem effláret. Ipsum\nvero Leo Papa Décimus in\nSanctórum numerum rétulit.\nIN III. NOCTURNO.\nHomilia in Evangelium Nolite timére pusíllus grex. de\nCommuni unius Confessoris\nnon Pontificis, pag. 84*.",
+ "chars": 2634,
+ "word_count": 407,
+ "mean_conf": 89.33,
+ "weak_pct": 6.63,
+ "weak_words": [
+  [
+   65.4,
+   "|"
+  ],
+  [
+   60.5,
+   "vDi"
+  ],
+  [
+   3.0,
+   "semitas"
+  ],
+  [
+   35.0,
+   "dequitátis"
+  ],
+  [
+   69.0,
+   "tul,"
+  ],
+  [
+   38.0,
+   "Paulae,"
+  ],
+  [
+   15.7,
+   "Calábriee"
+  ],
+  [
+   56.9,
+   "sens"
+  ],
+  [
+   8.0,
+   "fratérnee"
+  ],
+  [
+   59.5,
+   "Caritátis"
+  ],
+  [
+   62.5,
+   "egréssus,"
+  ],
+  [
+   49.8,
+   "ibique"
+  ],
+  [
+   0.0,
+   "[e"
+  ],
+  [
+   27.9,
+   "14"
+  ],
+  [
+   34.1,
+   "tàtem."
+  ],
+  [
+   66.1,
+   "sic"
+  ],
+  [
+   38.5,
+   "dícercet,"
+  ],
+  [
+   43.6,
+   "ve-"
+  ],
+  [
+   69.0,
+   "lzesióne."
+  ],
+  [
+   38.3,
+   "———"
+  ],
+  [
+   65.4,
+   "—"
+  ],
+  [
+   36.2,
+   "praedixit."
+  ],
+  [
+   14.0,
+   "Sicíliae"
+  ],
+  [
+   68.0,
+   "Ludovico"
+  ],
+  [
+   8.3,
+   "sticis."
+  ],
+  [
+   53.6,
+   "Parascéves,"
+  ],
+  [
+   26.4,
+   "suivem"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

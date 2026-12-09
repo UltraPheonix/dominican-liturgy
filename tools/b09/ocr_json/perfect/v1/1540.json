@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 1540,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "234* LITANI;/E SS.\n\nOratio.\nANCTI Nóminis tui Dómine\ntimórem páriter et amórem\n\nfac nos habére perpétuum\nquia nunquam tua gubernatióne destítuis quos in soliditáte tuæ dilectiónis instítuis.\n\nOratio.\nDeus, qui gloriosissimum\nNomen Jesu Christi Filii\ntui Dómini nostri fecísti fidélibus tuis summo suavitátis\nafféctu amábile, et malignis\nspirítibus treméndum atque.\nterribile : concéde propitius ut\nomnes qui hoc Nomen Jesu\ndevóte venerántur in terris,\nsanctæ consolatiónis dulcédinem in præsénti percípiant, et\nin futuro gáudium exsultatiónis, et interminábilis beatitudinis obtineant in cælis. Per\neumdem Christum Dóminum\n\nnostrum. ly. Amen.\n\nLITANLE SS. CORDIS JESU.\n\nYRIE eléison.\nChriste eléison.\n\nKyrie eléison. .\n\nChriste audi nos.\n\nChriste exáudi nos.\n\nPater de cælis Deus, miserére\nnobis.\n\nFili Redémptor mundi Deus,\nmiserére nobis.\n\nSpiritus sancte Deus, miserére\nnobis.\n\nSancta Trínitas unus Deus,\nmiserére nobis.\n\nCor Jesu Filii Patris ætérni,\nmiserére nobis.\n\nCor Jesu in sinu Vírginis Matris a Spiritu sancto formátum, miserére nobis.\n\nCor Jesu Verbo Dei substantiáliter unitum, miserére nobis.\n\nCor Jesu majestátis infinítæ,\nmiserére nobis.\nCORDIS JESU.\n\nCor Jesu templum Dei san.\nctum, miserére nobis,\n\nCor Jesu tabernáculum Altís.\nsimi, miserére nobis.\n\nCor Jesu domus Dei et porta\ncæli, miserére nobis.\n\nCor Jesu fornax ardens caritátis, miserére nobis.\n\nCor Jesu justitiae et amóris receptáculum, miserére nobis,\n\nCor Jesu bonitáte et amóre\nplenum, miserére nobis.\n\nCor Jesu virtutum ómnium\nabyssus, miserére nobis.\n\nCor Jesu omni laude digníssimum, miserére nobis.\n\nCor Jesu rex et centrum ómnium córdium, miserére nobis.\n\nCor Jesu, in quo sunt omnes\nthesáuri sapiéntiæ et sciéntiæ, miserére nobis.\n\nCor Jesu, in quo hábitat omnis\nplenitudo divinitátis, miserére nobis.\n\nCor Jesu, in quo Pater sibi bene\ncomplácuit, miserére nobis.\n\nCor Jesu, de cujus plenitudine\nomnes nos accépimus, miserére nobis.\n\nCor Jesu desidérium cóllium\naeternórum, miserére nobis.\n\nCor Jesu pátiens et multæ misericórdiæ, miserére nobis.\n\nCor Jesu dives in omnes qui\nÍnvocant te, miserére nobis.\n\nCor Jesu fons vitæ et sanctitátis, miserére nobis.\n\nCor Jesu propitiátio pro peccátis nostris, miserére nobis.\n\nCor Jesu saturátum oppróbriis,\nmiserére nobis.\n\nCor Jesu attrítum propter scélera nostra, miscrére nobis.\n\nCor Jesu usque ad mortem obédiens factum, miserére nobis.\n\nCor Jesu láncea perforátum,\nmiserére nobis.",
+ "chars": 2414,
+ "word_count": 367,
+ "mean_conf": 91.04,
+ "weak_pct": 5.72,
+ "weak_words": [
+  [
+   46.2,
+   "LITANI;/E"
+  ],
+  [
+   34.8,
+   "destítuis"
+  ],
+  [
+   68.1,
+   "tuze"
+  ],
+  [
+   60.9,
+   "instítuis."
+  ],
+  [
+   34.2,
+   "qui"
+  ],
+  [
+   37.7,
+   "afféctu"
+  ],
+  [
+   30.6,
+   "terribile"
+  ],
+  [
+   66.6,
+   "Jesu"
+  ],
+  [
+   45.5,
+   "ly."
+  ],
+  [
+   64.1,
+   "Spiritus"
+  ],
+  [
+   53.2,
+   "Spiritu"
+  ],
+  [
+   69.0,
+   "unitum,"
+  ],
+  [
+   47.6,
+   "Altís."
+  ],
+  [
+   45.0,
+   "czeli,"
+  ],
+  [
+   31.8,
+   "justitiae"
+  ],
+  [
+   68.3,
+   "nobis."
+  ],
+  [
+   61.6,
+   "aeternórum,"
+  ],
+  [
+   46.6,
+   "miserére"
+  ],
+  [
+   67.2,
+   "Ínvocant"
+  ],
+  [
+   37.2,
+   "miserére"
+  ],
+  [
+   54.2,
+   "miscrére"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

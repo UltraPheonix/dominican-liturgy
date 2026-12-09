@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 185,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "FERIA SEXTA A|\n\nEt ego ad te Dómine clamávi: * et mane orátio mea praevéniet te.\n\nUt quid Dómine repéllis oratiónem meam; * avértis fáciem\ntuam a me?\n\nPauper sum ego, et in labóribusa juventute mea : * exaltátus autem, humiliátus sum et\nconturbátus.\n\nIn me transiérunt iræ tuæ : *\net terróres tui conturbavérunt\nme.\n\nCircumdedérunt | me — sicut\naqua tota die : * circumdedérunt me simul.\n\nElongásti a me amícum, et\npróximum : * et notos meos a\nmiséria.\n\nAna. Fundaménta ejus in\nmóntibus sanctis,\n\nPsalmus 88.\n\nISERICORDIAS Dómini *\nin ætérnum cantábo.\n\nIn generatiónem et generatiónem * annuntiábo veritátem\ntuam in ore meo,\n\nQuóniam dixisti : In ætérnum misericórdia ædificábitur\nIn caelis : * præparábitur véritas tua in eis.\n\nDispósui testaméntum eléctis\nmeis, $ jurávi David servo\nmeo : * Usque in retérnum\nPræparábo semen tuum.\n\nEt ædificábo in generatiónem, et gencratiónem * sedem ,\ntuam,\n\nConfitebuntur caeli mirabilia\nlua Dómine : * étenim veritátem tuam in ecclésia sanctórum.\n\nQuóniam quis in nubibus\n&quábitur Dómino : * similis\nerit Deo in filiis Dei?\n\nDeus, qui glorificátur in consilio sanctórum : * magnus et\n\n— e!\n\nterribilis super omnes qui in\ncircuitu ejus sunt.\n\nDómine Deus virtutum quis\nsimilis tibi? * potens es Dómine, et véritas tua in circuitu\ntuo.\n\nTu domináris potestáti maris : * motum autem fluctuum\nejus tu mítigas.\n\nTu humiliásti sicut vulnerátum, supérbum : * in bráchio\nvirtutis tuæ dispersísti inimícos tuos. ;\n\nTui sunt cali, et tua est terra, * orbem terrae et plenitudinem ejus tu fundásti : * aquilónem, et mare tu creásti.\n\nThabor et Hermon in nómine\ntuo exsultábunt : * tuum bráchium cum poténtia.\n\nFirmétur manus tua, et exaltétur déxtera tua : * justítia et\njudícium præparátio sedis tuæ.\n\nMisericórdia et véritas praecédent fáciem tuam :* beátus\npópulus, qui scit jubilatiónem.\n\nDómine, in lumine vultus tut\n\nambulábunt, $ et in nómine\ntuo exsultábunt tota die : * et\nin justítia tua exaltabuntur.\n—. Quóniam glória virtutis eórum tu es : * et in beneplácito tuo exaltábitur cornu nostrum.\n\nQuia Dómini est assumptio\nnostra : * et sancti [srael regis\nnostri.\n\nTunc locutus es in visióne\nsanctis tuis, * et dixisti : Pósui adjutórium in poténte : *\net exaltávi eléctum de plebe\nmea.\n\nInvéni David servum  meum : * óleo sancto meo unxi\neurn.\n\nManus enim mea auxiliábitur\nel : * et bráchium meum confortábit eum.",
+ "chars": 2353,
+ "word_count": 429,
+ "mean_conf": 88.51,
+ "weak_pct": 8.16,
+ "weak_words": [
+  [
+   35.9,
+   "vi:"
+  ],
+  [
+   35.9,
+   "*"
+  ],
+  [
+   58.9,
+   "juventüte"
+  ],
+  [
+   62.0,
+   "exaltá-"
+  ],
+  [
+   23.7,
+   "Circumdedérunt"
+  ],
+  [
+   66.5,
+   "—"
+  ],
+  [
+   64.0,
+   "miséria."
+  ],
+  [
+   60.8,
+   "et"
+  ],
+  [
+   61.6,
+   "In"
+  ],
+  [
+   62.7,
+   "zedificábitur"
+  ],
+  [
+   26.2,
+   "caelis"
+  ],
+  [
+   0.0,
+   "retérnum"
+  ],
+  [
+   40.5,
+   "Preeparábo"
+  ],
+  [
+   11.1,
+   "gencratiónem"
+  ],
+  [
+   44.1,
+   "caeli"
+  ],
+  [
+   68.6,
+   "mirabilia"
+  ],
+  [
+   18.2,
+   "nübibus"
+  ],
+  [
+   58.9,
+   "&quábitur"
+  ],
+  [
+   61.0,
+   "—"
+  ],
+  [
+   19.8,
+   "e!"
+  ],
+  [
+   45.2,
+   "dispersísti"
+  ],
+  [
+   50.8,
+   "inimí-"
+  ],
+  [
+   67.1,
+   ";"
+  ],
+  [
+   35.0,
+   "cali,"
+  ],
+  [
+   28.0,
+   "terrae"
+  ],
+  [
+   59.5,
+   "creásti."
+  ],
+  [
+   45.8,
+   "preeparátio"
+  ],
+  [
+   59.7,
+   "prae-"
+  ],
+  [
+   45.1,
+   "$"
+  ],
+  [
+   44.2,
+   ":"
+  ],
+  [
+   44.2,
+   "*"
+  ],
+  [
+   0.0,
+   "—."
+  ],
+  [
+   61.7,
+   ":"
+  ],
+  [
+   61.7,
+   "*"
+  ],
+  [
+   47.2,
+   " me-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.31
+}

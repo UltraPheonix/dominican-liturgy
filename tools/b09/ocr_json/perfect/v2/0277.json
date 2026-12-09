@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 277,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "DOMINICA INFRA OCTAV\n\nR. ix. Unus panis, et unum\ncorpus multi sumus, * Omnes,\nqui de uno pane et de uno cálice Participámus. Y, Parásti in\ndulcédine tua páuperi Deus :\nqui habitáre facis unánimes in\ndomo. — Omnes, qui de uno\npane. Glória. Participámus.\n\nAnte Laudes Y. Comédi favum cum melle meo, alleluia.\nR. Bibi vinum meum cum lacte\nmeo, alleluia.\n\nAD LAUDES.\n\nSuper Psalmos Ana Sapiéntia. et relique quatuor ut in\nFesto, pag. 184. Psalmus Dóminus regnávit. cum ceteris,\npag. 17. Tw\"\n\nCapitulum Dóminus Jesus. et\nHymnus Verbum supérnum\npródiens. ut in Festo, pag. 184.\n\ny. Pósuit fines tuos pacem,\nalleluia. gy, Et ádipe fruménti\nsátiat te, alleluia.\n\nAd Benedictus Ana. Ego sum\npanis vivus, qui de ccelo descéndi : qui manducat ex hoc pane\nvivet in ætérnum,\n\nOratio.\n\nD qui nobis sub Sacra-\n\nménto mirábili Passiónis\ntue memóriam reliquísti : tribue, quæsumus, ita nos Córporis et Sánguinis tui sacra mystéra venerári, ut redemptiónis\ntuæ fructum in nobis Jugiter\nsentiámus. Qui vivis.\n\nAd Memoriam de Dominica\nAna. Homo quidam fecit cenáam magnam, et vocávit mullOs : et misit servum suum\nhora cene dicere invitátis ut\nvenirent, quia ómnia paráta\nsunt, alleláia,\n\nV. Edácas panem de terra,\nallelàóia. Er. Et vinum lætíficet\n\ncer hóminis, alleluia.\n\nOratio,\ngu nóminis tui Dómine\ntimórem páriter et amórem\nfac nos habére perpétuum :\nquia nunquam tua gubernatióne destítuis, quos in soliditáte tuæ dilectiónis instítuis. Per.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap. 14.\nI illo témpore : Dixit Jesus\n\nPharisæis parábolam hanc :\nHomo quidam fecit cenam\nmagnam, et vocávit multos,\nTu autem Dómine.\n\nAD PRIMAM.\nOmnia ut in Festo, addito\npost Psalmos consuetos Symbolo Quicumque vult salvus\nesse., pag. 29.\n\nAD TERTIAM,\nSEXTAM ET NONAM,\n\nAntiphonæ, Capitula, NEL,\nVY. et Oratio ut in FA\npag. 184. et pag. 185.\n\nAD VESPERAS,\n. Psalmi, Antiphona super\nPsalmos, Capitulum et Hymnus ut in ij. Vesperis Festi,\npagg. 185-187.\n\nX. Panem de czeto præstitísti\neis, alleluia, Ey. Omne delectaméntum in se habéntem, alleluia.\n\nAd Magnificat Ara. Memóram fecit mirabílium suórum\nmiséricors et miserator Dóminus : escam dedit timéntibus se.\n\nOratio Deus, qui nobis. ut\nsupra in Laudibus.\n\nAd Memoriam de Dominica\nAna. Exi cito in platéas, et\nvicos civitátis : et páuperes ac\ndébiles, cæcos el claudos compélle intráre, ut impleátur domus mea, alleluia.",
+ "chars": 2344,
+ "word_count": 404,
+ "mean_conf": 89.02,
+ "weak_pct": 8.66,
+ "weak_words": [
+  [
+   53.7,
+   "alleluia."
+  ],
+  [
+   12.1,
+   "R."
+  ],
+  [
+   63.0,
+   "allelüia."
+  ],
+  [
+   56.6,
+   "Ego"
+  ],
+  [
+   56.6,
+   "sum"
+  ],
+  [
+   46.9,
+   "vivus,"
+  ],
+  [
+   46.9,
+   "qui"
+  ],
+  [
+   30.3,
+   "ccelo"
+  ],
+  [
+   35.6,
+   "D"
+  ],
+  [
+   20.7,
+   "tue"
+  ],
+  [
+   58.4,
+   "tuze"
+  ],
+  [
+   53.5,
+   "in"
+  ],
+  [
+   12.6,
+   "náam"
+  ],
+  [
+   10.7,
+   "cene"
+  ],
+  [
+   67.4,
+   "dicere"
+  ],
+  [
+   48.4,
+   "venirent,"
+  ],
+  [
+   56.2,
+   "alleláia,"
+  ],
+  [
+   57.5,
+   "V."
+  ],
+  [
+   0.4,
+   "allelàóia."
+  ],
+  [
+   20.3,
+   "lzetíficet"
+  ],
+  [
+   68.8,
+   "allelüia."
+  ],
+  [
+   57.6,
+   "instítuis."
+  ],
+  [
+   43.4,
+   "NEL,"
+  ],
+  [
+   18.1,
+   "VY."
+  ],
+  [
+   53.7,
+   "FA"
+  ],
+  [
+   56.8,
+   "."
+  ],
+  [
+   62.6,
+   "X."
+  ],
+  [
+   54.0,
+   "czeto"
+  ],
+  [
+   62.3,
+   "przestitísti"
+  ],
+  [
+   47.8,
+   "ram"
+  ],
+  [
+   68.5,
+   "miserator"
+  ],
+  [
+   59.8,
+   "Ana."
+  ],
+  [
+   64.0,
+   "páuperes"
+  ],
+  [
+   68.7,
+   "ceecos"
+  ],
+  [
+   57.6,
+   "mea,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

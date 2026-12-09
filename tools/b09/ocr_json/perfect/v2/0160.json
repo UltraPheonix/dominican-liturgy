@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 160,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "78 FERIA QUARTA\n\nVerumtamen Deo subjécta\nesto ánima mea : * quóniam ab\nipso patiéntia mea.\n\nQuia ipse Deus meus, et sal-\n'àtor meus : * adjutor meus,\nnon emigrábo.\n\nIn Deo salutáre meum, et\nglóriamea : * Deus auxilii mei,\net spes mea in Deo est.\nSperáte in eo omnis congreeátio pópuli, * effundite coram\nillo corda vestra : * Deus adjutor noster in ætérnum.\nVerumtamen vani fílii hóminum, * mendáces filii hóminum in statéris : * ut decípiant\nipsi de vanitáte in idípsum.\nNolíte speráre in iniquitáte, 9\n\net rapinas nolíte concupíscere : * divitiæ si áflluant, nolite cor appónere.\n\nSemel locutus est Deus, duo\nhæc audivi, * quia potéstas\nDei est, et tibi Dómine misericórdia : * quia tu reddes unicuique juxta ópera sua.\n\nPsalmus 63.\n\nXAUDI Deus  oratiónem\nmeam cum déprecor : * a\niimóre inimíci éripe ánimam\nmeam.\n\nProtexisti me à convéntu malignántium, * a multitudine\noperántium iniquitátem.\n\nQuia exacuérunt ut gládium\nlinguas suas : * intendérunt\narcum rem amáram, *ut sagittent in occultis immaculátum.\n\nSubito sagittábunt eum, et\nnon timébunt : * firmavérunt\nsibi sermónem nequam.\n\nNarravérunt ut abscónderent\nláqueos : * dixérunt : Quis vidébit eos?\n\nScrutáti sunt iniquitátes : *\ndefecérunt scrutántes scrutínio.\nAD MATUTINUM.\n\nAccédet homo ad cor altum\n\n, et exaltábitur Deus.\n\nSagíttæ parvulórum facts\nsunt plagae eórum : * et infir.\nmátee sunt contra eos lingue\neórum,\n\nConturbáti sunt omnes qui\nvidébant eos : * et tímuit om.\nnis homo.\n\nEt annuntiavérunt ópera\nDei : * et facta ejus intellexérunt,\n\nLaetábitur justus in Dómino,\net sperábit in eo, * et laudabuntur omnes recti corde.\nAna, A timóre inimici éripe\nDómine ánimam meam.\n\nPsalmus 6s.\n\nEILATE Deo omnis terra, *\nJT sstiumdicitenóminicius^\nate glóriam laudi ejus.\n\nDicite Deo : quam terribilia\nsunt ópera tua Dómine! * in\nmultitudine virtutis tuæ mentiéntur tibi inimici tui.\n\nOmnis terra adóret te, et\npsallat tibi : * psalmum dicat\nnómini tuo. :\n\nVenite, et vidéte ópera Dei ;*\nterribilis in consiliis super filios\nhóminum. --\n\nQui convértit mare in àridam, $ in flumine pertransibunt pede :* ibi lætábimur in\nipso. -—\n\nQui dominátur in virtute sua\nin ætérnum, * óculi ejus super\ngentes respiciunt : * qui &xásperant non exalténtur in 5*\nmetiípsis.\n\nBenedicite gentes Deum nestrum : * et auditam fácite vocem laudis ejus, d\n\nQui pósuit ánimam meam a\nvitam ; * et non dedit 1n commotiónem pedes meos.\n\nt NR F\nQuóniam probásti nos Deus?",
+ "chars": 2408,
+ "word_count": 430,
+ "mean_conf": 87.92,
+ "weak_pct": 7.91,
+ "weak_words": [
+  [
+   48.5,
+   "'àtor"
+  ],
+  [
+   41.9,
+   "eátio"
+  ],
+  [
+   44.7,
+   "€"
+  ],
+  [
+   68.8,
+   "adjü-"
+  ],
+  [
+   34.5,
+   "€"
+  ],
+  [
+   27.6,
+   "9"
+  ],
+  [
+   55.3,
+   "áflluant,"
+  ],
+  [
+   42.0,
+   " oratiónem"
+  ],
+  [
+   53.8,
+   "lignántium,"
+  ],
+  [
+   63.2,
+   "€"
+  ],
+  [
+   47.5,
+   "immaculátum."
+  ],
+  [
+   36.1,
+   "MATUTINUM."
+  ],
+  [
+   26.9,
+   "|,"
+  ],
+  [
+   62.6,
+   "Sagíttee"
+  ],
+  [
+   32.6,
+   "plagae"
+  ],
+  [
+   0.7,
+   "mátee"
+  ],
+  [
+   0.0,
+   "lingue"
+  ],
+  [
+   50.9,
+   "eórum,"
+  ],
+  [
+   65.4,
+   "ópera"
+  ],
+  [
+   10.6,
+   "*"
+  ],
+  [
+   18.4,
+   "JT"
+  ],
+  [
+   0.0,
+   "sstiumdicitenóminicius^"
+  ],
+  [
+   51.9,
+   ";*"
+  ],
+  [
+   28.2,
+   "terribilis"
+  ],
+  [
+   7.2,
+   "--"
+  ],
+  [
+   58.8,
+   "flümine"
+  ],
+  [
+   59.7,
+   "ibunt"
+  ],
+  [
+   28.1,
+   "lzetábimur"
+  ],
+  [
+   68.9,
+   "&x-"
+  ],
+  [
+   46.1,
+   "metiípsis."
+  ],
+  [
+   47.5,
+   ";"
+  ],
+  [
+   69.3,
+   "t"
+  ],
+  [
+   30.9,
+   "NR"
+  ],
+  [
+   0.0,
+   "F"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

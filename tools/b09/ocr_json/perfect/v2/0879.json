@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 879,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "mum\nDIE XX. SEPTEMBRIS, E.\n\nT——A - LI\ncognitio sacraménti caeléstis\ninvécta, tum Jerusalem occásus et finis incumbet : ut præ-\ndicatiónis fidem, et infidélium\nxena, et metus civitátis érutze\nconsequátur. Hæc igitur in\ncam, ut fáerant praedicta, perfécta sunt : et lapidátis, fugátis, perémptis Apóstolis, fame,\nbello, captivitáte consumpta\nest. Ac tum fuit digna non\nesse, cum ejéctis prædicatóribus Christi, indignam Dei prædicatióne se praebuit.\n\nDIE XX. SEPTEMBRIS.\n\nBR. FRANCISCI DE POSSADAS\nCONF. ORD. PRJED.\nDUPLEX. Oratio.\n\nDeus, qui beátum FranciD scum Confessórem tuum,\nsupérnæ caritátis dulcédine\nperfusum, verbi tui præcónem\neximium effecisti : ejus intercessióne concéde ut igne tui\namóris incénsi,in tua dilectióne\nsemper vivámus. Per.\n\nIN I. NOCTURNO,\nLectiones Beátus vir. de Communi unius Confessoris non\nPontificis, pag. 81*.\n\nIN Il. NOCTURNO.\n\nLectio iv.\nRANCISCUS de Possádas,\nCórdubzx in regno Van-\n\ndalicie Hispaniárum piis honestisque  paréntibus natus,\nà* dulcédinis benedictiónibus\nprivvéntus, ab ipsa infántia\nsanctitátis indícia praebére visus est. Quibusdam enim hebdómadæ diébus, velut alter Nicoláus M yrénsis,a lacte sugéndo abstinébat, ac dulcissimum\n\nb — m *\n\nMariæ nomen, quod in corde\ninsculptum habére videbátur,\nadhuc balbutiens proférre consuévit. Puer a ludicris semper\nabhorrens, ómnibus eluxit virtutibus, quæ illam ornant ætátem; tantámque ex eo témpore\nin Christi páuperes dilectiónem\npræ se tulit, ut eis panem, quo\nse vesci oportébat, ultro distri-\nbueret. Adoléscens æquáles\nsuos válidis supra ætátem\nratiónibus ad pietátem in Deum\nparentésque colendam excitábat. Ineunte vero juventute\nascensiónes in corde suo dispónens, Prædicatórum Ordinem, post várias contradictiónes feliciter superátas, in convéntu Scale celi ingréssus,\ncorpus suum jejuniis, flagéllis\net aspérrimo cilicio in servitutem redégit : et impénsius virtutibus intérnis excoléndis óperam dedit. Expléto studiórum\ncurrículo et Sacerdótio initiátus, jugi verbi Dei prædicatióni et confessiónibus audiéndis ádeo incubuit, ut ódia ad\ninterneciónem usque flagrántia\nexstinxerit, errántes vero ad\npueniténtiam, et pceniténtes ad\nchristiánam perfectionem adduxerit.\nLectio v.\nONUS itaque Christi miles\nefféctus, tanto divini amóris aestu tantóque animárum\nzelo flagrávit, ut sanctus Vincéntius Ferrérius, quem sibi in\nhoc imitándum  proposuerat,\nrevixisse viderétur. In apostólicis missiónibus obeundis divina in eo charismata eluxére,\nquæ audiéntium ánimos in\nadmiratiónem cordisque compunctiónem trahébant. Ignorántes rudésque persónas 1n",
+ "chars": 2546,
+ "word_count": 388,
+ "mean_conf": 86.65,
+ "weak_pct": 10.82,
+ "weak_words": [
+  [
+   20.6,
+   "mum"
+  ],
+  [
+   57.9,
+   "DIE"
+  ],
+  [
+   59.9,
+   "SEPTEMBRIS,"
+  ],
+  [
+   0.0,
+   "T——A"
+  ],
+  [
+   6.5,
+   "-"
+  ],
+  [
+   41.4,
+   "LI"
+  ],
+  [
+   58.0,
+   "cognitio"
+  ],
+  [
+   45.4,
+   "fáerant"
+  ],
+  [
+   21.8,
+   "fécta"
+  ],
+  [
+   63.0,
+   "FRANCISCI"
+  ],
+  [
+   59.7,
+   "supérnze"
+  ],
+  [
+   62.8,
+   "caritátis"
+  ],
+  [
+   62.8,
+   "dulcédine"
+  ],
+  [
+   35.5,
+   "preecónem"
+  ],
+  [
+   0.0,
+   "NOCTURNO,"
+  ],
+  [
+   42.2,
+   "Córdubzx"
+  ],
+  [
+   13.0,
+   "dalicie"
+  ],
+  [
+   39.7,
+   " paréntibus"
+  ],
+  [
+   69.5,
+   "à€"
+  ],
+  [
+   34.7,
+   "privvéntus,"
+  ],
+  [
+   56.7,
+   "indícia"
+  ],
+  [
+   66.0,
+   "M"
+  ],
+  [
+   62.7,
+   "yrénsis,a"
+  ],
+  [
+   8.6,
+   "b"
+  ],
+  [
+   8.6,
+   "—"
+  ],
+  [
+   64.5,
+   "m"
+  ],
+  [
+   51.7,
+   "€"
+  ],
+  [
+   0.0,
+   "abhorrens,"
+  ],
+  [
+   53.2,
+   "|"
+  ],
+  [
+   45.1,
+   "büeret."
+  ],
+  [
+   13.0,
+   ":equáles"
+  ],
+  [
+   5.1,
+   "zetátem"
+  ],
+  [
+   61.9,
+   "excitá-"
+  ],
+  [
+   62.7,
+   "feliciter"
+  ],
+  [
+   38.7,
+   "celi"
+  ],
+  [
+   10.3,
+   "pceniténtes"
+  ],
+  [
+   22.5,
+   "perfectionem"
+  ],
+  [
+   62.8,
+   "itaque"
+  ],
+  [
+   57.5,
+   " proposüerat,"
+  ],
+  [
+   65.2,
+   "revixisse"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.66
+}

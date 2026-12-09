@@ -1,0 +1,92 @@
+{
+ "volume": 1,
+ "pdf_page": 136,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "50 FERIA SECUNDA\n\nInfirmàta est in paupertáte\nvirtus mea : * et ossa mea\nconturbáta sunt.\n\nSuper omnes inimícos meos\nfactus sum oppróbrium et vicínis meis valde : * et timor\nnotis meis.\n\nQui vidébant me, foras fugérunt a me : * oblivióni datus\nsum, tamquam mórtuus a corde.\n\nFactus sum tamquam vas\npérditum : * quóniam audivi\nvituperatiónem multórum commorántium in circuitu :\n\nIn eo dum convenírent simul\nadvérsum me, * accipere ánimam meam consiliáti sunt.\nEgo autem in te sperávi Dómine : * dixi : Deus meus es tu :\nin mánibus tuis sortes meae.\nEripe me de manu inimicórum meórum, * et a persequéntibus me.\n\nIllustra fáciem tuam super\nservum tuum, * salvum me fac\nin misericórdia tua : * Dómine\nnon confundar, quóniam invocávi te.\n\nErubéscant impii, et deducántur in inférnum : * muta\nfiant lábia dolósa.\n\nQuz loquuntur advérsus justum iniquitátem, * in supérbia, etin abusióne.\n\nQuam magna multitudo dulcédinis tuz Dómine, * quam\nabscondísti timéntibus te !\n\nPerfecisti eis, qui sperant in\nte, * in conspéctu filiórum hóminum.\n\nAbscóndes eos in abscóndito\nfaciéi tuæ * a conturbatióne\nhóminum.\n\nPróteges eos in tabernáculo\ntuo * a contradictióne linguárum.\n\nBenedíctus Dóminus : * quóWV XM\n. AD MATUTINUM.\n\nniam  mirificávit misericór.\ndiam suam mihi in civitáte\nmunita.\nEgo autem dixi in excéssu\nmentis meæ : * Projéctus sum\na fácie oculórum tuórum.\nIdeo exaudisti vocem oratió.\nnis meæ,* dum clamárem ad te,\nDiligite Dóminum omnes\nsancti ejus : * quóniam veritá.\ntem requiret Dóminus, et re.\ntríibuet abundánter faciéntibus\nsupérbiam.\nViriliter ágite, et confortétur\ncor vestrum, * omnes qui sperátis in Dómino.\n\nPsalmus 31.\n\nEATI quorum remissa sunt\nB iniquitátes : * et quorum\ntecta sunt peccáta.\n\nBeátus vir, cui non imputávit Dóminus peccátum, * nec\nest in spíritu ejus dolus.\n\nQuóniam tácui, inveteravérunt ossa mea, * dum clamárem tota die.\n\nQuóniam die ac nocte graváta est super me manus tua : *\nconvérsus sum in ærumna\nmea, dum configitur spina.\nDelíctum meum cógnitum\ntibi feci : * et injustitiam meam\nnon abscóndi.\n\nDixi : Confitébor advérsum\nme injustítíam meam Dómino:*ettu remisísti impietátem peccáti mei.\n\nPro hac orábit ad te omnis\nsanctus, * in témpore opportuno.\n\nVerumtamen in diluvio aquárum multárum, * ad eum non\napproximábunt.\n\nTu es refugium meum a tribulatióne, qua circumdedit\nme : * exsultátio mea érue me\na circumdántibus me.",
+ "chars": 2360,
+ "word_count": 417,
+ "mean_conf": 90.83,
+ "weak_pct": 4.56,
+ "weak_words": [
+  [
+   44.8,
+   "Infirmàta"
+  ],
+  [
+   23.7,
+   "meae."
+  ],
+  [
+   36.8,
+   "Illüstra"
+  ],
+  [
+   40.1,
+   "€"
+  ],
+  [
+   61.5,
+   "Quz"
+  ],
+  [
+   45.1,
+   "tuz"
+  ],
+  [
+   19.4,
+   "WV"
+  ],
+  [
+   25.8,
+   "XM"
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   52.4,
+   "excéssu"
+  ],
+  [
+   69.2,
+   "meze"
+  ],
+  [
+   43.3,
+   "dum"
+  ],
+  [
+   43.3,
+   "clamárem"
+  ],
+  [
+   47.3,
+   "remissa"
+  ],
+  [
+   23.9,
+   "zerümna"
+  ],
+  [
+   53.0,
+   "Dómi-"
+  ],
+  [
+   56.9,
+   "opportü-"
+  ],
+  [
+   50.2,
+   "qua"
+  ],
+  [
+   50.2,
+   "circümdedit"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

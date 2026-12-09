@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 521,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "FERIA V. IN CI\n\n—\n\nPsalmus 75.\n\nOTUS in Judaea Deus: *|\nN in Israel magnum nomen\nejus. j\n\nEt factus est in pace locus\nejus : * et habitátio ejus in\nSion.\n\nIbi confrégit poténtias árcuum, * scutum, gládium, et\nbellum.\n\nIlláminans tu mirabiliter a\nmóntibus ætérnis : * turbáti\nsunt omnes insipiéntes corde.\nDormiérunt somnum suum : *\net nihil invenérunt omnes viri\ndivitiárum in mánibus suis.\nAb increpatióne tua Deus\nJacob * dormitavérunt qui\nascendérunt equos.\n\nTu terribilis es, et quis resistet\ntibi? * ex tunc ira tua.\n\nDe cælo auditum fecísti judícium:* terra trémuit et quiévit,\nCum exsurgeret in judícium\nDeus, * ut salvos fáceret omnes mansuétos terrae.\nQuóniam cogitátio hóminis\nconfitébitur tibi : * et relíquiæ\n^ -——ÉU diem festum agent\ntibi,\n\nVovéte, et réddite Dómino\nDeo vestro : * omnes qui in\ncircuitu ejus affértis munera.\nTerribili et ei qui aufert spíritum príncipum, * terríbili\napud reges terræ.\n\nAna., Terra trémuit et quiévit, dum resurgeret in judícium Deus.\n\nPsalmus 76.\nOCE mea ad Dóminum\nclamávi : * voce mea ad\nDeum, et inténdit mihi.\nn die tribulatiónis mea\neum exquisivi, mánibus meis\nDOCcte contra eum : * et non\nSum decéptus.\n* —\n\nRénuit — consolári — ánima\nmea, $ memor fui Dei, et delectátus sum, et exercitátus\nsum: * et defécit spíritus meus.\n\nAnticipavérunt vigilias óculi\nmei : * turbátus sum, et non\nsum locutus.\n\nCogitávi dies antiquos : * et\nannos zaetérnos in mente hábui.\n\nEt meditátus sum nocte cum\ncorde meo, * et exercitábar,\net scopébam spiritum meum.\n\nNumquid in ætérnum projiciet Deus : * aut non appónet\nut complacitior sit adhuc?\n\nAut in finem misericórdiam\nsuam abscíndet, * a generatióne in generatiónem?\n\nAut  obliviscétur  miseréri\nDeus? * aut continébit in ira\nsua misericórdias suas?\n\nEt dixi : Nunc caepi : * hæc\nmutátio déxterae Excélsi.\n\nMemor fui óperum Dómini : *\nquia memor ero ab inítio mirabilium tuórum,\n\nEt meditábor in ómnibus\nopéribus tuis : * et in adinventiónibus tuis exercébor.\n\nDeus in sancto via tua : $\nquis Deus magnus sicut Deus\nnoster? * tu es Deus qui facis\nmirabilia.\n\nNotam fecísti in pópulis virtutem tuam : * redemísti in\nbráchio tuo pópulum tuum,\nfilios Jacob, et Joseph.\n\nVidérunt te aquæ Deus, 9\nvidérunt te aquae : * et timucrunt, et turbátæ sunt abyssi.\n\nMultitudo sónitus aquárum: *\nvocem dedérunt nubes.\n\nEtenim sagíttæ tuae tránseunt : * vox tonítrui tui in rota.\n\nIlluxérunt coruscatiónes tuæ\norbi terrzc : * commóta est et\ncontrémuit terra.",
+ "chars": 2433,
+ "word_count": 433,
+ "mean_conf": 89.34,
+ "weak_pct": 7.62,
+ "weak_words": [
+  [
+   35.2,
+   "Judaea"
+  ],
+  [
+   53.5,
+   "Deus:"
+  ],
+  [
+   53.5,
+   "*|"
+  ],
+  [
+   42.6,
+   "j"
+  ],
+  [
+   36.8,
+   "Illáminans"
+  ],
+  [
+   43.0,
+   "divitiárum"
+  ],
+  [
+   23.3,
+   "auditum"
+  ],
+  [
+   62.8,
+   "judí-"
+  ],
+  [
+   29.4,
+   "relíquize"
+  ],
+  [
+   8.0,
+   "^"
+  ],
+  [
+   0.0,
+   "-——ÉÜ"
+  ],
+  [
+   61.2,
+   "circüitu"
+  ],
+  [
+   53.5,
+   "judí-"
+  ],
+  [
+   62.1,
+   "DOCcte"
+  ],
+  [
+   19.3,
+   "€"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   22.0,
+   "—"
+  ],
+  [
+   27.2,
+   "—"
+  ],
+  [
+   66.2,
+   "ánima"
+  ],
+  [
+   69.4,
+   "$"
+  ],
+  [
+   5.4,
+   "antiquos"
+  ],
+  [
+   41.6,
+   "zaetérnos"
+  ],
+  [
+   44.0,
+   "zetérnum"
+  ],
+  [
+   61.6,
+   "generatiónem?"
+  ],
+  [
+   59.7,
+   " miseréri"
+  ],
+  [
+   30.3,
+   "heec"
+  ],
+  [
+   52.5,
+   "aquze"
+  ],
+  [
+   49.0,
+   "9"
+  ],
+  [
+   62.0,
+   "aquae"
+  ],
+  [
+   41.6,
+   "Multitudo"
+  ],
+  [
+   51.9,
+   "sagíttze"
+  ],
+  [
+   62.3,
+   "tuae"
+  ],
+  [
+   22.1,
+   "tuze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.31
+}

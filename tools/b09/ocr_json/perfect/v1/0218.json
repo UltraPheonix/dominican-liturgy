@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 218,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "132 l'ERIA SECUND\n\nAB OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nCapitulum Dóminus dirigat.,\nHymnus Lucis Creátor., y.Dirigátur., pag. 127. !\n\nAd Magnificat Ánia. Magníficat ánima mea Dóminum. Et\ndicuntur Preces cum Oratione\nDominice.\n\nA SEPTUAGESIMA\nAD CINERES :\n\nCapitulum, Hymnus et Y. ut\nin Feriis secundis post Octavam Epiphaniae; ad Magnificat Antiphona, qua proprio\nloco per hebdomadam dicenda\nnotatur. Et dicuntur Preces\ncum Oratione Dominicae.\n\nA FERIA SECUNDA\nPOST DOMINICAM I. QUADRAC.\nAD DOMINICAM IN PASSIONE :\n\nCapitulum. Joel 2.\n\nONVERTIMINI ad me in toto\n\ncorde vestro in jejunio, et\nfletu, et planctu : et scíndite\ncorda vestra, et non vestiménta vestra, ait Dóminus omnípotens.\n\nHymnus Audi benígne Cónditor. et Y. Angelis suis.,\npag. 128.\n\nAd Magnificat Antiphona\npropria. Et dicuntur Preces\ncum Oratione Feria.\n\nA FERIA SECUNDA\nPOST DOMINICAM IN PASSIONE\nAD CENAM DOMINI :\n\nCapitulum Tu autem Dómine\nSábaoth., Hymnus Vexilla Regis, V. Eripe me Dómine.,\npag. 128.\n\nJA AD VESPERAS.\n\n—\nAd Magnificat Antiphona\npropria. Ét dicuntur Preces\ncum Oratione Feriæ,\n\nAB OCTAVA PASCHAE\nAD ASCENSIONEM :\n\nCapitulum — Christus  resár.\ngens, hymnus Ad cenam\nAgni, X. Mane nobíscum.,\npag. 128. et pag. r29.\nAd Magnificat (exceptis Feris Rogationum) Antiphona,\nqua proprio loco per hebdoma.\n[dam dicenda notatur. Omit.\n; tuntur Preces et Prostrationes,\net dicitur Oratio Dominica,\n\nAd Memoriam de Cruce\nAntiphona Crucem sanctan.,\nV. Dicite., Oratio Deus, qui\npro nobis., pag. 129.\n\nPost ultimam Orationem dicto\nDóminus vobíscum., sequitur :\nBenedicámus Dómino, alleluia.\nE. Deo grátias, alleluia.\n\nMODUS DICENDI PRECES\nIN VESPERIS.\n\nOmni tempore (exceptis septem diebus proximis ante Vi-\ngiliam Nativitatis Domini, et\nexcepto tempore inter Cenan\nDomini et Octavam Trinitatis)\nquando in Feriis secundis, ter-\ntiis, quartis, quintis et sextis de\nFeria agitur Officium, postAntiphonam ad Magnificat, di-\n\ncuntur Preces hoc modo :\n\nKyrieeléison. Christe eléison.\nKyrie eléison. Pater noster.\nEt ne nos.\n\nResponso Sed libera nos à\nmalo., immediate additur Dóminus vobiscum. Orémus. et\nOratio pro Tempore dicenda.\n\nFinita Oratione, seu finitis\nOrationibus (si plures dicend\nOccurrerint), dictoque iterum\n\nuai\n\n—",
+ "chars": 2238,
+ "word_count": 351,
+ "mean_conf": 88.28,
+ "weak_pct": 10.26,
+ "weak_words": [
+  [
+   69.3,
+   "dirigat.,"
+  ],
+  [
+   65.1,
+   "Creátor.,"
+  ],
+  [
+   27.1,
+   "!"
+  ],
+  [
+   67.1,
+   "Ad"
+  ],
+  [
+   21.2,
+   "Ánia."
+  ],
+  [
+   0.0,
+   "Dominice."
+  ],
+  [
+   68.4,
+   "Epiphaniae;"
+  ],
+  [
+   70.0,
+   "qua"
+  ],
+  [
+   68.2,
+   "Dominicae."
+  ],
+  [
+   51.7,
+   "QUADRAC."
+  ],
+  [
+   14.9,
+   "Feria."
+  ],
+  [
+   63.5,
+   "V."
+  ],
+  [
+   36.8,
+   "—————"
+  ],
+  [
+   55.1,
+   "JA"
+  ],
+  [
+   61.7,
+   "—"
+  ],
+  [
+   68.6,
+   "cum"
+  ],
+  [
+   36.8,
+   "Ferize,"
+  ],
+  [
+   0.0,
+   "hymnus"
+  ],
+  [
+   17.1,
+   "|"
+  ],
+  [
+   17.1,
+   "pag."
+  ],
+  [
+   69.5,
+   "ct"
+  ],
+  [
+   47.6,
+   "hebdoma."
+  ],
+  [
+   68.0,
+   ";"
+  ],
+  [
+   48.9,
+   "Dominica,"
+  ],
+  [
+   67.9,
+   "sequitur"
+  ],
+  [
+   10.8,
+   "Dómino,"
+  ],
+  [
+   10.8,
+   "allelüia."
+  ],
+  [
+   70.0,
+   "|"
+  ],
+  [
+   70.0,
+   "tiis,"
+  ],
+  [
+   64.8,
+   "postAn-"
+  ],
+  [
+   23.4,
+   "vobiscum."
+  ],
+  [
+   55.0,
+   "finitis"
+  ],
+  [
+   0.0,
+   "dicend"
+  ],
+  [
+   25.8,
+   "Occurrerint),"
+  ],
+  [
+   15.7,
+   "uai"
+  ],
+  [
+   27.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

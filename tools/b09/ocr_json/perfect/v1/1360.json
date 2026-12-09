@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1360,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "54* COMMUNE PLURIM\n\nIN I. NOCTURNO.\nPsalmus 1\n\nEATUS vir, qui non ábiit in\nB consilio impiórum, * et in\nvia peccatórum non stetit, *\net in cáthedra pestiléntiae non\nsedit :\n\nSed in lege Dómini voluntas\nejus, * et in lege ejus meditàábitur die ac nocte.\n\nEt erit tamquam lignum,\nquod plantátum est secus deceursus aquárum, * quod fructum suum dabit in témpore\nsuo :\n\nEt fólium ejus non défluet : *\net ómnia qucecumque fáciet,\nprosperabuntur.\n\nNon sic impii, non sic : * sed\ntamquam pulvis, quem prójicit\nventus a fácie terrae.\n\nIdeo non resurgent ímpii in\njudício : * neque peccatóres in\nconcílio justórum.\n\nQuóniam novit Dóminus\nviam justórum : * et iter impiórum períbit.\n\nAna. Secus decursus aquárum plantávit víneam justórum : et in lege Dómini fuit\nvoluntas eórum.\n\nPsalmus 2.\n\nQuare fremuérunt gentes, *\nQ et pópuli meditáti sunt\ninánia?\n\nAstitérunt reges terre, $\net principes convenérunt in\nunum * advérsus Dóminum,\net advérsus Christum ejus.\n\nDirumpámus vincula  eórum : * et projiciámus a nobis\njugum ipsórum.\n\nQui hábitat in cælis irridébit\neos : * et Dóminus subsannábit\neos.\n\nIORUM MARTYRUM.\n\nTunc loquétur ad eos in ir;\nsua, * et in furóre suo contu.\nbábit eos.\n\nEgo autem constitutus sum\nrex ab eo super Sion montem\nsanctum ejus, * prædicans\npraecéptum ejus.\n\nDóminus dixit ad me :*\nFilius meus es tu, ego hódie\n\ngénui te.\n\nPóstula a me, et dabo tibi\ngentes hereditátem tuam, * et\npossessiónem tuam términos\nterrae.\n\nReges eos in virga férrea, *\net tamquam vas figuli confringes eos.\n\nEt nunc reges intellígite : *\nerudimini qui judicátis terram.\n\nServite Dómino in timóre : *\net exsultáte ei cum tremóre.\n\nApprehéndite disciplínam nequándo irascátur Dóminus, *\net percátis de via justa.\n\nCum exárserit in brevi ira\nejus, * beáti omnes, qui confídunt in eo.\n\nAna. Tamquam aurum in fornáce probávit eléctos Dóminus : et quasi holocáusta accépit eos in ætérnum.\n\nPsalmus 1o.\n\nIb Dómino confído : quómodo\ndicitis ánimæ meæ:* Tránsmigra in montem sicut passer?\n\nQuóniam ecce peccatóres intendérunt arcum, * paravérunt\nsagíttas suas in pháretra, * ut\nsagittent in obscuro rectos\ncorde.\n\nQuóniam quæ perfecísti, deStruxérunt : * justus autem\nquid fecit?\n\nDóminus in templo sancto\nsuo, * Dóminus in cælo sedes\n\nejus : pee",
+ "chars": 2228,
+ "word_count": 393,
+ "mean_conf": 89.63,
+ "weak_pct": 7.63,
+ "weak_words": [
+  [
+   22.7,
+   "consilio"
+  ],
+  [
+   63.5,
+   "€"
+  ],
+  [
+   43.8,
+   "pestiléntiae"
+  ],
+  [
+   47.3,
+   "meditàá-"
+  ],
+  [
+   59.9,
+   "lignum,"
+  ],
+  [
+   32.7,
+   "ceürsus"
+  ],
+  [
+   10.7,
+   "qucecümque"
+  ],
+  [
+   69.5,
+   "impii,"
+  ],
+  [
+   49.6,
+   "Dóminus"
+  ],
+  [
+   39.3,
+   "víneam"
+  ],
+  [
+   67.3,
+   "2."
+  ],
+  [
+   66.7,
+   "inánia?"
+  ],
+  [
+   28.2,
+   "$"
+  ],
+  [
+   45.6,
+   "vincula"
+  ],
+  [
+   68.2,
+   "eos."
+  ],
+  [
+   15.5,
+   "—————"
+  ],
+  [
+   44.2,
+   "contu."
+  ],
+  [
+   68.6,
+   "ejus,"
+  ],
+  [
+   23.3,
+   "przedicans"
+  ],
+  [
+   60.0,
+   ":*"
+  ],
+  [
+   66.4,
+   "confrin-"
+  ],
+  [
+   54.9,
+   "confí-"
+  ],
+  [
+   69.4,
+   "1o."
+  ],
+  [
+   23.2,
+   "dicitis"
+  ],
+  [
+   67.5,
+   "ánimze"
+  ],
+  [
+   48.4,
+   "€"
+  ],
+  [
+   7.3,
+   "obscüro"
+  ],
+  [
+   34.0,
+   "quz"
+  ],
+  [
+   56.0,
+   "ejus"
+  ],
+  [
+   69.8,
+   "pee"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

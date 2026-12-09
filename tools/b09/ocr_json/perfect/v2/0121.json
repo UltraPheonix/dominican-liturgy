@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 121,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "[^ AD TE\n\n1 Ferialibus diebus.\n\nAfa. Veni Dómine, et noli\ntardáre : reláxa facinora plebis\ntuæ Israel, j\n\nCapitulum, lr., V. ut Dominicis diebus. Dicto Y. Timébunt,,\nsubditur : Kyrie eléison. Christe eléison, Kyrie eléison. Pater\nnoster. Et ne nos, Dóminus\nvobíscum. Orémus. Oratio Dominicæ.\n\nAB OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n* Dominicis diebus.\n\nAna. Laus et perénnis glória\nDeo Patri, et Filio, sancto simul Paráclito, in sæcula saeculórum.\n\nCapitulum. 1. Joann. 4.\n\nDeus cáritas est : et qui manet in caritáte, in Deo manet, et Deus in eo.\n\nHR. Inclina cor meum Deus\n* [n testimónia tua. Inclína.\nY Avérte óculos meos ne videant vanititem : in via tua\nvivífica me. In testimónia tua.\nGlória. Inclína.\n\nV. Adjutor meus esto Dómine : ne derelinquas nre. kj. Neque despícias me Deus salutáris meus.\n\nDóminus vobíscum. hk. Et\ncum spíritu tuo. Orémus, Oratio propria.\n\n. \" Ferialibus diebus,\n\nAna. Deduc me Dómine in\nSémitam mandatórum tuórum.\n\nCapitulum. lerem. 17.\n\nANA me Dómine, et saná-\n\nbor : salvum me fac, et\nsalvus ero : quóniam laus mea\ntu es,\n\n—M\n\nHN. Sana ánimam meam,\n* Quia peccávi tibi, Sana.\nY. Ego dixi : Dómine miserére mei. Quia. Glória, Sana.\n\nY. Adjutor meus esto Dómine : ne derelinquas me. Ij. Ne-\nque despicias meDeus salutáris\nmeus.\n\nKyrie eléison. Christe eléison.\nI yrie eléison. Pater noster. Et\nne nos Dóminus vobiscum.\nOrémus, Oratio Dominicae.\n\nA SEPTUAGESIMA AD CINERES:\n\nFerialibus diebus.\nAntiphona, Capitulum, Er., Y..,\nPreces, ut Ferialibus diebus\npost Octavam  Epipbanie ;\nOratio Dominicae.\n\nA FERIA SECUNDA POST\nDOMINICAMN I. QUADR AGESIMJE\nAD DOMINICAM IN PASSIONE :\n\nFerialibus diebus.\n\nAna. Advenérunt nóbis dies\npeeniténtize, ad rediménda peccáta, et salvándas ánimas.\n\nCapitulum. Joel. 2.\n\nONVERTIAIINI ad me in to-\n\nto corde vestro in jejunio,\n\net fletu, et planctu : etscindite\n\ncorda vestra, et non vestimén-\n\nta vestra, ait Dóminus omnipotens,\n\nResponsorium et Versiculus\nDominice.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster. Et\nnc nos. Dóminus vobiscum,\nOrémus, Oratio Feriæ.\n\nA FERIA SECUNDA POST\nDOMINICAM IN PASSIONE\nAD CENAM DOMINI :\nFerialibus dielyus.\n\nAna. Judicásti Dómine causam ánimée meæ : defénsor vitæ meæ, Dómine Deus meus.",
+ "chars": 2243,
+ "word_count": 380,
+ "mean_conf": 85.82,
+ "weak_pct": 13.16,
+ "weak_words": [
+  [
+   47.2,
+   "[^"
+  ],
+  [
+   48.8,
+   "1"
+  ],
+  [
+   36.3,
+   "Afa."
+  ],
+  [
+   0.0,
+   "lr.,"
+  ],
+  [
+   69.3,
+   "Y."
+  ],
+  [
+   50.5,
+   "Timébunt,,"
+  ],
+  [
+   54.3,
+   "*"
+  ],
+  [
+   49.5,
+   "Ana."
+  ],
+  [
+   45.4,
+   "seecula"
+  ],
+  [
+   44.4,
+   "saecu-"
+  ],
+  [
+   65.3,
+   ":"
+  ],
+  [
+   65.3,
+   "et"
+  ],
+  [
+   55.1,
+   "HR."
+  ],
+  [
+   69.7,
+   "vi-"
+  ],
+  [
+   0.0,
+   "derelinquas"
+  ],
+  [
+   44.4,
+   "kj."
+  ],
+  [
+   42.9,
+   "hk."
+  ],
+  [
+   52.7,
+   "."
+  ],
+  [
+   35.8,
+   "\""
+  ],
+  [
+   40.6,
+   "Sémitam"
+  ],
+  [
+   48.6,
+   "17."
+  ],
+  [
+   61.1,
+   "Dómine,"
+  ],
+  [
+   56.7,
+   "—M"
+  ],
+  [
+   33.5,
+   "ARTIAM."
+  ],
+  [
+   35.8,
+   "Ij."
+  ],
+  [
+   32.0,
+   "despicias"
+  ],
+  [
+   65.9,
+   "Christe"
+  ],
+  [
+   65.9,
+   "eléison."
+  ],
+  [
+   27.2,
+   "I"
+  ],
+  [
+   27.2,
+   "yrie"
+  ],
+  [
+   62.9,
+   "Dóminus"
+  ],
+  [
+   28.2,
+   "vobiscum."
+  ],
+  [
+   33.6,
+   "Er.,"
+  ],
+  [
+   68.7,
+   "Y..,"
+  ],
+  [
+   39.6,
+   " Epipbanie"
+  ],
+  [
+   34.7,
+   "Dominicae."
+  ],
+  [
+   1.1,
+   "DOMINICAMN"
+  ],
+  [
+   51.0,
+   "I."
+  ],
+  [
+   37.4,
+   "QUADR"
+  ],
+  [
+   37.4,
+   "AGESIMJE"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.23
+}

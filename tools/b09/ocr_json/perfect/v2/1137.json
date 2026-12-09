@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 1137,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "IN ANNIVERSAKIO DED\n\nin domo tua opórtet me ma-,\nnére. At ille festinans descén- |.\ndit, et suscépit illum gaudens |.\nin domum suam. Héódie huic\ndómui salus a Deo facta est.\nT. P. Alleluia, alleluia.\n\nPER OCTAVAM.\n\nInvitatorium ut in Festo.\n\nAd Benedictus, vel ad Memoriam in Laudibus Ana. Mane surgens Jacob erigébat làpidemintítulum fundens óleum\ndésuper : votum vovit Dómiuo : Vere locus iste sanctus\nest, et ego nesciebam. T. P\".\nAlteluia.\n\nX. Domus mea, T. P. Alleluia. Rr. Domus oratiónis vocábitur. T. P. Alleluia.\n\nAd Magnificat, vel ad Memo-\nriam in Vesperis Ana. Zachæe\nfestinans descénde., ut supra.\n\nY. Domum tuam Dómine decet sanctitádo, T. P. Alleluia.\nE. In longitudinem diérum.\nT. P. Alleluia.\n\nCetera fiant secundum  mo-\ndum Octavae Simplicis, Lectio-\n\nnes vero hic subjunctae dicantur singulis diebus per Octavam post Lectiones de Scriptura, quæ de Feria currente\nassumentur.\n\nPRIMA DIE\nINFRA OCTAVAM.\nSermo sancti Augustíni\nEpiscopi.\n(Serm. 256. de Tempore.)\nLectio iij.\nELEBRITAS hujus congregatiónis, dedicátio est domus oratiónis, Domus ergo\nnostrárum —oratiónum ista,\ndomus autem Dei nos ipsi. Si\ndomus Dei nos ipsi, nos in hoc\nseculo zedificámur, ut in fine\nseculi dedicémur. /Edificátio\nMCATIONIS ECCLESIE, 23*\n\nhabet labórem, dedicátio exsultatiónem. Quod hic fiébat,\nquande ista surgébant, hoc fit\nmodo, cum congregántur credéntes in Christum. Credéndo\nenim, quasi de silvis et móntibus ligna et lápides przecidunnur : cum véro catechizántur,\nbaptizántur, formántur, tamquam inter manus fabrórum et\nopíficum dolántur, collineántur, complanántur. Verumtamen domum Dei non fáciunt,\nnisi quando caritáte com paginantur.\nSECUNDA DIE.\nEx Sermóne sancti Augustíni\nEpiscopi.\n(Serm. 232. de Tempore.)\nLectio iij.\nONSECRATIONEM altáris\nhódie celebrámus, in quo\nnobis divina sacrifícia consecrántur. Sed quando festivitàtes istas cólimus, fratres caríssimi, diligénter debémus at-\nténdere, et totis viribus laboráre : ut quod in templis vel\naltáribus visibiliter cólitur, in\nnobis invisibiliter compleátur.\nQuia quamvis sancta sint templa, quæ vidémus de lignis et\nlapidibus fabricári; tamen plus\napud Deum pretiósa sunt templa cordis et córporis nostri :\nquia illa fiunt ab hómine carnàli, ista ab Artífice mundi.\nTERTIA DIE.\nSermo sancti Augustini\nEpiscopi.\n(Serm. 253. de Tempore.)\nLectio iij.\nRE festa Ecclesiæ colunt,\nqui se Ecclesiæ filios esse\ncognóscunt. Hzecenimómnium\ncredéntium mater est, quie\nnatos ad mortem regénerat",
+ "chars": 2447,
+ "word_count": 393,
+ "mean_conf": 89.39,
+ "weak_pct": 7.63,
+ "weak_words": [
+  [
+   61.5,
+   "|."
+  ],
+  [
+   51.3,
+   "|."
+  ],
+  [
+   58.1,
+   "Héódie"
+  ],
+  [
+   46.8,
+   "Alleluia,"
+  ],
+  [
+   23.5,
+   "allelüia."
+  ],
+  [
+   52.4,
+   "pidemintítulum"
+  ],
+  [
+   38.8,
+   "nesciebam."
+  ],
+  [
+   69.1,
+   "P\"."
+  ],
+  [
+   16.4,
+   "lüia."
+  ],
+  [
+   53.0,
+   "Rr."
+  ],
+  [
+   69.3,
+   "Zachzee"
+  ],
+  [
+   32.6,
+   "sanctitádo,"
+  ],
+  [
+   37.0,
+   " mo-"
+  ],
+  [
+   34.2,
+   "Simplicis,"
+  ],
+  [
+   33.8,
+   "quee"
+  ],
+  [
+   50.9,
+   "Episcopi."
+  ],
+  [
+   37.3,
+   "—oratiónum"
+  ],
+  [
+   54.0,
+   "seculo"
+  ],
+  [
+   44.4,
+   "zedificámur,"
+  ],
+  [
+   36.8,
+   "seculi"
+  ],
+  [
+   67.9,
+   "ECCLESIE,"
+  ],
+  [
+   49.0,
+   "quande"
+  ],
+  [
+   62.2,
+   "Christum."
+  ],
+  [
+   33.9,
+   "nur"
+  ],
+  [
+   63.5,
+   "nantur."
+  ],
+  [
+   50.9,
+   "carís-"
+  ],
+  [
+   68.1,
+   "viribus"
+  ],
+  [
+   39.7,
+   "RE"
+  ],
+  [
+   37.6,
+   "Ecclésize"
+  ],
+  [
+   60.8,
+   "mater"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.52
+}

@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 1303,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "—\n\nOFFICIUM DE\n\nPinguéscent speciósa desérti : * et exsultatióne colles accingéntur.\n\nlndáti sunt aríetes óvium, *\net valles abundábunt fruménto :* clamábunt, étenim hymnum dicent,\n\nAna, Exáudi Dómine oratiónem meam : ad te omniscaro\nvéniet.\n\nPsalmus 62.\nDeus Deus meus * ad te de\nluce vigilo.\n\nSitíivit in te ánima mea, *\nquam multipliciter tibi caro\nmea.\n\nIn terra desérta, et ínvia, et\ninaquósa : * sic in sancto appárui tibi, * ut vidérem virtuutem tuam, et glóriam tuam.\n\nQuóniam mélior est misericórdia tua super vitas : * lábia\nmea laudábunt te.\n\nSic benedicam te in vita\nmea :* et in nómine tuo levábo manus meas,\n\nSicut ádipe et pinguédince repleátur ánima mea : * et lábiis exsultatiónis laudábit os\nmeum.\n\nSi memor fui tui super stratum meum, * in matutinis meditábor in te : * quia fuísti\nadjutor meus.\n\nEt in velaménto alárum tuárum exsultábo, * adhæsit ánima mea post te : * me suscépit déxtera tua.\n\nIpsi vero in vanum quæsiérunt ánimam meam, * introibunt in inferióra terrae : * tradéntur in manus gládii, partes\nvulpium erunt.\n\nRex vero l;etábitur in Deo, *\nlaudabuntur omnes qui jurant\nin eo : * quia obstructum est os\nloquéntium iníqua.\n\nHic non dicitur Réquiem,\n\nMÀ\nm\n\nFUNCTORUM. 189*\n\n— T an-T. t 66.\nD misereátur nostri, et\nbenedicat nobis : * illuminet vultum suum super nos, et\nmisereátur nostri,\n\nUt cognoscámus in terra viam\ntuam : * in ómnibus géntibus\nsalutáre tuum.\n\nConfiteántur — tibi — pópuli\nDeus : * confiteántur tibi pópuli omnes.\n\nLaténtur et exsultent gentes : $ quóniam judicas pópulos in æquitáte, * et gentes in\nterra dirigis.\n\nConfiteántur tibi pópuli\nDeus : * confiteántur tibi pópuli omnes ; * terra dedit fructum suum.\n\nBenedicat nos Deus, Deus noster, * benedicat nos Deus : *\net métuant eum omnes fines\nterrae.\n\nAna.Me suscépit déxtera tua,\nDómine.\n\nCanticum Ezechize Regis.\nIsaiæ 38.\nGO dixi : In dimidio diérum\nmeórum * vadam ad portas inferi.\n\nQuiesivi residuum annórum\nmeórum. * Dixi : Non vidébo\nDóminum Deum in terra vivéntium. ;\n\nNon  aspiciam — hóminem\nultra, * et habitatórem quiétis.\n\nGenerátio mea abláta est; et\nconvoluta est a me, * quasi ta-\nbernáculum pastórum :\n\nPræcísa est velut a texénte,\nvita mea : * dum adhuc ordirer, succídit me : * de mane\nusque ad vésperam fínies me.\n\nSperábam usque ad mane, *\nquasi leo sic contrivit ómnia\nOssa mea :",
+ "chars": 2306,
+ "word_count": 433,
+ "mean_conf": 88.54,
+ "weak_pct": 8.31,
+ "weak_words": [
+  [
+   63.0,
+   "lndáti"
+  ],
+  [
+   60.2,
+   "óvium,"
+  ],
+  [
+   42.0,
+   "Sitíivit"
+  ],
+  [
+   62.8,
+   "€"
+  ],
+  [
+   46.1,
+   "virtuü-"
+  ],
+  [
+   44.8,
+   "pinguédince"
+  ],
+  [
+   65.2,
+   "€"
+  ],
+  [
+   22.0,
+   "matutinis"
+  ],
+  [
+   46.3,
+   "terrae"
+  ],
+  [
+   62.6,
+   ":"
+  ],
+  [
+   62.6,
+   "*"
+  ],
+  [
+   35.5,
+   "l;etábitur"
+  ],
+  [
+   67.7,
+   ":"
+  ],
+  [
+   67.7,
+   "*"
+  ],
+  [
+   13.6,
+   "MÀ"
+  ],
+  [
+   25.7,
+   "m"
+  ],
+  [
+   8.4,
+   "—"
+  ],
+  [
+   17.3,
+   "an-T."
+  ],
+  [
+   30.6,
+   "t"
+  ],
+  [
+   46.0,
+   "D"
+  ],
+  [
+   53.9,
+   "illümi-"
+  ],
+  [
+   42.2,
+   "dirigis."
+  ],
+  [
+   59.3,
+   "Confiteántur"
+  ],
+  [
+   25.1,
+   "pópuli"
+  ],
+  [
+   46.2,
+   "€"
+  ],
+  [
+   0.0,
+   "Aia.Me"
+  ],
+  [
+   33.9,
+   "Isaize"
+  ],
+  [
+   65.8,
+   "Quiesivi"
+  ],
+  [
+   24.9,
+   ";"
+  ],
+  [
+   51.1,
+   " aspiciam"
+  ],
+  [
+   40.8,
+   "—"
+  ],
+  [
+   41.2,
+   "abláta"
+  ],
+  [
+   33.1,
+   "ta-"
+  ],
+  [
+   33.1,
+   "|"
+  ],
+  [
+   47.2,
+   "ordi-"
+  ],
+  [
+   59.2,
+   "fínies"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

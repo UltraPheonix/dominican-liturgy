@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1468,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "162* OFFICIUM QUOTID]\n\nHN. j. Sancta et immaculáta\nvirginitas, quibus te láudibus\néfferam néscio : * Quia quem\nceli cápere non póterant tuo\ngrémio contulísti. Y. Benedicta\ntu in muliéribus, et benedictus\nfructus ventris tui. — Quia\nquem celi.\n\nJube domne benedicere.\n\nBenedictio. Sancta Dei Génitrix sit nobis auxiliátrix.\n\nK. Amen.\n\nLectio ij.\nS CA María, piárum piissima, intercéóde pro nobis\nsanctárum sanctíssima : per te\n\nVirgo nostra sumat precámina\nqui pro nobis ex te natusregnat\nsuper æthera : ut sua caritáte.\nnostra deleántur peccámina.\nTu autem.\n\nK. ij. Beáta es Virgo María,\nque Dóminum portásti creatórem mundi : * Genuísti eum\nqui te fecit, et in aetérnum pérmanes Virgo. V. Ave María\ngrátia plena, Dóminus tecum.\n— Genuísti.\n\nJube domne benedícere.\n\nBenedictio. Nos cum Prole\npia benedícat Virgo María.\nly. Amen.\n\nLectio iij.\n\nSANA Dei Génitrix, quæ\n\ndigne meruísti concípere\nquem totus orbis nequit comprehéndere, tuo pio intervéntu\nculpas nostras áblue : ut redémpti perénnis sedem glóriæ\nper te valeámus scándere, ubi\nregnas cum eódem Filio tuo\nsine témpore. Tu autem.\n\nHN. iij. Felix namque es sacra\nVirgo María, et omni laude\ndigníssima : * Quia ex te ortus\nest Sol justítiæ, Christus Deus\nnoster. V. Ora pro pópulo, inIANUM B. MARI/ZE V,\n\ntérveni pro clero, intercéde pro\ndevóto femíneo sexu : Séntiant\nomnes tuum juvámen, quicum.\nque célebrant tuam com memo-\nratiónem, — Quia ex te. Gl6.\nria. Christus Deus noster.\n\n1 Canticum Te Deumdicatur\nsemper quando in aliis Matu.\ntinis dicitur : vel ultimum k&.\n\n[usque ad Y. exclusive repeten.\ndum erit, quando in aliis Ma.\ntutinis repetitur.\n\nCanticum\nSS. Amhrosii et Augustini,\n\nE Deum laudámus : * te\nDóminum confitémur.\nTe ætérnum Patrem * omnis\nterra venerátur.\n'ibi omnes Angeli, * tibi cæli\net univérsæ Potestátes,\nTibi Chérubim et Séraphim *\nincessábili voce proclámant:\nSanctus, Sanctus, Sanctus *\nDóminus Deus Sábaoth.\nPleni sunt cæli et terra * majestátis glóriæ tuae.\nTe gloriósus * Apostolórum\nchorus,\nTe Prophetárum * laudábilis\nnumerus,\nTe Mártyrum candidátus *\nlaudat exércitus.\nTe per orbem terrárum *\nsancta confitétur Ecclésia:\nPatrem * imménsæ majestátis, E\nVenerándum tuum verum *\net unicum Fílium, Mif\nSanctum quoque * Paráclitum Spiritum.\nTu Rex glóriæ, * Christe.\nTu Patris * sempitérnus es Fflius. \"\nTu, ad liberándum susceptu-.\nrus hóminem, * non horruísti\nVirginis uterum.\n\n—",
+ "chars": 2367,
+ "word_count": 395,
+ "mean_conf": 89.05,
+ "weak_pct": 7.34,
+ "weak_words": [
+  [
+   31.8,
+   "HN."
+  ],
+  [
+   64.2,
+   "K."
+  ],
+  [
+   69.7,
+   "S"
+  ],
+  [
+   0.0,
+   "CA"
+  ],
+  [
+   68.6,
+   "piissi-"
+  ],
+  [
+   62.8,
+   "intercéóde"
+  ],
+  [
+   46.7,
+   "caritáte."
+  ],
+  [
+   0.0,
+   "SANA"
+  ],
+  [
+   39.7,
+   "meruísti"
+  ],
+  [
+   67.9,
+   "Filio"
+  ],
+  [
+   26.5,
+   "HN."
+  ],
+  [
+   68.1,
+   "justítize,"
+  ],
+  [
+   51.2,
+   "MARI/ZE"
+  ],
+  [
+   67.5,
+   "|"
+  ],
+  [
+   30.8,
+   "Séntiant"
+  ],
+  [
+   5.9,
+   "omnes"
+  ],
+  [
+   27.0,
+   "quicüm."
+  ],
+  [
+   33.6,
+   "[usque"
+  ],
+  [
+   53.2,
+   "'ibi"
+  ],
+  [
+   35.5,
+   "univérsze"
+  ],
+  [
+   54.2,
+   "proclámant:"
+  ],
+  [
+   65.7,
+   "tuae."
+  ],
+  [
+   42.4,
+   "imménsz"
+  ],
+  [
+   58.7,
+   "Mif"
+  ],
+  [
+   41.8,
+   "Spiritum."
+  ],
+  [
+   15.9,
+   "Ff-"
+  ],
+  [
+   44.0,
+   "\""
+  ],
+  [
+   31.1,
+   "horruísti"
+  ],
+  [
+   36.1,
+   "Virginis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 1569,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "OFFICIA\nSS. PATRONORUM\n\nAD\n\nS. ORDINIS FRATRU\n\nPARS\n\nDIE 1l. MARTIH.\n\nIn Festo\nS. HELENæ IMPERATR.\nViduæ.\nDUPLEX. Oratio.\n\nDomine Jesu Christe, qui\nD locum, ubi Crux tua latébat, beátæ Hélenæ revelásti,\nut per eam Ecclésiam tuam\nhoc pretióso thesáuro ditáres :\nejus nobis intercessióne concéde; ut vitális ligni prétio\nsetérnae vitae praemia consequámur. Qui vivis et regnas.\n\nIN II. NOCTURNO.\nSermo S. Joánnis Chrysóstomi.\nLectio iv.\n\nENIT ergo Hélena, coepit\nV revísere loca sancta ; infudit ei Spíritus ut lignum Crucis\nrequíreret, accéssit ad Gólgotham, et ait :Ecce locus pugnae,\nubi est victória? quaro vexíllum salutis, et non invénio.\nEgo, inquit, in regnis, et Crux\nDómini in pulvere? Ego in\naulis, et in ruinis Christi\ntriumphus? Ille adhuc latet,\net latet palma vitae cetérnae.\nQuómodo me redémptam árbitror, si redémptio ipsa non cérnitur? Vídeo, quid égeris, diábole, ut gládius, quo perém-\n\n——  —ÓÀ\"\nPROPRIA\nREGNI POLONIæ\n\nUSUM\n\nM PR/EDICATORUM\n\nPRIMA\n\nptus es, obstruerétur. Sed\nIsaac obstructos ab alienigenis\nputeos eruderávit, nec latére\naquam passus est, Tollátur igitur ruína, ut vita appáreat.\nPromátur gládius, quo veri\nGolíae caput est amputátum.\nAperiátur humus, ut salus fulgeat. Quid egisti, diábole, ut\nabscónderes lignum, nisi ut\niterum vinceréris?\nLectio v.\n\nICI T te Maria, quæ. génuit\n\ntriumphatórem, quæ sine\nimminutióne virginitátis édidit\neum, qui crucifíxus vínceret\nte, et mórtuus subjugáret. Vinceris et hódie, ut mulier tuas\ninsídias deprehéndat. Illa quasi\nsancta Dóminum gestávit, ego\nCrucem ejus investigábo. Illa\ngenerátum dócuit, ego resuscitátum. llla fecit ut Deus inter hómines viderétur, ego ad\nremédium peccatórum divinum\nde ruínis elevábo vexillum.\nAperit taque humum, décutit\npulverem : tria patíbula confusa réperit, quæ ruína contéxerat, inimícus abscónderat. Sed\nnon pótuit obliterári Christi\ntriumphus. Incérto hzeret ut\nmulier : sed certam indáginem\nsanctus Spíritus inspírat.",
+ "chars": 1931,
+ "word_count": 305,
+ "mean_conf": 89.15,
+ "weak_pct": 6.89,
+ "weak_words": [
+  [
+   42.0,
+   "———"
+  ],
+  [
+   65.1,
+   "MARTIH."
+  ],
+  [
+   57.9,
+   "Hélenz"
+  ],
+  [
+   69.8,
+   "revelásti,"
+  ],
+  [
+   67.1,
+   "setérnae"
+  ],
+  [
+   58.3,
+   "infü-"
+  ],
+  [
+   22.8,
+   "tham,"
+  ],
+  [
+   22.8,
+   "et"
+  ],
+  [
+   35.1,
+   "vexíl-"
+  ],
+  [
+   38.6,
+   "cetérnae."
+  ],
+  [
+   24.3,
+   " —ÓÀ\""
+  ],
+  [
+   61.5,
+   "vinceréris?"
+  ],
+  [
+   0.0,
+   "ICI"
+  ],
+  [
+   0.0,
+   "T"
+  ],
+  [
+   63.3,
+   "quae."
+  ],
+  [
+   36.1,
+   "divinum"
+  ],
+  [
+   0.0,
+   "vexillum."
+  ],
+  [
+   14.5,
+   "taque"
+  ],
+  [
+   39.6,
+   "confü-"
+  ],
+  [
+   44.8,
+   "quee"
+  ],
+  [
+   67.4,
+   "mülier"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.7
+}

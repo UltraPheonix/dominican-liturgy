@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 1126,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "12*\n\nIN ANNI\nDEDICATION:\n\nTOTUM\n\nECUNDO ànno, et deinceps\n\nsingulis annis in Anniversario Dedicationis, fat Officium\nsicut in Toto Duplici, et Octava\ncelebretur adinstar Octavarum\nSimplicium, preterquam in\nAdventu et deinceps usque ad\nOctavam Epiphantze; etin Septuagessmma et deinceps usque\nad Octavam Paschæ; et in\ndiebus Rogationum et deinceps usque ad Octavam Cor.\nporis Christi. Quando autem\nOctava non fit, infra Octavam\nMemoria non fiat de Dedicatione, Fratres de conventu, in\nquo hujusmodi festum celebratur, tam intus quam extra faciant Officium de Dedicatione.\n\n* De Dedicatione vero Matricis Ecclesi;ge fiat ut habetur\nin Rubricis generalibus xx viij.\nnumero 3.\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Sanctificávit Dóminus tabernáculum\nsuum ; hzc est domus Dómini,\nin qua invocétur nomen ejus,\nde quo scriptum est : Erít nomen meum ibi, dicit Dóminus.\nT. P. Alleluia, PsalmusLaudáte\npuert. cum ceteris, pag. 145.\n\nCapitulum. Apot. 21.\n\nDI civitátem sanctam Jerusalem novam descendén-\n\ntem de cælo à Deo, parátam,\nsicutsponsam ornátam viro suo.\nly. Terribilis est locus iste.\nNon est hic áliud nisi domus\nDei et porta cæli : * Vere éteVERSARIO\nIS ECCLESLE.\n\nDUPLEX.\n\nnim Dóminus est in loco isto,\nEt ego nesciébam. T. P. Alleluia. X. Cumque evigilásset\nJacob quasi de gravi somno,\nait. — Vere étenim. Glória, Et\nego nesciébam. T. P. Alleluia.\nHymnus,\nU5 ES Jerusalem beata,\nDicta pacis visio,\nQuæ construitur in caelis\nVivis ex lapidibus,\nEt ángelis coronáta\nUt sponsáta cómite :\nNova véniens e caelo,\nNuptiàli thálamo\nPrieparáta, ut sponsáta\nCopulétur Dómino :\nPlatéæ et muri ejus\nEx auro puríssimo :\nPonTE nitent margaritis,\nAdytis paténtibus :\nEt virtute meritórum\nIlluc introducitur\nOmnis, qui ob Christi nomen\nHic in mundo prémitur.\nTUNSIONIBUS, pressuris\nExpolíti lápides\nSuis coaptántur locis\nPer manus Artificis :\nDisponuntur permansuri\nSacris ædifíciis.\nGLORIA et honor Dco\nUsquequáque altíssimo,\nUna Patri, Filióque,\nInclyto Paráclito,\nCui laus est et potéstas\nPer ætérna sæcula, — Amen.\nFX. Domum tuam Dómine decet sanctitudo, T. P. Alleluia.\nE. In. longitudinem dicrum.\nT. P. Alleluia,\n\nmá LA",
+ "chars": 2112,
+ "word_count": 343,
+ "mean_conf": 86.86,
+ "weak_pct": 10.2,
+ "weak_words": [
+  [
+   30.8,
+   "ANNI"
+  ],
+  [
+   14.4,
+   "ptuagessmma"
+  ],
+  [
+   65.4,
+   "et"
+  ],
+  [
+   37.9,
+   "Ecclesi;ge"
+  ],
+  [
+   0.0,
+   "generalibus"
+  ],
+  [
+   16.5,
+   "xx"
+  ],
+  [
+   16.5,
+   "viij."
+  ],
+  [
+   39.9,
+   "hzc"
+  ],
+  [
+   22.5,
+   "P."
+  ],
+  [
+   22.5,
+   "Alleluia,"
+  ],
+  [
+   68.2,
+   "puert."
+  ],
+  [
+   62.2,
+   "czelo"
+  ],
+  [
+   31.2,
+   "viro"
+  ],
+  [
+   31.2,
+   "suo."
+  ],
+  [
+   24.1,
+   "ly."
+  ],
+  [
+   47.7,
+   "éte-"
+  ],
+  [
+   42.1,
+   "ECCLESLE."
+  ],
+  [
+   42.5,
+   "lüia."
+  ],
+  [
+   59.5,
+   "U5"
+  ],
+  [
+   58.1,
+   "ES"
+  ],
+  [
+   65.5,
+   "visio,"
+  ],
+  [
+   47.8,
+   "Quze"
+  ],
+  [
+   39.6,
+   "caelis"
+  ],
+  [
+   33.3,
+   "Prieparáta,"
+  ],
+  [
+   48.1,
+   "Platéze"
+  ],
+  [
+   0.0,
+   "PonTE"
+  ],
+  [
+   17.8,
+   "Illuc"
+  ],
+  [
+   57.7,
+   "Suis"
+  ],
+  [
+   66.5,
+   "Usquequáque"
+  ],
+  [
+   49.0,
+   "FX."
+  ],
+  [
+   12.5,
+   "E."
+  ],
+  [
+   2.1,
+   "dicrum."
+  ],
+  [
+   48.7,
+   "Allelüia,"
+  ],
+  [
+   0.0,
+   "má"
+  ],
+  [
+   0.0,
+   "LA"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

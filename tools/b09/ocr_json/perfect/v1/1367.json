@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 1367,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "COMMUNE PLURIMC\n\nAD LAUDES\nET PER HORAS ANTIPHON/F.\n\n1, Justórum autem ánimae in\nmanu Dei sunt, et non tanget\nillos torméntum malitiae. Psalmus Dóminus regnávit. cum\nceteris, pag. 17-\n\n2. Cum palma ad regna pervenérunt Sancti : corónas decóris meruérunt de manu Dómini.\n\n4, Córpora Sanctórum in pace\nsépulta sunt : et vivent nómina\neórum in ætérnum.\n\n4. Mártyres Dómini Dóminum benedícite in ætérnum.\n\ns. Mártyrum chorus laudáte\nDóminum in excélsis.\n\nCapitulum. Hebr. 11.\n\nANCTI per fidem vicérunt\neR operáti sunt justítiam, adépti sunt repromissiónes, in Christo Jesu Dómino\nnostro.\n\nHymnus.\nTERNA Christi munera\nEt Mártyrum victórias,\n\nLaudes feréntes débitas,\nLzetis canámus méntibus.\n\nTERRORE victo sæculi,\nPcenísque spretis córporis,\nMortis sacre compéndio\nVitam beátam póssident.\n\nTRADUNTUR igni Mártyres\nEt bestiárum déntibus :\nArmáta sævit ungulis\nTortóris insáni manus.\n\nNuUDATA pendent víscera,\nSanguis sacrátus funditur :\nSed pérmanent immóbiles\nVitæ perénnis grátia.\n\nT& nunc Redémptor quaesu-\n\nmus\n\nUt Mártyrum consórtio\nJungas precántes sérvulos,\nIn sempitérna saecula. Amen.\nORUM MARTYRUM. 61*\n\nV. Mirábilis Deus. K. In Sanctis suis.\n\nAd Benedictus Ana. Isti sunt\nSancti, qui pro Dei amóre minas hóminum contempsérunt :\nsancti Mártyres in regno caelórum exsultant cum Angelis.\nO quam pretiósa est mors Sanctórum, qui assídue assistunt\nante Dóminum, et ab invicem\nnon sunt separáti !\n\n* Si contingat fieri plures\n\nMemorias de aliis pluribus\nMartyribus in Laudibus,\n\nPro j. Memoria dicatur Ana\nCum palma., quæ est ij. Laudum;\n\nPro ij. Memoria dicatur Ana.\nCórpora Sanctórum., quæ est\niij. Laudum;\n\nPro iij. Memoria dicatur Ana.\nMártyrum chorus, quæ est\nv. Laudum;\n\n* Versiculi autem hoc ordine\ndicantur :\n\ny. Justi autem in perpétuum vivent. R. Et apud Dóminum est merces eórum.\n\nII. y. Exsultent justi in conspéctu Dei. K. Et delecténtur\nin laetitia.\n\nIII. Y. Lætámini in Dómino,\net exsultáte justi. K. Et gloriámini omnes recti corde.\n\nAD TERTIAM.\n\nCapitulum Sancti per fidem.,\nut in Laudibus. \" .\n\nK. Lætámini in Dómino, *Et\nexsultáte justi. Lætámini. Y. Et\ngloriámini omnes recti corde.\nEt exsultáte justi. Glória. Lætámini. ir\n\ny. Exsultent justi in conspéctu Dei. N. Et delecténtur in\n\nletitia.",
+ "chars": 2213,
+ "word_count": 360,
+ "mean_conf": 88.33,
+ "weak_pct": 10.0,
+ "weak_words": [
+  [
+   0.0,
+   "ANTIPHON/F."
+  ],
+  [
+   44.2,
+   "1,"
+  ],
+  [
+   33.7,
+   "ánimae"
+  ],
+  [
+   62.3,
+   "malitiae."
+  ],
+  [
+   64.1,
+   "pag."
+  ],
+  [
+   36.1,
+   "2."
+  ],
+  [
+   61.3,
+   "sépülta"
+  ],
+  [
+   39.6,
+   "4."
+  ],
+  [
+   41.1,
+   "s."
+  ],
+  [
+   32.9,
+   "eR"
+  ],
+  [
+   22.3,
+   "Pcenísque"
+  ],
+  [
+   65.3,
+   "sacre"
+  ],
+  [
+   37.9,
+   "NuUDATA"
+  ],
+  [
+   61.7,
+   "T&"
+  ],
+  [
+   1.8,
+   "saecula."
+  ],
+  [
+   36.8,
+   "K."
+  ],
+  [
+   47.6,
+   "cae-"
+  ],
+  [
+   51.6,
+   "assistunt"
+  ],
+  [
+   48.3,
+   "invicem"
+  ],
+  [
+   68.9,
+   "Aria"
+  ],
+  [
+   55.8,
+   "iij."
+  ],
+  [
+   28.8,
+   "quz"
+  ],
+  [
+   63.9,
+   "|"
+  ],
+  [
+   54.1,
+   "R."
+  ],
+  [
+   56.3,
+   "K."
+  ],
+  [
+   57.7,
+   "III."
+  ],
+  [
+   0.0,
+   "K."
+  ],
+  [
+   43.5,
+   "\""
+  ],
+  [
+   14.0,
+   "."
+  ],
+  [
+   42.2,
+   "K."
+  ],
+  [
+   68.7,
+   "*Et"
+  ],
+  [
+   56.6,
+   "Lzetámini."
+  ],
+  [
+   45.6,
+   "Lze-"
+  ],
+  [
+   44.1,
+   "ir"
+  ],
+  [
+   44.2,
+   "y."
+  ],
+  [
+   48.1,
+   "letitia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.94
+}

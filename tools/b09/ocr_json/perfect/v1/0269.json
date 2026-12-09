@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 269,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "INFRA HEBDOM. :\n\nncm .\n\nin te. Et audítur, et créditur. ,\nDénique, Ecce, inquit, ancilla |.\nDómini : contingat mihi se-|:\ncundum verbum tuum. Vide\nhumilitátem, vide devotiónem.\nAncíllam se dicit Dómini, quæ\nmater eligitur : nec repentíno\nexaltáta promisso est.\n\nKR. ij. Egrediétur Dóminus,\net præliábitur contra gentes :\n* Et stabunt pedes ejus supra\nmontes olivárum ad Oriéntem.\ny. Et elevábitur supra omnes\ncolles, et fluent ad eum omnes\ngentes. — Et stabunt. Glória.\nEt stabunt.\n\n« Praedicta tria IR. et alia\nquie sequuntur Feria sexta et\nSabbato, dici tantum debent\ndiebus, in quibus notata sunt :\nnisi in illis Octava dies Conceptionis vel festum Duplex aut\n'Totum Duplex evenerit : tunc\nenim R'Ey. illius diei in quinta\nFeria dicentur. Homilia vero\nFeriæ in qua festum evenerit,\nomittatur.\n\nAd Benedictus Ana. Missus\nest Gábriel Angelus ad Mariam Vírginem desponsátam\nJoseph. Oratio.\nT quaesumus Dómine,\n\nne tardáveris : et auxilium\nnobis supérnae virtutis impénde; ut advéntus tui consolatiónibus sublevéntur, qui in\ntua pietáte confídunt : Qui\n\nVIVIS.\n\n* Hzc Oratio dicitur ad\n\nLaudes tantum. Ad alias au-\n\ntem Horas Oratio Dominicae.\n\nIdem fiat de Orationibus, quæ\n\nsequuntur Feria sexta, et Sab-\n\nbato.\nAdMagnificat Ana. Quómodo\n\nfiet istud Angele Dei, quia vi-\n\nrum in concipiéndo non pér-\n\ntuli? Audi María Virgo ChriIIl. ADVENTUS. 183\n\nsti : Spíritus sanctus supervéniet in te, et virtus Altissimi\nobumbrábit tibi. Vel Ana O.\nOratio.\n\nAurem tuam, quaesumus\n\nDómine, précibus nostris\naccómmoda; et mentis nostrae\nténebras grátia tuae visitatiónis illustra. Qui vivis.\n\nFERIA QUINTA.\nAD MATUTINUM.\nInvitatorium, Regem venturum Dóminum, * Venite adorémus.\nDe Isaía Prophéta.\nLectio j. Cap. 43.\nT nunc hæc dicit Dóminus\ncreans te Jacob, et formans te Israel : Noli timére,\nquia redémi te, et vocávi te\nnómine tuo : meus es tu. Cum\ntransíeris per aquas, tecum\nero, et flumina non opérient\nte : cum ambulàáveris in igne,\nnon comburéris, et flamma\nnon ardébit in te : quia ego\nDóminus Deus tuus sanctus\nIsrael salvátor tuus, dedi propitiatiónem tuam /Egyptum,\n/Ethiópiam, et Saba pro te.\nHzc dicit Dóminus Deus\nConvertímini ad me, et salvi\néritis. Ki. Deo grátias.\nLectio ij.\nx quo honorábilis factus es\nE in óculis meis, et glorió-\nsus : ego diléxi te, et dabo\nhómines pro te, et pópulos pro\nlánima tua. Noli timére, quia\nego tecum sum : ab oriénte\nladducam semen tuum, et ab\noccidénte congregábo te. Di-\n/| cam aquilóni : Da : et austro :\n.| Noli prohibére: affer filios meos\n. | de longinquo, et fílias meas ab\nextrémis terræ. Hæc dicit ...",
+ "chars": 2549,
+ "word_count": 436,
+ "mean_conf": 89.69,
+ "weak_pct": 6.65,
+ "weak_words": [
+  [
+   21.9,
+   "ncm"
+  ],
+  [
+   66.9,
+   "quae"
+  ],
+  [
+   25.9,
+   "promisso"
+  ],
+  [
+   43.3,
+   "KR."
+  ],
+  [
+   27.9,
+   "preeliábitur"
+  ],
+  [
+   67.1,
+   "Praedicta"
+  ],
+  [
+   0.0,
+   "IR."
+  ],
+  [
+   54.7,
+   "quie"
+  ],
+  [
+   32.3,
+   "R'Ey."
+  ],
+  [
+   31.9,
+   "T"
+  ],
+  [
+   9.9,
+   "tiónibus"
+  ],
+  [
+   68.4,
+   "pietáte"
+  ],
+  [
+   68.4,
+   "confídunt"
+  ],
+  [
+   62.1,
+   "*"
+  ],
+  [
+   46.3,
+   "Dominicae."
+  ],
+  [
+   44.4,
+   "bato."
+  ],
+  [
+   58.5,
+   "IIl."
+  ],
+  [
+   25.4,
+   "Altissimi"
+  ],
+  [
+   25.4,
+   "quaesumus"
+  ],
+  [
+   66.6,
+   "Venite"
+  ],
+  [
+   57.3,
+   "ambulàáveris"
+  ],
+  [
+   46.7,
+   "ego"
+  ],
+  [
+   20.9,
+   "/Ethiópiam,"
+  ],
+  [
+   61.8,
+   "Ki."
+  ],
+  [
+   37.6,
+   "es"
+  ],
+  [
+   0.0,
+   "/|"
+  ],
+  [
+   32.6,
+   "prohibére:"
+  ],
+  [
+   32.6,
+   "affer"
+  ],
+  [
+   44.1,
+   "longinquo,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

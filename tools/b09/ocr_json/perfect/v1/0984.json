@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 984,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "898 — DIE XI. FEBRUARII. IN T\n\nK.Stirps Jesse virgam produxit, vírgaque florem : * Et\nsuper hunc florem Requiéscit\nSpiritus almus. X. Virgo Dei\nGénitrix virga est : flos Filius\nejus. — Et super hunc florem.\nGlória. Requiéscit Spiritus almus.\n\nHymnus.\nHic genuflectitur\nusque ad Sumens illud Ave.\nvE maris stella,\nDei Mater alma,\nAtque semper Virgo,\nFelix cœli porta.\nSUMENS illud Ave\nGabriélis ore,\nFunda nos in pace,\nMutans nomen Heva.\nSOLvE vincla reis,\nProfer lumen cæcis :\nMala nostra pelle,\nBona cuncta posce.\nMONSTRA te esse matrem :.-\nSumat per te preces,\nQui pro nobis Natus\nTulit esse tuus.\nVIRGO singuláris,\nInter omnes mitis,\nNos culpis solutos\nMites fac et castos.\nVITAM praesta puram,\nIter para tutum :\nUt vidéntes Jesum\nSemper collætémur.\nSir laus Deo Patri,\nSummo Christo decus,\nSpirítui sancto,\nTribus honor unus. Amen.\nV. Ora pro nobis sancta Dei\nGénitrix. E. Ut digni efficiámur promissiónibus Christi.\nAd Magnificat Ana. Beatíssimae Vírginis Maríæ Desponsatiónem devotíssime celebrémus : ut ipsa pro nobis intercédat ad Dóminum Jesum\nChristum.\nDESPONSATIONE HR. M. V,\n\nOratio.\n\nUPPLICATIONEM  servórum\nS tuórum Deus miserátor ex.\náudi : ut qui in Desponsatióne\nDei Genitricis et Vírginis con.\ngregámur, ejus intercessióni.\nbus a te de instántibus perículis\neruámur. Per eumdem.\n\nAnte alias quascumque Memorias, fiat Memoria de S, Jo.\nseph Confessore, Sponso beatæ\nMariæ V. :\n\nAna. Exsurgens Joseph a\nsomno fecit sicut præcépit ei\nAngelus Dómini, et accépit\nCónjugem suam.\n\nY. Amávit eum Dóminus, et\nornávit eum. R;. Stolam glóriæ\ninduit eum. Oratio.\n\nEATI Patriárchæ Joseph,\nsanctissime Genitricis tuæ\nSponsi,quaessumus Dómine, méritis adjuvémur : ut quod possibilitas nostra non óbtinet ejus\nnobis intercessióne donétur.\nQui vivis.\nAD UTRUMQUE\nCOMPLETORIUM.\n\nOmnia ut in Festis B. Marii\nVirginis, pag. 1*.\n\nAD MATUTINUM.\n\nInvitatorium, — Desponsatiónem Virginis Maríæ celebrémus * Christum ejus Filium\nadorémus Dóminum.\n\nHymnus Quem terra, pontus,\nsethera., pag. 2*.\n\n* In tribus Nocturnis, Psalmi, Antiphonæ et Versiculi\nut in Festis B. Marice Virginis,\npag. 2*. et sequentibus; cetera\nut hic sunt notata.\n\nIN I. NOCTURNO. .\nBenedictio. Alma Virgo vlf:\nnum intercédat pro nobis\n\nóminum. Rr. Amen.\nE A",
+ "chars": 2221,
+ "word_count": 361,
+ "mean_conf": 89.21,
+ "weak_pct": 7.76,
+ "weak_words": [
+  [
+   14.9,
+   "—"
+  ],
+  [
+   31.7,
+   "K.Stirps"
+  ],
+  [
+   65.3,
+   "florem"
+  ],
+  [
+   65.3,
+   "Requiéscit"
+  ],
+  [
+   64.5,
+   "cceli"
+  ],
+  [
+   42.8,
+   "Heva."
+  ],
+  [
+   10.2,
+   ":.-"
+  ],
+  [
+   56.6,
+   "Tulit"
+  ],
+  [
+   0.0,
+   "solutos"
+  ],
+  [
+   52.7,
+   "V."
+  ],
+  [
+   64.5,
+   "Maríze"
+  ],
+  [
+   32.6,
+   "HR."
+  ],
+  [
+   50.4,
+   "eümdem."
+  ],
+  [
+   49.1,
+   "V."
+  ],
+  [
+   49.1,
+   ":"
+  ],
+  [
+   0.0,
+   "R;."
+  ],
+  [
+   63.1,
+   "induit"
+  ],
+  [
+   0.0,
+   "sanctissime"
+  ],
+  [
+   40.7,
+   "Sponsi,quaessumus"
+  ],
+  [
+   52.3,
+   "Marii"
+  ],
+  [
+   20.4,
+   "—"
+  ],
+  [
+   36.3,
+   "sethera.,"
+  ],
+  [
+   47.5,
+   "2*."
+  ],
+  [
+   38.5,
+   "cetera"
+  ],
+  [
+   65.9,
+   "."
+  ],
+  [
+   39.6,
+   "vlf:"
+  ],
+  [
+   52.9,
+   "Rr."
+  ],
+  [
+   63.6,
+   "A"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.99
+}

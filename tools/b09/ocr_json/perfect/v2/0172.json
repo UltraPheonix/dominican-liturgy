@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 172,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "Go FERIA QUINTA\n\nLeva manus tuas in supérbias eórum in finem :* quanta\nmalignátus est inimícus in sancto!\n\nEt gloriáti sunt qui odérunt\nte : * in médio solemnitátis\ntua.\n\nPosuérunt signa sua, signa : *\net non cognovérunt sicut in\néxitu super summum.\n\nQuasi in silva lignórum secuuribus excidérunt jánuas ejus in\nidípsum : * in securi, et áscia\ndejecérunt eam.\n\nIncendérunt igni Sanctuárium tuum : * in terra polluérunt tabernáculum nómints\ntui.\n\nDixérunt in corde suo cognátio eórum simul : * quiéscere\nfaciámus omnes dies festos Dei\na terra,\n\nSigna nostra non vídimus, $\njam non est prophéta : * et nos\nnon cognóscet ámplius.\n\nUsquequo Deus improperábit inimicus : * irrítat adversárius nomen tuum in finem?\n\nUt quid avértis manum\ntuam, et déxteram tuam, * de\nmédio sinu tuo in finem?\n\nDeus autem rex noster ante\nsecula : * operátus est salutem in médio terrae.\n\nTu confirmásti in virtute tua\nmare : * contribulásti cápita\ndracónum in aquis.\n\nTu confregisti cápita dracónis ; * dedísti eum escam pópulis æthiopum.\n\nTu dirupisti fontes, et torréntes : * tu siccásti flàvios Ethan.\n\nTuus est dies, et tua est nox: *\ntu fabricátus es auróram et\nsolem.\n\nTu fecisti omnes términos\nterrae : * ostátem et ver tu.\nplasmásti ea,\nAD MATUTINUM.\n\n——— —\n\n,Memor esto hujus, inimicus\nimproperávit Dómino : * et pj.\npulus insipiens incitávit mo.\n\nmen tuum.\n\nNe tradas béstiis ánimas con.\nfiténtes tibi, * et ánimas páuperum tuórum ne obliviscáris\nin finem.\n\nRéspice in  testaméntum\ntuum : * quia repléti sunt, qui\nObscuráti sunt terræ dómibus\niniquitátum.\n\nNe avertátur humilis factus\nconfusus : * pauper et inops\nlaudábunt nomen tuum.\n\nExsurge Deus, judica causam\ntuam : * memor esto improperiórum tuórum, eórum qua\nab insipiénte sunt tota die.\n\nNe obliviscáris voces inimicórum tuórum : * supérbia eórum, qui te odérunt, ascéndit\nsemper,\n\nAna. Liberásti virgam hereditátis tuæ.\n\nPsalmus 74.\nONFITEEIMUR tibi Deus :*\nconfitébimur, et invocdbimus nomen tuum.\n\nNarrábimus mirabilia tua : *\ncum accépero tempus, ego Justitias judicábo.\n\nLiquefácta est terra, el. 0m\nnes qui hábitant in ea : * ege\nconfirmávi columnas ejus.\n\nDixi iniquis : Nolite inique\nágere : * et delinquéntibus :\nNolite exaltáre cornu :\n\nNolíte extóllere in alitum\ncornu vestrum : * nolite le\nqui advérsus Deum iniqutátem.\n\nQuia neque ab oriénte, neque\nab occidénte, neque a desértis\nmóntibus : * quóniam Deus\njudex est. 4l\n\nHunc humíliat, et hunc ex\nC PT",
+ "chars": 2409,
+ "word_count": 425,
+ "mean_conf": 88.03,
+ "weak_pct": 8.0,
+ "weak_words": [
+  [
+   68.9,
+   "tua."
+  ],
+  [
+   60.4,
+   ":"
+  ],
+  [
+   60.4,
+   "*"
+  ],
+  [
+   10.6,
+   "summum."
+  ],
+  [
+   42.3,
+   "secuü-"
+  ],
+  [
+   58.8,
+   "nómints"
+  ],
+  [
+   13.7,
+   "$"
+  ],
+  [
+   0.0,
+   "secula"
+  ],
+  [
+   50.8,
+   ":"
+  ],
+  [
+   53.9,
+   "dirupisti"
+  ],
+  [
+   36.0,
+   "flàvios"
+  ],
+  [
+   45.2,
+   "Tuus"
+  ],
+  [
+   30.5,
+   "ostátem"
+  ],
+  [
+   57.7,
+   "tu."
+  ],
+  [
+   55.1,
+   "MATUTINUM."
+  ],
+  [
+   35.2,
+   "———"
+  ],
+  [
+   39.4,
+   "inimicus"
+  ],
+  [
+   52.5,
+   "|"
+  ],
+  [
+   36.5,
+   "improperávit"
+  ],
+  [
+   25.3,
+   ":"
+  ],
+  [
+   25.3,
+   "*"
+  ],
+  [
+   23.7,
+   "pulus"
+  ],
+  [
+   66.5,
+   "con."
+  ],
+  [
+   60.5,
+   "in"
+  ],
+  [
+   42.4,
+   "ONFITEEIMUR"
+  ],
+  [
+   31.7,
+   "invocd-"
+  ],
+  [
+   31.3,
+   "mirabilia"
+  ],
+  [
+   0.0,
+   "tempus,"
+  ],
+  [
+   36.3,
+   "0m"
+  ],
+  [
+   0.0,
+   "iniqu-"
+  ],
+  [
+   58.7,
+   "4l"
+  ],
+  [
+   10.8,
+   "humíliat,"
+  ],
+  [
+   39.1,
+   "C"
+  ],
+  [
+   39.1,
+   "PT"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

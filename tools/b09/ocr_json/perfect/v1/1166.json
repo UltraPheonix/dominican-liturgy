@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1166,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "1080 DIE X. APRILIS. E.\n\nobtentórum beneficiórum monuménta ad ipsíus támulum\napposuisse, ejusque opem, praesértim ad res depérditas inveniéndas, implorásse feruntur.\nAt incunte sæculo décimo\nnono, cum Religiósa claustra\nin magna rerum ómnium perturbatióne fcede violarécntur,\nossa Mártyris profanatióni\nillius templi atque ccenóbii\nsubducta sunt, ac Raconixium\ntandem ad ecclésiam restituti\nOrdinis transláta. Quem cultum illustri Mártyri præstitum\nPius Nonus Póntifex Máximus\nconfirmávit, utque ejus festívitas in univérso Prædicatórum\nOrdine ac in Taurinénsi et Pineroliénsi dicecésibus próprio\nOffício et Missa celebrarétur\nindulsit.\n\nIN IH. NOCTURNO.\nHomilia in Evangelium Nisi\ngranum fruménti. de Communi\nunius Martyris, pag. so*.\n\nEMPORE PASCHALI, Lectio\n\nprima Exístimo., secunda\net tertia erunt tres suprapositX, sed bipartitæ per *, Ad\nPretiósa. dicatur hoc Evangelium :\nSecundum Joánnem. Cap. 1s.\nI: illo témpore : Dixit Jesus\n- discipulis suis : Ego sum\nvitis vera : et Pater meus agricola est. Tu autem Dómine.\n\nDIE X. APRILIS.\n\nB. ANTONII NEYROT\nMART. ORD. PRED.\nDUPLEX. Oratio.\n\nDeus, qui beátum Antónium, ad lucem veritátis\ntuae misericórditer revocátum,\neximium Mártyrem effecísti :\n\n—\n. ANTONII NEYROT.\n\n. MEME\npresta ut ejus intercessióne\nsimus semper in fide stábiles\net in ópere efficáces. Per\n\nIN I. NOCTURNO.\nLectiones Existimo. de Com.\nmuni unius Martyris non Pon.\ntificis, pag. 49*.\nIN II. NOCTURNO.\nLectio iv.\nNTONIUS Rivulis, dicecésis\nTaurinénsis óppido, ho.\nnéstis paréntibus natus, ado.\nléscens Floréntiæ in ccenóbio\nsancti Marci, cui tunc sanctus\nAntoninus præerat, cooptátus\nest in Ordinem Prædicatórum.\nCum Neápolim profecturus e\nSicília solvisset, a pirátis Tu.\nneténsibus captus atque in\nAfricam abductus, postquam\ngráviter eam aliquándiu tulit\ncalamitátem, ad extrémum\nJesu Christi fidem ejurávit\nQuartum jam 'mensem in eo\ncceno hæréntem respéxit miséricors Deus, extulítque magni\ntudine virtutis suæ. Quare ille,\nabjécta nefária superstitióne,\náliquot ménsibus ad próximum\nsese certámen exércuit voluntáriis afllictatiónibus córporis\ndiviníque Offícii recitatióne.\nInde expiátus Peeniténtize Eucharisti:teque sacris, vestibusque Ordinis amíctus, Tunéti\nrégulum e castris revérsum\nconvénit, et in magna hóminum frequéntia, seipsum atcusans impietátis, unam reli-\n£iónem christiánam, a quà\ndefécerat, veram esse testátus, multa de Christo magnífice prædicávit.\nLectio v.\nEGULUS, cum magnis eum\npollicitatiónibus — blandi\n\ntisque frustra tentásset, ábripi\n\n-",
+ "chars": 2491,
+ "word_count": 366,
+ "mean_conf": 88.32,
+ "weak_pct": 7.38,
+ "weak_words": [
+  [
+   66.5,
+   "támulum"
+  ],
+  [
+   57.2,
+   "szculo"
+  ],
+  [
+   38.1,
+   "violarécntur,"
+  ],
+  [
+   40.1,
+   "Mártyris"
+  ],
+  [
+   4.4,
+   "illius"
+  ],
+  [
+   34.5,
+   "ccenóbii"
+  ],
+  [
+   45.6,
+   "Przedicatórum"
+  ],
+  [
+   67.1,
+   "PASCHALI,"
+  ],
+  [
+   24.0,
+   "tX,"
+  ],
+  [
+   69.7,
+   "bipartit:e"
+  ],
+  [
+   52.0,
+   "PRED."
+  ],
+  [
+   34.9,
+   "MEME"
+  ],
+  [
+   0.4,
+   "presta"
+  ],
+  [
+   13.6,
+   "efficáces."
+  ],
+  [
+   62.9,
+   "dicecésis"
+  ],
+  [
+   44.5,
+   "ccenóbio"
+  ],
+  [
+   55.3,
+   "ejurávit"
+  ],
+  [
+   69.7,
+   "cceno"
+  ],
+  [
+   0.0,
+   "magni"
+  ],
+  [
+   67.6,
+   "diviníque"
+  ],
+  [
+   6.8,
+   "Peeniténtize"
+  ],
+  [
+   0.4,
+   "charisti:teque"
+  ],
+  [
+   55.3,
+   "at-"
+  ],
+  [
+   38.1,
+   "preedicávit."
+  ],
+  [
+   46.1,
+   "blandi"
+  ],
+  [
+   0.0,
+   "tisque"
+  ],
+  [
+   45.4,
+   "ábripi"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 1002,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "916 DIE XVII. FEBR. SS. SEPTEM\n\nDIE XVII. FEBRUARII,\n\nSS. SEPTEM CONFESSORUM\nORDINIS SERVORUM E. M. V.\n\nFUNDATORUM\nEXTRA TEMPUS PASCHALE.\nDUPLEX.\n\nAD I. VESPERAS.\n\nSuper Psalmos Aa. Isti sunt,\nqui contempsérunt vitam mundi, et pervenérunt ad cæléstia\nregna.\n\nCapitulum. Hebr. t1.\nANCTI per fidem vicérunt\nregna, operáti sunt justi-\n\ntiam, adépti sunt repromissió-\n\nnes, in Christo Jesu Dómino\nnostro.\n\nEH. Dóminus electórum suórum spes, et turris fortitudinis eórum, * Dedit hereditátem timéntibus nomen suum.\nV. Habitábunt justi in tabernáculo Dei in sæcula.— Dedit.\nGlória. Dedit.\n\nHymnus.\n\nELLA dum late furerent, et\n\nurbes\n\nCede — fratérna — gémerent\ncruéntze,\n\nAdfuit Virgo, nova semper\nedens\nMunera matris.\n\nEN vocat septem fámulos,\n\nfidéles\nUt sibi in luctu récolant dolóres,\nQuos tulit Jesus, tulit ipsa\nconsors\nSub cruce Nati.\nILLICO parent Dómin:ze vo-\ncánti :\nSpléndidis tectis opibusque\nspretis,\nUrbe secédunt procul in Senári\nAbdita montis.\nM FUNDAT. EXTRA TEMP, PAscy\n\nCORPORA hic pae\nciant acérbis,\n\nSóntium labes hóminum pián.\n\ntes :\n\nHic prece avértunt lacrimís.\n\nque fusis\nNuminis iram.\nPERDOLENS Mater fovet,\natque amictum\n\nIpsa lugubrem monet induén.\n\ndum :\n\nAgminis sancti pia coepta sur.\n\ngunt,\n\nMira patéscunt.\nPALMES in bruma víridans\nhonóres\n\nNuntiat Patrum : próprios\n\nMariæ\nOre lacténti vócitant puélli\nNómine Servos.\nSir decus Patri genitæque\nProli,\n\nEt tibi compar utriusque Virtus\n\nSpíritus semper, Deus unus,\nomni\nTémporis aevo. Amen.\n\nY. Lætámini in Dómino, et\nexsultáte justi. W. Et gloriámini omnes recti corde.\n\nAd Magnificat Ana. Fulgé\nbunt justi, et tamquam scintíllæ in arundinéto discurrent :\njudicábunt natiónes, et regnábunt in ætérnum. Oratio.\nDo Jesu Christe, qui\n\nad recoléndam memóriam\ndolórum sanctíssimæ GenitriCis tuz, per septem beátos\nPatres nova Servórum ejus\nfamilia Ecclésiam tuam fecundásti : concéde propitius ita\nnos eórum consociári flétibus,\nut perfruámur et gáudiis. Qui\nvivis.\n\nAD MATUTINUM.\n\nInvitatorium. Regem Confessórum Dóminum * Venite\nadorémus,\n\n—\ntollen\n\nDIS crj.",
+ "chars": 2031,
+ "word_count": 320,
+ "mean_conf": 90.3,
+ "weak_pct": 5.62,
+ "weak_words": [
+  [
+   52.2,
+   "XVII."
+  ],
+  [
+   49.8,
+   "SEPTEM"
+  ],
+  [
+   45.3,
+   "czeléstia"
+  ],
+  [
+   63.5,
+   "EH."
+  ],
+  [
+   56.7,
+   "Dómin:ze"
+  ],
+  [
+   60.6,
+   "tectis"
+  ],
+  [
+   54.5,
+   "|"
+  ],
+  [
+   58.8,
+   "pae"
+  ],
+  [
+   57.9,
+   "sur."
+  ],
+  [
+   36.8,
+   "aevo."
+  ],
+  [
+   21.0,
+   "Lztámini"
+  ],
+  [
+   53.1,
+   "Oratio."
+  ],
+  [
+   50.8,
+   "Genitri-"
+  ],
+  [
+   65.1,
+   "propitius"
+  ],
+  [
+   40.5,
+   "—"
+  ],
+  [
+   25.1,
+   "tollen"
+  ],
+  [
+   30.1,
+   "DIS"
+  ],
+  [
+   38.6,
+   "crj."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.75
+}

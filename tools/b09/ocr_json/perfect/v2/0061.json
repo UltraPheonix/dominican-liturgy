@@ -1,0 +1,100 @@
+{
+ "volume": 2,
+ "pdf_page": 61,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "RUBRICA *\n\nplici, et computandum est inter festa\nsolemnia patriæ : ac de ejus translatione, et concomitantia cum aliis\nfestivitatibus judicandum est secundum morem patrie et devotionem\npopuli. Si nulla fuerit consuetudo,\ndebent huic festo in omnibus praferri festum Sancti Patroni principalis de præcepto, festum Dedicationis Ecclesiæ, et festum S. Tituli\nprincipalis Ecclesie nostre : et\nsimiliter eidem festo praferenda\nsunt festa beate Virginis, Apostolorum, et Sanctorum Ordinis nostri.\n2. Non potest autem Officium de\nhujusmodi Sancto celebrari, eo quod\nin loco sit ejus Corpus, aut aliqua\nReliquia; sed tantum in Ecclesiis\nnostris, ubi asservatur Corpus, aut\njusignis Reliquia. Ita habetur ex\ndecreto sacre Congregationis Rituum, quæ aliter fieri vetuit, et prohibuit : et insuper declaravit, insignes Reliquias esse : Caput, Brachium, Crus, aut illam partem Corporis, in qua passus est Martyr,\nmodo sit integra, et non parva,\net legitime ab Ordinariis approbata.\n\n3. Advertendum tamen, quod\ndictum est de Sanctis, quorum Corpora, vel insignes Reliquiæ asservantur in Ecclesiis nostris, intelligendum est dumtaxat de Sanctis in\nMartyrologio Romano descriptis, et\ndummodo constet de identitate Corporis, vel de illis, quorum festivitates celebrate sunt cum licentia sacræ Congregationis Rituum, vel\nSummi Pontificis. De ceteris autem\nSanctis, de quibus non habetur bujusmodi licentia, nullo modo fiat\nOfficium, Magistro Ordinis, vel sacra Congregatione inconsultis.\n\n4. Quod si sanctus ille. cujus Corpus, seu insignis Reliquia in nostris\nasservatur Ecclesiis, habuerit socium, aut socios, quorum Corpora,\nseu insignes Reliqui non asservantur in nostris Ecclesiis, debet\nfestum Sancti, cujus Corpus, seu\nReliquiam insignem habemus, proprio die celebrari : et socii in primam Feriam non impeditam transferri, et sub ritu in Calendario desiBnato celebrari. Quod etiam est\n\nM *—\n\n—\n3ENERALES. lix.\n\nobservandum, si Sanctus Patronus\nde precepto, vel Titularis Ecclesiæ\nhabuerint socios, qui nec Patroni,\nnec Titulares sint.\n\n5. Quando autem fit festum de\nSancto principali, et non de sociis,\nseparentur in Matutino Lectiones,\nsi commode fieri potest : et dicantur\nin festo Sancti principalis, quæ ejus\nvitam et acta referunt; relictis pro\nsociis aliis Lectionibus, quarum numerus debet ex Communi compleri.\nSi vero historia vite separabilis non\nsit, legantur omnes Lectiones in\nfesto principali, et pro sociis sumantur ex Communi. Idemque de Oratione, si Sanctorum nomina possunt\nseparari.\n\n6. Festum Sancti, cujus insignem\nhabemus Reliquiam, celebretur tantum sub ritu Duplici : nisi aliunde\nmajorem habeat solemnitatem.\n\n8$ XXXI.\nDe aliis festis locorum, et\nSanctorum, qua auctori-\n\ntate Apostolica de novo\ncelebranda approbantur.\n\nD* Sanctis Episcopis locorum,\nMartyribus, civibus, et aliis\nfestis, de quibus in Calendario, seu\nRubricis nihil habetur, uti etiam de\nBeatis nondum canonizatis, nihil\npropria auctoritate constituatur,\nsed omnino consulatur sacrorum\nRituum Congregatio, prout ipsa per\nsuum speciale decretum statuit, et\n. | mandavit.\n2. Cum Ordinis nostri Ritus in\n.| divino Officio recitando sit specia-\n.| lis, et a Sede Apostolica specialiter\napprobatus, et confirmatus; non licet alicui pro suo libito disponere\nrecitationem Officiorum, vel recitari\n.| facere Officia Sanctorum, qua a Sede\nApostolica recitanda, sive ad libitum, sive de precepto conceduntur\nomnibus tam sæcularibus, quam regularibus Urbis et Orbis, qui ad\nHoras canonicas tenentur; donec\nspecialiter et expresse Ordini nostro\nfuerint concessa ab eadem Sede\nApostolica, et jussu Magistri Ordinis nostro Breviario inserta, et ea\n. | die, ac eo ritu, quibus in illo dicta\n. | festa designantur. Idem quoque est",
+ "chars": 3695,
+ "word_count": 583,
+ "mean_conf": 92.65,
+ "weak_pct": 3.6,
+ "weak_words": [
+  [
+   44.3,
+   "RUBRICA"
+  ],
+  [
+   40.8,
+   "Ecclesie"
+  ],
+  [
+   4.5,
+   "beate"
+  ],
+  [
+   38.5,
+   "sacre"
+  ],
+  [
+   2.1,
+   "celebrate"
+  ],
+  [
+   39.4,
+   "bu-"
+  ],
+  [
+   0.0,
+   "Reliqui"
+  ],
+  [
+   58.2,
+   "Bnato"
+  ],
+  [
+   0.0,
+   "M"
+  ],
+  [
+   0.0,
+   "€—"
+  ],
+  [
+   51.9,
+   "—"
+  ],
+  [
+   23.5,
+   "precepto,"
+  ],
+  [
+   45.8,
+   "8$"
+  ],
+  [
+   68.1,
+   "|"
+  ],
+  [
+   55.3,
+   "|propria"
+  ],
+  [
+   51.3,
+   "||"
+  ],
+  [
+   66.6,
+   "mandavit."
+  ],
+  [
+   15.4,
+   "|"
+  ],
+  [
+   17.8,
+   "||"
+  ],
+  [
+   45.9,
+   "|"
+  ],
+  [
+   52.8,
+   "."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 5.47
+}

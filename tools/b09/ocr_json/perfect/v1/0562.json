@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 562,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "476 SABRATO\n\nExsultábunt sancti in glória: *\nlætabuntur in cubilibus suis,\n\nExaltatiónes Dei in gutture\neórum : * et gládii ancipites.\nin mánibus eórum :\n\nAd faciéndam vindíctam in\nnatiónibus : * increpatiónes in\npópulis.\n\nAd alligándos reges eórum\nin compédibus : * et nóbiles\neórum in mánicis férreis.\n\nUt fáciant in eis judicium\nconscriptum : * glória hæc est\nómnibus sanctis ejus.\n\nPsalmus 150.\n\nLaudate Dóminum in sanLs ejus : * laudáte eum\nin firmaménto virtutis ejus.\n\nLaudáte eum in virtutibus\nejus : * laudáte eum secuundum multitàdinem magnitudinis ejus.\n\nLaudáte eum in sono tubæ :*\nlaudáte eum in psaltério, et\ncithara.\n\nLaudáte eum in tympano, et\nchoro : * laudáte eum in chordis, et órgano.\n\nLaudáte eum in cymbalis benesonántibus :£ laudáte eum in\ncymbalis jubilatiónis : * omnis\nspiritus laudet Dóminum.\n\nAna. O vosomnes,quitransítis\nper viam, atténdite, et vidéte,\n5si est dolor sicut dolor meus.\n\nNon dicatur Capitulum, neque Hymnus, neque Versiculus, sed finita quinta Antiphona, inchoetur\nCanticum Zachariæ, — Luc, y.\n\nDrysnires Dóminus Deus\nIsrael, * quia visitávit,\net fecit redemptiónem plebis\nsue :\n\nEt eréxit cornu salutis no.|\nbis : * in domo David pueri\nsui.\n—MM\n! SANCTO.\n\nCIEL M\n\nSicut locutus est per os sac\nctórum, * qui a Sceculo sum\nprophetárum ejus :\n\nSalutem ex inimícis nostris, *\net de manu ómnium, qui ogc.\nrunt nos :\n\nAd faciendam misericórdiam\ncum pátribus nostris : * et me.\nmorári testaménti sui sancti.\n\nJusjurándum, quod jurávit\nad Abraham patrem nostrum,*\ndaturum se nobis :\n\nUt sine timóre, de manu ini\nmicórum nostrórum liberáti, *\nserviámus illi.\n\nIn sanctitáte, et justítia coram ipso, * ómnibus diébus\nnostris,\n\nEt tu puer, Prophéta Altíssi.\nmi vocáberis : * præibis enim\nante fáciem Dómini paráre\nvias ejus :\n\nÁd dandam sciéntiam salutis\nplebi ejus : * in remissiónem\npeccatórum eórum :\n\nPer víscera misericórdiæ Dei\nnostri : * in quibus visitávit\nnos óriens ex alto :\n\nHllumináre his, qui in ténebris, et in umbra mortis sedent : * ad dirigéndos pedes\nnostros in viam pacis.\n\nAna. Mulieres sedéntes ad\nmonuméntum lamentabantur\nflentes Dóminum.\n\nFinita Antiphona post Benedictus, duo Fratres stantes\nante gradus Altaris dicant :\nKyrie eléíson. Et Choro re\nspondente Kyrie eléison., iterum illi duo Fratres dicant :\nKyrie eléison,\n\neinde alii duo Fratres stantes in medio Chori dicant :\nDómine miserére, Et Chorus\nrespondeat : Christus Dómr\nnus factus est obédiens usque\n\nad mortem.\n— ám",
+ "chars": 2437,
+ "word_count": 418,
+ "mean_conf": 88.42,
+ "weak_pct": 8.61,
+ "weak_words": [
+  [
+   45.8,
+   "glória:"
+  ],
+  [
+   45.8,
+   "*"
+  ],
+  [
+   3.9,
+   "gutture"
+  ],
+  [
+   39.1,
+   "haec"
+  ],
+  [
+   47.4,
+   "Ls"
+  ],
+  [
+   47.6,
+   "secuün-"
+  ],
+  [
+   54.8,
+   "multitàdinem"
+  ],
+  [
+   40.7,
+   "magnitü-"
+  ],
+  [
+   68.9,
+   ":*"
+  ],
+  [
+   60.4,
+   ":£"
+  ],
+  [
+   24.8,
+   "spiritus"
+  ],
+  [
+   56.7,
+   "vosomnes,quitransítis"
+  ],
+  [
+   67.0,
+   "viam,"
+  ],
+  [
+   55.0,
+   "Versicu-"
+  ],
+  [
+   52.2,
+   "Zachariz,"
+  ],
+  [
+   68.4,
+   "—"
+  ],
+  [
+   42.9,
+   "y."
+  ],
+  [
+   0.0,
+   "Drysnires"
+  ],
+  [
+   63.9,
+   "sue"
+  ],
+  [
+   18.1,
+   "—MM"
+  ],
+  [
+   53.6,
+   "|!"
+  ],
+  [
+   0.0,
+   "CIEL"
+  ],
+  [
+   32.4,
+   "M"
+  ],
+  [
+   22.2,
+   "sum"
+  ],
+  [
+   19.0,
+   "ogc."
+  ],
+  [
+   19.8,
+   "faciendam"
+  ],
+  [
+   46.3,
+   "me."
+  ],
+  [
+   60.5,
+   "serviámus"
+  ],
+  [
+   57.9,
+   "Ád"
+  ],
+  [
+   9.4,
+   "salütis"
+  ],
+  [
+   33.1,
+   ":"
+  ],
+  [
+   59.6,
+   "Hllumináre"
+  ],
+  [
+   58.7,
+   "lamentabantur"
+  ],
+  [
+   62.8,
+   "re"
+  ],
+  [
+   65.2,
+   "—"
+  ],
+  [
+   0.0,
+   "ám"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1062,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "976 DIE XIX. MARTII. S. JOSE\n\nLectio ix.\n\nOSEPH autem vir ejus, cum\n[ios justus et nollet eam\ntraducere, vóluit occulte dimittere eam. Si quis fornicáriae conjungitur, unum corpus\nefficitur : et in lege praecéptum est, non solum reos, sed\net cónscios críminum obnóxios\nesse peccáti :quomedo jescph,\ncum crimen celáret uxóris, justus scribitur? Sed hoc testimónium Maríæ est, quod Joseph sciens illíus castitátem,\net admírans quod evénerat,\ncelat siléntio, cujus mystérium\nnesciébat.\n\nH. ix. Angelus Dómini appáruit Joseph, dicens : Joseph.\nfili David noli timére accipere Maríam cónjugem tuam :\nquod enim in ea natum est de\nSpíritu sancto est : * Párict\nautem Fílium : Et vocábis nomen ejus Jesum. Y. Cum esset\ndesponsáta Mater Jesu María\nJeseph, ántequani conveníirent, invénta est in utero habens de Spíritu sancto. — Páriet autem Fílium. Glória. Et\nvocábis nomen ejus Jesum.\n\nAnte Laudes Y. Constiítuit\neum dóminum domus suz.\nH. Et príncipem omnis possessiónis suæ.\n\nAD LAUDES\n\nET PER HORAS ANTIPHON X.\n\nt. Ibant. Paréntes Jesu per\nomnes annos in Jerásalem, in\ndie sclémni Paschæ. Psalmus\nDóminus regnávit. cum ceteris, pag. 17.\n\n2. Cum redirent, remánsit\npuer Jesus in Jerusalem, et non\ncognovérunt Paréntes ejus.\n\n3. Non inveniéntes Jesum,\nregréssi sunt in Jerusalem rePH CONF. TEMP. QUADRAC,\n\nquiréntes eum : et post tríduu,\n[invenérunt illum in tem lo\nsedéntem in médio doctórum\n.[audiéntem et interropántem\n.| eos.\n. 4. Dicit Mater ejus ad illum.\n\nFili quid fecísti nobis sic? Ec.\nPater tuus et ego doléntes\nquaerebámus te.\n\n5. Descéndit Jesus cum ej\net venit Názareth : et erat Subditus illis.\n\nCapitulum. | Prov. 28. et 77.\n\nIR fidélis multum laudábi.\ntur : et qui custos est dó.\nmini sui glorificábitur.\nHymnus.\nSTE, quem læti cólimus fidéles,\nCujus excélsos cánimus triumphos,\nHac die Joseph méruit perénnis\nGáudia vitæ.\nO niMis felix, nimis o beátus,\nCujus extrémam vígiles ad horam\nChristus et Virgo simul astitérunt\nOre seréno!\nHiNc Stygis victor, láqueo\nsolutus\nCarnis, ad sedes plácido sopóre '\nMigrat ætérnas, rutilísque cingit\nTémpora sertis.\nEnco regnántem flagitémus\nomnes\nAdsit ut nobis, veniámque nostris\nObtinens culpis, tríbuat supérnae\nMunera pacis. -\nSiNT tibi plausus, tibi sint\nhonóres,",
+ "chars": 2215,
+ "word_count": 381,
+ "mean_conf": 89.34,
+ "weak_pct": 8.14,
+ "weak_words": [
+  [
+   31.9,
+   "[ios"
+  ],
+  [
+   15.2,
+   "mittere"
+  ],
+  [
+   60.9,
+   "riae"
+  ],
+  [
+   64.7,
+   "praecé-"
+  ],
+  [
+   68.4,
+   "sed"
+  ],
+  [
+   0.0,
+   ":quomedo"
+  ],
+  [
+   24.3,
+   "jescph,"
+  ],
+  [
+   59.2,
+   "celáret"
+  ],
+  [
+   61.5,
+   "Joseph."
+  ],
+  [
+   0.0,
+   "ántequani"
+  ],
+  [
+   60.2,
+   "conveníi-"
+  ],
+  [
+   38.7,
+   "Constiítuit"
+  ],
+  [
+   23.3,
+   "H."
+  ],
+  [
+   31.9,
+   "X."
+  ],
+  [
+   66.9,
+   "t."
+  ],
+  [
+   20.3,
+   "Ibant."
+  ],
+  [
+   38.2,
+   "Jerásalem,"
+  ],
+  [
+   63.6,
+   "Paschze."
+  ],
+  [
+   33.4,
+   "Jesum,"
+  ],
+  [
+   59.2,
+   "QUADRAC,"
+  ],
+  [
+   0.0,
+   "tríduu,"
+  ],
+  [
+   47.6,
+   "|[invenérunt"
+  ],
+  [
+   41.0,
+   "doctórum"
+  ],
+  [
+   44.4,
+   ".[audiéntem"
+  ],
+  [
+   37.3,
+   "interropántem"
+  ],
+  [
+   66.2,
+   "||."
+  ],
+  [
+   63.0,
+   "Ec."
+  ],
+  [
+   60.6,
+   "|"
+  ],
+  [
+   49.3,
+   "laudábi."
+  ],
+  [
+   54.6,
+   "lzeti"
+  ],
+  [
+   67.0,
+   "'"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.92
+}

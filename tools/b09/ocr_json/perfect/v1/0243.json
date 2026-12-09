@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 243,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "LYTANI/E SAI\n\npum -\nSancte Thoma, ora pro nobis.\n\nSancte Jacóbe, ora.\nSancte Philippe, ora.\nSancte Bartholomæe, ora.\nSancte Matthaee. ora.\nSancte Simon, ora.\nSancte Thaddzee, ora.\nSancte Mathia, ora.\nSancte Bárnaba, ora.\nSancte Marce, ora.\nSancte Luca, ora.\nOmnes sancti Discipuli Dómini, oráte.\nOmnes sancti Innocéntes, orátc.\nSancte Stéphane, ora.\nSancte Clemens, ora.\nSancte Cornéli, ora.\nSancte Cypriáne, ora.\nSancte Laurénti, ora.\nSancte Vincénti, ora.\nSancte Dionysi cum Sóciis\ntuis, ora.\nSancte Mauríti cum Sóciis\ntuis, ora.\nSancte Januári cum Sóciis\ntuis, ora.\nSancti Fabiáne et Sebastiáne, oráte.\nSancti Cosma et Damiáne, oráte.\nSancte Thoma, ora.\nSancte Petre, ora.\nSancte Joánnes cum Sóciis\ntuis, ora.\nOmnes sancti Mártyres, oráte.\nSancte Silvéster, ora.\nSancte Gregóri, ora.\nSancte Pie, ora.\nSancte Ambrósi, ora.\nSancte Augustine, ora.\nSancte Hierónyme, ora.\nSancte Hilàri, ora.\nSancte Martíne, ora.\nSancte Nicoláe, ora.\nSancte Antoníne, ora.\n\nSancte Pater Domínice, ora.\nSancte Pater Domínice, ora.\n\nSancte Thoma, ora pro nobis,\n\nSancte Vincénti, Ora,\nSancte H yacinthe, Ora.\nSancte Raymunde, ora.\nSancte Ludovíce, ora.\nSancte Antóni, ora.\nSancte Benedicte, ora.\nSancte Bernárde, ora.\nSancte Francisce, ora.\nOmnes sancti Confessóres, oráte.\nSancta Anna, ora.\nSancta María Magdaléna, ora.\nSancta Martha, ora.\nSancta Felícitas, ora.\nSancta Perpétua, ora.\nSancta Agatha, ora.\nSancta Lucía, ora.\nSancta Agnes, ora.\nSancta Cacília, ora.\nSancta Catharina, ora.\nSancta Margarita, ora.\nSancta Ursula cum Sodálibus tuis, ora.\nSancta Catharina, ora.\nSancta Rosa, ora.\nSancta Agnes, ora.\nSancta Catharina, ora.\nOmnes sanctæ. Virgines\net Víduæ, oráte.\nOmnes Sancti, oráte.\nPropitius esto. Ey. Parce nobis\nDómine.\nPropitius esto. Ky. Exáudi nos\nDómine.\n\nA damnatióne perpétua. Ky. Líbera nos Dómine.\n\nA subitánea et improvísa\nmorte, libera.\n\nAb imminéntibus peccatórum\nnostrórum  perículis, libera\nnos Dómine.\n\nAb infestatiónibus daemonum,\n\nlibera.\nAb omni immundítia mentis\net córporis, libera.\n\nAb ira, et ódio, et omni mala\nvoluntáte, líbera.",
+ "chars": 2045,
+ "word_count": 307,
+ "mean_conf": 90.19,
+ "weak_pct": 6.84,
+ "weak_words": [
+  [
+   48.9,
+   "LYTANI/E"
+  ],
+  [
+   40.4,
+   "pum"
+  ],
+  [
+   10.5,
+   "-"
+  ],
+  [
+   13.4,
+   "Philippe,"
+  ],
+  [
+   51.0,
+   "Bartholomeee,"
+  ],
+  [
+   69.5,
+   "Matthaee."
+  ],
+  [
+   51.0,
+   "Thaddzee,"
+  ],
+  [
+   0.0,
+   "Discipuli"
+  ],
+  [
+   60.7,
+   "Damiá-"
+  ],
+  [
+   47.3,
+   "Hilàri,"
+  ],
+  [
+   64.9,
+   "nobis,"
+  ],
+  [
+   61.9,
+   "Raymünde,"
+  ],
+  [
+   60.0,
+   "Benedicte,"
+  ],
+  [
+   37.8,
+   "Sancta"
+  ],
+  [
+   43.6,
+   "Cacília,"
+  ],
+  [
+   14.1,
+   "Catharina,"
+  ],
+  [
+   15.9,
+   "Propitius"
+  ],
+  [
+   17.3,
+   "Propitius"
+  ],
+  [
+   56.9,
+   "Ky."
+  ],
+  [
+   0.6,
+   "libera."
+  ],
+  [
+   56.6,
+   " perículis,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.94
+}

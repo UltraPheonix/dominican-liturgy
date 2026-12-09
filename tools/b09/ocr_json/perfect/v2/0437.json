@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 437,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "[7c\nDOMINICA XX. POST i\n\nAd Benedictus Ana. Dixit\nautem dóminus servo : Redde\nquod debes. Prócidens autem\nservus ille rogábat eum dicens :\nPatiéntiam habe in me, et ómnia reddam tibi.\nOratio,\nAMILIAM tuam, quaesumus\nDómine, contínua pietáte\ncustódi : ut a cunctis adversitátibus te protegénte sit libera;\net in bonis áctibus tuo nómini\nsit devóta. Per.\n\nAd Magnifical Ana. Serve\nnequam, omne debitum dimísi\ntibi, quóniam rogásti me\nnonne ergo opórtuit et te miseréri consérvi tui, sicut et ego\ntui misértus sum? dicit Dóminus.\n\nDOMINICA XX.\nPOST OCTAVAM TRINITATIS.\nOratio.\nTY refugium nostrum et\nirtus; adésto piis Eccléske tuce précibus auctor ipse\npietátis : et præsta ut quod\nfidéliter pétimus — efficáciter\nconsequámur. Per.\n— IN Il. NOCTURNO.\n\nDe Epistola prima beáti Pauli\nApóstoli ad Timótheum.\nLectio iv. Cap. 4.\n\nXERCE autem teípsum ad\n\npietátem. Nam corporális\néxercitátio ad módicum utilis\n6st : pietas autem ad ómnia\nutlis est, promissiónem  habens vitae, quæ nunc est, et\nfuturæ, Fidélis sermo, et omni\nacceptióne dignus. In hoc enim\nlaborámus, et maledicimur,\nquia sperámus in Deum vivum, qui est Salvátor ómnium\nYominum, máxime fidélium.\nrecipe bæc, et doce.\n\nE E\nOCTAVAM '\"l'RINITATIS. 355\n\nLectio v.\n\nKMO adolescentiam tuam\ncontémnat : sed exém-\n[plum esto fidélium in verbo,\nlin conversatióne, in caritáte,\nin fide, in castitàáte. Dum vénio, atténde lectióni, exhorta-\ntióni, et doctrinae. Noli negli-\ngere grátiam, quæ in te est,\n[que data est tibi per propheiiam, cum impositióne mánuum presbytérii. Hæc meditáre, in his esto : ut proféctus\n\ntuus maniféstus sit ómnibus.\n\nLectio vj. Cap. 4. et cap. 5.\n\nTTENDE tibi, et doctrinae :\nA insta in illiss Hoc enim\nfaciens, et teípsum salvum\nfácies, et eos, qui te áudiunt.\nSeniórem ne increpáveris, sed\nÓbsecra ut patrem : juvenes,\nut fratres : anus, ut matres :\njuvénculas, ut soróres in omni\ncastitáte, Viduas honóra, quiae\nvere viduae sunt. 5i qua autem\nvidua filios, aut nepotes habet :\ndiscat primum domum suam\nrégere, et mutuam vicem réd-\ndere paréntibus : hoc enim\n\naccéptum est coram Deo.\n\nIN III. NOCTURNO.\nLéctio sancti Evangelii\nsecundum Matth:æum.\n\nLectio vij. Cap. 22.\nB illo témpore : Abeuntes\nX Pharisæi, consilium | inié-\nrunt ut cáperent Jesum in sermóne. Et réliqua.\nHomilía sancti Hilárii\nEpíscopi.\n(In Comiaent in Matth.\ncap. 23.)\nREQUENTER Pharisæi com-\n,movéntur, et occasiónem\ninsimuláàndi eum habére ex\npraetéritis. non possunt. Cádere enim vitium in gesta ejus",
+ "chars": 2450,
+ "word_count": 409,
+ "mean_conf": 85.45,
+ "weak_pct": 14.67,
+ "weak_words": [
+  [
+   49.9,
+   "[7c"
+  ],
+  [
+   4.3,
+   "Ana."
+  ],
+  [
+   56.0,
+   "servus"
+  ],
+  [
+   56.0,
+   "ille"
+  ],
+  [
+   36.8,
+   "rogábat"
+  ],
+  [
+   49.5,
+   "áctibus"
+  ],
+  [
+   41.3,
+   "Magnifical"
+  ],
+  [
+   10.8,
+   "debitum"
+  ],
+  [
+   50.2,
+   "rogásti"
+  ],
+  [
+   49.8,
+   "TY"
+  ],
+  [
+   0.0,
+   "tuce"
+  ],
+  [
+   64.2,
+   "pietátis"
+  ],
+  [
+   51.9,
+   "pétimus"
+  ],
+  [
+   67.7,
+   "—"
+  ],
+  [
+   64.1,
+   "Il."
+  ],
+  [
+   36.3,
+   "Epistola"
+  ],
+  [
+   49.5,
+   "éxercitátio"
+  ],
+  [
+   45.5,
+   "6st"
+  ],
+  [
+   42.2,
+   ":"
+  ],
+  [
+   44.7,
+   "ütlis"
+  ],
+  [
+   52.0,
+   " ha-"
+  ],
+  [
+   64.7,
+   "quae"
+  ],
+  [
+   12.7,
+   "futürze,"
+  ],
+  [
+   23.6,
+   "Yominum,"
+  ],
+  [
+   27.4,
+   "recipe"
+  ],
+  [
+   67.9,
+   "bzec,"
+  ],
+  [
+   23.2,
+   "E"
+  ],
+  [
+   44.1,
+   "E"
+  ],
+  [
+   4.8,
+   "'\"l'RINITATIS."
+  ],
+  [
+   16.1,
+   "KMO"
+  ],
+  [
+   6.8,
+   "adolescentiam"
+  ],
+  [
+   45.0,
+   "[plum"
+  ],
+  [
+   61.7,
+   "castitàáte."
+  ],
+  [
+   16.2,
+   "negli-"
+  ],
+  [
+   66.1,
+   "[que"
+  ],
+  [
+   14.3,
+   "iiam,"
+  ],
+  [
+   69.2,
+   "Hzec"
+  ],
+  [
+   69.2,
+   "medi-"
+  ],
+  [
+   53.1,
+   "doctrinae"
+  ],
+  [
+   44.6,
+   "faciens,"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.38
+}

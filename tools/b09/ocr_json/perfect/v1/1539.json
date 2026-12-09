@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 1539,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "LITANI/E SS. :\n\n——M . .\nJesu auctor vitæ, miserére nobis.\nJesu exémplar virtutum, miserére nobis.\nesu zelátor animárum, miserére nobis.\nJesu Deus noster, miserére\nnobis.\nJesu refugium nostrum, miserére nobis.\nJesu pater páuperum, miserére\nnobis.\nJesu thesáurus fidélium, miserére nobis.\nJesu bone pastor, miserére\nnobis.\nJesu lux vera, miserére nobis.\nJesu sapiéntia ætérna, miserére nobis.\nJesu bónitas infinita, miserére\nnobis.\nJesu via et vita nostra, miserére nobis.\nJesu gáudium Angelórum, miserére nobis.\nJesu rex Patriarcharum, miserére nobis.\nJesu. magíster Apostolórum,\nmiserére nobis.\nJesu doctor Evangelistárum,\nmiserére nobis.\nJesu fortituàdo Mártyrum, miserére nobis.\nJesu lumen Confessórum, miserére nobis.\nJesu puritas Vírginum, miserére nobis.\nJesu coróna Sanctórum ómnium, miserére nobis.\nPropítius esto, parce nobis\nJesu.\nPropitius esto, exáudi nos Jesu.\nAb omni malo líbera nos Jesu.\nAb omni peccáto libera nos\nJesu.\nAb ira tua líbera nos Jesu.\nAb insídiis diáboli libera nos\n\nJesu.\n* s\nNOMINIS JESU. 233*\n\nA spíritu fornicatiónis líbera\nnos Jesu.\n\nA morte perpétua líbera nos\nJesu.\n\nA negléctu inspiratiónum tuárum libera nos Jesu.\n\nPer mystérium sanctæ incarnatiónis tuæ libera nos Jesu.\n\nPer nativitátem tuam libera\nnos Jesu.\n\nPer infántiam tuam libera nos\nJesu.\n\nPer divinissimam vitam tuam\nlibera nos Jesu.\n\nPer labóres tuos libera nos Jesu.\n\nPer agoníam et passiónem\ntuam líbera nos Jesu.\n\nPer crucem et derelictiónem\ntuam libera nos Jesu.\n\nPer languóres tuos líbera nos\nJesu.\n\nPer mortem et sepulturam\ntuam líbera nos Jesu.\n\nPerresurrectiónem tuam libera\nnos Jesu.\n\nPer ascensiónem tuam líbera\nnos Jesu.\n\nPer gáudia tua líbera nos Jesu.\nPer glóriam tuam líbera nos\nJesu. ;\nAgnus Dei, qui tollis peccáta\nmundi, parce nobis Jesu.\nAgnus Dei, qui tollis peccáta\nmundi, exáudi nos Jesu.\nAgnus Dei, qui tollis peccáta\n\nmundi, miserére nobis Jesu.\nJesu audi nos.\nJesu exáudi nos. \"\nOrémus. Oratio.\nDomine Jesu Christe, qui\ndixísti, Pétite et accipiétis, quærite et inveniétis, pulsáte et aperiétur vobis : quæ-\nsumus, da nobis peténtibus\ndiviníssimi tui amóris afféctum : ut te toto corde, ore et\nópere diligámus, et a tua nunquam laude cessémus.",
+ "chars": 2165,
+ "word_count": 350,
+ "mean_conf": 90.31,
+ "weak_pct": 5.71,
+ "weak_words": [
+  [
+   52.1,
+   ":"
+  ],
+  [
+   17.6,
+   "——M"
+  ],
+  [
+   49.2,
+   "Patriarcharum,"
+  ],
+  [
+   60.4,
+   "Jesu."
+  ],
+  [
+   49.6,
+   "Evangelistárum,"
+  ],
+  [
+   20.3,
+   "fortitüàdo"
+  ],
+  [
+   35.5,
+   "Ab"
+  ],
+  [
+   23.0,
+   "libera"
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   22.6,
+   "s"
+  ],
+  [
+   28.6,
+   "sanctz"
+  ],
+  [
+   10.0,
+   "libera"
+  ],
+  [
+   33.2,
+   "libera"
+  ],
+  [
+   39.9,
+   "libera"
+  ],
+  [
+   50.0,
+   ";"
+  ],
+  [
+   50.2,
+   "Jesu."
+  ],
+  [
+   69.3,
+   "\""
+  ],
+  [
+   54.8,
+   "quzerite"
+  ],
+  [
+   41.8,
+   "||"
+  ],
+  [
+   41.8,
+   "ópere"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.84
+}

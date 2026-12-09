@@ -1,0 +1,72 @@
+{
+ "volume": 1,
+ "pdf_page": 1358,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "5a* COMMUNE PLURIMC\n\nquod est caput Écclésiæ, nosque membra ejus, mediátor Dei\net hóminum, homo Christus\nJesus. Uníus quippe naturæ\nsunt vitis et pálmites. Propter\nquod, cum esset Deus, cujus naturae non sumus, factus est homo, ut in illo esset vitis, humána natura, cujus et nos hómines pálmites esse possémus.\nLectio viij.\n\nUID ergo est, Ego sum vi-\n\ntis vera? Numquid ut ádderet, Vera, hoc ad eam vitem\nrétulit, unde ista similitudo\ntransláta est? Sic enim dicitur\nvitis per similitudinem, non\nper proprietátem : quemádmodum dicitur ovis, agnus, leo,\npetra, lapis anguláris, et cétera\nhujusmodi, qua magis ipsa\nsunt vera, ex quibus ducuntur\nistae similitudines, non proprietátes. Sed cum dicit, Ego\n\nCOMM\nPLURIMORUM\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Hi sunt,\nqui venérunt ex magna tribu-\nlatióne, et lavérunt stolas suas\nin sánguine Agni.\n\nCapitulum. Hebr. 11. |,\n\nANCTI per fidem vicérunt |:\n\nJregna, operáti sunt justítiam, adépti sunt repromissiónes, in Christo Jesu Dómino |:\nnostro.\n\nlg. Lavérunt stolas suas, et\ncándidas eas fecérunt. * In\nsanguine Agni. Y. Isti sunt,\n—— —\nORUM MARTYRUM.\n\nsum vitis vera : ab illa se uti.\nque discérnit, cui dicitur .\nQuómodo convérsa es in ama.\nritudinem, vitis aliéna? Nam\nquo pacto est vitis vera, qua\nexspectáta est ut fáceret uvam,\nfecit autem spinas?\n\nLectio ix.\nGO sum, inquit, vitis vera -\net Pater meus agrícola est.\nNumquid unum sunt agrícola\net vitis? Secundum hoc ergo\nvitis Christus, secundum quod\nait, Pater major me est. Secundum autem id quod ait,\nEgo et Pater unum sumus; et\nipse agricola est : nec talis,\nquales sunt, qui extrinsecus\noperándo éxhibent ministérium; sed talis, ut det étiam\nintrínsecus increméntum. Nam\nneque qui plantat, est áliquid,\nneque qui rigat : sed qui incre-\n\nméntum dat, Deus.\n\n[UNE\n\nMARTYRUM.\n\nqui venérunt ex magna tribulatióne, et lavérunt stolas suas.\n— In sánguine Agni. Glória.\nIn sánguine Agni.\n\nHymnus.\nANCTORUM méritis ínclyta\ngáudia\n\nPangámus sócii, géstaque fórtia :\nNam gliscit ánimus prómere\ncántibus\nVictórum genus óptimum.\nHi sunt, quos rétinens mundus inhórruit;",
+ "chars": 2067,
+ "word_count": 349,
+ "mean_conf": 91.85,
+ "weak_pct": 4.01,
+ "weak_words": [
+  [
+   35.4,
+   "5a*"
+  ],
+  [
+   65.4,
+   "Jesus."
+  ],
+  [
+   42.6,
+   "quemádmo-"
+  ],
+  [
+   65.8,
+   "|:"
+  ],
+  [
+   56.2,
+   "lg."
+  ],
+  [
+   60.2,
+   "|"
+  ],
+  [
+   63.8,
+   "sanguine"
+  ],
+  [
+   48.9,
+   "—"
+  ],
+  [
+   0.0,
+   "dicitur"
+  ],
+  [
+   44.7,
+   "ritüdinem,"
+  ],
+  [
+   57.9,
+   "-"
+  ],
+  [
+   53.7,
+   "ministé-"
+  ],
+  [
+   69.7,
+   "[UNE"
+  ],
+  [
+   32.1,
+   "In"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.88
+}

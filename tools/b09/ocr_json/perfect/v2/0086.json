@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 86,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "4 DOMINICA AD\n\n* Sequentes Psalmi in tribus\nNocturnis dicantur omnibus\nDominicis, quando de simplici\nDominica agitur, nisi Tempore Paschali.\n\nIN I. NOCTURNO.\nPsalmus 1.\nEATUS vir, qui non ábiit in\nconsilio impiórum, * et in\nvia peccatórum non stetit, * et\nin cáthedra pestiléntiæ non\nsedit :\n\nSed in lege Dómini voluntas\nejus, * et in lege ejus meditábitur die ac nocte.\n\nEt erit tamquam lignum,quod\nplantátum est secus decursus\naquárum,* quod fructum suum\ndabit in témpore suo :\n\nEt fólium ejus non défluet : *\net ómnia quacumque fáciet,\nprosperabuntur.\n\nNon sic ímpii, non sic : * sed\ntamquam pulvis, quem prójicit ventus a fácie terræ.\n\nIdeo non resurgent ímpii in\njudicio : * neque peccatóres in\nconcilio justórum.\n\nQuóniam novit Dóminusviam\njustórum : * et iter impiórum\nperíbit.\n\n* Non omnes Psalmi hujus\nNocturni, sed tantum quilibet\nquartus in ordine, per Y. Glória Patri. terminetur.\n\nPsalmus 2.\n\nQuare fremuérunt gentes, *\n\net pópuli meditáti sunt\ninánia?\nAstitérunt reges terræ, *\net príncipes convenérunt in\nunum, * advérsus Dóminum,\net advérsus Christum ejus.\nDirumpámus — víncula  eórum : * et projiciámus a nobis\njugum ipsórum.\n!\" MATUTINUM.\n\nQui hábitat in ccelis irridébit\ncos : * et Dóminus subsanná.\nbit cos.\n\nTunc loquétur ad eos in ira\nsua, * et in furóre suo contur.\nbábit eos.\n\nEgo autem constitutus sum\nrex ab co super Sion montem\nsanctum ejus, * praedicans\npræcéptum ejus.\n\nDóminus dixit ad me ; * Filius\nmeus es tu, ego hódie génui te,\n\nPóstula a me, et dabo tibi\ngentes hereditátem tuam, * et\npossessiónem tuam términos\nterrae.\n\nReges eos in virga férrea, *\net tamquam vas figuli confringes eos.\n\nEt nunc reges intelligite : *\ncrudimini qui judicátis terram.\n\nServíte Dómino in timóre : *\net exsultáte ei cum tremóre.\n\nApprchéndite disciplínam nequándo irascátur Dóminus, *\net pereátis de via justa.\n\nCum exárserit in brevi ira\nejus, * beáti omnes, qui confidunt in eo.\n\nPsalmus 5.\n\nDN quid multiplicáti\nsunt qui tríbulant me? *\nmulti insurgunt advérsum me.\n\nMulti dicunt ánimæ meæ :*\nNon est salus ipsi in Deo ejus.\n\nTu autem Dómine suscéptor\nmeus es, * glória mea, et exáltans caput meum.\n\nVoce mea ad Dóminum clamávi : * et exaudivit me de\nmonte sancto suo. j\n\nEgo dormívi, et soporátus\nsum : * et exsurréxi, quia Do\nminus suscépit me. \"\n\nNon timébo míllia pópuli cif\ncumdántis me:*exsurge Dómr\nne, salvum me fac Deusques",
+ "chars": 2351,
+ "word_count": 412,
+ "mean_conf": 90.36,
+ "weak_pct": 6.07,
+ "weak_words": [
+  [
+   62.6,
+   "Paschali."
+  ],
+  [
+   53.3,
+   "pestiléntize"
+  ],
+  [
+   26.4,
+   "quacumque"
+  ],
+  [
+   49.0,
+   "omnes"
+  ],
+  [
+   0.0,
+   "terree,"
+  ],
+  [
+   42.6,
+   "—"
+  ],
+  [
+   55.1,
+   "víncula"
+  ],
+  [
+   55.1,
+   " eó-"
+  ],
+  [
+   30.1,
+   "!\""
+  ],
+  [
+   25.9,
+   "Tunc"
+  ],
+  [
+   48.3,
+   "contur."
+  ],
+  [
+   0.0,
+   "praedicans"
+  ],
+  [
+   26.5,
+   "przecéptum"
+  ],
+  [
+   58.9,
+   "intelligite"
+  ],
+  [
+   64.7,
+   "crudimini"
+  ],
+  [
+   13.7,
+   "Psalmus"
+  ],
+  [
+   55.2,
+   "DN"
+  ],
+  [
+   59.5,
+   "ánimze"
+  ],
+  [
+   69.4,
+   "meze"
+  ],
+  [
+   29.8,
+   "exaudivit"
+  ],
+  [
+   68.0,
+   "j"
+  ],
+  [
+   34.7,
+   "Do"
+  ],
+  [
+   12.7,
+   "cif"
+  ],
+  [
+   0.0,
+   "Deusques"
+  ],
+  [
+   69.8,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 512,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "426 FERIA V. IN\n\nNon dicatur k. Jesu Christe.,\nsed post Capitulum immediate\nsubjungatur\n\nY. Exsurge Dómine ádjuva\nnos. Kl. Et líbera nos propter\nnomen tuum.\n\nDeinde dicantur Preces et\nOratio Dómine Deus omnípotens., ut ad Primam in Psalterio, pag. 32. et pag. 33. notatum est.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nAntiphonæ, Capitula, R'R.,\nY. et Preces, qua post Psalmos cujusque Horæ a Feria\nsecunda post Dominicam in\nPassione ad Cenam Domini\nrespective dicenda ponuntur.\n\nOratio. /\n\nRJESTA, quæsumus omnípo-\n\ntens Deus : ut qui nostris\nexcéssibus incessánter aflligimur, per unigéniti Fílii tui\nPassiónem liberémur : Qui\ntecum vivit.\n\nAD VESPERAS.\n\nNon dicatur Officium beatæ\nMariæ Virginis, nec fiant Prostrationes.\n\nPsalmus Nisi Dóminus, et\nceteri cum suis Antiphonis ut\nin Pedlterio C. 134.\n\nCapitulum Tu autem Dómine\nSábaoth., Hymnus Vexílla Regis pródeunt. et y. Eripe me\nDómine., pag. 128.\n\nAd Magnificat Ana. Tanto\ntémpore vobíscum eram docens in templo, et non me\ntenuístis : et modo flagellátum\nducitis ad crucifigéndum.\n\nNon dicantur Preces.\n\nDóminus vobíscum. Kk. Et\ncum spíritu tuo.\n\nOrémus. Oratio.\n\nESPICE, quaesumus Dómi-\n\nne, super hanc famíliam\n\nCENA DOMINI.\n\ntuam : pro qua Dóminus no.\nster Jesus Christus non dubi.\ntávit mánibus tradi nocCén.\ntium, et crucis subíre tormén.\ntum : Qui tecum vivit.\nNon fiat aliqua Memoria.\nDóminus vobíscum. R. Hi\ncum spíritu tuo.\nBenedicámus Dómino. R.Deo\ngrátias. Fidélium., etc.\nAD COMPLETORIUM.\nCompletorium more solito\nabsque Prostrationibus et abs.\nque Precibus dicatur, et Benedictio post Completorium detur, et Aquæ benedictæ aspersio fiat. Non dicatur Salve\nRegína., sed post Benedictio\nnem dicto Fidélium ánime,,\nPater noster. et Credo in\n\nDeum., Completorium terminetur.\n\nFERIA V. IN CENA DOMINI.\n\nAD MATUTINUM.\n\nOfficium celebratur ad mo\ndum festi Duplicis. .\n\n* Hoc triduo ante Matutinum\nnon dicatur Dómine lábia mea\napéries., nec Deus in adjutórium., neque Invitatorium,\nneque Hymnus; sed dicto Pater noster. et Credo in Deum,\npostquam versis vultibus ad\naltare signaverint se Fratres,\nstatim incipiatur.\n\nIN I. NOCTURNO.\n\nPsalmus 68.\nALVUM me fac Deus ; * quóniam intravérunt aqua usque ad ánimam meam.\nInfixus sum in limo profundi : * et non est substántia.\nVeni in altitudinem maris:\n\net tempéstas demérsit me.\n—",
+ "chars": 2277,
+ "word_count": 374,
+ "mean_conf": 90.44,
+ "weak_pct": 6.42,
+ "weak_words": [
+  [
+   63.8,
+   "k."
+  ],
+  [
+   14.3,
+   "Kl."
+  ],
+  [
+   7.7,
+   "Antiphonze,"
+  ],
+  [
+   61.3,
+   "Y."
+  ],
+  [
+   44.2,
+   "qua"
+  ],
+  [
+   60.0,
+   "/"
+  ],
+  [
+   56.1,
+   "RJESTA,"
+  ],
+  [
+   0.0,
+   "Pedlterio"
+  ],
+  [
+   8.3,
+   "C."
+  ],
+  [
+   32.7,
+   "134."
+  ],
+  [
+   54.5,
+   "Ana."
+  ],
+  [
+   34.6,
+   "Kk."
+  ],
+  [
+   55.1,
+   "————"
+  ],
+  [
+   69.9,
+   "—————"
+  ],
+  [
+   30.4,
+   "nocCén."
+  ],
+  [
+   47.3,
+   "Hi"
+  ],
+  [
+   62.9,
+   "R.Deo"
+  ],
+  [
+   70.0,
+   "more"
+  ],
+  [
+   48.6,
+   "Regína.,"
+  ],
+  [
+   0.0,
+   "Benedictio"
+  ],
+  [
+   29.3,
+   "ánime,,"
+  ],
+  [
+   0.7,
+   "Deum,"
+  ],
+  [
+   49.0,
+   ";"
+  ],
+  [
+   55.4,
+   "meam."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

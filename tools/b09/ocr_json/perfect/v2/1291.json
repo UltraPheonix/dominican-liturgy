@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 1291,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM DEI\n\nETE ,\nAna. Opera mánuum tuárum\nDómine ne despicias.\n\nImmediate sequitur\nCanticum D. Mariæ V. Luc. r.\n\nAGNIFICAT * ánima mea\nDóminum :\n\nEt exsultávit spíritus meus *\nin Deo salutári meo.\n\nQuia respéxit humilitátem\nancillæ suae : * ecce enim ex\nhoc beátam me dicent omnes\ngeneratiónes, —— .\nQuia fecit mihi magna qut\npotens est : * et sanctum nomen ejus. : sd\n\nEt misericórdia ejus a progénie in progénies * timéntibus\neuni.\n\nFecit poténtiam in bráchio\nsuo; * dispérsit supérbos mente\ncordis sui.\n\nDepósuit poténtes de sede, *\net exaltávit humiles.\n\nEsuriéntes implévit bonis : *\net divites dimisit inánes.\n\nSuscépit — Israel — puerum\nsuum, * recordátus misericórdice suae,\n\nSicut locutus est ad patres\nnostros, * Abraham, et sémini\nejus in secula.\n\nRéquiem ætérnam dona eis\nDómine :* et lux perpétua luceat eis.\n\nAna. Audívi vocem de caelo\ndicéntem mihi : Beáti mórtui,\nqui in Dómino moriuntur.\n\ninita post Canticum Antiphona, dicatur secreto Pater\nnoster,, deinde legendo voce\nmediocri :\n\nPsalmus 145.\n\nLauda ánima mea Dómi-\n^2 num, laudábo Dóminum\nin vita mea : * psallam Deo\n\nmco quámdiu fuero.\nFUNCFORUM. 177*\n\nNolite confídere in principibus : * in filiis hóminum, in\nquibus non est salus.\n\nExibit spiritus ejus, et revertétur in terram suam : * inilla\ndie peribunt omnes cogitatiónes eórum,\n\nBeátus, cujus Deus Jacob adjutor ejus, spes ejus in Dàmino Deo ipsius : * qui fecit\ncaelum et terram, mare, et ómnia quæ in eis sunt,\n\nQui custódit veritàátem in sæculum, facit judicium injàriam patiéntibus : * dat escam\nesuriéntibus.\n\nDóminus solvit compediítos :*\nDóminus illáminat caecos.\n\nDóminus érigit elísos, * Dóminus diligit justos.\n\nDóminus custódit ádvenas,\npupíllum,et viduam suscípiet:*\net vias peccatórum dispérdet.\n\nRegnábit Dóminus in sæcula Deus tuus Sion, * in generatiónem et generatiónem.\n\nRéquiem ætérnam dona eis\nDómine : * et lux perpétua luceat eis,\n\nY. A porta ínferi. E. Erue\nDómine ánimas eórum.\n\nDóminus vobiscum. R. Et\ncum spíritu tuo. Orémus. —\n\nOrationes vero hoc ordine dicantur :\n\nPRO PR/ESENTI\nSIVE PRO UNO DEFUNCTO :\n« Si Episcopus \"fuerit, aut\nSacerdos,\nOratio prima.\nDs qui inter apostólicos\nSacerdótes fámulum tuum\nPontificáli (vel Sacerdotáli fecisti dignitáte vigére, praesta,\nquaesumus, ut corum quoque\nperpétuo aggregétur consór-\n\nto. i",
+ "chars": 2289,
+ "word_count": 388,
+ "mean_conf": 87.77,
+ "weak_pct": 9.54,
+ "weak_words": [
+  [
+   56.6,
+   "ETE"
+  ],
+  [
+   46.4,
+   ","
+  ],
+  [
+   53.8,
+   "V."
+  ],
+  [
+   31.3,
+   "——"
+  ],
+  [
+   14.9,
+   "."
+  ],
+  [
+   44.0,
+   "ejus."
+  ],
+  [
+   0.0,
+   ":"
+  ],
+  [
+   45.1,
+   "sd"
+  ],
+  [
+   61.6,
+   "Suscépit"
+  ],
+  [
+   67.2,
+   "—"
+  ],
+  [
+   65.4,
+   "—"
+  ],
+  [
+   50.3,
+   "dice"
+  ],
+  [
+   67.5,
+   "suae,"
+  ],
+  [
+   0.0,
+   "secula."
+  ],
+  [
+   66.9,
+   "lü-"
+  ],
+  [
+   68.5,
+   "Beáti"
+  ],
+  [
+   68.5,
+   "mórtui,"
+  ],
+  [
+   58.8,
+   "Dómi-"
+  ],
+  [
+   34.6,
+   "^2"
+  ],
+  [
+   37.9,
+   "FUNCFORUM."
+  ],
+  [
+   10.5,
+   "filiis"
+  ],
+  [
+   41.8,
+   "spiritus"
+  ],
+  [
+   15.3,
+   "Dà-"
+  ],
+  [
+   32.4,
+   "caelum"
+  ],
+  [
+   66.0,
+   "quae"
+  ],
+  [
+   34.6,
+   "veritàátem"
+  ],
+  [
+   56.2,
+   "injà-"
+  ],
+  [
+   47.8,
+   "compediítos"
+  ],
+  [
+   46.2,
+   "illáminat"
+  ],
+  [
+   58.0,
+   "et"
+  ],
+  [
+   58.0,
+   "lux"
+  ],
+  [
+   48.0,
+   "E."
+  ],
+  [
+   50.5,
+   "—"
+  ],
+  [
+   0.0,
+   "\"fuerit,"
+  ],
+  [
+   39.2,
+   "quaesumus,"
+  ],
+  [
+   56.6,
+   "to."
+  ],
+  [
+   62.8,
+   "i"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 993,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "DIE XIII. FEBRUARII. S.\n\nrum meórum. Læva ejus sub\ncápite meo, et déxtera illius\namplexábitur me. Adjuro vos\nfilie Jerusalem, ne suscitétis,\nneque evigiláre faciátis diléctam donec ipsa velit.\n\nR. j. Deus docuístti me a\njuventute mca : Spíritus tuus\nbonus deduxit me in terram\nrectam, * Et dócuit me fácere\nvoluntátem tuam. Y. Dominátor cælórum misísti Angelum\ntuum ante me. — Et dócuit\nme fácere voluntátem tuam.\n\nLectio ij.\nUJ est ista, quæ ascéndit de desérto, delíciis\náffluens, inníxa super diléctum\nsuum? Sub árbore malo suscitávi te : ibi corrupta est mater\ntua, ibi violáta est génitrix tua.\n\nPone me ut signáculum super\ncor tuum, ut signáculum super\nbráchium tuum : quia fortis est\nut mors diléctio : dura sicut\ninférnus æmulátio, lámpades\nejus lámpades ignis atque\nflammárum. Aqua multæ non\npotuérunt exstinguere caritátem, nec flumina óbruent illam.\nSi déderit homo omnem substántiam domus suc pro dilectióne, quasi nihil despíciet\neam.\n\nB. ij. Sponsábo te mihi in\nsempitérnum, et sponsábo te\nin justítia, et judicio, et * In\nmisericórdia et in miseratiónibus. Y. Despóndi vos uni\nviro vírginem castam exhibére\nChristo, — In misericórdia et\nin miseratiónibus.\n\nDe Epístola beáti Pauli\nApóstoli ad Gálatas.\nLectio iij. Cap. 6.\nM autem absit gloriári,\n\nÀ nisi in Cruce Dómini nostri Jesu Christi : per quem\n\n—\n\nmihi mundus crucifixus est, et\nego mundo. In Christo enim\nJesu neque circumcísio áliquid\nvalet, neque præputium, sed\nnova creatura. Et quicumque\nhanc régulam secuti fucrint,\npax super illos, et misericórdia,\net super Israel Dei. De cétero\nnemo mihi moléstus sit : ego\nenim stígmata Dómini Jesu in\ncórpore meo porto.\n\nHK. iij Secundum exspectatiónem, et spem meam, * Magnificábitur Christus in córpore meo. V. Ego enim stígmata Dómini Jesu in córpore\nmeo porto. — Magnificábitur\nChristus. Glória. Magnificábitur Christus.\n\nIN II. NOCTURNO.\n\nAna.  Oblíta es pópulum\ntuum, et domum patris tui : et\nconcupívit rex decórem tuum.\n\nAna. Sanctificávit in te tabernáculum suum Altissimus :\nDeus in médio ejus, non commovébitur.\n\nAna. Gloriósa dicta sunt de\nte Virgo mirábilis, quam Dóminus diléxit super ómnia tabernácula Jacob.\n\nY. Spécie tua et pulchritudine\ntua. E. Inténde, próspere procéde, et regna.\n\nLectio iv.\n\nATHARINA nóbili familia\n\nde Rícciis Floréntiæ nata,\n\nvel ab ineunte ætáte piam\nindolem praemature osténdit.\nIn suburbáno monastério sancti Petri de Montículis, ubi\nmorum disciplína imbuerétur,\ncollocáta, quotídie ad Christi\ncrucifíxai ^ imáginem orans,\nnon sine lácrimis, horis étiam\n.|ánimi relaxatióni — addíctis,\njejus Passiónem meditabátur.",
+ "chars": 2574,
+ "word_count": 428,
+ "mean_conf": 90.1,
+ "weak_pct": 7.01,
+ "weak_words": [
+  [
+   57.5,
+   "Lzeva"
+  ],
+  [
+   64.1,
+   "illius"
+  ],
+  [
+   55.6,
+   "docuístti"
+  ],
+  [
+   39.1,
+   "czelórum"
+  ],
+  [
+   16.5,
+   "UJ"
+  ],
+  [
+   67.2,
+   "delíciis"
+  ],
+  [
+   59.2,
+   "zemulátio,"
+  ],
+  [
+   50.8,
+   "lámpades"
+  ],
+  [
+   46.3,
+   "Aqua"
+  ],
+  [
+   57.1,
+   "suc"
+  ],
+  [
+   40.4,
+   "|"
+  ],
+  [
+   53.4,
+   "B."
+  ],
+  [
+   57.6,
+   "M"
+  ],
+  [
+   64.3,
+   "stri"
+  ],
+  [
+   27.5,
+   "crucifixus"
+  ],
+  [
+   64.7,
+   "przpütium,"
+  ],
+  [
+   59.4,
+   "HK."
+  ],
+  [
+   63.2,
+   "V."
+  ],
+  [
+   0.0,
+   " Oblíta"
+  ],
+  [
+   43.7,
+   "E."
+  ],
+  [
+   1.6,
+   "familia"
+  ],
+  [
+   53.9,
+   ":etáte"
+  ],
+  [
+   51.4,
+   "crucifíxai"
+  ],
+  [
+   49.8,
+   "^"
+  ],
+  [
+   58.3,
+   "imáginem"
+  ],
+  [
+   23.4,
+   "orans,"
+  ],
+  [
+   69.5,
+   ".|ánimi"
+  ],
+  [
+   60.7,
+   "—"
+  ],
+  [
+   50.8,
+   "jejus"
+  ],
+  [
+   30.2,
+   "———"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.41
+}

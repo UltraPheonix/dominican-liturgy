@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 845,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "- M\nDIE XXVII. DECEMBRIS. S. JO.\n\nNs\n;. Hic est discípulus meus :\nsic eum volo manére donec|:\nvéniam.\n\n. Ecce. puer meus eléctus,\nquem elégi ; pósui super eum |:\nspiritum meum.\n\n. Sunt de hic stántibus, qui |.\nnon gustábunt mortem, donec\nvideant Filium hóminis in re-\n\nno suo.\n\ns.Sic eum volo manére donec |.\nvéniam : tu me séquere.\n\nCapitulum. Eccli. 15.\nur timet Deum fáciet bona :\net qui cóntinens est justiítie apprehéndet illam, et obviábit illi quasi mater honorificáta.\nHymnus.\n\nTERNA Christi munera\nApostolórum glóriam,\nLaudes feréntes débitas,\nLztis canámus méntibus.\nECCLESIARUM príncipes,\nBelli triumpháles duces,\nCæléstis aulae milites,\nEt vera mundi lumina.\nDzvoTA sanctórum fides,\nInvicta spes credéntium,\nPerfécta Christi cáritas\nMundi triumphat príncipem.\nIN his patérna glória,\nIn his voluntas Spiritus,\nExsultat in his Fílius,\nCaelum replétur gáudiis.\nGLORIA tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spiritu,\nIn sempitérna secula. Amen.\nY. Annuntiavérunt ópera Dei.\nR.. Et facta ejus intellexérunt.\nAd Benedictus Ana. Iste est\nJoánnes, qui supra pectus Dómini in cena recubuit : beátus\nApóstolus, cui reveláta sunt\nSecréta caeléstia.\n\nOratio,\nEcclesiam tuam Dómine\nbenígnus illustra : ut beáti\nJoánnis Apóstoli tui et Evangelístae illumináta doctrínis,\nad dona pervéniat sempitérna.\nPer Dóminum.\nMemoria de Nativitate :\nAna. Nésciens Mater Virgo\nvirum péperit sine dolóre Salvatórem saculórum : ipsum\nRegem angelórum sola Virgo\nlactábat ubere de cælo pleno.\nY. Benedictus qui venit in\nnómine Dómini. iy. Deus Dóminus, et illáxit nobis.\nOratio.\nCoo quaesumus omnípotens Deus : ut nos Unigéniti tui nova per carnem\nNativitas liberet, quos sub\npeccáti jugo vetusta sérvitus\ntenet. Per eumdem Christum.\n\nMemoria de S. Stephano :\n\nAna. Ecce vídeo caelos apértos, et Jesum stantem a dextris\nDei,\n\nY. Coróna áurea super caput\nejus. Kj. Expréssa signo sanctitátis. Oratio.\n\nA nobis, quesumus Dómine, imitári quod cólimus, ut discámus et inimícos\ndiligere : quia ejus natalitia\ncelebrámus, qui novit étiam\npro persecutóribus exoráre :\nDóminum nostrum Jesum Christum Fílium tuum, qui tecum\nvivit...\nAD TERTIAM.\nCapitulum. Eccli. 15.\nvitimet Deum fáciet bona :\net qui cóntinens est justí-\ntige apprehéndet illam, et ob-\n.| viábit illi quasi mater honorificáta.",
+ "chars": 2284,
+ "word_count": 377,
+ "mean_conf": 88.86,
+ "weak_pct": 8.75,
+ "weak_words": [
+  [
+   59.7,
+   "-"
+  ],
+  [
+   7.0,
+   "M"
+  ],
+  [
+   32.8,
+   "Ns"
+  ],
+  [
+   27.9,
+   ";."
+  ],
+  [
+   34.5,
+   "donec|:"
+  ],
+  [
+   67.8,
+   "Ecce."
+  ],
+  [
+   64.4,
+   "|."
+  ],
+  [
+   59.0,
+   "s.Sic"
+  ],
+  [
+   56.9,
+   "ur"
+  ],
+  [
+   56.9,
+   "timet"
+  ],
+  [
+   54.5,
+   "justií-"
+  ],
+  [
+   67.6,
+   "tie"
+  ],
+  [
+   18.1,
+   "TERNA"
+  ],
+  [
+   34.5,
+   "Ceeléstis"
+  ],
+  [
+   12.3,
+   "triumphat"
+  ],
+  [
+   64.8,
+   "IN"
+  ],
+  [
+   68.3,
+   "Exsültat"
+  ],
+  [
+   0.0,
+   "GLORIA"
+  ],
+  [
+   13.8,
+   "secula."
+  ],
+  [
+   46.7,
+   "R.."
+  ],
+  [
+   62.3,
+   "APOST."
+  ],
+  [
+   42.9,
+   "gelístae"
+  ],
+  [
+   67.3,
+   "saculórum"
+  ],
+  [
+   68.5,
+   "Oratio."
+  ],
+  [
+   65.7,
+   "Coo"
+  ],
+  [
+   67.7,
+   "omní-"
+  ],
+  [
+   53.3,
+   "Kj."
+  ],
+  [
+   0.0,
+   "quesumus"
+  ],
+  [
+   7.4,
+   "vivit..."
+  ],
+  [
+   53.9,
+   "cóntinens"
+  ],
+  [
+   64.6,
+   "|"
+  ],
+  [
+   59.2,
+   "tige"
+  ],
+  [
+   39.8,
+   "illi"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

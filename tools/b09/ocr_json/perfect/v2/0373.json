@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 373,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "—\n\nDOMINICA I\n\nSABBATO.\nDe libro primo Machabagórum.\nLectio j. Cap. 2.\nUNC descendérunt multi\nquaeréntes judícium, et justitiam, in desértum : e£ sedérunt ibi ipsi, et filii górum,\net mulieres eórum, et pécora\neórum : quóniam inundavérunt super eos mala. Et renuntiátum est viris regis, et exercitui, qui erat in Jerusalem\ncivitáte David, quóniam discessissent viri quidam, qui dissipavérunt mandátum regis, in\nloca occulta in desérto, et abiis-\n\nsent post illos multi.\n\nLectio ij.\n\nE: statim  perrexérunt ad\n\neos, et constituérunt advérsus eos proelium in die\nsabbatórum, et dixérunt ad\neos : Resistitis et nunc adhuc?\nExite, et fácite secundum verbum regis Antíochi, et vivétis.\nEt dixérunt : Non exíbimus, neque faciómus verbum regis, ut\npolluá&mus diem sabbatárum,\n\nLectio iij.\n\nT concitavérunt advérsus\n\neos praelium. Et non respondérunt eis, nec lápidem\nmisérunt in eos, nec oppilavérunt loca occulta, dicéntes :\nMoriámur omnes in simplicitáté nostra : et testes erunt\nSuper nos cœlum, et terra,\nquod injuste pérditis nos. Et\nintulérunt ilis bellum sábbaUs : et mórtui sunt ipsi, et uxóTes eórum, et filii eórum, et\nPécora eórum usque ad mille\nanimas hóminum.\n\nAD VESPERAS.\n\nAd Magnificat Ana. Da pacem Dómine in diébus nostris :\nquà non est álius, qui pugnet\nPTO nobis, nisi tu Deus noster.\n\nLa. n M\n\nDOMINICA II. OCTOBRIS.\nIN I. NOCTURNO.\nDe libro primo\nMachabæórum.\nLectio j. Cap. 2.\nUNC congregáta est ad\neossynagóga Assidæórum\nfortis viribus ex Israel, omnis\nvoluntárius in lege : et omnes,\nqui fugiébant a malis, ádditi\nsunt ad eos, et facti sunt illis\nad firmaméntum. Et collegérunt exércitum, et percussérunt\npeccatóres in ira sua, et viros\niniquos in indignatióne sua :\net céteri fugérunt ad nationes,\nut eváderent,\nLectio ij.\n\nT circuivit Mathathias, et\n\namíci ejus, et destruxérunt aras : et circumcidérunt\npueros incircumcisos quotquot\ninvenérunt in finibus Israel :\net in fortitudine. Et persecuti\nsunt filios supérbiæ, et prosperátum est opus in maánibus\neórum : et obtinuérunt legem\nde mánibus géntium, et de mánibus regum : et non dedérunt\ncornu peccatóri.\n\nLectio ii].\n\nT appropinquavérunt dies\n\nMathathiæ moriéndi, et\ndixit filiis suis : Nunc confortáta est supérbia, et castigátio,\net tempus eversiónis, ét ira\nindignatiónis. Nunc ergo, o filii, æmulatóres estóte legis, et\ndate ánimas vestras pro testaménto patrum vestrórum, et\nmementóte óperum patrum,\nquæ fecérunt in generatiónibus suis : et accipietis glóriam\n(magnam, et nomen azetérnumi.",
+ "chars": 2469,
+ "word_count": 417,
+ "mean_conf": 88.32,
+ "weak_pct": 7.91,
+ "weak_words": [
+  [
+   64.7,
+   "e£"
+  ],
+  [
+   56.3,
+   "górum,"
+  ],
+  [
+   21.7,
+   "|"
+  ],
+  [
+   21.7,
+   "E:"
+  ],
+  [
+   7.3,
+   "proelium"
+  ],
+  [
+   39.9,
+   "faciómus"
+  ],
+  [
+   48.1,
+   "polluá&mus"
+  ],
+  [
+   61.1,
+   "iij."
+  ],
+  [
+   36.9,
+   "táté"
+  ],
+  [
+   31.3,
+   "intulérunt"
+  ],
+  [
+   34.2,
+   "Tes"
+  ],
+  [
+   68.5,
+   "Pécora"
+  ],
+  [
+   65.5,
+   "quà"
+  ],
+  [
+   28.6,
+   "PTO"
+  ],
+  [
+   27.8,
+   "La."
+  ],
+  [
+   39.0,
+   "n"
+  ],
+  [
+   56.1,
+   "M"
+  ],
+  [
+   0.0,
+   "OCTOBRIS,"
+  ],
+  [
+   45.2,
+   "Machabzórum."
+  ],
+  [
+   56.1,
+   "Assidzeórum"
+  ],
+  [
+   69.8,
+   "viribus"
+  ],
+  [
+   62.7,
+   ":"
+  ],
+  [
+   0.0,
+   "nationes,"
+  ],
+  [
+   60.3,
+   "circuivit"
+  ],
+  [
+   46.6,
+   "pueros"
+  ],
+  [
+   14.8,
+   "persecuti"
+  ],
+  [
+   48.7,
+   "filios"
+  ],
+  [
+   33.1,
+   "maánibus"
+  ],
+  [
+   56.2,
+   "peccatóri."
+  ],
+  [
+   64.9,
+   "moriéndi,"
+  ],
+  [
+   0.0,
+   "accipietis"
+  ],
+  [
+   30.4,
+   "(magnam,"
+  ],
+  [
+   42.1,
+   "azetér-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.45
+}

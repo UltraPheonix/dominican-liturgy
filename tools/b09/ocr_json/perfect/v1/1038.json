@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1038,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "\nDIE VII\n\nS. THOMAE\nCONFESSORIS ET F\nORDINIS PR.\nTOTUM\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Felix\nThomas, Doctor Ecclésiæ,\nlumen mundi, splendor Itàáliae, candens virgo flore mundiítize, bina gaudet coróna glóriae. Psalmus Laudáte pueri.\ncum ceteris, pag. 145.\n\nCapitulum. Eccli. 45.\n\nLEGIT eum Dóminus ex\n\nomni carne, et dedit illi\ncoram pracépta, et legem\nvite et disciplinæ, docére Jacob testaméntum suum, et judicia sua Israel.\n\nK. Sertum gestans cum torque duplici, cappa gemmis\nornáta cérnitur : ex monili\nfulgóris cælici lux emíssa mundo diffunditur : * Augustínus\nFratri sic lóquitur : Y. Thomas\nmihi par est in glória, virgináli praestans munditia. — Augustinus Fratri sic lóquitur.\nGlória. Augustinus Fratri sic\nlóquitur.\n\nHymnus.\nXSULTET mentis jubilo\nLaudans turba fidélium,\nErrórum pulso nubilo\nPer novi solis rádium.\n\nTHoMas in mundi véspere\nFudit thesáuros grátiæ,\n\nDonis plenus ex æthere\nMorum et sapiéntiæ.\n[. MARTII.\n\nDE AQUINO\n\n:CCLESLE DOCTORIS\n\n/IEDICATORUM.\nDUPLEN.\n\nDE cujus fonte luminis\nVerbi coruscant fáculæ,\nScripturæ sacrae Numinis\n\nEt veritátis régulæ,\n\n... FULGENS doctrínæ rádiis,\n\nClarus vite munditia,\nSplendens miris prodigiis,\nDat toti mundo gáudia.\n\nLaus Patri sit ac Génito,\nSimulque sancto Flámini,\nQui sancti Thomæ mérito\nNos celi jungat ágmini.\n\nAmen.\n\nY. Ora pro nobis beáte Thoma. ly. Ut digni efficiámur\npromissiónibus Christi.\n\nAd Magnificat Ana. Scandit\nDoctor civis cæléstium, orbis\ndecor, dux, lux fidélium,\nnorma, limes, lex morum ómnium, vas virtutum ad vitæ\nbravium. Oratio.\n\nDeus, qui Ecclésiam tuam\nD beáti Thomæ Confessóris\ntui atque Doctóris mira eruditióne claríficas, et sancta ope\nratióne fecundas : da nobis\nquaesumus, et quæ dócuit intelléctu conspícere, et que\negit imitatióne complére. Per.\n\nAD MATUTINUM. J\nInvitatorium. Adsunt Doctoóris cælici Thomæ festa solémnia : * Devotióne supplici laudes promat Ecclésia.\n\nP",
+ "chars": 1878,
+ "word_count": 298,
+ "mean_conf": 87.56,
+ "weak_pct": 9.4,
+ "weak_words": [
+  [
+   4.0,
+   "THOMAE"
+  ],
+  [
+   59.2,
+   "PR."
+  ],
+  [
+   66.5,
+   "Ana."
+  ],
+  [
+   63.3,
+   "Ecclésiz,"
+  ],
+  [
+   66.2,
+   "liae,"
+  ],
+  [
+   42.2,
+   "diítize,"
+  ],
+  [
+   48.2,
+   "pueri."
+  ],
+  [
+   27.8,
+   "vite"
+  ],
+  [
+   33.1,
+   "Augustinus"
+  ],
+  [
+   46.6,
+   "sapiéntize."
+  ],
+  [
+   40.0,
+   "[."
+  ],
+  [
+   3.6,
+   ":CCLESLE"
+  ],
+  [
+   0.0,
+   "/IEDICATORUM."
+  ],
+  [
+   51.7,
+   "DE"
+  ],
+  [
+   45.7,
+   "lüminis"
+  ],
+  [
+   36.0,
+   "fáculze,"
+  ],
+  [
+   23.8,
+   "|..."
+  ],
+  [
+   0.0,
+   "vite"
+  ],
+  [
+   22.6,
+   "munditia,"
+  ],
+  [
+   19.6,
+   "Flámini,"
+  ],
+  [
+   36.4,
+   "celi"
+  ],
+  [
+   49.8,
+   "ope"
+  ],
+  [
+   54.1,
+   "telléctu"
+  ],
+  [
+   64.6,
+   "conspícere,"
+  ],
+  [
+   62.1,
+   "que"
+  ],
+  [
+   33.3,
+   "J"
+  ],
+  [
+   43.2,
+   "Doctoó-"
+  ],
+  [
+   0.0,
+   "P"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.71
+}

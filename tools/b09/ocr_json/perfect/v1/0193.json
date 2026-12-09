@@ -1,0 +1,80 @@
+{
+ "volume": 1,
+ "pdf_page": 193,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "FERIA SEXTA AT\n\nQuóniam tu Dóminus altíssimus super omnem terram : *\nnimis exaltátus es super omnes\ndeos.\n\nQui diligitis Dóminum, odite\nmalum : * custódit Dóminus\nánimas sanctórum suórum, de\nmanu peccatóris liberábit eos.\n\nLux orta est justo, * et rectis\ncorde lætítia.\n\nLaetámini justi in Dómino : *\net confitémini memóriae sanctificatiónis ejus.\n\nAna. Cantáte Dómino, et benedícite nómini ejus.\n\nIN ADVENTU :\n. Egrediétur virga de radíce\n\nJesse. R. Et flos de radíce ejus\nascéndet.\n\nAB OCTAVA EPIPHANI/E\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nY. Beátus homo, quem tu\n\nerudíeris Dómine. Ry. Et de lege tua docueris eum.\n\nIN QUADRAGESIMA :\n\nV. Ipse liberávit me de láqueo\nvenántium. Ry. Et a verbo\náspero.\n\nFERIA SEXTA POST\nDOMINICAM IN PASSIONE :\ny. De ore leónis libera me\n\nDómine. E. Et a córnibus unicórnium humilitátem meam.\n\nVERSICULI ANTE LAUDES.\nIN ADVENTU :\n\nAnteLaudesY. Emítte Agnum\n\nDómine Dominatórem terræ.\nE; De Petra desérti ad montem fíliae Sion.\n\nAB OCTAVA EPIPHANI/E\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAnte Laudes Y. Fiat misericórdia tua Dómine super nos.\nK. Quemádmodum sperávimus in te.\n\nIN QUADRAGESIMA :\n\nAnte Laudes Y. In mánibus\nportábunt te. E. Ne forte offéndas ad lápidem pedem tuum.\n\nFERIA SEXTA POST\nDOMINICAM IN PASSIONE :\nAnte Laudes Y. [nténde ànima mea, et libera eam.\nR.. Propter inimícos meos éripe\n\nme.\n\nAD LAUDES.\n\n* Sequentes Psalmi et Canticum Dómine audivi auditum\ntuum. dicantur in Feriis sextis,\nquando de Féria agitur extra\nTempus Paschale.\n\n« Antiphonæ vero dicantur\nquando in Feriis sextis de Feria agitur ab Octava Epiphanie usque ad Feriam sextam\npost Dominicam in Passione\ninclusive, et ab Octava Trinitatis usque ad Feriam in qua incipiuntur Antiphonæ Laudum\nnotatz ante Vigiliam Nativitatis Domini exclusive.\n\nPsalmus 5o. Miserére.,pag.81.\n\nAa j. Spíritu principáli con-\n\nfírma cor meum Deus.\n\nPsalmus 142.\nDomine exáudi oratiónem\nmeam : f áuribus pércipe\nobsecratiónem meam in veritáte tua : * exáudi me in tua justítia.",
+ "chars": 2011,
+ "word_count": 344,
+ "mean_conf": 90.81,
+ "weak_pct": 4.65,
+ "weak_words": [
+  [
+   63.0,
+   "FERIA"
+  ],
+  [
+   57.7,
+   "memóriae"
+  ],
+  [
+   13.0,
+   "R."
+  ],
+  [
+   48.3,
+   "Ry."
+  ],
+  [
+   17.2,
+   "Ry."
+  ],
+  [
+   30.9,
+   "E;"
+  ],
+  [
+   63.5,
+   ")"
+  ],
+  [
+   32.1,
+   "K."
+  ],
+  [
+   20.3,
+   "E."
+  ],
+  [
+   66.9,
+   "[nténde"
+  ],
+  [
+   19.2,
+   "R.."
+  ],
+  [
+   5.4,
+   "audivi"
+  ],
+  [
+   0.0,
+   "nie"
+  ],
+  [
+   52.6,
+   "5o."
+  ],
+  [
+   58.3,
+   "Aa"
+  ],
+  [
+   28.8,
+   "f"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.88
+}

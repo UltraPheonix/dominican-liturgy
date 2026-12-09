@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 22,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "XX.\n\nFESTA\nQU/E ABSUNT\n\nFeria ijj. post Dom. Septvas.\nMonte Oliveti.\n\nFeria iij. post Dom, Sera. C\nD. N. J. C. $\n\nFeria v. post Don. A '\nSenensis V. O. P. s\n\nFeria vj. post Dom. ^ Quadrag.\nD. N. J. C.\n\nFeria vj. post Dom. ij. sire.\n\nFeria vj. post Dom. iij. Quadrag\nD. N. J. C.\n\nFeria vj. post Dom. iv.  Quadrag\nD. N. J. C.\n\nFeria vj. : e Dom. in n Passione.\n\nPascha Resurrectionis\n\nDominica ij. post Octavam Pascl\nseph Confessoris Sponsi B. M:\n\nSi tamen post\n\nAscensio Domini\n\nPentecoste. \"\n\nFestum SS. \"Trinitatis\n\nFestum SS. Corporis Christi\n\nFeria vj. post festum ferens C\ndis Jesu .\n\nDominica j. post ot Trinitatis.\nrie V. . s\n\nDedicatio Ecclesia:\n\n— *\nMOBILIA\n' A CALENDARIO.\n\nFARTE | PACINA\n\nOratio D. N. J. C. in\n\nfommemeranio: Passionis\n\nranshatio S. Catharine\n\nSS. Lances et Ciavorum\n\nSS.  Sindonis D. N. 3. C. I 625\n. SS. Quinque Vuinerum\n\n Pretiosisimi Sanguinis\nCoimpassto B.  Mariæ. JH 602\n. r $ ; 4 480\nhz. Patrocinium s. Joarie Virginis . à -. 677\nTrinitatem transferatur. 1I 307\nGhristi. Festum ss. CorH 374\nj Purissii Cordis B. MaI 388\n11*",
+ "chars": 1057,
+ "word_count": 222,
+ "mean_conf": 81.17,
+ "weak_pct": 22.52,
+ "weak_words": [
+  [
+   46.2,
+   "ijj."
+  ],
+  [
+   15.3,
+   "Septvas."
+  ],
+  [
+   46.8,
+   "Feria"
+  ],
+  [
+   64.8,
+   "Dom,"
+  ],
+  [
+   62.6,
+   "Sera."
+  ],
+  [
+   51.4,
+   "A"
+  ],
+  [
+   42.6,
+   "'"
+  ],
+  [
+   69.2,
+   "Senensis"
+  ],
+  [
+   22.2,
+   "s"
+  ],
+  [
+   44.4,
+   "^"
+  ],
+  [
+   25.0,
+   "Quadrag."
+  ],
+  [
+   6.6,
+   "sire."
+  ],
+  [
+   57.3,
+   " Quadrag"
+  ],
+  [
+   55.5,
+   ":"
+  ],
+  [
+   61.3,
+   "e"
+  ],
+  [
+   63.2,
+   "post"
+  ],
+  [
+   12.7,
+   "\"Trinitatis"
+  ],
+  [
+   9.2,
+   "ferens"
+  ],
+  [
+   43.5,
+   "Dominica"
+  ],
+  [
+   53.5,
+   "s"
+  ],
+  [
+   47.2,
+   "*"
+  ],
+  [
+   59.4,
+   "'"
+  ],
+  [
+   63.3,
+   "FARTE"
+  ],
+  [
+   64.6,
+   "^"
+  ],
+  [
+   0.0,
+   "fommemeranio:"
+  ],
+  [
+   54.7,
+   "ranshatio"
+  ],
+  [
+   22.9,
+   "Catharine"
+  ],
+  [
+   46.6,
+   "Lances"
+  ],
+  [
+   49.0,
+   "Ciavorum"
+  ],
+  [
+   50.3,
+   " Sindonis"
+  ],
+  [
+   46.5,
+   "3."
+  ],
+  [
+   60.9,
+   "625"
+  ],
+  [
+   33.9,
+   "."
+  ],
+  [
+   33.9,
+   "SS."
+  ],
+  [
+   0.0,
+   "Vuinerum"
+  ],
+  [
+   18.0,
+   " Pretiosisimi"
+  ],
+  [
+   63.4,
+   "Sanguinis"
+  ],
+  [
+   41.6,
+   "Coimpassto"
+  ],
+  [
+   54.1,
+   " Mariz."
+  ],
+  [
+   67.4,
+   "JH"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.67
+}

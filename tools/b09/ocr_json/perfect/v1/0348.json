@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 348,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "262 Il. DIE INFR OC\n\n* Feria tertia et. Feria sexta\nR. j. llumináre, illumináre\nJerusalem : quia venit lux tua,\n* Et glória Dómini super te\norta est. Y. Et ambulábunt\ngentes in lumine tuo, et reges\nin splendóre ortus tui. — Et\nglória Dómini super te orta est.\n* Feria quarta et. Sabbato\nI. j. Stella, quam viderant\nMagi in Oriénte, antecedébat\neos, donec venirent ad locum\nubi Puer erat. Vidéntes autem\neam * Gavísi sunt gáudio magno. Y. Et intrántes domum\ninvenérunt Puerum cum María\nmatre ejus, et procidéntes\nadoravérunt eum. — Gavísi\nsunt gáudio magno.\n\nLectio ij\n\nI autem malum féceris, ti-\n\nme : non enim sine causa\ngládium portat. Dei enim miníster est : vindex in iram ei,\nqui malum agit. Ideo necessitáte subditi estóte non solum\npropter iram, sed étiam propter\nconsciéntiam. Ideo enim et\ntributa præstátis : minístri\nenim Dei sunt, in hoc ipsum\nserviéntes. Réddite ergo ómnibus débita : cui tributum,\ntributum : cui vectígal, vectigal : cui timórem, timórem :\ncui honórem, honórem.\n\n* Feria secunda et Feria\nquinta N. ij. In columbæ spécie Spiritus sanctus visus est,\npatérna vox audita est : * Hic\nest Fílius meus diléctus, in quo\nmihi bene complácui. Y. Caeli\napérti sunt super eum, et vox\nPatris intónuit. — Hic est Filius meus diléctus.\n\n«e Feria tertia et Feria sexta !\n\nKR. ij. Omnes de Saba vénient ,\naurum et thus deferéntes, * Et\nl'AVAM EPIPHANIæ,\n\nlaudem Dómino annuntiántes.\nW. Reges Tharsis et insulæ mi.\nnera ófferent : reges Arabum\net Saba dona adducent. Et\nlaudem Dómino annuntiántes\n.T Feria quarta et Sabbato\nHW. ij Vidéntes stellam Magi\navisi sunt gáudio magno :«\nintrántes domum | invenérunt\nPuerum cum María matre eju\net procidéntes adoravérunt\neum : * Et apértis thesáuris\nsuis obtulérunt ei munera, av.\nrum, thus et myrrham. X, Stel.\nla, quam víderant Magi in\nOriénte, antecedébat *0S, usque\ndum véniens staret supra ubi\nerat Puer. -— Et apértis thesáuris suis.\nSermo sancti Augustíni\nEpíscopi.\n(Serm. 2. de Epiph.)\nLectio iij.\nAL Partum Virginis adorándum Magi ab Oriénte venérunt. Magnum  sacraméntum! In præsépio jacébat, et\nMagos ab Oriénte ducébat :\nabscondebátur in stábulo, et\nagnoscebátur in ccelo : ut\nágnitus in cælo, manifestarétur in stábulo : ut qui in apérto cælo signis sidéreis monstrabátur magnus, in angusto\ndiversório quzesítus invenirétur inválidus, infantilibus in\nmembris natus, infantilibusque\npannis involutus, adorarétur a\nMagis, timerétur a malis. .\n* Feria secunda et Feria\nquinta Rr. iij. Reges Tharsis et\ninsulae munera ófferent : * Reges Arabum et Saba dona Dómino Deo adducent. Y. Omnes\nde Saba vénient aurum et thus\ndeferéntes. — Reges Arabum\net Saba. Glória. Reges Arabum\net Saba.",
+ "chars": 2645,
+ "word_count": 464,
+ "mean_conf": 89.85,
+ "weak_pct": 6.47,
+ "weak_words": [
+  [
+   63.4,
+   "Il."
+  ],
+  [
+   36.8,
+   "INFR"
+  ],
+  [
+   0.0,
+   "OC"
+  ],
+  [
+   37.5,
+   "llumináre,"
+  ],
+  [
+   8.1,
+   "I."
+  ],
+  [
+   17.4,
+   "venirent"
+  ],
+  [
+   8.2,
+   "iram,"
+  ],
+  [
+   8.2,
+   "sed"
+  ],
+  [
+   48.6,
+   "minístri"
+  ],
+  [
+   59.0,
+   "*"
+  ],
+  [
+   61.6,
+   "Feria"
+  ],
+  [
+   18.1,
+   "N."
+  ],
+  [
+   5.3,
+   "«e"
+  ],
+  [
+   39.3,
+   "KR."
+  ],
+  [
+   68.1,
+   "l'AVAM"
+  ],
+  [
+   24.7,
+   "EPIPHANIZE,"
+  ],
+  [
+   62.1,
+   "annuntiántes."
+  ],
+  [
+   58.3,
+   "mi."
+  ],
+  [
+   63.0,
+   "Arabum"
+  ],
+  [
+   59.5,
+   "addücent."
+  ],
+  [
+   31.4,
+   "HW."
+  ],
+  [
+   0.0,
+   ":«"
+  ],
+  [
+   38.1,
+   "Stel."
+  ],
+  [
+   42.6,
+   "€0S,"
+  ],
+  [
+   63.5,
+   "|"
+  ],
+  [
+   63.5,
+   "erat"
+  ],
+  [
+   39.6,
+   "-—"
+  ],
+  [
+   65.4,
+   "infantilibüsque"
+  ],
+  [
+   32.7,
+   "*"
+  ],
+  [
+   44.5,
+   "insulae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

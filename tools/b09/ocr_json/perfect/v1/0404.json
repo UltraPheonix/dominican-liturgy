@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 404,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "* 318 INFRA HEBD. DOM. ill\n\nLectio ij.\nIROR quod sic tam cito\nM transferimini ab eo, qui\nvos vocávit in grátiam Christi\nin áliud Evangélium : quod\nnon est áliud, nisi sunt áliqui,\nqui vos conturbant, et volunt\nconvértere Evangélium Christi. Sed licet nos, aut Angelus\nde ccelo evangelízet vobis prætérquam quod evangelizávimus vobis, anáthema sit. Sicut\npraediximus, et nunc íterum\ndico : Si quis vobis evangelizáverit præter id, quod acce-\n\npístis, anáthema sit.\n\nLectio iij.\nODpo enim homínibus suádeo, an Deo? An quæro\nhomínibus placére? Si adhuc\nhomínibus placérem, Christi\nservus non essem. Notum enim\nvobis fácio, fratres, Evangélium, quod evangelizátum est\na me, quia non est secundum\nhóminem : neque enim cgo ab\nhómine accépi illud, neque\n\ndídici, sed per revelatiónem\nJesu Christi.\n\nFERIA TERTIA.\nDe Epístola ad Gálatas.\nLectio j. Cap. 35.\nINSENSATI Gálatæ, quis\nVos fascinávit non obedire\nveritáti, ante quorum óculos\nJesus Christus præscríptus est,\nIn vobis crucifixus? Hoc solum a vobis volo díscere |: Ex\nopéribus legis Spíritum accePistis, an ex auditu fídei? Sic |.\nstulti estis, ut cum spíritu cce. |:\npéritis, nunc carne consummé- | ,\nmini? Tanta passi estis sine\nCausa? si tamen sine causa.\nI. POST OCT. EPIPHANLE,\n\nLectio ij.\nUi ergo tribuit vobis Spi.\nTum, et operátur virt.\ntes 1n vobis : ex opéribus le is,\nan ex auditu fidei? Sicut Scri.\nptum est : Abraham crédigi\nDeo, et reputátum est illi ad\nJustítiam. Cognóscite ergo quia\n[qui ex fide sunt, ii sunt fili\nAbrahæ.  Próvidens autem\nScriptura quia ex fide justíf.\ncat gentes Deus, prænuntiávit\nAbraha : quia benedicéntur\n\nin te omnes gentes.\n\nLectio iij.\n[95 qui ex fide sunt, be\nnedicéntur cum fidéli Abraham. Quicumque enim ex opé.\nribus legis sunt, sub maledicto\nsunt. Scriptum est enim : Maledíctus omnis, qui non per.\nmánserit in ómnibus, que\nscripta sunt in libro legis ut\nfáciat ea. Quóniam autem in\nlege nemo justificátur apud\nDeum, maniféstum est : quia\njustus ex fide vivit. Lex autem\nnon est ex fide, sed, Qui fécerit\n\nea, vivet in illis.\n\nFERIA QUARTA.\nDe Epístola ad Galatas.\nLectio j. Cap. 3.\nBRAHJE dictae sunt promissiónes, et sémini ejus. Non\ndicit : Et semínibus, quasi in\nmultis : sed quasi in uno : Et\nsémini tuo, qui est Christus.\nHoc autem dico, testaméntum\nconfirmátum a Deo :que post\nquadringéntos et triginta an\nnos facta est lex, non irritum\nfacit ad evacuándam promis\nsiónem. Nam si ex lege heré\nditas, jam non ex promissióne.\nAbrahæ autem per repromis:\nsiónem donávit Deus.",
+ "chars": 2475,
+ "word_count": 428,
+ "mean_conf": 89.59,
+ "weak_pct": 7.48,
+ "weak_words": [
+  [
+   20.0,
+   "ccelo"
+  ],
+  [
+   42.1,
+   "térquam"
+  ],
+  [
+   59.0,
+   "evangelizávi-"
+  ],
+  [
+   62.0,
+   "praediximus,"
+  ],
+  [
+   48.0,
+   "ODpo"
+  ],
+  [
+   66.7,
+   "cgo"
+  ],
+  [
+   20.8,
+   "preescríptus"
+  ],
+  [
+   56.1,
+   "|:"
+  ],
+  [
+   57.3,
+   "Ex"
+  ],
+  [
+   0.0,
+   "auditu"
+  ],
+  [
+   57.7,
+   "cce."
+  ],
+  [
+   42.4,
+   "EPIPHANLE,"
+  ],
+  [
+   51.1,
+   "Ui"
+  ],
+  [
+   49.9,
+   "Spi."
+  ],
+  [
+   13.7,
+   "Tum,"
+  ],
+  [
+   62.6,
+   "virt."
+  ],
+  [
+   37.0,
+   "le"
+  ],
+  [
+   34.3,
+   "fidei?"
+  ],
+  [
+   68.6,
+   "Justítiam."
+  ],
+  [
+   61.5,
+   "ergo"
+  ],
+  [
+   61.5,
+   "quia"
+  ],
+  [
+   0.0,
+   "[qui"
+  ],
+  [
+   46.5,
+   "|Abrahze."
+  ],
+  [
+   43.2,
+   "justíf."
+  ],
+  [
+   67.5,
+   "be"
+  ],
+  [
+   68.3,
+   "Galatas."
+  ],
+  [
+   49.5,
+   "triginta"
+  ],
+  [
+   41.8,
+   "an"
+  ],
+  [
+   28.2,
+   "irritum"
+  ],
+  [
+   33.6,
+   "promis"
+  ],
+  [
+   60.2,
+   "promissióne."
+  ],
+  [
+   69.5,
+   "repromis:"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

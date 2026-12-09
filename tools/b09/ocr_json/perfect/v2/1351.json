@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 1351,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "\nORATIONES FACIEND/E IN VISI\n\nDum Sacerdos dicit Sequéntia sancti. etc., signum Crucis\nfaciat super se in fronte, super\nos et super pectus, et similiter\nsuper infirmum, si vir fuerit :\nsi vero femina fuerit, dum Sacerdos se signat, per semetipsam in locis przedictis se signet. Hoc idem in sequentibus\nEvangeliis observetur. Cap.8.\n\nN illo témpore : Cum introisIs Jesus Caphárnaum, accéssit ad eum Centurio, rogans\neum, et dicens : Dómine, puer\nmeus jacet in domo paralyticus,et male torquétur. Et ait illi\nJesus : Ego véniam, et curábo\neum. Et respóndens Centurio,\nait : Dómine, non sum dignus,\nut intres sub tectum meum :\nsed tantum dic verbo, et sanábitur puer meus. Nam et ego\nhomo sum sub potestáte constitutus, habens sub me milites,\net dico huic Vade, et vadit :\net álii Veni, et venit; et servo\nmeo Fac hoc, et facit. Audiens\nautem Jesus mirátus est, et\nsequéntibus se dixit : Amen\ndico vobis, non invéni tantam\nfidem in Israel. Dico autem\nvobis, quod multi ab Oriénte,\nét Occidénte vénient, et recumbent cum Abraham, et\n\nIsaac, et Jacob in regno cælórum : filii autem regni ejiciéntur in ténebras exterióres : ibi\nerit fletus, et stridor déntium.\nEt dixit Jesus Centurióni\nVade, et sicut credidísti, fiat\ntibi, Et sanatus est puer in illa\nhora.\n\nDóminus vobíscum. R.Et cum\nspiritu tuo.\n\nOrémus.\n\nIRTUTUM cæléstium Deus,\nqui ab humánis corpóribus\nITATIONE INFIRMORUA. 237*\n\nomnem languórem et omnem\ninfirmitátem præcépti tui potestáte depéllis : adésto propitius huic fámulo tuo (vel fámulae tuæ), ut fugátis infirmititibus, et víribus recéptis,\nnomen sanctum tuum, instauráta prótinus sanitáte, benedicat. Per Dóminum. Ey. Amen.\n\nPsalmus r9.\n\nXAUDIAT te Dóminus in die\ntribulatiónis : * prótegat\nte nomen Dei Jacob.\n\nMittat tibi auxilium de sancto : * et de Sion tueátur te.\n\nMemor sit omnis sacrificii\ntui : * et holocáustum tuum\npingue fiat.\n\nTribuat tibi secundum cor\ntuum : * et omne consilium\ntuum confirmet.\n\nLaetábimur in salutári tuo : *\net in nómine Dei nostri magnificabimur.\n\nImpleat Dóminus omnes petitiónes tuas : * nunc cognóvt\nquóniam salvum fecit Dóminus\nChristum suum.\n\nExáudiet illum decaelo sancto\n(suo : * in potentátibus salus\ndéxterae ejus.\n\nHi in curribus, et bi in equis :*\nnos autem in nómine Dómini\nDei nostri invocábimus.\n\nIpsi obligáti sunt, et cecidérunt : * nos autem surréximus,\net erécti sumus.\n\nDómine salvum fac reget : *\net exáudi nos in die, qua invocavérimus te.\n\nAna. Média vita in morte sumus : quem quaerimus adjutórem, nisi te Dómine, qui pro\n\neccátis nostris juste irásceris? * Sancte Deus, sancte fortis, sancte et miséricors Salvátor, anárze morti ne tradas nos.",
+ "chars": 2615,
+ "word_count": 464,
+ "mean_conf": 89.92,
+ "weak_pct": 6.9,
+ "weak_words": [
+  [
+   0.4,
+   "-———"
+  ],
+  [
+   37.1,
+   "FACIEND/E"
+  ],
+  [
+   55.3,
+   "VISI"
+  ],
+  [
+   9.5,
+   "Is"
+  ],
+  [
+   31.9,
+   "con-"
+  ],
+  [
+   68.3,
+   "álii"
+  ],
+  [
+   60.9,
+   "hoc,"
+  ],
+  [
+   60.9,
+   "et"
+  ],
+  [
+   52.7,
+   "ét"
+  ],
+  [
+   42.3,
+   "Occidénte"
+  ],
+  [
+   66.0,
+   "Abraham,"
+  ],
+  [
+   11.8,
+   "sanatus"
+  ],
+  [
+   42.3,
+   "R.Et"
+  ],
+  [
+   56.2,
+   "Orémus."
+  ],
+  [
+   23.2,
+   "INFIRMORUA."
+  ],
+  [
+   45.7,
+   "przecépti"
+  ],
+  [
+   35.6,
+   "titibus,"
+  ],
+  [
+   65.5,
+   "Ey."
+  ],
+  [
+   51.3,
+   "r9."
+  ],
+  [
+   25.8,
+   "auxilium"
+  ],
+  [
+   69.1,
+   "salutári"
+  ],
+  [
+   66.6,
+   ":"
+  ],
+  [
+   66.6,
+   "*"
+  ],
+  [
+   45.8,
+   "cognóvt"
+  ],
+  [
+   61.8,
+   "Exáudiet"
+  ],
+  [
+   19.2,
+   "(suo"
+  ],
+  [
+   50.6,
+   "reget"
+  ],
+  [
+   68.9,
+   ":"
+  ],
+  [
+   68.9,
+   "*"
+  ],
+  [
+   25.1,
+   "Ana."
+  ],
+  [
+   51.7,
+   "su-"
+  ],
+  [
+   51.6,
+   "anárze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

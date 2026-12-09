@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1289,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "f DIE VIII. JUNII. S.\n\n—\n\nDIE VIII. JUNII.\nS. ANGELæ MERICLE\nVIRGINIS.\nDUPLEX. Oratio.\n\nDeus, qui novum per beàtam Angelam sacrárum\nvirginum collégium in Ecclésia tua floréscere voluisti : da\nnobis ejus intercessióne angélicis móribus vivere; ut terrénis ómnibus abdicátis, gáudiis\npérfrui mereámur actérnis. Per.\nIn j. Vesperis et Laudibus\nMemoria S. Medardi Episcopi\net Confessoris. Oratio.\nXAUDI, quæsumus Dómine,\npreces nostras,quas in beáti\nMedárdi Confessóris tui atque\nPontíficis solemnitáte deférimus : ut qui tibi digne méruit\nfamulári, ejus intercedéntibus\nméritis, ab ómnibus nos absólvas peccátis. Per.\n\nIN NOCTURNO.\nLectio ij.\n\nNGELA Merícia Decentiáni\nVeronénsis dicecésis óppido ad lacum Benácum in\nditióne Véneta, piis orta paréntibus, a prima ætáte virginitátis lilium, quod perpétuo\nserváre statuerat, sédulasepsit.\nAb omni mulíebri ornátu abhórrens, egrégiam vultus formam pulchrámque casáriem\nstudióse foedávit, ut cælésti\ndumtáxat animárum Sponso\nplacéret. In ipso autem adolescéntiæ flore paréntibus orbáta, austerióris vitæ desidério\nin desértum locum aufugere\ntentávit; sed ab avunculo prohibita, novit praestáre domi\nquod in solitudine non lícuit.\nCilício ac flagéllis frequénter\n453. camem nonnísi infírma\n\n— ——\n\nvaletudine, vinum in Nativitátis et Resurrectiónis Domínicae tantum celebritáte, complures vero dies nihil omníno\ndegustávit. Oratióni dédita,\nbrevissimum humi carpébat\nsomnum. Daemonem vero, sub\nlucéntis ángeli forma sibi illudere conántem, agnóvit prótinus et conjécit in fugam.\nTandem patérnis bonis abdicátis et hábitum ac régulam\nTértii Ordinis sancti Francísci\nampléxa, evangélicam paupertátem virginitátis laudi conjunxit. Nullum  pietátis offícium erga próximos omíttens,\npaupéribus quidquid sibi ex\nmendicáto victu superésset\nlargiebátur. Libénter ministrábat ægrótis, pluraque cum magna sanctitátis fama peragrávit loca, ut vel solátio esset\nafflictis, vel reis véniam impetráret, vel infénsos ínvicem\nreconciliáret ánimos, vel e vitiórum ceno sceléstos revocáret. Angelórum pane, quem\nunice esuriébat, frequentíssime\nrefécta, tanta caritátis vi ferebátur in Deum, ut saepius\nextra sensus raperétur.\nLectio iij.\nACRA Palestínze loca summa\ncum religióne obívit : quo\nin itínere, et visum, quem ad\nCydónias appulsa oras amiserat, eódem regréssa recuperavit, et barbarórum captivitatem ac naufrágium imminens\ndivinitus evásit. Romam dénique firmam Ecclésie Petram\nveneratura, et amplíssimze Jubilaei Vénize percupida, sedénte Cleménte Séptimo accéssit.\nQuam Summus Póntifex allocutus, ejusdem sanctimóniam\n\n—",
+ "chars": 2554,
+ "word_count": 384,
+ "mean_conf": 88.68,
+ "weak_pct": 8.07,
+ "weak_words": [
+  [
+   46.8,
+   "f"
+  ],
+  [
+   59.6,
+   "ANGELZE"
+  ],
+  [
+   42.1,
+   "MERICLE"
+  ],
+  [
+   66.5,
+   "beà-"
+  ],
+  [
+   49.2,
+   "virginum"
+  ],
+  [
+   39.6,
+   "actérnis."
+  ],
+  [
+   41.5,
+   "quzesumus"
+  ],
+  [
+   29.6,
+   "zetáte"
+  ],
+  [
+   54.8,
+   "ceelésti"
+  ],
+  [
+   7.1,
+   "hibita,"
+  ],
+  [
+   52.0,
+   "Cilício"
+  ],
+  [
+   40.3,
+   "453."
+  ],
+  [
+   2.5,
+   "camem"
+  ],
+  [
+   55.5,
+   "—"
+  ],
+  [
+   54.4,
+   "——"
+  ],
+  [
+   42.4,
+   "cae"
+  ],
+  [
+   43.8,
+   "brevissimum"
+  ],
+  [
+   58.9,
+   "pau-"
+  ],
+  [
+   50.1,
+   " pietátis"
+  ],
+  [
+   39.7,
+   "offí-"
+  ],
+  [
+   45.1,
+   "superésset"
+  ],
+  [
+   56.2,
+   "zegrótis,"
+  ],
+  [
+   64.1,
+   "plüraque"
+  ],
+  [
+   65.6,
+   "peragrá-"
+  ],
+  [
+   0.0,
+   "afflictis,"
+  ],
+  [
+   27.7,
+   "ceno"
+  ],
+  [
+   52.5,
+   "Palestínze"
+  ],
+  [
+   38.3,
+   "imminens"
+  ],
+  [
+   41.3,
+   "divinitus"
+  ],
+  [
+   68.4,
+   "amplíssimze"
+  ],
+  [
+   0.0,
+   "allo-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.48
+}

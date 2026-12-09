@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 220,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "154 FERIA QUARTA\n\nQuia non relínquet Dóminus\nvirgam peccatórum super sortem justórum :* ut non extén-\ndant justi ad iniquitátem manus suas.\n\nBénefac Dómine bonis, * et\nrectis corde.\n\nDeclinántes autem in obligatiónes adducet Dóminus cum\noperántibus iniquitátem : *\npax super Israel.\n\nAna. Bénefac Dómine bonis,\net rectis corde.\n\nPsalmus 125.\n\n: converténdo Dóminus ca- ,\nptivitátem Sion : * facti sumus sicut consoláti :\n\nTunc replétum est gáudio os|\nnostrum : * et lingua nostra\nexsultatióne.\n\nTunc dicent inter gentes : *\nMagnificávit Dóminus fácere\ncum eis.\n\nMagnificávit Dóminus fácere\nnobíscum : * facti sumus lætántes.\n\nConvérte Dómine camina\ntem nostram, * sicut torrens in\naustro.\n\nQui séminant in lácrimis, *\nin exsultatióne metent.\n\nEuntes ibant et flebant, * mitténtes sémina sua.\n\nVeniéntes autem vénient cum\nexsultatióne, * portántes manipulos suos.\n\nAna.Facti sumus sicut consoláti.\n\nAD OCTAVA EPIPHANIA: ]\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS l\nAD ADVENTUM :\n\nAd Magnificat Ana. Exsultá-\n\nvit spiritus meus in Deo salutá- '\nri meo.\n— ———\nAD VESPERAS.\n\n———— BM\nCetera pro Tempore ut in Ve.\nsperis Feriae secundæ, pag 141,\net pag. 132.\n\nFERIA QUARTA\nAD VESPERAS.\nPsalmus r26.\n\nsi Dóminus ædificáverit\ndomum, * in vanum labo.\nravérunt qui ædificant eam,\n\nNisi Dóminus custodíerit civitátem, * frustra vigilat qui\ncustódit eam.\n\nVanum est vobis ante lucem\nsurgere : * surgite postquam\nsedéritis, qui manducátis panem dolóris.\n\nCum déderit diléctis suis somnum : * ecce heréditas Dómini\nfilii : merces, fructus ventris.\n\nSicut sagittæ in manu poténtis : * ita filii excussórum.\n\nBeátus vir qui implévit desidérium suum ex ipsis : * non\nconfundétur cum loquétur inimícis suis in porta.\n\nAna. Beátus vir, qui implévit\ndesidérium suum.\n\nPsalmus 127.\n\nEATI omnes, qui timent DóBb minum, * qui ámbulant in\nviis ejus.\n\nLabóres mánuum  tuárum\nquia manducábis : * beátus es,\net bene tibi erit. à\n. Uxor tua sicut vitis abundans, * in latéribus domus tuz.\n\nFílii tui sicut novéllae olivárum, * in circuitu mensae tuc.\nEcce sic benedicétur homo, *\nqui timet Dóminum. .\n\nBenedicat tibi Dóminus *x\nSion :*et vídeas bona Jerusalem ómnibus diébus vitæ tuc.\n\nEt vídeas fílios filiórum tuó-\n\nrum, * pacem super Isracl.\ne —",
+ "chars": 2220,
+ "word_count": 384,
+ "mean_conf": 87.83,
+ "weak_pct": 9.64,
+ "weak_words": [
+  [
+   52.2,
+   ":"
+  ],
+  [
+   60.6,
+   "gáudio"
+  ],
+  [
+   18.6,
+   "camina"
+  ],
+  [
+   66.8,
+   "Eüntes"
+  ],
+  [
+   69.2,
+   "AD"
+  ],
+  [
+   53.5,
+   "EPIPHANIA:"
+  ],
+  [
+   31.9,
+   "]"
+  ],
+  [
+   35.2,
+   "Magnificat"
+  ],
+  [
+   43.5,
+   "Ana."
+  ],
+  [
+   18.6,
+   "spiritus"
+  ],
+  [
+   68.1,
+   "—"
+  ],
+  [
+   33.2,
+   "———"
+  ],
+  [
+   68.2,
+   "————"
+  ],
+  [
+   49.7,
+   "BM"
+  ],
+  [
+   65.9,
+   "Feriae"
+  ],
+  [
+   52.1,
+   "pag"
+  ],
+  [
+   52.1,
+   "141,"
+  ],
+  [
+   59.8,
+   "pag."
+  ],
+  [
+   59.8,
+   "132."
+  ],
+  [
+   68.7,
+   ":edificáverit"
+  ],
+  [
+   68.0,
+   "zedificant"
+  ],
+  [
+   47.1,
+   "*"
+  ],
+  [
+   47.1,
+   "ecce"
+  ],
+  [
+   52.7,
+   "sagittze"
+  ],
+  [
+   39.2,
+   "omnes,"
+  ],
+  [
+   67.5,
+   "Bb"
+  ],
+  [
+   55.9,
+   "beátus"
+  ],
+  [
+   35.4,
+   "à"
+  ],
+  [
+   40.7,
+   "."
+  ],
+  [
+   0.0,
+   "mensae"
+  ],
+  [
+   0.0,
+   "tuc."
+  ],
+  [
+   61.0,
+   "qui"
+  ],
+  [
+   40.7,
+   "Sion"
+  ],
+  [
+   23.9,
+   "tuc."
+  ],
+  [
+   64.5,
+   "fílios"
+  ],
+  [
+   1.8,
+   "e"
+  ],
+  [
+   1.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.07
+}

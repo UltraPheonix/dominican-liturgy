@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 1202,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "SS* COMAUNE UNIUS\n\nIN I, NOCTURNO.\nPsalmus 8.\nDomine Dóminus noster, *\nquam admirábile est nomen tuum in univérsa terra!\n\nQuóniam eleváta est magnuificéntia tua, * super cælos.\n\nEx ore infántium et lacténtium perfecísti laudem propter\ninimícos tuos, * ut déstruas\ninimicum et ultórem.\n\nQuóniam vidébo cælos tuos,\nópera digitórum tuórum : *\nlunam et stellas, quæ tu fundásti..\n\nQuid est homo, quod memor\nes ejus? * aut filius hóminis,\nquóniam visitas eum ?\nMinuísti cum paulo minus ab\nAngelis, 9$ glória et honóre\ncoronásti eum : * et constituisti eum super ópera mánuum tuárum.\n\nOmnia subjecísti sub pédibus\nejus, * oves et boves univérsas : insuper et pécora campi.\nVólucres caeli, et pisces maris, * qui perámbulant sémitas\nmaris.\n\nDómine Dóminus noster, *\nquam admirabile est nomen\ntuum in univérsa terra!\n\nAna. Ante tarum hujus Vírginis frequentáte nobis dulcia\ncántica drámatis.\n\nPsalmus 1:8.\n\nC^\" enárrant glóriam Dei,*\net Ópera mánuum ejus annuntiat firmaméntum.\n\nDies diéi eructat verbum, *\net nox nocti Índicat sciéntiam.\n\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum.\n\nin omnem terram exivit sonus eórum : * et in fines orbis\nterrae verba eórum.\n\n.—\n\nVIRGINIS MARTYRIS,\n\nIn sole pósuit tabernáculum\n\nsuum : * et ipse tamquam\n\nsponsus procédens de thálamo\nsuo :\n\nExsultávit ut gigas ad cur.\nréndam viam, * a summo caelo\negréssio ejus :\n\nEt occursus ejus usque ad\n\n[summum ejus : * nec est qui\nse abscóndat a calóre ejus,\n\nLex Dómini immaculáta convértens ánimas : * testimónium Déómini fidéle, sapiéntiam præstans párvulis,\n\nJustitiae Dómini rectae, Letificántes corda : * praecéptum\nDómini lucidum, illuminans\nóculos,\n\nTimor Dómini sanctus, pérmanens in sæculum sæculi : *\njudicia Dómini vera, justificáta\nin semetipsa.\n\nDesiderabilia super aurum\net làpidem  pretiósum multum : * et dulcióra super mel\net favum.\n\nEtenim servus tuus custódit\nea, * in custodiendis illis retributio multa.\n\nDelícta quis intélligit? * ab\noccultis meis munda me : * et\nab aliénis parce servo tuo.\n\nSi mei non fuerint dominati,\ntunc immaculátus ero : * et\nemundábor a delicto máximo.\n\nEt erunt ut compláceant elóquia oris mei : * et meditátio\ncordis mei in conspéctu tuo\nsemper.\n\nDómine adjutor meus, * et\nredémptor meus.\n\nAna.Unguéntum effusum nomen tuum : ideo adolescéntulæ dilexérunt te nimis.\n\nPsalinus 23. p\nOMINI est terra, et plenitudo ejus : * orbis terrarum,\net univérsi, qui hábitant in *o.\n\n—",
+ "chars": 2416,
+ "word_count": 418,
+ "mean_conf": 89.41,
+ "weak_pct": 6.94,
+ "weak_words": [
+  [
+   18.8,
+   "SS*"
+  ],
+  [
+   66.0,
+   "COMAUNE"
+  ],
+  [
+   11.2,
+   "UNIUS"
+  ],
+  [
+   54.8,
+   "admirábile"
+  ],
+  [
+   65.2,
+   "magnui-"
+  ],
+  [
+   65.4,
+   "dásti.."
+  ],
+  [
+   43.7,
+   "Vólucres"
+  ],
+  [
+   45.5,
+   "admirabile"
+  ],
+  [
+   68.5,
+   "Ópera"
+  ],
+  [
+   66.1,
+   "in"
+  ],
+  [
+   28.8,
+   "terrae"
+  ],
+  [
+   24.8,
+   ".—"
+  ],
+  [
+   66.3,
+   "caelo"
+  ],
+  [
+   45.5,
+   "egréssio"
+  ],
+  [
+   45.8,
+   "párvulis,"
+  ],
+  [
+   0.0,
+   "Justitiae"
+  ],
+  [
+   28.2,
+   "rectae,"
+  ],
+  [
+   63.5,
+   "Leti-"
+  ],
+  [
+   65.0,
+   "ficántes"
+  ],
+  [
+   66.8,
+   "seeculum"
+  ],
+  [
+   67.0,
+   "làpidem"
+  ],
+  [
+   52.8,
+   "tuo."
+  ],
+  [
+   5.7,
+   "delicto"
+  ],
+  [
+   5.5,
+   "semper."
+  ],
+  [
+   42.3,
+   "Afia.Unguéntum"
+  ],
+  [
+   65.8,
+   "Psalinus"
+  ],
+  [
+   42.7,
+   "p"
+  ],
+  [
+   68.0,
+   "terrarum,"
+  ],
+  [
+   64.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

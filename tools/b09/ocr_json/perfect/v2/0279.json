@@ -1,0 +1,100 @@
+{
+ "volume": 2,
+ "pdf_page": 279,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "INFRA OCTAVAM (\n\ngrátiam; et unus sit nobis dolor hac esca privari,\n\nE.iij Respéxit Elías ad caput\nsuum subcinerícium panem\nqui surgens comédit et bibit,\n* Et ambulàávit in fortitudine\ncibi illius Usque ad montem\nDei, Y. Si quis manducáverit\nex hoc pane, vivet in ætérnum.\n— Et ambulávit. Glória. Usque\nad montem Dei.\n\nFERIA TERTIA\nINFRA OCT. CORP. CHRISTI.\n\nX. Cibávit eos ex ádipe fruménti, alleluia. Ej. Et de petra,\nmelle saturávit eos, alleluia.\n\nBenedictio Deus Pater omnipotens. cum duabus reliquis de\nsecundo Nocturno.\n\nDe Actibus Apostolórum.\nLectio j. Cap. 14.\nE? quidam vir Lystris infir-\n\nmus pédibus sedébat, claudus ex utero matris suæ, qui\nnunquam  ambuláverat. Hic\naudivit Paulum  loquéntem.\nQui intuitus eum, et videns\nquia fidem habéret ut salvus\nlieret, dixit magna voce : Surge\nsuper pedes tuos rectus. Et\nexsilivit, et ambulábat. Turbæ\nautem cum vidissent quod fécerat Paulus, levavérunt vocem\nsuam, Lycaónice dicéntes : Dii\nsimiles facti homínibus, descendérunt ad nos. Et vocábant\n\nBárnabam Jovem, Paulum vero Mercurium : quóniam ipse\n*rat dux verbi,\n\nR.j. Panis, quem ego dabo,\nCaro mea est pro mundi vita.\nLitigábant ergo Judæi, dicénles : * Ouómodo potest hic\nnobis dare carnem suam ad\n\nmanducándum? Y. Locutus est.\n-\n\n[pópulus contra Dóminum\nAnima nostra náuseat super\n *ibo isto levissimo. — Quómodo potest hic.\nLectio ij.\nACERDOS quoque Jovis, qui\nerat ante civitátem, tauros,\net corónas ante jánuas áfferens,\ncum populis volébat sacrificárc.\nQuod ubi audiérunt Apóstoli,\nBárnabas et Paulus, conscíssis\ntunicissuis exsiliérunt in turbas\nclamántes, et dicéntes : Viri,\nquid hæc fácitis? et nos mortáles sumus, similes vobis hómines, annuntiántes vobis ab\nhis vanis convérti ad Deum\nvivum, qui fecit cœlum et terram, et mare et ómnia quæ in\neis sunt.\n\nE. ij. Cenántibus illis, accépit\njesus panem, et benedíxit ac\nfregit, dedítque discipulis suis,\net ait : * Accipite, et comédite :\nhoc est corpus meum. X'. Dixérunt viri tabernáculi mei : Quis\ndet de cárnibus ejus, ut saturémur? — Accipite, et comédite.\n\nEx Epistola sancti Cypriáni\nEpiscopi et Mártyris ad Czecilium.\n(Lib. 2. Epist. 3. sub init.)\nLectio iij.\nN sacerdóte Melchisedech\nsacrificii! Domínici - sacraméntum przfigurátum vidémus, secundum quod Scri ptára\ndivina testátur, et dicit : Et\n' Melchísedech rex Salem prótulit panem, et vinum. Fuit\nautem sacérdos Dei summi, et\nbenedixit Abraham. Quod autem Melchisedech typum Christi portáret, declárat in Psalmis Spíritus sanctus, ex per-\nsóna Patris ad Fílium dicens :",
+ "chars": 2505,
+ "word_count": 421,
+ "mean_conf": 91.17,
+ "weak_pct": 4.99,
+ "weak_words": [
+  [
+   68.5,
+   "E.iij"
+  ],
+  [
+   44.1,
+   "ambulàávit"
+  ],
+  [
+   42.4,
+   "fortitüdine"
+  ],
+  [
+   62.5,
+   "illius"
+  ],
+  [
+   50.6,
+   "X."
+  ],
+  [
+   63.6,
+   "allelüia."
+  ],
+  [
+   55.7,
+   "Ej."
+  ],
+  [
+   48.5,
+   "E?"
+  ],
+  [
+   58.5,
+   "nunquam"
+  ],
+  [
+   62.5,
+   " loquéntem."
+  ],
+  [
+   31.9,
+   "R.j."
+  ],
+  [
+   59.0,
+   "nobis"
+  ],
+  [
+   49.3,
+   "-"
+  ],
+  [
+   50.6,
+   "náuseat"
+  ],
+  [
+   0.0,
+   "X'."
+  ],
+  [
+   43.0,
+   "Melchisedech"
+  ],
+  [
+   47.7,
+   "sacrificii!"
+  ],
+  [
+   70.0,
+   "-"
+  ],
+  [
+   53.9,
+   "przfigurátum"
+  ],
+  [
+   9.0,
+   "Melchisedech"
+  ],
+  [
+   63.7,
+   "sóna"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 961,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "— MY\nDIE Il. FEBRUARII. IN FEST(\n\nmÍm.— -—\ntiéndi rugiéntes audiret leónes,\nait ; Fruméntum Christi sum,\ndéntibus bestiárum molar, ut\npanis mundus invéniar. Passus\nest anno undécimo Trajáni.\nReliquiæ córporis ejus, primo\nRoma Antiochiam, tandem\nAntiochía Romam translátæ,\n\n—\n\nDIE II. FE\n\nIN FESTO PU\nB. MARLE\n'TOTUM\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. O admi-\n\nrábile commércium! Creátor\ngéneris humáni, animátum\ncorpus sumens, de Virgine\nnasci dignátus est : et procédens homo sine sémine largitus est nobis suam Deitátem.\nPsalmus Laudáte pueri. cum\nceteris, pag. 145.\n\nCapitulum. Malach. 3.\n\nCCE ego mitto Angelum\n\nmeum, qui  præparábit\nviam ante fáciem meam. Et\nstatim véniet. ad templum\nsanctum suum . Dominator,\nquem vos quaeritis, et AngeIs testaménti, quem vos vulis.\n\nNH. Gaude Maria Virgo, cunctas haereses sola interemísti,\nque Gabriélis Archángeli dictis credidisti : * Dum Virgo\nDeum et hóminem genuísti,\net post partum Virgo invioláta permansísti. Y. Gabriclem\n\nin ecclésia sancti Cleméntis\ncónditæ sunt.\n\nIN III. NOCTURNO.\nHomilia in Evangelium Nisi\ngranum., ut in Communi unius\nMartyris non Pontificis, pag.\n5o*.\n\n:BRUARII.\nRIFICATIONIS\n\n. VIRGINIS.\nDUPLEX.\n\nArchángelum scimus divinitus\nte esse affátum : uterum tuum\nde Spíritu sancto crédimus\nimprzegnátum : erubéscat Judæus infélix, qui dicit Christum\nex Joseph sémine esse natum.\n— pum Virgo. Glória Patri et\nFílio et Spiritui sancto. Omissa\nresumptione, statim dicatur\nProsa sequens :\n\nNVIOLATA, intácta et casta\nes María,\nQua cs effécta fulgida cœli\nporta.\nO Mater alma Christi caríssima\nSuscipe pia laudum praecónia.\nNostra ut pura péctora sint et\ncórpora\n.| Tenunc flágitant devóta corda\net ora.\n.| Tua per precáta dulcisona\nNobis concédas véniam per\nscecula,\n.| O benígna, quæ sola invioláta\npermansisti.",
+ "chars": 1779,
+ "word_count": 292,
+ "mean_conf": 87.97,
+ "weak_pct": 9.93,
+ "weak_words": [
+  [
+   50.9,
+   "—"
+  ],
+  [
+   61.1,
+   "MY"
+  ],
+  [
+   66.0,
+   "mÍm.—"
+  ],
+  [
+   62.7,
+   "-—"
+  ],
+  [
+   33.7,
+   "Reliquize"
+  ],
+  [
+   59.3,
+   "Antiochiam,"
+  ],
+  [
+   69.3,
+   "—"
+  ],
+  [
+   23.3,
+   "MARLE"
+  ],
+  [
+   45.6,
+   "'TOTUM"
+  ],
+  [
+   32.6,
+   "géneris"
+  ],
+  [
+   32.6,
+   "humáni,"
+  ],
+  [
+   30.3,
+   "véniet."
+  ],
+  [
+   64.3,
+   "."
+  ],
+  [
+   0.0,
+   "Dominator,"
+  ],
+  [
+   39.6,
+   "Is"
+  ],
+  [
+   29.2,
+   "NH."
+  ],
+  [
+   29.2,
+   "Gaude"
+  ],
+  [
+   60.5,
+   "."
+  ],
+  [
+   13.0,
+   "divinitus"
+  ],
+  [
+   63.4,
+   "imprzegnátum"
+  ],
+  [
+   44.8,
+   "d:eus"
+  ],
+  [
+   52.2,
+   "Spiritui"
+  ],
+  [
+   33.0,
+   "cceli"
+  ],
+  [
+   61.9,
+   ".|"
+  ],
+  [
+   53.6,
+   "||Nobis"
+  ],
+  [
+   35.7,
+   "scecula,"
+  ],
+  [
+   0.0,
+   ".|"
+  ],
+  [
+   30.5,
+   "quee"
+  ],
+  [
+   50.1,
+   " permansisti."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.71
+}

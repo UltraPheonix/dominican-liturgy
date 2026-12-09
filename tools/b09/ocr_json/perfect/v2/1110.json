@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1110,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "1028 DIE Il. DECEMBRIS, B.\n\nineunte seculo tértio décimo,\n\nortum hábuit. Exácta pueritia,\ncum  prastantíssimi | ingénil\nspecimina mature praebuísset,\nadoléscens Lutétiam Parisió-\n\nrum, studiórum causa, missus,\nbrevi ex discipulo magister\nfactus, in celebérrima illa Universitáte Jus Románum et\nPontificium publice dócuit. In\n\npátriam revérsus, dum Vercélis utríque Juri tradéndo\n\nincámberet, ad altióra vocátus,\n\nbeáto Jordáno divínitus inci-\n\ntànte, Ordini Pradicatórum\n\nnomen dedit. Bonónie, ad\n\nsepulerum — sancti Domínici\n\nPatris, reguláris vitæ disciplí-\n\nnim novitius excóluit, ac pleno\n\nhausit péctore, Ejus sapiéntia\n\net virtute perspécta, Vercéllis\n\nin ipso ccenóbio, ad quod fun-\n\ndándum vénerat, Prior consti-\n\ntuitur, et inde, tamquam Ma-\n\nvístri Humbérti Vicárius in\n\nHungáriam  destinátus, ejus\n\nvices magna cum laude gessit.\n\nQuo munere perfunctus, Bono-\n\nniénsis ccenóbii Prior eléctus\n\nest, ac paulo post in Província\n\nLombardíæ Fratrum regímini\n\npraeféctus.\n\nLectio v.\n\nE Magistrum totius Ordinis\n\nassumptus, annos fere viginti, sodálibus pietátis cultu,\nmorum austeritáte et actiónis\nprudéntia in exémplum eluxit.\nFratrum comnóbia, per Európam longe latéque dissemináta, suo inníxus báculo pedes lustrávit. Annuis comitiis,\nquæ Capítula generália vocant, assíduus, ipse móderans,\nubique sanctíssimis légibus re-\n&gulárem disciplínam fórtiter\nasséruit. Apud príncipes et sa-\n. JOANNIS A VERCELLIS,\n\ncrórum antistites magni sem.\nper hábitus, Románis Ponti.\nficibus in perárduis Christiáànze\nreipublicæ negótiis adjuménto\nfuit. Commissárius enim ad\nreconciliándas Itáliae urbes, et\nhzeréticee pravitátis Inquisitor\napud Vénetos ab Innocéntio\nQuarto deléctus est, Aposto.\nlicus Procurátor sacrae expe.\nditiónis Cruce — signatórum\ncontra infidéles ab Urbáno\nQuarto constitátus, Nuntius\npacis apud respublicas Vene.\ntiárum, Génuæ, Pisárum, Floréntiae et Bonónice a beáto\nGregório Décimo destinátus,\nac tandem Legátus ad reges\nFráncice et Castéllæ a Joánne\nVigésimo et Nicoláo Tértio\nmissus, ut dissidéntium áànimos ad pacem compóneret.\nCleménti Quarto a consiliis\nadscitus, ei moriénti ceu fidissimus solátor ástitit.\n\nLectio vj.\n\nANCTI Dominici fílius vere\n\namantissimus, marmóream\narcam, sculptis imaginibus insignem, Bonóniæ exstruéndam\ncurávit, in qua, ipso praesénte,\nbeáti Patris legíferi reliquiae\nsolémni pompa repósitæ usque\nin hodiérnam diem religiose\nasservántur. Hierosolymitánus\nPatriárcha renuntiátus, dignitátem invicta humilitátis constántia recusávit. Ab ipso suprémo Magistério Prædicatórum ut absolverétur semel et\niterum pétiit : sed univérso\nOrdine reclamánte, Románi\nPontificis jussu Praedicatórum\nfamíliæ gubernácula ad ultimum vitæ diem retínuit, Ex\nprescripto sui Instituti esum\nCárnium sibi perpétuo inter-",
+ "chars": 2745,
+ "word_count": 378,
+ "mean_conf": 85.49,
+ "weak_pct": 12.7,
+ "weak_words": [
+  [
+   22.6,
+   "seculo"
+  ],
+  [
+   65.0,
+   " prastantíssimi"
+  ],
+  [
+   31.1,
+   "ingénil"
+  ],
+  [
+   20.4,
+   "praebuísset,"
+  ],
+  [
+   50.7,
+   "discipulo"
+  ],
+  [
+   41.4,
+   "magister"
+  ],
+  [
+   62.3,
+   "Pontificium"
+  ],
+  [
+   54.7,
+   "tànte,"
+  ],
+  [
+   22.4,
+   "Bonónie,"
+  ],
+  [
+   53.7,
+   "sepülerum"
+  ],
+  [
+   48.6,
+   "—"
+  ],
+  [
+   67.9,
+   "sancti"
+  ],
+  [
+   49.5,
+   "disciplí-"
+  ],
+  [
+   46.4,
+   "vístri"
+  ],
+  [
+   66.7,
+   "münere"
+  ],
+  [
+   44.7,
+   "ccenóbii"
+  ],
+  [
+   49.9,
+   "E"
+  ],
+  [
+   49.5,
+   "ginti,"
+  ],
+  [
+   32.2,
+   "elüxit."
+  ],
+  [
+   52.0,
+   "comnóbia,"
+  ],
+  [
+   26.7,
+   "comitiis,"
+  ],
+  [
+   19.5,
+   "&gulárem"
+  ],
+  [
+   51.6,
+   "|."
+  ],
+  [
+   53.4,
+   "A"
+  ],
+  [
+   0.0,
+   "Ponti."
+  ],
+  [
+   31.7,
+   "Christiáànze"
+  ],
+  [
+   14.2,
+   "Aposto."
+  ],
+  [
+   42.2,
+   "expe."
+  ],
+  [
+   60.3,
+   "—"
+  ],
+  [
+   60.4,
+   "constitátus,"
+  ],
+  [
+   68.0,
+   "Nüntius"
+  ],
+  [
+   65.9,
+   "Vene."
+  ],
+  [
+   0.0,
+   "Bonónice"
+  ],
+  [
+   35.9,
+   "Fráncice"
+  ],
+  [
+   68.3,
+   "Castéllze"
+  ],
+  [
+   66.9,
+   "a"
+  ],
+  [
+   65.7,
+   "Nicoláo"
+  ],
+  [
+   39.8,
+   "áàni-"
+  ],
+  [
+   50.9,
+   "imaginibus"
+  ],
+  [
+   44.1,
+   "Bonóniz"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.84
+}

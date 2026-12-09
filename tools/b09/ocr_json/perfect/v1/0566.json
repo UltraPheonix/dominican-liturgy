@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 566,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "\nIN DIE SAN(\n\nSEU DOMINICA RESL\nTOTUM\n\nAD MATUTINUM.\n\nPater noster. et Credo in\nDeum.\n\nY. Dómine lábia mea apéries. Ej, EL os meum annuntiábit laudem tuam.\n\nY.Deus in adjutórium meum\ninténde. EH. Dómine ad adjuvándum me festina. Glória Patri... Sicut erat... Alleluia.\n\nInvitatorium. Alleliia, allelàia, * Alleluia.\n\n\"*. Hac die, et per totam Hebdomadam usque ad Vesperas\nsequentis Sabbati exclusive,\nad Horas tam diei quam noctis, nullus dicatur Hymnus.\n\nIN NOCTURNO,\nPsalmus r.\nBue vir, qui non ábiit in\nI consilio impiórum, * et in\nvia peccatórum nonstetit,*et in\ncáthedra pestiléntiæ non sedit:\nSed in lege Dómini voluntas\nejus, * et in lege ejus meditá-\n\nbitur die ac nocte.\n\nEterittamquam lignum,quod\nplantátum est secus decursus\naquárum,*quod fructum suum\ndabit in témpore suo :\n\nEt fólium ejus non défluet : *\net ómnia quæcumque fáciet,\nprosperabuntur.\n\nNon sic impii, non sic : * sed\ntamquam pulvis, quem prójicit\nventus a fácie terræ.\n\n.ldeo non resurgent impii in\nJudício : * neque peccatóres in\nconcilio justórum.\nI0 PASCH/E\n\nJRRECTIONIS DOMINI\nDUPLEX\n\nQuóniam novit Dóminus viam\njustórum : * et iter impiórum\nperibit.\n\nAna. Ego sum, qui sum, et\nconsilium meum non est cum\nimpiis : sed in lege Dómini\nvoluntas mea est, alleluia,\n\nPsalmus 2.\n\nQuare fremuérunt gentes,*\nQa populi meditàti sunt\ninánia?\n\nAstitérunt reges temm, t\net principes convenérunt in\nunum, * advérsus Dóminum,\net advérsus Christum ejus.\nDirumpámus  víncula £órum : * et projiciámus a nobis\njugum ipsórum. ;\n\nQui hábitat in cælis irridébit\neos : * et Dóminus subsannabit eos. !-\n\nTunc loquétur ad eos in ira\nsua, * et in furóre suo conturbábit eos,\n\nEgo autem constitutus sum\nrex ab eo super Sion montem\nsanctum ejus, * prædicans\npræcéptum ejus. \"\n\nDóminus dixit ad me :* Filius\nmeus es tu, ego hódie génui te\n\nPóstula a me, et dabo tibi\ngentes hereditátem tuam, * &\npossessiónem tuam  térnunos\nterrae. \"\n\nReges eos in virga férrea,\net tamquam vas figuli con\nfrínges eos. EM\"\n\nEt nunc reges intelligite :\n\nerudímini qui judicátis terram\nNd",
+ "chars": 2020,
+ "word_count": 350,
+ "mean_conf": 87.98,
+ "weak_pct": 9.43,
+ "weak_words": [
+  [
+   47.3,
+   "Alleliia,"
+  ],
+  [
+   28.6,
+   "làia,"
+  ],
+  [
+   9.6,
+   "\"*."
+  ],
+  [
+   53.6,
+   "Bue"
+  ],
+  [
+   53.9,
+   "ábiit"
+  ],
+  [
+   34.6,
+   "nonstetit,*et"
+  ],
+  [
+   34.6,
+   "in"
+  ],
+  [
+   45.5,
+   "fólium"
+  ],
+  [
+   0.0,
+   "quzecümque"
+  ],
+  [
+   60.1,
+   ".ldeo"
+  ],
+  [
+   0.8,
+   "I0"
+  ],
+  [
+   41.3,
+   "PASCH/E"
+  ],
+  [
+   61.3,
+   "DOMINI"
+  ],
+  [
+   17.1,
+   "consilium"
+  ],
+  [
+   52.4,
+   "impiis"
+  ],
+  [
+   17.7,
+   "Dómini"
+  ],
+  [
+   25.5,
+   "alleluia,"
+  ],
+  [
+   37.2,
+   "2."
+  ],
+  [
+   23.3,
+   "populi"
+  ],
+  [
+   46.9,
+   "principes"
+  ],
+  [
+   16.0,
+   "£ó-"
+  ],
+  [
+   56.6,
+   ";"
+  ],
+  [
+   63.3,
+   "czelis"
+  ],
+  [
+   69.4,
+   "irridébit"
+  ],
+  [
+   32.0,
+   "!-"
+  ],
+  [
+   69.5,
+   "ejus,"
+  ],
+  [
+   67.1,
+   ":*"
+  ],
+  [
+   41.4,
+   "te"
+  ],
+  [
+   2.1,
+   "terrae."
+  ],
+  [
+   42.3,
+   "\""
+  ],
+  [
+   65.4,
+   "con"
+  ],
+  [
+   43.8,
+   "EM\""
+  ],
+  [
+   41.3,
+   "Nd"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.85
+}

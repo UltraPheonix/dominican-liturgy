@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 82,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "Ixxvj. PSALMORUM INDI\n\nFSALM. PAG.\n\num. Eripe me, Domine . j 140\n44. Eructavit cor meum. . 65\n14. Exaltabo te Deus meus . 142\n29. Exaltabo te Domine . . 49\n\n19. Exaudiat te Dominus — . 14\n60. Exaudi Deus deprecatio-\n\nnem . . i UH\n04. Exaudi Deus... et ne . 24\n63. Exaudi Deus... cum de-\n\nprecor . \"8\n16. Exaudi Domine justitiam . 10\n39. Exspectans exspectavi . 62\n\n80. Exsultate Deo adjutori . 99\n32. Exsultate justi in Domino. 51\n067. Exsurgat Deus. - . 7\n\nF\n86. Fundamenta ejus . . 107\nH\n85. Inclina Domine A . 101\n125. In convertendo Dominus. 134\n10. In Domino confido . WA\n\n113. In exitu Isradl . \" . 126\n30. Inte Domine speravi — . 49\n'/0. Yn te Domine speravi . (2\n\nI\n\n65. Jubilate Deo... psalmum . 78\n99. Jubilate Deo... servite . 18\n34. Judica Domine nocentes . 52\n\n42. Judica me Dcus E . \"0\n25. Judica me Domine . e 88\nL\n121. Laetatus sum in his . . 1823\n\n145. Lauda anima mea . . 142\n\n147. Lauda Jerusalem  . . 143\n\n148. Laudate Dominum deczlis. 19\n150. Laudate Dominum in san-\n\nctis : 20\n\n116. Laudate Dominum omnes. 26\n146. Laudate Dominum quo-\n\nniam . . 143\n\n134. Laudate nomen \"Domini . 136\n\n112. Laudate pueri Dominum . 126\n\n120. Levavi oculos meos . . 131\n\nM\n17. Magnus Dominus, et\n\n131. Memento Domine David . 135\n96. Miserere mei Deus, mise-\n\nrere. e 75\n. 95. Miserere mei Deus, quoniam 75\n\n50. Miserere mei.. . secundum. 24\n100. Misericordiam, etjudicium. 111\n88. Misericordias. Domini  . 103\n\n—\n— —\n\nEX ALPHABETICUS.\n\nFSALM. PAG.\n! N\n\n/;| 126. Nisi Dominus ædificaverit. 134\n123. Nisi quia Dominus . . 133\n\n36. Noli æmulari ; - R8\n61. Nonne Deo subjecta. 2 97\n\n75. Notus in Judea Deus . 9]\nOo\n\n46. Omnes gentes plaudite . 66\nP\n\n107. Paratum cor meum Deus . 119\n\n7/2. Quam bonus Israel . . 89\n83. Quam dilecta tabernacula. 100\n2. Quare fremuerunt . w\n41. Quemadmodum desiderat. 63\n124. Qui confidunt in Domino. 133\n51. Quid gloriaris in malitia . 68\n90. Qui habitat in adjutorio . 149\n79. Qui regis Israel, intende . 95\n\nS\n128. Sepe expugnaverunt . 135\n68. Salvum me fac Deus. . 8\nll. Salvum me fac Domine . 8\n57. Si vere utique justitiam \"3\n136. Super flumina Babylonis . 138\n\nT\n64. Te decet hymnus . . 8\n\nv\n\n94. Venite, exsultemus . . 105\n9. Verbameaauribuspercipe. 57\n76. Voce mea...ad Deum . 891\n141. Voce mea... ad Domiminum. , : . 141\n\nU\n12. Usquequo Domine . . 8\n73. Ut quid Deus repulisti . 89\nCANTICA\nAudite coeli quæ loquor. . 13\n\nBenedicite omnia opera. . 18\nBenedictus Dominus Deus . X\nCantemus Domino . $ . 07\nConfitebor tibi Domine . . n\nDomine audivi auditionem — . 108\nEgo dixi: In dimidio |.  . 71\nExsultávit cor meum . . 83\nMagnificat anima mea  .\n\nNunc dimittis servum tuum\nQuicumque vult salvus esse . 29\n\ne Deum laudamus. ,",
+ "chars": 2663,
+ "word_count": 540,
+ "mean_conf": 85.54,
+ "weak_pct": 13.7,
+ "weak_words": [
+  [
+   0.0,
+   "j"
+  ],
+  [
+   69.1,
+   "."
+  ],
+  [
+   17.8,
+   "i"
+  ],
+  [
+   25.6,
+   "UH"
+  ],
+  [
+   63.0,
+   "exspectavi"
+  ],
+  [
+   63.9,
+   "."
+  ],
+  [
+   68.9,
+   "."
+  ],
+  [
+   64.1,
+   "."
+  ],
+  [
+   61.3,
+   "."
+  ],
+  [
+   19.3,
+   "H"
+  ],
+  [
+   37.5,
+   "A"
+  ],
+  [
+   40.0,
+   "WA"
+  ],
+  [
+   27.2,
+   "\""
+  ],
+  [
+   13.1,
+   "Domine"
+  ],
+  [
+   13.1,
+   "speravi"
+  ],
+  [
+   43.5,
+   "—"
+  ],
+  [
+   43.5,
+   "."
+  ],
+  [
+   56.1,
+   "'/0."
+  ],
+  [
+   32.4,
+   "."
+  ],
+  [
+   54.5,
+   "(2"
+  ],
+  [
+   16.2,
+   "E"
+  ],
+  [
+   62.1,
+   "e"
+  ],
+  [
+   62.1,
+   "88"
+  ],
+  [
+   60.5,
+   "Laetatus"
+  ],
+  [
+   58.9,
+   "mea"
+  ],
+  [
+   67.7,
+   "Jerusalem"
+  ],
+  [
+   60.6,
+   " ."
+  ],
+  [
+   42.9,
+   ":"
+  ],
+  [
+   39.0,
+   "e"
+  ],
+  [
+   45.1,
+   "75"
+  ],
+  [
+   34.3,
+   "50."
+  ],
+  [
+   31.5,
+   "."
+  ],
+  [
+   31.5,
+   "secundum."
+  ],
+  [
+   69.8,
+   "etjudicium."
+  ],
+  [
+   62.3,
+   "Misericordias."
+  ],
+  [
+   63.6,
+   " ."
+  ],
+  [
+   65.1,
+   "—"
+  ],
+  [
+   47.9,
+   "—"
+  ],
+  [
+   29.8,
+   "|"
+  ],
+  [
+   35.9,
+   "FSALM."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.49
+}

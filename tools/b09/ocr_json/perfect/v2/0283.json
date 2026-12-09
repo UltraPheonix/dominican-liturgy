@@ -1,0 +1,104 @@
+{
+ "volume": 2,
+ "pdf_page": 283,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "IN OCTAVA CO!\n\nLectio v.\n\nUNC itaque cibum, et poH tum, societátem vult intélligi córporis, et membrórum\nsuórum, quod est sancta Ecclésia in praedestinátis, et vocátis,\net justificátis, et glorificátis\nsanctis, et fidélibus ejus : quorum primum jam factum est,\nid est, preedestinátio : secundum, et tértium, et factum est,\net fit, et fiet, id est, vocátio, et\njustificátio :quartum vero nunc\nin spe est, in re autem futurum\nest, id est, glorificátio.\n\nR. v. Cenántibus illis, accépit\nJesus panem, et benedixit ac\nfregit, deditque discipulis suis,\netait : * Accipite, et comédite :\nhoc est corpus meum. Y. Dixérunt viri tabernáculi mei :\nQuis det de cárnibus ejus, ut\nsaturémur? — Accipite, et\ncomédite,\n\nLectio vj.\n\nUJUS rei Sacraméntum, id\n\nest, unitátis córporis et\nsánguinis Christi, alícubi quotidie, alícubi certis interváltis\ndiérum, in Domínica mensa\nPraparátur, et de mensa Domínica sámitur; quibusdam ad\nvitam, quibusdam ad exitium.\nRes vero ipsa, cujus et Sacraméntum est, omni hámini ad\nvitam, nulli ad exítium, quicumque ejus párticeps fuerit.\nly. vj. Accépit Jesus cálicem,\npostquam cenávit, dicens : Hic\ncalix novum testaméntum est\nin meo sánguine :* Hoc fácite\niD meam commemoratiónem.\nV. Memória memor ero, et ta-\nSscet in me ánima mea, —\nHoc fácite in meam comme-\nmoratiónem. Glória. Hoc fácite\ni1 meam commemoratiónem.\n\nIN III. NOCTURNO,\n\nAntiphonæ, Psalmi et Y, ex\n\ntertio Nocturno Festi, pag. 182.\nLéctio sancti Evangelii\nsecundum Joánnem.\nLectio vij. Cap. 6.\n[TN illo témpore : Dixit Jesus\nI turbis Judæórum : Caro\nméa, vere est cibus : et sanguis\nmeus, vere est potus, Et réliqua.\nHomilía sancti Augustíni\nEpiscopi.\n\n(Tr. 26. in Joan. circa med.)\nON sicut manducavérunt\npatres vestri manna, et\n\nmórtui sunt. Quare manducavérunt, et mórtui sunt? Quia\nquod vidébant, credébant\nquod non vidébant, non intelligébant. Ideo patres vestri,\nquia similes estis illórum. Nam\nquantum pértinet, fratres mei,\nad mortem istam visibilem et\ncorporálem, numquid nos non\nmórimur, qui manducámus panem de ccelo descendéntem?\n\nSic sunt mórtui et illi, quemádmodum et nos sumus mori-^\nturi, quantum áttinet, ut dixi,\nad mortem hujus córporis visíbilem atque carnálem.\n\nE. vij. Qui manducat meam\ncarnem, et bibit meum sánguinem,* In me manet, et ego in\n\neo. Y. Non est ália nátio tam\ngrandis, quæ. hábeat deos appropinquaàntes sibi, sicut Deus\nnoster adest nobis, — In me\nmanet, et ego in eo.\nLectio viij.\nUANTUM autem pértinet\nad illam mortem, de qua\nterret Dóminus, quia mórtui\nsunt patres istórum : manducávit manna et Moóyses,\nmanducávit manna et Aaron,",
+ "chars": 2557,
+ "word_count": 441,
+ "mean_conf": 90.93,
+ "weak_pct": 4.99,
+ "weak_words": [
+  [
+   66.0,
+   ":"
+  ],
+  [
+   50.1,
+   "R."
+  ],
+  [
+   35.3,
+   "Y."
+  ],
+  [
+   62.2,
+   "comédite,"
+  ],
+  [
+   37.7,
+   "interváltis"
+  ],
+  [
+   0.0,
+   "Praparátur,"
+  ],
+  [
+   67.9,
+   "sámitur;"
+  ],
+  [
+   54.2,
+   "quibusdam"
+  ],
+  [
+   46.7,
+   "iD"
+  ],
+  [
+   41.2,
+   "Antiphonze,"
+  ],
+  [
+   18.5,
+   "|tertio"
+  ],
+  [
+   9.3,
+   "Evangelii"
+  ],
+  [
+   18.4,
+   "[TN"
+  ],
+  [
+   55.5,
+   "ccelo"
+  ],
+  [
+   20.2,
+   "mori-^"
+  ],
+  [
+   50.4,
+   "|"
+  ],
+  [
+   53.3,
+   "türi,"
+  ],
+  [
+   65.7,
+   "mandücat"
+  ],
+  [
+   49.3,
+   "quee."
+  ],
+  [
+   47.1,
+   "propinquaàntes"
+  ],
+  [
+   60.7,
+   "quia"
+  ],
+  [
+   69.2,
+   "mórtui"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 457,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "DOMINICA 1I. Ql\n\n—\n\nPsalmus 94.\nENITE, exsultémus Dómi-|:\nV no : jubilémus Deo salutári nostro : præoccupémus fàciem ejus in confessióne, et in|\npsalmis jubilémus ei.\n\nQuóniam Deus magnus Dóminus, Et Rex magnus super\nomnes deos. .\n\nQuo dicto sequitur :\n\nY. Quóniam non repéllet Dóminus plebem suam : quia in\nmanu ejus sunt omnes fines\nterrae, et altitudines móntium\nipse cónspicit.\n\nEt Rex magnus super omnes\ndeos.\n\nY. Quóniam ipsíus est mare,\net ipse fecit illud, et áridam\nfundavérunt manus ejus : venite adorémus, et procidámus\nante Deum : plorémus coram\nDómino qui fecit nos : quia\nipse est Dóminus Deus noster :\nnos autem pópulus ejus et oves\npáscusze ejus.\n\nQuóniam Deus magnus Dóminus, Et Rex magnus super\nomnes deos.\n\nY. Hódie si vocem ejus audiéritis, nolíte obduráre corda\nvestra, sicut in exacerbatióne\nsecundum diem tentatiónis in\ndesérto : ubi tentavérunt me\npatres vestri, probavérunt et\nvidérunt ópera mea.\n\nEt Rex magnus super omnes\ndeos.\n\nY. Quadraginta annis próximus fui generatióni huic, et\ndixi : Semper hi errant corde :\nipsi vero non cognovérunt vias\nmeas : quibus jurávi in ira mea:\nSiintroibuntin réquiem meam.\n\nQuóniam Deus magnus Dóminus, Et Rex magnus super\nomnes deos.\n\nV.Glória Patri... Sicut erat...\n\nEt Rex magnus super omnes\ndeos.\n\nQuóniam Deus magnus Dóminus, Et Rex magnus super\nomnes deos.\n\nHymnus Summi largítor præmii., pag. 2.\n\nIN I. NOCTURNO.\nPsalmi et Antiphonæ ut in\nPsalterio, pagg. 4-9.\nY. Dicet Dómino., pag. 9.\nDe libro Génesis.\nLectio j. Cap. 27.\nENUIT autem Isaac, et caligavérunt Óculi ejus, et vidére non póterat : vocavítque\nEsau filium suum majórem, et\ndixit ei : Fili mi? Qui respóndit : Adsum. Cui pater : Vides,\ninquit, quod senuerim, et ignórem diem mortis meæ. Sume\narma tua, pháretram,et arcum,\net egrédere foras : cumque venátu áliquid apprehénderis,fac\nmihi inde pulméntum sicut\nvelle me nosti, et affer ut cómedam : et benedicat tibi ánima mea ántequam móriar.\nNj. Tolle arma tua, pháretram, et arcum, et affer de\nvenatióne tua, ut cómedam :\n* Et benedícat tibi ànima mea.\nY.Cumque venátu áliquid attuleris, fac mihi inde pulméntum,\nut cómedam. — Et benedicat\ntibi ánima mea.\nLectio ij.\nUOD cum audísset Rebécca, et ille abiísset in agrum\nut jussiónem patris impléret,\ndixit filio suo Jacob : Audívi\npatrem tuum loquéntem cum\nEsau fratre tuo, et dicéntem\nei : Affer mihi de venatióne\ntua, et fac cibos ut cómedam,",
+ "chars": 2374,
+ "word_count": 422,
+ "mean_conf": 91.76,
+ "weak_pct": 4.27,
+ "weak_words": [
+  [
+   34.0,
+   "—"
+  ],
+  [
+   58.3,
+   "fà-"
+  ],
+  [
+   0.0,
+   "terrae,"
+  ],
+  [
+   62.2,
+   "altitüdines"
+  ],
+  [
+   13.9,
+   "páscusze"
+  ],
+  [
+   54.6,
+   "X,"
+  ],
+  [
+   53.6,
+   "mii.,"
+  ],
+  [
+   34.8,
+   "Dómino.,"
+  ],
+  [
+   34.8,
+   "pag."
+  ],
+  [
+   69.8,
+   "Isaac,"
+  ],
+  [
+   40.9,
+   "Óculi"
+  ],
+  [
+   59.1,
+   "Esau"
+  ],
+  [
+   51.9,
+   "meze."
+  ],
+  [
+   57.9,
+   "áliquid"
+  ],
+  [
+   0.0,
+   "Nj."
+  ],
+  [
+   28.8,
+   "ànima"
+  ],
+  [
+   65.2,
+   "jussiónem"
+  ],
+  [
+   63.1,
+   "filio"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

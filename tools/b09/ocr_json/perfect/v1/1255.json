@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1255,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "n\nDIE XVIII. MAII. S. V]\n\nDIE XVIII. MAII.\nS. VENANTII\nMARTYRIS.\n\nSIMPLEX. Oratio.\nEus, qui hunc diem beáti\nVenántii Mártyris tui\n\ntriumpho consecrásti, exáudi\n\npreces pópuli tui : et præsta\nut qui ejus mérita veneramur,\nfidei constántiam  imitémur.\n\nPer.\n\nIN NOCTURNO.\nLectio ij.\n\nyes Camers quínde-\n\ncim annos natus, cum chrisiánze religiónis accusarétur\napud Antíochum, qui sub Décio imperatóre Camerino praeerat, in porta civitátis præsidi\nse óbtulit. Quem ille pollicitatiónibus ac terróribus diu\ntentátum, flagris cedi et vínculis astringi jussit. Sed iis\nmirabiliter ab Angelo solutus,\nlampádibus póstea aduritur,\natque invérso ore, fumo suppósito, suspénditur. Ejus constántiam in torméntis demirátus Anastásius corniculàárius,\net quod eum, ab Angelo iterum\nsolutum, cándida veste supra\nfumum ambulántem vidisset,\nin Christum crédidit, et a beáto\n\nPorphyrio Presbytero cum fa-\n\nmília baptizátus, paulo post\n\nmartyrii palmam cum eódem\nproméruit. At Venántius præsidi sístitur, et ab eo íterum\nfrustra tentátus ut Christi fidem\ndeséreret, in cárcerem conjicitur : quo Attalus præco mitutur, qui ei dicat se quoque\n\nChristiánum fuisse, et ei nó-\n\nmini proptérea renuntiásse,\n\nquod cognovisset ináne esse\nfídei comméntum, quo Christiáni præséntibus se ábdicant\n\nM\n\nob vanam futurórum spem.\nVerum nóbilis Christi Athléta\ncállidi hostis insidias non ignórans, diáboli ministrum a se\npénitus rejécit. Quare ad præsidem íterum adducto omnes\ncontusi sunt dentes, maxillaeque confráctae, atque ita caesus\nin sterquilínium dejícitur. Sed\ninde ab Angelo quoque eréptus, rursus stetit ante judicem : qui, Venántio adhuc loquénte, e tribunáli cécidit, et\nin ea voce, Verus est Venántii\nDeus, nostros deos destruite :\nexclámans, exspirávit.\nLectio iij.\n\nVOD cum praesidi nuntiáQ tum esset, extémplo Venántium leónibus óbjici jussit :\nqui, naturáli feritáte omíssa,\nad ejus se pedes abjecérunt.\nInterim ille pópulum Christi\nfidem edocébat. Quare inde\namótus, iterum in cárcerem\ntráditur. Cumque  postrídie\npraesidi reférret Porphyrius se\n\ner visum noctu pópulos, quos\nenántius aqua tingébat, claríssima luce fulgéntes, ipsum\nvero praesidem obscuríssima\ncaligine opértum vidisse: præses ira incénsus, eum illico\ncápite plecti imperat, deinde\nVenántium per loca vépribus\net cárduis cónsita trahi usque\nad vésperam. Is cum semianimis relíctus esset, mane Se\níterum praesidi praesentávit,\ncujus jussu statim e rupe przccipitátur : sed inde étiam divinitus eréptus, dénuo per loca\náspera ad mille passus tráhi-\ntur, ubi militibus siti aestuantibus in próxima conválle ex\nlàápide, in quo et génuum for-\nmam relíquit, sicut étiam nunc\n.]in ejus ecclésia vidére licet,",
+ "chars": 2652,
+ "word_count": 417,
+ "mean_conf": 90.23,
+ "weak_pct": 5.76,
+ "weak_words": [
+  [
+   0.0,
+   "n"
+  ],
+  [
+   35.8,
+   "XVIII."
+  ],
+  [
+   64.3,
+   "SIMPLEX."
+  ],
+  [
+   62.0,
+   "Eus,"
+  ],
+  [
+   56.1,
+   "Mártyris"
+  ],
+  [
+   38.1,
+   "tui"
+  ],
+  [
+   51.5,
+   "triümpho"
+  ],
+  [
+   57.1,
+   "yes"
+  ],
+  [
+   41.3,
+   "cedi"
+  ],
+  [
+   66.0,
+   "solutus,"
+  ],
+  [
+   55.5,
+   "corniculàárius,"
+  ],
+  [
+   69.7,
+   "citur"
+  ],
+  [
+   44.7,
+   "preeco"
+  ],
+  [
+   24.8,
+   "M"
+  ],
+  [
+   29.4,
+   "confráctae,"
+  ],
+  [
+   48.3,
+   "VOD"
+  ],
+  [
+   0.0,
+   "iterum"
+  ],
+  [
+   49.4,
+   "praesidem"
+  ],
+  [
+   65.4,
+   "vidisse:"
+  ],
+  [
+   66.0,
+   "prze-"
+  ],
+  [
+   23.6,
+   "praesentávit,"
+  ],
+  [
+   40.9,
+   "przc-"
+  ],
+  [
+   59.3,
+   "|làápide,"
+  ],
+  [
+   67.5,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

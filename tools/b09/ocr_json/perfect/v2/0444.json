@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 444,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "362 DOMINICA II1. POST C\n\nLectio ix.\n\npLLE dixerat, Si vis : Dómi-\n\nnus respóndit, Volo. Ille\npramíserat, Potes me mundáre: Dóminus jungit, et dicit, Mundàre, Non ergo, ut\nplerique Latinórum putant,\njJungéndum est, et legéndum,\nVolo mundáre: sed separátim, ut primum dicat, Volo;\ndeínde imperet, Mundáre. Et\nait illi Jesus: Vide, némini\ndixeris. Et revéra quid erat\nnecésse ut sermóne jactáret,\nquod córpore przeferébat ? Sed\nvade, osténde te sacerdóti.\nMittit eum ad sacerdótem :\nprimum propter humilitátem,\nut sacerdótibus deférre honórem videátur. Erat enim lege\npracéptum, ut qui mundati\nfuerant a lepra, offérrent munera sacerdótibus, Deínde, ut\nmundátum vidéntes leprósum,\naut créderent Salvatóri, aut\nnon créderent: si créderent,\nsalvaréntur ; si non créderent,\ninexcusábiles forent. Et simul, ne (quod in eo sæpissime\ncriminabántur) legem viderttur infringere.\n\nAd Benedictus Ara, Cum autem  descendísset ]esus de\nmonte, ecce leprósus véniens\nadorábat eum dicens: Dómine, si vis, potes me mundáre.\nEt exténdens manum, tétigit\neum dicens : Volo. Mundáre.\n\nOratio.\nOmnipotens sempitérne\nDeus, infirmitátem nos-\n\ntram propitius réspice ; atque\nad protegéndum nos déxteram\ntucze majestátis exténde. Per.\n\nAd Magnificat Ana. Dómine,\nsi vis, potes me mundáre. Et\nait Jesus : Volo. Mundáre.\n— M\n\nJCTAVAM EPIPHANIDE,\n\nDOMINICA III.\nPOST OCTAVAM EPIPHANLE,\n\nOratio,\n\nDeus, qui nos In tantis\npericulis constitutos pro\nhumána scís fragilitáte non\nposse subsistere : da nobis\nsalutem mentis et córporis;\nut ea quæ pro peccátis nostris\npátimur te adjuvánte vincámus. Per,\nIN II. NOCTURNO.\nDe Epistola secunda ad\nCorínthios.\nLectio iv. Cap. 16.\nON enim audémus insérere, aut comparáre nos\nquibusdam, qui seípsos comméndant: sed ipsi in nobis\nnosmetípsos metiéntes, et com.\nparántes nosmetipsos nobis.\nNos autem non in imménsum\ngloriábimur, sed secundum\nmensuram réguke, qua mensus est nobis Deus, mensuram\npertingéndi usque ad vos. Non\nenim quasi non pertingéntes\nad vos, superexténdimus nos :\nusque ad vos enim pervénimus\nin Evangélio Christi.\nLectio v.\n\nON in imménsum gloriántes in. aliénis labóribus :\nspem autem habéntes Crescentis fídei vestrae, in vobis magnificári secundum régulam\nnostram | in  abundántiam\nétiam in illa, quæ ultra v5\nsunt, evangelizáre, non im alié-\nna régula in iis quæ prepa\nráta sunt gloriári. Qui autem\ngloriatur, in Dómino gloriétur.\nNon enim qui seipsum tom\nméndat, ille probátus est : 5e\nquem Deus comméndat.",
+ "chars": 2436,
+ "word_count": 388,
+ "mean_conf": 87.54,
+ "weak_pct": 9.28,
+ "weak_words": [
+  [
+   64.3,
+   "II1."
+  ],
+  [
+   68.3,
+   "pLLE"
+  ],
+  [
+   49.7,
+   "pramíserat,"
+  ],
+  [
+   66.0,
+   "dáre:"
+  ],
+  [
+   68.2,
+   "Mundàre,"
+  ],
+  [
+   35.8,
+   "jJungéndum"
+  ],
+  [
+   5.5,
+   "pracéptum,"
+  ],
+  [
+   45.3,
+   "mundati"
+  ],
+  [
+   11.2,
+   "vidert-"
+  ],
+  [
+   60.3,
+   "Ara,"
+  ],
+  [
+   66.5,
+   "mundáre."
+  ],
+  [
+   66.2,
+   "protegéndum"
+  ],
+  [
+   16.8,
+   "tucze"
+  ],
+  [
+   51.8,
+   "si"
+  ],
+  [
+   16.0,
+   "ait"
+  ],
+  [
+   61.5,
+   "Volo."
+  ],
+  [
+   46.5,
+   "—"
+  ],
+  [
+   60.1,
+   "M"
+  ],
+  [
+   13.3,
+   "EPIPHANIDE,"
+  ],
+  [
+   58.7,
+   "non"
+  ],
+  [
+   0.0,
+   "subsistere"
+  ],
+  [
+   63.0,
+   "quae"
+  ],
+  [
+   32.6,
+   "vincá-"
+  ],
+  [
+   14.7,
+   "Epistola"
+  ],
+  [
+   49.6,
+   "quibusdam,"
+  ],
+  [
+   47.5,
+   "Evangélio"
+  ],
+  [
+   63.2,
+   "in."
+  ],
+  [
+   51.5,
+   "Crescen-"
+  ],
+  [
+   57.8,
+   "|"
+  ],
+  [
+   49.8,
+   " abundántiam"
+  ],
+  [
+   17.6,
+   "v5"
+  ],
+  [
+   32.0,
+   "prepa"
+  ],
+  [
+   1.8,
+   "gloriatur,"
+  ],
+  [
+   64.0,
+   "gloriétur."
+  ],
+  [
+   63.5,
+   "tom"
+  ],
+  [
+   51.4,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

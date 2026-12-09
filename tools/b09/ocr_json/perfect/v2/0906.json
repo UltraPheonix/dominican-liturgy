@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 906,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "\"-\n\n$24 DIE XXX. SEPTEMBRIS. S.\n\nPsalmus 137.\nNFITEBOR tibi Dómine\nin toto corde meo : *\nquóniam audísti verba oris\nmel.\n\nIn conspéctu Angelórum\npsallam tibi : * adorábo ad\ntemplum sanctum tuum, et\nconfitébor nómini tuo.\n\nSuper misericórdia tua, et\nveritáte tua : * quóniam magnificásti super omne, nomen\nsanctum tuum,\n\nIn quacumque die invocávero\nte, exáudi me ; * multiplicábis\nin ánima mea virtutem.\n\nConfiteántur tibi Dómine\nomnes reges terre : * quia\naudiérunt ómnia verba oris\ntui :\n\nEt cantent in viis Dómini: *\nquóniam magna est glória\nDómini.\n\nQuóniam excélsus Dóminus,\net humilia réspicit : * et alta a\nlonge cognoscit.\n\nSi ambulávero in médio tribulatiónis, vivificabis me : *\net super iram inimicórum meórum extendísti manum tuam,\net salvum me fecit déxtera\ntua.\n\nDóminus retríbuet pro me ; *\nDómine misericórdia tua in\nsceculum : ópera mánuum tuá--\nrum né despícias.\n\nAna. Dum prceliarétur Míchael Archángelus cum dracóne, audita est vox dicén-\ntium : Salus Deo nostro, alle.\nluia.\n\n- Capitulum Significávit Deus.\net Hymnus Tibi Christe. ut in\nj. Vesperis, pag. 813.\n\nY.Stetit Angelus juxta aram\ntempli. E. Habens thuribulum\n\nSereum in manu sua,\n. HIERONYMI PRESBYTERI,\n\nAd Magnificat Aua, Archir.\ngeli Michaélis interventióne\nsuffulti, te Dómine deprecá.\nmur ut quos honóre proséqui.\nmur contingámus et mente\nalleluia. Oratio.\nDzs qui miro órdine Ag.\n\ngelórum ministéria homi.\nnumque  dispénsas, concéde\npropitius : ut a quibus tibi\nministrántibus in ccelo semper\nassístitur, ab his in terra vita\nnostra muniatur, Per.\n\nPER OCT. S. MICHAELIS,\n\nAd Memoriam in Laudibus\nAna. Factum est siléntium in\ncaelo, dum draco committeret\nbellum : et Michael pugnávit\ncum eo, et fecit victóriam, al.\nleluia,\n\nY.Adoráte Deum. Er. Omnes\nAngeli ejus.\n\nOratio Deus, qui miro órdine.,\nut supra in ij. Vesperis Festi,\n\nAd Memoriam in Vesperis\nAna. Archángeli Michaélis interventióne suffulti, te Dómine\ndeprecámur ut quos honóre\nproséquimur contingámus et\nmente, alleluia.\n\nY.Stetit Angelus juxta aram.\ntempli. E. Habens thuribulum\náureum in manu sua.\n\nOratio Deus,qui miro órdine,\nut supra in ij. Vesperis Festi.\n\nDIE XXX, SEPTEMBRIS.\nS, HIERONYMI PRESBYTERI\nCONF. ET ECCL. DOCT.\nTOTUM DUPLEx. Oratio.\nDeus, qui Ecclesiæ tuae m\nexponéndis sacris Scrk\npturis beátum Hierónymum,",
+ "chars": 2272,
+ "word_count": 373,
+ "mean_conf": 87.48,
+ "weak_pct": 11.8,
+ "weak_words": [
+  [
+   55.4,
+   "\"-"
+  ],
+  [
+   69.3,
+   "S."
+  ],
+  [
+   65.7,
+   "NFITEBOR"
+  ],
+  [
+   60.7,
+   "audísti"
+  ],
+  [
+   68.2,
+   ":"
+  ],
+  [
+   58.9,
+   ";"
+  ],
+  [
+   68.2,
+   "ambulávero"
+  ],
+  [
+   37.6,
+   "sceculum"
+  ],
+  [
+   46.0,
+   "tuá--"
+  ],
+  [
+   51.6,
+   "prceliarétur"
+  ],
+  [
+   66.1,
+   "Mí-"
+  ],
+  [
+   50.4,
+   "dicén-"
+  ],
+  [
+   50.4,
+   "|"
+  ],
+  [
+   56.9,
+   "alle."
+  ],
+  [
+   50.4,
+   "Y.Stetit"
+  ],
+  [
+   34.0,
+   "thuribulum"
+  ],
+  [
+   0.0,
+   "Sereum"
+  ],
+  [
+   35.9,
+   "sua,"
+  ],
+  [
+   60.1,
+   "Aüa,"
+  ],
+  [
+   0.0,
+   "Archir."
+  ],
+  [
+   58.8,
+   "interventióne"
+  ],
+  [
+   57.0,
+   "allelüia."
+  ],
+  [
+   35.8,
+   "Oratio."
+  ],
+  [
+   16.4,
+   "Dzs"
+  ],
+  [
+   52.8,
+   "Ag."
+  ],
+  [
+   24.3,
+   " dispénsas,"
+  ],
+  [
+   36.7,
+   "|propitius"
+  ],
+  [
+   67.7,
+   "ccelo"
+  ],
+  [
+   66.3,
+   "assístitur,"
+  ],
+  [
+   24.9,
+   "muniatur,"
+  ],
+  [
+   19.6,
+   "Michael"
+  ],
+  [
+   65.8,
+   "al."
+  ],
+  [
+   61.0,
+   "lelüia,"
+  ],
+  [
+   68.1,
+   "Y.Adoráte"
+  ],
+  [
+   45.1,
+   "Er."
+  ],
+  [
+   52.7,
+   "Oratio"
+  ],
+  [
+   52.7,
+   "Deus,"
+  ],
+  [
+   63.6,
+   "alleluia."
+  ],
+  [
+   43.6,
+   "Y.Stetit"
+  ],
+  [
+   49.3,
+   "aram."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.31
+}

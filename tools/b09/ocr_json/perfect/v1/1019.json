@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1019,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "u———\nXXII. FEBR. CATHEDRA S. PETR\n\neum Dóminus lorícam fídei, et |.\nornávit eum. — Et ad portas.\nLectio v).\n\nvon natális ergo Cáthe-\n\ndrze hódie cólitur, sacerdotále honorátur officium. Sibi\nhoc Ecclésie ínvicem pra-|\nstant : quia tanto necésse\nplus habet Ecclésia dignitátis,\nquanto sacerdotále officium\nplus honóris. Cum solemnitátem hanc Ecclésiis mérito religiósa observátio introduxerit,\nmiror cur apud quosdam infidéles hódie tam perniciósus\nerror incréverit, ut super tumulos defunctórum cibos et\nvina cónferant, quasi egréssæ\nde corpóribus ánimæ carnáles\ncibos requírant.\nRW. vj. Sancte Petre Christi\nConféssor audi rogántes sérvulos : * Et impetrátam caelitus Tu defer indulgéntiam.\nY. O sancte Petre, sidus áureum, Dómini grátia, servórum gémitus sólita suscipe\n\ncleméntia. — Et impetrátam\ncelitus. Glória. Tu defer indulgéntiam.\n\nIN III. NOCTURNO.\nLéctio sancti Evangélii\nsecándum Matthaeum.\n\nLectio vij. Cap. 16.\nN illo témpore : Venit Jesus\n1n partes Czesárece Philíppi :\n\net interrogábat discipulos suos,\ndicens : Quem dicunt hómines\nesse Fílium hóminis? Et réliqua.\n\nHomilía sancti Hilárii\n\nEpiscopi.\n(Comm. in Matthæum cap. 16.\npost initium.)\nOMINUS a discipulis requírit quem se hómines esse\n\ndicerent : et adjécit : Hóminis\nFilium. Hæc enim confessió-\n'l ANTIOCHIAE EXTRA T. P. 933\n\nnis tenénda rátio est, ut sicut\nDei Fílium, ita et Fílium hóminis meminérimus : quia álterum sine áltero nihil spei\ntribuit ad salutem. Editis itaque, quæ divérsæ de eo erant,\nhóminum opiniónibus, quid de\nse ipsi séntiant quizerit. Petrus\nrespóndit : Tu es Christus Fílius Dei vivi. Sed Petrus conditiónes propositiónis expénderit. Dóminus enim díxerat,\nQuem me hómines esse dicunt,\nFilium hóminis?Et certeFilium\nhóminis contemplátio córporis przeferébat. Sed addéndo,\nQuem me esse dicunt : significávit preter id, quod in se\nvidebátur, esse áliud sentiéndum: erat enim hóminis Filius.\nK;. vij. Justus ut palma florébit : sicut cedrus Libani multiplicábitur : plantátus in domo\nDómini, * In átriis domus Dei\nnostri florébit. X. Glória et\ndivitiae in domo ejus : et justitia ejus manet in saeculum saeculi, — In átriis.\nLectio viij.\n\nVOD ígitur de se opinán-\n\ndi judicium desiderábat?\nNon illud arbitrámur, quod de\nse ipso conféssus est : sed occultum erat, de quo quærebátur, in quod se credéntium\nfides debébat exténdere. Et\ndignum plane conféssio Petri\npramium consecuta est, quia\nDei Filium in hómine vidísset. Beátus hic est, qui ultra\nhumános óculos intendísse et\nvidísse laudátus est : non id,\nquod ex carne et sánguine\nerat, cóntuens; sed Dei Filium,\ncæléstis Patris revelatiónc,\nconspiciens : dignusque judicátus qui quod in Christo Dei\nesset primus agnósceret.",
+ "chars": 2670,
+ "word_count": 440,
+ "mean_conf": 89.5,
+ "weak_pct": 6.59,
+ "weak_words": [
+  [
+   0.0,
+   "u———"
+  ],
+  [
+   0.0,
+   "CATHEDRA"
+  ],
+  [
+   64.2,
+   "|."
+  ],
+  [
+   57.7,
+   "v)."
+  ],
+  [
+   34.2,
+   "von"
+  ],
+  [
+   69.3,
+   "Ecclésie"
+  ],
+  [
+   65.8,
+   "pra-|"
+  ],
+  [
+   0.0,
+   "officium"
+  ],
+  [
+   49.2,
+   "perniciósus"
+  ],
+  [
+   37.5,
+   "egréssze"
+  ],
+  [
+   0.0,
+   "RW."
+  ],
+  [
+   25.2,
+   "caeli-"
+  ],
+  [
+   62.0,
+   "süscipe"
+  ],
+  [
+   36.7,
+   "celitus."
+  ],
+  [
+   68.5,
+   "Episcopi."
+  ],
+  [
+   48.8,
+   "'l"
+  ],
+  [
+   59.7,
+   "ANTIOCHIAE"
+  ],
+  [
+   7.9,
+   "quizerit."
+  ],
+  [
+   66.9,
+   "Filium"
+  ],
+  [
+   0.0,
+   "preter"
+  ],
+  [
+   34.8,
+   "áliud"
+  ],
+  [
+   12.2,
+   "K;."
+  ],
+  [
+   52.4,
+   "saeculum"
+  ],
+  [
+   45.8,
+   "VOD"
+  ],
+  [
+   64.7,
+   "desiderábat?"
+  ],
+  [
+   0.0,
+   "qu:erebá-"
+  ],
+  [
+   66.5,
+   "Patris"
+  ],
+  [
+   66.5,
+   "revelatiónc,"
+  ],
+  [
+   11.8,
+   "conspiciens"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.53
+}

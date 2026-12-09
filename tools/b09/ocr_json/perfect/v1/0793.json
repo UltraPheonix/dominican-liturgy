@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 793,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "lt\nDIE VIIT. DEC. IN CONCEF\n\nlac sub lingua illius. Y. Veni\nde Líbano, sponsa mea, veni,\ncoronáberis coróna gratiárum.\n— Mel et lac sub lingua illíus. |.\n\nGlória. Mel et lac sub lingua\n\nillius.\n\nIN II. NOCTURNO.\nPsalmus 44.\nEructavit cor meum ver-|\nbum bonum : * dico ego\nópera mea regi.\n\nLingua mea cálamus scribae, * |.\nvelóciter scribéntis.\nSpeciósus forma pre filiis hóminum, * diffusa est grátia in\nlábiis tuis : * proptérea benedi-\n\nxit te Deus in ætérnum.\n\nAccíngere glàdio tuo super\nfemur tuum, * potentíssime,\n\nSpécie tua et pulchritudine\ntua * inténde, próspere procéde, et regna,\n\nPropter veritátem et mansuetudinem, et justítiam : * et deducet te mirabiliter déxtera\ntua.\n\nSagíttæ tuæ acutæ, 6 populi\n\nsub te cadent, * in corda inimicórum regis,\n\nSedes tua Deus in seculum\nseculi : * virga directiónis\nvirga regni tui.\nDilexísti justítiam, et odisti\niniquitátem :* proptérea unxit\nte Deus Deus tuus óleo lætitiæ\npre consórtibus tuis.\n\nMyrrha, et gutta, et cásia a\nvestiméntis tuis, a dómibus\neburneis : * ex quibus delectavéruntte fíliae regum in honóré Luo.\n\nAstitit regina a dextris tuis in\nvestitu deauráto : * circumdata\nvarietáte,\n\nAudi filia, et vide, et inclina\naurem tuam : * et obliviscere\nPópulum tuum, et domum patris tui,\n\n* — -\n\nEt concupiscet rex decórem\ntuum ; * quóniam ipse est Dó-\nminus Deus tuus, et adorábunt\neum.\n\nEt fíliæ Tyri in munéribus *\nvultum tuum deprecabuntur :\nomnes divites plebis.\n\nOmnis glória ejus filiæ regis\nab intus, * in fimbriis áurcis\ncircumamícta varietátibus.\n\nAdducéntur regi virgines post\neam : * próximæ ejus afferéntur tibi.\n\nAfferéntur in lætítia et exsultatióne : * adducéntur in\ntemplum regis.\n\nPro pátribus tuis nati sunt tibi\nfilii : * constitues eos principes\nsuper omnem terram.\n\nMémores erunt nóminis tui *\nin omni generatióne et generationem.\n\nProptérea pópuli confitebuntur tibi in ætérnum : * et in\nsaeculum sæculi.\n\nAna. Diffusa est grátia in\nConceptióne ejus, et speciósa\nappáruit inter fílias hóminum.\n\nPsalmus 45.\n\nDeus noster refugium, et\nvirtus : * adjutor in tribuJatiónibus, quæ invenérunt nos\nnimis.\n\nProptéreanontimébimus dum\nturbábitur terra : * et transferéntur montes in cor maris.\nSonuérunt, et turbátæ sunt\naqua eórum : * conturbáti\n'sunt montes in fortitudine ejus.\n\nFluminis impetus lætíficat ci-\n vitátem Dei :* sanctificávit ta-\n bernáculum suum Altissimus.\n\nDeus in médio ejus, non commovébitur : * adjuvábit eam\nDeus mane diluculo.\n\nConturbátæ sunt gentes, et\ninclináta sunt regna : * dedit\nvocem suam, mota est terra.",
+ "chars": 2509,
+ "word_count": 437,
+ "mean_conf": 89.2,
+ "weak_pct": 8.01,
+ "weak_words": [
+  [
+   22.0,
+   "lt"
+  ],
+  [
+   69.2,
+   "illius."
+  ],
+  [
+   65.1,
+   "pre"
+  ],
+  [
+   42.7,
+   "glàdio"
+  ],
+  [
+   69.4,
+   ":"
+  ],
+  [
+   69.4,
+   "*"
+  ],
+  [
+   67.1,
+   "Sagíttze"
+  ],
+  [
+   45.3,
+   "6"
+  ],
+  [
+   55.2,
+   "populi"
+  ],
+  [
+   31.8,
+   "Dilexísti"
+  ],
+  [
+   54.3,
+   ":*"
+  ],
+  [
+   61.6,
+   "pre"
+  ],
+  [
+   56.1,
+   "ré"
+  ],
+  [
+   41.5,
+   "Luo."
+  ],
+  [
+   41.5,
+   "circümdata"
+  ],
+  [
+   30.2,
+   "Pópulum"
+  ],
+  [
+   38.8,
+   "€"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   42.5,
+   "concupiscet"
+  ],
+  [
+   56.4,
+   "fílize"
+  ],
+  [
+   34.3,
+   "filize"
+  ],
+  [
+   55.1,
+   "áurcis"
+  ],
+  [
+   22.3,
+   "lzetítia"
+  ],
+  [
+   56.4,
+   "tionem."
+  ],
+  [
+   2.4,
+   "zetérnum"
+  ],
+  [
+   42.2,
+   "Ana."
+  ],
+  [
+   50.2,
+   "refügium,"
+  ],
+  [
+   57.8,
+   "|"
+  ],
+  [
+   66.4,
+   "Jatiónibus,"
+  ],
+  [
+   46.0,
+   "turbátze"
+  ],
+  [
+   65.3,
+   "lzetíficat"
+  ],
+  [
+   61.6,
+   " vitátem"
+  ],
+  [
+   58.9,
+   " bernáculum"
+  ],
+  [
+   46.2,
+   "adjuvábit"
+  ],
+  [
+   33.3,
+   "Conturbátze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

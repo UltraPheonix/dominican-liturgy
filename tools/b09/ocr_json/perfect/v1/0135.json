@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 135,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "FERIA SECUNDA A\n\nVox Dómini  præparántis\ncervos, $ et revelàbit condén- |i\nsa : * et in templo ejus omnes |:\ndicent glóriam.\n\nDóminus diluvium inhabitáre\nfacit : * et sedébit Dóminus rex ,:\nin aetérnum. /\n\nDóminus virtutem — pópulo |:\nsuo dabit : * Dóminus benedicet pópulo suo in pace. F\n\nPsalmus 29.\nxALTABO te Dómine quóniam suscepisti me : * nec\n\ndelectásti inimicos meos super\nme.\n\nDómine Deus meus clamávi\nad te, * et sanásti mc.\nDómine eduxisti ab inférno\nánimam meam : * salvásti me\na descendéntibus in lacum.\nPsállite Dómino sancti ejus : *\net confitémini memóriæ sanctitátis ejus.\n\nQuóniam ira in indignatióne\nejus : * et vita in voluntáte\nejus.\n\nAd vésperum demorábitur fletus : *et ad matutínum laetitia.\n\nEgo autem dixi in abundántia mea ;: * Non movébor in\ncetérnum.\n\nDómine in voluntáte tua,\npraestitísti decóri meo virtutem.\n\nAvertísti fáciem tuam a me, *\net factus sum conturbátus.\n\nAd te Dómine clamábo : *\netad Deum meumdeprecábor.\n\nQui utilitas in sánguine\nmeo, * dum descéndo in corruptiónem?\n\nNumquid confitébitur tibi\npulvis, * aut annuntiábit veritátem tuam?\n\nAudívit Dóminus, et misértus\nest mei : * Dóminus factus est\nadjutor meus.\n\n*\n\nConvertísti planctum meum\nin gáudium mihi : * conscidisti saccum meum, et circumdedísti me laetitia :\n\nUt cantet tibi glória mea, et\nnon compungar : * Dómine\nDeus meus in ætérnum confitébor tibi.\n\nAna, Adoráte Dóminum in\naula sancta ejus.\n\nPsalmus 30.\n\nN te Dómine sperávi, non\n.À confundar in ætérnum : *\nin justítia tua libera me.\n\nInclína ad me aurem tuam, *\naccélera ut éruas me.\n\nEsto mihi in Deum protectórem : * et in domum refugii, *\nut salvum me fácias.\n\nQuóniam fortitudo mea, et\nrefugium meum es tu : * et\npropter nomen tuum deduces\nme, et enutries me.\n\nEduces me de láqueo hoc,\nquem abscondérunt mihi : *\nquéniam tu es protéctor meus.\n\nIn manus tuas comméndo spíritum meum : * redemísti me\nDómine Deus veritátis.\n\nOdísti observántes vanitátes,*\nsupervácue.\n\nEgo autem in Dómino sperávi : * exsultábo, et lætábor in\nmisericórdia tua.\n\nQuóniam respexísti humilitátem meam, * salvásti de necessitátibus ánimam meam.\n\nNec conclusísti me in mànibus inimíci : * statuísti in loco\n\nspatióso pedes meos.\nMiserére mei Dómine quó-\nniam tribulor : * conturbátus\nest in ira óculus meus, ánima\nmea, et venter meus :\nQuóniam defécit in dolóre\nvita mea : * et anni mei in gemítibus.",
+ "chars": 2341,
+ "word_count": 426,
+ "mean_conf": 90.02,
+ "weak_pct": 7.04,
+ "weak_words": [
+  [
+   53.9,
+   " przeparántis"
+  ],
+  [
+   6.6,
+   "revelàbit"
+  ],
+  [
+   34.9,
+   ",:"
+  ],
+  [
+   68.4,
+   "aetérnum."
+  ],
+  [
+   0.9,
+   "/"
+  ],
+  [
+   45.6,
+   "—"
+  ],
+  [
+   65.9,
+   "F"
+  ],
+  [
+   4.4,
+   "eduxisti"
+  ],
+  [
+   55.1,
+   "memóriz"
+  ],
+  [
+   0.0,
+   "laetitia."
+  ],
+  [
+   59.8,
+   ";:"
+  ],
+  [
+   19.1,
+   "cetérnum."
+  ],
+  [
+   43.9,
+   "Qui"
+  ],
+  [
+   1.3,
+   "utilitas"
+  ],
+  [
+   49.4,
+   "ND"
+  ],
+  [
+   69.3,
+   "laetitia"
+  ],
+  [
+   65.4,
+   ".À"
+  ],
+  [
+   69.1,
+   "zetérnum"
+  ],
+  [
+   64.6,
+   "€"
+  ],
+  [
+   50.6,
+   "refügii,"
+  ],
+  [
+   69.7,
+   "spí-"
+  ],
+  [
+   48.8,
+   "observántes"
+  ],
+  [
+   48.8,
+   "vanitátes,*"
+  ],
+  [
+   55.5,
+   "lzetábor"
+  ],
+  [
+   55.3,
+   "ánimam"
+  ],
+  [
+   69.9,
+   "|"
+  ],
+  [
+   69.9,
+   "niam"
+  ],
+  [
+   51.6,
+   "tribulor"
+  ],
+  [
+   26.9,
+   "||"
+  ],
+  [
+   63.2,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.03
+}

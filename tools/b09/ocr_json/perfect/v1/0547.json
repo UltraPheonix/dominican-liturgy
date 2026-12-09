@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 547,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "tÀMÓ—\nFERIA VI. 1N\n\nFicus enim non florébit : * et\nnon erit germen in víneis,\nMentiétur opus olivae : * et\narva non áfferent cibum.\nAbscindétur de ovili pecus : *\net non erit arméntum in prasépibus. /\n\nEgo autem in Dómino gaudébo : * et exsultábo in Deo\nJesu meo.\n\nDeus Dóminus  fortitudo\nmea: * et ponet pedes meos\nquasi cervórum.\n\nEt super excélsa mea deducet me victor * in psalmis canéntem.\n\nAna. Dum conturbáta fuerit\nànimma mea, Dómine, misericórdiæ memor eris,\n\nPsalmus 148.\n\nLaudate Dóminum de caelis : * laudáte eum in excélsis.\n\nLaudáte eum omnes Angeli\nejus : * laudáte eum omnes\nvirtutes ejus.\n\nLaudáte eum sol et luna : *\nlaudáte eum omnes stellae, et\nlumen.\n\nLaudáte eum caeli cælórum :*\net aquae omnes, qua super\ncelos sunt, laudent nomen\n\nDómini.\n\nQuia ipse dixit, et facta\nsunt ;*ipse mandávit, et creáta\nsunt.\n\nStátuit ea in cetérnum, et in\nseculum saeculi : * præcéptum pósuit, et non præteribit.\n\nLaudáte Dóminum de terra,*\ndracónes, et omnes abyssi.\n\nlgnis, grando, nix, glácies,\n\nSpiritus procellárum : * qua\nfáciunt verbum ejus :\n\nMontes, et omnes colles : *\nligna fructífera,et omnes cedri\n\nBéstiæ, et univérsa pécora : *\nm\n\nserpéntes, et vólucres pennáue:\n\nReges terræ, et omnes pópuli : * principes, et omnes\njudices terrae.\n\nJuvenes, et vírgines : senes\ncum junióribus laudent nomen\nDómini : * quia exaltátum est\nnomen ejus solius.\n\nConféssio ejus super caelum,\net terram : * et exaltávit cornu pópuli sui.\n\nHymnus ómnibus sanctis\nejus : * filiis Israel, pópulo\nappropinquánti sibi.\n\nPsalmus 149.\nAN'rATE Dómino cánticum\nnovum : * laus ejus in ec-\n\nclésia sanctórum.\n\nLætétur Israel in eo, qui fecit\neum : * et filii Sion exsultent\nin rege suo.\n\nLaudent nomen ejus in choro ; * in tympano, et psaltério\npsallant ei :\n\nQuia beneplácitum est Dómino in pópulo suo : * et exaltábit mansueétos in salutem.\n\nExsultábunt sancti in glória : * lætabuntur in cubilibus\nSil.\n\nExaltatiónes Dei in gutture\neórum : * et gládii ancipites\nin mánibus eórum :\n\nAd faciéndam vindictam in\nnatiónibus : * increpatiónes in\npópulis.\n\nAd alligándos reges eórum\nin compédibus : * et nóbiles\neórum in mánicis férreis.\n\nUt fáciant in eis judicium\nconscriptum : * glória hæc est\nómnibus sanctis ejus.\n\nPsalmus 150.\n\n\"* AUDATE Dóminum in san-\n\nctis ejus : * laudáte eum\nin firmaménto virtutis ejus.",
+ "chars": 2296,
+ "word_count": 414,
+ "mean_conf": 88.92,
+ "weak_pct": 8.21,
+ "weak_words": [
+  [
+   0.0,
+   "tÀMÓ—"
+  ],
+  [
+   69.5,
+   "1N"
+  ],
+  [
+   38.6,
+   "——"
+  ],
+  [
+   67.5,
+   "florébit"
+  ],
+  [
+   64.4,
+   ":"
+  ],
+  [
+   30.3,
+   "pra-"
+  ],
+  [
+   0.0,
+   "/"
+  ],
+  [
+   52.8,
+   "mea:"
+  ],
+  [
+   52.8,
+   "*"
+  ],
+  [
+   67.2,
+   "füerit"
+  ],
+  [
+   57.7,
+   "ànimma"
+  ],
+  [
+   36.6,
+   "córdize"
+  ],
+  [
+   27.0,
+   "cae-"
+  ],
+  [
+   47.3,
+   "|"
+  ],
+  [
+   53.3,
+   "cetérnum,"
+  ],
+  [
+   53.4,
+   "saeculi"
+  ],
+  [
+   43.3,
+   ":"
+  ],
+  [
+   55.6,
+   "Béstize,"
+  ],
+  [
+   43.3,
+   "m"
+  ],
+  [
+   41.5,
+   "terrze,"
+  ],
+  [
+   42.9,
+   "terrae."
+  ],
+  [
+   45.9,
+   "Dómini"
+  ],
+  [
+   51.3,
+   "exaltátum"
+  ],
+  [
+   24.5,
+   "solius."
+  ],
+  [
+   69.6,
+   "caelum,"
+  ],
+  [
+   45.7,
+   "filiis"
+  ],
+  [
+   43.4,
+   "AN'rATE"
+  ],
+  [
+   50.4,
+   ";"
+  ],
+  [
+   61.8,
+   "ei"
+  ],
+  [
+   49.1,
+   "mansueétos"
+  ],
+  [
+   40.7,
+   "Exsultábunt"
+  ],
+  [
+   0.0,
+   "Sil."
+  ],
+  [
+   40.4,
+   "\"*"
+  ],
+  [
+   67.0,
+   "san-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

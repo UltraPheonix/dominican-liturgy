@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 230,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "148 AD COMDP]\n\nAD COMPLETORIUM.\n\nDicto Tube domne benedicere., subjungatur Benedictio\nNoctem quiétam et finem perféctum tribuat nobis omnipotens et miséricors Dóminus.\nFy. Amen,\n\nLectio. l. Petri, 5.\nRATREs ; Sóbrii estóte, et\nvigiláte : quia adversárius\n\nvester diabolus tamquam leo\nrugiens circuit, quærens quem\ndévoret : cui resistite fortes in\nfide. Tu autem Dómine miserére nostri. N'. Deo grátias.\n\nWF. Adjutórium nostrum in nómine Dómini, B. Qui fecit caelum et terram.\n\nDicto Pater noster. secreto,\nsubdatur a Przelato :\n\nConfiteor Deo omnipo-\n\nténti, et beátæ Mariæ semper Virgini, et beáto Domínico\nPatri nostro, et ómnibus Sanctis, et vobis Fratres : quia.\npeccávi nimis cogitatióne, lo-\ncutióne, ópere et omissióne,\nmea culpa : precor vos oráre\npro me,\n\nChorus autem dicat :\n\nISEREATUR tui omnipo-\n\ntens Deus, et dimittat tibi\nómnia peccáta tua : líberet te\nab omni malo, salvet, et confírmet in omni ópere bono, et\nperducat te ad vitam ætérnam. Respondeat Praelatus :\nAmen.\n\nPostea Chorus replicet :\n\nConfiteor Deo omnipotén-\n\nti, et beátæ Mariæ semper\nVirgini, et beáto Domiínico\nPatri nostro, et ómnibus SanM UM a\nLE'TORIUM.\n\na. * b C ÉNGR\nctis, et tibi Pater : quia peccáyi\nnimis cogitatióne, locutióne\nópere et omissióne, mea culpa :\nprecor te oráre pro me, j\n\nQuo finito, Praelatus dicat\nAbsolutionem :\n\nISEREATUR vestri omni.\n\nL potens Deus, et dimittat\nvobis ómnia peccáta vestra :\nliberet vos ab omni malo, salvet, et confirmet in omni ópere\nbono, et perducat vos ad vitam\nætérnam, E. Amen.\n\n* Quando autem Frater solus\ndicit Completorium, dicat sic :\n\nConfiteor Deo omnipo-\n\nténti, et beátæ  Maríe\nsemper Vírgini, et beáto Domínico Patri nostro et ómnibus Sanctis : quia peccávi nimis cogitatióne,  locutióne,\nópere et omissióne, mea culpa:\nprecor beátam Maríam semper\nVirginem, et beátum Domin\ncum Patrem nostrum, et ofmnes Sanctos oráre pro me.\n\nISEREATUR mei omnípo-\n\ntens Deus, et dimittat mihi ómnia peccáta mea : liberet\nme ab omni malo, salvet, et\nconfirmet in omni ópere bono,\net perducat me ad vitam æternam. Amen.\n\nDeinde dicatur :\n\nY.Convérte nos Deus salutris noster, ly. Et avérte iram\ntuam a nobis.\n\nY. Deus in adjutórium meu\ninténde. R. Dómine ad adj\nvándum me festína. Glória Patri, et Filio, et Spiritul sancto.\nSicut erat in principio, et nunc\net semper, et in sæcula saecu\nlórum. Amen. Alleluta.",
+ "chars": 2336,
+ "word_count": 405,
+ "mean_conf": 86.46,
+ "weak_pct": 12.59,
+ "weak_words": [
+  [
+   21.8,
+   "COMDP]"
+  ],
+  [
+   37.2,
+   "Tube"
+  ],
+  [
+   29.9,
+   "Fy."
+  ],
+  [
+   69.4,
+   "rügiens"
+  ],
+  [
+   16.1,
+   "queerens"
+  ],
+  [
+   48.4,
+   "N'."
+  ],
+  [
+   27.9,
+   "WF."
+  ],
+  [
+   46.6,
+   "B."
+  ],
+  [
+   67.3,
+   "Deo"
+  ],
+  [
+   44.2,
+   "Marize"
+  ],
+  [
+   39.6,
+   "beáto"
+  ],
+  [
+   40.4,
+   "perducat"
+  ],
+  [
+   56.6,
+   "Respondeat"
+  ],
+  [
+   45.2,
+   "Praelatus"
+  ],
+  [
+   55.3,
+   "|"
+  ],
+  [
+   61.6,
+   "beátze"
+  ],
+  [
+   59.3,
+   "Domiínico"
+  ],
+  [
+   31.8,
+   "M"
+  ],
+  [
+   34.2,
+   "UM"
+  ],
+  [
+   19.6,
+   "a"
+  ],
+  [
+   11.7,
+   "LE'TORIUM."
+  ],
+  [
+   44.6,
+   "a."
+  ],
+  [
+   18.8,
+   "*"
+  ],
+  [
+   68.1,
+   "b"
+  ],
+  [
+   17.5,
+   "C"
+  ],
+  [
+   0.0,
+   "ÉNGR"
+  ],
+  [
+   66.7,
+   "peccáyi"
+  ],
+  [
+   20.9,
+   "Praelatus"
+  ],
+  [
+   67.7,
+   "omni"
+  ],
+  [
+   67.7,
+   "malo,"
+  ],
+  [
+   57.7,
+   "confirmet"
+  ],
+  [
+   16.6,
+   "zetérnam,"
+  ],
+  [
+   32.9,
+   "E."
+  ],
+  [
+   64.9,
+   "beátz"
+  ],
+  [
+   2.2,
+   " Maríe"
+  ],
+  [
+   14.9,
+   "Domin"
+  ],
+  [
+   18.4,
+   "ofm-"
+  ],
+  [
+   62.9,
+   "omnípo-"
+  ],
+  [
+   50.2,
+   "mi-"
+  ],
+  [
+   57.2,
+   "confirmet"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.26
+}

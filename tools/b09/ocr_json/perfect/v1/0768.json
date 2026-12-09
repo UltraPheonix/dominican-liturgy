@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 768,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "682 DOM. II. POST OCT, PASCI\n\nCapitulum. Genes. 49.\nENEDICTIONES patris tui\nconfortátæ sunt benedi-\n\nctiónibus patrum ejus : donec\n\nveniret  desidérium  cóllium\nsternórum : fiant in cápite\n\nJoseph, et in vértice Nazaræi\n\ninter fratres suos.\n\nHymnus.\n\nT* Joseph célebrent ágmina\ncaelitum,\n\nTe cunctirésonent Christiadum\nchori,\n\nQui clarus méritis junctus es\ninclytae\n\nCasto fcedere Vírgini.\n\nALMO cum tumidam gérmine cónjugem\nAdmírans, dubio tángeris ánxius,\nAfflátusuperi FláminisAngelus\nConcéptum Puerum docet.\n\nTu natum Dóminum stringis, ad éxteras\n\nJEgypti prófugum tu séqueris\nplagas :\n\nAmíssum Sólymis quæris, et\ninvenis,\n\nMiscens gáudia flétibus.\n\nPosT mortem réliquos mors\npia cónsecrat,\nPalmámque eméritos glória\nsuscipit :\nTu vivens, Superis par, frueris\nDeo,\nMira sorte beátior.\n\nNoRIs summa Trias parce\nprecántibus,\nDa Joseph méritis sídera scándere :\n\nH/E, PATROCINII S. JOSEPH,\n\nNNCE T -\nUt tandem líceat nos tibi pér.\npetim\nGratum prómere cánticum,\nAmen,\n\nW. Amávit eum Dóminus et\nornávit eum, aileluia. Rz Sto.\nlam glórie índuit eum, alle.\nluia.\n\nAd Magnificat Ana. Fili quid\nfecísti nobis sic? Ecce Pater\ntuus et ego doléntes quærebámus te, alleluia,\n\nOratio,\n\nDs qui ineffabili provi.\n\ndéntia beátum Joseph sanctissimæ Genitricis tuæ Sponsumelíigere dignátuses : praesta,\nquaesumus, ut quem protectórem venerámur in terris, intercessórem habére mereámur in\ncaelis. Qui vivis.\n\nAd Memoriam Dominica ij.\npost Octavam Pascha in ij. Vesperis Ana. Iterum autem vidébo vos, et gaudébit cor vestrum, alleluia : et gáudium\nvestrum nemo tollet à vobis,\nalletuia.\n\nX. Mane nobiscum Dómine,\nalleluia. Rp. Quóniam advesperáscit, alleluia.\n\nOratio.\n\nDeus, qui errántibus, ut in\n\nviam possint redíre justítiæ, veritátis tuæ lumen osténdis : da cunctis, qui christiána\nprofessióne censéntur, et illa\nrespuere quæ huic inimíca sunt\nnómini, et ea, quæ sunt apta,\nsectári. Per.",
+ "chars": 1876,
+ "word_count": 295,
+ "mean_conf": 85.88,
+ "weak_pct": 12.54,
+ "weak_words": [
+  [
+   31.2,
+   "DOM."
+  ],
+  [
+   31.2,
+   "II."
+  ],
+  [
+   48.7,
+   "benedi-"
+  ],
+  [
+   60.9,
+   " desidérium"
+  ],
+  [
+   48.2,
+   "sternórum"
+  ],
+  [
+   47.8,
+   "Nazarzei"
+  ],
+  [
+   66.7,
+   "caelitum,"
+  ],
+  [
+   0.0,
+   "inclytae"
+  ],
+  [
+   63.2,
+   "Vírgini."
+  ],
+  [
+   69.0,
+   "Afflátusüperi"
+  ],
+  [
+   64.4,
+   "gáudia"
+  ],
+  [
+   21.3,
+   "suscipit"
+  ],
+  [
+   23.4,
+   "NoRIs"
+  ],
+  [
+   60.2,
+   "——"
+  ],
+  [
+   37.0,
+   "H/E,"
+  ],
+  [
+   8.3,
+   "NNCE"
+  ],
+  [
+   33.6,
+   "T"
+  ],
+  [
+   33.6,
+   "-"
+  ],
+  [
+   39.7,
+   "||"
+  ],
+  [
+   45.4,
+   "Sto."
+  ],
+  [
+   25.3,
+   "glórie"
+  ],
+  [
+   45.5,
+   "alle."
+  ],
+  [
+   6.2,
+   "quzrebá-"
+  ],
+  [
+   31.2,
+   "ineffabili"
+  ],
+  [
+   29.2,
+   "provi."
+  ],
+  [
+   31.7,
+   "ctissimze"
+  ],
+  [
+   0.0,
+   "Genitricis"
+  ],
+  [
+   62.5,
+   "tuze"
+  ],
+  [
+   67.9,
+   "sumelíigere"
+  ],
+  [
+   42.0,
+   "caelis."
+  ],
+  [
+   6.2,
+   "Pascha"
+  ],
+  [
+   14.5,
+   "allelüia"
+  ],
+  [
+   62.8,
+   "alletüia."
+  ],
+  [
+   65.6,
+   "allelüia."
+  ],
+  [
+   41.9,
+   "Rp."
+  ],
+  [
+   62.1,
+   "justí-"
+  ],
+  [
+   41.0,
+   "quae"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.73
+}

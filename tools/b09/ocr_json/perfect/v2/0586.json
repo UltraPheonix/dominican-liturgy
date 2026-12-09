@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 586,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "504 DIE XXXI. MAI. R.\n\nIN LI. NOCTURNO.\n\nDe Epístola beàti Pauli\nApóstoli ad Romános.\nLectio j. Cap. 10.\n\n«NIS legis, Christus, ad\n\njustitiam omni credénti,\nMóyses enim scripsit, quóniam\njustitiam, quæ ex lege est, qui\nfécerit homo, vivet in ea. Quae\nautem ex fide est justítia, sic\ndicit : Ne dixeris in corde tuo :\nQuis ascéndet in cœlum? id\nest, Christum deducere ; Aut\nquis descéndet in abyssum?\nhoc est, Christum a mórtuis\nrevocare, Sed quid dicit Scriptura? Prope est verbum in\nore tuo, et in corde tuo : hoc\nest verbum fídei, quod praedicámus,\n\nLectio ij.\n\nMNIS enim, quicumque inOQ vocáverit nomen Dómini,\nsalvus erit. Quómodo ergo invocábunt, in quem non credidérunt? Aut quómodo credent\nei, quem non audiérunt? Quómodo autem áudient sine prædicánte? Quómodo vero prædicábunt nisi mittántur? sicut\nscriptum est : Quam speciósi\npedes evangelizántium pacem,\nevangelizantium bona! Sed\nnon omnes obédiunt Evangélio. Isaias enim dicit : Dómine\nquis crédidit auditui nostro?\nErgo fides ex audítu, auditus\nautem per verbum Christi,\n\nLectio iij.\n\nED dico : Numquid non au-\n\ndiérunt? Et quidem in omnem terram exivit sonus eórum, et in fines orbis terrae\nverba eórum. Sed dico : Numquid Israel non cognóvit? Pri-\nmus Moyses dicit : Ego ad\nzemutatiónem vos adducam in !.\n——— ———.\nJACOBI SALOMONII.\n\nnon gentem : in gentem insi.\npiéntem, in iram vos mittam,\nIsaías autem audet, et dicit :\nInvéntus sum a non quzrég.\ntibus me : palam appárui iis\ngui me non interrogábant, Ad\nIsrael autem dicit : Tota die\nexpándi manus mezs ad pópu.\nlum non credéntem, et contradicéntem.\n\nIN H. NOCTURNO.\nLectio iv.\nACOBUS Salomónius Véne.\nJus nobilissima familia naus, in ipso ineuntis ætátis\nflore paréntibus orbátus, sub\návim disciplina miríficos in\nlitteris ac pietáte progréssus\nfecit. Evangélico accépto consilio, ut nudus nudum Chri.\nstum sequerétur, património in\npáuperes distributo, Prædicatórum Ordinem elégit : in quo\nsexaginta sex annis sanctissime\nvixit, sola contemptióne voluptátis, contentióne virtutis, ad\nsancti l'atris Domínici exémplar totum in sese expriméndum aspirans.\nLectio v.\nUMILITATEM Adeo cóluit,\nut virtutes omnes, ac mirácula, quæ ex divina liberalitáte patrábat, diligénter abscónderet : caritáte in Deum\net próximos, praecipue páuperes, ita ardébat, ut Pater pàuperum sólito dicerétur. In assidua divinárum rerum meditatióne summa ánimi voluptáte\nperfundebátur, ac. sepe in éxtasim raptus, immóbilis omnino subsistébat. In ore ejus\nnonnísi Deus, ac divína versabántur : hinc sæpe illud sancti\nHierónymi usurpábat : Felix\nlingua, quæ nonnísi de divinis",
+ "chars": 2565,
+ "word_count": 432,
+ "mean_conf": 88.29,
+ "weak_pct": 7.41,
+ "weak_words": [
+  [
+   35.1,
+   "LI."
+  ],
+  [
+   0.7,
+   "«NIS"
+  ],
+  [
+   60.1,
+   "justitiam"
+  ],
+  [
+   0.0,
+   "revocare,"
+  ],
+  [
+   69.8,
+   "Sed"
+  ],
+  [
+   42.1,
+   "OQ"
+  ],
+  [
+   31.7,
+   "prze-"
+  ],
+  [
+   22.1,
+   "evangelizantium"
+  ],
+  [
+   62.3,
+   "Evangé-"
+  ],
+  [
+   0.0,
+   "terrae"
+  ],
+  [
+   60.5,
+   "Moyses"
+  ],
+  [
+   0.0,
+   "zemutatiónem"
+  ],
+  [
+   29.7,
+   "!."
+  ],
+  [
+   17.6,
+   "———."
+  ],
+  [
+   44.9,
+   "quzrég."
+  ],
+  [
+   67.0,
+   "pópu."
+  ],
+  [
+   66.4,
+   "zetátis"
+  ],
+  [
+   47.1,
+   "ávim"
+  ],
+  [
+   62.7,
+   "ac"
+  ],
+  [
+   33.9,
+   "silio,"
+  ],
+  [
+   0.0,
+   "Chri."
+  ],
+  [
+   60.7,
+   "Przedica-"
+  ],
+  [
+   10.4,
+   "sanctissime"
+  ],
+  [
+   0.0,
+   "Adeo"
+  ],
+  [
+   43.4,
+   "divina"
+  ],
+  [
+   57.8,
+   "litáte"
+  ],
+  [
+   39.2,
+   "patrábat,"
+  ],
+  [
+   54.0,
+   "pàu-"
+  ],
+  [
+   67.0,
+   "divinárum"
+  ],
+  [
+   0.0,
+   "sepe"
+  ],
+  [
+   70.0,
+   "In"
+  ],
+  [
+   18.2,
+   "quae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.63
+}

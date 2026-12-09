@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1260,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "II74 DIE XX!II. MAII. B. LUDO\n\nOfficium perpétuis futuris haberétur tempóribus. Verum\nquia ejus institutio sub ritu\nTrium Lectiónum, prout ab\ninítio ordináta fuerat, ob multitudinem festivitátum majóris\nsolemnitátis occurréntium, fere\njam obsoléta remanébat : ne\ntanti beneficii memória ab\nómnium Fratrum Prædicatórum córdibus excíderet, Leo\nDuodécimus Póntifex Máximus benígne indulsit ut sub\nritu Toto Duplici ab univérso\nOrdine deínceps celebrarétur.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Matthæum. Cap. 10.\nD illo témpore : Dixit Jesus.\n\ndiscipulis suis : Cum persequéntur vos in civitáte ista,\nfugite in áliam. Tu autem Dómine.\n\nDIE XXIII. MAII.\n\nB. LUDOVICI MARI/E\nGRIGNON DE MONTFORT\nCONF. ORD. PR/ED.\nDUPLEX.\n\nT In utrisque Vesperis et\nante Laudes Y. Ora pro nobis\nbeáte Ludovíce María, alleluia. Ey. Ut digni efficiámur\npromissiónibus Christi, alleluia, Oratio.\nDis qui beátum Ludoví-\n\ncum Maríam  Confessórem tuum Crucis mystérii et\nsanctissimi Rosárii praecónem\neximium effecísti, ac nova per\neum familia Ecclésiam fecundásti : ejus méritis et intercessione concéde ut per unigéniti Filii tui vitam, mortem ac\nresurrectiónem, salutis ætér-\n— MÀ\nVICI MARI/E DE MONTFORT,\n\n. \"ur 7T xum\nna praemia consequámur, per\neumdem.\n\nIN NOCTURNO.\nLectio j. Beátus vir. de Com.\nmuni unius Confessoris non\nPontificis, pag. 81*.\nLectio ij.\nT oveos María Grignon\nin Británnize Minóris pago\nMontfort, a quo nomen sum.\npsit, anno millésimo sexcen.\ntésimo septuagésimo tértio,\npridie Kaléndas Februárii, ex\nnobilibus piísque paréntibus\nnatus est. Duodécimum an.\nnum agens, in Rhedonénsi col.\nlégio Societátis Jesu collocá.\ntus, talem sese jugiter præbuit,\nut non raro ab ipsis magístris\nin exémplum pietátis ac sedulitátis discipulis darétur. Emén.\nso philosophíæ currículo, et in\nminóri sancti Sulpícii semi.\nnário Lutétize Parisiórum recéptus, ómnium virtutum magister habéri ccepit. Sacerdótio initiátus, sacris expeditiónibus óperam dedit, et quamplurima Nannétis, Parísiis ac\nPictávii, caritátis et apostólici\nzeli monuménta édidit. Graviórum labórum cupidus, cum\ninfidélibus pópulis Christum\npraedicáre constituísset, Romam ádiit, et Cleménti Undécimo mentem suam apéruit.\nA quo tamen audívit se ad\nGálliæ pótius quam ad barbarórum salutem curándam a\nDeo seléctum fuisse, ac potíssimum ut advérsus invalescéntes erróres dimicáret. Pontificis verbis excitátus, et Mis\nsionárii apostólici munere auctus, revérsus est in Gálliam :\nubi sacro huic ministério,\nquoad vixit, se plane devóvil.\nui———— À——",
+ "chars": 2490,
+ "word_count": 386,
+ "mean_conf": 87.05,
+ "weak_pct": 10.62,
+ "weak_words": [
+  [
+   61.9,
+   "II74"
+  ],
+  [
+   59.0,
+   "XX!II."
+  ],
+  [
+   69.6,
+   "MAII."
+  ],
+  [
+   49.5,
+   "festivitátum"
+  ],
+  [
+   55.5,
+   "solemnitátis"
+  ],
+  [
+   58.1,
+   "Secündum"
+  ],
+  [
+   53.4,
+   "Matthzum."
+  ],
+  [
+   55.7,
+   "discipulis"
+  ],
+  [
+   59.7,
+   "MAII."
+  ],
+  [
+   52.0,
+   "MARI/E"
+  ],
+  [
+   1.7,
+   "PR/ED."
+  ],
+  [
+   29.7,
+   "T"
+  ],
+  [
+   50.7,
+   "Ey."
+  ],
+  [
+   35.6,
+   " Confessó-"
+  ],
+  [
+   51.4,
+   "praecónem"
+  ],
+  [
+   61.4,
+   "cessione"
+  ],
+  [
+   66.5,
+   "zetér-"
+  ],
+  [
+   41.8,
+   "—"
+  ],
+  [
+   45.6,
+   "MÀ"
+  ],
+  [
+   0.0,
+   "VICI"
+  ],
+  [
+   42.8,
+   "."
+  ],
+  [
+   51.0,
+   "\"ur"
+  ],
+  [
+   47.1,
+   "7T"
+  ],
+  [
+   0.0,
+   "xum"
+  ],
+  [
+   70.0,
+   "na"
+  ],
+  [
+   18.3,
+   "T"
+  ],
+  [
+   0.0,
+   "oveos"
+  ],
+  [
+   45.1,
+   "Británnize"
+  ],
+  [
+   51.6,
+   "collocá."
+  ],
+  [
+   9.4,
+   "discipulis"
+  ],
+  [
+   62.0,
+   "gister"
+  ],
+  [
+   67.9,
+   "praedicáre"
+  ],
+  [
+   62.0,
+   "audívit"
+  ],
+  [
+   19.5,
+   "Gállize"
+  ],
+  [
+   26.2,
+   "fuisse,"
+  ],
+  [
+   59.5,
+   "potís-"
+  ],
+  [
+   57.1,
+   "Mis"
+  ],
+  [
+   56.7,
+   "au-"
+  ],
+  [
+   45.9,
+   "devóvil."
+  ],
+  [
+   0.0,
+   "ui————"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.48
+}

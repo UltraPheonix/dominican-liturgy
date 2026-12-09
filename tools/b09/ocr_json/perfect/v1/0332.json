@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 332,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "246 IN EPIPHA.\n\nDicatur Canticum Te Deum\nlaudámus.\n\nAnte Laudes Y. Puer natus\nest nobis. HN. Et filius datus\nest nobis.\n\nAD LAUDES.\n\nSuper Psalmos sola Ana. O\nadmirábile commércium! Creátor géneris humáni animátum\ncorpus sumens de Vírgine nasci dignátus est : et procédens\nhomo sine sémine, largitus est\nnobis suam Deitátem. Psalmus\nDóminus regnávit. cum ceteris, pag. 17.\n\nCapitulum Multifáriam.,\nHymnus A solis ortus cárdinc., Y. Benedictus qui venit.,\nad Benedictus Ana. Revértere.\n\nIN EPIPHAN\n\nTOTUM |!\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Ante\nluciferum génitus et ante sæcula Dóminus Salvátor noster\nhódie mundo appáruit. Psalmus Laudáte pueri. cum ceteris, pag. 145.\n\nCapitulum: Isaiae 60.\nQuRerillumináre Jerusalem :\n\nquia venit lumen tuum, et\nglória Dómini super te orta\nest.\n\nNR. In colámbze spécie Spiritus sanctus visus est, patérna\nvox audita est : * Mic est Fi.\nlius meus diléctus, in quo mihi\nbene complácui. Y. Caeli a érti sunt super eum, et vox Patris intónuit.— Hic est. Glória.\nHic est.\n—R—— SM\n\nNIA DOMINI.\n\n*  —M Á— —ÁÀÓ\n\net Oratio Corda nostra.,\npag. 243.\n\nNonffit Memoria B. Maria y\n\n! AD PRETIOSA.\nLegendum est de Constitutio.\nnibus.\n. AD PRIMAM.\nAna. O admirábile commi.\ncium., ut in Laudibus.\nCapitulum Regi Sæculórum\nimmortáli. HN. Jesu Christe,\ncum Y. Qui natus es de Virgine Mariía., Preces et Oratio\nIn hac hora.\n\nAD TERTIAM,\nSEXTAM ET NONAN.\nAntiphonæ, Capitula, RN. et\n\nVV. ut pag. 244. Oratio Corda\nnostra., ibidem.\n\nut\n\nNIA. DOMINI.\n\nDUPLEX.\n\nHymnus.\n\nHos Heródes impie ——\nChristum veníre quid times?\nNon éripit mortália\nQui regna dat cæléstia.\nIbANT Magi, quam vide\nrant,\nStellam sequéntes præviam :\nLumen requírunt lumine,\nDeum faténtur munere.\nLAVACRA puri gurgitis\nCæléstis Agnus áttigit :-\nPeccáta, quæ non détulit,\nNos abluéndo sustulit.\nNOVUMN genus poténtiæ :\nAquae rubéscunt hydriæ,\nVinumque jussa fundere,\nMutávit unda oríginem.\nrZ",
+ "chars": 1876,
+ "word_count": 314,
+ "mean_conf": 86.45,
+ "weak_pct": 13.38,
+ "weak_words": [
+  [
+   20.8,
+   "EPIPHA."
+  ],
+  [
+   34.8,
+   "HN."
+  ],
+  [
+   37.2,
+   "commércium!"
+  ],
+  [
+   37.2,
+   "Creá-"
+  ],
+  [
+   20.7,
+   "Aha."
+  ],
+  [
+   57.1,
+   "luciferum"
+  ],
+  [
+   63.3,
+   "sze-"
+  ],
+  [
+   0.0,
+   "QuRerillumináre"
+  ],
+  [
+   47.3,
+   "NR."
+  ],
+  [
+   63.9,
+   "Mic"
+  ],
+  [
+   30.4,
+   "Fi."
+  ],
+  [
+   22.9,
+   "—R——"
+  ],
+  [
+   58.4,
+   "SM"
+  ],
+  [
+   0.0,
+   " —M"
+  ],
+  [
+   17.5,
+   "Á—"
+  ],
+  [
+   23.1,
+   "—ÁÀÓ"
+  ],
+  [
+   64.1,
+   "||et"
+  ],
+  [
+   56.8,
+   "nostra.,"
+  ],
+  [
+   52.5,
+   "Maria"
+  ],
+  [
+   49.2,
+   "!"
+  ],
+  [
+   35.1,
+   "Constitutio."
+  ],
+  [
+   38.6,
+   "."
+  ],
+  [
+   64.0,
+   "Aha"
+  ],
+  [
+   62.8,
+   "commi."
+  ],
+  [
+   54.5,
+   "Capitulum"
+  ],
+  [
+   62.3,
+   "HN."
+  ],
+  [
+   56.3,
+   "Vir-"
+  ],
+  [
+   59.7,
+   "Mariía.,"
+  ],
+  [
+   45.4,
+   "NONAN."
+  ],
+  [
+   5.3,
+   "RN."
+  ],
+  [
+   43.9,
+   "VV."
+  ],
+  [
+   64.7,
+   "NIA."
+  ],
+  [
+   19.6,
+   "Hos"
+  ],
+  [
+   36.3,
+   "——"
+  ],
+  [
+   29.4,
+   "IbANT"
+  ],
+  [
+   43.3,
+   "Czeléstis"
+  ],
+  [
+   29.7,
+   ":-"
+  ],
+  [
+   66.4,
+   "quae"
+  ],
+  [
+   58.5,
+   "détulit,"
+  ],
+  [
+   33.8,
+   "süstulit."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.77
+}

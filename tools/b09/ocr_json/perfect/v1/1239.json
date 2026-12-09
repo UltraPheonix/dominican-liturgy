@@ -1,0 +1,84 @@
+{
+ "volume": 1,
+ "pdf_page": 1239,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "DIE X. MAII. S. ANTO\n\n—M . . .\nAd Memoriam in j. Vesperis\nAna. Filiae Jerusalem venite,\net vidéte Mártyrem cum co-\nróna, qua coronávit eum Dóminus in die solemnitátis et\nletítiæ, alleluia, alleluia.\ny. Letámini in Dómino et\nexsultáte justi, alleluia. fy. Et\nloriámini omnes recti corde,\nalleluia. Oratio.\nA, quaesumus omnípotens\nDeus : ut qui beatórum\nMártyrum tuórum Gordiáni et\nEpímachi solémnia cólimus,\neórum apud te intercessiónibus adjuvémur. Per.\n\nAD MATUTINUM.\nInvitatorium. Adorémus Sa.\ncerdótem magnum Christum,\n* [n solemnitáte sancti Przesulis Antonini, alleluia.\n\nHymnus.\nTRE noctis obscuritas\nAntoníni fulgóribus\nFugátur, qui prodigiis\nVitae et signórum rádiat :\nVIRGINITATE níveus,\nDoctrínæ luce spléndidus,\nPraesul et pastor óptimus,\nClarum virtutis spécimen.\nPAUPER amávit páuperes,\nIn miseros miséricors,\nIntrépidus in pérditos,\nPlusquam mitis in humiles.\nQuAM potens apud Dóminum,\nQui mortis jura subruit,\nIn hanc lucem dum révocat\nMortis revínctum néxibus!\nDuz ultimze Strophæ, sive\nempore Resurrectionis, sive\nTempore Ascensionis, ut in\nymno j. Vesperarum.\n\nIN NOCTURNO.\n\nAa. Beátus Antonínus a\nPueritia in Praedicatórum Or-\n\nDine plantátus, fructum póstea\n\nPRAED., f, — 32\n\nsanctitátis et doctrínæ dedit,\nalleluia. Psalmi ex j. Nocturno\nde Communi unius Confessoris, pag. 68*.\n\nAna. Dum non posset a se\nprojicere jugum  przesulátus,\npradicávit præcéptum Dómini, constitutus in monte sancto\nejus, alleluia.\n\nAna. Non dormívit neque\nsoporátus est, cum Dóminus\nad sacerdótium caputejusexaltávit, alleluia.\n\nX. Amávit eum Dóminus et\nornávit eum, alleluia. ly. Stolam glóriæ induit eum, alleluia.\n\n* Benedictiones secundum\nordinem Nocturnorum, scilicet\nDominica, Feria secunda et\nFeria quinta Benedictio Benedictióne perpétua. cum ceteris\nduabus; Feria tertia et Feria\nsexta Benedictio Deus Pater\nomnípotens, cum ceteris duabus; Feria quarta et Sabbato\nBenedictio Ille nos benedícat.\ncum ceteris duabus.\n\nDe libro Job.\n\nLectio j. Cap. 29.\nUANDO procedébam ad\nQue Civitátis, et in\nplatéa parábant cáthedram\nmihi : vidébant me juvenes, et\nabscondebántur : et senes assurgéntes stabant. Príncipes\ncessábant loqui, et dígitum\nsuperponébant ori suo. Vocem\nsuam cohibébant duces, et\nlingua eórum gutturi suo adhærébat. Auris áudiens beatificábat me, et óculus videns\ntestimónium reddébat mihi :\neo quod liberássem páuperem\nvociferántem, et pupillum, cui\nnon esset adjutor. Benedictio\nperituri super me veniébat, et\n\ncor víduæ consolátus sum.",
+ "chars": 2452,
+ "word_count": 376,
+ "mean_conf": 90.2,
+ "weak_pct": 4.52,
+ "weak_words": [
+  [
+   0.0,
+   "—M"
+  ],
+  [
+   58.2,
+   "|"
+  ],
+  [
+   40.9,
+   "letítize,"
+  ],
+  [
+   56.3,
+   "loriámini"
+  ],
+  [
+   39.4,
+   "Sa."
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   0.0,
+   "TRE"
+  ],
+  [
+   59.7,
+   "QuAM"
+  ],
+  [
+   37.4,
+   "Aa."
+  ],
+  [
+   32.6,
+   "Dine"
+  ],
+  [
+   39.4,
+   "PRAED.,"
+  ],
+  [
+   48.6,
+   "f,"
+  ],
+  [
+   53.9,
+   " przesulátus,"
+  ],
+  [
+   27.1,
+   "pradicávit"
+  ],
+  [
+   34.4,
+   "glórize"
+  ],
+  [
+   57.4,
+   "Que"
+  ],
+  [
+   57.5,
+   "Civitátis,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1185,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "DIE XXI. APRILIS. E. BAI\n\nexercitatiónibus — ponere, ut\nuantum posset étiam córporis necessitáti subtráheret.\n\nCetera fiant ut pag. 1096. et\nsequentibus notatum est.\n\nSECUNDA DIE\nINFRA OCTAVAM S. AGNETIS,\nTEMPORE PASCHALI.\n\nIN NOCTURNO.\n\nSuper Psalmos sola Ana. Ut\nvita Jesu manifestarétur in\ncarne sua, mortificatiónem\nejus jugiter Agnes in se circumtulit, alleluia.\n\nTres Psalmi et Y. de Commuuni unius Virginis, secundum\nordinem notatum pag. 1096.\n\n(Ex Brevi Clementis viij.)\nLectio iij.\n\nODESTIAM, obediéntiam,\n\nhumilitátem Agnes semper cóluit; mentis vero integritátem corporísque pudicitiam sic adamávit, ut ad tantum thesáurum facilius conservándum, tenéllum adhuc\ncorpusculum vigiliis ac jejuniis exercéret. Quare tantis\nillam virtutibus, ea præsértim ;ætáte, praeditam, non\nmodo ceteræ virgines et\n&equáles observábant, sed magistra étiam ipsam unice diligébat. Cum ad annum quartum décimum pervenísset, ita\njam cum Deo erat ánimo\narctíissimis caritátis vínculis\njuncta, ut sæpe inter precándum, nullis adminiculis nixa,\nCubito a terra tollerétur. Et ne\nlucérna ardens sub módio latéret, sed super candelábrum\nponerétur, Agnes, Dei nutu,\nad instituéndum novum sacrarum vírginum ccnóbium in\n\nóppido vulgo Procéno, cum\nsua magistra delécta est.\n\nCetera fiant ut pag. 1096. notatum est.\n\nDIE XXI. APRILIS.\n\nB. BARTHOLOMEI CERVERII\nMART. ORD. PR/ED.\nDUPLEX. Oratio.\n\nDeus, qui beátum Bartho-\n\nlomzeum insígnem fidei\npropugnatórem  effecísti, et\nmartyrii coróna sublimásti :\nda nobis ejus méritis et intercessióne crucem jugiter ferre,\nut cum ipso glóriæ tuæ mereámur esse partícipes. Per.\n\nIN NOCTURNO.\n\nLectio j. Exístimo. de Communi unius Martyris non Pontificis. pag. 49*.\n\nLectio ij.\n\nARTHOLOM.EUS Saviliáni in\nDicecési Taurinénsi ex ínclyta Cerveriórum gente natus\nest anno plus minus vigésimo\nsupra millésimum quadringentésimum. Adoléscens mundi\nvanitátem despíciens apostólicae. vitae instituta proféssus\nest in Ordine Prædicatórum,\nac tali spiritus fervóre virtutum ómnium exercitio et sacrárum disciplinárum cultui se\ndevóvit, ut brevi absolutum\nquoddam evangélicae perfectiónis spécimen et divinárum\nlitterárum doctissimus eváserit. Hinc docéndi munere sibi\nconcrédito summa cum laude\naliquándiu perfunctus, et Augustzte Taurinórum in sacra\nlacultátis magistrórum colléium cooptátus est. Hæc vero\nádeo perspécta Bartholomzet",
+ "chars": 2339,
+ "word_count": 357,
+ "mean_conf": 88.11,
+ "weak_pct": 8.12,
+ "weak_words": [
+  [
+   56.4,
+   "Á—"
+  ],
+  [
+   56.4,
+   "777"
+  ],
+  [
+   32.5,
+   "—"
+  ],
+  [
+   23.2,
+   "ponere,"
+  ],
+  [
+   54.9,
+   "Jesu"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   42.1,
+   "obediéntiam,"
+  ],
+  [
+   57.2,
+   "humilitátem"
+  ],
+  [
+   44.7,
+   ";zetáte,"
+  ],
+  [
+   53.5,
+   "praeditam,"
+  ],
+  [
+   31.7,
+   "&equáles"
+  ],
+  [
+   3.7,
+   "unice"
+  ],
+  [
+   25.5,
+   "arctíissimis"
+  ],
+  [
+   7.1,
+   "juncta,"
+  ],
+  [
+   3.1,
+   "adminiculis"
+  ],
+  [
+   54.8,
+   "ccnóbium"
+  ],
+  [
+   47.1,
+   "RTHOLOM/EI"
+  ],
+  [
+   38.9,
+   "CERVERH."
+  ],
+  [
+   37.4,
+   "|"
+  ],
+  [
+   0.0,
+   "BARTHOLOMEI"
+  ],
+  [
+   47.7,
+   "insígnem"
+  ],
+  [
+   50.9,
+   "ARTHOLOM.EUS"
+  ],
+  [
+   66.1,
+   "licae."
+  ],
+  [
+   4.1,
+   "spiritus"
+  ],
+  [
+   51.6,
+   "eváse-"
+  ],
+  [
+   56.7,
+   "münere"
+  ],
+  [
+   35.1,
+   "güstzte"
+  ],
+  [
+   55.6,
+   "Haec"
+  ],
+  [
+   62.0,
+   "Bartholomzet"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

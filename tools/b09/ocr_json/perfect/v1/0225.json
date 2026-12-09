@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 225,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "pe FERIA SEXTA A\n\n— n:\nConfiteántur tibi Dómine omnes reges terrae : * quia audié- |.\nrunt. ómnia verba oris tui :\nEt cantent in viis Dómini : *\nquóniam magna est glória Dó-\n\nmini.\n\nuóniam excélsus Dóminus,\net humília réspicit : * et alta a\nlonge cognóscit.\n\nSi ambulávero in médio tribulatiónis, vivificábis me : * et\nsuper iram inimicórum meórum extendísti manum tuam,\net salvum me fecit déxtera\ntua.\n\nDóminus retribuet pro me : *\nDómine misericórdia tua in saeculum : ópera mánuum tuárum\nne despícias.\n\nAna. Inconspéctu Angelórum\npsallam tibi Deus meus.\n\nPsalmus 138.\n\nI)\" probásti me, et cognovísti me : * tu cognovísti sessiónem meam, et resurrectiónem meam :\n\nIntellexísti cogitatiónes meas\nde longe : * sémitam meam, et\nfuniculum meum investigásti.\n\nEt omnes vias meas prazevidísti : * quia non est sermo in\nlingua mea.\n\nEcce Dómine tu cognovisti\nómnia novíssima et antíqua : *\ntu formásti me, et posuísti super me manum tuam.\n\nMirábilis facta est sciéntia tua\nex me : * confortáta est, et non\npótero ad eam.\n\nQuo ibo a spíritu tuo? * et\nquo a fácie tua fugiam? — .\n\nSi ascéndero in cœlum, tu illic es : * si descéndero n inférnum, ades. \"\n\nSi sumpsero pennas meas diluculo, * et habitávero in extré-.\nmis maris :\nAD VESPERASs. 139\n\nEtenim illuc manus tua deducet me : * et tenébit me déxtera\ntua.\n\nEt dixi : Fórsitan ténebrae\nconculcábunt me : * et nox\nilluminátio mea in delíciis\nmeis.\n\nQuia ténebre non obscurabuntur a te, et nox sicut dies\nilluminábitur : * sicut ténebræ\nejus, ita et lumen ejus.\n\nQuia tu  possedísti renes\nmeos : * suscepísti me de utero\nmatris meæ.\n\nConfitébor tibi quia terribiliter magnificátus es :* mirabilia\nópera tua, et ánima mea cognóscit nimis.\n\nNon est occultátum os meum\na te, quod fecisti in occulto : *\net substántia mea in inferióribus terrae.\n\nImperféctum meum vidérunt\nóculi tui, * et in libro tuo omnes scribéntur : * dies formabuntur, et nemo in eis.\n\nMihi autem nimis honorificáti\nsunt amíci tui Deus : * nimis\nconfortátus est principátus eórum.\n\nDinumerábo eos, et super\narénam multiplicabuntur : *\nexsurréxi, et adhuc sum tecum.\n\nSi occíderis Deus peccatóres : * viri sánguinum declináte a me :\n\nQuia dicitis in cogitatióne adl\naccípient in vanitáte civitátes\ntuas.\n\nNonne qui odérunt te Dómine\nóderam : * et super inimícos\ntuos tabescébam?\n\nPerfécto ódio óderam illos : *\net inimíci facti sunt mihi.\n\nProba me Deus, et scito cor\nmeum : * intérroga me, et cognósce sémitas meas.",
+ "chars": 2429,
+ "word_count": 451,
+ "mean_conf": 90.0,
+ "weak_pct": 5.32,
+ "weak_words": [
+  [
+   48.4,
+   "pe"
+  ],
+  [
+   13.6,
+   "—"
+  ],
+  [
+   23.1,
+   "n:"
+  ],
+  [
+   36.3,
+   "|."
+  ],
+  [
+   63.3,
+   "iram"
+  ],
+  [
+   0.0,
+   "funiculum"
+  ],
+  [
+   20.0,
+   "prazevidí-"
+  ],
+  [
+   46.2,
+   "cognovisti"
+  ],
+  [
+   65.8,
+   "."
+  ],
+  [
+   49.6,
+   "\""
+  ],
+  [
+   18.3,
+   "extré-."
+  ],
+  [
+   20.5,
+   "AD"
+  ],
+  [
+   37.1,
+   "VESPERASs."
+  ],
+  [
+   42.4,
+   "dedü-"
+  ],
+  [
+   63.5,
+   "*"
+  ],
+  [
+   63.5,
+   "et"
+  ],
+  [
+   45.9,
+   "ténebre"
+  ],
+  [
+   30.2,
+   "fecisti"
+  ],
+  [
+   14.3,
+   "terrae."
+  ],
+  [
+   59.6,
+   "occíderis"
+  ],
+  [
+   44.7,
+   "dicitis"
+  ],
+  [
+   31.6,
+   "adl"
+  ],
+  [
+   50.5,
+   "tabescébam?"
+  ],
+  [
+   68.3,
+   "Deus,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

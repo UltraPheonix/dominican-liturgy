@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 749,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "A MC i md\nIN COMPASSIONI\n\nRm ác mw\n\nriósa Resurrectióne tua ingens\ngáudium Vetificávit, Qui vivis. |.\n« Hodie in utrisque Vesperis |.\net Laudibus omittitur Memoria\nde Octava Annuntiationis, si\nCompassio infra eam inciderit. |.\n\nAD UTRUMQUE\n\nCOMPLETORIUM.\nSuper Psalmos: Ana. Virgo\nMaria, non est ulla similem\nasa dolórem inter mulieres,\ndum crucifíxum cernis mori\nFilium. Ora pro nobis pia Dei\nGénitrix.\nIn ine Hymni Christe, qui\nlux es et dies. dicantur duæ\nStrophæ. Pii Maríæ sérvuli, et\nSit summa Christo glória., ut\nin primis Vesperis.\nAd Nunc dimittis Ana. Sub\ntuum praesidium | confugimus\nsancta Dei Génitrix : nostras\ndeprecatiónes ne despícias in\nnecessitátibus : sed a periculis cunctis libera nos semper,\nVirgo benedicta.\n\nAD MATUTINUM.\n\nInvitatorium. Cum María Vírgine venite plorémus : * Ac in\ncruce pósitum Jesum adorémus.\nHymnus Mentes juvet fidélium., ut in j. Vesperis.\n\nIN I. NOCTURNO.\nPsalmus 6.\nOMINE, ne in furóre tuo\nárguas me, * neque in ira\ntua corripias me,\nMiserére mei Dómine quóniam infirmus sum : * sana\nme Dómine quóniam conturbáta sunt ossa mea.\nEt ánima mea turbáta est\nvalde : * sed tu Dómine usqucquo?\n\n* ——U\n\nConvértere Dómine, et éripe\nánimam meam : * salvum me\nfac propter misericordiam\ntuam,\n\nQuóniam non est in morte\nqui memor sit tui : * in iuférno\nautem quis confitébitur tibi?\n\nLaborávi in gémitu meo, *\nlavábo per singulas noctes lectum meum : * làácrimis meis\nstratum meum rigábo.\n\nTurbátus est a furóre óculus\nmeus ;* inveteràávi inter omnes\ninimicos meos.\n\nDiscédite a me omnes qui\noperámini iniquitátem :* quóniam exaudivit Dóminus vocem fletus mei.\n\nExaudívit Dóminus deprecatiónem meam, * Dóminus oratiónem meam suscépit.\n\nErubéscant, et conturbéntur\nveheménter omnes inimici\nmei : * convertántur et erubéscant valde velóciter.\n\nAna. Anima mea turbáta est\nvalde : sed tu Dómine usquequo?\n\nPsalmus 12.\n\nrysQuEeQvo Dómine oblivi-\n\nsceris me in finem? * Us-\n\nquequo avértis fáciem tuam à\nme?\n\nQuámdiu ponam consilia in\nánima mea, * dolórem in corde\nmeo per diem? ez\n\nUsquequo exaltábitur inimicus meus super me? * réspice,\net exáudi me Dómine Deus\nmeus.\n\nIllumina óculos meos ne unquam obdórmiam in morte : *\n\nnequándo dicat inimicus meus :\n\nPrieválui advérsus eun.\n. Qui tribulant me, exsultábunt\n.|si motus fuero : * ego autem\n\nin misericórdia tua sperávi.",
+ "chars": 2303,
+ "word_count": 401,
+ "mean_conf": 88.8,
+ "weak_pct": 7.73,
+ "weak_words": [
+  [
+   0.0,
+   "A"
+  ],
+  [
+   57.9,
+   "MC"
+  ],
+  [
+   16.0,
+   "i"
+  ],
+  [
+   46.6,
+   "md"
+  ],
+  [
+   40.9,
+   "Rm"
+  ],
+  [
+   0.0,
+   "ác"
+  ],
+  [
+   40.9,
+   "mw"
+  ],
+  [
+   37.4,
+   "Vetificávit,"
+  ],
+  [
+   63.5,
+   "|."
+  ],
+  [
+   49.6,
+   "|"
+  ],
+  [
+   44.1,
+   "|."
+  ],
+  [
+   49.0,
+   "Strophze."
+  ],
+  [
+   68.7,
+   "praesidium"
+  ],
+  [
+   56.1,
+   "|"
+  ],
+  [
+   13.0,
+   "libera"
+  ],
+  [
+   57.1,
+   "Vír-"
+  ],
+  [
+   55.4,
+   "üsquc-"
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   0.0,
+   "——Ü"
+  ],
+  [
+   30.4,
+   "iuférno"
+  ],
+  [
+   50.0,
+   "€"
+  ],
+  [
+   39.3,
+   "làácrimis"
+  ],
+  [
+   49.2,
+   ";*"
+  ],
+  [
+   57.1,
+   "inveteràávi"
+  ],
+  [
+   32.4,
+   "rysQuEeQvo"
+  ],
+  [
+   56.1,
+   "consilia"
+  ],
+  [
+   31.5,
+   "ez"
+  ],
+  [
+   42.3,
+   "exaltábitur"
+  ],
+  [
+   60.3,
+   "inimi-"
+  ],
+  [
+   69.0,
+   "Prieválui"
+  ],
+  [
+   54.2,
+   "||."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

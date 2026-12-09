@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 841,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "pe——áMr\nDAE VIII. SEPTEMBRIS.\n\nE s -\n\npedixit. Mox ad pristinum\ndomus suce cárcerem regréss, cum in ea duóbus annis\npermansísset, morbo corrépta\net ad beátam Pátriam suspirans, méritis plena migrávit\nad Sponsum, décimo octávo\nsu vitzte anno nondum exácto. Corpus ejus, miro splendóre  illustrátum — suavique\nodóre perfusum, in templo sancie Mariæ de Pódio effóssa\nhumo, ac désuper ingésta,\ntumulátum fuit; donec post\nwiginta circiter menses ab\nAlexándro Quarto, tunc Vitérbil sedénte et in somnis ter.\n\nDIE VII 5l\nIN NATIVITAT\n\nTOTUM\n\nAD I. VESPERAS.\n\nSuper Psalmos Aa. Hæc est\nRegina virginum, quæ génuit\nRegem, velut rosa decóra Virgo. Dei Génitrix, per quam repérimus Deum et hóminem,\nalma Virgo intercéde pro nobis ómnibus. Psalmus Laudáte\npueri. cum ceteris, pag. 145.\n\nCapitulum. Ecchi. 24.\n\nGO quasi vitis fructificávi\n\nsuavitátem odóris : et floTes mei fructus honóris et honestaátis,\n\nE. Stirps Jesse virgam produXll, vírgaque florem : * Et super\nhunc florem Requiéscit Spíritus\nalmus, Y. Virgo Dei Génitrix\nVirga est : flos Filius ejus. —\nEt super, Glória. Requiéscit.\n\nab ea admónito, refóssum et\nincorruptum repértum, prídie\nNonas Septémbris ad przefátum monastérium, quod póstea\nsanctae Rosæ nuncupátum est,\nsolémniter translátum fuit, ubi\nusque ad hodiérnam diem íntegrum et flexibile summa totius orbis admiratióne asservátur, et novis semper miráculis\ncoruscat.\nIN III. NOCTURNO.\n\nHomilia in. Evangelium Símile erit regnum cælórum decem virgínibus. de Communi\nunius Virginis non Martyris,\npag. 1oo*.\n\nEPTEMBRIS.\nE B. MARLE V.\n\nDUPLEX.\n\nHymnus.\n\nHic genuflectitur usque ad\nSumens illud Ave.\n\nVE maris stella,\nDei Mater alma,\nAtque semper Virgo,\nFelix caeli porta.\nSUMENS illud Ave\nGabriélis ore,\nFunda nos in pace,\nMutans nomen Hevae.\nSOLVE vincla reis,\nProfer lumen cæcis :\nMala nostra pelle,\nBona cuncta posce.\nMONSTEA te esse matrem :\nSumalt per te preces,\nQui pro nobis Natus\nTulit esse tuus,\n24]",
+ "chars": 1915,
+ "word_count": 323,
+ "mean_conf": 87.83,
+ "weak_pct": 10.53,
+ "weak_words": [
+  [
+   0.0,
+   "pe——áMr"
+  ],
+  [
+   51.9,
+   "DAE"
+  ],
+  [
+   46.4,
+   "E"
+  ],
+  [
+   32.6,
+   "s"
+  ],
+  [
+   30.1,
+   "suce"
+  ],
+  [
+   58.0,
+   "s,"
+  ],
+  [
+   55.8,
+   "permansísset,"
+  ],
+  [
+   56.7,
+   "beátam"
+  ],
+  [
+   59.6,
+   "plena"
+  ],
+  [
+   68.8,
+   "migrávit"
+  ],
+  [
+   45.5,
+   "su"
+  ],
+  [
+   35.9,
+   "vitzte"
+  ],
+  [
+   47.2,
+   "anno"
+  ],
+  [
+   63.1,
+   "ácto."
+  ],
+  [
+   67.5,
+   " illustrátum"
+  ],
+  [
+   69.2,
+   "Marize"
+  ],
+  [
+   60.5,
+   "ingésta,"
+  ],
+  [
+   60.5,
+   "wiginta"
+  ],
+  [
+   51.0,
+   "ter."
+  ],
+  [
+   34.4,
+   "5l"
+  ],
+  [
+   67.8,
+   "quze"
+  ],
+  [
+   41.8,
+   "périmus"
+  ],
+  [
+   44.4,
+   "ómnibus."
+  ],
+  [
+   64.5,
+   "Capitulum."
+  ],
+  [
+   56.4,
+   "nestaátis,"
+  ],
+  [
+   17.3,
+   "Xll,"
+  ],
+  [
+   22.7,
+   "sanctae"
+  ],
+  [
+   56.5,
+   "1oo*."
+  ],
+  [
+   20.7,
+   "MARLE"
+  ],
+  [
+   58.7,
+   "porta."
+  ],
+  [
+   44.0,
+   "Hevae."
+  ],
+  [
+   51.4,
+   "Sumalt"
+  ],
+  [
+   58.8,
+   "Tulit"
+  ],
+  [
+   56.9,
+   "24]"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.91
+}

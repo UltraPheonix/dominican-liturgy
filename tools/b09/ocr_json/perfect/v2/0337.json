@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 337,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "DOMINICA Il\n\nposs\n\nTENE\nSABBATO.\n\nDe Parábolis Salomónis.\nLectio j. Cap. 23.\n\nUnt fili mi, et esto sápiens :|\nÁÀ« dirige in via ánimum\ntuum. Noli esse in convíviis\npotatórum, nec in comessatiónibus eórum, qui carnes ad\nvescéndum cónferunt : quia\nvacantes pótibus, et dantes\nsymbola consuméntur, et vestiétur pannis dormitátio. Audi\npatrem tuum, qui génuit te : et\nne contémnas cum senuerit\nmater tua.\n\nLectio ij.\nERITATEM eme, et noli\nvéndere sapiéntiam, et\ndoctrinam, et intelligéntiam.\nExsultat gáudio pater justi :\nqui sapiéntem génuit, Izetábi-\ntur in eo, Gáudeat pater tuus,\net mater tua, et exsultet quæ\ngénuit te, Præbe fili mi cor\ntuum mihi : et óculi tui vías\nmeas custódiant. Fóvea enim\nprofunda est méretrix : et puteus angustus, aliéna.\nLectio iij.\n\nNSIDIATUR in via quasi latro,\nlet quos incáutos víderit,\ninterficiet. Cui vae? cujus patri vae? cui rixæ? cui fóveae?\ncui sine causa vulnera? cui\nsuffusio oculórum? Nonne his,\nqui commorantur in vino, et\nstudent calicibus epotándis?\nNe intueáris vinum quando\nllavéscit, cum splenduerit in\nvitro color ejus : ingreditur\nblande, sed in novissimo mordébit ut cóluber, et sicut régulus venéna diffundet.\n\nAD VESPERAS.\n\nAd Magnificat Ana, Sapiéntà ædificávit sibi domum, ex--\nCidit columnas septem, subdi-\n\ngr ÉRMRR -—-\nl. AUGUSTI. 255\n\ndit sibi gentes, superborumque\net sublimium colla própria virtute calcávit.\n\nDOMINICA II. AUGUSTI.\n\nIN I. NOCTURNO.\nIncipit liber Ecclesiástae.\nLectio j. Cap. 1.\n\nREA Ecclesiástæ, filii Da-\n\nvid, regis Jerusalem : Vànitas vanitàtum, dixit Ecclesiástes : vánitas vanitátum, et\nómnia vánitas. Quid habet ámplius homo de univérso labóre\n\nsuo, quo labórat sub sole? Generátio praeterit, et generátio\nádvenit : terra autem in ætérnum stat. Oritur sol, et óccidit,\net ad locum suum revértitur :\nibique renáscens, gyrat per meridiem, et fléctitur ad aquilónem : lustrans univérsa in circuitu pergit spíritus, et in circulos suos revértitur.\nLectio ij.\nMNIA flumina intrant in\nmare, et mare non redundat : ad locum, unde éxeunt\nflámina, revertuntur ut iterum\nfluant. Cunctæ res difficiles :\nnon potest eas homo explicáre\nsermóne. Non saturátur óculus\nvisu, nec auris audítu implétur. Quid est quod fuit? ipsum\nquod futurum est. Quid est\nquod factum est? ipsum quod\nfaciéndum est. Nihil sub sole\nnovum, nec valet quisquam\ndicere ; Ecce hoc recens est :\njam enim præcéssit in saeculis,\nquæ fuérunt ante nos.\nLectio iij.\n\nON est priórum memória :\nN sed nec eórum quidem,\nquæ póstea futura sunt, erit\nrecordátio apud eos, qui futuri",
+ "chars": 2514,
+ "word_count": 425,
+ "mean_conf": 89.09,
+ "weak_pct": 6.82,
+ "weak_words": [
+  [
+   30.0,
+   "poss"
+  ],
+  [
+   18.7,
+   "TENE"
+  ],
+  [
+   52.0,
+   "ÁÀ«"
+  ],
+  [
+   53.9,
+   "vacantes"
+  ],
+  [
+   35.4,
+   "Preebe"
+  ],
+  [
+   67.8,
+   "vías"
+  ],
+  [
+   60.0,
+   "vae?"
+  ],
+  [
+   33.8,
+   "vae?"
+  ],
+  [
+   24.6,
+   "fóveae?"
+  ],
+  [
+   63.0,
+   "vinum"
+  ],
+  [
+   26.5,
+   "llavéscit,"
+  ],
+  [
+   51.3,
+   "splendüerit"
+  ],
+  [
+   0.0,
+   "ingreditur"
+  ],
+  [
+   0.0,
+   "zedificávit"
+  ],
+  [
+   37.5,
+   "ex--"
+  ],
+  [
+   0.0,
+   "gr"
+  ],
+  [
+   0.0,
+   "ÉRMRR"
+  ],
+  [
+   17.0,
+   "-—-"
+  ],
+  [
+   47.2,
+   "l."
+  ],
+  [
+   66.9,
+   "Ecclesiástae."
+  ],
+  [
+   66.1,
+   "vanitàtum,"
+  ],
+  [
+   62.8,
+   "suo,"
+  ],
+  [
+   44.0,
+   "ibique"
+  ],
+  [
+   45.1,
+   ":"
+  ],
+  [
+   45.1,
+   "lustrans"
+  ],
+  [
+   66.1,
+   "cir-"
+  ],
+  [
+   0.0,
+   "iterum"
+  ],
+  [
+   58.4,
+   ";"
+  ],
+  [
+   55.2,
+   "saeculis,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.45
+}

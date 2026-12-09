@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 208,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "122 SABBATO ,\n\nQuóniam rectus Dóminus\nDeus noster : * et non est iníquitas in eo. m\nAua ij Bonum est confitéri\nDómino.\n\nPsalmus 62. Deus Deus meus.\net Psalmus 66. Deus misereátur\nnostri., pag. 82.et pag. 83 .\n\nAfa iij Métuant Dóminum\nomnes fines terræ,\n\nCanticum Moysis. Deut. 32.\n\nUDITE cali quæ loquor, *\n\nA áudiat terra verba oris\nmei.\n\nConcréscat ut plávia doctrína\nmea, * fluat ut ros elóquium\nmeum.\n\nQuasi imber super herbam,\net quasi stille super grámina. * Quia nomen Dómini invocábo :\n\nDate magnificéntiam Deo nostro. * Dei perfécta sunt Ópera,\net omnes viz ejus judícia :\n\nDeus fidélis, et absque ulla\niniquitáte, justus et rectus, *\nPeccavérunt ei, et non filii ejus\nin sórdibus :\n\nGenerátio prava atque pervérsa. * Hizeccine reddis Dómino pópule stulte et insipiens?\n\nNumquid non ipse est pater\ntuus, * qui possédit te, et fecit,\net creávit te?\n\nMeménto diérum antiquórum, * cógita generatiónes\nsingulas :\n\nIntérroga patrem tuum, et annuntiábit tibi : * majóres tuos,\net dicent tibi.\n\nQuando dividébat Altissimus\n£centes : * quando separábat\nfilios Adam,\n\nConstítuit términos ponwte.\n\nrum * juxta numerum filiórum |.\nIsrael.\nAD LAUDES.\n\n;| Pars autem Dómini, pó ulus\n- | ejus : * Jacob funiculus heredi.\ntatis ejus.\ni| Invéniteum in terra desérta,\nin loco horróris, et vastæ soj;.\ntudinis :\n\nCircumduxit eum, et dócuit .\net custodivit quasi pupíllam\nÓculi sui.\n\nSicut áquila próvocans ad vo.\nlándum pullos suos, * et Super\neos vólitans,\n\nExpándit alas suas, et assum-\n\npsit eum, * atque portávit in\nhumeris suis.\n\nDóminus solus dux ejus fuit :*\net non erat cum eo deus aliénus.\n\nConstítuit eum super excl.\nsam terram : * ut coméderet\nfructus agrórum,\n\nUt sugeret mel de petra, *\noleumque de saxo duríssimo.\n\nButyrum de arménto, et lac\nde óvibus * cum ádipe agnórum, et aríetum filiórum Basan : í\n\nEt hircos cum medulla trítici,*\net sánguinem uvæ bíberet meracissimum.\n\nIncrassátus est diléctus, et recalcitrávit : * incrassátus, impinguátus, dilatátus,\n\nDerelíquit Deum  factórem\nsuum, * et recéssit a Deo salutári suo. 1\nProvocavérunt eum in diis\naliénis, * et in abominatiónibus\nad iracundiam concitavérunt.\nImmolavérunt daemóniis, et\nnon Deo, * diis, quos ignorábant :\n\nNovi recentésque venérunt, *\nquos non coluérunt patres córum, \"\n\nDeum, qui te génuit dereliquísti, * et oblítus es Dómini\ncreatóris tui.\n\n-",
+ "chars": 2324,
+ "word_count": 410,
+ "mean_conf": 88.35,
+ "weak_pct": 9.02,
+ "weak_words": [
+  [
+   59.3,
+   ","
+  ],
+  [
+   53.9,
+   "rectus"
+  ],
+  [
+   62.0,
+   "Aüa"
+  ],
+  [
+   68.6,
+   "est"
+  ],
+  [
+   0.0,
+   "Psalmus"
+  ],
+  [
+   0.0,
+   "62."
+  ],
+  [
+   61.6,
+   "82.et"
+  ],
+  [
+   30.7,
+   "."
+  ],
+  [
+   32.8,
+   "Afa"
+  ],
+  [
+   46.2,
+   "iij"
+  ],
+  [
+   40.4,
+   "cali"
+  ],
+  [
+   50.8,
+   "herbam,"
+  ],
+  [
+   65.6,
+   "judícia"
+  ],
+  [
+   0.0,
+   "Hizeccine"
+  ],
+  [
+   41.3,
+   "insi-"
+  ],
+  [
+   44.2,
+   "singulas"
+  ],
+  [
+   18.8,
+   "Altissimus"
+  ],
+  [
+   31.4,
+   "£centes"
+  ],
+  [
+   10.7,
+   "ponwte."
+  ],
+  [
+   69.1,
+   "nümerum"
+  ],
+  [
+   58.9,
+   "|."
+  ],
+  [
+   44.4,
+   "—————"
+  ],
+  [
+   0.0,
+   ";|"
+  ],
+  [
+   60.7,
+   "funiculus"
+  ],
+  [
+   69.9,
+   "soj;."
+  ],
+  [
+   59.3,
+   "Circumdüxit"
+  ],
+  [
+   26.4,
+   "."
+  ],
+  [
+   30.1,
+   "custodivit"
+  ],
+  [
+   64.1,
+   "Óculi"
+  ],
+  [
+   61.5,
+   "assüm-"
+  ],
+  [
+   53.4,
+   ":*"
+  ],
+  [
+   64.3,
+   "excl."
+  ],
+  [
+   58.6,
+   "medulla"
+  ],
+  [
+   55.8,
+   "1"
+  ],
+  [
+   55.9,
+   "daemóniis,"
+  ],
+  [
+   28.5,
+   "có-"
+  ],
+  [
+   63.9,
+   "dereli-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.99
+}

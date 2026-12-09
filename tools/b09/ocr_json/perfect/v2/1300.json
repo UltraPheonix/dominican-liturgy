@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 1300,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "186* OFFICIUM DE\n\nBenedictus Dóminus Deus\nIsrael a sæculo, et usque in\nsaeculum : * fiat, fiat.\n\nAna. Sana Dómine ánimam\nmeam, quia peccávi tibi.\n\nPsalmus 41.\n\nUEMADMODUM  desíderat\nQ cervus ad fontes aquárum : * ita desiderat ánima\nmea ad te Deus.\n\nSitívit ánima mea ad Deum\nfortem vivum : * quando véniam et apparébo ante fáciem\nDei?\n\nFuérunt mihi lácrimae meae\npanes die ac nocte : * dum diícitur mihi quotídie : Ubi est\nDeus tuus?\n\nHæc recordátus sum, et effuci\nin me ànimam meam : * quóniam transibo in locum tabernáculi admirábilis, usque ad\ndomum Dei :\n\nIn voce exsultatiónis, et confessiónis : * sonus epulántis.\nQuare tristis es ánima mea?2*\net quare conturbas me?\nSpera in Deo, quóniam adhuc\nconfitébor illi : * salutáre vultus mei, et Deus meus,\n\nAd meipsum ánima mea conturbáta est : * proptérea memor ero tui de terra Jordánis,\net Hermóniim a monte módico.\n\nAbyssus abyssum ínvocat, *\nin voce cataractárum tuárum.\nOmnia excélsa tua, et fluctus\ntui * super me transiérunt.\n\nIn die mandavit Dóminus misericórdiam suam, * et nocte\ncanticum ejus.\n\nApud me orátio Deo vitæ\nmeae, * dicam Deo : Suscéptor\nmeus es,\n\nQuare oblitus es mei? * et\nquare contristátus incédo, dum\naffiigit me inimícus?\nEFUNCTORUM.\n\nERE UR m\nDum  confringuntur ossa\nmea, * exprobravérunt mihi\nqui tribulant me inimíci mei :\n\nDum dicunt mihi per síngu.\nlos dies : Ubi est Deus tuus? *\nquare tristis es ánima mea? el\nquare conturbas me?\n\nSpera in Deo, quóniam adhuc\nconfitébor illi : * salutáre vu].\ntus mei, et Deus meus.\n\nAna. Sitivit ánima mea ad\nDeum vivum : quando véniam\net apparébo ante fáciem Dómini?\n\nY. Ne tradas béstiis ánimas\nconfiténtes tibi. Er. Et ánimas\npáuperum tuórum ne obliviscáris in finem.\n\nPater noster. Et ne nos inducas in tentatiónem. Ej, Sed\nlibera nos a malo.\n\nLectio vij. Job. :7.\nPIRITUS meus attenuábitur,\ndies mei breviabuntur, et\nsolum mihi superest sepulcrum. Non peccávi, et in amaritudinibus morátur  óculus\nmeus. Líbera me Dómine, et\npone me juxta te, et cujusvis\nmanus pugnet contra me, Dies\nmei transiérunt, cogitatiónes\nmeæ dissipátæ sunt, torquénies cor meum. Noctem verté-.\nrunt in diem, et rursum post\nténebras spero lucem. Si sustinuero,inférnus domus mea est,\net in ténebris stravi léctulum\nmeum. Putrédini dixi : Pater\nmeus es, mater mea, et soror\nmea, vérmibus. Ubi est erg?\nnunc præstolátio mea, et pa-\ntiéntia mea? Tu es, Dómine\nDeus meus. .\nB.vij. Peccántem mequotídic,\net non me pceniténtem, timor\nmortis conturbat me : * Quia\nin inférno nulla est redémptio,\n\n——\"?",
+ "chars": 2494,
+ "word_count": 445,
+ "mean_conf": 89.73,
+ "weak_pct": 6.74,
+ "weak_words": [
+  [
+   69.9,
+   "a"
+  ],
+  [
+   66.0,
+   "saeculum"
+  ],
+  [
+   43.7,
+   "aquá-"
+  ],
+  [
+   47.8,
+   "desiderat"
+  ],
+  [
+   67.3,
+   "apparébo"
+  ],
+  [
+   59.0,
+   "dií-"
+  ],
+  [
+   40.2,
+   "effüci"
+  ],
+  [
+   56.5,
+   "mea?2*"
+  ],
+  [
+   58.8,
+   "mandavit"
+  ],
+  [
+   66.6,
+   "vitz"
+  ],
+  [
+   41.9,
+   "meae,"
+  ],
+  [
+   19.8,
+   "oblitus"
+  ],
+  [
+   46.2,
+   "EFUNCTORUM."
+  ],
+  [
+   23.2,
+   "ERE"
+  ],
+  [
+   38.3,
+   "UR"
+  ],
+  [
+   41.6,
+   "m"
+  ],
+  [
+   26.1,
+   "síngu."
+  ],
+  [
+   16.6,
+   "tuus?"
+  ],
+  [
+   16.6,
+   "*"
+  ],
+  [
+   69.8,
+   "vu]."
+  ],
+  [
+   0.0,
+   "Ana."
+  ],
+  [
+   63.6,
+   "Er."
+  ],
+  [
+   48.4,
+   "Ej,"
+  ],
+  [
+   35.9,
+   "verté-."
+  ],
+  [
+   43.0,
+   "nüero,inférnus"
+  ],
+  [
+   55.9,
+   "B.vij."
+  ],
+  [
+   44.1,
+   "mequotídic,"
+  ],
+  [
+   43.7,
+   ":"
+  ],
+  [
+   43.7,
+   "*"
+  ],
+  [
+   23.5,
+   "——\"?"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

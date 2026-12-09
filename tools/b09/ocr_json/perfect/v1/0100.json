@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 100,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "14 DOMINICA AD\n\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum.\n\nIn omnem terram exivit sonus eórum : * et in fines orbis\nterræ verba eórum.\n\nIn sole pósuit tabernáculum\nsuum : * et ipse tamquam\nsponsus procédens de thálamo.\nSuo :\n\nExsultávit ut gigas ad curréndam viam, * a summo calo\negréssio ejus :\n\nEt occursus ejus usque ad\nsummum ejus : * nec est qui\nse abscóndat a calóre ejus.\n\nLex Dómini immaculáta convértens ánimas : * testimónium Dómini fidéle, sapiéntiam praestans párvulis.\n\nJustitiae Dómini rectæ, lætificántes corda : * præcéptum\nDómini lucidum, illuminans\nóculos.\n\nTimor Dómini sanctus, pérmanens in sæculum sæculi : *\njudícia Dómini vera, justificáta\nin semetípsa.\n\nDesiderabilia super aurum et\nlápidem pretiósum multum : *\net dulcióra super mel et favum.\n\nEtenim servus tuus custódit\nea, * in custodiéndis illis retributio multa.\n\nDelícta quis intélligit? * ab\nocctlltis meis munda me : * et\nab aliénis parce servo tuo.\n\nSi mei non fuerint domináti,\ntunc immaculátus ero : * et\nemundábor a delícto máximo.\n\nEt erunt ut compláceant elóquia oris mei : * et meditátio\ncordis mei in conspéctu tuo\nsemper.\n\nDómine adjutor meus, * ect\nredémptor meus.\n) MATUTINUM.\n\nA DOMINICA I. POST OCTAVAM\nEPIPHANI/E AD DOMINICAM\nIN PASSIONE :\n\nSuper Psalmum Aa. Non\n; sunt loquélæ, neque sermónes,\nquorum non audiántur voces\neórum.\n\n^ DOMINICA I. POST OCTAVAM\nTRINITATIS AD ADVENTUM :\nSuper Psalmum Ana. Sponsus ut e thálamo procéssit\nChristus in orbem, descéndens\ncælo jure salutifero.\n\nPsalmus 19.\nXAUDIAT te Dóminus in\ndie tribulatiónis : * próte-\n\ngat te nomen Dei Jacob.\n\nMittat tibi auxilium de sancto : * et de Sion tueátur\nte.\n\nMemor sit omnis sacrificii\ntui : * et holocáustum tuum\npingue fiat.\n\nTríbuat tibi secundum cor\ntuum : * et omne consilium\ntuum confirmet.\n\nLætábimur in salutári tuo ; *\net in nómine Dei nostri magnificábimur.\n\nImpleat Dóminus omnes pctitiónes tuas : * nunc cognóvi\nquóniam salvum fecit Dóminus Christum suum.\n\nExáudiet illum de cælo sancto suo : * in potentátibus salus déxteræ ejus.\n\nHi in curribus et hi in\nequis : * nos autem in nómine Dómini Dei nostri invocábimus.\n\nIpsi obligáti sunt, et cecidérunt * * nos autem surréximus\net erécti sumus.\n\nDómine salvum fac regem : *\net exáudi nos in die, qua invocavérimus te.",
+ "chars": 2277,
+ "word_count": 408,
+ "mean_conf": 91.44,
+ "weak_pct": 4.41,
+ "weak_words": [
+  [
+   33.9,
+   "thálamo."
+  ],
+  [
+   16.7,
+   "calo"
+  ],
+  [
+   40.6,
+   "Justitiae"
+  ],
+  [
+   40.7,
+   "lzeti-"
+  ],
+  [
+   25.9,
+   "seeculum"
+  ],
+  [
+   44.5,
+   "semetípsa."
+  ],
+  [
+   62.4,
+   "€"
+  ],
+  [
+   39.8,
+   "occtlltis"
+  ],
+  [
+   63.5,
+   "Aa."
+  ],
+  [
+   53.7,
+   "loquélze,"
+  ],
+  [
+   63.9,
+   "Aia."
+  ],
+  [
+   69.1,
+   "c:elo"
+  ],
+  [
+   33.7,
+   "Tríbuat"
+  ],
+  [
+   45.1,
+   ";"
+  ],
+  [
+   66.6,
+   "ficábimur."
+  ],
+  [
+   67.7,
+   "pc-"
+  ],
+  [
+   65.5,
+   "czelo"
+  ],
+  [
+   43.6,
+   "cábimus."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

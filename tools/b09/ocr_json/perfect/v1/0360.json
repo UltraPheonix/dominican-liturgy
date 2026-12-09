@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 360,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "274 IN INVENTIONE D. N. J.\n\nIpsi vidéntes sic admiráti\nsunt, conturbáti sunt, commóti sunt : * tremor apprehéndit\neos. j\n\nIbi dolóres ut parturiéntis, *\nin spíritu veheménti cónteres\nnaves Tharsis.\n\nSicut audivimus, sic vidimus\nin civitáte Dómini virtutum, *\nin.civitáte Dei nostri : * Deus\nfundávit eam in ætérnum.\n\nSuscépimus Deus misericórdiam tuam, * in médio templi\ntui.\n\nSecundum nomen tuum Deus,\nsic et laus tua in fines terræ : *\njustítia plena est déxtera\ntua.\n\nLaetétur mons Sion, et exsultent filiæ Tudze, * propter judícia tua Dómine.\n\nCircumdate Sion, et complectímini eam : * narráte in turribus ejus.\n\nPónite corda vestra in virtute\nejus : * et distribuite domos\nejus, ut enarrétis in progénie\náltera.\n\nQuóniam hic est Deus, Deus\nnoster in ætérnum, et in sæculum sæculi : * ipse reget nosin\nsæcula. :\n\nAna. Vidéntes admiráti sunt\n5 — et doctrínam pucri\n\nesu.\n\nPsalmus 49.\nDeus deórum Dóminus locutus est : * et vocávit\nterram,\n\nA solis ortu usque ad occásum : * ex Sion spécies decóris\nejus.\n\nDeus maniféste véniet ; x\nDeus noster et non silébit.\n\nIgnis in conspéctu ejus exardéscet :* et in circuitu ejus\ntempéstas válida.\nC. IN MEDIO DOCTORUM,\n\n, . ——\n\nAdvocábit cœlum desursum.:*\n\net terram discérnere PÓópulum\nsuum.\n\nCongregáte illi sanctosejus:*\nqui órdinant testaméntum ejus\nsuper sacrificia.\n\nEt annuntiábunt cæli justj.\ntiam ejus : * quóniam Deus ju.\ndex est.\n\nAudi pópulus meus, et |o.\n\nuar : * Israel, et testificábor\ntibi : * Deus Deus tuus ego\nsum.\n\nNon in sacrifíciis tuis ár.\nguam te : * holocáusta autem\ntua in conspéctu meo sunt\nsemper.\n\nNon accipiam de domo tua\nvitulos : * neque de grégibus\ntuis hircos.\n\nQuóniam meæ sunt omnes\nferæ silvárum, * juménta in\nmóntibus et boves.\n\nCognóvi ómnia volatilia cæli : * et pulchritudo agri mecum\nest.\n\nSi esuriero, non dicam tibi: *\nmeus est enim orbis terræ, et\nplenitudo ejus.\n\nNumquid manducábo carnes\ntaurórum? * aut sánguinem\nhircórum potábo?\n\nImmola Deo sacrificium laudis : * et redde Altíssimo veta\ntua.\n\nEt ínvoca me in die tribulatiónis : * éruam te, et honorificàbis me.\n\nPeccatóri autem dixit Deus:*\nQuare tu enárras justitias\nmeas, et assumis testaméntum\nmeum per os tuum?\n\nTu vero odísti disciplinan\net projecísti sermónes meos\nretrórsum : '\n\nSi vidébas furem, currébas\ncum eo : * et cum adulteris\nportiónem tuam ponébas.\n\nM\n\n\"E d",
+ "chars": 2316,
+ "word_count": 408,
+ "mean_conf": 88.15,
+ "weak_pct": 9.07,
+ "weak_words": [
+  [
+   67.1,
+   "IN"
+  ],
+  [
+   37.8,
+   "sic"
+  ],
+  [
+   58.3,
+   "j"
+  ],
+  [
+   26.6,
+   "vidimus"
+  ],
+  [
+   35.8,
+   "€"
+  ],
+  [
+   55.1,
+   "Laetétur"
+  ],
+  [
+   8.1,
+   "filize"
+  ],
+  [
+   54.9,
+   "Tudze,"
+  ],
+  [
+   69.0,
+   "distribüite"
+  ],
+  [
+   40.0,
+   "szeculi"
+  ],
+  [
+   0.0,
+   "seecula."
+  ],
+  [
+   62.6,
+   ":"
+  ],
+  [
+   18.1,
+   "5"
+  ],
+  [
+   30.9,
+   "—"
+  ],
+  [
+   47.0,
+   "."
+  ],
+  [
+   53.6,
+   "——"
+  ],
+  [
+   11.0,
+   "ccelum"
+  ],
+  [
+   27.0,
+   "desürsum.:*"
+  ],
+  [
+   44.0,
+   "PÓópulum"
+  ],
+  [
+   50.9,
+   "sanctosejus:*"
+  ],
+  [
+   13.4,
+   "sacrificia."
+  ],
+  [
+   65.1,
+   "Et"
+  ],
+  [
+   17.3,
+   "Deus"
+  ],
+  [
+   17.3,
+   "ju."
+  ],
+  [
+   29.7,
+   "meze"
+  ],
+  [
+   59.6,
+   "esuriero,"
+  ],
+  [
+   49.9,
+   "tibi:"
+  ],
+  [
+   49.9,
+   "*"
+  ],
+  [
+   0.0,
+   "sacrificium"
+  ],
+  [
+   35.9,
+   "veta"
+  ],
+  [
+   47.8,
+   "ficàbis"
+  ],
+  [
+   68.3,
+   "enárras"
+  ],
+  [
+   63.2,
+   "odísti"
+  ],
+  [
+   47.3,
+   "adülteris"
+  ],
+  [
+   6.2,
+   "M"
+  ],
+  [
+   36.1,
+   "\"E"
+  ],
+  [
+   67.3,
+   "d"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1444,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "138* OFFICIUM S.\n\nMENSE JULIO.\n(Ex Theodorico dc Apoldia.\nLib. 4. cap. 5.)\nLectio iij.\nENTILIUMN salutis sitientísG simus beátus Domínicus,\nmare conscéndere, exterásque\nnatiónes adíre constítuit : verum plurimam ei ségetem vicinióri regióne providit Altissimus, qua tum ipse, tum novi\nejus operárii exerceréntur.\nQuare eos várias in partes,\nmunus apostólicum obituros\ndiréxit, eo praesértim indicto\npræcépto, ut duros viæ labóres, ac témporum injuriam\nexpérti solis piórum hóminum\neleemósynis victitárent, suámque omnem in Dómino spem\nrepónerent. Nec eam porro fiduciam inánem fuísse, vel falsam, sed ubérius cumulátam\ndivína intérdum mirácula comprobárunt. Id vero mirándum\nmagis, quod beatissimi Patris\nprécibus exorátus Dóminus,\nverbum evangelizántibus minus intérdum idóneis, tanta\nvirtute déderit, ut fructum\npræ céteris ubérrimum reportárint.\nMENSE AUGUSTO.\n(Ex Theodorico de Apoldia.\nLib. 4. cap. 5.)\nLectio iij.\n\nT^ beáto Domínico mi-\nra quædam, ac constans\nmentis zequabílitas; qua licet\nOb vários fortunæ casus multa |.\ncirca ipsum immutátio contín- |:\n&eret, nulla prorsus in ipso|:\nviderétur. Si quid secundum|!\nDeum, ad rectæ ratiónis prae- | t\nScriptum ágere constituisset, | «\nid infrácta ánimi constántia | t\nprosequebátur; nec sermónem | i\nP. N. DOMINICI.\n\n—\n\nquidem ullum, semel ab ore\nmatura deliberatióne rolá.\ntum, irritum fíeri patiebátur.\n\nUbicumque versarétur, étiam\n\napud magnátes ac principes\nsermónem ita déxtere compo-\n'| nébat, ut jacto véluti spirituá.\n\nlis piscatiónis hamo, audién.\ntium ánimas Christo lucrifa.\nceret, ac seculo deprzedaré.\ntur. Hóminum flagitiis ac de.\nlíctis comméótus, pra ánimi\ndolóre tabescébat; et in ea ex\nsacro suggéstu declámans to.\ntus in lácrimas solvebátur.\n\nMENSE SEPTEMBRI.\n(Ex Theodorico de Apoldia.\nLib. 4. cap. 1o. et alibi.)\nLectio iij.\n\nIes ac paupertátis\nevangélicæ studio, verum\n\nse Christi discíipulum præbuit\nbeátus Dominicus. In Conseranénsem Epíscopum eléctus,\nnullis ártibus adduci potuit, ut\nelectióni præstáret assénsum.\nInterrogátus intérdum, quorsum áliquas prae céteris dicecéses libéntius incóleret, respóndit : Hoc ídeo, quod in iis\nludíbrio esset, in áliis nimio\nhonóre haberétur. Vilíssimis\nvéstibus, et abjécta supelléctili utebátur. Ostiátim pro seac\nfrátribus eleemósynam emendícans, oblátum panem flexis\ngénibus excipiébat. Mira ejus\nIn Cibo ac potu parsimónia :\nvino per decénnium abstínuit,\nnéc eo demum, nisi ob frequéntes stómachi infirmitátes,\nest usus. Virgíneam carnem\nter singulis nóctibus férrea caténa cædébat : ásperum cilícium, dirísque aculeis armá-\n\ntum  cíngulum, ad óbitum\nusque gestávit.\n\n-",
+ "chars": 2594,
+ "word_count": 393,
+ "mean_conf": 88.56,
+ "weak_pct": 7.12,
+ "weak_words": [
+  [
+   66.1,
+   "138*"
+  ],
+  [
+   36.2,
+   "S."
+  ],
+  [
+   35.5,
+   "Apoldia."
+  ],
+  [
+   59.8,
+   "ENTILIUMN"
+  ],
+  [
+   48.7,
+   "constítuit"
+  ],
+  [
+   57.8,
+   "obitüros"
+  ],
+  [
+   47.3,
+   "przecépto,"
+  ],
+  [
+   29.1,
+   "beatissimi"
+  ],
+  [
+   55.3,
+   "virtüte"
+  ],
+  [
+   14.5,
+   "T^"
+  ],
+  [
+   62.1,
+   "quzdam,"
+  ],
+  [
+   15.9,
+   "licet"
+  ],
+  [
+   15.9,
+   "|"
+  ],
+  [
+   62.8,
+   "fortünze"
+  ],
+  [
+   67.0,
+   "principes"
+  ],
+  [
+   65.7,
+   "|sermónem"
+  ],
+  [
+   48.2,
+   "lucrifa."
+  ],
+  [
+   67.8,
+   "líctis"
+  ],
+  [
+   58.3,
+   "comméótus,"
+  ],
+  [
+   58.4,
+   "Apoldia."
+  ],
+  [
+   38.6,
+   "Ies"
+  ],
+  [
+   43.5,
+   "discíipulum"
+  ],
+  [
+   0.0,
+   "Dominicus."
+  ],
+  [
+   23.8,
+   "potuit,"
+  ],
+  [
+   29.0,
+   "nimio"
+  ],
+  [
+   36.0,
+   "czedébat"
+  ],
+  [
+   67.0,
+   "tum"
+  ],
+  [
+   41.3,
+   "-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

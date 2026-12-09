@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 1488,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "182* OFFICIUM D\n\nVirga tua, et báculus tuus, *\nipsa me consoláta sunt.\n\nParásti in conspéctu meo\nmensam, * advérsus eos, qui\ntríbulant me.\n\nImpinguásti in óleo caput\nmeum : * et calix meus inébrians quam præclárus est !\n\nEt misericórdia tua subsequétur me * ómnibus diébus\nvitæ meæ :\n\nEt ut inhábitem in domo\nDómini, * in longitudinem diérum.\n\nAna. In loco páscuæ ibi me\ncollocávit.\n\nPsalmus 24.\n\nD te Dómine levávi áni-\n\nmam meam : * Deus meus\nin te confído, non erubéscam :\nNeque irrídeant me inimici\nmei : * étenim univérsi, qui\nsustinent te, non confundéntur.\n\nConfundántur omnes iníqua\nagéntes * supervácue.\n\nias tuas Dómine demónstra mihi : * et sémitas tuas\nédoce me.\n\nDirige me in veritáte tua, et\ndoce me : * quia tu es Deus\nsalvátor meus, et te sustínui\ntota die.\n\nReminíscere miseratiónum\ntuárum Dómine, * et misericordiárum tuárum, quæ a sæculo sunt.\n\nDelícta juventutis meg, *\net ignorántias meas ne memi- 1\nneris,\n\nSecundum misericórdiam tu- |*\nam meménto mei tu: * propter bonitátem tuam Dómi.\nne.\n\nDulcis et rectus Dóminus : * ]\n\npropter hoc legem dabit dclinquéntibus in via.\n\nn\nEFUNCTORUM.\n\n'| Díriget mansuétos in judício : * docébit mites vias suas,\n\nUnivérsæ viae Dómini, mise.\n\nricórdia et véritas, * requirén.\ntibus testaméntum ejus et te.\nstimónia ejus.\n\nPropter nomen tuum Dómine\npropitiáberis peccáto mco : *\nmultum est enim.\n\nQuis est homo qui timet Dó.\nminum? * legem státuit ci in\nvia, quam elégit.\n\nAnima ejus in bonis demorá.\nbitur : * et semen ejus hereditábit terram.\n\nFirmaméntum est Dóminus\ntiméntibus eum: * et testaméntum ipsíus ut manifestétur illis.\n\nOculi mei semper ad Dómidum : * quóniam ipse evéllet\nde láqueo pedes mcos.\n\nRéspice in me, et miserére\nmei : * quia unicus et pauper\nsum ego.\n\nTribulatiónes cordis mei multiplicátæ sunt : * de necessitátibus meis érue me.\n\nVide humilitátem meam, et\nlabórem meum : * et dimitte\nunivérsa delícta mea.\n\nRéspice inimícos meos quóniam multiplicáti sunt, * et\nódio iniquo odérunt me.\nCustódi ánimam meam, et\nérue me : * non erubéscam\n\nquóniam sperávi in te.\nInnocéntes et recti adhzescrunt mihi : * quia sustínui te.\nLibera Deus Israel, * ex ómnibus tribulatiónibus suis.\nAna. Delícta juventutis meæ,\n\net ignorántias meas ne memíneris Dómine.\n\nPsalmus 26.\n\n[)onivus illuminátio mea,\net salus mea, * quem tinébo ?",
+ "chars": 2296,
+ "word_count": 413,
+ "mean_conf": 91.24,
+ "weak_pct": 4.36,
+ "weak_words": [
+  [
+   51.0,
+   "przeclárus"
+  ],
+  [
+   65.2,
+   "vitze"
+  ],
+  [
+   63.6,
+   "stra"
+  ],
+  [
+   51.9,
+   "meg,"
+  ],
+  [
+   40.9,
+   "|€"
+  ],
+  [
+   43.0,
+   "Dómi."
+  ],
+  [
+   60.8,
+   "quéntibus"
+  ],
+  [
+   34.8,
+   "judí-"
+  ],
+  [
+   55.8,
+   "||"
+  ],
+  [
+   63.7,
+   "viae"
+  ],
+  [
+   56.2,
+   ":"
+  ],
+  [
+   65.9,
+   "Dó."
+  ],
+  [
+   55.8,
+   "demorá."
+  ],
+  [
+   67.3,
+   "Réspice"
+  ],
+  [
+   48.3,
+   "tiplicátze"
+  ],
+  [
+   68.8,
+   "adhzesc-"
+  ],
+  [
+   29.4,
+   "Libera"
+  ],
+  [
+   0.0,
+   "[)onivus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

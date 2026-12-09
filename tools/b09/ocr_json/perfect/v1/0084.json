@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 84,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "Ixxviij. PSALMORUM IN]\n\nNUM. PAG.\n88. Misericordias Domini — . 103\n89. Domine refugium . . 96\n90.Quihabitat ^. . 140\n\n9]. Bonum est confiteri . . 191\n92. Dominus regnavit, deco- -\nrem. $ (37\n\n93. Deus ulionum . — . — . 105\n94. Venite, exsultemus . . 105\n95. Cantate Domino..., can-\n\ntate . N ; . 106\n96. Dominus regnavit... exsul- :\ntet \" : . 106\n\n97. Cantate Domino... quia . 110\n98. Dominus regnavit, irascantur . : . . 110\n99. Jubilate Deo..., servite . 111\n100. Misericordiametjudicium. 111\n101. Domine exaudi..., et clamor  . $ z . 111\n102. Benedic anima..., et omnia e R : . 113\n103. Benedic anima..., Domine. 113\n104. Confitemini Domino, et . 114\n105. Confitemini Domino ...\nQuis . \" s . 116\n106. Confitemini Domino... Dicant .. : . . 117\n107. Paratum cor meum . . 119\n108. Deus laudem meam . . 119\n109. Dixit Dominus . . . 124\n110. Confitebor... Magna opera. 195\n111. Beatus vir, qui timet. . 125\n112. Laudate pueri . . . 126\n113. In exitu Israel . , . 196\n114. Dilexi quoniam. \" . 130\nll5. Credidi, propter quod — . 130\n116. Laudate Dominum omnes. 131\n117. Confitemini Domino... Dicant .. s / . 94\n118. Beati immaculati. . 98\n\nN\n\nz\nDEX NUMERICUS\n\nNUM. PAG.\n119. Ad Dominum cum ee\nlarer . . 13]\n120. Levavi oculos meos . . 13l\n\n]21. Lattatus sum. . . 133\n122. Ad te levavi oculos meos . A83\n123. Nisi quia Dominus . . 133\n\n124. Qui confidunt in Domino. 133\n125. In convertendo. ; . 134\n126. Nisi Dominus . $ . 134\n\n127. Beati omnes . . 134\n128. Sape expugnav erunt me . 135\n129. De profundis . 135\n\n130. Domine non est exaltatum. 135\n131. Memento Domine David . 135\n132. Ecce quam bonum . . 136\nJ33. Ecce nunc benedicite . 150\n131. Laudate nomen Domini . 136\n135. Confitemini Domino ..\nquoniam  . . 137\n136. Super flumina Babylonis . 138\n137. Contitebor tibi... quoniam. 138\n138. Domine probasti me. . 139\n139. Eripe me Domine ab homine . s . 140\n140. Domine clamavi G 140\n141. Voce mea... ad Dominum. 14\n142. Domine exaudi.. . auribus. 107\n143 Benedictus Dominus. . 141\n144. Exaltabo teDeus . . 132\n145. Lauda anima mea . . 143\n146. Laudate Dominum, quo-\n\nnian . 143\n147. Lauda Jerusalem Dominum . . 143\n148. Laudate Dominum de Calis. : 19\n149. Cantate Domino canticum\nnovum : laus ejus. . 20\n\n150. Laudate Dominum i in sanctis . . 3",
+ "chars": 2242,
+ "word_count": 459,
+ "mean_conf": 86.68,
+ "weak_pct": 11.33,
+ "weak_words": [
+  [
+   42.4,
+   "^."
+  ],
+  [
+   59.3,
+   "."
+  ],
+  [
+   49.3,
+   "-"
+  ],
+  [
+   14.0,
+   "(37"
+  ],
+  [
+   0.0,
+   "ulionum"
+  ],
+  [
+   59.6,
+   "—"
+  ],
+  [
+   59.6,
+   "."
+  ],
+  [
+   53.8,
+   "tate"
+  ],
+  [
+   8.5,
+   "N"
+  ],
+  [
+   69.1,
+   ";"
+  ],
+  [
+   58.4,
+   ":"
+  ],
+  [
+   43.2,
+   ":"
+  ],
+  [
+   0.0,
+   "."
+  ],
+  [
+   32.1,
+   " ."
+  ],
+  [
+   56.3,
+   "z"
+  ],
+  [
+   48.7,
+   "e"
+  ],
+  [
+   68.8,
+   "R"
+  ],
+  [
+   68.4,
+   ":"
+  ],
+  [
+   38.4,
+   "104."
+  ],
+  [
+   34.9,
+   "\""
+  ],
+  [
+   35.3,
+   "s"
+  ],
+  [
+   49.1,
+   ".."
+  ],
+  [
+   63.4,
+   "\""
+  ],
+  [
+   53.0,
+   ".."
+  ],
+  [
+   25.7,
+   "s"
+  ],
+  [
+   26.9,
+   "/"
+  ],
+  [
+   62.9,
+   "z"
+  ],
+  [
+   53.8,
+   "——"
+  ],
+  [
+   42.1,
+   "|"
+  ],
+  [
+   63.4,
+   "PAG."
+  ],
+  [
+   36.6,
+   "||"
+  ],
+  [
+   42.2,
+   "ee"
+  ],
+  [
+   69.5,
+   "larer"
+  ],
+  [
+   69.5,
+   "."
+  ],
+  [
+   67.1,
+   "|"
+  ],
+  [
+   61.5,
+   "]21."
+  ],
+  [
+   36.9,
+   "Lattatus"
+  ],
+  [
+   63.6,
+   "133"
+  ],
+  [
+   47.0,
+   "Beati"
+  ],
+  [
+   47.0,
+   "omnes"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.05
+}

@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1056,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "9070 DIE XVIII. MARTII.\n\nIN I. NOCTURNO.\nLectiones De Virgínibus. de\nCommuni unius Virginis non\nMartyris, pag. 98*.\nIN II. NOCTURNO.\nLectio iv. *\nIEYLLINA de Biscóssis, Papiíze ex honéstis piísque paréntibus orta, a pueritia religiónis opéribus ádeo inténta\nvisa est, ut preces, quas quotiídie recitáre solébat, nunquam\npreetermíserit. Duodénnis visu\norbáta, dídicit ex hac ipsa divína permissióne  studiósius\nvirtutum ómnium exercitio incumbere. Nam a quibusdam\nSoróribus Tértii Ordinis sancti\nDomínici excépta, atque eárum hábitum ac régulam amplexáta, ab iísdem sédula cura\ninstructa fuit quómodo se in\noratióne habéret, ac in eádem\nperseveráret; média quoque ab\nisdem accépit mentis ac consciéntiæ. puritátem servándi.\nDeinde, austerióris vitæ cupida, ad abscónditum recéssum confugit, in quo réliquo\nvitæ témpore commoráta est.\nLectio v.\nAC in solitudine, véluti\ncolumba in cavérna macériæ, l'assiónem contémplans\nJesu Christi, dum illi máxime\ncompaterétur, ejus ánima suavíssima devotióne et afféctu\nperfundebátur. Patiénti Sponso\nsuo confórmis fíeri studens,\npoeniténtiæ rigóribus se afflixit : étenim duríssimo pane\npro cibo utebátur : quotídie\ntam áspere se flagellábat, ut\nsanguis ad terram usque difflueret : lácrimæ illi panes\nerant die ac nocte, ac membra,\nvigiliis, oratiónibus ac pro-\n\nB. SIBYLLIN/E VIRG.\n\nstratiónibus defatigáta, sup;\nlígneam tábulam brevíssimo\nsomno recreábat. Ne tem us\ninániter absumeret, cum loqui\nei contíngeret, ejus sermónes\ncirca celéstia jugiter verga.\nbántur : ex quo fiébat ut illi,\n[qui eam adibant, spirituáliter\nTecreáti ac melióres effécti re.\nverteréntur.\nLectio vj. *\n\nL- plane illitteráta esset\n\nbeáta Sibyllína, in divinis\ntamen mire edócta appáruit,\net de mysticis rebus tanta\nfacilitáte tantáque verbórum\nproprietáte loquebátur, ut in\ndivi Augustíni Solilóquiis ac\nsancti Bernárdi Meditatióni.\nbus mire versáta viderétur.\nDe proximórum spiritáli salute\nsollícita, nonnullos, qui perditiónis viam mísere currébant,\nad se accersitos, alíquibus Dei\nmisericórdiam, áliis ejus justítiam ob óculos ponéndo, a\nvitiis excitávit, et ad poeniténtiam adduxit. Tandem, plena diérum et bonórum óperum, octogenária, ómnibus Ecclésiae Sacraméntis refécta, ad\ncelos evolávit, décimo quarto\nKaléndas Aprilis, Féria sexta, |:\nanno millésimo tercentésimo\nsexagósimo séptimo. Ejus córpore ad ecclésiam Fratrum\nPradicatórum deláto, magna\nad illud facta fuit concurréntium populórum  frequéntia,\nChristo cælésti ejus Sponso\nsanctitátem ipsíus signis manifestánte; unde publici ecclesiástici cultus ei tríbui ccepérunt honóres, in quibus, ad\nhæc usque témpora, Papíæ et\nálibi fidéles persevérant. Quibus rite probátis, Pius Nonus\nPóntifex Máximus, ex sacre\n\nEE n",
+ "chars": 2694,
+ "word_count": 405,
+ "mean_conf": 88.83,
+ "weak_pct": 7.41,
+ "weak_words": [
+  [
+   43.8,
+   "XVIII."
+  ],
+  [
+   65.6,
+   "IEYLLINA"
+  ],
+  [
+   45.3,
+   "piíze"
+  ],
+  [
+   43.8,
+   "quotií-"
+  ],
+  [
+   41.2,
+   "solébat,"
+  ],
+  [
+   48.2,
+   " studiósius"
+  ],
+  [
+   61.2,
+   "isdem"
+  ],
+  [
+   40.7,
+   "sciéntize."
+  ],
+  [
+   69.2,
+   "vitze"
+  ],
+  [
+   22.8,
+   "poeniténtize"
+  ],
+  [
+   64.1,
+   "lácrimze"
+  ],
+  [
+   53.7,
+   "———"
+  ],
+  [
+   0.0,
+   "sup;"
+  ],
+  [
+   51.6,
+   "celéstia"
+  ],
+  [
+   0.4,
+   "verga."
+  ],
+  [
+   37.0,
+   "[qui"
+  ],
+  [
+   37.9,
+   "L-"
+  ],
+  [
+   67.4,
+   "viderétur."
+  ],
+  [
+   44.5,
+   "clésiae"
+  ],
+  [
+   0.0,
+   "celos"
+  ],
+  [
+   0.0,
+   "Aprilis,"
+  ],
+  [
+   36.1,
+   "Pradicatórum"
+  ],
+  [
+   68.5,
+   "tium"
+  ],
+  [
+   65.0,
+   " frequéntia,"
+  ],
+  [
+   37.3,
+   "ccepé-"
+  ],
+  [
+   20.0,
+   "Papíze"
+  ],
+  [
+   46.7,
+   "álibi"
+  ],
+  [
+   42.9,
+   "sacre"
+  ],
+  [
+   19.0,
+   "EE"
+  ],
+  [
+   52.8,
+   "n"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.55
+}

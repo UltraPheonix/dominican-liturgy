@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 1247,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "Tm\nDIE XV. MAII. IN CONVE\n\n—\nIN NOCTURNO.\n\nLectio j. Beátus vir. de Communi units Confessoris non\nPontificis, pag. 81*.\n\nLectio ij.\n\ncipiUSs Vaozélae Visénsis\nJE 'tioscésis óppidi in Lusitánia claris paréntibus natus,\nrimis a pueritia litterárum\nsudiis imbutus, ad philosohíam et medicínam totum se\ncóntulit, neque exíguam in iis\nsbi nóminis famam comparávit. Nova subínde arcána rerum sciéndi cupidíssimus, ad\n\nParisiénsem académiam proféctus est : ubi effréni licéntia\nvite abréptus, in omne sese\nvítium et voluptátem effudit.\nDum vero própriæ salutis immemor, in ætérnam perníciem\nplane cæcus agerétur et præceps, tanto divínæ grátiæ\nlumine collustrátus est, ut repénte in virum álterum sit\ncommutátus, Véterem ítaque\nhóminem statim éxuens cum\náctibus suis, re doméstica in\nfamiliáres et páuperes distribíta, Praedicatórum Ordinem\nampléxus est.\n\nLectio iij.\n\nV'scontempratiónis tà\n\nJ dio zeternorumque desidério ita afficiebátur, ut nihil\njam in votis habéret ardéntius quam dissólvi et esse cum\n\nChristo. Miríficas et diuturnas\nin oratióne éxtases patiebátur,\ncórpore aliquándo e terra subláto: ac vel solo audito nómine Jesu ineffábili suavitáte\nperfusus, sénsibus excidébat.\nSupérnis visiónibus, prophetíae\n\nono, miraculórum frequéntia\nlate conspícuus, adhuc vivens\nZ£RSIONE S. AUGUSTINI.  I16I\n\nexímiæ cláruit fama sanctitátis. Revelátum sibi divinitus\nmortis diem exsultabundus prospéxit, ac levi morbo tentátus,\nSacraméntis Ecclésia. summa\nreligióne percéptis, in cilício\nsterni vóluit : m:erentésque\nFratres verbis suavíssimis allocutus, octogenário major placidissime excéssit, anno Saluutis\nmillésimo ducentésimo sexagésimo quinto. Ejus corpus,\nsuavissime  olens multisque\nstatim miráculis clarum, Lusitanórum cultum nunquam intermíssum obtínuit. Quem Benedictus Décimus quartus rite\nprobávit, ejusque Offícium et\nMissam in Ecclésia Lisbonénsi\nac Visénsi et Praedicatórum\nOrdine celebrári concéssit.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap. 12.\nI illo témpore : Dixit Jesus\n\ndiscipulis suis : Sint lumbi\nvestri præcincti, et lucérnae\nardéntes in mánibus vestris,\net vos similes homínibus exspectántibus dóminum suum\nquando revertátur a nuptiis.\nTu autem Dómine.\n\nDIE XV. MAII.\nIN CONVERSIONE\nS. AUGUSTINI\nEPISC. CONF. ET ECCL. DOCT.\nDUPLEX.\nAD I. VESPERAS.\nSuper Psalmos Ana. Laetáre\nmater nostra Jerusalem, quia\nRex tuus dispensatórem strénuum et civem fidelissimum\nde servitute Babylónis tibi\nI redémit Augustinum, alleluia.",
+ "chars": 2444,
+ "word_count": 360,
+ "mean_conf": 87.54,
+ "weak_pct": 9.72,
+ "weak_words": [
+  [
+   33.7,
+   "Tm"
+  ],
+  [
+   22.5,
+   "—"
+  ],
+  [
+   41.8,
+   "cipiUSs"
+  ],
+  [
+   16.7,
+   "JE"
+  ],
+  [
+   0.0,
+   "'tioscésis"
+  ],
+  [
+   49.9,
+   "pueritia"
+  ],
+  [
+   46.0,
+   "südiis"
+  ],
+  [
+   38.0,
+   "Parisiénsem"
+  ],
+  [
+   62.9,
+   "académiam"
+  ],
+  [
+   27.1,
+   "salütis"
+  ],
+  [
+   40.1,
+   "im-"
+  ],
+  [
+   42.1,
+   "prze-"
+  ],
+  [
+   61.6,
+   "bíta,"
+  ],
+  [
+   43.1,
+   "Praedicatórum"
+  ],
+  [
+   0.0,
+   "V'scontempratiónis"
+  ],
+  [
+   53.1,
+   "tà"
+  ],
+  [
+   40.5,
+   "zeternorümque"
+  ],
+  [
+   0.0,
+   "Z£RSIONE"
+  ],
+  [
+   33.5,
+   " I16I"
+  ],
+  [
+   50.9,
+   "Ecclésia."
+  ],
+  [
+   61.7,
+   "sterni"
+  ],
+  [
+   24.4,
+   "m:erentésque"
+  ],
+  [
+   58.8,
+   "Saluütis"
+  ],
+  [
+   52.6,
+   "suavissime"
+  ],
+  [
+   68.9,
+   " olens"
+  ],
+  [
+   53.6,
+   "Cap."
+  ],
+  [
+   60.2,
+   "I"
+  ],
+  [
+   44.8,
+   "przcincti,"
+  ],
+  [
+   20.8,
+   "similes"
+  ],
+  [
+   55.3,
+   "spectántibus"
+  ],
+  [
+   66.3,
+   "stré-"
+  ],
+  [
+   14.2,
+   "I"
+  ],
+  [
+   14.2,
+   "redémit"
+  ],
+  [
+   0.0,
+   "Augustinum,"
+  ],
+  [
+   69.3,
+   "alleluia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

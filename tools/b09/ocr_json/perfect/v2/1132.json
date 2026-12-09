@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 1132,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "r8* IN ANNIVERSARIO DE\n\nad te autem non appropinquábit.\n\nVerumtamen óculis tuis considerábis : * et retributiónem\npeccatórum vidébis.\n\nQuóniam tu es Dómine spes\nmea : * Altíssimum posuisti\nrefugium tuum.\n\nNon accédet ad te malum : *\net flagéllum non appropinquábit tabernáculo tuo,\n\nQuóniam Angelis suis mandàávit de te : * ut custódiant te\nin ómnibus viis tuis,\n\nIn mánibus portábunt te : *\nne forte offéndas ad lápidem\npedem tuum.\n\nSuper áspidem et basilíscum\nambulábis : * et conculcábis\nleónem et dracónem.\n\nQuóniam in me sperávit,\nliberábo eum : * prótegam\neum, quóniam cognóvit nomen meum.\n\nClamábit ad me, et ego exáudiam eum : * cum ipso sum\nin tribulatióne : * eripiam eum\net glorificábo eum.\n\nLongitudine diérum replébo\ncum : * et osténdam illi salutáre meum.\n\nAna. Qui hábitat in adjutório\nAltissimi,in protectióneDei cæli commorábitur. I. P. Alleluia,\n\nPsalmus 9s.\nCantate Dómino cánticum\nnovum :*cantáte Dómino\nomnis terra,\n\nCantáte Dómino, et benedicite nómini ejus : * annuntiáte\nde die in diem salutáre ejus,\n\nAnnuntiáte inter gentes gló- |.\nriam ejus, * in ómnibus pópu- |.\nlis mirabília ejus.\n\nQuóniam magnus Dóminus, |.\net laudábilis nimis : * terribilis |.\nest super omnes deos,\nMÀ Àà\n£DICATIONIS ECCLISSDE,\n\nQuóniam omnes dii géntiun\ndæmónia : * Dóminus autem\ncelos fecit.\n\nConféssia, et pulchritudo in\nconspéctu ejus : * sanctimó.\nnia, et magnificéntia in sanctificatióne ejus.\n\nAfférte Dómino pátriæ gén.\ntium, * afférte Dómino glóriam\net honórem : * afférte Dómino\nglóriam nómini ejus.\n\nTóllite hóstias, et introite in\nátria ejus : * adoráte Dómi.\nnum in átrio sancto ejus.\n\nCommoveátur a fácie ejus\nunivérsa terra : * dícite in géntibus quia Dóminus regnávit.\n\nEtenim corréxit orbem terræ\nqui non commovébitur : * judicábit pópulos in aequitáte.\n\nLaeténtur cœli, et exsuultet\nterra, * commoveátur mare, et\nplenitudo ejus : * gaudébunt\ncampi, et ómnia, qu;e in eis\nsunt.\n\nTunc  exsultábunt — ómnia\nligna silvàrum a fácie Dómini,\nquia venit : * quóniam venit\njudicáre terram.\n\nJudicábit orbem terræ in\næquitáte, * et pópulos in veritáte sua.\n\n. Ana. Domum istam prótege\nDómine : et Angeli tut custódiant muros ejus. T. I^, Alleluia.\n\nPsalmus 96.\n\nOMINUS regnavit, exsultet\nterra : * leténtur insule\nmultæ,\n\nNubes, et calígo in circuitu\nejus : * justítia, et judicium\ncorréctio sedis ejus.\n\nIgnis ante ipsum præcédet, *\net inflammábit in circuitu inimícos ejus. 4\n\nHlluxérunt fulgura ejus orbi",
+ "chars": 2415,
+ "word_count": 412,
+ "mean_conf": 88.03,
+ "weak_pct": 8.74,
+ "weak_words": [
+  [
+   27.0,
+   "r8*"
+  ],
+  [
+   61.9,
+   "quábit."
+  ],
+  [
+   68.7,
+   "Verümtamen"
+  ],
+  [
+   68.0,
+   "posuisti"
+  ],
+  [
+   31.9,
+   "Angelis"
+  ],
+  [
+   39.9,
+   "dàávit"
+  ],
+  [
+   37.7,
+   "Altissimi,in"
+  ],
+  [
+   57.3,
+   "I."
+  ],
+  [
+   69.3,
+   ":*cantáte"
+  ],
+  [
+   26.9,
+   ":"
+  ],
+  [
+   5.0,
+   "MÀ"
+  ],
+  [
+   0.0,
+   "Àà"
+  ],
+  [
+   37.6,
+   "£DICATIONIS"
+  ],
+  [
+   45.1,
+   "ECCLISSDE,"
+  ],
+  [
+   65.0,
+   "——"
+  ],
+  [
+   54.5,
+   "géntiun"
+  ],
+  [
+   34.5,
+   "celos"
+  ],
+  [
+   52.8,
+   "Conféssia,"
+  ],
+  [
+   65.2,
+   "sanctimó."
+  ],
+  [
+   65.4,
+   "pátrize"
+  ],
+  [
+   61.2,
+   "tium,"
+  ],
+  [
+   61.2,
+   "€"
+  ],
+  [
+   35.5,
+   "terree"
+  ],
+  [
+   48.1,
+   "cceli,"
+  ],
+  [
+   69.2,
+   "et"
+  ],
+  [
+   58.4,
+   "exsuültet"
+  ],
+  [
+   46.0,
+   "plenitüdo"
+  ],
+  [
+   50.3,
+   "silvàrum"
+  ],
+  [
+   54.4,
+   "zequitáte,"
+  ],
+  [
+   0.0,
+   "Afia."
+  ],
+  [
+   12.2,
+   "I^,"
+  ],
+  [
+   14.2,
+   "leténtur"
+  ],
+  [
+   49.7,
+   "insule"
+  ],
+  [
+   54.4,
+   "multze,"
+  ],
+  [
+   67.2,
+   "przecédet,"
+  ],
+  [
+   47.8,
+   "mícos"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

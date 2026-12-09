@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 829,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "P nd d\nDIE II. SEPTEMDRIS. 5, STE\n\narchiepiscopátum Strigoniénsem, episcopátus decem admirábili religióne et munificéntia fundávit. Par in páuperes\namor et liberálitas, quos véluti\nChristum ipsum compléctens,\nnéminem a se maeréntem ac\nvácuum unquam dimísit, quin\nad eórum inópiam sublevándam amplíssimis facultátibus\nerogátis, domésticam quoque\nsupelléctilem exímia benignitáte frequénter distribuit : suis\ninsuper mánibus laváre páuperum pedes, noctu solus et\nignótus nosocomia frequentáre, decumbéntibus inservire,\nac cétera caritátis officia exhibére consuévit : quarum virtitum mérito, illius déxtera,\nresoluto cétero córpore, incorrupta permansit.\nLectio v.\nRANDI studio noctes pene\ntotas ducébat insómnes :\natque in caeléstium rerum contemplatióne defixus, intérdum\nextra sensus raptus, sublimis\nin àera ferri visus fuit. Perduéllium conspiratiónes ac validórum hóstium impetus, miro\nprorsus modo, non semel oratiónis præsidio evitávit. Suscéptum ex Ghisélla Bavárica,\nsancti Henríci imperatóris soTÓóre, quam sibi matrimónio\nJunxerat, Emeriícum  fílium\ntanta morum disciplina talique pietáte enutrivit, quantum\ntjus póstea sánctitas declarávi. Regni vero negótia ita\ndispósuit, ut accítis. undique\nprudentíssimis ac sanctissimis\nviris, nihil unquam sine illórum consilio molirétur. Humillimis interim précibus in cinere:\net cilicio Deum déprecans ut\nunivérsum Hungaárize regnum,\nrr\n\nántequam e vita migráret, cathólicum vidére mererétur :\nvere, propter ingens dilatándae\nFidei studium, illius gentis\nApóstolus nuncupátus, facta a\nRománo Pontifice ipsi posterisque régibus praeferéndze cru-\n*is potestáte.\nLectio vj.\n\nI Genitricem, quam ar-\n\ndentissime — venerabátur,\namplissimo in ejus honórem\nconstructo templo, Hungáriæ\nPatrónam instituit : ab eádem\nvicissim: Virgine recéptus in\ncœlum ipso suæ Assumptiónis\ndie, quem Huungari, e sancti\nRegis instituto, Magnae Dóminim diem appéllant. Sacrum\nejus corpus, suavissimo fragrans odóre, liquóre cælésti\nscatens, inter multa et vária\nmirácula, Románi Pontificis\njussu nobiliórem in locum\ntranslátum est atque honorificéntius cónditum. Ejus autem\nfestum Innocéntius Undécimus\nPóntifex Máximus quarto Nonas Septémbris, ob insignem\nvictóriam ab exércitu Leopóldi\nPrimi, Romanórum elécti imperatóris et Hungária regis,\neádem die in Budae expugnatióne ope divina e Turcis reportátam, celebrándum  instituit.\n\nIN III. NOCTURNO.\nLéctio sancti Evangelii\nsecundum Lucam.\nLectio vij. Cap. 19.\n\nillo témpore : Dixit Jesus\nL'sciputis suis parábolam\nhanc ; Homo quidam nóbilis\nAbiit in regiónem longinquam\naccípere sibi regnum, et revérti. Et réliqua.",
+ "chars": 2591,
+ "word_count": 382,
+ "mean_conf": 86.7,
+ "weak_pct": 10.47,
+ "weak_words": [
+  [
+   61.9,
+   "P"
+  ],
+  [
+   27.0,
+   "nd"
+  ],
+  [
+   39.2,
+   "d"
+  ],
+  [
+   63.7,
+   "II."
+  ],
+  [
+   32.8,
+   "SEPTEMDRIS."
+  ],
+  [
+   48.4,
+   "ignótus"
+  ],
+  [
+   31.7,
+   "táre,"
+  ],
+  [
+   63.1,
+   "àera"
+  ],
+  [
+   54.2,
+   "TÓóre,"
+  ],
+  [
+   49.6,
+   "Emeriícum"
+  ],
+  [
+   69.1,
+   "pietáte"
+  ],
+  [
+   46.1,
+   "declará-"
+  ],
+  [
+   48.1,
+   "accítis."
+  ],
+  [
+   58.8,
+   "prudentíssimis"
+  ],
+  [
+   64.6,
+   "illó-"
+  ],
+  [
+   0.0,
+   "interim"
+  ],
+  [
+   39.9,
+   "cinere:"
+  ],
+  [
+   20.3,
+   "Hungaárize"
+  ],
+  [
+   31.2,
+   "rr"
+  ],
+  [
+   44.0,
+   "HUNGARL/E"
+  ],
+  [
+   64.3,
+   "Fidei"
+  ],
+  [
+   60.0,
+   "risque"
+  ],
+  [
+   49.8,
+   "praeferéndze"
+  ],
+  [
+   48.7,
+   "potestáte."
+  ],
+  [
+   24.7,
+   "I"
+  ],
+  [
+   29.5,
+   "Genitricem,"
+  ],
+  [
+   57.1,
+   "—"
+  ],
+  [
+   38.4,
+   "venerabátur,"
+  ],
+  [
+   21.1,
+   "instituit"
+  ],
+  [
+   45.9,
+   "vicissim:"
+  ],
+  [
+   61.3,
+   "Huüngari,"
+  ],
+  [
+   47.3,
+   "institüto,"
+  ],
+  [
+   0.0,
+   "Magnae"
+  ],
+  [
+   57.5,
+   "nim"
+  ],
+  [
+   42.7,
+   "vária"
+  ],
+  [
+   22.4,
+   "insignem"
+  ],
+  [
+   64.1,
+   " insti-"
+  ],
+  [
+   0.0,
+   "L'sciputis"
+  ],
+  [
+   59.7,
+   "Abiit"
+  ],
+  [
+   49.3,
+   "longinquam"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.69
+}

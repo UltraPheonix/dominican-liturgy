@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 263,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "A E\nDOMINICA 111.\n\n-— RE , L Li\nnoluérunt audiíre. Et erit eis\nverbum Dómini : Manda remánda, manda remánda, exspécta reexspécta, exspécta\nreexpécta, módicum ibi, módi- |.\ncum ibi : ut vadant, et cadant | !\nretrórsum, et conterántur, et |'\nillaqueéntur,et capiántur. Hæc Y\ndicit ...\n\nAd Benedictus Ana. Levábit |.\nDóminus signum in natióni-\nbus, et congregábit dispérsos\nIsrael.\n\nAD VESPERAS.\n\nR. Qui venturus est véniet,\net non tardábit : et jam non\nerit timor in fínibus nostris :\n* Quóniam ipse est Salvátor\nnoster. Y. Depónet omnes iniquitátes nostras, et projiciet in\nprofundum maris ómnia peccáta nostra. — Quóniam. Glória. Quóniam.\n\nAd Magnificat Ana. Ante me\nnon est formátus Deus, et post\nme non erit : quia mihi curvábitur omne genu, et confitébitur omnis lingua. Oratio.\n\nAurem tuam, quæsumus\nDómine, précibus nostris\naccómmoda ; et mentis nostrae\nténebras grátia tuæ visitatiónis illustra. Qui vivis.\n\nDOMINICA III. ADVENTUS. .\nAD MATUTINUM.\nInvitatorium. Surgite vigilémus, veníte adorémus : * Quia\nnescitis horam quando véniet\nDóminus.\nHymnus Verbum supérnum\npródiens. , pag. 2.\nIN I. NOCTURNO.\nPsalmi ut in Psalterio, pagg.\n4-9.; super Psalmos sola Ana\nSciéntes., pag. 9.; V. Ex Sion.,\nibidem.\n\nDe Isaía Prophéta.\nLectio j. Cap. 30.\n/*c dicit Dóminus Deus\n- À sanctus Israel : Si revertámini et uiescátis, salvi éritis : in siléntio et in spe erit\nfortitudo vestra. Et noluístis :\net dixistis : Nequáquam, sed\nad equos fugiémus : idco fugiétis. Et super velóces ascendémus : ídeo velocióres erunt,\nqui persequéntur vos. Mille\nhómines a fácie terróris unius :\net a fácie terróris quinque fugiétis, donec  relinquámini\nquasi malus navis in vértice\nmontis, et quasi signum super\ncollem. Hæc dicit Dóminus\nDeus : Convertímini ad me,\net salvi éritis. Ej. Deo grátias.\nR. j. Ecce apparébit Dóminus super nubem cándidam,\net cum eo Sanctórum miíllia :\nhabens in vestiménto, et in fémore suo scriptum : * Rex\nregum, et Dóminus dominántium. Y. Apparébit in finem,\net non mentiétur : si moram\nfécerit, exspécta eum, quia\nvéniens véniet.— Rex regum.\nLectio ij.\nROPTEREA exspéctat Dóminus ut misereátur vestri : et ídeo exaltábitur parcens vobis : quia Deus judicii\nDóminus : beáti omnes qui exspéctant cum. Pópulus enim\nSion habitábit in Jerusalem :\nplorans nequáquam plorábis,\nmiserans miserébitur tui : ad\nvocem clamóris tui statim ut\naudícrit, respondébit tibi. Et\ndabit vobis Dóminus panem\nLl arctum, et aquam brevem : et\nnon fáciet avoláre a te ultra\ndoctórem tuum. Hæc dicit ...",
+ "chars": 2487,
+ "word_count": 435,
+ "mean_conf": 90.19,
+ "weak_pct": 7.59,
+ "weak_words": [
+  [
+   50.9,
+   "A"
+  ],
+  [
+   58.2,
+   "E"
+  ],
+  [
+   65.3,
+   "-—"
+  ],
+  [
+   34.3,
+   "RE"
+  ],
+  [
+   33.9,
+   ","
+  ],
+  [
+   60.5,
+   "L"
+  ],
+  [
+   53.2,
+   "Li"
+  ],
+  [
+   38.8,
+   "audiíre."
+  ],
+  [
+   66.9,
+   "|."
+  ],
+  [
+   66.0,
+   "|'"
+  ],
+  [
+   65.5,
+   "illaqueéntur,et"
+  ],
+  [
+   55.7,
+   "capiántur."
+  ],
+  [
+   55.7,
+   "Haec"
+  ],
+  [
+   42.8,
+   "Y"
+  ],
+  [
+   65.4,
+   "Afia."
+  ],
+  [
+   53.2,
+   "quassumus"
+  ],
+  [
+   0.0,
+   "nostrae"
+  ],
+  [
+   54.0,
+   "Quia"
+  ],
+  [
+   18.7,
+   "-——"
+  ],
+  [
+   49.9,
+   "/€c"
+  ],
+  [
+   28.9,
+   "À"
+  ],
+  [
+   55.3,
+   "dixistis"
+  ],
+  [
+   46.2,
+   " relinquámini"
+  ],
+  [
+   46.0,
+   "Haec"
+  ],
+  [
+   69.8,
+   "Ej."
+  ],
+  [
+   58.6,
+   "R."
+  ],
+  [
+   67.2,
+   "eo"
+  ],
+  [
+   66.1,
+   "miíllia"
+  ],
+  [
+   49.6,
+   "véniet.—"
+  ],
+  [
+   58.6,
+   "ve-"
+  ],
+  [
+   34.1,
+   ":"
+  ],
+  [
+   57.7,
+   "judicii"
+  ],
+  [
+   45.4,
+   "Ll"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.52
+}

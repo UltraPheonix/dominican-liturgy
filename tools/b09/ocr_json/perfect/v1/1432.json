@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1432,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "126* COMMUNE UNIUS sANCT;\n\ntyris alterius Temporis secundum ordinem Nocturnorum\ndesumantur; et dicantur cum\nAlleluia. In tertio Rr. post Glória Patri., omissa resumptionc,\nstatim dicatur Alleluia.\n\nT Si vero de Virgine non\nMartyre fiat Officium, semper\ndicantur hæc Responsoria :\n\nR.. j. Audívi vocem de caelo\nveniéntem: Venite omnes vírgines sapientíssimæ, * Oleum\nrecóndite in vasis vestris, dum.\nsponsus  advénerit, alleluia.\nY. Média nocte clamor factus\nest : Ecce sponsus venit, —\nOleum recóndite.\n\nly. ij. Veni elécta mea, et ponam in te thronum meum :\n* Quia concupívit rex spéciem\ntuam, alleluia. Y. Spécie tua\net pulchritudine tua inténde,\npróspere procéde, et regna. —\nQuia concupivit rex.\n\nRr. iij. Regnum mundi et omnem ornátum sæculi contémpsi\n\npropter amórem Dómini mei\nJesu Christi : * Quem vidi,\nquem amávi, in quem crédidi,\nquem diléxi, Alleluia. Y. Eructávit cor meum verbum bonum : dico ego ópera mea\nregi. —- Quem vidi. Glória.\nAlleluia.\n\nAnte Laudes Y. Ora pro nobis beáta N., alleluia. K. Ut\ndigni efficiámur promissiónibus Christi, alleluia.\n\nAD LAUDES.\n\nOmnia ut in Communi unius\nVirginis alterius Temporis,\naddito suis locis Alleluia.\n\nIn fine vero Hymni Jesu coróna virginum., omissa Stropha\nSit Christe Rex piissime., di- |.\ncantur, pro Tempore, Strophæ ||\nsequentes :\n\n/& MART. TANTUM TEMP, Asc\n\nT Tempore Resurrectionis :\nQU.ESUMUS Auctor ómnium\nIn hoc Pascháli gáudio, j\nAb omni mortis ímpetu\n\nTuum defénde pópulum.\nGLORIA tibi Dómine,\nQui surrexisti a mórtuis,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula. Amen,\n* Tempore Ascensionis :\nTu esto nostrum gáudium,\nQui es futurus praemium :\nSit nostra in te glória,\nPer cuncta semper sæcula.\nGLORIA tibi Dómine,\nQui scandis supra sídera,\nCum Patre et sancto Spiritu,\nIn sempitérna sæcula. Amen.\nAD HORAS ET II. VESPERAS.\nOmnia ut in Communi unius\nVirginis alterius Temporis,\naddito suis locis Alleluia.\n\nCOMMUNE UNIUS SANCT/E\n\nMARTYRIS TANTUM\n\nTEMPORE PASCHALI.\n\nAD I. VESPERAS.\n\nOmnia ut in Communi unius\nSanctae Martyris tantum alterius Temporis, addito suis\nlocis Alleluia.\n\nIn Rr. Grata facta est., post\nGlória Patri., omissa resumptione Et Dóminus., statim\ndicatur Alleluia.\n\nAD MATUTINUM.\n\nInvitatorium. Laudémus\nDeum nostrum* In confessióne\nbeátæ N., alleluia.\n\nHymnus Hujus obténtu.\n\nIN NOCTURNO.\n\nSuper Psalmos Ana. Dum es\nset rex in accubitu suo, nardus\nmea dedit odórem suavitatis,\nalleluia.",
+ "chars": 2385,
+ "word_count": 387,
+ "mean_conf": 89.56,
+ "weak_pct": 6.72,
+ "weak_words": [
+  [
+   14.1,
+   "sANCT;"
+  ],
+  [
+   40.7,
+   "Rr."
+  ],
+  [
+   47.3,
+   "resumptionc,"
+  ],
+  [
+   56.8,
+   "T"
+  ],
+  [
+   46.3,
+   "R.."
+  ],
+  [
+   57.3,
+   "sapientíssimze,"
+  ],
+  [
+   68.1,
+   "allelüia."
+  ],
+  [
+   11.4,
+   "concupivit"
+  ],
+  [
+   26.0,
+   "Rr."
+  ],
+  [
+   55.9,
+   "Y."
+  ],
+  [
+   48.2,
+   "K."
+  ],
+  [
+   58.3,
+   "piissime.,"
+  ],
+  [
+   67.4,
+   "||"
+  ],
+  [
+   14.6,
+   "————"
+  ],
+  [
+   48.6,
+   "/&"
+  ],
+  [
+   13.6,
+   "Asc"
+  ],
+  [
+   48.0,
+   "QU.ESUMUS"
+  ],
+  [
+   68.6,
+   "ómnium"
+  ],
+  [
+   69.0,
+   "pópulum."
+  ],
+  [
+   19.8,
+   "GLORIA"
+  ],
+  [
+   34.7,
+   "GLORIA"
+  ],
+  [
+   23.6,
+   "Spiritu,"
+  ],
+  [
+   54.2,
+   "SANCT/E"
+  ],
+  [
+   27.8,
+   "Rr."
+  ],
+  [
+   54.6,
+   "Dóminus.,"
+  ],
+  [
+   66.7,
+   "es"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 560,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "474 SABBATO\n\nEt introibo ad altáre Dei : *\nad Deum, qui lætíficat juventutem meam.\n\nConfitébor tibi in cithara\nDeus Deus meus : * quare tristis es ánima mea? et quare\nconturbas me?\n\nSpera in Deo, quóniam adhuc confitébor illi : * salutáre\nvultus mei, et Deus meus,\n\nAna. Plangent eum quasi\nunigénitum : quia ínnocens\nDóminus occísus est.\n\nPsalmus 62.\n\nDeus Deus meus * ad te de\nluce vigilo.\n\nSitíivit in te ánima mea, *\nquam multipliciter tibi caro\nmea.\n\nIn terra desérta, et invia, et\ninaquósa :$sic in sancto appárui tibi, * ut vidérem virtutem\ntuam, et glóriam tuam.\nQuóniam mélior est misericórdia tua super vitas : * lábia\nmea laudábunt te.\n\nSic benedicam te in vita\nmea : *et in nómine tuo levábo\nmanus meas,\n\nSicut ádipe et pinguédine\nrepleátur ánima mea : * et lábiis exsultatiónis laudábit os\nmeum,\n5i memor fui tui super stratum meum, * in matutinis meditábor in te : * quia fuisti\nadjutor meus.\n\nEt in velaménto alárum tuàrum exsultábo, * adh:æsit ánima mea post te : * me suscépit\ndéxtera tua.\n\nIpsi vero in vanum quzesié-\nrunt ánimam meam, £ introibunt in inferióra terræ : * tradéntur in manus gládii, partes\nvulpium erunt. !\n\nRex vero lætábitur in Deo, *\n\n:\n\n\" SANCTO.\n\nlaudabuntur omnes Qui jurant\n\nin eo : * quia obstructum es\nos loquéntium iníqua.\n\nPsalmus 66.\n\nDs misereátur nostri, et\nbenedicat nobis : * illunj.\nnet vultum suum super nlO5, et\nmisereatur nostri,\n\nUtcognoscámusin terra viam\ntuam : * in ómnibus pgéntibus\nsalutáre tuum.\n\nConfiteántur tibi ^ pópuli\nDeus : * confiteántur tibi pó.\npuli omnes.\n\nLæténtur et exsultent gen.\ntes : $ quóniam judicas pópulos in æquitáte, * et gentes in\nterra dírigis.\n\nConfiteántur — tibi — pópuli\nDeus : * confiteántur tibi pópuli omnes : * terra dedit fru.\nctum suum.\n\nBenedicat nos Deus, Deus\nnoster, ? benedicat nos Deus :*\net métuant cum omnes fines\nterrae.\n\nAna. Atténdite univérsi p\npuli, et vidéte dolórem meum.\n\nCanticum Ezechize Regis.\nIsaiae 38.\nGO dixi : In dimidio diérum meórum * vadam ad\nportas inferi.\n\nQuaesivi resíduum annórum\nmeórum. * Dixi : Non vidébo\nDóminum Deum in terra vivéntium.\n\nNon aspíciam hóminem ultra, * et habitatórem quiétis.\nGenerátio mea ablata est; et\nconvoluta est a me, * quas\ntabernáculum pastórum :\nPriecisa est velut a texénte,\nvita mea : * dum adhuc ordirer,\nsuccidit me : * de mane usque\nad vésperam fínies me.\n\n—",
+ "chars": 2320,
+ "word_count": 427,
+ "mean_conf": 88.55,
+ "weak_pct": 7.49,
+ "weak_words": [
+  [
+   32.7,
+   "introibo"
+  ],
+  [
+   55.5,
+   ":$sic"
+  ],
+  [
+   59.0,
+   "glóriam"
+  ],
+  [
+   64.3,
+   "fuisti"
+  ],
+  [
+   53.5,
+   "tuà-"
+  ],
+  [
+   36.1,
+   "adh:zesit"
+  ],
+  [
+   5.8,
+   "£"
+  ],
+  [
+   26.7,
+   "!"
+  ],
+  [
+   0.2,
+   "lztábitur"
+  ],
+  [
+   4.4,
+   "\""
+  ],
+  [
+   69.3,
+   "es"
+  ],
+  [
+   40.5,
+   "iníqua."
+  ],
+  [
+   67.1,
+   "Ds"
+  ],
+  [
+   30.3,
+   "illünj."
+  ],
+  [
+   0.0,
+   "nlO5,"
+  ],
+  [
+   41.5,
+   "misereatur"
+  ],
+  [
+   36.8,
+   "Utcognoscámusin"
+  ],
+  [
+   33.6,
+   "terra"
+  ],
+  [
+   33.6,
+   "viam"
+  ],
+  [
+   53.9,
+   "pgéntibus"
+  ],
+  [
+   22.5,
+   "tibi"
+  ],
+  [
+   28.5,
+   "^"
+  ],
+  [
+   28.9,
+   "pó."
+  ],
+  [
+   37.9,
+   "Lzténtur"
+  ],
+  [
+   69.3,
+   "$"
+  ],
+  [
+   55.9,
+   "?"
+  ],
+  [
+   23.3,
+   "terrae."
+  ],
+  [
+   46.3,
+   "p"
+  ],
+  [
+   67.3,
+   "Isaiae"
+  ],
+  [
+   18.3,
+   "vi-"
+  ],
+  [
+   69.8,
+   "succidit"
+  ],
+  [
+   66.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

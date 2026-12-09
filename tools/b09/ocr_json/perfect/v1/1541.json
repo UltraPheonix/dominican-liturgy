@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1541,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "SALUTATIO E.\n\nCor Jesu fons totíus consolatiónis, miserére nobis.\n\nCor Jesu vita et resurréctio\nnostra, miserére nobis.\n\nCor Jesu pax et reconciliátio\nnostra, miserére nobis.\n\nCor Jesu víctima peccatórum,\nmiserére nobis.\n\nCor Jesu salus in te sperántium, miserére nobis.\n\nCor Jesu spes in te moriéntium, miserére nobis.\n\nCor Jesu delície Sanctórum\nómnium, miserére nobis.\n\nAgnus Dei, qui tollis peccáta\nmundi, parce nobis Dómine.\n\nAgnus Dei, qui tollis peccáta\nmundi, exáudi nes Dómine.\n\nAgnus Dei, qui tollis peccáta\nmundi, miserére nobis.\n\nV. Jesu mitis et humilis corde. Ej. Fac cor nostrum sectindum Cor tuum.\n\nOrémus. Oratio.\n$9 sempitérne\n\nDeus, réspice in Cor dilectíssimi Filii tui, et in laudes\net satisfactiónes, quas in nómine peccatórum tibi persólvit, ifsque misericórdiam tuam\npeténtibus tu véniam concéde\nplacátus, in nómine ejusdem\nFílii tui Jesu Christi, qui tecum\nvivit et regnat in unitáte Spíritus sancti Deus, per ómnia\nsecula sæculórum. Ey. Amen.\n\n* Litanias Sanctorum require\npag. 156., Litanias autem beatæ Mariae Virginis pag. 154.\n\nSALUTATIO B. MARLE V.\nMANE, MERIDIE ET VESPERE\nDICENDA JUXTA MOREM\nS. ROMAN/E ECCLESLA.\n\n* Extra Tempus Paschale.\n\nY. Angelus Dómini nuntiávit\nMaría: R; Et concépit de Spíritu sancto.\n\ninti\n» MARI/E V. 235*\n\nY. Ave María grátia plena,\nDóminus tecum, benedícta tu\nin muliéribus,et benedíctus fructus ventris tui Jesus. Kr. Sancta María Mater Dei ora pro\nnobis peccatóribus, nunc et in\nhora mortis nostræ. Amen.\n\nX.Ecce ancílla Dómini.R..Fiat\nmihi secundum verbum tuum.\n\nY. Ave María... Ej. Sancta\nMaría ...\n\nY. Et Verbum caro factum\nest. E. Et habitávit in nobis.\n\nY. Ave María... R.. Sancta\nMaría ...\n\nY. Ora pro nobis sancta Dei\nGénitrix. Ry. Ut digni efficiámur promissiónibus Christi.\n\nOrémus. Oratio.\n\nGratiam tuam, quaesumus\n\nDómine, méntibus nostris\ninfunde : ut qui Angelo nuntiánte Christi Fílii tui Incarnatiónem cognóvimus, per Passiónem ejus et Crucem ad resurrectiónis glóriam perducámur. Per eumdem Christum\n\nDóminum nostrum. Amen.\n\n* Tempore Paschali.\n\ny. Regína cæli lætáre, alleluia. Rj. Quia quem meruísti\nportáre, alleluia.\n\ny. Resurréxit sicut dixit, alleliia. Kj. Ora pro nobis Deum,\nalleluia.\n\nY. Gaude et letáre Virgo\nMaría, alleluia. Ej. Quia surréxit Dóminus vere, alleluia.\n\nOrémus. Oratio.\n\nEUs qui per Resurrectió-\n\nnem Fílii tui, Dómini nostri Iesu Christi, mundum lzetificàáre dignátus es : præsta,\nquaesumus, ut per ejus Genitrícem Vírginem Mariam perpétuæ capiámus gáudia vite.\n\nPer eumdem Christum Dóminum nostrum. N. Amen.",
+ "chars": 2513,
+ "word_count": 409,
+ "mean_conf": 89.63,
+ "weak_pct": 6.6,
+ "weak_words": [
+  [
+   19.0,
+   "delície"
+  ],
+  [
+   69.3,
+   "V."
+  ],
+  [
+   24.5,
+   "$9"
+  ],
+  [
+   42.7,
+   "secula"
+  ],
+  [
+   68.0,
+   "tze"
+  ],
+  [
+   22.3,
+   "Mariae"
+  ],
+  [
+   55.3,
+   "ECCLESLA."
+  ],
+  [
+   6.8,
+   "María:"
+  ],
+  [
+   0.0,
+   "R;"
+  ],
+  [
+   15.6,
+   "inti"
+  ],
+  [
+   68.6,
+   "María"
+  ],
+  [
+   24.9,
+   "Kr."
+  ],
+  [
+   32.4,
+   "nostrze."
+  ],
+  [
+   0.2,
+   "Dómini.R..Fiat"
+  ],
+  [
+   47.4,
+   "Ej."
+  ],
+  [
+   68.6,
+   "María"
+  ],
+  [
+   0.0,
+   "R.."
+  ],
+  [
+   27.9,
+   "czeli"
+  ],
+  [
+   43.7,
+   "lüia."
+  ],
+  [
+   29.1,
+   "Rj."
+  ],
+  [
+   0.0,
+   "leliia."
+  ],
+  [
+   63.8,
+   "Kj."
+  ],
+  [
+   65.7,
+   "Ej."
+  ],
+  [
+   15.9,
+   "Iesu"
+  ],
+  [
+   48.7,
+   "lze-"
+  ],
+  [
+   53.2,
+   "tificàáre"
+  ],
+  [
+   45.4,
+   "vite."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.56
+}

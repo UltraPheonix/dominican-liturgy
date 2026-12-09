@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 136,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "54 FERIA SECUNDA\n\nHómines, et juménta salvábis\nDómine : * quemádmodum\nmultiplicásti ^ misericórdiam\ntuam Deus.\n\nFilii autem hóminum, * in\ntégmine alárum tuárum sperábunt.\n\nInebriabuntur ab ubertáte\ndomus tuæ : *et torrénte voluptátis tuae potábis eos.\nQuóniam apud te est fons\nvitæ : * et in lumine tuo vidébimus lumen.\n\nPraeténde misericórdiam tuam\nsciéntibus te, * et justitiam\ntuam his, qui recto sunt corde.\n\nNon véniat mihi pes supérbiæ : * et manus peccatótris\nnon móveat me.\n\nIbi cecidérunt qui operántur\niniquitátem : * expulsi sunt,\nnec potuérunt stare.\n\nAna. Expugna impugnántes\nme.\n\nPsalmus 36.\n\nOLI æmulári in malignántibus : * neque zeláveris\nfaciéntes iniquitátem.\n\nQuóniam tamquam fonum\nvelóciter aréscent : * et quemádmodum ólera herbárum cito\ndécident.\n\nSpera in Dómino, et fac bonitátem :; * et inhábita terram,\net pascéris in divitiis ejus.\n\nDelectáre in Dómino : * et\ndabit tibi petitiónes cordis tui,\n\nRevéla Dómino viam tuam,\net spera in eo : * et ipse fáciet.\n\nEt educet quasi lumen justítiam tuam : 5 et judicium\ntuum tamquam meridiem : *\nsubditus esto Dómino, et ora\neum.\n\nNoli seemulári in eo, qui prosperátur in via sua : * in hómine faciénte injustitias.\nAD MATUTINUM.\n\nDésine ab ira, et derelínque\nfurórem : * noli aemulàári ut\nmalignéris.\n\nQuóniam qui malignántur,\nexterminabuntur : * sustinén.\ntes autem Dóminum, ipsi hereditábunt terram.\n\nEt adhuc pusíllum, et non\nerit peccátor : * et quieres\nlocum ejus, et non invénies.\nMansuéti autem hereditábunt\nterram, * et delectabuntur in\nmultitudine pacis.\nObservábit peccátor justum:*\net stridébit super eum déntibus\nsuis,\n\nDóminus autem  irridébit\neum : * quóniam próspicit\nquod véniet dies ejus.\n\nGládium evaginavérunt peccatóres : * intendérunt arcum\nsuum,\n\nUt dejiciant páuperem et\ninopem : * ut trucídent rectos\ncorde.\n\nGládius eórum intret in corda ipsórum : * et arcus eórum\nconfringátur.\n\nMélius est módicum justo, *\nsuper divitias — peccatorum\nmultas,\n\nQuóniam bráchia peccatórum conteréntur : * confirmat\nautem justos Dóminus. .\n\nNovit Dóminus dies 1mmaculatórum : * et heréditas eórum in ætérnum crit,\n\nNon confundéntur in témpore malo, * et in diébus famts\nsaturabuntur :* quia peccatores peribunt. /\n\nInimíci vero Dómini mox ut\nhonorificáti fuerint et exaltàti : * deficiéntes, quemádmodum fumus deficient.\n\nMutuábitur peccátor, et nom\nsolvet : * justus autem miseré-\n\ntur et tribuet,\nDM",
+ "chars": 2376,
+ "word_count": 400,
+ "mean_conf": 89.22,
+ "weak_pct": 7.25,
+ "weak_words": [
+  [
+   38.6,
+   "vitze"
+  ],
+  [
+   58.8,
+   "lümine"
+  ],
+  [
+   0.0,
+   "bize"
+  ],
+  [
+   69.8,
+   "impugnántes"
+  ],
+  [
+   52.8,
+   ":;"
+  ],
+  [
+   61.3,
+   "5"
+  ],
+  [
+   0.0,
+   "meridiem"
+  ],
+  [
+   56.6,
+   "seemulári"
+  ],
+  [
+   67.8,
+   ":"
+  ],
+  [
+   67.8,
+   "*"
+  ],
+  [
+   33.1,
+   "aemulàári"
+  ],
+  [
+   68.7,
+   "malignéris."
+  ],
+  [
+   0.0,
+   "quieres"
+  ],
+  [
+   57.4,
+   "invénies."
+  ],
+  [
+   58.8,
+   "multitüdine"
+  ],
+  [
+   28.6,
+   " irridébit"
+  ],
+  [
+   67.3,
+   "inopem"
+  ],
+  [
+   60.1,
+   "trucídent"
+  ],
+  [
+   35.1,
+   "divitias"
+  ],
+  [
+   56.3,
+   "peccatorum"
+  ],
+  [
+   52.4,
+   "."
+  ],
+  [
+   68.8,
+   "€"
+  ],
+  [
+   67.9,
+   "famts"
+  ],
+  [
+   48.1,
+   ":*"
+  ],
+  [
+   53.4,
+   "exaltà-"
+  ],
+  [
+   40.2,
+   "deficient."
+  ],
+  [
+   58.4,
+   "miseré-"
+  ],
+  [
+   52.9,
+   "tribuet,"
+  ],
+  [
+   31.4,
+   "DM"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

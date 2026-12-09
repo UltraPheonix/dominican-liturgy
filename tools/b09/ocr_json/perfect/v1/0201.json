@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 201,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 171.0,
+ "text": "SABBATO AD M\n\nham : * et juraménti sui ad\n\nIsaac :\nEt státuit illud Jacob in præcéptum : * et Israel in testa- |.\n\nméntum aetérnum :\n\nDicens : Tibi dabo terram\nChánaan, * funiculum hereditátis vestrae.\n\nCum essent numero brevi, *\npaucissimi, et íncolæ ejus :\n\nEt pertransiérunt de gente in\ngentem, * et de regno ad pópulum álterum..\n\nNon relíquit hóminem nocére eis : * et corrípuit pro eis\nreges.\n\nNolíte tángere christos meos : * et in prophétis meis nolite malignári.\n\nEt vocávit famem super terram : * et omne firmaméntum\npanis contrívit.\n\nMisit ante eos virum : * in\nservum venumdatus est Joseph.\n\nHumiliavérunt in compédibus pedes ejus, * ferrum pertránsiit ánimam ejus, * donec\nveníret verbum ejus.\n\nElóquium Démini inflammávit eum : * misit rex, et solvit eum : * princeps populórum, et dimísit eum.\n\nConstítuit eum dóminum domus suæ : * et príncipem omnis possessiónis suæ :\n\nUt erudiret príncipes ejus sicut semetípsum : * et senes ejus\nprudéntiam docéret.\n\nEt intrávit Israel in ægyptum : * et Jacob áccola fuit\nin terra Cham.\n\nEt auxit pópulum suum v*-\nheménter : * et firmávit eum\nsuper inimícos ejus. :\n\nonvértit cor eórum ut odírent pópulum ejus : * et dolum\nfácerent in servos ejus.\nMATUTINUM, 11g\n\nMisit Móysen servum suum: *\nAaron, quem elégit ipsum.\n\nPósuit in eis verba signórum\nsuórum, * et prodigiórum in\nterra Cham.\n\nMisit ténebras, et obscurávit : * et non exacerbávit sermónes suos.\n\nConvértit aquas eórum in\nsánguinem : * et occídit pisces\neórum.\n\nEdidit terra eórum ranas * in\npenetrálibus regum ipsórum.\n\nDixit, et venit ccenomyía : et\ncínifes * in ómnibus fínibus\neórum.\n\nPósuit pluvias eórum grándinem, * ignem comburéntem\nin terra ipsórum.\n\nEt percussit víneas eórum, et\nficulneas eórum : * et contrívit\nlignum fínium eórum.\n\nDixit, et venit locusta, et\nbruchus, * cujus non erat numerus :\n\nEt comédit omne fcenum in\nterra eórum : * et comédit omnem fructum terrae eórum.\n\nEt percussit omne primogénitum in terra eórum : * primítias omnis labóris córum.\n\nEt eduxit eos cum argénto et\nauro :* et non erat in tríbubus\neórum infirmus.\n\nLætáta est /Egyptus in profectióne eórum : * quia incubuit timor eórum super eos.\n\nExpándit nubem in protectiónem eórum, * et ignem ut lucéret eis per noctem. '\n\nPetiérunt, et venit coturnix : *\net pane cæli saturávit Cos.\n\nDirupit petram, et fluxérunt\naquæ : * abiérunt in sicco flumina; ' j\n\nQuóniam memor fuit verbi\nsancti sui, * quod hábuit ad\n\nAbraham puerum suum.",
+ "chars": 2433,
+ "word_count": 453,
+ "mean_conf": 90.81,
+ "weak_pct": 4.64,
+ "weak_words": [
+  [
+   60.6,
+   "M"
+  ],
+  [
+   58.8,
+   "————"
+  ],
+  [
+   0.0,
+   "funiculum"
+  ],
+  [
+   18.2,
+   "paucissimi,"
+  ],
+  [
+   61.8,
+   "relíquit"
+  ],
+  [
+   49.0,
+   "€"
+  ],
+  [
+   25.4,
+   "ZEgy-"
+  ],
+  [
+   49.6,
+   "v€-"
+  ],
+  [
+   51.0,
+   "*"
+  ],
+  [
+   51.0,
+   "et"
+  ],
+  [
+   61.0,
+   "11g"
+  ],
+  [
+   63.5,
+   "aquas"
+  ],
+  [
+   37.1,
+   ":"
+  ],
+  [
+   37.1,
+   "*"
+  ],
+  [
+   49.2,
+   "fcenum"
+  ],
+  [
+   46.7,
+   "eórum"
+  ],
+  [
+   38.2,
+   ":*"
+  ],
+  [
+   61.7,
+   "infirmus."
+  ],
+  [
+   54.4,
+   "/Egyptus"
+  ],
+  [
+   32.2,
+   "'"
+  ],
+  [
+   33.5,
+   "'"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

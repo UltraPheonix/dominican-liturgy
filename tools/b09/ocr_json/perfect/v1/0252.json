@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 252,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "166 INFRA HEBDOA\n\nOratio Excita quasumus.,\nut in Laudibus. .\n\nAd Memoriam de B. Maria\nAua Regáli., V. Ora pro nobis.etOratio Prótege.,pag. 130.\n« Hujus diei Capitula, Hymni, VY. et ER. Horarum dicantur suis locis, quando agitur de Adventu usque ad Vigiliam | Nativitatis Domini\nexclusive.\n\nFERIA SECUNDA.\nAD MATUTINUM.\n\nInvitatorium. Regem venturum Dóminum * Venite adorémus.\n\n* Hoc Invitatorium dicatur\nquotidie per Adventum in profestis diebus, usque ad Vigiliam Nativitatis Domini exclusive, praeterquam | in jejuniis\nQuatuor Temporum.\n\nDe Isaía Prophéta,\n\nLectio j. Cap. 2.\nVaro. quod vidit Isaías,\n\nfilius Amos, super Juda\net Jerusalem. Et erit in novíssimis diébus præparátus mons\ndomus Dómini in vértice móntium, et elevábitur super colles, et fluent ad eum omnes\ngentes. Et ibunt pópuli multi,\net dicent : Veníte et ascendámus ad montem Dómini, et ad\ndomum Dei Jacob, et docébit\nnos vias suas, et ambulábim us\nin sémitis ejus : quia de Sion\nexibit lex, et verbum Dómini\nde Jerusalem. Hæc. dicit Dóminus Deus ; Convertímini ad\nme, et salvi éritis.\n\nE. Deo grátias,\n\nT Responsoria Historiæ Dominicalis dicantur etiam pro.\nfestis diebus per Adventum\nsecundum ordinem Nocturno. | .\n\n— M\n\nM. I. ADVENTUS.\n\n*\nrum, praeterquam in jejuniis\nQuatuor Temporum.\nLectio ij.\nE* judicábit gentes, et ár.\nguet pópulos multos : e\n.| conflábunt gládios suos in vómeres, et lánceas suas in fal.\n[ees : non levábit gens contra\ngentem gládium, nec exerce.\nbuntur ultra ad proelium. Do.\nmus Jacob venite, et ambulé.\nmus in lámine Dómini. Proje.\ncísti enim pópulum tuum, do.\nmum Jacob : quia repléti sunt\nut olim, et áugures habuérunt\nut Philísthiim, et pueris aliénis\nadhæsérunt. Hæc dicit ...\nLectio iij.\nRE est terra argénto\net auro : et non est finis\n, thesaurórum ejus : et repléta\nest terra ejus equis : et innumerábiles quadrígæ ejus. Et\nrepléta est terra ejus idólis :\nopus mánuum suárum adoravérunt, quod fecérunt digiti\neórum. Et incurvávit se homo,\net humiliátus est vir : ne ergo\ndimíttas eis. Hæc dicit ...\n\nIN LAUDIBUS.\n\nAd Benedictus Ara. Angelus\nDómini nuntiávit Maríæ, et\nconcépit de Spiritu sancto, alleluia,\n\n* Oratio Dominicæ dicatur\nad Laudes, Tertiam, Sextam,\nNonam et Vesperas, quando\nde Tempore agitur, vel ad\nMemoriam Feriæ in Laudibus\net Vesperis usque ad Vesperas\nSabbati exclusive. Idem fiat\nper totum Adventum, nisi aliter notatum fuerit.\n\nAD HORAS.\n\nAntiphonæ Feriales per Adventum dicendze positæ sunt\nsuis locis in Psalterio.\n\ne —",
+ "chars": 2447,
+ "word_count": 424,
+ "mean_conf": 89.26,
+ "weak_pct": 7.55,
+ "weak_words": [
+  [
+   43.4,
+   "Excita"
+  ],
+  [
+   63.3,
+   "quasumus.,"
+  ],
+  [
+   47.6,
+   "Aüa"
+  ],
+  [
+   43.8,
+   "VY."
+  ],
+  [
+   24.7,
+   "|"
+  ],
+  [
+   33.5,
+   "exclu-"
+  ],
+  [
+   66.2,
+   "praeterquam"
+  ],
+  [
+   59.4,
+   "Prophéta,"
+  ],
+  [
+   47.1,
+   "Varo."
+  ],
+  [
+   57.0,
+   "przeparátus"
+  ],
+  [
+   25.2,
+   ";"
+  ],
+  [
+   68.1,
+   "éritis."
+  ],
+  [
+   52.9,
+   "—"
+  ],
+  [
+   18.1,
+   "M"
+  ],
+  [
+   59.3,
+   "——"
+  ],
+  [
+   65.8,
+   "I."
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   16.6,
+   "praeterquam"
+  ],
+  [
+   26.0,
+   "jejuniis"
+  ],
+  [
+   61.9,
+   "|"
+  ],
+  [
+   0.0,
+   "[ees"
+  ],
+  [
+   61.8,
+   "Philísthiim,"
+  ],
+  [
+   0.0,
+   "RE"
+  ],
+  [
+   19.8,
+   "thesaurórum"
+  ],
+  [
+   51.2,
+   "innu-"
+  ],
+  [
+   47.9,
+   "digiti"
+  ],
+  [
+   65.6,
+   "Maríze,"
+  ],
+  [
+   43.2,
+   "Spiritu"
+  ],
+  [
+   41.5,
+   "lelüia,"
+  ],
+  [
+   34.7,
+   "positee"
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

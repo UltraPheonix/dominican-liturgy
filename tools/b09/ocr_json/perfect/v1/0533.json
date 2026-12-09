@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 533,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "M\nFERIA VI. IN\n\n— T mag: ES\n\nad Altare vultibus Fratres se\nsignaverint, Psalmus Crédidi.\netceteri cum suis Antiphonis\nut supra dicantur. Finita post\nMagnificat Ana Cenántibus.,\nabsque Dóminus vobíscum., et\nabsque Orémus. sequitur\n\nOratio.\n\nESPICE, quaesumus DómiRe, super hanc famíliam\ntuam; pro qua Dóminus noster\nesus Christus non dubitávit\nmánibus tradi nocéntium, et\ncrucis subíre torméntum.\n\nNon dicitur Qui tecum., neque Amen., neque Benedicámus., neque Fidélium., sed solum Pater noster.\n\nAD COMPLETORIUM.\nCompletorium voce mediocri\ndicatur, ita tamen quod sonus\npalmódiæ clare distincteque\nresonet (quod etiam abhinc\nomnibus Horis in psalmodia et\ncantu usque ad Vesperas Sabbati fiat, exceptis Matutinis,\nque solemnius sunt dicendae).\nNon dicitur Jube domne., nec\nBenedictio Noctem quiétam.\nneque Lectio Fratres sóbrii\n&te,, neque Confiteor., neQue Y. Convérte nos, neque\nY. Deus in adjutórium.; sed,\npremisso Pater noster., dicuntur 'salmi consueti, pag. 148.\nFinito Psalmo Ecce nunc.,\nftne sequitur Canticum\nNunc dimíttis,, deinde Ana.\n, Uhristus factus est pro nobis\n,Udiens usque ad mortem,\nRortem autem crucis.\n\nAbsque Dóminus vobiscum.\ntt absque Orémus. dicatur\n\nOratio.\n\nESPICE, quazesumus Dómi-\n\n! ne, super hanc famíliam\n[Vm pro qua Dóminus noster\n\nJesus Christus non dubitávit\nmánibus tradi nocéntium, et\ncrucis subíre torméntum.\n\nNon additur Qui tecum., neque Amen., neque Benedicámus., neque Fidélium., sed\nsolum Pater noster. et Credo.\nBenedictio non datur, omittitur Ana Salve Regína. nec\naspergitur Aqua benedicta.\n\nFERIA VI. IN PARASCEVE.\nAD MATUTINUM.\n\nFacto signo a Przelato, prosternant se Fratres; et dicto\nPater noster. et Credo in\nDeum., facto signo surgant;\net postquam versis vultibus ad\nAltare signaverint se, statim\nincipiatur\n\nIN I. NOCTURNO.\nPsalmus 2.\nQuare fremuérunt gentes, *\net pópuli meditáti sunt\ninania?\n\nAstitérunt reges terre, *$\net principes convenérunt in\nunum * advérsus Dóminum,\net advérsus Christum ejus.\nDirumpámus — víncula  eórum : * et projiciámus a nobis\njugum ipsórum.\n\nQui hábitat in cælis irridébit\neos * * et Dóminus subsannábit eos.\n\nTunc loquétur ad eos in ira\nsua, * et in furóre suo conturbábit eos. adi\n\nEgo autem constitutus sum\nrex ab eo super Sion montem\nsanctum ejus, * prveedicans\npraecéptum ejus. '\n\nDóminus dixit ad me : * Filius meus es tu, ego hódie génui t*",
+ "chars": 2332,
+ "word_count": 375,
+ "mean_conf": 89.16,
+ "weak_pct": 8.27,
+ "weak_words": [
+  [
+   35.8,
+   "M"
+  ],
+  [
+   52.7,
+   "—"
+  ],
+  [
+   54.0,
+   "T"
+  ],
+  [
+   0.0,
+   "mag:"
+  ],
+  [
+   34.5,
+   "ES"
+  ],
+  [
+   65.4,
+   "quaesumus"
+  ],
+  [
+   65.6,
+   "abhinc"
+  ],
+  [
+   57.8,
+   "dicendae)."
+  ],
+  [
+   53.6,
+   "&te,,"
+  ],
+  [
+   69.1,
+   "Que"
+  ],
+  [
+   51.0,
+   "'salmi"
+  ],
+  [
+   32.0,
+   "|"
+  ],
+  [
+   27.6,
+   "ftne"
+  ],
+  [
+   56.2,
+   "dimíttis,,"
+  ],
+  [
+   67.3,
+   "Uhristus"
+  ],
+  [
+   16.2,
+   ",Udiens"
+  ],
+  [
+   0.0,
+   "Rortem"
+  ],
+  [
+   5.5,
+   "vobiscum."
+  ],
+  [
+   16.2,
+   "quazesumus"
+  ],
+  [
+   14.4,
+   "!"
+  ],
+  [
+   44.7,
+   "[Vm"
+  ],
+  [
+   60.0,
+   "pro"
+  ],
+  [
+   62.7,
+   "inania?"
+  ],
+  [
+   50.3,
+   "€$"
+  ],
+  [
+   36.6,
+   "principes"
+  ],
+  [
+   54.7,
+   "adi"
+  ],
+  [
+   65.9,
+   "constitutus"
+  ],
+  [
+   24.2,
+   "prveedicans"
+  ],
+  [
+   49.5,
+   "praecéptum"
+  ],
+  [
+   31.0,
+   "'"
+  ],
+  [
+   30.0,
+   "Fi-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 649,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "—À\nDIE Ir. JULII. IN VISITATIK\n\n\"Benedictio. Sancta Dei Géniqrix sit. nobis auxiliátrix.\nR. Amen.\nLectio ij.\npjuRo vos fíliæ Terusalem\nper cápreas cervósque\ncampórum, ne suscitétis, neque evigiláre faciátis diléctam,\nguoadusque ipsa velit. Vox\ndilécti mei, ecce iste venit. sáliens in móntibus, transíliens\ncolles : similis est diléctus meus\ncápreæ, hinnulóque cervórum.\nEn ipse stat post paríetem nostrum respiciens per fenéstras,\nprospiciens per cancéllos.\nR.ij Gloriósæ Virginis María Visitatiónem dignissimam\nrecolámus : * Cujus Dóminus.\nhumilitàitem respéxit : quæ\nAngelo nuntiánte — concépit\nRedemptórem mundi. Y. Hódie vistávit Elisabeth beata\nVirgo María ex progenie David. — Cujus Dóminus.\nBenedictio. Nos cum  Prole\npia benedícat Virgo María.\nKR. Amen.\nLectio iij.\nN diléctus meus lóquitur\nmihi : Surge, própera\namica mea, columba mea, formósa mea, et veni. Jam enim\nhiems tránsiit, imber ábiit, et\nrecéssit, Flores apparuérunt in\nterra nostra, tempus putatiónis\nadvénit : vox turturis audita\nest in terra nostra : ficus prótulit grossos suos : vineae floréntes dedérunt odórem suum.\nSurge, amica mea, speciósa\nmea, et veni : columba mea in\nforaminibus petrae, in cavérna\nmacériæ, osténde mihi fáciem\ntuam, sonet vox tua in áuribus\nThis : vox enim tua dulcis, et\nfácies tua decóra.\n\nRR\n\nHR. iij Stirps Jesse virgam\nproduxit, virgaque florem :\nEt super hunc florem Requiéscit Spíritus almus. X. Virgo Dei Génitrix virga est : flos\nFilius ejus. — Et super hunc\nflorem. Glória. Requiéscit Spíritus almus.\n\nIN II. NOCTURNO.\nBenedictio. Ab hoste maligno\nerípiat nos Dei Génitrix Virgo. H. Amen.\n\nSermo sancti Joánnis\nChrysóstomi.\n(Apud Metaphr. mense Julio.)\nLectio iv.\nUM ad nos advenisset\nRedémptor nostri géneris,\nvenit prótinus ad suum amicum joánnem, dum adhuc\nesset in ventre matris. Quem\ncum ex utero in utero aspexiísset Joánnes, términos naturæ\nconcutiens, exclámat : Video\nDóminum, qui naturæ impósuit términos, et non exspécto\ntempus nascéndi : novem ménsium tempus mihi non est hic\nnecessárium : in me est enim,\nqui est ætérnus :; egrédiar ex\nhoc tenebróso tabernáculo, rerum  admirabilium compendiósam pradicábo cognitiónem.\nR. iv. Visitátio gloriósæ Virginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara\nex stirpe David : * Cujus vita\ninclyta cunctas illástrat Ecclésias. X. Regáli ex progénie\nMaría exórta refulget. — Cujus vita ínclyta.\nBenedictio. Jesus Mariæ Filius sit nobis clemens et propitius, NH. Amen.",
+ "chars": 2435,
+ "word_count": 409,
+ "mean_conf": 87.41,
+ "weak_pct": 10.76,
+ "weak_words": [
+  [
+   0.0,
+   "—À"
+  ],
+  [
+   65.2,
+   "JULII."
+  ],
+  [
+   0.0,
+   "VISITATIK"
+  ],
+  [
+   0.0,
+   "qrix"
+  ],
+  [
+   69.7,
+   "R."
+  ],
+  [
+   23.0,
+   "Terüsalem"
+  ],
+  [
+   69.2,
+   "cápreas"
+  ],
+  [
+   66.7,
+   "que"
+  ],
+  [
+   27.4,
+   "guoadüsque"
+  ],
+  [
+   31.6,
+   "ipsa"
+  ],
+  [
+   18.2,
+   "similis"
+  ],
+  [
+   42.1,
+   "paríetem"
+  ],
+  [
+   7.3,
+   "respiciens"
+  ],
+  [
+   43.7,
+   "Gloriósze"
+  ],
+  [
+   38.2,
+   "ría"
+  ],
+  [
+   68.9,
+   "humilitàitem"
+  ],
+  [
+   50.5,
+   "Y."
+  ],
+  [
+   40.8,
+   "vistávit"
+  ],
+  [
+   51.3,
+   "beata"
+  ],
+  [
+   5.5,
+   "progenie"
+  ],
+  [
+   25.0,
+   "KR."
+  ],
+  [
+   68.8,
+   "ábiit,"
+  ],
+  [
+   32.1,
+   "tempus"
+  ],
+  [
+   40.5,
+   "colümba"
+  ],
+  [
+   51.2,
+   "petrae,"
+  ],
+  [
+   63.3,
+   "macériz,"
+  ],
+  [
+   63.9,
+   "This"
+  ],
+  [
+   65.6,
+   "decóra."
+  ],
+  [
+   0.0,
+   "RR"
+  ],
+  [
+   31.8,
+   "HR."
+  ],
+  [
+   62.9,
+   "X."
+  ],
+  [
+   62.7,
+   "erípiat"
+  ],
+  [
+   53.5,
+   "H."
+  ],
+  [
+   69.2,
+   "ad"
+  ],
+  [
+   69.1,
+   "joánnem,"
+  ],
+  [
+   56.4,
+   "aspexiís-"
+  ],
+  [
+   62.6,
+   "natürze"
+  ],
+  [
+   47.9,
+   ":;"
+  ],
+  [
+   55.9,
+   " admirabilium"
+  ],
+  [
+   65.0,
+   "pradicábo"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

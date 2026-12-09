@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 728,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "\nDIE IV. .\nS. DOMINICI\n\nPATRIS\n\nTOTUM\n\nAD I. VESPERAS.\n. Super Psalmos Ana. Gaude\nfelix parens Hispánia, novae\nprolis dans mundo gáudia :\nsed tu magis plaude Bonónia,\ntanti Patris dotáta vlória :\nlauda Lota mater Ecclésia, novæ laudis agens solémnia.\nPsalmus Laudáte pueri. cum\nceteris, pag. 145.\nCapitulum. Eccli. 5o.\nUaASI stella matutína in médio nébulæ, et quasi luna\nplena in diébus suis, et quasi\nsol refulgens, sic iste effulsit in\ntemplo Dei.\nly. O spem miram, quam dedísti mortis hora te fléntibus,\ndum post mortem promisisti\nte profuturum frátribus! * Imple Pater quod dixisti, nos tuis\njuvans précibus. X. Qui tot signis claruísti in aegrórum corpóribus, nobis opem ferens\nChristi, aegris medére móribus.\n— Imple Pater quod dixisti.\nGlória. Imple Pater quod dixísti.\nHymnus,\nAUDE mater Ecclésia,\nLaetam agens memóriam,\nQuæ novæ prolis gáudia\nMittis ad cæli criam.\nPRAEDICATORUM Ordinis\nDux et Pater Domínicus\nMundi jam fulget términis,\nCivis efféctus cælicus.\nAUGUSTI.\nCONFESSORIS\nNOSTRI.\n\nDUPLEX.\n\nCARNIS liber ergástulo,\nCaeli potitur glória :\nPro paupertátis cíngulo\nStola dotátur régia,\n, FRAGRANS odor de tumulo,\nCum virtutum frequéntia,\nClamat pro Christi fámulo\nSummi Regis magnália.\nTRINO Deo et simplici\nLaus, honor, virtus, glória,\nQui nos prece Dominici\nDucat ad cæli gáudia. Amen,\nX.Ora pro nobis beáte Pater\nDominice. Er.Ut digni efficiá-\nmur promissiónibus Christi.\nAd Magnificat Ana, Transit\npauper ad regni sólium, dux\nad sceptrum, victor ad pramium, mors in vitam, labor in\nótium : praesens cedit luctus\nin gáudium. Oratio.\n/ zUS, qui Ecclésiam tuam\nbeáti Domínici Confessó-\nris tui, Patris nostri, illumináre\ndignátus es méritis et doctrinis: concéde ut ejus intercessióne temporálibus non dest-\ntuátur auxíliis, et spiritualibus\nsemper proficiat increments.\n\ner.\nDeinde fiat Memoria S, Stephani Protomartyris :\nAna. Hódie Joánnes Pónti\nfex, cum máximo cleri plebisque tripudio, pretiósas Proto\nmártyris Stéphani Reliquias In\nsanctum tránstulit ecclesram\nSion, ubi quondam Archidià\n— Á— uar Á",
+ "chars": 2021,
+ "word_count": 329,
+ "mean_conf": 85.75,
+ "weak_pct": 12.16,
+ "weak_words": [
+  [
+   9.5,
+   "novae"
+  ],
+  [
+   34.9,
+   "vlória"
+  ],
+  [
+   64.3,
+   "vze"
+  ],
+  [
+   44.5,
+   "UaASI"
+  ],
+  [
+   38.7,
+   "ly."
+  ],
+  [
+   65.2,
+   "promisisti"
+  ],
+  [
+   20.1,
+   "dixisti,"
+  ],
+  [
+   68.5,
+   "aegris"
+  ],
+  [
+   32.8,
+   "dixisti."
+  ],
+  [
+   69.3,
+   "Quze"
+  ],
+  [
+   20.9,
+   "ceeli"
+  ],
+  [
+   0.0,
+   "criam."
+  ],
+  [
+   32.4,
+   "PRAEDICATORUM"
+  ],
+  [
+   37.4,
+   "Caeli"
+  ],
+  [
+   22.3,
+   "potitur"
+  ],
+  [
+   4.5,
+   "|,"
+  ],
+  [
+   62.7,
+   "tümulo,"
+  ],
+  [
+   66.8,
+   "|"
+  ],
+  [
+   66.8,
+   "Clamat"
+  ],
+  [
+   2.3,
+   "|"
+  ],
+  [
+   2.3,
+   "Summi"
+  ],
+  [
+   64.8,
+   " TRINO"
+  ],
+  [
+   38.9,
+   "czeli"
+  ],
+  [
+   53.4,
+   "|"
+  ],
+  [
+   35.7,
+   "X.Ora"
+  ],
+  [
+   2.1,
+   "Er.Ut"
+  ],
+  [
+   61.1,
+   "pra-"
+  ],
+  [
+   60.8,
+   "praesens"
+  ],
+  [
+   18.2,
+   "/"
+  ],
+  [
+   0.0,
+   "proficiat"
+  ],
+  [
+   66.0,
+   "increments."
+  ],
+  [
+   64.0,
+   "Pónti"
+  ],
+  [
+   21.3,
+   "plebis-"
+  ],
+  [
+   51.6,
+   "tripudio,"
+  ],
+  [
+   20.1,
+   "Proto"
+  ],
+  [
+   13.7,
+   "ecclesram"
+  ],
+  [
+   35.3,
+   "Archidià"
+  ],
+  [
+   22.2,
+   "Á—"
+  ],
+  [
+   24.5,
+   "uar"
+  ],
+  [
+   58.5,
+   "Á"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.96
+}

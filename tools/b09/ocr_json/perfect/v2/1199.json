@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 1199,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "COMMUNE Uh\n\nmittit : quia duo sunt praecépta caritátis, Dei vidélicet\namor, et próximi ; et minus\nquam inter duos cáritas habéri\nnon potest. Ecce enim binos\nad pradicándum discipulos\nDóminus mittit : quátenus hoc\nnobis tácitus ínnuat, quia\nqui caritàtem erga álterum\nnon habet, prædicatiónis officium suscípere nullátenus debet.\nLectio viij.\n\nENE autem dicitur quia\nb misit eos anie fáciem\nsuam in omnem civitátem, et\nlocum quo erat ipse venturus,\nPrædicatóres enim suos Dóminus séquitur : quia prædicátio prevenit, et tunc ad\nmentis nostre  habitáculum\nDóminus venit, quando verba\nexhortatiónis præcurrunt, atque per hæc véritas in mente\nsuscipitur. Hinc namque eísdem  prædicatóribus — Isaías\ndicit : Paráte viam Dómini :\nrectas fácite sémitas Dei nostri.\n\nLectio ix.\n\nNC illis Psalmísta ait : Iter\n\nfácite ei, qui ascéndit\nsuper occásum. Super occásum namque Dóminus ascéndit : quia unde in passióne ocCubuit, inde majórem suam\nglóriam resurgéndo manifestávit. Super occásum vidélicet ascéndit : quia mortem,\nquam pértulit, resurgéndo calcávit. Ei ergo, qui ascéndit\nsuper occásum, iter fácimus,\ncum nos ejus glóriam vestris\nméntibus praedicámus : ut\neas et ipse post véniens per\namóris sui præséntiam illustret.\nVIUS. ABBATIS, 85*\n\nCOMMUNE\n\nUNIUS ABBATIS.\n\nOmnia fiant ut in Communi\nunius Confessoris Pontificis,\npag. 67*. et sequentibus, praeter hic posita. Oratio.\n\nNTERCESSIO nós, quæsumus\n\n. Dómine, beáti N. Abbátis\ncomméndet : ut quod nostris\nméritis non valémus ejus patrocinio assequámur. Per,\n\nIN I. NOCTURNO.\nLectiones de. Scriptura currente 'vel in Dominica de Apostolo), nisi aliter notetur.\n* Si autem Feria currens\nLectiones de Scriptura non\nhabuerit, ut contingit quando\nLectiones Feriæ sunt de Homilia, lezantur tres Lectiones\nde Communi unius Confessoris non Pontificis, scilicet Beátus vir, qui invéntus est sine\nmácula., pag. 81*.\n\nIN H. NOCTURNO.\nLectiones quie notatae fuerint in Proprio Sanctorum.\n\nIN III. NOCTURNO.\nLéctio sancti Evangélii\nsecándum Matthæum.\nLectio vij. Cap. t9.\nYN illo témpore : Dixit Petrus\nad Jesum : Ecce nos reliquimus ómnia, et secuti sumus\nte : quid ergo erit nobis? Et\nréliqua.\nHomilía sancti Hierónymi\nPresbyteri.\n(Lib. 5. in Matth. cap. t9.)\nRANDIS fiducia! Petrus piG scátor erat, dives non fuerat, cibos manu et arte quaerébat : et tamen lóquitur confidénter : Relíquimus ómnia.",
+ "chars": 2335,
+ "word_count": 386,
+ "mean_conf": 88.89,
+ "weak_pct": 9.59,
+ "weak_words": [
+  [
+   22.3,
+   "pradicándum"
+  ],
+  [
+   0.0,
+   "discipulos"
+  ],
+  [
+   50.5,
+   "caritàtem"
+  ],
+  [
+   69.0,
+   "offi-"
+  ],
+  [
+   58.9,
+   "dicitur"
+  ],
+  [
+   66.6,
+   "fáciem"
+  ],
+  [
+   46.9,
+   "Preedicatóres"
+  ],
+  [
+   52.5,
+   "enim"
+  ],
+  [
+   63.1,
+   "przedi-"
+  ],
+  [
+   63.2,
+   "suscipitur."
+  ],
+  [
+   59.9,
+   "namque"
+  ],
+  [
+   57.2,
+   "eís-"
+  ],
+  [
+   45.3,
+   " preedicatóribus"
+  ],
+  [
+   53.4,
+   "Isaías"
+  ],
+  [
+   41.2,
+   "qui"
+  ],
+  [
+   49.6,
+   "Dóminus"
+  ],
+  [
+   35.8,
+   "stávit."
+  ],
+  [
+   52.5,
+   "praedicámus"
+  ],
+  [
+   66.4,
+   "stret."
+  ],
+  [
+   27.1,
+   "VIUS."
+  ],
+  [
+   63.0,
+   "prae-"
+  ],
+  [
+   52.9,
+   "quzesumus"
+  ],
+  [
+   60.9,
+   "de."
+  ],
+  [
+   64.0,
+   "*"
+  ],
+  [
+   68.6,
+   "Si"
+  ],
+  [
+   62.6,
+   "Feria"
+  ],
+  [
+   57.1,
+   "Ferize"
+  ],
+  [
+   60.0,
+   "mácula.,"
+  ],
+  [
+   63.2,
+   "pag."
+  ],
+  [
+   62.3,
+   "81*."
+  ],
+  [
+   49.7,
+   "notatae"
+  ],
+  [
+   49.7,
+   "fue-"
+  ],
+  [
+   55.1,
+   "III."
+  ],
+  [
+   67.9,
+   "Evangélii"
+  ],
+  [
+   59.2,
+   "secándum"
+  ],
+  [
+   62.0,
+   "YN"
+  ],
+  [
+   61.9,
+   "quaeré-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.43
+}

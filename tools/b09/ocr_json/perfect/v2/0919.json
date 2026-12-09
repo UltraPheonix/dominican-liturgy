@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 919,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "PER OCTAVAM\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. Lætáre\nvirgo Mater, alleluia : surréxit\nChristus de sepulcro, alleluia.\nPsalmus Dixit Dóminus, cum,\nceteris, ut in. Communi unius\nVirginis, pag. g6*.\n\nCapitulum. Eccli. 39.\n\nBAUDITE me divíni fructus,\n\net quasi rosa plantáta super rivos aquárum fructificáte,\n\nuasi Líibanus odórem suavitátis habéte.\nHymnus.\ngestiéntem gáudiis,\n\nTe sáuciam dolóribus,\nTe jugi amictam glória,\nO Virgo Mater pángimus,\n\nAvg redundans gáudio,\nDum cóncipis, dum vísitas,\n\nEt edis, offers, invenis\nMater beáta Fílium.\n\nAvE dolens, et intimo\nIn corde agónem, vérbera\nSpinas crucemque Filii\nPerpéssa, Princeps mártyrum.\n\nAvE in triumphis Filii,\n\nIn ignibus Parácliti,\nIn regni honóre et lumine,\nRegína fulgens glória.\n\nVENITE gentes, cárpite\nEx his rosas M ystériis,\n\nEt pulchri amóris inclytae\nMatri corónas néctite.\n\nSir Trinitáti glória,\n\nQuie sacra per Mystéria\n\nOrantibus det grátiam,\n\nQua consequántur glóriam.\nAmen.\n\nF. Regina sacratissimi Rosári ora pro nobis, E. Ut digni efficiámur promissiónibus\nChristi,\n\nAd Magnificat Ana. Beáta\nMater et intácta Virgo, gloriósa Regina mundi, séntiant\nomnes tuum juvámen, qui88. ROSARIT, 837\n\ncumque célebrant tuam sacratissimi Rosárii sotemnitátem.\nOratio.\nDs cujus Unigénitus per\nvitam, mortem, et resurrectiónem suam nobis salutis\nætérna præmia comparávit :\nconcéde quaesumus, ut hrec\nMystéría sanctíssimo Rosário\nbeáte Marie Virginis recoléntes et imitémur quod cóntinent, et quod promittunt assequámur. Per eámdem.\n\nPER OCTAVAM SS. ROSARII,\n\nAd Memoriam in Laudibus\nAna.Speciósa facta est et suávis in deliciis virginitátis san-\n\ncta Dei Génitrix : quam vidéntes filia Sion vernántem in\nflóribus rosárum et liliis convállium beatissimam prædicavérunt, et reginae laudavérunt\neam.\n\ny.Elégit eam Deus, et praelégit eam. Kr. Et habitáre eam\nfacit in tabernáculo suo.\n\nOratio Deus cujus Unigénitus, ut supra in ij Vesperis\nFesti.\n\nAd Memoriam in Vesperis\nAna. Sancta María, virginum\npiissima, suscipe vota servulórum assidua : lapsos érige, errántes córrige, treméntes corróbora, pusillánimes confórta :\nut tibi semper referámus laudes, quam Dei summi cólimus\nGenitricem. ts\n\nV. Regina sacratíssimi Rosárii ora pro nobis, k. Ut dieni efficiámur promissiónibus\nChristi. a AsS\n\nOratio Deus, cujus Unigénitus, ut supra in ij. Vesperis\nFesti.",
+ "chars": 2310,
+ "word_count": 358,
+ "mean_conf": 87.62,
+ "weak_pct": 7.82,
+ "weak_words": [
+  [
+   63.4,
+   "Lzetáre"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   6.5,
+   "Psalmus"
+  ],
+  [
+   66.5,
+   "cum,"
+  ],
+  [
+   36.9,
+   "g6*."
+  ],
+  [
+   58.7,
+   "Líibanus"
+  ],
+  [
+   54.1,
+   "gáudiis,"
+  ],
+  [
+   47.2,
+   "pángimus,"
+  ],
+  [
+   62.8,
+   "crucemque"
+  ],
+  [
+   41.6,
+   "Regina"
+  ],
+  [
+   13.6,
+   "eetérna"
+  ],
+  [
+   39.2,
+   "preemia"
+  ],
+  [
+   57.7,
+   "hrec"
+  ],
+  [
+   64.2,
+   "Rosário"
+  ],
+  [
+   59.7,
+   "Marie"
+  ],
+  [
+   51.6,
+   "asse-"
+  ],
+  [
+   50.2,
+   "eámdem."
+  ],
+  [
+   69.0,
+   "in"
+  ],
+  [
+   69.0,
+   "Laudibus"
+  ],
+  [
+   42.5,
+   "przedica-"
+  ],
+  [
+   0.0,
+   "Kr."
+  ],
+  [
+   28.7,
+   "tus,"
+  ],
+  [
+   56.4,
+   "virginum"
+  ],
+  [
+   61.0,
+   "ts"
+  ],
+  [
+   0.0,
+   "k."
+  ],
+  [
+   23.9,
+   "a"
+  ],
+  [
+   12.7,
+   "AsS"
+  ],
+  [
+   54.2,
+   "Festi."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

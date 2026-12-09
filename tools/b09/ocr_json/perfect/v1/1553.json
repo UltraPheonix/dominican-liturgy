@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1553,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "DE DELATIONE CORP!\n\nOrémus. Oratio.\nARTEM beátae resurrectiónis obtineat, vitámque\n\ngtérnam habére mereátur in\ncelis per te Jesu Christe Salvátor mundi : Qui cum Patre\net Spíritu sancto vivis et regnas Deus per ómnia sæcula\nseculórum. R.. Amen.\n\nOrémus. Oratio.\nDeus, Cui soli cómpetit mcedicínam  prasstáre post\n\nmortem, praesta, quaesumus,\n\nut ánima fámuli tui terrénis\nexuta contágiis in tuæ redemptiónis parte numerétur. Per\n\nChristum Dóminum nostrum.\n\nR. Amen.\n\nOrémus. Oratio.\nIDELIUM Deus ómnium cónditor et redémptor, animá-\n\nbus famulórum famularumque\n\ntuárum remissiónem cunctó-\nrum tríbue peccatórum : ut indulgéntiam, quam semper\noptavérunt, piis supplicatióni-\nbus consequantur. Qui vivis et\nregnas cum Deo Patre in unitáte Spiritus sancti Deus per\nómnia saecula saeculórum.\n\nHN. Amen.\n\nTunc dicant Horas suas qui\n\neas dicere habuerint. Quibus\ndictis, vel si eas dicere non\nhabuerint, statim incipiatur\n\nPsalterium.\n\nDE DELATIONE CORPORIS\nFRATRIS DEFUNCTI\nVEL SORORIS DEFUNCT/E\nAD ECCLESIAM.\n\nInvoluto Corpore et in feretro collocato,congregatis circa\nIpsum Fratribus, dimittatur |:\nPsalmodia, finito tamen Psal-\nmo incepto per Y. Réquiem\ngtérnam.\n\n—— m\nORIS AD ECCLESIAM. 247*\n\nTunc Sacerdos resumat Stolam, si eam deposuit, et aspergens Corpus Aqua benedicta\net thurificans, legendo dicat :\n\nDóminus vobiscum. B. Et cum\nSpiritu tuo.\n\nOrémus. Oratio.\nUsciPE Dómine ánimam\nservi tui, quam de ergástulo\n\nhujus sæculi vocáre dignátus\nes, et libera eam de principibus tenebrárum et de locis\npoenárum : ut absoluta ómnium vínculo  peccatórum,\nquiétis ætérnae beatitudine\nperfruátur, et inter Sanctos et\neléctos tuos in resurrectiónis\nglória resuscitári mereátur.\nPer Christum Dóminum nostrum. RH. Amen.\n\nHac Oratione dicta, Cantor\nincipiat E. Líbera me. cum\ncantu, et Conventus prosequatur cum Versibus et Resumptionibus a Cantore incipiendis. Et tunc campana pulsetur.\nEt sic deferatur Corpus in Ecclesiam tali ordine, ut Aqua\nbenedicta praecedat, postea\nThuriferarius, deinde Ceroferarii, postea Crux sequatur in\nmedio; post Crucem incedant\nFratres eo ordine quo stant in\nChoro, praecedentibus junioribus, post omnes Sacerdos cum\nStola, ultimo Defunctus a\nquatuor Fratribus,quibus Cantor innuerit deferatur, quos et\nConversi sequentes poterunt\nadjuvare.\n\nER. Líbera me Dómine de\nmorte ætérna, in die illa treménda, * Quando cali movéndi sunt et terra : Dum véneris judicáre sæculum per\nignem. Y.Dies illa dies iræ,\ncalamitátis et miséric, dies\nmagna et amára valde. —",
+ "chars": 2478,
+ "word_count": 389,
+ "mean_conf": 90.2,
+ "weak_pct": 7.46,
+ "weak_words": [
+  [
+   49.0,
+   "beátae"
+  ],
+  [
+   55.3,
+   "obtineat,"
+  ],
+  [
+   63.0,
+   "gtérnam"
+  ],
+  [
+   56.9,
+   "celis"
+  ],
+  [
+   21.7,
+   "szecula"
+  ],
+  [
+   63.1,
+   "seculórum."
+  ],
+  [
+   61.0,
+   "R.."
+  ],
+  [
+   46.8,
+   "mce-"
+  ],
+  [
+   33.8,
+   " prasstáre"
+  ],
+  [
+   48.1,
+   "praesta,"
+  ],
+  [
+   67.2,
+   "tuze"
+  ],
+  [
+   59.5,
+   "R."
+  ],
+  [
+   48.4,
+   "consequantur."
+  ],
+  [
+   69.4,
+   "saeculórum."
+  ],
+  [
+   42.9,
+   "HN."
+  ],
+  [
+   54.5,
+   "DEFUNCT/E"
+  ],
+  [
+   63.3,
+   "gtérnam."
+  ],
+  [
+   43.2,
+   "m"
+  ],
+  [
+   29.1,
+   "B."
+  ],
+  [
+   3.7,
+   "UsciPE"
+  ],
+  [
+   8.1,
+   "szeculi"
+  ],
+  [
+   54.7,
+   "libera"
+  ],
+  [
+   47.0,
+   " peccatórum,"
+  ],
+  [
+   38.9,
+   "zetérnae"
+  ],
+  [
+   46.0,
+   "RH."
+  ],
+  [
+   8.5,
+   "praecedentibus"
+  ],
+  [
+   56.1,
+   "szeculum"
+  ],
+  [
+   58.3,
+   "Y.Dies"
+  ],
+  [
+   29.6,
+   "miséric,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

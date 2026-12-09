@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 328,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "246 INFRA HEBD. DOM. VIH. I\n\nFERIA SEXTA,\nDe libro quarto Regum.\nLectio j. Cap. 6.\nONSURGENS autem diluculo\nminíster viri Dei, egréssus,\nvidit exércitum in circuitu civitátis, et equos et currus:\nnuntiavitque ei, dicens : Heu\nheu heu dómine mi, quid faciémus? At ille respóndit :\nNoli timére : plures enim nobíscum sunt, quam cum illis.\nCumque orásset Eliséus, ait :\nDómine, áperi óculos hujus,\nut vídeat.\nLectio ij.\nE* apéruit Dóminus óculos\npueri, et vidit : et ecce\nmons plenus equórum, et curruum igneórum, in circuitu\nEliséi. Hostes vero descendérunt ad cum. Porro Eliséus\norávit ad Dóminum, dicens :\nPércute, óbsecro, gentem hanc\ncæcitáte. Percussitque eos Dó-\nminus, ne vidérent, juxta verbum Eliséi. Dixit autem ad\neos Eliséus : Non est hæc via,\nneque ista est civitas: sequimini me, et osténdam vobis\nvirum, quem quaeritis,\nLectio iij.\na s ergo eos in Samáriam.Cumqueingréssi fuíssent inSamáriam,dixit Eliséus:\nDómine áperi óculos istórum,\nut vídeant. Aperuitque Dóminus óculos tórum, et vidérunt\nsé esse in médio Samárix.\nDixitque rex Israel ad Eliséum,\ncum vidisset eos : Numquid\npercutiam eos, pater mi? At\nille ait : Non percuties : neque\nenim cepísti cos gládio, et\narcu tuo, i\nEE iL n\nPOST OCTAVAM TRIN ITATIS,\n\nREEL ILLA o NR\nSABBATO.\nDe libro quarto Regum,\nLectio j. Cap. 8\n! LISEUS autem locutus es\nad mulíerem, Cujus vívere\nfécerat filium, dicens : Surge,\nvade tu et domus tua, et peregrináre ubicumque repéreris :\nvocávit enim Dóminus famem,\net véniet super terram Septem\nannis. Quse surréxit, et fecit\njuxta verbum hóminis Dei : et\nvadens cum domo sua, peregrináta est in terra Philisthim\ndiébus multis.\nLectio ij.\nUMQUE finiti essent anni\nseptem, revérsa est mulier\nde terra Philísthiim : et egréssa est ut interpelláret regem\npro domo sua, et pro agris\nsuis. Rex autem loquebátur\ncum Gíezi pucro viri Dei, dicens: Narra mihi ómnia magnália quæ fecit Eliséus, Cumque ille narráret regi quo modo mórtuum suscitásset, appáruit mulier, cujus vivificáverat\nfilium, clamans ad regem pro\ndomo sua, et pro agris suis.\nLectio iij.\nIXITQUE Gfíezi : Dómine\nmi rex, hzc est mulier,\net hic est fílius ejus, quem\nsuscitávit Eliséus. Et interrogávit rex mulierem : quæ narrávit ei. Dedítque ci rex eunt\nchum unum, dicens : Restítue\nci ómnia quæ sua sunt, et univérsos réditus agrórum a die,\nqua reliquit terram usque ad\npræsens,\nAD VESPERAS.\nAd Magnificat Ana., Montes\nGélboe, nec ros, nec pluvia vé-",
+ "chars": 2408,
+ "word_count": 425,
+ "mean_conf": 88.82,
+ "weak_pct": 7.76,
+ "weak_words": [
+  [
+   59.9,
+   "vídeat."
+  ],
+  [
+   67.8,
+   "pueri,"
+  ],
+  [
+   65.2,
+   "vero"
+  ],
+  [
+   60.1,
+   "descendé-"
+  ],
+  [
+   40.8,
+   "ceecitáte."
+  ],
+  [
+   60.6,
+   "Dó-"
+  ],
+  [
+   60.6,
+   "|"
+  ],
+  [
+   57.5,
+   "ista"
+  ],
+  [
+   40.4,
+   "quaeritis,"
+  ],
+  [
+   41.8,
+   "a"
+  ],
+  [
+   48.1,
+   "s"
+  ],
+  [
+   45.4,
+   "fuís-"
+  ],
+  [
+   53.8,
+   "Aperuitque"
+  ],
+  [
+   58.0,
+   "Dómi-"
+  ],
+  [
+   19.6,
+   "tórum,"
+  ],
+  [
+   5.7,
+   "vidisset"
+  ],
+  [
+   67.5,
+   "i"
+  ],
+  [
+   38.8,
+   "EE"
+  ],
+  [
+   59.9,
+   "iL"
+  ],
+  [
+   6.8,
+   "n"
+  ],
+  [
+   25.5,
+   "REEL"
+  ],
+  [
+   15.0,
+   "ILLA"
+  ],
+  [
+   26.3,
+   "o"
+  ],
+  [
+   25.1,
+   "NR"
+  ],
+  [
+   66.0,
+   "8"
+  ],
+  [
+   55.4,
+   "|"
+  ],
+  [
+   45.6,
+   "ubicümque"
+  ],
+  [
+   50.6,
+   "Quse"
+  ],
+  [
+   0.0,
+   "Philisthim"
+  ],
+  [
+   59.7,
+   "pücro"
+  ],
+  [
+   62.0,
+   "Gfíezi"
+  ],
+  [
+   0.0,
+   "eunt"
+  ],
+  [
+   13.5,
+   "——"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1189,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "DIE XXIV. APRILIS. SS. CC\n\nTL mee\nOmnis rex a milítibus appellátur : oportébat et Jesum a\nmilitibus ty pice coronart : sicut\nideo Scriptura in Cánticis dicit : Exíte et vidéte filiae Sion\nregem Salomónem in coróna,\nua coronávit ipsum mater\nejus. Mystérium erat Coróna :\nsolutio enim erat peccatórum,\ndissolutio autem | maledictiónis. Accépit senténtiam Adam :\nMaledícta terra in opéribus\ntuis : spinas et tríbulos áfferet\ntibi Proptérea Jesus accépit\nspinas, ut solvat hanc maledictiónem.\n\nM. ijj Corónat Regem ómnium Judæa Serto spineo : stat\ninter spinas lílium  vernans\ncruóre róseo, * Spinárum culpe néscium, spinae punctum\nacileo, alleluia. Y. Sub decóre\nfulget purpureo corpus nitens\ncandóre niveo, — Spinárum\nculpzie néscium.\n\nSermo sancti Athanásii\nEpiscopi.\n(In Evang. De Passione\net Cruce Domini.)\nLectio iij.\n\nLIA quoque ratióne spiX neam Corónam gestáre\nvidéri potest : nimírum ut sollicitádines nostrae vitæ exstirPáret. Injécit enim sceléstus\nllle, quamquam nolens, sollicitudines nostras super Dóminum, non animadvértens futurum esse ut eárum gestatióne\nDóminus omues in securitátem asséreret, quo et seméntem verbi a spinis depurgátam\nbabérent, et in précibus mentem inconvulsam possidérent.\nPse enim in dolóribus et curis\ntrat, ut nos dolóribus careréJRON/E SPINEJ£ DOMINI. 1103\n\nB. iij. Felix Spina, cujus aculei guttis rubent roris sanguínei, * Vires frangunt regis\ntartárei, seras pandunt regni\nsidérci, Alleluia. Y. O Spinárum iniménsa glória, quæ tot\nnobis præstant remédia. —\nVires frangunt. Glória. Alleluia.\n\nAnte Laudes Y. Plecténtes\nCorónam de spinis, alleluia.\nE. Posuérunt super caput Dómini, alleluia.\nAD LAUDES\nET PER HORAS ANTIPHON &.\n\n1. Adest dies lætitiæ, quo\nDiadéma spíneum commendátur memóriæ, Christi cruóre\nróseum, alleluia, alleluia. Psalmus Dóminus regnávit. cum\nceteris, pag. 17.\n\n2. Summum Regem glóriæ\nspinis coronátum ridet plebs\nperfídiæ morti condemnátum,\nalleluia.\n\nO quam felix punctio,\nquam beáta Spina, de qua fluit\nunctio, mundi medicína ! Alleluia.\n\n4. Pungens spina vulnerat\nChristum patiéntem,et a morte\nliberat pópulum credéntem,\nalleluia.\n\n5. Spine rubent sánguine,\nChristum cruentántes : mundum lavant crímine, caelum\nreserántes, alleluia.\n\nCapitulum. Cant. 5.\n\nGREDININI et vidéte filiæ\n\nE Sion regem Salomónem 1n\ndiadémate, quo coronavit illum mater sua.\n\nymnus.\nAUDA fidélis cóncio\n\nL Spinæ trophæum ínclytum,\nPer quam perit perditio,\nVitæque datur méritum.",
+ "chars": 2419,
+ "word_count": 384,
+ "mean_conf": 89.2,
+ "weak_pct": 7.03,
+ "weak_words": [
+  [
+   29.1,
+   "TL"
+  ],
+  [
+   31.1,
+   "coronart"
+  ],
+  [
+   68.8,
+   "ideo"
+  ],
+  [
+   40.4,
+   "|"
+  ],
+  [
+   38.8,
+   "M."
+  ],
+  [
+   25.1,
+   "acileo,"
+  ],
+  [
+   35.0,
+   "culpzie"
+  ],
+  [
+   39.2,
+   "Episcopi."
+  ],
+  [
+   40.1,
+   "gestáre"
+  ],
+  [
+   63.0,
+   "trat,"
+  ],
+  [
+   35.1,
+   "JRON/E"
+  ],
+  [
+   60.0,
+   "SPINEJ£"
+  ],
+  [
+   68.3,
+   "B."
+  ],
+  [
+   53.3,
+   "sidérci,"
+  ],
+  [
+   66.5,
+   "przstant"
+  ],
+  [
+   63.9,
+   "E."
+  ],
+  [
+   39.2,
+   "&."
+  ],
+  [
+   0.0,
+   "lztiti:e,"
+  ],
+  [
+   0.0,
+   "allelüia,"
+  ],
+  [
+   38.5,
+   "perfídize"
+  ],
+  [
+   70.0,
+   "medicína"
+  ],
+  [
+   70.0,
+   "!"
+  ],
+  [
+   30.2,
+   "Spine"
+  ],
+  [
+   56.9,
+   "GREDININI"
+  ],
+  [
+   61.1,
+   "Spinze"
+  ],
+  [
+   0.5,
+   "tropheeum"
+  ],
+  [
+   66.1,
+   "Vitzeque"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

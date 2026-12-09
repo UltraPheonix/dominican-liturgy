@@ -1,0 +1,168 @@
+{
+ "volume": 1,
+ "pdf_page": 337,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "sss\nIN EPIPHANI\n\nPsalmus 85.\n\niCLINA Dómine  aurem|\nTuam, et exáudi me : * quósiam inops, *t pauper sum\nego. M\nCustódi ánimam meam, quóniam sanctus sum : * salvum\nfac servum tuum, Deus meus,\nsprántem in te.\n\nMiserere mei Dómine, quóniam ad te clamávi tota die : *\nletifica ánimam servi tui, quóniam ad te Dómine ánimam\nmeam levávi.\n\nQuóniam tu Dómine suávis,\net mitis : * et multae misericórdie ómnibus invocántibus te.\n\nAuribus pércipe — Dómine\noratiónem meam : * et inténde voci deprecatiónis meæ.\n\nIn die tribulatiónis meæ clamávi ad te : * quia exaudisti\nme.\n\nNon est similis tui in diis Dómine : * et non est secundum\nópera tua.\n\nOmnes gentes quascumque\nfecisti, * vénient, et adoràbunt coram te Dómine : * et\nglorificábunt nomen tuum.\n\nQuóniam magnus es tu, et\nfáciens mirabilia : * tu es Deus\nsolus.\n\nDeduc me Dómine in via\ntua, * et ingrédiar in veritáte\ntua :* lætétur cor meum ut tímeat nomen tuum.\n\nConfitébor tibi Dómine Deus.\nmeus in toto corde meo, * et\nSlorificábo nomen tuum in\ntetérnum :\n\nQuia misericórdia tua magna\n*5t super me : * et eruisti ánimam meam ex inférno infe-\n\nri,\n\nDeus, iníqui insurrexérunt\nsuper me, et synagóga potén-\n\n— s —À\n\ntium quasiérunt ánimam\nmeam : * et non proposuérunt\nte in conspéctu suo.\n\nEt tu Dómine Deus miserátor\net miséricors, * pátiens, et\nmultæ misericórdie, et verax,\n\nRéspice in me, et miserére\nmei, * da impérium tuum puero\ntuo : * et salvum fac filium\nancillae tuæ.\n\nFac mecum signum in bonum, $ ut vídeant qui odérunt\nme, et confundántur : * quóniam tu Dómine adjuvísti me,\net consolátus es me.\n\nAna. Omnes gentes quascumque fecisti, vénient, et adorábunt coram te Dómine.\n\ny. Omnes de Saba vénient.\nHR. Aurum et thus deferéntes.\n\nSermo sancti Leónis Papae.\n(Serm. 2. de Epiphania.)\nLectio iv.\nGub in Dómino, dile-\n\nctíssimi, iterum dico, gaudéte : quóniam brevi intervállo témporis post solemnitàtem. Nativitátis Christi, festívitas Declaratiónis ejus illuxit :\net quem in illo die Virgo pcerit, in hoc mundus agnóvit.\nVerbum enim caro factum sic\nsusceptiónis nostrae temperavit exórdia : ut natus Jesus, et\ncredéntibus maniféstus, et persequéntibus esset occultus.\nMagos ad eum adorándum\npraevia stella perduxit : ut a\nsolis ortu usque ad occasum\nveri Regis generátio coruscáret, cum rerum fidem et regna\nOriéntis per Magos díscerent,\net Románum impérium non\nlatéret. np\"\nR. iv. Hlumináre, illumináre\nJerusalem :quia venit lux tua,",
+ "chars": 2392,
+ "word_count": 437,
+ "mean_conf": 88.98,
+ "weak_pct": 8.7,
+ "weak_words": [
+  [
+   36.9,
+   "sss"
+  ],
+  [
+   0.0,
+   "iCLINA"
+  ],
+  [
+   43.0,
+   " aurem|"
+  ],
+  [
+   69.7,
+   "M"
+  ],
+  [
+   67.1,
+   "niam"
+  ],
+  [
+   13.0,
+   "te."
+  ],
+  [
+   62.9,
+   ":"
+  ],
+  [
+   62.9,
+   "*"
+  ],
+  [
+   64.4,
+   "ánimam"
+  ],
+  [
+   61.0,
+   "multae"
+  ],
+  [
+   53.5,
+   "ricórdie"
+  ],
+  [
+   60.0,
+   "—"
+  ],
+  [
+   67.3,
+   "adorà-"
+  ],
+  [
+   52.9,
+   "fáciens"
+  ],
+  [
+   52.0,
+   ":"
+  ],
+  [
+   52.0,
+   "*"
+  ],
+  [
+   56.4,
+   "€"
+  ],
+  [
+   69.2,
+   "lzetétur"
+  ],
+  [
+   0.0,
+   "Slorificábo"
+  ],
+  [
+   2.7,
+   "tetérnum"
+  ],
+  [
+   54.4,
+   "€5t"
+  ],
+  [
+   0.0,
+   "s"
+  ],
+  [
+   0.0,
+   "—À"
+  ],
+  [
+   61.6,
+   "tium"
+  ],
+  [
+   67.9,
+   "pátiens,"
+  ],
+  [
+   58.6,
+   "multee"
+  ],
+  [
+   67.3,
+   "ancillae"
+  ],
+  [
+   46.8,
+   "$"
+  ],
+  [
+   7.0,
+   "HR."
+  ],
+  [
+   8.9,
+   "Gub"
+  ],
+  [
+   52.0,
+   "solemnità-"
+  ],
+  [
+   26.6,
+   "occasum"
+  ],
+  [
+   56.2,
+   "np\""
+  ],
+  [
+   53.0,
+   "R."
+  ],
+  [
+   53.0,
+   "iv."
+  ],
+  [
+   65.9,
+   "Hlumináre,"
+  ],
+  [
+   62.7,
+   "illumináre"
+  ],
+  [
+   67.3,
+   "Jerüsalem"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

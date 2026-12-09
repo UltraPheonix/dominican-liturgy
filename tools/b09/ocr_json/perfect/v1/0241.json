@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 241,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "LUTANIA BEATAE M\n\n\"m\nSancta Dei Génitrix, ora.\nSancta Virgo vírginum, ora.\nMater Christi, ora.\nMater divínæ grátiæ, ora. '.\nMater purissima, ora.\nMater castíssima, ora.\nMater invioláta, ora.\nMater intemeráta, ora.\nMater amábilis, ora.\nMater admirábilis, ora.\nMater boni consilii, ora.\nMater Creatóris, ora.\nMater Salvatóris, ora.\nVirgo prudentíssima, ora.\nVirgo veneránda, ora. ,\nVirgo prædicánda, ora. ,\nVirgo potens, ora. :\nVirgo clemens, ora. '\nVirgo fidélis, ora.\nSpéculum justiítize, ora.\nSedes sapiéntiæ, ora.,\nCausa nostrae lætítiae, Ora. ,\nVas spirituale, ora.\nVas honorábile, ora.\nVas insígne devotiónis, ora.\nRosa mystica, ora.\nTurris Davídica, ora.\nTurris eburnea, ora. !\nDomus áurea, ora. ,\nFocderis arca, ora.\nJánua cæli, ora.\nStella matutína, ora.\nSalus infirmórum, ora.\n\nRefugium peccatórum, — ora.\nConsolátrix afflictórum, ora.\nAuxílium Christianórum, ora.\nRegina Angelórum, ora.\nRegina Patriarchárum, — ora.\nRegína Prophetárum, ^ Ora.\nRegina Apostolórum, ora.\n\nRegina Mártyrum, ora.\nRegína Confessórum, ora.\nRegina Virginum, ora.\nRegína Sanctórum ómnium, ora.\nRegína sine labe origináli\nconcépta, ora.\n\nRegínasacratíssimiRosárii,ora.\n\nAgnus Dei, qui tollis peccáta\nmundi. Ey. Parce nobis Dómine.\n\nAgnus Dei, qui tollis peccáta\nmundi HB. Exáudi nos Dómine.\n\nAgnus Dei, qui tollis peccáta\nmundi. H.. Miserére nobis,\nDeinde dicatur Prosa :\nNVIOLATA, intácta et casta\n\nes María,\n\nQuae es effécta fulgida cali\nporta.\n\nO mater alma Christi caríssima,\n\nSuscipe pia laudum praecónia.\n\nNostra ut pura péctora sint et\ncórpora,\n\nTc nunc flágitant devóta corda\net ora.\n\nTua per precáta dulcísona,\n\nNobis concédas véniam per\nsæcula,\n\nO benigna, quæ sola invioláta\npermansisti. T. P. Alleluia.\n* Poterit etiam, Tempore\n\nPaschali, ubi usus obtinuerit,\nloco Prose Invioláta. dici sc-\n\n! quens Antiphona : \"\n\n, Regina cæli lætáre, alleluia :\n\nquia quem merufísti portáre,\n\n alleluia, resurréxit sicut dixit,\nalleluia : ora pro nobis Deum,\nalleluia.\nPost Prosam Invioláta. vel\nAuam Regina cæli. dicatur\n\nY. Ora pro nobis sancta Dei\n\ni Génitrix. T. P. Alleluia. Rr. Ut\n\ndigni efficiàmur promissióni-\n\n' bus Christi. T. P. Alleluia.\nOrémus. Oratio.\n\nGratiam tuam, quaesunus\n\n. Dómine, méntibus nostris\ninfunde : ut qui, Angelo nuntiánte, Christi Filii tui Incar-\n\n. | natiónem cognóvimus, per\n^assiónem ejus et Crucem ad\n\nresurrectiónis glóriam perdu-\n\n. cámur. Per eumdem Christum.\n\n—",
+ "chars": 2382,
+ "word_count": 366,
+ "mean_conf": 86.35,
+ "weak_pct": 11.2,
+ "weak_words": [
+  [
+   69.2,
+   "LUTANIA"
+  ],
+  [
+   0.0,
+   "BEATAE"
+  ],
+  [
+   28.5,
+   "\"m"
+  ],
+  [
+   68.7,
+   "|"
+  ],
+  [
+   66.8,
+   "divínze"
+  ],
+  [
+   51.7,
+   "ora."
+  ],
+  [
+   51.7,
+   "'."
+  ],
+  [
+   0.0,
+   "purissima,"
+  ],
+  [
+   0.0,
+   "consilii,"
+  ],
+  [
+   45.7,
+   "preedicánda,"
+  ],
+  [
+   64.0,
+   "justiítize,"
+  ],
+  [
+   68.6,
+   "sapiéntize,"
+  ],
+  [
+   51.1,
+   "nostrae"
+  ],
+  [
+   40.3,
+   "leetítiae,"
+  ],
+  [
+   0.0,
+   "spirituale,"
+  ],
+  [
+   31.5,
+   ","
+  ],
+  [
+   62.1,
+   "—"
+  ],
+  [
+   0.0,
+   "Regina"
+  ],
+  [
+   41.5,
+   "^"
+  ],
+  [
+   68.8,
+   "Ora."
+  ],
+  [
+   65.1,
+   "Regina"
+  ],
+  [
+   39.0,
+   "RegínasacratíssimiRosárii,ora."
+  ],
+  [
+   63.4,
+   "IARLE"
+  ],
+  [
+   0.0,
+   ")55"
+  ],
+  [
+   58.9,
+   "HB."
+  ],
+  [
+   32.3,
+   "H.."
+  ],
+  [
+   65.1,
+   "s:ecula,"
+  ],
+  [
+   14.7,
+   "benigna,"
+  ],
+  [
+   31.5,
+   "permansisti."
+  ],
+  [
+   46.9,
+   "Prose"
+  ],
+  [
+   66.8,
+   "\""
+  ],
+  [
+   19.6,
+   "alleluia"
+  ],
+  [
+   57.6,
+   "merufísti"
+  ],
+  [
+   15.6,
+   " allelüia,"
+  ],
+  [
+   0.0,
+   "."
+  ],
+  [
+   53.4,
+   "."
+  ],
+  [
+   53.4,
+   "|"
+  ],
+  [
+   55.8,
+   "^assiónem"
+  ],
+  [
+   0.0,
+   "resurrectiónis"
+  ],
+  [
+   41.8,
+   "."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

@@ -1,0 +1,124 @@
+{
+ "volume": 2,
+ "pdf_page": 1183,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "COMMUNE UNIUS CON\n\nSed in lege Dómini valuntas\nejus, * et in lege ejus meditábitur die ac nocte,\n\nEt erit tamquam lignum,\nquod plantátum est secus decursus aquárum, * quod fructum suum dabit in témpore\nEE\n\nEt fólium ejus non défluet : *\net ómnia quiecumque fáciet,\nprosperabuntur.\n\nNon sic impii, non sic : * sed\ntamquam pulvis, quem prójicit ventus a fácie terræ.\n\nIdeo non resurgent ímpii in\njudicio : * neque peccatóres in\nconcilio justórum.\n\nQuóniam novit Dóminus\nviam justórum : * et iter impiórum peribit.\n\nAna. Beátus vir, qui in lege\nDómini meditátur : voluntas\nejus pérmanet die ac nocte, et\nómnia quæcumque fáciet, semper prosperabuntur,\n\nPsalmus 2.\n\nQuare fremuérunt gentes,?*.\nM4, et. pópuli meditati sunt\ninania?\n\nAstitérunt reges terre, *\net principes convenérunt in\nunum * advérsus Dóminum,\net advérsus Christum ejus.\n\nDirumpámusvínculaeórum:*\net projiciámus a nobis jugum\nipsórum.,\n\nQui hábitat in cælis irridébit\neos : * et Dóminus subsannábit eos.\n\nTunc loquétur ad eos in ira\nsua, * et in furóre suo conturbábit eos.\n\nEgo autem constitutus sum\nrex ab eo super Sion montem\nsanctum ejus,* prædicans praeCéptum ejus,\n\nDóminus dixit ad me : * Fj-\n\"FESSORIS PONTIFICI. 69*\nlius meus es tu, ego hódie génul te.\n\nPóstula a me, et dabo tibi\ngentes hereditátem tuam, * et\npossessiónem tuam términos\nterrae.\n\nReges eos in virga férrea, *\net tamquam vas figuli confrínges eos.\n\n,Et, nunc reges intelligite : *\nerudimini qui judicátis terram.\nServite Dómino in timóre : *\net exsultáte ei cum tremóre.\nApprehendite disciplinam nequàndo irascátur Dóminus, *\net pereátis de via justa.\n\nCum exárserit in brevi ira\nejus, * beáti omnes, qui confidunt in eo.\n\nAna. Beátus iste Sanctus, qui\nconfísus est in Dómino : praedicávit pracéptum Dómini,\nconstitutus est in monte sancto ejus.\n\nPsalmus 3.\n\nDs: quid multiplicáti\nsunt qui tribulant me? *\nmulti insurgunt advérsum me.\nMulti dicunt ánimæ meæ : *\nNon est salus ipsi in Deo ejus.\nTu autem Dómine suscéptor\nmeus es, * elória mea, et exáltans caput meum.\n\nVoce mea ad Dóminum clamávi: * et exaudivit me de\nmonte sancto suo.\n\nEgo dormivi, et soporátus\nsum : * et exsurréxi, quia Dóminus suscépit me.\n\nNon timébo míllia pópuli circumdántis me:*exsurge Dómine, salvum me fac Deus meus.\n\nQuóniam tu percussisti omnes\nadversántes mihi sine causa : *\ndentes peccatórum contrivísti.\n\nDómini est salus : * et super\npózulum tuum benedictio tua.",
+ "chars": 2384,
+ "word_count": 416,
+ "mean_conf": 89.44,
+ "weak_pct": 6.49,
+ "weak_words": [
+  [
+   55.2,
+   "lignum,"
+  ],
+  [
+   51.0,
+   "EE"
+  ],
+  [
+   38.9,
+   "quiecümque"
+  ],
+  [
+   21.7,
+   "queecümque"
+  ],
+  [
+   68.3,
+   "prosperabüntur,"
+  ],
+  [
+   0.0,
+   "gentes,?*."
+  ],
+  [
+   39.2,
+   "M4,"
+  ],
+  [
+   63.1,
+   "et."
+  ],
+  [
+   49.2,
+   "pópuli"
+  ],
+  [
+   8.5,
+   "terre,"
+  ],
+  [
+   38.0,
+   "ipsórum.,"
+  ],
+  [
+   23.6,
+   "constitütus"
+  ],
+  [
+   59.6,
+   "Céptum"
+  ],
+  [
+   68.3,
+   "Fj-"
+  ],
+  [
+   0.5,
+   "\"FESSORIS"
+  ],
+  [
+   42.3,
+   "PONTIFICI."
+  ],
+  [
+   0.0,
+   "Apprehendite"
+  ],
+  [
+   0.0,
+   "disciplinam"
+  ],
+  [
+   52.8,
+   "quàndo"
+  ],
+  [
+   39.9,
+   "exárserit"
+  ],
+  [
+   45.6,
+   "pracéptum"
+  ],
+  [
+   60.9,
+   "Dómini,"
+  ],
+  [
+   53.6,
+   "Ds:"
+  ],
+  [
+   45.6,
+   "exál-"
+  ],
+  [
+   65.3,
+   "ad"
+  ],
+  [
+   49.7,
+   "contrivísti."
+  ],
+  [
+   0.0,
+   "benedictio"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

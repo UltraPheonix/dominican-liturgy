@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1046,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "960 DIE VII. MARTII. «\n\nscripsisset artículos. Ejus corpus postea, decréto Urbáni\nQuinti, Ordini Prædicatórum,\nquem proféssus fuerat, concéssum, Tolósam translátum est,\nubi máxima veneratióne a fidélibus cólitur.\n\nDIE VIII. MARTII.\n\nS. JOANNIS DE DEO\nCONFESSORIS.\nDUPLEX. Oratio.\n\nDeus, qui beátum Joannem,\nD tuo amóre succénsum, inter flammas innóxium incédere\nfecisti, et per eum Ecclésiam\ntuam nova prole fecundásti :\nprasta, ipsíus suffragántibus\nméritis,ut igne caritátis tuae vitia nostra curéntur, et remédia\nnobis ætérna provéniant. Per.\n\nIN I. NOCTURNO.\nPost Cineres, Lectiones Beátus\nvir. de Communi unius Confessoris non Pontificis, pag. 81*.\n\nIN II. NOCTURNO.\n(Ex Romano Breviario.)\nLectio iv.\n\nOANNES de Deo, ex cathólicis\n\npiisque paréntibus in óppido\nMontis Majóris, Junióris regni\nLusitánize, natus, quam subliímiter in sortem Dómini fuerit\neléctus, insuétus splendor super ejus domo refulgens, sonitusque aeris campáni sua\nsponte emíssus, ab ipso ejus\nnativitátis témpore non obscure przenuntiárunt. A laxióri\nvivéndi ratióne, divína operánte virtute, revocátus, magna sanctitátis exhibére spécimen ccepit : et ob auditam\npraedicationem verbi Dei, sic\nad melióra se excitátum sensit, ut jam ab ipso sanctióris\nS. JOANNIS DE DEO.\n\nH . \" ——\nvitae rudiménto consummátug\náliquid perfectumque visus sit\nattigísse. Bonis ómnibus iq\npáuperes carcéribus incluso,\nerogátis, admirábilis poenitép.\ntiae, suique ipsíus contémptus\ncuncto pópulo spectáculum fa.\nctus, a plerísque, ceu demen\ngráviter afflíctus, in cárcerem\naméntibus destinátum conjíci.\ntur. At Joánnes, cælésti carj.\ntáte magis incénsus, gémino\natque amplo valetudinário ex\npiórum eleemósynis in civitáte\nGranaténsi exstructo, jactó.\nque novi Ordinis fundaménto,\nEcclésiam nova prole fecundávit Fratrum Hospitalitátis,\ninfirmis praecláro animárum\ncorporumque proféctu inserviéntium, et longe latéque per\norbem diffusórum.\nLectio v. .\nUPERIBUS Zzegrótis, quos\nprópriis quandóque humeris domum deferébat, nulla re\nad ánimc corporísque salutem profícua déerat. Effusa\nquoque extra  nosocomíum\ncaritáte, indigéntibus muliéribus, víduis, et praecípue virginibus periclitántibus clam aliménta subministrábat : curámque indeféssam adhibébat, ut\ncarnis concupiscéntiam a proximis hujusmodi vitio inquinátis extermináret. Cum autem\nmáximum in régio Granaténst\nvaletudinário excitátum fuisset incéndium, Joánnes impavidus prosíliit in ignem, huc\nilluc discurrens, quousque tum\ninfirmos humeris exportatos\ntum léctulos e fenéstris pro\njéctos ab igne vindicávit : ac\nper dimidiam horam inter\nflammas jam in imménsum\n\nsuccrescéntes versátus, exínde\nEE d",
+ "chars": 2610,
+ "word_count": 381,
+ "mean_conf": 89.02,
+ "weak_pct": 7.09,
+ "weak_words": [
+  [
+   65.2,
+   "VII."
+  ],
+  [
+   22.3,
+   "«"
+  ],
+  [
+   3.7,
+   "scripsisset"
+  ],
+  [
+   22.3,
+   "Przedicatórum,"
+  ],
+  [
+   41.0,
+   "Joannem,"
+  ],
+  [
+   55.3,
+   "fecisti,"
+  ],
+  [
+   69.6,
+   "ipsíus"
+  ],
+  [
+   50.4,
+   "sublií-"
+  ],
+  [
+   27.7,
+   "aeris"
+  ],
+  [
+   56.3,
+   "ccepit"
+  ],
+  [
+   30.4,
+   "praedicationem"
+  ],
+  [
+   69.9,
+   "——"
+  ],
+  [
+   23.3,
+   "consummátug"
+  ],
+  [
+   67.2,
+   "páuperes"
+  ],
+  [
+   0.0,
+   "inclüso,"
+  ],
+  [
+   9.3,
+   "poenitép."
+  ],
+  [
+   52.0,
+   "suique"
+  ],
+  [
+   25.4,
+   "Zzegrótis,"
+  ],
+  [
+   45.0,
+   "ánimc"
+  ],
+  [
+   57.8,
+   "salü-"
+  ],
+  [
+   59.8,
+   "extra"
+  ],
+  [
+   11.5,
+   "praecípue"
+  ],
+  [
+   68.0,
+   "exportatos"
+  ],
+  [
+   60.8,
+   "ac"
+  ],
+  [
+   58.4,
+   "exínde"
+  ],
+  [
+   42.5,
+   "EE"
+  ],
+  [
+   63.8,
+   "d"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

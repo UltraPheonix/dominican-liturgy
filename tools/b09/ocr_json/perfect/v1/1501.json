@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 1501,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "SEPTEM PSALMI\n\n—ÍS e .\nsunt illusiónibus : * et non est\nsánitas in carne mea. — —\n\nAfflictus sum, et humiliátus\nsum nimis : * rugiébam a gémitu cordis mei.\n\nDómine, ante te omne desidérium meum : * et gémitus\nmeus a te non est abscónditus.\n\nCor meum conturbátum est,\ndereliquit me virtus mea :* et\nlumen oculórum meórum, et\nipsum non est mecum.\n\nAmíci mei, et próximi mei *\nadvérsum me appropinquavérunt, et stetérunt.\n\nEt qui juxta me erant, de\nlonge stetérunt : * et vim faciébant qui quærébant ánimam\nmeam.\n\nEt qui inquirébant mala mihi, locáti sunt vanitátes : * et\ndolos tota die meditabántur.\n\nEgo autem tamquam surdus\nnon audiébam : * et sicut mutus non apériens os suum.\n\nEt factus sum sicut homo non\náudiens : * et non habens in\nere suo redargutiónes.\n\nQuóniam in te Dómine spcrávi : * tu exáudies me Dómine Deus meus.\n\nQuia dixi : Nequándo supergáudeant mihi inimíci mei: * et\ndum commovéntur pedes mei,\nsuper me magna locuti sunt.\n\nQuóniam ego in flagélla parátus sum : * et dolor meus in\nconspéctu meo semper.\n\nQuóniam iniquitátem meam\nannuntiábo : *et cogitábo pro\npeccáto meo.\n\nInimíci autem mei vivunt, et\nconfirmáti sunt super me : * et\nmultiplicáti sunt qui odérunt\nme iníque.\n\nQui retríbuunt mala pro bonis, detrahébant mihi : * quónam sequébar bonitátem.\n\nP(ENITENTIALES. 195*\n\nNe derelínquas me Dómine\nDeus meus : * ne discésseris a\nme.\n\nInténde — in  adjutórium\nmeum, * Dómine Deus salutis\nmeæ.\n\nPsalmus so.\nMiserere mei Deus, * secundum magnam misericórdiam tuam.\n\nEt secundum multitudinem\nmiseratiónum tuárum, * dele\niniquitátem meam.\n\nAmplius lava me ab iniquitáte mea : * et a peccáto meo\nmunda me.\n\nQuóniam iniquitátem meam\nego cognósco : * et peccátum\nmeum contra me est semper.\n\nTibi soli peccávi, et malum\ncoram te feci : * ut justificéris\nin sermónibus tuis, et vincas\ncum judicáris.\n\nEcce enim in iniquitátibus\nconcéptus sum : * et in peccátis concépit me mater mea.\n\nEcce enim veritátem dilexisti : * incérta et occulta sapiéntiæ tuæ. manifestásti mihi.\n\nAspérges me hyssópo, et\nmundábor : * lavabis me, et\nsuper nivem dealbábor.\n\nAudiítui meo dabis gáudium\net lætítiam : * et exsultábunt\nossa humiliáta.\n\nAvérte fáciem tuam a peccátis meis : * et omnes iniquitátes meas dele.\n\nCor mundum crea in me\nDeus : * etspíritum rectum ínnova in viscéribus meis.\n\nNe projícias me a fácie tua: *\net spiritum sanctum tuum ne\náuferas a me.\n\nRedde mihi lætítiam salutáris tui : * et spíritu principáli\nconfírma me.",
+ "chars": 2433,
+ "word_count": 448,
+ "mean_conf": 91.32,
+ "weak_pct": 4.02,
+ "weak_words": [
+  [
+   0.0,
+   "—ÍS"
+  ],
+  [
+   2.2,
+   "e"
+  ],
+  [
+   68.7,
+   "mea."
+  ],
+  [
+   68.7,
+   "—"
+  ],
+  [
+   24.0,
+   "Afflictus"
+  ],
+  [
+   44.5,
+   "gé-"
+  ],
+  [
+   60.0,
+   ":*"
+  ],
+  [
+   52.1,
+   "spc-"
+  ],
+  [
+   65.4,
+   "—"
+  ],
+  [
+   44.8,
+   "in"
+  ],
+  [
+   44.8,
+   " adjutórium"
+  ],
+  [
+   68.0,
+   "iniquitátem"
+  ],
+  [
+   0.0,
+   "occulta"
+  ],
+  [
+   24.9,
+   "tuee."
+  ],
+  [
+   35.1,
+   "lavabis"
+  ],
+  [
+   44.5,
+   "Audiítui"
+  ],
+  [
+   65.3,
+   "tua:"
+  ],
+  [
+   65.3,
+   "*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

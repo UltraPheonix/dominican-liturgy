@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 647,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DOMINICA PE\n\nTOTUM D\n\nAD I. VESPERAS.\n\nOmissis Psalmis Laudáte pue-\nri Dóminum. et Laudáte Dó-|:\nminum omnes gentes., dicantur tres Psalmi sequentes :\n\nPsalmus 145.\nLauda ánima mea Dómi-|\nL num, $ laudábo Dóminum\nin vita mea : * psallam Deo\nmeo quàmdiu fuero.\n\nNolite confídere in princípibus: * in filiis hóminum, in\nquibus non est salus.\n\nExibit spiritus ejus, et revertétur in terram suam :* in illa\n\ndie peribunt omnes cogitatiónes córum.\n\nBeátus, cujus Deus Jacob\nadjutor ejus, * spes ejus in\nDómino Deo ipsíus : * qui fecit\ncelum et terram, mare, et ómnia, quæ in eis sunt.\n\nQui custódit verititem in\nseculum, $ facit judicium injuriam patiéntibus : * dat\nescam esuriéntibus.\n\nDóminus solvit compeditos : *\nDóminus illáminat cæcos.\n\nDóminus érigit elísos, * Dóminus diligit justos.\n\nDóminus custódit ádvenas, *\npupillum, et viduam suscípiet :*\n& vias peccatórum dispérdet.\n\nRegnábit Dóminus in szeculat Deus tuus Sion, * in generatiónem et generatiónem.\n\nPsalmus 146.\n] 'bsre Dóminumquóniam\nbonus est psalmus : * Deo\nnostro sit jucunda, decóraque\nlaudátio,\n\n——À.\n\n,NTECOSTES.\n\nJUPLEX,\n\nJEdificans Jerusalem Dóminus : * dispersiónes Israclis\ncongregábit.\n\nQui sanat contritos corde : *\net álligat contritiónes eórum.\n\nQui numerat multitudinem\nstellárum : * et ómnibus eis\nnómina vocat.\n\nMagnus Dóminus noster, et\nmagna virtus ejus: * et sapiéntiæ ejus non est numerus.\n\nSuscipiens mansuétos Dóminus : * humilians autem peccatóres usque ad terram.\n\nPræcinite Dómino in confessióne : * psállite Deo nostro in\ncithara.\n\nQui óperit caelum nubibus : *\net parat terræ pluviam.\n\nQui producit in móntibus fcenum: * et herbam servituti\nhóminum.\n\nQui dat juméntis escam ipsórum : * et pullis corvórum invocántibus eum.\n\nNon in fortitudine equi voJuntátem habébit : * nec in tibiis viri beneplácitum erit ei.\nBeneplácitum est Dómino super timéntes eum : * et in eis,\n\nqui sperant super misericórdia\nejus.\nPsalmus 147.\nAUDA  Jerósalem | Dóminum : * lauda Deum tuum\n\nSion. pm\n\nQuóniam confortávit seras\nportárum tuárum : * benedixit\nfiliis tuis in te.\n\nQui pósuit fines tuos pacem : * et ádipe fruménti sátiat te.",
+ "chars": 2105,
+ "word_count": 370,
+ "mean_conf": 86.82,
+ "weak_pct": 9.19,
+ "weak_words": [
+  [
+   47.7,
+   "TOTUM"
+  ],
+  [
+   55.1,
+   "ri"
+  ],
+  [
+   33.7,
+   "Dó-|:"
+  ],
+  [
+   31.9,
+   "laudábo"
+  ],
+  [
+   18.2,
+   "Nolite"
+  ],
+  [
+   32.3,
+   "filiis"
+  ],
+  [
+   11.5,
+   "spiritus"
+  ],
+  [
+   68.4,
+   ":*"
+  ],
+  [
+   42.3,
+   "€"
+  ],
+  [
+   68.0,
+   "verititem"
+  ],
+  [
+   51.2,
+   "minus"
+  ],
+  [
+   45.7,
+   "diligit"
+  ],
+  [
+   67.5,
+   "&"
+  ],
+  [
+   52.7,
+   "szecu-"
+  ],
+  [
+   0.0,
+   "'bsre"
+  ],
+  [
+   31.6,
+   "Dóminumquóniam"
+  ],
+  [
+   40.0,
+   "jucunda,"
+  ],
+  [
+   42.7,
+   "——À."
+  ],
+  [
+   54.3,
+   ",NTECOSTES."
+  ],
+  [
+   26.7,
+   "Israclis"
+  ],
+  [
+   51.5,
+   "cithara."
+  ],
+  [
+   22.0,
+   "caelum"
+  ],
+  [
+   45.0,
+   "nübibus"
+  ],
+  [
+   22.4,
+   "terrze"
+  ],
+  [
+   13.8,
+   "pluviam."
+  ],
+  [
+   64.1,
+   "fortitüdine"
+  ],
+  [
+   56.7,
+   "Juntátem"
+  ],
+  [
+   0.0,
+   " Jerósalem"
+  ],
+  [
+   41.9,
+   "|"
+  ],
+  [
+   23.1,
+   "pm"
+  ],
+  [
+   56.2,
+   ":"
+  ],
+  [
+   56.2,
+   "*"
+  ],
+  [
+   33.6,
+   ":"
+  ],
+  [
+   33.6,
+   "*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.95
+}

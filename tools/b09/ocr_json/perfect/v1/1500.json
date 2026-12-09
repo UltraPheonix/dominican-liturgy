@@ -1,0 +1,76 @@
+{
+ "volume": 1,
+ "pdf_page": 1500,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "194* SEPTEM PSALMI\n\nConvértere Dómine, et éripe\nánimam meam : * salvum me\nfac propter  misericórdiam\ntuam,\n\nQuóniam non est in morte\nqui memor sit tui : * in inférno\nautem quis confitébitur tibi?\n\nLaborávi in gémitu meo, lavábo per síngulas noctes lectum meum : * lácrimis meis\nstratum meum rigábo.\n\n'Turbátus est a furóre óculus\nmeus : * inveterávi inter omnes inimicos meos.\n\nDiscédite a me omnes qui\noperámini iniquitátem : * quóniam exaudivit Dóminus vocem fletus mei.\n\nExaudivit Dóminus deprecatiónem meam, * Dóminus\noratiónem meam suscépit.\n\nErubéscant, et conturbéntur\nveheménter omnes  inimíci\nmei : * convertántur et erubéscant valde velóciter.\n\nPsalmus 31.\n\nEATI quorum remíssæ sunt\niniquitátes : * et quorum\ntecta sunt peccáta.\n\nBeátus vir, cui non imputávit Dóminus peccátum, * nec\nest in spíritu ejus dolus.\n\nQuóniam tácui, inveteravérunt ossa mea, * dum clamárem tota die.\n\nQuóniam die ac nocte graváta est super me manus tua : *\nconvérsus sum in ærumna\nmea, dum configitur spina.\n\nDelíctum meum  cógnitum\ntibi feci : * et injustítiam meam\nnon abscóndi.\n\nDixi : Confitébor advérsum\nme injustítiam meam Dómino : * et tu remisisti impietátem peccáti mei.\n\nPro hac orábit ad te omnis\nFCENITENTIALES.\n\nsanctus, * in témpore Opportuno.\n\nVerumtamen in diluvio aquá.\nrum multárum, * ad eum non\napproximábunt.\n\nTu es refugium meum a tribulatióne, quæ circumdedit\nme : * exsultátio mea érue me\na circumdántibus me.\n\nIntelléctum tibi dabo, et ínstruam te in via hac, qua gradiéris : * firmábo super te óculos meos.\n\nNolíte fieri sicut equus et mulus, * quibus non est intelléctus.\n\nIn camo et freno maxíllas\neórum constrínge, * qui non\nappróximant ad tc.\n\nMulta flagélla peccatóris, *\nsperántem autem in Dómino\nmisericórdia circumdabit.\n\nLætámini in Dómino, et exsultáte justi, * et gloriámini\nomnes recti corde.\n\nPsalmus 37.\n\nDomine ne in furóre tuo\nárguas me, * neque in ira\ntua corrípias me.\n\nQuóniam sagiíttze tuæ infíxæ\nsunt mihi : * et confirmásti\nSuper me manum tuam.\n\nNon est sánitas in carne mea\na fácie irae tuæ : * non est pax\nóssibus meis a fácie peccatórum meórum.\n\nQuóniam iniquitátes meæ supergréssae sunt caput meum :*\net sicut onus grave gravátæ\nsunt super me.\n\nPutruérunt et corruptae sunt\ncicatríces mee, * a fácie insipiéntiæ meæ,\n\nMiser factus sum, et curvátus\nsum usque in finem : * tota die\ncontristátus ingrediébar. j\n\nQuóniam lumbi mei impleti.",
+ "chars": 2373,
+ "word_count": 416,
+ "mean_conf": 91.54,
+ "weak_pct": 3.61,
+ "weak_words": [
+  [
+   68.2,
+   "propter"
+  ],
+  [
+   49.3,
+   "'Turbátus"
+  ],
+  [
+   15.4,
+   "configitur"
+  ],
+  [
+   69.7,
+   "et"
+  ],
+  [
+   69.7,
+   "injustítiam"
+  ],
+  [
+   44.1,
+   "FCENITENTIALES."
+  ],
+  [
+   45.9,
+   "Oppor-"
+  ],
+  [
+   35.7,
+   "aquá."
+  ],
+  [
+   70.0,
+   "quee"
+  ],
+  [
+   34.1,
+   "Lzetámini"
+  ],
+  [
+   56.5,
+   "irae"
+  ],
+  [
+   64.3,
+   "sicut"
+  ],
+  [
+   69.3,
+   "corrüptae"
+  ],
+  [
+   22.3,
+   "mee,"
+  ],
+  [
+   68.0,
+   "impleti."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

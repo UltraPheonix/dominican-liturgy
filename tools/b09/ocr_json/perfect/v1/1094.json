@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1094,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 207.0,
+ "text": "1008 IN FESTO S. GABRIELI:\n\nPsalmus 14. y\nDomine quis habitábit in\n\nD tabernáculo tuo? * aut\nquis requiéscet in monte sancto tuo?\n\nQui ingréditur sine mácula, *\net operátur justitiam : /\n\nQui lóquitur veritátem in\ncorde suo, * qui non egit doium in lingua sua :\n\nNec fecit próximo suo malum, * et oppróbrium non accépit advérsus próximos suos.\n\nAd níhilum deductus est in\nconspéctu ejus malígnus : *\ntiméntes autem Dóminum gloríficat :\n\nQui jurat próximo suo, et non\ndécipit, * qui pecuniam suam\nnon dedit ad usuram, * et munera super innocéntem non\naccépit :\n\nQui facit hæc, * non movébi-.\ntur in zetémum.\n\nAna. Joánnes vocábitur nomen ejus, inquit Archángelus\nGábriel ad Zacharíam : et in\nnativitáte ejus multi gaudébunt, alleluia.\n\nY. Stetit Angelus juxta aram\ntempli, alleluia. K. Habens\nthuribulum áureum in manu\nsua, alleluia.\n\nBenedictiones secundum ordinem Nocturnorum, scilicet,\nFeria secunda et Feria quinta,\nBenedictio Benedictióne perpétua. cum ceteris duabus; Feria tertia et Feria sexta, Benedictio Deus Pater omnípotens.\ncum ceteris duabus; Feria\nquarta et Sabbato, Benedictio\nIlle nos. cum ceteris duabus.\n\nDe Daniéle Prophéta.\n\nLectio j. Cap. $.\n[crow est autem cum vidé-\n\nrem ego Dániel visiónem,\nS, TEMPORE PASCHALI.\n\net quærerem intelligéntiag .\n\necce stetit in conspéctu me,\n\nquasi spécies viri. Et audi\n\nvocem viri inter Ulai, et cj.\n\nmáàvit, et ait : Gábriel fac n\nintelligere istam visiónem, pi\nvenit, et stetit juxta ubi ego\n\nstabam : cumque venísset, pa.\nvens córrui in fáciem meam\n\net ait ad me : latéllige fii\nhóminis, quóniam in témpore\n\nfinis complébitur vísio. Cum.\n\nque loquerétur ad me, colli. !\npsus sum pronus in terram : et\ntétigit me, et státuit me in\ngradu meo, dixítque mihi:\nEgo osténdam tibi quæ futura\nsunt in novissimo maledictiónis : quóniam habet tempus\nfinem suum.\n\nEr. j. Missus est Gábriel An.\ngelus ad Maríam Viírginem\ndesponsátam Joseph, nuntians\nei verbum : et expavéscit Vir.\ngo de lumine. Ne tímeas María, invenisti grátiam apud\nDóminum : ecce concipies et\npáries, * Et vocábitur Altíss\nmi Fílius, alleluia. Y. Dabit\nei Dóminus Deus sedem David\npatris ejus, et regnábit in domo !\nJacob in ætérnum. — Et vocábitur Altíssimi Filius, alle\nluia.\n\nSermo sancti Bernárdi\n\nAbbátis.\n(Homil. super Evang.\nMissus est.)\n\nLectio ij.\nON árbitror Angelum GeN briélem de minóribus esse,\nqui quálibet ex causa, crebra ,\nsóleant ad terras fungi leg?\ntióne. Quod ex ejus nómine\npalam intélligi datur, quod\ninterpretátum Fortitudo Dc\ndicitur : et quia non ab 3*9,\nDui",
+ "chars": 2501,
+ "word_count": 432,
+ "mean_conf": 89.95,
+ "weak_pct": 7.18,
+ "weak_words": [
+  [
+   28.7,
+   "justitiam"
+  ],
+  [
+   64.2,
+   "dedüctus"
+  ],
+  [
+   2.7,
+   "movébi-."
+  ],
+  [
+   61.6,
+   "K."
+  ],
+  [
+   39.5,
+   "[crow"
+  ],
+  [
+   49.0,
+   "PASCHALI."
+  ],
+  [
+   65.9,
+   "quzererem"
+  ],
+  [
+   58.3,
+   "intelligéntiag"
+  ],
+  [
+   63.7,
+   "me,"
+  ],
+  [
+   66.3,
+   "audi"
+  ],
+  [
+   36.4,
+   "cj."
+  ],
+  [
+   38.1,
+   "máàvit,"
+  ],
+  [
+   20.5,
+   "n"
+  ],
+  [
+   54.0,
+   "|"
+  ],
+  [
+   66.6,
+   "ego"
+  ],
+  [
+   55.4,
+   "meam"
+  ],
+  [
+   65.6,
+   "vísio."
+  ],
+  [
+   56.5,
+   "colli."
+  ],
+  [
+   1.4,
+   "novissimo"
+  ],
+  [
+   60.0,
+   "Viírginem"
+  ],
+  [
+   35.4,
+   "Altíss"
+  ],
+  [
+   51.3,
+   "zetérnum."
+  ],
+  [
+   60.0,
+   "cábitur"
+  ],
+  [
+   27.4,
+   "alle"
+  ],
+  [
+   20.4,
+   "esse,"
+  ],
+  [
+   49.8,
+   "leg?"
+  ],
+  [
+   50.3,
+   "nómine"
+  ],
+  [
+   64.2,
+   "quod"
+  ],
+  [
+   69.6,
+   "Fortitüdo"
+  ],
+  [
+   18.0,
+   "3*9,"
+  ],
+  [
+   47.6,
+   "Dui"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

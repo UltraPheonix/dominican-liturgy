@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 69,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "RUBRIC/E G\n\nctorum, lMomilia Vigiliæ prorsus\nomittitur ob festa occurrentia.\n\n2. Dimittitur Homilia, cum Vigilia in Dominica evenerit. Item quando transfertur in Vigiliam aliquod\nfestum Simplex (quod ulterius transferri non potest) aut majus. Item\nquando Vigilia Apostolorum Petri\net Pauli, in die Corporis Christi aut\ninfra Octavam, vel in die octava\nejusdem occurrerit.\n\n$ XXXVI.\nDe Matutinis in sero post\nCompletorium dicendis.\n\nN ATUTINA in sero post Comple-\n\ntorium dicantur in triduo ante\nPascha. A festo autem sanctissimæ\n'Trinitatis, in festis Duplicibus, et\nsupra, et Dominicis dicbus, similiter dicantur, usque ad diem ultimam\nAugusti. Item infra Octavas Corporis Christi, et Visitationis beate\nVirginis, propter Indulgentias. Ubi\nautem consuetum est semper media\nnocte, aut post mediam noctem, omnibus his predictis diebus, aut saltem aliquibus, Matutinas dici, servetur consuetudo. Si tamen Matutin2 in sero, vel ante mediam noctem\ndicantur, PxET105A. non est dicenda tunc immediate post illas, sed\nrescervetur, ut dicatur immediate\npost Primam nisi post mediam noctem finiantur, ut in nocte Natalis\nDomini.\n\n$ XXXVII.\nDe Officio quotidiano\nbeatæ Mariæ Virginis.\n\nFFICIUM quotidianum B. Virginis dicendum est pro tempore\nante Horas canonicas, excepto Completorio, quod post Completorium\nde \"Tempore, vel de Sancto, dicendum est ante Antiphonam SALv&\nREGINA, et ideo Completorium beatæ Virginis non terminatur, sicut\nalie Horæ, per $. AVE MARIA. sed\nillo omisso, immediate post y. B&-\nKEDICAMUS DOMINO. Sequitur Antiphona SALvE,\n2. Intermittitur predictum Officium in Vigilia Nativitatis Domini\nin Matutinis, et deinceps usquc in\njENERALES. Ixiij.\n\ncrastinum post Octavam Epiphaniæ\ninclusive; et in quarta Feria ante\nCenam Domini in Vesperis, et\ndeinceps usque in secundam Feriam\npost Octavam Pasche exclusive.\nIntermittitur etiam in festis Duplicibus, et Totis Duplicibus in primis\nVesperis, et deinceps usque ad\nCompletorium diei festi inclusive.\nIn omnibus Dominicis diebus per\ntotum annum in Matutinis, et usque\nad Completorium inclusive. Et similiter infra omnes Octavas Solemnissimas, et Solemnes, et in diebus\nOctavis, etiamsi in die aliqua infra\nipsas Octavas Officium de ipsis\nOctavis non fiat : sed fiat Officium\nde festo, vcl Octava Simplici, ut dictum est supra $ XIV. num. 4. et $\nXXI. num. 10. Omittitur autem\nquandocumque de ipsa beata Virgine Officium celebratur, sive in Octavis ipsius, sive extra Octavas; in\nOctavis tamen dicitur in Vesperis,\nin ESSUNS expressis supra 8 XXI.\nn. 16.\n\n3. In Vigilia Pentecostes dicatur\nOfficium quotidianum bzatz Virginis in Matutinis, et usque ad Vesperas exclusive.\n\n8&8 XXXVIII.\nDe Litaniis Sanctorum et\n\nde prostrationibus super\nformas.\n\nOST Completorium, quantumvis\n\nea die solemne festum fuerit; si\nnihilominus die sequenti fiat Officium de Feria, tam extra tempus\nPaschale, quam intra, semper legantur sero precedenti, in choro\nLitanie Sanctorum cum Psalmo\nDkus iN ADJUTORIUM. Precibus,\nVersiculis, et Orationibus, ut designantur in Breviario, post Completorium, pag. 150. Exceptis Vigilia Nativitatis Domini, Feria quinta\nin Cena Domini, et Feria sexta in\nParasceve; in quibus Litaniæ, etc.\nomnino dimittuntur. Sabbato autem\nSancto, tribus diebus Rogationum,\net Vigilia Pentecostes, Litaniæ dicuntur ante Missam Ferie : sed\nin tribus diebus Rogationum (si fit\nde Feria) et in Vigilia Pentecostes, dicentur in sero præcedenti",
+ "chars": 3394,
+ "word_count": 531,
+ "mean_conf": 92.72,
+ "weak_pct": 4.14,
+ "weak_words": [
+  [
+   24.2,
+   "lMomilia"
+  ],
+  [
+   44.6,
+   "Vigiliz"
+  ],
+  [
+   63.3,
+   "beate"
+  ],
+  [
+   2.9,
+   "PxET105A."
+  ],
+  [
+   47.4,
+   "rescervetur,"
+  ],
+  [
+   62.1,
+   "\"Tempore,"
+  ],
+  [
+   51.0,
+   "SALv&"
+  ],
+  [
+   68.2,
+   "tz"
+  ],
+  [
+   40.2,
+   "$."
+  ],
+  [
+   45.7,
+   "AVE"
+  ],
+  [
+   61.9,
+   "y."
+  ],
+  [
+   10.7,
+   "B&-"
+  ],
+  [
+   43.9,
+   "KEDICAMUS"
+  ],
+  [
+   40.8,
+   "SALvE,"
+  ],
+  [
+   30.2,
+   "jENERALES."
+  ],
+  [
+   57.2,
+   "Epiphaniz"
+  ],
+  [
+   60.6,
+   "Pasche"
+  ],
+  [
+   0.0,
+   "Totis"
+  ],
+  [
+   58.4,
+   "ESSUNS"
+  ],
+  [
+   50.2,
+   "8"
+  ],
+  [
+   69.7,
+   "bzatz"
+  ],
+  [
+   28.2,
+   "Ferie"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 5.41
+}

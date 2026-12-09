@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 711,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "a —\n\nDIE XXVIII, JULII. B. A\n\ncedénte, in córdibus nostris.\nignem luae caritátis, ut te dili- |:\nentes in terris, gáudiis aetér- |.\nnis períruámur in cælis. Per.\nIN I. NOCTURNO.\nLectionesBeátus vir. de Communi unius Confessoris non\nPontificis, pag. B1*.\nIN II. NOCTURNO.\nLectio iv.\nNTONIUS nóbili génere natus in óppido prope Ver- |:\ncéllas, quod a sancto Germáno |:\nnomen duxit, in Insubriæ fíni- |.\nbus, totum ab ineunte ætáte\noratióni ac litterárum studio\nse dédidit. Hinc ardentíssimo\ndesidério flagrans Prædicatórum Ordini sese addicéndi,\nreluctántis patris oppositiónibus bona cum vénia superatis,\nillum tandem Vercéllis amplé- |:\nxus est. Eo suscépto Instituto,\nexsultávit ut gigas ad currén- |:\ndam perfectiónis viam : tantó- |.\nque ànimi fervóre humilitáti, |.\nsuique ipsius abnegatióni, tum |:\nétiam oratióni ac divinárum |.\nrerum studio sese devóvit, ut\nbrevi et sanctitátis exémplum,\net sacrárum scientiárum doctíssimus eváserit, Paupertátem,\nobediéntiam ac regulárem disciplinam severissime cóluit :\ncastitátem vero tum solertíssima sénsuum custódia, tum assiQua carnis maceratióne semper\nillibátam servávit,\nLectio v.\nACRIS Ordinibus initiátus,\npromovéndsz Dei glóriæ,\niominumque saláti, prædicatióne, consiliis, ac Sacraméntis\nOmnem navávit óperam : in\nquo quidem usque ad ultimum\nVite Éxitum tanta prudéntia,\nlenitàte ac solicitudine se\n* —\n\nexércuit, ut nemo tam pérviCAX esset, qui non mélior factus, aut tristis ab eo discéderet ;: ipsámque Novocómi civitátem, in qua tunc corrupti\nmores irrépserant, ad bonam\nfrugem  revocávit, Quainvis\nautem honóres ac praefecturas\nsummópere aversarétur, tamen\nPreesidum jussu eas gérere\ncoáctus est Novocómi, Savónz, Floréntiæ, atque Bonóniæ:\net ubíque regulárem observàántiam verbo et exémplo restituit,\nSavóna proféctus, a pirátis captus fuit, ac mirifice liberátus.\nLectio vj.\n\nD?» prophetíae, sanitátum\n\nac discretiónis spirituum\ndivinitus ditátus est. Floréntie muto a nativitáte loquélam\nimpetrásse, plurésque undequáque zegrotántes a difficillimis morbis sua tantum benedictióne sanásse fertur. Olim\nvisus est sénsibus alienátus\nduleia cum Deipara habére\ncollóquia, refulgénte  divíno\nquodam splendóre cubiculo.\nNovocómum revocátus, impendéntem suum óbitum prænuntiávit; morbóque corréptus inter astántium làcrimas placidissime quiévit in Dómino,\nanno Reparatiónis millésimo\nquadringentésimo quinquagésimo nono, annos natus quinque et sexagínta, Ejus funus\ningénti pópuli accursu, et compluribus signis illustrátum fuit:\nSacræ autem ejus exuuuvize recónditæ in ecclésia sancti\nJoánnis prope Novocómum,\nunde die vigésima octáva Quintilis anni millésimi octingentésimi décimi ad parochiálem\nsancti Germáni ecciésiam solémni ritu translátæ fuérunt.",
+ "chars": 2708,
+ "word_count": 409,
+ "mean_conf": 85.84,
+ "weak_pct": 11.25,
+ "weak_words": [
+  [
+   0.0,
+   "a"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   58.2,
+   "nostris."
+  ],
+  [
+   62.3,
+   "luae"
+  ],
+  [
+   35.2,
+   "entes"
+  ],
+  [
+   46.0,
+   "|."
+  ],
+  [
+   59.5,
+   "períruámur"
+  ],
+  [
+   64.2,
+   "B1*."
+  ],
+  [
+   45.1,
+   "óppido"
+  ],
+  [
+   63.0,
+   "Germáno"
+  ],
+  [
+   0.0,
+   "Przedicató-"
+  ],
+  [
+   65.3,
+   "addicéndi,"
+  ],
+  [
+   0.3,
+   "superatis,"
+  ],
+  [
+   47.8,
+   "gigas"
+  ],
+  [
+   30.0,
+   "|."
+  ],
+  [
+   67.1,
+   "humilitáti,"
+  ],
+  [
+   62.9,
+   "|."
+  ],
+  [
+   66.0,
+   "simus"
+  ],
+  [
+   54.2,
+   "sciplinam"
+  ],
+  [
+   59.7,
+   "solertíssi-"
+  ],
+  [
+   18.4,
+   "servávit,"
+  ],
+  [
+   22.0,
+   "promovéndsz"
+  ],
+  [
+   55.2,
+   "glórize,"
+  ],
+  [
+   0.0,
+   "iominümque"
+  ],
+  [
+   43.3,
+   "saláti,"
+  ],
+  [
+   26.3,
+   "Éxitum"
+  ],
+  [
+   43.4,
+   "solicitüdine"
+  ],
+  [
+   45.9,
+   "€"
+  ],
+  [
+   10.2,
+   "—"
+  ],
+  [
+   44.9,
+   ";:"
+  ],
+  [
+   58.1,
+   " revocávit,"
+  ],
+  [
+   34.1,
+   "Preesidum"
+  ],
+  [
+   37.5,
+   "jussu"
+  ],
+  [
+   47.5,
+   "observàán-"
+  ],
+  [
+   35.5,
+   "restituit,"
+  ],
+  [
+   44.5,
+   "D?»"
+  ],
+  [
+   54.4,
+   "spirituum"
+  ],
+  [
+   4.9,
+   "tie"
+  ],
+  [
+   51.3,
+   "zegrotántes"
+  ],
+  [
+   59.4,
+   " divíno"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.86
+}

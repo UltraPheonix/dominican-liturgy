@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 987,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "DIE XXIV. OCTOBEIS. S. F\n\nCOLLAUDAMUS veneràántes\nOmnes caeli principes,\nSed praecipue fidélem\nMédicum et cómitem\nRaphaélem in virtute\nAlligántem dzemonem.\nQuo custóde, procul pelle,\nRex Christe piissime,\nOmne nefas inimici :\nMundo corde et córpore\nParadiso redde tuo\nNos sola cleméntia.\nGLORIAM Patri melódis\nPersonémus vócibus :\nGlóriam Christo canámus,\nGlóriam Paráclito :\nQui trinus et unus Deus\nExstat ante sæcula. | . Arnen.\ny. Stetit Angelus juxta aran\ntempli. Ey, Habens thuribulum\náureum in manu sua.\nAd Magnificat Ana, Ego sum.\nRaphael Angelus, qui asto\nante Dóminum. Vos autem\nbenedícite Deum, et narráte\nómnia mirabilia ejus. Oratio.\nDs qui beátum Raphaélem Archángelum Tobíæ\nfámulo tuo cómitem dedisti in\nvia : concéde nobis fámulis\ntuis ut ejusdem semper protegámur custódia, et muniámur\nauxilio, Per.\nAD MATUTINUM.\nInvitatorium. Regem Archangelórum Dóminum * Venite\nadoremus,\nHymnus Tibi Christe splendor\nPatris., ut in j. Vesperis.\n\nIN I. NOCTURNO.\nPsalmus 8.\n\nDomine Dóminus noster, *\n\nquam admirábile est nomen tuum in univérsa terra!\nQuóniam eleváta est magnificéntia tua, * super cælos.\nEx ore infántium et lactén1APHAELIS ARCHANGELI.  GOS\n\ntium perfecísti laudem propter\ninimicos tuos, * ut déstruas\ninimícum et ultórem.\n\nQuóniam vidébo cælos tuos,\nópera digitórum tuórum ; *\nlunam et stellas, quæ tu fundásti.\n\nQuid est homo, quod memor\nes ejus? * aut fílius hóminis,\nquóniam vísitas eum?\n\nMinuísti eum paulo minus ab\nAngelis, * glória et honóre\ncoronásti eum : * et constituisti\neum super ópera mánuunmi tuá-\nrum.\n\nOmnia subjecísti sub pédibus\nejus, * oves et boves univérsas : Ínsuper et pécora campi.\n\nVólucres cali, et pisces maris, * qui perámbulant sémitas\nmaris.\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra!\n\nAna. Egréssus 'Tobías invénit\njuvenem præcínctum et quasi\nparátum ad ambulándum : et\nignórans quod Angelus esset,\nsalutávit eum.\n\nPsalmus 10.\nI Dómino confido : quómodo dicitis ánimæ meæ : *\n\nTránsmigra in montem sicut\npasser?\n\nQuóniam ecce peccatóres intendérunt arcum, $ paravérunt sagittas suas in pháretra,*\nut sagittent in obscuro rectos\ncerde.\n\nQuóniam quce perfecisti, destruxérunt : * justus autem\nquid fecit?\n\nDóminus in templo sancto\nsuo, * Dóminus in ccelo sedes\nejus :\n\nOculi ejus in páuperem respiciunt : * pálpebræ ejus intérrogant filios hóminum.",
+ "chars": 2329,
+ "word_count": 386,
+ "mean_conf": 88.97,
+ "weak_pct": 7.25,
+ "weak_words": [
+  [
+   38.8,
+   "DIE"
+  ],
+  [
+   64.1,
+   "OCTOBEIS."
+  ],
+  [
+   23.4,
+   "veneràántes"
+  ],
+  [
+   69.3,
+   "Omnes"
+  ],
+  [
+   62.9,
+   "Alligántem"
+  ],
+  [
+   50.0,
+   ":"
+  ],
+  [
+   29.0,
+   "|"
+  ],
+  [
+   33.8,
+   "."
+  ],
+  [
+   45.3,
+   "aran"
+  ],
+  [
+   58.9,
+   "manu"
+  ],
+  [
+   0.0,
+   "adoremus,"
+  ],
+  [
+   53.9,
+   " GOS"
+  ],
+  [
+   35.1,
+   "perfecísti"
+  ],
+  [
+   65.8,
+   "constituisti"
+  ],
+  [
+   23.9,
+   "mánuunmi"
+  ],
+  [
+   62.8,
+   "subjecísti"
+  ],
+  [
+   42.0,
+   "cali,"
+  ],
+  [
+   42.0,
+   "et"
+  ],
+  [
+   61.8,
+   "Ana."
+  ],
+  [
+   34.0,
+   "'Tobías"
+  ],
+  [
+   61.3,
+   "I"
+  ],
+  [
+   37.2,
+   "quómo-"
+  ],
+  [
+   35.5,
+   "dicitis"
+  ],
+  [
+   36.6,
+   "ánimze"
+  ],
+  [
+   31.4,
+   "Tránsmigra"
+  ],
+  [
+   0.0,
+   "quce"
+  ],
+  [
+   64.4,
+   "perfecisti,"
+  ],
+  [
+   47.9,
+   "pálpebrze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

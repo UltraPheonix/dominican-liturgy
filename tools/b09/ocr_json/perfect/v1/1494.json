@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1494,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "188* OFFICIUM D\n\nQuóniam iniquitátem meam\nego cognósco : *et peccátum\nmeum contra me est semper.\n\nTibi soli peccávi, et malum\ncoram te feci : * ut justificéris\nin sermónibus tuis, et vincas\ncum judicáris.\n\nEcce enim in iniquitátibus\nconcéptus sum : * et in peccátis concépit me mater mea.\n\nEcce enim veritátem dilexísti: * incérta, et occulta sapiéntiæ tuae manifestásti mihi.\n\nAspérges me hyssópo, et\nmundábor : * lavábis me, et\nsuper nivem dealbábor.\n\nAudítui meo dabis gáudium\net lætítiam : * et exsultábunt\nossa humiliáta.\n\nAvérte fáciem tuam a peccátis meis : * et omnes iniquitátes meas dele.\n\nCor mundum crea in me\nDeus : * et spíritum rectum\ninnova in viscéribus meis.\n\nNe projícias me a fácie tua: *\net spíritum sanctum tuum ne\náuferas a me,\n\nRedde mihi lætítiam salutáris tui : * et spíritu principáli\nconfírma me.\n\nDocébo iníquos vias tuas : *\net impii ad te converténtur.\n\nLíbera me de sanguinibus\nDeus, Deus saláutis mez:*\net exsultábit lingua mea justítiam tuam.\n\nDómine, lábia mea apéries;*\n*t os meum annuntiábit laudem tuam.\n\nQuóniam si voluísses sacrifícium, dedíssem utique : * holocáustis non delectáberis.\n\nSacrifícium Deo spíritus con- |.\ntribulátus : * cor contritum, et\n\nhumiliátum Deus non despícies.\n'EFUNCTORUM.\n\nBenigne fac Dómine in bona\nvoluntáte tua Sion : * ut aedificéntur muri Jerusalem.\n, Tunc acceptábis sacrificium\njustítiæ, oblatiónes, et holo.\ncáusta : * tunc impónent super\naltáre tuum vitulos,\nAna. Exsultábunt Dómino\nossa humiliáta.\nPsalmus 64.\nE decet hymnus Deus in\nSion : * et tibi reddétur\nvotum in Jerusalem.\n\nExáudi oratiónem meam : *\nad te omnis caro véniet.\n\nVerba'iniquórum prævaluérunt Super nos : * et impietátibus nostris tu propitiáberis,\n\nBeátus, quem elegísti, et assumpsisti : * inhabitábit in\nátriis tuis.\n\nReplébimur in bonis domus\ntuæ : * sanctum est templum\ntuum, mirábile in æquitáte.\n\nExáudi nos Deus salutáris\nnoster, * spes ómnium fínium\nterræ, et in mari longe.\n\nPraparans montes in virtute tua, accínctus poténtia : *\nqui conturbas profundum maris, sonum fluctuum ejus.\nTurbabuntur gentes, et timébunt qui hábitant términos a\nsignis tuis : * éxitus matutini\net véspere delectábis.\n\nVisitásti terram, et inebriásti\neam : * multiplicásti locupletáre eam.\n\nFlumen Dei replétum est\naquis, parásti cibum  illórum : * quóniam ita est præparátio ejus.\n\nRivos ejus inébria, multíplica\ngenimina ejus : * in stillicídiis\nejus lætábitur gérminans. :\n\nBenedíces corónæ anni benignitátis tuæ : * et campi tui\nreplebuntur ubertáte.",
+ "chars": 2485,
+ "word_count": 431,
+ "mean_conf": 90.33,
+ "weak_pct": 5.57,
+ "weak_words": [
+  [
+   40.4,
+   "piéntize"
+  ],
+  [
+   15.7,
+   "tua:"
+  ],
+  [
+   15.7,
+   "*"
+  ],
+  [
+   50.4,
+   "lzetítiam"
+  ],
+  [
+   0.0,
+   "sanguinibus"
+  ],
+  [
+   63.6,
+   "saláütis"
+  ],
+  [
+   57.0,
+   "mez:*"
+  ],
+  [
+   55.0,
+   "justí-"
+  ],
+  [
+   34.9,
+   "apéries;*"
+  ],
+  [
+   67.5,
+   "€t"
+  ],
+  [
+   68.2,
+   "cies."
+  ],
+  [
+   55.1,
+   "|"
+  ],
+  [
+   66.9,
+   "aedi-"
+  ],
+  [
+   44.7,
+   "||"
+  ],
+  [
+   55.2,
+   "justítize,"
+  ],
+  [
+   45.0,
+   "||"
+  ],
+  [
+   31.0,
+   "||"
+  ],
+  [
+   31.0,
+   "ossa"
+  ],
+  [
+   61.1,
+   "Verba'iniquórum"
+  ],
+  [
+   57.3,
+   "propitiáberis,"
+  ],
+  [
+   65.3,
+   "Beátus,"
+  ],
+  [
+   53.6,
+   ":"
+  ],
+  [
+   53.6,
+   "*"
+  ],
+  [
+   37.1,
+   "leetábitur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

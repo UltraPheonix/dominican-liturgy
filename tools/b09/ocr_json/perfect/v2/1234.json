@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1234,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "120*  COMNUNE PLURIMORU?\n\nQua vox, qua poterit lingua retéxere\nQuae tu Martyribus munera\npraeparas?\nRubri nam fluido sánguine\nláureis\nDitántur bene fulgidis.\nTE summa Déitas unaque\npóscimus\nUt culpas ábluas, nóxia subtrahas :\nDes pacem fámulis, nos quoque glóriam\nPer cuncta tibi secula. Amen.\n\nY. Lætámini in. Dómino et\nexsultáte justi, alleluia. Rz, Et\ngloriámini omnes recti corde,\nalleluia.\n\nAd Magnificat Ana. Filiae Je--\nrusalem venite, et vidéte Mártyrem cum coróna, qua coronáàvit eum Dóminus in die\nsolemnitátis et lztitize, alleluia, alleidia.\n\nAD MATUTINUM.\n\nInvitatorium. Exsultent in\nDómino Sancti, * Alleluia.\n\nHymnus Sanctórum méritis.,\nut in j. Vesperis, pag. 119*.\n\nIN NOCTURNO,\n\nSuper Psalmos (nisi de pluribus Martyribus Ordinis Prædicatorum fiat Officium) sola\nAna. Tristitia vestra, alleláia,\nvertétur in gáudium, alleluia.\n\nTres Psalmi et E. (nisi de pluribus Martyribus Ordinis Prædicatorum fiat Officium; de\nCommuni plurimorum Martyrum alterius Temporis secundum ordinem Nocturnorum,\nscilicet Dominica, Feria secunda et Feria quinta ex primo Nocturno; Feria tertia et\nFeria sexta ex secundo Nocturno; Feria quarta et Sabbato ex tertio Nocturno.\n\nM MARTYRUM TEMP, PASCH.\n\n(1n festo plurium Martyrum\nOrdinis Predicatorum dican.\ntur super Psalmos tres Anti.\nphonz ex primo Nocturno de\nCommuni plurimorum Marty.\nrum alterius Temporis, addito\nsingulis Antiphonis Alleluia.\nPsalmi verotres ex primo etiam\nNocturno ejusdem Communis\naccipiantur, Post tertiam Antiphonam dicatur Y. Lætámini\nin Dómino. cum Alleluia,\n\nAnte Lectiones dentur Benedictiones secundum  ordinem Nocturnorum,\n\n. j. Pretiósa in conspéctu\nDómini, allelàia, * Mors San.\nctórum ejus, alleluia. Y. In\nconspéctu omnis pópuli ejus. —\nMors Sanctórum ejus, alleluia.\n\nK. ij Tristitia vestra, alleluia, * Convertétur in gáudium, alleluia, alleluia.\nY. Mundus autem gaudébit :\nvos autem contristabimini, sed\ntristitia vestra. — Convertétur\nin gáudium, alleluia, alleláia.\n\nEL dj. Lux perpétua lucébit\nSanctis tuis Dómine, et ætérnitas témporum, * Alleluia,\nalleluia. Y. Lætítia sempitérna\nsuper cápita eórum : gáudium\net lætitiam obtinébunt.— Alleláia, alleluia. Glória. Alleluia,\nalleluia.\n\nAnte Laudes X, Exsultábunt\nSancti in glória, alleluia.\nEH. Lsetabuntur in cubilibus\n\nsuis, alleluia.\nAY LAUDES\nET PER HORAS.\n\nAna Sancti tui et ceteræ\nquatuor ut in Communi Apostolorum Temporis Paschalis,\n\npag. rrs*. Psalmus Dóminus\nregnávit, cum ceteris, pag. 17.\n\n— e ——Ó",
+ "chars": 2444,
+ "word_count": 377,
+ "mean_conf": 85.3,
+ "weak_pct": 13.53,
+ "weak_words": [
+  [
+   26.7,
+   "120*"
+  ],
+  [
+   26.7,
+   " COMNUNE"
+  ],
+  [
+   0.0,
+   "poterit"
+  ],
+  [
+   43.5,
+   "flüido"
+  ],
+  [
+   56.1,
+   "TE"
+  ],
+  [
+   38.9,
+   "secula."
+  ],
+  [
+   59.3,
+   "Lztámini"
+  ],
+  [
+   26.2,
+   "allelüia."
+  ],
+  [
+   54.6,
+   "gloriámini"
+  ],
+  [
+   67.3,
+   "Je--"
+  ],
+  [
+   57.4,
+   "Már-"
+  ],
+  [
+   58.6,
+   "náàvit"
+  ],
+  [
+   48.3,
+   "Dóminus"
+  ],
+  [
+   0.0,
+   "lztitize,"
+  ],
+  [
+   0.0,
+   "alleidia."
+  ],
+  [
+   52.6,
+   "alleláia,"
+  ],
+  [
+   0.0,
+   "E."
+  ],
+  [
+   63.9,
+   "Nocturnorum,"
+  ],
+  [
+   9.8,
+   "——"
+  ],
+  [
+   50.6,
+   "PASCH."
+  ],
+  [
+   10.1,
+   "Predicatorum"
+  ],
+  [
+   54.4,
+   "Anti."
+  ],
+  [
+   50.2,
+   "Marty."
+  ],
+  [
+   0.0,
+   "j."
+  ],
+  [
+   35.4,
+   "allelàia,"
+  ],
+  [
+   55.5,
+   "San."
+  ],
+  [
+   58.6,
+   "lüia,"
+  ],
+  [
+   67.2,
+   "allelüia."
+  ],
+  [
+   68.2,
+   "gaudébit"
+  ],
+  [
+   62.7,
+   "allelüia,"
+  ],
+  [
+   57.3,
+   "alleláia."
+  ],
+  [
+   56.9,
+   "EL"
+  ],
+  [
+   56.9,
+   "dj."
+  ],
+  [
+   59.4,
+   "zetér-"
+  ],
+  [
+   41.9,
+   "Y."
+  ],
+  [
+   38.9,
+   "láia,"
+  ],
+  [
+   50.7,
+   "allelüia."
+  ],
+  [
+   56.7,
+   "alleluia."
+  ],
+  [
+   56.1,
+   "X,"
+  ],
+  [
+   25.5,
+   "allelüia."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.39
+}

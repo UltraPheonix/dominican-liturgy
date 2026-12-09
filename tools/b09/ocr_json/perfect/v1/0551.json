@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 551,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "SABBATO !\n\nJN I. NOCTURNO,\nPsalmus 4.\n\nUM invocárem exaudivit\nC me Deus justitiæ meae : *\nin tribulatióne dilatásti mihi.\nMiserére mei, * et exáudi\noratiónem meam.\nFiliibóminum usquequogravi\ncorde? * ut quid diligitis vanitàtem, et quæritis mendácium?\n\nEt scitóte quóniam mirificávit Dóminus sanctum suum : *\nDóminus exáudiet me cum clamávero ad eum.\n\nIrascimini, et nolite peccáre:*\nquæ dícitis in córdibus vestris,\nin cubilibus vestris compungimini.\n\nSacrificáte sacrificium justitie, * et speráte in Dómino :*\nmulti dicunt : Quis osténdit\n\nnobis bona?\n\nSignátum est super nos lumen vultus tui Dómine : * dedisti lætitiam in corde meo.\n\nA fructu fruménti, vini, et\nólel sui * multiplicáti sunt.\n\nIn pace in idipsum * dórmiam, et requiéscam :\n\nQuóniam tu Dómine singulàriter in spe * constituisti me.\n\nAna. In pace in idipsum dórmiam, et requiéscam.\n\nPsalmus 14.\n\nDomine quis habitábit in\n\n7tabernáculo tuo? * aut\nquis requiéscet in monte sanco tuo?\nQui ingréditur sine mácula, *\net operátur justitiam :\n\nui lóquitur veritátem in\ncde suo, * qui non egit dolum in lingua sua :\n\nec fecit próximo suo ma-\n\"m, * et oppróbrium non ac-\n\"epit advérsus próximos suos.\n\nAd nihilum deductus est in\n\nconspéctu ejus malígnus : *\ntiméntes autem Dóminum gloríficat :\n\nQui jurat próximo suo, et non\ndécipit, * qui pecuniam suam\nnon dedit ad usuram, * et munéraà super innocéntem non\naccépit :\n\nQui facit hæc, * non movébitur in ætérnum.\n\nAna. Habitábit in tabernáculo tuo : requiéscet in monte\nsancto tuo.\n\nPsalmus 15.\n\nConserva me Dómine, quó-\n\nniam sperávi in te, * Dixi\nDómino : Deus meus es tu,\nquóniam bonórum meórum\nnon eges,\n\nSanctis, qui sunt in terra\nejus, * mirificávit omnes voluntátes meas in eis.\n\nMultiplicátæ sunt infirmitátes eórum : * póstea acceleravérunt.\n\nNon congregábo conventicula eórum de sanguinibus : *\nnec memor ero nóminum eórum per lábia mea.\n\nDóminus parshereditátis meae,\net cálicis mei : * tu es, qui restítueshereditátem meam mihl.\n\nFunes cecidérunt mihi in praecláris : * étenim heréditas mea\npreclára est mihi.\n\nBenedicam Dóminum, qui\ntribuit mihi intelléctum : *\nínsuper et usque ad noctem\nincerepuérunt me renes mel.\n\nProvidébam Dóminum in\nconspéctu meo semper : * quóniam a dextris est mihi ne\ncommóvcear,\n\nPropter hoc lætátum est cor\nmeum, et exsultávit lingua\nmea :* insuper et caro mea\nrequiéscet in spe.",
+ "chars": 2331,
+ "word_count": 411,
+ "mean_conf": 88.66,
+ "weak_pct": 7.79,
+ "weak_words": [
+  [
+   69.6,
+   "I."
+  ],
+  [
+   56.3,
+   "justitize"
+  ],
+  [
+   45.4,
+   "vanità-"
+  ],
+  [
+   11.1,
+   "queeritis"
+  ],
+  [
+   50.0,
+   "mendácium?"
+  ],
+  [
+   51.1,
+   "Irascimini,"
+  ],
+  [
+   4.0,
+   "nolite"
+  ],
+  [
+   1.7,
+   "sacrificium"
+  ],
+  [
+   59.5,
+   "€"
+  ],
+  [
+   58.1,
+   "nobis"
+  ],
+  [
+   59.5,
+   "lzetitiam"
+  ],
+  [
+   39.0,
+   "ólel"
+  ],
+  [
+   0.0,
+   "idipsum"
+  ],
+  [
+   57.0,
+   "constituisti"
+  ],
+  [
+   0.0,
+   "Aia."
+  ],
+  [
+   66.1,
+   "7tabernáculo"
+  ],
+  [
+   36.4,
+   "justitiam"
+  ],
+  [
+   53.7,
+   "ui"
+  ],
+  [
+   64.5,
+   "in"
+  ],
+  [
+   69.5,
+   "\"m,"
+  ],
+  [
+   32.5,
+   "\"epit"
+  ],
+  [
+   51.1,
+   "nihilum"
+  ],
+  [
+   51.0,
+   "super"
+  ],
+  [
+   46.3,
+   "meae,"
+  ],
+  [
+   49.7,
+   "preclára"
+  ],
+  [
+   35.4,
+   "Benedicam"
+  ],
+  [
+   69.3,
+   "incerepuérunt"
+  ],
+  [
+   50.3,
+   "mel."
+  ],
+  [
+   59.7,
+   "ne"
+  ],
+  [
+   65.3,
+   "commóvcear,"
+  ],
+  [
+   27.1,
+   "leetátum"
+  ],
+  [
+   65.2,
+   ":*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

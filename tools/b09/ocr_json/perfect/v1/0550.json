@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 550,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "464 SABBATO\n\nSuper Psalmos Ana. Christus\nfactus est pro nobis obédiens\nusque ad mortem, mortem autem crucis.\n\nNon dicatur Capitulum, nec\nResponsorium nec Versiculus;\nsed finita post Psalmos Antiphona, prosternant se omnes,\net dicto Pater noster. secreto,\nConventus mediocri voce alternatim dicat Psalmum 5o.\nMiserére mei Deus., pag. 458.\n\nDeinde, absque Dóminus vobíscum. et absque Orémus,\ndicatur Oratio.\n\nESPICE, quæsumus Dómi-\n\nne, super hanc familiam\ntuam : pro qua Dóminus noster Jesus Christus non dubitávit mánibus tradi nocéntium,\net crucis subíre torméntum.\n\nPater noster. secreto,\n\nAD VESPERAS.\n\nFratres prostrati super formas, dicto Pater noster., sur.\nBant; et postquam versis ad\nAltare vultibus se signaverint, Psalmus Crédidi. et ceteri\ncum suis Antiphonis ut heri,\nPAg. 444. tractim et mediocri\nvoce dicantur.\n\nAd Magnificat Ana. Cum accepísset acétum, dixit : Consummátum est. Et inclináto\ncápite trádidit spiritum,\n\nFinita post Canticum Antiphona, prosternant se omnes,\n*t dicto Pater noster, secreto,\nConventus mediccri voce alternatim dicat Psalmum 50.\nMiserére mei Deus,, pag. 4z8.\n\nDeinde, absque Dóminus vobiscum. et absque Orémus.,\ndicatur Oratio. -\nESPICE, quaesumus Dómine, super hanc famíliam\ntuam : pro qua Dóminus noster Jesus Christus non dubitáM á\nSANCTO.\n\nvit mánibus tradi Tocéntium\net crucis subire torméntum, '\nPater noster. secreto,\n\nAD COMPLETORIUN.\nFratres prostrati super for.\nmas, dicto Pater noster., sur.\ngant, et postquam se Signave.\nrint, dicant quatuor Psalmos\nconsuetos voce mediocri.\nFinito Psalmo Ecce nunc,,\ncontinuo dicatur Canticum\nNunc dimíttis, et Ana. Christus factus est pro nobis obcdiens usque ad mortem, mortem autem crucis,\nDicta post Psalmos et Canti.\ncum Ana Christus factus est,,\nut supra, prosternant se omnes,\net dicto Pater noster. secreto,\nConventus mediocri voce al.\nternatim dicat Psalmum so\nMiserére mei Deus., pag. 4s8.\nDeinde, absque Dóminus vobíscum. et absque Orémus,\ndicatur Oratio.\nESPICE, quaesumus Dómine, super hanc familiam\ntuam : pro qua Dóminus noster Jesus Christus non dubitávit mánibus tradi nocéntium,\net crucis.subire torméntum. -\nPater noster. et Credo in\nDeum. secreto. :\nBenedictio non datur, omittitur Ana Salve Regiína., nec\naspergitur Aqua benedicta.\n\nSABBATO SANCTO.\nAD MATUTINUM.\nFacto signo a Przelato, proSternant se Fratres; et dicto\nPater noster. et Credo in\nDeum., facto signo surgant;\n*t postquam versis ad Altare\nvultibus signaverint se, statim\nincipiatur\n\nHn\"",
+ "chars": 2460,
+ "word_count": 389,
+ "mean_conf": 90.08,
+ "weak_pct": 8.23,
+ "weak_words": [
+  [
+   37.4,
+   "5o."
+  ],
+  [
+   0.0,
+   "Orémus,"
+  ],
+  [
+   12.9,
+   "quzesumus"
+  ],
+  [
+   30.0,
+   "nocéntium,"
+  ],
+  [
+   68.5,
+   "secreto,"
+  ],
+  [
+   47.9,
+   "sur."
+  ],
+  [
+   54.7,
+   "Bant;"
+  ],
+  [
+   52.6,
+   "Afia."
+  ],
+  [
+   21.7,
+   "spiritum,"
+  ],
+  [
+   69.1,
+   "Deus,,"
+  ],
+  [
+   66.5,
+   "4z8."
+  ],
+  [
+   38.1,
+   "biscum."
+  ],
+  [
+   58.6,
+   "famíliam"
+  ],
+  [
+   46.5,
+   "M"
+  ],
+  [
+   0.0,
+   "á"
+  ],
+  [
+   23.0,
+   "Tocéntium"
+  ],
+  [
+   36.3,
+   "subire"
+  ],
+  [
+   24.8,
+   "COMPLETORIUN."
+  ],
+  [
+   49.8,
+   "gant,"
+  ],
+  [
+   67.3,
+   "nunc,,"
+  ],
+  [
+   48.1,
+   "obc-"
+  ],
+  [
+   58.1,
+   "cst,,"
+  ],
+  [
+   69.2,
+   "ut"
+  ],
+  [
+   69.2,
+   "supra,"
+  ],
+  [
+   68.3,
+   "so"
+  ],
+  [
+   67.5,
+   "4s8."
+  ],
+  [
+   61.0,
+   "Dómi-"
+  ],
+  [
+   54.2,
+   "-"
+  ],
+  [
+   50.3,
+   ":"
+  ],
+  [
+   64.2,
+   "Ana"
+  ],
+  [
+   57.2,
+   "Credo"
+  ],
+  [
+   51.1,
+   "Hn\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

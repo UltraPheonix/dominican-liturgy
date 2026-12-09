@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1400,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "94* COMMUNE UNIUS\n\nLéctio sancti Evangélii\nsecundum Matthaeum.\nLectio vij. Cap. 13.\n\nN illo témpore : Dixit Jesus\n\ndiscipulis suis parábolam\nhanc : Símile est regnum cælórum thesáuro abscóndito in\nagro : quem qui ínvenit homo,\nabscóndit, et præ gáudio illíus\nvadit, et vendit univérsa quæ\nhabet, et emit agrum illum.\nEt réliqua.\n\nHomilía sancti Gregórii Papce.\nHomil. rr. in Evang.)\nCaos regnum, fratres\ncaríssimi, idcirco terrénis\nrebus símile dicitur, ut ex his,\nqua ánimus novit, surgat ad\nincógnita, quæ non novit\nquátenus exémplo visibílium\nse ad invisibília rápiat, et per\nea, quæ usu didicit, quasi confricátus incaléscat : ut per hoc,\nquod scit notum diligere,discat\net incógnita amáre. Eccc enim\nccelórum regnum thesáuro abscóndito in agro comparátur.\nQua in re notándum est, quod\ninvéntus thesáurus abscónditur, ut servétur : quia studium\ncæléstis desidérii a malígnis\nspiritibus custodíre non sufficit, qui hoc ab humánis láudibus non abscóndit. In præsénti\nétenim vita quasi in via sumus,\nqua ad pátriam pérgimus : maligni autem spíritus iter nostrum quasi quidam latrunculi\nÓbsident.\n\n.. vij. Audivi vocem de celo\nveniéntem : veníte omnes virgines sapientíssimæ, * Oleum\nrecóndite in vasis vestris, dum\nsponsus advénerit. X. Média\nnocte clamor factus est : Ecce\nsponsus venit. — Oleum recóndite.\n\n:\ni\nÓÀÓM\nVIRGINIS MARTYRIS.\n\nLectio viij.\nEPR/EDARI ergo desiderat\nqui thesáurum publice por.\n\ntat in via. Hoc autem dico\nnon ut próximi Ópera nostra\nbona non vídeant : sed ut sic\nsit opus in publico, quátenus\ninténtio máneat in OCciulto,\n\nRursum cæléste regnum nego.\ntiatóri hómini símile dícitur,\nqui bonas margaritas querit,\nsed unam pretiósam Ínvenit,\nquam vidélicet invéntam, ómnia vendens, emit : quia qui\ncceléstis vitae dulcédinem, in\nquantum possibilitas admittit,\nperfécte cognóverit : ea, quæ\nin terrénis amáverat, libénter\ncuncta derelínquit.\n\nHr. viij. Veni elécta mea, et\nponam in te thronum meum :\n* Quia concupivit rex spéciem\ntuam. Y. Spécie tua et pulchritudine tua inténde, próspere\nprocéde, et regna. — Quia\nconcupívit rex.\n\nLectio ix.\n\nRc per Salomónem dicitur : Fortis est ut mors diléctio : quia sicut mors corpus\nintérimit, sic ab amóre rerum\ncorporálium ætérnæ vitæ cáritasoccidit. Nam quem perfécte\nabsorbuerit, ad terréna foris\ndesidéria velut insensibilem\nreddit. Nec enim Sancta hæc,\ncujus hódie natalítia celebrámus, mori pro Dómino potuisset in córpore, si prius a terrénis desidériis mórtua non fuisset in mente. Eréctus namque\nin virtutis culmine ánimus torménta despéxit, praemia calcávit. Quid inter hæc nos barbáti et débiles dícimus, qui ire\nad regna cæléstia puéllas per\nferrum vidémus, quos ira si-",
+ "chars": 2647,
+ "word_count": 434,
+ "mean_conf": 89.38,
+ "weak_pct": 7.14,
+ "weak_words": [
+  [
+   0.0,
+   "discipulis"
+  ],
+  [
+   16.4,
+   "cze-"
+  ],
+  [
+   61.4,
+   "quae"
+  ],
+  [
+   46.3,
+   "Papce."
+  ],
+  [
+   60.0,
+   "Homil."
+  ],
+  [
+   14.7,
+   "Caos"
+  ],
+  [
+   47.5,
+   "quae"
+  ],
+  [
+   69.3,
+   "ccelórum"
+  ],
+  [
+   48.0,
+   "ceeléstis"
+  ],
+  [
+   53.5,
+   "a"
+  ],
+  [
+   64.5,
+   "Óbsident."
+  ],
+  [
+   0.0,
+   ".."
+  ],
+  [
+   32.5,
+   "celo"
+  ],
+  [
+   44.8,
+   ":"
+  ],
+  [
+   0.0,
+   "ÓÀÓM"
+  ],
+  [
+   49.6,
+   "desiderat"
+  ],
+  [
+   64.7,
+   "püblice"
+  ],
+  [
+   43.5,
+   "máneat"
+  ],
+  [
+   62.9,
+   "OCciülto,"
+  ],
+  [
+   60.7,
+   "czeléste"
+  ],
+  [
+   59.7,
+   "margaritas"
+  ],
+  [
+   31.0,
+   "querit,"
+  ],
+  [
+   68.5,
+   "cceléstis"
+  ],
+  [
+   2.1,
+   "vitae"
+  ],
+  [
+   59.4,
+   "quz"
+  ],
+  [
+   37.1,
+   "Hr."
+  ],
+  [
+   61.0,
+   "ct"
+  ],
+  [
+   52.7,
+   "Rc"
+  ],
+  [
+   41.4,
+   "dici-"
+  ],
+  [
+   26.2,
+   "si-"
+  ],
+  [
+   56.6,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 528,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "442 FERIA V. IN\n\nItem Fratres qui sunt ante\ngradus cantent Versum : Qui\npassurus advenísti propter\nnos. Et Chorus dicat : Christe\neléison.\n\nItem Fratres ante gradus\nY. Qui expánsis in cruce mánibus traxisti ómnia ad te saecula. Item Chorus : Christe\neléison.\n\nItem Fratres ante gradus\nV. Qui prophétice prompsísti :\nEro mors tua, o mors. Item\nChorus : Christe eléison.\nDeinde duo Fratres in medio\nChori stantes dicant : Dómine\nmiserére. Et Chorus respondeat : Christus Dóminus factus\nest obédiens usque ad mortem.\nItem Fratres ante gradus dicant : Kyrie eléison. Et Chorus : Kyrie eléison. Et Fratres\nante gradus : Kyrie eléison.\nDeinde duo Fratres in medio\nChori stantes dicant : Dómine\nmiserére. Et Chorus respondeat : Christus Dóminus factus\nest obédiens usque ad mortem.\nItem Fratres ante gradus dicant alta voce : Mortem autem\ncrucis.\n\nInterim dum hæc cantantur,\nFratres stent versi ad Altare.\nFinito Versu Mortem autem\ncrucis, prosternant se omnes,\net dicto Pater noster. secreto,\nConventus mediocri voce alternatim dicat Psalmum 5o.\nMiserére mei Deus., pag. 437.\nDeinde, absque Dóminus vobiíscum. et absque Orémus.,\ndicatur Oratio.\n\nESPICE, quaesumus Dómi-\n\nne, super hanc famíliam.\ntuam: pro qua Dóminus noster\nJesus Christus non dubitávit\nmánibus tradi nocéntium, et\ncrucis subire torméntum.\nCENA DOMINI.\n\nNon dicatur Qui tecum., ne\nque Amen., neque Benedic.\nmus Dómino., neque Fidi.\nlium.; sed dicto post Oratio.\nnem Pater noster., facto signo\nsurgant omnes, et sic termi.\nnentur Matutinae hoc triduo.\n* Hac die non fiant prostra.\ntiones ad Horas, propter so.\nlemnitatem Cenæ, nisi in hac\n\nHora Laudum tantum.\n\n* Usque ad Completorium\nSabbati exclusive, non dicatur\nDeus in adjutórium. in prin.\ncipio Horarum; nec Convérte\nnos. ad Completorium; nec\nGlória Patri in fine Psalmorum et Canticorum, nisi in\nVesperis Sabbati; nec Capitulum, nec Hymnus, nec Ey. nec\nVersiculus, nec Dóminus vobíscum., nec Orémus., nec Qui\ntecum vivit., nec Benedicámus\nDómino., nec Fidélium. post\nHoras. More tamen solito dicatur Pater noster.\n\n* Antiphonæ vero Salve Regina. et Pie Pater Domínice.\ncum Versiculis et Orationibus\nin terminatione Horarum dici\nsolitis omittantur usque ad\nPascha exclusive.\n\nAD PRIMAM.\n\nDicto Pater noster. et Credo\nin Deum., postquam versis\nvultibus ad Altare Fratres se\nsignaverint, dicantur tres Psalmi consueti absque Glória Patri.\n\nSuper Psalmos Ana. Christus\nfactus est pro nobis obédiens\nusque ad mortem, mortem\nautem crucis. ,\n\nDicta post Psalmos Antiphona, absque Kyrie eléison. et\nPrecibus, et sine Psalmo Mi-\n\nserére, dicatur\nMd",
+ "chars": 2556,
+ "word_count": 419,
+ "mean_conf": 92.26,
+ "weak_pct": 5.25,
+ "weak_words": [
+  [
+   69.0,
+   "advenísti"
+  ],
+  [
+   52.4,
+   "traxisti"
+  ],
+  [
+   0.2,
+   "sae-"
+  ],
+  [
+   69.2,
+   "haec"
+  ],
+  [
+   43.9,
+   "5o."
+  ],
+  [
+   38.6,
+   "biíscum."
+  ],
+  [
+   69.0,
+   "quaesumus"
+  ],
+  [
+   58.8,
+   "famíliam."
+  ],
+  [
+   29.5,
+   "subire"
+  ],
+  [
+   35.4,
+   "————"
+  ],
+  [
+   52.5,
+   "ne"
+  ],
+  [
+   0.0,
+   "Benedic."
+  ],
+  [
+   31.4,
+   "Dómino.,"
+  ],
+  [
+   65.3,
+   "Fidi."
+  ],
+  [
+   65.3,
+   "noster.,"
+  ],
+  [
+   65.3,
+   "facto"
+  ],
+  [
+   52.1,
+   "Cenze,"
+  ],
+  [
+   51.0,
+   "prin."
+  ],
+  [
+   61.4,
+   "Ey."
+  ],
+  [
+   52.5,
+   "Aia."
+  ],
+  [
+   64.1,
+   "Mi-"
+  ],
+  [
+   34.2,
+   "Md"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.52
+}

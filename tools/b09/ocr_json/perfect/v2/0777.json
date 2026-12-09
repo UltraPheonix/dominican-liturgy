@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 777,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "nt]\nDIE XV. AUGUSTI. IN .\n\nE\n\nEtenim corréxit orbem terrae\nqui non commovébitur : * judicábit pópulos in æquitáte.\n\nLxeténtur caeli, ét exsultet terra, * commoveátur mare, et\nplenitido ejus : * gaudébunt\ncampi, et ómnia, quæ in eis\nsunt.\n\nTunc exsultábunt ómnia ligna\nsilvárum a fácie Dómini, quia\nvenit : * quóniam venit judicáre terram.\n\nJudicábit orbem — terrae in\næquitáte, * et pópulos in veritáte sua.\n\nAna. Veni in hortum meum\nsoror mea sponsa: méssui myrtham meam cum aromátibus\nmeis.\n\nPsalmus 96.\n\nOMINUS regnávit, exsultet\nterra : * leténtur ínsulae\nmultæ,\n\nNubes, et caligo in circuitu\nejus : * justitia, et judicium\ncorréctio sedis ejus.\n\nIgnis ante ipsum præcédet, *\net inflammábit in circuitu ini-\n\nmicos ejus.\n\nIlluxérunt fulgura ejus orbi\nterrae : * vidit, et commóta est\nterra.\n\nMontes, sicut cera fluxérunt\na fácie-Dómini : * a fácie Dómini omnis terra, -\nAnnuntiavérunt cœli justíuam ejus : * et vidérunt omnes pópuli glóriam ejus.\nConfundántur omnes, qui\nadórant sculptilia : * et qui\ngloriántur in simulácris suis.\n\n' Adoráte eum omnes Angeli\n\nEjus : * audivit, et lætáta est\nion,\n\n-Et exsultavérunt filiæ Ju-\n\n*,* propter judícia tua Dómine :\n\nm A. Roni NR\n\nQuóniam tu Dóminus altíssimus super omnem terram : *\nnimis exaltátus es super omnes deos.\n\nQui diligitis Dóminum, odíte\nmalum : * custódit Dóminus\nánimas sanctórum suórum, de\nmanu peccatoris  liberábit\nCOS,\n\nLux orta est justo, * et rectis\ncorde laetitia.\n\nLaetámini justi in Dómino : *\net confitémini memóriæ sanctificatiónis ejus.\n\nAna. Comédi favum cum\nmelle meo, bibi vinum meum\ncum lacte meo,\n\nPsalmus 97.\nCantate Dómino cánticum\nnovum : * quia mirabilia\nfecit.\n\nSalvávit sibi déxtera ejus : *\net bráchium sanctum ejus.\n\nNotum fecit Dóminus salutáre suum : * in conspéctu\ngéntium revelávit justitiam\nsuam.\n\nRecordátus est misericórdiæ\nsuz, * et veritátis suæ dómui\nIsrael.\n\nVidérunt omnes términi terræ * salutàre Dei nostri.\nJubiláte Deo omnis terra : *\ncantáte, et exsultáte, et psállite.\n\nPsálite Dómino in cíthara,\nin cithara et voce psalmi : *\nin tubis ductilibus, et voce\ntubæ córneæ,\n\nJubiláte in conspéctu regis\nDómini : * moveátur mare, et\nplenitádo ejus : * orbis terrárum, et qui hábitant in eo.\n\nFlimina plaudent manu, * simul montes exsultábunt a conspéctu Dómini : * quóniam\nvenit judicáre terram.",
+ "chars": 2296,
+ "word_count": 408,
+ "mean_conf": 87.79,
+ "weak_pct": 10.78,
+ "weak_words": [
+  [
+   34.4,
+   "nt]"
+  ],
+  [
+   40.4,
+   "E"
+  ],
+  [
+   66.1,
+   ":"
+  ],
+  [
+   68.6,
+   "Lxeténtur"
+  ],
+  [
+   43.9,
+   "caeli,"
+  ],
+  [
+   64.6,
+   "campi,"
+  ],
+  [
+   64.6,
+   "et"
+  ],
+  [
+   68.3,
+   "quae"
+  ],
+  [
+   52.1,
+   "ligna"
+  ],
+  [
+   54.7,
+   ":"
+  ],
+  [
+   49.0,
+   "zquitáte,"
+  ],
+  [
+   57.0,
+   "tham"
+  ],
+  [
+   62.4,
+   "leténtur"
+  ],
+  [
+   55.6,
+   "inflammábit"
+  ],
+  [
+   48.3,
+   "Illuxérunt"
+  ],
+  [
+   65.4,
+   ":"
+  ],
+  [
+   65.4,
+   "*"
+  ],
+  [
+   62.4,
+   "justí-"
+  ],
+  [
+   58.5,
+   "|"
+  ],
+  [
+   58.5,
+   "'"
+  ],
+  [
+   24.0,
+   "Ejus"
+  ],
+  [
+   35.2,
+   "lzetáta"
+  ],
+  [
+   46.9,
+   "filize"
+  ],
+  [
+   47.7,
+   "m"
+  ],
+  [
+   20.4,
+   "A."
+  ],
+  [
+   14.8,
+   "Roni"
+  ],
+  [
+   12.5,
+   "NR"
+  ],
+  [
+   51.7,
+   "R.,"
+  ],
+  [
+   6.4,
+   "diligitis"
+  ],
+  [
+   0.0,
+   "peccatoris"
+  ],
+  [
+   56.0,
+   " liberábit"
+  ],
+  [
+   43.1,
+   "laetitia."
+  ],
+  [
+   69.8,
+   "Laetámini"
+  ],
+  [
+   69.3,
+   ":"
+  ],
+  [
+   69.3,
+   "*"
+  ],
+  [
+   56.9,
+   "Ana."
+  ],
+  [
+   53.2,
+   "97."
+  ],
+  [
+   27.2,
+   "salutàre"
+  ],
+  [
+   37.9,
+   "cithara"
+  ],
+  [
+   69.7,
+   "tubze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

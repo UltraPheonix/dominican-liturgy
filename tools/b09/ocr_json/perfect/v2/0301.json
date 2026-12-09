@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 301,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "INFRA HEBDI, DOM, I. PO:\n\nlam, quia Deus suscéptor meus\nes : * Deus meus misericórdia\nmea. Y. Eripe me de inimicis\nmeis Deus meus : et ab insurgéntibus in me libera me. —\nDeus meus. Glória Patri. Deus\nmeus.\n\nIn Laudibus, Psalmi et Ari\nut in Psalterio, pag. 81.\n\nAd Vesperas, Psalmi et Afze\nut in Psalterio, pag. 154.\n\nFERIA QUINTA.\n\nAd Matutinum, Invitatorium,\nPsalmi, Atze et Y. ut in Psalterio, pag. 85.\n\nDe libro primo Regum.\n\nLectio j. Cap. 5.\n\nT dixit Dóminus ad Samuélem: Ecceegofácio verbum\nin Israel! : Quod quicumque'\naudierit, tínntent ambae aures\nejus. In die illa suscitábo\nadvérsum Heli ómnia quæ\nlocutus sum super domum\nejus : incípiam, et complébo.\nPriedixi enim ei quod judica-\nturus essem domum ejus in\nstérnum, propter iniquitátem,\n*o quod nóverat indigne ágere\nfilios suos, et non corripuerit\n*os,\n\nR.. j. Deus in te sperávi, Dómine non confundar in ætérnum : in tua justitia * Libera\nme, et éripe me. Y. Esto mihi\nin Deum protectórem, et in\nlecum munitum : ut salvum\nme fácias, — Libera,\n\nLectio ij.\n[^crRcCO jurávi dómui Heli\nquod non expiétur iníquitas\n\nOnlus ejus víctimis et munéribus usque in ætérnum. Dormivit autem. Sámuel usque\n\n—\n\nmane, aperuitque óstia domus\nDómini Et Sàáàmuel timébat\nindicáre visiónem Heli. Vocávit ergo Heli Samuélem, et\ndixit : Sámuel fili mi? Qui\nrespóndens ait : Præsto sum.\n\n. ij; Repleátur os meum\nlaude, ut hymnum dicam glórige tuae, tota die magnificéntiæ tuæ. Noli me projicere in\ntémpore senectutis : cum defécerit virtus mea, * Deus ne\nderelinquas me. Y. Deus ne\nelongéris a me : Deus meus\nin auxilium meum réspice. —\n\nDeus ne derelínquas me.\nLectio iij.\n\nE: interrogávit eum : Quis\n\nest sermo, quem locutus\nest Dóminus ad te? oro te ne\nceláveris me. Hæc fáciat tibi\nDeus, et hæc addat, si abscónderis a mesermónem ex ómnibus verbis, que dicta sunt tibi.\nIndicávit itaque ei Sámuel\nunivérsos sermónes, et non\nabscóndit ab eo. Et ille respón-\ndit : Dóminus est : quod bonum\nest in óculis suis fáciat.\n\nE. iij. Gaudébunt lábia mea\ndum cantávero tibi : * Et ánima mea, quam redemísti Dómine. Y. Sed et lingua mea\nmeditábitur justítiam tuam,\ntota die laudem tuam. — Et.\nGlória Patri. Et.\n\nIn Laudibus, Psalmi et Anz\nut in Psalterio, pag. 96.\n\nAd Vesperas, Psalmi et Anæ\nut in Psalterio, pag. 135.\n\nFERIA SEXTA.\nAd Matutinum, Invitatorium,\nPsalmi, Anc et Y. prout in\nPsalterio, pag. 98.",
+ "chars": 2341,
+ "word_count": 431,
+ "mean_conf": 89.69,
+ "weak_pct": 6.73,
+ "weak_words": [
+  [
+   55.8,
+   "HEBDI,"
+  ],
+  [
+   69.1,
+   "Ari"
+  ],
+  [
+   30.9,
+   "Atze"
+  ],
+  [
+   66.7,
+   "5."
+  ],
+  [
+   28.9,
+   "Israel!"
+  ],
+  [
+   32.5,
+   "quicümque'"
+  ],
+  [
+   51.1,
+   "tínntent"
+  ],
+  [
+   66.9,
+   "locütus"
+  ],
+  [
+   54.3,
+   "Priedixi"
+  ],
+  [
+   38.9,
+   "türus"
+  ],
+  [
+   0.0,
+   "stérnum,"
+  ],
+  [
+   33.2,
+   "€os,"
+  ],
+  [
+   55.6,
+   "R.."
+  ],
+  [
+   65.9,
+   "me"
+  ],
+  [
+   68.3,
+   "fácias,"
+  ],
+  [
+   0.2,
+   "[^crRcCO"
+  ],
+  [
+   0.0,
+   "Onlus"
+  ],
+  [
+   39.2,
+   "—"
+  ],
+  [
+   32.7,
+   "Sàáàmuel"
+  ],
+  [
+   36.3,
+   "projicere"
+  ],
+  [
+   1.5,
+   "senectutis"
+  ],
+  [
+   56.0,
+   "E:"
+  ],
+  [
+   39.0,
+   "addat,"
+  ],
+  [
+   39.0,
+   "si"
+  ],
+  [
+   0.0,
+   "que"
+  ],
+  [
+   44.9,
+   "E."
+  ],
+  [
+   69.6,
+   "Anz"
+  ],
+  [
+   32.5,
+   "An:e"
+  ],
+  [
+   60.8,
+   "Anc"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

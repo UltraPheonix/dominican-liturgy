@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 753,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "np eR\nIN COMPASSION]\n\nNe derelinquas me Dómine\nDeus meus : * ne discésseris a |.\nme. j -—\nInténde in adjutórium me-|\num, * Dómine Deus salutis\nmee\n\nAna. Dómine, ante te omne\ndesidérium meum : et gémitus\nmeus a te non est abscónditus.\n\nPsalmus 38.\n\nixi: Custódiam — vias\nmeas : * ut non delínquam\ninlingua mea.\n\nPósui ori meo custódiam, *\ncum consisteret peccátor advérsum me.\n\nObmutui, et humiliátus sum,\net silui a bonis : * et dolor\nmeus renovátus est.\n\nConcáluit cor meum intra\nme:*et in meditatióne mea\nexardéscet ignis.\n\nLocutus sum in lingua mea :*\nKotum fac mihi Dómine finem\nmeum.\n\nEt numerum diérum meórum\nquis est : * ut sciam quid desit\nmihi.\n\nEcce mensurábiles posuisti\ndies meos : * et substántia mea\ntamquam níhilum ante te.\n\nVerumtamen univérsa vánitas, * omnis homo vivens.\n\nVerumtamen in imágine pertránsit homo : * sed et frustra.\nconturbátur.\n\nhesaurizat : * et ignórat cui\ncongregábit ea.\n\nEt nunc quæ est exspectátio\nmea? nonne Dóminus? * et\nsubstántia mea apud te est.\n\nÀb ómnibus  iniquitátibus\nmeis érne me : * oppróbrium\nInsipiénti dedisti me.\n\nObmutui, et non apérui os\nmeum, quóniam tu fecísti : *\namove a me plagas tuas.\nE f. MARLE V, 667\n\nA fortitudine manus tucze ego\ndeféci in increpatiónibus : *\npropter iniquitátem corripuísti\nhóminem.\n\nEt tabéscere fecisti sicut aráneam ánimam ejus : * verumtamen vane conturbátur\nomnis homo.\n\nExáudi  oratiónem meam\nDómine, et deprecatiónem\nmcam : * áuribus pércipe lácrimas meas.\n\nNe síleas : quóniam ádvena\nego sum apud te, et peregrinus, * sicut omnes patres\nmei.\n\nRemítte mihi, ut refrigerer\npriusquam ábeam, * et ámplius\nnon ero.\n\nAna. Obmutui, et non apérui os meum, quóniam tu fecisti : ámove a me plagas tuas.\n\nPsalmus 41.\n\nUEMADMODUM desiderat\nQ cervus ad fontes aquárum : * ita desiderat ànima\nmea ad te Deus.\n\nSitivit ànima mea ad Deum\nfortem vivum : * quando véniam et apparébo ante fáciem\nDei?\n\nFuérunt mihi lácrimae meae\npanes die ac nocte : * dum\ndicitur mihi quotidie : Ubi est\nDeus tuus?\n\nHæc recordátus sum, et effudi in me ánimam meam : *\nquóniam transíbo in locum fabernáculi admirábilis, usque\nad domum Dei :\n\nIn voce exsultatiónis, et. confessiónis : * sonus epulántis.\n\nQuare tristis es ánima mea? *\net quare conturbas me?\n\nSpera in Deo, quóniam adhuc\nconfitébor illi : * salutáre vultus mei, et Deus meus.",
+ "chars": 2298,
+ "word_count": 418,
+ "mean_conf": 89.21,
+ "weak_pct": 6.94,
+ "weak_words": [
+  [
+   25.8,
+   "np"
+  ],
+  [
+   9.7,
+   "eR"
+  ],
+  [
+   17.1,
+   "-—"
+  ],
+  [
+   55.0,
+   "Inténde"
+  ],
+  [
+   54.0,
+   "mee"
+  ],
+  [
+   46.3,
+   "|"
+  ],
+  [
+   23.1,
+   "Ana."
+  ],
+  [
+   53.9,
+   "ixi:"
+  ],
+  [
+   54.4,
+   "delínquam"
+  ],
+  [
+   37.0,
+   "consisteret"
+  ],
+  [
+   39.6,
+   "silui"
+  ],
+  [
+   54.5,
+   "me:*et"
+  ],
+  [
+   68.3,
+   "ignis."
+  ],
+  [
+   58.7,
+   "frustra."
+  ],
+  [
+   0.0,
+   "hesaurizat"
+  ],
+  [
+   56.4,
+   "congregábit"
+  ],
+  [
+   58.5,
+   "Àb"
+  ],
+  [
+   40.5,
+   "meum,"
+  ],
+  [
+   42.8,
+   "amove"
+  ],
+  [
+   60.8,
+   "corripuísti"
+  ],
+  [
+   54.2,
+   " oratiónem"
+  ],
+  [
+   41.6,
+   "non"
+  ],
+  [
+   49.7,
+   "Ana."
+  ],
+  [
+   67.4,
+   "cisti"
+  ],
+  [
+   54.8,
+   "ànima"
+  ],
+  [
+   54.9,
+   "Sitivit"
+  ],
+  [
+   30.5,
+   "meae"
+  ],
+  [
+   50.8,
+   "exsultatiónis,"
+  ],
+  [
+   56.4,
+   "ánima"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

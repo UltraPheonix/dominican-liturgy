@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 420,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "338 DOMINICA 1X. POST (\n\nQuid miráris, si Deus ignóscit, quando ipse se agnóscit?\nDénique de Phariseeo et Publicáno accepisti controvérsiam : audi senténtiam. Audisti supérbum accusatórem, audisti reum humilem : audi nunc\njudicem. Amen dico vobis, descéndit justificátus Publicánus\nille de templo magis quam ille\nPhariseus. Quiris quare?\nAudi quare. Quia omnis, qui\nsc exáltat, humiliábitur : et qui\nse humiliat, exaltábitur.\n\nAd Benedictus Ana. Duo hómines ascendérunt in templum\nut orárent, unus Pharisæus, et\nalter Publicánus : descéndit\nhic justificátus in domum suam\nab illo, alleluia,\n\nOratio.\n\nDeus, qui omnipotéutiam\n\ntuam parcéndo máxime et\nmiserándo maniféstas; multiplica super nos misericórdiam\ntuam : ut ad tua promissa\ncurréntes, caeléstium bonórum\nfácias esse consórtes. Per.\n\nAd Magnificat Ana. Stans\na longe Publicánus nolébat\nóculos ad cœlum leváre : sed\npercutiébat pectus suum, dicens : Deus propitius esto mihi\npeccatóri.\n\nDOMINICA IX.\nPOST OCTAVAM TRINITATIS,\nOratio.\nOmnipotens sempitérne\nDeus, qui abundántia pictátis tuæ et mérita supplicum\nexcédis et vota; effunde super\nnos misericórdiam tuam : ut\ndimittas quæ consciéntia métut, et adjicias quod orátio\nnon praesumit. Per.\nOCTAVAM TRINITATIS,\n\njj IN H. NOCTURNO,\nDe Epistola beáti Pauli\nApóstoli ad Hebræos.\nLectio iv. Cap. r1,\nCpDpE qui vocátur Abraham\nobedivit in locum exire,\n' quem accepturus erat in here-\n: ditátem : et éxiit, nésciens quo\n,iret. Fide demorátus est in\n, terra repromussiónis, tamquam\njin aliéna, in cásulis babitándo\n: cum Isaac, et Jacob coherédibus repromissiónis ejusdem.\nExspectábat enim fundaménta\nhabéntem civitátem : cujus\nártifex, et cónditor Deus.\nLectio v.\n\nIDE et ipsa Sara stérilis\nE virtutem in conceptiónem\nséminis accépit, étiam præter\ntempus ætátis : quóniam fidélem crédidit esse eum, qui re-\n; promíserat. Propter quod et\nab uno órti sunt (et hoc emórtuo) tamquam sidera cæli in\nmultitudinem, et sicut aréma,\nquæ est ad oram maris, innu-\n'merábilis, Juxta fidem defun--\ncti sunt omnes isti, non acce-\nptis repromissiónibus, sed a\nlonge eas aspiciéntes, et salu-\ntántes, et confiténtes, quia peregrini, et hóspites sunt super\n\nj terram. ^\n\nLectio vj. j\n\nUi enim hæc dicunt, 5k\ngnificant se pátriam n\nquirere. Et si quidem ipsius\nmeminíssent de qua exiérunt,\n habébant utique ternpus reverténdi. Nunc autem meliórem\náppetunt, id est, cceléstem.\nIdeo non confunditur Detus\nvecári Deus eórum : parar!\nenim illis civitátem. Fide ób-\ntulit Abraham Isaac, cum tet-\n\ntarétur, et unigénitum offeren d",
+ "chars": 2510,
+ "word_count": 414,
+ "mean_conf": 86.6,
+ "weak_pct": 11.84,
+ "weak_words": [
+  [
+   69.9,
+   "Phariseeo"
+  ],
+  [
+   55.4,
+   "accepisti"
+  ],
+  [
+   38.2,
+   "senténtiam."
+  ],
+  [
+   37.4,
+   "Quiris"
+  ],
+  [
+   66.8,
+   "humiliábitur"
+  ],
+  [
+   69.6,
+   "Phariszeus,"
+  ],
+  [
+   11.2,
+   "alleluia,"
+  ],
+  [
+   14.1,
+   "omnipotéutiam"
+  ],
+  [
+   60.2,
+   "Publicánus"
+  ],
+  [
+   41.6,
+   "ccelum"
+  ],
+  [
+   66.2,
+   "pic-"
+  ],
+  [
+   52.5,
+   "quee"
+  ],
+  [
+   0.0,
+   "praesumit."
+  ],
+  [
+   66.0,
+   "jj"
+  ],
+  [
+   64.4,
+   "Hebrzos."
+  ],
+  [
+   0.0,
+   "CpDpE"
+  ],
+  [
+   40.0,
+   "'"
+  ],
+  [
+   40.0,
+   "quem"
+  ],
+  [
+   52.6,
+   "acceptürus"
+  ],
+  [
+   19.6,
+   ":"
+  ],
+  [
+   68.1,
+   "repromussiónis,"
+  ],
+  [
+   56.4,
+   "babitándo"
+  ],
+  [
+   43.8,
+   "Exspectábat"
+  ],
+  [
+   61.1,
+   ":"
+  ],
+  [
+   53.5,
+   "|"
+  ],
+  [
+   63.9,
+   "et"
+  ],
+  [
+   65.3,
+   "|"
+  ],
+  [
+   67.9,
+   "virtütem"
+  ],
+  [
+   64.0,
+   "przeter"
+  ],
+  [
+   49.1,
+   ";"
+  ],
+  [
+   69.4,
+   "promíserat."
+  ],
+  [
+   25.3,
+   "aréma,"
+  ],
+  [
+   42.8,
+   "'merábilis,"
+  ],
+  [
+   50.2,
+   "|longe"
+  ],
+  [
+   66.9,
+   "|"
+  ],
+  [
+   49.7,
+   "^"
+  ],
+  [
+   44.3,
+   "Ui"
+  ],
+  [
+   13.3,
+   "n"
+  ],
+  [
+   0.0,
+   " habébant"
+  ],
+  [
+   1.8,
+   "cceléstem."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 321,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "pI—— PR\nDOMINICA VII. POST OI\n\nut immoláret ibi : illud quippe |-\nerat excélsum máximum : m ille |:\nhóstias in holocáustum óbtulit |.\nSálomon super altáre illud in |:\nGàbaon.\nLectio iij.\n\nApparuit autem Dóminus\n\nSalomóni per sómnium\nnocte, dicens :  Póstula quod\nvisut dem tibi. Et ait Sálomon:\nTu fecisti cum servo tuo David\npatre meo misericórdiam ma-|\ngnam, sicut ambulávit in con- |.\nspéctu tuo in veritate, et justi-\ntia, et recto corde tecum :|\ncustodísti ei  misericórdiam\ntuam grandem, et dedisti ei fi-\nlium sedéntem super thronum\nejus, sicut est hódie.\n\nSABBATO.\nDe libro tértio Regum.\nLectio j. Cap. 9.\nACTUM est autem cum perfecisset Sálomon ædificium\ndomus Dómini, et ædificium\nregis, et omne quod optáverat\n*t voluerat fácere, appáruit ei\nDóminus secundo sicut apparuerat ei in Gábaon. Dixítque\nDóminus ad eum : Exaudívi\noratiónem tuam, et deprecatiónem tuam, quam deprecátus es coram me : sanctificávi domum hanc, quam «edifiCásti, ut pónerem nomen meum\nibi in sempitérnum, et erunt\nóculi mei et cor meum ibi\ncunctis diébus.\nLectio ij.\n\"Tu quoque si ambuláveris\ncoram me, sicut ambulávit\npater tuus, in simplicitáte coris, et in æquitáte : et féceris\nÓntia, quæ præcépi tibi, et\niegitima mea *t judicia mea\nRC. ponam thronum\nni tui in sempi-\n[ 6801 tui super Israel in sempi\n\ntérnum, sicut locutus sum David patri tuo, dicens : Non auferétur vir de génere tuo de\nsólio Israel.\nLectio iij.\n\n1 autem aversióne avérsi fué-\n\nritis vos et filii vestri, non\nsequéntes me, nec custodiéntes\nmandáta mea, et caeremónias\nmeas, quas propósui vobis, sed\nabiéritis, et coluéritis deos\naliénos, et adoravéritis eos :\náuferam Israel de superficie\nterræ quam dedi eis : et templum, quod sanctificávi nómini meo, projiciam a conspéctu\nmeo, erítque Israel in provérbium, et in fábulam cunctis\npópulis.\n\nAD VESPERAS.\n\nAd Magnificat Ana. Dóleo\nsuper te frater mi Jónatha,\namábilis valde super amórem\nmulíerum : sicut mater unicum\namat filium, ita te diligébam :\nsagitta  Jónathæ nunquam\nábiit retrórsum, nec declinávit\nclypeus ejus in bello, et hasta\nejus non est avérsa.\n\nOratio.\n\nA'TEANT aures misericórdiæ\nP tuæ Dómine précibus supplicántium : et ut peténtibus\ndesideráta concédas, fac cos\nquæ tibi sunt plácita postuláre.\nPer.\n\nDOMINICA VII.\nPOST OCT. TRINITATIS.\nIN I. NOCTURNO.\nDe libro tértio Regum.\nLectio j. Cap. ro.\nEb et regina Saba, audita\nS fama Salomónis in nómine\nDómini, venit tentáre eum in\nsnigmátibus. Et ingréssa Jcrusalem multo cum comitátu,",
+ "chars": 2457,
+ "word_count": 424,
+ "mean_conf": 88.86,
+ "weak_pct": 7.31,
+ "weak_words": [
+  [
+   19.4,
+   "pI——"
+  ],
+  [
+   42.1,
+   "PR"
+  ],
+  [
+   43.2,
+   "Gàbaon."
+  ],
+  [
+   19.3,
+   ":"
+  ],
+  [
+   19.3,
+   " Póstula"
+  ],
+  [
+   63.1,
+   "Sálomon:"
+  ],
+  [
+   27.5,
+   "fecisti"
+  ],
+  [
+   55.9,
+   "veritate,"
+  ],
+  [
+   24.9,
+   "dedisti"
+  ],
+  [
+   67.3,
+   "hódie."
+  ],
+  [
+   56.5,
+   "€t"
+  ],
+  [
+   65.9,
+   "appáruit"
+  ],
+  [
+   0.0,
+   "secundo"
+  ],
+  [
+   47.5,
+   ":"
+  ],
+  [
+   52.9,
+   "tuam,"
+  ],
+  [
+   35.0,
+   "«edifi-"
+  ],
+  [
+   44.0,
+   "\"Tu"
+  ],
+  [
+   51.5,
+   "Óntia,"
+  ],
+  [
+   69.5,
+   "przecépi"
+  ],
+  [
+   45.3,
+   "iegitima"
+  ],
+  [
+   30.8,
+   "RC."
+  ],
+  [
+   66.2,
+   "ni"
+  ],
+  [
+   11.8,
+   "6801"
+  ],
+  [
+   53.8,
+   "caeremónias"
+  ],
+  [
+   67.0,
+   "Dóleo"
+  ],
+  [
+   66.7,
+   "Jónatha,"
+  ],
+  [
+   0.0,
+   " Jónathee"
+  ],
+  [
+   70.0,
+   "declinávit"
+  ],
+  [
+   56.6,
+   "cos"
+  ],
+  [
+   21.3,
+   "Dómini,"
+  ],
+  [
+   59.7,
+   "Jc-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

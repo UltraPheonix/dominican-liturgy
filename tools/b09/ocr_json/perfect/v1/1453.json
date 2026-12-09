@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1453,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "\npu ám\nOFFICIUM CORPFP(Q\n\n——R\nTe Deum. dicitur, nisi infra\nSeptuagesimam.\n\nAnte Laudes Y. Comédi fa- |.\nvum cum melle meo. E. Bibi\nvinum meum cum lacte meo.\n\nAD LAUDES. :\n\nSuper Psalmos Ana. Sapién- |.\n\ntia ædificávit sibi domum :|\n\nmiscuit vinum, et pósuit men- |.\nsam, alleluia. Psalm. Dóminus\nregnávit. cum ceteris, pag. 17.\nCapitulum Dóminus Jesus.,\n\npag. 1447.\nHymnus.\ncRBUM Ssupérnum  pródiens,\n\nNec Patris linquens déxteram,\nAd opus suum éxiens,\nVenit ad vitae vésperam.\n\nIN mortem a discipulo\nSuis tradéndus zemulis,\n\nPrius in vitæ férculo\nSe trádidit discipulis.\n\nQuiRbUs sub bina spécie\nCarnem dedit et Sánguinem :\nUt duplicis substántiæ\nTotum cibáret hóminem.\n\nSk nascens dedit sócium,\nConvéscens in edulium,\n\nSe móriens in prétium,\nSe regnans dat in praemium.\n\nO saLUTARIS hóstia,\n\nQuæ cæli pandis óstium :\nBella premunt hostilia,\nDa robur, fer auxilium.\n\nUni trinóque Dómino\nSit sempitérna glória :\n\nQui vitam sine término\nNobis donet in pátria.\nAmen.\n\nY. Pósuit fines tuos pacem.\nE. Et ádipe fruménti sátiat te.\n\nAd Benedictus Ana. Ego\nsum panis vivus, qui de caelo\ndescéndi : qui manducat ex\nhoc pane, vivet in aetérnum.\nOratio Deus qui nobis. etc.\n\nLORIS CHRISTI. 147*\n\nAD PRETIOSA.\n\nLegendum estde Constitutionibus.\n\nAD PRIMAM.\n, Alia Sapiéntia ædificávit., ut\nin Laudibus; Capitulum Regi\nsæculórum immortáli. E. Jesu\nChriste. cum Y. Qui natus es\nde Vírgine María., Preces et\nOratio [n hac hora.\n\nAD TERTIAM.\n\nAna. Angelórum esca nutrivísti pópulum tuum, et panem\nde celo præstitisti eis, alleluia.\n\nCapitulum Dóminus Jesus.,\npag. 144*.\n\nRK. Panem celi* Dedit eis.\nPanem, Y. Panem Angelórum\nmanducávit homo. Dedit.\nGlória. Panem.\n\nY. Cibávit eos ex ádipe fruménti. k. Et de petra, melle\nsaturávit eos.\n\nAD SEXTAM.\n\nAua. Pinguis est panis Christi, et praebébit delícias régibus, alleluia.\n\nCapitulum. 1. Cor. 11.\n\nUOTIESCUMQUE enim man-\n\nducábitis panem hunc, et\ncálicem bibétis : mortem Dómini annuntiábitis donec véniat. -\n\nE. Cibávit eos * Ex ádipe\nfruménti. Cibávit. V. Et de\npetra, melle saturávit eos. Ex\nádipe. Glória. Cibávit.\n\ny. Educas panem de terra.\nK. Et vinum lætíficet cor. hóminis.\n\nAD NONAM.\nAna. Vincénti dabo manna\nabscónditum, et nomen novum, alleluia.\n\nreed",
+ "chars": 2194,
+ "word_count": 362,
+ "mean_conf": 88.76,
+ "weak_pct": 7.73,
+ "weak_words": [
+  [
+   32.7,
+   "pu"
+  ],
+  [
+   46.2,
+   "ám"
+  ],
+  [
+   42.3,
+   "CORPFP(Q"
+  ],
+  [
+   0.0,
+   "——R"
+  ],
+  [
+   35.4,
+   ":"
+  ],
+  [
+   63.9,
+   ":|"
+  ],
+  [
+   61.3,
+   "Capitulum"
+  ],
+  [
+   17.8,
+   "1447."
+  ],
+  [
+   0.0,
+   "cRBUM"
+  ],
+  [
+   9.6,
+   "Ssupérnum"
+  ],
+  [
+   0.0,
+   "QuiRbUs"
+  ],
+  [
+   36.8,
+   "E."
+  ],
+  [
+   37.1,
+   "sátiat"
+  ],
+  [
+   66.8,
+   ":"
+  ],
+  [
+   31.0,
+   "aetérnum."
+  ],
+  [
+   54.3,
+   "L-"
+  ],
+  [
+   38.4,
+   "Alia"
+  ],
+  [
+   46.4,
+   "zedificávit.,"
+  ],
+  [
+   62.2,
+   "seeculórum"
+  ],
+  [
+   67.2,
+   "RK."
+  ],
+  [
+   67.2,
+   "celi*"
+  ],
+  [
+   13.9,
+   "k."
+  ],
+  [
+   57.6,
+   "Aüa."
+  ],
+  [
+   24.2,
+   "alleluia."
+  ],
+  [
+   57.6,
+   "eos."
+  ],
+  [
+   51.1,
+   "K."
+  ],
+  [
+   59.1,
+   "lzetíficet"
+  ],
+  [
+   23.1,
+   "reed"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.99
+}

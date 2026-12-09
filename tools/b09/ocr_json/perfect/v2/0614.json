@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 614,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "532 DIE XVII, JURA\n\nDIE XVIII. JUNI.\nB. OSANNJE\nVIRG. ORD. PRJED.\nDUPLEX. Oratio.\nXAUD! nos Deus salutáris\nnoster ;: ut sicut de beátæ\nOsánnez Virginis tuæ festivitáte gaudémus, ita ue devotiónis erudiámur afléctu. Per.\nIN L. NOCTURNO.\nLectiones De virginibus. de\nCommuni unius Virginis non\nMartyris, pag. 98*,\nIN II. NOCTURNO.\nLectio iv.\nSANNA Mántuæ nobilibus\nOrta paréntibus, grátia\nætátem praveniénte, ádeo a\ntÉéneris  cæléstium — virtutum\ndivinarumque rerum  studio\nexársit, ut adhuc septénnis\nvirginitáàtem Deo  vóverit :\nquam póstea ad réliquum vi-\ntz? suæ tempus jejuniis, cilicio, flagéllis, aliisque córporis\ncruciátibus illibátam custodire\nsatégit. Annos exínde quatuórdecim nata, Dominicánze\nTértii Ordinis familie, quam\nvocant de Poeniténtia, nomen\ndedit, consuétam tamen professiónem, quod eidem se nunquam satis parem existimáret,\nin annos usque vitæ sui extrémos distulit, altiórem intérea perfectiorémque sanctitàtem semper anhélans. In oratióne assidua erat, in qua sepe\nétiam noctes ducere consuévit.\nContemplándis vero Christi\ndolóribus præcipue inténta, ita\nillis afficiebátur, ut eósdem in\nse ipsa intérdum experiri viderétur : mirifica inde quoque\nsuavitáte àdeo perfundebátur,\nut ad sacrum crucifixi Dómini\nNH. B. OSANN,E.\n\n* \"DU XV\nlatus, véluti ad perénnem cog.\nsolatiónis fontem, confugeret\nquóties tribulatiónibus angerétur.\n\nLectio v.\n\nANTO divini Sponsi amóre\n. flagrábat, ut non raro post\nsumptam Eucharistiam, vel\ncum de illius Passióne méntio\nfieret, in éxtasim raperétur.\nArdentissima item  caritáte\npróximum compléxa, non modo\npáuperes reficiébat, mzeréntes\nconsolabátur, invisébat ægrótos, sed aliéna étiam mala in\nse tranférri cupiens, id ipsum\nádeo eníxis a Deo précibus\neffllagitábat. ut idéntidem voti\ncompos effécta fuerit. Paréntibus orbáta, cum administrándze domus curam suscepisset,\ndomésticos et consanguineos,\nquibus virtutum ómnium czlestisque conversatiónis exémplo przelucébat, religiósis móribus imbuit, sanctísque mónitis in Dei timére erudivit.\nEjus autem virtutum fama làtius manánte, cum ad illam\ntam cives quam éxteri confluerent, mansuetudine, humanitáte, piísque collóquiis ad christiánam pietátem, et máxime\nad spem in Deum omnes excitábat, et nihilóminus de se\nádeo demisse sentiébat, ut\nómnium se scelestíssimam existimáret.\nLectio vj.\n\nROPHETLE dono fuisse a\n\nDeo insignitam constans\nhóminum opinio fuit, ac Isabéllze Mántuæ príncipi virilem\nprolem diu exoptátam, non\nmodo précibus a Deo impetrásse, sed étiam prædixísse.\nCum per Padum aliquándo",
+ "chars": 2507,
+ "word_count": 378,
+ "mean_conf": 86.75,
+ "weak_pct": 11.38,
+ "weak_words": [
+  [
+   24.5,
+   "XVII,"
+  ],
+  [
+   59.8,
+   "JURA"
+  ],
+  [
+   48.4,
+   "JUNI."
+  ],
+  [
+   0.0,
+   "OSANNJE"
+  ],
+  [
+   65.8,
+   "XAUD!"
+  ],
+  [
+   44.4,
+   ";:"
+  ],
+  [
+   28.2,
+   "Osánnez"
+  ],
+  [
+   69.6,
+   "ue"
+  ],
+  [
+   29.2,
+   "afléctu."
+  ],
+  [
+   0.0,
+   "virginibus."
+  ],
+  [
+   62.6,
+   "98*,"
+  ],
+  [
+   59.7,
+   "ztátem"
+  ],
+  [
+   54.6,
+   "praveniénte,"
+  ],
+  [
+   62.7,
+   "tÉéneris"
+  ],
+  [
+   34.5,
+   " ceeléstium"
+  ],
+  [
+   67.7,
+   "virginitáàtem"
+  ],
+  [
+   66.3,
+   " vóverit"
+  ],
+  [
+   27.5,
+   "tz?"
+  ],
+  [
+   0.0,
+   "jejuniis,"
+  ],
+  [
+   66.6,
+   "Dominicánze"
+  ],
+  [
+   0.0,
+   "familie,"
+  ],
+  [
+   27.5,
+   "Poeniténtia,"
+  ],
+  [
+   40.7,
+   "sui"
+  ],
+  [
+   25.6,
+   "sepe"
+  ],
+  [
+   36.6,
+   "Contemplándis"
+  ],
+  [
+   57.2,
+   "przecipue"
+  ],
+  [
+   62.9,
+   "àdeo"
+  ],
+  [
+   53.5,
+   "OSANN,E."
+  ],
+  [
+   42.5,
+   "\"DU"
+  ],
+  [
+   40.2,
+   "XV"
+  ],
+  [
+   0.0,
+   "Eucharistiam,"
+  ],
+  [
+   8.3,
+   "vel"
+  ],
+  [
+   52.9,
+   "méntio"
+  ],
+  [
+   36.6,
+   "Ardentissima"
+  ],
+  [
+   57.5,
+   "effllagitábat."
+  ],
+  [
+   14.9,
+   "suscepisset,"
+  ],
+  [
+   27.4,
+   "timére"
+  ],
+  [
+   58.6,
+   "conflüe-"
+  ],
+  [
+   35.8,
+   "piísque"
+  ],
+  [
+   67.6,
+   "scelestíssimam"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.51
+}

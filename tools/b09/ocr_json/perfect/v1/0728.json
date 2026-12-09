@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 728,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "642 FERIA VI. POST DOM.\n\nReminiscéntur et converténtur ad Dóminum * univérsi\nfines terræ :\n\nEt adorábunt in conspéctu\nejus * univérse familiæ géntium.\n\nQuóniam Dómini est regnum : * et ipse dominábitur\ngéntium.\n\nManducavérunt et adoravérunt omnes pingues terrae : *\ninconspéctu ejus cadent omnes\nqui descéndunt in terram.\n\nEt ánima mea illi vivet : *\net semen meum sérviet ipsi.\n\nAnnuntiábitur Dómino generátio ventura : * et annuntiabunt ch justítiam ejus\npópulo qui nascétur, quem fecit Dóminus.\n\nAna. Fodérunt manus meas\net pedes meos : dinumeravérunt ómnia ossa mea.\n\nPsalmus 6s.\n\nBILATE Deo omnis terra, *\n\npsalmum — dicite  nómini\nejus : * date glóriam laudi\nejus.\n\nDicite Deo : quam terribilia\nsunt ópera tua Dómine ! * in\nmultitudine virtutis tuæ mentiéntur tibi inimíci tui.\n\nOmnis terra adóret te, et\npsallat tibi : * psalmum dicat\nnómini tuo.\n\nVenite, et vidéte ópera Dei: *\nterribilis in consiliis super filios hóminum.\n\nQui convértit mare in áridam, * in flumine pertransibunt pede : * ibi lætábimur in\nipso.\n\nQui dominátur in virtute\nsua in ætérnum, * óculi ejus\nsuper gentes respiciunt : * qui\nexásperant non exalténtur in\nsemetipsis,\n, HI. QUADRAGESIN,E,\n\nBenedícite gentes Deum ng.\nstrum : * et auditam fácite yo.\ncem laudis ejus,\n\nQui pósuit ánimam meam\nad vitam : * et non dedit jn\ncommotiónem pedes meos,\n\nQuóniam probasti nos Deus:*\nigne nos examinásti, sicut exa.\nminátur argéntum.\n\nInduxisti nos in láqueum, z\nposuisti tribulatiónes in dorso\n\nnostro : * imposuisti hómines\nsuper capita nostra,\n\nTransivimus per ignem et\naquam : * et eduxistl nos in\nrefrigérium.\n\nIntroibo in domum tuam in\nholocáustis : * reddam tibi\nvota mea, quie distinxérunt\nlàbia mea.\n\nEt locutum est os meum, *\nin tribulatióne mea.\n\nHolocáusta medulláta ófferam tibi cum incénso arietum : * ófferam tibi boves cum\nhircis,\n\nVeníte, nudite, et narrábo,\nomnes qui timétis Deum, *\nquanta fecit ánimae meæ.\n\nAd ipsum ore meo clamávi,*\net exaltávi sub lingua mea.\n\nIniquitátem si aspéxi in corde meo, * non exáudiet Dóminus.\n\nProptérea exaudivit Deus,\net atténdit voci deprecatióni\nmeæ. .\n\nBenedictus Deus, * qui non\namóvit oratiónem mcam, &\nmisericórdiam suam a me.\n\nAna. A planta pedis usque ad\nvérticem non est in eo sánk\ntas.\n\nPsalmus 75.\n\nNam in Judæa Deus : s\n\nin Israel magnum nomcn\n\nejus. mat.",
+ "chars": 2290,
+ "word_count": 401,
+ "mean_conf": 87.85,
+ "weak_pct": 10.97,
+ "weak_words": [
+  [
+   41.8,
+   "VI."
+  ],
+  [
+   8.9,
+   "Dómini"
+  ],
+  [
+   66.2,
+   "géntium."
+  ],
+  [
+   50.6,
+   "terrae"
+  ],
+  [
+   44.5,
+   "annun-"
+  ],
+  [
+   50.7,
+   "tiabunt"
+  ],
+  [
+   36.4,
+   "ch"
+  ],
+  [
+   40.9,
+   "—"
+  ],
+  [
+   39.3,
+   "dicite"
+  ],
+  [
+   39.3,
+   " nómini"
+  ],
+  [
+   19.8,
+   "terribilia"
+  ],
+  [
+   63.8,
+   "Dei:"
+  ],
+  [
+   63.8,
+   "*"
+  ],
+  [
+   63.9,
+   "ári-"
+  ],
+  [
+   68.0,
+   "flümine"
+  ],
+  [
+   53.9,
+   "€"
+  ],
+  [
+   68.4,
+   ":"
+  ],
+  [
+   67.7,
+   "semetipsis,"
+  ],
+  [
+   69.9,
+   ","
+  ],
+  [
+   20.7,
+   "QUADRAGESIN,E,"
+  ],
+  [
+   33.8,
+   "Benedícite"
+  ],
+  [
+   63.0,
+   "ng."
+  ],
+  [
+   56.0,
+   "yo."
+  ],
+  [
+   57.4,
+   "probasti"
+  ],
+  [
+   61.5,
+   "examinásti,"
+  ],
+  [
+   56.5,
+   "minátur"
+  ],
+  [
+   21.9,
+   "imposuisti"
+  ],
+  [
+   0.0,
+   "capita"
+  ],
+  [
+   41.8,
+   "refrigérium."
+  ],
+  [
+   36.4,
+   "làbia"
+  ],
+  [
+   62.4,
+   "incénso"
+  ],
+  [
+   66.5,
+   "arie-"
+  ],
+  [
+   63.2,
+   "hircis,"
+  ],
+  [
+   65.0,
+   "ánimae"
+  ],
+  [
+   47.1,
+   "cor-"
+  ],
+  [
+   55.7,
+   "Deus,"
+  ],
+  [
+   47.2,
+   "deprecatióni"
+  ],
+  [
+   60.4,
+   "meze."
+  ],
+  [
+   62.0,
+   "A"
+  ],
+  [
+   65.0,
+   "ad"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.07
+}

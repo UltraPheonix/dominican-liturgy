@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 515,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "FERIA V. IN C\n\nTEC. Gas ub RO HM \"\nQuia dixérunt inimíci mei\nmihi : * et qui custodiébant\nánimam meam, consilium fecérunt in unum,\n\nDicéntes : Deus derelíquit\neum, * persequimini, et comprehéndite eum : * quia non\nest qui erípiat.\n\nDeus ne elongéris a me : *\nDeus meus in auxilium meum\n\nréspice.\n\nConfundántur, et defíciant\ndetrahéntes ánimae meæ : *\noperiántur confusióne, et pudóre qui quzeerunt mala mihi.\nEgo autem semper sperábo:* et adjiciam super omnem laudem tuam.\n\nOs meum annuntiábit justitiam tuam : * tota die salutáre\ntuum.\n\nQuóniam non cognóvi litteraturam, introibo in poténtias\nDómini : * Dómine memorábor justitiæ tuæ solíus.\n\nDeus docuisti me a juventute\nmea ;*et usque nunc pronuntiábo mirabilia tua :\n\nEt usque in senéctam et sénium : * Deus ne derelinquas\nme,\n\nDonec annuntiem bráchium\ntuum * generatióni omni, quæ\nventura est :\n\nPoténtiam tuam, et justítiam\ntuam Deus usque in altissima,\nqu& fecisti magnália : * Deus\nquis similis tibi ?\n\nQuantas ostendisti mihi tribulatiónes multas, et malas : *\net convérsus vivificásti me : *\net de abyssis terrae iterum reduxísti me :\n\nMultiplicásti magnificéntiam\ntuam : * et convérsus consolátus es me,\n\nNam et ego confitébor tibi\nI| vasis psalmi veritátem\n\n*—M\n\ntuam : * Deus psallam tibi in\ncithara, sanctus Isracl.\n\nExsultábunt lábia mea cum\ncantávero tibi : * et ánima\nmea, quam redemisti,\n\nSed et lingua mea tota die\nmeditábitur justitiam tuam : *\ncum confusi et revériti fuerint\nqui querunt mala mihi.\n\nAna. Deus meus éripe me de\nmanu peccatóris.\n\nX. Exsurge Dómine, HE. Et\njudica causam meam,\n\nDicto Pater noster. secreto,\nnon pronuntietur Et ne nos.,\nsed facto signo a Preelato,\nLector incipiat legere; et hoc\netiam fiat ante quartam et\nseptimam — Lectionem.  Jube\ndomne. et Tu autem. non dicantur, sed finita Lectione sive\n\nLamentatione, immediate inchoetur Responsorium.\n\nIncipit Lamentátio Jeremiæ\n\nProphétæ.\n\nLectioj. Aleph. — Thren. 1.\n\nUOMODO sedet sola cívitas\n\nplena pópulo : facta est\nquasi vidua dómina géntium :\nprinceps provinciárum facta\nest sub tributo,\n\nBeth. Plorans plorávit in nocte, et lácrimæ ejus in maxillis ejus : non est qui consolétur\neam ex ómnibus caris ejus :\nomnes amici ejus sprevérunt\neam, et facti sunt ei inimíci.\n\nGhimel. Migràvit Judas propter afflictiónem, et multitudinem servitutis : habitávit\ninter gentes, nec invénit réquiem : omnes persecutóres\nejus apprehendérunt eam intér\nangustias.\n\nJerusalem, Jerusalem, convértere ad Dóminum Deum\ntuun.",
+ "chars": 2453,
+ "word_count": 424,
+ "mean_conf": 89.48,
+ "weak_pct": 5.9,
+ "weak_words": [
+  [
+   44.2,
+   "FERIA"
+  ],
+  [
+   54.5,
+   "Gas"
+  ],
+  [
+   54.7,
+   "ub"
+  ],
+  [
+   48.2,
+   "RO"
+  ],
+  [
+   63.4,
+   "€"
+  ],
+  [
+   41.7,
+   "auxilium"
+  ],
+  [
+   59.1,
+   "ánimae"
+  ],
+  [
+   40.0,
+   "quzeerunt"
+  ],
+  [
+   13.4,
+   "tuum."
+  ],
+  [
+   60.9,
+   "solíus."
+  ],
+  [
+   62.1,
+   "mea"
+  ],
+  [
+   62.1,
+   ";*et"
+  ],
+  [
+   64.1,
+   "tiábo"
+  ],
+  [
+   55.0,
+   "mirabilia"
+  ],
+  [
+   1.5,
+   "ostendisti"
+  ],
+  [
+   22.5,
+   "terrae"
+  ],
+  [
+   22.4,
+   "iterum"
+  ],
+  [
+   0.0,
+   "Nam"
+  ],
+  [
+   24.0,
+   "I|"
+  ],
+  [
+   43.9,
+   "€—M"
+  ],
+  [
+   65.4,
+   "Isracl."
+  ],
+  [
+   41.1,
+   "querunt"
+  ],
+  [
+   18.4,
+   "X."
+  ],
+  [
+   65.5,
+   "lácrimze"
+  ],
+  [
+   51.4,
+   "ejus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

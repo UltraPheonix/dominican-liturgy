@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1364,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "58* COMMUNE PLURIM\n\nK. vj. O veneránda Mártyrum Nonis certámina, qui in\nsuis corpóribus pro Christo immánia pertulérunt torménta !\n* Et ídeo percipere meruérunt\nimmarcescibilem ætérnæ glória corónam. Y. Despécta\n\nnamque præséntis vitæ luce,\ncontemptóque suórum córporum cruciátu, seeviéntem mundum Dei pro amóre vicérunt.\n— Et ídeo. Glória, Et ídeo.\n\nIN III. NOCTURNO.\nPsalmus 32.\n\nXSULTATE justi in Dómino : * rectos decet collaudátio.\n\nConfitémini Dómino in cíthara : * in psaltério decem\nchordárum psállite illi.\n\nCantáte ei cánticum novum:*\nbene psállite ei in vociferatióne.\n\nQuiarectumest verbum Dómini, * et ómnia ópera ejusin fide.\n\nDiligit misericórdiam et judícium : * misericórdia Dómini\nplena est terra.\n\nVerbo Dómini cali firmáti\nsunt : * et spíritu oris ejus omnis virtus eórum.\n\nCóngregans sicut in utre\naquas maris : * ponens in the-\n\nsáuris abyssos.\n\nTímeat Dóminum omnis terra : * ab eo autem commoveántur omnes inhabitántes\norbem.\n\nQuóniam ipse dixit, et facta\nsunt :* ipse mandávit,et creáta\nsunt.\n\nDóminus díssipat consilia\ngéntium : * réprobat autem\ncogitatiónes populórum, et réprobat consília príncipum.\n\nConsilium autem Dómini in\nctérnum manet : * cogitatió-\n\nORUM MARTYRUM.\n\n. . . | A-—-— —\nnes cordis ejus in generatióne\net generatiónem.\n\nBeáta gens, cujus est Dómi.\nnus, Deus ejus:* pópulus,quem\nelégit in hereditátem sibi.\n\nDe cælo respéxit Dóminus :*\nvidit omnes filios hóminum.\n\nDepraeparáto habitáculosuo*\nrespéxit super omnes, qui hà.\nbitant terram.\n\nQui finxit sigillátim corda\neórum : * qui intélligit ómnia\nópera eórum.\n\nNon salvátur rex per multam\nvirtutem : * et gigas non sal.\nvábitur in multitudine virtutis\nsuae.\n\nFallax equus ad salutem :*\nin abundántia autem virtutis\nsuæ non salvábitur.\n\nEcce óculi Dómini super metuéntes eum : * et in eis, qui\nsperant super misericórdia ejus.\n\nUt éruat a morte ánimas córum : * et alat eos in fame.\n\nAnima nostra sustinet Dóminum : * quóniam adjutor et\nprotéctor noster est.\n\nQuia in eo laetábitur cor nostrum : * et in nómine sancto\nejus sperávimus.\n\nFiat misericórdia tua Dómine\nsuper nos : * quemádmodum\nsperávimus in te.\n\nAla. Justi autem in perpétuum vivent, et apud Dóminum est merces eórum.\n\nPsalmus 33.\n\nENEDICAM Dóminum in\nomni témpore : * semper\nlaus ejus in ore meo. :\n\nIn Dómino laudábitur ánima\nmea : * áudiant mansuéti, et\nlaeténtur.\n\nMagnificáte Dóminum mecum : * et exaltémus nomen\nejus in idipsum.\n\nam",
+ "chars": 2397,
+ "word_count": 408,
+ "mean_conf": 88.72,
+ "weak_pct": 7.6,
+ "weak_words": [
+  [
+   61.8,
+   "58*"
+  ],
+  [
+   23.9,
+   "Nonis"
+  ],
+  [
+   41.0,
+   "ria"
+  ],
+  [
+   41.0,
+   "corónam."
+  ],
+  [
+   37.0,
+   "seeviéntem"
+  ],
+  [
+   18.3,
+   "Et"
+  ],
+  [
+   18.3,
+   "ídeo."
+  ],
+  [
+   25.6,
+   "ídeo."
+  ],
+  [
+   27.7,
+   "ejusin"
+  ],
+  [
+   19.4,
+   "cali"
+  ],
+  [
+   17.5,
+   "sunt"
+  ],
+  [
+   17.5,
+   ":*"
+  ],
+  [
+   42.4,
+   "consilia"
+  ],
+  [
+   0.0,
+   "ctérnum"
+  ],
+  [
+   27.9,
+   "————"
+  ],
+  [
+   43.1,
+   "."
+  ],
+  [
+   52.0,
+   "."
+  ],
+  [
+   68.1,
+   "."
+  ],
+  [
+   63.9,
+   "|"
+  ],
+  [
+   16.6,
+   "A-—-—"
+  ],
+  [
+   53.0,
+   "—"
+  ],
+  [
+   60.6,
+   ":*"
+  ],
+  [
+   13.3,
+   "filios"
+  ],
+  [
+   63.0,
+   "Depraeparáto"
+  ],
+  [
+   27.9,
+   "hà."
+  ],
+  [
+   55.3,
+   "suze"
+  ],
+  [
+   49.2,
+   "laetábitur"
+  ],
+  [
+   0.0,
+   "Ala."
+  ],
+  [
+   54.4,
+   ":"
+  ],
+  [
+   61.6,
+   "idipsum."
+  ],
+  [
+   42.5,
+   "am"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

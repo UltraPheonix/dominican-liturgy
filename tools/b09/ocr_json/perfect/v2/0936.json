@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 936,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "854 DIE IV. OCTOERIS, 5.\n\ndécimo sexto Kaléndas Octóbris, anno millésimo sexcentésimo quadragésimo quinto,\ndetátis suæ sexagésimo primo, Quem Gregórtus Décimus\nsextus Póntifex Máximus, ante\net post óbitum fulgéntem signis, inter Beatórum fastos\nsolémni ritu adscripsit, et festum de beáto Joánne cum\nOfficio et Missa ab univérso\nFratrum Prædicatórum Ordine, nec non diocési Limána\net Palentína, benigne celebrári\nindulsit.\n\nDIE IV. *\nS.P. N. FRANCISC\n\nORDINIS MINORI\nTOTUM\n\nAD I. VESPERAS,\n\nSuper Psalmos Ana. Franciscus, vir cathólicus et Lotus\napostólicus, Ecclésige tenéri\nfidem Román: dócuit, Presbyterósque mónuit prae cunctis reveréri. Psalmus Laudáte\npueri. cum ceteris, pag. 145.\nCapitulum. Galat. 6.\n\nRATRES, Mihi autem absit\n\ngloriári, nisi in Cruce Dómini nostri Jesu Christi : per\nquem mihi mundus crucifixus.\nest, et ego mundo.\n\nE. Mihi absit gloriári, nisi in\nCruce Dómini nostri Jesu Christi : * Per quem mihi mundus\ncrucifixus est, et ego mundo,\nV. Ego enim stigmata Dómini\nJesu in córpore meo porto. —\nPer quem, Glória. Per quem.\nP. N. FRANCISCI CONF,\n\nA ——M *:\n\nIN HI. NOCTUKNO,\nHomilia in Evangelium Sin\nlumbi. de Cen dae m Sin\nfessoris non Pontificis, pag. 8^»\n\nS: quarta dies Octobris in\n\n! Dominica evenerit, fiat in\n\nea Officium sanctissimi Rosa.\nri D. Marie V., et festum\n5, P. N. Francisci in crastina\n\ndie quinta celebretur. Festum\n\nvero B. Raymundi a Capua\nin aliam diem suo ordine transferatur illo anno.\n\n)CTOBRIS.\n\nI CONFESSORIS\nUM. FUNDATORIS.\nDUPLEX.\n\nHymnus.\nP3orss de cælo pródiit,\nNovis utens prodigiis :\nCaelum cæcis apéruit,\nSiccis mare vestigiis,\nSroLiATIS ægyptiis,\n\nTransit dives : sed páuperis\n\nNec rem nec nomen pétdidit,\nFactus felix pro miseris.\n\nASSUMPTUS cum Apóstolis\nIn montem novi luminis,\n\nIn paupertátis prædiis\nChristo Franciscus intulit :\nFAc tria tabernácula :\n\nPetri secátus studia,\n\nCujus exémplo nóbili\n\nSponte reliquit ómnia. .\nLEci, Prophétæ, Grátiæ\n\nGratum gerens obséquium,\n\n\"Trinitátis officium\n\nFesto solémni célebrat,\n\nida",
+ "chars": 1986,
+ "word_count": 321,
+ "mean_conf": 86.6,
+ "weak_pct": 10.9,
+ "weak_words": [
+  [
+   60.5,
+   "DIE"
+  ],
+  [
+   68.3,
+   "5."
+  ],
+  [
+   0.0,
+   "detátis"
+  ],
+  [
+   31.8,
+   "suze"
+  ],
+  [
+   60.5,
+   "beáto"
+  ],
+  [
+   0.0,
+   "diocési"
+  ],
+  [
+   12.6,
+   "Ecclésige"
+  ],
+  [
+   50.6,
+   "Román:"
+  ],
+  [
+   26.8,
+   "RATRES,"
+  ],
+  [
+   37.2,
+   "E."
+  ],
+  [
+   0.0,
+   "A"
+  ],
+  [
+   0.0,
+   "——M"
+  ],
+  [
+   0.0,
+   "€:"
+  ],
+  [
+   59.2,
+   "NOCTUKNO,"
+  ],
+  [
+   43.1,
+   "Sin"
+  ],
+  [
+   59.4,
+   "||"
+  ],
+  [
+   0.6,
+   "Cen"
+  ],
+  [
+   7.3,
+   "dae"
+  ],
+  [
+   28.5,
+   "m"
+  ],
+  [
+   52.5,
+   "Pontificis,"
+  ],
+  [
+   52.5,
+   "pag."
+  ],
+  [
+   24.4,
+   "8^»"
+  ],
+  [
+   69.2,
+   "S:"
+  ],
+  [
+   26.2,
+   "!"
+  ],
+  [
+   7.6,
+   "Marie"
+  ],
+  [
+   0.0,
+   "I"
+  ],
+  [
+   15.2,
+   "P3orss"
+  ],
+  [
+   67.4,
+   "apéruit,"
+  ],
+  [
+   67.0,
+   "SroLiATIS"
+  ],
+  [
+   65.7,
+   "lüminis,"
+  ],
+  [
+   48.7,
+   "secátus"
+  ],
+  [
+   51.8,
+   "."
+  ],
+  [
+   13.2,
+   "LEci,"
+  ],
+  [
+   40.6,
+   "\"Trinitátis"
+  ],
+  [
+   49.0,
+   "ida"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.01
+}

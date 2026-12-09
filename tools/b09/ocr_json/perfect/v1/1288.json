@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 1288,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 203.0,
+ "text": "1202 DIE VI. JUNII. S. NOR!\n\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap. 12.\n\nN illo témpore : Dixit Jesus\nI discipulis suis : Sint lumbi\nvestri praecíncti, et lucérnæ\nardéntes in mánibus vestris,\net vos símiles homínibus exspectántibus dóminum suum\nquando revertátur a nuptiis.\nTu autem Dómine.\n\nDIE VI. JUNII.\n\nS. NORBERTI\nEPISCOPI ET CONFESSORIS.\nDUPLEX. | Oratio.\n\nDeus, qui beátum NorbérD, Confessórem tuum\natque Pontificem, verbi tui\npracónem exímium  effecísti,\net per eum Ecclésiam tuam\nnova prole fecundásti: praesta,\nquaesumus, ut ejusdem suffragántibus méritis, quod ore simul et ópere dócuit, te adjuvánte, exercére valeámus, Per.\n\nIN NOCTURNO.\n\nDe libro Proverbiórum.\nLectio j. Cap. 4.\nAE filii disciplinam pa-\n\ntris, et atténdite ut sciatis\nprudéntiam. Donum bonum\ntribuam vobis, legem meam\nne derelinquátis. Nam et ego\nfilius fui patris mei, tenéllus,\net unigénitus coram matre\nmea : et docébat me, atque\ndicébat : Suscípiat verba mea\ncor tuum, custódi pracépta\nmea, et vives.\n\nLectio ij.\nORBERTUS, nobilissimis\nparéntibus natus, adolé-\n\nscens liberálibus  disciplínis\nerudítus, in ipsa póstea imperatóris aula, spretis mundi\nMlécebris, ecclesiásticae miliBERTI EPISC. ET CONF,\n\ntie adscribi vóluit. Sacris ipi.\ntiátus, rejéctis móllibus ac\nspléndidis véstibus, pellice;\nmelóte indutus, prædicatióni\nverbi Dei se totum dedit, Ap.\ndicátis ecclesiásticis provénti.\nbus satis amplis, et património\nin páuperes erogáto, semel\nin die sub vésperam solo cibo\nquadragesimáli utens, nudis.\nque pédibus et lácera veste\nsub brumáli rigóre incédens,\nmirae austeritátis vitam est aggréssus, Potens ígitur ópere et\nsermóne, innumeros hæréticos\nad fidem, peccatóres ad poeniténtiam, dissidéntes ad pacem\net concórdiam revocávit,\nLectio iij.\nAssn accersitus, in\nea urbe Tanchelíni nefá.\nriam hæresim profligávit. Prophético spiritu et miráculis\ncláruit. Archiepiscopus tandem (licet reluctans) Magdeburgénsis creátus, ecclesiásticam disciplínam, præsértim\ncaelibátum, constánter propugnávit Rhemis in concilio\nInnocéntium Secundum egrégie adjuvit : et Romam cum\náliis Episcopis proféctus, schisma Petri Leónis compréssit.\nPostrémo Vir Dei méritis et\nSpiritu sancto plenus, Magdeburgi obdormivit in Dómino,\nanno Salutis millésimo centésimo trigésimo quarto, die\nsexta Junii.\nAD PRETIOSA.\nEvangelium.\nSecundum Matthaeum. Cap.25.\nN illo témpore : Dixit Jesus\ndiscipulis suis parábolam\nhanc : Homo péregre profi\nCíscens vocávit servos suos et\n\ntrádidit illis bona sua. Tu au\ntem Dómine. d",
+ "chars": 2485,
+ "word_count": 373,
+ "mean_conf": 88.18,
+ "weak_pct": 9.65,
+ "weak_words": [
+  [
+   47.5,
+   "NOR!"
+  ],
+  [
+   55.3,
+   "Cap."
+  ],
+  [
+   55.5,
+   "praecíncti,"
+  ],
+  [
+   63.3,
+   "VI."
+  ],
+  [
+   63.8,
+   "|"
+  ],
+  [
+   12.6,
+   "D,"
+  ],
+  [
+   60.1,
+   "Pontificem,"
+  ],
+  [
+   0.0,
+   "praesta,"
+  ],
+  [
+   56.6,
+   "AE"
+  ],
+  [
+   23.8,
+   "disciplinam"
+  ],
+  [
+   53.1,
+   "sciatis"
+  ],
+  [
+   68.1,
+   "mili-"
+  ],
+  [
+   1.6,
+   "tie"
+  ],
+  [
+   38.8,
+   "adscribi"
+  ],
+  [
+   69.7,
+   "rejéctis"
+  ],
+  [
+   68.8,
+   "móllibus"
+  ],
+  [
+   57.4,
+   "ac"
+  ],
+  [
+   24.3,
+   "pellice;"
+  ],
+  [
+   53.2,
+   "||"
+  ],
+  [
+   51.4,
+   "melóte"
+  ],
+  [
+   51.4,
+   "indütus,"
+  ],
+  [
+   36.0,
+   "preedicatióni"
+  ],
+  [
+   62.0,
+   "provénti."
+  ],
+  [
+   60.7,
+   "semel"
+  ],
+  [
+   0.0,
+   "nudis."
+  ],
+  [
+   54.5,
+   "gréssus,"
+  ],
+  [
+   0.0,
+   "Assn"
+  ],
+  [
+   56.0,
+   "profligávit."
+  ],
+  [
+   61.5,
+   "Archiepiscopus"
+  ],
+  [
+   60.9,
+   "egré-"
+  ],
+  [
+   63.6,
+   "Episcopis"
+  ],
+  [
+   43.8,
+   "Magde-"
+  ],
+  [
+   25.9,
+   "Matthaeum."
+  ],
+  [
+   27.9,
+   "Císcens"
+  ],
+  [
+   58.4,
+   "au"
+  ],
+  [
+   64.4,
+   "d"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

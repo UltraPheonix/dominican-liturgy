@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 823,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "Am\nDIE XVHI. DEC. IN EXSPEC]\n\nTimor Dómini sanctus, pér-]|\nmanens in sæculum sæculi : * |.\njudicia Dómini vera, justificáta\nin semetipsa.\n\nDesiderabilia super aurum et\nlápidem pretiósum multum : *\net dulcióra super mel et favum.\n\nEtenim servus tuus custódit\n\nea, * in custodiéndis illis retributio multa.\n\nDelícta quis intélligit? * ab\noccultis meis munda me : * et\nab aliénis parce servo tuo.\n\nSi mei non fuerint domináti,\ntunc immaculátus ero : * et\nemundábor a delícto máximo.\n\nEt erunt ut compláceant eló- |.\nquia oris mei : * et meditátio\ncordis mei in conspéctu tuo\nsemper.\n\nDómine adjutor meus, * et\nredémptor meus.\n\nAna. Beáta es Maria, quæ\ncredidisti : perficiéntur in te\nquæ dicta sunt tibt a Dómino,\nalleluia,\n\nPsalmus 23.\nOMINI est terra, et plenitu- |.\ndo ejus : * orbis terrárum,\net univérsi, qui hábitant in *o.\n\nQuia ipse super mária fundávit eum : * et super flumina\npraeparávit eum.\n\nQuis ascéndet in montem Dómini? * aut quis stabit in loco\nsancto ejus?\n\nInnocens mánibus et mundo\ncorde, $ qui non accépit in\nvano ánimam suam, * nec ju- |:\nrávit in dolo próximo suo.\nHic accipiet benedictiónem a\nDómino : * et misericórdiam |.\nà Deo salutári suo.\nHzc est generátio quarén- |:\ntium eum, * quæréntium fá- |,\nciem Dei Jacob.\n\nAttóllite portas principes ve-|\nStras, * et elevámini porte!\n\n— -\n\nseternáles : * et introibit rex\nglóriæ.\n\nQuis est iste rex glória? *\nDóminus fortis et potens : Dóminus potens in prelio.\n\nAttóllite portas principes vestras, $ et elevàmini portæ\naternáles : * et introibit rex\nglóriæ.\n\nQuis est iste rex glórim? *\nDóminus virtutum ipse est rex\nelóriae.\n\nAna, Angelus Dómini nuntiávit Mariæ, et concépit de\nSpiritu sancto, alleluia.\n\ny. Ex Sion spécies decóris\nejus. kr. Deus noster maniféste\nvéniet.\n\nBenedictio. Alma Virgo vir-\n£inum intercédat pro nobis ad\nDóminum. E. Amen.\n\nDe Isaía Prophéta.\nLectio j. Cap. 7.\nE adjécit Dóminus loqui\n\nad Achaz, dicens : Pete\ntibi signum a Dómino Deo tuo\nin profuándum inférni, sive in\nexcélsum supra. Et dixit Achaz :\nNon petam, et non tentábo\nDóminum. Et dixit : Audite\nerga domus David : Numquid\nparum vobis est, moléstos esse\nhomínibus, quia molésti estis et\nDeo meo? Propter hoc dabit\nDóminus ipse vobis signum.\nEcce virgo concipiet, et páriet\nfilium, et vocabitur nomen ejus\nEmmánuel. Butyrum et mel\ncómedet, ut sciat reprobáre\nmalum, et eligere bonum.\n\n. j. Non auferétur sceptrum\nde Juda, et dux de fémore ejus,\ndonec véniat, qui mitténdus\nest : * Et ipse erit exspectátio\ngéntium. Y. Pulchrióres sunt\nóculi ejus vino, et dentes ejus\nlacte candidióres, — Et ipse\nerit.",
+ "chars": 2557,
+ "word_count": 464,
+ "mean_conf": 89.67,
+ "weak_pct": 6.47,
+ "weak_words": [
+  [
+   51.2,
+   "Am"
+  ],
+  [
+   66.7,
+   "DIE"
+  ],
+  [
+   52.9,
+   "pér-]|"
+  ],
+  [
+   41.7,
+   "seeculum"
+  ],
+  [
+   43.3,
+   "szeculi"
+  ],
+  [
+   56.5,
+   "quz"
+  ],
+  [
+   42.4,
+   "allelüia,"
+  ],
+  [
+   37.9,
+   "|."
+  ],
+  [
+   0.0,
+   "mundo"
+  ],
+  [
+   48.8,
+   "Hzc"
+  ],
+  [
+   54.3,
+   "quzréntium"
+  ],
+  [
+   52.3,
+   "|,"
+  ],
+  [
+   50.6,
+   "ve-|"
+  ],
+  [
+   41.4,
+   "Stras,"
+  ],
+  [
+   69.4,
+   "porte!"
+  ],
+  [
+   11.5,
+   "FRJAED,"
+  ],
+  [
+   31.8,
+   "1."
+  ],
+  [
+   37.4,
+   "seternáles"
+  ],
+  [
+   36.4,
+   "glórize."
+  ],
+  [
+   0.0,
+   "prelio."
+  ],
+  [
+   2.4,
+   "aternáles"
+  ],
+  [
+   62.9,
+   "tiávit"
+  ],
+  [
+   69.9,
+   "cjus."
+  ],
+  [
+   25.0,
+   "kr."
+  ],
+  [
+   69.6,
+   "intercédat"
+  ],
+  [
+   54.3,
+   "Amen."
+  ],
+  [
+   28.2,
+   "E"
+  ],
+  [
+   55.8,
+   ":"
+  ],
+  [
+   43.5,
+   "profüándum"
+  ],
+  [
+   0.0,
+   "vocabitur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.56
+}

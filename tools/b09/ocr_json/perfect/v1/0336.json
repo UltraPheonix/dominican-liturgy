@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 336,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "250 IN EPIPHA:\n\n[ntroibo in domum tuam in\nholocáustis : * reddam tibi\nvota mea, quæ distinxérunt\nlábia mea.\n\nEt locutum est os meum, *\nin tribulatióne mea.\nHolocáusta medulláta ófferam tibi cum incénso aríetum : * ófferam tibi boves cum\nhircis.\n\nVeníte, audíte, et narrábo,\nomnes qui timétis Deum, *\nquanta fecit ánimae meæ.\n\nAd ipsum ore meo clamávi, *\net exaltávi sub lingua mea.\nIniquitátem si aspéxi in corde\nmeo, * non exáudiet Dóminus.\nProptérea exaudivit Deus, *\net atténdit voci deprecatiónis\nmeae.\n\nBenedictus Deus, * qui non\namóvit oratiónem meam, et\nmisericórdiam suam a me.\nAna. Omnis terra adóret te,\net psallat tibi : psalmum dicat\nnómini tuo Dómine.\n\nPsalmus 71.\nD: judícium tuum regi\nda : *et justítiam tuam fíiio regis :\n\nJudicáre pópulum tuum in\njustítia, * et páuperes tuos in\njudicio.\n\nSuscipiant montes pacem pópulo : * et colles justítiam.\n\nJwdicábit páuperes pópuli, *\net salvos fáciet filios páuperum : * et humiliábit calumniatórem.\n\nEt permanébit cum sole, et\nante lunam, * in generatióne\net generatiónem.\n\nescéndet sicut plávia in vel-\n\nlus : * et sicut stillicidia stillántia super terram.\n\nOriétur in diébus ejus justítia et abundántia pacis : * do. |!\n\nnec auferátur luna.\nNIA DOMINI.\n\n^ Enenassaake. zz ———\nEt dominábitur a mari usque\ni| ad mare :* eta flumine USQue\nad términos orbis terrárum,\n\nCoram illo prócident 4Ethi.\nopes : * et inimíci ejus terram\nlingent.\n\nReges Tharsis, et Ínsulæ mí.\nnera ófferent : * reges Ara.\n\nbum, et Saba dona addu.\ncent :\n\nEt adorábunt eum omnes reges terræ : * omnes gentes\nsérvient ei :\n\nQuia liberábit páuperem a\npoténte : * et páuperem, cui\nnon erat adjutor.\n\nParcet páuperi et ínopi : *et\nánimas páuperum salvas fáciet.\n\nEx usuris et iniquitáte réd.\nimet ánimas eórum : * et honorábile nomen eórum coram\nillo.\n\nEt vivet, et dábitur ei de auro\nArábie, * et adorábunt de\nipso semper : * tota die benedicent ei.\n\nEt erit firmaméntum in terra\nin summis móntium, * superextollétur super Líbanum fructus ejus : * et florébunt decivitáte sicut foenum terræ.\n\nSit nomen ejus benedictum\nin sæcula : * ante solem pétmanet nomen ejus.\n\nEt benedicéntur in ipso omnes tribus terræ : * omnes gentes magnificábunt eum.\n\nBenedíctus Dóminus Deus\nIsrael, * qui facit mirabilia sclus : \"\nEt benedíctum nomen majtstátis ejus in ætérnum :* et\nreplébitur majestáte ejus omnis terra : * fiat, fiat. j\n\nAna. Reges Tharsis, et ínsule munera ófferent Regi Domino.\n\nuu ER c",
+ "chars": 2416,
+ "word_count": 441,
+ "mean_conf": 88.49,
+ "weak_pct": 8.39,
+ "weak_words": [
+  [
+   23.5,
+   "EPIPHA:"
+  ],
+  [
+   68.5,
+   "[ntroibo"
+  ],
+  [
+   60.9,
+   "aríe-"
+  ],
+  [
+   66.5,
+   "ánimae"
+  ],
+  [
+   42.1,
+   "Dómine."
+  ],
+  [
+   35.4,
+   "D:"
+  ],
+  [
+   54.9,
+   "justítiam."
+  ],
+  [
+   28.3,
+   "Jwdicábit"
+  ],
+  [
+   63.3,
+   "ante"
+  ],
+  [
+   44.4,
+   "plávia"
+  ],
+  [
+   68.4,
+   "justí-"
+  ],
+  [
+   39.6,
+   "^"
+  ],
+  [
+   0.0,
+   "Enenassaake."
+  ],
+  [
+   0.0,
+   "zz"
+  ],
+  [
+   0.0,
+   "———"
+  ],
+  [
+   30.2,
+   "mari"
+  ],
+  [
+   41.0,
+   "i|"
+  ],
+  [
+   41.0,
+   "ad"
+  ],
+  [
+   36.4,
+   "|"
+  ],
+  [
+   68.1,
+   "terrárum,"
+  ],
+  [
+   58.6,
+   "4Ethi."
+  ],
+  [
+   66.9,
+   "Ínsulze"
+  ],
+  [
+   15.9,
+   "mí."
+  ],
+  [
+   61.8,
+   "reges"
+  ],
+  [
+   22.3,
+   "addu."
+  ],
+  [
+   53.1,
+   "ges"
+  ],
+  [
+   66.9,
+   "terree"
+  ],
+  [
+   56.9,
+   "*et"
+  ],
+  [
+   20.3,
+   "Arábie,"
+  ],
+  [
+   57.1,
+   "dicent"
+  ],
+  [
+   62.3,
+   "sc-"
+  ],
+  [
+   8.8,
+   "majt-"
+  ],
+  [
+   0.0,
+   ":*"
+  ],
+  [
+   44.8,
+   "Do-"
+  ],
+  [
+   11.9,
+   "uu"
+  ],
+  [
+   25.0,
+   "ER"
+  ],
+  [
+   45.7,
+   "c"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 134,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "48 FERIA SECUNDA\n\nNe avértas fáciem tuam a\nme : * ne declínes in ira a servo tuo.\n\nAdjutor meus esto : * ne derelinquas me, neque despícias\nme Deus salutáris meus.\n\nQuóniam pater meus, et mater mea dereliquérunt me : *\nDóminus autem assumpsit me.\n\nLegem pone mihi Dómine in\nvia tua : * et dirige me in sémitam rectam propter inimícos meos.\n\nNe tradíderis me in ánimas\ntribulántium me : * quóniam\ninsurrexérunt in me testes iní-\n\nqui, et mentíta est iníquitas\nsibi.\n\nCredo vidére bona Dómini *\nin terra vivéntium.\n\nExspécta Dóminum, viríliter\nage: *et confortétur cor tuum,\net sustine Dóminum.\n\nPsalmus 27.\nD te Dómine clamábo, $\nDeus meus ne siíleas a\nme : * nequándo táceas a me,\net assimilábor descendéntibus\nin lacum.\n\nExáudi Dómine vocem deprecatiónis meæ dum oro ad\nte : * dum extóllo manus meas\nad templum sanctum tuum.\n\nNe simul trahas me cum peccatóribus : * et cum operántibus iniquitátem ne perdas\nme :\n\nQui loquuntur pacem cum\npróximo suo, * mala autem in\ncórdibus eórum.\n\nDa illis secundum ópera eórum, * et secundum nequítiam\nadinventiónum ipsórum.\n\nSecundum ópera mánuum\neórum tribue illis : * redde|\nretributiónem córum ipsis.\n\nQuóniam non intellexérunt |:\nM M\nAD MATUTINUM.\n\nópera Dómini, * et in ópera\nmánuum ejus déstrues illos, et\nnon ædificábis eos.\n\nBenedíctus Dóminus : * quo.\nniam exaudívit vocem depre.\ncatiónis meæ.\n\nDóminus adjutor meus, e\nprotéctor meus : * in ipso\nsperávit cor meum, et adjutus\nsum.\n\nEt reflóruit caro mea : * et\nex voluntáte mea confitébor ei.\n\nDóminus  fortitudo — plebis\nsuc :*et protéctor salvatió.\nnum Christi sui est.\n\nSalvum fac pópulum tuum\nDómine, $ et bénedic hereditáti tuæ : * et rege eos, et extólle\nillos usque in ætérnum.\n\nAntiphona. Dóminus defénsor vitæ meæ.\n\nPsalmus 28.\n\nFFERTE Dómino filii Dei: *\nafférte Dómino filios arietum:\n\nAfférte Dómino glóriam et\nhonórem, $ afférte Dómino\nglóriam nómini ejus : * ad.\noráte Dóminum in átrio sanCtO ejus.\n\nVox Dómini super aquas, *\nDeus majestátis intónuit : *\nDóminus super aquas multas.\n\nVox Dómini in virtute : *\nvox Dómini in magnificéntia.\n\nVox Dómini confringéntis\ncedros : * et confrínget Dóminus cedros Libani :\n\nEt commínuet eas tamquam\nvítulum Líbani : * et diléctus\nquemádmodum filius unicórnium,\n\nVox Dómini intercidéntis\nflammam ignis : * vox Dómini\nconcutiéntis desértum : * et\ncommovébit Dóminus desértum Cades.",
+ "chars": 2331,
+ "word_count": 413,
+ "mean_conf": 90.54,
+ "weak_pct": 5.57,
+ "weak_words": [
+  [
+   52.6,
+   "age:"
+  ],
+  [
+   52.6,
+   "*et"
+  ],
+  [
+   64.7,
+   "confortétur"
+  ],
+  [
+   59.9,
+   "süstine"
+  ],
+  [
+   46.5,
+   "siíleas"
+  ],
+  [
+   64.2,
+   "meze"
+  ],
+  [
+   48.6,
+   "Secündum"
+  ],
+  [
+   63.9,
+   "intellexérunt"
+  ],
+  [
+   63.9,
+   "|:"
+  ],
+  [
+   20.7,
+   "o"
+  ],
+  [
+   21.8,
+   "——M"
+  ],
+  [
+   42.3,
+   "M"
+  ],
+  [
+   39.7,
+   "e"
+  ],
+  [
+   4.8,
+   "adjutus"
+  ],
+  [
+   53.1,
+   "suc"
+  ],
+  [
+   56.4,
+   "$"
+  ],
+  [
+   53.0,
+   "filii"
+  ],
+  [
+   64.5,
+   "Dei:"
+  ],
+  [
+   64.5,
+   "*"
+  ],
+  [
+   68.2,
+   "arie-"
+  ],
+  [
+   64.8,
+   "filius"
+  ],
+  [
+   35.8,
+   "concutiéntis"
+  ],
+  [
+   23.1,
+   "Cades."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

@@ -1,0 +1,100 @@
+{
+ "volume": 2,
+ "pdf_page": 81,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "ORA\nDICENDA AN]\n\nAperi Dómine os meum ad\n\nbenedicéndum nomen sanctum tuum : munda cor meum\nab ómnibus vanis, pervérsis,\net aliénis cogitatiónibus : intelléctum illáumina, afféctum inflámma, ut digne, atténte, ac\ndevóte hoc Officium recitáre\n\nORA\n\nDICENDA POS\n\nOrationem sequentem devote\npost Officium recitantibus Leo\nPapa X. defectus et culpas in\neo persolvendo ex humana fragilitate contractas indulsit.\n\nACROSANCT;E et individuae\n\nTrinitáti, crucifíxi Dómini\nnostri Jesu Christi humanitáti, beatíssimae ac gloriosíssima sempérque Virginis Maríæ fecundze integritáti, et ómnium Sanctórum universitáti,\nsit sempitérna laus, honor,\nvirtus, et glória ab omni creatura, nobisque remíssio ómnium peccatórum, per infinita\nsæcula sæculórum. Amen.\n\nY.Beáta víscera Mariæ Virginis, quæ portavérunt ætérni\nPatris Fílium. Ey. Et beáta\nubera, quæ lactavérunt Christum Dóminum.\nTIO\n\nrE OFFICIUM\n\nváleam, et exaudiri mérear\nante conspéctum divinae majestátis tuæ. Per Christum Dóminum nostrum. Ey. Amen.\nDómine, in unióne illíus divínae intentiónis, qua ipse in\nterris laudes Deo persolvisti,\nhas tibi horas persólvo.\n\nTIO\nST OFFICIUM\n\nDicitur pro statu summi Pontificis, et Ecclesiae :\n\nPater noster, qui es in caelis:\nsanctificétur nomen tuum.\n\nAdvéniat regnum tuum.\n\nFiat voluntas tua, sicut in\ncælo, et in terra.\n\nPanem nostrum quotidiánum\nda nobis hódie.\n\nEt dimítte nobis débita nostra, sicut et nos dimittimus\ndebitóribus nostris.\n\nEt ne nos inducas in tentatiónem.\n\nSed libera nos a malo. Amen.\n\nvE Maria, grátia plena :\nDóminus tecum : benedi-\n\ncta tu in muliéribus, et benedictus fructus ventris tui, Jesus.\nSancta María, Mater Dei, ora\npro nobis peccatóribus, nunc et\nin hora mortis nostrae. Amen.",
+ "chars": 1696,
+ "word_count": 266,
+ "mean_conf": 89.57,
+ "weak_pct": 7.89,
+ "weak_words": [
+  [
+   66.1,
+   "AN]"
+  ],
+  [
+   18.2,
+   "illáümina,"
+  ],
+  [
+   4.6,
+   "Officium"
+  ],
+  [
+   68.6,
+   "POS"
+  ],
+  [
+   41.8,
+   "individuae"
+  ],
+  [
+   43.7,
+   "crucifíxi"
+  ],
+  [
+   59.3,
+   "beatíssimae"
+  ],
+  [
+   58.1,
+   "óm-"
+  ],
+  [
+   0.0,
+   "seecula"
+  ],
+  [
+   56.4,
+   "szeculórum."
+  ],
+  [
+   38.0,
+   "Vir-"
+  ],
+  [
+   38.5,
+   "quz"
+  ],
+  [
+   20.5,
+   "rE"
+  ],
+  [
+   32.8,
+   "divinae"
+  ],
+  [
+   66.2,
+   "Ey."
+  ],
+  [
+   47.6,
+   "nae"
+  ],
+  [
+   31.5,
+   "TIO"
+  ],
+  [
+   35.3,
+   "caelis:"
+  ],
+  [
+   35.8,
+   "debitóribus"
+  ],
+  [
+   21.8,
+   "libera"
+  ],
+  [
+   8.7,
+   "benedi-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.49
+}

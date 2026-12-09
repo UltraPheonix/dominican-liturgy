@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 221,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "g— FERIA QUINTA .\n———— * * ^\n\nAna. Beáti omnes, qui timent\n\nDóminum.\nPsalmus 128.\n\nPE expugnavérunt me a|\n\njuventute mea, * dicat nunc\n\nIsrael : ,\n\nSepe expugnaverunt me a\njuventute mea : * étenim non\n\notuérunt mihi.\n\nSupra dorsum meum fabrica- |.\nvérunt peccatóres : * prolongavérunt iniquitátem suam.\n\nDóminus justus concidit cervices peccatórum : * confundántur et convertántur retrórsum omnes, qui odérunt Sion.\n\nFiant sicutfcenum tectórum:*\nquod priusquam evellátur exáruit :\n\nDe quo non implévit manum\nsuam qui metit, * et sinum\nsuum qui manípulos cólligit.\n\nEt non dixérunt qui praeteríbant : Benedictio Dómini super\nvos : * benediximus vobis in\nnómine Dómini.\n\nAua. Bencedíximus vobis in\nnómine Dómini.\n\nPsalmus 129.\n\nD: profundis clamávi ad te\n-/ Dómine : * Dómine exáudi vocem mcam :\n\nFiantaures tuzeintendéntes, *\nin vocem deprecatiónis meæ.\n\nSi iniquitátes observáveris\nDómine : * Dómine quis sustinébit ?\n\nQuia apud te propitiátio est:*\net propter legem tuam sustínui te Dóminc.\n\nSustínuit ánima mea in verbo\nejus : * sperávit ánima mea in\nDómino.\n\nA custódia matutína usque ad\nnoctem : * speret Israel in\nDómino.\n\n—\n\nQuia apud Dóminum misericórdia : * et copiósa apud eum\nredémptio.\n\nEt ipse rédimet Israel, * ex\nómnibus iniquitátibus ejus.\n\nAna. De profundis clamávi\nad te Dómine,\n\nPsalmus :30.\n\nDomine non est exaltátum\ncor meum : * neque eláti\nsunt óculi mei.\nNeque ambulàvi in magnis: *\nneque in mirabilibus super me.\nSi non huníliter sentiébam: *\nsed exaltávi ánimam meam :\nSicut ablactátus est super\nmatre sua, * ita retributio in\nánima mca.\nSperct Israel in Dómino, * ex\nhoc nunc et usque in seculum.\nAna. Sperct Israel in Dómino.\n\nAB OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAd Magnificat Ana. Respexísti humilitátem meam Dómine Deus meus,\n\nCetera pro Tempore ut in Vesperis Feriae secundae, pag. 131.\net pag. 132.\n\nFERIA QUINTA\nAD VESPERAS.\n\nPsalmus 131.\nEM ENTO Dómine David, *\net omnis mansuetudinis\nejus : j\nSicut jurávit Dómino, * votum vovit Deo Jacob :\nSi introíero in tabernáculum\ndomus meæ, * si ascéndero in\nlectum strati mei :",
+ "chars": 2091,
+ "word_count": 369,
+ "mean_conf": 89.31,
+ "weak_pct": 7.86,
+ "weak_words": [
+  [
+   16.7,
+   "g—"
+  ],
+  [
+   52.4,
+   "————"
+  ],
+  [
+   26.7,
+   "€"
+  ],
+  [
+   9.8,
+   "€"
+  ],
+  [
+   22.4,
+   "PE"
+  ],
+  [
+   62.8,
+   "a|"
+  ],
+  [
+   17.5,
+   ","
+  ],
+  [
+   22.9,
+   "expugnaverunt"
+  ],
+  [
+   49.7,
+   "peccatóres"
+  ],
+  [
+   60.5,
+   "concidit"
+  ],
+  [
+   23.7,
+   "priüsquam"
+  ],
+  [
+   39.4,
+   "Benedictio"
+  ],
+  [
+   55.5,
+   "vos"
+  ],
+  [
+   39.6,
+   "Bencedíximus"
+  ],
+  [
+   43.3,
+   "-/"
+  ],
+  [
+   44.5,
+   "Fiantaures"
+  ],
+  [
+   66.5,
+   "ánima"
+  ],
+  [
+   64.4,
+   "—"
+  ],
+  [
+   55.2,
+   "VESPERAS."
+  ],
+  [
+   47.4,
+   "huníliter"
+  ],
+  [
+   11.6,
+   "sentiébam:"
+  ],
+  [
+   25.0,
+   "seculum."
+  ],
+  [
+   54.8,
+   "Aia."
+  ],
+  [
+   67.1,
+   "Sperct"
+  ],
+  [
+   45.9,
+   "secundae,"
+  ],
+  [
+   61.8,
+   "EM"
+  ],
+  [
+   61.8,
+   "ENTO"
+  ],
+  [
+   44.7,
+   "j"
+  ],
+  [
+   63.0,
+   "introíero"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.88
+}

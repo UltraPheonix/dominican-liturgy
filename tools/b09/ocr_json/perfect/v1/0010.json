@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 10,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 157.0,
+ "text": "vj. DULLA\n\nper omnia inviolabiliter et\npramissis per quoscumque .\nsarum Palatii Apostolici Au\nnales, ctiam de latere Lega\neorum cuilibet quavis aliter\nritate, judicari et definiri\nhis a quoquam quavis auc!\nattentari. Non obstantibus\nin prainsertis Innocentii\n\nobstare, ceterisque contrari\nut presentium Litterarum\nLibris impressis, manu ali\npersonæ in ecclesiastica di\nfides. tam in judicio, quan\ndem prasentibus adhiberet\nRoma apud sanctam Maria\nSeptembris MDCCXXXVI.\n\nPRO D. CARDINALI (\n\nvez\ne\n2p\nCLEMENTIS PAPA XII.\n\n. exacte observari; sicque, et non aliter in\nJudices ordinarios, et delegatos, etiam cau. .\n1iditores, ac sancte Romanæ Ecclesi: Cardi.\ntos, dictzeeque Sedis Nuntios, sublata eis, et\n' judicandi et interpretandi facultate, et aucto.\ndebere, ac irritum et inane, si secus super '\ntoritate scienter, vel ignoranter contigerit !\npraemissis, necnon omnibus et singulis, quæ\nPradecessoris Litteris concessa sunt non,\niis quibuscumque. Ceterum volumus pariter,\ntransumptis, seu exemplis, etiam in ipsis\ncujus Notarii publici subscriptis, et sigillo\nignitate constitutæ, munitis, eadem prorsus '\nn extra illud, ubique adhibeatur, quæ cisur, si forent exhibitz, vel ostensae. Datum\nim Majorem sub Anulo Piscatoris die XIX.\n. Pontificatus nostri Anno septimo.\n\nOLIVERIO. P. L. JACQUET.",
+ "chars": 1296,
+ "word_count": 192,
+ "mean_conf": 88.27,
+ "weak_pct": 10.42,
+ "weak_words": [
+  [
+   60.9,
+   "|"
+  ],
+  [
+   20.3,
+   "presentium"
+  ],
+  [
+   63.5,
+   "Roma"
+  ],
+  [
+   23.0,
+   "Maria"
+  ],
+  [
+   0.0,
+   "vez"
+  ],
+  [
+   66.7,
+   "e"
+  ],
+  [
+   67.6,
+   "2p"
+  ],
+  [
+   21.5,
+   "XII."
+  ],
+  [
+   20.2,
+   "."
+  ],
+  [
+   69.5,
+   "."
+  ],
+  [
+   64.2,
+   "1iditores,"
+  ],
+  [
+   10.8,
+   "sancte"
+  ],
+  [
+   43.0,
+   "Ecclesi:"
+  ],
+  [
+   52.7,
+   "tos,"
+  ],
+  [
+   55.4,
+   "dictzeeque"
+  ],
+  [
+   41.9,
+   "'"
+  ],
+  [
+   35.6,
+   "praemissis,"
+  ],
+  [
+   39.0,
+   "cujus"
+  ],
+  [
+   28.5,
+   "constitutz,"
+  ],
+  [
+   16.4,
+   "ostensae."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 2.84
+}

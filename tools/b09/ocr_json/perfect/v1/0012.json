@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 12,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "viij. DE ANNO ET\n\nDE CYCLO\nDECENNOVENNALI AUREI NUMERI.\n\nYCLUS decennovennalis Aurci\n\nnum. est revolutio numeri 19\nannorum a l usque ad 19, qua rcvolutione peracta, iterum ad unitatem reditur. Verbi gratia, anno\n1850 numerus Cycli decennovennalis, qui dicitur Aureus, est 8; anno\nsequenti 1851 erit 9 et ita deinceps\nin sequentibus annis, uno semper\namplius, usque ad 19, qui Aureus\n\n6 7. 8$ 39 10.\n15. 16 017. 18 19.\n\nAnno 1582 tribuatur primus numerus tabelle, qui est 6, secundus\nautem, qui est 7, sequenti anno\n1583, et ita deinceps in infinitum,\ndonec ad annum, cujus Aureum numerum quáaàris, perveniatur : redeundo ad principium tabellz, quoticscumque eam percurreris. Nam\nnumerus, in quem annus propositus\ncadit, dabit Aureum numerum quasitum.\n\nMODUS\nBREVIS COGNOSCENDI\n\nAUREUM NUMERUM CUJUSQUE\nANNI.\n\nNumero anni de quo quaris, adde\nunicam unitatem 1. Exempli gratia, anno 1833 adde 1; summam inde conflatam divide per 19; quod\nsuperest, erit Aurcusnumerus ipsius\nanni : si nihil superest, erit Aureus\nnumcrus 19.\n\nDEEPACTIS, ET NOVILUNIIS.\n\nPACTA nil aliud est, quam numerus dierum, quibus annus\nSolaris communis dierum 365 annum communem Lunarem dierum\n35* superat : ita ut Epacta primi\nanni sit 11, cum hoc numero annus\nSolaris communis Lunarem annum\ncommuncm excedat : atque adeo\nsequenti anno Novilunia contingant\n11 diebus prius, quam anno primo.\nEx quo fit Epactam secundi anni\n\n4\nEJUS PARTIBUS.\n\nnumerus cadet in annum 1861, post\nuem iterum ad unitatem redeunum est, ita ut anno 1862 Aureus\nnum, sit rursus 1, et anno 1863,\n2, ctc.\nIgitur ut Aureus numerus quolibet anno proposito inveniatur, composita est sequens tabella Aureo.\nrum numerorum, cujus usus incipit ab anno correctionis 1582 incluSive, duratque in perpetuum. Ex ca\nenim Aureus numerus cujuslibet :\nanni post annum 15982 reperietur\nhoc modo :\n\n1l. 12. 13. 14.\nl. 2. 3. $4 x\n\nesse 22, cum co anno rursum annus\nSolaris Lunarem annum superet 11\ndiebus, qui additi ad 11 dies primi\nanni, efficiunt 22, ac proinde finito\nhoc anno, Novilunia contingere 22\ndiebus prius, quam primo anno :\nEpactam autein tertii anni esse 3,\nquia si rursus 11 dies ad 22 adji- ,\nciantur, eflicietur num. 33 a quo si\nrejiciantur 30 dies, qui unam Lunationem Embolismalem constituunt, ;\nrelinquentur 3, atque ita deinceps. !\nProgrediuntar enim Epacte omnes\nper continuum augmentum 11 dicrum, abjectis tamen 30, quando\nrejici possunt. Solum, quando perventum erit ad ultimam Epactam\nAureo num. 19 respondentem, qux\nest 29, adduntur 12 ut abjectis 30\nex composito num. 411 habeatut\nrursus Epacta 11 ut in principio,\nquod ideo fit, ut ultima Lunatio\nEmbolismica, currente Aurco num.\n19 sit tantum 29 dierum. Si enim\n30 dies contineret, ut alie sex Lunationes Embolismice, non redirent Novilunia post 19 annos Solares, ad eosdem dies, sed versus\ncaleem — mensium  prolaberentur,\ncontingerentque uno die tardius\nquam ante 19 annos. De qua re\nplura invenies in libro novæ rationis restituendi Kalendarii Romani.\nSunt autem novemdecim Epactz,\nquot et Aurei numeri, respondebantque ipsis Aureis numeris ante\nKalendarii correctionem eo modo,\nquo in hac tabella dispositze sunt,\n\n—",
+ "chars": 3124,
+ "word_count": 531,
+ "mean_conf": 92.02,
+ "weak_pct": 4.33,
+ "weak_words": [
+  [
+   14.2,
+   "tem"
+  ],
+  [
+   8.1,
+   "8$"
+  ],
+  [
+   57.9,
+   "39"
+  ],
+  [
+   54.6,
+   "017."
+  ],
+  [
+   27.5,
+   "tabelle,"
+  ],
+  [
+   8.8,
+   "quáaàris,"
+  ],
+  [
+   40.8,
+   "qua-"
+  ],
+  [
+   64.5,
+   "numcrus"
+  ],
+  [
+   55.4,
+   "DEEPACTIS,"
+  ],
+  [
+   0.0,
+   "posita"
+  ],
+  [
+   66.5,
+   "Aureus"
+  ],
+  [
+   56.7,
+   "15982"
+  ],
+  [
+   63.6,
+   "1l."
+  ],
+  [
+   45.0,
+   "$4"
+  ],
+  [
+   46.7,
+   "autein"
+  ],
+  [
+   64.9,
+   "dic-"
+  ],
+  [
+   69.6,
+   "11"
+  ],
+  [
+   15.8,
+   "contineret,"
+  ],
+  [
+   30.1,
+   "eosdem"
+  ],
+  [
+   66.1,
+   "caleem"
+  ],
+  [
+   42.7,
+   "—"
+  ],
+  [
+   69.8,
+   " prolaberentur,"
+  ],
+  [
+   34.6,
+   "dispositze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.97
+}

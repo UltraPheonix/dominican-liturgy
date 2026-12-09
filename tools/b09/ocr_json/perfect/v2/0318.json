@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 318,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "236 INFRA HEBD. DOM, VI. POS\n\nOratio.\n[ ^e nobis, quaesumus\nDómine, semper spiritum\ncogitándi quæ recta sunt, pro- |!\npitius, et agéndi : ut qui sine |'\nte esse non póssumus, secun-|'\ndum te vivere valeámus. Per.\n\nDOMINICA VI.\nPOST OCT. TRINITATIS.\n\nIN I. NOCTURNO.\nIncipit liber tértius Regum.\nLectio j. Cap. 1.\n\nT rex David senuerat, habebátque ætátis plurimos\ndies : cumque operirétur véstibus, non calefiébat, Dixérunt\nergo ei servi sui : Quærámus\ndómino nostro regi adolescéntulam virginem, et stet coram\nrege, et fóveat cum, dormiátque in sinu suo, et calefáciat\ndóminum nostrum regem.Quæsiérunt ígitur adolescéntulam\nspeciósam in ómnibus finibus\nIsrael, et invenérunt Abisag\nSunamitidem, et adduxérunt\neam ad regem.\nLectio ij.\nRAT autem puélla pulchra\nnimis, dormiebátque cum\nrege, et ministrábat ci, rex vero\nnon cognóvit eam. Adonias\nautem filius Haggith elevabàtur, dicens : Ego regnábo.\nFecítque sibi currus et équites,\net quinquagínta viros, qui currerent ante eum, Nec corrípuit\neum pater suus aliquándo, dicens : Quare hoc fecisti? Erat\nautem et ipse pulcher valde,\nsecundus natu post Absalom.Et\nsermo ei cum Joab filioSarvize,\net cum Abiathar sacerdóte, qui\nadjuvábant partes Adoniæ.\nT OCTAVAM TRINITATIS.\n\nLectio iij.\n\nADOC vero sacérdos, et Ba.\n\nnalas filius Joiadæ, et Nathan prophéta, et Sémei et Rei\net robur exércitus David non\nerat cum Adonía. Immolátis\nergo Adonías ariétibus et vitulis, et univérsis pinguibus juxta\nlápidem Zóheleth, qui erat vicinus fonti Rogel, vocávit univérsos fratres suos filios regis,\net omnes viros Juda servos regis. Nathan autem prophétam,\net Banaíam, et robustos quosque, et Salomónem fratrem\nsuum non vocávit.\n\nFERIA SECUNDA.\nDe libro tértio Regum.\nLectio j. Cap. r.\n1iXIT. Nathan : Dómine mi\nD rex, tu dixisti : Adonias\nregnet post me, et ipse sédeat\nsuper thronum meum? Quia\ndescéndit hódie, et immolàvit\nboves, et pinguia, et arietes\nplurimos, et vocávit univérsos\nfilios regis et principes exércitus, Abíathar quoque sacerdó-\ntem : illisque vescéntibus, et\nbibéntibus coram eo, et dicéntibus : Vivat rex Adonias : me\nservum tuum, et Sadoc sacerdótem, et Banaíam fílium Joíadæ, et Salomónem fámulum\ntuum non vaocávit.\nLectio ij.\n\nUMQUID a dómino meo\nIN rege exivit hoc verbum, et\nmihi non indicásti servo tuo\nquis sessurus esset super thronum dómini mei regis post\neum? Et respóndit rex David,\ndicens : Vocáte ad me Bethsabéc, Quæ cum fuisset ingréssa\ncoram rege, et stetisset ante\ncum, jurávit rex, et ait ; Vivit\nDóminus, qui éruit ánimam\n\nii i E",
+ "chars": 2504,
+ "word_count": 423,
+ "mean_conf": 89.79,
+ "weak_pct": 7.33,
+ "weak_words": [
+  [
+   58.0,
+   "VI."
+  ],
+  [
+   68.1,
+   "["
+  ],
+  [
+   56.7,
+   "^e"
+  ],
+  [
+   48.7,
+   "quaesumus"
+  ],
+  [
+   21.3,
+   "sine"
+  ],
+  [
+   21.3,
+   "|'"
+  ],
+  [
+   66.9,
+   "calefiébat,"
+  ],
+  [
+   63.4,
+   "Quzerámus"
+  ],
+  [
+   28.3,
+   "elevabà-"
+  ],
+  [
+   48.0,
+   ":"
+  ],
+  [
+   66.6,
+   "filioSarvize,"
+  ],
+  [
+   68.7,
+   "T"
+  ],
+  [
+   64.3,
+   "Ba."
+  ],
+  [
+   62.9,
+   "Joiadze,"
+  ],
+  [
+   51.3,
+   "Juda"
+  ],
+  [
+   68.0,
+   "non"
+  ],
+  [
+   69.9,
+   "vocávit."
+  ],
+  [
+   4.6,
+   "1iXIT."
+  ],
+  [
+   34.8,
+   "pinguia,"
+  ],
+  [
+   18.1,
+   "arietes"
+  ],
+  [
+   35.2,
+   "Abíathar"
+  ],
+  [
+   68.5,
+   "illisque"
+  ],
+  [
+   65.8,
+   "dz,"
+  ],
+  [
+   57.5,
+   "vaocávit."
+  ],
+  [
+   64.5,
+   "béc,"
+  ],
+  [
+   19.3,
+   "stetisset"
+  ],
+  [
+   67.8,
+   "ante"
+  ],
+  [
+   29.6,
+   "Dóminus,"
+  ],
+  [
+   31.6,
+   "ii"
+  ],
+  [
+   37.0,
+   "i"
+  ],
+  [
+   45.1,
+   "E"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

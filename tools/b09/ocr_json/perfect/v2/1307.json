@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 1307,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "SEPTEM PSALMI\n\n* Si simul eveniant Obitus\net Anniversarium, dimittatur\nOratio Deus, vénize., et prima\ndicatur pro prasenti Defuncto, secunda de Anniversario,\ntertia non mutetur.\n\nIN OFFICIO ORDINARIO\nPRO DEFUNCTIS FRATRIBUS,\nSORORIBUS, FAMILIARIBUS\nET BENEFACTORIBUS\nOratio prima.\nDeus, véniz largítor et humánæ salutis auctor,quæsumus cleméntiam tuam : ut\nnostrae congregatiónis fratres,\nsoróres, familiáres et benefactóres, qui ex hoc saeculo\ntransiérunt, beáta María sem-\nper Vírgine intercedénte cum\nómnibus Sanctis tuis, ad perpétuae beatitudinis consórtium\nperveníre concédas.\n\nOratio secunda.\n\nD25 qui nos patrem et matrem honoráre præcepísti,\nmiserére cleménter animábus\nparéntum nostrórum : eorumque peccáta dimitte, nosque\neos in zelérnze claritátis gáudio:\nfac vidére,\n\nOratio tertia.\n\nLibELIUM Deus ómnium\n.cónditor et  redémptor,\nanimábus famulórum famularuimque tuárum  remissiónem cunctórum tríbue peccatórum : ut indulgéntiam, quam\nSemper optavérunt, piis supplicatiónibus ^ consequántur.\nQui vivis et regnas cum Deo\nPatre in unitáte Spíritus sanCt! Deus, per ómnia sæcula\nSæculórum. Er, Amen.\nFinita ultima Oratione, non\n\nFRAD. — G\nPCENITENTIALES. 193*\n\nsubdatur Dóminus vobíscum.,\nneque Benedicámus Dómino.,\nneque Fidélium., sed tan-\ntum :\nEE Sd in pace.\nE. Amen.\nPostea dicatur Pater noster.,\nnisi immediate dicendum fuerit Completorium diei,\n\nT Quando Officium ordinarium pro Fratribus, Sororibus,\nFamiliaribus et Benefactoribus agitur in conventu, NoCturnis continuentur semper\nLaudes, cum vacaverit, Quod\nsi non vacaverit, finito ultimo E. Libera me. cum Versibus, dicatur Pater noster.\nDeinde dicat Sacerdos : Ft ne\nnos inducas in tentatiónem,\nEr. Sed libera nos a malo.\n\nY. A porta inferi. jj, Erue\nDómine ánimas eórum.\nDóminus vobiscum. RH, Et\ncum spiritu tuo. Orémus.\nOratio. Fidélium Deus ómnium., ut supra.\n\nRequiéscant in pace.\n\nRE. Amen. Deinde Pater noSter. secreto.\n\nSEPTEM\n\nPSALMI PCENITENTIALES.\n\nAna, Ne reminiscáris.\nPsalmus 6,\nDomine ne in furóre tuo\nárguas me, * neque inira |.\ntua corrípias me.\n\nMiserére mei Dómine quóniam infirmus sum : * sana me\nDémine quóniam conturbáta\nsunt ossa mea.\n\nEt ánima mea turbáta est\nvalde : * sed tu Dómine usquequo?",
+ "chars": 2188,
+ "word_count": 344,
+ "mean_conf": 88.17,
+ "weak_pct": 10.47,
+ "weak_words": [
+  [
+   61.5,
+   "vénize.,"
+  ],
+  [
+   66.0,
+   "auctor,quze-"
+  ],
+  [
+   60.1,
+   "saeculo"
+  ],
+  [
+   62.6,
+   "przecepísti,"
+  ],
+  [
+   51.5,
+   "dimitte,"
+  ],
+  [
+   53.7,
+   "gáudio:"
+  ],
+  [
+   60.8,
+   ".cónditor"
+  ],
+  [
+   40.9,
+   "larüimque"
+  ],
+  [
+   60.8,
+   " remissió-"
+  ],
+  [
+   58.7,
+   "|"
+  ],
+  [
+   0.0,
+   "Semper"
+  ],
+  [
+   65.2,
+   "Ct!"
+  ],
+  [
+   0.0,
+   "Seeculórum."
+  ],
+  [
+   68.0,
+   "Er,"
+  ],
+  [
+   51.6,
+   "FRAD."
+  ],
+  [
+   56.5,
+   "—"
+  ],
+  [
+   64.4,
+   "|tum"
+  ],
+  [
+   64.4,
+   ":"
+  ],
+  [
+   19.3,
+   "EE"
+  ],
+  [
+   0.0,
+   "Sd"
+  ],
+  [
+   46.3,
+   "E."
+  ],
+  [
+   54.9,
+   "fue-"
+  ],
+  [
+   24.3,
+   "Cturnis"
+  ],
+  [
+   51.7,
+   "E."
+  ],
+  [
+   43.5,
+   "tentatiónem,"
+  ],
+  [
+   50.2,
+   "inferi."
+  ],
+  [
+   32.2,
+   "jj,"
+  ],
+  [
+   15.4,
+   "vobiscum."
+  ],
+  [
+   45.1,
+   "RH,"
+  ],
+  [
+   68.8,
+   "Oratio."
+  ],
+  [
+   69.1,
+   "Fidélium"
+  ],
+  [
+   69.9,
+   "Deus"
+  ],
+  [
+   61.5,
+   "RE."
+  ],
+  [
+   38.8,
+   "|."
+  ],
+  [
+   26.3,
+   "niam"
+  ],
+  [
+   48.6,
+   "infirmus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 1057,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "-\n\nT m\nDIE XIX. MARTII. S. JOSEP\n\n-——OÓ 33 .\nRítuum Congregatiónis consulto, cultum confirmávit, indulsitque ut in univérso Praedicatórum Ordine festum beátæ Sibyllínae cum Officio et\nMissa celebrarétur.\n\nIN III. NOCTURNO.\nHomiliain EvangeliumSímile\nerit regnum ccelórum decem\nvirgínibus. de Communi unius\nVirg. non Martyris, pag. roo*.\nEMPORE PASCHALI, Lectio\nprima erit De virgínibus.,\nLectio secunda et Lectio tertia\nerunt quarta et sexta de suprapositis signatæ *,\n\nESTUM S. Joseph universae\nF Ecclesiæ Patroni, si occurrerit in. Dominica Passionis,\ntransferendum eritin Feriam secundam immediate sequentem.\n\nDIE XIX.\n\nS. JOSEPH C\nSPONSI B. MA\nTEMPORE QU.\nTOTUM\n\nAD I. VESPERAS.\nSuper Psalmos Ana. Missus\nest Angelus Gábriel a Deo ad\nMaríam Virginem desponsàátam Joseph. Psalmus Laudáte\nPueri. cum ceteris, pag. 145.\nCapitulum. Prov. 28. et 27.\nIR fidélis multum laudábi-\n. tur : et qui custos est dómini sui glorificábitur.\n\n. R- Angelus Dómini appáruit\n\n* Quoties vero inciderit in\nMajorem Hebdomadam, reponendum erit in Feria quarta\npost Dominicam in Albis tamquam in sede propria, servato\nRubricarum præscripto quoad\ntranslationem festorum iisdem\ndiebus occurrentium.\n\nFestum S. Joseph celebretur\ncum Octava Solemni, quæ tamen omnino cesset Dominica\nin Ramis palmarum, si infra\neam Octavam praedicta Dominica inciderit\n\n* Si festum S. Joseph ante\nDominicam in Ramis palmarum evenerit, omnia fiant ut\nhic pro Tempore Quadragesimæ notatum est.\n\n1 Si vero Tempore Paschali\ncelebrandum fuerit, de ipso\nfiat Officium ut pag. 983.et sequentibus est signatum.\n\n. MARTII.\nONFESSORIS\nRLE VIRGINIS\nADRAGESIMJE,\nDUPLEX.\n\nJoseph, dicens : Joseph fili David nolitiméreaccipere Maríam\ncónjugem tuam : quod enim in\nea natum est de Spiritu sancto est : * Páriet autem fílium :\nEt vocábis nomen ejus Jesum,\ny .Cum esset desponsáta Mater\nJesu María Joseph, ántequam\nconvenirent, invénta est in\nutero habens de Spiritu sancto.\n— Párict autem filium. Glória.\nEt vocábis nomen ejus Jesum.",
+ "chars": 1975,
+ "word_count": 324,
+ "mean_conf": 89.99,
+ "weak_pct": 6.79,
+ "weak_words": [
+  [
+   47.9,
+   "-"
+  ],
+  [
+   40.9,
+   "T"
+  ],
+  [
+   32.5,
+   "m"
+  ],
+  [
+   2.1,
+   "-——OÓ"
+  ],
+  [
+   36.0,
+   "33"
+  ],
+  [
+   68.3,
+   "Prae-"
+  ],
+  [
+   38.1,
+   "tz"
+  ],
+  [
+   46.5,
+   "Sibyllínae"
+  ],
+  [
+   66.6,
+   "ccelórum"
+  ],
+  [
+   64.4,
+   "roo*."
+  ],
+  [
+   49.4,
+   "universae"
+  ],
+  [
+   17.2,
+   "Feriam"
+  ],
+  [
+   17.2,
+   "se-"
+  ],
+  [
+   58.6,
+   "Virginem"
+  ],
+  [
+   37.9,
+   "desponsàá-"
+  ],
+  [
+   1.2,
+   "."
+  ],
+  [
+   0.0,
+   "przescripto"
+  ],
+  [
+   30.1,
+   "quz"
+  ],
+  [
+   66.5,
+   "ADRAGESIMJE,"
+  ],
+  [
+   55.1,
+   "y"
+  ],
+  [
+   55.1,
+   ".Cum"
+  ],
+  [
+   56.8,
+   "|ütero"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.91
+}

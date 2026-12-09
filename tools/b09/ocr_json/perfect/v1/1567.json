@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 1567,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "INDEX FI\nSS. PATRONORUM\n\n(ADD. : DECRETA QUOAD RESPEC\n\n].) Die 2. Martii. S. Helen:, Vid.\nnig concessum ex S. Rit. Co\nBenedicto XIV.\n\n2.) Die 4. Martii. S. Casimiri, Co\nnos principales Regni Pol.\nindulto Pape Leonis X.\n\n3.) Die 23. Aprilis. S. Adalberti,\nPatronus princ. Regni Polon\n15. Sept. 1763.\n\n4) Die 4. Maii. S. Floriani, Mart.\ntum annumerans illum inter\ninveni; semper tamen qua tz\neditionibus Missalis et Brevia\n\n5. Dis 8. Maii. S. Stanislai Ep. et .\nde præcepto). Patronus princ\nprerogativis, quæ? hujusmodi\ntus, ut patet ex S. R. C. 13. J\n\n6. Dom. I. post Oct. Trin. (III.\n- Conf. Tot. Duplex. — (Leo\napprobavit Pius Papa VI. di\n\n7. Domin. proxima post Oct. SS.\nDukla, Conf. Tot. Duplex 1. «\nPoloniæ. S. R. C. 1749.\n\n8. Die 5. Julii. SS. Cyrilli et M\n(Solum pro Conv. Cracoviens\n\n9.) Die 4. Julii. Festum Divisior\nQuando hoc festum institutu\ntamen ex historia Regni Polo\nSS. Apostolis jam consecratur\n\n10.) Die 18. Julii. B. Simonis de L\n28. Aug. 1734.\n\n1l. Domin. post 24 Julii. B. Cun\n\nCompatr. principalis Regni -\n\nOffic. pro utroque Clero S. R.\n\n12. Domin. IL. p. Oct. Assumpt.\n\n1. clas. Patronus principalis I\n\nHu dicto XIV. per Breve Apost.\nESTORUM\nREGNI POLONI/E\n\nCTIVA OFFICIA ET RITUS FESTI)\n\nDuplex. Pro universo Regno Poloingr. indulto 10 Dec. 1740, annuente\n\nnf. Tot. Duplex 1. clas. Inter Patro-\n. et M. D. Lithanie collocatus est\n\n, Ep. et Mart. Tot. Duplex 1. clas.\niie, ut patet ex dec. S. Rit. Congr.\n\n'Tot. Duplex. (Crac. 1. clas.) Decre-\n' SS. Patronos regni Polonie non\nalis colitur et recensetur in diversis\nrii.\nMart. Tot. Duplex 1. clas. (Cracovize\nipalis Regni Polonis, cum omnibus\natronis a S. Sede tribuuntur, ornaJulii 1754.\np. Pent.). B. Jacobi de Strepa, Ep.\n)poli Tot. Duplex 1. clas.). Cultum\nie 11. Sept. 1790.\n\nApost. Petri et Pauli. B. Joannis de\nclas. Compatronus principalis Regni\n\ntethodii Conf. Tot. Duplex 1. clas.\nii S. R. C. 20. Aug. 1907).\n\nnis SS. Apostolorum. Tot. Duplex.\nim fuit, desunt documenta. Constat\njniz, ante a. 1300. hunc diem fuisse\nm.\n\nipnica, Conf. Duplex. S. Rit. Congr.\n\nvegundis, Virg. Tot. Duplex 1. clas.\nPoloni. S. R. C. 3. Aug. 1715. —\n. C. 10. Martii 1725.\n\n. B. M. V. S. Joachim. Tot. Duplex\nRegni Poloni institutus est a Bene29 Jap. 1751.",
+ "chars": 2217,
+ "word_count": 396,
+ "mean_conf": 91.82,
+ "weak_pct": 5.3,
+ "weak_words": [
+  [
+   0.0,
+   "Helen:,"
+  ],
+  [
+   35.0,
+   "15."
+  ],
+  [
+   59.5,
+   "Dis"
+  ],
+  [
+   59.5,
+   "8."
+  ],
+  [
+   17.9,
+   "quz?"
+  ],
+  [
+   0.0,
+   "consecratur"
+  ],
+  [
+   59.7,
+   "-"
+  ],
+  [
+   47.9,
+   "Hu"
+  ],
+  [
+   69.2,
+   "FESTI)"
+  ],
+  [
+   69.6,
+   "ingr."
+  ],
+  [
+   46.2,
+   "Lithanie"
+  ],
+  [
+   59.3,
+   "iie,"
+  ],
+  [
+   69.1,
+   "'"
+  ],
+  [
+   0.0,
+   "Polonis,"
+  ],
+  [
+   58.0,
+   ")poli"
+  ],
+  [
+   65.5,
+   "tethodii"
+  ],
+  [
+   64.5,
+   "jniz,"
+  ],
+  [
+   17.0,
+   "vegundis,"
+  ],
+  [
+   42.8,
+   "Poloni."
+  ],
+  [
+   48.8,
+   "."
+  ],
+  [
+   49.3,
+   "Poloni"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.72
+}

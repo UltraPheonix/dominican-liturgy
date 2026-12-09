@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 438,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "352 FERIA 1V.\n\nprius fixerat tabernáculum in-\n\nter Bethel et Hai : in loco al-\n\ntáris quod fécerat prius, et 1n-\n\nvocávit ibi nomen Dómint.\nLectio ij.\n\nED et Lot qui erat cum\nS Abram, fuérunt greges\nóvium, et arménta, et tabernácula. Nec póterat eos cápere terra, ut habitárent simul :\nerat quippe substántia eórum\nmulta, et nequibant habitáre\ncommuniter. Unde et facta est.\nrixa inter pastóres gregum\nAbram et Lot. Eo autem témpore Chananæus et Pherezæus\nhabitábant in terra illa.\n\nLectio iij.\n\nD ergo Abram ad Lot :\n\nNe quaeso sit jurgium inter me et te, et inter pastóres\nmeos, et pastóres tuos : fratres enim sumus. Ecce univérsa terra coram te est : recéde\na me, óbsecro. Si ad sinistram\nieris, ego déxteram tenébo : si\ntu déxteram elégeris, ego ad\nsinistram pergam. Elegitque\nsibi Lot regiónem circa Jordánem, et recéssit ab oriénte.\n\nAd Benedictus, quando de\nTempore agitur, Ana. Tradétur enim Géntibus ad illudéndum, et flagellándum, et crucifigéndum.\n\nAd Magnificat, quando de\nTempore agitur, Ana. Omnis\nplebs ut vidit, dedit laudem\nDeo.\n\nFERIA TERTIA.\n\nDe libro Génesis.\nLectio j. Cap. r5.\nACTUS est sermo Dómini ad\nAbram per visiónem dicens : Noli timére Abram, ego\nCINERUM.\n\nTe ——MÀMÁÁ\nprotéctor tuus sum, et merces\ntua magna nimis. Dixitque\nAbram : Dómine Deus, quid\ndabis mihi? Ego vadam absque\nliberis : et fílius procuratóris\ndomus mea iste Damáscus\nEliezer. Addiditque Abram .\nMihi autem non dedísti semen:\n\nj et ecce vernáculus meus, heres\nmeus erit.\n\nLectio ij.\nTATIMQUE sermo Dómini\nfactus est ad eum, dicens :\n\nNon erit hic heres tuus : sed\nqui egrediétur de utero tuo,\nipsum habébis herédem. Eduxitque eum foras, et ait illi :\nSuspice cœlum, et numera\nstellas, si potes. Et dixit ei:\nSic erit semen tuum. Crédidit\nAbram Deo, et reputátum est\nilli ad justitiam.\n\nLectio iij.\nICTUMQUE est ad eum :\nScito prænóscens quod\n\nperegrínum futurum sit semen\ntuum in terra non sua, et subjícient eos servituti, et affligent\nquadringéntis annis. Verumtamen gentem, cui servituri\nsunt, ego judicábo : et post\nhæc egrediéntur cum magna\nsubstántia. Tu autem ibis ad\npatres tuos in pace, sepiultus\nin senectute bona. Generatióne\n\nautem quarta reverténtur huc.\n\nAd Benedictus et ad Magnr\nficat, quando de Tempore ag*\ntur, Antiphonae ut in praece\ndenti Feria secunda.\n\nFERIA IV. CINERUM.\nAD MATUTINUM.\n\nInvitatorium, In manu t4\nDómine * Omnes fines terra\no — ^",
+ "chars": 2364,
+ "word_count": 414,
+ "mean_conf": 89.56,
+ "weak_pct": 7.97,
+ "weak_words": [
+  [
+   58.9,
+   "1n-"
+  ],
+  [
+   52.5,
+   "S"
+  ],
+  [
+   52.5,
+   "Abram,"
+  ],
+  [
+   34.6,
+   "óvium,"
+  ],
+  [
+   12.6,
+   "Chananeeus"
+  ],
+  [
+   6.3,
+   "Pherezeeus"
+  ],
+  [
+   52.8,
+   "D"
+  ],
+  [
+   45.8,
+   "sinistram"
+  ],
+  [
+   41.7,
+   "Elegitque"
+  ],
+  [
+   56.3,
+   "Jordá-"
+  ],
+  [
+   69.9,
+   "——"
+  ],
+  [
+   52.0,
+   "Te"
+  ],
+  [
+   0.0,
+   "——MÀMÁÁ"
+  ],
+  [
+   68.5,
+   "merces"
+  ],
+  [
+   24.7,
+   "mea"
+  ],
+  [
+   51.2,
+   "Damáscus"
+  ],
+  [
+   52.5,
+   "."
+  ],
+  [
+   12.3,
+   "et"
+  ],
+  [
+   12.3,
+   "ecce"
+  ],
+  [
+   69.0,
+   "Dómini"
+  ],
+  [
+   36.3,
+   "ccelum,"
+  ],
+  [
+   19.1,
+   "przenóscens"
+  ],
+  [
+   67.1,
+   "servitüti,"
+  ],
+  [
+   67.1,
+   "et"
+  ],
+  [
+   39.0,
+   "sepiültus"
+  ],
+  [
+   38.5,
+   "ag*"
+  ],
+  [
+   62.4,
+   "Antiphonae"
+  ],
+  [
+   54.7,
+   "praece"
+  ],
+  [
+   28.1,
+   "t4"
+  ],
+  [
+   63.3,
+   "|"
+  ],
+  [
+   0.0,
+   "o"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   29.7,
+   "^"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.3
+}

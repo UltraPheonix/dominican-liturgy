@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 100,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "18 . DOMINICA ,\n\nPsalmus 9g.\n\nUPILATE Deo omnis terE : * servíte Dómino in\ncetitia.\n\nIntroíte in conspéctu ejus, * in\nexsultatióne.\n\nScitóte quóniam Dóminus\nipse est Deus : * ipse fecit nos,\net non ipsi nos :\n\nPópulus ejus, et oves páscuæ\nejus : * introíte portas ejus in\nconfessióne, * átria ejus in\nhymuis : confitémini illi.\n\nLaudáte nomen ejus : quóniam suávis est Dóminus, 9 in\nsetérnum misericórdia ejus, *\net usque in generatiónem et\ngeneratiónem véritas ejus.\n\nPsalmus 62.\n\nDeus Deus meus * ad te de\nluce vigilo.\n\nSitivit in te ánima mea, *\nquam multiplíciter tibi caro\nmea.\n\nIn terra desérta, et ínvia, et\ninaquósa : * sic in sancto appárui tibi, * ut vidérem virtutem\ntuam, et glóriam tuam.\n\nQuóniam mélior est misericórdia tua super vitas : * lábia.\nmea laudábunt te.\n\nSic benedicam te in vita\nmea : * etin nómine tuo levábo manus meas.\n\nSicut ádipe et pinguédine repleátur ánima mea :* et lábiis\nexsultatiónis laudábit os meum.\n\nSi memor fui tui super stra--\ntum meum, *in matutínis meditábor in te : * quia fuisti adjutor meus,\n\nEt in velaménto alárum tuárum exsultábo, * adhæsit ánima mca post te : * me suscépit\ndéxtera tua.\nAD LAUDES.\n\nIpsi vero in vanum quæsiérunt ánimam meam, * introj.\nbunt in inferióra terræ : * tra.\ndéntur in manus gládii, partes\nvulpium erunt.\n\nRex vero ketábitur in Deo,\nlaudabuntur omnes qui jurant\n\nin eo : * quia obstructum est os\nloquéntium iníqua.\n\nHic non dicitur Glória Patri,\n\nPsalmus\n\nDeus misereátur nostri, et\n\nbenedícat nobis : * illuminet vultum suum super nos, et\nmisereátur nostri.\n\nUt cognoscámusinterra viam\ntuam : * in ómnibus géntibus\nsalutáre tuum.\n\nConfiteántur tibi — pópuli\nDeus : * confiteántur tibi pópuli omnes.\n\nLæténtur et exsultent gentes :$ quóniam judicas pópulos\nin æquitáte, * et gentes in terra\ndirigis.\n\nConfiteánturtibpi pópuliDeus:?\nconfiteantur tibi pópuli omnes : * terra dedit fructum\nsuum.\n\nBenedicat nos Deus, Deus noster, * benedícat nos Deus : *\net métuant eum omnes fines\nterrae.\n\nCanticum trium Puerorum.\nDan. 3.\n\nENEDICITEÓmnia ópera DóB mini Dómino : * laudáte\net superexaltáte eum in Sa&-\ncula. -—\n\nBenedicite Angeli Domin!\nDómino : * benedicite cœli Dómino.\n\nBenedícite aquae omnes, qu\nsuper cælos sunt, Dómino :\n\nbenedicite omnes virtutes Dómini Dómino.",
+ "chars": 2245,
+ "word_count": 401,
+ "mean_conf": 88.46,
+ "weak_pct": 8.98,
+ "weak_words": [
+  [
+   51.8,
+   ","
+  ],
+  [
+   47.1,
+   "UPILATE"
+  ],
+  [
+   25.2,
+   "cetitia."
+  ],
+  [
+   56.7,
+   "Introíte"
+  ],
+  [
+   16.8,
+   "Scitóte"
+  ],
+  [
+   68.6,
+   ":"
+  ],
+  [
+   68.6,
+   "*"
+  ],
+  [
+   55.3,
+   "páscuze"
+  ],
+  [
+   54.6,
+   "9"
+  ],
+  [
+   12.4,
+   "setérnum"
+  ],
+  [
+   9.6,
+   "lábia."
+  ],
+  [
+   23.6,
+   "laudábunt"
+  ],
+  [
+   68.2,
+   ":"
+  ],
+  [
+   68.2,
+   "*"
+  ],
+  [
+   63.9,
+   ":*"
+  ],
+  [
+   3.1,
+   "€in"
+  ],
+  [
+   50.0,
+   "tuá-"
+  ],
+  [
+   42.3,
+   "quzesié-"
+  ],
+  [
+   61.5,
+   "€"
+  ],
+  [
+   46.7,
+   "introj."
+  ],
+  [
+   67.6,
+   "ketábitur"
+  ],
+  [
+   47.0,
+   "Deo,"
+  ],
+  [
+   63.7,
+   "|in"
+  ],
+  [
+   63.7,
+   "eo"
+  ],
+  [
+   46.7,
+   "cognoscámusinterra"
+  ],
+  [
+   47.8,
+   "tibi"
+  ],
+  [
+   8.1,
+   "—"
+  ],
+  [
+   54.1,
+   "pópuli"
+  ],
+  [
+   49.4,
+   "Lzeténtur"
+  ],
+  [
+   27.1,
+   "zequitáte,"
+  ],
+  [
+   50.4,
+   "Confiteánturtibpi"
+  ],
+  [
+   28.6,
+   "pópuliDeus:?"
+  ],
+  [
+   67.7,
+   "Dó-"
+  ],
+  [
+   33.2,
+   "Sa&-"
+  ],
+  [
+   37.1,
+   "qu"
+  ],
+  [
+   19.7,
+   "virtutes"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.04
+}

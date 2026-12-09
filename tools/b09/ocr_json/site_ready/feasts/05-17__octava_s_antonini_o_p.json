@@ -1,0 +1,24 @@
+{
+  "date": "05-17",
+  "title": "Octava S. Antoníni O.P.",
+  "rank": "Simplex",
+  "volume": 1,
+  "pdf_pages": [
+    1254,
+    1254
+  ],
+  "pdf_page_list": [
+    1254
+  ],
+  "chars": 1247,
+  "oratio": null,
+  "hours": {
+    "heading": "tátur a nuptiis. |:\nTu autem Dómine.\nOCTAVA S. ANTONINI.\n- —————.\n\nEADEM DIE XVII, MAII,\nIN OCTAVA S. ANTONINI.\nSIMPLEX.\n\n,Ad Memoriam in j. Vesperis\nAna. Te Vírginum chorus lau.\ndat, te Doctórum ccetus prae.\n\ndicat, te unánimi voce sancti\n\nPraesules Presulem admirág.\ntur : 0 beáte Antonine, no\nt* quoque laudántes patérnis\nsemper óculis intuére, alleliia.\n\nY. Ora pro nobis beáte Antonine, alleluia. Ej. Ut digni eff.\nciámur promissiónibus Christi,\nalleluia, Oratio.\nSu Antonini, Dómine,\n\nConfessóris tui atque Pon.\ntíficis méritis adjuvémur : ut\nsicut te in illo mirábilem pra.\ndicámus, ita in nos misericérdem fuísse gloriémur. Per.",
+    "octave": "in ij. Vesperis\nAna. Dux fidei, pietátis doctor,\nmundi lampas, sacerdótum\ndecor, fecísti quæ docébas,\ndespiciens carnem, adhverens\nDeo permanénti : beáte Antonine, cum ascendénte Christo\ncelos ascendísti : ne derelínquas nos órphanos in hoc ex\nsilio, alleluia, alleluia. '\nY. Ora pro nobis. et Oratio\n\nSan"
+  },
+  "text": "tátur a nuptiis. |:\nTu autem Dómine.\nOCTAVA S. ANTONINI.\n- —————.\n\nEADEM DIE XVII, MAII,\nIN OCTAVA S. ANTONINI.\nSIMPLEX.\n\n,Ad Memoriam in j. Vesperis\nAna. Te Vírginum chorus lau.\ndat, te Doctórum ccetus prae.\n\ndicat, te unánimi voce sancti\n\nPraesules Presulem admirág.\ntur : 0 beáte Antonine, no\nt* quoque laudántes patérnis\nsemper óculis intuére, alleliia.\n\nY. Ora pro nobis beáte Antonine, alleluia. Ej. Ut digni eff.\nciámur promissiónibus Christi,\nalleluia, Oratio.\nSu Antonini, Dómine,\n\nConfessóris tui atque Pon.\ntíficis méritis adjuvémur : ut\nsicut te in illo mirábilem pra.\ndicámus, ita in nos misericérdem fuísse gloriémur. Per.\n\nAd Memoriam in Laudibus\nAna. Sanctus Antoninus vere\nest glorificándus, cui morbi\ncedunt, eleménta parent, et ,\nmors inexorábilis ad ejus nu\ntum tremit, alleluia,\n\nY. de Communi unius Con.\nfessoris secundum Ordinem\nMemoriarum, pag. 78., addito\nAlleluia.\n\nOratio Sancti Antonini., ut\nsupra. .\n\nAd Memoriam in ij. Vesperis\nAna. Dux fidei, pietátis doctor,\nmundi lampas, sacerdótum\ndecor, fecísti quæ docébas,\ndespiciens carnem, adhverens\nDeo permanénti : beáte Antonine, cum ascendénte Christo\ncelos ascendísti : ne derelínquas nos órphanos in hoc ex\nsilio, alleluia, alleluia. '\nY. Ora pro nobis. et Oratio\n\nSan\n",
+  "source": {
+    "book": "Breviarium O.P. 1909 (Cormier)",
+    "method": "page OCR JSON → calendar alignment → hour split"
+  }
+}

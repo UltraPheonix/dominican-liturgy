@@ -1,0 +1,76 @@
+{
+ "volume": 1,
+ "pdf_page": 214,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "128 DOMINICA A\n\nA DOMINICA 1.\nQUADRAGESIALE AD\nDOMINICAM IN PASSIONE :\n\nCapitulum. 2. Cor. 6.\n\nHortamur vOS ne in vácuum grátiam Dei recipiátis. Ait enim : Témpore accépto exaudívi te, et in die salutis adjuvi te.\nHymnus.\nUDiI benígne Cónditor\nA Nostras preces cum flétibus\nIn hoc sacro jejunio\nFusas quadragenário.\nScnUTATOR alme córdium,\nInfírma tu scis vírium :\nAd te revérsis éxhibe\nRemissiónis grátiam.\nMULTUM quidem peccávimus,\nSed parce confiténtibus :\nAd laudem tui nóminis,\nConfer medélam lánguidis.\nSic corpus extra cónteri\nDona per abstinéntiam,\nJejunet ut mens sóbria\nA labe prorsus críminum.\nPRJESTA beáta Trínitas,\nConcéde simplex Unitas,\nUt fructuósa sint tuis\nJejuniórum munera. Amen.\nV. Angelis suis Deus mandá-\n\nvit de te. Ey, Ut custódiant te\nin ómnibus viis tuis.\n\nDOMINICIS IN PASSIONE\nET IN RAMIS PALMARUM :\n\nCapitulum, Jer. 11.\n\nU autem Dómine Sábaoth,\n\nqui judicas juste, et probas rencs et corda, vídeam ultiónem tuam ex eis : tibi cnim\nrevelávi causam meam, Dómine Deus meus.\nD VESPERAS. \"\n\nHymnus,\n\nEXILLA Regis pródeunt,\n\nFulget crucis mystérium,\nQuo carne carnis Cónditor\nSuspénsus est patíbulo.\n\nQuo vulnerátus ínsuper\nMucróne diro lánceæ,\n\nUt nos laváret crímine,\nManávit unda et sánguine,\n\nIMPLETA sunt quæ cóncinit\nDavid fidéli cármine\nDicens : In natiónibus\nRegnávit a ligno Deus.\n\nARbOR decóra et fulgida,\nOrnáta Regis purpura,\nElécta digno stipite\nTam sancta membra tángere,\n\nBEATA, cujus bráchiis\nSaecli pepéndit prétium,\nStatéra facta córporis,\nPrezedámque tulit tártari.\n\nHic genuflectitur usque ad\n'Te summa.\n\nO CRUX ave, spes unica,\nHoc Passiónis témpore\nAugc piis justítiam,\n\nReisque dona véniam.\n\nTE summa Deus Trínitas\nColláudet omnis spíritus :\nQuos per Crucis mystérium\nSalvas rege per sæcula.\n\nAmen.\nY. Eripe me Dómine ab hómine malo. RH; A viro iníquo\néripe me.\n\nDOMINICA IN ALPIS\nET QUATUOR DOMINICIS\nPROXIME SEQUENTIBUS :\n\nCapitulum. Rom. 6.\n\nCossus resurgens ex mOItuisjam non móritur, mors\nilli ultra non dominábitur.\nQuod enim mórtuus est peccáto, mórtuus est semel : quod\nautem vivit, vivit Deo.\n\n—",
+ "chars": 2052,
+ "word_count": 335,
+ "mean_conf": 90.44,
+ "weak_pct": 4.48,
+ "weak_words": [
+  [
+   62.0,
+   "vOS"
+  ],
+  [
+   54.8,
+   "UDiI"
+  ],
+  [
+   8.1,
+   "PRJESTA"
+  ],
+  [
+   59.1,
+   "\""
+  ],
+  [
+   53.0,
+   "sánguine,"
+  ],
+  [
+   59.7,
+   "ARbOR"
+  ],
+  [
+   62.4,
+   "BEATA,"
+  ],
+  [
+   37.0,
+   "Saecli"
+  ],
+  [
+   34.4,
+   "Prezedámque"
+  ],
+  [
+   0.0,
+   "TE"
+  ],
+  [
+   60.1,
+   "Y."
+  ],
+  [
+   42.0,
+   "RH;"
+  ],
+  [
+   3.1,
+   "SEQUENTIBUS"
+  ],
+  [
+   46.2,
+   "Cossus"
+  ],
+  [
+   45.7,
+   "mOI-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.79
+}

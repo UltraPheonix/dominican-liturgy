@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 505,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "FERIA Il. MAJOR\n\nHocInvitatorium in fine Psalmi Veníte exsultémus. bis ex\nintegro repetatur, przetermisso\nGlória Patri.\n\nHymnus Pange lingua gloriósi., pag. 3.\n\nIN NOCTURNO.\n\nPsalmi, Antiphonæ et Y. ut\nin Psalterio, pagg. 47-56.\n\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio j. Can. 12.\n\nNTE sex dies Paschae ve-\n\nnit Jesus Bethániam, ubi\nLázarus fuerat mórtuus, quem\nsuscitávit Jesus. Et réliqua.\n\nHomilía sancti Augustíni\nEpiscopi.\n(Tract. so. in Joan. post init.)\nE putárent hómines phantasma esse factum, quia\nmórtuus resurréxit, Lázarus\nunus erat ex recumbéntibus :\nvivébat, loquebátur, epulabátur, véritas ostendebátur, infidélitas Judaeórum confundebátur. Discumbébat ergo Jesus\ncum Lázaro et céteris : ministrábat Martha, una ex soróribus Lázari.\nKR. j. In die, qua invocávi te,\nDómine dixísti : Noli timére :\njudicásti causam meam, et liberásti me* Deus meus. X. In\ndie tribulatiónis meae clamávi\nad te, quia exaudísti me. —\nDeus meus.\nLectio ij.\nARIA vero, áltera soror\nLázari, accépit libram\nunguénti nardi pístici pretiósi,\ntt unxit pedes Jesu, et extérsit\nCapillis suis pedes ejus, et domus impléta est ex odóre unRen Factum audivimus :\n\" F-. i\nFostertam requirámus. Quae\n\ncumque ánima fidélis vis esse,\ncum María unge pedes Dómini\npretióso unguénto. Unguéntum\nillud justítia fuit,ídeo libra fuit.\n\nR. 1j. Fratres mei elongavérunt se a me : et noti mei\n* Quasi aliéni recessérunt a me.\nX. Dereliquérunt me próximi\nmei : et qui me novérunt. —\nQuasi aliéni recessérunt a me.\n\nLectio iij.\nRAT autem unguéntum nardi pistici pretiósi. Pistis\ngrece, fides latíne dicitur.\n\nQuarébas operári justítiam?\nJustus ex fide vivit. Unge pedes Jesu bene vivéndo : Dominica sectáre vestigia. Capillis\nterge : si habes supérflua, da\npaupéribus, et Dómini pedes\ntersisti : capilli enim supérflua\ncórporis vidéntur. Habes quod\nagas de supérfluis tibi. Tibi\nsupérflua sunt, sed Dómini pédibus necessária sunt.\n\nHN. ij. Atténde Dómine ad\nme, et audi voces adversariórum meórum :* Numquid rédditur pro bono malum, quia\nfodérunt fóveam ánimæ meæ?\ny. Recordáre quod stéterim in\nconspéctu tuo, ut lóquerer pro\neis bonum, et avérterem indignatiónem tuam ab cis. —\nNumquid rédditur. Kj. Atténde\nDómine. ;\n\nAnte Laudes X. Inténde ánima mee, et líbera eam.\nR;. Propter inimícos meos éripe\nme.\n\nAD LAUDES\nANTIPHON/F.\n\ni. Fáciem meam non avérti\nab increpántibus, et conspuéntibus in me. Psalmi ut in Feriis ij. per annum, pag. 57.",
+ "chars": 2415,
+ "word_count": 404,
+ "mean_conf": 89.35,
+ "weak_pct": 7.18,
+ "weak_words": [
+  [
+   44.8,
+   "przetermisso"
+  ],
+  [
+   41.9,
+   "riósi.,"
+  ],
+  [
+   44.4,
+   "Can."
+  ],
+  [
+   69.1,
+   "Judaeórum"
+  ],
+  [
+   51.9,
+   "strábat"
+  ],
+  [
+   38.7,
+   "KR."
+  ],
+  [
+   39.5,
+   "judicásti"
+  ],
+  [
+   50.8,
+   "Capillis"
+  ],
+  [
+   34.7,
+   "Ren"
+  ],
+  [
+   63.7,
+   "audivimus"
+  ],
+  [
+   10.9,
+   "F-."
+  ],
+  [
+   12.5,
+   "Fostertam"
+  ],
+  [
+   67.7,
+   "Quae"
+  ],
+  [
+   0.0,
+   "I$"
+  ],
+  [
+   47.9,
+   "HEBDOMAD/E."
+  ],
+  [
+   61.4,
+   "unguénto."
+  ],
+  [
+   61.4,
+   "Unguéntum"
+  ],
+  [
+   69.6,
+   "fuit,ídeo"
+  ],
+  [
+   19.8,
+   "R."
+  ],
+  [
+   63.9,
+   "1j."
+  ],
+  [
+   52.8,
+   "X."
+  ],
+  [
+   68.7,
+   "dicitur."
+  ],
+  [
+   58.5,
+   "Quarébas"
+  ],
+  [
+   27.7,
+   "HN."
+  ],
+  [
+   13.7,
+   "Kj."
+  ],
+  [
+   25.9,
+   ";"
+  ],
+  [
+   64.4,
+   "X."
+  ],
+  [
+   0.0,
+   "R;."
+  ],
+  [
+   28.4,
+   "ANTIPHON/F."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

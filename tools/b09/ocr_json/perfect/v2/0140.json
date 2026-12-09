@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 140,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "58 FERLA SECUNI\n\nMane astábo tibi et vidébo : *\nquóniam non Deus volens iniquitátem tu es.\n\nNeque habitábit juxta te malígnus : * neque permanébunt\ninjásti ante óculos tuos,\n\nOdísti omnes, qui operántur iniquitátem : * perdes\nomnes qui loquuntur mendácium.\n\nVirum sánguinum et dolósum\nabominábitur Dóminus : * ego\nautem in multitudine misericórdiæ tuae.\n\nIntroibo in domum tuam : *\nadorábo ad templum sanctum\ntuum in timóre tuo.\n\nDómine deduc me in justítia\ntua : * propter inimicos meos\ndirige in conspéctu tuo viam\nmcam.\n\nQuóniam non est in ore eórum\nvéritas : * cor eórum vanum\n\nest.\nSepulcrum patens est guttur\neórum, £ linguis suis dolóse\nagébant, * judica illos Deus,\n\nDécidant a  cogitatiónibus\nsuis, * secándum multitudinem\nimpietátum — eórum expélle\ncos, * quóniam irritavérunt te\nDómine.\n\nEt leténtur omnes, qui sperant in te, * in zætérnum\nexsultábunt : et habitábis in\neis.\n\nEt gloriabuntur in te omnes,\nqui diligunt nomen tuum, *\nquóniam tu benedíces justo.\n\nDómine, ut scuto bona voluntátis tue * coronásti nos,\nAna.  Intélige — clamórem\nmeum Dómine.\n\nPsalmus 63.\nDeus Deus meus * ad te de\nluce vigilo.\nSitivit in te ánima mea, *\nDA AD LAUDES,\n\nNL ONT\nquam multipliciter tibi caro\nmea.\n\nIn terra desérta, et ínvia, et\ninaquósa : sic in sancto a párui tibi, * ut vidérem virtátem\ntuam, et glóriam tuam.\n\nQuóniam mélior est miseri.\ncórdia tua super vitas : * lábia\nmea laudábunt te.\n\nSic benedícamte in vita mea:*\net in nómine tuolevábo manus\nmeas.\n\nSicut ádipe et pinguédinerepleátur ánima mea : * el\nlábiis exsultatiónis laudábit os\nmeum.\n\n5i memor fui tui super stratum meum, * in matutínis meditábor in te : * quia fuísti ad-\njutor meus. '\n\nEt in velaménto alárum tuárum exsultábo, * adhaesit ánima mea post te : * me suscépit déxtera tua. ;\n\nIpsi vero in vanum quæsiérunt ánimam meam, * introibunt in inferióra terræ : * tradéntur in manus gládii, partes\nvulpium erunt.\n\nRex vero lætábitur in Deo, ?\nlaudabuntur omnes qui jurant\nin eo : * quia obstructum est\nos loquéntium iníqua. 4\n\nHic non dicitur Glória Patri.\n\nPsalmus 66.\nDeus misereátur nostri, et\nbenedicat nobis : * illuminet vultum suum super nos, et\nmisereátur nostri. R\nUt cognoscámus in terra vian\ntuam : * in ómnibus géntibus\nsalutáre tuum. L\nConfiteántur tibi pópuli Deus : * confiteántur tibi pópuli\nomnes.\nLæténtur et exsuultent géntes : * quóniam judicas popu\nnee",
+ "chars": 2347,
+ "word_count": 426,
+ "mean_conf": 88.33,
+ "weak_pct": 8.69,
+ "weak_words": [
+  [
+   18.0,
+   "injásti"
+  ],
+  [
+   35.7,
+   "mendá-"
+  ],
+  [
+   40.5,
+   "tuae."
+  ],
+  [
+   29.8,
+   "inimicos"
+  ],
+  [
+   65.6,
+   " cogitatiónibus"
+  ],
+  [
+   64.0,
+   "—"
+  ],
+  [
+   33.2,
+   "expélle"
+  ],
+  [
+   57.9,
+   "leténtur"
+  ],
+  [
+   56.4,
+   "z:etérnum"
+  ],
+  [
+   69.3,
+   "bona"
+  ],
+  [
+   7.1,
+   "tue"
+  ],
+  [
+   61.0,
+   "—"
+  ],
+  [
+   69.9,
+   "63."
+  ],
+  [
+   39.8,
+   "DA"
+  ],
+  [
+   60.3,
+   "NL"
+  ],
+  [
+   28.9,
+   "ONT"
+  ],
+  [
+   68.8,
+   "et"
+  ],
+  [
+   44.5,
+   "sic"
+  ],
+  [
+   45.7,
+   "virtátem"
+  ],
+  [
+   30.9,
+   "pinguédine-"
+  ],
+  [
+   32.6,
+   "€"
+  ],
+  [
+   16.9,
+   "'"
+  ],
+  [
+   63.8,
+   "adhaesit"
+  ],
+  [
+   46.9,
+   ";"
+  ],
+  [
+   26.7,
+   "quzesié-"
+  ],
+  [
+   54.3,
+   "€"
+  ],
+  [
+   50.6,
+   "lzetábitur"
+  ],
+  [
+   58.0,
+   "?"
+  ],
+  [
+   59.0,
+   "Patri."
+  ],
+  [
+   59.2,
+   "illumi-"
+  ],
+  [
+   0.0,
+   "L"
+  ],
+  [
+   50.6,
+   "Leeténtur"
+  ],
+  [
+   29.6,
+   "exsuültent"
+  ],
+  [
+   57.6,
+   "gén-"
+  ],
+  [
+   57.9,
+   "€"
+  ],
+  [
+   0.0,
+   "popu"
+  ],
+  [
+   5.8,
+   "nee"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

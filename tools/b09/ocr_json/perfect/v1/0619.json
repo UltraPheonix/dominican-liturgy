@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 619,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "pU\nFERIA ]T. IN R\n\n^g. Mane nobiscum Dómine,\nalleluia. Rj. Quóniam advesperáscit, alleluia. à e\nAd Magnificat Ana. Pétite,\net accipietis, ut. gáudium ve-\nsrum plenum sit : ipse emm\nPater amat vos, quia vos me\namástis, et credidístis, alleluia.\nOratio Deus, a quo bona cuncta, ut in Laudibus.\nMemoria de Cruce et de\nB. Maria V. ut in Psalterio,\npag. 129. et pag. 130.\n\n* Post Completorium hujus\ndiei, et duorum dierum sequentium (si in crastino fiat de Fe-,\nria), dicatur in Choro Psalmus:\nDeus in adjutórium., cum Precibus et Orationibus absque\nLitaniis, cum hze dicantur ante\nMissam.\n\nFERIA SECUNDA\nIN ROGATIONIDBUS.\n\nPsalmus 26.Dóminus illuminátio, pag. 47.; Psalmus 27. Ad\nte Dómine., pag. 48.; Psalmus\n28, Afférte Dómino., ibidem.\nLéctio sancti Evangélii\nsecundum Lucam.\n\nLectio j. Cap. 11.\nN illo témpore : Dixit Jesus\ndiscipulis suis : Quis vestrum\n\nhabébit amícum, et ibit ad\nilum média nocte, et dicet\nlli : Amice, cómmoda mihi\ntres panes? Et réliqua.\nHomilia venerábilis Bedae\nPresbyteri.\n(Homil, in Litan.)\nMICUS, ad quem média\n\nLX nocte venitur, ipse Deus\n\nintelligitur : cui in média tri-\n\nbulatióne supplicáre, et tres\npanes, id est, intelligéntiam\nlrinitátis, qua præséntis vitæ\n\nA:\n\nsublevéntur labóres, efflagitáre\ndebémus. Quod si amícus homo\nsurgit de lecto et dat, non aticítia sed tadio compulsus;\nquanto magis Deus, qui sine\ntedio largissime donat quod\npétitur! Nam Salvátor noster\nad cæléstis regni gáudia nos\npervenire desiderans, cadem a\nse pétere dócult : et se peténtibus daturum esse promisit.\nLectio ij.\n\nErrITE, inquit, et dábitur\nP vobis : quirite, et inveniétis : pulsáte, et aperiétur vobis.\n\nQuae nobis Dómini verba ma-\n gnópere ac toto ex corde pensánda sunt : quia vidélicet regnum cclórum non otiósis, et\nvacántibus, sed  peténtibus,\nquæréntibus, et pulsántibus\ndandum, inveniéndum, et aperiéndum esse testátur. Peténda\nest ergo jánua regni oràndo,\nquzerénda recte vivéndo, pulsánda perseverándo. Non enim\nsufficit verbis rogáre. si non\nétiam quæsiérimus diligéntius\nquáliter sit vivéndum : ut digni\nsimus uumpetráre quæ póscimus,\nLectio iij.\nEQUE  áliqui prodest\nbona inchoásse, sí non\nquisque studeat ea, quæ bene\ninchoáverat, usque ad finem\nfirmum perducere. Unde necésse est ut petàámus séduli,\nsine intermissióne orémus\nquaeráàmus Dóminum, ét confirmémur : quærámus fáciem\nejus semper : pulsémus infatigábili desidério ætérnæ beatitudinis, nec deficiamus, priusquam, illo aperiénte, de cárcere\nmundi hujus éripi, ac portam\nmereámur pátrizee cæléstis íngredi.",
+ "chars": 2499,
+ "word_count": 411,
+ "mean_conf": 86.48,
+ "weak_pct": 12.9,
+ "weak_words": [
+  [
+   7.6,
+   "pU"
+  ],
+  [
+   0.0,
+   "FERIA"
+  ],
+  [
+   57.4,
+   "]T."
+  ],
+  [
+   58.3,
+   "R"
+  ],
+  [
+   46.0,
+   "^g."
+  ],
+  [
+   58.3,
+   "allelüia."
+  ],
+  [
+   35.6,
+   "Rj."
+  ],
+  [
+   14.1,
+   "alleluia."
+  ],
+  [
+   65.8,
+   "à"
+  ],
+  [
+   59.2,
+   "ve-"
+  ],
+  [
+   59.2,
+   "|"
+  ],
+  [
+   68.9,
+   "cta,"
+  ],
+  [
+   42.0,
+   "pag."
+  ],
+  [
+   42.0,
+   "129."
+  ],
+  [
+   61.4,
+   "130."
+  ],
+  [
+   49.2,
+   "ROGATIONIDBUS."
+  ],
+  [
+   45.7,
+   "tio,"
+  ],
+  [
+   67.9,
+   "LX"
+  ],
+  [
+   58.3,
+   "venitur,"
+  ],
+  [
+   8.4,
+   "ipse"
+  ],
+  [
+   33.1,
+   "A:"
+  ],
+  [
+   62.6,
+   ".OGATIONIBUS."
+  ],
+  [
+   67.7,
+   "debémus."
+  ],
+  [
+   36.8,
+   "ati-"
+  ],
+  [
+   61.9,
+   "cítia"
+  ],
+  [
+   69.9,
+   "tadio"
+  ],
+  [
+   60.9,
+   "tedio"
+  ],
+  [
+   37.5,
+   "cadem"
+  ],
+  [
+   64.3,
+   "dócult"
+  ],
+  [
+   21.8,
+   "promisit."
+  ],
+  [
+   51.1,
+   "ErrITE,"
+  ],
+  [
+   25.6,
+   "inquit,"
+  ],
+  [
+   8.6,
+   "quirite,"
+  ],
+  [
+   39.7,
+   "Quae"
+  ],
+  [
+   47.4,
+   " gnópere"
+  ],
+  [
+   38.9,
+   "cclórum"
+  ],
+  [
+   17.9,
+   "queeréntibus,"
+  ],
+  [
+   24.4,
+   "oràndo,"
+  ],
+  [
+   49.8,
+   "üumpetráre"
+  ],
+  [
+   52.8,
+   "quae"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.51
+}

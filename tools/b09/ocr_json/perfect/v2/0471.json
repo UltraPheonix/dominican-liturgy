@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 471,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "PURISSIMI CO\n\nCapitulum. Cant. 8.\nNE me ut signáculum super cor tuum, ut signáculum super bráchium tuum:\nquia fortis est ut mors diléctio,\ndura sicut inférnus aemulátio.\nLámpades ejus,  lámpades\nignis atque flammárum.\n\nHk. Ego dórmio, et cor meum\nvigilat : vox dilécti pulsántis :\n* Aperi mihi soror mea, amica\nmea, columba mea, immacu-\nláta mea. Y. Surréxi, ut apériam dilécto meo: manus meæ\ndistillavérunt myrrham, et digiti mei pleni myrrha pretiosíssima.— Aperi. Glória. A peri.\n\nHymnus Ave matis stella.,\npag. 1*.\n\nY. Exsulta in omni corde\nfilia Jerusalem. E. Rex Israel\nDóminus in médio tui.\n\nAd Magnificat Ara. Exsultàvit Cor meum in Dómino, et\nexaltátum est cornu meum in\nDeo meo, quia lætáta sum in\nsalutári tuo.\n\nOratio.\nOmnipotens  sempitérne\nDeus, qui in Corde beátæ\n\nMaria Virginis dignum Spírilus sancti habitáculum praParásti : concéde propitius ut\n*jisdem puríssimi Cordis festiVtàtem. devóta mente recoléntes, Secundum Cor tuum\nVivere. valeámus. Per... in\nunitate ejusdem.\n\nAD UTRUMQUE\n: COMPLETORIUM.\nSuper Psalmos Ana. Virga\nMaría, non est tibi símilis nata\nIn mundo inter mulíeres, floTES ut rosa, fragrans sicut\n\nEE Ora pro nobis sancta\n*i Génitrix,\n\n—À PR R—— a *\n\nIn fine Hymni hae Strophae\n\ndicantur :\nMaRtA Mater grátiæ,\nMater misericórdiæ,\nTu nos ab hoste prótege,\nEt hora mortis suscipe.\nGLoRriA tibi Dómine,\nQui natus es de Vírgine,\nCum Patre et sancto Spíritu,\nIn sempitérna sæcula.\nAmen.\n\n4 Preedictze Strophae dicantur\nad omnes Hymnos ejusdem\nmetri,\n\nAd Nunc dimittis Ana, Corde\net ánimo Christo canámus\nglóriam in hac sacra solemnitáte praecélse Genitricis Dei\nMaríæ.\n\nAD MATUTINUM.\n\nInvitatorium.\nAve María grátia plena :\n* Dóminus tecum.\nHymnus Quem terra, pontus,\nethera., pag. 2*.\n\nIN I. NOCTURNO.\n\nAna, Benedicta tu inter mulieres, et benedictus fructus\nventris tui. Psalmus Dómine\nDóminus noster. cum ceteris,\nut in Festis B. Mariæ V., pag.\n2* et sequentibus.\n\nAna, Et ait María : Magnificat ánima mea Dóminum :\net exsultávit spiritus meus in\nDeo salutári meo.\n\nAna. Quia respéxit humilitàtem ancillae suæ: ecce enim\nex hoc beátam me dicent\nomnes generatiónes.\n\nY. Anima mea liquefácta est.\nEr. Ut locutus est diléctus,\n\nBenedictio, Alma Virgo vir-\n£inum intercédat pro nobis ad\nDóminum, Ey Amen.",
+ "chars": 2234,
+ "word_count": 379,
+ "mean_conf": 86.37,
+ "weak_pct": 12.93,
+ "weak_words": [
+  [
+   36.7,
+   " lámpades"
+  ],
+  [
+   28.6,
+   "Hk."
+  ],
+  [
+   24.2,
+   "síssima.—"
+  ],
+  [
+   69.2,
+   "Jerüsalem."
+  ],
+  [
+   26.0,
+   "E."
+  ],
+  [
+   0.0,
+   "leetáta"
+  ],
+  [
+   10.7,
+   "MNIPOTENS"
+  ],
+  [
+   10.7,
+   " sempitérne"
+  ],
+  [
+   0.0,
+   "Maria"
+  ],
+  [
+   63.1,
+   "Virginis"
+  ],
+  [
+   52.2,
+   "lus"
+  ],
+  [
+   48.4,
+   "pra-"
+  ],
+  [
+   12.3,
+   "Parásti"
+  ],
+  [
+   55.5,
+   "propitius"
+  ],
+  [
+   56.5,
+   "€jisdem"
+  ],
+  [
+   44.4,
+   "Vtàtem."
+  ],
+  [
+   50.2,
+   "Secündum"
+  ],
+  [
+   64.3,
+   "Cor"
+  ],
+  [
+   68.8,
+   "Vivere."
+  ],
+  [
+   0.0,
+   "Per..."
+  ],
+  [
+   51.0,
+   "unitate"
+  ],
+  [
+   61.7,
+   "ejüsdem."
+  ],
+  [
+   42.1,
+   ":"
+  ],
+  [
+   28.1,
+   "TES"
+  ],
+  [
+   56.7,
+   "EE"
+  ],
+  [
+   52.9,
+   "€i"
+  ],
+  [
+   42.2,
+   "—À"
+  ],
+  [
+   0.0,
+   "PR"
+  ],
+  [
+   0.0,
+   "R——"
+  ],
+  [
+   11.6,
+   "a"
+  ],
+  [
+   11.6,
+   "€"
+  ],
+  [
+   34.4,
+   "«RDIS"
+  ],
+  [
+   55.6,
+   "Strophae"
+  ],
+  [
+   36.3,
+   "MaRtA"
+  ],
+  [
+   56.3,
+   "suscipe."
+  ],
+  [
+   15.2,
+   "GLoRriA"
+  ],
+  [
+   19.7,
+   "Strophae"
+  ],
+  [
+   66.9,
+   "Ana,"
+  ],
+  [
+   66.5,
+   "praecélse"
+  ],
+  [
+   41.9,
+   "Genitricis"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.25
+}

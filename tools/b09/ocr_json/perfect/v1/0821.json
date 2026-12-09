@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 821,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "pem\nDIE XVIII. DEC. IN EXSPECI\nm cR ,\nDIE XVIII. DECEMBRIS,\n1N EXSPECTATIONE\nPARTUS P. MARI/E VIRGINIS.\nTOTUM DUPLEX.\nAD I. VESPERAS.\nSuper Psalmos  Aua. Ave\nMaría grátia plena : Dóminus\ntecum : benedicta tu in muliéribus, alleluia, Psalmus Laudáte  pueri. cum ceteris,\npag. 145.\n\nCapitulum. Isa. 7.\nccE Virgo concípiet, et pàret filium, et vocábitur\n\nnomen ejus Emmánuel. Buty-\n\nrum et mel cómedet, ut sciat\nreprobáre malum, et elígere\nbonum.\n\nHN. Quómodo fiet istud, re-\n\nspóndens ait Maria, quia virum\n\nnon cognósco? Angelus ad\nhæc :* Spiritus sanctus supervéniet in te, Et virtus Altissimi\nobumbrábit tibi. V. Ideóque\nquod nascétur ex te Sanctum\nvocabitur Fílius Dei. — Spiritus sanctus. Glória. Et virtus\nAltissimi.\nHymnus.\n\nHic genuflectitur usque ad\n\nSumens,\nvE maris stella,\n\nDei Mater alma,\nAtque semper Virgo,\nFelix cœli porta.\n\nSUMENS illud Ave\n\nGabriélis ore,\n\nFunda nos in pace,\n\nMutans nomen Hevæ.\n\nSOLVE vincla reis,\n\nProfer lumen cæcis :\n\nMala nostra pelle,\n\nBona cuncta posce.\n\nMoNs'TRA te esse matrem :\n\nSumat per te preces,\n\nQui pro nobis Natus\n\nTulit esse tuus.\n\nE —\nlATIONE PARTUS E. M. V. 735\n\nViRGO singulàris,\nInter omnes mitis,\nNos culpis solutos\nMites fac et castos.\nVtTAM praesta puram,\nIter para tutum :\nUt vidéntes Jesum\nSemper collætémur.\nSiT laus Deo Patri,\nSummo Christo decus,\nSpirítui sancto,\nTribus honor unus. — Amen.\nY. Roráte cali désuper, et\nmubes pluant justum. Ey. Aperiátur terra, et gérminet Salvatórem.\nAd Magnificat Ana. Orictur\nsicut sol Salvátor mundi, et\ndescéndet in uterum Virginis,\nsicut imber super gramen.\nOratio.\nD'E qui de beáte Maríæ\nVirginis utero Verbum\ntuum, Angelo nuntiánte, carnem suscipere voluisti, præsta\nsupplicibus tuis : ut qui vere\neam Genitricem Dei crédimus,\nejus apud te intercessiónibus\nadjuvémur. Per eumdem.\nAd Memoriam de Adventu\nAna O. pag., 734. ,\nY. Ex Sion spécies decóris\nejus. K. Deus noster maniféste\nvéniet.\n\nAD UTRUMQUE\nCOMPLETORIUM.\nSuper Psalmos Aua. Ecce\nVirgo concípiet, et páriet filium, et vocábitur nomen ejus\n\nEmmanuel.\n\nIn fine Hymni dicantur duae\nStrophae María Mater grátiæ.\net Laus, honor, virtus, glória.\nut ad Matutinum, pag. 735.\n\nAd Nunc dimittis Ana. Ecce\nancilla Dómini : fiat mihi secundum verbum tuum.",
+ "chars": 2206,
+ "word_count": 365,
+ "mean_conf": 87.05,
+ "weak_pct": 11.23,
+ "weak_words": [
+  [
+   54.7,
+   "pem"
+  ],
+  [
+   45.5,
+   "EXSPECI"
+  ],
+  [
+   15.2,
+   "m"
+  ],
+  [
+   40.7,
+   "cR"
+  ],
+  [
+   14.9,
+   ","
+  ],
+  [
+   65.1,
+   "DIE"
+  ],
+  [
+   68.2,
+   "P."
+  ],
+  [
+   32.8,
+   " Aüa."
+  ],
+  [
+   52.4,
+   "allelüia,"
+  ],
+  [
+   26.6,
+   " püeri."
+  ],
+  [
+   59.7,
+   "ret"
+  ],
+  [
+   66.7,
+   "HN."
+  ],
+  [
+   45.8,
+   "Altissimi"
+  ],
+  [
+   0.0,
+   "vocabitur"
+  ],
+  [
+   47.8,
+   "vE"
+  ],
+  [
+   2.7,
+   "cceli"
+  ],
+  [
+   59.0,
+   "SOLVE"
+  ],
+  [
+   37.1,
+   "MoNs'TRA"
+  ],
+  [
+   0.0,
+   "E"
+  ],
+  [
+   52.9,
+   "lATIONE"
+  ],
+  [
+   51.0,
+   "ViRGO"
+  ],
+  [
+   0.0,
+   "VtTAM"
+  ],
+  [
+   48.4,
+   "praesta"
+  ],
+  [
+   20.7,
+   "SiT"
+  ],
+  [
+   65.7,
+   "unus."
+  ],
+  [
+   10.5,
+   "cali"
+  ],
+  [
+   47.9,
+   "mubes"
+  ],
+  [
+   64.7,
+   "Orictur"
+  ],
+  [
+   63.3,
+   "Virginis,"
+  ],
+  [
+   22.1,
+   "D'E"
+  ],
+  [
+   38.2,
+   "beáte"
+  ],
+  [
+   37.8,
+   "Maríze"
+  ],
+  [
+   63.5,
+   "suscipere"
+  ],
+  [
+   0.0,
+   "Genitricem"
+  ],
+  [
+   37.1,
+   "K."
+  ],
+  [
+   54.0,
+   "Aüa."
+  ],
+  [
+   34.3,
+   "concípiet,"
+  ],
+  [
+   11.3,
+   "Emmanuel."
+  ],
+  [
+   41.1,
+   "Strophae"
+  ],
+  [
+   58.8,
+   "ancilla"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

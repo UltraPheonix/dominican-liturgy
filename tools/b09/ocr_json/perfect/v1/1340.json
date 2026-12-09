@@ -1,0 +1,92 @@
+{
+ "volume": 1,
+ "pdf_page": 1340,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "34* COMMUNE A\n\nAD II. VESPERAS.\nPsalmus 109.\nixiT Dóminus | Dómino\nmeo : * Sede a dextris\nmeis :\n\nDonec ponam inimícos tuos,*\nscabéllum pedum tuórum.\n\nVirgam virtutis tuae emíttet\nDóminus ex Sion : * domináre\nin médio inimicórum tuórum.\n\nTecum princípium in die virtutis tuæ in splendóribus sanctórum : * ex utero ante luciferum génui te.\n\nJurávit Dóminus, et non pcenitébit eum : * Tu es sacérdos\nin aetérnum secundum órdinem\nMelchisedech.\n\nDóminus a dextris tuis, * confrégit in die iræ suæ reges.\n\nJudicábit in natiónibus, implébit ruínas : * conquassábit\ncápita in terra multórum.\n\nDe torrénte in via bibet : *\nproptérea exaltábit caput.\n\nPsalmus 112.\n\nLaudate pueri Dóminum : *\nlaudáte nomen Dómini.\n\nSit nomen Dómini benedictum, * ex hoc nunc, et usque\nin seculum.\n\nA solis ortu usque ad occásum, * laudábile nomen Dómini.\n\nExcélsus super omnes gentes\nDóminus, * et super cælos glória ejus.\n\nQuis sicut Dóminus Deus noster, qui in altis hábitat, * et\nhumilia réspicit in cælo et in\nterra?\n\nSuscitans a terra ínopem, *\net de stércore érigens páuperem :\n\nUt cóllocet eum cum princípibus, * cum princípibus pópuli sui.\n.POSTOLORUM.\n\n— M\n\nQui habitáre facit stériler\ndomo, * matrem filiórum la\ntántem.\n\nPsalmus r15.\n\nREDIDI, propter quod lo.\ncutus sum : * ego autem\nhumiliátus sum nimis.\n\nEgo dixi in excéssu meo : *\nOmnis homo mendax.\n\nQuid retribuam Dómino,*pro\nómnibus, quæ retríbuit mihi?\n\nCálicem salutáris accípiam :*\net nomen Dómini invocábo,\n\nVota mea Dómino reddam\ncoram omni pópulo ejus : *\npretiósa in conspéctu Dómini\nmors sanctórum ejus :\n\nO Dómine quia ego servus\ntuus : * ego servus tuus, et\nfilius ancíllae tuæ.\n\nDirupísti víncula mea : * tibi\nsacrificábo hóstiam laudis, et\nnomen Dómini invocábo,\nVota mea Dómino reddam in\nconspéctu omnis pópuli ejus :*\nin átriis domus Dómini, in\nmédio tui Jerusalem.\n\nPsalmus 125.\n\nI5 converténdo Dóminus captivitátem Sion : * facti sumus sicut consoláti :\n\nTunc replétum est gáudio os\nnostrum : * et Jingua nostra\nexsultatióne.\n\nTunc dicent inter gentes :*\nMagnificávit Dóminus fácere\ncum eis.\n\nMagnificávit Dóminus fácere\nnobíscum : * facti sumus lætántes. \"d\nConvérte Dómine captivitátem nostram, * sicut torrens\nin austro. 4\nQui séminant in lácrimis, * in\nexsultatióne metent. í\nEuntes ibant et flebant, * mitténtes sémina sua.",
+ "chars": 2285,
+ "word_count": 398,
+ "mean_conf": 90.57,
+ "weak_pct": 4.77,
+ "weak_words": [
+  [
+   62.5,
+   "|"
+  ],
+  [
+   7.1,
+   "tuae"
+  ],
+  [
+   67.2,
+   "domináre"
+  ],
+  [
+   0.0,
+   "Melchisedech."
+  ],
+  [
+   17.7,
+   "pueri"
+  ],
+  [
+   50.3,
+   "Dómini"
+  ],
+  [
+   59.5,
+   "seculum."
+  ],
+  [
+   17.4,
+   "humilia"
+  ],
+  [
+   34.0,
+   ".POSTOLORUM."
+  ],
+  [
+   17.0,
+   "—"
+  ],
+  [
+   17.0,
+   "M"
+  ],
+  [
+   0.0,
+   "stériler"
+  ],
+  [
+   51.9,
+   "la"
+  ],
+  [
+   36.8,
+   ":"
+  ],
+  [
+   36.8,
+   "*"
+  ],
+  [
+   24.6,
+   "Dómino,*pro"
+  ],
+  [
+   66.0,
+   ":"
+  ],
+  [
+   68.0,
+   "\"d"
+  ],
+  [
+   0.0,
+   "í"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.03
+}

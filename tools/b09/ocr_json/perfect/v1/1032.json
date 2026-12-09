@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1032,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "946 DIE I. MARTII. P. CHRI*\n\nodóre, tanta pópuli devotióne\ncoli ccepit, ut per mensem et\nultra in templo sanctæ Maríæ\nNovéllæ recóndi non posset,\ncunctórum admiratióne, pluribusque illíus vestes frustátim\ndecerpéntibus. Ejus étiam sanctitátem et glóriam in caelis\nváriis prodigiis testátam fuísse\nillius aevi monuménta ferunt.\nUnde non nurum si cultus\neidem tot sæculórum decursu\npraestitus, magis magísque in\ndies ad hzc usque témpora\ncréverit. Quibus rite cógnitis\net probátis, Leo Duodécimus\nPóntifex Máximus ex sacrórum Rítuum Congregatiónis\nconsulto, Offícium et Missam\nin beátæ Villánze honórem ab\nOrdine Prædicatórum et utróque Clero Florentínæ dicecésis\ncelebrári benígne indulsit,\n\nIN HI. NOCTURNO.\nHomilia in Evangelium Símile est regnum cælórum\nthesáuro. de Communi unius\nnec Virginis nec Martyris,\npag. 111*.\n\nDIE 1. MARTII.\n\nB. CHRISTOPHORI\nCONF. ORD. PRJED.\nDUPLEX. Oratio.\nD qui beátum Christó-\n\nphorum Confessórem dignum tibi fámulum reddidisti;\nejus méritis et imitatióne, concéde ut Christum in nobis tota\nmentis intentióne et cordis\nafféctu portáre valeámus : Qui\ntecum vivit.\n\nIn j. Vesperis et Laudibus\nMemoria S. Albini Episcopi\net Confessoris.\nSTOPHORI DE M EDIOLANO.\n\nOratio.\nD^ quaesumus Omnipotens\nDeus : ut bcáti Albini\nConfessóris tui atque Ponti.\ncis, veneránda solémnitas et\ndevotiónem nobis áugeat, et\nsalutem. Per. :\nIN I. NOCTURNO.\nLectiones Beátus vir.de Com.\nj|muni unius Confessoris non\nPontificis, pag. 81*.\nIN II. NOCTURNO.\nLectio iv.\n(3! Skroso eórum ágmini,\nqui per saeculum décimum quintum Ordinem Pra.\ndicatórum vitæ sanctimónia\nillustrárunt, mérito accensén.\ndus est beátus Christóphorus\nde Medioláno : qui cum Przdicatóris generális munere fungerétur, divérsas Itáliæ regiónes, sed praecípue occíduam\nLiguriae oram evangelizándo\ncircumcursans Tábize cónstitit,\nibique rogátu cívium, et collátis ultro subsídiis, convéntum\net ecclésiam sub invocatióne\nbeátæ Maríæ Matris misericordiárum fundávit. Fuit magni\nnóminis prædicátor, virtutibus ac dótibus, quæ virum decent apostólicum, | cumuláte\ninstructus : cujus efficácia\nverbi ac pracláris exémplis,\nmagna in pópulis perditórum\nhóminum ad Christum con.\nvérsio et morum mutátio effécta est.\nLectio v.\nCENORIO ab se fundáto\ndiu praeféctus, tamquam\nlucérna supra montem pósita,\nita suæ conversatiónis lumine\nSibi Tabiénsium ánimos de\nvínxit, ut ex primóribus ple-\n\nM\"",
+ "chars": 2357,
+ "word_count": 356,
+ "mean_conf": 87.5,
+ "weak_pct": 9.55,
+ "weak_words": [
+  [
+   20.1,
+   "Maríze"
+  ],
+  [
+   69.5,
+   "Novéllze"
+  ],
+  [
+   11.8,
+   "prodigiis"
+  ],
+  [
+   57.4,
+   "nürum"
+  ],
+  [
+   60.4,
+   "seeculórum"
+  ],
+  [
+   61.7,
+   "beátze"
+  ],
+  [
+   28.2,
+   "indulsit,"
+  ],
+  [
+   46.6,
+   "czlórum"
+  ],
+  [
+   63.7,
+   "111*."
+  ],
+  [
+   7.1,
+   "PRJED."
+  ],
+  [
+   65.0,
+   "D"
+  ],
+  [
+   53.6,
+   "et"
+  ],
+  [
+   55.2,
+   "EDIOLANO."
+  ],
+  [
+   57.2,
+   "D^"
+  ],
+  [
+   6.5,
+   "Ponti."
+  ],
+  [
+   12.5,
+   ":"
+  ],
+  [
+   19.2,
+   "j|muni"
+  ],
+  [
+   62.9,
+   "non"
+  ],
+  [
+   20.7,
+   "Pontificis,"
+  ],
+  [
+   28.5,
+   "(3!"
+  ],
+  [
+   0.0,
+   "Skroso"
+  ],
+  [
+   43.3,
+   "vitze"
+  ],
+  [
+   43.3,
+   "sanctimónia"
+  ],
+  [
+   48.1,
+   "Przdi-"
+  ],
+  [
+   43.9,
+   "Itálize"
+  ],
+  [
+   32.1,
+   "Ligüriae"
+  ],
+  [
+   65.8,
+   "przedicátor,"
+  ],
+  [
+   59.0,
+   "cujus"
+  ],
+  [
+   55.2,
+   "pracláris"
+  ],
+  [
+   49.9,
+   "effé-"
+  ],
+  [
+   57.5,
+   "CENORIO"
+  ],
+  [
+   0.0,
+   "tamquam"
+  ],
+  [
+   57.8,
+   "ple-"
+  ],
+  [
+   7.5,
+   "M\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

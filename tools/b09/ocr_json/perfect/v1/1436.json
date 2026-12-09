@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1436,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "pgo* OFFICIUM S. VIN\n\nAD LAUDES.\n\nSuper Psalmos scola Ana Dómine quinque talénta. de Communi unius Confessoris (Tem-\n\norc vero Paschali, sola Ana\n\nancti tui. de Communi San-\n\nctorum ejusdem Temporis);\nPsalmus Dóminus regnávit.\ncum ceteris, pag. 17.\n\nCapitulum, Hymnus et Y. de\nCommuni unius Confessoris.\nAd Benedictus Ana. Pérvigil\nChristi nuntius, vocans ad lucis ópera, ad fruénda Vincéntius nos ducat vitæ munera.\n\nAD PRETIOSA.\n\nLegendum est de Constitutianibus.\n\nAD PRIMAM.\n\nAna. Dómine quinque talénta.\nde Communi unius Confessoris (Tempore vero Paschali\nAna Sancti tui. de Communi\nSanctorum ejusdem Temporis).\n\nCapitulum Regi scculórum\nmmortáli., Preces et Oratio\nIn hac hora.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\nAntiphonae de Communi\nunius Confessoris (Tempore\nvero Paschali, Antiphonæ de\nCommuni Sanctorum ejusdem\n\nTemporis).\n\nCapitula, Er. et XY. de Communi unius Confessoris.\n\nDicta Nona terminatur hoc\nOfficium.\n\nPro tertia Lectione dicatur\nsingulis mensibus una ex his\nordine infra posito notatis.\n\nMENSE DECEMBRI.\n; Lectio iij.\n\nVincéntius honésta stirpe.,\nquæ est prima in secundo No.| «\ncturno Festi, dic v. Aprilis. I\nICENTI] FERRERI.\n\n- —\n\n—\n\nMENSE JANUARIO.\nLectio iij.\nj I5 apostólico munere, sancti\n4 Vincéntii vitae tenor hic\nperpétuus fuit. Quotídie Mis.\n[Sam summo mane cum cant, '\ncelebrávit, quotídie ad p\npulum conciónem hábuit. In-\nviolábile semper jejunium,\nnisi urgens adésset necéssitas,\nservávit. Sancta et recta consilia nulli denegávit. Carnes\nnunquam comédit, nec vestem\nlíneam índuit. Populórum jurgia sedávit, dissidéntia regna\npace compósuit : et cum vestis\ninconsutilis Ecclésizediro schismate scinderétur,ut uniréturet\nunita servarétur plurimum la.\nborávit. Virtutibus ómnibus\ncláruit, suósque detractóres et\npersecutóres, in simplicitáte et\nhumilitáte ámbulans, cum\nmansuetudine recépit et ampléxus est.\n\nMENSE FEBRUARIO.\nLectio iij.\nPer sanctum Vincéntium divína virtus, in  confirmatió-\n\nnem..., quæ est tertia secundi\nNocturni in Festo S. Vincentii.\n\nMENSE MARTIO\nET MENSE APRILI.\nLectio iij.\nEvangélico muneri., quæ est\ntertia in prima die infra Octavam S. Vincentii.\n\nMENSE MAIO.\nLectio iij.\nSacri Palátii Apostólici Magister creátus..., quæ est tertia\nin secunda die infra Octavam.\n\n—",
+ "chars": 2224,
+ "word_count": 339,
+ "mean_conf": 89.17,
+ "weak_pct": 9.14,
+ "weak_words": [
+  [
+   9.5,
+   "pgo*"
+  ],
+  [
+   68.1,
+   "Temporis);"
+  ],
+  [
+   44.7,
+   "regnávit."
+  ],
+  [
+   48.6,
+   "Y."
+  ],
+  [
+   40.2,
+   "talénta."
+  ],
+  [
+   6.5,
+   "scculórum"
+  ],
+  [
+   68.6,
+   "Antiphonae"
+  ],
+  [
+   69.8,
+   "Er."
+  ],
+  [
+   0.0,
+   "XY."
+  ],
+  [
+   24.2,
+   "de"
+  ],
+  [
+   67.3,
+   "quae"
+  ],
+  [
+   18.2,
+   "No.|"
+  ],
+  [
+   44.5,
+   "I"
+  ],
+  [
+   69.9,
+   "ICENTI]"
+  ],
+  [
+   43.6,
+   "FERRERI."
+  ],
+  [
+   50.4,
+   "—"
+  ],
+  [
+   66.0,
+   "—"
+  ],
+  [
+   61.9,
+   "|"
+  ],
+  [
+   69.1,
+   "j"
+  ],
+  [
+   62.9,
+   "vitae"
+  ],
+  [
+   47.9,
+   "|"
+  ],
+  [
+   37.5,
+   "[Sam"
+  ],
+  [
+   63.8,
+   "cant,"
+  ],
+  [
+   32.8,
+   "'"
+  ],
+  [
+   62.7,
+   "denegávit."
+  ],
+  [
+   57.9,
+   "unita"
+  ],
+  [
+   41.0,
+   "ámbulans,"
+  ],
+  [
+   52.7,
+   "in"
+  ],
+  [
+   52.7,
+   " confirmatió-"
+  ],
+  [
+   51.8,
+   "quae"
+  ],
+  [
+   52.2,
+   "gister"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.99
+}

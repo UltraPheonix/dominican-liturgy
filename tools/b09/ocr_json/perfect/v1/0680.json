@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 680,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "594 FERIA II]. POST I\n\nTunc loquétur ad eos in ira\nsua, * et in furóre suo conturbábit eos.\n\nEgo autem constitutus sum\nrex ab eo super Sion montem\nsanctum ejus, * praedicans\npræcéptum ejus.\n\nDóminus dixit ad me: *\nFílius meus es tu, ego hódie\ngénui te.\n\nPóstula a me, et dabo tibi\ngentes hereditátem tuam, * et\npossessiónem fuam términos\nterrae,\n\nReges eos in virga férrea, *\net tamquam vas figuli confrínges eos.\n\nEt nunc reges intelligite : *\nerudimini qui judicátis terram.\n\nServite Dómino in timóre : *\net exsultáte ei cum tremóre.\n\nApprehéndite — disciplinam\nnequándo irascátur Dóminus,*\net pereátis de via justa.\n\nCum exárserit in brevi ira\nejus, * beáti omnes, qui confidunt in eo.\n\nAna, Astitérunt reges terrae,\net principes convenérunt in\nunum advérsus Dóminum, et\nadvérsus Christum ejus.\n\nPsalmus 3.\n\nD quid multiplicáti\n\nsunt qui tríbulant me? *\nmulti insurgunt advérsum me.\n\nMulti dicunt ánimae mexze : *\nNon est salus ipsi in Deo ejus.\n\nTu autem Dómine suscéptor\nmeus es, * glória mea, et exáltans caput meum.\n\nVoce mea ad Dóminum clamávi: * et exaudivit me de\nmonte sancto suo.\n\nEgo dormivi, et soporátus\nsum : * et exsurréxi, quia Dóminus suscépit me,\nDOM. SEXXAGESIMLE,\n\nLN ame\n\nNon timébo millia pópuii\ncircumdántis me: * exsurge\nDómine, salvum me fac Dey\nmeus.\n\nQuóniam tu percussísti oam.\nnes adversántes mihi sine cay.\nsa : * dentes peccatórum con.\ntrivísti.\n\nDómini est salus : * et super\npópulum tuum benedictio tua,\n\nAna. Multiplicáti sunt qui\n\n[tribulant me : multi insurgunt\nadvérsum me.\nPsalmus 21.\n\nDeus Deus meus réspice in\nD me: quare me dereliquisti? * longe a salute mea verba delictórum meórum.\n\nDeus meus clamábo per diem,\net non exáudies : * et nocte,\net non ad insipiéntiam mihi.\n\nTu autem in sancto hábitas, * laus Israel.\n\nIn te speravérunt patres nostri : * speravérunt, et liberàásti eos.\n\nAd te clamavérunt, et salvi\nfacti sunt : * in te speravérunt,\net nan sunt confusi.\n\nEgo autem sum vermis, et\nnon homo : * oppróbrium hóminum, et abjéctio plebis.\n\nOmnes vidéntes me, deri\nsérunt me : * locuti sunt làábiis,\net movérunt caput. dm\n\nSperávit in Dómino, eripiat\neum : * salvum fáciat eum,\nquóniam vult eum. '\n\nQuóniam tu es, qui extraxtsti me de ventre : * spes mea\nab ubéribus matris meae. .\n\n1n te projéctus sum ex utero: $ de ventre matris me&\nDeus meus es tu, * ne discésseris a me : i\n\nQuóniam tribulátio próxima\nest : * quóniam non est qu\nádjuvet.\n\nM",
+ "chars": 2396,
+ "word_count": 439,
+ "mean_conf": 89.22,
+ "weak_pct": 7.52,
+ "weak_words": [
+  [
+   0.0,
+   "praedicans"
+  ],
+  [
+   50.6,
+   "preecéptum"
+  ],
+  [
+   59.9,
+   "fuam"
+  ],
+  [
+   0.0,
+   "terrae,"
+  ],
+  [
+   68.0,
+   "eos."
+  ],
+  [
+   66.3,
+   "judicátis"
+  ],
+  [
+   30.6,
+   "nequándo"
+  ],
+  [
+   69.6,
+   "exárserit"
+  ],
+  [
+   35.8,
+   "mexze"
+  ],
+  [
+   63.8,
+   "DOM."
+  ],
+  [
+   25.3,
+   "SEXXAGESIMLE,"
+  ],
+  [
+   32.7,
+   "LN"
+  ],
+  [
+   37.7,
+   "ame"
+  ],
+  [
+   42.3,
+   "millia"
+  ],
+  [
+   42.3,
+   "pópuii"
+  ],
+  [
+   66.4,
+   "Dey"
+  ],
+  [
+   0.0,
+   "[tribulant"
+  ],
+  [
+   13.1,
+   "autem"
+  ],
+  [
+   38.8,
+   "liberàá-"
+  ],
+  [
+   59.9,
+   "deri"
+  ],
+  [
+   40.1,
+   ":"
+  ],
+  [
+   40.1,
+   "*"
+  ],
+  [
+   51.1,
+   "làábiis,"
+  ],
+  [
+   36.3,
+   "dm"
+  ],
+  [
+   41.2,
+   "eripiat"
+  ],
+  [
+   14.1,
+   "'"
+  ],
+  [
+   47.1,
+   "extraxt-"
+  ],
+  [
+   66.5,
+   "meae."
+  ],
+  [
+   67.3,
+   "1n"
+  ],
+  [
+   64.9,
+   "üte-"
+  ],
+  [
+   59.5,
+   "discés-"
+  ],
+  [
+   37.2,
+   "i"
+  ],
+  [
+   0.7,
+   "M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

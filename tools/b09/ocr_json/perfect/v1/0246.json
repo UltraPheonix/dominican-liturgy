@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 246,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "160 AD DI*\n\nAD DISCIPLINAS.\n\nQuando Disciplina recipiendae fuerint, terminatis Orationibus post Litanias, vel, si\nhae dicendze non sint, terminatis Orationibus post Psalmum Deus in adjutórium., dicatur a Conventu :\n\nON FITEOR Deo omnipotén-\n\nti, et beátæ Maríæ semper\nVirgini, et beàto Dominico\nPatri nostro, et ómnibus Sanctis, et tibi Pater : quia peccá-\nvi nimis cogitatióne,locutióne, -\nópere et omissióne, mea culpa:\nprecor te oráre pro me.\n\nSubjungat Hebdomadarius :\n\nISEREATUR vestri omní-\n\npotens Deus, et dimíttat\nvobis ómnia peccáta vestra :\nliberet vos ab omni malo, salvet, et confirmet in omni ópere\nbono, et perducat vos ad vitam\naetérnam. EH. Amen.\n\nDeinde Hebdomadarius incipiat Psalmum 5o. Miserére mei\nDeus., pag. $1., qui dicatur\nalternatim, ita quod Hebdomadarius solus dicat unum\nVersum, et Conventus alium.\n\nPost Psalmum, dicto Glória\nSCIPLINAS., -——\n\nE. . . MM\nPatri., subjungatur communi.\n' ter ab omnibus : Kyrie eléison\n, Christe eléison. Kyrie eléison.\n, Pater noster. secreto. é\n\nQuo finito, dicat Hebdoma.\n\ndarius :\n\nEt ne nos inducas in tenta.\ntiónem. Ey. Sed libera nos 4\nmalo.\n\nWX. Salvos fac servos tuos,\nR.. Deus meus sperántes in te,\n\nDóminus vobíscum. E. Etcum\nspíritu tuo.\n\nOrémus. Oratio,\nDeus, cui próprium est miseréri semper et párcere,\n\nsuscipe — deprecatiónem  nostram :ut quos delictórum caténa constringit miserátio tuæ\npietátis cleménter absólvat.\nPer Christum.\n\n. * Quodsi post Completorium\n: Disciplinæ in. Choro dari non\npossint, propter seculares,\ndentur in Sacristia vel in Capitulo, aut si tunc fuerit grave\nimpedimentum, relinquantur\npost Matutinas.\n\n4 Fratres vero qui Disciplinis\nnon intersunt tenentur recitare\nPsalmum Miserére. cum Orationc.",
+ "chars": 1698,
+ "word_count": 277,
+ "mean_conf": 88.65,
+ "weak_pct": 9.03,
+ "weak_words": [
+  [
+   59.5,
+   "DI*"
+  ],
+  [
+   28.1,
+   "Disciplina"
+  ],
+  [
+   27.4,
+   "aetérnam."
+  ],
+  [
+   63.0,
+   "$1.,"
+  ],
+  [
+   59.4,
+   "SCIPLINAS.,"
+  ],
+  [
+   51.3,
+   "-——"
+  ],
+  [
+   64.1,
+   "E."
+  ],
+  [
+   25.0,
+   "MM"
+  ],
+  [
+   42.0,
+   "ter"
+  ],
+  [
+   42.0,
+   "ab"
+  ],
+  [
+   51.6,
+   "eléison"
+  ],
+  [
+   47.0,
+   ","
+  ],
+  [
+   59.5,
+   "é"
+  ],
+  [
+   66.9,
+   "Ey."
+  ],
+  [
+   0.8,
+   "libera"
+  ],
+  [
+   58.5,
+   "WX."
+  ],
+  [
+   47.9,
+   "R.."
+  ],
+  [
+   45.3,
+   "E."
+  ],
+  [
+   55.0,
+   "párcere,"
+  ],
+  [
+   63.6,
+   "constringit"
+  ],
+  [
+   64.6,
+   "tuze"
+  ],
+  [
+   13.8,
+   "pietátis"
+  ],
+  [
+   53.9,
+   "|."
+  ],
+  [
+   59.0,
+   "*"
+  ],
+  [
+   17.7,
+   "seculares,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.45
+}

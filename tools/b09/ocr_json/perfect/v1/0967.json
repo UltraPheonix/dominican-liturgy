@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 967,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "\n—\nDIE I1. FEBRUARII. UN FESTO\n\nad illuminatiónem Géntium,\net glóriam plebis tuæ Israel.\ny. Simeon in mánibus Infántem accépit : sed majestátem\nintus agnóvit, et dixit. — Tu,\nes vere lumen.\n\nBenedictio.In omni tribulatióne et angustia subvéniat nobis\npia Virgo María. Ky. Amen.\n\nLectio viij.\n\nT bene justus, qui non suam,\nEsa pópuli grátiam requirébat : cupiens ipse corpóreæ\nvínculis fragilitátis exsólvi, sed\nexspéctans vidére promissum :\nscicbat enim quia beáti óculi,\nqui eum vidérent. Et accépit\neum in mánibus suis, et benedixit Deum, et dixit : Nunc\nDómine dimítte servum tuum\nin pace. Vide justum, velut\ncorpóreæ cárcere molis inclusum, velle dissólvi, ut incipiat\nesse cum Christo. Dissólvi enim,\net esse cum Christo, multo mélius est.\n\nR. viij. Senex Puerum portábat, Puer autem Senem rcgébat. * Quem Virgo concépit,\nVirgo péperit, Virgo post partum, quem génuit adorávit.\nY. Respónsum accépit Símeon\nà Spiritu sancto, non visurum\nse mortem, nisi vidéret Christum Dómini. — Quem Virgo\nconcépit.\n\nBenedictio. Ad societátem cívium supernórum perducat nos\nRegina angelórum. ly. Amen.\n\nLectio ix.\n\nSm qui vult dimitti, véniat\nin templum, véniat in Jeru--\nsalem, exspéctet Christum Dómini, accipiat in mánibus Verbum Dei, complectátur óperibus, velut quibusdam fídei suæ\nbráchiis. Tunc dimittétur, ut\nnon videat mortem, quia vide-\n\nrit vitam. Vides uberem in omnes grátiam, Dómini generatióne diffusam; et prophetíam\nincrédulis esse negátam, non\njustis. Ecce et Simeon prophétat, in ruínam, et resurrectiónem multórum venísse Dóminum Jesum Christum.\n\nE. ix. Gaude María Virgo,\ncunctas hæreses sola interemísti, quæ Gabriélis Archángeli dictis credidísti : * Dum\nVirgo Deum, et hóminem genuísti, Et post partum Virgo\ninvioláta permansísti. Y. Gabriéblem Archángelum scimus\ndivinitus te esse affátum : uterum tuum de Spíritu sancto\ncrédimus imprzegnátum : erubéscat Judæus infélix, qui dicit\nChristum ex Joseph sémine\nese natum. — Dum Virgo.\nGlória. Et post partum Virgo\ninvioláta permansísti.\n\nAnte Laudes Y. Ora pro nobis sancta Dei Génitrix. Ey. Ut\ndigni efficiámur promissiónibus Christi.\n\nAD LAUDES\n\nET PER HORAS ANTIPHON/E.\n\n1. Simeon justus et timorátus\nexspectábat redemptiónem Israel, et Spiritus sanctus erat in\neo. Psalmus Dóminus regnávit.\ncum ceteris, pag. 17.\n\n2. Respónsum accépit Símeon\na Spíritu sancto non visurum se\n; mortem, nisi vidéret Dóminum.\n! 3. Accipiens Simeon Puerum\nin mánibus, grátias agens be-\n' nedixit Dóminum.\n4. Obtulérunt pro eo Dómino\npar turturum, aut duos pullos\ncolumbárum.\n\ns. Lumen ad revelatiónem\nGéntium, et glóriam plebis tuæ\nIsrael.",
+ "chars": 2582,
+ "word_count": 429,
+ "mean_conf": 89.44,
+ "weak_pct": 7.23,
+ "weak_words": [
+  [
+   14.5,
+   "———"
+  ],
+  [
+   15.1,
+   "—"
+  ],
+  [
+   53.2,
+   "FEBRUARII."
+  ],
+  [
+   14.9,
+   "Israel."
+  ],
+  [
+   67.0,
+   "Simeon"
+  ],
+  [
+   12.8,
+   "ipse"
+  ],
+  [
+   37.3,
+   "corpóreze"
+  ],
+  [
+   52.8,
+   "promissum"
+  ],
+  [
+   16.2,
+   "scicbat"
+  ],
+  [
+   40.3,
+   "inclü-"
+  ],
+  [
+   40.0,
+   "portá-"
+  ],
+  [
+   44.1,
+   "rcgé-"
+  ],
+  [
+   46.9,
+   "Amen."
+  ],
+  [
+   34.6,
+   "Jerü--"
+  ],
+  [
+   57.9,
+   "quibusdam"
+  ],
+  [
+   15.3,
+   "videat"
+  ],
+  [
+   41.0,
+   "vide-"
+  ],
+  [
+   47.4,
+   "——"
+  ],
+  [
+   60.6,
+   "überem"
+  ],
+  [
+   44.9,
+   "resurrectió-"
+  ],
+  [
+   68.7,
+   "nuísti,"
+  ],
+  [
+   31.5,
+   "briéblem"
+  ],
+  [
+   29.4,
+   "divinitus"
+  ],
+  [
+   51.8,
+   "üte-"
+  ],
+  [
+   23.3,
+   "sémine"
+  ],
+  [
+   42.4,
+   "Y."
+  ],
+  [
+   63.1,
+   "Ey."
+  ],
+  [
+   31.9,
+   "ANTIPHON/E."
+  ],
+  [
+   67.6,
+   ";"
+  ],
+  [
+   56.2,
+   "'"
+  ],
+  [
+   64.3,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

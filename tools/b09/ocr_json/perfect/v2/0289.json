@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 289,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "DOMINICA 1I, POST OQ\n\nDeinde dicatur Canticum\nNunc dimittis. pag. 150.\n\nQuo dicto subjungatur Ana.\nSalva nos Dómine vigilántes,\ncustódi nos dormiéntes : ut\nvigilémus cum Christo, et requiescámus in pace.\n\n* Canticum Nunc dimittis.\nsemper dicatur. Afna Salva\nnos, per totum annum dicatur,\nnisi alia Antiphona propria sit\nnotata,\n\nPostea dicantur Preces hoc\nmodo : Kyrie eléison. Christe\neléison, Kyrie eléison. et secreto Pater noster. Deinde subjungatur alte Et ne nosinducas\nin tentatiónem. Ry. Sed libera\nnos a malo.\n\nY. In pace in idipsum. E. Dórmiam, et requiéscam.\n\nDeinde dicatur Credo. secreta,\nDeinde dicatur alte : Carnis\n\nresurrectiónem. — ; — Vitam\nietérnam. Amen.\n\nV. Dignáre Dómine nocte\nista. E Sine peccáto nos custodire.\n\n* Et ita Preces quotidie in\nCompletorio dicantur : nisi\ndiebus notatis in Rubr. gencralibus $. xxxix.\n\nPost Preces, vel sí hze non\nsunt dicendae, post Anam\nSalva nos, immediate dicatur ;\nDóminus vobiscum.\n\nOrémus. Oratio.\nISITA, quaesumus Dómine,\nhabitatiónem — istam, et\n\nomnes insidias inimíci ab ea\nlonge repélle : et Angeli tui\nsancti habitántes in ea nos in\nPace custódiant, et benedictio\ntua sit super nos semper. Per\n\nJóminum,\n\nDóminus vobíscum.\n\nBenedicámus Dómino.\n\n*\n\nDeinde detur Benedictio hoc\nmodo : Benedictio Dei omnipoténtis, Patris, et Filii, et Spíritus sancti descéndat super\n(5i Praelatus benedicit, dicat\nvOs.; et si alius, dicat nos,) et\nmáneat semper, Ey. Amen.\n\nPostea dicatur Ana. Salve\nRegína. pag. 151.\n\nY. Dignáre me laudáre te,\nVirgo sacrata. ly. Da mihi virtutem contra hostes tuos.\n\nOratio.\n\n(CNeeiE nos fámulos tuos,\nuæsumus Dómine Deus,\nperpétua mentis et córporis\nsalute gaudére : et ploriósa\nbeátæ Mariæ semper Virginis\nintercessióne a præsénti liberári tristítia, et ætérna pérfrui\nlætitia. Per Christum. Er. Amen.\n\nPoterit deinde addi Antiphona, X. et Oratio de Sancto aliquo Ordinis nostri, vel\nalio, secundum morem Provincie, vel Conventus. Deinde\ndicto Fidélium ànimæ. etc.\net responso Amen.,dicatur secreto Pater noster. et. Credo.\n\nT Et sic finitur. Completorium, nisi suo loco aliter notetur.\n\nAD MATUTINUM.\n\nDicto Pater noster. et Credo.,\nY. Dómine lábia mea apéries.\nKR. Et os meum annuntiábit\nlaudem tuam. et Y. Deus in\nadjutórium. etc. Glória Patri.\nSicut erat. Alleluia. immediate\ndicatur\nInvitatorium. Venite, exsultémus Dómino : * Jubilémus\nDeo salutári nostro.\n\nQuo dicto sequitur X. PræOccupémus fáciem ejus. ut in\nPsalterio, pag. r.",
+ "chars": 2423,
+ "word_count": 396,
+ "mean_conf": 88.76,
+ "weak_pct": 7.83,
+ "weak_words": [
+  [
+   30.4,
+   "OQ"
+  ],
+  [
+   43.3,
+   "Afna"
+  ],
+  [
+   52.3,
+   "Ry."
+  ],
+  [
+   67.3,
+   "idipsum."
+  ],
+  [
+   30.8,
+   "—"
+  ],
+  [
+   36.9,
+   ";"
+  ],
+  [
+   36.9,
+   "—"
+  ],
+  [
+   6.1,
+   "ietérnam."
+  ],
+  [
+   55.4,
+   "V."
+  ],
+  [
+   52.5,
+   "E"
+  ],
+  [
+   59.5,
+   "*"
+  ],
+  [
+   68.4,
+   "hze"
+  ],
+  [
+   11.2,
+   "vobiscum."
+  ],
+  [
+   45.9,
+   "—"
+  ],
+  [
+   42.6,
+   "€"
+  ],
+  [
+   20.4,
+   "Spí-"
+  ],
+  [
+   59.5,
+   "(5i"
+  ],
+  [
+   32.2,
+   "Praelatus"
+  ],
+  [
+   51.6,
+   "vOs.;"
+  ],
+  [
+   32.1,
+   "nos,)"
+  ],
+  [
+   32.1,
+   "et"
+  ],
+  [
+   64.0,
+   "Ey."
+  ],
+  [
+   0.0,
+   "(CNeeiE"
+  ],
+  [
+   24.5,
+   "lzetitia."
+  ],
+  [
+   29.9,
+   "cie,"
+  ],
+  [
+   65.3,
+   "Fidélium"
+  ],
+  [
+   48.9,
+   "ànimze."
+  ],
+  [
+   49.1,
+   "T"
+  ],
+  [
+   35.4,
+   "lábia"
+  ],
+  [
+   33.6,
+   "KR."
+  ],
+  [
+   6.0,
+   "Venite,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

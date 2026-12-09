@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 425,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "—\nDOMINICA XI1. POST Q\n\nOratio.\nOmnipotens sempitérne\nDeus, da nobis fídei, spei,\n\net caritátis augméntum : et ut\nmereámur ássequi quod promíttis, fac nos amáre quod\npraecipis. Per.\n\nAd Magnificat Ana. Nonne\ndecem mundáti sunt? Et novem ubi sunt? Non est invéntus qui redíret, et daret glóriam Deo, nisi hic alienigena.\nVade, quia fides tua te salvum\nfecit, alleluia.\n\nDOMINICA XII.\nPOST OCTAVAM TRINITATIS.\nOratio.\nusropi Dómine, quaesumus, Ecclésiam tuam propitiatióne perpétua : et quia\nsine te lábitur humána mortálitas, tuis semper auxiliis, et\nabstrahátur a nóxiis, et ad\nsalutária dirigátur. Per.\nIN II. NOCTURNO.\n\nDe Epístola beáti Pauli\nApóstoli ad Hebræos.\nLectio iv. Cap. 13.\n\nEMENTOTE praepositórum\n\nvestrórum, qui vobis locuti sunt verbum Dei : quorum intuéntes éxitum conversatiónis, imitámini fidem. Jesus Christus heri, et hódie:\nipse et in sæcula. Doctrinis\nváriis, et peregrínis nolite abduci. Optimum est enim grátia stabilire cor, non escis :\nqua: non profuérunt ambulántibus in eis. Habémus altáre,\nde quo édere non habent potestátem, qui tabernáculo desérviunt.\n\nLectio v.\n\nQN enim animálium\n\ninfértur sanguis pro pec-\n\n— DÀ MN prt.\n\ncáto in Sancta per pontificem,\nhorum córpora cremántur extra castra. Propter quod et\nJesus, ut sanctificáret per suum\nsánguinem  pópulum, extra\nportam passus est, Exeámus\nigitur ad eum extra castra,\nimpropérium &jus portántes.\nNon enin babémus hic manéntem civitàátem, sed futuram\ninquirimus. Per ipsum ergo\nofferámus hóstiam laudis semper Deo, id est, fructum labiórum confiténtium nómini ejus.\nLectio vj.\nENXEFICENTI/E autem, et\ncommuniónis nolíte oblivísci : tálibus enim hostiis promerétur Deus. Obedite præpósitis vestris, et subjacéte eis.\nIpsi enim pervigilant quasi\nratiónem pro animábus vestris\nreddituri, ut cum gàáudio hoc\nfáciant, et non geméntes : hoc\nenim non éxpedit vobis. Oráte\npro nobis : confidimus enim\nquia bonam consciéntiam habémus in ómnibus bene voléntes conversári. Amplius autem\ndéprecor vos hoc fácere, quo\ncelérius restituar vobis.\n\nIN Ill. NOCTURNO.\nLéctio sancti Evangélii\nsecundum Matthzeunm.\n\nLectio vij. Cap. 6.\nN illo témpore : Dixit Jesus\ndiscípulis suis : Nemo potest\nduóbus dóminis servire. Et réliqua.\nHomilía sancti Hierónymi\nPresbyteri.\n(Lib. 1. Comm. in Matth.\ncap. 6.)\n\now potéstis Deo servire,\n\net mammónæ, Mammóna\n\nsermóne Syríaco, divítiæ nun-\ncupántur. Audiat hoc avárus :",
+ "chars": 2375,
+ "word_count": 388,
+ "mean_conf": 88.8,
+ "weak_pct": 8.25,
+ "weak_words": [
+  [
+   63.9,
+   "—"
+  ],
+  [
+   27.5,
+   "praecipis."
+  ],
+  [
+   60.0,
+   "alleluia."
+  ],
+  [
+   31.6,
+   "quaesu-"
+  ],
+  [
+   60.6,
+   "mortá-"
+  ],
+  [
+   54.9,
+   "nóxiis,"
+  ],
+  [
+   52.5,
+   "praepositórum"
+  ],
+  [
+   42.1,
+   "cüti"
+  ],
+  [
+   47.7,
+   "Je-"
+  ],
+  [
+   58.1,
+   "hódie:"
+  ],
+  [
+   50.6,
+   "seecula."
+  ],
+  [
+   44.9,
+   "Doctrinis"
+  ],
+  [
+   67.8,
+   "qua:"
+  ],
+  [
+   64.9,
+   "sérviunt."
+  ],
+  [
+   2.4,
+   "QN"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   41.1,
+   "DÀ"
+  ],
+  [
+   35.4,
+   "MN"
+  ],
+  [
+   48.9,
+   "prt."
+  ],
+  [
+   0.0,
+   "&jus"
+  ],
+  [
+   17.3,
+   "civitàátem,"
+  ],
+  [
+   45.6,
+   "ENXEFICENTI/E"
+  ],
+  [
+   47.5,
+   "communiónis"
+  ],
+  [
+   55.8,
+   "vísci"
+  ],
+  [
+   13.6,
+   "hostiis"
+  ],
+  [
+   58.1,
+   "Ipsi"
+  ],
+  [
+   39.4,
+   "gàáudio"
+  ],
+  [
+   35.3,
+   "Ill."
+  ],
+  [
+   61.9,
+   "Evangélii"
+  ],
+  [
+   48.3,
+   "Matthzeunm."
+  ],
+  [
+   56.4,
+   "ow"
+  ],
+  [
+   52.8,
+   "mammónze,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

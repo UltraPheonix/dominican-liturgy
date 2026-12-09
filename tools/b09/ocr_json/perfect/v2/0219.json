@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 219,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "FERIA QUINTA .\n\nQui percussit gentes multas :*\net occidit reges fortes :\nSehon regem  Amorrhæórum, * et Og regem Basan, *]:\net ómnia regna Chánaan.\nEt dedit terram eórum hereditátem, * hereditátem Israel\n\npópulo suo.\n\nDómine nomen tuum in ætér- !\npum : * Dómine memoriále ;\ntuum in generatiónem et gene- '\nratiónem.\n\nQuia judicábit Dóminus pópulum suum : * et in servis suis\ndeprecábitur.\n\nSimulácra géntium argéntum\net aurum, * ópera mánuum hó-\nminum.\n\nOs habent, et nonloquéntur :*\nóculos habent, et non vidébunt\n\nAureshabent,et non áudient :*\nneque enim est spíritus in ore\nipsórum.\n\nSimiles illis fiant qui fáciunt\nea : * et omnes, qui confidunt\n\nin eis,\n\nDomus Israel benedicite Dómino :* domus Aaron benedicite Dómino.\n\nDomus Levi benedicite Dó-\nmino : * qui timétis Dóminum,\nbenedicite Dómino.\n\nBenedictus Dóminusex Ston,*\nqui hábitat in Jerásalem.\n\nAna, Omnia quæcumque vóluit Dóminus fecit.\n\nPsalmus 135.\n\nONFITEMINI1 Dónino, quóniam bonus : * quóniam in\n&térnum misericórdia ejus.\n\nConfitémini Deo deórum : *\nquóniam in ætérnum misericórdia ejus,\n\nConfitémini Dómino dominórum : * quóniam in ætérnum\nmisericórdia ejus.\n\nQui facit mirabilia magna so-\n\ne —  À À—\n\ni\n\nlus : * quóniam in ætérnum misericórdia ejus.\n\nQui fecit cælos in intelléctu : *\nquóniam in ætérnum miscricórdia ejus.\n\nQui firmávit terram super\naquas : * quóniam in ætérnum\nmisericórdia ejus.\n\nQui fecit luminária magna : *\nquóniam in setérnum misericórdia ejus.\n\nSolem in potestatem diéi : *\nquóniam in ætérnum misericórdia ejus.\n\nLunam et stellas in potestáteni noctis : * quóniam in ætérnum misericórdia ejus.\n\nQui percussit \"Egyptum cum\nprimogénitis eórum ;*quóniam\nI in aetérnum misericórdia ejus.\n\nQui eduxit Israel de médio\nm :* quóniam in ætérnum\nmisericórdia ejus.\n\nIn manu poténti, et bráchio\nexcélso : * quóniam in ætérnum misericórdia ejus.\n\nQui divisit Mare rubrum in\ndivisiónes : * quóniam in ætérnum misericórdia ejus.\n\nEteduxit Israel per médium\nejus : * quóniam in ætérnum\nmisericórdia ejus.\n\nEt excussit Pharaónem, et\nvirtutem ejus in Mari rubro : *\nquóniam in ætérnum misericórdia ejus.\n\nQui traduxit pópulum suum\nper desértum : * quóniam in\ngetérnum misericórdia ejus.\n\nQui percussit reges magnos :*\nquóniam in ætérnum misericórdia ejus.\n\nEt occidit reges fortes : * quóniam in ætérnum misericórdia\nejus.\n\nSehon regem  Amorrhæórum ; * quóniam in ætérnum\nmisericórdia ejus.",
+ "chars": 2368,
+ "word_count": 411,
+ "mean_conf": 88.72,
+ "weak_pct": 8.52,
+ "weak_words": [
+  [
+   52.1,
+   " Amorrhzó-"
+  ],
+  [
+   23.1,
+   "*]:"
+  ],
+  [
+   63.5,
+   "zetér-"
+  ],
+  [
+   68.6,
+   ":"
+  ],
+  [
+   69.9,
+   ":*"
+  ],
+  [
+   53.9,
+   "Ston,*"
+  ],
+  [
+   22.3,
+   "Jerásalem."
+  ],
+  [
+   65.3,
+   "Ana,"
+  ],
+  [
+   40.6,
+   "ONFITEMINI1"
+  ],
+  [
+   44.0,
+   "&térnum"
+  ],
+  [
+   48.9,
+   "zetérnum"
+  ],
+  [
+   69.9,
+   "zetérnum"
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   64.7,
+   " À"
+  ],
+  [
+   66.6,
+   "À—"
+  ],
+  [
+   17.9,
+   "*"
+  ],
+  [
+   68.3,
+   ":"
+  ],
+  [
+   68.3,
+   "*"
+  ],
+  [
+   37.7,
+   "zetérnum"
+  ],
+  [
+   6.3,
+   "zetérnum"
+  ],
+  [
+   15.5,
+   "setérnum"
+  ],
+  [
+   33.5,
+   "\"Egyptum"
+  ],
+  [
+   67.9,
+   ";*quóniam"
+  ],
+  [
+   49.1,
+   "I"
+  ],
+  [
+   37.2,
+   "aetérnum"
+  ],
+  [
+   38.4,
+   "m"
+  ],
+  [
+   60.7,
+   "Etedüxit"
+  ],
+  [
+   45.1,
+   "excüssit"
+  ],
+  [
+   57.7,
+   ":"
+  ],
+  [
+   57.7,
+   "*"
+  ],
+  [
+   18.0,
+   "getérnum"
+  ],
+  [
+   67.8,
+   "zetérnum"
+  ],
+  [
+   45.8,
+   "occidit"
+  ],
+  [
+   43.2,
+   " Amorrhzeó-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

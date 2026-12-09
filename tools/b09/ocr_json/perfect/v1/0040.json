@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 40,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "\nxxxv). ANNIVERSARI\n\nDie 12. Ob. V. F. Hierónymi\nXavierre Czesaraugustáni, Quinquagésimisecundi Magistri Ordinis :\nqui fuit Sancte Romána Ecclésiæ\nCardinális.\n\nDic 15. Ob. V. F. Salvi Casséte\nSiculi, Trigesimisecundi Magistri\nOrdinis.\n\nDie 17. Ob. VV. FF. Bernárdi\nde Jázico Burdegalénsis, Undécimi\nMagistri Ordinis : et Pauli Constábilis Ferrariénsis, Quadragesiminóni Magistri Ordinis.\n\nDie 21. Ob. V. F. Martiális Auribélli Avenionénsis, Vigesiminóni\nMagistri Ordinis.\n\nDie 22. Ob. V. F. Thomae Ripóll\n\n'Tarraconénsis, Sexagesimisecundi\nMagistri Ordinis.\n\nDie 24. Ob. VV. FF. Francísci\nSilvéstri Ferrariénsis, Quadragésimi Magistri Ordinis : et Seraphini\nSicci Papiénsis, Quinquagesimiquárti Magistri Ordinis.\n\nDie 27. Ob. V. F. Mauritii Benedicti Olivieri Salusiensis, Sexagesiminóni Magistri Ordinis.\n\nOCTOBRI\n\nDie 9. Ob. V. F. Pauli Butigéllz,\nQuadragesimiprimi Magistri Ordinis.\n\nDie 15. Ob. V. F. Bartholomæi\nTexérii, Vigesimiséxti Magistri\nOrdinis.\n\nDie 28. Ob. V. F. Vincéntii Justiniáni Chiénsis, Quadragesimiséptimi Magistri Ordinis : qui fuit\n— Románæ Ecclésiæ Cardiná-\n\nis.\nNOVEMBRI\n\n.Die 4. Ob. V. F. Joánnis TTeutónici, Quarti Magístri Ordinis. P.\nA ET ODITUS.\n\nDie 7. Ob. V. F. Antonii de\nMonroy Mexicáni, Quinquagesiminóni Magístri Ordinis. P.\n\nDie 10. Anniversárium ómnium\nFratrum et Sorórum Ordinis nostri,\nNovem Lectiones.\n\nDie 16. Ob. V. F. Albérti de las\nCasas Hispáni, Quadragesimiquárti\nMagístri Ordinis.\n\nDie 18. Ob. V. F. Guidónis\nFlammochéti, Vigesimioctávi Magistri Ordinis.\n\nDie 21. Ob. VV. EF. Stéphani\n Bisuntini, Octávi Magistri Ordinis:\net Seraphini Cabálli Brixiénsis,\nQuadragesimioctávi Magistri Ordinis.\n\nDECEMBRI.\n\nDie 1. Ob. V. F. Thomæ \"Turci\nCremonénsis, Quinquagesim iséxti\nMagistri Ordinis.\n\nDie 3. Ob. V. F. Jóachim Briz\nHispáni, Sexagesimiséptimi Magíistri Ordinis. P.\n\nDie 11. Ob. V. F. Alexándri Vincéntii Jandel Nanceiénsis in Gallia,\nSeptuagesimitértii Magistri Ordinis.\n\nDie 15. Ob. V. F. Conradi Asténsis, Trigésimi Magistri Ordinis.\n\nDie 16. Ob. V. F. Joánnis Thomæ de Boxadors, Sexagesimiquárti\nMagistri Ordinis : Qui fuit Sancte\nRománæ Ecclésie Cardinális.\n\nDie 20. Ob. V. F. Augustini Re-\n\ncuperáti, Quadragesimitértii Magistri Ordinis.\n\nDie 23. Ob. V. F. Pii Joséphi\nGaddi Foroliviénsis, Sexagesimiséxti Magistri Ordinis.",
+ "chars": 2277,
+ "word_count": 337,
+ "mean_conf": 89.77,
+ "weak_pct": 8.01,
+ "weak_words": [
+  [
+   68.3,
+   "——"
+  ],
+  [
+   65.4,
+   "xxxv)."
+  ],
+  [
+   36.2,
+   "ANNIVERSARI"
+  ],
+  [
+   37.2,
+   "Czesaraugustáni,"
+  ],
+  [
+   57.5,
+   "Ecclésiz"
+  ],
+  [
+   69.4,
+   "Cardinális."
+  ],
+  [
+   44.5,
+   "Casséte"
+  ],
+  [
+   67.9,
+   "Bernárdi"
+  ],
+  [
+   59.3,
+   "Thomae"
+  ],
+  [
+   53.4,
+   "'Tarraconénsis,"
+  ],
+  [
+   7.1,
+   "Magistri"
+  ],
+  [
+   51.8,
+   "quárti"
+  ],
+  [
+   50.3,
+   "Magistri"
+  ],
+  [
+   56.6,
+   "—"
+  ],
+  [
+   66.8,
+   "Cardiná-"
+  ],
+  [
+   20.1,
+   "TTeutó-"
+  ],
+  [
+   53.3,
+   "Quadragesimiquárti"
+  ],
+  [
+   68.8,
+   "18."
+  ],
+  [
+   50.7,
+   "Vigesimioctávi"
+  ],
+  [
+   39.5,
+   " Bisuntini,"
+  ],
+  [
+   39.7,
+   "\"Turci"
+  ],
+  [
+   64.1,
+   "Magistri"
+  ],
+  [
+   28.8,
+   "Magíi-"
+  ],
+  [
+   0.0,
+   "Magistri"
+  ],
+  [
+   61.9,
+   "Románz"
+  ],
+  [
+   58.7,
+   "Ecclésie"
+  ],
+  [
+   2.9,
+   "Magistri"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.91
+}

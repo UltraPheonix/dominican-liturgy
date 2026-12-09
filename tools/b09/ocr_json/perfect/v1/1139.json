@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1139,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 170.0,
+ "text": "mM\nDIE IV. APRILIS.\n\n— - A. Lectio ij.\nENEROSITATEM illíus gloríficat, contubérnium  ha-\n\npens Dei : sed et ómnium Dó-\n\nminus diléxit illam : doctrix\nenim est disciplínae Dei, et\n\ncléctrix óperum illíus. Et si di-\n\nvítie appetuntur in vita, quid\n\nsapiéntia locuplétius, quæ operátur ómnia? Si autem sensus\noperátur : quis horum, qua\nsunt, magis quam illa est árti-\n\nfex? Et si justítiam quis dili-\n\ngit : labóres hujus magnas\n\nhabent virtutes : sobrietátem\nenim et prudéntiam docet, et\njustítiam, et virtutem, quibus\nutilius nihil est in vita homínibus.\nLectio iij.\n\nT si multitudinem sciéntiae\n\ndesíderat quis, scit praetér-\n\nita, et de futuris aestimat : scit\nversutias sermónum, et dissolutiónes argumentórum : signa\net monstra scit ántequam fiant,\net evéntus témporum et saeculórum. Propósui ergo hanc adducere mihi ad convivéndum :\nsiens quóniam mecum communicábit de bonis, et erit allocutio cozitatiónis et taedii mei.\nHabébo, propter hanc, claritátem ad turbas, et honórem\napud senióres juvenis : et acutus invéniar in judício, et in\nconspéctu poténtium admirábilis ero, et fácies príncipum\nmirabuntur me.\n\nIN II. NOCTURNO.\nLectio iv.*\n\n(Ex Paulino amanuensi S. Ambros. et aliis antiq. Patr.)\npers Epíscopus Ambró-\n\nsius, fidem et disciplinam\n\ntclesiásticam | acérrime | de-\n\néndit : multósque Ariános et\n\nálios hæréticos ad fídei veritátem convértit, in quibus claríssimum Ecclesiæ lumen sanctum Augustínum Jesu Christo péperit. Gratiáno imperatóre occíso, ad Máximum ejus\ninterfectórem legátus iterum\nproféctus est : eumque poeniténtiam ágere recusántem a\ncommuniónis consórtio segrcgávit. Ambrósii illa præclára\nvox fuit de Máximo sibi minitánte dicéntis : Felícius EpíSCOpos persequántur imperatóres quam diligant.\n\nLectio v.\nHEODOSIUM imperatórem,\npropter caedem Thessaló-\n\nnicae factam, ingréssu ecclésiae prohibuit. Cui cum ille David quoque regem adulterum\net homicídam fuísse dixísset,\nrespóndit Ambrósius : Qui secutus es errántem, séquere\npeeniténtem. Quare Theodósius sibi ab eo impósitam poeniténtiam humiliter egit, ac\nde Ambrósio dignum illud prótulit elógium : ægre tandem\ndídici quid inter imperatórem\nintérsit et Epíscopum : ægre\ntandem réperi veritátis magistrum : nam solum Ambrósium\nnovi Epíscopum dignum eo\nnómine. Cum sacerdotáli constántia illicitis  Valentiniáni\nimperatóris conátibus obstáret, Callígonus praepósitus cubículi minátus est : Caput tibi\ntollo. Respóndit : Deus permíttat tibi ut impleas quod\nmináris : ego enim pátiar quod\nEpíscopi. Munia ómnia ecclesiástica sic strénue obíbat, ut\ncirca baptizándos ipse solus\nimpléret quod post ejus óbitum vix quinque Epíscopi perfícere potuérunt.",
+ "chars": 2631,
+ "word_count": 425,
+ "mean_conf": 89.51,
+ "weak_pct": 6.35,
+ "weak_words": [
+  [
+   33.9,
+   "mM"
+  ],
+  [
+   49.9,
+   "-"
+  ],
+  [
+   23.6,
+   "A."
+  ],
+  [
+   20.0,
+   "disciplínae"
+  ],
+  [
+   52.4,
+   "cléctrix"
+  ],
+  [
+   26.0,
+   "vítie"
+  ],
+  [
+   50.7,
+   "sciéntiae"
+  ],
+  [
+   46.7,
+   "aestimat"
+  ],
+  [
+   56.6,
+   "siens"
+  ],
+  [
+   48.3,
+   "taedii"
+  ],
+  [
+   42.9,
+   "tátem"
+  ],
+  [
+   57.1,
+   "conspéctu"
+  ],
+  [
+   66.1,
+   "bilis"
+  ],
+  [
+   54.9,
+   "pers"
+  ],
+  [
+   31.3,
+   "tclesiásticam"
+  ],
+  [
+   43.8,
+   "|"
+  ],
+  [
+   36.3,
+   "|"
+  ],
+  [
+   57.0,
+   "——"
+  ],
+  [
+   33.3,
+   "»"
+  ],
+  [
+   15.5,
+   "AMBROSII."
+  ],
+  [
+   55.9,
+   "hzeréticos"
+  ],
+  [
+   69.7,
+   "ríssimum"
+  ],
+  [
+   68.2,
+   "Augustínum"
+  ],
+  [
+   64.4,
+   "nicae"
+  ],
+  [
+   63.0,
+   "poe-"
+  ],
+  [
+   62.5,
+   " Valentiniáni"
+  ],
+  [
+   65.0,
+   "impleas"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

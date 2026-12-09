@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1007,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 174.0,
+ "text": "pIE XVI. FEBR. SS. SEPTEM FUN.\n\nles hominibus exspectántibus\ndóminum suum Quando revertátur a nuptiis. y. Vigiláte\nergo, quia nescitis qua hora\nDóminus vester venturus sit.\n— Et vos símiles homínibus.\nGlória. Quando revertátur à\nnuptiis.\n\nAnte Laudes Y. Exsultábunt\nSancti in glória. lY. Lætabuntur in cubilibus suis.\n\nAD LAUDES\nET PER HORAS ANTIPHON/E.\n\ni, Dómine quinque talénta\ntradidísti mihi : ecce ália quinque superlucrátus sum. ^salmus Dóminus regnávit. cum\nceteris, pag. 17.\n\n». Beátus ille servus, quem,\ncum vénerit Dóminus et pulsáverit jánuam, invénerit vigilántem.\n\n5» Fidélis servus et prudens,\nquem constítuit Dóminus suer familiam suam, ut det illis\nin témpore trítici mensuram.\n4. Ecce vere Israelíta, in quo\ndolus non est.\n\n5. Serve bone et fidélis, intra\nin gáudium Dómini tui.\nCapitulum. Hebr. 11.\nM AE per fidem vicérunt\nJregna, operáti sunt justitiam, adépti sunt repromissiónes, in Christo Jesu Dómino\nnostro.\n\nIlymnus.\n\nATRiS sub almae numine\nSepténa proles náscitur :\nIpsa vocánte, ad árduum\nTendit Senári vérticem.\nQuos terra fructus próferet,\num sacra proles gérminat,\nUvis repénte turgidis\nOnista vitis praemonet.\n\nM —\nDAT. EXTRA TEMP. PASCH. 92I\n\nVIRTUTE claros nóbili\nMors sancta ccelo cónsecrat :\nTenent Olympi límina\nServi fidéles Vírginis.\n\nCoHons beáta, Numinis\nRegno potíta, réspice\nQuos hinc recédens fráudibus\nCinctos relinquis hóstium.\n\nERGO per almæ vulnera\nMatris rogámus supplices,\nMentis tenébras dísjice,\nCordis procéllas cómprime.\n\nTu nos beáta Trínitas\nPerfunde sancto róbore,\nPossímus ut feliciter\nExémpla Patrum subsequi.\n\nAmen.\n\nY.Mirábilis Deus. E.1n Sanctis suis.\n\nAd Benedictus Ana. Sint\nlumbi vestri præcincti, et lucérnzg ardéntes in mánibus\nvestris : et vos símiles homínibus exspectántibus dóminum\nsuum quando revertátur a\nnuptiis. Oratio.\n\nDomine Jesu Christe, qui\nad recoléndam memóriam\ndolórum sanctíssimæ Genitrícis tuæ, per septem beátos\n\nPatres nova Servórum ejus\nfamilia Ecclésiam tuam fecundásti : concéde propiítius\nita nos eórum consociári flétibus, ut períruámur et gáudiis.\nQui vivis.\n\nAD TERTIAM.\n\nCapitulum Sancti per fidem.,\nut in Laudibus.\n\nR.. Lætámini in Dómino, * Et\nexsultáte justi. Lætámini. Y.Et\ngloriámini omnes recti corde.\nEt exsultáte justi. Glória. Laetámini.",
+ "chars": 2241,
+ "word_count": 345,
+ "mean_conf": 88.38,
+ "weak_pct": 9.57,
+ "weak_words": [
+  [
+   18.8,
+   "pIE"
+  ],
+  [
+   38.3,
+   "XVI."
+  ],
+  [
+   69.4,
+   "FUN."
+  ],
+  [
+   48.7,
+   "nüptiis."
+  ],
+  [
+   65.3,
+   "y."
+  ],
+  [
+   64.9,
+   "Vigiláte"
+  ],
+  [
+   63.4,
+   "nüptiis."
+  ],
+  [
+   42.9,
+   "Leetabün-"
+  ],
+  [
+   63.8,
+   "ANTIPHON/E."
+  ],
+  [
+   48.3,
+   "i,"
+  ],
+  [
+   66.5,
+   "Dómine"
+  ],
+  [
+   38.2,
+   "^sal-"
+  ],
+  [
+   66.1,
+   "»."
+  ],
+  [
+   20.4,
+   "5»"
+  ],
+  [
+   27.0,
+   "familiam"
+  ],
+  [
+   68.7,
+   "mensuram."
+  ],
+  [
+   3.2,
+   "M"
+  ],
+  [
+   35.6,
+   "AE"
+  ],
+  [
+   8.0,
+   "ATRiS"
+  ],
+  [
+   47.7,
+   "M"
+  ],
+  [
+   56.1,
+   "92I"
+  ],
+  [
+   30.3,
+   "ccelo"
+  ],
+  [
+   65.8,
+   "E.1n"
+  ],
+  [
+   59.2,
+   "przecincti,"
+  ],
+  [
+   19.7,
+   "cérnzg"
+  ],
+  [
+   35.5,
+   ":"
+  ],
+  [
+   35.5,
+   "et"
+  ],
+  [
+   61.0,
+   "homíni-"
+  ],
+  [
+   66.7,
+   "cjus"
+  ],
+  [
+   25.8,
+   "propiítius"
+  ],
+  [
+   59.2,
+   "períruámur"
+  ],
+  [
+   42.2,
+   "R.."
+  ],
+  [
+   24.0,
+   "Lzetámini."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.91
+}

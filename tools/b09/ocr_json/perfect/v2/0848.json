@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 848,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "766 INFRA OCTAVAM NN\n\nLectio v.\n\nRANDI studium, váriis licet\n\ndaemonum ártibus oppetítus, non intermísit. Cum aliquándo acutissima febri urerétur, beatíssima Virgo se illi\nconspicuam osténdit, blandísque verbis admónuit ut a religiósa fémina recéntem panem\nin nómine Jesu Christi postuláret : quod cum ipse fecísset,\net panem accéptum intinctum\naqua degustásset, statim febris\nabscéssit. Ad preces pro animábus in purgatório deténtis\nfundéndas divina revelatióne\nexcitátus, sólitum orándi fervórem auxit : earumque plurimam multitudinem liberávit.\n\nLectio v].\n\nEX ante óbitum ménsibus,\n\nsingulis nóctibus angelórum choros concinéntes audivit : quorum suavitáte cum\njam Paradisi gáudia preegustáret, sæpius in hæc Apóstoli\nverba erumpébat : Cupio dissólvi, et esse cum Christo. Demum imminéntis sibi óbitus\ndiem frátribus pranuntiávit,\nqui fuit quarto idus Septémbris. Miraculis multis étiam\npest mortem cláruit : quibus\nrite cógnitis ac probátis, ab\nEugénio Papa Quarto Sanctórum fastis adscriptus est.\n\nIN Hl]. NOCTURNO.\n\nHomilia in Evangelium Nolite timére pusillus grex. de\nCommuni unius Confessoris\nnon Pontificis, pag. 84*.\nMM\nATIVITATIS B. M. V,\n—— Ó\nDIE Xl. SEPTEMBRIS,\nSS. PROTI ET HYACINTHI\nMARTYRUM,\nMEMORIA IN LAUDIRUS,\nOratio.\nEATORUM Mártyrum tuj.\nrum Proti et Hyacinthi nos\nDómine fóveat pretiósa con.\nféssio, et pia jugiter intercéssio\ntueátur. Per.\n\nPRIMA DIE\nINÉERA OCT. NATIV. B. MARLE V,\n\nDe Sermóne sancti Augustini\n\nEpíscopi.\n\n(Serm. r8. de Sanctis,\n\nin medio.)\n\nLectio iij.\nrx xsULTAT María, et matrem\nse læta mirátur, et de Spiritu sancto se peperisse gaudet : nec quia péperit innupta,\nterrétur; sed quia genuerit,\ncum exsultatióne mirátur. O\nfémina super féminas benedicta, quæ virum omníno non\nnovit, et virum suo ttero CIrcumdedit! Circumdat virum\nMaría Angelo fidem dando,\nquia Heva pérdidit virum serpénti consentiéndo. O felix\nlobediéntia, o insígnis grátia,\nquie dum fidem humiliter dedit, cæli in se opificem carpo-\n\nrávit !\nSECUNDA. DIE\n\nINFRA OCT. NATIV, £. MARLEV.\n\nEx Sermóne sancti Bernárdi\nAbbátis.\n(Serm. de Nativit. B. Mariæ.)\nLectio iij. .\nOLLE corpus solare, quod\nl iluminat mundum : ub\ndies? Tolle Maríam, mars\nwc 5T",
+ "chars": 2159,
+ "word_count": 347,
+ "mean_conf": 87.81,
+ "weak_pct": 8.65,
+ "weak_words": [
+  [
+   0.6,
+   "NN"
+  ],
+  [
+   55.8,
+   "daemonum"
+  ],
+  [
+   56.8,
+   "ártibus"
+  ],
+  [
+   23.6,
+   "preegu-"
+  ],
+  [
+   61.3,
+   "Cüpio"
+  ],
+  [
+   42.7,
+   "Miraculis"
+  ],
+  [
+   9.4,
+   "Hl]."
+  ],
+  [
+   65.4,
+   "lite"
+  ],
+  [
+   59.4,
+   "84*."
+  ],
+  [
+   24.7,
+   "MM"
+  ],
+  [
+   47.2,
+   "——"
+  ],
+  [
+   45.4,
+   "Ó"
+  ],
+  [
+   25.0,
+   "INÉERA"
+  ],
+  [
+   56.9,
+   "xsULTAT"
+  ],
+  [
+   49.0,
+   "innüpta,"
+  ],
+  [
+   62.7,
+   "ttero"
+  ],
+  [
+   65.1,
+   "CIr-"
+  ],
+  [
+   67.7,
+   "felix"
+  ],
+  [
+   20.9,
+   "lobediéntia,"
+  ],
+  [
+   5.3,
+   "quie"
+  ],
+  [
+   67.5,
+   "humiliter"
+  ],
+  [
+   68.2,
+   "carpo-"
+  ],
+  [
+   25.6,
+   "rávit"
+  ],
+  [
+   25.6,
+   "!"
+  ],
+  [
+   32.0,
+   "£."
+  ],
+  [
+   28.0,
+   "l"
+  ],
+  [
+   52.1,
+   "ub"
+  ],
+  [
+   59.6,
+   "mars"
+  ],
+  [
+   56.8,
+   "wc"
+  ],
+  [
+   26.8,
+   "5T"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

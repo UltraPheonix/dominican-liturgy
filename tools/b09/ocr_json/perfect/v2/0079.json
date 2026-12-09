@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 79,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 170.0,
+ "text": "PSALMORU\nNUME:\n\nNUM. PAG.\nl. Beatus vir, qui non abiit . 43/|\n2. Quare fremuerunt gentes 4|\n9. Domine, quid multplicati . 4|\n4. Cum invocarem . ; . 149\n5. Verba mea auribus . 54|\n6. Domine ne in furore... Mi-\n\nserere mei Domine. . '&l\n\n7. Domine Deus meus . . mI\n\n8. Domine Dominus noster . 6|\n9. Confitebor tibi... narrabo . 6j.\n10. In Domino confido o 8\n\n1l. Salvum me fac Domine . 8|\n\n12. Usquequo Domine . .. 8\n\n13. Dixit insipiens in corde .  8][.\n14. Domine quis habitabit . muy\n15. Conserva me Domine. . 10j|.\n\n16. Exaudi Domine justitiam . 10\n17. Diligam te Domine . . A\n\n18. Celi enarrant. . ; . Jj!\n19. Exaudiat te Dominus . . Mj\n20. Domine in virtute tua. . 51i\n21. Deus, Deus meus respice . 33\n22. Dominus regit me  . . 8\n23. Domini est terra : . 94\n24. Ad te Domine levavi . . 25\n25. Judica me Domine . . 5\n26. Dominus illuminatio . . HU\n27. Ad te Domine clamabo  . 48\n928. Afferte Domine . y . 48\n29, Exaltabo te\"Domine . . 49\n\n30. In te Domine speravi. . 49\n3l. Beati quorum . L . 90\n\n32. Exsultate justi. ^ . 5l\n33. Benedicam Dominum. . Si\n34. Judica Domine . E . 83\n35. Dixit injustus . s: . 53\n36. Noli æmulari  . E . $\n\n37. Domine ne in furore . . 55\n38. Dixi : Custodiam à . 6l\n39. Exspectans exspectavi . 8\n40. Beatus qui intelligit . . 03\n\n41. Quemadmodum desiderat . 63\n42. Judica me Deus, $ . 70\n43. Deusauribus . J 004\n41. Eructavit cor meum . . 65\n45. Deus noster refugium. . 66\nIxxvij.\n\nJM INDEX\nRICUS\n\nNUM. FAG.\n16. Omnes gentes . : . 66\n47. Magnus Dominus, et. . 66\n48. Audite hzc omnes gentes . 67\n\n49. Deus deorum Dominus  . 68\n50. Miserere... secundum . 0$\n51. Quid gloriaris : 68\n\n52. Dixitinsipiens in corde suo. 73\n353. Deus in nomine tuo. . ?8\n54. Exaudi Deus... et ne . . 7\n59. Miserere mei Deus, quo-\n\nniam : 73\n56. Miserere mei Deus, mise-\n\nrere. : . ; . \"73\n\n57.Si vere utique. .— . 33\n58. Eripe me de inimicis . . 476\n\n59. Deus repulisti nos . 7i\n60. Exaudi Deus deprccationem. : 74\n\n61. Nonne Deo subjecta 7 . 57\n62. Deus, Deus meusad te . 18\n63. Exaudi Deus... , cum deprecor. » . 28\n61. Te decet hy mnus . . 82\nG5. Jubilate Deo..., psalmum . 78\n06. Deus misercatur nostri. 18\n\n67. Exsurgat Deus . ; . U9\n68. Salvum me fac. \" . 85\n69. Deus in adjutorium . . $82\n70. In te Domine speravi . . 87\n71. Deus judicium. . 88\n\n72. Quam bonus Israel Deus . 89\n73. Ut quid Deus repulisti . 89\n74. Contitebimur tibi . . 90\n\n7/9. Notus in Judaa Deus. . 9l\n76. Voce mea... ad Deum. . 9i\n7i. Attendite popule meus . 92\n78. Deus venerunt gentes . 91\n73. Qui regis Israel . : . 95\n80. Exsultate Deo . . 99\n\n81. Deus stetit in sy: nagoga . 1f\n82. Deus quis similis á . 100\n83. Que dilecta . ; . 100\n\nnedixisti Domine . . 101\n85. Inclina Domine . \" . 101\n86. Fundamenta ejus . . 102\n87. Domine Deus salutis . . 102",
+ "chars": 2739,
+ "word_count": 598,
+ "mean_conf": 83.11,
+ "weak_pct": 17.56,
+ "weak_words": [
+  [
+   54.6,
+   "NUME:"
+  ],
+  [
+   62.4,
+   "PAG."
+  ],
+  [
+   13.6,
+   "43/|"
+  ],
+  [
+   38.7,
+   "fremuerunt"
+  ],
+  [
+   55.4,
+   "gentes"
+  ],
+  [
+   59.5,
+   "multplicati"
+  ],
+  [
+   15.6,
+   ";"
+  ],
+  [
+   10.4,
+   "'&l"
+  ],
+  [
+   69.5,
+   "6|"
+  ],
+  [
+   62.4,
+   "6j."
+  ],
+  [
+   63.8,
+   "o"
+  ],
+  [
+   49.2,
+   "8"
+  ],
+  [
+   31.8,
+   "Domine"
+  ],
+  [
+   41.3,
+   "8|"
+  ],
+  [
+   11.9,
+   ".."
+  ],
+  [
+   48.3,
+   "8"
+  ],
+  [
+   65.2,
+   "corde"
+  ],
+  [
+   65.2,
+   "."
+  ],
+  [
+   19.8,
+   " 8][."
+  ],
+  [
+   0.0,
+   "10j|."
+  ],
+  [
+   11.9,
+   "10"
+  ],
+  [
+   11.9,
+   "|"
+  ],
+  [
+   65.2,
+   "."
+  ],
+  [
+   62.1,
+   "A"
+  ],
+  [
+   16.2,
+   "Celi"
+  ],
+  [
+   3.9,
+   ";"
+  ],
+  [
+   15.2,
+   "Jj!"
+  ],
+  [
+   37.6,
+   "Mj"
+  ],
+  [
+   53.4,
+   "51i"
+  ],
+  [
+   17.1,
+   ":"
+  ],
+  [
+   48.2,
+   "94"
+  ],
+  [
+   9.2,
+   "25"
+  ],
+  [
+   52.7,
+   "."
+  ],
+  [
+   34.9,
+   "5"
+  ],
+  [
+   39.2,
+   "HU"
+  ],
+  [
+   36.5,
+   "clamabo"
+  ],
+  [
+   36.5,
+   " ."
+  ],
+  [
+   0.0,
+   "te\"Domine"
+  ],
+  [
+   47.2,
+   "L"
+  ],
+  [
+   36.4,
+   "5l"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.55
+}

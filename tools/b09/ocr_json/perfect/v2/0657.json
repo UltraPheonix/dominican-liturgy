@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 657,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DOMINICA INFRA OCTAV\n\nR. vj. Vos estis lux mundi,\ndicit Dóminus : *Qui in patiéntia vestra Possidébitis ánimas\nvestras. V, Et ego dispóno vobis sicut disposuit mihi Pater\nmeus regnum, ut edátis et\nbibátis super mensam meam\nin regno meo. — Qui in patiéntia vestra. Glória. Possidébitis ánimas vestras.\n\nIN III. NOCTURNO.\n\nHomilia Dominicæ occurrentis. -\nH. vij Isti sunt viri sancti,\nquos elégit Dóminus in cari-\ntáte non ficta, et dedit illis\nglóriam sempitérnam : * Quorum doctrína fulget Ecclésia,\n\nut sole luna. Y. In. omnem\nterram exivit sonus eórum, et\ninfines orbis terrae verba eórum. — Quorum doctrina.\n\nx viij; Qui sunt isti, qui ut\nnubes volant, * Et quasi columbzee ad fenéstras suas?\nV.Candidióres nive, nitidióres\nlacte, rubicundióres ébore antíquo. — Et quasi columbxe ad\nfenéstras suas.\n\nR. ix. Gregem tuum Pastor\netérne non déseras, sed per\nbeátos Apóstolos tuos * Perpétua defensióne custódias.\nV. Prótege Dómine pópulum\ntuum, et Apostolórum tuórum\npatrocinio confidéntem. — Perpetua defensióne  custódias.\nGlória. Perpétua defensióne\ncustódias,\n\nAnte Laudes Y. Dedísti here-\n\nditátem, E. Timéntibus nomen\ntuum Dómine.\n\n. AD LAUDES.\nAntiphonæ, Psalmi et Capiulum de Communi ApostoloFut, Pag. 32*, et pag. 33*.\nNumi A\n\nHymnus.\nOB binæ pietátis unicae,\nFide devótos, spe robustos\nmáxime,\nFonte replétos caritátis géminae,\nPost mortem carnis impetráte\nvivere.\nSir Trinitáti sempitérna\nglória,\nHonor, potéstas, atque Jjubilá-\nt10,\nIn unitáte, cui manet impérium,\nEx tunc, et modo, per ætérna\nscecula. Amen.\nV.Annuntiavérunt ópera Dei.\nE. Et facta ejus intellexérunt.\nAd Benedictus Ana, Petrus\nApóstolus et Paulus Doctor\nGéntium ipsi nos docuérunt\nlegem tuam Dómine.\n\nOratio.\nDeus, qui hodiérnam diem\nApostolórum tuórum Petri et Pauli martyrio consecrásti : da Ecclesiæ tuæ eórum in\nómnibus sequi præcéptum, per\nques CC TOT eionis sumpsit exórium.\nim ROT Dominice et Visitationis.\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nCapitula, EE. (addito Alleluia.) et YY. de Communi\nApostolorum, pag. 33*.\nOratio Deus qui hodiérnam\ndiem., ut supra.\n\nIN VESPERIS.\nPsalmus Dixit Dóminus, cum\nceteris, et super eos Ana Hoc\nest precéptum meum, de Commun! Apostolorum, pag. 34*.\net pag. 355*.",
+ "chars": 2178,
+ "word_count": 366,
+ "mean_conf": 86.86,
+ "weak_pct": 11.75,
+ "weak_words": [
+  [
+   56.4,
+   "*Qui"
+  ],
+  [
+   67.8,
+   "V,"
+  ],
+  [
+   19.3,
+   "disposuit"
+  ],
+  [
+   32.6,
+   "-"
+  ],
+  [
+   28.0,
+   "H."
+  ],
+  [
+   52.3,
+   "|"
+  ],
+  [
+   68.2,
+   "x"
+  ],
+  [
+   20.7,
+   "lümbzee"
+  ],
+  [
+   35.1,
+   "etérne"
+  ],
+  [
+   57.4,
+   "pétua"
+  ],
+  [
+   60.8,
+   "custódias."
+  ],
+  [
+   57.9,
+   "tuum,"
+  ],
+  [
+   44.4,
+   "petua"
+  ],
+  [
+   44.4,
+   "defensióne"
+  ],
+  [
+   46.8,
+   " custódias."
+  ],
+  [
+   56.1,
+   "Y."
+  ],
+  [
+   52.2,
+   "ditátem,"
+  ],
+  [
+   53.3,
+   "E."
+  ],
+  [
+   43.3,
+   "ulum"
+  ],
+  [
+   69.3,
+   "Fut,"
+  ],
+  [
+   26.5,
+   "Numi"
+  ],
+  [
+   30.3,
+   "A"
+  ],
+  [
+   33.1,
+   "OB"
+  ],
+  [
+   59.8,
+   "robustos"
+  ],
+  [
+   67.3,
+   "máxime,"
+  ],
+  [
+   31.6,
+   "vivere."
+  ],
+  [
+   47.9,
+   "Trinitáti"
+  ],
+  [
+   47.9,
+   "sempitérna"
+  ],
+  [
+   27.1,
+   "Jjubilá-"
+  ],
+  [
+   65.9,
+   "|"
+  ],
+  [
+   56.1,
+   "t10,"
+  ],
+  [
+   62.1,
+   "V.Annuntiavérunt"
+  ],
+  [
+   24.9,
+   "ques"
+  ],
+  [
+   29.2,
+   "CC"
+  ],
+  [
+   0.0,
+   "TOT"
+  ],
+  [
+   0.0,
+   "eionis"
+  ],
+  [
+   48.3,
+   "im"
+  ],
+  [
+   31.8,
+   "ROT"
+  ],
+  [
+   36.8,
+   "Dominice"
+  ],
+  [
+   0.0,
+   "EE."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

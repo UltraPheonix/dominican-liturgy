@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 422,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "336 INFRA HEBDOMAD.\n\nNon repetatur H. (et sic in\nalis KE. quæ ad Tertiam,\nSextam et Nonam deinceps\nnotabuntur in Dominicis usque\nad Dominicam in Ramis palmarum inclusive), sed 1mmediate sequitur\n\nY. In te confirmátus sum ex\nutero : de ventre matris meæ\ntu es meus protéctor. A juventute mea. Glória Patri. Spes\nmea Dómine a juventute mea.\n\ny. Adjutor meus esto Dómine : ne derelínquas me. kN. Neque despicias me Deus salutáris meus.\nAD SEXTAM.\n\nAna. Quid hic statis tota die\notiósi? Respondérunt et dixérunt : Quia nemo nos conduxit.\n\nCapitulum. 2. Cor. 13.\n\nRATIA Dómini nostri Jesu\nG Christi, et cáritas Dei, et\ncommunicátio sancti Spíritus\nsit semper cum ómnibus vobis,\nAmen.\n\nKR. Esto nobis Dómine * Turris fortitudinis. Y. A fácie inimíci. Turris. Glória. Esto.\n\nY. Dóminus regit me, et nihil\nmihi déerit. Rr. In loco páscuae\nibi me collocávit.\n\nAD NONAM.\n\nAna. Voca operários,et redde\nillis mercédem suam, dicit Dóminus.\n\nCapitulum. I. Joan. s.\nRES sunt qui testimónium\ndant in ccelo : Pater, Ver-\n\nbum, et Spíritus sanctus : et hi\ntres unum sunt.\n\nI. Educ de cárcere ánimam\nmeam, * Ut confiteátur nómini\ntuo Dómine. y. Périit fuga a\nme, et non est qui requírat\n\nánimam meam. Ut confiteátur.\nGlória. Educ.\nAM SEPTUAGESIMA:.\n\n4, Y. Ab occultis meis mung;\n\n[me Dómine. KR. Et ab aliéni,\n\nparce servo tuo.\n\nAD VESPERAS,\nAntiphonce super Psalmos «q\nPsalmi ut in Dominicis per\n\njannum, pag. 124.\nCapitulum Dóminus dírigat\n\net Hymnus Lucis Creátor óptj\n\nme., pag. 127.\n\nX. Dirigátur Dómine orátio\nmea. H. Sicut incénsum in\n\nconspéctu tuo.\nAd Magnificat Ana. Dixit\npaterfamilias operáriis suis :\nQuid hic statis tota die otiósi?\nAt illi respondéntes, dixérunt:\nQuia nemo nos conduxit. Ite\net vos in vineam meam, et\nquod justum fuerit dabo vobis.\n\nAd Memoriam de B. MariaV.\nAna Regáli.,y'.Ora pro nobis,\nOratio Prótege., pag. 130.\n\nPER HEBDOMADAM,\nQUANDO DE TEMPORE AGITUR.\nAd Benedictus Ana. Hi novíssimi una hora fecérunt, et\npares illos nobis fecísti, qui portávimus pondus diéi et aestus.\nAd Magnificat Ana. Erunt\nprimi novissimi, et novíssimi\nprimi : multi enim sunt vocáti,\npauci veroelécti,dicit Dóminus.\nFERIA SECUNDA.\nDe libro Génesis.\nLectio j. Cap. 2.\nGITUR perfécti sunt cæli et\nterra, et omnis ornátus *\nrum. Complevítque Deus die\nséptimo opus suum quod fécerat : et requiévit die séptimo\nab univérso ópere quod patrarat. Et benedixit diéi séptimo;\net sanctificávit illum : quia n\nipso cessáverat ab omni Opere\n——ass—",
+ "chars": 2428,
+ "word_count": 424,
+ "mean_conf": 90.12,
+ "weak_pct": 6.84,
+ "weak_words": [
+  [
+   48.3,
+   "HEBDOMAD."
+  ],
+  [
+   54.9,
+   "H."
+  ],
+  [
+   59.6,
+   "y."
+  ],
+  [
+   55.1,
+   "kN."
+  ],
+  [
+   54.5,
+   "KR."
+  ],
+  [
+   47.2,
+   "Rr."
+  ],
+  [
+   13.8,
+   "ccelo"
+  ],
+  [
+   59.7,
+   "I."
+  ],
+  [
+   31.3,
+   "SEPTUAGESIMA:."
+  ],
+  [
+   59.4,
+   "4,"
+  ],
+  [
+   13.8,
+   "mung;"
+  ],
+  [
+   31.1,
+   "[me"
+  ],
+  [
+   37.7,
+   "KR."
+  ],
+  [
+   51.3,
+   "aliéni,"
+  ],
+  [
+   4.0,
+   "||parce"
+  ],
+  [
+   16.5,
+   "Antiphonce"
+  ],
+  [
+   62.4,
+   "«q"
+  ],
+  [
+   33.0,
+   "|jannum,"
+  ],
+  [
+   48.2,
+   "óptj"
+  ],
+  [
+   56.6,
+   "dixérunt:"
+  ],
+  [
+   37.1,
+   "Regáli.,y'.Ora"
+  ],
+  [
+   62.5,
+   "no-"
+  ],
+  [
+   59.6,
+   "et"
+  ],
+  [
+   59.6,
+   "|"
+  ],
+  [
+   68.9,
+   "aestus."
+  ],
+  [
+   0.0,
+   "novissimi,"
+  ],
+  [
+   4.0,
+   "€"
+  ],
+  [
+   69.6,
+   "séptimo;"
+  ],
+  [
+   0.0,
+   "——ass—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

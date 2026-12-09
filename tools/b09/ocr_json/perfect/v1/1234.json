@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1234,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "1148 DIE VIII. MAII. IN APP/\n\nHymnus.\nHRHISTE, sanctórum decus\nAngelórum, n\nAuctor humáni géneris et rector,\nNobis ætérnum tríbue benígnus\nScándere cœlum.\nANGELUM pacis Míchael ad\nistam\nCælitus mitti rogitámus aulam:\nNobis ut crebro veniénte crescant\nPróspera cuncta.\nANGELUS fortis Gábriel, ut\nhostem\nPellat antíquum, vólitet ab\nalto,\nSapius templum véniens ad\nistud\nVísere nostrum.\nANGELUM nobis médicum\nsalutis\nMitte de ccelis Ráphael, ut\nomnes\nSanet ægrótos, paritérque nostros\nDirigat actus.\nHiNc Dei nostri. Génitrix\nMaría,\nTotus et nobis chorus Angelórum\nSemper assístat, simul et beáta\nCóncio tota.\nPRAESTET hoc nobis Déitas\nbeáta\nPatris ac Nati paritérque sancti\nSpíritus, cujus réboat in omni\nGlória mundo. Amen.\nY. Adoráte Deum, alleluia.\nE. Omnes Angeli ejus, alleláia.\nAd Benedictus Ana. Factum\nest siléntium in ccelo, dum\ndraco commítteret bellum : et\nMichael pugnávit cum eo, et\nfecit victóriam, alleluia.\nARITIONE S. MICHAELIS,\n\nOratio.\n: Ds qui miro órdine An.\ngelórum ministéria homi.\nnumque  dispénsas, Concéde\npropítius : ut a quibus tibi mj.\nnistrántibus in cælo Semper\nassístitur, ab his in terra vita\nnostra muniátur. Per.\n\nAD PRETIOSA.\n\nEvangelium.\nSecundum Matthæum. Cap.i8,\n\nN illo témpore : Accessérunt\n\nI discípuli ad Jesum, dicén.\ntes : Quis, putas, major est in\nregno caelórum? Tu autem\nDómine.\n\nAD TERTIAM.\n\nCapitulum Significávit Deus,\nut in Laudibus.\n\nK. Stetit Angelus juxta aram\ntempli, *  Alleluia, alleluia.\nStetit Angelus. Y', Habens thu.\nríbulum àureum in manu sua.\nAlleluia. Glória. Stetit Ange\nlus.\n\nY. Ascéndit fumus aróma\ntum in conspéctu Dómini, alleluia. E. De manu Angeli,\nalleluia.\n\nAD SEXTAM.\n\nCapitulum. Apoc. 12.\nACTUM est proelium ma\nF gnum in caelo : Míchael et\nAngeli ejus proeliabántur cum\ndracóne, et draco pugnábat,\net ángeli ejus : et non prævaluérunt, neque locus invéntus\n\nest eórum ámplius in cælo.\nE. Ascéndit fumus arómatum in conspéctu Dómini\n* Alleluia, alleluia. Ascéndit\nfumus arómatum. Y. De manu\nAngeli. Alleluia. Glória. Ascén-\n\ndit fumus arómatum.\n\nV. In conspéctu Angelórum\npsallam tibi Deus meus, alle",
+ "chars": 2073,
+ "word_count": 329,
+ "mean_conf": 89.1,
+ "weak_pct": 9.12,
+ "weak_words": [
+  [
+   37.5,
+   "HRHISTE,"
+  ],
+  [
+   28.7,
+   "zetérnum"
+  ],
+  [
+   35.4,
+   "Ceelitus"
+  ],
+  [
+   0.0,
+   "ccelis"
+  ],
+  [
+   69.9,
+   "Dei"
+  ],
+  [
+   68.6,
+   "E."
+  ],
+  [
+   68.9,
+   "alleláia."
+  ],
+  [
+   30.8,
+   "ccelo,"
+  ],
+  [
+   69.1,
+   "Michael"
+  ],
+  [
+   67.5,
+   "MICHAELIS,"
+  ],
+  [
+   62.2,
+   ":"
+  ],
+  [
+   51.9,
+   "Ds"
+  ],
+  [
+   69.5,
+   "An."
+  ],
+  [
+   67.2,
+   "mj."
+  ],
+  [
+   41.5,
+   "muniátur."
+  ],
+  [
+   54.3,
+   "Cap.i8,"
+  ],
+  [
+   49.2,
+   "allelüia."
+  ],
+  [
+   54.2,
+   "Y',"
+  ],
+  [
+   56.0,
+   "àureum"
+  ],
+  [
+   22.9,
+   "Ange"
+  ],
+  [
+   66.4,
+   "aróma"
+  ],
+  [
+   68.3,
+   "proelium"
+  ],
+  [
+   68.3,
+   "ma"
+  ],
+  [
+   44.6,
+   "caelo"
+  ],
+  [
+   39.7,
+   "proeliabántur"
+  ],
+  [
+   58.6,
+   "czelo."
+  ],
+  [
+   52.5,
+   "aróma-"
+  ],
+  [
+   49.8,
+   "allelüia."
+  ],
+  [
+   53.9,
+   "Allelüia."
+  ],
+  [
+   50.2,
+   "alle"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.76
+}

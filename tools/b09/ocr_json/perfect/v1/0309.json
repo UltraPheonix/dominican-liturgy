@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 309,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "x mind\nDIE INFRA OCT. NATIV. SI DOM.\n\n—Homilía sancti Ambrósii\nEpiscopi.\n(Lib. 2. in cap. 2. Lucæ post\nmedium.)\niDES uberem in omnes grátiam Dómini generatióne diffusam, et prophetiam\nincrédulis negátam esse, non\niustis. Ecce et Símeon prophétat in ruínam et resurrectiónem plurimórum venísse Dóminum Jesum Christum, ut\nwustórum iniquorumque mérita discérnat, et pro nostrórum qualitáte factórum, judex\nverus et justus aut supplícia\ndecérnat, aut praemia.Et tuam,\ninquit, ipsíus ánimam  pertransibit gládius.\n\nResponsoria dicantur secundum Feriam, scilicet :\n\n* Feria secunda et Feria\nquinta, K. j. Hódie nobis cælórum Rex de Virgine nasci\ndignátus est, ut hóminem pérditum ad cæléstia regna revocáret : gaudet exércitus angelórum, * Quia salus ætérna\nhumáno  géneri —appáruit.\nY. Glória in excélsis Deo, et in\nterra pax hominibus bonæ voluntátis. — Quia salus ætérna.\n\nf Feria tertia et Feria sexta,\nR. j. Quem vidistis pastóres\ndicite : annuntiáte nobis in\nterris quis appáruit. * Natum\nvidimus, et choros angelórum\ncollaudántes Dóminum. y'. DiCite quidnam vidístis, et annuntiáte Christi Nativitátem.\n-— Natum vidimus.\n\n* Feria quarta Ej. j. Beáta\nDei Génitrix María, cujus\nvíscera intácta  pérmanent,\n* Hódie génuit Salvatórem\nseculi. Y. Beáta, quæ crédidit : quóniam perfécta sunt\nómnia quæ dicta sunt ei a\n\nDómino. — Hódie génuit Salvatórem sceculi.\nBenedictio. Divinum auxílium máneat semper nobiscum. Ey. Amen.\nLectio ij.\nEC littera nec história docet ex hac vita Maríam\ncorporális necis passióne migrásse. Non enim ánima, sed\ncorpus materiáli gládio transverberátur. Et ídeo prudéntiam Maríæ haud ignáram\nmystérii cæléstis osténdit. Vivum enim verbum Dei, et vàlidum, et acutius omni gládio — acutíssimo, pénetrans\nusque ad divisiónem ánimæ\nac spíritus, ártuum quoque et\nmedullárum, cogitatiónes cordis et secréta scrutátur animórum : quia nuda et apérta\nsunt ómnia Dei Fílio, quem\nconsciéntiæ secréta non fal.\nlunt.\n* Feria secunda et Feria\nquinta, Kj. ij Hódie nobis de\ncælo pax vera descéndit :\n* Hódie per totum mundum\nmellilui facti sunt cœli.\ny. Hódie illuxit dies redemptiónis novae, reparatiónis\nantíquæ, felicitátis ætérnae.—\nHódie per totum mundum.\n* Feria tertia et Feria sexta, Rr. ij. O magnum mysterium, et admirábile sacraméntum, ut animália vidérent\nDóminum natum, * Jacéntem\nin præsépio! beáta Virgo,\ncujus víscera meruérunt portáre Dóminum Christum.\ny. Dómine audivi auditum\ntuum, et tímui : consideràvi\nópera tua, et expávi, in médio\n\nduórum animálium, — Jacén-\n.|tem in praesépio : beáta Virgo,\ncujus viscera.",
+ "chars": 2538,
+ "word_count": 430,
+ "mean_conf": 86.71,
+ "weak_pct": 10.47,
+ "weak_words": [
+  [
+   0.0,
+   "x"
+  ],
+  [
+   34.2,
+   "mind"
+  ],
+  [
+   32.9,
+   "DIE"
+  ],
+  [
+   37.6,
+   "—Homilía"
+  ],
+  [
+   69.3,
+   "Luc:e"
+  ],
+  [
+   43.9,
+   "iDES"
+  ],
+  [
+   6.6,
+   "prophetiam"
+  ],
+  [
+   48.4,
+   "wustórum"
+  ],
+  [
+   64.9,
+   "ipsíus"
+  ],
+  [
+   0.0,
+   "cze-"
+  ],
+  [
+   46.5,
+   "ceeléstia"
+  ],
+  [
+   66.1,
+   "ange-"
+  ],
+  [
+   48.6,
+   "zetérna"
+  ],
+  [
+   49.5,
+   " géneri"
+  ],
+  [
+   7.5,
+   "—appáruit."
+  ],
+  [
+   29.7,
+   "zetérna."
+  ],
+  [
+   68.0,
+   "f"
+  ],
+  [
+   12.2,
+   "vidistis"
+  ],
+  [
+   20.8,
+   "dicite"
+  ],
+  [
+   45.8,
+   "vidimus,"
+  ],
+  [
+   52.9,
+   "collaudántes"
+  ],
+  [
+   67.0,
+   "Di-"
+  ],
+  [
+   42.5,
+   "Nativitátem."
+  ],
+  [
+   0.0,
+   "vidimus."
+  ],
+  [
+   37.7,
+   "Ej."
+  ],
+  [
+   36.2,
+   "Benedictio."
+  ],
+  [
+   50.0,
+   "auxí-"
+  ],
+  [
+   60.6,
+   "tiam"
+  ],
+  [
+   41.0,
+   "czeléstis"
+  ],
+  [
+   53.5,
+   "và-"
+  ],
+  [
+   60.8,
+   "glá-"
+  ],
+  [
+   36.8,
+   "—"
+  ],
+  [
+   15.8,
+   "pénetrans"
+  ],
+  [
+   32.8,
+   "consciéntize"
+  ],
+  [
+   9.9,
+   "Kj."
+  ],
+  [
+   34.2,
+   "mellilui"
+  ],
+  [
+   0.0,
+   "cceli."
+  ],
+  [
+   59.4,
+   "ptiónis"
+  ],
+  [
+   33.1,
+   "*"
+  ],
+  [
+   58.9,
+   "Rr."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.43
+}

@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1321,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "-\n\nt\nIN ANNIVERSARIO DEI\n\nM\ntum viginti míllia : et dedicávit domum Dei rex, et univérsus pópulus. Sacerdótes autem stabant in officiis suis :\net Levítæ in órganis cárminum Dómini, qua fecit David\nrex ad laudándum Dóminum :\n)uóniam in ætérnum misericordia ejus, hymnos David canéntes per manus suas. Porro\nsacerdótes canébant tubis ante\neos, cunctusque Israel stabat.\nR. ij. Fundáta est domus Dómini super vérticem móntium,\net exaltáta est super omnes\ncolles: et vénientad eam omnes\ngentes, * Et dicent : Glória\ntibi Dómine. T. P. Alleluia.\ny. Veniéntes autem vénient\ncum exsultatióne, portántes\nmanípulos suos. — Et dicent.\nLectio iij.\nANCTIFICAVIT quoque Sálo9 mon médium átrii ante\ntemplum Dómini : obtulerat\nenim ibi holocáusta et ádipes\npacificórum : quia  altáre\neneum, quod fécerat, non póterat sustinére holocáusta et\nsacrifícia et ádipes. Fecit ergo\nSálomon solemnitátem in témpore illo septem diébus, et omnis Israel cum eo, ecclésia magna valde, ab intróitu Emath\nusque ad Torréntem ægypti.\nFecítque die octávo colléctam,\nco quod dedicásset altáre septem diébus, et solemnitátem\ncelebrásset diébus septem.\nH.iij. Mane surgens Jacob\nerigébat lápidem in títulum,\nfundens óleum désuper : votum vovit Dómino : * Vere\nlocus iste sanctus est, Et ego\nnesciébam. T. P. Alleluia, allelua. Y. Vidit Jacob scalam,\nsummitas ejus cælos tangébat,\nDICATIONIS ECCLESIA, 15*\n\net descendéntes Angelos,etait.\n— Vere locus. Glória. Et ego\n^ — , P. Alleluia, alleula,\n\nIN II. NOCTURNO.\nPsalmus 85.\nUAM dilécta tabernácula\ntua Dómine virtutum : *\nconcupiscit, et déficit ánima\nmea in átria Dómini.\n\nCor meum, et caro mea *\nexsultavérunt in Deum vivum.\n\nEtenim passer invénit sibi\ndomum : * et turtur nidum sibi,\nubi ponat pullos suos.\n\nAltária tua Dómine virtutum : * rex meus, et Deus\nmeus.\n\nBeáti, qui hábitant in domo\ntua Dómine : * in secula sæculórum laudábunt te.\n\nBeátus vir, cujus est auxilium abs te : * ascensiónes in\ncorde suo dispósuit, in valle\nlacrimárum in loco, quem pósuit.\n\nEtenim benedictiónem dabit\nlegislátor, * ibunt de virtute\nin virtutem : * vidébitur Deus\ndeórum in Sion.\n\nDómine Deus virtutum exáudi oratiónem meam : * àu-\n\nribus pércipe Deus Jacob.\n\nProtéctor noster áspice\nDeus : * et réspice in fáciem\nChristi tui :\n\nQuia mélior est dies una in\nátriis tuis, * super millia.\n\nElégi abjéctus esse in domo\nDei mei : * magis quam habitáre in tabernáculis peccató-\n.| rum. .\nQuia misericórdiam, et veri-\ntátem diligit Deus : * gratiam,\n.| et glóriam dabit Dóminus. .\n\nNon privábit bonis eos, qui\námbulant in innocéntia : *",
+ "chars": 2535,
+ "word_count": 443,
+ "mean_conf": 90.43,
+ "weak_pct": 5.64,
+ "weak_words": [
+  [
+   20.0,
+   "t"
+  ],
+  [
+   57.7,
+   "M"
+  ],
+  [
+   41.0,
+   "viginti"
+  ],
+  [
+   19.6,
+   "Levítee"
+  ],
+  [
+   51.2,
+   "zetérnum"
+  ],
+  [
+   45.7,
+   "cordia"
+  ],
+  [
+   52.4,
+   "mini"
+  ],
+  [
+   29.7,
+   "9"
+  ],
+  [
+   69.7,
+   "pacificórum"
+  ],
+  [
+   46.4,
+   "Israel"
+  ],
+  [
+   57.3,
+   "ZEgypti."
+  ],
+  [
+   62.0,
+   "Fecítque"
+  ],
+  [
+   36.6,
+   "H.iij."
+  ],
+  [
+   68.2,
+   "lüa."
+  ],
+  [
+   56.0,
+   "ECCLESIA,"
+  ],
+  [
+   53.9,
+   "15*"
+  ],
+  [
+   31.3,
+   "^"
+  ],
+  [
+   48.9,
+   "—"
+  ],
+  [
+   60.5,
+   "noster"
+  ],
+  [
+   7.9,
+   "áspice"
+  ],
+  [
+   22.0,
+   "millia."
+  ],
+  [
+   57.3,
+   ".|"
+  ],
+  [
+   47.8,
+   "."
+  ],
+  [
+   56.9,
+   "|"
+  ],
+  [
+   27.9,
+   "ámbulant"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.43
+}

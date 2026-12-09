@@ -1,0 +1,100 @@
+{
+ "volume": 2,
+ "pdf_page": 1298,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "184* OFFICIUM Di\n\nLectio v. Job r4.\nOMO natus de muliere,\nbrevi vivens témpore, re-\n\nplétur multis misériis. Qui\nquasi flos egréditur et contéritur, et fugit velut umbra, et\nnunquam in eódem statu pérmanet, Et dignum ducis super\nhujuscémodi  aperíre óculos\ntuos, et adducere eum tecum\nin judicium ? Quis potest fácere\nmundum de immundo concéptum sémine? Nonne tu qui\nsolus es? Breves dies hóminis\nsunt, numerus ménsium ejus\napud te est : constituisti términos ejus, qui præteriri non\npóterunt, Recéde páululum ab\neo, ut quiéscat, donec optáta.\nvéniat, sicut mercenárii dies\nejus,\n\nEH. v. Ne recordéris peccáta\nmea, Dómine : * Dum véneris.\njudicáre sæculum per ignem.\nY. Dirige Dómine Deus meus\nin conspéctu tuo viam meam.\n— Dum véneris.\n\nLectio vj. Job r4.\n\n( XU1S mihi hoc tríbuat, ut in\nQ inférno prótegas me, et\nabscóndas me,donec pertránseat furor tuus, et constítuas\nmihi tempus, in quo recordéris mei? Putásne mórtuus homo rursum vivat? Cunctis dicbus, quibus nunc milito, exspécto donec véniat immutátio\nmea. Vocábis me, et ego respondébo tibi : óperi mánuum\ntuárum  pórriges déxteram.\nTu quidem gressus meos dinumerásti, sed parce peccátis\nmeis.\n\nB.vj.Dóminesecundumactum\nmeum noli me judicáre : nihil\ndignum in conspéctu tuo egi :\nEFUNCTORUM.\n\n* Ideo déprecor majestátem\ntuam, ut tu Deus déleas iniqui.\ntátem meam. V. Amplius lava\nme, Dómine, ab injustítia mea,\net à delicto meo munda me :\n\nquia tibi soli peccávi, — Ideo\ndéprecor majestátem tuam.\n\nIN III. NOCTURNO.\nPsalmus 39,\n\nXSPECTANS exspectávi Dó.\nminum, * et inténdit mihi.\n\nEt exaudivit preces meas : *\net eduxit me de lacu misérige,\net de luto fæcis.\n\nEt státuit super petram pedes\nmeos : * et diréxit gressus\n\nmeos.\n\nEt immisit in os meum cánlicum novum, * carmen Deo\nnostro,\n\nVidébunt multi, et timé-\nbunt : * et sperábunt in Dó-\n\nmino,\n\nBeátus vir, cujus est nomen\nDómini spes ejus : * et non\nrespéxit in vanitátes et insánias falsas.\n\nMulta fecisti tu Dómine Deus\nmeus mirabilia tua : * et cogitatiónibus tuis non est qui símilis sit tibi.\n\nAnnuntiávi et locutus sum : *\nmuitiplicáti sunt super numerum.\n\nSacrificium et oblatiónem\nnoluisti : * aures autem perfecisti mihi.\n\nHolocáustum et pro peccáto\nnon postulásti : * tunc dixi ;\nEcce vénio,\n\nIn cápite libri scriptum est\nde me ut fácerem voluntátem\ntuam : * Deus meus vólui, et\nlegem tuam in médio cordis\nmei,\n\nE À—\"",
+ "chars": 2342,
+ "word_count": 416,
+ "mean_conf": 90.4,
+ "weak_pct": 5.05,
+ "weak_words": [
+  [
+   51.0,
+   "misériis."
+  ],
+  [
+   56.0,
+   "óculos"
+  ],
+  [
+   29.7,
+   "adducere"
+  ],
+  [
+   21.8,
+   "preeteriri"
+  ],
+  [
+   42.9,
+   "eo,"
+  ],
+  [
+   43.6,
+   ":"
+  ],
+  [
+   57.2,
+   "véneris."
+  ],
+  [
+   19.2,
+   "ignem."
+  ],
+  [
+   44.9,
+   "XU1S"
+  ],
+  [
+   47.3,
+   "dic-"
+  ],
+  [
+   60.7,
+   " pórriges"
+  ],
+  [
+   19.5,
+   "B.vj.Dóminesecündumactum"
+  ],
+  [
+   2.3,
+   "iniqui."
+  ],
+  [
+   66.7,
+   "peccávi,"
+  ],
+  [
+   38.6,
+   "III."
+  ],
+  [
+   22.8,
+   "Dó."
+  ],
+  [
+   38.4,
+   "misérige,"
+  ],
+  [
+   69.9,
+   "licum"
+  ],
+  [
+   11.7,
+   "Sacrificium"
+  ],
+  [
+   64.0,
+   "E"
+  ],
+  [
+   14.5,
+   "À—\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

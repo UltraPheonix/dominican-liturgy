@@ -1,0 +1,104 @@
+{
+ "volume": 2,
+ "pdf_page": 1157,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "COMMUNE UNIUS M\n\nposuísti in cápite ejus * Corónam de lápide pretióso. V. Vitam pétiit a te, et tribuisti ci\nDómine. — Corónam.\n\nLectio vj.\n\nEATUS hic Martyr, dum in-\n\nexpugnábili firmitáte certáminis sul adversárium vicit,\nvincéndi céteris viam fecit :\nnon brevi compéndio vulnerum victor, sed adhzeréntibus\ndiu, et permanéntibus pcenis,\nlongæ colluctatiónis miráculo\ntriumphátor. Custódia cárceris\nseptus, in nervo ac ferro fuit :\nsed pósito in vínculis córpore,\nsolutus ac liber spiritus mansit. Caro famis ac sitis diuturnitáte contábuit : sed ánimam\nfide et virtute vivéntem nutriméntis spiritálibus Deus pavit,\n\nE. vj. Hic est vere Martyr,\nqui pro Christi nómine sánguinem suum fudit : * Qui minas\njudicum non tímuit, nec terrénie dignitátis glóriam quæsivit, Sed ad cæléstia regna\npervénit, V. Justum deduxit\nDóminus per vias rectas, et\nosténdit illi regnum Dei. —\nQui minas, Glória. Sed ad czxléstia.\n\nIN III. NOCTURNO.\nPsalmus 10.\n\nE Dómino confído: quómodo\n\ndicitis ánimæ meæ:* Tránsmigra in montem sicut passer ?\n\nQuóniam ecce peccatóres intendérunt arcum, * paravérunt\nsagíttas suas in pháretra, * ut\nSagtttent in obscuro rectos\ncorde, .\n\nQuóniam quæ perfecísti, deStruxérunt : * justus autem\nquid fecit?\n[3\n\nARTYKIS PONTIFICIS, 43*\n\nDóminus in templo sancto\nsuo, * Dóminus in cælo sedes\nejus :\n\nOculi ejus in páuperem respiciunt : * pálpebræ ejus intérrogant filios hóminum.\n\nDóminus intérrogat justum\net impium : * qui autem diligit iniquitátem, odit ánimam\nsuam.\n\nPluet super peccatóres láqueos : * ignis, et sulphur, et\nspiritus procellárum pars cálicis eórum.\n\nQuóntam justus Dóminus et\n\njustitias diléxit : * æquitátem\nvidit vultus ejus.\n\nAna. Justus Dóminus, et justitias diléxit : æquitátem vidit\nvultus ejus.\n\nPsalmus 14.\n\nDomine quis habitábit in\n\ntabernáculo tuo? * aut\nquis requiéscet in monte sancto tuo?\n\nQui ingréditur sine mácula, *\net operatur justitiam :\n\nQui lóquitur veritátem in\ncorde suo, * qui non egit dolum in lingua sua :\n\nNec fecit próximo suo malum, * et oppróbrium non accépit advérsus próximos suos.\n\nAd nihilum deductus est in\nconspéctu ejus malignus : *\ntimentes autem Dóminum glo-\n\nrifical :\n\nQui jurat próximo suo, et non\ndécipit, * qui pecuniam suam\nnon dedit ad usuram, * et\nmunera super innocéntem non\naccépit :\n\nQui facit hæc, * non movébitur in ætérnum.\n\nAna, Habitábit in tabernáculo tuo : requiéscet in monte\nsancta tuo.",
+ "chars": 2373,
+ "word_count": 410,
+ "mean_conf": 89.91,
+ "weak_pct": 5.37,
+ "weak_words": [
+  [
+   60.1,
+   "vülne-"
+  ],
+  [
+   44.7,
+   "adhzeréntibus"
+  ],
+  [
+   65.1,
+   "pcenis,"
+  ],
+  [
+   19.1,
+   "nie"
+  ],
+  [
+   42.7,
+   "czléstia"
+  ],
+  [
+   4.5,
+   "czx-"
+  ],
+  [
+   34.6,
+   "Sagtttent"
+  ],
+  [
+   51.1,
+   "in"
+  ],
+  [
+   31.4,
+   "[3"
+  ],
+  [
+   46.5,
+   "PONTIFICIS,"
+  ],
+  [
+   69.7,
+   "iniquitátem,"
+  ],
+  [
+   0.0,
+   "ignis,"
+  ],
+  [
+   58.7,
+   "spiritus"
+  ],
+  [
+   30.5,
+   "Quóntam"
+  ],
+  [
+   53.5,
+   "zequitátem"
+  ],
+  [
+   3.8,
+   "operatur"
+  ],
+  [
+   69.1,
+   "Qui"
+  ],
+  [
+   69.1,
+   "lóquitur"
+  ],
+  [
+   3.7,
+   "nihilum"
+  ],
+  [
+   0.0,
+   "timentes"
+  ],
+  [
+   63.5,
+   "€"
+  ],
+  [
+   58.0,
+   "münera"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

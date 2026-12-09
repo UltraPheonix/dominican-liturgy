@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 529,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "FERIA V. IN C\n\nem\n\n—.\nOratio.\n\nESPICE, quaesumus Dómi-|.\n\nne, super hanc familiam |.\ntuam, pro qua Dóminus noster |.\nesus Christus non dubitávit |.\nmánibus tradi nocéntium, et\ncrucis subire torméntum.\nConfíteor. non dicatur usque\nad Completorium Sabbati ex-\nclusive.\n\nAD PRETIOSA.\n\nPronuntiatis Luna et quæ de\nCalendario et Martyrologio |.\npronuntianda sunt, et responso Deo grátias, dicatur Pretiósa. hoc modo :\n\ny. Pretiósa est in conspéctu\nDómini. Ri. Mors Sanctórum\nejus.\n\nOratio absque Orémus.\n\nANCTA María et omnes San-\n\ncti intercédant pro nobis\nad Dóminum : ut mereámur\nadjuvári ab eo, qui vivit et\nregnat per ómnia secula saeculórum. HN. Amen.\nFF. Deus in adjutórium meum\ninténde. .. Dómine ad adjuvándum me festína.\nHic Y. Deus in adjutórium.\ncum E. Dómine ad adjuvándum. ter dicatur.\nDeinde, omisso Glória Patri.,\nsubungatur : Kyrie eléison.\nChriste eléison. Kyrie eléison.\nPater noster... Et ne nos indu-\n(as in tentatiónem. K. Sed\nibera nos a malo.\n\nY. Réspice Dómine in servos\nluos, et in Ópera tua, et dírige\nfilios eórum. K.. Et sit splendr Dómini Dei nostri super\n\"605 et ópera mánuum nostráTum dírige super nos : et opus\n\nmànuum nostrárum dirige.\n\nOratio absque Orémus.\n\nIRIGERE et sanctificáre dignéris Dómine sancte,\nPater omnípotens, ætérne\nDeus, hódie corda et córpora\nnostra in lege tua, et in opéribus mandatórum tuórum, ut\nhic, et in ætérnum, te auxiliánte, semper salvi esse mereámur. Per Christum Dóminum nostrum. ly. Amen.\nJube domne benedicere.\nBenedictio. Divínum auxílium máneat semper nobiscum.\nE. Amen.\n\nEvangelium,\nSecundum Joánnem. Cap. 13.\n\nNTE diem festum Paschae,\nAísóes Jesus quia venit\nhora ejus ut tránseat ex hoc\nmundo ad Patrem : cum dilexísset suos, qui erant in\nmundo, in finem diléxit eos.\nTu autem Dómine miserére\nnostri. N. Deo grátias.\nCommemorátio Fratrum, Sorórum, Familiárium, Benefactórum defunctórum Ordinis\nnostri.\nRequiéscantin pace.Fr. Amen.\n\nPsalmus 116.\n\nLaudate Dóminum omnes\ngentes : * laudáte eum\nomnes pópuli.\n\nQuóniam confirmáta est super nos misericórdia ejus : * et\nvéritas Dómini manet in ætérnum.\n\nDeinde,omisso Glória Patri.,\nsequitur :\n\nY. Osténde nobis Dómine misericórdiam tuam. ly. Et salutáre tuum da nobis.\n\nDóminus vobíscum. kK. Et\ncum spíritu tuo.",
+ "chars": 2224,
+ "word_count": 378,
+ "mean_conf": 88.96,
+ "weak_pct": 9.52,
+ "weak_words": [
+  [
+   42.6,
+   "em"
+  ],
+  [
+   61.2,
+   "—."
+  ],
+  [
+   28.9,
+   "Dómi-|."
+  ],
+  [
+   6.5,
+   "familiam"
+  ],
+  [
+   69.9,
+   "|."
+  ],
+  [
+   67.6,
+   "et"
+  ],
+  [
+   67.6,
+   "|"
+  ],
+  [
+   64.9,
+   "|"
+  ],
+  [
+   50.9,
+   "usque"
+  ],
+  [
+   50.9,
+   "|"
+  ],
+  [
+   47.2,
+   "Martyrologio"
+  ],
+  [
+   47.2,
+   "|."
+  ],
+  [
+   66.2,
+   "|"
+  ],
+  [
+   43.0,
+   "Ri."
+  ],
+  [
+   55.2,
+   "secula"
+  ],
+  [
+   65.9,
+   "sae-"
+  ],
+  [
+   24.3,
+   "HN."
+  ],
+  [
+   26.8,
+   ".."
+  ],
+  [
+   67.0,
+   "cum"
+  ],
+  [
+   45.6,
+   "E."
+  ],
+  [
+   54.0,
+   "dum."
+  ],
+  [
+   57.9,
+   "luos,"
+  ],
+  [
+   4.1,
+   "K.."
+  ],
+  [
+   43.0,
+   "\"605"
+  ],
+  [
+   42.2,
+   "Tum"
+  ],
+  [
+   61.2,
+   "mànuum"
+  ],
+  [
+   56.8,
+   "omnípotens,"
+  ],
+  [
+   55.7,
+   ":etérne"
+  ],
+  [
+   50.1,
+   "benedicere."
+  ],
+  [
+   42.5,
+   "E."
+  ],
+  [
+   22.7,
+   "Aísóes"
+  ],
+  [
+   57.5,
+   "N."
+  ],
+  [
+   59.7,
+   "pace.Fr."
+  ],
+  [
+   36.3,
+   ":"
+  ],
+  [
+   36.3,
+   "*"
+  ],
+  [
+   19.0,
+   "kK."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

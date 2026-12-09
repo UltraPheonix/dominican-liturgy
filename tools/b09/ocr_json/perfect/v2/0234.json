@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 234,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "152 AD COMPI\n\nA SABBATO POST CIXERES\nAD SABBATUM ANTE\nDOMINICAM IN PASSIONE :\nJube domne benedicere., Benedictio Noctem  quiétam.,\nLectio Fratres sóbrii estóte.,\nY. Adjutórium nostrum., Pater\nnoster., Confiteor, M isereátur.,\nV. Convérte nos, Y. Deus in\nadjutórium., Ps. Cum invocárem. et ceteri, Ana Miserérc.\n(nisi dicatur Completorium de\nbeata Virgine); Capitulum Tu\nin nobis es, ut. pag. 148. et\n\nsequentibus.\n\nT Sequens E. In pace. dicatur tantum in Sabbatis et Dominicis diebus, in festis Duplicibus et Totis Duplicibus ad\nutrumque Completorium, et\ninfra Octavas Solemnes. (Ceteris autem diebus, dicatur\nlh. In manus, pag. r5o. )\n\nE. In pace in idipsum * Dórmiam et requiéscam. Non repetatur, sed immediate dicatur\nV. Si dédero somnum óculis\nmeis, et pálpebris meis dormitatiónem. Dórmiam. Glória.\nHy. In pace.\n\nHymnus.\nHRISTE, qui lux es et dies,\nNoctis tenébras détegis,\nLucisque lumen créderis,\nLumen bcátum praedicans.\n\nPRECAMUR sancte Dómine,\nDefénde nos in hac nocte :\n\nSit nobis in te réquies,\nQuiétam noctem tribue.\n\nNE gravis somnus írruat,\nNec hostis nos subripiat,\nNec caro illi conséntiens\nNos tibi reos státuat.\n\nOcuLI somnum cápiant,\nCor ad te semper vigilet :\nDéxtera tua prótegat\nl'ámulos, qui te diligunt,\n——M M\nLETORIUM.\n\nDEFENSOR noster áspice,\nIusidiántes réprime,\nGubérna tuos fámulos,\n\nQuos Sánguine mercátus es.\n\nMEMENTO nostri Dómine,\nIn gravi isto córpore :\n\nQui es defénsor áninue,\nAdésto nobis Dómine,\n\nPisTA Pater omnípotens,\nPer Jesum Christum Dóminum,\nQui tecum in perpétuum\nRegnat cum sancto Spíritu.\n\nAmen.\nY. Custódi nos Dómine ut pupilam óculi, Rr. Sub umbra\nalárum tuárum prótege nos,\n\n1 Sequens Antiphona dicatur\nad Nunc dimittis quotidie usque ad Sabbatum ante Dominicam iij Quadragesimæ exclusive, exceptis Festis beatæ\nVirginis et diebus infra Octavam Annuntiationis, si eo tempore occurrerint :\n\nAna. Evigila super nos ætérne Salvátor, ne nos apprehéndat cállidus tentátor : quia tu\nfactus es nobis sempitérnus\nadjutor.\n\n* Sequens vero Antiphona\ncum suo Y. dicatur ad Nunc\ndimittis quotidie a Sabbato\nante Dominicam iij. Quadragesimæ usque ad Sabbatum\nante Dominicam in Passione\nexclusive, exceptis Festis beaize Virginis et diebus infra\nOctavam Annuntiationis :\nAna. Média vita in morte su:\nmus : quem quaerimus adjutérem, nisi te Dómine, qui pro\npeccátis nostris juste irásceris:\n* Sancte Deus, sancte forus,\nsancte et miséricors Salvátor,\namárae morti ne tradas no5\nY. Ne projícias nos in témpore\nsenectutis : cum defécerit VI\n\nlm m",
+ "chars": 2481,
+ "word_count": 403,
+ "mean_conf": 88.43,
+ "weak_pct": 9.18,
+ "weak_words": [
+  [
+   67.3,
+   "COMPI"
+  ],
+  [
+   52.7,
+   "CIXERES"
+  ],
+  [
+   59.6,
+   ":"
+  ],
+  [
+   35.1,
+   "sóbrii"
+  ],
+  [
+   0.0,
+   "Confiteor,"
+  ],
+  [
+   64.0,
+   "M"
+  ],
+  [
+   40.6,
+   "Miserérc."
+  ],
+  [
+   35.8,
+   "lh."
+  ],
+  [
+   36.7,
+   "r5o."
+  ],
+  [
+   36.7,
+   ")"
+  ],
+  [
+   69.4,
+   "E."
+  ],
+  [
+   27.7,
+   "Hy."
+  ],
+  [
+   58.9,
+   "praedicans."
+  ],
+  [
+   0.0,
+   "nos"
+  ],
+  [
+   0.0,
+   "in"
+  ],
+  [
+   67.9,
+   "OcuLI"
+  ],
+  [
+   47.4,
+   "——M"
+  ],
+  [
+   55.1,
+   "LETORIUM."
+  ],
+  [
+   54.6,
+   "DEFENSOR"
+  ],
+  [
+   54.5,
+   "PisTA"
+  ],
+  [
+   39.8,
+   "pilam"
+  ],
+  [
+   54.1,
+   "Rr."
+  ],
+  [
+   65.4,
+   "Quadragesimze"
+  ],
+  [
+   55.9,
+   "beatz"
+  ],
+  [
+   63.5,
+   ":"
+  ],
+  [
+   63.7,
+   "zetér-"
+  ],
+  [
+   21.5,
+   "adjutor."
+  ],
+  [
+   42.4,
+   "su:"
+  ],
+  [
+   65.1,
+   "quem"
+  ],
+  [
+   49.2,
+   "quaerimus"
+  ],
+  [
+   22.3,
+   "irásceris:"
+  ],
+  [
+   68.8,
+   "Salvátor,"
+  ],
+  [
+   1.9,
+   "amárae"
+  ],
+  [
+   44.4,
+   "no5"
+  ],
+  [
+   19.2,
+   "VI"
+  ],
+  [
+   30.5,
+   "lm"
+  ],
+  [
+   39.2,
+   "m"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

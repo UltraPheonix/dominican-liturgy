@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 96,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "IO DOMINICA AD\n\nY. Erue a frámea Deus ánimam meam. HE. Et de manu\ncanis unicam meam.\n\nA DOMINICA I. POST OCTAVAM\nTRINITATIS AD ADVENTUM :\nSuper Psalmos Ana.Surge, et\nin ætérnum serva munimine\nsacro, custodíque tuos Astrípotens fámulos.\n\nY. Memor fui nocte nóminis\ntui Dómine. NH. Et custodivi\nlegem tuam.\n\nIN II. NOCTURNO.\n\n4 Psalmi secundi et tertii Nocturni terminantur singuli per\nY. Glória Patri.\n\nPsalmus r5.\n\n*-\n\nConserva me Dómine, quó-\n\nniam sperávi in te. * Dixi\nDómino : Deus meus es tu,\nquóniam bonórum meórum\nnon eges.\n\nSanctis, qui sunt in terra\nejus, * mirificàvit omnes voluntátes meas in eis.\n\nMultiplicátæ sunt infirmitátes\neórum : * póstea acceleravérunt.\n\nNon congregábo conventiícula eórum de sanguinibus : *\nnec memor ero nóminum eórum per lábia mea.\n\nDóminus pars  hereditátis\nmez, et cálicis mei : * tu es,\nqui restitues ^ hereditátem\nmeam mihi.\n\nFunes cecidérunt mihi in\npraecláris : * étenim heréditas\nmea præclára est mihi.\n\nBenedícam Dóminum, qui\ntribuit mihi intelléctum : * insuper et usque ad noctem increpuérunt me renes mei.\n\nProvidébam Dóminum in\nconspéctu meo semper : * quóE.\n\nMATUTINUM.\n\nniam a dextris est mihi, ne\ncommóvear.\n\nPropter hoc lætátum est cor\nmeum, et exsultávit lingua\nmea : * insuper et caro mea\nrequiéscet in spe.\n\n,Quóniam non derelínques\nánimam meam in inférno : *\nnec dabis sanctum tuum vidére\ncorruptiónem.\n\nNotas mihi fecisti vias vitæ, *\nadimplébis me letitia cum\nvultu tuo : * delectatiónes in\ndéxtera tua usque in finem,\n\n^ DOMINICA 1. POST OCTAVAM\nEPIPHANI/E AD DOMINICAM\nIN PASSIONE :\nSuper Psalmum Ana. Bonórum meórum non índiges: in te\nsperávi, consérva me Dómine,\n\n^ DOMINICA I. POST OCTAVAM\n\nTRINITATIS AD ADVENTUM :\n\nSuper Psalmum Ana.Naturæ\nGénitor consérva a morte redémptos : facque tuo dignos\nservitio fámulos.\n\nPsalmus 16.\nXAUDI Domine justitiam\nmeam : * inténde deprecatiónem meam.\n\nAuribus pércipe oratiónem\nmeam, * non in lábiis dolósis.\n\nDe vultu tuo judícium meum\npródeat : * óculi tui videant\nsequitátes.\n\nProbásti cor meum, et visitásti nocte : * igne me examinásti, et non est invénta in me\niniquitas.\n\nUt non loquátur os meum\nópera hóminum : * propter\nverba labiórum tuórum ego\ncustodivi vias duras.\n\nPérfice gressus meos in sémitis tuis : * ut non moveántur\n\n. vestígia mea,\nÓ—ÀÀ— X",
+ "chars": 2264,
+ "word_count": 394,
+ "mean_conf": 90.08,
+ "weak_pct": 7.87,
+ "weak_words": [
+  [
+   63.6,
+   "HE."
+  ],
+  [
+   54.9,
+   "Ana.Surge,"
+  ],
+  [
+   67.9,
+   "zetérnum"
+  ],
+  [
+   45.9,
+   "NH."
+  ],
+  [
+   44.0,
+   "custodivi"
+  ],
+  [
+   58.1,
+   "*-"
+  ],
+  [
+   52.9,
+   "meórum"
+  ],
+  [
+   52.8,
+   "mirificàvit"
+  ],
+  [
+   49.9,
+   "mez,"
+  ],
+  [
+   52.6,
+   "restitues"
+  ],
+  [
+   53.2,
+   "^"
+  ],
+  [
+   67.8,
+   "Dóminum,"
+  ],
+  [
+   62.1,
+   "in-"
+  ],
+  [
+   14.5,
+   "E."
+  ],
+  [
+   68.9,
+   "|"
+  ],
+  [
+   29.1,
+   "lzetátum"
+  ],
+  [
+   46.3,
+   "insuper"
+  ],
+  [
+   52.1,
+   ",Quóniam"
+  ],
+  [
+   47.4,
+   "vitze,"
+  ],
+  [
+   47.4,
+   "€"
+  ],
+  [
+   43.7,
+   "letitia"
+  ],
+  [
+   69.9,
+   "finem,"
+  ],
+  [
+   64.9,
+   "^"
+  ],
+  [
+   66.2,
+   "EPIPHANI/E"
+  ],
+  [
+   58.9,
+   "Aha."
+  ],
+  [
+   57.7,
+   "TRINITATIS"
+  ],
+  [
+   56.8,
+   "Aiia.Natürz"
+  ],
+  [
+   64.6,
+   "Domine"
+  ],
+  [
+   10.6,
+   "sequitátes."
+  ],
+  [
+   29.2,
+   "Ó—ÀÀ—"
+  ],
+  [
+   0.0,
+   "X"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

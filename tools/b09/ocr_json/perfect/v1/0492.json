@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 492,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 203.0,
+ "text": "406 DOMINICA 1\n\n4. Pópule meus quid feci tibi,\naut quid moléstus fui? Respónde mihi.\n\ns. Numquid rédditur pro bono\nmalum, quia fodérunt fóveam\nánimae meæ?\n\nCapitulum Tu autem Dómine\nSábaoth. et Hymnus Lustris\nsex qui Jam peráctis., pag. 22.\n\ny. Eripe me de inimícis meis\nDeus meus. E. Et ab insurgéntibus in me libera me.\n\nAd Benedictus Ana. Quis ex\nvobis árguet me de peccáto?\nSi veritátem dico vobis, quare\nvos non créditis mihi? Qui ex\nDeo est, verba Dei audit : proptérea vos non auditis, quia ex\nDeo noun estis. Oratio.\n\nU/ESUMUS omnípotens\n\nDeus, familiam tuam propítius réspice : ut te largiénte\nregátur in córpore, et te servánte custodiàtur in mente.\nPer.\n\nAD PRIMAM.\n\nAna. Ego damónium non\nhábeo : sed honorífico Patrem\nmeum, dicit Dóminus. Psalmus Deus Deus meus réspice\nin me. cum ceteris, pag. 33.\n\n4 Ab hac die der Dai\nnicam in Albis exclusive, non\ndicatur ad Primam KR. Jesu\nChriste. nisi in festis Sanctorum : sed usque ad Cenam Domini exclusive, cum de Tempore agitur, post Capitulum\nimmediate subjungatur\nX. Exsurge Dómine, ádjuva\nnos. ly. Et libera nos propter\nnomen tuum.\n\nAD TERTIAM.\n\nAna. Ego glóriam meam non\nquaero : est qui quaerat, et judicet.\n—\nIN PASSIONE.\n\nY\n\nCapitulum. NE\nábaoth,\n\nU autem Dómine\nqui judicas juste, et pro.\nbas renes et corda, vídeam\n[ultiónem tuam ex eis tibi\n'enim revelávi causam meam\nDómine Deus meus.\nE. Erue a frámea Deus áni.\nmam meam : * Et de many\ncanis uánicam meam. Y. Salsa\nme ex ore leónis : et a córni.\nbus unicórnium humilitátem\nmeam. Et de manu. Ey. Erue,\nVW. De ore leónis libera me\nDómine. Kr. Et a córnibus uni.\ncórnium humilitátem meam.\n\nAD SEXTAM.\n\nAna. Amen, amen dico vobis : si quis sermónem meum\nserváverit, mortem non gustábit in ætérnum,\n\nCapitulum. Isa. 5o.\nACIEM meam non avérti ab\nincrepántibus, et conspuén-\n\ntibus in me : Dóminus Deus\nauxiliátor meus, ídeo non sum\nconfusus.\n\nE. De ore leónis líbera me\nDómine :* Et a córnibus unicórnium humilitátem meam.\nY. Erue a frámea Deus ánimam meam : et de manu canis unicam meam. Et a córnibus. Ry. De ore.\n\nY. Ne perdas cum ímpiis Deus\nánimam meam. HR; Et cum\nviris sánguinum vitam meam.\n\nAD NONAM.\n\nAna. Abraham pater vester\nexsultávit ut vidéret diem\nmeum : vidit, et gavísus est.\nCapitulum. Jerem. 17.\n\ndes EAE qui me per-\nsequuntur, et non confundar ego : páveant illi, et non\n\npáveam ego : induc super eos\ne — MH",
+ "chars": 2339,
+ "word_count": 436,
+ "mean_conf": 89.76,
+ "weak_pct": 8.49,
+ "weak_words": [
+  [
+   57.7,
+   "fóveam"
+  ],
+  [
+   10.9,
+   "ánimae"
+  ],
+  [
+   58.0,
+   "y."
+  ],
+  [
+   56.5,
+   "Ana."
+  ],
+  [
+   57.7,
+   "custodiàtur"
+  ],
+  [
+   36.7,
+   "Ana."
+  ],
+  [
+   44.6,
+   "der"
+  ],
+  [
+   16.1,
+   "Dai"
+  ],
+  [
+   55.2,
+   "KR."
+  ],
+  [
+   49.9,
+   "ly."
+  ],
+  [
+   62.9,
+   "libera"
+  ],
+  [
+   68.5,
+   "quaero"
+  ],
+  [
+   56.2,
+   "quaerat,"
+  ],
+  [
+   43.0,
+   "Y"
+  ],
+  [
+   56.6,
+   "NE"
+  ],
+  [
+   68.0,
+   "corda,"
+  ],
+  [
+   37.5,
+   "[ultiónem"
+  ],
+  [
+   69.1,
+   "eis"
+  ],
+  [
+   61.2,
+   "E."
+  ],
+  [
+   62.9,
+   "áni."
+  ],
+  [
+   47.6,
+   "canis"
+  ],
+  [
+   63.3,
+   "üánicam"
+  ],
+  [
+   57.5,
+   "Salsa"
+  ],
+  [
+   60.3,
+   "VW."
+  ],
+  [
+   37.1,
+   "Kr."
+  ],
+  [
+   35.6,
+   "gustá-"
+  ],
+  [
+   20.6,
+   "zetérnum,"
+  ],
+  [
+   45.9,
+   "ünicam"
+  ],
+  [
+   67.2,
+   "Ry."
+  ],
+  [
+   55.5,
+   "HR;"
+  ],
+  [
+   0.0,
+   "des"
+  ],
+  [
+   26.4,
+   "EAE"
+  ],
+  [
+   28.3,
+   "confün-"
+  ],
+  [
+   46.7,
+   "eos"
+  ],
+  [
+   0.2,
+   "e"
+  ],
+  [
+   20.9,
+   "—"
+  ],
+  [
+   64.1,
+   "MH"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

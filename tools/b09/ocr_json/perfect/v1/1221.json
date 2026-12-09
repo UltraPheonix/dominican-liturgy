@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1221,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "-\n\nc\nDIE V. MAII. S.\n\nLectio ij.\nONICA sancti Augustini\ndupliciter mater, quia\neum et mundo et cælo péperit,\nmarito mórtuo, quem senectute conféctum Jesu Christo\nconciliávit, castam et opéribus\nmisericórdiæ exércitam vidui- |.\ntátem agébat. In assiduis vero |.\nad Deum oratiónibus pro filio, |.\nui in Manichæórum sectam\ninciderat, lácrimas effundébat. |.\nQuem étiam Mediolánum secuta est, ubi ipsum frequénter\nhortabátur ut ad Episcopum\nAmbrósium se conférret. Quod\ncum ille fecísset, ejus et publicis conciónibus et privátis collóquiis cathólicae fidei veritátem edóctus, ab eódem baptizátus est.\nLectio iij.\nM? in Africam redeuntes,\ncum ad Ostia Tiberína\nconstitissent, incidit in febrem.\nQuo in morbo cum eam quodam die ánima defecisset, ut\nse collégit : Ubi, inquit, eram?\nEt astántes intuens : Pónite\nhic matrem vestram : tantum\nvos rogo ut ad altáre Dómini\nmeminéritis mei. Nono autem\ndie beáta Mulier ánimam Deo\nréddidit. Ejus corpus ibi in\necclésia sanctæ Aureæ sepultum est : quod póstea, Martino\nQuinto Summo Pontifice, Romam translátum, in ecclésia\nsancti Augustíni honorifice\ncónditum est.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap. 7.\nD illo témpore : Ibat Jesus\n\nin civitátem, quæ vocátur\n\nNaim : et ibant cum eo disci-\n\npuli ejus, et turba copiósa. Tu\náutem Dómine.\n\nDIE V. MAII.\nS. PII QUINTI\nPAP/E ET CONF. ORD. PR/ED.\nTOTUM DUPLEX.\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Felix\nDomínici plaude familia, Pio\nQuinto accéndens lumina\nplaude pia mater Ecclésia, Babylónis sedens ad flumina :\ntota plaude cæléstis Curia, et\nfestivum Pio reduplica Alleluia. Psalmus Laudáte pueri.\ncum ceteris, pag. 145.\n\nCapitulum. Baruch 5.\ndae RR te Deus di-\n\nplóide justitiæ, et impónet\nmitram cápiti honóris ætérni :\nosténdet splendórem suum in\nte omni qui sub cælo est. No-\n\nminábitur enim tibi nomen a\nDeo : Pax justítiae, et honor\npietátis.\n\nEK. Dum novus hic Móyses\nin colle pansis mánibus Deum\nprecabátur, ad Naupáctum\nAmalech Israéli pérfidus mari\nprofligátur : * Pártaque victória Pio revelátur, Alleluia.\nY. Dum exténdit virgam Rosárii, demerguntur hostes nefárii. — Pártaque victória Pio\nrevelátur, Alleláia. Glória.\nAllcluia.\n\nHymnus.\n10 beáto jubilos\nCanóra pangant órgana,\n\nNimbósque pellant nubilos\nSacra diéi gáudia.\n\nHic Míchael certanune\nFregit dracónis impetum :\nPiique sumpto nómine,\nHostem représsit impium.\n\nEccLEsi& pericula\nUmbóne firmo dépulit :\nSectariórum spícula\nMucróne forti méssuit.",
+ "chars": 2411,
+ "word_count": 393,
+ "mean_conf": 89.56,
+ "weak_pct": 7.38,
+ "weak_words": [
+  [
+   21.7,
+   "c"
+  ],
+  [
+   62.4,
+   "czelo"
+  ],
+  [
+   45.5,
+   "sene-"
+  ],
+  [
+   66.7,
+   "|."
+  ],
+  [
+   64.7,
+   "filio,"
+  ],
+  [
+   42.6,
+   "|."
+  ],
+  [
+   67.1,
+   "|."
+  ],
+  [
+   53.7,
+   "cathólicae"
+  ],
+  [
+   66.7,
+   "fidei"
+  ],
+  [
+   29.5,
+   "M?"
+  ],
+  [
+   57.4,
+   "incidit"
+  ],
+  [
+   65.5,
+   "in"
+  ],
+  [
+   1.2,
+   "honorifice"
+  ],
+  [
+   65.5,
+   "Secündum"
+  ],
+  [
+   61.7,
+   "PAP/E"
+  ],
+  [
+   38.5,
+   "PR/ED."
+  ],
+  [
+   58.8,
+   "TOTUM"
+  ],
+  [
+   53.2,
+   "czeléstis"
+  ],
+  [
+   69.1,
+   "5."
+  ],
+  [
+   67.8,
+   "dae"
+  ],
+  [
+   26.7,
+   "RR"
+  ],
+  [
+   67.8,
+   "justítiae,"
+  ],
+  [
+   49.8,
+   "revelátur,"
+  ],
+  [
+   59.6,
+   "Alleláia."
+  ],
+  [
+   24.2,
+   "Sacra"
+  ],
+  [
+   16.3,
+   "gáudia."
+  ],
+  [
+   68.0,
+   "certanune"
+  ],
+  [
+   0.0,
+   "EccLEsi&"
+  ],
+  [
+   40.1,
+   "méssuit."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

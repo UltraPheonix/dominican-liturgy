@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 145,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "FERIA SECUNDA\n\nlos in æquitáte, * et gentes in | c\nterra dirigis. Y\nConfiteántur tibi pópuli Deus : * confiteántur tibi pópuli |!\nomnes : * terra dedit fructum |I\n\nsuum.\n\nBenedícat nos Deus, Deus no- |:\nster, * benedícat nos Deus : *!\net métuant eum omnes fines :\nterrae.\n\nAna. Deus Deus meus, ad te,\nde luce vígilo.\n\nCanticum Isaiæ. ]sa. 12.\nONFITEPBOR tibi, Dómine,\nquóniam irátus es mihi :*\n\nconvérsus est furor tuus, et\nconsolátus es me.\n\nEcce Deus salvátor meus, »|\nfiduciáliter agam, et non timé-\n\no:\nQuia fortitudo mea, et laus\nmea Dóminus, * et factus est\nmihi in salutem.\n\nHauriétis aquas in gáudio de\nfóntibus salvatóris : * et dicétis in illa die : Confitémini\nDómino, et invocáte nomen\nejus :\n\nNotas fácite in pópulis adinventiónes ejus : * mementóte\nquóniam excélsum est nomen\nejus.\n\nCantáte Dómino quóniam\nmagnífice fecit : * annuntiáte\nhoc in univérsa terra.\n\nExsulta, et lauda habitátio\nSion : * quia magnus in médio\ntui sanctus Israel.\n\nAna. Convérsus est furor\ntuus Dómine, et consolátus\nes me.\n\nPsalmus 148.\n\n[575^ Dóminum de ca-\n\nlis : * laudáte eum in ex-\n\ncélsis. L\nLaudáte eum omnes Angeli\n\nejus : * laudáte eum omnes\nvirtutes ejus.\n\nLaudáte eum sol et luna : *\nlaudáte eum omnes stellae, et\nlumen.\n\nLaudáte eum cæli cælórum : *\net aquæ omnes, quæ super ccelos sunt, laudent nomen Dómini.\n\nQuiaipse dixit, et facta sunt :*\nipse mandávit, et creáta sunt.\n\nStátuit ea in aetérnum, et in\nsæculum sæculi : * praecéptum\npósuit, et non præteribit.\n\nLaudáte Dóminum de terra, *\ndracónes, et omnes abyssi.\n\nIgnis, grando, nix, glácies,\nspiritus procellárum : * qua\nfaciunt verbum ejus :\n\nMontes, et omnes colles : *\nligna fructífera,et omnes cedri.\n\nBéstiæ, et univérsa pécora : *\nserpéntes, et vólucrespennátze:\n\nReges terræ, et omnes pópuli : * príncipes, et omnes judices terrae.\n\nJuvenes, et vírgines : senes\ncum junióribus laudent nomen\nDómini : * quia exaltátum est\nnomen ejus solíus.\n\nConféssio ejus super cœlum,\net terram : * et exaltávit cornu\npópuli sui.\n\nHymnus ómnibus sanctis\nejus : * filiis Israel, pópulo appropinquánti sibi.\n\nHic non dicitur Glória Patri.\n\nPsalmus 149.\n\nCantate Dómino cánticum\nnovum : * laus ejus in ecclésia sanctórum.\n\nLætétur Israel in eo, qui fecit\neum : * et filii Sion exsultent\nin rege suo.\n\nLaudent nomen ejus in choro : * in tympano, et psaltério\n\npsallant ei :",
+ "chars": 2319,
+ "word_count": 418,
+ "mean_conf": 90.5,
+ "weak_pct": 5.74,
+ "weak_words": [
+  [
+   29.5,
+   "|"
+  ],
+  [
+   29.5,
+   "c"
+  ],
+  [
+   52.1,
+   "|!"
+  ],
+  [
+   53.8,
+   "|I"
+  ],
+  [
+   36.3,
+   "*!"
+  ],
+  [
+   53.9,
+   ":"
+  ],
+  [
+   68.0,
+   "te,"
+  ],
+  [
+   34.2,
+   "]sa."
+  ],
+  [
+   19.8,
+   "ONFITEPBOR"
+  ],
+  [
+   19.6,
+   "»|"
+  ],
+  [
+   60.6,
+   "o:"
+  ],
+  [
+   44.2,
+   "habitátio"
+  ],
+  [
+   64.4,
+   "Aia."
+  ],
+  [
+   36.3,
+   "[575^"
+  ],
+  [
+   26.9,
+   "(AD."
+  ],
+  [
+   47.3,
+   "virtutes"
+  ],
+  [
+   61.5,
+   ":"
+  ],
+  [
+   61.5,
+   "*"
+  ],
+  [
+   0.0,
+   "cce-"
+  ],
+  [
+   44.6,
+   "przeteribit."
+  ],
+  [
+   44.4,
+   "Jüvenes,"
+  ],
+  [
+   25.3,
+   "filiis"
+  ],
+  [
+   54.1,
+   ":"
+  ],
+  [
+   54.1,
+   "*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.04
+}

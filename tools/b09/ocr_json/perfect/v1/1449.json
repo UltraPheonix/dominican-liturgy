@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 1449,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "—\n\nOFFICIUM S. THO:\n\nctrinae quidem testis est ingens | s\nlibiórum numerus, quos ille |i\nbrevissimo témpore in omni\nfere disciplinárum génere, sinulári órdine, ac mira perspicuitáte sine ullo prorsus erróre\nconscripsit.\nMENSE AUGUSTO.\nLectio iij.\nAULUS Quintus : Splendidíssimi, inquit, cathólicae\nfídei athlétae, beáti Thomae\nAquinátis, cujus scriptórum\nclypeo militans Ecclésia haereticórum tela feliciter eludit,\nhonórem et veneratiónem in\ndies magis magísque augéri,\nplurimum in Dómino gaudémus. Et Leo Décimus tértius\nomnes suórum Praedecessórum\nlaudes una compléctens et\npraetergrédiens, de ipso hiec\nhabet : Ratiónem, ut par est,\na fide ápprime distinguens,\nutrámque tamen amíce consócians, utriuisque tum jura conservávit, tum dignitati consuluit, ita quidem ut rátio ad humánum fastigium Thomæ pennis evécta jam fere néqueat\nsublímius assurgere; neque fides a ratióne fere possit plura\naut validióra adjuménta præstolári, quam quæ jam est per\nThomam consecuta. Et iterum\nsanctum. Thomam in váriis\nscientiárum studiis, tamquam\nexémplar cathólicis hominibus\npropónens atque patrónum,\nait : Præclára lumina ánimi et\ningénii, quibus ad imitatiónem\nsui jure vocet álios, in eo sunt\nómnia : doctrina ubérrima, 1ncorrupta, apte dispósita : obséquium fidei, et cum veritátibus divinitus tráditis mira consénsio : intégritas vitae cum\nn ommum\nME. AQUINATIS. 143*\n\nsplendóre virtutum maximárum.\n\nMENSE SEPTEMBRI.\nLectio iij.\n\nOCTORE Angélico inter\n\nampléxus et lácrimas monachórum Cisterciénsium Fosse Novas e vivis subláto, sacrum ejus corpus ibidem cónditum est : sed mónachis de\ntanto thesáuro pie sollicitis,\nsæpius subínde, nunquam vero\nsine miráculis, loco mutátum.\nSeptem enim post ménsibus,\nPrióris jussu, clam sepulcro\nsubductum, dum sequénti et\nintempésta nocte (Superióre a\ndivo Thoma per sómnium durius objurgáto) clam restituitur, ad cæléstis odóris e sacris\nreliquiis late manántis fragrántiam excitátis mónachis,\net ad ecclésiam confluéntibus,\nfraus detécta prodigio est,\naucta sacri pígnoris relígio.\nUnde septem post annos decentiórem in locum arcámque\nmarmóreamsolémni ritu translátum, integrum adhuc, integrisque véstibus, suavissimumque spirans odórem, étiam post\nquatuórdecim annos repértum\nest; hábitus licet plenióris esset, dum víveret, locóque humidióri fuisset repósitum.\n\nMENSE OCTOBRI.\nLectio iij.\n\nUM septuaginta quinque\n\nC annis a sancti Thomæ\nóbitu, sacrum ejus corpus In\narcem cómitis Fundénsis delátum esset, ipso sancto Doctóre\nmatrem cómitis nec semel in-\n\ncrepánte, quod nisi apud fra-\ntres suos libénter non quiesce-\nret; fráterque cómitis ex equo\n\nT\n\n—",
+ "chars": 2589,
+ "word_count": 400,
+ "mean_conf": 88.0,
+ "weak_pct": 9.0,
+ "weak_words": [
+  [
+   51.9,
+   "00"
+  ],
+  [
+   42.3,
+   "ctrinae"
+  ],
+  [
+   66.3,
+   "s"
+  ],
+  [
+   49.6,
+   "libiórum"
+  ],
+  [
+   49.4,
+   "ille"
+  ],
+  [
+   49.4,
+   "|i"
+  ],
+  [
+   44.7,
+   "brevissimo"
+  ],
+  [
+   59.5,
+   "disciplinárum"
+  ],
+  [
+   61.7,
+   "conscripsit."
+  ],
+  [
+   52.9,
+   "díssimi,"
+  ],
+  [
+   66.2,
+   "fídei"
+  ],
+  [
+   62.7,
+   "haere-"
+  ],
+  [
+   20.1,
+   "hiec"
+  ],
+  [
+   29.0,
+   "utriüisque"
+  ],
+  [
+   62.5,
+   "Thomze"
+  ],
+  [
+   39.8,
+   "assurgere;"
+  ],
+  [
+   45.3,
+   "prz-"
+  ],
+  [
+   67.3,
+   "sanctum."
+  ],
+  [
+   0.0,
+   "hominibus"
+  ],
+  [
+   25.8,
+   "veritáti-"
+  ],
+  [
+   61.0,
+   "vitae"
+  ],
+  [
+   37.5,
+   "n"
+  ],
+  [
+   0.0,
+   "ommum"
+  ],
+  [
+   0.0,
+   "ME."
+  ],
+  [
+   48.5,
+   "AQUINATIS."
+  ],
+  [
+   65.0,
+   "Novas"
+  ],
+  [
+   0.0,
+   "seepius"
+  ],
+  [
+   67.2,
+   "ceeléstis"
+  ],
+  [
+   49.3,
+   "late"
+  ],
+  [
+   68.3,
+   "fuisset"
+  ],
+  [
+   52.6,
+   "óbitu,"
+  ],
+  [
+   50.1,
+   "In"
+  ],
+  [
+   67.4,
+   "nisi"
+  ],
+  [
+   54.5,
+   "quiesce-"
+  ],
+  [
+   0.0,
+   "T"
+  ],
+  [
+   65.9,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

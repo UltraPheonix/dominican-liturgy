@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 901,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "MR\nDIE XXIX. SEPTEMBRIS. S. -\n\nmI —Màngelus Míchael  descendébat de ccelo.\nPsalmus 98.\nMINUS regnavit, irascántur pópuli : * qui sedet\nsuper Chérubim, moveátur |.\nterra.\n\nDóminus in Sion magnus : *\net excélsus super omnes pópulos. 4\n\nConfiteántur nómini tuo magno: $ quóniam terribile, et\nsanctum est : * et honor regis\njudicium diligit.\n\nTu parásti directiónes : * judicium et justítiam in Jacob tu\nfecisti.\n\nExaltáte Dóminum Deum\nnostrum, * et adoràáte scabéllum pedum ejus: * quóniam\nsanctum est.\n\nMóyses, et Aaron in sacerdótibus ejus : * et Sámuel in-\nter eos, qui ínvocant nomen\nejus ;\n\nInvocábant Dóminum, et\nipse exaudiébat eos: * in coluàmna nubis loquebátur ad\neos.\n\nCustodiébant testimónia\nejus, * et præcéptum quod\ndedit illis.\n\nDómine Deus noster tu exaudiébas eos : * Deus tu propitius fufsti eis, et ulcíscens in\nomnes adinventiónes eórum.\n\nExaltáte Dóminum Deum\nnostrum, * et adoráte in monte\nsancto ejus : * quóniam sanctus Dóminus Deus noster.\n\nAna. Data sunt ei incénsa\nmulta, ut adoléret ea ante\naltáre áureum, quod est ante\nóculos Dómini.\n\nPsalmus 102.\nENEDIC ánima mea Dómino: * et ómnia, quie intra\nme sunt, nómini sancto ejus.\n\ne ———\n\nBénedic ánima mea Déómino: * et noli oblivisci omnes\nretributiónes ejus :\n\nQui propitiátur ómnibus iniquitátibus tuis : * qui sanat\nomnes infirmitátes tuas,\n\nQui rédimit de intéritu vitam\ntuam : * qui coronat te in\nmisericórdia et miseratiónibus.\n\nQui replet in bonis desidérium tuum : * renovábitur ut\náquilae juvéntus tua :\n\nFáciens misericórdias Dóminus ; * et judictum ómnibus\ninjáriam patiéntibus.\n\nNotas fecit vias suas Móysi, *\nfíliis Israel voluntátes suas,\n\nMiserátor, et miséricors Dóminus : * longánimis, et multum miséricors.\n\nNon in perpétuum irascétur: * neque in ætérnum comminábitur.\n\nNon secundum peccáta nostra fecit nobis : * neque secundum iniquitátes nostras retríbuit nobis.\n\nQuóniam secundum altitudinem cali a terra : * corroborávit  misericórdiam — suam\nsuper timéntes se.\n\nQuantum distat ortus ab occidénte : * longe fecit a nobis\niniquitátes nostras.\n\nQuómodo  miserétur pater\nfiltórum, * misértus est Dóminus timéntibus se : * quóniam\nipse cognóvit figméntum no-\nstrum.\n\nRecordátus est quóniam pulvis sumus : * homo, sicut fcenum dies ejus, * tamquam flos\nagri sic efflorébit.\n\nQuóniam spíritus pertransibit in illo, e£ non subsistet : *\net non cognóscet ámplius locum suuni.",
+ "chars": 2362,
+ "word_count": 423,
+ "mean_conf": 87.54,
+ "weak_pct": 9.69,
+ "weak_words": [
+  [
+   0.0,
+   "MR"
+  ],
+  [
+   65.0,
+   "S."
+  ],
+  [
+   58.5,
+   "-"
+  ],
+  [
+   39.7,
+   "mI"
+  ],
+  [
+   18.6,
+   "—M-"
+  ],
+  [
+   49.0,
+   "àngelus"
+  ],
+  [
+   49.0,
+   "Míchael"
+  ],
+  [
+   46.2,
+   " descendé-"
+  ],
+  [
+   55.7,
+   "|"
+  ],
+  [
+   14.5,
+   "moveátur"
+  ],
+  [
+   67.2,
+   "4"
+  ],
+  [
+   59.7,
+   "$"
+  ],
+  [
+   66.4,
+   "terribile,"
+  ],
+  [
+   32.0,
+   "judicium"
+  ],
+  [
+   14.5,
+   "diligit."
+  ],
+  [
+   50.1,
+   "€"
+  ],
+  [
+   63.1,
+   "adoràáte"
+  ],
+  [
+   62.2,
+   "ínvocant"
+  ],
+  [
+   44.4,
+   "lüàmna"
+  ],
+  [
+   38.6,
+   "przcéptum"
+  ],
+  [
+   28.7,
+   "pitius"
+  ],
+  [
+   65.0,
+   "fufsti"
+  ],
+  [
+   37.2,
+   "Deum"
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "———"
+  ],
+  [
+   68.1,
+   "Déómi-"
+  ],
+  [
+   19.8,
+   "oblivisci"
+  ],
+  [
+   21.1,
+   "coronat"
+  ],
+  [
+   64.2,
+   ";"
+  ],
+  [
+   13.9,
+   "injáriam"
+  ],
+  [
+   54.7,
+   "voluntátes"
+  ],
+  [
+   47.7,
+   "Miserátor,"
+  ],
+  [
+   60.2,
+   "tur:"
+  ],
+  [
+   60.2,
+   "*"
+  ],
+  [
+   64.0,
+   "cali"
+  ],
+  [
+   32.8,
+   "rávit"
+  ],
+  [
+   32.8,
+   " misericórdiam"
+  ],
+  [
+   65.7,
+   "pater"
+  ],
+  [
+   25.2,
+   "filtórum,"
+  ],
+  [
+   51.8,
+   "ibit"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

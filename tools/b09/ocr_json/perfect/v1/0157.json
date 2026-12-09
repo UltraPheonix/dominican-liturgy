@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 157,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "FERIA TERTIA\n\nmea :* et in nómine tuo levábo manus meas.\n\nSicut ádipe et pinguédine re-\npleátur ánima mea : * et lábiis\nexsultatiónislaudábit os meum.\n\nSi memor fui tui super stratum meum, $ in matutinis\nmeditábor in te : * quia fuisti\nadjutor neus.\n\nEt in velaménto alárum tuárum exsultábo, * adhaesit ánima mea post te : * me suscépit\ndéxtera tua.\n\nIpsi vero in vanum quæsiérunt ánimam meam, * introibunt in inferióra terrae : * tradéntur in manus gládii, partes\nvulpium erunt.\n\nRex vero lætábitur in Deo, *\nlaudabuntur omnes qui jurant\nin eo : * quia obstructum est os\nloquéntium iniqua.\n\nHic non dicitur Glória Patri.\n\nPsalmus 66.\n\nDeus misereátur nostri, et\n\nbenedicat nobis : * illuminet vultum suum super nos, et\nmisereátur nostri.\n\nUtcognoscámus interra viam\ntuam : * in ómnibus géntibus\nsalutáre tuum.\nConfiteánturtibi pópuli Deus:*\nconfiteántur tibi pópuli omnes.\n\nLatténtur et exsultent gentes : * quóniam judicas pópulos in æquitáte, * et gentes in\nterra dirigis.\n\nConfiteántur tibi pópuli Deus : * confiteántur tibi pópuli\nomnes : * terra dedit fructum\nsuum.\n\nBenedícat nos Deus, Deus noster, * benedicat nos Deus : *\net métuant eum omnes fines\nterrae.\n\nAna. Ad te de luce vígilo\nDeus.\n\nCanticum Ezechiz. Isa. 38.\nCO dixi : In dimídio diérum\nmeórum * vadam ad portas\ninferi.\n\nQuæsivi residuum annórum\nmeórum. * Dixi : Non vidébo\nDóminum Deum in terra vivéntium.\n\nNon aspíciam hóminem ultra, * et habitatórem quiétis.\nGenerátio mea abláta est; et\nconvoluta est a me, * quasi tabernáculum pastórum :\nPraecísa est velut a texénte\nvita mea : * dum adhuc ordírer, succídit me : * de mane\nusque ad vésperam finies me.\n\nSperábam usque ad mane, *\nquasi leo sic contrivit ómnia\nossa mea :\n\nDe mane usque ad vésperam\nfínies me :* sicut pullus hirundinis sic clamábo, meditábor\nut columba :\n\nAttenuáti sunt óculi mei, *\nsuspiciéntes in excélsum :\n\nDómine vitm pátior, * respónde pro me. * Quid dicam, aut\nquid respondébit mihi, cum\nipse fécerit?\n\nRecogitábo tibi omnes annos\nmeos * in amaritudine ánimæ\nmeae.\n\nDómine si sic vívitur, et in\ntálibus vita spiritus mei, * corripies me, et vivificábis me. *\nEcce in pace amaritudo mea\namarissima :\n\n(Tu autem eruísti ánimam\nmeam ut non períret, * projecísti post tergum tuum ómnia\npeccáta mea. :\n\nQuia non inférnus confitébitur tibi, $ neque mors laudábit\nte : * non exspectábunt qui descéndunt in lacum, veritátem\ntuam.",
+ "chars": 2367,
+ "word_count": 432,
+ "mean_conf": 91.04,
+ "weak_pct": 4.86,
+ "weak_words": [
+  [
+   50.5,
+   "FERIA"
+  ],
+  [
+   57.9,
+   ":*"
+  ],
+  [
+   22.4,
+   "levá-"
+  ],
+  [
+   59.9,
+   "pinguédine"
+  ],
+  [
+   48.3,
+   "exsultatiónislaudábit"
+  ],
+  [
+   48.6,
+   "fuisti"
+  ],
+  [
+   62.7,
+   "€"
+  ],
+  [
+   43.3,
+   "introi-"
+  ],
+  [
+   35.2,
+   "terrae"
+  ],
+  [
+   49.1,
+   "benedicat"
+  ],
+  [
+   44.1,
+   "Latténtur"
+  ],
+  [
+   68.2,
+   "dirigis."
+  ],
+  [
+   41.0,
+   "Ana."
+  ],
+  [
+   58.9,
+   "|"
+  ],
+  [
+   48.1,
+   "Ezechiz."
+  ],
+  [
+   41.0,
+   "Quzesivi"
+  ],
+  [
+   64.2,
+   "vitm"
+  ],
+  [
+   64.3,
+   "€"
+  ],
+  [
+   62.0,
+   "fécerit?"
+  ],
+  [
+   64.3,
+   "meae."
+  ],
+  [
+   29.8,
+   "$"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 962,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "876 DIE 1I. FEBRUARII. IN FE\n\nHymnus.\n\nHic genuflectitur usque ad\nSumens illud Ave.\n\nE maris stella,\nA3 Dei Mater alma,\nAtque semper Virgo,\nFelix caeli porta.\n\nSUMENS illud Ave\nGabriélis ore,\n\nFunda nos in pace,\nMutans nomen Hevæ.\nSOLVE vincla reis,\nProfer lumen cæcis :\n\nMala nostra pelle,\nBona cuncta posce.\n\nMONSTRA te esse matrem :\nSumat per te preces\nQui pro nobis Natus\nTulit esse tuus.\n\nVIROO singuláris,\nInter omnes mitis,\n\nNos culpis solutos\nMites fac et castos.\n\nVITAM praesta puram,\nIter para tutum :\n\nUt vidéntes Jesum\nSemper collætémur.\n\nSiT laus Deo Patri,\nSummo Christo decus,\nSpirítui sancto,\n\nTribus honor unus. . Amen.\n\nY.Respónsum accépit Simeon\na Spiritu sancto. ly. Non visurum se mortem, nisi vidéret\nChristum Dómini.\n\nAd Magnificat Ana. Cum inducerent puerum Jesum Paréntes ejus, accépit eum Símeon in ulnas suas, et benedixit Deum dicens : Nunc dimittis Dómine servum tuum in\npace. Oratio.\n\nOmnipotens — sempitérne\nDeus, majestátem tuam\nsupplices exorámus : ut sicut\nunigénitus Fílius tuus hodiérna\ndie cum nostræ carnis substántiaintemploest præsentátus,ita\nSTO PURIFICATIONIS B. N. v\n\n' nOS fácias purificátis tibi mt.\ntibus præsentári. Per eumdem,\n\nAD UTRUMQUE\nCOMPLETORIUM.\nSuper Psalmos Ana. Sancta\nDei Génitrix, Virgo semper\nMaría, intercéde pro nobis ad\n\nDóminum Deum nostrum.\n\nIn fine Hymni duæ Stropha,\nMaría Mater grátiæ. et Glória\ntibi Dómine. ut in fine Hymni\nad Matutinum.\n\nAd Nunc dimittis Aua, Nunc\ndimittis Dómine servum tuum\nin pace : quia vidérunt óculi\nmei salutáre tuum.\n\nAD MATUTINUM.\n\nInvitatorium. Ecce venit ad\ntemplum sanctum suum Dominátor Dóminus : * Gaude et\nlætáre Sion occurrens Deo tuo.\n\nHymnus.\nUEM terra, pontus, æthera\nColunt, adórant, pradicant,\nTrinam regéntem máchinam\nClaustrum Mariíze bájulat.\nCu1 luna, sol et ómnia\nDesérviunt per témpora,\nPerfusa cœli grátia,\nGestant puéllæ viscera.\nBEATA Mater munere\nCujus supérnus Artifex,\nMundum pugíllo cóntinens,\nVentris sub arca clausus est.\nBEATA caeli nuntio,\nFecunda sancto Spíritu :\nDesiderátus géntibus\nCujus per alvum fusus est.\nMaR1A, Mater grátiæ,\nMater misericórdiæ,\nTu nos ab hoste prótege,\nEt hora mortis suscipe.\nGLoRiA tibi Dómine,\nQui natus es de Vírgine,\n, Cum Patre et sancto Spiritu,\n' In sempitérna sæcula. Amen.\nEE d",
+ "chars": 2241,
+ "word_count": 364,
+ "mean_conf": 89.46,
+ "weak_pct": 8.52,
+ "weak_words": [
+  [
+   53.5,
+   "1I."
+  ],
+  [
+   62.5,
+   "A3"
+  ],
+  [
+   9.0,
+   "caeli"
+  ],
+  [
+   33.6,
+   "Hevze."
+  ],
+  [
+   63.2,
+   "Tulit"
+  ],
+  [
+   51.4,
+   "praesta"
+  ],
+  [
+   69.1,
+   "."
+  ],
+  [
+   29.4,
+   "Jesum"
+  ],
+  [
+   19.1,
+   "—"
+  ],
+  [
+   64.0,
+   "mt."
+  ],
+  [
+   20.1,
+   "preesentári."
+  ],
+  [
+   67.7,
+   "eümdem,"
+  ],
+  [
+   68.8,
+   "Ana."
+  ],
+  [
+   12.1,
+   "Stropha,"
+  ],
+  [
+   52.9,
+   "Glória"
+  ],
+  [
+   18.5,
+   "Hymni"
+  ],
+  [
+   65.3,
+   "Ecce"
+  ],
+  [
+   59.2,
+   "zethera"
+  ],
+  [
+   69.6,
+   "pradi-"
+  ],
+  [
+   67.8,
+   "Cu1"
+  ],
+  [
+   51.2,
+   "caeli"
+  ],
+  [
+   59.3,
+   "Spíritu"
+  ],
+  [
+   29.4,
+   "MaR1A,"
+  ],
+  [
+   68.3,
+   "misericórdize,"
+  ],
+  [
+   39.5,
+   "suscipe."
+  ],
+  [
+   12.9,
+   "GLoRiA"
+  ],
+  [
+   30.7,
+   "Vírgine,"
+  ],
+  [
+   0.0,
+   ","
+  ],
+  [
+   36.5,
+   "'"
+  ],
+  [
+   27.1,
+   "EE"
+  ],
+  [
+   27.1,
+   "d"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.0
+}

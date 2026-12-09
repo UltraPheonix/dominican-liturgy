@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 513,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "— —\nFERIA V. IN\n\nLaborávi clamans, * rauca\nfacte sunt fauces meæ : * defecérunt óculi mei, dum spero\nin Deum meum.\n\nMultiplicáti sunt super capillos cápitis mei, * qui odérunt me gratis.\n\nConfortáti sunt, qui persecuti sunt me inimíci mei injuste : * quæ non rápui, tunc\nexsolvébam.\n\nDeus tu scis insipiéntiam\nmeam : * et delícta mea a te\nnon sunt abscóndita.\n\nNon erubéscant in me qui\nexspéctant te Dómine, * Dómine virtutum.\n\nNon confundántur super me *\nqui quærunt te, Deus Israel.\nQuóniam propter te sustínui\noppróbrium : * opéruit confusio fáciem meam.\n\nExtráneus factus sum frátribus meis, * et peregrínus filiis\nmatris meae.\n\nQuóniam zelus domus tuae\ncomédit me : * et oppróbria\nexprobrántium tibi cecidérunt\nsuper me.\n\nEt opérui in jejunio ánimam\nmeam : * et factum est in\noppróbrium mihi.\n\nEt pósui vestiméntum meum\nGilicium : * et factus sum illis\nIn parábolam.\n\ndvérsum me loquebántur\nQuisedébant in porta: * etin me\nPsallébant qui bibébant vinum.\n\n&0 vero oratiónem meam\nad te Dómine : * tempus beDepláciti Deus.\n\nIn multitidine misericórdiæ\nlue exáudi me, * in veritáte\nsalutis tuæ :\nEripe me de luto, ut non\nInfígar : * libera me ab iis, qui\nOdérunt me, et de profundis\naquárum,\n\n]\n^\n\nNon me demérgat tempéstas\n\naque, $ neque absórbeat me\n\nProfundum : * neque urgeat\nsuper me puteus os suum.\n\nExáudi me Dómine, quó-\n\nniam benígna est misericórdia\n\ntua : * secundum multitudinem miseratiónum tuárum ré-\n.|spice in me.\n\nEt ne avértas fáciem tuam a\n\npuero tuo : * quóniam tríbu-\nlor, velóciter exáudi me.\nInténde ánimæ mese, et libe-\nra eam : * propter inimícos\nmeos éripe me.\n\nTu scis impropérium meum,\n\net confusiónem meam, * et\nreveréntiam meam.\n\nIn conspéctu tuo sunt omnes\n\nqui tríbulant me, * impropé-\nrium exspectávit cor meum,\n\net misériam.\n\nEt sustinui qui simul con-\ntristarétur, et non fuit : * et\nqui consolarétur, et non invéni.\n\nEt dedérunt in escam meam\nfel : *et in siti mea potavérunt\nme acéto.\n\nFiat mensa eórum coram\nipsis in láqueum, * et in retributiónes, et in scándalum.\n\nObscuréntur óculi eórum ne\nvídeant : * et dorsum eórum\nsemper incurva.\n\nEffunde super eos iram\ntuam : * et furor iræ tuae\ncomprehéndat eos.\n\nFiat habitátio eórum desérta : * et in tabernáculis eórum\nnon sit qui inhábitet.\n\nQuóniam quem tu percussísti, persecuti sunt : * et super dolórem vulnerum meórum addidérunt.\n\nAppóne iniquitátem super\niniquitátem eórum : * et non\nintrent in justítiam tuam.",
+ "chars": 2403,
+ "word_count": 437,
+ "mean_conf": 89.33,
+ "weak_pct": 7.55,
+ "weak_words": [
+  [
+   57.4,
+   "—"
+  ],
+  [
+   30.7,
+   "—"
+  ],
+  [
+   37.2,
+   "IN"
+  ],
+  [
+   43.6,
+   "rauca"
+  ],
+  [
+   0.0,
+   "facte"
+  ],
+  [
+   68.2,
+   "pillos"
+  ],
+  [
+   39.3,
+   "queerunt"
+  ],
+  [
+   63.5,
+   "frátri-"
+  ],
+  [
+   6.7,
+   "tuae"
+  ],
+  [
+   44.5,
+   "Gilicium"
+  ],
+  [
+   60.2,
+   "dvérsum"
+  ],
+  [
+   63.3,
+   "etin"
+  ],
+  [
+   63.3,
+   "me"
+  ],
+  [
+   45.9,
+   "Psallébant"
+  ],
+  [
+   39.1,
+   "&0"
+  ],
+  [
+   55.8,
+   "Depláciti"
+  ],
+  [
+   69.0,
+   "misericórdize"
+  ],
+  [
+   52.5,
+   "Odérunt"
+  ],
+  [
+   21.1,
+   "]"
+  ],
+  [
+   25.6,
+   "^"
+  ],
+  [
+   52.7,
+   "aque,"
+  ],
+  [
+   67.6,
+   "$"
+  ],
+  [
+   51.2,
+   "Dómine,"
+  ],
+  [
+   26.4,
+   ".|spice"
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   0.0,
+   "lor,"
+  ],
+  [
+   21.0,
+   "mese,"
+  ],
+  [
+   42.1,
+   "libe-"
+  ],
+  [
+   48.1,
+   "eórum"
+  ],
+  [
+   46.0,
+   "láqueum,"
+  ],
+  [
+   69.1,
+   "eos"
+  ],
+  [
+   28.5,
+   "irze"
+  ],
+  [
+   56.2,
+   "tuae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

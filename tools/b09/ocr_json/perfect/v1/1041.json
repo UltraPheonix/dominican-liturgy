@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1041,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "-\n\na M—MÓáÓ\nDIE VII. MARTII. S. 1\n\ntur : unde Romam, póstea\nParísium a fratre Joánne Teutónico, Ordinis Prædicatórum\neneráli Magístro, ductus, Albérto Magno doctóre, philosohia ac theologiae óperam\ndedit. Vigínti quinque annos\nnatus, Magister est appellátus,\npublicéque philósophos ac\ntheólogos summa cum laude\nest interpretátus. Nunquam se\nlectióni aut scriptióni dedit,\nnisi post oratiónem. In difficultátibus locórum sacrae Scripturæ, ad oratiónem jejunium\nadhibébat. Quin étiam sodáli\nsuo fratri Regináldo dicere\nsolébat, quidquid sciret non\ntam studio aut labóre suo peperíse quam divínitus tráditum accepisse. Neápoli cum\nad imáginem Crucifíxi veheméntius oràret, hanc vocem\naudivit : Bene scripsisti de\nme, Thoma : quam ergo mercédem accípies? Cui ille : Non\náliam Dómine, nisi teípsum.\nCollatiónes Patrum assidue\npervolutábat; et nullum fuit\nscriptórum genus, in quo non\nesset diligentíssime versátus.\nScripta ejus et multitudine, et\nvarietáte, et facilitáte explicándi res diffíciles ádeo excéllunt, ut ubérrima atque incorrupta illius doctrina, cum revelátis veritátibus mire conséntiens, aptíssima sit ad\nómnium témporum  erróres\npervincéndos.\n\nR. v. Felix Doctor, cujus solátio Angelórum servit atténti0 : Petrus, Paulus favent\nObséquio : * Dei Mater mulcet\nallóquio. Y. Elevátus a terra\ncernitur, Crucifixus eum allóqutur. — Dei Mater mulcet\nallóquio,\nl'HOMJE£ DE AQUINO. 955\n\nLectio vj.\n\nA geo Pontífice Urbáno\nQuarto Romam vocátus,\nejus jussu ecclesiásticum lucubrávit Officium in Córporis\nChristi solemnitáte celebrándum. Oblátos vero honóres, et\nNeapolitánum Archiepiscopátum, étiam defcrénte Cleménte\nQuarto, recusávit. A praedicatióne divíni verbi non desistébat; quod cum fáceret per\nOctávam Paschae in Basílica\nsancti Petri, mulierem, quæ\nejus fímbriam tetígerat, a fluxu\nsánguinis liberávit. Missus a\nbeáto Gregório Décimo ad\nconcilium Lugdunénse, in monastério Fosse Novae in morbum íncidit, ubi zegrótus Cántica canticórum explanávit.\nIbídem óbiit quinquagenárius,\nanno Salutis millésimo ducentésimo septuagésimo quarto,\nNonis Mártii. Miráculis étiam\nmórtuus cláruit; quibus probátis, a Joánne Vigésimo secundo in Sanctórum numerum\nrelátus est, anno millésimo\ntercentésimo vigésimo tértio :\ntransláto póstea ejus córpore\nTolósam, ex mandáto beáti\nUrbáni Quinti, Cum sanctis\nAngélicis Spirítibus non minus\ninnocéntia quam ingénio comparátus, Doctóris Angélici nomen jure est adéptus, eidem\nauctoritáte sancti Pii Quinti\nconfirmátum. Leo autem Décimus tértius, libentissime excipiens postulatiónes et vota\nómnium pene sacrórum Antistitum orbis cathólici, ad\ntot praecipue philosophicórum\nsystématum a veritáte aberrántium luem propulsándam,\nad increménta scientiárum,\n\n—",
+ "chars": 2692,
+ "word_count": 401,
+ "mean_conf": 88.74,
+ "weak_pct": 6.98,
+ "weak_words": [
+  [
+   62.0,
+   "-"
+  ],
+  [
+   43.5,
+   "a"
+  ],
+  [
+   29.9,
+   "M—MÓáÓ"
+  ],
+  [
+   53.3,
+   "1"
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   65.5,
+   "tónico,"
+  ],
+  [
+   58.5,
+   "Przedicatórum"
+  ],
+  [
+   0.0,
+   "hia"
+  ],
+  [
+   65.3,
+   "theologiae"
+  ],
+  [
+   61.3,
+   "nisi"
+  ],
+  [
+   68.2,
+   "jejünium"
+  ],
+  [
+   60.6,
+   "sodáli"
+  ],
+  [
+   50.2,
+   "oràret,"
+  ],
+  [
+   48.7,
+   "facilitáte"
+  ],
+  [
+   59.4,
+   "séntiens,"
+  ],
+  [
+   64.8,
+   "sit"
+  ],
+  [
+   18.2,
+   "cernitur,"
+  ],
+  [
+   20.0,
+   "allóquio,"
+  ],
+  [
+   43.1,
+   "l'HOMJE£"
+  ],
+  [
+   26.6,
+   "A"
+  ],
+  [
+   26.6,
+   "geo"
+  ],
+  [
+   68.4,
+   "Archiepiscopá-"
+  ],
+  [
+   21.9,
+   "defcrénte"
+  ],
+  [
+   21.9,
+   "mulierem,"
+  ],
+  [
+   37.8,
+   "quae"
+  ],
+  [
+   23.7,
+   "concilium"
+  ],
+  [
+   0.0,
+   "Fosse"
+  ],
+  [
+   40.1,
+   "zegrótus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.65
+}

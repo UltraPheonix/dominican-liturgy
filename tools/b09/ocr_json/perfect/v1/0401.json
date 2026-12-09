@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 401,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "DOMINICA III. POST OC\n\nLectio iij.\noN solum autem in ad-|i\nvéntu ejus, sed étiam in\n\nconsolatióne, qua consolátus\nest in vobis, réferens nobis ve- |.\nstrum desidérium, vestrum fle-\ntum, vestram aemulatiónem |.\npro me, ita ut magis gaudérem. Quóniam etsi contristávi\nvos in epistola, non me pcanitet : et si pcenitéret, videns\nquod epístola illa (etsi ad horam) vos contristávit, nunc|\ngáudeo : non quia contristáti\nestis, sed quia contristáti estis\nad poeniténtiam.\n\nSABBATO.\n\nDe Epístola secunda ad\nCorinthios.\nLectio j. Cap. 8.\nTAM autem fácimus vobis, fratres, grátiam Dei,\nque data est in ecclésiis Macedóniæ : quod in multo experiménto tribulatiónis  abundántia gáudii ipsórum fuit, et\naltissima — paupértas eórum\nabundávit in divitias simplicitátis eórum : quia secundum\nvirtutem testimónium illis reddo, et supra virtutem voluntárii fuérunt, cum multa exhortatióne obsecrántes nos grátiam, et communicatiónem ministérii, quod fit in sanctos.\nLectio ij.\n\nT non sicut sperávimus, sed\n\nsemetípsos dedérunt primum Dómino, deínde nobis\nper voluntátem Dei, ita ut rogarémus Titum : ut quemádmodum ccepit, ita et perficiat\nin vobis étiam grátiam istam.\nSed sicut in ómnibus abundátis fide, et sermóne, et sciéntia,\net omni sollicitudine, insuper\n\n— -\n\net caritáte vestra in nos, ut et\nin hac grátia abundétis.\nLectio iij.\nN? quasi imperans dico :\nsed per aliórum sollicitudinem, étiam vestrae caritátis\ningénium bonum cómprobans.\nScitis enim grátiam Dómini\nnostri Jesu Christi, quóniam\npropter vos egénus factus est,\ncum esset dives, ut illius inópia vos dívites essétis. Et consilium in hoc do : hoc enim\nvobis utile est, qui non solum\nfácere, sed et velle ccepístis\nab anno prióre.\n\nAD VESPERAS.\n\nAd Magnificat Ana. Peccáta\nmea, Domine, sicut sagíttæ\ninfíxa sunt in me : sed ántequam vulnera génerent in me,\nsana me Dómine medicaménto peeniténtize Deus. — Oratio.\n\nDeus, qui nos in tantis periD cuis constitutos pro humána scis fragilitáte non posse\nsubsístere : da nobis salutem\nmentis et córporis; ut ea quæ\npro peccátis nostris pátimur\nte adjuvánte vincámus. Per.\n\nDOMINICA TERTIA\nPOST OCTAVAM EPIPHANHE.\n\nIN I. NOCTURNO.\nDe Epístola secánda ad\nCorinthios.\nLectio j. Cap. 10.\nPSE autem ego Paulus óbsecro vos per mansuetudinem,\net modéstiam Christi, qui in\nfácie quidem humilis sum inter\nvos, absens autem confído in\nvobis. Rogo autem vos ne\npraesens áudeam per eam confidéntiam, qua exístimor audére in quosdam, qui arbitrán-",
+ "chars": 2431,
+ "word_count": 413,
+ "mean_conf": 90.54,
+ "weak_pct": 6.3,
+ "weak_words": [
+  [
+   64.5,
+   "ad-|i"
+  ],
+  [
+   54.7,
+   "|"
+  ],
+  [
+   20.8,
+   "epistola,"
+  ],
+  [
+   68.9,
+   "contristávit,"
+  ],
+  [
+   43.3,
+   "poeniténtiam."
+  ],
+  [
+   40.2,
+   "Corinthios."
+  ],
+  [
+   0.0,
+   "altissima"
+  ],
+  [
+   68.1,
+   "—"
+  ],
+  [
+   57.8,
+   "virtütem"
+  ],
+  [
+   47.8,
+   "voluntá-"
+  ],
+  [
+   69.8,
+   "fuérunt,"
+  ],
+  [
+   67.8,
+   "Dómino,"
+  ],
+  [
+   63.7,
+   "ccepit,"
+  ],
+  [
+   46.3,
+   "—"
+  ],
+  [
+   67.0,
+   "-"
+  ],
+  [
+   3.1,
+   "EPIPHANILZE."
+  ],
+  [
+   61.8,
+   "N?"
+  ],
+  [
+   52.1,
+   "sollicitü-"
+  ],
+  [
+   0.0,
+   "vestrae"
+  ],
+  [
+   65.9,
+   "enim"
+  ],
+  [
+   39.5,
+   "sagíttze"
+  ],
+  [
+   34.5,
+   "peeniténtize"
+  ],
+  [
+   36.5,
+   "—"
+  ],
+  [
+   46.1,
+   "quae"
+  ],
+  [
+   0.7,
+   "EPIPHANHE."
+  ],
+  [
+   51.4,
+   "secánda"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

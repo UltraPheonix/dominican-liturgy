@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1144,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "30* COMMUNE Al\n\nIN II. NOCTURNO.\nPsalmus 46.\n\nMNES gentes pláudite máQuibus * jubiláte Deo in\nvoce exsultatiónis.\n\nQuóniam Dóminus excélsus,\nterribilis : * Rex magnus super\nomnem terram.\n\nSubjécit pópulos nobis : * et\ngentes sub pédibus nostris.\n\nElégit nobis  hereditátem\nsuam : * spéciem Jacob, quam\ndiléxit.\n\nAscéndit Deus in jubilo : *\net Dóminus in voce tube.\n\nPsállite Deo nostro, psállite : *\npsállite Regi nostro, psállite.\n\nQuóniam Rex omnis terræ\nDeus : * psállite sapienter.\n\nRegnábit Deus super gentes : * Deus sedet super sedem\nsanctam suam.\n\nPrincipes populórum congregáti sunt cum Dco Abraham : *\nquóniam dii fortes terræ, vehe--\nménter cleváti sunt,\n\nAna, Príncipes populórum\ncongregáti sunt cum Deo\nAbraham.\n\nPsalmus 60.\nXAUDI Deus deprecatiónem\nmeam : * inténde oratióni\nmee.\n\nA finibus terrzs ad te clamávi : * dum anxiarétur cor\nmeum, in petra exaltásti me.\n\nDeduxisti me, quia factus es\nspes mca : * turris fortitudinis\na facie inimici.\n\nInhabitábo in tabernáculo tuo\nin sæcula : * prótegar in velaménto alárum tuárum,\n\nQuóniam tu Deus meus exaudisti oratiónem meam : * dedisti hereditàtem | timéntibus\nnomen tuum.\nM R*\nPOSTOLORUM.\n\nDies super dies regis adji.\ncies : * annos ejus usque in\ndiem generatiónis et eenerationis.\n\nPérmanet in ætérnum in conspéctu Dei : * misericórdiam\net veritátem ejus quis requiret?\n\nSic psalmum dicam nómini\ntuo in sæculum sæculi : * ut\nreddam vota mea de die in\ndiem.\n\nAna.  Dedísti hereditátem\ntiméntibus nomen tuum, Dóminc.\n\nPsalmis 63.\n\nXAUDI Deus oratiónem\nE meam cum déprecor : * a\ntimóre inimici éripe ánimam\nmeam.\n\nProtexisti me a convéntu\nmalignántium:* a multitudine\noperántium iniquitátem.\n\nQuia exacuérunt ut gládium\nlinguas suas : * intendérunt\narcum rem amáram, * ut sagíttent in occultis immaculatum.\n\nSubito sagittábunt eum, et\nnon timébunt : * firmavérunt\nsibi sermónem nequam.\n\nNarravérunt ut abscónderent\nláqueos : * dixérunt : Quis vidébit eos?\n\nScrutáti sunt iniquitates : *\ndefecérunt scrutántes scrutinio.\n\nAccédet homo ad cor altum :*\net exaltábitur Deus.\n\nSagittzee  parvulórum facte\nsunt plage eórum : * et infirmátæ sunt contra eos lingue\neórum. M\n\nConturbáti sunt omnes qui\nvidébant eos : * et timuit omnis\nhomo. J\n\nEt  annuntiavérunt — Opéra\n\nDEUEOm",
+ "chars": 2231,
+ "word_count": 378,
+ "mean_conf": 85.26,
+ "weak_pct": 11.38,
+ "weak_words": [
+  [
+   39.8,
+   "Al"
+  ],
+  [
+   39.2,
+   "Psalmus"
+  ],
+  [
+   48.4,
+   "Quibus"
+  ],
+  [
+   55.8,
+   "gentes"
+  ],
+  [
+   53.9,
+   " hereditátem"
+  ],
+  [
+   20.1,
+   "Dóminus"
+  ],
+  [
+   31.8,
+   "tube."
+  ],
+  [
+   0.0,
+   "sapienter."
+  ],
+  [
+   0.0,
+   "suam."
+  ],
+  [
+   58.3,
+   "vehe--"
+  ],
+  [
+   42.6,
+   "congregáti"
+  ],
+  [
+   63.0,
+   "sunt"
+  ],
+  [
+   26.2,
+   "mee."
+  ],
+  [
+   5.4,
+   "terrzs"
+  ],
+  [
+   44.7,
+   "Deduxisti"
+  ],
+  [
+   55.3,
+   "szecula"
+  ],
+  [
+   3.0,
+   ":"
+  ],
+  [
+   68.1,
+   "hereditàtem"
+  ],
+  [
+   62.7,
+   "|"
+  ],
+  [
+   2.7,
+   "M"
+  ],
+  [
+   0.0,
+   "R€"
+  ],
+  [
+   69.8,
+   "generatiónis"
+  ],
+  [
+   54.5,
+   "eenera-"
+  ],
+  [
+   0.0,
+   "tionis."
+  ],
+  [
+   14.2,
+   "seeculum"
+  ],
+  [
+   0.0,
+   "hereditátem"
+  ],
+  [
+   8.0,
+   "Dó-"
+  ],
+  [
+   42.4,
+   "oratiónem"
+  ],
+  [
+   67.8,
+   "multitüdine"
+  ],
+  [
+   40.5,
+   "sagít-"
+  ],
+  [
+   40.7,
+   "occültis"
+  ],
+  [
+   45.1,
+   "immacula-"
+  ],
+  [
+   55.7,
+   "iniquitates"
+  ],
+  [
+   59.0,
+   "scruti-"
+  ],
+  [
+   35.9,
+   "nio."
+  ],
+  [
+   30.9,
+   "Sagittzee"
+  ],
+  [
+   47.5,
+   " parvulórum"
+  ],
+  [
+   22.7,
+   "facte"
+  ],
+  [
+   0.0,
+   "plage"
+  ],
+  [
+   55.0,
+   "lingue"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

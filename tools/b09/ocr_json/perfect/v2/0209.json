@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 209,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "DOMINICA AD\n\nBenedicti vos a Dómino, * qui\nfecit caelum, et terram.\nColum caeli Dómino : * terram autem dedit filiis hómi-\n\nnum.\n\nNon mórtui laudábunt te Dómine : * nequc omnes, qui descéndunt in inférnum.\n\nSed nos qui vivimus, benedicimus Dómino, * ex hoc nunc\net usque in sæculum.\n\nAna. Nos qui vivimus, benedicimus Dómino.\n\n* Tempore Resurrectionis ad\nVesperas Dominicis diebus\nsuper omnes Psalmos dicatur\nhec sola Ana : Alleluia, alleluia, alleláia, allelàia.\n\nIN DOMINICIS ADVENTUS :\nCapitulum. Jer. 23.\nCCE dies véniunt, dicit Dóminus, et suscitábo David\ngermen justum : et regnaábit rex, et sápiens erit : et\nfáciet judicium et justítiam in\nterra.\n\nHymnus.\nC ONDITOR alme siderum,\nætérna lux credéntium,\nChriste Redémptor ómnium,\nExáudi preces supplicum,\nQuir cóndolens intéritu\nMortis períre saeculum,\nSalvásti mundum lánguidum,\nDonans reis remédium.\nVERGENTE mundi véspere,\nUti sponsus de thálamo,\nEgréssus honestíssima\nVirginis matris cláusula.\nCujus forti poténtiae\nGenu curvántur ómnia,\nCaeléstia, terréstria,\nNutu faténtur subdita.\n, T& deprecámur ágie,\nVenture judex sæculi,\n\nConsérva nos in témpore\nHostis a telo perfidi.\nLaus, honor, virtus, glória\nDeo Patri, et Filio,\nSancto simul Paraclito,\nIn sempitérna sæcula.\nAmen.\n\nV. Roráte caeli désuper, et\nnubes pluant justum, Ej. Aperiátur terra, et gérminet Salvatórem.\n\nAB OCTAVA EPIPHANLE\nAD QUADRAGESIALAM\nET AD OCTAVA TRINITATIS\nAD ADVENTUM :\n\nCapitulum. 2. Thess. 3.\n\nOMINUs dirigat corda et\ncórpora nostra in caritáte\nDei, et patiéntia Christi.\n\nHymnus,\n\nucis Creátor óptime,\nLucem diérum próferens,\nPrimórdiis lucis novæ\nMundi parans originem :\n\nQui mane junctum vésperi\nDiem vocári praecipis : :\nTetrum chaos illábitur,\n\nAudi preces cum fiétibus.\n\nNE mens graváta crimine\nVitæ sit exsul munere :\n\nDum nil perénne cógitat,\nSeséque culpis illigat.\n\nC.ELORUM pulset intimum,\nVitále tollat praemium :\nVitémus omne nóxium,\nPurgémus omne péssimum.\n\nPRAESTA Pater piíssime,\nPatrique compar Unice,\n\nCum Spiritu Paráclito,\nRegnans per omne sseculum.\nAmen,\nV. Dirigátur Dómine orátio\nmea. KR. Sicut incénsum in conspéctu tuo.",
+ "chars": 2086,
+ "word_count": 328,
+ "mean_conf": 87.76,
+ "weak_pct": 9.76,
+ "weak_words": [
+  [
+   15.1,
+   "DOMINICA"
+  ],
+  [
+   39.7,
+   "Colum"
+  ],
+  [
+   37.3,
+   "caeli"
+  ],
+  [
+   37.5,
+   "*"
+  ],
+  [
+   52.8,
+   "alleláia,"
+  ],
+  [
+   56.6,
+   "allelàia."
+  ],
+  [
+   46.6,
+   "CCE"
+  ],
+  [
+   8.1,
+   "regnaá-"
+  ],
+  [
+   63.9,
+   "siderum,"
+  ],
+  [
+   65.9,
+   ","
+  ],
+  [
+   65.9,
+   "T&"
+  ],
+  [
+   66.3,
+   "szeculi,"
+  ],
+  [
+   30.7,
+   "szecula."
+  ],
+  [
+   62.0,
+   "V."
+  ],
+  [
+   61.6,
+   "caeli"
+  ],
+  [
+   28.1,
+   "Ej."
+  ],
+  [
+   62.9,
+   "AD"
+  ],
+  [
+   58.6,
+   "AD"
+  ],
+  [
+   8.6,
+   "novze"
+  ],
+  [
+   47.5,
+   "praecipis"
+  ],
+  [
+   66.5,
+   "fiétibus."
+  ],
+  [
+   63.7,
+   "NE"
+  ],
+  [
+   52.6,
+   "crimine"
+  ],
+  [
+   54.2,
+   "illigat."
+  ],
+  [
+   0.0,
+   "C.ELORUM"
+  ],
+  [
+   53.9,
+   "intimum,"
+  ],
+  [
+   34.4,
+   "Vitále"
+  ],
+  [
+   62.0,
+   "PRAESTA"
+  ],
+  [
+   62.7,
+   "piíssime,"
+  ],
+  [
+   68.5,
+   "Spiritu"
+  ],
+  [
+   2.6,
+   "sseculum."
+  ],
+  [
+   13.9,
+   "KR."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.9
+}

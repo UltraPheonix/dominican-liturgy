@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 731,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "*\nSS. QUINQUE VULN\n\na\nAnnuntiavérunt cœli justí-|\niam ejus : * et vidérunt omnes\nópuli glóriam ejus. .\nConfundántur omnes, qui\nadórant sculptilia : * et qui\ngloriantur in simulácris suis.\nAdoráte eum omnes Angeli\nejus: * audivit, et lætáta est\nSion.\n\nEt exsultavérunt filie ]Jude, * propter judicia tua Dómine :\n\nQuóniam tu Dóminus altis.\nsimus supér omnem terram :\nnimis exaltátus es super omnes\ndeos.\n\nQui diligitis Dóminum, odíte\nmalum ; * custódit Dóminus\nánimas sanctórum suórum, de\nmanu peccatóris liberábit eos.\n\nLux orta est justo, * et rectis\ncorde lætitia.\n\nLætámini justi in Dómino: *\net confitémini memóriæ sanctificatiónis ejus.\n\nAua. His plagátus sum in\ndomo eórum, qui me diligébant.\n\nPsalmus 97.\nCantate Dómino cánticum\nnovum : * quia mirabília\nfecit.\n\nSalvávit sibi déxtera ejus : *\net bráchium sanctum ejus.\n\nNotum fecit Dóminus salutáre suum : * in conspéctu\n&éntium  revelávit justitiam\nSuam,\n\nRecordátus est misericórdiæ\nsue, * et veritátis suce dómui\nIsrael,\n\nVidérunt omnes términi terre * salutáre Dei nostri.\n\nJubiláte Deo omnis terra : *\ntedtote, et exsultáte, et psál-\n\ne.\n\nPsállte Dómino in cithara,\n\nin cíthara et voce psalmi : *i\n\nin tubis ductilibus, et voce tubæ córneae.\n\nJubitáte in conspéctu regis\nDómini : * moveátur mare, et\nplenitudo ejus: * orbis terrárum, et qui hábitant in eo.\n\nFlumina plaudent manu, *\nsimul montes exsultábunt a\nconspéctu Dómini : * quóniam\nvenit judicáre terram.\n\nJudicábit orbem terrárum in\njustítia, * et pópulos in æquitáte.\n\nAua. In amaritudine sermo\nmeus est, et manus plage\nmeæ aggraváta est super gémitum meum.\n\nY. Ipse vulnerátus est propter iniquitátes nostras. Ey. Attritus est propter scélera nostra.\n\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio vij. Cap. 19.\n\nN illo témpore : Sciens Jesus\nI quia ómnia consummáta\nsunt, ut consummarétur Scriptura, dixit : Sitio. Et réliqua.\n\nHomilia sancti Cyrilli\nEpíscopi Alexandríni.\n\n(Lib. r2. Comment. in Joan.)\n\nuM ab immánibus Judaeis\nomnis in Christum expléta esset impietas, nec quidquam jam ad summam crudelitátem réliquum esset, ad extrémum caro Christi sanctissima próprium quiddam ac\nnaturále rursus pátitur. Multis\nenim, ac. váriis dolóribus exsiccáta, siti torquétur. Graves\nsiquidem dolóres magnam ad\nsitim commovéndam vim habent, naturáli quodam et\ninexplicábili calóre humidum\nconsuméntes, et igneis ardóribus præcórdia uréntes,",
+ "chars": 2358,
+ "word_count": 396,
+ "mean_conf": 88.34,
+ "weak_pct": 8.33,
+ "weak_words": [
+  [
+   2.7,
+   "€"
+  ],
+  [
+   25.1,
+   "a"
+  ],
+  [
+   40.3,
+   "cceli"
+  ],
+  [
+   42.1,
+   "justí-|"
+  ],
+  [
+   0.0,
+   "iam"
+  ],
+  [
+   47.5,
+   ":"
+  ],
+  [
+   50.4,
+   "."
+  ],
+  [
+   0.0,
+   "gloriantur"
+  ],
+  [
+   59.1,
+   "]Ju-"
+  ],
+  [
+   22.9,
+   "altis."
+  ],
+  [
+   61.1,
+   ";"
+  ],
+  [
+   45.5,
+   "lzetitia."
+  ],
+  [
+   52.4,
+   "Lztámini"
+  ],
+  [
+   42.2,
+   "táre"
+  ],
+  [
+   45.8,
+   "&éntium"
+  ],
+  [
+   63.6,
+   " revelávit"
+  ],
+  [
+   39.4,
+   "misericórdize"
+  ],
+  [
+   67.0,
+   "sue,"
+  ],
+  [
+   15.1,
+   "tedtote,"
+  ],
+  [
+   68.6,
+   "Psállte"
+  ],
+  [
+   9.3,
+   "cithara,"
+  ],
+  [
+   0.0,
+   "*i"
+  ],
+  [
+   59.7,
+   "VERUM"
+  ],
+  [
+   38.4,
+   "D."
+  ],
+  [
+   59.4,
+   ":"
+  ],
+  [
+   59.4,
+   "*"
+  ],
+  [
+   59.5,
+   "Sitio."
+  ],
+  [
+   45.4,
+   "Homilia"
+  ],
+  [
+   47.0,
+   "Judaeis"
+  ],
+  [
+   57.4,
+   "ac."
+  ],
+  [
+   68.0,
+   "váriis"
+  ],
+  [
+   62.6,
+   "siquidem"
+  ],
+  [
+   68.8,
+   "igneis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

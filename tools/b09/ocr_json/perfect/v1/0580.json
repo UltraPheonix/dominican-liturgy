@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 580,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "494 FERIA IV. INFRA HE\n\nPsalmus r2.\n[souEQuo Dómine oblivisceris me in finem? *\n\nUsquequo avértis fáciem tuam\n\na me?\n wámdin ponam consilia in\nánima mea, * dolórem in corde\nmeo per diem ?\n\nUsquequo exaltábitur inimícus meus super me, * réspice,\net exáudi me Dómine Deus\nmeus.\n\nIllumina óculos meos ne un.\nquam obdórmiam in morte :\nnequándo dicat inimicus meus :\nPraeválui advérsus eum.\n\nQui tribulant me, exsultábunt\nsi motus fuero : * ego autem\nin misericórdia tua sperávi.\n\nExsultábit cor meum in salutári tuo : * cantábo Dómino\nqui bona tríbuit mihi : * et.\npsallam nómini Dómini altissimi.\n\nPsalmus r3.\n\nIXIT insípiens in corde\nsuo : * Non est Deus.\nCorrupti sunt, et abominábiles facti sunt in studiis suis : *\nnon est qui fáciat bonum, non\n\nest usque ad unum.\n\nDóminus de calo prospéxit\nsuper filios hóminum, * ut\nvídeat si est intélligens, aut\nrequirens Deum.\n\nOmnes declinavérunt, 9 simul inutiles facti sunt : * non\nest qui fáciat bonum, non est\nusque ad unum.\n\nSepulcrum patens est guttur\neórum : * linguis suis dolóse\nagébant, * venénum áspidum\nsub lábiis eórum.\n\nQuorum os maledictióne et\namaritudine plenum est ;: *\nvelóces pedes eórum ad effundéndum sánguinem.\nBDOMADAM PASCH,E,\n\n\" EIE ———\n\nContrítio et infelicitas in vii;\neórum, * et viam pacis noy\ncognovérunt : * non est timor\nDei ante óculos eórum.\n\nNonne cognóscent omnes qui\n\noperantur miquitàtem, * qui\ndévorant plebem meam sicut\nescam panis?\n\nDóminum non invocavérunt,*\nillic trepidavérunt timóre, ubi\nnon erat timor.\n\nQuóniam Dóminus in generatióne justa est, consilium\ninopis confudistis : * quóniam\nDóminus spes ejus est.\n\nQuis dabit ex Sion salutáre\nIsrael? * cum avérterit Dóminus captivitátem plebis sum,\nexsultábit Jacob, et lætàbitur\nIsracl,\n\nAtia. Surréxit Christus, et\nilláxit pópulo suo, quem redémit sánguine suo, alleluia.\n\nY. Surréxit Dóminus de se\npulcro, alleluia. Ez. Qui pro\nnobis pepéndit in ligno, alleluia.\n\n7 Hic Y. dicatur in Nocturno\nFeriæ iv, et Sabbati usque ad\nAscensionem, cum de Tempore agitur.\n\nLéctio sancti Evangelii\nsecundum Joánnem.\nLectio j. Cap. 21.\n\nN illo témpore : Manifestávit\nI se iterum Jesus discipulis ad\nmare Tiberiíadis. Manifestavlt\nautem sic : Erant simul Simon\nPetrus, et Thomas, qui dicitur\nDidymus. Et réliqua.\nHomilía sancti Gregórii Papa.\n\n(Hom. 24. in Evang.)\nECTIO sancti Evangélii, qu&\nmodo in vestris áuribus lecta est, fratres caríssimi, que\nstióne ánimum pulsat : sed pusatióne sua vim discretionb\nbi —ÓÀÀ",
+ "chars": 2437,
+ "word_count": 415,
+ "mean_conf": 88.7,
+ "weak_pct": 7.95,
+ "weak_words": [
+  [
+   54.3,
+   "[souEQuo"
+  ],
+  [
+   42.5,
+   "Usquequo"
+  ],
+  [
+   0.0,
+   " wámdin"
+  ],
+  [
+   35.8,
+   "un."
+  ],
+  [
+   53.1,
+   "Dómino"
+  ],
+  [
+   55.5,
+   "IXIT"
+  ],
+  [
+   40.6,
+   "calo"
+  ],
+  [
+   0.0,
+   "filios"
+  ],
+  [
+   52.8,
+   "9"
+  ],
+  [
+   49.6,
+   ";:"
+  ],
+  [
+   68.0,
+   "BDOMADAM"
+  ],
+  [
+   10.6,
+   "PASCH,E,"
+  ],
+  [
+   0.0,
+   "EIE"
+  ],
+  [
+   0.0,
+   "———"
+  ],
+  [
+   44.0,
+   "noy"
+  ],
+  [
+   68.5,
+   "ante"
+  ],
+  [
+   42.7,
+   "miquitàtem,"
+  ],
+  [
+   56.5,
+   "sum,"
+  ],
+  [
+   52.7,
+   "lzetàbitur"
+  ],
+  [
+   58.4,
+   "Isracl,"
+  ],
+  [
+   66.9,
+   "pópulo"
+  ],
+  [
+   67.5,
+   "se"
+  ],
+  [
+   63.0,
+   "Ez."
+  ],
+  [
+   4.9,
+   "7"
+  ],
+  [
+   41.3,
+   "Evangelii"
+  ],
+  [
+   12.8,
+   "discipulis"
+  ],
+  [
+   29.9,
+   "Tiberiíadis."
+  ],
+  [
+   47.4,
+   "Manifestavlt"
+  ],
+  [
+   23.3,
+   "que"
+  ],
+  [
+   51.9,
+   "pu-"
+  ],
+  [
+   63.2,
+   "discretionb"
+  ],
+  [
+   14.5,
+   "bi"
+  ],
+  [
+   0.0,
+   "—ÓÀÀ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

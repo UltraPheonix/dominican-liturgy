@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 500,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "414 DOMINICA IN R.\n\nHzc dicit Dóminus Deus :\nConvertímini ad me, et salvi\néritis. Er. Deo grátias.\n\nKR. ij. Fratres mei elongavérunt se a me : et noti mei\n* Quasi aliéni recessérunt a\nme. Y. Dereliquérunt me próximi mei: et qui me novérunt.\n— Quasi aliéni.\n\nLectio iij.\n\nELIQUI domum meam, diR mísi hereditátem meam :\ndedi diléctam ánimam meam\nin manu inimicórum ejus. Facta est mihi heréditas mea\nquasi leo in silva : dedit contra me vocem, ídeo odívi eam.\nNumquid avis díscolor heréditas mea mihi? Numquid avis\ntincta per totum? Venite, congregámini omnes béstiæ terrae, properáte ad devorándum.\nPastóres multi demolíti sunt\nvíneam meam, conculcavérunt\npartem meam : dedérunt portiónem meam desiderábilem in\ndesértum solitudinis. Hæc dicit Dóminus Deus : Convertiímini ad me, et salvi éritis.\nE. Deo grátias.\n\nE. iij Atténde Dómine ad\nme, et audi voces adversariórum meórum :* Numquid rédditur pro bono malum, quia\nfodérunt fóveam ánimae mex?\nX. Recordáre quod stéterim\nin conspéctu tuo, ut lóquerer\npro eis bonum, et avérterem\nindignatiónem tuam ab cis, —\nNumquid rédditur pro bono\nmalum. RH. Atténde Dómine\nad me. .\n\nIN II. NOCTURNO.\nPsalmi ut in Psalterio, pagg.\n10-13.; super Psalmos sola Ana\nMittens hæc mulier., pag. t3.,\nV. De ore leónis., ibidem.\nAMIS PALMARUM.\n\nSermo sancti Athanási\nEpiscopi.\n(De Passione et Cruce Deminj\n* veteri versione.) —\nLectio iv.\n1 causam discámus, et quam\nOb rem passus fuerit unigé.\nnitus Dei Fílius considerémus.\nnon jam erubescémus, sed mi.\nrábimur bonitátem, humanita.\ntémque ejus, et gloriábimur\nnos quoque, quemádmodum\nPaulus, in cruce. Non enim Dó.\nminus ipse propter seípsum,\nsed nos in illo patiebámur.\nNam hóminum peccátum in.\ngens erat, et hoc malum totum\noccupáverat orbem. Cum autem et ántea. máximum esset,\n[ac paulátim deinde crevísset;\nintolerábile factum est hominibus. Nam et mors in omneset\nin ómnibus inváluit regnándo.\nHN. iv. Conclusit vias meas\ninimícus, insidiátor factus est\nmihi, sicut leo in abscóndito :\nreplévit et inebriávit me amaritudine : deduxérunt in lacum\nmortis vitam meam, et posuérunt lápidem contra me. * Vide\nDómine iniquitátes illórum :\net judica causam ánimæ meg,\ndefénsor vitae meæ. Y. Factus\nsum in derísum omni pópulo\nmeo, cánticum eórum tota die.\n— Vide Dómine.\nLectio v. :\nOMINUS autem noster Immortális et incorruptibilis\nest, et quemádmodum immortális et incorruptibilis est, it\nbonus quoque et humanus\nNam boni patris bonus est stfmo, eóque non dissimulávit\nperíre,quod factum erat; neque\nsustínuit, ut eórum, qua Ipse\ncondíderat, álius fieret dómtnus. Verum cum aspiceret ad\nNE",
+ "chars": 2567,
+ "word_count": 435,
+ "mean_conf": 90.38,
+ "weak_pct": 5.52,
+ "weak_words": [
+  [
+   56.0,
+   "Er."
+  ],
+  [
+   57.0,
+   "KR."
+  ],
+  [
+   61.8,
+   "mei"
+  ],
+  [
+   47.1,
+   "béstiz"
+  ],
+  [
+   59.4,
+   "devorándum."
+  ],
+  [
+   48.8,
+   "Convertií-"
+  ],
+  [
+   68.4,
+   "et"
+  ],
+  [
+   15.1,
+   "mex?"
+  ],
+  [
+   57.7,
+   "RH."
+  ],
+  [
+   32.8,
+   "."
+  ],
+  [
+   45.8,
+   "Athanási"
+  ],
+  [
+   63.9,
+   "versione.)"
+  ],
+  [
+   22.7,
+   "—"
+  ],
+  [
+   68.9,
+   "füerit"
+  ],
+  [
+   64.8,
+   "Fílius"
+  ],
+  [
+   60.5,
+   "considerémus."
+  ],
+  [
+   45.6,
+   "au-"
+  ],
+  [
+   39.6,
+   "ántea."
+  ],
+  [
+   52.5,
+   "[ac"
+  ],
+  [
+   0.0,
+   "meg,"
+  ],
+  [
+   45.3,
+   "Y."
+  ],
+  [
+   64.8,
+   "Ipse"
+  ],
+  [
+   45.0,
+   "dómt-"
+  ],
+  [
+   41.9,
+   "NE"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.55
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 111,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "AD PRF\n\nBonum est speráre in Dómino, * quam speráre in principi- |:\nbus. [\n\nOmnes gentes circuiérunt\nme : * et in nómine Dómini |:\nquia ultus sum in eos. :\n\nCircumdántes | circumdedérunt me : *etin nómine Dómini quia ultus sum in eos.\n\nCircumdedérunt me sicut\napes, Vet exarsérunt sicut ignis\nin spinis : * et in nómine Dómini quia ultus sum in eos.\n\nImptilsusevérsussum ut cáderem: * et Dóminus suscépit me.\n\nFortitudo mea, et laus mea\nDóminus : * et factus est mihi\nin salutem.\n\nVox exsultatiónis, et salutis *\nin tabernáculis justórum.\n\nDéxtera Dómini fecit virtutem : * déxtera Dómini exaltávit me, * déxtera Dómini\nfecit virtutem.\n\nNon móriar, sed vivam : * et\nnarrábo ópera Dómini.\n\nCastígans castigávit me Dóminus : * et morti non trádidit\nme.\n\nAperíte mihi portas justítiæ, * ingréssus in eas confitébor Dómino : * hæc porta Dómini, justi intrábunt in eam.\n\nConfitébor tibi quóniam exaudísti me : * et factus es mihi in salutem.\n\nLápidem, quem reprobavérunt ædificántes : * hic. factus\nest in caput ánguli.\n\nA Dómino factum est istud : *\net est mirábile in óculis nostris.\n\nHæc est dies, quam fecit Dóminus : * exsultémus, et lætémur in ea.\n\nO Dómine salvum me fac, o\nDómine bene prosperáre : *\n\nbenedictus qui venit in nómine\nDómini.\n\nBenedíximus vobis de domo\nDómini : * Deus Dóminus, et\nilluxit nobis.\n\nConstituite diem soléóémnem in\ncondénsis, * usque ad cornu\naltáris.\n\nDeus meus es tu, et confitébor\ntibi : * Deus meus es tu, et\nexaltábo te.\n\nConfitébor tibi quóniam exaudísti me : * et factus es mihi\nin salutem.\n\nConfitémini Dómino quóniam\nbonus :* quóniam in sæculum\nmisericórdia ejus.\n. Psalmus Deus Deus meus, ad\nte de luce vigilo cum ceteris,\nut in aliis Dor&inicis, pag. 18. et\nsequentibus.\n\nSuper Psalmos Antiphonae\nquinque propriæ suis locis notatze.\n\nAD PRETIOSA.\nFinitis quæ de Martyrologio\nronuntianda sunt, et responso\neo grátias., dicatur Pretiósa.\nhoc modo :\n\ny. Pretiósa est in conspéctu\nDómini. &. Mors Sanctórum\nejus.\n\nOratio absque Orémus.\n\npris María et omues San-\n\ncti intercédant pro nobis ad\n\nDóminum : ut mereámur ad-\n\njuvári ab eo, qui vivitet regnat\n\nper ómnia sæcula sæculórum.\nER. Amen.\n\ny. Deus in adjutórium meum\n\nlinténde. K. Dómine ad adjuvándum me festína.\n\n.| Hic Y. Deus in adjutórium.\ncum NH. Dómine ad adjuván-\n\ndum. ter dicatur.\n\nDeinde Glória Patri... Sicut\n\n.lerat... Kyrie eléison. Christe\neléison. Kyrie eléison. Pater",
+ "chars": 2374,
+ "word_count": 429,
+ "mean_conf": 89.61,
+ "weak_pct": 7.93,
+ "weak_words": [
+  [
+   67.2,
+   "PRF"
+  ],
+  [
+   49.1,
+   "["
+  ],
+  [
+   44.3,
+   ":"
+  ],
+  [
+   51.5,
+   "|"
+  ],
+  [
+   56.3,
+   ":"
+  ],
+  [
+   61.9,
+   "|"
+  ],
+  [
+   67.5,
+   "Circumdedérunt"
+  ],
+  [
+   46.4,
+   "Vet"
+  ],
+  [
+   50.3,
+   "Imptilsusevérsussum"
+  ],
+  [
+   56.6,
+   "mea"
+  ],
+  [
+   56.6,
+   "|"
+  ],
+  [
+   21.9,
+   "salutis"
+  ],
+  [
+   60.7,
+   "Castígans"
+  ],
+  [
+   64.1,
+   "lzeté-"
+  ],
+  [
+   15.7,
+   "illüxit"
+  ],
+  [
+   28.5,
+   "soléóémnem"
+  ],
+  [
+   20.1,
+   "meus"
+  ],
+  [
+   20.1,
+   "es"
+  ],
+  [
+   50.1,
+   "confitébor"
+  ],
+  [
+   19.1,
+   "|."
+  ],
+  [
+   37.8,
+   "Dor&inicis,"
+  ],
+  [
+   55.5,
+   "tatze."
+  ],
+  [
+   17.0,
+   "quee"
+  ],
+  [
+   0.0,
+   "&."
+  ],
+  [
+   50.5,
+   "pris"
+  ],
+  [
+   69.1,
+   "|juvári"
+  ],
+  [
+   69.6,
+   "szeculórum."
+  ],
+  [
+   32.2,
+   "ER."
+  ],
+  [
+   53.8,
+   "K."
+  ],
+  [
+   13.5,
+   "NH."
+  ],
+  [
+   17.1,
+   "|"
+  ],
+  [
+   42.7,
+   "||"
+  ],
+  [
+   28.2,
+   ".lerat..."
+  ],
+  [
+   59.9,
+   "Kyrie"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.97
+}

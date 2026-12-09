@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 113,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "AD PR\n\nA SEPTUAGESIMA\nAD QUADRAGESIMAM :\nFerialibus diebus.\n\nAna. Deus exáudi., ut in Ferialibus diebus post Octavam\nEpiphaniæ.\n\nA FERIA SECUNDA POST\nDOMINICA I. QUADRAGESIMA ZE\nAD DOMINICAM IN PASSIONE :\n\nFerialibus diebus.\n\nAna. Vivo ego, dicit Dóminus : nolo mortem peccatóris,\nsed ut magis convertatur, et\nvivat.\n\nA FERTA SECUNDA\nPOST DOMINICAM IN PASSIONE\nAD CENAM DOMINI :\nFerialibus diebus.\nAna. Animæ impiórum fremébant advérsum me : et gravátum est cor meum super eos.\n\nA FERIA SECUNDA POST\nOCTAVAM PASCHJE AD\nASCENSIONEM :\nDominicis et Ferialibus\ndiebus,\nAna.Cognovérunt Dóminum,\nalletuia, in fractióne panis, al-\n\nleluia.\n\n* Antiphonæ in Dominicis et\nFerialibus diebus ad Primam,\nertiam, Sextam et Nonam,\nquie in Psalterio non notantur,\npropriis locis in Officio de\nTempore sunt positae.\nCapitulum. 1. Tim. 1.\nEGI Seculórum immortáli,\net invisibili, soli Deo honor\net glória in sæcula sæculórum.\nAmen. ly, Deo grátias.\n\n7 Capitulum. Regi seculórum. dicatur ad Primam omniIMAM, i\n\nbus Domunicis et festis etiam\ntrium Lectionum, per omnes\nOctavasquando de Octavaagitur, et in Officiis Votivis per\nhebdomadam.  Omittitur ta-\nmen in Cena Domini et in\nHebdomada JPaschz, et in\ndie Animarum.\n\n* Ferialibus vero diebus, nisi\nin Parasceve et Sabbato sancto, dicitur sequens\n\nCapitulum, Zach. 8.\nACEM et veritátem diligite,\nait Dóminus omnipotens.\n\nEj Jesu Christe Fili Dei vivi\n* Miserére nobis. Jesu Christe.\nV. Qui sedes ad déxteram Patris. Miserére nobis. Glória\nPatri. Jesu Christe.\n\ny. Exsurge Dómine ádjuva\nnos. R. Et libera nos propter\nnomen iuum.\n\n* H. Jesu Christe. semper\ndicatur, nisi quando a Dominica in l'assione ad Dominicam in Albis de Tempore agitur, et nisi in die Animarum.\nY. Qui sedes. cum HN Jesu\nChriste. semper dicatur, nisi\nalius X. sit notatus.\n\n* y. Exsurge. semper dicatur, nisi in die Cenæ et deinceps usque ad Dominicam in\nAlbis, et nisi in die Animarum,\n\nDeinde, nisi Preces dicendze\nfuerint, subditur a l'rzelato :\n\nConfiteor Deo omnipoténti, et beátæ Marice semper\n\nVirgini, et beáto Domínico\nPatri nostro, et ómnibus Sanctis, et vobis Fratres : quia\npeccávi nimis cogitatióne, locutióne, ópere et omissióne,\nmea culpa : precor vos oráre\npro me,",
+ "chars": 2181,
+ "word_count": 363,
+ "mean_conf": 88.63,
+ "weak_pct": 9.92,
+ "weak_words": [
+  [
+   69.9,
+   "Epiphanize."
+  ],
+  [
+   0.0,
+   "DOMINICA"
+  ],
+  [
+   0.1,
+   "I."
+  ],
+  [
+   0.1,
+   "QUADRAGESIMA"
+  ],
+  [
+   46.4,
+   "convertatur,"
+  ],
+  [
+   67.2,
+   "Animz"
+  ],
+  [
+   62.9,
+   "alletüia,"
+  ],
+  [
+   50.3,
+   "ertiam,"
+  ],
+  [
+   45.2,
+   "quie"
+  ],
+  [
+   59.8,
+   "Officio"
+  ],
+  [
+   60.0,
+   "positae."
+  ],
+  [
+   56.1,
+   "1."
+  ],
+  [
+   34.1,
+   "Seculórum"
+  ],
+  [
+   59.3,
+   "szeculórum."
+  ],
+  [
+   55.7,
+   "ly,"
+  ],
+  [
+   70.0,
+   "Capitulum."
+  ],
+  [
+   41.7,
+   "seculó-"
+  ],
+  [
+   22.6,
+   "IMAM,"
+  ],
+  [
+   68.0,
+   "i"
+  ],
+  [
+   51.1,
+   "Domunicis"
+  ],
+  [
+   45.2,
+   " Omittitur"
+  ],
+  [
+   57.7,
+   "|men"
+  ],
+  [
+   62.2,
+   "JPaschz,"
+  ],
+  [
+   66.2,
+   "Capitulum,"
+  ],
+  [
+   26.1,
+   "V."
+  ],
+  [
+   60.7,
+   "R."
+  ],
+  [
+   36.8,
+   "libera"
+  ],
+  [
+   15.7,
+   "*"
+  ],
+  [
+   69.9,
+   "Do-"
+  ],
+  [
+   61.9,
+   "l'assione"
+  ],
+  [
+   69.9,
+   "HN"
+  ],
+  [
+   65.3,
+   "X."
+  ],
+  [
+   52.4,
+   "ad"
+  ],
+  [
+   67.9,
+   "Animarum,"
+  ],
+  [
+   40.6,
+   "Marice"
+  ],
+  [
+   24.5,
+   "Patri"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 430,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "349 DOMINICA XV. POST !\n\nLectio v.\n\nT ne quis supergrediátur,\nE neque circumvéniat in negótio fratrem suum : quóniam\nvindex est Dóminus de his\nómnibus, sicut prædiximus vobis, et testificáti sumus. Non\nenim vocávit nos Deus in immundítiam, sed in sanctificatiónem. Itaque qui hrec spernit, non hóminem spernit, sed\nDeum : qui étiam dedit Spíritum suum sanctum in nobis.\n\nLectio vj.\n\nE caritáte autem fraterni-\n\ntátis. non necésse habémus scribere vobis : ipsi enim\nvas a Deo didicístis ut diligátis invicem. Etenim illud fàcitis in omnes fratres in univérsa Macedónia, Rogámus\nautem vos fratres ut abundétis magis, et óperam detis ut\nquiéti sitis, et ut vestrum negótium agátis, et operémini\nmánibus vestris, sicut praecépimus vobis : et ut honéste ambulétis ad eos, qui foris sunt :\net nullius áliquid desiderétis.\n\nIN IIL. NOCTURNO.\n\nLéctio sancti Evangelii\n\nsecundum Matthæum.\n\nLectio vij. Cap. 22.\n\nD illo témpore : Accessérunt\n\nad Jesum Pharisei : et interrogàvit eum unus ex eis\n\nLegis doctor, tentans eum :\n\nMagister, quod est mandátum\n\nmagnum in Lege? Et réliqua.\n\nHomilía sancti Joánnis\n\nChrysóstomi.\n\n(In divers, Matth. loc. Hom. 16.)\nONVENERUN'T, ut multitudine víncerent, quem ra-\n\ntióne superáre non póterant.\n\nÀ veritáte nudos se esse proOCTAVAM TRINITATIS,\n\nféssi sunt, qui multitudine sc\narmavérunt. Dicébant enim\napud se : Unus loquátur pro\nómnibus, et omnes loquámur\nper unum : ut si quidem vice.\nrit, omnes videámur victóres;\nsi autem victus fuerit, vel solus\nvideátur confusus. O Pharisaei,\nqui ómnia propter hómines\ncogitatis, et fácitis! Primum\nquidem veniéntes cum uno,\nvincéndi estis per unum.\nLectio viij.\n\nAMEN fputátis, quia uno\n\nvicto, hómines non intél.\nligant omnes vos victos. Numquid consciéntiæ vestrae non\nséntiunt se esse confusas? Levis enim est consolátio, qui in\nseipso confusus est, quod ab\náliis ignorátur, Magister, quod\nest mandátum magnum in\nLege? Magistrum vocat, cujus\nnon vult esse discípulus, Simplicissimus  interrogátor, et\nmaligníssimus insidiátor : de\nmagno mandáto intérrogal,\nqui nec minimum obsérvat :\nille enim debet interrogáre de\nmajóri justitia, qui jam minórem implévit.\n\nLectio ix.\n\nOMINUS autem sic eum\nreprehéndit, ut interrogatiónis ejus fictam consciéntiam statim primo respónso\npercuteret, dicens : Diliges\nDóminum Deum tuum ex toto\ncorde tuo : id est, non sicut\ntu, qui devotiónem osténdis In\nore, et fraudem meditàáris n\ncorde. Magnum autem, et mr\nnimum  mandátum dicimus,\nquantum ad dignitátem man-\n\ndatórum, non quantum ad ut\n\nlitàtem. Alióquin utílitas ómnium mandatórum una est; et\n\nómnia mandáta, quæ unum",
+ "chars": 2577,
+ "word_count": 426,
+ "mean_conf": 89.9,
+ "weak_pct": 6.81,
+ "weak_words": [
+  [
+   68.6,
+   "supergrediátur,"
+  ],
+  [
+   0.0,
+   "hrec"
+  ],
+  [
+   68.9,
+   "tátis."
+  ],
+  [
+   69.6,
+   "Macedónia,"
+  ],
+  [
+   43.9,
+   "praecé-"
+  ],
+  [
+   39.7,
+   "IIL."
+  ],
+  [
+   63.9,
+   "D"
+  ],
+  [
+   32.0,
+   "terrogàvit"
+  ],
+  [
+   42.5,
+   "Joánnis"
+  ],
+  [
+   62.7,
+   "confüsus."
+  ],
+  [
+   5.3,
+   "Pharisaei,"
+  ],
+  [
+   61.9,
+   "cogitatis,"
+  ],
+  [
+   66.1,
+   "uno,"
+  ],
+  [
+   66.1,
+   "|"
+  ],
+  [
+   67.7,
+   "unum."
+  ],
+  [
+   20.5,
+   "fputátis,"
+  ],
+  [
+   68.6,
+   "intél."
+  ],
+  [
+   58.8,
+   "ignorátur,"
+  ],
+  [
+   37.6,
+   "Magister,"
+  ],
+  [
+   64.7,
+   "Magistrum"
+  ],
+  [
+   52.2,
+   "discípulus,"
+  ],
+  [
+   67.6,
+   "obsérvat"
+  ],
+  [
+   42.4,
+   "meditàáris"
+  ],
+  [
+   68.2,
+   "n"
+  ],
+  [
+   48.6,
+   "mr"
+  ],
+  [
+   15.4,
+   "dicimus,"
+  ],
+  [
+   64.1,
+   "litàtem."
+  ],
+  [
+   66.0,
+   "et"
+  ],
+  [
+   0.0,
+   "ómnia"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.52
+}

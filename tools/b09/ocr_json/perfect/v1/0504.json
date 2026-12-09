@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 504,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "418 FERIA 1l. MAJOE\n\nX. Ne perdas cum ímpiis\nDeus ánimam meam. Hy. Et\ncum viris sánguinum vitam\nmeam.\n\nAD NONAM.\n\nAna. Occurrunt turbæ cum\nflóribus et palmis Redemptóri\nÓóbviam, et victóri triumphánti\ndigna dant obséquia : Fílium\nDei ore gentes praedicant, et\nin laudem Christi voces tonant\nper nubila : Hosánna!\n\nCapitulum. Jerem. 17.\nONFUNDANTURQqui me persequuntur, et non confundar ego : páveant illi, et\nnon páveam ego : induc super\neos diem afflicuónis, et duplici\ncontritióne cóntere eos, Dómine Deus noster.\n\nE. Principes persecuti sunt\nme gratis, et a verbis tuis formidàávit cor meum : *Lætábor\negosuper elóquia tua. y', Quasi\nqui invénit spólia multa. Lætábor ego. Ry. Principes.\n\nY. Eripe me de inimícis meis\nDeus meus. Hy Et ab insurgéntibus in me líbera me.\n\nAD VESPERAS.\n\nAntiphonæ super Psalmos et\nPsalmi ut in Dominicis per annum, pag. 124.\n\nCapitulum Tu autem Dómine\nSábaoth., HymnusVexilla Regis pródeunt. et Y. Eripe me\nDómine., pag. 128.\n\nAd Magnificat Ana. Coepérunt omnes turbae descendéntium gaudéntes laudáre Deum\nvoce magna super ómnibus,\nquas víderant, virtutibus, dicéntes : Benedíctus, qui venit\nrex in nómine Dómini : pax in\ncælo, et glória in excélsis.\nRIS HEBDOMADA.\n\nMis ci\n\nOratio.\nOmnipotens sempitérne\nDeus, qui, humáno géne.\nri ad imitándum humilitátis\nexémplum, Salvatórem no.\nstrum carnem sumere, et cru.\ncem subire fecísti; concéde pro.\npítius : ut et patiéntiæ ipsius\nhabére documénta, et resurre.\nctiónis consórtia mereámur.\nPer eumdem Dóminum.\nAd Memoriam de B. Maria V.:\nAna. Regáli ex progénie María exórta refulget : cujus précibus nos adjuvári mente et\nspíritu devotíssime póscimus,\nY. Ora pro nobis sancta Dei\nGénitrix. ER. Ut digni efficiámur promissiónibus Christi.\nOratio.\nROTEGE Dómine fámulos\ntuos subsídiis pacis : et\nbeátæ Maríæ semper Vírginis\npatrociniis confidéntes a cun\nctis hóstibus redde securos.\nPer Dóminum.\nAD LITANIAS SANCTORUM.\nHodie post Completorium, a\nFratribus genuflexis usque ad\nultimam Orationem Deus à\nquo sancta desidéria. inclusive, dicatur in Choro Psalmus\nDeus in adjutórium meum inténde. (addito Glória Patri.)\ncum Litaniis Sanctorum, Precibus, Versiculis et Orationtbus, ut pagg. 156-159. notatum est. \"\n* Qui autem tunc non fuerint\nin Choro ad ea recitanda mt\nnime teneantur.\n\nFERIA SECUNDA.\n\nAD MATUTINUM.\nInvitatorium. Adorémus Dóminum, * Qui nos redémit pct\n\nCrucem. p",
+ "chars": 2353,
+ "word_count": 386,
+ "mean_conf": 89.83,
+ "weak_pct": 8.55,
+ "weak_words": [
+  [
+   65.0,
+   "MAJOE"
+  ],
+  [
+   66.7,
+   "ímpiis"
+  ],
+  [
+   67.4,
+   "Hy."
+  ],
+  [
+   18.2,
+   "Ana."
+  ],
+  [
+   31.3,
+   "turbee"
+  ],
+  [
+   52.4,
+   "Óóbviam,"
+  ],
+  [
+   60.8,
+   "17."
+  ],
+  [
+   58.6,
+   "ONFUNDANTURQqui"
+  ],
+  [
+   40.9,
+   "afflicüónis,"
+  ],
+  [
+   66.6,
+   "E."
+  ],
+  [
+   0.0,
+   "Principes"
+  ],
+  [
+   34.8,
+   "midàávit"
+  ],
+  [
+   47.3,
+   "*Lzetábor"
+  ],
+  [
+   63.9,
+   "y',"
+  ],
+  [
+   45.1,
+   "Lze-"
+  ],
+  [
+   63.0,
+   "Ry."
+  ],
+  [
+   28.7,
+   "Principes."
+  ],
+  [
+   68.9,
+   "Hy"
+  ],
+  [
+   49.9,
+   "Aia."
+  ],
+  [
+   49.3,
+   "HEBDOMADA."
+  ],
+  [
+   35.3,
+   "Mis"
+  ],
+  [
+   51.4,
+   "ci"
+  ],
+  [
+   65.7,
+   "no."
+  ],
+  [
+   62.6,
+   "pítius"
+  ],
+  [
+   69.5,
+   "ctiónis"
+  ],
+  [
+   66.6,
+   "póscimus,"
+  ],
+  [
+   60.2,
+   "Dei"
+  ],
+  [
+   7.8,
+   "ER."
+  ],
+  [
+   7.8,
+   "Ut"
+  ],
+  [
+   53.7,
+   "Vírginis"
+  ],
+  [
+   69.0,
+   "patrociniis"
+  ],
+  [
+   41.4,
+   "pct"
+  ],
+  [
+   3.3,
+   "p"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

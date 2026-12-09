@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 255,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "PER OCTAVAM S\nRP\nLectio ij.\nNCURREPBAT autem et\nmultitudo vicinárum civitátum Jerusalem, afferéntes\nvegros, *t vexátos a spirítibus\nimmundis : qui curabántur omnes, Exsurgens autem princeps\nsacerdótum, et omnes, qui cum\nillo erant (quæ est haeresis Sad-\nducaeórum), repléti sunt zelo :\net injecérunt manus in. Apóstolos, et posuérunt eos in\ncustódia publica.\n1 Si in hac Feria secunda et\nsequentibus aliis duabus contigerit fieri Officium de aliquo\nSancto non habente Lectiones\nproprias aut de Communi in\nprimo Nocturno, legantur duce\nLectiones de Feria; et tertia\nerit prima ex illis quæ habentur in. Communi Sanctorum\npro primo Nocturno de Scriptura.\n\nSermo sancti Leónis Papae.\n(Serm. 2. de P'entecoste.)\nLectio iij.\n\nCU ad intelligéndam digni-\n\ntátem summæ Trinitátis,\ndilectissimi, áciem mentis inténdimus, nihil divérsum in\nilla excelléntia cogitémus\nquia in nullo ab unitáte sua\ndiscrepat Divinitátis esséntia.\nSempitérnum est Patri consempitérni sibi Filii sui esse\nGenitórem, Sempitérnum est\nFilio intemporáliter a Patre\nesse proeénitum. Sempitérnum\nquoque est Spiritui sancto Spíritum esse Patris et Fílii : ut\nnunquam Pater sine Filio,\nnunquam Filius sine Patre,\nnunquam Pater et Fílius fucrint\n\nSine Spiritu sancto ; et ómniUS exsisténtize grádibus ex5. TRINITATIS. 173\n\nclusis, nulla ibi persóna sit\nantérior, nulla postérior.\n\nFERIA TERTIA.\n\nDe Actibus Apostolórum.\nLectio j. Cap. 5.\nU: autem  audiérunt hos\n\nsermónes magistrátus templi, et príncipes sacerdótum,\nambigébant de illis quidnam\nfieret. Advéniens autem quidam nuntiávit eis : Quia ecce\nviri, quos posuístis in cárcerem, sunt in templo stantes, et\ndocéntes pópulum. Tunc ábiit\nmagistrátus cum ministris, et\nadduxit illos sine vi : timébant\nenim pópulum ne lapidaréntur. b ox\n\nLectio ij.\n\nT cum adduxissent illos,\n\nstatuérunt in concilio : et\ninterrogávit eos princeps sacerdótum, dicens : Pracipiéndo\npræcépimus vobis ne docerétis\ntn nómine isto : et ecce repléstis Jerusalem doctrína vestra :\net vultis inducere super nos\nsánguinem hóminis istius, Respóndens autem Petrus, et\nApóstoli, dixérunt : Obedire\nopórtet Deo magis, quam hominibus.\n\nSermo sancti Augustíni\n\nEpiscopi.\n\n(Lib. 3. de Trinitate.)\nLectio iij.\n(Reps sanctam Trinitá-\n\ntem, id est Patrem, et Filium, et Spíritum sanctum\nlunum Deum omnipoténtem,\nunius substántiae, uníus esséntiae, uníus potestátis, Creatórem ómnium creaturárum, a\nquo ómnia, per quem ómnia,\nin quo ómnia. Crédimus Patrem a semetipso, non ab álio :",
+ "chars": 2457,
+ "word_count": 390,
+ "mean_conf": 89.1,
+ "weak_pct": 8.21,
+ "weak_words": [
+  [
+   50.9,
+   "RP"
+  ],
+  [
+   45.9,
+   "NCURREPBAT"
+  ],
+  [
+   68.5,
+   "Jerüsalem,"
+  ],
+  [
+   0.0,
+   "vegros,"
+  ],
+  [
+   67.2,
+   "€t"
+  ],
+  [
+   52.9,
+   "eos"
+  ],
+  [
+   52.8,
+   "1"
+  ],
+  [
+   54.9,
+   "duce"
+  ],
+  [
+   69.3,
+   "in."
+  ],
+  [
+   62.1,
+   "Communi"
+  ],
+  [
+   67.0,
+   "P'entecoste.)"
+  ],
+  [
+   62.5,
+   "Trinitátis,"
+  ],
+  [
+   38.5,
+   "illa"
+  ],
+  [
+   69.6,
+   "a"
+  ],
+  [
+   69.6,
+   "Patre"
+  ],
+  [
+   49.6,
+   "Sine"
+  ],
+  [
+   69.6,
+   ";"
+  ],
+  [
+   49.6,
+   "exsisténtize"
+  ],
+  [
+   36.0,
+   " audiérunt"
+  ],
+  [
+   47.0,
+   "b"
+  ],
+  [
+   40.2,
+   "ox"
+  ],
+  [
+   48.2,
+   "Pracipiéndo"
+  ],
+  [
+   15.4,
+   "przecépimus"
+  ],
+  [
+   69.5,
+   "tn"
+  ],
+  [
+   0.0,
+   "Jerusalem"
+  ],
+  [
+   49.5,
+   "hóminis"
+  ],
+  [
+   67.2,
+   "istius,"
+  ],
+  [
+   0.0,
+   "Episcopi."
+  ],
+  [
+   0.0,
+   "(Reps"
+  ],
+  [
+   32.7,
+   "lunum"
+  ],
+  [
+   52.5,
+   "substántiae,"
+  ],
+  [
+   17.9,
+   "uníus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.45
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 34,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 147.0,
+ "text": "XXX.\n\nCyclus Litt. Dies\nEpact. Dom. mensi\niij e| xjcal |21\nij f| xcd. 22\nj g! ix.cal. (23\n*  |A| viij. eal. b\nXxiX | b, vij. cal. !25»:\n\nxxviij c| vj. cal. |26;\nxNvij| d| v. cal. 27,\n95.xNv] |e| iv.cal. /28\n\nxxv.xxiv| f| iij.cal. |29\nxxiij | g ' Pridie cal. 30\n\nXxij | A|. Calendis | ] '\n\nxxj |b| vj.non. | 2:\nxx c| v.non. | 3\nxix |d| iv. non. | 4!\nxviij | e| iij. non. fy\n\nxvij | f | Prid. non.| 6'*\n\nxvj |g| Nonis | 7l\nXY A| viij. id. | 8t\nxiv |b| vij.id. | 9f\n\nxuj |c| vj.id. |10*\nxj |d| v.id. |l\n\nxj e| iv.id. |12]\nx  |f| ij.id. |l3|s\nix 8| Pridie id. |14,I\n\nviij A| Idibus |l5*\nvij b | xvij. cal.\nYj *| xvj.cal. |17 *\nv d| xv.cal. |18 S\niv *| xiv. cal. |19:S\niij f| xiij. cal. |201*\n\nij B| xij. cal. |21|S\nj A| xj.cal. |22|F\nCALENDARIUM.\n\nis.\n\nS. Matthæi Apostoli et Evangelista. ''otum\n: Duplex. :\niSS. Mauritii et Sociorum MM. Simplex.\n\nS. 'Thecle Virg. feminarum Protomartyris.\n\nDuplex.\n\nB. Mariæ Virg. de Mercede. Totum Duplex.\n'S. 'Thomæ de Villanova Ep. et Conf. Duplex.\n;B. Dalmatii Monerii Conf. O. P. Duplex.\n,SS. Cosmæ et Damiani MM. Simplex.\n\nS. Josephi a Ci tnO Conf. Duplex.\nS. Venceslai Mart. Memoria.\n\nS. Michaelis Archangeli. Totum Duplex.\n\nSS. Hieronymi Presbyteri, Conf. et Eccl.\nDoct. Totum Duplex.\n\nOCTOBER.\n\nDominica in calendis vel prima post calendas\nOctobris. Festivitas SS. Rosarii B. Mariæ\nVirg. Totum Duplex cum Octava Solemni.\n\nSS. Eustachii et Sociorum M M. Duplex.\n\nS. Remigii Ep. et Conf. Memoria.\n\nSS. Angelorum Custodum. ''otum Duplex.\n\nB. Joannis Massias Conf. O. P. Duplex.\n\nS. P. N. Francisci Conf. \"Totum Duplex.\n\nB. Raymundi a Capua Conf. O. P. Duplex.\nSS. Placidi et Sociorum MM. Memoria.\n\nS. Brunonis Conf. Duplex.\n\nOctava S. Michaelis. Simplex.\n\nB. Matthæi Carrerii Conf. O. P. Duplex.\n\nS. Birgittæ Vidus. Simplex.\n\nSS. Dionysii Ep. et Sociorum M M. \"Totum\nDuplex.\n\nS. Ludovici Bertrandi Conf. O. P. Totum\nDuplex.\n\nOctava S. P. N. Francisci. Solemnis.\n\nS. Leodegarii Ep. et Mart. Memoria.\n\nB. Jacobi ab Ulma Conf. O. P. Duplex.\n\nS. Eduardi Regis et Conf. Duplex.\n\nB. Sapdslenes de Panateriis Virg. O. P. Du-\n\nex.\n£ Callisti Papæ et Mart. Memoria.\nS. Teresig Virg. Totum Duplex.\n\nOctava S. Ludovici Bertrandi. Simplex.\n\nS. Luc Evangelist. \"l'otum Duplex.\n\n3. Petri ab Alcantara Conf. Simplex.\n\n*. Marci Pape et Conf. Tres Lectiones.\nSS. Sergii, Bacchi, Marcelli et Apulei MM.\n\nMemoria.\n\nSS. Ursulæ et Sociarum VV, et MM. \"Totum\nDuplex.\n\nB. Petri a Tiferno Conf. O. P. Duplex.\nS. Hilarionis Abbatis. Memoria.",
+ "chars": 2452,
+ "word_count": 446,
+ "mean_conf": 85.01,
+ "weak_pct": 15.7,
+ "weak_words": [
+  [
+   40.7,
+   "xcd."
+  ],
+  [
+   57.5,
+   "g!"
+  ],
+  [
+   59.6,
+   "XxiX"
+  ],
+  [
+   68.5,
+   "vij."
+  ],
+  [
+   68.5,
+   "cal."
+  ],
+  [
+   58.2,
+   "!25»:"
+  ],
+  [
+   51.1,
+   "xxviij"
+  ],
+  [
+   33.0,
+   "|26;"
+  ],
+  [
+   31.6,
+   "d|"
+  ],
+  [
+   40.6,
+   "95.xNv]"
+  ],
+  [
+   40.4,
+   "/28"
+  ],
+  [
+   36.3,
+   "xxv.xxiv|"
+  ],
+  [
+   61.2,
+   "xxiij"
+  ],
+  [
+   57.5,
+   "30"
+  ],
+  [
+   69.2,
+   "Xxij"
+  ],
+  [
+   67.7,
+   "A|."
+  ],
+  [
+   64.3,
+   "]"
+  ],
+  [
+   53.6,
+   "xxj"
+  ],
+  [
+   66.1,
+   "2:"
+  ],
+  [
+   61.5,
+   "|"
+  ],
+  [
+   61.5,
+   "3"
+  ],
+  [
+   1.4,
+   "fy"
+  ],
+  [
+   32.2,
+   "6'*"
+  ],
+  [
+   46.2,
+   "7l"
+  ],
+  [
+   45.5,
+   "XY"
+  ],
+  [
+   0.0,
+   "8t"
+  ],
+  [
+   63.7,
+   "9f"
+  ],
+  [
+   57.6,
+   "xüj"
+  ],
+  [
+   0.0,
+   "|10€"
+  ],
+  [
+   0.0,
+   "|l"
+  ],
+  [
+   52.6,
+   "|12]"
+  ],
+  [
+   68.4,
+   "x"
+  ],
+  [
+   65.3,
+   " |f|"
+  ],
+  [
+   42.6,
+   "ij.id."
+  ],
+  [
+   38.8,
+   "|l3|s"
+  ],
+  [
+   63.0,
+   "8|"
+  ],
+  [
+   63.1,
+   "|14,I"
+  ],
+  [
+   30.6,
+   "|l5€"
+  ],
+  [
+   45.3,
+   "b"
+  ],
+  [
+   45.3,
+   "|"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.04
+}

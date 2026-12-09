@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 150,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "68 FERLA TERTIA A\n\nHomo, cum in honóre esset,\nnon intelléxit : * comparátus\nest juméntis insipiéntibus, et\nsimilis factus est illis.\n\nAna. Auribus percipite, qui\nhabitátis orbem.\n\nPsalmus 49.\n\nDeus deórum Dóminus locutus est :* et vocávit terram.\n\nA solis ortu usque ad occásum : * ex Sion spécies decóris\nejus.\n\nDeus maniféste véniet : *\nDeus noster et non silébit.\n\nIgnis in conspéctu ejus exardéscet : * et in circuitu ejus\ntempéstas válida.\n\nAdvocábitcaelumdesursum :*\net terram discérnere pópulum\nsuum.\n\nCongregáte illi sanctosejus :*\nqui órdinant testaméntum ejus\nsuper sacrificia.\n\nEt annuntiábunt cali justitiam ejus : * quóniam Deus judex est.\n\nAudi pópulus meus, et loquar : * Israel, et testificábor\ntibi : * Deus \"Deus tuus ego\nsum.\n\nNon in sacrificiis tuis árguam\nte : * holocáusta autem tua in\nconspéctu meo sunt semper.\n\nNon accipiam de domo tua\nvitulos : * neque de grégibus\ntuis hircos.\n\nQuóniam meæ sunt omnes ferae silvárum, * juménta in móntibus et boves;\n\nCognóvi ómnia volatilia cæl:* et pulchritudo agri mecum est.\n\nSi esuriero, non dicam tibi : *\nmeus est enim orbis terræ, et\nplenitudo ejus.\n\nNumquid manducábo carnes\n(D MATUTINUM.\n\nx.\n\nA ÁMÁR\ntaurórum? * aut sánguinem\nhircórum potáabo?\n\nImmola Deo sacrifícium lau.\ndis : * et redde Altíssimo vota\ntua.\n\nEt invoca me in die tribula.\ntiónis : * éruam te, et honorificábis me.\n\nPeccatóri autem dixit Deus:*\nQuare tu enárras  justítias\nmeas, et assumis testaméntum\nmeum per os tuum?\n\nTu vero odisti disciplinam :*\net projecisti sermónes meos\nretrórsum :\n\n5i vidébas furem, currébas\ncum eo : * et cum adulteris\nportiónem tuam ponébas.\n\nOstuum abundávit malitia : *\netlinguatua concinnábatdolos.\n\nSedensadvérsus fratrem tuunt\nloquebáris, * et advérsus filium\nmatris tuæ ponébas scándalum : * hzc fecísti, et tácui.\n\nExistimásti iníque quod ero\ntui símilis : * árguam te, &\nstátuam contra fáciem tuan.\n\nIntelligite hæc qui oblivisctmini Deum : * nequándo rapiat, et non sit qui eripiat,\n\nSacrificium laudis honorificábit me : * et illic iter, que\nosténdam illi salutáre Del.\n\nPsalmus 51.\nvip gloriáris in malitia,\nQ qui potens esin iniquitate:\n\nTota die injustítiam cogitavi\nlingua tua : * sicut. novácule\nacuta fecísti dolum.\n\nDilexísti malítiam super benignitátem :* iniquitátem niágis quam loqui æquitátem.\n\nDilexísti ómnia a\nnitatiónis, * lingua dolOSa- ,\nP Sra Deus déstruet t* n\nfinem, * evéllet te, et emere\nbit te de tabernáculo tue :",
+ "chars": 2412,
+ "word_count": 414,
+ "mean_conf": 87.47,
+ "weak_pct": 10.63,
+ "weak_words": [
+  [
+   33.8,
+   "FERLA"
+  ],
+  [
+   47.1,
+   ":*"
+  ],
+  [
+   51.2,
+   "circüitu"
+  ],
+  [
+   53.9,
+   ":*"
+  ],
+  [
+   24.1,
+   "Israel,"
+  ],
+  [
+   59.1,
+   "\"Deus"
+  ],
+  [
+   47.8,
+   "rae"
+  ],
+  [
+   69.4,
+   "*"
+  ],
+  [
+   69.4,
+   "juménta"
+  ],
+  [
+   5.5,
+   "l:*"
+  ],
+  [
+   57.7,
+   "pulchritüdo"
+  ],
+  [
+   26.7,
+   ":"
+  ],
+  [
+   26.7,
+   "*"
+  ],
+  [
+   55.9,
+   "manducábo"
+  ],
+  [
+   62.6,
+   "x."
+  ],
+  [
+   0.0,
+   "A"
+  ],
+  [
+   0.0,
+   "ÁMÁR"
+  ],
+  [
+   26.8,
+   "potáabo?"
+  ],
+  [
+   49.2,
+   "enárras"
+  ],
+  [
+   34.2,
+   " justítias"
+  ],
+  [
+   69.2,
+   ":"
+  ],
+  [
+   69.2,
+   "*"
+  ],
+  [
+   54.9,
+   "tuunt"
+  ],
+  [
+   32.3,
+   "tuze"
+  ],
+  [
+   68.1,
+   "lum"
+  ],
+  [
+   63.0,
+   "hzc"
+  ],
+  [
+   20.2,
+   "ra-"
+  ],
+  [
+   30.5,
+   "Sacrificium"
+  ],
+  [
+   66.5,
+   "honorificá-"
+  ],
+  [
+   59.2,
+   ":"
+  ],
+  [
+   59.2,
+   "*"
+  ],
+  [
+   62.0,
+   "51."
+  ],
+  [
+   55.1,
+   "cogitavi"
+  ],
+  [
+   69.2,
+   "sicut."
+  ],
+  [
+   53.0,
+   "novácule"
+  ],
+  [
+   67.3,
+   "acüta"
+  ],
+  [
+   58.1,
+   ":*"
+  ],
+  [
+   18.9,
+   "niá-"
+  ],
+  [
+   42.9,
+   "a"
+  ],
+  [
+   48.6,
+   "nitatiónis,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.45
+}

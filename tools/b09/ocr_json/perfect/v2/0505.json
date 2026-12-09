@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 505,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "DIE XXX, APRILIS. 5.\n\nMóribus prestans, sápiens\nabunde, diat Au.\nTémperans, fortis, pia, justa,\nprudens,\nJEthera scandis.\nQukM latet virtus facinusque clarum, ;\nQuo nequit dici sánctius per\norbem?\nVulnerum formam  miseráta\nChristi\nExprimis ipsa.\nNAM brevis, mzestae míserzeque vitae\nEt malis cunctis pénitus rcefértze\nFórtiter spernens  pretiósa\nquaeque\nSidera adísti,\nGRATIAS summas habeámus\nomnes\nFilio magni Genitóris almo :\nSpiritum sanctum venerémur,\net sit\nLaus tamen una.\nAmen.\nY. Ora pro nobis beáta Catharína, Jj. Ut digni efficiámur promissionibus Christi.\nAd Magnificat Aa. Virginis\nCatharinae hæc dies est dicáta\nSacris, ut nunquam tantæ sancutátis præstántia mortálium\nmemória excídere queat, et\nCunctis celebérrima perpétuo\nat, Oratio.\nDeus, qui beátæ Cathari-\n-/ nz, virginitátis et patiéntie speciáli privilégio decoráUe, malignántium spirituum\nCertámina víncere, et in amóre\ntut nóminis inconcusse permanere tribuisti : concéde, quæSumus, ut ejus imitatióne, calcàta mundi nequítia et óninium\nostium. superátis insidiis, ad\ntuam secure glóriam transeámus, Per.\n\n* ——\nCATHARIN/E SENENSIS. — 4?3\n\nAD MATUTINUM.\nInvitatorium. Christum Regem regum supplices adorémus: * Qui immortáli glória\nVirginem Senénsem dotávit\nCatharinam.\n\nHymnus.\n\nAUDIBUS Virgo nimis effcrénda\nJure censéris, quóniam triumphos\nm cælórum, probitate mira,\nNacta refulges.\nPrEMIUM sancte (tamen\n\nipsa vitæ\nEt simul munus probitátis almae\n\nAccipis cælo, cumuláta cunctis\nDénique rebus.\nTu gravem, sacris méritis\n\nrefértum,\n\nOrbis exémplar, pietáte plenum\n\nPrædicatórum | veneráta Patrem, :\n\nOrdine fulges.\nNULLA jam rerum plácuit\nvoluptas,\nNatis ornátus, nitor ecce nulus\nCórporis, semper fugiens iníquae\nCármina vitæ.\nSJEPIUS. corpus dómitarns\nacérbe,\nQuam pie flagris cruor hinc et\ninde\nFluxerat rivis, hominumque\ndemum\nCrimina flebas!\nQui per ingéntes variósque\n\nCasus,\n\nOrbe terrárum cruciántur omnes,\n\nQuotque vel curis agitántur\nipsi\n\nUndique diris.",
+ "chars": 1939,
+ "word_count": 294,
+ "mean_conf": 83.11,
+ "weak_pct": 16.67,
+ "weak_words": [
+  [
+   56.0,
+   "XXX,"
+  ],
+  [
+   56.0,
+   "prestans,"
+  ],
+  [
+   17.4,
+   "abunde,"
+  ],
+  [
+   39.0,
+   "Au."
+  ],
+  [
+   56.8,
+   "JEthera"
+  ],
+  [
+   32.9,
+   "QukM"
+  ],
+  [
+   67.9,
+   "facinüs-"
+  ],
+  [
+   30.7,
+   " miseráta"
+  ],
+  [
+   15.3,
+   "mzestae"
+  ],
+  [
+   53.3,
+   "vitae"
+  ],
+  [
+   53.9,
+   "rce-"
+  ],
+  [
+   13.1,
+   " pretiósa"
+  ],
+  [
+   54.1,
+   "Jj."
+  ],
+  [
+   4.8,
+   "promissionibus"
+  ],
+  [
+   31.2,
+   "Aa."
+  ],
+  [
+   1.9,
+   "Catharinae"
+  ],
+  [
+   68.0,
+   "cütátis"
+  ],
+  [
+   25.9,
+   "przestántia"
+  ],
+  [
+   67.6,
+   "Cunctis"
+  ],
+  [
+   0.0,
+   "-/"
+  ],
+  [
+   0.0,
+   "spirituum"
+  ],
+  [
+   55.4,
+   "Certámina"
+  ],
+  [
+   65.9,
+   "in"
+  ],
+  [
+   49.2,
+   "nere"
+  ],
+  [
+   38.0,
+   "tribuisti"
+  ],
+  [
+   65.6,
+   "quze-"
+  ],
+  [
+   57.6,
+   "càta"
+  ],
+  [
+   64.5,
+   "ostium."
+  ],
+  [
+   61.3,
+   "secüre"
+  ],
+  [
+   52.7,
+   "glóriam"
+  ],
+  [
+   26.7,
+   "€"
+  ],
+  [
+   26.7,
+   "——"
+  ],
+  [
+   33.5,
+   "SENENSIS."
+  ],
+  [
+   17.3,
+   "—"
+  ],
+  [
+   31.2,
+   "gem"
+  ],
+  [
+   55.1,
+   "dotávit"
+  ],
+  [
+   69.7,
+   "Hymnus."
+  ],
+  [
+   55.6,
+   "m"
+  ],
+  [
+   48.8,
+   "czelórum,"
+  ],
+  [
+   69.5,
+   "probitate"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.87
+}

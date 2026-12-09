@@ -1,0 +1,108 @@
+{
+ "volume": 2,
+ "pdf_page": 1318,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "204* OFFICIUM IN ELECTION:\nOrémus, Oratio,\n\nzUS, qui corda fidélium\n\nsancti Spiritus illustratió-\n\nne docuisti : da nobis in eódem\n\nSpiritu recta sápere, et de ejus\nsemper consolatióne gaudérc.\nPer Christum Dóminum nostrum, ly. Amen.\n\nDeinde procedatur ad electionem, qua facta, convocato\nCapitulo, et recitato ibi processu coram Fratribus a przedicto Priore breviter et summatim, Cantor incipiat Te\nDeum laudámus., quod Fratres\ndevote prosequentes vadant ad\nChorum, non servato processionis ordine. Duo vero Priores\nProvinciales, qui primum locum tenuerint, unus ad dexteram Magistri, si præsens fuerit,\net alius ad sinistram, ducant\nipsum ante gradum Altaris,\nubi flexis genibus prostratus\nmaneat quousque infra scripta\nOratio terminetur.\n\nFinito Te Deum., immediate\nprimus Prior de duobus pradictis dicat :\n\nY. Salvum fac servum tuum.\nEr. Deus meus sperántem in te.\n\nDóminus vobiscum. R. Et\ncum spíritu tuo.\n\nPostea dicat sequentem Orationem co modo quo dicuntur\nOrationes ad Horas :\n\nOrémus, Oratio.\nNCEDE, quæsumus omnipotens Deus : ut fámulum\n\ntuum, quem ad régimen animárum nostrárum clégimus,\ndono tuæ grátiæ prosequáris;\nut te largiénte, cum ipsa nostra\nelectióne tibi placeámus. Per\nChristum Dóminum nostrum.\nHK. Amen.\n\nPostmodum duo predicti\nPriores erigant eum, et ducant\n—Q—M à\n\nE PRIORIS PROVINCIALIS.\n\nad Chorum et collocent in sede\nsua.\n\nInterim pulsato iterum Capi.\ntulo, postquam Magister fuerit\nin sede sua, conveniant Fratres\nad Capitulum sine processionis\nordine, Magistro ultimo eunte,\nCumque in Capitulum vene.\n\nrint, Magister, sedens in sede\nsua, Fratrum orationibus se\nrecommendet, et alia, si qua\nvoluerit proponere, proponat.\n\nCompleto Capitulo, surgat\nMagister et dicat Y. Adjutó-\n\nrium nostrum in nómine Dómini. Er Qui fecit cœlum et\nterram.\n* Si vero Magister praesens\nnon fuerit, nihilominus post\nelectionem convocato Capitu-\n\nlo, et recitato processu, cantetur Te Deum., et eatur ad\nChorum, et dicatur Versiculus\nSalvum fac. cum Oratione\nConcéde., ut supra. Secundo\ntamen non oportet Fratres ad\nCapitulum convenire.\n\nIl. IN ELECTIONE PRIORIS\nPROVINCIALIS.\n\nCompleta Missa de Spiritu\nsancto in Conventu ubi cclebratur electio, antequam procedatur ad electionem fiat invocatio Spiritus sancti, sicut\nsupra de electione Magistri\n\nOrdinis dictum est. Completa\nvero electione, Fratribus convocatis ad Capitulum, recitatoque processu breviter ab eo\ncui competit, Cantor incipiat\nPsalmum Laudáte Dóminum\nomnes gentes. in ea voce qua\nsolet dici ad Pretiósa. et Conventus prosequatur Psalmum\ncum Glória Patri., dextro Choro\ndicente primum Versum. Quo\nfinito, sitne Kyrie eléison. et",
+ "chars": 2605,
+ "word_count": 405,
+ "mean_conf": 91.35,
+ "weak_pct": 5.68,
+ "weak_words": [
+  [
+   69.4,
+   "zUS,"
+  ],
+  [
+   35.5,
+   "gaudérc."
+  ],
+  [
+   68.7,
+   "Christum"
+  ],
+  [
+   69.4,
+   "ly."
+  ],
+  [
+   61.7,
+   "ipsum"
+  ],
+  [
+   66.3,
+   "placeámus."
+  ],
+  [
+   53.4,
+   "HK."
+  ],
+  [
+   59.1,
+   "Amen."
+  ],
+  [
+   31.8,
+   "predicti"
+  ],
+  [
+   0.0,
+   "—Q—M"
+  ],
+  [
+   0.0,
+   "à"
+  ],
+  [
+   56.0,
+   "PROVINCIALIS."
+  ],
+  [
+   47.6,
+   "Magister"
+  ],
+  [
+   57.3,
+   "sede"
+  ],
+  [
+   67.6,
+   "Er"
+  ],
+  [
+   50.0,
+   "ccelum"
+  ],
+  [
+   0.0,
+   "fac."
+  ],
+  [
+   47.9,
+   "ccle-"
+  ],
+  [
+   0.0,
+   "cum"
+  ],
+  [
+   0.0,
+   "Glória"
+  ],
+  [
+   46.0,
+   "dextro"
+  ],
+  [
+   46.0,
+   "Choro"
+  ],
+  [
+   65.3,
+   "sitne"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.53
+}

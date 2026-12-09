@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 394,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "á12 INFRA HEDD. DO!\nLectio ij.\nHs dicit Dóminus Deus :\nAfflictio una, afflictio ecce\nvenit : finis venit, venit finis,\nevigilávit advérsum te : ecce\nvenit. Venit contrítio super te,\nqui hábitas in terra : venit\ntempus, prope est dies occisiónis, et non glóriae móntium.\nNunc de propinquo effándam\niram meam super te, et complébo furórem meum in te : et\njudicábo te juxta vias tuas, et\nimpónam tibi ómnia scélera\ntua. Hzc dicit Dóminus Deus :\nConvertimini ad me, et salvi\néritis.\n\nLectio iij.\n\nE* non parcet óculus meus,\n\nnec miserébor, sed vias\ntuas impónam tibi, et abominatiónes tuæ in médio tui\nerunt : et sciétis quia ego sum\nDóminus  percutiens. Ecce\ndies, ecce venit : egréssa est\ncontritio, flóruit virga, germinávit supérbia : iniquitas surréxit in virga impietátis : non\nex eis, et non ex pópulo, neque\nex sónitu eórum : et non erit\nréquies in eis. Venit tempus,\nappropinquávit dies : qui emit,\nnon letétur : et qui vendit,\nnon lugeat : quia ira super\nomnem pópulum ejus, Hæc\ndicit Dóminus Deus : Convertímini ad me, et salvi éritis.\n\nFERIA SECUNDA.\nDe Ezechiéle Prophéta.\n\nLectio j. Cap. 8.\nT factum est in anno sexto,\nin sexto mense, in quinta\nmensis : ego sedébam in domo\nmea, et senes Juda sedébant\ncoram me, et cécidit ibi super\nme manus Dómini Dei. Et\n\nM. Il. NOVEMERIS,\n\nWr DeL mpi\nvidi, et ecce similitudo Quasi\n'aspéctus ignis : ab aspécty\numbórum ejus, et deórsum,\nIgnis : et a lumbis ejus, et sur.\n5um, quasi aspéctus splendj.\nris, ut visio eléctri, Hæc dicit\nDóminus Deus : Convertímini\nad me, et salvi éritis.\nLectio ij.\nE: emíssa similitudo manus\napprehéndit me in cincínno\nCápitis mei : et elevávit me\nSpiritus inter terram, et cz.\nlum : et adduxit me in Jerísalem in visióne Dei, juxta óstium\nintérius, quod respiciébat ad\naquilónem, ubi erat statutum\nidólum zeli ad provocándam\nemulatiónem. Ét ecce ibi glória Dei Israel secándum vtsiónem, quam videram in campo.\nHzc dicit Dóminus Deus :\nConvertímini ad me, et salvi\néritis.\nLectio ijj.\nT dixit ad me : Fili hómiE nis, leva óculos tuos ad\nviam aquilónis. Et levávi óculos meos ad viam aquilónis :\net ecce ab aquilóne portæ altáris idólum zeli in ipso intróitu.\nEt dixit ad me : Fili hóminis,\nputásne, vides tu quid isti fáciunt, abominatiónes magnas,\nquas domus Israel facit hic, ut\nprocul recédam a sanctuário\nmeo? et adhuc convérsus vidébis abominatiónes majores.\nHæc dicit Dóminus Deus : Convertímini ad me, et salvi éritis.\n\nFERIA TERTIA.\nDe Ezechiéle Prophéta.\nLectio j. Cap. 8.\nT ingréssus vidi, et ecce\nomnis similitudo reptilium,\ndu",
+ "chars": 2516,
+ "word_count": 454,
+ "mean_conf": 89.38,
+ "weak_pct": 7.27,
+ "weak_words": [
+  [
+   49.9,
+   "á12"
+  ],
+  [
+   38.8,
+   "HEDD."
+  ],
+  [
+   22.6,
+   "DO!"
+  ],
+  [
+   21.1,
+   "Hs"
+  ],
+  [
+   19.9,
+   "siónis,"
+  ],
+  [
+   61.6,
+   "glóriae"
+  ],
+  [
+   54.7,
+   "Convertimini"
+  ],
+  [
+   53.0,
+   "impónam"
+  ],
+  [
+   22.0,
+   "iniquitas"
+  ],
+  [
+   44.6,
+   "letétur"
+  ],
+  [
+   59.8,
+   "tímini"
+  ],
+  [
+   47.1,
+   "|"
+  ],
+  [
+   46.4,
+   "——————"
+  ],
+  [
+   33.3,
+   "NOVEMERIS,"
+  ],
+  [
+   43.9,
+   "Wr"
+  ],
+  [
+   18.6,
+   "DeL"
+  ],
+  [
+   33.9,
+   "mpi"
+  ],
+  [
+   25.4,
+   "'aspéctus"
+  ],
+  [
+   21.5,
+   "|umbórum"
+  ],
+  [
+   57.1,
+   "Ignis"
+  ],
+  [
+   54.0,
+   "|5um,"
+  ],
+  [
+   43.3,
+   "splendj."
+  ],
+  [
+   66.5,
+   "E:"
+  ],
+  [
+   31.1,
+   "Jerísa-"
+  ],
+  [
+   21.0,
+   "emulatiónem."
+  ],
+  [
+   64.0,
+   "secándum"
+  ],
+  [
+   63.3,
+   "nem,"
+  ],
+  [
+   57.9,
+   "Israel"
+  ],
+  [
+   54.6,
+   "vi-"
+  ],
+  [
+   24.1,
+   "majores."
+  ],
+  [
+   67.0,
+   "et"
+  ],
+  [
+   67.0,
+   "ecce"
+  ],
+  [
+   26.6,
+   "du"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

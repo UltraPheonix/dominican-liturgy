@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 604,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 201.0,
+ "text": "51$ INFRA HEBD. DOM. I.\n\nLectio ij. '\nT exivit álius equus rufus :\net qui sedébat super illum, !\n\ndatum est ei ut sumeret pacem ,\n\nde terra, et ut ínvicem se inter-\n\nficiant, et datus est ei gládius\nmagnus. Et cum aperuisset sigíllum tértium, audivi tértium\nánimal, dicens : Veni, et vide.\n\nEt ecce equus niger : et qui\n\nsedébat super illum, habébat ,\n\nstatéram in manu sua. Et\n\ndivi tamquam vocem in médio quátuor animalium dicéntium : Bilibris trítici denário,\net tres bilibres hórdei denário,\net vinum, et óleum ne læseris.\nLectio iij.\n\nT cum aperuisset sigillum\n\nquartum, audivi vocem\nquarti animalis dicéntis ; Veni,\net vide. Et ecce equus pállidus : et qui sedébat super eum,\nnomen illi Mors, et inférnus ,\nsequebátur eum, et data est\nilli potéstas super quátuor partes terre, interficere gladio,\nfame, et. morte, et béstiis x:\nra.\n\nFERIA TERTIA.\nPsalmus 41. Quemádmodum.\npag. 63; Psalmus 43. Deus\nAuribus. pag. 64.; Psalmus 44.\nEructávit cor meum, pag. 6s.\nDe libro Apocalypsis beáti\nJoánnis Apóstoli.\nLectio j. Cap. 8,\n[^T vidi septem Angelos\nstantes in conspéctu Dei :\net datæ sunt illis septem tubæ,\nEt álius Angelus venit, et stetit ante altáre habens thuribulum áureum : et data sunt illi\nincénsa multa, ut daret de oratiónibus sanctórum ómnium\nÓ—*— HE:\n. POST OCT. PASCH/;E,\n\nH H ———\nsuper altáre áureum, quod est\nante thronum Dei, Et ascág.\ndit fumus incensórum de ora.\ntiónibus sanctórum de mang\nAngeli coram Deo.\n\nLectio ij.\n\nT accépit Angelus thuribu.\nlum, et implévit illud de\nigne altáris, et misit in terram,\net facta sunt tonitrua, et voces\net fulgura, et terræmótus ma.\ngnus. Et septem Angeli, qui\nhabébant septem tubas, prz.\nparavérunt se ut tuba cáne.\nrent. Et primus Angelus tuba\ncécinit, et facta est grando, et\nignis, mista in sánguine, et\n\nmissum est in terram.\n\nLectio iij.\n\nE: tértia pars terrae combusta est, et tértia pars árborum concremáta est, et omne\nfoenum viride combustum est.\nEt secundus Angelus tuba cécinit : et tamquam mons ma-\ni gnus igne ardens missus est in\nmare, et facta est tértia pars\nmaris sanguis, et mórtua est\ntértia pars creaturæ eórum,\n, qua habébant ánimas in mari,\net tértia pars návium intériit.\n\nFERIA QUARTA.\nPsalmus 56. Miserére mel\nDeus, miserére. pag. 75.; Psal\nmus s7. Si vere utique. ibi-\ndem; Psalmus 58. Eripe me de\n\"inimicis. pag. 76.\nDe libro Apocalypsis beáti\nJoánnis Apóstoli.\nLectio j. Cap. 10.\nT vidi álium Angelum fortem descendéntem de celo\namíctum nube, et iris in cáptte\nejus, et fácies ejus erat ut 505\net pedes ejus tamquam colunr\nA reser",
+ "chars": 2518,
+ "word_count": 453,
+ "mean_conf": 90.12,
+ "weak_pct": 5.52,
+ "weak_words": [
+  [
+   53.3,
+   "51$"
+  ],
+  [
+   64.7,
+   "'"
+  ],
+  [
+   53.8,
+   "ínvicem"
+  ],
+  [
+   67.8,
+   "aperuisset"
+  ],
+  [
+   27.3,
+   "|"
+  ],
+  [
+   33.4,
+   "animalium"
+  ],
+  [
+   57.5,
+   "denário,"
+  ],
+  [
+   22.8,
+   "lzeseris."
+  ],
+  [
+   58.4,
+   ";"
+  ],
+  [
+   69.9,
+   "x:"
+  ],
+  [
+   65.4,
+   "63;"
+  ],
+  [
+   39.5,
+   "Apóstoli."
+  ],
+  [
+   12.7,
+   "Ó—€—"
+  ],
+  [
+   26.2,
+   "HE:"
+  ],
+  [
+   30.1,
+   "PASCH/;E,"
+  ],
+  [
+   58.2,
+   "———"
+  ],
+  [
+   15.0,
+   "ascág."
+  ],
+  [
+   24.4,
+   "Angeli,"
+  ],
+  [
+   59.9,
+   "prz."
+  ],
+  [
+   68.9,
+   "est"
+  ],
+  [
+   40.7,
+   "|"
+  ],
+  [
+   47.6,
+   "\"inimicis."
+  ],
+  [
+   67.2,
+   "colünr"
+  ],
+  [
+   21.5,
+   "A"
+  ],
+  [
+   14.2,
+   "reser"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

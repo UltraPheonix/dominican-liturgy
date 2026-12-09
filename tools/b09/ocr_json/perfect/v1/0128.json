@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 128,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "p AD SI\n\nProptérea ad ómnia mandáta\ntua dirigébar : * omnem viam\ninfquam ódio hábui.\n\n4 DOMINICA 1. ADVENTUS\nAD VIGILIAM NATIVITATIS\nDOMINI :\n\n* Dominicis diebus.\n\nAntiphona propria, scilicet\niij. Laudum.\n\nCapitulum. Jer. 23.\n\nN diébus illis salvábitur Juda,\n\net Israel habitábit confidénter : et hoc est nomen, quod\nvocábunt eum, Dóminus justus\nnoster.\n\nEK. Osténde nobis Dómine\n*Misericórdiam tuam.Osténde.\ny. Et salutáre tuum da nobis.\nMisericórdiam tuam. Glória.\nOsténde.\n\nX. Meménto nostri Dómine\nin beneplácito pópuli tui. R;.Visita nos in salutári tuo.\n\nDóminus vobíscum. N. Et\ncum spíritu tuo. Orémus. Oratio propria.\n\n* Ferialibus diebus.\n\nAna. Tuam Dómine éxcita\npoténtiam, et veni ad salvándum nos.\n\nCapitulum, Rr., Y . ut Dominicis diebus. Dicto Y. Meménto\nnostri, subditur : Kyrie eléison. Christe cléison. Kyrie\neléison. Pater noster. Et ne\nnos. Dóminus vobíscum. Oratio\nDominicæ.\n\nARE OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n1 Dominicis diebus.\nAna. Glória laudis résonet in.\nore ómnium Patri genitæque.\nProli : Spiritui sancto páriter\nresultet laude perénni.\nEXTAM.\n\nCapitulum. 2. Cor. 15.\nRATIA Dómini nostri Jesu\nChristi, et cáritas Del, et\n\ncommunicátio sancti Spíritus\nsit semper cum ómnibus vobis,\nAmen. Hl. Deo grátias.\n\nE. Inzetérnum Dómine,* Pér.\nmanet verbum tuum. In ætér.\nnum. X.In celo, et in saeculum\nsseculi véritas tua. Pérmanet.\nGlória. In ætérnum.\n\nY.Dóminusregit me, et nihil\nmihi déerit. &. In loco páscuæ\nibi me collocávit.\n\nDóminus vobíscum. Orémus.\nOratio propria.\n\n* Ferialibus diebus.\n\nAna. Adjuva me, et salvus\nero Dómine.\n\nCapitulum. Gal. 6.\n\nAMTER altérius ónera portáte, et sic adimplébitis legem Christi.\n\nE. Benedícam Dóminum * In\nomni témpore. Benedicam.\nV.Semper laus ejus in ore meo.\nIn omni. Glória. Benedicam.\n\nX. Dóminus regit me, et nihil\nmihi déerit. Ej. In loco páscuæ\nibi me collocávit.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.\nEt ne nos. Dóminus vobiscum.\nOrémus. Oratio Dominicae.\n\nA SEPTUAGESIMA AD CINERES:\nFerialibus diebus.\nAntiphona, Capitulum, Ej., Y.,\nPreces, ut Ferialibus diebus\npost Octavam Epiphaniae; Oratio Dominicæ.\n^ FERIA SECUNDA POST\nDOMINICAM I.QUADRAGESIM/E\nAD DOMINICAM IN PASSIONE :\nFerialibus diebus.\n, Ana. Commendémus nosmetIpsos in multa patiéntia, in\n\n— —",
+ "chars": 2292,
+ "word_count": 357,
+ "mean_conf": 89.22,
+ "weak_pct": 8.68,
+ "weak_words": [
+  [
+   64.7,
+   "NATIVITATIS"
+  ],
+  [
+   42.7,
+   "diebus."
+  ],
+  [
+   67.4,
+   "diébus"
+  ],
+  [
+   67.4,
+   "illis"
+  ],
+  [
+   66.0,
+   "EK."
+  ],
+  [
+   58.9,
+   "R;.Vi-"
+  ],
+  [
+   21.0,
+   "Rr.,"
+  ],
+  [
+   64.9,
+   "ARE"
+  ],
+  [
+   54.3,
+   "EPIPHANLE"
+  ],
+  [
+   55.4,
+   "genitzeque."
+  ],
+  [
+   62.6,
+   "Spiritui"
+  ],
+  [
+   64.1,
+   "Hl."
+  ],
+  [
+   56.5,
+   "X.In"
+  ],
+  [
+   19.5,
+   "celo,"
+  ],
+  [
+   49.5,
+   "saeculum"
+  ],
+  [
+   48.3,
+   "sseculi"
+  ],
+  [
+   16.6,
+   "zetérnum."
+  ],
+  [
+   40.0,
+   "Y.Dóminusregit"
+  ],
+  [
+   36.4,
+   "&."
+  ],
+  [
+   62.3,
+   "páscuze"
+  ],
+  [
+   27.1,
+   "AMTER"
+  ],
+  [
+   70.0,
+   "E."
+  ],
+  [
+   32.4,
+   "V.Semper"
+  ],
+  [
+   32.4,
+   "laus"
+  ],
+  [
+   0.0,
+   "Benedicam."
+  ],
+  [
+   59.4,
+   "Ej."
+  ],
+  [
+   55.6,
+   "páscuz"
+  ],
+  [
+   55.9,
+   "vobiscum."
+  ],
+  [
+   23.9,
+   "Ej.,"
+  ],
+  [
+   33.2,
+   "I.QUADRAGESIM/E"
+  ],
+  [
+   27.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

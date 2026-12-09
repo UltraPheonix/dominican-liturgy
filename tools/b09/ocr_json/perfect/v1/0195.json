@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 195,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 175.0,
+ "text": "FERIA SEXTA Al\n\nDedit abyssus vocem suam : *\naltitudo manus suas levávit.\nSol, et luna stetérunt in habitáculo suo, * in luce sagittárum\ntuárum, ibunt in splendóre ful-\n\nurántis haste tuae.\n\nIn frémitu conculcábis terram : * et in furóre obstupefácies gentes.\n\nEgréssus es in salutem pópuli\ntui : * in salátem cum Christo\ntuo.\n\nPercussísti caput de domo\nimpii : * denudásti fundaméntum ejus usque ad collum.\n\nMaledixísti sceptris ejus, * cápiti bellatórum ejus, * veniéntibus ut turbo ad dispergéndum me.\n\nExsultátio eórum * sicut ejus,\nqui dévorat páuperem in abscóndito.\n\nViam fecísti in mari equis\ntuis, * in luto aquárum multárum.\n\nAudivi, et conturbátus est\nventer meus : * a voce contremuérunt lábia mea.\n\nIngrediàtur putrédo in óssibus meis, * et subter me scáteat.\n\nUt requiéscam in die tribulatiónis : *ut ascéndam ad pópulum accínctum nostrum.\n\nFicus enim non florébit : * et\nnon erit germen in víneis.\n\nMentiétur opus olívæ : * et\narva non áfferent cibum.\n\nAbscindétur de ovíli pecus : *\net non erit arméntum in præsépibus.\n\nÉgo autem in Dómino gaudébo : * et exsultábo in Deo\n\nJesu meo.\n\nDeus Dóminus  fortitudo\nmea :* et ponet pedes meos\nquasi cervórum.\n\nEt super excélsa mea deducet me victor : * in psalmis canéntem.\n\nAiua iv. Dómine audivi auditum tuum, et tímui.\n\nPs. 148. Laudáte Dóminum\nde cælis., et ceteri, pag. 83. et\npag. 84.\n\n. Ana v. In tympano, et choro,\nin chordis, et órgano, laudáte\nDeum.\n\nCapitulum, Hymnus et Y. pro\nTemporum varietate, ut notantur Feria secunda ad Laudes in Psalterio, pag. 6o.\n\nIN ADVENTU :\n\nAd Benedictus Antiphona\npropria; Preces feriales, ut\npag. 61.; Oratio Dominicæ,\npreterquam Feria sexta Quatuor Temporum, in qua dicitur\nOratio propria Feriæ.\n\nAB OCTAVA EPIPHANLE\nAD SEPTUAGESIMAM,\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAd Benedictus Aua. Per viscera misericórdiæ Dei nostri,\nin quibus visitávit nos óriens\nex alto.\n\nPreces, ut pag. 61.; Oratio\nDominicæ praeterquam | Feria\nsexta Quatuor Temporum\nSeptembris, in qua dicitur\nOratio propria Feriæ.\n\nFERIIS SEXTIS\nPOST SEPTUAGESIMAM\nET SEXAGESIMAM :\n\nAd Benedictus Antiphona,\nquæ per hebdomadam dicenda\n\nproprio loco notata fuerit ;\n\nPreces ut pag. 61.; Oratio Dominicæ.",
+ "chars": 2174,
+ "word_count": 387,
+ "mean_conf": 90.24,
+ "weak_pct": 5.94,
+ "weak_words": [
+  [
+   10.1,
+   "Al"
+  ],
+  [
+   63.1,
+   ":"
+  ],
+  [
+   63.1,
+   "*"
+  ],
+  [
+   42.4,
+   "haste"
+  ],
+  [
+   41.7,
+   "tuae."
+  ],
+  [
+   39.4,
+   "€"
+  ],
+  [
+   47.0,
+   "*"
+  ],
+  [
+   47.0,
+   "a"
+  ],
+  [
+   43.3,
+   "Ingrediàtur"
+  ],
+  [
+   51.9,
+   "olívze"
+  ],
+  [
+   51.6,
+   ":"
+  ],
+  [
+   51.6,
+   "*"
+  ],
+  [
+   64.9,
+   ":"
+  ],
+  [
+   27.3,
+   "audivi"
+  ],
+  [
+   56.9,
+   "."
+  ],
+  [
+   35.0,
+   "Antiphona"
+  ],
+  [
+   39.6,
+   "Aüa."
+  ],
+  [
+   65.3,
+   "óriens"
+  ],
+  [
+   23.8,
+   "Dominicze"
+  ],
+  [
+   55.9,
+   "|"
+  ],
+  [
+   55.9,
+   "Feria"
+  ],
+  [
+   6.9,
+   "proprio"
+  ],
+  [
+   37.0,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

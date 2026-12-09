@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 1346,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "232* LITANLE 58, ]\n\nOratio excerpta ex libro\nde Imitatione Christi,\n\nDJUVET nos grátia tua omA nipotens Deus, ut qui officium sacerdotále suscépimus,\ndigne et devóte tibi cum omni\npuritáte, et in consciéntia bona\nfamulári valeámus. Et si non\npóssumus in tanta innocéntia\nvitæ conversári ut debémus :\nconcéde nobis tamen digne\nflere mala quæ géssimus, ut in.\nspiritu humilitátis, ac bonae\nvoluntátis propósito, tibi fervéntius deservire valeamus.\n\nOratio ad Dominum nostrum\nJesum Christum crucifixum,\ncum Indulgentia plenaria a\nPio PP. IX. concessa illis qui\nperacta sacramentali confessione, sacra Communione refecti, corde saltem contrito et\ndevoto ipsam ante quamlibet\nDomini nostri Jesu Christi crucifixi imaginem recitaverint,\net pro sanctæ matris Ecclesie\nnecessitatibus oraverint,\n\nN ego, o bone et dulcíssime\n\nJesu, ante  conspéctum\ntuum génibus me provólyo, ac\nmáximo ánimi ardóre te oro\natque obtéstor ut meum in cor\nvívidos fidei, spei et caritátis\nSensus atque veram peccatótum meórum  paniténtiam,\néaque emendándi firmíssimam\nvoluntátem velis imprimere :\ndum magno ánimi afféctu et\ndolóre tua quinque vulnera\nmecum ipseconsideroac mente\ncontémplor, illud præ óculis\nhabens quod jam in ore ponébat tuo David Prophéta de te\n9 bone Jesu : Fodérunt manus\nmeas et pedes meos : dinumeravérunt ómnia ossa mea.\nNOMINIS jJESU.\n\nLITANLE SS. NOMINIS JESU,\n\n'RIE eléison.\nChriste eléison.\nKyrie eléison.\nJesu audi nos,\nJesu exáudi nos.\nPater de caelis Deus, miserére\nnobis.\nFili Redémptor mundi Deus,\nmiserére nobis.\nSpiritus sancte Deus, miserére\nnobis.\nSancta Trínitas unus Deus,\nmiserére nobis.\nJesu Fili Dei vivi, miserére\nnobis.\nJesu splendor Patris, miserére\nnobis,\nJesu candor lucis ætérnæ, mi-\nserére nobis.\nJesu rex glóriæ, miserére nobis.\nJesu sol justitiæ,miserére nobis.\nJesu Fili Maríae Vírginis, miserére nobis.\npes amábilis, miserére nobis.\nesu admirábilis, miserére nobis.\nJesu Deus fortis, miserére nobis.\nJesu pater futuri sseculi, miserére nobis.\nJesu magni consilii ángele,\nmiserére nobis.\nJesu potentíssime, miserere\nnobis,\n]esu patientissime, miserére\nnobis.\nJesu obedientissime, miserére\nnobis.\n\nJesu mitis et humilis corde,\nmiserére nobis. /\nues amator castitátis, mlse-\n\nrére nobis.\nJesu amátor noster, miserére\nnobis. .\nJesu Deus pacis,miserére nobis.\n\n——ERS",
+ "chars": 2284,
+ "word_count": 351,
+ "mean_conf": 89.07,
+ "weak_pct": 7.12,
+ "weak_words": [
+  [
+   35.7,
+   "]"
+  ],
+  [
+   4.0,
+   "bonae"
+  ],
+  [
+   59.7,
+   "propósito,"
+  ],
+  [
+   0.0,
+   "valeamus."
+  ],
+  [
+   26.9,
+   "Jesum"
+  ],
+  [
+   69.9,
+   "PP."
+  ],
+  [
+   57.6,
+   "Jesu"
+  ],
+  [
+   32.3,
+   "sanctze"
+  ],
+  [
+   0.0,
+   "Ecclesie"
+  ],
+  [
+   44.3,
+   "provólyo,"
+  ],
+  [
+   56.3,
+   " paniténtiam,"
+  ],
+  [
+   63.4,
+   "tua"
+  ],
+  [
+   63.4,
+   "quinque"
+  ],
+  [
+   34.6,
+   "jJESU."
+  ],
+  [
+   65.6,
+   "caelis"
+  ],
+  [
+   53.9,
+   "pes"
+  ],
+  [
+   0.0,
+   "sseculi,"
+  ],
+  [
+   0.0,
+   "miserere"
+  ],
+  [
+   48.4,
+   "]esu"
+  ],
+  [
+   28.3,
+   "Jesu"
+  ],
+  [
+   36.4,
+   "ues"
+  ],
+  [
+   56.7,
+   "amator"
+  ],
+  [
+   47.2,
+   "mlse-"
+  ],
+  [
+   50.9,
+   "Jesu"
+  ],
+  [
+   0.0,
+   "——ERS"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

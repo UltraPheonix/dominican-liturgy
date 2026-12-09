@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 204,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "118 SABBATO AD\n\nQuia satiávit ánimam inánem : * et ánimam esuriéntem\nsatiávit bonis.\n\nSedéntes in ténebris, et umbra mortis : * vinctos in mendicitáte, et ferro. 4\n\nQuia exacerbavérunt clóquia\nDei : * et consilium Altissimi\nirritavérunt.\n\nEt humiliátum est in labóribus cor eórum : * infirmáti\nsunt, nec fuit qui adjuváret.\n\nEt clamavérunt ad Dóminum\ncum tribularéntur : * et de necessitátibus eórum  liberávit\neos.\n\nEt eduxit eos de ténebris, et\numbra mortis : * et víncula eórum disrupit.\n\nConfiteántur Dómino misericórdiæ ejus : * et mirabília ejus\nfiliis hóminum.\n\nQuia contrivit portas aereas:*\net vectes férreos confrégit.\n\nSuscépit eos de via iniquitátis eórum : * propter injustitias enim suas humiliáti\nsunt.\n\nOmnem escam abomináta est\nánima eórum : * et appropinquavérunt usque ad portas\nmortis.\n\nEt clamavérunt ad Dóminum\ncum tribularéntur :* et de necessitátibus eórum  liberávit\neos.\n\nMisit verbum suum, et sanávit eos : * et erípuit cos de interitiónibus eórum.\n\nConfiteántur Dómino misericórdiæ ejus : * et mirabília ejus\nfiliis hóminum.\n\nEt sacríficent sacrifícium laudis : * etannuntient ópera ejus\nin exsultatióne.\n\nQui descéndunt mare in návibus, * faciéntes operatiónem\nIn aquis multis.\nMATUTINUM. *—À\n\n. . h CE *\n\nIpsi vidérunt ópera Dómi.\nni, * et mirabília ejus in pro.\nfundo.\n\nDixit, et stetit spíritus proce].\nVe : * et exaltáti sunt fluctus\nejus.\n\nAscéndunt usque ad ccelos, *\net descéndunt usque ad abys.\nsos : * ánima eórum in milis\ntabescébat.\n\nTurbáti sunt, et moti sunt sic.\nut ébrius : * et omnis sapiéntia\neórum devoráta est.\n\nEt clamavérunt ad Dóminum\ncum tribularéntur, * et de ne.\ncessitátibus eórum eduxit eos.\n\nEt státuit procéllam ejus in\nauram : * et siluérunt fluctus\nejus.\n\nEtletátisunt quiasiluérunt:*\net deduxit eos in portum voluntátis eórum.\n\nConfiteántur Dómino misericórdiæ ejus : * et mirabilia ejus\nfiliis hóminum.\n\nEt exáltent eum in ecclésia\nplebis : * et in cáthedra seniórum laudent eum.\n\nPósuit flumina in desértum: *\net éxitus aquárum in sitim.\n\nTerram fructiferam in salsuginem, * a malítia inhabitántium in ea.\n\nPósuit desértum in stagna\naquárum : * et terram sine\naqua in éxitus aquárum.\n\nEt collocávit illic esuriéntes:*\net constituérunt civitatem habitatiónis.\n\nEt seminavérunt agros, et\nplantavérunt víneas : * et fecérunt fructum nativitátis. — .\n\nEt benedixit cis, et multiplicáti sunt nimis : * et juménta\neórum non minorávit. :\nEt pauci facti sunt : * et vexati sunt a tribulatióne malórum,\net dolóre,\n\n—",
+ "chars": 2470,
+ "word_count": 426,
+ "mean_conf": 89.51,
+ "weak_pct": 6.57,
+ "weak_words": [
+  [
+   59.4,
+   "Altissimi"
+  ],
+  [
+   67.9,
+   ":"
+  ],
+  [
+   67.9,
+   "*"
+  ],
+  [
+   12.3,
+   "contrivit"
+  ],
+  [
+   62.3,
+   "justitias"
+  ],
+  [
+   60.3,
+   "enim"
+  ],
+  [
+   60.1,
+   ":*"
+  ],
+  [
+   9.2,
+   "€—À"
+  ],
+  [
+   20.1,
+   "."
+  ],
+  [
+   48.3,
+   "."
+  ],
+  [
+   49.0,
+   "h"
+  ],
+  [
+   47.5,
+   "CE"
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   36.6,
+   "Dómi."
+  ],
+  [
+   6.4,
+   "proce]."
+  ],
+  [
+   57.3,
+   "Ve"
+  ],
+  [
+   39.2,
+   "ccelos,"
+  ],
+  [
+   68.7,
+   "€"
+  ],
+  [
+   55.9,
+   "milis"
+  ],
+  [
+   51.7,
+   "Turbáti"
+  ],
+  [
+   39.4,
+   "sic."
+  ],
+  [
+   43.2,
+   "Etletátisunt"
+  ],
+  [
+   37.2,
+   "mirabilia"
+  ],
+  [
+   32.6,
+   "Terram"
+  ],
+  [
+   41.1,
+   "fructiferam"
+  ],
+  [
+   50.9,
+   "malítia"
+  ],
+  [
+   0.0,
+   "benedixit"
+  ],
+  [
+   57.4,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

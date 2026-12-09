@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 14,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "xij. DE ANNO ET E\n\nUsus hujus tabelle talis est.\nAnno 1700 tribuatur unica littera\nc, quia annus ille 1700 non est\nBissextilis, sed communis, et littera d fuit Dominicalis precedenti\nanno 1699. Anno sequenti 1701\ntribuatur littera b prime cellule,\netc. Item anno 1704 tribuantur\ngeminz litter; f e, quarte cellule,\net sic deinceps aliis annis per ordinem aliæ cellule tribuantur, do--\nnec ad annum propositum pervenias, redeundo ad principium tabel--\nlas, quotiescumque eam percurreris :-\nnam cellula, in quam annus propositus cadet, dummodo minor sit\nquam annus 1800, dabit litteram\nDominicalem propositi anni : quie\nSi unica occurrerit, annus erit communis; si vero duplex. Bissextilis :\net tunc superior littera Dominica--\nlem diem indicabit in Kalendario\nà principio anni usque ad festum.\nS. Mathiz Apostoli, inferior autem ab hoc festo usque ad finem\nanni.\n\n'Tabella Indictionis a\n\n.|\n\nNam si anno 1582 tribuas primum\nnumerum, qui est 10, et sequenti\nanni 1583 secundum numerum, qui\nest 11 et sic deinceps usque ad annum propositum, redeundo ad\nprincipium tabelle, quotiescumque eam decurreris, cadet annus\npropositus in Indictionem, quæ\nqueritur,\n\nDE FESTIS MOBILIBUS.\n\nUONIAM ex decreto sacri Concilii Niceni Pascha, ex quo reliquà Festa mobilia pendent, celebrari\nebet die Dominico, qui proxime\nsuccedit xiv Lune primi mensis,\n(is vero apud Hebræos vocatur primus mensis, cujus xiv Luna vel cadit in diem verni 7Equinoctii, quod\ndie 21 mensis Martii contingit, vel\npropius ipsum sequitur) efficitur, ut\nsi Epacta cujusvis anni inveniatur,\net ab ea in Kalendario notata inter\ndiem octavum Martii inclusive, et\nquintum Aprilis inclusive (hujus\n\n—\n\n13. | 14.\n\n15.\n\n10. | 11. | 12.\n;jUS PARTIBUS.\n\nDE INDICTIONE.\n\nNDICTIO est revolutio 15 anno-\n\nrum à ] usque ad 15, qua revolutione peracta, iterum reditur ad\nunitatem, initiumque sumit quilibet\nannus hujus cycli a Januario in\nBullis Pontificiis. Et quoniam Indictionum frequens usus est in Diplomatibus, et scripturis publicis, facile annum Indictionis currentem\nquolibet anno proposito inveniemus\nex sequenti tabella, cujus usus perpetuus est : initium tamen sumit ab\nanno correctionis 1582.\n\nBrevius invenietur Indictio cujuslibet anni a Nativitate Domini usque\nin perpetuum, addendo anno proposito numerum ternarium, et dividendo Summam per 15. Nam si nihil superest, Indictio erit decima\nquinta; sin autem aliquid residuum\nfuerit, hoc ipsum erit numerus Indictionis anni dati.\n\nib anno correctionis.\n\n2s 5. ALI 9.\n\nenim Epacte xiv Luna cadit vel in\ndiem ZEquinoctii verni, id est, in\ndiem 21 Martii, vel eum propius\nsequitur) numerentur inclusive\ndeorsum versus dies quatuordecim,\ntunc proximus dies Dominicus\ndiem hunc xiv sequens (ne cum\nJudæis conveniamus, si forte dies\nxiv Lunæ caderet in diem Dominicum) sit dies Paschæ.\n\nExemplum. Anno 1851 Epacta\nest xxviij et Littera Dominicalis c;\net quoniam Epacta xxviij invenitur\ninter diem 8 Martii, et 5 Aprilis\ninclusive, posita e regione diei 2\nAprilis, a quo inclusive deorsum\n, versus numerati 14 dies xiv Lunam\nl indicabunt die 15 Aprilis; sumemus\nLitt. Dominical. e, que sequitur\nLunam xiv, eam nempe, qua est *\nregione diei 20 Aprilis; sicque illo\nanno Pascha celebremus die 20\n\nAprilis.\n\nItem anno sequenti 1852 Epacta\nerit ix et Littera Dominicalis d, c,",
+ "chars": 3272,
+ "word_count": 537,
+ "mean_conf": 91.55,
+ "weak_pct": 5.77,
+ "weak_words": [
+  [
+   39.1,
+   "prime"
+  ],
+  [
+   15.1,
+   "cellule,"
+  ],
+  [
+   0.0,
+   "litter;"
+  ],
+  [
+   18.4,
+   "cellule,"
+  ],
+  [
+   60.4,
+   "or-"
+  ],
+  [
+   59.0,
+   "do--"
+  ],
+  [
+   58.7,
+   "perve-"
+  ],
+  [
+   68.3,
+   "las,"
+  ],
+  [
+   35.2,
+   ":-"
+  ],
+  [
+   27.2,
+   "quie"
+  ],
+  [
+   69.6,
+   "Dominica--"
+  ],
+  [
+   57.8,
+   "au-"
+  ],
+  [
+   41.1,
+   ".|"
+  ],
+  [
+   0.0,
+   "queritur,"
+  ],
+  [
+   59.2,
+   "Niceni"
+  ],
+  [
+   39.2,
+   "Lune"
+  ],
+  [
+   60.6,
+   "7Equinoctii,"
+  ],
+  [
+   39.4,
+   ";jUS"
+  ],
+  [
+   12.0,
+   "sequenti"
+  ],
+  [
+   67.5,
+   "ib"
+  ],
+  [
+   15.7,
+   "2s"
+  ],
+  [
+   17.6,
+   "ALI"
+  ],
+  [
+   61.6,
+   "Epacte"
+  ],
+  [
+   57.0,
+   "ZEquinoctii"
+  ],
+  [
+   50.6,
+   "Judzis"
+  ],
+  [
+   58.4,
+   "Paschz."
+  ],
+  [
+   64.2,
+   "Epacta"
+  ],
+  [
+   22.8,
+   ","
+  ],
+  [
+   0.0,
+   "l"
+  ],
+  [
+   64.5,
+   "sicque"
+  ],
+  [
+   46.4,
+   "20"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 5.26
+}

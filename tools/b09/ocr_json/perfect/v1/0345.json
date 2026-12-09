@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 345,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "— n PER OCTAVAM\n\nNovuM genus poténtiæ :\nAquae rubéscunt hydriæ,\nvinumque jussa fundere,\nMutávit unda originem.\n\nGLORIA tibi Dómine,\n\nQui apparuisti hódie,\nCum Patre et sancto Spíritu,\n[n sempitérna sæcula. Amen.\n\ny. Reges Tharsis et ínsulæ\nmunera ófferent. Ey. Reges\nArabum et Saba dona adducent.\n\nAd Magnificat Ana. Ab\nOriénte venérunt Magi in\nBéthlehem adoráre Dóminum :\n\netapértis thesáuris suis, pretió- |.\nsa munera obtulérunt : aurum\n\nsicut Regi magno, thus sicut\nDeo vero, myrrham sepulturæ\nejus, alleluia. Oratio.\nDeus, qui hodiérna die Unigénitum tuum dGéntibus\nstella duce revelásti : concéde\npropitius ut qui jam te ex fide\ncognóvimus, usque ad contemplándam spéciem tuæ celsitudinis perducámur. Per eumdem.\n\nPER OCTAVAM EPIPHANLZ,\nQUANDO DE OCTAVA AGITUR.\n\nAD MATUTINUM.\n\nInvitatorium. Christus appáruit nobis : * Veníte adorémus.\n\nHymnus Hostis Heródes ím-\n\npie,ut in ij. Vesperis l'esti,\nl\n\npag. 258.\nIN NOCTURNO.\n\nPsalmi sicut in Festo, excepto\nPsalmo Veníte exsultémus.,\nqui omitti debet, et loco illius\ndicendus est Psalmus Fundaménta.\n\nSuper Psalmos singulis die-\n\nus dicatur una Antiphona,\nut suis locis notatum est.\n\nVersiculus ante Lectiones\n(nisi aliter signetur) et tria Responsoria Festi secundum ordinem Nocturnorum dicantur,\nut singulis diebus infra Octavam per extensum posita sunt.\n\nBenedictiones etiam ante\nLectiones erunt dicendze juxta\nordinem Nocturnorum. Tres\nnamque prim:ze /Benedictióne\nperpétua., Unigénitus Dei Filius. et Spiritus sancti grátia.)\nin Feria secunda et in Feria\nquinta dicentur; tres mediæ\n(Deus Pater omnipotens., Ad\ngáudia Paradisi. et Ignem sui\namóris.) in Feria tertia et in\n\nFeria sexta; tres vero ultimae\n(Ille nos benedicat, Divínum\nauxilium. et Ad societátem cívium supernórum.) in Feria\nquarta et in Sabbato.\n\nAD LAUDES.\n\nSuper Psalmos sola Ana.\nAnte lucíferum génitus et ante\nsæcula Dóminus Salvátor noster hódie mundo appáruit.\nPsalmus Dóminus regnávit.\ncum ceteris, pag. 17.\n\nCapitulum. Isaiæ 6o.\n\nURGE, illumináre Jerusalem:\nquia venit lumen tuum, et\nglória Dómini super te orta est.\n\nHymnus.\nPATRE Unigénitus\nAd nos venit per Vírginem,\n\nBaptísma cruce cónsecrans,\nCunctos fidéles génerans.\n\nDE cælo célsus pródiit,\nExcépit formam hóminis :\nFacturam morte rédimens,\nGáudia vitæ lárgiens.\n\nHoc te Redémptor quasu-\n\nmus:\nIllábere propitius,\nClarumque nostris sénsibus\nLumen præbe fidélibus.",
+ "chars": 2352,
+ "word_count": 361,
+ "mean_conf": 89.61,
+ "weak_pct": 6.37,
+ "weak_words": [
+  [
+   31.7,
+   "—"
+  ],
+  [
+   30.8,
+   "n"
+  ],
+  [
+   60.4,
+   "NovuM"
+  ],
+  [
+   69.3,
+   "vinümque"
+  ],
+  [
+   57.5,
+   "Mutávit"
+  ],
+  [
+   52.3,
+   "ínsulz"
+  ],
+  [
+   64.9,
+   "Ana."
+  ],
+  [
+   0.0,
+   "dGéntibus"
+  ],
+  [
+   24.8,
+   "EPIPHANLZ,"
+  ],
+  [
+   64.5,
+   "ruit"
+  ],
+  [
+   52.5,
+   "adoré-"
+  ],
+  [
+   17.5,
+   "l'esti,"
+  ],
+  [
+   68.6,
+   "l"
+  ],
+  [
+   10.2,
+   "Psalmos"
+  ],
+  [
+   25.3,
+   "prim:ze"
+  ],
+  [
+   0.0,
+   "Paradisi."
+  ],
+  [
+   0.0,
+   "benedicat,"
+  ],
+  [
+   67.0,
+   "auxilium."
+  ],
+  [
+   50.3,
+   "seecula"
+  ],
+  [
+   66.0,
+   "illumináre"
+  ],
+  [
+   67.1,
+   "Baptísma"
+  ],
+  [
+   31.8,
+   "quasu-"
+  ],
+  [
+   31.0,
+   "propitius,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.68
+}

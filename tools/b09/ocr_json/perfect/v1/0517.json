@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 517,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "muUEEmS\nFERIA V. IN CI\n\n— zd\nSuscipiant montes pacem póulo : * et colles justítiam.\nJudicábit páuperes pópuli, et\n\nsalvos fáciet filios páuperum :*\n\net humiliábit calumniatórem.\n\nEt permanébit cum sole, et\nante lunam, * in generatióne\net generatiónem.\n\nDescéndet sicut pluvia in\nvellus : * et sicut stillicidia\nstillántia super terram.\n\nOriétur in diébus ejus justitia\net abundántia pacis : * donec\nauferátur luna.\n\nEt dominábitur a mari usque\nad mare : * et a flumine usque\nad términos orbis terrárum.\n\nCoram illo prócident æthiopes : * et inimici ejus terram\nlingent.\n\nReges Tharsis, et ínsulæ munera ófferent : * reges Arabum, et Saba dona adducent :\n\nEt adorábunt eum omnes\nreges terrae : * omnes gentes\nsérvient ei :\n\nQuia liberábit páuperem a\npoténte : * et páuperem, cui\nnon erat adjutor.\n\nParcet páuperi et ínopi : *\net ánimas páuperum salvas\nfaciet.\n\n,Ex usuris et iniquitáte rédimet ánimas eórum : * et hogerítiie nomen eórum coram\nillo.\n\nEt vivet, et dábitur ei de\nauro Arábiæ, * et adorábunt\nde ipso semper : * tota die benedicent ei.\n\n.Et erit firmaméntum in terra\nIn summis móntium, $ superextollétur super Líbanum fru-\n(tus ejus : * et florébunt de\nCvitàte sicut foenum terrae.\n.Sit nomen ejus benedictum\nIn secula : * ante solem pér-\n\nmanet nomen ejus.\nn i\n\nEt benedicéntur in ipso omnes tribus terre : * omnes\ngentes magnificábunt eum.\n\nBenedictus Dóminus Deus\nIsrael, * qui facit mirabilia\nsolus :\n,Et benedictum nomen majestátis ejus in ætérnum : * et\nreplébitur majestáte ejus omnis\nterra : * fiat, fiat.\n\nAna. Liberávit Dóminus pàuperem a poténte : et ínopem,\ncui non erat adjutor.\n\nPsalmus 72.\nUAM bonus Israel Deus *\nhis, qui recto sunt corde!\n\nMei autem pene moti sunt\n\npedes : * pene effusi sunt gressus mei.\n\n. Quia zelávi super iniquos, *\npacem peccatórum videns.\n\nQuia non est respéctus morti\neórum : * et firrmaméntum in\nplaga eórum.\n\nIn labóre hóminum non sunt,*\net cum homínibus non flagellabuntur :\n\nIdeo ténuit eos supérbia, *\nopérti sunt iniquitáte et impietáte sua.\n\nPródiit quasi ex ádipe iniquitas eórum : * transiérunt in\nafféctum cordis.\n\nCogitavérunt, et locuti sunt\nnequítiam : * iniquitátem in\nexcélso locuti sunt.\n\nPosuérunt in calum os\nsuum : * et lingua eórum\ntransivit in terra.\n\nIdeo convertétur pópulus\nmeus hic : * et dies pleni inveniéntur in eis.\n\nEt dixérunt : Quómodo scit\nDeus, * et si est sciéntia in\nexcélso?\n\nEcce ipsi peccatóres, et abundántes in sceculo, * obtinuérunt divitias.",
+ "chars": 2437,
+ "word_count": 440,
+ "mean_conf": 89.72,
+ "weak_pct": 6.59,
+ "weak_words": [
+  [
+   0.0,
+   "muUEEmS"
+  ],
+  [
+   42.1,
+   "—"
+  ],
+  [
+   5.3,
+   "zd"
+  ],
+  [
+   11.9,
+   "filios"
+  ],
+  [
+   67.6,
+   "stillántia"
+  ],
+  [
+   38.8,
+   "ZEthio-"
+  ],
+  [
+   56.8,
+   "inimici"
+  ],
+  [
+   59.5,
+   "ófferent"
+  ],
+  [
+   67.8,
+   "addücent"
+  ],
+  [
+   17.7,
+   "terrae"
+  ],
+  [
+   55.0,
+   ":"
+  ],
+  [
+   0.0,
+   "faciet."
+  ],
+  [
+   58.3,
+   ",Ex"
+  ],
+  [
+   0.0,
+   "gerítiie"
+  ],
+  [
+   43.8,
+   "€"
+  ],
+  [
+   63.1,
+   "In"
+  ],
+  [
+   29.7,
+   "$"
+  ],
+  [
+   38.7,
+   "extollétur"
+  ],
+  [
+   31.0,
+   "(tus"
+  ],
+  [
+   61.9,
+   "Cvitàte"
+  ],
+  [
+   56.1,
+   "In"
+  ],
+  [
+   45.0,
+   "secula"
+  ],
+  [
+   31.3,
+   "n"
+  ],
+  [
+   29.3,
+   "i"
+  ],
+  [
+   43.0,
+   "sus"
+  ],
+  [
+   52.6,
+   "zelávi"
+  ],
+  [
+   40.4,
+   "firrmaméntum"
+  ],
+  [
+   62.9,
+   "convertétur"
+  ],
+  [
+   13.3,
+   "sceculo,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 39,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "INDEX RU\n\n$ I. De modo dicendi Officium de\n''empore.\n\n$ 1I.de Tempore Paschali.\n\n$ HI. De Die Dominica celebranda.\n$ IV. De Dominica prima mensis.\n* V.De Oratione dominicali.\n\n$ VI. De Homilia dominicali, quando legenda, vel transferenda, vel\nomnino dimittenda.\n\n$ VII. De divisione Historiæ dominicalis per Ferias.\n\n$ VIII. Que sit Doninica prima\nAdventus.\n\n& IX. De festorum celebratione.\n\nS X. De Officio, et Lectionibus recitandis in festivitatibus Sanctorum.\n\n8 XI. De diversitate festivitatum.\n\n$ XII. De festo haberte solam Memoriam.\n\n$ XIII. De festo trium Lectionum.\n\n$ XIV. De festo Simplici.\n\n8 XV. De festo Duplici.\n\n$ XVI. De festo Toto Duplici.\n\n$ XVII. De festis votivis, vel quæ\ncelebrantur per hebdomadam.\n\n$8 XVIII. De divisione Octavarum.\n\n$ XIX. De Octavis cum sola Memoria. !\n\n8$ XX. De Octavis trium Lectionum.\n\n8$ NXI. Dc Octavis Simplicibus.\n\n$ XXI. De Octavis Solemnibus.\n\n—4\n\nlR.ED. — *\nxxxvij.\n\nBRICARUM.\n\n$8 XXIII. De Octavis Solemnissimis.\n8 XXIV. De translatione festivitatum.\n$ XXV. Dc concomitantia festivitatum.\n8 XXVI. De festivitatibus extraordinariis.\n$ XXVII. De festo sancti Patroni.\n$ XXVIII. De festo Dedicationis\nEcclesia:.\n$ XXIX. De festo sancti Tituli\nprincipalis Ecclesiæ nostra.\n$ XXX. Dc festo Sancti, cujus corpus, vcl insignis reliquia condita\nsunt in nostris Ecclesiis.\n$ XXXI. De aliis festis locorum, et\nSanctorum, quæ auctoritate Apostolica de novo celebranda approbantur.\n$ XXXII. De Memoriis faciendis.\n$ XXXIII De ordine Memoriarum.\n$ XXXIV. Dc Orationibus in festis\net Vigiliis Sanctorum.\n8$ XXXV. De Homiliain Vigiliis\nSanctorum.\n$ XXXVI. De Matutinis in sero\npost Compictorium dicendis.\ni$ XXXVII. De Officio quotidiano\nB. M. V.\n$ XXXVIII. De Litaniis Sancto-\n\nrum, et de prostrationibus super\nformas.\n\n'$ XXXIX. De Precibus.\n\nj——",
+ "chars": 1789,
+ "word_count": 296,
+ "mean_conf": 88.3,
+ "weak_pct": 9.8,
+ "weak_words": [
+  [
+   40.9,
+   "IV."
+  ],
+  [
+   40.9,
+   "De"
+  ],
+  [
+   50.5,
+   "$"
+  ],
+  [
+   46.2,
+   "VI."
+  ],
+  [
+   46.2,
+   "De"
+  ],
+  [
+   62.7,
+   "$"
+  ],
+  [
+   59.2,
+   "Historiz"
+  ],
+  [
+   63.3,
+   "$8"
+  ],
+  [
+   68.3,
+   "!"
+  ],
+  [
+   66.1,
+   "8$"
+  ],
+  [
+   44.8,
+   "8$"
+  ],
+  [
+   39.4,
+   "NXI."
+  ],
+  [
+   48.3,
+   "—4"
+  ],
+  [
+   40.7,
+   "lR.ED."
+  ],
+  [
+   59.5,
+   "$8"
+  ],
+  [
+   39.6,
+   "XXV."
+  ],
+  [
+   39.6,
+   "Dc"
+  ],
+  [
+   45.0,
+   "Ecclesia:."
+  ],
+  [
+   62.5,
+   "festo"
+  ],
+  [
+   40.9,
+   "nostra."
+  ],
+  [
+   55.9,
+   "XXXI."
+  ],
+  [
+   1.9,
+   "Sanctorum,"
+  ],
+  [
+   48.5,
+   "quz"
+  ],
+  [
+   29.6,
+   "XXXIII"
+  ],
+  [
+   56.0,
+   "8$"
+  ],
+  [
+   37.8,
+   "i$"
+  ],
+  [
+   0.0,
+   "|'$"
+  ],
+  [
+   66.9,
+   "De"
+  ],
+  [
+   8.5,
+   "j——"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.53
+}

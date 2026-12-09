@@ -1,0 +1,40 @@
+{
+ "volume": 1,
+ "pdf_page": 1565,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 169.0,
+ "text": "SANCTORUM\n\nREGNI\n\nOFFICIA\n\nAD\n\nSACRI ORDI\nPRZEDI\n\naig\n\nROMAE.\nTypis Societatis Sai\n\nDESCL\nS. Sedis Apost. et\nPATRONORUM\n\nPOLONI/E\n\nPROPRIA\n\nUSUM\n\nINIS FRATRUM\nCATORUM\n\n—TORNACI\nncti Joannis Evangelistæ\n\nÉE ET Socu\nS. Rituum Congr. Typogr.",
+ "chars": 238,
+ "word_count": 36,
+ "mean_conf": 82.95,
+ "weak_pct": 16.67,
+ "weak_words": [
+  [
+   43.2,
+   "PRZEDI"
+  ],
+  [
+   22.6,
+   "aig"
+  ],
+  [
+   67.1,
+   "ROMAE."
+  ],
+  [
+   0.5,
+   "Typis"
+  ],
+  [
+   57.9,
+   "—TORNACI"
+  ],
+  [
+   24.3,
+   "ÉE"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 1.92
+}

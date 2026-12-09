@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 434,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "348 DOMINICA IN (\n\nR.. j. Locutus est Dóminus ad\nAbram dicens : Egrédere de\nterra tua, et de cognatióne tua,\net veni in terram, quam monstrávero tibi : et faciam te créscere * In gentem magnam.\nY. Benedícens benedícam tibi,\net multiplicabo te. — In gentem magnam.\n\nLectio ij.\n\nEPTUAGINTA quinque annó-\n\nrum erat Abram cum egrederétur de Haran. Tulitque\nSárai uxórem suam, et Lot fílium fratris sui, universámque\nsubstántiam | quam  posséderant, et ánimas quas fécerant\nin Haran : et egréssi sunt ut\nirent in terram Chánaan. Cumque venissent in eam, pertransivit Abram terram usque ad\nlocum Sichem, usque ad convállem illustrem : Chananaeus\nautem tunc erat in terra.\n\nE. ij. Reverténti Abram a cæde quátuor regum; occurrit rex\nSalem Melchisedech, ófferens\npanem et vinum, erat enim\nDei sacérdos : * Et benedixit\nilli. V. Benedíctus Abram Dco\naltíssimo, qui creávit caelum\net terram. — Et benedixit illi.\n\nLectio iij.\n\nApparuit autem Dóminus\n\nAbram, et dixit ei : Sémini tuo dabo terram hanc.\nQui ædificávit ibi altáre Dómino, qui apparuerat ei. Et\nindetransgrédiens ad montem,\nqui erat contra oriéntem Be-1\nthel, teténdit ibi tabernáculum\nsuum, ab occidénte habens!\nBethel, et ab oriénte Hai. ædificávit quoque ibi altáre Dómi- ,\nno, et invocávit nomen ejus,\nPerrexítque Abram vadens,\nQUINQUAGESIMA.\n\net ultra progrédiens ad mg;\ndiem,\nE. iij. Dixit autem Dóminy;\nad Abram : Ego sum, et pactum meum tecum : Sanctifi.\ncétur in vobis omne masc.\nnum :* Et erit signum inte\nme, et semen tuum. Y. Ex te\nnamque egrediétur, in Quo\nomnes gentes benedicéntur. ..\nEt erit signum. Glória, Et erit\nsignum.\n\nIN II. NOCTURNO.\n\nPsalmi, Antiphonæ et Y. ut\nin Psalterio, pagg. 10-13.\n\nDe Epístola ad Colossénses,\n\nLectio iv. Cap. 5.\n\nGITUR, Si consurrexístis cum\n\nChristo : quæ sursum sunt\nquaerite, ubi Christus est in\ndéxtera Dei sedens : quæ sursum sunt sápite, non quæ su\nper terram. Mórtui enim estis,\net vita vestra est abscóndita\ncum Christo in Deo. Cum\n\nChristus apparuerit, vita vestra : tunc et vos apparébitis\ncum ipso in glória. Mortificáte ergo membra vestra, que\nsunt super terram : fornicatiónem, immunditiam, libidinem,\nconcupiscéntiam — malam, et\navaritiam, qua est simulacrórum sérvitus : propter que\nvenit ira Dei super fílios incredulitátis : in quibus et vos ambulástis aliquándo, cum viverétis in illis.\n\nR. iv. Dum staret Abraham\nad ílicem Mambre, vidit tres\nviros ascendéntes per viam:\ntres vidit, * Et unum adorávlt.\nY. Cumque elevásset óculos,\napparuérunt ei tres viri stan\ntes juxta eum, — Et unum\nadorávit.\n\n7",
+ "chars": 2518,
+ "word_count": 440,
+ "mean_conf": 89.85,
+ "weak_pct": 7.5,
+ "weak_words": [
+  [
+   37.7,
+   "R.."
+  ],
+  [
+   27.4,
+   "faciam"
+  ],
+  [
+   54.4,
+   "In"
+  ],
+  [
+   62.1,
+   "|"
+  ],
+  [
+   62.1,
+   "quam"
+  ],
+  [
+   9.8,
+   "venissent"
+  ],
+  [
+   43.3,
+   "regum;"
+  ],
+  [
+   34.8,
+   "benedixit"
+  ],
+  [
+   52.3,
+   ":"
+  ],
+  [
+   0.0,
+   "Be-1"
+  ],
+  [
+   65.8,
+   "Perrexítque"
+  ],
+  [
+   65.1,
+   "mg;"
+  ],
+  [
+   66.6,
+   "|"
+  ],
+  [
+   63.8,
+   "E."
+  ],
+  [
+   57.9,
+   ":"
+  ],
+  [
+   60.3,
+   "Sanctifi."
+  ],
+  [
+   11.1,
+   "masc."
+  ],
+  [
+   40.7,
+   "benedicéntur."
+  ],
+  [
+   40.7,
+   ".."
+  ],
+  [
+   51.2,
+   "Y."
+  ],
+  [
+   3.6,
+   "10-13."
+  ],
+  [
+   38.7,
+   "quaerite,"
+  ],
+  [
+   39.0,
+   "quz"
+  ],
+  [
+   58.4,
+   "su"
+  ],
+  [
+   64.7,
+   "apparüerit,"
+  ],
+  [
+   69.2,
+   "apparébitis"
+  ],
+  [
+   60.3,
+   "que"
+  ],
+  [
+   35.5,
+   "—"
+  ],
+  [
+   58.6,
+   "simulacró-"
+  ],
+  [
+   64.1,
+   "adorávlt."
+  ],
+  [
+   64.5,
+   "Y."
+  ],
+  [
+   51.5,
+   "stan"
+  ],
+  [
+   3.1,
+   "7"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

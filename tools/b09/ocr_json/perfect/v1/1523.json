@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1523,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "BENEDICTIONES\n\nLo e . r\nOrémus. Oratio. ,i\nOmnipotens et miséricors |:\nDeus, qui propter exi-|:\nmiam caritátem tuam qua dilexisti nos, Fílium tuum unigénitum Dóminum nostrum\nesum Christum de calis in\nterram descéndere, et de beatíssimae Vírginis Maríae Dóminie nostrae utero sacratissimo,\nAngelo nuntiánte, carnem suscipere, crucémque ac mortem\nsubire, et tértia die glorióse a\nmórtuis resurgere voluísti, ut\nnos eríperes de potestáte diáboli : obsecrámus imménsam\ncleméntiam tuam ut hæc signa\n(vel hoc signum) Rosárii in\nhonórem et laudem ejusdem\nGenitrícis Filii tui ab Ecclésia\ntua fidéli dicáta (vel dicátum) bene dícas et sanctí »I«fices, eisque (vel eque)\ntantam infundas virtutem Spíritus sancti, ut quicumque horum quódlibet (vel hoc) secum\nportáverit, atque in domo sua\nreverénter tenuerit, et in eis\n(vel eo) ad te, secundum ejusdem sanctæ Societátis instituta, divína contemplándo\nmystéria, devóte oráverit, salubri et perseveránti devotióne\nabundet, sitque consors et párticeps ómnium gratiárum, privilegiórum et Indulgentiárum,\nquæ eídem Societáti per sanctam Sedem Apostólicam concéssa fuérunt, ab omni hoste\nvisibili et invisibili semper et\nubíque in' hoc saeculo liberétur, et in éxitu suo ab ipsa\nbeatissima Vírgine María Dei\nGenitríce tibi plenus bonis opéribus præsentári mereátur.\nPer eumdem Dóminum nostrum Jesum Christum Fílium\ntuum, qui tecum vivit et regnat\nRERUM VARLE. 217*\n\nin unitáte ejusdem Spíritus\n\nsancti Deus, per ómnia sæcula\n\nsæculórum. K. Amen.\nAspergantur aqua benedicta.\n\nBENEDICTIO ROSARUM.\n\nSacerdos stolam deferens dicat :\n\nY. Adjutórium nostrum in\nnómine Dómini. R.. Qui fecit\ncœlum et terram.\n\nDóminus vobíscum. Rr.Et cum\nspiritu tuo.\n\nOrémus. Oratio.\nDeus, creátor et conservátor géneris humáni, dator\n\ngrátiæ spirituális, et largitor\nætérnae salutis, benedictióne\ntuasancta béne»tI«dic has rosas,\nquas pro grátiis tibi exsolvéndis cumdevotióneac veneratióne beátæ sempérque Virginis\nMaríæ ejusque Rosárii hódie\ntibi praesentámus, et pétimus\nbenedici : et infunde eis per\nvirtutem sanctae Cru »I«cis benedictiónem cæléstem, qui eas\nad odóris suavitátem et repelléndas infirmitátes humáno\nusui tribuisti ; talémque signàculo sanctæ Cru»I«cis benedictiónem accípiant, ut quibuscumque in infirmitátibus appósitæ fuerint, seu qui eas in\ndómibus suis portáverint, ab\ninfirmitáte sanéntur; discédant diáboli, contremíscant et\nfugiant pávidi cum suis minístris de habitatiónibus illis, nec\námplius tibi serviéntes inquietáre praesumant. Per Christum\nDóminum nostrum. Ey. Amen.\nAspergantur aqua benedicta.\nBENEDICTIO CANDELARUM\nSOCIETATIS SANCTISSIMI\nROSARII.\nSacerdos stolam deferens di-\n! cat:",
+ "chars": 2631,
+ "word_count": 401,
+ "mean_conf": 88.45,
+ "weak_pct": 7.23,
+ "weak_words": [
+  [
+   58.7,
+   "Lo"
+  ],
+  [
+   41.0,
+   "e"
+  ],
+  [
+   68.6,
+   "calis"
+  ],
+  [
+   68.1,
+   "resürgere"
+  ],
+  [
+   39.1,
+   "Rosárii"
+  ],
+  [
+   43.0,
+   "»I«fices,"
+  ],
+  [
+   31.8,
+   "eisque"
+  ],
+  [
+   0.0,
+   "eque)"
+  ],
+  [
+   59.2,
+   "sanctze"
+  ],
+  [
+   27.8,
+   "visibili"
+  ],
+  [
+   0.9,
+   "saeculo"
+  ],
+  [
+   68.9,
+   "liberé-"
+  ],
+  [
+   0.0,
+   "beatissima"
+  ],
+  [
+   61.8,
+   "mereátur."
+  ],
+  [
+   29.4,
+   "VARLE."
+  ],
+  [
+   65.2,
+   "K."
+  ],
+  [
+   51.6,
+   "R.."
+  ],
+  [
+   0.0,
+   "ccelum"
+  ],
+  [
+   43.9,
+   "Rr.Et"
+  ],
+  [
+   63.2,
+   "grátiz"
+  ],
+  [
+   12.9,
+   "zetérnae"
+  ],
+  [
+   0.0,
+   "béne»tI«dic"
+  ],
+  [
+   27.0,
+   "sanctae"
+  ],
+  [
+   65.2,
+   "»I«cis"
+  ],
+  [
+   61.2,
+   "infirmitátes"
+  ],
+  [
+   61.2,
+   "humáno"
+  ],
+  [
+   12.5,
+   "tribuisti"
+  ],
+  [
+   52.7,
+   "signà-"
+  ],
+  [
+   17.3,
+   "Cru»I«cis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

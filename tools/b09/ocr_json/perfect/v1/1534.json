@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 1534,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "228* PR/EPARATIO\n\nproféctum mei et aliórum fidé-\n\nlium, tam vivórum quam de-\n\nfunctórum, pro quibus inténdo\n\noráre, vel qualitercuimque sim\n\nobligátus generáliter et speciá-\n\nliter, in nómine sancto tuo.\nAmen.\n\nOratio ad B. V. Mariam, cum\nIndulgentia centum dierum a\nLeone PP. XIII. concessa.\n\nMATER pietátis et miseri-\n\nO córdize, beatissima Virgo\nMaría, ego miser et indignus\npeccátor ad te confugio toto\ncorde et afféctu : et precor\npietátem tuam, ut sicut dulcíssimo Filio tuo in cruce pendénti astitísti, ita et mihi misero peccatóri et sacerdótibus\nómnibus, hic et in tota sancta\nEcclésia ipsum hódie offeréntibus cleménter assistere dignéris : ut tua grátia adjuti,\ndignam et acceptábilem hóstiam in conspéctu summe et\nindivíduze Trinitátis offérre\nvaleámus. Amen.\n\nOratio ad Sanctum eo die cultum,cum Indulgentia centum\ndierum a Leone PP. XIII.\nconcessa.\n\nSANCTE N.,Cccce ego miser\npeccátor, de tuis méritis\nconfísus, óffero nunc sacratissimum Sacraméntum Córporis\net Sánguinis Dómini nostri\nJesu Christi pro tuo honóre et\nglória : precor te humíliter et\ndevóte ut pro me hódie intercédere dignéris, ut tantum sacrifícium digne et acceptabíliter offérre váleam, ut eum tecum et cum ómnibus eléctis\nejus zeternáliter laudáre, et\ncum eo semper regnáre váleam : Qui vivit et regnat\nper ómnia saecula sæculórum.\nAmen.\n^ AD MISSAM.\n\nForma intentionis ante Mis.\nsam cum Indulgentia quinquaginta dierum a Gregorio\nPP. XIII. concessa.\n\nGO volo celebráre Missam\n\net conficere Corpus et Sán.\nguinem Dómini nostri Jesu\nChristi juxta ritum  sanctæ\nRománæ Ecclesiæ : ad laudem\nomnipoténtis Dei, totiusque\ncuriae triumphántis; ad utilitátem meam, totiusque curiæ\nmilitántis, et patiéntis, pro ómnibus qui se commendavérunt\noratiónibus meis in génere et\nin spécie, et pro felíci statu\nsanctae Románæ Ecclesiæ.\nAmen.\n\nAUDIUM cum pace, emen-\n\ndatiónem vitae, spátium\nveræ paeniténtiæ, grátiam et\nconsolatiónem sancti Spíritus,\nperseverántiam in bonis opéribus tríbuat nobis omnípotens\net miséricors Dóminus. Amen.\nOratio ad S. Joseph, cum Indulgentia centum dierum a\nPio PP. IX. concessa.\n\nIRGINUM Custos et Pater\n\nsancte Joseph, cujus fidéli\ncustódiæ ipsa innocéntia Christus Jesus, et Virgo virginum\nMaría commissa fuit : te per\nhoc utrumque carissimum pignus Jesum et Maríam óbsecro\net obtéstor ut me ab omni immunditia preeservátum, mente\nincontamináta, puro corde et\ncasto córpore Jesu et Maríaze\nsemper fácias castíssime famulári. Amen.\n\nAntiphona, Y. et Oratio ad\neumdem cum Indulgentia\ncentum dierum a Pio PP. IX.\nconcessa.\n\nAna. O felicem virum beátum\n\nJoseph, cui datum est Deum,",
+ "chars": 2580,
+ "word_count": 412,
+ "mean_conf": 91.52,
+ "weak_pct": 4.85,
+ "weak_words": [
+  [
+   69.8,
+   "PR/EPARATIO"
+  ],
+  [
+   49.9,
+   "qualitercüimque"
+  ],
+  [
+   68.3,
+   "speciá-"
+  ],
+  [
+   13.8,
+   "beatissima"
+  ],
+  [
+   43.0,
+   "summe"
+  ],
+  [
+   6.4,
+   "N.,Cccce"
+  ],
+  [
+   65.8,
+   "acceptabíli-"
+  ],
+  [
+   58.9,
+   "Amen."
+  ],
+  [
+   56.9,
+   "^"
+  ],
+  [
+   16.9,
+   "intentionis"
+  ],
+  [
+   0.0,
+   "Dómini"
+  ],
+  [
+   69.2,
+   " sanctze"
+  ],
+  [
+   59.7,
+   "Románze"
+  ],
+  [
+   67.4,
+   "cüriz"
+  ],
+  [
+   45.8,
+   "Románze"
+  ],
+  [
+   69.0,
+   "vitae,"
+  ],
+  [
+   31.0,
+   "paeniténtize,"
+  ],
+  [
+   55.6,
+   "virginum"
+  ],
+  [
+   61.6,
+   "preeservátum,"
+  ],
+  [
+   52.3,
+   "Maríaze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

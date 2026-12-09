@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1448,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "142* OFFICIUM s. 'Ti\n\nMENSE FEBRUARIO.\nLectio iij.\n\nMISSUS * castro per fenéE stram, beátus Thomas Neápolim reducitur : inde Romam,\net póstea Parísiosductus,ac tandem Colóniam a fratre Joánne\nTeutónico Ordinis Prædicatórum Generáli Magístro missus,\nAlbérto Magno doctóre, philosophie ac theologíae óperam\ndedit. Viginti quinque annos\nnatus, Parísiis Magiíster est\nappellátus, publicéque philósophos ac theólogos summa\ncum laude est interpretátus.\nNunquam se lectióni aut scriptióni dedit, nisi post oratiónem. In difficultátibus locórum\nsacrae Scripturae ad oratiónem\njejánium ^ adhibébat. Quin\nétiam sodáli suo fratri Regináldo dicere solébat, quidquid\nsciret, non tam studio aut\nlabóre suo se peperísse, quam\n\ndivinitus tráditum accepísse.\n\nMENSE MARTIO.\nLectio iij.\n\nCum Neápoli., quæ est tertia\nin prima die infra Octavam\nS. Thoma.\n\nMENSE APRILI.\nLectio iij.\n\nScribéndis tot libris, quæ est\ntertia in secunda die infra\nOctavam S. Thomæ.\n\nMENSE MAIO,\nLectio iij.\n\nMultis miráculis, quie est\ntertia in tertia die infra Octavam S, Thomæ, !\n\nMENSE JUNIO.\n\nLectio iij.\nN'ES enarráre sufficeret,\nquot sanctíssimus Tho-|.;\n\nmas theologórum  præcóniis j\nHOME AQUINATIS,\n\ncelebrétur : quantumque ejus\nillibátae  doctrinæ a summis\n.| Pontificibus fuerit acclamá.\n. | tum. Innocéntius Sextus : Hu-\n,|jus Doctóris, inquit, doctrína\n.| pre céteris, excépta canónica\n.| habet proprietátem verbórum,\nmodum dicendórum, veritátem\nsententiárum ; ita ut nunquam,\n[qui eam tenuerit, inveniátur a\nveritatis trámite. deviásse, et\nqui eam impugnáverit, semper\nfuerit de veritáte Suspéctus,\nUrbánus Quintus ad Tolosa.\nnam académiam : Vólumus,\nait, et tenóre przeséntium vo.\nbis injungimus,ut beáti Thoma:\ndoctrinam, tamquam  verídicam et cathólicam, sectémini :\neámque studeátis totis víribus\nampliáre.\n\nMENSE JULIO.\n\nLectio iij. Y\n\nIUS Quintus: Factum est,\ninquit, omnipoténtis Dei\nprovidéntia,ut Angélici Doctóris vi et veritáte doctrínæ, qua\napostólicam Ecclésiam infinitis confutátis erróribus illustrávit, ex eo témpore quo cæléstibus cívibus adscriptus fuit,\nmulte, quæ deínceps exórte\nsunt hæreses, confusze et convíctæ dissiparéntur. Quod et\nántea, et líquido nuper in Sacris Tridentini concilii decrétis\nappáruit. Clemens Octávus ad\nNeapolitános : Pie, ait, prudentérque cogitátis de novo\ncivitáti patróno adsciscéndo,\ncive vestro, divinæ voluntátis\nAngélico intérprete, vitae sanctitáte et miráculis claro, Thoma Aquináte. Hic siquidem\nhonor ejus virtutibus, cum\nadmirábili doctrína conjunctis,\njure óptimo debétur. Ac do-\n\ne",
+ "chars": 2515,
+ "word_count": 376,
+ "mean_conf": 87.43,
+ "weak_pct": 10.9,
+ "weak_words": [
+  [
+   41.8,
+   "'Ti"
+  ],
+  [
+   62.1,
+   "sophie"
+  ],
+  [
+   60.7,
+   "theologíae"
+  ],
+  [
+   38.0,
+   "Magiíster"
+  ],
+  [
+   27.9,
+   "jejánium"
+  ],
+  [
+   44.6,
+   "^"
+  ],
+  [
+   62.9,
+   "náldo"
+  ],
+  [
+   47.0,
+   "Thoma."
+  ],
+  [
+   26.3,
+   "libris,"
+  ],
+  [
+   21.9,
+   "Thomze,"
+  ],
+  [
+   64.5,
+   "!"
+  ],
+  [
+   0.0,
+   "N'ES"
+  ],
+  [
+   43.9,
+   "sufficeret,"
+  ],
+  [
+   68.1,
+   "|"
+  ],
+  [
+   38.1,
+   "Tho-|.;"
+  ],
+  [
+   51.6,
+   "j"
+  ],
+  [
+   22.6,
+   "HOME"
+  ],
+  [
+   50.9,
+   "AQUINATIS,"
+  ],
+  [
+   10.3,
+   "illibátae"
+  ],
+  [
+   26.1,
+   " doctrinze"
+  ],
+  [
+   49.2,
+   "|"
+  ],
+  [
+   49.2,
+   "tum."
+  ],
+  [
+   55.2,
+   ".|"
+  ],
+  [
+   19.8,
+   "pre"
+  ],
+  [
+   57.9,
+   ".|"
+  ],
+  [
+   37.9,
+   "verbórum,"
+  ],
+  [
+   22.3,
+   ";"
+  ],
+  [
+   19.7,
+   "[qui"
+  ],
+  [
+   69.4,
+   "tenüerit,"
+  ],
+  [
+   65.8,
+   "|"
+  ],
+  [
+   46.0,
+   "trámite."
+  ],
+  [
+   53.3,
+   "Tolosa."
+  ],
+  [
+   61.5,
+   "Thoma:"
+  ],
+  [
+   57.1,
+   " verídi-"
+  ],
+  [
+   44.7,
+   "Y"
+  ],
+  [
+   68.9,
+   "czelé-"
+  ],
+  [
+   43.1,
+   "exórte"
+  ],
+  [
+   56.5,
+   "víct:e"
+  ],
+  [
+   37.5,
+   "cive"
+  ],
+  [
+   33.2,
+   "vitae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

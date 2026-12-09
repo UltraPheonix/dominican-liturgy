@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1368,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "62* COMMUNE PLURIM\n\nAD SEXTAM.\nCapitulum. Sap. 10.\nEDDIDIT Deus mercédem\nlabórum Sanctórum suórum, et deduxit illos in via mirábili : et fuit illis in velaménto\ndiéi, et in luce stellárum nocte.\nE. Exsultent justi * In conspéctu Dei. Exsultent. Y. Et\ndelecténtur in lætítia. In conspéctu Dei. Glória. Exsultent.\nX. Justi autem in perpétuum\nvivent. I, Et apud Dóminum\nest merces eórum.\n\nAD NONAM.\nCapitulum. Sap. 3.\nUSTORUM ánimæ in manu\n\n] Dei sunt, et non tanget illos\n\norméntum malítiæ. Visi sunt\nóculis insipiéntium mori : illi\nautem sunt in pace.\n\nK.. Justi autem* In perpétuum\nvivent. Justi autem. Y, Et apud\nDóminum est merces eórum.\nIn perpétuum vivent. Glória.\nJusti autem.\n\nV. Mirábilis Deus. E. In Sanctis suis.\n\nAD II. VESPERAS.\nPsalmus 10g.\nDixit Dóminus Dómino\n\" meo : * Sede a dextris\nmeis :\n\nDonec ponam inimícos tuos, *\nscabéllum pedum tuórum.\n\nVirgam virtutis tuæ emittet\nDóminus ex Sion : * domináre\nin médio inimicórum tuórum.\n\nTecum princípium in die virtutis tuæ in splendóribus sanctórum : * ex utero ante lucíferum génui te.\n\nJurávit Dóminus, et non poenitébit eum : * Tu es sacérdos\nin ætérnum secundum órdinem Melchísedech.\nIORUM MARTYRUM,\n\n\" . . —MÓ\n\nDóminus a dextris tuis, *coq\nfrégit in die iræ suæ reges.\n\nJudicábit in natiónibus, im.\nplébit ruinas : * conquassábit\ncápita in terra multórum.\n\nDe torrénte in via bibet . *|\nproptérea exaltábit caput.\n\nPsalmus i12.\n\nLaudate pueri Dóminum :*\nlaudáte nomen Dómini.\n\nSit nomen Dómini benedi.\nctum, * ex hoc nunc, et usque\nin saeculum.\n\nA solis ortu usque ad occá.\nsum, * laudábile nomen Dó.\nmini.\n\nExcélsus super omnes gentes\nDóminus, * et super cælos glória ejus.\n\nQuis sicut Dóminus Deus noster, qui in altis hábitat, * et\nhumília réspicit in cælo et in\nterra?\n\nSuscitans a terra ínopem, *et\nde stércore érigens páuperem:\n\nUt cóllocet eum cum principibus, * cum princípibus pópuli sui.\n\nQui habitáre facit stérilem in\ndomo, * matrem filiórum lætántem.\n\nPsalmus 115.\n\nKEDIDI, propter quod locutus sum : * ego autem\nhumiliátus sum nimis.\n\nEgo dixi in excéssu meo :*\nOmnis homo mendax.\n\nQuid retríbuam Dómino, *\npro ómnibus, quæ retribuit\nmihi ?\n\nCálicem salutáris accípiam :*\net nomen Dómini invocábo.\n\nVota mea Dómino reddam\ncoram omni pópulo ejus : *\npretiósa in conspéctu Dómin!\nmors sanctórum ejus :",
+ "chars": 2279,
+ "word_count": 401,
+ "mean_conf": 89.37,
+ "weak_pct": 6.73,
+ "weak_words": [
+  [
+   42.6,
+   "I,"
+  ],
+  [
+   41.7,
+   "ánimze"
+  ],
+  [
+   69.7,
+   "]"
+  ],
+  [
+   53.9,
+   "K.."
+  ],
+  [
+   2.8,
+   "Et"
+  ],
+  [
+   2.8,
+   "apud"
+  ],
+  [
+   22.9,
+   "E."
+  ],
+  [
+   33.3,
+   "1iXIT"
+  ],
+  [
+   61.3,
+   "\""
+  ],
+  [
+   37.8,
+   "tuos,"
+  ],
+  [
+   37.8,
+   "*"
+  ],
+  [
+   32.2,
+   "emittet"
+  ],
+  [
+   67.7,
+   "zetérnum"
+  ],
+  [
+   24.6,
+   "—MÓ"
+  ],
+  [
+   0.0,
+   "*coq"
+  ],
+  [
+   64.3,
+   "im."
+  ],
+  [
+   54.3,
+   "i12."
+  ],
+  [
+   40.2,
+   "püeri"
+  ],
+  [
+   35.4,
+   "Dómini"
+  ],
+  [
+   40.8,
+   "benedi."
+  ],
+  [
+   0.0,
+   "saeculum."
+  ],
+  [
+   68.1,
+   "occá."
+  ],
+  [
+   32.7,
+   "humília"
+  ],
+  [
+   35.6,
+   "páuperem:"
+  ],
+  [
+   33.7,
+   "lz-"
+  ],
+  [
+   62.4,
+   "Dómino,"
+  ],
+  [
+   68.5,
+   "invocábo."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 354,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "272 INFRA HEBD. DO!\n\nLectio iij.\n\nN petris manet, et in præ-\n\nruptis silícibus commorátur,\natque inaccéssis rupibus. Inde\ncontemplátur escam, et de\nlonge óculi ejus prospiciunt.\nPulli ejus lambent sánguinem :\net ubicumque cadáver fuerit,\nstatim adest. Et adjécit Dóminus, et locutus est ad Job :\nNumquid qui conténdit cum\nDeo, tam íácile conquiéscit?\nutique qui árguit Deum, debet\nrespondére ei.\n\nFERIA QUINTA.\n\nDe libro Job.\nLectio j. Cap. 40.\n\nESPONDENS autem Déómi-\n\nnus Job de turbine, dixit :\nAccinge sicut vir lumbos tuos :\ninterrogábo te : et indica mihi.\nNumquid irritum fácies judicium meum : et condemnábis\nme, ut tu justificéris? Et si\nhabes bráchium sicut Deus, et\nsi voce simili tonas? Circumda\ntibi decórem, et in sublime\nerígere, et esto gloriósus, et\nspeciósis induere véstibus.\n\nLectio ij.\n\nISPERGE supérbos in fuD róre tuo, et respiciens\nomnem arrogántem humilia.\nRéspice cunctos supérbos, et\nconfunde eos, et cóntere impios in loco suo. Abscónde eos\nin pulvere simul, et fácies\neórum demérge in fóveam : et\nego confitébor quod salváre te\npossit déxtera tua, Ecce, Béhemoth, quem feci tecum, faenum\nquasi bos cómedet.\n\nLectio iij.\n\nN extráhere póteris Le-\n\nvíathan hamo, et fune\nligábis linguam ejus? Numa ÓÀR\nM, II. SEPTEMBRIS,\n\n\" , —ÓR— MÀ\nquid pones círculum in nár.\nbus ejus, aut armílla perforábis\nmaxillam ejus? Numquid mul.\ntiplicábit ad te preces, aut fo.\nquétur tibi móllia? Numquid\nfériet tecum pactum, et accipies\neum servum  sempitérnum?\nNumquid illudes ei quasi avi,\naut ligábis eum ancillis tuis?\n\nFERIA SEXTA.\nDe libro Job.\nLectio j. Cap. 42.\nD» ESPONDENS autem Job Dómino, dixit ; Scio quia\nómnia potes, et nulla te latet\ncogitátio. Quis est iste, qui\ncelat consilium absque sciéntia? ideo insipiénter locutus\nsum, et qui ultra modum\nexcéderent sciéntiam meam.\nAudi, et ego loquar : interrogábo te, et respónde mthi, Audiítu auris audivi te, nunc\nautem óculus meus videt te.\nIdcirco ipse me reprehéndo, et\nago pceniténtiam in favilla et\ncinere,\nLectio ij.\nOSTQUAM autem locutus est\nDóminus verba hæc ad\nJob, dixit ad Eliphaz Themanítem : Irátus est furor meus\nin te, et in duos amicos tuos,\nquóniam non estis locuti coram me rectum, sicut servus\nmeus Job. Sumite ergo vobis\nseptem tauros, et septem arietes, et ite ad servum meum\nJob, et offérte holocáustum\npro vobis,\nLectio iij. ^\"\nOR autem servus meus orábit\npro vobis : fáciem ejus sus\nCípiam ut non vobis imputétur\nstultitia : neque enim locut!\nestis ad me recta, sicut Servus\neius on",
+ "chars": 2473,
+ "word_count": 429,
+ "mean_conf": 88.97,
+ "weak_pct": 7.23,
+ "weak_words": [
+  [
+   49.0,
+   "prze-"
+  ],
+  [
+   63.1,
+   "silícibus"
+  ],
+  [
+   21.1,
+   "íácile"
+  ],
+  [
+   25.8,
+   "irritum"
+  ],
+  [
+   69.5,
+   "respiciens"
+  ],
+  [
+   0.0,
+   "a"
+  ],
+  [
+   0.0,
+   "ÓÀR"
+  ],
+  [
+   0.0,
+   "SEPTEMBRIS,"
+  ],
+  [
+   43.2,
+   "\""
+  ],
+  [
+   9.0,
+   ","
+  ],
+  [
+   0.0,
+   "—ÓR—"
+  ],
+  [
+   42.4,
+   "MÀ"
+  ],
+  [
+   53.8,
+   "nár."
+  ],
+  [
+   57.3,
+   "armílla"
+  ],
+  [
+   57.6,
+   "fériet"
+  ],
+  [
+   0.0,
+   "accipies"
+  ],
+  [
+   68.0,
+   "illüdes"
+  ],
+  [
+   40.1,
+   "Quis"
+  ],
+  [
+   58.8,
+   "gábo"
+  ],
+  [
+   19.7,
+   "Au-"
+  ],
+  [
+   39.6,
+   "diítu"
+  ],
+  [
+   61.8,
+   "te."
+  ],
+  [
+   13.1,
+   "Idcirco"
+  ],
+  [
+   67.7,
+   "cinere,"
+  ],
+  [
+   33.7,
+   "locüti"
+  ],
+  [
+   61.9,
+   "OR"
+  ],
+  [
+   29.7,
+   "sus"
+  ],
+  [
+   53.2,
+   "Cípiam"
+  ],
+  [
+   65.1,
+   "locut!"
+  ],
+  [
+   20.0,
+   "eius"
+  ],
+  [
+   19.0,
+   "on"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.48
+}

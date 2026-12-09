@@ -1,0 +1,44 @@
+{
+ "volume": 1,
+ "pdf_page": 1561,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "LITANUE S. JOSEPIE\n\nProtéctor sancte  Ecclesiæ,\nora pro nobis.\n\nAgnus Dei, qui tollis peccáta\nmundi, parce nobis Dómine.\n\nAgnus Dei, qui tollis peccáta\nmundi, exáudi nos Dómine.\n\nAgnus Dei, qui tollis peccáta\nmundi, miserére nobis.\n\nY. Constítuit eum dóminum\n\ndomus suæ. E. Et príncipem\n\nomnis possessiónis suae.\nH SPONSI E. M. V.\n\nOrémus. Oratio.\n\nDeus, qui ineffábili proviD déntia beátum Joseph sanctíssimæ Genitrícis tuae Sponsum eligere dignátus es : præsta, quaesumus, ut quem protectórem venerámur in terris,\nintercessórem habére mereámur in caelis : Qui vivis et regnas per ómnia sæcula sceculórum. E. Amen.",
+ "chars": 615,
+ "word_count": 102,
+ "mean_conf": 90.36,
+ "weak_pct": 6.86,
+ "weak_words": [
+  [
+   32.1,
+   "LITANUE"
+  ],
+  [
+   59.6,
+   "JOSEPIE"
+  ],
+  [
+   16.1,
+   " Ecclésize,"
+  ],
+  [
+   62.7,
+   "E."
+  ],
+  [
+   56.6,
+   "suae."
+  ],
+  [
+   59.8,
+   "intercessórem"
+  ],
+  [
+   26.7,
+   "szecula"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 2.39
+}

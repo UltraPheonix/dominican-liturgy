@@ -1,0 +1,60 @@
+{
+ "volume": 1,
+ "pdf_page": 1568,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 227.0,
+ "text": "4 INDEX FESTORUM.\n\n13.) Domin. proxima post Fest. S. Matthai Apc\nde Gielniów, Conf. Tot. Duplex 1. clas. P\nDecr. S. R. C. 14. Julii 1753. approbante.\n\n14) Die 28. Septembris. S. Venceslai, Mart.\nsolum, utpote Titularis Patronus Eccles.\n\n15) Domin. II. Octobris. B. Vincentii Kadlut\n(Pro Dicc. Cracoviensi). Ex concessione.\n16.) Domin. IV. Octobris. S. Joannis Cantii, C\nCompatronus principalis Regni Polonis.\nMissa propria approbata die 23. Dec. 176\nutroque Clero recitari posse indulsit S. R.\n\n17.) Die 15. Octobris. S. Hedvigis, Vid. Tot.\nprincipalis Regni Poloniæ.\n\n18.) Die 25. Octobris. Festum Gratiarum Acti:\ncessum ab Urbano VIII. prout legitur in 1.\n\n19.) Domin. post XIII. Novemb. S. Stanislai K«\n1. clas. Patronus principalis Regni Poloni\nDecimo a. D. 1674.\nost. et Evang. B. Ladislai\n\"atronus principalis — ex\nBenedicto XIV.\n\nTot. Duplex. (Cracovig\ncath.).\n\nbek, Conf. Tot. Duplex,\nS. R. C. 29. Jan. 1768.\n\nzonf. Tot. Duplex 1. clas.\n. S. R. C. 16. Febr. 1737.\n7.; Hymnos revisit et ab\n. C. die 21. Jan. 1769.\n\nDuplex. Patrona minus\n\nonis. Tot. Duplex. ConLectionibus pro II. Noct.\n\nostka, Conf. Tot. Duplex\nize declaratus a Clemente",
+ "chars": 1144,
+ "word_count": 188,
+ "mean_conf": 91.73,
+ "weak_pct": 5.85,
+ "weak_words": [
+  [
+   48.0,
+   "Matthai"
+  ],
+  [
+   57.9,
+   "Mart."
+  ],
+  [
+   62.8,
+   "15)"
+  ],
+  [
+   69.4,
+   "concessione."
+  ],
+  [
+   2.6,
+   "Polonis."
+  ],
+  [
+   17.1,
+   "K«"
+  ],
+  [
+   69.3,
+   "Ladislai"
+  ],
+  [
+   64.7,
+   "(Cracovig"
+  ],
+  [
+   57.8,
+   "zonf."
+  ],
+  [
+   21.3,
+   "Tot."
+  ],
+  [
+   47.0,
+   "Tot."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 2.69
+}

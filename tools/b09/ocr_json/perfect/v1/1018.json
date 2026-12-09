@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1018,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "932 XXII. FEBR. CATHEDRA S.\n\nLectio ij.\nN quo exsultábitis, módicum\nnunc si opórtet contristári\nin váriis tentatiónibus : ut probátio vestrae fidei multo pretiósior auro (quod per ignem\nprobátur) inveniátur in laudem, et glóriam, et honórem,\nin revelatióne Jesu Christi :\nquem, cum non vidéritis, diligitis : in quem nunc quoque\nnon vidéntes créditis : credéntes autem exsultábitis lætítia\ninenarrábili, et glorificáta :\nreportántes finem fídei vestrae,\n\nsalutem animárum.\n\nRr. ij. Justus germinábit sicut\nllium, * Et florébit in ætérnum ante Dóminum. y. Plantátus in domo Dómini, in átriis\ndomus Dei nostri. — Et florébit\nin aetérnum ante Dóminum.\n\nLectio iij.\n\nD qua salute exquisiérunt,\n\natque scrutáti sunt Prophétæ, qui de futura in vobis.\ngrátia prophetavérunt : scrutántes in quod, vel quale tempus significáret in eis Spíritus\nChristi : prænuntians eas, quæ\nin Christo sunt, passiónes, et\nposterióres glórias : quibus revelàtum est quia non sibimetipsis, vobis autem  ministrábant ea, quæ nunc nuntiáta\nsunt vobis per eos, qui evangelizavérunt vobis, Spíritu\nsancto misso de cælo, in quem\ndesíderant ángeli prospícere.\n\nRr. iij. Iste Sanctus digne in\nmemóriam vértitur hóminum,\nqui ad gáudium tránsiit angelórum : * Quóniam in hac\nperegrinatióne solo córpore\nconstitutus, cogitatióne et aviditáte In illa ætérna pátria\nconversátus est. X. Vinculis\ncarnis absolutus, taléntum sibi\n\nPETRI ANTIOCHI/E EXTRA T, P\n\n, L L ————\ncréditum Dómino suo duplicá.\ntum reportávit. — Quóniam.\nGlória. In illa ætérna pátria\nconversátus est.\nIN II. NOCTURNO.\nSermo sancti Augustini\nEpíscopi.\n(Serm. 15. de Sanctis.)\nLectio iv,\nNSTITUTIO solemnitátis ho.\ndiérnze a senióribus nostris\nCáthedræ nomen accépit, ídco\nquod primus Apostolórum Pe.\ntrus hódie Episcopátus Cáthe.\ndram  suscepísse  referátur.\nRecte ergo Kcclésiae natálem\nSedis illius colunt, quam Apóstolus pro Ecclesiárum salute\nsuscépit, dicénte Dómino : Tu\nes Petrus, et super hanc petram\naedificábo Ecclésiam meam.\nE. iv. Magnificávit eum in\nconspéctu regum, * Ft dedit\nilli corónam glóriæ. Y. Státuit\nilli testaméntum sempitérnum,\net beatificávit illum in glória.\n— Et dedit illi.\nLectio v.\nETRUM itaque fundaméntum Ecclésiae Dóminus nominávit : et ideo digne fundaméntum hoc Ecclésia colit,\nsupra quod ecclesiástici ædificii altitudo consurgit. Unde\nconveniénter Psalmus, qui lectus est, dicit : Exáltent eum\nin ecclésia plebis, et in cáthedra seniórum laudent eum.\nBenedictus Deus, qui beátum\nPetrum Apóstolum in Ecclésia exaltári praecépit : quia\ndignum est ut fundaméntum\nhoc in Ecclésia honorétur per\nquod ad cœlum conscénditur.\nRr. v. Amávit eum Dóminus,\net ornávit eum : stolam glórke\ninduit eum, * Et ad portas Paradísi coronávit eum. Y . Induit",
+ "chars": 2705,
+ "word_count": 437,
+ "mean_conf": 89.63,
+ "weak_pct": 6.64,
+ "weak_words": [
+  [
+   0.0,
+   "CATHEDRA"
+  ],
+  [
+   35.0,
+   "lzetítia"
+  ],
+  [
+   38.7,
+   "vestrae,"
+  ],
+  [
+   34.9,
+   "Rr."
+  ],
+  [
+   34.9,
+   "ij."
+  ],
+  [
+   40.4,
+   "zetér-"
+  ],
+  [
+   65.6,
+   "D"
+  ],
+  [
+   32.7,
+   "velàtum"
+  ],
+  [
+   61.7,
+   "quz"
+  ],
+  [
+   38.8,
+   "czelo,"
+  ],
+  [
+   38.8,
+   "in"
+  ],
+  [
+   41.2,
+   "——"
+  ],
+  [
+   39.0,
+   "ANTIOCHI/E"
+  ],
+  [
+   69.3,
+   "L"
+  ],
+  [
+   38.7,
+   "————"
+  ],
+  [
+   69.3,
+   "||"
+  ],
+  [
+   39.5,
+   "ídco"
+  ],
+  [
+   55.5,
+   "Kcclésiae"
+  ],
+  [
+   52.9,
+   "glórize."
+  ],
+  [
+   58.8,
+   "illi"
+  ],
+  [
+   58.8,
+   "testaméntum"
+  ],
+  [
+   59.9,
+   "itaque"
+  ],
+  [
+   41.0,
+   "zedifi-"
+  ],
+  [
+   1.5,
+   "Benedictus"
+  ],
+  [
+   34.1,
+   "praecépit"
+  ],
+  [
+   18.4,
+   "induit"
+  ],
+  [
+   62.5,
+   "Y"
+  ],
+  [
+   22.2,
+   "."
+  ],
+  [
+   22.2,
+   "Induit"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.58
+}

@@ -1,0 +1,124 @@
+{
+ "volume": 2,
+ "pdf_page": 1277,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "OFFICIUM QUOTIDI\n\nTu, devicto mortis aculeo, *\n\naperuísti credéntibus regna\ncaelórum.\n\nTu ad déxteram Dei sedes *\nin glória Patris. à\n\nJudex créderis * esse ventuTUS, wy\n\nTe ergo quaesumus, tuis fámulis subveni : * quos pretióso\nsánguine redemisti. —\n\nJEtérna fac cum sanctis tuis *\nin glória numerári.\n\nSalvum fac pópulum tuum\nDémine,* et bénedic hereditáti\ntuae,\n\nEt rege eos, * et extólle illos\nusque in ætérnum.\nPer síngulos dies * benedici-\n\nmus te.\n\nEt laudámus nomen tuum in\nseculum, * et in saeculum sæculi.\n\nDignáre Dómine die isto *\nsine peccáto nos custodire.\n\nMiserére nostri Dómine : *\nmiserére nostri.\n\nFiat misericórdia tua Dómine\nsuper nos, * quemádmodum\nsperávimus in te.\n\nIn te Dómine sperávi : * non\nconfundar in ætérnum.\n\nAnte Laudes Y, Ora pro nobis sancta Dei Génitrix. E», Ut\ndigni efficiámur promissiónibus Christi.\n\nAD LAUDES.\n\n.F. Deus in adjutórium meum\ninténde. b. Dómine ad adjuvándum me festina. Glória\nPatri, Alleluia. vel Laus tibi\nDómine...\n\nSuper Psalmos sola Aua, Post\npartum Virgo invioláta permansisti : Dei Génitrix intercéde pro nobis, Psalmus Dóminus regnávit. cum ceteris,\nPag. 17.\n[ANUM B, MARI/E V. 163*\n\nCapitulum. Eccli. 24.\nGO quasi vitis fructificávi\nsuavitátem odóris : et flores\n\nmei fructus honóris et honestá-\n\ntis. E. Deo grátias.\nHymnus.\nGLORIOSA Dómina,\nQ Excélsa supra sidera :\n\nQui te creávit próvide\n\nLactásti sacro ubere.\n\nQvuop Heva tristis ábstulit\nTu reddis almo gérmine :\nIntrent ut astra flébiles,\n\nCaeli fenéstra facta es.\n\nTv Regis alti jánua\nEt porta lucis fulgida :\n\nVitam datam per Virginem\nGentes redémptæ pláudite.\n\nMaARIA Mater grátiæ,\nMater misericórdiæ,\n\nTu nos ab hoste prótege,\n\nEt hora mortis suscipe.\n\nGLORIA tibi Dómine,\n\nQui natus es de Virgine,\n\nCum Patre et sancto Spiritu,\n\nIn sempitérna secula, Amen.\nX. Elégit eam Deus, et prz-\n\nelégit eam. HE. Et habitáre\n\neam facit in tabernáculo suo.\n\nPER ADVENTUM :\nAd Benedictus Ana. Spíritus\nsanctus in te descéndet María :\nne tímeas, habébis in utero Fílium Dei, alleluia.\nDóminus vobiscum, ly, Et\ncum spiritu tuo.\n\nOrémus. Oratio.\nDeus, qui de beátæ Maríæ\nVirginis utero Verbum\n\ntuum, Angelo nuntiánte, carnem suscipere voluisti : presta\nsupplícibus tuis ut qui vere eam\nGenitricem Dei crédimus, ejus\napud te intercessiónibus adjuvémur. Per eumdem Christum\nDóminum nostrum, Er, Amen.",
+ "chars": 2309,
+ "word_count": 382,
+ "mean_conf": 88.61,
+ "weak_pct": 7.07,
+ "weak_words": [
+  [
+   69.4,
+   "devicto"
+  ],
+  [
+   44.5,
+   "aperuísti"
+  ],
+  [
+   66.4,
+   "wy"
+  ],
+  [
+   51.8,
+   "quaesumus,"
+  ],
+  [
+   34.9,
+   "redemisti."
+  ],
+  [
+   58.6,
+   "—"
+  ],
+  [
+   61.5,
+   "tuae,"
+  ],
+  [
+   67.5,
+   "zetérnum."
+  ],
+  [
+   39.3,
+   "b."
+  ],
+  [
+   41.2,
+   "Patri,"
+  ],
+  [
+   46.8,
+   "céde"
+  ],
+  [
+   5.5,
+   "E."
+  ],
+  [
+   34.1,
+   "MaARIA"
+  ],
+  [
+   39.8,
+   "grátize,"
+  ],
+  [
+   42.9,
+   "misericórdize,"
+  ],
+  [
+   24.4,
+   "suscipe."
+  ],
+  [
+   15.3,
+   "Spiritu,"
+  ],
+  [
+   26.7,
+   "secula,"
+  ],
+  [
+   38.7,
+   "HE."
+  ],
+  [
+   49.5,
+   "Fí-"
+  ],
+  [
+   27.2,
+   "alleluia."
+  ],
+  [
+   2.1,
+   "vobiscum,"
+  ],
+  [
+   8.8,
+   "ly,"
+  ],
+  [
+   55.4,
+   "spiritu"
+  ],
+  [
+   54.4,
+   "Maríze"
+  ],
+  [
+   5.7,
+   "Virginis"
+  ],
+  [
+   60.9,
+   "suscipere"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

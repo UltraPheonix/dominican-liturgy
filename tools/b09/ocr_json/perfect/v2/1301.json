@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 1301,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM DE\n\nmiserére mei Deus, et salva\nme. Y. Deus in nómine tuo\nsalvum me fac, et in virtute\ntua libera me. — Quia.\nLectio viij. Job r9.\nELLI méæ, consumptis cárnibus, adhaesit os meum,\net derelicta sunt tantummodo\nlábia circa dentes meos. Miserémini mei, miserémini mei,\nsaltem vos amíci mei, quia\nmanus Dómini tétigit me.\nQuare persequímini me sicut\nDeus, et cárnibus meis saturámini? Quis mihi tribuat ut\nscribántur sermónes mei? Quis\nmihi det ut exaréntur in libro\nstylo férreo, et plumbi lámina, vel celte sculpántur in sílice? Scio enim quod Redémptor\nmeus vivit, etin novissimo die\nde terra surrecturus sum : et\nrursum — circumdabor — pelle\nmea, et in. carne mea vidébo\nDeum  Salvatórem — meum.\nQuem visurus sum ego ipse,\net óculi mei conspecturi sunt,\n*t non álius : repósita est hæc\nspes mea in sinu meo.\nH. viij; Meménto mei Deus :\nquia ventusest vita mea, * Nec\naspiciet me visus hóminis.\nY. Et non revertétur óculus\nmeus, ut vídeat bona, Nec\naspiciet.\nLectio ix. Job 1o.\nQ' de vulva eduxisti\nme ? qui utinam constumptus essem ne óculus me vidéret. Fuíssem quasi non essem,\nde utero translátus ad tumulum, Numquid non páucitas\ndiérum meórum finiétur brevi?\nDimitte ergo me, ut plangam\npáululum dolórem meum :ántequam vadam et non revértar, ad terram tenebrósam, et\n\nái —\nIFUNCTORUM. 187*\n\nopértam mortis calígine : terram misérie et tenebrárum,\nubi umbra mortis, et nullus\nordo, sed sempitérnus horror\ninhábitat,\n\nE. ix. Libera me Dómine de\nmórte ætérna, in die illa\ntreménda : * Quando cæli\n\nmovéndi sunt, et terra : Dum\nvéneris judicáre sæculum per\nignem,\n\n*. Dies illa dies iræ, calamilátis et misériæ, dies magna\netamára valde.— Quando caeli.\nusque ad Dum véneris. exclusive.\n\nY. Tremens factus sum ego,\net tímeo, dum discussio vénerit, atque ventura ira. — Dum\nvéneris Judicáre sæculum per\nignem.\n\nY. Creátor ómnium rerum\nDeus, qui me de limo terræ\nformásti, et mirabiliter próprio\nsánguine redemísti, corpusque\nmeum, licet modo putréscat,\nde sepulcro fácies in die judicii\nresuscitári : exáudi, exáudi me,\nut ànimam meam in sinu Abrahæ patriárchæ tui jubeas collocári. E. Libera me Dómine de\nmorte ætérna, in die illa treménda, Quando caeli movéndi\nsunt et terra, Dum véneris judicáre seculum per ignem.\n\nAD LAUDES.\nImmediate inchoetuc\nPsalmus 50.\n\nMiserere mei Deus, * secundum magnam misericórdiam tuam.\n\nEt secundum multitudinem\nmiseratiónum tuárum, * dele\niniquitátem meam.\n\nAmplius lava me ab iniquitáte mea :* et a peccáto meo\nmunda me.",
+ "chars": 2462,
+ "word_count": 433,
+ "mean_conf": 88.86,
+ "weak_pct": 7.62,
+ "weak_words": [
+  [
+   63.5,
+   "méze,"
+  ],
+  [
+   25.9,
+   "tétigit"
+  ],
+  [
+   55.1,
+   "saturá-"
+  ],
+  [
+   39.2,
+   "síli-"
+  ],
+  [
+   50.5,
+   "—"
+  ],
+  [
+   0.0,
+   "H."
+  ],
+  [
+   0.0,
+   "viij;"
+  ],
+  [
+   26.7,
+   "mea,"
+  ],
+  [
+   26.7,
+   "*"
+  ],
+  [
+   49.4,
+   "aspiciet."
+  ],
+  [
+   50.5,
+   "Q'"
+  ],
+  [
+   68.9,
+   "eduxisti"
+  ],
+  [
+   49.3,
+   "ütinam"
+  ],
+  [
+   62.8,
+   "constüm-"
+  ],
+  [
+   68.0,
+   "Dimitte"
+  ],
+  [
+   4.6,
+   "ái"
+  ],
+  [
+   67.9,
+   "—"
+  ],
+  [
+   9.5,
+   "IFUNCTORUM."
+  ],
+  [
+   61.0,
+   "187*"
+  ],
+  [
+   50.9,
+   ":"
+  ],
+  [
+   0.0,
+   "misérie"
+  ],
+  [
+   16.1,
+   "Libera"
+  ],
+  [
+   0.0,
+   "zetérna,"
+  ],
+  [
+   61.1,
+   "látis"
+  ],
+  [
+   46.8,
+   "misérize,"
+  ],
+  [
+   19.2,
+   "caeli."
+  ],
+  [
+   55.8,
+   "sive."
+  ],
+  [
+   56.4,
+   "judicii"
+  ],
+  [
+   46.2,
+   "E."
+  ],
+  [
+   46.2,
+   "Libera"
+  ],
+  [
+   43.4,
+   "seculum"
+  ],
+  [
+   51.1,
+   "se-"
+  ],
+  [
+   68.4,
+   ":*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

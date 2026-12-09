@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 891,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "DIE X. JANUARII\n\nDIE X. JANUARII.\nB. GUNDISALVI\nCONF. ORD, PRJED.\nTOTUM DUPLEX.\nAD I. VESPERAS.\nSuper Psalmos Ana. Apostólicae virtutis Gundisálvus imitátor ac aemulus repósitam in\ncaelis justitiae corónam tandem\naccépit. Psalmus Laudáte pueri.\ncum ceteris, pag. 145.\nCapitulum. Eccli, 49.\nIRECTUS est divínitus in\npæniténtiam — gentis, et\ntulit abominatiónes impietátis,\nEt gubernávit ad Dóminum\ncor ipsius, et in diébus peccatórum corroborávit pietatem.\nR. In rápidi fluminis álveo,\npericlitántium misértus Christi\nservus, pauper ópibus sed fide\ndives, pontem nobilissimum\naggréssus est * In nómine Dómini. Y. Ad impérium ejus\ntacta báculo rupes vinum fundébat, et illi ad manum plácidi\ncoufluébant pisces. — [n nómine Dómini. Glória. In nómine Dómini,\nHymnus.\nD sacerdótis nova Gundisálvi\nFesta, decursu redeuntis anni,\nCónfluat cantu résonans canóro\nTurba fidélis.\nATTAMEN plausu modulatióre\nPredicatórum sacer Ordo,\ncujus\nExstitit magnum decus ille,\nsacros\nCóncinat hymnos.\nMaGNA magnárum documénta vivens\nAnte virtutum dedit : ad supérna\n\nM —\nI. E. GUNDISALVI, 8os\n\n; Regna translátus dat ubíque\nvitæ\nSigna beátæ.\nILLIUS nomen pópuli cadéntis\nSolis, afflicti várie, salutant :\nFállitur nemo, queriturve mæstus\nDamna repuulsze,\nIrLius currunt ad opem sepulcri,\nDíssiti quamvis procul, agminátim :\nNec capit duplex Amaránthus\namplas\nSepe catérvas.\nLAUS sit ætérnæ pia Trinitáti,\nCujus e caelo párilis potéstas,\nQuidquid est, quidquid viget\nac movétur,\nOmne gubérnat. Amen. -—\n\nY. Ora pro nobis beate Gundisálve. Ry, Ut digni efficiámur\npromissiónibus Christi,\n\nAd Magnificat Ana. In carne\npraeter carnem vivens, angéliCm castitátis imáginem exhiíbuit : cujus nomen dignum est\nquod immortáli memóriæ consecrétur. Oratio.\n\nDeus, qui beáti Gundisálvi\n\nConfessóris tui mentem\nsancti nóminis tui amóre mirabiliter inlammásti : concéde,\nquaesumus, ut illius vestigiis\ninhæréntes semper te cogitémus, et quæ tibi grata sunt\ninflammáto studio faciámus.\nPer.\n\nMemoria de Octava Epipha-\n\nniæ :\n\nAna. Vidéntes stellam Magi\ngavisi sunt gáudio magno : et\nintrántes domum  obtulérunt\nDómino aurum, thus et myrrham.",
+ "chars": 2104,
+ "word_count": 332,
+ "mean_conf": 88.42,
+ "weak_pct": 9.94,
+ "weak_words": [
+  [
+   26.7,
+   "PRJED."
+  ],
+  [
+   47.2,
+   "VESPERAS."
+  ],
+  [
+   53.8,
+   "Afia."
+  ],
+  [
+   48.7,
+   "aemulus"
+  ],
+  [
+   61.2,
+   "caelis"
+  ],
+  [
+   65.3,
+   "est"
+  ],
+  [
+   66.9,
+   "impietátis,"
+  ],
+  [
+   37.8,
+   "pietatem."
+  ],
+  [
+   36.7,
+   "R."
+  ],
+  [
+   52.4,
+   "Predicatórum"
+  ],
+  [
+   65.8,
+   "ille,"
+  ],
+  [
+   23.6,
+   "M"
+  ],
+  [
+   54.2,
+   "—"
+  ],
+  [
+   69.7,
+   "I."
+  ],
+  [
+   58.2,
+   "|;"
+  ],
+  [
+   63.2,
+   "beátze."
+  ],
+  [
+   39.9,
+   "repuülsze,"
+  ],
+  [
+   47.4,
+   "IrLius"
+  ],
+  [
+   55.0,
+   "Díssiti"
+  ],
+  [
+   59.6,
+   "Sepe"
+  ],
+  [
+   40.0,
+   "zetérnze"
+  ],
+  [
+   42.6,
+   "-—"
+  ],
+  [
+   52.8,
+   "beate"
+  ],
+  [
+   47.9,
+   "Ry,"
+  ],
+  [
+   59.1,
+   "efficiámur"
+  ],
+  [
+   65.1,
+   "praeter"
+  ],
+  [
+   55.9,
+   "Cm"
+  ],
+  [
+   43.4,
+   "exhií-"
+  ],
+  [
+   69.7,
+   "inlammásti"
+  ],
+  [
+   24.8,
+   "quaesumus,"
+  ],
+  [
+   58.2,
+   "illius"
+  ],
+  [
+   58.2,
+   "vestigiis"
+  ],
+  [
+   60.5,
+   "quae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.01
+}

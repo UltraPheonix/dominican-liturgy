@@ -1,0 +1,84 @@
+{
+ "volume": 1,
+ "pdf_page": 139,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "FERIA SECUNDA ^A\n\nin Dómino : * et delectábitur\nsuper salutári suo.\n\nOmnia ossa mea dicent : *\nDómine, quis símilis tibi?\nErípiens inopem de manu\nfortiórum ejus : * egénum et\npáuperem a diripiéntibus eum.\nSurgéntes testes iniqui, * quæ\nignorábam interrogábant me.\nRetribuébant mihi mala pro\nbonis : * sterilitátem ánimae\nmeae.\n\nEgo autem cum mihi molésti\nessent, * induébar cilício.\n\nHumiliábam in jejunio ánimam meam : * et orátio mea\nin sinu meo convertétur.\n\nQuasi próximum, et quasi\nfratrem nostrum, sic complacébam : * quasi lugens et contristátus sic humiliábar.\n\nEt advérsum me lazetáti sunt,\net convenérunt : * congregáta\nsunt super me flagélla, et\nignorávi.\n\nDissipáti sunt, nec compuncti, * tentavérunt me, subsannavérunt me subsannatióne : *\nfrenduérunt super me déntibus suis.\n\nDómine quando respícies? *\nrestítue ánimam meam a malignitáte eórum, a leónibus\nunicam meam.\n\nConfitébor tibi in ecclésia magna, * in pópulo gravi laudábo\nte.\n\nNon supergáudeant mihi qui\nadversántur mihi inique : *\nqui odérunt me gratis et ánnuunt óculis.\n\nQuóniam mihi quidem pacífice loquebántur : *et in iracundia terrae loquéntes, dolos cogitábant.\n\nEt dilatavérunt super me os\nsuum : * dixérunt : Euge, euge,\nvidérunt óculi nostri.\n\nVidísti Dómine, ne sileas : *\nDómine ne discédas a me.\nExsurge et inténde judicio\nmeo : * Deus meus, et Dóminus meus in causam meam.\njudica me secundum justitiam tuam Dómine Deus\nmeus, * et non supergáudeant\nmihi.\n\nNon dicant in córdibus suis :\nEuge, euge, ánimæ nostræ ; *\nnec dicant : Devorávimus\neum.\n\nErubéscant et revereántur\nsimul, * qui gratulántur malis meis.\n\nInduánturconfusióne et reveréntia * qui magna loquuntur\nsuper me.\n\nE.xsultent et læténtur qui volunt justítiam meam : * et dicant semper : Magnificétur\nDóminus, qui volunt pacem\nservi ejus.\n\nEt lingua mea meditábitur\njustítiam tuam, * tota die laudem tuam.\n\nPsalmus 35.\n\nDz injustus ut delínquat\nin semetipso : * non est\ntimor Dei ante óculos ejus.\n\nQuóniam dolóse egit in conspéctu ejus : * ut inveniátur\nintquitas ejus ad ódium.\n\nVerba oris ejus iniquitas, et\ndolus : * nóluit intelligere ut\nbene ágeret.\n\nIniquitátem meditátus est in\ncubíli suo : * ástitit omni viæ\nnon bonæ, * malítiam autem\nnon odivit.\n\nDómine in cælo misericórdia\ntua : * et véritas tua usque ad\nnubes.\n\nJustitia tua sicut montes\nDei : * judicia tua abyssus\nmulta.",
+ "chars": 2334,
+ "word_count": 411,
+ "mean_conf": 91.07,
+ "weak_pct": 4.14,
+ "weak_words": [
+  [
+   25.1,
+   "iniqui,"
+  ],
+  [
+   56.7,
+   "lazetáti"
+  ],
+  [
+   68.3,
+   "€"
+  ],
+  [
+   62.2,
+   "inique"
+  ],
+  [
+   67.1,
+   "os"
+  ],
+  [
+   68.2,
+   "AD"
+  ],
+  [
+   68.7,
+   "sileas"
+  ],
+  [
+   31.4,
+   "judicio"
+  ],
+  [
+   52.9,
+   "Induánturconfusióne"
+  ],
+  [
+   19.3,
+   "lzeténtur"
+  ],
+  [
+   68.7,
+   "justítiam"
+  ],
+  [
+   47.9,
+   "Magnificétur"
+  ],
+  [
+   65.2,
+   "meditábitur"
+  ],
+  [
+   0.0,
+   "intquitas"
+  ],
+  [
+   45.6,
+   "bonz,"
+  ],
+  [
+   45.6,
+   "*"
+  ],
+  [
+   56.0,
+   "Justitia"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

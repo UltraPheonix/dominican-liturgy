@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 273,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 172.0,
+ "text": "má mERS\nAR;£ SUP. PS. LAUD. SEX\n\npig xxi. Ana. O Oriens, |!\nlendor lucis ætérnae, et Sol |:\nwustitiae : veni, et illumina sedéntes in ténebris, et umbra |:\nmortis.\npig xxi. Ana. O. Rex. géntium, et desiderátus eárum,|\nlapísque anguláris, qui facis|\nutraque unum : veni et salva\nhóminem, quem de limo formásti.\npiE xxin. Ana. O Emmánuel, Rex et légifer noster,\nexspectátio géntium et Salvátor eárum : veni ad salvándum\nnos, Dómine Deus noster.\n\nANTIPHONJE IN LAUDIBUS\n\nSUPER PSALMOS DICEND/E\n\nSEX FERIIS ANTE VIGILIAM\nNATIVITATIS DOMINI.\n\n* Antiphonæ hic subjuncta\nper sex Ferias proximas ante\nVigiliam Nativitatis Domini\ndicantur ad Laudes tantum\nsuper Psalmos Feriales consuetos, quando de Tempore fit\nOfficium.\n\nFERIA SECUNDA.\n\nAntiphonæ super Psalmos.\n\n1. Ecce véniet Dóminus princeps regum terra : beáti qui\nparáti sunt occurrere illi.\n\n2. Cum vénerit Fílius hóminis, putas invéniet fidem super\nterram?\n\n3. Ecce jam venit plenitudo\ntémporis, in quo misit Deus\nFilium suum in terras.\n\n4. Hauriétis aquas in gáudio\nde fóntibus Salvatóris.\n\n5. Egrediétur Dóminus de\nloco sancto suo : vénict ut salvet pópulum suum.\n\nFERIA TERTIA.\nAntiphonæ super Psalmos.\n1. Roráte cali désuper, et\n\nnubes pluant justum : aperiá-\n\n——lU\n\ntur terra, et gérminet Salvatórem.\n\n2. Emítte Agnum Dómine\ndominatórem terræ, de Petra\ndesérti ad montem Filiae Sion.\n3. Ut cognoscámus Dómine\nin terra viam tuam : in ómnibus géntibus salutáre tuum.\n\n4. Da mercédem Dómine sustinéntibus te, ut Prophétæ tui\nfidéles inveniántur.\n\ns. Lex per Móysen data est :\ngrátia et véritas per Jesum\nChristum facta est.\n\nFERIA QUARTA.\n\nAntiphona super Psalmos.\nt. Prophétæ praedicavérunt\n\nnasci Salvatórem de Virgine\nMaría.\n\n2. Spiritus Dómini super me :\nevangelizáre paupéribus misit\nme.\n\n. Annuntiáte pópulis, et dicite : Ecce Deus Salvátor noster véniet.\n\n. Ecce véniet Dóminus, ut\nsedeat cum princípibus, et sólium glóriæ téneat.\n\n5. Propter Sion non tacébo,\ndonec egrediátur ut splendor\njustus ejus.\n\nFERIA QUINTA.\n\nAntiphonæ super Psalmos.\n\n1. De Sion véniet Dóminus\nomnípotens, ut salvum fáciat\npópulum suum. :\n\n2. Convértere Dómine aliquántulum, et ne tardes veníre\nad servos tuos.\n\n4. De Sion véniet qui regnaturus est Dóminus : Emmánuel\nmagnum nomen ejus.\n\n4. Ecce Deus meus, et honorábo eum : Deus patris mei, et\nexaltábo cum. e:\n\n. Deus légifer noster, Dóminus rex noster, ipse vénicet, et\nsalvábit nos.",
+ "chars": 2371,
+ "word_count": 405,
+ "mean_conf": 89.1,
+ "weak_pct": 7.9,
+ "weak_words": [
+  [
+   0.0,
+   "má"
+  ],
+  [
+   0.0,
+   "mERS"
+  ],
+  [
+   41.0,
+   "AR;£"
+  ],
+  [
+   58.5,
+   "Afia."
+  ],
+  [
+   29.8,
+   "wustitiae"
+  ],
+  [
+   57.7,
+   "|:"
+  ],
+  [
+   52.1,
+   "xxi."
+  ],
+  [
+   48.8,
+   "O."
+  ],
+  [
+   49.1,
+   "xxin."
+  ],
+  [
+   36.3,
+   "Aha."
+  ],
+  [
+   45.4,
+   "ANTIPHONJE"
+  ],
+  [
+   42.2,
+   "subjuncta"
+  ],
+  [
+   62.4,
+   "1."
+  ],
+  [
+   59.5,
+   "vénict"
+  ],
+  [
+   0.0,
+   "——lÜ"
+  ],
+  [
+   40.8,
+   "|"
+  ],
+  [
+   69.2,
+   "terrze,"
+  ],
+  [
+   18.6,
+   "3."
+  ],
+  [
+   41.6,
+   "s."
+  ],
+  [
+   40.9,
+   "Prophétze"
+  ],
+  [
+   5.6,
+   "praedicavérunt"
+  ],
+  [
+   18.0,
+   "sedeat"
+  ],
+  [
+   69.8,
+   "glórize"
+  ],
+  [
+   58.1,
+   "Psalmos."
+  ],
+  [
+   26.6,
+   "1."
+  ],
+  [
+   3.0,
+   ":"
+  ],
+  [
+   57.5,
+   "cjus."
+  ],
+  [
+   43.8,
+   "e:"
+  ],
+  [
+   67.1,
+   "noster,"
+  ],
+  [
+   39.7,
+   "vénicet,"
+  ],
+  [
+   53.2,
+   "|"
+  ],
+  [
+   39.4,
+   "salvábit"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

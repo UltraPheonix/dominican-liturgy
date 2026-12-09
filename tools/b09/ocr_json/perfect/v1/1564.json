@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 1564,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "2 DIE XV. JAN. B. FRANCI:\n\nforti ánimo hilarique vultu\nsustínuit, ut judex veheménter\nmirarétur. Iterum vero interrogátus, flagris dilacerátus est :\npóstea fere exánimis tractus in\ncárcerem, ubi praecípui sontes\ncápitis damnáti detinebántur,\nsui aspéctu, non modo horum,\nsed ipsórum custódum pietátem excitávit, qui Christiáno\ncuídam permisérunt ut cibos\neídem afférret, ne, prout iníquus judex decréverat, fame\nperiret. Quam pietátem Vir\nDei in eórum salutem ita convértit, ut carcer ille templum\nDei vivi eváderet.\n\nLectio vj.\n\nT's dénuo caesus, post\n\npaucos dies, dum in cárcere\norans, Dolorósa sacri Rosárii\nMystéria recóleret, accitus fuit\na militári praefécto, qui terribili voce increpátum, duris convíciis véluti traditórum ducem\net caput affécit statímque occídi jussit. Francíscus ítaque,\ndivini Agni mansuetudinem\nimitátus,seque totum Deo comméndans, gládio  percussus,\ntriumphans migrávit in caelum, die décima quinta Januá-\n\nIniprimi potest.\nFr. I\n\n\"Typis Societatis S. Joannis Ev.\n\n——À\n\nSCI DE CAPILLAS M. O. pr.\n\n\" ——\nrii, anno millésimo sexcentési.\nmo quadragésimo octávo, Sa.\ncrum ejus corpus, extra mania\ncivitátis a bárbaris projéctum,\nduos menses insepultum jácuit,\ndonec a Christiánis fere ínte.\ngrum repértum, honorifice re.\npósitum fuit. At póstea, novis\nobórtis persecutiónibus, Missio.\nnáriis Ordinis Praedicatórum vi\neréptum ac loco plane occulto\nsepultum est. Caput tamen\nMártyris, a córpore sejunctum,\nprius Manílam, deinde ad cce.\nnóbium sancti Pauli Vallisoletánum fuit translátum, ubi religióse adhuc asservátur. Statim ab ejus passióne, martyrii\ncausa apud Sedem Apostólicam introducta, sed ob vários\nrerum evéntus suspénsa, tandem sub Pontificátu Pii Papæ\nDécimi feliciter fuit absoluta,\nItaque die secunda Maii, anno\nmillésimo nongentésimo nono,\nin Basílica Vaticána Protomártyr Sinénsis Beatórum fastis\nadscríptus est.\nIN III. NOCTURNO.\nHomilia in Evangelium Nisi\ngranum fruménti.de Communi\nunius Martyris non Pontificis,\nPag. 5o*.\n\nHvAcINTHUS-M. CORMIER,\nMagister Generalis Ord. Przed.\n\nangelistze, — Romæ-Tornaci.",
+ "chars": 2050,
+ "word_count": 303,
+ "mean_conf": 89.36,
+ "weak_pct": 5.94,
+ "weak_words": [
+  [
+   45.3,
+   "periret."
+  ],
+  [
+   39.3,
+   "T's"
+  ],
+  [
+   4.5,
+   "accitus"
+  ],
+  [
+   12.4,
+   "increpátum,"
+  ],
+  [
+   12.4,
+   "duris"
+  ],
+  [
+   31.9,
+   "divini"
+  ],
+  [
+   32.7,
+   " percüssus,"
+  ],
+  [
+   38.2,
+   "Iniprimi"
+  ],
+  [
+   69.9,
+   "potest."
+  ],
+  [
+   14.2,
+   "——À"
+  ],
+  [
+   29.8,
+   "——"
+  ],
+  [
+   34.9,
+   "pr."
+  ],
+  [
+   38.0,
+   "mania"
+  ],
+  [
+   26.8,
+   "honorifice"
+  ],
+  [
+   53.6,
+   "cce."
+  ],
+  [
+   52.7,
+   "feliciter"
+  ],
+  [
+   51.3,
+   "absolüta,"
+  ],
+  [
+   35.8,
+   "Romze-Tornaci."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.76
+}

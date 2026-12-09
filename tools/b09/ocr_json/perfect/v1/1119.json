@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1119,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "dt\n\nIN ANNUNTIA\nTEMPORE\n\nTOTUM\n\nAD I. VESPERAS.\nSuper Psalmos Ana. Ave\nMaría grátia plena : Dóminus\ntecum : benedícta tu in muliéribus,alleluia. PsalmusLaudáte\npueri. cum ceteris, pag. 145.\nCapitulum. Isa. 7.\nTene Virgo concípiet, et pá-\n\nnet Filium, et vocábitur\nnomen ejus Emmánuel. Butyrum et mel cómedet, ut sciat\nreprobáre malum, et eligere\nbonum.\nN. Quómodo fiet istud, respóndens ait María, quia virum non cognósco? Angelus\nad hæc : * Spíritus sanctus\nsupervéniet in te, et virtus Altísimi obumbrábit tibi, Alleliia. Y. Ideóque quod nascétur ex te Sanctum vocábitur\nFilius Dei. — Spíritus sanctus.\nGlória. Alleluia.\n\nHymnus.\n\nHic genuflectitur usque ad\nSumens illud Ave.\nA maris stella,\nDei Mater alma,\nAtque semper Virgo,\nelix cæli porta,\nSuuENS illud Ave\nabriélis ore,\nFunda nos in pace,\nlutans nomen Hevæ.\nLVE vincla reis,\nProfer lumen cæcis, :\nÓ—————Á\nIo33\n\nTIONE B. M. V.\nPASCHALI.\nDUPLEX.\n\nMala nostra pelle,\nBona cuncta posce.\nMONSTRA te esse matrem:\n\nSumat per te preces\nQui pro nobis Natus\n\"Tulit esse tuus.\n\nViRGO singuláris,\n\nInter omnes mitis,\n\nNos culpis solutos\nMites fac et castos.\n\nViTAM praesta puram,\nIter para tutum,\n\nUt vidéntes Jesum,\nSemper collætémur.\n\nSir laus Deo Patri,\nSummo Christo decus,\nSpirítui sancto,\n\nTribus honor unus. Amen.\n\nV. Roráte cali désuper, et\nnubes pluant justum, alleluia.\n.K. Aperiátur terra et gérminet Salvatórem, alleluia.\n\nAd Magnificat Ana. Oriétur\nsicut sol Salvátor mundi, et\ndescéndet in uterum Vírginis\nsicut imber super gramen, alleluia, alleláia, alleluia.\n\nOratio.\n\nDeus, qui de beátæ Maríæ\nD Vírginis utero Verbum\ntuum, Angelo nuntiánte, carnem suscipere voluísti : praesta\nsupplícibus tuis ut qui vere\neam Genitricem Dei crédimus,\nejus apud te intercessiónibus\nadjuvémur. Per eumdem.",
+ "chars": 1751,
+ "word_count": 285,
+ "mean_conf": 89.22,
+ "weak_pct": 8.42,
+ "weak_words": [
+  [
+   16.6,
+   "dt"
+  ],
+  [
+   65.2,
+   "ribus,alleluia."
+  ],
+  [
+   25.7,
+   "|"
+  ],
+  [
+   25.7,
+   "Tene"
+  ],
+  [
+   45.6,
+   "Al-"
+  ],
+  [
+   54.5,
+   "liia."
+  ],
+  [
+   61.2,
+   "A"
+  ],
+  [
+   22.0,
+   "SuuENS"
+  ],
+  [
+   66.9,
+   ":"
+  ],
+  [
+   27.0,
+   "Ó—————Á"
+  ],
+  [
+   65.0,
+   "Io33"
+  ],
+  [
+   65.6,
+   "\"Tulit"
+  ],
+  [
+   53.5,
+   "praesta"
+  ],
+  [
+   57.0,
+   "collzetémur."
+  ],
+  [
+   65.9,
+   "V."
+  ],
+  [
+   49.7,
+   ".K."
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   44.8,
+   "alleláia,"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   51.9,
+   "beátze"
+  ],
+  [
+   54.7,
+   "Maríze"
+  ],
+  [
+   49.1,
+   "ütero"
+  ],
+  [
+   60.2,
+   "praesta"
+  ],
+  [
+   0.0,
+   "Genitricem"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.42
+}

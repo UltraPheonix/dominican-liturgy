@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 166,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "8o FERIA QUART.V\n\nDóminus in eis in Sina in sancto. F\n\nAscendisti in altum, * cepisti\ncaptivitátem : * accepisti dona\nin homínibus :\n\nEtenim non credéntes, * inhabitáre Dóminum Deum.\n\nBenedictus Dóminus die quotidie : * prósperum iter fáciet\nnobis Deus salutárium nostrórum.\n\n- Deus noster, Deus salvos fa-\n\nciéndi : * et Dómini, Dómini\néxitus mortis.\n\nVerumtamen Deus confrín--\nget cápita inimicórum  suó-.\nrum : * vérticem capilli perambulántium in delíctis suis.\n\nDixit Dóminus : Ex Basan\nconvértam, * convértam in\nprofundum maris :\n\nUt intingátur pes tuus in sánguine : * lingua canum tuórum\nex inimícis, ab ipso.\n\nVidérunt — ingréssus tuos\nDeus, * ingréssus Dei mei\nregis mei qui est in sancto.\n\nPravenérunt principes conjuncti psalléntibus, * in médio\nJuvenculárum — tympanistriárum.\n\nIn ecclésiis benedícite Deo\nDómino, * de fóntibus Israel.\n\nIbi Bénjamin adolescéntulus, * in mentis excéssu.\n\nPríncipesJuda,duceseórum:*\nprincipes Zábulon, principes\nNéphtali.\n\nManda Deus virtuti tuæ :*\nconfírma hoc Deus, quod operátus es in nobis.\n\nA templo tuo in Jerusalem, *\ntibi ófferent reges munera.\n\nIncrepa feras arundinis, t\ncongregátio taurórum in vaccis populórum : * ut excludant |.\n*6s, qui probáti sunt argénto.\nDíssipa gentes, quæ bella vo-\n\n.\n\nAD MATUTINUM.\n\n\" LN\nlunt : * vénient legáti e\n4Egypto : * æthiópia przevi.\nniet manus ejus Deo.\n\nRegna terræ, cantáte Deo .*\npsállite Dómino :\n\nPsállite Deo, qui ascéndit su.\nper celum cœli, * ad orién.\ntem.\n\nEcce dabit voci suæ vocem\nvirtutis, * date glóriam Deo\nsuper Israel, * magnificéntia\nejus, et virtus ejus in nubibus.\n\nlirábilis Deus in sanctis\nsuis, * Deus Israel ipse dabit\nvirtutem, et fortitudinem plebi\nsuce, * benedictus Deus.\n\nAna. In ecclésiis benedicite\nDómino.\n\nIN ADVENTU :\nV. Egrediétur Dóminus de\nloco sancto suo. ly. Véniet, ut\nsalvet pópulum suum.\n\nAB OCTAVA EPIPHANI/E\nAD QUADRAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nV. Deus vitam meam annuntiávi tibi. . Posuísti lácrimas\nmeas in conspéctu tuo.\n\nIN QUADRAGESIMA :\n\nY. Scápulis suis obumbrábit\ntibi. ly. Et sub pennis ejus sperábis.\n\nTEMPORE PASSIONIS :\n\nX. Ne perdas cum ímpiis\nDeus ánimam meam. kh. Ft\ncum viris sánguinum vitam\nmeam.\n\nVERSICULI ANTE LAUDES.\n\nIN ADVENTU :\n\nAnte Laudes Y.  Emítte\nAgnum Dómine Dominatórem\nterræ. ly. De Petra desérti ad\nmontem filiae Sion.",
+ "chars": 2308,
+ "word_count": 389,
+ "mean_conf": 90.06,
+ "weak_pct": 6.17,
+ "weak_words": [
+  [
+   0.0,
+   "F"
+  ],
+  [
+   40.2,
+   "confrín--"
+  ],
+  [
+   58.7,
+   " suó-."
+  ],
+  [
+   60.8,
+   "tuos"
+  ],
+  [
+   63.9,
+   "tuze"
+  ],
+  [
+   48.2,
+   "Jerüsalem,"
+  ],
+  [
+   61.4,
+   "argénto."
+  ],
+  [
+   64.5,
+   "|"
+  ],
+  [
+   45.4,
+   "|"
+  ],
+  [
+   63.2,
+   "."
+  ],
+  [
+   62.2,
+   "———"
+  ],
+  [
+   59.6,
+   "\""
+  ],
+  [
+   58.8,
+   "LN"
+  ],
+  [
+   57.0,
+   "4Egypto"
+  ],
+  [
+   23.9,
+   "ZEthiópia"
+  ],
+  [
+   14.7,
+   "przevi."
+  ],
+  [
+   62.0,
+   "cceli,"
+  ],
+  [
+   55.1,
+   "orién."
+  ],
+  [
+   53.0,
+   "suce,"
+  ],
+  [
+   65.7,
+   "tiávi"
+  ],
+  [
+   36.6,
+   "."
+  ],
+  [
+   32.4,
+   "kh."
+  ],
+  [
+   50.9,
+   "Y."
+  ],
+  [
+   69.7,
+   "terree."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

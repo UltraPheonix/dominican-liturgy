@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1571,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DIE XXIII. APRIL]\n\nAD MATUTINUM.\nHymnus.\n'MNIS canánus Márt yrem\nApostolumque, Praesulem\nBohémize, Polóniæ,\nHungária, Poruussiae.\n\nNATUS Comes hic nóbilis\nMorbo puer pressus gravi\nVoto paréntum fit Deo\nCoelo patens oblátio.\n\nCRESCIT pius vir témpe-\n\nrans,\nFit Spiritu plenus Dei,\nScriptura sacra díscitur,\nPrius domo non míttitur.\n\nADpiT cathédram Póntifex\nSedens equo, fraeno levi,\nSancto futuro Praesuli\nSoli reclámant ínferi.\n\nDENOS alébat páuperes,\nHumi cubábat lánguidus;\nMox éÉxcitat somnum lapis,\nNox dormiéntem non videt.\n\nJUSTUS, pudícus, sóbrius,\nFormam ferens Antistitum,\nPer signa, per mirácula\nExémpla tradit ómnibus.\n\nCHRISTUS vidétur vénditus,\nGregem dolet depérditum,\nPrecépta contémni videt,\nGentis saluti próvidct.\n\nHasris pio dum Praesuli\nNecem parant incréduli,\nConfóssus aris víncitur,\n\nDum vincit, interficitur.\n\nAURI levi sat póndere\nCorpus redémptum vénditur;\nGnesnam suis reducitur,\nPastor salutis rédditur.\n\nQucsuMUS, Auctor óm-\n\nnium, etc.\n\nJEsu, Redémptor ómnium,\nDimítte nostra crímina,\n\nDa Mártyris per praemia\nætérna nobis gáudia.\nAmen.\nIS. S. ADALBERTI. 7\n\nIN NOCTURNO.\nLectio ij.\n\nDALBERTUS Epíscopus Pragénsis, in Bohémia nobilíssimis paréntibus, Sláunico\nLibicénsi cómite, ac Strzezysláva natus, Voytéchus ántea\npátrio sermóne dictus fuit : ab\nEpíscopo autem Magdeburgénsi Adalbérto, apud quem deínceps pie ac honestíssime educátus est, Álterum nomen accépit. Postquam Ditmáro in EpiScopátu Pragénsisuccéssit, eum\nsanctissime in magna vitae\ncontinéntia, pietáte, pauperumque cura, gessit. Propter contumácis tamen pópuli grávia peccáta, desérere illum coáctus,\nSedem Apostólicam hac de re\nconsulturus, in Itáliam se cóntulit. Peregrinatióne Jerosolymitána, quam instituerat, intermíssa, Roma Leóni abbáti\nsancti Bonifácii commendátur.\nIbi cum in religiósa vita quinquénnium exegísset, a Pragénsibus, pertaesis orbitátis, dénuo\nrevocátur. Príncipis ipsíus, et\nArchiepíscopi Moguntíni nuntiis precibusque exorátus Póntifex, redire Adalbértum ad\n\nsuos jubet.\n\nLectio iij.\n\nECIPIUNT leti réducem :\nnon diu tamen illi obtémperant; sacras enim ædes invádunt, sontésque, qui ad illas\nconfugerant, per vim eréptos\ninterficiunt. Iterum illos déserit Adalbértus; animóque ad\nconverténdas gentes álias, et\nad Martyrium destináto, ut benedictiónem tamen Sedis A postólicze obtíneat, Romam revértitur. Dénuo Pragénses, et Moguntíni, Adalbértum répetunt.",
+ "chars": 2375,
+ "word_count": 337,
+ "mean_conf": 88.88,
+ "weak_pct": 7.12,
+ "weak_words": [
+  [
+   63.6,
+   "APRIL]"
+  ],
+  [
+   25.5,
+   "Hungária,"
+  ],
+  [
+   25.2,
+   "Poruüssiae."
+  ],
+  [
+   24.9,
+   "Comes"
+  ],
+  [
+   24.8,
+   "Spiritu"
+  ],
+  [
+   16.6,
+   "ADpiT"
+  ],
+  [
+   27.9,
+   "fraeno"
+  ],
+  [
+   46.4,
+   "éÉxcitat"
+  ],
+  [
+   29.6,
+   "Antistitum,"
+  ],
+  [
+   24.7,
+   "Precépta"
+  ],
+  [
+   43.1,
+   "Hasris"
+  ],
+  [
+   66.4,
+   "redücitur,"
+  ],
+  [
+   46.0,
+   "salütis"
+  ],
+  [
+   0.0,
+   "QucsuMUS,"
+  ],
+  [
+   59.0,
+   "Epíscopus"
+  ],
+  [
+   26.2,
+   "Álterum"
+  ],
+  [
+   52.2,
+   "Pragénsisuccéssit,"
+  ],
+  [
+   52.2,
+   "eum"
+  ],
+  [
+   27.4,
+   "sanctissime"
+  ],
+  [
+   56.8,
+   "desérere"
+  ],
+  [
+   66.3,
+   "exegísset,"
+  ],
+  [
+   60.6,
+   "orbitátis,"
+  ],
+  [
+   0.0,
+   "precibusque"
+  ],
+  [
+   15.8,
+   "stólicze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

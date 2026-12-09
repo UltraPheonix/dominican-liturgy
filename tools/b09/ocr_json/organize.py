@@ -25,9 +25,10 @@ SITE = ROOT / "site_ready"
 CAL = ROOT.parent / "calendar1909.txt"
 
 VOL_SANCT = {
-    # pdf_page inclusive ranges (1-based), same spans as tools/b09/proper.py VOLS
-    1: {"pdf": (769, 1577), "cal_start": "11-29", "cal_stop": "06-15"},
-    2: {"pdf": (477, 1369), "cal_start": "04-13", "cal_stop": "12-02"},
+    # Proprium Sanctorum only. Commons and the back matter follow these pages
+    # and are gathered by section, not by the saint-day aligner.
+    1: {"pdf": (769, 1331), "cal_start": "11-29", "cal_stop": "06-15"},
+    2: {"pdf": (477, 1139), "cal_start": "04-13", "cal_stop": "12-02"},
 }
 
 HOUR_SEC = [
@@ -231,11 +232,12 @@ MONTH_NUM = {
     "IUN": 6, "JUN": 6, "IUL": 7, "JUL": 7, "AUG": 8, "SEP": 9,
     "OCT": 10, "NOV": 11, "DEC": 12,
 }
-# Offices that are not headed "DIE …" but "IN NATIVITATE …" and the like.
+# Offices that are not headed "DIE …". The running head is cut by the column
+# gutter, so the match is the surviving left half (NATIVITA, CIRCUMCIS, EPIPHA).
 SPECIAL_HEADS = [
-    ("12-25", re.compile(r"IN\s+NATIVITATE\s+DOMINI", re.I), re.compile(r"TOTUM\s+DUPLEX|AD\s+I\.?\s*VESPER", re.I)),
-    ("01-01", re.compile(r"IN\s+CIRCUMCISIONE\s+DOMINI", re.I), re.compile(r"AD\s+I\.?\s*VESPER|AD\s+MATUTINUM|TOTUM\s+DUPLEX|Memoria de Octav", re.I)),
-    ("01-06", re.compile(r"PHAN[IÍ1]A\s+DOMINI", re.I), re.compile(r"AD\s+LAUDES|Te\s+Deum|TOTUM\s+DUPLEX|Puer\s+natus", re.I)),
+    ("12-25", re.compile(r"IN\s+NATIVITA", re.I), re.compile(r"TOTUM|AD\s+I\.?\s*VESPER", re.I)),
+    ("01-01", re.compile(r"IN\s+CIRCUMCIS", re.I), re.compile(r"AD\s+I\.?\s*VESPER|AD\s+PRETIOSA|Memoria", re.I)),
+    ("01-06", re.compile(r"IN\s+EPIPHA", re.I), re.compile(r"AD\s+I\.?\s*VESPER|AD\s+LAUDES|Te\s+Deum|Puer\s+natus", re.I)),
 ]
 
 

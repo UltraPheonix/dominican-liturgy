@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 247,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "OFFICIUM DF\n\nvx in Officio Dominicali ,\n\net in Officio Feriali extra |:\nTempus Paschale proprio loco\nnotata non sunt, dicenda sunt ^\nsecundum quod in Psalterio,\naut in Dominica j. post Octa- |.\nvam Epiphaniæ et ejus Feriis,\naut iu Dominica j. post Octavam \"Trinitatis et ejus Feriis\nsunt signata.\n\nSABBATO ANTE\n\nDOMINICAM I. ADVENTUS.\n\nAD VESPERAS.\n\nPsalmi et Antiphonae super\nPsalmos de Sabbato ut in Psalterio, pag. 141.\n\nCapitulum. Jer. 23.\n\nCCK. dies véniunt, dicit Dóminus, et suscitábo David\ngermen justum : et regnábit\nrex, et sápiens erit : et fáciet\njudícium et justítiam in terra.\nkr. Missus est Gábriel ángelus\nad Maríam Vírginem desponsátam Joseph, nuntians ei verbum :'et expavéscit Virgo de\nlumine. Ne tímeas María, invenísti grátiam apud Dóminum :\necce concípies, et páries, * Et\nvocábitur  Altíssimi Filius.\n\nX. Dabit ei Dóminus Deus sedem David patris ejus, et regnábit in domo Jacob in aetér-\n\nnum. — Et vocábitur. Glória.\n\nEt vocábitur.\n\nHymnus Cónditor alme siderum., pag. 127.\n\nY. Roràte caeli désuper, et\nnubes pluant justum. Ff. A periátur terra, et gérminet Sal.\nvatórem.\n\nPRAD. I, — 6\n\n; TEMPORE.\n\nAd Magnificat Ana. Ecce nomen Dómini venit de longínquo, et cláritas ejus replet orbem terrárum. ON\n\nXCITA, quæsumus Dómine,\n\npoténtiam tuam, et veni :\nut ab imminéntibus peccatórum nostrórum perículis tc\nmereámur protegénte éripi, te\nliberánte salvári. Qui vivis.\n\nDOMINICA I. ADVENTUS.\n\nAD MATUTINUM.\nInvitatorium. Ecce venit\nRex : * Occurrámus óbviam\nSalvatóri nostro. Psalmus Venite exsultémus., pag. !.\nHymnus Verbum supérnum\npródiens., pag. 2.\nIN I. NOCTURNO.\nPsalmi ut in Psalterio, pagg.\n4-9.; super Psalmos sola Ana\nSciéntes., pag. 9.; X. Ex Sion.,\nibidem.\n\nIncipit liber Isafae Prophétae.\nLectio j. Cap. 1r.\nvs Isaíæ filii Amos, quam\n\nvidit super Judam et Jeru-\n\nsalem in diébus Ozíæ, Jóathan,\n\nAchaz,et Ezechíae regum Juda.\n\nAudite cæli, et Áuribus pércipe\n\nterra, quóniam Dóminus locu-\n\ntus est. Filios enutrívi, et exal-\n\ntávi : ipsi autem sprevérunt\n\nme. Cognóvit bos possessórem\n\n.| suum, et ásinus præsépe dó-\n\nmini sui : Israel autem me non\n\nt| cognóvit, et pópulus meus non\n\n-lintelléxit. Hæc dicit Dóminus\n\n- | Deus : Convertímini ad me, et\nsalvi éritis. E. Deo grátias.",
+ "chars": 2212,
+ "word_count": 377,
+ "mean_conf": 89.16,
+ "weak_pct": 7.96,
+ "weak_words": [
+  [
+   64.6,
+   "^"
+  ],
+  [
+   43.9,
+   "\"Trinitatis"
+  ],
+  [
+   26.3,
+   "141."
+  ],
+  [
+   18.3,
+   "CCK."
+  ],
+  [
+   40.7,
+   "kr."
+  ],
+  [
+   54.8,
+   "María,"
+  ],
+  [
+   54.8,
+   "inve-"
+  ],
+  [
+   68.6,
+   "aetér-"
+  ],
+  [
+   67.2,
+   "rum.,"
+  ],
+  [
+   47.5,
+   "Roràte"
+  ],
+  [
+   27.9,
+   "Ff."
+  ],
+  [
+   64.6,
+   "A"
+  ],
+  [
+   22.7,
+   "pe-"
+  ],
+  [
+   58.0,
+   "PRAD."
+  ],
+  [
+   22.8,
+   "ON"
+  ],
+  [
+   29.6,
+   "quzesumus"
+  ],
+  [
+   30.7,
+   "Ecce"
+  ],
+  [
+   7.0,
+   "!."
+  ],
+  [
+   62.7,
+   "Sciéntes.,"
+  ],
+  [
+   36.5,
+   "Isafae"
+  ],
+  [
+   60.8,
+   "1r."
+  ],
+  [
+   56.8,
+   "vs"
+  ],
+  [
+   54.6,
+   "filii"
+  ],
+  [
+   39.5,
+   "Ezechíae"
+  ],
+  [
+   49.5,
+   "Audite"
+  ],
+  [
+   57.6,
+   "Áuribus"
+  ],
+  [
+   38.1,
+   "Filios"
+  ],
+  [
+   8.0,
+   "-lintelléxit."
+  ],
+  [
+   51.6,
+   "-"
+  ],
+  [
+   35.1,
+   "E."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.99
+}

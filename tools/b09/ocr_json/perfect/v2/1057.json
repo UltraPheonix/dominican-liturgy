@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 1057,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "a ——\n\nDIE XII. NOV, IN DEDICAT..\n\ntuiscéntes artus spiritui servire\ncogebat, nóbili illo strato suo\n\nin cinere et cilício recubans.\n\nEt cum a discípulis rogarétur,\n\nut saltem sibi vilia sineret stra-\n\nménta suppóni : Non decet,\n\ninquit, filii, Christiánum pisi\n\nin cinere et cilício mori : ego,\n\nsi áliud exémplum vobis relin-\n\nquam, ipse peccávi.\n\nLectio vj.\n\nESTATI sunt qui beáti Maruni morti adfuérunt, jam\nin exánimi córpore glorificáti\nhóminis glóriam se vidisse.\nVultus luce clárior renitébat,\ncum cétera membra ne ténuis\nquidem mácula fuscáret. Quis\nistum unquat cilicio tectum,\nquis cinéribus créderet invoIutum? Ita vitro purior, lacte\ncandídior, jam in quadam futuræ resurrectiónis glória, et\nnatura demutátze carnis osténsus est. Arcádio igitur et Honório imperántibus, migrávit\nad Christum média nocte, quæ\nDomínica fuit, Multi autem in\nejus tránsitu psalléntium voces\n\naudiérunt in ccelo.\n\nIN III. NOCTURNO.\n\nHomilia ul in die, nisi Homilia aliqua de Tempore legenda\noccurrerit,\n\nDIE XII. NOVEMBRIS.\n\nIN DEDICATIONE BASILIC.E\nSS. SALVATORIS.\nDUPLEX,\n\n, Omnia (præter hic posita) ut\ni Anniversario Dedicationis\nEcclesiæ, pag. 12*, et sequentibus, servato modo festi Du-\n\nplicis.\n\nIN I. NOCTURNO.\n\nDe libro Apocalypsis beáti\nJoánnis Apóstoli.\n\nLectio j. Cap. 21.\n\nE sustulit me in spiritu in\n\nmontem magnum, et altum, et osténdit mihi civitátem\nsanctam Jerusalem descendéntem de cælo a Deo, habéntem\n claritàtem Dei : et lumen ejus\nsimile lápidi pretióso tamquam\nlápidi jáspidis, sicut crystàállum. Et habébat murum magnum, et altum, habéntem\nportas duódecim : et in portis\nAngelos duódecim, et nómina\ninscrípta, quæ sunt nómina\nduódecim  tríbuum  filiórum\nIsrael.\n\nEH. j. In dedicatióne templi\ndecantábat pópulus laudem :\n* Et in ore eórum dulcis resonábat sonus, Y. Obtulérunt\nsacrificium super altáre Dómini : et cecidérunt in fácies suas,\net adoravérunt eum. — Et in\nore eórum.\n\nLectio ij.\n\nT erat structura muri ejus\n\nex lápide jáspide : ipsa\nvero civitas aurum mundum\nsimile vitro mundo. Et funda-\nménta muri civitátis omni\n lápide pretióso ornáta. Fundaméntum primum, jaspis : secundum, sapphiírus : tértium,\nchalcedónius: quartum, smarágdus: quintum, sárdonyx :\nSextum, sárdius : séptimum,\nchrysólithus : octávum, beryllus : nonum, topázius : décimum, chrysóprasus : undécimum, hyacinthus; duodécimum, amethystus,",
+ "chars": 2333,
+ "word_count": 375,
+ "mean_conf": 88.29,
+ "weak_pct": 8.27,
+ "weak_words": [
+  [
+   0.0,
+   "a"
+  ],
+  [
+   8.5,
+   "——"
+  ],
+  [
+   11.1,
+   "XII."
+  ],
+  [
+   2.9,
+   "IN"
+  ],
+  [
+   11.5,
+   "DEDICAT.."
+  ],
+  [
+   40.7,
+   "tüiscéntes"
+  ],
+  [
+   28.5,
+   "servire"
+  ],
+  [
+   30.6,
+   "cogebat,"
+  ],
+  [
+   56.6,
+   "vilia"
+  ],
+  [
+   63.6,
+   "türz"
+  ],
+  [
+   43.7,
+   "ccelo."
+  ],
+  [
+   51.4,
+   "XII."
+  ],
+  [
+   69.6,
+   "NOVEMBRIS."
+  ],
+  [
+   67.5,
+   ","
+  ],
+  [
+   67.1,
+   "Anniversario"
+  ],
+  [
+   37.8,
+   "BASLLIC;E"
+  ],
+  [
+   64.7,
+   "I."
+  ],
+  [
+   53.8,
+   "Joánnis"
+  ],
+  [
+   11.3,
+   "sustulit"
+  ],
+  [
+   56.7,
+   "spiritu"
+  ],
+  [
+   37.5,
+   "al-"
+  ],
+  [
+   36.9,
+   " claritàtem"
+  ],
+  [
+   68.5,
+   "lápidi"
+  ],
+  [
+   33.2,
+   "crystàál-"
+  ],
+  [
+   67.2,
+   "inscrípta,"
+  ],
+  [
+   56.5,
+   " filiórum"
+  ],
+  [
+   64.2,
+   "EH."
+  ],
+  [
+   19.8,
+   " lápide"
+  ],
+  [
+   61.3,
+   "sapphiírus"
+  ],
+  [
+   56.9,
+   "rágdus:"
+  ],
+  [
+   69.1,
+   ":"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

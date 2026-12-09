@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 379,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DOMINICA I. POST QC\n\nPostea subjungat :\n\nISEREATUR mei omnípoM tens Deus, et dimittat\nmihi ómnia peccáta mea : liberet me ab omni malo, salvet,\net confirmet in omni ópere\nbono, et perducat me ad vitam\nætérnam, Amen.\n\nDeinde dicatur Y. Convérte\nnos Deus salutáris noster. et\nR. Etavérteiram tuam a nobis.\net Y. Deus in adjutórium. etc,\n« Et ita semper inchoetur\nCompletorium, nisi Feria quinta in Cena Domini, et Fería\nsexta In Parasceve.\n\nPostea dicantur Psalmus 4.\nCum invocárem., Psalmus 3o.\nInte Dómine., Psalmus go. Qui\nhábitat in adjutório., Psalmis 133. Ecce nunc benedicite\n\nDóminum., ut in Psalterio,\npag. 149. et pag. 150.\n\nEt post Psalmos Ana. Miserére mihi, Dómine, et exàudi\noratiónem meam.\n\n1 Praedicta Ana Miserére. et\npredicti Psalmi dicantur ad\nCompletorium per totum annum, nisi aliter notetur,\nDeinde dicatur\nCapitulum. er. 14.\nU in nobis es Dómine, et\nÀ nomen sanctum tuum invocátum est super nos : ne derelinquas nos Dómine Deus\nnoster.\n.N. In manus tuas Dómine\n* Comméndo spíritum meum.\nIn manus tuas. Y. Redemísti\nme Dómine Deus veritàtis.\nComméndo. Glória Patri. In\nmanus tuas,\n\n\" Capitulum Tu in nobis cs.\n*t E, In manustuas. per totum\nannum dicantur ad Completorium, nisi aliter signetur.\n\nE —\n\nPostea subjungatur Hymnus\nTe lucis ante términum., cum\nY.  Custódi nos Dómine,\npag. 150.\n\nHymnus Te lucis. et Y, Custódi nos Dómine, dicantur\nsemper, nisi ubi aliter est signatum.\n\nDeinde dicatur Canticum\nNunc dimíttis,, pag. 150.\n\nQuo dicto subjungatur Ana.\nSalva nos Dómine vigilántes,\ncustódi nos dormiéntes : ut\nvigilémus cum Christo, et requiescámus in pace.\n\n\" Canticum Nunc dimittis, in\nCompletorio semper dicatur.\nAna Salva nos. per totum annum dicatur, nisi alia Antiphona propria de Festo, aut de\nOctava, aut de Tempore fuerit\nnotata.\n\nPostea dicantur Preces hoc\nmodo : Kyrie eléison. Christe\neléison. Kyrie eléison, et secreto Pater noster.Deinde subjungatur alte : Et ne nos inducas in tentatiónem, Ry. Sed\nlibera nos a malo.\n\nY. in pace in idípsum.\nEK. Dórmiam, et requiéscam.\n\nDeinde dicatur Credo. secreto. Deinde dicatur alte\nCarnis resurrectiónem, Ely. Vitam ætérnam. Amen.\n\nY. Dignáre Dómine nocte\nista. KR. Sine peccáto nos Custodire.\n\n* Et ita l'reces quotidie in\nCompletorio dicantur, nisi diebus notatis in Rubricis Generalibus, $ xxxix.\n\nPost Preces, vel 3i hze non\nsunt dicendae, post Arniam Salva nos, immediate dicitur :\nDóminus vobíscum.",
+ "chars": 2384,
+ "word_count": 412,
+ "mean_conf": 90.08,
+ "weak_pct": 6.31,
+ "weak_words": [
+  [
+   41.3,
+   "QC"
+  ],
+  [
+   36.0,
+   ":"
+  ],
+  [
+   66.5,
+   "|"
+  ],
+  [
+   23.8,
+   "R."
+  ],
+  [
+   31.6,
+   "Y."
+  ],
+  [
+   69.2,
+   "mis"
+  ],
+  [
+   69.1,
+   "Ana"
+  ],
+  [
+   44.9,
+   ".N."
+  ],
+  [
+   48.9,
+   "veritàtis."
+  ],
+  [
+   15.4,
+   "E,"
+  ],
+  [
+   0.0,
+   "E"
+  ],
+  [
+   38.9,
+   "TTAVAM"
+  ],
+  [
+   62.4,
+   "EPIPHANI/E."
+  ],
+  [
+   15.8,
+   " Custódi"
+  ],
+  [
+   45.2,
+   "150."
+  ],
+  [
+   65.2,
+   "Canticum"
+  ],
+  [
+   48.5,
+   "150."
+  ],
+  [
+   24.6,
+   "\""
+  ],
+  [
+   66.5,
+   "dücas"
+  ],
+  [
+   57.5,
+   "Ry."
+  ],
+  [
+   22.8,
+   "idípsum."
+  ],
+  [
+   63.4,
+   "EK."
+  ],
+  [
+   44.4,
+   "resurrectiónem,"
+  ],
+  [
+   27.1,
+   "Ely."
+  ],
+  [
+   15.8,
+   "KR."
+  ],
+  [
+   55.9,
+   "Arniam"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

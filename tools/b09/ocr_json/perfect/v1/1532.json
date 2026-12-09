@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1532,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "226* PRJAEPARATIO\n\nagnóscere : et in poténtia majestátis adoráre  unitátem;\nquasumus ut ejusdem fidei\nfirmitáte ab ómnibus semper\nmuniámur advérsis.\n\nOratio.\n\nROTEGE Dómine fámulos\nP tuos subsídiis pacis : et\nbeátæ Mariæ semper Vírginis\npatrocíniis confidéntes a cunctis hóstibus et periculis redde\nsecuros. :\n\nOratio.\nDOMO tua, quaesumus Dómine, spiritáles nequítiæ\nrepellántur;et aereárum discédat malíznitas tempestátum.\nOratio.\n\np te, Dómine, clamántes\nA exáudi; et áeris serenitátem nobis tribue supplicántibus : ut qui juste pro peccátis\nnostris afilígimur; misericórdia\ntua przeveniénte,tuam cleméntiam sentiámus.\n\nOratio.\nT Aem et conserváre fru-|\nctus terræ dignáre, Dómi-\n\nne Deus noster : ut temporaálibus gaudeámus auxíliis, et\nspiritualibus proficiámus increméntis. Per Christum Dóminum nostrum. E. Amen.\n\nPotest dici et Oratio illius\nSancti, in cujus honorem constructa est ecclesia, et aliorum\nSanctorum, in quorum adjutorio plusconfidimus, propter specialem devotionem nostram.\n\nPossunt dici et aliæ etiam\ndevotee Orationes cum compunctione, et cordis contritione, implorando semper misericordiam Dei. Et si adhuc\ntempus tempestuosum perseveraverit, poterunt supradicta\npluries repeti.\nAD MISSAM.\n\nPR.EPARATIO AD MISSAM.\n\nAna. Ne reminiscáris.\n\nPsalmi Quam dilécta. etc.\n\npag. 100. Benedixísti. etc.\npag. ror. Inclína. etc. ibidem.\nCrédidi, propter quod. etc.\npag. r3o. De profundis. etc.\npag. 135.\n— Ana.Ne reminiscáris Dómine\ndelicta nostra, vel paréntum\nnostrórum, neque vindíctam\nsumas de peccátis nostris,\n\nKyrie eléison. Christe eléison. Kyrie eléison. Pater noster. etc. Et ne nos.\n\ny. Ego dixi, Dómine miserére mei. lk. Sana ánimam\nmeam, quia peccávi tibi.\n\nX. Convértere Dómine aliquántulum. E. Et deprecáre\nsuper servos tuos.\n\n. Fiat misericórdia tua Dómine super nos. k. Quemádmodum sperávimus in te.\n\nV. Sacerdótes tui induántur\njustitiam. E. Et Sancti tui\nexsultent.\n\nY. Ab occultis meis munda\nme Dómine. R. Et ab aliénis\nparce servo tuo.\n\nX. Dómine exaudi oratiónem\nmeam. Ey. Et clamor meus ad\nte véniat.\n\nY. Dóminus vobíscum. E. Et\ncum spíritu tuo.\n\nOrationes.\n\nURES tuæ pietátis, mitíssi-\n\nme Deus, inclína précibus\nnostris, et grátia sancti Spíritus illumina cor nostrum; ut\ntuis mystériisdigne ministráre,\nteque aetérna caritáte dilígere\nmereámur.\n\nDeus, cui omnc cor patet,\n\net omnis voluntas lóquitur, et quem nullum latet secrétum, purífica per infusió-",
+ "chars": 2390,
+ "word_count": 366,
+ "mean_conf": 88.75,
+ "weak_pct": 8.74,
+ "weak_words": [
+  [
+   8.9,
+   "PRJAEPARATIO"
+  ],
+  [
+   20.7,
+   "jestátis"
+  ],
+  [
+   67.3,
+   "adoráre"
+  ],
+  [
+   50.8,
+   " unitátem;"
+  ],
+  [
+   44.8,
+   "periculis"
+  ],
+  [
+   69.6,
+   ":"
+  ],
+  [
+   44.3,
+   "nequítize"
+  ],
+  [
+   51.6,
+   "malíznitas"
+  ],
+  [
+   65.4,
+   "serenitá-"
+  ],
+  [
+   63.7,
+   "afilígimur;"
+  ],
+  [
+   52.5,
+   "Aem"
+  ],
+  [
+   0.0,
+   "temporaá-"
+  ],
+  [
+   0.0,
+   "spiritualibus"
+  ],
+  [
+   40.2,
+   "E."
+  ],
+  [
+   46.4,
+   "devotee"
+  ],
+  [
+   24.4,
+   "mise-"
+  ],
+  [
+   48.6,
+   "Aia"
+  ],
+  [
+   67.3,
+   "100."
+  ],
+  [
+   42.3,
+   "ror."
+  ],
+  [
+   3.6,
+   "—"
+  ],
+  [
+   44.3,
+   "eléi-"
+  ],
+  [
+   46.4,
+   "lk."
+  ],
+  [
+   40.5,
+   "X."
+  ],
+  [
+   60.6,
+   "E."
+  ],
+  [
+   0.0,
+   "k."
+  ],
+  [
+   48.4,
+   "V."
+  ],
+  [
+   38.7,
+   "R."
+  ],
+  [
+   60.3,
+   "Ey."
+  ],
+  [
+   59.9,
+   "E."
+  ],
+  [
+   51.3,
+   "URES"
+  ],
+  [
+   56.7,
+   "Spíri-"
+  ],
+  [
+   18.9,
+   "illümina"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

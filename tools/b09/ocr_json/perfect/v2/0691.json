@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 691,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "e ——\nDIE XXI. JULII. S. HITE\n\nM. í *\nclarum Clemens Duodécimus |.\ninter Sanctos rétulit, ipsius\ncelebritáti die décima nona\nmensis Julii quotánnis assignáta.\n\nIN III. NOCTURNO.\nHomilia in Evangelium Designávit Dóminus. de Communi\n\nD M\n\nunius Confessoris non Pontificis, pag. 847.\n\nDIE XX. JULII.\n\nS5. MARGARIT.E\n\nVIRG. ET MART.\nSIMPLEX. Oratio.\nNDULGENTIAM nobis, quæsumus Dómine, beáta Mar-\n\ngarita Virgo et Martyr impló-\n\nret : quæ tibi grata semper\n\néxstitit, et mérito castitátis, et\n\ntue professióne virtutis. Per.\n\nIN II. NOCTURNO.\n\n(Ex sincerioribus Actis.)\nLectio iv.\nM'ReATA que et Marina,\n\nAnfiochíze Pisidiæ patre\niEdésio idolórum  sacerdóte\nnata, a téneris annis christiánæ\nreligióni addícta, baptizáta est.\nQua cum exímias esset pulchritádinis, a præfécto Olybrio\nadamátur. Cumque eam sibi\nsisti jubéret, ita. illam allóquitur: Tuum nobis, puélla, et\nnomen et religiónem edicito.\nTum ilia : Margarita, inquit,\nvocor : génere sum nóbilis, religióne Christiáàna.\n\nLectio v.\nT praeses : Duo prima conveniéntia sunt, tértium ve-\n\nTO absurditas est, Nam quid\nstultius, quam ut Deum sibi\nQuis fáciat crucifízum? Ad\nhiec Virgo : Unde dic, oro, di-\n\n— —\nFPRAD I\ni;RONYMI /EMILIANT. 6o9\n\ndicisti Dóminum Jesum fuisse\ncrucifixum? Tum praeses : Ex\nlibris Christianórum. Cui Margarita : Quænam verecundia\nest, ut cum in eisdem libris\nlegátur et puna Christi, et\nglória, álterum credátis, álterum respuátis?\nLectio vj.\n\nryISs veheménter ira accén-\n\nsus præféctus, vária tormentórum génera in sancto\nillo corpusculo consimpsit.\nPrimum enim virgis czesam,\ndeinde ungulis fossam, in cárcerem irudi jubet, ubi et spectro daemonis, forma terrifici\ndracónis, appétitur : sed ad\nsignum Crucis tota vis diáboli\nprostérnitur. Producitur iterum Virgo, et cum in confessióne fidei constántior perseveráret, ardéntibus fácibus látera\nejusexuruntur. Dénique multis\nsuperátis torméntis, truncáto\ncápite, victórem per tot corónas spiritum caelum excépit,\n\nIN III. NOCTURNO,\nHomilia in Evangelium Símile est regnum cælórum thesáàuro abscóndito. de Communi\nunius Virginis et Martyris,\npag. 94*.\n\nDIE XXI. JULlI.\nS. HIERONYMI :EMILIANI\nCONFESSORIS.\nDUPLEX. Oratio.\n\nDeus misericordiárum Pa-\n\nter : per mérita et intercessiónem  beáti Hierónymi,\nquem órphanis adjutórem et\npatrem esse voluisti, concéde\nut spiritum adoptiónis, quo filii\ntui nominámur et sumus, fidéliter custodiámus. Per.",
+ "chars": 2369,
+ "word_count": 371,
+ "mean_conf": 85.1,
+ "weak_pct": 13.48,
+ "weak_words": [
+  [
+   0.0,
+   "e"
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   65.0,
+   "JULII."
+  ],
+  [
+   1.9,
+   "HITE"
+  ],
+  [
+   23.8,
+   "M."
+  ],
+  [
+   16.0,
+   "í"
+  ],
+  [
+   49.8,
+   "|."
+  ],
+  [
+   14.5,
+   "|"
+  ],
+  [
+   14.5,
+   "inter"
+  ],
+  [
+   41.2,
+   "Dóminus."
+  ],
+  [
+   68.1,
+   "D"
+  ],
+  [
+   68.7,
+   "847."
+  ],
+  [
+   61.1,
+   "——"
+  ],
+  [
+   60.5,
+   "MARGARIT.E"
+  ],
+  [
+   68.2,
+   ":"
+  ],
+  [
+   45.5,
+   "tue"
+  ],
+  [
+   69.6,
+   "NOCTURNO."
+  ],
+  [
+   0.0,
+   "M'ReATA"
+  ],
+  [
+   33.8,
+   "Marina,"
+  ],
+  [
+   12.3,
+   "Anfiochíze"
+  ],
+  [
+   46.6,
+   "Pisidize"
+  ],
+  [
+   45.9,
+   "iEdésio"
+  ],
+  [
+   68.2,
+   "idolórum"
+  ],
+  [
+   68.2,
+   " sacerdóte"
+  ],
+  [
+   63.3,
+   "Qua"
+  ],
+  [
+   44.7,
+   "exímias"
+  ],
+  [
+   37.3,
+   "chritádinis,"
+  ],
+  [
+   51.0,
+   "adamátur."
+  ],
+  [
+   55.2,
+   "ilia"
+  ],
+  [
+   47.6,
+   "Christiáàna."
+  ],
+  [
+   69.5,
+   "praeses"
+  ],
+  [
+   51.2,
+   "stultius,"
+  ],
+  [
+   58.7,
+   "hiec"
+  ],
+  [
+   23.9,
+   "—"
+  ],
+  [
+   54.0,
+   "FPRAD"
+  ],
+  [
+   31.2,
+   "I"
+  ],
+  [
+   0.0,
+   "i;RONYMI"
+  ],
+  [
+   29.2,
+   "/EMILIANT."
+  ],
+  [
+   0.0,
+   "praeses"
+  ],
+  [
+   52.7,
+   "Quzenam"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.42
+}

@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 1345,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "—U—— —\n\nGRATIARUM AC!\n\nVISUS, gustus, tactus in te\nfállitur,\nSed auditu solo tuto créditur:\nCredo quidquid dixit Dei Fílius :\nNil hoc Veritátis verbo vérius,\nIN cruce latébat sola Déitas,\nAthic latet simul ethumánitas:\nAmbo tamen credens, atque\n\nconfitens,\nPeto quod petivit latro poenitens.\nPLAGAS, sicut Thomas, non\nintueor,\nDeum tamen meum te confíteor :\nFac me tibi semper magis crédere,\n\nIn te spem habére, te diligere.\nO MEMORIALE mortis Dómini,\nPanis vivus vitam præstans\nhómini,\nPresta me:ze menti de te vivere,\nEt te illi semper dulce sápere.\nPi£ Pellicáne, Jesu Dómine,\nMe immundum munda tuo\nsánguine,\nCujus una stilla salvum fácere\nTotum mundum quit ab omni\nscélere.\nJEsu, quem velátum nunc\naspício,\nOro fiat illud quod tam sítio :\nUt te revcláta cernens fácie,\nVisu sim beátus tuz glóriæ,\nAmen.\n\nOratio ad Dei Filium.\n\nNIMA Christi sanctissima\nsanctifica me :\nCorpus Christi sacratíssimum\n. Salva me :\nSanguis Christi pretiosíssime\nInébria me :\nAqua láteris Christi puríssima\nmunda me :\n\nM\nI!O POST MISSAM, 231*\n\n—————— EM\nSudor vultus Christi virtuosissime sana me :\nPássio Christi piíssima confórta me.\nO bone Jesu custódi me :\n\nIntra vulnera tua abscónde\n\nme :\n\nNon permíttas me separári a\nR1\n\nAb hoste malígno defénde\nme :\n\nin hora mortis mez voca\nme :\n\nJube me veníre ad te, et pone\nme juxta te :\n\nUt cum Angelis et Archángelis tuis laudem te\n\nPer infinita secula seeculérum,\n\nAmen.\nBSECRO te mitíssime et\n\n7 bone Jesu, ut hæc immor-\n\ntális hóstia pro me tibi grátias\n\nréferat, me tibi reconcíliet, me\n\ntibi restituat, mihi peccatóri\n\nvéniam tribuat, et ad vitam\n\nperducat ætérnam, Amen,\n\nOratio ad beatam Virginem\nMariam.\n\nO SERENISSIMA et inclyta\nMater Dómini nostri Jesu\nChristi Virgo María, Regína\nmundi, quæ eumdem Creatórem ómnium creaturarum tuo\nsanctissimo utero fuisti digna\nportáre, cujus idem sacratissimum Corpus et Sánguinem\nsumpsi ; ad ipsum pro me misero peccatóre intercédere dignéris, ut quidquid in hoc\nineffábili Sacraménto ignoránter, negligénter, irreverénter\net accidentáliter omísi vel\ncommisi, tuis précibus sanctissimis mihi indulgére dignétur :\nQui vivit et regnat per ómnia\nsæcula sæculórum. Amen.",
+ "chars": 2141,
+ "word_count": 359,
+ "mean_conf": 89.42,
+ "weak_pct": 8.36,
+ "weak_words": [
+  [
+   23.4,
+   "—Ü——"
+  ],
+  [
+   61.4,
+   "—"
+  ],
+  [
+   52.6,
+   "gustus,"
+  ],
+  [
+   52.7,
+   "Fí-"
+  ],
+  [
+   64.6,
+   "confitens,"
+  ],
+  [
+   48.6,
+   "petivit"
+  ],
+  [
+   37.5,
+   "poeni-"
+  ],
+  [
+   68.1,
+   "confí-"
+  ],
+  [
+   66.2,
+   "me:ze"
+  ],
+  [
+   67.8,
+   "Pellicáne,"
+  ],
+  [
+   51.1,
+   "JEsu,"
+  ],
+  [
+   32.1,
+   "revcláta"
+  ],
+  [
+   39.0,
+   "glórize,"
+  ],
+  [
+   61.0,
+   "NIMA"
+  ],
+  [
+   0.0,
+   "M"
+  ],
+  [
+   68.5,
+   "I!O"
+  ],
+  [
+   20.1,
+   "——————"
+  ],
+  [
+   29.1,
+   "EM"
+  ],
+  [
+   28.9,
+   "Jesu"
+  ],
+  [
+   46.8,
+   "R1"
+  ],
+  [
+   35.1,
+   "secula"
+  ],
+  [
+   63.3,
+   "seeculérum,"
+  ],
+  [
+   41.3,
+   "BSECRO"
+  ],
+  [
+   58.9,
+   "mundi,"
+  ],
+  [
+   61.2,
+   "quae"
+  ],
+  [
+   48.3,
+   "eumdem"
+  ],
+  [
+   56.4,
+   "sanctissimo"
+  ],
+  [
+   58.6,
+   "ütero"
+  ],
+  [
+   37.1,
+   "digna"
+  ],
+  [
+   66.1,
+   ";"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

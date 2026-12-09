@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 753,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "DIE VII. AUGUSTI.\n\nctíssimae Eucharistiæ frequentiórem usum máxime promóvit. Haeresum monstra et látebras non semel detéxit ac\nprofligávit. Oratiónem ad octo\npassim horas jugibus lácrimis\nprotrahébat ; sæpe jin. éxtasim\nraptus, ac prophetíe dono\nillustris. Romæ nocte Natalítia ad Præsépe Dómini infántem Jesum accipere méruit a.\nDeipara in ulnas suas. Corpus\nintegras noctes intérdum verberatiónibus affligébat : nec\nunguam adduci pótuit ut vitae\nasperitátem emollíret : testátus\n\nin cinere et cilicio velle se mori.\n\nDénique ex ánimi dolóre con-\n\ncépto morbo, quod offéndi\n\nplebis seditióne Deum vidéret,\n\ncelésti visióne recreátus, Neà-\n\npoli migrávit in caelum : ibíque\n\ncorpus ejus in ecclésia sancti\n\nPauli magna religióne cólitur.\n\nQuem multis miráculis in vita\n\net post mortem gloriósum\n\nClemens Décimus  Póntifex\n\nMáximus Sanctórum numero\n\nadscripsit.\n\nLl\nIN IIl. NOCTURNO.\nLéctio sancti Evangelii\nsecuándum Matthæum.\nLectio vij, Cap. 6.\nN illo témpore : Dixit Jesus\ndiscipulis suis : Nemo potest\nuuóbus dóminis servire. Et ré-\nliqua.\n\nHomilía sancti Hierónymi\nPresbyteri.\n(Lib. i. Comm. in Matth.\ncap. 6.)\nN potéstis Dco servire,\n^ * etmammónze, Mammóna,\nsermóne Syriaco, divítiæ nunCupantur, Audiat hoc avárus :\naudiat, qui censétur vocábulo\n* —\n\nchristiáno, non posse se simul\ndivitiis Christóque servire. Et\ntamen non dixit, Qui habet divítias : sed, Qui servit divitiis.\nQui enim divitiárum servus\nest, divitias custódit ut servus:\nqui autem servitutis excussit\njugum, distribuit eas ut dóminus.\nLectio viij.\nDEO dico vobis : Ne solliciti\nsitis. ánimæ vestræ quid\nmanducétis, neque córpori vestro quid induámini. In nonnullis codícibus ádditum est :\nNeque quid bibátis. Ergo quod\nómuibus natura tribuit, et juméntis ac béstiis hominibusque commune est, hujus cura\nnon pénitus liberámur. Sed\nprecípitur nobis ne solliciti\nsimus quid comedámus : quia\nin sudóre vultus preeparámus\nnobis panem. Labor exercéndus est, sollicitudo tollénda.\nLectio ix.\nHS quod dícitur, Ne solliciti sitis ánimæ vestræ\nquid comedátis, neque córpori\nvestro quid induámini, de carnáli cibo et vestiménto accipiámus. Czeterum de spirituálibus cibis et vestiméntis semper debémus esse sollíciti.\nNonne ánima plus est quam\nesca? Quod dicit, istiusmodi\nest : Qui majóra praestitit, utique et minóra præstábit. Quod\nsi volatilia, absque cura et\nerumnis, Dei aluntur providéntia, quorum ánima mortális est : quanto magis hómines, quibus ætérnitas promittitur, Dei reguntur arbitria!\nIn Laudibus Memoria S. Donati Episcopi et Martyris.",
+ "chars": 2516,
+ "word_count": 402,
+ "mean_conf": 88.49,
+ "weak_pct": 7.46,
+ "weak_words": [
+  [
+   28.4,
+   "Haeresum"
+  ],
+  [
+   33.5,
+   "prophetíe"
+  ],
+  [
+   1.0,
+   "illüstris."
+  ],
+  [
+   28.2,
+   "a."
+  ],
+  [
+   58.4,
+   "unguam"
+  ],
+  [
+   59.4,
+   "asperitátem"
+  ],
+  [
+   36.3,
+   "cinere"
+  ],
+  [
+   50.0,
+   "Décimus"
+  ],
+  [
+   52.4,
+   " Póntifex"
+  ],
+  [
+   69.7,
+   "adscripsit."
+  ],
+  [
+   39.4,
+   "Ll"
+  ],
+  [
+   0.0,
+   "Evangelii"
+  ],
+  [
+   51.0,
+   "secüándum"
+  ],
+  [
+   0.0,
+   "discipulis"
+  ],
+  [
+   49.3,
+   "Cupantur,"
+  ],
+  [
+   8.4,
+   "Audiat"
+  ],
+  [
+   57.6,
+   "aüdiat,"
+  ],
+  [
+   25.2,
+   "€"
+  ],
+  [
+   33.1,
+   "—"
+  ],
+  [
+   32.7,
+   "servire."
+  ],
+  [
+   44.6,
+   "excussit"
+  ],
+  [
+   43.3,
+   "sitis."
+  ],
+  [
+   58.2,
+   "ánimee"
+  ],
+  [
+   58.0,
+   "manducétis,"
+  ],
+  [
+   61.7,
+   "precípitur"
+  ],
+  [
+   5.0,
+   "HS"
+  ],
+  [
+   54.9,
+   "Czeterum"
+  ],
+  [
+   0.0,
+   "praestitit,"
+  ],
+  [
+   57.7,
+   "si"
+  ],
+  [
+   69.3,
+   "zetérnitas"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

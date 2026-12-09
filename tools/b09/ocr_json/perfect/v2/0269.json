@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 269,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "IN FESTO CORP\n\nPsalmus 147.\n\np AUDA  Jerusalem DómiLu: : * lauda Deum tuum\nSion. ;\nQuóniam  confortávit seras\nportárum tuárum : * benedixit\nfiliis tuis in te.\n\nQui pósuit fines tuos pacem : *\net àdipe fruménti sátiat te.\nQui emíttit elóquium suum\nterrae : * velóciter currit sermo\nejus.\n\nJui dat nivem sicut lanam : *\nnébulam sicut cínerem spargit.\nMittit crystállum suam sicut\nbuccéllas : * ante fáciem frigo-\nris ejus quis sustinebit?\nEmíttet verbum suum, et liquefáciet ea : * flabit spiritus\nejus, et fluent aquæ.\n\nQui annuntiat verbum suum\nJacob : * justítias, et. judicia\nsua Israel.\n\nNon fecit táliter omni natió-\nni : * et judícia sua non manifestávit eis.\n\nAua. Sapiéntia ædificavit sibi\ndomum : miscuit vinum, et\npósuit mensam, alleluia.\n\nCapitulum. 1. Cor. 11.\n\nTN Jesus, in qua nocte\ntradebátur, accépit panem,\net grátias agens fregit et dixit :\nAccipite, et manducáte : hoc\nest corpus meum, quod pro\nvobis tradétur.\n\nHymnus.\n\nANGE lingua gloriósi\nCórporis mystérium,\nSan guinísque pretiósi,\njuem in mundi prétium\nFructus ventris generósi\nRex effudit géntium.\n. NonIS datus, nobis natus\nEx intácta Vírpine,\n-t in mundo conversátus,\n\ni ——\n\nSparso verbi sémine,\nSui moras incolátus\nMiro clausit órdine.\n\nIN suprémæ nocte cenæ\nRecumbens cum frátribus,\nObserváta Lege plene\nCibis in legálibus,\n\nCibum turbae duodénæ\nSe dat suis mánibus.\n\nVERBUM caro panem verum\nVerbo carnem éffcit,\n\nFitque sanguis Christi merum,\nsensus déficit,\n\nAd firmándum cor sincérum\nSola fides sufficit.\n\nHic genuflectitur usque ad\nGenitóri.\n\nTANTUM ergo Sacraméntum\nVenerémur cérnui :\n\nEt antíquum documéntum\nNovo cedat rítui :\n\nPraestet fides suppleméntum\nSénsuum deféctui.\n\nGENITORI, Genitóque\nLaus et jubilátio,\n\nSalus, honor, virtus quoque\nSit et benedictio :\nProcedénti ab uitróque\nCompar sit laudátio. Amen.\n\nV. Panem de calo præstitisti\neis, alleluia, Ey. Omne delectaméntum in se habéntem, alleliia.\n\nAd Magnificat Ana. O sacrum\nconvivium, in quo Christus\nsumitur : recólitur memória\nPassiónis ejus : mens implétur\ngrátia-: et futuræ glóriæ nobis\npignus datur! Alleluia, alleluia,\n\nOratio. :\n\nDeus, qui nobis sub Sacra-\n\nménto mirábili Passiónis\ntuæ memóriam reliquísti : tríbue, quaesumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári, ut redempttónis\ntug fructum in nobis Jugiter\nsentiamus. Qui vivis.",
+ "chars": 2307,
+ "word_count": 373,
+ "mean_conf": 87.68,
+ "weak_pct": 9.12,
+ "weak_words": [
+  [
+   49.4,
+   "AUDA"
+  ],
+  [
+   43.9,
+   "Lu:"
+  ],
+  [
+   56.9,
+   "lauda"
+  ],
+  [
+   53.4,
+   ";"
+  ],
+  [
+   68.4,
+   ":"
+  ],
+  [
+   68.4,
+   "*"
+  ],
+  [
+   54.4,
+   "àdipe"
+  ],
+  [
+   5.8,
+   "sustinebit?"
+  ],
+  [
+   46.9,
+   "aquze."
+  ],
+  [
+   67.4,
+   "Jacob"
+  ],
+  [
+   39.5,
+   "zedificavit"
+  ],
+  [
+   2.8,
+   "alleluia."
+  ],
+  [
+   6.1,
+   "TN"
+  ],
+  [
+   23.6,
+   "est"
+  ],
+  [
+   34.5,
+   "NonIS"
+  ],
+  [
+   36.2,
+   "Vírpine,"
+  ],
+  [
+   10.3,
+   "i"
+  ],
+  [
+   15.5,
+   "——"
+  ],
+  [
+   11.2,
+   "turbae"
+  ],
+  [
+   61.3,
+   "süfficit."
+  ],
+  [
+   58.0,
+   "Praestet"
+  ],
+  [
+   29.0,
+   "uitróque"
+  ],
+  [
+   67.9,
+   "V."
+  ],
+  [
+   40.5,
+   "preestitisti"
+  ],
+  [
+   51.3,
+   "allelüia,"
+  ],
+  [
+   11.9,
+   "liia."
+  ],
+  [
+   49.1,
+   "recólitur"
+  ],
+  [
+   31.5,
+   "allelüia,"
+  ],
+  [
+   33.0,
+   ":"
+  ],
+  [
+   59.5,
+   "tuze"
+  ],
+  [
+   50.2,
+   "trí-"
+  ],
+  [
+   44.8,
+   "quaesumus,"
+  ],
+  [
+   16.0,
+   "tug"
+  ],
+  [
+   34.2,
+   "sentiamus."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 1242,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "r28* OFFICIUM 8. VINt\n\nejusdem Communis accipiantur. Post tertiam Antiphonam\ndicatur X. Diffusa est grátia.\ncum Alleluia. )\n\nAnie Lectiones Benedictiones dentur secundum ordinem\nNocturnorum.,\n\nTria Responsoria ex Communi unius nec Virginis nec\nMartyris alterius Temporis secundumordinem Nocturnorum\nsemper desumantur, et dicantur cum Alleluia. In tertio ly.\npost Glória Patri, omissa resumptione, statim dicatur A].\nleluia.\n\nAnte Laudes Y. Ora pro no-.\n\nbis beáta N.. alleluia. R. Ut.\ndigni efficiàmur promissiónibus Christi, alleluia.\nAD LAUDES.\n\nOmnia ut in Communi unius\nnec Virginis nec Martyris alterius Temporis, addito suis\nlocis Alleláia.\n\nIn fine vero Hymni Pia mater et humilis., omissa Stropha\n\nOFFICIA\nTRIUM LE\n\nN Officiis Votivis iprasterqua\n- Mariæ Virginis) Tempore Pz\nluia., ubi notatum non fuerit; ;\nmos feriales hæc sola dicatur A\n\nPRIMA FERIA SECUNDA,\nVEL PRIMA FERIA SEXTA\nNON IMPEDITA MENSIS,\n\nOFFICIUM\nS. VINCENTII FERRERII.\nkJ Si in Feria secunda de\nS. Vincentio faciendum fuerit\n\nOfficium, neutras habebit Vesperas,\nCENTII. FERRERILL.\n\nSit Christe Rex piíssime,, dicantur, pro l'empore, Strophæ\nsequentes :\n\n1 Tempore Resurrectionis :\nQU/ESUMUS Auctorómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\nGLORIA tibi Dómine,\nQui surrexisti a mórtuis\nCum Patre et sancto Spíritu\nIn sempitérna scecula. Amen,\n* Tempore Ascensionis :\nTu esto nostrum gáudium,\nQui es futurus praemium :\nSit nostra in te glória,\nPer cuncta semper sæcula.\n\n! GLORIA tibi Dómine,\n\nQui scandis supra sídera,\nCum Patre et sancto spíritu,\nIn sempitérna ssecula. Amen.\nAD HORAS ET II. VESPERAS.,\nOmnia ut in Communi unius\nnec Virginis nec Martyris alterius Temporis, addito suis\nlocis Alleláia.\n\nVOTIVA\n.CTIONUM.\n\nun in Officio quotidiano beatæ\nischali addatur suis locis Allead Vesperas autem super l'saluntiphona : Alleluia.\n\n* Si vero Feria sexta faciendum fuerit, Feria quinta præcedenti dicentur Psalmi feriales cum suis  Antiphonis,\npag. 135.\n\nCapiulum Diléctus Deo. et\nHymnus Iste Conféssor Dómini sacrátus Sóbrius, castus...,\nde Communi unius Confessoris.",
+ "chars": 2081,
+ "word_count": 330,
+ "mean_conf": 87.77,
+ "weak_pct": 10.3,
+ "weak_words": [
+  [
+   59.4,
+   "|"
+  ],
+  [
+   62.8,
+   "OFFICIUM"
+  ],
+  [
+   38.5,
+   "Nocturnorum.,"
+  ],
+  [
+   32.4,
+   "Allelüia."
+  ],
+  [
+   32.7,
+   "ly."
+  ],
+  [
+   20.4,
+   "A]."
+  ],
+  [
+   31.5,
+   "no-."
+  ],
+  [
+   41.2,
+   "R."
+  ],
+  [
+   38.1,
+   "allelüia."
+  ],
+  [
+   50.6,
+   "Alleláia."
+  ],
+  [
+   54.5,
+   "hümilis.,"
+  ],
+  [
+   55.9,
+   "Officiis"
+  ],
+  [
+   13.5,
+   "iprasterqua"
+  ],
+  [
+   13.0,
+   "IMPEDITA"
+  ],
+  [
+   44.2,
+   "kJ"
+  ],
+  [
+   42.7,
+   "speras,"
+  ],
+  [
+   55.7,
+   "CENTII."
+  ],
+  [
+   44.0,
+   "FERRERILL."
+  ],
+  [
+   59.1,
+   "piíssime,,"
+  ],
+  [
+   64.3,
+   "Strophze"
+  ],
+  [
+   33.6,
+   "1"
+  ],
+  [
+   52.9,
+   ":"
+  ],
+  [
+   49.7,
+   "scecula."
+  ],
+  [
+   54.5,
+   "Ascensionis"
+  ],
+  [
+   55.8,
+   "praemium"
+  ],
+  [
+   67.0,
+   "Sit"
+  ],
+  [
+   7.5,
+   "spíritu,"
+  ],
+  [
+   61.3,
+   "ssecula."
+  ],
+  [
+   58.7,
+   "VESPERAS.,"
+  ],
+  [
+   62.6,
+   "Temporis,"
+  ],
+  [
+   23.6,
+   "Alleláia."
+  ],
+  [
+   4.0,
+   ".CTIONUM."
+  ],
+  [
+   60.8,
+   "Allelüia."
+  ],
+  [
+   65.7,
+   " Antiphonis,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

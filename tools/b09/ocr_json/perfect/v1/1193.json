@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1193,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DIE XXV. APRILIS. S. ^\n\net in circuitu sedis quátuor|\nanimália plena óculis ante et\nretro. Et. ánimal primum símile leóni, et secundum ánimal símile vítulo, et tértium\nánimal habens fáciem quasi\nhóminis, et quartum ánimal\nsimile áquilae volánti. Et quátuor animália, singula eórum\nhabébant alas senas : et in circuitu, et intus plena sunt óculis: et réquiem non habébant\ndie ac nocte, dicéntia : Sanctus, Sanctus, Sanctus Dóminus Deus omnípotens, qui erat,\net qui est, et qui venturus est.\nR. j. Virtute magna reddébant Apóstoli * Testimónium\nResurrectiónis JesuChristi Dómini nostri, alleluia, alleluia.\nV. Repléti quidem Spíritu sancto loquebántur cum fiducia\nverbum Dei. — Testimónium\nResurrectiónis Jesu Christi.\n\nEx libro sancti Hierónymi\nPresbyteri de Scriptóribus ecclesiásticis. Lectio ij.\nM^ discípulus et intér-\n\npres Petri, juxta quod\nPetrum referéntem audierat,\nrogátus Roma a frátribus,\nbreve scripsit Evangélium.\nQuod cum Petrus audisset, et\nprobávit, et Ecclesiæ legéndum sua auctoritáte dedit.\nAssumpto ítaque Evangelio,\nquod ipse confécerat, perréxit\nin Egyptum, et primus Alexandríe Christum annuuntians,\nconstítuit Ecclésiam tanta doCtrína et vitae continéntia, ut\nomnes sectatóres Christi ad\nexémplum sui cógeret. Dénique Philo disertíssimus Judæórum, videns Alexandriæ primam Ecclésiam adhuc judaizantem, quasi in laudem gentis\n\nsuæ librum super eórum conversatióne scripsit. Et quómodo Lucas narrat Jerosólymæ\ncredéntes ómnia babuísse communia, sic et ille, quod Alexandríae sub Marco fieri doctóre\ncernébat, memóriæ trádidit.\n\nE. 1). Isti sunt agni novélli,\nqui annuntiavérunt, alleluia :\nmodo venérunt ad fontes :\n* Repléti sunt claritáte, alleluia, alleluia. Y. In conspéctu\nAgni amícti stolis albis, et palmae in mánibus eórum. — Repléti sunt claritáte, alleluia,\nalleluia.\n\nLectio iij.\n\nORTUUS est autem octávo\n\nNerónis anno, et sepultus\nAlexandriæ. Martyrio obiísse\ncertum est. Fuisse Marcum\nprimum  paréntem et auctórem ægyptiórum monachórum étiam constat. Sanctus\nPetrus Martyr Alexandrínus\n Epíscopus, cum sacra mystéria\ncelebraturus in throno sancti\nMarci nollet de more sedére,\nsed pótius in suppedáneo scabéllo manéret, id ægre ferénti\npópulo respóndit : Plerumque,\ncum throno illi appropinquáre\nvolo, video quamdam in co\ndivinam sedére virtutem, fulgóre luminis ádmodum radiántem. Mox ego, inter gáudium et pavórem suspénsus,\nagnósco me tantæ sessiónis\nprorsus indignum.\n\nK. iij. Cándidi facti sunt Nazarzi ejus, alleluia : splendórem Deo dedérunt, alleluia :\n* Et sicut lac coaguláti sunt,\nAlleluia, alleluia. Y. In omnem\nterram exivit sonus eórum, et\nin fines orbis terrae verba eórum. — Et sicut lac. Glória.\nAlleluia, alleluia.",
+ "chars": 2666,
+ "word_count": 423,
+ "mean_conf": 89.66,
+ "weak_pct": 5.91,
+ "weak_words": [
+  [
+   62.9,
+   "sí-"
+  ],
+  [
+   27.5,
+   "simile"
+  ],
+  [
+   63.6,
+   "allelüia,"
+  ],
+  [
+   1.4,
+   "M^"
+  ],
+  [
+   60.8,
+   "juxta"
+  ],
+  [
+   60.8,
+   "quod"
+  ],
+  [
+   65.3,
+   "Roma"
+  ],
+  [
+   44.3,
+   "Ecclésize"
+  ],
+  [
+   3.5,
+   "Evangelio,"
+  ],
+  [
+   0.0,
+   "Egyptum,"
+  ],
+  [
+   32.7,
+   "andríe"
+  ],
+  [
+   55.4,
+   "annuüntians,"
+  ],
+  [
+   53.9,
+   "Ctrína"
+  ],
+  [
+   4.3,
+   "vitae"
+  ],
+  [
+   50.9,
+   "suze"
+  ],
+  [
+   50.4,
+   "dríae"
+  ],
+  [
+   48.0,
+   "1)."
+  ],
+  [
+   23.1,
+   "mae"
+  ],
+  [
+   40.2,
+   " paréntem"
+  ],
+  [
+   65.6,
+   "ZEgyptiórum"
+  ],
+  [
+   17.9,
+   " Epíscopus,"
+  ],
+  [
+   0.0,
+   "indignum."
+  ],
+  [
+   69.8,
+   "K."
+  ],
+  [
+   67.8,
+   "zarzi"
+  ],
+  [
+   68.0,
+   "exivit"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.6
+}

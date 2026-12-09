@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1061,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "pIE XIX. MARTII. S. JOSEPI\n\nm\nquin bonus et fidélis homo\nfuerit iste Joseph, cui Mater\ndesponsáta est Salvatóris. Fidélis, inquam, servus et prudens, quem constítuit Dóminus\nsuæ Matris solátium, suae carnis nutrítium, solum dénique\nin terris magni consilii coadjutórem fidelissimum.\n\nR. vj. Cum inducerent puerum Jesum Paréntes ejus, ut\nfácerent secundum consuetudinem legis pro eo, * Accépit\neum Simeon in ulnas suas, et\nbenedixit Deum. y. Et erant\nPater ejus et Mater mirántes\nsuper his, que dicebántur de\nillo. — Accépit eum Símeon.\nGlória. Accépit eum Símeon.\n\nIN III. NOCTURNO.\n\nAua. Audiens Joseph quod\nArcheláus regnáret in Judæa\npro Heróde patre suo, tímuit\nillo ire.\n\nAna. Admónitus in somnis\nJoseph secéssit in partes Galilez : et véniens habitávit in\ncivitáte, quæ vocátur Názareth : ut adimplerétur quod\ndictum est per prophétas :Quóniam Nazarrzeus vocábitur.\n\nAna. Erat Pater Jesu et Mater mirántes super his, quæ\ndicebántur de illo : et benedixit illis Símeon.\n\nY. Justus ut palma florébit in\ndomo Dómini. Ey. Sicut cedrus\nLibani multiplicábitur.\n\nLéctio sancti Evangélii\nsecundum Matthaeum.\nLectio vij. Cap. 1.\nCV esset desponsáta Mater\n\nJesu María Joseph, ántequam convenírent, invénta est\n\nIn utero habens de Spiritu san-\n\ncto. Et réliqua.\n\nHomilía sancti Hierónymi\nPresbyteri.\n\n(Lib. 1.Comm. incap. r. Matth.)\n\nUARE non de símplici vír-\n\ngine, sed de desponsáta\nconcipitur? Primum, ut per\ngeneratiónem Joseph origo\nMaríæ monstrarétur : secundo,\nne lapidarétur a Judais ut\nadultera : tértio, ut in ægyptum fugiens habéret solátium.\nMartyr Ignátius étiam quartam áddidit causam cur a desponsáta concéptus sit : Ut\npartus, inquiens, ejus celarétur diábolo, dum eum putat,\nnon de vírgine, sed de uxóre\ngenerátum.\n\nRK. vij Dicit Mater Jesu ad\nillum : Fili quid fecísti nobis\nsic? * Ecce Pater tuus et ego\ndoléntes quaerebámus te, Y. Et\nait ad illos : Quid est quod me\nquaerebátis? nesciebátis quia\nin his, quæ Patris mei sunt,\nopórtet me esse? — Ecce Pater tuus et ego.\n\nLectio viij.\nNTEQUAM convenirent, in-\n\nA vénta est in uitero habens\nde Spiritu sancto. Non ab álio\ninvénta est nisi a Joseph, qui\npene licéntia maritáli futuræ\nuxóris ómnia nóverat. Quod\nautem dicitur, Antequam convenirent, non séquitur ut póstea convénerint : sed Scriptura quod factum non sit osténdit.\n\nK.. viij. Descéndit Jesus cum\neis, et venit Názareth : * Et\nerat subditus illis. Y. Proficiébat sapiéntia et ætáte et grá-\n\ntia apud Deum et hómines. —\n\nEt erat subditus illis.",
+ "chars": 2466,
+ "word_count": 424,
+ "mean_conf": 89.87,
+ "weak_pct": 6.37,
+ "weak_words": [
+  [
+   65.8,
+   "|"
+  ],
+  [
+   56.9,
+   "pIE"
+  ],
+  [
+   59.6,
+   "m"
+  ],
+  [
+   63.1,
+   "iste"
+  ],
+  [
+   38.5,
+   "suae"
+  ],
+  [
+   17.0,
+   "consilii"
+  ],
+  [
+   51.1,
+   "Jesum"
+  ],
+  [
+   64.0,
+   "eo,"
+  ],
+  [
+   36.7,
+   "Simeon"
+  ],
+  [
+   60.4,
+   "que"
+  ],
+  [
+   66.5,
+   "lez"
+  ],
+  [
+   60.3,
+   "quae"
+  ],
+  [
+   15.8,
+   "Nazarrzeus"
+  ],
+  [
+   61.3,
+   "Y."
+  ],
+  [
+   32.0,
+   "CV"
+  ],
+  [
+   15.3,
+   "Spiritu"
+  ],
+  [
+   13.0,
+   "secundo,"
+  ],
+  [
+   23.2,
+   "inquiens,"
+  ],
+  [
+   37.9,
+   "RK."
+  ],
+  [
+   36.9,
+   "Y."
+  ],
+  [
+   33.4,
+   "quaerebátis?"
+  ],
+  [
+   37.7,
+   "Spiritu"
+  ],
+  [
+   0.0,
+   "venirent,"
+  ],
+  [
+   45.7,
+   ":"
+  ],
+  [
+   27.5,
+   "K.."
+  ],
+  [
+   45.2,
+   "bat"
+  ],
+  [
+   46.1,
+   "zetáte"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

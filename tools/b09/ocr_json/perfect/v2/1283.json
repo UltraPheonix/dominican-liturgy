@@ -1,0 +1,168 @@
+{
+ "volume": 2,
+ "pdf_page": 1283,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "OFFICIUM QUOTIDI\n\nPsalmus 127.\nEATI omnes, qui timent Dóminum, * qui ámbulant in\nviis ejus.\n\nLabóres mánuum  tuárum\nquia manducábis : * beátus es,\net bene tibi erit..— —\n\nUxor tua sicut vitis abundans, * in latéribus domus tuae.\n\nFilii tui sicut novéllae olivárum, * in circuitu mensae tuae.\n\nEcce sic benedicétur homo, *\nqui timet Dóminum.\n\nBenedicat tibi Dóminus ex\nSion : *et vídeas bona Jerusalem ómnibus diébus vitae tuae.\n\nEt vídeas fílios filiórum tuórum, * pacem super Israel.\n\nGlória Patri. (.,,,\n\nAna. In prole Mater,;in partu\nVirgo, gaude et lætáre Virgo\nMater Dómini.\n\nCapitulum. Eccli. 24.\nE: radicávi in pópulo hono-\n\nrificàto, et in parte Dei\nmei heréditas illíus, et in plenitudine sanctórum  deténtio\nmea. E. Deo grátias.\n\nFr.Ora pro nobis * Sancta Dei\nGénitrix. Ora. Y. Ut digni efficiámur promissiónibus Christi,\nSancta. Glória, Ora.\n\nY. Elégit eam Deus, et præelégit eam. Ey. Et habitáre\ncam facit in tabernáculo suo.\n\nDóminus vobíscum. NH. Et\ncum spíritu tuo,\n\nOrémus, Oratio.\n\nROTEGE Dómine fámulos\n\ntuos subsidiis pacis, et beá-\n\nt Maríæ semper Vírginis pa-\n\ntrocíniis confidénteslà cunctis\n\nhóstibus redde secturos. Per\nDóminum.\n\nDóminus vobiscum. R. Et\ncum spíritu tuo.\n\nBenedicámus Dómino.E. Deo\n\nrátias,\nfratas\nlIANUM E. MARLE V. 169*\n\nAD NONAM.\n\nV. Ave María grátia plena.\n\netc,\n\nY. Deus in adjutórium meum\n\ninténde. E. Dómine ad adju-\n\njvándum me festína. Glória\nPatri... Alleluia., vel Laus tibi\n\nDómine...\n\nHymnus Meménto  salutis\n\nAuctor., pag. 165*.\n\nPsalmus r28.\nCu expugnavérunt me a\njuventute mea, * dicat nunc\nIsrael :\n\nSepe expugnavérunt me a\njuventute mea : * étenim non\npotuérunt mihi.\n\nSupra dorsum meum fabricavérunt peccatóres : * prolon- !\ngavérunt iniquitátem suam.\n\nDóminus justus concidit cervices peccatórum : * confundántur et convertántur reirórsum omnes, qui odérunt\nSion.\n\nFiant sicut fenum tectórum: *\nquod priusquam evellátur exáruit :\n\nDe quo non implévit manum\nsuam qui metit, * et sinum\nsuum qui manípulos cólligit.\n\nEt non dixérunt qui præteribant : Benedictio Dómini super\nvos : * benediximus vobis in\nnómine Dómini, --\n\nGlória Patri.\n\nPsalmus 129.\n\nD E profundis clamávi ad te\nDómine : * Dómine exáu-\ndi vocem meam :\nFiant aures tuæ intendén-\n\ntes, * in vocem deprecatiónis\nmeae.\n\nSi iniquitátes observáveris\n\nDómine : * Dómine quis susti-\n\nnébit?",
+ "chars": 2307,
+ "word_count": 388,
+ "mean_conf": 87.8,
+ "weak_pct": 9.79,
+ "weak_words": [
+  [
+   0.0,
+   "erit..—"
+  ],
+  [
+   67.2,
+   "Filii"
+  ],
+  [
+   48.4,
+   "mensae"
+  ],
+  [
+   49.7,
+   "tuae."
+  ],
+  [
+   54.0,
+   "tuae."
+  ],
+  [
+   41.9,
+   "Israel."
+  ],
+  [
+   10.2,
+   "(.,,,"
+  ],
+  [
+   28.8,
+   "Mater,;in"
+  ],
+  [
+   49.7,
+   "lzetáre"
+  ],
+  [
+   43.4,
+   "rificàto,"
+  ],
+  [
+   67.3,
+   "illíus,"
+  ],
+  [
+   57.9,
+   " deténtio"
+  ],
+  [
+   62.5,
+   "E."
+  ],
+  [
+   66.2,
+   "Fr.Ora"
+  ],
+  [
+   53.0,
+   "Elégit"
+  ],
+  [
+   59.7,
+   "NH."
+  ],
+  [
+   44.9,
+   "t"
+  ],
+  [
+   51.2,
+   "Maríze"
+  ],
+  [
+   61.0,
+   "confidénteslà"
+  ],
+  [
+   56.2,
+   "sectüros."
+  ],
+  [
+   62.6,
+   "vobiscum."
+  ],
+  [
+   0.0,
+   "Dómino.E."
+  ],
+  [
+   59.6,
+   "|"
+  ],
+  [
+   11.5,
+   "fratas"
+  ],
+  [
+   62.7,
+   "lIANUM"
+  ],
+  [
+   62.7,
+   "169*"
+  ],
+  [
+   57.2,
+   "V."
+  ],
+  [
+   62.5,
+   "inténde."
+  ],
+  [
+   33.2,
+   "E."
+  ],
+  [
+   4.0,
+   "jvándum"
+  ],
+  [
+   39.4,
+   "Cu"
+  ],
+  [
+   31.1,
+   "concidit"
+  ],
+  [
+   33.7,
+   "vices"
+  ],
+  [
+   4.3,
+   "priusquam"
+  ],
+  [
+   58.2,
+   "przeteri-"
+  ],
+  [
+   25.3,
+   "|vos"
+  ],
+  [
+   63.4,
+   "||"
+  ],
+  [
+   57.1,
+   "||"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

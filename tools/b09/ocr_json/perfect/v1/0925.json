@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 925,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "o\nDIE XXII. JANUARII. S. !\n\nOratio.\nOmnipotens sempitérne |.\nDeus, qui infírma mundi\n\néligis, ut fórtia queque con-\nfundas : concéde propítius ut\nqui beátæ Agnétis Virginis et\nMártyris tuae solémnia cólimus,\nejus apud te patrocínia sentiámus. Per.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nCapitula, R Rr.et XY. de Communi unius Virginis, pag. 96*.\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. Ingréssa\nAgnes turpitudinis locum, Angelum Dómini præparátum invénit. Psalmus Dixit Dóminus.\ncum ceteris de Communi unius\nVirginis et Martyris, pag. 96*.\n\nCapitulum — Confitébor,, et\nHymnus Vírginis Proles., ut\ninj. Vesperis de eodem Communi, pag. 86*.\n\nV. Diffusa est grátia in lábiis\ntuis. y. Proptérea benedixit te\nDeus in ætérnum.\n\nAd Magnificat vel ad Memoriam in 1j. Vesperis Ana. Ecce\nquod concupivi, jam video :\nquod sperávi, jam téneo : illi\nsum juncta in cælis, quem in\nterris pósita, tota devotióne\ndiléxi.\n\nDIE XXII. JANUARII.\nS. VINCENTII\nMARTYRIS.\nTOTUM DUPLEX.\nAD I. VESPERAS.\n\nSuper Psalmos Aa. Iste est.\nqui pro lege Dci sui morti se\ntrádidit : non dubitávit mori :\nab iníquis interféctus est, et in\n\netérnum vivit cum Christo :\nAgnum secutus est, et accépit\npalmam. Psalmus Laudate\npueri. cum ceteris, pag. 145.\nCapitulum. jac. t.\n\nEATUS vir, qui suffert ten-\n\ntatiónem : quóniam, cum\nprobátus fuerit, accípiet corónam vite, quam repromiísit\nDeus diligéntibus se.\n\nChristi miles pretiósus\nLevíta Vincéntius ut tribunal\nsponte rogum conscéndit intrépidus : * Cujus salis crepitántis\n\ner corpus minutize sparsim\nibant, Atque pruna vernabántur sánguine. Y. Inter hæc\nmanet immótus ille Dei fámulus, orans Christum, in sublime\neréctis lumínibus.— Cujus. Glótia. Atque prunæ vernabántur\nsánguine.\n\nHymnus Deus tuórum miílitum. de Communi unius Martyris, pag. 38*.\n\nY. Glória et honóre coronásti eum Dómine. H. Et\nconstituísti eum super ópera\nmánuum tuárum.\n\nAd Magnificat Ana. Sacram\npraséntis diéi solemnitátem\nhumili celebrémus devotióne :\nqua invictus Christi Martyr\nVincéntius, tyránno devícto,\ninsignem — victórie palmam\ncælo gaudens íntulit. Oratio.\nAPEe Dómine supplica-\n\ntiónibus nostris : ut qui ex\n\niniquitáte nostra reos nos esse\ncognóscimus, beáti Vincéntii\n\nMártyris tui intercessióne liberémur. Per.\n\nAD MATUTINUM.\n\nInvitatorium.Vincéntem mundum adorémus Dóminum : *\nIn quo pressuram mundi Martyr vicit Vincéntius.",
+ "chars": 2317,
+ "word_count": 373,
+ "mean_conf": 90.04,
+ "weak_pct": 5.9,
+ "weak_words": [
+  [
+   0.0,
+   "o"
+  ],
+  [
+   64.3,
+   "DIE"
+  ],
+  [
+   23.2,
+   "queque"
+  ],
+  [
+   47.2,
+   "et"
+  ],
+  [
+   47.2,
+   "|"
+  ],
+  [
+   45.7,
+   "R"
+  ],
+  [
+   0.0,
+   "Rr.et"
+  ],
+  [
+   42.0,
+   "preeparátum"
+  ],
+  [
+   50.0,
+   "Confitébor,,"
+  ],
+  [
+   63.4,
+   "y."
+  ],
+  [
+   61.0,
+   "1j."
+  ],
+  [
+   68.5,
+   "Aa."
+  ],
+  [
+   41.1,
+   "etérnum"
+  ],
+  [
+   38.1,
+   "secutus"
+  ],
+  [
+   49.6,
+   "hzec"
+  ],
+  [
+   60.5,
+   "tia."
+  ],
+  [
+   51.3,
+   "miíli-"
+  ],
+  [
+   62.8,
+   "38*."
+  ],
+  [
+   64.9,
+   "praséntis"
+  ],
+  [
+   35.8,
+   "insignem"
+  ],
+  [
+   69.2,
+   "victórie"
+  ],
+  [
+   0.0,
+   "APEe"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

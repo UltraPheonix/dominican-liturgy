@@ -1,0 +1,112 @@
+{
+ "volume": 2,
+ "pdf_page": 1293,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM DE:\n\nctórum tribue peccatórum : ut\nindulgéntiam, quam semper\noptavérunt, piis supplicatiónibus consequántur, Qui vivis\net regnas cum Deo Patre in\nunitáte Spíritus sancti Deus,\ner ómnia saecula sceculórum.\n\ny. Amen.\n\nFinita ultima Oratione, non\nsubdatur Dóminus vobíscum.,\nneque Benedicámus Dómino.,\n\neque Fidélium., sed tantum :\nRequiéscant in pace. I. Amen.\n\nPostea dicatur Pater noster.,\nnisi immediate dicendum fue-\nrit Matutinum Defunctorum,\naut Completorium diei.\n\nAD MATUTINUM.\nMon dicatur Pater noster.,\nneque Credo., neque Dómine\nlábia mea  apéries, neque\nDeus in adjutórium,, neque\nVenite exsultémus,, sed absolute inchoetur.\n\nIN I. NOCTURNO.\nPsalmus 5.\nDic mea áuribus pércipe\nDómine, * intéllige clamórem metum.\n\nInténde voci oratiónis meæ, *\nrex meus et Deus meus.\n\nQuóniam ad te orábo : *\nDómine mane exáudies vocem\nmeam.\n\nMane astábo tibi et vidébo : *\nquóniam non Deus volens iniQquitátem tu es.\n\nNeque habitábit juxta te malígnus : * neque permanébunt\ninjisti ante óculos tuos.\n\n, Odísti omnes, qui operántur\niniquitátem : * perdes omnes,\nqui loquuntur mendácium.\n\nVirum sánguinum et dolósum\nabominábitur Dóminus : * ego\nautem in multitudine miseriCórdiæ tuæ,\nFUNCTORUM. 179*\n\nIntroíbo in domum tuam : *\nadorába ad templum sanctum\ntuum in timóre tuo.\n\nDómine deduc me in justitia\ntua : * propter inimicos meos\ndirige in conspéctu tuo viam\nmeam.\n\nQuóniam non est in ore\neórum véritas : * cor eórum\nvanum est.\n\nSepulcrum patens est guttur\neórum, * linguis suis dolóse\nagébant, * judica illos Deus.\n\nDécidant a  cogitatiónibus\nsuis, 8$ secundum multitudinem impietátum eórum expélle\neos, * quóniam irritavérunt te\nDómine.\n\nEt læténtur omnes, qui sperant in te, * in ætérnum exsultábunt : et habitábis in eis.\n\nEt gloriabuntur in te omnes,\nqui diligunt nomen tuum, *\nquóniam tu benedíces justo.\n\nDómine, ut scuto bonæ voluntátis tuae * coronásti nos.\n\nAua. Dirige Dómine Deus\nmeus in conspéctu tuo viam\nmeam,\n\nPsalmus 6.\n\nOMINE, ne in furóre tuo\nárguas me, * neque in ira\ntua corripias me,\nMiserére mei Dómine quó-\nniam infirmus sum : * sana\nme Dómine quóniam conturbáta sunt ossa mea.\n\nEt ánima mea turbáta est\nvalde : * sed tu Dómine usquequo?\n\nConvértere Dómine, et éripe\nánimam meam : * salvum me\nfac propter  misericórdiam\ntuam,\n\nQuóniam non est in morte\nqui memor sit tui : * in inférno\nautem quis confitébitur tibi?",
+ "chars": 2343,
+ "word_count": 396,
+ "mean_conf": 90.1,
+ "weak_pct": 6.06,
+ "weak_words": [
+  [
+   24.6,
+   "tribue"
+  ],
+  [
+   36.5,
+   "supplicatióni-"
+  ],
+  [
+   18.4,
+   "sceculórum."
+  ],
+  [
+   41.6,
+   "I."
+  ],
+  [
+   38.3,
+   "Dic"
+  ],
+  [
+   56.6,
+   "meze,"
+  ],
+  [
+   56.6,
+   "*"
+  ],
+  [
+   64.9,
+   "orábo"
+  ],
+  [
+   37.5,
+   "Qquitátem"
+  ],
+  [
+   62.4,
+   "injisti"
+  ],
+  [
+   46.9,
+   "multitüdine"
+  ],
+  [
+   25.8,
+   "Córdize"
+  ],
+  [
+   43.6,
+   "tuze,"
+  ],
+  [
+   36.2,
+   "Introíbo"
+  ],
+  [
+   64.7,
+   ":"
+  ],
+  [
+   64.7,
+   "*"
+  ],
+  [
+   19.9,
+   "inimicos"
+  ],
+  [
+   64.8,
+   "*"
+  ],
+  [
+   34.8,
+   "8$"
+  ],
+  [
+   24.4,
+   "eos,"
+  ],
+  [
+   69.4,
+   "Dómine."
+  ],
+  [
+   35.6,
+   "lzeténtur"
+  ],
+  [
+   7.4,
+   "tuae"
+  ],
+  [
+   68.6,
+   "üsque-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

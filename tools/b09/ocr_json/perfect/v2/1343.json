@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 1343,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "GRATIARUM ACT\n\nquem multi reges voluérunt\nvidére et non vidérunt, audire\net non audiérunt, non solum\nvidére et audire; sed portáre,\nnutríre, deosculári, vestire et\ncustodire !\n\ny. Ora pro nobis beáte Joseph. ly. Ut digni efficiamur\npromissiónibus Christi,\n\nOrémus. Oratio.\n\nEUsS qui dedísti nobis reD gále sacerdótium, praesta,\nquaesumus, ut sicut beatíssimus Joseph unigénitum Filium tuum, natum ex Maria\nVirgine, suis mánibus reverénter tractáre méruit et portáre :\nita nos fácias cum cordis munditia et óperis innocéntia tuis\nsanctis altáribus deservire, ut.\nsacrosánctum Fílii tui Corpus\net Sánguinem hódie digne\nsuntámus, et in futuro saeculo\npraemium habére mereámur\netérnum. Per eumdem Christum Dóminum . nostrum.\nAmen.\n\nORATIONES\nDICEND/E CUM SACERDOS\nINDUITUR SACRIS VESTIBUS.\n\nSacerdos, cum lavat manus,\ndicat :\n\nDy Dómine virtutem mánibus meis ad abstergéndam\nomnem máculam, ut sine pollutióne mentis et córporis váleam tibi servire, Amen.\n\nAd Amictum, dum ponitur\nsuper caput, dicat :\n\nToss Dómine cápiti meo\n£áleam salutis ad expu-\n£nándos omnes diabólicos inCursus. Amen.\n[IO POST MISSAM. 229*\n\nAd Albam, cum ea induitur :\n\nEALEA me Dómine,et mun-\n\n\" da cor meum, ut in sán-\n\nRuine Agni dealbátus, gáudiis\npérfruar sempitérnis, Amen.\n\nAd Cingulum, dum se cingit :\n[)EECINGE me, Dómine, cínXl gulopuritátis, et exstíngue\nin lumbis meis humórem libídinis; ut máneat in me virtus\ncontinéntiæ, et castitátis.\nAmen,\n\nAd Manipulum,dum imponitur\nbrachio sinistro :\nME Dómine, portáre\n\nmanípulum fletus et dolóris, ut cum exsultatióne recipiam mercédem labóris.\nAmen.\n\nAd Stolam, dutn imponitur\ncollo :\n\nEDDE mihi, Dómine óbse-\n\ncro, stolam immortalitàtis, quam pérdidi in pravari-\ncatióne primi paréntis : et\nquamvis indignus accédo ad\ntuum sacrum mystérium, mérear tamen gàudium sempitérnum. Amen.\n\nAd Casulam, cum assumitur :\n\nOMINE, qui dixísti, Jugum\n\nmeum suáve est, et onus\nmeum leve; fac ut istud portáre sic váleam, quod cónsequar tuam gratiam. Amen.\n\nGRATIARUM ACTIO\nPOST MISSAM,\n\nAna Trium Puerórum.\nCanticum Benedicite. etc.\npag. 18. í\n.Ps. rgo. Laudáte Dóminum\nin sanctis ejus. pag, 20.",
+ "chars": 2105,
+ "word_count": 343,
+ "mean_conf": 88.11,
+ "weak_pct": 9.04,
+ "weak_words": [
+  [
+   68.5,
+   "Christi,"
+  ],
+  [
+   43.5,
+   "EUsS"
+  ],
+  [
+   32.0,
+   "praesta,"
+  ],
+  [
+   59.3,
+   "quaesumus,"
+  ],
+  [
+   57.7,
+   "Joseph"
+  ],
+  [
+   68.1,
+   "suntámus,"
+  ],
+  [
+   22.1,
+   "saeculo"
+  ],
+  [
+   47.4,
+   "etérnum."
+  ],
+  [
+   17.3,
+   "eumdem"
+  ],
+  [
+   57.9,
+   "stum"
+  ],
+  [
+   40.2,
+   "."
+  ],
+  [
+   27.3,
+   "Dy"
+  ],
+  [
+   0.0,
+   "servire,"
+  ],
+  [
+   32.9,
+   "Toss"
+  ],
+  [
+   67.1,
+   "£áleam"
+  ],
+  [
+   59.6,
+   "expu-"
+  ],
+  [
+   64.8,
+   "£nándos"
+  ],
+  [
+   65.7,
+   "[IO"
+  ],
+  [
+   66.7,
+   "Ad"
+  ],
+  [
+   28.0,
+   "\""
+  ],
+  [
+   53.1,
+   "|"
+  ],
+  [
+   55.0,
+   "Ruine"
+  ],
+  [
+   0.0,
+   "[)EECINGE"
+  ],
+  [
+   34.4,
+   "Xl"
+  ],
+  [
+   65.0,
+   "gulopuritátis,"
+  ],
+  [
+   31.4,
+   "lumbis"
+  ],
+  [
+   61.8,
+   "Ad"
+  ],
+  [
+   61.8,
+   "Manipulum,dum"
+  ],
+  [
+   66.6,
+   "ME"
+  ],
+  [
+   0.3,
+   "gàudium"
+  ],
+  [
+   31.1,
+   "Puerórum."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 424,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "338 INFRA HEBDOMAD\n\nFERIA QUARTA.\nDe libro Génesis.\nLectio j. Cap. 3.\nED et serpens erat callidior\nS cunctis animántibus terræ\nque fécerat Dóminus Deus.\nQui dixit ad mulierem : Cur\npracépit vobis Deus ut non\ncomederétis de omni ligno Paradisi? Cui respóndit mulier :\nDe fructu lignórum, quæ sunt\nin Paradiso, véscimur:de fructu\nvero ligni, quod est in médio\nParadísi, præcépit nobis Deus\nne comederémus : et ne tangerémus illud, ne forte moriámur.\nLectio ij.\nIXIT autem serpens ad mulíerem : Nequáquam morte moriémini. Scit enim Deus\nquod in quocumque die comedéritis ex eo, aperiéntur óculi\nvestri : et éritis sicut Dii, scién--\ntes bonum et malum. Vidit ígitur mulier quod bonum esset\nlignum ad vescéndum, et pulchrum óculis, aspectuque delectábile : et tulit de fructu illíus, et comédit :dedítque viro\nsuo, qui comédit. Et apérti\nsunt óculi ambórum.\nLectio iij.\nUMQUE cognovissent se\nesse nudos, consuérunt fólia ficus, et fecérunt sibi perizómata. Et cum audíssent vocem Dómini Dei deambulántis\nin Paradíso ad auram post merídiem, abscóndit se Adam et\nuxor ejus a fácie Dómini Dei\nin médio ligni Paradisi. Vocavitque Dóminus Deus Adam,\net dixit ei : Ubi es? Qui ait :\nVocem tuam audívi in Paradíso; et tímui, eo quod nudus\nessem, et abscóndi me.\n'AM SEPTUAGESIM.t.\n\nFERIA QUINTA.\nDe libro Génesis,\nLectio j. Cap. 4.\nT ait Dóminus Deus ad ser.\n: péntem : Quia fecisti hoc\nmaledíctus es inter ómnia anj.\nmántia, et béstias terræ : sv.\nper pectus tuum gradiéris, et\nterram cómedes cunctis diébus\nvitæ tuæ. Inimicítias ponam\ninter te et mulierem, et semen\ntuum et semen illíus : ipsa\ncónteret caput tuum, et tu in\nsidiáberis calcáneo ejus. Mu.\nlieri quoque dixit : Multiplicábo ærumnas tuas, et concéptus\ntuos : in dolóre páries filios, et\nsub viri potestáte eris, et ipse\ndominábitur tui.\nLectio ij.\nD£ vero dixit : Quia audisti vocem uxóris tuæ, et\ncomediísti de ligno, ex quo pracéperam tibi, ne coméderes,\nmaledícta terra in ópere tuo :\nin labóribus cómedes ex ea\ncunctis diébus vitae tuae. Spinas\net tribulos germinábit tibi, et\ncómedes herbam terrae. In sudóre vultus tui vescéris pane,\ndonec revertáris in terram de\nqua sumptus es : quia pulvis\nes, et in pulverem revertéris.\n\nLectio ijj. Cap. 3. et cap. 4.\n\nT vocávit Adam nomen\n\nuxóris suæ, Heva :co quod\nmater esset cunctórum vlvéntium. Adam vero cognóvit\nuxórem suam Hevam : que\nconcépit et péperit Cain, dicens : Possédi hóminem ptr\nDeum. Rursumque péperit fratrem ejus Abel. Fuit autem\nAbel pastor óvium, et Cain\n\nagricola.\nm",
+ "chars": 2489,
+ "word_count": 444,
+ "mean_conf": 90.31,
+ "weak_pct": 5.63,
+ "weak_words": [
+  [
+   48.6,
+   "que"
+  ],
+  [
+   42.8,
+   "quz"
+  ],
+  [
+   53.3,
+   "Paradísi,"
+  ],
+  [
+   43.6,
+   "przecépit"
+  ],
+  [
+   62.5,
+   "líerem"
+  ],
+  [
+   58.8,
+   ":dedítque"
+  ],
+  [
+   3.9,
+   "Paradisi."
+  ],
+  [
+   47.6,
+   "ser."
+  ],
+  [
+   38.4,
+   ":"
+  ],
+  [
+   35.9,
+   "fecisti"
+  ],
+  [
+   61.9,
+   "sv."
+  ],
+  [
+   41.6,
+   "|vitze"
+  ],
+  [
+   0.0,
+   "mulierem,"
+  ],
+  [
+   60.8,
+   "Multiplicá-"
+  ],
+  [
+   15.2,
+   "D£"
+  ],
+  [
+   62.7,
+   "sti"
+  ],
+  [
+   62.8,
+   "comediísti"
+  ],
+  [
+   28.4,
+   "pra-"
+  ],
+  [
+   45.9,
+   "tuae."
+  ],
+  [
+   64.1,
+   "reverté-"
+  ],
+  [
+   32.3,
+   ":co"
+  ],
+  [
+   57.6,
+   "vlvén-"
+  ],
+  [
+   67.3,
+   "cognóvit"
+  ],
+  [
+   43.1,
+   "que"
+  ],
+  [
+   33.6,
+   "Abel."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

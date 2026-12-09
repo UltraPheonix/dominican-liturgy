@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 974,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "888 DIE V. FEBRUARII. S. A\n\nv. Agatha letíssime et\ngloriánter ibat ad cárcerem,\nquasi ad épulas invitáta : * Et\nagónem suum Dómino précibus commendábat. Y. Nobilíssimis orta natálibus, ab ignóbili gaudens trahebátur ad cárcerem. — Et agónem suum.\n\nLectio vj.\n\nINC rursus evocáta, sancti\n\npropósiti tenax, in acutis\ntéstulis et candéntibus carbónibus ei subjéctis volutátur.\nQuo témpore ingénti terræmótu urbs tota contrémuit,\nac duo paríetes corruéntes Silvínum et Falcónium, íntimos\npraetóris familiáres, oppressérunt. Quare veheménpter commóta civitáte, véritus pópuli tumultum Quintiánus Agatham\nsemimórtuam clam reduci ímperat in cárcerem : quæ Deum\nbrevi precáta, migrávit in caelum Nonis Februárii. Cum\nautem corpus ejus sepulcro inferrétur, tabélla marmórea ad\nsanctte Mártyris caput mirabiliter, cum e inscriptióne,\npósita est : Mentem sanctam,\nspontáneam, honórem Deo,\net pátriæ liberatiónem.\n\n. vj. Ego autem adjuta a\nDómino, perseverábo in confessióne ejus, * Qui me salvam\nfecit, et consolátus est me.\nY. Mens mea solidáta est, et\nin Christo fundáta. — Qui me\nsalvam fecit. Glória. Qui me\nsalvam fecit.\n\nIN III. NOCTURNO.\n\nAna. Agatha sancta dixit :\nSi feras mihi promittis, audito Christi nómine, mansuéscunt.\n\nAna. Vidisti Dómine agónem meum, quómodo pugnaàvi\n(GGATHZE VIRG. ET MART.\n\nin stádio : sed quia nólui olx.\ndíre mandátis principum, jussa\n.| sum in mamilla torquéri,\nAna. Propter fidem Castitátis\njussa sum suspéndi in equu.\nleo : ádjuva me, Dómine\nDeus meus, in tortura mamil.\nlárum meárum.\nV. Adjuvábit eam Deus vultu\nsuo. RN. Deus in médio ejus\nnon commovébitur. [\nLéctio sancti Evangélii\nsecundum Matthæum,\nLectio vij. Cap. 19.\nN illo témpore : Accessérunt\nad Jesum Pharisæi tentántes eum, et dicéntes : Si licet\nhóminidimittere uxórem suam,\nquacumque ex causa? Et réliqua.\n\nHomilía sancti Joánnis\nChrysóstomi.\n\n(Homil. 63. in Matth.)\ny Magistri sapiéntiam :\n\nqui, cum interrogátus esset, Si licéret hómini dimíttere\nuxórem; ne conturbaréntur,\nántequam senténtiam proférret, confirmatiónem a Scriptura pósuit, osténdens Patris\nsui id esse mandátum : et quod\nea, quæ ab ipso sunt dicta de\nnon repudiánda uxóre, non\nmodo non repugnant, verum\nétiam valde cum Móyse convéniunt. Considerándum autem est, quod non solum ab\nopifício, verum étiam ab ipso\npra:cépto senténtiam corróborat. Non enim dixit, Quia virum et mulierem unam solunmodo fecit; verum étiam, Quia\njussit ut unus uni conjungátur : nam si voluísset álteram\nétiam conduci uxórem, uni\nviro creáto multas formásset\nmulieres : nunc vero et crea-\n\n—",
+ "chars": 2531,
+ "word_count": 419,
+ "mean_conf": 89.71,
+ "weak_pct": 6.92,
+ "weak_words": [
+  [
+   24.8,
+   "letíssime"
+  ],
+  [
+   60.2,
+   "praetóris"
+  ],
+  [
+   67.1,
+   "veheménpter"
+  ],
+  [
+   56.0,
+   "precáta,"
+  ],
+  [
+   66.3,
+   "sepülcro"
+  ],
+  [
+   33.3,
+   "sanctte"
+  ],
+  [
+   42.5,
+   "e"
+  ],
+  [
+   59.3,
+   "pátrize"
+  ],
+  [
+   14.1,
+   "promittis,"
+  ],
+  [
+   63.4,
+   "Vidisti"
+  ],
+  [
+   20.9,
+   "pugnaàvi"
+  ],
+  [
+   2.7,
+   "olx."
+  ],
+  [
+   56.8,
+   "Castitátis"
+  ],
+  [
+   64.3,
+   "vultu"
+  ],
+  [
+   0.0,
+   "RN."
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   0.0,
+   "non"
+  ],
+  [
+   61.0,
+   "Evangélii"
+  ],
+  [
+   27.9,
+   "hóminidimittere"
+  ],
+  [
+   34.8,
+   "réli-"
+  ],
+  [
+   55.6,
+   "Homilía"
+  ],
+  [
+   69.2,
+   "63."
+  ],
+  [
+   67.7,
+   "dimíttere"
+  ],
+  [
+   64.6,
+   "quze"
+  ],
+  [
+   2.9,
+   "pra:cépto"
+  ],
+  [
+   62.4,
+   "mulierem"
+  ],
+  [
+   57.4,
+   "álteram"
+  ],
+  [
+   27.4,
+   "mulieres"
+  ],
+  [
+   53.6,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

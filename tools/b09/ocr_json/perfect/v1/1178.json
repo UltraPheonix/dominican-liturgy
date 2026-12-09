@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1178,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "1092 DIE XX. APRILIS. S. AGN\n\nEMPORE PASCHALI, Lectio\n\nprima Mulíerem fortem.,\nLectio secunda et Lectio tertia\nerunt tres Lectiones secundi\nNocturni bipartitze per *.\n\nAD PRETIOSA.\nEvangelium :\nSecundum Matthaeum. Cap. i35.\nE illo témpore : Dixit Jesus\n\ndiscípulis suis parabolam\nhanc : Símile est regnum calórum thesáuro abscóndito in\nagro. Tu autem Dómine.\n\nDIE XX. APRILIS.\nS. AGNETIS\nDE MONTE POLITIANO\nVIRG. ORD. PR/ED.,\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\nSuper Psalmos Aiía. In voce\njucunditátis natálem celebrémus Agnétis, quam sublími\ndecóram glória Sanctam venerátur mater Ecclésia, alleluia. Psalmus Laudáte pueri.\ncum ceteris, pag. 145.\nCapitulum. Isa. 61.\nAUDENS gaudébo in Dómino, et exsultábit ánima\nmeain Deo meo: quia induit me\nvestiméntis salutis, quasi sponsam ornátam moniílibus suis.\nE. Vírginem castam Agnétem benedícit Dóminus, Mater\nVirgo mulcet allóquio :* Honórant Apóstoli, minístrant\nAngeli, Alleluia. Y. Speciósum forma præ filiis hóminum\nin sinum Mater depónit Fí-\n\nlium. — Honórant Apóstoli.\nGlória. Alleluia.\nHymnus.\n\nGNETIS alma Vírginis\nLaetémur in solémniis,\nEt gratiárum cánticum\nSponso canámus Vírginum.\nVETIS DE. MONTE POLITIANO\n\n* D I—\nSPRETO novénnis seculo\nCeli dicátur Dómino :\nMentem supérnis réficit,\nCorpus sevére subigit.\n\nVIRTUTE magna przedita\nHostem fugat tartáreum :\nDotáta caeli grátia\nVisu beátur cælitum.\n\nJESUM in ulnis párvulum\nCordis tenet solátium,\nCibumque Panis cælici\nManus minístrat Angeli,\n\nPRECAMUR,Auctorómnium\nPerénne dona gáudium :  '\nDa Vírginis suffrágiis\nSponsi fruámur nuptiis,\n\nSir laus honórque Dómino,\nQui jura mortis subruit,\nDignísque vitæ mérito\nRegni corónam tríbuit. Amen,\n\nY.Ora pro nobis beáta A nes,\nalleluia. Ey. Ut digni efficiámur\npromissiónibus Christi, alleluia.\n\nAd Magnificat Ana. Vocáta\nest hódie Agnes ad nuptias\nAgni, alleluia : accumbit in\njucunditáte cum Sponso suo,\nalleluia. Oratio.\nD qui beátam Agnétem\n\nVírginem tuam cælésti\nrore sæpe perfundere, et oratiónis ejus loca divérsis enátis\nflóribus decoráre dignátus es:\nconcéde propitius ut ejus précibus, perpétuo tuc benedictiónis rore conspérsi, æternitátis fructus percípere mereámur. Per.\n\nAD MATUTINUM.\n\nInvitatorium. Agnum sponsum Vírginum, qui Vírginem\nSibi desponsávit  Agnétem,\n* Venite adorémus, alleluia.\n\nHymnus. .\nGNETIS ortum cælitus.\nAccénsa produnt lumina,\n\nQuae mira pandunt prótinus\nFutura vitæ mérita. e",
+ "chars": 2362,
+ "word_count": 356,
+ "mean_conf": 88.42,
+ "weak_pct": 8.99,
+ "weak_words": [
+  [
+   60.6,
+   "Matthaeum."
+  ],
+  [
+   63.3,
+   "E"
+  ],
+  [
+   62.5,
+   "parabolam"
+  ],
+  [
+   63.5,
+   "ca-"
+  ],
+  [
+   31.7,
+   "PR/ED.,"
+  ],
+  [
+   39.7,
+   "Aiía."
+  ],
+  [
+   54.1,
+   "püeri."
+  ],
+  [
+   64.4,
+   ":*"
+  ],
+  [
+   44.1,
+   "Apóstoli."
+  ],
+  [
+   67.3,
+   "Glória."
+  ],
+  [
+   64.5,
+   "Allelüia."
+  ],
+  [
+   58.8,
+   "Laetémur"
+  ],
+  [
+   55.7,
+   "VETIS"
+  ],
+  [
+   59.4,
+   "*"
+  ],
+  [
+   69.7,
+   "D"
+  ],
+  [
+   28.0,
+   "I—"
+  ],
+  [
+   52.7,
+   "SPRETO"
+  ],
+  [
+   44.0,
+   "Celi"
+  ],
+  [
+   56.8,
+   "|"
+  ],
+  [
+   51.4,
+   "|"
+  ],
+  [
+   53.7,
+   "sübigit."
+  ],
+  [
+   49.7,
+   "przedita"
+  ],
+  [
+   49.5,
+   "czelici"
+  ],
+  [
+   46.8,
+   "gáudium"
+  ],
+  [
+   46.8,
+   ":"
+  ],
+  [
+   51.3,
+   " '"
+  ],
+  [
+   39.0,
+   "Vírginis"
+  ],
+  [
+   24.5,
+   "tuc"
+  ],
+  [
+   57.2,
+   "desponsávit"
+  ],
+  [
+   37.1,
+   " Agnétem,"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   13.6,
+   "e"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

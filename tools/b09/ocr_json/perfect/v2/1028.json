@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1028,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "946 DIE 1I. NOVEMERIS, B\n\nIN II. NOCTURNO.\nLectio iv.\n\nIMON, patre Rodulpho, opu-\n\nléntis ac nóbilis óppidi sancti Archángeli prope Ariminum in Flaminia Cómite, sceculo décimo tértio mediánte\nortum hábuit, Quo témpore\ndiræ factiónes, quibus a divinárum litterárum ac veræ pietátis studio cives ope ac poténtia præclarióres avellebántur, contentiónibus, dissidiis\net armis illos implicábant,\nInter hæc fuit enutritus Simon, donec sancti Spíritus\nafflátu cernens mundi glóriam,\npreter suam inanitàtem, in\nperniciem — adducere, illam\nspérnere, Deóque sibi esse\nserviéndum duxit in Ordine\nPriedicatórum, annos natus\nseptem et vigínti. Vividióra\ntunc erant exémpla sanctitátis\net virtutum ómnium, quibus\nsanctus Petrus Martyr et Angélicus Doctor sanctus Thomas Aquinas ccenóbium sancti\nCatáldi civitátis Ariminénsis\nhonestáverant : quibus permótus, ibi Religiónis hàábitum\nsuscipere státuit. Recógitans\nvero quod Dóminus Jesus, propósito sibi gáudio, sustinuit\ncrucem confusióne contémpta;\nut magis illi conformarétur,\nquamquam summo loco natus,\net Episcopi Ariminénsis ejusdem Ordinis, nec non Archipresbyteri, qui eídem in EpiCopátu succéssit, nepos esset,\nobjurgatiónibus et humanárum ratiónum posthábitis moméntis, inter láicos, quos\nConvérsos appéllant, ibidem\nadscríbi humíllime postulávit\net obtinuit.\nSIMONIS BALLACCHII,\neei i EP\nLectio v.\n\nN sacro illo recéssu ábditus,\nI\" totum christiánis virtutibus excoléndis dedit. Eluxit\npraesértim in eo summa vite\naustéritas atque in Deum et\nhómines cáritas flagrantissima.\nLabóri semper inténtus, nun.\nquam visus est Ótio vel sibi\nindulgére: sed aut Oráre, me-\n\nditári, aut mánuum  vacáre\nopéribus. Excólere hortum,\nvérrere sordes, vilióra éxsequi\nmunera, nedum in deliciis habébat, sed tali sedulitáte, diligéntia animíque demissióne\nac lenitáte complébat, ut ómnium esset admiralióni et\nexémplo. Abstinéntia tanta\nfuit, ut sæpe bíduum absque\ncibo transégerit, perque quinque annos Cinerália jejunia\npane tantum *t aqua definiverit, donec id pro império\nSuperiórum illi vétitum fuerit,\nideo quod ob cibi parcitátem\nprorsus inválidus et ímpotens\nad officia obeunda eváderet.\nCorpus suum férrea caténa\nflagrísque cruentábat, et nuda\ntábula sibi, étiam seni morbóque afilicto, pro léctulo fuit.\nÁnimárum zelo  succénsus,\ncrucem devotissime  amplexátus, stepius per civitátem\nexcurrébat, christiána rudiménta pueros édocens, peccatóres  árguens, protérvos\nincrepans, eo succéssu, ut plures ad meliórem frugem fuerint revocáti. Ab his opéribus invídia furens humáni\n&éncris hostís illum retráhere\nmodis ómnibus frustra adnisus est : nam viva fide munitus, deemoniim insidias fórtiter\nvicit.\n\ne ÀÓ\"",
+ "chars": 2639,
+ "word_count": 393,
+ "mean_conf": 86.72,
+ "weak_pct": 10.43,
+ "weak_words": [
+  [
+   68.6,
+   "946"
+  ],
+  [
+   1.3,
+   "1I."
+  ],
+  [
+   50.7,
+   "óppidi"
+  ],
+  [
+   16.7,
+   "Flaminia"
+  ],
+  [
+   32.5,
+   "sce-"
+  ],
+  [
+   13.0,
+   "heec"
+  ],
+  [
+   26.8,
+   "vigínti."
+  ],
+  [
+   52.6,
+   "virtütum"
+  ],
+  [
+   53.7,
+   "ccenóbium"
+  ],
+  [
+   58.5,
+   "civitátis"
+  ],
+  [
+   42.8,
+   "hàábitum"
+  ],
+  [
+   0.0,
+   "sustinuit"
+  ],
+  [
+   59.6,
+   "ejüs-"
+  ],
+  [
+   64.7,
+   "Copátu"
+  ],
+  [
+   57.3,
+   "láicos,"
+  ],
+  [
+   0.0,
+   "obtinuit."
+  ],
+  [
+   24.9,
+   " SIMONIS"
+  ],
+  [
+   45.5,
+   "BALLACCHII,"
+  ],
+  [
+   38.5,
+   "eei"
+  ],
+  [
+   36.2,
+   "i"
+  ],
+  [
+   36.2,
+   "EP"
+  ],
+  [
+   68.7,
+   "ábditus,"
+  ],
+  [
+   69.1,
+   "I\""
+  ],
+  [
+   68.7,
+   "praesértim"
+  ],
+  [
+   0.0,
+   "vite"
+  ],
+  [
+   67.6,
+   "sibi"
+  ],
+  [
+   58.6,
+   "indulgére:"
+  ],
+  [
+   52.7,
+   "Oráre,"
+  ],
+  [
+   38.1,
+   " vacáre"
+  ],
+  [
+   39.9,
+   "dili-"
+  ],
+  [
+   44.1,
+   "Abstinéntia"
+  ],
+  [
+   55.7,
+   "szepe"
+  ],
+  [
+   58.2,
+   "€t"
+  ],
+  [
+   55.3,
+   "ímpotens"
+  ],
+  [
+   64.4,
+   "stepius"
+  ],
+  [
+   67.3,
+   "eo"
+  ],
+  [
+   67.2,
+   "füe-"
+  ],
+  [
+   63.3,
+   "&éncris"
+  ],
+  [
+   25.9,
+   "deemoniim"
+  ],
+  [
+   0.0,
+   "e"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.65
+}

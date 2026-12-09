@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1079,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "A*———\nDIE XXIV. MARTII. S. GABRIE\n\nártubus ossibusque concuterétur, et ubérrimis profusis làcrimis, in éxtasim raperétur.\nInoratióne assíduus, in virgi-\nnitátis custódia vigil, in córporis castigatióne — sevérus,\nDóminum proméruit. Conciónem Senis habens, in feneratóres tanto zelo commótus\nest, ut fracta semel et íterum\npéctoris vena, morti viam patefécerit : quam lezetus suscéptis Sacraméntis aspéxit, anno\nmillésimo ducentésimo octuagésimo sexto. Apostólicum\nVirum Clemens Octávus Martyrológio Románo adscrípsit.\nGregórius vero Quintus décimus festum ejus in univérso\nPraedicatórum — Ordine celebrándum constítuit,\nIN III. NOCTURNO.\n\nHomilia in Evangelium Sint\nlumbi. de Communi unius Confessoris non Pontificis,pag. 83*.\n\nEMPORE PASCHALI, Lectio-\n\nnes erunt de suprapositis\nprima, quarta et sexta notatee per *.\n\n1 festum S. Gabriclis Arch-\n\nangeli ante Dominicam in\nRamis Palmarum celebrandum\nfuerit, omnia fiant ut hic pro\nTempore Quadragesimae sunt\nnotata.\nq Cum vero Tempore Paschali celebrandum fuerit, de\nIpso fiat Officium ut pag. 1006.\nsignatum est.\n\nDIE XXIV. MARTII.\n\nS. GABRIELIS ARCHANGELI,\nTEMPORE QUADRAGESIMæ,\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\nSuper Psalmos Aa. Ingrésso\n\nZacharía templum Dómini,\nm:\n\nappáruit ei Gábriel Angelus,\nstans a dextris altáris incénsi.\nPsalmus Laudáte pueri. cum\nceteris, pag. 145.\n\nCapitulum. Apoc. ro.\n\nLe Angelum Dei descendéntem de callo amíctum\nnube, et iris in cápite ejus, et\nfácies illíus sicut sol, et pedes\nejus tamquam columna ignis :\net habébat libéllum apértum in\nmanu sua.\n\nE. Gaude María Virgo, cunctas hæreses sola interemísti,\nquæ Gabriélis Archángeli dictis credidísti :* Dum Virgo\nDeum et hóminem genuísti. Et\npost partum Virgo invioláta\npermansísti. Y.  Gabriélem\nArchángelum scimus divinitus te esse affátum : uterum\ntuum de Spiritu sancto crédimus imprzegnátum : erubéscat\nJudæus infélix, qui dicit Christum ex Joseph sémine esse\nnatum. — Dum Virgo. Glória.\nEt post partum.\n\nHymnus.\n\nABRIELEM venerémur\nSummi Regis nuntium,\nPer quem Deus delegávit\nSuum ministérium,\nMundo lapso nuntiándo\nJesum Dei Filium.\nGABRIEL Virtus divína\nDébiles fortífica :\nUt vincámus inimicum,\nIpse nos corróbora :\nEt ut lapsus remittántur\nIpse nobis fmpetra.\nANGELUS in mundum missus\nAd Marice thálamum,\nTe solum Deus elégit\nSuum Secretárium :\nNostras preces tu przesénta\nAnte caeli Dóminum.",
+ "chars": 2335,
+ "word_count": 368,
+ "mean_conf": 88.79,
+ "weak_pct": 8.15,
+ "weak_words": [
+  [
+   0.0,
+   "A€———"
+  ],
+  [
+   65.9,
+   "—"
+  ],
+  [
+   0.0,
+   "lezetus"
+  ],
+  [
+   0.0,
+   "Apostólicum"
+  ],
+  [
+   57.2,
+   "tyrológio"
+  ],
+  [
+   15.0,
+   "Praedicatórum"
+  ],
+  [
+   44.0,
+   "—"
+  ],
+  [
+   54.9,
+   "constítuit,"
+  ],
+  [
+   0.0,
+   "lumbi."
+  ],
+  [
+   0.0,
+   "de"
+  ],
+  [
+   52.5,
+   "tee"
+  ],
+  [
+   35.9,
+   "Tempore"
+  ],
+  [
+   44.0,
+   "q"
+  ],
+  [
+   68.4,
+   "signatum"
+  ],
+  [
+   12.8,
+   "QUADRAGESIMZE,"
+  ],
+  [
+   29.2,
+   "Aa."
+  ],
+  [
+   69.6,
+   "Zacharía"
+  ],
+  [
+   54.0,
+   "Dómini,"
+  ],
+  [
+   45.5,
+   "m:"
+  ],
+  [
+   59.2,
+   "I,"
+  ],
+  [
+   51.2,
+   "Le"
+  ],
+  [
+   45.1,
+   "E."
+  ],
+  [
+   61.6,
+   "Y."
+  ],
+  [
+   41.6,
+   " Gabriélem"
+  ],
+  [
+   19.8,
+   "Spiritu"
+  ],
+  [
+   63.8,
+   "Judzeus"
+  ],
+  [
+   55.7,
+   "inimicum,"
+  ],
+  [
+   24.6,
+   "fmpetra."
+  ],
+  [
+   54.5,
+   "Marice"
+  ],
+  [
+   31.9,
+   "caeli"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

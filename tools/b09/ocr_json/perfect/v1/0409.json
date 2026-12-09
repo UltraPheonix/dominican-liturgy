@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 409,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "INFRA HEEDD. DOM. IV. F\n\n—\ngáte in hórreum meum, dicit |:\nDóminus.\n\nFERIA SECUNDA.\nDe Epístola ad Ephésios.\n\nLectioJ. Cap. 4.\nBSECRO itaque vos ego\nC inctus in Dómino, ut digne ambulétis vocatióne, qua\nvocáti estis, cum omni humilitáte, et mansuetudine, cum patiéntia, supportántes ínvicem\nin caritáte, solliciti serváre unitátem Spiritus in vínculo pacis.\nUnum corpus, et unus Spiritus\nsicut vocáti estis in una spe\nvocatiónis vestrae, Unus Dóminus, una fides, unum baptísma. Unus Deus et Pater!\nómnium, quiest super omnes,et\nperómnia, et in ómnibus nobis.\nLectio ij.\nNICUIQUE autem nostrum\ndata est grátia secundum\nmensuram donatiónis Christi.\nPropter quod dicit : Ascéndens\nin altum captivam duxit captivitátem : dedit dona homínibus. Quod autem ascéndit,\nquid est, nisi quia et descéndit\nprimum in inferióres partes\nterræ? Qui descéndit, ipse est\net qui ascéndit super omnes\ncielos, ut impléret ómnia.\nLectio iij.\nE. ipse dedit quosdam quidem Apóstolos, quosdam.\nautem Prophétas, álios vero\nEvangelístas, dlios autem paSstóres, et doctóres ad consummatiónem sanctórum in opus\nministérii, in cedificatiónem\nCórporis Christi : donec occurrámus omnes in unitátem fídci,\net agnitiónis Filii Dei, in vi-\n\ni\n\nrum perféctum, in mensuram\naetatis plenitudinis Christi.\n\nFERIA TERTIA.\n\nDe Epistola ad Ephésios.\nLectio j Cap. 4.\nH*& igitur dico, et testificor\n\nin Dómino, ut jam non\nambulétis, sicut et gentes ámbulant in vanitáte sensus sui,\nténebris obscurátum habéntes\nintelléctum, alienáti a vita Dei\nper ignorántiam, quæ est in\nillis, propter cæcitátem cordis\nipsórum, qui desperántes, semetípsos tradidérunt impudicitiæ, in operatiónem immundítiae omnis, in avaritiam.\nLectio ij.\nENOVAMINI autem spiritu\nmentis vestre, et induite\nnovum hóminem, qui secundum Deum creátus est in justitia, et sanctitáte veritátis.\nPropter quod deponéntes mendácium, loquímini veritátem\nunusquísque cum próximo suo:\nquóniam sumus ínvicem membra. Irascímini, et nolite peccáre : sol non óccidat super\niracundiam vestram. Nolite\nlocum dare diábolo.\nLectio iij.\nui furabátur, jam non furétur : magis autem labóret, operándo mánibus suis,\nquod bonum est, ut hábeat\nunde tribuat necessitátem pa-\n tiénti. Omnis sermo malus ex\nore vestro non procédat : sed\nsi quis bonus ad ædificatiónem\nfidei, ut det grátiam audiéntibus. Et nolíte contristáre Spíritum sanctum Dei : in quo\nsignáti estis in diem redem-\nptiónis.\n\n—",
+ "chars": 2389,
+ "word_count": 391,
+ "mean_conf": 89.38,
+ "weak_pct": 7.16,
+ "weak_words": [
+  [
+   0.0,
+   "HEEDD."
+  ],
+  [
+   38.5,
+   "—"
+  ],
+  [
+   39.5,
+   "LectioJ."
+  ],
+  [
+   67.6,
+   "BSECRO"
+  ],
+  [
+   60.3,
+   "itaque"
+  ],
+  [
+   33.9,
+   "C"
+  ],
+  [
+   0.0,
+   "inctus"
+  ],
+  [
+   64.3,
+   "secündum"
+  ],
+  [
+   25.8,
+   "cielos,"
+  ],
+  [
+   27.5,
+   "E."
+  ],
+  [
+   69.7,
+   "quosdam."
+  ],
+  [
+   51.1,
+   "dlios"
+  ],
+  [
+   43.2,
+   "Sstóres,"
+  ],
+  [
+   59.7,
+   "cedificatiónem"
+  ],
+  [
+   0.0,
+   "i"
+  ],
+  [
+   0.0,
+   "POST"
+  ],
+  [
+   38.2,
+   "—"
+  ],
+  [
+   28.6,
+   "Epistola"
+  ],
+  [
+   69.6,
+   "j"
+  ],
+  [
+   31.9,
+   "H*&"
+  ],
+  [
+   30.5,
+   "alienáti"
+  ],
+  [
+   51.0,
+   "metípsos"
+  ],
+  [
+   48.6,
+   "citize,"
+  ],
+  [
+   55.5,
+   "stitia,"
+  ],
+  [
+   63.6,
+   "iracündiam"
+  ],
+  [
+   5.4,
+   "Nolite"
+  ],
+  [
+   67.0,
+   "ui"
+  ],
+  [
+   58.0,
+   " tiénti."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

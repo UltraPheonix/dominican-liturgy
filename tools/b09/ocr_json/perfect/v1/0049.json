@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 49,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "RUBRIC/E GI\n\nItem Duplicibus secundæ classis 1\nzquiparantur festa duodecim Apostolorum, SS. Innocentium Martyrum, Patrocinii S. Joseph, S. Annge\net S. Joachim Parentum B. M. V.,\natque Exaltationis S. Crucis, necnon Feria secunda et tertia post\nPascha Resurrectionis et Pentecosten. Pariter ad Duplicia prime\nclassis referuntur festa Epiphaniæ,\nAscensionis Domini, SS. 'Trinitaiis,\nSS. Cordis Jesu; Conceptionis immaculata, Purificationis, Annuntiationis, Assumptionis et Rosarii\nB. V. Mariæ, Nativitatis S Joannis\nBaptiste, S Joseph Sponsi B. M. V.\nSS. Apostolorum Petri et Pauli,\nS. Dominici P. N., S. Francisci\nAssis., S. Thome Aquinatis, Omnium Sanctorum, Patroni principalis de precepto, Tituli principalis\net Dedicationis Ecclesie nostræ.\n\n8 XH.\n\nDe festo habente solam\nMemoriam.\nTrEsTON tunc dicitur solam Me-\n\nmoriam habere, cum per Antiphonam, Versiculum, et Orationem\ncelebratur, vel in Laudibus tantum\nut aliqua; vel in primis Vesperis, et\nin Laudibus, ut alia plura, prasertim ea, quæ sub ritu trium I.ectionum celebrari solebant, de quibus\nin perpetuum impeditum est Officium. Omnia tamen hujusmodi festa\nin peculiaribus suis locis notantur\nin corpore Breviarii.\n\n2. Omittuntur hzc festa habentia\nsolam Memoriam, si evenerint in\nillis diebus, in quibus celebrari non\npossunt festa trium Lectionum,\nneque de his potest Memoria fieri.\n\n3. Si festum aliquod habeat Memoriam Sancti annexam, illudque\ntransferri contingat, transferatur\nsimul et Memoria.\n\n8$ XIII.\n\nDe festo trium Lectionum.\nESIUM trium Lectionum ita ceJebratur, In primis Vesperis (si\n\neas impeditas non habuerit) dican-\n\ntur Psalmi de Feria cum suis Antiphonis. Officium autem festi a CaENERALES. xliij.\n\ngitulo incipiet, et terminabitur in\nNona sequentis diei. In Completorio, et in Prima dicantur Preces\nferiales.\n.2. In Matutinis habebit Invitatorium, Hymnum, et novem Psalmos\n(extra tempus Paschale). Antiphonam unam super eos, Versiculum,\net tres Lectiones, quarum secunda\net tertia, vel saltem tertia, erunt éc\nHistoria Sanctorum : et tria Rcesponsoria secundum ordinem Feriarum de suo Communi; exceptis\nfestis sanctarum Virginum non\nMartyrum, in quibus semper dicuntur tria ultima Responsoria.\n\n3. Tempore Paschali tres tantum\nPsalmi dicantur : Responsoria, Antiphonæ, et Versiculi cum ArLELUIA. Ad BENEDICAMUS DOMINO,\ntam in Vesperis, quam in Laudibus,\naddatur unum tantum ArLt LUIA,\n\n4. Canticum TE DEUM. semper\nomittatur. In Laudibus prima tantum Antiphona Laudum super\nPsalmos dicatur; Capitulum autem,\nHymnus, Versiculus, et post Canticum BENEDICTUS, Antiphona, et\nOratio, sicut in aliis festis Sanctorum. Officium quotidianum beata\nVirginis semper dicatur.\n\n5. Quando festum trium Lectionum celebrandum fuerit Feria secunda (et in Dominica fuit de ea\nOfficium recitatum) aut post festum\nSimplex, aut diem Octavam Simplicem; in primis Vesperis habebit\ntantum Memoriam. Si vero post\nfestum Duplex, et supra, aut post\ndiem Octavam Solemnissimam, aut\nSolemnem; nulla de illo fiet Memoria in primis Vesperis.\n\n6. De festo trium Lectionum fiet\nMemoria in Vesperis, et in Laudibus, quando in Feria quarta Cine-\n\nrum, et deinceps usque ad Cenam\nDomini exclusive, aut in Vigilia\nPentecostes evenerit. Si vero inciderit in Dominicam, aut in Feriam.\nin qua est legenda Historia, aut\nHomilia dominicalis, aut in diebus\nRogationum, fiet tunc Memoria\n. | illius, quando transferri non potest.\nIdem observabitur infra Octavas\nSimplices, et in jejuuiis Quatuor\n. | Temporum Septembris. Idem et in\n. 1 Feriis tertiis, cum de B. Dominico;",
+ "chars": 3508,
+ "word_count": 549,
+ "mean_conf": 91.78,
+ "weak_pct": 4.74,
+ "weak_words": [
+  [
+   30.4,
+   "1"
+  ],
+  [
+   32.0,
+   "prime"
+  ],
+  [
+   45.7,
+   "Epiphanize,"
+  ],
+  [
+   46.5,
+   "'Trinitaiis,"
+  ],
+  [
+   29.7,
+   "Baptiste,"
+  ],
+  [
+   55.4,
+   "Thome"
+  ],
+  [
+   0.0,
+   "precepto,"
+  ],
+  [
+   0.0,
+   "Ecclesie"
+  ],
+  [
+   0.0,
+   "TrEsTON"
+  ],
+  [
+   29.4,
+   "praser-"
+  ],
+  [
+   68.6,
+   "hzc"
+  ],
+  [
+   64.3,
+   "gitulo"
+  ],
+  [
+   69.5,
+   "sequentis"
+  ],
+  [
+   49.8,
+   "Hymnum,"
+  ],
+  [
+   46.1,
+   "Rce-"
+  ],
+  [
+   59.7,
+   "ArLE-"
+  ],
+  [
+   38.5,
+   "ArLt"
+  ],
+  [
+   53.0,
+   "LUIA,"
+  ],
+  [
+   30.2,
+   "semper"
+  ],
+  [
+   62.5,
+   "BENEDICTUS,"
+  ],
+  [
+   14.9,
+   "beata"
+  ],
+  [
+   49.4,
+   "se-"
+  ],
+  [
+   50.1,
+   "|"
+  ],
+  [
+   37.7,
+   "||"
+  ],
+  [
+   46.9,
+   "."
+  ],
+  [
+   38.8,
+   "1"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 5.25
+}

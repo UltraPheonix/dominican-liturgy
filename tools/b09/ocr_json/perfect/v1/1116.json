@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1116,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "1030 IN OCTAVA ANNUNTIATI\n\nAD MATUTINUM.\n\nInvitatorium et Hymnus ut\nin Festo, pag. 1014.\n\n* In tribus Nocturnis Antiphonæ, Psalmi et VY. ut in\nFesto, pag. 1014. et scquentibus; cetera ut infra.\n\nIN I. NOCTURNO.\n\nBenedictio. Alma Virgo virginum intercédat pro nobis ad\nDóminum. Ey. Amen.\n\nDe Isaía Prophéta.\nLectio j. Cap. 62.\nPre Sion non tacébo,\n\net propter Jerusalem non\nquiéscam, donec egrediátur ut\nsplendor justus ejus, et salvátor ejus ut lampas accendátur.\nEt vidébunt gentes justum\ntuum, et cuncti reges ínclytum tuum : et vocábitur tibi\nnomen novum, quod os Dómini nominábit. Et eris coróna\nglóriae in manu Dómini, et diadéma regni in manu Dei tui.\n\nE.j. Non auferétur sceptrum\nde Juda, et dux de fémore ejus,\ndonec véniat qui mitténdus\nest : * Et ipsc erit exspectátio\ngéntium. X, Pulchrióres sunt\nóculi ejus vino, et dentes ejus\nlacte candidióres. — Et ipse\nerit exspectátio géntium.\nBenedictio. Sancta Dei Génitrix sit nobis auxiliátrix.\nHN. Amen.\n\nLectio ij.\nON vocábceris ultra Derclicta : et terra tua non\nvocábitur ámplius Desoláta;\nsed vocáberis Voluntas mea in\nca, et terra tua Inhabitáta :\nquia complácuit Dómino in\nte : et terra tua inhabitábitur.\nIONIS E. M. V. TEMP. QUADR,\n\nHabitábit enim juvenis cum\nvírgine, et habitábunt in te\nfilii tui. Et gaudébit sponsus\nsuper sponsam, et gaudébit\n.| super te Deus tuus.\nEK. ij. Missus est Gábriel An.\ngelus ad Maríam Vírginem de.\nsponsátam Joseph, nuntians ei\nverbum : et expavéscit Virgo\nde lumine. Ne tímeas Maria,\ninvenísti grátiam apud Dómi.\nnum : ecce concípies et páries,\n\n* Et vocábitur Altíssimi Fi.\nlius. Y'.Dabit ei Dóminus Deus\nsedem David patris ejus, et\nregnábit in domo Jacob in\naetérnum. — Et vocábitur AI.\ntíssimi Filius.\n\nBenedictio. Nos cum  Prole\npia benedicat Virgo María.\nE. Amen.\n\nLectio iij.\n\nRANSITE, transíte per por-\n\ntas, præparáte viam pópulo, planum fácite iter, elígitc lápides, et eleváte signum\nad pópulos. Ecce Dóminus auditum fecit in extrémis terrae,\ndicite fíliae Sion : Ecce salvátor tuus venit: ecce merces ejus\ncum *o, et opus ejus coram\nillo. Et vocábunt eos, Pópulus\nsanctus, redémpti a Dómino.\nTu autem vocáberis, Quaesita\ncivitas, et non Derelícta.\n\nE. iij. Ave María grátia plena : Dóminus tecum : * Spíritus sanctus supervéniet in te,\net virtus Altissimi obumbrábit\ntibi : Quod enim cx te nascétur Sanctum vocábitur Fílius\nDei. x. Quómodo fiet istud,\nquóniam virum non cognósco?\nEt respóndens Angclus dixit\nci. — Spíritus sanctus. Glória.\nOuod enim ex te nascétur\nSanctum.\n\n—",
+ "chars": 2484,
+ "word_count": 427,
+ "mean_conf": 89.74,
+ "weak_pct": 6.79,
+ "weak_words": [
+  [
+   12.3,
+   "*"
+  ],
+  [
+   66.7,
+   "In"
+  ],
+  [
+   12.2,
+   "VY."
+  ],
+  [
+   55.4,
+   "Ey."
+  ],
+  [
+   50.8,
+   "Pre"
+  ],
+  [
+   39.9,
+   "HN."
+  ],
+  [
+   58.9,
+   "vocábceris"
+  ],
+  [
+   46.1,
+   "ca,"
+  ],
+  [
+   17.9,
+   "filii"
+  ],
+  [
+   55.6,
+   ".|"
+  ],
+  [
+   55.6,
+   "super"
+  ],
+  [
+   31.7,
+   "EK."
+  ],
+  [
+   31.7,
+   "ij."
+  ],
+  [
+   53.7,
+   "|"
+  ],
+  [
+   53.7,
+   "gelus"
+  ],
+  [
+   64.4,
+   "Maria,"
+  ],
+  [
+   59.9,
+   "Fi."
+  ],
+  [
+   55.3,
+   "Jacob"
+  ],
+  [
+   15.3,
+   "aetérnum."
+  ],
+  [
+   40.5,
+   "AI."
+  ],
+  [
+   43.9,
+   " Prole"
+  ],
+  [
+   10.6,
+   "benedicat"
+  ],
+  [
+   0.4,
+   "terrae,"
+  ],
+  [
+   0.0,
+   "Quaesita"
+  ],
+  [
+   61.5,
+   "Derelícta."
+  ],
+  [
+   54.3,
+   "E."
+  ],
+  [
+   55.0,
+   "nascé-"
+  ],
+  [
+   60.7,
+   "Et"
+  ],
+  [
+   53.2,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

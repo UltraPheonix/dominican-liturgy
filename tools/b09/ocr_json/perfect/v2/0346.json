@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 346,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "264 INFRA HEED. DC\n\nnon enim est tibi glória, ejus\nconfusio.\n\nFERIA QUINTA.\n\nDe libro Ecclesiástici.\nLectio j. Cap. 3.\n\nOR durum habébit male in\n\nnovíssimo : et qui amat\npericulum, in illo peribit. Cor\ningrédiens duas vias, non habébit succéssus, et pravus corde\nin illis scandalizábitur. Cor\nnequam gravábitur in dolóribus, et peccátor adjiciet ad\npeccándum. Synagógæ superbórum non erit sánitas : frutex\nenim peccáti radicábitur in\nillis, et non intelligétur.\n\nLectio ij.\n\nC sapiéntis intelligitur in\nM a4 sapiéntia, et auris bona\náudiet cum omni concupiscéntia sapiéntiam. Sápiens cor, et\nintelligibile abstinébit se a peccátis, et in opéribus justitiae\nsuccéssus habébit. Ignem ar--\ndéntem exstinguit aqua, et\neleemósyna resistit peccátis :\net Deus prospéctor est ejus qui\nreddit grátiam : méminit ejus\nin pósterum, et in témpore casus sui invéniet firmaméntum.\n\nLectio iij. Cap. 4.\n\nILI eleemósynam páuperis\nE ne defráudes, et óculos\ntuos ne transvértas a páuperc.\nAnimam esuriéntem ne despéxeris : et non exásperes páuperem in inópia sua. Cor inopis\nne afflixeris, et non. prótrahas\ndatum angustiánti, Rogatiónem contribuláti ne abjicias :\net non avértas fáciem tuam\nab egéno.\nJM. IV. AUGUSTI.\n\nFERIA SEXTA.\n\nDe libro Ecclesiástici,\nLectio j. Cap. 4.\nAPIENTIA filiis suis vitam\nlv inspirat, et suscipit inqui.\nréntes se, et proíbit in via\njustitiæ : et qui illam diligit,\ndiligit vitam : et qui vigiláve-\nrint ad illam, complecténtur\nlacórem ejus. Qui tenuerint\nillam, vitam hereditábunt : et\nquo introibit, benedícet Deus,\nQui sérviunt ei, obsequéntes\nerunt sancto : et eas, qui diligunt illam, diligit Deus.\nLectio ij.\nui audit illam, judicábit\ngentes : et qui intuétur\nillam, permanébit confidens.\nSi crediderit ei, hereditábit illam, et erunt in confirmatióne\ncreaturæ illius : quóniam in\ntentatióne ámbulat cum eo, et\nin primis éligit eum. Timórem\net metum, et probatiónem inducet super illum : et cruciábit\nillum in tribulatióne doctrince\nsuæ, donec tentet eum in cogitatiónibus suis, et credat ánimae illius.\nLectio iij.\n\nT firmábit illum, et iter\nE adducet diréctum ad illum,\net lætificábit illum, et denudábit abscónsa sua illi, et thesaurizábit super illum sciéntiam et intelléctum justitiæ.\n\nSi autem oberráverit, derelin-\n\nquet eum, et tradet eum in ma\n\nnus inimici sui. Fili conserva\ntempus, et devíta a malo. Pro\nánima tua ne confundáris di-\n\ncere verum.\n—",
+ "chars": 2376,
+ "word_count": 393,
+ "mean_conf": 89.57,
+ "weak_pct": 7.38,
+ "weak_words": [
+  [
+   48.9,
+   "novíssimo"
+  ],
+  [
+   65.7,
+   "illis"
+  ],
+  [
+   67.1,
+   "Synagógz"
+  ],
+  [
+   27.3,
+   "C"
+  ],
+  [
+   57.2,
+   "M"
+  ],
+  [
+   57.2,
+   "a4"
+  ],
+  [
+   69.9,
+   "sapiéntia,"
+  ],
+  [
+   0.0,
+   "intelligibile"
+  ],
+  [
+   48.2,
+   "ar--"
+  ],
+  [
+   51.2,
+   "reddit"
+  ],
+  [
+   47.6,
+   "páuperc."
+  ],
+  [
+   66.0,
+   "páu-"
+  ],
+  [
+   49.0,
+   "inopis"
+  ],
+  [
+   61.4,
+   "non."
+  ],
+  [
+   39.6,
+   "lv"
+  ],
+  [
+   11.2,
+   "inqui."
+  ],
+  [
+   38.7,
+   "proíbit"
+  ],
+  [
+   37.9,
+   "tenuerint"
+  ],
+  [
+   45.0,
+   "creatürze"
+  ],
+  [
+   26.1,
+   "doctrince"
+  ],
+  [
+   26.1,
+   "cogi-"
+  ],
+  [
+   63.6,
+   "áni-"
+  ],
+  [
+   40.3,
+   "illius."
+  ],
+  [
+   37.0,
+   "lztificábit"
+  ],
+  [
+   47.4,
+   "the-"
+  ],
+  [
+   28.9,
+   "justitiz."
+  ],
+  [
+   60.2,
+   "derelin-"
+  ],
+  [
+   59.4,
+   "di-"
+  ],
+  [
+   58.3,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

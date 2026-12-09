@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1496,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "190* OFFICIUM D\n\nDe mane usque ad vésperam\nfinies me : * sicut pullus hirundinis sic clamábo, meditábor\nut columba :\n\nAttenuáti sunt óculi mei, *\nsuspiciéntes in excélsum :\n\nDómine vim pátior, * respónde pro me. * Quid dicam,\naut quid respondébit mihi,cum\nipse fécerit?\n\nRecogitábo tibi omnes annos\nmeos * in amaritudine ánimæ\nmeæ.\n\nDómine si sic vívitur, et in\ntálibus vita spiritus mei,  corripies me, et vivificábis me. *\nEcce in pace amaritudo mea\namaríssima :\n\nTu autem eruísti ánimam\nmeam ut non perírcet, * projecísti post terrum tuum ómnia\npeccáta mea.\n\nQuia non inférnus confitébitur tibi, $ neque mors laudábit\nte, * non exspectábunt qui\ndescéndunt in lacum, veritátem tuam.\n\nVivens vivens ipse confitébitur tibi, sicut et ego hódie : *\npater fíliis notam fáciet veritátem tuam.\n\nDómine salvum me fac, * et\npsalmos nostros cantábimus\ncunctis diébus vitæ nostræ in\ndomo Dómini.\n\nAna. A porta ínferi érue Dómine ánimas eórum.\n\nPsalmus 1,8.\n\nLaudate Dóminum de czalis : * laudáte eum in excélsis.\n\nLaudáte eum omnes Angeli\nejus : * laudáte eum omnesl.\nvirtutes ejus.\n\nLaudáte eum sol et luna : *\n\nlaudáte eum omnes stellae, et |:\nlumen,\nEFUNCTORU M.\n\nM\n, Laudáte eum cæli  cæló-\nrum : * et aque omnes, qua\n\"|super caelos sunt, laudent no-\n\nmen Dómini.\n\n'| Quia ipse dixit, et facta\nsunt : * ipse mandávit, et\ncreáta sunt.\n\nStátuit ea in ætérnum, et in\n\nseculum saeculi : * przecé.\nptum pósuit, et non præteríbit.\n\nLaudáte Dóminum de terra,*\ndracónes, et omnes abyssi.\nIgnis, grando, nix, glácies,\nspiritus procellárum :* quæ fáciunt verbum ejus :\n\nMontes, et omnes colles : *\nligna fructífera,etomnes cedri.\n\nBéstiæ, et univérsa pécora :*\nserpéntes, et vólucres pennáte:\n\nReges terræ, et omnes pópuli : * príncipes, et omnes judices terræ.\n\nJuvenes, et vírgines : senes\ncum junióribus laudent nomen\nDómini : * quia exaltátum est\nnomen ejus solíus.\n\nConféssio ejus super cœlum,\net terram : * et exaltávit cornu\npópuli sui.\n\nHymnus ómnibus sanctis\nejus : * filiis Israel, pópulo\nappropinquánti sibi,\n\nHic non dicitur Réquiem.\n\nPsalmus 149.\nCantate Dómino cánticum\nC novum : * laus ejus in ecclésia sanctórum.\n\nLætétur Israel in eo, qui fecit\neum : * et filii Sion exsultent\nin rege suo. :\n\nLaudent nomen ejus in\nchoro : * in tympano, et psaltério psallant ei : ;\n\nQuia beneplácitum est Dómino in pópulo suo : * et exaltábit mansuétos in salutem.",
+ "chars": 2350,
+ "word_count": 425,
+ "mean_conf": 88.79,
+ "weak_pct": 7.76,
+ "weak_words": [
+  [
+   42.7,
+   "190*"
+  ],
+  [
+   37.9,
+   "*"
+  ],
+  [
+   37.9,
+   "sicut"
+  ],
+  [
+   38.9,
+   "€"
+  ],
+  [
+   59.0,
+   "meze."
+  ],
+  [
+   35.8,
+   "spiritus"
+  ],
+  [
+   56.5,
+   "mei,"
+  ],
+  [
+   56.5,
+   " cor-"
+  ],
+  [
+   62.3,
+   "perírcet,"
+  ],
+  [
+   53.6,
+   "1,8."
+  ],
+  [
+   60.6,
+   "cza-"
+  ],
+  [
+   57.4,
+   "omnesl."
+  ],
+  [
+   9.2,
+   "stellae,"
+  ],
+  [
+   65.1,
+   "|:"
+  ],
+  [
+   67.9,
+   "lumen,"
+  ],
+  [
+   27.9,
+   "EFUNCTORU"
+  ],
+  [
+   38.7,
+   "M."
+  ],
+  [
+   18.4,
+   "M"
+  ],
+  [
+   24.8,
+   "czeli"
+  ],
+  [
+   24.8,
+   " czeló-"
+  ],
+  [
+   24.1,
+   "|rum"
+  ],
+  [
+   50.5,
+   "*"
+  ],
+  [
+   50.5,
+   "et"
+  ],
+  [
+   31.0,
+   "aque"
+  ],
+  [
+   40.4,
+   "\"|super"
+  ],
+  [
+   0.0,
+   "seculum"
+  ],
+  [
+   29.4,
+   "saeculi"
+  ],
+  [
+   39.8,
+   "przecé."
+  ],
+  [
+   42.8,
+   "fá-"
+  ],
+  [
+   63.5,
+   ":*"
+  ],
+  [
+   60.0,
+   "filii"
+  ],
+  [
+   60.2,
+   "ejus"
+  ],
+  [
+   0.0,
+   ";"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

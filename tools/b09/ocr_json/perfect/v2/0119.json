@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 119,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "AD TE\n\nMisereátur., Dóminus vobíscum., Oratio In hac hora.,\nDóminus vobíiscum., Benedicámus Dómino. Hk. Deo grátias.\n\nAD TERTIAM.\nHymnus.\n\nNC sancte nobis Spiritus,\nUnum Patri cum Fílio,\nDignáre promptus ingeri,\nNostro refusus péctori.\nOs, lingua, mens, sensus, vigor\nConfessiónem pérsonent :\nFlamméscat igne cáritas,\nAccéndat ardor próximos.\nPRESTA Pater piissime,\nPatríque compar Unice,\nCum Spiritu Paráclito,\nRegnans per omne sceculum.\nAmen.\n\nEGEM pone mihi Dómine\n\nL viam justificatiónum tuárum : * et exquíram eam semper.\nDa mihi intelléctum, et scrutábor legem tuam : * et custódiam illam in toto corde\nmeo.\n\nDeduc me in sémitam mandatórum tuórum : * quia ipsam\nvólui.\n\nInclina cor meum in testimónia tua : *et non in avaritiam.\n\nAvérte Óculos meos ne vídeant vanitátem : * in via tua\nvivifica me.\n\nStátuc servo tuo elóquium\ntuum, *in timóre tuo.\n\nAmputa oppróbrium meum,\nquod suspicátus sum : * quia\nJudícia tua jucunda.\n\nEcce  concupivi  mandáta\nSs :* in æquitáte tua vivifica\n\nIc.\n\nt — *\n\nEt véniat super me misericórdiatua Dómine :*salutáretuum\nsecundum elóquium tuum.\n\nEt respondébo exprobrántibus mihi verbum : * quia sperávi in sermónibus tuis.\n\nEt ne áuferas de ore meo\nverbum  veritátis usquequáque : * quia in judiciis tuis supersperávi,\n\nEt custódiam legem tuam\nsemper :* in sæculum et in sce-\n\nculum saeculi.\n\nEt ambulábam in latitudine:*\nquia mandáta tua exquisívi,\n\nEt loquébar in testimóniis\ntuis in conspéctu regum : * et\nnon confundébar.\n\nEt meditábar in mandátis\ntuis, * quæ diléxi.\n\nEt levávi manus meas ad\nmandáta tua, quæ diléxi : * et\nexercébar in justificatiónibus\ntuis,\n\nEMOR esto verbi tui servo\ntuo, * in quo mihi spem\ndedisti.\n\nHzc me consoláta est in humilitáte mea :* quia elóquium\ntuum vivificávit me,\n\nSupérbi inique agébant usquequáque : * a lege autem tua\nnon declinávi.\n\nMemor fui judiciórum tuórum a seculo Dómine : * et\nconsolátus sum.\n\nDeféctio ténuit me, * pro peccatóribus derelinquéntibus legem tuam.\n\nCantábiles mihi erant justificatiónes tuae, * in loco peregrinatiónis mea.\n\nMemor fui nocte nóminis tui\nDómine : * et custodívi legem\ntuam. .\n\nHec facta est mihi : * quia\njustificatiónes tuas exquisivi,",
+ "chars": 2150,
+ "word_count": 372,
+ "mean_conf": 88.41,
+ "weak_pct": 8.06,
+ "weak_words": [
+  [
+   56.1,
+   "TE"
+  ],
+  [
+   53.3,
+   "vobíiscum.,"
+  ],
+  [
+   47.7,
+   "Hk."
+  ],
+  [
+   49.6,
+   "NC"
+  ],
+  [
+   69.5,
+   "Spiritus,"
+  ],
+  [
+   46.3,
+   "Spiritu"
+  ],
+  [
+   13.6,
+   "sceculum."
+  ],
+  [
+   66.0,
+   "Státuc"
+  ],
+  [
+   39.9,
+   "Judícia"
+  ],
+  [
+   24.2,
+   " mandáta"
+  ],
+  [
+   56.3,
+   "Ss"
+  ],
+  [
+   50.0,
+   "vivifica"
+  ],
+  [
+   0.0,
+   "t"
+  ],
+  [
+   54.2,
+   "€"
+  ],
+  [
+   57.6,
+   "Dómine"
+  ],
+  [
+   57.6,
+   ":*salutáretuum"
+  ],
+  [
+   0.0,
+   "secundum"
+  ],
+  [
+   49.0,
+   "usquequá-"
+  ],
+  [
+   26.1,
+   "sce-"
+  ],
+  [
+   0.0,
+   "saeculi."
+  ],
+  [
+   48.1,
+   "exquisívi,"
+  ],
+  [
+   41.9,
+   "quae"
+  ],
+  [
+   31.4,
+   "elóquium"
+  ],
+  [
+   68.1,
+   "quáque"
+  ],
+  [
+   50.1,
+   "tuae,"
+  ],
+  [
+   58.1,
+   "mea."
+  ],
+  [
+   31.3,
+   "."
+  ],
+  [
+   30.2,
+   "Hec"
+  ],
+  [
+   21.3,
+   ":"
+  ],
+  [
+   64.6,
+   "exquisivi,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

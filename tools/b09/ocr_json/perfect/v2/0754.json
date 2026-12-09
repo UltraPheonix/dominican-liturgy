@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 754,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "672 DIE VIII. AUGUSTI. RB.\n\nOratio.\nLES tuórum glória sacerdótum : praesta, quaesumus, ut sancti Mártyris tui et\nEpíscopi Donáti, cujus festa\ngérimus, sentiámus auxilium.\nPer.\n\nDiE VIIL AUGUSTI.\n\nB. AUGUSTINI LUCERINI\nEPISC. ET CONF. ORD, PR;ED.\nDUPLEX. Oratio.\nD qui Ecclesiæ tum in\n\nbeáto Augustino, Confessóre tuo atque Pontifice, boni\npastóris exémplum providére\ndignátus es : concéde propítius\nut ejus intercessióne in loco\npáscuæ tuæ perpétuo collocári\nmercámur. Per.\n\nIN I. NOCTURNO,\nLectiones Fidélis sermo. de\nCommuni unius (QConfessoris\nPontificis, pag. 7o*.\n\nIN II. NOCTURNO.\nLectio iv.\n\nUGUSTINUS Tragurii in Dal-\n\nmátia, sub Spalaténsi Archiepiscopátu, paréntibus nobilitáte, ac orthodóxze Fídei pietáte  illustribus, natus est.\nAdoléscens, ut totum se Deo\nmancipáret, sæculári património dimisso, sacræ Prædicatórum familie nomen dedit :\nibíque in sectándis sancti Do- |.\nmínici, quem sibi patrem elégerat, vestigiis ádeo incubuit,\nut adhuc juvenis tamquam reguláris observántiæ exémplar\nómnibus proponerétur. Exácto\nGrocínio, Parísios una cum\nfratre. Jacóbo Ursini studió-\nrum causa missus, sanctum\nThomam  Aquinátem  magi-\n—\n-AUGUSTINI LUCERINI,\n\nstrum hábuit : sub quo mirum\nest quantum in sciéntia, pietáte ceterísque virtutibus pro,\nfécerit.\n\nLectio v.\n\nI pátriam revérsus, Superig.\nrum jussu prædicatióni di.\nvíni verbi addictus est. Máximo\ninterim salótis animárum st.\ndio inardéscens, nihil unquam\nomísit, quo infidéles ad fidem\npeccatóres ad  pceniténtiam\nrevocáret. In oratióne as.\nduus, cui incumbens plures\nnoctes ducébat insómnes, illud\nsancti Doctóris Augustíni fre\nquénter usurpábat: Recte novit\nvivere, qui recte novit oráre.\nNe vero sub méódio, virtutum\nejus lucérna  delitésceret, a\nBenedicto Undécimo ad Zaga.\nbriénsem Episcopátum promótus fuit. Quo in munere, humilitátis, patiéntiæ, misericórdiæ\nerga páuperes laude, et præcípue indeféssis in custodiéndo\ngrege sibi commisso labóribus\nàdeo enituit, ut Robértus rex\nNeápolis, audíta ejus fama,\nsummis précibus a Joánne Vigésimo — secundo  impetrárit\npastórem illum przefici Ecclésiae Lucerínze, ut eam a Saracenórum erróribus, quibus in-\n\nfécta fuerat, expurgáret.\n\nLectio vj.\n\nD Lucerínam  Ecclésiam\n.X proféctus, novae sponse\nsuc máculas a Saracenórum\nlabe expurgaturus, mirum quas\nærumnas, quos labóres perpéssus sit : donec oratiónis fervóre, prædicatiónis efficácia,\nmorum sanctitáte, univérsum\novile suum, cathólicum vidére\nmeruuerit. Utque illud a quólibet futáro inquinaménto sefial e",
+ "chars": 2476,
+ "word_count": 368,
+ "mean_conf": 86.47,
+ "weak_pct": 12.23,
+ "weak_words": [
+  [
+   48.0,
+   "VIII."
+  ],
+  [
+   56.9,
+   "RB."
+  ],
+  [
+   57.7,
+   "LES"
+  ],
+  [
+   53.6,
+   "praesta,"
+  ],
+  [
+   25.0,
+   "quaesu-"
+  ],
+  [
+   60.3,
+   "PR;ED."
+  ],
+  [
+   47.6,
+   "DUPLEX."
+  ],
+  [
+   38.0,
+   "D"
+  ],
+  [
+   11.8,
+   "tum"
+  ],
+  [
+   51.0,
+   "páscuz"
+  ],
+  [
+   8.1,
+   "(QConfessoris"
+  ],
+  [
+   45.8,
+   " illüstribus,"
+  ],
+  [
+   20.2,
+   "seeculári"
+  ],
+  [
+   48.6,
+   "sacrze"
+  ],
+  [
+   11.0,
+   "Preedicató-"
+  ],
+  [
+   38.5,
+   "familie"
+  ],
+  [
+   60.0,
+   "Grocínio,"
+  ],
+  [
+   60.1,
+   "fratre."
+  ],
+  [
+   49.2,
+   "—"
+  ],
+  [
+   0.0,
+   "sciéntia,"
+  ],
+  [
+   66.7,
+   "pro,"
+  ],
+  [
+   59.8,
+   "Superig."
+  ],
+  [
+   51.1,
+   "Máximo"
+  ],
+  [
+   56.3,
+   "salótis"
+  ],
+  [
+   10.7,
+   "st."
+  ],
+  [
+   61.7,
+   " pceniténtiam"
+  ],
+  [
+   62.5,
+   "as."
+  ],
+  [
+   40.3,
+   "fre"
+  ],
+  [
+   8.6,
+   "Benedicto"
+  ],
+  [
+   58.7,
+   "humi-"
+  ],
+  [
+   48.6,
+   "przecí-"
+  ],
+  [
+   43.3,
+   "àdeo"
+  ],
+  [
+   64.4,
+   "Neápolis,"
+  ],
+  [
+   63.6,
+   "—"
+  ],
+  [
+   63.9,
+   "secündo"
+  ],
+  [
+   63.9,
+   " impetrárit"
+  ],
+  [
+   63.8,
+   ".X"
+  ],
+  [
+   57.0,
+   "suc"
+  ],
+  [
+   38.0,
+   "eerümnas,"
+  ],
+  [
+   66.9,
+   "efficácia,"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.43
+}

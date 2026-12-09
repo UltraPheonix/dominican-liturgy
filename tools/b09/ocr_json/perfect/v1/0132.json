@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 132,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "46 AD NO\n\nKR. Clamávi in toto corde,\n* Exáudi me Dómine. Clamávi. Y. Justificatiónes tuas requiram. Exáudi me. Glória.\nClamávi.\n\nV. Ab occultis meis munda\nme Dómine. K. Et ab aliénis\nparce servo tuo.\n\nDóminus vobiscum. Orémus.\nOratio propria.\n\n* Ferialibus diebus.\nAna. Aspice in me Dómine,\net miserére mel.\n\nCapitulum. I. Cor. 6.\nMPTI enim estis prétio magno : glorificáte, et portáte\n\nDeum in córpore vestro.\n\n. Rédime me Dómine, * Et\nmiserére mei. Rédime me.\nV. Pes enim meus stetit in via\nrecta : in ecclésiis benedicam\nte Dómine. Et miserére mci.\nGlória. Rédime mc.\n\nY. Ab occultis meis munda\nme Dómine. Ey. Et ab aliénis\nparce servo tuo.\n\nKyrie eléison. Christe eléison. Kyrie eléison. Pater\nnoster. Et ne nos. Dóminus\nvobíscum. Orémus, Oratio Dominicae,\n\n* In omni Sabbato et in\nVigilia cujuslibet festi novem\nLectionum, post Y. Ab occultis., omisso Kyrie eléison.\net Pater noster., statim dicitur\nDóminus vobiscum. cum Oratione.\n\nA SEPTUAGESIMA AD CINERES:\nFerialibus diebus.\nAntiphona, Capitulum, Rr. Y'.,\nPreces, ut Ferialibus diebus|.\n\npost Octavam  Epiphaniæ;\nOratio Dominicæ,\nJNAM.\n\nA FERIA SECUNDA POST\nDOMINICAM I.QUADRAGESIM E\nAD DOMINICAM IN PASSIONE :\n\nFerialibus diebus,\nAna.Per arma justitiæ virtutis Dei, commendémus nosmet.\n\nípsos in multa patiéntia.\n\nCapitulum. Isa. 58.\n\nRANGE  esuriénti panem\nE tuum, et egénos, vagósque\ninduc in domum tuam : cum\nvideris nudum, óperi eum, et\ncarnem tuam ne despéxcris,\nait Dóminus omnípotens.\n\nResponsorium et Versiculus\n Dominicæ.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.\nEt ne nos, Dóminus vobíscum.\nOrémus. Oratio Feriæ.\n\nA FERIA SECUNDA POS'T\nDOMINICAM IN PASSIONE\nAD CENAM DOMINI :\nlFerialibus diebus.\n\nAna. Numquid rédditur pro\nbono malum, quia fodérunt\nfóveam ánimae meæ 2\n\nCapitulum. Jer. 17.\nONFUNDANTUR qui me persequiuntur, et non confundar ego : páveant illi, et non\npáveam cgo : induc super eos\ndiem afflictiónis, etduplici contritióne cóntere eos, Dómine\nDeus noster.\n\nK. Principes persecuti sunt\nme gratis, et a verbis tuis formidávit cor meum :* Lætábor\ncgo super elóquia tua. y, QuaSí qui invénit spólia multa.\nLætábor ego. R;. Príncipes.\n\ny. Eripe me de inimícis meis\nDeus meus. E, Et ab insurgéntibus in me libera me.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.",
+ "chars": 2278,
+ "word_count": 372,
+ "mean_conf": 89.33,
+ "weak_pct": 7.53,
+ "weak_words": [
+  [
+   37.2,
+   "NO"
+  ],
+  [
+   36.2,
+   "KR."
+  ],
+  [
+   0.0,
+   "K."
+  ],
+  [
+   54.2,
+   "Ey."
+  ],
+  [
+   22.4,
+   "minicae,"
+  ],
+  [
+   0.0,
+   "vobiscum."
+  ],
+  [
+   14.4,
+   "Rr."
+  ],
+  [
+   14.4,
+   "Y'.,"
+  ],
+  [
+   37.7,
+   "diebus|."
+  ],
+  [
+   68.7,
+   "JNAM."
+  ],
+  [
+   19.4,
+   "I.QUADRAGESIM"
+  ],
+  [
+   19.4,
+   "E"
+  ],
+  [
+   55.2,
+   "Ana.Per"
+  ],
+  [
+   45.4,
+   "nosmet."
+  ],
+  [
+   21.6,
+   "ípsos"
+  ],
+  [
+   59.6,
+   "despéxcris,"
+  ],
+  [
+   68.5,
+   "POS'T"
+  ],
+  [
+   43.4,
+   "lFerialibus"
+  ],
+  [
+   60.0,
+   "ánimae"
+  ],
+  [
+   47.3,
+   "2"
+  ],
+  [
+   28.9,
+   "sequiüntur,"
+  ],
+  [
+   25.7,
+   "afflictiónis,"
+  ],
+  [
+   0.0,
+   "Principes"
+  ],
+  [
+   66.5,
+   "Sí"
+  ],
+  [
+   62.0,
+   "Lzetábor"
+  ],
+  [
+   58.5,
+   "R;."
+  ],
+  [
+   52.4,
+   "E,"
+  ],
+  [
+   42.3,
+   "libera"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

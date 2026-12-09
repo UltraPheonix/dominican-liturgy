@@ -1,0 +1,172 @@
+{
+ "volume": 2,
+ "pdf_page": 619,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "pig xxiV. JUNI IN NATIVITAT\nILLE, P\npérni,\n\npérdidit  promptae módulos\nloquélæ : ;\n\nSed reformásti génitus per-|.:\némptae :\n\nOrgana vocis. ' i\nVENTRIS obstruso pósitus\ncubíli,\n\nSénseras Regem thálamo manéntem :\nHinc parens nati méritis utér-\n\nromíssi dubius su-|I\n\nque\nAbdita pandit.\nLaupiBUs cives célebrent\nsupérni\nTe Deus simplex paritérque\ntrine :\nSupplices et nos véniam precámur :\nParce redémptis. Amen.\ny. Fuit homo missus a Deo.\nFR. Cui nomen erat Joánnes.\nAd Magnificat Ana. Pro eo\nquod non credidisti verbis\nmeis, eris tacens, et non póteris loqui usque in diem nativitátis ejus. Oratio.\nRJESTA, quaesumus omnípotens Deus : ut familia tua\nper viam salutis incédat; et\nbeáti Joánnis Præcursóris hortaménta sectándo, ad eum,\nQuem praedíxit, secura pervéniat : Dóminum nostrum Jesum Christum Filium tuum,\nqui tecum vivit...\n\nAD MATUTINUM.\n\nInvitatorium, Regem Præcursóris Dóminum, * Venite\nadorémus,\n\nHymnus,\n\nNTRA desérti téneris sub\ne annis,\n\nIv Ent\n\nlum turmas fugiens, pe-\n\ntísti,\nE S. JOANNIS BAPTISTJE. 537\n\nNe levi saltem maculáre vitam\nFámine posses.\nPRæBUIT hirtum tégumen\ncamélus\nArtubus sacris, stróphium bidéntes :\nCui latex haustum, sociáta pastum\nMella locustis.\nCETERI tantum  cecinére\nVatum\nCorde praesságo jubar affutu-\n/— rum:\nTu quidem mundi scelus auferéntem\nIndice prodis.\nNow fuit vasti spátium per\n\norbis\n\nSánctior quisquam génitus\nJoàánne :\n\nQui nefas sæcli méruit lavántem\n\nTingere lymphis.\nLaAuDIBUS cives célebrent\n\nsupérni\n\nTe Deus simplex paritérque\ntrine :\n\nSupplices et nos véniam precámur :\n\nParce redémptis. Amen.\nIN I. NOCTURNO.\n\nAna. Priusquam te formárem\nin tero, novi te : et ántequam\nexires de ventre, sanctificávi\nte. Psalmus Beátus vir. cum\nceteris. de Communi unius\nMartyris, pag. 39*. et seq.\n\nAna. Ad ómnia, quæ mittam\nte, dicit Dóminus, ibis, ne timeas ; et quæ mandávero tibi,\nloquéris ad eos.\n\nAfa. Ne timeas a fácie eórum : quia ego tecum sum,\ndicit Dóminus.\n\nY. Glória et honóre coronásti\neum Dómine, RE. Et consti-\n\ntuisti eum super ópera mánuum tuárum.",
+ "chars": 2009,
+ "word_count": 333,
+ "mean_conf": 86.46,
+ "weak_pct": 11.71,
+ "weak_words": [
+  [
+   57.4,
+   "pig"
+  ],
+  [
+   2.6,
+   "JUNI"
+  ],
+  [
+   26.6,
+   "ILLE,"
+  ],
+  [
+   43.3,
+   "pérdidit"
+  ],
+  [
+   42.8,
+   " promptae"
+  ],
+  [
+   51.0,
+   "loquélze"
+  ],
+  [
+   50.6,
+   ":"
+  ],
+  [
+   63.6,
+   ";"
+  ],
+  [
+   60.9,
+   "per-|.:"
+  ],
+  [
+   42.4,
+   "'"
+  ],
+  [
+   54.7,
+   "i"
+  ],
+  [
+   39.3,
+   "VENTRIS"
+  ],
+  [
+   50.8,
+   "su-|I"
+  ],
+  [
+   44.1,
+   "LaupiBUs"
+  ],
+  [
+   60.1,
+   "FR."
+  ],
+  [
+   59.2,
+   "Przecursóris"
+  ],
+  [
+   59.5,
+   "praedíxit,"
+  ],
+  [
+   49.2,
+   "Prze-"
+  ],
+  [
+   35.7,
+   "e"
+  ],
+  [
+   52.7,
+   "annis,"
+  ],
+  [
+   68.4,
+   "Iv"
+  ],
+  [
+   20.1,
+   "Ent"
+  ],
+  [
+   0.0,
+   "PRzBUIT"
+  ],
+  [
+   67.1,
+   "locüstis."
+  ],
+  [
+   53.4,
+   " cecinére"
+  ],
+  [
+   48.4,
+   "praesságo"
+  ],
+  [
+   2.6,
+   "/—"
+  ],
+  [
+   38.0,
+   "rum:"
+  ],
+  [
+   39.8,
+   "Now"
+  ],
+  [
+   50.7,
+   "Sánctior"
+  ],
+  [
+   38.9,
+   "Joàánne"
+  ],
+  [
+   50.0,
+   "szecli"
+  ],
+  [
+   36.6,
+   "LaAuDIBUS"
+  ],
+  [
+   0.0,
+   "Aia."
+  ],
+  [
+   43.2,
+   "Priusquam"
+  ],
+  [
+   7.3,
+   "tero,"
+  ],
+  [
+   58.4,
+   "ántequam"
+  ],
+  [
+   60.3,
+   "exires"
+  ],
+  [
+   58.2,
+   "RE."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.89
+}

@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 357,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "IN INVENTIONE D. N. J. Q\n\n* De Dominica vero et de\nB. Maria Virgine nihil fiat in\nutrisque Vesperis et in Laudibus festi praesentis.\n\nAD UTRUMQUE\nCOMPLETORIUM.\nSuper Psalmos Aa. Invenérunt Jesum Paréntes ejus in\ntemplo sedéntem in médio do-\n\nctórum.\n\nAd Nunc dimittis Ana. Alleluia, Stupébant omnes qui\neum audiébant, alleluia, super\nprudéntia et respónsis ejus,\nalleluia, alleluia.\n\nAD MATUTINUM.\nInvitat. Puerum ]Jesum in\ntemplo sedéntem in médio doctórum, * Veníte adorémus.\nHymnus Jesu magister córdium., ut in j. Vesperis.\nIN I. NOCTURNO.\nPsalmus 8.\n\nDomine Dóminus noster, *\nquam admirábile est nomen tuum in univérsa terra!\n\nQuóniam eleváta est magnificéntia tua, * super ccelos.\n\nEx ore infántium et lacténtium perfecísti laudem propter\ninimícos tuos, * ut déstruas\ninimícum et ultórem.\n\nQuóniam vidébo cælos tuos,\nópera digitórum tuórum : * lunam et stellas, quæ tu fundásti.\n\nQuid est homo, quod memor\nes ejus? * aut fílius hóminis,\nquóniam visitas eum?\n\nMinuísti eum paulo minus ab\nAngelis, $ elória et honóre coronásti eum : * et constituisti\neum super ópera mánuum tuárum.\n\nOmnia subjecísti sub pédibus\nejus, * oves et boves univérsas : ínsuper et pécora campi.\n\nVólucres cœli, et pisces maris, * qui perámbulant sémitas\nmaris,\n\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra !\n\nAna. Eleváta est magnificéntia tua Deus super cælos,\nqui ex ore Fílii tui perfecisti\nlaudem.\n\nPsalmus 18.\n:L1. enárrant— glóriam\nDei, * et ópera mánuum\nejus annuntiat firmaméntum.\n\nDies diéi eructat verbum, *\net nox nocti indicat sciéntiam.\n\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum.\n\nIn omnem terram exívit sonus eórum : * et in fines orbis\nterræ verba eórum.\n\nIn sole pósuit tabernáculum\nsuum : * et ipse tamquam\nsponsus procédens de thálamo\nsuo :\n\nExsultávit ut gigas ad curréndam viam, * a summo cælo egréssio ejus :\n\nEt occursus ejus usque ad\nsummum ejus :* nec est qui se\nabscóndat a calóre ejus.\n\nLex Dómini immaculáta convértens ánimas : * testimónium Dómini fidéle, sapiéntiam præstans párvulis. ;\n\nJustitie Dómini rectæ, lætificántes corda : * praecéptum\nDómini lucidum, illuminans\nóculos.\n\nTimor Dómini sanctus, pérmanens in sæculum sæculi : *\njudícia Dómini vera, justificáta in semctípsa.\n\nDesiderabília super aurum et\nlápidem pretiósum multum : *\net dulcióra super mel et favum.",
+ "chars": 2339,
+ "word_count": 406,
+ "mean_conf": 90.92,
+ "weak_pct": 4.93,
+ "weak_words": [
+  [
+   50.5,
+   "Q"
+  ],
+  [
+   50.4,
+   "Aa."
+  ],
+  [
+   53.5,
+   "Invené-"
+  ],
+  [
+   15.1,
+   "]Jesum"
+  ],
+  [
+   59.1,
+   "ccelos."
+  ],
+  [
+   54.6,
+   "visitas"
+  ],
+  [
+   0.0,
+   "cceli,"
+  ],
+  [
+   38.5,
+   "perfecisti"
+  ],
+  [
+   32.3,
+   ":L1."
+  ],
+  [
+   51.7,
+   "enárrant—"
+  ],
+  [
+   53.7,
+   "cz-"
+  ],
+  [
+   61.5,
+   ":*"
+  ],
+  [
+   25.4,
+   "fidéle,"
+  ],
+  [
+   56.8,
+   ";"
+  ],
+  [
+   68.5,
+   "rect:e,"
+  ],
+  [
+   56.0,
+   "praecéptum"
+  ],
+  [
+   33.2,
+   "seeculum"
+  ],
+  [
+   56.5,
+   "semctípsa."
+  ],
+  [
+   58.9,
+   "mel"
+  ],
+  [
+   58.9,
+   "et"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

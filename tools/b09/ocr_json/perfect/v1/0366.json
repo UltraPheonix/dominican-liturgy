@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 366,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "s$o IN INVENTIONE D. N. J.\n\nSoLEMNEcarmen pángimus,\nOpus Patris quod éxsequens,\nDocturus in templo puer\nInter magístros ássides.\n\nGENUS scholae mirábile :\nJesus modéstus áudiens,\nInterrogánsque przedocet :\nSenes stupent prudéntiam.\n\nHoc tu Magíster pérfice\nInfirmus ut non áudeat\n\nDocére, ni tu cælitus\nDones prius sciéntiam.\nTuNcomnis error éxcidet,\nTunc sponsa, tunc et sérvuli\nSecura per vestígia\nViam sequéntur régiam.\nGENTEM rcpéllent pérfidam\nCredéntium de fínibus :\nVerax, et omnes unica\nDoctrína nos enutriet.\nJESU tibi sit glória,\nQui te revélas ánxiis,\nCum Patre et almo Spíritu,\nIn sempitérna sæcula.\nAmen. -.\nV. Exsultáte fílii Sion in Dómino Deo vestro. R. Quia dedit vobis doctórem justitiae.\nAd Benedictus Ana. Fili,\nquid fecísti nobis sic? Ego et\nPater tuus doléntes quærebámus te. Quid est quod me quærebátis? Nesciebátis quia in\nhis, que Patris mei sunt, opórtet me esse? Alleluia.\nOratio.\nD*5s qui humilem Filii tui\npueritiam cælésti clarére\nsapiéntia voluísti; praesta ut\nspiritu prudéntiæ repléti, sincéra tibi humilitáte placeámus. Per eumdem.\n\nDeinde fiat Memoria de\nOctava Epiphaniæ :\nAna. Descéndit Spíritus sanctus corporáli spécie sicut columba in ipsum, et vox de\n. C. IN MEDIO DOCTORUM,\n\n, Celo facta est : Hic est Fílius\nmeus diléctus, alleluia.\n\nY. Adoráte Dóminum, pj. In\naula sancta ejus, Oratio\nD EUS, qui hodiérna die Up;\n\ngénitum tuum Géntiby,\nstella duce revelásti : Concéde\npropítius ut qui jam te ex fide\ncognóvimus, usque ad contem.\nplándam spéciem tuae celsitu.\ndinis perducámur. Pereumdem,\n\nAD PRIMAM.\n\nR. Jesu Christe. Y. Qui in.\nvéntus es in templo.\n\nAD TERTIAM.\nCapitulum. Isaice ss.\nOmnes sitiéntes venite ad\naquas : et qui non habétis\nargéntum properáte, émite,\net comédite : venite, émite\nabsque argénto, et absque ulla\ncommutatióne vinum et lac.\nE. Ecce testem pópulis dedi\neum, * Alleluia, alleluia. Ecce.\nV. Ducem ac praeceptórem géntibus. Alleluia. Glória. Ecce.\nV. Stupébant omnes qui audiébant eum, Ej. Super prudéntia et respónsis ejus.\n\nAD SEXTAM.\n\nCapitulum. Act. 5.\n\nOYSES dixit : Quóniam\n\nProphétam suscitábit vobis Dóminus Deus vester de\nfrátribus vestris, tamquam me,\nipsum audiétis juxta ómnia\nquæcumque locutus fuerit vobis.\n\nK. Stupébant omnes qui audiébant eum, * Alleluia, alleluia. Stupébant. Y. Super prudéntia et respónsis ejus. Alleluia. Glória. Stupébant. —\n\nV. Proficiébat Jesus sapiéntia\net ætáte. Ri. Et grátia apud\n\nDeum et hómines.\nEE",
+ "chars": 2410,
+ "word_count": 394,
+ "mean_conf": 88.28,
+ "weak_pct": 8.38,
+ "weak_words": [
+  [
+   25.3,
+   "s$o"
+  ],
+  [
+   55.5,
+   "enütriet."
+  ],
+  [
+   28.6,
+   "-."
+  ],
+  [
+   21.4,
+   "R."
+  ],
+  [
+   22.3,
+   "justitiae."
+  ],
+  [
+   55.9,
+   "Aia."
+  ],
+  [
+   30.1,
+   "que"
+  ],
+  [
+   47.3,
+   "D*5s"
+  ],
+  [
+   0.0,
+   "pueritiam"
+  ],
+  [
+   44.8,
+   "———"
+  ],
+  [
+   57.6,
+   ","
+  ],
+  [
+   40.1,
+   "Celo"
+  ],
+  [
+   0.0,
+   "pj."
+  ],
+  [
+   3.2,
+   "Up;"
+  ],
+  [
+   66.0,
+   "Géntiby,"
+  ],
+  [
+   64.6,
+   "revelásti"
+  ],
+  [
+   69.3,
+   "Concéde"
+  ],
+  [
+   38.7,
+   "celsitü."
+  ],
+  [
+   58.2,
+   "Pereümdem,"
+  ],
+  [
+   59.8,
+   "Isaice"
+  ],
+  [
+   67.7,
+   "properáte,"
+  ],
+  [
+   47.8,
+   "venite,"
+  ],
+  [
+   46.5,
+   "Ducem"
+  ],
+  [
+   46.5,
+   "ac"
+  ],
+  [
+   39.3,
+   "praeceptórem"
+  ],
+  [
+   0.0,
+   "Alleluia."
+  ],
+  [
+   41.8,
+   "Ej."
+  ],
+  [
+   40.5,
+   "5."
+  ],
+  [
+   16.4,
+   "quzecümque"
+  ],
+  [
+   2.5,
+   "Alleluia,"
+  ],
+  [
+   56.0,
+   "—"
+  ],
+  [
+   42.8,
+   "Ri."
+  ],
+  [
+   41.5,
+   "EE"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

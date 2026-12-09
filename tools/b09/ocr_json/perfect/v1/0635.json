@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 635,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "FERIA III. INFRA OC'\n\nOratio,\nConcede, quaesumus omnipotens Deus : ut qui hodiérna die Unigénitum tuum\n\nRedemptórem nostrum a: cælos ascendisse crédimus, ipsi\nquoque mente in cæléstibus\nhabitémus. Per eumdem.\n\nAd Memoriam de Dominica\nAna. Hæc locutus sum vobis :\nut cum vénerit hora eórum,\nreminiscamini quia ego dixi\nvobis, alleluia.\n\nY. Ascéndens Christus in altum, alleluia. H. Captivam\nduxit captivitátem, alleluia.\n\nOratio.\nOmnipotens  Ssempitérne\nO Deus : fac nos tibi semper\net devótam gérere voluntàátem, et majestáti tuæ sincéro\n\ncorde servire. Per.\n\nFERIA SECUNDA.\nIN NOCTURNO.\n\nSuper Psalmos Ana. Dóminus 1n templo sancto suo, Dóminus in cælo, alleluia.\n\nPsalmi, Y. et ER. sicut in\ndie Ascensionis, pag. 438. et\npag. 539.\nDe Actibus Apostolórum.\nLectio j. Cap. 2.\nSTANS autem Petrus cum Un-\n2 decim levávit vocem suam,\net locátus est eis : Viri Judaei,\ne qui habitátis Jerusalem univérsi, hoc vobis notum sit, et\naunbus percipite verba mea.\nNon enim, sicut vos æstimátis,\nhi ébrii sunt, cum sit hora diéi\ntértia : sed hoc est, quod dictum est per Prophétam Joel :\n^ erit in novíssimis diébus\n(dicit Dóminus), effándam de\nSpíritu meo super omnem carDem, et prophetábunt filii ve-\n\nstri, et filiae vestrae, et juve-\n\nnes vestri visiónes vidébunt, et\nSeniures vestri sómnia somniábunt,\nLectio ij.\n\nE\" quidem super servos\n\nmeos, et super ancillas\nmeas in diébus illis effándam\nde Spiritu meo, et prophetábunt : et dabo prodígia in cælo sursum, et signa in terra\ndeórsum, sánguinem, et ignem,\net vapórem fumi. So! convertétur in ténebras, et luna in\nsánguinem, ántequam véniat\ndies Dómini magnus, et maniféstus. Et erit : omnis, quicumque invocáverit nomen Dómini, salvus erit.\n\nSermo sancti Joánnis\nChrysóstomi.\n(Serm. 2. de Ascens. Domini.)\nLectio iij.\nHRISTUS ascéndens ín cælum, nostre naturæ ptimitias óbtulit Patri, et oblàtum donum mirátus est Pater,\nquod et tanta dígnitas offerébat, et quod offerebátur, nulla\nmácula fcedabátur. Nam et\nsuis mánibus suscépit oblátum,\net suae sedis fecit esse participem; et quod plus est, ad partem suæ déxteræ collocávit.\nCognóscimus quis est ille, qui\naudivit, Sede ad déxteram\nmeam : qua natura est, cui\nDeus dixit, Esto mez párticeps sedis, Illa natura est, quæ\naudivit, Terra es, et in terram\nibis.\n\nFERIA TERTIA.\nIN NOCTURNO.\n\nSuper Psalmos Ana. Exaltábo\nte Dómine quóniam suscepisti\nme, alleluia.",
+ "chars": 2351,
+ "word_count": 406,
+ "mean_conf": 88.85,
+ "weak_pct": 9.11,
+ "weak_words": [
+  [
+   20.2,
+   "quaesumus"
+  ],
+  [
+   24.9,
+   "czeléstibus"
+  ],
+  [
+   62.1,
+   "alleluia."
+  ],
+  [
+   23.0,
+   "alleluia."
+  ],
+  [
+   65.2,
+   " Ssempitérne"
+  ],
+  [
+   55.9,
+   "O"
+  ],
+  [
+   43.6,
+   "voluntàá-"
+  ],
+  [
+   0.0,
+   "ER."
+  ],
+  [
+   58.4,
+   "et"
+  ],
+  [
+   46.9,
+   "Judaei,"
+  ],
+  [
+   64.3,
+   "Jerüsalem"
+  ],
+  [
+   45.1,
+   "aunbus"
+  ],
+  [
+   43.8,
+   "percipite"
+  ],
+  [
+   0.0,
+   "zestimátis,"
+  ],
+  [
+   56.8,
+   "Joel"
+  ],
+  [
+   64.9,
+   "effándam"
+  ],
+  [
+   60.4,
+   "filiae"
+  ],
+  [
+   24.7,
+   "——"
+  ],
+  [
+   13.7,
+   "Seniüres"
+  ],
+  [
+   0.0,
+   "meos,"
+  ],
+  [
+   37.2,
+   "Spiritu"
+  ],
+  [
+   60.3,
+   "cze-"
+  ],
+  [
+   39.8,
+   "|"
+  ],
+  [
+   39.8,
+   "sánguinem,"
+  ],
+  [
+   48.4,
+   "quicüm-"
+  ],
+  [
+   69.9,
+   "Joánnis"
+  ],
+  [
+   62.0,
+   "ín"
+  ],
+  [
+   58.3,
+   "cz-"
+  ],
+  [
+   54.5,
+   "nostre"
+  ],
+  [
+   61.6,
+   "natürze"
+  ],
+  [
+   63.6,
+   "pti-"
+  ],
+  [
+   67.7,
+   "oblà-"
+  ],
+  [
+   63.7,
+   "mez"
+  ],
+  [
+   60.9,
+   "quee"
+  ],
+  [
+   62.6,
+   "Aia."
+  ],
+  [
+   29.8,
+   "suscepisti"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

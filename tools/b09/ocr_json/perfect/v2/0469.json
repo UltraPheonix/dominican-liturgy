@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 469,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "SACRATISSIMI\n\n—\n\nSustínuit àánima mea in verbo\n\nejus : * sperávit ánima mea in\nDómino.\n\nA custódia matutína usque\nad noctem : * speret [srael in\nDómino.\n\nQuia apud Dóminum misericórdia : * et copiósa apud eum\nredémptio.\n\nEt ipse rédimet Israel, * ex\n\nómnibus iniquitátibus ejus.\n\nPsalmus £37.\n\nConfitebor tibi Dómine in\ntoto corde meo: * quóniam audisti verba orís mei.\n\nIn conspéctu Angelórum\npsallam tibi: * adorábo ad\ntemplum sanctum tuum, et\nconfitébor nómini tuo.\n\nSuper misericórdia tua, et\nveritáte tua : * quóniam magnificásti super omne, nomen\nsanctum tuum.\n\nIn quacumque die invocávero te, exáàudi me : * multiplicábis in ánima mea virtutem.\n\nConfiteántur tibi Dómine\nomnes reges terre: * quia\naudiérunt ómnia verba oris\ntut ;\n\nEt cantent in viis Dómini : *\nquóniam magna est glória\n\nómini.\n\nQuóniam excélsus Dóminus,\n?t humilia réspicit : * et alta\nà longe cognóscit.\n\n2 ambulávero in médio tri-\n\nulatiónis, vivificábis me: *\ntt super iram inimicórum\nméórum extendisti manum\nluam, et salvum me fecit déxtera tua.\n\nDóminus retríbuet pro me : *\n\nmine misericórdia tua in\n\nScutum : ópera mánuum tuá-\n\nT ne despicias,\nME Ó—\n\nPsalmus 144.\n\nXALTADO te Deus meus\n\nrex: * et benedícam nómini tuo in seculum, et in\nsaeculum saeculi.\n\nPer síngulos dies benedícam\ntibi : * et laudábo nomen tuum\nin saeculum, et.in sseculum\nsceculi.\n\nMagnus Dóminus et laudábilis nimis: * et magnitudinis\nejus non est finis,\n\nGenerátio et generatio laudábit ópera tua: * et potén-\n\ntiam tuam pronuntiábunt.\n\nMagnificéntiam glóriæ sanctitátis tuæ loquéntur : * et\n\nmirabília tua narrábunt.\n— Et virtutem terribílium tuórum dicent : * et magnitudinem tuam narrábunt.\n\nMemóriam abundántiæ suavitátis tuæ eructábunt: * et\njustítia tua exsultábunt.\n\nMiserátor et miséricors Dóminus: * pátiens, et multum\nmiséricors.\n\nSuávis Dóminus univérsis : *\net miseratiónes ejus super\nómnia ópera ejus.\n\nConfiteántur tibi Dómine\nómnia ópera tua : * et sancti\ntui benedicant tibi.\n\nGlóriam regni tui dicent : *\net poténtiam tuam loqguéntur:\n\nUt notam fáciant filiis hóminum poténtiam tuam: * et\nglóriam magnificéntiæ regni\ntui.\n\nRegnum tuum regnum ómnium seculórum: * et dominátio tua in omni generatióne\net generatiónem.\n\nFidélis Dóminus in. ómnibus\nverbis suis: * et sanctus in\nómnibus opéribus suis.",
+ "chars": 2266,
+ "word_count": 387,
+ "mean_conf": 88.31,
+ "weak_pct": 8.53,
+ "weak_words": [
+  [
+   64.6,
+   "Sustínuit"
+  ],
+  [
+   38.9,
+   "àánima"
+  ],
+  [
+   40.5,
+   "exáàudi"
+  ],
+  [
+   38.2,
+   "Dómine"
+  ],
+  [
+   38.2,
+   "|"
+  ],
+  [
+   38.9,
+   "reges"
+  ],
+  [
+   63.4,
+   "tut"
+  ],
+  [
+   69.0,
+   "humilia"
+  ],
+  [
+   44.0,
+   "2"
+  ],
+  [
+   60.2,
+   "me:"
+  ],
+  [
+   56.1,
+   "tt"
+  ],
+  [
+   50.5,
+   "inimicórum"
+  ],
+  [
+   48.4,
+   "méórum"
+  ],
+  [
+   42.2,
+   "tera"
+  ],
+  [
+   44.0,
+   "mine"
+  ],
+  [
+   53.9,
+   "Scutum"
+  ],
+  [
+   31.8,
+   ":"
+  ],
+  [
+   63.2,
+   "T"
+  ],
+  [
+   9.7,
+   "ME"
+  ],
+  [
+   47.7,
+   "Ó—"
+  ],
+  [
+   64.6,
+   "rex:"
+  ],
+  [
+   45.3,
+   "saeculi."
+  ],
+  [
+   0.0,
+   "sseculum"
+  ],
+  [
+   45.1,
+   "sceculi."
+  ],
+  [
+   61.2,
+   "magnitüdinis"
+  ],
+  [
+   67.2,
+   "tua:"
+  ],
+  [
+   54.4,
+   "glóriz"
+  ],
+  [
+   50.4,
+   "loqguén-"
+  ],
+  [
+   68.9,
+   "Regnum"
+  ],
+  [
+   10.7,
+   "seculórum:"
+  ],
+  [
+   42.5,
+   "*"
+  ],
+  [
+   59.0,
+   "nátio"
+  ],
+  [
+   46.3,
+   "generatiónem."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

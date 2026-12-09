@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 693,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "IN TRANSLATIONE S, C.\n— A Hymnus.\n\nsc tuæ Virgo monuménta\nHiausis, ,\nuz tuis læti Catharína sacris\nHoc quidem pacto modulàmur\nomnes, y\nPerfer Olympo.\nSisatis digne néqueant reférri, .\nAnnuas nobis véniam, precá-\nmur :\nNon sumus tanti ingénii, fatémur,\nOptima Virgo.\nQuis fuit dignas modulátus\nunquam .\nVirginis laudes? Quis in orbe\ntoto\nFéminæ invíctae peritura nunquam\nCármina pandet?\nPREDITA exémplis Catharína claris,\nMóribus  præstans, sápiens\nabunde,\nTémperans, fortis, pia, justa,\nprudens,\nJEthera scandis.\nQuEM latet virtus facinusque clarum,\nQuo nequit dici sánctius per\norbem ?\nVulperum formam  miseráta\nChristi\nExprimis ipsa.\nNAM brevis, maestae miserzeque vitae\nEt malis cunctis pénitus re-\n fértae\nFórtiter spernens  pretiósa\nquæque\nSidera adísti.\nGRATIAS summas babeámus\n. Omnes\nFilio magni Genitóris almo :\nSpiritum sanctum venerémur,\net sit\nLaus tamen una. Amen.\n\n—\n\nY. Ora pro nobis beáta Catharina. k. Ut digni efficiámur promissiónibus Christi.\n\nAd Magnificat Ana. Virginis\nCatharince hæc dies est dicáta\nsacris, ut nunquam tantæ sanctitátis præstántia mortálium\nmemória excídere queat, et\ncunctis celebérrima perpétuo\nfiat. Oratio.\nDs qui beátæ Catharl-\n\nnze, virginitátis et patiéntiæ speciáli privilégio decoráte, malignántium spirítuum\ncertámina vincere, etin amóre\ntui nóminis inconcusse permanére tribuisti : concéde, quiesumus, ut ejus imitatióne, calcàta mundi nequitia et ómnium\nhóstium superátis insidiis, ad\ntuam secure glóriam transeámus, Per.\n\nAD MATUTINUM.\n\nInvitatorium. Christum Regem regum supplices adorémus : * Qui immortáli glória\nVirginem Senénsem dotávit\nCatharinam.\nHymnus.\nAUDIRUS Virgo nimis efferénda\nJure censéris, quóniam triumphos eM\nIpsa cælórum, probitáte mira,\nNacta refulges.\nPRAEMIUM sancte tamen\nipsa vitæ \"NN\nEt simul munus probitátis almae l\nAccipis cælo, cumuláta cunctis\nDénique rebus. . ma\nTu gravem, sacris méritis\nrefértum,\nOrbis exémplar, pietáte plenum\nPredicatórum veneráta Patrem,\nOrdine fulges.",
+ "chars": 1959,
+ "word_count": 307,
+ "mean_conf": 83.83,
+ "weak_pct": 15.64,
+ "weak_words": [
+  [
+   54.5,
+   "S,"
+  ],
+  [
+   46.2,
+   "sc"
+  ],
+  [
+   50.2,
+   "tuze"
+  ],
+  [
+   8.2,
+   "Hiausis,"
+  ],
+  [
+   47.3,
+   "uz"
+  ],
+  [
+   66.1,
+   "lzeti"
+  ],
+  [
+   39.2,
+   "modulàmur"
+  ],
+  [
+   67.0,
+   "|"
+  ],
+  [
+   47.4,
+   "y"
+  ],
+  [
+   60.2,
+   "Sisatis"
+  ],
+  [
+   39.7,
+   "."
+  ],
+  [
+   32.1,
+   "PREDITA"
+  ],
+  [
+   59.2,
+   " przestans,"
+  ],
+  [
+   60.0,
+   "JEthera"
+  ],
+  [
+   62.3,
+   "QuEM"
+  ],
+  [
+   2.5,
+   "maestae"
+  ],
+  [
+   32.6,
+   " fértae"
+  ],
+  [
+   59.6,
+   "Fórtiter"
+  ],
+  [
+   35.1,
+   "quzeque"
+  ],
+  [
+   53.2,
+   "adísti."
+  ],
+  [
+   62.8,
+   "babeámus"
+  ],
+  [
+   15.0,
+   "."
+  ],
+  [
+   55.5,
+   "—"
+  ],
+  [
+   39.7,
+   "tharina."
+  ],
+  [
+   65.1,
+   "k."
+  ],
+  [
+   57.8,
+   "Ad"
+  ],
+  [
+   9.9,
+   "Catharince"
+  ],
+  [
+   44.6,
+   "przestántia"
+  ],
+  [
+   0.0,
+   "Ds"
+  ],
+  [
+   31.0,
+   "beátze"
+  ],
+  [
+   59.4,
+   "Catharl-"
+  ],
+  [
+   63.3,
+   "nze,"
+  ],
+  [
+   35.6,
+   "te,"
+  ],
+  [
+   1.9,
+   "vincere,"
+  ],
+  [
+   33.0,
+   "tribuisti"
+  ],
+  [
+   28.8,
+   "quie-"
+  ],
+  [
+   42.1,
+   "càta"
+  ],
+  [
+   33.6,
+   "nequitia"
+  ],
+  [
+   45.4,
+   "supplices"
+  ],
+  [
+   11.7,
+   "Virginem"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.79
+}

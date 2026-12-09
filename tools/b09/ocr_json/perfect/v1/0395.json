@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 395,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "pine ET RES,\nINFRA HEHBD. DOM. L P\n\nbus, dijudicátur ab ómnibus :|.\nocculta cordis ejus manifésta\nfiunt : et ita cadens in fáciem\nadorábit Deum, pronuntians\nquod vere Deus in vobis sit.\n\n; ij. Dómine exáudi oratiónem meam : et clamor meus\nad te pervéniat : * Quia non\nspernis Deus preces páuperum. Y. De profundis clamávi\nad te Dómine : Dómine exáudi\nvocem meam. — Quia.\n\nLectio itj.\n\nUrD ergo est, fratres? Cum\nC covvenitis unusquisque\nvestrum psalmum habet, doctrínam habet, apocalypsim\nbabet, linguam habet, interpretatiónem habet : ómnia ad\nedificatiónem fiant. Sive lingua quis lóquitur, secundum\nduos, aut ut multum tres, et\nper partes, et unus interpretétur. Si autem non fuerit intérpres, táceat in ecclésia, sibi\nautem loquátur, et Deo.\n\n. li Velóciter exáudi me,\nDómine : * Quia defecérunt\nsicut fumus dies mei. Y. Dies\nmei sicut umbra declinavérunt : et ego sicut foenum árui.\n— Quia. Glória. Quia.\n\nAD LAUDES,\nPsalmi et Antiphonæ ut in|\nPsalterio, pag. 121.\n\" Sciendum quod ordo pracedentis hebdomadæ de Invitatoriis, Antiphonis, Psalmis et\nCanticis, Capitulis, Versiculis\net Horarum Responsoriis, Ita\nservandus est quando de Feria\nagitur, videlicet : ut Invitatoria dicantur ab Octava Epi-|\nphanize usque ad Dominicam\nin Passione, Capitula usque ad\nFeriam quartam in Capite Jejunii exclusive, Versiculi, Anae\net Responsoria ad Horas usque\n\nad Dominicam j. Quadragesi-\n\nmze; singula przedictorum qua-\n\ntuor a Dominica j. post Octa-\n\nvam Trinitatis usque ad Ad-\n\nventum. Item Antiphonæ et\n\nPsalmi de Nocturnis usque ad\n\nCenam Domini exclusive, et a\n\nDominica j. post Octavam Tri-\n\nnitatis usque ad Nativitatem\n\nDomini. Item Antiphonæ Laudum usque ad Ramos palmarum et a Dominica j. post Octavam Trinitatis usque ad feriam\nin qua incipiuntur Antiphonae\nLaudum notata ante Vigiliam\nNativitatis Domini exclusive.\nItem Psalmi et Cantica Laudum usque ad Sabbatum sanctum exclusive, et a Dominica\nj. post Octavam Trinitatis usque ad Vigiliam Nativitatis\nDomini exclusive. Item Antiphonæ ad Vesperas usque ad\nCenam Domini exclusive, et à\nDominica j. post Octavam\nTrinitatis usque ad Vigiliam\nNativitatis Domini exclusive.\ntem Psalmi ad Vesperas usque ad Cenam Domini exclusive et a Sabbato in Albis usque ad Vigiliam Nativitatis\nDomini exclusive, Item Antiphone ad Benedictus et ad\nMagnificat dicantur usque ad\nSeptuagesimam et ab Octava\n'Irinitatis usque ad Adventum\nexclusive.\n\nAD VESPERAS.\n\nPsalmi, Antiphouze, Hymnus\net Y. ut in Psalterio, pag. x41.\net sequentibus.\n\nAd Magnificat Ana. Peccáta\nmea, Dómine, sicut sagittæ infixa sunt in me : sed ántequam\nvulnera génerent in me, sana\nme Dómine medicaménto pceniténtize Deus.",
+ "chars": 2631,
+ "word_count": 441,
+ "mean_conf": 90.16,
+ "weak_pct": 6.35,
+ "weak_words": [
+  [
+   0.0,
+   "pine"
+  ],
+  [
+   0.0,
+   "ET"
+  ],
+  [
+   16.5,
+   "RES,"
+  ],
+  [
+   34.4,
+   "HEHBD."
+  ],
+  [
+   38.8,
+   ":|."
+  ],
+  [
+   34.6,
+   ";"
+  ],
+  [
+   69.6,
+   "UrD"
+  ],
+  [
+   32.7,
+   "C"
+  ],
+  [
+   0.0,
+   "covvenitis"
+  ],
+  [
+   58.7,
+   "edificatiónem"
+  ],
+  [
+   49.4,
+   "foenum"
+  ],
+  [
+   34.4,
+   "Antiphonz"
+  ],
+  [
+   59.2,
+   "pra-"
+  ],
+  [
+   61.0,
+   "hebdomadze"
+  ],
+  [
+   35.4,
+   "Ita"
+  ],
+  [
+   69.1,
+   "EPIPHANLE,"
+  ],
+  [
+   36.2,
+   "309"
+  ],
+  [
+   42.5,
+   "Antiphonze"
+  ],
+  [
+   64.4,
+   "Ramos"
+  ],
+  [
+   0.0,
+   "Antiphonae"
+  ],
+  [
+   43.8,
+   "Vigiliam"
+  ],
+  [
+   68.7,
+   "Cantica"
+  ],
+  [
+   67.2,
+   "à"
+  ],
+  [
+   56.5,
+   "exclu-"
+  ],
+  [
+   41.5,
+   "phone"
+  ],
+  [
+   39.9,
+   "'Irinitatis"
+  ],
+  [
+   59.1,
+   "Ana."
+  ],
+  [
+   45.5,
+   "in-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.62
+}

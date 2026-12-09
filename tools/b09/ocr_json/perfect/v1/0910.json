@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 910,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "824 DIE XVIL JANUARII.\n\nquálibet sexta Féria in próprio\ncórpore expértam se fuisse\ntestáta est : adjécta intérni\ndolóris pcena, qua perinde se\nangi affirmábat, ac si cor suum\nrota quadam circumagi sentíret. Sed et sacrórum Stigmatum signa in ejus córpore impréssa plures se vidísse testáti\n\nsunt. Ab Eucharistíae sumptió-\n\nne, qua fere ilh quotidiána\nerat, tanta cum ánimi et cór-\n\nporis alacritàte proficiscebátur,\nut constans opinio sit, in fortitudine cibi illius integros quadragínta dies, altérius cibi\nomníno expértem, aliquándo\ntransegísse, Exímia in páuperes caritáte, étiam próprias\nvestesin eórum usum erogávit.\nSummo in prétio et honóre ob\nsanctitátis famam ab éxteris\nétiam civitátibus hábita, et ab\nilis expetita, nonnisi humili\natque obscuro in loco vivere\nac mori velle profitebátur.\n\nLectio vj.\n\nIVINJE glóriæ propagándæ\nD studio, várias ad eam conHuéntes puéllas, piis ac religiósis moribus instituéndas suscépit : iisque ad arctióris vitæ\npropósitum excitátis, Ordinis\nmonastérium ingéntibus curis\natque moléstiis, sub invocatióne sancti Pauli, prope Soncínum diccésis Cremonénsis\nóppidum, a fundaméntis eréxit, cui étiam ad plures annos\nsanctíssime præfuit. Dénique\nméritis plena, éxtasum, ráptuum, prophetíæ, caeléstium\napparitiónum, et miraculórum\nfama conspícua, prænuntiáto\nsur óbitus die, obdormívit in\nDómino, quarto Nonas Januáriu, anno salutis millésimo quinS. ANTONII ABBATIS,\n\ngentésimo  tripésimo, celátis\nsuce septuagésimo tértio, Ejus\ncultum Benedictus Décimu\nquartus approbávit, utque ejus\nfestum cum Offício et Missa a»\nunivérso Prædicatórum Org;\nne, atque a Brixiénsi, et Cre.\nmonénsi clero celebrarétur\nApostólica auctoritáte concé.\nsit.\nIN HI. NOCTURNO.\nHomilia in Evangelium Sj.\nmile erit regnum cælórum de.\ncem virginibus. de Communi\nunius Virginis non Martyris,\npag. 1oo*\n\nDIE XVII. JANUARII.\nS. ANTONII ABBATIS,\nTOTUM DUPLEX.\nOratio.\nNTERCESSIO nos, quaesumus\nDómine, beáti Antónii Abbátis comméndet : ut quod nostris méritis non valémus ejus\npatrocínio assequámur. Per.\n\nIN I. NOCTURNO.\n\nDe Epistola beáti Pauli\nApóstoli ad Philippenses.\nLectio j. Cap. 5.\nRATRES, *go me non àrbitror comprehendísse.Unum\nautem : qua quidem retro\nsunt obliviscens, ad ea vero,\nquæ sunt prióra, exténdens\nmeípsum, ad destinátum pérsequor, ad bravium supérne\nvocatiónis Dei in Christo Jesu.\nQuicumque ergo perfécti sumus, hoc sentiámus : et si quid\náliter sápitis, et hoc vobis Deus\nrevelábit. WVerumtamen à\nquod pervénimus, ut idem Sapiámus, et in eádem permaneámus régula.\n— r—",
+ "chars": 2501,
+ "word_count": 386,
+ "mean_conf": 88.3,
+ "weak_pct": 8.81,
+ "weak_words": [
+  [
+   39.2,
+   "pcena,"
+  ],
+  [
+   25.5,
+   "Stigma-"
+  ],
+  [
+   42.2,
+   "qua"
+  ],
+  [
+   51.0,
+   "alacritàte"
+  ],
+  [
+   63.2,
+   "páu-"
+  ],
+  [
+   68.3,
+   "hümili"
+  ],
+  [
+   58.5,
+   "reli-"
+  ],
+  [
+   0.0,
+   "moribus"
+  ],
+  [
+   66.8,
+   "diccésis"
+  ],
+  [
+   69.2,
+   "Cremonénsis"
+  ],
+  [
+   9.7,
+   "prophetíz,"
+  ],
+  [
+   38.5,
+   "caeléstium"
+  ],
+  [
+   0.0,
+   "celátis"
+  ],
+  [
+   58.2,
+   "Décimu"
+  ],
+  [
+   66.7,
+   "approbávit,"
+  ],
+  [
+   43.3,
+   "a»"
+  ],
+  [
+   20.1,
+   "Org;"
+  ],
+  [
+   60.6,
+   "celebrarétur"
+  ],
+  [
+   46.7,
+   "concé."
+  ],
+  [
+   62.7,
+   "Sj."
+  ],
+  [
+   60.5,
+   "czelórum"
+  ],
+  [
+   55.0,
+   "non"
+  ],
+  [
+   20.3,
+   "Epistola"
+  ],
+  [
+   0.0,
+   "Philippenses."
+  ],
+  [
+   68.8,
+   "5."
+  ],
+  [
+   9.2,
+   "àrbi-"
+  ],
+  [
+   64.9,
+   "comprehendísse.Unum"
+  ],
+  [
+   48.8,
+   "|"
+  ],
+  [
+   67.1,
+   "supérne"
+  ],
+  [
+   45.3,
+   "su-"
+  ],
+  [
+   65.5,
+   "à"
+  ],
+  [
+   53.0,
+   "Sa-"
+  ],
+  [
+   69.7,
+   "eádem"
+  ],
+  [
+   30.8,
+   "r—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 108,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "22 DOMINICA\n\nHymnus.\nUSTRIS sex qui jam peráctis\nTempus implens córporis,\nSe volénte natus ad hoc,\nPassióni déditus,\nAgnus in crucis levátur\nImmolándus stípite.\nHic acétum, fel, arundo,\nSpina, clavi, láncea :\nMite corpus perforátur,\nSanguis, unda prófluit :\nTerra, pontus, astra, mundus,\nQuo lavántur flumine !\nCRux fidélis, inte. ^mnes\nArbor una nóbilis :\nNulla silva talem profert\nFronde, flore, gérmine :\nDulce lignum, dulces clavos,\nDulce pondus sustinet.\nFLECTE ramos arbor alta,\nTensa laxa víscera,\nEtrigor lentéscat ille,\nQuem dedit nativitas,\nUt supérni membra Regis\nMiti tendas stipite.\nSOLA digna tu fuisti\nFerre saecli prétium,\nAtque portum præparáre\nNauta mundo náufrago :\nQuem sacer cruor perunxit\nFusus Agni córpore.\nGLoR1A et honor Deo\nUsquequáque altissimo,\nUna Patri, Filióque,\nInclyto Paráclito :\nCui laus est et potéstas\nPer ætérna secula. Amen.\nV.Eripe me de inimícis meis\nDeus meus. R.. Et ab insurgéntibus in me libera me.\n\nDOMINICA IN ALPIS\nET QUATUOR DOMINICIS\nPROXIME SEQUENTIBUS :\nCapitulum. Rom. 6.\nApi A resurgens ex mórAN tuis jam non móritur, mors\nilli ultra non dominábitur.\nAD LAUDES.\n\nQuod enim mórtuus est peccá.\nto, mórtuus est semel : quod\nautem vivit, vivit Deo.\n\nHymnus.\n\nERMONE blando Angelus\n\nPrædixit muliéribus :\n\nIn Galilaea Dóminus\nVidéndus est quantócius.\n\nILiz£, dum pergunt cóncitze\nApóstolis hoc dícere,\nVidéntes eum vivere,\nOsculántur pedes Dómini.\n\nQvo ágnito, discípuli\nIn Galilaeam própere\nPergunt, vidére fáciem\nDesiderátam Dómini.\n\nCLARO Pascháli gáudio\nSol mundo nitet rádio,\n\nCum Christum jam Apóstoli\nVisu cernunt corpóreo.\n\nOSTENSA sibi vulnera,\n\nIn Christi carne fulgida,\nResurrexísse Dóminum\nVoce faténtur publica.\n\nREx Christe clementissime\nTu corda nostra pósside :\nUt tibi laudes débitas\nReddámus omni témpore.\n\nQuASUMUS, Auctor óm-\n\nnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\n\nGLoniA tibi Dómine,\n\nQui surrexísti a mórtuis,\n\nCum Patre et sancto Spíritu,\n\nJn sempitérna saecula.\nAmen.\n\n* Istæ duæ Strophae dicantur\nin fine omnium Hymnorum\nejusdem metri usque ad j. Vesperas Ascensionis Domini, niSi aliter notetur.\n\nV. Gavísi sunt discipuli, al-\n\nleluia. E. Viso Dómino, alleluia.\n\nP —",
+ "chars": 2179,
+ "word_count": 336,
+ "mean_conf": 89.25,
+ "weak_pct": 6.55,
+ "weak_words": [
+  [
+   52.3,
+   "stipite."
+  ],
+  [
+   38.7,
+   "saecli"
+  ],
+  [
+   6.0,
+   "GLoR1A"
+  ],
+  [
+   9.4,
+   "secula."
+  ],
+  [
+   0.0,
+   "R.."
+  ],
+  [
+   25.7,
+   "ALPIS"
+  ],
+  [
+   45.6,
+   "Api"
+  ],
+  [
+   34.6,
+   "A"
+  ],
+  [
+   69.7,
+   "AN"
+  ],
+  [
+   69.7,
+   "tuis"
+  ],
+  [
+   56.1,
+   "quantócius."
+  ],
+  [
+   19.8,
+   "ILiz£,"
+  ],
+  [
+   36.1,
+   "vivere,"
+  ],
+  [
+   58.2,
+   "pósside"
+  ],
+  [
+   30.4,
+   "QuASUMUS,"
+  ],
+  [
+   58.0,
+   "GLoniA"
+  ],
+  [
+   49.9,
+   "Istze"
+  ],
+  [
+   27.2,
+   "Strophae"
+  ],
+  [
+   13.2,
+   "discipuli,"
+  ],
+  [
+   45.8,
+   "lelüia."
+  ],
+  [
+   53.6,
+   "lelüia."
+  ],
+  [
+   0.0,
+   "P"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.94
+}

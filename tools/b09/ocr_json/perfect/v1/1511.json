@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1511,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "BENEDICTIONES FRATE\n\n— . .\nsne Pater noster., Vicarius\nPrioris Provincialis, si non est\nelectus, alias Prior Conventualis qui primum locum tenet,\ndicat legendo :\n. Confírma hoc Deus, quod\n\noperátus es in nobis. Hh. A\ntemplo sancto tuo, quod est in\nerusalem.\n\nDóminus vobíscum. Ey Et\ncum spíritu tuo.\n\nOrémus. Oratio.\nNCEDE, quaesumus omnípotens Deus : ut fámulum\ntuum, quem ad régimen animárum nostrárum elégimus,\ndono tuæ grátiae prosequáris;\nut te largiénte, cum ipsa nostra electióne tibi placeámus.\nPer Christum Dóminum nostrum. R'. Amen.\nDeinde dicat Y. Adjutórium\nnostrum in nómine Dómini.\nk. Qui fecit celum et terram.\nEt sic discedant Fratres, nisi\nPrior vel Electus, si est præsens, voluerit eos retinere.\n\nIIl. IN ELECTIONE PRIORIS\nCONVENTUALIS.\n\nCompleta Missa de Spiritu\nsancto, antequam procedatur\nad electionem, fiat invocatio\nSpiritus sancti, sicut de electione Magistri Ordinis dictum\nest. Completa vero electione,\nFratribus convocatis ad Capitulum, recitatoquc processu\nbreviter, dicatur legendo Psalmus Laudáte Dóminum omnes\ngentes. dextro Choro dicente\nprimum Versum; deinde Glória\nPatri.\n\nPostea qui tenet. Capitulum\ndicat Y. Adjutórium nostrum\nin nómine Dómini. K. Qui fecit\ncaelum et terram.\nRUM ITINERANTIUM. — 205*\n\nBENEDICTIONES\nFRATRUM ITINERANTIUM.\n\n1. BENEDICTIO\nFRATRUM EGREDIENTIUM.\nFratres itinerare volentes ac-\n\ncipiant Benedictionem a Przelato, aut ab aliquo Sacerdote\nhoc modo. Prostratis Fratribus iter acturis in modum venize in Choro, vel ante aliquod\n\nAltare, vel ante Crucifixum in\n\nCapitulo, Sacerdos qui daturus\nest Benedictionem incipiat\n\nPsalmum Levávi óculos meos\n\nin montes., et qui astant eum\n\nprosequantur hoc modo, quod\n\nSacerdos solus dicat unum\n\nVersum, et omnes astantes di-\n\ncant alium.\n\nPsalmus 129.\nEVAVI Óculos meos in montes, * unde véniet auxilium mihi.\nAuxilium meum a Dómino, *\nqui fecit caelum et terram.\nNon det in commotiónem pedem tuum : * neque dormitet qui custódit te.\nEcce non dormitábit neque\ndórrniet, * qui custódit Israel.\nDóminus custódit te, Dóminus protéctio tua, * super manum déxteram tuam.\nPer diem sol non uret te : *\nneque luna per noctem.\n\nDóminus custódit te ab omni\nmalo : * custódiat ánimam\ntuam Dóminus.\n\nDóminus custódiat intróitum\ntuum, et éxitum tuum : * ex\nhoc nunc et usque in saeculum.\n\nGlória Patri.. Sicuterat... |.\nDicaturabomnibus E yrieeléi-\nson. Christe eléison. Kyrie eléit|son. Pater noster. secreto. Et\n\nsubjungat Sacerdos prædictus:",
+ "chars": 2433,
+ "word_count": 391,
+ "mean_conf": 90.36,
+ "weak_pct": 7.16,
+ "weak_words": [
+  [
+   49.4,
+   "—"
+  ],
+  [
+   58.5,
+   "noster.,"
+  ],
+  [
+   35.8,
+   "."
+  ],
+  [
+   35.7,
+   "Hh."
+  ],
+  [
+   57.7,
+   "Ey"
+  ],
+  [
+   0.0,
+   "quaesumus"
+  ],
+  [
+   69.7,
+   "omní-"
+  ],
+  [
+   43.3,
+   "grátiae"
+  ],
+  [
+   6.2,
+   "R'."
+  ],
+  [
+   41.0,
+   "celum"
+  ],
+  [
+   61.3,
+   "przes-"
+  ],
+  [
+   64.1,
+   "IIl."
+  ],
+  [
+   33.0,
+   "PRIORIS"
+  ],
+  [
+   68.2,
+   "recitatoquc"
+  ],
+  [
+   39.9,
+   "processu"
+  ],
+  [
+   67.6,
+   "tenet."
+  ],
+  [
+   38.8,
+   "K."
+  ],
+  [
+   62.7,
+   "caelum"
+  ],
+  [
+   63.2,
+   "—"
+  ],
+  [
+   68.5,
+   "129."
+  ],
+  [
+   5.1,
+   "caelum"
+  ],
+  [
+   3.4,
+   "dormi-"
+  ],
+  [
+   43.0,
+   "dórrniet,"
+  ],
+  [
+   52.8,
+   "|"
+  ],
+  [
+   15.0,
+   "saeculum."
+  ],
+  [
+   60.9,
+   "Dicaturabomnibus"
+  ],
+  [
+   60.9,
+   "E"
+  ],
+  [
+   63.8,
+   "son."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

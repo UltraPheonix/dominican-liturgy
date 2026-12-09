@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1043,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "l^ mx VII. MARTII. S. T\n\ntis óculo, celsa novit mystéria,\nceli doctus oráculo. — Qui]\nnitens pudicitia.\n\nLectio ix.\n\nOLITE putáre quóniam\n\nveni Sólvere Legem aut|\nProphétas : non veni sólvere, |.\nsed adimplére. Sive quod de\nse per álios prophetáta com-\npléverit : sive quod ea, quæ\nante, propter infirmitátem audiéntium, rudia et imperfécta\nfuerant,sua praedicatióne compléverit, iram tollens, et vicem\ntaliónis excludens, et occultam in mente concupiscéntiam\ndamnans. Donec tránseat caelum et terra. Promittuntur nobis caeli novi et terra nova,\nque facturus est Dóminus\nDeus. Si ergo nova creánda\nsunt, consequénter vétera\ntransitura.\n\nN. ix. Sertum gestans cum\ntorque duplici, cappa gemmis\nornata cérnitur : ex moníli fulgóris cælici lux emíssa mundo\ndiffunditur : * Augustinus Fratri sic lóquitur. Y. Thomas\nmihi par est in glória, virgináli\npraestans munditia. — Augustínus Fratri sic lóquitur. Glória. Augustínus Fratri sic lóQuitur,\n\nAnte Laudes Y. Ora pro nobis beáte Thoma. H.Ut digni efficiámur promissiónibus\nChristi.\n\nAD LAUDES\nET PER HORAS ANTIPHONæ.\n\n1. Adest dies lætítiae, quo\nhomas Doctor ínclytus fit\nCvis cæli curiæ, bina coróna\npraeditus, Psalmus Dóminus\nTCgnávit. cum ceteris, pag. 17.\n\n2. Aurum sub terra tégitur,\net lucérna sub módio : sed\nvirtus Dei cérnitur miraculórum rádio.\n\n3. Alma mater Ecclésia, Christi fundáta sánguine, sceptra\nconscéndit grándia, novi Doctóris lumine.\n\n4. Pressus vi dazemónii cito\nliberátur : raptu mersus fluvii\nvitæ restaurátur.\n\n5. Tumor gule péllitur, leprósus mundátur, caeco lumen\nrédditur, claudo gressus datur.\n\nCapitulum. Eccli. 45.\nLEGIT *um Dóminus ex\nomni carne, et dedit illi\n\ncoram praecépta, et legem\nvitæ et disciplínae, docére Jacob testaméntum suum, et judícia sua Israel.\n\nHymnus.\nAUDA mater Ecclésia\nThomæ felícem éxitum,\nQui pervénit ad gáudia\nPer verbi vitae méritum.\nFossa Nova tunc siuscipit\nThecam thesáuri grátiæ,\nCum Christus Thomam éfficit\nHerédem regni glória.\nMANENS doctrínæ véritas,\nEt funeris intégritas,\nMira fragrans suávitas,\nægris colláta sánitas\nMoNsTRAT hunc dignum\nláudibus\nTerrae, ponto, et superis :\nNos juvet suis précibus,\nDeo comméndet méritis.\nLAUus Patri sit ac Génito,\nSimulque sancto Flámini,\nQui sancti Thomæ mérito\nNos celi jungat ágmini.\nAmen.\ny. Justus germinábit sicut\nlilium. R. Et florébit in ætérnum ante Dóminum.\n\n—",
+ "chars": 2324,
+ "word_count": 376,
+ "mean_conf": 88.12,
+ "weak_pct": 7.98,
+ "weak_words": [
+  [
+   50.4,
+   "mx"
+  ],
+  [
+   39.0,
+   "Qui]"
+  ],
+  [
+   60.8,
+   "|."
+  ],
+  [
+   16.9,
+   "rüdia"
+  ],
+  [
+   63.6,
+   "occul-"
+  ],
+  [
+   33.9,
+   "vétera"
+  ],
+  [
+   42.0,
+   "N."
+  ],
+  [
+   62.7,
+   "moníli"
+  ],
+  [
+   48.9,
+   "Augustinus"
+  ],
+  [
+   22.8,
+   "praestans"
+  ],
+  [
+   0.0,
+   "munditia."
+  ],
+  [
+   0.0,
+   "H.Ut"
+  ],
+  [
+   59.3,
+   "gni"
+  ],
+  [
+   0.0,
+   "lztítiae,"
+  ],
+  [
+   67.0,
+   "cürize,"
+  ],
+  [
+   38.9,
+   "TCgnávit."
+  ],
+  [
+   17.7,
+   "dazemónii"
+  ],
+  [
+   6.6,
+   "caeco"
+  ],
+  [
+   1.2,
+   "LEGIT"
+  ],
+  [
+   33.8,
+   "praecépta,"
+  ],
+  [
+   22.1,
+   "disciplínae,"
+  ],
+  [
+   2.1,
+   "vitae"
+  ],
+  [
+   37.7,
+   "siüscipit"
+  ],
+  [
+   0.9,
+   "glória."
+  ],
+  [
+   26.1,
+   "Terrae,"
+  ],
+  [
+   34.8,
+   "LAUus"
+  ],
+  [
+   31.6,
+   "Simülque"
+  ],
+  [
+   59.7,
+   "Nos"
+  ],
+  [
+   67.4,
+   "celi"
+  ],
+  [
+   62.2,
+   "lilium."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

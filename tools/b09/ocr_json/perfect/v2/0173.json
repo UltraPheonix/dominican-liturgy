@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 173,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "FERIA QUINTA\n\ntat : * quia calix in manu Dómini vini meri plenus misto,\n\nEt inclinávit ex hoc in hoc :\nverumtamen fæx ejus non est\nexinanita : * bibent omnes\npeccatóres terrae. .\n\nEgo autem annuntiabo in\nsæculum : * cantábo Deo Jacob.\n\nEt ómnia córnua peccatórum\nconfríngam : * et exaltabuntur córnua justi,\n\nPsalmus 75.\n\nOrUs in Judæa Deus : *in\nN Israel magnum nomen\nejus.\n\nEt factus est in pace locus\nejus : * et habitátio ejus in\nSion,\n\nIbi confrégit poténtias árcuum, * scutum, zládium, et\nbellum.\n\nIllàminans tu mirabiliter a\nmóntibus ætérnis : * turbáti\nsunt omnes insipiéntes corde,\n\nDormiérunt somnum suum: *\net nihil invenérunt omnes viri\ndivitiárum in mánibus suis.\n\nAb increpatióne tua Deus\nJacob * dormitavérunt qui\náscendérunt equos.\n\nTu terribilis es, et quis resistet tibi? * ex tunc ira tua.\n\nDe cælo audítum fecísti judícium ; * terra trémuit et quiévit,\n\nCum exsurgeret in judícium\nDeus, * ut salvos fáceret omnes mansuétos terræ.\n\nQuóniam cogitátio bóminis\nconfitébitur tibi : * et reliquiae\nCogitatiónis — diem — festum\nagent tibi.\n\nVovéte, et réddite Dómino\n\n\"CO vestro : * omnes qui in\ncircuitu ejus affértis munera.\n\nTerríbili et ei qui aufert spiAD MATUTINUM. 9r\n\nritum principum, * terribili\napud reges terræ.\nAna. In Israel magnum nomen ejus.\nPsalmus 76.\nOCE mea ad Dóminum clamávi : * voce mea ad\nDeum, et inténdit mihi.\n\nIn die tribulatiónis | meæ\nDeum exquisivi, mánibus meis\nnocte contra eum : * et non\nsum decéptus.\n\nRénuit —consolári — ánima\nmea, * memor fui Dei, et delectátus sum, et exercitátus\nsum : * et defécit spíritus\nmeus.\n\nAnticipavérunt vigilias óculi\nmei : * turbátus sum, et non\nsum locutus.\n\nCogitávi dies antiquos : *\net annos ætérnos in mente\nhábui.\n\nEt meditátus sum nocte cum\ncorde men, * et exercitábar, et\nscopébam spiritum meum.\n\nNumquid in ætérnum projiciet Deus ; * aut non appónet\nut complacítior sit adhuc?\n\nAut in finem misericórdiam\nsuam abscindet, * a generatióne in generatiónem ?\n\nAut  obliviscétur —miseréri\nDeus? * aut continébit in ira\nsua misericórdias suas?\n\nEt dixi : Nunc cceepi : * hæc\n\nmutátio déxterae Excélsi.\n\nMemor fui óperum Dómini: *\nquia memor ero ab inítio mirabilium tuórum,\n\nEt meditábor in ómnibus opéribus tuis : * et in adinventiónibus tuis exercébor.\n\nDeus in sancto via tua : $ quis\nDeus magnus sicut Deus noster? * tu es Deus qui facis mirabília.",
+ "chars": 2334,
+ "word_count": 426,
+ "mean_conf": 89.9,
+ "weak_pct": 7.04,
+ "weak_words": [
+  [
+   67.2,
+   "seeculum"
+  ],
+  [
+   54.3,
+   "OrUs"
+  ],
+  [
+   63.3,
+   "Sion,"
+  ],
+  [
+   60.3,
+   "Illàminans"
+  ],
+  [
+   35.1,
+   "áscendérunt"
+  ],
+  [
+   68.4,
+   "resi-"
+  ],
+  [
+   56.1,
+   "judí-"
+  ],
+  [
+   63.1,
+   ";"
+  ],
+  [
+   59.9,
+   "terrze."
+  ],
+  [
+   17.4,
+   "reliquiae"
+  ],
+  [
+   63.9,
+   "Cogitatiónis"
+  ],
+  [
+   63.9,
+   "—"
+  ],
+  [
+   52.0,
+   "\"CO"
+  ],
+  [
+   25.4,
+   "circüitu"
+  ],
+  [
+   53.8,
+   "spi-"
+  ],
+  [
+   68.1,
+   "9r"
+  ],
+  [
+   30.5,
+   "|"
+  ],
+  [
+   66.2,
+   "meze"
+  ],
+  [
+   15.2,
+   "—consolári"
+  ],
+  [
+   68.1,
+   "Cogitávi"
+  ],
+  [
+   67.1,
+   "antiquos"
+  ],
+  [
+   32.9,
+   "ztérnos"
+  ],
+  [
+   57.8,
+   "zetérnum"
+  ],
+  [
+   57.6,
+   ";"
+  ],
+  [
+   68.6,
+   "—miseréri"
+  ],
+  [
+   41.8,
+   "cceepi"
+  ],
+  [
+   54.6,
+   "déxterae"
+  ],
+  [
+   55.6,
+   "Excélsi."
+  ],
+  [
+   28.8,
+   "in"
+  ],
+  [
+   28.8,
+   "sancto"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

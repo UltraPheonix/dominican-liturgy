@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 545,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "RÀ pu\nFEKIA VI. IN\n\nPsalmus 142.\nDomine exáudi oratiónem\nmeam : $ áuribus pércipe\nobsecratiónem meam in veritáte tua : * exáudi me in tua\njustitia. — ia\n\nEt non intres in judicium\n\ncum servo tuo : * quia non\njustificábitur in conspéctu tuo\n\nomnis vivens.\n\nQuia persecutus est inimicus\n\nánimam meam : * humiliàvit\n\nin terra vitàm meam,\n\nCollocávit me in obscuris\n\nsicut. mórtuos seculi : * et\n\nanxiátus est super me spiritus\nmeus, in me turbátum est cor\nmeum.\n\nMemor fui diérum antiquó-\n\nrum, * meditátus sum in ómni-\n\nbus opéribus tuis : * in factis\nmánuum tuárum meditábar.\n\nExpándi manus meas ad te : *\n\nánima mea sicut terra sine\n\naqua tibi :\n\nVelóciter exáudi me Dómi-\n\nne : * defécit spiritus meus.\n\nNon avértas fáciem tuam à\n\nme: * et similis ero descen-\n\ndéntibus in lacum.\n\nAuditam fac mihi mane mi-\nsericórdiam tuam : * quia in\nt* sperávi,\n\nNotam fac mihi viam, in qua\n\nambulem : * quia ad te levávi\nánimam meam.\n\nEripe me de inimícis meis\n\nDómine, ad te confugi : * doce\n\nme fácere voluntátem tuam,\n\nquia Deus meus es tu.\n\nSpiritus tuus bonus deducet\n\nme in terram rectam : * pro-\n\nPter nomen tuum Dómine vi-\nVificábis me, in æquitáte tua.\n\nEduces de tribulatióne áni-\n\nmam meam : * et in misericór-\n\nliatua dispérdesinimicosmeos.\n\nEt perdes omnes, qui tribu-\n\nlant ánimam meam : * quóniam ego servus tuus sum.\n\nAna. Ánxiátus est in me spíritus meus, in me turbátum\nest cor meum.\n\nPsalmus 62.\nD Deus meus * ad te de\nluce vígilo.\n\nSitivit in te ánima mea, *\nquam multipliciter tibi caro\nmea,\n\nIn terra desérta, et ínvia, et\ninaquósa : * sic in sancto appárui tibi, * ut vidérem virtutem\ntuam, et glóriam tuam.\n\nQuóniam mélior est misericórdia tua super vitas : * lábia\nmea laudábunt te.\n\nSic benedicam te in vita\nmea : * et in nómine tuo levábo\nmanus meas.\n\nSicut ádipe et pinguédine\nrepleátur ánima mea : * et lábiis exsultatiónis laudábit os\nmeum.\n\nSi memor fui tui super stratum meum, £ in matutinis\nmeditábor in te : * quia fuisti\nadjutor meus.\n\nEt in velaménto alárum tuárum exsultábo, * adhæsit ánima mea post te : * me suscépit\ndéxtera tua.\n\nIpsi vero in vanum quæsiérunt ánimam meam, £ introíbunt in inferióra terræ : *\ntradéntur in manus gládii,\npartes vulpium erunt.\n\nRex vero lætábitur in Deo, *\nlaudabuntur omnes qui jurant\nin eo : * quia obstructum est\nos loquéntium iníqua.\n\nPsalmus 66.\nDeus misereátur nostri, et\nbenedicat nobis : * illáminet vultum suum super nos,\net misereátur nostri.",
+ "chars": 2411,
+ "word_count": 456,
+ "mean_conf": 90.05,
+ "weak_pct": 6.58,
+ "weak_words": [
+  [
+   23.3,
+   "RÀ"
+  ],
+  [
+   44.2,
+   "pu"
+  ],
+  [
+   66.7,
+   "$"
+  ],
+  [
+   55.5,
+   "ia"
+  ],
+  [
+   29.5,
+   "vitàm"
+  ],
+  [
+   61.6,
+   "obscüris"
+  ],
+  [
+   64.9,
+   "seculi"
+  ],
+  [
+   63.9,
+   "meus,"
+  ],
+  [
+   63.9,
+   "in"
+  ],
+  [
+   61.7,
+   "meditábar."
+  ],
+  [
+   53.9,
+   "Velóciter"
+  ],
+  [
+   43.9,
+   "Auditam"
+  ],
+  [
+   47.3,
+   "t€"
+  ],
+  [
+   42.6,
+   "ánimam"
+  ],
+  [
+   60.7,
+   "me"
+  ],
+  [
+   43.1,
+   "Pter"
+  ],
+  [
+   63.7,
+   "zequitáte"
+  ],
+  [
+   60.6,
+   "tribu-"
+  ],
+  [
+   64.3,
+   "|"
+  ],
+  [
+   55.3,
+   "D"
+  ],
+  [
+   54.9,
+   "£"
+  ],
+  [
+   60.6,
+   "exsultábo,"
+  ],
+  [
+   49.5,
+   "quze-"
+  ],
+  [
+   54.2,
+   "meam,"
+  ],
+  [
+   33.5,
+   "£"
+  ],
+  [
+   60.8,
+   "troíbunt"
+  ],
+  [
+   68.1,
+   "gládii,"
+  ],
+  [
+   25.9,
+   "lzetábitur"
+  ],
+  [
+   34.8,
+   "benedicat"
+  ],
+  [
+   55.9,
+   "illá-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

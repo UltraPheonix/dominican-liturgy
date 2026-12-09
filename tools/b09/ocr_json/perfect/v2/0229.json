@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 229,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "MODUS TERMIM\n\npotens est : * et sanctum nomen ejus.\n\nEt misericórdia ejus a progénie in progénies * timéntibus\neum.\n\nFecit poténtiam in bráchio\nsuo: * dispérsit supérbos mente\ncordis sui.\n\nDepósuit poténtes de sede, *\net exaltávit humiles.\n\nEsuriéntes implévit bonis : *\net divites dimísit inánes.\n\nSuscépit — Israel — puerum\nsuum, * recordátus misericórdiae suae,\n\nSicut locutus est ad patres\n\nnostros, * Abraham, et sémini\nejus in sæcula.\n\nRepetita post Canticum Antiphona, dicatur Oratio quæ in|\nFesto signata fuerit.\n\nMODUS TERMINANDI HORAS\nEXCEPTO COMPLETORIO.\n\nDicto post Orationemseu Oraliones Dóminus vobiscum. et\nBenedicámus Dómino., si immediate non sequitur alia Horà, aut Missa conventualis, aut\nOfficium Defunctorum, subditur ; Fidélium ánimæ per misericórdiam Dei requiéscant in\npace. NW. Amon. Pater noster.\nsecreto; deinde :\n\nAna. Salve Regína, mater\nmisericordiae ; vita, dulcédo et |:\nspes nostra, salve. Ad te clamámus éxsules fílii Hevae, Ad\nt* suspirámus geméntes et flentes in hac lacrimárum valle.\nEia ergo advocáta nostra, illos\ntuos misericórdes óculos ad\nnos convérte; et Jesum benedictum fructum ' ventris tui\nnobis post hoc exsílium ostén-\n\nluz\n\nde. O clemens, o pia, o dulcis\nVirgo María.\n\nAna. Pie Pater Dominice,\ntuórum memor óperum, sta\ncoram summo Judice pro tuo\nccetu páuperum,\n\nX. Post partum Virgo invioláta permansisti. Ey. Dei Génitrix intercéde pro nobis.\n\nX. Ora pro nobis beàáte Pater\nDominice. E. Ut digni efficiámur promissiónibus Christi,\n\n*X. Fiat pax in virtute tua.\nly. Et abundánua in turribus\ntuis.\n\nDóminus vobiscum. HN. Et\ncum spíritu tuo.\n\nOrémus,\n\nROTEGE Dómine fámulos\nE tuossubsidiis pacis : et beáte Maríæ semper Virginis patrociniis confidéntes a cunctis\nhóstibus redde securos.\n\nConcede, quaesumus ormni-\n\npotens Deus : ut qui peccatórum nostrórum pónderc\nprémimur, beáti Domínici Confessóris tui, Patris nostri, patrocínio sublevémur.\n\nCCLESLE tue, quasumus\n\nDómine, preces placátus\nadmítte : ut destructis adversitátibus et erróribus univérsis,\nsecura tibi sérviat libertáte ; et\npacem tuam nostris concéde\ntempóribus. Per Christum Dàminum nostrum. Rr. Amen. Pater noster, secreto,\n\nDicatur etiam Fidélium. cum\nPater noster., Antiphonis, VY.\net Orationibus supra positis,\npost Missam conventualem,\nquando non sequitur Hora dicenda, nisi post Missam Defunctorum.",
+ "chars": 2321,
+ "word_count": 377,
+ "mean_conf": 87.64,
+ "weak_pct": 9.81,
+ "weak_words": [
+  [
+   42.9,
+   "TERMIM"
+  ],
+  [
+   63.4,
+   ":"
+  ],
+  [
+   59.9,
+   "progé-"
+  ],
+  [
+   47.0,
+   "hümiles."
+  ],
+  [
+   64.6,
+   "Israel"
+  ],
+  [
+   64.3,
+   "—"
+  ],
+  [
+   62.8,
+   "|"
+  ],
+  [
+   31.5,
+   "Orationemseu"
+  ],
+  [
+   31.5,
+   "Ora-"
+  ],
+  [
+   63.5,
+   "ánim:e"
+  ],
+  [
+   20.5,
+   "NW."
+  ],
+  [
+   41.1,
+   "Amon."
+  ],
+  [
+   68.5,
+   "|"
+  ],
+  [
+   11.4,
+   "misericordiae"
+  ],
+  [
+   53.9,
+   "Hevae,"
+  ],
+  [
+   65.6,
+   "t€"
+  ],
+  [
+   58.5,
+   "nos"
+  ],
+  [
+   50.7,
+   "'"
+  ],
+  [
+   14.6,
+   "luz"
+  ],
+  [
+   51.1,
+   "summo"
+  ],
+  [
+   0.0,
+   "X."
+  ],
+  [
+   0.0,
+   "Post"
+  ],
+  [
+   69.4,
+   "X."
+  ],
+  [
+   29.4,
+   "beàáte"
+  ],
+  [
+   33.0,
+   "E."
+  ],
+  [
+   69.6,
+   "*X."
+  ],
+  [
+   56.5,
+   "ly."
+  ],
+  [
+   23.5,
+   "HN."
+  ],
+  [
+   26.4,
+   "E"
+  ],
+  [
+   64.9,
+   "te"
+  ],
+  [
+   39.7,
+   "Maríze"
+  ],
+  [
+   59.1,
+   "ormni-"
+  ],
+  [
+   57.6,
+   "pónderc"
+  ],
+  [
+   44.6,
+   "tue,"
+  ],
+  [
+   56.7,
+   "quasumus"
+  ],
+  [
+   28.7,
+   "secura"
+  ],
+  [
+   59.8,
+   "VY."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1414,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "IO8* COMMUNE UNIUS NEC\n\nAstitit regina a dextris tuis in\nvestítu deauráto: * circumdata\nvarietáte.\n\nAudi filia, et vide, et inclína\naurem tuam : * et oblivíscere\npópulum tuum, et domum patris tui.\n\nEt concupíscet rex decórem\ntuum : * quóniam ipse est Dóminus Deus tuus, et adorábunt\neum.\n\nEt filiæ Tyri in munéribus *\nvultum tuum deprecabuntur :\nomnes divites plebis.\n\nOmnis glória ejus fíliæ regis\nab intus, * in fímbriis áureis\ncircumamícta varicetátibus. —\n\nAdducéntur regi vírgines post\neam : * próxima ejus afferéntur tibi.\n\nAfferéntur in lætítia et exsultatióne : * adducéntur in templum regis.\n\nPro pátribus tuis nati sunt\ntibi filii : * constítues eos príncipes super omnem terram,\n\nMémores erunt nóminis tui *\nin omni generatióne et generatiónem.\n\nProptérea pópuli confitebuntur tibi in ætérnum : * et in\nseculum sæculi.\n\nAfa, Spécie tua et pulchritudine tua inténde, próspere\nprocéde, et regna.\n\nPsalmus 45.\n\nDeus noster refugium, et\n\nvirtus : * adjutor in tribulatiónibus, quce invenérunt nos\nnimis.\n\nProptérea nontimébimusdum\nturbábitur terra : * et transferéntur montes in cor maris.\n\nSonuérunt, et turbátæ sunt\naqua eórum : * conturbáti\nsunt montes in fortitudine ejus.\n\nFluminis impetus lætíficat ci-\n\nVIRGINIS NEC MARTYRIS.\n\nvitátem Dei : * sanctificávit\ntabernáculum suum Altíssimus.\n\nDeus in médio ejus, non com.\nmovébitur : * adjuvábit eam\nDeus mane diluculo.\n\nConturbátæ sunt gentes, et\ninclináta sunt regna : * dedit\nvocem suam, mota est terra.\n\nDóminus  virtutum  nobís.\ncum : * suscéptor noster Deus\nJacob.\n\nVenite, et vidéte ópera Dó.\nmini, $ qua pósuit prodigia\nsuper terram : * áuferens bella\nusque ad finem terræ.\n\nArcum cónteret, et confrínget\narma : * et scuta combuuret\nigni :\n\nVacáte, et vidéte quóniam\nego sum Deus : * exaltábor in\ngéntibus, et exaltábor in terra.\n\nDóminus virtutum — nobíscum : * suscéptor noster Deus\nJacob.\n\nAna. Adjuvábit eam Deus\nvultu suo : Deus in médio ejus,\nnon commovébitur.\n\nPsalmus 86.\n\nTnaNENTA ejus in móntibus sanctis : * diligit Dóminus portas Sion super ómnia\ntabernácula Jacob.\n\nGloriósa dicta sunt de te, *\ncívitas Dei.\n\nMemor ero Rahab, et Babylónis * sciéntium me.\n\nEcce alienígenæ et Tyrus, et\npópulus æthiopum, * hi fuérunt illic,\n\nNumquid Sion dicet: Homo,*\net homo natus est in ea : *\net ipse fundávit eam Altíssimus? \"\n\nDóminus narrábit in scripturis populórum, et príncipum :*\nhorum, qui fuérunt in ea.",
+ "chars": 2378,
+ "word_count": 409,
+ "mean_conf": 89.37,
+ "weak_pct": 7.58,
+ "weak_words": [
+  [
+   26.1,
+   "NEC"
+  ],
+  [
+   62.8,
+   ":"
+  ],
+  [
+   62.9,
+   "filize"
+  ],
+  [
+   18.7,
+   "varicetátibus."
+  ],
+  [
+   65.1,
+   "—"
+  ],
+  [
+   2.8,
+   "próxima"
+  ],
+  [
+   22.7,
+   "filii"
+  ],
+  [
+   30.6,
+   "seculum"
+  ],
+  [
+   55.5,
+   "szeculi."
+  ],
+  [
+   61.0,
+   "Afa,"
+  ],
+  [
+   33.9,
+   "quce"
+  ],
+  [
+   57.1,
+   "turbátze"
+  ],
+  [
+   46.9,
+   "Flüminis"
+  ],
+  [
+   11.4,
+   "impetus"
+  ],
+  [
+   47.0,
+   "—————"
+  ],
+  [
+   0.0,
+   "MARTYRIS."
+  ],
+  [
+   27.9,
+   "——"
+  ],
+  [
+   66.4,
+   " virtütum"
+  ],
+  [
+   66.4,
+   " nobís."
+  ],
+  [
+   67.6,
+   "qua"
+  ],
+  [
+   28.7,
+   "prodigia"
+  ],
+  [
+   68.5,
+   "terrze."
+  ],
+  [
+   39.3,
+   "combuüret"
+  ],
+  [
+   57.0,
+   "virtütum"
+  ],
+  [
+   28.6,
+   "—"
+  ],
+  [
+   40.8,
+   "commovébitur."
+  ],
+  [
+   0.0,
+   "TnaNENTA"
+  ],
+  [
+   65.2,
+   "ZEthiopum,"
+  ],
+  [
+   9.0,
+   "\""
+  ],
+  [
+   45.5,
+   "Dóminus"
+  ],
+  [
+   69.5,
+   ":*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

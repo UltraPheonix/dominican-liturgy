@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 655,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DOMINICA IN FRA OCTAYV\n\nPóntifex Máximus ex sacrae\nRítuum Congregatiónis consulto probávit, atque ut beáti\nMarci festum cum Officio et\nMissa in toto Predicatórum\nOrdine, nec non in dicecési\nMutinénsi et Nonantulána\ncelebrarétur benigne concéssit.\nIN III. NOCTURNO\n\nHomilia in Evangelium Sint\nlumbi. de Communi unius\nConfessoris non Pontificis,\npa &. 83*\n\nIn Laudibus Memoria SS.Processi et Martiniani Martyrum.\nOratio.\n\nDeus, qui nos sanctórum\nD uaityrim tuórum  Procéssi et Martiniáni confessiónibus gloriósis circumdas et\nprétegis : da nobis et eórum\nimitatióne proficere, et intercessióne gaudére. Per.\n\nDOMINICA INFRA OCTAVAM\nSS, PETRI ET PAULI.\n\nDie iv. Julii, si Dominica fuerit, hoc mode fiat Officium :\n\nAD MATUTINUM.\nInvitatorium. Gaudéte et\nexsultáte, * Quia nómina vestra scripta sunt in caelis.\nHymnus.\nAT luce et decóre róseo,\nLux lucis, omne perfudiísti\nseculum,\nDécorans caelos inclyto martyrio\nHac sacra die, quæ dat reis\nvéniam,\nJaxrrog caeli, Doctor orbis\npáriter,\n\nudices scecli, vera mundi lumina,\n\nPer crucem alter, alter ense\n\ntriumphans,\n\nVitæ senátum laureáti póssident. :\nSir  Trinitáti sempitérna\nglória,\n\nHonor, potéstas, atque jubilátio,\n\nIn unitáte, cui manet impérium,\n\nEx tunc, et modo, per «etérna\nsgecula. Amen.\n\n* In tribus Nocturnis Psalmi, Antiphonæ et Versiculi\nde Communi Apostolorum,\npag. 25*. et sequentibus; cetera ut infra,\n\nIN I. NOCTURNO.\n\nLectiones de Apostolo ex secundo Nocturno Dominice\noccurrentis.\n\nEj. j. Ecce ego mitto vos sicut\noves in médio lupórum, dicit\nDóminus : * Estóte ergo prudéntes sicut serpéntes, et simplices sicut columbæ. Y. Tradent enim vos in conciliis, et\nin synagógis suis flagellábunt\n\nvos. — Estóte ergo prudéntes.\n\nE. i. Tollite jugum meum\nsuper vos, dicit Dóminus, et\ndíscite a me quia mitis sum et\nhámilis corde : * Jugum enim\nmeum suáve est, et onus meum\nleve. Y. Et inveniétis réquiem\nanimábus vestris, — Jugum\nenim meum.\n\nHR. ijj Dum stetéritis ante\nreges et praesides, nolite cogitáre quómodo, aut quid loquámini : * Dábitur enim vobis\nin illa hora quid loquámini.\nY. Non enim vos estis qui lo-\n\nquímini, sed Spiritus Patris\nvestri qui lóquitur in vobis. —\nDábitur enim vobis, Glória.\nDábitur enim vobis.",
+ "chars": 2184,
+ "word_count": 368,
+ "mean_conf": 88.12,
+ "weak_pct": 9.51,
+ "weak_words": [
+  [
+   50.6,
+   "OCTAYV"
+  ],
+  [
+   55.6,
+   "sacrae"
+  ],
+  [
+   69.9,
+   "beáti"
+  ],
+  [
+   33.2,
+   "Nonantulána"
+  ],
+  [
+   61.3,
+   "&."
+  ],
+  [
+   64.5,
+   "83*"
+  ],
+  [
+   25.2,
+   "uaityrim"
+  ],
+  [
+   62.7,
+   "tuórum"
+  ],
+  [
+   69.6,
+   " Pro-"
+  ],
+  [
+   62.9,
+   "imitatióne"
+  ],
+  [
+   29.5,
+   "Julii,"
+  ],
+  [
+   66.5,
+   "Gaudéte"
+  ],
+  [
+   68.1,
+   "et"
+  ],
+  [
+   57.7,
+   "caelis."
+  ],
+  [
+   2.4,
+   "AT"
+  ],
+  [
+   40.9,
+   "quze"
+  ],
+  [
+   0.0,
+   "Jaxrrog"
+  ],
+  [
+   28.7,
+   "caeli,"
+  ],
+  [
+   43.7,
+   "scecli,"
+  ],
+  [
+   66.5,
+   "vera"
+  ],
+  [
+   22.9,
+   ":"
+  ],
+  [
+   56.8,
+   "Sir"
+  ],
+  [
+   53.4,
+   " Trinitáti"
+  ],
+  [
+   53.4,
+   "sempitérna"
+  ],
+  [
+   62.6,
+   "«etérna"
+  ],
+  [
+   45.9,
+   "sgecula."
+  ],
+  [
+   57.3,
+   "Antiphonz"
+  ],
+  [
+   55.7,
+   "Nocturno"
+  ],
+  [
+   0.0,
+   "Dominice"
+  ],
+  [
+   51.6,
+   "Ej."
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   0.0,
+   "vos."
+  ],
+  [
+   62.7,
+   "hámilis"
+  ],
+  [
+   64.1,
+   "HR."
+  ],
+  [
+   48.4,
+   "loquámini."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

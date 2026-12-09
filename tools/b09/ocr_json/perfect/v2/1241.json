@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 1241,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "\nCOMMUNE UNIUS XEC VIRG. iN\n\nTres Psalmi et X. ut in Communi unius nec Á irginis nec;\nMart yris alterius l'emporis,\nsecundum ordinem Nocturnorum, Scilicet Dominica, Feria\nsccunda et Feria quinta ex\nprimo Nocturno; Feria tertia\net Feria sexta ex secundo N Qcturno; Feria quarta et Sabbato ex tertio Nocturno.\n\nIdem ordo servetur in Benedictionibus ante Lectiones.\n\nTria Responsoria ex Communi unius Sanctæ Martyris\ntantum — alterius Temporis,\ndicantur etiam secundum ordinem Nocturnorum cum Al-\n\nCOMMUM\n\nNEC VIRGINIS\n\nTEMPORE\n\nAD I. VESPERAS.\n\nOnnia ut in Communi unius\nnec Virgimis nec Martyris alterius Temporis, addito suis\nlocis Alleluia.\n\nIn R. Fallax grátia., post\nGlória Patri., omissa resumptione Mulier timens Deum.,\nstatim dicatur Alleluia.,\n\nAD MATUTINUM.\n\nInvitatorium.LaudémusDeum\nnostrum * In solemnitáte sancta N., alleluia.\n\nHymnus Hujus obténtu., de\nCommuni unius nec Virginis\nnec Martyrisalterius Temporis.\n\n. . IN NOCTURNO.\nSuper Psalmos (nisi de una\n\"ÉC Virgine nec Martyre Ordinis Prædicatorum fiat Officium) sola Ana. Hæc est, quce\n\nhescivit torum in delicto : hai EE\nEC MART, TEMP. PASCH. 127*\n\nleluia. In tertio I. post Glória\n; Patri, «omissa resumptione,\nsubdatur statim Alleluia.\nAnte Laudes Y. Ora pro\nnobis beáta N., alleluia. K;. Ut\ndigni efficiámur promissiónibus Christi, alleluia.\n\nAD LAUDES,\nHORAS ET II, VESPERAS.\n\nCapitula de Communi unius\nSanctae Martyris tantum alterius Temporis.\n\nCetera fiant ut in Communi\nunius nee Virginis nec Martyris pro Tempore Paschali infra notatur,\n\n«E UNIUS\n\nNEC MARTYRIS\n\nPARCHALI.\nbébit fructum in respectióne\nanimárum sanctárum, alleluia.\n\nTres Psalmi et Y. (nisi de una\nncc Virgine nec Martyre Ordinis Predicatorum fiat Offi\ncium) de Communi unius nec\nVirginis nec Martyris alterius\nTemporis secundum ordinem\nNocturnorum, scilicet Dominica, Feria secunda et Feria\nquinta ex primo Nocturno; Feria tertia et Feria sexta ex secundo Nocturno; l'eria quarta\net Sabbato ex tertio Nocturno.\n\n(In festo unius nec Virginis\nnec Martyris Ordinis Praedicatorum dicantur super Psalmos\ntres Antiphona ex primo Nocturno de Communi unius hec\nVirginis nec Martyris alterius\nTemporis, addito singulis Antiphonis Alleluia. Psalmi vero\ntres ex primo etiam Nocturno",
+ "chars": 2214,
+ "word_count": 353,
+ "mean_conf": 88.65,
+ "weak_pct": 10.48,
+ "weak_words": [
+  [
+   13.4,
+   "\"E0070"
+  ],
+  [
+   65.6,
+   "VIRG."
+  ],
+  [
+   57.0,
+   "X."
+  ],
+  [
+   57.6,
+   "Á"
+  ],
+  [
+   60.7,
+   "tertio"
+  ],
+  [
+   66.8,
+   "Sanctee"
+  ],
+  [
+   63.0,
+   "tantum"
+  ],
+  [
+   0.0,
+   "COMMUM"
+  ],
+  [
+   34.6,
+   "VIRGINIS"
+  ],
+  [
+   57.1,
+   "I."
+  ],
+  [
+   62.8,
+   "Onnia"
+  ],
+  [
+   37.4,
+   "Mülier"
+  ],
+  [
+   57.2,
+   "Allelüia.,"
+  ],
+  [
+   60.4,
+   "allelüia."
+  ],
+  [
+   35.3,
+   "."
+  ],
+  [
+   47.7,
+   "\"ÉC"
+  ],
+  [
+   69.0,
+   "dinis"
+  ],
+  [
+   32.5,
+   "Preedicatorum"
+  ],
+  [
+   56.9,
+   "Afia."
+  ],
+  [
+   68.3,
+   "quce"
+  ],
+  [
+   11.9,
+   "i"
+  ],
+  [
+   55.8,
+   "EE"
+  ],
+  [
+   35.3,
+   "EC"
+  ],
+  [
+   66.4,
+   "MART,"
+  ],
+  [
+   50.5,
+   "I."
+  ],
+  [
+   66.0,
+   "«omissa"
+  ],
+  [
+   69.2,
+   "allelüia."
+  ],
+  [
+   19.9,
+   "K;."
+  ],
+  [
+   44.7,
+   "allelüia."
+  ],
+  [
+   52.6,
+   "Sanctae"
+  ],
+  [
+   53.2,
+   "«E"
+  ],
+  [
+   39.5,
+   "PARCHALI."
+  ],
+  [
+   65.9,
+   "Y."
+  ],
+  [
+   60.2,
+   "Praedica-"
+  ],
+  [
+   69.0,
+   "Antiphona"
+  ],
+  [
+   11.4,
+   "Temporis,"
+  ],
+  [
+   38.6,
+   "Allelüia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

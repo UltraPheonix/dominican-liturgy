@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 715,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "DIE XXXI. JULH.\n\nmánum suum Domínicum convénit, cum quo nullis térritus\npericulis, nullis fractus labóribus, eódem supérno Spiritu\nductus, omne cóntulit studium\nad hæreticórum Albigénsium\nconversiónem. Quam ut securus obtinéret, piis précibus\ncorporísque maceratióne usus\n\nest. \"\nLectio v.\n\nRADICATORUM Ordine insttuto, ex primis fuit, qui\neumdem ingréssus est, hábitu\nde manu ipsíus Fundatóris in\nconvéntu Prulliáno circa annum millésimum —ducentésimum décimum sextum suscépto. Et ita germánus secundum carnem, fílius secundum\nspiritum, ipsius sanctitátis ve-\nrus imitátor efféctus est. Ab\neódem sancto Domínico Parisios cum liis sex cjusdem\nOrdinis alumnis missus, ibi\nconciónes ad pópulum hábuit,\nex quibus fructus manárunt\nubérrimi. Spiritu lenitátis, pacis ac suavitátis replétus, ómnium ánimos in se convértit,\net Prædicatórum Ordinem amplificávit. Quaprópter mérito\npercélebris ccenóbii sancti Jacóbi tamquam institutor habétur, Parisiénsi convéntu erécto,\nMatrítum conténdit, ubi a sancto ejus germáno Præféctus\nassignátus — sanctimonialibus\ncenóbii de Majorito, quod\nsancti Dominici póstea nomen\nhábuit, hoc munus summa\n&dificatióne adimplévit.\nLectio vj.\nALAROGAM  prædicatiónis\n-4 causa véniens, postquam\ndiu in Ordine sincéro corde\n*t pura mente Deo famulátus\nucrat, innumeris auctus mé-\n\nritis diem óbiit suprémum,\ncirca annum millésimum bis\ncentésimum trigésimum, Ejus\ncorpus apud mónachos Cisterciénses sancti Petri de Gumiel\nsummo honóre primum prope\naltáre tumulátum, dein translátum, in majóri altári collocátum fuit cum áliis Sanctórum Relíquiis, ubi étiam nunc\ncólitur. Plurima ab eo patráta\nfuísse prodigia scriptóres testántur : quare sancto Viro,\nquem doctórem et ducem dum\nin humánis ágeret, et post mortem patrónum  validíssimum\nexpérti fuerant fidéles, ecclesiáslici cultus spécies omnes\nstatim  exhibére ccepérunt :\nquem ad hæc usque témpora\npropagátum Gregórius Décimus sextus Póntifex Máximus\nex sacrórum Rítuum Congregatiónis consulto approbávit,\natque ut in univérso Prædicatórum Ordine de beáto Manne\nOfficium recitári, ac Missa celebrári possit benigne indulsit.\nIN HII. NOCTURNO.\n\nHomilia in Evangelium Sint\nlumbi. de Communi unius Confessorisnon Pontificis, pag. 83*.\n\nDIE XXXI. JULII.\n\nS. IGNATII\nCONFESSORIS.\nDUPLEX. Oratio.\n\nDeus, qui ad majórem tui\nnóminis glóriam propagándam, novo per beátum\nIgnátium subsidio militántem\nEcclésiam roborásti : concéde\nut ejus auxilio et imitatióne\ncertàántes in terris, coronári\ncum ipso mereámur in celis.\nPer.",
+ "chars": 2485,
+ "word_count": 377,
+ "mean_conf": 88.64,
+ "weak_pct": 7.43,
+ "weak_words": [
+  [
+   45.1,
+   "XXXI."
+  ],
+  [
+   62.2,
+   "periculis,"
+  ],
+  [
+   28.2,
+   "hzereticórum"
+  ],
+  [
+   28.2,
+   "Albigénsium"
+  ],
+  [
+   38.7,
+   "sttüto,"
+  ],
+  [
+   16.8,
+   "eumdem"
+  ],
+  [
+   67.7,
+   "secün-"
+  ],
+  [
+   64.5,
+   "secündum"
+  ],
+  [
+   41.1,
+   "|"
+  ],
+  [
+   63.6,
+   "alümnis"
+  ],
+  [
+   38.4,
+   "hábuit,"
+  ],
+  [
+   57.2,
+   "plificávit."
+  ],
+  [
+   0.0,
+   "sanctimonialibus"
+  ],
+  [
+   63.2,
+   "cenóbii"
+  ],
+  [
+   49.8,
+   "&dificatióne"
+  ],
+  [
+   45.0,
+   " preedicatiónis"
+  ],
+  [
+   31.3,
+   "-4"
+  ],
+  [
+   66.4,
+   "látum,"
+  ],
+  [
+   66.3,
+   "siáslici"
+  ],
+  [
+   42.4,
+   "ccepérunt"
+  ],
+  [
+   65.2,
+   "heec"
+  ],
+  [
+   66.6,
+   "Gregórius"
+  ],
+  [
+   66.6,
+   "Déci-"
+  ],
+  [
+   56.0,
+   "benigne"
+  ],
+  [
+   45.3,
+   "militántem"
+  ],
+  [
+   45.7,
+   ":"
+  ],
+  [
+   56.5,
+   "|certàántes"
+  ],
+  [
+   37.7,
+   "||cum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.59
+}

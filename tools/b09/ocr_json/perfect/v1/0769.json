@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 769,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "PROPRIUM 5\n\nPER OCT. S. CATHARIN4E\nVIRG. ET MART.\nAd Memoriam in Laudibus\nAna. Prudens et vigilans Virgo,\nqualis es cum Sponso illo, qui\nte elégit de mundo, quam pulchra, quam mirábilis, quanta\nluce spectábilis inter Sion juvénculas et Jerusalem filias!\nThálamo gaudes régio, conjincta Dei Fílio. Oratio.\nDis qui dedisti Legem\nMóysi in summitáte montis Sínat, et in eódem loco per\nsanctos Angelos tuos corpus\nbedtee Catharínae, Vírginis et\nMártyris tuæ, mirabiliter collocásti : praesta, quaesumus, ut\nejus méritis et intercessióne ad\nmontem, qui Christus est, pervenire valeámus : Qui tecum\nvivit.\nAd Memoriam in Vesperis\nAua. Ave Vírginum gemma\nCatharina : ave sponsa Regis\nregum gloriósa : ave viva Christi hóstia! Tua venerántibus\npatrocínia, impetráta non déneges suffrágia.\nOratio Deus, qui dedísti., ut\nsupra.\n\nDIE XXVII. NOVEMBRIS.\nE.MARGARIT.E DESABAUDIA\nVIDU/E ORD. PRE/ED.\nDUPLEX. Oratio.\nDess. qui beátam Margari-\n\ntam a sæculi pompa ad\n\nhumilem tuæ crucis sequélam\nloto corde transíre docuísti :\n\nANCTORUM.\n\nconcéde ut ejus méritis et\nexémplo discámus perituras\nmundi calcáre delícias; et in\nampléxu tuæ crucis ómnia nobis adversántia superáre : Qui\nvivis.\n\nIn j. Vesperis et Laudibus\nMemoria SS. Vitalis et Agrico-\n: Martyrum. Oratio.\nDs quaesumus omnipotens\nDeus : ut qui beatórum\nMártyrum tuórum Vitális et\nAgrícola solémnia cólimus,\neórum apud te intercessiónibus\nadjuvémur. Per.\n\nIN I. NOCTURNO.\nDe libro Proverbiórum.\n\nLectio j. Cap. 31.\n\nCCINXIT fortitudine lumbos\n\nsuos,et roborávit bráchium\nsuum. Gustávit, et vidit quia\nbona est negotiátio ejus : non\nexstinguétur in nocte lucérna\nejus. Manum suam misit ad\nfórtia, et digiti ejus apprehendérunt fusum. Manum suam\napéruit ínopi, et palmas suas\nexténdit ad páuperem. Non\ntimébit dómui suæ a frigóribus\nnivis : omnes enim doméstici\nejus vestiti sunt duplícibus.\nStragulátam vestem fecit sibi :\nbyssus, et purpura induméntum ejus. Nóbilis in portis vir\nejus, quando séderit cum senatóribus terrae.\n\nDe Epístola beáti Pauli\nApóstoli ad Philippénses.\nLectio ij. Cap. 3.\n\nvx mihi fuérunt lucra,\nhzc arbitrátus sum pro-\n[pter Christum detriménta,",
+ "chars": 2111,
+ "word_count": 337,
+ "mean_conf": 89.09,
+ "weak_pct": 8.01,
+ "weak_words": [
+  [
+   46.4,
+   "PER"
+  ],
+  [
+   0.0,
+   "CATHARIN4E"
+  ],
+  [
+   67.9,
+   "VIRG."
+  ],
+  [
+   51.8,
+   "Aia."
+  ],
+  [
+   31.7,
+   "jincta"
+  ],
+  [
+   66.3,
+   "Dis"
+  ],
+  [
+   69.6,
+   "dedisti"
+  ],
+  [
+   46.3,
+   "bedtee"
+  ],
+  [
+   35.9,
+   "quaesumus,"
+  ],
+  [
+   64.5,
+   "venerántibus"
+  ],
+  [
+   51.4,
+   "NOVEMBRIS."
+  ],
+  [
+   20.7,
+   "E.MARGARIT.E"
+  ],
+  [
+   40.0,
+   "PRE/ED."
+  ],
+  [
+   65.2,
+   "Dess."
+  ],
+  [
+   0.0,
+   "szeculi"
+  ],
+  [
+   62.5,
+   "pompa"
+  ],
+  [
+   55.2,
+   "docuísti"
+  ],
+  [
+   0.0,
+   "ANCTORUM."
+  ],
+  [
+   63.4,
+   "ut"
+  ],
+  [
+   61.4,
+   "tuze"
+  ],
+  [
+   54.6,
+   "|:"
+  ],
+  [
+   62.4,
+   "Ds"
+  ],
+  [
+   20.2,
+   "Agrícola"
+  ],
+  [
+   62.3,
+   "j."
+  ],
+  [
+   52.3,
+   "terrae."
+  ],
+  [
+   36.7,
+   "vx"
+  ],
+  [
+   68.6,
+   "detriménta,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

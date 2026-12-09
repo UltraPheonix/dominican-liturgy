@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 686,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "600 FERIA HH]. POST D\n\nExsurge glória mea, * exsurge psaltérium et cíthara : *\nexsurgam diluculo.\n\nConfitébor tibi in  pópulis\nDómine : * et psalmum dicam\ntibi in géntibus: —\n\nQuóniam magnificáta est usquead caelos misericórdia tua, *\net usque ad nubes véritas tua.\n\nExaltáre super caelos Deus : *\net super omnem terram glória\ntua.\n\nAna. Filii hóminum dentes\neórum arma et sagiítte : et\nlingua eórum gládius acutus.\n\nPsalmus 63.\nXAUD1 Deus oOratiónem\nmeam cum déprecor : * à\ntimóre inimici éripe ánimam\nmeam.\n\nProtexísti me a convéntu\nmalignántium, * a multitudine\noperántium iniquitátem.\n\nQuia exacuérunt ut gládium\nlinguas suas: * intendérunt\narcum rem amáram, * ut sagittent in occultis immaculátum.\n\nSubito sagittábunt eum, et\nnon timébunt : * firmavérunt\nsibi sermóneni nequam.\n\nNarravérunt ut abscónderent láqueos : * dixérunt :\nQuis vidébit eos?\n\nScrutati sunt iniquitátes:* defecérunt scrutántes scrutinio.\n\nAccédet homo ad cor altum : * et exaltábitur Deus,\n\nSagittæ parvulórum  factæ\nsunt plagæ eórum : * et infirmátæ sunt contra eos linguae\neórum,\n\nConturbáti sunt omnes qui\nvidébant eos : * et tímuit omnis homo.\n\nEt  annuntiavérunt ópera\nDei : * et facta ejus intellexérunt.\n\nLætàbitur justus in Dómino,\ns NM\nOM. SEXAGESIM.E.\n\nTRE\net sperábit in eo, * et lauda.\nbuntur omnes recti corde.\n\nAna. Intendérunt arcum rem\namáram, ut sagíttent in occi.\ntis immaculátum.\n\nPsalmus $7.\nDomine Deus salutis meg: *\nin die clamávi, et nocte\ncoram te.\n\nIntret in conspéctu tuo orá.\ntio mea : * inclina aurem tuam\nad precem meam :\n\nQuia repléta est malis ánima\nmea: * et vita mea inférno\nappropinquávit,\n\næstimátus sum cum descendéntibus in lacum : * factus\nsum sicut homo sine adjutório, inter mórtuos liber :\n\nSicut vulneráti  dormiéntes\nin sepulcris, $ quorum non es\nmemor ámplius: * et ipsi de\nmanu tua repulsi sunt.\n\nPosuérunt me in lacu infcrióri : * in tenebrósis, et in\numbra mortis,\n\nSuper me confirmátus est\nfuror tuus : * et omnes fluctus\ntuos induxisti super me.\n\nLonge fecisti notos meos a\nme : * posuérunt me abominatiónem sibi.\n\nTráditus sum, et non egrediébar : * óculi mei languérunt\nprae inópia.\n\nClamávi ad te Dómine tota\ndie: * expándi ad te manus\nmeas.\n\nNumquid mórtuis fácies mi-\n\nrabilia :* aut médici suscitá-\nbunt, et confitebuntur tibi?\n\nNumquid. narrábit áliquis in\nsepulcro misericórdiam tuam,*\net veritátem tuam in petrditióne?\n\nNumquid cognoscéntur i^\nténebris mirabilia tua : * &*\n\njustítia tua in terra obliviónis?\n\" — \"n",
+ "chars": 2451,
+ "word_count": 424,
+ "mean_conf": 85.99,
+ "weak_pct": 10.85,
+ "weak_words": [
+  [
+   36.9,
+   "FERIA"
+  ],
+  [
+   62.0,
+   "HH]."
+  ],
+  [
+   53.7,
+   ":"
+  ],
+  [
+   53.7,
+   "*"
+  ],
+  [
+   22.3,
+   "Dómine"
+  ],
+  [
+   51.1,
+   "tibi"
+  ],
+  [
+   51.1,
+   "in"
+  ],
+  [
+   54.8,
+   "—"
+  ],
+  [
+   21.4,
+   "tua,"
+  ],
+  [
+   21.4,
+   "*"
+  ],
+  [
+   49.2,
+   "caelos"
+  ],
+  [
+   40.2,
+   "sagiítte"
+  ],
+  [
+   25.3,
+   "XAUD1"
+  ],
+  [
+   36.2,
+   "oOratiónem"
+  ],
+  [
+   39.1,
+   "iniquitátem."
+  ],
+  [
+   68.4,
+   "abscónde-"
+  ],
+  [
+   54.5,
+   "láqueos"
+  ],
+  [
+   5.7,
+   "Scrutati"
+  ],
+  [
+   33.4,
+   "linguae"
+  ],
+  [
+   27.5,
+   "omnes"
+  ],
+  [
+   27.1,
+   " annuntiavérunt"
+  ],
+  [
+   14.1,
+   "intellexé-"
+  ],
+  [
+   67.4,
+   "L:etàbitur"
+  ],
+  [
+   27.6,
+   "s"
+  ],
+  [
+   22.9,
+   "NM"
+  ],
+  [
+   0.0,
+   "OM."
+  ],
+  [
+   18.4,
+   "SEXAGESIM.E."
+  ],
+  [
+   40.3,
+   "TRE"
+  ],
+  [
+   58.2,
+   "rem"
+  ],
+  [
+   29.4,
+   "occi."
+  ],
+  [
+   26.7,
+   "$7."
+  ],
+  [
+   15.3,
+   "meg:"
+  ],
+  [
+   15.3,
+   "*"
+  ],
+  [
+   54.5,
+   "appropinquávit,"
+  ],
+  [
+   21.6,
+   "vulneráti"
+  ],
+  [
+   21.6,
+   " dormiéntes"
+  ],
+  [
+   45.2,
+   "$"
+  ],
+  [
+   44.5,
+   "fecisti"
+  ],
+  [
+   46.9,
+   ":"
+  ],
+  [
+   46.9,
+   "*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

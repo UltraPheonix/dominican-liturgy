@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 425,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "Ó——ÓÓÁÀ\nINFRA HEDBDOMADAM\n\n—À\n\nFERIA SEXTA.\nDe libro Génesis.\n\nLectio j. Cap. 4.\nACTUM est autem post mul- |?\nF tos dies ut offérret Cain de |.\nfructibus terrae munera Dómi- |!\nno. Abel quoque óbtulit de pri- |.\nmogénitis gregis sui, et de adí- | !\npibus eórum : et respéxit Dó- |:\nminus ad Abel, et ad munera :\nejus. Ad Cain vero, et ad munera illius non respéxit : ira- |.\ntusque est Cain veheménter, et\ncóncidit vultus ejus.\nLectio ij.\niXITQUE Dóminus ad eum:\nuare irátus es? et cur\ncóncidit fácies tua? Nonne si\nbene égeris, recípies: sin autem\nmale, statim in fóribus peccátum áderit? sed sub te erit appetítus ejus, et tu domináberis\nillius. Dixitque Cain ad Abel\nfratrem suum : Egrediámur foras. Cumque essent in agro,\nconsurréxit Cain advérsus fratrem suum Abcl, et interfécit\neum.\nLectio iij.\nT ait Dóminus ad Cain :\nUbi est Abel frater tuus?\nQui respóndit : Néscio. Num\ncustos fratris mei sum ego?\nDixitque ad eum : Quid fecisti ?\nVox sánguinis fratris tui clamat ad me de terra. Nunc\nigitur maledíctus eris Super\nterram, quæ apéruit os suum,\net suscépit  sánguinem fratris tui. de manu tua. Cum\noperátus fueris cam, non dabit tibi. fructus suos : vagus\net prófugus eris super terram.\n\nSABBATO.\n\nDe libro Génesis.\nLectio j. Cap. 4.\nD'9s Cain ad Dóminum : Major est iniquitas\nmea, quam ut véniam mérear.\nEcce éjicis me hódie a fácie\nterræ, et a. fácie tua abscóndar, et ero vagus et prófugus\nin terra : omnis ígitur qui invénerit me, occídet me. Dixitque ei Dóminus : Nequáquam\nita fiet : sed omnis qui occíderit Cain, séptuplum puniétur.\nPosuítque Dóminus Cain signum, ut non interfíceret eum\nomnis qui invenísset eum.\nLectio ij.\nGRESSUSQUE Cain a fácie\nDómini, habitávit prófugus in terra ad orientálem plagam Eden. Cognóvit autem\nCain uxórem suam, quæ concépit, et. péperit Henoch, et\n;ædificávit civitátem, vocavitque nomen ejus ex nómine\nfilii sui, Henoch. Porro Henoch\ngénuit Irad, et Irad génuit Mavíael, et Mavíael génuit Mathusael, et Mathusael génuit\nLamech, qui accépit duas uxóres.\nLectio iij. Cap. 5.\nH5 est liber generatiónis\nAdam. [n die, qua creávit Deus hóminem, ad similitudinem Dei fecit illum. Másculum et féminam creávit eos,\net benedixit illis : et vocávit\nnomen eórum Adam, in die\nquo creáti sunt. V ixit autem\nAdam centum triginta annis :\net génuit fílium ad imáginem\net similitudinem suam, vOCavítque nomen ejus Seth.",
+ "chars": 2351,
+ "word_count": 434,
+ "mean_conf": 90.78,
+ "weak_pct": 5.3,
+ "weak_words": [
+  [
+   0.0,
+   "Ó——ÓÓÁÀ"
+  ],
+  [
+   39.4,
+   "HEDBDOMADAM"
+  ],
+  [
+   61.6,
+   "—À"
+  ],
+  [
+   43.0,
+   "de"
+  ],
+  [
+   43.0,
+   "|."
+  ],
+  [
+   41.1,
+   ":"
+  ],
+  [
+   69.0,
+   "iXITQUE"
+  ],
+  [
+   64.6,
+   "Dixitque"
+  ],
+  [
+   28.2,
+   "Dixitque"
+  ],
+  [
+   33.6,
+   "quae"
+  ],
+  [
+   41.6,
+   "suscépit"
+  ],
+  [
+   41.6,
+   " sánguinem"
+  ],
+  [
+   64.4,
+   "tui."
+  ],
+  [
+   63.9,
+   "operátus"
+  ],
+  [
+   63.7,
+   "I"
+  ],
+  [
+   0.0,
+   "SEPTUAGESIM/E."
+  ],
+  [
+   0.0,
+   "D'9s"
+  ],
+  [
+   69.2,
+   "terree,"
+  ],
+  [
+   66.9,
+   "a."
+  ],
+  [
+   60.1,
+   "Dixit-"
+  ],
+  [
+   0.0,
+   ";zdificávit"
+  ],
+  [
+   0.0,
+   "triginta"
+  ],
+  [
+   32.7,
+   "vOCa-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

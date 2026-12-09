@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 1299,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "OFFICIUM DE\n\nAnnuntiávi justitiam tuam\ninecclésia magna, * ecce làbia\nmea non prohibébo : Dómine\ntu scisti.\n\nJustítiam tuam non abscóndi in corde meo : * veritátem\ntuam et salutáre tuum dixi,\n\nNon abscóndi misericórdiam\ntuam, et veritátem tuam * a\nconcilio multa.\n\n'[u autem Dómine ne longe\nfácias miseratiónestuas a me: *\nmisericórdia tua et véritas tua\nsemper suscepérunt me.\n\nQuóniam circumdedérunt me\nmala, quorum non est numerus : * comprehendérunt me\niniquitátes mez, et non pótui\nut vidérem.,\n\nMultiplicátæ sunt super capillos cápitis mei : * et cor\nmeum dereliquit me.\n\nCompláceat tibi Dómine ut\néruas me : * Dómine, ad adjuvándum me réspice.\nConfundántur et revereántur\nsimul, qui quaerunt ánimam\nmeam, * ut áuferant eam. 4\nConvertántur retrórsum, et\nrevereántur * qui volunt mihi\nmala.\n\nFerant conféstim confusiónem suam, * qui dicunt mihi :\nEuge, euge. -\n\nExsultent et laeténtur super\nte omnes quæréntes te : * et\ndicant semper : Magnificétur\nDóminus : qui diligunt salutáIC luum.\n\nEgo autem mendícus sum, et\npauper : * Dóminus sollícitus\nest met.\n\nAdjitor meus, et protéctor\nmcus tu es : * Deus meus ne]\ntardáveris.\n\nAna. Compláceat tibi Dómi-\nne ut eripias me : Dómine, ad |:\nadjuvándum me réspice,\n\nC —\n.FUNCTORUM. 185* '\n\nPsalmus 40.\n\nEATUS qui intélligit super\n\negénum, et páuperem : *\nin die mala liberábit eum Dóminus.\n\nDóminus consérvet eum, et\nvivificet eum, * et beátum fáciat eum in terra :* et non\ntradat eum in ánimam inimicórum ejus.\n\nDóminus opem ferat illi super lectum dolóris ejus : * univérsum stratum ejus versásti\nin infimidte ejus.\n\nEgo dixi : Dómine miserére\nmel : * m ánimam meam,\nquia peccávi. tibi.\n\nInimici mei dixérunt mala\nmihi : * Quando moriétur, et\nperibit nomen ejus?\n\nEt si ingrediebátur ut vidéret, vana loquebátur, * cor\nejus congregávit iniquitátem\nsibi.\n\nEgrediebátur foras * et lo-\n\nquebátur in idipsum.\n\nAdvérsum me susurrábant\nomnes inimici mei : * advérsum me cogitábant mala mihi,\n\nVerbum iniquum constituérunt advérsum me : * Numquid qui dormit non adjíciet\nut resurgat ?\n\nEtenim homo pacis meæ, in\nquo sperávi : * qui edébat panes meos, magnificávit super\nme supplantatiónem.\n\nTu autem Dómine miserére\nmei, et resuscita me : * et retríbuam eis,\n\nIn hoc cognóvi quóniam voluisti me : * quóniam non gaudébit inimicus meus super me.\n\nMe autem propter innocéntiam suscepisti : * et confirmásti me in conspéctu tuo in\nsetérnum.",
+ "chars": 2378,
+ "word_count": 423,
+ "mean_conf": 89.27,
+ "weak_pct": 6.86,
+ "weak_words": [
+  [
+   55.7,
+   "me:"
+  ],
+  [
+   55.7,
+   "*"
+  ],
+  [
+   69.9,
+   "vidérem.,"
+  ],
+  [
+   59.9,
+   "Confundántur"
+  ],
+  [
+   66.5,
+   "áuferant"
+  ],
+  [
+   61.0,
+   "4"
+  ],
+  [
+   53.9,
+   "Euge,"
+  ],
+  [
+   53.9,
+   "euge."
+  ],
+  [
+   52.5,
+   "-"
+  ],
+  [
+   53.9,
+   "laeténtur"
+  ],
+  [
+   50.1,
+   "quzeréntes"
+  ],
+  [
+   43.3,
+   "luum."
+  ],
+  [
+   66.3,
+   "Adjitor"
+  ],
+  [
+   53.8,
+   "tardáveris."
+  ],
+  [
+   59.1,
+   "Afia."
+  ],
+  [
+   59.4,
+   "|"
+  ],
+  [
+   0.0,
+   "C"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   18.1,
+   ".FUNCTORUM."
+  ],
+  [
+   38.3,
+   "'"
+  ],
+  [
+   14.7,
+   "tradat"
+  ],
+  [
+   0.0,
+   "infimidte"
+  ],
+  [
+   44.3,
+   "Ego"
+  ],
+  [
+   29.2,
+   "m"
+  ],
+  [
+   68.9,
+   "peccávi."
+  ],
+  [
+   0.0,
+   "iniquum"
+  ],
+  [
+   60.6,
+   "super"
+  ],
+  [
+   0.0,
+   "suscepisti"
+  ],
+  [
+   18.1,
+   "setérnum."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

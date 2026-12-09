@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1063,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "PER OCTAVAM S. JOSEPH, TI\n\nm8. s\nTrine, qui regnas, Deus, et co-\n\nrónas .\n\nAureas Servo tribuis fidéli\nOmne per evum. Amen.\n\n. Justus germinábit sicut,\nlilium. E. Et florébit in cetérnum ante Dóminum.\n\nAd Benedictus Ana. Ipse Jesus erat incipiens quasi annórum triginta, ut putabátur, filius Joseph. Oratio.\n\nEATI Patriárchæ Joseph,\n\nsanctíssimae Genitrícis tuæ\nSponsi, quaesumus Dómine,\nméritis adjuvémur : ut quod\npossibilitas nostra non óbtinet\nejus nobis intercessióne donétur. Qui vivis.\n\nAD TERTIAM.\n\nCapitulum Vir fidélis., ut in\n\nLaudibus.\n\nT EN. et YY. Horarum de\nCommuni unius Confessoris,\n\npag. 76*.\n\nAD SEXTAM.\nCapitulum. Eccli. 45.\nDes Deo, et homíni-\n\nbus : cujus memória in\nbenedictióne est. In fide et\nlenitáte ipsíus sanctum fecit\n\nillum, et elégit eum ex omni\ncarne,\n\nAD NONAM.\n\nCapitulum. Sap. 10.\n\nROFUGUM justum deduxit\n\nSapiéntia per vias rectas,\net osténdit illi regnum Dei, et\ndedit illi sciéntiam sanctórum :\nhonestávit illum in labóribus,\net complévit labóres illius.\n\nAD II. VESPERAS.\n\nSuper Psalmos Afa. Ibant\nParéntes Jesu per omnes annos in Jerusalem, in die solémni\n—— M\n\nPaschae, l'salmus Dixit Dóminus. cum ceteris de Communi\nunius Confessoris, pag. 76*.\nCapitulum Vir fidélis, Hymnus Te Joseph célebrent. et\nY. Amávit eum Dóminus. ut\nin j. Vesperis, pag. 971. et\nag. 972.\n\nAd Magnificat Ana. Ecce\nfidélis servus et prudens, quem\nconstítuit Dóminus super famíliam suam.\n\nEMPORE PASCHALI, in festo\nS. Joseph fiat Officium ut\npag. 983. notatum est.\n\nPER OCTAVAM S. JOSEPH\nTEMPORE QUADRAGESIM.E.\n\n* Si infra Octavam S. Joseph\nTempore Quadragesimæ, de\nDominica aut de aliquo Festo\nagatur Officium, fiat Memoria\nde Octava in Laudibus et Vesperis, ut sequitur :\n\nAd Memoriam in Laudibus\nAna. Ipse Jesus erat incípiens\nquasi annórum trigínta, ut putabátur, filius Joseph.\n\nY. de Communi unius Confessoris. Oratio.\n\nEATI Patriárchæ Joseph,\n\nsanctíssimæ Genitricis tuae\nSponsi, quaesumus Domine,\nméritis adjuvémur, ut quod\npossibilitas nostra non óbtinet\nejus nobis intercessióne donétur. Qui vivis.\n\nAd Memoriam in Vesperis\nAna. Ecce fidélis servus et\nprudens, quem constítuit Dóminus super familiam suam.\n\nY. de Communi unius Confessoris.\n\nOratio Beáti Patriárchæ Joseph. ut ad Memoriam in Laudibus.",
+ "chars": 2225,
+ "word_count": 362,
+ "mean_conf": 90.43,
+ "weak_pct": 6.91,
+ "weak_words": [
+  [
+   42.0,
+   "m8."
+  ],
+  [
+   37.1,
+   "s"
+  ],
+  [
+   0.0,
+   "evum."
+  ],
+  [
+   48.4,
+   "E."
+  ],
+  [
+   31.1,
+   "cetér-"
+  ],
+  [
+   0.0,
+   "incipiens"
+  ],
+  [
+   68.9,
+   "fi-"
+  ],
+  [
+   39.8,
+   "EATI"
+  ],
+  [
+   60.5,
+   "YY."
+  ],
+  [
+   0.0,
+   "Des"
+  ],
+  [
+   60.9,
+   "dedüxit"
+  ],
+  [
+   56.2,
+   "Ibant"
+  ],
+  [
+   0.0,
+   "Jerusalem,"
+  ],
+  [
+   0.0,
+   "in"
+  ],
+  [
+   40.3,
+   "——"
+  ],
+  [
+   26.9,
+   "M"
+  ],
+  [
+   41.4,
+   "Paschae,"
+  ],
+  [
+   57.1,
+   "l'salmus"
+  ],
+  [
+   49.0,
+   "fidélis,"
+  ],
+  [
+   66.8,
+   "Quadragesimee,"
+  ],
+  [
+   65.1,
+   "Patriárchee"
+  ],
+  [
+   67.1,
+   "tuae"
+  ],
+  [
+   68.7,
+   "quaesumus"
+  ],
+  [
+   66.8,
+   "Domine,"
+  ],
+  [
+   69.0,
+   "Patriárchze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

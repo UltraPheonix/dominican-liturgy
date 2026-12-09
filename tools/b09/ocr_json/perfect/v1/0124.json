@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 124,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "38 AD TE\n\nPórtio mea Dómine, * dixi\ncustodíre legem tuam.\n\nDeprecátus sum fáciem tuam\nin toto corde meo : * miserére\nmei secundum elóquium tuum.\n\nCogitávi vias meas : * et convérti pedes meos in testimónia\ntua.\n\nParátus sum, et non sum turbátus : * ut custódiam mandáta tua.\n\nFunes peccatórum circumpléxi sunt me: * etlegem tuam\nnon sum oblitus.\n\nMédia nocte surgébam ad\nconfiténdum tibi, * super judícia justificatiónis tuae.\n\nPárticeps ego sum ómnium\ntiméntium te : * et custodiéntium mandáta tua.\n\nMisericórdia tua Dómine plena est terra : * justificatiónes\ntuas doce me.\n\nONITATEN fecísti cum servo\ntuo Dómine, * secuándum\nverbum tuum.\n\nBonitátem, et disciplinam, et\nsciéntiam doce me : * quia\nmandátis tuis crédidi.\n\nPriusquam humiliárer ego deliqui : * proptérea clóquium\ntuum custodiívi.\n\nBonus es tu : * et in bonitáte\ntuadoce me justificatiónestuas.\n\nMultiplicáta est super me iníquitas superbórum : * ego autem in toto corde meo scrutábor mandáta tua.\n\nCoagulátum est sicut lac cor\ncórum :* ego vero legem tuam\nmeditátus sum.\n\nBonum mihi quia humiliásti\nme : * ut discam justificatiónes\ntuas.\n\nBonum mihi lex oris tui, * super míllia auri et argénti.\n\nManus tuæ fecérunt me, et\nplasmavérunt me : * da mihi\nRTIAM.\n\n—\nintelléctum, et discam mandá.\nta tua.\n\nQui timent te vidébunt me, et\nlætabuntur : * quia in verba\ntua supersperávi.\n\nCognóvi Dómine quia æquitas judicia tua :* et in veritáte\ntua humiliásti me.\n\nFiat misericórdia tua ut consolétur me, * secundum elóquium tuum servo tuo.\n\nVéniant mihi miseratiónes\ntuæ, et vivam : * quia lex tua\nmeditátio mea est.\n\nConfundántur supérbi, quia\ninjuste iniquitátem fecérunt in\nme : * ego autem exercébor in\nmandátis tuis.\n\nConvertántur mihi timéntes\nte : * et qui novérunt testimónia tua.\n\nFiat cor meum immaculátum\nin justificatiónibus tuis, * ut\nnon confundar.\n\nA DOMINICA I. ADVENTUS\nAD VIGILIAM NATIVITATIS :\n\n* Dominicis diebus.\nAntiphona propria, scilicet ij.\nLaudum.\n\nCapitulum. Jer. 23.\nCCE dies véniunt, dicit Dóminus, et suscitábo David\n\ngermen justum : et regnábit\nrex, et sápiens erit : et fáciet\njudicium et justítiam in terra.\n\nK. Veni ad liberándum nos,\n* Dómine Deus virtutum. Veni.\nY. Osténde fáciem tuam, et\nsalvi érimus. Dómine. Glória.\nVeni.\n\nX. Timébunt gentes nomen\ntuum Dómine. E. Et omnes\nreges terræ glóriam tuam.\n\nDóminus vobíscum. ly. Et\ncum spiritu tuo. Orémus. Ora-\n\ntio propria.",
+ "chars": 2365,
+ "word_count": 407,
+ "mean_conf": 90.98,
+ "weak_pct": 5.16,
+ "weak_words": [
+  [
+   18.1,
+   "TE"
+  ],
+  [
+   66.2,
+   ":"
+  ],
+  [
+   66.2,
+   "*"
+  ],
+  [
+   51.0,
+   "me:"
+  ],
+  [
+   51.0,
+   "*"
+  ],
+  [
+   60.5,
+   "judí-"
+  ],
+  [
+   59.4,
+   "tuae."
+  ],
+  [
+   43.8,
+   "secüándum"
+  ],
+  [
+   49.4,
+   "custodiívi."
+  ],
+  [
+   48.4,
+   ":"
+  ],
+  [
+   48.4,
+   "*"
+  ],
+  [
+   11.4,
+   "vero"
+  ],
+  [
+   11.4,
+   "legem"
+  ],
+  [
+   69.5,
+   "—"
+  ],
+  [
+   55.2,
+   "lzetabüntur"
+  ],
+  [
+   62.4,
+   "tuze,"
+  ],
+  [
+   65.1,
+   "mandátis"
+  ],
+  [
+   54.0,
+   "K."
+  ],
+  [
+   3.3,
+   "virtütum."
+  ],
+  [
+   3.3,
+   "Veni."
+  ],
+  [
+   69.4,
+   "spiritu"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

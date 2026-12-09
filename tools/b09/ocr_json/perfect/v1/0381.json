@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 381,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DOMINICA I. POST OC\n\n« Et hoc semper observetur\nante j. Lectionem et iv. et vij.,\nnisi in triduo ante Pascha, et.\npisi in Offieto- Defunctorum.\nQuo dicto, sequitur : Jube dom- |.\nne benedícere. Benedictio. Benedictióne perpétua benedícat\nnos Pater ætérnus. lj. Amen.\n\n* Jube domne benedicere.\nomnibus semper praemittitur\nBenedictionibus.\n\n« Hec Benedictio et octo\nsequentes erunt dicendae ante\nLectiones Matutinarum eo ordine quo positæ sunt, quandocumque novem dicuntur Lectiones : nisi in festo Nativitatis Domini, in quo ad viij. et\nix. Lectionem sunt propric\nBenedictiones notatae; et nisi\nquando Officium est de B. Maria V., cujus propriae Benedictiones positae sunt ante Psalterium : et nisi in Matutinis\npro Defunctis et in tribus diebus ante. Pascha. Quando autem dicuntur tantum tres Leciones tunc etiam dicendae\nsunt tantum tres Benedictiones\njuxta ordinem Nocturnorum.\nTres namque primae dicentur\nFeria ij. et Feria v., tres secundæ Feria iij. et Feria vj.,\nultimae vero tres Feria iv. et\nSabbato, quando in eo de\nB. Maria V. non fit Officium.\n* Tempore vero Paschali, Dominica die, quando non legitur\nEvangelium et Homilia, tres\nprimæ Benedictiones dentur.\n* Quotiescumque autem in\naliqua Feria legitur Homilia,\ntoties dicendae sunt BenediCtiones tertii Nocturni, scilicet\nEvangélica léctio. cum duabus\nsequentibus, sive communibus,\nSive propriis si de B. Maria V.\nfiat Officium. Deinde dicatur :\nvoTAVAM EPIPHANILZE. 295\n\nDe Epístola prima ad\n. . Corinthios.\n\nT Titulus cuilibet Lectioni\nprafixus, legi semper debet,\nnisi cum notatur litteris rubeis.\n\nLectio j. Cap. 8.\n\nE iis autem, quæ idólis sa-\n\ncrificántur, scimus quia\nomnes sciéntiam  habémus.\nSciéntia inflat, cáritas vero\naedíficat. Si quis autem se exístimat scire áliquid, nondum\ncognóvit quemádmodum opórteat eum scire. Si quis autem\ndiligit Deum, hic cognitus est\nab eo. De escis autem, quæ\nidólis immolántur, scimus quia\nnihil est idólum in mundo, et\nquod nullus est Deus, nisi\nunus, Tu autem Dómine miserére nostri, N. Deo grátias.\n\n* Per hanc clausulam Tu\nautem. terminantur semper\nLectiones, nisi in triduo ante\nPascha, in die Animarum, et\nin Officio Defunctorum, et nisi\nubi loco Tu autem. erit signatum ut dicatur : Hæc dicit Dóminus Deus. etc.\n\nFinita Lectione sequitur\n\nKR. j. Dómine, ne in ira tua\nárguas me, neque in furóre\ntuo corríipias me : * Miserére\nmei Dómine quóniam infirmus sum. Y. Timor et tremor\nvenérunt super me, et contexérunt me ténebrae, et dixi.\n— Miserére mei.\n\njube domne benedícere. Benedictio, Unigénitus Dei Fílius\nnos benedícere et adjuváre\ndignétur. K. Amen.\n\nLectio ij.\nAM etsi sunt qui dicántur\ndii sive in caelo, sive in\nterra (síquidem sunt dii multi,\net dómini multi :) nobis tamen\nunus Deus, Pater, ex quo",
+ "chars": 2721,
+ "word_count": 458,
+ "mean_conf": 91.3,
+ "weak_pct": 5.24,
+ "weak_words": [
+  [
+   22.3,
+   "zetérnus."
+  ],
+  [
+   62.0,
+   "lj."
+  ],
+  [
+   60.5,
+   "Jube"
+  ],
+  [
+   62.6,
+   "benedicere."
+  ],
+  [
+   53.3,
+   "propric"
+  ],
+  [
+   29.6,
+   "notatae;"
+  ],
+  [
+   0.0,
+   "ciones"
+  ],
+  [
+   34.1,
+   "*"
+  ],
+  [
+   53.6,
+   "Ctiones"
+  ],
+  [
+   0.0,
+   "voTAVAM"
+  ],
+  [
+   41.5,
+   "EPIPHANILZE."
+  ],
+  [
+   65.5,
+   "prafixus,"
+  ],
+  [
+   40.6,
+   "quae"
+  ],
+  [
+   50.2,
+   "sciéntiam"
+  ],
+  [
+   50.2,
+   " habémus."
+  ],
+  [
+   30.3,
+   "aedíficat."
+  ],
+  [
+   26.0,
+   "cognitus"
+  ],
+  [
+   64.4,
+   "N."
+  ],
+  [
+   39.2,
+   "Haec"
+  ],
+  [
+   34.3,
+   "KR."
+  ],
+  [
+   39.6,
+   "corríipias"
+  ],
+  [
+   44.5,
+   "jube"
+  ],
+  [
+   44.0,
+   "benedícere."
+  ],
+  [
+   52.9,
+   "K."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.59
+}

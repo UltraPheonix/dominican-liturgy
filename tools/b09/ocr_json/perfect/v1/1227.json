@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1227,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "EADEM DIE VI. MAII. Ih\n\nim\n. j Virtute magna reddé- |.\nbant Apóstoli * Testimónium\nResurrectiónis Jesu Christi Dó- |:\nmini nostri, alleluia, alleluia.\ny. Repléti quidem Spíritu sancto loquebántur cum fiducia\nverbum Dei. — Testimónium.\n\nEx libro sancti Hierónymi\nPresbyteri contra Jovinianum.\nLectio ij. (Lib. 1.)\n\nOANNES Apóstolus, unus ex\n\ndiscipulis Dómini, qui mini- |.\nmus natu tráditur fuisse inter\nApóstolos, et quem fides Chri-\nsti vírginem repérerat, virgo\npermánsit : et ídeo plus amátur a Dómino, et recumbit\nsuper pectus Jesu: et quod\nPetrus, qui uxórem habuuerat,\ninterrogare non audet, illum\nrogat ut intérroget : et post\nResurrectiónem, — nuntiánte\nMaría Magdaléna quod Dóminus resurrexisset, utérque cucurrit ad sepulcrum : sed ille\nprevénit. Cumque essent in\nnavi, et piscaréntur in lacu\nGenésareth, Jesus stabat in litore, nec sciébant Apóstoli\nquem vidérent. Solus virgo\nvirginem agnóscit, et dicit\nPetro : Dóminus est.\n\nK. ij. Isti sunt agni novélli,\nqui annuntiavérunt, alleluia :\nmodo venérunt ad fontes :\n* Repléti sunt claritáte, alleluia, alleluia. Y. In conspéctu\nAgni amícti stolis albis, et palma in mánibus eórum. — hepléti sunt claritáte, alleluia,\nalleluia,\n\nLectio iij.\nUIT autem Joánnes et Apóstolus, et Evangelista, et\nProphéta.  Apóstolus, quia\nScripsit ad Ecclésias ut magíster : Evangelísta, quia librum\nN OCTAVA S. PETRIM. 114I\n\nEvangélii cóndidit, quod, excépto Matthæo, álii ex duódecim Apóstolis non fecérunt :\nProphéta, vidit enim in Patmos ínsula, in qua fuerat a\nDomitiàno príncipe ob Dómini\nmartyrium relegátus, Apocalypsim, infinita futurórum mystéria continéntem, Refert autem Tertulliánus quod Rom:\nmissus in fervéntis ólei dólium,\npurior et vegétior exíverit\nquam intráverit.\n\nK. iij. Cándidi facti sunt Nazara ejus, alleluia : splendórem Deo dedérunt, alleluia :\n* Et sicut lac coaguláti sunt,\nAlleluia, alleluia. Y. In. omnem terram exívit sonus eórum, et in fines orbis terræ\nverba eórum. — Et sicut lac.\nGlória. Alleluia, alleluia.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Matthaeum. Cap.21.\nI illo témpore : Accéssit ad\n\nJesum mater filiorum Zebedzei cum filiis suis, adórans, et\npetens áliquid ab eo. Tu autem Dómine.\n\nEADEM DIE VI. MAII.\nIN OCTAVA S. PETRI\nMARTYRIS. SIMPLEX.\n\nAd Memoriam in j. Vesperis\nAna. O Petre Martyr ínclyte,\nPradicatórum glória, virginitáte przedite, verbo, signis et\ngrátia, concéssa nobis sólitze\npietátis cleméntia, transácto\nmundi trámite, nos transfer ad\ncaeléstia, alleluia.\n\ny .Ora pro nobis beáte Petre,\nalleluia. Ej. Ut digni efficiámur promissiónibus Christi,\nalleluia.",
+ "chars": 2553,
+ "word_count": 412,
+ "mean_conf": 89.31,
+ "weak_pct": 6.55,
+ "weak_words": [
+  [
+   59.7,
+   "MAII."
+  ],
+  [
+   58.1,
+   "Ih"
+  ],
+  [
+   16.8,
+   "im"
+  ],
+  [
+   56.0,
+   "."
+  ],
+  [
+   23.0,
+   "alleluia,"
+  ],
+  [
+   8.7,
+   "discipulis"
+  ],
+  [
+   47.7,
+   "mini-"
+  ],
+  [
+   69.9,
+   "interrogare"
+  ],
+  [
+   55.2,
+   "—"
+  ],
+  [
+   20.5,
+   "li-"
+  ],
+  [
+   0.7,
+   "virginem"
+  ],
+  [
+   60.3,
+   "stolis"
+  ],
+  [
+   60.3,
+   "albis,"
+  ],
+  [
+   65.9,
+   "he-"
+  ],
+  [
+   65.7,
+   "allelüia,"
+  ],
+  [
+   66.7,
+   "UIT"
+  ],
+  [
+   4.5,
+   " Apóstolus,"
+  ],
+  [
+   51.0,
+   "114I"
+  ],
+  [
+   54.0,
+   "Rom:"
+  ],
+  [
+   10.9,
+   "zara"
+  ],
+  [
+   14.5,
+   "Matthaeum."
+  ],
+  [
+   50.2,
+   "dzei"
+  ],
+  [
+   11.8,
+   "MARTYRIS."
+  ],
+  [
+   68.8,
+   "przedite,"
+  ],
+  [
+   58.2,
+   "sólitze"
+  ],
+  [
+   66.3,
+   "caeléstia,"
+  ],
+  [
+   41.3,
+   "allelüia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

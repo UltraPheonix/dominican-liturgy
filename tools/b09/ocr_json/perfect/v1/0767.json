@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 767,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "PATROCINII\n\nOratio.\ngus, qui ineffabili providéntia beatum — Joseph\nsanctissimæ — Genitrícis — tuæ\nSponsum elígere dignátus es :\nresta, quaesumus, ut quem\nrotectórem venerámur in terris, intercessórem habére mereámur in caelis, Qui vivis,\nAd Memoriam Dominice ij.\nost Octavam Paschæ in Laudibus Ana. Módicum, et non\nvidébitis me, dicit Dóminus :\niterum módicum, et vidébitis\nme : quia vado ad Patrem,\nalleluia, alleluia.\ny. Gavísi sunt discipuli, alleluia, K. Viso Dómino, alleluia.\nOratio,\nDeus, qui errántibus, ut in\nviam possint redire justitie, veritátis tuae lumen osténdis : da cunctis, qui christiána\nprofessióne censéntur, et illa\nrespuere, quæ huic inimica\nsunt nómini, et ea, quæ sunt\napta, sectári. Per.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap. 3.\nN illo témpore : Factum est\n\nautem cum  baptizarétur\nomnis pópulus, et Jesu baptizáto, et oránte, apértum est\ncelum. Tu autem Dómine miserére nostri.\n\nAD TERTIAM.\nCapitulum Benedictiónes paRS tui, ut in. Laudibus, pag.\n\nE. Amávit eum Dóminus, et\nornávit eum, * Alleluia, allelua. Amávit eum Dóminus.\nV. Stolam glóriæ induit eum.\nAlleluia. Glória. Amávit eum\n\nminus,\n\nY. Justum deduxit Dóminus\nper vias rectas, alleluia. Ry. Et\nosténdit illi regnum Dei, alleluia.\n\nAD SEXTAM.\nCapitulum. Gen. 49.\nDs patris tui erit adjutor\n\ntuus, et omnipotens benedicet tibi benedictiónibus cæli\ndésuper.\n\nEr Justum deduxit Dóminus\nper vias rectas, * Alleluia, alleluia. Justum deduxit Dóminus, Y. Et osténdit illi regnum\nDei. Alleluia, Glória. Justum\ndeduxit Dóminus.\n\ny. Justus ut palma florébit in\ndomo Dómini, alleluia. Ey. Sicut cedrus Líbani multiplicábitur, alleluia.\n\nAD NONAM.\n\nCapitulum. Genes. 49.\n\nILIUS accréscens Joseph,\nE filius accréscens et decórus\naspéctu : fíliæ discurrérunt\nsuper murum.\n\nR. Justus ut palma florébit in\ndomo Dómini, * Alleluia, alleluix. Justus ut palma florébit.\nY. Sicut cedrus Libani multiplicábitur. Alleluia. Glória. Justus ut palma florébit.\n\nY. Dedísti mihi protectiónem\nsalutis tuae, alleluia, Rr. Et\ndéxtera tua suscépit me, alleluia.\n\nAD IL VESPERAS.\nSuper Psalmos Aua. Jacob\nautem génuit Joseph virum\nMaríæ, de qua natus est Jesus,\nqui vocátur Christus, alleliia. N\n\nPsalmus Dixit Dóminus. cum\nceteris de Communi unius Confessoris, pag. 76*.",
+ "chars": 2237,
+ "word_count": 365,
+ "mean_conf": 88.18,
+ "weak_pct": 8.22,
+ "weak_words": [
+  [
+   57.7,
+   "ineffabili"
+  ],
+  [
+   66.2,
+   "beatum"
+  ],
+  [
+   59.6,
+   "sanctissimze"
+  ],
+  [
+   62.4,
+   "—"
+  ],
+  [
+   64.8,
+   "resta,"
+  ],
+  [
+   23.4,
+   "Dominice"
+  ],
+  [
+   9.1,
+   "K."
+  ],
+  [
+   61.3,
+   "tie,"
+  ],
+  [
+   29.4,
+   "quae"
+  ],
+  [
+   48.5,
+   "autem"
+  ],
+  [
+   60.6,
+   "ornávit"
+  ],
+  [
+   63.1,
+   "lüa."
+  ],
+  [
+   0.0,
+   "induit"
+  ],
+  [
+   36.8,
+   "Capitulum."
+  ],
+  [
+   43.9,
+   "Er"
+  ],
+  [
+   35.9,
+   "Allelüia,"
+  ],
+  [
+   68.1,
+   "lüia."
+  ],
+  [
+   42.1,
+   "deduxit"
+  ],
+  [
+   22.8,
+   "Allelüia,"
+  ],
+  [
+   45.0,
+   "deduxit"
+  ],
+  [
+   58.0,
+   "Ey."
+  ],
+  [
+   51.5,
+   "Líbani"
+  ],
+  [
+   0.0,
+   "fíliee"
+  ],
+  [
+   31.3,
+   "R."
+  ],
+  [
+   69.6,
+   "lüix."
+  ],
+  [
+   54.7,
+   "tuae,"
+  ],
+  [
+   0.0,
+   "Rr."
+  ],
+  [
+   63.3,
+   "Maríze,"
+  ],
+  [
+   64.7,
+   "vocátur"
+  ],
+  [
+   65.4,
+   "liia."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 109,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "DOMINICA A!\n\nCanticum Zacharisx. Luc. r.\n)ENEDICrUS Dóminus Deus\nIsrael, * quia visitávit, et\nfecit redemptiónem plebis suae:\n\nEt eréxit cornu salutis nobis: *in domo David pueri sui.\n\nSicut locutus est per os sanctórum, * qui a sæculo sunt,\nprophetárum ejus :\n\nSalutem ex inimícis nostris, *\net de manu ómnium, qui odérunt nos :\n\nAd faciéndam misericórdiam\ncum pátribus nostris : * et memorári testaménti sui sancti,\n\nJusjurándum, quod juràvit\nad Abraham patrem nostrum,*\ndaturum se nobis :\n\nUt sine tímóre, de manu inimicórum nostrórum liberáti, *\nserviámus illi.\n\nIn sanctitáte,et justitia coram\nipso, * ómnibus diébus nostris.\n\nEt tu puer, Prophéta Altissimi\nvocáberis :* praeibis enim ante\nfáciem Dómini paráre vias\nejus :\n\nAd dandam sciéntiam salutis\nplebi ejus : * in remissiónem\npeccatórum eórum :\n\nPer viscera misericórdia: Dei\nnostri : * in quibus visitávit nos\nóriens ex alto :\n\nIllumináre his, qui in ténebris,\net in umbra mortis sedent : *\n\nad dirigéndos pedes nostros in\nviam pacis.\n\n* Canticum Benedictus. per\ntotum annum dicitur in Laudibus.\n\nAntiphona et Oratio, prout\nsuo loco notatum fuerit.\n\nAD MEMORIAM DE CRUCE\n\nTEMPORE RESURRECTIONIS :\n\nA Dominica in Albis usque\nad Vigiliam Ascensionis exclusive, de Cruce facienda est\n\nMemoria quotidie in Laudibus,\nexceptis festis Duplicibus et\nTotis Duplicibus :\n\nAna. Crucifíxus surréxit a\nmórtuis, et redémit nos, alle-\n]uia, alleluia,\n\nY. Dicite in natiónibus, alleluia. E. Quia Dóminus regnávit a ligno, aíleluia.\n\nOratio.\n\nD: qui pro nobis Filium\ntuum Crucis patibulum\nsubire voluisti, ut inimíci a nobis expélleres potestátem, concéde nobis fámulis tuis ut resurrectiónis grátiam consequámur ; Per eumdem.\n\nAD MEMORIAM DE B, MARIA V.\nIN DOMINICIS :\n\nIn omnibus Dominicis per\ntotum aunum, quando de simplici Dominica agitur, fit Memoria de beata Maria in Laudibus :\n\nAna. Sub tuum praesídium\nconfugimus sancta Dei Génitrix : nostras deprecatiónes ne\ndespicias in necessitátibus, sed\n\na periculis cunctis libera nos\n\nsemper Virgo benedicta. T. P.\n\nAlleluia.\n\nY. Post partum Virgo invio-\n\nláta permansíisti. T. P. Alleluia. . Dei Génitrix intercéde\npro nobis, T. P. Alleluia.\nOratio.\nROTEGE Dómine fámulos\n\nP tuos subsidiis pacis ; et beá-\n\ntz» Maríæ semper Virginis pa-\n\ntrociniis confidéntes a cunctis\nhóstibus redde securos : Per\n\nDóminum.\n\n« Modunm terminandi Horas\n: [require ante Completorium.\n\na",
+ "chars": 2365,
+ "word_count": 391,
+ "mean_conf": 88.81,
+ "weak_pct": 8.44,
+ "weak_words": [
+  [
+   62.9,
+   "A!"
+  ],
+  [
+   0.0,
+   "Zacharisx."
+  ],
+  [
+   66.2,
+   ")ENEDICrUS"
+  ],
+  [
+   59.0,
+   "visitávit,"
+  ],
+  [
+   61.4,
+   "suae:"
+  ],
+  [
+   51.3,
+   "locütus"
+  ],
+  [
+   55.9,
+   "juràvit"
+  ],
+  [
+   33.4,
+   "justitia"
+  ],
+  [
+   8.7,
+   "Altissimi"
+  ],
+  [
+   43.5,
+   ":*"
+  ],
+  [
+   57.1,
+   "praeibis"
+  ],
+  [
+   61.4,
+   "misericórdia:"
+  ],
+  [
+   66.5,
+   "Illumináre"
+  ],
+  [
+   45.9,
+   "Crucifíxus"
+  ],
+  [
+   44.3,
+   "]üia,"
+  ],
+  [
+   46.5,
+   "aílelüia."
+  ],
+  [
+   44.8,
+   "patibulum"
+  ],
+  [
+   22.1,
+   "voluisti,"
+  ],
+  [
+   64.5,
+   "eümdem."
+  ],
+  [
+   23.5,
+   "moria"
+  ],
+  [
+   24.4,
+   "despicias"
+  ],
+  [
+   3.3,
+   "periculis"
+  ],
+  [
+   27.6,
+   "permansíisti."
+  ],
+  [
+   60.2,
+   "lüia."
+  ],
+  [
+   33.4,
+   "."
+  ],
+  [
+   46.2,
+   ";"
+  ],
+  [
+   62.4,
+   "tz»"
+  ],
+  [
+   47.0,
+   "Dóminum."
+  ],
+  [
+   34.3,
+   "Modunm"
+  ],
+  [
+   14.5,
+   ":"
+  ],
+  [
+   24.0,
+   "[require"
+  ],
+  [
+   45.3,
+   "Completorium."
+  ],
+  [
+   38.8,
+   "a"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

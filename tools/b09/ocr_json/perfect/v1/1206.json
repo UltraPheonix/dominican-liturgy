@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 1206,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "1120 DIE XXX. APRILIS. S.\n\nQui per ingéntes variósque\ncasus\n\nOrbe terrárum cruciántur om-\n\nnes, m\nQuotque vel curis agitántur\nipsi\nUndique diris.\nSuPPETENT nobis tótidem\ncanénda, '\n\nSi tuæ laudes repetántur om-\n\nnes:\n\n'Tu quidem longe pietáte cun-\n\nctis\nInclyta praestas.\nGRATIAS summas habeámus\nomnes\n\nFílio magni Genitóris almo :\n\nSpíritum sanctum venerémur,\net sit\nLaus tamen una. Amen.\nIN NOCTURNO.\n\nAna. Admirábilem Dei nostri\ncleméntiam contemplári máxima Catharinae constántia nos\nsemper efficiet, alleluia. Psalmi\nex primo Nocturno de Communi unius Virginis, pag. 88*.\n\nAna. Misericórdia summa\nerga egénos atque agrótos\nsummópere affécta, ipsórum\nærumnas deflére hæc Virgo\nsolébat, alleluia.\n\nAna.  Christiános | quidem\ntanta caritáte prosequebátur,\nut eórum amóre incénsa diu\nnoctuque flagráret, alleluia.\n\nX. Diffusa est grátia in làbiis tuis, alleluia. E. Proptérea\nbenedixit te Deus in ætérnum,\nalleluia.\n\n* Benedictiones secundum ordinem Nocturnorum, scilicet\nDominica, Feria secunda et\nFeria quinta Benedictio Benedictióne perpétua. cum ceteris\nduabus; Feria tertia et Feria\nsexta Benedictio Deus Pater.\n\nCATHARINZZ SENENSIS,\n\n, ^ ETR———\nomnípotens. cum ceteris dua.\nbus; Feria quarta et Sabbato\nBenedictio Ille nos benedícat\ncum ceteris duabus. !\n\nDe Epístola beáti Pauli\nApóstoli ad Gálatas,\nLectio j. Cap. 6.\nMP anten absit gloriári,\nnisi in Cruce Dómini no.\n\nstri Jesu Christi : per quem\nmihi mundus crucifíxus est, et\nego mundo. In Christo enim\nJesu neque circumcísio áliquid\nvalet, neque præputium, sed\nnova creatura. Et quicumque\nhanc régulam secuti fuerint,\npax super illos, et misericórdia,\net super Israel Dei. De cétero\nnemo mihi moléstus sit : ego\nenim stígmata Dómini Jesu in\ncórpore meo porto. Grátia Dó\nmini nostri Jesu Christi, cum\nspiritu vestro, fratres. Amen,\nTu autem Dómine...\n\nEj j. Nihil huic Virgini sá-\ntius, nihilque dígnius in rerum\nnatura visum est quam Jesu\nChristi praecépta * Et vitam\naetérnam ómnibus persuadére,\nalleluia. Y. Dedit enim semper óperam revocáre pérditos.\n— Et vitam.\n\n(Ex Romano Breviario.)\n\nLectio ij. ld\nATHARINA Virgo Senénsis,\npiis orta paréntibus, beati\nDomínici hábitum, quem Sorores de Poeniténtia gestant, Impetrávit. Summa ejus fuit abs\ntinéntia et admirábilis vitæ\naustéritas, Invénta est aliquan\n\ndo a die Cinerum usque à\nAscensiónem Dómini jejunium\nperduxísse, sola Eucharistit\ncommunióne conténta. Luct*\nbátur quam frequentissime\ncum demónibus, multisqt*",
+ "chars": 2428,
+ "word_count": 371,
+ "mean_conf": 88.47,
+ "weak_pct": 9.43,
+ "weak_words": [
+  [
+   67.1,
+   "'"
+  ],
+  [
+   0.0,
+   "praestas."
+  ],
+  [
+   48.0,
+   "Admirábilem"
+  ],
+  [
+   0.0,
+   "Catharinae"
+  ],
+  [
+   42.7,
+   "agrótos"
+  ],
+  [
+   67.3,
+   "eerümnas"
+  ],
+  [
+   63.8,
+   "haec"
+  ],
+  [
+   62.5,
+   "|"
+  ],
+  [
+   59.9,
+   "X."
+  ],
+  [
+   56.6,
+   "là-"
+  ],
+  [
+   57.5,
+   "E."
+  ],
+  [
+   60.5,
+   "Pater."
+  ],
+  [
+   39.6,
+   "————"
+  ],
+  [
+   30.9,
+   "CATHARINZZ"
+  ],
+  [
+   4.8,
+   "ETR———"
+  ],
+  [
+   0.0,
+   "!"
+  ],
+  [
+   52.7,
+   "MP"
+  ],
+  [
+   29.2,
+   "anten"
+  ],
+  [
+   50.8,
+   "Dó"
+  ],
+  [
+   0.0,
+   "Dómine..."
+  ],
+  [
+   37.4,
+   "Virgini"
+  ],
+  [
+   29.7,
+   "allelüia."
+  ],
+  [
+   64.1,
+   "ld"
+  ],
+  [
+   66.7,
+   "beati"
+  ],
+  [
+   60.6,
+   "Soro-"
+  ],
+  [
+   68.4,
+   "Poeniténtia"
+  ],
+  [
+   54.1,
+   "vitz"
+  ],
+  [
+   22.6,
+   "aliquan"
+  ],
+  [
+   66.7,
+   "à"
+  ],
+  [
+   57.5,
+   "jejünium"
+  ],
+  [
+   58.4,
+   "perduxísse,"
+  ],
+  [
+   4.4,
+   "Eucharistit"
+  ],
+  [
+   22.0,
+   "Luct*"
+  ],
+  [
+   51.9,
+   "demónibus,"
+  ],
+  [
+   40.2,
+   "multisqt*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

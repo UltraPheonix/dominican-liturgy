@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 1034,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "952 . DIE VII. NOVEMBRIS. R\n\nHispáni, atque Vicárii Apostólici per Tunquínum constituti. Et Hierónymus quidem,\npostquam Prædicatórum Ordinem ingréssus fuerat et in\nTunquinum trajécerat, trigínta ámplius annos vineam illam\nDominicam indefésso labóre\nexcóluit, pluries ad necem\nquzesítus, donec tandem una\ncum fidéli fámulo suo atque\nCatechista Tosépho Khang indigena, in satéllitum manus\nincidit, mox in cárcerem relegándus. Valentínus porro, vir\nplane apostólici péctoris quamvis cetáte Junior, paucis post\ndiébus in eódem loco captus\nest simul cum Petro Almató,\nSacerdóte, pari animárum stuádio vehementíssime accénso.\nQui omnes, post fidem strénue\nante judices confirmátam,anno\nmillésimo octingentésimo sexagésimo primo, cápitis obtruncatióne martyrii palmam\nsunt consecuti, anno vero millésimo nongentésimo sexto a\nPio Papa Décimo beatórum\nCielitum albo eódem Decréto,\nquo prióres illi Mártyres Tunquinénses, sunt adscripti.\nIN III. NOCTURNO.\n\nHamilia in Evangelium Videns Jesus turbas. de Communi plurimorum Martyrum,\npag. 65*.\n\nDIE VII. NOVEMBRIS.,\nB. PETRI A RODULPHIA\n(VULGO RUFFIA)\nMART. ORD. PRJED.\nDUPLEX. Oratio.\nDeus, qui beáto Petro fàá-\n\" mulo tuo misericórditer |.\ntribuísti pro veræ fídei defeni PETRI A RODULPHIA,\n\nsióne martyrio coronári : ejus\nméritis et intercessióne con.\ncéde ut fide, quce per carita.\ntem operátur, tibi jugiter placére valeámus. Per,\nIN I. NOCTURNO.\nLectiones Exístimo. de Com.\nmuni unius Martyris non Pon.\nlificis, pag. 49*.\nIN Il, NOCTURNO.\nLectio iv.\n\nETRUS, ccepto jam sæculo\nP décimo quarto, ex nobilíssima Savilianénsi Cambianórum familia ortus perhibétur\nin eo tunc Taurinénsis, nunc\nvero Salutiénsis dicecésis óppido, quod Rodulphía, et vul-\n£o Ruffía appellátur. Divino\nNumine afflátum cepil eum\na puero magna terrenárum\nrerum contémptio : indéque\n\nmundo ejusque oblectatiónibus valedicens, Prædicatórum\nOrdini nomen dedit, Institutum illud proféssus, tot jam\ninsígnium virórum sanctitate,\ndoctrina, gestisque  fórtibus\nillustratum, eórum imitatióni\nádeo fervénter incubuit, ut\nbrevi preestantióribus quibusque Ordinis alumnis compararétur. Ac inter virtutes, qui-\nbus egrégie auctus ornatusque\nest, præcipua laude celebrántur religiósa illa, quam semper\nretinuit, patérnæ domus et\nconsanguineórum oblívio; tum\npatientissima  paupértas, ac\nprofunda humilitas, quæ vel\nipsa oris modéstia et affabilitáte mirífice appareret.\n\nLectio v,\n\nRATIONI autem et rerum\n\ndivinárum contemplatión!\ntam sédula pietáte diu noctu-",
+ "chars": 2462,
+ "word_count": 364,
+ "mean_conf": 87.3,
+ "weak_pct": 9.62,
+ "weak_words": [
+  [
+   51.3,
+   "."
+  ],
+  [
+   61.4,
+   "NOVEMBRIS."
+  ],
+  [
+   58.6,
+   "Tunquínum"
+  ],
+  [
+   15.4,
+   "Przedicatórum"
+  ],
+  [
+   29.4,
+   "quzesítus,"
+  ],
+  [
+   4.2,
+   "incidit,"
+  ],
+  [
+   47.9,
+   "stüá-"
+  ],
+  [
+   45.8,
+   "consecuti,"
+  ],
+  [
+   40.1,
+   "Cielitum"
+  ],
+  [
+   38.3,
+   "NOVEMBRIS.,"
+  ],
+  [
+   0.0,
+   "PRJED."
+  ],
+  [
+   59.2,
+   "fàá-"
+  ],
+  [
+   26.3,
+   "\""
+  ],
+  [
+   59.0,
+   "|."
+  ],
+  [
+   39.2,
+   "i"
+  ],
+  [
+   9.2,
+   "quce"
+  ],
+  [
+   49.6,
+   "Exístimo."
+  ],
+  [
+   49.7,
+   "lificis,"
+  ],
+  [
+   45.5,
+   "ccepto"
+  ],
+  [
+   4.0,
+   "Divino"
+  ],
+  [
+   24.3,
+   "afflátum"
+  ],
+  [
+   59.7,
+   "cepil"
+  ],
+  [
+   68.8,
+   "|a"
+  ],
+  [
+   67.9,
+   "terrenárum"
+  ],
+  [
+   65.2,
+   "ejüsque"
+  ],
+  [
+   26.7,
+   "Przedicatórum"
+  ],
+  [
+   39.2,
+   "sanctitate,"
+  ],
+  [
+   38.0,
+   " fórtibus"
+  ],
+  [
+   21.2,
+   "alümnis"
+  ],
+  [
+   22.6,
+   "przecipua"
+  ],
+  [
+   38.3,
+   "celebrán-"
+  ],
+  [
+   63.1,
+   "patérnze"
+  ],
+  [
+   68.7,
+   "oblívio;"
+  ],
+  [
+   69.3,
+   " paupértas,"
+  ],
+  [
+   36.5,
+   "RATIONI"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.45
+}

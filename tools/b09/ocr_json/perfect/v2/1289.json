@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 1289,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM DE\n\nter Officium diei Animarum,\nad easdem Vigilias persolvendas. Et notandum, quod Anniversarium quodlibet eo die,\nuo positum est in Breviario,\ndebet celebrari : nisi in illo die\noccurrerit Dominica,aut festum\ndeprzecepto, vel Totum Duplex,\nquod ceteris ejusdem ritus in\nconcomitantia sit prieponendum, aut Feria iv. Cinerum :\nquo in casu Anniversarium\ntransfertur in sequentem diem\nsimiliter non impeditam.\n\nT Si in Hora canonica immediate praecedenti factae sunt in\nchoro Prostrationes, fiant quoque in Officio Defunctorum,\netiam si solemne fuerit, Finita\npost Canticum Magníficat. in\nVesperis, vel post. Canticum\nBenedictus. in Laudibus Antiphona, Fratres prostrati dicant secreto Pater noster. et\nvoce mediocri Psalmum Lauda\nánima mea. in Vesperis, in\nLaudibus vero Psalmum De\nprofundis. Post primam Orationem se erigant, et ad Pater\nnoster. post Requiéscant in\npace. iterum se prosternant,\n\n1 Si autem Prostrationes non\nfiant, inclinet Chorus contra\nChorum ad utrumque Pater\nnoster. et ad primam Orationem. Psalmus vero Lauda ánima mea, et Psalmus De profundis. a Fratribus erectis toti\ndicendi sunt.\n\nAD VESPERAS.\n\n, Absque Pater noster. absolute\ninchoetur :\nPsalmus r14.\n\nILEXI, quóniam exáudict\n— Dóminus * vocem oratiónis meæ,\n.FUNCTORUM. Myr\n\nQuia inclinávit aurem suam\nmihi : * et in diébus meis invocábo.\n\nCircumdedérunt me dolóres\nmortis ;: * et pericula inférni\ninvenérunt me,\n\nTribulatiónem et dolórem invéni : * et nomen Dómini invocavi.\n\nO Dómine líbera ánimam\nmeam :* miséricors Dóminus,\net justus, et Dcus noster miserétur.\n\nCustódiens párvulos Dóminus : * humiliátus sum, et liberávit me.\n\nConvértere ánima mea in réquiem tuam : * quia Dóminus\nbenefécit tibi.\n\nQuia erípuit ánimam meam\nde morte : * óculos meos a lácrimis, pedes meos a lapsu.\n\nPlacébo Dómino * in regióne\nvivórum.\n\nRéquiem ætérnam dona eis\nDómine : * et lux perpétua\nluceat eis. * Iste V. dicatur in\nfine singulorum Psalmorum et\nCanticorum, nisi aliter notatum fuerit,\n\nAna. Placébo Dómino in regióne vivórum.\n\nPsalmus t 19.\n\nDp Dóminum cum tribulàárer\n. clamávi:* et exaudivit me,\nDómine libera ánimam meam\na lábiis iniquis, * eta lingua\ndolósa. .\nQuid detur tibi, aut quid\napponátur tibi * ad linguam\ndolósam ?\nSagíttzee poténtis acutæ, *\ncum carbónibus desolatóriis.\nHeu mihi, quia incolátus\nmeus prolongátus est : * habi-.\ntávi cum habitántibus Cedar\nmultum íncola fuit ánima mea,\n\n—ÀU",
+ "chars": 2385,
+ "word_count": 397,
+ "mean_conf": 89.96,
+ "weak_pct": 7.05,
+ "weak_words": [
+  [
+   43.5,
+   "praecedenti"
+  ],
+  [
+   66.8,
+   "phona,"
+  ],
+  [
+   21.1,
+   "cant"
+  ],
+  [
+   67.3,
+   "Lauda"
+  ],
+  [
+   67.1,
+   "prosternant,"
+  ],
+  [
+   53.6,
+   "áni-"
+  ],
+  [
+   45.7,
+   "fündis."
+  ],
+  [
+   59.2,
+   "exáudict"
+  ],
+  [
+   24.0,
+   ".FUNCTORUM."
+  ],
+  [
+   17.3,
+   "Myr"
+  ],
+  [
+   56.2,
+   "|"
+  ],
+  [
+   62.0,
+   ";:"
+  ],
+  [
+   61.4,
+   "pericula"
+  ],
+  [
+   65.8,
+   "Dómini"
+  ],
+  [
+   49.6,
+   "vocavi."
+  ],
+  [
+   58.4,
+   "vivórum."
+  ],
+  [
+   45.0,
+   "tribulàárer"
+  ],
+  [
+   65.1,
+   "a"
+  ],
+  [
+   65.1,
+   "lábiis"
+  ],
+  [
+   57.2,
+   "."
+  ],
+  [
+   41.1,
+   "|"
+  ],
+  [
+   41.1,
+   "apponátur"
+  ],
+  [
+   53.0,
+   "dolósam"
+  ],
+  [
+   53.0,
+   "?"
+  ],
+  [
+   47.8,
+   "Sagíttzee"
+  ],
+  [
+   68.7,
+   "acütze,"
+  ],
+  [
+   53.2,
+   "habi-."
+  ],
+  [
+   16.7,
+   "—ÀÜ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

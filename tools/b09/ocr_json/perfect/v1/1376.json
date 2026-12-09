@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 1376,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "7o* COMMUNE UNIUS CO?\n\nAna. Tu es glória mea, tu es\nsuscéptor meus Dómine : tu\nexáltas caput meum, et exaudísti me de monte sancto tuo.\n\nY Amávit eum Dóminus, et\nornávit eum. Ey. Stolam glóriae\ninduit eum.\n\nDe Epístola prima beáti Pauli\nApóstoli ad Timótheum.\nLectio j. Cap. 3.\n\nIDELIS sermo : Si quis EpiE Scopátum desiderat, bonum\nopus desiderat. Opórtet ergo\nEpiscopum  irreprehensibilem\nesse, uníus uxóris virum, sóbrium, prudéntem, ornátum,\npudícum, hospitálem, doctórem, non vinoléntum, non percussórem, sed modéstum : non\nlitigiósum, non cupidum, sed\nsuce dómui bene præpósitum :\nfilios habéntem subditos cum\nomni castitáte. Si quis autem\ndómui sua praeésse nescit,\nquómodo Ecclésiae Dei diligéntiam habébit? Non neóphytum : ne in supérbiam elátus, in judícium íncidat diáboli. Opórtet autem illum et\ntestimónium habére bonum ab\niis, qui foris sunt, ut non in\noppróbrium íncidat, et in láqueum diáboli.\n\nly. j. Euge serve bone, et fidélis, quia in pauca fuísti fidélis,\nsupra multa te constituam :\n* Intra in gáudium dómini tui.\nX Dómine quinque talénta\ntradidísti mihi, ecce ália quinque superlucrátus sum. —\nIntra.\n\nDe Epístola ad Titum.\nLectio ij. Cap. r.\n\nPORTET Epíscopum sine\n— crimine esse, sicut Dei\ndispensatórem : non supérbum, non iracundum, non\n\nNFESSORIS PONTIFICIS.\n\nvinoléntum, non percussóreg;\nnon turpis lucri cupidum : sed\nhospitàlem, benígnum, s.\nbrium, justum, sanctum, con.\ntinéntem, amplecténtem eum\nqui secándum doctrínam est.\nfidélem sermónem :ut potens sit\nexhortári in doctrína sana, et\neos, qui contradicunt, arguere,\n. ij. Justus germinábit sicut\nlilium, * Et florébit in ætérnum ante Dóminum. Y, Plan.\ntátus in domo Dómini, in átriis\ndomus Dei nostri. — Et florébit.\n\nLectio ii]. Cap. 2.\nU autem lóquere quæ decent sanam doctrínam :\n\nsenes ut sóbrii sint, pudici,\nprudéntes, sani in fide, in dilectióne, in patiéntia : anus\nsimiliter in hábitu sancto, non\ncriminatriíces, non multo vino\nserviéntes, bene docéntes : ut\nprudéntiam | dóceant  adolescéntulas, ut viros suos ament,\nfilios suos diligant, prudéntes,\ncastas, sÓóbrias, domus curam\nhabéntes, benignas, subditas\nviris suis, ut non blasphemétur\nverbum Dei.\n\nly. iij. Iste Sanctus digne in\n\nmemóriam vértitur hóminum,\nqui ad gáudium tránsiit angelórum : * Quóniam in hac\nperegrinatióne solo córpore\nconstitutus, cogitatióne et aviditáte In illa ætérna pátria\nconversátus est. X. Vinculis\ncarnis absolutus, taléntum sibi\ncréditum Dómino suo duplicátum reportávit. — Quóniam.\nGlória. Tn illa ætérna pátria.\n\nIN II. NOCTURNO.\nPsalmus 4. j\nUM invocárem exaudivit\nme Deus justítiae meæ :*\nin tribulatióne dilatásti mihi.\n\nlen rad",
+ "chars": 2615,
+ "word_count": 427,
+ "mean_conf": 89.91,
+ "weak_pct": 7.03,
+ "weak_words": [
+  [
+   62.9,
+   "7o*"
+  ],
+  [
+   20.2,
+   "desiderat."
+  ],
+  [
+   43.7,
+   " irreprehensibilem"
+  ],
+  [
+   52.6,
+   "suce"
+  ],
+  [
+   27.7,
+   "praeésse"
+  ],
+  [
+   48.5,
+   "Ecclésiae"
+  ],
+  [
+   44.2,
+   "diá-"
+  ],
+  [
+   66.1,
+   "Intra"
+  ],
+  [
+   25.7,
+   "X"
+  ],
+  [
+   46.5,
+   "———"
+  ],
+  [
+   16.4,
+   "percussóreg;"
+  ],
+  [
+   63.8,
+   "hospitàlem,"
+  ],
+  [
+   68.7,
+   "benígnum,"
+  ],
+  [
+   10.2,
+   "s."
+  ],
+  [
+   38.6,
+   "secándum"
+  ],
+  [
+   67.0,
+   "eos,"
+  ],
+  [
+   63.0,
+   "contradicunt,"
+  ],
+  [
+   69.0,
+   "ij."
+  ],
+  [
+   30.4,
+   "zetér-"
+  ],
+  [
+   28.7,
+   "Y,"
+  ],
+  [
+   66.3,
+   "similiter"
+  ],
+  [
+   59.4,
+   "criminatriíces,"
+  ],
+  [
+   62.7,
+   "|"
+  ],
+  [
+   57.3,
+   "sÓóbrias,"
+  ],
+  [
+   42.8,
+   "benignas,"
+  ],
+  [
+   50.8,
+   "ly."
+  ],
+  [
+   47.7,
+   "j"
+  ],
+  [
+   6.5,
+   "meze"
+  ],
+  [
+   33.6,
+   "len"
+  ],
+  [
+   25.8,
+   "rad"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.48
+}

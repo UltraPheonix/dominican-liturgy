@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 137,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "FERIA SECUNDA\n\n—- — RD\n\nQuia benedicéntes ei hereditábunt terram : * maledicéntes autem ei disperibunt.\n\nApud Dóminum: gressus hóminis dirigéntur : * et viam\nejus volet.\n\nCum ceciderit, non collidétur : * quia Dóminus supponit\nmanum suam.\n\nJunior fui, étenim sénui : *\net non vidi justum derelictum,\nnec semen ejus quaerens panem.\n\nTota die miserétur et cómmodat : * et semen illius in\nbenedictióne erit.\n\nDeclina a malo, et fac bonum : * et inhábita in seculum\nsceculi,\n\nQuia Dóminus amat judícium, * et non derelínquet sanctos suos : * in ætérnum conservabuntur.\n\nInjusti puniéntur : * etsemen\nimpiórum peribit.\n\nJusti autem hereditábunt terram : * et inhabitábunt in sæculum sceculi super eam.\n\nOs justi meditubitur sapiéntiam, * et lingua ejus loquétur\njudicium.\n\nLex Dei ejus in corde ipsius: *\net non supplantabuntur gresSus &jus,\n\nConsiderat peccátor justum: *\n*t quærit mortificáre eum.\n\nDóminus autem non derelínquet eum in mánibus ejus : *\nnec damnábit eum cum judicáhitur illi.\n\nExspécta Dóminum, et custódi viam ejus : * et exaltábit\nt* ut hereditáte cápias terram : * cum perierint peccatóres vidébis,\n\nVidi ímpium  superexaltálum, * et elevátum sicut cedros\nLibani.\n\n* ae\n\nEt transivi, et ecce non erat:*\net quaesivi eum, et non est invéntus locus ejus.\n\nCustódi innocéntiam, et vide\næquitátem : * quóniam sunt\nreliquiae hómini pacifico.\n\nInjusti autem disperibunt simul : * relíquiæ impiórum interibunt.\n\nSalus autem justórum a Dómino :* et protéctor eórum in\ntémpore tribulatiónis.\n\nEt adjuvábit eos Dóminus,\net liberábit eos : * et éruet eos\na peccatoribus, * et salvábit\neos : quia speravérunt in eo.\n\nPsalmus 37.\nDomine ne in furóre tuo\nárguas me, * neque in ira\ntua corripias me.\n\nQuóniam sagíttae tuæ infixæ\nsunt mihi : * et confirmásti\nsuper me manur tuam.\n\nNon est sánitas in carne mea\na fácie iræ tuae : * non est pax\nóssibus meis a fácie peccatórum meórum.\n\nQuóniam iniquitátes meae supergréssæ sunt caput meum: *\net sicut onus grave gravátce\nsunt super me.\n\nPutruérunt et corruptæ sunt\n\ncicatríces meæ, * a fácie insipiéntiæ meæ,\n\nMiser factus sum, et ctrvátus sum usque in finem : * tota\ndie contristátus ingrediébar.\n\nQuóniam lumbi mei impiéti\nsunt illusiónibus : * et non est\n\nsánitas In carne mea.\n\nAfflictus sum, et humiliátus\nsum nimis : * rugiébam a gémitu cordis mei.\n\nDómine, ante te omne desidérium meum : * et gémitus\nmeus a te non est abscónditus.",
+ "chars": 2385,
+ "word_count": 439,
+ "mean_conf": 88.21,
+ "weak_pct": 7.74,
+ "weak_words": [
+  [
+   28.9,
+   "—-"
+  ],
+  [
+   28.9,
+   "—"
+  ],
+  [
+   7.1,
+   "RD"
+  ],
+  [
+   65.8,
+   "Dóminum:"
+  ],
+  [
+   39.2,
+   "ceciderit,"
+  ],
+  [
+   56.4,
+   "sénui"
+  ],
+  [
+   56.4,
+   ":"
+  ],
+  [
+   1.8,
+   "quaerens"
+  ],
+  [
+   36.5,
+   "*"
+  ],
+  [
+   36.5,
+   "et"
+  ],
+  [
+   14.2,
+   "seculum"
+  ],
+  [
+   47.0,
+   "sceculi,"
+  ],
+  [
+   6.2,
+   "Injüsti"
+  ],
+  [
+   29.2,
+   "sceculi"
+  ],
+  [
+   64.6,
+   "eam."
+  ],
+  [
+   25.4,
+   "ipsius:"
+  ],
+  [
+   28.1,
+   "&jus,"
+  ],
+  [
+   68.5,
+   "€t"
+  ],
+  [
+   59.8,
+   "mortificáre"
+  ],
+  [
+   67.6,
+   "judicá-"
+  ],
+  [
+   58.3,
+   " superexaltá-"
+  ],
+  [
+   0.0,
+   "€"
+  ],
+  [
+   43.0,
+   "ae"
+  ],
+  [
+   37.1,
+   "MATUTINUAL."
+  ],
+  [
+   39.6,
+   "transivi,"
+  ],
+  [
+   32.9,
+   "zequitátem"
+  ],
+  [
+   41.1,
+   "relíquize"
+  ],
+  [
+   49.9,
+   "teribunt."
+  ],
+  [
+   0.0,
+   "peccatoribus,"
+  ],
+  [
+   35.4,
+   "corripias"
+  ],
+  [
+   34.1,
+   "sagíttae"
+  ],
+  [
+   48.1,
+   "tuae"
+  ],
+  [
+   61.1,
+   "pergréssze"
+  ],
+  [
+   27.8,
+   "gravátce"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

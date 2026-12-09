@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 110,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "24 DOMINICA ,\n\nPSALMI DICENDI AD LAUDES\nDOMINICA IN SEPTUAGESIMA\nET DEINCEPS IN DOMINICIS\nUSQUE AD RAMOS INCLUSIVE,\nQUANDO DEDOMINICA AGITUR:\nPsalmus so.\nMiserere mei Deus, * secundum magnam misericórdiam tuam.\n\nEt secundum multitudinem\nmiseratiónum tuárum, * dele\niniquitátem meam. ^\n\nAmplius lava me ab iniquitáte mea : * et a peccáto meo\nmunda me.\n\nQuóniam iniquitátem meam.\nego cognósco : * et peccátum meum contra me est semper.\n\nTibi soli peccávi, et malum coram te feci : * ut justificéris in sermónibus tuis, et vincas cum judicáris.\n\nEcce enim in iniquitátibus\nconcéptus sum : * et in peccátis concépit me mater mea.\n\nEcce enim veritátem dilexísti : * incérta, et occulta sapiéntiæ tuæ manifestásti mihi.\n\nAspérges me hyssópo, et\nmundábor : * lavábis me, et\nsuper nivem dealbábor.\n\nAuditui meo dabis gáudium\net laetitiam : * et exsultábunt\nossa humiliáta.\n\nAvérte fáciem tuam a peccátis meis :* et omnes iniquitátes\nmeas dele.\n\nCor mundum crea in me\nDeus : * et spíritum rectum\ninnova in viscéribus meis.\n\nNe projícias me a fácie tua : *\n*t spíritum sanctum tuum ne\náuferas a me.\n\nRedde mihi lzetítiamsalutáris\ntut : * et spiritu principáli confirma me.\nAD LAUDES.\n\nDocébo iniquos vias tuas :*\net impii ad te converténtur,\n\nLibera me de sanguinibus\nDeus, Deus salutis meæ : * e\nexsultábit lingua mea justitiam\ntuam.\n\nDómine lábia mea apéries : *\net os meum annuntiàábit laudem tuam.\n\nQuóniam si voluísses sacrificium, dedissem utique : * holocáustis non delectáberis.\n\nSacrificium Deo spíritus contribulátus : * cor contrítum, et\nhumiliatum Deus non despícies.\n\nBenigne fac Dómine in bona\nvoluntáte tua Sion : * ut ædificéntur muri Jerusalem.\n\nTunc acceptábis sacrifícium\njustitiae, oblatiónes, et holocáusta : * tunc impónent super\naltáre tuum vítulos.\n\nPsalmus 117.\n\nNFITEMINI Dómino quóniam bonus : * quóniam in\nseculum misericórdia ejus.\n\nDicat nunc Israel quóniam\nbonus : * quóniam in sæculum\nmisericórdia ejus.\n\nDicat nunc domus Aaron : *\nquóniam in sæculum misericórdia ejus.\n\nDicant nunc qui timent Dóminum:* quóniam in sæculum\nmisericórdia ejus.\n\nDe tribulatióne invocávi Dóminum : * et exaudívit me in\nlatitudine Dóminus.\n\nDóminus mihi adjutor : *\nnon timébo quid fáciat mihi\nhomo.\n\nDóminus mihi adjutor : * et\nego despíciam inimícos meos.\n\nBonum est confidere in Dómino, * quam confídere in hómine :\n\n—",
+ "chars": 2322,
+ "word_count": 406,
+ "mean_conf": 90.18,
+ "weak_pct": 6.4,
+ "weak_words": [
+  [
+   50.2,
+   ","
+  ],
+  [
+   59.1,
+   "so."
+  ],
+  [
+   29.4,
+   "laetitiam"
+  ],
+  [
+   62.4,
+   ":*"
+  ],
+  [
+   59.2,
+   ":"
+  ],
+  [
+   59.2,
+   "*"
+  ],
+  [
+   58.4,
+   "€t"
+  ],
+  [
+   67.8,
+   ":"
+  ],
+  [
+   67.8,
+   "*"
+  ],
+  [
+   52.7,
+   "iniquos"
+  ],
+  [
+   65.5,
+   ":*"
+  ],
+  [
+   47.9,
+   "impii"
+  ],
+  [
+   65.0,
+   ":"
+  ],
+  [
+   65.0,
+   "*"
+  ],
+  [
+   37.3,
+   "justitiam"
+  ],
+  [
+   51.3,
+   "annuntiàábit"
+  ],
+  [
+   27.6,
+   "sacrifi-"
+  ],
+  [
+   35.7,
+   ":"
+  ],
+  [
+   35.7,
+   "*"
+  ],
+  [
+   0.0,
+   "humiliatum"
+  ],
+  [
+   60.5,
+   "Benigne"
+  ],
+  [
+   48.4,
+   "zedi-"
+  ],
+  [
+   0.0,
+   "seculum"
+  ],
+  [
+   24.5,
+   "szeculum"
+  ],
+  [
+   66.1,
+   "mine"
+  ],
+  [
+   66.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

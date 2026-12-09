@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 1227,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "COMMUNE APOSTOLORU\n\nIz. Spécie tua * Et pulchritudine tua. Spécie tua. Y. Inténde, próspere procéde, et\nregna. Et pulchritudine tua.\nGlória. Spécie tua.\n\ny. Adjuvabit eam Deus vultu\nsuo. NH. Deus in médio ejus,\nnon commovébitur.\n\nAD NONAM,\n\nCapitulum. Prov. 31.\n\nLT;E filie congregavé-\n\nrunt divitias : tu supergréssa es univérsas  Fallax\ngrátia, et vana est pulchritudo, mulier timens Deum ipsa\nlaudábitur.\n\nE. Adjuvábit eam Deus* Vultu suo, Adjuvábit. Y. Deus in\nmédio ejus, non commovébitur.\nVultu suo. Glória. Adjuvabit.\ny. Elégit eam Deus, et prae-\n\nelésit eam. E. Et habitáre\neam facit in tabernáculo suo.\n\nAD II. VESPERAS.\n\nSuper Psalmos Ana. Grátia\nsuper grátiam muulier sancta\net pudoráta : omnis autem\nponderátio non est digna con-\n\nCOMMUNE *\n\nTEMPORE\n\nCOMMUP\nSEU PLURIUM\n\nAD I. VESPERAS.\nSuper Psalmos Ana. Estóte\nfortes in bello, et pugnáte cum\nantíquo serpente : et accipietis\nregnum  ætérnum, alleluia,\nPsalmus Laudàte pueri. cum\nceteris, pag. 145.\nJM TEMPORE PASCHALL  Ir3*\n\ntinéntis ánimæ. Psalmus Dixit\nDóminus, cum ceteris, ut in\nCommuni — unius — Virginis,\npag. 96*\n\nCapitulum Mulierem fortem.,\nHymnus Hujus obténtu. et\nY. Diffusa est, ut in j. Vesperis, pag. 104*. et pag. 1os*.\n\nAd Magnificat Ana. Accinxit\nfortitàdine lumbos suos, et roborávit bráchium suum : gu-\nstávit, et vidit quia bona est\nnegotiátio ejus : non exstinguétur in nocte lucérna ejus.\n\nIN FESTO\n\n\".. TRIUM LECTIONUM.\n\nAD MATUTINUM.\n\nIns itatormum. Laudémus\nDeum nostrum * In solemnitáte sanctae N.\n\nIN NOCTURNO.\n\nSuper Psalmos Ana. Hæc est,\nquæ nescívit torum in delícto :\nhabébit fructum in respectióne\nanimárum sanctárum.\n\nSANCTORUM\n\nPASCHALI.\nNE UNIUS\nAPOSTOLORUM.\nCapitulum. Ephes. 2.\n\nTAM non estis hóspites et ádI venz : sed estis cives sanctórum, et doméstici Det : su-\n\nperzedificáti super fundaméntum Apostolórum, et Prophe-\ntárum, ipso summo angulári\nlápide Christo Jesu.",
+ "chars": 1871,
+ "word_count": 310,
+ "mean_conf": 87.51,
+ "weak_pct": 9.68,
+ "weak_words": [
+  [
+   62.6,
+   "Iz."
+  ],
+  [
+   69.0,
+   "Adjuvabit"
+  ],
+  [
+   47.0,
+   "NH."
+  ],
+  [
+   35.0,
+   "commovébitur."
+  ],
+  [
+   69.6,
+   "LT;E"
+  ],
+  [
+   49.9,
+   "laudábitur."
+  ],
+  [
+   12.6,
+   "Glória."
+  ],
+  [
+   49.4,
+   "Adjuvabit."
+  ],
+  [
+   32.8,
+   "y."
+  ],
+  [
+   32.8,
+   "Elégit"
+  ],
+  [
+   67.0,
+   "prae-"
+  ],
+  [
+   11.3,
+   "elésit"
+  ],
+  [
+   65.5,
+   "€"
+  ],
+  [
+   51.6,
+   "Ana."
+  ],
+  [
+   0.0,
+   "serpente"
+  ],
+  [
+   0.0,
+   "accipietis"
+  ],
+  [
+   57.4,
+   " zetérnum,"
+  ],
+  [
+   0.0,
+   "alleluia,"
+  ],
+  [
+   41.9,
+   " Ir3*"
+  ],
+  [
+   22.0,
+   "est,"
+  ],
+  [
+   65.8,
+   "pag."
+  ],
+  [
+   42.9,
+   "1os*."
+  ],
+  [
+   48.5,
+   "Accinxit"
+  ],
+  [
+   65.5,
+   "fortitàdine"
+  ],
+  [
+   37.7,
+   "negotiátio"
+  ],
+  [
+   0.0,
+   "\".."
+  ],
+  [
+   64.2,
+   "Ins"
+  ],
+  [
+   22.9,
+   "itatormum."
+  ],
+  [
+   29.7,
+   "NE"
+  ],
+  [
+   67.6,
+   "angulári"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.97
+}

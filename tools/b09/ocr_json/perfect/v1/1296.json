@@ -1,0 +1,172 @@
+{
+ "volume": 1,
+ "pdf_page": 1296,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 205.0,
+ "text": "\nADDENDA E\n\nDIE XXVIII. NOVEMBRIS.\n\nB. ZEDISLAV/E BERKIAN/E\n\nOKD. PR/ED.\nDUPLEX.\n\nQuae hic notata non sunt dicantur de Communi unius nec\nVirginisnecMartyris,pag. 104*.\net sequentibus. Oratio.\nDs qui beátæ Zedíslavze\n\nconcédere dignátus es ut\nte jugiter erécta mente contemplarétur, unáque próximo\nsollícite prospíceret : ea intercedénte, fac nos diligénti studio cæléstibus  insístere, et\ncaritátem piis opéribus exercére. Per.\n\nIN I. NOCTURNO.\nLectiones Mulícrem fortem.\nde Communi unius nec Virginis nec Martyris, pag. 106*.\n\nIN Il. NOCTURNO.\nLectio iv.\n\nEDISLAVA Berkiána in Mo-\n\nrávia nobilíssimis orta paréntibus, jam a téneris annis\nDeo se totam dicávit. Quo\nvero cordis innocéntiam securius tuerétur, summóque Bono\nunice adhæréret, vitam ab hóminum consuetudine remótam\nducere secum ipsa delíberans,\nvix septénnis in nemus aufugit. A suis ávide quæsíta ac\nfeliciter repérta, in arcem patérnam redux, paréntibus subditam in omni re se præbuit.\nAdolescéntiam ingréssa, genitóri morem gerens, viro nupsit\nGallo nómine, castri Lembér84 prope Jablónam in Bohémia principi, génere quidem\n\n: 1T MUTANDA,\n\net cópiis clarissimo, sedg 0b\nánimi incleméntiam Zedíslaya!\ngravíssimo, quæ tamen moli.\nstias ab eo sibi illátas patien.\ntíssime sustínuit. Suscéptos e\nillo fílios ad Dei amórem om.\nnémque virtutem verbo et\nexémplo  studióse educávit,\nQuantum porro per viri pláci.\ntum et doméstica lícuit Officia,\negénos, famélicos, infírmos et\ncaptívos utriusque misericór.\ndiæ juvit opéribus, quibus stri-\nctióra jejunia, protráctas in\nmultam noctem vigiílias, ver.\nberatiónes aliósque sui córporis cruciátus adjunxit.\nLectio v.\nHRISTI patiéntis dolóres\njugiter recolébat. Quin\nétiam sæpius in éxtasim rapta\nac calésti circumfusa splerdóre visa est. Cum porro Pradicatórum Ordinem tunc recens cónditum per Polóniam\net Borussiam propagári rescivisset, ejusdem Ordinis con. !\nvéntum Jablónze habéri vehe- ,\nménter optávit. Quaprópter,\naustéram sui cónjugis indolem\nprécibus demuulcens, obtínuit\nut beáti Patris Domínici filiis\naptum ccenóbium templumque\nspatiósum, sancti Lauréntii\nnuncupándum, ædificaréntur.\nIpsa próprio aere opus pérfid\ncurávit, et Fratres opportunis\nprovéntibus liberalíssime dotávit. Immo, manum óperi admovére non dedignáta, ca.\ncem, arénam, lápides, ligna\nnocte intempésta  deferébat,\nquæ structóres in promptu\nmane facto, reperírent. Quod\nRN no iii",
+ "chars": 2362,
+ "word_count": 353,
+ "mean_conf": 86.58,
+ "weak_pct": 11.05,
+ "weak_words": [
+  [
+   44.2,
+   "XXVIII."
+  ],
+  [
+   59.7,
+   "ZEDISLAV/E"
+  ],
+  [
+   42.5,
+   "Quae"
+  ],
+  [
+   23.6,
+   "Ds"
+  ],
+  [
+   58.9,
+   "beátze"
+  ],
+  [
+   61.4,
+   "Zedíslavze"
+  ],
+  [
+   47.3,
+   " insístere,"
+  ],
+  [
+   28.4,
+   "secü-"
+  ],
+  [
+   60.3,
+   "süb-"
+  ],
+  [
+   6.0,
+   "84"
+  ],
+  [
+   9.0,
+   "principi,"
+  ],
+  [
+   21.0,
+   "————"
+  ],
+  [
+   30.8,
+   ":"
+  ],
+  [
+   60.5,
+   "1T"
+  ],
+  [
+   23.9,
+   "clarissimo,"
+  ],
+  [
+   17.6,
+   "Zedíslaya!"
+  ],
+  [
+   51.6,
+   "quae"
+  ],
+  [
+   65.8,
+   "moli."
+  ],
+  [
+   9.0,
+   "patien."
+  ],
+  [
+   0.0,
+   "illo"
+  ],
+  [
+   56.3,
+   " studióse"
+  ],
+  [
+   36.2,
+   "educávit,"
+  ],
+  [
+   62.2,
+   "Officia,"
+  ],
+  [
+   56.3,
+   "adjunxit."
+  ],
+  [
+   26.5,
+   "patiéntis"
+  ],
+  [
+   56.2,
+   "calésti"
+  ],
+  [
+   30.7,
+   "circumfüsa"
+  ],
+  [
+   12.7,
+   "spler-"
+  ],
+  [
+   58.6,
+   "resci-"
+  ],
+  [
+   39.6,
+   "con."
+  ],
+  [
+   16.7,
+   "demuülcens,"
+  ],
+  [
+   65.7,
+   "Domínici"
+  ],
+  [
+   39.0,
+   "aere"
+  ],
+  [
+   63.3,
+   "pérfid"
+  ],
+  [
+   10.8,
+   "opportunis"
+  ],
+  [
+   32.3,
+   " deferébat,"
+  ],
+  [
+   36.0,
+   "RN"
+  ],
+  [
+   30.8,
+   "no"
+  ],
+  [
+   53.4,
+   "iii"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

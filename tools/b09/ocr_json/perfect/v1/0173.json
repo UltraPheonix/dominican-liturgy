@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 173,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "FERIA QUINTA Al\n\nTu\n\n oezzaesa -\nQuoniam Deus salvam fáciet\nSion : * et ædificabuntur civi-\ntátes Juda. :\nEt inhabitábunt ibi, * et hereditáte acquirent eam.\n\nEt semen servórum ejus possidébit eam, * et qui diligunt\nnomen ejus, habitábunt in ea.\n\nPsalmus 69.\n\nEus in adjutórium meum\nD inténde : * Dómine ad adjuvándum me festina.\n\nConfundántur, et revereántur, * qui quarunt. ánimam\nmeam :\n\nAvertántur retrórsum, et erubéscant, * qui volunt mihi mala :\n\nAvertántur statim erubescéntes, * qui dicunt mihi : Euge, '\neuge.\n\nExsultent et læténtur in te\nomnes qui quaerunt te, * et dicant semper : Magnificétur.\nDóminus : qui díligunt salutá--\nre tuum.\n\nEgo vero egénus, et pauper\nsum : * Deus ádjuva me.\n\nAdjutor meus, et liberátor\nmcus es tu : * Dómine ne moréris.\n\nAna. Dómine Deus in adjutórium meum inténde.\n\nPsalmus 70.\n\nIb te Dómine sperávi, non\n\nconfundar in ætérnum : *\n\nin justítia tua líbera me, et\n\néripe me.\n\nInclína ad me aurem tuam, *\net salva me.\n\nEsto mihi in Deum protectórem, £ et in locum munítum d\nut salvum me fácias,\n\nQuóniam firmaméntum méum, * et refugium meum es\ntu.\n\nDeus meus éripe me de manu\npeccatóris, * et de manu contra legem agéntis et iniqui :\n\nQuóniam tu es patiéntia mea\nDómine ; * Dómine spes mea\na juventute mea.\n\nIn te confirmátus sum ex utero : * de ventre matris meae\ntu es protéctor meus :\n\nIn te cantátio mea semper : *\ntamquam prodígium factus\nsum multis : et tu adjutor\n\nfortis.\n\nRepleátur os meum laude, ut\ncantem glóriam tuam : * tota\ndie magnitudinem tuam.\n\nNe projícias me in témpore\nsenectutis : * cum defécerit\nvirtus mea, ne derelinquas\nme.\n\n' Quia dixérunt inimíci mei mi-\n\nhi ; * et qui custodiébant ánimam meam, consílium fecérunt in unum,\n\nDicéntes : Deus dereliquit\neum, * persequímini, et com-\nprehéndite eum : * quia non\n: est qui erípiat.\n\nDeus ne elongéris a me : *\nDeus meus in auxilium meum\nréspice.\n\nConfundántur, et deficiant\ndetrahéntes ánimae mee : *\noperiántur confusióne, et pudóre qui quaerunt mala mihi.\n\nEgo autem semper sperábo : *\net adjíciam super omnem laudem tuam.\n\nOs meum annuntiábit justítiam tuam : * tota die salutáre\ntuum. \"\n\nQuóniam non cognóvi litte-\n\n. I raturam, introibo in poténtias\n\n-| Dómini : * Dómine memorábor justítiæ tuæ solius.\n\n.|. Deus docuisti me a juventute\n\n;| mea : * et usque nunc pronuntiábo mirabília tua.",
+ "chars": 2307,
+ "word_count": 440,
+ "mean_conf": 89.06,
+ "weak_pct": 8.18,
+ "weak_words": [
+  [
+   53.6,
+   "Al"
+  ],
+  [
+   59.2,
+   "Tu"
+  ],
+  [
+   0.0,
+   " oezzaesa"
+  ],
+  [
+   6.7,
+   "-"
+  ],
+  [
+   36.6,
+   "Quoniam"
+  ],
+  [
+   60.4,
+   ":"
+  ],
+  [
+   51.9,
+   "festina."
+  ],
+  [
+   26.0,
+   "quarunt."
+  ],
+  [
+   52.5,
+   "leeténtur"
+  ],
+  [
+   6.6,
+   "quaerunt"
+  ],
+  [
+   31.2,
+   "Magnificétur."
+  ],
+  [
+   39.5,
+   "salutá--"
+  ],
+  [
+   51.2,
+   "Ib"
+  ],
+  [
+   49.1,
+   "d"
+  ],
+  [
+   67.2,
+   "es"
+  ],
+  [
+   34.3,
+   "iniqui"
+  ],
+  [
+   41.1,
+   "meae"
+  ],
+  [
+   56.4,
+   "factus"
+  ],
+  [
+   68.2,
+   ";"
+  ],
+  [
+   27.1,
+   "dereliquit"
+  ],
+  [
+   54.3,
+   "persequímini,"
+  ],
+  [
+   43.2,
+   "mee"
+  ],
+  [
+   65.9,
+   ":"
+  ],
+  [
+   65.9,
+   "*"
+  ],
+  [
+   60.3,
+   "justí-"
+  ],
+  [
+   50.6,
+   "\""
+  ],
+  [
+   16.9,
+   "."
+  ],
+  [
+   16.9,
+   "I"
+  ],
+  [
+   47.1,
+   "introibo"
+  ],
+  [
+   65.4,
+   "-|"
+  ],
+  [
+   37.1,
+   "Dómini"
+  ],
+  [
+   65.3,
+   "tuze"
+  ],
+  [
+   57.8,
+   ".|."
+  ],
+  [
+   19.9,
+   "docuisti"
+  ],
+  [
+   23.8,
+   ";|"
+  ],
+  [
+   55.2,
+   "tiábo"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

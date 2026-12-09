@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1146,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "1060 DIE V. APRILIS. S. VINC\n\nAD LAUDES\n\nET PER HORAS ANTIPHONA.\n\nr, Festiva vox psalléntium\ncolláudet Regem glória, qui\ncum Sanctis Vincéntium glorificávit hódie. Psalmus Dóminus regnávit. cum ceteris,\n\nag. 17.\n\np Vir evangélicus, Christi Præco cum prædicat : dux\nillius Dominicus in terris ipsum\nvisitat.\n\n3. Candens Virgo divínitus\nhostem pellit ab obséssis : cunctis vivens humánitus salutem\nreddit oppréssis.\n\n4. Infántulus lacerátur mox\nmatris per excídium : vitæ\nalter restaurátur, quem clausit\npraecipitium.\n\n5. Tunc sub paténti spécie\nangelórum exércitus ad hoc\nporténtum  grátiæ convénit\nhora tránsitus.\n\nCapitulum. Ephes. 3.\nM ómnium sanctórum\nmínimo data est grátia\nhæc : in Géntibus evangelizáre\ninvestigábiles divitias Christi,\net illumináre omnes, quæ sit\ndispensátio sacraménti abscónditi a sæculis in Deo.\nHymnus.\nAGNE Vincénti nova lux\nOlympi,\nNoctis JAN ténebras resólve,\nUt tuas puro modulémur omnes\nCármine laudes.\nSibUS extrémæ Veneténsis\nora,\nEt Valentíng decus urbis\nalmæ,\nOrdinis sacri nitor es et ævi\nGlória nostri :\nCujus instructi mónitis Hebræi,\nENTI FERRERII TEMP. QUADR [\n\nUna cum Mauris, véteri reli.\ncta\nLege, divínis renovántur un.\n\nIS,\nMente fidéli.\nSIGNA, quæ multis patuére\nterris,\nTe probant amplis méritis re.\nfértum,\nAc viris celsis fore comparándum\nTémpotris acti.\nD/EMONUM S2vOS réprimis\nfuróres,\nPellis et morbos miserátus omnes:\n!Saepe defunctos révocas in\nauras\nLucis amcoenas.\nINDE, post clarae moniménta\nvitæ,\n'Ad poli regnum Superumque\nccetum\nLaetus. ascéndis, cápiens perénnes\nVictor honóres.\nSit Patri, Nato, simul utriusue\nFlámini splendor, decus et\npotéstas :\nCujus aetérnum chorus ange\nlórum\nNumen adórat. Amen.\no. Justus germinábit sicut li-\nlium. R. Et florébit in ætér-\n., num ante Dóminum. ;\nAd Benedictus Ana. Cujus\nvitæ sincéra puritas virginali\ncandóre nítuit, salutáris doctrinæ  véritas praedicándo\nubique cláruit, illi summa Bónitas géminam pro méritis\ncorónam tribuit. Oratio.\nD5z5s qui géntium multiti\ndinem mira beáti Vincentii Confessóris tui praedicatióne\nad agnitiónem tui nóminis\nvenire tribuísti : praesta, que l\n«A uM i",
+ "chars": 2091,
+ "word_count": 333,
+ "mean_conf": 84.93,
+ "weak_pct": 15.32,
+ "weak_words": [
+  [
+   68.6,
+   "1060"
+  ],
+  [
+   0.0,
+   "ANTIPHONA."
+  ],
+  [
+   41.4,
+   "p"
+  ],
+  [
+   17.0,
+   "illius"
+  ],
+  [
+   48.9,
+   "visitat."
+  ],
+  [
+   17.5,
+   " grátiee"
+  ],
+  [
+   67.3,
+   "convénit"
+  ],
+  [
+   38.6,
+   "M"
+  ],
+  [
+   60.1,
+   "investigábiles"
+  ],
+  [
+   33.8,
+   "szeculis"
+  ],
+  [
+   43.1,
+   "JAN"
+  ],
+  [
+   18.1,
+   "ora,"
+  ],
+  [
+   65.5,
+   "Cujus"
+  ],
+  [
+   62.6,
+   "ENTI"
+  ],
+  [
+   62.6,
+   "FERRERII"
+  ],
+  [
+   47.4,
+   "TEMP."
+  ],
+  [
+   64.2,
+   "["
+  ],
+  [
+   44.2,
+   "reli."
+  ],
+  [
+   69.2,
+   "un."
+  ],
+  [
+   41.8,
+   "quae"
+  ],
+  [
+   35.3,
+   "comparán-"
+  ],
+  [
+   67.6,
+   "Témpotris"
+  ],
+  [
+   50.2,
+   "S2vOS"
+  ],
+  [
+   0.0,
+   "!Saepe"
+  ],
+  [
+   27.7,
+   "amcoenas."
+  ],
+  [
+   11.6,
+   "INDE,"
+  ],
+  [
+   69.6,
+   "|"
+  ],
+  [
+   55.1,
+   "Sit"
+  ],
+  [
+   53.1,
+   "ange"
+  ],
+  [
+   19.0,
+   "|o."
+  ],
+  [
+   47.4,
+   "R."
+  ],
+  [
+   12.6,
+   ".,"
+  ],
+  [
+   47.8,
+   "num"
+  ],
+  [
+   68.2,
+   ";"
+  ],
+  [
+   69.5,
+   "vitze"
+  ],
+  [
+   6.6,
+   "virginali"
+  ],
+  [
+   51.0,
+   "ctrinze"
+  ],
+  [
+   51.0,
+   " véritas"
+  ],
+  [
+   49.2,
+   "praedicándo"
+  ],
+  [
+   0.0,
+   "ubique"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.87
+}

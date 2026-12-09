@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 1284,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "170* OFFICIUM QUOTIDIL\n\nQuia apud te propitiatio est:*\net propter legem tuam sustínui te Dómine.\n\nSustínuit ánima mea in verbo\nejus : * sperávit ánima mea in\nDómino,\n\nA custódia matutina usque ad\nnoctem : * speret Israel in\nDómino.\n\nQuia apud Dóminum misericórdia : *et copiósa apud eum\nredémptio.\n\nEt ipse rédimet Israel, * ex\nómnibus iniquitátibus ejus.\n\nGlória Patri.\n\nPsalmus 130.\nDomine non est exaltátum\ncor meum : * neque eláti\nsunt óculi mei.\n\nNeque ambulávi in magnis: *\nneque in mirabilibus super me.\n\nSi non humiliter sentiébam: *\nsed exaltávi ánimam meam :\n\nSicut ablactátus est super\nmatre sua, * ita retributio in\nanima mea.\n\nSperet Israel in Dómino, * ex\nhoc nunc et usque in seculum.\n\nGlória Patri.\n\nAna. Beáta Mater, et intácta\nVirgo, gloriósa Regína mundi, intercéde pro nobis ad Dóminum.\n\nCapitulum. Eccli. 24.\n\nUASI cedrus exaltáta sum\n\nin Libano, et quasi cypréssus in monte Siou : quasi\npalma exaltáta sum in Cades,\net quasi plantátio rosae in Jéricho. Kr. Deo grátias.\n\nHK. Elégit eam Deus, * Et\npreelégit eam. Elégit eam.\nY Et habitáre eam facit in tabernáculo suo. Et przaelégit eam. Glória. Elégit eam.\n\nY. Sancta Dei Génitrix, Virgo\nsemper Maria. H. Intercéde\nANUM B. MAKLE V.\n\npro nobis ad Dóminum Deum\nnostrum.\n\nDóminus vobíscum. Rr Ft\ncum spíritu tuo.\n\nOrémus. Oratio.\n\nAMULORUM tuórum, quæsumus Dómine, delictis\nignósce ; ut qui tibi placére de\náctibus nostris non valémus,\nGenitricis Fílii tui Dómini nostri intercesslóne salvémur :\nQui tecum vivit.\n\nDéóminus vobiscum. E. Et\ncum spíritu tuo.\n\nBenedicámus Dómino. Ey. Deo\ngrátias.\n\nAD VESPERAS,\n\nY. Ave María grátia plena :\nDóminus tecum. Er. Benedicta\ntu in muliéribus, et benedíctus\nfructus ventris tui Jesus.\n\nV. Deus in adjutórium meum\ninténde, E. Dómine ad adjuvándum me festina. Glória Patri... Sicut erat... Alleluia. vel\nLaus tibi Dómine...\n\nSuper Psalmos Ana, Sancta\nDei Génitrix, Virgo semper\nMaría, intercéde pro nobis ad\nDóminum Deum nostrum.\nPsalmus Dixit Dóminus. cuni\nceteris de Communi unius Vir-\n\n! ginis, pag. 96*.\nCapitulum. Eccli. 24.\nQe cinnamómum, et bálsamum aromatízans adórem\ndedi : quasi myrrha elécta dedi suavitátem odóris. ly. Deo\ngrátias.\nHymnus.\nA'S maris stella,\nDei mater alma,\nAtque semper Virgo,\nFelix cæli porta.\nSUMENS illud Ave\nGabriélis ore,\nFunda nos in pace,\nMutans nomen Hevæ.",
+ "chars": 2300,
+ "word_count": 391,
+ "mean_conf": 88.89,
+ "weak_pct": 8.44,
+ "weak_words": [
+  [
+   45.6,
+   "propitiatio"
+  ],
+  [
+   21.1,
+   "redémptio."
+  ],
+  [
+   60.8,
+   "sentiébam:"
+  ],
+  [
+   68.3,
+   "exaltávi"
+  ],
+  [
+   60.5,
+   "ánimam"
+  ],
+  [
+   60.8,
+   "meam"
+  ],
+  [
+   0.0,
+   "seculum."
+  ],
+  [
+   33.9,
+   "minum."
+  ],
+  [
+   66.0,
+   "Eccli."
+  ],
+  [
+   63.9,
+   "palma"
+  ],
+  [
+   60.6,
+   "rosae"
+  ],
+  [
+   23.1,
+   "Kr."
+  ],
+  [
+   56.5,
+   "HK."
+  ],
+  [
+   61.2,
+   "preelégit"
+  ],
+  [
+   50.3,
+   "Et"
+  ],
+  [
+   50.3,
+   "habitáre"
+  ],
+  [
+   53.5,
+   "przaelé-"
+  ],
+  [
+   62.1,
+   "Rr"
+  ],
+  [
+   2.8,
+   "delictis"
+  ],
+  [
+   48.9,
+   "Genitricis"
+  ],
+  [
+   62.2,
+   "intercesslóne"
+  ],
+  [
+   0.0,
+   "Dómino."
+  ],
+  [
+   0.0,
+   "Ey."
+  ],
+  [
+   42.4,
+   "benedíctus"
+  ],
+  [
+   57.9,
+   "E."
+  ],
+  [
+   23.8,
+   "festina."
+  ],
+  [
+   69.6,
+   "Glória"
+  ],
+  [
+   67.6,
+   "Alleluia."
+  ],
+  [
+   53.3,
+   "Capitulum."
+  ],
+  [
+   0.0,
+   "Qe"
+  ],
+  [
+   55.2,
+   "ly."
+  ],
+  [
+   57.0,
+   "|"
+  ],
+  [
+   50.8,
+   "czeli"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

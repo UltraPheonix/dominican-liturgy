@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 681,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 174.0,
+ "text": "IN COMMEMORATIONE :\n\n\"ircumdedérunt. me vituli\nmulti: * tauri. pingues obse-\n\nderunt me.\n\nAperuérunt super me os\nsium, * sicut leo rápiens et\nrugiens. y\n\nSicut aqua eftusus sum : * et\ndispérsa sunt ómnia ossa mea,\n\nFactum est cor meum tamquam cera liquéscens * in médio ventris met.\n\nAruit tamquam testa virtus\nmea, * et lingua mea adhæsit\nfaucibus meis: * et in pulverem mortis deduxísti me.\n\nQuóniam circumdedérunt me\ncanes multi : * concílium malignántium obscédit me.\nFodérunt manus meas et pedes meos: * dinumeravérunt\nómnia ossa mea.\n\nIpsi vero consideravérunt et\ninpexérunt me : * divisérunt\nsibi vestiménta mea, et super\nvestem meam  misérunt sortem.\n\nTu autem Dómine ne elongáverisauxilium tuum a me : * ad\ndefensiónem meam cónspice.\n\nErue a frámea Deus ánimam\nmeam: * et de manu canis\nunicam meam.\n\nSalva me ex ore leónis : * et\nà córnibus unicórnium humiliilem meam.\n\nNarrábo nomen tuum frátribus meis : * in médio ecclésiae\nlaudábo te.\n\nQui timétis Dóminum lauáte eum : * univérsum semen\nJacob glorificáte eum :\n\nIméat eum omne semen\nael: * quóniam non spre-\n\"lb neque. despéxit deprecal'ónem páuperis :\n\nt* avértit fáciem suam a\nme: * et cum clamárem ad\n\nexaudivit me,\nEx. 9 --\n\nApud te laus mea in ecclésia\nmagna: * vota mea reddam\nin conspéctu timéntium eum.\n\nEdent páuperes, et saturabuntur : * et laudábunt Dóminum qui requirunt eum : *\nvivent corda eórum in sæculum sæculi,\n\nReminiscéntur et converténtur ad Dóminum * univérsi\nfines terrae :\n\nEt adorábunt in conspéctu\nejus * univérsæ familiæ géntium.\n\nQuóniam Dómini est regnum : * et ipse dominábitur\ngéntium,\n\nManducavérunt et adoravérunt omnes pingues terræ : *\nin conspéctu ejus cadent omnes qui descéndunt in terram.\n\nEt ánima mea illi vivet: *\net semen meum sérviet ipsi.\n\nAnnuntiábitur Dómino generátio ventura : * et annuntiábunt cæli justitiam ejus pópulo qui nascétur, quem fecit\nDóminus.\n\nAna. Divisérunt sibi vestiménta mea, et super vestem\nmeam misérunt sortem.\n\nY. Oblátus est, quia ipse vóluit. E. Et livóre ejus sanáti\nsumus.\n\nDe Epistola beáti Pauli\nApóstoli ad Romános.\nLectio J. Cap. 5.\n\nMMENDAT caritátem suam\n\nDeus in nobis : quóniam\ncum adhuc peccatóres essémus,\nsecundum tempus, Christus pro\nnobis mórtuus est : multo igitur\nmagisnunc justificáti in sánguine ipsíus, salvi érimus ab ira\nper ipsum. Si enim cum inimici essémus, reconciliáti sumus\nDeo per mortem Filii ejus",
+ "chars": 2363,
+ "word_count": 425,
+ "mean_conf": 89.99,
+ "weak_pct": 5.18,
+ "weak_words": [
+  [
+   53.6,
+   "\"ircumdedérunt."
+  ],
+  [
+   0.0,
+   "sium,"
+  ],
+  [
+   54.6,
+   "rügiens."
+  ],
+  [
+   35.5,
+   "eftüsus"
+  ],
+  [
+   48.7,
+   "obscédit"
+  ],
+  [
+   22.8,
+   " misérunt"
+  ],
+  [
+   61.4,
+   "ünicam"
+  ],
+  [
+   41.6,
+   "ilem"
+  ],
+  [
+   47.2,
+   "áte"
+  ],
+  [
+   56.0,
+   "Iméat"
+  ],
+  [
+   0.0,
+   "ael:"
+  ],
+  [
+   69.9,
+   "neque."
+  ],
+  [
+   56.9,
+   "l'ónem"
+  ],
+  [
+   65.1,
+   "t€"
+  ],
+  [
+   49.1,
+   "Ex."
+  ],
+  [
+   43.5,
+   "9"
+  ],
+  [
+   34.3,
+   "--"
+  ],
+  [
+   59.0,
+   "szeculi,"
+  ],
+  [
+   28.6,
+   "univérsz"
+  ],
+  [
+   52.7,
+   "gnum"
+  ],
+  [
+   47.7,
+   "géntium,"
+  ],
+  [
+   28.8,
+   "Filii"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

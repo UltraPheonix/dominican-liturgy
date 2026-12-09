@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 239,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "LITANI/E SAI\n\nSancte Thoma, ora pro nobis.\n\nSancte Jacóbe, ora.\nSancte Philíppe, ora.\nSancte Bartholomæe, ora.\nSancte Matthaee. ora.\nSancte Simon, Ora.\nSancte Thaddzee, ora.\nSancte Mathía, Ora.\nSancte Bárnaba, ora.\nSancte Marce, Ora,\nSancte Luca, ora.\nOmnes sancti Discípuli Dómini, oráte.\nOmnes sancti Innocén- .\ntes, oráte.\nSancte Stéphane, ora.\nSancte Clemens, ora.\nSancte Cornéli, ora.\nSancte Cypriáne, Ora.\nSancte Laurénti, ora.\nSancte Vincénti, Ora.\nSancte Dionysi cum Sóciis\ntuis, ora.\nSancte Mauríti cum Sócits\ntuis, ora.\nSancte Januári cum Sóciis\ntuis, ora.\nSancti Fabiáne et Sebastiáne, oráte.\nSancti Cosma et Damiáne, oráte,\nSancte Thoma, ora.\nSancte Petre, Ora.\nSancte Joánnes cum Sóciis\ntuis, ora.\nOnines sancti Mártyres, oráte.\nSancte Silvéster, ora.\nSancte Gregóri, ora.\nSancte Pie, ora.\nSancte Ambrósi, ora.\nSancte Augustine, Ora.\nSancte Hierónyme, ora.\nSancte Hilàári, ara.\nSancte Martine, ora.\nSancte Nicoláe, ora.\nSancte Antonine, ora.\n\nSancte Pater Dom inice, ora,\nSancte Pater Domínice, ora.\ni RN NN\n\nSancte Thoma, ora pro nobis.\n\nSancte Vincénti, ora.\nSancte Hyacinthe, ora.\nSancte Raymuunde, Ora.\nSancte Ludovíce, Ora,\nSancte Antóni, ora.\nSancte Benedicte, ora.\nSancte Bernárde, ora.\nSancte Francísce, ora.\nOmnes sancti Confessó-\n\nres, oráte,\nSancta Anna, ora.\nSancta María Magdaléna, ora.\nSancta Martha, ora.\nSancta Felicitas, Ora.\nSancta Perpétua, ora.\nSancta Agatha, ora.\nSancta Lucta, ora.\nSancta Agnes, Ora.\nSancta Caecilia, Ora.\nSancta Catharina, ora.\nSancta Margarita, ora.\nSancta Ursula eum Sodáli-\n\nbus tuis, Ora.\nSancta Catharína, ora.\nSancta Rosa, ora.\nSancta Agnes, ora.\nSancta Catharina, ora.\nOmnes sanctæ. Virgines\n\net Viduae, oráte.\nOmnes Sancti, oráte,\n\nPropitius esto. Rr. Parce nobis\nDómine,\n\nPropitius esto. Ri. Exáudi nos\nDómine.\n\nA damnatióne perpétua, kr, Líbera nos Dómine.\n\nA subitánea et improvisa\nmorte, libera.\n\nAb imminéntibus peccatórum\nnostrórum periculis, libera\nnos Dóminc.\n\nAb infcstatiónibus demonum,\n\nlibera.\nAb omni immundítia mentis\net córporis, libera.\n\nAb ira, et ódio, et omní mala\nvoluntáte, libera.",
+ "chars": 2063,
+ "word_count": 307,
+ "mean_conf": 86.25,
+ "weak_pct": 11.07,
+ "weak_words": [
+  [
+   62.9,
+   "LITANI/E"
+  ],
+  [
+   46.0,
+   "Sancte"
+  ],
+  [
+   0.0,
+   "Thaddzee,"
+  ],
+  [
+   67.1,
+   "Ora,"
+  ],
+  [
+   65.4,
+   "Ora."
+  ],
+  [
+   63.3,
+   "Sancte"
+  ],
+  [
+   60.4,
+   "Mauríti"
+  ],
+  [
+   41.6,
+   "Sócits"
+  ],
+  [
+   20.2,
+   "Onines"
+  ],
+  [
+   16.6,
+   "Augustine,"
+  ],
+  [
+   67.5,
+   "Hilàári,"
+  ],
+  [
+   9.1,
+   "Martine,"
+  ],
+  [
+   69.7,
+   "ora."
+  ],
+  [
+   46.5,
+   "Antonine,"
+  ],
+  [
+   32.2,
+   "i"
+  ],
+  [
+   31.8,
+   "RN"
+  ],
+  [
+   31.8,
+   "NN"
+  ],
+  [
+   69.1,
+   "Hyacinthe,"
+  ],
+  [
+   63.9,
+   "Raymuünde,"
+  ],
+  [
+   67.1,
+   "Ora."
+  ],
+  [
+   14.2,
+   "Bernárde,"
+  ],
+  [
+   57.3,
+   "Sancta"
+  ],
+  [
+   30.1,
+   "Felicitas,"
+  ],
+  [
+   52.0,
+   "Ora."
+  ],
+  [
+   0.0,
+   "Caecilia,"
+  ],
+  [
+   27.7,
+   "Ora."
+  ],
+  [
+   49.3,
+   "sanctee."
+  ],
+  [
+   38.7,
+   "oráte,"
+  ],
+  [
+   64.1,
+   "Ri."
+  ],
+  [
+   38.8,
+   "et"
+  ],
+  [
+   48.0,
+   "improvisa"
+  ],
+  [
+   5.2,
+   "periculis,"
+  ],
+  [
+   61.8,
+   "libera"
+  ],
+  [
+   26.5,
+   "demonum,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.95
+}

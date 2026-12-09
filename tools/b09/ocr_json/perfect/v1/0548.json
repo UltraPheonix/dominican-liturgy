@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 548,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "462 FERIA VI. IN\n\nLaudáte eum in virtutibus\nejus : * laudáte eum secundum multitudinem magnitudinis ejus.\n\nLaudáte eum in sono tube :*\nlaudáte eum in psaltério, et\ncithara.\n\nLaudáte eum in tympano, et.\nchoro : * laudáte eum in chordis, et órgano.\n\nLaudáte eum in cymbalis benesonántibus : * laudáte eum\nin cymbalis jubilatiónis : *\nomnis spíritus laudet Dóminum.\n\nAna. Meménto mei Dómine,\ndum véneris in regnum tuum.\n\nNon dicatur Capitulum, neque Hymnus, neque Versiculus, sed finita quinta Antiphona, immediate dicatur\n\nCanticum Zacharizg. — Luc. r.\n\npyENEDICTUS Dóminus Deus\nB Israel, * quia visitávit, et\nfecit redemptiónem plebis suæ:\n\nEteréxit cornu salutis nobis:*\nin domo David pueri sui.\n\nSicut locutus est per os sanctórum, * qui a seculo sunt,\nprophetárum ejus :\n\nSalutem ex inimicis nostris, *\net de manu ómnium, qui odérunt nos :\n\nAd faciéndam misericórdiam\ncum pátribus nostris : * et memorári testaménti sui sancti.\n\nJusjurándum, quod jurávit ad\nAbraham patrem nostrum, *\ndaturum se nobis :\n\nUt sine timóre, de manu inimicórum nostrórum liberáti, *\nserviámus illi.\n\nIn sanctitáte, et justítia coram ipso, * ómnibus diébus\nnostris.\n\nEt tu puer, Prophéta Altíssimi vocáberis : * præíbis enim\n—Ó—M\n\" PARASCEVE,\n\nante fáciem Dómi\nvias ejus :\n\nAd dandam sciéntiam salutis\nplebi ejus : * in remissiónem\npeccatórum eórum :\n\nPer víscera misericórdiæ Dei\nnostri : * jin quibus visitàvit\nnos óriens ex alto :\n\nIllumináre his, qui in téne.\nbris, et in umbra mortis se.\ndent : * ad dirigéndos pede\nnostros in viam pacis.\n\nAna. Posuérunt super caput\nejus causam ipsíus scriptam :\nJesus Nazarénus, Rex Judæórum.\n\nFinita post Benedictus Ara,\nduo Fratres stantes ante gradus Altaris dicant : K yrie cléison. Et Choro respondente\nKyrie eléison., iterum illi duo\nFratres dicant : Kyrie eléison,\n\nDeinde alii duo Fratres stan.\ntesin medio Chori dicant :Dómine miserére. Et Chorus re.\nspondeat : Christus Dóminus\nfactus est obédiens usque ad\nmortem,\n\nItem Fratres qui sunt ante\ngradus cantent Versum: Agno\nmiti básia cui lupus dedit ve.\nnenósa, Et Chorus dicat :\nChriste eléison.\n\nItem Fratres ante gradus\nV. Vita in ligno móritur : inférnus et mors lugens spoliátur. Item Chorus : Christe\neléison.\n\nItem Fratres ante gradus\nFN. Te qui vincíri voluisti, nos\nque a mortis vinculis eripuistl.\nItem Chorus : Christe eléison.\n\nDeinde duo Fratres in medio\nChori stantes dicant : Dómine\nmiserére. Et Chorus respondeat : Christus Dóminus factus est obédiens usque a\n\nmortem.\nM— - ——M*\n\nDi paráre",
+ "chars": 2482,
+ "word_count": 431,
+ "mean_conf": 89.91,
+ "weak_pct": 6.73,
+ "weak_words": [
+  [
+   46.4,
+   "multitüdinem"
+  ],
+  [
+   37.5,
+   "tube"
+  ],
+  [
+   49.2,
+   "€"
+  ],
+  [
+   33.9,
+   "Zacharizg."
+  ],
+  [
+   69.5,
+   "—"
+  ],
+  [
+   21.3,
+   "r."
+  ],
+  [
+   52.9,
+   "pyENEDICTUS"
+  ],
+  [
+   68.0,
+   "suze:"
+  ],
+  [
+   7.3,
+   "seculo"
+  ],
+  [
+   0.0,
+   "—Ó—M"
+  ],
+  [
+   63.6,
+   "\""
+  ],
+  [
+   38.7,
+   "salutis"
+  ],
+  [
+   27.1,
+   "téne."
+  ],
+  [
+   63.6,
+   "pacis."
+  ],
+  [
+   64.5,
+   "Judzeó-"
+  ],
+  [
+   60.7,
+   "cléi-"
+  ],
+  [
+   67.2,
+   "stan."
+  ],
+  [
+   64.4,
+   "re."
+  ],
+  [
+   64.9,
+   "ve."
+  ],
+  [
+   55.1,
+   "V."
+  ],
+  [
+   66.8,
+   ":"
+  ],
+  [
+   66.8,
+   "in-"
+  ],
+  [
+   67.4,
+   "Chorus"
+  ],
+  [
+   40.2,
+   "FN."
+  ],
+  [
+   0.0,
+   "voluisti,"
+  ],
+  [
+   67.2,
+   "eripuistl."
+  ],
+  [
+   60.4,
+   "respon-"
+  ],
+  [
+   36.5,
+   "M—"
+  ],
+  [
+   20.9,
+   "——M*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

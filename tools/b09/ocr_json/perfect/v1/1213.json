@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1213,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "qeu DIE I. MAII. SS. PH\n\n—ÁÀMX , , .\nDe Epístola secu nda beáti\nPauli Apóstoli ad Corinthios.\nLectio j. Cap. 4.\n\nABENTES autem eumdem\nHisitum fidei, sicut scriptum est : Crédidi, propter\nquod locutus sum : et nos crédimus, propter quod et lóquimur : Sciéntes quóniam qui\nsuscitávit Jesum, et nos cum\nJesu suscitábit, et constítuet\nvobiscum. Omnia enim propter\nvos : ut grátia abundans, per\nmultos in gratiárum actióne,\nabundet in glóriam Dei. Propter quod non deficimus : sed\nlicet is, qui foris est, noster\nhomo corrumpátur : tamen is,\nqui intus est, renovátur de die\nin diem.\n\nK. j. Virtute magna reddébant Apóstoli * Testimónium\nResurrectiónis Jesu Christi Dómini nostri, alleluia, alleluia.\nY. Repléti quidem Spíritu sancto loquebántur cum fiducia\nverbum Dei. — Testimónium\nResurrectiónis.\n(Ex antiq. Auct. et Rom. Brev.)\nLectio ij.\n\nHILIPPUS Bethsáidæ natus,\nL unus ex duódecim A póstolis, cujus non semel sacra\nEvangélia meminérunt, accépto Spiritu sancto, cum ei\nScythia ad — praedicándum\nEvangélium obtigisset,omnem\nere illam gentem ad christiánam fidem convértit. Postrémo\ncum Hierápolim Phrygiæ venisset, pro Christi nómine cruC affixus lapidibusque óbrutus est Kaléndis Maii. Ejus\nCorpus ibídem a Christiánis\nsepultum, póstea Romam deatum, in Basilica duódecim\nApostolórum una cum córpore\n\náti Jacóbi cónditum est.\n—— P À\n\nR. ij. Isti sunt agni novélli,\nqui annuntiavérunt, alleluia :\nmodo venérunt ad fontes :\n\n, Repléti sunt claritáte, alleluia, alleluia. X. In conspéctu\nAgni amícti stolis albis, et\n\nalmae in mánibus eórum. —\nxepléti sunt.\n\n(Ex S. Hegesippo, S. Hieron.\net aliis, ac Rom. Brev.)\nLectio iij.\n\nACOPUS, frater Dómini, coJ gnoménto Justus, ab ineunte cetáte vinum et siceram non\nbibit, carne abstínuit, nunquam tonsus est, nec unguénto\nnec bálneo usus. Cui étiam\nassiduitas orándi ita callum\ngénibus obduxerat, ut, durítie,\ncaméli pellem imitarétur. Ab\nApóstolis post Ascensiónem\nDómini Jerosolymórum  Epíscopus ordinátus, cum plures\nannos illi Ecclesiæ sanctíssime\npraefuísset, Christum Dei Filiumconstantíssime prædicans,\nlapídibus primum appetitus,\nmox in altissimum templi locum adductus, inde przecipitátur. Qui cum confráctis cruribus adhuc semivívus, tendens\nin cœlum. manus, díceret, Dómine ignósce illis, quia nésciunt quid fáciunt : fullónis\nfuste gráviter in cápite percussus, ánimam Deo réddidit,\n\nséptimo Nerónis anno.\n\nR.iij Tanto témpore vobiscum sum : et non cognovistis\nme! * Philippe, qui videt\nme videt et Patrem, alleluia :\nnon credis quia ego in Patre,\net Pater in me est? Alleluia,\nalleluia. Y. Dómine osténde\nnobis Patrem, et sufficit nobis. — Philippe. Glória. Alleluia, alleluia.",
+ "chars": 2631,
+ "word_count": 433,
+ "mean_conf": 90.18,
+ "weak_pct": 5.54,
+ "weak_words": [
+  [
+   47.7,
+   "qeu"
+  ],
+  [
+   17.6,
+   "—ÁÀMX"
+  ],
+  [
+   0.0,
+   "Hisitum"
+  ],
+  [
+   33.6,
+   "vobiscum."
+  ],
+  [
+   34.6,
+   "deficimus"
+  ],
+  [
+   50.1,
+   "K."
+  ],
+  [
+   53.3,
+   "antiq."
+  ],
+  [
+   0.0,
+   "Spiritu"
+  ],
+  [
+   47.8,
+   "Scythia"
+  ],
+  [
+   34.4,
+   "praedicándum"
+  ],
+  [
+   31.6,
+   "obtigisset,omnem"
+  ],
+  [
+   67.2,
+   "christiá-"
+  ],
+  [
+   65.9,
+   "Phrygiz"
+  ],
+  [
+   64.0,
+   "C"
+  ],
+  [
+   48.0,
+   "——"
+  ],
+  [
+   1.0,
+   "P"
+  ],
+  [
+   67.7,
+   "À"
+  ],
+  [
+   63.7,
+   "R."
+  ],
+  [
+   56.8,
+   "xepléti"
+  ],
+  [
+   62.6,
+   "ACOPUS,"
+  ],
+  [
+   7.6,
+   "cetáte"
+  ],
+  [
+   64.2,
+   "praefuísset,"
+  ],
+  [
+   65.7,
+   "liumconstantíssime"
+  ],
+  [
+   24.9,
+   "czelum."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.5
+}

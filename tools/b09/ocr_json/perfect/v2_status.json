@@ -1,0 +1,11 @@
+{
+  "volume": 2,
+  "pages_done": 1369,
+  "pages_total": 1369,
+  "blank": 3,
+  "needs_eye_check": 401,
+  "mean_conf_avg": 87.27,
+  "chars": 3370648,
+  "dpi": 400,
+  "method": "tesseract_best_lat_cols"
+}

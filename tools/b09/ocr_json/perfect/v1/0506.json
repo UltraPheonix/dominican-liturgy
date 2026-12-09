@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 506,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "420 FERIA II. MAJO\n\n2. Frámea suscitáre advérsus\neos qui dispérgunt gregem\nmeum.\n\n3. Appendérunt mercédem\nmeam triginta argénteis, quibus appretiátus sum ab eis.\n\n4. Inundavérunt aquae super\ncaput meum : dixi : Férii; invocábo nomen tuum Dómine\nDeus.\n\n. Lábia insurgéntium et cogitatiónes eórum vide Dómine.\n\nCapitulum Tu autem Dómine\nSábaoth., Hymnus Lustris sex\nqui jam peráctis. et Y. Eripe\nme de inimícis meis., pag. 21.\net pag. 22.\n\nAd Benedictus Ana. Non habéres in me potestátem, nisi\ndésuper datum tibi fuísset.\n\nKyrie eléison.Christe eléison.\nKyrie eléison. Pater noster.\nEt ne nos. NH. Sed líbera nos a\nmalo. Dóminus vobiscum.\nOrémus. Oratio. -\n\nA, quaesumus omnípotens.\nD Deus : ut qui in tot ad--\nvérsis ex nostra infirmitáte de--\nfícimus, intercedénte unigénitiFilii tui Passióne respirémus :\nQui tecum vivit.\n\nAD PRETIOSA.\n\nLegendum est de Constitutionibus.\n\nAD PRIMAM.\n\nAna. Anima impiórum frocmébant advérsum me : et gravátum est cor meum super eos,\nPsalmi Deus in nómine tuo.,\nBeáti immaculáti, et Retríbue\nServo tuo.\n\nCapitulum. Zach. 8.\nP ACEM, et veritátem dilígite,\n\nait Dóminus omnípotens.\n\nNon dicatur R. Jesu Christe.,\nsed post Capitulum immediate\nsubjungatur\nIRIS HEBDOMADA,\nX.Exsurge Dómine, ádjuya\n[nos. N. Et libera nos propter\nnomen tuum.\nDeinde dicantur Preces et\nOratio Dómine Deus omnipo.\ntens, ut ad Primam in Psalt\nF16, pag. 32. et pag. 33. nota.\ntum est.\nAD TERTIAM,\nSEXTAM ET NONAM.\nAntiphonæ, Capitula, RR,\n\nY Y. et Preces qua post Psal.\n\nmos cujusque Horæ a Feria\n\nsecunda post Dominicam in\n\nPassione ad Cenam Domini\n\nrespective dicenda ponuntur.\n\nOratio Da, quæsumus,, ut\n\nin Laudibus.\n\nAD VESPERAS.\n\nPsalmus Diléxi. et ceteri cum\nsuis Antiphonis ut in Psalterio,\n\npag. 130. j\n\nCapitulum Tu autem Dómine\nSábaoth., Hymnus Vexilla Regis pródeunt. et Y. Eripe me\nDómine., pag. 128. ul\n\nAd Magnificat Ana. Potestátem hábeo ponéndi ánimam\nmeam,et iterum suméndi eam.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.\nEt ne nos. Dóminus vobiscum.\n\nOrémus. Oratio.\n\nDJUVA nos Deus salutáris\nnoster : et ad benefícia recolénda, quibus nos instauráre\ndignátus es, tríbue venire gaudéntes. Per.\nAd Memoriam de S. P. N.\nDominico :\n\nAna. Magne Pater sancte\nDomínice mortis hora nos t*-\ncum suscipe, et hic semper nos\npie réspice.\n\n. Ora pro nobis beáte P'ater\nDomínice. Rr. Ut digni effictámur promissiónibus Christi.\n\num à —tÁ\" -",
+ "chars": 2369,
+ "word_count": 395,
+ "mean_conf": 88.84,
+ "weak_pct": 9.37,
+ "weak_words": [
+  [
+   41.2,
+   "pag."
+  ],
+  [
+   41.2,
+   "21."
+  ],
+  [
+   14.8,
+   "NH."
+  ],
+  [
+   0.0,
+   "vobiscum."
+  ],
+  [
+   43.2,
+   "omnípotens."
+  ],
+  [
+   51.7,
+   "ad--"
+  ],
+  [
+   55.1,
+   "de--"
+  ],
+  [
+   50.5,
+   "unigéniti-"
+  ],
+  [
+   68.7,
+   ":"
+  ],
+  [
+   51.6,
+   "froc-"
+  ],
+  [
+   29.0,
+   "Capitulum."
+  ],
+  [
+   64.0,
+   "R."
+  ],
+  [
+   52.4,
+   "HEBDOMADA,"
+  ],
+  [
+   56.6,
+   "X.Exsürge"
+  ],
+  [
+   19.0,
+   "ádjuya"
+  ],
+  [
+   7.9,
+   "|[nos."
+  ],
+  [
+   59.4,
+   "N."
+  ],
+  [
+   41.6,
+   "tuum."
+  ],
+  [
+   56.2,
+   "tens,"
+  ],
+  [
+   0.0,
+   "Psalt"
+  ],
+  [
+   0.0,
+   "F16,"
+  ],
+  [
+   58.7,
+   "RR,"
+  ],
+  [
+   68.8,
+   "quassumus,,"
+  ],
+  [
+   66.1,
+   "j"
+  ],
+  [
+   57.2,
+   "gis"
+  ],
+  [
+   57.9,
+   "ul"
+  ],
+  [
+   41.1,
+   "vobiscum."
+  ],
+  [
+   53.4,
+   "venire"
+  ],
+  [
+   65.6,
+   "Ana."
+  ],
+  [
+   4.4,
+   "t€-"
+  ],
+  [
+   65.7,
+   "P'ater"
+  ],
+  [
+   70.0,
+   "Rr."
+  ],
+  [
+   54.7,
+   "effictá-"
+  ],
+  [
+   31.3,
+   "um"
+  ],
+  [
+   0.0,
+   "à"
+  ],
+  [
+   0.0,
+   "—tÁ\""
+  ],
+  [
+   67.9,
+   "-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

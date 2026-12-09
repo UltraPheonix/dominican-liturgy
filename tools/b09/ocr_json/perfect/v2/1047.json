@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1047,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "DIE IX, NOV. IN FEST. (Oj\n\nm\n\nFallax equus ad salutem : *\nin abundántia autem virtutis\nsuse non salvábitur,\n\nEcce óculi Dómini super\nmetuéntes eum : * et in eis,\nqui sperant super misericórdia\nejus.\n\nUt éruat a morte ánimas\neórum ; * et alat eos in fame.\nAnima nostra sustinet Dó.\nminum : * quóniam adjutor et.\nprotéctor noster est.\n\nQuia in eo Izetábitur cor no-.\nstrum : * et in nómine sancto\nejus sperávimus.\n\nFiat misericórdia tua Dómine .\nsuper nos : * quemádmodum\nsperávimus in te.\n\nAnua. Sancti dilexérunt misericórdiam et judícium : et\nDeus elégit eos in hereditátem\nsibi.\n\nPsalmus 33.\nENEDICAM Dóminum in\nomni témpore : * semper\n\nlaus ejus in ore meo,\n\nIn Dómino laudábitur ánima i\nmea : * áudiant mansuéti, et\nleténtur.\n\nMagnificáte Dóminum mecum : * et exaltémus nomen\nejus in idípsum.\n\nExquisivi Dóminum, et exaudivit me : * et ex ómnibus tribulatiónibus meis erípuit me.\nAccédite ad eum, et illuminámini : * et fácies vestræ non\nconfundéntur.\n\nIste pauper clamávit, et Dóminus exaudivit eum : * et de\nómnibus tribulatiónibus ejus -\nsalvávit eum. A\n\nImmittet Angelus Dómini in\nCircuitu timéntium eum : * et:\neripiet eos,\nGustáte, et vidéte quóniam .\nSuávis est Dóminus : * beátus\nvir, qui sperat in co. H\n\nTiméte Dóminum omnes sancti ejus : * quóniam non est\ninópia timéntibus eum,\n\nDivites eguérunt et esurié-\n\" n Á\n, Tunt : * inquiréntes autem Dóminum non minuéntur omni\n' bono.\n\nVenite filii, audite me : * ti-\n, mórem Dómini docébo vos,\n\n, Quis est homo qui vult. vi-\n,tam : * diligit dies vidére bo-\n, nos?\n\n; Próhibe linguam tuam a\nmalo : * et lábia tua ne loquántur dolum.\n\nDivérte a malo, et fac bonum : * inquire pacem, et perséquere eam.\n\nOculi Dómini super justos : *\net aures ejus in preces eórum.\n\nVultus autem Dómini super\nfaciéntes mala : * ut perdat de\n! terra memóriam eórum.\n\nClamavérunt justi, et Dóminus exaudivit eos : * et ex\nómnibus tribulatiónibus  eó-\nrum liberávit eos,\n\nJuxta est Dóminus iis, qui\ntribuláto sunt corde : * et humiles spiritu salvábit.\n\nMultæ  tribulatiónes — justórum : * et de ómnibus his liberábit eos Dóminus.\n\nCustódit Dómintis ómnia ossa\neórum : * unum ex his non\nconterétur.\n\nMors peccatórum péssima :; *\net qui odérunt justum dclínquent.\n\nRédimet Dóminus ánimas\nServórum suórum : * et non\ndelinquent omnes qui sperant\nin eo.\n\nAna. Timéte Dóminum omnes Sancti ejus : quóniam nihil\ndeest timéntibus eum : ecce\nóculi Dómini super justos. et\naures ejus ad preces eórum.",
+ "chars": 2427,
+ "word_count": 459,
+ "mean_conf": 88.29,
+ "weak_pct": 9.59,
+ "weak_words": [
+  [
+   66.0,
+   "NOV."
+  ],
+  [
+   6.9,
+   "(Oj"
+  ],
+  [
+   50.7,
+   "m"
+  ],
+  [
+   60.5,
+   "abundántia"
+  ],
+  [
+   27.5,
+   "suse"
+  ],
+  [
+   66.7,
+   "salvábitur,"
+  ],
+  [
+   58.7,
+   "Dó."
+  ],
+  [
+   52.7,
+   "no-."
+  ],
+  [
+   21.5,
+   "Anüa."
+  ],
+  [
+   64.3,
+   "hereditátem"
+  ],
+  [
+   39.1,
+   "i"
+  ],
+  [
+   63.1,
+   "confundéntur."
+  ],
+  [
+   38.0,
+   "de"
+  ],
+  [
+   38.0,
+   "|"
+  ],
+  [
+   59.6,
+   "salvávit"
+  ],
+  [
+   40.1,
+   "Circüitu"
+  ],
+  [
+   60.0,
+   ":"
+  ],
+  [
+   60.0,
+   "*"
+  ],
+  [
+   24.8,
+   "eripiet"
+  ],
+  [
+   59.2,
+   "."
+  ],
+  [
+   61.9,
+   "Dóminus"
+  ],
+  [
+   65.3,
+   "O."
+  ],
+  [
+   69.4,
+   "P."
+  ],
+  [
+   67.3,
+   "\""
+  ],
+  [
+   16.6,
+   "n"
+  ],
+  [
+   25.6,
+   "Á"
+  ],
+  [
+   65.8,
+   "'"
+  ],
+  [
+   50.3,
+   ","
+  ],
+  [
+   50.3,
+   "mórem"
+  ],
+  [
+   63.0,
+   ":"
+  ],
+  [
+   63.0,
+   "*"
+  ],
+  [
+   46.1,
+   ","
+  ],
+  [
+   46.1,
+   "nos?"
+  ],
+  [
+   59.7,
+   ";"
+  ],
+  [
+   38.5,
+   " eó-"
+  ],
+  [
+   1.4,
+   "Multze"
+  ],
+  [
+   1.4,
+   " tribulatiónes"
+  ],
+  [
+   69.9,
+   "—"
+  ],
+  [
+   21.1,
+   "eórum"
+  ],
+  [
+   50.4,
+   ":;"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

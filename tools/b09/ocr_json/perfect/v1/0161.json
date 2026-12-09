@@ -1,0 +1,76 @@
+{
+ "volume": 1,
+ "pdf_page": 161,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "FERIA QUARTA A\n\nPsalmus 55.\nMiserere mei Deus, quóniam conculcávit me homo : * tota die impugnans tribulávit me.\n\nConculcavérunt me inimici\nmei tota die : * quóniam multi\nbellántes advérsum me.\n\nAb altitudine diéi timébo : *\nego vero in te sperábo.\n\nIn Deo laudábo sermónes\nmeos, in Deo sperávi : * non\ntimébo quid fáciat mihi caro.\n\nTota die verba mea exsecrabántur : * advérsum me omnes cogitatiónes eórum, in malum.\n\nInhabitábunt et abscóndent :*\nipsi calcáneum meum observábunt.\n\nSicut sustinuCrunt ánimam\nmcam, £ pro níhilo salvos fácies illos : * in ira pópulos confringes.\n\nDeus, vitam meam annuntiávi tibi : * posuísti lácrimas\nmeas in conspéctu tuo,\n\nSicut et in promissióne tua :*\ntunc converténtur inimíci mei\nretrórsum :\n\nIn quacumque die invocávero\nte : * ecce cognóvi quóniam\nDeus meus es.\n\nIn Deo laudábo verbum, * in.\nDómino laudábo sermónem: *\nin Deo sperávi, non timébo\nquid fáciat mihi homo.\n\nIn me sunt Deus vota tua, *\nquæ reddam, laudatiónes tibi.\n\nQuóniam eripuísti ánimam\nineam de morte, et pedes meos\nde lapsu : * ut pláceam coram\nDeo in lumine vivéntium.\n\nPsalmus $6.\nMiserere mei Deus, miserére mei : * quóniam in te\n\nconfidit ánima mea.\n\nEt in umbra alárum tuárum\nsperábo, * donec tránseat iníquitas.\n\nClamábo ad Deum altíssimum : * Deum qui benefécit\nmihi.\n\nMisit de cælo, et liberávit\nme : * dedit in oppróbrium\nconculcántes mc.\n\nMisit Deus misericórdiam\nsuam, et veritátem suam, * et\nerípuit ánimam meam de médio catulórum leónum : * dormívi conturbátus.\n\nFílii hóminum dentes eórum\narma et sagíttæ : * et lingua\neórum gládius acutus.\n\nExaltáre super cælos Deus: *\netin omnem terram glória tua.\n\nLáqueum paravérunt pédibus meis : * et incurvavérunt\nánimam meam.\n\nFodérunt ante fáciem meam\nfóveam : * et incidérunt in\neam.\n\nParátum cor meum Deus, parátum cor meum : * cantàbo,\net psalmum dicam.\n\nExsurge glória mea, $ exsurge psaltérium et cíthara : *\nexsurgam diluculo.\n\nConfitébor tibi in pópulis Dómine : * et psalmum dicam tibi\nin géntibus :\n\nQuóniam  magnificáta — est\nusque ad cælos misericórdia\ntua, * et usque ad nubes véritas tua.\n\nExaltáre super cælos Deus: *\net super omnem terram glória\ntua.\n\nAna. Quóniam in te confídit\nánima mea.\n\nPsalmus 57.\n1 vere utique justítiam loqui-\n! S mini : * recta judicáte tilii\nhóminum.",
+ "chars": 2260,
+ "word_count": 410,
+ "mean_conf": 91.58,
+ "weak_pct": 3.66,
+ "weak_words": [
+  [
+   65.9,
+   "calcáneum"
+  ],
+  [
+   22.8,
+   "sustinuCrunt"
+  ],
+  [
+   64.2,
+   "£"
+  ],
+  [
+   56.3,
+   "lümine"
+  ],
+  [
+   64.4,
+   "D"
+  ],
+  [
+   63.8,
+   "altíssi-"
+  ],
+  [
+   45.9,
+   "mívi"
+  ],
+  [
+   64.0,
+   "Fílii"
+  ],
+  [
+   6.5,
+   "cantàbo,"
+  ],
+  [
+   66.5,
+   "$"
+  ],
+  [
+   66.4,
+   "cíthara"
+  ],
+  [
+   16.1,
+   "diluculo."
+  ],
+  [
+   62.1,
+   "czelos"
+  ],
+  [
+   59.0,
+   "czelos"
+  ],
+  [
+   63.5,
+   "!"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

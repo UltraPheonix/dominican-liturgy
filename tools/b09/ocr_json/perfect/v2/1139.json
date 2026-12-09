@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 1139,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "IN ANNIVERSARIO DED\n\nLectio v. !\nTAM vero, o ánima, tu quidem sublími in domo hábias, quæ a Deo tibi fabricáta\nest : corpus hoc, dico, quod\nsic compégit, quod sic aptávit,\nquod sic ornávit et ordinavit,\nut glorióse in eo, et delectabiliter inhabitáres. Sed et córpori domum fecit excélsam,\naptissimam, et decóram. Dico\nautem sensibilem hunc, et inhabitábilem mundum. Nonne\nergo indignum réputas, ut tibi\nipse fécerit domum, tu vero ci\ntemplum ædificáre dissímules?\nLectio vj.\nED ubi invenitur hujus ædificii locus? Tribulàárer valde, et anxiarétur super me\nspiritus meus, nisi quod áudio\neum de quodam dicéntem\nQuia ego, et Pater ad eum\nveniémus, et mansiónem apud\neum faciémus. Itaque jam scio\nubi przeparánda sit domus ei;\nquóniam non capit eum, nisi\nimágo sua.\n\nIN III. NOCTURNO.\nHomilia ut in die, vel Homilia Dominicæ, si nondum lecta\nfuerit.\n\n41 Si festum Dedicationis Ecclesiæ, vel Anniversarium ejus- |.\ndem contingat celebrari infra\nTempus Paschale, sic fiet Officium. In primis Vesperis omnía fiant, prout in die. Ad Ma-,\nMCATIONIS ECCLESLE. 259*\n\ntutinum Invitatorium,H ymnus\nut supra, et tres Psalmi cum\ntotidem Antiphonis, Versiculo\net tribus Responsoriis secundum Feriam et ordinem Nocturnorum; dimissaque Homilia legentur ires Lectiones de\nsuprapositis ; videlicet pro\nprima legatur illa quæ est\nprima de Scriptura; pro secunda et tertia assumantur\nquarta et quinta, quæ sunt de\nSermone. Post Glória Patri.\ntertii Responsorii immediate\nrepetatur Alleluia.\n\nLaudes, Horae et secundæ\nVesperæ dicantur sicut notatur supra. Omnes vero Antiphonæ, Versiculi et Responsoria terminentur cum Alleluia,\n\n* Idem servetur Tempore\nPaschali per totam Octavam,\nnisi quod in diebus infra Octavam in Nocturno una sola dicatur Antiphona super Psalmos, quie erit ex iis qua in\nNocturnis Festi notantur incipiendo a prima. Lectiones vero\nin iis diebus erunt duae de Feria currente, et lertia de Sermone pro illis supra posita.\n\n* In Octava autem die, Lectiones erunt duzede Scriptura,\nquæ sunt secunda et tertia positæ pro Festo; et pro tertia\nassumatur de Sermone, quie\nest sexta in ordine, cum titulo :\nSermo sancti Augustíni Episcopi.",
+ "chars": 2132,
+ "word_count": 361,
+ "mean_conf": 89.97,
+ "weak_pct": 6.93,
+ "weak_words": [
+  [
+   55.3,
+   "!"
+  ],
+  [
+   57.0,
+   "sublími"
+  ],
+  [
+   58.5,
+   "quee"
+  ],
+  [
+   65.9,
+   "aptávit,"
+  ],
+  [
+   0.0,
+   "ordinavit,"
+  ],
+  [
+   63.7,
+   "pori"
+  ],
+  [
+   61.0,
+   "habitábilem"
+  ],
+  [
+   0.6,
+   "templum"
+  ],
+  [
+   0.0,
+   "invenitur"
+  ],
+  [
+   16.2,
+   "Tribulàárer"
+  ],
+  [
+   0.0,
+   "faciémus."
+  ],
+  [
+   62.5,
+   "Ma-,"
+  ],
+  [
+   55.7,
+   "259*"
+  ],
+  [
+   27.1,
+   "Invitatorium,H"
+  ],
+  [
+   27.1,
+   "ymnus"
+  ],
+  [
+   59.3,
+   "quz"
+  ],
+  [
+   61.7,
+   "et"
+  ],
+  [
+   38.7,
+   "Allelüia."
+  ],
+  [
+   44.3,
+   "Horae"
+  ],
+  [
+   0.2,
+   "secundz"
+  ],
+  [
+   68.2,
+   "Allelüia,"
+  ],
+  [
+   54.7,
+   "mos,"
+  ],
+  [
+   67.5,
+   "duzede"
+  ],
+  [
+   67.5,
+   "Scriptura,"
+  ],
+  [
+   69.1,
+   "sitze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

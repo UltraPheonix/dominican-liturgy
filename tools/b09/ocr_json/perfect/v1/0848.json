@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 848,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 201.0,
+ "text": "162 DIE XXVIIL DECEMRI\n\nSed in lege Dómini voluntas\nejus, * et in lege ejus meditàbitur die ac nocte.\n\nEt erit tamquam lignum,\nquod plantátum est secus decursus aquárum, * quod fructum suum dabit in témpore\nSUD :\n\nEt fólium ejus non défluet : *\net ómnia quacumque fáciet,\nprosperabuntur.\n\nNon sic impii, non sic : * sed\ntamquam pulvis, quem prójicit\nventus a fácie terræ.\n\nIdeo non resurgent ímpii in\njudicio : * neque peccatóres in\nconcilio justórum.\n\nQuóniam novit Dóminus viam\njustórum : * et iter impiórum\nperíbit.\n\nAna. Novit Dóminus vias\nInnecéntium, qui non stetérunt in viis peccatórum.\n\nPsalmus 2.\n\nQuare fremuérunt gentes, *\nQ pópuli meditáti sunt\ninánia ?\n\nAstitérunt reges terre, *\net príncipes convenérunt in\nunum * advérsus Dóminum,\net advérsus Christum ejus.\n\nDirumpámus víncula eórum:*\net projiciamus a nobis jugum\nipsórum.\n\nQui hábitat in cælis irridébit\neos : * et Dóminus subsannábit\nCOS.\n\nTunc loquétur ad eos in ira\nsua, * et in furóre suo conturbábit eos.\n\nÉgo autem constitutus sum\nrex ab eo super Sion montem\nsanctum ejus * praedicans\npraecéptum ejus,\n\nDóminus dixit ad me : *\nFilius meus es tu, ego hódie\ngénui te.\nRIS. 5S. INNOCENTIURAMr.\n\nPóstula a me, et dabo iy\ngentes hereditátem tuam, « et\npossessiónem tuam término,\nterrae.\n\nReges eos in virga férrea, *\net tamquam vas fíguli cog.\nfringes eos,\n\nEt nunc reges intelligite ;\nerudímini qui judicátis terram,\n\nServite Dómino in timo.\nre : * et exsultáte ei cum tre.\nmóre.\n\nApprebéndite disciplinam nequando irascátur Dóminus, *\net pereátis de via justa,\n\nCum exárserit in brevi ira\nejus, * beáti omnes, qui confi.\ndunt in eo.\n\nAna. Rex terræ infrémuit ad.\nvérsus Christum : quia Rex in\nSion constitutus super Inno\ncéntium míllia regnat.\n\nPsalmus 7.\n\nDomine Deus meus ip te\nsperávi : * salvum me fac\nex ómnibus persequéntibus me,\net libera me.\n\nNequándo rápiat ut leo ánimam meam, * dum non est\nqui rédimat, neque qui salvum\nfáciat,\n\nDómine Deus meus, si feci\nistud, * si est iniquitas in mánibus meis : Á\n\nSi réddidi retribuéntibus mihi\nmala, * décidam mérito ab\ninimícis meis inánis.\n\nPersequátur inimícus ánimam\nmeam, et comprehéndat, ? et\nconculcet in terra vitam\nmeam, * et glóriam meam 1n\npulverem deducat.\n\nExsurge Dómine in ira tua :\net exaltáre in finibus inimicórum meórum.\n\nEt exsurge Dómine Deu\nmeus in præcépto quod mah-\n\ne —\n-\n\n»",
+ "chars": 2320,
+ "word_count": 409,
+ "mean_conf": 88.73,
+ "weak_pct": 8.07,
+ "weak_words": [
+  [
+   19.7,
+   "XXVIIL"
+  ],
+  [
+   69.3,
+   "DECEMRI"
+  ],
+  [
+   33.2,
+   "medità-"
+  ],
+  [
+   0.0,
+   "SUD"
+  ],
+  [
+   15.0,
+   "Dóminus"
+  ],
+  [
+   15.0,
+   "viam"
+  ],
+  [
+   60.6,
+   "Q"
+  ],
+  [
+   50.3,
+   "inánia"
+  ],
+  [
+   50.3,
+   "?"
+  ],
+  [
+   57.5,
+   "terre,"
+  ],
+  [
+   64.7,
+   "et"
+  ],
+  [
+   52.5,
+   "projiciamus"
+  ],
+  [
+   62.3,
+   "COS."
+  ],
+  [
+   67.3,
+   "*"
+  ],
+  [
+   64.7,
+   "praedicans"
+  ],
+  [
+   27.6,
+   "INNOCENTIURAMr."
+  ],
+  [
+   50.1,
+   "iy"
+  ],
+  [
+   58.4,
+   "«"
+  ],
+  [
+   36.1,
+   "término,"
+  ],
+  [
+   10.6,
+   ";"
+  ],
+  [
+   51.7,
+   "erudímini"
+  ],
+  [
+   48.8,
+   "timo."
+  ],
+  [
+   45.7,
+   "tre."
+  ],
+  [
+   49.2,
+   "quando"
+  ],
+  [
+   66.0,
+   "Inno"
+  ],
+  [
+   57.6,
+   "Á"
+  ],
+  [
+   41.4,
+   "?"
+  ],
+  [
+   42.2,
+   "concülcet"
+  ],
+  [
+   52.1,
+   "glóriam"
+  ],
+  [
+   69.1,
+   "exaltáre"
+  ],
+  [
+   0.0,
+   "e"
+  ],
+  [
+   7.5,
+   "—"
+  ],
+  [
+   32.0,
+   "»"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

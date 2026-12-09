@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 1349,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "COMMUNE UNIUS MAI\n\n— E\n:uisti in cápite ejus * Corónam de lápide pretióso. V. Vi- |:\ntam pétiit a te, et tribuisti ei |:\n\nDómine. — Corónam.\nLectio vj.\n\nrATUS hic Martyr, dum in-\n\nexpugnábili firmitáte cer- |.\ntáminis sui adversárium vicit,\nvincéndi céteris viam fecit :|\nnon brevi compéndio vulnerum victor, sed adhaeréntibus\ndiu, et permanéntibus pcenis,\nlongæ colluctatiónis miráculo\ntriumphátor. Custódia cárceris\nseptus, in nervo ac ferro fuit :\nsed pósito in vínculis córpore,\nsolutus ac liber spiritus mansit. Caro famis ac sitis diuturnitáte contábuit : sed ánimam\nfide et virtute vivéntem nutriméntis spiritálibus Deus pavit.\n\nE. vj. Hic est vere Martyr,\nqui pro Christi nómine sánguinem suum fudit : * Qui minas\njudicum non tímuit, nec terréne dignitátis glóriam quæsivit, Sed ad caléstia regna\npervénit. Y. Justum deduxit\nDóminus per vias rectas, et\nosténdit illi regnum Dei. ut\n\nui minas. Glória. Sed ad caeléstia.\n\nIN HI. NOCTURNO.\nPsalmus 10.\nN Dómino confído: quómodo\ndícitis ànimae meæ:* Tránsmigra in montem sicut passer ?\nQuóniam ecce peccatóres intendérunt arcum, * paravérunt\nsagíttas suas in pháretra, * ut\nsagiíttent in obscuro rectos\ncorde,\nQuóniam quæ perfecísti, destruxérunt : * justus autem\nquid fecit?\n\net\nRTYRIS PONTIFICIS. 43*\n\nDóminus in templo sancto\nsuo, * Dóminus in caelo sedes\nejus :\n\nOculi ejus in páuperem respíciunt : * pálpebræ ejus intérrogant filios hóminum.\n\nDóminus intérrogat justum\net ímpium : * qui autem diligit iniquitátem, odit ánimam\nsuam.\n\nPluet super peccatóres làáqueos : * ignis, et sulphur, et\nspiritus procellárum pars cálicis córum.\n\nQuóniam justus Dóminus et\njustítias diléxit : * æquitátem\nvidit vultus ejus.\n\nAna. Justus Dóminus, et justitias diléxit : æquitátem vidit\n\nvultus ejus.\n\nPsalmus 14.\n\nDomine quis habitábit in\n\ntabernáculo tuo? * aut\nquis requiéscet in monte sancto tuo?\n\nQui ingréditur sine mácula, *\net operatur justítiam :\n\nQui lóquitur veritátem in\ncorde suo, * qui non egit dolum in lingua sua :\n\nNec fecit próximo suo malum, * et oppróbrium non accépit advérsus próximos suos.\n\nAd níhilum deductus est in\nconspéctu ejus malignus :\ntiméntes autem Dóminum gloríficat :\n\nQui jurat próximo suo, et non\ndécipit, * qui pecuniam suam\nnon dedit ad usuram, * et\nmunera super innocéntem non\naccépit : '\n\nui facit hæc, * non movébitur in aetérnum.\n\nAuna. Habitábit in tabernáculo tuo : requiéscet in monte\nsancto tuo.",
+ "chars": 2385,
+ "word_count": 410,
+ "mean_conf": 90.95,
+ "weak_pct": 5.12,
+ "weak_words": [
+  [
+   66.7,
+   "MAI"
+  ],
+  [
+   33.2,
+   "—"
+  ],
+  [
+   0.0,
+   "E"
+  ],
+  [
+   11.0,
+   ":uisti"
+  ],
+  [
+   3.7,
+   "rATUS"
+  ],
+  [
+   66.1,
+   "spiritálibus"
+  ],
+  [
+   61.9,
+   "E."
+  ],
+  [
+   61.1,
+   "caléstia"
+  ],
+  [
+   60.1,
+   "ut"
+  ],
+  [
+   45.8,
+   "ànimae"
+  ],
+  [
+   39.0,
+   "sagiíttent"
+  ],
+  [
+   34.4,
+   "quae"
+  ],
+  [
+   64.9,
+   "perfecísti,"
+  ],
+  [
+   24.9,
+   "et"
+  ],
+  [
+   45.8,
+   "pálpebrze"
+  ],
+  [
+   31.9,
+   "spiritus"
+  ],
+  [
+   52.7,
+   "stitias"
+  ],
+  [
+   36.5,
+   "zequitátem"
+  ],
+  [
+   38.1,
+   "'"
+  ],
+  [
+   66.0,
+   "aetérnum."
+  ],
+  [
+   62.6,
+   "Aüna."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

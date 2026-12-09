@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 239,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "AD COMPLI\n\ntus nostra, ne derelínquas nos\nDómine. Sancte Deus....\n\nCetera non mutantur.\n\nASABBATO ANTE DOMINICAM\nIN PASSIONE AD CENAM\nDOMINI EXCLUSIVE :\n\njube domne benedícere. Benedictio Noctem  quiétam.,\nLectio Fratres sóbrii estóte.,\ny. Adjutórium nostrum., Pater\nnoster., Confiteor., Misereátur., Y. Convérte nos., Y. Deus\nin adjutórium., Ps. Cum invocárem. et ceteri, Ana. Miserérc.\n(nisi dicatur Completorium de\nbeata Virgine), Capitulum Tu\nin nobis es., ut pag. 150. et sequentibus notatum est.\n\nOmisso Ey. In pace., dicitur\nsequens :\n\n. In. manus. tuas Dómine\n\n* Comméndo spíritum meum.\nIn manus. Y. Redemísti me\nDómine, Deus veritátis. Comméndo. Et omisso Glória Patri., reincipitur Ej. In manus.\n(In Festis tamen Sanctorum\ndicitur R; In manus. cum Glória Patri.)\n\nHymnus Christe qui lux es.\net V. Custódi nos, pag. !52.\n\n* Sequens Antiphona dicatur\n\nad Nunc dimittis quotidie, exceptis Festis beatæ Virginis et\ndiebus infra Octavam Annuntiationis :\n\nAna. O Rex glorióse inter\nsanctos tuos, qui semper es\nlaudábilis, et tamen incflábilis:\ntu in nobis es Dómine, et nomen sanctum tuum invocátum\nest super nos : ne derelínquas\nnos Deus noster : ut in die judícii nos collocáre dignéris inter sanctos et eléctos tuos, Rex\nbenedícte.\n\nCetera fiant. more consueto,\nhoc uno excepto, quod Feria iv. ante Cenam Domini,\ndata Benedictione, omissa Antiphona Salve Regina. et Artiphona de S. P. Dominico aut\nde alio Sancto dici solita, statim dicitur Fidélium., Pater\nnoster. et Credo in Deum.\n\nA SABBATO POST PASCHA\nAD SABPBATUM\nPOST PENTECOSTEN :\n\njube domne benediícerc., Benedictio Noctem  quiétam.,\nLectio Fratres sóbrii estóte.,\nY. Adjutórium nostrum., Pater\nnoster, Confiteor, Misereátur., X. Convérte nos., Y. Deus\nin adjutórium., Ps. Cum invocárem., Ps. In te Dómine sperávi., ^s. Qui hábitat. (praeterquam in Festo et infra Octavam Pentecostes), Ps. Ecce\nnunc., pag. 148. et sequentibus.\n\nSuper Psalmos Ana. Alleluia,\nalleluia, alleláia, alleluia., (nisi\n\ndicatur Completoriumde beata\n\nVirgine.)\n\nCapitulum. jer. 13.\nU in nobis es Dómine, et\nnomen sanctum tuum in-\n\nvocátum est super nos : ne dc-\n; relínquas nos Dómine Deus noster.\n\nEK. In manus tuas Dómine\ncomméndo spíritum | meum,\n* Alleluia, alleliia. In manus.\ny. Redemisti me Dómine,\nDeus veritátis. Alleluia, alleluia. Glória. In manus.\n\nHymnus.\nESU nostra redémptio,\n\nI Amor et desidérium,\n\neus Creátor ómnium,\n\nHomo in fine témporum :",
+ "chars": 2401,
+ "word_count": 399,
+ "mean_conf": 90.16,
+ "weak_pct": 6.52,
+ "weak_words": [
+  [
+   60.2,
+   "COMPLI"
+  ],
+  [
+   50.2,
+   "derelínquas"
+  ],
+  [
+   64.1,
+   "jube"
+  ],
+  [
+   34.2,
+   "Miserérc."
+  ],
+  [
+   66.8,
+   "In."
+  ],
+  [
+   68.3,
+   "Redemísti"
+  ],
+  [
+   48.6,
+   "Ej."
+  ],
+  [
+   11.2,
+   "R;"
+  ],
+  [
+   51.9,
+   "!52."
+  ],
+  [
+   52.8,
+   "incflábilis:"
+  ],
+  [
+   30.4,
+   "IETORIUM."
+  ],
+  [
+   43.0,
+   "Ar-"
+  ],
+  [
+   32.3,
+   "SABPBATUM"
+  ],
+  [
+   50.2,
+   "jube"
+  ],
+  [
+   40.5,
+   "benediícerc.,"
+  ],
+  [
+   43.8,
+   "noster,"
+  ],
+  [
+   22.7,
+   "Confiteor,"
+  ],
+  [
+   56.7,
+   "^s."
+  ],
+  [
+   64.6,
+   "Pentecostes),"
+  ],
+  [
+   42.5,
+   "Allelüia,"
+  ],
+  [
+   41.1,
+   "allelüia,"
+  ],
+  [
+   31.2,
+   ";"
+  ],
+  [
+   24.0,
+   "EK."
+  ],
+  [
+   34.5,
+   "alleliia."
+  ],
+  [
+   68.3,
+   "Allelüia,"
+  ],
+  [
+   56.7,
+   "I"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

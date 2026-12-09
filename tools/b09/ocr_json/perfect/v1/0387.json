@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 387,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "\nDOMINICA I. POST OC\n\nuu\nnisi in Cena Domini, et dein-:\nceps usque ad Dominicam inl\nAlbis exclusive, et in die Ani- ,.\nmarum, in quibus nullum Ca-\npitulum dicitur.\n\n« R. Jesu Christe, semper dicatur, nisi a Dominica in Passione et deinceps usque ad\nDominicam in Albis exclusive\nquando de Tempore agitur, et\nnisi in die Animarum. Y. Qui\nsedes, semper dicitur, nisi alius\nY. sit notatus.\n\n* Y. Exsurge. semper dicatur, nisi in die Cenæ, et deinceps usque ad Dominicam in\nAlbis exclusive, et nisi in die\nAnimarum.\n\nDeinde dicitur Confiteor.\net Misereátur., sicut supra\npag. 148. de Completorio dictum est.\n\n* Confíteor. in Prima semper\ndicatur, nisi in Triduo ante\nPascha.\n\nDeinde dicatur : Dóminus\nvobiscum. Oratio.\n\nN hac hora hujus diéi tua\n\nnos Dómine reple misericórdia; ut per totum diem exsultántes, in tuis láudibus jugiter delectémur. Per Dóminum\nnostrum Jesum Christum Filium tuum; qui tecum vivit.\n\nDóminus vobíscum. E. Et\ncum spiritu tuo.\n\nBenedicámus Dómino. R.. Deo;\ngrátías.\n\n* Oratio In hac hora. semper\ndicatur, quando dicitur Capi--\ntulum Regi sæculórum immortáli. Dicatur etiam quatuor\ndiebus ultimis in hebdomada\nPasche.\n\n* Ad Tertiam autem, Sextam\net Nonam dicatur Oratio Dominicæ, quando de Dominica\nagitur.\nTAVAM EPIPHANLDE, 3o0t\n\nAD TERTIAM,\n\nHymnus Nunc sancte nobis\nSpíritus., pag. 37.\n\nPs. Legem pone, Memor\nesto., Bonitátem fecísti., ibidem.\n\nAna Laus., pag. 39.\n\nCapitulum Deus cáritas est.,\nRr. Inclína. et f. Adjutor meus\nesto., ibidem.\n\nAD SEXTAM.\n\nHymnus Rector potens verax\nDeus., pag. 40.\n\nPs. Defécit., Quómodo., Iniquos., ibidem.\n\nAna Glória laudis., pag. 42.\n\nCapitulum Grátia Dómini nostri., Rj. In ætérnum Dómine.,\nY. Dóminus regit me., ibidem.\n\nAD NONAM.\nHymnus Rerum Deus tenax\nvigor., pag. 43Ps. Mirabilia,, Clamá vi. , Príncipes., ibidem.\nAna Ex quo ómnia., pag. 45.\nCapitulum Tres sunt, ibidem; K. Clamávi. et Y. Ab\noccultis, pag. 46.\n* Predicti tres Hymni ad\nTertiam, Sextam et Nonam\nsemper dicantur, nisi in Cena\nDomini et deinceps usque ad\nDominicam in Albis exclusive;\net nisi quod in Hebdomada\nPentecostes ad Tertiam, loco\nHymni Nunc sancte nobis Spiritus, dicitur Hymnus Veni\n,creátor Spiritus; et praeterquam in die Animarum. Psalmi vero semper dicantur. Antiphona Glória tibi Trinitas.\nad Primam, et tres suprapositze ad Tertiam, Sextam et Nonam dicantur omnibus Dominicis usque ad Septuagesimam\nexclusive, et in Dominica j.",
+ "chars": 2374,
+ "word_count": 403,
+ "mean_conf": 89.11,
+ "weak_pct": 8.44,
+ "weak_words": [
+  [
+   46.2,
+   "——"
+  ],
+  [
+   0.0,
+   "OC"
+  ],
+  [
+   0.0,
+   "uu"
+  ],
+  [
+   69.9,
+   "inl"
+  ],
+  [
+   65.2,
+   ",."
+  ],
+  [
+   67.7,
+   "|"
+  ],
+  [
+   0.0,
+   "Y."
+  ],
+  [
+   0.0,
+   "Exsürge."
+  ],
+  [
+   60.7,
+   "Confiteor."
+  ],
+  [
+   59.2,
+   ":"
+  ],
+  [
+   0.0,
+   "R.."
+  ],
+  [
+   56.0,
+   "grátías."
+  ],
+  [
+   59.3,
+   "Capi--"
+  ],
+  [
+   55.2,
+   "szeculórum"
+  ],
+  [
+   61.1,
+   "táli."
+  ],
+  [
+   2.6,
+   "Pasche."
+  ],
+  [
+   8.5,
+   "EPIPHANLDE,"
+  ],
+  [
+   42.2,
+   "3o0t"
+  ],
+  [
+   46.5,
+   "Rr."
+  ],
+  [
+   68.5,
+   "Inclína."
+  ],
+  [
+   21.1,
+   "f."
+  ],
+  [
+   0.0,
+   "Adjütor"
+  ],
+  [
+   0.0,
+   "Rj."
+  ],
+  [
+   42.8,
+   "Ps."
+  ],
+  [
+   42.8,
+   "Mirabilia,,"
+  ],
+  [
+   31.0,
+   "pag."
+  ],
+  [
+   43.2,
+   "K."
+  ],
+  [
+   32.6,
+   "occultis,"
+  ],
+  [
+   62.1,
+   "Predicti"
+  ],
+  [
+   50.6,
+   "Hymni"
+  ],
+  [
+   27.0,
+   "Tertiam,"
+  ],
+  [
+   52.3,
+   "ritus,"
+  ],
+  [
+   50.9,
+   ",creátor"
+  ],
+  [
+   15.8,
+   "Spiritus;"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.31
+}

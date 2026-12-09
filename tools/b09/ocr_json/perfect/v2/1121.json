@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 1121,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "IN FESTIS b. M:\n\nlántes suam; hæc humánum\ngenus illi offert, quem génuit.\nPer hanc et peccatórum véniam conséquimur. Ave igitur\nMater, caelum, puélla, virgo,\nthronus, Ecclesiæ nostrae decus, glória, et firmaméntum;\nassidue pro nobis precáre Jesum, Filium tuum,et Dóminum\nnostrum, ut per te misericórdiam invenire in die judicii, et\nquæ repósita sunt iis, qui diligunt Deum, bona cónsequi\npossimus, grátia et benignitáte\nDómini nostri Jesu Christi :\ncum quo Patri simul et sancto\nSpiritui sit glória, honor et impérium, nunc et semper in sæcula sæculórum. Amen.\n\nEH. vj Ad nutum Dómini no-\nstrum ditántis honórem, * 5icut spina rosam génuit Judæa\nMariam. NV. Ut vitium virtus\noperiret, grátia culpam. —\nSicut spina rosam. Glória. Sicut\nspina rosam.\n\nIN III. NOCTURNO.\nPsalmus 9s.\nCantate Dómino cánticum\nnovum :* cantáte Dómino\nomnis terra.\n\nCantáte Dómino, et benedícite nómini ejus : * annuntiáte\nde die in diem salutáre ejus.\n\nAnununtiáte inter gentes glóriam ejus, * in ómnibus pópulis\nmirabilia ejus.\n\nQuóniam magnus Dóminus,\net laudábilis nimis : * terríbilis est super omnes deos.\n\nQuóniam omnes dii géntium\ndemónia : * Dóminus autem\nCælos fecit.\n\nConféssio, et pulchritádo in\nconspéctu ejus : * sanctimánia, et magnificéntia in sanctificatióne ejus.\n\n—— ——\nARI/E VIRGINIS, 7*\n\nAfférte Dómino pátriæ géntium, * afférte Dómino glóriam, et. honórem : * aflérte\nDómino glóriam nómini ejus.\n\nTóllite hostias, et introíte in\nátria ejus: * adoráte Dóminum\nin átrio sancto ejus.\n\nCommoveátur a fácie ejus\nunivérsa terra : * dicite in géntibus quia Dóminus regnávit.\n\nEtenim corréxit orbem terræ,\nqui non commovébitur : * judicábit pópulos in æquitáte.\n\nL:zeténtur cæli, et exsultet terra, * commoveátur mare, et\nplenitudo ejus : * gaudébunt\ncampi, et ómnia quæ in eis\nsunt.\n\nTuncexsultábunt ómnialigna\nsilvárum a fácie Dómini, quia\nvenit:* quóniam venit judicáre\nterram.\n\njJudicábit orbem terræ in\ncequitáte : * et pópulos in veritáte sua.\n\nAna. Veni in hortum meum\nsoror mea sponsa: méssui myrrham meam cum aromátibus\n\nmeis.\nPsalmus 96.\nOMINUS regnávit, exsultet\nterra : * læténtur ínsulæ\nmultae.\n\nNubes, et caligo in circuitu\nejus : * justitia, et judicium corréctio sedis ejus.\n\nIgnis ante ipsum præcédet, *\net inflammábit in circuitu inimícos ejus.\n\nIluxérunt fulgura ejus orbi\nterrae : * vidit, et commóta est\nterra.\n\nMontes, sicut cera fluxérunt\na fácie Dómini : * a fácie Dómini omnis terra.\n\nAnnuntiavérunt celi justitiam ejus, * et vidérunt omnes\npópuli glóriam ejus.",
+ "chars": 2475,
+ "word_count": 417,
+ "mean_conf": 88.75,
+ "weak_pct": 7.43,
+ "weak_words": [
+  [
+   30.1,
+   "b."
+  ],
+  [
+   48.5,
+   "Ecclésize"
+  ],
+  [
+   31.5,
+   "seeculórum."
+  ],
+  [
+   44.6,
+   "EH."
+  ],
+  [
+   59.2,
+   "ditántis"
+  ],
+  [
+   15.7,
+   "Judza"
+  ],
+  [
+   23.4,
+   "Mariam."
+  ],
+  [
+   15.0,
+   "NV."
+  ],
+  [
+   45.1,
+   "rosam."
+  ],
+  [
+   40.0,
+   "Anununtiáte"
+  ],
+  [
+   67.1,
+   "demónia"
+  ],
+  [
+   26.1,
+   "C:elos"
+  ],
+  [
+   58.2,
+   "sanctimá-"
+  ],
+  [
+   39.4,
+   "——"
+  ],
+  [
+   53.2,
+   "——"
+  ],
+  [
+   55.2,
+   "ARI/E"
+  ],
+  [
+   55.9,
+   "7*"
+  ],
+  [
+   52.3,
+   "aflérte"
+  ],
+  [
+   7.5,
+   "hostias,"
+  ],
+  [
+   63.7,
+   "introíte"
+  ],
+  [
+   47.0,
+   "adoráte"
+  ],
+  [
+   65.5,
+   "L:zeténtur"
+  ],
+  [
+   52.8,
+   "exsültet"
+  ],
+  [
+   55.8,
+   "jJudicábit"
+  ],
+  [
+   10.5,
+   "cequitáte"
+  ],
+  [
+   69.7,
+   "lzeténtur"
+  ],
+  [
+   23.7,
+   "ínsulze"
+  ],
+  [
+   0.0,
+   "multae."
+  ],
+  [
+   69.8,
+   "judicium"
+  ],
+  [
+   46.0,
+   "terrae"
+  ],
+  [
+   64.5,
+   "celi"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.51
+}

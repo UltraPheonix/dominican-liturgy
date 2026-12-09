@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1210,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "1124 PER OCTAVAM S. CÀ\n\n1 contigerit in aliqua die in-\n\nfra Octavam S. Catharinae\nSenensis de ipsa Octava fieri\nOfficium Tempore Paschali\n(ut contingere potest quando\nipsius Festum extra propriam\ndiem xxx. Aprilis fuerit celebratum), servetur ordo hic positus.\n\nNon dicatur Officium quotidianum B. Mariæ Virginis.\n\nAD MATUTINUM.\n\nInvitatorium Christum. Regem regum. et Hymnus Láudibus Virgo. ut in Festo, pag.\n1119.\n\nIN NOCTURNO.\n\n\"Tres Psalm. de Communi\nunius Virginis secundum Feriam, scilicet : Feria secunda\net Feria quinta Psalmi primi\nNocturni, pag. 88*; Feria tertia et Feria sexta Psalmi secundi Nocturni, pag.Ggo*; Feria\nquarta et Sabbato Psalmi tertii Nocturni, pag. 92*.\n\nSuper Psalmos sola Ana. Admirábilem Dei nostri cleméntiam contemplári máxima Catharínae constántia nos semper\nefficiet, alleluia.\n\nVersiculusde Communi unius\nVirginis (addito Alleluia.) secundum Feriam.\n\nAnte Lectiones (nisi legenda\nsit Homilia) dentur Benedictiones secundum Feriam. Si\nvero legenda fuerit Homilia,\ndetur Benedictio Evángelica\nléctio. cum ceteris duabus de\ntertio Nocturno.\n\nLectio prima et Lectio secunda erunt deScriptura currente,\nvel de Homilia (si qua occurrerit).\n\nKR. j. et Rr. ij. secundum Feriam, videlicet :\n\nVTHARIN/E SENENSIS,\n\nDO CÉENE Ru EET\n\nT Feria secunda et Fg\nquinta : ;\n\nR. j. Catharína Virgo Jesu\nChristo virginitátem perpé.\ntuam dicávit : * Cujus sponsa\nsanctissima illico effécta es\nalleluia. Y. Maríam autem\nVirginem adhuc puélla exora.\nvit ut Filii sui ancílla fieret,\nCujus sponsa sanctíssima íllico\neffécta est, alleluia.\n\nR. ij. Virtutis ac ætérnum\nprobitátis munus  Catharína\nSectáta, ea quæ córpori mor.\ntáli videréntur ornátui, * Om.\nnésque mundi fastus abégit,\nalleláia. Y. Christo namque\nDeo nostro se pénitus dedit,\n— Omnésque.\n\n1 Feria tertia et Feria sexta:\n\nKR. j. Divínam hæc Virgo vi\ntam semper dégere visa est:\n* Et divinum dénique conse\ncuta est praemium, alleluia.\ny. A córporis namque illécebris fórtiter abhórruit. — Et\ndivinum.\n\nRr. ij. Felix ea Virgo est, que\nJesu Christo Dómino pro viri.\nbus óbsequens, * Munera sibi\nprepparat  ætérna,  alleluia.\nW.Spretis autem humánæ vite\nmortálibus rebus. — Munera\nsibi praeparat ætérna, alleluia.\n\n1 Feria quarta et Sabbato:\nEj. j. Nihil huic Vírgini sátius, nihílque dignius in rerum\nnatura visum est quam Jesu\nChristi præcépta, * Et vitam\nætérnam ómnibus persuadére,\nalleluia. Y, Dedit enim semper\nóperam revocáre pérditos. —\nEt vitam ætérnam.\n\nHi. ij. Sapiéntia atque doctrína hæc Virgo reférta, có\n\ndices nonnullos cóndidit edidítque : * Ut veram vivéndi\nA mE adi",
+ "chars": 2553,
+ "word_count": 411,
+ "mean_conf": 85.8,
+ "weak_pct": 13.38,
+ "weak_words": [
+  [
+   39.6,
+   "1124"
+  ],
+  [
+   55.7,
+   "CÀ"
+  ],
+  [
+   63.1,
+   "Christum."
+  ],
+  [
+   57.7,
+   "\"Tres"
+  ],
+  [
+   63.9,
+   "Psalm."
+  ],
+  [
+   49.7,
+   "secunda"
+  ],
+  [
+   30.7,
+   "pag.Ggo*;"
+  ],
+  [
+   51.8,
+   "Psalmos"
+  ],
+  [
+   57.6,
+   "Ana."
+  ],
+  [
+   65.5,
+   "efficiet,"
+  ],
+  [
+   46.6,
+   "Homilia,"
+  ],
+  [
+   32.9,
+   "KR."
+  ],
+  [
+   65.6,
+   "Fe-"
+  ],
+  [
+   61.0,
+   "——"
+  ],
+  [
+   16.8,
+   "VTHARIN/E"
+  ],
+  [
+   50.9,
+   "DO"
+  ],
+  [
+   0.0,
+   "CÉENE"
+  ],
+  [
+   43.2,
+   "Ru"
+  ],
+  [
+   32.9,
+   "EET"
+  ],
+  [
+   18.4,
+   "Fg"
+  ],
+  [
+   26.1,
+   ";"
+  ],
+  [
+   5.9,
+   "R."
+  ],
+  [
+   0.0,
+   "illico"
+  ],
+  [
+   14.4,
+   "allelüia."
+  ],
+  [
+   62.4,
+   "Y."
+  ],
+  [
+   13.8,
+   "exora."
+  ],
+  [
+   47.3,
+   "fieret,"
+  ],
+  [
+   55.9,
+   "R."
+  ],
+  [
+   43.0,
+   "munus"
+  ],
+  [
+   43.0,
+   " Catharína"
+  ],
+  [
+   46.0,
+   "Sectáta,"
+  ],
+  [
+   68.7,
+   "quze"
+  ],
+  [
+   8.2,
+   "KR."
+  ],
+  [
+   63.9,
+   "vi"
+  ],
+  [
+   57.8,
+   "dégere"
+  ],
+  [
+   66.4,
+   "divinum"
+  ],
+  [
+   27.0,
+   "conse"
+  ],
+  [
+   63.6,
+   "Rr."
+  ],
+  [
+   63.7,
+   "est,"
+  ],
+  [
+   63.7,
+   "que"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.28
+}

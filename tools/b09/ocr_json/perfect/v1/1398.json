@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 1398,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "92* COMMUNE UNIUS ^\n\nLectio v.\n\nEATISSIMA hec Virgo ma-\n\ngnum de se pudicítiæ excitávit exémplum, cum virginitátem praetulit vitæ, trophaeum crucis Christi arrípuit,\net tam contra libidines, quam\nétiam contra supplícia univérsa, fide pótius armáta quam\nferro, fórtiter dimicávit et vicit. Nescit amáre áliquid, quod\ntransit : et dum nimis virginitátem diligit, nec ludibria, nec\nflammas, nec supplícia, nec\ncarnífices métuit : postrémo\nnec gládium furéntis percussóris expávit.\n\nH. v. Hæc est Virgo sápiens,\nquam Dóminus vigilántem invénit : quæ accéptis lampádibus, sumpsit secum óleum :\n* Et veniénte Dómino, introivit cum eo ad nuptias. X. Ista\nest una de numero prudéntum, qua aptávit lámpades\nsuas. — Et veniénte Dómino.\n\nLectio vj.\n\nVen jam Virgo ad thála-\n\nmum, quem quaesísti : ut\nsponsam te virgínitas immaculáta cómprobet Christi, et\nMártyrem conféssio probáta\nconsignet. Felix catérva vírginum, quibus studium est tuæ\nSequi confessiónis vestigia!\nItaque o spléndida Christo,\npulchra Dei Fílio, et ómnibus\nAngelis atque  Archángelis\ngrata : ut nostri meminísse dignéris, quibus póssumus, précibus exorámus : ut nobis ille\ntribuat peccatórum indulgéntiam, qui tibi tuórum ómnium\nlabórum trádidit palmam.\n\nHN. vj. Afferéntur regi vírginCs post eam : próximæ ejus\nafferéntur tibi * In lætítia et\nVIRGINIS MARTYRIS,\n\nexsultatióne. Y'. Prudéntes vij.\nginesaptáte lámpades Vestras :\necce sponsus venit, exíte óp.\nviam ei. — In lLzetítia, Glória,\nIn lætítia.\n\nIN HI. NOCTURNO.\nPsalmus 9s.\n\nCantate Dómino cánticum\n\nC novum :* cantáte Dómino\nomnis terra.\n\nCantáte Dómino, et benedi.\ncite nómini ejus : * annun.\ntiáte de die in diem salutàre\nejus.\n\nAnnuntiáte inter gentes gló.\nriam ejus, * in ómnibus pópulis mirabilia ejus.\n\nQuóniam magnus Dóminus,\net laudábilis nimis : * terríbilis\nest super omnes deos.\n\nQuóniam omnes dii géntium\ndaemónia : * Dóminus autem\ncaelos fecit.\n\nConféssio, et pulchritudo in\nconspéctu ejus : * sanctimónia,\net magnificéntia in sanctificatióne ejus.\n\nAfférte Dómino pátriæ géntium, $ afférte Dómino glóriam\net honórem : * afférte Dómino\nglóriam nómini ejus.\n\nTóllite hóstias, et introíte in\nátria ejus : *adoráte Dóminum\nin átrio sancto ejus.\n\nCommoveátur a fácie ejus\nunivérsa terra : * dícite in\ngéntibus quia Dóminus regnávit.\n\nEtenim corréxit orbem terr\nqui non commovébitur : * judicábit pópulos in æquitáte.\n\nLæténtur celi, et exsultet terra, É commoveátur mare, et\nplenitudo ejus : * gaudébunt\ncampi, et ómnia, quæ in eis\nsunt.\n\nTuncexsultábunt ómnia ligna",
+ "chars": 2494,
+ "word_count": 407,
+ "mean_conf": 90.22,
+ "weak_pct": 4.42,
+ "weak_words": [
+  [
+   0.0,
+   "H."
+  ],
+  [
+   68.4,
+   "qua"
+  ],
+  [
+   66.9,
+   "Ven"
+  ],
+  [
+   44.5,
+   "quaesísti"
+  ],
+  [
+   67.3,
+   "vírgi-"
+  ],
+  [
+   64.0,
+   "Fílio,"
+  ],
+  [
+   14.9,
+   "HN."
+  ],
+  [
+   50.0,
+   "próximze"
+  ],
+  [
+   64.5,
+   "Y'."
+  ],
+  [
+   60.0,
+   "óp."
+  ],
+  [
+   18.9,
+   "lLzetítia,"
+  ],
+  [
+   3.9,
+   "leetítia."
+  ],
+  [
+   22.7,
+   "salutàre"
+  ],
+  [
+   0.0,
+   "mirabilia"
+  ],
+  [
+   55.9,
+   "terr"
+  ],
+  [
+   46.2,
+   "Lzeténtur"
+  ],
+  [
+   22.4,
+   "celi,"
+  ],
+  [
+   0.0,
+   "É"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

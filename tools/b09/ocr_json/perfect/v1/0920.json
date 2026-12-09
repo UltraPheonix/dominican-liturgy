@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 920,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "834 DIE XXI. JANUA\n\nquem mórtuum credébat, ejus\nimpietátem libérius accusávit :\nsed ab eo támdiu virgis cædi\njussus est, donec ánimam Dco\nrédderet. Ejus corpus in cloácam dejéctum Lucína, ab eódem in somnis admónita, ad\nCatacumbas sepelívit : ubi ad\ncaemetérium Callísti via Appia\nsancti Sebastiáni nómine célebris ecclésia, una ex septem\npræcípuis Urbis, est ædificáta.\nTempóribus Agathónis Papæ,\ncum divino mónitu eídem\nSancto eréctum esset altáre in\ntítulo Eudóxie ad Vincula\nsancti Petri in Exquíliis, grassántem luem ab Urbe fuísse\ndepulsam constat.\n\nIN III. NOCTURNO.\n\nHomilia in Evangelium De-\n\nscéndens Jesus. de Communi\n\nlurimorum Martyrum, pag.\n5*.\n\nDIE XXI. JANUARII.\nS. AGNETIS\nVIRG. ET MART.\n\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\nSuper Psalmos Ana. Veniénte\nSponso, prudens Virgo preparáta introivit cum *o ad nuptias. Psalmus Laudáte pueri.\ncum ceteris, pag. 145.\nCapitulum. Eccli. 51.\nONFITEPOR tibi Dómine\nrex, et collaudábo te Deum\nsalvatórem meum. Confitébor\nnómini tuo : quóniam adjutor\net protéctor factus es mihi, et\nliberásti corpus meum a perditióne.\nE. Omnípotens, adoránde,colénde, treménde, benedíco te :\nARIH. S. AGNETIS.\n\n* Quia per Filium tuum unigz.\n\nnitum evási minas hóminum\nimpiórum, et spurcitias diáboli\nimpolláto calle transívi, y. Te\nconfíteor lábiis, te corde . ,«\ntotis viscéribus concupísco,\nQuia. Glória. Quia.\n\nHymnus Vírginis Proles. de\nCommuni unius Virginis qq\nMartyris, pag. 86*.\n\nX. Diffusa est grátia in lábiis\ntuis. Rr. Proptérea benedixit te\nDeus in ætérnum.\n\nAd Magnificat Ana. Deáta\nAgnes in médio flammárum\nexpánsis mánibus orábat : Te\ndéprecor veneránde, colénde,\nPater metuénde, quia per san.\nctum Fílium tuum minas evási\nsacrilegi tyránni, et camis\nspurcítias immaculáto calle\ntransivi : et ecce vénio ad te,\nquem amávi, quem quasivi,\nquem semper optávi. Oratio.\n\nOmnipotens sempitérne\n\nDeus, qui infírma mundi\néligis, ut fórtia quæque confundas : concéde propiítius ut\nqui beátae Agnétis Virginis et\nMártyris tuæ solémnia cólimus, ejus apud te patrocínia\nsentiámus. Per.\n\nAD MATUTINUM.\n\nInvitatorium. Agnum sponsum vírginum * Venite adorémus Dóminum Jesum Chri\nstum.\n\nHymnus Vírginis Proles. ut\nin j. Vesperis de Communi\nunius Virginis et Martyris,\npag. 86*.\n\nIN I. NOCTURNO,\n\nAna. Discéde a me pábulum\nmortis, quia jam ab álio amatóre praevénta sum. Psalmus\nDómine Dóminus noster. cun\n\ne",
+ "chars": 2339,
+ "word_count": 370,
+ "mean_conf": 89.15,
+ "weak_pct": 7.84,
+ "weak_words": [
+  [
+   0.0,
+   "divino"
+  ],
+  [
+   56.2,
+   "título"
+  ],
+  [
+   56.2,
+   "Eudóxie"
+  ],
+  [
+   57.0,
+   "prepa-"
+  ],
+  [
+   68.4,
+   "ONFITEPOR"
+  ],
+  [
+   62.1,
+   "tióne."
+  ],
+  [
+   27.4,
+   "E."
+  ],
+  [
+   44.3,
+   "ARIH."
+  ],
+  [
+   55.2,
+   "|"
+  ],
+  [
+   45.9,
+   "*"
+  ],
+  [
+   45.9,
+   "Quia"
+  ],
+  [
+   0.0,
+   "unigz."
+  ],
+  [
+   63.0,
+   "y."
+  ],
+  [
+   0.0,
+   ",«"
+  ],
+  [
+   30.9,
+   "concupísco,"
+  ],
+  [
+   58.0,
+   "Proles."
+  ],
+  [
+   51.3,
+   "qq"
+  ],
+  [
+   60.1,
+   "lábiis"
+  ],
+  [
+   47.5,
+   "Rr."
+  ],
+  [
+   65.9,
+   "benedixit"
+  ],
+  [
+   56.0,
+   "transivi"
+  ],
+  [
+   27.2,
+   "quasivi,"
+  ],
+  [
+   64.3,
+   "quzeque"
+  ],
+  [
+   48.9,
+   "propiítius"
+  ],
+  [
+   35.9,
+   "Virginis"
+  ],
+  [
+   10.7,
+   "Venite"
+  ],
+  [
+   52.1,
+   "Jesum"
+  ],
+  [
+   34.5,
+   "Chri"
+  ],
+  [
+   51.1,
+   "e"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

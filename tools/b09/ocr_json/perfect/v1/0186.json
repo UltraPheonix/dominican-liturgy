@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 186,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "IO0O FERIA SEXTA .\n\nEgo dixi : Dii estis, * et filii\nexcélsi omnes.\n\nVos autem sicut hómines moriémini : * et sicut unus de\nprincípibus cadétis.\n\nSurge Deus, judica terram : *\nquóniam tu hereditábis in ómnibus géntibus. j\n\nAna, Exsultáte Deo adjutóri\nnostro.\n\nPsalmus 82.\nDeus, quis símilis erit tibi? *\nne táceas, neque compescáris Deus :\n\nQuóniam ecce inimíci tui sonuérunt : * et qui odérunt te,\nextulérunt caput.\n\nSuper pópulum tuum malignavérunt consilium : * et cogitavérunt advérsus sanctos\ntuos. :\n\nDixérunt: Venite,et disperdámus eos de gente: * et non memorétur nomen Isracl ultra.\n\nQuóniam cogitavérunt unanímiter, * simul advérsum te\ntestaméntum disposuérunt, tabernácula Idumzaeórum et Ismaelítæ :\n\nMoab, et Agaréni, Gebal, et\nAmmon, et Amalec : * alienígenæ cum habitántibus Tyrum.\n\nEtenim Assur venit cum illis:*\nfacti sunt in adjutórium filiis\nLot.\n\nFac illis sicut Mádian, et Sí- |.\nsare : * sicut Jabin in torrénte |.\nCisson.\n\nDisperiérunt in Endor: * facti ||\nsunt ut stercus terræ.\n\nPone príncipes eórum sicut\nOreb, et Zeb, * et Zebee, et\nSálmana :\n\nOmnes príncipes eórum: * qui ||\ndixérunt : Hereditáte possideámus Sanctuárium Dei. (\nAD MATUTINUM.\n\ni| Deus meus pone illos ut rs.\ntam : * et sicut stípulam ant\nfáciem venti.\n\nSicut ignis, qui comburit sil.\nvam : * et sicut flamma comburens montes :\n\nIta persequéris illos in tem.\npestáte tua :* et in ira tua tur.\nbábis eos.\n\nImple fácies eórum ignomi.\nnia : * et quærent nomen tuum,\nDómine.\n\nErubéscant, et conturbéntur\nin sæculum seculi : * et con.\nfundántur, et péreant.\n\nEt cognóscant quia nomen\ntibi Dóminus : * tu solus Altis.\nsimus in omni terra.\n\nPsalmus 83.\nUAM dilécta tabernácula\ntua Dómine virtutum : *\nconcupiscit, et déficit ánima\nmea in átria Dómini.\n\nCor meum, et caro mea * exsultavérunt in Deum vivum.\n\nEtenim passer invénit sibi domum : * et turtur nidum sibi,\nubi ponat pullos suos..\n\nAltária tua Dómine virtutum : * rex meus, et Deus\nmeus.\n\nBeáti, qui hábitant in domo\ntua Dómine : * in sæcula. seculórum laudábunt te.\n\nBeátus vir, cujus est auxilium\nabs te : * ascensiónes in corde\nsuo dispósuit, in valle lacrimárum in loco, quem pósuit.\n\nEtenim benedictiónem dabit\nlegislátor, * ibunt de virtute\nin virtutem : * vidébitur Dcus\ndeórum in Sion.\n\nDómine Deus virtutum exáudi oratiónem meam : * áuribus\npércipe Deus Jacob.\n\nProtéctor nosteráspice Deus:*\net réspice in fáciem Christi tui:",
+ "chars": 2378,
+ "word_count": 427,
+ "mean_conf": 90.57,
+ "weak_pct": 5.15,
+ "weak_words": [
+  [
+   47.8,
+   "IO0O"
+  ],
+  [
+   54.6,
+   "ne"
+  ],
+  [
+   54.6,
+   ":"
+  ],
+  [
+   46.9,
+   "Venite,et"
+  ],
+  [
+   34.9,
+   "Idumzaeórum"
+  ],
+  [
+   68.8,
+   "et"
+  ],
+  [
+   67.5,
+   "nígenze"
+  ],
+  [
+   67.8,
+   "Ty-"
+  ],
+  [
+   41.3,
+   "sare"
+  ],
+  [
+   45.8,
+   "terrz."
+  ],
+  [
+   46.9,
+   "("
+  ],
+  [
+   44.1,
+   "rs."
+  ],
+  [
+   57.7,
+   "combürit"
+  ],
+  [
+   48.9,
+   "sil."
+  ],
+  [
+   53.2,
+   "ignomi."
+  ],
+  [
+   54.7,
+   "seeculum"
+  ],
+  [
+   31.9,
+   "seculi"
+  ],
+  [
+   53.8,
+   "szecula."
+  ],
+  [
+   23.3,
+   "se-"
+  ],
+  [
+   49.6,
+   "€"
+  ],
+  [
+   57.3,
+   "Protéctor"
+  ],
+  [
+   57.3,
+   "nosteráspice"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.19
+}

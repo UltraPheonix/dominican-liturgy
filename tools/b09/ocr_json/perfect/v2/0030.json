@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 30,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 166.0,
+ "text": "xxviij.\nCyclus Litt. Dies\nEpact. Dom. mensi\n\nxxv.xxiv| * | Calendis |; 1\n\nxxiij |d| iv. non. | 2\n\nxxij | e| iij. non. | 3\nxxj |f,Prid. non.| 4,\nXx g Nonis | 5\nxix [|A| viij. id. | 6\nxviij ' b vij. id. 7\n\nxvij |* vj. id. 8\n\nxvj |d| v.id. 9\n\nxv e| iv.id. |10\nxiv |f| iijid. |l\nxiij |£| Pridie id. |12\nxij A| Idibus |13\nxj b| xix. cal.\nSEPTEMB.|14|\n\nx * | xviij. cal. |15|\nix d| xvij. cal. |16/\n\nviij e| xvj.cal. |17\n\nvij f| xv.cal. |18;\n\nvj B! xiv. cal. |19|\nv A| xiij. cal.\niv b| xij cal. |21|\niij c| xjcal |22|\n\nij d| x.cal |23|\n\nj e|. ix.cal. |24|\n* f! viij. cal. |25l\nCALENDARIUM.\n\nAUGUSTUS.\nis.\nS. Petri Apostoli ad Vincula. Duplex.\nSS. Machabæorum MM. Memoria.\nB. Joannæ de Aza Matris S. P. N. Dominici.\nDuplex.\nS. Stephani Papae et Mart. Memoria.\nInventio Corporis S. Stephani Protomartyris\nSimplex.\n,S. P. N. Dominici Conf. Totum Duplex.\nS. Mariæ ad Nives. Duplex.\nTTransfiguratio Domini. Totum Duplex.\nSS. Xysti Papa, Felicis et Agapiti MM.\nMemoria.\nS. Cajetani Conf. Duplex.\nS. Donati Ep. et Mart. Memoria.\nB. Augustini Lucerini Ep. et Conf. O. P.\nDuplex.\nSS. Cyriaci, Largi et Smaragdi MM. Me-\n\nmoria.\n\nB. Joannis de Salerno Conf. O. P. Duplex.\nVigilia.\n\nS. Laurentii Mart. Totum Duplex.\n\nOctava S. P. N. Dominici. Solemnis.\nS. Tirbutii Mart. Memoria.\n\nS. Clare Virg. Duplex.\n\nSS. Hippolyti et Sociorum MM. Duplex.\n\nS. Emygdii Ep. et Mart. Duplex.\nS puc Presbyteri et Conf. Memoria.\nigilia.\nAssumptio B. Mariæ Virg. Totum Duplex.\nS. Hyacinthi Conf. O. P. Totum Duplex. .\nDominica infra Octavam Assumptionis.\nS. Joachim Conf. Patris B. Maria Virg.\n'Totum Duplex.\nB. Emilie Bicchieri Virg. O. P. Duplex.\n.. Octava S. Laurentii. Simplex.\nS. Rochi Conf. Duplex.\n. S. Agapiti Mart. Memoria.\nS. Alphonsi Mariæ de Ligorio Ep. Conf. et\n... Eccl. Doct. Duplex.\nS. Bernardi Abbatis et Eccl. Doct. Duplex.\nS. Joanne Francisce Fremiot de Chantal\nVid. Duplex. \"\nOctava Assumptionis B. Mariæ Virg. Sol-\n\nemnis.\nSS. Timothei et Symphoriani MM. Me-\n\nmoria.\nB. Jacobi a Mevania Conf. O. P. Duplex.\n.. Octava S. Hyacinthi O. P. Simplex.\nVigilia.\nS. Bartholoma:s Apostoli. Totum Duplex.\ns. Ludovici Galliæ Regis Conf. Duplex.",
+ "chars": 2115,
+ "word_count": 380,
+ "mean_conf": 89.95,
+ "weak_pct": 7.89,
+ "weak_words": [
+  [
+   43.1,
+   "|;"
+  ],
+  [
+   37.1,
+   "[|A|"
+  ],
+  [
+   69.5,
+   "xviij"
+  ],
+  [
+   53.6,
+   "v.id."
+  ],
+  [
+   57.9,
+   "|f|"
+  ],
+  [
+   39.9,
+   "iijid."
+  ],
+  [
+   67.4,
+   "|£|"
+  ],
+  [
+   67.3,
+   "|15|"
+  ],
+  [
+   9.7,
+   "|18;"
+  ],
+  [
+   49.2,
+   "xij"
+  ],
+  [
+   49.2,
+   "cal."
+  ],
+  [
+   50.8,
+   "|23|"
+  ],
+  [
+   55.9,
+   "|24|"
+  ],
+  [
+   38.8,
+   "|25l"
+  ],
+  [
+   68.9,
+   "Machabzorum"
+  ],
+  [
+   65.8,
+   "Papae"
+  ],
+  [
+   40.6,
+   "TTransfiguratio"
+  ],
+  [
+   57.5,
+   "Papa,"
+  ],
+  [
+   35.3,
+   "Clare"
+  ],
+  [
+   66.7,
+   "puc"
+  ],
+  [
+   58.2,
+   "."
+  ],
+  [
+   16.2,
+   "Emilie"
+  ],
+  [
+   60.1,
+   ".."
+  ],
+  [
+   32.2,
+   "|."
+  ],
+  [
+   43.7,
+   "\""
+  ],
+  [
+   47.4,
+   "Virg."
+  ],
+  [
+   47.4,
+   "Sol-"
+  ],
+  [
+   0.5,
+   ".."
+  ],
+  [
+   26.9,
+   "Bartholoma:s"
+  ],
+  [
+   38.7,
+   "Gallize"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.85
+}

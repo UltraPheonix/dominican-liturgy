@@ -1,0 +1,124 @@
+{
+ "volume": 2,
+ "pdf_page": 1366,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "252* IND\n\nOrationes itinerantium\nOrationes pro Domino\ntulo . : à\nOrationes dicend:ze dum\nOratio de S. Vincentio\nOrationes faciendae in à\nPraeparatio ad Missam\nPsalmi Graduales\nPsalmi Pcenitentiales\nSalutatio B. Marie V.\nTempus Paschale\nSalutatio B. Marice V,\npore Paschali\nSuffragia, egressa anim.\n)EX ALPHABETICUS,\n\nPag.\nquotidianae. : 210*\nPapa et Benefactoribus in CapiNS - 198*\nSacerdos induitur sacris vestibus; 229*\nFerrerio super ægros . . . 238*\nVisitatione infirmorum | . 236*\n; . : . . . . 226*\n. , . . . : . 138*\n\" . b LAS t , . I93*\nmane, meridie et vespere, extra\n235*\nmane, meridie et vespere, Tem-\n: \"-— OSEE\na, dicenda . . . . . 244*\n\nLAUS DEO.",
+ "chars": 660,
+ "word_count": 124,
+ "mean_conf": 80.12,
+ "weak_pct": 21.77,
+ "weak_words": [
+  [
+   45.3,
+   "dicend:ze"
+  ],
+  [
+   27.5,
+   "Vincentio"
+  ],
+  [
+   43.0,
+   "à"
+  ],
+  [
+   56.0,
+   "Psalmi"
+  ],
+  [
+   51.9,
+   "Pcenitentiales"
+  ],
+  [
+   53.1,
+   "Marice"
+  ],
+  [
+   51.7,
+   "quotidianae."
+  ],
+  [
+   63.9,
+   "Capi-"
+  ],
+  [
+   48.4,
+   "NS"
+  ],
+  [
+   57.8,
+   "-"
+  ],
+  [
+   50.0,
+   "|"
+  ],
+  [
+   67.9,
+   "229*"
+  ],
+  [
+   53.5,
+   "|"
+  ],
+  [
+   69.8,
+   "."
+  ],
+  [
+   43.1,
+   "."
+  ],
+  [
+   26.4,
+   ","
+  ],
+  [
+   0.0,
+   ":"
+  ],
+  [
+   51.7,
+   "138*"
+  ],
+  [
+   42.6,
+   "b"
+  ],
+  [
+   54.9,
+   "LAS"
+  ],
+  [
+   31.8,
+   "t"
+  ],
+  [
+   52.7,
+   ","
+  ],
+  [
+   44.6,
+   "."
+  ],
+  [
+   5.4,
+   "\"-—"
+  ],
+  [
+   0.0,
+   "OSEE"
+  ],
+  [
+   51.1,
+   "."
+  ],
+  [
+   64.7,
+   "."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.2
+}

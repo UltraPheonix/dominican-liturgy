@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1465,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "OFFICIUM QUOTIDIAI\n\n— M —\nPs. De profundis., pag. 169*; | I\nPs Dómine non est exaltá- |s\ntum., pag. 170*; Ps. Meménto |s\nDómine David., pag. 173*;\nPs.Ecce quam bonum. ibidem; | i\nPs. Ecce nunc benedicite Dó- |t\nminum., ibidem.\nDcinde Kyrie eléison. Christe | i\neléison. Kyrie eléison. Pater\"\nnoster... Et ne nos inducas in|\ntentatiónem,  K. Sed libera |t\nnos a malo.\nf'. Salvos fac servos tuos et\nancillas tuas. N. Deus meus\nsperantes in te.\nDóminus vobíscum. NK. FEt|\ncum spiritu tuo.\nOrémus. Oratio.\nmRTENDE Dómine fámulis!\net famulábus tuis déxteram ,\ncmléstis auxilii : ut te toto,\ncorde perquírant, et quæ digne\npóstulant assequántur. Per\nChristum.\n\nOFFICIUM QUOTIDIANUM\nB. MARLE V.\n\n« Officium quotidianum beatæ Virginis dicendum est pro\nTempore ante Horas canonicas, excepto Completorio quod\npost Completorium de Tempore, vcl de Sancto dicendum\n\nest ante Anam Salve Regiína.\n\nAD MATUTINUM.\nY. Ave María grátia plena,\nDóminus tecum. k. Benedicta\ntu in muliéribus, et benedictus\nfructus ventris tui Jesus.\n\n* Iste X. Ave María... cum\nE. Benedicta tu... dicatur in\n' principio et in fine Horarum,\n(præterquam in fine Nocturni,\nin principio Laudum et in fine\nCompletorii). Si tamen aliqua\nMif Runitniam\nNUM B. MARLE V. 159*\n\ndora aliam Horam immediate\niequitur, prædictus Y. nonnisi\n;emel inter utramque dicitur.\nY. Dómine làbia mea apéries. I. Et os meum annuntiábit laudem tuam.\n\n. V. Deus in adjutórium meum\ninténde. I. Dómine ad adjuvándum me festina. Glória\nPatri, et Filio, et Spiritui sancto. Sicut erat in princípio, et\nnunc, et semper, et in sæcula\nsaeculórum. Amen. Alleluia.\n\n* ASeptuagesima vero usque\nad Pascha omisso Alleluia.,\ndicitur Laus tibi Dómine, Rex\nætérnæ glóriae.\n\nInvitatorium. Regem Viírginis Filium * Venite adorémus.\n\n! Psalmus 94.\n\nV exsultémus Dómino, jubilémus Deo salutári\nnostro : praeoccupémus fáciem\nejus in confessióne, et in psalmis jubilémus ei.\nRegem Vírginis Filium Veníte adorémus.\nI Quóniam Deus magnus\nJóminus, et Rex magnus super omnes deos : quóniam\nnon repéllet Dóminus plebem\nsuam : quia in manu ejus sunt\nomnes fines terræ, et altitudines móntium ipse cónspicit.\nVenite adorémus.\nY. Quóniam ipsius est mare,\net ipse fecit illud, et áridam\nfundavérunt manus ejus. Ve-\nníte adorémus, et procidámus\nante Deum, plorémus coram\nDómino, qui fecit nos : quta\nipse est Dóminus Deus noster :\nnos autem pópulus ejus, et\noves páscuæ ejus. —. d\n.| Regem Vírginis Filium Ve-\nníte adorémus.",
+ "chars": 2426,
+ "word_count": 415,
+ "mean_conf": 87.18,
+ "weak_pct": 11.81,
+ "weak_words": [
+  [
+   54.7,
+   "—"
+  ],
+  [
+   54.7,
+   "M"
+  ],
+  [
+   57.3,
+   "exaltá-"
+  ],
+  [
+   57.3,
+   "|s"
+  ],
+  [
+   63.4,
+   "tum.,"
+  ],
+  [
+   57.3,
+   "ibidem;"
+  ],
+  [
+   0.0,
+   "Pater\""
+  ],
+  [
+   60.8,
+   "in|"
+  ],
+  [
+   60.8,
+   "|"
+  ],
+  [
+   9.0,
+   " K."
+  ],
+  [
+   50.4,
+   "libera"
+  ],
+  [
+   61.7,
+   "et"
+  ],
+  [
+   44.4,
+   "N."
+  ],
+  [
+   13.3,
+   "sperantes"
+  ],
+  [
+   47.0,
+   "NK."
+  ],
+  [
+   43.9,
+   "FEt|"
+  ],
+  [
+   10.6,
+   "mRTENDE"
+  ],
+  [
+   9.6,
+   "cmléstis"
+  ],
+  [
+   53.5,
+   "assequántur."
+  ],
+  [
+   48.4,
+   "MARLE"
+  ],
+  [
+   69.8,
+   "vcl"
+  ],
+  [
+   45.5,
+   "Regiína."
+  ],
+  [
+   59.2,
+   "Iste"
+  ],
+  [
+   25.4,
+   "María..."
+  ],
+  [
+   68.8,
+   "Benedicta"
+  ],
+  [
+   57.1,
+   "(przeterquam"
+  ],
+  [
+   0.0,
+   "Mif"
+  ],
+  [
+   0.0,
+   "Runitniam"
+  ],
+  [
+   66.4,
+   "dora"
+  ],
+  [
+   69.0,
+   "preedictus"
+  ],
+  [
+   16.3,
+   ";emel"
+  ],
+  [
+   51.1,
+   "làbia"
+  ],
+  [
+   58.1,
+   "I."
+  ],
+  [
+   61.8,
+   "annuntiá-"
+  ],
+  [
+   67.6,
+   "."
+  ],
+  [
+   66.3,
+   "V."
+  ],
+  [
+   16.3,
+   "I."
+  ],
+  [
+   49.5,
+   "Filio,"
+  ],
+  [
+   45.8,
+   "Spiritui"
+  ],
+  [
+   47.0,
+   "saeculórum."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 53,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "RUDRIC/E Cl\n\n4. Octavi Simplices sunt : Fpiphaniz, Dedicationis Ecclesiæ, Nativitatis et Visitationis Beate Marie; necnon SS. Joannis Baptistæ,\nLaurentii Martyris, Martini Confessoris, Michatlis Archangeli, S.\nMariæ Magdalene, et S. Catharinæ\nVirginis et Martyris. Similiter, ex\nvaris concessionibus Apostolicis,\nomnium et singulorum Sanctorum\nOrdinis nostri, qui solemni canonizationis ritu fastis Ecclesiæ adscri-\n\nti sunt, vidclicet : Petri Martyris,\n\noannis et soc. MM. Gorcom., Pii\nPape et Confessoris, Antonini,\nVincentii, Hyacinthi, Raymundi,\nLudovici Confessorum, Catharinæ\nde Ricciis, Agnctis a Monte Politiano. et Rose Limanæ Virginum.\n\n5. Octave trium Lectionum sunt :\nSanctorumStephani Protomartyris,\nJoannis Evangeliste, et Innocentium.\n\n6. Octave de sola Memoria sunt :\nSanctorum Andree Apostoli, et\nVincentii Martyris.\n\n7. Abstinendum tamen omnino\nest a celebratione Octavarum, tam\nDedicationis — Ecclesiæ — Matricis,\n\nuam et Patroni loci, aut Titularis\n\ncclesi;m : nisi super hoc speciale\ndecretum Sedis Apostolice vel sacra Rituum Congregationis habeatur, et per Capitulum Generale sic\nconstitutum fuerit.\n8$ XIX.\nDe Octavis cum sola\nMemoria.\n\nCTAV.E de sola Memoria dicun-\n\ntur quia in eis non fit aliud\nOfficium quam sola Memoria in\nVesperis et Laudibus. Hujusmodi\nautem Octava terminantur per Memoriam in Laudibus diei Octava.\n\n2. Dimittitur hec Memoria, si in\ndiebus infra Octavam occurrant\nfesta Duplicia, et supra, aut Octava\nSolemnes, et supra. Ipsius autem\ndici Octave semper fiat Memoria,\netiam in festo Duplici, et supra,\npreterquam in utrisque Vesperis\net Laudibus Pentecostes, et Corporis Christi, usque ad eorum Octavas; et in utrisque Vesperis, et\nLaudibus festorum, in quibus nec\nENERALES. xlvij.\n\nOctavarum Simplicium fit Memoria,\nut sunt festa Ascensionis, et Assumptionis B. Virginis, prout dicitur infra $ XXI. num. 6.\n\n$XX.\n\nDe Octavis trium Lectionum.\n\nCTAV.E trium Lectionum vo-\n\ncantur, quoniam in die Octava\ncclebrantur tamquam fcstum trium\nLectionum : infra Octavas vero solam babent Memoriam in Vesperis\net in Laudibus. Earum Officium in\ndie Octava durat per totum diem. Si\nfuerit Dominica, in Matutinis habent novem Lectiones : si vcro alio\ndie venerint, dicentur Preces in Prima et Completorio. Semper tamen\nResponsoria Horarum cum ALLELUIA, et Canticum TE DEUM. dicantur. Reliqua omnia in propriis\nlocis notantur.\n\n$ XXI.\nDe Octavis Simplicibus.\n\nCTAV.E Simplices sunt, quando\n\nde eis quotidie infra Octavam,\n\net in die Octava fit totum Officium\n\n(nisi a majori solemnitate przcoccupentur) hoc modo :\n\n2. In diebus infra Octavam : Ad\nMatutinum, Invitatorium. ut suis\nlocis est notatum; Hymnus, et Psalmi sicut in festo; una tantum Antiphona super Psalmos, incipiendo a\nprima Nocturnorum festi, et sic\ndeinceps quot fucrint necessariæ\npro sequentibus diebus. \"Tres tantum Lectiones, quarum du: priores\nerunt de Scriptura, vel de Homilia\nFeriæ currentis, (ut in Quadragesima, diebus Rogationum, et Quatuor\n'Temporum Adventus etSeptembris)\net tertia erit de gestis et vita Sancti\naut de aliquo Sermone Sanctorum.\nVersiculus ante Lectiones, et tria\nResponsoria de festo secundum ordinem, quo Historia dominicalis dividitur per Ferias, ut dictum est 8\n\n.| VII. num. 1. Canticum T£ DEUM.\nuotidie dicatur, preterquam infra\neptuagesimam, et tunc loco ejus\n\nrepetitur ultimum Responsorium\nusque ad Versum exclusive.",
+ "chars": 3352,
+ "word_count": 516,
+ "mean_conf": 91.58,
+ "weak_pct": 5.23,
+ "weak_words": [
+  [
+   30.4,
+   "RUDRIC/E"
+  ],
+  [
+   62.1,
+   "Cl"
+  ],
+  [
+   28.4,
+   "Octavi"
+  ],
+  [
+   57.7,
+   "Fpi-"
+  ],
+  [
+   50.6,
+   "Ecclesiz,"
+  ],
+  [
+   26.9,
+   "Beate"
+  ],
+  [
+   69.3,
+   "rie;"
+  ],
+  [
+   41.7,
+   "Catharinz"
+  ],
+  [
+   31.4,
+   "varis"
+  ],
+  [
+   63.6,
+   "et"
+  ],
+  [
+   48.1,
+   "Rose"
+  ],
+  [
+   60.4,
+   "Limanz"
+  ],
+  [
+   63.1,
+   "Octave"
+  ],
+  [
+   17.9,
+   "Evangeliste,"
+  ],
+  [
+   13.0,
+   "Octave"
+  ],
+  [
+   2.2,
+   "cclesi;m"
+  ],
+  [
+   12.2,
+   "Apostolice"
+  ],
+  [
+   48.0,
+   "cra"
+  ],
+  [
+   55.5,
+   "8$"
+  ],
+  [
+   25.5,
+   "CTAV.E"
+  ],
+  [
+   0.0,
+   "Octava"
+  ],
+  [
+   56.7,
+   "Octava."
+  ],
+  [
+   64.8,
+   "Octava"
+  ],
+  [
+   0.0,
+   "Octave"
+  ],
+  [
+   38.9,
+   "przcoccu-"
+  ],
+  [
+   32.2,
+   "\"Tres"
+  ],
+  [
+   63.1,
+   "du:"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 5.32
+}

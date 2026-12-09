@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 1367,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 143.0,
+ "text": "ERRATA\n\ntrepidavérumt\n\nsingillátim\n\nséquiturtt\nEx Patri\n\nEx noc loco\n\npropria\nPa\net nist in Officio De\nPóntifem\nP u\nvidedatur\n\nfirmát sunt\nJesu Christi\nMiséricos\nDUPLEX\nVirginis\n\nMaria\n\nFAI.\nCORRIGE\nIN PSALTERIO\nPag. 9. cel. z. Hin. 28.\ntrepidavérunt\nPag. 51. col. 2, lin. 16.\nsigillátim\nIN I. PARTE\nPag. roó. col. 1. ln. r5.\nséquitur ut\nPag. 201. col. 2. lin. 7.\nEx Patre\nPag. 242. col. 1. lin. 28,\nEx hoc laco\nPag. 201. col. 1. lin. 8.\nprima\n\no. 205. col. 1. lin. 3. et lin. q\njf unctorum. Prccdzcha dei pu onitfend\n\nPag. S61. col. 2. lin. 21. :\nPóntifex\n1g. £047. col, z. in. fenull.\n\nvidebátur\n\nIN II. PARTE\n\nPag. 170. col. 2. lin. r0,\n\nfirmáti sunt\nPag. rés. col. r. lén. 33.\n\nJesu Christe\nPag. 186. col. r. lin. 25.\n\nMiséricors\nPag. 476. cal. 2. lin, 23.\nSIMPLEX\nPag. 486. col. 2. ln. y.\nVirgines\n\nPag. 603. col. 2. fin. 31.\nMariam",
+ "chars": 837,
+ "word_count": 159,
+ "mean_conf": 80.53,
+ "weak_pct": 23.27,
+ "weak_words": [
+  [
+   23.9,
+   "séquiturtt"
+  ],
+  [
+   39.7,
+   "Patri"
+  ],
+  [
+   55.0,
+   "Pa"
+  ],
+  [
+   18.3,
+   "FAI."
+  ],
+  [
+   20.2,
+   "z."
+  ],
+  [
+   53.8,
+   "51."
+  ],
+  [
+   42.8,
+   "roó."
+  ],
+  [
+   62.5,
+   "1."
+  ],
+  [
+   30.6,
+   "ln."
+  ],
+  [
+   45.3,
+   "28,"
+  ],
+  [
+   63.2,
+   "201."
+  ],
+  [
+   66.3,
+   "lin."
+  ],
+  [
+   45.1,
+   "8."
+  ],
+  [
+   57.4,
+   "o."
+  ],
+  [
+   67.5,
+   "et"
+  ],
+  [
+   55.3,
+   "lin."
+  ],
+  [
+   0.0,
+   "q"
+  ],
+  [
+   58.3,
+   "jf"
+  ],
+  [
+   49.1,
+   "unctorum."
+  ],
+  [
+   0.0,
+   "Prccdzcha"
+  ],
+  [
+   45.5,
+   "dei"
+  ],
+  [
+   53.9,
+   "pu"
+  ],
+  [
+   36.9,
+   "onitfend"
+  ],
+  [
+   63.4,
+   "Pag."
+  ],
+  [
+   26.0,
+   "£047."
+  ],
+  [
+   61.1,
+   "z."
+  ],
+  [
+   38.7,
+   "in."
+  ],
+  [
+   0.0,
+   "fenull."
+  ],
+  [
+   52.1,
+   "PARTE"
+  ],
+  [
+   68.2,
+   "lin."
+  ],
+  [
+   67.7,
+   "r0,"
+  ],
+  [
+   8.3,
+   "rés."
+  ],
+  [
+   65.4,
+   "lén."
+  ],
+  [
+   69.8,
+   "lin,"
+  ],
+  [
+   31.5,
+   "ln."
+  ],
+  [
+   42.7,
+   "y."
+  ],
+  [
+   63.5,
+   "fin."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.42
+}

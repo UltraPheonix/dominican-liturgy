@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 509,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "— ——\n\nFERIA Ill. MAJOR\n\nOrémus. Oratio.\nOmnipotens . sempitérne\nDeus, da nobis ita Domí-\n\nnice Passiónis sacraménta\n\nperágere; ut indulgéntiam percipere mereámur. Per eum-\n\ndem. .\n\nAd Memoriam de S. P. N.\n\nDominico :\nAua. Benedíctus Redémptor\nómnium, qui saluti próvidens\nhóminum, mundo dedit sanctum Domínicum.\n\nY. Justus germinábit sicut lí-\n\nlium. E. Et florébit in ætér-\n\nnum ante Dóminum.\nOratio.\n\nDeus, qui Ecclésiam tuam\n\nbeáti Domínici Confessóristui, Patris nostri, illumináre\ndignátus es méritis et doctrínis : concéde ut ejus intercessióne temporálibus non destituátur auxiliis, et spirituálibus\nSmp profíciat increméntis.\ner.\n\nAD PRETIOSA.\n\nLegendum est de Constitutionibus.\nAD PRIMAM.\n\nAna. Animæ impiórum fremébant advérsum me : et gravatum est cor meum super\neos, Psalmi Deus in nómine\ntuo., Beáti immaculáti.et Retribue servo tuo.\n\nCapitulum. Zach. 8.\n\nACEM, et veritátem diligite,\n\n, ait Dóminus omnípotens.\nNon dicatur KR. Jesu Christe.,\nsed post Capitulum immediate\nsubjungatur\n\nY. Exsárge Dómine ádjuva\nnos. E, Et libera nos propter\nnomen tuum.\n\nDeinde dicantur Preces et|\n\nOratio Dómine Deus omnípoLLL\n\ntens., ut ad Primam in Psalter0, pag. 32. et pag. 33 notatum est.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nAntiphonae, Capitula, lk .,\nXY. et Preces, quæ post Psal-\n(mos cujusque Hore a Feria\nsecunda post Dominicam in\nPassione ad Cenam Domini\nrespective dicenda ponuntur.\n\nOratio Omnípotens sempitérne Deus., ut in Laudibus.\n\nAD VESPERAS.\n\nPsalmus Laetátus sum. et ceteri cum suis Antiphonis ut in\n\nPsalterio, pag. 133.\n\nCapitulum Tu autem., Hymnus Vexílla Regis. et Y. Eripe\nme Dómine., pag. 128.\n\nAd Magnificat Ana. Quotidie\napud vos eram in templo docens, et non me tenuístis : et\necce flagellátum ducitis ad\ncrucifigéndum.\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster.\nEt ne nos. Dóminus vobiscum.\n\nOrémus. Oratio.\n\nUA nos misericórdia Deus\n\net ab omni subreptióne\nvetustátis expurget : et capáces sanctæ novitátis efficiat.\nPer.\n\nFiat Memoria de Officio votivo in Feriis quartis celebrari\nsolito.\n\nIN COMPLETORIO\nET AD LI'TANIAS SANCTORUM.\n\nOmnia fiant ut in praecedenti\nFeria, pag. 421.\n\nAD DISCIPLINAS.\n\nTerminatis Litaniis Sanctorum cum suis Orationibus,\ndentur Disciplinæ, ut pag. 160.\nnotatum est.",
+ "chars": 2237,
+ "word_count": 360,
+ "mean_conf": 88.59,
+ "weak_pct": 9.17,
+ "weak_words": [
+  [
+   59.1,
+   "—"
+  ],
+  [
+   65.5,
+   "——"
+  ],
+  [
+   67.6,
+   "FERIA"
+  ],
+  [
+   4.0,
+   "."
+  ],
+  [
+   2.1,
+   "nice"
+  ],
+  [
+   55.6,
+   "Passiónis"
+  ],
+  [
+   64.5,
+   "Aüa."
+  ],
+  [
+   56.7,
+   "E."
+  ],
+  [
+   39.2,
+   "auxiliis,"
+  ],
+  [
+   12.7,
+   "Smp"
+  ],
+  [
+   39.8,
+   "eos,"
+  ],
+  [
+   54.2,
+   ","
+  ],
+  [
+   11.0,
+   "KR."
+  ],
+  [
+   49.1,
+   "Exsárge"
+  ],
+  [
+   42.3,
+   "nos."
+  ],
+  [
+   49.9,
+   "E,"
+  ],
+  [
+   35.1,
+   "LLL"
+  ],
+  [
+   63.1,
+   "JUS"
+  ],
+  [
+   0.0,
+   "HEBDOMADA."
+  ],
+  [
+   7.4,
+   "r0,"
+  ],
+  [
+   0.0,
+   "Antiphonae,"
+  ],
+  [
+   15.9,
+   "lk"
+  ],
+  [
+   53.5,
+   ".,"
+  ],
+  [
+   0.0,
+   "XY."
+  ],
+  [
+   42.5,
+   "quae"
+  ],
+  [
+   58.8,
+   "(mos"
+  ],
+  [
+   24.0,
+   "Hore"
+  ],
+  [
+   44.2,
+   "Regis."
+  ],
+  [
+   44.2,
+   "et"
+  ],
+  [
+   2.1,
+   "Quotidie"
+  ],
+  [
+   42.5,
+   "vobiscum."
+  ],
+  [
+   3.7,
+   "efficiat."
+  ],
+  [
+   50.9,
+   "LI'TANIAS"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

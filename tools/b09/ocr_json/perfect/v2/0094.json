@@ -1,0 +1,108 @@
+{
+ "volume": 2,
+ "pdf_page": 94,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "12 DOMINICA AL\n\nEt pósuit ténebras latíbulum\nsuum, * in circuitu ejus tabernáculum ejus : * tenebrósa\naqua in nubibus áeris.\n\nPre fulgóre in conspéctu\nejus nubes transiérunt, * prando et carbónes ignis.\n\nEt intónuit de cælo Dóminus, * et Altissimus dedit vocem suam : * grando et carbónes ignis.\n\nEt misit sagittas suas, et dissipávit eos : * fulgura multiplicávit, et conturbávit eos.\n\nEt apparuérunt fontes aquárum, * et reveláta sunt fundaménta orbis terrárum :\n\nAb increpatióne tua Dómine, * ab inspiratióne spíritus\niræ tuæ.\n\nMisit de summo, et accépit.\nme : * et assumpsit me de\naquis multis.\n\nLripuit me de inimicis meis\nfortissimis, * et ab his qui odérunt me : * quóniam confortáti\nsunt super me.\n\nPrevenérunt me in die aftlictiónis mex : * et factus est.\nDóminus protéctor meus.\n\nEt eduxit me in latitudinem : * salvum me fecit, quóniam vóluit me.\n\nEt retribuet mihi Dóminus\nsecundum justitiam meam, *\net secundum puritátem mánuum meárum retribuet mihi :\n\nQuia custodivi vias Dómini, * nec ímpie gessi a Deo\nmeo.\n\nQuóniam ómnia judícia ejus\nin conspéctu mco : * et justítias ejus non répuli a me.\n\nEtero immaculátus cum eo : *\net observábo me ab iniquitáte\nmea.\n\nEt retríbuet mihi Dóminus\nsecundum justítiam meam : *\nD MATUTINUM.\n\net secundum puritátem má.\nnuum meárum in conspéctu\noculórum ejus.\n\nCum sancto sanctus eris, * et\ncum viro innocénte ínnocens\neris :\n\nEt cum elécto eléctus eris : *\net cum pervérso pervertéris,\n\nQuóniam tu pópulum humilem salvum fácies : * et óculos\nsuperbórum humiliábis,\n\nQuóniam tu illuminas lucérnam meam Dómine : * Deus\nmeus illumina ténebras meas.\n\nQuóniam in te erípiar a tentatióne, * et in Deo meo transgrédiar murum.\n\nDeus meus impolluta via\nejus : * elóquia Dómini igne\n\nexamináta : * protéctor est\nómnium sperántium in se.\n\nQuóniam quis Deus praeter\nDóminum? * aut quis Deus\npraeter Deum nostrum?\n\nDeus qui præcinxit me virtute : * et pósuit immaculátam\nviam meam.\n\nQui perfécit pedes meos tam-\n\n'quam cervórum, * et super\nexcélsa státuens me.\n\nQui docet manus meas ad\nproelium : * et posuísti, ut arcum æreum, bráchia mea.\n\nEt dedísti mihi protectiónem\nsalutis tucze : * et déxtera tua\nsuscépit me : j\n\nEt disciplína tua corréxit me\nin finem : * et disciplina tua\nipsa me docébit.\n\nDilatásti gressus meos subtus\nme : * et non sunt infirmata\nvestígia mea :\n\nPérsequar inimícos meos, et\ncomprehéndam illos : * et non\nconvértar donec defíciant.\n\nConfríngam illos, nec poterunt stare : * cadent subtus\npedes meos.",
+ "chars": 2462,
+ "word_count": 447,
+ "mean_conf": 90.86,
+ "weak_pct": 5.15,
+ "weak_words": [
+  [
+   55.8,
+   "latíbulum"
+  ],
+  [
+   69.9,
+   "€"
+  ],
+  [
+   58.6,
+   "pran-"
+  ],
+  [
+   40.4,
+   "Altissimus"
+  ],
+  [
+   0.0,
+   "sagittas"
+  ],
+  [
+   42.5,
+   "Lripuit"
+  ],
+  [
+   53.9,
+   "inimicis"
+  ],
+  [
+   49.2,
+   "Prevenérunt"
+  ],
+  [
+   37.6,
+   "aftli-"
+  ],
+  [
+   49.7,
+   "mex"
+  ],
+  [
+   61.6,
+   "meo."
+  ],
+  [
+   36.9,
+   "iniquitáte"
+  ],
+  [
+   65.9,
+   "fácies"
+  ],
+  [
+   23.8,
+   "humiliábis,"
+  ],
+  [
+   0.0,
+   "praeter"
+  ],
+  [
+   34.0,
+   "preecinxit"
+  ],
+  [
+   43.4,
+   "tüte"
+  ],
+  [
+   66.2,
+   "proelium"
+  ],
+  [
+   34.7,
+   "tucze"
+  ],
+  [
+   61.2,
+   "j"
+  ],
+  [
+   59.0,
+   "defíciant."
+  ],
+  [
+   48.4,
+   "Confríngam"
+  ],
+  [
+   67.0,
+   "pote-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.41
+}

@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 450,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "364 DOMINICA 1. Q\n\nAD TERTIAM.\n\nAna. Non in solo pane vivit\nhomo, sed in omni verbo quod\nprocédit de ore Dci.\n\nCapitulum. 2. Cor. 6.\n\nHortamur voOS ne in và-\n\ncuum grátiam Dei recipiátis. Ait enim : Témpore accépto exaudívi te, et in die salutis adjuvi te.\n\nH. Partícipem me fac Deus\nómnium timéntium te : * Et\ncustodiéntium mandáta tua.\nV. Aspice in me, et miserére\nmei, secundum judicium diligéntium nomen tuum. Et custodiéntium. Glória. Partíci-\n\nem.\n\nY. Dicet Dómino : Suscéptor\nmeus es tu. Hh. Et refugium\nmeum, Deus meus.\n\nAD SEXTAM.\n\nAna. Tunc assumpsit eum\ndiábolus in sanctam civitátem,\net státuit eum supra pinnáculum templi et dixit ei: Si Fílius\nDei es, mitte te deórsum.\n\nCapitulum. 2. Cor. 6.\n\nCCE nunc tempus acceptá-\n\nbile, ecce nunc dies salutis : némini dantes ullam offensiónem, ut non vituperétur ministérium nostrum.\n\nNH. Ab omni via mala prohíbui pedes meos : * Ut custódiam mandáta tua Dómine.\nY.A judiciis tuis non declinávi:\nquia tu legem posuisti mihi.\nUt custódiam. Glória. Ab omni,\n\nV. Ipse liberávit me de láqueo\nvenántium. HK. Et a verbo\náspero.\n\nAD NONAM.\n\nAna. Vade Sátana : non ten-\n\ntábis Dóminum Deum tuum.\n\nJUADRAGESIALE.\n\nCapitulum 2. Cor. 6\nE ómnibus exhibeámus nos.\n\nmetípsos sicut Dei ministros, in multa patiéntia, in je.\njuniis multis, per arma justitiæ:\n\nK. Sépties in die laudem dixi\ntibi Dómine Deus meus : * Ne\nperdas me. Y. Errávi, sicut\nOvis quæ períerat : require ser.\nvum tuum Dómine, quia man.\ndáta tua non sum oblítus. Ne\nperdas me. Glória. Sépties,\n\nX. Scápulis suis obumbrábit\ntibi. . Et sub pennis ejus sperábis.\n\nAD VESPERAS.\n\nAntiphonæ super Psalmos et\nPsalmi ut in Dominicis per annum, pag. 124.\n\nCapitulum Hortámur vos. et\nHymnus Audi benigne Cónditor., pag. 128.\n\nY. Angelis suis Deus mandávit de te. Ey. Ut custódiant te\nin ómnibus viis tuis.\n\nAd Magnificat Ana. Relíquit\neum tentátor : et accessérunt\nángeli, et ministrábant ei.\n\nOratio Deus, qui Ecclésiam\ntuam., ut in Laudibus, pag.363.\n\nAd Memoriam de B. Maria V.\nAna Regáli., X. Ora pro nobis., Oratio Prótege., pag. 130-\n* Prædicta tria Capitula dicantur deinceps ad Horas n\nquibus notata sunt in Dominicis diebus usque ad Vesperas\nSabbati ante Dominicam 1n\nPassione exclusive. Hymni pa:\nriter et Versiculi ad utrasque\nVesperas, Matutinum et Lau\ndes dicantur usque ad Vesperas Sabbati ante Dominicam\nin Passione exclusive, quando\nde Tempore agitur. Response\n\nria Horarum nonnisi usque à\n— ———",
+ "chars": 2409,
+ "word_count": 426,
+ "mean_conf": 90.13,
+ "weak_pct": 7.51,
+ "weak_words": [
+  [
+   55.2,
+   "Ana."
+  ],
+  [
+   63.3,
+   "Dci."
+  ],
+  [
+   48.2,
+   "voOS"
+  ],
+  [
+   68.8,
+   "và-"
+  ],
+  [
+   66.1,
+   "adjuvi"
+  ],
+  [
+   32.7,
+   "H."
+  ],
+  [
+   67.7,
+   "custodiéntium"
+  ],
+  [
+   63.7,
+   "mandáta"
+  ],
+  [
+   29.3,
+   "judicium"
+  ],
+  [
+   52.8,
+   "Partíci-"
+  ],
+  [
+   63.0,
+   "Hh."
+  ],
+  [
+   52.1,
+   "NH."
+  ],
+  [
+   33.9,
+   "posuisti"
+  ],
+  [
+   56.3,
+   "omni,"
+  ],
+  [
+   43.5,
+   "Ipse"
+  ],
+  [
+   38.0,
+   "HK."
+  ],
+  [
+   0.0,
+   "JUADRAGESIALE."
+  ],
+  [
+   20.1,
+   "——"
+  ],
+  [
+   59.6,
+   "Cor."
+  ],
+  [
+   59.6,
+   "6"
+  ],
+  [
+   26.1,
+   "justitiz:"
+  ],
+  [
+   64.2,
+   "Ovis"
+  ],
+  [
+   57.4,
+   "Sépties,"
+  ],
+  [
+   69.6,
+   "obumbrábit"
+  ],
+  [
+   68.1,
+   "mandá-"
+  ],
+  [
+   59.1,
+   "Preedicta"
+  ],
+  [
+   57.3,
+   "n"
+  ],
+  [
+   69.0,
+   "ante"
+  ],
+  [
+   38.6,
+   "Lau"
+  ],
+  [
+   35.3,
+   "Vespe-"
+  ],
+  [
+   0.0,
+   "Response"
+  ],
+  [
+   43.6,
+   "———"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

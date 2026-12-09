@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 1278,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "164* OFFICIUM QUOTIDI\n\nA NATIVITATE DOMINI\n\nAD FESTUM PURIFICATIONIS :\n\nAd Benedictus Ana. Génuit\npuérpera Regem, cui nomen\nætérnum : et gáudia matris habens cum virginitátis honóre,\nnec primam similem visa est,\nnec habére sequéntem.\n\nDóminus vobiscum, HE. Et\n\ncum spiritu tuo,\n\nOrémus. Oratio.\nDeus, qui salutis ætérnæ,\nbeátæ Maríæ virginitáte\n\nfecunda, humáno géneri præmia prsestitisti : tribue, quæsumus, ut ipsam pro nobis intercédere sentiámus, per quam\nmertimus Auctórem vitae suscipere Christum | Dóminum\nnostrum. Iy. Amen.\n\nA FESTO PURIFICATIONIS\nAD CENAM DOMINI\nET AB OCTAVA TRINITATIS\nAD ADVEN'TUM ;\n\nAd Benedictus Ana. O gloriósa Dei Génitrix, Virgo semper María, quæ Dóminum ómnium méruisti portáre, et Regem angelórum sola Virgo\nlactáre : nostri, quæsumus, pia\nmemoráre, et pro nobis Christum deprecáre : ut tuis fulti\npatrocíntis ad cæléstia regna\nmereámur pervenire.\n\nDóminus vobíscum. E. Et\ncum spiritu tuo.\n\nOrémus. Oratio.\n\nONCEDE nos fámulos tuos,\n\nquasumus Dómine Deus,\nperpétua mentis et córporis\nsalute gaudére : et gloriósa\nbeátae Mariæ semper Virginis\nintercessióne a præsénti liberári tristítia, et ætérna pérfrui\nletitia. Per Christum Dóminum nostrum. Ej. Amen,\nIANUM HE. MARI/E V,\n\nTEMPORE PASCHALI :\n\nAd Benedictus Ana. Beáta\nDei Génitrix María, Virgo per.\npétua, templum Dómini, sa.\ncrárium Spíritus sancti, tu sola\nsine exémplo placuisti Dómino\nnostro Jesu Christo. Ora pro\npópulo, intérveni pro clero,\nintercéde pro devóto feminco\nsexu, allehiia, alleluia,\n\nDóminus vobiscum. Nj, Et\ncum spiritu tuo.\n\nOrémus. Oratio Concéde nos\nfámulos tuos., ut supra.\n\nDicta Oratione pro Tempore,\nfiant sequentes Memoriæ in\nLaudibus.\n\nAd Memoriam S. P. Dominici Ana, Benedictus Redémptor\nómnium, qui saluti próvidens\nhóminum mundo dedit sanctum Domínicum.\n\nW. Lex Dei ejus in corde\nipsius. E. Et non supplantabuntur gressus ejus. — Oratio.\n\nDeus, qui Ecclésiam tuam\n\nbeáti Domínici Confessóris\ntui, Patris nostri, illumináre\ndignátus es méritis et doctrínis : concéde ut ejus intercessióne temporálibus non destituátur auxiliis, et spirituálibus\nsemper proficiat increméntis.\nPer Christum.\n\n* Si in conventu fiat Officium\nvotivum aut Memoria S. P.\nDominici, non tamen intermittitur Memoria ejus in Officio\nquotidiano B. Mariae V.\n\nAd Memoriam Sanctorum\n[Ordinis Prædicatorum — Ana.\nO quam felix glória semper\n[est Sanctórum, quam præclára\n\nmérita sunt Prædicatórum,\nquorum verbo et ópere mun-\ndus decorátur, eorumque mu.\n\nnere mens consolidátur!",
+ "chars": 2462,
+ "word_count": 381,
+ "mean_conf": 88.33,
+ "weak_pct": 7.87,
+ "weak_words": [
+  [
+   65.7,
+   "HE."
+  ],
+  [
+   52.6,
+   "zetérnze,"
+  ],
+  [
+   28.8,
+   "beátee"
+  ],
+  [
+   25.3,
+   "Maríze"
+  ],
+  [
+   0.0,
+   "fecunda,"
+  ],
+  [
+   56.9,
+   "géneri"
+  ],
+  [
+   7.9,
+   "mertimus"
+  ],
+  [
+   51.8,
+   "vitae"
+  ],
+  [
+   14.4,
+   "|"
+  ],
+  [
+   54.2,
+   "méruisti"
+  ],
+  [
+   53.0,
+   "patrocíntis"
+  ],
+  [
+   56.1,
+   "czeléstia"
+  ],
+  [
+   0.0,
+   "pervenire."
+  ],
+  [
+   68.9,
+   "vobíscum."
+  ],
+  [
+   68.8,
+   "quasumus"
+  ],
+  [
+   59.1,
+   "Christum"
+  ],
+  [
+   58.6,
+   "HE."
+  ],
+  [
+   0.0,
+   "per."
+  ],
+  [
+   37.7,
+   "sa."
+  ],
+  [
+   32.9,
+   "allehiia,"
+  ],
+  [
+   67.8,
+   "allelüia,"
+  ],
+  [
+   0.0,
+   "Nj,"
+  ],
+  [
+   59.5,
+   "auxiliis,"
+  ],
+  [
+   29.4,
+   "proficiat"
+  ],
+  [
+   42.8,
+   "S."
+  ],
+  [
+   9.1,
+   "[Ordinis"
+  ],
+  [
+   21.1,
+   "—"
+  ],
+  [
+   47.0,
+   "[est"
+  ],
+  [
+   64.7,
+   "Przdicatórum,"
+  ],
+  [
+   54.2,
+   "mu."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

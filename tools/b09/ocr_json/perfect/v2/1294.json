@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 1294,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "18o0* OFFICIUM DI\n\nLaborávi in gémitu meo, *\nlavábo per singulas noctes lectum meum : * lácrimis meis\nstratum meum rigàábo.\n\nTurbátus est a furóre óculus\nmeus : * inveterávi inter omnes inimicos meos,\n\nDiscédite a me omnes qui\noperámini iniquitátem : * quómam exaudivit Dóminus vocem fletus mei,\n\nExaudivit Dóminus deprecatiónem meam, * Dóminus oratiónem meam suscépit.\n\nErubéscant, et conturbéntur\nveheménter omnes  inimíci\nmei :* convertántur et erubéscant valde velóciter.\n\nAna. Convértere Dómine, et\néripe ánimam meam, quóniam\nnon est in morte qui memor\nsit tul.\n\nPsalmus 7.\n\nDYoMiNE Deus meus in te\n\nsperávi : * salvum me fac\nex Omnibus persequéntibus\nme, et libera ime.\n\nNequándo rápiat ut leo áni--\nmam meam, * dum non est\nqui rédimat, neque qui salvum\nfáciat.\n\nDómine Deus meus, si feci\nistud, * si est iniquitas in. mánibus meis :\n\n5i réddidi retribuéntibus mihi\nmala, * décidam mérito ab\ninimícis meis inánis,\n\nPersequátur inimicus ánimam meam, et comprehéndat, * et conculcet in terra vitam meam, * et glóriam meam\nin pulverem deducat.\n\nExsurge Dómine in ira tua : *\net exaltáre in fínibus inimicórum meórum,\n\nEt exsurge Dómine Deus\nmeus in praecépto quod manEFUNCTORUM,\n\ndásti : * et synagóga populórum circimdabit te,\n\nEt propter banc in altum re.\ngrédere : * Dóminus judicat\npópulos.\n\nJudica me Dómine secundum\njustitiam meam, * et secundum\nInnocéntiam meam super me,\n\nConsumétur nequitia pecca.\n\niórum, et diriges justum, *\nscrutans corda et renes Deus,\n\nJustum adjutórium meum a\nDómino, * qui salvos facit rectos corde.\n\nDeus judex justus, fortis, et\npátiens : * numquid iráscitur\nper síngulos dies?\n\nNisi convérsi fuéritis, gládium\nsuum vibrábit : * arcum suum\nteténdit, et parávit illum.\n\nEt in eo parávit vasa mortis, *\nsagittas suas ardéntibus effécit.\n\nEcce parturiit injustítiam ; *\nconcépit dolórem, et péperit\niniquitátem.\n\nLacum  apéruit, et cftódit\neum : * et Íncidit in fóveam,\nquam fecit.\n\nConvertétur dolor ejus in caput ejus : * et in vérticem\nipsius iníquitas ejus descéndet.\n\nConfitébor Dómino  secundum justitiam ejus : * et psallam nómini Dómini altissinti.\nAna, Nequándo rápiat ut leo\nánimam meam, dum non est\nqui rédimat, neque qui salvum fáciat. 4\nY. A porta inferi. HN. Erue\nDómine ánimas eórum.\nPater noster. Et ne nos induCas in tentatiónem. E. Sed\nlibera nos a malo. .\n\n* Sine benedictione, eL sine\ntitulo legantur omnes sequentes Lectiones,\n\n—",
+ "chars": 2385,
+ "word_count": 412,
+ "mean_conf": 89.66,
+ "weak_pct": 7.04,
+ "weak_words": [
+  [
+   45.3,
+   "18o0*"
+  ],
+  [
+   35.4,
+   "rigàábo."
+  ],
+  [
+   48.1,
+   ":"
+  ],
+  [
+   65.9,
+   "*"
+  ],
+  [
+   65.9,
+   "quó-"
+  ],
+  [
+   60.7,
+   "Exaudivit"
+  ],
+  [
+   49.2,
+   "omnes"
+  ],
+  [
+   63.0,
+   "Ana."
+  ],
+  [
+   60.1,
+   "7."
+  ],
+  [
+   41.1,
+   "DYoMiNE"
+  ],
+  [
+   56.6,
+   "Omnibus"
+  ],
+  [
+   35.2,
+   "áni--"
+  ],
+  [
+   64.3,
+   "5i"
+  ],
+  [
+   66.9,
+   "áni-"
+  ],
+  [
+   44.3,
+   "deducat."
+  ],
+  [
+   51.1,
+   "Dómine"
+  ],
+  [
+   69.2,
+   "praecépto"
+  ],
+  [
+   65.9,
+   "EFUNCTORUM,"
+  ],
+  [
+   69.0,
+   "meam"
+  ],
+  [
+   58.8,
+   "|iórum,"
+  ],
+  [
+   58.8,
+   "numquid"
+  ],
+  [
+   58.8,
+   "iráscitur"
+  ],
+  [
+   48.1,
+   "cftódit"
+  ],
+  [
+   11.5,
+   "Íncidit"
+  ],
+  [
+   69.4,
+   "Nequándo"
+  ],
+  [
+   37.5,
+   "HN."
+  ],
+  [
+   67.3,
+   "Cas"
+  ],
+  [
+   22.1,
+   "E."
+  ],
+  [
+   57.7,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.31
+}

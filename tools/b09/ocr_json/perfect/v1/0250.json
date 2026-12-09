@@ -1,0 +1,168 @@
+{
+ "volume": 1,
+ "pdf_page": 250,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "164 DOMINICA 1\n\nR.. vj. Audite verbum Dómini\ngentes, et annuntiáte illud in\nfínibus terrae : et in ínsulis,\nquæ procul sunt, dícite : *Salvátor noster advéniet. V. Annuntiáte, et audítum fácite :\nloquimini, et clamáte. — Sal\nvátor noster advéniet. Glória.\nSalvátor noster advéniet.\n\nIN III. NOCTURNO.\n\nPsalmi ut in Psalterio, pagg.\n13-15.; super Psalmos sola\nAnaNox præcéssit., pag. 15.;\ny.Egrediétur Dóminus., ibidem.\n\nLéctio sancti Evangelii\nsecundum Lucam.\nLectio vij. Cap. 21.\nIb illo témpore : Dixit Jesus\n\ndiscipulis suis : Erunt signa\nin sole, et luna, et stellis, et in\nterris pressura géntium. Et réliqua.\n\nHomilía sancti Gregórii Papae.\n(Hom. 1. in Evang.)\n\nOMINUS ac Redémptor no-\n\nster, parátos nos inveníre\ndesíderans, senescéntem mundum quæ mala sequántur denuntiat, ut nos ab ejus amóre\ncompéscat. Appropinquántem\nejus términum quantæ percussiónes pra»véniant, innotéscit : ut si Deum metuere in\ntranquillitáte nólumus, saltem\nvicínum ejus judícium vel\npercussiónibus attríti timeámus.\n\nR.. vij. Ecce Virgo concípiet,\net páriet fílium,dicit Dóminus:\net vocábitur nomen ejus * Admirábilis, Deus, Fortis. Y. Super sólium David, et super\nregnum ejus sedébit in ætér.\n\nnum. — Admirábilis, Deus,\nFortis.\nI. ADVENTUS. adiu\nLectio viij.\nHu étenim lectióni sancti\nEvangelii, .quam modo\nvestra  fratérnitas — audívit\npaulo supérius Dóminus pra\nmísit, dicens : Exsurget gens\ncontra gentem, et regnum ad.\nvérsus regnum : et erunt ter.\nreemótus magni per loca, et\npestiléntiæ, et fames. Et qui.\nbusdam interpósitis, hoc, quod\nmodo audístis, adjunxit : Erunt\nsigna in sole, et luna, et stel.\nlis, et in terris pressura gén.\ntium præ confusióne sónitus\nmaris, et fluctuum. Ex quibus\nprofécto ómnibus ália jam facta cérnimus, ália in próximo\nventura formidámus.\n\nE. viij. Obsecro Dómine, mitte\nquem missurus es : vide afilictiónem pópuli tui, sicut locutus es : * Veni, et líbera nos.\nY. ^ solis ortu, et occásu, ab\naquilóne, et mari. — Veni, et\nlíbera nos.\n\nLectio ix.\n\nAM gentem contra gentem\nN exsurgere,earumque pressuram terris insístere, plus jam\nin nostris tempóribus cérnimus, quam in codícibus légimus. Quod terræmótus urbes\ninnumeras óbruant, ex áliis\nmundi pártibus scitis quam\nfrequénter audívimus. Pestiléntiassinecessatióne pátimur.\nSigna vero in sole, et luna, et\nstellis, adhuc apérte mínime\nvídimus : sed quia et hæc non\nlonge sint, ex ipsa jam áeris\nimmutatióne colligimus. —\n\nR. ix. Ecce dies véniunt, dicit Dóminus, et suscitábo David\ngermen justum : et regnábit\nrex, et sápiens erit : et fáciet\njudicium et justítiam in terra :\n\n* Et hoc est nomen, quod voEM",
+ "chars": 2579,
+ "word_count": 427,
+ "mean_conf": 89.0,
+ "weak_pct": 8.9,
+ "weak_words": [
+  [
+   2.0,
+   "R.."
+  ],
+  [
+   58.6,
+   "quae"
+  ],
+  [
+   55.7,
+   "V."
+  ],
+  [
+   55.7,
+   "An-"
+  ],
+  [
+   63.9,
+   "Sal"
+  ],
+  [
+   65.6,
+   "przecéssit.,"
+  ],
+  [
+   4.0,
+   "Evangelii"
+  ],
+  [
+   64.3,
+   "Ib"
+  ],
+  [
+   0.0,
+   "discipulis"
+  ],
+  [
+   53.5,
+   "géntium."
+  ],
+  [
+   63.3,
+   "Homilía"
+  ],
+  [
+   55.7,
+   "Evang.)"
+  ],
+  [
+   4.8,
+   "pra»véniant,"
+  ],
+  [
+   45.7,
+   "metüere"
+  ],
+  [
+   59.1,
+   "R.."
+  ],
+  [
+   69.2,
+   "Fortis."
+  ],
+  [
+   49.4,
+   "I."
+  ],
+  [
+   34.2,
+   "adiu"
+  ],
+  [
+   62.5,
+   "Hu"
+  ],
+  [
+   44.5,
+   "Evangelii,"
+  ],
+  [
+   54.1,
+   " fratérnitas"
+  ],
+  [
+   59.0,
+   "—"
+  ],
+  [
+   63.6,
+   "pra"
+  ],
+  [
+   43.8,
+   "reemótus"
+  ],
+  [
+   61.6,
+   "audístis,"
+  ],
+  [
+   61.6,
+   "adjünxit"
+  ],
+  [
+   45.4,
+   "E."
+  ],
+  [
+   0.0,
+   "viij."
+  ],
+  [
+   0.0,
+   "Obsecro"
+  ],
+  [
+   24.7,
+   "afili-"
+  ],
+  [
+   70.0,
+   "líbera"
+  ],
+  [
+   64.9,
+   "exsürgere,earümque"
+  ],
+  [
+   28.8,
+   "haec"
+  ],
+  [
+   33.5,
+   "colligimus."
+  ],
+  [
+   48.7,
+   "—"
+  ],
+  [
+   50.2,
+   "R."
+  ],
+  [
+   50.6,
+   "judicium"
+  ],
+  [
+   56.4,
+   "EM"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

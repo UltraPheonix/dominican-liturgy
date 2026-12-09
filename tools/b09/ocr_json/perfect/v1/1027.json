@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1027,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "[ —— pm xxiv. VEL XXV. FEBI\n\nad me, dicens : * Isti sunt viri\nsancti, facti amíci Dei. Y'. Vidi\nAngelum Dei volántem per|\nmédium caeli, voce magna clamántem, et dicéntem. — Isti\nsunt viri sancti.\nSermo sancti Joánnis\nChrysóstomi.\n\n(In Encom. duodecim Apostolorum apud Metaph. Mense\nJunio.)\n\nLectio v.\n\nBEATUM et præclárum\nQ vestrum, o Apóstoli, caetum, quod ómnia facti estis\nómnibus Dei grátia, non arundine, sed sermóne greges hóminum perite capiéntes! Vos\nenim estis immóbiles columnæ\nrectæ fidei, sceptra Ecclesiæ,\net hujus máxime Pastóris vigiles defensóres, morbi humanitátis gratuiti médici, et nostræ\nad Deum p«oeniténtiee susceptóres misericórdes. Cum enim\nessétis véluti quaedam animátae\nincudes, dum verberarémini,\neos qui verberábant fabricáti\nestis ad agnitiónem.\n\nRy. v. Isti sunt triumphatoóres,\net amíci Dei, qui contemnéntes\njussa principum, meruérunt\npremia ætérna : * Modo coronántur, et accipiunt palmam.\nV. Isti sunt, qui venérunt ex\nmagna tribulatióne, et lavérunt stolas suas in sánguine\nAgni. — Modo coronántur.\n\nLectio vj.\n\nON cessant omnes ómni-\n\n,' bus ubíque benefácere.\nPulverem immortálem  reliquérunt in sepulcris : nunc\nquidem pii cultóres, paulo post\nautem, sedéntes mundi judiCes. Cum huic appropinquásSet claudus, revérsus est sanis\n\net integris pédibus. Cum in\nillum incidisset paralyticus,\njussus est ferre grabátum.\nAlius vocábat mórtuos : illi\nvero statim obtemperárunt.\n\nAltérius autem umbra sola\nfugábat morbos. Altérius invocatiónem exhorrébant dæmones, et eórum sudária distillàábant medicínam.\n\nKR. vj. Vos estis lux mundi,\ndicit Dóminus, * Qui in patiéntia vestra Possidébitis ànimas vestras. Y. Et ego dispóno\nvobis sicut dispósuit mihi Pater meus regnum, ut edátis, et\nbibátis super mensam meam\nin regno meo. — Qui in patiéntia vestra. Glória. Possidébitis ánimas vestras.\n\nIN III. NOCTURNO.\nLéctio sancti Evangélii\nsecundum Matthaeum.\n\nLectio v Cap. r1.\nN illo -A Respóndens\njesus dixit : Confiteor tibi\nPater, Dómine cali et terrae,\nquia 'abscondísti hzc a sa-\n piéntibus et prudéntibus, et revelásti ea párvulis. Et réliqua.\n\nHomilía sancti Joánnis\nChrysóstomi.\n\n(Hom. Hh in Matth. '\n\nUOD hic, Confiteor, dixit,\nQ idem valet quod, Grátias\nago. Grátias, inquit, tibi ago,\nquóniam a  prudéntibus et\nsapiéntibus hæc celásti. An\nigitur perditióne illórum gaudére ipsum dicémus, et quóniam illi bæc non didicére?\nMinime. Non ergo quia sapiéntes non cognovérunt, gaudet : sed quia párvuli percepérunt, lactátur. Ita et Paulus\ndicit : Grátias ago Deo meo,\nquóniam fuistis servi peccáti :",
+ "chars": 2530,
+ "word_count": 413,
+ "mean_conf": 89.44,
+ "weak_pct": 7.51,
+ "weak_words": [
+  [
+   30.1,
+   "["
+  ],
+  [
+   16.1,
+   "——"
+  ],
+  [
+   35.3,
+   "caeli,"
+  ],
+  [
+   52.9,
+   "przclárum"
+  ],
+  [
+   8.6,
+   "p«oeniténtiee"
+  ],
+  [
+   56.8,
+   "animátae"
+  ],
+  [
+   69.7,
+   "Ry."
+  ],
+  [
+   63.1,
+   "triumphatoóres,"
+  ],
+  [
+   55.8,
+   "et"
+  ],
+  [
+   55.8,
+   "amíci"
+  ],
+  [
+   0.0,
+   "premia"
+  ],
+  [
+   69.3,
+   "nántur,"
+  ],
+  [
+   0.0,
+   ",'"
+  ],
+  [
+   42.9,
+   "Pülverem"
+  ],
+  [
+   42.9,
+   "immortálem"
+  ],
+  [
+   49.2,
+   "Ces."
+  ],
+  [
+   69.1,
+   "MATHL/E"
+  ],
+  [
+   14.3,
+   "incidisset"
+  ],
+  [
+   54.8,
+   "distillàá-"
+  ],
+  [
+   28.2,
+   "KR."
+  ],
+  [
+   23.0,
+   "àni-"
+  ],
+  [
+   40.5,
+   "Matthaeum."
+  ],
+  [
+   47.9,
+   "-A"
+  ],
+  [
+   67.9,
+   "cali"
+  ],
+  [
+   69.7,
+   "hzc"
+  ],
+  [
+   49.2,
+   " piéntibus"
+  ],
+  [
+   11.4,
+   "Hh"
+  ],
+  [
+   68.4,
+   "Matth."
+  ],
+  [
+   67.1,
+   "'"
+  ],
+  [
+   9.4,
+   "Minime."
+  ],
+  [
+   24.9,
+   "lactátur."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

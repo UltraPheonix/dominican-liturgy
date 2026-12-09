@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 630,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DIE XX\nSS. APOS*\nPETRI E\n\nTOTUM\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Quem\ndicunt hómines esse Filium\nhóminis? dixit Jesus discípulis suis; Respóndens Petrus\ndixit : Tu es Christus, Filius\nDei vivi. Et ego dico tibi, quia\ntu es Petrus, et super hànc\npetram ædificábo LEcclésiam\nmeam. Psalmus Laudáte puéri.\ncum ceteris, pag. 145.\n\nCapitulum. Act. 12.\n\nETRUS quidem servabátur\n\nin cárcere. Oratio autem\nfiébat sine intermissióne ab\nEcclésia ad Deum pro eo.\n\nE. Cornélius centurio, vir\nreligiósus ac timens Deum,\nvidit maniféste Angelum Det\ndicéntem sibi : * Cornéli mitte,\net accérsi Simónem, qui cognominátur Petrus : Hic dicet\ntibi quid te opórteat fácere.\nY'. Cum orásset Cornélius nondum in Christo renátus, appáruit ei Angelus dicens, — Cornéli. Glória. Hic dicet tibi quid\nte opórteat fácere.\n\nHymnus.\n\nUREA luce et decóre róseo,\nLux lucis, omne perfudisti seculum,\n\nDécorans cælos ínclyto martyrio\n\nHac sacra die, quæ dat reis\nvéniam.\nIX. JUNIL\nTOLORUM\nT PAULI.\n\nDUPLEX.\n\nJANITOR caeli, Doctor orbis\npariter,\nJudices sæcli, vera mundi lu-\n\nmina,\n\nPer crucem alter, aliter ense\ntriumphans,\n\nVitæ senátum laureáti póssident.\nOr1v& binæ pietátis unicz,\n\nFide devótos, spe robustos\n\nmáxime,\nFonte replétos caritátis gémi-\nna,\nPost mortem carnis impetráte\nvivere.\nSir Trinitáti sempitérna\nglória,\nHonor, potéstas, atque jubilátio,\nIn unitáte, cui manet impé-\n\nrium,\nEx tunc, et modo, per ætérna\nsecula. Amen.\nW. Tu es Petrus. Ry. Et super\nhanc petram ædificábo Ecclé-\nsiam meam. :\nAd Magnificat Ana. Beátus\nPetrus A póstolus vidit ' sibi\nChristum occurrere, et adórans\neum ait : Dómine quo vadis ?\nVénio Romam iterum crucifigi.\n\nOratia.\nRJESTA, quaesumus omnípotens Deus : ut nullis nos\npermíttas ^ perturbatiónibus\ncóncuti, quos in Apostólicæ\nconfessiónis petra solidásti.\nPer.\n\nMÀ",
+ "chars": 1782,
+ "word_count": 293,
+ "mean_conf": 88.18,
+ "weak_pct": 9.9,
+ "weak_words": [
+  [
+   19.9,
+   "APOS*"
+  ],
+  [
+   47.5,
+   "zedificábo"
+  ],
+  [
+   8.7,
+   "LEcclésiam"
+  ],
+  [
+   53.8,
+   "fiébat"
+  ],
+  [
+   35.0,
+   "appá-"
+  ],
+  [
+   66.0,
+   "Cor-"
+  ],
+  [
+   15.8,
+   "seculum,"
+  ],
+  [
+   44.1,
+   "véniam."
+  ],
+  [
+   66.5,
+   "TOLORUM"
+  ],
+  [
+   41.4,
+   "caeli,"
+  ],
+  [
+   0.0,
+   "lu-"
+  ],
+  [
+   35.8,
+   "aliter"
+  ],
+  [
+   50.1,
+   "triumphans,"
+  ],
+  [
+   52.7,
+   "Or1v&"
+  ],
+  [
+   62.9,
+   "ünicz,"
+  ],
+  [
+   59.0,
+   "robüstos"
+  ],
+  [
+   51.5,
+   "Sir"
+  ],
+  [
+   58.0,
+   "jubilá-"
+  ],
+  [
+   33.2,
+   "secula."
+  ],
+  [
+   69.2,
+   "Ry."
+  ],
+  [
+   29.5,
+   ":"
+  ],
+  [
+   62.0,
+   "póstolus"
+  ],
+  [
+   43.6,
+   "'"
+  ],
+  [
+   43.6,
+   "sibi"
+  ],
+  [
+   23.2,
+   "iterum"
+  ],
+  [
+   65.7,
+   "Oratia."
+  ],
+  [
+   42.4,
+   "Apostólicee"
+  ],
+  [
+   54.9,
+   "solidásti."
+  ],
+  [
+   0.0,
+   "MÀ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.76
+}

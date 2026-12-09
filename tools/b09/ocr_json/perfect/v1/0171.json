@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 171,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "FERIA QUINTA. A1\n\nAB OCTAVA EPIPHANIE\nAD SEPTUAGESIMAM\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAd Benedictus Ana. Salutem\nex inimícis nostris, et de manu -\nómnium qui nos odérunt libera\nnos Dómine.\n\nPreces ut pag. 61., Oratio Dominicæ — præterquam — Feria\nquarta Quatuor Temporum,\nSeptembris, in qua dicitur|\nOratio propria Feriæ.\n\nA SEPTUAGESIMA l\nAD CINERES : I\n\nAd Benedictus Antiphona,\nquæ per hebdomadam dicenda\nproprio loco notata fuerit; Pre-|\nces ut pag. 61. et Oratio Do-|\nminicae.\n\nIN QUADRAGESIMA ET\nTEMPORE PASSIONIS :\n\nAd Benedictus Antiphona\npropria; Preces, ut pag. 6r. et\nOratio propria.\n\nQuae hic notata non sunt fiant\nut Feria secunda in Psalterio\nnotatum est.\n\nFERIA QUINTA.\nAD MATUTINUM.\n\nInvitatorium. Adorémus Dóminum, * Quóniam ipse fecit\nnos.\n\n* Prædictum Invitatorium dicatur Feria quinta ad Matutinum quando de Tempore agttur, ab Octava Epiphanice\nusque ad Feriam quintam post\nDominicam quartam Quadragesimæ inclusive, et ab Octava\nTrinitatis usque ad Adventum\nexclusive.\n\nHymnus, qui pro Tempore\nad Matutinum Dominice in\nPsalterio notatus fuerit.\n\nIN NOCTURNO.\n\n« Sequentes Psalmi et sequentes Antiphonæ super Psalmos in Nocturno dicantur\nquando de Feria quinta agitur\nabOctava Epiphanice usque ad\nFeriam quintam post Dominicam in Passione inclusive, et\nab Octava Trinitatis usque ad\nNativitatem Domini exclusive.\n\n1 Psalmi de Nocturno bini et\nbini terminentur per Y. Glória\nPatri.\n\nPsalmus 68.\n\nQUUM me fac Deus : * quó-\n\nO niam intravérunt aque\n\nusque ad ánimam meam.\nInfíxus sum in limo profun-\n\ndi : * et non est substántia.\n\nVeni in altitudinem maris : *\net tempéstas demérsit me.\n\nLaborávi clamans, * rauca\nfactae sunt fauces meæ : * defecérunt óculi mei, dum spero\nin Deum meum.\n\nMultiplicáti sunt super capillos cápitis mei, * qui odérunt\nme gratis.\n\nConfortáti sunt, qui persecuti\nsunt me inimíci mei injuste : *\nquæ non rápui, tunc exsolvébam.\n\nDeus tu scis insipiéntiam\nmeam : * et delícta mea a te\nnon sunt abscóndita. .\nNon erubéscant in me qui\nexspéctant te Dómine, * Dó-\n\nmine virtutum.\nNon confundántur super me *\n.! qui quaerunt te, Deus Israel. —\nQuóniam propter te sustinut\noppróbrium : * opéruit confu-\n\nsio fáciem meam.",
+ "chars": 2166,
+ "word_count": 376,
+ "mean_conf": 90.8,
+ "weak_pct": 6.38,
+ "weak_words": [
+  [
+   61.2,
+   "QUINTA."
+  ],
+  [
+   61.5,
+   "A1"
+  ],
+  [
+   33.0,
+   "EPIPHANIE"
+  ],
+  [
+   45.6,
+   "—"
+  ],
+  [
+   63.9,
+   "preeterquam"
+  ],
+  [
+   56.4,
+   "l"
+  ],
+  [
+   69.2,
+   "quae"
+  ],
+  [
+   69.6,
+   "Pre-|"
+  ],
+  [
+   59.9,
+   "Do-|"
+  ],
+  [
+   43.5,
+   "Quae"
+  ],
+  [
+   38.6,
+   "Preedictum"
+  ],
+  [
+   34.4,
+   "Epiphanice"
+  ],
+  [
+   52.7,
+   "Nocturno"
+  ],
+  [
+   45.2,
+   "Epiphanice"
+  ],
+  [
+   17.5,
+   "QUUM"
+  ],
+  [
+   48.8,
+   "intravérunt"
+  ],
+  [
+   57.8,
+   "aque"
+  ],
+  [
+   64.8,
+   "|"
+  ],
+  [
+   61.5,
+   "altitüdinem"
+  ],
+  [
+   62.1,
+   "rauca"
+  ],
+  [
+   40.6,
+   ".!"
+  ],
+  [
+   66.9,
+   "—"
+  ],
+  [
+   37.9,
+   "||"
+  ],
+  [
+   57.6,
+   "||"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.98
+}

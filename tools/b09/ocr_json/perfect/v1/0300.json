@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 300,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "214 IN. NATIVIT\n\nER. Notum fecit Dóminus,\n\n* Alleluia, alleluia. Notum.\n\nV. Salutáre suum. Alleluia.\n\nGlória. Notum.\n\nV.Ipse invocábit me. k. Pater meus es tu.\nAD NONAM.\n\nCapitulum. Tit. 2.\n\nApparuit grátia Dei Salva-\n\ntóris nostri ómnibus hominibus, erudiens nos, ut abnegántes impietátem, et sæculária desidéria : sóbrie, et juste,\net pie vivámus in hoc seculo.\n\nE. Ipse invocábit me, * Alleluia,alleluia.Ipse.Y'. Patermeus\nes tu. Alleluia. Glória. Ipse.\n\nY. Benedíctus qui venit in\nnómine Dómini. i, Deus Dóminus, et illáxit nobis.\n\n* Ab hac die usque in crastinum Octava Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Alleluia., excepto festo sanctorum\nInnocentium, secundum quod\nsuo loco notatur.\n\nAD II. VESPERAS.\nPsalmus 109.\nDixit Dóminus Dómino\n\" meo : * Sede a dextris\nmeis :\n\nDonec ponam inimícos tuos, *\nscabéllum pedum tuórum.\n\nVirgam virtutis tuæ emittet\nDóminus ex Sion :* domináre\nin médio inimicórum tuórum.\n\nTecum principium in die\nvirtutis tuæ in splendóribus\nsanctórum : * ex utero ante\nlucíferum génui te,\n\nJurávit Dóminus, et non poenitébit eum : * Tu es sacérdos\nIn aetérnum secundum órdinem Melchísedech.\n\nDóminus a dextris tuis, * con.\nfrégit in die ire suæ reges,\n-— 8 À\n'ATE DOMINI.\n\nJudicábit in  natiónibus, i.\nplébit ruínas : * Conquassábi,\ncápita in terra multórum,\n\nDe torrénte in via bibet .\nproptérea exaltábit Caput.\nAna. Tecum princípium i;\ndie virtutis tuæ in Splendóri.\nbus sanctórum, ex utero ante\nlucíferum génui te,\n\nPsalmus i10.\n\nConfitebor tibi Dómine in\n\nC toto corde meo : * in con.\nsilio justórum, et Congrega.\ntióne.\n\nMagna ópera Dómini : * ey.\nquisíta in omnes voluntátes\nejus.\n\nConféssio et magnificéntia\nopus ejus : * et justitia ejus\nmanet in sæculum sæculi.\n\nMemóriam fecit mirabílium\nSuórum, * miséricors et mise\nrátor Dóminus : * escam dedit\ntiméntibus se.\n\nMemor erit in seculum testaménti sui : * virtutem óperum\nsuórum annuuntiábit pópulosuo:\n\nUt det illis hereditátem géntium : * ópera mánuum ejus\nvéritas et judicium.\n\nFidélia ómnia — mandáta\nejus : * confirmáta in sæculum\nsæculi, * facta in veritáte et\ncequitáte.\n\nRedemptiónem misit pópulo\nSuo : * mandávit in ætérnum\ntestaméntum suum.\n\nSanctum, et terríbile nomen\nejus : * inítium sapiéntiæ timor Dómini.\n\nIntelléctus bonus ómnibus (aciéntibus eum : * laudátio ejus\nmanet in seculum sæculi. .\nAna. Redemptiónem misit\nDóminus pópulo suo : mandávit in ætérnum testaméntum\nsuum.",
+ "chars": 2404,
+ "word_count": 403,
+ "mean_conf": 87.06,
+ "weak_pct": 11.41,
+ "weak_words": [
+  [
+   68.1,
+   "ER."
+  ],
+  [
+   59.6,
+   "allelüia."
+  ],
+  [
+   68.4,
+   "V."
+  ],
+  [
+   53.5,
+   "gántes"
+  ],
+  [
+   43.5,
+   "seculo."
+  ],
+  [
+   53.0,
+   "lüia,allelüia.Ipse.Y'."
+  ],
+  [
+   68.3,
+   "Allelüia."
+  ],
+  [
+   64.5,
+   "Y."
+  ],
+  [
+   49.1,
+   "i,"
+  ],
+  [
+   0.0,
+   "Epiphanize"
+  ],
+  [
+   50.9,
+   "1iXIT"
+  ],
+  [
+   64.6,
+   "\""
+  ],
+  [
+   25.9,
+   "tuos,"
+  ],
+  [
+   25.9,
+   "*"
+  ],
+  [
+   47.6,
+   "emittet"
+  ],
+  [
+   68.4,
+   "poe-"
+  ],
+  [
+   48.0,
+   "sacérdos"
+  ],
+  [
+   66.1,
+   "In"
+  ],
+  [
+   55.0,
+   "aetérnum"
+  ],
+  [
+   41.4,
+   "ire"
+  ],
+  [
+   31.8,
+   "-—"
+  ],
+  [
+   14.2,
+   "8"
+  ],
+  [
+   5.4,
+   "À"
+  ],
+  [
+   39.5,
+   " natiónibus,"
+  ],
+  [
+   65.4,
+   "Conquassábi,"
+  ],
+  [
+   54.1,
+   "."
+  ],
+  [
+   54.9,
+   "Ana."
+  ],
+  [
+   59.4,
+   "lucíferum"
+  ],
+  [
+   45.4,
+   "i10."
+  ],
+  [
+   51.0,
+   "silio"
+  ],
+  [
+   27.0,
+   "Congrega."
+  ],
+  [
+   22.5,
+   "justitia"
+  ],
+  [
+   25.7,
+   "szeculum"
+  ],
+  [
+   68.3,
+   "|"
+  ],
+  [
+   65.4,
+   "mise"
+  ],
+  [
+   7.3,
+   "seculum"
+  ],
+  [
+   48.4,
+   "annuuntiábit"
+  ],
+  [
+   14.1,
+   "—"
+  ],
+  [
+   37.7,
+   "€"
+  ],
+  [
+   58.7,
+   "seeculi,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

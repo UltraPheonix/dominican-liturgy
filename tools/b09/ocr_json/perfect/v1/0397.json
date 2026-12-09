@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 397,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "i n\nDOMINICA II. POST OC\n\nquísque autem in suo órdine,\nrimitiae Christus : deinde ii,\nqui sunt Christi, qui in advéntu ejus credidérunt. Deínde\nfinis : cum tradiderit regnum\nDeo et Patri, cum evacuaverit\nomnem principátum, et potestátem, et virtutem. Opórtet\nautem illum regnáre donec\nponat omnes inimícos sub pédibus ejus. Novíssima autem\ninimíca destruétur mors.\nLectio vj.\n\nMNIA enim subjécit sub\nO pédibus ejus. Cum autem\ndicat : Omnia subjécta sunt ei,\nsine dubio prater eum, qui\nsubjécit ei ómnia. Cum autem\nsubjécta fuerint illi ómnia :\ntunc et ipse Fílius subjéctus\nerit ei, qui subjécit sibi ómnia,\nut sit Deus ómnia in ómnibus. ,\nAlióquin quid fácient qui baptizántur pro mórtuis, si omnino mórtui non resurgunt? ut\nquid et baptizántur pro illis?\nUt quid et nos periclitámur\nomni hora?\n\nIN III. NOCTURNO.\n\nLéctio sancti Evangélii\nsecundum Matthaeum.\nLectio vij. Cap. 8.\nN illo témpore : Cum de-\n\nScendisset Jesus de monte,\nsecutæ sunt cum turbæ mult2 : et ecce leprósus véniens,\nadorábat eum. Et réliqua.\n\nHomilia sancti Hierónymi\n\nPresbyteri.\n\n(Lib. 1. Comment. inc. 8.\nMatth.)\n\nEK monte Dómino descen-\n\n7 dénte, occurrunt turbæ :\nquia ad altióra ascéndere non\nvaluérunt. Et primus ei occurrit leprósus : necdum enim\n\na\n\npóterat cum lepra tam multíplicem in monte Salvatóris audire sermónem. Et notándum,\nquod hic primus speciáliter\ncurátus sit : secundo, puer centuriónis : tértio, socrus Petri\nfébriens in Caphárnaum :\nquarto loco, qui obláti sunt ei\na dæmónio vexáti : quorum\nspiritus verbo ejiciébat, quando et omnes male habéntes\n curávit.\n\nLectio viij.\n\nE' ecce leprósus véniens adorábat eum, dicens, Recte\npost praedicatiónem atque doctrínam, signi offértur occásio,\nut per virtutem miráculi przetéritus apud audiéntes sermo\nfirmétur. Dómine, si vis, potes\nme mundáre. Qui voluntátem\nrogat, de virtute non dubitat.\nEt exténdens dese manum,\ntétigit eum, dicens : Volo.\nMundáre. Extendénte manum\nDómino, statim lepra fugit. Simulque consídera, quam humilis, et sine jactántia respónsio.\nLectio ix.\n\nLLE díxerat, Si vis : Dóminus respóndit, Volo. Ille\nprasmíserat, Potes me mundáre : Dóminus jungit, et dicit,\nMundáre. Non ergo, ut plerique Latinórum putant, junvéndum est, et legéndum, Volo\nmundáre : sed separátim, ut\nprimum dicat, Volo : deinde\nimperet, Mundáre. Et ait illi\nJesus : Vide, némini dixeris.\nEt revéra quid erat necésse ut\nsermóne jactáret,quod córpore\nprzeferébat ? Sed vade, osténde\nte sacerdóti. Mittit eum ad\nsacerdótem : primum propter\nhumilitátem, ut sacerdótibus\ndeférre honórem —videátur.",
+ "chars": 2527,
+ "word_count": 424,
+ "mean_conf": 89.7,
+ "weak_pct": 7.31,
+ "weak_words": [
+  [
+   6.4,
+   "i"
+  ],
+  [
+   45.9,
+   "n"
+  ],
+  [
+   51.3,
+   "rimitiae"
+  ],
+  [
+   67.3,
+   "illum"
+  ],
+  [
+   67.3,
+   "regnáre"
+  ],
+  [
+   67.8,
+   "|"
+  ],
+  [
+   48.9,
+   "enim"
+  ],
+  [
+   65.1,
+   "prater"
+  ],
+  [
+   47.8,
+   "turbze"
+  ],
+  [
+   61.5,
+   "t2"
+  ],
+  [
+   14.8,
+   "Homilia"
+  ],
+  [
+   0.0,
+   "Hierónymi"
+  ],
+  [
+   43.2,
+   "8."
+  ],
+  [
+   28.8,
+   "turbze"
+  ],
+  [
+   21.5,
+   "a"
+  ],
+  [
+   13.5,
+   "STAVAM"
+  ],
+  [
+   35.2,
+   "EPIPHANLE.,"
+  ],
+  [
+   46.5,
+   "spiritus"
+  ],
+  [
+   45.5,
+   "ejiciébat,"
+  ],
+  [
+   52.2,
+   " curávit."
+  ],
+  [
+   68.1,
+   "E'"
+  ],
+  [
+   45.3,
+   "prze-"
+  ],
+  [
+   52.8,
+   "apud"
+  ],
+  [
+   29.0,
+   "dübitat."
+  ],
+  [
+   0.0,
+   "dese"
+  ],
+  [
+   31.9,
+   "prasmíserat,"
+  ],
+  [
+   48.4,
+   "véndum"
+  ],
+  [
+   0.6,
+   "deinde"
+  ],
+  [
+   52.6,
+   "humilitátem,"
+  ],
+  [
+   55.5,
+   "honórem"
+  ],
+  [
+   62.7,
+   "—videátur."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 497,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "-\n\nINFRA HEBDOM,\n\nmm\nAd Maguificat Ana. Mittens\nhec mulier in corpus meum\nhoc unguéntum, ad sepeliéndum me fecit. Oratio.\n\nsTO, quaesumus Dómine,\nE propitius plebi tuae : ut\nqui tibi non placent respuéntes; tuórum pótius repleántur\ndelectatiónibus mandatórum.\nPer.\n\nFERIA SEXTA.\n\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio j. Cap. 1r.\n\nN illo témpore : Collegérunt\n\nPontífices et Pharisæi concilium advérsus Jesum, et dicébant : Quid fácimus, quia\nhic homo multa signa facit?\nEt réliqua.\n\nHomilía sancti Augustíni\nEpiscopi.\n\n(Tract. 49. in Joan. sub fine.)\nNTIFICES et Pharisaei sibi\nconsulébant : nec tamen\n\ndicébant, Credámus. Plus enim\n\npérditi hómines cogitábant\nquómodo nocérent, ut pérderent, quam quómodo sibi consulerent, ne perírent. Et tamen\numébant, et quasi consulébant. Dicébant enim : Quid\nfácimus, quia hic homo multa\nsigna facit? Si dimittimus eum\n\nSIC, omnes credent in eum : et\n\nvénient Románi, et tollent no-\n\nstrum locum et gentem.\nLectio ij.\n\n\"TEMPORADA pérdere timuérunt, et vitam cetér-\n\nnam non cogitavérunt, ac sic\n\nutrumque amisérunt. Nam et\n\nRománi post Dómini Passió-\n\nnem et glorificatiónem, tulé-\n\nlunt cis locum et gentem, ex-\n\nPugnándo et transferéndo : et\n\nADAM PASSIONIS. 41I\n\nillud eos séquitur, quod álibi\ndictum est : Fílii autem regni\nhujus ibunt in ténebras exterióres, Hoc autem timuérunt,\nne si omnes in Christum cré-\nderent, nemo remanéret, qui\nadvérsus Romános civitátem\nDei templumque defénderet ;\nquóniam contra ipsum. templum, et contra suas patérnas\nleges doctrinam Christi esse\nsentiébant.\nLectio iij.\nU'UG autem ex ipsis, Cáiphas, cum esset Póntifex\nanni illíus, dixit eis : Vos ncscítis quidquam, nec cogitátis\nquia éxpedit vobis ut unus\nmoriátur homo pro pópulo, et\nnon tota gens péreat. Hoc autem a semetipso non dixit :\nsed cum esset Póntifex anni\nillus, prophetávit. Hic docémur, étiam hómines malos prophetíe spíritu futura przedicere. Quod tamen Evangelísta\ndivino tribuit sacraménto, quia\nPóntifex fuit, id est, summus\nSacérdos.\n\nAd Renedictus Ana. Appropinquábat autem dies festus :\net quaerébant Principes sacerdótum quómodo Jesum interfícerent : sed timébant plebem.\n\nOratio.\n\nORDIBUS nostris, quaesumus\nDómine,grátiam tuam benígnus infunde : ut peccáta\nnostra castigatióne voluntária\ncohibéntes; temporáliter pótius macerémur, quam suppli-\n\nciis deputémur ætérnis. Per.\n\nAd Maguificat Ana. Principes\nsacerdótum consílium fecérunt, ut Jesum occiderent : dicébant autem : Non in die festo, ne forte tumultus fieret in\npópulo.",
+ "chars": 2490,
+ "word_count": 397,
+ "mean_conf": 88.79,
+ "weak_pct": 7.3,
+ "weak_words": [
+  [
+   34.5,
+   "mm"
+  ],
+  [
+   6.3,
+   "quaesumus"
+  ],
+  [
+   66.1,
+   "Dómine,"
+  ],
+  [
+   10.9,
+   "tuae"
+  ],
+  [
+   66.0,
+   "qui"
+  ],
+  [
+   17.1,
+   "cilium"
+  ],
+  [
+   36.3,
+   "pérditi"
+  ],
+  [
+   69.8,
+   "strum"
+  ],
+  [
+   18.1,
+   "\"TEMPORADA"
+  ],
+  [
+   52.6,
+   "ti-"
+  ],
+  [
+   16.2,
+   "lunt"
+  ],
+  [
+   69.8,
+   "——"
+  ],
+  [
+   51.7,
+   "41I"
+  ],
+  [
+   27.9,
+   "|"
+  ],
+  [
+   27.9,
+   "dictum"
+  ],
+  [
+   0.0,
+   "templumque"
+  ],
+  [
+   2.5,
+   "ipsum."
+  ],
+  [
+   27.0,
+   "doctrinam"
+  ],
+  [
+   52.2,
+   "U'UG"
+  ],
+  [
+   39.7,
+   "nc-"
+  ],
+  [
+   0.0,
+   "mur,"
+  ],
+  [
+   0.0,
+   "étiam"
+  ],
+  [
+   10.6,
+   "phetíe"
+  ],
+  [
+   68.1,
+   "przedi-"
+  ],
+  [
+   56.3,
+   "Renedictus"
+  ],
+  [
+   51.2,
+   "Afia."
+  ],
+  [
+   44.0,
+   "quaerébant"
+  ],
+  [
+   54.4,
+   "consílium"
+  ],
+  [
+   59.5,
+   "fecé-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

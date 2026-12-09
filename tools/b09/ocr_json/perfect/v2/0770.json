@@ -1,0 +1,96 @@
+{
+ "volume": 2,
+ "pdf_page": 770,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "\nDIE XV.\nIN ASSUMPTIO)|\n\nTOTUM\n\nAD I. VESPERAS.\nSuper Psalmos Ana. Tota\npulchra es amíca mea, et mácula non est in te : favus distillans Ilàbia tua, mel et lac sub\nlingua tua : odor unguentórum tuórum super ómnia arómata : jam enim hiems tránsiit,\nimber ábiit et recéssit : flores\napparuérunt, vineæ floréntes\nodórem dedérunt, et vox turturis audita est in terra nostra.\nSurge, própera amíca mea :\nveni de Libano, veni, coronáberis. Psalmus Laudáte pueri.\ncum ceteris, pag. I4$.\nCapitulum. Eccli. 24.\nN ómnibus réquiem quaesivi :\net in hereditáte Dómini morábor. Tunc præcépit, et dixit.\nmihi Creátor ómnium : et qui.\ncreávit me requiévit in tabernáculo meo.\nE. Beáta es Virgo María Dei\nGénitrix, quæ credidisti Dómino : perfécta sunt in te quæ\ndicta sunt tibi : ecce exaltáta\nes super choros angelórum.\n* Intercéde pro nobis ad Dóminum Jesum Christum. Y. Benedicta et venerábilis es Virgo\nMaría, quæ sine tactu pudóris\ninvénta es Mater Salvatóris. —\nIntercéde. Glória. Intercéde.\nHymnus,\n\nHie genuflectitur usque ad\nSumens illud Ave,\nAUGUSTI.\nNE B. MARLE y\n\nDUPLEX.\n\nvE maris stella,\n\nDei Mater alma,\nAtque semper Virgo,\nFelix caeli porta.\n\nSUMENS illud Ave\nGabriélis ore,\n\nFunda nos in pace,\nMutans nomen Hevæ,\nSOLVE vincla reis,\nProfer lumen cæcis :\nMala nostra pelle,\nBona cuncta posce.\n\nMONSTRA te esse matrem :\nSumat per te preces,\nQui pro nobis Natus\nTulit esse tuus.\n\nViRGO singuláris,\n\nInter omnes mitis,\nNos culpis solutos,\nMites fac et castos.\n\nVITAM præsta puram,\nIter para tutum :\n\nUt vidéntes Jesum\nSemper collætémur.\n\nSiT laus Deo Patri,\nSummo Christo decus,\nSpirítui sancto,\n\nTribus honor unus. Amen.\nY. Exaltáta es sancta Dei\nGénitrix. By. Super choros angelórum ad cæléstia regna.\nAd Maznificat Ana. Ascéndit\nChristus super cælos, et præparávit suæ castíssimæ Matri\nimmortalitátis locum : et hzc\nest illa præclára festivitas,\nómnium Sanctórum festivitátibus incomparábiiis, in qua\n— qM ÓÀ",
+ "chars": 1906,
+ "word_count": 328,
+ "mean_conf": 89.77,
+ "weak_pct": 6.1,
+ "weak_words": [
+  [
+   5.8,
+   "ASSUMPTIO)|"
+  ],
+  [
+   46.1,
+   "Ilàbia"
+  ],
+  [
+   59.0,
+   "vinez"
+  ],
+  [
+   50.8,
+   "Psalmus"
+  ],
+  [
+   38.5,
+   "quaesivi"
+  ],
+  [
+   54.2,
+   "przecépit,"
+  ],
+  [
+   53.8,
+   "Dó-"
+  ],
+  [
+   27.3,
+   "angelórum."
+  ],
+  [
+   0.0,
+   "Hymnus,"
+  ],
+  [
+   50.8,
+   "Mutans"
+  ],
+  [
+   53.3,
+   "Semper"
+  ],
+  [
+   37.9,
+   "collzetémur."
+  ],
+  [
+   56.9,
+   "SiT"
+  ],
+  [
+   61.7,
+   "Christo"
+  ],
+  [
+   48.5,
+   "Maznificat"
+  ],
+  [
+   48.3,
+   "prz-"
+  ],
+  [
+   67.8,
+   "przclára"
+  ],
+  [
+   67.2,
+   "—"
+  ],
+  [
+   28.6,
+   "qM"
+  ],
+  [
+   24.1,
+   "ÓÀ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

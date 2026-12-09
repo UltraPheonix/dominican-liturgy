@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 117,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "AD PF\n\nHzc est generátio quaeréntium eum, * quaréntium fàciem Dei Jacob.\n\nAttóllite portas príncipes vestras, * et elevámini portæ\næternáles : * et introibit rex\nglórice.\n\nQuis est iste rex glóriæ? *\nDóminus fortis et potens : Dóminus potens in prcelio.\n\nAttóllite portas principes vestras, * et elevámini portæ\nseternáles : * et introibit rex\nglóriæ.\n\nQuis est iste rex glórice?* Dóminus virtuátum ipse est rex\ngiórize.\n\nHic non dicitur Glória Patri.\n\nPsalmus 24.\n\nnte Dóminelevávi ánimam\nmeam : * Deus meus in tc\nconfido, non erubéscam :\n\nNeque irrídeant me inimici\nmei : * étenim univérsi, qui\nsustinent te, non confundéntur.\n\nConfundántur omnes iníqua\nagénles * supervácue.\n\nVias tuas Dómine demónstra\nmihi : * et sémitas tuas édoce\nme,\n\nDirige me in veritáte tua, et\ndoce me-: * quia tu es Deus\nsalvátor meus, et te sustínui\ntota die.\n\nReminiscere — miseratiónum\ntuárum Dómine, * et misericordiárum tuárum, quæ a saeculo sunt.\n\n, Delícta juventutis meæ, * et\nIgnorántias meas ne memíneris.\n\nSecundum misericórdiam tuam meménto mei tu : * propter bonitátem tuam Dómine.\n\nulcis et rectus Dóminus : *\n\nPropter hoc legem dabit delin-\n\nquéntibus in via.\n\ni *\n\nDiriget mansuétosin judicio: *\n\ndocébit mites vias suas.\n\nUnivérse viæ Dómini, misericórdia et véritas, * requiréntibus testaméntum ejus et testimónia ejus.\n\nPropter nomen tuum Dómine\npropitiáberis peccáto meo :; *\nmultum est enim,\n\nQuis est homo, qui timet Dóminum? * legem státuit ei in\nvia, quam elégit.\n\nAnima ejus in bonis demorábitur : * et semen ejus hereditabit terram.\n\nFirmaméntum est Dóminus\ntiméntibus eum : * et testaméntum ipsius ut manifestétur\nillis.\n\nOculi mei semper ad Dóminum : * quóniam ipse evéllet\nde láqueo pedes meos.\n\nRéspice in me, et miserére\nmei : * quia unicus et pauper\nsum ego.\n\nTribulatiónes cordis mei multiplicátæ sunt : * de necessitàátibus meis érue me.\n\nVide humilitátem meam, et\nlabórem meum : * et dimitte\nunivérsa delicta mea.\n\nRéspice inimicos meos quóniam multiplicáti sunt, * et\nódio iníquo odérunt me.\n\nCustódi ánimam meam, et\nérue me : * non erubéscam\nquóniam sperávi in te.\n\nInnocéntes et recti adhaesérunt mihi : * quia sustinui te.\n\nLibera Deus Israel, * ex ómnibus tribulatiónibus suis.\n\nGlória Patri, et Filio... Sicut\nerat...\n\nPsalmus 25.\nubica me Dómine, quóniam\nJ ego in innocéntia mea ingréssus sum : * et in Dómino\nsperans non infirmábor.",
+ "chars": 2354,
+ "word_count": 417,
+ "mean_conf": 88.7,
+ "weak_pct": 7.91,
+ "weak_words": [
+  [
+   20.4,
+   "quaerén-"
+  ],
+  [
+   51.2,
+   "elevámini"
+  ],
+  [
+   28.3,
+   "zternáles"
+  ],
+  [
+   18.6,
+   "glórice."
+  ],
+  [
+   32.5,
+   "glóriee?"
+  ],
+  [
+   4.3,
+   "principes"
+  ],
+  [
+   48.7,
+   "portze"
+  ],
+  [
+   38.3,
+   "seternáles"
+  ],
+  [
+   1.5,
+   "glórice?*"
+  ],
+  [
+   35.3,
+   "virtüátum"
+  ],
+  [
+   55.7,
+   "giórize."
+  ],
+  [
+   45.2,
+   ":"
+  ],
+  [
+   45.2,
+   "*"
+  ],
+  [
+   68.5,
+   "me-:"
+  ],
+  [
+   59.5,
+   "—"
+  ],
+  [
+   33.9,
+   "quz"
+  ],
+  [
+   29.3,
+   ","
+  ],
+  [
+   58.5,
+   "Delícta"
+  ],
+  [
+   33.6,
+   "Ignorántias"
+  ],
+  [
+   45.6,
+   "memíne-"
+  ],
+  [
+   69.0,
+   "am"
+  ],
+  [
+   0.0,
+   "i"
+  ],
+  [
+   50.5,
+   "€"
+  ],
+  [
+   12.2,
+   "judicio:"
+  ],
+  [
+   12.2,
+   "*"
+  ],
+  [
+   50.2,
+   "Univérse"
+  ],
+  [
+   59.7,
+   ":;"
+  ],
+  [
+   66.6,
+   "demorá-"
+  ],
+  [
+   42.5,
+   "tabit"
+  ],
+  [
+   40.7,
+   "necessitàá-"
+  ],
+  [
+   13.7,
+   "inimicos"
+  ],
+  [
+   26.6,
+   "adhaesé-"
+  ],
+  [
+   58.1,
+   "Israel,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.28
+}

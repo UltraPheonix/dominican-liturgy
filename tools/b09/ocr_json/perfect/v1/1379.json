@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1379,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "EUER\nCOMMUNE UNIUS CONF\n\nM\n, vj. Sancte N. Christi Con- ,.\n(éssor audi rogántes sérvulos : |.\n* Et impetrátam caelitus Tu|\ndefer indulgéntiam. Y. O sancte N, sidus áureum, Dómini\nrátia, servórum gémitus sólita suscipe cleméntia. — Et\nimpetrátam. Glória. Tu defer\nindulgéntiam.\nIN III. NOCTURNO.\nPsalmus 14.\nDomine quis habitábit in\ntabernáculo tuo? * aut\nquis requiéscet in monte sancto tuo?\n\nQui ingréditur sine mácula, *\net operátur justítiam :\n\nQui lóquitur veritátem in\ncorde suo, * qui non egit dolum in lingua sua :\n\nNec fecit próximo suo malum, * et oppróbrium non accépit advérsus próximos suos.\n\nAd níhilum deductus est in\nconspéctu ejus malígnus : *\ntiméntes autem Dóminum glorificat :\n\nQui jurat próximo suo, et\nnon décipit, * qui pecuniam\nsuam non dedit ad usuram, *\net munera super innocéntem\nnon accépit :\n\nQui facit hæc, * non movébitur in 2etérnum.\n\nAna. Dómine, iste Sanctus\nhabitábit in tabernáculo tuo :\noperátus est justitiam, requiéscet in monte sancto tuo.\n\nPsalmus 20.\nDomine in virtute tua lætábitur rex : * et super salutáre tuum exsultábit veheménter,\n\nDesidérium cordis ejus tribuísti ei : * et voluntáte labiórum ejus non fraudásti eum.\n\nQuóniam prævenísti eum 1n\n\nMÀ\n\"ESSORIS PONTIFICIS. 73*\n\nbenedictiónibus dulcédinis : *\nposuisti in cápite ejus corónam\nde lápide pretióso.\n\nVitam pétiit a te : * et tribuísti ei longitudinem diérum\nin seculum, et in saeculum\nsceculi.\n\nMagna est glória ejus in salutári tuo : * glóriam et magnum decórem impónes super\neum.\n\nQuóniam dabis eum in benedictiónem in sæculum sæculi : * lætificábis eum in gáudio cum vultu tuo.\n\nQuóniam rex sperat in Dómino : * et in misericórdia AItíssimi non commovébitur.\n\nInveniátur manus tua ómnibus inimicis tuis : * déxtera\ntua invéniat omnes, qui te\nodérunt.\n\nPones eos ut clíbanum ignis\nin témpore vultus tui : * Dóminus in ira sua conturbábit\neos, et devorábit eos ignis.\n\nFructum eórum de terra perdes : * et semen eórum a filiis\nhóminum.\n\nQuóniam declinavérunt in te\nmala; * cogitavérunt consilia,\nquæ non potuérunt stabilíre.\n\nQuóniam pones eos dorsum d\nin relíquiis tuis praeparábis vultum eorum.\n\nExaltáre Dómine in virtute\ntua : * cantábimus et psallémus virtutes tuas. :\n\nAfna. Vitam pétiit a te, et tribuísti ei Dómine : glóriam et\nmagnum decórem imposuisti\nsuper eum : posuisti in cápite\neius corónam de lápide pretióso.\n\nPsalmus 23.\nOMIN1 est terra, et plenitudo ejus : * orbis terrarum,\net univérsi, qui hábitant in eo.",
+ "chars": 2433,
+ "word_count": 437,
+ "mean_conf": 89.73,
+ "weak_pct": 7.32,
+ "weak_words": [
+  [
+   0.0,
+   "EUER"
+  ],
+  [
+   58.6,
+   "M"
+  ],
+  [
+   58.4,
+   ",."
+  ],
+  [
+   31.2,
+   "caelitus"
+  ],
+  [
+   41.3,
+   "N,"
+  ],
+  [
+   20.1,
+   "Dómini"
+  ],
+  [
+   20.1,
+   "|"
+  ],
+  [
+   60.9,
+   "suscipe"
+  ],
+  [
+   62.8,
+   "quis"
+  ],
+  [
+   41.8,
+   "justitiam,"
+  ],
+  [
+   51.8,
+   "requié-"
+  ],
+  [
+   35.1,
+   "leetá-"
+  ],
+  [
+   60.6,
+   "ménter,"
+  ],
+  [
+   52.0,
+   "MÀ"
+  ],
+  [
+   19.1,
+   "posuisti"
+  ],
+  [
+   53.5,
+   "saeculum"
+  ],
+  [
+   69.9,
+   "sceculi."
+  ],
+  [
+   38.2,
+   "seeculum"
+  ],
+  [
+   66.5,
+   ":"
+  ],
+  [
+   66.5,
+   "*"
+  ],
+  [
+   63.3,
+   "lzetificábis"
+  ],
+  [
+   37.3,
+   "AI-"
+  ],
+  [
+   65.2,
+   "ómni-"
+  ],
+  [
+   26.5,
+   "inimicis"
+  ],
+  [
+   39.0,
+   "consilia,"
+  ],
+  [
+   67.5,
+   "d"
+  ],
+  [
+   66.4,
+   "praeparábis"
+  ],
+  [
+   61.6,
+   "eorum."
+  ],
+  [
+   50.7,
+   "Afna."
+  ],
+  [
+   59.4,
+   "imposuisti"
+  ],
+  [
+   16.4,
+   "posuisti"
+  ],
+  [
+   48.1,
+   "OMIN1"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

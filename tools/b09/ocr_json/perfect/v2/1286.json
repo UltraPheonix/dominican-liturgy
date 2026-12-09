@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 1286,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "—\n\n172* OFFICIUM QUOTIDI\n\n(Tempore Ascensionis, in præcedenti Antiphona, pro verbo\nresurréxit., dicatur ; jam ascéndit.)\n\nDóminus vobíscum. HN. Et\ncum spíritu tuo. Orémus.\n\nOratio Concéde nos fámulos\ntuos, pag. 171*.\n\nDicta Oratione pro Tempore,\nfiant sequentes Memorie in\nVesperis,\n\nAd Memoriam S. P. Dominici Ana. Magne Pater sancte\nDomínice mortis hora nos tecum suscipe, et hic semper nos\npie réspice.\n\nY. Os justi meditábitur sapiéntiam. ly. Et lingua ejusloquétur judícium.\n\nOratio.\n\nD qui Ecclésiam tuam\n\nbeáti Dominici Confessóris tui, Patris nostri, illumináre\ndignatus es méritis et doctrinis:\nconcéde ut ejus intercessióne\ntemporalibus non destituatur\nauxilus, et spiritualibus semper proficiat increméntis, Per\nChristum Dóminum nostrum.\nE. Amen,\n\n* Si in conventu fiat Officium votivum aut Memoria.\nS. FP. Dominici, non tamen.\nintermittitur Memoria ejus in.\nOfficio quotidiano B. Marige V.\n\nAd Memoriam Sanctorum.\nOrdinis Praicatorum Ana.\nChristi pia grátia Sanctos sublimávit, quos Patris Domínici\nOrdo propagávit. Nos eórum\nméritis pétimus juvári, atque\nsuis précibus Deo commendári.\n\nY. Sapiéntiam Sanctórum\nnarrent pópuli. ky, Et laudem\neórum nuntiet ecclésia,\n- M\n\nIANUM B. MARI/E V,\n\n: Oratio.\nConcede, quzesutmnus omní-\n: C potens Deus, ut ad meliórem vitam Sanctórum Ordinis\nnostri exémpla nos próvocent :\nuátenus quorum memóriam\nàgimus étiam actus imitémur.\nPer Christum.\n\nAd Memoriam omnium Sanctorum Ana.Sancti Dei omnes\nintercédere dignémini pro no-\n\nstra omniumque salute,\n\nWX. Oráte pro nobis omnes\nSancti Dei. Ey. Ut digni efficiámur promissiónibus Christi,\n\nOratio.\n[^RIBUE, quezesumus Dómine,\nomnes Sanctos tuos jugiter pro nobis oráre, et eos cleménter exaudire dignéris, Per\nChristum.\n\nAd Memoriam de Pace Ana.\nDa pacem Déómine in diébus\nnostris, quia non est álius qui\npugnet pro nobis, nisi tu Deus\nnoster.\n\nX. Fiat pax in virtute tua.\nE. Et abundántia in turribus\ntuis. Oratio.\nDz- a quo sancta desidé-\n\nria, recta consilia, et justa\nsunt ópera, da servis tuis illam, quam mundus dare non\npotest, pacem : ut et corda nostra mandátis tuis dédita, et\nhóstium  subláta — formidine,\ntémpora sint tua protectióne\ntranquílla. Per Dóminum nostrum Jesum Christum Filium\ntuum, qui tecum vivit.\n\nDóminus vobíscum. ER. Et\ncum spiritu tuo.\n\nBenedicámus Dómino... Deo\ngratias.\n\nX. Ave María grátia plena :\nDóminus tecum. kr. Benedicta\ntu in muliéribus, et benedictus\nfructus ventris tui Jesus.\n\nM",
+ "chars": 2417,
+ "word_count": 387,
+ "mean_conf": 87.61,
+ "weak_pct": 9.3,
+ "weak_words": [
+  [
+   69.1,
+   ";"
+  ],
+  [
+   49.5,
+   "HN."
+  ],
+  [
+   46.3,
+   "Memorie"
+  ],
+  [
+   68.8,
+   "S."
+  ],
+  [
+   68.8,
+   "P."
+  ],
+  [
+   42.6,
+   "judícium."
+  ],
+  [
+   57.3,
+   "D"
+  ],
+  [
+   30.0,
+   "dignatus"
+  ],
+  [
+   0.0,
+   "doctrinis:"
+  ],
+  [
+   0.0,
+   "temporalibus"
+  ],
+  [
+   21.5,
+   "auxilüs,"
+  ],
+  [
+   25.5,
+   "spiritualibus"
+  ],
+  [
+   60.2,
+   "tamen."
+  ],
+  [
+   23.7,
+   "rige"
+  ],
+  [
+   35.0,
+   "Praicatorum"
+  ],
+  [
+   3.6,
+   "Aia."
+  ],
+  [
+   0.0,
+   "Domínici"
+  ],
+  [
+   30.5,
+   "pópuli."
+  ],
+  [
+   39.8,
+   "ky,"
+  ],
+  [
+   3.2,
+   "M"
+  ],
+  [
+   20.9,
+   "MARI/E"
+  ],
+  [
+   48.8,
+   ":"
+  ],
+  [
+   28.3,
+   "quzesutmnus"
+  ],
+  [
+   49.7,
+   "omní-"
+  ],
+  [
+   50.7,
+   ":"
+  ],
+  [
+   61.1,
+   "WX."
+  ],
+  [
+   32.1,
+   "Oráte"
+  ],
+  [
+   53.5,
+   "Ey."
+  ],
+  [
+   53.9,
+   "[^RIBUE,"
+  ],
+  [
+   27.2,
+   "quezesumus"
+  ],
+  [
+   13.8,
+   "Dz-"
+  ],
+  [
+   13.5,
+   "ER."
+  ],
+  [
+   0.0,
+   "Dómino..."
+  ],
+  [
+   44.0,
+   "kr."
+  ],
+  [
+   60.8,
+   "benedictus"
+  ],
+  [
+   41.6,
+   "M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

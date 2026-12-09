@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 1151,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "CORMIMUNE UNIU\n\n$. In patiéntia vestra possidébitis ànimas vestras.\nCapitulum. Eccl. 15.\n\nvi timet Deum, faciet boQ na : et qui continens est\njustitiæ, apprehéndct illam, et\nobviábit illi quasi mater honorificata.\n\nHymnus.\n\nTERNA Christi munera\nApostolórum glóriam,\nLaudes feréntes débitas,\nLatis canámus méntibus.\nECCLESIARUM principes,\nBelli triumpháles duces,\nCæléstis aulæ mílites,\nEt vera mundi lámina.\nD£voTA sanctórum fides,\nInvicta spes credéntium,\nPerfécta Christi cáritas\nMundi triumphat principem.\nIN his patérna glória,\nIn his voluntas Spiritus\nExsultat in his Fílius,\nCaelum replétur gáudiis.\nTE nunc Redémptor quæsumus\nUt ipsórum consórtio\nJungas precántes sérvulos,\nIn sempitérna sæcula. Amen.\nW.Annuntiavérunt ópera Dei.\nE. Et facta ejus intellexérunt.\nAd Benedictus Ana. In médio\net in circuitu sedis Dei quátuor animália senas alas habéntia, óculis uándique plena,\nnon cessant nocte ac die dícere : Sanctus, Sanctus, Sanctus. Dóminus Deus omnípotens, qui erat, et qui est, et qui\nventurus est.\n\nAD TERTIAM.\nCapitulum Qui timet Deum.,\nut in Laudibus.\nE. In omnem terram * Exivit\nsonus eórum. In omnem terram. Y, Et in fines orbis terræ\n/S EVANGELISTAE. 37*\n\nverba eórum. Exívit. Glória.\nIn omnem terram.\n\nY. Constitues eos príncipes\nsuper omnem terram. k. Mé-\n[mores erunt nóminis tui Dó-\nmine,\n\nAD SEXTAM.\n\nCapitulum. Eccli. 15.\nCumas Dóminus pane\n\nvitæ et intelléctus, et aqua\nsapiéntiæ salutáris potávit illum.\n\nRm. Constítues eos príncipes\n* Super omnem terram. Constitues eos. V. Mémores erunt\nnóminis tui Dómine. Super.\nGlória, Constítues eos.\n\nV. Nimis honoráti sunt amíci\ntui Deus. Ej. Nimis confortátus\nest principátus eórum.\n\nAD NONAM.\nCapitulum. Eccl. 15.\nN médio ecclésiæ apéruit os\n\nejus, et implévit eum Dó-\nminus spiritu sapiéntiæ et intelléctus, et stolam  glóriæ\ninduit eum.\nE. Nimis honoráti sunt * Amici tui Deus, Nimis honoráti\nsunt. Y, Nimis confortátus est\nprincipátus eórum. Amíci, Glória. Nimis honoráti sunt.\nY.Annuntiavérunt ópera Det.\nE. Et facta ejus intellexérunt.\n\nAD II, VESPERAS.\n\nSuper Psalmos Ana. Hoc est\npraecéptum meum, ut diligátts\ninvicem, sicut diléxi vos, Psalmus Dixit Dóminus. cum ceteris, ut in Communi Apostolo-\n\nrum, pag. 34*.\n\nCapitulum Qui timet Deum.,\nHymnus Exsultet cselum láudibus. et V. In omnem terram.\n\n' ut in j. Vesperis.",
+ "chars": 2295,
+ "word_count": 370,
+ "mean_conf": 87.43,
+ "weak_pct": 9.46,
+ "weak_words": [
+  [
+   47.5,
+   "CORMIMUNE"
+  ],
+  [
+   46.6,
+   "ànimas"
+  ],
+  [
+   0.0,
+   "continens"
+  ],
+  [
+   16.6,
+   "rificata."
+  ],
+  [
+   41.5,
+   "Latis"
+  ],
+  [
+   67.6,
+   "méntibus."
+  ],
+  [
+   23.7,
+   "Czeléstis"
+  ],
+  [
+   0.7,
+   "lámina."
+  ],
+  [
+   58.6,
+   "Caelum"
+  ],
+  [
+   68.4,
+   "quzesu-"
+  ],
+  [
+   48.2,
+   "üándique"
+  ],
+  [
+   42.2,
+   "dí-"
+  ],
+  [
+   27.7,
+   "Exivit"
+  ],
+  [
+   69.0,
+   "sonus"
+  ],
+  [
+   49.6,
+   "ter-"
+  ],
+  [
+   26.0,
+   "EVANGELISTAE."
+  ],
+  [
+   59.9,
+   "eórum."
+  ],
+  [
+   54.3,
+   "Constitues"
+  ],
+  [
+   22.5,
+   "[mores"
+  ],
+  [
+   24.4,
+   "|"
+  ],
+  [
+   24.4,
+   "mine,"
+  ],
+  [
+   42.0,
+   "Cumas"
+  ],
+  [
+   67.7,
+   "|"
+  ],
+  [
+   0.0,
+   "Rm."
+  ],
+  [
+   10.1,
+   "Eccl."
+  ],
+  [
+   64.9,
+   "Dó-"
+  ],
+  [
+   62.5,
+   " glórize"
+  ],
+  [
+   68.2,
+   "sunt"
+  ],
+  [
+   68.2,
+   "*"
+  ],
+  [
+   60.2,
+   "Ami-"
+  ],
+  [
+   69.0,
+   "Nimis"
+  ],
+  [
+   0.0,
+   "E."
+  ],
+  [
+   31.2,
+   "praecéptum"
+  ],
+  [
+   7.7,
+   "cselum"
+  ],
+  [
+   69.9,
+   "láu-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.18
+}

@@ -1,0 +1,108 @@
+{
+ "volume": 1,
+ "pdf_page": 11,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DE ANNO ET FE\n\nNNUS menses habet duodecim;\n\nhebdomadas duas, et quinquaginta, et diem unum : dies vero trecentos sexaginta quinque, et fere\nsex horas; tanto enim temporis intervallo Sol. Zodiacum perlustrat.\nQuater autem sex horæ, singulis\nquaternis annis diem constituunt :\nhinc annus ille intercalaris, Bissextus, vel Bissextilis dicitur.\n\nDE ANNI CORRECTIONE,\n\nEJUSQUE NECESSITATE, AC KaALENDARIO GREGORIANO.\n\nUOD dictum est, annum conti-\n\nnere trecentos et sexaginta\nquinque dies, et fere sex horas,\nintelligendum est, sex horas non\nesse integras, cum ad earum compenu aliqua minuta deficiant.\n:X quorum minutorum neglectu\nprogressum est, ac si annus ultra\ndies 365 contineret integras sex\nhoras : et factum est, ut minuta,\nqua ultra debitam quantitatem annis\nsingulis tribuebantur, tractu temporis ita excreverint, ut invicem juncta constituerint dics decem, qui\ncausam dederunt, ut ZEquinoctium\nvernum sedem suam mutaverit.\n\nCui malo occurrens Gregorius\nXIII. non solum ZEquinoctium vernum restituit in pristinam sedem\n(a qua jam a Concilio Nicæno decem circiter diebus in anno correctionis 1582 praecedendo recesserat,\nquod a Concilio ad xij. kalend.\nAprilis fuerat constitutum) et xiv.\nLunam Paschalem suo in loco reposuit; sed viam quoque tradidit, et.\nrationem, qua cavetur ut in posterum et .;Equinoctium vernum, et\nxiv. Luna Paschalis a propriis sedibus numquam removerentur.\n\nUt enim ;Equinoctium vernum\nad xij. kal. Aprilis restitueretur,\nstatuit, ut dicti decem dies in mense Octobris ipsius anni 1582 eximerentur, et post quartam diem\nOctobr. S. Francisco sacram, sequens dies non esset quinta, sed\nvij.\n\n:jUS PARTIBUS,\n\ndecima quinta Oct. Et ita error,\nqui in præteritum tot annorum circulis irrepserat, in momento temporis fuit correctus.\n\n, Ut autem in posterum idem error\nvitaretur, ne a xij. kal. Aprilis\nJEquinoctium vernum rec eret,\nstatuit idem Gregorius, Bissextum\nquarto quoque anno (uti mos est)\ncontinuari debere, preterquam in\ncentesimis annis qui quamvis Bissextiles antea semper fuerint, qualem etiam esse voluit annum 1600\nanno correctionis proximum, post\neum tamen, qui deinceps consequentur centesimi, non omnes Bissextiles essent, sed in quadringentis\nquibusque annis primi quique tres\ncentesimi sine Bissexto transigerentur, quartus vero quisque centesimus esset Bissextilis : ita ut\nannus 1700, 1800, et 1900 Bissextiles non sint, sed communes; anno\nvero 2000 more consueto dies Bis-\n\n' Sextus intercaletur, Februario dies\n\n29 continente : idemque ordo intercalandique Bissextum diem in quadringentis quibusque annis perpetuo conservaretur.\n\nQUATUOR TEMPORA.\n\nUATUOR tempora celebrantur\nQ quarta, et sexta Feria, ac Sabbato post tertiam Dominicam Adventus, post primam Dominicam\nQuadragesimæ, post Dominicam\nPentecostes, et post Festum Exaltationis sanct: Crucis.\n\nNUPTLE\n\nQUANDO CELEBRARI NON POSSINT, JUXTA DECRETUM CONCILH TRIDENTINI.\n\nDOMINICA prima Adventus,\nA usque in diem Epiphaniæ, et\na Feria iv. Cinerum, usque in Octav.\nPaschatis inclusive, sancta Synodus\nsolemnitates Nuptiarum prohibet.\nIn aliis vero temporibus, Nuptias\nsolemniter celebrari permittit.",
+ "chars": 3102,
+ "word_count": 479,
+ "mean_conf": 92.03,
+ "weak_pct": 4.8,
+ "weak_words": [
+  [
+   66.7,
+   "FE"
+  ],
+  [
+   4.8,
+   "menses"
+  ],
+  [
+   67.5,
+   "Sol."
+  ],
+  [
+   27.9,
+   "KaA-"
+  ],
+  [
+   6.4,
+   "penu"
+  ],
+  [
+   29.3,
+   ":X"
+  ],
+  [
+   29.5,
+   "debitam"
+  ],
+  [
+   29.5,
+   "quantitatem"
+  ],
+  [
+   68.3,
+   "ZEquinoctium"
+  ],
+  [
+   18.3,
+   "ZEquinoctium"
+  ],
+  [
+   66.0,
+   "Niczeno"
+  ],
+  [
+   67.1,
+   "praecedendo"
+  ],
+  [
+   63.2,
+   "constitutum)"
+  ],
+  [
+   44.3,
+   ".;Equinoctium"
+  ],
+  [
+   18.3,
+   ";Equinoctium"
+  ],
+  [
+   50.8,
+   ":jUS"
+  ],
+  [
+   69.3,
+   "JEquinoctium"
+  ],
+  [
+   55.8,
+   "omnes"
+  ],
+  [
+   59.5,
+   "sextiles"
+  ],
+  [
+   59.3,
+   "conservaretur."
+  ],
+  [
+   20.5,
+   "Quadragesimze,"
+  ],
+  [
+   1.6,
+   "sanct:"
+  ],
+  [
+   9.2,
+   "DECRETUM"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.83
+}

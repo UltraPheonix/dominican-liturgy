@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 376,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "294 INFRA HERD. D\n\nFERIA SEXTA.\n\nDe libro primo\nMachabrzeórum.\nLectio j. Cap. 4.\nUNC ordinávit Judas viros\nut pugnárent  advérsus\neos, qui erant in arce, donec\nemundárent sancta. Et elégit\nsacerdótes sine mácula, voluntátem habéntes in lege Dei : et\nmundavérunt sancta, et tulérunt lápides contaminatiónis\nin locum immundum. Et cogitávit de altári holocaustórum,\nquod profanátum erat, quid de\n&o fáceret.\n\nLectio ij.\n\nT íncidit illis consilium bo15 num ut destruerent illud :\nne forte illis esset in oppróbrium, quia contaminavérunt\nillud gentes, et demolíti sunt\nillud. Et reposuérunt lápides\nin monte domus in loco apto,\nquoadusque veniret prophéta,\net respondéret de eis. Et accepérunt lápides íntegros secundum legem, et ædificavérunt\naltáre novum secundum illud,\nquod fuit prius.\n\nLectio iij.\n\nT &dificavérunt sancta, et\n\nquie intra domum erant\nintrínsecus : et ædem, et átria\nsanctificavérunt. Et fecérunt\nvasa sancta nova, et intulérunt\ncandelabrum, et altáre incensÓrum, et mensam in templum. Et incénsum posuérunt\nsuper altáre, et accendérunt\nlucérnas, quæ super candelá-\n\nbrum erant, et lucébant in\ntemplo.\nOM. Ir. OCTOERIS.\n\nSABBATO,\n\nDe libro primo Machabceórum,\nLectio j. Cap. 4.\nBTULERUNT Sacrificium\nsecundum legem super a].\ntáre holocaustórum novum,\nquod fecérunt. Secundum tem.\npus et secundum diem, in qua\ncontaminavérunt illud gentes,\n1n ipsa renovátum est in cánticis, et citharis, et cínyris, et\nin cymbalis. Et cécidit omnis\npópulus in fáciem, et adoravérunt, et benedixérunt in cœlum eum, qui prosperávit eis,\nLectio ij.\nE: fecérunt dedicatiónem\naltáris diébus octo, et obtulérunt holocáusta cum Letítia,\net sacrificium salutáris, et laudis. Et ornavérunt fáciem templi corónis áureis, et scutulis :\net dedicavérunt portas, et pastophória, et imposuérunt eis\njánuas. Et facta est laetitia in\npópulo magna valde, et avérsum est opprótrium géntium.\nectio 11J.\nT státuit Judas, et fratres\n\nl. ejus, et universa ecclésia\nIsrael ut agátur dies dedicatiónis altáris in tempóribus\nsuis ab anno in annum per\ndies octo a quinta et vigésima\ndie mensis Casleu, cum letitia\net gáudio. Et ædificavérunt\nin témpore illo montem Sion,\net per circuitum muros altos,\net turres firmas, ne quando venírent gentes, et conculcárent\neum sicut ántea fecérunt.\n\nAD VESPERAS.\n\nAd Magnificat Ana. Tua est\npoténtia, tuum regnum D6ómine : tu es super omnes geftes : da pacem Dómine in di£-\n\nbus nostris.\n——n— —",
+ "chars": 2404,
+ "word_count": 392,
+ "mean_conf": 88.52,
+ "weak_pct": 7.14,
+ "weak_words": [
+  [
+   13.9,
+   "HERD."
+  ],
+  [
+   14.4,
+   "Machabrzeórum."
+  ],
+  [
+   61.8,
+   "&o"
+  ],
+  [
+   45.3,
+   "demolíti"
+  ],
+  [
+   55.5,
+   "zedificavérunt"
+  ],
+  [
+   0.0,
+   "&dificavérunt"
+  ],
+  [
+   0.0,
+   "candelabrum,"
+  ],
+  [
+   67.0,
+   "sÓrum,"
+  ],
+  [
+   66.0,
+   "quae"
+  ],
+  [
+   66.4,
+   "in"
+  ],
+  [
+   0.0,
+   "OCTOERIS."
+  ],
+  [
+   0.0,
+   "Machabceórum,"
+  ],
+  [
+   37.4,
+   "tem."
+  ],
+  [
+   59.1,
+   "|contaminavérunt"
+  ],
+  [
+   31.1,
+   "cymbalis."
+  ],
+  [
+   23.4,
+   "Letítia,"
+  ],
+  [
+   54.0,
+   "scütulis"
+  ],
+  [
+   34.8,
+   "laetitia"
+  ],
+  [
+   13.1,
+   "opprótrium"
+  ],
+  [
+   15.7,
+   "l."
+  ],
+  [
+   0.0,
+   "universa"
+  ],
+  [
+   22.2,
+   "letitia"
+  ],
+  [
+   58.5,
+   "ve-"
+  ],
+  [
+   0.0,
+   "Afia."
+  ],
+  [
+   30.0,
+   "gef-"
+  ],
+  [
+   29.5,
+   "di£-"
+  ],
+  [
+   0.0,
+   "——n—"
+  ],
+  [
+   43.7,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

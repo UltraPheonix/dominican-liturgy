@@ -1,0 +1,124 @@
+{
+ "volume": 2,
+ "pdf_page": 104,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "22 DOMINICA A\n\nHymnus.\nUSTRIS sex qui jam peráctis\nTempus implens córporis,\nSe volénte natus ad hoc,\nPassióni déditus,\nAgnus in crucis levátur\nImmolándus stípite.\nHic acétum, fel, arundo,\nSpina, clavi, láncea :\nMite corpus perforátur,\nSanguis, unda prófluit :\nTerra, pontus, astra, mundus,\nQuo lavántur flumine!\nCRux fidélis, inter omnes\nArbor una nóbilis :\nNulla silva talem profert\nFronde, flore, gérmine :\nDulce lignum, dulces clavos,\nDulce pondus sustinet.\nFLECTE ramos arbor alta,\n'Tensa laxa víscera,\nEt rigor lentéscat ille,\nQuem dedit natívitas,\nUt supérni membra Regis\nMiti tendas stípite.\nSoLA digna tu fuísti\nFerre sæcli prétium,\nAtque portum praeparáre\nNauta mundo náufrago :\nQuem sacer cruor perunxit\nFusus Agni córpore.\nGLORIA et honor Deo\nUsquequáque altissimo,\nUna Patri, Filióque,\nInclyto Paráclito :\nCui laus est et potéstas\nPer ætérna secula. Amen.\ny.Eripe me de inimicis meis\nDeus meus. K. Et ab insurgéntibus in me libera me.\n\nDOMINICA IN ALBIS\nET QUATUOR DOMINICIS\nPROXIME SEQUENTIBUS :\nCapitulum. Rom. 6.\nIRISTUS resurgens ex mórAE non móritur, mors\nilli ultra non dominábitur.\nAD LAUDES.\n\nQuod enim mórtuus est peccá-\n\nto, mórtuus est semel : quod\n\nautem vivit, vivit Deo.\nHymnus.\n\nERMONE blando Angelus\nPrædixit muliéribus :\nIn Galilaea Dóminus\nVidéndus est quantócius.\nILLAE, dum pergunt cóncitze\nApóstolis hoc dícere,\nVidéntes eum vívere,\nOsculántur pedes Dómini.\nQvo ágnito, discipuli\nIn Galilæam própere\nPergunt, vidére fáciem\nDesiderátam Dómini.\nCLARO Pascháli gáudio\nSol mundo nitet rádio,\nCum Christum jam Apóstoli\nVisu cernunt corpóreo.\nOSTENSA sibi vulnera,\nIn Christi carne fulgida,\nResurrexísse Dóminum\nVoce faténtur publica.\nREx Christe clementíssime\nTu corda nostra pósside :\nUt tibi laudes débitas\nReddámus omni témpore.\nQuæsUMUS, Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\nGLoRrA tibi Dómine,\nQui surrexísti a mórtuis,\nCum Patre et sancto Spiritu,\nIn sempitérna secula.\nAmen.\n\n* Istæ duce Strophe dicantur\n\nin fine omnium Hymnorum\nejusdem metri usque ad j. Ve\nsperas Ascensionis Domini, nist aliter notetur.\n\nY. Gavísi sunt discípuli, alleluia. R. Viso Dómino, alleluia.\n\ne T.",
+ "chars": 2156,
+ "word_count": 334,
+ "mean_conf": 88.91,
+ "weak_pct": 8.08,
+ "weak_words": [
+  [
+   60.4,
+   "Tempus"
+  ],
+  [
+   36.1,
+   "'Tensa"
+  ],
+  [
+   50.9,
+   "SoLA"
+  ],
+  [
+   67.2,
+   "náufrago"
+  ],
+  [
+   0.0,
+   "secula."
+  ],
+  [
+   62.7,
+   "inimicis"
+  ],
+  [
+   54.6,
+   "K."
+  ],
+  [
+   53.5,
+   "IRISTUS"
+  ],
+  [
+   50.1,
+   "AE"
+  ],
+  [
+   66.2,
+   "non"
+  ],
+  [
+   52.0,
+   "ILLAE,"
+  ],
+  [
+   46.4,
+   "discipuli"
+  ],
+  [
+   56.5,
+   "CLARO"
+  ],
+  [
+   26.6,
+   "QuzsUMUS,"
+  ],
+  [
+   51.4,
+   "impetu"
+  ],
+  [
+   37.1,
+   "GLoRrA"
+  ],
+  [
+   31.2,
+   "mórtuis,"
+  ],
+  [
+   39.7,
+   "et"
+  ],
+  [
+   39.7,
+   "sancto"
+  ],
+  [
+   44.8,
+   "Spiritu,"
+  ],
+  [
+   0.0,
+   "secula."
+  ],
+  [
+   33.3,
+   "Istze"
+  ],
+  [
+   57.1,
+   "duce"
+  ],
+  [
+   0.0,
+   "Strophe"
+  ],
+  [
+   52.8,
+   "R."
+  ],
+  [
+   59.6,
+   "lelüia."
+  ],
+  [
+   0.0,
+   "e"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.07
+}

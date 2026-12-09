@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 944,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "$62 PER OCTAVAM S.\n\nHymnus.\nECUS morum, dux Minórum\nFrancíscus, tenens praemium,\nIn te vite datur vitæ,\nChriste Redémptor ómnium.\n\nPLAUDAT frater, regnat Pa-\n\nter\nConcivis cæli civibus :\nCedat fletus, psallat ccetus,\nExsultet caelum láudibus.\n\nDEMPrTUM solo, datum polo\nSignórum probant ópera :\nErgo vivit, nam adivit\nætérna Christi munera.\n\nPRO terrénis votis plenis\nRepórtat dona glóriæ :\n\nQuem decóras, quem honóras,\n, Summæ Deus cleméntiæ,\nHuwc sequántur, huic jungántur\nQui ex ægypto éxeunt :\nIn quo duce, clara luce\nVexílla Regis pródeunt.\nREGis signum ducem dignum\nInsignit manu, látere :\nLux accédit, nox recédit,\nJam lucis orto sidere,\n\nEsT dux fidus, clarum sidus,\nDucit, relucet, dévia\nDevitándo, demonstrándo\nBeáta nobis gáudia.\n\nMisNA gregem dux ad Re-\n\ngem,\nCollisor hostis cállidi :\nNos conducas et inducas\nAd cenam Agni próvidi.\nAmen.\nY. Ora pro nobis beáte Pater\nFrancisce. E. Ut digni efficiámur promjissiónibus Christi.\nAd Magnificat Ana. O Virum\nmirábilem in signis et prodigiis, languóres cum daemóniis\nquóshbet pelléntem! Dat aurem suis ávium praedicans silvéstrium verbis intendéntem.\n. P. N, FRANCISCI.\n\nO vitam laudábilem, qua fidem\nsic magnificat, sed et multos\nvivificat mórtuos defunctusi\nFrancisce nos cæléstium fac\nconsórtes cívium, quibus e\nconjunctus. ratio,\njEUS, qui Ecclésiam tuam\n-/ beáti Patris nostri Fran.\ncisci méritis, fetu novæ prolis\namplificas ; tribue nobis ex\nejus imitatióne terréna despi.\ncere, et cæléstium donérum\nsemper participatióne gaudc.\nre, Per.\n\nPER OCT. S. P. FRANCISCI.\nAd Memoriam in Laudibus\n\nAna. Sancte Francísce própe.\nra, veni Pater, accélera ad pó.\npulum, qui prémitur et téritur\nsub ónere, pálea, luto, látere :\net sepulto ZEgy ptio sub sábulo,\nnos libera, carnis exstincto\nvitio.\n\nW. Cor meum et caro mea.\nE. Exsultavérunt in Deum vivum.\n\nOratio Deus, qui Ecclésiam\n\ntuam,, ut supra in ij. Vesperis\nFesti. .\n\nAd Memoriam in Vesperis\nAfa. Salve sancte Pater, pàtriæ lux, forma Minórum, virtutis spéculum, recti via, Ha\ngula morum : carnis ab exsilio\nduc nos ad regna polórum.\n\nV. Ora pro nobis beáte Fater\nFrancísce. E. Ut digni efficiàmur promissiónibus Christi.\n\nOratio Deus, qui Ecclésiam\niuaàm., ut supra.\n\n* Si propter translationem,\ncontigerit fierí Officium de\nS. Francisco infra Octavam\nejusdem, Lectio iij. in Noctur-\n\nno erit sequens.",
+ "chars": 2311,
+ "word_count": 376,
+ "mean_conf": 88.24,
+ "weak_pct": 8.24,
+ "weak_words": [
+  [
+   48.9,
+   "caelum"
+  ],
+  [
+   23.5,
+   "DEMPrTUM"
+  ],
+  [
+   64.7,
+   "PRO"
+  ],
+  [
+   7.8,
+   "Huwc"
+  ],
+  [
+   45.7,
+   "ZEgypto"
+  ],
+  [
+   41.4,
+   "REGis"
+  ],
+  [
+   11.3,
+   "MisNA"
+  ],
+  [
+   51.3,
+   "Amen."
+  ],
+  [
+   37.3,
+   "E."
+  ],
+  [
+   63.9,
+   "promjissiónibus"
+  ],
+  [
+   55.7,
+   "daemóniis"
+  ],
+  [
+   39.2,
+   "quóshbet"
+  ],
+  [
+   0.0,
+   "praedicans"
+  ],
+  [
+   54.2,
+   "defünctusi"
+  ],
+  [
+   0.0,
+   "conjunctus."
+  ],
+  [
+   12.6,
+   "-/"
+  ],
+  [
+   69.4,
+   "Fran."
+  ],
+  [
+   54.0,
+   "despi."
+  ],
+  [
+   0.0,
+   "czeléstium"
+  ],
+  [
+   18.6,
+   "gaudc."
+  ],
+  [
+   53.7,
+   "FRANCISCI."
+  ],
+  [
+   43.8,
+   "Francísce"
+  ],
+  [
+   39.9,
+   "pó."
+  ],
+  [
+   57.9,
+   "ZEgy"
+  ],
+  [
+   57.9,
+   "ptio"
+  ],
+  [
+   59.0,
+   "W."
+  ],
+  [
+   0.0,
+   "Afa."
+  ],
+  [
+   50.6,
+   "E."
+  ],
+  [
+   48.7,
+   "efficià-"
+  ],
+  [
+   24.0,
+   "iuaàm.,"
+  ],
+  [
+   66.0,
+   "*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 1239,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "MÀ\nCOMMUNE UNIUS VIKGI?\n\np Memoriam unius vel\n\nplurium Martyrum, aut\nunius vel plurium Confessorum Tempore Paschali dicatur in primis Vesperis Ana\nFiliae Jerusalem., in Laudibus\nAna Lux perpétua, in secundis Vesperis Ana [n civitáte\nDómini. Versiculus vero desumatur ex Communi alterius\nTemporis, addito Alleluia.\n* Quod si contingat eoden\ndie fieri Officium de uno vel\npluribus Martyribus, aut de\n\nCOMMUNE UN\n\nTEMPORE\nAD I. VESPERAS.\n\nOmnia ut in Communi unius\nVirginis alterius Temporis,\naddito suis locis Alletuia.\n\nIn E. Regnum mundi., post\nGlória Patri. omissa resumptione In quem crédidi. statim dicatur Alleluia.\n\nAD MATUTINUM.\n\nInvitatorium, Agnum sponsum Virginum * Venite adorémus Dóminum Jesum Christum, alleluia.\n\nHymnus Virginis Proles., dc\nCommuni unius Virginis alterius Teniporis.\n\nIN NOCTURNO,\n.Super Psalmos (nisi de una |.\nVirgine Ordinis Predicatorum |,\nfiat Officium) sola Ana. Ve-|.\nniénte Sponso, prudens Virgo\npreparáta introivit cum eo ad |,\nnuptias, alleluia,\n\nIres Psalmi et V. (nisi de una\nVirgine Ordinis Prædicatorum |:\n\nfiat Officium) de Comnumi|:\nNIS TEMPORE PASCHALI, 125*\n\nuno Confessore, et fieri Memoriam de alio vel aliis Martyribus, aut de alio Confessore, ad\nMagnificat et ad Benedictus\ndicantur Ántiphonæ de Communi Temporis Paschalis; ad\nMemoriam vero dicantur Antiphonæ de Communi alterius\nTemporis, cum Alleluia,\n\n\" ÀÁd Memoriam de Cruce, si\noccurrerit, Antiphona, Y. et\nOratio in Vesperis, ut pág. 129.,\nin Laudibus ut pag. 23. notatum est.\n\n(IUS VIRGINIS\n\nPASCHALI,\n\nunius Virginisalterius l'emporis secundum ordinem Nocturnorum, scilicet Dominica, Feria secunda et Feria quinta ex\nprimo Nocturno; Feria tertia\net Feria sexta ex secundo Nocturno; Feria quarta et Sab- :\nbato ex tertio Nocturno.\n\n(In festo unius Virginis Ordinis Praedicatorum dicantur super Psalmos tres Antiphonæ,\nvel propriæ, si habentur, vel\nex primo Nocturno de Communi unius Virginis alterius\nTemporis, addito singulis Antiphonis Alleluia. Psalmi vero\ntres ex primo etiam Nocturno\nejusdem Communis accipiantur. Post tertiam Antiphonam\ndicatur V. Diffusa est grátia.\ncum Alleluia.)\n\nAnte Lectiones Benedictiones\ndentur secundum ordinem\nNocturnorum.\n\n* Si de Virgine Martyre fiat\nOfficium, tria Responsoria ex\nCommuni unius Virginis Mar-\n\ni",
+ "chars": 2255,
+ "word_count": 357,
+ "mean_conf": 89.33,
+ "weak_pct": 8.12,
+ "weak_words": [
+  [
+   0.0,
+   "MÀ"
+  ],
+  [
+   59.9,
+   "VIKGI?"
+  ],
+  [
+   67.0,
+   "Martyrum,"
+  ],
+  [
+   12.6,
+   "Filiae"
+  ],
+  [
+   31.7,
+   "Jerusalem.,"
+  ],
+  [
+   66.4,
+   "perpétua,"
+  ],
+  [
+   42.6,
+   "Temporis,"
+  ],
+  [
+   68.5,
+   "de"
+  ],
+  [
+   14.0,
+   "ptione"
+  ],
+  [
+   54.8,
+   "alleluia."
+  ],
+  [
+   65.8,
+   "dc"
+  ],
+  [
+   0.0,
+   "Predicatorum"
+  ],
+  [
+   43.3,
+   "Ve-|."
+  ],
+  [
+   68.6,
+   "niénte"
+  ],
+  [
+   66.6,
+   "|,"
+  ],
+  [
+   29.6,
+   "Comnumi|:"
+  ],
+  [
+   61.3,
+   "PASCHALI,"
+  ],
+  [
+   43.0,
+   "\""
+  ],
+  [
+   19.2,
+   "ÀÁd"
+  ],
+  [
+   60.6,
+   "Y."
+  ],
+  [
+   0.0,
+   "Vesperis,"
+  ],
+  [
+   0.0,
+   "ut"
+  ],
+  [
+   56.2,
+   "(IUS"
+  ],
+  [
+   67.8,
+   "ris"
+  ],
+  [
+   66.3,
+   "Antiphonze,"
+  ],
+  [
+   32.0,
+   "proprize,"
+  ],
+  [
+   66.2,
+   "Allelüia."
+  ],
+  [
+   59.8,
+   "Alleluia.)"
+  ],
+  [
+   48.6,
+   "i"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

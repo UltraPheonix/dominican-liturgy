@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 333,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "o\n\nIN EPIPHANI\n\n^GLoR1A tibi Dómine,\nuiapparuisti hódie, —\n\nCum Patre et sancto Spiritu,\n\nJn sempitérna secula. Amen.\n\n« Hzc Stropha Glória tibi |:\nDómine, qui apparuísti. dica-\ntur in fine omnium H ymnorum\neiusdem metri, etiam de Sanctis per Octavam Epiphaniæ,\nnisi aliter notetur.\n\ny. Reges Tharsis et insulae\nmunera ófferent. &.Reges Arabum et Saba dona adducent.\n\nAd Magnificat Ana. Magi vidéntes stellam dixérunt ad ínvicem : Hoc signum magni\nRegis est : eámus, et inquirámus eum, et offerámus ei munera, aurum, thus et myrrham,\nalleluia. Oratio.\nCoon nostra, quaesumus\n\nDómine, venturæ festivitátis splendor illustret : quo\nmundi hujus ténebris carére\nvaleámus, et perveniámus ad\npátriam claritátis aetérnæ. Per.\n\nAD COMPLETORIUM.\n\nSuper Psalmos Ana. Lux de.\nluce apparuisti Christe, cui\nMagi munera ófferunt, alleluia, alleluia, alleluia.\n\nAd Nunc dimittis Ara. Alleluia, Omnes de Saba vénient,\nalleluia : aurum et thus deferéntes, alleluia, alleluia.\n\n1 Pradictzte Antiphonae dicantur quotidie in Completorio\nusque ad diem Octavam Epi\nphanizeinclusive, etiamin festis\nSanctorum, nisi aliter notetur.\n\nAD MATUTINUM.\n\nNon dicatur Invitatorium,\nneque Hymnus, sed statim\npost Dómine lábia mea apéries. et Deus in adjutórium.\nlA. DOMINI. 247\n\nIN I. NOCTURNO.\nPsalmus 28.\nFFERTE Dómino filii Dei : *\nafférte Dómino filios aríetum:\n\nAfférte Dómino glóriam et\nhonórem, t afférte Dómino\nglóriam nómini ejus : * adoràte Dóminum in átrio sancto\nejus.\n\nVox Dómini super aquas, $\nDeus majestátis intónuit : *\nDóminus super aquas multas.\n\nVox Dómini in virtute : *\nvox Dómini in magnificéntia.\n\nVox Dómini confringéntis\ncedros : * et confrínget Dóminus cedros Líbani :\n\nEt commínuet eas tamquam\nvítulum Libani : * et diléctus\nquemádmodum filius unicórnium.\n\nVox Dómini intercidéntis\nflammam ignis : * vox Dómini\nconcutiéntis desértum : * et\n! commovébit Dóminus desértum Cades.\n\nVox Dómini præparántis cervos, v et revelábit condénsa ; * et in templo ejus omnes\ndicent glóriam.\n\nDóminus diluvium inhabitáre\nfacit : * et sedébit Dóminus\nrex in aetérnum.\n\nDóminus virtutem pópulo suo\ndabit : * Dóminus benedicet\npópulo suo in pace. .\n\nAna. Afférte Dómino filii\nDei : adoráte Dóminum n\n\naula sancta ejus.\nPsalmus 45.\nrus noster refugium, et\n\nD virtus : * adjutor in tribulatiónibus, que invenérunt nos\nnimis.",
+ "chars": 2299,
+ "word_count": 381,
+ "mean_conf": 88.7,
+ "weak_pct": 8.92,
+ "weak_words": [
+  [
+   0.0,
+   "o"
+  ],
+  [
+   15.7,
+   "^GLoR1A"
+  ],
+  [
+   49.3,
+   "secula."
+  ],
+  [
+   54.3,
+   "Hzc"
+  ],
+  [
+   58.0,
+   "|:"
+  ],
+  [
+   51.3,
+   "Dómine,"
+  ],
+  [
+   54.1,
+   "H"
+  ],
+  [
+   54.1,
+   "ymnorum"
+  ],
+  [
+   2.9,
+   "&.Reges"
+  ],
+  [
+   46.0,
+   "addücent."
+  ],
+  [
+   45.0,
+   "Coon"
+  ],
+  [
+   53.8,
+   "ventürz"
+  ],
+  [
+   42.1,
+   "allelüia"
+  ],
+  [
+   1.1,
+   "allelüia,"
+  ],
+  [
+   50.2,
+   "alleluia."
+  ],
+  [
+   36.4,
+   "Pradictzte"
+  ],
+  [
+   0.0,
+   "Antiphonae"
+  ],
+  [
+   57.2,
+   "Epi"
+  ],
+  [
+   68.8,
+   "lábia"
+  ],
+  [
+   51.4,
+   "lA."
+  ],
+  [
+   67.1,
+   "tum:"
+  ],
+  [
+   52.8,
+   ":"
+  ],
+  [
+   52.8,
+   "*"
+  ],
+  [
+   63.2,
+   "adorà-"
+  ],
+  [
+   59.2,
+   ":"
+  ],
+  [
+   0.0,
+   "Libani"
+  ],
+  [
+   59.5,
+   "!"
+  ],
+  [
+   59.5,
+   "commovébit"
+  ],
+  [
+   42.2,
+   "przeparántis"
+  ],
+  [
+   63.9,
+   "v"
+  ],
+  [
+   44.3,
+   ":"
+  ],
+  [
+   68.5,
+   "aetérnum."
+  ],
+  [
+   68.6,
+   ":"
+  ],
+  [
+   34.1,
+   "que"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

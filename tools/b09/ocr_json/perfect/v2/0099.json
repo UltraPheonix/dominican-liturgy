@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 99,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "DOMINICA A\n\nDOMINICIS AB. OCT, EPIPHAN.\nAD QUADRAGESIMAM\nET AE OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAnte Laudes Y. Excélsus super omnes gentes Dóminus.\nE. Et super cælos glória ejus.\n\nA DOMINICA I.QUADRAGESIM E\nAD DOMINICAM IN PASSIONE :\n\nAnte Laudes y. In mánibus portábunt te, ky. Ne forte\nofféndas ad lápidem pedem\ntuum.\n\nDOMINICIS IN PASSIONE\nET IN RAMIS PALMARUM :\n\nAnte Laudesy. Inténdeánimze\nmeæ, et libera eam. Ty, Propter inimicos meos éripe me.\n\nDOMINICIS ET FEKIHS\nTEMPORE RESURRECTIONIS :\n\nAnte Laudes W, In. Resurrectióne tua Christe, alleluia.\nNK. Caeli et terra læténtur, alleluia.\n\nDOMINICA AD LAUDES,\n\nDicto Y. ante Laudes pro\n\nTempore, ut supra, vel ut suo\nloco notatur, statim dicitur :\n. Y. Deus in adjutórium meum\ninténde. ly. Dómine ad adjuvándum me festina, Glória Patri, et Filio, et Spiritui sancto.\nSicut erat in principio, et nunc,\net semper, et in sæcula saeculórum. Amen. Alleluia.\n\n* InfraSeptuagesimam,omisso Alleláia., dicitur : Laus\ntibi Dómine, Rex ætérnae glóriae.\n\n7 Dominica j. post Octavaui\nEpiphaniæ et deinceps usque\n\nad Septuagesimam; Dominica\nj. post Octavam Trinitatis et\ndeinceps usque ad Adventum;\nitem quatuor Dominicis proximis post Octavam Pascha,\nquando de simplici Dominica\nagitur, dicitur super Psalmos\nLaudum una tantum Antiphona, ut infra post ultimum Psalmun notatum est. Aliis Dominicis dicuntur quinque Antiphonæ propriæ,\n\n* Sequentes Psalmi dicuntur\nad Laudes in Dominicis diebus\n(praeterquam infraSeptuagesimam). Item dicuntur in omni\nFesto sive novem sive trium\nLectionum (non tamen in Cena\nDomini nec in die Animarum). Dicuntur etiam infra\nquascumque Octavas, si de\nOctava fiat Officium; in Officiis Votivis per hebdomadam;\nin Vigiliis Nativitatis et Epiphaniæ Domini et in Ferialibus\ndiebus Tempore Paschali.\n\nPsalmus 92.\n\nOMINUS regnávit, decórem\nD indutus est : * indutus est\nDóminus fortitudinem, et præcinxit sc.\n\nEtenim firmávit orbem terræ, * qui non commovébitur.\n\nParáta sedes tua ex tunc : * a\nsceciulo tu es,\n\nElevavérunt flámina Dómine : * elevavérunt flumina vocem suam.\n\nElevavérunt flumina fluctus\nsuos, * a vócibus aquárum\n\nmultárum.\n\nMirábiles elatiónes maris, *\nmirábilis in aitis Dóminus.\n\nTestimónia tua credibília facta sunt nimis : * domum tuam\ndecet sanctitádo Dómine in\nlongitudinem dicrum.",
+ "chars": 2270,
+ "word_count": 375,
+ "mean_conf": 88.5,
+ "weak_pct": 8.8,
+ "weak_words": [
+  [
+   60.8,
+   "AE"
+  ],
+  [
+   39.2,
+   "E."
+  ],
+  [
+   36.6,
+   "I.QUADRAGESIM"
+  ],
+  [
+   38.1,
+   "E"
+  ],
+  [
+   59.3,
+   "ky."
+  ],
+  [
+   43.7,
+   "Laudesy."
+  ],
+  [
+   51.6,
+   "Ty,"
+  ],
+  [
+   62.6,
+   "inimicos"
+  ],
+  [
+   43.5,
+   "FEKIHS"
+  ],
+  [
+   23.6,
+   "NK."
+  ],
+  [
+   26.1,
+   "Caeli"
+  ],
+  [
+   58.4,
+   "Y."
+  ],
+  [
+   63.7,
+   "ly."
+  ],
+  [
+   0.0,
+   "festina,"
+  ],
+  [
+   18.3,
+   "saeculó-"
+  ],
+  [
+   27.3,
+   "Alleláia.,"
+  ],
+  [
+   31.9,
+   "zetérnae"
+  ],
+  [
+   62.3,
+   "7"
+  ],
+  [
+   39.9,
+   "Octavaui"
+  ],
+  [
+   45.3,
+   "AD"
+  ],
+  [
+   31.1,
+   ","
+  ],
+  [
+   41.9,
+   "j."
+  ],
+  [
+   49.4,
+   "Pascha,"
+  ],
+  [
+   26.8,
+   "trium"
+  ],
+  [
+   67.6,
+   "phanize"
+  ],
+  [
+   59.2,
+   "cinxit"
+  ],
+  [
+   58.8,
+   "commovébitur."
+  ],
+  [
+   36.3,
+   "sceciulo"
+  ],
+  [
+   48.8,
+   "flümina"
+  ],
+  [
+   64.2,
+   "aquárum"
+  ],
+  [
+   59.7,
+   "mirábilis"
+  ],
+  [
+   19.3,
+   "Dómine"
+  ],
+  [
+   49.3,
+   "dicrum."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 90,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "8 DOMINICA 4D\n\nQuóniam ecce peccatóres intendérunt arcum, * paravérunt\nsagíttas suas in pharetra, * ut\nsagittent in obscuro rectos\ncorde.\n\nQuóniam quæ perfecisti, destruxérunt : * justus autem\nquid fecit?\n\nDóminus in templo sancto\nsuo, * Dóminus in cælo sedes\nejus :\n\nOculi ejus in páuperem respíciunt : * pálpebræ ejus intérrogant filios hóminum.\n\nDóminus intérrogat justum\net impium : * qui autem diligit iniquitátem, odit ánimam\nsuam.\n\nPluet super peccatóres làáqueos : * ignis, et sulphur, et\nspiritus procellárum pars cálicis eórum.\n\nQuóniam justus Dóminus et\njustiítias diléxit : * æquitátem\nvidit vultus ejus. Glória...\n\nA DOMINICA I. POST OCTAVAM\nEPIPHANI/E AD DOMINICAM\nIN PASSIONE :\n\nSuper Psalmos Ana. Dómine\nDeus meus in te sperávi.\n\nA DOMINICA !. POST OCTAVAM\nTRINITATIS AD ADVENTUM :\nSuper Psalmos Ana. Juste\nDeus, judex fortis, patiénsque,\nbenignus, in te sperántes muni\nmiserándo fidéles.\n\nPsalmus 11.\n\nQUU me fac Dómine,\n\nquóniam defécit sanctus : *\nquóniam diminutæ sunt veritátes a filiis hóminum.\n\nVana locuti sunt unusquísque ad próximum suum : *\nlábia dolósa, in corde et corde\nlocuti sunt.\n\nDispérdat Dóminus univérsa\nMANTUTINUM.\n\nlábia dolósa, * et linguam\nmagníloquam.\n\nQui dixérunt : Linguam nostram magnificábimus, * lábia\nnostra a nobis sunt, * quis noster Dóminus est?\n\nPropter misériam ínopum, et\ngémitum páuperum * nunc\nexsurgam, dicit Dóminus,\n\nPonam in salutári : * fiduciáliter agam in eo.\n\nElóquia Dómini, elóquia casta : * argéntum igne examinátum, probátum terrae purgátum séptuplum.\n\nTu Dómine servábis nos : et\ncustódies nos * a generatióne\nhac in aetérnum.\n\nIn circuitu ímpii ámbulant :*\nsecundum  altitudinem tuam\nmultiplicásti filios hóminum.\n\nPsalmus 12.\nsoQuEQUO Dómine obliviscerismein finem?* Usque-\n\nquo avértis fáciem tuam a me?\n\nQuámdiu ponam consilia in\nánima mea, * dolórem in corde\nmeo per diem? \"\n\nUsquequo exaltábitur inimicus meus super me?* réspice,et\nexáudi me Dómine Deus meus.\n\nIllámina óculos meos ne unquam obdórmiam in morte : R\nnequándo dicat inimicus meus:\nPræválui advérsus eum.\n\nQui tríbulant me, exsultábunt\nsi motus fuero : * ego autem\nin misericórdia tua speravi.\nExsultábit cor meum in salutári tuo: * cantábo Dómino qui\nbona tríbuit mihi : * et psalam nómini Dómini altíssim!.\n\nPsalmus 3.\n\nIXiT | insípiens in corde\nsuo : * Non est Deus. ,\n\nCorrupti sunt, et abominábi-\n\nles facti sunt in studiis Suis :\nDE.",
+ "chars": 2378,
+ "word_count": 399,
+ "mean_conf": 89.77,
+ "weak_pct": 7.27,
+ "weak_words": [
+  [
+   66.8,
+   "4D"
+  ],
+  [
+   30.0,
+   "sagíttas"
+  ],
+  [
+   68.8,
+   "obscüro"
+  ],
+  [
+   52.4,
+   "quae"
+  ],
+  [
+   65.9,
+   "spíciunt"
+  ],
+  [
+   51.9,
+   "dili-"
+  ],
+  [
+   40.7,
+   "làá-"
+  ],
+  [
+   59.9,
+   "spiritus"
+  ],
+  [
+   36.8,
+   "justiítias"
+  ],
+  [
+   67.9,
+   "11."
+  ],
+  [
+   0.0,
+   "QUU"
+  ],
+  [
+   65.5,
+   "diminütze"
+  ],
+  [
+   19.2,
+   "filiis"
+  ],
+  [
+   30.9,
+   "MANTUTINUM."
+  ],
+  [
+   53.6,
+   "ímpii"
+  ],
+  [
+   51.2,
+   "soQuEQUO"
+  ],
+  [
+   58.1,
+   "\""
+  ],
+  [
+   69.8,
+   "me?*"
+  ],
+  [
+   69.8,
+   "réspice,et"
+  ],
+  [
+   36.8,
+   "Illámina"
+  ],
+  [
+   65.1,
+   "speravi."
+  ],
+  [
+   69.2,
+   "€"
+  ],
+  [
+   67.6,
+   ":"
+  ],
+  [
+   36.8,
+   "psa-"
+  ],
+  [
+   0.0,
+   "altíssim!."
+  ],
+  [
+   42.4,
+   "IXiT"
+  ],
+  [
+   38.1,
+   "|"
+  ],
+  [
+   55.4,
+   "Suis"
+  ],
+  [
+   47.3,
+   "DE."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

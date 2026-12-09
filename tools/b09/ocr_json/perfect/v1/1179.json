@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1179,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "DIE XX. APRILIS. S. AGNETI\n\n^ ETATE vernans ténera,\nMorum senécta praedita,\nServire malens humilis,\n[nvíta praeest céteris.\n\nORANS in altum tóllitur,\nFlorére terra cérnitur,\nGuttzeque roris cándidi\nDecus redándant pállii.\n\nLAVACRA tangens bálnei,\nFontem dedit remédii :\nFluénta fundit ólei,\n\nGaudent medéla lánguidi.\n\nPRECAMUR,Auctorómnium,\nPerénne dona gáudium :\n\nDa Virginis suffrágiis\nSponsi fruámur nuptiis.\n\nSir laus honórque Dómino,\nQui jura mortis subruit,\nDignísque vitae mérito\nRegni corónam tribuit. Amen.\n\nIN NOCTURNO.\n\nAna, Senílem gerens ánimum, novénnis fugit szaculum : vestígia premens Dominici, virtutc fulsit multiplici,\nalleluia. Psalmi primi Nocturni\nde Coninuni unius Virginis,\npag. 88*.\n\nAna. Ut vita Jesu manifestarétur in carne sua, mortificatiónem ejus jugiter Agnes in\nse circumtulit, alleluia.\n\nAna. Collem purgat luxuriæ,\ne dicat pudicitiæ : sedem déstruit daemonis, templum cónstruit Virginis, alleluia.\n\nY. Diffusa est grátia in lábiis\ntuis, alleluia. E. Proptérea\nbenedixit te Deus in ætérnum,\nalleluia.\n\nT Benedictiones secundum\nordinem Nocturnorum, scilicet\nDominica, Feria secunda et\nFeria quinta Benedictio Bene-\n\nIctióne perpétua. cum ceteris\nduabus; Feria tertia et Feria\n\nSexta Benedictio Deus Pater\n—— M—\n\nomní 'otens. cum ceteris duabus; erià quarta et Sabbato\nBenedictio Ille nos benedícat.\ncum ceteris duabus.\n\nDe libro Apocalypsis beáti\n. Joánnis Apóstoli.\n\nLectio j. Cap. 14.\n\nT vidi : et ecce Agnus sta-\n\nbat supra montem Sion, et\ncum eo centum quadraginta\nquátuor míllia habéntes nomen\nejus, et nomen Patris ejus scriptum in fróntibus suis. Et nemo póterat dícere cánticum,\nnisi illa centum quadraginta\nquátuor millia, qui empti sunt\nde terra. Hi sunt, qui cum muliéribus non sunt coinquináti :\nvírgines enim sunt. Hi sequuntur Agnum quocumque\nierit.\n\nH. j. Agnes devóta Dei fámula precabátur in conspéctu\nDómini die ac nocte, * Corpusque suum jejuniis affligébat\nassidue, alleluia, Y. Angelus\nautem Dómini Panem Angelórum ministrábat ei. — Corpusque.\n\n(Ex beato Raymundo Capuano, et utroque Brevi Clementis VIII. anno 1594.\n1. Octobris, et anno r6or.\n23. Februarii emanato.)\n\nLectio ij.\ncNETIS de Monte .Poli-\n\nA tiáno, Ordinis sancti Domínici, Vírginis integérrimæ\nnativitátem faces divinitus accénse in cubículo matris illustrárunt. Claustrále institutum ampléxa est nono ætátis\nanno : et quintumdécimum\nnecdum egréssa, Summi Pontíficis jussu, moniálibus invíta\npraeficitur. Ejus léctulus nuda\nhumus, cervical saxum fuit :",
+ "chars": 2471,
+ "word_count": 385,
+ "mean_conf": 90.05,
+ "weak_pct": 7.53,
+ "weak_words": [
+  [
+   51.0,
+   "^"
+  ],
+  [
+   58.8,
+   "ETATE"
+  ],
+  [
+   30.7,
+   "praedita,"
+  ],
+  [
+   63.8,
+   "cérnitur,"
+  ],
+  [
+   43.3,
+   "gáudium"
+  ],
+  [
+   58.3,
+   "fruámur"
+  ],
+  [
+   65.2,
+   "Dignísque"
+  ],
+  [
+   61.8,
+   "Ana,"
+  ],
+  [
+   46.9,
+   "szacu-"
+  ],
+  [
+   55.7,
+   "multiplici,"
+  ],
+  [
+   23.2,
+   "Coninuni"
+  ],
+  [
+   58.7,
+   "luxürize,"
+  ],
+  [
+   68.7,
+   "e"
+  ],
+  [
+   67.2,
+   "pudicitize"
+  ],
+  [
+   63.5,
+   "lábiis"
+  ],
+  [
+   44.9,
+   "allelüia."
+  ],
+  [
+   40.8,
+   "E."
+  ],
+  [
+   67.0,
+   "T"
+  ],
+  [
+   67.5,
+   "Sexta"
+  ],
+  [
+   46.5,
+   "——"
+  ],
+  [
+   28.3,
+   "M—"
+  ],
+  [
+   63.9,
+   "erià"
+  ],
+  [
+   59.3,
+   "Sion,"
+  ],
+  [
+   59.3,
+   "et"
+  ],
+  [
+   42.6,
+   "vírgines"
+  ],
+  [
+   55.5,
+   "H."
+  ],
+  [
+   65.0,
+   "r6or."
+  ],
+  [
+   27.7,
+   ".Poli-"
+  ],
+  [
+   45.3,
+   "praeficitur."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

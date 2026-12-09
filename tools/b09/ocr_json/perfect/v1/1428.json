@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1428,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "122* COMMUNE UNIUS CONF\n\nPsalmus Dixit Dóminus. cum\nceteris de Communi plurimorum Martyrum alterius Temporis, pag. 62*. —\n\nCapitulum Sancti per fidem.,\nHymnus Sanctórum méritis. et\nY. Latámini in Dómino. ut\n\nCOM\nUNIUS CO]\nTEMPORE\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Iste\nSanctus digne in memóriam\nvértitur hóminum, qui ad gáudium tránsiit angelórum, alleluia.\n\nCapitulum. Eccli. 45.\n\nILECTUS Deo, et homíniD bus, cujus memória in benedictióne est : símilem illum\nfecit in glória sanctórum.\n\nE. De ore prudéntis procédit\nmel, alleluia : dulcédo mellis\nest lingua ejus, alleluia : * Fa--\nvus distíllans lábia ejus, Alleluia, alleluia. Y. Sapiéntia requiéscit in corde ejus, et prudéntia in sermóne oris illíus.\n—  Favus distíllans. Glória.\nAllcluia, alleluia.\n\nHymnus.\nI STE Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per\norbem,\nHódie lætus méruit secréta\n\nScándere cæli.\n\nQui pius, prudens, humilis,\n\npudícus,\nSóbrius, castus fuit et quiétus,\nVita dum praesens vegetávit\nejus.\nCórporis artus.\n'\"SSSORIS TEMPORE PASCHALI\n\n. . CN uo-— 7 9\n\nin j. Vesperis, pag. I19* «\npag. 120*.\n\nAd Magnificat Ana. In civi\n\ntáte Dóminiclaresonant jupite;\n,| órgana Sanctórum : ibi Angeli\n\net Archángeli hymnum decig.\n\ntant ante thronum Dci, alleliia.\n\nMUNE\nj\nNFESSORIS\nPASCHALI.\nOr sacrum cujus méritum\nfrequénter\nMembra languéntum modo\nsanitáti,\nQuólibet morbo fuerint gra.\nváta,\nRestituuntur.\n\nUNDE nunc noster chorus\nin honórem\n\nIpsius hymnum canit hunc li-\n\nbénter :\n\nUt piis ejus précibus juvémur,\n\nOmne per ævum.\nSiT salus illi, decus atque\nvirtus,\nQui supra cæli résidens cacumen\nTótius mundi máchinam gubérnat.\nTrinus et unus. Amen.\n\n*$ Si in aliquo die celebretur\nOfficium alicujus Confessoris,\net non sit natalis ipsius, præfatus Hymnus ita inchoetur :\n\nSTE Conféssor Dómini sacrátus\nSóbrius, castus fuit et quictus,\nVita dum praesens vegetávit\nejus\nCórporis artus. —\nOB sacrum cujus méritum...\n\nY. Amávit eum Dóminus et\nornávit eum, alleluia. hj. Stolam glóriæ índuit eum, alleluia.\n\n—M",
+ "chars": 1990,
+ "word_count": 321,
+ "mean_conf": 87.98,
+ "weak_pct": 9.97,
+ "weak_words": [
+  [
+   64.9,
+   "—"
+  ],
+  [
+   64.5,
+   "E."
+  ],
+  [
+   16.8,
+   "allelüia"
+  ],
+  [
+   57.5,
+   "Fa--"
+  ],
+  [
+   64.7,
+   "quiétus,"
+  ],
+  [
+   36.9,
+   "praesens"
+  ],
+  [
+   10.9,
+   "."
+  ],
+  [
+   38.6,
+   "."
+  ],
+  [
+   31.6,
+   "uo-—"
+  ],
+  [
+   37.1,
+   "7"
+  ],
+  [
+   59.3,
+   "9"
+  ],
+  [
+   50.9,
+   "I19*"
+  ],
+  [
+   59.5,
+   "«"
+  ],
+  [
+   18.8,
+   "|"
+  ],
+  [
+   18.8,
+   "pag."
+  ],
+  [
+   54.6,
+   "civi"
+  ],
+  [
+   44.7,
+   "Dóminiclaresonant"
+  ],
+  [
+   42.8,
+   "jüpite;"
+  ],
+  [
+   47.2,
+   ",|"
+  ],
+  [
+   0.0,
+   "decig."
+  ],
+  [
+   61.3,
+   "Dci,"
+  ],
+  [
+   9.9,
+   "alleliia."
+  ],
+  [
+   29.8,
+   "—————"
+  ],
+  [
+   41.9,
+   "j"
+  ],
+  [
+   67.3,
+   "cacü-"
+  ],
+  [
+   40.1,
+   "*$"
+  ],
+  [
+   53.8,
+   "praesens"
+  ],
+  [
+   53.0,
+   "OB"
+  ],
+  [
+   35.6,
+   "hj."
+  ],
+  [
+   47.2,
+   "eum,"
+  ],
+  [
+   47.2,
+   "alleluia."
+  ],
+  [
+   64.6,
+   "—M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.78
+}

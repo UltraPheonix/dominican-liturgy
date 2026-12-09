@@ -1,0 +1,84 @@
+{
+ "volume": 2,
+ "pdf_page": 85,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DOMINICA AD\n\nS1 rénuis, quis tríbuet?\nIndulge, quia potens cs :\nTe corde rogáre mundo\nFac nos, precámur Dómine.\nERGO nuncaccépta nostrum,\nQui sacrásti jejunium :\nQuo mystice Paschália\nCapiámus sacraménta.\nSUMMA nobis hoc cónferat\nIn Deitáte Trínitas,\nIn qua gloriátur unus\nPer cuncta sæcula Deus.\nAmen.\n\nDOMINICIS IN PASSIONE\nET IN RAMIS PALMARUM :\n\nHymnus.\nper lingua gloriósi\nPrælium certáminis,\nEt super crucis trophaeum\nDic triumphum nóbilem,\nQuáliter Redémptor orbis\nImmolátus vícerit.\n\nDE paréntis protoplásti\nFraude Factor cóndolens,\nQuando pomi noxiális\nMorsu in mortem córruit,\nIpse lignum tunc notávit\nDamna ligni ut sólveret.\n\nHoc opus nostræ salutis\nOrdo depopóscerat,\nMultifórmis proditóris\nArs ut artem fálleret,\n\nEt medélam ferret inde\nHostis unde lezeserat.\n\nQUANDO venit ergo sacri\nPlenitudo témporis,\nMissus est ab arce Patris\nNatus orbis Cónditor,\n\nAc de ventre virgináli\nCaro factus pródiit.\n\nVAGi'T infans inter arcta\nCónditus praesépia :\nMembra pannis involáta\nVirgo mater álligat,\n\nEt manus, pedésque et crura\nStricta cingit fáscia.\n! MATUTINUM. 3\n\nGLORIA et honor Deo\nUsquequáque altíssimo,\nUna Patri, Filióque\nInclyto Paráclito,\n\nCui laus est et potéstas\nPer cetérna sæcula.\nAmen.\n\nDOMINICA IN ALBIS\nET QUATUOR DOMINICIS\nPROXIME SEQUENTIBUS :\n\nHymnus.\n\nURORA lucis rutilat,\n\nCælum láudibus íntonat,\nMundus exsultans jubilat,\nGemens inférnus ululat :\n\nCum Rex ille fortíssimus,\nMortis confráctis víribus,\nPede conciulcans tártara,\nSolvit a poena míseros.\n\nIrLE, qui clausus lápide\nCustoditur sub milite,\nTriumphans pompa nóbili\nVictor surgit de funere.\n\nSoLurIs jam gemítibus\nEt inférni dolóribus,\n\nQuia surréxit Dóminus\nRespléndens clamat Angelus.\n\nTRISTES erant Apóstoli\n\nDe nece sui Dómini,\nQuem poena mortis crudéli\nServi damnárant ímpii.\nQU/ESUMUS, Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\n'Tuum defénde pópulum.\n\nGLORiA tibi Dómine,\n\nQui surrexísti a mórtuis,\n\nCum Patre, et sancto Spiritu\n\nIn sempitérna sæcula.\nAmen.\n\n* Hoc signum gindicat flexionem in priori parte Versus.\nAsteriscus autem * indicat metrum seu pausam in medio\nVersus.",
+ "chars": 2087,
+ "word_count": 307,
+ "mean_conf": 90.2,
+ "weak_pct": 5.54,
+ "weak_words": [
+  [
+   67.1,
+   "nostrum,"
+  ],
+  [
+   24.7,
+   "per"
+  ],
+  [
+   38.0,
+   "Preelium"
+  ],
+  [
+   36.6,
+   "trophaeum"
+  ],
+  [
+   25.2,
+   "lezeserat."
+  ],
+  [
+   5.3,
+   "VAGi'T"
+  ],
+  [
+   52.8,
+   "praesépia"
+  ],
+  [
+   10.1,
+   "involáta"
+  ],
+  [
+   43.8,
+   "cetérna"
+  ],
+  [
+   1.5,
+   "Ceelum"
+  ],
+  [
+   53.6,
+   "Cum"
+  ],
+  [
+   65.3,
+   "conciülcans"
+  ],
+  [
+   42.6,
+   "IrLE,"
+  ],
+  [
+   60.8,
+   "SoLurIs"
+  ],
+  [
+   69.1,
+   "TRISTES"
+  ],
+  [
+   22.3,
+   "GLORiA"
+  ],
+  [
+   46.3,
+   "*"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.87
+}

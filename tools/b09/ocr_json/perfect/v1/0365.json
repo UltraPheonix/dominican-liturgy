@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 365,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "——PÓ\nIN INVENTIONE D. N. J. C,\n— LI\n\nLectio viij. ^\n\nvip est quod me quare- |.\n\nbátis? Duæ sunt in Chri-\nsto generatiónes : una est patérna, matérna áltera : patér-\n\nna illa divínior; matérna vero, |.\nuz in nostrum labórem usumque descéndit. Et ideo quæ\nsupra naturam, supra ætátem,\nsupra consuetudinem fiunt,\nnon humánis assignánda virtutibus, sed divínis referénda\nsunt potestátibus. Alibi eum\nad ministérium Mater impéllit : hic Mater arguitur; quia\nadhuc quæ humána sunt éxi-\n\nat.\n\n\"R. viij. Quid est quod me\nquerebátis? dixit Jesus ad\nParéntes suos. * Nesciebátis\nquia in his, quæ Patris mei\nsunt, opórtet me esse? X. Servíte Dómino in veritáte, et\ninquírite, ut faciátis quæ plácita sunt illi. — Nesciebátis.\nLectio ix.\n\nED cum hic duódecim de-\n\nscribátur annórum, illic discípulos habére dicátur, vides\nMatrem didicísse a Filio, ne\nexígeret a validióre ministérium, quæ stupébat in junióre\nmiráculum. Et venit Názareth : et erat subditus illis.\nQuid enim Magister virtutis,\nnisi officium pietátis impléret?\nEt mirámur, si Patri defert,\nqui subditur Matri? Non utique infirmitátis, sed pietátis\nista subjéctio est.\n\nNH. ix. Descéndit Jesus cum\nParéntibus, et venit Názareth :\net erat subditus illis. Et Mater\nejus conservábat ómnia verba\nhac in corde suo. * Et Jesus\nproficiébat sapiéntia, et ætáte,\n\net grátia apud Deum, et hómines. Y. Honóra patrem tuum,\net matrem tuam : sic praecéperat Dóminus Deus in Lege\nMóysi, et ita in Fílio suo exémplum nobis praebuit. — Et Jesus. Glória. Et Jesus.\n\nAnte Laudes Y. Deus deórum Dóminus locutus est.\nR. Et vocávit terram.\n\nAD LAUDES\nET PER HORAS ANTIPHONJZE.\n\n1. lIbant. Paréntes Jesu per\nomnes annos in Jerusalem, in\ndie solémni Pascha. Psalmus\nDóminus regnávit. cum ceteris, pag. 17.\n\n2. Cum redirent, remánsit\npuer Jesus in Jerusalem, et non\ncognovérunt Paréntes ejus.\n\n» Non inveniéntes Jesum,\nregréssi sunt in Jerusalem, rcquiréntes eum : et post tríduum\ninvenérunt illum in templo sedéntem in médio doctórum,audiéntem, et interrogántem eos.\n\n. Dixit Mater ejus ad illum :\nFili, quid fecísti nobis sic?\necce Pater tuus et ego doléntes quærebámus te.\n\ns. Descéndit Jesus cum eis,\net venit Názareth : et erat\nsubditus illis.\n\nCapitulum. Isaiæ $5.\nOmnes sitiéntes veníte ad\nO aquas : et qui non habétis\nargéntum, properáte, Émite,\net comédite : venite, émite\nabsque argénto, et absque ulla\n\ncommutatióne vinum et lac.\n\nHymnus.\nTOS fons sciéntiae,\n\nQua corda, Jesu, dirigis,\n,' Doctor supérno lumine\nDoctum supérbum judicans :",
+ "chars": 2475,
+ "word_count": 430,
+ "mean_conf": 89.53,
+ "weak_pct": 6.74,
+ "weak_words": [
+  [
+   0.0,
+   "——PÓ"
+  ],
+  [
+   41.1,
+   "—"
+  ],
+  [
+   50.1,
+   "LI"
+  ],
+  [
+   53.5,
+   "quare-"
+  ],
+  [
+   32.2,
+   "|."
+  ],
+  [
+   49.6,
+   "\"R."
+  ],
+  [
+   58.3,
+   "Jesus"
+  ],
+  [
+   26.4,
+   "quae"
+  ],
+  [
+   22.3,
+   "X."
+  ],
+  [
+   42.2,
+   "inquírite,"
+  ],
+  [
+   49.6,
+   "quee"
+  ],
+  [
+   69.5,
+   "quae"
+  ],
+  [
+   30.0,
+   "NH."
+  ],
+  [
+   37.3,
+   "zetáte,"
+  ],
+  [
+   37.8,
+   "ANTIPHONJZE."
+  ],
+  [
+   51.9,
+   "lIbant."
+  ],
+  [
+   67.3,
+   "remánsit"
+  ],
+  [
+   0.0,
+   "Jerusalem,"
+  ],
+  [
+   57.4,
+   "»"
+  ],
+  [
+   42.2,
+   "rc-"
+  ],
+  [
+   45.5,
+   ":"
+  ],
+  [
+   45.5,
+   "et"
+  ],
+  [
+   38.8,
+   "fecísti"
+  ],
+  [
+   51.9,
+   "quzerebámus"
+  ],
+  [
+   58.4,
+   "$5."
+  ],
+  [
+   30.7,
+   "venite,"
+  ],
+  [
+   54.0,
+   "TOS"
+  ],
+  [
+   53.0,
+   ",'"
+  ],
+  [
+   19.6,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.48
+}

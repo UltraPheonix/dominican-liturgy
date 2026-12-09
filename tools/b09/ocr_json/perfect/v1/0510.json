@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 510,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "424 FERIA 1V. MAJOI\n\nFERIA QUARTA.\nAD MATUTINUM.\n\nInvitatorium. Adorémus Dóminum, * Qui nos redémit per\nCrucem.\n\nHoc Invitatorium in fine\nPsalmi Venite exsultémus. bis\nex integro repetatur, praetermisso Glória Patri.\n\nHymnusPange lingua.,pag.3.\n\nIN NOCTURNO.\n\nPsalmi, Antiphonæ et Y'. ut\nin Psalterio, pagg. 73-80.\n\nAnte Lectiones dantur Benedictiones iij. Nocturni Ille nos\nbenedicat. etc.\n\nDe Jeremía Prophéta.\nLectio j. Cap. 26.\nUMQUE complésset Jeremías loquens ómnia, quæ\nprecéperat ei Dóminus ut\nloquerétur ad univérsum pópulum, apprehendérunt eum\nsacerdótes, et prophétæ, et\nomnis pópulus, dicens : Morte\nmoriátur. Quare prophetávit in\nnómine Dómini, dicens : Sicut\nSilo erit domus hæc : et urbs\nista desolábitur, eo quod non\nsit habitátor? Et congregátus\nest omnis pópulus advérsus\neremíam in domo Dómini.\nt audiérunt príncipes Juda\nverba hæc : et ascendérunt de\ndomo regis in domum Dómini,\net sedérunt in intróitu portæ\ndomus Dómini nova. Hæc\ndicit Dóminus Deus : Convertimini ad me, et salvi éritis.\nE. Deo grátias.\n\nj Dóminus mecum est\ntamquam bellátor fortis : proptérea persecuti sunt me, et\nintelligere non potuérunt :\nDómine probans renes et corda, * Tibi revelávi causam\nmeam. Y. Vidísti Dómine ini-\n\nRIS HEBDOMADA.\n\nquitátes eórum advérsum me:\njudica judícium meum. — Tibi\nrevelávi causam meam.\nSermo sancti Athanásii\nEpiscopi.\n(De Pass. et Cruce Domini,\n* veteri versione.)\nLectio ij.\n\nCu ómnia jam circa Pas.\nsiónem Dómini sic essent\nfacta, venit festinans ad locum,\nubi eratilli conscendénda crux:\nut chirógraphum,quod erat ad.\nvérsus nos, ab hóstibus abréptum affigeret cruci; ac spoliá.\ntos principátus potestatésque\nconfidénter traduceret ligno,\ntriumphum agens advérsus\nillas, osténdens ex ore leónis\nrevulsum hóminem, mox próprio sánguine rigans purgánsque terram. Hoc autem facturus exuébat vestiménta. Oportébat enim eum, qui reduceret\nhóminem in Paradísum, exuere\ntunicas, quas accéperat Adam,\ncum e Paradiso ejicerétur.\nPostquam enim  peccáverat,\nrestábat ut étiam morerétur.\nAccéperat autem tunicas pelliceas ex animántibus mórtuis\nfactas, signum mortificatiónis,\nquæ illi per peccátum accésse-\n\nrat. Tu autem.\n\nKR. ij. Dixérunt ímpii apud se\nnon recte cogitántes : Circumveniámus justum, quóniam\ncontrárius est opéribus nostris:\npromíttit se sciéntiam Dei habére, filium Dei se nóminat,\net gloriátur Patrem se habére\nDeum : videámus si sermónes\nejus veri sunt. Et si est verus\nfilius Dei, liberet illum de mà-\n\nnibus nostris : * Morte turpíssima condemnémus eum.\nY. Tamquam nugáces &Stlmáti sumus ab illo, et ábstinet\nA m ttt\n\nm\n\n-",
+ "chars": 2562,
+ "word_count": 405,
+ "mean_conf": 89.82,
+ "weak_pct": 6.42,
+ "weak_words": [
+  [
+   38.1,
+   "lingua.,pag.3."
+  ],
+  [
+   38.2,
+   "Antiphonze"
+  ],
+  [
+   43.3,
+   "nova."
+  ],
+  [
+   42.4,
+   "E."
+  ],
+  [
+   49.7,
+   "————"
+  ],
+  [
+   0.0,
+   "HEBDOMADA."
+  ],
+  [
+   69.9,
+   "me:"
+  ],
+  [
+   45.2,
+   "judica"
+  ],
+  [
+   2.4,
+   "Episcopi."
+  ],
+  [
+   66.8,
+   "conscendénda"
+  ],
+  [
+   66.8,
+   "crux:"
+  ],
+  [
+   62.4,
+   "triümphum"
+  ],
+  [
+   59.8,
+   "purgáns-"
+  ],
+  [
+   52.1,
+   "factü-"
+  ],
+  [
+   56.3,
+   "Paradiso"
+  ],
+  [
+   35.3,
+   "quee"
+  ],
+  [
+   56.4,
+   "accésse-"
+  ],
+  [
+   47.9,
+   "KR."
+  ],
+  [
+   56.3,
+   "veniámus"
+  ],
+  [
+   0.0,
+   "filium"
+  ],
+  [
+   52.9,
+   "liberet"
+  ],
+  [
+   65.3,
+   "píssima"
+  ],
+  [
+   15.4,
+   "&Stl-"
+  ],
+  [
+   52.2,
+   "A"
+  ],
+  [
+   39.3,
+   "m"
+  ],
+  [
+   37.7,
+   "ttt"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.48
+}

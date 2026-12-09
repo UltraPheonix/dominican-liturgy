@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 120,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "34 AD PR\n\nErue a frámea Deus ánimam ;\nmeam :* et de manu canis unicam meam.\n\nSalva me ex ore leónis : *et a\ncórnibus unicórnium humilitátem meam.\n\nNarrábo nomen tuum frátribus meis : * in médio ecclésiæ ,\nlaudábo te. '\n\nQui timétis Dóminum laudáte\neum:* univérsum semen Jacob\nglorificáte eum :\n\nTímeat eum omne semen\nIsrael : * quóniam non sprevit,\nneque despéxit deprecatiónem\npáuperis :\n\nNec avértit fáciem suam a\nme : * et cum clamárem ad\neum exaudívit me.\n\nApud te laus mea in ecclésia ,\nmagna : * vota mea reddam in\nconspéctu timéntium eum.\nEdent páuperes, et saturabuntur : * et laudábunt Dóminum qui requirunt eum : * vivent corda eórum in sæculum\nsceculi.\n\nReminiscéntur et converténtur ad Dóminum * univérsi\nfines terrae :\n\nEt adorábunt in conspéctu\nejus * univérsæ familiae géntium.\n\nQuóniam Dómini est regnum : * et ipse dominábitur\ngéntium.\n\nManducavérunt et adoravérunt omnes pingues terræ : *\nin conspéctuejus cadent omnes\nqui descéndunt in terram.\n\nEt ánima mea illi vivet : *\net semen meum sérviet ipsi.\n\nAnnuntiábitur Dómino generátio ventura : * et annuntiábunt cæli justítiam ejus pópulo qui nascétur, quem fecit\nDóminus.\n\nHic non dicitur Glória Patri.\nUMAM.\n\nPsalmus 22.\nOMINUS regit me, et nihil\nmihi déerit : * in loco páscuæ ibi me collocávit.\n\nSuper aquam refectiónis edu.\ncávit me : * ánimam meam\nconvértit.\n\n! Deduxit me super sémitas justítiae, * propter nomen suum.\n\nNam, et si ambulávero in\n\nmédio umbrae mortis, non ti-\n\nmébo mala : * quóniam tu\nmecum es.\n\nVirga tua, et báculus tuus, *\nipsa me consoláta sunt.\n\nParásti in conspéctu meo\n\nmensam, * advérsus eos, qui\ntribulant me.\n\nImpinguásti in óleo caput\nmeum : * et calix meus inébrians quam præclárus est!\n\n. Et misericórdia tua subsequétur me * ómnibus diébus vitæ\nmea:\n\nEt ut inhábitem in domo Dómini, * in longitudinem diérum.\n\nGlória Patri, et Fílio... Sicut\nerat.\n\nPsalmus 23.\n\nD9unv est terra, et plenitudo ejus : * orbis terrárum, et univérsi, qui hábitant\nin eo.\n\nQuia ipse super mária fundávit eum : * et super flumina\npraparávit eum.\n\nQuis ascéndet in montem\nDómini? * aut quis stabit in\nloco sancto ejus?\n\nInnocens mánibus et mundo\ncorde, * qui non accépit in\nvano ánimam suam, * nec jurávit in dolo próximo suo.\n\nHic accipiet benedictiónem a\nDómino : * et misericórdiam a\nDeo salutári suo.\n\n— e —",
+ "chars": 2292,
+ "word_count": 424,
+ "mean_conf": 91.02,
+ "weak_pct": 4.95,
+ "weak_words": [
+  [
+   61.0,
+   ";"
+  ],
+  [
+   38.6,
+   "meam."
+  ],
+  [
+   47.6,
+   "ecclésize"
+  ],
+  [
+   61.4,
+   "sceculi."
+  ],
+  [
+   59.1,
+   "familiae"
+  ],
+  [
+   54.4,
+   "dominábitur"
+  ],
+  [
+   38.5,
+   "géntium."
+  ],
+  [
+   4.2,
+   "UMAM."
+  ],
+  [
+   60.8,
+   "edu."
+  ],
+  [
+   36.8,
+   "!"
+  ],
+  [
+   21.5,
+   "umbrae"
+  ],
+  [
+   61.5,
+   "|ipsa"
+  ],
+  [
+   4.3,
+   "mea:"
+  ],
+  [
+   43.4,
+   "D9unv"
+  ],
+  [
+   34.7,
+   "praparávit"
+  ],
+  [
+   64.7,
+   ":"
+  ],
+  [
+   64.7,
+   "*"
+  ],
+  [
+   65.8,
+   "salutári"
+  ],
+  [
+   47.3,
+   "—"
+  ],
+  [
+   14.2,
+   "e"
+  ],
+  [
+   23.6,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

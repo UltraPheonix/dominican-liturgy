@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1050,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "964 DIE X. MARTII. DL.\n\nIN II. NOCTURNO.\nLectio iv.\nETRUS nóbili familia de Jeremía Panórmi natus, Bonóniam adoléscens missus est,\nut utríque Juri óperam daret.\nDoctorátus insignia in utráque\nfacultáte mox consecuturus,\ncæléstium amóre ductus, terréna cuncta despíciens, ea in\nurbe ingréssus est Ordinem\nFratrum  Prædicatórum. Patrem, id ægre feréntem sibique ácriter obsisténtem, magna ánimi constántia, sed fusis\npotissimum lácrimis et précibus ad Deum, tandem devicit.\nReligiósis exínde votis solémniter nuncupátis, ac theología divinarumque litterárum\nstudiis explétis, uni se devóvit\nproximórum  ætérnæ — saluti\nprocuránda, totusque fuit in\nsacris eórum confessiónibus\nexcipiéndis atque ministério\nverbi Dei. Quo sane in munere\nex ceo témpore diligéntius et\nfervéntius ccepit laboráre, quo\na sancto Vincéntio Ferrério,\nquem Bonóniæ tunc degéntem\nconvénerat, cértior efféctus\nfuit studium hoc suum Dómino veheménter esse probátum.\nLectio v.\n\nLLUD autem véritus ne, dum\náliis prædicáret, réprobus\nipse efficerétur, nunquam déstitit corpus suum castigáre\natque redígere in servitutem.\nZona quinque círculis férreis\ncompácta ita lumbos constrínxit, ut nec post ejus óbitum,\nnisi exsiccáto cadàvere, evélli.\ninde potuerit. Huic severióri\ncórporis castigatióni jejunia\náddidit, vigilias aliásque carnis maceratiónes. Adco in eo\nPETRI DE JEREMIA,.\n\n-. MÀ RR\nvigébat pro Jesu Christi amóre\npatiéndi ardor, ut se minus illi\naccéptum essc ingemíscere,\nsi vel ægritudine áliqua, vel\nærumnis áliis frequéntius non\ntentarétur. Réliquae item, quæ\nhóminem perfectiónem sectán.\ntem decent, virtutes in illo\nsingulári prorsus modo eni.\ntuérunt, ac prae céteris cultus\nassiduus reguláris disciplínæ,\nQuo factum est ut Saepius No.\nvitiórum institutióni prapósi.\ntus, illos ad omnem sanctimóniam informáverit, aliísque\nauctor fuerit ut monástice\nvitre institutum susciperent :\nquos inter mérito recensétur\nbeátus Joánnes Líccius, qui,\nPetro suadénte, Ordini nomen\ndedit.\n\nLectio vj.\n\nN conóbiis, quorum pru-\n\ndéntia summa nec minóri\nzelo praefecturam gessit, Régule  observántiam religio\nsámque vivéndi normam, sícubi collápsam invénit, restituere, ubi vero floréntem, tuéri\net amplificáre, non tam dictis\nquam benefáctis, sédulo curávit. Illius sanctitátis et doctrinæ fama Eugénius Quartus\npermótus, concílio cecuménico\na se Floréntiæ indícto, eum,\nut interésset, vocávit. In hoc\nvero concílio ita se gessit, ut\ndeínde in clerum Trinácriz\nunivérsum commíssum ei fuerit ab eódem Summo Pontífice\nárduum reformatiónis opus,\nquod tamen pro ánimi sul\nmodéstia nonnísi in Reguláres\nviros perficiéndum suscépit :\net ut erat mitíssimus, benigne\ncum ómnibus agens feliciter\nabsólvit. Post hæc in coenó-\n\nbium Panormitánum sanct\nRN d",
+ "chars": 2710,
+ "word_count": 401,
+ "mean_conf": 86.81,
+ "weak_pct": 10.47,
+ "weak_words": [
+  [
+   49.6,
+   "DL."
+  ],
+  [
+   9.1,
+   "potissimum"
+  ],
+  [
+   34.0,
+   "lácrimis"
+  ],
+  [
+   47.0,
+   " zetérnze"
+  ],
+  [
+   46.8,
+   "procuránda,"
+  ],
+  [
+   58.6,
+   "áliis"
+  ],
+  [
+   29.1,
+   "preedicáret,"
+  ],
+  [
+   31.3,
+   "cadàvere,"
+  ],
+  [
+   36.6,
+   "evélli."
+  ],
+  [
+   0.0,
+   "vigilias"
+  ],
+  [
+   29.9,
+   "JEREMIA,."
+  ],
+  [
+   63.7,
+   "MÀ"
+  ],
+  [
+   25.6,
+   "RR"
+  ],
+  [
+   44.4,
+   "ingemíscere,"
+  ],
+  [
+   64.7,
+   "vel"
+  ],
+  [
+   35.9,
+   "eerümnis"
+  ],
+  [
+   16.6,
+   "quae"
+  ],
+  [
+   67.6,
+   "eni."
+  ],
+  [
+   25.0,
+   "prae"
+  ],
+  [
+   1.1,
+   "assiduus"
+  ],
+  [
+   48.0,
+   "disciplínz,"
+  ],
+  [
+   47.6,
+   "Saepius"
+  ],
+  [
+   62.1,
+   "No."
+  ],
+  [
+   18.1,
+   "prapósi."
+  ],
+  [
+   16.6,
+   "vitre"
+  ],
+  [
+   37.2,
+   "susciperent"
+  ],
+  [
+   28.8,
+   "conóbiis,"
+  ],
+  [
+   51.6,
+   " observántiam"
+  ],
+  [
+   25.2,
+   "religio"
+  ],
+  [
+   42.2,
+   "normam,"
+  ],
+  [
+   50.9,
+   "tuéri"
+  ],
+  [
+   66.3,
+   "benefáctis,"
+  ],
+  [
+   63.9,
+   "Illius"
+  ],
+  [
+   52.8,
+   "nze"
+  ],
+  [
+   63.8,
+   "Floréntize"
+  ],
+  [
+   60.6,
+   "Trinácriz"
+  ],
+  [
+   64.0,
+   "reformatiónis"
+  ],
+  [
+   0.0,
+   "feliciter"
+  ],
+  [
+   34.6,
+   "coenó-"
+  ],
+  [
+   60.4,
+   "sanct"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

@@ -1,0 +1,104 @@
+{
+ "volume": 2,
+ "pdf_page": 111,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "AD PRi\n\nlur : * servus autem tuus exercebátur in  justificatiónibus\niuis.\n\nNam et testimónia tua meditátio mea est : * et consilium\nmeum justificatiónes tuae.\n\nAdhesit paviménto ánima|\nmea : * vivifica me secundum\nverbum tuum,\n\nVias meas enuntiávi, et exaudisti me : * doce me justifica-\ntiónes tuas,\n\nViam justificatiónum tuárum\ninstrue me : * et exercébor in\nmirabilibus tuis.\n\nDormitávit ánima mea prz\ntædio : * confírma me in verbis tuis,\n\nViam iniquitàtis ámove à\nme :* et de lege tua miserére\nmei.\n\nViam veritátis elégi : * judicia tua non sum oblitus.\n\nAdhæsi testimóniis tuis Dómine : * noli me confundere.\n\nViam mandatórum tuórum\ncucurri, * cum dilatásti cor\nmeum.\n\n* In festo sanctissimæ Trinitatis et in omnibus Dominicis,\nnisi festum Totum Duplex evenerit, dicatur Symbolum sancti\nAthanasii :\n\nUICUMQUE vult salvus es-\n\nQ se, * ante ómnia opus est\nuL téneat cathólicam fidem.\n, Quam nisi quisque íntegram\ninviolatámque serváverit, *\nabsque dubio in ætérnum peribit,\n\nFides autem cathólica hæc\nest : * ut unum Deum in Trinilate, et Trinitátem in unitáte\nvenerémur,\n\nNeque confundéntes persónas, * neque substántiam separántes,\n\nAlia est enim persóna Patris, ália Filii, * ália Spiritus\nsancti,\n\nSed Patris, et Fílit, et Spíritus sancti una est divinitas : *\næquális glória, coætérna majéstas.\n\nQualis Pater, talis Filius, * talis Spiritus sanctus.\n\nIncreátus Pater, increátus Filius, * increátus Spiritus sanctus.\n\nImménsus Pater, imménsus\nFilius, * imménsus Spíritus\nsanctus.\n\nJEtérnus Pater, ætérnus Filius, * ætérnus Spíritus sanctus.\n\nEt tamen non tres ætérni, *\nsed unus ætérnus.\n\nSicut non tres increáti, nec\ntres imménsi, * sed unus increátus, et unus immensus,\n\nSimíliter omnipotens Pater,\nomnípotens Filius, * omnípotens Spíritus sanctus,\n\nEt tamen non tres omnipoténtes, * sed unus omnípotens.\n\nIta Deus Pater, Deus Filius, *\nDeus Spiritus sanctus.\n\nEt tamen non tres Dii, * sed\nunus est Deus,\n\nIta Dóminus Pater, Dóminus\nFilius, * Dóminus Spíritus sanctus.\n\nEt tamen non tres Dómini, *\nsed unus est Dóminus.\n\nQuia sicut singillátim unamquámque persónam Deum ac\nDóminum confitéri christiána\nveritáte compéllimur : * ita\ntres Deos aut Dóminos dicere cathólica religióne prohibémur.\n\nPater a nullo est factus : * nec\ncreátus, nec génitus.\n\nFilius a Patre solo est : * non\nfactus, nec creátus, sed génitus.",
+ "chars": 2324,
+ "word_count": 400,
+ "mean_conf": 89.71,
+ "weak_pct": 5.5,
+ "weak_words": [
+  [
+   47.6,
+   "lur"
+  ],
+  [
+   64.8,
+   "in"
+  ],
+  [
+   49.7,
+   "consilium"
+  ],
+  [
+   23.6,
+   "Adhesit"
+  ],
+  [
+   56.2,
+   "ánima|"
+  ],
+  [
+   0.0,
+   "mirabilibus"
+  ],
+  [
+   58.2,
+   "prz"
+  ],
+  [
+   33.3,
+   "iniquitàtis"
+  ],
+  [
+   0.0,
+   "heec"
+  ],
+  [
+   14.8,
+   "est"
+  ],
+  [
+   20.8,
+   "ália"
+  ],
+  [
+   12.2,
+   "cozetérna"
+  ],
+  [
+   53.6,
+   "increátus"
+  ],
+  [
+   36.5,
+   "ctus."
+  ],
+  [
+   45.5,
+   "Imménsus"
+  ],
+  [
+   24.1,
+   "lius,"
+  ],
+  [
+   24.1,
+   "*"
+  ],
+  [
+   51.7,
+   "zetérni,"
+  ],
+  [
+   0.0,
+   "immensus,"
+  ],
+  [
+   63.7,
+   "omnipotens"
+  ],
+  [
+   69.7,
+   "Filius,"
+  ],
+  [
+   56.5,
+   "nitus."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

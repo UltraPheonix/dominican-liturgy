@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1283,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "pumRtÓÓÓUUEEBUS\nDIE IV. JUNI. IN TRANSLATIO\n\nTu esto nostrum gáudium,\nui es futurus praemium : *\nSit nostra in te glória, j\nPer cuncta sém per sæcula.\nGLORIA tibi Dómine,\nui scandis supra sidera,\nCum Patre et sancto Spiritu,\n[n sempitérna saecula. Amen.\nY. Ora pro nobis beáte P'etre,\nalleluia. h. Ut digni efficiámur\nromissiónibus Christi, alleluia.\nAd Magnificat Ana. O Petre\nMartyr inclyte, Praedicatórum\nglória, virginitáte praedite,\nverbo, signis et grátia, concéssa nobis sólitae pictátis cleméntia, transácto mundi trámite, nos transfer ad cæléstia,\nalleluia. Oratio.\nRJESTA, quaesumus omnipotens Deus : ut beáti Petri\nMártyris tui fidem cóngrua\ndevotióne sectémur, qui pro\nejusdem fidei dilatatióne marpri palmam méruit obtinére.\ner.\n\nAD MATUTINUM.\nInvitatorium. Caeléstis exércitus Regem adorémus : * Et\npro palma Mílitis ejus jubilémus, alleluia.\n\nHymnus.\nAH triumphus nóbilis\nFestumque cæli curiæ,\nQuo rosa delectábilis\nOffértur Regi glóriæ.\nPETRUS, flos pulchritudinis\nEt virtutum sacrárium,\nNullum mortális críminis\nSensit unquam contágium.\n. RoBORARE cum nítitur\nFidem verbi præcónio,\nPro fide tandem caeditur\nHareticórum gládio.\nDUN sic in petra fídei\nPetri tenet vestígia,\nAd Petram Christum próvehi\nMerétur cum victória.\n\nDua ultime: Strophzee Tu\nesto. et Glória tibi., ut in\nj. Vesperis.\n\nIN NOCTURNO.\n\nAna. De fumo lumen óritur,\net rosæ flos de séntibus : Doctor et Martyr náscitur Petrus\nde infidélibus, alleluia. Psalm:\nex j. Nocturno de Communi\nunius Martyris, pag. 39*.\n\nAna. Prædicatórum Ordinis\nmílitans in ácie, nunc conjunctus est ágmini cæléstis militiæ, alleluia.\n\nAna. Mens fuit angélica, lingua fructuósa, vita apostólica, mors quam pretiósa! Alleluia.\n\nX. Glória et honóre coronásti\neum Dómine, alleluia. K. Et\nconstituísti eum super Ópera\nmánuum tuárum, alleluia.\n\nDe Epístola secunda beáti\nPauli Apóstoli ad Timótheum.\nLectio j. Cap. 3.\n\nU autemassecutus es meam\ndoctrinam, institutiónem,\npropósitum, fidem, longanimitátem, dilectiónem, patiéntiam, persecutiónes, passiónes : quália mihi facta sunt\n\nAntiochíæ, Icónii, et Lystris :\nquales persecutiónes sustínui,\net ex ómnibus erípuit me Dóminus. Et omnes qui pie volunt vivere in Christo Jesu,\npersecutiónem patiéntur. Mali\nautem hómines, et seductóres\n\nproficient in pejus, errántes, et\n\nin errórem mitténtes. Tu vero\npérmane in iis, quæ didicísti,\n\net crédita sunt tibi : sciens a\n\nuo didiceris ; et quia ab infántia sacras lítteras nosti,\nus te possunt instruere ad\nsalutem, per fidem, quæ est in\n\nChristo Jesu.",
+ "chars": 2499,
+ "word_count": 394,
+ "mean_conf": 89.16,
+ "weak_pct": 7.36,
+ "weak_words": [
+  [
+   0.0,
+   "pumRtÓÓÓUUEEBUS"
+  ],
+  [
+   68.5,
+   "DIE"
+  ],
+  [
+   52.5,
+   "szecula."
+  ],
+  [
+   28.4,
+   "saecula."
+  ],
+  [
+   63.8,
+   "Amen."
+  ],
+  [
+   63.8,
+   "|"
+  ],
+  [
+   29.8,
+   "h."
+  ],
+  [
+   66.6,
+   "efficiámur"
+  ],
+  [
+   54.8,
+   "sólitae"
+  ],
+  [
+   38.2,
+   "mite,"
+  ],
+  [
+   54.2,
+   "RJESTA,"
+  ],
+  [
+   51.2,
+   "pri"
+  ],
+  [
+   39.7,
+   "AH"
+  ],
+  [
+   63.5,
+   "delectábilis"
+  ],
+  [
+   10.4,
+   "virtütum"
+  ],
+  [
+   67.4,
+   "."
+  ],
+  [
+   39.7,
+   "RoBORARE"
+  ],
+  [
+   8.8,
+   "ultime:"
+  ],
+  [
+   19.1,
+   "Strophzee"
+  ],
+  [
+   49.7,
+   "tibi.,"
+  ],
+  [
+   50.0,
+   "allelüia."
+  ],
+  [
+   60.0,
+   "j."
+  ],
+  [
+   44.9,
+   "ceeléstis"
+  ],
+  [
+   62.8,
+   "mili-"
+  ],
+  [
+   49.6,
+   "Afia."
+  ],
+  [
+   50.3,
+   "pretiósa!"
+  ],
+  [
+   31.8,
+   "lelüia."
+  ],
+  [
+   59.5,
+   ";"
+  ],
+  [
+   53.2,
+   "us"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

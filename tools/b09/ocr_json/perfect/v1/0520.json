@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 520,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "434 FERIA V. IN\n\ncertus, vetus testaméntum\nconsummábat, et novum Pascha condébat. Et cum in Cáipha átrio tractarétur, quómodo Christus debéret occídi :\nille Córporis et Sánguinis sui\nórdinans sacraméntum, docébat qualis Deo hóstia debéret\nofférri : nec traditóre submóto,\nut ostenderétur nulla injuria\nexasperátus.\n\nHE. v. Unus ex vobis tradet\nme hódie : vae illi, per quem\ntradar ego : * Mélius illi erat,\nsi natus non fuísset. Y. Qui\nintíngit mecum manum in\nparópside, hic me traditurus\nest in manus peccatórum. —\nMélius illi erat, si natus non\nfuisset.\n\nLectio vj.\n\nTysss quoque, Unus ve-\n\nstrum me traditurus est,\nnotam sibi traditóris ac proditóris consciéntiam demonstrávit : non áspera, nec apérta\nimpium increpauóne confundens, sed leni ac tácita admonitióne convéniens : ut facílius\ncorrigeret poenitudo, quem\nnulla deformásset  abjéctio.\nCur, infélix Juda, tanta benignitáte non uteris? Ecce parcit áusibus tuis Dóminus, et\nnulli te, nisi tibi, indicat Chri--\nstus. Nec nomen tuum, nec\npersóna detégitur : sed veritátis et misericórdiæ verbo, cordis tui tantum arcána tanguntur. Non Apostólici órdinis\nhonor, non sacramentórum\ntibi communio  denegátur.\nRedi in integrum, et depósito\nfuróre resipisce. Cleméntia invítat, salus pulsat : ad vitam\nte vita révocat.\n\nE. vj. Eram quasi agnus ínnocens : ductus sum ad immolánCENA DOMINI. LER,\n\n\" ——\ndum, et nesciébam : consilium\nfecérunt inimíci mei advérsum\nme, dicéntes : * Veníte, mittà.\nmus lignum in panem ejus, «t\neradámus eum de terra vivég.\ntium. Y. Omnes inimíci me\nadvérsum me cogitábant mala\nmihi : verbum iníquum man.\ndavérunt advérsum me, dicén.\ntes. — Venite. ky. Eram quasi\nagnus innocens.\n\nIN III. NOCTURNO.\nPsalmus 74.\nONFITEPIMUR tibi Deus :*\nC confitébimur, et invocábimus nomen tuum.\n\nNarrábimus mirabilia tua : *\ncum accépero tempus, ego justitias judicábo.\n\nLiquefácta est terra, et omnes qui hábitant in ea : * ego\nconfirmávi columnas ejus.\n\nDixi iníquis : Nolite iníque\nágere : * et delinquéntibus :\nNolíte exaltáre cornu :\n\nNolite extóllere in altum cornu vestrum : * nolite loqui\nadvérsus Deum iniquitàtem.\n\nQuia neque ab oriénte, neque\nab occidénte, neque a desértis\nmóntibus : * quóniam Deus\njudex est. ;\n\nHunc humiliat, et hunc exáltat : * quia calix in manu Dé\nmini vini meri plenus misto.\n\nEt inclinávit ex hoc in hoc:\nverumtamen faex ejus non est\nexinanita : * bibent omnes\npeccatóres terrae. ,\n\nEgo autem aununtiábo !n\nsæculum : * cantábo Deo\nJacob. ^\n\nEt ómnia córnua peccatorum\nconfríngam : * et exaltabuntur\ncórnua justi. | \"\nAna.Dixi iniquis: Nolíte loqui\n\nadvérsus Deum iniquitátem.",
+ "chars": 2573,
+ "word_count": 440,
+ "mean_conf": 89.89,
+ "weak_pct": 5.45,
+ "weak_words": [
+  [
+   28.0,
+   "pha"
+  ],
+  [
+   21.2,
+   "HE."
+  ],
+  [
+   5.9,
+   "Tysss"
+  ],
+  [
+   54.4,
+   "corrigeret"
+  ],
+  [
+   4.4,
+   "poenitüdo,"
+  ],
+  [
+   2.4,
+   "uteris?"
+  ],
+  [
+   64.8,
+   "misericórdize"
+  ],
+  [
+   44.5,
+   "tibi"
+  ],
+  [
+   66.1,
+   "commünio"
+  ],
+  [
+   40.8,
+   "E."
+  ],
+  [
+   27.2,
+   "ínno-"
+  ],
+  [
+   13.8,
+   "LER,"
+  ],
+  [
+   34.6,
+   "——"
+  ],
+  [
+   18.5,
+   "mittà."
+  ],
+  [
+   65.7,
+   "«t"
+  ],
+  [
+   30.3,
+   "vivég."
+  ],
+  [
+   56.7,
+   "ky."
+  ],
+  [
+   62.9,
+   "ONFITEPIMUR"
+  ],
+  [
+   67.2,
+   "invocábi-"
+  ],
+  [
+   39.0,
+   "mirabilia"
+  ],
+  [
+   12.8,
+   ";"
+  ],
+  [
+   57.2,
+   "faex"
+  ],
+  [
+   65.9,
+   "|"
+  ],
+  [
+   59.2,
+   "\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

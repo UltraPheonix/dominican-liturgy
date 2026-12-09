@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 1546,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "240* COMMENDATIO ANIM/E\n\nCOMMENDATIO ANIME\nIN TRANSITU EXSISTENTIS\nCum infirmus morti penitu:\nappropinquaverit, Sacerdo:\ncum stola legat Litanias cum\nVersibus et Orationibus se:\nquentibus :\nYRIE, eléison.\nChriste eléison.\nKyrie eléison.\nChriste audi nos.\nChriste exáudi nos.\nPater de cælis Deus, miserére\nei.\nFili Redémptor mundi Deus,\nmiserére ei.\nSpiritus sancte Deus, miserére\nei.\nSancta Trínitas, unus Deus,\nmiserére ei.\nMN María, ora pro eo. (vel\nea.\n\nSancta Dei Génitrix, ora.\nSancta Virgo vírginum, ora.\nSancte Michael, ora.\nSancte Gábriel, ora.\nSancte Ráphael, ora.\nOmnes sancti Angeli et Archángeli, oráte.\nOmnes sancti beatórum Spirituum órdines, oráte,\nSancte Joánnes Baptista, ora.\nSancte Joseph, ora.\nOmnes sancti Patriárchæ et\nProphétæ, oráte.\nSancte Petre, ora.\nSancte Paule, Ora.\nSancte Andréa, Ora,\nSancte Jacóbe, ora.\nSancte Joánncs, ora.\nSancte Thoma, ora.\nSancte Jacóbe, ora. '\nSancte Philippe, ora.\nSancte Bartholomæe, ora.\nSancte Matthæe, ora.\n\nSancte Simon,\n\nora.\nSancte Thaddzee,\n\nora. '.\n\n—\nIN TRANSITU EXSISTENTIS,\nSancte Mathía,\n\n[ Ora,\n. | Sancte Bárnaba, Ora.\n\"| Sancte Marce, Ora,\n\n5| Sancte Luca, n Ora.\nS| Omnes sancti Discipuli Dó.\n\n!| mini, Oráte,\n\"| Omnessancti Innocéntes,oráte,\nSancte Stéphane, Ora.\nSancte Clemens, Ora,\nSancte Cornéli, ora,\nSancte Cypriánc, ora,\nSancte Laurénti, Ora.\nSancte Vincénti, ora,\n'|Sancte Dionysi cum Séóciis\ntuis, Ora.\nSancte Mauriti cum  Sóciis\ntuis, ora.\nSancte Januári cum Sóciis\ntuis, ora.\nSancti Fabiáne et Sebastiáne,\noráte.\nSancti Cosma et Damiáne,\noráte.\nSancte Thoma, Ora.\nSancte Petre, ora.\nSancte Joánnes cum Sóziis\ntuis, Ora.\nOmnes sancti Mártyres, oráte.\nSancte Silvéster, ora.\nSancte Gregóri, ora.\nSancte Pie, ora.\nSancte Ambrósi, ora.\nSancte Augustine, ora.\nSancte Hierónyme, ora.\nSancte Hilári, ora.\nSancte Martíne, ora.\nSancte Nicoláe, ora.\nSancte Antonine, ora.\n\nSancte Pater Domínice, ora.\nSancte Pater Domínice, ora.\nSancte Thoma,\n\nora.\nSancte Vincénti, ora.\nSancte Hyacínthe, ora.\nSancte Raymunde, ora.\nSancte Ludovíce, ora.\nSancte Antóni, ora.\nSancte Benedícte, ora.\n\nSancte Bernárde, ora.",
+ "chars": 2077,
+ "word_count": 308,
+ "mean_conf": 86.81,
+ "weak_pct": 11.36,
+ "weak_words": [
+  [
+   58.4,
+   "ANIM/E"
+  ],
+  [
+   0.0,
+   "ANIME"
+  ],
+  [
+   48.2,
+   "Sacerdo:"
+  ],
+  [
+   60.1,
+   "se:"
+  ],
+  [
+   33.4,
+   "MN"
+  ],
+  [
+   63.5,
+   "Sancte"
+  ],
+  [
+   61.7,
+   "Ora,"
+  ],
+  [
+   32.9,
+   "Joánncs,"
+  ],
+  [
+   35.8,
+   "Jacóbe,"
+  ],
+  [
+   0.0,
+   "Philippe,"
+  ],
+  [
+   68.1,
+   "Thaddzee,"
+  ],
+  [
+   29.5,
+   "'."
+  ],
+  [
+   25.0,
+   "——"
+  ],
+  [
+   42.6,
+   "["
+  ],
+  [
+   34.0,
+   "."
+  ],
+  [
+   32.2,
+   "|"
+  ],
+  [
+   32.2,
+   "Sancte"
+  ],
+  [
+   44.9,
+   "\"|"
+  ],
+  [
+   52.0,
+   "5|"
+  ],
+  [
+   25.2,
+   "Luca,"
+  ],
+  [
+   43.3,
+   "n"
+  ],
+  [
+   68.9,
+   "\"|"
+  ],
+  [
+   41.9,
+   "Omnessancti"
+  ],
+  [
+   41.9,
+   "Innocéntes,oráte,"
+  ],
+  [
+   50.6,
+   "Cypriánc,"
+  ],
+  [
+   69.8,
+   "Séóciis"
+  ],
+  [
+   42.7,
+   "Mauriti"
+  ],
+  [
+   48.6,
+   " Sóciis"
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   0.0,
+   "Sancti"
+  ],
+  [
+   66.5,
+   "Ora."
+  ],
+  [
+   60.3,
+   "Ora."
+  ],
+  [
+   19.1,
+   "Augustine,"
+  ],
+  [
+   57.6,
+   "Sancte"
+  ],
+  [
+   60.8,
+   "Raymünde,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.77
+}

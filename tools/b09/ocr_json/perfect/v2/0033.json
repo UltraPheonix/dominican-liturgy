@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 33,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 147.0,
+ "text": "Cyclus Litt.\nEpact. Dom\n. b\n\nxxix | c\nxxviij| d\n\nxxvii|e\nxxvj |f\n95.xxv |g\nxxiv |A\nxxiij | b\nxxij |c\n\nxxj [d\nXx *\nxx |f\nxviij | E\nxvj |A\nxvj |b\nXV c\nxiv |d\nxij |e\nxij f\nxj g\nx A\nix b\nvii |c\n\nvij d\nvj e\nv f\niv g\n\nx. cal.\n\nix. cal.\n\n)»\nme\n\nviij. cal.\n\nvij. cal.\n\nvj. cal.\nv. cal.\n\niv. cal.\niij. cal.\n\nPridie cal.|\n\nCalendi\n\nEI\n\niv. non.\n\niij. non.\n\nvr. no\nNonis\n\nn.\n\nviij. id.\n\nvij. id.\nvj. id.\nv. id.\n\niv. id.\n\niij. id.\n\nPridie id.\n\nIdibus\n\nxviij. cal.\nDECEMBR.\nxvij. cal.\n\nxvj. cal.\nxv. cal.\n\nxiv. cal.\nCALENDARIUM, xxx].\n\n)ies\n\nPnsis.\n\n23|B. Bartholomai de Bregantia Ep. et Conf.\nO. P. Duplex.\n\n24|S. Raphaelis Archangeli. 'Totum Duplex.\n\n25|SS. Crispini et Crispiniani MM. Tres Lectiones.\n\n26|B. Damiani a Finario Conf. O. P. Duplex.\n\n27| Vigilia.\n\n28|SS. Simonis et Jud: Apostolorum. ''otum\nDuplex.\n\n?09|B. Benvenutæ Bojani Virg. O. P. Duplex.\n\n30| Commemoratio Sanctorum, quorum Reliquia\nin Ecclesiis nostris asservantur. Totum\n\nuplex.\n31|S. Quintini Mart. Memoria.\nVigilia.\n\nNOVEMBER.\n\n1 Feytivitis Omnium Sanctorum. Totum Duplex.\n2 Commemoratio Omnium Fidelium Defunctorum. Novem Lectiones.\n3B. Simonis Ballacchii Conf. O. P. Duplex.\n* S. Caroli Ep. et Conf. Duplex.\n5| B. Martini de Porres Conf. O. P. Duplex.\n6| BB. Hieronymi, Valentini, Francisci, Hyacinthi et Sociorum MM. O. P. Duplex.\n7, B. Petri de Ruffia Mart. O. P. Duplex.\nDominica in die octava Novembris, vel prima\npost diem octavam Novembris. Patrocinium B. Mariæ Virg. Totum Duplex.\n8. Octava Omnium Sanctorum. Solemnis.\n9l Festivitas Omnium Sanctorum Ordinis Prædicatorum. Totum Duplex.\nS. \"Theodori Mart. Memoria.\n10, SS. Quatuor Coronatorum MM. \"Tres Lectiones.\nAnniversarium Omnium Fratrum et Sororum defunctorum Ordinis nostri. Novem\nLectiones.\n11,8. Martini Ep. et Conf. Totum Duplex.\nS. Mennæ Mart. Memoria.\n12| Dedicatio Basilice SS. Salvatoris. Duplex.\n13, S. Didaci Conf. Simplex.\nS. Britii Ep. et Conf. Memoria.\n\n14 B. Joannis Licii Conf. O. P. Duplex.\n\n15 B. Alberti Magni Ep. et Conf. O. P. \"Totum\nDuplex.\n\n16|B. Lucie a Narnia Virg. O. P. Duplex.\n\n17|S. Gregorii Thaumaturgi Ep. et Conf. Du-\n\nplex.\nI8| Dedicatio Basilicarum SS. Petri et Pauli\nApostolorum. Duplex.\nOctava S. Martini. Simplex.",
+ "chars": 2176,
+ "word_count": 377,
+ "mean_conf": 88.31,
+ "weak_pct": 9.55,
+ "weak_words": [
+  [
+   51.2,
+   "Cyclus"
+  ],
+  [
+   44.5,
+   "|g"
+  ],
+  [
+   36.5,
+   "[d"
+  ],
+  [
+   63.8,
+   "€"
+  ],
+  [
+   66.4,
+   "E"
+  ],
+  [
+   49.1,
+   "|A"
+  ],
+  [
+   44.9,
+   "XV"
+  ],
+  [
+   0.0,
+   ")»"
+  ],
+  [
+   33.2,
+   "cal.|"
+  ],
+  [
+   0.0,
+   "vr."
+  ],
+  [
+   50.0,
+   "xxx]."
+  ],
+  [
+   35.6,
+   ")ies"
+  ],
+  [
+   7.1,
+   "Pnsis."
+  ],
+  [
+   66.9,
+   "'Totum"
+  ],
+  [
+   66.9,
+   "Tres"
+  ],
+  [
+   31.8,
+   "Jud:"
+  ],
+  [
+   25.9,
+   "''otum"
+  ],
+  [
+   28.5,
+   "?09|B."
+  ],
+  [
+   62.1,
+   "31|S."
+  ],
+  [
+   8.6,
+   "Feytivitis"
+  ],
+  [
+   57.0,
+   "3B."
+  ],
+  [
+   0.0,
+   "Totum"
+  ],
+  [
+   6.5,
+   "8."
+  ],
+  [
+   6.5,
+   "Octava"
+  ],
+  [
+   37.2,
+   "9l"
+  ],
+  [
+   37.2,
+   "Festivitas"
+  ],
+  [
+   18.7,
+   "\"Theodori"
+  ],
+  [
+   53.5,
+   "Lectiones."
+  ],
+  [
+   36.9,
+   "11,8."
+  ],
+  [
+   52.6,
+   "Totum"
+  ],
+  [
+   42.1,
+   "12|"
+  ],
+  [
+   42.1,
+   "Dedicatio"
+  ],
+  [
+   60.7,
+   "Basilice"
+  ],
+  [
+   26.5,
+   "Lucie"
+  ],
+  [
+   50.5,
+   "I8|"
+  ],
+  [
+   50.5,
+   "Dedicatio"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.1
+}

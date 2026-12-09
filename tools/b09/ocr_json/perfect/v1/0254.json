@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 254,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "168 INFRA HEBDO\n\nLectio iij.\nNEA enim Dómini exercítuum domus Israel est :\net vir Juda germen ejus delectábile : et exspectávi ut fáceret judicium, et ecce iníquitas :\net justitiam, et ecce clamor.\nVze qui conjungitis domum ad\ndomum, et agrum agro copulátis usque ad términum loci :\nnumquid habitábitis vos soli in\nmédio terrae? In áuribus meis\nsunt hæc. Hæc dicit ... .\nAd Benedictus Ana. De Sion\nexibit lex, et verbum Dómini\nde Jerusalem. - ;\nAd Magnificat Ana. Véniet\nfórtior me post me, cujus non\nsum dignus sólvere corrígiam\ncalceamentórum ejus.\n\nFERIA QUINTA.\nDe Isaía Prophéta.\nLectio j. Cap. 5.\n\nROPTEREA captívus ductus\n\nest pópulus meus, quia non\nhábuit sciéntiam, et nóbiles\nejus interiérunt fame, et multitudo ejus siti exáruit. Proptérea dilatávit inférnus ánimam suam, et apéruit os suum\nabsque ullo término : et descéndent fortes ejus, et pópulus ejus, et sublimes, gloriosíque ejus ad eum. Et incurvábitur homo, et humiliábitur\nvir, et óculi sublímium depriméntur. Hæc dicit Dóminus\nDeus : Convertímini ad me, et\nsalvi éritis, Ry. Deo grátias.\n\nLectio ij.\n\nE? exaltábiturDóminus exer-\n\ncítuum in judício, et Deus\nsanctus sanctificábitur in justítia. Et pascéntur agni Juxta\nórdinem suum, et desérta in\nubertátem versa ádvenæ cómedent. Vae qui tráhitis ini4. IL. ADVENTUS. ie\n\n\"m . , E. EN\nquitátem in funículis vanitátis\net quasi vínculum plaustri pec.\n\ncátum. Hæc dicit ...\n\nLectio iij.\nQ dicitis : Festínet, et cito\n\nvéniat opus ejus, ut videa.\nmus : et apprópiet, et véniat\nconsilium sancti Israel, et scié.\nmus illud. Vae qui dícitis ma.\nlum bonum, et bonum malum :\nponéntes ténebras lucem, et\nlucem ténebras: ponéntes amárum in dulce, et dulce in amárum. Vze qui sapiéntes estis in\nóculis vestris, et coram vobis.\nmetípsis prudéntes. Hec dicit...\n\nAd Benedictus Ana. Benedicta tu in muliéribus, et benedictus fructus ventris tui.\n\nAd Magnificat Ana. Exspectábo Dóminum Salvatórem\nmeum, et praestolábor eum,\ndum prope est, alleluia.\n\nFERIA SEXTA.\nDe Isaía Prophéta.\n\nLectio j. Cap. 6.\nIk anno, quo mórtuus est rex\nOzias, vidi Dóminum sedéntem super sólium excélsum et\nelevátum : et ca, quæ sub ipso\nerant, replébant templum. Séraphim stabant super illud :\nsex alæ uni, et sex alæ álteri :\nduábus velábant fáciem ejus,\net duábus velábant pedes ejus,\net duábus volábant. Et clamabant alter ad álterum, et dicebant : Sanctus, sanctus, sanctus, Dóminus Deus exercttuum, plena est omnis terra\n\nglória ejus. Tu autem.\nLectio ij. :\nT commóta sunt superliminária cárdinum a voce clamántis, et domus repléta est\nfumo. Et dixi : Vze mihi, quia\ntácui, quia vir pollutus làábils\n\n——— rr —Má——",
+ "chars": 2600,
+ "word_count": 456,
+ "mean_conf": 89.04,
+ "weak_pct": 8.11,
+ "weak_words": [
+  [
+   54.9,
+   "HEBDO"
+  ],
+  [
+   36.1,
+   "judicium,"
+  ],
+  [
+   16.9,
+   "justitiam,"
+  ],
+  [
+   25.9,
+   "Vze"
+  ],
+  [
+   45.9,
+   "terrae?"
+  ],
+  [
+   64.7,
+   "haec."
+  ],
+  [
+   67.7,
+   "Afia."
+  ],
+  [
+   27.6,
+   "Jerüsalem."
+  ],
+  [
+   26.4,
+   "-"
+  ],
+  [
+   45.4,
+   ";"
+  ],
+  [
+   30.6,
+   "gloriosí-"
+  ],
+  [
+   46.8,
+   "Ry."
+  ],
+  [
+   58.2,
+   "E?"
+  ],
+  [
+   67.4,
+   "ádvenze"
+  ],
+  [
+   48.2,
+   "Vae"
+  ],
+  [
+   54.1,
+   "4."
+  ],
+  [
+   54.9,
+   "IL."
+  ],
+  [
+   59.8,
+   "ie"
+  ],
+  [
+   56.0,
+   ","
+  ],
+  [
+   47.3,
+   "E."
+  ],
+  [
+   53.9,
+   "EN"
+  ],
+  [
+   46.8,
+   "vanitátis"
+  ],
+  [
+   64.9,
+   "dicitis"
+  ],
+  [
+   23.2,
+   "consilium"
+  ],
+  [
+   17.7,
+   "vobis."
+  ],
+  [
+   41.0,
+   "Hec"
+  ],
+  [
+   39.6,
+   "dictus"
+  ],
+  [
+   50.9,
+   "Aia."
+  ],
+  [
+   67.9,
+   "Ik"
+  ],
+  [
+   33.0,
+   "alze"
+  ],
+  [
+   37.4,
+   "clama-"
+  ],
+  [
+   56.7,
+   ":"
+  ],
+  [
+   58.7,
+   "quia"
+  ],
+  [
+   18.2,
+   "làábils"
+  ],
+  [
+   49.7,
+   "———"
+  ],
+  [
+   0.0,
+   "rr"
+  ],
+  [
+   0.0,
+   "—Má——"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

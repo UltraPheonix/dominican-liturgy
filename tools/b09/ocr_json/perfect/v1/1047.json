@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1047,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "DIE VIII. MARTII. S.\n\ndivinitus incólumis, univérsis\ncivibus admirántibus, exivit; in\nshola caritátis  édocens seniórem in eum fuisse ignem,\nui foris usserat, quam qui\nintus accénderat.\nLectio vj.\n\nULTIPLICI  asperitátum\nM génere, demissíssima obediéntia, extréma paupertáte,\norándi studio, rerum divinámm contemplatióne, ac in\nbeátam Vírginem pietáte mirifice excélluit, et lacrimárum\ndono enítuit. Dénique gravi\nmorbo corréptus, ómnibus Eccésie Sacraméntis rite sanctéque reféctus, víribus licct\ndestitutus, própriis indutus\nvéstibus e léctulo surgens ac\nprovolutus in génua, manu et\ncorde Christum Dóminum e\ncruce pendéntem perstríngens,\noctávo Idus Mártii anno millésimo quingentésimo  quinquagésimo óbiit in ósculo Dómini : quem étiam mórtuus\nténuit, nec dimísit, et in eádem\ncórporis constitutióne sex círciter horas, quousque inde dimótus fuisset, tota civitáte\ninspectánte, mirabiliter permánsit, odórem mire fragrántem diffundens. Quem ante et\npost óbitum plurimis miráculis clarum, Alexánder Octávus\nPóntifex Máximus in Sanctórum numerum rétulit.\n\nIN III. NOCTURNO.\nLéctio sancti Evangeélii\nsecundum Matthaeum.\n\nLectio vij. Cap. 22.\nI^ illo témpore : Accessérunt\nad Jesum Phariscei, et interrogávit eum unus ex eis Legis\ndoctor,tentans cum : Magíster,\nquod est mandátum magnum\n\nin Lege? Et réliqua.\n\nJOANNIS DE DEO. 961\n\nHomilia sancti Joánnis\nChrysóstomi.\n\n(Hom. 72. in Matth.)\nADDUC/IS confusis, Pharisaei rursus aggrediuntur :\n\ncumque quiéscere oportéret,\ndecertáre voluérunt, et. Legis\nperítiam profiténtem praemittunt, non díscere, sed tentáre\ncupiéntes; ac ita intérrogant\nquodnam primum mandátum\nin Lege sit. Nam cum primum\nillud sit, Diliges Dóminum\nDeum tuuin : putántes causas\nsibi allatáurum ad mandátum\nhioc corrigéndum, áliquid addéndo, quóniam Deum se faciébat; hoc modo intérrogant :\nQuid ígitur Christus? Ut osténdat idcírco ad hzc eos devenisse, quia nulla in eis esset\ncáritas, sed invídie  livóre\ntabéscerent : Diliges, inquit,\nDóminum Deum tuum : hoc\nprimum et magnum mandátum est. Secundum autem símile huic : Diliges próximum\ntuum, sicut teípsum.\nLectio viij.\nUAM ob rem símile est\nhuic? Quóniam hoc illud\ninducit, et ab illo rursus munitur. Quicumque enim male\nagit, ódio habet lucem, et non\nvenit ad lucem. Et rursus :\nDixit insipiens in corde suo,\nNon est Deus. Deinde séquitur : Corrupti sunt, et abominábiles facti sunt in studiis\nsuis, Et iterum : Radix ómnium\nmalórum avaritia est, quam\nquidam appeténtes,erravérunt\na fide. Et, Qui diligit me, man-\ndáta mea servábit : quorum\ncaput et radix est, Diliges Dó-\nminum Deum tuum, et próximum tuum, sicut teípsum.",
+ "chars": 2596,
+ "word_count": 415,
+ "mean_conf": 89.22,
+ "weak_pct": 6.99,
+ "weak_words": [
+  [
+   44.3,
+   "S."
+  ],
+  [
+   41.8,
+   "caritátis"
+  ],
+  [
+   41.8,
+   " édocens"
+  ],
+  [
+   24.8,
+   "fuisse"
+  ],
+  [
+   43.1,
+   "ULTIPLICI"
+  ],
+  [
+   43.1,
+   " asperitátum"
+  ],
+  [
+   52.5,
+   "césie"
+  ],
+  [
+   64.3,
+   "rite"
+  ],
+  [
+   50.9,
+   "destitutus,"
+  ],
+  [
+   65.4,
+   "e"
+  ],
+  [
+   51.4,
+   " quin-"
+  ],
+  [
+   0.0,
+   "fuisset,"
+  ],
+  [
+   51.8,
+   "diffündens."
+  ],
+  [
+   66.1,
+   "I^"
+  ],
+  [
+   66.5,
+   "Phariscei,"
+  ],
+  [
+   44.2,
+   "Magíster,"
+  ],
+  [
+   54.4,
+   "|"
+  ],
+  [
+   25.5,
+   "ADDUC/IS"
+  ],
+  [
+   46.7,
+   "saei"
+  ],
+  [
+   56.1,
+   "praemit-"
+  ],
+  [
+   50.2,
+   "mandátum"
+  ],
+  [
+   33.9,
+   "allatáürum"
+  ],
+  [
+   37.5,
+   "hioc"
+  ],
+  [
+   17.3,
+   "hzc"
+  ],
+  [
+   17.5,
+   "invídie"
+  ],
+  [
+   27.7,
+   "Diliges"
+  ],
+  [
+   0.0,
+   "insipiens"
+  ],
+  [
+   13.7,
+   "Deinde"
+  ],
+  [
+   62.0,
+   "iterum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.44
+}

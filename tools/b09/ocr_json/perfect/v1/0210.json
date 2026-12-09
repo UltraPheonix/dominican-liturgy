@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 210,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "E DOMINICA A\n\nSi acuero ut fulgur gládium\nmeum, * et arripuerit judicium\nmanus mea :\n\nReddam ultiónem  hóstibus\nmeis, * et his qui odérunt me\nretribuam.\n\nInebriábo sagíttas meas sánguine, *et gládius meus devorábit carnes,\n\nDe cruóre occisórum, * et de\ncaptivitáte, nudáti inimicórum\ncápitis.\n\nLaudáte gentes  pópulum\nejus, * quia sánguinem servórum suórum ulciscétur :\n\nEt vindíctam retríbuet in hostes eórum, * et propítius erit\nterrae pópuli sui.\n\nAna. iv. Et in servis suis Dóminus miserébitur.\n\nPs. 148. Laudáte Dóminum\nde caelis. et ceteri, pag. 83. et.\npag. 84.\n\nAna v. In cymbalis beneso--\nnántibus laudáte Deum.\n\nCapitulum, Hymnus et Y. pro\nTemporum varietate, ut notantur Feria secunda ad Laudes in.\nPsalterio, pag.6o. :\n\nIN ADVENTU :\n\nAd Benedictus Antiphona\npropria; Preces feriales, ut\npag. 61.; Oratio Dominice,\npraeterquam Sabbato Quatuor\nTemporum, in quo dicitur Oratio propria Sabbati. :\n\nAB OCTAVA EPIPHANL/E\nAD SEPTUAGESIMAM\n\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nAd Benedictus Ara. In viam\npacis dírige nos Dómine.\n\nPreces,ut pag.61.; Oratio Dominica, praeterquam in Sabbato Quatuor Temporum SceD VESPERAS.\n\nptembris, in quo dicitur Oratio\npropria Sabbati.\n\nSABBATIS POST SEPTUAGES,\nET SEXAGESIMAM :\n\nAd Benedictus Antiphona,\nquæ per hebdomadam dicen.\nda proprio loco notata fuerit;\nPreces, ut pag.61.; Oratio Do.\nminicae.\n\nA SABBATO POST CINERES\nAD SABBATUM POST\nDOMINICAM IN PASSIONE\nINCLUSIVE :\n\nAd Benedictus Antiphona propria; Preces,ut pag. 61.; Oratio\n\npropria.\n\nQuae hic notata non sunt fiant\nut Feria secunda in Psalterio\nnotatum est.\n\nDOMINICA AD VESPERAS.\n\n«* Sequentes Psalmi dicantur\nomnibus Dominicis in Vesperis,\nquando de simplici Dominica\nagitur,\n\n* Antiphon vero super\nPsalmos dicantur in Vesperisa\nDominica j. post Octavam Fpiphaniz usque ad Dominicam\nin Ramis palmarum inclusive,\net a Dominica j. post Octavam\nTrinitatis usque ad Vigiliam\nNativitatis Domini exclusive,\nquando de Dominica agitur.\n\n* Tempore Paschali super\nPsalmos dicitur una tantum\nAntiphona.\n\nPsalmus 109.\n\nixrr. Dóminus Dómino\nmeo :* Sedea dextris mel5:\nDonec ponam inimicos tuos,\nscabéllum pedum tuórum.\n—— n\"\n\n-:",
+ "chars": 2124,
+ "word_count": 338,
+ "mean_conf": 89.02,
+ "weak_pct": 7.4,
+ "weak_words": [
+  [
+   58.0,
+   "retribuam."
+  ],
+  [
+   27.9,
+   " pópulum"
+  ],
+  [
+   19.9,
+   "Aia"
+  ],
+  [
+   51.7,
+   "iv."
+  ],
+  [
+   29.3,
+   "beneso--"
+  ],
+  [
+   68.0,
+   "in."
+  ],
+  [
+   58.1,
+   ":"
+  ],
+  [
+   69.5,
+   "|"
+  ],
+  [
+   67.4,
+   "praeterquam"
+  ],
+  [
+   56.9,
+   "Ara."
+  ],
+  [
+   26.2,
+   "praeterquam"
+  ],
+  [
+   35.3,
+   "Sce-"
+  ],
+  [
+   26.4,
+   "D"
+  ],
+  [
+   57.5,
+   "Oratio"
+  ],
+  [
+   49.6,
+   "minicae."
+  ],
+  [
+   62.7,
+   "pag."
+  ],
+  [
+   62.7,
+   "61.;"
+  ],
+  [
+   37.2,
+   "Quae"
+  ],
+  [
+   19.6,
+   "Antiphon"
+  ],
+  [
+   15.4,
+   "ixrr."
+  ],
+  [
+   0.0,
+   "Sedea"
+  ],
+  [
+   0.0,
+   "dextris"
+  ],
+  [
+   22.4,
+   "——"
+  ],
+  [
+   0.0,
+   "n\""
+  ],
+  [
+   6.9,
+   "-:"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.88
+}

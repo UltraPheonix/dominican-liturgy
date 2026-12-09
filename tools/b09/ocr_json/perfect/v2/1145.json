@@ -1,0 +1,124 @@
+{
+ "volume": 2,
+ "pdf_page": 1145,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "COMMUNXE AP\n\nDei : * et facta ejus intellexérunt.\n\nLætábitur justus in Dómino,\net sperábit in co, * et laudabuntur omnes recti corde,\n\nAna. Annuntiavérunt ópera\nDei : et facta ejus intellexérunt.\n\nV.Constitues cos príncipes super omnem terram. E. Mémores erunt nóminis tui Dóminc.\n\nW. iv. Vidi conjunctos viros\nhabéntes spléndidas vestes, et\nAngelus Dómini locutus est\nad mc dicens ; * Isti sunt viri\nsancti, facti amici Dei, V. Vidi\nAngelum Dei volántem per\nmédium cæli, voce magna clamántem, et dicéntem, — Isti\nsunt viri sancti.\n\nRr. v. Isti sunt triumphatóres,\net amíci Dei, qui contemnén-\ntes jussa principum, meéruérunt præmia ætérna : * Modo\ncoronánutur, et accipiunt pal-|\nmam. X. Isti sunt, qui venérunt ex magna tribulatióne, et\nlavérunt stolas suas in sánguine Agni. — Modo.\n\nHW. vj. Vos estis lux mundi,\ndicit Dóminus, * Qui in patiéntia vestra Possidébitis áni-\nmas vestras, Y. Et ego dispóno ,\nvobis sicut dispósuit mihi Pater meus regnum, ut edátis, et\nbibátis super mensam meam\nIn regno meo. — Qui in patiéntia vestra, Glória. Possidébitis ánimas vestras,\n\nIN III. NOCTURNO.\nPsalmus 74.\nONFITEEIMUR tibi Deus ; *\nconfitébimur, et invocábi- |.\nmus nomen tuum.\nNarrábimus mirabilia tua : *\n\ntum accépero tempus, ego ju- |:\nstitias judicabo. us eee]\n'OSTOLORUM, 31*\n\nLiquefácta est terra, et omnes qui hábitant in ea : * cgo\nconfirmávi columnas ejus.\nDixi iniquis : Nolite iníque\nagere : * et delinquéntibus :\nNolite exaltáre cornu ;\n\nNolíte extóllere in altum cornu vestrum : * nolite loqui advérsus Deum iniquitátem.\nQuia neque ab oriénte, neque ab occidénte, neque a dcsértis móntibus : * quóniam\nDeus judex est,\n\nHunc humiliat, et hunc exáltat : * quia calix in manu Dómini vini meri plenus misto.\n\nEt inclinávit ex hoc in hoc :\nverumtamen fæx ejus non est\nexinanita : * bibent omnes peccatóres Lerrae,\n\nEgo autem annuntiábo in sæculum : * cantábo Deo Jacob.\nEt ómnia córnua peccatórum\nconfríngam : * et exaltabuntur\ncórnua justi.\n\nAna. Peccatórum confringam\ncórnua : et exaltabuntur córnua justi.\n\nPsalmus 96.\nOMINUS regnávit, exsultet\nterra ; * læténtur ínsulae\nmultæ,\n\nNubes, et caligo in circuitu\nejus ; * justitia, et judicium\ncorréctio sedis ejus.\n\nIgnis ante ipsum præcédet, *\net inflammábit in circuitu inimicos ejus.\n\nIlluxérunt fulgura ejus orbi\nterræ : * vidit, et commota est\nterra.\n\nMontes, sicut cera fluxérunt\na fácie Dómini ; * a fácie Dómini omnis terra.\nAnnuntiavérunt celi justitiam ejus : * et vidérunt omnes pópuli glóriam ejus.",
+ "chars": 2466,
+ "word_count": 442,
+ "mean_conf": 89.49,
+ "weak_pct": 6.11,
+ "weak_words": [
+  [
+   56.5,
+   "COMMUNXE"
+  ],
+  [
+   60.3,
+   "Lzetábitur"
+  ],
+  [
+   62.7,
+   "E."
+  ],
+  [
+   69.3,
+   ";"
+  ],
+  [
+   64.4,
+   "mántem,"
+  ],
+  [
+   52.9,
+   "Rr."
+  ],
+  [
+   56.2,
+   "meérué-"
+  ],
+  [
+   61.8,
+   "coronánutur,"
+  ],
+  [
+   25.2,
+   "accipiunt"
+  ],
+  [
+   60.7,
+   "HW."
+  ],
+  [
+   54.7,
+   "ONFITEEIMUR"
+  ],
+  [
+   63.3,
+   "mus"
+  ],
+  [
+   56.3,
+   "|:"
+  ],
+  [
+   43.6,
+   "judicabo."
+  ],
+  [
+   16.2,
+   "us"
+  ],
+  [
+   19.4,
+   "eee]"
+  ],
+  [
+   0.0,
+   "Dixi"
+  ],
+  [
+   51.1,
+   ":"
+  ],
+  [
+   69.8,
+   ";"
+  ],
+  [
+   60.0,
+   "fzex"
+  ],
+  [
+   37.7,
+   "lzeténtur"
+  ],
+  [
+   38.6,
+   "ínsulae"
+  ],
+  [
+   69.8,
+   "multze,"
+  ],
+  [
+   0.0,
+   "circuitu"
+  ],
+  [
+   50.4,
+   "Illuxérunt"
+  ],
+  [
+   0.0,
+   "celi"
+  ],
+  [
+   25.7,
+   "glóriam"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.47
+}

@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 646,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "560 SABBATO IN VIGII\n\nCapitulum. Act. 1.\nT convéscens præcépit eis\nE ab Jerosólymis ne discéderent, sed exspectárent promissiónem Patris, quam audistis (inquit) per os meum.\n\nK. Ascéndit Deus in jubilatióne, * Allelnia, alleluia. Ascéndit. Y. Et Dóminus in voce tubæ. Alleluia. Glória. Ascéndit.\n\nV. Ascéndens Christus in altum, alleluia. k.. Captivam duxit captivitátem, alleluia.\n\nOratio.\n\nRJESTA, quazesumus omnípo-\n\ntens Deus : ut claritátis tuæ\nsuper nos splendor effulgeat;\net lux tuæ lucis corda. eórum,\nqui per grátiam tuam renáti\nsunt, sancti Spiritus illustratióne confirmet. Per Dóminum... in unitáte ejusdem.\nLIA PENTECOSTES.\nAD NONAM, — —\n\nAna. Vidéntibus illis elevátu,\nest : et nubes suscépit eum in\ncaelum, alleluia.\n\nCapitulum. Act, 1.\nMe Galilæi quid statis aspi-\n\nciéntes in cœlum? Hic Jesus, qui asstimptus est a vobis\nin cœlum, sic véniet quemág.\nmodum vidistis eum euntem in\ncaelum.\n\nEj. Ascéndens Christus in a].\ntum, ^*  Alleluia,  alleluia,\nAscéndens. Y. Captivam duxit\ncaptivitátem. Alleluia. Glória,\nAscéndens.\n\nY. A summo calo cgréssio\nejus, alleluia. ky, Et occursus\nejus usque ad summum ejus,\nalleltia.\n\nOratio Presta, quaesumus.,\nut ad Sextam.",
+ "chars": 1174,
+ "word_count": 188,
+ "mean_conf": 82.6,
+ "weak_pct": 17.55,
+ "weak_words": [
+  [
+   37.7,
+   "przecépit"
+  ],
+  [
+   41.6,
+   "K."
+  ],
+  [
+   31.2,
+   "Allelnia,"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   56.1,
+   "allelüia."
+  ],
+  [
+   0.0,
+   "k.."
+  ],
+  [
+   53.4,
+   "Captivam"
+  ],
+  [
+   15.7,
+   "quazesumus"
+  ],
+  [
+   65.7,
+   "tuze"
+  ],
+  [
+   68.7,
+   "confirmet."
+  ],
+  [
+   33.3,
+   "ejusdem."
+  ],
+  [
+   68.6,
+   "PENTECOSTES."
+  ],
+  [
+   39.0,
+   "—"
+  ],
+  [
+   53.9,
+   "—"
+  ],
+  [
+   11.2,
+   "elevátu,"
+  ],
+  [
+   56.5,
+   "in"
+  ],
+  [
+   61.9,
+   "caelum,"
+  ],
+  [
+   47.9,
+   "Me"
+  ],
+  [
+   21.3,
+   "ccelum?"
+  ],
+  [
+   27.6,
+   "asstimptus"
+  ],
+  [
+   64.2,
+   "in"
+  ],
+  [
+   0.0,
+   "caelum."
+  ],
+  [
+   69.3,
+   "^*"
+  ],
+  [
+   49.4,
+   " Allelüia,"
+  ],
+  [
+   47.2,
+   " allelüia,"
+  ],
+  [
+   26.0,
+   "calo"
+  ],
+  [
+   44.8,
+   "cgréssio"
+  ],
+  [
+   0.0,
+   "alleluia."
+  ],
+  [
+   62.1,
+   "ky,"
+  ],
+  [
+   65.2,
+   "occürsus"
+  ],
+  [
+   56.8,
+   "alleltia."
+  ],
+  [
+   68.8,
+   "Presta,"
+  ],
+  [
+   10.7,
+   "quaesumus.,"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.95
+}

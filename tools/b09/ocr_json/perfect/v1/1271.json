@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1271,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "DIE XXV. MAI. IN TRANSL.\n\n2 ug .\nDOCTRINAM evangélicam\nSpargens per orbis cárdinem,\nPestem fugat haeréticam,\nNovum producens Ordinem.\nHic est fons ille módicus,\nCrescens in flumen máximum,\nQui mundo jam miríficus\nPotum largitur óptimum.\n\n* Penultima Stropha\nTempore Resurrectionis :\n\nQUAESUMUS, A uctorómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis ímpetu\nTuum defénde pópulum.\n\n* Penultima Stropha\nTempore Ascensionis :\n\nTU esto nostrum gáudium,\nQui es futurus praemium :\nSit nostra in tc glória,\n\nPer cuncta semper saecula.\n\nUltima Stropha\nutroque Tempore :\n\nTRiNO Deo et simplici\nLaus, honor, virtus, glória,\nQui nos prece Domínici\nDucat ad cœli gáudia. Amen.\n\nY. Justus germinábit sicut\nlilium, alleluia. Ey. Et florébit\nin ætérnum ante Dóminum,\nalleluia.\n\nAd Benedictus Ana. Carnis\nviror, mentis martyrium, mundum replens linguae præcónium, pauper Christi, post\ncursus stádium, vitæ tibi mercántur praemium, alleluia.\n\nOratio.\nD*55 qui Ecclésiam tuam\n\nL7 beáti Domínici Confessóris tui, Patris nostri, illumináre\ndignátus es méritis et doctrínis : concéde ut ejus intercessióne, temporálibus non destituátur auxíliis, et spirituálibus\nSemper proficiat increméntis.\n\ner.\n\nRÉÓÉ m\n\nAd Memoriam S. Mariae Magdalenaze de Pazzis Virginis.\n, Oratio.\nDs virginitátis amátor,\nqui beátam Maríam Magdalénam Vírginem, tuo amóre\nsuccénsam, cæléstibus donis\ndecorásti : da ut quam festiva\ncelebritáte venerámur,puritáte\net caritáte imitémur. Per.\n\nAd Memoriam S. Urbani Papae et Martyris. Oratio.\nA, quaesumus omnípotens\nDeus : ut qui beáti Urbáni\nMártyris tui atque Pontificis\nsolémnia cólimus, ejus apud\nte intercessiónibus adjuvémur.\nPer.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Matthaeum. Cap. 5.\n\nN illo témpore : Dixit Jesus\ndiscípulis suis : Vos estis sal\nterræ. Quod si sal evanuerit,\nin quo saliétur? Tu autem\nDómine.\nAD TERTIAM.\nCapitulum Quasi stella matutína., ut in Laudibus.\n* EN. et Xy. Horarum de\nCommuni unius Confessoris,\n\npag. 124*.\nAD SEXTAM.\nCapitulum. Isaiæ 59.\n\nPIRITUS meus, qui est in te,\net verba mea, quie pósui in\norc tuo, non recédent de ore\ntuo, et de ore séminis tui, dicit\nDóminus, ámodo et usque 1n\n\nsempitérnum.\nAD NONAM.\nCapitulum. Malach. 2.\n\nv £x veritátis fuit in ore ejus,\nL et iniquitas non est invénta\n\nlin lábiis ejus : in pace et aequitáte ambulávit mecum, et multos avértit ab iniquitáte.",
+ "chars": 2318,
+ "word_count": 380,
+ "mean_conf": 88.34,
+ "weak_pct": 8.95,
+ "weak_words": [
+  [
+   46.4,
+   "2"
+  ],
+  [
+   45.1,
+   "ug"
+  ],
+  [
+   66.3,
+   "."
+  ],
+  [
+   0.0,
+   "QUAESUMUS,"
+  ],
+  [
+   47.0,
+   "praemium"
+  ],
+  [
+   0.0,
+   "simplici"
+  ],
+  [
+   36.9,
+   "cceli"
+  ],
+  [
+   56.0,
+   "lilium,"
+  ],
+  [
+   57.0,
+   "allelüia."
+  ],
+  [
+   24.3,
+   "allelüia."
+  ],
+  [
+   0.0,
+   "linguae"
+  ],
+  [
+   41.7,
+   "preecó-"
+  ],
+  [
+   54.8,
+   "Christi,"
+  ],
+  [
+   54.6,
+   "cántur"
+  ],
+  [
+   30.0,
+   "D*55"
+  ],
+  [
+   65.3,
+   "Semper"
+  ],
+  [
+   0.0,
+   "RÉÓÉ"
+  ],
+  [
+   48.6,
+   "m"
+  ],
+  [
+   34.6,
+   "PRAÁD,"
+  ],
+  [
+   34.9,
+   "."
+  ],
+  [
+   50.1,
+   "dalenaze"
+  ],
+  [
+   6.9,
+   "Ds"
+  ],
+  [
+   56.6,
+   "virginitátis"
+  ],
+  [
+   56.6,
+   "amátor,"
+  ],
+  [
+   61.2,
+   "c:eléstibus"
+  ],
+  [
+   33.6,
+   "|decorásti"
+  ],
+  [
+   34.6,
+   "evanüerit,"
+  ],
+  [
+   45.5,
+   "EN."
+  ],
+  [
+   45.5,
+   "et"
+  ],
+  [
+   41.5,
+   "quie"
+  ],
+  [
+   19.3,
+   "£x"
+  ],
+  [
+   45.3,
+   "lin"
+  ],
+  [
+   45.3,
+   "lábiis"
+  ],
+  [
+   27.3,
+   "aequi-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 661,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "P — -\npiE VI. JULII. IN OCTAVA S8.\n\nbue o. m - ,\nuLsi quis eum vult sequi, ábneget seipsum : sed non est\ndurum nec grave quod ille imperat, qui ádjuvat ut fiat quod\nimperat. Nam illud verum est\nuod ei dicitur in Psalmo :\nPropter verba labiórum tuó-|\nrum ego custodivi vias duras.\nuidquid enim durum est in\nprecéptis, ut sit lene cáritas\nfacit. Nóvimus quanta ipse\namor facit Quid autem est,\nMeget se? Non praesumat de\nse, Séntiat se hóminem, et respiciat dictum  prophéticum,\nMaledictus omnis qui spem\nsuam ponit in hómine. Subducat se sibi, sed non deórsum\nversus; subducat se sibi, ut\nhereat Deo.\n\nLectio viij.\n\nvo sequéndus est Déómi-\n\"nus? Quo iit, nóvimus:\nresurréxit enim et ascéndit in\ncelum : illo sequéndus est.\nPlane desperándum non est,\nquia ipse promísit, non quia\nhomo áliquid potest. Jam quare desperémus, si membra illius\ncapitis sumus? Bonum est illo\neum sequi. Sed vidéndum est\n[n Etenim verba istaDóminus\nesus non tunc dicébat quando\na mórtuis jam resurréxerat :\nnondum erat passus, venturus\nerat ad crucem, venturus ad\nexhonoratiónem, ad contumélias, ad flagélla, ad spinas, ad\nVulnera, ad insultatiónes, oppróbria, mortem. Quasi exaSperáta est via : pigrum te\nfacit, non vis sequi. Séquere,\nàm quis non velit jre ad\nexaltatiónem ? Omnes deléctat\nCelitudo, sed humilitas graQus est,\no\n\nLectio ix. (Ex Epist, 38.\nad Lætum.)\n\nOLLE crucem tuam, et\n\nséquere Dóminum. Crux\nenim nostra, quam Dóminus\nportári a nobis jubet, ut eum\nexpeditíssimi sequámur, quid\náliud quam mortalitátem carnis hujus significat? Ipsa enim\nnos cruciat, donec absorbeátur\nmors in victóriam. Crux ergo\nhæc ipsa crucifiménda est, et\ntransfigénda est clavis timóris\nDei, ne solutis et liberis membris reluctántem portáre non\npossis, Sequi enim Dóminum,\nnisi eam portans, omníno non\nvales. Nam quómodo eum sequéris, si non es ejus ? Qui autem Jesu Christi sunt, ait\nApostolus, carnem suam crucifixérunt cum passiónibus et\ndesidériis.\n\nDIE V1, JULII.\nIN OCTAVA\nSS. APOST. PETRI ET PAULI.\nSOLEMNE.\nADI. VESPERAS.\nCapitulum. 'Éphes. 3.\nAM non estis hóspites, et Ádvenia : sed estis cives sanctórum et doméstici Dei : superædificáti super. fundaméntum Apostolórum, et Prophetárum, ipso summo angulári\nlàápide Christo Jesu.\nHymnus.\nUREA luce et decóre róseo,\nLux lucis, omne perfudisti\nsseeculum,\nDécorans cælos inclyto martyrio\nHac sacra die, quæ dat reis\nvéniam.",
+ "chars": 2345,
+ "word_count": 409,
+ "mean_conf": 89.08,
+ "weak_pct": 8.56,
+ "weak_words": [
+  [
+   0.0,
+   "P"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   64.5,
+   "-"
+  ],
+  [
+   54.3,
+   "S8."
+  ],
+  [
+   20.5,
+   "bue"
+  ],
+  [
+   59.6,
+   "o."
+  ],
+  [
+   13.7,
+   "m"
+  ],
+  [
+   8.3,
+   "imperat."
+  ],
+  [
+   53.1,
+   "precéptis,"
+  ],
+  [
+   41.4,
+   "Séntiat"
+  ],
+  [
+   38.4,
+   "spiciat"
+  ],
+  [
+   68.7,
+   "dictum"
+  ],
+  [
+   66.9,
+   " prophéticum,"
+  ],
+  [
+   51.2,
+   "Sub-"
+  ],
+  [
+   22.2,
+   "hereat"
+  ],
+  [
+   67.4,
+   "viij."
+  ],
+  [
+   52.7,
+   "Déómi-"
+  ],
+  [
+   36.2,
+   "\"nus?"
+  ],
+  [
+   47.1,
+   "[n"
+  ],
+  [
+   58.7,
+   "Vülnera,"
+  ],
+  [
+   56.4,
+   "àm"
+  ],
+  [
+   34.8,
+   "Celitüdo,"
+  ],
+  [
+   10.5,
+   "o"
+  ],
+  [
+   57.4,
+   "Leetum.)"
+  ],
+  [
+   65.7,
+   "crucifiménda"
+  ],
+  [
+   58.9,
+   "solütis"
+  ],
+  [
+   67.8,
+   "Jesu"
+  ],
+  [
+   40.5,
+   "Apostolus,"
+  ],
+  [
+   50.0,
+   "ADI."
+  ],
+  [
+   20.1,
+   "Ád-"
+  ],
+  [
+   61.5,
+   "venia"
+  ],
+  [
+   68.6,
+   "super."
+  ],
+  [
+   46.5,
+   "làápide"
+  ],
+  [
+   13.1,
+   "sseeculum,"
+  ],
+  [
+   55.0,
+   "inclyto"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

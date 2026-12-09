@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 603,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "Pe n E\nDIE IX. JUNII. EE. DIAN/\n\nDina excipiéndis | Ordinis\nPraedicatórum Soróribus monastérium ^ sanctae Agnétis\napud Bonóniam fundáre pótuit, Àn quod anno sæculi vi-|\n\nlimo tértio, infra Octávam\nAscensiónis Christi, cum nobílibus àliquot puéllis introducta est ab ínclyto sancti Dominici successóre beáto Jordáno, qui in próximo festo sanctórum Apostolórum Petri et\nPauli hábitum Ordinis novis\nSoróribus induit, eásque ad re-\nligiósam | professiónem | deín-\nceps admisit, eisque e Románo\nmonastério sancti Xysti, triénnio ante a sancto Dominico\nfundáto, Summus  Póntifex\nHonórius Tértius beátas Czecliam et Amátam  aliásque\nduas Soróres adjunxit.\n\nLectio vj.\novuM Bononiénse asce-|\n\nIN 'iérium, hisce praesidiis\net assidua beáti Jordáni cura\ndiligénter excultum, cito clá-|\nruit incolárum numero et sanciimónia. Nam de beáta Czecha meméórize tráditum est,\ntam ex prznóbili Romána|\nprogénie ortam, ómnium primam ex Dominici Patris mánibus novi Instituti hábitum\nRomæ suscepisse, ejusque gestórum  fidelíssimam testem\nexstitisse, Hæc porro ac beáta\nAmáta ad multos annos cum\nmagna sanctitátis laude in eo |.\nasceterio— vixérunt. Præibat\nDiána in ómnium virtutum\nexercitio et in rigidióre legum\nOrdinis custódia. Eluxit in ea\nsmguláris humílitas, summum\nPaupertátis stádium, ac véhemens ádeo caritátis fervor, ut\nde divinis loquens, sæpius SoTórés ad uberes devotiónis lá-\nEXE E Nm\nE, C/ECILI/E ET AMAT/E. B2I\n\ncrimas provocaret. Tali modo\ncum ad omnem sanctitátem\nmonastérium ilud suum aliquándiu informásset, nihilque\njam optáret ardéntius quam\ndissólvt, et esse cum Christo,\nmigrávit ad Sponsum die décima Junii, anno praedícti saeculi trigésimo sexto, Ejus corpus honorifice cónditum est in\necclésia monastérii ad latus altáris sanctæ Agnétis;quo étiam\nsepulero deinde — beatárum\nCzeciliie et Amátie córpora\ncompósita sunt. Quanta autem\nvenerátio sacris illis exuviis\nconstánter adhibita sit, patet\nex secutis translatiónibus, máxime vero ex illa, quæ cóntigit\nanno millésimo quingentésimo\ndécimo, et in qua Diàánz caput mirifico sudóre atque odóre manásse, vétera testántur\nmonuménta. QCultum  beátæ\nDiánæ ac Sociárum ejus, auctum subinde aliórum signórum fama et continénter propagátum, Leo Décimus tértius\nPóntifex Máximusrite probávit,\nearumque festum cum Officio\net Missa in univérso Prædicatórum Ordine, et in Archidicecési\nBononiénsi celebrári permísit.\n\nIN III. NOCTURNO.\n\nHomilia in Evangelium Símile erit regnum cælórum decem virginibus., ut in Communi unius Virginis non Martyris, pag. 1oo*.\n\nIN LAUDIBUS, .\n\nPost Hymnum y, Adducéntur\nregi virgines post eam, R, Próximæ ejus afferéntur tibi. —\nAd Benedictus Aa, Simile\nerit regnum caelórum decem\nvirginibus, qua accipientes\nlámpades suas exiérunt óbviam\nsponso et sponsæ.",
+ "chars": 2735,
+ "word_count": 434,
+ "mean_conf": 83.91,
+ "weak_pct": 16.59,
+ "weak_words": [
+  [
+   28.1,
+   "Pe"
+  ],
+  [
+   39.3,
+   "n"
+  ],
+  [
+   60.7,
+   "E"
+  ],
+  [
+   63.4,
+   "DIAN/"
+  ],
+  [
+   0.0,
+   "Dina"
+  ],
+  [
+   32.6,
+   "|"
+  ],
+  [
+   64.5,
+   "Praedicatórum"
+  ],
+  [
+   69.9,
+   "nastérium"
+  ],
+  [
+   23.2,
+   "^"
+  ],
+  [
+   45.8,
+   "sanctae"
+  ],
+  [
+   34.5,
+   "apud"
+  ],
+  [
+   34.1,
+   "seeculi"
+  ],
+  [
+   0.0,
+   "vi-|"
+  ],
+  [
+   38.9,
+   "limo"
+  ],
+  [
+   69.0,
+   "Christi,"
+  ],
+  [
+   57.4,
+   "àliquot"
+  ],
+  [
+   58.2,
+   "|"
+  ],
+  [
+   58.2,
+   "ligiósam"
+  ],
+  [
+   44.7,
+   "|"
+  ],
+  [
+   46.3,
+   "|"
+  ],
+  [
+   42.1,
+   "Cze-"
+  ],
+  [
+   57.6,
+   "Amátam"
+  ],
+  [
+   52.0,
+   " aliásque"
+  ],
+  [
+   54.0,
+   "IN"
+  ],
+  [
+   37.7,
+   "'iérium,"
+  ],
+  [
+   53.8,
+   "praesidiis"
+  ],
+  [
+   40.7,
+   "clá-|"
+  ],
+  [
+   57.2,
+   "nümero"
+  ],
+  [
+   0.0,
+   "ciimónia."
+  ],
+  [
+   44.8,
+   "Cze-"
+  ],
+  [
+   47.0,
+   "cha"
+  ],
+  [
+   66.2,
+   "meméórize"
+  ],
+  [
+   57.5,
+   "Institüti"
+  ],
+  [
+   47.2,
+   "Romze"
+  ],
+  [
+   65.9,
+   "stórum"
+  ],
+  [
+   65.9,
+   " fidelíssimam"
+  ],
+  [
+   9.1,
+   "asceterio—"
+  ],
+  [
+   43.8,
+   "Przeibat"
+  ],
+  [
+   69.2,
+   "stádium,"
+  ],
+  [
+   32.6,
+   "Tórés"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 5.04
+}

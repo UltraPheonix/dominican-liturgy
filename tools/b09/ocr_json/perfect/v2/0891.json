@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 891,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "pecu erm\nDIE XXVIII, SEPTEMBRIS,\n\nIN HI. NOCTURNO.\nHomilia in Evangelium Descéndens Jesus de monte, de\nCommuni plurimorum Martyrum, pag. 65*.\n\nDIE XXVIII. SEPTEMBRIS.\n\n5. JOSEPHI A CUPERTINO\nCONFESSORIS.\nDUPLEX. Oratio.\n\nDeus, qui ad unigénitum\n\nFilium tuum exaltátum a\n\nterra ómnia tráhere disposui-\n\nsti : pérfice propitius ut méri-\n\ntis et exémplo seráphici Con-\n\nfessoris tui Joséphi, supra ter-\n\nrénas omnes cupiditátes ele-\n\nváti, ad eum pervenire mereàámur : Qui tecum vivit.\n\nIn j. Vesperis et Laudibus\nMemoria S. Venceslai Ducis\net Martyris. — . Oratio.\nDes qui beátum Vences-\n\nláum per martyrii palmam\nà terréno principátu ad cizeléstem glóriam transtulísti : ejus\nprécibus nos ab omni adversitáte custódi, et ejusdem tribue\ngaudére consórtio. Per.\n\nIN I. NOCTURNO.\n\nDe Epístola secunda beáti\n\nPauli Apóstoli ad Corinthios.\nLectio ]. Cap. 4.\n\nDeus, qui dixit de ténebris\n\nlucem splendéscere, ipse\nillàxit in córdibus nostris ad\nilluminatiónem sciéntiæ claritátis Dei, in fácie Christi Jesu.\nHabémus autem thesáurum\nItum in vasis fictilibus : ut\nsublimitas sit virtutis Dei, et\nnon ex nobis. In ómnibus tribulatiónem pátimur, sed non\nangustiámur : aporiámur, sed\n$. JOSEPHI A CUPERTINO. £&og\n\nnon destituimur : persecutiónem pátimur, sed non derelínquimur : dejicimur, sed non\nperimus : semper mortificatiónem Jesu in córpore nostro\ncircumferéntes, ut et vita Jesu\nmanifestétur in corpóribus\nnostris. Semper enim nos, qui\nvivimus, in mortem trádimur\npropter Jesum : ut et vita Jesu\nmanifestétur in carne nostra\nmortáli,\n\nLectio ij. Cap. s.\nCIMUS enim quóniam si terréstris domus nostra hujus\n\nhabitatiónis dissolvátur, quod\nsedificatiónem ex Deo habémus, domum non manufáctam, szetérnam in caelis, Nam\netin hoc ingemiscimus, habitatiónem nostram, qua de\ncaelo est, superíndui cupiéntes:\nsi tamen vestiti, non nudi inveniámur. Nam et qui sumus\nin hoc tabernáculo, ingemiscimus graváti : eo quod nólumus\nexspoliári, sed supervestíri, ut\nabsorbeátur qued mortále est,\nà vita. Qui autem éffhicit nos\nin hoc ipsum, Deus, qui dedit\nnobis pignus spiritus. Audéntes\nigitur semper, sciéntes quóniam dum sumus in córpore,\nperegrinámur a Dómino (per\nfidem enim ambulámus, et non\nper spéciem) : audémus autem,\net bonam voluntátem habémus\nmagis peregrinári a córpore,\net præséntes esse ad Dóminum,\n\nLectio iij. Cap. 12.\n1 gloriári opórtet (non éxpe-\n\nS dit quidem): véniam autem\n\nad visiones, et revelatiónes\n\nDómini. Scio hóminem in\nChristo ante annos quatuór-\ndecim, sive in córpore néscio,",
+ "chars": 2488,
+ "word_count": 400,
+ "mean_conf": 88.4,
+ "weak_pct": 8.25,
+ "weak_words": [
+  [
+   28.7,
+   "pecu"
+  ],
+  [
+   40.9,
+   "erm"
+  ],
+  [
+   43.9,
+   "tis"
+  ],
+  [
+   43.9,
+   "et"
+  ],
+  [
+   16.1,
+   "fessoris"
+  ],
+  [
+   46.6,
+   "mereàá-"
+  ],
+  [
+   66.4,
+   ":"
+  ],
+  [
+   47.6,
+   "."
+  ],
+  [
+   35.6,
+   "Des"
+  ],
+  [
+   55.6,
+   "láum"
+  ],
+  [
+   53.8,
+   "à"
+  ],
+  [
+   53.8,
+   "terréno"
+  ],
+  [
+   0.0,
+   "cizelé-"
+  ],
+  [
+   45.6,
+   "táte"
+  ],
+  [
+   60.8,
+   "illàxit"
+  ],
+  [
+   31.8,
+   "Christi"
+  ],
+  [
+   0.0,
+   "Itum"
+  ],
+  [
+   39.6,
+   "£&og"
+  ],
+  [
+   59.8,
+   "corpóribus"
+  ],
+  [
+   69.2,
+   "réstris"
+  ],
+  [
+   50.6,
+   "sedificatiónem"
+  ],
+  [
+   43.5,
+   "manufá-"
+  ],
+  [
+   33.5,
+   "szetérnam"
+  ],
+  [
+   0.0,
+   "caelis,"
+  ],
+  [
+   12.8,
+   "caelo"
+  ],
+  [
+   50.4,
+   "superíndui"
+  ],
+  [
+   32.0,
+   ":"
+  ],
+  [
+   32.0,
+   "eo"
+  ],
+  [
+   31.4,
+   "éffhicit"
+  ],
+  [
+   69.0,
+   "spiritus."
+  ],
+  [
+   57.9,
+   "spéciem)"
+  ],
+  [
+   0.0,
+   "visiones,"
+  ],
+  [
+   61.5,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

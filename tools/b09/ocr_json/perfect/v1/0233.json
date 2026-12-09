@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 233,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "MODUS TERMIN\n\ntens est : * et sanctum no- |i\n\nmen ejus.\nEt misericórdia ejus a progénie in progénies * timéntibus\neum. j\nFecit poténtiam in bráchio\nsuo: * dispérsit supérbos mente\ncordis sui.\nDepósuit poténtes de sede, *\net exaltávit humiles.\n\nEsuriéntes implévit bonis : *\net divites dimísit inánes.\nSuscépit — Israel — puerum\nsuum, * recordátus misericórdiae suæ,\n\nSicut locutus est ad patres\nnostros, * Abraham, et sémini\nejus in ssecula.\n\nRepetita post Canticum Antiphona, dicatur Oratio quæ in\nFesto signata fuerit.\n\nMODUS TERMINANDI HORAS\nEXCEPTO COMPLETORIO.\n\nDicto post Orationemseu Orationes Dóminus vobiscum. et\nBenedicámus Dómino., si immediate non sequitur alia Hora, aut Missa conventualis, aut\nOfficium Defunctorum, subditur : Fidélium ánimæ per misericórdiam Dei requiéscant in\npace. R.. Amen. Pater noster.\nsecreto; deinde :\n\nAna. Salve Regína, mater\nmisericórdiæ : vita, dulcédo et\nspes nostra, salve. Ad te clamámus éxsules fílii Hevae. Ad\nte suspirámus geméntes et flentes in hac lacrimárum valle.\nEia ergo advocáta nostra, illos\ntuos misericórdes óculos ad\nnos convérte; et Jesum benedictum | fructum ventris tul\nnobis post hoc exsílium osténWX ANDI HORAS, 147\n\nde. O clemens, o pia, o dulcis\nVirgo María.\n\nAna. Pie Pater Domínice,\ntuórum memor óperum, sta\ncoram summo Judice pro tuo\nccetu páuperum.\n\nV. Post partum Virgo invioláta permansísti. Er. Dei Génitrix intercéde pro nobis.\n\nY. Ora pro nobis beàte Pater\nDomínice. EH. Ut digni efficiámur promissiónibus Christi.\n\nX. Fiat pax in virtute tua.\nA. Et abundántia in turribus\ntuis.\n\nDóminus vobiscum. HN. Et\ncum spíritu tuo.\n\nOrémus.\n\nROTEGE Dómine fámulos\n\ntuos subsídiis pacis : et beátae Maríæ semper Virginis patrocíniis confidéntes a cunctis\nhóstibus redde securos.\n\nConcede, quaesumus omnií-\n\npotens Deus : ut qui peccatórum nostrórum  póndere\nprémimur, beáti Domínici Confessóris tui, Patris nostri, patrocínio sublevémur.\n\nCCLESIE tua, quaesumus\n\nDómine, preces placátus\nadmitte : ut destructis adversitátibus et erróribus univérsis,\nsecura tibi sérviat libertáte; et\npacem tuam nostris concéde\ntempóribus. Per Christum Dóminum nostrum. E. Amen. Pater noster. secreto.\n\nDicatur etiam Fidélium. cum\nPater noster., Antiphonis, Y Y.\net Orationibus supra positis,\npost Missam conventualem,\nquando non sequitur Hora dicenda, nisi post Missam Defun-\n\nctorum.",
+ "chars": 2333,
+ "word_count": 378,
+ "mean_conf": 89.78,
+ "weak_pct": 8.2,
+ "weak_words": [
+  [
+   63.4,
+   "|i"
+  ],
+  [
+   29.0,
+   "j"
+  ],
+  [
+   28.3,
+   "ssecula."
+  ],
+  [
+   62.8,
+   "Repetita"
+  ],
+  [
+   52.2,
+   "Fidélium"
+  ],
+  [
+   12.6,
+   "R.."
+  ],
+  [
+   69.4,
+   "Hevae."
+  ],
+  [
+   37.1,
+   "|"
+  ],
+  [
+   19.8,
+   "WX"
+  ],
+  [
+   19.8,
+   "ANDI"
+  ],
+  [
+   60.0,
+   "HORAS,"
+  ],
+  [
+   67.7,
+   "Ana."
+  ],
+  [
+   36.8,
+   "ccetu"
+  ],
+  [
+   48.5,
+   "V."
+  ],
+  [
+   61.2,
+   "permansísti."
+  ],
+  [
+   68.9,
+   "Er."
+  ],
+  [
+   62.6,
+   "Y."
+  ],
+  [
+   69.3,
+   "Domínice."
+  ],
+  [
+   48.6,
+   "EH."
+  ],
+  [
+   34.3,
+   "A."
+  ],
+  [
+   56.9,
+   "HN."
+  ],
+  [
+   69.7,
+   "beá-"
+  ],
+  [
+   40.4,
+   "tae"
+  ],
+  [
+   47.4,
+   "Maríze"
+  ],
+  [
+   55.7,
+   "securos."
+  ],
+  [
+   60.0,
+   "omnií-"
+  ],
+  [
+   53.8,
+   "CCLESIE"
+  ],
+  [
+   59.9,
+   "quaesumus"
+  ],
+  [
+   55.4,
+   "Y"
+  ],
+  [
+   55.4,
+   "Y."
+  ],
+  [
+   57.0,
+   "positis,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

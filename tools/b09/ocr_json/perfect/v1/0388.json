@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 388,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "EZ DOMINICA I. POST C\n\npost Octavam Trinitatis ac\ndeinceps in Dominicis usque\nad Adventum exclusive, quando de Dominica agitur. Tria\nautem præcedentia Capitula\nad Tertiam, Sextam et Nonam\ndicantur in Dominicis usque\nad Dominicam j. Quadragesimæ exclusive, et in Dominica j.\npost Octavam Trinitatis ac\ndeinceps in Dominicis usque\nad Adventum exclusive, quando de Dominica agitur. Responsoria autem Horarum di--\ncantur in Dominicis usque ad\nSeptuagesimam exclusive, et\nin Dominica j. post Octavam\nTrinitatis ac deinceps in Dominicis usque ad Adventum\nexclusive, quando de Dominica agitur. Versiculi autem (videlicet Adjutor meus esto. et\nceteri) dicantur in Dominicis et\nFeriis quando de Tempore agitur usque ad j. Dominicam in\nQuadragesima exclusive. Dicantur etiam in Dominica j.\npost Octavam Trinitatis, et\ndeinceps omnibus Dominicis\net Feriis usque ad Adventum\nexclusive, quando de Tempore\nagitur.\n\nAD VESPERAS.\n\nPsalmi et Antiphonæ ut in\nPsalterio, pag. I25.et pag. 126.\nscilicet : Ana Dixit Dóminus., |.\nPsalmus idem; Ana Fidélia., |.\nPsalmus Confitébor.; Ana In |:\nmandátis,, Psalmus Beátus\nVir.; Ana Sit nomen., Psalmus |i\nLaudáte pueri.; Ana. Nos qui |:\nvivimus, Psalmus In éxitu|'\nIsrael.\n\nCapitulum Dóminus dírigat., |«\nHymnus Lucis Creátor Ópti- | j\nme. et Y. Dirigátur., pag. 127. | r\nOCTAVAM EPIPHANIA,\n\n* Pradicti Psalmi dicant\nomnibus Dominicis in Vespe.\nris, quando de simplici Domi.\nnica agitur; Antiphonæ vero\n\n[super Psalmos dicantur in Do.\nminicis usque ad Dominicam\nin Ramis inclusive, et in Do.\nminica j. post Octavam Trini\ntatis ac deinceps usque ad\n\nVigiliam Nativitatis Domini,\nquando de simplici Dominica\nagitur,\n\n* In festis vero Simplicibus\n*t supra, tam de Tempore\nquam de Sanctis, dicenda es\nin ij. Vesperis super Psalmos\nsola Antiphona j. Laudum,\nnisi aliter notetur.\n\n* Capitulum Dóminus diri.\ngat. dicatur omnibus Domini\ncis in ij. Vesperis, et per Ferias, quando de Tempore agitur, usque ad diem Cinerum\nexclusive. Dicatur ctiam in\nDominica j. post Octavam Trinitatis ac deinceps usque ad\nAdventum exclusive omnibus\nDominicis in ij. Vesperis et per\nFerias, quando de Tempore\nagitur.\n\n1 Hymnus Lucis Creátor\nóptime., et Y. Dirigátur. dicantur omnibus Dominicis in\nij. Vesperis et per Ferias,\nquando de Tempore agitur,\nusque ad Vesperas Sabbati\n\nante j. Dominicam Quadragesimæ exclusive, Dicantur\netiam Dominica j. post Octavam Trinitatis et deinceps us\nque ad Adventum exclusive\nomnibus Dominicis in ij. Vesperis et per Ferias, quando de\nTempore agitur.\n\nAd Magnificat Ana. Def:\nciénte vino, jussit Jesus im-\n\npléri hydrias aqua, quæ in vinum convérsa cest, allelua. —",
+ "chars": 2600,
+ "word_count": 422,
+ "mean_conf": 90.59,
+ "weak_pct": 7.11,
+ "weak_words": [
+  [
+   61.9,
+   "C"
+  ],
+  [
+   53.2,
+   "przecedentia"
+  ],
+  [
+   67.3,
+   "m:e"
+  ],
+  [
+   44.0,
+   "Antiphonz"
+  ],
+  [
+   22.5,
+   "I25.et"
+  ],
+  [
+   65.3,
+   "|."
+  ],
+  [
+   11.5,
+   "In"
+  ],
+  [
+   11.5,
+   "|:"
+  ],
+  [
+   50.2,
+   "mandátis,,"
+  ],
+  [
+   59.6,
+   "|i"
+  ],
+  [
+   69.1,
+   "Aha"
+  ],
+  [
+   69.1,
+   "Nos"
+  ],
+  [
+   27.7,
+   "vivimus,"
+  ],
+  [
+   62.7,
+   "Ópti-"
+  ],
+  [
+   62.9,
+   "j"
+  ],
+  [
+   51.4,
+   "127."
+  ],
+  [
+   51.4,
+   "|"
+  ],
+  [
+   59.3,
+   "EPIPHANIA,"
+  ],
+  [
+   12.1,
+   "dicant"
+  ],
+  [
+   13.3,
+   "[super"
+  ],
+  [
+   69.9,
+   "€t"
+  ],
+  [
+   32.6,
+   "diri."
+  ],
+  [
+   21.8,
+   "Domini"
+  ],
+  [
+   53.6,
+   "ij."
+  ],
+  [
+   31.0,
+   "gesimze"
+  ],
+  [
+   43.5,
+   "us"
+  ],
+  [
+   58.5,
+   "Def:"
+  ],
+  [
+   69.8,
+   "cest,"
+  ],
+  [
+   12.3,
+   "allelüa."
+  ],
+  [
+   58.2,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

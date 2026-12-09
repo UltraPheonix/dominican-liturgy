@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 1246,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "1160 DIE XIV. MAII.\n\nLectio ij.\nLBERTUS Villeónez, qui\nest pagus Bergoménsis,\nagricolis paréntibus natus est :\na quibus pie educátus, non\nobscuris a puero cláruit sanctitátis indiciis. Nam septénnis divínis rebus veheménter\nafficiebátur, terque síngulis\nhebdómadis jejunans, subductum sibi cibum in páuperes\ndispertiébat. Adoléscens patérno ruri excoléndo admótus,\ndum corpus agrésti exercitatióne subigeret, contemplatiónis studio in caelo versabátur.\nParéntum consilio et volun--\ntáte matrimónio junctus, ob\nprofusam in páuperes liberalitátem graves ab uxóre moléstias tulit, quas patiéntia\net miráculis superávit Nam\nparátum aliquándo prándium\ncum egénis distribuisset, mox\ndivínitus sibi in mensa restitutum accépit A potentióribus nonnullis, patérnum ejus\nagrum usurpáre moliéntibus,\ndiu vexátus, relícta pátria Cremónam secéssit; ubi corporáli\nlabóre víctitans, misericórdiæ\net pietátis opéribus impénsius\nvacávit.\nLectio iij.\npos: vitam dénique labóribus ac méritis plenam, in\nsuprémum  íncidit morbum,\nquo se moriturum intélligens,\nsacris Mystériis ardénter flagitátis religioséque suscéptis,\nNonis Maii, anno Salutis millésimo ducentésimo septuagésimo nono, sanctíssime excéssit. /Erea urbis campána, pulsante némine, in ejus tránsitu\nsonuísse fertur; quo signo admóniti cives catervátim ad\np. /EGIDII CONF.\n\nejus funus convenére, En;\ncórpori in ecclésiae caemetério\ncondéndo cum fossa designa.\nrétur, nusquam terra pérfoji\npótuit. Quare intra chorum\nejusdem ecclésiae, ubi oráre\nconsuéverat, summa celebri.\ntáte illátum est, totque CCpit\ninclaréscere miráculis, ut eó.\nrum fama excitáti Insubriæ\nZEmilizeque pópuli, incredibili\nfrequéntia ipsíus sepulcrum\nadirent, eique Sanctórum cul.\ntum deférrent. Quem deínceps\nauctum et constánter propa.\ngátum  Benedíctus Décimus\nquartus  Póntifex — Máximus\nApostólica auctoritáte probi.\nvit, cjusque Offícium cum\nMissa ab univérso Prædica. !\ntórum Ordine et Cremonénsi\nac Bergoménsi Clero celebrári\nconcéssit.\n\nAD PRETIOSA.\n\nEvangelium.\nSecundum Matthæum.Cap.11.\nIE illo témpore : Respóndens\nJesus dixit : Confiteor tibi\nPater, Dómine celi et terre,\nquia abscondisti hæc a sapiéntibus et prudéntibus, et revelásti ea párvulis. Tu autem\n\nDómine.\n\nDIE XIV. MAII.\nB. /EGIDII\nCONF. ORD. PR/ED.\nDUPLEX. Oratio.\n\nISERICORDIAM tuam Deus\nsupplices implorámus: ut\nsicut ea praeveniénte beátum\nZEgidium in viam justítiæ et\nsanctitátis redíre fecisti, !tà\nnos e servitute ac morte pe*\n\ncáti in perféctam tránsferas\nlibertátem et vitam. pa.",
+ "chars": 2478,
+ "word_count": 355,
+ "mean_conf": 87.11,
+ "weak_pct": 10.14,
+ "weak_words": [
+  [
+   40.7,
+   "Villeónez,"
+  ],
+  [
+   26.4,
+   "agricolis"
+  ],
+  [
+   70.0,
+   "síngulis"
+  ],
+  [
+   43.1,
+   "páuperes"
+  ],
+  [
+   44.8,
+   "consilio"
+  ],
+  [
+   50.1,
+   "volun--"
+  ],
+  [
+   43.7,
+   "litátem"
+  ],
+  [
+   47.8,
+   "distribuisset,"
+  ],
+  [
+   11.3,
+   "pos:"
+  ],
+  [
+   61.8,
+   "En;"
+  ],
+  [
+   24.6,
+   "|"
+  ],
+  [
+   44.5,
+   "caemetério"
+  ],
+  [
+   59.9,
+   "|rétur,"
+  ],
+  [
+   68.4,
+   "pérfoji"
+  ],
+  [
+   57.1,
+   "ejüsdem"
+  ],
+  [
+   2.4,
+   "celebri."
+  ],
+  [
+   0.3,
+   "CCpit"
+  ],
+  [
+   41.2,
+   "Insübriz"
+  ],
+  [
+   51.4,
+   "ZEmilizeque"
+  ],
+  [
+   57.9,
+   "sepülcrum"
+  ],
+  [
+   7.7,
+   "eique"
+  ],
+  [
+   6.7,
+   "propa."
+  ],
+  [
+   64.9,
+   " Póntifex"
+  ],
+  [
+   36.4,
+   "—"
+  ],
+  [
+   40.0,
+   "probi."
+  ],
+  [
+   64.8,
+   "Przedica."
+  ],
+  [
+   32.9,
+   "Matthzeum.Cap.11."
+  ],
+  [
+   58.6,
+   "IE"
+  ],
+  [
+   40.4,
+   "celi"
+  ],
+  [
+   6.5,
+   "terre,"
+  ],
+  [
+   54.7,
+   "ZEgidium"
+  ],
+  [
+   16.8,
+   "fecisti,"
+  ],
+  [
+   67.7,
+   "!tà"
+  ],
+  [
+   44.9,
+   "pe€"
+  ],
+  [
+   38.0,
+   "tránsferas"
+  ],
+  [
+   53.9,
+   "pa."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

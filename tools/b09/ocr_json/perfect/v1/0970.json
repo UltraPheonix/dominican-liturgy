@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 970,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "884 DIE IV. FEBRUARII.\n\ncum nec blanditiis, nec minis\nadduci posset, ut diis sacrificáret, primum virgis agréstibus\ndiríssime cæditur,| deínde in\ncárcerem ducitur. Ubi pia anus\nporcéllum, quem a lupo raptum\nsancti Episcopi précibus miraculóse illaesum recéperat, cum\noccidisset, caput ac pedes\ncoctos in canistro, cum áliis\nterrae frugibus et céreis, ad\nrecreándum Blásium détulit.\nQuibus ille cum gratiárum\nactióne percéptis, mulíeri benedixit, ac Dóminum precátus\nest, ut quisquis, exémplo officióssie mulíeris, Deo in memóriam Blásii ejusmodi res obtulisset, benedictiónem a Dómino\nconsequerétur.\nLectio vj.\nTERUM autem sanctus Antiístes præsidi sístitur, et cum\nconstántior in fidei confessióne\nmanéret, ligno suspénditur,\nacérrime verberátur, [carnes ei\nférreis pectinibus dilaniántur,\npóstea in lacum demérgitur,\nunde salvus ab Angelo extráhitur. Tandem, jubénte eóden\njudice, una cum duóbus pueris\n[cápite truncáto, illustre fídei\ntestimónium Christo Dómino\ndedit tértio Nonas Februárii.\nAnte eum vero septem mulíeres, quæ guttas sánguinis ejus\ndeflyéntes, dum  torquerétur, colligébant, deprehénsæ,\nquod essent Christiánæ, post\ndira torménta gládio percussæ\nsunt.\n\nIN HI. NOCTURNO.\n\nHomilia in Evangelium Si\nquis vult post me veníre.\nde Conununi unius Martyris,\npag. g1*.\nS. ANDRE.E CORSINI,\n\nDIE IV. FEERUARII,\n\nS. ANDRE/E CORSINI\nEPISC. ET CONF,\nDUPLEX. Oratio,\n\nDeus, qui in Ecclésia tua\n\n\" nova semper  instáuras\nexémpla virtutum : da Dópulo\ntuo beáti Andréæ. Confessóris\ntui atque Pontificis ita sequi\nvestigia, ut assequátur et pra.\nmia. Per.\n\nIN I. NOCTURNO.\nPost Cineres, Lectiones Fiqz.\nlis sermo. de Communi unius\nConfessoris Pontificis, pag. 7o*.\n\nIN II. NOCTURNO.\n(Ex Romano Breviario.)\nLectio iv.\n\nNDREAM, Floréntiæ ex nóA bili Corsinórum familia\nnatum, paréntes préócibus a\nDeo impetrárunt, et beátæ\nVirgini spopondérunt. Qualis\nautem futurus esset, divíno\nprasságio, ántequam nascerétur, osténsum est : nam mater\ngrávida sibi visa est per quiétem lupum edidisse, qui ad\nCarmelitárum ædem pergens,\nin ipso templi vestíbulo statim\nin agnum convérsus est. Adoléscens pie et ingénue educá-\n.tus, cum sensim ad vitia declináret, sæpe a matre increpátus\nfuit. Ubi autem cognóvit se\nparéntum voto Deiparæ Virgini dicátum fuisse, Dei amóre\nsuccénsus, deque visu matris\nadmonitus, Carmelitárum institutum ampléxus est : in quo\nváriis tentatiónibus a dæmone\nvexátus, nunquam tamen pOtuit a Religiónis propósito dimovéri. Mox Lutétiam missus,\neménso studiórum currículo,\net láurea donátus, in pátriam",
+ "chars": 2512,
+ "word_count": 379,
+ "mean_conf": 88.58,
+ "weak_pct": 8.18,
+ "weak_words": [
+  [
+   54.9,
+   "addüci"
+  ],
+  [
+   52.2,
+   "czeditur,|"
+  ],
+  [
+   12.3,
+   "Episcopi"
+  ],
+  [
+   62.1,
+   "gratiárum"
+  ],
+  [
+   53.5,
+   "nedixit,"
+  ],
+  [
+   63.0,
+   "offi-"
+  ],
+  [
+   1.4,
+   "cióssie"
+  ],
+  [
+   58.1,
+   "Antií-"
+  ],
+  [
+   66.8,
+   "sístitur,"
+  ],
+  [
+   58.8,
+   "eóden"
+  ],
+  [
+   45.8,
+   "Februárii."
+  ],
+  [
+   37.9,
+   "deflyéntes,"
+  ],
+  [
+   35.5,
+   "deprehéns:e,"
+  ],
+  [
+   69.8,
+   "veníre."
+  ],
+  [
+   57.7,
+   "g1*."
+  ],
+  [
+   7.2,
+   "———"
+  ],
+  [
+   69.4,
+   "\""
+  ],
+  [
+   68.3,
+   "semper"
+  ],
+  [
+   40.5,
+   "Dópulo"
+  ],
+  [
+   64.0,
+   "beáti"
+  ],
+  [
+   22.0,
+   "Andréze."
+  ],
+  [
+   29.4,
+   "Fiqz."
+  ],
+  [
+   49.9,
+   "7o*."
+  ],
+  [
+   42.1,
+   "préócibus"
+  ],
+  [
+   36.1,
+   "beátz"
+  ],
+  [
+   42.3,
+   "szepe"
+  ],
+  [
+   25.5,
+   "admonitus,"
+  ],
+  [
+   54.5,
+   "Carmelitárum"
+  ],
+  [
+   48.8,
+   "stitütum"
+  ],
+  [
+   0.0,
+   "d:emone"
+  ],
+  [
+   34.2,
+   "pO-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

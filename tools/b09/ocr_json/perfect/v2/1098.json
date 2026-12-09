@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 1098,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "101b DIE XXVII. NOV. B. MA\n\nVirginem singulári amóre et\ncultu prosequebátur. Angelórum collóquio pérfrui méruit,\nquos, cum divinas laudes persólveret, e regióne concinéntes se audisse testátus est. Dénique post heróica virtutum\nexémpla, prophetiae quoque\ndono illustris, quo et secréta\ncórdium et abséntia et futura\nprospéxit, annis gravis et labóribus fractus, ad aram celebraturus, in verbis illis tértio\nrepetítis, Introibo ad altáre\nDei, repentíno apoplexize morbo corréptus est, Mox Sacraméntis rite munitus, placidissime inter suos ánimam cefílávit. Ejus corpus Neápoli in\necclésia sancti Pauli ad hæc\nusque témpora eo frequentíssimo pópuli concursu cólitur,\nquo fuit elátum. Ilum dénique, insignibus in vita et post\nmortem miráculis clarum, Clemens Undécimus Póntifex Máximus solémni ritu Sanctórum\n, catálogo adscrípsit,\n\nIN HI. NOCTURNO.\n\nHomilia in Evangelium Sint\nlumbi. de Communi unius Confessoris non Pontificis, pag.\n83*.\n\nDIE XXVII, NOVEMBRIS.\nB. MARGARITJE\nDE SABAUDIA.\nVIDUJE ORD. PRJED.\nDUPLEX. Oratio.\nDeus, qui beátam Margaritam a seculi pompa ad\nhumilem tuz Crucis sequélam\ntoto corde transire docuísti :\nconcéde ut ejus méritis et\nexémplo discámus perituras\nmundi calcáre delicias, et in\n(RGARIT/E DE 5ABAUDIA.,\n\nampléxu tue Crucis ómnia\nnobis adversántia superáre\nQui vivis, à\nIn j. Vesperis et Laudibus\nMemoria SS. Vitalis et Agri.\ncolze Martyrum. Oratio\np^. qucsumus omnipotens\nDeus : ut qui beatórum\nMártyrum tuórum Vitális et\nAgricolae solémnia cólimu\neórum apud te intercessiónibus adjuvémur, Per.\nIN 1. NOCTURNO.\nEx libro Proverbiórum.\nLectio J. Cap. 31.\nccINXrT fortitudine lum 0s\nA suos, et roborávit brá.\nchium suum, Gustávit, et vidit\nquia bona est negotiátio ejus:\nnon exstinguétur in nocte lucérna ejus. Manum suam misit\nad fórtia, et digiti ejus apprehendérunt fusum. Manum\nsuam apéruit ínopi, et palmas\nsuas exténdit ad pauperem.\nNon timébit dómui sue a frigóribus nivis : omnes enim\ndoméstici ejus vestiti sunt duplícibus. Stragulátam vestem\nfecit sibi : byssus, et purpura\ninduméntum ejus. Nóbilis in\nportis vir ejus, quando séderit\ncum senatóribus terræ.\n\nDe Epístola beáti Pauli\nApóstoli ad Philippénses. -\nLectio ij. Cap. 3\nu.E mihi fuérunt lucra\nhæc arbitrátus sum propter Christum detriménta. Verumtamen  exístimo ómnia\ndetriméntum — esse propter\neminéntem —sciéntiam — Jesv\nChristi Dómini mei : propter\nuem ómnia  detriméntum\nfeci. et Arbitror ut stércora, tt\n\nChristum lucrifáciam, et invéniar in illo non habens meat",
+ "chars": 2464,
+ "word_count": 391,
+ "mean_conf": 88.33,
+ "weak_pct": 7.93,
+ "weak_words": [
+  [
+   0.0,
+   "101b"
+  ],
+  [
+   56.5,
+   "singulári"
+  ],
+  [
+   68.1,
+   "prophetiae"
+  ],
+  [
+   15.0,
+   "illüstris,"
+  ],
+  [
+   59.3,
+   "altáre"
+  ],
+  [
+   0.0,
+   "munitus,"
+  ],
+  [
+   42.8,
+   "cefílá-"
+  ],
+  [
+   59.6,
+   "heec"
+  ],
+  [
+   38.1,
+   "MARGARITJE"
+  ],
+  [
+   19.5,
+   "seculi"
+  ],
+  [
+   34.1,
+   "transire"
+  ],
+  [
+   20.1,
+   "(RGARIT/E"
+  ],
+  [
+   50.4,
+   "5ABAUDIA.,"
+  ],
+  [
+   50.1,
+   "tue"
+  ],
+  [
+   51.0,
+   "Agri."
+  ],
+  [
+   11.9,
+   "qucsumus"
+  ],
+  [
+   40.9,
+   "Agricolae"
+  ],
+  [
+   32.9,
+   "eórum"
+  ],
+  [
+   47.7,
+   "IN"
+  ],
+  [
+   47.7,
+   "1."
+  ],
+  [
+   32.4,
+   "J."
+  ],
+  [
+   23.1,
+   "ccINXrT"
+  ],
+  [
+   57.8,
+   "fortitüdine"
+  ],
+  [
+   57.7,
+   "roborávit"
+  ],
+  [
+   64.9,
+   "vestem"
+  ],
+  [
+   68.1,
+   "u.E"
+  ],
+  [
+   32.1,
+   "heec"
+  ],
+  [
+   47.3,
+   "—"
+  ],
+  [
+   51.2,
+   "propter"
+  ],
+  [
+   0.0,
+   "Arbitror"
+  ],
+  [
+   66.2,
+   "meat"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

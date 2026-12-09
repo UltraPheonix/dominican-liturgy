@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 538,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "452 FERIA VI. IN\n\nQuóniam iniquitátem meam\nannuntiábo : * et cogitábo pro\npeccáto meo.\n\nInimici autem mei vivunt, et\nconfirmáti sunt super me : *et\nmultiplicáti sunt qui odérunt\nme inique.\n\nQui retríibuunt mala pro bonis, detrahébant mihi : * quóniam sequébar bonitátem.\n\nNe derelinquas me Dómine\nDeus meus : * ne discésscris\na me.\n\nInténdein adjutóriumn meum,*\nDómine Deus salutis meæ.\n\nAna. Vim faciébant qui quaerébant ánimam meam.\n\nPsalmus 39.\n\nXSPECTANS exspectávi DóE minum, * et intendit mihi.\nEt exaudivit preces meas : *\net eduxit me de lacu misériæ,\net de luto faecis.\n\nEt státuit super petram pedes meos : * et diréxit gressus\nmeos.\n\nEt immísit in os meum cánticum novum, * carmen Deo\nnostro.\n\nVidébunt multi, et timébunt : * et sperábunt in Dómino.\n\nBeátus vir, cujus est nomen\nDómini spes ejus : * et non\nrespéxit in vanitátes et insánias falsas.\n\nMulta fecisti tu Dómine Deus\nmeus mirabilia tua : * et cogitatiónibus tuis non est qui\nSimilis sit tibi.\n\nAnnuntiávi et locutus sum : *\nmultiplicáti sunt super numerum.\n\nSacrifícium et oblatiónem\nnoluísti : * aures autem perfecisti mihi,\n\nHolocáustum et pro peccáto\nPARASCEVE.\n\n——— —\n\nnon postulásti : * tunc dixi 4\nEcce vénio.\n\nIn cápite libri scriptum est\nde me ut fácerem voluntátem\ntuam : * Deus meus vólui, et\nlegem tuam in médio cordis\nmei.\n\nAnnuntiávi justitiam tuam in\necclésia magna, * ecce làábia\nmea non prohibébo : Dómine\ntu scisti.\n\nJustítiam tuam non abscóndi in corde meo : * veritátem\niuam et salutáre tuum dixi,\n\nNon abscóndi misericórdiam\ntuam, et veritátem tuam * à\nconcilio multo.\n\nTu autem Dómine ne longe\nfácias miseratiónes tuas a\nme : * misericórdia tua et vé.\nritas tua semper suscepérunt\nme.\n\nQuóniam circumdedérunt me\nmala, quorum non est numerus : * comprehendérunt me\niniquitátes meæ, et non pótui\nut vidérem.\n\nMultiplicátae sunt super capillos cápitis mei : * et cor\nmeur dereliquit me.\nCompláceat tibi Dómine vut\néruas me ; * Dómine, ad adjuvándum me réspice. :\nConfundántur et revereantur\nsimul, qui quaerunt. ánimam\nmeam, * ut àuferant eam.\nConvertántur retrórsum, *t\nrevereántur * qui volunt miht\nmala. N\nFerant conféstim confusiónem suam, * qui dicunt mihi :\nEuge, euge.\n\nExsultent et læténtur super\nte omnes quæréntes te : * &t\ndicant semper : Magnificétur\nDóminus : qui diligunt salutáre tuum.\n\nEgo autem mendícus sum, &",
+ "chars": 2318,
+ "word_count": 414,
+ "mean_conf": 89.88,
+ "weak_pct": 6.04,
+ "weak_words": [
+  [
+   57.0,
+   "inique."
+  ],
+  [
+   49.4,
+   "adjutóriumn"
+  ],
+  [
+   0.0,
+   "quae-"
+  ],
+  [
+   26.6,
+   "intendit"
+  ],
+  [
+   50.9,
+   "misérize,"
+  ],
+  [
+   54.5,
+   "faecis."
+  ],
+  [
+   49.7,
+   "nüme-"
+  ],
+  [
+   67.6,
+   "|"
+  ],
+  [
+   68.1,
+   "———"
+  ],
+  [
+   60.6,
+   "dixi"
+  ],
+  [
+   60.8,
+   "est"
+  ],
+  [
+   50.7,
+   "làábia"
+  ],
+  [
+   49.1,
+   "nüme-"
+  ],
+  [
+   68.3,
+   "meze,"
+  ],
+  [
+   58.9,
+   "Multiplicátae"
+  ],
+  [
+   51.3,
+   ":"
+  ],
+  [
+   0.0,
+   "quaerunt."
+  ],
+  [
+   22.3,
+   "àuferant"
+  ],
+  [
+   50.2,
+   "N"
+  ],
+  [
+   31.0,
+   "lzeténtur"
+  ],
+  [
+   38.6,
+   "quzeréntes"
+  ],
+  [
+   69.8,
+   "&t"
+  ],
+  [
+   64.1,
+   "Magnificétur"
+  ],
+  [
+   59.3,
+   "salu-"
+  ],
+  [
+   66.6,
+   "mendícus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

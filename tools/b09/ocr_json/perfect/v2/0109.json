@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 109,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "AD PRI\n\nsemper incipiat, et per te caepta finiátur : Per Christum\nDóminum nostrum. E. Amen.\nW. Adjutórium nostrum in\nnómine Dómini. E. Qui fecit\ncaelum et terram.\n\nSi non sequatur aliqua Hora,\ndicatur :\n\nFidélium ánimæ per misericórdiam Dei requiéscant in\npace. RH. Amen.\n\n\" Si recitatus fuerit Obitus\nalicujus Magistri Generalis,\nimmediate post Fidélium ánimae, dicatur pro ejus anima\nPsalmus 1:29. De profundis.\n(ut in Psalterio ad Vesperas\nFeriææ quarize) cum Versu\nRéquiem ætérnam. et in fine\nX. A porta ínferi. ly. Erue\nDómine ánimas eórum.\nDóminus vobíscum. 'E. Et\ncum spíritu tuo.\n\nOrémus. Oratio.\nDes qui inter Apostólicos\n\nSacerdótes fámulum tuum\nPontificáli (vel Sacerdotali) fecísti dignitáte vigére : praesta,\nquaesumus, ut eórum quoque\nperpétuo aggregétur consórtio : Per Christum Dóminum\nnostrum. lH. Amen.\n\nPro pluribus Magistris Oratio\nsic dicatur :\nDeus, qui inter Apostólicos\nSacerdótes fámulos tuos\nSacerdotáli fecisti dignitáte\nvigére : praesta, quaesumus,\nut eórum quoque perpétuo\naggregéntur consórtio. Per\nChristum Dóminum nostrum.\n\nE. Amen.\n\nPost Orationem dicatur: Requiéscant in pace. Ij. Amen.\n\n* Si recitatum fuerit Anniversarium, dicto Ps. De profundis, W. A porta inferi,\nDóminus vobíscum., Orémus,,\nut supra, sequitur Oratio :\n\nDeus indulgentiárum Dómine, da animábus famulórum famularumque tuárum,\nquorum anniversárium depositiónis diem commemorámus,\nrefrigérii sedem, quiétis beatitudinem et luminis claritátem.\nPer Christum Dóminum nostrum. I. Amen.\nRequiéscant in pace.Iy.A men.\n\n* Si eadem die Anniversarium et Obitus inciderint, sub\nuna conclusione dicatur utraque Oratio, deinde : Requicscant in pace. ly. Amen.\n\nAD PRIMAM,\n\nDicto secreto Pater noster.\net Credo in Deum,, inchoatur\nY. Deus in adjutórium.; et sic\nad alias Horas diei, nisi quod\nCredo in Deum. aliis Horis non\npræmittitur.\n\nHymnus.\nAM lucis orto sidere,\nt Deum precémur supplices\nUt in diurnis áctibus\nNos servet a nocéntibus.\nLiNGUAM refrénans témperet,\nNe litis horror insonet :\nVisum fovéndo cóntegat,\nNe vanitátes hàuriat.\n\nSINT pura cordis íntima,\nAbsistat et vecórdia :\n\nCarnis terat supérbiam\n\nPotus cibíque párcitas.\n\nUT cum dies abscésserit,\nNoctémque sors reduxcrit,\nMundi per abstinéntiam\nIpsi canámus glóriam.",
+ "chars": 2224,
+ "word_count": 348,
+ "mean_conf": 88.36,
+ "weak_pct": 9.2,
+ "weak_words": [
+  [
+   8.9,
+   "incipiat,"
+  ],
+  [
+   31.6,
+   "cae-"
+  ],
+  [
+   67.5,
+   "E."
+  ],
+  [
+   36.1,
+   "E."
+  ],
+  [
+   64.1,
+   "ánimze"
+  ],
+  [
+   17.8,
+   "RH."
+  ],
+  [
+   55.5,
+   "\""
+  ],
+  [
+   69.0,
+   "alicujus"
+  ],
+  [
+   69.0,
+   "Magistri"
+  ],
+  [
+   69.4,
+   "mae,"
+  ],
+  [
+   50.9,
+   "1:29."
+  ],
+  [
+   0.0,
+   "Feriz:e"
+  ],
+  [
+   64.0,
+   "quarize)"
+  ],
+  [
+   56.4,
+   "ly."
+  ],
+  [
+   10.9,
+   "Des"
+  ],
+  [
+   47.7,
+   ":"
+  ],
+  [
+   59.9,
+   "lH."
+  ],
+  [
+   51.2,
+   "fecisti"
+  ],
+  [
+   51.2,
+   "dignitáte"
+  ],
+  [
+   35.5,
+   "praesta,"
+  ],
+  [
+   24.4,
+   "quaesumus,"
+  ],
+  [
+   64.5,
+   "Ij."
+  ],
+  [
+   27.3,
+   "IMAM,"
+  ],
+  [
+   63.2,
+   "fündis,"
+  ],
+  [
+   29.4,
+   "inferi,"
+  ],
+  [
+   58.0,
+   "Orémus,,"
+  ],
+  [
+   58.5,
+   "I."
+  ],
+  [
+   9.5,
+   "pace.Iy.A"
+  ],
+  [
+   56.4,
+   "PRIMAM,"
+  ],
+  [
+   38.2,
+   "t"
+  ],
+  [
+   19.2,
+   "hàuriat."
+  ],
+  [
+   45.4,
+   "redüxcrit,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 1096,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "IOI4 DIE XXVI, NOVEMHLRIS.\n\nLectio prima et Lectio secunda deScriptura currente(vel de\nHonilia Dominicali,si nondum\nlecta fuerit); Lectio tertia Sermo sancti Petri Damiáni. Hódie fratres caríssimi. ut infra.\n\nERN. tria ut in Festo, secundum ordinem Nocturnorum.\n\nSermo sancti Petri Damiáni.\n(Serm. 11. in Nat. Virg.)\nLectio iij.\n JoniE, fratres carissimi,\nvirgmále nobis decus illuxit, quod nostræ memóriæ\ndivinae virtutis victóriam renovávit. Porro quanto fragilior sexus, quanto infirmius\nvásculum, quod repórtat ex\nhoste triuámphum; tanto majóri\ndiábolus oppróbrio confusiónis\ninduitur, tanto mirabílior Deus\nin Sanctis agnóscitur, tanto\nétiam rex Mártyrum Christus\nin propugnatricibus suis jucundius delectátur. Hinc est\nquod Salvátor noster, in hujus\nmundi campum potestátes aéreas debellaturus advéniens,\nnon elégit rhétores et philósophos, sed símplices ac ignáros:\ntalibusque versuta mundánæ\nsapiéntiæ arguménta convíncit.\n\nDicatur Canticum Te Deum\nlaudámus.\n\nAnte Laudes Y. Ora pro nobis beáta Catbarina.Rr. Ut digni\nefficiámur promissiónibus ChriStt.\n\nAD LAUDES ET HORAS.\nOmnia ut in Festo, servato\nmodo diei infra Octavam Simplicem.\nAD PRETIOSA.\n\nLegendum est de Constitutionibus.\n——— —.\n. 5. ANDRE/E AVELLINI.\n\"m —M——\n\nDIE XXVI. NOVEMBRIS,\n\nS. ANDRE/E AVELLINI\nCONFESSORIS,\nDUPLEX, Oratio.\n\nDeus, Qui in corde beài\nAndrée /Confessóris tui,\nper árduum quotídie in virtutibus proficiéndi votum, admi.\nrábiles ad te ascensiónes dis.\nposuisti : concéde nobis, ipsius\nméritis et intercessióne, ita\nejusdem grátiæ participes fieri,\nut perfectióra semper exse.\nquéntes, ad glóriæ tuæ fasti\ngium feliciter perducámur.\nPer,\nIN II. NOCTURNO.\n(Ex Breviario Romano.)\nLectio iv.\nA NbREAs Avellínus, dictus\nLX ántca Lancellóttus, apud\nCastrum Novum Lucánize pagum natus, inter ipsa infántiæ\nprimórdia futuræ sanctitátis\nnon obscura præbuit indicia.\nAdoléscens, ad lítteras addiscéndas patérna e domo egrésSus, lubricam illius zetàátis\nsémitam inter bonárum ártium\nstádia ita perégit, ut sapiéntiæ. initium, quod est timor\nDónini, ob óculos potissimum\nhabére nunquam przetermíserit. Cum egrégia perinde forma\neximium  castilátis studium\nconjunxit, quo impudiícas sepe\nmulíerum insídias elusit, intérdum étiam apértam vim\npropulsávit. Clericáli milítiæ\njampridem adscriptus, Neápolim se cóntulit, ut legálibus\ndisciplinis vacáret : ibique Jurisprudéntize láuream adéptus,\natque intérea ad sacerdotálem\ndignitátem evéctus, causárum\npatrocinia in foro dumtaxat",
+ "chars": 2454,
+ "word_count": 358,
+ "mean_conf": 84.24,
+ "weak_pct": 14.53,
+ "weak_words": [
+  [
+   65.4,
+   "IOI4"
+  ],
+  [
+   41.0,
+   "NOVEMHLRIS."
+  ],
+  [
+   45.4,
+   "Honilia"
+  ],
+  [
+   18.9,
+   "tertia"
+  ],
+  [
+   68.0,
+   "Damiáni."
+  ],
+  [
+   36.8,
+   "ERN."
+  ],
+  [
+   0.0,
+   " JoniE,"
+  ],
+  [
+   0.0,
+   "divinae"
+  ],
+  [
+   43.7,
+   "triüámphum;"
+  ],
+  [
+   26.9,
+   "talibüsque"
+  ],
+  [
+   51.7,
+   "mundánze"
+  ],
+  [
+   0.0,
+   "sapiéntize"
+  ],
+  [
+   67.9,
+   "laudámus."
+  ],
+  [
+   47.7,
+   "Catbarina.Rr."
+  ],
+  [
+   63.5,
+   "Ut"
+  ],
+  [
+   43.6,
+   "efficiámur"
+  ],
+  [
+   57.9,
+   "Stt."
+  ],
+  [
+   57.0,
+   "|"
+  ],
+  [
+   29.9,
+   "———"
+  ],
+  [
+   29.9,
+   "—."
+  ],
+  [
+   49.7,
+   "ANDRE/E"
+  ],
+  [
+   38.1,
+   "\"m"
+  ],
+  [
+   0.0,
+   "—M——"
+  ],
+  [
+   0.0,
+   "NOVEMBRIS,"
+  ],
+  [
+   69.1,
+   "Oratio."
+  ],
+  [
+   34.9,
+   "beài"
+  ],
+  [
+   35.1,
+   "Andrée"
+  ],
+  [
+   21.8,
+   "/Confessóris"
+  ],
+  [
+   25.5,
+   "virtü-"
+  ],
+  [
+   59.1,
+   "admi."
+  ],
+  [
+   0.0,
+   "posuisti"
+  ],
+  [
+   31.7,
+   "participes"
+  ],
+  [
+   24.1,
+   "fasti"
+  ],
+  [
+   0.0,
+   "feliciter"
+  ],
+  [
+   53.4,
+   "NbREAs"
+  ],
+  [
+   55.0,
+   "LX"
+  ],
+  [
+   53.5,
+   "Lucánize"
+  ],
+  [
+   63.7,
+   "infántiz"
+  ],
+  [
+   64.7,
+   "sanctitátis"
+  ],
+  [
+   43.9,
+   "zetàátis"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.38
+}

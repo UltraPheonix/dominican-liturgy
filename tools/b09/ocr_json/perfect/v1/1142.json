@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 1142,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "IOSÓ DIE V. APRILIS. S. VINCI\n\nLuctE doctrínæ rutilans serénae,\nAmbitum terra? pelagique luStraus,\nSemper ardénti resonándo sacrum\nPéctore verbum :\n\nDuMw viam cunctis réseras\nsalutis, j\nOrbis occásum canis et propín-\n\nquum,\nJure te clarum genus omne\nreddit\nProdigiórum.\nHiNC, velut solis rádius cadéntis,\nCónditus terra Brítonum remóta,\nPulchrior regnis óriens supérnis,\næthera scandis.\nANGELIS septus, decorátus\nastris,\nDoctor et Virgo, géminis corónis\nInter illástres ánimas refulges,\nMunere Christi.\nSir. Patri, Nato, páriter coacvo\nFlámini sancto salus una, cujus\nNomen in czelissine fine laudat\nSpíritus omnis. Amen.\n\nIN I. NOCTURNO.\n\nAna.Atténtam matrem réddidit latrans in ventre cátulus,\nut quæreret, quem édidit, qualis esset infántulus. Psalmi de\nCommuni unius Confessoris\npag. 68*. et sequentibus.\n\nAna.Vincéntii sublímitas quæ\nsit futàro témpore matris monstrat agílitas, roburque datum\ncórpori.\n\nAna. Religiónem ínclytam\npostquam subit Domínici, virtutem sibi prastitam laudc\nmonstrat multiplici.\n\n,\n\nENTII FERRERII. TEMP, QUADR\n\nY. Amávit eum Dóminus «q\nornávit eum. Ey. Stolam glória.\nínduit eum.\n\nDe Epístola secunda beáti\nPauli Apóstoli ad Corínthios.\nLectio j. Cap. s.\nCIMUS enim quóniam si ter.\nréstris domus nostra hujus\nhabitatiónis dissolvátur, quod\nadificatiónem ex Deo hab.\nmus, domum non manufáctam,\naetérnam in calis. Nam et in\nhoc ingemiscimus, habitatió.\nnem nostram, qua de celo\nest, superíndui cupiéntes : s\ntamen vestíti, non nudi inveniámur. Nam et qui sumus in\nhoc tabernáculo, ingemíscimus\ngraváti : eo quod nólumus exspoliári, sed supervestíri, ut\nabsorbeátur quod mortále est,\na vita.\nly. j. Summus parens ac rector géntium, in véspere labéntis saeculi, novum vatem misit\nVincéntium, christiáni magístrum pópuli: refert instáre Dei\njudícium, * Quod spectábunt\ncunctórum óculi. y. Timéte\nDeum, clamat saepius : venit\nhora judícii ejus. — Quod spectábunt cunctórum óculi.\nLectio ij.\nUDENTES igitur semper,\nsciéntes quóniam dum sumus in córpore, peregrinámur\na Dómino : (per fidem enim\nambulámus, et non per spé\nciem) audémus autem, et bonam voluntátem habémus magis peregrinári a córpore, et\nprasséntes esse ad Dóminum.\nEt ídeo conténdimus sive abs\néntes, sive præséntes placére\nilli; Omnes enim nos manifestári opórtet ante tribunalChr\nsti, ut réferat unusquísque prórts Fe —",
+ "chars": 2310,
+ "word_count": 363,
+ "mean_conf": 88.13,
+ "weak_pct": 10.19,
+ "weak_words": [
+  [
+   12.9,
+   "LuctE"
+  ],
+  [
+   48.1,
+   "rénae,"
+  ],
+  [
+   50.0,
+   "terra?"
+  ],
+  [
+   55.5,
+   "pelagique"
+  ],
+  [
+   58.1,
+   "DuMw"
+  ],
+  [
+   53.9,
+   "j"
+  ],
+  [
+   63.0,
+   "HiNC,"
+  ],
+  [
+   66.4,
+   "ZEthera"
+  ],
+  [
+   44.5,
+   "acvo"
+  ],
+  [
+   65.7,
+   "pag."
+  ],
+  [
+   65.7,
+   "68*."
+  ],
+  [
+   67.9,
+   "Ana.Vincéntii"
+  ],
+  [
+   56.2,
+   "futàro"
+  ],
+  [
+   56.5,
+   "prastitam"
+  ],
+  [
+   7.8,
+   "multiplici."
+  ],
+  [
+   62.6,
+   "——"
+  ],
+  [
+   68.5,
+   "«q"
+  ],
+  [
+   17.7,
+   "glória."
+  ],
+  [
+   50.0,
+   "Corínthios."
+  ],
+  [
+   67.1,
+   "s."
+  ],
+  [
+   69.0,
+   "hab."
+  ],
+  [
+   46.2,
+   "aetérnam"
+  ],
+  [
+   65.8,
+   "habitatió."
+  ],
+  [
+   35.6,
+   "celo"
+  ],
+  [
+   57.2,
+   "ly."
+  ],
+  [
+   42.3,
+   "saeculi,"
+  ],
+  [
+   42.2,
+   "óculi."
+  ],
+  [
+   14.6,
+   "semper,"
+  ],
+  [
+   66.0,
+   "|ambulámus,"
+  ],
+  [
+   59.0,
+   "et"
+  ],
+  [
+   58.6,
+   "abs"
+  ],
+  [
+   69.0,
+   "placére"
+  ],
+  [
+   63.4,
+   "illi;"
+  ],
+  [
+   13.4,
+   "tribünalChr"
+  ],
+  [
+   31.2,
+   "rts"
+  ],
+  [
+   8.6,
+   "Fe"
+  ],
+  [
+   19.3,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 270,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "188 PER OCTAVAM Ci\n\n* De Festis ac Memoriis infra\nOctavam Corporis Christi faciendis vel omittendis dicitur\nin Rubricis generalibus 3$ xxiij.\nnumero I. et $ xxiv. numeris 4.\net 5.\n\nPER OCTAVAM\nCORPORIS CHRISTI.\n\nQuando infra Octavam Corporis Christi de ipsa agitur, hoc\nmodo fiat Officium, nisi Dominica fuerit.\n\nAD MATUTINUM.\n\nInvitatorium Christum Regem\nadorémus. et Hymnus Sacris\nsolémniis. ut in Festo, pag. 176.\n\nIN NOCTURNO.\n\nPsalmus Beátus vir, qui non\nábiit. cum octo ceteris ut in\nFesto, pag. 177. et sequentibus.\n\nSuper novem Psalmos una\ntantum Antiphona juxta ordinem et numerum dierum infra\nOctavam hic respective notata.\n\n\" Prima die infra Octavam,\nsuper Psalmos sola Ana. Fructum salutiferum gustándum\ndedit Dóminus mortis suce\ntémpore.\n\n\"I Secunda die infra Octavam,\nsuper Psalmos sola Ana. A\nfructu fruménti et vini multiplicáti fidéles in pace Christi\nrequiéscunt.\n\n\" Tertia die infra Octavam,\nsuper Psalmos sola Ana. Communióne cálicis, quo Deus ipse\nsumitur, non vitulórum sánguine, congregávit nos Dóminus.\n\n* Quarta die infra Octavam,\nsuper Psalmos sola Ana. Memor\nsit Dóminus sacrifícii nostri :\net holocáustum nostrum pingue fiat,\n— MÀ\nORPORIS CHRISTI.\n\n*T Quinta die infra Octavam.\nsuper Psalmos sola Aua. Pari.\ntur nobis mensa Dómini advér.\nsus omnes, qui tribulant nos,\n\nVersiculus, tres Lectiones et\ntria Responsoria ut per Ferias\nsuis locis notatum est.\n\nDicatur Canticum Te Deum.\n\nAnte Laudes Y. Comédi favum cum melle meo, alleluia,\nE. Bibi vinum meum cum lacte\nmeo, alleluia.\n\nAD LAUDES.\n\nSuper Psalmos sola Ana. Sapiéntia cedificávit sibi domum:\nmiscuit vinum, et pósuit mensam, alleluia. Psalmus Dóminus\nregnávit. cum ceteris, pag. 17.\n\nCapitulum, 1. Cor. r1,\n\nOMINUS Jesus, in qua nocte\nD tradebátur, accépit panem, et grátias agens fregit et\ndixit : Accipite, et manducáte :\nhoc est corpus meum, quod\npro vobis tradétur.\n\nHymnus.\n\nERRUM supérnum pródiens.\n\nNec Patris linquens déxte-\n\nram,\nAd opus suum éxiens,\nVenit ad vitis vésperam.\nIN mortem a discipulo\nSuis tradéndus cemulis,\nPrius in vitae férculo\nSe trádidit discipulis. |.\nQuikus sub bina specie\nCarnem dedit et sánguinem :\nUt duplicis substántice\nTotum cibáret hóminem.\nSE nascens dedit sócium,\nConvéscens in edulium,\nSe móriens in prétium,\nSe regnans dat in preemlIum.\nO saLuTARIS hóstla,\nQuæ cæli pandis óstium :\nBella premunt hostília,\n\nDa robur, fer auxilium. —",
+ "chars": 2360,
+ "word_count": 387,
+ "mean_conf": 89.18,
+ "weak_pct": 8.27,
+ "weak_words": [
+  [
+   29.2,
+   "188"
+  ],
+  [
+   69.9,
+   "Rubricis"
+  ],
+  [
+   1.6,
+   "Invitatorium"
+  ],
+  [
+   1.6,
+   "Christum"
+  ],
+  [
+   53.7,
+   "\""
+  ],
+  [
+   44.2,
+   "Ana."
+  ],
+  [
+   49.9,
+   "—"
+  ],
+  [
+   49.9,
+   "MÀ"
+  ],
+  [
+   56.7,
+   "*T"
+  ],
+  [
+   44.9,
+   "Aüa."
+  ],
+  [
+   66.9,
+   "Pari."
+  ],
+  [
+   60.8,
+   "Y."
+  ],
+  [
+   52.5,
+   "allelüia,"
+  ],
+  [
+   12.5,
+   "cedificávit"
+  ],
+  [
+   68.9,
+   "domum:"
+  ],
+  [
+   69.3,
+   "allelüia."
+  ],
+  [
+   26.1,
+   "ceteris,"
+  ],
+  [
+   38.5,
+   "Accipite,"
+  ],
+  [
+   0.0,
+   "vitis"
+  ],
+  [
+   16.4,
+   "cemulis,"
+  ],
+  [
+   50.4,
+   "vitae"
+  ],
+  [
+   35.6,
+   "|."
+  ],
+  [
+   3.0,
+   "Quikus"
+  ],
+  [
+   55.8,
+   "substántice"
+  ],
+  [
+   68.1,
+   "SE"
+  ],
+  [
+   64.3,
+   "|"
+  ],
+  [
+   30.8,
+   "preemlIum."
+  ],
+  [
+   25.3,
+   "saLuTARIS"
+  ],
+  [
+   48.6,
+   "hóstla,"
+  ],
+  [
+   67.4,
+   ":"
+  ],
+  [
+   25.8,
+   "auxilium."
+  ],
+  [
+   1.9,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

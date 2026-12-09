@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 278,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "192 INFRA HEBDOM.\n\n5. Omnípotens sermo tuus\nDómine a regálibus sédibus\nvenit, alleluia. .\n\nCapitulum Ecce dies véniunt.,\nHymnus Vox clara ecce íntonat et X. Vox clamántis.,\npag. 20. et pag. 21.\n\nAd Benedictus Ana., Ave María grátia plena : Dóminus tecum : benedícta tu in muliéribus, alleluia. Oratio.\n\nXCITA, quaesumus Dómine\n\npoténtiam tuam, et veni,\net magna nobis virtute succurre, ut per auxilium grátiæ\ntuc, quod nostra peccáta praepédiunt, indulgéntia tuæ propitiatiónis accéleret. Qui vivis.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nCapitula, RR. et XY. de Adventu, ut in Psalterio.\n\nAD VESPERAS.\n\nAntiphonæ super Psalmos et\nPsalmi ut in Dominicis per\nannum, pag. r24.\n\nCapitulum Ecce dies véniunt.\net Hymnus Cónditor alme síderum., pag. 127.\n\n. Roráte celi désuper, et\nnubes pluant justum. Er. Aperiátur terra, et gérminet Salvatórem,\n\nAd Magnificat Ana O.\n\nOratio Excita, quaesumus.,\nut in Laudibus.\n\nFERIA SECUNDA.\nDe Isaía Prophéta,\n\nLectio j. Cap. 54.\n\nAUDA stérilis que non pa-\n\n— ris : decánta laudem, et|\nhinni quæ non pariébas :quóniam multi filii desértæ magis\nquam ejus, quæ habet virum\ndicit Dóminus. Diláta locum\ntentórii tui, et pelles taberna-\n. IV. ADVENTUS.\n\n—— —\n\nculórum tuórum exténde, nc\nparcas : longos fac funiculos\ntuos, et clavos tuos consólida\nAd déxteram enim, et ad lovam penetrábis : et semen\ntuum gentes hereditábit, et\ncivitátes desértas inhabitábit,\nHac dicit Dóminus Deus\nConvertímini ad me, et sali\néritis. Ey. Deo grátias.\nLectio ij.\nOLI timére quia non confundéris, neque erubé.\nsces : non enim te pudébit,\nquia confusiónis adolescéntia\ntue obliviscéris, et oppróbrii\n viduitátis tuæ non recordáberis ámplius. Quia dominábitur\ntui qui fecit te, Dóminus exerCítuum nomen ejus : et redémptor tuus sanctus [srael, Deus\nomnis terrae vocábitur. Quia\nut mulierem derelíctam et mzréntem spíritu vocávit te Dóminus, et uxórem ab adolescéntia abjéctam, dixit Deus\ntuus. Hæc dicit ...\nLectio iij.\nA? punctum in módico derelíqui te, et in miseratiónibus magnis congregábo te.\nIn moménto indignatiónis abscóndi fáciem meam parumper\na te, et in misericórdia sempitérna misértus sum tui : dixit\nredémptor tuus Dóminus. Sicut\nin diébus Noe istud mihi est,\ncui jurávi ne inducerem aquas\nNoe ultra supra terram : SIC\njurávi ut non iráscar tibi, et\nnon increpem te. Hæc dicit ...\nAd Benedictus Ana. Dicit Dóminus : Pceeniténtiam ágite :\nappropinquávit enim regnum\ncaelórum, alleluia.\nAd Maznificat Ana. O.\n\n——M",
+ "chars": 2426,
+ "word_count": 410,
+ "mean_conf": 89.73,
+ "weak_pct": 6.59,
+ "weak_words": [
+  [
+   63.4,
+   "Aiia,"
+  ],
+  [
+   63.6,
+   "quaesumus"
+  ],
+  [
+   0.0,
+   "tuc,"
+  ],
+  [
+   23.3,
+   "RR."
+  ],
+  [
+   66.8,
+   "XY."
+  ],
+  [
+   62.8,
+   "Er."
+  ],
+  [
+   18.4,
+   "Prophéta,"
+  ],
+  [
+   68.3,
+   "stérilis"
+  ],
+  [
+   29.8,
+   "—"
+  ],
+  [
+   40.6,
+   "filii"
+  ],
+  [
+   67.9,
+   "funiculos"
+  ],
+  [
+   3.5,
+   "lo-"
+  ],
+  [
+   61.0,
+   ":"
+  ],
+  [
+   64.4,
+   "semen"
+  ],
+  [
+   29.4,
+   "inhabitábit,"
+  ],
+  [
+   65.7,
+   "Hac"
+  ],
+  [
+   24.3,
+   "Deus"
+  ],
+  [
+   68.6,
+   "sali"
+  ],
+  [
+   64.6,
+   "Ey."
+  ],
+  [
+   69.8,
+   "erubé."
+  ],
+  [
+   36.2,
+   "adolescéntia"
+  ],
+  [
+   57.9,
+   " viduitátis"
+  ],
+  [
+   54.3,
+   "omnis"
+  ],
+  [
+   67.4,
+   "terrae"
+  ],
+  [
+   66.3,
+   "SIC"
+  ],
+  [
+   28.0,
+   "Pceeniténtiam"
+  ],
+  [
+   32.4,
+   "——M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.24
+}

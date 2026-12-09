@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 244,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 195.0,
+ "text": "158 LITANIæ $\n\nAb immuundis cogitationibus,\nlibera nos Dómine.\n\nA cæcitáte cordis, libera.\n\nA fulgureettempestáte, libera.\n\nA peste, fame et bello, libera.\n\nA flagéllo terraemótus, libera.\n\nAb omni malo, libera.\nPer mystérium sancte Incarnatiónis tuae, libera.\nPer Passiónem et Crucem\ntuam, libera.\nPer gloriósam Resurrectiónem\ntuam, libera.\nPer admirábilem Ascensiónem\ntuam, libera.\nPer grátiam sancti Spíritus\nParácliti, libera.\nIn die Judiícii, libera.\nPeccatóres, Ey. Te rogámus,\naudi nos.\nUt pacem nobis dones, te rogámus.\n\nUt misericórdia et pietas tua\nnos custódiat, te rogámus,\naudi nos.\n\nUt Ecclésiam tuam sanctam\nrégere et conserváre dignéris, te rogámus, audi nos.\n\nUt Domnum Apostólicum, et\nomnes gradus Ecclesiæ in\nsancta religióne conserváre\ndignéris, te rogámus, audi\nnos.\n\nUt Episcopos et Przelátos noStros et cunctas congregatiónes illis commíssas in tuo\nsancto servitio conserváre\ndignéris, te rogámus.\n\nUt inimícos sanctae Ecclesiæ\nhumiliáre dignéris, te rogámus, audi nos,\n\nUt Régibus et Princípibus\nnostris pacem et veram\nconcórdiam ^ atque  victóriam donáre diguéris, te rogamus, audi nos,\n\nUt cunctum pópulum christiá-\n\n, dum pretióso Sánguine tuo\nSANCTORUM.\n\n— M\n\nredémptum conserváre qi.\ngnéris, te rogámus, audi nos,\n\nUt ómnibus benefactóribus no.\nstris sempitérna bona retrj.\nbuas, te rogámus, audi nos,\n\nUt ánimas nostras et paréntum nostrórum ab ætérna\ndamnatióne erípias, te rog.\nmus, audi nos. :\n\nUt fructus terræ dare, et con.\nserváre dignéris, te. rogá.\nmus, audi nos.\n\nUt óculos misericórdia tue\nsuper nos reducere dignéris,\nte rogámus, audi nos.\n\nUtobséquiumservitutis nostre\nrationábile fácias, te rogámus, audi nos.\n\nUt mentes nostras ad caléstia\ndesidéria érigas, te rogámus,\n\nUt misérias páuperum et captivórum intuéri et releváre\ndignéris, te rogámus.\n\nUt loca nostra et omnes habitántes in eis visitáre et\nconsolári dignéris, te rogámus, audi nos.\n\nUt civitátem istam et omnem\npópulum ejus protégere et\nconserváre dignéris, te rogámus, audi nos.\n\nUt omnes fidéles navigánteset\nitinerántes ad portum salutis perducere dignéris, te rogámus, audi nos.\n\nUt reguláribus disciplínis nos\ninstruere dignéris, te rogámus, audi nos. ó\n\nUt ómnibus fidélibus defunctis\nréquiem ætérnam dones, te\nrogámus, audi nos.\n\nUt nos exaudire dignéris, te\nrogámus, audi nos.\n\nFili Dei, te rogámus.\n\nAgnus Dei, qui tollis peccáta\nmundi. ly. Parce nobis Doómine. y\n\nAgnus Dei, qui tollis peccáta",
+ "chars": 2410,
+ "word_count": 376,
+ "mean_conf": 88.19,
+ "weak_pct": 9.04,
+ "weak_words": [
+  [
+   56.8,
+   "LITANIZE"
+  ],
+  [
+   67.2,
+   "$"
+  ],
+  [
+   37.7,
+   "cogitationibus,"
+  ],
+  [
+   19.1,
+   "czecitáte"
+  ],
+  [
+   21.9,
+   "libera."
+  ],
+  [
+   23.4,
+   "sancte"
+  ],
+  [
+   32.9,
+   "libera."
+  ],
+  [
+   44.8,
+   "Judiícii,"
+  ],
+  [
+   42.6,
+   "gámus."
+  ],
+  [
+   0.0,
+   "Ecclésice"
+  ],
+  [
+   61.8,
+   "Episcopos"
+  ],
+  [
+   41.9,
+   "Stros"
+  ],
+  [
+   23.3,
+   "servitio"
+  ],
+  [
+   34.3,
+   "sanctae"
+  ],
+  [
+   41.6,
+   "concórdiam"
+  ],
+  [
+   41.2,
+   "^"
+  ],
+  [
+   56.2,
+   "|,"
+  ],
+  [
+   41.7,
+   "dum"
+  ],
+  [
+   16.7,
+   "—"
+  ],
+  [
+   16.7,
+   "M"
+  ],
+  [
+   64.4,
+   "retrj."
+  ],
+  [
+   63.3,
+   ":"
+  ],
+  [
+   20.0,
+   "con."
+  ],
+  [
+   54.2,
+   "te."
+  ],
+  [
+   45.3,
+   "misericórdia"
+  ],
+  [
+   9.9,
+   "tue"
+  ],
+  [
+   40.0,
+   "caléstia"
+  ],
+  [
+   31.3,
+   "rogá-"
+  ],
+  [
+   37.0,
+   "ó"
+  ],
+  [
+   13.6,
+   "exaudire"
+  ],
+  [
+   53.1,
+   "ly."
+  ],
+  [
+   50.9,
+   "Doó-"
+  ],
+  [
+   60.4,
+   "y"
+  ],
+  [
+   69.0,
+   "——"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

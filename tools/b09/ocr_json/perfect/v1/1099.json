@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 1099,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "]\nDIE XXV.\n1L IN ANNUNTIAT\nTEMPORE QUA\nTOTUM D\n\nAD I. VESPERAS. !\n\nSuper Psalmos Ana. Ave||\nMaría grátia plena : Dóminus |:\ntecum : benedícta tu in muliéribus. Psalmus Laudáte pueri. |.\ncum ceteris, pag. 145.\n\nCapitulum. Isa. 7.\nccÉ Virgo concípiet, et páEe Filium, et vocábitur\nnomen ejus Emmánuel. Butyrum et mel cómedet, ut sciat\nreprobáre malum, et elígere\nbonum.\nR. Quómodo fiet istud, respóndens ait María, quia virum non cognósco? Angelus\ni| | ad hac : * Spíritus sanctus\nsupervéniet in te, Et virtus\nAltissimi — obumbrábit — tibi.\nY. Ideóque quod nascétur ex\nte Sanctum vocábitur Fílius\nDei. — Spíritus sanctus. Glória. Et virtus Altíssimi obum-\n. | brábit tibi.\nHymnus.\nHic genuflectatur usque ad\nSumens illud Ave.\nVE maris stella,\nDei Mater alma,\nAtque semper Virgo,\nFelix cæli porta.\nSUMENS illud Ave\nGabriélis Ore,\nFunda nos in pace,\nMutans nomen Hevæ.\n\n- ——\n\nMARTII.\nONE B. M, V.\n\nDRAGESIALE.\n)JUPLEX.\n\nSOLVvE vincla reis,\nProfer lumen cæcis,\nMala nostra pelle,\nBona cuncta posce.\n\nMONSTRA te esse matrem :\n\nSumat per te preces,\nQui pro nobis Natus\n\"Tulit esse tuus.\n\nVIRGO Singuláris,\nInter omnes mitis,\n\nNos culpis solutos\nMites fac et castos.\n\nVITAM praesta puram,\nIter para tutum,\n\nUt vidéntes Jesum\nSemper collaetémur.\n\nSiT laus Deo Patri,\nSummo Christo decus,\nSpirítui sancto,\n\nTribus honor unus. Amen.\n\ny. Roráte caeli désuper, et\nnubes pluant justum. NH. Aperiátur terra, et gérminet Salvatórem.\n\nAd Magnificat Ana. Oriétur\nsicut sol Salvátor mundi, et\ndescéndet in uterum Vírginis\nsicut imber super gramen.\n\nOratio.\n\nD$ qui de beátæ Maríæ\n\nVirginis utero Verbum\ntuum, Angelo nuntiánte, carnem suscipere voluísti, praesta\nsupplicibus tuis : ut qui vere\neam Genitrícem Dei crédimus,\nejus apud tc intercessiónibus\nadjuvémur. Per eumdem.",
+ "chars": 1755,
+ "word_count": 300,
+ "mean_conf": 89.31,
+ "weak_pct": 7.0,
+ "weak_words": [
+  [
+   46.7,
+   "1L"
+  ],
+  [
+   46.7,
+   "IN"
+  ],
+  [
+   19.2,
+   "Capitulum."
+  ],
+  [
+   52.0,
+   "ccÉ"
+  ],
+  [
+   26.3,
+   "|"
+  ],
+  [
+   26.3,
+   "ad"
+  ],
+  [
+   60.2,
+   "—"
+  ],
+  [
+   34.5,
+   "."
+  ],
+  [
+   61.5,
+   "——"
+  ],
+  [
+   24.4,
+   "ONE"
+  ],
+  [
+   46.5,
+   "DRAGESIALE."
+  ],
+  [
+   48.3,
+   ")JUPLEX."
+  ],
+  [
+   33.0,
+   "\"Tulit"
+  ],
+  [
+   4.7,
+   "praesta"
+  ],
+  [
+   57.7,
+   "caeli"
+  ],
+  [
+   48.2,
+   "NH."
+  ],
+  [
+   62.4,
+   "Vírginis"
+  ],
+  [
+   0.0,
+   "D$"
+  ],
+  [
+   62.6,
+   "beátze"
+  ],
+  [
+   67.1,
+   "Maríze"
+  ],
+  [
+   0.0,
+   "supplicibus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.56
+}

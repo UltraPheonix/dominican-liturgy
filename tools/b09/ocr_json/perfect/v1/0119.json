@@ -1,0 +1,84 @@
+{
+ "volume": 1,
+ "pdf_page": 119,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "AD PRI\n\n* Si vero dictum fuerit Capitulum Pacem et veritátem., dicatur sequens Oratio.\n\nDomine Deus omnípotens, |.\nD qui ad princípium hujus |.\ndiéi nos pervenire fecísti, tua\nnos hódie salva virtute : ut in\nhac die ad nullum declinémus\npeccátum; sed semper ad\ntuam justítiam faciéndam nostra procédant elóquia, dirigántur cogitatiónes et ópera :\nPer Dóminum nostrum.\n\nDóminus vobíscum. NH. Et\ncum spíritu tuo.\n\nBenedicámus Dómino. K. Deo\ngrátias.\n\nMODUS DICENDI PRIMAM\nDOMINICA IN SEPTUAGESIMA\nET DEINCEPS IN DOMINICIS\nUSQUE AD RAMOS INCLUSIVE,\nQUANDO DE DOM. AGITUR :\n\nPater., Credo., X. Deus in\nadjutórium., Hymnus Jam lucis orto sidere, pag. 27.\n\nPsalmus 21.\n\nEUSs Deus meus réspice\n\nin me : quare me dercliquisti? * longe a salute mea\nverba delictórum meórum.\n\nDeus meus clamábo per\ndiem, et non exáudies : * et\nnocte, et non ad insipiéntiam\nmihi.\n\nTu autem in sancto hábitas, *\nlaus Israel.\n\nIn te speravérunt patres nostri : * speravérunt, et liberásti\neos.\n\nAd te clamavérunt, et salvi.\nfacti sunt : * in te speravérunt,.\net non sunt confusi.\n\nEgo autem sum vermis, et\nnon homo : * oppróbrium hóminum, et abjéctio plebis.\n\nFPRJAED, — 2\n\nOmnes vidéntes me derisérunt me : * locuti sunt lábiis et\nmovérunt caput.\n\nSperávit in Dómino, erípiat\neum : * salvum fáciat eum,\nquóniam vult eum.\n\nQuóniam tu es, qui extraxísti\nme de ventre : * spes mea ab\nubéribus matris meæ.\n\nIn te projéctus sum ex utero : * de ventre matris meæ\nDeus meus es tu, * ne discésseris a me :\n\nQuóniam tribulátio próxima\nest : * quóniam non est qui ádjuvet.\n\nCircumdedérunt me vituli\nmulti : * tauri pingues obsedérunt me.\n\n\" Aperuérunt super me Os\nsuum, * sicut leo rápiens et rugiens.\n\nSicut aqua effusus sum : *\net dispérsa sunt ómnia ossa\nmea.\n\nFactum est cor meum tamquam cera liquéscens * in médio ventris mei.\n\nAruit tamquam testa virtus\nmea, tet lingua mea adhaesit\nfáucibus meis : * et in pulverem\nmortis deduxisti me.\n\nQuóniam circumdedérunt me\ncanes multi : * concilium malignántium obsédit me.\n\nFodérunt manus meas et pedes meos : * dinumeravérunt\nómnia ossa mea.\n\nIpsi vero consideravérunt et\ninspexérunt me : * divisérunt\nsibi vestiménta mea, et super\nvestem meam misérunt sortem.\n\nTu autem Dómine ne elongáveris auxilium tuum a me : *\nad defensiónem meam cónspice.",
+ "chars": 2256,
+ "word_count": 412,
+ "mean_conf": 91.28,
+ "weak_pct": 4.13,
+ "weak_words": [
+  [
+   58.6,
+   "veritátem.,"
+  ],
+  [
+   58.6,
+   "di-"
+  ],
+  [
+   10.7,
+   "pervenire"
+  ],
+  [
+   37.6,
+   "NH."
+  ],
+  [
+   60.9,
+   "Credo.,"
+  ],
+  [
+   68.6,
+   "X."
+  ],
+  [
+   39.0,
+   "EUSs"
+  ],
+  [
+   58.7,
+   "salvi."
+  ],
+  [
+   34.6,
+   "speravérunt,."
+  ],
+  [
+   9.4,
+   "FPRJAED,"
+  ],
+  [
+   8.4,
+   "IMAM."
+  ],
+  [
+   57.3,
+   "\""
+  ],
+  [
+   66.1,
+   "Os"
+  ],
+  [
+   30.8,
+   "tet"
+  ],
+  [
+   41.3,
+   "adhaesit"
+  ],
+  [
+   29.1,
+   "deduxisti"
+  ],
+  [
+   58.9,
+   "ómnia"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.15
+}

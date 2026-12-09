@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 198,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "112 SABDATO AD\n\nSímilis factus sum pellicáno\nsolitudinis : * factus sum sicut\nnyctícorax in domicilio. —\n\nVigilávi, * et factus sum sicut\npasser solitárius in tecto.\n\nTota die exprobrábant mihi\ninimíci mei : * et qui laudábant me advérsum me jurábant.\n\nQuia cínerem tamquam panem manducábam, * et potum meum cum fletu miscébam.\n\nA fácie irz et indignatiónis\ntue : * quia élevans allisisti\nme.\n\nDies mei sicut umbra declinavérunt : * et ego sicut faenum árui.\n\nTu autem Dómine in ætérnum pérmanes : * et memoriále tuum in generatiónem et\ngeneratiónem.\n\nTu exsurgens  miseréberis\nSion : * quia tempus miseréndi\nejus, quia venit tempus.\nQuóniam placuérunt servis\ntuis lápides ejus : * et terræ\nejus miserebuntur.\n\nEt timébunt gentes nomen\ntuum Dómine, * et omnes rcges terræ glóriam tuam.\n\nQuia  adificávit Dóminus\nSion : * et vidébitur in glória\nsua.\n\nRespéxit in oratiónem humílium :* et non sprevit precem\neórum.\n\nScribántur hac in generatióne áltera : * et pópulus,\nqui creábitur, laudábit Dóminum :\n\nQuia prospéxit de excélso\nsancto suo : * Dóminus de cælo in terram aspéxit :\n\nUt audíret gémitus compeditórum : * ut sólveret fílios interemptórum :\nMATUTINUM. *—\n\nUt annuntient in Sion nomen\nDómini : * et laudem ejus in\nJerusalem.\n\nIn conveniéndo pópulos ig\nunum, * et reges ut sérviant\nDómino.\n\nRespóndit ei in via virtutis\nsu : * Paucitátem diérum\nmeórum nuntia mihi.\n\nNe révoces me in dimídio dic.\nrum meórum : * in generatiónem et generatiónem anni\ntui.\n\nInitio tu Dómine terram fundásti : * et ópera mánuum tuárum sunt celi.\n\nIpsi períbunt, tu autem pérmanes : * et omnes sicut vestiméntum veteráscent.\n\nEt sicut opertórium mutábis\neos, et mutabuntur : * tu autem\nidem ipse es, et anni tui non\ndeficient.\n\nFílii servórum tuórum habitábunt : * et semen eórum in\nseculum dirigétur.\n\nPsalmus 102.\n\nENEDIC ánima mea Dómino: * et ómnia, quæ intra\nme sunt, nómini sancto ejus.\n\nBénedic ánima mea Dómino:*\net noli oblivísci omnes retributiónes ejus : un\n\nQui propitiátur ómnibus iniquitátibus tuis :* qui sanatomnes infirmitátes tuas.\n\nQui rédimit de intéritu vitam\ntuam : * qui corónat te in misericórdia et miseratiónibus.\n\nQui replet in bonis desidérium\ntuum : * renovábitur ut áquila\njuvéntus tua : '\n\nFáciens misericórdias Dóminus : * et judícium ómnibus\ninjuriam patiéntibus. ,\n\nNotas fecit vias suas Móysi, *\nfiliis Israel voluntátes suas.\n\nRS m — À",
+ "chars": 2357,
+ "word_count": 425,
+ "mean_conf": 89.28,
+ "weak_pct": 7.06,
+ "weak_words": [
+  [
+   56.9,
+   "SABDATO"
+  ],
+  [
+   0.0,
+   "domicilio."
+  ],
+  [
+   59.1,
+   "—"
+  ],
+  [
+   50.7,
+   "irz"
+  ],
+  [
+   14.1,
+   "allisisti"
+  ],
+  [
+   27.9,
+   "fae-"
+  ],
+  [
+   67.7,
+   "rc-"
+  ],
+  [
+   32.6,
+   "terrze"
+  ],
+  [
+   14.2,
+   " adificávit"
+  ],
+  [
+   51.3,
+   "compedi-"
+  ],
+  [
+   0.0,
+   "€—"
+  ],
+  [
+   69.7,
+   "cjus"
+  ],
+  [
+   5.0,
+   "Jerusalem."
+  ],
+  [
+   62.8,
+   "su"
+  ],
+  [
+   59.1,
+   "dic."
+  ],
+  [
+   66.3,
+   "tuá-"
+  ],
+  [
+   10.3,
+   "celi."
+  ],
+  [
+   49.3,
+   ":"
+  ],
+  [
+   49.3,
+   "*"
+  ],
+  [
+   65.9,
+   "eos,"
+  ],
+  [
+   42.0,
+   "seculum"
+  ],
+  [
+   68.7,
+   "no:"
+  ],
+  [
+   68.5,
+   "quz"
+  ],
+  [
+   16.7,
+   "un"
+  ],
+  [
+   61.7,
+   "áquila"
+  ],
+  [
+   53.4,
+   "filiis"
+  ],
+  [
+   22.9,
+   "RS"
+  ],
+  [
+   21.0,
+   "m"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   28.1,
+   "À"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

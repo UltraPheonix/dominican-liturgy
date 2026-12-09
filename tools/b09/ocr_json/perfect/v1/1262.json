@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1262,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "1176 DIE XXIV. MAI. B. M. V.\n\nHymnus.\n\nPE dum Christi pópulus\nS cruéntis\nHostis infénsi premerétur ar-\n\nmis,\nVenit adjutrix pia Virgo, cælo\nLapsa seréno.\nPRISCA sic Patrum monuménta narrant,\nTempla testántur spóliis opimis\nClara, votivo repetita cultu\nFesta quotánnis.\n\nEN novi grates líceat Mariae\nCántici laetis módulis reférre\nPro novis donis, resonánte\n\nplausu\nUrbis et orbis.\nO piES felix, memoránda\n\nfastis,\n\nQua Petri Sedes fídei Magistrum\n\nTriste post lustrum réducem\nbeáta\n\nSorte recépit !\nVIRGINES Caste pueríque\npuri,\nGéstiens clerus populusque\ngrato\nCorde Regínæ celebráre cæli\nMunera certent.\nViRGINUM Virgo, benedícta\nJesu\nMater, hzc auge bona : fac,\nprecámur,\nUt gregem Pastor pius ad salutis\nPáscua ducat.\nTE per ætérnos venerémur\nannos,\nTrinitas summo celebránda\nplausu :\nTe fide mentes, resonóque linguae\nCármine laudent. Amen.\nY. Ora pro nobis sancta Dei\nGénitrix, alleluia, kN. Ut di-|\ngni efficiámur promissiónibus\nChristi, alleluia.\nAUXILII CHRISTIANORU M.\n\nAd Magnificat Ana, Ec,\nMaría erat spes nostra, 4\nquam confugimus in auxilium\nut liberáret nos : et venit ip\nadjutórium nobis, alleluia,\nOratio.\nO'gresws et miséricors\nDeus, qui ad defensiónem\npópuli christiáni, in beatíss.\nma Vírgine María perpétuum\nauxilium mirabiliter consti.\ntuísti : concéde propitius ut\ntali praesidio muniti certántes\nin vita, victóriam de hoste ma.\nligno cónsequi valeámus in\nmorte. Per.\n\nAD UTRUMQUE\nCOMPLETORIUM.\nSuper Psalmos Aa. Virgo\nMaría, non est tibi similis nata\nin mundo inter mulíeres, flo.\nrens ut rosa, fragrans sicut\nlilium : ora pro nobis sancta\nDei Génitrix, alleluia.\n1 AntepenultimaStrophaHymni Tempore Resurrectionis :\n\nQU/ESUMUS, Auctorómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\n\n*T Antepenultima Stropha\nTempore Ascensionis :\nTv esto nostrum gáudium,\nQui es futurus præmium :\nSit nostra in te glória,\nPer cuncta semper secula.\nDuæ ultimze Strophae\nutroque Tempore :\nManiA Mater grátia,\nMater misericórdiæ,\nTu nos ab hoste prótege,\nEt hora mortis suscipc.\nGLOR1A tibi Dómine,\nQui natus es de Virgine,\nCum Patre et sancto Spiíritu,\n\nIn sempitérna sæcula. Amen.\n— —M",
+ "chars": 2121,
+ "word_count": 328,
+ "mean_conf": 88.58,
+ "weak_pct": 8.84,
+ "weak_words": [
+  [
+   50.7,
+   "PE"
+  ],
+  [
+   26.5,
+   "PRISCA"
+  ],
+  [
+   67.8,
+   "votivo"
+  ],
+  [
+   69.9,
+   "laetis"
+  ],
+  [
+   39.9,
+   "novis"
+  ],
+  [
+   62.4,
+   "hzc"
+  ],
+  [
+   55.8,
+   "celebránda"
+  ],
+  [
+   58.1,
+   "kN."
+  ],
+  [
+   28.7,
+   "Ec,"
+  ],
+  [
+   41.2,
+   "4"
+  ],
+  [
+   59.9,
+   "ip"
+  ],
+  [
+   19.0,
+   "O'gresws"
+  ],
+  [
+   49.6,
+   "beatíss."
+  ],
+  [
+   10.0,
+   "propitius"
+  ],
+  [
+   52.1,
+   "praesidio"
+  ],
+  [
+   37.1,
+   "muniti"
+  ],
+  [
+   61.6,
+   "valeámus"
+  ],
+  [
+   62.4,
+   "similis"
+  ],
+  [
+   60.6,
+   "flo."
+  ],
+  [
+   32.7,
+   "*T"
+  ],
+  [
+   0.0,
+   "secula."
+  ],
+  [
+   59.2,
+   "Strophae"
+  ],
+  [
+   9.0,
+   "grátia,"
+  ],
+  [
+   23.9,
+   "suscipc."
+  ],
+  [
+   46.5,
+   "Virgine,"
+  ],
+  [
+   62.3,
+   "Spiíritu,"
+  ],
+  [
+   33.9,
+   "seecula."
+  ],
+  [
+   27.1,
+   "—"
+  ],
+  [
+   65.9,
+   "—M"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.92
+}

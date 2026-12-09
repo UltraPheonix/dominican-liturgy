@@ -1,0 +1,120 @@
+{
+ "volume": 2,
+ "pdf_page": 131,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "FERIA SECUNDA .\n\nVox Dómini praeparántis\ncervos, * et revelábit condénsa ; * et in templo ejus omnes\ndicent glóriam.\n\nDóminus diluvium inhabitáre\n(acit : * et sedébit Dóminus rex\nin ætérnum.\n\nDóminus virtutem  pópulo\nsuo dabit : * Dóminus benedicet pópulo suo in pace.\n\nPsalmus 239.\nEie te Dómine quóniam suscepisti me : * nec\ndelectásti inimicos meos super\nme.\n\nDómine Deus meus clamávi\nad te, * et sanásti me.\n\nDómine eduxisti ab inférno\nánimam meam : * salvásti me\na descendéntibus in lacum.\n\nPsállite Dómino sancti ejus : *\net confitémini memóriæ sanctitatis ejus.\n\nQuóniam ira in indignatióne.\nejus : * et vita in voluntáte\nejus.\n\nAd vésperum demorábitur fletus : *et ad matutinum lætitia.\n\nEgo autem dixi in abundántia mea : * Non movébor in\naetérnum.\n\nDómine in voluntáte tua,\nprastitísti decóri meo virtutem.\n\nAvertisti fáciem tuam a me, *\net factus sum conturbátus.\n\nAd te Dómine clamábo : *\netad Deum meum deprecábor.\n\nQuis utilitas in sánguine\nmeo, * dum descéndo in corruptiónem ?\n\nNumquid  confitébitur tibi\npulvis, * aut annuntiábit veritátem tuam?\n\nAudivit Dóminus, et misértus\nest mei : * Dóminus factus est\nadjutor meus.\n\nE:\n\n*\n\nConvertisti planctum meum\nin gáudium mihi : * conscidisti saccum meum, et circumdedísti me letitia :\n\nUt cantet tibi glória mea, et\nnon compungar : * Dómine\nDeus meus in ætérnum confitébor tibi.\n\nAna. Adoráte Dóminum in\naula sancta ejus.\n\nPsalmus 3o.\n\nx te Dómine sperávi, non\n\nconfundar in cetérnum : *\nin justítia tua líbera mc.\n\nInclína ad me aurem tuam, *\naccélera ut éruas me.\n\nEsto mihi in Deum protectórem : * et in domum refugii, *\nut salvum me fácias.\n\nQuóniam fortitudo mea, et\nrefugium meum es tu : * et\npropter nomen tuum deduces\nme, et enutries me.\n\nEduces me de láqueo hoc,\nquem abscondérunt mihi : *\n\nquéniam tu es protéctor meus,\n\nIn manus tuas comméndo spíritum meum : * redemísti me\nDómine Deus veritátis.\n\nOdísti observántes vanitátes,*\nsupervácue.\n\nEgo autem in Dómino sperávi : * exsultábo, et lætábor in\nmisericórdia tua.\n\nQuóniam respexisti humilitátem meam, * salvásti dc ne-\n\ncessitátibus ánimam meam.\n\nNec conclusisti me in máni-\nbus inimíci : * statuísti in loco\nspatióso pedes meos.\n\nMiserére mei Dómine quó-\n[niam tríbulor : * conturbátus\nlest in ira óculus meus, ánima\nmea, et venter meus :\n\nQuóniam defécit in dolóre\nvita mea : * et anni mei in gemitibus.",
+ "chars": 2332,
+ "word_count": 419,
+ "mean_conf": 89.84,
+ "weak_pct": 6.21,
+ "weak_words": [
+  [
+   62.4,
+   "revelábit"
+  ],
+  [
+   62.8,
+   ";"
+  ],
+  [
+   54.7,
+   "Dóminus"
+  ],
+  [
+   17.7,
+   "virtütem"
+  ],
+  [
+   17.7,
+   " pópulo"
+  ],
+  [
+   48.7,
+   "Eie"
+  ],
+  [
+   43.2,
+   "eduxisti"
+  ],
+  [
+   69.4,
+   "confitémini"
+  ],
+  [
+   10.6,
+   "ctitatis"
+  ],
+  [
+   66.5,
+   "lzetitia."
+  ],
+  [
+   53.0,
+   "tia"
+  ],
+  [
+   56.1,
+   "aetérnum."
+  ],
+  [
+   47.4,
+   "Quis"
+  ],
+  [
+   69.7,
+   "utilitas"
+  ],
+  [
+   53.8,
+   " confitébitur"
+  ],
+  [
+   38.6,
+   "tibi"
+  ],
+  [
+   18.1,
+   "Audivit"
+  ],
+  [
+   68.8,
+   "cst"
+  ],
+  [
+   28.6,
+   "E:"
+  ],
+  [
+   44.1,
+   "letitia"
+  ],
+  [
+   34.4,
+   "cetérnum"
+  ],
+  [
+   37.3,
+   "spí-"
+  ],
+  [
+   60.7,
+   "ánimam"
+  ],
+  [
+   52.1,
+   "statuísti"
+  ],
+  [
+   42.3,
+   "[niam"
+  ],
+  [
+   56.6,
+   ":"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1159,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "IN FESTO S. VINCENTII FI\n\nLÁ\nCapitulum. Ephes. 3.\niH1 ómnium sanctórum\nM mínimo data est grátia\nhzc : in Géntibus evangelizáre\ninvestigábiles divitias Christi, |!\net illumináre omnes, quæ sit\ndispensátio  sacraménti abscónditi a seculis in Deo.\nHymnus.\nAGNE Vincénti nova lux '\nOlympi,\nNoctis obscurze ténebras resólve,\nUttuas puro modulémur om-,\nnes\nCármine laudes.\nSipUs extrémæ Veneténsis\nore,\nEt Valentínee decus urbis alma,\nOrdinis sacri nitor es et aevi\nGlória nostri :\nCujus instructi mónitis Hebraei,\nUna cum Mauris, véteri relícta\nLege,divínis renovántur undis,\nMente fidéii.\nSicNA, quæ multis patuére\nterris,\nTe probant amplis méritis refértum,\nAc viris celsis fore comparándum\nTémporis acti.\nD.&MONUM szevos réprimis\nfuróres,\nPellis et morbos miserátus omnes:\nSepe defunctos révocas in auras\nLucis amcenas.\nINDE, post clare moniménta\nvitae,\nAd poli regnum Superumque\ncoetum\nLætus ascéndis, cápiens perénnes\nVictor honóres.\n\nSir. Patri, Nato, simul\nutriusque\nFlámini splendor, decus et\npotéstas:\nCujus ætérnum chorus angelórum\nNumen adórat. Amen.\nX. Justus germinábit sicut lilium, allelàia. Ey. Et florébit\nin aetérnum ante Dóminum\nalleluia.\nAd Benedictus Ana. Cujus\nvitae sincéra puritas virgináli\ncandóre nítuit, salutáris doctrínæ véritas praedicando ubique cláruit, illi summa Bónitas\ngéminam pro méritis corónam\ntribuit, alleluia. Oratio.\nDs qui géntium multitudinem mira beáti Vincéntii Confessóris tui praedicatióne\nad agnitiónem tui nóminis\nvenire tribuisti : praesta, quaesumus, ut quem venturum Judicem nuntiávit in terris, præmiatórem habére mereámur in\ncælis : Dóminum nostrum Jesum Christum Fílium tuum...\n\nAD PRETIOSA.\n\nEvangelium.\nSecundum Matthaeum. Cap. 5.\nI illo témpore : Dixit Jesus\n\ndiscípulis suis : Vos estis sal\nterrae, Quod si sal evanuerit,\nin quo saliétur? Tu autem.\n\nAD TERTIAM.\nCapitulum Mihi ómnium sanctórum mínimo.ut in Laudibus.\n\n* EH. et Y y. Horarum de\nCommuni unius Confessoris,\n\npag. 124*.\nAD SEXTAM.\nCapitulum. Apoc. 10.\n\nO8 te iterum prophetáre géntibus, et pópulis,\net linguis, et régibus multis.",
+ "chars": 2047,
+ "word_count": 329,
+ "mean_conf": 85.88,
+ "weak_pct": 12.16,
+ "weak_words": [
+  [
+   49.7,
+   "S."
+  ],
+  [
+   46.2,
+   "FI"
+  ],
+  [
+   0.0,
+   "LÁ"
+  ],
+  [
+   7.2,
+   "iH1"
+  ],
+  [
+   47.0,
+   "ómnium"
+  ],
+  [
+   35.1,
+   "grátia"
+  ],
+  [
+   35.1,
+   "|"
+  ],
+  [
+   58.7,
+   "hzc"
+  ],
+  [
+   34.7,
+   ":"
+  ],
+  [
+   34.7,
+   "in"
+  ],
+  [
+   63.4,
+   "quae"
+  ],
+  [
+   63.1,
+   "dispensátio"
+  ],
+  [
+   26.3,
+   " sacraménti"
+  ],
+  [
+   5.1,
+   "'"
+  ],
+  [
+   52.9,
+   "SipUs"
+  ],
+  [
+   38.4,
+   "ore,"
+  ],
+  [
+   6.3,
+   "Valentínee"
+  ],
+  [
+   61.6,
+   "ma,"
+  ],
+  [
+   34.1,
+   "aevi"
+  ],
+  [
+   0.0,
+   "D.&MONUM"
+  ],
+  [
+   29.9,
+   "szevos"
+  ],
+  [
+   32.0,
+   "Sepe"
+  ],
+  [
+   61.1,
+   "clare"
+  ],
+  [
+   57.1,
+   "Leetus"
+  ],
+  [
+   58.3,
+   "Sir."
+  ],
+  [
+   8.0,
+   "utriusque"
+  ],
+  [
+   55.5,
+   "potéstas:"
+  ],
+  [
+   59.9,
+   "zetérnum"
+  ],
+  [
+   47.1,
+   "X."
+  ],
+  [
+   54.7,
+   "aetérnum"
+  ],
+  [
+   48.4,
+   "alleluia."
+  ],
+  [
+   10.4,
+   "praedicando"
+  ],
+  [
+   5.9,
+   "Ds"
+  ],
+  [
+   41.1,
+   "praedicatióne"
+  ],
+  [
+   66.4,
+   "Je-"
+  ],
+  [
+   69.5,
+   "Matthaeum."
+  ],
+  [
+   28.4,
+   "Y"
+  ],
+  [
+   28.4,
+   "y."
+  ],
+  [
+   51.6,
+   "|"
+  ],
+  [
+   51.6,
+   "pag."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.95
+}

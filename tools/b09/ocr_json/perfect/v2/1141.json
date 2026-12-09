@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 1141,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "COMMUNE AP\n\nciem ejus in confessióne, et in\npsalmis jubilémus ei.\n\nGaudéte et exsultáte, quia\nnómina vestra scripta sunt in\ncaelis.\n\ny. Quóniam Deus magnus\nDóminus, et Rex magnus super omnes deos : quóniam\nnon repéllet Dóminus plebem\nsuam : quia in manu ejus sunt.\nomnes fines terrae, et altitudines móntium ipse cónspicit.\nQuia nómina vestra scripta\nsunt in celis,\n\nY. Quóniam ipsius est mare,\n\nTi ipse fecit illud, et áridam\nfundavérunt manus ejus : venite adorémus, et procidámus\nante Deum : plorémus coram\nDómino qui fecit nas : quia\nipse est Dóminus Deus noster :\nnos autem pópulus ejus et oves\npáscuæ ejus.\n\nGaudéte et exsultáte, quia\nnómina vestra scripta sunt in\ncælis.\n\ny. Hódie si vocem ejus audiéritis, nolite obduráre corda\nvestra, sicut in exacerbatióne\nsecundum diem tentatiónis in\ndesérto : ubi tentavérunt me\npatres vestri, probavérunt, et |.\nvidérunt Ópera mea,\n\nQuia nómina vestra scripta\nsunt in celis.\n\nY. Quadragiínta annis próximus fui generatióni huic, et\ndixi : Semper hi errant corde :\nipsi Vero non cognovéru nf vias\nmeas : quibus jurávi in ira\nmca ; si introibunt in réquiem\nmeam.\n\nGaudéte et exsultáte, quia nómina vestrascriptasuntin cælis.\n\nV. Glória Patri, et. Filio, et\nSpiritui sancto. Sicut erat in\nprincípio, et nunc, et semper,\netin secula sæculórum, Amen.\n'\"OSTOLORUM, 21*\n\nQuia nómina vestra scripta\nsunt in cælis.\n\nPostea repetatur totum Invitatorium :\n\nGaudéte et ecxsultáte, quia\nnómina vestra scripta sunt in\ncaelis.\n\nHymnus Exsultet cœlum láudibus., ut in j. Vesperis.\n\nIN I. NOCTURNO.\nPsalmus 18.\n\n;EL1 enárrant glóriam Dei,*\nC et ópera mánuum ejus annuntiat lirmaméntum.\n\nDies diéi eructat. verbum, *\net nox nocti indicat scientiam.\n\nNon sunt loquélæ, neque sermónes, * quorum non audiántur voces eórum.\n\nIn. omnem terram exivit sonus eórum : * et in fines orbis\nlerrze verba eórum.\n\nIn sole pósuit tabernáculum\nsuum : * et ipse tamquam\nsponsus procédens de thálamo\nsuo :\n\nExsultávit ut gigas ad curréndam viam, * a summo cælo\negréssio ejus :\n\nEt occursus ejus usque ad\nsummum ejus : * nec est qui\nse abscóndat a calóre ejus.\n\nLex Dómini immaculáta convértens ánimas : * testimónium Dómini fidéle, sapiéntiam præstans párvulis.\nJustitiæ Dómini rectæ, lætificàntes corda : * præcéptum\nDómini lucidum, iluminans\nóculos.\n\nTimor Dómini sanctus, pérmanens in sæculum saeculi : *\njudícia Dómini vera, justificáia in semetipsa.\n\nDesiderabilia super aurum et\nlápidem pretiósum multum : *\net dulcióra super mel et favum.",
+ "chars": 2456,
+ "word_count": 419,
+ "mean_conf": 88.5,
+ "weak_pct": 7.4,
+ "weak_words": [
+  [
+   69.4,
+   "caelis."
+  ],
+  [
+   11.6,
+   "plebem"
+  ],
+  [
+   58.3,
+   "terrae,"
+  ],
+  [
+   56.4,
+   "altitüdi-"
+  ],
+  [
+   0.0,
+   "celis,"
+  ],
+  [
+   40.4,
+   "Ti"
+  ],
+  [
+   6.7,
+   "celis."
+  ],
+  [
+   56.7,
+   "Y."
+  ],
+  [
+   53.6,
+   "Quadragiínta"
+  ],
+  [
+   60.9,
+   "nf"
+  ],
+  [
+   8.5,
+   "introibunt"
+  ],
+  [
+   65.4,
+   "Sicut"
+  ],
+  [
+   0.0,
+   "secula"
+  ],
+  [
+   13.1,
+   "seeculórum,"
+  ],
+  [
+   42.6,
+   "'\"OSTOLORUM,"
+  ],
+  [
+   48.8,
+   "ecxsultáte,"
+  ],
+  [
+   24.4,
+   "Exsültet"
+  ],
+  [
+   32.6,
+   "láu-"
+  ],
+  [
+   16.5,
+   ";EL1"
+  ],
+  [
+   38.9,
+   "erüctat."
+  ],
+  [
+   0.0,
+   "scientiam."
+  ],
+  [
+   67.4,
+   "gigas"
+  ],
+  [
+   57.7,
+   "Dómini"
+  ],
+  [
+   69.4,
+   "Dómini"
+  ],
+  [
+   59.3,
+   "lzeti-"
+  ],
+  [
+   42.3,
+   "ficàntes"
+  ],
+  [
+   63.8,
+   "preecéptum"
+  ],
+  [
+   69.4,
+   "Dómini"
+  ],
+  [
+   64.5,
+   "ilüminans"
+  ],
+  [
+   56.9,
+   "saeculi"
+  ],
+  [
+   62.2,
+   "cáia"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.32
+}

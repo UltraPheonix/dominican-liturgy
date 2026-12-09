@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 482,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "396 INFRA HEBDOM. I\n\nFERIA SECUNDA.\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio J. Cap. 2.\nN illo témpore : Prope erat\nI Pascha Judaeórum, et ascéndit Jesus Jerosólymam : et\ninvénit in templo vendéntes\nboves, et oves, et columbas.\nEt réliqua.\nHomilía sancti Augustíni\nEpíscopi. -\n(Tract. 10. in Joann. post init.)\nUiD audivimus, fratres?\nEcce templum illud figura\nadhuc erat, et ejécit inde Dóminus omnes, qui sua quærébant, qui ad nundinas vénerant Et qua ibi vendébant\nilli? Que opus habébant hómines in sacrificiis illius témporis. Novit enim cáritas vestra, quod sacrificia illi pópulo\npro ejus carnalitáte, et corde\nadhuc lapídeo, tália data sunt,\nquibus tenerétur, ne in idóla\ndeflueret : et immolábant ibi\nsacrifícia, boves, et oves, et\ncolumbas. Nostis, quia legístis.\nLectio ij.\nON ergo magnum peccátum, si hoc vendébant in\ntemplo,quodemebátur ut offerrétur in templo : et tamen ejécit inde illos. Quid si ibi ebriósos inveníret, quid fáceret Dóminus, si vendéntes ea, quæ\nlícita sunt, et contra justítiam\nnon sunt, (quæ enim honéste\nemuntur, non illícite venduntur) éxpulit tamen, et non est\npassus domum oratiónis fieri\ndomum negotiatiónis?\nLectio iij.\nS! negotiatiónis domus non\ndebet fíeri domus Dei; poIV. QUADRAGESIM/E,\n\ntatiónis debet fíeri? Nos auteg,\nquando ista dícimus, striden,\ndéntibus suis advérsus nos : «\nconsolátur nos Psalmus, quem\naudistis : Stridérunt in m.\n\n.| déntibus suis. Nóvimus et nos\naudíre unde curémur : etsi in.\ngeminántur flagélla Christo\nquia flagellátur sermo ipsius,\n\nCongregáta sunt, inquit, in\nme flagélla, et nesciébam. Fla.\ngellátus est flagéllis Juda.\nrum : flagellátur blasphémiis\n\nfalsórum Christianórum.\n\nAd Benedictus Ana. Auférte\nista hinc, dicit Dóminus : et\nnolíte fácere domum Patris\nmei, domum negotiatiónis.\n\nOratio.\n\nR/ESTA, quaesumus omnípo-\n\ntens Deus : ut observatiónes sacras ánnua devotióne\nrecoléntes; et córpore tibi placeámus, et mente. Per.\n\nAd Magnificat Ana. Sólvite\ntemplum hoc, dicit Dóminus,\net post triduum  reædificábo\nillud : hoc autem dicébat de\ntemplo córporis sui.\n\nOratio.\nEPRECATIONEM nostram,\nquaesumus Dómine, beni-\n\ngnus exáudi : et quibus supplicándi præstas afféctum, tribue\ndefensiónis auxilium. Per.\n\nFERIA TERTIA.\n\nLéctio sancti Evangélii\nsecundum Joánnem.\nLectio j. Cap. 7.\nN illo témpore : Jam die\n\nfesto mediánte, ascéndit\nJesus in templum, et docébat.\nEt mirabántur Judæi. Et ré\n\nliqua.\nPE Lc",
+ "chars": 2391,
+ "word_count": 383,
+ "mean_conf": 90.56,
+ "weak_pct": 5.48,
+ "weak_words": [
+  [
+   67.7,
+   "Judaeórum,"
+  ],
+  [
+   63.8,
+   "audivimus,"
+  ],
+  [
+   51.4,
+   "figüra"
+  ],
+  [
+   55.9,
+   "quzeré-"
+  ],
+  [
+   63.7,
+   "Que"
+  ],
+  [
+   8.8,
+   "fieri"
+  ],
+  [
+   32.8,
+   "QUADRAGESIM/E,"
+  ],
+  [
+   54.4,
+   "auteg,"
+  ],
+  [
+   26.0,
+   "striden,"
+  ],
+  [
+   55.5,
+   ".|"
+  ],
+  [
+   60.5,
+   "|"
+  ],
+  [
+   51.0,
+   "Juda."
+  ],
+  [
+   66.2,
+   "Christianórum."
+  ],
+  [
+   67.7,
+   "R/ESTA,"
+  ],
+  [
+   39.0,
+   "quaesumus"
+  ],
+  [
+   58.5,
+   "triduum"
+  ],
+  [
+   31.4,
+   "quaesumus"
+  ],
+  [
+   26.0,
+   "auxilium."
+  ],
+  [
+   52.7,
+   "mediánte,"
+  ],
+  [
+   50.6,
+   "PE"
+  ],
+  [
+   53.9,
+   "Lc"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

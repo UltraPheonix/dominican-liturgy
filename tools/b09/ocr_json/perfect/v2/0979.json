@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 979,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "\nDIE XXI. OCTOBRIS. SS.\n\n—ÁÉERS\nDIE XX. OCTOBRIS.\nS. MARCI\nPAPJE ET CONFESSORIS.\n\nTRES LECTIONES. — Oratio.\n\nxaup1 Dómine preces no-\n\nstras : et interveniénte\n\nbeáto Marco Confessóre tuo\n\natque Pontifice, supplicatió-\n\nnes nostras placátus inténde.\nPer.\n\nIN NOCTURNO.\n(Ex lib. de Romanis Pontif.\n\net Rom. Brev.)\n\nLectio iij.\nARCUS Románus, Constantino Magno impe-\nratóre Póntifex, instítuit ut\nEpíscopus Ostiénsis, a quo\nRománus Póntifex consecrátur, pállio uterétur. Duas Ro-\nma Basilicas sedificávit, álteram in Urbe, álteram via\nArdeatína : quas Constantinus auctas magnis munéribus exornávit. Vixit in Pontifcátu menses octo : sepultusque est in ccemetério Balbinæ.\n\nIn Laudibus Memoria SS. Sergii, Bacchi, Marcelli et Apuleii\nMartyrum. Oratio.\n\nANCTORUM Mártyrum tuó-\n\nrum nos Dómine Sérgii,\nBacchi, Marcélli et Apuléii\nbeáta mérita prosequántur, et\ntuo semper fáciant amóre fervéntes, Per,\n\nDIE XXI. OCTOBRIS.\nSS. URSULJE ET SOCIARUM\nVIRGINUM ET MARTYRUM.\nTOTUM DUPLEX.\nAD I. VESPERAS,\nsuper Psalmos Ana. Hze sunt,\nqui venérunt ex magna triURSUL/E ET SOCIARUM. 897\n\nbulatióne, et lavérunt stolas\nsuas in sánguine Agni. PsalmusLaudáte pueri. cum ceteris, pag. 145.\n\nCapitulum. Heb. 11.\n\nANCTi per fidem vicérunt\n\nregna, operáti sunt justitiam, adépti sunt repromissiónes in Christo Jesu Dómino\nnostro.\n\nE. Lavérunt stolas suas, et\n'cándidas eas fecérunt * In\nsánguine Agni, VW. Istæ sunt,\nquie venérunt ex magna tribulatióne, et lavérunt stolas\nsuas. — 1n sánguine Agni.\nGlória. In sánguine Agni.\n\nHymnus.\nANCTORUM méritis inclyta\ngáudia\n\nPangámus, sócii, géstaque fórtia :\n\nNam gliscit ánimus prómere\ncantibus\n\nVictórum genus óptimum.\nHi sunt, quos rétinens mundus inhórruit;\nIpsum nam stérili flore peráridum\nSprevére pénitus, teque secuti\nsunt,\nRex Christe bone caelitus.\nHir pro te furias atque ferócia\nCalcárunt hóminum, sævaque\nvérbera :\nCessit his lácerans fórtiter un-\ngula,\nNec carpsit penetrália.\nC.EDUNTUR gládiis more bidéntium,\nNon murmur résonat, non\nquerimónia :\nSed corde tácito, mens bene\ncónscia\nConsérvat patiéntiam,",
+ "chars": 2040,
+ "word_count": 324,
+ "mean_conf": 88.15,
+ "weak_pct": 8.64,
+ "weak_words": [
+  [
+   34.1,
+   "—————"
+  ],
+  [
+   0.0,
+   "—ÁÉERS"
+  ],
+  [
+   55.4,
+   "PAPJE"
+  ],
+  [
+   63.8,
+   "—"
+  ],
+  [
+   59.2,
+   "xaup1"
+  ],
+  [
+   22.2,
+   "Pontifice,"
+  ],
+  [
+   23.7,
+   "Con-"
+  ],
+  [
+   61.0,
+   "|"
+  ],
+  [
+   61.0,
+   "ratóre"
+  ],
+  [
+   65.2,
+   "consecrá-"
+  ],
+  [
+   51.8,
+   "ál-"
+  ],
+  [
+   59.2,
+   "in"
+  ],
+  [
+   10.5,
+   ":"
+  ],
+  [
+   46.3,
+   "tifcátu"
+  ],
+  [
+   63.3,
+   "et"
+  ],
+  [
+   63.3,
+   "Apuléii"
+  ],
+  [
+   36.1,
+   "qui"
+  ],
+  [
+   59.7,
+   "sunt"
+  ],
+  [
+   0.0,
+   "'cándidas"
+  ],
+  [
+   46.6,
+   "VW."
+  ],
+  [
+   70.0,
+   "quie"
+  ],
+  [
+   69.3,
+   "tia"
+  ],
+  [
+   64.9,
+   "inhórruit;"
+  ],
+  [
+   39.4,
+   "secuti"
+  ],
+  [
+   34.5,
+   "caelitus."
+  ],
+  [
+   61.1,
+   "Calcárunt"
+  ],
+  [
+   60.7,
+   "C.EDUNTUR"
+  ],
+  [
+   58.3,
+   "gládiis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.02
+}

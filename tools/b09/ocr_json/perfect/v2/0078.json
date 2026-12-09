@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 78,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "Ixxv;j. PSALMORUM INDF\n\nFSALM PAG.\n\n139. Eripe me, Domine. . 10\n44. Eructavit cor meum. . 165\n144. Exaltabo te Deus meus . 142\n20. Exaltabo te Domine . . 49\n\n19. Exaudiat te Dominus . 0H\n60. Exaudi Deus dope ao-\n\nnem 71\n54. Exaudi Deus... et ne . 94\n63. Exaudi Deus... cum de-\n\nprecor . 78\n16. Exaudi Domine justitiam . 10\n39. Exspectans exspectavi . 62\n\n80. Exsultate Deo adjutori . 99\n32. Exsultate justi in Domino. 51\n\n07. Exsurgat Deus. - . 179\nF\n\n86. Fundamenta ejus  . . 107.\nI\n\n$5. Inclina Domine . . 101\n125. In convertendo Dominus . i\n10. In Domino confido . .\n\n118. In exitu israel . i ax\n30. In te Domine speravi . 40\n7/0. In te Domine speravi . 87\n\nRI\n\n65. Jubilate Deo... psalmum . 78\n99. Jubilate Deo... servite . 18\n34. Judica Domine nocentes . 52\n42. Judica me Deus » . 90\n25. Judica me Domine . . $88\n\nY.\n121. Laetatus sum in his . . 183\n145. Lauda anima mea  . . 142\n\n147. Lauda Jerusalem  . . 143\n\n148. Laudate Dominumdecalis. 19\n150. Laudate Dominum in san-\n\nctis 20\n\n116. Laudate Dominum omnes. 26\n146. Laudate Dominum quo-\n\nniam . . . 143\n\n134. Laudate nomen \"Domini . 136\n\n112. Laudate pueri Dominum . 126\n\n120. Levavi oculos meos . 31\n\nM\n\n47. Magnus Dominus, et 66\n131. Memento Domine pav id. 135\n\n56. Miserere mei Deus, miserere. 735\n\n, 55. Miserere mei Deus, quoniam \"5\n70. Miserere mei.. . secundum. 21\n100. Misericordiam et judicium. 1l\n88. Misericordias Domini — . 103\nm ——M\n\n;X ALPHABETICUS.\n\nPSALM. PAG.\nN\n\n126. Nisi Dominus ædificaverit. 131\n123. Nisj quia Dominus . ; A\n36. Noli zenulari u\n\n61. Nonne Deo subjecta. $ 7j\n79. Notus in Judaea Deus . 91\n\n[0)\n16. Omnes gentes plaudite . 66\nP\n107. Paratum cor meum Deus. 119\n72. Quam bonus Isracl . . 89\n83.\n\nuam dilecta tabernacula. 100\n2. Quare fremuerunt . . 4\n4l. : Qui confidunt i desiderat. 63\n\nui confidunt in Domino. 133\n51. Quid gloriaris in malitia . 68\n90. Qui habitat in adjutorio . 149\n79. Qui regis Israel, intende . 95\n\nS\n\n128. Sape expugnaverunt . S\n68. Salvum me fac Deus. . 8\n11. Salvum me fac Domine . 8\n57. Si vere utique justitiam . ^75\n\n136. Super flumina Babylonis . 133\n\nT\n64. Te decet hymnus . . 8&2\n\nA\n\n94. Venite, exsultemus . — . 105\n5. Verbameaauribuspercipe. 57\n76. Voce mea ...ad Deum  . 91\n\n141. Voce. mea... ad Domiminum . : \" .1H\ng 8\n\n12. Usquequo Domine. . F\n73. Ut quid Deus repulisti . 59\n\nCANTICA\n\nAudite coli que loquor .— . 122\n\nBenedicite omnia opera. 18\nBenedictus Dominus Deus . ?3\nCantemus Domino . .. - d\nConfitebor tibi Domine . MEC\nDomine audivi auditionem Ks\n\nEgo dixi : In dimidio  . \"8\nExsultávit cor meum s T\nMagnificatanima mea. . — - v\n.| Nunc dimittis servum tuum. .\nQeicumaur vult salvus esse. - 16\n\nTe Deum laudamus . ; .",
+ "chars": 2655,
+ "word_count": 532,
+ "mean_conf": 83.77,
+ "weak_pct": 15.6,
+ "weak_words": [
+  [
+   58.5,
+   "Ixxv;j."
+  ],
+  [
+   48.2,
+   "FSALM"
+  ],
+  [
+   59.1,
+   "Domine."
+  ],
+  [
+   48.9,
+   "144."
+  ],
+  [
+   63.6,
+   "0H"
+  ],
+  [
+   0.0,
+   "dope"
+  ],
+  [
+   0.0,
+   "ao-"
+  ],
+  [
+   68.3,
+   "71"
+  ],
+  [
+   66.4,
+   "Deus..."
+  ],
+  [
+   65.0,
+   "justitiam"
+  ],
+  [
+   65.0,
+   "."
+  ],
+  [
+   61.7,
+   "."
+  ],
+  [
+   0.0,
+   "Fundamenta"
+  ],
+  [
+   0.0,
+   "ejus"
+  ],
+  [
+   62.2,
+   " ."
+  ],
+  [
+   51.0,
+   "i"
+  ],
+  [
+   0.0,
+   "israel"
+  ],
+  [
+   42.5,
+   "i"
+  ],
+  [
+   48.8,
+   "ax"
+  ],
+  [
+   62.1,
+   "7/0."
+  ],
+  [
+   0.0,
+   "Deo..."
+  ],
+  [
+   0.0,
+   "servite"
+  ],
+  [
+   51.5,
+   "."
+  ],
+  [
+   35.3,
+   "»"
+  ],
+  [
+   69.7,
+   "$88"
+  ],
+  [
+   65.9,
+   "Y."
+  ],
+  [
+   0.0,
+   "Laetatus"
+  ],
+  [
+   0.0,
+   "Laudate"
+  ],
+  [
+   0.0,
+   "Dominumdecalis."
+  ],
+  [
+   51.1,
+   "\"Domini"
+  ],
+  [
+   59.2,
+   "112."
+  ],
+  [
+   54.1,
+   "735"
+  ],
+  [
+   17.8,
+   "\"5"
+  ],
+  [
+   44.1,
+   "et"
+  ],
+  [
+   46.8,
+   "1l"
+  ],
+  [
+   58.7,
+   "ALPHABETICUS."
+  ],
+  [
+   36.9,
+   ";"
+  ],
+  [
+   52.8,
+   "A"
+  ],
+  [
+   32.5,
+   "zenulari"
+  ],
+  [
+   14.6,
+   "ü"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.51
+}

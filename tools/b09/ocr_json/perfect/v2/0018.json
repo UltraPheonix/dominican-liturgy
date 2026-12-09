@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 18,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 207.0,
+ "text": "xvj.\nTABULA PASCHALIS NOY\n\nSu Cyclus Épactarum.\n32.\nD 22. 21. 20. 19. 18. 17. 16.\n15. 14. 13. 12. 11. 10. 9.\n8. 7.6. 5. 4. 3. 3.\n]. *. 29. 28. 27. 26. 25, 25. 24.\n\n23. 92.\n\n5]. 20. 19. 18. 17. 16. I5.\nE linmiimi 9 s\n\n7. 6. 5. 4 3. 2. Il.\n\n*. 99. 98, 377. 96. 25. 25. 24.\n\n23. 2. 21.\n20. 19. 18. 17. 16. 15. M.\nFE j|512.1110. 9. 8. 7.\n6. 5. X 4. 9. ). *.\n29. 28. 27. 96. 95. 25. H.\nVA REFORMATA.\n\nDies\n\nSeptuages. Cinerum.\n\n-L———— ——L — —\n\n18 Januarii 4 Februarii\n\n25 Januarii |11 Februarii\n\n] Februarii | 18 Februarii\n\n8 Februarii | 25 Februarii\n.|15 Februarii | 4 Martii\n\n19 Januarii 5 Februarii\n26 Januarii |12 Februarii\n2 Februarii | 19 Februarii\n9 Februarii | 26 Februarii\n16 Februarii | 5 Martii\n\n20 Januarii 6 Februarii\n?j Januarii | 13 Februarii\n\n3 Februarii | 20 Februarii\n10 Februarii | 27 Februarii\n17 Februarii | 6 Martii\n\n2] Januarii 7 Februarii\n28 Januarii |14 Februarii\n\n4 Februarii | 21 Februarii\n11 Februarii | 28 Februarii\n18 Februarii | 7 Martii\n\n22 Januarii 8 Februarii\n\n29 Januarii |15 Februarii\n5 Februarii | 22 Februarii\n\n12 Februarii | 1 Martii\n\n19 Februarii | 8 Martii\n\n23 Januarii 9 Februarii\n\n30 Januarii |16 Februarii\n6 Februarii | 23 Februarii\n\n13 Februarii | 2 Martii\n\n20 Februarii | 9 Martii\n\n?4 Januarii |10 Februarii\n\n31 Januarii |17 Februarii\n7 Februarii | 24 Februarii\n\n14 Februarii | 3 Martii\n\n2] Februarii | 10 Martii",
+ "chars": 1353,
+ "word_count": 266,
+ "mean_conf": 87.11,
+ "weak_pct": 12.78,
+ "weak_words": [
+  [
+   54.8,
+   "Su"
+  ],
+  [
+   55.2,
+   "10."
+  ],
+  [
+   67.4,
+   "3."
+  ],
+  [
+   64.4,
+   "23."
+  ],
+  [
+   6.0,
+   "linmiimi"
+  ],
+  [
+   67.2,
+   "Il."
+  ],
+  [
+   47.6,
+   "*."
+  ],
+  [
+   57.1,
+   "377."
+  ],
+  [
+   69.9,
+   "2."
+  ],
+  [
+   49.8,
+   "FE"
+  ],
+  [
+   49.5,
+   "j|512.1110."
+  ],
+  [
+   40.9,
+   "6."
+  ],
+  [
+   44.0,
+   "X"
+  ],
+  [
+   56.6,
+   "9."
+  ],
+  [
+   46.4,
+   ")."
+  ],
+  [
+   69.2,
+   "29."
+  ],
+  [
+   64.8,
+   "H."
+  ],
+  [
+   3.9,
+   "-L————"
+  ],
+  [
+   37.4,
+   "——L"
+  ],
+  [
+   51.3,
+   "—"
+  ],
+  [
+   35.1,
+   "—"
+  ],
+  [
+   18.0,
+   ".|15"
+  ],
+  [
+   18.6,
+   "|"
+  ],
+  [
+   18.6,
+   "26"
+  ],
+  [
+   67.5,
+   "|"
+  ],
+  [
+   67.5,
+   "13"
+  ],
+  [
+   55.9,
+   "Januarii"
+  ],
+  [
+   55.9,
+   "|14"
+  ],
+  [
+   64.0,
+   "12"
+  ],
+  [
+   64.4,
+   "Januarii"
+  ],
+  [
+   64.4,
+   "|10"
+  ],
+  [
+   31.6,
+   "31"
+  ],
+  [
+   31.6,
+   "Januarii"
+  ],
+  [
+   24.1,
+   "Februarii"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.24
+}

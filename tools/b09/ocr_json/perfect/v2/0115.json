@@ -1,0 +1,104 @@
+{
+ "volume": 2,
+ "pdf_page": 115,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "AD PR\n\n1 5i vero dictum fuerit Capitulum Pacem et veritátem., dicatur sequens Oratio.\n\nDomine Deus omnipotens,\n\nqui ad princípium hujus\ndiéi nos perveníre fecisti, tua\nnos hódie salva virtute : ut in\nhac die ad nullum declinémus\npeccátum; sed semper ad\ntuam justítiam faciéndam nostra procédant elóquia, dirigántur cogitatiónes et ópera :\nPer Dóminum nostrum.\nDóminus vobiscum. EH. Ft\ncum spíritu tuo.\nBenedicámus Dómino. R. Deo\ngrátias.\n\nMODUS DICENDI PRIMAM\nDOMINICA IN SEPTUAGESIMA\nET DEINCEPS IN DOMINICIS\nUSQUE AD RAMOS INCLUSIVE,\nQUANDO DE DOM, AGITUR :\n\nPater., Credo., Y. Deus in\nadjutórium., Hymnus Jam lu-\n*is Orto sidere, pag. 27.\n\nPsalmus 21.\n\nD Deus meus réspice\nin me : quare me dereliquisti? * longe a salute mea\nverba delictórum meórum.\nDeus meus clamábo per\ndiem, et non exáudies : * et.\nnocte, et non ad insipiéntiam\nmihi.\nTu autem in sancto hábitas, *\nlaus Israel.\nIn te speravérunt patres nostri : * speravérunt, et liberásti\neos,\nAd te clamavérunt, et salvi\nfacti sunt ; * in te speravérunt,\n*t non sunt coufusi,\nEgo autem sum vermis, et\nnon homo : * oppróbrium hóminum, et abjéctio plebis.\n\nFRJEÉD, — 7\n\nOmnes vidéntes me derisérunt me : * locuti sunt lábiis et\nmovérunt caput.\n\nSperávit in Dómino, eripiat\neum : * salvum fáciat eum,\nquóniam vult eum,\n\nQuóniam tu es, qui extraxisti\nme de ventre : * spes mea ab\nubéribus matris meæ.\n\nIn te projéctus sum ex utero: 56 de ventre matris meæ\nDeus meus es tu, * ne discésseris a me :\n\nQuóniam tribulátio próxima\nest : * quóniam non est qui ádjuvet,\n\nCircumdedérunt me vituli\nmulti : * tauri pingues obsedéruntme. -\n\nAperuérunt super me os\nsuum, * sicut leo rápiens et rugiens.\n\nSicut aqua effusus sum : *\net dispérsa sunt ómnia ossa\nmea.\n\nFactum est cor meum tam- ,\nquam cera liquéscens * in médio ventris mei.\n\nAruit tamquam testa virtus\nmea, *et lingua mea adhæsit\nfáucibus meis : * et in pulverem\nmortis deduxisti me.\n\nQuóniam circumdedérunt me\ncanes multi : * concilium malignántium obsédit me.\n\nFodérunt manus meas et pedes meos : * dinumeravérunt\nómnia ossa mea.\n\nIpsi vero consideravérunt et\ninspexérunt me : * divisérunt\nsibi vestiménta mea, et super\nvestem meam misérunt sortem.\n\nTu autem Dómine ne elongáveris auxilium tuum a me : *\nad defensiónem meam cónspice.",
+ "chars": 2239,
+ "word_count": 411,
+ "mean_conf": 90.54,
+ "weak_pct": 5.35,
+ "weak_words": [
+  [
+   67.5,
+   "1"
+  ],
+  [
+   31.5,
+   "omnipotens,"
+  ],
+  [
+   63.0,
+   "EH."
+  ],
+  [
+   66.6,
+   "Ft"
+  ],
+  [
+   13.4,
+   "R."
+  ],
+  [
+   67.4,
+   "AGITUR"
+  ],
+  [
+   27.5,
+   "€is"
+  ],
+  [
+   18.2,
+   "D"
+  ],
+  [
+   62.2,
+   "et."
+  ],
+  [
+   34.0,
+   "insipiéntiam"
+  ],
+  [
+   32.5,
+   "*"
+  ],
+  [
+   26.6,
+   "stri"
+  ],
+  [
+   68.9,
+   "eos,"
+  ],
+  [
+   63.4,
+   ";"
+  ],
+  [
+   53.3,
+   "FRJEÉD,"
+  ],
+  [
+   38.5,
+   "7"
+  ],
+  [
+   16.2,
+   "JMAM,"
+  ],
+  [
+   52.8,
+   "extraxisti"
+  ],
+  [
+   66.4,
+   "meze."
+  ],
+  [
+   59.0,
+   "tam-"
+  ],
+  [
+   59.0,
+   ","
+  ],
+  [
+   0.0,
+   "€et"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

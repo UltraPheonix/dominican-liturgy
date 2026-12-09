@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 1311,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "SEPTEM PSALMI\n\nNe révoces me in dimidio diérum meórum : * in generatiónem et generatiónem anni tui.\n\nInitio tu Dómine terram fundásti : * et ópera mánuum tuárum sunt cæli.\n\nIpsi peribunt, tu autem pérmanes : *et omnes sicut vestiméntum veteráscent.\n\nEt sicut opertórium mutábis\neos, et mutabuntur : * tu autem idem ipse es, et anni tui\nnon deficient.\n\nFílii servórum tuórum habitábunt : * et semen eórum in\nsæculum dirigétur.\n\n! Psalmus 129.\n\nE profundis clamávi ad te\nD Dómine :* Dómine exáudi vocem meam :\n\nFiant aures tuc intendéntes, * in vocem deprecatiónis\nmeae.\n\nSi iniquitátes observáveris\nDómine : * Dómine quis sustinébit ?\n\nQuia apud te propitiátio\nest : * et propter lcgem tuam\nsustinui te Dómine.\n\nSustinuit ánima mea in verbo\nejus :* sperávit ánima mea in\nDómino.\n\nA custódia matutína usque\nad noctem : * speret Israel in\nDómino.\n\nQuia apud Dóminum misericórdia : * et copiósa apud eum\nredémptio.\n\nEt ipse rédimet Israel, * ex\nómnibus iniquitátibus ejus.\n\nPsalmus 142.\n\nDomine exàáudi oratiónem\nmeam : áuribus pércipe\nObsecratiónem meam in veritáte tua : * exáudi me in tua\nJustitia.\nEt non intres in judícium\nPOENITENTIALES. 197*\n\ncum servo tuo : * quia non justificábitur in conspéctu tuo\nOmris vivens,\n\n, Quia persecutus est inimicus\nànimam meam : * humiliávit\nID terra vitam meam.\n\nCollocávit me in obscuris sicut mórtuos sæculi : * et anxiátus est super me spíritus\nmeus, in me turbátum est cor\nmeum.\n\nMemor fui diérum antiquórum, meditátus sum in ómnibus opéribus tuis : * in factis\nmánuum tuárum meditábar.\n\nExpándi manus meas ad te ; *\nánima mea sicut terra sine\naqua tibi :\n\nVelóciter exáudi me Dómine : * defécit spíritus meus,\n\nNon avértas fáciem tuam a\nme : * et similis ero descendéntibus in lacum.\n\nAudítam fac mihi mane misericórdiam tuam : * quia in te\nsperávi.\n\nNotam fac mihi viam, in qua\námbulem : * quia ad te levávi\nánimam meam.\n\nEripe me de inimícis meis\nDómine, ad te confugi : * doce me fácere voluntátem tuam,\nquia Deus meus es tu.\nSpiritus tuus bonus deducet\nme in terram rectam : * propter nomen tuum Dómine vivificábis me in z::quitáte tua,\nEduces de tribulatióne ànimam meam : *etin misericórdia tua dispérdes inimícos\nmeos.\n\nEt perdes omnes, qui tríbulant ánimam meam : * quóniam ego servus tuus sum.\nAna. Ne reminiscáris Dómine\ndelícta nostra, vel paréntum\nnostrórum :; neque vindictam\nsumas de peccátis nostris.",
+ "chars": 2357,
+ "word_count": 435,
+ "mean_conf": 90.6,
+ "weak_pct": 5.75,
+ "weak_words": [
+  [
+   56.2,
+   "veteráscent."
+  ],
+  [
+   61.1,
+   "szeculum"
+  ],
+  [
+   36.7,
+   "!"
+  ],
+  [
+   61.4,
+   "exáu-"
+  ],
+  [
+   55.0,
+   "tuc"
+  ],
+  [
+   64.9,
+   "Si"
+  ],
+  [
+   63.6,
+   "observáveris"
+  ],
+  [
+   48.1,
+   "Sustinuit"
+  ],
+  [
+   59.7,
+   "mea"
+  ],
+  [
+   59.7,
+   "in"
+  ],
+  [
+   37.0,
+   "142."
+  ],
+  [
+   46.2,
+   "exàáudi"
+  ],
+  [
+   8.9,
+   "servo"
+  ],
+  [
+   46.7,
+   "Omris"
+  ],
+  [
+   52.2,
+   "ànimam"
+  ],
+  [
+   68.1,
+   "ID"
+  ],
+  [
+   57.3,
+   "|"
+  ],
+  [
+   61.8,
+   "exáudi"
+  ],
+  [
+   62.4,
+   "similis"
+  ],
+  [
+   16.8,
+   "z::quitáte"
+  ],
+  [
+   33.6,
+   "meos."
+  ],
+  [
+   70.0,
+   "sum."
+  ],
+  [
+   47.8,
+   "Afia."
+  ],
+  [
+   38.8,
+   ":;"
+  ],
+  [
+   26.3,
+   "vindictam"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

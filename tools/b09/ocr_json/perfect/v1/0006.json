@@ -1,0 +1,40 @@
+{
+ "volume": 1,
+ "pdf_page": 6,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 146.0,
+ "text": "jj. LITTER/E RE!\nValete, Nostriq\norationibus memo\nDatum Romæ\ntyris, in Vigilia\nAnno Domini M.D\nVERENDISSIMI MAGISTRI ORDINIS.\njue ac Sociorum Nostrorum in vestris\n\nres estote.\n\napud Cellam sancti Sebastiani MarPentecostes, iv. Kalendas Junii,\n\nCCCC.Ix., Assumptionis Nostra sexto.\n\nFr. HvaciNTHUS MaRnhiA\nCORMIER\nMAGISTER ORDINIS.\n\nReg. pag. 252.\nFr. CEsLAUS M^ HANSEN\nMag. Provincialis Scoti: et Socius.",
+ "chars": 404,
+ "word_count": 57,
+ "mean_conf": 87.75,
+ "weak_pct": 10.53,
+ "weak_words": [
+  [
+   59.7,
+   "res"
+  ],
+  [
+   18.8,
+   "CCCC.Ix.,"
+  ],
+  [
+   39.4,
+   "Nostra"
+  ],
+  [
+   51.7,
+   "MaRnhiA"
+  ],
+  [
+   56.4,
+   "CEsLAUS"
+  ],
+  [
+   48.4,
+   "Scoti:"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 2.01
+}

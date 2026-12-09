@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1371,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "COMMUNE PLURIMO\n\nIN III. NOCTURNO.\n\nLéctio sancti Evangélii\n\nsecundum Matthaeum. '\nLectio vij. Cap. 5.\n\nTN illo témpore : Videns Jesus\n\n] turbas, ascéndit in montem,\n\net cum sedísset, accessérunt ad\n\neum discípuli ejus, et apériens\nos suum docébat eos, dicens :\n\nBeáti páuperes spíritu. Et réli-\n\nqua.\n\nHomilía sancti Hilárii\nEpíscopi.\n\n(Comment. in Matth. cap. c.)\nNGREGATIS ígitur pluribus turbis, montem con-\n\nscéndit, et docet : in patérnæ\n\nscilicet majestátis pósitus celstudine, cæléstis vitæ praecépta constítuit. Non enim\næternitátis instituta, nisi in\næternitáte pósitus, tradidisset.\n\nDénique ita scriptum est\n\nApéruit os suum, et docébat\n\neos, Locutum eum fuisse próm-\n\nptius erat dícere; sed quia in\nglória patérnæ majestátis instíterat, et æternitátem docébat, idcírco ad motum spíritus\neloquéntis, obedísse osténditur\nhumáni oris offícium.\nLectio viij.\nEATI páuperes spíritu : quóniam ipsórum est regnum\n\ncelórum. Exémplo Dóminus\ndocuerat humánæ ambitiónis\nglóriam relinquéndam, dicens :\nDóminum Deum tuum adorábis, et illi soli sérvies. Et cum\nse per Prophétas pópulum humilem, et ad verba sua treméntem praemónuit esse lecturum; in spiritus humilitáte\nperféctæ beatitudinis pósuit\nexórdium.\n\nPRAD. — C\n)RUM MARTYRUM. 65*\n\nLectio ix.\n\nLLA nos nec sceculáris fa-\n, stus insoléntia, nec opum\ncupiditas, nec inánis glórice\nambitio corrumpat : sed subjécti Deo simus, et de communióne vivéndi in omnes communis vitæ caritáte teneámur.\nMagnum étiam in eo, quod\nnati sumus, divínæ bonitátis\nfuturum proféctum existimántes : cujus praemium atque honos præséntis vitæ opéribus sit\nmeréndus : atque ita per hanc\nSpíritus humilitátem, qua a\nDeo nobis meminérimus et indulta ómnia, et deínceps potióra speránda, ccelórum regnum erit nostrum.\n\n« Aliud Evangelium.\n\nLéctio sancti Evangélii\nsecundum Lucam.\nLectio vij. Cap. 6.\n\nN illo témpore : Descéndens\n\njesus de monte, stetit in\nloco campéstri, et turba discipulórum ejus, et multitudo copiósa plebis ab omni Judæa,\net Jerusalem, et marítima, et\nTyri, et Sidónis. Et réliqua.\n\nHomilía sancti Ambrósii\nEpiscopi.\n\n(Lib. s. in Luc. cap. 6.\n\nDVERTE Ómnia diligénter,\nA quómodo et cum Apóstolis ascéndat, et descéndat ad\nturbas. Quómodo enim turba,\nnisi in humili, Christum vidéret? Non séquitur ad excélsa,\nnon ascéndit ad sublímia. Dénique ubi descéndit, invénit\ninfirmos : in excélsis enim Infirmi esse non possunt. Sic\ncnim Matthaeus docet, in inferióribus débiles esse sanatos.",
+ "chars": 2432,
+ "word_count": 391,
+ "mean_conf": 89.74,
+ "weak_pct": 7.42,
+ "weak_words": [
+  [
+   52.2,
+   "secündum"
+  ],
+  [
+   20.3,
+   "'"
+  ],
+  [
+   57.6,
+   "|"
+  ],
+  [
+   63.2,
+   "TN"
+  ],
+  [
+   58.5,
+   "czeléstis"
+  ],
+  [
+   34.4,
+   "vitze"
+  ],
+  [
+   26.3,
+   "prae-"
+  ],
+  [
+   19.7,
+   "zternitátis"
+  ],
+  [
+   49.9,
+   "patérnze"
+  ],
+  [
+   65.2,
+   "humánze"
+  ],
+  [
+   66.1,
+   "ambitiónis"
+  ],
+  [
+   9.9,
+   "spiritus"
+  ],
+  [
+   51.3,
+   "perféctze"
+  ],
+  [
+   51.3,
+   "beatitüdinis"
+  ],
+  [
+   42.2,
+   "PRAD."
+  ],
+  [
+   65.5,
+   "sceculáris"
+  ],
+  [
+   69.5,
+   "stus"
+  ],
+  [
+   67.8,
+   "glórice"
+  ],
+  [
+   69.2,
+   "divínze"
+  ],
+  [
+   67.5,
+   "humilitátem,"
+  ],
+  [
+   16.0,
+   "ccelórum"
+  ],
+  [
+   24.1,
+   "«"
+  ],
+  [
+   31.2,
+   "vij."
+  ],
+  [
+   14.5,
+   "Episcopi."
+  ],
+  [
+   59.2,
+   "humili,"
+  ],
+  [
+   56.8,
+   "infirmos"
+  ],
+  [
+   33.0,
+   "In-"
+  ],
+  [
+   69.6,
+   "cnim"
+  ],
+  [
+   20.8,
+   "Matthaeus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.17
+}

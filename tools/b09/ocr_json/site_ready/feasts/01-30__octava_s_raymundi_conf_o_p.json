@@ -10,14 +10,13 @@
   "pdf_page_list": [
     958
   ],
-  "chars": 1142,
+  "chars": 1177,
   "oratio": null,
   "hours": {
-    "heading": "rginibus, ut in Communi\nunius\nVirginis non\nMartyris,\npag. 100*.\nEADEM DIE XXX. JANUARII.\nIN OCTAVA\nS. RAYMUNDI.\nSIMPLEX.",
-    "octave": "",
-    "vespers2": "Aria.O beate Ray munde, quem\ndoctrinae commendat\nveritas,\net\nvirginalis exornat\ncastitas,\nsalutis semitam\nnos edoce,\net\npuritatem cordis nobis dbtine\n:\nut per tua suffragia consequamur aeterna gaudia.\nf. Ora pro\nnobis,\net\nOratio\nDeu"
+    "heading": "gínibus. ut in Communi\nunius Virginis non Martyris,\npag. roo*.\n\nEADEM DIE XXX. JANUARII.\nIN OCTAVA S. RAYMUNDI.\nSIMPLEX.",
+    "octave": "in ij. Vesperis\nAna.O beáte Raymuunde, quem\ndoctrinae comméndat véritas,\net virginális exórnat cástitas,\nsalutis sémitam nos édoce, et\npuritátem cordis nobis óbtine:\nut per tua suffrágia consequámur ætérna gáudia.\n\nX. Ora pro nobis. et Oratio\nDeus"
   },
-  "text": "rginibus, ut in Communi\nunius\nVirginis non\nMartyris,\npag. 100*.\nEADEM DIE XXX. JANUARII.\nIN OCTAVA\nS. RAYMUNDI.\nSIMPLEX.\nAd Memoriam\nin\nj. Vesperis\nAha. Doctrinae suae radiis illustravit\nsedentes\nin\nerrtrum\ntenebris\n:\net\ncaritatis\nardore\nvinctos in mendicitate et ferro\nredemit.\nf. Ora pro\nnobis beate Rav\nmunde. F^. Ut digni efficiamur\npromissionibus Christi. Oratio\nD\neus, qui beatum Raymun.\ndum\nPoenitentiae\nsacramenti insignem ministrum elegisti, et per maris undas mirabiliter traduxisti\n: concede\nut\nejus intercessione dignos pcenitentiae\nfructus\nfacere,\net\nad\naeternae salutis portum\npervenire valeamus. Per.\nAd\nMemoriam\nin\nLaudibus\nAha. Vinctos\nliberavit de manu inimiedrum, et eduxit\nperditos de via iniquitatis, ut dirigerent pedes suos in viam\npacis.\nTJustus\ngerminabit\nsicut\nlilium.\nI£. Et\nflorebit\nin\naeternum ante Dominum.\nOratio Deus, qui beatum Raymundum. ut supra.\nAd Memoriam in\nii. Vesperis\nAria.O beate Ray munde, quem\ndoctrinae commendat\nveritas,\net\nvirginalis exornat\ncastitas,\nsalutis semitam\nnos edoce,\net\npuritatem cordis nobis dbtine\n:\nut per tua suffragia consequamur aeterna gaudia.\nf. Ora pro\nnobis,\net\nOratio\nDeu\n",
+  "text": "gínibus. ut in Communi\nunius Virginis non Martyris,\npag. roo*.\n\nEADEM DIE XXX. JANUARII.\nIN OCTAVA S. RAYMUNDI.\nSIMPLEX.\n\nAd Memoriam in j. Vesperis\nAna. Doctrínæ suæ rádiis illuI. S. PETRI NOLASCO,\n\nstrávit sedéntes in erg.\nténebris : et caritátis Rm\nvinctos in mendicitáte et ferro\n.| redémit.\n\nX. Ora pro nobis beáte Ra,.\nmunde. E. Ut digni efficiámur\n' promissionibus Christi. Oratio\nj EUS, qui beátum Raymur.\n\ndum Puaeniténtige sacra.\nménti insignem minístrum ele.\n£isti, et per maris undas mira.\nbiliter traduxísti : concéde ut\nejus intercessióne dignos poni.\nténtiae fructus fácere, et ad\n&térnæ salutis portum perveníre valeámus. Per.\n\nAd Memoriam in Laudibus\nAna. Vinctos liberávit de ma.\nnu inimicórum, et eduxit pér.\nditos de via iniquitátis, ut dirigerent pedes suos in viam paCis.\n\ny. Justus germinábit sicut\nlilium. Ey. Et florébit in ætérnum ante Dóminum.\n\nOratio Deus, qui beátum Raymundum. ut supra.\n\nAd Memoriam in ij. Vesperis\nAna.O beáte Raymuunde, quem\ndoctrinae comméndat véritas,\net virginális exórnat cástitas,\nsalutis sémitam nos édoce, et\npuritátem cordis nobis óbtine:\nut per tua suffrágia consequámur ætérna gáudia.\n\nX. Ora pro nobis. et Oratio\nDeus\n",
   "source": {
     "book": "Breviarium O.P. 1909 (Cormier)",
     "method": "page OCR JSON → calendar alignment → hour split"

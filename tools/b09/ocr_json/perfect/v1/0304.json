@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 304,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "218 DOMINICA INFRA OCTAY\n\nK. ij. Hódie nobis de ccelo\npax vera descéndit : * Hódie\nper totum mundum mellíflui\nfacti sunt cæli. Y. Hódie illuxit dies redemptiónis novæ,\nreparatiónis antíquæ, felicitátis eetérnze. — Hódie per totum mundum.\n\nLectio iij.\n\nS autem quod nolo, illud\n\nfácio : conséntio legi, quóniam bona est. Nunc autem\njam non ego óperor illud, sed\nquod hábitat in me peccátum.\n5cio enim, quia non hábitat in\nme, hoc est in carne mea, bonum. Nam velle ádjacet mihi :\nperficere autem bonum, non\ninvénio. Non enim, quod volo\nbonum, hoc fácio : sed quod\nnolo malum, hoc ago.\n\nHN. iij Descéndit de celis\nDeus verus a Patre génitus;\nintroívit in uterum Vírginis,\nnobis ut apparéret visibilis,\nindutus carne humána a Protoparénte édita, et exívit per\nclausam portam, Deus et homo : * Lux et vita, cónditor\nmundi. Y. Tamquam sponsus\nDóminus procédens de thálamo suo. — Lux et vita. Glória.\nLux et vita.\n\nIN II. NOCTURNO.\nSermo sancti Leónis Papæ.\n(Serm. 9. de Nativ. Dom.)\n\nLectio iv.\n\nExcepu quidem, dilectíssi-\n\nmi, multumque superéminet humáni elóquii facultátem\ndivíni óperis magnitudo : et\ninde óritur difficultas fandi,\nunde adest rátio non tacéndi.\nQuia in Christo Tesu Filio Dei,\nnon solum ad divinam essén.\ntiam, sed étiam ad humánam\nspectat naturam, quod dictum\nVAM NATIVITATIS DONINI,\n\n'|est per Prophétam : Genera.\ntiónem ejus quis enarrábit?\nUtrámque enim substántiam\n1n unam convenísse persónam\n\nnisi fides credat, sermo nog\néxplicat.\n\nB. iv. Quem vidístis, pastó.\nres dicite : annuntiáte nobis\nin terris quis appáruit. * Na.\ntum vídimus, et choros Ange.\nlórum collaudántes Dóminum.\nX. Dicite, quidnam vidístis?\net annuntiáte Christi Nativitá.\ntem. — Natum vídimus.\n\nLectio v.\n\nE' ideo nunquam matéria\ndéficit laudis, quia nun.\nquam sufficit cópia laudatóris.\nGaudeámus ígitur, quod ad\neloquéndum tantae misericórdiæ sacraméntum ímpares sumus : et cum salutis nostre\naltitudinem prómere non va.\nleámus, sentiámus nobis bonum esse, quod vincimur. Nemo enim ad cognitionem veritátis magis propínquat,quam\nqui intélligit, in rebus divínis,\netiámsi multum profíciat, semper sibi superésse quod quarat.\nH. v. O magnum mystérium,\net admirábile sacraméntum,\nut animália vidérent Dóminum natum : * Jacéntem in\npraesépio! beáta Virgo, cujus\nvíscera meruérunt portáre Dóminum Christum. Y. Dómine,\naudívi auditum tuum, et timui : considerávi ópera tua,\net expávi, in médio duórum\nanimálium. —  Jacéntem 1n\npræsépio : beáta Virgo.\nLectio vj.\nN^\" qui se ad id, in quod\ntendit, pervenísse praesumit, non quæsíta réperit, Se\nin inquisitióne déficit. Ne au-\n\nREN n",
+ "chars": 2567,
+ "word_count": 431,
+ "mean_conf": 89.01,
+ "weak_pct": 8.12,
+ "weak_words": [
+  [
+   57.0,
+   "OCTAY"
+  ],
+  [
+   66.8,
+   "ccelo"
+  ],
+  [
+   50.8,
+   "eetérnze."
+  ],
+  [
+   68.7,
+   "S"
+  ],
+  [
+   24.8,
+   "HN."
+  ],
+  [
+   6.4,
+   "celis"
+  ],
+  [
+   44.2,
+   "introívit"
+  ],
+  [
+   65.5,
+   "Vírginis,"
+  ],
+  [
+   0.0,
+   "Excepu"
+  ],
+  [
+   8.8,
+   "divinam"
+  ],
+  [
+   13.7,
+   "'|est"
+  ],
+  [
+   41.1,
+   "|tiónem"
+  ],
+  [
+   66.8,
+   "||"
+  ],
+  [
+   66.8,
+   "Utrámque"
+  ],
+  [
+   27.0,
+   "|1n"
+  ],
+  [
+   60.4,
+   "|"
+  ],
+  [
+   47.2,
+   "E'"
+  ],
+  [
+   65.3,
+   "ideo"
+  ],
+  [
+   63.3,
+   "matéria"
+  ],
+  [
+   60.1,
+   "laudatóris."
+  ],
+  [
+   37.4,
+   "tantae"
+  ],
+  [
+   20.9,
+   "nostre"
+  ],
+  [
+   9.5,
+   "vincimur."
+  ],
+  [
+   34.4,
+   "cognitionem"
+  ],
+  [
+   67.0,
+   "quarat."
+  ],
+  [
+   64.3,
+   "H."
+  ],
+  [
+   22.7,
+   "praesépio!"
+  ],
+  [
+   53.8,
+   "Dó-"
+  ],
+  [
+   67.0,
+   "auditum"
+  ],
+  [
+   62.0,
+   "tua,"
+  ],
+  [
+   63.2,
+   "1n"
+  ],
+  [
+   28.2,
+   "N^\""
+  ],
+  [
+   49.6,
+   "praesu-"
+  ],
+  [
+   44.1,
+   "REN"
+  ],
+  [
+   44.1,
+   "n"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.45
+}

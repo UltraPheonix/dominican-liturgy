@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1184,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "1098 INFRA OCTAVAM S. AGN\n\nAd Benedictus Afra. Agnes\nSoror nostra Deum pro nobis\nínvoca : Agnes Agni Sponsa\nsalutem nobis ímpetra, alleluia. Oratio.\n\nDeus, qui beátam Agnétem\n\nVirginem tuam cælésti\nrore sepe perfundere, et oratiónis ejus loca divérsis enátis\nflóribus decoráre dignátus es :\nconcéde propitius ut ejus précibus perpétuo tuæ benedictiónis rore conspérsi, ætérnitátis fructus percípere mercámur. Per.\n\n* Temp. Resurrect. Memoria\nde Cruce, ut pag. 1101.\n\nAD PRETIOSA.\n\nLegendum est de Constitutionibus.\n\nAD PRIMAM.\nAna Conscéndit. ut infra.\nCapitulum Regi sceeculórum\nimmortáli, Preces et Oratio\nIn hac hora.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nOmnia ut in Festo, pag. 1095.\n\nAD VESPERAS.\n\nSuper Psalmos Afa. Conscéndit Agnes hódie cæléstis\nregni sólium : stolam induta\nglóriæ intrat in Sponsi thálamum, alleluia. Psalmus Dixit\nDóminus. cum ceteris de Communi unius Virginis, pag. 96*.\nCapitulum, Hymnus et Y. ut\nin primis Vesperis Festi, pag.\n1092.\n\nAd Magnificat Ana. Tuam\nlaudántes glóriam Agnes beáta réspice : cæléstis Agni grátiam benigna nobis óbtine, alleluia.\n\nOratio Deus, qui beátam\nAgnétem. ut in Laudibus.\nIETIS. TEMPORE PASCHALI.\n\n* Temp. Resurrect. fiat Me.\nmoria de Cruce, ut pag. 1100,\n\nPRIMA DIE\nINFRA OCTAVAM S. AGNETIS,\nTEMPORE PASCHALI.\nIN NOCTURNO.\nSuper Psalmos sola Aa.\nSenilem gerens ánimum, novénnis fugit sæculum : vesti.\ngia premens Domínici, virtute\nfulsit multíplici, alleluia.\n\nTres Psalmi et Y. de Commu.\nni unius Virginis, secundum\n\nordinem notatum pag. 1096.\n\n(Ex Brevi Clementis viij).\n\nLectio iij.\n\nBa Agnes, adhuc infántula, sæpe se, lusibus puerílibus negléctis, abdébat, ut\nse Jesu Christo, quem jam tum\nSponsum sibi delégerat, ex\nánimo  commendáret. Quo\ntémpore, cum aliquándo e suo\npago Montem Politiánum petens, ad collem in urbis pomério situm venísset, ubi tunc\ninfámes quædam féminæ turpi quaestu vitam traducébant,\ntetri quidam sordidique corv!\nquamplurimi devolántes Christi Sponsam rostro et unguibus\nferíre nitebàntur : nimírum\nimpuri dæmones jam tum pra-\nsentire videbántur quantum\nesset Agnes ipsórum conátibus\n.| adversatura. Nonum vero an\nnum agens, cum a paréntibus\nmultis précibus impetrásset vt\nin eádem urbe in sacro vl\nginum coanóbio, cui a Sacco\nnomen erat, suo se Sponso\npénitus trádercet, tanta capit\nalacritáàte tempus omne n\nprecatiónibus piis, sacris le\nctiónibus aliisque  religiósis\ncttm 25",
+ "chars": 2363,
+ "word_count": 375,
+ "mean_conf": 89.01,
+ "weak_pct": 8.8,
+ "weak_words": [
+  [
+   53.2,
+   "Afra."
+  ],
+  [
+   0.0,
+   "sepe"
+  ],
+  [
+   21.5,
+   "tu:e"
+  ],
+  [
+   62.4,
+   "infra."
+  ],
+  [
+   26.5,
+   "sceeculórum"
+  ],
+  [
+   50.3,
+   "immortáli,"
+  ],
+  [
+   54.9,
+   "Capitulum,"
+  ],
+  [
+   30.9,
+   "Ana."
+  ],
+  [
+   69.1,
+   "IETIS."
+  ],
+  [
+   43.8,
+   "1100,"
+  ],
+  [
+   63.1,
+   "Aa."
+  ],
+  [
+   63.5,
+   "vesti."
+  ],
+  [
+   16.8,
+   "virtüte"
+  ],
+  [
+   68.1,
+   "Tres"
+  ],
+  [
+   28.9,
+   "Commu."
+  ],
+  [
+   40.2,
+   "Ba"
+  ],
+  [
+   65.3,
+   "Quo"
+  ],
+  [
+   49.3,
+   "quzedam"
+  ],
+  [
+   53.6,
+   "nitebàntur"
+  ],
+  [
+   25.8,
+   "pra-"
+  ],
+  [
+   43.3,
+   "adversatüra."
+  ],
+  [
+   44.5,
+   "an"
+  ],
+  [
+   64.6,
+   "vt"
+  ],
+  [
+   29.7,
+   "vl"
+  ],
+  [
+   62.1,
+   "ginum"
+  ],
+  [
+   34.2,
+   "coanóbio,"
+  ],
+  [
+   21.6,
+   "trádercet,"
+  ],
+  [
+   49.3,
+   "alacritáàte"
+  ],
+  [
+   64.4,
+   "n"
+  ],
+  [
+   50.0,
+   "le"
+  ],
+  [
+   41.1,
+   " religiósis"
+  ],
+  [
+   42.6,
+   "cttm"
+  ],
+  [
+   39.6,
+   "25"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

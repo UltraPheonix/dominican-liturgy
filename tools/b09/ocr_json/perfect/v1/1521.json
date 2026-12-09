@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 1521,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "BENEDICTIO APOSTOLICA\n\n—? . . .\n\nsantibus ministris, stola et\nsuperpelliceo indutus, ante\naltare genuflexus sequentibus\nverbis Dei opem imploret :\n\n. Adjutórium nostrum in\nnómine Dómini. N. Qui fecit\ncœlum et terram.\n\nf. Salvum fac pópulum tuum\nDómine. K. Et bénedic hereditáti tucze.\n\nDóminus vobiscum.kK. Et cum\nspíritu tuo. j\n\nDeinde stans sequentem recitet Orationem :\n\nOrémus.\n\nOmnipotens et miséricors\n\nDeus da nobis auxilium de\nsancto, et vota pópuli hujusin\nhumilitáte cordis véniam peccatórum poscéntis, tuámque\nbenedictiónem præstolántis et\ngrátiam, cleménter exáudi\ndéxteram tuam super eum benignus exténde, ac plenitudinem divínæ benedictiónis effunde, qua bonis ómnibus cumulátus, felicitátem et vitam\nconsequátur  ætérnam. Per\n\nChristum Dóminum nostrum.\n\nN. Amen.\n\nPostea ad cornu Epistolæ\naccedens, non trino, sed unico\nsigno crucis astantes benedi-\n\ncat, proferens alta voce hæc\n\nverba :\n\nBenedícat vos omnípotens\n\nDeus, »1 Pater, et Filius, et\n\nSpíritus sanctus. l3. Amen.\n\n*. Precedens Benedictio Ter-\n\ntiariis S. P. N. Dominici, ex\n\nconcessione Sanctissimi Domi-\n\nni nostri Leonis Pape XIII.\n\nimpertiri potest, sed nonnisi\n\nbis in anno, et sub conditione\nquod nunquam detur cadem\ndie et in eodem loco, ubi Epi-\n\nScopus eam impertiat.\nIN ARTICULO MORTIS.  215*\n\nBENEDICTIO APOSTOLICA\nIN ARTICULO MORTIS\n\nA BENEDICTO XIV.\nPR/ESCRIPTA.\n\nSacerdos infirmi cubiculum\ningressus dicat : Pax huic dómui. KR. Et ómnibus habitántibus in ea.\n\nMox infirmum, lectum ejus,\ncubiculum et circumstantes\naspergat aqua benedicta, dicens Anam. Aspérges me Dómine hyssópo, et mundábor :\nlavábis me, et super nivem\ndealbábor.\n\nQuod si zegrotus voluerit confiteri, audiat illum, et absolvat. Si confessionem non petat, excitet illum ad eliciendum actum contritionis; de\nhujus Benedictionis efficacia ac\nvirtute, si tempus ferat, breviter admoneat; tum instruat\natque hortetur ut morbi incommoda ac dolores in anteactze vitæ expiationemlibenter\n\nperferat, Deoque sese para-\n\ntum offerat ad ultro acceptandum quidquid ei placuerit, et\nmortem ipsam patienter obeundam in satisfactionem poenarum, quas peccando promeruit. Tum piis ipsum verbis\nconsoletur, in. spem erigens\nfore ut ex divinge munificentie largitate eam poenarum\nremissionem, et vitam sit con-\n\nsecuturus æternam. Postea di-\n\ncat :\n\nY. Adjutórium nostrum in\nnómine Dómini. K. Qui fecit\ncaelum et terram.\n\nAua. Ne reminiscáris Dómine\ndelicta fámuli tui (vel ancillae\ntuae) : neque vindíctam sumas\nde peccátis ejus.",
+ "chars": 2469,
+ "word_count": 384,
+ "mean_conf": 89.94,
+ "weak_pct": 6.51,
+ "weak_words": [
+  [
+   15.9,
+   "E7777"
+  ],
+  [
+   15.9,
+   "7700"
+  ],
+  [
+   0.0,
+   "APOSTOLICA"
+  ],
+  [
+   0.0,
+   "—?"
+  ],
+  [
+   64.0,
+   "."
+  ],
+  [
+   65.9,
+   "."
+  ],
+  [
+   68.5,
+   "santibus"
+  ],
+  [
+   15.7,
+   "N."
+  ],
+  [
+   37.4,
+   "tucze."
+  ],
+  [
+   45.5,
+   "vobiscum.kK."
+  ],
+  [
+   20.2,
+   "j"
+  ],
+  [
+   55.0,
+   "poscéntis,"
+  ],
+  [
+   43.0,
+   " zetérnam."
+  ],
+  [
+   19.8,
+   "Epistolze"
+  ],
+  [
+   42.9,
+   "heec"
+  ],
+  [
+   62.3,
+   "omnípotens"
+  ],
+  [
+   67.2,
+   "»1"
+  ],
+  [
+   28.0,
+   "*."
+  ],
+  [
+   57.2,
+   "Precedens"
+  ],
+  [
+   68.8,
+   "tiariis"
+  ],
+  [
+   35.7,
+   "KR."
+  ],
+  [
+   4.6,
+   "divinge"
+  ],
+  [
+   62.1,
+   "Aüa."
+  ],
+  [
+   62.5,
+   "delicta"
+  ],
+  [
+   64.6,
+   "tuae)"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

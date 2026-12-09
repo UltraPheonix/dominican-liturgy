@@ -1,0 +1,132 @@
+{
+ "volume": 2,
+ "pdf_page": 93,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DOMINICA AD\n\nMEN C Vu * E] LI\nEgo clamávi, quóniam exaudísti me Deus: * inclina aurem\ntuam mihi, et exáudi verba\nmea.\n\nMirífica misericórdias tuas, *\n\nqui salvos facis sperántes in\n\nte.\n\nA resisténtibus déxteræ tuc\ncustódi me, * ut pupillam\nóculi.\n\nSub umbra alárum tuárum\nprótege me : * a fácie impiórum qui me afflixérunt.\n\nInimíci mei ánimam meam\ncirceumdedérunt, $ —ádipem\nsuum conclusérunt ; * os eórum locutum est supérbiam.\n\nProjiciéntes me nunc circumdedérunt me : * óculos suos\nstatuérunt declináre in terram.\n\nSuscepérunt me sicut leo parátus ad prædam : * et sicut\ncátulus leónis hábitans in ábditis.\n\nExsurge Dómine, praeveni\neum, et supplánta eum : * éripe ánimam meam ab ímpio,\nfrámeam tuam ab inimicis mants tuae.\n\nDómine a paucis de terra\ndivide eos in vita eórum : * de\nabscónditis tuis adimplétus est\nventer eórum.\n\nSaturáti sunt fíliis : * et dimisérunt reliquias suas párvulis\nsuis.\n\nEgo autem in justitia apparébo conspéctui tuo : * satiábor cum apparuerit glória\ntua.\n\nA DOMINICA I. POST OCTAVAM\nEPIPHANI/E AD DOMINICAM\nIN PASSIONE :\n\nSuper Psalmum Ara. Inclina\nDómine aurem tuam mihi, et\n\nexáudi verba mea.\nMATUTINUM. T1\n\nA DOMINICA 1. POST OCTAVAM\nTRINITATIS AD ADVENTUM :\n\nSuper Psalmum Ana. Péctora\nnostra tibi tu Cónditor orbis\nadure : igne pio purgans, atque cremándo probans.\nPsalmus 17.\nILIGAM te Dómine fortitudo\nmea : * Dóminus firmaméntum meum, et refugium\nmeum, et liberátor meus.\n\nDeus meus adjutor meus, *\net sperábo in eum.\n\nProtéctor meus, et cornu\nsalutis meæ, * et suscéptor\nmeus.\n\nLaudans invocábo  Dóminum : * et ab inimicis meis\nsalvus ero.\n\nCircumdedérunt me dolóres\nmortis : * et torréntes iniquitàtis conturbavérunt me.\n\nDoléres inférni circumdedérunt me : * praoecupavérunt\nme láquei mortis.\n\nIn tribulatióne mea invocávi\nDóminum, * et ad Deum meum\nclamávi :\n\nEt exaudívit de templo sancto suo vocem meam : * et cl]amor meus in conspéctu ejus,\nintroívit in aures ejus.\n\nCommóta est, et contrémuit\nterra : * fundaménta móntium conturbáta sunt, et commóta sunt, * quóniam irátus\nest eis.\n\nAscéndit fumus in ira ejus : *\net ignis a fácie ejus exársit : * carbónes succénsi sunt\nab eo.\n\nInclinávit cælos, et descéndit : * et caligo sub pédibus\nejus.\n. Et ascéndit super Chérubim,\n[jet volávit : * volàvit super\n\npennas ventórum.",
+ "chars": 2271,
+ "word_count": 404,
+ "mean_conf": 89.09,
+ "weak_pct": 7.18,
+ "weak_words": [
+  [
+   0.0,
+   "MEN"
+  ],
+  [
+   30.0,
+   "C"
+  ],
+  [
+   48.0,
+   "Vu"
+  ],
+  [
+   25.5,
+   "E]"
+  ],
+  [
+   45.9,
+   "LI"
+  ],
+  [
+   8.0,
+   "Deus:"
+  ],
+  [
+   8.0,
+   "*"
+  ],
+  [
+   29.5,
+   "déxteree"
+  ],
+  [
+   0.0,
+   "tuc"
+  ],
+  [
+   44.2,
+   "Inimíci"
+  ],
+  [
+   65.7,
+   "circeumdedérunt,"
+  ],
+  [
+   63.9,
+   "—ádipem"
+  ],
+  [
+   63.9,
+   "Dómine,"
+  ],
+  [
+   30.8,
+   "praeveni"
+  ],
+  [
+   44.4,
+   "tuae."
+  ],
+  [
+   49.7,
+   "I."
+  ],
+  [
+   47.7,
+   "EPIPHANI/E"
+  ],
+  [
+   69.2,
+   "tu"
+  ],
+  [
+   69.1,
+   "Psalmus"
+  ],
+  [
+   24.8,
+   "salütis"
+  ],
+  [
+   47.2,
+   "invocábo"
+  ],
+  [
+   44.1,
+   "inimicis"
+  ],
+  [
+   37.8,
+   "praoecupavérunt"
+  ],
+  [
+   29.9,
+   ":"
+  ],
+  [
+   29.9,
+   "*"
+  ],
+  [
+   51.4,
+   "cl]a-"
+  ],
+  [
+   67.5,
+   "introívit"
+  ],
+  [
+   37.1,
+   "€"
+  ],
+  [
+   47.9,
+   "[jet"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

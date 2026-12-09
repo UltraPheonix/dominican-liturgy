@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 228,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "142 SABBATO A\n\nPromptuária eorum plena, *\neructántia ex hoc in illud.\n\nOves córum fetósze, abundántes in egréssibus suis : * boves\ncórum crassae.\n\nNon est ruína macériæ, neque\ntránsitus : * neque clamor in\nplatéis eórum.\n\nBeátum dixérunt pópulum,\ncui hæc sunt : * beátus pópulus, cujus Dóminus Deus ejus.\n\nAna. Benedíctus Dóminus\nDeus meus.\n\nPsalmus 144.\n\nXALTAPRO te Deus meus\nrex : * et benedicam nómini tuo in seculum, et in sæculum sæculi.\n\nPer síngulos dies benedícam\ntibi : * et laudábo nomen tuum\nin seculum, et in saeculum see-\nculi. ;\n\nMagnus Dóminus et laudábilis nimis : * et magnitudinis\nejus non est finis.\n\nGenerátio et generátio laudábit ópera tua : * et poténtiam\ntuam pronuntiábunt,\n\nMagnificéntiam glórizm sanctitátis tuæ. loquéntur : * et\nmirabilia tua narrábunt.\n\nEt virtutem terribílium tuórum dicent : * et magnitudinem tuam narrábunt.\n\nMemóriam abundántiæ suavitátis tuæ eructábunt : * et\njustítia tua exsultábunt.\n\nMiserátor et miséricors Dóminus : * pátiens, et multum mi-|.\nsCricors, — —\nSuávis Dóminus univérsis :*\net miseratiónes ejus Super ómnia ópera ejus,\n\nConfiteántur tibi Dómine Ómnia Ópera tua : * et sancti tui\nbenedícant tibi.\n\nGlóriam regni tui dicent : *|j\n\n—\nÓ—À\niD VESPERAS.\n\nE\n\n. ARS (ÓÓ— Me\net poténtiam tuam loquén.\ntur :\nUt notam fáciant filiis hómi.\nnum poténtiam tuam : * et\nglóriam magnificéntiæ rcgni\n\n'|tui.\n\nRegnum tuum regnum óm.\n\nnium sæculórum : *et dominá.\ntio tua in omni Seneratióne et\n\n' generatiónem.,\n\n' Fidélis Dóminus in ómnibus\n\n- verbis suis : * et sanctus in Ómnibus opéribus suis,\n\nAllevat Dóminus omncs, qui\ncórruunt ; * et érigit omnes\nelísos.\n\nOculi ómnium in te Sperant\nDóminc : * et tu das escam illó-\n\nrum in témporc opportiuno.\n\nAperis tu manum tuam : * et\nimples omne ánimal benedi.\nctióne.\n\n. Justus Dóminus in ómnibus\nviis suis : *et sanctus in ónnibus opéribus suis.\n\nPrope est Dóminus ómnibus\ninvocántibus eum : * ómnibus\ninvocántibus eum in veritáte.\n\nVoluntátem timéntium se fàciet, * et deprecatiónem córum\nexáudiet : * et salvos fáciet\nCos.\n\nCustódit Dóminus omnes dili-\n géntes se : * et omnes peccatóTES dispérdet.\n\nLaudatiónem Dómini loquétur os meum : * et benedicat\noninis caro nómini sancto ejus\nin seculum, et in saeculum sæculi.\n\nAna. In ætérnum, et in sæculum sæculi.\n\nPsalmus 145.\nLauda ánima mea Dóminum, $ laudábo Dóminum\nin vità mea : * psallam Dco\nmeo quàámdiu fucro.\n\n—À",
+ "chars": 2367,
+ "word_count": 426,
+ "mean_conf": 86.81,
+ "weak_pct": 10.56,
+ "weak_words": [
+  [
+   58.9,
+   "fetósze,"
+  ],
+  [
+   47.7,
+   "haec"
+  ],
+  [
+   51.8,
+   "XALTAPRO"
+  ],
+  [
+   21.1,
+   "benedicam"
+  ],
+  [
+   16.2,
+   "seculum,"
+  ],
+  [
+   66.4,
+   "szecu-"
+  ],
+  [
+   62.2,
+   "szeculi."
+  ],
+  [
+   17.7,
+   "seculum,"
+  ],
+  [
+   46.3,
+   ";"
+  ],
+  [
+   67.0,
+   "pronuntiábunt,"
+  ],
+  [
+   25.1,
+   "glórizm"
+  ],
+  [
+   52.7,
+   "tuze."
+  ],
+  [
+   19.8,
+   "mirabilia"
+  ],
+  [
+   39.9,
+   "sCricors,"
+  ],
+  [
+   55.0,
+   "—"
+  ],
+  [
+   55.0,
+   "—"
+  ],
+  [
+   4.8,
+   ":*"
+  ],
+  [
+   62.5,
+   "benedícant"
+  ],
+  [
+   65.8,
+   "*|j"
+  ],
+  [
+   34.7,
+   "Ó—À"
+  ],
+  [
+   36.5,
+   "VESPERAS."
+  ],
+  [
+   39.4,
+   "E"
+  ],
+  [
+   19.2,
+   "ARS"
+  ],
+  [
+   0.0,
+   "(ÓÓ—"
+  ],
+  [
+   10.6,
+   "Me"
+  ],
+  [
+   15.4,
+   "rcgni"
+  ],
+  [
+   53.5,
+   "'|tui."
+  ],
+  [
+   33.4,
+   "seeculórum"
+  ],
+  [
+   64.2,
+   "*et"
+  ],
+  [
+   59.3,
+   "generatiónem.,"
+  ],
+  [
+   37.1,
+   "ómnibus"
+  ],
+  [
+   0.0,
+   "-"
+  ],
+  [
+   63.1,
+   "*"
+  ],
+  [
+   63.1,
+   "et"
+  ],
+  [
+   27.0,
+   "omncs,"
+  ],
+  [
+   67.2,
+   "|"
+  ],
+  [
+   67.2,
+   "rum"
+  ],
+  [
+   43.7,
+   "opportiüno."
+  ],
+  [
+   50.9,
+   "€"
+  ],
+  [
+   45.7,
+   " géntes"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

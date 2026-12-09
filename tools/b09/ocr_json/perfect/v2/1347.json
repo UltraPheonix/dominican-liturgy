@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 1347,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "LITANI/E S5.\n\nJesu auctor vitae, miserére nobis.\nJesu exémplar virtutum, miserére nobis.\nJesu zelátor animárum, miserére nobis.\nJesu Deus noster, miserére\nnobis.\nJesu refugium nostrum, miserére nobis.\nJesu pater páuperum, miserére\nnobis.\nJesu thesáurus fidélium, miserére nobis,\nJesu bone pastor, miserére\nnobis.\nJesu lux vera, miserére nobis.\nJesu sapiéntia cetérna, miserére nobis.\nJesu bónitas infinita, miserére\nnobis,\nJesu via et vita nostra, miserére nobis.\nJesu gáudium Angelórum, miserére nobis,\nJesu rex Patriarchárum, miserére nobis.\n]esu magister Apostolórum,\nmiserére nobis.\nJesu doctor Evangelistárum,\nmiserére nobis.\nJesu fortitàdo Mártyrum, miserére nobis.\nJesu lumen Confessórum, miserére nobis.\nJesu puritas Virginum, miserére nobis, :\nJesu coróna Sanctórum ómnium, miserére nobis.\nPropitius esto, parce nobis\n. Jesu.\nPropitius esto, exáudi nos Jesu.\nAb omni malo líbera nos Jesu.\nAb omni peccáto libera nos\nJesu.\nAb ira tua libera nos Jesu.\n- insidiis diáboli libera nos\nesu.\n\n* —\nNOMINIS JESU. 233*\n\nÀ spíritu fornicatiónis libera\nnos Jesu.\nA morte perpétua libera nos\nJesu.\nÀ negléctu inspiratiónum tuárum líbera nos Jesu.\nPer mystérium sanctae incarnatiónis tuæ libera nos Jesu,\nPer nativitátem tuam libera\nnos Jesu.\nPer infántiam tuam libera nos\nJesu.\nPer divinissimam vitam tuam\nlibera nos Jesu.\nFer labóres tuos libera nos] esu.\nPer agoníam et passiónem\ntuam líbera nos Jesu.\nPer crucem et derelictiónem\ntuam libera nos Jesu.\nPer languóres tuos líbera nos\nJesu.\nPer mortem et sepulturam\ntuam libera nos Jesu.\nPerresurrectiónem tuam libera\nnos Jesu.\nPer ascensiónem tuam libera\nnos Jesu.\nPer gáudia tua libera nos Jesu.\nPer glóriam tuam líbera nos\nJesu.\nAgnus Dei, qui tollis peccáta\nmundi, parce nobis Jesu.\nAgnus Dei, dn tollis peccáta\nmundi, exáudi nos Jesu.\nAgnus Dei, qui tollis peccáta\nmundi, miserére nobis Jesu.\nJesu audi nos.\nJesu exáudi nos, ;\nOrémus. Oratio. y\nTX9MtNE Jesu Christe, qui\ndixisti, Pétite et accipiétis, quærite et invenietis, pulsáte et aperiétur vobis : quaesumus, da nobis peténtibus\ndivinissimi tui améóris afféctum : ut te toto corde, ore et\nópere diligámus, et a tua nunquam laude cessémus.",
+ "chars": 2144,
+ "word_count": 351,
+ "mean_conf": 89.17,
+ "weak_pct": 7.98,
+ "weak_words": [
+  [
+   61.2,
+   "S5."
+  ],
+  [
+   14.6,
+   "vitae,"
+  ],
+  [
+   69.8,
+   "virtütum,"
+  ],
+  [
+   50.8,
+   "Jesu"
+  ],
+  [
+   17.5,
+   "cetérna,"
+  ],
+  [
+   58.0,
+   "Jesu"
+  ],
+  [
+   68.8,
+   "fortitàdo"
+  ],
+  [
+   53.6,
+   ":"
+  ],
+  [
+   47.7,
+   "libera"
+  ],
+  [
+   63.2,
+   "libera"
+  ],
+  [
+   15.0,
+   "-"
+  ],
+  [
+   49.9,
+   "insidiis"
+  ],
+  [
+   10.9,
+   "€"
+  ],
+  [
+   26.4,
+   "—"
+  ],
+  [
+   53.9,
+   "libera"
+  ],
+  [
+   65.2,
+   "libera"
+  ],
+  [
+   62.7,
+   "À"
+  ],
+  [
+   65.5,
+   "Jesu,"
+  ],
+  [
+   52.6,
+   "|"
+  ],
+  [
+   59.0,
+   "nos]"
+  ],
+  [
+   64.8,
+   "derelictiónem"
+  ],
+  [
+   67.9,
+   "líbera"
+  ],
+  [
+   29.9,
+   "libera"
+  ],
+  [
+   68.4,
+   "dn"
+  ],
+  [
+   3.8,
+   ";"
+  ],
+  [
+   58.1,
+   "TX9MtNE"
+  ],
+  [
+   6.4,
+   "invenietis,"
+  ],
+  [
+   56.4,
+   "améóris"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.0
+}

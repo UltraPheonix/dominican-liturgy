@@ -1,0 +1,72 @@
+{
+ "volume": 2,
+ "pdf_page": 3,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 172.0,
+ "text": "IN DEI FI\nUNIVERSIS ET SING\n\nPATRIBUS, FI\n\nFR. HYACINTE\n\nS. THEOLOSGLE PROFES:\nHUMILIS MAGIS?\nSalutem, et\n\nvocibus\n\nRODIT tandem in\n\nP viarium, diligent\nprincipis, probatarum\ncretorum sinceram fic\nribus a meritissima S\nnuncupata \"Tornaci «\nsumus eo vobis for:\npromptu et per modu\nin ejusdem molis aut :\nsine legentium taedio\npericulo, passim quær\nFaciliorem inde sac\nsolvendi rationem na\ntionis magnificate, il\ncivitatem, qua sursun\nplena modulis in laude\nUnicumque cum fervo\nes\n\nLIO SIBI DILECTIS\n;ULIS PR.EDICATORUM ORDINIS\n\nRATRIBUS AC SORORIBUS\n\nIUS MARIA CORMIER\n\nSOR TOTIUSQUE EJUSDEM ORDINIS\nTER GENERALIS ET SERVUS\nsuave sonantis Ecclesie\n\nvehementer affici.\n\nlucem novam Ordinis nostri Breti cura recognitum, ad codicis\neditionum, pontificiorumque delem exactum et nitidis characteocietate S. Joannis Evangelista\nexcusum. Hanc editionem rati\n* acceptiorem, quod multa in\nim continui præbeat, qua prius\nforma: voluminibus dispersa, non\nimmo et devotionis amittendz\nrebantur.\nrum Officium integro studio pericti, Altissimum labiis exsultallam Deo sacram et dilectam\nn est, æmulantes in terris, quæ\net canoro jubilo, Trinum Deum\n)re praedicat.",
+ "chars": 1149,
+ "word_count": 174,
+ "mean_conf": 89.67,
+ "weak_pct": 8.05,
+ "weak_words": [
+  [
+   64.7,
+   "FI"
+  ],
+  [
+   47.4,
+   "THEOLOSGLE"
+  ],
+  [
+   27.5,
+   "|"
+  ],
+  [
+   68.2,
+   "\"Tornaci"
+  ],
+  [
+   46.9,
+   "taedio"
+  ],
+  [
+   47.0,
+   "qua"
+  ],
+  [
+   23.8,
+   ";ULIS"
+  ],
+  [
+   40.7,
+   "Ecclesie"
+  ],
+  [
+   26.5,
+   "Evangelista"
+  ],
+  [
+   16.2,
+   "przebeat,"
+  ],
+  [
+   52.4,
+   "forma:"
+  ],
+  [
+   52.9,
+   "labiis"
+  ],
+  [
+   50.9,
+   "zmulantes"
+  ],
+  [
+   52.8,
+   "praedicat."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.06
+}

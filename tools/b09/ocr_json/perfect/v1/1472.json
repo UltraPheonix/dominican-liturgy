@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1472,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "166* OFFICIUM QUOTID\n\nPsalmus 120.\nEVAVI Óculos meos in montes, * unde véniet auxilium\nmihi. )\n\nAuxilium meum a Dómino, * qui fecit cœlum et terram.\n\nNon det in commotiónem pedem tuum : * neque dormitet\nqui custódit te.\n\nEcce non dormitábit neque\ndórmiet, * qui custódit Israel.\n\nDóminus custódit te, Dóminus protéctio tua, * super manum déxteram tuam.\n\nPer diem sol non uret te : *\nncque luna per noctem.\n\nDóminus custódit te ab omni\nmalo : * custódiat ánimam\ntuam Dóminus.\n\nDóminus custódiat intróitum\ntuum, et éxitum tuum : * ex\nhoc nunc, et usque in sæculum.\n\nGlória Patri.\n\nPsalmus 121.\nDJ sum .in his, quæ\ndicta sunt mihi : * In do-\n\nmum Dómini ibimus.\n\nStantes erant pedes nostri, *\nin átriis tuis Jerusalem.\n\nJerusalem, quæ ædificátur ut\ncivitas : * cujus participátio\nejus in idipsum.\n\nIlluc enim ascendérunt tribus,\ntribus Dómini : * testimónium\nIsrael ad confiténdum nómini\nDómini.\n\n, Quia illic sedérunt sedes in\njudicio, * sedes super domum\nDavid.\n\nRogáte quæ ad pacem sunt\nJerusalem : * et abundántia di-\nligéntibus te :\n\nFiat pax in virtute tua : * et\nabundántia in turribus tuis.\nMEL LL\n\nIANUM B. MARIæ v,\n\nPropter fratres meos, et pri.\nximos meos, * loquébar Pacem\nde te :\n\nPropter domum Dómini Dei\n,| nostri, * quaesivi bona tibi,\n\nGlória Patri.\n\nAra. Dignáre me laudáre te\nVirgo sacráta : da mihi virt\ntem contra hostes tuos,\n\nCapitulum. Eccli. 24.\n\nB inítio, et ante Sæcula\n\nA creáta sum, et usque ad\n\nfuturum saeculum non dési.\n\nnam, et in habitatióne sancta\n\ncoram ipso ministrávi. Ri. Deo\ngrátias.\n\nHy. Post partum Virgo * [n.\nvioláta permansísti. Post par.\ntum. Y. Dei Génitrix intercéde\npro nobis. Invioláta. Glória.\nPost partum.\n\nX. Benedicta tu in muliéribus. R. Et benedictus fructus\nventris tui.\n\nDóminus vobíscum. EL. Et.\ncum spíritu tuo.\n\nOrémus. Oratio.\n\nGratiam tuam, quæsumus\n\nDómine, méntibus nostris\ninfunde : ut qui, Angelo nuntiánte, Christi Filii tui Incarnatiónem — cognóvimus, per\nPassiónem ejus et Crucem ad\nresurrectiónis glóriam perducámur. Per eumdem Dóminum\nnostrum Jesum Christum...\n\nDóminus vobiscum. H. Et\ncum spiritu tuo.\n\nBenedicámus Dómino. ky. Deo\n\ngrátias.\n\nAD TERTIAM.\nY. Ave María grátia plena.etc.\nV. Deus in adjutórium meum\ninténde. R. Dómine ad adjuvándum me festína. Glória\nPatri... Alleluia., vel Laus tibi\n\nDómine... -—",
+ "chars": 2281,
+ "word_count": 396,
+ "mean_conf": 89.2,
+ "weak_pct": 7.83,
+ "weak_words": [
+  [
+   21.1,
+   ")"
+  ],
+  [
+   22.3,
+   "DJ"
+  ],
+  [
+   22.8,
+   "sum"
+  ],
+  [
+   22.8,
+   ".in"
+  ],
+  [
+   66.6,
+   "Jerüsalem,"
+  ],
+  [
+   69.1,
+   "judicio,"
+  ],
+  [
+   29.6,
+   "MEL"
+  ],
+  [
+   55.9,
+   "LL"
+  ],
+  [
+   55.8,
+   "IANUM"
+  ],
+  [
+   65.4,
+   "v,"
+  ],
+  [
+   48.6,
+   ",|"
+  ],
+  [
+   0.0,
+   "virt"
+  ],
+  [
+   41.9,
+   "Szecula"
+  ],
+  [
+   60.7,
+   "dési."
+  ],
+  [
+   55.6,
+   "Ri."
+  ],
+  [
+   66.0,
+   "permansísti."
+  ],
+  [
+   69.5,
+   "X."
+  ],
+  [
+   25.8,
+   "R."
+  ],
+  [
+   64.5,
+   "EL."
+  ],
+  [
+   49.7,
+   "—"
+  ],
+  [
+   0.0,
+   "vobiscum."
+  ],
+  [
+   67.3,
+   "H."
+  ],
+  [
+   62.3,
+   "Dómino."
+  ],
+  [
+   45.5,
+   "ky."
+  ],
+  [
+   57.9,
+   "Y."
+  ],
+  [
+   57.9,
+   "Ave"
+  ],
+  [
+   32.5,
+   "R."
+  ],
+  [
+   68.8,
+   "Allelüia.,"
+  ],
+  [
+   30.5,
+   "Laus"
+  ],
+  [
+   30.5,
+   "tibi"
+  ],
+  [
+   41.9,
+   "-—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

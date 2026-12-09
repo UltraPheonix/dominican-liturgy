@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 1274,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 201.0,
+ "text": "1188. DIE XXVII. MAI. BE. PE\n\nácrior advérsus fidéles tempéstas obóritur. In satéllites primus íncidit beátus Joánnes\nAlcober, postrémus  beátus\nJoachimus Royo : qui cum diu\ndelituísset, consílio tandem\nEpíscopi Mauricastrénsis jam\nin víncula conjécti, ultro se\ntortóribus óbtulit, ne seevior\nin Christiános furor infidélium\neváderet.\n\nLectio iij.\n\nox ad urbem Fo-cheu\n\nlongo itínere ac fame\nprorsus enécti, caténis constricti deducuntur : ibíque pluáries ad tribunal adducti, pluries diris cruciátibus in quæstiónem vocáti, confessiónem.\nfidei magno invictóque ánimo\niterant; et qui ad eos invisén--\ndos accéderent, ceterósque ca--\nptívos et satéllites ipsos ad\nvere religiónis professiónem\nflexánimis verbis hortántur,\ndonec anno fere elápso, senténtia pronuntiétur, qua Petrus Sanæ cápite íllico plectátur : céteri vero, morte mulctándi, in carcéribus decrétum\nexspéctent. Confirmáta ab imperatóre senténtia, Petrus Epíscopus, bráchiis post tergum\nvinctis, e cárcerc ad supplicii\nlocum séptimo Kaléndas Junias\nadductus, cceptas preces absólvit, lictórem ut cito munus\nsuum éxpleat monet, ultro cervícem securi præbet. Quátuor\nálii supérstites Dei Fámuli novum in custódiis decrétum\nerécto ánimo ac flecti néscio\nexspéctant, Deumque jugiter\nóbsecrant ne desideráta martyrii palma privéntur : cum\nintérea Francíscus Serráno\naccéptis Litteris Apostólicis\nTRI SANÆ ET SOCIORUM.\n\nEpiscopus Tipasitánus et Cy.\nadjutor Petri Mártyris Say,\nVicariátui — Apostólico Fe.\nKiénsi regéndo renuntiátur\nSed ad gloriósum pastorálium\nlabórum finem Viri magnánimi\npróperant. Dum euim in vul.\ngus jam manat rumor, ab im.\nperatóre cápitis poenam in ex.\nsílium commutándam, prorex\nferáli christiánum in nomen\nódio accénsus, inito cum civi\ntátis ac provinciæ procéribus\nconsilio, Servos Dei in carcéri.\nbus clam enecàndos edicit.\nIntempésta ígitur nocte diri\nsatéllites in Beatórum cellas\nirrimpunt, ac primum Francíscum Serráno et Joachimum\nRoyo, qui veniéntes cómiter\nexcéperant, occlusis fáucibus\nintérimunt; póstea Francísco\nDiaz et Joánni Alcober intórtis\ncollo funibus spíritum elídunt.\nAd istórum Mártyrum laudem\nluculénter asseréndam plura\naccessérunt caeléstia signa :\nquorum  veritáte — perspécta,\nLeo Tértius décimus Póntifex\nMáximus, ex Sacre Rítuum\nCongregatiónis consulto, intér-\nritos Evangélii praecónes,quar-\nto décimo Kaléndas Matias\nanno millésimo octingentési\nmo nonagésimo tértio, in Bea\ntórum numerum rétulit.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Joánnem. Cap. !5.\nE illo témpore : Dixit Jess\n\ndiscípulis suis : Ego sum\nvitis, vos pálmites : qui manet\nin me, et ego in eo, hic fert\nfructum multum : quia sine me\nnihil potéstis fácere. Tu aute\n'! Dómine.",
+ "chars": 2653,
+ "word_count": 397,
+ "mean_conf": 87.73,
+ "weak_pct": 9.32,
+ "weak_words": [
+  [
+   66.4,
+   "1188."
+  ],
+  [
+   34.7,
+   "DIE"
+  ],
+  [
+   18.6,
+   "seevior"
+  ],
+  [
+   45.0,
+   "plüá-"
+  ],
+  [
+   16.9,
+   "confessiónem."
+  ],
+  [
+   40.4,
+   "invisén--"
+  ],
+  [
+   30.5,
+   "ca--"
+  ],
+  [
+   25.0,
+   "Epí-"
+  ],
+  [
+   69.8,
+   "cárcerc"
+  ],
+  [
+   48.4,
+   "cceptas"
+  ],
+  [
+   56.2,
+   "jugiter"
+  ],
+  [
+   62.3,
+   "Francíscus"
+  ],
+  [
+   26.1,
+   "Litteris"
+  ],
+  [
+   58.5,
+   "TRI"
+  ],
+  [
+   0.7,
+   "Episcopus"
+  ],
+  [
+   62.3,
+   "Cy."
+  ],
+  [
+   44.2,
+   "—"
+  ],
+  [
+   59.4,
+   "Fe."
+  ],
+  [
+   60.6,
+   "pastorálium"
+  ],
+  [
+   42.2,
+   "labórum"
+  ],
+  [
+   38.7,
+   "provincize"
+  ],
+  [
+   58.8,
+   "carcéri."
+  ],
+  [
+   62.7,
+   "enecàndos"
+  ],
+  [
+   63.1,
+   "císcum"
+  ],
+  [
+   37.8,
+   "caeléstia"
+  ],
+  [
+   60.3,
+   "—"
+  ],
+  [
+   63.2,
+   "perspécta,"
+  ],
+  [
+   1.1,
+   "Matias"
+  ],
+  [
+   0.0,
+   "octingentési"
+  ],
+  [
+   66.8,
+   "Bea"
+  ],
+  [
+   69.1,
+   "rétulit."
+  ],
+  [
+   64.2,
+   "|"
+  ],
+  [
+   58.5,
+   "E"
+  ],
+  [
+   0.0,
+   "Jess"
+  ],
+  [
+   61.1,
+   "aute"
+  ],
+  [
+   25.0,
+   "'!"
+  ],
+  [
+   18.3,
+   "———"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.49
+}

@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1040,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 202.0,
+ "text": "934 DIE VII. MARTII. S.\n\nsapiéntiam ejus, et usque in\nseculum non delébitur. Non\nrecédet memória ejus, et nomen ejus requirétur a generatióne in generatiónem. Sapiéntiam ejus enarrábunt gentes, et\nlaudem ejus enuntiábit ecclésia. Si permánserit, nomen derelinquet plus quam mille : et\nsi requiéverit, próderit illi.\n\nE. iij. O ánima sanctissima,\nqua contemplánte dulciter,corpus linquébat ínfima, * Stans\nsursum mirabíliter! y. Nullo\nprorsus fultus subsidio, levabátur in raptus gáudio. —\nStans sursum mirabiliter. Glória. Stans sursum mirabiliter.\n\nIN H. NOCTURNO.\n\nAna. O munus Dei grátiæ,\nvincens quodvis miráculum!\npestíferee supérbiae nunquam\npersénsit stimulum.\n\nAna. Prece curat sócium febrem patiéntem, et in ora véstium sánguine fluéntem.\nAna. Stella candens émicat,\nstupórem dans insólitum :quæ\ninstántem índicat beáti Thomæ tránsitum.\n\nV. Justum deduxit Dóminus\nper vias rectas. ky. Et osténdit\nilli regnum Dei.\n\n(Ex Rom. Breviario.)\nLectio iv.\nR/ECLARUM christiáni orbis\ndecus et Ecclésiae lumen,\nbeatissimus vir Thomas, Landulpho cómite Aquináte et\nTheodóra Neapolitána nobílibus paréntibus natus, futuræ\nin Deiparam devotiónis afféctum adhuc infántulus osténdit. Nam chártulam ab eo\ninvéntam, in qua Salutátio\nAngélica scripta erat, frustra\nTHOM/E DE AQUINO,\n\nadniténte. nutrice, Compréss,\nmanu válide retinuit, et a ma.\ntre per vim abréptam plorátu\net gestu repétiit, ac mox réq.\nditam deglutívit. Quintum ar.\nnum agens, mónachis sanc\nBenedicti Cassinátibus custo.\ndiéndus tráditur. Inde Neápo.\nlim studiórum causa missus\njam adoléscens Fratrum Pra.\ndicatórum Ordinem suscé it.\nSed matre ac frátribus id indi.\ngne feréntibus, Lutétiam Pari.\nsiórum míttitur. Quem fratres,\nin itínere per vim raptum, in\narcem castri sancti Joánnis\nperducunt : ubi várie exagità.\ntus, ut sanctum propósitum mutáret, mulierem étiam, qua ad\nlabefactándam ejus constán.\ntiam introducta fuerat, titióne\nfugávit. Mox beátus juvenis,\nflexis génibus ante signum\nCrucis orans, ibíque somno\ncorréptus, per quiétem sentíre\nvisus est sibi ab Angelis constringi lumbos : quo ex tém.\npore omni postea  libídinis\nsensu cáruit. Soróribus, quæ\nut eum a pio consilio removérent, in castrum vénerant,|\npersuásit ut contémptis curis\nSceculáribus, ad exercitatiónem\ncceléstis vitae se conférrent.\n\nHk. iv. De excélsis Fons sapiéntiae sancto Thomæ infudit\ncópiam, tamquam flumen clare sciéntiae : qui suscéptam\nrefudit grátiam, dum fluéntis\nsummae peritize * Rigat totam\nsanctam Ecclésiam. Y. Stylus\nbrevis, grata facundia : celsa,\nclara, firma senténtia, — Rigat\ntotam sanctam Ecclésiam.\n\nLectio v.\n\nEs e castro per fenéstram, Neápolim reducr",
+ "chars": 2618,
+ "word_count": 403,
+ "mean_conf": 88.64,
+ "weak_pct": 7.94,
+ "weak_words": [
+  [
+   41.7,
+   "E."
+  ],
+  [
+   52.8,
+   "subsidio,"
+  ],
+  [
+   66.9,
+   "Gló-"
+  ],
+  [
+   58.9,
+   "Afia."
+  ],
+  [
+   52.8,
+   ":quze"
+  ],
+  [
+   68.5,
+   "mze"
+  ],
+  [
+   60.3,
+   "V."
+  ],
+  [
+   66.7,
+   "ky."
+  ],
+  [
+   68.9,
+   "R/ECLARUM"
+  ],
+  [
+   0.0,
+   "Ecclésiae"
+  ],
+  [
+   52.6,
+   "beatissimus"
+  ],
+  [
+   3.1,
+   "Deiparam"
+  ],
+  [
+   43.1,
+   "invéntam,"
+  ],
+  [
+   36.5,
+   "AQUINO,"
+  ],
+  [
+   55.1,
+   "adniténte."
+  ],
+  [
+   53.0,
+   "nutrice,"
+  ],
+  [
+   0.0,
+   "Compréss,"
+  ],
+  [
+   52.3,
+   "ar."
+  ],
+  [
+   37.1,
+   "sanc"
+  ],
+  [
+   31.1,
+   "Pari."
+  ],
+  [
+   42.2,
+   "exagità."
+  ],
+  [
+   66.8,
+   "tém."
+  ],
+  [
+   54.3,
+   "postea"
+  ],
+  [
+   39.4,
+   " libídinis"
+  ],
+  [
+   45.6,
+   "vénerant,|"
+  ],
+  [
+   46.3,
+   "Sceculáribus,"
+  ],
+  [
+   0.0,
+   "cceléstis"
+  ],
+  [
+   17.2,
+   "vitae"
+  ],
+  [
+   43.3,
+   "Hk."
+  ],
+  [
+   59.9,
+   "Thomze"
+  ],
+  [
+   35.7,
+   "Es"
+  ],
+  [
+   61.9,
+   "redücr"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.44
+}

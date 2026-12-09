@@ -1,0 +1,100 @@
+{
+ "volume": 1,
+ "pdf_page": 377,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "DOMINICA I. POST OC\n\nSabbato post Octavam Trinitatis et deinceps omnibus Sab-\nbatis usque ad. Adventum ex- |.\nclusive, quando de Dominica\nagitur. Ey. autem Deus, qui\nsedes. hac die tantum dicatur.\n\n* Onini vero tempore,quando\nHistoria dominicalis in sua propria Dominica inchoatur, Ry.\nquod suo loco notatum erit,\ndicatur in j. Vesperis post Capitulum. Quando vero propter\naliquod impedimentum Dominica non habet j. Vesperas, vel\nHistoria dominicalis non legitur in Dominica, in qua primo\ndebuit inchoari, tunc Hy. in j.\nVesperis alterius Dominicae\nnon dicatur.\n\n4 Post X.statim sequitur Canticum Magníficat., pag. 129.\nquod per totum annum quotidie in Vesperis dicitur, moxque subjungitur\n\nAd Magnificat Ara. Peccáta\nmea, Dómine, sicut sagittæ\ninfixa sunt in me : sed ántequam vulnera génerent in me,\nsana me Dómine medicaménto pæniténtiae, Deus.\n\nFinita Ana post Cauticum\nMagnificat, sequitur : Dóminus vobíscum. Kk. Et cum spíritu tuo.\n\nOrémus. Oratio.\n\nOmnipotens sempitérne\n\nDeus, qui caeléstia simul\net terréna moderáris : supplicatiónes pópuli tui cleménter\nexáudi; et pacem tuam nostris\nconcéde tempóribus. Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum\nvivit et regnat in unitáte Spíritus sancti. Deus, per ómnia\nsecula sæculórum.\nDicta Oratione, et respons\n-TAVAM EPIPHANIA:., 2gI\n\nAmen., quando nulla sequitur\nalia Memoria facienda, statim\nsubjungitur : Dóminus vobíscum. Ky. Et cum spíritu tuo.\n\n* Si is, qui loquitur, non fuerit\nSacerdos, vel Diaconus, loco\nY. Dóminus vobiscum. debet\ndicere X. Dómine exáudi oratiónem meam. et E. Et clamor meus ad te véniat.\n\nDeinde dicatur Y. Benedicámus Dómino. Rr. Deo grátias.\n\n* At si Memoria occurrerit\nfacienda, dicta hac prima Oratione, et responso Amen., statim inchoatur Memoria illa\nper Antiphonam, X. et Orationem, quæ sicut et prima\nOratio terminabitur, si nulla\nalia adhuc succedat Memoria\nfacienda : si vero altera sequatur, per hæc verba respective\nterminetur : Per Christum Dóminum nostrum. vel Per eumdem Christum Dóminum nostrum., vel Qui tecum vivit et\nregnat per ómnia saecula saeculórum., vel etiam Qui vivis\net regnas per ómnia scecula sæculórum., pro varia occurrentium Orationum dispositione :\nacresponso Amen., mox altera\ninchoetur, et sic deinceps, donec ad ultimam Memoriam\nperveniatur.\n\nCum autem ad ultimam Memoriam perventum fuerit, ejus\nOratio semper, sicut illa prima\nOmnípotens. respective terminetur.\n\nSubjunctis X X. Dóminus vobíscum. et Benedicámus Dómino. responsoque Deo grátias, dicatur Fidélium ánimae\nper misericórdiam Dei gm\nscant in pace. R. Amen. Quod\nsemper dicendum est post\nquamlibet Horam, nisi in die",
+ "chars": 2609,
+ "word_count": 429,
+ "mean_conf": 91.73,
+ "weak_pct": 4.9,
+ "weak_words": [
+  [
+   57.7,
+   "Onini"
+  ],
+  [
+   64.5,
+   "Ry."
+  ],
+  [
+   62.4,
+   "alterius"
+  ],
+  [
+   50.4,
+   "4"
+  ],
+  [
+   62.8,
+   "X.statim"
+  ],
+  [
+   58.5,
+   "sagittze"
+  ],
+  [
+   68.3,
+   "ánte-"
+  ],
+  [
+   36.8,
+   "Kk."
+  ],
+  [
+   44.1,
+   "seeculórum."
+  ],
+  [
+   21.6,
+   "EPIPHANIA:.,"
+  ],
+  [
+   37.8,
+   "2gI"
+  ],
+  [
+   41.7,
+   "Si"
+  ],
+  [
+   41.7,
+   "is,"
+  ],
+  [
+   59.1,
+   "Y."
+  ],
+  [
+   54.9,
+   "E."
+  ],
+  [
+   36.7,
+   "Rr."
+  ],
+  [
+   43.3,
+   "quz"
+  ],
+  [
+   29.4,
+   "saecula"
+  ],
+  [
+   33.9,
+   "ánimae"
+  ],
+  [
+   45.0,
+   "gm"
+  ],
+  [
+   58.3,
+   "R."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.58
+}

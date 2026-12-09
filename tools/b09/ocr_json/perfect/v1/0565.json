@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 565,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "pe\nSABBATO\n\nAna. Véspere autem sábbati,\nquæ lucéscit in prima sábbati,\nvenit María Magdaléne, et áltera María vidére sepulcrum,\nalleldia.\n\nRepetita post Magnificat Ana\nVéspere., dicatur a Sacerdote:\n\nDóminus vobiscum. RH. Et\ncum spiritu tuo.\n\nOrémus. Postcommunio.\n\nPIRITUM nobis Dómine tuæ\n\ncaritátis infunde : ut quos\nsacramentis Paschálibus satiásti, tua fácias pietáte concórdes, Per Dóminum.\nEt dicto iterum a Sacerdote\nDóminus vobíscum., subjungat Diaconus Ite missa est,\nalleluia, alleláia. Rr. Deo grátias, allelàia, alleluia.\n* Qui Vesperas privatim recitat,dictoPater noster.,signetse,\net statim dicat Anam Alleluia,\nallelàia, allelàia., postea Psalmum Laudáte Dóminum omnes gentes. Repetita post Psalmum Ana Alleluia., sequitur\nAna Véspere, ut supra, qua\nteta dicitur ante et post canticum Magnificat., deinde Dóminus vobíscum., Oratio Spíritum nobis., ut supra, iterum\nDóminus vobíscum., postea\nBenedicámus Dómino, alleluia, alleláia. Rz. Deo grátias,\nalleluia, alleluia.\nNon subjungatur Fidélium.,\n\nneque Pater noster, neque\nSalve Regína.\n\nAD COMPLETORIUM.\n\nJube domne.,Benedictio Noctem quiétam., Lectio Fratres\nsóbrii, V. Adjutórium., Pater\nnoster., Confiteor., Misereátur., X. Convérte nos., V. Deus\nin adjutórium., Glória Patri...\nSicut erat... Alleluia.\n\nDicantur tres Psalmi terminando quemlibet cum Glória\nPatri., videlicet Cum invocárem., In te Dómine sperávi.,\nEcce nunc,, deinde immediate\nCanticum Nunc dimíttis. cum\nGlória Patri.\n\nAna. Alleluia, alleluia, alleláia, alleluia.\n\nPost hæc sequitur ;\n\nDóminus vobíscum. E. Et\ncum spíritu tuo.\n\nOrémus, Oratio,\nPiRITUM nobis Dómine\ntuae caritátis infunde : ut\n\nquos Sacraméntis Paschálibus\nsatiásti, tua fácias pietáte\nconcórdes. Per Dóminum.\n\nDóminus vobíscum. Ey. Et\ncum spiritu tuo. a\n\nBenedicámus Dómino. Ey.Deo\ngrátias.\n\nDetur Benedictio, et dicatur\nAna Salve Regina., supceraddendo Alleluia. in fine, sicut\net post Versiculum Dignáre.;\nac more solito terminetur\nCompletorium.",
+ "chars": 1950,
+ "word_count": 283,
+ "mean_conf": 87.67,
+ "weak_pct": 10.25,
+ "weak_words": [
+  [
+   38.8,
+   "pe"
+  ],
+  [
+   20.9,
+   "quz"
+  ],
+  [
+   63.7,
+   "sepülcrum,"
+  ],
+  [
+   16.4,
+   "alleldia."
+  ],
+  [
+   24.6,
+   "RH."
+  ],
+  [
+   12.2,
+   "sacramentis"
+  ],
+  [
+   51.5,
+   "Rr."
+  ],
+  [
+   47.2,
+   "allelàia,"
+  ],
+  [
+   68.8,
+   "tat,dictoPater"
+  ],
+  [
+   68.1,
+   "allelàia,"
+  ],
+  [
+   61.7,
+   "allelàia.,"
+  ],
+  [
+   56.6,
+   "cum"
+  ],
+  [
+   58.3,
+   "alleláia."
+  ],
+  [
+   69.2,
+   "allelüia,"
+  ],
+  [
+   39.9,
+   "alleluia."
+  ],
+  [
+   17.7,
+   "tur.,"
+  ],
+  [
+   17.7,
+   "X."
+  ],
+  [
+   69.5,
+   "Allelüia."
+  ],
+  [
+   55.4,
+   "invocá-"
+  ],
+  [
+   49.2,
+   "láia,"
+  ],
+  [
+   43.2,
+   "allelüia."
+  ],
+  [
+   63.4,
+   ";"
+  ],
+  [
+   67.8,
+   "Oratio,"
+  ],
+  [
+   68.5,
+   "Dómine"
+  ],
+  [
+   54.6,
+   "tuae"
+  ],
+  [
+   53.8,
+   "Ey."
+  ],
+  [
+   17.5,
+   "Ey.Deo"
+  ],
+  [
+   44.1,
+   "Ana"
+  ],
+  [
+   55.3,
+   "supcer-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.85
+}

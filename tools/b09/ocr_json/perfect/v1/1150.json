@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1150,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "1064 PER OCTAVAM S. VINCEN\n\nAD PRIMAM.\n\nAna. Festiva vox psalléntium\ncolláudet Regem glóriæ, qui\ncum Sanctis Vincéntium glorificávit hódie. .\nCapitulum Regi sæculórum.,\nl'reces et Oratio In hac hora. ut\npag. 32.\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nOmnia ut in Festo, pag. 1061.\n\nAD VESPERAS.\n\n* Si sequatur in crastino Festum Duplex, omisso Officio\nquotidiano B. Marie V., sic\ndicantur Vesperae diei :\n\nPsalmus Dixit Dóminus. cum\nceteris de Communi unius\nConfessoris, pag. 76*., Antiphona super Psalmos et reliqua de Festo sequenti.\n\nAd Memoriam de Octava\nS. Vincentii Ana. Adsit nobis\npropitius in hujus vitæ véspere\nad Christum nos Vincéntius\ntuto ferens itínere.\n\nY. Ora pro nobis beáte Vincénti. Rr, Ut digni efficiámur\npromissiónibus Christi. Oratio.\n\nDeus, qui géntium multitu-\n\ndinem mira beáti Vincéntii Confessóris tui prædicatióne\nad agnitiónem tui nóminis\nveníre tribuisti : praesta, quæsumus, ut quem  venturum\nJudicem nuntiávit in terris\npramiatórem habére mereámur in cælis Christum Dóminum nostrum. R. Amen.\n\nT Hec Oratio, si in Vesperis\nprimo aut ultimo loco dicenda\nfuerit, sic concludatur : in cælis : Dóminum nostrum Jesum\nChristum Fílium tuum, qui tecum vivit...\n&.\n\"TII TEMPORE QUADRAG.\n\n. . RENE ae um\n\n4 Si vero in crastino de Do.\nniunica agendum fuerit Off.\ncium, ante Vesperas diei di.\ncantur Vesperæ B. Mariæ V.\npag. 170*. Ad Vesperas autem\ndiei sic fiat Officium :\n\nSuper Psalmos Ana. Festiva\nvox psalléntium colláudet Re.\ngem glóriæ, qui cum Sanctis\nVincéntium glorificávit hódie,\nPsalmus Dixit Dóminus, cum\nceteris de Communi unius\nConfessoris, pag. 76*.\n\nCapitulum, Tu autem Dómine\nSábaoth., Responsorium pro.\nprium (quod dicitur absque\nGlória Patri. et post resumprone reincipitur), Hymnus\n\n/exilla Regis., Y. Eripe me\n\ni Dómine, Antiphona ad Ma-\n £nificat et Oratio propriæ de\n\nDominica.\n\nAd Memoriam de Octava\nS. Vincentii Ana. Adsit nobis,\nY. Ora pro nobis. et Oratio\nDeus, qui géntium multitudinem. ut supra.\n\n* Quod si Vesperæ de Octava\nintegræ esse. debuerint, pramissis Vesperis B. Mariæ V.\npag. 170*.,sic disponantur Vesperæ diei :\n\nSuper Psalmos Ana. Festiva\nvox psalléntium colláudet Regem glóriæ, qui cum Sanctis\nVincéntium glorificávit hódie.\nPsalmus Dixit Dóminus. cum\nceteris de Communi untus\nConfessoris, pag. 76*.\n\nCapitulum Mihi ómnium sanctórum  mínimo., | Hymnus\nMente jucunda. et Y. Ora pro\n\nnobis. ut in primis Vesperis\nFesti, pag. 1054. et pag. 1055.\n\nAd Magnificat Ana. Ads!\n\nnobis propitius in hujus vit£\nvéspere ad Christum nos Vin\ncéntius tuto ferens itínere.",
+ "chars": 2510,
+ "word_count": 410,
+ "mean_conf": 89.58,
+ "weak_pct": 7.8,
+ "weak_words": [
+  [
+   69.6,
+   "Ana."
+  ],
+  [
+   43.4,
+   "."
+  ],
+  [
+   43.3,
+   "seeculórum.,"
+  ],
+  [
+   56.7,
+   "hora."
+  ],
+  [
+   56.7,
+   "ut"
+  ],
+  [
+   40.3,
+   "Marie"
+  ],
+  [
+   60.9,
+   "Rr,"
+  ],
+  [
+   35.9,
+   "praesta,"
+  ],
+  [
+   64.1,
+   "pramiatórem"
+  ],
+  [
+   55.8,
+   "Hec"
+  ],
+  [
+   38.5,
+   "cze-"
+  ],
+  [
+   6.8,
+   "&."
+  ],
+  [
+   39.0,
+   "\"TII"
+  ],
+  [
+   31.0,
+   "RENE"
+  ],
+  [
+   47.6,
+   "ae"
+  ],
+  [
+   59.2,
+   "um"
+  ],
+  [
+   35.0,
+   "niünica"
+  ],
+  [
+   59.4,
+   "glórize,"
+  ],
+  [
+   0.0,
+   "prone"
+  ],
+  [
+   53.1,
+   "Hymnus"
+  ],
+  [
+   0.0,
+   "Dómine,"
+  ],
+  [
+   24.3,
+   " £nificat"
+  ],
+  [
+   59.4,
+   "integrze"
+  ],
+  [
+   31.4,
+   "hódie."
+  ],
+  [
+   54.2,
+   "ómnium"
+  ],
+  [
+   40.8,
+   "|"
+  ],
+  [
+   41.2,
+   "jucunda."
+  ],
+  [
+   24.5,
+   "nobis."
+  ],
+  [
+   69.4,
+   "Ads!"
+  ],
+  [
+   18.2,
+   "propitius"
+  ],
+  [
+   56.5,
+   "vit£"
+  ],
+  [
+   53.0,
+   "Vin"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

@@ -1,0 +1,160 @@
+{
+ "volume": 2,
+ "pdf_page": 1273,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUAL QUO'TIDI\n\nPs De profundis, pag. 169*;\nPs Dómine non est exaltàátum., pag. rgo*; Ps. Meménto\nDómine David., pag. 173*;\n\"Ps.Ecce quam bonum. ibidem;\nI'; Ecce nunc benedícite Dóminum., ibidem,\n\nDeinde Kyrie eléison. Christe\neléison, Kyrie eléison. Pater\nnoster... Et ne nos inducas in\ntentatiónem.  Iy. Sed libera\nnos a malo.\n\nY. Salvos fac servos tuos et\nancillas tuas. EH. Deus meus\nsperántes in te.\n\nDóminus vobiscum. ER. Et\n\ncum spíritu tuo.\nOrémus. Oratio.\nRJETENDE Dómine fámulis\net famulábus tuis déxteram\nceléstis auxilii : ut te toto\ncorde perquirant, et quæ digne\npóstulant  assequántur. Per\nChristum.\n\nOFFICIUM QUOTIDIANUM\nB. MARLE V.\n\n* Officium quotidianum beate Virginis dicendum est pro\nTempore ante Horas canonicas, excepto Completorio quod\npost Completorium de Tempore, vel de Sancto dicendum\nest ante Anam Salve Regina.\n\nAD MATUTINUM.\nX. Ave María grátia plena,\nDóminus tecum. E. Benedicta\ntu in muliéribus, et benedíctus\n\nfructus ventris tui Jesus.\nb: Iste i. Ave María... cum\nS. Benedícta tu.. dicatur in\nprincipio et in fine Horarum,\nPræterquam in fine Nocturni,\nin principio Laudum etin ine\nompletorii). Si tamen aliqua\n\n—MM—\nANUM H, MARLE V. I59*\n\nHora aliam Horam immediate\nsequitur, prædictus Y. nonnisi\nsemel inter utramque dicitur.\n\nY. Dómine lábia mea apéries. E. Et os meum annuntiábit laudem tuam.\n\nY. Deus in adjutórium meum\ninténde. Et. Dómine ad adjuvándum me festína. Glória\nPatri, et Filio, et Spirítui sancto. Sicut erat in principio, et\nnunc, et semper, et in saecula\nsæculórum, Amen. Alleluia.\n\n1 ASeptuagesima vero usque\nad Pascha omisso Alleluia.,\ndicitur Laus tibi Dómine, Rex\natérna glóriac.\n\nInvitatorium. Regem Virginis Filium * Venite adorémus.\n\nPsalmus 94.\n\nENITE, exsultémus Déómino, jubilémus Deo salutári\nnostro : praeoccupémus fáciem\nejus in confessióne, et in psal-\nmis jubilémus ei.\n\nRegem Virginis Fílium Venite adorémus.\n\nV. Quóniam Deus magnus\nDóminus, et Rex magnus super omnes deos : quóniam\nnon repéllet Dóminus plebem\nsuam ; quia in mant ejus sunt\nomnes fines terræ, et altitudines móntium ipse cónspicit.\n\nVenite adorémus.\n\nX. Quóniam ipsius est mare,\net ipse fecit illud, et áridam\nfundavérunt manus ejus. Venite adorémus, et procidámus\nante Deum, plorémus coram\nDómino, qui fecit nos : quia\nipse est Dóminus Deus noster :\nnos autem pópulus ejus, et\noves páscuæ ejus.\n\nRegem Virginis Filium Venite adorémus.",
+ "chars": 2375,
+ "word_count": 393,
+ "mean_conf": 88.64,
+ "weak_pct": 9.16,
+ "weak_words": [
+  [
+   57.2,
+   "QUO'TIDI"
+  ],
+  [
+   40.7,
+   "profündis,"
+  ],
+  [
+   55.2,
+   "pag."
+  ],
+  [
+   11.3,
+   "rgo*;"
+  ],
+  [
+   57.1,
+   "ibidem;"
+  ],
+  [
+   42.2,
+   "I';"
+  ],
+  [
+   55.3,
+   " Iy."
+  ],
+  [
+   51.5,
+   "libera"
+  ],
+  [
+   69.9,
+   "Y."
+  ],
+  [
+   67.8,
+   "EH."
+  ],
+  [
+   1.9,
+   "vobiscum."
+  ],
+  [
+   18.9,
+   "ER."
+  ],
+  [
+   59.4,
+   "Dómine"
+  ],
+  [
+   64.7,
+   "celéstis"
+  ],
+  [
+   0.0,
+   "auxilii"
+  ],
+  [
+   22.3,
+   " assequántur."
+  ],
+  [
+   34.5,
+   "Anam"
+  ],
+  [
+   66.0,
+   "X."
+  ],
+  [
+   54.6,
+   "E."
+  ],
+  [
+   29.4,
+   "b:"
+  ],
+  [
+   47.7,
+   "i."
+  ],
+  [
+   4.3,
+   "María..."
+  ],
+  [
+   27.6,
+   "Preeterquam"
+  ],
+  [
+   62.3,
+   "in"
+  ],
+  [
+   67.2,
+   "ine"
+  ],
+  [
+   57.0,
+   "—MM—"
+  ],
+  [
+   68.9,
+   "H,"
+  ],
+  [
+   57.8,
+   "Y."
+  ],
+  [
+   0.0,
+   "Et."
+  ],
+  [
+   36.6,
+   "saecula"
+  ],
+  [
+   67.6,
+   "seeculórum,"
+  ],
+  [
+   68.9,
+   "Allelüia.,"
+  ],
+  [
+   18.8,
+   "atérna"
+  ],
+  [
+   49.8,
+   "glóriac."
+  ],
+  [
+   53.0,
+   "praeoccupémus"
+  ],
+  [
+   44.1,
+   "nite"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

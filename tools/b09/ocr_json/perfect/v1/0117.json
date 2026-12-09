@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 117,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 180.0,
+ "text": "AD PR]\n\n^ SEPTUAGESIMA\nAD QUADRAGESIMAM :\n\nFerialibus diebus.\nAna. Deus exáudi,, ut in l'erialibus diebus post Octavam\nEpiphaniæ.\n\nA FERIA SECUNDA POST\nDOMINICAM I. QUADRAGESIMJE\nAD DOMINICAM IN PASSIONE :\n\nFerialibus diebus.\n\nAna. Vivo ego, dicit Dóminus : nolo mortem peccatóris,\nsed ut magis convertátur, et\nvivat.\n\nA FERIA SECUNDA\nPOST DOMINICAM IN PASSIONE\nAD CENAM DOMINI :\n\nFerialibus diebus.\nAna. Anima impiórum fremébant advérsum me : et gravátum est cor meum super eos.\n\nA FERIA SECUNDA POST\nOCTAVAM PASCHJ/E AD\nASCENSIONEM :\nDominicis et Ferialibus\ndiebus.\nAna.Cognovérunt Dóminum,\nalleláia, in fractióne panis, al-\n\nleluia.\n\n* Antiphonæ in Dominicis et\nFerialibus diebus ad Primam,\nTertiam, Sextam et Nonam,\nquæ in Psalterio non notantur,\npropriis locis in Officio de\nTempore sunt positae.\n\nCapitulum. 1, Tim. 1.\n\nEGI Sæculórum. immortáli,\n\net invisibili, soli Deo honor\net glória in sæcula sæculórum.\nAmen. Er. Deo grátias.\n\n* Capitulum Regi sæculórum. dicatur ad Primam omniIMAM, 3\n\nbus Dominicis et festis etiam\ntrium Lectionum, per omnes\nOctavasquando de Octava agitur, et in Officiis Votivis per\nhebdomadam.  Omittitur tamen in Cena Domini et in\nHebdomada Paschæ, et in\ndie Animarum.\n\n4 Ferialibus vero diebus, nisi\nin Parasceve et Sabbato sancto, dicitur sequens\n\nCapitulum. Zach. 8.\n\nACEM et veritátem dilígite,\nait Dóminus omnipotens.\n\nEy. Jesu Christe Fili Dei vivi\n* Miserére nobis. Tesu Christe.\nY. Qui sedes ad déxteram Patris; Miserére nobis. Glória\nPatri. fesu Christe.\n\ny. Exsurge Dómine ádjuva\nnos. Ry. Et libera nos propter\nnomen tuum.\n\n* H. Jesu Christe. semper\ndicatur, nisi quando a Dominica in Passione ad Dominicam in Albis de Tempore agitur, et nisi in die Animarum.\nY. Qui sedes. cum HK. Jesu\nChriste. semper dicatur, nisi\nalius V. sit notatus.\n\n* W. Exsurge. semper dicatur, nisi jn die Cenæ et deinceps usque ad Dominicam in\nAlbis, et nisi in die Animarum,\n\nDeinde, nisi Preces dicendze\nfuerint, subditur a Przelato :\n\noNrrrEOR Deo omnipoténti, et beátæ Mariæ semper\n\nVirgini, et beáto Dominico\nPatri nostro, et ómnibus Sanctis, et vobis Fratres : quia\npeccávi nimis cogitatióne, locutióne, ópere et omissióne,\nmea culpa : precor vos orare\npro me.",
+ "chars": 2185,
+ "word_count": 364,
+ "mean_conf": 88.43,
+ "weak_pct": 8.24,
+ "weak_words": [
+  [
+   34.3,
+   "PR]"
+  ],
+  [
+   50.8,
+   "exáudi,,"
+  ],
+  [
+   64.6,
+   "SECUNDA"
+  ],
+  [
+   62.6,
+   "QUADRAGESIMJE"
+  ],
+  [
+   0.0,
+   "Ana."
+  ],
+  [
+   61.3,
+   "convertátur,"
+  ],
+  [
+   13.5,
+   "DOMINICAM"
+  ],
+  [
+   21.2,
+   "Anima"
+  ],
+  [
+   53.0,
+   "PASCHJ/E"
+  ],
+  [
+   44.6,
+   "Antiphonze"
+  ],
+  [
+   35.3,
+   "1,"
+  ],
+  [
+   22.4,
+   "Szeculórum."
+  ],
+  [
+   50.9,
+   "seeculórum."
+  ],
+  [
+   42.6,
+   "Er."
+  ],
+  [
+   49.5,
+   "szeculó-"
+  ],
+  [
+   31.3,
+   "IMAM,"
+  ],
+  [
+   50.8,
+   "Octava"
+  ],
+  [
+   50.8,
+   "agi-"
+  ],
+  [
+   47.1,
+   " Omittitur"
+  ],
+  [
+   37.0,
+   "Paschz,"
+  ],
+  [
+   17.8,
+   "omnipotens."
+  ],
+  [
+   58.2,
+   "Ey."
+  ],
+  [
+   47.9,
+   "Ry."
+  ],
+  [
+   53.6,
+   "libera"
+  ],
+  [
+   19.0,
+   "tuum."
+  ],
+  [
+   10.7,
+   "Do-"
+  ],
+  [
+   46.3,
+   "HK."
+  ],
+  [
+   58.4,
+   "oNrrrEOR"
+  ],
+  [
+   0.0,
+   "Dominico"
+  ],
+  [
+   70.0,
+   "peccávi"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

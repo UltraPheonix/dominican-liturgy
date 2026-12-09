@@ -1,0 +1,140 @@
+{
+ "volume": 2,
+ "pdf_page": 295,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "l\n\nDOMINICA t. POST (\n\nPost Y. statim sequitur Canticum Benedictus, pag. 23.\nquod per totum annum quotidie dicitur in Laudibus, moxque subjungitur .\n\nAd Benedictus Ara. Quis ex\n\nvobis homo, qui habet centum\noves : et si perdiderit unam\nex illis, nonne dimittit nonaginta novem in desérto, et vadit ad illam quie períerat,donec\ninvéniat illam ? Alleluia.\nOratio.\nROTECTOR in te sperántium\nDeus, sine quo nihil est\nválidum, nihil sanctum ; multíplica super nos misericórdiam\ntuam : ut te rectóre, te duce,\nsic transeámus per bona temporália, ut non amittámus\natérna, Per.\n\n* In omnibus Dominicis per\ntotum annum, quando de simplici Dominica agitur, fiat Memoria de B. Maria Virgine in\nLaudibus, ut in Psalterio,\nPag. 23. notatum est; exceptis\nDominicis infra Octavas Simplices ejusdem beatæ Virginis,\nin quibus Antiphona, Y. et\nCratio sunt de Octava.\n\nAD PRETIOSA.\n\nPostea legatur Lectio de Martyrologio; qua finita, et re-\n*ponso Deo grátias, dicatur\nPretiósa., ut pag. 25, notatum\nest, præter hic posita,\n\nEvangelium.\n\nSecundum Lucam. Cap. 15.\nIb illo témpore : Erant appro-\n\n; PInquántes ad Jesum publiCàni, ét peccatóres, ut audirent\nillum. Tu autem Dómine miserere nostri. b, Deo grátias,\n\nDe Evangelio occurrente\nlegendum est omnibus diebus\nDominicis, et festis Simplici-\n\nMM —M\n\n., bus et supra, et in die Octava\nOctave Simplicis, non vero\ninfra Octavam — Simplicem.\nItem quotidie infra Octavas\nSolemnes et Solemnissimas.\nItem in Commemoratione omnium Fidelium Defunctorum.\nEt in omni przedicto tempore\nsemper legatur de Evangelio\nfesti, nisi aliquando occurrat\nlegi Hom. alterius Evangelii\nquam festi, de quo agitur : tunc\nenim in Pretiósa legetur illud\nEvangelium quod lectum est\nin Matutinis, Ceteris vero diebus legendum est de Constitutionibus.\n\n1 Siin Lectione Martyrologii,\npost Lectionem Evangelii vel\nConstitutionum recitatus fuerit\nObitus alicujus Magistri Generalis, immediate post Fidélium\nánimæ. (vel post Ey. Qui fecit\ncaelum et terram., si Fidélium\nánimæ, omittendum fuerit),\ndicatur pro ejus anima Psalmus 729. De  profundis,\nPag. 135. cum JY. Réquiem\n\nætérnam, et in fine V. A porta\ninferi,\" Dóminus vobíscum.,\n\nOratio Deus qui inter apostólicos., Requiéscant in pace.,\nut pag. 27. notatum est,\n\nT Quando Matutinæ cum\nLaudibus in sero dicuntur, tunc\nPretiósa, reservetur in crastinum, et dicatur immediate post\nPrimam.\n\nAD PRIMAM,\nDicto secreto Pater noster. et\n\nCredo in Deum., inchoatur Y.\nDeus in adjutórium. etc.\n\nT Et sic ad alias Horas diei,\nnisi quod Credo in Deum. aliis\nHoris non praemittitur,\n\nHymnus Jam lucis orto sídere., pag. 27.",
+ "chars": 2565,
+ "word_count": 427,
+ "mean_conf": 90.1,
+ "weak_pct": 7.26,
+ "weak_words": [
+  [
+   32.5,
+   "."
+  ],
+  [
+   58.5,
+   "Ara."
+  ],
+  [
+   24.9,
+   "quie"
+  ],
+  [
+   59.6,
+   "Allelüia."
+  ],
+  [
+   0.0,
+   "atérna,"
+  ],
+  [
+   42.3,
+   "tyrologio;"
+  ],
+  [
+   22.7,
+   "*ponso"
+  ],
+  [
+   44.1,
+   "Secündum"
+  ],
+  [
+   65.2,
+   "15."
+  ],
+  [
+   61.5,
+   "Ib"
+  ],
+  [
+   57.8,
+   ";"
+  ],
+  [
+   55.7,
+   "PInquántes"
+  ],
+  [
+   43.7,
+   "b,"
+  ],
+  [
+   54.8,
+   "grátias,"
+  ],
+  [
+   69.0,
+   "et"
+  ],
+  [
+   69.0,
+   "festis"
+  ],
+  [
+   9.1,
+   "MM"
+  ],
+  [
+   30.8,
+   "—M"
+  ],
+  [
+   0.0,
+   "Octave"
+  ],
+  [
+   68.0,
+   "infra"
+  ],
+  [
+   64.0,
+   "Ey."
+  ],
+  [
+   10.2,
+   "caelum"
+  ],
+  [
+   6.7,
+   "ánimze,"
+  ],
+  [
+   57.2,
+   "Psal-"
+  ],
+  [
+   68.9,
+   "JY."
+  ],
+  [
+   24.4,
+   "zetérnam,"
+  ],
+  [
+   52.8,
+   "V."
+  ],
+  [
+   42.4,
+   "inferi,\""
+  ],
+  [
+   42.8,
+   "licos.,"
+  ],
+  [
+   69.1,
+   "Primam."
+  ],
+  [
+   31.6,
+   "praemittitur,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.55
+}

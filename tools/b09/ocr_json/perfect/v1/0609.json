@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 609,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "funde. INFRA HEBD. DOM. II.\n\nA—— MÀ *\nglória, et virtus Deo nostro\nest : quia vera, et justa judícía sunt ejus, qui judicávit de\nmeretrice magna, quæ corruitterram in prostitutióne sua,\net vindicávit sánguinem servórum suórum de mánibus ejus.\nEt iterum dixérunt : Alleluia.\nEt fumus ejus ascéndit in sæcula sæculórum.\nLectio ij.\n\nT cecidérunt senióres vi-\n\nginti quatuor, et quátuor\nanimalia, et adoravérunt Deum\nsedéntem super thronum, dicéntes : Amen : alleluja, Et:\nvox de throno exivit, dicens :\nLaudem dicite Deo nostro\nomnes servi ejus : et qui timétis eum pusilli, et magni.\n\nLectio iij.\n\nT audivi quasi vocem turE bie magna, et sicut vocem\naquárum multárum, et sicut vocem tonitruórum magnórum\ndicéntium : Alleluia : quóniam\nregnávit Dóminus Deus noster\nomnipotens. Gaudeámus, et\n\nexsultémus : et demus glóriam\ne: quia venérunt nuptiæ Agni,\net uxor ejus præparávit se. Et\ndatum est illi ut coopériat se\nbyssino splendénti, et cándido.\nByssinum enim justificatiónes\nsunt Sanctórum.\n\nFERIA QUARTA.\nPsalmus zo. Deus, repulísti.,\nag, 77.; Psalmus 6o. Exáudi\neus deprecatiónem., ibidem.;\n\nPsalmus 61. Nonne Deo subJecta., ibidem.\n\nDe libro Apocalypsis beáti\nJoánnis Apóstoli.\nLectio j. Cap. 20.\nE: vidi Angelum descendén-\n\ntem de calo, habéntem\nclavem abyssi, et caténam maE\n\ngnam in manu sua, Et apprehéndit dracónem, serpéntem\nantiquum, qui est diábolus, et\nSátanas, et ligávit eum per\nannos mille : et misit eum in\nabyssum, et clausit, et signávit super illum ut non seducat\námplius gentes, donec consumméntur mille anni : et post\nhæc opórtet illum solvi módico\ntémpore.\nLectio ij.\n\nE! vidi sedes, et sedérunt\n\nsuper eas, et judicium datum est illis : et ànimas decollatórum propter testimónium\nJesu, et propter verbum Dei,\net qui non adoravérunt bé-\nstiam, neque imáginem ejus,\nnec accepérunt charactérem\nejus in fróntibus, aut in mánibus suis, et vixérunt, et regnavérunt cum Christo mille annis.\n\nLectio iij.\n\nETERI mortuórum non vi-\n\nxérunt,donecconsumméntur mille anni. Hæc est resurréctio prima. Beátus, etsanctus,\nqui habet partem in resurrectióne prima : in his secunda\nmors non habet potestátem :\nsed erunt sacerdótes Dei et\nChristi, et regnábunt cum illo\nmille annis.\n\nPsalmus 74. Confitébimur.,\npag. 9o. ; Psalmus 75. Notus in\njudea Deus, pag. 91.; Psalmus 76. Voce mea ad Dóminum., ibidem.\nDe libro Apocalypsis beáti\nJoánnis Apóstoli.\nLectio j. Cap. 21.\nT vidi cœlum novum, et terram novam. Primum enim\ncœlum, et prima terra àbiit,\n\nFERIA QUINTA.",
+ "chars": 2464,
+ "word_count": 424,
+ "mean_conf": 88.88,
+ "weak_pct": 8.02,
+ "weak_words": [
+  [
+   26.7,
+   "funde."
+  ],
+  [
+   0.0,
+   "A——"
+  ],
+  [
+   0.0,
+   "MÀ"
+  ],
+  [
+   18.3,
+   ":"
+  ],
+  [
+   66.2,
+   "mánibus"
+  ],
+  [
+   45.3,
+   "sze-"
+  ],
+  [
+   48.4,
+   "seeculórum."
+  ],
+  [
+   34.4,
+   "animalia,"
+  ],
+  [
+   34.4,
+   "et"
+  ],
+  [
+   4.3,
+   "allelüja,"
+  ],
+  [
+   50.8,
+   "Et:"
+  ],
+  [
+   66.6,
+   "e:"
+  ],
+  [
+   65.3,
+   "zo."
+  ],
+  [
+   37.1,
+   "ag,"
+  ],
+  [
+   59.0,
+   "Exáudi"
+  ],
+  [
+   59.0,
+   "|"
+  ],
+  [
+   62.6,
+   "E:"
+  ],
+  [
+   3.7,
+   "Angelum"
+  ],
+  [
+   59.6,
+   "calo,"
+  ],
+  [
+   45.1,
+   "clavem"
+  ],
+  [
+   56.6,
+   "E"
+  ],
+  [
+   33.1,
+   "PASCHE,"
+  ],
+  [
+   38.2,
+   "mille"
+  ],
+  [
+   46.6,
+   "haec"
+  ],
+  [
+   53.4,
+   "E!"
+  ],
+  [
+   31.6,
+   "latórum"
+  ],
+  [
+   18.8,
+   "Beátus,"
+  ],
+  [
+   18.8,
+   "etsanctus,"
+  ],
+  [
+   55.8,
+   "9o."
+  ],
+  [
+   55.8,
+   ";"
+  ],
+  [
+   0.0,
+   "judea"
+  ],
+  [
+   10.1,
+   "Deus,"
+  ],
+  [
+   37.6,
+   "Apóstoli."
+  ],
+  [
+   51.4,
+   "àbiit,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

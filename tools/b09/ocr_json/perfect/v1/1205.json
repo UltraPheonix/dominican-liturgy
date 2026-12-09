@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1205,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "-\n\nDIE XXX. APRILIS. S. C\n\n^Ouis fuit dignas modulátus |.\n\nunquam -\n\nVirginis laudes? Quis in orbe\n\ntoto \"\"\n\nFéminæ invíctæ peritura nun- |:\nuam '\nCármina pandet?\n\nPueprTA exémplis Catha-\n\nrína claris,\n\nMóribus praestans, sápiens\n\nabunde,\n\nTémperans, fortis, pia, justa,\nrudens,\n\nJEthera scandis.\n\nQuEM latet virtus facinus-\n\nque clarum,\n\nQuo nequit dici sánctius per\n\norbem?\n\nVulnerum formam  miseráta\n\nChristi\nExprimis ipsa.\n\nNAM brevis, m:estze, mise-\n\nreque vitæ,\n\nEt malis cunctis pénitus refér-\n\ntae,\n\nFórtiter ^ spernens  pretiósa\n\nquæque,\nSidera adisti.\n\nGRA'r1AS summas habeámus\n\nomnes\n\nFilio magni Genitóris almo :\n\nSpiritum sanctum venerémur,\net sit\nLaus tamen una. Amen.\n\nY. Ora pro nobis beáta Catharína, alleluia. Ey. Ut digni\nefficiamur promissiónibus ChriSti, alleluia.\n\nAd Magnificat Aua. Vírginis\nCatharínæ hæc dies est dicáta\nSacris : ut nunquam tanta\nsanctitátis praestántia mortálium memória excídere queat,\net cunctis celebérrima perpétuo fiat, alleluia. Oratio.\nD's aui beátæ Catharínæ,\n\nvirginitátis et patiéntiæ\n\nSpecidli privilégio decorátæ,\n/ATHARIN/E SENENSIS.  I1I9\n\nmalignántium spirítuum certámina víncere, et in amóre\ntui nóminis inconcusse permanére tribuisti : concéde, quæsumus, ut ejus imitatióne calcáta mundi nequítia, et ómnium hóstium superátis insídiis, ad tuam secure glóriam\ntranseámus. Per.\nAD MATUTINUM.\nInvitatorium. Christum Regem regum supplices adorémus : * Qui immortáli glória\nVirginem Senénsem dotávit\nCatharinam, alleluia.\nHymnus.\nAUDIBUS Virgo nimis efferénda\nJure censéris, quóniam triumphos\nIpsa cælórum, probitáte mira,\nNacta refulges.\nPR/EMIUM Sancte tamen\nipsa vitae,\nEt simul munus probitátis\nalme\n Accipis cælo, cumuláta cunctis\nDénique rebus.\nTU gravem, sacris méritis\nrefértum,\nOrbisexémplar,pietáte plenum,\nPraedicatórum veneráta Patrem,\nOrdine fulges. .\nNULLA jam rerum plácuit\n\nvoluptas,\nNullus ornátus, nitor ecce\nnullus \"A\nCórporis, semper fugiens iniquae\n\nCármina vitæ. .\nSxepiUs corpus dómitans\nacérbe, ;\n\nQuam pie flagris cruor hinc\net inde «n\n\nFluxerat rivis, hominumque\ndemum\n\nCrimina flebas!",
+ "chars": 2065,
+ "word_count": 304,
+ "mean_conf": 85.98,
+ "weak_pct": 10.86,
+ "weak_words": [
+  [
+   49.6,
+   "^Ouis"
+  ],
+  [
+   46.2,
+   "orbe"
+  ],
+  [
+   46.2,
+   "|"
+  ],
+  [
+   34.7,
+   "\"\""
+  ],
+  [
+   31.5,
+   "invíctze"
+  ],
+  [
+   43.9,
+   "'"
+  ],
+  [
+   63.2,
+   "PueprTA"
+  ],
+  [
+   16.6,
+   "JEthera"
+  ],
+  [
+   0.0,
+   "m:estze,"
+  ],
+  [
+   54.3,
+   "tae,"
+  ],
+  [
+   28.1,
+   "^"
+  ],
+  [
+   64.9,
+   "GRA'r1AS"
+  ],
+  [
+   0.1,
+   "efficiamur"
+  ],
+  [
+   22.0,
+   "Aüa."
+  ],
+  [
+   30.7,
+   ":"
+  ],
+  [
+   43.3,
+   "D's"
+  ],
+  [
+   43.3,
+   "aui"
+  ],
+  [
+   19.8,
+   "beátee"
+  ],
+  [
+   66.8,
+   "Catharínze,"
+  ],
+  [
+   67.8,
+   "Specidli"
+  ],
+  [
+   0.0,
+   "/ATHARIN/E"
+  ],
+  [
+   6.0,
+   " I1I9"
+  ],
+  [
+   0.0,
+   "tribuisti"
+  ],
+  [
+   66.8,
+   "Catharinam,"
+  ],
+  [
+   66.2,
+   "PR/EMIUM"
+  ],
+  [
+   31.2,
+   "Sancte"
+  ],
+  [
+   19.2,
+   "alme"
+  ],
+  [
+   40.0,
+   " Accipis"
+  ],
+  [
+   17.5,
+   "Praedicatórum"
+  ],
+  [
+   68.9,
+   "\"A"
+  ],
+  [
+   0.0,
+   "SxepiUs"
+  ],
+  [
+   13.9,
+   ";"
+  ],
+  [
+   40.8,
+   "«n"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.81
+}

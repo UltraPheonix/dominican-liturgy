@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 429,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 184.0,
+ "text": "DOMINICA IN *\n\n—Ó Ó :\nerit signum faederis inter me et , :\nterram : arcum meum ponam |:\nin nubibus cœli. — Ad imáginem. Glória. Ad imáginem. |:\n. Benedícens ergo.\n\nAnte Laudes Y. Excélsus su-\n\ner omnes gentes Dóminus.\nR. Et super cælos glória ejus.\n\nAD LAUDES\nANTIPHONA.\n\n1, Secundum  multitudinem\nmiseratiónum tuárum Dómine,\ndele iniquitátem meam. Psalmus Miserére. cum ceteris,\npag. 24.\n\n2. Deus meus es tu, et confitébor tibi : Deus meus es tu,\net exaltábo te.\n\n3. Ad te de luce vígilo Deus,\nut videam virtutem tuam.\n\n4. Hymnum dicite, et superexaltáte eum in scecula.\n\n5. Omnes Angeli ejus laudáte\nDóminum de cælis.\n\nCapitulum — Benedictio. et\nHymnus Ecce jam noctis.\npag. 21.\n\nY. Dómine refugium factus\nes nobis. Hr. A generatióne et\nprogénie.\n\nAd Benedictus Ana. Cum turba plurima convenirent ad Jcsum, et de civitátibus properárent ad eum, dixit per similitudinem : Exiit qui séminat\nsemináre semen suum.\n\nOratio.\nD qui cónspicis quia ex\nnulla nostra actióne confidimus, concéde propitius ut\ncontra advérsa ómnia Doctóris Géntium  protectióne muniamur. Per.\n\nAD PRIMAM.\nAfua.Semen cécidit in terram\nbonam : et áttulit: fructum,\n\náliud centésimum, et áliud\nsexagésimum.\n\nPsalmus Deus Deus meus\nréspice in me. cum ceteris,\n\npag. 35\nAD TERTIAM.\n\nAna. Semen cécidit in terram\nbonam, et attulit fructum in\npatiéntia.\n\nCapitulum. t. Joan. 4.\n\nDeus cáritas est : et qui manet in caritáte, in Deo\nmanet, et Deus in eo.\n\nly. Spes mea Dómine * A juventute mea. Y.In te confirmátus sum ex utero : de ventre matris mec tu es meus\nprotéctor. A juventute mea.\nGlória. Spes mea Dómine a\njuventute mea.\n\ny.Adjutor meus esto Dómine:\nne derelínquas me. k. Neque\ndespícias me Deus salutàáris\nmeus.\n\nAD SEXTAM.\n\nAna. Jesus hæc dicens clamábat : Qui habet aures audiéndi áudiat.\n\nCapitulum. 2. Cor. 135.\nuATIA Dómini nostri Jesu\nChristi, et cáritas Dei, et\n\ncommunicátio sancti Spiritus\nsit semper cum ómnibus vobis.\n\nAmen.\n\nHK. Esto nobis Dómine * Turris fortitudinis. Y. A fácie inimíci. Turris. Glória. Esto.\n\nY. Dóminus regit me, et nihil\nmihi déerit. R..1n loco páscuæ\n\nibi me collocávit.\nAD NONAM.\nAfa. Qui verbum Dei réti-\n\nnent corde perfécto et óptimo,\nfructum | áfferunt in patién-\n\ntia.",
+ "chars": 2183,
+ "word_count": 389,
+ "mean_conf": 87.05,
+ "weak_pct": 11.57,
+ "weak_words": [
+  [
+   47.7,
+   "T-—"
+  ],
+  [
+   60.7,
+   "€"
+  ],
+  [
+   39.2,
+   "—Ó"
+  ],
+  [
+   4.8,
+   "Ó"
+  ],
+  [
+   52.7,
+   ":"
+  ],
+  [
+   31.5,
+   "faederis"
+  ],
+  [
+   39.1,
+   ","
+  ],
+  [
+   39.1,
+   ":"
+  ],
+  [
+   60.2,
+   "cceli."
+  ],
+  [
+   60.9,
+   "|:"
+  ],
+  [
+   55.6,
+   "Benedícens"
+  ],
+  [
+   69.7,
+   "Y."
+  ],
+  [
+   24.3,
+   "R."
+  ],
+  [
+   44.8,
+   "ANTIPHONA."
+  ],
+  [
+   10.8,
+   "Secündum"
+  ],
+  [
+   10.8,
+   " multitüdinem"
+  ],
+  [
+   63.4,
+   "24."
+  ],
+  [
+   30.8,
+   "dicite,"
+  ],
+  [
+   66.9,
+   "Capitulum"
+  ],
+  [
+   61.0,
+   "—"
+  ],
+  [
+   53.7,
+   "Benedictio."
+  ],
+  [
+   64.1,
+   "et"
+  ],
+  [
+   29.2,
+   "noctis."
+  ],
+  [
+   61.6,
+   "Hr."
+  ],
+  [
+   32.5,
+   "convenirent"
+  ],
+  [
+   44.3,
+   "Jc-"
+  ],
+  [
+   32.2,
+   "Géntium"
+  ],
+  [
+   32.2,
+   " protectióne"
+  ],
+  [
+   13.1,
+   "Afüa.Semen"
+  ],
+  [
+   60.1,
+   "Ana."
+  ],
+  [
+   54.3,
+   "t."
+  ],
+  [
+   53.2,
+   "Y.In"
+  ],
+  [
+   17.6,
+   "mec"
+  ],
+  [
+   61.3,
+   "y.Adjütor"
+  ],
+  [
+   51.5,
+   "k."
+  ],
+  [
+   20.8,
+   "salutàáris"
+  ],
+  [
+   33.1,
+   "HK."
+  ],
+  [
+   64.1,
+   "Y."
+  ],
+  [
+   20.2,
+   "R..1n"
+  ],
+  [
+   43.2,
+   "páscuze"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.0
+}

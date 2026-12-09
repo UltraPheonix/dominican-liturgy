@@ -1,0 +1,116 @@
+{
+ "volume": 2,
+ "pdf_page": 257,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "IN FESTO CORF\n\nTOTUM I\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana.Sacérdos\nin ætérnum Christus Dóminus\nsecundum órdinem Melchísedech panem et vinum óbtulit.\nPsalmus Laudáte pueri. cum\nceteris, pàg. 145.\n\nCapitulum. 1. Cor. 11.\n\n[Yousus Jesus, in qua nocte\ntradebátur,accépit panem,\net grátias agens fregit et dixit :\nAccipite, et manducáte : hoc\nest corpus meum, quod pro\nvobis tradétur.\n\nN. Homo quidam fecit cenam\nmagnam, et misit servun suum\nhora cenæ dícere invitátis ut\nvenirent, * Quia paráta sunt.\nómnia. Y. Venite, comédite\npanem meum, et bibite vinum\nquod míscui vobis. — Quia\nparáta sunt ómnia. Glória.\nQuia paráta sunt ómnia.\n\nHymnus.\n\nANGE lingua eloriósi\nCórporis mystérium,\nSanguinisque pretiósi,\nQuem in mundi prétium\nFructus ventris generósi\nRex effudit géntium.\n. Nopts datus, nobis natus\nEx intácta Virgine,\nEt in mundo conversatus,\nSparso verbi sémine,\nui moras incolátus\nMiro clausit órdine.\nIN suprémæ nocte cenæ\nRecumbens cum fráteibus,\n\n\"ORIS CHRISTI.\n\n)UPLEX.\n\nObserváta Lege plene\nCibis in legálibus,\nCibum turbæ duodénæ\nSe dat suis mánibus.\nVERBUM caro panem verum\nVerbo carnem éfficit,\nFitque sanguis Christi merum,\nEt si sensus déficit,\nAd firmándum cor sincérum\nSola fides sufficit.\nHic genuflectitur usque ad\nGenitóri.\nTANTUM ergo Sacramentum\nVenerémur cérnui :\nEt antíquum documéntum\nNovo cedat rítui :\nPræstet fides suppleméntum\nSénsuum deféctui.\n\nGENITORI, Genitóque\nLaus et Jubilátio,\n\nSalus, honor, virtus quoque\nSit et bencdíctio : !\nProcedénti ab utróque\nCompar sit laudátio. Amen.\n\nY. Panem de ccelo præstitísti\neis, alleluia. Ey. Omne delectaméntum in se habéntem, alleluia.\n\n* Et sic deinceps per totam\nOctavam addatur Alleluia ad\nomnes V Y. proprios SS. Sacramenti; ad alios autem «]uoscumque non addatur.\n\nAd Magnificat Ata. O quam\nsuávis est, Dómine spiritus tuus,\nqui, ut dulcédinem tuam in\nfilios demonstráres, pane suavíssimo de cælo præstito, esuriéntes reples bonis, fastidiosósque divites dimittis inánes!",
+ "chars": 1947,
+ "word_count": 304,
+ "mean_conf": 88.43,
+ "weak_pct": 8.22,
+ "weak_words": [
+  [
+   68.1,
+   "pàg."
+  ],
+  [
+   0.0,
+   "[Yousus"
+  ],
+  [
+   59.5,
+   "vobis"
+  ],
+  [
+   33.0,
+   "bibite"
+  ],
+  [
+   65.3,
+   "Glória."
+  ],
+  [
+   62.8,
+   "Sanguinisque"
+  ],
+  [
+   39.5,
+   "Nopts"
+  ],
+  [
+   0.0,
+   "conversatus,"
+  ],
+  [
+   60.9,
+   "suprémze"
+  ],
+  [
+   49.5,
+   "fráteibus,"
+  ],
+  [
+   39.3,
+   "\"ORIS"
+  ],
+  [
+   38.9,
+   "duodénze"
+  ],
+  [
+   37.7,
+   "éfficit,"
+  ],
+  [
+   8.4,
+   "Sacramentum"
+  ],
+  [
+   66.4,
+   "bencdíctio"
+  ],
+  [
+   12.2,
+   "!"
+  ],
+  [
+   43.7,
+   "ccelo"
+  ],
+  [
+   59.8,
+   "Ey."
+  ],
+  [
+   68.8,
+   "lüia."
+  ],
+  [
+   63.9,
+   "Y."
+  ],
+  [
+   12.0,
+   "«]uos-"
+  ],
+  [
+   50.1,
+   "Ata."
+  ],
+  [
+   50.5,
+   "est,"
+  ],
+  [
+   0.0,
+   "preestito,"
+  ],
+  [
+   23.1,
+   "dimittis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.82
+}

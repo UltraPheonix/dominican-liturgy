@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 187,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "FERIA SEXTA AI\n\nQuia mélior est dies una in\nátriis tuis, * super millia.\n\nElégi abjéctus esse in domo\nDei mei : * magis quam habitáre in tabernáculis peccató-\nrum.\n\nuia misericórdiam, et veritátem diligit Deus : * gràátiam,\net glóriam dabit Dóminus.\n\nNon privábit bonis eos, qui\námbulant in innocéntia : * Dómine virtutum, beátus homo,\nqui sperat in te.\n\nAna. Tu solus Altissimus super omnem terram.\n\nPsalmus 84.\n\nENEDIXISTI Dómine terram\ntuam : * avertísti captivitátem Jacob.\n\nRemisísti iniquitátem plebis\ntuæ : * operuísti ómnia peccáta\neórum.\n\nMitigástiomnemiramtuam:*\navertisti ab ira indignatiónis\ntuae.\n\nConvérte nos Deus salutáris\nnoster : * et avérte iram tuam\na nobis.\n\nNumquid in ætérnum irascéris nobis? * aut exténdes iram\ntuam a generatióne in generatiónem ?\n\nDeus tu convérsus vivificábis\nnos : * et plebs tua Lætábitur\nin te,\n\nOsténde nobis Dómine misericórdiam tuam : * et salutáre\ntuum da nobis.\n\nAudiam quid loquátur in me\nDóminus Deus : * quóniam loquétur pacem in plebem suam.\nEt super sanctos suos : * et\nin eos qui convertuntur ad\nCor.\n\nVerumtamen prope timéntes\neum salutáre ipsius : * ut 1nhábitet glória in terra nostra.\n\n — —\nD MATUTINUM. IOI\n\nMisericórdia, et véritas obviavérunt sibi : * justitia, et\npax osculátae sunt.\n\n4 Véritas de terra orta est : * et\njustítia de caelo prospéxit.\n\nEtenim Dóminus dabit benignitátem :* et terra nostra dabit fructum suum.\n\nJustitia ante eum ambulábit : * et ponet in via gressus\nSuos.\n\nPsalmus 85.\n\nNCLINA Dómineaurem tuam,\net exáudi me : * quóniam\ninops, et pauper sum ego.\n\nCustódi ánimam meam quóniam sanctus sum : * salvum\nfac servum tuum, Deus meus,\nsperántem in te.\n\nMiserére mei Dómine, quóniam ad tc clamávi tota die: *\nlætífica ánimam servi tui, quóniam ad te Dómine ánimam\nmeam levávi.\n\nQuóniam tu Dómine suávis, et\nmitis : * et multæ misericórdiae\nómnibus invocántibus te.\n\nAuribus pércipe Dómine oratiónem meam : * et inténde voci deprecatiónis meæ.\n\nIn die tribulatiónis meae clamávi ad te : * quia exaudisti\nme.\n\nNon est símilis tui in diis Dómine : * et non est secundum\nópera tua.\n\nOmnes gentes quascumque\nfecísti, * vénient, et adorábunt\ncoram te Dómine : * et glorificábunt nomen tuum. y\n\nQuóniam magnus es tu, et fáciens mirabilia : * tu es Deus\nsolus.\n\nDeduc me Dómine in via tua, $'\n\net ingrédiar in veritáte tua : *\nletétur cor meum ut timeat\nnomen tuum.",
+ "chars": 2343,
+ "word_count": 426,
+ "mean_conf": 91.07,
+ "weak_pct": 5.63,
+ "weak_words": [
+  [
+   46.2,
+   "átriis"
+  ],
+  [
+   40.1,
+   "gràátiam,"
+  ],
+  [
+   0.0,
+   "Altissimus"
+  ],
+  [
+   65.8,
+   "Remisísti"
+  ],
+  [
+   66.4,
+   "tuze"
+  ],
+  [
+   60.6,
+   ":"
+  ],
+  [
+   27.8,
+   "Lzetábitur"
+  ],
+  [
+   14.6,
+   "Et"
+  ],
+  [
+   66.6,
+   "1n-"
+  ],
+  [
+   49.7,
+   " —"
+  ],
+  [
+   36.6,
+   "—"
+  ],
+  [
+   59.5,
+   "osculátae"
+  ],
+  [
+   61.9,
+   "4"
+  ],
+  [
+   48.2,
+   "Justitia"
+  ],
+  [
+   65.9,
+   "eum"
+  ],
+  [
+   65.9,
+   "ambulá-"
+  ],
+  [
+   50.1,
+   "exáudi"
+  ],
+  [
+   68.6,
+   "meae"
+  ],
+  [
+   67.1,
+   "et"
+  ],
+  [
+   68.7,
+   "mirabilia"
+  ],
+  [
+   52.2,
+   "tua,"
+  ],
+  [
+   52.2,
+   "$'"
+  ],
+  [
+   52.9,
+   "timeat"
+  ],
+  [
+   9.8,
+   "tuum."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

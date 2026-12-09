@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 1425,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "—\n[^ COMMUNE PLURIMORUM M.\n\nd Magna est glória ejus in\nsalutári tuo, * Alleluia, alleluia. Magna est. X. Glóriam\net magnum decórem impónes\nsuper eum. Alleluia. Glória.\nMagna est.\n\n0 . Coróna áurea super caput\ns, ejus, alleluia. M. Expréssa signo sanctitátis, alleluia.\n: AD II. VESPERAS.\nSuper Psalmos Ana. Sancti\nr tui Dómine florébunt sicut\ni lilium, alleluia : et sicut odor\n. bálsami erunt ante te, alleltuia.\n1\nf.\nCOM|\nti\nà PLURIMORUNM!\nt TEMPORE\nà\nI5\nAD I. VESPERAS.\n\" Super Psalmos Ana. Hi sunt,\n1 qui venérunt ex magna tribu-\n\nlatióne, et lavérunt stolas suas\nin sánguine Agni, alleluia.\nCapitulum. Hebr. 11.\n\" ANCTI per fidem vicérunt\n: regna, operáti sunt justi-\n! tiam, adépti sunt repromissiónes, in Christo Jesu Dómino\nnostro.\nKR. Lux perpétua lucébit San-\n\" ctis tuis Dómine, et aetérnitas\ntémporum, * Alleluia, alleluia.\nV. Lætítia sempitérna super\nCápita eórum : gáudium et lætitiam obtinébunt. Alleluia, alleluia. Glória. Alleluia, alleluia.\nHymnus.\nS NCIORUN méritis inclyta\ngáudia\nPangámus sócii géstaque fórtia :\n\nj| —\nARTYRUM TEMP. PASCH.  119*\n\nPsalmus Dixit Dóminus. cum\n\nceteris de Communi unius\n\nMartyris alterius Temporis,\ni Pag. 47*.\n\nCapitulum Beátus vir, qui\nsuffert., Hymnus Deus tuorum\nmílitum. et Y. Glória et honóre., ut in j. Vesperis,\npag. 116*. et pag. 117*.\n\nAd Magnificat Ana. In civitáte Dómini clare sonant jugiter órgana Sanctórum : ibi\n\nAngeli et Archángeli hymnum\ndecántant ante thronum Dei,\nalleluia.\n\nMUNE\n\nM MARTYRUM\n\nPASCHALI.\n\ni Nam gliscit ánimus prómere\ncántibus\nVictórum genus óptimum.\nHisunt, quos rétinens mundus inhórruit :\nIpsum nam stérili flore perári-\ndum\n\" Sprevére pénitus, teque secuti\n: sunt\nRex Christe bone cælitus.\nHi pro te furias atque ferócia\n4 Calcárunt hóminum savaque\nvérbera :\nCessit his lácerans fórtiter un-\n: gula, a\nNec carpsit penetrália. ^\nC.EDpUNTUR gládiis more bidéntium :\nNon murmur résonat, non querimónia,\nSed corde tácito mens bene\ncónscia j\nConsérvat patiéntiam.",
+ "chars": 1948,
+ "word_count": 333,
+ "mean_conf": 85.82,
+ "weak_pct": 12.31,
+ "weak_words": [
+  [
+   10.1,
+   "d"
+  ],
+  [
+   29.9,
+   "M."
+  ],
+  [
+   46.5,
+   ":"
+  ],
+  [
+   61.7,
+   "r"
+  ],
+  [
+   0.0,
+   "."
+  ],
+  [
+   62.8,
+   "alleltüia."
+  ],
+  [
+   60.1,
+   "f."
+  ],
+  [
+   18.6,
+   "à"
+  ],
+  [
+   46.8,
+   "PLURIMORUNM!"
+  ],
+  [
+   67.1,
+   "I5"
+  ],
+  [
+   64.2,
+   "\""
+  ],
+  [
+   3.7,
+   "alleluia."
+  ],
+  [
+   53.8,
+   "!"
+  ],
+  [
+   65.0,
+   "KR."
+  ],
+  [
+   52.5,
+   "\""
+  ],
+  [
+   69.1,
+   "V."
+  ],
+  [
+   66.7,
+   "lze-"
+  ],
+  [
+   7.6,
+   "S"
+  ],
+  [
+   0.0,
+   "NCIORUN"
+  ],
+  [
+   0.0,
+   "j|"
+  ],
+  [
+   34.3,
+   " 119*"
+  ],
+  [
+   10.3,
+   "i"
+  ],
+  [
+   16.0,
+   "Pag."
+  ],
+  [
+   63.3,
+   "nóre.,"
+  ],
+  [
+   40.7,
+   "pag."
+  ],
+  [
+   40.7,
+   "116*."
+  ],
+  [
+   67.0,
+   "|"
+  ],
+  [
+   67.0,
+   "Angeli"
+  ],
+  [
+   64.9,
+   "PASCHALI."
+  ],
+  [
+   65.5,
+   "|i"
+  ],
+  [
+   65.5,
+   "Nam"
+  ],
+  [
+   50.8,
+   "Hisunt,"
+  ],
+  [
+   57.4,
+   "\""
+  ],
+  [
+   50.0,
+   ":"
+  ],
+  [
+   34.3,
+   "4"
+  ],
+  [
+   34.3,
+   "Calcárunt"
+  ],
+  [
+   22.3,
+   "savaque"
+  ],
+  [
+   60.9,
+   "|Cessit"
+  ],
+  [
+   35.3,
+   ":"
+  ],
+  [
+   40.7,
+   "a"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 3.85
+}

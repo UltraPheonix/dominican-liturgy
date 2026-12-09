@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 701,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "SS. LANCE/E ET CLA\n\n\"g. Fodérunt manus meas et\npedes meos. E. Dinumeravé- ^\nrunt ómnia OSsa mea.\nAd Magnificat Ana, Delens\"\nuod advérsus nos erat chiró- !\naphum decréti, quod erat\ncontrárium nobis, et ipsum\ntulit de médio, affígens illud\ncruci. \" , Oratio.\nDeus, qui in assumptæ carnis infirmitáte Clavis affigi et Láncea vulnerári pro\nmundi saláte voluísti : concéde\npropitius ut. qui eorumdem\nClavórum et Lánceæ solémnia\nvenerámur in terris, de gloróso victórice tuae triumpho\ngratulémur in cælis, Qui vi-|\nvis.\nAD MATUTINUM.\nInvitatorium. Christum Láncea et Clavis vulnerátum * Venite adorémus.\nHymnus,\nALVETE Clavi et Láncea,\nSqualóre nuper óbsita,\nQuz mersa Christi córpori,\nAlmo rubétis sánguine.\nVos ad scelus Judáica\nElégerat perfídia :\nSed in ministra grátiæ\nVos vertit e cælo Deus.\nNAM quot sacrátis ártubus\nSculpsístis olim vulnera,\nE tot reclusis fóntibus\nDona éfiluunt cæléstia.\nCLavis foráto et Láncea,\nJesu tibi sit glória,\nCum Patre et almo Spíritu\nunc, et per omne seculum.\nAmen.\n\nIN I. NOCTURNO.\n\n: Psalmus 1.\n\nEATUS vir, qui non ábiit in\n^ consilio impiórum, * et in\n\"la peccatórum non stetit, *\nar M RN\n\n*t in cáthedra pestiléntiæ non\nsedit :\n\nSed in lege Dómini voluntas\njus, * et in lege ejus meditábitur die ac nocte.\n\nEt erit tamquam lignum,\nquod plantátum est secus decursus aquárum, * quod fructum suum dabit in témpore\n5uo0 :\n\nEt fólium ejus non défluet : *\net ómnia quæcumque fáciet,\nprosperabuntur.\n\nNon sic ímpii, non sic : * sed\ntamquam pulvis, quem prójiCit ventus a fácie terræ.\n\nIdeo non resurgent impii in\njudício : * neque peccatóres in\nconcilio justórum.\n\nQuóniam novit Dóminus\nviam justórum : * et iter impiórum peribit,\n\nAna. Ad Jesum autem cum\nveníssent, non fregérunt ejus\ncrura : sed unus militum làncea latus ejus apéruit.\n\nPsalmus 2.\n\nQuare fremuérunt gentes, *\net pópuli meditáti sunt\n\ninania?\n\nAstitérunt reges terrae, * et\nprincipes — convenérunt —in\nunum * advérsus Dóminum,\nét advérsus Christum ejus.\nDirumpámus  víncula — eórum : * et projiciámus a. nobis\njugum ipsórum. LL\nQui hábitat in crelis irridébit eos : * et Dóminus subsannábit eos. \"\"\nTunc loquétur ad eos in irà\nsua, * et in furóre suo conturbábit eos. j\n\nEgo autem constitutus sum\nrex ab eo super Sion. montem\nsanctum ejus, * praedicans\npraeceptum ejus.",
+ "chars": 2265,
+ "word_count": 404,
+ "mean_conf": 88.48,
+ "weak_pct": 7.92,
+ "weak_words": [
+  [
+   37.2,
+   "^"
+  ],
+  [
+   66.2,
+   "OSsa"
+  ],
+  [
+   36.3,
+   "Delens\""
+  ],
+  [
+   47.8,
+   "victórice"
+  ],
+  [
+   45.2,
+   "Almo"
+  ],
+  [
+   64.1,
+   "Judáica"
+  ],
+  [
+   39.3,
+   "ministra"
+  ],
+  [
+   67.4,
+   "Sculpsístis"
+  ],
+  [
+   60.9,
+   "reclüsis"
+  ],
+  [
+   60.6,
+   "unc,"
+  ],
+  [
+   0.0,
+   "seculum."
+  ],
+  [
+   48.1,
+   "€"
+  ],
+  [
+   31.3,
+   "ar"
+  ],
+  [
+   23.5,
+   "M"
+  ],
+  [
+   40.8,
+   "RN"
+  ],
+  [
+   36.0,
+   "LVORUM"
+  ],
+  [
+   65.3,
+   "D,"
+  ],
+  [
+   8.0,
+   "jus,"
+  ],
+  [
+   39.6,
+   "5uo0"
+  ],
+  [
+   45.4,
+   ":"
+  ],
+  [
+   45.4,
+   "*"
+  ],
+  [
+   53.0,
+   "Cit"
+  ],
+  [
+   66.3,
+   "Dóminus"
+  ],
+  [
+   65.4,
+   " víncula"
+  ],
+  [
+   35.1,
+   "eó-"
+  ],
+  [
+   32.2,
+   "projiciámus"
+  ],
+  [
+   62.7,
+   "a."
+  ],
+  [
+   44.7,
+   "LL"
+  ],
+  [
+   0.0,
+   "crelis"
+  ],
+  [
+   59.0,
+   "\"\""
+  ],
+  [
+   30.3,
+   "j"
+  ],
+  [
+   50.4,
+   "praedicans"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

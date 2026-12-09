@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 1474,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 198.0,
+ "text": "168* OFFICIUM QUOTIDI\n\nsupplicibus tuis ut qui vere\neam Genitrícem Dei crédimus,\nejus apud te intercessiónibus\nadjuvémur. Per eumdem Dóminum nostrum Jesum Christum Filium tuum, qui tecum\nvivit.\n\nA NATIVITATE DOMINI\nAD FESTUM PURIFICATIONIS :\n\nOrémus. Oratio.\n\nDeus, qui salutis aetérnæ,\n\nbeátæ Maríce virginitáte\nfecunda, humáno géneri præmia præstitísti : tríbue, quæsumus, ut ipsam pro nobis intercédere sentiámus, per quam\nmeruimus Auctórem vitae suscipere : Dóminum nostrum\nJesum Christum Fílium tuum,\nqui tecum vivit.\n\nA FESTO PURIFICATIONIS\nAD ADVENTUN :\nOrémus. Oratio.\n\nONCEDE nos fámulos tuos,\nquaesumus Dómine Deus,\n\nperpétua mentis et córporis\nsalute gaudére : et gloriósa\nbeátæ Maríæ semper Vírginis\nintercessióne a præsénti liberári tristítia, et aetérna pérfrui\nlætitia. Per Dóminum nostrum\nJesum Christum Fílium tuum,\nqui tecum vivit.\n\nDicta Oratione pro Tempore,\nsubditur :\n\nDóminus vobíscum. HN. Et\ncum spíritu tuo.\n\nBenedicámus Dómino. ly. Deo\ngrátias. :\n\nAD SEXTAM.\n\nY Ave Maria grátia plena.\netc.\n. Y. Deus in adjutórium meum\ninténde. E. Dómine ad adjuvándum me festína. Glória Pa-\n\ntri... Alleluia,, vel Laus tibi\nDómine...\nIANUM B. MARI/E V.\n\nHymnus Meménto salátis\nAuctor., pag. 165*.\n\nPsalmus 125.\nI^ converténdo Dóminus captivitàtem Sion : * facti su.\nmus sicut consoláti :\n\nTunc replétum est gáudio os\nnostrum : * et lingua nostra\n\nexsultatióne.\n\nTunc dicent inter gentes : *\nMagnificávit Dóminus fácere\n\ncum eis.\n\nMaguificávit Dóminus fácere\nnobiscum : * facti sumus lz-\n\ntántes.\n\nConvérte Dómine captivitá-\n\ntem nostram, * sicut torrensin\naustro.\n\nQui séminant in lácrimis, *\nin exsultatióne metent.\n\nEuntes ibant et flebant, * mitténtes séómina sua.\n\nVeniéntes autem vénient cum\nexsultatióne, * portántes manípulos suos.\n\nGlória Patri.\n\nPsalmus r26.\nsi Dóminus ædificáverit\ndomum, * in vanum laboravérunt qui ædíficant eam.\n\nNisi Dóminus custodierit civitátem, * frustra vigilat qui\ncustódit eam.\n\nVanum est vobis ante lucem\nsurgere : * surgite postquam\nsedéritis, qui manducátis panem dolóris.\n\nCum déderit diléctis suis somnum : *ecce heréditas Dómini\nfilii : merces, fructus ventris.\n\nSicut sagittæ in manu poténtis : *ita filii excussórum.\n\nBeátus vir qui implévit desidérium suum ex ipsis: * non\nconfundétur cum loquétur inimícis suis in porta.\n\nGlória Patr.",
+ "chars": 2292,
+ "word_count": 364,
+ "mean_conf": 89.79,
+ "weak_pct": 4.95,
+ "weak_words": [
+  [
+   0.0,
+   "aetérnze,"
+  ],
+  [
+   23.7,
+   "Maríce"
+  ],
+  [
+   36.4,
+   "prze-"
+  ],
+  [
+   27.7,
+   "vitae"
+  ],
+  [
+   51.8,
+   "salüte"
+  ],
+  [
+   45.3,
+   "beátze"
+  ],
+  [
+   37.8,
+   "pr:esénti"
+  ],
+  [
+   36.5,
+   "leetitia."
+  ],
+  [
+   26.8,
+   "Tempore,"
+  ],
+  [
+   44.3,
+   "HN."
+  ],
+  [
+   63.1,
+   "ly."
+  ],
+  [
+   33.7,
+   "Dómine..."
+  ],
+  [
+   57.4,
+   "MARI/E"
+  ],
+  [
+   54.0,
+   "salátis"
+  ],
+  [
+   34.8,
+   "ptivitàtem"
+  ],
+  [
+   56.2,
+   "dolóris."
+  ],
+  [
+   64.6,
+   "sagittze"
+  ],
+  [
+   6.5,
+   "Patr."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

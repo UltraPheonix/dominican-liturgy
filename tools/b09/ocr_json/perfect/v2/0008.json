@@ -1,0 +1,84 @@
+{
+ "volume": 2,
+ "pdf_page": 8,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 212.0,
+ "text": "vj. BULLA CLEMENTIS\nper omnia inviolabiliter et exacte obser\npraemissis per quoscumque Judices ordin:\nsarum Palatii Apostolici Auditores, ac sai\nnales, etiam de latere Legatos, dicteque\neorum cuilibet quavis aliter judicandi et in\nritate, judicari et definiri debere, ac irr\nhis a quoquam quavis auctoritate scient\nattentari. Non obstantibus pramissis, nec\nin preinsertis Innocentii. Pracdecessori:\nobstare, ceterisque contrariis quibuscumc\nut prasentium Litterarum transumptis,\nLibris impressis, manu alicujus Notarii\n\nrsonz in ecclesiastica dignitate const\nides, tam in judicio, quam extra illud,\ndem prasentibus adhiberetur, si forent\nRoma apud sanctam Mariam Majorem s\nSeptembris MDCCXXXVI. Pontificatus\n\nPRO D. CARDINALI OLIVERIO.\nPAPA XII.\n\nvari; sicque, et non aliter in\narios, et delegatos, ctiam caunctze Romana Ecclesi CardiSedis Nuntios, sublata eis, et\nXterpretandi facultate, et auctoitum et inane, si secus super\nter, vel ignoranter contigerit\n:non omnibus et singulis, qua:\ns Litteris concessa sunt non\nque. Ceterum volumus pariter,\nseu exemplis, etiam in ipsis\npublici subscriptis. et sigillo\nitutz munitis, eadem prorsus\n, ubique adhibeatur, qua eisexhibitz, vel ostensz. Datum\nub Anulo Piscatoris die XIX.\nnostri Anno septimo.\n\nP. L. JACQUET.\n\nLe\n\nAe NON",
+ "chars": 1272,
+ "word_count": 184,
+ "mean_conf": 89.45,
+ "weak_pct": 9.24,
+ "weak_words": [
+  [
+   62.5,
+   "praemissis"
+  ],
+  [
+   58.3,
+   "dicteque"
+  ],
+  [
+   36.5,
+   "pramissis,"
+  ],
+  [
+   25.7,
+   "preinsertis"
+  ],
+  [
+   60.5,
+   "Innocentii."
+  ],
+  [
+   54.8,
+   "Pracdecessori:"
+  ],
+  [
+   31.7,
+   "prasentium"
+  ],
+  [
+   47.4,
+   "Roma"
+  ],
+  [
+   58.3,
+   "arios,"
+  ],
+  [
+   24.8,
+   "nctze"
+  ],
+  [
+   61.6,
+   "Romana"
+  ],
+  [
+   39.9,
+   "Ecclesi"
+  ],
+  [
+   48.9,
+   "Xterpretandi"
+  ],
+  [
+   34.3,
+   "itum"
+  ],
+  [
+   38.1,
+   "Le"
+  ],
+  [
+   39.4,
+   "Ae"
+  ],
+  [
+   10.2,
+   "NON"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 2.83
+}

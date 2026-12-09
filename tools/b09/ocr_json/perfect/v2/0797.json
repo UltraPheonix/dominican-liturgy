@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 797,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "c —— t\nDIE XXII. AUGUSTI. IN OCTA\n\nni unius nec Virginis nec Martyris, pag. 111*, Á\n\nAd Memoriam de Octava\nAssumptionis in Laudibus, pro\ny. Elégit eam, dicatur Y. Speciósa facta est., ut pag. 699.\nnotatum est.\n\nDIE XXII. AUGUSTI.\n\nIN OCTAVA ASSUMPTIONIS\nB. MARLE VIRGINIS.\nSOLEMNE.\n\nIN I. VESPERIS.\nCapitulum, Hymnus, Y. et\nAntiphona ad Magnificat ut\nin j. Vesperis Festi, pag. 688.\nOratio.\n\nENERANDA nobis Dómine\n\nhujus diéi festivitas opem\ncónferat salutárem, in qua\nsancta Dei Génitrix mortem\nsubiit temporálem, nec tamen\nmortis néxibus déprimi pótuit,\nque Fílium tuum Dóminum\nnostrum de se genuit incarnátum : Qui tecum vivit et regnat in unitáte Spíritus sancti\nDeus per ómnia secula sæcu-\n\nlórum. E. Amen.\n\n^ Quando prædicta Oratio\ndicitur ad Memoriam et eam\nsequitur alia Memoria immediate, terminetur sic : génuit\nIncarnátum : Qui tecum vivil\net regnat per ómnia sæcula\nSiculórum, R. Amen.\n\nAD MATUTINUM,\n\nInvitatorium et Hymnus ut\nin Festo, pag. 689,\n\n\" In tribus Nocturnis Psalmi,\nAntiphonæ et Versiculi ut in\nFesto, pag. 689. et sequentibus; cetera ut infra.\n\n——M\n\nIN I. NOCTURNO\n\nLectiones de Scriptura currente, praemissis Benedictionibus et subsequentibus Respon-\n\nsoriis hic positis.\n\nBenedictio j. Alma Virgo virginum intercédat pro nobis ad\nDóminum, ER. Amen.\n\nKR. j Vidi speciósam sicut\ncolumbam, ascendéntem désuper rivos aquárum : cujus\ninæstimábilis odor erat nimis\nin vestiméntis ejus. * Et sicut\ndies verni circumdabant eam\nflores rosárum et lilia convállium. Y, Quae est ista, quæ\nascéndit per desértum sicut\nvirgula fumi ex aromátibus\nmyrrhæ et thuris? — Et sicut\ndies verni.\n\nBenedictio ij Sancta Dei\nGénitrix sit nobis auxiliátrix.\nER. Amen.\n\nE. j. Sicut cedrus exaltáta\nsum in Libano, et sicut cypréssus in monte Sion : quasi myrrha elécta * Dedi suavitátem\nodóris, Y, Sicut cinnamómum,\net bálsamum aromatízans, —\nDedi suavitátem odóris,\n\nBenedictio iij. Nos cum Prole\npia benedicat Virgo María.\nKR. Amen.\n\nR. iij. Quæ est ista, quæ procéssit sicut sol, et. formósa\ntamquam Jerusalem? Vidérunt eam filiæ Sion et beátam\ndixérunt : * Et reginæ laudavérunt eam. X. Et sicut dies\nverni circumdabant eam flores\nrosárum, et lilia convállium.\n— Etreginze laudavérunt eam,\nGlória. Et regínæ laudavérunt\neam.\n\nIN H. NOCTURNO.\n\nBenedictio. Ab hoste maliígno eripiat nos Dei Génitrix\nVirgo. E. Amen,",
+ "chars": 2316,
+ "word_count": 394,
+ "mean_conf": 87.91,
+ "weak_pct": 8.38,
+ "weak_words": [
+  [
+   0.0,
+   "c"
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   61.5,
+   "t"
+  ],
+  [
+   33.9,
+   "Á"
+  ],
+  [
+   21.1,
+   "XXII."
+  ],
+  [
+   27.5,
+   "genuit"
+  ],
+  [
+   45.8,
+   "secula"
+  ],
+  [
+   65.1,
+   "E."
+  ],
+  [
+   52.3,
+   "génuit"
+  ],
+  [
+   52.0,
+   "Incarnátum"
+  ],
+  [
+   53.6,
+   ":"
+  ],
+  [
+   48.0,
+   "szecula"
+  ],
+  [
+   0.0,
+   "Siculórum,"
+  ],
+  [
+   19.1,
+   "R."
+  ],
+  [
+   1.9,
+   "\""
+  ],
+  [
+   9.8,
+   "——M"
+  ],
+  [
+   49.4,
+   "VVA"
+  ],
+  [
+   52.6,
+   "ER."
+  ],
+  [
+   27.0,
+   "KR."
+  ],
+  [
+   50.8,
+   "circümdabant"
+  ],
+  [
+   69.1,
+   "Y,"
+  ],
+  [
+   52.3,
+   "Quae"
+  ],
+  [
+   56.6,
+   "aromátibus"
+  ],
+  [
+   56.7,
+   "ER."
+  ],
+  [
+   52.4,
+   "myr-"
+  ],
+  [
+   44.1,
+   "bálsamum"
+  ],
+  [
+   20.0,
+   "KR."
+  ],
+  [
+   8.3,
+   "R."
+  ],
+  [
+   48.4,
+   "quee"
+  ],
+  [
+   66.0,
+   "sol,"
+  ],
+  [
+   64.5,
+   "et."
+  ],
+  [
+   69.0,
+   "regínze"
+  ],
+  [
+   42.8,
+   "E."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.35
+}

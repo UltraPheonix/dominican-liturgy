@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 1482,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "176* OFFICIUM E\n\nCum his, qui odérunt pacem\neram pacificus : * cum loqué.\nbar illis, impugnábant me gra.\ntis.\n\nAna. Heu mihi, quia incolá.\ntus meus prolongátus est.\n\nPsalmus 120,\n\nEVAVI Óculos meos in montes, * unde véniet auxilium\nmihi.\n\nAuxilium meum a Dómino, *\n\nqui fecit caelum et terram.\n\nNon det in commotiónem pedem tuum : * neque dormitet\nqui custódit te.\n\nEcce non dormitábit neque\ndórmiet, * qui custódit Israel.\n\nDóminus custódit te, Dóminus protéctio tua, * super manum déxteram tuam.\n\nPer diem sol non uret te : *\nneque luna per noctem.\n\nDóminus custódit te ab omni\nmalo : * custódiat ánimam\ntuam Dóminus.\n\nDóminus custódiat intróitum\ntuum, et éxitum tuum : * ex\nhoc nunc, et usque in sæculum.\n\nAna. Dóminus custódit te ab\nomni malo :custódiat ánimam\ntuam Dóminus.\n\nPsalmus 129.\n\nD: profundis clamávi ad te\nDómine : * Dómine exáudi vocem meam :\n\nFiant aures tue intendéntes, * in vocem deprecatiónis\nmeæ.\n\nSi iniquitátes observáveris |.\nDómine : * Dómine quis susti-\nnébit ?\n\nQuia apud te propitiátio\nest : * et propter legem tuam |]\nsustínui te Dómine.\nSustinuit ánima mea in verbo IT\nOEFUNCTORUM.\n\n, [| ejus : * sperávit ánima mea in\n\n- | Dómino.\n\n-| A custódia matutína usque\nad noctem : * speret Israel in\n\n- | Dómino.\n\nQuia apud Dóminum miser.\ncórdia : * et copiósa apud eum\nredémptio.\n\n-| Et ipse rédimet Israel, * ex\nómnibus iniquitátibus ejus.\n\nAna. Si iniquitátes observa.\n\n'| veris Dómine : Dómine quis\nsustinébit ?\n\nPsalmus 137.\n\nConfitebor tibi Dómine in\n\nC toto corde meo :* quóniam\naudisti verba oris mei.\n\nIn conspéctu Angelórum psallam tibi : * adorábo ad templum sanctum tuum, et confitébor nómini tuo.\n\nSuper misericórdia tva, et veritáte tua : * quóniam magnificásti super omne, nomen sanctum tuum.\n\nIn quacumque die invocávero\nte, exáudi me :* multiplicábis\nin ánima mea virtutem.\n\nConfiteántur tibi Dómine omnes reges terræ : * quia audiérunt ómnia verba oris tui :\n\nEt cantent in viis Dómini : *\nquóniam magna est glória Dó-\n\nmini.\n\nQuóniam excélsus Dóminus,\net humília réspicit : * et alta a\nlonge cognóscit.\n\nSi ambulávero in médio tribulatiónis, vivificábis me : * et\nsuper iram inimicórum meórum extendísti manum tuam,\net salvum me fecit déxtera\ntua.\n\nDóminus retríbuet pro me : *\nómine misericórdia tua in sze-\n\nculum : ópera mánuum tuárum\n1C despícias.,",
+ "chars": 2295,
+ "word_count": 417,
+ "mean_conf": 90.58,
+ "weak_pct": 5.76,
+ "weak_words": [
+  [
+   69.7,
+   "loqué."
+  ],
+  [
+   17.9,
+   "illis,"
+  ],
+  [
+   17.9,
+   "impugnábant"
+  ],
+  [
+   51.7,
+   "incolá."
+  ],
+  [
+   47.4,
+   "dormitet"
+  ],
+  [
+   67.4,
+   "tuam."
+  ],
+  [
+   41.1,
+   "tue"
+  ],
+  [
+   67.4,
+   "deprecatiónis"
+  ],
+  [
+   66.4,
+   "|"
+  ],
+  [
+   54.5,
+   "IT"
+  ],
+  [
+   39.8,
+   "OEFUNCTORUM."
+  ],
+  [
+   55.5,
+   ","
+  ],
+  [
+   55.2,
+   "[|"
+  ],
+  [
+   7.2,
+   "miser."
+  ],
+  [
+   43.6,
+   "observa."
+  ],
+  [
+   52.9,
+   "audisti"
+  ],
+  [
+   66.9,
+   "ve-"
+  ],
+  [
+   63.1,
+   "cásti"
+  ],
+  [
+   51.2,
+   ":*"
+  ],
+  [
+   39.3,
+   "terrze"
+  ],
+  [
+   54.7,
+   ":"
+  ],
+  [
+   54.7,
+   "*"
+  ],
+  [
+   43.5,
+   "1C"
+  ],
+  [
+   41.2,
+   "despícias.,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.92
+}

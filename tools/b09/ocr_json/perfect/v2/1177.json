@@ -1,0 +1,108 @@
+{
+ "volume": 2,
+ "pdf_page": 1177,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "COMMUNE PLURIM\n\nO Dómine quia ego servus\ntuus : * ego servus tuus, et\nfílius ancillæ tuæ.\n\nDirupisti vincula mea : * tibi\nsacrificabo hóstiam laudis, et\nnomen Dómini invocábo.\n\nVota mea Dómino reddam in\nconspéctu omnis pópuli ejus : *\nin átriis domus Dómini, in médio tui Jerusalem.\n\nPsalmus 125.\n\nN converténdo Dóminus ca-\n] ptivitátem Sion : * facti sumus sicut consoláti :\n\nTunc replétum est gáudio os\nnostrum : * et lingua nostra\nexsultatióne.\n\nTunc dicent inter gentes : *\nMagnificávit Dóminus fácere\ncum eis.\n\nMagnificàvit Dóminus fácere\nnobiscum : * facti sumus lætántes.\n\nConvérte Dómine captivitátem nostram, * sicut torrens in\naustro.\n\nQui séminant in lácrimis, *\nin exsultatióne metent.\n\nEuntes ibant et flebant, *\nmitténtes sémina sua.\nVeniéntes autem vénient cum\ncxsultatióne, * portántes manípulos suos,\n\nPsalmus 139.\n\nRIPE me Dómine ab hómi-\n, ne malo : * a viro iníquo\néripe me,\n,Qui cogitavérunt iniquitátes\nin corde : * tota die constituébant prelia.\n\nAcuérunt linguas suas sicut\nSerpéntis : * venénum áspidum\nsub lábiis eórum,\n\nCustódi me Dómine de manu\npeccatóris : * et ab homínibus\niniquis éripe me.\nIORUM MARTYRUM. 63*\n\nQui cogitavérunt supplantáre\ngressus meos : * abscondérunt\nsupérbi láqueum mihi :\n\nEt funes extendérunt in làá-\n\n[queum : * juxta iter scándalum posuérunt mihi,\n\nDixi Dómino : Deus meus es\ntu : * exáudi Dómine vocem\ndeprecatiónis meæ.\n\nDómine, Dómine virtus salutis meæ : * obumbrásti super\ncaput meum in die belli :\n\nNe tradas me Dómine a desidério meo peccatóri : * cogitavérunt contra me, ne derelínquas me, ne forte exalténtur.\n\nCaput circuitus eórum : *labor\nlabiórum ipsórum opériet eos.\n\nCadent super eos carbónes, *\nin ignem dejícies eos : * in misériis non subsístent.\n\nVir linguósus non dirigétur in\nterra : * virum injustum mala\ncápient in intéritu.\n\nCognóvi quia fáciet Dóminus\njudícium ínopis : * et vindictam páuperum. Ó\n\nVerumtamen justi confitcbuntur nómini tuo : * et habitábunt recti cum vultu tuo.\nAna. Justórum autem ánimae\nin manu Dei sunt, et non tanget illos torméntum malitiae.\n\nCapitulum, Hymnus et X ut\nin j. Vesperis, pag. 52*.\n\nAd Magnificat Ana. Abstérget Deus omnem lácrimam ab\nóculis Sanctórum : et jam non\nerit ámplius neque luctus, neque clamor, sed nec ullus dolor:\nquóniam prióra transiérunt.\n\n* Si contingat fieri plures\nMemorias de alis pluribus\nMartyribus in ij. Vesperis,\n\nPro j. Memoria dicatur Ana\nGaudent., ut ad Magnificat in\nj. Vesperis, pag. s53*;",
+ "chars": 2435,
+ "word_count": 420,
+ "mean_conf": 90.19,
+ "weak_pct": 5.48,
+ "weak_words": [
+  [
+   57.4,
+   "tuze."
+  ],
+  [
+   0.0,
+   "Jerusalem."
+  ],
+  [
+   52.7,
+   "consoláti"
+  ],
+  [
+   56.7,
+   "Magnificàvit"
+  ],
+  [
+   37.4,
+   "nobiscum"
+  ],
+  [
+   59.7,
+   "captivitá-"
+  ],
+  [
+   44.5,
+   ","
+  ],
+  [
+   0.0,
+   "prelia."
+  ],
+  [
+   59.5,
+   "Serpéntis"
+  ],
+  [
+   49.1,
+   "iniquis"
+  ],
+  [
+   8.5,
+   "gressus"
+  ],
+  [
+   49.3,
+   "làá-"
+  ],
+  [
+   51.3,
+   "meze."
+  ],
+  [
+   67.2,
+   "salü-"
+  ],
+  [
+   58.9,
+   ":"
+  ],
+  [
+   58.9,
+   "*labor"
+  ],
+  [
+   60.0,
+   "Ó"
+  ],
+  [
+   15.4,
+   "Aia."
+  ],
+  [
+   52.2,
+   "ánimae"
+  ],
+  [
+   47.7,
+   "malitiae."
+  ],
+  [
+   64.4,
+   "Si"
+  ],
+  [
+   35.5,
+   "alis"
+  ],
+  [
+   46.3,
+   "s53*;"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.38
+}

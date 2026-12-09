@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 1439,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "—À OFFICIUM S. P.\n\nLo\nFERIIS TERTIIS PER ANNUM.\nOFFICIUM S. P. N. DOMINICI.\nFeria secunda pra:cedenti in\nVesperis Psalmi feriales cum\nsuis Antiphonis, pag. 150.\nCapitulum. Eccli. 5o.\n\nVasi stella matutína in\n\nmédio nébule, et quasi\nluna plena in diébus suis, et\nquasi sol refulgens, sic iste\neffulsit in templo Dci.\n\nHymnus.\n\nAUDE mater Ecclésia,\nLzetam agens memóriam,\nQuae novae prolis gáudia\nMittis ad cæli curiam.\nPR/EDICATORUM Ordinis\nDux et Pater Dominicus\nMundi jam fulget términis,\nCivis efféctus caelicus.\nCanNis liber ergástulo,\nCaeli potítur glória :\nPro paupertátis cíngulo\nStola dotátur régia.\nFnAGRANS odor de tumulo,\nCum virtutum frequéntia\nClamat pro Christi fámulo\nSummi Regis magnália.\n\n* Tempore Resurrectionis :\n\nQu/ESUMUS, Auctorómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\nTniNO Deo et simplici\nLaus, honor, virtus, glória,\nQui nos prece Domínici\nDucat ad cæli gáudia. Amen.\nY. Ora pro nobis beáte Pater\nDomínice. E. Ut digni efficiámur promissiónibus Christi.\nAd Magnificat Ana. Magne\nPater sancte Domínice, mortis\nhora nos tecum suscipe, et hic\nsemper nos pie réspice.\nOratio.\n\nDeus, qui Ecclésiam tuam\nL7 beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis : concéde ut ejus intercessióne  temporálibus non\ndestituátur auxiliis, et spirituálibus semper proficiat increméntis. Per.\n\nDeinde fiat Memoria de beato\nP. Francisco per Anam. Conféssor Dómini Francísce astántem plebem corróbora sancta\nintercessióne : ut qui vitiórum\npóndere prémimur, beatitudinis tuæ glória sublevémur, et\nte duce aetérna praemia consequámur.\n\nY. Amávit eum Dóminus, et\nornávit eum. E. Stolam glóriæ\ninduit eum. Oratio.\nDs qui Ecclésiam tuam\n\nbeáti Patris nostri Francísci méritis fetu novæ prolis\nampliíficas : tribue nobis ex ejus\nimitatióne terréna despicere,\net cæléstium donórum semper\nparticipatióne gaudére, Per.\n\nAD MATUTINUM.\nInvitatorium. Laudémus\nDeum nostrum * In commemoratióne sancti Domínici.\nHymnus.\novus athléta Dómini\nCollaudétur Domínicus,\nQui rem confórmat nómini,\nVir factus evangélicus.\nCONSERVANS sine mácula\nVirginitátis lilium,\nArdébat quasi fácula\nPro zelo pereuntium. -\nMUNDUM calcans sub pédi-\n\nbus\n\n.| Manum misit ad fórtia,\n\nNudus occurrens hóstibus,\nChristi suffultus gratta.\n\nMM",
+ "chars": 2282,
+ "word_count": 349,
+ "mean_conf": 89.08,
+ "weak_pct": 7.74,
+ "weak_words": [
+  [
+   0.0,
+   "—À"
+  ],
+  [
+   21.5,
+   "Lo"
+  ],
+  [
+   56.9,
+   "pra:cedenti"
+  ],
+  [
+   22.1,
+   "Lzetam"
+  ],
+  [
+   42.7,
+   "Quae"
+  ],
+  [
+   28.3,
+   "novae"
+  ],
+  [
+   6.6,
+   "PR/EDICATORUM"
+  ],
+  [
+   14.5,
+   "Caeli"
+  ],
+  [
+   46.0,
+   "Qu/ESUMUS,"
+  ],
+  [
+   64.7,
+   "Auctorómnium,"
+  ],
+  [
+   64.2,
+   "Pascháli"
+  ],
+  [
+   29.4,
+   "TniNO"
+  ],
+  [
+   3.1,
+   "simplici"
+  ],
+  [
+   38.2,
+   "E."
+  ],
+  [
+   37.4,
+   "süscipe,"
+  ],
+  [
+   10.9,
+   "proficiat"
+  ],
+  [
+   57.3,
+   "Anam."
+  ],
+  [
+   65.7,
+   "aetérna"
+  ],
+  [
+   49.4,
+   "E."
+  ],
+  [
+   59.8,
+   "Ds"
+  ],
+  [
+   62.4,
+   "|"
+  ],
+  [
+   68.7,
+   "ampliíficas"
+  ],
+  [
+   51.0,
+   "gaudére,"
+  ],
+  [
+   65.2,
+   "-"
+  ],
+  [
+   55.0,
+   "||"
+  ],
+  [
+   18.8,
+   "gratta."
+  ],
+  [
+   39.7,
+   "MM"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.05
+}

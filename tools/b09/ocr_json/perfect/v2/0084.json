@@ -1,0 +1,108 @@
+{
+ "volume": 2,
+ "pdf_page": 84,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "2 DOMINICA AD\n\nVeníte exsultémus Dómino :\nJubilémus Deo salutári nostro.\n\nY. Hódie, si vocem ejus au-\n\n- diéritis, nolíte obduráre corda\nvestra, sicut in exacerbatióne\nsecundum diem tentatiónis in\ndesérto : ubi tentavérunt me\npatres vestri, probavérunt, et\nvidérunt ópera mea.\n\nJubilémus Deo salutári nostro.\n\nY. Quadraginta annis próximus fui generatióni huic, et\ndixi : Semper hi errant corde :\nipsi vero non cognovérunt\nvias meas : quibus jurávi in\nira mea : Si introibunt in réquiem meam.\n\nVenite exsultémus Dómino :\nJubilémus Deo salutári nostro.\n\nY. Glória Patri, et Fílio, et\nSpiritui sancto. Sicut erat in\nprincipio, et nunc, et sempcr,\net in secula  sæculórum.\nAmen.\n\nJubilémus Deo salutári nostro.\n\nPostea repetatur totum Invitatorium : Veníte exsultémus Dómino : Jubilémus Deo\nsalutári nostro.\n\n4 Quandocumque ad Matutinum Invitatorium dicitur,\ndicatur etiam Psalmus Venite,\nexsultémus.\n\nPER ADVENTUM :\nHymnus.\nLl supérnum pródiens\nA Patre olim éxiens,\n\nQui natus orbi subvenis\nCursu declívi témporis :\n\n,,. ILLUMINA nunc péctora,\nl'uóque amóre cóncrema,\nAudito ut præcónio,\n\nSint pulsa tandem lubrica.\n! MATUTINUM.\n\nJUDEXQUE cum post áderis\nRimári facta péctoris,\nReddens vicem pro ábditis,\nJustísque regnum pro bonis :\n\nNoN demum arctémur malis\nPro qualitáte críminis,\n\nSed cum beátis cómpotes\nSimus perénnes czelibes.\n\nLaus, honor, virtus, glória\n\nDeo Patri et Filio,\nSancto simul Paráclito,\nIn sempitérna sæcula.\n\nAmen.\n\nDOMINICIS AB OCTAVA\nEPIPHANI/E AD QUADRAGES.\nET AB OCTAVA TRINITATIS\nAD ADVENTUM :\n\nHymnus.\nNs surgéntes vigilémus\nomnes,\nSemper in psalmis  meditémur, atque\n\nViribus totis Dómino canámus\nDulciter hymnos.\nUr pio Regi páriter canéntes\nCum suis sanctis mercámur\naulam\nIngredi cali, simul et beátam\nDucerc vitam.\nPR4SrET hoc nobis Déitas\nbeáta\nPatris,ac Nati,paritérque sancti\nSpíritus, cujus réboat in omni\nGlória mundo. Amen.\n\nDOMINICA I. QUADRAGESIN/E\nET SEQUENTIBUS USQUE AD\nDOMINICAM IN PASSIONE :\nHymnus.\n\nSg largitor praemii, .\nSpes qui cs unica mundi,\nPreces inténde servórum\nAd tc devóte clamántium.\nNOSTRA te consciéntia ,\nGrave offendísse monstrat :\nQuam emuundes, supplicámus,\nAb ómnibus piáculis.",
+ "chars": 2142,
+ "word_count": 330,
+ "mean_conf": 89.78,
+ "weak_pct": 6.97,
+ "weak_words": [
+  [
+   62.9,
+   "-"
+  ],
+  [
+   66.5,
+   "secündum"
+  ],
+  [
+   53.0,
+   "generatióni"
+  ],
+  [
+   58.7,
+   "sempcr,"
+  ],
+  [
+   63.0,
+   "secula"
+  ],
+  [
+   54.2,
+   " seeculórum."
+  ],
+  [
+   39.0,
+   "stro."
+  ],
+  [
+   33.3,
+   "4"
+  ],
+  [
+   63.8,
+   "Venite,"
+  ],
+  [
+   0.8,
+   "Ll"
+  ],
+  [
+   65.9,
+   ",,."
+  ],
+  [
+   58.8,
+   "Sint"
+  ],
+  [
+   45.4,
+   "!"
+  ],
+  [
+   69.7,
+   "Filio,"
+  ],
+  [
+   32.4,
+   "Ns"
+  ],
+  [
+   0.0,
+   "Viribus"
+  ],
+  [
+   58.1,
+   "Dülciter"
+  ],
+  [
+   50.4,
+   "cali,"
+  ],
+  [
+   65.4,
+   "Dücerc"
+  ],
+  [
+   45.2,
+   "Nati,paritérque"
+  ],
+  [
+   45.2,
+   "sancti"
+  ],
+  [
+   67.0,
+   "Sg"
+  ],
+  [
+   36.5,
+   "."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.06
+}

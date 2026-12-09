@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 303,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 167.0,
+ "text": "DOMINICA INFRA OCTAVAI\n\n— ——\nPER OCTAVAS\nNATIVITATIS DOMINI,\n\ns. STEPHANI, S. JOANNIS\nET SS. INNOCENTIUM.\n\nAntiphonæ, XY. et Orationes de ipsis Octavis notatze\nsunt suis locis, quoties dicendie occurrerint.\n\n* Si festum Nativitatis Do- '\nmini vel S. Stephani, vel]\nS. Joannis, vel SS. Innocen-|.\ntium, vel S. Thomae in Domi-|.\nnica evenerit, illa die de Do-\n\nminica nihil fiat; sed in crasti-\n\nno S. Thomæ legatur in Ma-\n\ntutinis Homilia Dominicae; et\n\npost Memorias de Sanctis, in\n\nLaudibus fiat Memoria de Do-\n\nminica per Afiam Dum mé-\n\ndium., Y. Notum fecit Dómi-\n\nnus. et Orationem Omnípo-\n\ntens sempitérne Deus, dirige\n\nactus nostros.; in Vesperis\n\nvero per Auam Erant. Joseph\n\net María., X. Verbum caro fa-\n\nctum est. et Orationem praedi-\n\nctam. Quae omnia infra per\n\n*xtensum ponuntur.\n\nDOMINICA INFRA OCTAVAM\nNATIVITATIS DOMINI.\n\nProxima die post festum\nS. Thoma Episcopi et Martyris, si Dominica fuerit, hoc\nmodo fiat Officium.\n\nAD MATUTINUM.\n\nInvitatorium Christus natus\n6t nobis, Hymnus Christe\nedémptor ómnium., Antiphonæ, Psalmi et Y Y. trium\nNocturnorum dicantur ut in\nNativitate Domini; cetera vero\nut infra,\n\nIN I. NOCTURNO.\n\nDe Epístola beáti\nPauli Apóstoli ad Romános.\nLectio j. Cap. 7.\n\nCCASIONE autem accépta,\n\npeccátum per mandátum\noperatum est in me omnem\nconcupiscéntiam. Sine lege\nenim peccátum mórtuum erat.\nEgo autem vivébam sine lege\naliquándo. Sed cum venisset\nmandátum, peccátum revíxit.\nEgo autem mórtuus sum: et\ninvéntum est mihi mandátum,\nquod erat ad vitam, hoc esse\nad mortem. Nam peccátum,\nOccasióne accépta per mandátum, seduxit me, et per illud occídit.\n\n. j. Hódie nobis cælórum\nRex de Vírgine nasci dignátus\nest, ut hóminem pérditum ad\ncæléstia regna —revocáret.\nGaudet exércitus Angelórum :\n* Quia salus aetérna humáno\ngéneri appáruit. Y. Glória in\nexcélsis Deo, et in terra pax\nhomínibus bonæ voluntátis. —\nQuia salus ætérna.\n\nLectio ij.\n\nT'svr lex quidem sancta,\net mandátum sanctum, et\njustum, et bonum. Quod ergo\nbonum est, mihi factum est\nmors? Absit. Sed peccátum,\nut appáreat peccátum, per bonum operátum est mihi mortem : ut fiat supra modum\npeccans peccátum per mandátum. Scimus enim quia lex\nspirituális est : ego autem car-\nnàális sum, venumdatus sub\npeccáto. Quod enim óperor,\nnon intélligo. Non enim quod\n\nvolo bonum, hoc ago : sed\n\nquod odi malum, illud fácio.\n\nh",
+ "chars": 2317,
+ "word_count": 387,
+ "mean_conf": 89.13,
+ "weak_pct": 7.75,
+ "weak_words": [
+  [
+   67.5,
+   "OCTAVAI"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   0.0,
+   "——"
+  ],
+  [
+   48.5,
+   "XY."
+  ],
+  [
+   1.0,
+   "notatze"
+  ],
+  [
+   16.0,
+   "die"
+  ],
+  [
+   22.0,
+   "'"
+  ],
+  [
+   42.4,
+   "Dominicae;"
+  ],
+  [
+   16.9,
+   "Aüam"
+  ],
+  [
+   60.7,
+   "Erant."
+  ],
+  [
+   48.4,
+   "praedi-"
+  ],
+  [
+   35.3,
+   "Quae"
+  ],
+  [
+   29.2,
+   "€xtensum"
+  ],
+  [
+   66.2,
+   "Thoma"
+  ],
+  [
+   54.3,
+   "6t"
+  ],
+  [
+   36.4,
+   "Y"
+  ],
+  [
+   36.4,
+   "Y."
+  ],
+  [
+   59.5,
+   "concupiscéntiam."
+  ],
+  [
+   0.0,
+   "ceelórum"
+  ],
+  [
+   59.7,
+   "regna"
+  ],
+  [
+   17.4,
+   "—revocáret."
+  ],
+  [
+   16.1,
+   "aetérna"
+  ],
+  [
+   57.3,
+   "zetérna."
+  ],
+  [
+   13.9,
+   "T'svr"
+  ],
+  [
+   31.7,
+   "|nàális"
+  ],
+  [
+   56.0,
+   "|"
+  ],
+  [
+   56.0,
+   "peccáto."
+  ],
+  [
+   66.5,
+   "óperor,"
+  ],
+  [
+   34.6,
+   "||volo"
+  ],
+  [
+   43.2,
+   "h"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

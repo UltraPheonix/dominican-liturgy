@@ -1,0 +1,92 @@
+{
+ "volume": 1,
+ "pdf_page": 1365,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "COMMUNE PLURIM\n\n—ÓÓ 5 k\n\nExquisivi Dóminum, et exaudivit me : * et ex ómnibus tribulatiónibus meis erípuit me.\n\nAccédite ad eum, et illuminámini : * et fácies vestrae non\nconfundéntur.\n\nIste pauper clamávit, et Dóminus exaudívit eum : * et de\nómnibus tribulatiónibus ejus\nsalvávit eum.\n\nImmíttet Angelus Dómini in\ncircuitu timéntium eum : * et\nerípiet eos.\n\nGustáte, et vidéte quóniam\nsuávis est Dóminus : * beátus\nvir, qui sperat in eo.\n\nTiméte Dóminum omnes sancti ejus : * quóniam non est\ninópia timéntibus eum.\n\nDívites eguérunt et esuriérunt : * inquiréntes autem Dóminum non minuéntur omni\nbono.\n\nVenite filii, audite me : *\ntimórem Dómini docébo vos.\n\nQuis est homo qui vult vitam : * diligit dies vidére bonos?\n\nPróhibe linguam tuam a malo : * et lábia tua ne loquántur\ndolum.\n\nDivérte a malo, et fac bonum : * inquíre pacem, et perséquere eam.\n\nOculi Dómini super justos : *\net aures ejus in preces eórum.\n\nVultus autem Dómini super\nfaciéntes mala : * ut perdat de\nterra memóriam eórum.\n\nClamavérunt justi, et Dóminus exaudivit eos : * et ex ómnibus tribulatiónibus eórum\nliberávit eos. í\n\nJuxta est Dóminus iis, qui\ntribuláto sunt corde : *et humiles spíritu salvábit.\n\nMultæ  tribulatiónes justó-\n\n——— —\nIORUM MARTYRUM 59*\n\nrum : * et de ómnibus his liberábit eos Dóminus.\n\nCustódit Dóminus ómnia ossa\neórum : * unum ex his non\nconterétur.\n\nMors peccatórum péssima : *\net qui odérunt justum delín-\n\nuent.\n\nRédimet Dóminus ánimas\nservórum suórum : * et non\ndelínquent omnes qui sperant\nin eo.\n\nAna.  Tradidérunt córpora\nsua propter Deum ad suppli-\n\ncia, ut herédes fierent in domo\nDómini.\nPsalmus 45.\n\nD noster refugium, et\nvirtus : * adjutor in tri-\nbulatiónibus, quæ invenérunt\nnos nimis.\n\nProptérea non  timébimus\n\ndum turbábitur terra : * et\ntransferéntur montes in cor\nmaris.\n\nSonuérunt, et turbátæ sunt\naquae eórum : * conturbáti sunt\nmontes in fortitudine ejus.\n\nFluminis impetus lætíficat civitátem Dei : * sanctificávit\ntabernáculum suum  Altíssimus.\n\nDeus in médio ejus, non com-\n\nmovébitur : * adjuvábit eam\nDeus mane diluculo.\nConturbátae sunt gentes, et\ninclináta sunt regna : * dedit\n.| vocem suam, mota est terra.\nDóminusvirtutum nobíscum :*\nsuscéptor noster Deus Jacob.\nVenite, et vidéte ópera Dó-\nmini, * quæ pósuit prodigia\nsuper terram : * áuferens bella\nusque ad finem terræ. j\nArcum cónteret, et confrínget arma : * et scuta comburet\n\nigni : «",
+ "chars": 2374,
+ "word_count": 428,
+ "mean_conf": 90.83,
+ "weak_pct": 4.44,
+ "weak_words": [
+  [
+   23.3,
+   "—ÓÓ"
+  ],
+  [
+   3.4,
+   "k"
+  ],
+  [
+   52.6,
+   "í"
+  ],
+  [
+   66.3,
+   "justó-"
+  ],
+  [
+   35.3,
+   "———"
+  ],
+  [
+   29.5,
+   "ánimas"
+  ],
+  [
+   53.3,
+   "Ana."
+  ],
+  [
+   68.7,
+   "turbátze"
+  ],
+  [
+   37.3,
+   "aquae"
+  ],
+  [
+   59.7,
+   "lzetíficat"
+  ],
+  [
+   34.1,
+   "|"
+  ],
+  [
+   10.9,
+   "Conturbátae"
+  ],
+  [
+   33.1,
+   "|"
+  ],
+  [
+   53.5,
+   "inclináta"
+  ],
+  [
+   63.8,
+   "nobíscum"
+  ],
+  [
+   62.0,
+   ":*"
+  ],
+  [
+   57.4,
+   "€"
+  ],
+  [
+   56.8,
+   "|"
+  ],
+  [
+   32.5,
+   "«"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 355,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "*\nIV. DIE INFRA OCT^\n\nlta Jordánis, suumque simul\npurificásse Baptistam.\n* Feria secunda et Feria\nuinta R. iij. Reges Tharsis\nE insulae munera ófferent :\n*Reges Arabum et Saba dona\nDómino Deo adducent,. Y\". Omnes de Saba vénient aurum et\nthus deferéntes, — Reges Arabum et Saba. Glória, Reges\nArabum et Saba,\n« Veria tertia et Feria sexta\nR;. iij. Magi véniunt ab Oriénte\nJerosólymam, quæréntes, et dicéntes : Ubi est qui natus est,\ncujus stellam vídimus, * Et\nvénimus adoráre Dóminum?\ny. Vidimus stellam ejus in\nOriénte, — Et vénimus adoráre\nDóminum. Glória. Et vénimus\nadoráre Dóminum.\n\nf Feria quarta et Sabbato\nE. iij. Tria sunt munera pretiósa, quæ obtulérunt Magi\nDómino in die ista, et habent\nin se divina mystéria : * In\nauro osténditur Regis poténtia : in thure Sacerdótem magnum considera, Et in myrrha\nDominicam sepulturam. Y. 5alutis nostræ Auctórem Magi\nveneráti sunt in cunábulis, et\nde thesáuris suis mysticas ei\nmunerum spécies obtulérunt.\n— [n auro osténditur. Glória.\nEt in myrrha Dominicam sepulturam.\n\nDicatur Canticum Te Deum\nlaudámus.\nAnte Laudes Y. Vidimus stellam ejus in Oriénte. K. Et\nvénimus adoráre eum.\n\nAD LAUDES ET HORAS.\n\nOmnia fiant ut per Octavam, pag. 259. et seq. notatum est,\n\nG UWonHo D. N. Jesu Christi\nin crastino Epiphaniae evenerit, in ij. Vesperis Epiphaniæ\nnulla fiet de ea Memoria.\n\n\" Si in die ix, Januarii evenerit, festum B. Gundisalvi carebit jJ. Vesperis et habebit solam Memoriam in ij. Vesperis\nInventionis Domini,\n\n* Si Inventio Domini in die\nx. Januarii evenerit, festum\nB. Gundisalvi transferetur in\nFeriam ij proxime sequen-\n\ntem, et carebit j. Vesperis,\nde quibus fiet sola Memoria\nin ij. Vesperis Inventionis Domuni.\n\n* Si Inventio Domini in\ndie xj. Januarii evenerit, carebit j. Vesperis, de quibus fiet\nsola Memoria in ij. Vesperis\nB. Gundisalvi.\n\n* Si Inventio Domini in\ndie xij. Januarii evenerit, habebit utrasque Vesperas integras; de primis vero Vesperis\nOctave Epiphaniæ Memoria\ntantum fiet in ij. Vesperis Inventionis Domini per Anam\nBaptízat., X. Reges Tharsis.\net Orationem Deus cujus Unigénitus., ut suo loco notatur.\n\n* Si dies Epiphaniæ Dominica fuerit, festum Inventionis\nfiet in sequenti Feria iv., idest\ndie ix. Januarii; Dominica vero\nsequenti, quæ erit dies Octava\nEpiphaniæ, nihil fict de Dominica, sed Dominica prima post\nOctavam Epiphaniæ numera-\nbitur illa, quæ praefatam Dominicam in Octava die Epiphani incidentem proxime\nsequetur, nisi fuerit Septuagesima.",
+ "chars": 2440,
+ "word_count": 422,
+ "mean_conf": 88.81,
+ "weak_pct": 8.29,
+ "weak_words": [
+  [
+   0.0,
+   "€"
+  ],
+  [
+   63.4,
+   "OCT^"
+  ],
+  [
+   41.2,
+   "purificásse"
+  ],
+  [
+   42.7,
+   "R."
+  ],
+  [
+   57.8,
+   "E"
+  ],
+  [
+   41.9,
+   "addücent,."
+  ],
+  [
+   36.3,
+   "Y\"."
+  ],
+  [
+   52.6,
+   "Ara-"
+  ],
+  [
+   69.5,
+   "et"
+  ],
+  [
+   51.7,
+   "R;."
+  ],
+  [
+   38.8,
+   "iij."
+  ],
+  [
+   38.8,
+   "Magi"
+  ],
+  [
+   23.0,
+   "E."
+  ],
+  [
+   23.0,
+   "iij."
+  ],
+  [
+   50.7,
+   "sepulturam."
+  ],
+  [
+   65.1,
+   "nostree"
+  ],
+  [
+   66.4,
+   "AVAM"
+  ],
+  [
+   47.5,
+   "G"
+  ],
+  [
+   18.9,
+   "UWonHo"
+  ],
+  [
+   53.0,
+   "\""
+  ],
+  [
+   38.6,
+   "Si"
+  ],
+  [
+   38.6,
+   "in"
+  ],
+  [
+   38.4,
+   "nerit,"
+  ],
+  [
+   46.4,
+   "jJ."
+  ],
+  [
+   64.5,
+   "tem,"
+  ],
+  [
+   51.0,
+   "Octave"
+  ],
+  [
+   54.0,
+   "Epiphanize"
+  ],
+  [
+   69.7,
+   "X."
+  ],
+  [
+   23.3,
+   "Epiphaniee"
+  ],
+  [
+   61.2,
+   "quee"
+  ],
+  [
+   8.3,
+   "Epiphanize,"
+  ],
+  [
+   54.7,
+   "Epiphaniee"
+  ],
+  [
+   7.9,
+   "praefatam"
+  ],
+  [
+   0.0,
+   "phani"
+  ],
+  [
+   41.1,
+   "incidentem"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.42
+}

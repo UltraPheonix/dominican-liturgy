@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1212,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 200.0,
+ "text": "1126 DIE I. MAII. SS. P.\n\nAD PRETIOSA.\n\nSi lecta fuerit Homilia, legatur Evangelium ut in Nocturno; si vero lecta uon fuerit,\nlegatur sequens Evangelium :\nSecundum Matthæum. Cap.13.\n\nN illo témpore : Dixit Jesus\n\nturbis parábolam hanc : Símile est regnum cælórum grano sinápis, quod accípiens\nhomo seminávit in agro suo.\nTu autem Dómine.\nAD HORAS.\n\nOmnia ut in Festo, pag. 1123.\nservato modo dierum infra\nOctavas Solemnes.\n\nAD VESPERAS.\n\nSuper Psalmos Ana. Omnipoténti Virgo Catharína Dei Filio solum óbsequi atque servire\nconstítuit, alleluia. Psalmus\nDixit Dóminus. cum ceteris\nde Communi unius Virginis,\n\nag. 96*,\n\nAS iss Hanc amávi.,\nHymnus Hzc tuz Virgo. et\nV. Ora pro nobis. ut in j. Vesperis Festi, pag. 1118.\n\nAd Magnificat Ana. Ad sedes regni fáciat transíre supérni Virgo fovens méritis nos\nCatharína suis, alleluia.\n\nNon fiat Memoria Crucis.\n\nDIE I. MAII.\n\nSS. PHILIPPI ET JACOBI\nAPOSTOLORUM.\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\nSuper Psalmos Afa. Estóte\nfortes in bello, et pugnáte cum\nantíquo serpénte : et accipiétis\nrCgnum  ætérnum,  alleluia.\nPsalmus Laudáte pueri. cum\nceteris, pag. 145.\nHILIPPI ET JACOBI.\n\nCapitulum. — Ephe&z\n[^M non estis hóspites, et ia.\nJ venz: sed estis cives sap.\nctórum, et doméstici Dej :sU.\nperzdificáti super fundamér.\ntum Apostolórum, et Prophe.\ntárum, ipso summo angulári\nlápide Christo Jesu.\n\nK. Tanto témpore vobiscum\nsum : et non cognovistis me!\n* Philippe, qui videt me videt\net Patrem, alleluia : non cre.\ndis quia ego in Patre, et Pater\nin me est? Alleluia, alleluia.\nY. Dómine osténde nobis Pa.\ntrem, et sufficit nobis. — Phil.\nippe. Glória. Alleluia, alleluia,\n\nIIymnus Exsultet cœlum láu.\ndibus., X. In omnem terram.\net Ana Fíliæ Jerusalem. de\nCommuni Apostolorum Tempore Paschali, pag. 114*.\n\nOratio.\nUS, qui nos ánnua Apo\nstolórum tuórum Philippi\net Jacóbi solemnitáte lætíficas:\nprassta quaesumus, ut quorum\ngaudémus méritis, instruámur\nexémplis. Per.\n\nAD MATUTINUM.\nInvitatorium. Exsultent in\nDómino Sancti, * Alleluia.\nHymnus Exsultet caelum láudibus, ut in j. Vesperis de\nComnuni Apostolorum Tem.\npore Paschali, pag. 114*.\n\nIN NOCTURNO. —\nSuper Psalmos Ana. Tristítia\nvestra, alleluia, vertétur In\ngáudium, alleluia. :\nTres Psalmi secundum ordinem Nocturnorum de Communi Apostolorum extra Tempus Paschale. :\nV. etiam secundum ordinem\nNocturnorum de eodem Conr\n\nmuni addito Alleluia.\n-— l—n 7",
+ "chars": 2348,
+ "word_count": 382,
+ "mean_conf": 89.02,
+ "weak_pct": 8.64,
+ "weak_words": [
+  [
+   40.1,
+   "Secündum"
+  ],
+  [
+   62.1,
+   "Afia."
+  ],
+  [
+   45.3,
+   "Fi-"
+  ],
+  [
+   41.2,
+   "AS"
+  ],
+  [
+   0.0,
+   "iss"
+  ],
+  [
+   68.9,
+   "amávi.,"
+  ],
+  [
+   54.4,
+   "Aia."
+  ],
+  [
+   43.4,
+   "rCgnum"
+  ],
+  [
+   63.0,
+   "—"
+  ],
+  [
+   57.4,
+   "ia."
+  ],
+  [
+   56.2,
+   "venz:"
+  ],
+  [
+   47.2,
+   "sap."
+  ],
+  [
+   44.2,
+   "fundamér."
+  ],
+  [
+   45.4,
+   "K."
+  ],
+  [
+   39.1,
+   "vobiscum"
+  ],
+  [
+   69.7,
+   "Allelüia,"
+  ],
+  [
+   44.3,
+   "allelüia."
+  ],
+  [
+   45.4,
+   "IIymnus"
+  ],
+  [
+   36.9,
+   "Fílize"
+  ],
+  [
+   47.9,
+   "Apo"
+  ],
+  [
+   61.8,
+   "lzetíficas:"
+  ],
+  [
+   65.8,
+   "prassta"
+  ],
+  [
+   19.3,
+   "caelum"
+  ],
+  [
+   0.0,
+   "dibus,"
+  ],
+  [
+   52.6,
+   "Comnuni"
+  ],
+  [
+   64.8,
+   "NOCTURNO."
+  ],
+  [
+   37.0,
+   "—"
+  ],
+  [
+   68.6,
+   "In"
+  ],
+  [
+   35.7,
+   ":"
+  ],
+  [
+   0.0,
+   ":"
+  ],
+  [
+   40.6,
+   "Conr"
+  ],
+  [
+   58.6,
+   "-—"
+  ],
+  [
+   0.0,
+   "l—n"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 567,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "Doll m o RR\nDIE XXIH. MAH. P. LUDOVIC\n\nlégio Societátis Jesu collocátus,\ntalem sese jugiter praebuit, ut\nnon raro ab ipsis magistris in\nexémplum pietátis ac sedulitátis discipulis darétur, Eménso\n\nphilosophiae currículo, et in\nminóri sancti Sulpicii seminário Lutétize Parisiórum recétus, ómnium virtutum magíster habéri ccepit. Sacerdótio\ninitiátus, sacris expeditiónibus\nóperam dedit, et quam plurima\nNannétis, Parísiis, ac Pictávii,\ncaritátis et apostólici zeli monuménta édidit,\n\nLectio v.\n\nRAVIORUM labórum cupiG dus, cum infidélibus pópulis Christum prædicáre constituisset, Romam ádiit, et Cleménti Undécimo mentem suam\napéruit. A quo tamen audivit\nse ad Gálliæ pótius quam ad\nbarbarórum salutem curándam\na Deo seléctum fuísse, ac polissimum ut advérsus invalescéntes erróres dimicáret, Pontificis verbis excitátus, et Missionárii apostólici munere auctus, revérsus est in Gálliam,\nubi sacro huic ministério,\nquoad vixit, se plane devóvit.\nHoc in vitae génere non perítulis aut persecutiónibus deterritus, aut labóribus fractus,\npestem Janseniánam strénue\nPropusávit, erea Domínicae\naSslónis augusta  mystéria\npromóvit pietátem, cultumque\nImmaculáta: Vírginis Dei MaUis, prdesértim per Mariális\nRosárii frugíferam consuetuInem, late propagávit : qua\nquidem in re inter strénuos\nGusmáni discípulos némini se- |;\nCundus apháruit, Hos apostó- |:\n\nlicos lahóres Deus ita fecun- |«\n\ndávit, ut peccatóres ad salutis\ntrámitem, hæréticos ad Christi\ncaulam, pios ad perfectiónis\nsémitam, cléricos ad sanctiórem disciplinam pene innumeros perduxerit,\n\nLectio vj.\n\nT vero labórum fructus,\nMJ quos ubíque percéperat,\njugiter permanérent, gémina\ninstítuit sodalítia : unum Mis-\nsionariórum Societátis Mariæ\nnuncupátum, qui sacris missiónibus impénderent óperam;\nálterum piárum virginum, quibus a divina Sapiéntia nomen\nindidit, voluitque ut quibuslibet páuperum necessitátibus\nopem ferrent. Demum cum in\nvico sancti Lauréntii ad Séparam, olim Rupellénsis, nunc\nLucionénsis dicecésis, apostólici ministérii munus impléret,\nquadragésimum quartum aetátis annum jam ingréssus, mortálem vitam sanctíssimo clausit óbitu, quarto Kaléndas\nMaias, anno millésimo septingentésimo décimo sexto. Fama\nsanctitátis ejus, quæ, dum vitam ágeret, semper flóruit, post\nÓbitum per univérsam Gálliam\nmagis in dies diffusa est; accedénte miraculórum glória, quibus divina omnipoténtia illíus\nsepulcrum ad hæc usque témpora gloriósum réddidit. Quem\nproptérea Leo Décimus tértius,\nanno quinquagésimo Sacerdótii sui, solémni ritu Beatórum\nfastis adscripsit.\n\nIN III. NOCTURNO.\n\nHomilia in Evangelium Designávit Dóminus. de Communi\nunius Confessoris non Pontificis, pag. 84*,",
+ "chars": 2643,
+ "word_count": 398,
+ "mean_conf": 87.24,
+ "weak_pct": 9.3,
+ "weak_words": [
+  [
+   35.2,
+   "Doll"
+  ],
+  [
+   0.0,
+   "m"
+  ],
+  [
+   27.1,
+   "o"
+  ],
+  [
+   46.1,
+   "RR"
+  ],
+  [
+   59.4,
+   "praebuit,"
+  ],
+  [
+   52.0,
+   "magistris"
+  ],
+  [
+   0.0,
+   "philosophiae"
+  ],
+  [
+   11.4,
+   "magí-"
+  ],
+  [
+   49.6,
+   "óperam"
+  ],
+  [
+   55.0,
+   "tuisset,"
+  ],
+  [
+   49.1,
+   "audivit"
+  ],
+  [
+   19.0,
+   "Gállize"
+  ],
+  [
+   57.1,
+   "tificis"
+  ],
+  [
+   51.1,
+   "tulis"
+  ],
+  [
+   23.2,
+   "territus,"
+  ],
+  [
+   61.7,
+   "pestem"
+  ],
+  [
+   57.8,
+   "Propusávit,"
+  ],
+  [
+   0.0,
+   "erea"
+  ],
+  [
+   26.7,
+   "Domínicae"
+  ],
+  [
+   0.0,
+   "aSslónis"
+  ],
+  [
+   19.2,
+   "Immaculáta:"
+  ],
+  [
+   54.6,
+   "Uis,"
+  ],
+  [
+   47.7,
+   "prdesértim"
+  ],
+  [
+   59.2,
+   "Mariális"
+  ],
+  [
+   36.5,
+   "quidem"
+  ],
+  [
+   43.1,
+   "Cundus"
+  ],
+  [
+   42.2,
+   "apháruit,"
+  ],
+  [
+   68.5,
+   "|:"
+  ],
+  [
+   59.7,
+   "1"
+  ],
+  [
+   49.4,
+   "MARLE"
+  ],
+  [
+   49.1,
+   "MONTFORT.,"
+  ],
+  [
+   63.4,
+   "vero"
+  ],
+  [
+   43.3,
+   "álterum"
+  ],
+  [
+   0.0,
+   "Demum"
+  ],
+  [
+   58.4,
+   "olim"
+  ],
+  [
+   64.9,
+   "aetá-"
+  ],
+  [
+   58.8,
+   "diffüsa"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.81
+}

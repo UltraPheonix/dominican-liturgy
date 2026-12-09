@@ -1,0 +1,72 @@
+{
+ "volume": 1,
+ "pdf_page": 1574,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "ie) DIE VIII. MAI.\n\nTYRANNI truculéntiam\nQui dum constánter árguit.\nMartyrii victóriam,\nMembrátim cæsus méruit.\n\nNovuM pandit miráculum,\nSplendor in Sancto ccelicus,\nRedíntegrat corpusculum\nSparsum cceléstis médicus.\n\nAD LAUDES.\nHymnus.\n\nIC Stanisláus Póntifex\n\nTransit ad cœli curiam,\nUt apud Deum ópifex\nNobis implóret véniam.\n\nPOSCENTES ejus mérita,\nSalutis dona réferunt :\nMorte przevénti subita\nAd vita portum rédeunt.\n\nCuJUs ad tactum ánnuli,\nMorbi fugántur turgidi :\nAd locum sancti tumuli\nMulti curántur lánguidi.\n\nSuRDiS auditus rédditur,\nClaudis gressus offícium :\nMutórum lingua sólvitur :\nEt fugátur daemónium.\n\nEnco, felix Cracóvia,\nSacro dotáta córpore,\nDeum, qui fecit ómnia,\nBénedic omni témpore.\n\n, S. STANISLAI.\n\nSiT Trinitáti glória,\n\nLaus, honor, jubilátio :\n\nDe Mártyris victória\n\nSit nobis exultátio. Amen,\n\nTemp. Pasch. Quaesumus Au.\nctor ómnium. etc.\n\nIN NOCTURNO.\nEx Epístola B. Pauli Apóstoli\n.ad Hebraeos,\n\nLectio j. Cap. 5.\n\nQus Póntifex ex homíni.\nbus assumptus, pro homí-\n\nnibus constituitur in iis, quæ\nsunt ad Deum, ut ófferat dona\net sacrifícia pro peccátis; qui\ncondolére possit iis, qui ignórant et errant, quóniam et ipse\ncircumdatus est infirmitáte; et\nproptérea debet quemádmodum pro pópulo, ita étiam\npro semetípso offérre pro peccátis. Nec quisquam sumit sibi honórem, sed qui vocátur a\nDeo, tanquam Aaron. Sic et\nChristus non semetípsum clarificávit, ut Póntifex fíeret : sed\nqui locutus est ad eum : Filius\nmeus es tu, ego hódie génui tc.\n\nIn Pretiósa Evang. Ego sum\nPastor bonus,utin Dom. j. post\nOct. Paschae.",
+ "chars": 1553,
+ "word_count": 242,
+ "mean_conf": 89.82,
+ "weak_pct": 5.79,
+ "weak_words": [
+  [
+   0.0,
+   "ie)"
+  ],
+  [
+   56.2,
+   "árguit."
+  ],
+  [
+   66.0,
+   "ceesus"
+  ],
+  [
+   47.8,
+   "méruit."
+  ],
+  [
+   44.7,
+   "vita"
+  ],
+  [
+   50.8,
+   "daemónium."
+  ],
+  [
+   45.9,
+   "—————"
+  ],
+  [
+   43.1,
+   ","
+  ],
+  [
+   0.0,
+   "Quaesumus"
+  ],
+  [
+   18.1,
+   "Hebraeos,"
+  ],
+  [
+   0.0,
+   "Qus"
+  ],
+  [
+   46.0,
+   "homíni."
+  ],
+  [
+   46.6,
+   "infirmitáte;"
+  ],
+  [
+   24.8,
+   "eum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.18
+}

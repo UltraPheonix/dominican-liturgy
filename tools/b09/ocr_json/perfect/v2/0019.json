@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 19,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "TABULA PASCHALIS\n\nPascha. Ascensio. | Pentecos!\n\n22 Martii |30 Aprilis | 10 Maii\n29 Martii | 7 Maii 17 Maii\n\n5 Aprilis | 14 Maii 24 Maii\n12 Aprilis | 21 Maii 31 Maii\n19 Aprilis |28 Maii 7 Junii\n\n23 Martii ] Maii 11 Maii\n30 Martii 8 Maii 18 Maii\n\n6 Aprilis | 15 Maii 25 Maii\n13 Aprilis | 22 Maii 1 Junii\n20 Aprilis |?9 Maii 8 Junii\n\n24 Martii 2 Maii 12 Maii\n3l Martii | 9 Maii 19 Maii\n\n7 Aprilis | 16 Maii 26 Maii\n14 Aprilis |23 Maii 2 Junii\n21 Aprilis |30 Maii 9 Junii\n\n25 Martii | 3 Maii 13 Maii\n] Aprilis | 10 Maii 20 Maii\n8 Aprilis |17 Maii 27 Maii\n\n15 Aprilis |24 Maii 3 Junii\n\n?2 Aprilis |31 Maii 10 Junii\n\n26 Martii | 4 Maii 14 Maii\n2 Aprilis |11 Maii 2] Maii\n9 Aprilis | 18 Maii 28 Maii\n\n16 Aprilis |?5 Maii * Junii\n\n23 Aprilis | 1 Junii 11 Junii\n\n27 Martii | 5 Maii 15 Maii\n\n3 Aprilis | 12 Maii 22 Maii\n10 Aprilis | 19 Maii 20 Maii\n17 Aprilis |26 Maii 5 Junii\n24 Aprilis | 2 Junii 12 Junii\n\n28 Martii | 6 Maii 16 Maii\n\n1 Aprilis | 13 Maii 23 Maii\n11 Aprilis |20 Maii 30 Maii\n18 Aprilis |27 Maii 6 Junii\n75 Aprilis | 3 Junii 13 Junii\nxvi].\n. NOVA REFORMATA.\n\ne\n. Corpus | ?& | , Dominica\nChristi. | g,;| j. Adventus.\n\neo\n\nao\n21 Maii 26 |29 Novembris\n28 Maii 25 129\n\n4 Junii 24 |29\n11 Junii 23 |99\n\nl8Juni | 22 |99\n22 Maii 96 |30 Novembris\n29 Maii 25 |30\n\n5 Junii 24 |30\n12 Junii 23 |30\n19 Junii 22 |30\n\n23 Maii 26 | 1 Decembris\n30 Maii 95 | 1\n\n6 Junii 21 1\n13 Junii 23 | 1\n20 Junii 92 | 1\n24 Maii 26 | 2 Decembris\n31 Maii 05 | 2\n7 Junii 3 |?\n14 Junii 93 | 2\n2] Junii 22 | 9\n25 Maii 26 | 3 Decembris\n1 Junii 35 |.8\n\n8 Junii 24 | 3\n15 Junii 233 | 3\n\n22 Junii 221 3\n26 Maii 25 |27 Novembris\n\n2 Junii 24 |27\n9 Junii 23 [97\n16 Junii 22 |27\n23 Junii 2] |27\n\n27 Maii 25 (28 Novembris\n3 Junii 24 |98\n\n10 Junii 23 |?S8\n\n17 Junii 22 |28\n\n24 Junii 2] |28",
+ "chars": 1750,
+ "word_count": 414,
+ "mean_conf": 89.94,
+ "weak_pct": 8.21,
+ "weak_words": [
+  [
+   67.8,
+   "|"
+  ],
+  [
+   67.8,
+   "10"
+  ],
+  [
+   57.0,
+   "|"
+  ],
+  [
+   57.0,
+   "21"
+  ],
+  [
+   62.4,
+   "1"
+  ],
+  [
+   31.7,
+   "|"
+  ],
+  [
+   31.7,
+   "16"
+  ],
+  [
+   69.0,
+   "21"
+  ],
+  [
+   65.3,
+   "|"
+  ],
+  [
+   65.3,
+   "10"
+  ],
+  [
+   67.1,
+   "20"
+  ],
+  [
+   35.4,
+   "|"
+  ],
+  [
+   35.4,
+   "13"
+  ],
+  [
+   57.1,
+   "23"
+  ],
+  [
+   60.2,
+   "|20"
+  ],
+  [
+   69.1,
+   "75"
+  ],
+  [
+   29.9,
+   "xvi]."
+  ],
+  [
+   48.3,
+   "|."
+  ],
+  [
+   35.7,
+   "|."
+  ],
+  [
+   19.6,
+   "?&"
+  ],
+  [
+   19.6,
+   "|"
+  ],
+  [
+   27.9,
+   "28"
+  ],
+  [
+   41.5,
+   "l8Juni"
+  ],
+  [
+   55.3,
+   "1"
+  ],
+  [
+   64.3,
+   "3"
+  ],
+  [
+   52.9,
+   "93"
+  ],
+  [
+   60.5,
+   "|"
+  ],
+  [
+   54.2,
+   "2"
+  ],
+  [
+   56.5,
+   "24"
+  ],
+  [
+   65.7,
+   "233"
+  ],
+  [
+   41.4,
+   "(28"
+  ],
+  [
+   51.3,
+   "|98"
+  ],
+  [
+   36.4,
+   "|?S8"
+  ],
+  [
+   64.9,
+   "2]"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.62
+}

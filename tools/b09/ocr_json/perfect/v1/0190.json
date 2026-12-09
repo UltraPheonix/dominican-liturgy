@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 190,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "Io4 FERIA SEXTA .\n\nNihilprofíciet inimícus in eo,*\net fílius iniquitátis non appónet\nnocére ei.\n\nEt concídam a fácie ipsius\ninimícos ejus : * et odiéntes\neum in fugam convértam.\n\nEt véritas mea, et misericórdia mea cum ipso : * et in\nnómine meo exaltábitur cornu\nejus.\n\nEt ponam in mari manum\nejus : * et in fluminibus déxteram ejus.\n\nIpse invocábit me : Pater\nmeus es tu : * Deus meus, et\nsuscéptor salutis mec.\n\nEt ego primogénitum ponam\nillum * excélsum prc régibus\nterrae.\n\nIn ætérnum servábo illi misericórdiam meam : * et testaméntum meum fidéle ipsi.\n\nEt ponam in sæculum sæculi\nsemen ejus, * et thronum ejus\nsicut dies cæli.\n\nSi autem derelíquerint fílii\nejus legem meam : * et in\njudíciis meis non ambuláverint :\n\nSi justítias meas profanáverint : * et mandáta mea non\ncustodíerint :\n\nVisitábo in virga iniquitátes\neórum : * et in verbéribus peccáta eórum.\n\nMisericórdiam autem meam\nnon dispérgam ab eo : *\nneque nocébo in  veritáte\nmea :\n\nNeque profanábo testaméntum meum : * et quæ procédunt de lábiis meis non fàciam írrita.\n\nSemel jurávi in sancto meo, *\nSi David méntiar : * Semen\nejus in ætérnum manébit.\n\nEt thronus ejus sicut sol in\nconspéctu meo, * et sicut luna ,\nAD MATUTINUM.\n\nperfécta in ctérnum : * q\ntestis in ccelo fidélis.\n\nTu vero repulísti et despe.\nxísti : * distulísti Christum\ntuum.\n\nEvertísti testaméntum servi\ntui : * profanásti in terra San.\nctuárium ejus.\n\nDestruxisti — omnes Sepes\nejus : * posuisti firmaméntum\nejus formídinem.\n\nDiripuérunt eumomnes trans.\neuntes viam : * factus est oppróbrium vicínis suis.\n\nExaltásti  déxteram  doepri\nméntium eum : * Letificásti\nomnes inimícos ejus.\n\nAvertísti adjutórium gládii\nejus : * et non es auxiliátus ei\nin bello.\n\nDestruxísti eum ab emundatióne : * et sedem ejus in terram collisísti.\n\nMinorásti dies témporis ejus:*\nperfudisti eum confusióne.\n\nUsquequo Dómine avértis in\nfinem :* exardéscet sicut ignis\nira tua?\n\nMemoráre quæ mea substántia : * numquid enim vane\nconstituisti omnes fílios hóminum?\n\nQuis est homo, qui vivet, et\nnon vidébit mortem : * éruet\nánimam suam de manu ínferi?\nUbi sunt misericórdice tu&\nantiqua Dómine, * sicut jurásti David in veritáte tua?\nMemor esto Dómineoppróbrii\nservórum tuórum * (quod contínui in sinu meo) multárum\ngéntium. B\nQuod exprobravérunt inimici\ntui Dómine, * quod exprobravérunt commutatiónem Christi\ntui.\n\nBenedíctus Dóminus in ætérnum : * fiat, fiat.\n\n— Á'3 —MÀ—— à",
+ "chars": 2394,
+ "word_count": 425,
+ "mean_conf": 89.43,
+ "weak_pct": 7.76,
+ "weak_words": [
+  [
+   10.9,
+   "mec."
+  ],
+  [
+   51.5,
+   "prc"
+  ],
+  [
+   42.3,
+   "zetérnum"
+  ],
+  [
+   67.7,
+   "szeculum"
+  ],
+  [
+   66.5,
+   "szeculi"
+  ],
+  [
+   57.7,
+   "justítias"
+  ],
+  [
+   66.1,
+   "custodíerint"
+  ],
+  [
+   35.5,
+   "quae"
+  ],
+  [
+   43.1,
+   "€"
+  ],
+  [
+   63.8,
+   "manébit."
+  ],
+  [
+   59.3,
+   "€"
+  ],
+  [
+   23.7,
+   "ctérnum"
+  ],
+  [
+   63.6,
+   ":"
+  ],
+  [
+   63.6,
+   "*"
+  ],
+  [
+   65.4,
+   "fidélis."
+  ],
+  [
+   57.9,
+   "|"
+  ],
+  [
+   20.8,
+   "servi"
+  ],
+  [
+   34.9,
+   "—"
+  ],
+  [
+   27.9,
+   "posuisti"
+  ],
+  [
+   32.1,
+   "trans."
+  ],
+  [
+   40.8,
+   "Exaltásti"
+  ],
+  [
+   40.8,
+   " déxteram"
+  ],
+  [
+   43.6,
+   " doepri"
+  ],
+  [
+   68.1,
+   "Letificásti"
+  ],
+  [
+   48.8,
+   "constituisti"
+  ],
+  [
+   10.4,
+   "misericórdice"
+  ],
+  [
+   38.5,
+   "tu&"
+  ],
+  [
+   60.0,
+   "tínui"
+  ],
+  [
+   57.1,
+   "zetér-"
+  ],
+  [
+   35.7,
+   "—"
+  ],
+  [
+   51.8,
+   "Á'3"
+  ],
+  [
+   29.2,
+   "—MÀ——"
+  ],
+  [
+   43.1,
+   "à"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.22
+}

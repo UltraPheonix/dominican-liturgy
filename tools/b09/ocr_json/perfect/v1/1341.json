@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1341,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "Eo m\nCOMMUNE AP\n\nVeniéntes autem vénient cum\nexsultatióne, * portántes manipulos suos.\n\nPsalmus 138.\n\nDomine probásti me, et co-\n\ngnovisti me : * tu cognovisti sessiónem meam, et resurrectiónem meam :\n\nIntellexisti cogitatiónes meas\nde longe : * sémitam meam, et\nfunículum meum investigásti.\n\nEt omnes vias meas prævidisti : * quia non est sermo in\nlingua mea.\n\nEcce Dómine tu cognovisti\nómnia novíssima, et antiqua :*\ntu formásti me, et posuísti su-\n\nr me manum tuam.\n\nMirábilis facta est sciéntia\ntua ex me : * confortáta est, et\nnon pótero ad eam.\n\nQuo ibo a spiritu tuo? * et\nquo a fácie tua fugiam?\n\nSi ascéndero in calum, tu\nillic es : * si descéndero in inférnum, ades.\n\nSi sumpsero pennas meas diluculo, * et habitávero in extrémis maris :\n\nEtenim illuc manus tua deducet me : * et tenébit me déxtera tua.\n\nEt dixi : Fórsitan ténebræ\nconculcábunt me : * et nox\nilluminátio mea in deliciis\nmeis.\n\nQuia ténebræ non obscurabuntur a te, et nox sicut dies\nilluminábitur : * sicut ténebræ\nejus, ita et lumen ejus.\n\nQuia tu  possedísti renes\nmeos : * suscepísti me de utero matris meæ.\n\nConfitébor tibi quia terribiliter magnificátus es : * mirabília ópera tua, et ánima mea\n\ncognóscit nimis.\n^\"OSTOLORUM. 3 9*\n\nNon est occultátum os meum\na te, quod fecisti in occulto : *\net substántia mea in inferióribus terrae.\n\nImperféctum meum vidérunt\nóculi tui, * et in libro tuo omnes scribéntur : * dies formabuntur, et nemo in eis.\n\nMihi autem nimis honorificáti\nsunt amíci tui Deus : * nimis\nconfortátus est principátus eórum.\n\nDinumerábo eos, et super\narénam multiplicabuntur : *\nexsurréxi, et adhuc sum tecum.\n\nSi occíderis Deus peccatóres : * viri sánguinum declináte a me :\n\nQuia dícitis in cogitatióne : *\naccipient in vanitáte civitátes\ntuas.\n\nNonne qui odérunt te Dómine\nóderam : * et super inimícos\ntuos tabescébam ?\n\nPerfécto ódio óderam illos : *\net inimíci facti sunt mihi.\n\nProba me Deus, et scito cor\nmeum : * intérroga me, et\ncognósce sémitas meas.\n\nEt vide, si via iniquitátis in\nme est : * et deduc me in via\naetérna.\n\nAna. Hoc est pracéptum\nmeum, ut diligátis ínvicem,\nsicut diléxi vos.\n\nCapitulum Jam non estis hóspites. et Hymnus Exsultet\ncœlum láudibus., ut in j. Vesperis, pag. 26*. vi\n\n. In omnem terram exivit\nsonus eórum. Ey. Et in fines\norbis terre verba eórum.\n\nAd Magnificat Ana. In regeneratióne, cum séderit Fílius\nhóminis in sede majestátis suæ,\nsedébitis et vos, judicántes\n\nduódecim tribus Israel, dicit\n\nDóminus.",
+ "chars": 2441,
+ "word_count": 446,
+ "mean_conf": 90.64,
+ "weak_pct": 5.83,
+ "weak_words": [
+  [
+   14.3,
+   "Eo"
+  ],
+  [
+   56.4,
+   "m"
+  ],
+  [
+   43.7,
+   "gnovisti"
+  ],
+  [
+   9.2,
+   "antiqua"
+  ],
+  [
+   56.0,
+   "r"
+  ],
+  [
+   56.0,
+   "me"
+  ],
+  [
+   67.0,
+   "spiritu"
+  ],
+  [
+   66.4,
+   "calum,"
+  ],
+  [
+   7.4,
+   "deliciis"
+  ],
+  [
+   23.3,
+   "ténebree"
+  ],
+  [
+   56.5,
+   "mirabí-"
+  ],
+  [
+   49.5,
+   "^\"OSTOLORUM."
+  ],
+  [
+   59.7,
+   "9*"
+  ],
+  [
+   25.5,
+   "occulto"
+  ],
+  [
+   0.0,
+   "terrae."
+  ],
+  [
+   55.4,
+   "óculi"
+  ],
+  [
+   60.0,
+   "€"
+  ],
+  [
+   39.1,
+   "accipient"
+  ],
+  [
+   56.5,
+   ":"
+  ],
+  [
+   42.7,
+   "aetérna."
+  ],
+  [
+   62.3,
+   "pag."
+  ],
+  [
+   62.3,
+   "26*."
+  ],
+  [
+   49.6,
+   "vi"
+  ],
+  [
+   49.5,
+   "Ey."
+  ],
+  [
+   14.2,
+   "terre"
+  ],
+  [
+   67.5,
+   "Ana."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

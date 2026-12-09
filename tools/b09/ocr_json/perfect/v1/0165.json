@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 165,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 190.0,
+ "text": "FERIA QUARTA 4\n\nigne nos examinásti, sicut exa- | :\nminátur argéntum. '\n\nInduxisti nos in láqueum, *\nposuisti tribulatiónes in dorso | t\nnostro : * imposuísti hómines| «\nsuper cápita nostra.\n'(fransivimus per ignem et\naquam : * et eduxísti nos in\nrefrigérium.\nIntroíibo in domum tuam in\nholocáustis : * reddam tibi vota |.\nmea, qua distinxérunt lábia\nmea.\n\nEt locutum est os meum, * in\ntribulatióne mea.\n\nHolocáusta medulláta ófferam tibi cum incénso arietum : * ófferam tibi boves cum\nhircis.\n\nVeníte, audite, et narrábo,\nomnes qui timétis Deum, *\nquanta fecit ánimae meæ.\n\nAd ipsum ore meo clamávi, * et exaltávi sub lingua\nmea.\n\nIniquitátem si aspéxi in corde\nmeo, * non exáudiet Dóminus.\n\nProptérea exaudívit Deus, *\net atténdit voci deprecatiónis\nmeæ.\n\nBenedíctus Deus, * qui non\namóvit oratiónem meam, et\nmiscricórdiam suam a me.\n\nPsalmus 67.\nTotukene Deus, et dissipéntur inimíci ejus, * et fugiant qui odérunt eum, a fácie\nejus.\n\nSicut déficit fumus, deficiant : * sicut fluit cera a fácie\nignis, sic péreant peccatóres a\nfacie Dei. '\n\nEt justi epuléntur, et exsultent in conspéctu Dei : * et delecténtur in letitia. 1\n\nCantáte Deo, psalmum dicite\nnómini ejus : * iter fácite ei, qui\n\nascéndit super occásum : * Dóminvs nomen illi.\n\nExsultáte in conspéctu ejus, *\nturbabuntur a fácie ejus, patris\norphanórum, et judicis viduárum.\n\nDeus in loco sancto suo : *\nDeus qui inhabitáre facit unius\nmoris in domo :\n\nQui educit vinctos in fortitudine, * similiter eos, qui exásperant, qui hábitant in sepulcris.\n\nDeus cum egrederéris in conspéctu pópuli tui, * cum pertransires in desérto :\n\nTerra mota est, étenim cæli\ndistillavérunt a fácie Dci Sinai, * a fácie Dei Israel.\n\nPluviam voluntáriam segregábis Deus hereditáti tuæ : et\ninfirmáta est, * tu vero perfecísti eam.\n\nAnimália tua habitábunt in\nea : * parásti in dulcédine tua\npáuperi, Deus.\n\nDóminus dabit verbum evangelizántibus, * virtute multa.\n\nRex virtutum dilécti dilécti: *\net speciéi domus divídere spólia.\n\nSi dormiátis inter médios\ncleros, pennae columbæ deargentátæ, * et posterióra dorsi\nejus in pallóre auri.\n\nDum discérnit caeléstis reges\n\nsuper eam, nive dealbabuntur\nin Selmon : * mons Dei, mons\npinguis. !\n\nMons coagulátus, mons ptnguis : * ut quid suspicámin\n\nmontes coagulátos? ,\n\nMons, in quo beneplácitum\n\n.|est Deo habitáre in eo : * ét-\n.lenim Dóminus habitábit in\nfinem. \"\n\n.| Currus Dei decem millibus\nultiplex, míllia lætántium\n\n—",
+ "chars": 2413,
+ "word_count": 430,
+ "mean_conf": 89.98,
+ "weak_pct": 5.81,
+ "weak_words": [
+  [
+   10.1,
+   "'"
+  ],
+  [
+   3.7,
+   "posuisti"
+  ],
+  [
+   58.2,
+   "imposuísti"
+  ],
+  [
+   64.3,
+   "hómines|"
+  ],
+  [
+   64.3,
+   "«"
+  ],
+  [
+   41.2,
+   "'(fransivimus"
+  ],
+  [
+   61.9,
+   "|."
+  ],
+  [
+   63.7,
+   "me:e."
+  ],
+  [
+   0.0,
+   "Totukene"
+  ],
+  [
+   62.4,
+   ":"
+  ],
+  [
+   62.4,
+   "*"
+  ],
+  [
+   54.5,
+   "facie"
+  ],
+  [
+   0.0,
+   "letitia."
+  ],
+  [
+   49.0,
+   "1"
+  ],
+  [
+   40.5,
+   "dicite"
+  ],
+  [
+   63.8,
+   "pülcris."
+  ],
+  [
+   57.1,
+   "Dci"
+  ],
+  [
+   51.7,
+   "caeléstis"
+  ],
+  [
+   28.2,
+   "!"
+  ],
+  [
+   59.9,
+   "ptn-"
+  ],
+  [
+   59.7,
+   "suspicámin"
+  ],
+  [
+   41.1,
+   ","
+  ],
+  [
+   41.3,
+   ".lenim"
+  ],
+  [
+   45.4,
+   "|"
+  ],
+  [
+   30.5,
+   "ültiplex,"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

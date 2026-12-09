@@ -1,0 +1,72 @@
+{
+ "volume": 1,
+ "pdf_page": 209,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 166.0,
+ "text": "SABBATO AI\n\n—\n\nVidit Dóminus, et ad iracundiam concitátus est : * quia\nprovocavérunt eum fílii sui et\nfiliae.\n\nEt ait : * Abscóndam fáciem\nmeam ab eis, * et considerábo\nnovissima eórum :\n\nGenerátio enim pervérsa est,* |.\net infidéles filii.\nIpsi me provocavérunt in eo,\nqui non erat Deus, * et irrita-\n\nvérunt in vanitátibus suis :\n\nEt ego provocábo eos in eo,\nqui non est pópulus, * et in\ngente stulta irritábo illos.\n\nIgnis succénsus est in furóre\nmeo, * et ardébit usque ad in- |.\nférni novissima :\n\nDevorabitque terram  cum|\ngérmine suo, * et móntium fun- |:\ndaménta comburet.\n\nCongregábo super eos mala, *\net sagíttas meas complébo in |.\neis.\n\nConsuméntur fame, * et de- |.\nvorábunt eos aves morsu amaríssimo : :\n\nDentes bestiárum immiíttam |.\nin eos, * cum furóre trahéntium super terram, atque ser-\npéntium. * T:\n, Foris vastábit eos gládius, et |:\nintus pavor, * jávenem simul\nac vírginem, lacténtem cum\nhómine sene.\n\nDixi : Ubinam sunt? * cessár* fáciam ex homínibus memóriam eórum.\n\nSed propter iram inimicórum\ndístuli : * ne forte superbirent\nhostes eórum,\n\nEt dícerent : Manus nostra\n*xcélsa, et non Dóminus, * feCit hæc ómnia.\n\nGens absque consilio est, et\nsine prudéntia. * Utinam sáperent, et intelligerent, ac novíssima providérent.\n\nM\n\nQuómodo persequátur unus\nmille, * et duo fugent decem\nmíllia?\n\nNonne ídeo, quia Deus suus\nvéndidit eos, * et Dóminus conclusit illos?\n\nNon enim est Deus noster ut\ndii eórum : * et inimíci nostri\nsunt judices.\n\nDe vínea Sodomórum, vínea\neórum, * et de suburbánis Gomórrhæ :\n\nUva eórum uva fellis, * et botri amaríssimi.\n\nFel dracónum vinumeórum, *\net venénum áspidum insanábile.\n\nNonnehzec cóndita sunt apud\nme, * et signáta in thesáuris\nmeis?\n\nMea est ultio, et ego retribuam in témpore, * ut labátur\npes eórum :\n\nJuxta est dies perditiónis, * et\nadésse festinant témpora.\n\nJudicábit Dóminus pópulum\nsuum, * et in servis suis miserébitur :\n\nVidébit quod infirmáta sit\nmanus, * et clausi quoque defecérunt, * residuique consumpti\nsunt.\n\nEt dicet : Ubi sunt dii eórum, *\nin quibus habébant fiduciam?\n\nDe quorum víctimis comedébant ádipes, * et bibébant vinum libáminum :\n\nSurgant, etopituléntur vobis,*\net in necessitáte vos prótegant.\n\nVidéte quod ego sim solus, *\net non sit álius Deus praeter me:\nEgo occidam, et ego vivere\nfáciam : * percutiam, et ego sanábo, * et non est qui de manu mea possit eruere.\n\nLevábo ad caelum manum\nmeam, et dicam : * Vivo ego\nin ætérnum.",
+ "chars": 2422,
+ "word_count": 445,
+ "mean_conf": 91.29,
+ "weak_pct": 3.15,
+ "weak_words": [
+  [
+   39.7,
+   "—"
+  ],
+  [
+   21.4,
+   "filii."
+  ],
+  [
+   68.3,
+   " cum|"
+  ],
+  [
+   39.6,
+   ":"
+  ],
+  [
+   65.8,
+   ","
+  ],
+  [
+   57.6,
+   "jávenem"
+  ],
+  [
+   51.5,
+   "superbirent"
+  ],
+  [
+   49.7,
+   "consilio"
+  ],
+  [
+   13.8,
+   "sima"
+  ],
+  [
+   2.3,
+   "M"
+  ],
+  [
+   63.7,
+   "jüdices."
+  ],
+  [
+   54.4,
+   "residuique"
+  ],
+  [
+   17.9,
+   "percütiam,"
+  ],
+  [
+   61.2,
+   "erüere."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.14
+}

@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 1443,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "OFFICIUM S. P.\n\nMENSE APRILI.\n\n(Ex Theodorico de A poldia.\nLib. 4. cap. 2.)\nLectio iij.\n\nA Ordinem suum prudéntia\nE ac pietáte moderabátur\nbeátus Domínicus, ut in ejus\nregimine quid mirári plus déceat, ignorétur : an religiósæ\nstudium observántiae, an mansuetudinis et humanitátis officium. Sic étenim zelo justitiae\nin delinquéntium vítia eréctus\nerat, ut se iisdem pietáte et\nhumanitáte sócium exhibéret.\nUbi fratrem delícto praeoccupátum cérneret; ne ejus ánimum subita correptióne frángeret, rem tácitus dissimulábat, donec data opportunitáte\ndignósceret, quiéto tranquillóque ánimo sustinéndam a delinquénte poeniténtiam. Quo:\ntidie, ut fieri cómmode póterat, singulárem ad fratres conciónem habébat, qua eos ad\nreligiósae vitæ studium efformáret, Si quos vero maestos et\nafllictos animadvérteret, sic\ntotis viscéribus condolébat, ut\nmaerórem tanto pietátis afféctu deliníret.\n\nMENSE MAIO.\n(Ex Theodorico de Apoldia.\nLib. 4. cap. 4.)\nLectio iij.\n\nACRAs ad pópulum conciónes vir Dei Domínicus crébrius habébat, in quibus apostólico zelo mirífice ferebátur.\nSermo ejus ignítus et éfficax,\nac sæpe profluéntibus ubértim\nlácrimis intermístus : qui ánimos durissimos licet ac rigentes ad poeniténtiam emolliret,\net ad pietátem inflammáret.\nN.. DOMINICI, 137*\n\nSalutem  animárum, præcipuum sibi suóque Ordini scopum przefixit : ob idque fratres assidue hortabátur, ut\nevangélicæ prædicatióni totis\nvíribus incumberent; atque in\nhunc finem, sepósitis profanárum scientiárum institutiónibus, sacrárum præsértim Scripturárum lectióni se darent.\nIs vero Matthei Evangélium,\nac divi Pauli Epístolas, quas\npene ex íntegro meméria tenébat, ut individuos viárum\ncómites ubique circumferébat.\n\nMENSE JUNIO.\n\n(Ex Theodorico de Apoldia.\nLib. 4. cap. 3.)\nLectio iij.\n\nRus observántia tenacíssimus custos beátus\nDominicus, nihil unquam per\nitinera, quæ ad muneris apostólici partes obeundas frequénter agébat, ex monásticæ\nlegis præscrípto remísit. Missæ sacrificium data templi cópia quotidie offerébat, ac inter\nmédia sacra conciónem habébat. Divinum Offícium de noctc páriter, ac de die statis\nhoris recitábat : siléntii legem\nindícto témpore  obsérvans,\nsóciiss procul a se dimissis,\nmentem piis de Christo Salvatóre meditatiónibus alébat.\nPáleis, ac saepius nuda cubabat humo : stata Ordinis jejunia nec fessus itinere, nec\nmorbo deténtus, solvébat : ad\nhospítia divertébat eo lætior,\nquo durius excipiebátur : suósque sepius hóspites haeresi\ndeténtos, nuntiáto salutis verbo, pascébat spíritu, in carne\n\npascéndus.",
+ "chars": 2506,
+ "word_count": 386,
+ "mean_conf": 89.37,
+ "weak_pct": 7.51,
+ "weak_words": [
+  [
+   65.6,
+   "P."
+  ],
+  [
+   41.4,
+   "A"
+  ],
+  [
+   41.4,
+   "poldia."
+  ],
+  [
+   42.4,
+   "regimine"
+  ],
+  [
+   22.2,
+   "humanitátis"
+  ],
+  [
+   11.2,
+   "justitiae"
+  ],
+  [
+   52.0,
+   "linquénte"
+  ],
+  [
+   36.4,
+   "vitee"
+  ],
+  [
+   57.3,
+   "afllictos"
+  ],
+  [
+   61.1,
+   "maerórem"
+  ],
+  [
+   66.6,
+   "pietátis"
+  ],
+  [
+   41.4,
+   "szepe"
+  ],
+  [
+   59.2,
+   "|"
+  ],
+  [
+   69.4,
+   "N.."
+  ],
+  [
+   57.0,
+   "Salütem"
+  ],
+  [
+   18.9,
+   "przeci-"
+  ],
+  [
+   62.5,
+   "przedicatióni"
+  ],
+  [
+   56.8,
+   "Matthei"
+  ],
+  [
+   37.3,
+   "meméria"
+  ],
+  [
+   52.7,
+   "te-"
+  ],
+  [
+   10.5,
+   "individuos"
+  ],
+  [
+   32.0,
+   "ubique"
+  ],
+  [
+   47.0,
+   "Rus"
+  ],
+  [
+   48.9,
+   "observántia"
+  ],
+  [
+   37.9,
+   "sze"
+  ],
+  [
+   8.9,
+   "Divinum"
+  ],
+  [
+   65.9,
+   "sóciiss"
+  ],
+  [
+   12.0,
+   "saepius"
+  ],
+  [
+   53.2,
+   "cuba-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}

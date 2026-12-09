@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 535,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "NM nnnc\nFERIA VI. IN -\n\n(Qu timétis Dóminum lau-\n\"ie cum : * univérsum semen\nacob glorificáte eum :\nTimeat eum omne Semen\nBrel ; * quóniam non spre-|\nvit, reque despexit deprecatió-\nnem pàuperis : —\n\nNec avértit fáciem suam a|\nme;* et cum clamárem ad\neum exaudivit me.\n\nApud te laus mea in ecclésia\nmagna : * vota mea reddam\nin conspéctu timéntium eum.\n\nEdent páuperes, et saturabuntur : * et laudábunt Dóminim qui requirunt eum : * vivent corda eórum in saeculum\nseculi.\n\nReminiscéntur et converténtr ad Dóminum * univérsi\n' fines terrae :\n\n; Et adorábunt in conspéctu\ntus * univérse familiae génturi,\n\nQuóniam Dómini est regnum : * et ipse dominábitur\ngentium,\n\nManducavérunt et adoravénint omnes pingues terræ : * in\n'tonspéctu ejus cadent omnes\nqui descéndunt in terram.\n\nEt ánima mea illi vivet : * et\n*meén meum sérviet ipsi.\n\nAnnuntiábitur Dómino genelátio ventura : * et annuntiàbunt cæli justitiam ejus pópuo qui nascétur, quem fecit\n\nminus,\n\nAna. Divisérunt sibi vestiWénta mea, et super vestem\nmeam misérunt sortem.\n\nPsalmus 26.\n\nOMINUS illuminátio mea,\n\net salus mea, * quem tinébo? 1^4\n\nDéminus — protéctor  vitæ\nCR, a quo trepidábo?\n\n—À\n\nDum apprópiant super me\nnocéntes, * ut edant carnes\nmeas :\n\nQui tríbulant me inimici -\nmei, * ipsi infirmáti sunt et\ncecidérunt.\n\nSi consistant advérsum me\ncastra,* non timébit cor meum.\n\nSi exsurgat advérsum me\npraelium, * in hoc ego sperábo.\nUnam pétii a Dómino, hanc\nrequiram, * ut inhábitem in\ndomo Dómini ómnibus diébus\nvite meae :\n\nUt vídeam voluptátem Dómini, * et visitem templum\nejus.\n\nQuóniam abscóndit me in\ntabernáculo suo : * in die malórum protéxit me in abscóndito tabernáculi sui.\n\nIn petra exaltávit me : * et\nnunc exaltávit caput meum\nsuper inimícos meos.\n\nCircuívi, et immolávi in tabernáculo ejus hóstiam vociferatiónis : * cantábo, et psal-\n\nm mum dicam Dómino.\n\nExáudi | Dómine — vocem\nmeam, qua clamávi ad te : *\nmiserére mei, et exáudi me.\n\nTibi dixit cor meum, * exquisivit te fácies mea : * fáciem tuam Dómine requiram.\n\nNe avértas fáciem tuam a\nme : * ne declines in ira a\nservo tuo.\n\nAdjutor meus esto : * ne derelínquas me, neque despicias\nme Deus salutáris meus.\n\nQuóniam pater meus, et mater mea dereliquérunt me : *\nDóminus autem assumpsit\nme. : MSN\nLegem pone mihi Dómine in\nvia tua : * et dírige me In Semitam rectam propter mimlcos meos.\n\n—",
+ "chars": 2327,
+ "word_count": 441,
+ "mean_conf": 85.95,
+ "weak_pct": 12.7,
+ "weak_words": [
+  [
+   11.1,
+   "NM"
+  ],
+  [
+   14.6,
+   "nnnc"
+  ],
+  [
+   53.8,
+   "-"
+  ],
+  [
+   57.7,
+   "(Qu"
+  ],
+  [
+   65.9,
+   "\"ie"
+  ],
+  [
+   50.4,
+   "|"
+  ],
+  [
+   58.3,
+   "omne"
+  ],
+  [
+   44.9,
+   "Semen"
+  ],
+  [
+   33.8,
+   "Brel"
+  ],
+  [
+   67.6,
+   "spre-|"
+  ],
+  [
+   40.9,
+   "pàuperis"
+  ],
+  [
+   14.9,
+   ":"
+  ],
+  [
+   14.9,
+   "—"
+  ],
+  [
+   19.4,
+   "a|"
+  ],
+  [
+   52.2,
+   "me;*"
+  ],
+  [
+   53.1,
+   "eum"
+  ],
+  [
+   62.8,
+   "magna"
+  ],
+  [
+   64.1,
+   "büntur"
+  ],
+  [
+   7.5,
+   "'"
+  ],
+  [
+   68.8,
+   "Et"
+  ],
+  [
+   60.3,
+   "adorábunt"
+  ],
+  [
+   64.0,
+   "tus"
+  ],
+  [
+   68.8,
+   "*"
+  ],
+  [
+   1.4,
+   "familiae"
+  ],
+  [
+   35.0,
+   "turi,"
+  ],
+  [
+   45.4,
+   "gentium,"
+  ],
+  [
+   48.0,
+   "'tonspéctu"
+  ],
+  [
+   62.4,
+   "*meén"
+  ],
+  [
+   38.2,
+   "látio"
+  ],
+  [
+   64.8,
+   "justitiam"
+  ],
+  [
+   62.4,
+   "puo"
+  ],
+  [
+   42.6,
+   "Wénta"
+  ],
+  [
+   0.0,
+   "nébo?"
+  ],
+  [
+   11.8,
+   "—"
+  ],
+  [
+   54.2,
+   "protéctor"
+  ],
+  [
+   54.2,
+   " vitze"
+  ],
+  [
+   0.0,
+   "CR,"
+  ],
+  [
+   63.5,
+   "a"
+  ],
+  [
+   66.7,
+   "—À"
+  ],
+  [
+   14.8,
+   "PRA,"
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.2
+}

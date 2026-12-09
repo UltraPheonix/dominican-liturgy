@@ -1,0 +1,88 @@
+{
+ "volume": 1,
+ "pdf_page": 314,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 193.0,
+ "text": "228 IN CIRCUMCIS\n\nMemoriadeOctavis S.Stephani, S. Joannis et SS. Innocentium, ut pag. 225. notatum est.\n\nMemoria vero de Dominica\nreservetur in crastinum, et\nfiat in Laudibus S. Silvestri\npost Memorias de Sanctis.\n\nAD PRETIOSA.\nEvangelium.\nSecundum Lucam. Cap. 2.\n\nN illo témpore : Pastóres loI quebántur ad ínvicem :\nTranseámus usque Béthlehem,\net videámus hoc verbum quod\nfactum est, quod Dóminus\nosténdit nobis. Tu autem Dó-\n\nmine.\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nOmnia ut in Dominica infra\n\nIN CIRCUMCIS\n\nTOTUM :\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. O admirábile commércium! Creátor\ngéneris humáni animátum corpus sumens de Vírgine nasci\ndignátus est : et procédens\nhomo sine sémine largítus est\nnobis suam Deitátem. Psalmus\nLaudáte pueri. cum ceteris,\nPag. 145.\n\nCapitulum. Hebr. r.\n\nMultifariam, multísque\n\nv4 modis olim Deus loquens\n\npátribus in prophétis : novíssi-\n\nme, diébus istis locutus est no-\n\nbis in Fílio, quem constituit\n\nherédem — universórum, per\nquem fecit et sæcula.\n——— ——\nSIONE DOMINI.\n\nOctavam Nativitatis Domin;\npag. 221. et pag. 222.\n\nAD VESPERAS.\n\nAntiphon: super Psalmos et\nPsalmi ut in ij. Vesperis Nati.\nvitatis Domini, pag. 214.\n\nCapitulum, Hymnus et quæ\nsequuntur erunt de j. Vesperis\nS. Silvestri, ut die xxxj. De.\ncembris notatum est.\n\nMemoria fiat de Octavis Na.\ntivitatis, S. Stephani, S. Joan.\nnis et SS. Innocentium, ut in\neisdem j. Vesperis S. Silvestri,\n\nMemoria vero de Dominica\nreservetur in crastinum, et\nfiat in j. Vesperis Circumcisionis post Memorias de Sanctis.\n\nNONE DOMINI.\n\nDUPLEX.\n\nKR. Verbum caro factum est,\net habitávit in nobis : cujus\nglóriam vídimus, quasi Unigéniti a Patre, * Plenum grátie\net veritátis. X. In principio\nerat Verbum, et Verbum erat\napud Deum, et Deus erat Verbum. — Plenum grátiæ et veritátis. Glória. Plenum grátie\net veritátis.\n\nHymnus.\nVe Redémptor géntium,\nOsténde partum Virginis:\nMirétur omne sæculum :\nTalis decet partus Deum.\nNON ex virili sémine,\nSed mystico spirámine\nVerbum Dei factum caro\n\nFructusque ventris flóruit.\nI — mn",
+ "chars": 2010,
+ "word_count": 329,
+ "mean_conf": 90.56,
+ "weak_pct": 5.47,
+ "weak_words": [
+  [
+   57.3,
+   "factum"
+  ],
+  [
+   57.8,
+   "Vírgine"
+  ],
+  [
+   60.5,
+   "v4"
+  ],
+  [
+   49.2,
+   "—"
+  ],
+  [
+   12.6,
+   "———"
+  ],
+  [
+   52.7,
+   "——"
+  ],
+  [
+   0.0,
+   "SIONE"
+  ],
+  [
+   0.0,
+   "Domin;"
+  ],
+  [
+   45.5,
+   "Antiphon:"
+  ],
+  [
+   58.9,
+   "quz"
+  ],
+  [
+   45.8,
+   "KR."
+  ],
+  [
+   24.3,
+   "grátie"
+  ],
+  [
+   63.9,
+   "Ve"
+  ],
+  [
+   13.8,
+   "szeculum"
+  ],
+  [
+   32.5,
+   "virili"
+  ],
+  [
+   1.8,
+   "I"
+  ],
+  [
+   1.8,
+   "—"
+  ],
+  [
+   43.9,
+   "mn"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.96
+}

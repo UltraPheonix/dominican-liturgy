@@ -1,0 +1,116 @@
+{
+ "volume": 1,
+ "pdf_page": 419,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "DOMINICA IN $1\n\n\"I\nac nocti, et dividerent lucem ac\nténebras. Et vidit Deus quod\nesset bonum. Et factum est\nvéspere et mane, dies quartus.\n\nR. iij. Igitur perfécti sunt caeli\net terra, et omnis ornátus eórum : complevitque Deus die\nséptimo opus suum quod fécerat ; * Et requiévit Ab omni\nópere quod patrárat. Y, Vidit\n\nDeus cuncta qua fécerat : et\n\nerant valde bona, — Et re-\n\nquiévit. Glória. Ab omni ópere\n\nquod patrárat.\n\nIN II. NOCTURNO,\nPsalmi, Antiphonae et Y. ut\nin Psalterio, pagg. 10-13.\nIncipit Epistola beáti Pauli\nApóstoli ad Colossénses,\nLectio iv. Cap. r.\nULUS Apóstolus Jesu Christi per voluntátem Dei, et\n\nTimótheus frater : eis, qui\nsunt Colóssis, sanctis et fidélibus frátribus in Christo Jesu.\nGrátia vobis, et pax a Deo\nPatre nostro, et Dómino Jesu\nChristo. Grátias ágimus Deo\net Patri Dómini nostri Jesu\nChristi semper pro vobis orántes : audiéntes fidem vestram\nin Christo Jesu, et dilectiónem, quam habétis in sanctos\nomnes propter spem, quæ repósita est vobis in ccelis : quam.\naudístis in verbo veritátis Evangélii : quod pervénit ad vos,\nsicut et in univérso mundo est,\net fructificat, et crescit sicut\nin vobis, ex ea die, qua audistis, et. cognovistis grátiam\nDei in veritáte, sicut didicístis\nab Epaphra caríssimo consérvo nostro, qui est fidélis pro\nvobis minister Christi Jesu, qui\nétiam manifestávit nobis dilectiónem vestram in spíritu.\n\nEy. iv. Formávit igitur Dóminus hóminem de Imo terræ, et\ninspirávit in fáciem ejus spiráculum vitzee, et factus est\nhomo * In ánimam vivéntem.\nY. In princípio fecit Deus cœlum, et terram, et creavit in\nea hóminem. — In ánimam\nvivéntem.\n\nLectio v.\n\nI» et nos ex qua die audivimus, non cessámuus pro\nvobis orántes, et postulántes\nut impleámini agnitióne voluntátis ejus, in omni sapiéntia\net intelléctu spiritáli : ut ambulétis digne Deo per ómnia\nplacéntes : in omni ópere bono\nfructificàntes, et crescéntes in\nsciéntia Dei : in omni virtute\nconfortáti secundum  poténtiam claritátis ejus in omni patiéntia, et longanimitáte cum\ngáudio grátias agéntes Deo\nPatri, qui dignos nos fecit in\npartem sortis sanctórum in\nlumine,\n\nEr. v. Tulit ergo Dóminus hóminem, et pósuit eum in Paradíso voluptátis, * Ut operarétur, et custodiret illum. f. Plantáverat autem. Dóminus Deus\nParadisum voluptátis a principio : in quo pósuit hóminem\nquem formáverat. — Ut operarétur et custodiret illum.\n\nLectio vj.\n\nUI erípuit nos de potestáte\nCY ienetrárum, et tránstulit\nin regnum Fili dilectiónts\nsuæ, in quo habémus redemptiónem per sánguinem *jus,\nremissiónem peccatórum : qui\nest imágo Dei invisibilis, primogénitus omnis creaturae :\n\nquóniam in ipso cóndita sunt\nunivérsa in cælis, et in terra,\n\n—]",
+ "chars": 2652,
+ "word_count": 462,
+ "mean_conf": 90.67,
+ "weak_pct": 5.41,
+ "weak_words": [
+  [
+   30.4,
+   "\"I"
+  ],
+  [
+   45.7,
+   "R."
+  ],
+  [
+   67.0,
+   ":"
+  ],
+  [
+   0.0,
+   "Antiphonae"
+  ],
+  [
+   61.9,
+   "Y."
+  ],
+  [
+   69.3,
+   "Colossénses,"
+  ],
+  [
+   63.6,
+   "EPTUAGESIMA."
+  ],
+  [
+   50.5,
+   "Ey."
+  ],
+  [
+   57.1,
+   "vitzee,"
+  ],
+  [
+   6.1,
+   "Y."
+  ],
+  [
+   6.1,
+   "In"
+  ],
+  [
+   65.9,
+   "I»"
+  ],
+  [
+   37.6,
+   "cessámuus"
+  ],
+  [
+   56.6,
+   "fructificàntes,"
+  ],
+  [
+   65.2,
+   "lümine,"
+  ],
+  [
+   54.9,
+   "Er."
+  ],
+  [
+   42.9,
+   "f."
+  ],
+  [
+   67.2,
+   "Plan-"
+  ],
+  [
+   53.1,
+   "UI"
+  ],
+  [
+   4.9,
+   "CY"
+  ],
+  [
+   0.0,
+   "ienetrárum,"
+  ],
+  [
+   61.9,
+   "dilectiónts"
+  ],
+  [
+   55.6,
+   "suze,"
+  ],
+  [
+   57.7,
+   "€jus,"
+  ],
+  [
+   16.1,
+   "creatürae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.53
+}

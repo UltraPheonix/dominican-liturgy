@@ -1,0 +1,176 @@
+{
+ "volume": 1,
+ "pdf_page": 531,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 174.0,
+ "text": "FERIA V. IN C]\n\n\"Cagtte poténtis acutm, *,\ncum carbónibus desolatóriis.\nHeu mihi, quia incolàátus\nmeus prolongátus est ; habi- |.\nivi cum habitántibus Cedar :\nqultum incola fuit ànima mea.\nCum his, qui odérunt pacem,\neam pacificus : * cum loquéhar illis, impugnábant me\ngratis. .\nAua, Cum his, qui odérunt|\ncem, eram pacificus ; cum\nlgguébar illis, impugnábant\nme gratis.\nPsalmus 139.\n\nupE me Dómine ab hómine\nmalo : * a viro iníquo éripe me. ys\n\nQui cogitavérunt iniquitátes\nin corde : * tota die constituébant proelia.\n\n! Acuérunt linguas suas sicut\nsrpéntis : * venénum áspidum\nsub lábiis eórum.\n\nCustódi me Dómine de manu\nfeccatóris : * et ab homínibus\niniquis éripe me.\n\nQui cogitavérunt supplantáre\ngressus meos : * abscondérunt\nsupérbi láqueum mihi :\n\nEt funes extendérunt in láqueum : * juxta iter scánda-\n\n, lum posuérunt mihi.\n\nDixi Dómino : Deus meus es\nU:* exáudi Dómine vocem\n\ndeprecatiónis meæ.\n\nDómine, Dómine virtus salu-\n\nlis meæ : * obumbrásti super\n\ntaput meum in die belli :\n\nNe tradas me Dómine a de-\n\nsidério meo peccatóri : * cogi-\n\nlávérunt contra me, ne dere-\n\nlinquas me, ne forte exalténtur.\naput circuitus eórum\n\nibor labiórum ipsórum opé-\n\nlit eos,\n\nCadent super eos carbónes, *\n\n!\n\nin ignem dejícies eos : * in\nmisériis non subsistent.\nVir linguósus non dirigétur\nin terra : * virum injustum\nmala cápient in intéritu,\n Cognóvi quia fáciet Dóminus\njudícium ínopis : * et vindictam páuperum.\nVerumtamen justi confitebuntur nómini tuo : * et habitábunt recti cum vultu tuo.\nAna, Ab hominibus iniquis\nlibera me Dómine.\n\nPsalmus 1:40.\n\nDomine clamávi adte,exáudi me : * inténde voci\nmeæ, cum clamávero ad te.\n\nDirigátur orátio mea sicut\nincénsum in conspéctu tuo : *\nelevátio mánuum meárum sacrifícium vespertínum,\n\nPone Dómine custódiam ori\nmeo : * et óstium circumstántiæ lábiis meis.\n\nNon declínes cor meum in\nverba malítiæ, * ad excusándas excusatiónes in peccátis.\nCum homínibus operántibus\niniquitátem ;: * et non commu-\n nicábo cum eléctis eórum.\n\nCorrípiet me justus in misericórdia et increpábit me : *\nóleum autem peccatóris non\nimpinguet caput meum. —\n\nQuóniam adhuc et oratio\nmea in beneplácitis eórum : *\nabsórpti sunt juncti petrae jádices eórum. ,\n\nAudient verba mea quóniam\npotuérunt : * sicut crassitudo\nterrae erupta est super terram.\n\nDissipáta sunt ossa mostra\nsecus inférnum : * quia ad te\nDómine, Dómine óculi met \"\nin te sperávi, non áuferas àni-\nmam meam.",
+ "chars": 2404,
+ "word_count": 428,
+ "mean_conf": 87.14,
+ "weak_pct": 10.75,
+ "weak_words": [
+  [
+   0.0,
+   "\"Cagtte"
+  ],
+  [
+   42.8,
+   "poténtis"
+  ],
+  [
+   61.9,
+   "incolàátus"
+  ],
+  [
+   35.5,
+   "ivi"
+  ],
+  [
+   62.6,
+   "ànima"
+  ],
+  [
+   33.9,
+   "pacificus"
+  ],
+  [
+   62.9,
+   "Aüa,"
+  ],
+  [
+   0.0,
+   "odérunt|"
+  ],
+  [
+   24.8,
+   "lgguébar"
+  ],
+  [
+   44.3,
+   "impugnábant"
+  ],
+  [
+   0.0,
+   "upE"
+  ],
+  [
+   62.4,
+   "iníquo"
+  ],
+  [
+   10.0,
+   "ys"
+  ],
+  [
+   64.1,
+   "proelia."
+  ],
+  [
+   12.3,
+   "feccatóris"
+  ],
+  [
+   61.6,
+   "supérbi"
+  ],
+  [
+   44.2,
+   "láqueum"
+  ],
+  [
+   36.9,
+   "lum"
+  ],
+  [
+   47.0,
+   "U:*"
+  ],
+  [
+   52.7,
+   "sidério"
+  ],
+  [
+   46.7,
+   "lávérunt"
+  ],
+  [
+   13.2,
+   "ibor"
+  ],
+  [
+   64.6,
+   "lit"
+  ],
+  [
+   18.1,
+   "Cadent"
+  ],
+  [
+   64.7,
+   "Vir"
+  ],
+  [
+   58.3,
+   "intéritu,"
+  ],
+  [
+   31.5,
+   " Cognóvi"
+  ],
+  [
+   66.0,
+   "hominibus"
+  ],
+  [
+   67.7,
+   "adte,exáu-"
+  ],
+  [
+   46.7,
+   "vespertínum,"
+  ],
+  [
+   39.8,
+   "malítize,"
+  ],
+  [
+   3.2,
+   "|"
+  ],
+  [
+   63.0,
+   "iniquitátem"
+  ],
+  [
+   55.8,
+   ";:"
+  ],
+  [
+   65.8,
+   " nicábo"
+  ],
+  [
+   25.9,
+   "—"
+  ],
+  [
+   66.0,
+   "oratio"
+  ],
+  [
+   46.1,
+   "petrae"
+  ],
+  [
+   63.3,
+   "já-"
+  ],
+  [
+   35.2,
+   ","
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.16
+}

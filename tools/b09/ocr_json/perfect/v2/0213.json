@@ -1,0 +1,128 @@
+{
+ "volume": 2,
+ "pdf_page": 213,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "FERIA SECUNDA\n\nO Dómine quia ego servus\ntuus : * ego servus tuus, et filius ancillae tuæ.\n\nDirupisti víncula mea : *\ntibi sacrificábo hóstiam laudis, et nomen Dómini invo-.\ncabo,\n\nVota mea Dómino reddam in\nconspéctu omnis pópuli ejus : *\nin átriis domus Dómini, in médio tui Jerusalem.\n\nAna. Crédidi, propter quod\nlocutus sum.\n\nPsalmus r16.\n\nLaudate Dóminum omnes\n£entes : * laudáte eum omnes pópuli : !\nQuóniam confirmáta est super i\nnos misericórdia ejus : * et véritas Dómini manet in ætérnum.\nAna. Laudáte Dóminum om-\nnes gentes. ,\n\nPsalmus 119.\n\np Dóminum cum tribulárer !\nclamávi : * et exaudivit\nme.\n\nDómine libera ánimam meam\n4 làbiis iniquis, * et a lingua\ndolása,\n\nQuid detur tibi, aut quid apponátur tibi * ad linguam dolósam?\n\nSagittæ poténtis acute, *\ncum carbónibus desolatóriis.\n\nHeu mihi, quia incolátus\nmeus prolongátus est : * habitàvi cum habitántibus Cedar :\nmultum íncola fuit ánima\nmea,\n\nCum his, qui odérunt pacem,\neram pacificus : * cum loquéd illis, impugnábant me gra-\n\nis.\n\nAua. Clamávi, et exaudivit\nme.\n\nPsalmus rao.\n\nEVAVI Óculos meos in montes, * unde véniet auxilium\nmihi,\n\nAuxilium meum a Dómino, * qui fecit cœlum et terram.\n\nNon det in commotiónem pedem tuum : * neque dormitet\nqui custódit tc.\n\nEcce non dormitábit neque\ndórmiet, * qui custódit Israel,\n\nDóminus custódit te, Dóminus protéctio tua, * super ma-\n\nnum déxteram tuam.\n\nPer diem so] non uret te : *\nneque luna per noctem.\nDóminus custódit te ab omni\nmalo : * custódiat ánimam\ntuam Dóminus.\n\nDóminus custódiat intróitum\ntuum, et éxitum tuum : * ex\nhoc nunc, et usque in sæculum.\n\nAfa. Auxilium meum a Dómino.\n\nTempore Resurrectionis. Ana.\nAlleluta.,\n\n7 Hzc Antiphona, quæ est\nunum tantum Alleluia., dicitur\nsola quotidie F erialibus diebus\n(excepto Sabbato) post Octavam Pasche et deinceps usque\nad Ascensionem Domini in Vesperis super Psalmos, cum de\nTempore agitur.\n\nIN ADVENTU :\n\nCapitulum — Ecce dies véniunt., ITymnus Cónditor alme., Y. Roráte cæli., pag. 127.\nAd Maenificat Antiphona\npropria. kt dicuntur Preces\n(nisi aliter signatum fuerit)cum\nOratione Dominicæ.",
+ "chars": 2065,
+ "word_count": 372,
+ "mean_conf": 87.94,
+ "weak_pct": 7.53,
+ "weak_words": [
+  [
+   62.8,
+   "FERIA"
+  ],
+  [
+   17.2,
+   "fi-"
+  ],
+  [
+   38.2,
+   "tuze."
+  ],
+  [
+   26.0,
+   "cabo,"
+  ],
+  [
+   58.4,
+   "Jerüsalem."
+  ],
+  [
+   49.7,
+   "£entes"
+  ],
+  [
+   20.4,
+   "!"
+  ],
+  [
+   60.0,
+   ","
+  ],
+  [
+   69.7,
+   "|"
+  ],
+  [
+   48.0,
+   "libera"
+  ],
+  [
+   17.7,
+   "dolása,"
+  ],
+  [
+   60.8,
+   "Sagittze"
+  ],
+  [
+   36.7,
+   "acüte,"
+  ],
+  [
+   60.6,
+   "íncola"
+  ],
+  [
+   45.2,
+   "ánima"
+  ],
+  [
+   48.4,
+   "Aüa."
+  ],
+  [
+   47.3,
+   "exaudivit"
+  ],
+  [
+   27.3,
+   "|"
+  ],
+  [
+   27.3,
+   "AD"
+  ],
+  [
+   22.2,
+   "131"
+  ],
+  [
+   38.8,
+   "sze-"
+  ],
+  [
+   53.6,
+   "Allelüta.,"
+  ],
+  [
+   63.0,
+   "Antiphona,"
+  ],
+  [
+   54.9,
+   "quae"
+  ],
+  [
+   0.7,
+   "Pasche"
+  ],
+  [
+   16.9,
+   "ADVENTU"
+  ],
+  [
+   52.4,
+   "Maenificat"
+  ],
+  [
+   66.9,
+   "fuerit)cum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.02
+}

@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 16,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "xij DE ANNO ET E,\n\nUsus hujus tabelle talis est.\nAnno 1700 tribuatur unica littera\n*, quia annus ille 1700 non est\nBissextilis, sed communis, et littera d fuit Doiminicalis precedenti\nanno 1699. Anno sequenu 1701\ntribuatur littera b primæ cellule,\netc. Item anno 1704 tribuantur\ngeminz litteræ f e, quarta cellulz,\net sic deinceps aliis annis per ordinem aliæ cellulz? tribuantur, donec ad annum propositum pervenias, redeundo ad principium tabella, quotiescumque eam percurreris :\nnam cellula, in quam annus propositus cadet, dummodo minor sit\nquam annus 1800, dabit litteram\nDominicalem propositi anni : quæ\nsi unica occurrerit, annus erit communis; si vero duplex, Bissextilis :\net tunc superior littera Dominicalem diem indicabit in Kalendario\na principio anni usque ad festum\nS. Mathie Apostoli, inferior autem ab hoc festo usque ad finem\nanni.\n\nTabella Indictionis al\n\nio. | n. [iz \"um 15. | ^\n\nNam si anno 1582 tribuas primum\nnumerum, qui est 10, et sequenti\nanni 1583 secundum numerum, qui\nest 11 et sic deinceps usque ad annum propositum, redeundo ad\nprincipium tabelle, quotiescumque eam decurreris, cadet annus\npropositus in Indictionem, quæ\nquaritur.\n\nDE FESTIS MOBILIBUS.\n\nQUNM ex decreto sacri Concilii Niczeni Pascha, ex quo rcliqu Festa mobilia pendent, celebrari\n\nebet die Dominico, qui proxime\nsuccedit xiv Lunæ primi mensis,\n(is vero apud Hebraos vocatur primus mensis, cujus xiv Luna vel cadit in diem verni /Equinoctii, quod\ndie 21 mensis Martii contingit, vel\npropius ipsum sequitur) efficitur, ut\nsi Epacta cujusvis anni inveniatur,\net ab ea in Kalendario notata inter\ndiem octavum Martii inclusive, et\nquintum Aprilis inclusive (hujus\n— —\n\nJUS PARTIBUS.\n\nDE INDICTIONE.\n\nNDICTIO est revolutio l5 anno-\n\nrum a ] usque ad 15, qua rcvolutione peracta, iterum reditur ad\nunitatem, initiumque sumit quilibet\nannus hujus cycli a Januario in\nBullis Pontificiis. Et quoniam Indictionum frequens usus est in Diplomatibus, et scripturis publicis, facile annum Indictionis currentem\nquolibet anno proposito inveniemus\nex sequenti tabella, cujus usus perpetuus est : initium tamen sumit ab\nanno correctionis 1582.\n\nBrevius invenietur Indictio cujuslibet anni a Nativitate Domini usque\nin perpetuum, addendo anno propo-\n\nsito numerum ternarium, et dividendo Summam per 15. Nam si nihil superest, Indictio erit decima\nquinta; sin autem aliquid residuum\nfuerit, hoc ipsum crit numerus Indictionis anni dati.\n\nb anno correctionis.\n\nà 2. [4,5 [e |7. | s. |s.\n\nenim Epacta xiv Luna cadit vel in\ndiem zEquinoctii verni, id est, in\ndiem 21 Martii, vcl eum propius\nsequitur) numerentur inclusive\ndeorsum versus dies quatuordecim,\ntunc proximus dies Dominicus\ndiem hunc xiv sequens (ne cum\nJudaeis conveniamus, si forte dies\nxiv Lunæ caderet in diem Dominicum) sit dies Paschae.\n\nExemplum. Anno 1851 Epacta\nest xxviij et Littera Dominicalis c;\net quoniam Epacta xxviij invenitur\ninter diem 8 Martii, et 5 Aprilis\ninclusive, posita c regione diei 2\nAprilis, a quo inclusive deorsum\nversus numerati 14 dies xiv Lunam\nindicabunt die 15 Aprilis; sumemus\nLitt. Dominical. e, quæ sequitur\nLunam xiv, cam nempe, que est e\nregione diei 20 Aprilis; sicque illo\nanno Pascha celebremus die 90\nAprilis.\n\nItem anno sequenti 1852 Epacta\nerit ix. et Littera Dominicalis d, c,",
+ "chars": 3262,
+ "word_count": 540,
+ "mean_conf": 91.25,
+ "weak_pct": 5.19,
+ "weak_words": [
+  [
+   65.8,
+   "littera"
+  ],
+  [
+   50.2,
+   "Doiminicalis"
+  ],
+  [
+   69.9,
+   "1699."
+  ],
+  [
+   0.0,
+   "cellule,"
+  ],
+  [
+   0.0,
+   "cellulz?"
+  ],
+  [
+   39.6,
+   "perve-"
+  ],
+  [
+   53.5,
+   "la,"
+  ],
+  [
+   48.7,
+   "\"um"
+  ],
+  [
+   66.9,
+   "15."
+  ],
+  [
+   67.2,
+   "^"
+  ],
+  [
+   62.2,
+   "decurreris,"
+  ],
+  [
+   36.2,
+   "QUNM"
+  ],
+  [
+   21.1,
+   "qu"
+  ],
+  [
+   60.7,
+   "Hebraos"
+  ],
+  [
+   1.4,
+   "/Equinoctii,"
+  ],
+  [
+   67.4,
+   "propius"
+  ],
+  [
+   63.4,
+   "l5"
+  ],
+  [
+   65.0,
+   "rcvo-"
+  ],
+  [
+   24.1,
+   "invenietur"
+  ],
+  [
+   32.5,
+   "2."
+  ],
+  [
+   56.1,
+   "[4,5"
+  ],
+  [
+   62.3,
+   "[e"
+  ],
+  [
+   38.6,
+   "|s."
+  ],
+  [
+   39.0,
+   "Epacta"
+  ],
+  [
+   17.5,
+   "zEquinoctii"
+  ],
+  [
+   64.5,
+   "vcl"
+  ],
+  [
+   0.0,
+   "Judaeis"
+  ],
+  [
+   60.6,
+   "quz"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 5.01
+}

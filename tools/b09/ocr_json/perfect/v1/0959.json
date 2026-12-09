@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 959,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "o\nDIE XXXI. JANUARII.\n\ntrum Ecclésiam tuam nova\nrole fecundáre divínitus docuísti : ipsíus nobis interces- |.\nsióne concéde, a peccáti servi- |.\ntute solutis, in cælésti pátria\nperpétua libertáte gaudére.\nQui vivis.\nIN I. NOCTURNO.\nPost Cineres Lectiones Beátus vir. de Communi unius\nConfessoris non Pontificis,\npag. 81*.\nIN IIl. NOCTURNO.\nLectio iv.\nETRUS Nolásco, Recáudi\nprope Carcassónam, in Gállia, nóbili génere natus, singulári erra próximum caritàáte\nexcélluit, Cujus virtutis praeságium fuit, quod cum adhuc in\ncunábulis vagíret infans, exámen apum ad eum convolávit,\net favum mellis in ejus déxtera\nconstruxit. Adoléscens paréntibus orbátus, Albigénsium\nharesim, quæ tunc in Gállia\ngrassabátur, éxsecrans, divéndito património, in Hispániam\nsecéssit; et apud beátam Virginem Montis Serráti, votum,\nquo pridem se obstrínxerat,\nexsólvit. Tunc Barcinónam pergens, cum in Christi fidélibus\nab hóstium servitute rediméndis omnem pecuniam consumpsisset, se ipsum pro iis liberándis venum ire, aut in illórum vincula suffici, cupere\ndictitábat.\nLectio v,\nUAM gratum Deo fuerit\n-4. hocsancti Viri desidérium,\nsubscequens declarávit evéntus.\nNam noctu oránti, et de Christianórum in captivitáte degentium subsídio multa ánimo\nvolvénti, beáta Virgo appá-\n\nrens, Filio suo sibíque acceptíssimum fore suggéssit, si ad\nsui honórem  Religiosórum\nOrdo instituerétur, quibus praecipue esset cura captivos ab\ninfidélium tyránnide liberáre.\nHuic cælésti mónito íllico obtémperans, una cum sancto\nRaymundo de Pénnafort, et\nJacóbo Primo, rege Aragóniæ,\nde eádem re a Dei Genitríce\nipsa nocte pramónitis, Religiónem beátæ Mariæ de Mercéde Redemptiónis captivórum\ninstítuit : sodálibus suis quarto\nvoto obstríctis, manéndi in pignus sub paganórum potestáte,\nsi pro Christianórum liberatióne opus fuerit.\nLectio vj.\n\nT virginitátis voto, illi-\n\n4 bátam perpétuo castitátem\nservávit. Patiéntia, humilitáte,\nabstinéntia. ceterísque virtutibus mirabiliter enítuit. Prophetíe dono illustris futura\npradiíxit : inter quæ máxime\ncelebrátur, quod Jacóbus rex\nValéntiam a Mauris occupátam expugnáverit, accépta\nprius ab eo obtinéndze victóriæ\nsecuritáte. Angeli Custódis ac\nDeiparae Vírginis frequénti apparitióne recreabátur. Sénio\ntandem conféctus, de imminénti morte cértior factus, in\nmorbum íncidit, sanctísque reféctus Sacraméntis, fratres\nsuos ad caritátem erga captivos cohortátus, et Psalmum\nConfitébor tibi Dómine in\ntoto corde meo devotissime\nrécitans, ad illa verba, Redempiónem misit Dóminus\npópulo suo : spíritum Deo réddidit média nocte Vigiliae Nativitátis Dómini, anno millésimo ducentésimo quinquagé-",
+ "chars": 2597,
+ "word_count": 394,
+ "mean_conf": 89.13,
+ "weak_pct": 6.85,
+ "weak_words": [
+  [
+   0.0,
+   "o"
+  ],
+  [
+   52.5,
+   "cuísti"
+  ],
+  [
+   66.1,
+   "unius"
+  ],
+  [
+   66.1,
+   "|"
+  ],
+  [
+   68.6,
+   "Recáudi"
+  ],
+  [
+   43.3,
+   "erra"
+  ],
+  [
+   46.0,
+   "caritàáte"
+  ],
+  [
+   55.4,
+   "tibus"
+  ],
+  [
+   63.1,
+   "süffici,"
+  ],
+  [
+   57.6,
+   "cupere"
+  ],
+  [
+   39.3,
+   "sübscequens"
+  ],
+  [
+   34.2,
+   "gentium"
+  ],
+  [
+   61.8,
+   "$."
+  ],
+  [
+   16.3,
+   "Filio"
+  ],
+  [
+   67.6,
+   "prae-"
+  ],
+  [
+   52.4,
+   "beátee"
+  ],
+  [
+   67.5,
+   "T"
+  ],
+  [
+   37.3,
+   "pradiíxit"
+  ],
+  [
+   17.6,
+   "expugnáverit,"
+  ],
+  [
+   1.9,
+   "Deiparae"
+  ],
+  [
+   60.3,
+   "recreabátur."
+  ],
+  [
+   56.7,
+   "Sacraméntis,"
+  ],
+  [
+   69.4,
+   "fratres"
+  ],
+  [
+   60.2,
+   "suos"
+  ],
+  [
+   4.8,
+   "devotissime"
+  ],
+  [
+   0.0,
+   "empiónem"
+  ],
+  [
+   60.4,
+   "Vigiliae"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.54
+}

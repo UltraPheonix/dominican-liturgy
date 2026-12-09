@@ -1,0 +1,104 @@
+{
+ "volume": 1,
+ "pdf_page": 205,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 169.0,
+ "text": "SABBATO AD :\n\nEffusa est contémptio super\npríncipes : * et erráre fecit eos\nin Íínvio, et non in via.\n\nEt adjuvit páuperem de inópia : * et pósuit sicut oves famílias.\n\nVidébunt recti, et lætabuntur : * et omnis iníquitas oppilábit os suum.\n\nQuis sápiens et custódiet\nhæc? * et intélliget misericórdias Dómini?\n\nAna. Visita nos Dómine in salutári tuo.\n\nPsalmus 107.\n\nARATUM cor meum Deus,\nparátum cor meum : * cantábo, et psallam in glória mea.\nExsurge glória mea, * exsurge psaltérium, et cíthara : *\nexsurgam diluculo.\n\nConfitébor tibi in pópulis Dómine : * et psallam tibi in natiónibus.\n\nQuia magna est super cælos\nmisericórdia tua : * et usque\nad nubes véritas tua :\n\nExaltáre super cælos Deus, *\net super omnem terram glória\ntua : * ut liberéntur dilécti tui.\n\nSalvum fac déxtera tua : et\nexáudi me : * Deus locutus est\nin sancto suo :\n\nExsultábo, et dividam Sichimam, * et convállem tabernaculórum dimétiar.\n\nMeus est Gálaad, et meus est\nManásses : * et Ephraim suscéptio cápitis mei.\n\nJuda rex meus : * Moab lebes\nspei meæ.\n\nIn Idumæam exténdam calccaméntum meum : * mihi\nalienígenæ amíci facti sunt.\n\nQuis deducet me in civitátem\nmunítam? * quis deducet me\nusque in Idumaeam?\n\nNonne tu Deus, qui repulísti\nnos, * et non exíbis Deus in\nvirtutibus nostris?\n\nDa nobis auxilium de tribulatióne : * quia vana salus hóminis.\n\nIn Deo faciémus virtutem : *\net ipse ad nihilum deducet inimícos nostros.\n\nPsalmus 108.\n\nDeus laudem meam ne ta-\n\ncueris : * quia os peccatóris, et os dolósi super me apértum est.\n\nLocuti sunt advérsum me lingua dolósa, * et sermónibus\nódii circumdedérunt me : * et\nexpugnavérunt me gratis.\n\nPro eo ut me diligerent, detrahébant mihi : * ego autem\norábam.\n\nEt posuérunt advérsum me\nmala pro bonis :* et ódium\npro dilectióne mea.\n\nConstítue super eum peccatórem: *et diábolus stet a dextris\nejus.\n\nCum judicátur, éxeat condemnátus : * et orátio ejus fiat\nin peccátum.\n\nFiant dies ejus pauci : * et episcopátum ejus accípiat alter.\n\nFiant filii ejus órphani : * et\nuxor ejus vídua.\n\nNutántes transferántur filii\nejus, et mendícent: * et ejiciántur de habitatiónibus suis.\n\nScrutétur fenerátor omnem\nsubstántiam ejus : * et diripiant aliéni labóres ejus. —\n\nNon sit illi adjutor : * nec sit\nqui misereátur pupillis ejus.\n\nFiant nati ejus in intéritum : *\nin generatióne una deleátur\nnomen ejus. —--\n\nIn memóriam rédeat iniqui-\n\ntas patrum ejus in conspéctu",
+ "chars": 2382,
+ "word_count": 441,
+ "mean_conf": 91.29,
+ "weak_pct": 4.99,
+ "weak_words": [
+  [
+   44.1,
+   "Íínvio,"
+  ],
+  [
+   66.4,
+   "Visita"
+  ],
+  [
+   31.6,
+   "*"
+  ],
+  [
+   62.9,
+   "exsurgam"
+  ],
+  [
+   25.2,
+   "czelos"
+  ],
+  [
+   7.4,
+   "glória"
+  ],
+  [
+   69.3,
+   "Sichi-"
+  ],
+  [
+   46.8,
+   "Idumzeam"
+  ],
+  [
+   61.9,
+   "alienígenze"
+  ],
+  [
+   20.0,
+   "nihilum"
+  ],
+  [
+   61.9,
+   "circumdedérunt"
+  ],
+  [
+   45.0,
+   "diligerent,"
+  ],
+  [
+   69.7,
+   "rem:"
+  ],
+  [
+   69.7,
+   "*et"
+  ],
+  [
+   66.9,
+   "ejus."
+  ],
+  [
+   50.1,
+   "diri-"
+  ],
+  [
+   49.1,
+   "—"
+  ],
+  [
+   69.7,
+   ":"
+  ],
+  [
+   69.7,
+   "*"
+  ],
+  [
+   64.1,
+   "deleátur"
+  ],
+  [
+   15.1,
+   "—--"
+  ],
+  [
+   0.0,
+   "tas"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

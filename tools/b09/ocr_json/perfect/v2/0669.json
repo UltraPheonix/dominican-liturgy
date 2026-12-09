@@ -1,0 +1,152 @@
+{
+ "volume": 2,
+ "pdf_page": 669,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "DIE IX. JULI. 85. JOANN\n\n—MÉá o . a. LI\nejus Octava die fiat Memoria\nad utrasque Vesperas et Laudes in festo sanctorum Martyrum Joannis et Sociorum, ut\ninfra in Officio eorumdem die\nix. Julii notatum est. .\n* Si autem Visitatio in diem\nquartam Julii translata fuerit,\nillo anno in Officio przedictorum SS. Martyrum Joannis et\nSociorum, omissis Antiphonis\nde Octava die Visitationis ibi-\ndem signatis, de Visitatione\nfiat Memoria in utrisque Vesperis per Anam Sancta Maria\nVirginum piíssima., in Laudibus vero per Afiam María Virsemper laetáre., ut pag. 571.\nE Quod si Visitatio in A\nOctavam Julii translata fuerit,\nsecundas Vesperas integras\nhabebit; in. Laudibus autem\nSS. Martyrum Joannis et Sociorum fiat Memoria de Visitatione per Aham Maria Virgo\nsemper letáre, in ij. autem\nVesperis per Auam Sancta\nMaría vírginum piissima.\n\nDIE IX. JULII.\nSS. JOANNIS ORD. PRJED.\nET SOCIORUM\nMARTYRUM.\nTOTUM DUPLEX.\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Lauda\nDeum tuum Sion, quóniam\nbenedíxit filiis tuis in te : ecce\nvénient in vestiméntis justíbm, et coróna áurea super\ncaput eórum. PsalmusLaudáte\npueri, cum ceteris, pag. 145.\nCapitulum. Apoc, 12.\nANCTI vicérunt propter sán-\n£uinem Agni, et propter\nverbum testimónii sui : et non\n\ndilexérunt ánimas suas usque\nad mortem,\n\nE. Audíta est quasi vox turbárum multárum in cælo dicéntium : Alleluia : * Salus et\nglória et virtus Deo nostro In\nssecula sæculórum. VW. Quia\nvera et justa sunt judicia ejus,\net vindicávit sánguinem servórum suórum. — Salus. Glória. In sæcula sceculórum.\n\nIiymnus.\nARTYRUM virtus validumque robur,\nPalma victórum, decus et coróna,\nChriste Rex, tanti mémorum\ntriumphi\nVócibus adsis.\nHac die sacra pópulus fidé-\n\nlis\nMilites Christi, fídei columnas,\nAgmen invictum celebráre digno\nCármine gestit.\nINTER hos noster jubilans\ntriumphum\nOrdo præclári récolit Joánnis,\nQui suam pastor bonus immolàvit\nPro grege vitam.\nFxRVIDI sacro pietátis igne,\nPábulum præbent pópulo salutis :\nNec minæ terrent : Deus ipse\ncorda\nPróvidus afflat.\nSir Patri virtus, honor et\npotéstas,\nFilio sit laus párilis per ævum,\nFlàmini sancto résonent perénni\nCántica voce. Amen.\nV. Ora pro nobis beáte Joán-\nnes cum Sóciis tuis, NH. Ut digni efficiámur promissiónibus\nChristi.",
+ "chars": 2211,
+ "word_count": 379,
+ "mean_conf": 88.59,
+ "weak_pct": 8.97,
+ "weak_words": [
+  [
+   11.5,
+   "JULI."
+  ],
+  [
+   0.0,
+   "—MÉá"
+  ],
+  [
+   20.5,
+   "o"
+  ],
+  [
+   51.0,
+   "."
+  ],
+  [
+   14.4,
+   "a."
+  ],
+  [
+   63.6,
+   "LI"
+  ],
+  [
+   38.5,
+   "Julii"
+  ],
+  [
+   45.5,
+   "translata"
+  ],
+  [
+   44.7,
+   "piíssima.,"
+  ],
+  [
+   48.4,
+   "E"
+  ],
+  [
+   60.6,
+   "Quod"
+  ],
+  [
+   47.9,
+   "A"
+  ],
+  [
+   42.3,
+   "Aham"
+  ],
+  [
+   61.8,
+   "letáre,"
+  ],
+  [
+   40.4,
+   "PRJED."
+  ],
+  [
+   64.0,
+   "Sion,"
+  ],
+  [
+   58.1,
+   "justí-"
+  ],
+  [
+   38.7,
+   "bm,"
+  ],
+  [
+   48.0,
+   "£uinem"
+  ],
+  [
+   13.7,
+   "——"
+  ],
+  [
+   52.6,
+   "IIS"
+  ],
+  [
+   59.3,
+   "E."
+  ],
+  [
+   47.9,
+   "ssecula"
+  ],
+  [
+   53.5,
+   "VW."
+  ],
+  [
+   0.0,
+   "sceculórum."
+  ],
+  [
+   32.8,
+   "Iiymnus."
+  ],
+  [
+   58.0,
+   "validüm-"
+  ],
+  [
+   62.0,
+   "invictum"
+  ],
+  [
+   30.7,
+   "INTER"
+  ],
+  [
+   7.2,
+   "triümphum"
+  ],
+  [
+   38.8,
+   "làvit"
+  ],
+  [
+   64.6,
+   "FxRVIDI"
+  ],
+  [
+   60.7,
+   "NH."
+  ],
+  [
+   33.8,
+   "efficiámur"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.11
+}

@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 899,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "— —\n\nDIE XIV. JANUA\n\nDIE XIV. JANUARTI,\nS. HILARII\nEPISC, CONF. ET ECCL. DOCT.\nDUPLEX\n\nAD I. VESPERAS.\n\n* Si Dominica non fuerit,\nPsalmus Dixit Dóminus. cum\nceteris, ut in 1j. Vesperis Epiphaniæ pag. 257.; super Psalmos Ana. Iste Sanctus, Capitulum Diléctus Deo. FR. Sancte Hilár, Hymnus Iste Conféssor.;, pag. 67*; Y. Amávit\neum Dóminus. et ad Magnificat Ana Conféssor Dómini\nHilári., pag. 68*. Oratio.\n\nDeus, qui pópulo tuo ætér-\n\nnze salutis beátum Hilàrium ministrum tribuísti : praesta, quaesumus, ut quem dactórem vitae habuimus in terris,\nintercessórem habére mereámur in cælis. Per.\n\nDeinde fiat Memoria de Octava die Epiphanie per Anam\nFontes aquárum., XY. Keges\nTharsis. et Orationem Deus\ncujus Unigénitus, ut pag. 257.\n\" Si vero dies Octava Epiphanig Dominica fuerit, super\nPsalmos Epiphania dicetur\nAna.Véterem hóminem rénovans Salvátor, venit ad baptismum : ut naturam, quiae corrupta erat, per aquam recuperáret, incorruptibili veste circumamíctans nos. Capitulum\net cetera ut supra.\n\nIN L NOCTURNO.\n\n* 5i Dominica non fuerit dicantur Lectiones De Epístola\nprima beáti Pauli Apóstoli ad\nCorinthios : Et ego fratres.,\npag. 287.\n\n* Si vero; Dominica fuerit,\ndicantur Lectiones De Epistola\nprima ad Corinthios : De iis\nautem., pag. 295.\n\n* Si festum S. Hilarii transferri contigerit, dicantur in\nj. Nocturno Lectiones de Scriptura currente,\n\nIN Il. NOCTURNO,\n\n(Ex Fortunato, aliisque prob.\nAuct. et ex Brev. Rom.)\n\nLectio iv.\n\nTis in Aquitánia nóbili génere natus, doctrina et eloquéntia excélluit.\nQui primum in matrimónio\nquasi mónachi vitam egit :\ndeinde proptersing uláres virtutes Pictavórum Episcopus creá-.\ntur : quod munus episcopále sic\ngessit, ut a fidélibus summam\nlaudem  consequerétur, Quo\ntémpore, cum terróribus, bonórum spoliatióne, exsilio, et\nomni crudelitáte Constántius\nimperátor Cathólicos vexáret,\nnisi ad Ariánas partes transirent :Hilárius tamquam firmis-\n[simum murum se Ariánis op-\npónens, illórum furórem in se\nconcitávit. Itaque multis petitus insidiis, tandem dolo Saturnini Arelaténsis Episcopi, de\nsynodo Biterréusi in Phrygiam relegátus est : ubi et\nmortuum suscitávit, et libros\nduódecim scripsit de Trinitátc\ncontra Ariános.\n\nLectio v.\n\nUADRIENNIO post, coacto\nQ'oacilio ad  Seléuciam\nIsáurize urbem, Hilárius adésse compulsus est : ac deinde\nCoustantinópolim — proféctus,",
+ "chars": 2317,
+ "word_count": 379,
+ "mean_conf": 87.74,
+ "weak_pct": 9.5,
+ "weak_words": [
+  [
+   28.3,
+   "—"
+  ],
+  [
+   59.8,
+   "Dóminus."
+  ],
+  [
+   10.6,
+   "Sanctus,"
+  ],
+  [
+   46.1,
+   "FR."
+  ],
+  [
+   43.7,
+   "féssor.;,"
+  ],
+  [
+   50.5,
+   "beátum"
+  ],
+  [
+   62.4,
+   "Hilà-"
+  ],
+  [
+   26.0,
+   "vitae"
+  ],
+  [
+   26.5,
+   "czelis."
+  ],
+  [
+   16.0,
+   "phanig"
+  ],
+  [
+   34.6,
+   "Epiphania"
+  ],
+  [
+   69.4,
+   "quiae"
+  ],
+  [
+   43.8,
+   "cumamíctans"
+  ],
+  [
+   63.6,
+   "pag."
+  ],
+  [
+   63.6,
+   "287."
+  ],
+  [
+   9.3,
+   "RII."
+  ],
+  [
+   59.9,
+   "5,"
+  ],
+  [
+   64.0,
+   "HILARI."
+  ],
+  [
+   3.7,
+   "Epistola"
+  ],
+  [
+   23.7,
+   "iis"
+  ],
+  [
+   31.2,
+   "*"
+  ],
+  [
+   30.4,
+   "Tis"
+  ],
+  [
+   66.3,
+   "proptersing"
+  ],
+  [
+   66.3,
+   "uláres"
+  ],
+  [
+   37.6,
+   "creá-."
+  ],
+  [
+   37.5,
+   ":Hilárius"
+  ],
+  [
+   37.5,
+   "tamquam"
+  ],
+  [
+   0.0,
+   "[simum"
+  ],
+  [
+   65.5,
+   "peti-"
+  ],
+  [
+   46.6,
+   "insidiis,"
+  ],
+  [
+   68.7,
+   "Biterréusi"
+  ],
+  [
+   66.2,
+   "mortuum"
+  ],
+  [
+   48.7,
+   "coacto"
+  ],
+  [
+   4.2,
+   "Q'oacilio"
+  ],
+  [
+   48.7,
+   "compülsus"
+  ],
+  [
+   50.9,
+   "Coustantinópolim"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.33
+}

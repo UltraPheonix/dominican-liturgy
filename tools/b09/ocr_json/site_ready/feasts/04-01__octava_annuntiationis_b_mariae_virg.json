@@ -10,12 +10,12 @@
   "pdf_page_list": [
     1128
   ],
-  "chars": 311,
+  "chars": 354,
   "oratio": null,
   "hours": {
-    "full": "e ipsa fiat Officium ut positum est pag.\n988.\net sequentibus.\nDIE\nI. APRILIS.\nIN OCTAVA\nANNUNTIATIONIS B. M. V.\nSOLEM NE.\nT Si Octava\ndies Annuntiationis B. Mariae Virginis Tempore\nQuadragesima\ncelebranda\nfuerit, omnia\nfiant\nut\npag.\n1029. et sequentibus\nnotatum est.\nT Si vero post Pascha\ncelebranda fuerit, de"
+    "full": "ipsa fiat Officium ut positum est pag. 988.\net sequentibus.\n\nDIE I. APRILIS.\n\nIN OCTAVA\nANNUNTIATIONIS B. M. V.\nSOLEMNE.\n\n1 Si Octava dies Annuntiationis B. Mariæ Virginis Tem-\n\nFRANCISCI DE PAULA.\n\n-——— À\npore Quadragesima — cg.\nbranda fuerit, omnia fiant ut\npag. 1029. et sequentibus np.\ntatum est.\n\nT1 SSi vero post Pascha cele.\nbranda fuerit, de ipsa"
   },
-  "text": "e ipsa fiat Officium ut positum est pag.\n988.\net sequentibus.\nDIE\nI. APRILIS.\nIN OCTAVA\nANNUNTIATIONIS B. M. V.\nSOLEM NE.\nT Si Octava\ndies Annuntiationis B. Mariae Virginis Tempore\nQuadragesima\ncelebranda\nfuerit, omnia\nfiant\nut\npag.\n1029. et sequentibus\nnotatum est.\nT Si vero post Pascha\ncelebranda fuerit, de\n",
+  "text": "ipsa fiat Officium ut positum est pag. 988.\net sequentibus.\n\nDIE I. APRILIS.\n\nIN OCTAVA\nANNUNTIATIONIS B. M. V.\nSOLEMNE.\n\n1 Si Octava dies Annuntiationis B. Mariæ Virginis Tem-\n\nFRANCISCI DE PAULA.\n\n-——— À\npore Quadragesima — cg.\nbranda fuerit, omnia fiant ut\npag. 1029. et sequentibus np.\ntatum est.\n\nT1 SSi vero post Pascha cele.\nbranda fuerit, de ipsa\n",
   "source": {
     "book": "Breviarium O.P. 1909 (Cormier)",
     "method": "page OCR JSON → calendar alignment → hour split"

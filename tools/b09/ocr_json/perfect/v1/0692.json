@@ -1,0 +1,160 @@
+{
+ "volume": 1,
+ "pdf_page": 692,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "&ob FERIA V. POST D\n\nArréptum Dóminum fustibus\nimpetit :\n\nNunc cadit cólaphis, nunc\n\nquatit hórridis\nDivínum caput ictibus.\nHun finis scélteri : tráditur\nimprobo\nChristus carnifici; nec mora,\nbárbarus\nIn Regem superum non timet\nÍmpio\nAusu vértere déxteram.\nAUDITE o pópuli : Numen\namabile,\nManánte ex humeris undique\nsánguine,\nLictóris rábidi sustinet impetum,\nEtvocem premit innocens,\n\nQuis non illácrimet? Jam\n\nnova cóndidit\nTorménta indómitze gentis\niniquitas :\n\nInfigit cérebro, proh dolor !\n\nfferis\nSertum vépribus ásperum.\nHEU crimen! tráhitur funibus ímprobis\nFunésti Dóminus supplicii ad\nlocum :\nIllic oppétiit fánere, spiritum\nPatri restituens suo.\nPASSO pro miseris tam fera\nvulnera\nIn terris résonet débita glória;\nSacrumque assídue nomen in\naethera\nHumánum genus éfferat.\nAmen,\n\nY. Oblátus est, quia ipse vóluit. Ez. Et livóre ejus sanáti suIus.\n\nAd Magnificat Ana. Depónens Joseph corpus Jesu invólvit síndone, et pósuit eum\ni monuménto excíso. Fuit\nplanctus magnus in illa die.\nMulieres autem sedéntes conKJDQOM. SEXAGESIM.JE,\n\ntra sepulcrum dolébant, sicut\ndoléri solet in. morte primogéniti. Oratio,\nOmnipotens sempitérne\nDeus, qui, humáno géneri\nad imitándum Rhumilitátis ex.\némplum, Salvatórem nostrum\ncarnem sumere, et crucen subire fecisti : concéde propítius\nut, sicut solémnem commemoratiónem Passiónis ejus celebrámus, ita et patiéntie\nipsíus habére documénta, et\nresurrectiónis consórtia mereámur. Per eumdem,\n\nFERIA QUINTA\nPOST DOM. SEXAGESIALE.\nIN TRANSLATIONE\nS. CATHARIN;E SENENSIS\nVIRG. ORD, PR/ED,\n\nTOTCM DUPLEX.\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Immor-\n\ntáli laude Catharina Virgo\nSenénsis est efferénda : quandóquidem — suae  sanctitátis\nprastántia univérso géneri\nhumáno  innótuit. Psalmus\nLaudáte pueri. cum ceteris,\npag. 145-\n\nCapitulum. Sap. 8.\nANC amávi, et exquisivi a\njuventute mea, el qu&-\n\nsivi sponsam mihi eam assumere, et amátor factus sum\nformæ illius, dicit Dóminus\nomnipotens.\n\nEy. Vitam Catharinæ inno-\n\ncentissimam mirácula illa no-\ntíssimam efficiunt, * Quae vtvens atque vita functa líquido\nosténdit. X. Curávit ægrótos,\nvitam mórtuis restítuit, et id\ngenus multa fecit. — Quae vtvens. Glória. Quie vivens.",
+ "chars": 2160,
+ "word_count": 328,
+ "mean_conf": 86.82,
+ "weak_pct": 10.98,
+ "weak_words": [
+  [
+   30.8,
+   "&ob"
+  ],
+  [
+   61.2,
+   "cadit"
+  ],
+  [
+   23.5,
+   "Hun"
+  ],
+  [
+   31.1,
+   "scélteri"
+  ],
+  [
+   50.9,
+   "déxteram."
+  ],
+  [
+   0.0,
+   "amabile,"
+  ],
+  [
+   57.7,
+   "impe-"
+  ],
+  [
+   69.1,
+   "ásperum."
+  ],
+  [
+   64.5,
+   "ímprobis"
+  ],
+  [
+   3.2,
+   "spiritum"
+  ],
+  [
+   39.8,
+   "éfferat."
+  ],
+  [
+   67.0,
+   "Ius."
+  ],
+  [
+   24.4,
+   "Mulieres"
+  ],
+  [
+   0.0,
+   "KJDQOM."
+  ],
+  [
+   17.7,
+   "SEXAGESIM.JE,"
+  ],
+  [
+   64.3,
+   "sicut"
+  ],
+  [
+   65.0,
+   "in."
+  ],
+  [
+   58.4,
+   "géneri"
+  ],
+  [
+   68.9,
+   "Rhumilitátis"
+  ],
+  [
+   52.1,
+   "eumdem,"
+  ],
+  [
+   17.5,
+   "CATHARIN;E"
+  ],
+  [
+   69.9,
+   "PR/ED,"
+  ],
+  [
+   69.3,
+   "TOTCM"
+  ],
+  [
+   45.3,
+   "—"
+  ],
+  [
+   54.8,
+   "suae"
+  ],
+  [
+   64.1,
+   "géneri"
+  ],
+  [
+   62.7,
+   "Psalmus"
+  ],
+  [
+   22.8,
+   "qu&-"
+  ],
+  [
+   65.9,
+   "assü-"
+  ],
+  [
+   10.4,
+   "illius,"
+  ],
+  [
+   60.1,
+   "dicit"
+  ],
+  [
+   49.3,
+   "Catharinze"
+  ],
+  [
+   55.7,
+   "efficiunt,"
+  ],
+  [
+   30.0,
+   "Quae"
+  ],
+  [
+   61.5,
+   "vt-"
+  ],
+  [
+   35.6,
+   "Quie"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.13
+}

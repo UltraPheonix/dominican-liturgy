@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 301,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 173.0,
+ "text": "— IN NATIVITA'\n\n— MÀ\nPsalmus 111.\n\ngATUS vir, qui timet Dóminum : * in mandátis ejus\nvolet nimis. :\n\nPotens in terra erit semen\nejus : * generátio rectórum\nbenedicétur.\n\nGlória, et divitiae in domo\nejus : * et justítia ejus manet\nin saeculum sæculi.\n\nExórtum est in ténebris lumen rectis : * miséricors, et\nmiserátor, et justus.\n\nJucándus homo qui miserétur\net cómmodat, * dispónet sermónes suos in judício : * quia\nin ætérnum non commovébitur.\n\nIn memória aetérna erit justus : * ab auditióne mala non\ntimcbit.\n\nParátum cor ejus speráre in\nDómino, * confirmátum est\ncor ejus : * non commovébitur\ndonec despíciat inimicos suos.\n\nDispérsit, dedit paupéribus :*\njustítia ejus manet in saeculum\nseculi, * cornu ejus exaltábitur in glória.\n\nPeccátor vidébit, et irascétur; * déntibus suis fremet et\ntabéscet : * desidérium peccatórum períbit.\n\nAna. Exórtum est in ténebris\nlumen rectis corde : misériCors, et miserátor, et justus\nDóminus.\n\nPsalmus 129.\n\nD profundis clamávi ad tc\nA Dómine : * Dómine exáudi vocem meam :\nFiant aurestuz intendéntes,*\nin vocem deprecatiónis meæ.\nSi iniquitátes observáveris\nDómine : * Dómine quis sustinébit ?\n\nQuia apud te propitiátio\nest : * et propter legem tuam\nsustinui te Dómine.\n\nSustínuit ánima mea in verbo\nejus : * sperávit ánima mea in\nDómino.\n\nA custódia matutina usque ad\nnoctem : * speret Israel in\nDómino.\n\nQuia apud Dóminum misericórdia : * et copiósa apud\neum redémptio.\n\nEt ipse rédimet Israel, * ex\nómnibus iniquitátibus ejus.\n\nAa. Apud Dóminum misericórdia : et copiósa apud\neum redémptio.\n\nPsalmus 131.\n\nMemento Dómine David, *\net omnis mansuetudinis\nejus.\n\nSicut jurávit Dómino, * votum vovit Deo Jacob :\n\nSi introíero in tabernáculum\ndomus meæ, * si ascéndero in\nlectum strati mei :\n\nSi dédero somnum óculis\nmeis, * et pálpebris meis dormitatiónem :\n\nEt réquiem tempóribus meis :\ndonec invéniam locum Dómino, * tabernáculum Deo Jacob.\n\nEcce audivimus eam in\nEphrata : * invénimus eam in\ncampis silvae.\n\nIntroibimus in tabernáculum\nejus : * adorábimus. in loco,\nubi stetérunt pedes ejus.\n\nSurge Dómine in réquiem\ntuam, * tu et arca sanctificatiónis tuae.\n\nSacerdótes tui induántur justitiam : * et sancti tui exsul-\n\n;|tent.\n.|. Propter David servum tuum,*\nnon avértas fáciem Christi tut.",
+ "chars": 2237,
+ "word_count": 394,
+ "mean_conf": 89.44,
+ "weak_pct": 6.6,
+ "weak_words": [
+  [
+   0.0,
+   "MÀ"
+  ],
+  [
+   25.6,
+   "gATUS"
+  ],
+  [
+   69.6,
+   "generátio"
+  ],
+  [
+   55.2,
+   "divitiae"
+  ],
+  [
+   19.2,
+   "saeculum"
+  ],
+  [
+   44.9,
+   "szeculi."
+  ],
+  [
+   0.0,
+   "zetérnum"
+  ],
+  [
+   49.6,
+   "aetérna"
+  ],
+  [
+   36.6,
+   "timcbit."
+  ],
+  [
+   44.2,
+   "€"
+  ],
+  [
+   31.5,
+   ":€"
+  ],
+  [
+   0.0,
+   "saeculum"
+  ],
+  [
+   65.2,
+   "D"
+  ],
+  [
+   57.9,
+   "A"
+  ],
+  [
+   69.9,
+   ":"
+  ],
+  [
+   69.9,
+   "*"
+  ],
+  [
+   65.7,
+   "Fiant"
+  ],
+  [
+   57.8,
+   "observáveris"
+  ],
+  [
+   51.8,
+   "218"
+  ],
+  [
+   0.0,
+   "sustinui"
+  ],
+  [
+   47.4,
+   "Aa."
+  ],
+  [
+   13.0,
+   "introíero"
+  ],
+  [
+   31.5,
+   "adorábimus."
+  ],
+  [
+   62.2,
+   "tuae."
+  ],
+  [
+   45.1,
+   "exsul-"
+  ],
+  [
+   27.9,
+   ";|tent."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.07
+}

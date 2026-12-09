@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 1255,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "OFFICIUM S5. THO\n\nAD PRIMAM.\n\nAna. Dómine quinque talénta. de Communi unius Confessoris (Tempore vero Paschali\nAna Sancti tui, de Communi\nSanctorum ejusdem  Temporis). ! !\n\nCapitulum Regi ssculórum\nimmortáli, Preces et Oratio\nIn hac hora.\n\nAD TERTIAM,\nSEXTAM ET NONAM.\n\nAntiphonzede Communi unius\nConfessoris (Tempore vero Paschali, Antiphonae de Communi Sanctorum ejusdem Temporis).\n\nCapitula, IR. et V X. dc\nCommuni unius Confessoris,\n\nDicta Nona terminatur hoc\nOfficium.\n\n^1 Ex cousuetudine antiqua\net approbata aliquarum  Pravinciarum, vel Conventuum,\nin illis fit Feria quarta, vcl\nalia Feria Officium de alio\nSancto Ordinis : quce consuetudo servanda est.\n\nFro tertia. Lectione dicatur\nsingulis mensibus una ex his\nordine infra posito notatis.\n\nMENSE DECEMBRI.\n\n(Ex Bulla Canoniz. et probatis\nAuct. vitae ejus, et ex Brev.\nRomano.)\n\nLectio ii.\nLLUSTRISSIMUM  christiáni\nOrbis decus, et Ecclésia lumen, beatissimus vir Thomas\n\"Aquinas, Landulpho cómite\n\nAquináte, et Theodóra Thea-\n\nuni cómitis filia, e gente CaMA AQUINATIS. 141*\n\nrácciola, nobilibus paréntibus\nnatus est. Cum infántulum nutrix vellet abliuere, chártulam\n& terra sublátam compréssa\nmanu válide ipse retinuit :\nquam nutrix, ut eum lavare\nposset, extráhere conáta est.\nSed illo ácriter flente, nutrix\npietáte commóta importunior\nesse nóluit : ac relicta in manu\nchártula, illum àbluit, remque\ntotam matri ejus indicávit.\nQui aegre tandem manum\ninfántis apériens, chartam, in\nqua Salutátio Angélica scripta\nerat, abstráxit : is vero eam\nplorátu et gestu répetens, mox\nrédditam deglutivit.\n\nMENSE JANUARIO.\nLectio iij.\n\nUINTUM annum agens,\n\nbeátus Thomas monachis\nsancti Benedicti Cassinátibus\npietáte et primis litterárum\nrudiméntis imbuéndus tráditur. Inde Neápolim studiórum causa missus, dum adhuc infra pubertátis annos\nexsisteret, Fratrum Praedicatórum Ordinem suscépit, Sed\nmatre id indigne ferénte, Lutétiam Parisiórum mittitur :\nquo in itinere per vim a fràtribus raptus, et in arcem perductus, ibíque vàrie exagitátus ut sanctum propósitum\nmutáret, mulierem étiam, quæ\nad labefactándam ejus constántiam introducta fuerat, titióne fugávit. Mox flexis 'génibus ante signum crucis\norans, ibique somno corréptus,\nper quiétem sentíre visus est\nsibi ab Angelis constringi\nJumbos : quo ex témpore,\nomni póstea libidinis sensu\ncáruit.",
+ "chars": 2305,
+ "word_count": 352,
+ "mean_conf": 86.73,
+ "weak_pct": 10.51,
+ "weak_words": [
+  [
+   63.3,
+   "S5."
+  ],
+  [
+   52.1,
+   "Afia."
+  ],
+  [
+   27.6,
+   "ris)."
+  ],
+  [
+   0.0,
+   "!"
+  ],
+  [
+   45.1,
+   "!"
+  ],
+  [
+   59.3,
+   "ssculórum"
+  ],
+  [
+   46.9,
+   "Antiphonae"
+  ],
+  [
+   0.0,
+   "IR."
+  ],
+  [
+   0.0,
+   "V"
+  ],
+  [
+   0.0,
+   "X."
+  ],
+  [
+   53.6,
+   "^1"
+  ],
+  [
+   60.9,
+   " Pra-"
+  ],
+  [
+   0.0,
+   "Officium"
+  ],
+  [
+   68.0,
+   "alio"
+  ],
+  [
+   25.1,
+   "quce"
+  ],
+  [
+   28.4,
+   "ii."
+  ],
+  [
+   22.3,
+   "Ecclésia"
+  ],
+  [
+   0.2,
+   "\"Aquinas,"
+  ],
+  [
+   47.0,
+   "uni"
+  ],
+  [
+   1.1,
+   "MA"
+  ],
+  [
+   48.0,
+   "AQUINATIS."
+  ],
+  [
+   13.9,
+   "nu-"
+  ],
+  [
+   23.0,
+   "abliüere,"
+  ],
+  [
+   68.1,
+   "relicta"
+  ],
+  [
+   62.4,
+   "Qui"
+  ],
+  [
+   39.0,
+   "aegre"
+  ],
+  [
+   65.7,
+   "eam"
+  ],
+  [
+   6.0,
+   "agens,"
+  ],
+  [
+   0.0,
+   "monachis"
+  ],
+  [
+   68.7,
+   "Neápolim"
+  ],
+  [
+   0.0,
+   "Praedica-"
+  ],
+  [
+   52.2,
+   "itinere"
+  ],
+  [
+   54.1,
+   "frà-"
+  ],
+  [
+   53.0,
+   "vàrie"
+  ],
+  [
+   67.9,
+   "exagitá-"
+  ],
+  [
+   69.6,
+   "'gé-"
+  ],
+  [
+   66.5,
+   "Jumbos"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.44
+}

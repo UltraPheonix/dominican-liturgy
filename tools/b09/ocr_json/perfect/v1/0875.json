@@ -1,0 +1,164 @@
+{
+ "volume": 1,
+ "pdf_page": 875,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "DIE IL. JAN. EIN OCT. S. STEPHA\n\nK. iij Sancte Dei pretióse\nProtomártyr Stéphane, qui\nvirtute caritátis circumfultus\nuándique, Dóminum pro inimíco exorásti pópulo, * Funde\npreces Pro devóto tibi nunc\ncollégio. X. Ut tuo propitiátus\nintervéntu, Dóminus nos purgátos a peccátis jungat cæli\ncivibus. — Funde preces pro devóto tibi nunc collégio. Glória.\nPro devóto tibi nunc collégio.\nCanticumTe Deum laudámus.\nAnte Laudes Y. Ora pro nobis\nbeáte Stéphane. lv. Ut digni\nefficiámur promissiónibus Christi,\nAD LAUDES.\nSuper Psalmos sola Ana. La-\npidavérunt Stéphanum, et ipse\ninvocábat Dóminum dicens :\nNe státuas illis hoc peccátum.\nPsalmus Dóminus regnávit.\ncum ceteris, pag. 17.\nCapitulum, Hymnus, Y. Ana\nad Benedictus et Oratio ut in\nLaudibus Festi, pag. 753.\nMemoria de S, Joanne :\nAna. Hic est discípulus ille,\nqui testimónium pérhibet de\nhis, et scimus quia verum est\ntestimónium ejus.\nY.Annuntiavérunt ópera Dei.\nR. Et facta ejus intellexérunt.\nOratio.\nEcclesiam tuam Dómine\nbenignus illustra : ut beáti\nJoánnis Apóstoli tui et Evangelistæ illumináta doctrinis,\nad dona pervéniat sempitérna.\nPer Christum.\nMemoria de SS. Innocentibus :\nAna. Herodes irátus occídit\nmultos pueros in Béthlehem\nJudæ civitáte David.\n*. Mirábilis Deus. E. [n Sanctis suis.\n\ne —\n\nOratio.\n\nDes cujus hodiérna die\n\npracónium — Innocéntes\nMártyres, non loquéndo sed\nmoriéndo, conféssi sunt : ómnia in nobis vitiórum mala\nmortifica; ut fidem tuam, quam\nlingua nostra lóquitur, étiam\nmóribus vita fateátur. Per\nChristum.\n\nMemoria de B. Maria Virgine\nin Laudibus :\n\nAna. Rubum, quem viderat\nMóyses incombustum, conservátam agnóvimus tuam laudábilem virginitátem : Dei Génitrix intercéde pro nobis.\n\nY. Benedictus qui venit in\nnómine Dómini. Ek. Deus Dóminus, et illáxit nobis.\n\nOratio.\n\nD:s qui salutis setérnze,\n\nbeátæ Marix virginitàáte\nfecuánda, humáno géneri præmia præstitísti : tribue, quaesumus, ut ipsam pro nobis intercédere sentiámus, per quam\nmeruimus auctórem vitæ suscipere : Dóminum nostrum\nJesum Christum Filium tuum,\nqui tecum vivit.\n\nAD PRETIOSA.\n\nLegendum est de Constitutionibus,\n\nAD PRIMAM,\n\nAna. Lapidavérunt Stéphanum, et ipse invocábat Dóminum dicens ; Ne státuas illis\nhoc peccátum.\n\nCapitulum Regi seculórum\nimmortáli.\n\nR;. Jesu Christe, Fili Dei vivi,\nmiserére nobis, * Alleliia, alleIia. Jesu Christe. WF. Qui natus es de Virgine Maria, Alle-\n]uia. Glória, Jesu Christe.",
+ "chars": 2370,
+ "word_count": 385,
+ "mean_conf": 87.3,
+ "weak_pct": 9.61,
+ "weak_words": [
+  [
+   41.7,
+   "S."
+  ],
+  [
+   44.0,
+   "K."
+  ],
+  [
+   37.3,
+   "caritátis"
+  ],
+  [
+   45.1,
+   "üándique,"
+  ],
+  [
+   31.8,
+   "X."
+  ],
+  [
+   17.0,
+   "—"
+  ],
+  [
+   17.0,
+   "Funde"
+  ],
+  [
+   48.0,
+   "lv."
+  ],
+  [
+   31.2,
+   "Ana"
+  ],
+  [
+   59.9,
+   "intellexérunt."
+  ],
+  [
+   48.2,
+   "benignus"
+  ],
+  [
+   17.7,
+   "gelistee"
+  ],
+  [
+   0.0,
+   "Ana."
+  ],
+  [
+   51.9,
+   "Judz"
+  ],
+  [
+   63.5,
+   "*."
+  ],
+  [
+   62.1,
+   "E."
+  ],
+  [
+   15.3,
+   "e"
+  ],
+  [
+   10.9,
+   "—"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   15.6,
+   "mortifica;"
+  ],
+  [
+   4.1,
+   "Ek."
+  ],
+  [
+   59.3,
+   "illáxit"
+  ],
+  [
+   0.0,
+   "D:s"
+  ],
+  [
+   50.7,
+   "setérnze,"
+  ],
+  [
+   0.0,
+   "beátze"
+  ],
+  [
+   2.7,
+   "Marix"
+  ],
+  [
+   44.1,
+   "virginitàáte"
+  ],
+  [
+   44.2,
+   "fecüánda,"
+  ],
+  [
+   66.2,
+   "prz-"
+  ],
+  [
+   58.6,
+   "przestitísti"
+  ],
+  [
+   69.2,
+   "Filium"
+  ],
+  [
+   55.5,
+   "PRIMAM,"
+  ],
+  [
+   62.3,
+   ";"
+  ],
+  [
+   8.9,
+   "R;."
+  ],
+  [
+   52.9,
+   "Alleliia,"
+  ],
+  [
+   20.3,
+   "Iia."
+  ],
+  [
+   41.3,
+   "WF."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

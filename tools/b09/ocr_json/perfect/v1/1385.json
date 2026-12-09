@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 1385,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "mE EROS\nCOMMUNE UNII\n\nfunctus evangélicae Fidei ope- |.\nratióne duplicávit.\nLectio ix.\nN ratióne autem  ponénda |.\njudicii exámen est : quo\nceléstis verbi usus, et réditus\ndispensáti talénti postulátur.\n[gitur cui erant quinque commisa, dómino revérso de\nquinque decem óbtulit : talis\nscilicet in Fide repértus, qualis\nin Lege : qui decem verbórum\nuinque libris Móysi, praeceptórum obediéntiam per grátiam evangélicae justificatiónis\nexpléverit. Igitur jubétur in\náudium Dómini introire, id\nest, in honórem glóriæ Christi\nrecipitur.\n\nCOMMUNE\n\nUNIUS DOCTORIS.\n\nOmnia fiant ut in Communi\nunius Confessoris Pontificis,\npag.67*. et sequentibus, præter hic notata.\n\nOratio.\n\nD qui pópulo tuo ætér-\n\nnze salutis beátum N. minístrum tribuisti : praesta quaesumus, ut quem doctórem vitae\nhabuimus in terris, intercessórem habére mereámur in caelis. Per.\n\nIN I. NOCTURNO.\n\nDe libro Ecclesiástici.\n\nLectio j. Cap. 14.\n\nEATUS vir, qui in sapientia\nmorábitur, et qui in justitia\nsua meditábitur, et in sensu\ncogitábit ^ circumspectiónem\n\nDei. Qui excógitat vias illius\nin corde suo, et in abscónditis\nsuis intélligens, vadens pos!\nUS DOCTORIS. 79*\n\nillam quasi investigátor, et in\nviis illius consistens : qui réspicit per fenéstras illius, et in\njánuis illius áudiens : qui requiéscit juxta domum illíus, et\nin pariétibus illius figens palum státuet cásulam suam ad\nmanus illius, et requiéscent in\ncásula illius bona per aevum :\nstátuet filios suos sub tégmine\nillius, et sub ramis ejus morábitur : protegétur sub tégmine\nillius a fervóre, et in glória\nejus requiéscet.\nLectio ij. Cap. 24.\nQ5 implet quasi Phison sapiéntiam, et sicut Tigris\nin dicbus novórum. Qui adímplet quasi Euphrátes sensum :\nqui multíplicat quasi Jordánis\nin témpore messis. Qui mittit\ndisciplínam sicut lucem, et assistens quasi Gehon in die vindémiæ. Qui pérficit primus\nscire ipsam, et infírmior non\ninvestigábit eam. A mari enim\nlabundavit cogitátio ejus : et\nconsilium illius ab abysso magna. Ego sapiéntia effudi flumina. Ego quasi trames aquae\nimménsæ de fluvio, ego quasi\nfluvii dióryx, et sicut aquaeductus exivi de paradiso.\n\nLectio iij.\n\n! 1x1 : Rigábo hortum meum\nD piantatiónum, et inebriabo prati mei fructum. Et ecce\nfactus est mihi trames abundans, et fluvius meus appro-\n\ninquávit ad mare : quóniam\ndoctrínam quasi antelucánum\nillumino ómnibus, et enarrábo\nilillam usque ad longinquum.\ni| Penetrábo omnes inferióres\n\ns | partes terræ, et inspíciam om-\n\ns| nes dormiéntes, et illuminábo\n\ntlomnes sperántes in Dómino.",
+ "chars": 2494,
+ "word_count": 409,
+ "mean_conf": 89.16,
+ "weak_pct": 7.58,
+ "weak_words": [
+  [
+   23.3,
+   "mE"
+  ],
+  [
+   23.3,
+   "EROS"
+  ],
+  [
+   64.5,
+   "|."
+  ],
+  [
+   45.3,
+   "judicii"
+  ],
+  [
+   0.0,
+   "celéstis"
+  ],
+  [
+   68.1,
+   "dispensáti"
+  ],
+  [
+   68.1,
+   "talénti"
+  ],
+  [
+   32.9,
+   "misa,"
+  ],
+  [
+   54.2,
+   "praece-"
+  ],
+  [
+   63.8,
+   "grá-"
+  ],
+  [
+   37.1,
+   "evangélicae"
+  ],
+  [
+   65.8,
+   "D"
+  ],
+  [
+   19.5,
+   "cae-"
+  ],
+  [
+   15.0,
+   "sapientia"
+  ],
+  [
+   54.0,
+   "justitia"
+  ],
+  [
+   63.7,
+   "^"
+  ],
+  [
+   32.7,
+   "illius"
+  ],
+  [
+   52.8,
+   "consistens"
+  ],
+  [
+   45.8,
+   "illius,"
+  ],
+  [
+   45.3,
+   "illius"
+  ],
+  [
+   69.9,
+   "démiz."
+  ],
+  [
+   11.7,
+   "consilium"
+  ],
+  [
+   17.2,
+   "imménsze"
+  ],
+  [
+   63.0,
+   "aquaedü-"
+  ],
+  [
+   52.9,
+   "!"
+  ],
+  [
+   44.5,
+   "1x1"
+  ],
+  [
+   25.4,
+   "piantatiónum,"
+  ],
+  [
+   67.3,
+   "inebria-"
+  ],
+  [
+   33.3,
+   "|ilillam"
+  ],
+  [
+   58.2,
+   "s"
+  ],
+  [
+   58.2,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.2
+}

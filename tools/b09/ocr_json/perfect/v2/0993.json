@@ -1,0 +1,156 @@
+{
+ "volume": 2,
+ "pdf_page": 993,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "pac ———\nDIE XXIV. OCTOERIS. S. I\n\nnon dixit, Ego sum Ráphael\nAngelus. Celávit in primo nómine dignitátem, ne fáceret\nlocatóri terrórem, Si enim diceret, Ego sum Angelus : non\nesset Tobíae mercenárius, Serváta est dignitas nóminis, ut\npostrémo magnitudo clarésceret dignitátis. Vidéte caríssimt\nquantum sit eleemósynæ méritum : Angelum méruit habére\noperárium. Vidétis quantum\npróficit mórtuos sepelire, ut\noblátio ejus per Angelum Raphaélem ad cæléstem ascénderet Majestátem, Vidétis quia\neleemósyna a morte liberat, et\nipsa purgat peccáta; facit purgatiónem oculórum : liberat a\n\nténebris peccatórum. Tobis via\nsua deducitur : Sara, tot viris\ncontristáta, per Angelum matrimónio copulátur.\n\nE. vj. Ubi introleris domum\ntuam, dixit Angelus Ráphael\nad Tobiam, statim adóra Dóminum Deum tuum : et grátias agens ei, accéde ad patrem\ntuum, et osculáre eum. * Statimque lini super óculos ejus\nex felle isto piscis, quem portas\ntecum; scias enim quóniam\nmox aperiéntur óculi ejus, et\nvidébit pater tuus lumen cæli,\net in aspéctu tuo gaudébit.\nX Tolle tecum ex felle isto\npiscis : erit enim necessárium.\n— Statimque lini, Glória, 5tatimque lini.\n\nIN III. NOCTURNO.\nPsalmus 95.\n\nCantate Dómino cánticum\n\nnovum : * cantáte Dómino\nomnis terra.\nCantáte. Dómino, et benedicite nómini ejus : * annuntiáte\nde die in diem salutáre ejus.\nRAPHAELIS ARCHANGELI, II\n\nAnnuntiáte inter gentes glóriam ejus, * in ómnibus pópulis mirabilia ejus.\n\nQuóniam magnus Dóminus,\net laudábilis nimis : * terribilis\nest super omnes deos.\n\nQuóniam omnes dii géntium\ndaemónia : * Dóminus autem\ncælos fecit. '\n\nConféssio, et pulchritudo in\nconspéctu ejus : * sanctimónia,\net magnificéntia in sanctificatióne ejus.\n\nAfférte Dómino pátriæ géntium, afférte Dómino glóriam\n\net honórem : * afférte Dómino\nglóriam nómini ejus.\n\nTóllite hóstias, et introite in\nátria ejus : * adoráte Dóminum in átrio sancto ejus.\n\nCommoveátur a fàcie ejus\nunivérsa terra: * dicite in gén-\ntibus quia Dóminus regnávit.\n\nEtenim corréxit orbem terrae\nqui non commovébitur : * ju-\ndicábit pópulos in zequitàáte,\n\nLæténtur cæli, et exsultet\nterra, * commoveátur mare, et\nplenitudo ejus : * gaudébunt\ncampi, et ómnia, qux: in eis\n\nsunt.\nTunc exsultábunt ómnia li-\ngna silvárum a fácie Dómini,\nquia venit : * quóniam venit\njudicáre terram.\n\nJudicábit orbem  terræ in\nsequitáte, * et pópulos in veri-\n\ntáte sua.\n\nAna., Est hic Sara Raguélis\nfilia, quæ tibi conjugio dábitur,\net omnis substántia ejus.\n\nPsalmus 96.\nOMINUS regnávit, exsultet\nterra : * læténtur insulæ\nmulte.\n.| Nubes, et caligo in circuitu\nejus : * justitia, et judicium\ncorréctio sedis ejus.",
+ "chars": 2590,
+ "word_count": 432,
+ "mean_conf": 88.93,
+ "weak_pct": 8.1,
+ "weak_words": [
+  [
+   0.0,
+   "pac"
+  ],
+  [
+   0.0,
+   "———"
+  ],
+  [
+   5.9,
+   "OCTOERIS."
+  ],
+  [
+   13.4,
+   "caríssimt"
+  ],
+  [
+   54.3,
+   "próficit"
+  ],
+  [
+   47.5,
+   "czeléstem"
+  ],
+  [
+   50.7,
+   "E."
+  ],
+  [
+   55.3,
+   "introleris"
+  ],
+  [
+   32.5,
+   "Tobiam,"
+  ],
+  [
+   62.7,
+   "gaudébit."
+  ],
+  [
+   63.0,
+   "X"
+  ],
+  [
+   57.5,
+   "lini,"
+  ],
+  [
+   50.7,
+   "5ta-"
+  ],
+  [
+   27.4,
+   ":"
+  ],
+  [
+   51.2,
+   "Cantáte."
+  ],
+  [
+   54.4,
+   "II"
+  ],
+  [
+   42.0,
+   "'"
+  ],
+  [
+   51.0,
+   "pulchritüdo"
+  ],
+  [
+   36.9,
+   "tium,"
+  ],
+  [
+   49.5,
+   "fàcie"
+  ],
+  [
+   51.6,
+   "zequitàáte,"
+  ],
+  [
+   47.6,
+   "Lzeténtur"
+  ],
+  [
+   68.2,
+   "qux:"
+  ],
+  [
+   52.2,
+   "|"
+  ],
+  [
+   52.2,
+   "sunt."
+  ],
+  [
+   60.5,
+   "|gna"
+  ],
+  [
+   64.1,
+   "silvárum"
+  ],
+  [
+   14.5,
+   "sequitáte,"
+  ],
+  [
+   62.0,
+   "Aiia,"
+  ],
+  [
+   60.5,
+   "conjugio"
+  ],
+  [
+   66.7,
+   "dábitur,"
+  ],
+  [
+   57.3,
+   "Psalmus"
+  ],
+  [
+   59.5,
+   "lzeténtur"
+  ],
+  [
+   0.0,
+   "multe."
+  ],
+  [
+   0.0,
+   "||ejus"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.68
+}

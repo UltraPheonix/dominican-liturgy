@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 256,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 194.0,
+ "text": "170 DOMINICA 1\n\nAd Magnificat Ana. Veni\nDómine visitáre nos jn pace,\nut letémur coram te corde\nperfécto. Oratio.\n\nxciTA Dómine corda nostra\n\nad praeparándas Unigéniti\ntui vias, ut per ejus advéntum\npurificátis tibi méntibus servíre\nmereámur : Qui tecum vivit.\n\nDOMINICA II. ADVENTUS.\nAD MATUTINUM.\n\nInvitatorium. Rex noster advéniet Christus : * Quem Joánnes pradicávit Agnum esse\nventurum.\n\nHymnus Verbum supérnum\npródiens., pag. 2.\n\nIN I. NOCTURNO.\n\nPsalmi ut in Psalterio, pagg.\n4-9.; super Psalmos sola Ana\nSciéntes., pag. 9.; Y. Ex Sion.,\nibidem.\n\nDe Isaía Prophéta.\n\nLectio j. , Cap. 14.\nOPE est ut véniat tempus\nejus, et dies ejus non elon-\n\ngabuntur. Miserébitur enim\nDóminus Jacob, et éliget adhuc de Israel, et requiéscere\neos fáciet super humum suam :\nadjungétur ádvena ad eos, et\nadhærébit dómui Jacob. Et\ntenébunt eos pópuli, et adducent eos in locum suum : et\npossidébit eos domus Israel\nsuper terram Dómini in servos\net ancillas : et erunt capiéntes\ncos, qui se céperant, et subjicient exactóres suos, Hec dicit Dóminus Deus : Convertímini ad me, et salvi éritis.\n\nEy. Deo grátias.\n\nK. j. Jerusalem, cito véniet\nsalus tua : quare mæróre conSumeris? numquid consiliárius\nnon est tibi, quia innovávit te.\n1. ADVENTUS. —\n\n( dolor? *Salvábo te, et liberábo\nte, noli timére. Y. Israel si me\naudíeris, non erit in te Dey\nrecens, neque adorábis Deum\naliénum : ego enim Dóminus\n— Salvábo te.\nLectio ij.\nT erit in die illa : cum ré.\nE quiem déderit tibi Deus\na labóre tuo, et a concussióne\ntua, et a servitute dura, qua\nante servísti : sumes parábolam istam contra regem Baby.\nlónis, et dices : Quómodo ces.\nsávit exáctor, quiévit tribu.\ntum? . Contrivit — Dóminus\nbáculum impiórum, virgam\ndominántium, cædéntem pó.\npulos in indignatióne, plaga\ninsanábili, subjiciéntem in furóre gentes, persequéntem\ncrudéliter. Hæc dicit ...\n\nRr ij. Ecce Dóminus véniet,\net omnes sancti ejus cum eo, et\nerit in die illa lux magna : et\nexibunt de ]Jerusalem sicut\naqua munda : et regnábit Dóminus in cetérnum * Super\nomnes gentes. Y. Ecce Dóminus cum virtute véniet : et regnum in manu ejus, et potéstas, et impérium. — Super\nomnes gentes.\n\nLectio iij.\n\nUOMODO cecidísti de cælo\n\nlucifer, qui mane oriebaris? corruísti in terram, qui\nvulnerábas gentes? qui dicébas in corde tuo : In cœlum\nconscéndam, super astra Del\nexaltábo sólium meum, sedébo\nin monte testaménti, in latéribus aquilónis. Ascéndam super\naltitudinem  nubium, símilis\nero Altíssimo. Verumtamen ad\ninférnum detrahéris in profundum laci. Hæc dicit ...\n\nLL",
+ "chars": 2510,
+ "word_count": 433,
+ "mean_conf": 90.4,
+ "weak_pct": 6.7,
+ "weak_words": [
+  [
+   51.8,
+   "letémur"
+  ],
+  [
+   63.2,
+   "praeparándas"
+  ],
+  [
+   68.3,
+   ","
+  ],
+  [
+   64.6,
+   "adhzrébit"
+  ],
+  [
+   3.3,
+   "Hec"
+  ],
+  [
+   69.6,
+   "Ey."
+  ],
+  [
+   29.7,
+   "mzeróre"
+  ],
+  [
+   24.6,
+   "Sumeris?"
+  ],
+  [
+   69.0,
+   "te."
+  ],
+  [
+   66.1,
+   "—"
+  ],
+  [
+   61.7,
+   "|"
+  ],
+  [
+   62.9,
+   "("
+  ],
+  [
+   50.0,
+   "liberábo"
+  ],
+  [
+   50.5,
+   "|te,"
+  ],
+  [
+   30.2,
+   "audíeris,"
+  ],
+  [
+   39.5,
+   "|aliénum"
+  ],
+  [
+   64.6,
+   "parábo-"
+  ],
+  [
+   34.5,
+   "."
+  ],
+  [
+   61.0,
+   "pó."
+  ],
+  [
+   65.6,
+   "Rr"
+  ],
+  [
+   62.5,
+   "ij."
+  ],
+  [
+   48.5,
+   "]Jerüsalem"
+  ],
+  [
+   62.1,
+   "cetérnum"
+  ],
+  [
+   45.1,
+   "UOMODO"
+  ],
+  [
+   7.3,
+   "czelum"
+  ],
+  [
+   69.1,
+   "aquilónis."
+  ],
+  [
+   41.5,
+   "altitüdinem"
+  ],
+  [
+   41.5,
+   " nübium,"
+  ],
+  [
+   0.0,
+   "LL"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.34
+}

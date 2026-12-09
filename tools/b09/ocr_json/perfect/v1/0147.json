@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 147,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 183.0,
+ "text": "\nFERIA TERTIA AD\n\nMODUS DICENDI PRECES\nIN LAUDIBUS : (\n\nCum de Feria agitur fiuntque |:\nprostrationes, praeterquam in |!\nParasceve et Sabbato sancto,\n\nost Antiphonam ad Benedictus, dicuntur Preceshoc modo:\n\nKyrie eléison. Christe eléison.\nKyrie eléison. Pater noster. Et\nne nos.\n\nResponso Sed libera nos a\nmalo., immediate additur Dóminus vobíscum. Orémus. et\nOratio pro Tempore dicenda.\n\nFinita Oratione, seu finitis\nOrationibus (si plures dicendae\noccurrerint), dictoque iterum\nDóminus vobíscum, ac deinde\nBenedicámus Dómino. Ey. Deo\ngrátias, terminantur Laudes\nut notatur post Vesperas Sabbati,nisiconsequenterdicendus\nfuerit Y. Pretiósa.\n\nAB OCTAVA PASCH/E\nAD ASCENSIONEM :\n\nDiebus Ferialibus, Psalmus\nDóminus regnávit. et ceteri dicuntur ad Laudes sicut in Dominicis, pag. 17.\n\nSuper Psalmos Ana. Alleluia,\nalleluia.\n\nCapitulum Christus resurgens.,\nHymnus Sermóne blando.\nV. Gavísi sunt, pag. 22.\n\nAd Benedictus(exceptis Feriis\nRogationum) Antiphona qua\nproprio loco per hebdomadam\ndicenda notatur. Omittuntur\nPreces et Prostrationes.\n\nAd Memoriam de Cruce (quæ\nquotidie usque ad Vigiliam\nAscensionis exclusive facienda\nest) Antiphona Crucifixus.,\nY. Dicite., Oratio Deus, qui\npro nobis., pag. 23.\n\nPost ultimam Orationem, dicto Dóminus vobíscum., sequitur : Benedicámus Dómino,\nalleluia. E. Deo grátias, alleluia.\n\nFERIA TERTIA.\nAD MATUTINUM.\n\nInvitatorium. Jubilémus Deo\n* Salutári nostro.\n\n« Prædictum Invitatorium\ndicatur Feria tertia ad Matutinum, quando de Tempore agitur, ab Octava Epiphaniæ\n\nusque ad Feriam tertiam post\n\nDominicam quartam Quadragesimæ inclusive, et ab Octava Trinitatis usque ad Adventum exclusive.\n\nHymnus, qui pro Tempore\nad Matutinum Dominice in\nPsalterio notatus fuerit.\n\nIN NOCTURNO.\n\n* Sequentes Psalmi et sequentes Antiphonae super Psalmos in Nocturno dicantur,\nquando de Feria tertia agitur\nab Octava Epiphania usque\nad Feriam tertiam Majoris\nhebdomadae inclusive, et ab\nOctava Trinitatis usque ad\n\nNativitatem Domini.\n* Psalmi de Nocturno bini et\nbini terminantur per Y. Glória\n\nPatri.\n\nPsalmus 38.\nix1;Custódiam vias meas:*\nut non delínquam in lin-\n\ngua mea.\n\nPósui ori meo custódiam, *\ncum consísteret peccátor ad-\nvérsum me.\nObmutui, et humiliátus sum,\nlet silui a bonis : * et dolor\n\nmeus renovátus est.",
+ "chars": 2247,
+ "word_count": 341,
+ "mean_conf": 90.79,
+ "weak_pct": 7.04,
+ "weak_words": [
+  [
+   10.7,
+   "——"
+  ],
+  [
+   26.0,
+   "("
+  ],
+  [
+   57.6,
+   "praeterquam"
+  ],
+  [
+   57.0,
+   "|!"
+  ],
+  [
+   34.9,
+   "ctus,"
+  ],
+  [
+   34.9,
+   "dicuntur"
+  ],
+  [
+   37.2,
+   "dicendae"
+  ],
+  [
+   48.0,
+   "grátias,"
+  ],
+  [
+   63.4,
+   "Y."
+  ],
+  [
+   68.9,
+   "resürgens.,"
+  ],
+  [
+   45.4,
+   "Sermóne"
+  ],
+  [
+   54.5,
+   "V."
+  ],
+  [
+   54.5,
+   "Gavísi"
+  ],
+  [
+   29.7,
+   "sunt,"
+  ],
+  [
+   36.7,
+   "Ascensionis"
+  ],
+  [
+   64.1,
+   "Crucifixus.,"
+  ],
+  [
+   69.6,
+   "Y."
+  ],
+  [
+   35.8,
+   "Przdictum"
+  ],
+  [
+   63.7,
+   "gesimze"
+  ],
+  [
+   56.5,
+   "Epiphania"
+  ],
+  [
+   18.5,
+   "hebdomadae"
+  ],
+  [
+   63.9,
+   "ix1;Custódiam"
+  ],
+  [
+   48.9,
+   "Obmütui,"
+  ],
+  [
+   67.9,
+   "silui"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.04
+}

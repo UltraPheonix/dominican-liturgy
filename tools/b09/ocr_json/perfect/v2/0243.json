@@ -1,0 +1,136 @@
+{
+ "volume": 2,
+ "pdf_page": 243,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "OFFICIUM DI\n\nu;£ in Officio Dominicali et\nad Adventum proprio loco\nsecundum quod in Psalterio, au\nTrinitatis et ejus Feriis sunt sig.\n\nIN FESTO S5.\n\nTOTUM I\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. O beáta,\net benedícta, et eloriósa Trinitas : Pater, et Filius, et Spiritus sanctus, Psalmus Laudáte\npueri. cum ceteris, pag. 145.\n\nCapitulum. Rom. tr.\n\nALTITUDO divitiárum sa-\n\npiéntize, et sciéntiæ Dei :\nquam incomprehensibilia sunt\njudícia ejus, et investigábiles\nvise ejus!\nR. Honor, virtus, et potéstas,\net impérium sit Trinitáti in\nUnitáte, Unitáti in Trinitáte,\n* In perénni sæculórum témpore. V, Trinitáti lux perénnis,\nUnitáti sit decus pérpetim. —\nn perénni saeculórum témpore,\nGlória. In. perénni sæculórum\ntémpore.\n\nHymnus.\n\nDESTO sancta Trinitas,\n\nPar splendor, una Déitas,\nQuæ exstas rerum ómnium\n\nine fine princípium.\n\nE *celórum milítia\nLaudat, adórat, prædicat,\nl'ripléxque mundi máchina\nBenedicit per saecula.\n\nPHED, 1i, — f\n\nE TEMPORE.\n\n. in Officio Feriali a Trinitate\nnotata non sunt, dicenda sunt\nt in Dominica j. post Octavam\nnata.\n\nTRINITATIS.\n\nDUPLEX.\n\nAd duos priores versus se-\n\nquentis Strophæ genuflectitur :\nADSUMUS et nos cérnui\nTe adorántes fámuli :\nVota precésque supplicum\nHymnis junge cæléstium.\nUNUM te lumen crédimus,\nQuod et ter idem cólimus :\nAlpha et Oméga quem dícimus,\nTe laudat omnis spiritus.\nLaus Patri sit ingénito,\n\nLaus ejus Unigénito :\n\nLaus stt sancto Spiritui,\n\nTrino Deo et simplici. Amen.\n\nY. Benedicámus Patrem et\nFilium cum sancto Spíritu.\nE. Laudémus et superexaitémus eum in saecula.\n\nAd Magnificat Ana. Grátias\ntibi Deus, grátias tibi, vera et\nuna Trínitas, una et summa\nDéitas, sancta et una Unitas.\n\nOratio,\n\nOmnipotens sempitérne\n\nDeus, qui dedísti fámulis\ntuis in confessióne veræ fidei\nstérn; — Trinitátis — glóriam\nagnóscere : et in poténtia majestátis | adoráre | Unitátem;\nquiesumus ut ejusdem fídet\nfirmitáte. ab. ómnibus semper\nmuniámur advérsis. Per.",
+ "chars": 1913,
+ "word_count": 302,
+ "mean_conf": 86.65,
+ "weak_pct": 9.93,
+ "weak_words": [
+  [
+   0.0,
+   "u;£"
+  ],
+  [
+   34.1,
+   "proprio"
+  ],
+  [
+   26.3,
+   "sig."
+  ],
+  [
+   67.6,
+   "S5."
+  ],
+  [
+   36.9,
+   "eloriósa"
+  ],
+  [
+   15.5,
+   "Filius,"
+  ],
+  [
+   43.3,
+   "Spiri-"
+  ],
+  [
+   46.8,
+   "vise"
+  ],
+  [
+   0.0,
+   "R."
+  ],
+  [
+   59.7,
+   "szeculórum"
+  ],
+  [
+   7.0,
+   "saeculórum"
+  ],
+  [
+   66.0,
+   "Quze"
+  ],
+  [
+   39.9,
+   "€celórum"
+  ],
+  [
+   19.8,
+   "l'ripléxque"
+  ],
+  [
+   66.9,
+   "Benedicit"
+  ],
+  [
+   0.0,
+   "PHED,"
+  ],
+  [
+   31.0,
+   "1i,"
+  ],
+  [
+   36.6,
+   "|."
+  ],
+  [
+   29.9,
+   "DUPLEX."
+  ],
+  [
+   63.4,
+   "Strophze"
+  ],
+  [
+   68.3,
+   "fámuli"
+  ],
+  [
+   46.4,
+   "Trino"
+  ],
+  [
+   35.5,
+   "simplici."
+  ],
+  [
+   17.2,
+   "stérn;"
+  ],
+  [
+   26.7,
+   "Trinitátis"
+  ],
+  [
+   26.7,
+   "—"
+  ],
+  [
+   16.1,
+   "|"
+  ],
+  [
+   45.6,
+   "|"
+  ],
+  [
+   0.4,
+   "quiesumus"
+  ],
+  [
+   0.0,
+   "firmitáte."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.73
+}

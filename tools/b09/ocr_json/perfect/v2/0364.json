@@ -1,0 +1,120 @@
+{
+ "volume": 2,
+ "pdf_page": 364,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "282 INFRA HEBD. DO\n\nLectio ij.\n[55e saudália pédibus\nsuis, assumpsitque destralíola, et lilia, et ináures, et\nánulos, et ómnibus ornaméntis\nsuis ornávit se. Cui étiam Dóminus cóntulit splendórem :\nquóniam omnis ista compositio\nnon ex libidine, sed ex virtute\npendébat : et ideo Dóminus\nhanc in illam pulchritudinem\nampliávit, ut incomparábili\ndecóre ómnium óculis apparéret.\nLectio iij.\nMPOSUIT itaque abre suæ\nascopéram vini, et vas ólei,\net poléntam, et pálathas, et\npanes, et cáseum, et profécta\nest. Cumque venissent ad portam civitátis,invenérunt exspectántem Oziam et presbyteros\ncivitátis. Qui cum vidissent\neam, stupéntes miràti sunt\nnimis pulchritudinem ejus. Nihil tamen interrogántes eam,\ndimisérunt transire.\n\nFERIA SEXTA.\nDe libro Judith.\n\nLectio j. Cap. ro.\nACTUM est autem, cum descénderet montem, circa\n\nortum diéi, occurrérunt ei exploratóres Assyriórum, et tenuérunt eam, dicentes ; Unde\nvenis? aut quo vadis? Quie\nrespóndit ; Filia sum Hebræórum, ídeo ego fugi a facie\neórum, quóniam futurum agnóvi, quod dentur vobis in depriedatiónem, pro eo quod contemnéntes vos, noluérunt ultro\ntrádere seipsos ut invenirent\nmisericórdiam in conspéctu\nvestro.\nM, IV. SEPTEMBRIS,\n\nLectio ij.\n\nH'* de causa cogitávi me.\n\nX X cum, dicens : Vadam ad\nfáciem — príncipis Holoférnis\n\nut índicem illi secréta illórum,\net osténdam illi quo áditu pos.\nsit obtinére eos, ita ut non cadat vir unus de exércitu ejus,\nEt cum audissent viri illi verba\n\nejus,considerábant fáciem ejus,\net erat in óculis eórum stupor,\nquóniam pulchritudinem ejus\nmirabántur nimis,\n\nLectio iij.\nT dixérunt ad eam : Conservásti ánimam tuam eo\n\nquod tale reperisti consilium,\nut descénderes ad dóminum\nnostrum. Hoc autem scias,\nquóniam cum stéteris in conspéctu ejus, bene tibi fáciet, et\neris gratissima in corde ejus.\nDuxeruntque illam ad tabernáculum  Holoférnis, annuntiántes eam. Cumque intrásset\nante faciem ejus, statim captus\nest in suis óculis Holoférnes.\n\n— 3.\n\nSABBATO.\nDe libro Judith.\nLectio j. Cap. 13RATQUE Judith sola in cubiE culo. Porro Holoférnes jacébat in lecto, nímia ebrietàte\nsopítus. Dixitque Judith puéllæ\nsuæ ut staret foris ante cubiculum, et observáret. Stetitque\nJudith ante lectum, orans cum\nlácrimis, et labiórum motu 1n\nsiléntio, dicens : Confírma me\nDómine Deus Israel, et réspice\nin hac hora ad ópera mánuum\nmeárum, ut, sicut promisisti,\nJerusalem civitátem tuam érigas : et hoc quod credens per\nte posse fieri cogitávi, perficiam.\n\ns",
+ "chars": 2440,
+ "word_count": 401,
+ "mean_conf": 89.29,
+ "weak_pct": 6.48,
+ "weak_words": [
+  [
+   57.1,
+   "HEBD."
+  ],
+  [
+   4.7,
+   "DO"
+  ],
+  [
+   20.4,
+   "[55e"
+  ],
+  [
+   40.1,
+   "lilia,"
+  ],
+  [
+   49.4,
+   "ináures,"
+  ],
+  [
+   60.2,
+   "ampliávit,"
+  ],
+  [
+   31.7,
+   "miràti"
+  ],
+  [
+   46.8,
+   "Quie"
+  ],
+  [
+   59.7,
+   "in"
+  ],
+  [
+   48.7,
+   "|"
+  ],
+  [
+   42.0,
+   "H'*"
+  ],
+  [
+   42.7,
+   "|"
+  ],
+  [
+   42.7,
+   "X"
+  ],
+  [
+   42.2,
+   "—"
+  ],
+  [
+   61.2,
+   "et"
+  ],
+  [
+   55.6,
+   "audissent"
+  ],
+  [
+   67.3,
+   "mirabántur"
+  ],
+  [
+   0.0,
+   "faciem"
+  ],
+  [
+   20.2,
+   "—"
+  ],
+  [
+   57.5,
+   "3."
+  ],
+  [
+   41.3,
+   "puéllze"
+  ],
+  [
+   35.2,
+   "promisisti,"
+  ],
+  [
+   69.2,
+   "Jerüsalem"
+  ],
+  [
+   64.4,
+   "fieri"
+  ],
+  [
+   50.0,
+   "perfi-"
+  ],
+  [
+   18.9,
+   "s"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.46
+}

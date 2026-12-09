@@ -1,0 +1,176 @@
+{
+ "volume": 2,
+ "pdf_page": 839,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 189.0,
+ "text": "acr\nEADEM DIE Vl. SEPTEMBRIS. IN\n\na—— MÀ. 9 n L em\nredicatióni instáre; et cum\nfuncturus hoc munere Bosquétum, olim Tricastinénsis et\n'| nunc. Valentinénsis dicecésis\nóppidum, anno décimi tértii\nseculi circiter trigésimo, se\ncontulisset, in monastério sanciimoniálium Ordinis Cisterciénsis consístens, morbo implicitus, suprémum ibi in ósculo\nDómini diem óbiit. In ccemetério ecclésiæ dicti monastérii\ntumulátum ejus corpus, post\nviginti tres annos inde érutum,\net integrum incorruptumque\nrepértum, in ipsam ecclésiam\nwranslátum est : ubi magno\nhonóre ac devotióne coli coepit, pluribus a Deo, uti prisca\nréferunt monuménta, ejus intercessióne patrátis miráculis.\nExipde piórum Bosquenténsium ánimis tanta erga beátum\nBertrándum insédit relízio, ut\nétiam ejus córpore Aráusicam\ndeinceps deláto, et inter máximos seculi décimi sexti Galliarum turbines ab heréticis\npostérius combusto, nunquam\nab ipso publice coléndo et invocándo destiterint. Dénique\nSummus Póntifex Leo Décimus tértius cultum ab immemorábili témpore eidem exhibitum, ex sacrórum Rituum\nugregatiónis consulto, ratum bábuit et confirmávit, ac\nde eo Officium et Missam ab\nunrvérso Praedicatórum  Ordine atque in Valentinénsi et\nNemausénsi dicecésibus quotánnis celebrári permisit.\n\nIN III. NOCTURNO.\nHomilia in Evangelium Sint\nlumbi. de Communi unius\nConfessoris non Pontificis,\nPag. 83*.\n\nEADEM DIE VI, SEPTEMERIS.\nIN OCTAVA\nS. ROS/E A LIMA.\nSIMPLEX.\n\nAd Memoriam in j. Vesperis\nAna, Benedicta tu a Deo tuo\nRosa in omni tabernáculo Jacob, quóniam in omni gente,\nqua audierit nomen tuum,\nsuper te Deus Israel magnificábitur.\n\nY. Ora pro nobis beáta Rosa.\nEr. Ut digni efficiámur promissiónibus Christi.\n\nOratio.\n\nONORUM ómnium largitor\n\nomnipotens Deus, qui beátam Rosam, cæléstis grátiæ\nrore prevéntam, virginitátis\net patiéntiæ decóre Indis floréscere voluisti : da nobis fámulis tuis ut in odórem sunavitátis ejus curréntes, Christi bonus odor éffici mereámur : Qui\ntecum vivit.\n\nAd Memoriam in Laudibus\nAna. O Rosa odorifera, spargens ubíque virtutum odórem,\nfac nos ejus, qua frueris, lucis\nsuavitatisque participes.\n\nX. Adducéntur regi virgines\npost eam, RH. Próxima ejus\nafferéntur tibi.\n\nOratio Bonórum ómnium. ut\nad Memoriam in j. Vesperis.\n\nAd Memoriam in ij. Vesperis\nAna. Tu glória Jerusalem, tu\nlætítia Israel, tu honorificéntia\npópuli nostri, o. Rosa fecisti\nviriliter, et confortátum est\ncor tuum.\n\ny. Ora pro nobis. et Oratio\nBonórum ómnium, ut ad Memoriam in j. Vesperis.",
+ "chars": 2452,
+ "word_count": 391,
+ "mean_conf": 86.04,
+ "weak_pct": 12.28,
+ "weak_words": [
+  [
+   19.1,
+   "acr"
+  ],
+  [
+   0.0,
+   "a——"
+  ],
+  [
+   0.0,
+   "MÀ."
+  ],
+  [
+   34.8,
+   "9"
+  ],
+  [
+   42.0,
+   "n"
+  ],
+  [
+   27.0,
+   "L"
+  ],
+  [
+   63.5,
+   "em"
+  ],
+  [
+   47.5,
+   "Tricastinénsis"
+  ],
+  [
+   29.6,
+   "|'|"
+  ],
+  [
+   67.2,
+   "Valentinénsis"
+  ],
+  [
+   67.2,
+   "dicecésis"
+  ],
+  [
+   12.4,
+   "ciimoniálium"
+  ],
+  [
+   23.0,
+   "Ordinis"
+  ],
+  [
+   0.0,
+   "wranslátum"
+  ],
+  [
+   69.4,
+   "plüribus"
+  ],
+  [
+   57.8,
+   "Bosquentén-"
+  ],
+  [
+   37.5,
+   "relízio,"
+  ],
+  [
+   54.9,
+   "seculi"
+  ],
+  [
+   49.3,
+   "liarum"
+  ],
+  [
+   46.4,
+   "heréticis"
+  ],
+  [
+   8.3,
+   "Rituum"
+  ],
+  [
+   12.5,
+   "consulto,"
+  ],
+  [
+   67.0,
+   "tum"
+  ],
+  [
+   63.2,
+   "bábuit"
+  ],
+  [
+   34.2,
+   "unrvérso"
+  ],
+  [
+   20.0,
+   "Praedicatórum"
+  ],
+  [
+   0.0,
+   "permisit."
+  ],
+  [
+   59.5,
+   "Confessoris"
+  ],
+  [
+   47.0,
+   " OCTAVA"
+  ],
+  [
+   65.6,
+   "S."
+  ],
+  [
+   26.4,
+   "ROS/E"
+  ],
+  [
+   0.0,
+   "Benedicta"
+  ],
+  [
+   66.9,
+   "efficiámur"
+  ],
+  [
+   27.5,
+   "czléstis"
+  ],
+  [
+   54.8,
+   "grátize"
+  ],
+  [
+   0.0,
+   "prevéntam,"
+  ],
+  [
+   61.5,
+   "voluisti"
+  ],
+  [
+   39.5,
+   "früeris,"
+  ],
+  [
+   52.7,
+   "suavitatisque"
+  ],
+  [
+   69.8,
+   "participes."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 4.77
+}

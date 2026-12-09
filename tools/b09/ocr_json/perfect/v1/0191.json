@@ -1,0 +1,124 @@
+{
+ "volume": 1,
+ "pdf_page": 191,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 177.0,
+ "text": "FERIA SEXTA AI\n\nPsalmus 93.\n\nzUS ultiónum Dóminus : *|.\nDeus ultiónum líbcre egit.\n\nExaltáre qui judicas terram :*\nredde retributiónem supérbis.\n\nUsquequo peccatóres Dómine : * ésquequo peccatóres glo-\nriabuntur :\n\nEffabuntur, et loquéntur iniquitátem : * loquéntur omnes,\nqui operántur injustítiam ?\n\nPópulum tuum Dómine humiliavérunt : * et hereditátem\ntuam vexavérunt.\n\nVíduam, et ádvenam interfecérunt : * et pupillos occidérunt.\n\nEt dixérunt : Non vidébit Dóminus, * nec intélliget Deus Jacob.\n\nIntellígite insipiéntes in pópulo :* et stulti aliquándo sápite.\n\nQui plantávit aurem, non áudiet? * aut qui finxit óculum,\nnon considerat?\n\nQui córripit gentes, non árguet : * qui docet hóminem\nsciéntiam ?\n\nDóminus scit cogitatiónes hóminum, * quóniam vanæ sunt.\n\nBeátus homo, quem tu erudieris Dómine : * et de lege tua\ndocueris eum.\n\nUt mitiges ei a dicbus malis : * donec fodiátur peccatóri fóvea.\n\nQuia non repéllet Dóminus\nplebem suam : * et hereditátem suam non derelínquet.\n\nQuoadusque justítia convertàtur in judícium :* et qui juxta illam omnes qui recto sunt\ncorde.\n\nQuis consurget mihi advérsus malignántes? * aut quis\nstabit mecum advérsus operán-\n\ntes iniquitátem?\nD MATUTINUM, 10$\n\nNisi quia Dóminus adjuvit\nme : * paulo minus habitásset\nin inférno ánima mea.\n\nSi dicébam : Motus est pes\nmeus : * misericórdia tua Dómine adjuvábat me.\n\nSecundum multitudinem dolórum meórum in corde mco : *\nconsolatiónes tuae lætificavérunt ánimam meam.\n\nNumquid adhæret tibi sedes\niniquitátis : * qui fingis labórem in praecépto?\n\nCaptábunt in ánimam justi : *\net sánguinem innocéntem condemnábunt.\n\nEt factus est mihi Dóminus in\nrefugium : * et Deus meus in\nadjutórium spei meæ.\n\nEt reddet illis iniquitátem\nipsórum : &et in malítia eórum\ndispérdet eos : * dispérdet illos\nDóminus Deus noster.\n\nAna. Benedictus Dóminus in\naetérnum.\n\n* Sequens Psalmus Veníte,\nexsultémus . Dómino. hic\nomittitur, quando de Feria\nsexta fit Officium.\n\nPsalmus 94.\n\nENITE, exsultémus Dómino : * jubilémus Deo salutári nostro :\n\nPræoccupémus fáciem ejus in\nconfessióne : * et in psalmis\njubilémus ei.\n\nQuóniam Deus magnus Dóminus : * et rex magnus super\nomnes deos.\n\nQuia in manu ejus sunt omnes\nfines terre : * et altitudines\nmóntium ipsíus sunt.\n\nQuóniam ipsíus est mare, et\nipse fecit illud : * et siccam\nmanus ejus formavérunt. —\n\nVeníte adorémus, et procidámus : et plorémus ante",
+ "chars": 2362,
+ "word_count": 408,
+ "mean_conf": 90.0,
+ "weak_pct": 6.62,
+ "weak_words": [
+  [
+   48.8,
+   "zUS"
+  ],
+  [
+   61.1,
+   "*|."
+  ],
+  [
+   63.8,
+   ":"
+  ],
+  [
+   66.3,
+   "ésquequo"
+  ],
+  [
+   27.9,
+   "tàtur"
+  ],
+  [
+   45.5,
+   "10$"
+  ],
+  [
+   37.4,
+   "Secündum"
+  ],
+  [
+   55.7,
+   "multitüdinem"
+  ],
+  [
+   52.0,
+   ":"
+  ],
+  [
+   52.0,
+   "*"
+  ],
+  [
+   57.7,
+   "tuae"
+  ],
+  [
+   24.1,
+   "lzetificavé-"
+  ],
+  [
+   57.6,
+   ":"
+  ],
+  [
+   57.6,
+   "*"
+  ],
+  [
+   44.1,
+   "sánguinem"
+  ],
+  [
+   47.5,
+   "demnábunt."
+  ],
+  [
+   48.9,
+   "factus"
+  ],
+  [
+   48.9,
+   "est"
+  ],
+  [
+   36.5,
+   "&et"
+  ],
+  [
+   51.7,
+   ":"
+  ],
+  [
+   51.7,
+   "*"
+  ],
+  [
+   29.0,
+   "Ana."
+  ],
+  [
+   3.9,
+   "Benedictus"
+  ],
+  [
+   10.4,
+   "aetérnum."
+  ],
+  [
+   10.6,
+   "."
+  ],
+  [
+   66.8,
+   "Przeoccupémus"
+  ],
+  [
+   61.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.27
+}

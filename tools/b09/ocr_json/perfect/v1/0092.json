@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 92,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "6 DOMINICA AD\n\npátiens : * numquid iráscitur\npersíngulos dies? —\nNisi convérsi fuéritis, gládium suum vibrábit : * arcum\nsuum teténdit,et parávit illum.\nEt in co parávit vasa mortis, *\nsagittas suas ardéntibuseffécit.\nEcce parturiit injustítiam : *\nconcépit dolórem, et péperit\niniquitátem.\nLacum apéruit, et effódit\neum : * et incidit in fóveam,\nquam fecit. .\nConvertétur dolor ejus in\ncaput ejus : * et in vérticem\nipsíus iniquitas ejus descéndet.\nConfitébor Dómino secundum\njustítiam ejus : * et psallam\nnómini Dómini altissimi.\n\nPsalmus 8.\n\nDomine Dóminus noster, *\nquam admirábile est nomen tuum in univérsa terra!\n\nQuóniam eleváta est magnificéntia tua, * super caelos.\n\nEx ore infántium et lacténtium perfecísti laudem propter\ninimícos tuos, * ut déstruas\ninimícum et ultórem.\n\nQuóniam vidébo cælos tuos,\nópera digitórum tuórum : *\nlunam et stellas, quæ tu fundásti.\n\nQuid est homo, quod memor\nes ejus? * aut filius hóminis,\nquóniam vísitas eum?\n\nMinuísti eum paulo minus ab\nAngelis, $ glória et honóre\ncoronásti eum : * et constituísti eum super ópera mánuum tuárum,\n\nOmnia subjecísti sub pédibus\nejus, * oves et boves univér- '\nsas : insuper et pécora campi.\n\nVólucres cæli, et pisces maris, * qui perámbulant sémitas\nmaris.\n\n)-—\n—ÓÓ —\n\nMATUTINUM.\n\nDómine Dóminus noster, *\nquam admirábile est nomen\ntuum in univérsa terra!\n\nPsalmus 9.\n\nONFITEEOR tibi Dómine in\ntoto corde meo : * narrábo\nómnia mirabilia tua.\n\nLætábor et exsultábo in te :*\npsallam nómini tuo Altíssime,\n\nIn converténdo inimicum\nmeum retrórsum : * infirmabuntur, et peribunt a fácie tua,\n\nQuóniam fecisti judícium\nmeum et causam meam ; * se.\ndísti super thronum qui judicas justitiam.\n\nIncrepásti gentes,et périit ímpius : * nomen eórum delésti in\ncetérnum et in saeculum sæculi.\n\nInimíci defecérunt frámeæ\nin finem : * et civitátes eórum\ndestruxisti.\n\nPériit memória eórum cum\nsónitu : * et Dóminus in ætérnum pérmanet.\n\nParávit in judício thronum\nsuum : $ et ipse judicábit orbem terræ in æquitáte, * judicábit pópulos in justitia.\n\nEt factus est Dóminus refugium páuperi : * adjutor in opportunitátibus, in tribulatióne.\n\nEt sperent in te qui novérunt nomen tuum : * quóniam\nnon dereliquisti quæréntes te\nDómine,\n\n\"'Psálite Dómino, qui hábitat\nin Sion : * annuntiáte inter\ngentes studia ejus :\n\nQuóniam requírens sánguinem eórum recordátus est : *\nnon est oblítus clamórem páuperum,\n\nMiserére mei Dómine : *\nvide humilitátem imeam de\ninimícis meis,\n\nQui exáltas me de portis",
+ "chars": 2453,
+ "word_count": 422,
+ "mean_conf": 90.09,
+ "weak_pct": 5.69,
+ "weak_words": [
+  [
+   51.8,
+   "—"
+  ],
+  [
+   23.0,
+   "sagittas"
+  ],
+  [
+   56.8,
+   "apéruit,"
+  ],
+  [
+   51.5,
+   "incidit"
+  ],
+  [
+   60.5,
+   "Psalmus"
+  ],
+  [
+   0.0,
+   "caelos."
+  ],
+  [
+   59.4,
+   "tuárum,"
+  ],
+  [
+   55.5,
+   "univér-"
+  ],
+  [
+   55.5,
+   "'"
+  ],
+  [
+   0.0,
+   ")-—"
+  ],
+  [
+   37.1,
+   "—ÓÓ"
+  ],
+  [
+   54.9,
+   "—"
+  ],
+  [
+   56.7,
+   "|"
+  ],
+  [
+   46.0,
+   ":*"
+  ],
+  [
+   33.8,
+   "inimicum"
+  ],
+  [
+   50.8,
+   "peribunt"
+  ],
+  [
+   42.6,
+   "judícium"
+  ],
+  [
+   56.3,
+   "cetérnum"
+  ],
+  [
+   0.0,
+   "saeculum"
+  ],
+  [
+   58.5,
+   "pérmanet."
+  ],
+  [
+   37.9,
+   "zequitáte,"
+  ],
+  [
+   22.6,
+   "justitia."
+  ],
+  [
+   17.7,
+   "\"'Psálite"
+  ],
+  [
+   38.8,
+   "imeam"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.29
+}

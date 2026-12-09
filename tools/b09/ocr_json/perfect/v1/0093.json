@@ -1,0 +1,136 @@
+{
+ "volume": 1,
+ "pdf_page": 93,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 178.0,
+ "text": "DOMINICA AD .\n\nmortis, * ut annuntiem omnes\nlaudatiónes tuas in portis filiae\nSion.\n\nExsultábo in salutàári tuo : *|.\ninfixæ sunt gentes in intéritu,\nquem fecérunt.\n\nIn láqueo isto, quem abscondérunt, * comprehénsus est\npes eórum.\n\nCognoscétur Dóminus judicia fáciens : * in opéribus màánuum suárum comprehénsus\nest peccátor.\n\nConvertántur peccatóres in\ninférnum, * omnes gentes qua\nobliviscuntur Deum.\n\nQuóniam non in finem oblívio\nerit páuperis : * patiéntia páuperum non peribit in finem.\n\nExsurge Dómine, non confortétur homo : * judicéntur\ngentes in conspéctu tuo.\n\nConstitue Dómine legislatórem super eos : * ut sciant\ngentes quóniam hómines sunt,\n^ Ut quid Dómine recessisti\nlonge, * déspicis in opportunitátibus, in tribulatióne ?\n\nDum supérbit impius,incénditur pauper : * comprehenduntur in consiliis quibus cógitant.\n\nQuóniam laudátur peccátor\nin desidériis ánimae suæ : * et\ninfquus benedicitur.\n\nExacerbávit Dóminum peccátor, * secundum multitudinem irae suæ non quaret,\n\nNon est Deus in conspéctu\nejus : * inquinátzee sunt vice\nillius in omni témpore.\n\nAuferuntur judícia tua a fácie ejus : * ómnium inimicórum suórum dominábitur.\n\nDixit enim in corde suo : *\nNon movébor a generatióne\nin generatiónem sine malo.\n\nCujus maledictióne os plenum est, et amaritudine, et\n——— -\n\nMATUTINUM. 7\n\ndolo : * sub lingua ejus labor\net dolor.\n\nSedet in insidiis cum divitibus in occultis, * ut interficiat\ninnocéntem.\n\nOculi ejus in páuperem respiciunt : * insidiátur in abscóndito, quasi leo in spelunca sua.\n\nInsidiátur ut rápiat páuperem : * rápere páuperem dum\náttrahit eum.\n\nIn láqueo suo humiliábit\neum, * inclinábit se, et cadet,\ncum dominátus fuerit páuperum.\n\nDixit enim in corde suo\nOblítus est Deus, * avértit fáciem suam ne videat in finem.\n\nExsurge Dóminc Deus, exaltétur manus tua : * ne obliviscáris páuperum.\n\nPropter quid irritávit impius\nDeum? * dixit enim in corde\nsuo : Non requíret.\n\nVides, quóniam tu labórem\net dolórem consideras : * ut\ntradas eos in manus tuas.\n\nTibi derelíctus est pauper : *\nórphanao tu eris adjutor.\n\nCóntere bráchium peccatóris\net maligni : * quarétur peccátum illíus, et non inveniétur.\n\nDóminus regnábit in setérnum, et in seculum seculi : *\nperibitis gentes de terra illius.\n\nDesidérium páuperum exaudivit Dóminus : * præparatiónem cordis eórum audivit auris tua.\n\nJudicáre pupillo et humili, *\nut non appónat ultra magnificáre se homo super terram.\n\nPsalmus :o.\n\nx Dómino confído : quómo-\n\ndo dícitis ánimæ meæ : *\n'Tránsmigra in montem sicut\npasser ?",
+ "chars": 2500,
+ "word_count": 427,
+ "mean_conf": 89.66,
+ "weak_pct": 7.03,
+ "weak_words": [
+  [
+   68.3,
+   "salutàári"
+  ],
+  [
+   37.3,
+   "*|."
+  ],
+  [
+   57.6,
+   "infixze"
+  ],
+  [
+   30.1,
+   "màá-"
+  ],
+  [
+   37.0,
+   "obliviscüntur"
+  ],
+  [
+   55.8,
+   "oblívio"
+  ],
+  [
+   0.0,
+   "^"
+  ],
+  [
+   60.3,
+   "recessisti"
+  ],
+  [
+   67.1,
+   "suze"
+  ],
+  [
+   52.1,
+   "benedicitur."
+  ],
+  [
+   44.0,
+   "quaret,"
+  ],
+  [
+   37.7,
+   "inquinátzee"
+  ],
+  [
+   40.2,
+   "vice"
+  ],
+  [
+   63.6,
+   "inimicó-"
+  ],
+  [
+   46.8,
+   "———"
+  ],
+  [
+   0.0,
+   "MATUTINUM."
+  ],
+  [
+   46.1,
+   "insidiis"
+  ],
+  [
+   8.8,
+   "occultis,"
+  ],
+  [
+   69.2,
+   "insidiátur"
+  ],
+  [
+   61.1,
+   "in"
+  ],
+  [
+   59.1,
+   "requíret."
+  ],
+  [
+   62.7,
+   "órphanao"
+  ],
+  [
+   59.1,
+   "maligni"
+  ],
+  [
+   67.2,
+   "quarétur"
+  ],
+  [
+   68.5,
+   "setér-"
+  ],
+  [
+   36.7,
+   "seculum"
+  ],
+  [
+   1.5,
+   "seculi"
+  ],
+  [
+   5.9,
+   "humili,"
+  ],
+  [
+   51.0,
+   ":o."
+  ],
+  [
+   36.7,
+   "'Tránsmigra"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.53
+}

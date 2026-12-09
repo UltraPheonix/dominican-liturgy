@@ -1,0 +1,112 @@
+{
+ "volume": 1,
+ "pdf_page": 102,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "16 DOMINICA AD\n\nA DOMINICA 1I. POST OCTAVAM\nTRINITATIS AD ADVENTUM :\nSuper Psalmum Ana. Rex\n\nsine fine manens míseris tu\nparce ruínis : praemia concédens, et tua cuncta regens.\n\nY. Exaltáre Dómine in virtute tua. ly. Cantábimus, et\npsallémus virtutes tuas.\n\nCanticum. SS. Ambrosii et\nAugustini, quod dicendum erit\npost nonum XE. omnibus Dominicis, preterquam in Adventu et a Septuagesima usque\nad Pascha exclusive, quando\nfit Offcium de Dominica.\n\nIn aliis Officiis dicatur, vel\n\nemittatur secundum quod in\n\nRubricis generalibus notatum\n\nfuerit,\n\nE Deum laudámus : * te\nDóminum confitémur.\n\nTe setérnum Patrem * omnis\nterra venerátur.\n\nTibi omnes Angeli, * tibi cæli, et univérsæ Potestátes.\n\nTibi Chérubim et  Séraphim, * incessábili voce proclámant :\n\nSanctus, Sanctus, Sanctus *\nDóminus Deus Sábaoth.\n\nPleni sunt cæli et terra * majestatis glóriæ tuæ.\n\nTe gloriósus * Apostolórum\nchorus,\n\nTe Prophetárum * laudábilis\nnumerus,\n\nTe Mártyrum candidátus *\nlaudat exércitus.\n\nTe per orbem terrárum *\nsancta confitétur Ecclésia :\nPatrem * imménsæ majestátis,\n\nVenerándum tuum verum *\net unicum Filium,\n\nSanctum quoque * Parácli-|\ntum Spiritum,\n) MATUTINUM.\n\n'Tu Rex glóriæ, * Christe,\n\nTu Patris * sempitérnus es\nFilius.\n\nTu, ad liberándum suscepti.\nrus hóminem, * non horruisti\nVirginis uterum.\n\nTu, devícto mortis aculeo, *\naperuísti credéntibus regna\ncælórum.\n\nTu ad déxteram Dei sedes, *\nin glória Patris.\n\nJudex créderis * esse ventu- | ;\nTus. aic genuflectitur\n\nusque ad ætérna fac.\n\nTe ergo quaesumus, tuis fámulis subveni : * quos pretióso\nsánguine redemísti.\n\nJEtérna fac cum sanctis\ntuis * in glória numerári.\n\nSalvum fac pópulum tuum\nDómine, * et bénedic hereditáti tuæ.\n\nEt rege eos, * et extólle illos\nusque in ætérnum.\n\nPer singulos dies * benedicimus te.\n\nEt laudámus nomen tuum in\nseculum, * et in sæculum se- |. !\nculi.\n\nDignáre, Dómine, die isto *\nsine peccáto nos custodire.\n\nMiserére nostri, Dómine : *\nmiserére nostri.\n\nFiat misericórdia tua, Dómine, super nos, * quemádmodum sperávimus in te.\n\nIn te, Dómine, sperávi : *\nnon confundar in ætérnum.\n\nHic nunquam dicitur Glória\nPatri\n\nVERSICULI ANTE LAUDES.\nIN DOMINICIS ADVENTUS :\n\nAnteLaudesy. EmítteAgnum\nDómine Dominatórem terræ.\nE. De Petra desérti ad m\n\nontem filiae Sion. » ;",
+ "chars": 2248,
+ "word_count": 372,
+ "mean_conf": 89.66,
+ "weak_pct": 6.45,
+ "weak_words": [
+  [
+   69.7,
+   "1I."
+  ],
+  [
+   38.5,
+   "ly."
+  ],
+  [
+   59.2,
+   "Canticum."
+  ],
+  [
+   29.3,
+   "XE."
+  ],
+  [
+   47.9,
+   "preterquam"
+  ],
+  [
+   10.3,
+   "setérnum"
+  ],
+  [
+   67.5,
+   "czeli"
+  ],
+  [
+   66.8,
+   "Spiritum,"
+  ],
+  [
+   46.2,
+   "suscepti."
+  ],
+  [
+   26.3,
+   "ceelórum."
+  ],
+  [
+   61.5,
+   "Tus."
+  ],
+  [
+   50.0,
+   "aic"
+  ],
+  [
+   56.9,
+   "ZEtérna"
+  ],
+  [
+   18.0,
+   "quaesumus,"
+  ],
+  [
+   40.9,
+   "redemísti."
+  ],
+  [
+   67.9,
+   "tuze."
+  ],
+  [
+   63.4,
+   "zetérnum."
+  ],
+  [
+   44.3,
+   "seculum,"
+  ],
+  [
+   22.1,
+   "seeculum"
+  ],
+  [
+   20.4,
+   "AnteLaudesy."
+  ],
+  [
+   20.4,
+   "EmítteAgnum"
+  ],
+  [
+   66.7,
+   "filiae"
+  ],
+  [
+   54.0,
+   "»"
+  ],
+  [
+   48.3,
+   "|"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.09
+}

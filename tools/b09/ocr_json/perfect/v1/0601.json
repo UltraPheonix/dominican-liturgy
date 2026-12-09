@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 601,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "c dum\nDOMINICA I. POST\n\npu - 4\n\nEt erit tamquam lignum,quod\n\nlantátum est secus decursus\naquárum, * quod fructum suum\ndabit in témpore suo :\n\nEt fólium ejus non défluet : *\net ómnia quæcumque fáciet,\n\nrosperabuntur.\n\nNon sic impii, non sic : * sed\ntumquam pulvis, quem prójicit ventus a fácie terrae.\n\nIdeo non resurgent ímpii in\njudicio : * neque peccatóres in\nconcilio justórum.\n\nQuóniam novit Dóminus\nviam justórum : * et iter impiórum peribit.\n\nGlória Patri... Sicut erat...\n\nPsalmus 2.\nQuare fremuérunt gentes, *\net pópuli meditáti sunt\ninania?\n\nAstitérunt reges terræ, *\net principes convenérunt in\nunum, * advérsus Dóminum,\net advérsus Christum ejus.\nDirumpámus víncula eórum, *\net projiciámus a nobis jugum\nipsórum.\n\nQui hábitat in cælis irridébit\neos : * et Dóminus subsannábit eos.\n\nTunc loquétur ad eos in ira\nsua, * et in furóre suo conturbábit eos.\n\nEgo autem constitutus sum\nTex ab eo super Sion montem\nsanctum ejus, * prædicans\nprecéptum ejus.\n\nDóminus dixit ad me : * Filius meus es tu, ego hódie génul te,\nPóstula a me, et dabo tibi\n\nSentes hereditátem tuam, * et.\nPossessiónem tuam términos\nterrae,\n\nReges eos in virga férrea, *\nft tamquam vas fíguli conIringes eos,\n\nÉL mem\n\nEt nunc reges intelligite : *\nerudímini qui judicátis terram.\n\nServite Dómino in timóre : *\net exsultáte ei cum tremóre,\n\nApprehéndite disciplinam nequándo irascátur Dóminus, *\net pereátis de via justa.\n\nCum exárserit in brevi ira\nejus, * beati omnes, qui confidunt in eo.\n\nGlória Patri... Sicut erat...\n\nPsalmus 5.\nTjowsc quid multiplicáti\nSunt qui tríbulant me? *\nmuki insurgunt advérsum me.\n\nMulti dicunt ánimæ mez : *\nNon est salus ipsi in Deo eius.\n\nTu autem Dómine suscéptor\nmeus es, * glória mea, et exáltans caput meum.\n\nVoce mea ad Dóminum clamávi : * et exaudivit me de\nmonte sancto suo.\n\nEgo dormivi, et soporátus\nsum : * et exsurréxi, quia Dóminus suscépit me.\n\nNon timébo míllia pópuii circumdántis me : * exsurge Dómine, salvum me fac Deus\nmeus.\n\nQuóniam tu percussisti omnes\nadversántes mihi sinc causa : *\ndentes peccatórum contrivísti,\n\nDómini est salus : * et super\npópulum tuum benedictio tua,\n\nGlória Patri... Sicut erat...\n\nAna. Surréxit Christus, et\n\nilluxit populo suo, quem redémit sánguine suo, aileláia.\n\nY. Resurréxit Dóminus, alle-\n\nláia. E. Sicut dixit vobis, alleluia.\n\n* Praedictum Invitatorium,\nHymnus, Psalmi, Antiphona\nsuper Psalmos et Y. dicantur\nin Dominicis usque ad Ascensionem, cum fit de Tempore.",
+ "chars": 2430,
+ "word_count": 430,
+ "mean_conf": 88.56,
+ "weak_pct": 7.67,
+ "weak_words": [
+  [
+   41.8,
+   "c"
+  ],
+  [
+   46.9,
+   "dum"
+  ],
+  [
+   49.5,
+   "pu"
+  ],
+  [
+   16.0,
+   "-"
+  ],
+  [
+   26.6,
+   "erit"
+  ],
+  [
+   26.6,
+   "tamquam"
+  ],
+  [
+   35.5,
+   "queecümque"
+  ],
+  [
+   43.5,
+   "próji-"
+  ],
+  [
+   8.8,
+   "terrae."
+  ],
+  [
+   59.5,
+   "terrze,"
+  ],
+  [
+   65.9,
+   "€"
+  ],
+  [
+   56.3,
+   "et"
+  ],
+  [
+   69.9,
+   "przedicans"
+  ],
+  [
+   43.2,
+   "precéptum"
+  ],
+  [
+   53.6,
+   "nul"
+  ],
+  [
+   36.6,
+   "terrae,"
+  ],
+  [
+   0.0,
+   "tamquam"
+  ],
+  [
+   48.4,
+   "Iringes"
+  ],
+  [
+   34.0,
+   "ÉL"
+  ],
+  [
+   32.0,
+   "mem"
+  ],
+  [
+   17.0,
+   "beati"
+  ],
+  [
+   59.0,
+   "eo."
+  ],
+  [
+   68.8,
+   "5."
+  ],
+  [
+   0.0,
+   "Tjowsc"
+  ],
+  [
+   57.0,
+   "ánimze"
+  ],
+  [
+   53.8,
+   "glória"
+  ],
+  [
+   41.1,
+   "fac"
+  ],
+  [
+   54.2,
+   "|illüxit"
+  ],
+  [
+   32.8,
+   "populo"
+  ],
+  [
+   15.5,
+   "aileláia."
+  ],
+  [
+   29.2,
+   "láia."
+  ],
+  [
+   4.9,
+   "E."
+  ],
+  [
+   45.2,
+   "Praedictum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

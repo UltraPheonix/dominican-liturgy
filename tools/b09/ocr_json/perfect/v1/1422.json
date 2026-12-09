@@ -1,0 +1,144 @@
+{
+ "volume": 1,
+ "pdf_page": 1422,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 199.0,
+ "text": "116* COMMUNE UNIUS MAR'\n\n—\n\nX. Nimis honoráti sunt amíci\ntui Deus, alleluia. NK. Nimis\nconfortátus est principátus eórum, alleluia.\n\nAD NONAM.\nCapitulum. Act. s.\n[557 Apóstoli gaudéntes a\n\nconspéctu concilii, quóniam\ndigni hábiti sunt pro nómine\nJesu contuméliam pati.\n\nW. Nimis honoráti sunt amíci\ntui Deus, * Alleluia, alleluia.\nNimis honoráti sunt. Y. Nimis\nconfortátus est principátus córum. Alleluia. Glória. Nimis\nhonoráti sunt.\n\nY.Annuntiavérunt ópera Dei,\nalleluia. ly. Et facta ejus intellexérunt, alleluia.\n\nAD II. VESPERAS.\n\nSuper Psalmos Aa. Sancti tui\nDómine florébunt sicut lilium,\nalleluia : et sicut odor bálsami\nerunt ante te, alleláia. Psalmus\nDixit Dóminus. cum ceteris de\nCommuni Apostolorum alterius Temporis, pag. 34*.\nCapitulum Jam non estis hóspites, Hymnus Exsultet. et\nM. In omnem terram., ut in\n\nj. Vesperis, pag. 113* et pag.\n114*.\n\nAd Magnificat Ana. In civi-\n\ntáte Dómini clare sonant jugi-\n\nCOMMUNE UNI\n\nTEMPORE ]\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Lætábitur justus in Dómino, et sperábit in eo, et laudabuntur om-\n\nnes recti corde, alleluia.\nTYRIS TEMPORE PASCHALI\n\n— —\nter órgana Sanctórum : ibi\nAngeli et Archángeli hymnum\ndecántant ante thronum Dei\n\nalleluia. t\n\nCOMMUNE\nUNIUS EVANGELISTAE.\nOmnia fiant ut in Communi\nApostolorum Temporis pa.\nschalis, pag. 113* et sequenti.\nbus, præter hæc tria Capitula,\nAD UTRASQUE VESPERAS,\nLAUDES ET TERTIAM.\nCapitulum. Eccli. rs.\nUl timet Deum fáciet bo.\nQ : et qui cóntinens est\njustitiæ apprehéndet illam, et\nobviábit illi quasi mater honorificáta.\nAD SEXTAM.\nCapitulum. Eccli. 15.\nInAVIT illum Dóminus pane\nC vitæ et intelléctus, et aqua\nsapiéntiæ salutáris potávit illum.\n\nAD NONAM.\nCapitulum. Eccli. 15.\nN médio ecclésiaze apéruit os\nejus, et implévit eum D6minus spiritu sapiéntiae et intelléctus, et stolam glóriæ índuit eum.\n\nIUS MARTYRIS\n\nPASCHAL I.\n\nCapitulum. Jac. 1.\nEATUS vir, qui suffert ten\ntatiónem : quóniam, cum\n\nprobátus fuerit, accípiet corónam vitæ, quam repromisit\nDeus diligéntibus se.\n\nNÉ",
+ "chars": 1987,
+ "word_count": 318,
+ "mean_conf": 88.67,
+ "weak_pct": 10.06,
+ "weak_words": [
+  [
+   58.5,
+   "MAR'"
+  ],
+  [
+   44.5,
+   "alleluia."
+  ],
+  [
+   45.9,
+   "NK."
+  ],
+  [
+   53.9,
+   "[557"
+  ],
+  [
+   60.6,
+   "Allelüia,"
+  ],
+  [
+   44.7,
+   "ly."
+  ],
+  [
+   50.8,
+   "allelüia."
+  ],
+  [
+   30.4,
+   "lilium,"
+  ],
+  [
+   55.4,
+   "alleláia."
+  ],
+  [
+   64.9,
+   "spites,"
+  ],
+  [
+   10.5,
+   "M."
+  ],
+  [
+   44.8,
+   "Lzetábi-"
+  ],
+  [
+   64.3,
+   "PASCHALI"
+  ],
+  [
+   18.6,
+   "—"
+  ],
+  [
+   68.4,
+   "—"
+  ],
+  [
+   51.2,
+   "|"
+  ],
+  [
+   19.5,
+   "|decántant"
+  ],
+  [
+   51.0,
+   "t"
+  ],
+  [
+   60.3,
+   "EVANGELISTAE."
+  ],
+  [
+   66.6,
+   "rs."
+  ],
+  [
+   40.7,
+   "Ul"
+  ],
+  [
+   64.8,
+   "bo."
+  ],
+  [
+   66.9,
+   "Q"
+  ],
+  [
+   49.6,
+   "SEXTAM."
+  ],
+  [
+   67.0,
+   "InAVIT"
+  ],
+  [
+   46.6,
+   "sapiéntize"
+  ],
+  [
+   58.6,
+   "ecclésiaze"
+  ],
+  [
+   67.0,
+   "D6-"
+  ],
+  [
+   39.9,
+   "PASCHAL"
+  ],
+  [
+   39.9,
+   "I."
+  ],
+  [
+   25.2,
+   "ten"
+  ],
+  [
+   10.5,
+   "NÉ"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.76
+}

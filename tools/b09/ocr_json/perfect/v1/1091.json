@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1091,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "-—ÉáUMáMUM\npIE XXIV. MARTII. S. GABRIEI\n\n—MM TE\n\nSanctum, et terríbile nomen\nejus :* initium sapiéntiae timor |:\nDómini. ;\n\nIntelléctus bonus ómnibus fa- j\nciéntibus eum : * laudátio ejus\nmanet in saeculum sæculi.\n\nPsalmus t11.\nEATUS vir, qui timet Dóminum : * in mandátis ejus\nvolet nimis. í\n\nPotens in terra erit semen\nejus : * generátio rectórum\nbenedicétur.\n\nGlória, et divitiae in domo\nejus : * et justitia ejus manet\nin seculum seculi.\n\nExórtum estinténebris lumen\nrectis : * miséricors, et miserátor, et justus. .\n\nJucundus homo qui miserétur\net cómmodat, * dispónet sermónes suos in judicio : * quia in\netérnum non commovébitur.\n\nIn memória ætérna erit justus : * ab auditióne mala non\ntimébit.\n\nParátum cor ejus speráre in\nDómino, $ confirmátum est\ncor ejus : * non commovébitur\ndonec despíciat inimícos suos.\n.Dispérsit, dedit paupéribus :$\njustítia ejus manet in sæculum\nseculi, * cornu ejus exaltábitur in glória.\n\nPeccátor vidébit, et irascétur, * déntibus suis fremet et\ntabéscet : * desidérium peccatórum períbit.\n\nPsalmus r12.\n^U »ere pueri Dóminum ; *\n.laudáte nomen Dómini.\nSit nomen Dómini benedi-\n\nctum, * ex hoc nunc, et usque\nIn Seculum.\n\nÀ solis ortu usque ad occásum,*laudábile nomenDómini.\nExcélsus super omnes gentes\n\nDóminus, * et super celos glória ejus.\n\nQuis sicut Dóminus Deus noster, qui in altis hábitat, * et\nhumilia réspicit in cælo et in\nterra?\n\nSuscitans a terra ínopem, * et\nde stércore érigens páuperem :\n\nUt cóllocet eum cum princípibus, * cum principibus pópuli sui.\n\nQui habitáre facit stérilem in\ndomo, * matrem filiórum lætántem.\n\nPsalmus 157.\nConfitebor tibi Dómine in\ntoto corde meo :* quóniam\n\naudisti verba oris mei.\n\nIn conspéctu Angelórum psallam tibi : * adorábo ad templum sanctum tuum, et confitébor nómini tuo.\n\nSuper misericórdia tua, et veritáte tua : * quóniam magnificásti super omne, nomen sanctum tuum.\n\nIn quacumque die invocávero\nte, exáudi me :* multiplicábis\nin ánima mea virtutem.\n\nConfiteántur tibi Dómine omnes reges terræ : * quia audiérunt ómnia verba oris tui :\n\nEt cantent in viis Dómini : *\nquóniam magna est glória Dómini.\n\nQuóniam excélsus Dóminus,\net humilia réspicit : * et alta a\nlonge cognóscit.\n\nSi ambulávero in médio tribulatiónis, vivificábis me : * et\nsuper iram inimicórum meórum extendisti manum tuam,\net salvum me fecit déxtera\ntua.\n\nDóminus retríbuet pro me : *\nDómine misericórdia tuain saeculum : ópera mánuum tuárum\nne despícias.",
+ "chars": 2419,
+ "word_count": 429,
+ "mean_conf": 89.58,
+ "weak_pct": 6.53,
+ "weak_words": [
+  [
+   0.0,
+   "-—ÉáUMáMUM"
+  ],
+  [
+   66.2,
+   "pIE"
+  ],
+  [
+   46.7,
+   "—MM"
+  ],
+  [
+   61.7,
+   "TE"
+  ],
+  [
+   52.1,
+   ":*"
+  ],
+  [
+   25.2,
+   "initium"
+  ],
+  [
+   59.9,
+   "saeculum"
+  ],
+  [
+   34.2,
+   "í"
+  ],
+  [
+   60.2,
+   "divitiae"
+  ],
+  [
+   36.5,
+   "seculum"
+  ],
+  [
+   0.0,
+   "seculi."
+  ],
+  [
+   41.2,
+   "etérnum"
+  ],
+  [
+   9.5,
+   ".Dispérsit,"
+  ],
+  [
+   15.6,
+   ":$"
+  ],
+  [
+   52.5,
+   "seeculum"
+  ],
+  [
+   49.8,
+   "seculi,"
+  ],
+  [
+   69.0,
+   "períbit."
+  ],
+  [
+   64.5,
+   "|"
+  ],
+  [
+   0.0,
+   "^U"
+  ],
+  [
+   0.0,
+   "»ere"
+  ],
+  [
+   30.3,
+   ".laudáte"
+  ],
+  [
+   45.3,
+   "benedi-"
+  ],
+  [
+   31.5,
+   "sum,*laudábile"
+  ],
+  [
+   31.5,
+   "nomenDómini."
+  ],
+  [
+   22.7,
+   "celos"
+  ],
+  [
+   53.8,
+   "exáudi"
+  ],
+  [
+   56.4,
+   ":*"
+  ],
+  [
+   69.1,
+   ":"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

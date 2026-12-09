@@ -1,0 +1,140 @@
+{
+ "volume": 1,
+ "pdf_page": 37,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 144.0,
+ "text": "Cyclus Litt. D\nEpact. Dom. me\nij | C| xiv. cal.\n\ni d| xiij. cal.\n\n\" le| xij.cal.\nxxix | f| xj. cal.\nxxviijg| x.cal.\nxxvij iA |. ix.cal.\nxxvj | b] viij. cal.\n25.xxv ,c| vij.cal.\nxxiv jd, vj.cal.\n\nxNlij | e|] v. cal.\nxxijj | £| iv.cal.\nxxj |g| iij. cal.\nXX A | Pridie cal.|\nCALENDARIUM. xxxiij.\n\n)ies\n\n'nsis\n\n20,S. Dominici Sylensis Abbatis. Duplex.\nVigilia.\n\n2] S. 'Thomza: Apostoli. \"Totum Duplex.\n\n22 B. Mariæ Mancini Vidug O. P. Duplex.\n\n?4| Vigilia.\n\n25: Nativitas D. N. Jesu Christi, Totum Duplex.\n\n261S. Stephani Protomartyris. Totum Duplex.\n\n27 S. Joannis Apostoli et Evangelistæ. \"l'otum\nDuplex.\n\n28,88. Innocentium MM. Simplex.\n\n20 S. Thome Ep. et Mart. Simplex.\n\n91,8. Silvestri Papæ et Conf. Simplex.",
+ "chars": 710,
+ "word_count": 132,
+ "mean_conf": 82.76,
+ "weak_pct": 23.48,
+ "weak_words": [
+  [
+   68.3,
+   "|"
+  ],
+  [
+   43.3,
+   "C|"
+  ],
+  [
+   68.7,
+   "le|"
+  ],
+  [
+   57.2,
+   "|"
+  ],
+  [
+   67.2,
+   "xxviijg|"
+  ],
+  [
+   67.4,
+   "x.cal."
+  ],
+  [
+   44.2,
+   "iA"
+  ],
+  [
+   44.2,
+   "|."
+  ],
+  [
+   49.7,
+   "b]"
+  ],
+  [
+   26.2,
+   ",c|"
+  ],
+  [
+   54.4,
+   "jd,"
+  ],
+  [
+   30.6,
+   "xNlij"
+  ],
+  [
+   62.0,
+   "|"
+  ],
+  [
+   62.0,
+   "e|]"
+  ],
+  [
+   31.8,
+   "xxijj"
+  ],
+  [
+   69.8,
+   "£|"
+  ],
+  [
+   62.8,
+   "iij."
+  ],
+  [
+   62.8,
+   "cal."
+  ],
+  [
+   63.0,
+   "A"
+  ],
+  [
+   58.4,
+   "|"
+  ],
+  [
+   58.4,
+   "Pridie"
+  ],
+  [
+   43.8,
+   "'Thomza:"
+  ],
+  [
+   0.0,
+   "\"Totum"
+  ],
+  [
+   61.6,
+   "22"
+  ],
+  [
+   61.6,
+   "B."
+  ],
+  [
+   65.5,
+   "261S."
+  ],
+  [
+   58.6,
+   "\"l'otum"
+  ],
+  [
+   69.7,
+   "|"
+  ],
+  [
+   57.5,
+   "28,88."
+  ],
+  [
+   45.6,
+   "Thome"
+  ],
+  [
+   0.0,
+   "91,8."
+  ]
+ ],
+ "needs_eye_check": true,
+ "secs": 2.38
+}

@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 1098,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 209.0,
+ "text": "1OI2 IN FESTO S. GABRIELI:\n\nGLoR1A et honor Deo\n\nUsquequáque altissimo,\n\nUna Patri Filióque,\n\nInclyto Paráclito,\n\nQui tot dona condonávit\nGabriéli Archángelo. Amen.\n\nX. Appáruit in templo Angelus Dómini, alleluia. ly. Stans\na dextris altáris incénsi, alleluia.\n\nAd Magnificat Ana. Archángeli Gabriélis intercessióne suffulti, te Dómine deprecámur\nut quem honóre proséquimur\ncontingámus et mente, alleluia. Oratio. -\n\nOmnipotens  J sempitérne\n\nDeus, cui Angelórum míllia ministrant : praesta, quæsumus, ut qui beátum Gabriélem  Archángelum humánæ\nRestauratiónis praecípuum minístrum venerámur in terris,\nejusdem suffrágiis fructum nostre Redemptiónis consequámur in cælis. Per.\n\n1 dies xxv. Martii in Domi-\n\nnica Passionis occurrerit,\nOfficium Annuntiationis transferatur in crastinam diem\nxxvj.\n\n* Quod si incidat in Hebdomadam Majorem vel in Hebdomadam Paschæ, ad Feriam\nsecundam post Dominicam in\nS, TEMPORE PASCHAL],\n\nAlbis amandetur, ac nog\nfesto primario ejusdem digni.\ntatis occurrente valeat impe.\ndiri : quo casu in Sequente\ndiem similiter non impeditam\ntransferatur.\n\nPraeceptum autem audienji\nMissam et vacandi ab oper.\nbus die xxv. Martii servetur\netiamsi in ea de Feria agat;\nOfficium. Si tamen Feria sext;\nin Parasceve aut Sabbatum\nsanctum xxv. Martii evenerit\ntransferendum erit antedictum\npraeceptum una cum Annrr.\ntiatione post Dominicam in\nAlbis ad Feriam supra nota.\ntam, in qua, tamquam in sede\npropria, Officium Annuntiatio.\nnis integra solemnitate cele\nbrabitur illo anno.\n\nAnnuntiatio celebretur cum\nOctava Solemni, quæ tamen\nomnino cesset Dominica in\nRamis palmarum, si infra eam\npraedicta Dominica inciderit.\n\n*4 Si Annuntiatio B. Mariæ\nante Dominicam in Rami\nPalmarum evenerit, omnia\nfiant ut hic pro Tempore Qua\ndragesim:ze notatum est.\n\n* Cum vero Tempore Pa\nschali celebranda fuerit, de\nipsa fiat Officium ut pag. 1033\net sequentibus est signatum. ,",
+ "chars": 1877,
+ "word_count": 288,
+ "mean_conf": 88.9,
+ "weak_pct": 11.46,
+ "weak_words": [
+  [
+   62.5,
+   "1OI2"
+  ],
+  [
+   63.3,
+   "GABRIELI:"
+  ],
+  [
+   24.6,
+   "GLoR1A"
+  ],
+  [
+   67.1,
+   "altissimo,"
+  ],
+  [
+   15.6,
+   "alleluia."
+  ],
+  [
+   64.8,
+   "Ana."
+  ],
+  [
+   66.1,
+   "deprecámur"
+  ],
+  [
+   45.2,
+   "-"
+  ],
+  [
+   36.5,
+   " J"
+  ],
+  [
+   2.8,
+   "ministrant"
+  ],
+  [
+   69.8,
+   " Archángelum"
+  ],
+  [
+   66.5,
+   "praecípuum"
+  ],
+  [
+   37.2,
+   "stre"
+  ],
+  [
+   25.3,
+   "nog"
+  ],
+  [
+   46.7,
+   "|"
+  ],
+  [
+   69.3,
+   "Sequente"
+  ],
+  [
+   63.7,
+   "|"
+  ],
+  [
+   29.5,
+   "impeditam"
+  ],
+  [
+   64.7,
+   "Praeceptum"
+  ],
+  [
+   47.9,
+   "audienji"
+  ],
+  [
+   48.1,
+   "oper."
+  ],
+  [
+   61.7,
+   "Sabbatum"
+  ],
+  [
+   66.4,
+   "evenerit"
+  ],
+  [
+   67.6,
+   "antedictum"
+  ],
+  [
+   56.4,
+   "cele"
+  ],
+  [
+   63.3,
+   "quae"
+  ],
+  [
+   55.6,
+   "praedicta"
+  ],
+  [
+   38.1,
+   "*4"
+  ],
+  [
+   68.8,
+   "Rami"
+  ],
+  [
+   69.0,
+   "omnia"
+  ],
+  [
+   60.6,
+   "Qua"
+  ],
+  [
+   60.5,
+   "dragesim:ze"
+  ],
+  [
+   53.6,
+   "1033"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.57
+}

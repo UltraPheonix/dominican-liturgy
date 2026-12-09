@@ -1,0 +1,120 @@
+{
+ "volume": 2,
+ "pdf_page": 82,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "BENEDICTIONES\n\nIN MA\n\nIN I. NOCTURNO.\nBenedictio j.\nBenedictione perpétua be-\n\nB nedícat nos Pater ætérnus.\nE. Amen.\n\nij. Unigénitus Dei Fílius nos\nbenedícere et adjuváre dignétur. kj. Amen.\n\niij. Spíritus sancti grátia illumipáre dignétur sensus et corda nostra. Rl. Amen.\n\nIN II. NOCTURNO.\nBenedictio j.\n\nDeus Pater omnípotens sit\nnobis propítius et clemens.\n\nK. Amen.\nij. Ad gáudia Paradísi perducat nos misericórdia Christi.\n\nK. Amen.\niij. Ignem sui amóris accéndat Deus in córdibus nostris.\n\nH. Amen.\n\nIN III. NOCTURNO.\n4 Si hon fuerit Homilia,\nBenedictio j.\n\nI nos benedícat, qui sine\nfine vivit et regnat.\nly. Amen.\n\n1 Si fuerit Homilia,\n\nj. Evangélica léctio sit nobis\nsalus et protéctio. N. Amen.\n\nJ- Divínum auxílium máneat\nSemper nobíscum. E. Amen.\n\nIJ. Ad societátem civium supernórum perducat nos Rex\nAngelórum. E. Amen.\n;» ANTE LECTIONES\n\nTUTINIS\n\nIN FESTIS B. MARLIE v.\n\nIN I. NOCTURNO.\nBenedictio j.\nLMA Virgo vírginum intercédat pro nobis ad Dóminum. ]y. Amen.\nij; Sancta Dei Génitrix sit\nnobis auxiliátrix. Rj. Amen.\niij. Nos cum Prole pia benedícat Virgo María. Ki. Amen.\n\nIN II. NOCTURNO.\nBenedictio j.\np hoste malígno erípiat nos\n\nA Dei Génitrix virgo.\n\nE. Amen.\n\nij. Jesus Maríæ Filius sit nobis clemens et propitius.\n\nKR. Amen.\n\niij. Stella María maris succurrat piíssima nobis. Ky. Amen.\n\nIN III. NOCTURNO.\n* Si non fuerit Homilia,\nBenedictio j.\nRET voce pia pro nobis\nVirgo Maria. K Amen.\n1 Si vero sit Homilia,\n\nj. Evangélica léctio sit nobis\nsalus et protéctio. Ej. Amen.\n\nij In omni tribulatióne et\nangustia subvéniat nobis pia\nVirgo María. E. Amen.\n\niij. Ad societátem cívium supernórum perducat nos Regína Angelórum. Ri. Amer.\n\n1 In Sabbato, quando de ea\nfit Officium, dicantur tres ultimae Benedictiones.\n\nET",
+ "chars": 1739,
+ "word_count": 296,
+ "mean_conf": 89.02,
+ "weak_pct": 8.78,
+ "weak_words": [
+  [
+   50.2,
+   "E."
+  ],
+  [
+   48.1,
+   "kj."
+  ],
+  [
+   42.0,
+   "mipáre"
+  ],
+  [
+   40.7,
+   "Rl."
+  ],
+  [
+   66.0,
+   "H."
+  ],
+  [
+   66.3,
+   "j."
+  ],
+  [
+   59.6,
+   "J-"
+  ],
+  [
+   55.2,
+   "IJ."
+  ],
+  [
+   20.7,
+   "civium"
+  ],
+  [
+   10.3,
+   "E."
+  ],
+  [
+   0.0,
+   ";»"
+  ],
+  [
+   17.3,
+   "MARLIE"
+  ],
+  [
+   61.3,
+   "iij."
+  ],
+  [
+   58.8,
+   "p"
+  ],
+  [
+   37.0,
+   "erípiat"
+  ],
+  [
+   55.3,
+   "propitius."
+  ],
+  [
+   50.3,
+   "KR."
+  ],
+  [
+   39.4,
+   "piíssima"
+  ],
+  [
+   64.9,
+   "Ky."
+  ],
+  [
+   28.6,
+   "*"
+  ],
+  [
+   67.0,
+   "voce"
+  ],
+  [
+   32.5,
+   "K"
+  ],
+  [
+   69.2,
+   "Ej."
+  ],
+  [
+   31.4,
+   "E."
+  ],
+  [
+   17.5,
+   "Ri."
+  ],
+  [
+   45.2,
+   "1"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.53
+}

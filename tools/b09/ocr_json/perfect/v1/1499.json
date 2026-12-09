@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1499,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "p SEPTEM PSALMI I\n\n* Si simul eveniant Obitus\net Anniversarium, dimittatur\nOratio Deus, vénize., et prima\ndicatur pro praesenti Defuncto, secunda de Anniversario,\ntertia non mutetur.\n\nIN OFFICIO ORDINARIO\nPRO DEFUNCTIS FRATRIBUS,\nSORORIBUS, FAMILIARIBUS\nET BENEFACTORIBUS\n\nOratio prima.\n\nDeus, vénize largitor et hu-\n\nmánze salutis auctor, quæsumus cleméntiam tuam : ut\nnostræ congregatiónis fratres,\nsoróres, familiáres et benefactóres, qui ex hoc szaculo\ntransiérunt, beáta María semper Virgine intercedénte cum\nómnibus Sanctis tuis, ad perpétuæ beatitudinis consórtium\npervenire concédas.\n\nOratio secunda.\n\nDeus, qui nos patrem et ma-\n\ntrem honoráre præcepísti,\nmiserére cleménter animábus\nparéntum nostrórum : eorumque peccáta dimítte, nosque\neosin aetérnæ claritátis gáudio\nfac vidére.\n\nOratio tertia.\n\nIDELIUM Deus ómnium\ncónditor et  redémptor,\nanimábus famulórum famularimque tuárum  remissiónem cunctórum tribue peccatórum : ut indulgéntiam, quam\nsemper optavérunt, piis supplicatiónibus ^ consequántur.\nQui vivis et regnas cum Deo\nPatre in unitáte Spíritus sanct! Deus, per ómnia secula\nSeculórum. Ry. Amen.\nFinita ultima Oratione, non.\n\nPR/AED. — G\nPCENITENTIALES. 195*\n\nsubdatur Dóminus vobíscum.,\nneque Benedicámus Dómino.,\nneque Fidélium., sed tantum :\n\nRequiéscant in pace.\n\nEk. Amen.\n\nPostea dicatur Pater noster.,\nnisi immediate dicendum fuerit Completorium diei.\n\n* Quando Officium ordinarium pro Fratribus, Sororibus,\nFamiliaribus et Benefactoribus agitur in conventu, Nocturnis continuentur semper\nLaudes, cum vacaverit. Quod\nsi non vacaverit, finito ultimo Kk. Líbera me. cum Versibus, dicatur Pater noster.\nDeinde dicat Sacerdos : Et ne\nnos inducas in tentatiónem.\nEy. Sed líbera nos a malo.\n\nY. A porta inferi. R.. Erue\nDómine ánimas eórum.\nDóminus vobíscum. Kk. Et\ncum spíritu tuo. Orémus.\nOratio Fidélium Deus ómnium., ut supra.\n\nRequiéscant in pace.\n\nHK. Amen. Deinde Pater noSter. secreto.\n\nSEPTEM\nPSALMI PCENITENTIALES.\n\nAna. Ne reminiscáris.\nPsalmus 6.\nDomine ne in furóre tuo\nárguas me, * neque in ira\ntua corrípias me.\n\nMiserére mei Dómine quóniam infírmus sum : * sana me\nDómine quóniam conturbáta\nsunt ossa mea.\n\nEt ánima mea turbáta est\nvalde : * sed tu Dómine usquequo?",
+ "chars": 2204,
+ "word_count": 339,
+ "mean_conf": 89.48,
+ "weak_pct": 7.67,
+ "weak_words": [
+  [
+   31.4,
+   "p"
+  ],
+  [
+   53.0,
+   "vénize.,"
+  ],
+  [
+   63.1,
+   "vénize"
+  ],
+  [
+   11.1,
+   "largitor"
+  ],
+  [
+   44.3,
+   "mánze"
+  ],
+  [
+   62.3,
+   "nostrze"
+  ],
+  [
+   61.3,
+   "szaculo"
+  ],
+  [
+   0.0,
+   "beatitudinis"
+  ],
+  [
+   64.1,
+   "przecepísti,"
+  ],
+  [
+   13.5,
+   "aetérnze"
+  ],
+  [
+   67.1,
+   "^"
+  ],
+  [
+   38.2,
+   "secula"
+  ],
+  [
+   57.4,
+   "Ry."
+  ],
+  [
+   12.4,
+   "———"
+  ],
+  [
+   40.0,
+   "PR/AED."
+  ],
+  [
+   68.2,
+   "PCENITENTIALES."
+  ],
+  [
+   39.8,
+   "195*"
+  ],
+  [
+   44.0,
+   "tan-"
+  ],
+  [
+   67.4,
+   "Ek."
+  ],
+  [
+   23.1,
+   "Quando"
+  ],
+  [
+   54.0,
+   "Kk."
+  ],
+  [
+   53.4,
+   "Ey."
+  ],
+  [
+   26.2,
+   "R.."
+  ],
+  [
+   41.2,
+   "Kk."
+  ],
+  [
+   32.3,
+   "HK."
+  ],
+  [
+   31.5,
+   "PCENITENTIALES."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.05
+}

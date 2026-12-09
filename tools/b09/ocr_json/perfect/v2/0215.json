@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 215,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 187.0,
+ "text": "FERIA TERTIA\n\nDóminus vobiscum., ac deinde !\nBenedicámus Dómino. Er. Deo,\ngrátias., terminantur Vesperae\nut notatur pag. 147.\n\nFERIA TERTIA\nAD VESPERAS.\nPsalmus xz1.\n\nAGTATUS sum in his, quiae\ndicta sunt mihi : * In domum Dómini ibimus.\n\nStantes erant pedes nostri, *\nin átriis tuis Jerusalem.\n\nerusalem, quæ ædificátur ut\ncivitas : * cujus participátio\nejus in idipsum.\n\nIlluc enim ascendérunt tribus,\ntribus Dómini : * testimónium\nIsrael! ad confiténdum nómini\nDómini.\n\nQuia illic sedérunt sedes in\njudicio, * sedes super domum\nDavid.\n\nRogáte quie ad pacem sunt.\nJerusalem :* et abundántia diligéntibus te : !\n\nFiat pax in virtute tua : * et\nabundántia in turribus tuis.\n\nPropter fratres meos, et próximos meos, * loquébar pacem\nde te :\n\nPropter domum Dómini Dei !\nnostri, * quaesivi bona tibi.\n\nAfa. In domum Dómini lætántes ibimus.\n\nPsalmus 122.\n\nD t* levávi óculos meos, *\nqui haábitas in cælis,\n, Ecce sicut óculi servórum, *\nin mánibus dominórum suórum.\nSicut óculi ancíllae in mánibus !\nomipae suæ : * ita óculi nostri\nad Dóminum Deum nostrum,\ndonec misereátur nostri.\n\nMiserére nostri Dóminc, mi-\nserére nostri : * quia multum\nrepléti sumus despectióne :\n\nQuia multum repléta est ánima nostra : * oppróbrium\n abundántibus, et despéctio supérbis.\n\nAna. Qui hábitas in cælis, miserére nobis.\n\nPsalmus 123.\n181 quia Dóminus erat in\nnobis, dicat nunc Israel: *\nnisi quia Dóminus erat in nobis.\n\nCum exsurgerent hómines in\nnos, * forte vivos deglutíssent\nnos :\n\nCum irasceréturt furor eórum\nin nos, * fórsitan aqua absorbuisset nos.\n\nTorréntem pertransivit ánima nostra : * fórsitan pertransisset ánima nostra aquam intolerábilem.\n\nBenedíctus Dóminus * qui\nnon dedit nos in captiónem\n déntibus eórum.\n\nAnima nostra sicut passer\nerépta est * de láqueo venántium :\n\nLáqueus contritus est, * et\nnos liberáti sumus.\n\nAdjutórium nostrum in nómine Domini, * qui fecit celum\net terram.\nAna. Adjutórium nostrum in\nnómine Dómini.\n\nPsalmus 124.\n\nUi confidunt in. Dómino,\nsicut mons Sion : * non\ncomimovébitur in aetérnum,\nqui hábitat in Jerusalem.\nMontes in circuitu ejus : * et\nDóminus in circuitu pópali sui,\nex hoc nunc et usque in sreculum.",
+ "chars": 2138,
+ "word_count": 374,
+ "mean_conf": 88.16,
+ "weak_pct": 8.82,
+ "weak_words": [
+  [
+   38.4,
+   "FERIA"
+  ],
+  [
+   66.2,
+   "Benedicámus"
+  ],
+  [
+   27.8,
+   "Vesperae"
+  ],
+  [
+   63.3,
+   "|"
+  ],
+  [
+   24.4,
+   "xz1."
+  ],
+  [
+   7.0,
+   "AGTATUS"
+  ],
+  [
+   57.6,
+   "quiae"
+  ],
+  [
+   67.5,
+   "Jerüsalem."
+  ],
+  [
+   41.8,
+   "zedificátur"
+  ],
+  [
+   59.4,
+   "domum"
+  ],
+  [
+   54.7,
+   "!"
+  ],
+  [
+   30.1,
+   "lz-"
+  ],
+  [
+   66.2,
+   "|"
+  ],
+  [
+   0.0,
+   "haábitas"
+  ],
+  [
+   60.0,
+   "mánibus"
+  ],
+  [
+   45.2,
+   "!"
+  ],
+  [
+   47.0,
+   "omipae"
+  ],
+  [
+   59.7,
+   "nostrum,"
+  ],
+  [
+   67.7,
+   "VESPEKRAS,"
+  ],
+  [
+   43.8,
+   "|"
+  ],
+  [
+   27.2,
+   "|serére"
+  ],
+  [
+   43.2,
+   " abundántibus,"
+  ],
+  [
+   38.9,
+   "Ana."
+  ],
+  [
+   58.2,
+   "181"
+  ],
+  [
+   66.7,
+   "hómines"
+  ],
+  [
+   15.2,
+   "irasceréturt"
+  ],
+  [
+   0.0,
+   "celum"
+  ],
+  [
+   49.3,
+   "|"
+  ],
+  [
+   2.9,
+   "Afia."
+  ],
+  [
+   68.5,
+   "comimovébitur"
+  ],
+  [
+   9.7,
+   "aetérnum,"
+  ],
+  [
+   64.1,
+   "Jerüsalem."
+  ],
+  [
+   0.0,
+   "srecu-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.99
+}

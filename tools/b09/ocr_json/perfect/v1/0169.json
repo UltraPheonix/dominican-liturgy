@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 169,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 182.0,
+ "text": "FERIA QUARTA\n\n— — p\n\nin co : * quia obstructum est os\nloquéntium iniqua.\nHic non dicitur Glória Patri. |:\n\nPsalmus 66.\nDeus misereátur nostri, et|\nbenedícat nobis : * illámi-\nnet vultum suum super nos, et\nmisereátur nostri.\n\nUt cognoscámus in terra\nviam tuam :* in ómnibus géntibus salutáre tuum.\n\nConfiteántur —tibi — pópuli:\nDeus : * confiteántur tibi pópuli omnes.\n\nLæténtur et exsultent gentes : * quóniam judicas pópulos in æquitáte, * et gentes in\nterra dirigis.\n\nConfiteántur — tibi ^ pópuli\nDeus: * confiteántur tibi pópuli omnes : * terra dedit fructum\nsuum.\n\nBenedícat nos Deus, Deus\nnoster, * benedícat nos Deus: *\net métuant eum omnes fines\nterrae.\n\nAna. Lábia mea laudábunt te\nin vita mea, Deus meus.\n\nCanticum Annae. 1. Reg. 2.\n\nEX cor meum in\nDómino, * et exaltátum est.\ncornu meum in Deo meo:\n\nDilatátum est os meum super\ninimicos meos : * quia ketáta\nsum in salutári tuo.\n\nNon est sanctus, ut est Dóminus : * neque enim est álius\nextra te, * et non est fortis\nSicut Deus noster.\n\nNolíte multiplicáre loqui sublimia, * gloriántes :\n\nRecédant vétera de ore vestro : * quia Deus scientiárum,\nDóminus est, * et ipsi præparántur cogitatiónes.\n\nArcus fórtium superátus est, *\net infírmi accíncti sunt róbore.\n. AD. LAUDEs. $3\n\nRepléti prius, pro pánibus se\nlocavérunt :* et famélici saturati sunt,\n\nDonec stérilis péperit plurimos : * et quie multos habébat filios, infirmáta est.\n\nDóminus mortíficat et vivificat, * deducit ad inferos et reducit.\n\nDóminus páuperem facit et\nditat, * humíliat et sublevat.\n\nSuscitat de pulvere egénum,*\net de stércore élevat páuperem :\n\nUt sédeat cum principibus, *\net sólium glóriae téneat.\n\nDómini enim sunt cárdines\nterræ, * et pósuit super eos\norbem.\n\nPedes sanctórum suórum servábit, $ et impii in ténebris\nconticéscent : * quia non in\nfortitkline sua  roborábitur\nvir.\n\nDóminum formidábunt adversárii ejus : * et super ipsos\nin cælis tonábit :\n\nDóminus judicábit fines terræ, 6 et dabit impérium regi\nsuo, * et sublimábit cornu\nChristi sui.\n\nAna. Dóminus judicábit fines\nterrae.\n\nPsalmus 148.\n\nLaudate Dóminum de caL lis : * laudáte eum in excélsis.\n\nLaudáte eum omnes Angeli\nejus : * laudáte eum omnes\nvirtutes ejus.\n\nLaudáte eum sol et luna : *\nlaudáte eum omnes stellae, et\nIumen.\n\nLaudáte eum cæli caelórum: *\net aqua omnes, qua super\ncælos sunt, laudent nomen\n\nDómini.",
+ "chars": 2323,
+ "word_count": 418,
+ "mean_conf": 89.48,
+ "weak_pct": 6.94,
+ "weak_words": [
+  [
+   41.6,
+   "—"
+  ],
+  [
+   65.9,
+   "p"
+  ],
+  [
+   63.3,
+   "illámi-"
+  ],
+  [
+   8.5,
+   "—"
+  ],
+  [
+   61.1,
+   "pópuli:"
+  ],
+  [
+   46.8,
+   "Leeténtur"
+  ],
+  [
+   65.1,
+   "€"
+  ],
+  [
+   45.3,
+   "pópu-"
+  ],
+  [
+   51.8,
+   "zequitáte,"
+  ],
+  [
+   29.2,
+   "dirigis."
+  ],
+  [
+   44.3,
+   "^"
+  ],
+  [
+   47.2,
+   "terrae."
+  ],
+  [
+   61.3,
+   "Ana."
+  ],
+  [
+   59.1,
+   "Annae."
+  ],
+  [
+   52.5,
+   "Reg."
+  ],
+  [
+   52.5,
+   "2."
+  ],
+  [
+   40.6,
+   "EX"
+  ],
+  [
+   55.9,
+   "ketáta"
+  ],
+  [
+   36.7,
+   "preepa-"
+  ],
+  [
+   58.8,
+   "róbore."
+  ],
+  [
+   51.0,
+   "|."
+  ],
+  [
+   37.0,
+   "quie"
+  ],
+  [
+   26.4,
+   "orbem."
+  ],
+  [
+   36.8,
+   "fortitkline"
+  ],
+  [
+   30.9,
+   "ree,"
+  ],
+  [
+   46.1,
+   "Ana."
+  ],
+  [
+   8.8,
+   "terrae."
+  ],
+  [
+   1.8,
+   "Iumen."
+  ],
+  [
+   48.6,
+   "caelórum:"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 1451,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "—\n3 OFFICIUN CO\n\n: VERBUM caro panem verum.\n: Verbo carnem éfficit,\n$ Fitque Sanguis Christi me-\n\nrum,\n- Et si sensus déficit,\nAd firmándum cor sincérum\nSola fides sufficit.\nHic genuflectatur usquc ad\nGenitóri Genitóque.\n\" TANTUM ergo Sacraméntum\nVenerémur cérnui :\nEt antiquum documéntum\nNovo cedat ritui :\nPraestet fides suppleméntum\nSénsuum deféctui.\n\nGENITORI, Genitóque\nLaus et jubilátio,\n\nSalus, honor, virtus quoque\nSit et benedíctio :\n\nProcedénti ab utróque\nCompar sit laudátio. Amen.\n\nY. Panem de caelo præstitisti\neis. NH. Omne delectaméntum\n\nin se habéntem.\n\nAd Magnificat Ana. Memóriam fecit mirabilium suórum,\nmiséricors et miserátor Dóminus : escam dedit timéntibus se.\n\nOratio.\n\nD? qui nobis sub Sacra-\n\nménto mirábili, Passiónis\ntuæ memóriam reliquísti : tribue,quæsumus, ita nos Córporis\net Sánguinis tuisacra mystéria\nvenerári, ut redemptiónis tuae\nfructum in nobis jugiter sentiámus : Qui vivis et regnas.\n\nAD COMPLETORIUM.\n\nT Extra Tempus Paschale\nsuper Psalmos Ana Miserére\nmihi Dómine, et exáudi oratiónem meam.\n\nMymnus Te lucis. et Hymni\nad Primam, Tertiam, Sextam\net Nonam sic concludantur :\n\n—\n'PORIS. CHRISTI 145*\n\n. GroR1A tibi Dómine,\nQui natus es de Virgine,\nCum Patre et sancto Spiritu,\nIn sempitérna sæcula. Amen.\nAd Nunc dimittis Ana. Salva\nnos Dómine vigilántes, custódi\nnos dormiéntes : ut vigilémus\ncum Christo, et requiescámus\nin pace.\n\n* Tempore Resurrectionis super Psalmos Ana. Alleluia,\nalleluia : alleluia, alleluia.\n\nHymnus Jesu nostra redémptio. et Hymni ad Primam,\nTertiam, Sextam et Nonam\nsic concludantur :\n\nQu;iESUMUS Auctor ómnium,\nIn hoc Pascháli gáudio,\nAb omni mortis impetu\nTuum defénde pópulum.\nGr.ORIA tibi Dómine,\nQui natus es..., ut supra.\n\nAd Nunc dimittis Ana. Alleluia, Resurréxit Dóminus, alleluia : sicut dixit vobis, alleluia, alleluia.\n\nAD MATUTINUM.\n\nInvitatorium. Christum, panem Angelórum et hóminum,\n* Venite adorémus.\n\nHymnus.\nAcRIS solémniis juncta sint\nS gáudia,\n\nEt ex precórdiis sonent praecónia : ;\nRecédant vétera, nova sint\n\nómnia,\nCorda, voces, et ópera.\nNocris recólitur cena novissima, ;\nQua Christus créditur agnum\net ázyma . :\nDedisse frátribus, juxta legitima —\nPriscis indulta pátribus.",
+ "chars": 2168,
+ "word_count": 352,
+ "mean_conf": 87.42,
+ "weak_pct": 9.94,
+ "weak_words": [
+  [
+   35.9,
+   "—"
+  ],
+  [
+   28.6,
+   "3"
+  ],
+  [
+   29.3,
+   "OFFICIUN"
+  ],
+  [
+   0.0,
+   "CO"
+  ],
+  [
+   37.9,
+   ":"
+  ],
+  [
+   26.5,
+   "|"
+  ],
+  [
+   52.4,
+   "TANTUM"
+  ],
+  [
+   48.7,
+   "antiquum"
+  ],
+  [
+   30.6,
+   "Amen."
+  ],
+  [
+   20.8,
+   "caelo"
+  ],
+  [
+   21.8,
+   "preestitisti"
+  ],
+  [
+   24.5,
+   "NH."
+  ],
+  [
+   7.0,
+   "in"
+  ],
+  [
+   38.0,
+   "D?"
+  ],
+  [
+   60.8,
+   "tuae"
+  ],
+  [
+   65.8,
+   "in"
+  ],
+  [
+   25.2,
+   "'PORIS."
+  ],
+  [
+   68.4,
+   "|."
+  ],
+  [
+   20.0,
+   "GroR1A"
+  ],
+  [
+   39.9,
+   "vigilántes,"
+  ],
+  [
+   11.9,
+   "alleluia"
+  ],
+  [
+   56.8,
+   "allelüia,"
+  ],
+  [
+   60.2,
+   "Tertiam,"
+  ],
+  [
+   42.2,
+   "Qu;iESUMUS"
+  ],
+  [
+   51.6,
+   "Tuum"
+  ],
+  [
+   29.4,
+   "Gr.ORIA"
+  ],
+  [
+   57.2,
+   "lelüia"
+  ],
+  [
+   0.0,
+   "|AcRIS"
+  ],
+  [
+   0.0,
+   "gáudia,"
+  ],
+  [
+   62.4,
+   "precórdiis"
+  ],
+  [
+   64.6,
+   "sonent"
+  ],
+  [
+   61.7,
+   ";"
+  ],
+  [
+   54.9,
+   "novis-"
+  ],
+  [
+   46.6,
+   ";"
+  ],
+  [
+   38.8,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.03
+}

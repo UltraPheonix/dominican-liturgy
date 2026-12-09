@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 38,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 176.0,
+ "text": "xxxiv.\n\nANNIVERSARIA\n\nIN TOTO ORDINI\nET OBITUS MAGIS\"\n\nQuando in Choro vel in Capitulo,\npresente Conventu, finita fuerint\nquæ de Calendario et de Martyro- |.\nlogio pronuntianda sunt, dicatur\nv. Pretiósa. etc., ut in Brcviario\npag. 25. notatum est.\n\n$ Si vero recitandus fuerit Obi-\ntus, vel Anniversarium, tunc ante-\nquam dicatur Commemoratio Fratrum, dicendum est : Obitus venerabilis Fratris N. Magistri Ordinis.,\nvel Anniversarium... ut infra notatur. Et illico subjungat Lector\nItem Commemoratio Fratrum, Sororum, Familiárium, Bencfactorum\ndefunctórum Ordinis nostri.\n\n*Si eodem die incidant Obitus\net Anniversarium, semper addatur :\nItem Commemoratio...\n\n— — —\n\nJANUARIO.\n\nDie 8. Obitus venerábilis Fratris\nJoséphi Marízs Larróca Hispáni,\nSeptuagésimiquárti Magistri Ordi:\nnis. Item Commemoratio...\n\nEt sic semper in aliis.\n\nDie 18. Ob. V. F. Bárnabæ Vercellénsis, Quintidécimi — Magístri\nOrdinis.\n\nFEBRUARIO.\n\nDie 4. Anniversárium Patrum et\nMatrum. Novem Lectiones. Item\nOb. V. F. Vincéntii Ajéllo Lucaniénsis in regno Neapolitáno, Septuagesimisecundi Magístri Ordinis.\nItem Commemorátio...\n\nDie19. Ob.V.F. Muniónis Hispáni, Séptimi Magístri Ordinis.P. (!)\nDie?1. Ob. V. F. Augustini Pipia, Sexagesimi primi Magistri Or-\n\ndinis : qui fuit sanctzte Romána Ecclésiæ Cardinális. p.\n\n() Littera P» Obitui apposita indicat\ntate fuerit insignitus,\nDEFUNCTORUM\nE CELEERANDA.\nTRORUM ORDINIS.\n\nDie 23. Ob. V. F. Joánnis de\nMolendino, Vigésimi Magístri Ordinis : qui fuit sanctæ Románæ Ecclésiæ Cardinális.\n\nDie 26. Ob. V. F. Antonini Cloche Galli, Sexagésimi Magistri Ordinis.\n\nMARTIO.\n\nDie 1. Ob. V. F. Petri de Palma\nDecimioctávi Magistri Ordinis.\n\nDie 3. Ob. V, F. Stéphani Ususmáris Quadragesimiséxti Magistri\nOrdinis.\n\nDie 9. Ob. V. F. Francisci Ferdinàndi Jabalot Parménsis, Sexagesimioctávi Magistri Ordinis.\n\nDie 16 Ob. V. F. Leonárdi Státii\nFlorentíni Vigesimiquinti Magistri\nOrdinis.\n\nAPRILI.\n\nDic 8. Ob. V. F. Guarini de Giàco Galli, Deciminóni Magistri Ordinis.\n\nDie 12. Ob. V. F. Aimerici Placentíni, Duodécimi Magistri Ordinis.\n\nDic 21. Ob. V. F. Garsie de\nLoaísa Hispáni, Trigesiminóni Magistri Ordinis : qui uit sanctæ Románæ Ecclésiæ Cardinális. P.\n\nMAIO.\n\nDie 6. Ob. V. F. Joánnis Baptísta de Marínis Románi,Quinquagé\nsimiséptimi Magistri Ordinis.\n\nDie 16. Ob. V. F. Petri Rochim,\nVigesimiséptimi Magistri Ordinis.\n\nMagistrum Ordinis qui Pontificali digni-\n\n—",
+ "chars": 2374,
+ "word_count": 369,
+ "mean_conf": 90.07,
+ "weak_pct": 5.42,
+ "weak_words": [
+  [
+   0.0,
+   "MAGIS\""
+  ],
+  [
+   18.7,
+   "$"
+  ],
+  [
+   25.1,
+   "Bencfactorum"
+  ],
+  [
+   68.0,
+   "—"
+  ],
+  [
+   0.0,
+   "Marízs"
+  ],
+  [
+   67.7,
+   "—"
+  ],
+  [
+   67.7,
+   "Magístri"
+  ],
+  [
+   65.6,
+   "Die?1."
+  ],
+  [
+   56.8,
+   "sanctzte"
+  ],
+  [
+   58.3,
+   "clésiz"
+  ],
+  [
+   41.2,
+   "()"
+  ],
+  [
+   46.1,
+   "P»"
+  ],
+  [
+   61.2,
+   "|"
+  ],
+  [
+   41.0,
+   "Románz"
+  ],
+  [
+   39.6,
+   "Magistri"
+  ],
+  [
+   49.4,
+   "Magistri"
+  ],
+  [
+   66.7,
+   "centíni,"
+  ],
+  [
+   61.4,
+   "Baptí-"
+  ],
+  [
+   10.8,
+   "sta"
+  ],
+  [
+   66.4,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

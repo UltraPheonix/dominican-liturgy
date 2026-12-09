@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 927,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "M\n\nDIE II. OCTOBRIS. S5. A|\n\nEt occursus ejus usque ad\nsummum ejus : * nec est qui\nse abscóndat a calóre ejus.\n\nLex Dómini immaculáta convértens ánimas ; * testimónium Dómini fidéle, sapiéntiam praestans párvulis,\nJustitiae Dómini rectæ, lætificántes corda : * praecéptum\nDómini lucidum, illàáminans\nóculos.\n\nTimor Dómini sanctus, pérmanens in sæculum saeculi : *\njudícia Dómini vera, justificáta\nin semetípsa.\n\nDesiderabília super aurum\net lápidem pretiósum  multum : * et dulcióra super mel\net favum.\n\nEtenim servus tuus custódit\nea, * in custodiéndis illis rettibutio multa.\n\nDelícta quis intélligit? * ab\noccultis meis munda me : * et\nab aliénis parce servo tuo.\n\nSi mei non fuerint domináti,\ntunc immaculátus ero : * et.\nemundábor a delicto máximo.\n\nEt erunt ut compláceant elóquia oris mei : * et meditátio\ncordis mei in conspéctu tuo\n\nsemper.\n\nDómine adjutor meus, * et\nredémptor meus.\n\nAna. Cum essem vobiscum,\nper voluntátem Dei eram :\nipsum benedicite, et cantáte ei.\n\nPsalmus 23.\nOMINI est terra, et pienitádo ejus : * orbis terrárum, et univérsi, qui hábitant\nin eo.\n\nQuia ipse super mária fundávit eum : * et super flumina\npraeparávit eum.\n\nQuis ascéndet in montem\nDómini? * aut quis stabit in\nloco sancto ejus?\n\nLI\n\nInnocens mánibus et mundo\ncorde, * qui non accépit in\nvano ánimam suam, * nec jurávit in dolo próximo suo.\n\nHic accipiet benedictiónem a\nDómino : * et misericórdiam\na Deo salutári suo.\n\nHec est generátio quæréntium eum, * quæréntium fáciem Dei Jacob.\n\nAttóllite portas principes vestras, * et elevámini portae\naternáles : * et introibit rex\nglóriae.\n\nQuis est iste rex glórig? *\nDóminus fortis et potens : Dóminus potens in praelio.\n\nAttóllite portas principes vestras, * et elevámini portæ\ncternáles : * et introibit rex\nglóriæ.\n\nQuis est iste rex glóriæ? *\nDóminus virtutum ipse est rex\nglóriæ.\n\nAna. Tollens se Angelus Dómini, qui præcedébat castra\nIsrael, abiit post eos,\n\nPsalmus 33.\nENEDICAM Dóminum in\nomni témpore : * semper\n\nlaus ejus in ore meo.\n\nIn Dómino laudábitur ánima\nmea : * áudiant mansuéti, et\nlæténtur.\n\nMagnificáte Dóminum  mccum : * et exaltémus nomen\nejus in idipsum.\n\nExquisivi Dóminum, et exaudívit me : * et ex ómnibus\ntribulatiónibus meis erípuit\nme,\n\nAccédite ad eum, et illuminàmini : * et fácies vestrae non\nconfundéntur.\n\nIste pauper clamávit, et Dóminus exaudivit eum : * et de\nómnibus tribulatiónibus ejus\nsalvávit eum.  .",
+ "chars": 2385,
+ "word_count": 423,
+ "mean_conf": 89.04,
+ "weak_pct": 7.8,
+ "weak_words": [
+  [
+   26.4,
+   "M"
+  ],
+  [
+   30.1,
+   "tiam"
+  ],
+  [
+   52.4,
+   "Justitiae"
+  ],
+  [
+   63.9,
+   "praecéptum"
+  ],
+  [
+   18.4,
+   "illàáminans"
+  ],
+  [
+   37.0,
+   "lápidem"
+  ],
+  [
+   50.4,
+   "pretiósum"
+  ],
+  [
+   50.4,
+   " mul-"
+  ],
+  [
+   63.4,
+   "dulcióra"
+  ],
+  [
+   27.9,
+   "benedicite,"
+  ],
+  [
+   48.2,
+   "pieni-"
+  ],
+  [
+   46.8,
+   "praeparávit"
+  ],
+  [
+   49.4,
+   "salutári"
+  ],
+  [
+   28.0,
+   "Hec"
+  ],
+  [
+   69.0,
+   "queerén-"
+  ],
+  [
+   61.7,
+   "fá-"
+  ],
+  [
+   57.9,
+   "elevámini"
+  ],
+  [
+   3.4,
+   "aternáles"
+  ],
+  [
+   44.8,
+   "glóriae."
+  ],
+  [
+   37.4,
+   "glórig?"
+  ],
+  [
+   40.8,
+   "portze"
+  ],
+  [
+   62.8,
+   "cternáles"
+  ],
+  [
+   38.6,
+   "glórize?"
+  ],
+  [
+   0.0,
+   "Israel,"
+  ],
+  [
+   65.3,
+   "lzeténtur."
+  ],
+  [
+   39.2,
+   " mc-"
+  ],
+  [
+   43.8,
+   "idipsum."
+  ],
+  [
+   27.6,
+   "dívit"
+  ],
+  [
+   54.9,
+   "me,"
+  ],
+  [
+   64.7,
+   ":"
+  ],
+  [
+   64.7,
+   "*"
+  ],
+  [
+   47.0,
+   "eum."
+  ],
+  [
+   47.0,
+   " ."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.37
+}

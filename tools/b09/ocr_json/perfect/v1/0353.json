@@ -1,0 +1,96 @@
+{
+ "volume": 1,
+ "pdf_page": 353,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "me IV. DIE INFRA OCT.\n\nclarabátur mundo, cum adhuc\nexiguo detinerétur oppídulo.\n\n« Feria secunda et Feria\nquinta Rr. iij. Reges Tharsis et\ninsulae munera ófferent : * Re-\n\nes Arabum et Saba dona Dómino Deo adducent. Y. Omnes\nde Saba vénient aurum et thus\ndeferéntes. — Reges Arabum\net Saba. Glória. Reges Arabum\net Saba. !\n\n« Feria tertia et Feria sexta\nK. iij. Magi véniunt ab Oriénte Jerosólymam, quæréntes, et\ndicéntes : Ubi est qui natus est,\ncujus stellam vídimus, * Et\nvénimus adoráre Dóminum?\nY. Vidimus stellam ejus in\nOriénte. — Et vénimus adoráre\nDóminum. Glória. Et vénimus\nadoráre Dóminum.\n\n* Feria quarta et Sabbato\nR. iij Tria sunt munera pretiósa, quæ obtulérunt Magi\nDómino in die ista, et habent\nin se divina mystéria : * In\nauro osténditur Regis poténtia : in thure Sacerdótem magnum consídera, Et in myrrha\nDomínicam sepulturam. Y. Salutis nostrae Auctórem Magi\nveneráti sunt in cunábulis, et\nde thesáuris suis mysticas ei\nmunerum spécies obtulérunt.\n— [n auro osténditur. Glória.\nEt in myrrha Domínicam sepulturam.\n\nDicatur Canticum Te Deum\nlaudámus.\n\nAnte Laudes Y. Vidimus stellam ejus in Oriénte. E. Et vénimus adoráre eum.\n\nAD LAUDES,\nHORAS, VESPERAS\nET COMPLETORIUM.\nOmnia fiant ut per Octavam,\npag. 259. et seq. notatum est.\n\nQUARTA DIE\nINFRA OCTAVAM EPIPHANIæ.\nIN NOCTURNO.\n\nSuper Psalmos sola Ana.\nOmnis terra adóret te, et psallat tibi : psalmum dicat nómini\ntuo Dómine. Psalmi novem ut\nin Festo (pag. 247. et sequentibus), excepto Psalmo Venite,\nexsultémus., qui omitti debet :\net loco illius dicendus est Psalmus Fundaménta ejus. ut\npag. 253. notatum est.\n\nVersiculus dicatur secundum\nlFeriam, nisi aliter notetur,\nscilicet :\n\n* Feria secunda et Feria\nquinta Y. Reges Tharsis et insulæ munera ófferent. k. Reges Arabum et Saba dona adducent.\n\n* Feria tertia et Feria sexta\nY. Omnes de Saba vénient.\nR. Aurum et thus deferéntes.\n\n* Feria quarta et Sabbato,\nomisso Y. tertii Nocturni Omnis terra., dicatur sequens :\n\nY. Reges Tharsis et insulae\nmunera ófferent. HK. Reges\nArabum et Saba dona adducent.\n\nDe Epístola ad Romános.\nLectio j. Cap. r5.\nD$ enim Christum Jesum\n\nminístrum fuisse circumcisiónis propter veritátem Dei,\nad confirmándas promissiónes\npatrum : gentes autem Super\nmisericórdia honoráre Deum,\nsicut scriptum est : Proptérea\nconfitébor tibi in géntibus Dómine, et nómini tuo cantábo.\n\nEt iterum dicit : Lætámini\ngentes cum plebe ejus. Et iterum : Laudáte omnes gentes\nDóminum : et magnificáte\neum omnes pópuli.",
+ "chars": 2455,
+ "word_count": 423,
+ "mean_conf": 91.15,
+ "weak_pct": 4.73,
+ "weak_words": [
+  [
+   65.1,
+   "me"
+  ],
+  [
+   26.9,
+   "Rr."
+  ],
+  [
+   26.6,
+   "!"
+  ],
+  [
+   66.8,
+   "stellam"
+  ],
+  [
+   62.7,
+   "Oriénte."
+  ],
+  [
+   65.7,
+   "*"
+  ],
+  [
+   43.3,
+   "iij"
+  ],
+  [
+   67.4,
+   "tiósa,"
+  ],
+  [
+   0.0,
+   "divina"
+  ],
+  [
+   67.8,
+   "nostrae"
+  ],
+  [
+   38.7,
+   "Y."
+  ],
+  [
+   68.5,
+   "E."
+  ],
+  [
+   33.0,
+   "EPIPHANIZE."
+  ],
+  [
+   68.4,
+   "ejus."
+  ],
+  [
+   44.2,
+   "k."
+  ],
+  [
+   27.3,
+   "R."
+  ],
+  [
+   21.7,
+   "HK."
+  ],
+  [
+   0.0,
+   "D$"
+  ],
+  [
+   69.1,
+   "cantábo."
+  ],
+  [
+   57.5,
+   "Leetámini"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.4
+}

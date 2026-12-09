@@ -1,0 +1,148 @@
+{
+ "volume": 2,
+ "pdf_page": 281,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 179.0,
+ "text": "IN OCTAVA COR\n\nmanna de cælo : et non labo-\n\nrábat pópulus, et manducábat.\nTu forte dicis : Meus panis est\nusitátus. Sed panis iste, panis.\nest ante verba sacramentórum :\nubi accésserit consecratio, de\npane fit caro Christi. Hoc igitur astruámus. Quómodo potest, qui panis est, corpus esse\nChristi? Consecratióne. Consecrátio igitur quibus verbis\nest, et cujus sermónibus? Dómini Jesu.\nE.iij Unus panis, et unum\n\ncorpus multi sumus, * Omnes,\nqui de uno pane et de uno càuce Participámus. Y. Parásti\nin dulcédine tua páuperi Deus:\nqui habitáre facis unánimes in\ndomo. — Omnes, qui de uno\npane. Glória. Participámus.\n\nIN OCTAVA\nCORPORIS CHRISTI.\nSOLENMNISSIMUM.\n\nAD I. VESPERAS.\n\nPsalmi, Antiphona super Psalmos, Capitulum et Hymnus ut\nin secundis Vesperis — Festi,\nPagg. 185-187.\n\nV. Panem de cælo præstitisti\neis, alleluia. Rz, Omne delectaméntum in se habéntem, alleluia.\n\nAd Magnificat Ana. O quam\nsuávis est Dómine spíritus tuus,\nqui, ut dulcédinem tuam in fi-\n!05 demonstráres, pane suavís51mo de cælo præstito, esuriéntcs reples bonis, fastidiosósque\ndivites dimittis inánes!\n\nOratio.\n\nDeus, qui nobis sub Sacraménto mirábili Passiónis\ntuæ memóriam reliquisti : trí-\n\n— s SR\ntPORIS CHRISTI. 199\n\nbue, quaesumus, ita nos Córporis et Sánguinis tui sacra\nmystéria venerári, ut redemptiónis tuæ fructum in nobis\njugiter sentiámus. Qui vivis.\n\nAD MATUTINUM.\n\nInvitatorium. Christum Regem adorémus dominántem\ngéntibus, * Qui se manducántibus dat spiritus pinguédinem.\n\nHymnus Sacris solémniis.,\npag. 176.\n\nIN I. NOCTURNO.\n\nAntiphonæ, Psalmi et Y. ex\nprimo Nocturno Festi, pag.177.\n\nDe Actibus Apostolórum.\nLectio j. Cap. t5.\n\nOST hæc revértar, et rezedi-\n\nficàbo tabernáculum David, quod décidit : et díruta\nejus reædificábo, et érigam illud : ut requírant céteri hóminum Dóminum, et omnes gentes, super quas invocátum est\nnomen meum, dicit Dóminus\nfáciens hiec, Notum a sceculo\nest Dómino opus suum. Propter\nquod ego judico non inquietáre\n*0s, qui ex géntibus convertuntur ad Deum, sed scribere ad\ncos ut abstineantse a contaminatiónibus simulacrórum, et\nfornicatióne, et suffocátis, et\nsánguine.\n. I. j. Immolábit hædum multitádo filiórum Israel ad vésperam Pascha : * Et edent carnes, et ázymos panes. V, PaScha nostrum immolátus est\nChristus : ítaque epulémur in\názymis sinceritátis et veritátis.\n— Et edent carnes, et ázymos\npanes.",
+ "chars": 2335,
+ "word_count": 389,
+ "mean_conf": 88.75,
+ "weak_pct": 8.48,
+ "weak_words": [
+  [
+   62.6,
+   "igi-"
+  ],
+  [
+   46.5,
+   "Jesu."
+  ],
+  [
+   38.0,
+   "E.iij"
+  ],
+  [
+   40.6,
+   "üce"
+  ],
+  [
+   31.4,
+   "SOLENMNISSIMUM."
+  ],
+  [
+   35.8,
+   "—"
+  ],
+  [
+   43.8,
+   "V."
+  ],
+  [
+   45.6,
+   "przestitisti"
+  ],
+  [
+   32.2,
+   "suávis"
+  ],
+  [
+   40.2,
+   "!05"
+  ],
+  [
+   66.8,
+   "suavís-"
+  ],
+  [
+   56.4,
+   "51mo"
+  ],
+  [
+   58.1,
+   "tcs"
+  ],
+  [
+   1.7,
+   "dimittis"
+  ],
+  [
+   60.4,
+   "Passiónis"
+  ],
+  [
+   60.4,
+   "|"
+  ],
+  [
+   7.8,
+   "—"
+  ],
+  [
+   38.4,
+   "s"
+  ],
+  [
+   38.3,
+   "SR"
+  ],
+  [
+   26.2,
+   "tPORIS"
+  ],
+  [
+   55.0,
+   "quaesumus,"
+  ],
+  [
+   67.8,
+   "nem."
+  ],
+  [
+   40.1,
+   "Antiphonze,"
+  ],
+  [
+   31.1,
+   "ficàbo"
+  ],
+  [
+   51.0,
+   "Dóminus"
+  ],
+  [
+   24.1,
+   "hiec,"
+  ],
+  [
+   31.7,
+   "sceculo"
+  ],
+  [
+   28.7,
+   "quod"
+  ],
+  [
+   38.6,
+   "€0s,"
+  ],
+  [
+   61.3,
+   "|."
+  ],
+  [
+   9.4,
+   "I."
+  ],
+  [
+   61.5,
+   "Immolábit"
+  ],
+  [
+   69.8,
+   "Pascha"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.23
+}

@@ -1,0 +1,156 @@
+{
+ "volume": 1,
+ "pdf_page": 236,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 204.0,
+ "text": "150 AD COMP\n\nSuper áspidem et basilíscum\nambulábis : * et conculcábis\nleónem et dracónem. '\n\nQuóniam in me sperávit, liberábo eum : * prótegam eum,\nquóniam — cognóvit nomen\nmeum.\n\nClamábit ad me, et ego exáudiam eum : * cum ipso sum in\ntribulatióne : * erípiam cum,\net glorificàbo eum.\n\nLongitudine diérum replébo\neum : * et osténdam illi salutáre meum.\n\nPsalmus 153.\nCCE nunc benedicite Dóminum, * omnes servi Dómini :\n\nQui statis in domo Dómini, *\nin átriis domus Dei nostri.\n\nIn nóctibus extóllite manus.\nvestras in sancta, * et benedicite Dóminum.\n\nBenedicat tec Dóminus ex\nSion, * qui fecit celum et terram.\n\nAna. Miserére mihi Dómine,\net exáudi oratiónem meam.\n\nCapitulum. Jer. 14.\n\nU in nobis es Dómine, et\nnomen sanctum tuum invocátum est super nos : ne derelinquas nos Dómine Deus\nnoster. b. Deo grátias.\n. In. manus tuas Dómine.\n* Comméndo spiritum meum.\nIn manus. Y, Redemísti me\nDómine Deus veritátis. Comméndo. Glória. In manus.\n\nHymnus,\nT\" lucis ante términum\nRerum Creátor póscimus\nUt sólita cleméntia\nSis præsul ad custódiam.\nPKOCUL recédant sómnia\nEt nóctium phantàsmata :\n—\nLETORIUM.\n\nHostémque nostrum cómprim;\nNe polluántur córpora, t\nPRAESTA Pater omnípoten\nPer Jesum Christum Dóminum\nQui tecum in perpétuum\n, Regnat cum sancto Spíritu,— '\n; Amen,\nY. Custódi nos Dómine y\npupíllam óculi. E. Sub umbra\nalárum tuárum prótege nos,\n\nCanticum Simeonis, Luc, 2.\n\nN3&S dimittis servum tuum\nDómine, * secundum ver.\nbum tuum in pace :\n\nQuia vidérunt óculi mei * sa.\nlutáre tuum,\n\nQuod parásti * ante fáciem\nómnium populórum :\n\nLumen ad revelatiónem géntium, * et glóriam plebis tuz\n[sracl.\n\nAna. Salva nos Dómine vigilántes, custódi nos dormiéntes : ut vigilémus cum Christo,\net requiescámus in pace.\n\nPost Antiphonam ad Nunc\ndimittis, nisi Preces dicendae\nfuerint, immediate sequitur :\n\nDóminus vobiscum. Ey. Ft\n\njcum spíritu tuo.\n\nOrémus. Oratio.\n\nISITA, quæsumus Dómine, ;\nhabitatiónem istam,et om-\n! nes insídias inimíci ab ealonge\n, repélle: et Angeli tui sancti habitántes in ca nos in pace custódiant, et benedictio tua sit\nsuper nos semper. Per Dóninum.\nDóminus vobíscum. H. Et\ncum spíritu tuo.\nBenedicámus Dómino. Ey. Deo\ngrátias. i\nDeinde detur Benedictio hoc\nmodo, si Prælatus benedicit :\n\nBenedíctio Dei omnipoténtis\nmtt",
+ "chars": 2244,
+ "word_count": 391,
+ "mean_conf": 87.39,
+ "weak_pct": 8.95,
+ "weak_words": [
+  [
+   69.5,
+   "150"
+  ],
+  [
+   33.0,
+   "'"
+  ],
+  [
+   56.8,
+   "glorificàbo"
+  ],
+  [
+   9.6,
+   "celum"
+  ],
+  [
+   63.0,
+   "relinquas"
+  ],
+  [
+   32.5,
+   "b."
+  ],
+  [
+   42.5,
+   "Dómine."
+  ],
+  [
+   0.0,
+   "spiritum"
+  ],
+  [
+   39.7,
+   "veritátis."
+  ],
+  [
+   58.2,
+   "PKOCUL"
+  ],
+  [
+   55.6,
+   "phantàsmata"
+  ],
+  [
+   14.8,
+   "cómprim;"
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   63.3,
+   "córpora,"
+  ],
+  [
+   18.0,
+   "omnípoten"
+  ],
+  [
+   22.9,
+   "Spíritu,—"
+  ],
+  [
+   33.2,
+   ";"
+  ],
+  [
+   67.6,
+   "nos,"
+  ],
+  [
+   4.0,
+   "N3&S"
+  ],
+  [
+   67.0,
+   "dimittis"
+  ],
+  [
+   5.8,
+   "dicendae"
+  ],
+  [
+   0.0,
+   "vobiscum."
+  ],
+  [
+   45.8,
+   "jcum"
+  ],
+  [
+   68.6,
+   "|"
+  ],
+  [
+   61.5,
+   ";"
+  ],
+  [
+   45.7,
+   "istam,ct"
+  ],
+  [
+   29.2,
+   "!"
+  ],
+  [
+   67.2,
+   "nes"
+  ],
+  [
+   67.2,
+   "insídias"
+  ],
+  [
+   0.0,
+   "benedictio"
+  ],
+  [
+   32.0,
+   "Ey."
+  ],
+  [
+   38.9,
+   "i"
+  ],
+  [
+   31.9,
+   "Przelatus"
+  ],
+  [
+   44.4,
+   "benedicit"
+  ],
+  [
+   34.6,
+   "mtt"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.12
+}

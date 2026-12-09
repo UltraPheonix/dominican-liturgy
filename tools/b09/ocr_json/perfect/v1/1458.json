@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1458,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "152* . OFFICIUM E. MARI/E\n\nIN NOCTURNO.\n\nSuper Psalmos sola Ana. Paradisi porta per Hevam cunctis clausa est, et per Mariam\nVirginemíterum patefácta est.\nPsalmus Dómine Dóminus noster. cum octo ceteris, ut in\nlestis beatæ Mariæ V. pag.2*.\net sequentibus.\n\n* Tempore Resurrectionis,\ndicantur tantum tres primi\nPsalmi.\n\nY. Speciósa facta es, et suávis. Ej. In delíciis tuis sancta\nDei Génitrix.\n\nBenedictio Oret voce pia.\ncum ceteris duabus tertii Nocturni de B. Maria V.\n\nPrima et secunda Lectio de\nFeria currente, tertia de his\nqua signantur infra, cum his\ntribus Responsoriis :\n\nE. j. Dum esset rex in accubitu suo, * Nardus mea dedit\nodórem suum. Y. Pulchra sum,\net decóra, filiae Jerusalem. —\nNardus.\n\nR.. ij. Ave María grátia plena : * Dóminus tecum. Y'. Benedicta tu in muliéribus, et\nbenedíctus fructus ventris tui.\n— Dóminus tecum.\n\nE. iij. Virgo parens Christi,\nparitura Deum genuísti : fulgida stella maris, nos prótege,\nnos tueáris : * Dum paris, et\ngaudes, Cantant caeli ágmina\nlaudes. Y. Intercéde pia pro\nnobis Virgo María. — Dum\nparis. Glória. Cantant celi.\n\nTe Deum. semper dicatur,\npreterquam infra Septuagesimam.\n\nAnte Laudes Y. Ora pro nobis sancta Dei Génitrix. K. Ut\ndigni efficiámur promissióni-\n\nbus Christi.\n*— ER\nVIRGINIS IN. SABBATO.\n\nAD LAUDES.\n\nSuper Psalmos. Aua. Post\n\npartum Virgo invioláta per.\n\nmansísti : Dei Génitrix inter.\n\ncéde pro nobis. Psalmus Di.\n\nminus regnávit. cum ceteris\npag. I7.\n\nCapitulum Sicut cinnamo.\n\nmum., ut in Vesperis; Hym-\nnus O gloriosa Domina.,\npag. 1o*.\n\nX, Elégit eam Deus, et prae-\nelégit eam. H. Et habitáre\n\neam facit in tabernáculo suo.\n\nPER ADVENTUM:\n\nAd Benedictus vel ad Memoriam in. Laudibus Aa. Spíritus sanctus in te descéndet\n\nMaría : ne tímeas, habébis in\nutero Fílium Dei, alleluia.\n\nOratio.\n\nD55 qui de beátae Mariæ\nVirginis utero Verbum\ntuum, Angelo nuntiánte, carnem suscipere voluisti, praesta\nsupplicibus tuis : ut qui vere\neam Genitricem Dei crédimus,\n\nlejus apud te intercessiónibus\nadjuvémur. Per eumdem.\n\n* Hc Oratio dicatur etian\nad Tertiam, Sextam et Nonam.\n\nAB OCTAVA EPIPHANLE\nAD FESTUM PURIFICATIONIS :\n\nAd Benedictus vel ad Memoriam in Laudibus Aua. Génuit puérpera Regem, cui nomen ætérnum : et gáudia\nmatris habens cum virginitàtis\nhonóre, nec primam similem\nvisa est, nec habére sequéntem, alleluia.\n\n* InfraSeptuagesimam omit-\n\ntitur Alleluia.",
+ "chars": 2335,
+ "word_count": 395,
+ "mean_conf": 88.24,
+ "weak_pct": 8.61,
+ "weak_words": [
+  [
+   30.2,
+   "."
+  ],
+  [
+   24.7,
+   "MARI/E"
+  ],
+  [
+   61.6,
+   "radisi"
+  ],
+  [
+   63.9,
+   "Virginemíterum"
+  ],
+  [
+   13.3,
+   "lestis"
+  ],
+  [
+   24.3,
+   "R.."
+  ],
+  [
+   64.6,
+   "iij."
+  ],
+  [
+   34.8,
+   "celi."
+  ],
+  [
+   0.0,
+   "preterquam"
+  ],
+  [
+   41.1,
+   "K."
+  ],
+  [
+   14.5,
+   "efficiámur"
+  ],
+  [
+   38.8,
+   "€—"
+  ],
+  [
+   38.8,
+   "ER"
+  ],
+  [
+   55.7,
+   "Psalmos."
+  ],
+  [
+   56.0,
+   "mansísti"
+  ],
+  [
+   52.0,
+   "Di."
+  ],
+  [
+   52.9,
+   "|"
+  ],
+  [
+   52.9,
+   "pag."
+  ],
+  [
+   47.5,
+   "cinnamo."
+  ],
+  [
+   6.6,
+   "gloriosa"
+  ],
+  [
+   43.7,
+   "Domina.,"
+  ],
+  [
+   42.8,
+   "1o*."
+  ],
+  [
+   67.1,
+   "|elégit"
+  ],
+  [
+   53.7,
+   "H."
+  ],
+  [
+   45.9,
+   "ADVENTUM:"
+  ],
+  [
+   16.5,
+   "Aa."
+  ],
+  [
+   10.5,
+   "D55"
+  ],
+  [
+   27.1,
+   "beátae"
+  ],
+  [
+   50.6,
+   "Marize"
+  ],
+  [
+   0.0,
+   "voluisti,"
+  ],
+  [
+   5.0,
+   "supplicibus"
+  ],
+  [
+   33.7,
+   "Hc"
+  ],
+  [
+   59.1,
+   "virginitàtis"
+  ],
+  [
+   16.1,
+   "similem"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.25
+}

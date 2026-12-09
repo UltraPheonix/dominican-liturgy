@@ -1,0 +1,164 @@
+{
+ "volume": 2,
+ "pdf_page": 810,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 192.0,
+ "text": "DIE XXVII\nS. AUGUSTI:\n\nCONFESSORIS ET E!\nTOTUM\n\nAD I. VESPERAS,\n\nSuper Psalmos Ana. Letáre\nmater nostra Jerusalem, quia\nRex tuus dispensatórem strénuum et civem fidelissimum de\nservitute Babylónis tibiredémit\nAugustinum, Psalmus Laudáte\npueri. cum ceteris, pag. 145.\n\nCapitulum. Eccli. 45.\n\nILECTUS Deo et hominibus,\n\ncujus memória in benedictióne est : símilem illum fecit\nin glória sanctórum.\n\nHE. Volébat enim conferénti\nsestus suos ut proférret quis\nesset aptus modus vivéndi sic\naffécto, ut ipse erat, ad ambulándum in via Dei, * In qua\nálius sic, álius sic ibat. Y. Displicébat ei quidquid agébat in\nseculo prae dulcédine Dei et\ndecóre domus ejus, quam diléxit. — In qua. Glória. In qua.\n\nHymnus,\nM?^sE Pater Augustine\nPreces nostras suscipe,\n\nEt per eas Conditóri\nNos placáre sátage,\nAtque rege gregem tuum\nSummum decus praesulum.\n\nAMATOREM paupertátis\nTe colláudant páuperes :\nAsserlórem veritátis\nAmant veri judices :\nFrangis nobis favos mellis,\nDe Scripturis disserens.\n\nQu.& obscura prius erant\nNobis plana fáciens,\n[L. AUGUSTI.\n\nNI EPISCOPI\n\nCCLESUE DOCTORIS,\nDUPLEX.\n\nTu de verbis Salvatóris\n\nDulcem panem cónficis,\n\nEt propínas potum vitæ\n\nDe Psalmórum néctare,\n\nTu de vita Clericórum\n\nSanctam scribis Régulam,\n\nQuam qui amant et sequuntur\nViam tenent régiam,\nAtque tuo sancto ductu\nRédeunt ad Pátriam.\n\nREGI regum salus, vita,\nDecus et impérium :\nTrinitáti laus et honor\nSit per omne sæculum :\n\nQui concíves nos adscríbat\nSupernórum cívium. Amen.\n\nX. Ora pro nobis beáte Augustine. I. Ut digni effuciámur\n\npromissiónibus Christi.\n\nAd Magnificat Ana. Adest\ndies célebris, quo solutus nexu\ncarnis sanctus praesul Augustínus assumptus est cum Àngelis : uhi gaudet cum Prophétis, lætátur cum  Apóstolis,\nquorum plenus spíritu, qua\nprzedixérunt mystica fecit no- .\nbis pérvia : post quos secunda\ndispensándi verbi Det primus\nrefulsit grátia, Oratio.\n\nDESTO supplicatiónibus noA stris omnipotens Deus : et\nquibus fiduciam sperándae pie\ntátis indulges, intercedénte\nbeáto Augustino Confessore\ntuo atque Pontifice, consue?\nmisericórdiae tríbue benignus\nefféctum. Per.\n\nm — wa",
+ "chars": 2082,
+ "word_count": 334,
+ "mean_conf": 86.27,
+ "weak_pct": 11.08,
+ "weak_words": [
+  [
+   48.6,
+   "Letáre"
+  ],
+  [
+   57.0,
+   "servitüte"
+  ],
+  [
+   57.0,
+   "Babylónis"
+  ],
+  [
+   42.2,
+   "Augustinum,"
+  ],
+  [
+   64.4,
+   "Volébat"
+  ],
+  [
+   67.8,
+   "suos"
+  ],
+  [
+   68.5,
+   "Y."
+  ],
+  [
+   53.9,
+   "prae"
+  ],
+  [
+   0.0,
+   "M?^sE"
+  ],
+  [
+   54.1,
+   "disserens."
+  ],
+  [
+   0.0,
+   "Qu.&"
+  ],
+  [
+   18.9,
+   "[L."
+  ],
+  [
+   68.8,
+   "DOCTORIS,"
+  ],
+  [
+   17.2,
+   "—————"
+  ],
+  [
+   0.0,
+   "|"
+  ],
+  [
+   0.0,
+   "Sanctam"
+  ],
+  [
+   39.4,
+   "REGI"
+  ],
+  [
+   22.5,
+   "|"
+  ],
+  [
+   22.5,
+   "Qui"
+  ],
+  [
+   38.9,
+   "gustine."
+  ],
+  [
+   35.4,
+   "I."
+  ],
+  [
+   60.5,
+   "effüciámur"
+  ],
+  [
+   40.7,
+   "Àn-"
+  ],
+  [
+   0.0,
+   "lztátur"
+  ],
+  [
+   54.5,
+   "qua"
+  ],
+  [
+   68.3,
+   "przedixérunt"
+  ],
+  [
+   56.0,
+   "Det"
+  ],
+  [
+   64.9,
+   "primus"
+  ],
+  [
+   60.7,
+   "DESTO"
+  ],
+  [
+   25.9,
+   "Augustino"
+  ],
+  [
+   0.0,
+   "Confessore"
+  ],
+  [
+   45.0,
+   "consue?"
+  ],
+  [
+   24.4,
+   "misericórdiae"
+  ],
+  [
+   61.7,
+   "efféctum."
+  ],
+  [
+   0.0,
+   "m"
+  ],
+  [
+   0.0,
+   "—"
+  ],
+  [
+   32.4,
+   "wa"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.95
+}

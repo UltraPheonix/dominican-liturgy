@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 840,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 197.0,
+ "text": "754 DIE XXVII. DECEMBRIS. S.\n\nAD NONAM.\n\nCapitulum. Act. 7.\nOSITIS autem génibus, beáP tus Stéphanus clamávit voce magna dicens : Dómine ne\nstátuas illis hoc peccátum.\n\nE. Magna est glória ejus in\nsalutári tuo, * Alleluia, alleluia. Magna est. Y.Glóriam et\nmagnum decórem impónes\nsuper eum. Alleluia. Glória.\nMagna est.\n\nY. Coróna áurea super caput.\nejus. Ry. Expréssa signo sanctitátis.\n\nAD II. VESPERAS.\n\nPsalmi et Antiphonæ de Nativitate, pag. 214.\nCapitulum Act. 6.\nUs autem — plenus\ngrátia et fortitudine, faciébat prodigia et signa magna\nin pópulo.\nHymnus.\nDeus tuórum militum\nCoróna, sors et praemium,\nLaudes canéntes Mártyris\nAbsólve nexu criminis.\nHic nempe, mundi gáudia\nEt blandiménta nóxia\nCaduca rite députans,\nPervénit ad cæléstia.\nP(ENAS cucurrit fórtiter\nEt sástulit viriliter :\nPro te profundens sánguinem\nætérna dona póssidet.\nOB hoc precátu supplici\nTe póscimus piissime :\nIn hoc triàmpho Mártyris\nDimitte noxam sérvulis,\nGLonRtA tibi Dómine\nQui natus es de Vírgine,\nCum Patre et sancto Spiritu,\nIn sempitérna sæcula, Amen.\nV. Glória et honóre coronásti\neum Dómine. E. Et constituísti\nÓH——\n. JOANNIS APOST, ET EVANDG,\n\n* RR\neum super ópera mánuum tui.\nrum.\n\nAd Magnificat Ana. O quam\ngloriósus est beátus Stéphany\nMartyr et Levíta, qui ante\nApóstolos regna cæléstia pos.\nsidére mérult, et ad Patris\ndéxteram Filium vidére!\n\nOratio.\n\nA nobis, quaesumus Dé.\n\nmine, imitári quod cóji.\nmus, ut discámus et inimicos\ndiligere : quia ejus natalítia\ncelebrámus, qui novit étiam ,\npro persecutóribus exoráre :'\nDóminum nostrum Jesum Chri.\nstum Fílium tuum, qui tecum\nvivit. ...\n\nPER OCTAVAM S. STEPHANI,\n\nDe 5, Stephano fiat quotidie\nMemoria in Laudibus et Vesperis, ut fusius suis locis notatum\nest,\n\nDIE XXVII. DECEMBRIS.\nS. JOANNIS\nAPOSTOLI ET EVANGELIST;£E.\n\nTOTUM DUPLEX.\nIN I. VESPERIS.\n\nAd Memoriam Ana. Valde\nhonorándus est beátus Joánnes,\nqui supra pectus Dómini in\ncena recubuit.\n\nY. In omnem terram exivit\nsonus eórum. R. Et in fines\norbis terræ verba eórum.\n\nOratio.\nEcclesiam tuam Dómine\n\nLL benignus illustra : ut beáti\nJoánnis Apóstoli tui et Evangelístæ illumináta doctrinis\nad dona pervéniat sempitérna.\nPer Christum,",
+ "chars": 2144,
+ "word_count": 345,
+ "mean_conf": 87.68,
+ "weak_pct": 9.86,
+ "weak_words": [
+  [
+   68.3,
+   "XXVII."
+  ],
+  [
+   47.6,
+   "E."
+  ],
+  [
+   64.2,
+   "lüia."
+  ],
+  [
+   51.2,
+   "decórem"
+  ],
+  [
+   68.1,
+   "impónes"
+  ],
+  [
+   51.8,
+   "Glória."
+  ],
+  [
+   49.1,
+   "Us"
+  ],
+  [
+   56.6,
+   "—"
+  ],
+  [
+   36.2,
+   "czeléstia."
+  ],
+  [
+   20.8,
+   "P(ENAS"
+  ],
+  [
+   57.0,
+   "sástulit"
+  ],
+  [
+   49.0,
+   "ZEtérna"
+  ],
+  [
+   61.0,
+   "piissime"
+  ],
+  [
+   32.8,
+   "triàmpho"
+  ],
+  [
+   28.0,
+   "sérvulis,"
+  ],
+  [
+   0.0,
+   "GLonRtA"
+  ],
+  [
+   61.3,
+   "V."
+  ],
+  [
+   0.0,
+   "ÓH——"
+  ],
+  [
+   3.9,
+   "EVANDG,"
+  ],
+  [
+   44.1,
+   "€"
+  ],
+  [
+   44.1,
+   "RR"
+  ],
+  [
+   36.8,
+   "Stéphany"
+  ],
+  [
+   62.2,
+   "mérult,"
+  ],
+  [
+   54.0,
+   "quaesumus"
+  ],
+  [
+   0.0,
+   "inimicos"
+  ],
+  [
+   24.7,
+   "vivit."
+  ],
+  [
+   24.7,
+   "..."
+  ],
+  [
+   58.8,
+   "S."
+  ],
+  [
+   64.0,
+   "cst,"
+  ],
+  [
+   46.9,
+   "DECEMBRIS."
+  ],
+  [
+   35.4,
+   "EVANGELIST;£E."
+  ],
+  [
+   12.4,
+   "LL"
+  ],
+  [
+   0.0,
+   "gelístee"
+  ],
+  [
+   3.6,
+   "doctrinis"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.04
+}

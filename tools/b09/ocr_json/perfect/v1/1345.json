@@ -1,0 +1,152 @@
+{
+ "volume": 1,
+ "pdf_page": 1345,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "L4 M\n\nCOMMUNE UNIUS MA!\n\n^ Si contingat fieri plures\n\nMemorias de aliis singulis\nMartyribus in j. Vesperis,\n\nPro j. Memoria dicatur Ana\nIste est., ut ad Magnificat in\nij. Vesperis, pag. 48*;\n\nPro ij. Memoria dicatur Ana\nQui me conféssus fuerit., quæ\nest j. Laudum, pag. 45*;\n\nro iij. Memoria dicatur Ana\nui mihi ministrat, quæ est\niv. Laudum, ibidem.\n\n« Versiculi autem hoc ordine\ndicantur :\n\nL *. Glória et honóre coronásti eum Dómine. E. Et constituisti eum super ópera mánuum tuárum.\n\nIl. *. Posuisti Dómine super\ncaput ejus. K. Corónam de làpide pretióso.\n\nIII. Y. Magna est glória ejus\nin salutári tuo. HN. Glóriam et\nmagnum decórem impónes Super eum.\n\nAD MATUTINUM.\n\nInvitatorium. Regem sempitérnum veníte adorémus,* Qui\nMártyrem suum digne pro méritis coronávit in caelis.\n\nHymnus Deus tuórum militum., ut in j. Vesperis.\n\nIN I. NOCTURNO.\nPsalmus 1.\nprs vir, qui non àábiit in\n2 consilio impiórum, * et in\nvia peccatórum non stetit, *\net in cáthedra pestiléntiae non\n\nsedit :\n\nSed in lege Dómini voluntas\nejus, * et in lege ejus meditábitur die ac nocte.\n\nEt erit tamquam lignum,\nquod plantátum est secus deCursus aquárum, * quod fructum suum dabit in témpore\nSuo :\n\n—À\nRTYRIS PONTIFICIS. 39*\n\nEt fólium ejus non défluet : *\net ómnia quaecumque fáciet,\nprosperabuntur.\n\nNon sic ímpii, non sic : * sed\ntamquam pulvis, quem prójicit ventus a fácie terrae.\nideo non resurgent ímpii in\njudício : * neque peccatóres\nin concilio justórum.\n\nQuóniam novit Dóminus viam\njustórum : * et iter impiórum\nperíbit.\n\nAna. In lege Dómini fuit voluntas ejus die ac nocte.\n\nPsalmus 2.\n\nQuare fremuérunt gentes, *\net pópuli meditáti sunt\ninania?\nAstitérunt reges terra, 9\net principes convenérunt in\nunum * advérsus Dóminum,\net advérsus Christum ejus.\nDirumpámus  víncula  eórum : * et projiciámus a nobis\njugum ipsórum.\nQui hábitat in cælis irridébit\neos : * et Dóminus subsannábit eos.\nTunc loquétur ad eos in ira\nsua, * et in furóre suo conturbábit eos.\nEgo autem constitutus sum\nrex ab eo super Sion montem\nsanctum ejus, * praedicans\npræcéptum ejus.\nDóminus dixit ad me :.\nFílius meus es tu, ego hódie\ngénui te. \"Y\nPóstula a me, et dabo tibi\ngentes hereditátem tuam, * et\npossessiónem tuam términos\nterrae. J\n\nReges eos in virga férrea, *\net tamquam vas fíguli con-\nfrínges eos. ;\nEt nunc reges intellígite : *\nerudímini qui judicátis terram.\n\n*\n\n—",
+ "chars": 2339,
+ "word_count": 421,
+ "mean_conf": 88.94,
+ "weak_pct": 8.08,
+ "weak_words": [
+  [
+   66.1,
+   "L4"
+  ],
+  [
+   53.3,
+   "ij."
+  ],
+  [
+   33.3,
+   "quae"
+  ],
+  [
+   58.9,
+   "45*;"
+  ],
+  [
+   28.2,
+   "ro"
+  ],
+  [
+   0.0,
+   "ministrat,"
+  ],
+  [
+   58.3,
+   "E."
+  ],
+  [
+   69.3,
+   "stituisti"
+  ],
+  [
+   38.5,
+   "Il."
+  ],
+  [
+   0.0,
+   "*."
+  ],
+  [
+   34.7,
+   "Posuisti"
+  ],
+  [
+   60.4,
+   "K."
+  ],
+  [
+   61.3,
+   "là-"
+  ],
+  [
+   67.6,
+   "III."
+  ],
+  [
+   32.0,
+   "HN."
+  ],
+  [
+   45.2,
+   "àábiit"
+  ],
+  [
+   25.9,
+   "€"
+  ],
+  [
+   60.4,
+   "—À"
+  ],
+  [
+   34.9,
+   "quaecümque"
+  ],
+  [
+   17.0,
+   "terrae."
+  ],
+  [
+   24.2,
+   "ideo"
+  ],
+  [
+   62.2,
+   "inania?"
+  ],
+  [
+   66.4,
+   "9"
+  ],
+  [
+   66.3,
+   "principes"
+  ],
+  [
+   30.8,
+   "Dirumpámus"
+  ],
+  [
+   30.8,
+   " víncula"
+  ],
+  [
+   29.4,
+   " eó-"
+  ],
+  [
+   67.9,
+   "praedicans"
+  ],
+  [
+   3.2,
+   "preecéptum"
+  ],
+  [
+   27.0,
+   "\"Y"
+  ],
+  [
+   0.6,
+   "|"
+  ],
+  [
+   0.6,
+   "gentes"
+  ],
+  [
+   0.0,
+   "J"
+  ],
+  [
+   32.3,
+   ";"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.08
+}

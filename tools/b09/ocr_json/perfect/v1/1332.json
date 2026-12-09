@@ -1,0 +1,128 @@
+{
+ "volume": 1,
+ "pdf_page": 1332,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 191.0,
+ "text": "26*\n\nCOMMUNE\n\nEXTRA TEMP!\n\nCOMMU?\nVEL PLURIUM\n\nAD I. VESPERAS.\n\nSuper Psalmos Ana. Estóte\nfortes in bello, et pugnáte cum\nantíquo serpénte : et accipiétis\nregnum  ætérnum, alleluia.\n(Infra Septuagesimam non dicitur alleluia.,sed dicit Dóminus.) Psalmus Laudáte pueri.\ncum ceteris, pag. 145.\n\nCapitulum. Ephes. 2.\n\nAM non estis hóspites, et ád-\n\nvenae : sed estis cives san-\n\nctórum, et doméstici Dei : superadificáti super fundaméntum Apostolórum, et Prophetárum, ipso summo angulàri\nlápide Christo Jesu.\n\n. Vos estis lux mundi, dicit\nDóminus, * Qui in patiéntia\nvestra Possidébitis ánimas vestras. Y, Et ego dispóno vobis\nsicut dispósuit mihi Pater meus\nregnum, ut edátis et bibátis\nsuper mensam meam in regno\nmeo.— Qui in patiéntia vestra.\nGlória. Possidébitis ánimas vestras.\n\nHymnus.\nEX cœlum láudibus,\nResultet terra gáudiis :\nApostolórum glóriam\nSacra canunt solémnia.\n\nVos secli justi judices\nEt vera mundi lumina\nVotis precámur córdium,\nAudite preces supplicum.\n\nQui cœlum verbo cláuditis,\nSerásque ejus sólvitis,\nSANCTORUM\n\nUS PASCHALE.\n\nNE UNIUS\nAPOSTOLORUM.\n\nNos a peccátis ómnibus\nSólvite jussu, quaesumus.\nQUORUM præcépto subditur\nSalus, et languor ómnium,\nSanáte &gros móribus,\nNos reddéntes virtutibus.\nUT cum Judex advénerit\nChristus in fine sæculi,\nNos sempitérni gáudii\nFáciat esse cómpotes.\nDxo Patri sit glória,\nEjusque soli Filio\nCum Spíritu Paráclito,\nEt nunc, et in perpétuum.\nAmen.\nY. In omnem terram exivit\nsonus eórum. E. Et in fines\norbis terre verba eórum.\nAd Magnificat Ana. Beáti\néritis, cum vos óderint hómi-\nnes, et cum separáverint vos,\net exprobráverint, et ejécerint\nnomen vestrum tamquam ma-\nlum propter Fílium hóminis :\ngaudéte, et exsultáte : ecce\nenim merces vestra multa est\nin caelo. Canticum Magnificat\nánima mea., pag. 146.\n\nAD MATUTINUM.\n\nInvitatorium. Gaudéte et exsultáte, * Quia nómina vestra\nscripta sunt in ccelis.\n\nPsalmus 94.\nENITE, exsultémus Dón1 no : jubilémus Deo sale\ntári nostro : præoccupémus faàP P",
+ "chars": 1957,
+ "word_count": 308,
+ "mean_conf": 89.37,
+ "weak_pct": 9.09,
+ "weak_words": [
+  [
+   52.2,
+   "COMMUNE"
+  ],
+  [
+   0.0,
+   "Ana."
+  ],
+  [
+   34.3,
+   " ztérnum,"
+  ],
+  [
+   68.6,
+   "pueri."
+  ],
+  [
+   56.9,
+   "venae"
+  ],
+  [
+   63.0,
+   "peradificáti"
+  ],
+  [
+   44.6,
+   "angulàri"
+  ],
+  [
+   58.8,
+   "Dóminus,"
+  ],
+  [
+   59.5,
+   "Hymnus."
+  ],
+  [
+   35.2,
+   "EX"
+  ],
+  [
+   51.0,
+   "Resültet"
+  ],
+  [
+   54.0,
+   "gáudiis"
+  ],
+  [
+   60.2,
+   "PASCHALE."
+  ],
+  [
+   46.4,
+   "NE"
+  ],
+  [
+   33.3,
+   "Salus,"
+  ],
+  [
+   15.0,
+   "&gros"
+  ],
+  [
+   54.5,
+   "Y."
+  ],
+  [
+   59.7,
+   "E."
+  ],
+  [
+   31.4,
+   "terre"
+  ],
+  [
+   64.5,
+   "Beáti"
+  ],
+  [
+   28.9,
+   "separáverint"
+  ],
+  [
+   54.5,
+   "ma-"
+  ],
+  [
+   59.1,
+   "ccelis."
+  ],
+  [
+   28.6,
+   "Dón-"
+  ],
+  [
+   49.6,
+   "1"
+  ],
+  [
+   50.9,
+   "sale"
+  ],
+  [
+   37.9,
+   "przeoccupémus"
+  ],
+  [
+   32.8,
+   "faà-"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.75
+}

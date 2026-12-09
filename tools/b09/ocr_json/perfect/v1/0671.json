@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 671,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 181.0,
+ "text": "o\nORATIONIS\n\n\"Narravérunt ut abscónderent\nláqueos : * dixérunt : Quis vidébit eos ?\n\nScrutáti sunt iniquitátes : *\ndefecérunt scrutántes scrutí-\n\nnio.\n\nAccédet homo ad cor altum : * et exaltábitur Deus.\n\nSagítte parvulórum factæ\nsunt plagæ eórum : * et infirmatæ sunt contra eos lingue\neórum.\n\nConturbáti sunt omnes qui\nvidébant eos : * et tímuit\nomnis homo.\n\nEt annuntiavérunt — ópera\nDei : * et facta ejus intellexérunt.\n\nLetábitur justus in Dómino,\net sperábit 1n. eo, * et laudabuntur omnes recti corde.\n\nAna, Tu autem cum oráveris, intra in cubiculum tuum,\net clauso óstio, ora Patrem.\ntuum in abscondito.\n\nPsalmus 720.\n\n[55 óculos meos in montes, * unde véniet auxilium mihi.\n\nAuxilium meum a Dómino, *\nqui fecit caelum et terram.\n\nNon det in commotiónem pedem tuum : * neque dormitet\nqui custódit te.\n\nEcce non dormitábit neque\ndórmiet, * qui custódit Israel.\n\nDóminus custódit te, Dóminus protéctio tua, * super manum déxteram tuam.\n\nPer diem sol non uret te : *\nneque luna per noctem.\n\nDóminus custódit te ab omni\nmalo : * custódiat ánimam\ntuam Dóminus.\n\nDóminus custódiat intróitum\ntuum, et éxitum tuum : * ex\nhoc nunc, et usque in saeculum.\n\nM — »\n\nn\nD. N. jJ. C, 586\n\nAna. Factum est autem in\nillis diébus, éxiit Jesus in montem oráre, et erat pernóctans\nin oratióne Dei,\n\nY. Pater mi, si possibile est.\nE. Tránseat a me calix iste.\n\nEx Tractátu sancti Cypriáni\nEpiscopi et Mártyris.\n(De Oratione Dominica.)\nLectio iv.\n\nEC verbis tantum, sed et\n\nfactis Dóminus oráre nos\ndócuit, ipse orans frequénter,\net déprecans, et quid fácere\nnos oportéret, exémpli sui contestatióne demónstrans, sicut\nscriptum est : Ipse autem fuit\nsecédens in solitudinem, et\nadórans, Et íterum : Exivit\nin montem oráre, et fuit pernóctans in oratióne Dei. Quod\nsi ille orábat, qui sine peccáto\nerat, quanto maris peccatóres\nopórtet oráre! Et si ille per\ntotam noctem jugiter vigilans\ncontínuis précibus orábat,\nquanto nos magis in frequentánda oratióne debémus nocte\nvigiláre! Orabat autem Dóminus, et rogábat non pro se :\nquid enim pro se innocens\nprecarétur? sed pro delictis\nnostris, sicut et ipse declárat,\ncum dicit ad Petrum : Ecce\nSátanas expetívit ut vos vexáret quómodo triticum : ego\nautem rogávi pro te, ne deficiat fides tua. Et póstmodum\npro ómnibus Patrem deprecátur, dicens : Non pro his autem\nrogo solis, sed et pro illis, qui\ncredituri sunt per verbum ipsórum in me, ut omnes unum\nsint, sicut tu Pater in me, et\nego in te, ut et ipsi in nobis\nunum sint.",
+ "chars": 2457,
+ "word_count": 444,
+ "mean_conf": 90.44,
+ "weak_pct": 6.53,
+ "weak_words": [
+  [
+   8.4,
+   "o"
+  ],
+  [
+   69.7,
+   "\"Narravérunt"
+  ],
+  [
+   48.1,
+   "scrutí-"
+  ],
+  [
+   66.5,
+   "Sagítte"
+  ],
+  [
+   15.2,
+   "matze"
+  ],
+  [
+   16.1,
+   "lingue"
+  ],
+  [
+   48.8,
+   "eórum."
+  ],
+  [
+   51.5,
+   "Et"
+  ],
+  [
+   62.7,
+   "—"
+  ],
+  [
+   43.8,
+   "Letábitur"
+  ],
+  [
+   28.6,
+   "cubiculum"
+  ],
+  [
+   62.1,
+   "Patrem."
+  ],
+  [
+   0.0,
+   "abscondito."
+  ],
+  [
+   42.9,
+   "[55"
+  ],
+  [
+   67.0,
+   "caelum"
+  ],
+  [
+   41.7,
+   "dórmiet,"
+  ],
+  [
+   41.8,
+   "uret"
+  ],
+  [
+   64.0,
+   "saeculum."
+  ],
+  [
+   19.3,
+   "M"
+  ],
+  [
+   43.0,
+   "—"
+  ],
+  [
+   26.9,
+   "n"
+  ],
+  [
+   63.3,
+   "jJ."
+  ],
+  [
+   65.2,
+   "C,"
+  ],
+  [
+   66.3,
+   "E."
+  ],
+  [
+   67.7,
+   "précibus"
+  ],
+  [
+   43.4,
+   "orábat,"
+  ],
+  [
+   24.7,
+   "Orabat"
+  ],
+  [
+   40.2,
+   "expetívit"
+  ],
+  [
+   20.3,
+   "unum"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.36
+}

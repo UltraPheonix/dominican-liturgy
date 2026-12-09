@@ -1,0 +1,148 @@
+{
+ "volume": 1,
+ "pdf_page": 421,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 186.0,
+ "text": "— E—\n\nDOMINICA IN S\n\nLectio ix.\n\np erudiéndam ergo DómiA nus piebem suam, quasi\nad excoléndam víneam suam,\nnullo témpore déstitit operários míttere : quia et prius per\nPatres, et póstmodum per legis\nDoctóres et Prophétas, ad extrémum vero per Apóstolos,\ndum plebis suce mores excóluit, quasi per operários in víneæ cultura laborávit : quamvis in quólibet módulo, vel\nmensura, quisquis cum fide\nrecta bonae prazedicátor actiónis éxstitit, hujus víneæ operárius fuit.\n\nBH. ix. Ubi est Abel frater\ntuus? dixit Dóminus ad Cain.\nNéscio Dómine : numquid custos fratris mei sum ego? Et\ndixit ad eum : Quid fecísti?\n* Ecce vox sánguinis fratris\ntui Abel clamat ad me de terra.\nY. Maledictus eris super terram, quæ apéruit os suum, et.\nsuscépit sánguinem fratris tui\nde manu tua. — Ecce vox. Gló--\nria. Ecce vox. kK-. Ubi est Abel.\n\n* Non dicatur Te Deum. usque ad Pascha, exceptis festis\nDuplicibus, et supra : sed ix.\nResponsorium repetatur usque:\nad Y. exclusive.\n\nAnte Laudes Y. Excélsus super omnes gentes Dóminus.\nKR. Et super caelos glória ejus.\n\nAD LAUDES\nANTIPHONæ.\n\nt. Miserére mei Deus, et a\ndelicto meo munda me, quia\ntibi soli peccávi. Psalmus MiSerére. cum ceteris, pag. 24.\n\n2. Confitébor tibi Dómine,\nquóniam exaudisti me.\n\n3. Deus Deus meus ad te de\n\nM\n\n; luce vígilo, quia factus es adjutor meus.\n\n4. Benedictus es in firmaménto cali, et laudábilis in sæcula, Deus noster.\n\n5.Laudáte Dóminum de caelis.\n\nCapitulum — Benedictio. et\nHymnus Ecce jam noctis.,\npag. 2r.\n\nY. Dómine refugium factus\nes nobis. E. A gencratióne et\nprogénie.\n\nAd Benedictus Ana. Simile\nest regnum caelórum hómini\npatrifamilias, qui éxiit primo\nmane conducere operários in\nvíneam suam, dicit Dóminus.\n\nOratio. :\npies pópuli tui, quaesumus Dómine, cleménter\nexáudi : ut qui juste pro peccátis nostris afllígimur, pro\ntui nóminis glória misericórditer liberémur. Per.\n\nAd Memoriam de B. Maria V.\nAna. Sub tuum., Y. Post partum., Oratio Prótege.,pag. 23.\n\nAD PRIMAM.\n\nPater noster. et Credo in\nDeum., Deus in adjutórium.,\nHymnus Jam lucis orto sídere.\n\nAna. Conventióne autem fa-\n\ncta cum operáriis ex denário\ndiurno, misit eos in vineam\nsuam. Psalmus Deus Deus\nmeus réspice., cum ceteris,\npas. 33\nAD TERTIAM.\n\nAna. Ite et vos in víneam\nmeam, et quod justum fuerit\ndabo vobis.\n\nCapitulum. 1. Joan. 4.\n\nDeus cáritas est : et qui\nmanet in caritàáte, in Deo\nmanet, et Deus in eo.\n. Spes mea Dómine * A\njuventute mea.",
+ "chars": 2391,
+ "word_count": 424,
+ "mean_conf": 90.07,
+ "weak_pct": 7.78,
+ "weak_words": [
+  [
+   25.9,
+   "—"
+  ],
+  [
+   65.4,
+   "E—"
+  ],
+  [
+   64.9,
+   "S"
+  ],
+  [
+   32.9,
+   "suce"
+  ],
+  [
+   11.4,
+   "bonae"
+  ],
+  [
+   60.5,
+   "prazedicátor"
+  ],
+  [
+   37.1,
+   "BH."
+  ],
+  [
+   0.0,
+   "Maledictus"
+  ],
+  [
+   49.1,
+   "quae"
+  ],
+  [
+   38.5,
+   "et."
+  ],
+  [
+   45.6,
+   "Gló--"
+  ],
+  [
+   0.0,
+   "kK-."
+  ],
+  [
+   68.4,
+   "*"
+  ],
+  [
+   42.6,
+   "KR."
+  ],
+  [
+   37.4,
+   "Serére."
+  ],
+  [
+   4.7,
+   "exaudisti"
+  ],
+  [
+   0.0,
+   "M"
+  ],
+  [
+   47.5,
+   ";"
+  ],
+  [
+   68.1,
+   "cali,"
+  ],
+  [
+   57.8,
+   "sz-"
+  ],
+  [
+   0.0,
+   "caelis."
+  ],
+  [
+   61.5,
+   "Benedictio."
+  ],
+  [
+   68.5,
+   "caelórum"
+  ],
+  [
+   61.9,
+   ":"
+  ],
+  [
+   62.6,
+   "pies"
+  ],
+  [
+   62.4,
+   "quaesu-"
+  ],
+  [
+   59.8,
+   "afllígimur,"
+  ],
+  [
+   35.6,
+   "Ana."
+  ],
+  [
+   46.3,
+   "Deus"
+  ],
+  [
+   43.3,
+   "pas."
+  ],
+  [
+   63.9,
+   "33"
+  ],
+  [
+   36.6,
+   "caritàáte,"
+  ],
+  [
+   0.0,
+   "juventute"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.39
+}

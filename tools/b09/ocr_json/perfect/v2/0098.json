@@ -1,0 +1,144 @@
+{
+ "volume": 2,
+ "pdf_page": 98,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 188.0,
+ "text": "16 DOMINICA AD\n\nA DOMINICA I. POST OCTAVAM\nTRINITATIS AD ADVENTUM :\n\nSuper Psalmum Ana. Rex\nsine fine manens míseris tu\nparce ruínis : premia concédens, et tua cuncta regens.\n\n. Exaltáre Dómine in virtute tua. Fr, Cantábimus, et\npsallémus virtutes tuas.\n\nCanticum SS. Ambrosii et\nAugustini, quod dicendum erit\npost nonum H. omnibus Dominicis, praeterquam in Adventu et a Septuagesima usque\nad Pascha exclusive, quando\nfit Officium de Dominica.\n\nIn aliis Officiis dicatur, vel\nomittatur secundum quod in\nRubricis generalibus notatum\nfuerit.\n\nE Deum laudámus : * te\nDóminum confitémur.\n\nTe ætérnum Patrem * omnis\nterra venerátur.\n\nTibi omnes Angeli, * tibi cæli, et univérsæ Potestátes.\n\nTibi Chérubim et  Séraphim, * incessábili voce proclámant :\n\nSanctus, Sanctus, Sanctus *\nDóminus Deus Sábaoth.\n\nPleni sunt cæli et terra * majestátis glóriae tuæ.\n\nTe gloriósus * Apostolórum\nchorus,\n\nTe Prophetárum * laudábilis\nnumerus,\n\nTe Mártyrum candidátus *\nlaudat exércitus.\n\nTe per orbem terrárum *\nsancta confitétur Ecclésia :\n\nPatrem * imménsæ majestátis,\n\nVenerándum tuum verum *\net uánicum Fílium,\n\nSanctum quoque * Paráclitum Spíritum.\nMATUTINUM.\n\nTu Rex glóriae, * Christe.\n\nTu Patris * sempitérnus es\nlilius.\n\nTu, ad liberándum suscepturus hóminem, * non horruísti\nVirginis uterum.\n\nTu, devicto mortis aculeo, *\naperuisti credéntibus regna\ncaelórum.\n\nTu ad déxteram Dei sedes, *\nin glória Patris.\n\nJudex créderis * esse venturus,\n\nHic genuflectitur\nusque ad ætérna fac.\n\nTe ergo quesumus, tuis fámulis subveni : * quos pretióso\nsánguine redemiísti.\n\nJEtérna fac cum sanctis\ntuis * in glória numerári.\n\nSalvum fac pópulum tuum\nDómine, * et bénedic hereditáti tuae.\n\nEt rege eos, * et extólle illos\nusque in ætérnum.\n\nPer síngulos dies * benedicimus te. ;\n\nEt laudámus nomen tuum in\nsæculum, * et in seculum sæculi. d\n\nDignáre, Dómine, dic isto *\nsine peccáto nos custodíre.\n\nMiserére nostri, Dómine :\nmiserére nostri. m\n\nFiat misericórdia tua, Dómr\nne, super nos, * quemádmodum sperávimus in te.\n\nIn te, Dómine, speravi :\nnon confundar in ætérnum.\n\nHic nunquam dicitur Glória\nPatri\n\nVERSICULI ANTE LAUDES.\nIN DOMINICIS ADVENTUS :\n\nAnte Laudes y. EmítteAgnum\nDómine Dominatórem terr.\nK. De Petra desérti ad mon\n\ntem fíliae Sion.\n—\n\nx.\n\n*",
+ "chars": 2235,
+ "word_count": 369,
+ "mean_conf": 89.54,
+ "weak_pct": 8.67,
+ "weak_words": [
+  [
+   65.9,
+   "míseris"
+  ],
+  [
+   0.0,
+   "premia"
+  ],
+  [
+   42.1,
+   "tute"
+  ],
+  [
+   53.2,
+   "Fr,"
+  ],
+  [
+   64.8,
+   "H."
+  ],
+  [
+   65.8,
+   "in"
+  ],
+  [
+   53.9,
+   "laudámus"
+  ],
+  [
+   48.2,
+   "zetérnum"
+  ],
+  [
+   56.3,
+   "univérsze"
+  ],
+  [
+   44.2,
+   "glóriae"
+  ],
+  [
+   68.5,
+   "imménsze"
+  ],
+  [
+   48.7,
+   "üánicum"
+  ],
+  [
+   32.5,
+   "glóriae,"
+  ],
+  [
+   34.3,
+   "lilius."
+  ],
+  [
+   59.5,
+   "aperuisti"
+  ],
+  [
+   59.5,
+   "credéntibus"
+  ],
+  [
+   62.0,
+   "caelórum."
+  ],
+  [
+   58.5,
+   "ventü-"
+  ],
+  [
+   48.2,
+   "quesumus,"
+  ],
+  [
+   68.5,
+   "redemiísti."
+  ],
+  [
+   54.8,
+   ";"
+  ],
+  [
+   60.3,
+   "szeculum,"
+  ],
+  [
+   25.6,
+   "seculum"
+  ],
+  [
+   53.8,
+   "d"
+  ],
+  [
+   66.5,
+   "m"
+  ],
+  [
+   41.9,
+   "Dómr"
+  ],
+  [
+   28.0,
+   "zetérnum."
+  ],
+  [
+   65.0,
+   "y."
+  ],
+  [
+   46.4,
+   "terr."
+  ],
+  [
+   25.5,
+   "K."
+  ],
+  [
+   63.2,
+   "mon"
+  ],
+  [
+   69.0,
+   "—"
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.21
+}

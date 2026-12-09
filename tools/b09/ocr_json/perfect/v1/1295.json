@@ -1,0 +1,120 @@
+{
+ "volume": 1,
+ "pdf_page": 1295,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 185.0,
+ "text": "-\n\nEU * 0RRÁÁm\n\nDIE XI. JUNII. S. EA\n\nre \"Wm\n\nluia, alleláia. Y. In conspéctu\nAgni amícti stolis albis, et\nalma in mánibus eórum. —\nRepléti sunt claritáte, alleluia,\n\nalleluia. wv\nLectio iij.\n\nMES deínde cum Paulo\n\nurbes regionésque, prædicans. Evangélium, summa,\ncum audiéntium utilitáte per-.\nagrávit : cujus praecláre res ,\ngestas sanctus Lucas Évangelista divino spiritu conscripsit.\nPostrémo Bárnabas, digréssus\na Paulo, una cum Joánne, qui\n\ncognominátus est Marcus, na- !.\n\nvigávit in Cyprum : ibíque;\ncirciter séptimum Nerónis an- ,\n\nnum, tértio Idus Junii ad apo- ,\n\nstólici muneris laudem mar-\n\ntyrii corónam adjunxit. Ejus|\n\ncorpus, Zenóne imperatóre,\nrepértum est in insula Cypro :\n\nad cujus pectus erat Evangé- !.\n\nlium Matthei — Hebráicum,\nipsius Bárnabæ manu conscríptum. Vírginem ipsum fuisse\npro certo tráditur.,\n\nEy. iij. Cándidi facti sunt Nazaræi ejus, alleluia : splendórem Deo dedérunt, alleluia :\n* Et sicut lac coaguláti sunt,\nAlleluia, alleluia. Y.1n omnem\nterram exívit sonus eórum et\nin fines orbis terrae verba eó-\n\nrum. — Et sicut lac. Glória.\nAlleluia, alleluia.\nAD PRETIOSA.\nEvangelium.\n\nSecundum Matthæum. Cap. ro.\n\nN illo témpore : Dixit Jesus\nD'aisciputis suis : Ecce ego\nmitto vos sicut oves in médio\nlupórum. Estóte ergo prudéntes sicut serpéntes, et símplices\nsicut columbae. Tu autem Dómine miserére nostri. ly. Deo\ngrátias.",
+ "chars": 1361,
+ "word_count": 223,
+ "mean_conf": 86.33,
+ "weak_pct": 11.66,
+ "weak_words": [
+  [
+   24.9,
+   "EU"
+  ],
+  [
+   24.9,
+   "€"
+  ],
+  [
+   0.0,
+   "0RRÁÁm"
+  ],
+  [
+   40.0,
+   "re"
+  ],
+  [
+   41.4,
+   "\"Wm"
+  ],
+  [
+   63.2,
+   "alma"
+  ],
+  [
+   0.0,
+   "wv"
+  ],
+  [
+   26.7,
+   "MES"
+  ],
+  [
+   25.6,
+   "dicans."
+  ],
+  [
+   41.1,
+   "gestas"
+  ],
+  [
+   60.0,
+   "Évange-"
+  ],
+  [
+   7.4,
+   "conscripsit."
+  ],
+  [
+   60.3,
+   "Joánne,"
+  ],
+  [
+   66.6,
+   "circiter"
+  ],
+  [
+   66.5,
+   "an-"
+  ],
+  [
+   66.5,
+   ","
+  ],
+  [
+   18.4,
+   "!."
+  ],
+  [
+   17.4,
+   "«RNAB/E"
+  ],
+  [
+   54.4,
+   "lium"
+  ],
+  [
+   30.4,
+   "Matthei"
+  ],
+  [
+   65.2,
+   "conscrí-"
+  ],
+  [
+   47.8,
+   "tráditur.,"
+  ],
+  [
+   64.9,
+   "Matthzeum."
+  ],
+  [
+   41.3,
+   "D'aisciputis"
+  ],
+  [
+   40.4,
+   "colümbae."
+  ],
+  [
+   66.1,
+   "ly."
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 3.01
+}

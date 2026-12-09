@@ -1,0 +1,132 @@
+{
+ "volume": 1,
+ "pdf_page": 280,
+ "method": "tesseract_best_lat_cols",
+ "dpi": 400,
+ "gutter": 196.0,
+ "text": "194 INFRA HEBDON\n\nLectio iij.\nCCE enim ego crco caelos\nnovos, et terram novam :\net non erunt in memória prióra, et non ascéndent super cor.\n\nSed gaudébitis et exsultábitis\nusque in sempitérnum in his,\nquæ ego crco : quia ecce ego\ncreo Jerusalem exsultatiónem,\net pópulum ejus gáudium. Et\nexsultábo in Jerusalem, et gaudébo in pópulo meo : et non\naudiétur in eo ultra vox fletus\net vox clamóris. Non erit ibi\námplius infans diérum, et senex qui non impleat dies suos :\nquóniam puercentumannórum\nmoriétur, et peccátor centum\nannórum maledictus erit. Hæc\nJicit ...\n\nAd Benedictus Ana. Ponent\nDómino glóriam, et laudem\nejus in insulis nuntiábunt : quia\necce véniet, et non tardábit.\n\nAd Magnificat Ana O.\n\nFERIA QUINTA.\n\nDe Isaía Prophéta.\nLectio j. Cap. 66.\nHs dicit Dóminus : Cælum\n\nsedes mea, terra autem\nscabéllum pedum meórum :\nque est ista Domus, quam\nc&dificábitis mihi? et quis est\niste locus quiétis meæ? Omnia hec manus mea fecit, et\nfacta sunt univérsa ista, dicit\nDóminus : ad quem autem reSpiciam, nisi a paupérculum,\net contritum spíritu, et tremóntem sermónes meos? Qui ímmolat bovem, quasi qui interfí-\nciat virum. Hæc dicit Dóminus\nDeus : Convertímini ad me, et\nsalvi éritis. &.. Deo erátias.\nLectio ij.\n\nQ' mactat pecus, quasi qui\nexcérebret. canem : qui|\nI. IV. ADVENTUS.\n\noffert oblatiónem, quasi qui\nsánguinem  suíllum ófferat .\nqui recordátur thuris, quas\nqui benedícat idólo. Hæc Óm.\n\nnia elegérunt in viis Suis, et in\nabominatiónibus suis ánima\neórum delectáta est. Unde et\n\nego éligam illusiónes eórum :\net qua timébant, adducam\ncis : quia vocávi, et non erat\nqui respondéret : locutus sum,\net non audiérunt : feceruntque\nmalum in óculis meis, et quæ\nnólui elegérunt. Hec dicit ...\n\nLectio iij.\n\nUDITE vérbum Dómini,\nqui trémitis ad verbum\nejus : dixérunt fratres vestri\nodiéntes vos, et abjiciéntes propter nomen meum :glorificétur\n\nDóminus, et vidébimus in lætítia vestra : ipsi autem confundéntur. Vox pópuli de civitáte,\nvox de templo, vox Dómini reddéntis retributiónem inimicis\nsuis. Antequam parturíret, péperit : ántequam veníret partus ejus, péperit másculum.\nHæc dicit ...\n\nAd Benedictus Ana. Consolámini, consolámini, pópule\nmeus, dicit Dóminus Deus vester.\n\nAd Magnificat Ana O.\n\nFERIA SEXTA.\nDe Isaía Prophéta.\n\nLectio j. Cap. 66.\n/TAMINI cum Jerusalem,\net exsultáte in ea omnes\nqui dilígitis cam : gaudéte\ncum ea gáudio universi qui\nlugétis super cam : ut sugátis,\net repleámini ab ubere consolatiónis ejus : ut mulgcátis, et\ndelíciis alhiuátis ab omnímoda\nglória ejus. Quia hæc dicit\nDóminus : Ecce ego declinábo\n\nHH\"",
+ "chars": 2553,
+ "word_count": 435,
+ "mean_conf": 88.87,
+ "weak_pct": 6.67,
+ "weak_words": [
+  [
+   67.6,
+   "HEBDON"
+  ],
+  [
+   43.0,
+   "caelos"
+  ],
+  [
+   20.3,
+   "Jerusalem"
+  ],
+  [
+   0.0,
+   "se-"
+  ],
+  [
+   1.6,
+   "quóniam"
+  ],
+  [
+   1.6,
+   "puercentumannórum"
+  ],
+  [
+   66.0,
+   "Ana."
+  ],
+  [
+   23.0,
+   "insulis"
+  ],
+  [
+   52.6,
+   "Hs"
+  ],
+  [
+   31.9,
+   "c&dificábitis"
+  ],
+  [
+   63.6,
+   "Spiciam,"
+  ],
+  [
+   3.9,
+   "contritum"
+  ],
+  [
+   28.6,
+   "&.."
+  ],
+  [
+   0.0,
+   "Q'"
+  ],
+  [
+   63.1,
+   "excérebret."
+  ],
+  [
+   60.8,
+   "|sánguinem"
+  ],
+  [
+   38.4,
+   " suíllum"
+  ],
+  [
+   34.6,
+   "qui"
+  ],
+  [
+   34.1,
+   "Óm."
+  ],
+  [
+   0.0,
+   "Hec"
+  ],
+  [
+   68.5,
+   "lz-"
+  ],
+  [
+   15.7,
+   "inimicis"
+  ],
+  [
+   48.7,
+   "ster."
+  ],
+  [
+   63.0,
+   "/TAMINI"
+  ],
+  [
+   37.3,
+   "Jerüsalem,"
+  ],
+  [
+   32.6,
+   "universi"
+  ],
+  [
+   31.2,
+   "alhiuátis"
+  ],
+  [
+   29.6,
+   "glória"
+  ],
+  [
+   19.7,
+   "HH\""
+  ]
+ ],
+ "needs_eye_check": false,
+ "secs": 4.26
+}
