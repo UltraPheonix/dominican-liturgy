@@ -286,7 +286,7 @@
       }
     },
     "08-01|DIE I. AUGUSTI. S. PETRI AD VINCULA.": {
-      "pages": "v2 pdf 716-720 (book p. 635-639)",
+      "pages": "v2 pdf 716-721 (book p. 635-640, through II Vespers; the Magnificat antiphon is at the top of the right column)",
       "title": "DIE I. AUGUSTI. S. PETRI AD VINCULA.",
       "rank": "DUPLEX.",
       "rubrics": [
@@ -300,7 +300,8 @@
         "AD LAUDES ET PER HORAS ANTIPHONÆ.",
         "1. Petrus et Joánnes ascendébant in templum ad horam oratiónis nonam. Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
         "In Laudibus Memoria SS. Machabæorum Martyrum.",
-        "AD TERTIAM. Capitulum Petrus quidem., ut in Laudibus."
+        "AD TERTIAM. Capitulum Petrus quidem., ut in Laudibus.",
+        "AD II. VESPERAS. Psalmus Dixit Dóminus. cum ceteris de Communi Apostolorum, pag. 34*."
       ],
       "v1": {
         "ant": "Quem dicunt hómines esse Fílium hóminis? dixit Jesus discípulis suis. Respóndens Petrus dixit : Tu es Christus, Fílius Dei vivi. Et ego dico tibi quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam.",
@@ -412,10 +413,61 @@
       ],
       "not_ok": [
         "lessons 1-6 and the homily: one reading of the 150 dpi page; several words in lessons vj and vij looked broken and were not re-cropped",
-        "responsories 2, 3, 4, 5, 7, 8, 9: not copied in full",
-        "sext and none: the page continues past book 639 into the next feast's column; little hours after terce were not separated on a second crop"
+        "responsories 2, 3, 4, 5, 7, 8, 9: not copied in full"
       ],
-      "note": "Book 635 left column is the end of the preceding office (a lesson on Ignatius and the rubric In III. Nocturno pointing to the homily on p. 84*). Nocturn antiphons, psalms, and versicles are de Communi Apostolorum, pag. 27*, and are not copied. Lauds psalms are Dóminus regnávit cum ceteris, pag. 17."
+      "note": "Book 635 left column is the end of the preceding office (a lesson on Ignatius and the rubric In III. Nocturno pointing to the homily on p. 84*). Nocturn antiphons, psalms, and versicles are de Communi Apostolorum, pag. 27*, and are not copied. Lauds psalms are Dóminus regnávit cum ceteris, pag. 17. II Vespers psalms are de Communi Apostolorum, pag. 34*. Sext and none are on book 640, left column, before B. Joanna de Aza.",
+      "sext": {
+        "cap": [
+          "Act. 12.",
+          "Angelus Dómini ástitit : et lumen refúlsit in habitáculo : percussóque látere Petri, excitávit eum dicens : Surge velóciter. Et cecidérunt caténæ de mánibus ejus."
+        ],
+        "resp": [
+          "Constitues eos príncipes super omnem terram.",
+          "Constitues eos príncipes.",
+          [
+            "Mémores erunt nóminis tui Dómine."
+          ],
+          [
+            "Super omnem terram. Glória. Constitues eos príncipes.",
+            false
+          ]
+        ],
+        "vr": [
+          "Nimis honoráti sunt amíci tui Deus.",
+          "Nimis confortátus est principátus eórum."
+        ]
+      },
+      "none": {
+        "cap": [
+          "Act. 12.",
+          "Nunc scio vere quia misit Dóminus Angelum suum, et erípuit me de manu Heródis, et de omni exspectatióne plebis Judæórum."
+        ],
+        "resp": [
+          "Nimis honoráti sunt amíci tui Deus.",
+          "Nimis honoráti sunt.",
+          [
+            "Nimis confortátus est principátus eórum."
+          ],
+          [
+            "Amíci tui Deus. Glória. Nimis honoráti sunt.",
+            false
+          ]
+        ],
+        "vr": [
+          "Annuntiavérunt ópera Dei.",
+          "Et facta ejus intellexérunt."
+        ]
+      },
+      "v2": {
+        "ant": "Petrus et Joánnes ascendébant in templum ad horam oratiónis nonam.",
+        "cap": "Petrus quidem. et Hymnus Jam bone pastor., ut in j. Vesperis, pag. 635.",
+        "hymn": "Jam bone pastor",
+        "vr": [
+          "Tu es Petrus.",
+          "Et super hanc petram ædificábo Ecclésiam meam."
+        ],
+        "magn": "Angelus Dómini ástitit : et lumen refúlsit in habitáculo cárceris : percussóque látere Petri, excitávit eum dicens : Surge velóciter. Et contínuo cecidérunt caténæ de mánibus ejus."
+      }
     }
   },
   "hymns": {
