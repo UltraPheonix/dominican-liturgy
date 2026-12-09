@@ -1,0 +1,223 @@
+{
+ "_about": "Eye pass of the 1909 Sanctorale, March-April leftovers (helper saints-b, 2026-12-10): the Paschaltide forms (TEMPORE PASCHALI) of St Joseph, St Gabriel, the Annunciation and St Vincent Ferrer, and the Offices within and on the octave days of the Annunciation and of St Vincent. Same shape and extra keys as s_marapr.json (read its _about). Read from the page images /tmp/b09/b1.pdf. KEYS: a Paschaltide form is keyed '<calendar title> — Tempore Paschali' (the Lent form stays under the plain title in s_marapr.json); 'Octava … — Tempore …' for the octave days; 'Per Octavam … — Tempore …' for the days within an octave. A one-Nocturn Office gives mat.nants as [[3 antiphons]] and mat.nvr as [[V,R]]; lessons/resp numbered 1-3 as printed (j, ij, iij); 'pretiosa' = the short Gospel read at Pretiosa. Spelling as printed: æ unaccented, small-capital words unaccented unless printed; misprints kept and named in note.",
+ "S. Joseph Conf. Sponsi B. Maríæ Virg. — Tempore Paschali": {
+  "pages": "v1 pdf 1069-1076 (book pp. 983-990): the feast Tempore Paschali pp. 983-987, Per Octavam p. 987, In Octava pp. 988-990",
+  "title": "IN FESTO S. JOSEPH CONFESSORIS, SPONSI B. MARIÆ VIRGINIS, TEMPORE PASCHALI. TOTUM DUPLEX.",
+  "v1.ant": "Missus est Angelus Gábriel a Deo ad Maríam Vírginem desponsátam Joseph, allelúia.",
+  "v1.cap": [
+   "Prov. 28. et 27.",
+   "Vir fidélis multum laudábitur: et qui custos est dómini sui glorificábitur."
+  ],
+  "v1.resp": [
+   "Angelus Dómini appáruit Joseph, dicens: Joseph fili David noli timére accípere Maríam cónjugem tuam: quod enim in ea natum est de Spíritu sancto est:",
+   "Páriet autem Fílium: et vocábis nomen ejus Jesum, Allelúia.",
+   "Cum esset desponsáta Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu sancto.",
+   "Páriet autem Fílium.",
+   "Allelúia."
+  ],
+  "v1.hymn": [
+   "Te Joseph célebrent ágmina Cælitum, / Te cuncti résonent Christíadum chori, / Qui clarus méritis junctus es ínclytæ / Casto fœdere Vírgini.",
+   "Almo cum túmidam gérmine cónjugem / Admírans, dúbio tángeris ánxius, / Afflátu súperi Fláminis Angelus / Concéptum Púerum docet.",
+   "Tu natum Dóminum stringis, ad éxteras / Ægypti prófugum tu séqueris plagas: / Amíssum Sólymis quæris, et ínvenis, / Miscens gáudia flétibus.",
+   "Post mortem réliquos mors pia cónsecrat, / Palmámque eméritos glória súscipit: / Tu vivens, Súperis par, frúeris Deo, / Mira sorte beátior.",
+   "Nobis summa Trias parce precántibus, / Da Joseph méritis sídera scándere: / Ut tandem líceat nos tibi pérpetim / Gratum prómere cánticum. / Amen."
+  ],
+  "v1.vr": [
+   "Amávit eum Dóminus et ornávit eum, allelúia.",
+   "Stolam glóriæ índuit eum, allelúia."
+  ],
+  "v1.magn": "Exsúrgens Joseph a somno fecit sicut præcépit ei Angelus Dómini, et accépit cónjugem suam, allelúia.",
+  "oratio": "Beati Patriárchæ Joseph, sanctíssimæ Genitrícis tuæ Sponsi, quæsumus Dómine, méritis adjuvémur: ut quod possibílitas nostra non óbtinet ejus nobis intercessióne donétur. Qui vivis.",
+  "mat.invit": "Christum Dei Fílium, qui putári dignátus est Fílius Joseph, * Veníte adorémus, allelúia.",
+  "mat.hymn": [
+   "Cælitum Joseph decus, atque nostræ / Certa spes vitæ, columénque mundi, / Quas tibi læti cánimus, benígnus / Súscipe laudes.",
+   "Te Sator rerum státuit pudícæ / Vírginis Sponsum, voluítque Verbi / Te Patrem dici, dedit et ministrum / Esse salútis.",
+   "Tu Redemptórem stábulo jacéntem, / Quem chorus Vatum cécinit futúrum, / Aspicis gaudens, humilísque natum / Numen adóras.",
+   "Rex Deus regum, Dominátor orbis, / Cujus ad nutum tremit inferórum / Turba, cui pronus famulátur æther, / Se tibi subdit.",
+   "Laus sit excélsæ Tríadi perénnis, / Quæ tibi præbens súperos honóres, / Det tuis nobis méritis beátæ / Gáudia vitæ. / Amen."
+  ],
+  "mat.nants": [
+   [
+    "Ascéndit Joseph a Galilæa de civitáte Názareth in Judæam in civitátem David, quæ vocátur Béthlehem, ut profiterétur cum María, allelúia.",
+    "Venérunt pastóres festinántes: et invenérunt Maríam et Joseph et Infántem pósitum in præsépio, allelúia.",
+    "Ecce Angelus Dómini appáruit in somnis Joseph, dicens: Surge, et áccipe Púerum et Matrem ejus, et fuge in Ægyptum, allelúia."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Amávit eum Dóminus et ornávit eum, allelúia.",
+    "Stolam glóriæ índuit eum, allelúia."
+   ]
+  ],
+  "lessons": {
+   "1": "Joseph ígitur ductus est in Ægyptum, emítque eum Pútiphar eunúchus Pharaónis, princeps exércitus, vir Ægyptius, de manu Ismaelitárum, a quibus perdúctus erat. Fuítque Dóminus cum eo, et erat vir in cunctis próspere agens: habitavítque in domo dómini sui, qui óptime nóverat Dóminum esse cum eo, et ómnia, quæ géreret, ab eo dírigi in manu illíus. Invenítque Joseph grátiam coram dómino suo, et ministrábat ei: a quo præpósitus ómnibus gubernábat créditam sibi domum, et univérsa quæ ei trádita fúerant: benedixítque Dóminus dómui Ægyptii propter Joseph.",
+   "2": "Quis et qualis homo fúerit beátus Joseph cónjice ex appellatióne, qua, licet dispensatória, méruit honorári, ádeo ut Pater Dei et dictus et créditus sit: cónjice et ex próprio vocábulo, quod Augméntum non dúbites interpretári. Simul et meménto magni illíus quondam Patriárchæ vénditi in Ægypto, et scito ipsíus istum, non solum vocábulum fuisse sortítum, sed et castimóniam adéptum, innocéntiam assecútum et grátiam.",
+   "3": "Si quidem ille Joseph, fratérna ex invídia vénditus, et ductus in Ægyptum, Christi venditiónem præfigurávit: iste Joseph, Herodiánam invídiam fúgiens, Christum in Ægyptum portávit. Ille, dómino suo fidem servans, dóminæ nóluit commiscéri: iste Dóminam suam, Dómini sui Matrem, Vírginem agnóscens, et ipse cóntinens, fidéliter custodívit. Illi data est intelligéntia in mystériis somniórum: isti datum est cónscium fíeri atque partícipem cæléstium sacramentórum."
+  },
+  "resp": {
+   "1": [
+    "Dicit Mater Jesu ad illum: Fili quid fecísti nobis sic?",
+    "Ecce Pater tuus et ego doléntes quærebámus te, allelúia.",
+    [
+     "Et ait ad illos: Quid est quod me quærebátis? nesciebátis quia in his, quæ Patris mei sunt, opórtet me esse?"
+    ],
+    [
+     "Ecce Pater tuus et ego.",
+     false
+    ]
+   ],
+   "2": [
+    "Descéndit Jesus cum eis, et venit Názareth:",
+    "Et erat súbditus illis, allelúia.",
+    [
+     "Proficiébat sapiéntia et ætáte et grátia apud Deum et hómines."
+    ],
+    [
+     "Et erat súbditus illis, allelúia.",
+     false
+    ]
+   ],
+   "3": [
+    "Angelus Dómini appáruit Joseph, dicens: Joseph fili David noli timére accípere Maríam cónjugem tuam: quod enim in ea natum est de Spíritu sancto est:",
+    "Páriet autem Fílium: et vocábis nomen ejus Jesum, Allelúia.",
+    [
+     "Cum esset desponsáta Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu sancto."
+    ],
+    [
+     "Páriet autem Fílium.",
+     "Allelúia."
+    ]
+   ]
+  },
+  "al": [
+   "Constítuit eum dóminum domus suæ, allelúia.",
+   "Et príncipem omnis possessiónis suæ, allelúia."
+  ],
+  "laud.ant": [
+   "Ibant Paréntes Jesu per omnes annos in Jerúsalem, in die solémni Paschæ, allelúia.",
+   "Cum redírent, remánsit puer Jesus in Jerúsalem, et non cognovérunt Paréntes ejus, allelúia.",
+   "Non inveniéntes Jesum, regréssi sunt in Jerúsalem, requiréntes eum: et post tríduum invenérunt illum in templo, sedéntem in médio doctórum, audiéntem et interrogántem eos, allelúia.",
+   "Dicit Mater ejus ad illum: Fili quid fecísti nobis sic? Ecce Pater tuus et ego doléntes quærebámus te, allelúia.",
+   "Descéndit Jesus cum eis, et venit Názareth: et erat súbditus illis, allelúia."
+  ],
+  "laud.cap": [
+   "Prov. 28. et 27.",
+   "Vir fidélis multum laudábitur: et qui custos est dómini sui glorificábitur."
+  ],
+  "laud.hymn": [
+   "Iste, quem læti cólimus fidéles, / Cujus excélsos cánimus triúmphos, / Hac die Joseph méruit perénnis / Gáudia vitæ.",
+   "O nimis felix, nimis o beátus, / Cujus extrémam vígiles ad horam / Christus et Virgo simul astitérunt / Ore seréno!",
+   "Hinc Stygis victor, láqueo solútus / Carnis, ad sedes plácido sopóre / Migrat ætérnas, rutilísque cingit / Témpora sertis.",
+   "Ergo regnántem flagitémus omnes / Adsit ut nobis, veniámque nostris / Obtinens culpis, tríbuat supérnæ / Múnera pacis.",
+   "Sint tibi plausus, tibi sint honóres, / Trine, qui regnas Deus, et corónas / Aureas Servo tríbuis fidéli / Omne per ævum. / Amen."
+  ],
+  "laud.vr": [
+   "Justus germinábit sicut lílium, allelúia.",
+   "Et florébit in ætérnum ante Dóminum, allelúia."
+  ],
+  "laud.bened": "Ipse Jesus erat incípiens quasi annórum trigínta, ut putabátur, fílius Joseph, allelúia.",
+  "pretiosa": [
+   "Secúndum Matthæum. Cap. 1.",
+   "Cum esset desponsáta Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu sancto. Tu autem Dómine."
+  ],
+  "tert": {
+   "rubric": "Capitulum Vir fidélis. ut in Laudibus. ¶ RR. et VV. Horarum de Communi unius Confessoris, pag. 124*."
+  },
+  "sext": {
+   "cap": [
+    "Eccli. 45.",
+    "Dilectus Deo, et homínibus: cujus memória in benedictióne est. In fide et lenitáte ipsíus sanctum fecit illum, et elégit eum ex omni carne."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Sap. 10.",
+    "Profugum justum dedúxit Sapiéntia per vias rectas, et osténdit illi regnum Dei, et dedit illi sciéntiam sanctórum: honestávit illum in labóribus, et complévit labóres illíus."
+   ]
+  },
+  "v2.ant": "Ibant Paréntes Jesu per omnes annos in Jerúsalem, in die solémni Paschæ, allelúia.",
+  "v2.magn": "Ecce fidélis servus et prudens, quem constítuit Dóminus super famíliam suam, allelúia.",
+  "octave_days": {
+   "_rubric": "PER OCTAVAM S. JOSEPH, TEMPORE PASCHALI (p. 987): Ad Memoriam in Laudibus Aña. Ipse Jesus erat incípiens quasi annórum trigínta, ut putabátur, fílius Joseph, allelúia. ℣. de Communi unius Confessoris. Oratio. Beati Patriárchæ Joseph, sanctíssimæ Genitrícis tuæ Sponsi, quæsumus Dómine, méritis adjuvémur: ut quod possibílitas nostra non óbtinet, ejus nobis intercessióne donétur. Qui vivis. Ad Memoriam in Vesperis Aña. Ecce fidélis servus et prudens, quem constítuit Dóminus super famíliam suam, allelúia. ℣. de Communi unius Confessoris. Oratio Beáti Patriárchæ Joseph. ut ad Memoriam in Laudibus."
+  },
+  "note": "Rubrics (verbatim, as printed): I Vespers 'Super Psalmos Aña. Missus est … allelúia. Psalmus Laudáte púeri. cum ceteris, pag. 145.' Matins 'IN NOCTURNO.' (one Nocturn): first antiphon '… Psalmus Beátus vir, qui non ábiit. cum ceteris duobus ex primo Nocturno de Communi unius Confessoris, pag. 68*.'; '¶ Benedictiones ante Lectiones dentur secundum ordinem Nocturnorum, scilicet: Feria secunda et Feria quinta, Benedictio Benedictióne perpétua. cum duabus sequentibus; Feria tertia et Feria sexta, Benedictio Deus Pater omnípotens. cum duabus sequentibus; Feria quarta et Sabbato, Benedictio Ille nos benedicat. cum duabus sequentibus.' Lesson heads: j 'De libro Génesis. Lectio j. Cap. 39.'; ij 'Sermo sancti Bernárdi Abbátis. (Homilia 2. super Missus est. prope finem.) Lectio ij.'; iij 'Lectio iij.' After R. iij: 'Dicatur Canticum Te Deum laudámus.' Lauds 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.' Pretiosa: 'AD PRETIOSA. Evangelium.' (key pretiosa). Terce: 'Capitulum Vir fidélis. ut in Laudibus. ¶ RR. et VV. Horarum de Communi unius Confessoris, pag. 124*.' II Vespers: '… Psalmus Dixit Dóminus. cum ceteris de Communi unius Confessoris, pag. 76*. Capitulum Vir fidélis., Hymnus Te Joseph célebrent. et ℣. Amávit eum Dóminus. ut in j. Vesperis, pag. 983. et pag. 984.' At the end of the Lent octave day (p. 983): 'TEMPORE PASCHALI, in Octava die S. Joseph fiat Officium ut pag. 988. notatum est.' The oratio is printed three times with different commas: I Vespers 'Sponsi, quæsumus Dómine, méritis adjuvémur: ut quod possibílitas nostra non óbtinet ejus nobis' (no comma after óbtinet), Lauds 'Sponsi, quæsumus Dómine méritis adjuvémur: ut quod possibílitas nostra non óbtinet, ejus' (no comma after Dómine), Memoria 'quæsumus Dómine, méritis … óbtinet, ejus'; the I Vespers form is given in 'oratio' (the h01.json prayer is the Lent form). Differences from the Lent form kept as printed here: Matins hymn 'Cælitum Joseph decus' (no commas), 'Te Patrem dici, dedit et ministrum' (comma, and no accent visible on 'ministrum' at 400 dpi); I Vespers hymn 'Admírans' (accented here) and 'plagas:'; Lauds hymn 'Trine, qui regnas Deus,' (no comma after regnas); I Vespers R. and R. iij 'Allelúia' with a capital A. As printed: 'Beati' (small capitals, unaccented), 'Dilectus', 'Profugum' (small capitals), lesson ij 'fuisse' unaccented (checked at 400 dpi), 'Obtinens' unaccented; the I Vespers hymn line 'Afflátu súperi Fláminis Angelus' is printed run together ('AfflátusúperiFláminisAngelus').",
+  "not_ok": []
+ },
+ "Octava S. Joseph — Tempore Paschali": {
+  "pages": "v1 pdf 1074-1076 (book pp. 988-990)",
+  "title": "IN OCTAVA S. JOSEPH TEMPORE PASCHALI. SOLEMNE.",
+  "rubrics": [
+   "AD I. VESPERAS. Capitulum, Hymnus, ℣. Antiphona ad Magnificat et Oratio ut in primis Vesperis Festi, pag. 983. et pag. 984.",
+   "AD MATUTINUM. Invitatorium Christum Dei Fílium. et Hymnus Cælitum Joseph., pag. 984.",
+   "IN NOCTURNO. Aña. Ascéndit Joseph … allelúia. Psalmus Beátus vir. cum ceteris duobus ex primo Nocturno de Communi unius Confessoris, pag. 68*.",
+   "¶ Si Homilia Dominicalis legenda non fuerit, Benedictiones ante Lectiones dentur secundum ordinem Nocturnorum, scilicet: Feria secunda et Feria quinta, Benedictio Benedictióne perpétua. cum duabus sequentibus; Feria tertia et Feria sexta, Benedictio Deus Pater omnípotens. cum duabus sequentibus; Feria quarta et Sabbato, Benedictio Ille nos benedicat. cum duabus sequentibus. Dicantur autem tres Lectiones hic positæ cum annexis Responsoriis.",
+   "¶ Si vero legenda fuerit Homilia Dominicalis, dentur Benedictiones tertii Nocturni, scilicet Evangélica léctio. cum duabus sequentibus. Prima autem Lectio et secunda dicantur de ipsa Homilia, cum ℟. j. Dicit Mater Jesu. et ℟. ij. Descéndit Jesus. ut supra. Tertia vero Lectio erit secunda de supra positis Sermo sancti Bernardíni Senénsis. Omnium singulárium gratiárum. cum ℟. iij. Angelus Dómini., ut supra.",
+   "Ante Laudes ℣. Constítuit eum dóminum domus suæ, allelúia. ℟. Et príncipem omnis possessiónis suæ, allelúia.",
+   "AD LAUDES, HORAS ET II. VESPERAS. Omnia ut in Festo pro Tempore Paschali, pag. 986. et pag. 987. notatum est, servato modo Octavæ diei Solemnis.",
+   "AD PRETIOSA. ¶ Si in Nocturno lecta fuerit Homilia Dominicalis, dicatur Evangelium Dominicæ. ¶ Si vero in Nocturno lecta non fuerit Homilia Dominicalis, dicatur hoc Evangelium: Secúndum Matthæum. Cap. 1. Cum esset desponsáta Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu sancto. Tu autem Dómine."
+  ],
+  "mat.nants": [
+   [
+    "Ascéndit Joseph a Galilæa de civitáte Názareth in Judæam in civitátem David, quæ vocátur Béthlehem, ut profiterétur cum María, allelúia.",
+    "Venérunt pastóres festinántes: et invenérunt Maríam et Joseph et Infántem pósitum in præsépio, allelúia.",
+    "Ecce Angelus Dómini appáruit in somnis Joseph, dicens: Surge, et áccipe Púerum et Matrem ejus, et fuge in Ægyptum, allelúia."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Amávit eum Dóminus et ornávit eum, allelúia.",
+    "Stolam glóriæ índuit eum, allelúia."
+   ]
+  ],
+  "lessons": {
+   "1": "Joseph ígitur ductus est in Ægyptum, emítque eum Pútiphar eunúchus Pharaónis, princeps exércitus, vir Ægyptius, de manu Ismaelitárum, a quibus perdúctus erat. Fuítque Dóminus cum eo, et erat vir in cunctis próspere agens: habitavítque in domo dómini sui, qui óptime nóverat Dóminum esse cum eo, et ómnia, quæ géreret, ab eo dírigi in manu illíus. Invenítque Joseph grátiam coram dómino suo, et ministrábat ei: a quo præpósitus ómnibus gubernábat créditam sibi domum, et univérsa quæ ei trádita fúerant: benedixítque Dóminus dómui Ægyptii propter Joseph.",
+   "2": "Omnium singulárium gratiárum, alícui rationábili creatúræ communicatárum, generális régula est: quod quandocúmque divína grátia éligit áliquem ad áliquam grátiam singulárem, seu ad áliquem sublímem statum, ómnia charísmata donet, quæ illi persónæ sic eléctæ et ejus offício necessária sunt, atque illam copióse décorant. Quod máxime verificátum est in sancto Joseph, putatívo Patre Dómini nostri Jesu Christi, et vero Sponso Regínæ mundi et Dóminæ angelórum, qui ab ætérno Patre eléctus est fidélis nutrítius atque custos principálium thesaurórum suórum, scílicet Fílii ejus et Sponsæ suæ: quod offícium fidelíssime prosecútus est. Cui proptérea Dóminus ait: Serve bone et fidélis, intra in gáudium Dómini tui. Si cómpares eum ad totam Ecclésiam Christi, nonne iste est homo eléctus et speciális, per quem et sub quo Christus est ordináte et honéste introdúctus in mundum? Si ergo Vírgini Matri tota Ecclésia sancta débitrix est, quia per eam Christum suscípere digna facta est: sic profécto, post eam, huic debet grátiam et reveréntiam singulárem. Ipse enim est clavis Véteris Testaménti, in qua patriarchális et prophetális dígnitas promíssum conséquitur fructum. Porro hic est solus, qui corporáliter possédit quod eis divína dignátio repromísit.",
+   "3": "Merito ígitur figurátur per illum Patriárcham Joseph, qui pópulis fruménta servávit. Sed et hic illum præcéllit: quia non solum Ægyptiis panem corporális vitæ, sed ómnibus eléctis Panem de cælo, qui cæléstem vitam tríbuit, cum multa solértia enutrívit. Profécto dubitándum non est quod Christus familiaritátem, reveréntiam atque sublimíssimam dignitátem, quam illi exhíbuit, dum ágeret in humánis, tamquam fílius patri suo, in cælis útique non negávit, quin pótius complévit et consummávit. Unde non immérito in verbo propósito a Dómino subinfértur: Intra in gáudium Dómini tui. Unde, licet gáudium ætérnæ beatitúdinis in cor hóminis intret, máluit tamen Dóminus ei dícere, Intra in gáudium: ut mystice innuátur quod gáudium illud non solum in eo sit intra, sed úndique illum circumdans et absórbens, et ipsum velut abyssus infiníta submérgens. Meménto ígitur nostri beáte Joseph, et tuæ oratiónis suffrágio apud tuum putatívum Fílium intercéde: sed et beatíssimam Vírginem Sponsam tuam nobis propítiam redde, quæ Mater est ejus, qui cum Patre et Spíritu sancto vivit et regnat per infiníta sæcula sæculórum, amen."
+  },
+  "resp": {
+   "1": [
+    "Dicit Mater Jesu ad illum: Fili quid fecísti nobis sic?",
+    "Ecce Pater tuus et ego doléntes quærebámus te, allelúia.",
+    [
+     "Et ait ad illos: Quid est quod me quærebátis? nesciebátis quia in his, quæ Patris mei sunt, opórtet me esse?"
+    ],
+    [
+     "Ecce Pater tuus et ego.",
+     false
+    ]
+   ],
+   "2": [
+    "Descéndit Jesus cum eis, et venit Názareth:",
+    "Et erat súbditus illis, allelúia.",
+    [
+     "Proficiébat sapiéntia et ætáte et grátia apud Deum et hómines."
+    ],
+    [
+     "Et erat súbditus illis, allelúia.",
+     false
+    ]
+   ],
+   "3": [
+    "Angelus Dómini appáruit Joseph, dicens: Joseph fili David noli timére accípere Maríam cónjugem tuam: quod enim in ea natum est de Spíritu sancto est:",
+    "Páriet autem Fílium: et vocábis nomen ejus Jesum, Allelúia.",
+    [
+     "Cum esset desponsáta Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu sancto."
+    ],
+    [
+     "Páriet autem Fílium.",
+     "Allelúia."
+    ]
+   ]
+  },
+  "al": [
+   "Constítuit eum dóminum domus suæ, allelúia.",
+   "Et príncipem omnis possessiónis suæ, allelúia."
+  ],
+  "pretiosa": [
+   "Secúndum Matthæum. Cap. 1.",
+   "Cum esset desponsáta Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu sancto. Tu autem Dómine."
+  ],
+  "note": "Lesson heads: j 'De libro Génesis. Lectio j. Cap. 39.'; ij 'Sermo sancti Bernardíni Senénsis. (Serm. 1. de S. Joseph.) Lectio ij.'; iij 'Lectio iij.'; lesson iij ends '… amen. Tu autem Dómine…' (printed). The three lessons of the Bernardine sermon are the Lent octave day's lessons iv-vi re-divided in two (s_marapr.json 'Octava S. Joseph'). As printed: 'Merito' (small capitals, unaccented), 'mystice' and 'circumdans' unaccented, 'ei dícere' accented (the Lent page has 'dicere'), 'gáudium illud non solum' (no comma), 'Serve bone et fidélis, intra' (comma). Everything not listed (I Vespers, Lauds, Hours, II Vespers) is 'ut in Festo' (see the key 'S. Joseph … — Tempore Paschali').",
+  "not_ok": []
+ }
+}
