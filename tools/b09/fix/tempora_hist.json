@@ -300,6 +300,63 @@
       "2": "Timor Dómini princípium sapiéntiæ. Sapiéntiam, atque doctrínam stulti despíciunt. Audi, fili mi, disciplínam patris tui, et ne dimíttas legem matris tuæ: ut addátur grátia cápiti tuo, et torques collo tuo. Fili mi, si te lactáverint peccatóres, ne acquiéscas eis. Si díxerint: Veni nobíscum, insidiémur sánguini, abscondámus tendículas contra insóntem frustra: deglutiámus eum sicut inférnus vivéntem, et íntegrum quasi descendéntem in lacum.",
       "3": "Omnem pretiósam substántiam reperiémus, implébimus domos nostras spóliis. Sortem mitte nobíscum, marsúpium unum sit ómnium nostrum. Fili mi, ne ámbules cum eis, próhibe pedem tuum a sémitis eórum. Pedes enim illórum ad malum currunt, et festínant ut effúndant sánguinem. Frustra autem jácitur rete ante óculos pennatórum. Ipsi quoque contra sánguinem suum insidiántur, et moliúntur fraudes contra ánimas suas."
      }
+    },
+    "aug2-0": {
+     "title": "Dominica II. Augusti.",
+     "pages": "v2 pdf 337-338 (book p. 254-256)",
+     "magn_sat": "Sapiéntia ædificávit sibi domum, excídit colúmnas septem, súbdidit sibi gentes, superborúmque et sublímium colla própria virtúte calcávit.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Ecclesiástæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Verba Ecclesiástæ, fílii David, regis Jerúsalem: Vánitas vanitátum, dixit Ecclesiástes: vánitas vanitátum, et ómnia vánitas. Quid habet ámplius homo de univérso labóre suo, quo labórat sub sole? Generátio præterit, et generátio ádvenit: terra autem in ætérnum stat. Oritur sol, et óccidit, et ad locum suum revértitur: ibíque renáscens, gyrat per merídiem, et fléctitur ad aquilónem: lustrans univérsa in circúitu pergit spíritus, et in círculos suos revértitur.",
+      "2": "Omnia flúmina intrant in mare, et mare non redúndat: ad locum, unde éxeunt flúmina, revertúntur ut íterum fluant. Cunctæ res diffíciles: non potest eas homo explicáre sermóne. Non saturátur óculus visu, nec auris audítu implétur. Quid est quod fuit? ipsum quod futúrum est. Quid est quod factum est? ipsum quod faciéndum est. Nihil sub sole novum, nec valet quisquam dícere: Ecce hoc recens est: jam enim præcéssit in sæculis, quæ fuérunt ante nos.",
+      "3": "Non est priórum memória: sed nec eórum quidem, quæ póstea futúra sunt, erit recordátio apud eos, qui futúri sunt in novíssimo. Ego Ecclesiástes fui rex Israel in Jerúsalem, et propósui in ánimo meo quærere et investigáre sapiénter de ómnibus, quæ fiunt sub sole. Hanc occupatiónem péssimam dedit Deus fíliis hóminum, ut occuparéntur in ea. Vidi cuncta, quæ fiunt sub sole, et ecce univérsa vánitas, et afflíctio spíritus."
+     }
+    },
+    "aug3-0": {
+     "title": "Dominica III. Augusti.",
+     "pages": "v2 pdf 340-341 (book p. 258-259)",
+     "magn_sat": "Sapiéntia clámitat in platéis: Si quis díligit sapiéntiam, ad me declínet, et eam invéniet: et eam cum invénerit, beátus erit, si tenúerit eam.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Sapiéntiæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Dilígite justítiam, qui judicátis terram. Sentite de Dómino in bonitáte, et in simplicitáte cordis quærite illum: quóniam invenítur ab his, qui non tentant illum: appáret autem eis, qui fidem habent in illum. Pervérsæ enim cogitatiónes séparant a Deo: probáta autem virtus córripit insipiéntes. Quóniam in malévolam ánimam non introíbit sapiéntia, nec habitábit in córpore súbdito peccátis.",
+      "2": "Spíritus enim sanctus disciplínæ effúgiet fictum, et áuferet se a cogitatiónibus, quæ sunt sine intelléctu, et corripiétur a superveniénte iniquitáte. Benígnus est enim spíritus sapiéntiæ, et non liberábit malédicum a lábiis suis: quóniam renum illíus testis est Deus, et cordis illíus scrutátor est verus, et linguæ ejus audítor. Quóniam spíritus Dómini replévit orbem terrárum: et hoc, quod cóntinet ómnia, sciéntiam habet vocis.",
+      "3": "Propter hoc qui lóquitur iníqua, non potest latére, nec prætériet illum corrípiens judícium. In cogitatiónibus enim ímpii interrogátio erit: sermónum autem illíus audítio ad Deum véniet, ad correptiónem iniquitátum illíus. Quóniam auris zeli audit ómnia, et tumúltus murmuratiónum non abscondétur. Custodíte ergo vos a murmuratióne, quæ nihil prodest, et a detractióne párcite linguæ."
+     },
+     "not_ok": [
+      "Lectio j 'Sentite': the scan shows neither dot nor accent over either i (faint print); written without accent. Needs a look at the printed page.",
+      "Lectio j 'Dilígite': drop cap D + small capitals ILIGITE; accent supplied as the book normally prints it (same practice as other drop-cap words). magn_sat 'díligit': the mark over the first i looks like an accent at high zoom, but faint."
+     ]
+    },
+    "aug4-0": {
+     "title": "Dominica IV. Augusti.",
+     "pages": "v2 pdf 344 (book p. 262)",
+     "magn_sat": "Dóminus possédit me in inítio viárum suárum, ántequam quidquam fáceret a princípio: necdum erant abyssi, et ego parturiébar: quando præparábat cælos, áderam, cum eo compónens ómnia.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Ecclesiástici. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Omnis sapiéntia a Dómino Deo est, et cum illo fuit semper, et est ante ævum. Arénam maris, et plúviæ guttas, et dies sæculi quis dinumerávit? Altitúdinem cæli, et latitúdinem terræ, et profúndum abyssi quis diménsus est? Sapiéntiam Dei præcedéntem ómnia quis investigávit? Prior ómnium creáta est sapiéntia, et intelléctus prudéntiæ ab ævo. Fons sapiéntiæ verbum Dei in excélsis, et ingréssus illíus mandáta ætérna.",
+      "2": "Radix sapiéntiæ cui reveláta est, et astútias illíus quis agnóvit? Disciplína sapiéntiæ cui reveláta est, et manifestáta? et multiplicatiónem ingréssus illíus quis intelléxit? Unus est altíssimus Creátor omnípotens, et Rex potens, et metuéndus nimis, sedens super thronum illíus et dóminans Deus. Ipse creávit illam in Spíritu sancto, et vidit, et dinumerávit, et mensus est.",
+      "3": "Et effúdit illam super ómnia ópera sua, et super omnem carnem secúndum datum suum, et præbuit illam diligéntibus se. Timor Dómini glória, et gloriátio, et lætítia, et coróna exsultatiónis. Timor Dómini delectábit cor, et dabit lætítiam, et gáudium, et longitúdinem diérum. Timénti Dóminum bene erit in extrémis, et in die defunctiónis suæ benedicétur. Diléctio Dei honorábilis sapiéntia."
+     }
+    },
+    "aug5-0": {
+     "title": "Dominica V. Augusti.",
+     "pages": "v2 pdf 347 (book p. 265)",
+     "magn_sat": "Ego in altíssimis hábito, et thronus meus in colúmna nubis.",
+     "magn_sat_note": "Printed under SABBATO (Hebd. IV Aug.) AD VESPERAS, immediately before the heading DOMINICA V. AUGUSTI.",
+     "rubric": "Si mensis Augusti habuerit quinque Dominicas, in quinta repetantur Lectiones Hebdomadæ præcedentis, vel quæ superfuerint propter festa habentia Lectiones proprias.",
+     "notes": "No lessons are printed for Dominica V; the rubric sends back to the lessons of the week before."
     }
    }
   }
