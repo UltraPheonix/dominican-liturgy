@@ -284,7 +284,142 @@
         "129": "De profúndis clamávi ad te Dómine : * Dómine exáudi vocem meam :\nFiant aures tuæ intendéntes, * in vocem deprecatiónis meæ.\nSi iniquitátes observáveris Dómine : * Dómine quis sustinébit?\nQuia apud te propitiátio est : * et propter legem tuam sustínui te Dómine.\nSustínuit ánima mea in verbo ejus : * sperávit ánima mea in Dómino.\nA custódia matutína usque ad noctem : * speret Israel in Dómino.\nQuia apud Dóminum misericórdia : * et copiósa apud eum redémptio.\nEt ipse rédimet Israel, * ex ómnibus iniquitátibus ejus.",
         "142": "DOMINE exáudi oratiónem meam : áuribus pércipe obsecratiónem meam in veritáte tua : * exáudi me in tua justítia.\nEt non intres in judícium\ncum servo tuo : * quia non justificábitur in conspéctu tuo omnis vivens.\nQuia persecútus est inimícus ánimam meam : * humiliávit in terra vitam meam.\nCollocávit me in obscúris sicut mórtuos sæculi : * et anxiátus est super me spíritus meus, in me turbátum est cor meum.\nMemor fui diérum antiquórum, meditátus sum in ómnibus opéribus tuis : * in factis mánuum tuárum meditábar.\nExpándi manus meas ad te : * ánima mea sicut terra sine aqua tibi :\nVelóciter exáudi me Dómine : * defécit spíritus meus.\nNon avértas fáciem tuam a me : * et símilis ero descendéntibus in lacum.\nAudítam fac mihi mane misericórdiam tuam : * quia in te sperávi.\nNotam fac mihi viam, in qua ámbulem : * quia ad te levávi ánimam meam.\nEripe me de inimícis meis Dómine, ad te confúgi : * doce me fácere voluntátem tuam, quia Deus meus es tu.\nSpíritus tuus bonus dedúcet me in terram rectam : * propter nomen tuum Dómine vivificábis me in æquitáte tua.\nEdúces de tribulatióne ánimam meam : * et in misericórdia tua dispérdes inimícos meos.\nEt perdes omnes, qui tríbulant ánimam meam : * quóniam ego servus tuus sum."
       }
+    },
+    "08-01|DIE I. AUGUSTI. S. PETRI AD VINCULA.": {
+      "pages": "v2 pdf 716-720 (book p. 635-639)",
+      "title": "DIE I. AUGUSTI. S. PETRI AD VINCULA.",
+      "rank": "DUPLEX.",
+      "rubrics": [
+        "The feast begins in the right column of book 635. The left column is the end of the preceding office.",
+        "AD I. VESPERAS.",
+        "Super Psalmos Aña. Quem dicunt hómines esse Fílium hóminis? dixit Jesus discípulis suis. Respóndens Petrus dixit : Tu es Christus, Fílius Dei vivi. Et ego dico tibi quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam.",
+        "¶ In tribus Nocturnis Antiphonæ, Psalmi et Versiculi de Communi Apostolorum, pag. 27* et sequentibus; Lectiones et Responsoria ut infra.",
+        "IN I. NOCTURNO. De Actibus Apostolórum.",
+        "IN II. NOCTURNO. (Ex Romano Breviario.)",
+        "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Cap. 16.",
+        "AD LAUDES ET PER HORAS ANTIPHONÆ.",
+        "1. Petrus et Joánnes ascendébant in templum ad horam oratiónis nonam. Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+        "In Laudibus Memoria SS. Machabæorum Martyrum.",
+        "AD TERTIAM. Capitulum Petrus quidem., ut in Laudibus."
+      ],
+      "v1": {
+        "ant": "Quem dicunt hómines esse Fílium hóminis? dixit Jesus discípulis suis. Respóndens Petrus dixit : Tu es Christus, Fílius Dei vivi. Et ego dico tibi quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam.",
+        "cap": [
+          "Act. 12.",
+          "Petrus quidem servabátur in cárcere. Orátio autem fiébat sine intermissióne ab Ecclésia ad Deum pro eo."
+        ],
+        "resp": [
+          "Cornélius centúrio, vir religiósus ac timens Deum, vidit maniféste Angelum Dei dicéntem sibi",
+          "Cornéli, mitte, et accérsi Simónem, qui cognominátur Petrus : Hic dicet tibi quid te opórteat fácere.",
+          [
+            "Cum orásset Cornélius nondum in Christo renátus, appáruit ei Angelus dicens."
+          ],
+          [
+            "Cornéli. Glória. Hic dicet tibi.",
+            false
+          ]
+        ],
+        "hymn": "Jam bone pastor",
+        "vr": [
+          "Tu es Petrus.",
+          "Et super hanc petram ædificábo Ecclésiam meam."
+        ],
+        "magn": "Tu es Pastor óvium, Princeps Apostolórum : tibi tráditæ sunt claves regni cælórum."
+      },
+      "oratio": "Deus, qui beátum Petrum Apóstolum a vínculis absólutum illæsum abíre fecísti : nostrórum, quæsumus, absólve víncula peccatórum, et ómnia mala a nobis propitiátus exclúde. Per.",
+      "mat": {
+        "invit": "Tu es Pastor óvium, Princeps Apostolórum : * Tibi trádidit Deus claves regni cælórum.",
+        "hymn": "Jam bone pastor., ut in j. Vesperis.",
+        "lesson_heads": {
+          "1": "Lectio j. Cap. 12.",
+          "2": "Lectio ij.",
+          "3": "Lectio iij.",
+          "4": "Lectio iv.",
+          "5": "Lectio v.",
+          "6": "Lectio vj.",
+          "7": "Lectio vij. In illo témpore : Venit Jesus in partes Cæsaréæ Philíppi."
+        },
+        "gospel7": "In illo témpore : Venit Jesus in partes Cæsaréæ Philíppi : et interrogábat discípulos suos, dicens : Quem dicunt hómines esse Fílium hóminis? Et réliqua.",
+        "homily7": "Homilía sancti Augustíni Epíscopi. (Serm. 29. de Sanctis.)",
+        "resp": {
+          "1": [
+            "Simon Petre, ántequam de navi vocárem te, novi te : et super plebem meam príncipem te constítui",
+            "Et claves regni cælórum trádidi tibi.",
+            [
+              "Quodcúmque ligáveris super terram erit ligátum et in cælis : et quodcúmque sólveris super terram erit solútum et in cælis."
+            ],
+            false
+          ],
+          "6": [
+            "Surge Petre, et índue vestiménta tua : áccipe fortitúdinem ad salvándas gentes",
+            "Quia cecidérunt caténæ de mánibus tuis.",
+            [
+              "Angelus Dómini ástitit : et lumen refúlsit in habitáculo cárceris : percussóque látere Petri, excitávit eum, dicens : Surge velóciter."
+            ],
+            [
+              "Quia cecidérunt caténæ. Glória. Quia cecidérunt caténæ.",
+              false
+            ]
+          ]
+        }
+      },
+      "laud": {
+        "ants": [
+          "Petrus et Joánnes ascendébant in templum ad horam oratiónis nonam.",
+          "Argéntum et aurum non est mihi : quod autem hábeo, hoc tibi do.",
+          "Dixit Angelus ad Petrum : Circumda tibi vestiméntum tuum, et séquere me.",
+          "Petre amas me? Pasce oves meas. Tu scis Dómine quia amo te.",
+          "Tu es Petrus, et super hanc petram ædificábo Ecclésiam meam."
+        ],
+        "cap": [
+          "Act. 12.",
+          "Petrus quidem servabátur in cárcere. Orátio autem fiébat sine intermissióne ab Ecclésia ad Deum pro eo."
+        ],
+        "hymn": "Æterna Christi múnera",
+        "vr": [
+          "Annuntiavérunt ópera Dei.",
+          "Et facta ejus intellexérunt."
+        ],
+        "bened": "Quodcúmque ligáveris super terram erit ligátum et in cælis : et quodcúmque sólveris super terram erit solútum et in cælis, dixit Dóminus Simóni Petro."
+      },
+      "al": [
+        "Tu es Petrus.",
+        "Et super hanc petram ædificábo Ecclésiam meam."
+      ],
+      "terce": {
+        "cap": "Petrus quidem., ut in Laudibus.",
+        "resp": [
+          "In omnem terram",
+          "Exívit sonus eórum.",
+          [
+            "Et in fines orbis terræ verba eórum."
+          ],
+          [
+            "Exívit sonus eórum. Glória. In omnem terram.",
+            false
+          ]
+        ],
+        "vr": [
+          "Constitúes eos príncipes super omnem terram.",
+          "Mémores erunt nóminis tui Dómine."
+        ]
+      },
+      "commem": [
+        {
+          "title": "SS. Machabæorum Martyrum.",
+          "oratio": "Fratérna nos Dómine Mártyrum tuórum coróna lætíficet : quæ et fídei nostræ præbeat increménta virtútum, et multíplici nos suffrágio consolétur. Per."
+        }
+      ],
+      "not_ok": [
+        "lessons 1-6 and the homily: one reading of the 150 dpi page; several words in lessons vj and vij looked broken and were not re-cropped",
+        "responsories 2, 3, 4, 5, 7, 8, 9: not copied in full",
+        "sext and none: the page continues past book 639 into the next feast's column; little hours after terce were not separated on a second crop"
+      ],
+      "note": "Book 635 left column is the end of the preceding office (a lesson on Ignatius and the rubric In III. Nocturno pointing to the homily on p. 84*). Nocturn antiphons, psalms, and versicles are de Communi Apostolorum, pag. 27*, and are not copied. Lauds psalms are Dóminus regnávit cum ceteris, pag. 17."
     }
   },
-  "hymns": {}
+  "hymns": {
+    "Jam bone pastor": "Jam bone pastor Petre cle-\nmens áccipe\nVota precántum, et peccáti\nvíncula\nResólve, tibi potestáte trádita,\nQua cunctis cælum verbo cláu-\ndis, áperis.\n\nSit Trinitáti sempitérna\nglória,\nHonor, potéstas, atque jubilá-\ntio,\nIn unitáte, cui manet impé-\nrium,\nEx tunc, et modo, per ætérna\nsæcula. Amen.",
+    "Æterna Christi múnera": "Æterna Christi múnera\nApostolórum glóriam,\nLaudes feréntes débitas,\nLætis canámus méntibus.\n\nEcclesiarum príncipes,\nBelli triumpháles duces,\nCæléstis aulæ mílites,\nEt vera mundi lúmina.\n\nDevóta sanctórum fides,\nInvícta spes credéntium,\nPerfécta Christi cáritas\nMundi tríumphat príncipem.\n\nIn his patérna glória,\nIn his volúntas Spíritus,\nExsúltat in his Fílius,\nCælum replétur gáudiis.\n\nTe nunc Redémptor quæ-\nsumus\nUt ipsórum consórtio\nJungas precántes sérvulos,\nIn sempitérna sæcula.\nAmen."
+  }
 }
