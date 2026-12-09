@@ -740,7 +740,7 @@
   },
   "hist-mach": {
    "_doc": "Historia 'Adapériat' (Machabees), Sundays of October. 'sundays' maps oct<N>-0 (N-th Sunday of October as the book counts it) to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Octobris, in the same format as tempora_pasch2.json. Weekday lessons are not part of this pass.",
-   "pages": "v2 pdf 368-",
+   "pages": "v2 pdf 368-385 (book p. 286-303)",
    "rubrics": [
     "¶ Hæc Historia Adapériat Dóminus. legatur hodie, et in aliis sequentibus Dominicis, quando de eis agitur, usque ad primam Dominicam Novembris exclusive. (v2 pdf 369, Dominica I. Octobris, after ℟. j.)",
     "¶ Hoc ℟. ix. Ornavérunt. semel lecto, loco illius in sequentibus Dominicis dicatur : (v2 pdf 370; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
@@ -961,7 +961,7 @@
   },
   "hist-ezech": {
    "_doc": "Historia 'Vidi Dóminum' (Ezechiel), Sundays of November until Advent. 'sundays' maps nov<N>-0 to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Novembris, in the same format as tempora_pasch2.json. The 'Tu autem.' printed after each lesson is not copied into the lesson text. Weekday lessons are not part of this pass.",
-   "pages": "v2 pdf 388-",
+   "pages": "v2 pdf 388-394 (book p. 306-312)",
    "rubrics": [
     "¶ Hæc Historia Vidi Dóminum. legatur hodie et in aliis sequentibus Dominicis, quando de eis agitur, usque ad Dominicam primam Adventus exclusive. (v2 pdf 388, Dominica I. Novembris, after ℟. j.)",
     "Hoc ℟. ix. Laudábilis pópulus. semel lecto, loco illius in sequentibus Dominicis dicatur : (v2 pdf 390; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
@@ -1149,7 +1149,8 @@
      },
      "notes": "Misprints kept as printed: 'Chaldaeórum' with a and e as two letters (Lectio j); 'constituit' without accent in Lectio iij (but 'constítuit' in Lectio ij). Printed 'mácula,decóros' with no space and 'bibébat .ipse' with a stray dot; spacing normalised, the stray dot dropped. 'Mísael' (Lectio ij) is accented on the first syllable as printed. Saturday Vespers prints no ℟, only the Magnificat antiphon (v2 pdf 397)."
     }
-   }
+   },
+   "pages": "v2 pdf 397-398 (book p. 315-316)"
   },
   "hist-proph": {
    "_doc": "The Minor Prophets have no Historia of their own: the Sunday responsories, rubric and ℟. ix alternative are those of the Ezechiel Historia 'Vidi Dóminum' (see hist-ezech), which runs until Advent. 'sundays' holds the I-Nocturn lessons and the Saturday Magnificat antiphon.",
@@ -1186,7 +1187,8 @@
      },
      "notes": "The Saturday Magnificat antiphon is on v2 pdf 405, left column; 'Dómine,quia' printed with no space after the comma. Saturday Vespers prints no ℟. No Historia for a sixth Sunday of November is printed; the next page after this week (pdf 409) begins the Sunday orations 'Dominica II. post Octavam Trinitatis'."
     }
-   }
+   },
+   "pages": "v2 pdf 401-406 (book p. 319-324)"
   },
   "pent57": {
    "pages": "v2 pdf 254-255 (book p. 172-173)",
