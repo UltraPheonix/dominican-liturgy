@@ -1,0 +1,2121 @@
+{
+ "days": {
+  "hist-reg": {
+   "_doc": "Historia Regum (Books of Kings), Sundays after the Octave of Trinity until the first Sunday of August. 'sundays' holds, for each Sunday, the I-Nocturn lessons as printed in the week's pages and 'magn_sat' = the antiphon ad Magnificat printed at Vespers of the Saturday before that Sunday. Keys pt<N>-0 as in build.py (N = Sunday after the Octave of Trinity). Weekday Matins lessons are not part of this pass.",
+   "pages": "v2 pdf 290-332 (book p. 208-250)",
+   "rubrics": [
+    "¶ Hæc Historia, ℟℟. scilicet Deus ómnium. etc. legi debet in hac Dominica, et in sequentibus usque ad Dominicam primam Augusti exclusive, quando de Dom. agitur. Si autem omnes Dominicæ impeditæ fuerint, distribuenda erit per Ferias, ut notatur in Rubricis generalibus § VII. (v2 pdf 291, Dominica I. post Oct. Trinitatis)",
+    "¶ Lectiones de Apostolo pro secundo Nocturno, Homiliæ pro tertio Nocturno, Antiphonæ ad Benedictus, Orationes, Antiphonæ ad Magnificat dicendæ, tam in hac Dominica quam successive in omnibus aliis Dominicis post Octavam Trinitatis, ponuntur inferius ad calcem Hebdomadæ quintæ Novembris. (v2 pdf 304, Dominica II. post Oct. Trinitatis)"
+   ],
+   "resp_note": "The nine Sunday responsories of this Historia (Deus ómnium …) are printed at Dominica I. post Oct. Trinitatis, v2 pdf 290-294, and were already eye-checked in tempora_pasch2.json pt1-0 mat.resp (with resp_ix_alt Honor, virtus.). They are not repeated here.",
+   "sundays": {
+    "pt2-0": {
+     "title": "Dominica II. post Oct. Trinitatis.",
+     "pages": "v2 pdf 303-304 (book p. 221-222)",
+     "magn_sat": "Cognovérunt omnes a Dan usque Bersabée, quod fidélis Sámuel prophéta esset Dómini.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro primo Regum. Lectio j. Cap. 7.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Venérunt ergo viri Cariathíarim, et reduxérunt arcam Dómini, et intulérunt eam in domum Abínadab in Gábaa: Eleázarum autem fílium ejus sanctificavérunt, ut custodiret arcam Dómini. Et factum est, ex qua die mansit arca Dómini in Cariathíarim, multiplicáti sunt dies (erat quippe jam annus vigésimus) et requiévit omnis domus Israel post Dóminum.",
+      "2": "Ait autem Sámuel ad univérsam domum Israel, dicens: Si in toto corde vestro revertímini ad Dóminum, auférte deos aliénos de médio vestri, Báalim et Astaroth: et præparáte corda vestra Dómino, et servíte ei soli, et éruet vos de manu Philísthiim. Abstulérunt ergo fílii Israel Báalim et Astaroth, et serviérunt Dómino soli.",
+      "3": "Dixit autem Sámuel: Congregáte univérsum Israel in Masphath, ut orem pro vobis Dóminum. Et convenérunt in Masphath: hauserúntque aquam, et effudérunt in conspéctu Dómini, et jejunavérunt in die illa, atque dixérunt ibi: Peccávimus Dómino. Judicavítque Sámuel fílios Israel in Masphath. Et audiérunt Philísthiim quod congregáti essent fílii Israel in Masphath, et ascendérunt sátrapæ Philisthinórum ad Israel."
+     },
+     "note": "Lectio j prints 'custodiret' without accent (kept). The magn_sat is printed on pdf 303 at Sabbato, Ad Vesperas, after the rubric 'Ordo præcedentis Hebdomadæ …'."
+    },
+    "pt3-0": {
+     "title": "Dominica III. post Oct. Trinitatis.",
+     "pages": "v2 pdf 307 (book p. 225)",
+     "magn_sat": "Præváluit David in Philisthæum in funda et lápide, in nómine Dómini.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro primo Regum. Lectio j. Cap. 16.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Dixítque Dóminus ad Samuélem: Usquequo tu luges Saul, cum ego projécerim eum ne regnet super Israel? imple cornu tuum óleo, et veni, ut mittam te ad Isai Bethlehemítem: provídi enim in fíliis ejus mihi regem. Et ait Sámuel: Quómodo vadam? áudiet enim Saul, et interficiet me. Et ait Dóminus: Vítulum de arménto tolles in manu tua, et dices: Ad immolándum Dómino veni. Et vocábis Isai ad víctimam, et ego osténdam tibi quid fácias, et unges quemcúmque monstrávero tibi.",
+      "2": "Fecit ergo Sámuel, sicut locútus est ei Dóminus. Venítque in Béthlehem, et admiráti sunt senióres civitátis, occurréntes ei, dixerúntque: Pacificúsne est ingréssus tuus? Et ait: Pacíficus: ad immolándum Dómino veni, sanctificámini, et veníte mecum ut ímmolem. Sanctificávit ergo Isai et fílios ejus, et vocávit eos ad sacrifícium. Cumque ingréssi essent, vidit Eliab, et ait: Num coram Dómino est Christus ejus?",
+      "3": "Et dixit Dóminus ad Samuélem: Ne respícias vultum ejus, neque altitúdinem statúræ ejus: quóniam abjéci eum, nec juxta intúitum hóminis ego júdico: homo enim videt ea quæ parent, Dóminus autem intuétur cor. Et vocávit Isai Abínadab, et addúxit eum coram Samuéle. Qui dixit: Nec hunc elégit Dóminus. Addúxit autem Isai Samma, de quo ait: Etiam hunc non elégit Dóminus. Addúxit ítaque Isai septem fílios suos coram Samuéle: et ait Sámuel ad Isai: Non elégit Dóminus ex istis."
+     },
+     "note": "Lectio j: 'Israel? imple' (small i after the question mark) and 'interficiet' (no accent) as printed."
+    },
+    "pt4-0": {
+     "title": "Dominica IV. post Oct. Trinitatis.",
+     "pages": "v2 pdf 310-311 (book p. 228-229)",
+     "magn_sat": "Nonne iste est David, de quo canébant in choro, dicéntes: Saul percússit mille, et David decem míllia in míllibus suis?",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber secúndus Regum. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Factum est autem, postquam mórtuus est Saul, ut David reverterétur a cæde Amalec, et manéret in Síceleg duos dies. In die autem tértia appáruit homo véniens de castris Saul veste conscíssa, et púlvere conspérsus caput. Et ut venit ad David, cécidit super fáciem suam, et adorávit. Dixítque ad eum David: Unde venis? Qui ait ad eum: De castris Israel fugi.",
+      "2": "Et dixit ad eum David: Quod est verbum quod factum est? índica mihi. Qui ait: Fugit pópulus ex prœlio, et multi corruéntes e pópulo mórtui sunt: sed et Saul, et Jónathas fílius ejus interiérunt. Dixítque David ad adolescéntem, qui nuntiábat ei: Unde scis quia mórtuus est Saul, et Jónathas fílius ejus? Et ait adoléscens, qui nuntiábat ei: Casu veni in montem Gélboe, et Saul incumbébat super hastam suam: porro currus et équites appropinquábant ei, et convérsus post tergum suum, vidénsque me vocávit.",
+      "3": "Cui cum respondíssem: Adsum: dixit mihi: Quisnam es tu? Et aio ad eum: Amalecítes ego sum. Et locútus est mihi: Sta super me, et intérfice me: quóniam tenent me angústiæ, et adhuc tota ánima mea in me est. Stansque super eum, occídi illum: sciébam enim quod vívere non póterat post ruínam: et tuli diadéma quod erat in cápite ejus, et armíllam de bráchio illíus, et áttuli ad te dóminum meum huc."
+     },
+     "note": "Lectio ij: '? índica' (small í after the question mark) and 'prœlio' (œ) as printed."
+    },
+    "pt5-0": {
+     "title": "Dominica V. post Oct. Trinitatis.",
+     "pages": "v2 pdf 314-315 (book p. 232-233)",
+     "magn_sat": "Irátus rex Saul dixit: Mihi mille dedérunt, et fílio Isai dedérunt decem míllia.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro secúndo Regum. Lectio j. Cap. 11.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Factum est autem, verténte anno, eo témpore quo solent reges ad bella procédere, misit David Joab, et servos suos cum eo, et univérsum Israel, et vastavérunt fílios Ammon, et obsedérunt Rabba: David autem remánsit in Jerúsalem. Dum hæc ageréntur, áccidit ut súrgeret David de strato suo post merídiem, et deambuláret in solário domus régiæ: vidítque mulíerem se lavántem, ex advérso super solárium suum: erat autem múlier pulchra valde.",
+      "2": "Misit ergo rex, et requisívit quæ esset múlier. Nuntiatúmque est ei quod ipsa esset Bethsabée fília Eliam, uxor Uríæ Hethæi. Missis ítaque David núntiis, tulit eam. Quæ cum ingréssa esset ad illum, dormívit cum ea: statímque sanctificáta est ab immundítia sua: et revérsa est in domum suam concépto fetu. Mitténsque nuntiávit David, et ait: Concépi. Misit autem David ad Joab, dicens: Mitte ad me Uríam Hethæum.",
+      "3": "Misítque Joab Uríam ad David. Et venit Urías ad David. Quæsivítque David quam recte ágeret Joab, et pópulus, et quómodo administrarétur bellum. Et dixit David ad Uríam: Vade in domum tuam, et lava pedes tuos. Et egréssus est Urías de domo regis, secutúsque est eum cibus régius. Dormívit autem Urías ante portam domus régiæ cum áliis servis dómini sui, et non descéndit ad domum suam."
+     }
+    },
+    "pt6-0": {
+     "title": "Dominica VI. post Oct. Trinitatis.",
+     "pages": "v2 pdf 317-318 (book p. 235-236)",
+     "magn_sat": "Quis enim in ómnibus sicut David fidélis invéntus est in regno tuo, egrédiens, et regrédiens, et pergens ad impérium regis?",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber tértius Regum. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Et rex David senúerat, habebátque ætátis plúrimos dies: cumque operirétur véstibus, non calefiébat. Dixérunt ergo ei servi sui: Quærámus dómino nostro regi adolescéntulam vírginem, et stet coram rege, et fóveat eum, dormiátque in sinu suo, et calefáciat dóminum nostrum regem. Quæsiérunt ígitur adolescéntulam speciósam in ómnibus fínibus Israel, et invenérunt Abisag Sunamítidem, et adduxérunt eam ad regem.",
+      "2": "Erat autem puélla pulchra nimis, dormiebátque cum rege, et ministrábat ei, rex vero non cognóvit eam. Adonías autem fílius Haggith elevabátur, dicens: Ego regnábo. Fecítque sibi currus et équites, et quinquagínta viros, qui cúrrerent ante eum. Nec corrípuit eum pater suus aliquándo, dicens: Quare hoc fecísti? Erat autem et ipse pulcher valde, secúndus natu post Absalom. Et sermo ei cum Joab filio Sarvíæ, et cum Abíathar sacerdóte, qui adjuvábant partes Adoníæ.",
+      "3": "Sadoc vero sacérdos, et Banaías fílius Joíadæ, et Nathan prophéta, et Sémei et Rei, et robur exércitus David non erat cum Adonía. Immolátis ergo Adonías ariétibus et vítulis, et univérsis pínguibus juxta lápidem Zóheleth, qui erat vicínus fonti Rogel, vocávit univérsos fratres suos fílios regis, et omnes viros Juda servos regis. Nathan autem prophétam, et Banaíam, et robústos quosque, et Salomónem fratrem suum non vocávit."
+     },
+     "notes": [
+      "Lectio ij: 'filio Sarvíæ' printed without accent (fi ligature), kept as printed."
+     ]
+    },
+    "pt7-0": {
+     "title": "Dominica VII. post Oct. Trinitatis.",
+     "pages": "v2 pdf 321-322 (book p. 239-240)",
+     "magn_sat": "Dóleo super te frater mi Jónatha, amábilis valde super amórem mulíerum: sicut mater únicum amat fílium, ita te diligébam: sagítta Jónathæ nunquam ábiit retrórsum, nec declinávit clypeus ejus in bello, et hasta ejus non est avérsa.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro tértio Regum. Lectio j. Cap. 10.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Sed et regína Saba, audita fama Salomónis in nómine Dómini, venit tentáre eum in ænigmátibus. Et ingréssa Jerúsalem multo cum comitátu, et divítiis, camélis portántibus arómata, et aurum infinítum nimis, et gemmas pretiósas, venit ad regem Salomónem, et locúta est ei univérsa quæ habébat in corde suo. Et dócuit eam Sálomon ómnia verba, quæ proposúerat: non fuit sermo, qui regem posset latére, et non respondéret ei.",
+      "2": "Videns autem regína Saba omnem sapiéntiam Salomónis, et domum, quam ædificáverat, et cibos mensæ ejus, et habitácula servórum, et órdines ministrántium, vestésque eórum, et pincérnas, et holocáusta, quæ offerébat in domo Dómini: non habébat ultra spíritum. Dixítque ad regem: Verus est sermo, quem audívi in terra mea super sermónibus tuis, et super sapiéntia tua: et non credébam narrántibus mihi, donec ipsa veni, et vidi óculis meis, et probávi quod média pars mihi nuntiáta non fúerit: major est sapiéntia et ópera tua, quam rumor, quem audívi.",
+      "3": "Beáti viri tui, et beáti servi tui, qui stant coram te semper, et áudiunt sapiéntiam tuam. Sit Dóminus Deus tuus benedíctus, cui complacuísti, et pósuit te super thronum Israel, eo quod diléxerit Dóminus Israel in sempitérnum, et constítuit te regem, ut fáceres judícium et justítiam. Dedit ergo regi centum vigínti talénta auri, et arómata multa nimis, et gemmas pretiósas."
+     }
+    },
+    "pt8-0": {
+     "title": "Dominica VIII. post Oct. Trinitatis.",
+     "pages": "v2 pdf 325-326 (book p. 243-244)",
+     "magn_sat": "Dixítque David ad Dóminum, cum vidísset Angelum cædéntem pópulum: Ego sum qui peccávi, ego iníque egi: isti qui oves sunt, quid fecérunt?",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber quartus Regum. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Prævaricátus est autem Moab in Israel, postquam mórtuus est Achab. Cecidítque Ochozías per cancéllos cenáculi sui, quod habébat in Samária, et ægrotávit: misítque núntios, dicens ad eos: Ite, consúlite Beélzebub Deum Accaron, utrum vívere queam de infirmitáte mea hac. Angelus autem Dómini locútus est ad Elíam Thesbiten, dicens: Surge, et ascénde in occúrsum nuntiórum regis Samáriæ, et dices ad eos: Numquid non est Deus in Israel, ut eátis ad consuléndum Beélzebub deum Accaron? Quam ob rem hæc dicit Dóminus: De léctulo, super quem ascendísti, non descéndes, sed morte moriéris.",
+      "2": "Et ábiit Elías. Reversíque sunt núntii ad Ochozíam. Qui dixit eis: Quare revérsi estis? At illi respondérunt ei: Vir occúrrit nobis, et dixit ad nos: Ite, et revertímini ad regem, qui misit vos, et dicétis ei: Hæc dicit Dóminus: Numquid, quia non erat Deus in Israel, mittis ut consulátur Beélzebub deus Accaron? Idcírco de léctulo, super quem ascendísti, non descéndes, sed morte moriéris.",
+      "3": "Qui dixit eis: Cujus figúræ et hábitus est vir ille, qui occúrrit vobis, et locútus est verba hæc? At illi dixérunt: Vir pilósus, et zona pellícea accinctus rénibus. Qui ait: Elías Thesbítes est. Misítque ad eum quinquagenárium principem, et quinquagínta qui erant sub eo. Qui ascéndit ad eum: sedentíque in vértice montis, ait: Homo Dei, rex præcépit ut descéndas. Respondensque Elías, dixit quinquagenário: Si homo Dei sum, descéndat ignis de cælo, et dévoret te, et quinquagínta tuos. Descéndit ítaque ignis de cælo, et devorávit eum, et quinquagínta qui erant cum eo."
+     },
+     "notes": [
+      "Lectio j: 'Thesbiten' printed without accent, but 'Thesbítes' in Lectio iij; both kept as printed.",
+      "Lectio iij: 'Respondensque' printed without accent; kept.",
+      "Magn. ant.: 'cædéntem' with æ as printed."
+     ]
+    },
+    "pt9-0": {
+     "title": "Dominica IX. post Oct. Trinitatis.",
+     "pages": "v2 pdf 328-329 (book p. 246-247)",
+     "magn_sat": "Montes Gélboe, nec ros, nec plúvia véniant super vos: quia ibi abjéctus est clypeus fórtium, clypeus Saul, quasi non esset unctus óleo. Quómodo cecidérunt fortes in prœlio? Jónathas in excélsis tuis interféctus est. Saul et Jónathas amábiles, et decóri valde in vita sua, in morte quoque non sunt separáti.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro quarto Regum. Lectio j. Cap. 8.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Venit quoque Eliséus Damáscum, et Bénadad rex Syriæ ægrotábat: nuntiaverúntque ei, dicéntes: Venit vir Dei huc. Et ait rex ad Házael: Tolle tecum múnera, et vade in occúrsum viri Dei, et cónsule Dóminum per eum, dicens: Si evádere pótero de infirmitáte mea hac? Ivit ígitur Házael in occúrsum ejus, habens secum múnera, et ómnia bona Damásci, ónera quadragínta camelórum. Cumque stetísset coram eo, ait: Fílius tuus Bénadad rex Syriæ misit me ad te, dicens: Si sanári pótero de infirmitáte mea hac?",
+      "2": "Dixítque ei Eliséus: Vade, dic ei: Sanáberis: porro osténdit mihi Dóminus quia morte moriétur. Stetítque cum eo, et conturbátus est usque ad suffusiónem vultus: flevítque vir Dei. Cui Házael ait: Quare dóminus meus flet? At ille dixit: Quia scio quæ factúrus sis fíliis Israel mala. Civitátes eórum munítas igne succéndes, et júvenes eórum interfícies gládio, et párvulos eórum elídes, et prægnántes dívides.",
+      "3": "Dixítque Házael: Quid enim sum servus tuus canis, ut fáciam rem istam magnam? Et ait Eliséus: Osténdit mihi Dóminus te regem Syriæ fore. Qui cum recessísset ab Eliséo, venit ad dóminum suum. Qui ait ei: Quid dixit tibi Eliséus? At ille respóndit: Dixit mihi: Recípies sanitátem. Cumque venísset dies áltera, tulit strágulum, et infúdit aquam, et expándit super fáciem ejus: quo mórtuo, regnávit Házael pro eo."
+     }
+    }
+   },
+   "weekday_ant": {
+    "bened": "Benedictus Dóminus Deus Israel.",
+    "bened_rubric": "(v2 pdf 298, Feria II. after Dominica I. post Oct. Trinitatis, Ad Laudes, after 'Capitulum Nox præcéssit. et ℣. In matutínis. in Laudibus dicantur usque ad Adventum, quoties de Feria agitur.') Ad Benedictus Aña. Benedictus Dóminus Deus Israel. Dicta hac Antiphona, subjungatur: Kyrie eléison. …",
+    "magn": "Each week's ferial Magnificat antiphon of the Historia is the one printed at Saturday Vespers; it is stored per Sunday as 'magn_sat' under 'sundays'.",
+    "note": "The book prints no other weekday Benedictus antiphon in this Historia (v2 pdf 290-332). The Sunday Benedictus and Magnificat antiphons, orations, II-Nocturn and III-Nocturn lessons are printed 'ad calcem Hebdomadæ quintæ Novembris' (rubric on pdf 304) and are outside this pass. No responsories are printed for Sundays II-IX; the set is printed only at Dominica I (see resp_note)."
+   }
+  },
+  "hist-sap": {
+   "_doc": "Historia 'In principio' (Wisdom books: Proverbs, Ecclesiastes, Wisdom, Ecclesiasticus), Sundays of August. 'sundays' maps aug<N>-0 (N-th Sunday of August as the book counts it) to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Augusti, in the same format as tempora_pasch2.json. Weekday lessons are not part of this pass.",
+   "pages": "v2 pdf 332-347 (book p. 250-265)",
+   "rubrics": [
+    "¶ In hoc Sabbato et deinceps in Sabbatis usque ad Adventum dicatur in Vesperis Oratio Dominicæ post Octavam Trinitatis quæ in crastinum occurrerit, ut ad calcem Hebdomadæ quintæ Novembris respective notatum est. (v2 pdf 332-333, Sabbato ante Dominicam I. Augusti)",
+    "¶ Hæc Historia In princípio. legatur hodie, et in aliis sequentibus Dominicis, quando de eis agitur, usque ad j. Dominicam Septembris. (v2 pdf 333, Dominica I. Augusti, after ℟. j.)",
+    "¶ Hoc ℟. ix. Verbum iníquum. semel lecto, loco illius in sequentibus Dominicis hujus mensis dicitur ℟. ix. Honor, virtus … (v2 pdf 334; see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Gyrum cæli circuívi sola, et in flúctibus maris ambulávi: in omni gente, et in omni pópulo primátum ténui:",
+    "Superbórum et sublímium colla própria virtúte calcávi.",
+    [
+     "Ego in altíssimis hábito, et thronus meus in colúmna nubis."
+    ],
+    [
+     "Superbórum.",
+     "Superbórum."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica I. Augusti (v2 pdf 332), before the Magnificat antiphon.",
+   "resp": {
+    "1": [
+     "In princípio Deus ántequam terram fáceret, priúsquam abyssos constitúeret, priúsquam prodúceret fontes aquárum, ántequam montes collocaréntur,",
+     "Ante omnes colles generávit me Dóminus.",
+     [
+      "Quando præparábat cælos, áderam, cum eo cuncta compónens."
+     ],
+     [
+      "Ante omnes colles.",
+      false
+     ]
+    ],
+    "2": [
+     "Gyrum cæli circuívi sola, et in flúctibus maris ambulávi: in omni gente, et in omni pópulo primátum ténui:",
+     "Superbórum et sublímium colla própria virtúte calcávi.",
+     [
+      "Ego in altíssimis hábito, et thronus meus in colúmna nubis."
+     ],
+     [
+      "Superbórum.",
+      false
+     ]
+    ],
+    "3": [
+     "Emítte Dómine sapiéntiam de sede magnitúdinis tuæ, ut mecum sit et mecum labóret,",
+     "Ut sciam quid accéptum sit coram te Omni témpore.",
+     [
+      "Da mihi Dómine sédium tuárum assistrícem sapiéntiam."
+     ],
+     [
+      "Ut sciam.",
+      "Omni témpore."
+     ]
+    ],
+    "4": [
+     "Da mihi, Dómine, sédium tuárum assistrícem sapiéntiam, et noli me reprobáre a púeris tuis:",
+     "Quóniam servus tuus sum ego, et fílius ancíllæ tuæ.",
+     [
+      "Mitte illam de sede magnitúdinis tuæ, ut mecum sit et mecum labóret."
+     ],
+     [
+      "Quóniam.",
+      false
+     ]
+    ],
+    "5": [
+     "Dómine pater, et Deus vitæ meæ, ne derelínquas me in cogitátu malígno: extolléntiam oculórum meórum ne déderis mihi, et desidérium malígnum avérte a me, Dómine: aufer a me concupiscéntiam,",
+     "Et ánimo irreverénti et infruníto ne tradas me, Dómine.",
+     [
+      "Ne derelínquas me, Dómine, ne accréscant ignorántiæ meæ, et multiplicéntur delícta mea."
+     ],
+     [
+      "Et ánimo.",
+      false
+     ]
+    ],
+    "6": [
+     "Super salútem et omnem pulchritúdinem diléxi sapiéntiam, et propósui pro luce habére illam:",
+     "Venérunt mihi ómnia bona páriter cum illa.",
+     [
+      "Dixi sapiéntiæ, soror mea es: et prudéntiam vocávi amícam meam."
+     ],
+     [
+      "Venérunt.",
+      "Venérunt."
+     ]
+    ],
+    "7": [
+     "Inítium sapiéntiæ timor Dómini: intelléctus bonus ómnibus faciéntibus eum:",
+     "Laudátio ejus manet in sæculum sæculi.",
+     [
+      "Diléctio illíus custódia legum est: quia omnis sapiéntia timor Dómini."
+     ],
+     [
+      "Laudátio.",
+      false
+     ]
+    ],
+    "8": [
+     "Magna enim sunt judícia tua Dómine, et inenarrabília verba tua:",
+     "Magnificásti pópulum tuum, et honorásti.",
+     [
+      "Deduxísti sicut oves pópulum tuum, in manu Móysi et Aaron."
+     ],
+     [
+      "Magnificásti.",
+      false
+     ]
+    ],
+    "9": [
+     "Verbum iníquum et dolósum longe fac a me, Dómine:",
+     "Divítias, et paupertátem ne déderis mihi: Sed tantum victui meo tribue necessária.",
+     [
+      "Duo rogávi te, ne déneges mihi ántequam móriar."
+     ],
+     [
+      "Divítias.",
+      "Sed tantum víctui meo."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni.",
+     "In perénni."
+    ]
+   ],
+   "resp_notes": [
+    "℟. vj: the repeat after the Glória is printed 'Glória Patri. Venérunt.'",
+    "℟. ix Verbum iníquum: 'victui' (no accent) in the body, 'víctui' in the repeat after Glória; both as printed.",
+    "℟. ix Honor, virtus (pdf 334): no punctuation printed before the asterisk ('Trinitáte* In perénni'); kept."
+   ],
+   "sundays": {
+    "aug1-0": {
+     "title": "Dominica I. Augusti.",
+     "pages": "v2 pdf 332-333 (book p. 250-251)",
+     "magn_sat": "Omnis sapiéntia a Dómino Deo est, et cum illo fuit semper et est ante ævum.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incípiunt Parábolæ Salomónis. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Parábolæ Salomónis, fílii David, regis Israel. Ad sciéndam sapiéntiam, et disciplínam: ad intelligénda verba prudéntiæ: et suscipiéndam eruditiónem doctrínæ, justítiam, et judícium, et æquitátem: ut detur párvulis astútia, adolescénti sciéntia, et intelléctus. Audiens sápiens, sapiéntior erit: et intélligens, gubernácula possidébit. Animadvértet parábolam, et interpretatiónem, verba sapiéntum, et ænigmata eórum.",
+      "2": "Timor Dómini princípium sapiéntiæ. Sapiéntiam, atque doctrínam stulti despíciunt. Audi, fili mi, disciplínam patris tui, et ne dimíttas legem matris tuæ: ut addátur grátia cápiti tuo, et torques collo tuo. Fili mi, si te lactáverint peccatóres, ne acquiéscas eis. Si díxerint: Veni nobíscum, insidiémur sánguini, abscondámus tendículas contra insóntem frustra: deglutiámus eum sicut inférnus vivéntem, et íntegrum quasi descendéntem in lacum.",
+      "3": "Omnem pretiósam substántiam reperiémus, implébimus domos nostras spóliis. Sortem mitte nobíscum, marsúpium unum sit ómnium nostrum. Fili mi, ne ámbules cum eis, próhibe pedem tuum a sémitis eórum. Pedes enim illórum ad malum currunt, et festínant ut effúndant sánguinem. Frustra autem jácitur rete ante óculos pennatórum. Ipsi quoque contra sánguinem suum insidiántur, et moliúntur fraudes contra ánimas suas."
+     }
+    },
+    "aug2-0": {
+     "title": "Dominica II. Augusti.",
+     "pages": "v2 pdf 337-338 (book p. 254-256)",
+     "magn_sat": "Sapiéntia ædificávit sibi domum, excídit colúmnas septem, súbdidit sibi gentes, superborúmque et sublímium colla própria virtúte calcávit.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Ecclesiástæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Verba Ecclesiástæ, fílii David, regis Jerúsalem: Vánitas vanitátum, dixit Ecclesiástes: vánitas vanitátum, et ómnia vánitas. Quid habet ámplius homo de univérso labóre suo, quo labórat sub sole? Generátio præterit, et generátio ádvenit: terra autem in ætérnum stat. Oritur sol, et óccidit, et ad locum suum revértitur: ibíque renáscens, gyrat per merídiem, et fléctitur ad aquilónem: lustrans univérsa in circúitu pergit spíritus, et in círculos suos revértitur.",
+      "2": "Omnia flúmina intrant in mare, et mare non redúndat: ad locum, unde éxeunt flúmina, revertúntur ut íterum fluant. Cunctæ res diffíciles: non potest eas homo explicáre sermóne. Non saturátur óculus visu, nec auris audítu implétur. Quid est quod fuit? ipsum quod futúrum est. Quid est quod factum est? ipsum quod faciéndum est. Nihil sub sole novum, nec valet quisquam dícere: Ecce hoc recens est: jam enim præcéssit in sæculis, quæ fuérunt ante nos.",
+      "3": "Non est priórum memória: sed nec eórum quidem, quæ póstea futúra sunt, erit recordátio apud eos, qui futúri sunt in novíssimo. Ego Ecclesiástes fui rex Israel in Jerúsalem, et propósui in ánimo meo quærere et investigáre sapiénter de ómnibus, quæ fiunt sub sole. Hanc occupatiónem péssimam dedit Deus fíliis hóminum, ut occuparéntur in ea. Vidi cuncta, quæ fiunt sub sole, et ecce univérsa vánitas, et afflíctio spíritus."
+     }
+    },
+    "aug3-0": {
+     "title": "Dominica III. Augusti.",
+     "pages": "v2 pdf 340-341 (book p. 258-259)",
+     "magn_sat": "Sapiéntia clámitat in platéis: Si quis díligit sapiéntiam, ad me declínet, et eam invéniet: et eam cum invénerit, beátus erit, si tenúerit eam.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Sapiéntiæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Dilígite justítiam, qui judicátis terram. Sentíte de Dómino in bonitáte, et in simplicitáte cordis quærite illum: quóniam invenítur ab his, qui non tentant illum: appáret autem eis, qui fidem habent in illum. Pervérsæ enim cogitatiónes séparant a Deo: probáta autem virtus córripit insipiéntes. Quóniam in malévolam ánimam non introíbit sapiéntia, nec habitábit in córpore súbdito peccátis.",
+      "2": "Spíritus enim sanctus disciplínæ effúgiet fictum, et áuferet se a cogitatiónibus, quæ sunt sine intelléctu, et corripiétur a superveniénte iniquitáte. Benígnus est enim spíritus sapiéntiæ, et non liberábit malédicum a lábiis suis: quóniam renum illíus testis est Deus, et cordis illíus scrutátor est verus, et linguæ ejus audítor. Quóniam spíritus Dómini replévit orbem terrárum: et hoc, quod cóntinet ómnia, sciéntiam habet vocis.",
+      "3": "Propter hoc qui lóquitur iníqua, non potest latére, nec prætériet illum corrípiens judícium. In cogitatiónibus enim ímpii interrogátio erit: sermónum autem illíus audítio ad Deum véniet, ad correptiónem iniquitátum illíus. Quóniam auris zeli audit ómnia, et tumúltus murmuratiónum non abscondétur. Custodíte ergo vos a murmuratióne, quæ nihil prodest, et a detractióne párcite linguæ."
+     },
+     "not_ok": [
+      "Lectio j 'Sentíte': at high zoom on the re-check there is a faint slanted mark over the i, which reads as an accent, so it is written Sentíte; the print is faint, so it needs a look at the printed page.",
+      "Lectio j 'Dilígite': drop cap D + small capitals ILIGITE; accent supplied as the book normally prints it (same practice as other drop-cap words). magn_sat 'díligit': the mark over the first i looks like an accent at high zoom, but faint."
+     ]
+    },
+    "aug4-0": {
+     "title": "Dominica IV. Augusti.",
+     "pages": "v2 pdf 344 (book p. 262)",
+     "magn_sat": "Dóminus possédit me in inítio viárum suárum, ántequam quidquam fáceret a princípio: necdum erant abyssi, et ego parturiébar: quando præparábat cælos, áderam, cum eo compónens ómnia.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Ecclesiástici. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Omnis sapiéntia a Dómino Deo est, et cum illo fuit semper, et est ante ævum. Arénam maris, et plúviæ guttas, et dies sæculi quis dinumerávit? Altitúdinem cæli, et latitúdinem terræ, et profúndum abyssi quis diménsus est? Sapiéntiam Dei præcedéntem ómnia quis investigávit? Prior ómnium creáta est sapiéntia, et intelléctus prudéntiæ ab ævo. Fons sapiéntiæ verbum Dei in excélsis, et ingréssus illíus mandáta ætérna.",
+      "2": "Radix sapiéntiæ cui reveláta est, et astútias illíus quis agnóvit? Disciplína sapiéntiæ cui reveláta est, et manifestáta? et multiplicatiónem ingréssus illíus quis intelléxit? Unus est altíssimus Creátor omnípotens, et Rex potens, et metuéndus nimis, sedens super thronum illíus et dóminans Deus. Ipse creávit illam in Spíritu sancto, et vidit, et dinumerávit, et mensus est.",
+      "3": "Et effúdit illam super ómnia ópera sua, et super omnem carnem secúndum datum suum, et præbuit illam diligéntibus se. Timor Dómini glória, et gloriátio, et lætítia, et coróna exsultatiónis. Timor Dómini delectábit cor, et dabit lætítiam, et gáudium, et longitúdinem diérum. Timénti Dóminum bene erit in extrémis, et in die defunctiónis suæ benedicétur. Diléctio Dei honorábilis sapiéntia."
+     }
+    },
+    "aug5-0": {
+     "title": "Dominica V. Augusti.",
+     "pages": "v2 pdf 347 (book p. 265)",
+     "magn_sat": "Ego in altíssimis hábito, et thronus meus in colúmna nubis.",
+     "magn_sat_note": "Printed under SABBATO (Hebd. IV Aug.) AD VESPERAS, immediately before the heading DOMINICA V. AUGUSTI.",
+     "rubric": "Si mensis Augusti habuerit quinque Dominicas, in quinta repetantur Lectiones Hebdomadæ præcedentis, vel quæ superfuerint propter festa habentia Lectiones proprias.",
+     "notes": "No lessons are printed for Dominica V; the rubric sends back to the lessons of the week before."
+    }
+   }
+  },
+  "hist-job": {
+   "_doc": "Historia 'Si bona' (Job), Sundays of September. 'sundays' maps sept<N>-0 (N-th Sunday of September as the book counts it) to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Septembris, in the same format as tempora_pasch2.json. Weekday lessons are not part of this pass.",
+   "pages": "v2 pdf 347-352 (book p. 265-270)",
+   "rubrics": [
+    "¶ Hæc Historia Si bona. legatur in hac et in sequenti Dominica, cum de illis agitur. (v2 pdf 348, Dominica I. Septembris, after ℟. j.)",
+    "¶ Hoc ℟. ix. Nocte os meum. semel lecto, loco illius in sequenti Dominica dicatur : (v2 pdf 349; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Antequam cómedam suspíro: et tamquam inundántes aquæ, sic rugítus meus: quia timor, quem timébam, evénit mihi: et quod verébar áccidit. Nonne dissimulávi? nonne sílui? nonne quiévi?",
+    "Et venit super me indignátio tua Dómine.",
+    [
+     "Ecce, non est auxílium mihi in me, et necessárii quoque mei recessérunt a me."
+    ],
+    [
+     "Et venit.",
+     "Et venit."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica I. Septembris (v2 pdf 347), before the Magnificat antiphon. The same text is ℟. ij of the Sunday (pdf 348), there with the repeat 'Et venit super me.' and no Glória.",
+   "resp": {
+    "1": [
+     "Si bona suscépimus de manu Dómini, mala autem quare non sustineámus? Dóminus dedit, Dóminus ábstulit:",
+     "Sicut Dómino plácuit, ita factum est: sit nomen Dómini benedíctum.",
+     [
+      "Nudus egréssus sum de útero matris meæ, et nudus revértar illuc."
+     ],
+     [
+      "Sicut Dómino plácuit",
+      false
+     ]
+    ],
+    "2": [
+     "Antequam cómedam suspíro: et tamquam inundántes aquæ, sic rugítus meus: quia timor, quem timébam, evénit mihi: et quod verébar áccidit. Nonne dissimulávi? nonne sílui? nonne quiévi?",
+     "Et venit super me indignátio tua Dómine.",
+     [
+      "Ecce, non est auxílium mihi in me, et necessárii quoque mei recessérunt a me."
+     ],
+     [
+      "Et venit super me.",
+      false
+     ]
+    ],
+    "3": [
+     "Utinam appenderéntur peccáta mea, quibus iram mérui: et calámitas, quam pátior,",
+     "In statéra.",
+     [
+      "Quasi aréna maris hæc grávior apparéret."
+     ],
+     [
+      "In statéra.",
+      "In statéra."
+     ]
+    ],
+    "4": [
+     "Quare detraxístis sermónibus veritátis? Ad increpándum verba compónitis, et subvértere nitímini amícum vestrum:",
+     "Verúmtamen quæ cogitástis expléte.",
+     [
+      "Quod justum est, judicáte: et non inveniétis in lingua mea iniquitátem."
+     ],
+     [
+      "Verúmtamen.",
+      false
+     ]
+    ],
+    "5": [
+     "Indúta est caro mea putrédine et sórdibus púlveris, cutis mea áruit, et contrácta est:",
+     "Meménto mei Dómine, quia ventus est vita mea.",
+     [
+      "Dies mei sicut umbra declinavérunt: et ego sicut fœnum árui."
+     ],
+     [
+      "Meménto mei Dómine.",
+      false
+     ]
+    ],
+    "6": [
+     "Páucitas diérum meórum finiétur brevi: dimítte me Dómine, ut plangam páululum dolórem meum: ántequam vadam",
+     "Ad terram tenebrósam, et opértam mortis calígine.",
+     [
+      "Remítte mihi, ut refrígerer priúsquam ábeam."
+     ],
+     [
+      "Ad terram.",
+      "Ad terram."
+     ]
+    ],
+    "7": [
+     "Meménto mei Deus, quia ventus est vita mea:",
+     "Nec aspíciet me visus hóminis.",
+     [
+      "Et non revertétur óculus meus ut vídeat bona."
+     ],
+     [
+      "Nec aspíciet me visus hóminis.",
+      false
+     ]
+    ],
+    "8": [
+     "Ne abscóndas me Dómine a fácie tua: manum tuam longe fac a me,",
+     "Et formído tua non me térreat.",
+     [
+      "Córripe me Dómine in misericórdia, et non in furóre tuo, ne forte ad níhilum rédigas me."
+     ],
+     [
+      "Et formído.",
+      false
+     ]
+    ],
+    "9": [
+     "Nocte os meum perforátur dolóribus: et qui me cómedunt, non dórmiunt: a multitúdine eórum consúmitur vestiméntum meum:",
+     "Comparátus sum luto, Et assimilátus sum favíllæ et cíneri.",
+     [
+      "O custos hóminum, quare me posuísti contrárium tibi, et factus sum mihimetípsi gravis? Parce mihi Dómine, nihil enim sunt dies mei."
+     ],
+     [
+      "Comparátus sum luto.",
+      "Et assimilátus sum."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte,",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni sæculórum témpore.",
+     "In perénni sæculórum témpore."
+    ]
+   ],
+   "resp_notes": [
+    "℟. j: the repeat after the verse is printed '— Sicut Dómino plácuit' with no full stop; kept.",
+    "℟. v: the respond's 'mei' is printed with a damaged e (it looks like 'mci'); the repeat prints 'mei' clearly. A small stray mark stands between 'mei' and 'sicut' in the verse; not a letter, left out. 'fœnum' is printed with œ; kept.",
+    "℟. vj: no punctuation printed before the asterisk ('ántequam vadam * Ad terram'); kept.",
+    "℟. ix: 'Et assimilátus' is printed with a capital E inside the repetendum; kept.",
+    "℟. ix Honor, virtus (pdf 349): here a comma is printed before the asterisk ('Trinitáte, * In perénni')."
+   ],
+   "sundays": {
+    "sept1-0": {
+     "title": "Dominica I. Septembris.",
+     "pages": "v2 pdf 347-348 (book p. 265-266)",
+     "magn_sat": "Cum audísset Job nuntiórum verba, sustínuit patiénter et ait: Si bona suscépimus de manu Dómini, mala autem quare non sustineámus? In ómnibus his non peccávit Job lábiis suis, neque stultum áliquid contra Deum locútus est.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Job. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Vir erat in terra Hus, nómine Job, et erat vir ille simplex, et rectus, ac timens Deum, et recédens a malo: natíque sunt ei septem fílii, et tres fíliæ. Et fuit posséssio ejus septem míllia óvium, et tria míllia camelórum, quingénta quoque juga boum, et quingéntæ ásinæ, ac família multa nimis: erátque vir ille magnus inter omnes Orientáles.",
+      "2": "Et ibant fílii ejus, et faciébant convívium per domos, unusquísque in die suo. Et mitténtes vocábant tres soróres suas ut coméderent et bíberent cum eis. Cumque in orbem transíssent dies convívii, mittébat ad eos Job, et sanctificábat illos, consurgénsque dilúculo offerébat holocáusta pro síngulis. Dicébat enim: Ne forte peccáverint fílii mei, et benedíxerint Deo in córdibus suis. Sic faciébat Job cunctis diébus.",
+      "3": "Quadam autem die cum veníssent fílii Dei ut assísterent coram Dómino, ádfuit inter eos étiam Satan. Cui dixit Dóminus: Unde venis? Qui respóndens, ait: Circuívi terram, et perambulávi eam. Dixítque Dóminus ad eum: Numquid considerásti servum meum Job, quod non sit ei símilis in terra, homo simplex, et rectus, ac timens Deum, et recédens a malo? Cui respóndens Satan, ait: Numquid Job frustra timet Deum? Nonne tu vallásti eum, ac domum ejus, universámque substántiam per circúitum?"
+     },
+     "notes": "Lectio iij: 'ádfuit' is printed with a small a after the comma; kept."
+    },
+    "sept2-0": {
+     "title": "Dominica II. Septembris.",
+     "pages": "v2 pdf 352 (book p. 270)",
+     "magn_sat": "In ómnibus his non peccávit Job lábiis suis, neque stultum quid contra Deum locútus est.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro Job. Lectio j. Cap. 27.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Addidit quoque Job, assúmens parábolam suam, et dixit: Vivit Deus, qui ábstulit judícium meum, et Omnípotens, qui ad amaritúdinem addúxit ánimam meam. Quia donec súperest hálitus in me, et spíritus Dei in náribus meis, non loquéntur lábia mea iniquitátem, nec lingua mea meditábitur mendácium. Absit a me ut justos vos esse júdicem: donec defíciam, non recédam ab innocéntia mea.",
+      "2": "Justificatiónem meam, quam cœpi tenére, non déseram: neque enim repréhendit me cor meum in omni vita mea. Sit ut ímpius, inimícus meus: et adversárius meus, quasi iníquus. Quæ est enim spes hypócritæ si aváre rápiat, et non líberet Deus ánimam ejus? Numquid Deus áudiet clamórem ejus, cum vénerit super eum angústia? Aut póterit in Omnipoténte delectári, et invocáre Deum omni témpore?",
+      "3": "Docébo vos per manum Dei quæ Omnípotens hábeat, nec abscóndam. Ecce, vos omnes nostis, et quid sine causa vana loquímini? Hæc est pars hóminis ímpii apud Deum, et heréditas violentórum, quam ab Omnipoténte suscípient. Si multiplicáti fúerint fílii ejus, in gládio erunt, et nepótes ejus non saturabúntur pane. Qui réliqui fúerint ex eo, sepeliéntur in intéritu, et viduæ illíus non plorábunt."
+     },
+     "notes": "magn_sat is printed 'neque stultum quid' (the antiphon before Dominica I has 'stultum áliquid'); kept as printed. The lesson head is 'De libro Job.' (no Incipit). Lectio iij: 'viduæ' printed without accent; kept."
+    }
+   }
+  },
+  "hist-tob": {
+   "_doc": "Historia 'Peto Dómine' (Tobias), from Dominica III. Septembris; the rubric (pdf 356) has it said on that Sunday and the two following, which carry the Judith and Esther lessons (see hist-judith, hist-esth). 'sundays' maps sept<N>-0 to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica III. Septembris, in the same format as tempora_pasch2.json.",
+   "pages": "v2 pdf 355-357 (book p. 273-275)",
+   "rubrics": [
+    "¶ Hæc Historia Peto Dómine. dicatur hodie et duabus Dominicis sequentibus, cum de illis agitur. (v2 pdf 356, Dominica III. Septembris, after ℟. j.)",
+    "¶ Hoc ℟. ix. Dómine rex. semel lecto, loco illius in duabus Dominicis immediate sequentibus dicitur : (v2 pdf 357; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Omni témpore bénedic Deum: et pete ab eo, ut vias tuas dírigat,",
+    "Et omni témpore consília tua in ipso permáneant.",
+    [
+     "Inquíre ut fácias quæ plácita sunt illi in veritáte, et in tota virtúte tua."
+    ],
+    [
+     "Et omni.",
+     "Et omni."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica III. Septembris (v2 pdf 355), before the Magnificat antiphon. The same text is ℟. ij of the Sunday (pdf 356), printed there without the comma after 'ab eo', with the repeat 'Et omni témpore.' and no Glória.",
+   "resp": {
+    "1": [
+     "Peto Dómine ut de vínculo impropérii hujus absólvas me, aut certe désuper terram erípias me: ne reminiscáris delícta mea, vel paréntum meórum, neque vindíctam sumas de peccátis meis:",
+     "Quia éruis sustinéntes te, Dómine.",
+     [
+      "Omnia judícia tua justa sunt, et omnes viæ tuæ, misericórdia, et véritas: et nunc Dómine meménto mei."
+     ],
+     [
+      "Quia éruis.",
+      false
+     ]
+    ],
+    "2": [
+     "Omni témpore bénedic Deum: et pete ab eo ut vias tuas dírigat,",
+     "Et omni témpore consília tua in ipso permáneant.",
+     [
+      "Inquíre ut fácias quæ plácita sunt illi in veritáte, et in tota virtúte tua."
+     ],
+     [
+      "Et omni témpore.",
+      false
+     ]
+    ],
+    "3": [
+     "Tempus est ut revértar ad eum, qui me misit: vos autem benedícite Deum,",
+     "Et enarráte ómnia mirabília ejus.",
+     [
+      "Confitémini ei coram ómnibus vivéntibus, quia fecit vobíscum misericórdiam suam."
+     ],
+     [
+      "Et enarráte.",
+      "Et enarráte ómnia mirabília ejus."
+     ]
+    ],
+    "4": [
+     "Adónai Dómine Deus magne et mirábilis, qui dedísti salútem in manu féminæ,",
+     "Exáudi preces servórum tuórum.",
+     [
+      "Benedíctus es Dómine, qui non derelínquis præsuméntes de te: et de sua virtúte gloriántes humílias."
+     ],
+     [
+      "Exáudi preces servórum tuórum.",
+      false
+     ]
+    ],
+    "5": [
+     "Dominátor Dómine cælórum et terræ, creátor aquárum, Rex univérsæ creatúræ tuæ,",
+     "Exáudi oratiónes servórum tuórum.",
+     [
+      "Tu Dómine, cui humílium semper et mansuetórum plácuit deprecátio."
+     ],
+     [
+      "Exáudi oratiónes servórum tuórum.",
+      false
+     ]
+    ],
+    "6": [
+     "Spem in álium nunquam hábui, præter in te, Deus Israel:",
+     "Qui irásceris, et propítius eris, Et ómnia peccáta hóminum in tribulatióne dimíttis.",
+     [
+      "Dómine Deus cæli et terræ, réspice ad humilitátem nostram."
+     ],
+     [
+      "Qui irásceris.",
+      "Et ómnia."
+     ]
+    ],
+    "7": [
+     "Confórta me, Rex sanctórum, principátum tenens:",
+     "Et da sermónem rectum, et bene sonántem in os meum.",
+     [
+      "Da nobis Dómine locum pœniténtiæ, et ne claudas ora canéntium te, Dómine."
+     ],
+     [
+      "Et da sermónem rectum.",
+      false
+     ]
+    ],
+    "8": [
+     "Laudáte Dóminum Deum nostrum,",
+     "Qui non deséruit sperántes in se: et in me adimplévit misericórdiam suam, quam promísit dómui Israel.",
+     [
+      "Laudáte Dóminum omnes gentes: et collaudáte eum omnes pópuli."
+     ],
+     [
+      "Qui non deséruit.",
+      false
+     ]
+    ],
+    "9": [
+     "Dómine rex omnípotens, in ditióne tua cuncta sunt pósita, et non est qui possit resístere voluntáti tuæ: líbera nos",
+     "Propter nomen tuum.",
+     [
+      "Exáudi Dómine oratiónem nostram, et convérte luctum nostrum in gáudium."
+     ],
+     [
+      "Propter nomen tuum.",
+      "Propter nomen tuum."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte,",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni sæculórum témpore.",
+     "In perénni sæculórum témpore."
+    ]
+   ],
+   "resp_notes": [
+    "℟. j: the P of 'Peto' is damaged in print; read from the rubric's 'Peto Dómine.'",
+    "℟. vj: 'Et ómnia' is printed with a capital E inside the repetendum; kept.",
+    "℟. viij: a stray dot stands before the colon in 'in se :'; not punctuation, left out.",
+    "℟. ix: no punctuation printed before the asterisk ('líbera nos * Propter'); kept."
+   ],
+   "sundays": {
+    "sept3-0": {
+     "title": "Dominica III. Septembris.",
+     "pages": "v2 pdf 355-356 (book p. 273-274)",
+     "magn_sat": "Ingréssus Ráphael ángelus ad Tobíam salutávit eum, dicens: Gáudium tibi semper sit. Cui Tobías ait: Quale gáudium mihi erit, qui in ténebris sédeo, et lumen cæli non vídeo? Cui Angelus inquit: Forti ánimo esto, in próximo est ut a Deo curéris.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Tobíæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Tobías ex tribu, et civitáte Néphthali (quæ est in superióribus Galilææ supra Naásson, post viam, quæ ducit ad occidéntem, in sinístro habens civitátem Sephet) cum captus esset in diébus Salmánasar regis Assyriórum, in captivitáte tamen pósitus, viam veritátis non deséruit, ita ut ómnia, quæ habére póterat, quotídie concaptívis frátribus, qui erant ex ejus génere, impertíret. Cumque esset júnior ómnibus in tribu Néphthali, nihil tamen pueríle gessit in opere.",
+      "2": "Dénique cum irent omnes ad vítulos áureos, quos Jeróboam fécerat rex Israel, hic solus fugiébat consórtia ómnium, sed pergébat in Jerúsalem ad templum Dómini, et ibi adorábat Dóminum Deum Israel, ómnia primitíva sua, et décimas suas fidéliter ófferens, ita ut in tértio anno prosélytis et ádvenis ministráret omnem decimatiónem. Hæc et his simília secúndum legem Dei puérulus observábat.",
+      "3": "Cum vero factus esset vir, accépit uxórem Annam de tribu sua, genuítque ex ea fílium, nomen suum impónens ei, quem ab infántia timére Deum dócuit, et abstinére ab omni peccáto. Igitur, cum per captivitátem devenísset cum uxóre sua, et fílio in civitátem Níniven cum omni tribu sua, (cum omnes éderent ex cibis gentílium) iste custodívit ánimam suam, et nunquam contaminátus est in escis eórum."
+     },
+     "notes": "Lectio j: 'opere' printed without accent. Lectio iij: comma printed before the parenthesis ('tribu sua, (cum'); kept."
+    }
+   }
+  },
+  "hist-judith": {
+   "_doc": "Judith, Dominica IV. Septembris. No separate Historia or responsories are printed for Judith: by the rubric at Dominica III. Septembris (hist-tob, pdf 356) the Historia 'Peto Dómine' is said on that Sunday and the two following, with ℟. ix 'Honor, virtus' in place of ℟. ix 'Dómine rex' (pdf 357). 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before (here the Ember Saturday).",
+   "pages": "v2 pdf 361-362 (book p. 279-280)",
+   "sundays": {
+    "sept4-0": {
+     "title": "Dom. IV. Septembris.",
+     "pages": "v2 pdf 361-362 (book p. 279-280)",
+     "magn_sat": "Ne reminiscáris Dómine delícta mea, vel paréntum meórum: neque vindíctam sumas de peccátis meis.",
+     "magn_sat_note": "Printed under AD VESPERAS after the Oratio of Sabbato Quatuor Temporum (pdf 361); no Vespers responsory is printed there.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Judith. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij. Cap. 2."
+     },
+     "lessons": {
+      "1": "Arphaxad ítaque, rex Medórum, subjugáverat multas gentes império suo, et ipse ædificávit civitátem potentíssimam, quam appellávit Ecbátanis, ex lapídibus quadrátis et sectis: fecit muros ejus in altitúdinem cubitórum septuagínta, et in latitúdinem cubitórum trigínta, turres vero ejus pósuit in altitúdinem cubitórum centum. Per quadrum vero eárum latus utrúmque vicenórum pedum spátio tendebátur, posuítque portas ejus in altitúdinem túrrium.",
+      "2": "Anno ígitur duodécimo regni sui: Nabuchodónosor rex Assyriórum, qui regnábat in Nínive civitáte magna, pugnávit contra Arphaxad, et obtínuit eum in campo magno, qui appellátur Rágau, circa Euphráten, et Tigrin, et Jádason in campo Erioch regis Elicórum. Tunc exaltátum est regnum Nabuchodónosor, et cor ejus elevátum est.",
+      "3": "Vocavítque omnes majóres natu, omnésque duces, et bellatóres suos, et hábuit cum eis mystérium consílii sui: dixítque cogitatiónem suam in eo esse, ut omnem terram suo subjugáret império. Quod dictum cum placuísset ómnibus, vocávit Nabuchodónosor rex Holoférnem príncipem milítiæ suæ, et dixit ei: Egrédere advérsus omne regnum occidéntis, et contra eos præcípue, qui contempsérunt impérium meum."
+     },
+     "notes": "Lectio ij: 'regni sui: Nabuchodónosor' with a colon as printed. The capital A of 'Assyriórum' carries a faint mark above it; capitals are written without accent. 'Erioch' printed without accent."
+    }
+   }
+  },
+  "hist-esth": {
+   "_doc": "Esther, Dominica V. Septembris. No separate Historia or responsories are printed for Esther: by the rubric at Dominica III. Septembris (hist-tob, pdf 356) the Historia 'Peto Dómine' is said on that Sunday and the two following, with ℟. ix 'Honor, virtus' in place of ℟. ix 'Dómine rex' (pdf 357). 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before.",
+   "pages": "v2 pdf 365 (book p. 282-283)",
+   "sundays": {
+    "sept5-0": {
+     "title": "Dom. V. Septembris.",
+     "pages": "v2 pdf 365 (book p. 282-283)",
+     "magn_sat": "Adónai Dómine Deus magne et mirábilis, qui dedísti salútem in manu féminæ, exáudi preces servórum tuórum.",
+     "magn_sat_note": "Printed under AD VESPERAS of the Saturday (pdf 365); no Vespers responsory is printed there.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Esther. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "In diébus Assuéri, qui regnávit ab India usque Æthiópiam super centum vigínti septem províncias: quando sedit in sólio regni sui, Susan cívitas regni ejus exórdium fuit. Tértio ígitur anno impérii sui fecit grande convívium cunctis princípibus, et púeris suis, fortíssimis Persárum, et Medórum ínclytis, et præféctis provinciárum coram se, ut osténderet divítias glóriæ regni sui.",
+      "2": "Vasthi quoque regína fecit convívium feminárum in palátio, ubi rex Assuérus manére consuéverat. Itaque die séptimo, cum rex esset hilárior, et post nímiam potatiónem incaluísset mero, præcépit Maumam, et Bázatha, et Hárbona, et Bágatha, et Abgatha, et Zethar, et Charchas, septem eunúchis, qui in conspéctu ejus ministrábant, ut introdúcerent regínam Vasthi coram rege, pósito super caput ejus diadémate, ut osténderet cunctis pópulis et princípibus pulchritúdinem illíus: erat enim pulchra valde.",
+      "3": "Quæ rénuit, et ad regis impérium, quod per eunúchos mandáverat, veníre contémpsit. Unde irátus rex, et nímio furóre succénsus, interrogávit sapiéntes, qui ex more régio semper ei áderant, et illórum faciébat cuncta consílio, sciéntium leges, ac jura majórum: cui senténtiæ Vasthi regína subjacéret, quæ Assuéri regis impérium, quod per eunúchos mandáverat, fácere noluísset."
+     },
+     "notes": "Lectio j: the last letter of 'Susan' is damaged in print (it reads like 'Susao'); the same name is printed 'Susan' on pdf 366. Lectio iij: the n of 'consílio' and the first s of 'Assuéri' are damaged in print but readable.",
+     "not_ok": [
+      "Lectio iij 'fácere': a slanted mark stands over the second e (it could be a stray mark or a printed second accent, 'fácére'); typed as 'fácere'. Please check pdf 365, right column, near the end of Lectio iij."
+     ]
+    }
+   }
+  },
+  "hist-mach": {
+   "_doc": "Historia 'Adapériat' (Machabees), Sundays of October. 'sundays' maps oct<N>-0 (N-th Sunday of October as the book counts it) to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Octobris, in the same format as tempora_pasch2.json. Weekday lessons are not part of this pass.",
+   "pages": "v2 pdf 368-385 (book p. 286-303)",
+   "rubrics": [
+    "¶ Hæc Historia Adapériat Dóminus. legatur hodie, et in aliis sequentibus Dominicis, quando de eis agitur, usque ad primam Dominicam Novembris exclusive. (v2 pdf 369, Dominica I. Octobris, after ℟. j.)",
+    "¶ Hoc ℟. ix. Ornavérunt. semel lecto, loco illius in sequentibus Dominicis dicatur : (v2 pdf 370; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Tua est poténtia, tuum regnum Dómine: tu es super omnes gentes:",
+    "Da pacem Dómine In diébus nostris.",
+    [
+     "Creátor ómnium Deus, terríbilis, et fortis, justus, et miséricors."
+    ],
+    [
+     "Da pacem.",
+     "In diébus nostris."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica I. Octobris (v2 pdf 368), before the Magnificat antiphon (pdf 369). The same text, with the same repeats, is ℟. iij of the Sunday (pdf 369).",
+   "resp": {
+    "1": [
+     "Adapériat Dóminus cor vestrum in lege sua, et in præcéptis suis, et fáciat pacem in diébus vestris:",
+     "Concédat vobis salútem, et rédimat vos a malis.",
+     [
+      "Exáudiat Dóminus oratiónes vestras, et reconciliétur vobis, nec vos déserat in témpore malo."
+     ],
+     [
+      "Concédat vobis salútem.",
+      false
+     ]
+    ],
+    "2": [
+     "Exáudiat Dóminus oratiónes vestras, et reconciliétur vobis,",
+     "Nec vos déserat in témpore malo.",
+     [
+      "Det vobis cor ómnibus ut colátis eum, et faciátis ejus voluntátem."
+     ],
+     [
+      "Nec vos déserat in témpore malo.",
+      false
+     ]
+    ],
+    "3": [
+     "Tua est poténtia, tuum regnum Dómine: tu es super omnes gentes:",
+     "Da pacem Dómine In diébus nostris.",
+     [
+      "Creátor ómnium Deus, terríbilis, et fortis, justus, et miséricors."
+     ],
+     [
+      "Da pacem.",
+      "In diébus nostris."
+     ]
+    ],
+    "4": [
+     "Congregáti sunt inimíci nostri, et gloriántur in virtúte sua: cóntere fortitúdinem illórum, Dómine, et dispérge illos:",
+     "Ut cognóscant quia non est álius, qui pugnet pro nobis, nisi tu Deus noster.",
+     [
+      "Dispérge illos in virtúte tua: et depóne eos protéctor noster Dómine."
+     ],
+     [
+      "Ut cognóscant.",
+      false
+     ]
+    ],
+    "5": [
+     "Impetum inimicórum ne timuéritis: mémores estóte quómodo salvi facti sunt patres nostri:",
+     "Et nunc clamémus in cælum: et miserébitur nostri Deus noster.",
+     [
+      "Mementóte mirabílium ejus, quæ fecit Pharaóni et exercítui ejus in Mari rubro."
+     ],
+     [
+      "Et nunc.",
+      false
+     ]
+    ],
+    "6": [
+     "Refúlsit sol in clypeos áureos, et resplenduérunt montes ab eis:",
+     "Et fortitúdo géntium dissipáta est.",
+     [
+      "Erat enim exércitus magnus valde, et fortis: et appropiávit Judas, et exércitus ejus in prœlium."
+     ],
+     [
+      "Et fortitúdo.",
+      "Et fortitúdo."
+     ]
+    ],
+    "7": [
+     "Dixit Judas Simóni fratri suo: Elige tibi viros, et vade libera fratres tuos in Galilæam: ego autem, et Jónathas frater meus íbimus in Galaadítim:",
+     "Sicut fúerit volúntas in cælo, sic fiat.",
+     [
+      "Accingímini, et estóte fílii poténtes: quóniam mélius est nobis mori in bello, quam vidére mala gentis nostræ, et sanctórum."
+     ],
+     [
+      "Sicut fúerit volúntas in cælo, sic fiat.",
+      false
+     ]
+    ],
+    "8": [
+     "In hymnis et confessiónibus benedicébant Dóminum,",
+     "Qui magna fecit in Israel, et victóriam dedit illis Dóminus omnípotens.",
+     [
+      "Ornavérunt fáciem templi corónis áureis, et dedicavérunt altáre Dómino."
+     ],
+     [
+      "Qui magna fecit.",
+      false
+     ]
+    ],
+    "9": [
+     "Ornavérunt fáciem templi corónis áureis, et dedicavérunt altáre Dómino:",
+     "Et facta est lætítia magna In pópulo.",
+     [
+      "In hymnis et confessiónibus benedicébant Dóminum."
+     ],
+     [
+      "Et facta est.",
+      "In pópulo."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte,",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni sæculórum témpore.",
+     "In perénni sæculórum témpore."
+    ]
+   ],
+   "resp_notes": [
+    "℟. iij and the Saturday ℟.: 'In diébus nostris' is printed with a capital I inside the repetendum; the repeat after Glória is 'In diébus nostris.' Kept.",
+    "℟. v: the accent on 'Pharaóni' is printed malformed (a hooked mark over the o); read as ó.",
+    "℟. vj: 'clypeos' printed without accent; kept.",
+    "℟. vij: 'libera' printed without accent; kept.",
+    "℟. ix: 'In pópulo' is printed with a capital I inside the repetendum; the repeat after Glória is 'In pópulo.' Kept."
+   ],
+   "sundays": {
+    "oct1-0": {
+     "title": "Dominica I. Octobris.",
+     "pages": "v2 pdf 369 (book p. 287)",
+     "magn_sat": "Adapériat Dóminus cor vestrum in lege sua, et in præcéptis suis, et fáciat pacem.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber primus Machabæórum. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Et factum est, postquam percússit Alexánder Philíppi Mácedo, qui primus regnávit in Græcia, egréssus de terra Cethim, Daríum regem Persárum, et Medórum: constítuit prœlia multa, et obtínuit ómnium munitiónes, et interfécit reges terræ, et pertránsiit usque ad fines terræ: et accépit spólia multitúdinis géntium: et síluit terra in conspéctu ejus.",
+      "2": "Et congregávit virtútem, et exércitum fortem nimis: et exaltátum est, et elevátum cor ejus: et obtínuit regiónes géntium, et tyránnos: et facti sunt illi in tribútum. Et post hæc décidit in lectum, et cognóvit quia morerétur. Et vocávit púeros suos nóbiles, qui secum erant nutríti a juventúte: et divísit illis regnum suum, cum adhuc víveret. Et regnávit Alexánder annis duódecim, et mórtuus est.",
+      "3": "Et obtinuérunt púeri ejus regnum, unusquísque in loco suo: et imposuérunt omnes sibi diadémata post mortem ejus, et fílii eórum post eos annis multis, et multiplicáta sunt mala in terra. Et éxiit ex eis radix peccátrix, Antíochus illústris, fílius Antíochi regis, qui fúerat Romæ obses: et regnávit in anno centésimo trigésimo séptimo regni Græcórum."
+     },
+     "notes": "Lectio j: 'Daríum' and 'Mácedo' as printed."
+    },
+    "oct2-0": {
+     "title": "Dominica II. Octobris.",
+     "pages": "v2 pdf 373 (book p. 290-291)",
+     "magn_sat": "Da pacem Dómine in diébus nostris: quia non est álius, qui pugnet pro nobis, nisi tu Deus noster.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro primo Machabæórum. Lectio j. Cap. 2.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Tunc congregáta est ad eos synagóga Assidæórum fortis víribus ex Israel, omnis voluntárius in lege: et omnes, qui fugiébant a malis, ádditi sunt ad eos, et facti sunt illis ad firmaméntum. Et collegérunt exércitum, et percussérunt peccatóres in ira sua, et viros iníquos in indignatióne sua: et céteri fugérunt ad natiónes, ut eváderent.",
+      "2": "Et circuívit Mathathías, et amíci ejus, et destruxérunt aras: et circumcidérunt púeros incircumcisos quotquot invenérunt in finibus Israel: et in fortitúdine. Et persecúti sunt fílios supérbiæ, et prosperátum est opus in mánibus eórum: et obtinuérunt legem de mánibus géntium, et de mánibus regum: et non dedérunt cornu peccatóri.",
+      "3": "Et appropinquavérunt dies Mathathíæ moriéndi, et dixit fíliis suis: Nunc confortáta est supérbia, et castigátio, et tempus eversiónis, et ira indignatiónis. Nunc ergo, o fílii, æmulatóres estóte legis, et date ánimas vestras pro testaménto patrum vestrórum, et mementóte óperum patrum, quæ fecérunt in generatiónibus suis: et accipiétis glóriam magnam, et nomen ætérnum."
+     },
+     "notes": "Lectio j: 'eos synagóga' is printed with almost no space between the words; written as two words. Lectio ij: 'incircumcisos' printed without accent (checked zoomed); kept. Lectio ij: 'finibus' is printed without accent (the i carries a round dot, not the slanted accent the book uses elsewhere on fí; checked zoomed on re-check); kept."
+    },
+    "oct3-0": {
+     "title": "Dominica III. Octobris.",
+     "pages": "v2 pdf 376-377 (book p. 294-295)",
+     "magn_sat": "Tua est poténtia, tuum regnum Dómine: tu es super omnes gentes: da pacem Dómine in diébus nostris.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber secúndus Machabæórum. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Frátribus, qui sunt per Ægyptum, Judæis, salútem dicunt fratres, qui sunt in Jerosólymis, Judæi, et qui in regióne Judææ, et pacem bonam. Benefáciat vobis Deus, et memínerit testaménti sui, quod locútus est ad Abraham, et Isaac, et Jacob servórum suórum fidélium: et det vobis cor ómnibus ut colátis eum, et faciátis ejus voluntátem corde magno, et ánimo volénti. Adapériat cor vestrum in lege sua, et in præcéptis suis, et fáciat pacem. Exáudiat oratiónes vestras, et reconciliétur vobis, nec vos déserat in témpore malo. Et nunc hic sumus orántes pro vobis.",
+      "2": "Regnánte Demétrio, anno centésimo sexagésimo nono, nos Judæi scrípsimus vobis in tribulatióne, et ímpetu, qui supervénit nobis in istis annis, ex quo recéssit Jason a sancta terra, et a regno. Portam succendérunt, et effudérunt sánguinem innocéntem: et orávimus ad Dóminum, et exaudíti sumus.",
+      "3": "Anno centésimo octogésimo octávo, pópulus, qui est Jerosólymis, et in Judæa, Senatúsque et Judas, his, qui in Ægypto sunt, Judæis salútem, et sanitátem. De magnis perículis a Deo liberáti, magnífice grátias ágimus ipsi, útpote qui advérsus talem regem dimicávimus. Per ómnia benedíctus Deus, qui trádidit ímpios. Factúri ígitur quinta et vigésima die mensis Casleu purificatiónem templi, necessárium dúximus significáre vobis: ut et vos quoque agátis diem scenopégiæ, et diem ignis, qui datus est quando Nehemías ædificáto templo et altári óbtulit sacrifícia."
+     },
+     "notes": "Drop-cap words Frátribus and Regnánte are printed in small capitals; accents given as the book prints these words elsewhere."
+    },
+    "oct4-0": {
+     "title": "Dominica IV. Octobris.",
+     "pages": "v2 pdf 380-381 (book p. 298-299)",
+     "magn_sat": "Accingímini fílii poténtes, et estóte paráti pugnáre in prœlio: quóniam mélius est nobis mori in bello, quam vidére mala gentis nostræ, et sanctórum: sicut fúerit volúntas in cælo, sic fiat.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro secúndo Machabæórum. Lectio j. Cap. 6.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Sed non post multum témporis misit rex (Antíochus) senem quemdam Antiochénum, qui compélleret Judæos ut se transférrent a pátriis, et Dei légibus: contamináre étiam quod in Jerosólymis erat templum, et cognomináre Jovis Olympii: et in Gárizim, prout erant hi, qui locum inhabitábant, Jovis hospitális. Péssima autem et univérsis gravis erat malórum incúrsio: nam templum luxúria, et comessatiónibus géntium erat plenum, et scortántium cum meretrícibus: sacratísque ædibus mulíeres se ultro ingerébant, intro feréntes ea, quæ non licébat.",
+      "2": "Altáre étiam plenum erat illícitis, quæ légibus prohibebántur. Neque autem sábbata custodiebántur, neque dies solémnes pátrii servabántur, nec simplíciter Judæum se esse quisquam confitebátur. Ducebántur autem cum amára necessitáte in die natális regis ad sacrifícia: et, cum Líberi sacra celebraréntur, cogebántur hédera coronáti Líbero circuíre.",
+      "3": "Decrétum autem éxiit in próximas gentílium civitátes, suggeréntibus Ptolemæis, ut pari modo et ipsi advérsus Judæos ágerent, ut sacrificárent: eos autem, qui nollent transíre ad institúta géntium, interfícerent. Erat ergo vidére misériam. Duæ enim mulieres delátæ sunt natos suos circumcidísse: quas, infántibus ad úbera suspénsis, cum públice per civitátem circumduxíssent, per muros præcipitavérunt."
+     },
+     "notes": "Lectio j prints 'mulíeres' (accented) and Lectio iij 'mulieres' (no accent); both kept as printed. Drop-cap words Altáre and Decrétum are in small capitals; accents as the book prints these words elsewhere."
+    },
+    "oct5-0": {
+     "title": "Dominica V. Octobris.",
+     "pages": "v2 pdf 384-385 (book p. 302-303)",
+     "magn_sat": "Exáudiat Dóminus oratiónes vestras, et reconciliétur vobis, nec vos déserat in témpore malo.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De libro secúndo Machabæórum. Lectio j. Cap. 9.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Antíochus inhonéste revertebátur de Pérside. Intráverat enim in eam, quæ dícitur Persépolis, et tentávit exspoliáre templum, et civitátem opprímere: sed multitúdine ad arma concurrénte, in fugam versi sunt: et ita cóntigit ut Antíochus post fugam túrpiter redíret. Et cum venísset circa Ecbátanam, recognóvit quæ erga Nicánorem, et Timótheum gesta sunt.",
+      "2": "Elátus autem in ira, arbitrabátur se injúriam illórum, qui se fugáverant, posse in Judæos retorquére: ideóque jussit agitári currum suum, sine intermissióne agens iter, cælésti eum judício perurgénte, eo quod ita supérbe locútus est se ventúrum Jerosólymam, et congériem sepúlcri Judæórum eam factúrum. Sed qui univérsa cónspicit Dóminus Deus Israel, percússit eum insanábili, et invisíbili plaga.",
+      "3": "Ut enim finívit hunc ipsum sermónem, apprehéndit eum dolor dirus víscerum, et amára internórum torménta; et quidem satis juste, quippe qui multis, et novis cruciátibus aliórum tórserat víscera, licet ille nullo modo a sua malítia cessáret. Super hoc autem supérbia replétus, ignem spirans ánimo in Judæos, et præcípiens accelerári negótium, cóntigit illum ímpetu eúntem de curru cádere, et gravi córporis collisióne membra vexári."
+     },
+     "notes": "Drop-cap words Antíochus and Elátus are in small capitals; accents as the book prints these words elsewhere. No space before the semicolon kept as house style."
+    }
+   }
+  },
+  "hist-ezech": {
+   "_doc": "Historia 'Vidi Dóminum' (Ezechiel), Sundays of November until Advent. 'sundays' maps nov<N>-0 to the I-Nocturn lessons and heads; 'magn_sat' = antiphon ad Magnificat at Vespers of the Saturday before. 'resp' holds the nine Sunday responsories printed once at Dominica I. Novembris, in the same format as tempora_pasch2.json. The 'Tu autem.' printed after each lesson is not copied into the lesson text. Weekday lessons are not part of this pass.",
+   "pages": "v2 pdf 388-394 (book p. 306-312)",
+   "rubrics": [
+    "¶ Hæc Historia Vidi Dóminum. legatur hodie et in aliis sequentibus Dominicis, quando de eis agitur, usque ad Dominicam primam Adventus exclusive. (v2 pdf 388, Dominica I. Novembris, after ℟. j.)",
+    "Hoc ℟. ix. Laudábilis pópulus. semel lecto, loco illius in sequentibus Dominicis dicatur : (v2 pdf 390; followed by ℟. ix. Honor, virtus, see resp_ix_alt)"
+   ],
+   "sat_vesp_resp": [
+    "Aspice Dómine de sede sancta tua, et cógita de nobis: inclína Deus meus aurem tuam, et audi.",
+    "Aperi óculos tuos, et vide tribulatiónem nostram.",
+    [
+     "Qui regis Israel inténde: qui dedúcis velut ovem Joseph."
+    ],
+    [
+     "Aperi.",
+     "Aperi."
+    ]
+   ],
+   "sat_vesp_resp_note": "Printed at Vespers of the Saturday before Dominica I. Novembris (v2 pdf 388, left column), before the Magnificat antiphon. It is ℟. ij of the Sunday, but the two printings differ: here 'audi.' with a full stop before the asterisk, 'Israel inténde' without comma, and 'Glória. Aperi.' at the end; at ℟. ij 'audi:', 'Israel, inténde' and no Glória. Each kept as printed. Both printings have 'inclína' (accent checked zoomed on re-check).",
+   "resp": {
+    "1": [
+     "Vidi Dóminum sedéntem super sólium excélsum et elevátum: et plena erat omnis terra majestáte ejus:",
+     "Et ea, quæ sub ipso erant, replébant templum.",
+     [
+      "Séraphim stabant super illud: sex alæ uni, et sex alæ álteri."
+     ],
+     [
+      "Et ea, quæ.",
+      false
+     ]
+    ],
+    "2": [
+     "Aspice Dómine de sede sancta tua, et cógita de nobis: inclína Deus meus aurem tuam, et audi:",
+     "Aperi óculos tuos, et vide tribulatiónem nostram.",
+     [
+      "Qui regis Israel, inténde: qui dedúcis velut ovem Joseph."
+     ],
+     [
+      "Aperi.",
+      false
+     ]
+    ],
+    "3": [
+     "Aspice Dómine quia facta est desoláta cívitas plena divítiis: sedet in tristítia dómina géntium:",
+     "Non est qui consolétur eam, nisi tu Deus.",
+     [
+      "Plorans plorávit in nocte, et lácrimæ ejus in maxíllis ejus."
+     ],
+     [
+      "Non est.",
+      "Non est."
+     ]
+    ],
+    "4": [
+     "Super muros tuos Jerúsalem constítui custódes, tota die, et nocte non tacébunt,",
+     "Laudántes nomen Dómini.",
+     [
+      "Prædicábunt pópulis fortitúdinem meam, et annuntiábunt in géntibus glóriam meam."
+     ],
+     [
+      "Laudántes.",
+      false
+     ]
+    ],
+    "5": [
+     "Muro tuo inexpugnábili circumcínge nos Dómine, et armis tuæ poténtiæ prótege nos semper:",
+     "Líbera, Dómine Deus Israel, clamántes ad te.",
+     [
+      "Erue nos in mirabílibus tuis, et da glóriam nómini tuo."
+     ],
+     [
+      "Líbera.",
+      false
+     ]
+    ],
+    "6": [
+     "Sustinúimus pacem, et non venit: quæsívimus bona, et ecce turbátio: cognóvimus Dómine peccáta nostra:",
+     "Non in perpétuum obliviscáris nos.",
+     [
+      "Peccávimus cum pátribus nostris: injúste égimus, iniquitátem fécimus."
+     ],
+     [
+      "Non in perpétuum.",
+      "Non in perpétuum."
+     ]
+    ],
+    "7": [
+     "Angústiæ mihi sunt úndique, et quid éligam, ignóro:",
+     "Mélius est mihi incídere in manus hóminum, quam derelínquere legem Dei mei.",
+     [
+      "Si enim hoc égero, mors mihi est: si autem non égero, non effúgiam manus vestras."
+     ],
+     [
+      "Mélius.",
+      false
+     ]
+    ],
+    "8": [
+     "Misit Dóminus Angelum suum, et conclúsit ora leónum, et non me contaminavérunt:",
+     "Quia coram eo justítia invénta est in me.",
+     [
+      "Misit Deus misericórdiam suam, et veritátem suam: ánimam meam erípuit de médio catulórum leónum."
+     ],
+     [
+      "Quia coram eo.",
+      false
+     ]
+    ],
+    "9": [
+     "Laudábilis pópulus, quem Dóminus exercítuum benedíxit, dicens: Opus mánuum meárum tu es:",
+     "Heréditas mea Israel.",
+     [
+      "Beáta gens, cujus est Dóminus Deus ejus: pópulus eléctus in hereditátem."
+     ],
+     [
+      "Heréditas mea Israel.",
+      "Heréditas mea Israel."
+     ]
+    ]
+   },
+   "resp_ix_alt": [
+    "Honor, virtus, et potéstas, et impérium sit Trinitáti in Unitáte, Unitáti in Trinitáte,",
+    "In perénni sæculórum témpore.",
+    [
+     "Trinitáti lux perénnis, Unitáti sit decus pérpetim."
+    ],
+    [
+     "In perénni sæculórum témpore.",
+     "In perénni sæculórum témpore."
+    ]
+   ],
+   "resp_notes": "℟. j has no Glória printed after the repeat (as in the other Historiæ). 'Aspice' and 'Aperi' are printed without accent on the capital. ℟. iij: the asterisk stands before 'Non est'.",
+   "sundays": {
+    "nov1-0": {
+     "title": "Dominica I. Novembris.",
+     "pages": "v2 pdf 388-389 (book p. 306-307)",
+     "magn_sat": "Vidi Dóminum sedéntem super sólium excélsum: et plena erat omnis terra majestáte ejus: et ea, quæ sub ipso erant, replébant templum.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Ezechiélis Prophétæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Et factum est in trigésimo anno, in quarto, in quinta mensis, cum essem in médio captivórum juxta flúvium Chobar, apérti sunt cæli, et vidi visiónes Dei. In quinta mensis, ipse est annus quintus transmigratiónis regis Jóachin, factum est verbum Dómini ad Ezechiélem fílium Buzi sacerdótem in terra Chaldæórum, secus flumen Chobar: et facta est super eum ibi manus Dómini. Et vidi, et ecce ventus túrbinis veniébat ab aquilóne: et nubes magna, et ignis involvens, et splendor in circúitu ejus: et de médio ejus quasi spécies eléctri, id est de médio ignis.",
+      "2": "Et in médio ejus similitúdo quátuor animálium: et hic aspéctus eórum, similitúdo hóminis in eis. Quátuor fácies uni, et quátuor pennæ uni. Pedes eórum pedes recti, et planta pedis eórum quasi planta pedis vítuli, et scintíllæ quasi aspéctus æris candéntis. Et manus hóminis sub pennis eórum in quátuor pártibus: et fácies, et pennas per quátuor partes habébant. Junctæque erant pennæ eórum altérius ad álterum.",
+      "3": "Non revertebántur cum incéderent: sed unumquódque ante fáciem suam gradiebátur. Similitúdo autem vultus eórum: fácies hóminis, et fácies leónis a dextris ipsórum quátuor: fácies autem bovis a sinístris ipsórum quátuor, et fácies áquilæ désuper ipsórum quátuor. Fácies eórum, et pennæ eórum exténtæ désuper: duæ pennæ singulórum jungebántur, et duæ tegébant córpora eórum: et unumquódque eórum coram fácie sua ambulábat."
+     },
+     "not_ok": [
+      "Lectio j, 'in quinta mensis, cum essem' (v2 pdf 388, right column, first line under the drop cap): the mark after 'mensis' is faint and could be a comma or a full stop. Typed as a comma; needs a look at a clearer copy."
+     ]
+    },
+    "nov2-0": {
+     "title": "Dominica II. Novembris.",
+     "pages": "v2 pdf 393-394 (book p. 311-312)",
+     "magn_sat": "Muro tuo inexpugnábili circumcínge nos Dómine, et armis tuæ poténtiæ prótege nos semper, Deus noster.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. De Ezechiéle Prophéta. Lectio j. Cap. 7.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Et factus est sermo Dómini ad me, dicens: Et tu fili hóminis, hæc dicit Dóminus Deus terræ Israel: Finis venit, venit finis super quátuor plagas terræ. Nunc finis super te, et immíttam furórem meum in te: et judicábo te juxta vias tuas: et ponam contra te omnes abominatiónes tuas. Et non parcet óculus meus super te, et non miserébor: sed vias tuas ponam super te, et abominatiónes tuæ in médio tui erunt: et sciétis quia ego Dóminus. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "2": "Hæc dicit Dóminus Deus: Afflíctio una, afflíctio ecce venit: finis venit, venit finis, evigilávit advérsum te: ecce venit. Venit contrítio super te, qui hábitas in terra: venit tempus, prope est dies occisiónis, et non glóriæ móntium. Nunc de propínquo effúndam iram meam super te, et complébo furórem meum in te: et judicábo te juxta vias tuas, et impónam tibi ómnia scélera tua. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "3": "Et non parcet óculus meus, nec miserébor, sed vias tuas impónam tibi, et abominatiónes tuæ in médio tui erunt: et sciétis quia ego sum Dóminus percútiens. Ecce dies, ecce venit: egréssa est contrítio, flóruit virga, germinávit supérbia: iníquitas surréxit in virga impietátis: non ex eis, et non ex pópulo, neque ex sónitu eórum: et non erit réquies in eis. Venit tempus, appropinquávit dies: qui emit, non lætétur: et qui vendit, non lúgeat: quia ira super omnem pópulum ejus. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis."
+     }
+    }
+   },
+   "rubrics_extra": [
+    "¶ Si mensis Novembris quinque Dominicas habuerit, omnes Lectiones ut signatæ sunt legantur. Si vero quatuor tantum Dominicas habuerit, Lectiones sequentis Dominicæ et Hebdomadæ de Ezechiele dimittantur, et quæ pro tertia Dominica et Hebdomada notatæ sunt, in Dominica et Hebdomada secunda; et quæ pro quarta, in tertia; et quæ pro quinta, in quarta recitentur. (v2 pdf 393, right column, after the Magnificat antiphon of the Saturday before Dominica II. Novembris; 'habuerit,omnes' printed with no space after the comma)"
+   ]
+  },
+  "hist-dan": {
+   "_doc": "Daniel has no Historia of its own: the Sunday responsories, rubric and ℟. ix alternative are those of the Ezechiel Historia 'Vidi Dóminum' (see hist-ezech), which runs until Advent. 'sundays' holds the I-Nocturn lessons and the Saturday Magnificat antiphon. The 'Tu autem.' after each lesson is not copied into the lesson text.",
+   "sundays": {
+    "nov3-0": {
+     "title": "Dominica III. vel II. Novembris.",
+     "pages": "v2 pdf 397-398 (book p. 315-316)",
+     "magn_sat": "Qui cælórum cóntines thronos, et abyssos intuéris, Dómine rex regum, montes pónderas, terram palmo conclúdis: exáudi nos Dómine in gemítibus nostris.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Daniélis Prophétæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Anno tértio regni Jóakim regis Juda, venit Nabuchodónosor rex Babylónis in Jerúsalem, et obsédit eam; et trádidit Dóminus in manu ejus Jóakim regem Juda, et partem vasórum domus Dei: et asportávit ea in terram Sénnaar in domum dei sui, et vasa íntulit in domum thesáuri dei sui. Et ait rex Asphenez præpósito eunuchórum ut introdúceret de fíliis Israel, et de sémine régio et tyrannórum, púeros, in quibus nulla esset mácula, decóros forma, et erudítos omni sapiéntia, cautos sciéntia, et doctos disciplína, et qui possent stare in palátio regis, ut docéret eos lítteras, et linguam Chaldaeórum.",
+      "2": "Et constítuit eis rex annónam per síngulos dies de cibis suis, et de vino unde bibébat ipse, ut enutríti tribus annis, póstea starent in conspéctu regis. Fuérunt ergo inter eos de fíliis Juda, Dániel, Ananías, Mísael, et Azarías. Et impósuit eis præpósitus eunuchórum, nómina: Daniéli, Báltassar: Ananíæ, Sidrach: Misaéli, Misach: et Azaríæ, Abdénago.",
+      "3": "Propósuit autem Dániel in corde suo ne polluerétur de mensa regis, neque de vino potus ejus: et rogávit eunuchórum præpósitum ne contaminarétur. Dedit autem Deus Daniéli grátiam et misericórdiam in conspéctu príncipis eunuchórum. Et ait princeps eunuchórum ad Daniélem: Tímeo ego dóminum meum regem, qui constituit vobis cibum et potum: qui si víderit vultus vestros macilentióres præ céteris adolescéntibus coævis vestris, condemnábitis caput meum regi."
+     },
+     "notes": "Misprints kept as printed: 'Chaldaeórum' with a and e as two letters (Lectio j); 'constituit' without accent in Lectio iij (but 'constítuit' in Lectio ij). Printed 'mácula,decóros' with no space and 'bibébat .ipse' with a stray dot; spacing normalised, the stray dot dropped. 'Mísael' (Lectio ij) is accented on the first syllable as printed. Saturday Vespers prints no ℟, only the Magnificat antiphon (v2 pdf 397)."
+    }
+   },
+   "pages": "v2 pdf 397-398 (book p. 315-316)"
+  },
+  "hist-proph": {
+   "_doc": "The Minor Prophets have no Historia of their own: the Sunday responsories, rubric and ℟. ix alternative are those of the Ezechiel Historia 'Vidi Dóminum' (see hist-ezech), which runs until Advent. 'sundays' holds the I-Nocturn lessons and the Saturday Magnificat antiphon.",
+   "sundays": {
+    "nov4-0": {
+     "title": "Dominica IV. vel III. Novembris.",
+     "pages": "v2 pdf 401-402 (book p. 319-320)",
+     "magn_sat": "Sustinúimus pacem, et non venit Dómine: quæsívimus bona, et ecce turbátio: cognóvimus Dómine peccáta nostra: ne in ætérnum obliviscáris nos, Deus Israel.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Osée Prophétæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Verbum Dómini, quod factum est ad Osée fílium Béeri, in diébus Oziæ, Jóathan, Achaz, Ezechíæ regum Juda, et in diébus Jeróboam fílii Joas regis Israel. Princípium loquéndi Dómino in Osée: et dixit Dóminus ad Osée: Vade, sume tibi uxórem fornicatiónum, et fac tibi fílios fornicatiónum: quia fórnicans fornicábitur terra a Dómino. Et ábiit, et accépit Gomer fíliam Debélaim: et concépit, et péperit ei fílium. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "2": "Et dixit Dóminus ad eum: Voca nomen ejus Jézrahel: quóniam adhuc módicum, et visitábo sánguinem Jézrahel super domum Jehu, et quiéscere fáciam regnum domus Israel. Et in illa die cónteram arcum Israel in valle Jézrahel. Et concépit adhuc, et péperit fíliam. Et dixit ei: Voca nomen ejus Absque misericórdia: quia non addam ultra miseréri dómui Israel, sed oblivióne oblivíscar eórum. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "3": "Et dómui Juda miserébor, et salvábo eos in Dómino Deo suo: et non salvábo eos in arcu, et gládio, et in bello, et in equis, et in equítibus. Et ablactávit eam, quæ erat Absque misericórdia. Et concépit, et péperit fílium. Et dixit: Voca nomen ejus, Non pópulus meus: quia vos non pópulus meus, et ego non ero vester. Et erit númerus filiórum Israel quasi aréna maris, quæ sine mensúra est, et non numerábitur. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis."
+     },
+     "notes": "The Saturday Magnificat antiphon is on v2 pdf 401, left column, after the Saturday lessons from Daniel. Saturday Vespers prints no ℟."
+    },
+    "nov5-0": {
+     "title": "Dominica V. vel IV. Novembris.",
+     "pages": "v2 pdf 405-406 (book p. 323-324)",
+     "magn_sat": "Aspice Dómine, quia facta est desoláta cívitas plena divítiis: sedet in tristítia dómina géntium: non est qui consolétur eam, nisi tu Deus noster.",
+     "lesson_heads": {
+      "1": "In I. Nocturno. Incipit liber Michææ Prophétæ. Lectio j. Cap. 1.",
+      "2": "Lectio ij.",
+      "3": "Lectio iij."
+     },
+     "lessons": {
+      "1": "Verbum Dómini, quod factum est ad Michæam Morasthíten, in diébus Jóathan, Achaz, et Ezechíæ regum Juda: quod vidit super Samáriam, et Jerúsalem. Audíte pópuli omnes, et atténdat terra, et plenitúdo ejus: et sit Dóminus Deus vobis in testem, Dóminus de templo sancto suo. Quia ecce Dóminus egrediétur de loco suo: et descéndet, et calcábit super excélsa terræ. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "2": "Et consuméntur montes subtus eum: et valles scindéntur sicut cera a fácie ignis, et sicut aquæ, quæ decúrrunt in præceps. In scélere Jacob omne istud, et in peccátis domus Israel. Quod scelus Jacob? nonne Samária? et quæ excélsa Judæ? nonne Jerúsalem? Et ponam Samáriam quasi acérvum lápidum in agro cum plantátur vínea: et détraham in vallem lápides ejus, et fundaménta ejus revelábo. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.",
+      "3": "Et ómnia sculptília ejus concidéntur, et omnes mercédes ejus comburéntur igne, et ómnia idóla ejus ponam in perditiónem: quia de mercédibus meretrícis congregáta sunt, et usque ad mercédem meretrícis reverténtur. Super hoc plangam, et ululábo: vadam spoliátus, et nudus: fáciam planctum velut dracónum, et luctum quasi struthiónum. Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis."
+     },
+     "notes": "The Saturday Magnificat antiphon is on v2 pdf 405, left column; 'Dómine,quia' printed with no space after the comma. Saturday Vespers prints no ℟. No Historia for a sixth Sunday of November is printed; the next page after this week (pdf 409) begins the Sunday orations 'Dominica II. post Octavam Trinitatis'."
+    }
+   },
+   "pages": "v2 pdf 401-406 (book p. 319-324)"
+  },
+  "pent57": {
+   "pages": "v2 pdf 254-255 (book p. 172-173)",
+   "title": "Feria Secunda [per Octavam SS. Trinitatis].",
+   "rubrics": [
+    "¶ Per Octavam Trinitatis omittitur Memoria de festo trium Lectionum et de festo habente solam Memoriam.",
+    "¶ Quando vero de Octava Trinitatis agitur dicatur Invitatorium: Deum verum, unum in Trinitáte, * Venite adorémus.",
+    "Ad Benedictus Aña Benedícta sit creátrix.; ad Magnificat Aña Te Deum Patrem., ut in Festo.",
+    "Cetera omnia fiant secundum ordinem, qui in Rubricis generalibus de Octavis Solemnibus notatus est usque ad Vesperas sequentis Feriæ quartæ exclusive, et dicantur sequentes Lectiones.",
+    "¶ Si in hac Feria secunda et sequentibus aliis duabus contigerit fieri Officium de aliquo Sancto non habente Lectiones proprias aut de Communi in primo Nocturno, legantur duæ Lectiones de Feria; et tertia erit prima ex illis quæ habentur in Communi Sanctorum pro primo Nocturno de Scriptura."
+   ],
+   "mat": {
+    "invit": "Deum verum, unum in Trinitáte, * Venite adorémus.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 5.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Leónis Papæ. (Serm. 2. de Pentecoste.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Per manus autem Apostolórum fiébant signa, et prodigia multa in plebe. Et erant unanímiter omnes in pórticu Salomónis. Ceterórum autem nemo audébat se conjúngere illis: sed magnificábat eos pópulus. Magis autem augebátur credéntium in Dómino multitúdo virórum, ac mulíerum, ita ut in platéas ejícerent infírmos, et pónerent in léctulis ac grabátis, ut, veniénte Petro, saltem umbra illíus obumbráret quemquam illórum, et liberaréntur ab infirmitátibus suis.",
+     "2": "Concurrébat autem et multitúdo vicinárum civitátum Jerúsalem, afferéntes ægros, et vexátos a spirítibus immúndis: qui curabántur omnes. Exsúrgens autem princeps sacerdótum, et omnes, qui cum illo erant (quæ est hæresis Sadducæórum), repléti sunt zelo: et injecérunt manus in Apóstolos, et posuérunt eos in custódia pública.",
+     "3": "Cum ad intelligéndam dignitátem summæ Trinitátis, dilectíssimi, áciem mentis inténdimus, nihil divérsum in illa excelléntia cogitémus: quia in nullo ab unitáte sua díscrepat Divinitátis esséntia. Sempitérnum est Patri consempitérni sibi Fílii sui esse Genitórem. Sempitérnum est Fílio intemporáliter a Patre esse progénitum. Sempitérnum quoque est Spirítui sancto Spíritum esse Patris et Fílii: ut nunquam Pater sine Fílio, nunquam Fílius sine Patre, nunquam Pater et Fílius fúerint sine Spíritu sancto: et ómnibus exsisténtiæ grádibus exclúsis, nulla ibi persóna sit antérior, nulla postérior."
+    }
+   },
+   "laud": {
+    "bened": "Benedícta sit creátrix."
+   },
+   "v2": {
+    "magn": "Te Deum Patrem."
+   },
+   "note": "Only what pdf 254-255 print for the octave weekdays: the octave rubrics (printed once before Feria II) and the Matins lessons. Responsories, antiphons and oration are 'ut in Festo' (pent56). The Benedictus and Magnificat antiphons are given only by incipit, as printed. The Matins lessons have no responsories printed here. Drop-cap words Per, Concurrébat, Cum in small capitals, accents as the book prints them elsewhere. The Memoria of the octave at Lauds and Vespers (printed on pdf 254 for days of other offices) is not repeated here. Lectio j: 'prodigia' printed without accent, kept."
+  },
+  "pent58": {
+   "pages": "v2 pdf 255-256 (book p. 173-174)",
+   "title": "Feria Tertia [per Octavam SS. Trinitatis].",
+   "mat": {
+    "invit": "Deum verum, unum in Trinitáte, * Venite adorémus.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 5.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Augustíni Epíscopi. (Lib. 3. de Trinitate.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Ut autem audiérunt hos sermónes magistrátus templi, et príncipes sacerdótum, ambigébant de illis quidnam fíeret. Advéniens autem quidam nuntiávit eis: Quia ecce viri, quos posuístis in cárcerem, sunt in templo stantes, et docéntes pópulum. Tunc ábiit magistrátus cum minístris, et addúxit illos sine vi: timébant enim pópulum ne lapidaréntur.",
+     "2": "Et cum adduxíssent illos, statuérunt in concílio: et interrogávit eos princeps sacerdótum, dicens: Præcipiéndo præcépimus vobis ne docerétis in nómine isto: et ecce repléstis Jerúsalem doctrína vestra: et vultis indúcere super nos sánguinem hóminis istíus. Respóndens autem Petrus, et Apóstoli, dixérunt: Obedíre opórtet Deo magis, quam homínibus.",
+     "3": "Crédimus sanctam Trinitátem, id est Patrem, et Fílium, et Spíritum sanctum unum Deum omnipoténtem, uníus substántiæ, uníus esséntiæ, uníus potestátis, Creatórem ómnium creaturárum, a quo ómnia, per quem ómnia, in quo ómnia. Crédimus Patrem a semetípso, non ab álio: Fílium a Patre génitum, Deum verum de Deo vero, lumen verum de lúmine vero, non tamen duo lúmina, sed unum lumen: Spíritum sanctum a Patre et Fílio æquáliter procedéntem, consubstantiálem, coætérnum Patri et Fílio."
+    }
+   },
+   "laud": {
+    "bened": "Benedícta sit creátrix."
+   },
+   "v2": {
+    "magn": "Te Deum Patrem."
+   },
+   "note": "Only the Matins lessons are printed for this day. Invitatory and the Benedictus and Magnificat antiphons come from the octave rubric printed before Feria II (pdf 254, see pent57); everything else ut in Festo (pent56). 'repléstis' is split over a line as 'replé-stis'.",
+   "not_ok": []
+  },
+  "pent59": {
+   "pages": "v2 pdf 256 (book p. 174)",
+   "title": "Feria Quarta [per Octavam SS. Trinitatis].",
+   "mat": {
+    "invit": "Deum verum, unum in Trinitáte, * Venite adorémus.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 8.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Leónis Papæ. (Serm. 3. de Pentecoste.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Facta est autem in illa die persecútio magna in Ecclésia, quæ erat Jerosólymis, et omnes dispérsi sunt per regiónes Judææ, et Samáriæ præter Apóstolos. Curavérunt autem Stéphanum viri timoráti, et fecérunt planctum magnum super eum. Saulus autem devastábat Ecclésiam per domos intrans, et trahens viros, ac mulíeres, tradébat in custódiam.",
+     "2": "Igitur qui dispérsi erant pertransíbant, evangelizántes verbum Dei. Philíppus autem descéndens in civitátem Samáriæ, prædicábat illis Christum. Intendébant autem turbæ his, quæ a Philíppo dicebántur unanímiter audiéntes, et vidéntes signa quæ faciébat. Multi enim eórum, qui habébant spíritus immúndos, clamántes voce magna, exíbant. Multi autem paralytici, et claudi curáti sunt. Factum est ergo gáudium magnum in illa civitáte.",
+     "3": "Cogitátio de deitáte Trinitátis concépta, nihil per distántiam intélligat, nihil per gradus quærat. At si quid dignum de Deo sénserit, nulli hoc ibi áudeat negáre persónæ. Hanc autem fidem terréna sapiéntia non réperit, nec opínio humána persuásit, sed ipse unigénitus Fílius dócuit, ipse Spíritus sanctus instítuit: de quo nihil est áliter quam de Patre et Fílio sentiéndum: quia licet non sit Pater, non sit Fílius, non tamen est a Patre Filióque divísus."
+    }
+   },
+   "laud": {
+    "bened": "Benedícta sit creátrix."
+   },
+   "v2": {
+    "magn": "Te Deum Patrem."
+   },
+   "rubric_after": "Feria Quinta. Celebratur festum Corporis Christi, cujus Officium editum est a sancto Thoma Aquinate.",
+   "note": "Only the Matins lessons are printed. Invitatory and antiphons from the octave rubric before Feria II (pdf 254, see pent57); everything else ut in Festo (pent56). 'Cogitátio' is printed as a drop cap with small capitals (COGITATIO); written with its usual accent, as the book prints it elsewhere (cogitátio). 'paralytici' is printed without an accent, kept as printed. After this day the book prints the rubric for Feria V (Corpus Christi), kept in rubric_after.",
+   "not_ok": []
+  },
+  "pent61": {
+   "pages": "v2 pdf 270-273 (book p. 188-191)",
+   "title": "Feria Sexta infra Oct. Corp. Christi.",
+   "rubrics": [
+    "¶ De Festis ac Memoriis infra Octavam Corporis Christi faciendis vel omittendis dicitur in Rubricis generalibus § xxiij. numero 1. et § xxiv. numeris 4. et 5.",
+    "PER OCTAVAM CORPORIS CHRISTI. Quando infra Octavam Corporis Christi de ipsa agitur, hoc modo fiat Officium, nisi Dominica fuerit.",
+    "AD MATUTINUM. Invitatorium Christum Regem adorémus. et Hymnus Sacris solémniis. ut in Festo, pag. 176.",
+    "IN NOCTURNO. Psalmus Beátus vir, qui non ábiit. cum octo ceteris ut in Festo, pag. 177. et sequentibus.",
+    "Super novem Psalmos una tantum Antiphona juxta ordinem et numerum dierum infra Octavam hic respective notata.",
+    "Versiculus, tres Lectiones et tria Responsoria ut per Ferias suis locis notatum est.",
+    "Dicatur Canticum Te Deum.",
+    "AD LAUDES. Super Psalmos sola Aña. Sapiéntia ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+    "AD HORAS. Omnia dicantur ut in Festo, pag. 185.",
+    "AD VESPERAS. Psalmus Dixit Dóminus. cum ceteris, super Psalmos Aña Sapiéntia.; Capitulum Dóminus Jesus. et Hymnus Pange lingua., ut in ij. Vesperis Festi, pagg. 185-187.",
+    "Benedictio Deus Pater omnípotens. cum duabus reliquis de secundo Nocturno.",
+    "¶ Feria sexta infra Octavam Corporis Christi in Laudibus et Vesperis, Sabbato autem in Laudibus tantum, fiat Memoria de Octava SS. Trinitatis."
+   ],
+   "per_octavam_nants": {
+    "Prima die infra Octavam": "Fructum salutíferum gustándum dedit Dóminus mortis suæ témpore.",
+    "Secunda die infra Octavam": "A fructu fruménti et vini multiplicáti fidéles in pace Christi requiéscunt.",
+    "Tertia die infra Octavam": "Communióne cálicis, quo Deus ipse súmitur, non vitulórum sánguine, congregávit nos Dóminus.",
+    "Quarta die infra Octavam": "Memor sit Dóminus sacrifícii nostri: et holocáustum nostrum pingue fiat.",
+    "Quinta die infra Octavam": "Parátur nobis mensa Dómini advérsus omnes, qui tríbulant nos."
+   },
+   "oratio": "Deus, qui nobis sub Sacraménto mirábili Passiónis tuæ memóriam reliquísti: tríbue, quæsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári, ut redemptiónis tuæ fructum in nobis júgiter sentiámus. Qui vivis.",
+   "mat": {
+    "invit": "Christum Regem adorémus.",
+    "hymn": "Sacris solémniis juncta sint gáudia",
+    "nvr": [
+     [
+      "Cibávit eos ex ádipe fruménti, allelúia.",
+      "Et de petra, melle saturávit eos, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 9.",
+     "2": "Lectio ij.",
+     "3": "De Sermóne sancti Thomæ Aquinátis. Lectio iij. Opusc. 57."
+    },
+    "lessons": {
+     "1": "In Joppe autem fuit quædam discípula, nómine Tabítha, quæ interpretáta dícitur Dorcas. Hæc erat plena opéribus bonis, et eleemósynis, quas faciébat. Factum est autem in diébus illis, ut infirmáta morerétur. Quam cum lavíssent, posuérunt eam in cenáculo. Cum autem prope esset Lydda ad Joppen, discípuli audiéntes quia Petrus esset in ea, misérunt duos viros ad eum, rogántes: Ne pigritéris veníre usque ad nos. Exsúrgens autem Petrus venit cum illis.",
+     "2": "Et cum advenísset, duxérunt illum in cenáculum: et circumstetérunt illum omnes víduæ flentes, et ostendéntes ei túnicas, et vestes, quas faciébat illis Dorcas. Ejéctis autem ómnibus foras: Petrus ponens génua orávit: et convérsus ad corpus, dixit: Tabítha, surge. At illa apéruit óculos suos: et viso Petro, resédit. Dans autem illi manum, eréxit eam. Et cum vocásset sanctos, et víduas, assignávit eam vivam. Notum autem factum est per univérsam Joppen: et credidérunt multi in Dómino.",
+     "3": "Convénit ítaque devotióni fidélium, solémniter recólere institutiónem tam salutíferi, tamque mirábilis Sacraménti: ut ineffábilem modum divínæ præséntiæ in Sacraménto visíbili venerémur; et laudétur Dei poténtia, quæ in Sacraménto eódem tot mirabília operátur: necnon et de tam salúbri, tamque suávi benefício exsolvántur Deo débitæ gratiárum actiónes. Románus autem Póntifex Urbánus Quartus, hujus Sacraménti devotióne afféctus, pie státuit, præfátæ institutiónis memóriam prima quinta Féria post Octávas Pentecóstes a cunctis fidélibus celebrári."
+    },
+    "resp": {
+     "1": [
+      "Panis, quem ego dabo, caro mea est pro mundi vita. Litigábant ergo Judæi dicéntes:",
+      "Quómodo potest hic nobis dare carnem suam ad manducándum?",
+      [
+       "Locútus est pópulus contra Dóminum: Anima nostra náuseat super cibo isto levíssimo."
+      ],
+      [
+       "Quómodo potest hic.",
+       false
+      ]
+     ],
+     "2": [
+      "Cenántibus illis, accépit Jesus panem, et benedíxit ac fregit, dedítque discípulis suis, et ait:",
+      "Accípite, et comédite: hoc est corpus meum.",
+      [
+       "Dixérunt viri tabernáculi mei: Quis det de cárnibus ejus, ut saturémur?"
+      ],
+      [
+       "Accípite, et comédite.",
+       false
+      ]
+     ],
+     "3": [
+      "Accépit Jesus cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine:",
+      "Hoc fácite in meam commemoratiónem.",
+      [
+       "Memória memor ero, et tabéscet in me ánima mea."
+      ],
+      [
+       "Hoc fácite.",
+       "Hoc fácite."
+      ]
+     ]
+    },
+    "ante_laudes_vr": [
+     "Comédi favum cum melle meo, allelúia.",
+     "Bibi vinum meum cum lacte meo, allelúia."
+    ]
+   },
+   "laud": {
+    "ant": "Sapiéntia ædificávit sibi domum: míscuit vinum, et pósuit mensam, allelúia.",
+    "cap": [
+     "1. Cor. 11.",
+     "Dóminus Jesus, in qua nocte tradebátur, accépit panem, et grátias agens fregit et dixit: Accípite, et manducáte: hoc est corpus meum, quod pro vobis tradétur."
+    ],
+    "hymn": "Verbum supérnum pródiens",
+    "vr": [
+     "Pósuit fines tuos pacem, allelúia.",
+     "Et ádipe fruménti sátiat te, allelúia."
+    ],
+    "bened": "Ego sum panis vivus, qui de cælo descéndi: qui mandúcat ex hoc pane vivet in ætérnum."
+   },
+   "pretiosa": {
+    "head": "AD PRETIOSA. Evangelium. Secúndum Joánnem. Cap. 6.",
+    "text": "In illo témpore: Dixit Jesus turbis Judæórum: Caro mea, vere est cibus: et sanguis meus, vere est potus."
+   },
+   "v2": {
+    "vr": [
+     "Panem de cælo præstitísti eis, allelúia.",
+     "Omne delectaméntum in se habéntem, allelúia."
+    ],
+    "magn": "Memóriam fecit mirabílium suórum miséricors et miserátor Dóminus: escam dedit timéntibus se."
+   },
+   "commem": [
+    {
+     "title": "Ad Memoriam de Octava SS. Trinitatis in Laudibus",
+     "ant": "Benedícta sit creátrix et gubernátrix ómnium, sancta et indivídua Trínitas, et nunc, et semper, et per infiníta sæculórum sæcula.",
+     "vr": [
+      "Sit nomen Dómini benedíctum.",
+      "Ex hoc nunc, et usque in sæculum."
+     ],
+     "oratio": "Omnípotens sempitérne Deus, qui dedísti fámulis tuis in confessióne veræ fídei ætérnæ Trinitátis glóriam agnóscere: et in poténtia majestátis adoráre unitátem; quæsumus ut ejúsdem fídei firmitáte ab ómnibus semper muniámur advérsis. Per."
+    },
+    {
+     "title": "Ad Memoriam de Octava SS. Trinitatis in Vesperis",
+     "ant": "Te Deum Patrem ingénitum, te Fílium unigénitum, te Spíritum sanctum Paráclitum, sanctam et indivíduam Trinitátem toto corde et ore confitémur, laudámus atque benedícimus: tibi glória in sæcula.",
+     "vr": [
+      "Benedicámus Patrem et Fílium cum sancto Spíritu.",
+      "Laudémus et superexaltémus eum in sæcula."
+     ],
+     "oratio_ref": "Oratio Omnípotens sempitérne Deus., ut supra ad Memoriam de Octava SS. Trinitatis in Laudibus."
+    }
+   ],
+   "note": "pdf 270-271 print, before this day, the general block PER OCTAVAM CORPORIS CHRISTI (for every day of the octave that is not Sunday): its rubrics are in 'rubrics', and the five single Matins antiphons, one per day 'juxta ordinem et numerum dierum', are in 'per_octavam_nants' with their printed heads. The book does not say whether Sunday is counted in that numbering, so no antiphon is assigned to a day here. The Lauds, Benedictus ('Ad Benedictus vel ad Memoriam in Laudibus'), oration, Pretiosa Gospel, Vespers V./R. and Magnificat belong to that same block and are copied into this day. Invitatory and Matins hymn are given only by incipit, as printed ('ut in Festo'). Lauds hymn printed in full on pdf 270; same words as 'Verbum supérnum pródiens' in tempora_pasch.json except stanza 3 line 2, printed here 'Carnem dedit et sánguinem' (no comma). Third Tertia-die antiphon printed 'non vitulórum sánguine, congregávit' (comma), whereas the Feast (pent60) has no comma; kept as printed. 'Convénit' and 'Dóminus' (chapter) are drop caps with small capitals, written with their usual accents. Lectio j: 'ad nos' is printed with a stray mark between the words ('ad\\nos'); written 'ad nos'. Resp. j: 'Litigábant ergo Judæi dicéntes' without the comma that the Feast prints. At the Vespers memoria of the Trinity octave the oration is given by reference only, at the top of pdf 273: 'Oratio Omnípotens sempitérne Deus., ut supra ad Memoriam de Octava SS. Trinitatis in Laudibus.' (kept in 'oratio_ref'); the pages are therefore 270-273. Pretiosa Gospel: the book closes it with 'Tu autem Dómine.', not copied into 'text'.",
+   "not_ok": []
+  },
+  "pent62": {
+   "pages": "v2 pdf 273-274 (book p. 191-192)",
+   "title": "Sabbato infra Oct. Corp. Christi.",
+   "rubrics": [
+    "Benedictio Ille nos benedícat. cum duabus reliquis de tertio Nocturno.",
+    "Fiat Memoria de Octava Trinitatis in Laudibus tantum, ut pag. 190.",
+    "In Vesperis nihil fiat de Dominica."
+   ],
+   "mat": {
+    "nvr": [
+     [
+      "Edúcas panem de terra, allelúia.",
+      "Et vinum lætíficet cor hóminis, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 11.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Cyrílli Epíscopi. (Lib. 3. in Joan. cap. 6.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Et illi quidem, qui dispérsi fúerant a tribulatióne, quæ facta fúerat sub Stéphano, perambulavérunt usque Phœnícen, et Cyprum, et Antióchiam, némini loquéntes verbum, nisi solis Judæis. Erant autem quidam ex eis viri Cyprii, et Cyrenæi, qui cum introíssent Antióchiam, loquebántur et ad Græcos, annuntiántes Dóminum Jesum. Et erat manus Dómini cum eis: multúsque númerus credéntium convérsus est ad Dóminum.",
+     "2": "Pervénit autem sermo ad aures ecclésiæ, quæ erat Jerosólymis super istis: et misérunt Bárnabam usque ad Antióchiam. Qui cum pervenísset, et vidísset grátiam Dei, gavísus est: et hortabátur omnes in propósito cordis permanére in Dómino: quia erat vir bonus, et plenus Spíritu sancto, et fide. Et appósita est multa turba Dómino. Proféctus est autem Bárnabas Tarsum, ut quæreret Saulum: quem cum invenísset, perdúxit Antióchiam.",
+     "3": "Sciant ígitur baptizáti hómines, et divínæ grátiæ partícipes facti, si rárius in ecclésiam proficiscántur, et longo témporum spátio propter simulátam religiónem mystice communicáre Christo recúsent, ab ætérna se vita procul depéllere. Quippe recusátio hujúsmodi, quamvis ex religióne proficísci videátur, et, scándalum facit, et láqueos ínstruit. Quare opórtet ómnibus víribus a peccáto mundári, et recte vivéndi jactis fundaméntis, magna cum fidúcia ad suméndam vitam concúrrere. Sed váriae sunt diáboli multiplicésque ad decipiéndum insídiæ. Quare demus óperam modo, ut vínculis ejus abrúptis, et jugo servitútis peccatórum excússo, in timóre Dómini serviámus: et ut carnis voluptáte per continéntiam superáta, ad cæléstem grátiam accedámus."
+    },
+    "resp": {
+     "1": [
+      "Qui mandúcat meam carnem, et bibit meum sánguinem,",
+      "In me manet, et ego in eo.",
+      [
+       "Non est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Deus noster adest nobis."
+      ],
+      [
+       "In me manet, et ego in eo.",
+       false
+      ]
+     ],
+     "2": [
+      "Misit me vivens Pater, et ego vivo propter Patrem:",
+      "Et qui mandúcat me, vivet propter me.",
+      [
+       "Cibávit eum Dóminus pane vitæ, et intelléctus."
+      ],
+      [
+       "Et qui mandúcat me, vivet propter me.",
+       false
+      ]
+     ],
+     "3": [
+      "Unus panis, et unum corpus multi sumus,",
+      "Omnes, qui de uno pane, et de uno cálice Participámus.",
+      [
+       "Parásti in dulcédine tua páuperi Deus: qui habitáre facis unánimes in domo."
+      ],
+      [
+       "Omnes, qui de uno pane.",
+       "Participámus."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 273-274 print for this day only the Matins versicle, the Benediction rubric, the three lessons with their responsories, and the rubrics for the Trinity memoria and for Vespers (kept in 'rubrics'). Everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Drop-cap words Et, Pervénit, Sciant in small capitals, written with the accents the book prints elsewhere ('Pervénit' as in 'pervenísset'). As printed: 'Cyprii' and 'mystice' without accent; 'ínstruit' with an accent; 'váriae' with a and e apart (not æ); Resp. iij 'Participámus' with a capital P.",
+   "not_ok": [
+    "Lectio iij 'et, scándalum facit': there is a small mark like a comma after 'et'; written with the comma. Needs a look at the printed page."
+   ]
+  },
+  "pent64": {
+   "pages": "v2 pdf 278-279 (book p. 196-197)",
+   "title": "Feria Secunda infra Oct. Corp. Christi.",
+   "rubrics": [
+    "Benedictio Benedictióne perpétua. cum duabus reliquis de primo Nocturno."
+   ],
+   "mat": {
+    "nvr": [
+     [
+      "Panem cæli dedit eis, allelúia.",
+      "Panem angelórum manducávit homo, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 13.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Joánnis Chrysóstomi. (Hom. 60. ad populum Antioch.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Erant autem in ecclésia, quæ erat Antióchiæ, prophétæ, et doctóres, in quibus Bárnabas, et Simon, qui vocabátur Niger, et Lúcius Cyrenénsis, et Mánahen, qui erat Heródis Tetrárchæ collactáneus, et Saulus. Ministrántibus autem illis Dómino, et jejunántibus, dixit illis Spiritus sanctus: Segregáte mihi Saulum, et Bárnabam in opus, ad quod assúmpsi eos. Tunc jejunántes, et orántes, imponentésque eis manus, dimisérunt illos.",
+     "2": "Et ipsi quidem missi a Spíritu sancto abiérunt Seleúciam; et inde navigavérunt Cyprum. Et cum veníssent Salamínam, prædicábant verbum Dei in synagógis Judæórum. Habébant autem et Joánnem in ministério. Et cum perambulássent univérsam ínsulam usque Paphum, invenérunt quemdam virum magum pseudoprophétam, Judæum, cui nomen erat Barjésu, qui erat cum procónsule Sérgio Paulo viro prudénte. Hic, accersítis Bárnaba, et Saulo, desiderábat audíre verbum Dei.",
+     "3": "Unicuíque fidélium Christus semetípsum per mystéria commíscet, et quos génuit, per semetípsum enútrit, nec álteri tradit: per hoc tibi rursum persuádens, quod carnem tuam assúmpsit. Ne torpeámus ígitur, tanta digni caritáte, et honóre putáti. Nonne vidétis quanta promptitúdine párvuli papíllas cápiunt, et quanto ímpetu lábia ubéribus infígunt? Accedámus cum tanta nos quoque alacritáte ad hanc mensam: quinímmo cum longe majóri trahámus, tamquam infántes lacténtes, spíritus grátiam; et unus sit nobis dolor hac esca privári."
+    },
+    "resp": {
+     "1": [
+      "Immolábit hædum multitúdo filiórum Israel ad vésperam Paschæ:",
+      "Et edent carnes, et ázymos panes.",
+      [
+       "Pascha nostrum immolátus est Christus: ítaque epulémur in ázymis sinceritátis et veritátis."
+      ],
+      [
+       "Et edent carnes, et ázymos panes.",
+       false
+      ]
+     ],
+     "2": [
+      "Comedétis carnes, et saturabímini pánibus:",
+      "Iste est panis, quem dedit vobis Dóminus ad vescéndum.",
+      [
+       "Non Móyses dedit vobis panem de cælo: sed Pater meus dat vobis panem de cælo verum."
+      ],
+      [
+       "Iste est panis.",
+       false
+      ]
+     ],
+     "3": [
+      "Respéxit Elías ad caput suum subcinerícium panem: qui surgens comédit et bibit,",
+      "Et ambulávit in fortitúdine cibi illíus Usque ad montem Dei.",
+      [
+       "Si quis manducáverit ex hoc pane, vivet in ætérnum."
+      ],
+      [
+       "Et ambulávit.",
+       "Usque ad montem Dei."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 278-279 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Drop-cap words Erant, Et, Unicuíque in small capitals; 'Unicuíque' written with the accent the book prints elsewhere ('unicuíque'). As printed: Lectio j 'Spiritus sanctus' without accent (Lectio ij has 'Spíritu'); Resp. iij 'Usque' with a capital U.",
+   "not_ok": [
+    "Lectio iij 'ad hanc mensam': the n of 'mensam' is broken in the print (shows as two dots); written 'mensam'. Needs a look at the printed page."
+   ]
+  },
+  "pent65": {
+   "pages": "v2 pdf 279-280 (book p. 197-198)",
+   "title": "Feria Tertia infra Oct. Corp. Christi.",
+   "rubrics": [
+    "Benedictio Deus Pater omnípotens. cum duabus reliquis de secundo Nocturno."
+   ],
+   "mat": {
+    "nvr": [
+     [
+      "Cibávit eos ex ádipe fruménti, allelúia.",
+      "Et de petra, melle saturávit eos, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 14.",
+     "2": "Lectio ij.",
+     "3": "Ex Epístola sancti Cypriáni Epíscopi et Mártyris ad Cæcílium. (Lib. 2. Epist. 3. sub init.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Et quidam vir Lystris infírmus pédibus sedébat, claudus ex útero matris suæ, qui nunquam ambuláverat. Hic audívit Paulum loquéntem. Qui intúitus eum, et videns quia fidem habéret ut salvus fíeret, dixit magna voce: Surge super pedes tuos rectus. Et exsilívit, et ambulábat. Turbæ autem cum vidíssent quod fécerat Paulus, levavérunt vocem suam, Lycaónice dicéntes: Dii símiles facti homínibus, descendérunt ad nos. Et vocábant Bárnabam Jovem, Paulum vero Mercúrium: quóniam ipse erat dux verbi.",
+     "2": "Sacérdos quoque Jovis, qui erat ante civitátem, tauros, et corónas ante jánuas áfferens, cum pópulis volébat sacrificáre. Quod ubi audiérunt Apóstoli, Bárnabas et Paulus, conscíssis túnicis suis exsiliérunt in turbas clamántes, et dicéntes: Viri, quid hæc fácitis? et nos mortáles sumus, símiles vobis hómines, annuntiántes vobis ab his vanis convérti ad Deum vivum, qui fecit cælum et terram, et mare et ómnia quæ in eis sunt.",
+     "3": "In sacerdóte Melchísedech sacrifícii Domínici sacraméntum præfigurátum vidémus, secúndum quod Scriptúra divína testátur, et dicit: Et Melchísedech rex Salem prótulit panem, et vinum. Fuit autem sacérdos Dei summi, et benedíxit Abraham. Quod autem Melchísedech typum Christi portáret, declárat in Psalmis Spíritus sanctus, ex persóna Patris ad Fílium dicens: Ante lucíferum génui te: Tu es sacérdos in ætérnum secúndum órdinem Melchísedech. Qui ordo útique hic est de sacrifício illo véniens, et inde descéndens, quod Melchísedech sacérdos Dei summi fuit, quod panem et vinum óbtulit, quod Abraham benedíxit."
+    },
+    "resp": {
+     "1": [
+      "Panis, quem ego dabo, caro mea est pro mundi vita. Litigábant ergo Judæi, dicéntes:",
+      "Quómodo potest hic nobis dare carnem suam ad manducándum?",
+      [
+       "Locútus est pópulus contra Dóminum: Anima nostra náuseat super cibo isto levíssimo."
+      ],
+      [
+       "Quómodo potest hic.",
+       false
+      ]
+     ],
+     "2": [
+      "Cenántibus illis, accépit Jesus panem, et benedíxit ac fregit, dedítque discípulis suis, et ait:",
+      "Accipite, et comédite: hoc est corpus meum.",
+      [
+       "Dixérunt viri tabernáculi mei: Quis det de cárnibus ejus, ut saturémur?"
+      ],
+      [
+       "Accípite, et comédite.",
+       false
+      ]
+     ],
+     "3": [
+      "Accépit Jesus cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine:",
+      "Hoc fácite in meam commemoratiónem.",
+      [
+       "Memória memor ero, et tabéscet in me ánima mea."
+      ],
+      [
+       "Hoc fácite in meam commemoratiónem.",
+       "Hoc fácite in meam commemoratiónem."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 279-280 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. The three responsories are those of pent61, printed again here with small differences kept as printed: Resp. j 'Judæi, dicéntes' with a comma; Resp. iij repeats the whole 'Hoc fácite in meam commemoratiónem.' after the verse and after Glória. Drop-cap words Et, Sacérdos, In in small capitals; 'Sacérdos' written with the accent the book prints elsewhere. As printed: Resp. ij 'Accipite' without accent at the star but 'Accípite' in the repeat. Small raised dots between 'Domínici' and 'sacraméntum' and before Resp. iij are specks and are left out.",
+   "not_ok": []
+  },
+  "pent66": {
+   "pages": "v2 pdf 280-281 (book p. 198-199)",
+   "title": "Feria Quarta infra Oct. Corp. Christi.",
+   "rubrics": [
+    "Benedictio Ille nos benedícat. cum duabus reliquis de tertio Nocturno."
+   ],
+   "mat": {
+    "nvr": [
+     [
+      "Edúcas panem de terra, allelúia.",
+      "Et vinum lætíficet cor hóminis, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 15.",
+     "2": "Lectio ij.",
+     "3": "Ex libro sancti Ambrósii Epíscopi de Sacraméntis. Lectio iij. (Lib. 4. cap. 4.)"
+    },
+    "lessons": {
+     "1": "Surrexérunt autem quidam de hæresi Pharisæórum, qui credidérunt, dicéntes: Quia opórtet circumcídi eos, præcípere quoque serváre legem Móysi. Convenerúntque Apóstoli, et senióres vidére de verbo hoc. Cum autem magna conquisítio fíeret, surgens Petrus dixit ad eos: Viri fratres, vos scitis quóniam ab antíquis diébus Deus in nobis elégit, per os meum audíre gentes verbum Evangélii, et crédere. Et qui novit corda Deus, testimónium perhíbuit, dans illis Spíritum sanctum, sicut et nobis, et nihil discrévit inter nos et illos, fide puríficans corda eórum.",
+     "2": "Nunc ergo quid tentátis Deum, impónere jugum super cervíces discipulórum, quod neque patres nostri, neque nos portáre potúimus? Sed per grátiam Dómini Jesu Christi crédimus salvári, quemádmodum et illi. Tácuit autem omnis multitúdo: et audiébant Bárnabam, et Paulum narrántes quanta Deus fecísset signa, et prodígia in géntibus per eos. Et postquam tacuérunt, respóndit Jacóbus, dicens: Viri fratres, audíte me. Simon narrávit quemádmodum primum Deus visitávit súmere ex géntibus pópulum nómini suo.",
+     "3": "Auctor Sacramentórum quis est, nisi Dóminus Jesus? De cælo ista Sacraménta venérunt: consílium enim omne de cælo est. Vere autem magnum est, et divínum miráculum, quod pópulo pluit Deus manna de cælo: et non laborábat pópulus, et manducábat. Tu forte dicis: Meus panis est usitátus. Sed panis iste, panis est ante verba sacramentórum: ubi accésserit consecrátio, de pane fit caro Christi. Hoc ígitur astruámus. Quómodo potest, qui panis est, corpus esse Christi? Consecratióne. Consecrátio ígitur quibus verbis est, et cujus sermónibus? Dómini Jesu."
+    },
+    "resp": {
+     "1": [
+      "Qui mandúcat meam carnem, et bibit meum sánguinem,",
+      "In me manet, et ego in eo.",
+      [
+       "Non est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Deus noster adest nobis."
+      ],
+      [
+       "In me manet, et ego in eo.",
+       false
+      ]
+     ],
+     "2": [
+      "Misit me vivens Pater, et ego vivo propter Patrem:",
+      "Et qui mandúcat me, vivet propter me.",
+      [
+       "Cibávit eum Dóminus pane vitæ, et intelléctus."
+      ],
+      [
+       "Et qui mandúcat me, vivet propter me.",
+       false
+      ]
+     ],
+     "3": [
+      "Unus panis, et unum corpus multi sumus,",
+      "Omnes, qui de uno pane et de uno cálice Participámus.",
+      [
+       "Parásti in dulcédine tua páuperi Deus: qui habitáre facis unánimes in domo."
+      ],
+      [
+       "Omnes, qui de uno pane.",
+       "Participámus."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 280-281 print for this day only the Matins versicle, the Benediction rubric and the three lessons with their responsories; everything else comes from the block PER OCTAVAM CORPORIS CHRISTI stored in pent61. Versicle and responsories are those of pent62, printed again here. Drop-cap words Surrexérunt, Nunc, Auctor in small capitals; 'Surrexérunt' written with the accent the book prints elsewhere. As printed: Lectio j 'hæresi' without accent; Lectio iij head puts 'Lectio iij.' before '(Lib. 4. cap. 4.)'; Resp. iij 'de uno pane et de uno cálice' without the comma that pent62 prints, and 'Participámus' with a capital P.",
+   "not_ok": []
+  },
+  "pent67": {
+   "pages": "v2 pdf 281-284 (book p. 199-202)",
+   "title": "In Octava Corporis Christi. Solemnissimum.",
+   "v1": {
+    "rubric": "Psalmi, Antiphona super Psalmos, Capitulum et Hymnus ut in secundis Vesperis Festi, pagg. 185-187.",
+    "vr": [
+     "Panem de cælo præstitísti eis, allelúia.",
+     "Omne delectaméntum in se habéntem, allelúia."
+    ],
+    "magn": "O quam suávis est Dómine spíritus tuus, qui, ut dulcédinem tuam in fílios demonstráres, pane suavíssimo de cælo præstito, esuriéntes reples bonis, fastidiosósque dívites dimíttis inánes!"
+   },
+   "oratio": "Deus, qui nobis sub Sacraménto mirábili Passiónis tuæ memóriam reliquísti: tríbue, quæsumus, ita nos Córporis et Sánguinis tui sacra mystéria venerári, ut redemptiónis tuæ fructum in nobis júgiter sentiámus. Qui vivis.",
+   "mat": {
+    "invit": "Christum Regem adorémus dominántem géntibus, * Qui se manducántibus dat spíritus pinguédinem.",
+    "hymn_ref": "Hymnus Sacris solémniis., pag. 176.",
+    "n1_rubric": "Antiphonæ, Psalmi et ℣. ex primo Nocturno Festi, pag. 177.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 15.",
+     "2": "Lectio ij.",
+     "3": "Lectio iij.",
+     "4": "Sermo sancti Augustíni Epíscopi. (Tract. 26. in Joan. post med.) Lectio iv.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 6.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
+    },
+    "lessons": {
+     "1": "Post hæc revértar, et reædificábo tabernáculum David, quod décidit: et díruta ejus reædificábo, et érigam illud: ut requírant céteri hóminum Dóminum, et omnes gentes, super quas invocátum est nomen meum, dicit Dóminus fáciens hæc. Notum a sæculo est Dómino opus suum. Propter quod ego júdico non inquietáre eos, qui ex géntibus convertúntur ad Deum, sed scríbere ad eos ut abstíneant se a contaminatiónibus simulacrórum, et fornicatióne, et suffocátis, et sánguine.",
+     "2": "Móyses enim a tempóribus antíquis habet in síngulis civitátibus qui eum prædicent in synagógis, ubi per omne sábbatum légitur. Tunc plácuit Apóstolis, et senióribus cum omni Ecclésia, elígere viros ex eis, et míttere Antióchiam cum Paulo, et Bárnaba, Judam, qui cognominabátur Bársabas, et Silam viros primos in frátribus, scribéntes per manus eórum: Apóstoli et senióres fratres, his, qui sunt Antióchiæ, et Syriæ, et Cilíciæ frátribus ex Géntibus, salútem. Quóniam audívimus quia quidam ex nobis exeúntes, turbavérunt vos verbis, everténtes ánimas vestras, quibus non mandávimus: plácuit nobis colléctis in unum, elígere viros, et míttere ad vos cum caríssimis nostris Bárnaba, et Paulo, homínibus, qui tradidérunt ánimas suas pro nómine Dómini nostri Jesu Christi.",
+     "3": "Misimus ergo Judam, et Silam, qui et ipsi vobis verbis réferent éadem. Visum est enim Spirítui sancto, et nobis nihil ultra impónere vobis óneris quam hæc necessária: ut abstineátis vos ab immolátis simulacrórum, et sánguine, et suffocáto, et fornicatióne, a quibus custodiéntes vos, bene agétis. Valéte. Illi ergo dimíssi, descendérunt Antióchiam: et congregáta multitúdine tradidérunt epístolam.",
+     "4": "Expónens nobis Apóstolus Paulus hunc panem, Unus panis, inquit, unum corpus multi sumus. O sacraméntum pietátis, o signum unitátis, o vínculum caritátis! Qui vult vívere, habet ubi vivat, habet unde vivat: accédat, credat, incorporétur, ut vivificétur. Non abhórreat a compáge membrórum, non sit putre membrum, quod resecári mereátur: non sit distórtum, de quo erubescátur: sit pulchrum, sit aptum, sit sanum: hæreat córpori, vivat Deo de Deo. Nunc labóret in terra, ut póstea regnet in cælo.",
+     "5": "Hunc ítaque cibum, et potum, societátem vult intélligi córporis, et membrórum suórum, quod est sancta Ecclésia in prædestinátis, et vocátis, et justificátis, et glorificátis sanctis, et fidélibus ejus: quorum primum jam factum est, id est, prædestinátio: secúndum, et tértium, et factum est, et fit, et fiet, id est, vocátio, et justificátio: quartum vero nunc in spe est, in re autem futúrum est, id est, glorificátio.",
+     "6": "Hujus rei Sacraméntum, id est, unitátis córporis et sánguinis Christi, alícubi quotídie, alícubi certis intervállis diérum, in Domínica mensa præparátur, et de mensa Domínica súmitur; quibúsdam ad vitam, quibúsdam ad exítium. Res vero ipsa, cujus et Sacraméntum est, omni hómini ad vitam, nulli ad exítium, quicúmque ejus párticeps fúerit.",
+     "7": "Non sicut manducavérunt patres vestri manna, et mórtui sunt. Quare manducavérunt, et mórtui sunt? Quia quod vidébant, credébant: quod non vidébant, non intelligébant. Ideo patres vestri, quia símiles estis illórum. Nam quantum pértinet, fratres mei, ad mortem istam visíbilem et corporálem, numquid nos non mórimur, qui manducámus panem de cælo descendéntem? Sic sunt mórtui et illi, quemádmodum et nos sumus moritúri, quantum áttinet, ut dixi, ad mortem hujus córporis visíbilem atque carnálem.",
+     "8": "Quantum autem pértinet ad illam mortem, de qua terret Dóminus, quia mórtui sunt patres istórum: manducávit manna et Móyses, manducávit manna et Aaron, manducávit manna et Phínees, manducavérunt ibi multi, qui Dómino placuérunt, et mórtui non sunt. Quare? Quia visíbilem cibum spiritáliter intellexérunt, spiritáliter esuriérunt, spiritáliter gustavérunt, ut spiritáliter satiaréntur. Nam et nos hódie accípimus visíbilem cibum: sed áliud est Sacraméntum, áliud est virtus Sacraménti.",
+     "9": "Quam multi de altári accípiunt, et moriúntur, et accipiéndo moriúntur! Unde dicit Apóstolus: Judícium sibi mandúcat, et bibit. Nonne buccélla Domínica venénum fuit Judæ? Et tamen accépit. Et cum accépit, in eum inimícus intrávit: non quia malum accépit, sed quia bonum male malus accépit. Vidéte ergo fratres: panem cæléstem spiritáliter manducáte, innocéntiam ad altáre apportáte. Peccáta, etsi sunt quotidiána, vel non sint mortífera; ántequam ad altáre accedátis, atténdite quod dicátis: Dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris. Si dimíttis, dimittétur tibi: secúrus accéde, panis est, non venénum."
+    },
+    "resp": {
+     "1": [
+      "Immolábit hædum multitúdo filiórum Israel ad vésperam Paschæ:",
+      "Et edent carnes, et ázymos panes.",
+      [
+       "Pascha nostrum immolátus est Christus: ítaque epulémur in ázymis sinceritátis et veritátis."
+      ],
+      [
+       "Et edent carnes, et ázymos panes.",
+       false
+      ]
+     ],
+     "2": [
+      "Comedétis carnes, et saturabímini pánibus:",
+      "Iste est panis, quem dedit vobis Dóminus ad vescéndum.",
+      [
+       "Non Móyses dedit vobis panem de cælo: sed Pater meus dat vobis panem de cælo verum."
+      ],
+      [
+       "Iste est panis.",
+       false
+      ]
+     ],
+     "3": [
+      "Respéxit Elías ad caput suum subcinerícium panem: qui surgens comédit et bibit.",
+      "Et ambulávit in fortitúdine cibi illíus Usque ad montem Dei.",
+      [
+       "Si quis manducáverit ex hoc pane, vivet in ætérnum."
+      ],
+      [
+       "Et ambulávit.",
+       "Usque ad montem Dei."
+      ]
+     ],
+     "4": [
+      "Panis, quem ego dabo, caro mea est pro mundi vita. Litigábant ergo Judæi, dicéntes:",
+      "Quómodo potest hic nobis dare carnem suam ad manducándum?",
+      [
+       "Locútus est pópulus contra Dóminum: Anima nostra náuseat super cibo isto levíssimo."
+      ],
+      [
+       "Quómodo potest hic.",
+       false
+      ]
+     ],
+     "5": [
+      "Cenántibus illis, accépit Jesus panem, et benedíxit ac fregit, dedítque discípulis suis, et ait:",
+      "Accípite, et comédite: hoc est corpus meum.",
+      [
+       "Dixérunt viri tabernáculi mei: Quis det de cárnibus ejus, ut saturémur?"
+      ],
+      [
+       "Accípite, et comédite.",
+       false
+      ]
+     ],
+     "6": [
+      "Accépit Jesus cálicem, postquam cenávit, dicens: Hic calix novum testaméntum est in meo sánguine:",
+      "Hoc fácite in meam commemoratiónem.",
+      [
+       "Memória memor ero, et tabéscet in me ánima mea."
+      ],
+      [
+       "Hoc fácite in meam commemoratiónem.",
+       "Hoc fácite in meam commemoratiónem."
+      ]
+     ],
+     "7": [
+      "Qui mandúcat meam carnem, et bibit meum sánguinem,",
+      "In me manet, et ego in eo.",
+      [
+       "Non est ália nátio tam grandis, quæ hábeat deos appropinquántes sibi, sicut Deus noster adest nobis."
+      ],
+      [
+       "In me manet, et ego in eo.",
+       false
+      ]
+     ],
+     "8": [
+      "Misit me vivens Pater, et ego vivo propter Patrem:",
+      "Et qui mandúcat me, vivet propter me.",
+      [
+       "Cibávit eum Dóminus pane vitæ, et intelléctus."
+      ],
+      [
+       "Et qui mandúcat me, vivet propter me.",
+       false
+      ]
+     ],
+     "9": [
+      "Unus panis, et unum corpus multi sumus,",
+      "Omnes, qui de uno pane, et de uno cálice Participámus.",
+      [
+       "Parásti in dulcédine tua páuperi Deus: qui habitáre facis unánimes in domo."
+      ],
+      [
+       "Omnes, qui de uno pane.",
+       "Participámus."
+      ]
+     ]
+    },
+    "n2_rubric": "Antiphonæ, Psalmi et ℣. ex secundo Nocturno Festi, pag. 179.",
+    "n3_rubric": "Antiphonæ, Psalmi et ℣. ex tertio Nocturno Festi, pag. 182.",
+    "gospel_7": "In illo témpore: Dixit Jesus turbis Judæórum: Caro mea, vere est cibus: et sanguis meus, vere est potus. Et réliqua.",
+    "homily_head_7": "Homilia sancti Augustíni Epíscopi. (Tr. 26. in Joan. circa med.)",
+    "ante_laudes_vr": [
+     "Comédi favum cum melle meo, alleluia.",
+     "Bibi vinum meum cum lacte meo, allelúia."
+    ]
+   },
+   "note": "pdf 281-284 print the whole Office of the Octave day: I Vespers (only the versicle and Magnificat antiphon proper, the rest from II Vespers of the Feast), the Invitatory, and nine lessons with their responsories; Lauds, Hours and II Vespers as on the Feast. The oration is the one printed after the Magnificat antiphon (same as pent61). Drop-cap words Post, Móyses, Misimus, Expónens, Hunc, Hujus, Non, Quantum, Quam in small capitals; 'Móyses' and 'Expónens' written with the accents the book prints elsewhere; 'Misimus' written without an accent (see not_ok). As printed: Resp. iij ends 'comédit et bibit.' with a full stop before the star (pent64 has a comma); 'Usque' with a capital U; Lectio vij head 'Léctio sancti Evangélii' with an accent on the first word; homily head 'Homilia' without accent; Lectio viij and ix 'spiritáliter'; Resp. ix 'Participámus' with a capital P; Ante Laudes ℣. 'alleluia' without accent but ℟. 'allelúia' with one. Small dots before Lectio ix and near the page edges are specks and are left out.",
+   "not_ok": [
+    "Lectio iij first word: the drop cap 'MISIMUS' is in small capitals, so no accent can be seen. Written 'Misimus'. The only other place in the volume (v2 pdf 976, outside the pages I have) reads 'Mísimus' in the OCR, which I could not check on the image. Needs a decision."
+   ],
+   "laud_rubric": "AD LAUDES, HORAS ET II. VESPERAS. Omnia ut in Festo, servato modo Octavæ diei Solemnissimæ."
+  },
+  "pent40": {
+   "pages": "v1 pdf 629-632 (book p. 543-546)",
+   "title": "Feria Sexta.",
+   "per_octavam": {
+    "memoria_laudes": {
+     "ant": "Rogábo Patrem meum, et álium Paráclitum dabit vobis, allelúia.",
+     "vr": [
+      "A summo cælo egréssio ejus, allelúia.",
+      "Et occúrsus ejus usque ad summum ejus, allelúia."
+     ],
+     "oratio_ref": "Oratio Concéde, quæsumus. ut supra in ij. Vesperis Festi."
+    },
+    "memoria_vesperis": {
+     "ant": "Eúntes in mundum univérsum prædicáte Evangélium omni creatúræ, allelúia: qui credíderit et baptizátus fúerit salvus erit, allelúia: qui vero non credíderit condemnábitur, allelúia.",
+     "vr": [
+      "Eleváta est magnificéntia tua, allelúia.",
+      "Super cælos Deus, allelúia"
+     ],
+     "oratio": "Concéde, quæsumus omnípotens Deus: ut qui hodiérna die Unigénitum tuum Redemptórem nostrum ad cælos ascendisse crédimus, ipsi quoque mente in cæléstibus habitémus. Per eúmdem."
+    },
+    "rubrics": [
+     "¶ Infra Octavam Ascensionis omittitur Memoria de festo trium Lectionum et de festo habente solam Memoriam.",
+     "¶ Si infra Octavam Ascensionis Officium de ipsa Octava celebrari contigerit, hoc modo fiat, nisi Dominica fuerit."
+    ],
+    "mat": {
+     "invit": "Ascéndit Christus in altum, * Allelúia.",
+     "hymn_ref": "Hymnus Ætérne Rex altíssime., pag. 543.",
+     "nocturn_rubric": "IN NOCTURNO. Antiphona super Psalmos, Psalmi, ℣., Lectiones et ℟℟. prout suis locis pro Feria notatum est.",
+     "ante_laudes_vr": [
+      "Ascéndo ad Patrem meum et Patrem vestrum, allelúia.",
+      "Deum meum et Deum vestrum, allelúia."
+     ]
+    },
+    "laud": {
+     "ant": "Viri Galilæi quid aspícitis in cælum? Hic Jesus, qui assúmptus est a vobis in cælum, sic véniet, allelúia.",
+     "rubric": "Super Psalmos sola Aña. Viri Galilæi. Psalmus Dóminus regnávit. cum ceteris, pag. 17. Capitulum Primum quidem sermónem. et Hymnus Tu Christe nostrum gáudium., ut in Festo, pag. 540.",
+     "vr": [
+      "A summo cælo egréssio ejus, allelúia.",
+      "Et occúrsus ejus usque ad summum ejus, allelúia."
+     ],
+     "bened": "Rogábo Patrem meum, et álium Paráclitum dabit vobis, allelúia.",
+     "oratio_ref": "Oratio Concéde, quæsumus., ut supra."
+    },
+    "pretiosa": "Evangelium Recumbéntibus., ut in Festo, pag. 539. ¶ Si tamen in Nocturno lecta fuerit Homilia Dominicalis, legatur ad Pretiósa. Evangelium Cum vénerit Paráclitus., ut in Dominica, pag. 547.",
+    "horas": "Omnia ut in Festo, pag. 541.",
+    "vesp": {
+     "rubric": "Psalmus Dixit Dóminus. cum ceteris, Aña Viri Galilæi., Capitulum Primum quidem. et Hymnus Ætérne Rex., ut in ij. Vesperis Festi, pagg. 541-543.",
+     "vr": [
+      "Eleváta est magnificéntia tua, allelúia.",
+      "Super cælos Deus, allelúia."
+     ],
+     "magn": "Eúntes in mundum univérsum prædicáte Evangélium omni creatúræ, allelúia: qui credíderit et baptizátus fúerit salvus erit, allelúia: qui vero non credíderit condemnábitur, allelúia.",
+     "oratio_ref": "Oratio Concéde, quæsumus., ut supra."
+    }
+   },
+   "mat": {
+    "nant": "Exaltáre Dómine in virtúte tua: cantábimus et psallémus, allelúia.",
+    "psalms": "Psalmus 20. Dómine in virtúte tua., pag. 15.; Psalmus 29. Exaltábo te Dómine., pag. 49.; Psalmus 46. Omnes gentes pláudite., pag. 66.",
+    "nvr": [
+     [
+      "Ascéndit Deus in jubilatióne, allelúia.",
+      "Et Dóminus in voce tubæ, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "Incipit liber Actuum Apostolórum. Lectio j. Act. 1.",
+     "2": "Lectio ij.",
+     "3": "De Sermóne sancti Leónis Papæ. (Serm. 2. de Ascens. Domini.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Primum quidem sermónem feci de ómnibus o Theóphile, quæ cœpit Jesus fácere, et docére usque in diem, qua præcípiens Apóstolis per Spíritum sanctum, quos elégit, assúmptus est: quibus et præbuit seípsum vivum post Passiónem suam in multis arguméntis, per dies quadragínta appárens eis, et loquens de regno Dei. Et convéscens, præcépit eis ab Jerosólymis ne discéderent, sed exspectárent promissiónem Patris, quam audístis (inquit) per os meum: quia Joánnes quidem baptizávit aqua, vos autem baptizabímini Spíritu sancto non post multos hos dies.",
+     "2": "Igitur qui convénerant, interrogábant eum, dicéntes: Dómine si in témpore hoc restítues regnum Israel? Dixit autem eis: Non est vestrum nosse témpora vel moménta, quæ Pater pósuit in sua potestáte: sed accipiétis virtútem superveniéntis Spíritus sancti in vos, et éritis mihi testes in Jerúsalem, et in omni Judæa, et Samária, et usque ad últimum terræ. Et cum hæc dixísset, vidéntibus illis, elevátus est: et nubes suscépit eum ab óculis eórum.",
+     "3": "Sicut in solemnitáte Pascháli Resurréctio Dómini fuit nobis causa lætándi; ita Ascénsio ejus in cælos præséntium nobis est matéria gaudiórum, recoléntibus illam diem et rite venerántibus, qua natúræ nostræ humílitas in Christo super omnem cæli milítiam, super omnes órdines angelórum, et ultra ómnium altitúdinem Potestátum, ad Dei Patris est provécta conséssum. Quo órdine óperum divinórum nos fundáti, nos ædificáti sumus: ut mirabílior fíeret grátia Dei, cum remótis a conspéctu hóminum, quæ mérito reveréntiam sui sentiebántur indícere, fides non defíceret, spes non fluctuáret, cáritas non tepéret."
+    },
+    "resp": {
+     "1": [
+      "Si enim non abíero, Paráclitus non véniet ad vos: si autem abiero, mittam eum ad vos: cum autem vénerit ille, docébit vos omnem veritátem,",
+      "Allelúia.",
+      [
+       "Non enim loquétur a semetípso: sed quæcúmque áudiet loquétur, et quæ ventúra sunt annuntiábit vobis."
+      ],
+      [
+       "Allelúia.",
+       false
+      ]
+     ],
+     "2": [
+      "Ascéndens Christus in altum, allelúia, captívam duxit captivitátem:",
+      "Dedit dona homínibus, allelúia, allelúia.",
+      [
+       "Ascéndit Deus in jubilatióne, et Dóminus in voce tubæ."
+      ],
+      [
+       "Dedit dona.",
+       false
+      ]
+     ],
+     "3": [
+      "Non relínquam vos órphanos, allelúia: vado, et vénio ad vos:",
+      "Et gaudébit cor vestrum, Allelúia, allelúia.",
+      [
+       "Ego rogábo Patrem, et álium Paráclitum dabit vobis."
+      ],
+      [
+       "Et gaudébit.",
+       "Allelúia, allelúia."
+      ]
+     ]
+    }
+   },
+   "note": "The general block PER OCTAVAM ASCENSIONIS (pdf 629 right column foot to pdf 630) is stored here under per_octavam, as the Corpus Christi block is stored in pent61; it serves pent40-pent45 (not the Sunday). pdf 631-632 print for Friday only the Nocturn: antiphon, psalms, versicle, three lessons with responsories. Running head 'FERIA VI. INFRA OCTAVAM ASCENSIONIS.'. As printed: in the Vespers memoria oration the drop cap CONCEDE is in small capitals (written 'Concéde', as the book prints it in the Laudes and Magnificat references) and 'ascendisse' has no accent, whereas the Feast (pdf 629, pent39) prints 'ascendísse'; the memoria ℟. 'Super cælos Deus, allelúia' has no full stop (the full Vespers ℟. has one); the Laudes memoria reference reads 'Concéde, quæsumus. ut supra' with a full stop, the others 'quæsumus., ut supra'. Resp. j: 'abíero' with an accent the first time, 'abiero' without the second time. Lectio j 'fácere, et docére usque' (the Feast's Capitulum has 'fácere et docére, usque'). Lectio iij 'lætándi;' with a semicolon. Drop-cap words Primum, Igitur, Sicut in small capitals; capital initial vowels carry no accent in this book."
+  },
+  "pent41": {
+   "pages": "v1 pdf 632-633 (book p. 546-547)",
+   "title": "Sabbato.",
+   "rubrics": [
+    "In Vesperis nihil fiat de Dominica."
+   ],
+   "mat": {
+    "nant": "Nimis exaltátus es, allelúia, super cælos Deus, allelúia.",
+    "psalms": "Psalmus 96. Dóminus regnávit, exsúltet., pag. 106.; Psalmus 98. Dóminus regnávit, irascántur., pag. 110.; Psalmus 102. Bénedic ánima mea., pag. 112.",
+    "nvr": [
+     [
+      "Ascéndens Christus in altum, allelúia.",
+      "Captívam duxit captivitátem, allelúia."
+     ]
+    ],
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Leónis Papæ. (Serm. 2. de Ascens. Domini.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Et cum compleréntur dies Pentecóstes, erant omnes páriter in eódem loco. Et factus est repénte de cælo sonus, tamquam adveniéntis spíritus veheméntis, et replévit totam domum ubi erant sedéntes. Et apparuérunt illis dispertítæ linguæ tamquam ignis, sedítque supra síngulos eórum. Et repléti sunt omnes Spíritu sancto, et cœpérunt loqui váriis linguis, prout Spíritus sanctus dabat éloqui illis.",
+     "2": "Erant autem in Jerúsalem habitántes Judæi, viri religiósi ex omni natióne, quæ sub cælo est. Facta autem hac voce, convénit multitúdo, et mente confúsa est, quóniam audiébat unusquísque lingua sua illos loquéntes. Stupébant autem omnes, et mirabántur, dicéntes: Nonne ecce omnes isti, qui loquúntur, Galilæi sunt, et quómodo nos audívimus unusquísque linguam nostram, in qua nati sumus?",
+     "3": "Quod Redemptóris nostri conspícuum fuit, in sacraménta transívit: et ut fides excelléntior esset ac fírmior, visióni doctrína succéssit, cujus auctoritátem supérnis illumináta rádiis credéntium corda sequeréntur. Hanc fidem Ascensióne Dómini auctam, et Spíritus sancti múnere roborátam, non víncula, non cárceres, non exsília, non fames, non ignis, non laniátus ferárum, nec exquisíta persequéntium crudelitátibus supplícia terruérunt. Pro hac fide per univérsum mundum non solum viri, sed étiam féminæ, nec tantum impúbes púeri, sed étiam téneræ vírgines usque ad effusiónem sui sánguinis decertárunt."
+    },
+    "resp": {
+     "1": [
+      "Exaltáre Dómine, allelúia,",
+      "In virtúte tua, allelúia.",
+      [
+       "Cantábimus et psallémus."
+      ],
+      [
+       "In virtúte tua, allelúia.",
+       false
+      ]
+     ],
+     "2": [
+      "Ponis nubem ascénsum tuum Dómine,",
+      "Qui ámbulas super pennas ventórum, allelúia.",
+      [
+       "Confessiónem, et decórem induísti: amíctus lúmine sicut vestiménto."
+      ],
+      [
+       "Qui ámbulas.",
+       false
+      ]
+     ],
+     "3": [
+      "Non turbétur cor vestrum: ego vado ad Patrem: et dum assúmptus fúero a vobis, mittam vobis, allelúia, Spíritum veritátis,",
+      "Et gaudébit cor vestrum, Allelúia.",
+      [
+       "Ego rogábo Patrem, et álium Paráclitum dabit vobis."
+      ],
+      [
+       "Et gaudébit.",
+       "Allelúia."
+      ]
+     ]
+    }
+   },
+   "note": "pdf 632-633 print for Saturday only the Nocturn (antiphon, psalms, versicle, three lessons, responsories) and the Vespers rubric; the rest is in the general block stored in pent40. As printed: psalm 96 page number reads 'pag. 1c6.' with a broken 0, written 106; 'Bénedic' with the accent on B; Lectio j 'spíritus' lower case (the wind), then 'Spíritu sancto'; Lectio ij 'natióne' with a faint but present accent; Lectio iij 'Hancfidem' printed without a space, written 'Hanc fidem'. Resp. iij here repeats only one 'Allelúia.' after Glória, while Friday's Resp. iij repeats 'Allelúia, allelúia.'. Drop-cap words Et, Erant, Quod in small capitals."
+  },
+  "pent43": {
+   "pages": "v1 pdf 635 (book p. 549)",
+   "title": "Feria Secunda.",
+   "mat": {
+    "nant": "Dóminus in templo sancto suo, Dóminus in cælo, allelúia.",
+    "psalms_rubric": "Psalmi, ℣. et ℟℟. sicut in die Ascensionis, pag. 538. et pag. 539.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Joánnis Chrysóstomi. (Serm. 2. de Ascens. Domini.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Stans autem Petrus cum Undecim levávit vocem suam, et locútus est eis: Viri Judæi, et qui habitátis Jerúsalem univérsi, hoc vobis notum sit, et áuribus percípite verba mea. Non enim, sicut vos æstimátis, hi ébrii sunt, cum sit hora diéi tértia: sed hoc est, quod dictum est per Prophétam Joel: Et erit in novíssimis diébus (dicit Dóminus), effúndam de Spíritu meo super omnem carnem, et prophetábunt fílii vestri, et fíliæ vestræ, et júvenes vestri visiónes vidébunt, et senióres vestri sómnia somniábunt.",
+     "2": "Et quidem super servos meos, et super ancíllas meas in diébus illis effúndam de Spíritu meo, et prophetábunt: et dabo prodígia in cælo sursum, et signa in terra deórsum, sánguinem, et ignem, et vapórem fumi. Sol convertétur in ténebras, et luna in sánguinem, ántequam véniat dies Dómini magnus, et maniféstus. Et erit: omnis, quicúmque invocáverit nomen Dómini, salvus erit.",
+     "3": "Christus ascéndens in cælum, nostræ natúræ primítias óbtulit Patri, et oblátum donum mirátus est Pater, quod et tanta dígnitas offerébat, et quod offerebátur, nulla mácula fœdabátur. Nam et suis mánibus suscépit oblátum, et suæ sedis fecit esse partícipem; et quod plus est, ad partem suæ déxteræ collocávit. Cognóscimus quis est ille, qui audívit, Sede ad déxteram meam: quæ natúra est, cui Deus dixit, Esto meæ párticeps sedis. Illa natúra est, quæ audívit, Terra es, et in terram ibis."
+    }
+   },
+   "note": "pdf 635 prints for Monday only the Nocturn antiphon, a rubric sending psalms, versicle and responsories to the Feast (pag. 538-539), and the three lessons; the rest is in the general block stored in pent40. Drop-cap words Stans, Et, Christus in small capitals. As printed: 'Undecim' with a capital U."
+  },
+  "pent44": {
+   "pages": "v1 pdf 635-636 (book p. 549-550)",
+   "title": "Feria Tertia.",
+   "mat": {
+    "nant": "Exaltábo te Dómine quóniam suscepísti me, allelúia.",
+    "psalms_rubric": "Psalmi, ℣. et ℟℟. sicut in præcedenti Feria vj. pag. 545.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 2.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Leónis Papæ. (Serm. 1. de Ascens.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Compuncti sunt corde (Judæi) et dixérunt ad Petrum, et ad réliquos Apóstolos: Quid faciémus, viri fratres? Petrus vero ad illos: Pœniténtiam (inquit) ágite, et baptizétur unusquísque vestrum in nómine Jesu Christi in remissiónem peccatórum vestrórum: et accipiétis donum Spíritus sancti. Vobis enim est repromíssio, et fíliis vestris, et ómnibus, qui longe sunt, quoscúmque advocáverit Dóminus Deus noster.",
+     "2": "Aliis étiam verbis plúrimis testificátus est, et exhortabátur eos, dicens: Salvámini a generatióne ista prava. Qui ergo recepérunt sermónem ejus, baptizáti sunt: et appósitæ sunt in die illa ánimæ círciter tria míllia. Erant autem perseverántes in doctrína Apostolórum, et communicatióne fractiónis panis, et oratiónibus. Fiébat autem omni ánimæ timor: multa quoque prodígia, et signa per Apóstolos in Jerúsalem fiébant, et metus erat magnus in univérsis.",
+     "3": "Quia ígitur Christi Ascénsio, nostra provéctio est, et quo præcéssit glória cápitis, eo spes vocátur et córporis: dignis, dilectíssimi, exsultémus gáudiis, et pia gratiárum actióne lætémur. Hódie enim non solum Paradísi possessóres firmáti sumus, sed étiam cælórum in Christo supérna penetrávimus: amplióra adépti per ineffábilem Christi grátiam, quam per diáboli amiserámus invídiam. Nam quos viruléntus inimícus primi habitáculi felicitáte dejécit, eos sibi concorporátos Dei Fílius ad déxteram Patris collocávit."
+    }
+   },
+   "note": "pdf 635-636 print for Tuesday only the Nocturn antiphon, a rubric sending psalms, versicle and responsories to Friday (pag. 545, stored in pent40), and the three lessons. Drop-cap words Compuncti, Aliis, Quia in small capitals; capital initial vowels carry no accent in this book. As printed: 'penetrávimus:amplióra' with no space after the colon (written with a space)."
+  },
+  "pent45": {
+   "pages": "v1 pdf 636-637 (book p. 550-551)",
+   "title": "Feria Quarta.",
+   "mat": {
+    "nant": "Dóminus in Sion, allelúia, magnus et excélsus, allelúia.",
+    "psalms_rubric": "Psalmi, ℣. et ℟℟. sicut in præcedenti Sabbato, pag. 546.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 3.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Joánnis Chrysóstomi. (Serm. 4. de Cruce.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Petrus autem, et Joánnes ascendébant in templum ad horam oratiónis nonam. Et quidam vir, qui erat claudus ex útero matris suæ, bajulabátur: quem ponébant quotídie ad portam templi, quæ dícitur Speciósa, ut péteret eleemósynam ab introeúntibus in templum. Is cum vidísset Petrum, et Joánnem incipiéntes introíre in templum, rogábat ut eleemósynam acciperet. Intuens autem in eum Petrus cum Joánne, dixit: Réspice in nos. At ille intendébat in eos, sperans se áliquid acceptúrum ab eis.",
+     "2": "Petrus autem dixit: Argéntum et aurum non est mihi: quod autem hábeo, hoc tibi do: In nómine Jesu Christi Nazaréni surge, et ámbula. Et apprehénsa manu ejus déxtera. allevávit eum, et prótinus consolidátæ sunt bases ejus, et plantæ. Et exsíliens stetit, et ambulábat: et intrávit cum illis in templum ámbulans, et exsíliens, et laudans Deum.",
+     "3": "Hodiérna die, dilectíssimi fratres, Deo sumus mira reconciliatióne sociáti. Hodiérna die humánum genus cæléstem misericórdiam meruísse cognóscitur. Hódie vetus illud júrgium dissolútum est. Hódie nobis pax miránda donáta est, quæ nunquam sperabátur posse concédi. Nam quæ spes erat, Deum velle humánæ reconciliári natúræ? Non quia crudélis Dóminus; sed quia cóntumax servus. Vis audíre, quod nostro vítio Deus ad commotiónem provocátus est? Delébo, inquit, hóminem, quem feci, a fácie terræ. In tantum enim genus humánum péssime conversabátur, ut ipsius terræ habitatióne carére sperarétur. Sed nos, qui et terra videbámur indígni, hódie eleváti sumus ad cælum, et cælórum transívimus fines, et ipsa sede regáli decorámur."
+    }
+   },
+   "note": "pdf 636-637 print for Wednesday only the Nocturn antiphon, a rubric sending psalms, versicle and responsories to Saturday (pag. 546, stored in pent41), and the three lessons. Drop-cap words Petrus (twice) and HODIERNA in small capitals; 'Hodiérna' written with the accent the book prints in the next sentence. As printed: Lectio ij 'déxtera. allevávit' with a full stop and a small a (kept); 'acciperet' (see not_ok). A raised dot after 'intrávit' in Lectio ij is a speck and is left out.",
+   "not_ok": [
+    "Lectio j 'acciperet': at 600 dpi the mark over the i looks like a round dot, not an accent, so it is written without one. Please confirm on the page (v1 pdf 636, right column)."
+   ]
+  },
+  "pent46": {
+   "pages": "v1 pdf 637-638 (book p. 551-552)",
+   "title": "In Octava Ascensionis. Solemne.",
+   "v1": {
+    "rubric": "Capitulum, Hymnus, ℣. et Antiphona ad Magnificat ut in primis Vesperis Festi, pag. 537."
+   },
+   "oratio": "Concéde, quæsumus omnípotens Deus: ut qui hodiérna die Unigénitum tuum Redemptórem nostrum ad cælos ascendísse crédimus, ipsi quoque mente in cæléstibus habitémus. Per eúmdem.",
+   "mat": {
+    "invit": "Allelúia, Christum Dóminum ascendéntem in cælum * Veníte adorémus, allelúia.",
+    "hymn_ref": "Hymnus Ætérne Rex altíssime., pag. 537.",
+    "n1_rubric": "IN NOCTURNO. Psalmi, Antiphonæ et ℣. ut in Festo, pag. 538. et pag. 539.",
+    "lesson_heads": {
+     "1": "De Actibus Apostolórum. Lectio j. Cap. 4.",
+     "2": "Lectio ij.",
+     "3": "Sermo sancti Augustíni Epíscopi. (Serm. 174. de Tempore.) Lectio iij."
+    },
+    "lessons": {
+     "1": "Loquéntibus (Petro et Joánne) ad pópulum, supervenérunt sacerdótes, et magistrátus templi, et Sadducæi, doléntes quod docérent pópulum, et annuntiárent in Jesu resurrectiónem ex mórtuis: et injecérunt in eos manus, et posuérunt eos in custódiam in crástinum: erat enim jam véspera. Multi autem eórum, qui audierant verbum, credidérunt: et factus est númerus virórum quinque míllia. Factum est autem in crástinum, ut congregaréntur Príncipes eórum, et Senióres, et Scribæ in Jerúsalem. Et Annas Princeps sacerdótum, et Cáiphas, et Joánnes, et Alexánder, et quotquot erant de génere sacerdotáli.",
+     "2": "Et statuéntes eos in médio, interrogábant: In qua virtúte, aut in quo nómine fecístis hoc vos? Tunc replétus Spíritu sancto Petrus, dixit ad eos: Príncipes pópuli, et Senióres audíte: Si nos hódie dijudicámur in benefácto hóminis infírmi, in quo iste salvus factus est, notum sit ómnibus vobis, et omni plebi Israel: quia in nómine Dómini nostri Jesu Christi Nazaréni, quem vos crucifixistis, quem Deus suscitávit a mórtuis, in hoc iste astat coram vobis sanus.",
+     "3": "Hódie, fratres, Dóminus Jesus Christus ascéndit in cælum. Ascéndat cum illo et cor nostrum. Sicut enim ille ascéndit, nec recéssit a nobis: sic et nos cum illo ibi jam sumus; quamvis nondum in córpore nostro factum sit, quod promíttitur nobis. Nam propter unitátem, qua caput nostrum est, et nos corpus ejus, cum ascéndit in cælum, nos ab illo non separámur. In hoc ergo ipsi roborémur: in hoc votis ómnibus æstuémus. Fácile corpus levábitur in alta cælórum, si non premat spíritum sárcina peccatórum."
+    },
+    "resp": {
+     "1": [
+      "Post Passiónem suam per dies quadragínta appárens eis, et loquens de regno Dei, allelúia: et vidéntibus illis elevátus est, allelúia:",
+      "Et nubes suscépit eum ab óculis eórum, allelúia.",
+      [
+       "Et convéscens præcépit eis ab Jerosólymis ne discéderent, sed exspectárent promissiónem Patris."
+      ],
+      [
+       "Et nubes suscépit eum.",
+       false
+      ]
+     ],
+     "2": [
+      "Omnis pulchritúdo Dómini exaltáta est super sídera: spécies ejus in núbibus cæli,",
+      "Et nomen ejus in ætérnum pérmanet, allelúia.",
+      [
+       "A summo cælo egréssio ejus: et occúrsus ejus usque ad summum ejus."
+      ],
+      [
+       "Et nomen ejus.",
+       false
+      ]
+     ],
+     "3": [
+      "Viri Galilæi quid admirámini aspiciéntes in cælum?",
+      "Quemádmodum vidístis eum ascendéntem in cælum, ita véniet, Allelúia, allelúia, allelúia.",
+      [
+       "Cumque intueréntur in cælum eúntem illum, ecce duo viri astitérunt juxta illos in véstibus albis, qui et dixérunt."
+      ],
+      [
+       "Quemádmodum.",
+       "Allelúia, allelúia, allelúia."
+      ]
+     ]
+    },
+    "n3_rubric": "¶ Si Homilia Dominicæ infra Octavam Ascensionis lecta non fuerit, neque Feria sexta subsequenti legi possit, in ipsa die Octava Ascensionis duæ primæ Lectiones de Homilia prædictæ Dominicæ dicantur cum ℟. j. Post Passiónem suam. et ℟. ij. Omnis pulchritúdo., ut pag. 547. notatum est. Tertia vero Lectio sit quæ supra posita est De Sermóne sancti Augustíni Epíscopi, Hódie fratres, Dóminus Jesus Christus. cum ℟. iij. Viri Galilæi., ut supra.",
+    "ante_laudes_vr": [
+     "Ascéndo ad Patrem meum et Patrem vestrum, allelúia.",
+     "Deum meum et Deum vestrum, allelúia."
+    ]
+   },
+   "laud_rubric": "AD LAUDES. Omnia ut in Festo, pag. 540. servato modo diei Octavæ Solemnis.",
+   "pretiosa": {
+    "rubric": "AD PRETIOSA. ¶ Si in Nocturno lecta fuerit Homilia Dominicalis, dicatur sequens Evangelium:",
+    "gospel_head": "Secúndum Joánnem. Cap. 15.",
+    "gospel": "In illo témpore: Dixit Jesus discípulis suis: Cum vénerit Paráclitus, quem ego mittam vobis a Patre, Spíritum veritátis, qui a Patre procédit, ille testimónium perhibébit de me. Tu autem Dómine."
+   },
+   "note": "pdf 637-638 print I Vespers (references to the Feast and the oration), the Invitatory, the Nocturn (psalms from the Feast), three lessons with responsories, a rubric on the Sunday homily, the Ante Laudes versicle, the Lauds rubric and the Pretiosa gospel. pdf 638 ends after the Pretiosa gospel; anything printed for the Hours and Vespers is on pdf 639, outside the pages I have, so this day may continue there. The oration here prints 'ascendísse' with an accent (the Vespers memoria on pdf 630 has 'ascendisse' without). Drop-cap words CONCEDE, LOQUENTIBUS, Et, HODIE, In in small capitals; 'Concéde', 'Loquéntibus' and 'Hódie' written with the accents the book prints elsewhere (the rubric under Resp. iij prints 'Hódie'). As printed: Lectio j 'audierant' and Lectio ij 'crucifixistis' with plain dots over the i, written without accents; 'audíte' has an accent; Resp. iij 'admirámini aspiciéntes' printed without a space (written with one); in Resp. ij the full repeat is 'Et nomen ejus in ætérnum pérmanet, allelúia.'. The rubric 'duæ primæ Lectiones' refers to the Sunday homily (pent42 in tempora_pasch.json)."
+  }
+ },
+ "hymns": {}
+}
