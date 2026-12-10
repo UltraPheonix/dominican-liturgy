@@ -541,5 +541,88 @@
   },
   "note": "Read from the page images (v1 pdf 863-868). Simplex: no II Vespers printed. The oratio is printed at I Vespers ('Per Dóminum.'), Lauds ('Per Dóminum.') and Terce ('Per.'); at Terce 'Da. quæsumus' (full stop, misprint, not used). The memoriae of the Christmas octaves are printed in full at I Vespers and Lauds ('comm_v1', 'comm_laud'): Nativity 'Per eúmdem Christum.', Stephen '... Christum Dóminum nostrum. ℟. Amen.', John 'Per Christum.', Innocents 'Per.' (given as 'Per Dóminum.'). The short responsories at Terce, Sext and None are printed with 'Allelúia, allelúia' (Christmas time). As printed: I Vespers ℣. 'induit' unaccented; Lauds Nativity oratio 'Concede, quæsumus, omnípotens' (commas; I Vespers without); 'Dilectus', 'Nihil', 'Qui', 'Vos', 'Silvester', 'Sub', 'Sabbati', 'Concede', 'Ecclesiam', 'Justus', 'Justum' small capitals; lesson v 'Arii' unaccented; hymn 'Iste Conféssor' with 'Hódie lætus méruit secréta'.",
   "not_ok": []
+ },
+ "S. Hilárii Ep., Conf. et Eccl. Doct.": {
+  "pages": "v1 pdf 899-900 (book pp. 813-814)",
+  "title": "DIE XIV. JANUARII. S. HILARII EPISC. CONF. ET ECCL. DOCT. DUPLEX.",
+  "rubrics": [
+   "AD I. VESPERAS. ¶ Si Dominica non fuerit, Psalmus Dixit Dóminus. cum ceteris, ut in ij. Vesperis Epiphaniæ pag. 257.; super Psalmos Aña. Iste Sanctus., Capitulum Diléctus Deo., ℟. Sancte Hilári., Hymnus Iste Conféssor., pag. 67*; ℣. Amávit eum Dóminus. et ad Magnificat Aña Conféssor Dómini Hilári., pag. 68*.",
+   "Deinde fiat Memoria de Octava die Epiphaniæ per Añam Fontes aquárum., ℣. Reges Tharsis. et Orationem Deus cujus Unigénitus., ut pag. 287.",
+   "¶ Si vero dies Octava Epiphaniæ Dominica fuerit, super Psalmos Epiphaniæ dicetur Aña. Véterem hóminem rénovans Salvátor, venit ad baptísmum: ut natúram, quæ corrúpta erat, per aquam recuperáret, incorruptíbili veste circumamíctans nos. Capitulum et cetera ut supra.",
+   "IN I. NOCTURNO. ¶ Si Dominica non fuerit dicantur Lectiones De Epístola prima beáti Pauli Apóstoli ad Corínthios: Et ego fratres., pag. 287.",
+   "¶ Si vero Dominica fuerit, dicantur Lectiones De Epístola prima ad Corinthios: De iis autem., pag. 295.",
+   "¶ Si festum S. Hilarii transferri contigerit, dicantur in j. Nocturno Lectiones de Scriptura currente.",
+   "IN III. NOCTURNO. Homilia in Evangelium Vos estis sal terræ. de Communi unius Doctoris, pag. 80*."
+  ],
+  "oratio": "Deus, qui pópulo tuo ætérnæ salútis beátum Hilárium minístrum tribuísti: præsta, quæsumus, ut quem doctórem vitæ habúimus in terris, intercessórem habére mereámur in cælis. Per Dóminum.",
+  "v1.ant_if_sunday": "Véterem hóminem rénovans Salvátor, venit ad baptísmum: ut natúram, quæ corrúpta erat, per aquam recuperáret, incorruptíbili veste circumamíctans nos.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. (Ex Fortunato, aliisque prob. Auct. et ex Brev. Rom.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Hilarius in Aquitánia nóbili génere natus, doctrína et eloquéntia excélluit. Qui primum in matrimónio quasi mónachi vitam egit: deínde propter singuláres virtútes Pictavórum Epíscopus creátur: quod munus episcopále sic gessit, ut a fidélibus summam laudem consequerétur. Quo témpore, cum terróribus, bonórum spoliatióne, exsílio, et omni crudelitáte Constántius imperátor Cathólicos vexáret, nisi ad Ariánas partes transírent: Hilárius tamquam firmíssimum murum se Ariánis oppónens, illórum furórem in se concitávit. Itaque multis petítus insídiis, tandem dolo Saturníni Arelaténsis Epíscopi, de synodo Biterrénsi in Phrygiam relegátus est: ubi et mórtuum suscitávit, et libros duódecim scripsit de Trinitáte contra Ariános.",
+   "5": "Quadriennio post, coácto concílio ad Seléuciam Isáuriæ urbem, Hilárius adésse compúlsus est: ac deínde Constantinópolim proféctus, ubi extrémum fídei perículum animadvértit, tribus libéllis públice datis, audiéntiam imperatóris popóscit, ut de fide cum adversáriis coram disputáret. Verum cum Ursácius et Valens Ariáni Epíscopi, quos Hilárius scriptis confutárat, præséntis eruditiónem pertiméscerent: Constántio persuasérunt ut spécie honóris eum in suum episcopátum restitúeret. Tunc Hilárium e prœlio hæreticórum reverténtem, ut inquit sanctus Hierónymus, Galliárum Ecclésia compléxa est: quem ad episcopátum secútus est Martínus, qui póstea Turonénsi præfuit Ecclésiæ: tantúmque illo doctóre profécit, quantum ejus póstea sánctitas declarávit.",
+   "6": "Magna deínceps tranquillitáte Pictavórum Ecclésiam administrávit: Galliámque univérsam addúxit, ut Arianórum impietátem condemnáret. Multos libros scripsit mira eruditióne, quorum perquam studiósum fuísse sanctum Hierónymum constat: qui étiam Hilárium Latínæ eloquéntiæ Rhódanum appéllat. Migrávit in cælum Idibus Januárii, Valentiniáno et Valénte imperatóribus, anno post Christum natum trecentésimo sexagésimo nono. Eum a multis Pátribus et concíliis insígnem Ecclésiæ Doctórem nuncupátum, atque uti talem in áliquot diœcésibus cultum, tandem, instánte synodo Burdigalénsi, Pius Nonus Póntifex Máximus, ex sacrórum Rítuum Congregatiónis consúlto, univérsæ Ecclésiæ Doctórem declarávit et confirmávit, ac ipsíus festo die Missam et Offícium de Doctóribus ab ómnibus recitári jussit."
+  },
+  "note": "Read from the page images. The oratio (printed at I Vespers) ends 'Per.'. Lessons j-iij: Scripture of the day (rubrics). As printed: 'Hilarius', 'Quadriennio', 'Magna' small capitals; lesson iv 'Phrygiam' (no accent on y).",
+  "not_ok": []
+ },
+ "S. Mauri Abbátis": {
+  "pages": "v1 pdf 906 (book p. 820)",
+  "title": "Memoria S. Mauri Abbatis.",
+  "oratio": "Intercessio nos, quæsumus Dómine, beáti Mauri Abbátis comméndet: ut quod nostris méritis non valémus ejus patrocínio assequámur. Per Dóminum.",
+  "note": "Read from the page image. Printed after the Lauds oratio of the Holy Name of Jesus (15 Jan): only the oratio (ends 'Per.'); antiphon and versicle de Communi. 'Intercessio' small capitals. Where else the memoria is made (I Vespers?) is not printed here.",
+  "not_ok": []
+ },
+ "S. Marcélli Papæ et Mart.": {
+  "pages": "v1 pdf 909 (book p. 823)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Marcelli Papæ et Martyris.",
+  "oratio": "Preces pópuli tui, quæsumus Dómine, cleménter exáudi: ut beáti Marcélli Mártyris tui atque Pontíficis méritis adjuvémur, cujus passióne lætámur. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of B. Stephana de Quinzanis (16 Jan): memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Preces' small capitals; 'Martyris' unaccented.",
+  "not_ok": []
+ },
+ "S. Priscæ Virg. et Mart.": {
+  "pages": "v1 pdf 912 (book p. 826)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Priscæ Virginis et Martyris.",
+  "oratio": "Da, quæsumus omnípotens Deus: ut qui beátæ Priscæ Vírginis et Mártyris tuæ natalítia cólimus, et ánnua solemnitáte lætémur, et tantæ fídei proficiámus exémplo. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of the Roman Chair of St Peter (18 Jan), I Vespers; memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). The OCR shows it reprinted at Lauds (pdf 916), not re-checked. 'Da' small capitals; 'Martyris' unaccented.",
+  "not_ok": []
+ },
+ "S. Felícis Presb. et Mart.": {
+  "pages": "v1 pdf 917 (book p. 831)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Felicis Presbyteri et Martyris.",
+  "oratio": "Concede, quæsumus omnípotens Deus: ut ad meliórem vitam Sanctórum tuórum exémpla nos próvocent, quátenus quorum solémnia ágimus étiam actus imitémur. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of B. Andrew of Peschiera (19 Jan): memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Concede' small capitals; 'Martyris' unaccented.",
+  "not_ok": []
+ },
+ "S. Emerentiánæ Virg. et Mart.": {
+  "pages": "v1 pdf 931 (book p. 845)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Emerentianæ Virg. et Mart.",
+  "oratio": "Indulgentiam nobis, quæsumus Dómine, beáta Emerentiána Virgo et Martyr implóret: quæ tibi grata semper éxstitit, et mérito castitátis, et tuæ professióne virtútis. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of S. Raymund (23 Jan), I Vespers; memoria in I Vespers and Lauds; only the oratio (ends 'Per.'); reprinted at Lauds (pdf 936, not re-checked). Same text as S. Bibiana's. 'Indulgentiam' small capitals; 'Martyr' unaccented.",
+  "not_ok": []
+ },
+ "S. Timóthei Ep. et Mart.": {
+  "pages": "v1 pdf 938 (book p. 852)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Timothei E. M.",
+  "oratio": "Lætetur Ecclésia tua Deus, beáti Timóthei Mártyris tui atque Pontíficis confísa suffrágiis: atque ejus précibus gloriósis et devóta permáneat, et secúra consístat. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of B. Marcolinus (24 Jan); memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Lætetur' small capitals.",
+  "not_ok": []
+ },
+ "S. Polycárpi Ep. et Mart.": {
+  "pages": "v1 pdf 946 (book p. 860)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Polycarpi Episcopi et Martyris.",
+  "oratio": "Da, quæsumus omnípotens Deus: ut qui beáti Polycárpi Mártyris tui atque Pontíficis solémnia cólimus, ejus apud te intercessiónibus adjuvémur. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of B. Margaret of Hungary (26 Jan); memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Da' small capitals; 'Martyris' (title) unaccented.",
+  "not_ok": []
+ },
+ "S. Juliáni Ep. et Conf.": {
+  "pages": "v1 pdf 947-948 (book pp. 861-862)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Juliani Episcopi et Confessoris.",
+  "oratio": "Exaudi, quæsumus Dómine, preces nostras, quas in beáti Juliáni Confessóris tui atque Pontíficis solemnitáte deférimus: ut qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólvas peccátis. Per Dóminum.",
+  "note": "Read from the page images. Printed in the Office of S. John Chrysostom (27 Jan); memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Exaudi' small capitals.",
+  "not_ok": []
  }
 }
