@@ -1620,7 +1620,9 @@
    "I Vespers (p. 656): 'Super Psalmos Aña. Assúmpsit Jesus ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'",
    "I Vespers (p. 658): memoria of S. Maria ad Nives (Aña. Solémnitas tua ..., ℣. Ora pro nobis ..., Oratio Supplicationem ...).",
    "Compline (p. 658): 'AD COMPLETORIUM. Ultima Stropha Hymni: Gloria tibi Dómine, Qui apparuísti hódie, Cum Patre et sancto Spíritu, In sempitérna sæcula. Amen.'",
-   "Matins (p. 658): 'Hymnus Quicúmque Christum quæritis., ut in j. Vesperis.'"
+   "Matins (p. 658): 'Hymnus Quicúmque Christum quæritis., ut in j. Vesperis.'",
+   "Lauds (p. 666): 'AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Assúmpit Jesus ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.'",
+   "Lauds (p. 667): '¶ Hæc ultima Stropha Glória tibi Dómine. dicatur etiam in fine Hymnorum ad Horas.'"
   ],
   "common": "apost",
   "psalms": [
@@ -1633,6 +1635,11 @@
     75,
     83,
     86
+   ],
+   [
+    88,
+    96,
+    103
    ]
   ],
   "mat.invit": "Summum Regem glóriæ Christum adorémus: * Et pro dono grátiæ ejus jubilémus.",
@@ -1647,6 +1654,11 @@
     "Illúminans tu mirabíliter a móntibus ætérnis: turbáti sunt omnes insipiéntes corde.",
     "Mélior est dies una in átriis tuis super míllia.",
     "Gloriósa dicta sunt de te, cívitas Dei."
+   ],
+   [
+    "Thabor et Hermon in nómine tuo exsultábunt: tuum bráchium cum poténtia.",
+    "Lux orta est justo, et rectis corde lætítia.",
+    "Confessiónem, et decórem índuit: amíctus lúmine sicut vestiménto."
    ]
   ],
   "mat.nvr": [
@@ -1657,6 +1669,10 @@
    [
     "Glória et honóre coronásti eum, Dómine.",
     "Et constituísti eum super ópera mánuum tuárum."
+   ],
+   [
+    "Magna est glória ejus in salutári tuo.",
+    "Glóriam et magnum decórem impónes super eum."
    ]
   ],
   "lesson_heads": {
@@ -1665,7 +1681,10 @@
    "3": "Lectio iij.",
    "4": "Sermo sancti Leónis Papæ. (Serm. de Transfigur. ante medium.) Lectio iv.",
    "5": "Lectio v.",
-   "6": "Lectio vj."
+   "6": "Lectio vj.",
+   "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 17.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
   },
   "compl": {
    "hymn_dox": [
@@ -1681,7 +1700,10 @@
    "3": "Et hanc vocem nos audívimus de cælo allátam, cum essémus cum ipso in monte sancto. Et habémus firmiórem prophéticum sermónem: cui bene fácitis attendéntes quasi lucérnæ lucénti in caliginóso loco donec dies elucéscat, et lúcifer oriátur in córdibus vestris: hoc primum intelligéntes quod omnis prophetía Scriptúræ própria interpretatióne non fit. Non enim voluntáte humána alláta est aliquándo prophetía: sed Spíritu sancto inspiráti, locúti sunt sancti Dei hómines.",
    "5": "Confirmandis vero Apóstolis, et ad omnem sciéntiam provehéndis, ália quoque in illo miráculo accéssit instrúctio. Móyses enim et Elías, Lex scílicet et Prophétæ, apparuérunt cum Dómino loquéntes: ut veríssime in illa quinque virórum præséntia complerétur quod dictum est: In duóbus vel tribus téstibus stat omne verbum. Quid hoc stabílius, quid firmius verbo, in cujus prædicatióne Véteris et Novi Testaménti cóncinit tuba, et cum evangélica doctrína antiquárum protestatiónum instruménta concúrrunt?",
    "6": "Astipulantur enim sibi ínvicem utriúsque Fœderis páginæ: et quem sub velámine mysteriórum præcedéntia signa promíserant, maniféstum atque perspícuum præséntis glóriæ splendor osténdit. His ergo sacramentórum revelatiónibus Petrus Apóstolus incitátus, mundána spernens, et terréna fastídiens, in æternórum desidérium quodam mentis rapiebátur excéssu: et gáudio totíus visiónis implétus, ibi cum Jesu optábat habitáre, ubi manifésta ejus glória lætabátur.",
-   "4": "Aperit Dóminus coram eléctis téstibus glóriam suam, et commúnem illam cum céteris córporis formam tanto splendóre claríficat, ut et fácies ejus solis fulgóri símilis, et vestítus candóri nívium esset æquális. In qua Transfiguratióne illud quidem principáliter agebátur, ut de córdibus discipulórum crucis scándalum tollerétur: nec conturbáret eórum fidem voluntáriæ humílitas passiónis, quibus reveláta esset abscónditæ excelléntia dignitátis. Sed non minóre providéntia spes sanctæ Ecclésiæ fundabátur, ut totum Christi corpus agnósceret quali esset commutatióne donándum: ut ejus sibi honóris consórtium membra promítterent, qui in cápite præfulsísset."
+   "4": "Aperit Dóminus coram eléctis téstibus glóriam suam, et commúnem illam cum céteris córporis formam tanto splendóre claríficat, ut et fácies ejus solis fulgóri símilis, et vestítus candóri nívium esset æquális. In qua Transfiguratióne illud quidem principáliter agebátur, ut de córdibus discipulórum crucis scándalum tollerétur: nec conturbáret eórum fidem voluntáriæ humílitas passiónis, quibus reveláta esset abscónditæ excelléntia dignitátis. Sed non minóre providéntia spes sanctæ Ecclésiæ fundabátur, ut totum Christi corpus agnósceret quali esset commutatióne donándum: ut ejus sibi honóris consórtium membra promítterent, qui in cápite præfulsísset.",
+   "7": "Quoniam multa de perículis, multa de Passióne sua, multa de morte et de cæde discipulórum locútus est Dóminus: et áspera complúra atque árdua eis injúnxit, et illa quidem in præsénti vita, et jam imminébant, bona vero in spe et exspectatióne erant: ut puta quia servárent ánimam suam, si pérderent eam; quia in glória Patris sui ventúrus sit, et præmia redditúrus: ut visu étiam certióres fáceret, et osténderet quidnam sit illa glória, cum qua ventúrus est, quantum cápere póterant in hac præsénti vita, illis osténdit, eámque détegit, ne aut sua, aut Dómini morte dóleant, et máxime Petrus.",
+   "8": "Et vide quid agit, cum de regno et de gehénna disserúerit. Nam in eo, quod dixit, Qui ínvenit ánimam suam, perdet eam; et quicúmque perdet eam grátia mei, invéniet ipsam: et in eo, quod ait, Reddet unicuíque secúndum ópera sua: et regnum, et gehénnam designávit. Cum ígitur de utrísque disserúerit, regnum quidem, ut óculis cernátur, concédit; gehénnam autem mínime, quóniam rudióribus atque ineptióribus illud necessárium fúisset: sed cum illi probi essent ac perspicáces, satis fuit eos a melióribus confirmári.",
+   "9": "Primos ígitur Apostolórum seórsum assúmpsit. Et addúxit in montem: et transfigurátus est ante eos. Et resplénduit fácies ejus sicut sol: vestiménta vero ejus facta sunt alba sicut nix. Quam ob rem hos accépit? Quia excellentióres céteris vidélicet erant. Et Petrus quidem, quia valde Christum diligébat, idcírco præstábat: Joánnes vero, qui nímium diligebátur, ac Jacóbus a respónso, quod dedit cum fratre interrogátus, dicens, Póssumus hunc cálicem bíbere."
   },
   "resp": {
    "1": [
@@ -1749,9 +1771,70 @@
      "Multo magis.",
      "In glória."
     ]
+   ],
+   "7": [
+    "Vocávit nos Deus vocatióne sua sancta, secúndum grátiam suam, quæ manifestáta est nunc",
+    "Per illuminatiónem Salvatóris nostri Jesu Christi.",
+    [
+     "Qui destrúxit mortem, illuminávit autem vitam in incorruptiónem."
+    ],
+    [
+     "Per illuminatiónem.",
+     false
+    ]
+   ],
+   "8": [
+    "Deus, qui dixit de ténebris lumen splendéscere, illúxit in córdibus nostris",
+    "Ad illuminatiónem sciéntiæ claritátis Dei, in fácie Jesu Christi.",
+    [
+     "Exórtum est in ténebris lumen rectis corde: miséricors, et miserátor, et justus."
+    ],
+    [
+     "Ad illuminatiónem.",
+     false
+    ]
+   ],
+   "9": [
+    "Dum oráret Jesus, facta est spécies vultus ejus áltera, et vestítus ejus albus refúlgens: et duo viri loquebántur cum illo:",
+    "Móyses et Elías, visi In majestáte.",
+    [
+     "Dicébant autem excéssum ejus, quem completúrus erat in Jerúsalem."
+    ],
+    [
+     "Móyses.",
+     "In majestáte."
+    ]
    ]
   },
   "not_ok": [],
-  "note": ""
+  "note": "Ruling 12 (obvious misprint corrected): Lauds antiphon 1 p. 666 prints 'Assúmpit'; written 'Assúmpsit' as in the I Vespers antiphon p. 656 and the Gospel p. 666.",
+  "gospel7": "In illo témpore: Assúmpsit Jesus Petrum, et Jacóbum, et Joánnem fratrem ejus, et duxit illos in montem excélsum seórsum: et transfigurátus est ante eos. Et réliqua.",
+  "homily7": "Homilía sancti Joánnis Chrysóstomi. (Homilia 57. in Matth. in initio.)",
+  "al": [
+   "Emítte lucem tuam et veritátem tuam.",
+   "Ipsa me deduxérunt, et adduxérunt in montem sanctum tuum, et in tabernácula tua."
+  ],
+  "laud.ant": [
+   "Assúmpsit Jesus Petrum, et Jacóbum, et Joánnem fratrem ejus, et addúxit eos in montem excélsum seórsum: et transfigurátus est ante eos.",
+   "Resplénduit fácies ejus sicut sol: vestiménta autem ejus facta sunt alba sicut nix, allelúia.",
+   "Et ecce apparuérunt eis Móyses et Elías loquéntes cum Jesu.",
+   "Respóndens autem Petrus dixit ad Jesum: Dómine, bonum est nos hic esse.",
+   "Adhuc eo loquénte, ecce nubes lúcida obumbrávit eos."
+  ],
+  "laud.cap": [
+   "Philipp. 3.",
+   "Salvatorem exspectámus Dóminum nostrum Jesum Christum: qui reformábit corpus humilitátis nostræ configurátum córpori claritátis suæ."
+  ],
+  "laud.hymn": [
+   "Amor Jesu dulcíssime, / Quando cor nostrum vísitas, / Pellis mentis calíginem, / Et nos reples dulcédine.",
+   "Quam felix est, quem sátias! / Consors patérnæ déxteræ: / Tu veræ lumen pátriæ, / Quod omnem sensum súperat.",
+   "Splendor ætérnæ glóriæ, / Incomprehénsa bónitas, / Amóris tui cópiam / Da nobis per præséntiam.",
+   "Gloria tibi Dómine, / Qui apparuísti hódie, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+  ],
+  "laud.vr": [
+   "Coróna áurea super caput ejus.",
+   "Expréssa signo sanctitátis."
+  ],
+  "laud.bened": "Et ecce vox de nube dicens: Hic est Fílius meus diléctus, in quo mihi bene complácui: ipsum audíte, allelúia."
  }
 }
