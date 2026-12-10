@@ -1155,7 +1155,11 @@
   "oratio": "Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis. Per Dóminum.",
   "rubrics": [
    "I Vespers (p. 646): 'Super Psalmos Aña. Gaude felix parens Hispánia ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'",
-   "I Vespers (p. 646): 'Deinde fiat Memoria S. Stephani Protomartyris: Aña. Hódie Joánnes Póntifex ...'"
+   "I Vespers (p. 646): 'Deinde fiat Memoria S. Stephani Protomartyris: Aña. Hódie Joánnes Póntifex ...'",
+   "Lauds (p. 654): 'AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Adest dies ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.'",
+   "Terce (p. 654): 'Capitulum Quasi stella matutína., ut in Laudibus.'",
+   "II Vespers (p. 654): 'Super Psalmos Aña. Adest dies lætítiæ ... Psalmus Dixit Dóminus. cum ceteris, ut in Communi unius Confessoris, pag. 76*. Capitulum Quasi stella matutína., Hymnus Gaude mater Ecclésia. et ℣. Ora pro nobis., ut in j. Vesperis, pag. 646.'",
+   "II Vespers (p. 655): 'Ad Memoriam S. Mariæ ad Nives Aña. Beatíssimæ Vírginis Maríæ Solemnitátem devotíssime celebrémus ... ℣. Ora pro nobis sancta Dei Génitrix ... Oratio. Supplicationem servórum tuórum ...'"
   ],
   "mat.invit": "Adsunt Domínici læta solémnia: * Laude multíplici plaudat Ecclésia.",
   "mat.hymn": [
@@ -1323,10 +1327,118 @@
      "Jesu bone.",
      false
     ]
+   ],
+   "9": [
+    "O spem miram, quam dedísti mortis hora te fléntibus, dum post mortem promisísti te profutúrum frátribus!",
+    "Imple Pater quod dixísti, nos tuis juvans précibus.",
+    [
+     "Qui tot signis claruísti in ægrórum corpóribus, nobis opem ferens Christi, ægris medére móribus."
+    ],
+    [
+     "Imple Pater quod dixísti.",
+     "Imple Pater quod dixísti."
+    ]
    ]
   },
-  "note": "Ruling 12 (obvious misprint corrected): resp. j verse p. 648 prints 'tam permagníficum. elégit' (full stop before a small letter); written with a comma.",
+  "note": "Ruling 12 (obvious misprint corrected): resp. j verse p. 648 prints 'tam permagníficum. elégit' (full stop before a small letter); written with a comma. The II Vespers psalms are those of the Common of one Confessor (p. 76*), whence 'common': 'conf'. The Little Hours take the Lauds antiphons ('AD LAUDES ET PER HORAS ANTIPHONÆ'). The memoria of St Stephen at I Vespers (p. 646-647) is printed with this feast (Inventio S. Stephani, 3 Aug).",
   "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Et réliqua.",
-  "homily7": "Homilía sancti Augustíni Epíscopi. (Lib. 1. de Serm. Domini in monte c. 16.)"
+  "homily7": "Homilía sancti Augustíni Epíscopi. (Lib. 1. de Serm. Domini in monte c. 16.)",
+  "al": [
+   "Ora pro nobis beáte Pater Domínice.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Adest dies lætítiæ, quo beátus Domínicus aulam cæléstis cúriæ civis intrat magníficus.",
+   "Pauper in pecúlio, dives vita pura, paupertátis prétio cæli tenet jura.",
+   "Scala cælo próminens fratri revelátur, per quam Pater tránsiens sursum ferebátur.",
+   "Linguæ, manus stúdio scalam hanc eréxit, quam Virgo cum Fílio Mater sursum vexit.",
+   "Fulget in choro Vírginum Doctor veritátis, sertum honóris géminum gerens cum beátis."
+  ],
+  "laud.cap": [
+   "Eccli. 50.",
+   "Quasi stella matutína in médio nébulæ, et quasi luna plena in diébus suis, et quasi sol refúlgens, sic iste effúlsit in templo Dei."
+  ],
+  "laud.hymn": [
+   "Hymnum novæ lætítiæ, / Dulci prodúctum cántico, / Noster deprómat hódie / Chorus sancto Domínico.",
+   "Vergente mundi véspere, / Novum sidus exóritur, / Et clausis culpæ cárcere / Præco salútis míttitur.",
+   "Doctrinam evangélicam / Spargens per orbis cárdinem, / Pestem fugat hæréticam / Novum prodúcens Ordinem.",
+   "Hic est fons ille módicus / Crescens in flumen máximum, / Qui mundo jam miríficus / Potum largítur óptimum.",
+   "Trino Deo et símplici / Laus, honor, virtus, glória, / Qui nos prece Domínici / Ducat ad cæli gáudia. Amen."
+  ],
+  "laud.vr": [
+   "Justus germinábit sicut lílium.",
+   "Et florébit in ætérnum ante Dóminum."
+  ],
+  "laud.bened": "Carnis viror, mentis martyrium, mundum replens linguæ præcónium, pauper Christi, post cursus stádium, vitæ tibi mercántur præmium.",
+  "tert": {
+   "cap": "Quasi stella matutína., ut in Laudibus.",
+   "rb": [
+    "Amávit eum Dóminus, et ornávit eum,",
+    "Allelúia, allelúia.",
+    "Stolam glóriæ índuit eum.",
+    "Allelúia.",
+    "Amávit eum Dóminus."
+   ],
+   "vr": [
+    "Justum dedúxit Dóminus per vias rectas.",
+    "Et osténdit illi regnum Dei."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Isa. 59.",
+    "Spiritus meus, qui est in te, et verba mea, quæ pósui in ore tuo, non recédent de ore tuo, et de ore séminis tui, dicit Dóminus, ámodo et usque in sempitérnum."
+   ],
+   "rb": [
+    "Justum dedúxit Dóminus per vias rectas,",
+    "Allelúia, allelúia.",
+    "Et osténdit illi regnum Dei.",
+    "Allelúia.",
+    "Justum dedúxit Dóminus."
+   ],
+   "vr": [
+    "Justus ut palma florébit in domo Dómini.",
+    "Sicut cedrus Líbani multiplicábitur."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Malach. 2.",
+    "Lex veritátis fuit in ore ejus, et iníquitas non est invénta in lábiis ejus: in pace et æquitáte ambulávit mecum, et multos avértit ab iniquitáte."
+   ],
+   "rb": [
+    "Justus ut palma florébit in domo Dómini,",
+    "Allelúia, allelúia.",
+    "Sicut cedrus Líbani multiplicábitur.",
+    "Allelúia.",
+    "Justus ut palma florébit."
+   ],
+   "vr": [
+    "Justus germinábit sicut lílium.",
+    "Et florébit in ætérnum ante Dóminum."
+   ]
+  },
+  "v2.ant": "Adest dies lætítiæ, quo beátus Domínicus aulam cæléstis cúriæ civis intrat magníficus.",
+  "v2.cap": "Quasi stella matutína., ut in j. Vesperis, pag. 646.",
+  "v2.hymn": "Gaude mater Ecclésia., ut in j. Vesperis, pag. 646.",
+  "v2.vr": [
+   "Ora pro nobis beáte Pater Domínice.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v2.magn": "O Lumen Ecclésiæ, Doctor veritátis, Rosa patiéntiæ, Ebur castitátis, aquam sapiéntiæ propinásti gratis: Prædicátor grátiæ nos junge beátis."
+ },
+ "Per Octavam S. P. N. Domínici": {
+  "pages": "v2 pdf 737 R (book p. 655)",
+  "title": "Per Octavam S. P. Dominici.",
+  "laud.bened": "Benedíctus Redémptor ómnium, qui salúti próvidens hóminum mundo dedit sanctum Domínicum.",
+  "laud.vr": [
+   "Justus germinábit sicut lílium.",
+   "Et florébit in ætérnum ante Dóminum."
+  ],
+  "oratio": "Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis. Per Dóminum.",
+  "rubrics": [
+   "'Ad Memoriam in Laudibus Aña. Benedíctus Redémptor ómnium ... ℣. Justus germinábit sicut lílium. ℟. Et florébit in ætérnum ante Dóminum. (Si de aliquo Confessore fiat Officium, ad Memoriam de Octava S. P. Dominici in Laudibus dicatur ℣. Justus ut palma florébit in domo Dómini. ℟. Sicut cedrus Líbani multiplicábitur.) Oratio. Deus, qui Ecclésiam tuam ...' (p. 655)"
+  ],
+  "note": "Memoria of the octave of St Dominic at Lauds; the Vespers memoria is on the following page (not yet read)."
  }
 }
