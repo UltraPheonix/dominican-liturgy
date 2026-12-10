@@ -2281,5 +2281,32 @@
   },
   "note": "Read from the page images. The oratio (printed at the head, ends 'Per.') is in h00.json; checked against the page: identical. Rubrics: 'IN I. NOCTURNO. Lectiones Existimo. de Communi unius Martyris non Pontificis, pag. 49*.'; 'IN III. NOCTURNO. Homilia in Evangelium Nisi granum fruménti. de Communi unius Martyris non Pontificis, pag. 50*.' As printed: 'Petrus', 'Orationi', 'His' small capitals; lesson v 'Itaque' unaccented; lesson vj 'martyrii' (no accent on y); 'fruménti.de' printed without a space in the rubric.",
   "not_ok": []
+ },
+ "S. Theodóri Mart.": {
+  "pages": "v2 pdf 1041 (book p. 959); again pdf 1049 (book p. 967)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Theodori Martyris.",
+  "oratio": "Deus, qui nos beáti Theodóri Mártyris tui confessióne gloriósa circumdas et prótegis: præsta nobis ex ejus imitatióne proficere, et oratióne fulcíri. Per Dóminum.",
+  "note": "Read from the page image (pdf 1041). Printed inside the Office of All Saints of the Order (9 Nov; that Office is done by another helper): 'In j. Vesperis et Laudibus Memoria S. Theodori Martyris. Oratio.' Only the oratio is printed (ends 'Per.'); antiphon and versicle de Communi. The Lauds memoria is reprinted on pdf 1049 ('Ad Memoriam S. Theodori Martyris. Oratio.'), not re-checked. As printed: 'Deus' small capitals; 'proficere' unaccented.",
+  "not_ok": []
+ },
+ "SS. Quátuor Coronatórum MM.": {
+  "pages": "v2 pdf 1050-1051 (book pp. 968-969)",
+  "title": "DIE X. NOVEMBRIS. SS. QUATUOR CORONATORUM MARTYRUM. TRES LECTIONES.",
+  "lesson_heads": {
+   "3": "IN NOCTURNO. (Ex Actis et Romano Breviar.) Lectio iij."
+  },
+  "lessons": {
+   "3": "Severus, Severiánus, Carpóphorus et Victorínus fratres, in persecutióne Diocletiáni deórum cultum líbere detestántes, plumbátis cæsi, in verbéribus vitam pro Christi nómine profudérunt. Quorum córpora cánibus objécta, cum ab illis intácta diu fuíssent, subláta a Christiánis, via Lavicána, tértio ab Urbe lápide, in arenária sepeliúntur prope sepúlcrum sanctórum Mártyrum Cláudii, Nicóstrati, Symphoriáni, Castórii et Simplícii: qui eódem imperatóre passi erant, quod cum essent summi sculptóres, nullo modo addúci potúerant ut idolórum státuas fácerent; et ad solis simulácrum ducti ut illud veneraréntur, nunquam commissúros se dixérunt ut adorárent ópera mánuum hóminum. Quam ob rem in cárcerem conjécti, cum ibi multos dies in eódem propósito perstitíssent, primum scorpiónibus cæsi, deínde vivi plúmbeis lóculis inclúsi, in flumen dejécti sunt."
+  },
+  "note": "Read from the page images. The oratio 'Præsta, quæsumus omnípotens Deus: ut qui gloriósos Mártyres...' (ends 'Per.') is in h00.json; checked against the page: identical. Only lesson iij is printed. As printed: 'Præsta', 'Severus' small capitals. Rubric printed just before (end of II Vespers of All Saints of the Order, p. 968): '¶ Crastina die, nisi sit impedita, celebretur Anniversarium Fratrum et Sororum defunctorum Ordinis nostri (quod primum diei proxime sequenti post festum S. Dionysii, et postmodum diei xvij. Octobris adscriptum fuerat) eo modo quo alia Anniversaria Ordinis per annum celebrantur.'",
+  "not_ok": []
+ },
+ "Anniversárium Ómnium Fratrum et Sorórum defunctórum Ordinis nostri": {
+  "pages": "v2 pdf 1050 (book p. 968)",
+  "rubrics": [
+   "¶ Crastina die, nisi sit impedita, celebretur Anniversarium Fratrum et Sororum defunctorum Ordinis nostri (quod primum diei proxime sequenti post festum S. Dionysii, et postmodum diei xvij. Octobris adscriptum fuerat) eo modo quo alia Anniversaria Ordinis per annum celebrantur."
+  ],
+  "note": "Read from the page image. No Office is printed for the Anniversary here: only this rubric, at the end of the II Vespers of All Saints of the Order (9 Nov). The Office is that of the Dead as for the other Anniversaries of the Order.",
+  "not_ok": []
  }
 }
