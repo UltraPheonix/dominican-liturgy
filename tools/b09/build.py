@@ -809,13 +809,16 @@ def effective_calendar():
     while d <= TO + datetime.timedelta(days=1):
         s, wk, n, prop = season(d); w = (d.weekday() + 1) % 7
         ents = [dict(c) for c in CAL.get(d.strftime('%m-%d'), [])]
+        if s not in ('nat', 'tri'): ents = mov_ents9(d, ents, pending)      # the movable feasts (p. xx)
         main_ = ents[0] if ents else None
         if main_ and RV.get(main_['rank'] or '', 0) >= 3 and main_['rank'] != 'Solemnis' and s not in ('nat',) and (hard_proper(d) or (not prop and not celebrable(d, s, w, RV[main_['rank']]))):
             pending.append(dict(main_, title=main_['title'] + ' (translatum)')); ents = ents[1:]
             # no Memoria of it on its own day: § XXIV n. 15 (pdf 59) 'Festa Duplicia, et supra, non habent tempus determinatum suæ
             # translationis' (a Memoria on the day only under n. 17, when no free day is left in the year); Ordo 1913, 21 Jan: S. Agnes
             # impeded by the Oratio D. N. J. C., no Memoria of her ('V. de sequ. m. praec.')
-        free = not hard_proper(d) and (not ents or RV.get(ents[0]['rank'] or '', 0) < 3)
+        # § XXIV n. 2 (vol. 1 pdf 57): impeded feasts are transferred 'in Ferias non impeditas festo Simplici, et supra'
+        # (a Simplex that the day does not admit, e.g. in Lent, does not impede it; Sundays are not 'Feriæ')
+        free = not hard_proper(d) and w != 0 and not any(c['rank'] in ('Simplex', 'Duplex', 'Totum Duplex', 'Solemnis') and (prop or celebrable(d, s, w, RV[c['rank']])) for c in ents)
         if pending and free and (prop or celebrable(d, s, w, 3)):
             pending.sort(key=lambda c: (-RV.get(c['rank'] or '', 0), 0 if re.search(r'Dómini|B\. M', c['title']) else 1)); ents.insert(0, pending.pop(0))
         ents = vot_entries9(d, oct_entries9(d, ents))     # the days within Octaves (§ XVIII-XXII) and the weekday votive Offices (§ XVII)
@@ -928,6 +931,7 @@ def common_of(t):
     return None
 def feast_common(d, t):
     """the Common of a calendar entry; an octave day takes the Common of its feast"""
+    if re.sub(r'\s*\(translatum\)', '', t) in MOVT9: return None      # the movable feasts print their own Office (not yet read): no Common in its place
     m = re.match(r'(?:Dies )?Octava (.+)$', t)
     if m:
         key = nb(m.group(1))[:12]
@@ -2950,12 +2954,13 @@ def sunmem9(dsun, where):
 # Virginis, beatæ Mariæ de Monte Carmelo, et beatæ Mariæ de Mercede, si concurrerint cum festis Apostolorum, aut Sanctorum Ordinis
 # nostri'; n. 5-6 (pdf 60-61): the Apostles and the Saints of the Order (not their Translations or Commemorations, nor the Beati)
 # have both Vespers against any ordinary Totum Duplex; the Saints of the Order yield to the Apostles and to the feasts of n. 4.
-XN4_9 = re.compile(r'Epiphan|Ascénsio|Trinitát|Córporis Christi|Concéptio immaculáta|Purificátio|Annuntiátio|Assúmptio|Rosárii|^S\. Thomæ Aquinátis|^S\. Joseph Conf\. Sponsi|^S\. Domínici|^Festívitas Ómnium Sanctórum$')
+XN4_9 = re.compile(r'Epiphan|Ascénsio|Trinitát|Córporis Christi|Concéptio immaculáta|Purificátio|Annuntiátio|Assúmptio|Rosárii|Rosarii|^S\. Thomæ Aquinátis|^S\. Joseph Conf\. Sponsi|^S\. Domínici|^Festívitas Ómnium Sanctórum$')
 XLOW9 = re.compile(r'purissimi Cordis|puríssimi Cordis|Monte Carmélo|Mercéde', re.I)
 def xlevel9(t):
     t = re.sub(r'\s*\(translatum\)', '', t)
+    if t.startswith('Patrocinium S. Joseph'): return 0       # not a feast of Our Lady (her name is in the title)
     if XN4_9.search(t): return 3
-    if re.search(r'B\. Maríæ|Beátæ Maríæ|B\. M\. V|Domus Lauretánæ', t) and not re.match(r'^(S|SS|B|BB)\. ', t): return 0.9 if XLOW9.search(t) else 3   # Joseph 10 Dec 2026: the Translation of the Holy House of Loreto is a feast of Our Lady (n. 8)
+    if re.search(r'B\. Maríæ|B\. Mariæ|Beátæ Maríæ|B\. M\. V|Domus Lauretánæ', t) and not re.match(r'^(S|SS|B|BB)\. ', t): return 0.9 if XLOW9.search(t) else 3   # Joseph 10 Dec 2026: the Translation of the Holy House of Loreto is a feast of Our Lady (n. 8)
     # Joseph 10 Dec 2026 (ruling 8): n. 5 'festa Apostolorum' include the Conversion and the Commemoration of St Paul, and the
     # Saints of the Order the Stigmata of St Francis; NOT the Chair of St Peter
     if re.match(r'^(Convérsio S\. Pauli|Commemorátio S\. Pauli)', t): return 2
@@ -3132,7 +3137,7 @@ for _l in open(os.path.join(HERE, 'calendar1909.txt'), encoding='utf-8'):
     if len(_p) >= 3 and not _l.startswith('#') and _p[1].startswith('Octava') and _p[2] == 'Solemnis': SOLOCT9.append(_p[0])
 def in_solemn_oct9(d):
     """within a solemn Octave of the Sanctorale (the whole Office of the Octave is said)"""
-    for md in SOLOCT9:
+    for md in SOLOCT9 + [(O['bd'] + datetime.timedelta(days=7)).strftime('%m-%d') for O in MOVOCT9(d.year)]:
         o = datetime.date(d.year, int(md[:2]), int(md[3:]))
         if o - datetime.timedelta(days=7) < d < o: return True
     return False
@@ -3288,6 +3293,66 @@ def satbvm9(d, s, w, H):
         out[hour] = rows
     return out
 
+# ======================= Movable feasts (vol. 1 pdf 24, book p. xx 'FESTA MOBILIA QUÆ ABSUNT A CALENDARIO'; the Rosary: calendar,
+# vol. 1 pdf 35 'Dominica in calendis vel prima post calendas Octobris. Festivitas SS. Rosarii B. Mariæ Virg. Totum Duplex cum Octava
+# Solemni.') ======================= titles as printed on p. xx; ranks: Totum Duplex (the Offices' headings, e.g. p. 581 'TOTUM DUPLEX',
+# p. 677; Ordo 1913: 28 Jan, 14 Feb, 21 Feb, 11 Mar, 14 Mar, 13 Apr, 30 May; Ordo 1916: Translatio S. Catharinæ 'T. D.'). Their
+# Offices are not yet read by eye: they take the day with the psalter 'intérim' and their prayer where read (no Common stands in).
+# Ruling still open: the Dedication of the Church (p. 11*) is the house's own date (question for Joseph).
+def mov9(y):
+    """{date: [entry]} of the movable feasts of year y"""
+    E_ = easter(y); D = lambda n: E_ + datetime.timedelta(days=n); out = {}
+    def put(d, t, rk='Totum Duplex'): out.setdefault(d, []).append(dict(title=t, rank=rk, _mov=True))
+    put(D(-61), 'Oratio D. N. J. C. in Monte Oliveti')                    # Feria iij. post Dom. Septuag.
+    put(D(-54), 'Commemoratio Passionis D. N. J. C.')                     # Feria iij. post Dom. Sexag.
+    put(D(-52), 'Translatio S. Catharinæ Senensis V. O. P.')              # Feria v. post Dom. Sexag.
+    put(D(-37), 'SS. Lanceæ et Clavorum D. N. J. C.')                     # Feria vj. post Dom. j. Quadrag.
+    put(D(-30), 'SS. Sindonis D. N. J. C.')                               # Feria vj. post Dom. ij. Quadrag.
+    put(D(-23), 'SS. Quinque Vulnerum D. N. J. C.')                       # Feria vj. post Dom. iij. Quadrag.
+    put(D(-16), 'Pretiosissimi Sanguinis D. N. J. C.')                    # Feria vj. post Dom. iv. Quadrag.
+    # § XXIV n. 2 (vol. 1 pdf 56-57): 'festum Compassionis B. Mariæ celebrandum est Feria sexta post Dominicam Passionis; nec propter aliud
+    # festum est transferendum, nisi festum S. Joseph, vel Annuntiationis, aut alicujus Sancti nostri Ordinis occurrerit in illa Feria; et
+    # tunc festum Compassionis transferatur in Sabbatum subsequens. Si tamen in dicto Sabbato aliquod festum occurrerit, illud transferatur
+    # post Octavam Paschæ' (the feast of the Saturday is moved by effective_calendar, impeded by the Compassion)
+    cf = D(-9)
+    if any(re.match(r'S\. Joseph Conf|Annuntiátio', c['title']) or re.search(r'O\.P\.', c['title']) for c in CAL.get(cf.strftime('%m-%d'), []) if RV.get(c['rank'] or '', 0) >= 1): cf = D(-8)
+    put(cf, 'Compassio B. Mariæ')
+    put(D(21), 'Patrocinium S. Joseph Confessoris Sponsi B. Mariæ Virginis')   # Dominica ij. post Octavam Paschæ (p. 677)
+    # § XXIV n. 4 (pdf 57): '... usque ad Feriam sextam post Octavam Corporis Christi inclusive, qua Feria celebratur festum SS. Cordis Jesu'
+    put(D(68), 'Festum SS. Cordis Jesu')
+    put(D(70), 'Purissimi Cordis B. Mariæ V.')                            # Dominica j. post Oct. Trinitatis
+    r = datetime.date(y, 10, 1); r += datetime.timedelta(days=(6 - r.weekday()) % 7)
+    put(r, 'Festivitas SS. Rosarii B. Mariæ Virg.')
+    put(r + datetime.timedelta(days=7), 'Octava SS. Rosarii B. Mariæ Virg.', 'Solemnis')
+    return out
+MOVT9 = set()
+for _y in (2025, 2026, 2027, 2028):
+    for _v in mov9(_y).values(): MOVT9 |= {c['title'] for c in _v}
+def MOVOCT9(y):
+    r = datetime.date(y, 10, 1); r += datetime.timedelta(days=(6 - r.weekday()) % 7)
+    return [dict(title='Octava SS. Rosarii B. Mariæ Virg.', gen='SS. Rosarii B. Mariæ Virg.', kind='sol', base='Festivitas SS. Rosarii B. Mariæ Virg.', brank='Totum Duplex', bmd=r.strftime('%m-%d'), bd=r)]
+_MOV9 = {}
+def mov_ents9(d, ents, pending):
+    """put the movable feast of d first; a Duplex or Totum Duplex of the day it impedes is transferred ('(translatum)', as impeded feasts
+    are); a lesser feast gives a Memoria. The Lent feasts of the Passion stand 'nisi occurrente Officio potioris ritus' (§ XXIV n. 2): a
+    privileged feast of the day (xlevel9 >= 1: n. 4-8 of § XXV) keeps it and the movable one is transferred"""
+    if d.year not in _MOV9: _MOV9[d.year] = mov9(d.year)
+    mv = _MOV9[d.year].get(d)
+    if not mv: return ents
+    for m in mv:
+        top = ents[0] if ents else None
+        if m['rank'] == 'Solemnis':     # § XXII n. 2 (pdf 55): 'Festa Simplicia, et Duplicia, quæ eveniunt in die Octava Solemni, transferantur; Tota Duplicia vero celebrentur'
+            if top and top['rank'] == 'Totum Duplex': ents = ents[:1] + [m] + ents[1:]; continue
+            moved = [c for c in ents if c['rank'] in ('Duplex', 'Simplex')]
+            for c in moved: pending.append(dict(c, title=c['title'] + ' (translatum)'))
+            ents = [m] + [c for c in ents if c not in moved]; continue
+        if top and RV.get(top['rank'] or '', 0) >= 3 and xlevel9(top['title']) > xlevel9(m['title']) and xlevel9(top['title']) >= 1:
+            pending.append(dict(m, title=m['title'] + ' (translatum)')); continue
+        moved = [c for c in ents if RV.get(c['rank'] or '', 0) >= 3]
+        for c in moved: pending.append(dict(c, title=c['title'] + ' (translatum)'))
+        ents = [m] + [dict(c, rank='Memoria') if RV.get(c['rank'] or '', 0) in (1, 2) and not c.get('_oct') else c for c in ents if c not in moved]
+    return ents
+
 # ======================= Octaves (Rubr. gen. § XVIII-XXIII, vol. 1 pdf 52-56) =======================
 # § XVIII n. 2-6 (pdf 52-53): 'Octavæ Solemnissimæ sunt quatuor ... Octavæ Solemnes sunt : Ascensionis, Trinitatis, immaculatæ
 # Conceptionis, Annuntiationis, Assumptionis, et SS. Rosarii beatæ Virginis; S. Joseph ..., SS. Apostolorum Petri et Pauli, beati
@@ -3311,7 +3376,6 @@ def octaves9(y):
     """the octaves of the year y: dict(title, gen, kind, base, brank, bd = the feast's date)"""
     r = [dict(o, bd=datetime.date(y, int(o['bmd'][:2]), int(o['bmd'][3:]))) for o in OCTDEF9]
     return r + [dict(o) for o in MOVOCT9(y)]
-def MOVOCT9(y): return []        # replaced below by the movable feasts with an octave (§ XVIII n. 3: the Rosary)
 def oct_running9(d):
     """the octaves within which d falls (days 1-6 after the feast); Rubr. gen. § XXII n. 5 (pdf 55): 'ad Matutinum Dominicæ
     Palmarum omnino cesset qualiscumque Octava'; the Paschal Triduum and Easter octave, and the days from the Ascension to the
