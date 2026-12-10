@@ -13,7 +13,7 @@
   ];
   var $ = function (s) { return document.querySelector(s); };
   var cache = {}, common = null, shards = {}, range = null;
-  var state = {date: null, hour: null, lang: 'both', priest: false, chant: false, rite: '1954'};
+  var state = {date: null, hour: null, lang: 'both', priest: false, chant: false, rite: '1954', alone: false, full: false};
   var chantMap = null;
   // the Office ranking engine for the 1954 Breviary (js/orank.js on js/mrank.js and data/kalendar39.js): pre-1955 ranks,
   // concurrence, preces, Te lucis. Used for the 1954 Office only; the 1909 Office is generated complete.
@@ -332,8 +332,21 @@
   }
 
   // a cell: its heading (the first <h> line) and its body lines
+  // the 1909 Ordinarium (tools/b09/fix/ordinarium1909.json): a line may begin with role flags ⟦…⟧ — c in choir, a alone,
+  // s said by a priest or deacon, l not in sacred orders, f only with Full rubrics; the line shows when every flag holds
+  function roleOk(f) {
+    for (var i = 0; i < f.length; i++) {
+      var c = f.charAt(i);
+      if ((c === 'c' && state.alone) || (c === 'a' && !state.alone) || (c === 's' && !state.priest) || (c === 'l' && state.priest) || (c === 'f' && !state.full)) return false;
+    }
+    return true;
+  }
+  function roles(lines) {
+    if (!lines.some(function (l) { return l.charAt(0) === '⟦'; })) return lines;
+    return lines.filter(function (l) { var m = /^⟦(\w*)⟧/.exec(l); return !m || roleOk(m[1]); }).map(function (l) { return l.replace(/^⟦\w*⟧/, ''); });
+  }
   function cell(id, day) {
-    var lines = id ? expand(blockText(id, day)) : [], head = '';
+    var lines = id ? roles(expand(blockText(id, day))) : [], head = '';
     if (lines.length && /^<h>/.test(lines[0])) head = lines.shift().replace(/<\/?h>/g, '').trim();
     while (lines.length && !lines[0].trim()) lines.shift();
     return {head: head, lines: lines};
