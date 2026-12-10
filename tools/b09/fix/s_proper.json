@@ -473,5 +473,105 @@
    "Et gloriámini omnes recti corde."
   ],
   "note": "Read from the page images v2 pdf 1035 R - 1040 L. The octave day prints its own lessons (Homilies/Sermons) and responsories; nocturn psalms, antiphons and versicles 'ut in Festo'; Lauds and the Hours 'Omnia ut in Festo, pag. 935'. Resp. iij here has its * printed (after 'dicéntes :'), which confirms the division used on the feast."
+ },
+ "Festívitas Ómnium Sanctórum Ordinis Prædicatórum": {
+  "pages": "v2 pdf 1040-1049 (book pp. 958-967)",
+  "title": "Die IX. Novembris. In Festivitate Omnium Sanctorum Ordinis Prædicatorum. Totum Duplex.",
+  "v1.ant": "Suscitávit Dóminus a terra ínopes, et collocávit cum princípibus, fáciens Domínicum in cælésti domo Patrem filiórum lætántem.",
+  "v1.cap": [
+   "Rom. 8.",
+   "Quos præscívit, et prædestinávit confórmes fíeri imáginis Fílii sui, ut sit ipse primogénitus in multis frátribus, hos et vocávit: et quos vocávit, hos et justificávit: quos autem justificávit, illos et glorificávit."
+  ],
+  "v1.resp": [
+   "Hi, qui amícti sunt stolis albis, qui sunt, et unde venérunt? Hi sunt, qui lavérunt stolas suas, et dealbavérunt eas",
+   "In sánguine Agni.",
+   "Ideo sunt ante thronum Dei, et sérviunt ei die ac nocte in templo ejus.",
+   "In sánguine Agni.",
+   "In sánguine Agni."
+  ],
+  "v1.hymn": [
+   "Jesu coróna Cælitum, / María cæli gáudium, / Deo fruéntes Angeli, / Audíte vota súpplicum.",
+   "Vos Patriarchárum chori / Vatúmque turmæ nóbiles, / Vos príncipes Apóstoli, / Vos purpuráti Mártyres.",
+   "Vos juncta Confessóribus / Amœna castra Vírginum, / Anachoretárum greges, / Nostris favéte pláusibus.",
+   "Vestris enim concívibus / Nostram proféssis Régulam / Hæc jubilántis Ordinis / Dicáta sunt solémnia.",
+   "His ínclytis Paréntibus / Congratulámur fílii, / Illústre quos consórtium / Vestri beat collégii.",
+   "Sit laus Patri cum Fílio / Et utriúsque Flámini, / Quos vestra felix cívitas / Hymno celébrat pérpeti. Amen."
+  ],
+  "v1.vr": [
+   "Oráte pro nobis Sancti et Sanctæ Dei.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v1.magn": "Fecit Ordini magna qui potens est: suscépit Domínicum púerum suum, benedíxit illi et sémini ejus usque in sæculum.",
+  "oratio": "Deus, qui Prædicatórum Ordinem copiósa Sanctórum sóbole fecundáre dignátus es, atque in ipsis heróica ómnium virtútum mérita sublímiter coronásti, da nobis illórum sequi vestígia: ut quos hódie sub una celebritáte venerámur in terris, iis perpétua tandem festivitáte associémur in cælis. Per Dóminum.",
+  "comm": {
+   "v1": "In j. Vesperis et Laudibus Memoria S. Theodori Martyris. Oratio. Deus, qui nos beáti Theodóri Mártyris tui confessióne gloriósa circumdas et prótegis: præsta nobis ex ejus imitatióne profícere, et oratióne fulcíri. Per.",
+   "laud": "In j. Vesperis et Laudibus Memoria S. Theodori Martyris. Oratio. Deus, qui nos beáti Theodóri Mártyris tui confessióne gloriósa circumdas et prótegis: præsta nobis ex ejus imitatióne profícere, et oratióne fulcíri. Per."
+  },
+  "mat.invit": "Regem regum Dóminum veníte adorémus: * Quia ipse est coróna Sanctórum ómnium.",
+  "mat.hymn": "Jesu coróna Cælitum., ut in j. Vesperis.",
+  "rubrics": [
+   "I Vespers (p. 958): 'Super Psalmos Aña. Suscitávit Dóminus ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'",
+   "Matins (p. 959): 'Hymnus Jesu coróna Cælitum., ut in j. Vesperis.'"
+  ],
+  "note": "Ruling 12 (obvious misprint corrected): I Vespers antiphon p. 958 prints 'ınopes' (dotless i, no accent: broken type); written 'ínopes'.",
+  "mat.npsalms": [
+   [
+    1,
+    4,
+    8
+   ]
+  ],
+  "mat.nants1": [
+   "Novit Dóminus viam justórum, qui in lege ejus meditántur die ac nocte.",
+   "Mirificávit Dóminus Sanctos suos, et exaudívit eos clamántes ad se.",
+   "Admirábile est nomen tuum Dómine: quia glória et honóre coronásti Sanctos tuos, et constituísti eos super ópera mánuum tuárum."
+  ],
+  "mat.nvr1": [
+   "Lætámini in Dómino, et exsultáte justi.",
+   "Et gloriámini omnes recti corde."
+  ],
+  "lesson_heads": {
+   "1": "De libro Ecclesiástici. Lectio j. Cap. 44."
+  },
+  "lessons": {
+   "1": "Laudemus viros gloriósos, et paréntes nostros in generatióne sua. Multam glóriam fecit Dóminus magnificéntia sua a sæculo. Dominántes in potestátibus suis, hómines magni virtúte, et prudéntia sua prædíti, nuntiántes in prophétis dignitátem prophetárum, et imperántes in præsénti pópulo, et virtúte prudéntiæ pópulis sanctíssima verba. In perítia sua requiréntes modos músicos, et narrántes cármina scripturárum.",
+   "2": "Homines dívites in virtúte, pulchritúdinis stúdium habéntes: pacificántes in dómibus suis. Omnes isti in generatiónibus gentis suæ glóriam adépti sunt, et in diébus suis habéntur in láudibus. Qui de illis nati sunt, reliquérunt nomen narrándi laudes eórum: et sunt quorum non est memória: periérunt quasi qui non fúerint: et nati sunt, quasi non nati, et fílii ipsórum cum ipsis.",
+   "3": "Sed illi viri misericórdiæ sunt, quorum pietátes non defuérunt: cum sémine eórum pérmanent bona, heréditas sancta nepótes eórum, et in testaméntis stetit semen eórum: et fílii eórum propter illos usque in ætérnum manent: semen eórum et glória eórum non derelinquétur. Córpora ipsórum in pace sepúlta sunt, et nomen eórum vivet in generatiónem et generatiónem. Sapiéntiam ipsórum narrent pópuli, et laudem eórum núntiet ecclésia."
+  },
+  "resp": {
+   "1": [
+    "Beátus Dominicus, pastor et dux inclytus in pópulo Dei factus, Prædicatórum Ordinem instítuit méritis, ordinávit exémplis,",
+    "Nec miráculis confirmáre désiit.",
+    [
+     "Loquélam mutis, visum cæcis, surdis audítum, gressum paralyticis, et sanitátem multis restítuit."
+    ],
+    [
+     "Nec miráculis confirmáre désiit.",
+     false
+    ]
+   ],
+   "2": [
+    "Hæc est vera fratérnitas, quæ nunquam pótuit violári certámine: qui effúso sánguine secúti sunt Dóminum:",
+    "Contemnéntes aulam régiam pervenérunt ad regna cæléstia.",
+    [
+     "Ecce merces sanctórum copiósa est apud Deum, et vivent in ætérnum."
+    ],
+    [
+     "Contemnéntes aulam régiam.",
+     false
+    ]
+   ],
+   "3": [
+    "Sacerdótes Dei benedícite Dóminum:",
+    "Sancti et húmiles corde laudáte Deum.",
+    [
+     "Spíritus et ánimæ justórum hymnum dícite Deo nostro."
+    ],
+    [
+     "Sancti et húmiles corde.",
+     "Sancti et húmiles corde."
+    ]
+   ]
+  }
  }
 }
