@@ -1286,8 +1286,9 @@ def feast_day(d):
             rk = RV.get(c['rank'] or '', 0)
             if rk >= 1 and (season(d)[3] or celebrable(d, s, w, rk)):
                 cn = feast_common(d, re.sub(r'\s*\(translatum\)', '', c['title']))
-                if cn:
-                    ti0 = re.sub(r'\s*\(translatum\)', '', c['title'])
+                ti0 = re.sub(r'\s*\(translatum\)', '', c['title'])
+                if not cn and proper_cfg9(d, ti0): r = dict(fe=c, cn='_proper', F={}, o={}, rk=rk)     # a wholly proper Office (PROPER9)
+                elif cn:
                     F0, o0 = with_proper(NM.fill_all(common_full(cn, tp_of(d)), c['title']), proper_entry(d, ti0), ti0)
                     r = dict(fe=c, cn=cn, F=F0, o=o0, rk=rk)
                 break
@@ -2509,6 +2510,8 @@ def alla9(t):
 def _sec_note9(x): return isinstance(x, dict) and set(x) <= {'note', 'hymn'} and 'note' in x
 def eye_common9(cn, tp):
     """the Common of cn as printed, with the Paschal-time Common over it in Paschal time"""
+    if cn == '_proper':     # nothing from any Common: every piece from the feast's own entry
+        return {'_cn': cn, '_tp': True if tp else None, 'mat': {}, 'v1': {}, 'laud': {}, 'v2': {}, 'terce': {}, 'sext': {}, 'none': {}}
     E = _ce9(CN_EYE9.get(cn, '')); E['_cn'] = cn
     if not tp or cn not in TP_EYE9: return E
     T = _ce9(TP_EYE9[cn]); E['_tp'] = True; E['_normal_mat'] = E.get('mat') or {}
@@ -2610,7 +2613,7 @@ def feast9(d, FX):
     title = re.sub(r'\s*\(translatum\)', '', FX['fe']['title']); key = (d, title)
     if key in FE9: return FE9[key]
     tp = tp_of(d); cn = FX['cn']; E = eye_common9(cn, tp)
-    X = dict(PFIX.get(title) or {}); no = set(X.get('not_ok') or [])
+    X = dict(PFIX.get(pkey9(d, title)) or {}); no = set(X.get('not_ok') or [])
     E['_full'] = FX['fe']['rank'] != 'Tres Lectiones' and (not tp or 'mat.nants' in X or 'mat.nants1' in X or any(str(n) in (X.get('lessons') or {}) for n in range(4, 10)))
     if tp and E['_full']:      # a feast printing its own three Nocturns keeps them in Paschal time: the Common's Nocturns, with the Paschal invitatory and hymn
         T_ = E.get('mat') or {}; E['mat'] = dict(E.get('_normal_mat') or {}, invit=T_.get('invit'), hymn=T_.get('hymn'))
@@ -2636,6 +2639,7 @@ def feast9(d, FX):
         if isinstance(x, dict):
             y = dict(E.get(h) or {})
             if x.get('cap'): y['cap'] = x['cap']
+            elif re.search(r'ut in Laudibus', x.get('rubric') or ''): y['cap'] = 'ut in Laudibus'     # 'Capitulum Vidi Angelum Dei. ut in Laudibus.'
             rb = x.get('rb')
             if isinstance(rb, str):     # '… * … V. … Glória …' printed in one line
                 mm_ = re.match(r'(.+?)\s*\*\s*(.+?)\s*V\.\s*(.+?)\s*(?:Glória\.?\s*(.*))?$', rb)
@@ -2698,13 +2702,94 @@ def feast9(d, FX):
         for h_ in ('terce', 'sext', 'none'):
             if h_ not in own: E[h_] = dict(E.get(h_) or {}, cap=None, resp=None, vr=None)
         if not X.get('al'): E['al'] = None     # the versicle before Lauds
+    if cn == '_proper':
+        cfg = proper_cfg9(d, title); E['_proper'] = cfg; E['_note'] = X.get('note') or ''; E['_full'] = not cfg.get('one_noct')
+        if cfg.get('mat_ps1'): E['_psalms'] = [cfg['mat_ps1']]
+        for k in cfg.get('v2_from_v1', ()):       # '… ut in j. Vesperis' (quoted in PROPER9)
+            if not E['v2'].get(k) and E['v1'].get(k): E['v2'][k] = E['v1'][k]
+        if cfg.get('terce_cap_laud') and not (E.get('terce') or {}).get('cap'): E['terce'] = dict(E.get('terce') or {}, cap='ut in Laudibus')
+        if cfg.get('hours_cn'):      # 'RR. et VV. Horarum de Communi …'
+            C_ = eye_common9(cfg['hours_cn'], tp)
+            for h_ in ('terce', 'sext', 'none'):
+                y = dict(E.get(h_) or {})
+                for k in ('resp', 'vr'):
+                    if not y.get(k) and (C_.get(h_) or {}).get(k): y[k] = C_[h_][k]
+                E[h_] = y
     E['_v1oratio'] = X.get('v1.oratio')
     E['_own'] = own; E['_title'] = title; E['_rk'] = FX['rk']; E['_rank'] = FX['fe']['rank']
     FE9[key] = E
     return E
+# ---- feasts with a wholly proper Office (no Common): built from their eye-read entry only; what the book takes from elsewhere
+# follows the page's own rubric (quoted from the entry's note); anything not read stays 'in præparatione' ----
+PROPER9 = {
+    # 'Psalmus Dómine Dóminus noster. cum ceteris ut in Festis B. M. V., pag. 2*' (Matins: that Common is not read yet -> in prep.);
+    # 'II Vespers: psalms 109, 110, 111, 112, 115 printed in full'; 'Capitulum, Hymnus as at I Vespers'
+    'SS. Nóminis Jesu': {'v2_ps': [109, 110, 111, 112, 115], 'v2_from_v1': ('cap', 'hymn')},
+    # Paschal form (s_marapr2.json): 'IN NOCTURNO.' psalms 8, 10, 14 printed; II Vespers 'Psalmus Dixit Dóminus. cum ceteris ut in festo
+    # S. Gabrielis ad ij. Vesperas Tempore Quadragesimæ, pag. 1004' (there printed in full: 109, 110, 111, 112, 116); Terce 'Capitulum
+    # Vidi Angelum Dei. ut in Laudibus.'
+    'S. Gabriélis Archángeli — Tempore Paschali': {'mat_hymn_v1': True, 'one_noct': True, 'v2_ps': [109, 110, 111, 112, 116], 'terce_cap_laud': True},
+    # 'IN NOCTURNO ... Psalmus Beátus vir, qui non ábiit. cum duobus ceteris ut in j. Nocturno de Communi unius Martyris, pag. 39*'
+    # (1, 2, 3); 'II Vespers: psalms 109, 110, 111, 112, 116 printed in full ... Capitulum Egredímini. et Hymnus Ætérno Regi glóriæ. ut
+    # in j. Vesperis'
+    'SS. Corónæ spíneæ Dómini': {'mat_hymn_v1': True, 'one_noct': True, 'mat_ps1': [1, 2, 3], 'v2_ps': [109, 110, 111, 112, 116], 'v2_from_v1': ('cap', 'hymn')},
+    # Nocturns 'ut in ... Exaltationis sanctæ Crucis' (not read yet -> in prep.); II Vespers psalms 'ut in ij. Vesperis Exaltationis'
+    # (in prep.); Matins 'Hymnus Salve Crux sancta., ut in j. Vesperis.'; 'Capitulum Mihi autem absit. et Hymnus Salve Crux sancta. ut in j. Vesperis hujus Festi ... V. Hoc signum Crucis'
+    'Invéntio sanctæ Crucis': {'mat_hymn_v1': True, 'v2_from_v1': ('cap', 'hymn', 'vr')},
+    # Nocturns I-II psalms and III Nocturn 'ut in festo præcipuo S. P. Dominici' (not read yet -> in prep.); 'Terce: Capitulum Quasi
+    # stella matutína., ut in Laudibus; RR. et VV. Horarum de Communi unius Confessoris, pag. 76*'; 'II Vespers: psalms Dixit Dóminus
+    # cum ceteris de Communi unius Confessoris, pag. 76*; Capitulum Quasi stella matutína., Hymnus Gaude mater Ecclésia. et V. Ora pro
+    # nobis., ut in j. Vesperis'
+    'Translátio S. P. N. Domínici Conf.': {'v2_ps_cn': 'conf', 'hours_cn': 'conf', 'terce_cap_laud': True, 'v2_from_v1': ('cap', 'hymn', 'vr')},
+    # 'I Nocturn Psalmus Beátus vir. cum ceteris de Communi unius Martyris, pag. 39*. et seq.'; 'Terce: Capitulum Priúsquam te formárem.,
+    # ut in Laudibus; RR. et VV. Horarum ut in Communi unius Martyris, pag. 46*'; 'II Vespers: psalms Dixit Dóminus cum ceteris, ut in
+    # Communi unius Martyris, pag. 47*; Capitulum ..., Hymnus Ut queant laxis. et V. Fuit homo., ut in j. Vesperis'
+    'Natívitas S. Joánnis Baptístæ': {'mat_ps_cn': 'mart', 'v2_ps_cn': 'mart', 'hours_cn': 'mart', 'terce_cap_laud': True, 'v2_from_v1': ('cap', 'hymn', 'vr')},
+}
+def pkey9(d, title):
+    """the eye entry of a feast: its Paschal form ('… — Tempore Paschali', s_marapr2.json) in Paschal time"""
+    if tp_of(d) and (title + ' — Tempore Paschali') in PFIX: return title + ' — Tempore Paschali'
+    return title
+def proper_cfg9(d, title): return PROPER9.get(pkey9(d, title))
+def fmat_proper9(d, s, w, E):
+    """Matins of a wholly proper Office (PROPER9)"""
+    cfg = E['_proper']; M = E.get('mat') or {}
+    rows = [antemat9(), lib_row('mat_incipit', lambda t, l: laus(t, l, s))]
+    iv = M.get('invit')
+    rows.append(lat9(invit_row(iv, 9)) if iv else P9('<h>Invitatorium</h>\n' + ph9('Invitatorium')))
+    rows.append(hyrow9(hyres9(E, 'mat', d) or (hyres9(E, 'v1', d) if cfg.get('mat_hymn_v1') else None)))
+    na = M.get('nants'); nv = M.get('nvr')
+    def ants(i, n):
+        a = na[i] if isinstance(na, list) and i < len(na) else None
+        if isinstance(a, str): return None, a
+        if isinstance(a, list) and len(a) == n and all(isinstance(x, str) for x in a): return a, None
+        return None, None
+    if cfg.get('one_noct'):
+        ps = cfg.get('mat_ps1') or ((E.get('_psalms') or [None])[0])
+        a3, a1 = ants(0, 3)
+        if isinstance(na, list) and len(na) == 1 and isinstance(na[0], str): a1 = na[0]
+        if ps: rows += ps_rows9([[p_] for p_ in ps], a3, ('In Nocturno', 'Nocturn'), single=a1) if (a3 or a1) else ps_rows9([[p_] for p_ in ps], [None] + [False] * (len(ps) - 1), ('In Nocturno', 'Nocturn'))
+        else: rows.append(P9('<h>In Nocturno</h>\n' + ph9('Psalmi et Antiphonæ')))
+        v = nv[0] if isinstance(nv, list) and nv and isinstance(nv[0], list) else None
+        rows.append(P9(vr9(v) if v else ph9('Versus')))
+        rows += mat_lessons9(d, M, [1, 2, 3], bset=noct_of_feria(w))     # 'Benedictiones secundum ordinem Nocturnorum'
+        rows.append(tedeum9()); return rows
+    PS = E.get('_psalms') or ((EYEPS9.get(cfg['mat_ps_cn']) or (None,))[0] if cfg.get('mat_ps_cn') else None)
+    for ni in range(3):
+        head = ('In %s Nocturno' % ['I', 'II', 'III'][ni], '%s Nocturn' % ['First', 'Second', 'Third'][ni])
+        a3, _ = ants(ni, 3)
+        if PS: rows += ps_rows9([[p_] for p_ in PS[ni]], a3 or [None] * 3, head)
+        else: rows.append(P9('<h>%s</h>\n%s' % (head[0], ph9('Psalmi et Antiphonæ'))))
+        v = nv[ni] if isinstance(nv, list) and ni < len(nv) and isinstance(nv[ni], list) else None
+        rows.append(P9(vr9(v) if v else ph9('Versus')))
+        rows += mat_lessons9(d, M, [3 * ni + 1, 3 * ni + 2, 3 * ni + 3], bset=ni)
+    if tdeum9(s): rows.append(tedeum9())
+    return rows
 def capres9(E, sec):
     """a chapter the book gives by reference ('Diléctus Deo., ut in Laudibus', '(… ut in j. Vesperis)')"""
     c = g9(E, sec, 'cap')
+    if isinstance(c, list) and len(c) == 2 and isinstance(c[1], str) and re.search(r'\(ut in Laudibus\)\s*$', c[1]) and sec != 'laud':
+        r = g9(E, 'laud', 'cap'); return r if isinstance(r, list) else None     # 'Mihi autem absit. (ut in Laudibus)'
     if isinstance(c, list): return c
     if isinstance(c, str):
         src = 'laud' if re.search(r'Laudibus|ut ad Vesperas et Laudes', c) and sec != 'laud' else 'v1'
@@ -2729,6 +2814,9 @@ def three9(E): return E['_rank'] == 'Tres Lectiones'
 def tdeum9(s): return s not in ('sept', 'cin', 'quad', 'pass')     # 'Te Deum. dicatur, nisi infra Septuagesimam.'
 @antph9
 def fmat9(d, s, w, E):
+    if E['_cn'] == '_proper': return fmat_proper9(d, s, w, E)
+    if tp_of(d) and isinstance(E.get('_psalms'), list) and len(E['_psalms']) == 1:     # a Paschal form printing its one Nocturn (s_marapr2.json)
+        return fmat_proper9(d, s, w, dict(E, _proper={'one_noct': True}))
     M = E.get('mat') or {}; cn = E['_cn']; tp = E.get('_tp'); three = three9(E)
     rows = [antemat9(), lib_row('mat_incipit', lambda t, l: laus(t, l, s))]
     iv = M.get('invit')
@@ -2813,13 +2901,19 @@ def fvesp9(d, s, w, E, which, comms, split=None):
         a = (g9(E, 'v1', 'ants') or [None])[0]
         if a and cn == 'apost' and s in ('sept', 'cin', 'quad', 'pass') and re.search(r'allelúia\.$', a):
             a = re.sub(r',?\s*allelúia\.$', ', dicit Dóminus.', a)     # '(Infra Septuagesimam non dicitur allelúia., sed dicit Dóminus.)'
-        if cn in ('apost', 'evang'): rows += psalm_rows(LP, None, single=a) if a else psalm_rows(LP, [None] * 5)
+        # § XVI n. 1 (vol. 1 pdf 51): 'In festo toto Duplici ... ad primas Vesperas dicuntur hi Psalmi : Laudate pueri; Laudate Dominum
+        # omnes; Lauda anima mea; Laudate Dominum quoniam; Lauda Jerusalem; ut notatur in Psalterio pag. 145.'
+        if cn in ('apost', 'evang') or (rk >= 4 and not re.search(r'Passiónis|Vúlnerum|Compassiónis', E.get('_title') or '')): rows += psalm_rows(LP, None, single=a) if a else psalm_rows(LP, [None] * 5)
         elif rk >= 2: g, _ = P['VESP'][str(w)]; rows += psalm_rows(g, None, single=a) if a else psalm_rows(g, [None] * len(g))
         else: g, aa = P['VESP'][str(w)]; rows += psalm_rows(g, aa)
     else:
         a = (g9(E, 'v2', 'ants') or [None])[0]
-        g = [[p_] for p_ in (EYEPS9.get(cn) or (None, cres(cn)['v2']['ps']))[1]]
-        rows += psalm_rows(g, None, single=a) if a else psalm_rows(g, [None] * len(g))
+        if cn == '_proper':
+            cfg = E['_proper']; g = cfg.get('v2_ps') or ((EYEPS9.get(cfg['v2_ps_cn']) or (None, None))[1] if cfg.get('v2_ps_cn') else None)
+            g = [[p_] for p_ in g] if g else None
+        else: g = [[p_] for p_ in (EYEPS9.get(cn) or (None, cres(cn)['v2']['ps']))[1]]
+        if g: rows += psalm_rows(g, None, single=a) if a else psalm_rows(g, [None] * len(g))
+        else: rows.append(P9('<h>Psalmi</h>\n' + ('<r>Ant.</r> %s\n' % a if a else '') + ph9('Psalmi')))
     if split:
         E = split; which = 1; NMT[0] = E['_title']
         rows.append(note9('A capítulo de sequénti: %s.' % E['_title'].rstrip('.')))

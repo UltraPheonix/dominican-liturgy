@@ -1,0 +1,66 @@
+{
+ "_about": "Eye pass (helper saints-b, 2026-12-10): plural forms of the Commons in the 1909 Breviary, same shape as commune1909_eyepass.json ({commons:{KEY:ENTRY}, hymns:{}}). FINDING: the 1909 Breviary prints NO Commune plurium Confessorum and NO Commune plurium Virginum. Its index of Commons (vol 1 pdf 1556-1557, book pp. 250*-251*) lists only one plural Common, 'Commune plurimorum Martyrum' (extra Tempus Paschale p. 52*, Tempore Paschali p. 119*), which is already in commune1909_eyepass.json. For several Confessors or several Virgins the book prints only the forms of a Memoria inside the singular Commons (below), and each such feast prints its own plural pieces over the singular Common ('Omnia de Communi unius Virginis non Martyris præter hic posita', BB. Dianæ, Cæcíliæ et Amátæ, v2 pdf 601-603). Spelling as printed.",
+ "commons": {
+  "Memoria plurium Confessorum": {
+   "pages": "v1 pdf 1374 (book p. 68*, I Vespers), v1 pdf 1382 (book p. 76*, Lauds)",
+   "title": "Ad faciendam vero Memoriam plurium Confessorum (in COMMUNE UNIUS CONFESSORIS PONTIFICIS)",
+   "rubrics": [
+    "¶ Ad faciendam vero Memoriam plurium Confessorum in j. Vesperis,",
+    "¶ Ad faciendam vero Memoriam plurium Confessorum in Laudibus,"
+   ],
+   "v1": {
+    "ant": "Fulgébunt justi, et tamquam scintíllæ in arundinéto discúrrent: judicábunt natiónes, et regnábunt in ætérnum.",
+    "vr": [
+     "Lætámini in Dómino, et exsultáte justi.",
+     "Et gloriámini omnes recti corde."
+    ]
+   },
+   "laud": {
+    "ant": "Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris, et vos símiles homínibus exspectántibus dóminum suum quando revertátur a núptiis.",
+    "vr": [
+     "Mirábilis Deus.",
+     "In Sanctis suis."
+    ]
+   },
+   "oratio": "Deus, qui nos sanctórum Confessórum tuórum N. et N. confessiónibus gloriósis circumdas et prótegis: da nobis eórum imitatióne profícere, et intercessióne gaudére. Per Dóminum.",
+   "not_ok": [],
+   "note": "Printed only in I Vespers (p. 68*) and Lauds (p. 76*); nothing is printed for II Vespers. The Oratio is printed once, in I Vespers, after the versicle. As printed: 'circumdas' with no accent (same in the Common's own reading in commune1909_eyepass.json); the oratio ends 'Per.' (expanded to 'Per Dóminum.' by the fix-file convention). A feast printing these texts with the names: SS. Vedásti et Amándi (memoria with S. Dorothea, v1 pdf 976-977), see s_decfeb.json."
+  },
+  "Memoria plurium Virginum": {
+   "pages": "v1 pdf 1393 (book p. 87*, I Vespers), v1 pdf 1402 (book p. 96*, Lauds)",
+   "title": "Ad faciendam vero Memoriam plurium Virginum (in COMMUNE UNIUS VIRGINIS MARTYRIS)",
+   "rubrics": [
+    "¶ Ad faciendam vero Memoriam plurium Virginum in j. Vesperis,",
+    "¶ Ad Memoriam vero plurium Virginum in Laudibus."
+   ],
+   "v1": {
+    "ant": "Prudéntes Vírgines aptáte lámpades vestras: ecce Sponsus venit, exíte óbviam ei.",
+    "vr": [
+     "Adducéntur regi vírgines post eam.",
+     "Próximæ ejus afferéntur tibi."
+    ]
+   },
+   "laud": {
+    "ant": "Símile erit regnum cælórum decem virgínibus: quæ accipiéntes lámpades suas exiérunt óbviam sponso et sponsæ.",
+    "vr": [
+     "Média nocte clamor factus est.",
+     "Ecce sponsus venit, exíte óbviam ei."
+    ]
+   },
+   "not_ok": [
+    "oratio (none printed for several Virgins)"
+   ],
+   "note": "No Oratio for several Virgins is printed in the Common (only the antiphon and versicle); nothing is printed for II Vespers. The I Vespers antiphon is set tight on the page ('Aña.Prudéntes Vírgines aptá-telámpades vestras:ecce'); words separated here."
+  },
+  "Memoria unius vel plurium Martyrum aut Confessorum Tempore Paschali": {
+   "pages": "v1 pdf 1431 (book p. 125*), at the end of COMMUNE UNIUS CONFESSORIS TEMPORE PASCHALI",
+   "title": "Ad Memoriam unius vel plurium Martyrum, aut unius vel plurium Confessorum Tempore Paschali",
+   "rubrics": [
+    "Ad Memoriam unius vel plurium Martyrum, aut unius vel plurium Confessorum Tempore Paschali dicatur in primis Vesperis Aña Fíliæ Jerúsalem., in Laudibus Aña Lux perpétua., in secundis Vesperis Aña In civitáte Dómini. Versiculus vero desumatur ex Communi alterius Temporis, addito Allelúia."
+   ],
+   "not_ok": [],
+   "note": "Rubric only; already quoted in commune1909_eyepass.json (Commune unius Confessoris Tempore Paschali, rubrics). The antiphons are those of the Commons of Martyrs Tempore Paschali (already there). No Paschaltide memorial form for several Virgins is printed."
+  }
+ },
+ "hymns": {}
+}
