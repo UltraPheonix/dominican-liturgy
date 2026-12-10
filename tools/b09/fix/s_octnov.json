@@ -1466,7 +1466,7 @@
    "4": "IN II. NOCTURNO. (Ex S. Hieron. de Script. eccl. et ex aliis antiquis Patribus.) Lectio iv.",
    "5": "Lectio v.",
    "6": "Lectio vj.",
-   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 1.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 10.",
    "8": "Lectio viij.",
    "9": "Lectio ix."
   },
@@ -1584,7 +1584,7 @@
   },
   "gospel7": "In illo témpore: Designávit Dóminus et álios septuagínta duos, et misit illos binos ante fáciem suam in omnem civitátem et locum, quo erat ipse ventúrus. Et réliqua.",
   "homily7": "Homilía sancti Gregórii Papæ. (Homil. 17. in Evang.)",
-  "note": "Read from the page images v2 pdf 974 R - 977 R. 'Omnia de Communi unius Evangelistæ, pag. 36*. præter hic posita.' The oratio is printed at the head (ends 'Per.'). Proper here: the oratio, the nine lessons, the nine responsories (as printed here; they are the Common's, reprinted). Printed as on the page: lessons j-iij end 'Tu autem…' (printed); lesson head vij 'Cap. 1.' (misprint for Cap. 10; Luc. 10, 1 is the Gospel) kept as printed; R. vij short repeat '— Quorum doctrina.' (unaccented, as printed); R. ix verse ends 'confidéntem' with no stop before the repeat; lesson vj 'Bithynia', 'Achaia' unaccented; 'Et', 'Non', 'Lucas', 'Aliud', 'Evangelium', 'Dominus', 'Bene', 'Hinc', 'Interveniat' small capitals.",
+  "note": "Read from the page images v2 pdf 974 R - 977 R. 'Omnia de Communi unius Evangelistæ, pag. 36*. præter hic posita.' The oratio is printed at the head (ends 'Per.'). Proper here: the oratio, the nine lessons, the nine responsories (as printed here; they are the Common's, reprinted). Printed as on the page: lessons j-iij end 'Tu autem…' (printed); lesson head vij misprint corrected (ruling 12, 10 Dec): printed 'Cap. 1.' -> 'Cap. 10.' (v2 pdf 976, book p. 894; the Gospel is Luc. 10, 1); R. vij short repeat '— Quorum doctrina.' (unaccented, as printed); R. ix verse ends 'confidéntem' with no stop before the repeat; lesson vj 'Bithynia', 'Achaia' unaccented; 'Et', 'Non', 'Lucas', 'Aliud', 'Evangelium', 'Dominus', 'Bene', 'Hinc', 'Interveniat' small capitals.",
   "not_ok": []
  },
  "S. Petri ab Alcántara Conf.": {
@@ -1812,6 +1812,199 @@
    "6": "Tandem tot méritis conspícuus, mortem, quam diu meditátus fúerat, sæpius illíus imáginem, sive inter orándum vel concionándum manu tenens, lætus aspéxit; et Ecclésiæ Sacraméntis devotíssime suscéptis, ad cæléstem Pátriam evolávit, in eódem convéntu sancti Domínici Cortónæ, duodécimo Kaléndas Novémbris anni millésimi quadringentésimi quadragésimi quinti. Vix vita functum Cortonénses et Tifernátes cives, qui beáti Petri virtútes alte suspéxerant, ut Sanctum venerári cœpérunt, illiúsque opem imploráre; donec tandem sacrum ejus corpus ántea honorífico loco cónditum, ut devotióni fidélium fíeret satis, in summitáte príncipis altáris elevarétur, anno millésimo quingentésimo nonagésimo séptimo, ubi permánsit usque ad annum millésimum septingentésimum octogésimum sextum. Quo ex témpore piíssimus Hispaniárum Infans Ferdinándus Primus, in Ordinem Prædicatórum, cujus Régulam de Pœniténtia dictam profitebátur, et erga beátum Petrum mirífice afféctus, ad ecclésiam sancti Libórii Colúrni prope Parmam, ad augéndam sacram lypsanothécam amplíssimam, quam ibi collégerat ipse, transférri impetrávit. Sed illo vita functo, Cortonénsis Antístes pro singulári sua erga Ordinem et beátum Petrum devotióne, sacrum pignus, curis et súmptibus recuperátum, in prióri sede locávit, illiúsque cultus approbatiónem apud Apostólicam Sedem eníxe postulávit. Quibus ómnibus matúre perpénsis, Pius Séptimus Póntifex Máximus, ut Offícium et Missa in beáti Petri honórem a Clero Cortonénsi et Tifernáti et Ordine Fratrum Prædicatórum celebrarétur, sacræ Rítuum Congregatiónis consúlto benígne concéssit."
   },
   "note": "Read from the page images. The oratio ends 'Per.'; the memoria oratio of S. Hilarion ends 'Per.'. Rubrics: 'IN I. NOCTURNO. Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.'; 'IN III. NOCTURNO. Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*.' As printed: 'Petrus', 'Cortonam', 'Tandem', 'Intercessio' small capitals; lesson v 'mulieris' unaccented, 'prophetíæ'; lesson vj 'piíssimus', 'lypsanothécam'.",
+  "not_ok": []
+ },
+ "B. Bartholomǽi de Bregántia Ep. et Conf. O.P.": {
+  "pages": "v2 pdf 985-986 (book pp. 903-904)",
+  "title": "DIE XXIII. OCTOBRIS. B. BARTHOLOMÆI DE BREGANTIA EPISC. ET CONF. ORD. PRÆD. DUPLEX.",
+  "oratio": "Deus, qui in fídei hóstibus ab errórum ténebris ad veritátis lucem adducéndis, et in pópulis ad pacem et concórdiam revocándis beátum Bartholomæum Confessórem tuum atque Pontíficem mirábilem effecísti: ejus intercessióne concéde ut pax tua, quæ exsúperat omnem sensum, custódiat corda nostra et intelligéntias nostras, in Christo Jesu Dómino nostro: Qui tecum vivit.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Bartholomæus Vicéntiæ ex antíqua et nóbili Bregantiárum família, sæculo decimotértio ineúnte, natus est. A paréntibus, ut lítteris imbuerétur, Patávium missus, vix adolescéntiam áttigit, divíni Spíritus afflátu Prædicatórum Ordini recens institúto nomen dedit, atque ab ipso tirocínio mores suos ad sancti Patris sui Domínici præcépta et exémpla conformávit. Quare, cum magnos in religiósa perfectióne rerúmque divinárum cognitióne progréssus fecísset, Sacerdótio initiátus, sacras lítteras summa cum laude explicávit. Multas Itáliæ, præsértim vero Insúbriæ atque Æmíliæ civitátes errórum vitiorúmque collúvie fœdátas, et cruéntis factiónibus discérptas, apostólicis prædicatiónibus lustrans, plúrimos ad cathólicam fidem, ad virtútem et concórdiam, Deo adjuvánte, revocávit.",
+   "5": "Latius manánte de ejus sanctimónia et eruditióne fama, Gregórius Nonus illum Romam accítum, et magistérii cáthedra ornátum, apud se consílii causa hábuit. Innocéntius Quartus, Lugdúnum ad concílium generále celebrándum profectúrus, eum sibi cómitem adjúnxit, et Nimociénsi Ecclésiæ Epíscopum præfécit; ac demum Alexánder Quartus a Nimociénsi Sede, quam ille octo annis summa vigilántia réxerat, ad Vicentínam tránstulit, eúmque ab Eccelíno de Románo, qui Vicéntiæ dominabátur, quæsítum ad necem, prohibitúmque ad novum gregem adíre, pro gravíssimis fídei negótiis ad Anglórum regem legátum misit. Hac legatióne máximo christiánæ reipúblicæ bono functus, Lutétiam Parisiórum se cóntulit, ubi a sancto Ludovíco Nono Galliárum rege, cujus sibi benevoléntiam in Syria conciliáverat, amantíssime excéptus, Domínicæ Crucis partícula, ac una spina ex Coróna Christi cápiti impósita auctus est.",
+   "6": "In Itáliam rédiens pretiósa hæc múnera in templum íntulit, quod Ordinis sui frátribus in civitátis colle, quem hæréticæ pravitátis signíferi insidébant, exstruéndum curávit, eíque a sacra Coróna nomen índidit. Tum vero curas omnes suas eo cóntulit, ut labes Vicentínæ Ecclésiæ ac reipúblicæ, Eccelíni improbitáte et hæreticórum perfídia illátas, abstérgeret: Deóque ejus votis favénte, brevi cathólicam fidem restítuit, depravátos cleri et pópuli mores emendávit, ac pública et priváta dissídia compósuit. Cumque annis decem commíssum sibi gregem et exémplo et verbo sanctíssime pavísset, Ecclésiæ Sacraméntis magno spíritus fervóre suscéptis, ad Dóminum migrávit anno millésimo ducentésimo septuagésimo, humilíque, ut ipse jússerat, loco in templo Domínicæ Corónæ sepúltus est. Multis vivens et post óbitum miráculis claruísse fertur. Religiósum vero cultum, statim ab óbitu ei tribútum atque ad hæc usque témpora propagátum, Pius Sextus Póntifex Máximus probávit, ac Prædicatórum Ordini Cleróque Vicentíno Offícium et Missam in ejus honórem celebráre concéssit."
+  },
+  "note": "Read from the page images. The oratio ends 'Qui tecum vivit.' as printed. Rubrics: 'IN I. NOCTURNO. Lectiones Fidélis sermo. de Communi unius Confessoris Pontificis, pag. 70*.'; 'IN III. NOCTURNO. Homilia in Evangelium Vigiláte. de Communi unius Confessoris Pontificis, pag. 74*.' As printed: 'Bartholomæus', 'Latius', 'In' small capitals; 'Syria' unaccented.",
+  "not_ok": []
+ },
+ "SS. Crispíni et Crispiniáni MM.": {
+  "pages": "v2 pdf 999 (book p. 917)",
+  "title": "DIE XXV. OCTOBRIS. SS. CRISPINI ET CRISPINIANI MARTYRUM. TRES LECTIONES.",
+  "oratio": "Deus, qui nos concédis sanctórum Mártyrum tuórum Crispíni et Crispiniáni natalítia cólere, da nobis in ætérna beatitúdine de eórum societáte gaudére. Per Dóminum.",
+  "lesson_heads": {
+   "2": "IN NOCTURNO. (Ex Actis sinceris.) Lectio ij.",
+   "3": "Lectio iij."
+  },
+  "lessons": {
+   "2": "Crispinus et Crispiniánus, nóbiles Románi, Diocletiáno et Maximiáno rerum potiéntibus, in Gálliam Suessiónes cum venissent: sequéntes Doctóris Géntium magistérium, ut necessária vitæ labóre mánuum sibi parárent, artem sutóriam didicérunt. Et cum præ ómnibus artifícibus elegántius operaréntur, a nullo tamen mercédem óperis exigébant. Illéxit ea res nonnúllos, ut non tam artifícii eórum necessitáte quam amóre verbi Dei, ad eos crebro convenírent, ac relícto erróre, Christo adjungeréntur.",
+   "3": "Re ad Ríctium Varum præsidem deláta, cum ipsos inquíri jussísset, repérti sunt páuperum calceaménta reficiéntes. Prodúcti, cum nollent fidem Christi abnegáre, ad tróchleas extendúntur, ac fústibus crudéliter cædúntur: inter digitórum ungues et carnem eis sudes præacútæ defigúntur; ex dorsi cute síngulæ corrígiæ exscindúntur: appénsis ad colla ingéntibus molis, in flumen sub gelu demergúntur: deínde in liquefáctum ac fervens plumbum immíssi, cum hæc et ália immaníssima torménta, divína ope, superássent, tandem, gládio trucidánte, victóres ad palmas in cælum convolárunt."
+  },
+  "note": "Read from the page image. The oratio ends 'Per.'. Lesson j not printed (only ij-iij). As printed: 'venissent' unaccented; 'Crispinus', 'Re' small capitals; 'torménta,divína' printed without a space (separated).",
+  "not_ok": []
+ },
+ "B. Damiáni a Finário Conf. O.P.": {
+  "pages": "v2 pdf 999-1000 (book pp. 917-918)",
+  "title": "DIE XXVI. OCTOBRIS. B. DAMIANI FURCHERII CONF. ORD. PRÆD. DUPLEX.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Damianus Finárii in Ligúria ex nóbili æque ac locúplete família de Furchériis sæculo décimo quinto ineúnte natus est. Quis futúrus esset puer iste, ex ipsa ejus infántia Deus insígni prodígio testátum vóluit: nam a deménte subréptus, et diu a paréntibus conquisítus, tandem cælésti indício invéntus fuit. Adolescéntiam ingréssus, eam juste sanctéque perégit, et réliquo vitæ témpore nunquam ab institúto declinávit. Ut autem facílius bona cæléstia, quibus inhiábat, assequerétur, mundi opes et illécebras contémnens, Prædicatórum Ordini nomen dedit.",
+   "5": "Scholam perfectiónis ingréssus, in excoléndis ómnibus virtútibus totus fuit. Hinc sólidæ sanctitátis fundaménta jáciens, in humilitáte profúnde se exércuit: jejúnio et abstinéntia corpus spirítui subjécit. Devotióne præcípuus, oratióni stúduit pro víribus, ac omnímoda morum honestáte præfúlsit. Nil ígitur mirum, si in carne præter carnem vivens, caritáte erga Deum exárserit. Ut autem concréditi sibi a Dómino talénti lucrum cáperet, diu noctúque sacris lítteris talem dedit óperam, ut sciéntia clarus eváserit, et brevíssimo témpore, licet gravíssimo incómmodo, nonnúllos scrípserit códices pia unctióne refértos.",
+   "6": "Cum vero evangelizándi munus Damiáno commíssum fuísset, apostólico zelo incénsus, plúribus in locis verbum Dei annuntiávit, multósque e vitiórum cœno ad honéstam vitæ ratiónem tradúxit. Tandem suæ prædicatiónis cursu consummáto, Régii Lépidi decúmbens, magno fervóris spíritu et devotióne ómnia christiánæ religiónis adjuménta suscépit, ac méritis onústus, mortálem vitam cum ætérna commutávit, anno Dómini millésimo quadringentésimo octogésimo quarto. Sepúltus in ecclésia cœnóbii sui Ordinis, miráculis coruscáre cœpit. Quaprópter ejus Relíquiis in várias regiónes delátis, exínde públicum ecclesiásticum cultum obtínuit. Quem ad hæc usque témpora propagátum Pius Nonus Póntifex Máximus ex sacrórum Rítuum Congregatiónis consúlto approbávit, et ut ejus festum cum Offício et Missa in univérso Prædicatórum Ordine celebrarétur benígne indúlsit."
+  },
+  "note": "Read from the page images. The oratio (printed at the head, ends 'Per.') is in h00.json; checked against the page: identical. Rubrics: 'IN I. NOCTURNO. Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.'; 'IN III. NOCTURNO. Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*.' As printed: 'Damianus', 'Scholam', 'Cum' small capitals.",
+  "not_ok": []
+ },
+ "SS. Simónis et Judæ Apostolórum": {
+  "pages": "v2 pdf 1001-1004 (book pp. 919-922)",
+  "title": "DIE XXVIII. OCTOBRIS. SS. SIMONIS ET JUDÆ APOSTOLORUM. TOTUM DUPLEX.",
+  "v1.oratio": "Concede, quæsumus omnípotens Deus: ut sicut Apostolórum tuórum Simónis et Judæ gloriósa natalítia prævenímus, sic ad tua benefícia promerénda, majestátem tuam pro nobis ipsi prævéniant. Per Dóminum.",
+  "oratio": "Deus, qui nos per beátos Apóstolos tuos Simónem et Judam ad agnitiónem tui nóminis veníre tribuísti: da nobis eórum glóriam sempitérnam et proficiéndo celebráre, et celebrándo profícere. Per Dóminum.",
+  "rubrics": [
+   "IN LAUDIBUS. Oratio. Deus, qui nos per beátos Apóstolos ... ¶ Hæc Oratio dicatur etiam ad Tertiam, Sextam, Nonam et ij. Vesperas."
+  ],
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. Incipit Epístola beáti Judæ Apóstoli. Lectio j. Cap. 1.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. (Ex antiquis Martyrologiis et monument. ac Rom. Brev.) Lectio iv.",
+   "5": "Sermo sancti Gregórii Papæ. (Hom. 30. in Evang. post med.) Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 15.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Hæc mando vobis, ut diligátis ínvicem. Si mundus vos odit: scitóte quia me priórem vobis ódio hábuit. Et réliqua.",
+  "homily7": "Homilía sancti Cyrílli Episcopi Alexandríni. (Lib. 10. in Joann. cap. 26. et seq.)",
+  "lessons": {
+   "1": "Judas Jesu Christi servus, frater autem Jacóbi, his, qui sunt in Deo Patre diléctis, et Christo Jesu conservátis, et vocátis. Misericórdia vobis, et pax, et cáritas adimpleátur. Caríssimi, omnem sollicitúdinem fáciens scribéndi vobis de commúni vestra salúte, necésse hábui scríbere vobis: déprecans supercertári semel tráditæ sanctis fídei. Subintroiérunt enim quidam hómines (qui olim præscrípti sunt in hoc judícium) ímpii, Dei nostri grátiam transferéntes in luxúriam, et solum Dominatórem, et Dóminum nostrum Jesum Christum negántes.",
+   "2": "Commonere autem vos volo, sciéntes semel ómnia, quóniam Jesus pópulum de terra Ægypti salvans, secúndo eos, qui non credidérunt, pérdidit. Angelos vero, qui non servavérunt suum principátum, sed dereliquérunt suum domicílium, in judícium magni diéi, vínculis ætérnis sub calígine reservávit. Sicut Sódoma, et Gomórrha, et finítimæ civitátes símili modo exfornicátæ, et abeúntes post carnem álteram, factæ sunt exémplum, ignis ætérni pœnam sustinéntes. Simíliter et hi carnem quidem máculant, dominatiónem autem spernunt, majestátem autem blasphémant.",
+   "3": "Cum Míchael Archángelus cum diábolo dísputans altercarétur de Móysi córpore, non est ausus judícium inférre blasphémiæ, sed dixit: Imperet tibi Dóminus. Hi autem quæcúmque quidem ignórant, blasphémant: quæcúmque autem naturáliter, tamquam muta animália, norunt, in his corrumpúntur. Væ illis, quia in via Cain abiérunt, et erróre Bálaam mercéde effúsi sunt, et in contradictióne Core periérunt.",
+   "4": "Simon Chananæus, qui et Zelótes, et Thaddæus, qui et Judas Jacóbi appellátur in Evangélio, uníus ex Cathólicis Epístolis scriptor, hic Mesopotámiam, ille Ægyptum evangélica prædicatióne peragrávit. Póstea in Pérsidem conveniéntes, cum innumerábiles fílios Jesu Christo peperíssent, fidémque in vastíssimis illis regiónibus, et efferátis géntibus disseminássent: doctrína et miráculis, ac dénique glorióso martyrio, simul sanctíssimum Jesu Christi nomen illustrárunt.",
+   "5": "Scriptum est: Spíritus Dómini ornávit cælos. Ornaménta enim cælórum sunt virtútes prædicántium. Quæ vidélicet ornaménta Paulus enúmerat, dicens: Alii datur per Spíritum sermo sapiéntiæ: álii sermo sciéntiæ secúndum eúmdem Spíritum: álteri fides in eódem Spíritu: álii grátia sanitátum in uno Spíritu: álii operátio virtútum, álii prophetía, álii discrétio spirítuum, álii génera linguárum, álii interpretátio sermónum. Hæc autem ómnia operátur unus atque idem Spíritus, dívidens síngulis prout vult.",
+   "6": "Quot ergo sunt bona prædicántium, tot sunt ornaménta cælórum. Hinc rursus scriptum est: Verbo Dómini cæli firmáti sunt. Verbum enim Dómini, Fílius est Patris. Sed eósdem cælos, vidélicet sanctos Apóstolos, ut tota simul sancta Trínitas ostendátur operáta, repénte de sancti Spíritus divinitáte adjúngitur: Et spíritu oris ejus omnis virtus eórum. Cælórum ergo virtus de Spíritu sumpta est: quia mundi hujus potestátibus contraíre non præsúmerent, nisi eos sancti Spíritus fortitúdo solidásset. Quales namque doctóres sanctæ Ecclésiæ ante advéntum hujus Spíritus fúerint, scimus: et post advéntum illíus, cujus fortitúdinis facti sint, conspícimus.",
+   "7": "Mirabili quodam atque divíno in conformándis firmandísque discipulórum ánimis Dóminus útitur artifício. Nam quóniam totíus orbis terrárum doctóres futúri erant, quos ubíque omnes quasi Evangélii legem ac régulam imitaréntur, necessário nullam curam iis faciéndam esse monet, ne a mundo, id est ab homínibus voluptáti impietatíque déditis, ódio habeántur. Cum ergo, inquit, mundi ódium vobis opponétur, non turbabímini, si hoc mihi ipsi, qui sum Dóminus, accidísse meminéritis.",
+   "8": "Quia de mundo non estis, sed ego elégi vos de mundo, proptérea odit vos mundus. Fácile, immo vero jucúndum esse osténdit, quod natúra sui molestíssimum est. Quid enim acérbius et plerúmque damnósius quam ódio habéri? Suáve tamen id effícitur propter Deum. Et quando grátia pietátis áccidit, arguménto est, non inhiáre rebus cadúcis eum, qui ódio habétur. Ut enim córporum, ita morum cognátio quædam est, quorum similitúdo longe sánguinis vincit cognatiónem.",
+   "9": "Sanctus cum sancto, et pervérsus cum pervérso jucúnde conversátur. Quam ob rem necésse est ut studiósus mínime a vitiósis diligátur: unde non doléndum, sed gaudéndum pótius nobis Christus esse ásserit. Nam etsi detriméntum in rebus cadúcis multórum ódium áfferat, máximo tamen apud Deum est emoluménto. Effícitur autem his verbis, ut líbere et absque ódii formídine discípuli prædicatióne utántur: cum nihil dilectióni Dei præponéndum esse doceántur."
+  },
+  "resp": {
+   "1": [
+    "Ecce ego mitto vos sicut oves in médio lupórum, dicit Dóminus:",
+    "Estóte ergo prudéntes sicut serpéntes, et símplices sicut colúmbæ.",
+    [
+     "Tradent enim vos in concíliis, et in synagógis suis flagellábunt vos."
+    ],
+    [
+     "Estóte ergo prudéntes.",
+     false
+    ]
+   ],
+   "2": [
+    "Tóllite jugum meum super vos, dicit Dóminus, et díscite a me, quia mitis sum, et húmilis corde:",
+    "Jugum enim meum suáve est, et onus meum leve.",
+    [
+     "Et inveniétis réquiem animábus vestris."
+    ],
+    [
+     "Jugum enim meum suáve est.",
+     false
+    ]
+   ],
+   "3": [
+    "Dum stetéritis ante reges et præsides, nolíte cogitáre quómodo, aut quid loquámini:",
+    "Dábitur enim vobis in illa hora quid loquámini.",
+    [
+     "Non enim vos estis qui loquímini, sed Spíritus Patris vestri qui lóquitur in vobis."
+    ],
+    [
+     "Dábitur enim vobis.",
+     "Dábitur enim vobis."
+    ]
+   ],
+   "4": [
+    "Vidi conjúnctos viros habéntes spléndidas vestes, et Angelus Dómini locútus est ad me dicens:",
+    "Isti sunt viri sancti, facti amíci Dei.",
+    [
+     "Vidi Angelum Dei volántem per médium cæli, voce magna clamántem et dicéntem."
+    ],
+    [
+     "Isti sunt viri sancti facti amíci Dei.",
+     false
+    ]
+   ],
+   "5": [
+    "Isti sunt triumphatóres, et amíci Dei, qui contemnéntes jussa príncipum, meruérunt præmia ætérna:",
+    "Modo coronántur, et accípiunt palmam.",
+    [
+     "Isti sunt, qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni."
+    ],
+    [
+     "Modo coronántur et accípiunt palmam.",
+     false
+    ]
+   ],
+   "6": [
+    "Vos estis lux mundi, dicit Dóminus,",
+    "Qui in patiéntia vestra Possidébitis ánimas vestras.",
+    [
+     "Et ego dispóno vobis sicut dispósuit mihi Pater meus regnum: ut edátis et bibátis super mensam meam in regno meo."
+    ],
+    [
+     "Qui in patiéntia vestra.",
+     "Possidébitis ánimas vestras."
+    ]
+   ],
+   "7": [
+    "Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam:",
+    "Quorum doctrína fulget Ecclésia ut sole luna.",
+    [
+     "In omnem terram exívit sonus eórum: et in fines orbis terræ verba eórum."
+    ],
+    [
+     "Quorum doctrína fulget Ecclésia ut sole luna.",
+     false
+    ]
+   ],
+   "8": [
+    "Qui sunt isti, qui ut nubes volant,",
+    "Et quasi colúmbæ ad fenéstras suas?",
+    [
+     "Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo."
+    ],
+    [
+     "Et quasi colúmbæ ad fenéstras suas.",
+     false
+    ]
+   ],
+   "9": [
+    "Gregem tuum Pastor ætérne non déseras, sed per beátos Apóstolos tuos",
+    "Perpétua defensióne custódias.",
+    [
+     "Prótege Dómine pópulum tuum, et Apostolórum tuórum patrocínio confidéntem."
+    ],
+    [
+     "Perpétua defensióne custódias.",
+     "Perpétua defensióne custódias."
+    ]
+   ]
+  },
+  "note": "Read from the page images. Only these pieces are printed for the feast (the rest de Communi Apostolorum). The I Vespers oratio 'Concede' (v1.oratio) and the Lauds oratio both end 'Per.'. Lesson v is headed 'Sermo sancti Gregórii Papæ.' (not Homilia). As printed: 'Judas', 'Commonere', 'Cum', 'Simon', 'Scriptum', 'Quot', 'Mirabili', 'Quia', 'Sanctus' small capitals; lesson v 'Alii' unaccented; R. vj first part 'Qui in patiéntia vestra Possidébitis' (capital P marks the Glória repeat); lesson viij 'immo'; R. ix verse 'confidéntem.— Perpétua' (no space).",
+  "not_ok": []
+ },
+ "10-27|Vigília": {
+  "pages": "v2 pdf 1000 (book p. 918)",
+  "title": "DIE XXVII. OCTOBRIS. IN VIGILIA SS. SIMONIS ET JUDÆ APOSTOLORUM.",
+  "rubrics": [
+   "Homilia in Evangelium Ego sum vitis vera., ut in Communi unius Martyris, pag. 51*."
+  ],
+  "note": "Read from the page image. Only this rubric is printed for the Vigil.",
   "not_ok": []
  }
 }
