@@ -188,10 +188,8 @@
    "Justi autem in perpétuum vivent.",
    "Et apud Dóminum est merces eórum."
   ],
-  "not_ok": [
-   "resp 7"
-  ],
-  "note": "Resp. vij (p. 934): the right edge of the column is damaged on the scan: 'quan•o', 'Vi•i-láte', 'q[ı] a', 'ventúr us' (letters d, g, u partly lost). The text given is what the visible strokes show (quando as in the antiphon Sint lumbi, p. 933); kept in not_ok until checked on another copy. Resp. iij (p. 929): no * printed between 'dicéntes :' and 'Te decet laus' (a gap only); 'Et honor' printed with a capital E.",
+  "not_ok": [],
+  "note": "Resp. vij (p. 934): the right edge of the column is damaged on the scan: 'quan•o', 'Vi•i-láte', 'q[ı] a', 'ventúr us' (letters d, g, u partly lost). The text given is what the visible strokes show (quando as in the antiphon Sint lumbi, p. 933); confirmed by the same responsory printed undamaged on the octave day, p. 956 (v2 pdf 1038): 'Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit.' Resp. iij (p. 929): no * printed between 'dicéntes :' and 'Te decet laus' (a gap only); 'Et honor' printed with a capital E.",
   "al": [
    "Oráte pro nobis omnes Sancti Dei.",
    "Ut digni efficiámur promissiónibus Christi."
@@ -307,5 +305,173 @@
    "II Vespers (p. 937): 'Super Psalmos Aña. Vidi turbam magnam ... Psalmus Dixit Dóminus. cum ceteris, ut in Communi plurimorum Martyrum, pag. 62*. Capitulum Ecce ego. ut in Laudibus.'",
    "After the Oratio of II Vespers (p. 937): 'Finita præcedenti Oratione (et facta Memoria Dominicæ, si ea die occurrerit), dicatur: Dóminus vobíscum. ℟. Et cum spíritu tuo. Benedicámus Dómino. ℟. Deo grátias. Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.'"
   ]
+ },
+ "Per Octavam Ómnium Sanctórum": {
+  "pages": "v2 pdf 1025 R (book p. 943)",
+  "title": "Per Octavam Omnium Sanctorum.",
+  "laud.bened": "Te gloriósus Apostolórum chorus, te Prophetárum laudábilis númerus, te Mártyrum candidátus laudat exércitus: te omnes Elécti voce confiténtur unánimes, beáta Trínitas, unus Deus.",
+  "laud.vr": [
+   "Mirábilis Deus.",
+   "In Sanctis suis."
+  ],
+  "oratio": "Omnipotens sempitérne Deus, qui nos ómnium Sanctórum tuórum mérita sub una tribuísti celebritáte venerári: quæsumus ut desiderátam nobis tuæ propitiatiónis abundántiam, multiplicátis intercessóribus, largiáris. Per Dóminum.",
+  "v2.magn": "Salvátor mundi salva nos omnes: sancta Dei Génitrix Virgo semper María ora pro nobis: précibus quoque sanctórum Apostolórum, Mártyrum et Confessórum atque sanctárum Vírginum supplíciter pétimus ut a malis ómnibus eruámur, bonísque ómnibus nunc et semper pérfrui mereámur.",
+  "v2.vr": [
+   "Lætámini in Dómino, et exsultáte justi.",
+   "Et gloriámini omnes recti corde."
+  ],
+  "rubrics": [
+   "'Ad Memoriam in Laudibus Aña. Te gloriósus ... ℣. Mirábilis Deus. ℟. In Sanctis suis. Oratio. Omnipotens sempitérne Deus ...' 'Ad Memoriam in Vesperis Aña. Salvátor mundi ... ℣. Lætámini in Dómino ... Oratio Omnípotens sempitérne Deus. ut ad Memoriam in Laudibus.' (p. 943)"
+  ],
+  "note": "The memoria of the octave of All Saints on the days within the octave (3-7 Nov). The Sunday within the octave (p. 944, 'Si dies secunda Novembris in Dominica inciderit, hoc modo fiat Officium') is not yet read."
+ },
+ "Octava Ómnium Sanctórum": {
+  "pages": "v2 pdf 1035-1039 (book pp. 953-957)",
+  "title": "Die VIII. Novembris. In Octava Omnium Sanctorum. Solemne.",
+  "oratio": "Omnipotens sempitérne Deus, qui nos ómnium Sanctórum tuórum mérita sub una tribuísti celebritáte venerári: quæsumus ut desiderátam nobis tuæ propitiatiónis abundántiam, multiplicátis intercessóribus, largiáris. Per Dóminum.",
+  "mat.invit": "Regem regum Dóminum veníte adorémus: * Quia ipse est coróna Sanctórum ómnium.",
+  "lesson_heads": {
+   "1": "Homilía sancti Augustíni Epíscopi. (In Meditat. cap. 33.) Lectio j.",
+   "2": "Sermo S. Augustíni Epíscopi. (In Orat. ad beatam Virg.) Lectio ij.",
+   "3": "Sermo sancti Augustíni Epíscopi. (In Soliloquiis animæ, cap. 27.) Lectio iij.",
+   "4": "Sermo sancti Joánnis Chrysóstomi. (Sermo de Mart. quod aut imitandi, aut non laudandi sunt.) Lectio iv.",
+   "5": "(Ex ejusdem sancti Joannis Chrysostomi sermone de Pentecoste.) Lectio v.",
+   "6": "Sermo sancti Cypriáni Epíscopi et Mártyris. (Epist. ad Martyres.) Lectio vj.",
+   "7": "Sermo sancti Gregórii Papæ. (Homilia 18. in Ezechiel.) Lectio vij.",
+   "8": "Sermo sancti Joánnis Chrysóstomi. (In Hom. de Milit. spir.) Lectio viij.",
+   "9": "Sermo sancti Augustíni Epíscopi. (In Medit. c. 25.) Lectio ix."
+  },
+  "lessons": {
+   "1": "Tu es Deus omnípotens, quem trinum in persónis, et unum in substántia Deitátis cólimus et adorámus: Patrem ingénitum, Fílium de Patre unigénitum, Spíritum sanctum de utróque procedéntem et in utróque permanéntem: sanctam et indivíduam Trinitátem. Te deprecámur, supplicámus et orámus: auge fidem, auge spem, auge caritátem. Fac nos per ipsam grátiam tuam, semper et in fide stábiles et in ópere effícaces: ut per fidem rectam et condígna fídei ópera, ad vitam, te miseránte, perveniámus ætérnam: ut ibi vidéntes glóriam tuam sícuti est, adorémus majestátem tuam, quos dignos féceris vidére imménsam pulchritúdinem tuam.",
+   "2": "Sancta María Vírginum píissima, súscipe vota servulórum assídua: lapsos érige, errántes córrige, treméntes corróbora, pusillánimes confórta: ut tibi semper referámus laudes, quam Dei summi cólimus Genitrícem. Suscípiat, benigníssima, Génitus tuus captivórum gémitus, clamóres peregrinórum, suspíria júvenum, vota vírginum, laménta viduárum, preces ómnium tua sancta suffrágia deposcéntium: quæ cunctis sæculis lumen verum effudísti Dóminum Jesum Christum. Virgo sancta, Virgo gloriósa, Mater Christi simul et Sponsa, non dedignéris opem ferre animábus, quas vides amóre Dei cæléstis Sponsi flagráre, atque ejus núptias sitibúndo corde desideráre.",
+   "3": "Domine, quóties bene ágimus, gaudent Angeli, et tristántur dæmones: quóties a bono deviámus, diábolum lætificámus, et Angelos tuos suo gáudio defraudámus. Gáudium est enim eis super uno peccatóre pœniténtiam agénte; sed diábolo super uno justo pœniténtiam deserénte. Da ígitur, da Pater eis semper gaudére de nobis; ut et tu semper per eos laudéris in nobis: et nos cum eis in unum ovíle tuum adducámur; ut confiteámur nómini sancto tuo, Creátor hóminum et angelórum.",
+   "4": "Difficile nobis non est quod a Sanctis géritur imitári; cum sine præcedénti exémplo ab antíquis tália gesta conspícimus, ut non ipsi aliórum æmuli redderéntur, sed æmulándæ virtútis seípsos nobis præbérent exémplum. Ut dum nos ex ipsis, et ex nobis álii profíciunt, sic Christus in suis semper Servis in Ecclésia sancta laudétur. Unde ab orígine mundi ínnocens Abel occíditur, Henoch Deo placens transfértur, justus Noe invenítur, Abraham fidélis probátur, Móyses mansuétus dignóscitur, Jesus castus, David lenis, Elías accéptus, Dániel sanctus, tres Púeri victóres reddúntur.",
+   "5": "Peragrarunt piscatóres orbem terrárum, et infírmum eum inveniéntes, ad sanitátem reduxérunt: et in ruína pósitum, ad stabilitátem revocavérunt: non scuta movéntes, non arcus tendéntes, non sagíttas mitténtes, non pecúniam largiéntes, non in eloquéntia confidéntes. Pecúnia indigéntes, sed regnum cælórum possidéntes: non habéntes humána solátia, habéntes autem Dóminum secum. Ego enim, inquit, vobíscum sum usque ad consummatiónem sæculi. Peragrárunt univérsum orbem oves simul cum lupis: et vulnerátæ a béstiis non sunt oves, sed magis lupi ad óvium mansuetúdinem sunt convérsi.",
+   "6": "Quibus ergo vos láudibus prædicem fortíssimi Mártyres? Tolerástis, usque ad consummatiónem glóriæ, duríssimam quæstiónem, nec cessístis supplíciis, sed vobis pótius supplícia cessérunt. O quale fuit illud spectáculum Dómino, quam sublíme, quam magnum, quam accéptum! Quam lætus illic Christus fuit! quam libens in tálibus Servis suis pugnávit, et vicit! Prœliatóres atque assertóres sui nóminis eréxit, corroborávit, animávit. Et qui pro nobis mortem semel vicit, semper vincit in nobis. Hic est agon fídei nostræ, qua congrédimur, qua víncimus, qua coronámur.",
+   "7": "Qui sunt isti, qui ut nubes volant, et quasi colúmbæ ad fenéstras suas? Recte sancti Confessóres, quorum in præsénti memóriam ágimus, Nubes appelláti sunt: quia et verbis pluunt, et miráculis ac exémplis corúscant. Qui voláre quoque ut nubes dicúntur: quia in terra vivéntes, extra terram fuit omne quod egérunt. Unde et per quamdam Nubem dícitur: In carne ambulántes, non secúndum carnem militámus. Prióres enim patres conjúgiis utebántur, fílios procreábant, substántias possidébant, curis rei familiáris intendébant. Istos autem prophetíæ jam spíritu prævidens substántias desérere, conjúgia non appétere, fílios non procreáre, nihil in terra quærere, nihil possidére: non eos per terram velut hómines ambulántes, sed ut Nubes volántes nóminat.",
+   "8": "Apud Deum femíneus étiam mílitat sexus. Multæ namque féminæ ánimo viríli spiritálem milítiam gessérunt. Quædam enim interióris hóminis virtúte viros æquavérunt in agónibus Mártyrum: quædam étiam fortióres viris exstitérunt. Nam quibúsdam virórum ex ignávia mulíebri degenerántibus, illæ sexum infírmum viríli mente vicérunt, ac sic in testimónio virtútis, victríces pœnárum, viris labéntibus, constitérunt. Ex ipsis ergo sunt, quæ angélicum sacræ virginitátis replent chorum. Ex ipsis et illæ sunt, quæ gloriósis prœliis Confessórum et Mártyrum triúmphis corúscant.",
+   "9": "Mater Jerúsalem, cívitas sancta, sol tuus et cláritas tua, et omne bonum tuum est pulchérrimi Regis indefíciens contemplátio. Ipse Rex regum in médio tui, et púeri ejus in circúitu ejus. Ibi hymnídici Angelórum chori. Ibi socíetas supernórum cívium, ibi dulcis solémnitas ómnium ab hac tristi peregrinatióne ad tua gáudia redeúntium. Ibi Prophetárum próvidus chorus, ibi duodénus Apostolórum númerus, ibi innumerabílium Mártyrum victor exércitus, ibi sanctórum Confessórum sacer convéntus, ibi veri et perfécti mónachi, ibi sanctæ mulíeres, quæ voluptátes sæculi et sexus infirmitátem vicérunt; ibi púeri et puéllæ, qui annos suos sanctis móribus transcendérunt. Exsúltant omnes in própriis mansiónibus."
+  },
+  "resp": {
+   "1": [
+    "Summæ Trinitáti, símplici Deo, una divínitas, æquális glória, coætérna majéstas, Patri, Prolíque, sanctóque Flámini:",
+    "Qui totum subdit suis orbem légibus.",
+    [
+     "Præstet nobis grátiam Déitas beáta Patris, ac Nati, paritérque Spíritus almi."
+    ],
+    [
+     "Qui totum subdit.",
+     false
+    ]
+   ],
+   "2": [
+    "Felix namque es sacra Virgo María, et omni laude digníssima:",
+    "Quia ex te ortus est Sol justítiæ Christus Deus noster.",
+    [
+     "Ora pro pópulo, intérveni pro clero, intercéde pro devóto feminéo sexu: séntiant omnes tuum juvámen, quicúmque célebrant tuam solemnitátem."
+    ],
+    [
+     "Quia ex te ortus est.",
+     false
+    ]
+   ],
+   "3": [
+    "Te sanctum Dóminum in excélsis laudant omnes Angeli dicéntes:",
+    "Te decet laus Et honor, Dómine.",
+    [
+     "Chérubim quoque et Séraphim Sanctus proclámant, et omnis cælicus ordo, dicéntes."
+    ],
+    [
+     "Te decet laus.",
+     "Et honor Dómine."
+    ]
+   ],
+   "4": [
+    "Inter natos mulíerum non surréxit major Joánne Baptísta:",
+    "Qui viam Dómino præparávit in erémo.",
+    [
+     "Fuit homo missus a Deo, cui nomen erat Joánnes."
+    ],
+    [
+     "Qui viam Dómino.",
+     false
+    ]
+   ],
+   "5": [
+    "Qui sunt isti, qui ut nubes volant,",
+    "Et quasi colúmbæ ad fenéstras suas?",
+    [
+     "Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo."
+    ],
+    [
+     "Et quasi colúmbæ ad fenéstras suas.",
+     false
+    ]
+   ],
+   "6": [
+    "Lavérunt stolas suas, et cándidas eas fecérunt",
+    "In sánguine Agni.",
+    [
+     "Isti sunt, qui venérunt ex magna tribulatióne, et lavérunt stolas suas."
+    ],
+    [
+     "In sánguine Agni.",
+     "In sánguine Agni."
+    ]
+   ],
+   "7": [
+    "Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris:",
+    "Et vos símiles homínibus exspectántibus dóminum suum quando revertátur a núptiis.",
+    [
+     "Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit."
+    ],
+    [
+     "Et vos símiles.",
+     false
+    ]
+   ],
+   "8": [
+    "Audívi vocem de cælo veniéntem: Veníte omnes Vírgines sapientíssimæ:",
+    "Oleum recóndite in vasis vestris, dum sponsus advénerit.",
+    [
+     "Média nocte clamor factus est: Ecce sponsus venit."
+    ],
+    [
+     "Oleum recóndite.",
+     false
+    ]
+   ],
+   "9": [
+    "Concéde nobis, Dómine quæsumus, véniam delictórum, et intercedéntibus Sanctis, quorum hódie solémnia celebrámus, talem nobis tríbue devotiónem,",
+    "Ut ad eórum perveníre mereámur societátem.",
+    [
+     "Adjuvent nos eórum mérita, quos própria impédiunt scélera: excúset intercéssio, accúsat quos áctio: et qui eis tribuísti cæléstis palmam triúmphi, nobis véniam non déneges peccáti."
+    ],
+    [
+     "Ut ad eórum.",
+     "Ut ad eórum."
+    ]
+   ]
+  },
+  "rubrics": [
+   "I Vespers (p. 953): 'Capitulum Ecce ego Joánnes., Hymnus Jesu Salvátor sæculi., ℣. Lætámini., ad Magníficat Aña Beáti estis., ut in j. Vesperis Festi, pag. 925.' then the Oratio Omnipotens sempitérne Deus printed.",
+   "Matins (p. 953-954): Invitatory printed; 'Hymnus Jesu Salvátor sæculi., ut in j. Vesperis Festi, pag. 925. ¶ In tribus Nocturnis, Psalmi, Antiphonæ et ℣℣. ut in Festo, pag. 926. et sequentibus; cetera ut infra.'",
+   "Lauds and the Hours (p. 957): 'AD LAUDES ET HORAS. Omnia ut in Festo, pag. 935. servato modo Octavæ diei Solemnis.'",
+   "II Vespers (p. 958): 'IN II. VESPERIS. Ad Memoriam de Octava die Omnium Sanctorum Aña. Salvátor mundi ... ℣. Lætámini in Dómino ... Oratio. Omnipotens sempitérne Deus ...' (the Vespers are of the following feast, 9 Nov, with the memoria of the octave day)."
+  ],
+  "al": [
+   "Oráte pro nobis omnes Sancti Dei.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "pretiosa": {
+   "gospel": "Secúndum Matthæum. Cap. 5.",
+   "text": "In illo témpore: Videns Jesus turbas, ascéndit in montem, et cum sedísset, accessérunt ad eum discípuli ejus, et apériens os suum docébat eos dicens: Beáti páuperes spíritu."
+  },
+  "v2.magn": "Salvátor mundi salva nos omnes: sancta Dei Génitrix Virgo semper María ora pro nobis: précibus quoque sanctórum Apostolórum, Mártyrum et Confessórum atque sanctárum Vírginum supplíciter pétimus ut a malis ómnibus eruámur, bonísque ómnibus nunc et semper pérfrui mereámur.",
+  "v2.vr": [
+   "Lætámini in Dómino, et exsultáte justi.",
+   "Et gloriámini omnes recti corde."
+  ],
+  "note": "Read from the page images v2 pdf 1035 R - 1040 L. The octave day prints its own lessons (Homilies/Sermons) and responsories; nocturn psalms, antiphons and versicles 'ut in Festo'; Lauds and the Hours 'Omnia ut in Festo, pag. 935'. Resp. iij here has its * printed (after 'dicéntes :'), which confirms the division used on the feast."
  }
 }
