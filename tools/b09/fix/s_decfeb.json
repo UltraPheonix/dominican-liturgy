@@ -624,5 +624,44 @@
   "oratio": "Exaudi, quæsumus Dómine, preces nostras, quas in beáti Juliáni Confessóris tui atque Pontíficis solemnitáte deférimus: ut qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólvas peccátis. Per Dóminum.",
   "note": "Read from the page images. Printed in the Office of S. John Chrysostom (27 Jan); memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Exaudi' small capitals.",
   "not_ok": []
+ },
+ "S. Agnétis secúndo": {
+  "pages": "v1 pdf 954-955 (book pp. 868-869)",
+  "title": "Ad Memoriam S. Agnetis (in the Office of the Translation of S. Thomas, 28 Jan).",
+  "laud.ant": "Veni elécta mea, et ponam in te thronum meum: quia concupívit rex spéciem tuam.",
+  "laud.vr": [
+   "Adducéntur regi vírgines post eam.",
+   "Próximæ ejus afferéntur tibi."
+  ],
+  "oratio": "Deus, qui nos ánnua beátæ Agnétis Vírginis et Mártyris tuæ solemnitáte lætíficas: da ut quam venerámur offício, étiam piæ conversatiónis sequámur exémplo. Per Dóminum.",
+  "note": "Read from the page images. Printed at Lauds of the Translation of S. Thomas Aquinas (28 Jan): 'Ad Memoriam S. Agnetis Aña. Veni elécta mea ... ℣. Adducéntur ... Oratio.' (oratio at the top of pdf 955, ends 'Per.'). 'Deus' small capitals.",
+  "not_ok": []
+ },
+ "S. Pauli primi Eremítæ": {
+  "pages": "v1 pdf 955 (book p. 869)",
+  "title": "Item in j. Vesperis et Laudibus Memoria S. Pauli primi Eremitæ, Confessoris.",
+  "oratio": "Deus, qui nos beáti Pauli Confessóris tui ánnua solemnitáte lætíficas: concéde propítius ut cujus natalítia cólimus, étiam actiónes imitémur. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of S. Francis de Sales (29 Jan), after the memoria of the Octave of S. Vincent; memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Deus' small capitals.",
+  "not_ok": []
+ },
+ "Octava S. Vincéntii Mart.": {
+  "pages": "v1 pdf 955, 957 (book pp. 869, 871)",
+  "title": "EADEM DIE XXIX. JANUARII. IN OCTAVA S. VINCENTII M. MEMORIA IN I. VESPERIS ET LAUDIBUS.",
+  "rubrics": [
+   "(In the Office of S. Francis de Sales:) ... Memoria de Octava die S. Vincentii Martyris (nisi transferenda fuerit), ut infra sub titulo Eadem die xxix. Januarii. notatum est, pag. 871."
+  ],
+  "v1.ant": "Sacram præséntis diéi solemnitátem húmili celebrémus devotióne: qua invíctus Christi Martyr Vincéntius, tyránno devícto, insígnem victóriæ palmam cælo gaudens íntulit.",
+  "v1.vr": [
+   "Glória et honóre coronásti eum Dómine.",
+   "Et constituísti eum super ópera mánuum tuárum."
+  ],
+  "oratio": "Adesto Dómine supplicatiónibus nostris: ut qui ex iniquitáte nostra reos nos esse cognóscimus, beáti Vincéntii Mártyris tui intercessióne liberémur. Per Dóminum.",
+  "laud.ant": "Egrégius Dei Martyr Vincéntius, diris tormentórum supplíciis pro Christo alácriter superátis, ac felícis pugnæ agóne constánter expléto, tandem pretiósam resolútus in mortem cælo triúmphans spíritum réddidit.",
+  "laud.vr": [
+   "Coróna áurea super caput ejus.",
+   "Expréssa signo sanctitátis."
+  ],
+  "note": "Read from the page images. Memoria in I Vespers and Lauds; at Lauds 'Oratio Adésto Dómine., ut supra.' The oratio ends 'Per.'. 'Adesto' small capitals; 'Martyr' unaccented. Also printed on pdf 957: 'In utrisque Vesperis et Laudibus Memoria de Octava die S. Raymundi de Pennafort ... ut infra sub titulo Eadem die xxx. Januarii. notatum est, pag. 872.' (that octave memoria is in b03.json).",
+  "not_ok": []
  }
 }
