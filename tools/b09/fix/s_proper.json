@@ -1,0 +1,101 @@
+{
+ "Festívitas Ómnium Sanctórum": {
+  "pages": "v2 pdf 1007-1019 (book pp. 925-937)",
+  "rank": "Totum Duplex.",
+  "v1.ant": "O quam gloriósum est regnum, in quo cum Christo gaudent omnes Sancti! Amícti stolis albis sequúntur Agnum, quocúmque íerit.",
+  "v1.cap": [
+   "Apoc. 7.",
+   "Ecce ego Joánnes vidi álterum Angelum ascendéntem ab ortu solis, habéntem signum Dei vivi: et clamávit voce magna quátuor Angelis, quibus datum est nocére terræ et mari, dicens: Nolíte nocére terræ et mari, neque arbóribus, quoadúsque signémus servos Dei nostri in fróntibus eórum."
+  ],
+  "v1.resp": [
+   "Concéde nobis Dómine, quæsumus, véniam delictórum: et intercedéntibus Sanctis, quorum hódie solémnia celebrámus, talem nobis tríbue devotiónem,",
+   "Ut ad eórum perveníre mereámur societátem.",
+   "Adjuvent nos eórum mérita, quos própria impédiunt scélera: excúset intercéssio accúsat quos áctio: et qui eis tribuísti cæléstis palmam triúmphi, nobis véniam non déneges peccáti.",
+   "Ut ad eórum.",
+   "Ut ad eórum."
+  ],
+  "v1.hymn": [
+   "Jesu Salvátor sæculi / Redémptis ope súbveni: / Et pia Dei Génitrix / Salútem posce míseris.",
+   "Cœtus omnes Angélici, / Patriarchárum cúnei, / Et Prophetárum mérita / Nobis precéntur véniam.",
+   "Baptísta Christi prævius, / Et Cláviger æthéreus, / Cum céteris Apóstolis, / Nos solvant nexu críminis.",
+   "Chorus sacrátus Mártyrum, / Conféssio Sacerdótum, / Et Virginális cástitas / Nos a peccátis ábluant.",
+   "Monachórum suffrágia, / Omnésque Cives cælici / Annuant votis súpplicum, / Et vitæ poscant præmium!",
+   "Laus, honor, virtus, glória / Deo Patri et Fílio, / Sancto simul Paráclito, / In sempitérna sæcula. Amen."
+  ],
+  "v1.vr": [
+   "Lætámini in Dómino, et exsultáte justi.",
+   "Et gloriámini omnes recti corde."
+  ],
+  "v1.magn": "Beáti estis Sancti Dei omnes, qui meruístis consórtes fíeri cæléstium Virtútum et pérfrui claritátis glória: ideóque precámur ut mémores nostri, intercédere dignémini pro nobis ad Dóminum Deum nostrum.",
+  "oratio": "Dómine Deus noster multíplica super nos grátiam tuam: et quorum prævenímus gloriósa solémnia tríbue súbsequi in sancta professióne lætítiam. Per Dóminum.",
+  "mat.invit": "Regem regum Dóminum veníte adorémus: * Quia ipse est coróna Sanctórum ómnium.",
+  "mat.hymn": "Jesu Salvátor sæculi., ut in j. Vesperis.",
+  "mat.npsalms": [
+   [
+    8,
+    18,
+    102
+   ],
+   [
+    91,
+    33,
+    45
+   ]
+  ],
+  "mat.nants1": [
+   "Adésto Deus unus omnípotens, Pater et Fílius et Spíritus sanctus.",
+   "Sicut lílium inter spinas, sic amíca mea inter fílias.",
+   "Laudémus Dóminum, quem laudant Angeli, cui Chérubim et Séraphim Sanctus, Sanctus, Sanctus proclámant."
+  ],
+  "mat.nvr1": [
+   "Lætámini in Dómino, et exsultáte justi.",
+   "Et gloriámini omnes recti corde."
+  ],
+  "lesson_heads": {
+   "1": "(Ex Sermone Rabani, vel Maximi Tarentini.) Lectio j."
+  },
+  "lessons": {
+   "1": "Légimus in ecclesiásticis históriis quod sanctus Bonifácius Papa Quartus a Phoca Cæsare impetráverit donári Ecclésiæ templum Romæ, quod ab antíquis Pántheon vocabátur. In hoc ígitur, elimináta omni spurcítia, fecit ecclésiam sanctæ Dei Genitrícis atque ómnium Mártyrum, ut exclúsa multitúdine dæmonum, plebs univérsa in cápite Kalendárum Novémbrium, ad ecclésiam in honórem ómnium Sanctórum consecrátam convéniret. Crescénte ígitur religióne christiána, decrétum est ut per orbem terrárum memória ómnium Sanctórum ea die haberétur: ut quod humána fragílitas in solemnitátibus eórum minus plene peregísset, in hac sancta observatióne solverétur. Nunc ergo in ómnium primórdiis Sanctórum, laudáre cóndecet eum, qui cunctos cóndidit Sanctos.",
+   "2": "Beáta Dei Génitrix et semper Virgo María, templum Dómini, sacrárium Spíritus sancti, Virgo ante partum, Virgo in partu, Virgo post partum, præséntis solemnitátis diéi expers nullo modo credénda est. Hæc est enim, quæ Dei pópulum faciéndo monébat spérnere peritúri luxus sæculi, ac lenocínia mortális vitæ declináre: carnis quoque pudicítiam cum virginitátis honóre intra cordis hospítium observáre. Decébat eam, ómnium virtútum Regínam, fructum cunctis esse salútis perpétuæ: et sóciam Angelórum, omnes suis informáre exémplis. Unde et innumerábilis utriúsque sexus multitúdo ejus secúta est vestígia, relíctis nuptiárum cópulis.",
+   "3": "Princípium ac finis omnis creatúræ, supérna cælórum regna Spirítibus angélicis ad laudem et glóriam atque honórem sui nóminis ac majestátis, in perpétuum miro órdine collocávit. Novem autem esse Angelórum órdines ad Dei judícia ac ministéria complénda, testánte sacro elóquio, cognóvimus: quorum Principátus atque Potestátes subtíliter ac mirabíliter Dei omnipoténtis nutu distinguúntur. Talibúsque, a primórdio incipiéntis vitæ, beatórum Spirítuum distinctiónibus supérna cælórum regna a Deo Conditóre in perpétuum mirabíliter collocáta subsístunt. His ómnibus, fratres caríssimi, tam decóris ac Deo diléctis Angelórum agmínibus, hujus diéi solemnitátem crédimus esse consecrátam."
+  },
+  "resp": {
+   "1": [
+    "Summæ Trinitáti, símplici Deo, una divínitas, æquális glória, coætérna majéstas, Patri Prolíque sanctóque Flámini:",
+    "Qui totum subdit suis orbem légibus.",
+    [
+     "Præstet nobis grátiam Déitas beáta Patris ac Nati paritérque Spíritus almi."
+    ],
+    [
+     "Qui totum subdit.",
+     false
+    ]
+   ],
+   "2": [
+    "Felix namque es sacra Virgo María, et omni laude digníssima:",
+    "Quia ex te ortus est Sol justítiæ, Christus Deus noster.",
+    [
+     "Ora pro pópulo, intérveni pro clero, intercéde pro devóto feminéo sexu: séntiant omnes tuum juvámen, quicúmque célebrant tuam solemnitátem."
+    ],
+    [
+     "Quia ex te ortus est Sol justítiæ Christus Deus noster.",
+     false
+    ]
+   ],
+   "3": [
+    "Te sanctum Dóminum in excélsis laudant omnes Angeli dicéntes:",
+    "Te decet laus Et honor, Dómine.",
+    [
+     "Chérubim quoque et Séraphim Sanctus proclámant, et omnis cælicus ordo, dicéntes."
+    ],
+    [
+     "Te decet laus.",
+     "Et honor Dómine."
+    ]
+   ]
+  },
+  "mat.nants2": [
+   "Inter natos mulíerum non surréxit major Joánne Baptísta."
+  ]
+ }
+}
