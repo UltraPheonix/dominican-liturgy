@@ -744,5 +744,241 @@
    }
   },
   "note": "DIE XIV. AUGUSTI. S. EMYGDII EPISC. ET MART. DUPLEX. Printed: Oratio Deus, qui beátum Emygdium (h01.json; ends 'Per.'); 'IN II. NOCTURNO.' lessons iv-vj (no source heading); 'IN III. NOCTURNO. Homilia in Evangelium Si quis venit ad me, et non odit patrem suum., de Communi unius Martyris Pontificis, pag. 44*.'; 'In Laudibus Memoria S. Eusebii Presbyteri et Confessoris.' with its Oratio (comm.laud; also in h01.json). No I Nocturn rubric, responsories or other parts printed. Nothing printed here for the Vigil of the Assumption. For the Memoria of St Laurence on this feast see the 'Per Octavam S. Laurentii' rubric in S. Lauréntii Mart. (V. Magna est glória at Lauds, V. Posuísti at Vespers). As printed: lesson v 'declínans. sanctum' (see corrections); first words in small capitals ('Emygdius', 'Mox', 'Multis'). CORRECTED MISPRINTS (Joseph's ruling 12, 10 Dec 2026): lesson vj 'rábiém' → 'rábiem' (stray accent; v2 pdf 769, book p. 687); lesson v 'declínans. sanctum' → 'declínans, sanctum' (full stop before lower case; v2 pdf 768, book p. 686)."
+ },
+ "S. Hyacínthi Conf. O.P.": {
+  "pages": "v2 pdf 781-787 (book pp. 699-705)",
+  "v1.ant": "Diem celebrémus lætítiæ, qua cæli scandit átria Hyacínthus, lux Polóniæ, bina refúlgens glória.",
+  "v1.cap": [
+   "Eccli. 49.",
+   "Ipse est diréctus divínitus in pœniténtiam gentis, et tulit abominatiónes impietátis, et in diébus peccatórum corroborávit pietátem."
+  ],
+  "v1.resp": [
+   "Invénit Hyacínthus in aquis viam, et inter fluctus sémitam firmíssimam: stetit unda fluens,",
+   "Et ipse transívit tamquam per siccum.",
+   "Gestans in mánibus státuam Vírginis, undas sub pédibus firmávit flúminis.",
+   "Et ipse.",
+   "Et ipse."
+  ],
+  "v1.hymn": [
+   "In hoc Hyacínthi júbilo, / Lætis canámus vócibus, / Deúmque, pulso núbilo, / Puris colámus méntibus.",
+   "Dux et Pater Domínicus / Hunc veste sacra índuit: / Cunctísque mox appáruit / Vir factus apostólicus.",
+   "Patrem secútus fílius, / Patris refúlget móribus: / Ducis secútus trámitem, / Mundi triúmphat príncipem.",
+   "Hunc Virgo visit ínclyta, / Solátur et dat gáudia: / Miraculórum glória / Christi corúscat grátia.",
+   "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Tibi Deus sit glória / In sempitérna sæcula: / Et nos Hyacínthi précibus / Adjúnge cæli cœtibus. / Amen."
+  ],
+  "v1.hymn_rubric": "¶ Præcedens Stropha dicatur tantum infra Octavam Assumptionis. (printed after the strophe Maria Mater grátiæ, in the I Vespers and Matins hymns)",
+  "v1.vr": [
+   "Ora pro nobis beáte Hyacínthe.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v1.magn": "Magnus præco Hyacínthus ad justítiam erudívit multos: Christi subégit légibus divérsos natiónum pópulos.",
+  "mat.invit": "Grátiæ largitórem adorémus Dóminum, * Qui salútis præcónem glorificávit Hyacínthum.",
+  "mat.hymn": [
+   "Christi fidélis núntius / Dum prædicátor míttitur, / Præco salútis cælicus / Late per orbem fúnditur.",
+   "Ubique verbi sémina, / Rectíque spargit lúmina: / Fluunt ab ore fáculæ, / Vitæ corúscant régulæ.",
+   "Rectas salútis sémitas, / Dignósque mores édocet, / Verbóque tangens ánimas / Ad pœniténdum cómmovet.",
+   "Ab hoste prædas éripit, / Dum dura mollit péctora: / Cælóque dignos éfficit, / Dum frangit hostis róbora.",
+   "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Tibi Deus sit glória / In sempitérna sæcula: / Et nos Hyacínthi précibus / Adjúnge cæli cœtibus. / Amen."
+  ],
+  "mat.nants1": [
+   "Disciplínam et sciéntiam edóctus in juventúte sua, fructum dedit Hyacínthus in témpore suo.",
+   "Constitútus a Dómino promulgátor Evangélii, verbo, vita, miráculis dócuit pópulos, prædicans præcéptum ejus.",
+   "Voce sua lumen diffúndens fídei, a ténebris revocávit míllia pópuli."
+  ],
+  "mat.nvr1": [
+   "Amávit eum Dóminus, et ornávit eum.",
+   "Stolam glóriæ índuit eum."
+  ],
+  "lesson_heads": {
+   "1": "De Epístola beáti Pauli Apóstoli ad Philippénses. Lectio j. Cap. 3. et cap. 4.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "Ex Bulla Canoniz. ejus a Clemente VIII data anno 1594. xv. Kal. Maii. Lectio iv.",
+   "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 10."
+  },
+  "lessons": {
+   "1": "Fratres, ego me non árbitror comprehendísse. Unum autem: quæ quidem retro sunt oblivíscens, ad ea vero, quæ sunt prióra, exténdens meípsum, ad destinátum pérsequor, ad bravíum supérnæ vocatiónis Dei in Christo Jesu. Quicúmque ergo perfécti sumus, hoc sentiámus: et si quid áliter sápitis, et hoc vobis Deus revelábit. Verúmtamen ad quod pervénimus ut idem sapiámus, et in eádem permaneámus régula.",
+   "2": "Imitatores mei estóte fratres, et observáte eos qui ita ámbulant, sicut habétis formam nostram. Multi enim ámbulant, quos sæpe dicébam vobis (nunc autem et flens dico) inimícos Crucis Christi: quorum finis intéritus: quorum Deus venter est: et glória in confusióne ipsórum, qui terréna sápiunt. Nostra autem conversátio in cælis est.",
+   "3": "Unde étiam Salvatórem exspectamus Dóminum nostrum Jesum Christum, qui reformábit corpus humilitátis nostræ, configurátum córpori claritátis suæ, secúndum operatiónem, qua étiam possit subjícere sibi ómnia. Itaque fratres mei caríssimi, et desideratíssimi, gáudium meum, et coróna mea: sic state in Dómino, caríssimi.",
+   "4": "Natus est beátus Hyacínthus in Cramiénsi villa, Episcopátus Wratislaviénsis in Polónia, ex nobílibus christianísque paréntibus. Cracoviénsis Ecclésiæ Canónicus factus, exímia eruditióne ac pietáte síngulis exémplo fuit. Ab Ivóne deínde Epíscopo Cracoviénsi, pátruo suo, Romam perdúctus, ibídem mánibus beáti Patris Domínici hábitum Prædicatórum Ordinis suscépit. Inde Cracóviam revérsus, nascéntem Ordinem propagávit. Nihil eo demíssius, nihil modéstius. Virginitátem perpétuo cóluit, ac quo facílius carnem spirítui súbditam continéret, sese síngulis nóctibus usque ad sánguinis effusiónem, affligébat.",
+   "5": "Mira in ejus victu continéntia: solo pane et aqua sæpius jejunábat. Integras noctes in templo fundéndis précibus frequénter ducébat: et si quando fesso córpori quiétis áliquid indulgéndum erat, aut humi prostrátus, aut innixus altári quiescébat. Quidquid ei témporis ab oratióne vácuum supérerat, id omne vel coléndis sacris stúdiis, vel habéndis conciónibus, vel excipiéndis confessiónibus impendébat. Vix quisquam narráre valéret, quam várias, quamque díssitas regiónes, evangélicæ prædicatiónis causa peragráverit: quot pro Christi glória pertúlerit labóres, quotve infidéles ad Ecclésiam, fidéles ad pœniténtiam revocáverit.",
+   "6": "Cum demum admirábili vitæ génere annos prope quadragínta a professióne perduxísset: ipsa die Assumptiónis Deíparæ, in quam singulári pietáte ac devotióne fervébat, obdormívit in Dómino, anno Salútis millésimo ducentésimo quinquagésimo séptimo. Innúmeris vivens ac post mortem miráculis cláruit: inter quæ illud claríssimum memorátur, quod Vándalum flumen Villográdum Massóviæ urbem redundántibus aquis prætérfluens, siccis vestígiis, expánso super aquas pállio, una cum sóciis trajécerit. Relátus est in Sanctórum númerum a Cleménte Octávo. Quo ex témpore, festa ejus per totum ferme christiánum orbem, claríssimis lætítiæ significatiónibus celebrántur.",
+   "7": "Considera quáliter Dóminus non minórem curam habet ut mores eórum in mélius redúcat, quam ut signórum præbeat potestátem. Nam ut osténdat absque nobilitáte morum nihil signa valére; utque in nullum fastum ánimi atque tumórem incíderent, Gratis, inquit, accepístis: deínde, ne cupiditáte pecuniárum moveréntur, intulit, Gratis date. Nam ne, quasi sua ipsórum potestáte mirácula faciéntes, inde superbírent: Gratis, dixit, accepístis: nihil largímini iis, qui vos recípiunt. Non enim tamquam mercédem vestris labóribus débitam ista accepístis: mea enim est grátia. Sic ígitur áliis quoque hæc benefícia, quorum nullum potest condígnum præmium inveníri, gratis date.",
+   "8": "Post hæc, cum radícem ómnium malórum volúerit evéllere, vitiorúmque fundaméntum dirúere, Non possideátis, inquit, aurum, neque argéntum, neque pecúnias in zonis vestris: non peram in via, nec duas túnicas, neque calceaménta, neque virgam. Non dixit, Non accipiátis vobíscum; sed, Non possideátis: ut si et aliúnde recípere possent, recusárent tamen, ac perniciósam hanc ægritúdinem fúgerent. Quo deínde præcépto multa profécto compléctitur cómmoda: Primum, ut nulla de discípulis possit esse suspício; deínde ab omni sæculári cura sic ipsos líberos reddit, ut prædicatióni solum vacáre possint: demum imménsam suam poténtiam ipsis patéfacit: quod et póstea commemorávit, dicens: Numquid vobis tunc áliquid défuit, quando vos nudos absque cálceis misi?",
+   "9": "Illud étiam consideratióne dignum est, quod non incípiens statim dixit, Non possideátis aurum, neque argéntum: sed cum prius mundándi leprósos, ejiciéndi dæmónia potestátem eis déderit, tunc íntulit: Nihil possideátis, gratis accepístis, gratis date. Sic rebus ipsis dócuit, utília se et honésta et facília factu eis præcípere. Sed ínquies cétera quidem non absque ratióne certa dicta esse: quid autem, ut peram non hábeant in via, nec duas túnicas, nec virgam, nec calceaménta, quanam de causa eis injúnxit? Exactíssime certe sublimióris vitæ fundaménta vóluit jácere: sic et in superióribus, nullam de crástina die curam ipsos habére hortátur."
+  },
+  "resp": {
+   "1": [
+    "Dum Hyacínthum Polónia génuit, purum florem édidit, omni flore puriórem:",
+    "Gemmam novam prótulit, omni lápide pretiosiórem.",
+    [
+     "Flos est rédolens puritáte, gemma émicans virtúte."
+    ],
+    [
+     "Gemmam novam prótulit.",
+     false
+    ]
+   ],
+   "2": [
+    "Egréditur Hyacínthus de sua pátria, Romæ sacra invísit límina:",
+    "Relíctis pompis sæculi, claustrum subit Domínici.",
+    [
+     "Patrem sectátus óptimum, fit norma virtútum ómnium."
+    ],
+    [
+     "Relíctis pompis sæculi.",
+     false
+    ]
+   ],
+   "3": [
+    "Castitáte nítidus, caritáte férvidus, jejúniis et oratiónibus instábat assídue,",
+    "Et in lege Dómini meditabátur die ac nocte.",
+    [
+     "Carnem suam domábat pœniténtia, ut digna Deo mererétur fíeri hóstia."
+    ],
+    [
+     "Et in lege Dómini.",
+     "Et in lege Dómini."
+    ]
+   ],
+   "4": [
+    "Communicávit ei Dóminus sapiéntiæ suæ thesáurum, per evangélicæ prædicatiónis offícium",
+    "Fidélibus ac infidélibus lárgiter erogándum.",
+    [
+     "Pósuit verba sua in ore ejus, et cordis sui arcánum commísit ei."
+    ],
+    [
+     "Fidélibus ac infidélibus.",
+     false
+    ]
+   ],
+   "5": [
+    "Mater Dómini lætificávit eum in gáudio cum vultu suo, dicens: Gaude fili Hyacínthe,",
+    "Quia Fílio meo gratæ sunt preces tuæ.",
+    [
+     "Et quidquid peténdum dúxeris, me interveniénte consequéris."
+    ],
+    [
+     "Quia Fílio meo gratæ sunt preces tuæ.",
+     false
+    ]
+   ],
+   "6": [
+    "Invénit Hyacínthus in aquis viam, et inter fluctus sémitam firmíssimam: stetit unda fluens,",
+    "Et ipse transívit tamquam per siccum.",
+    [
+     "Gestans in mánibus státuam Vírginis, undas sub pédibus firmávit flúminis."
+    ],
+    [
+     "Et ipse transívit.",
+     "Et ipse transívit."
+    ]
+   ],
+   "7": [
+    "Egréssus in salútem pópuli, Aquilónis fugávit crímina:",
+    "Verbi calóre cælici frígida inflammávit péctora.",
+    [
+     "Virtúte magna præditus, culpæ destrúxit impérium, et mente semper férvidus, curam gessit fidélium."
+    ],
+    [
+     "Verbi calóre cælici.",
+     false
+    ]
+   ],
+   "8": [
+    "Sui nóminis præcónem exímium mirificávit Dóminus Hyacínthum:",
+    "Ut mórtuos suscitáret, cæcos illumináret, variísque languóribus sanáret deténtos.",
+    [
+     "In vita sua fecit monstra, et in morte operátus est mirabília."
+    ],
+    [
+     "Ut mórtuos suscitáret.",
+     false
+    ]
+   ],
+   "9": [
+    "Dum Hyacínthus de sæculo erípitur, cum ingénti lúmine in cælum véhitur:",
+    "Occúrrit chorus psalléntium, Súscipit Regína vírginum.",
+    [
+     "Dum scandit cæli sídera, consecutúrus præmia."
+    ],
+    [
+     "Occúrrit chorus psalléntium.",
+     "Súscipit Regína vírginum."
+    ]
+   ]
+  },
+  "mat.nants2": [
+   "Constituísti eum Dómine singuláriter in spe, quóniam die ac nocte invocábat te.",
+   "Intendébant turbæ voci prædicatiónis ejus, et mirabántur grátiam miraculórum ejus.",
+   "In signis et prodígiis portávit coram pópulis multis admirábile nomen Dómini."
+  ],
+  "mat.nvr2": [
+   "Justum dedúxit Dóminus per vias rectas.",
+   "Et osténdit illi regnum Dei."
+  ],
+  "mat.nants3": [
+   "Divíni verbi sémine Christo génuit pópulos, et ad níhilum dedúxit malígnum.",
+   "In virtúte tua Dómine mundi purgávit vítia, dæmonum ac mortis fórtiter súbruit jura.",
+   "Innocens mánibus et mundo corde ascéndit in montem Dómini, qui super aquas ambulávit intrépidus."
+  ],
+  "mat.nvr3": [
+   "Justus ut palma florébit in domo Dómini.",
+   "Sicut cedrus Líbani multiplicábitur."
+  ],
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Eúntes prædicáte, dicéntes: Quia appropinquávit regnum cælórum. Et réliqua.",
+  "homily7": "Homilía sancti Joánnis Chrysóstomi. (Hom. 33. in Matth.)",
+  "al": [
+   "Ora pro nobis beáte Hyacínthe.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Signo Crucis confrégit fluctus, quos elevavérunt flúmina in aquis multis.",
+   "Plácuit Deo in sanctitáte ánimæ suæ: introívit in átria ejus in exsultatióne.",
+   "Quasi tuba exaltávit vocem suam, ut confiteréntur tibi pópuli Deus.",
+   "Benedícant mária et flúmina Dómino, qui aquas flúminis solidávit sub pédibus Hyacínthi.",
+   "Omnes pópuli laudent Dóminum, qui vivéntem et vita functum mirificávit servum suum Hyacínthum."
+  ],
+  "laud.cap": [
+   "Eccli. 49.",
+   "Ipse est diréctus divínitus in pœniténtiam gentis, et tulit abominatiónes impietátis, et in diébus peccatórum corroborávit pietátem."
+  ],
+  "laud.hymn": [
+   "Vox pura laudet éxitum, / Et cor Hyacínthi méritum: / Corúsca lustrat ágmina, / Bina decórus láurea.",
+   "Hunc vita clara índicat, / Divérsa signa íntonant: / Secréta, quæ hic nóverat, / Totum per orbem prædicant.",
+   "Ventis et undis ímperat, / Fluctus tuméntes édomat: / Aquæ stupéscunt flúminum, / Itérque præbent sólidum.",
+   "Vitæ resúrgunt mórtui, / Claudíque dantur gréssui, / Cæcis patéscunt lúmina, / Fantur Dei magnália.",
+   "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Tibi Deus sit glória / In sempitérna sæcula: / Et nos Hyacínthi précibus / Adjúnge cæli cœtibus. / Amen."
+  ],
+  "laud.vr": [
+   "Justus germinábit sicut lílium.",
+   "Et florébit in ætérnum ante Dóminum."
+  ],
+  "laud.bened": "Prædicávit verbum Dei in omni pópulo, ad dandam sciéntiam salútis plebi ejus, in remissiónem peccatórum eórum.",
+  "sext": {
+   "cap": [
+    "Isa. 42.",
+    "Ecce servus meus, suscípiam eum: eléctus meus, complácuit sibi in illo ánima mea: dedi spíritum meum super eum."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Isa. 58.",
+    "Clama, ne cesses, quasi tuba exálta vocem tuam, et annúntia pópulo meo scélera eórum, et dómui Jacob peccáta eórum."
+   ]
+  },
+  "v2.ant": "Signo Crucis confrégit fluctus, quos elevavérunt flúmina in aquis multis.",
+  "v2.vr": [
+   "Ora pro nobis beáte Hyacínthe.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v2.magn": "Prædicatórum Ordinis flos pulchérrime Hyacínthe, tua canéntes mérita tui nos ímbue odóris fragrántia.",
+  "octave_days": {
+   "_rubric": "PER OCTAV. S. HYACINTHI (book p. 705): Ad Memoriam in Laudibus Aña. O beáte Hyacínthe preces nostras súscipe: tuis adjúti suffrágiis cæli fruámur gáudiis. Ad Memoriam in Vesperis Aña. Tuum Dómine fac sentiámus auxílium, qui beáti Hyacínthi depóscimus patrocínium. (No V. or Oratio printed with them.)"
+  },
+  "note": "DIE XVI. AUGUSTI. S. HYACINTHI CONF. ORD. PRÆD. TOTUM DUPLEX. Full Office read from the page (pp. 699-705). AD I. VESPERAS: 'Super Psalmos Aña. Diem celebrémus ... Psalmus Laudáte púeri Dóminum. cum ceteris, pag. 145.'; chapter (Eccli. 49.), R., hymn In hoc Hyacínthi júbilo, V., Magnificat Magnus præco, Oratio Deus, qui beátum Hyacínthum (h01.json; printed at I Vespers and Lauds, ends 'Per.'). In all three hymns the strophe 'Maria Mater grátiæ' is followed by '¶ Præcedens Stropha dicatur tantum infra Octavam Assumptionis.' (v1.hymn_rubric). AD MATUTINUM: invitatory, hymn Christi fidélis núntius; I Nocturn antiphons with 'Psalmi de Communi unius Confessoris, pag. 68* et sequentibus.' (mat.nants1-3, mat.nvr1-3 for the three Nocturns); lessons i-iij (Philipp. 3-4), iv-vj 'Ex Bulla Canoniz. ejus a Clemente VIII data anno 1594. xv. Kal. Maii.', vij-ix (Matth. 10, homily of St John Chrysostom); RR. j-ix. Ante Laudes V. Ora pro nobis beáte Hyacínthe. 'AD LAUDES ET PER HORAS ANTIPHONÆ' (first with 'Psalmus Dóminus regnávit, cum ceteris, pag. 17.'), chapter, hymn Vox pura, V., Benedictus antiphon, Oratio. 'AD TERTIAM. Capitulum Ipse est diréctus., ut in Laudibus. ¶ RR. et VV. Horarum de Communi unius Confessoris, pag. 76*.'; Sext and None chapters proper. 'AD II. VESPERAS. Super Psalmos Aña. Signo Crucis ... Psalmus Dixit Dóminus. cum ceteris de Communi unius Confessoris, pag. 76*. Capitulum Ipse est diréctus., Hymnus In hoc Hyacínthi júbilo. et V. Ora pro nobis., ut in j. Vesperis, pag. 699.' Magnificat Prædicatórum Ordinis flos; then PER OCTAV. S. HYACINTHI (octave_days). Before it (p. 699) the end of 'Per Octavam Assumptionis' (other helper). As printed: lesson iij 'exspectámus' unaccented ('exspectamus', 500 dpi); lesson ij 'intéritus: quorum'; first words in small capitals ('Ipse', 'Fratres', 'Imitatores', 'Unde', 'Natus', 'Mira', 'Cum', 'Considera', 'Post', 'Illud', hymn strophes 'Dux', 'Patrem', 'Hunc', 'Maria', 'Tibi', 'Ubique', 'Rectas', 'Ab', 'Vox', 'Ventis', 'Vitæ'); III Nocturn ant. 2 'dæmonum' (no accent on æ, as printed)."
  }
 }
