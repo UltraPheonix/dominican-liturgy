@@ -367,5 +367,49 @@
    ]
   },
   "note": "DIE III. AUGUSTI. IN INVENTIONE CORPORIS S. STEPHANI PROTOMART. SIMPLEX. AD I. VESPERAS (no antiphon/psalm rubric for the Simplex): chapter Act. 6., 'Hymnus Deus tuórum mílitum., pag. 38*.', V. Glória et honóre, Magnificat Osténdit sanctus Gamáliel, Oratio Da nobis (h01.json; printed in full here and at Lauds ending 'qui tecum vivit...'), then the rubric on the memoria conclusion (oratio_memoria_conclusion) and the Duplex rubric (v1_duplex: 'Ubi hoc Festum Duplex fuerit aut Totum Duplex, dicatur super Psalmos Aña. Lætábitur justus ... Capitulum Stéphanus autem., ut supra. R. Sancte Dei ... Cetera non mutentur.'). AD MATUTINUM: invitatory Adorémus Regem magnum; 'Hymnus Deus tuórum mílitum., pag. 38*.'; '¶ In tribus Nocturnis fiant quæ hic notata non sunt de Communi unius Martyris, pag. 39*. et sequentibus.' 'IN I. NOCTURNO. Lectiones de Scriptura currente.'; lessons iv-vj, vij-ix; only R. ix is printed (RR. j-viij from the Common). Ante Laudes V. Ora pro nobis beáte Stéphane. 'AD LAUDES ET PER HORAS ANTIPHONÆ' (first with 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'), chapter, hymn Martyr Dei, V., Benedictus antiphon, Oratio. Terce: 'Capitulum Stéphanus autem., ut in Laudibus.' Nothing for II Vespers (St Dominic follows, p. 646, with 'Deinde fiat Memoria S. Stephani Protomartyris' in his I Vespers: that belongs to the St Dominic helper). As printed: Terce R. 'Glória Patri.' written out in full; Sext R. cue 'Super.'; Lauds chapter has a comma 'fortitúdine, faciébat' (I Vespers chapter none); lesson vj 'attigisset' unaccented; first words in small capitals ('Stephanus', 'Sanctorum', 'Ejus', 'Ad', 'Observa', 'In', 'Alii', 'Martyr', 'Tui', 'Soluta', 'Deo', 'Cum', 'Positis'). CORRECTED MISPRINTS (Joseph's ruling 12, 10 Dec 2026): lesson vj 'gloriosissími' → 'gloriosíssimi' (accent misplaced; v2 pdf 725, book p. 643)."
+ },
+ "S. Maríæ ad Nives": {
+  "pages": "v2 pdf 738-739 (book pp. 656-657)",
+  "lessons": {
+   "4": "Liberio Summo Pontífice, Joánnes Patrícius Románus, et uxor pari nobilitáte, cum líberos non suscepissent, quos bonórum herédes relínquerent, suam hereditátem sanctíssimæ Vírgini Dei Matri vovérunt, ab ea summis précibus assídue peténtes, ut in quod pium opus eam pecúniam potíssimum erogári vellet, áliquo modo significáret. Quorum preces et vota ex ánimo facta beáta Virgo María benígne áudiens, miráculo comprobávit.",
+   "5": "Nonis ígitur Augústi, quo témpore in Urbe máximi calóres esse solent, noctu nix partem collis Exquilíni contéxit. Qua nocte Dei Mater separátim Joánnem et cónjugem in somnis admónuit, ut quem locum nive conspérsum vidérent, in eo ecclésiam ædificárent, quæ Maríæ Vírginis nómine dicarétur: se enim ita velle ab ipsis herédem institúi. Quod Joánnes ad Libérium Pontificem détulit: qui idem per sómnium sibi contigisse affirmávit.",
+   "6": "Quare solémni Sacerdótum et pópuli supplicatióne ad collem venit nive coopértum, et in eo locum ecclésiæ signávit, quæ Joánnis et uxóris ejus pecúnia exstrúcta est, póstea a Xysto Tértio restitúta. Váriis nomínibus primum est appelláta: Basílica Libérii, Sancta María ad Præsépe. Sed cum multæ jam essent in Urbe ecclésiæ sub nómine sanctæ Maríæ Vírginis: ut Basílica, quæ novitáte miráculi ac dignitáte céteris ejúsdem nóminis Basílicis præstáret, vocábuli étiam excelléntia significarétur, Ecclésia sanctæ Maríæ Majóris dicta est. Cujus dedicatiónis memória ex nive, quæ hac die mirabíliter cécidit, anniversária celebritáte cólitur."
+  },
+  "resp": {
+   "4": [
+    "Solémnitas gloriósæ Vírginis Maríæ ex sémine Abrahæ ortæ de tribu Juda, clara ex stirpe David:",
+    "Cujus vita ínclyta cunctas illústrat ecclésias.",
+    [
+     "Regáli ex progénie María exórta refúlget."
+    ],
+    [
+     "Cujus vita ínclyta.",
+     false
+    ]
+   ],
+   "5": [
+    "Solémnitas tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo:",
+    "Ex te enim ortus est Sol justítiæ Christus Deus noster, qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
+    [
+     "Felix namque es, quæ sola Genitrícis dignitátem obtinuísti, et virginálem pudicítiam non amisísti."
+    ],
+    [
+     "Ex te enim ortus est.",
+     false
+    ]
+   ],
+   "6": [
+    "Ad nutum Dómini nostrum ditántis honórem,",
+    "Sicut spina rosam génuit Judæa Maríam.",
+    [
+     "Ut vítium virtus operíret, grátia culpam."
+    ],
+    [
+     "Sicut spina rosam.",
+     "Sicut spina rosam."
+    ]
+   ]
+  },
+  "note": "DIE V. AUGUSTI. S. MARIÆ AD NIVES. DUPLEX. Printed (p. 656): 'Omnia quæ hic notata non sunt (etiam Lectiones primi et tertii Nocturni) dicantur ut in Festis B. Mariæ V., pag. 1*. et sequentibus.' 'IN II. NOCTURNO.' lessons iv-vj (no source heading) with RR. iv-vj, each lesson preceded by its printed Benedictio (iv 'Ab hoste malígno erípiat nos Dei Génitrix Virgo.', v 'Jesus Maríæ Fílius sit nobis clemens et propítius.', vj 'Stella María maris succúrrat piíssima nobis.'). Oratio from the Common (h00.json has Concéde nos famulos for this feast at p. 655/658). Before it (p. 656) the end of the St Dominic octave Memoria at Vespers (St Dominic helper). The Memoria of S. María ad Nives within the Transfiguration (p. 658, pdf 740) belongs to that Office (other helper). As printed: lesson iv first word 'Liberio' in small capitals (later 'Libérium'), 'Pontífice' accented; lesson iv 'suscepissent' and lesson v 'Pontificem' (fi ligature), 'contigisse' unaccented (600 dpi); 'Patrícius'; R. iv no comma after 'Abrahæ'."
  }
 }
