@@ -775,12 +775,15 @@
  },
  "_commons": {
   "Commune in Festis B. Mariæ Virginis": {
-   "pages": "v2 pdf 1115-1124 (book p. 1*-10*)",
+   "pages": "v2 pdf 1115-1125 (book p. 1*-11*)",
    "title": "IN FESTIS B. MARIÆ VIRGINIS.",
    "rubrics": [
     "I Vespers (p. 1*): 'Super Psalmos Aña. Hæc est Regína ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'",
     "Hymn (p. 1*): 'Hic genuflectitur usque ad Sumens illud Ave.'",
-    "Compline (p. 1*): 'AD UTRUMQUE COMPLETOR. Super Psalmos Aña. Virgo María ... In fine Hymni dicantur duæ Strophæ María Mater. et Glória tibi., ut in fine Hymni ad Matutinum. ¶ Dicantur etiam ad Laudes et ad omnes Horas, Vesperis tantum exceptis. Ad Nunc dimittis Aña. Corde et ánimo ...'"
+    "Compline (p. 1*): 'AD UTRUMQUE COMPLETOR. Super Psalmos Aña. Virgo María ... In fine Hymni dicantur duæ Strophæ María Mater. et Glória tibi., ut in fine Hymni ad Matutinum. ¶ Dicantur etiam ad Laudes et ad omnes Horas, Vesperis tantum exceptis. Ad Nunc dimittis Aña. Corde et ánimo ...'",
+    "Lauds (p. 9*): 'AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Solémnitas ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.' Lauds chapter followed by '℟. Deo grátias.' (p. 10*).",
+    "Prime (p. 10*): '℟. Jesu Christe. ℣. Qui natus es de Vírgine María. ¶ Infra Septuagesimam non dicitur Allelúia. in Responsoriis Horarum.'",
+    "II Vespers (p. 11*): 'Super Psalmos Aña. Solémnitas gloriósæ ... Psalmus Dixit Dóminus. cum ceteris de Communi unius Virginis, pag. 96*. Capitulum Ego quasi vitis., Hymnus Ave maris stella., et ℣. Ora pro nobis., ut in j. Vesperis.'"
    ],
    "v1": {
     "ants": [
@@ -820,7 +823,7 @@
     "nunc": "Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ."
    },
    "not_ok": [],
-   "note": "Read from the page images (vol. 2, appendix pp. 1*-10*). Psalms printed in full are not retyped. Resp. ix: after the Glória the book prints 'Glória Patri. Christus Deus noster.' (the repeat after the Glória is 'Christus Deus noster').",
+   "note": "Read from the page images (vol. 2, appendix pp. 1*-10*). Psalms printed in full are not retyped. Resp. ix: after the Glória the book prints 'Glória Patri. Christus Deus noster.' (the repeat after the Glória is 'Christus Deus noster'). Psalms: I Vespers Laudáte púeri cum ceteris (p. 145); Matins I Noct. 8, 18, 23; II Noct. 44, 45, 86; III Noct. 95, 96, 97 (printed in full); Lauds Dóminus regnávit cum ceteris (p. 17); II Vespers Dixit Dóminus cum ceteris de Communi unius Virginis (p. 96*). The oratio is the same at I Vespers and Lauds (Supplicationem servórum ... Per eúmdem.).",
    "mat": {
     "invit": "Solemnitátem Vírginis Maríæ celebrémus: * Christum ejus Fílium adorémus Dóminum.",
     "hymn": [
@@ -1008,7 +1011,107 @@
    "al": [
     "Ora pro nobis sancta Dei Génitrix.",
     "Ut digni efficiámur promissiónibus Christi."
-   ]
+   ],
+   "laud": {
+    "ants": [
+     "Solémnitas gloriósæ Vírginis Maríæ ex sémine Abrahæ ortæ de tribu Juda, clara ex stirpe David.",
+     "Solémnitas est hódie sanctæ Maríæ Vírginis, cujus vita ínclyta cunctas illústrat Ecclésias.",
+     "Regáli ex progénie María exórta refúlget: cujus précibus nos adjuvári mente et spíritu devotíssime póscimus.",
+     "Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ.",
+     "Cum jucunditáte solemnitátem sanctæ Maríæ celebrémus, ut ipsa pro nobis intercédat ad Dóminum Jesum Christum."
+    ],
+    "cap": [
+     "Eccli. 24.",
+     "Ego quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis."
+    ],
+    "hymn": [
+     "O gloriosa Dómina, / Excélsa supra sídera: / Qui te creávit próvide / Lactásti sacro úbere.",
+     "Quod Heva tristis ábstulit / Tu reddis almo gérmine: / Intrent ut astra flébiles, / Cæli fenéstra facta es.",
+     "Tu Regis alti jánua / Et porta lucis fúlgida: / Vitam datam per Vírginem / Gentes redémptæ pláudite.",
+     "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+     "Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+    ],
+    "vr": [
+     "Elégit eam Deus, et præelégit eam.",
+     "Et habitáre eam facit in tabernáculo suo."
+    ],
+    "bened": "Solemnitátem hodiérnam perpétuæ Vírginis Genitrícis Dei Maríæ solémniter celebrémus, qua celsitúdo throni procéssit, allelúia.",
+    "oratio": "Supplicationem servórum tuórum Deus miserátor exáudi: ut qui in solemnitáte Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem."
+   },
+   "prime": {
+    "resp_verse": [
+     "Jesu Christe.",
+     "Qui natus es de Vírgine María."
+    ],
+    "rubric": "¶ Infra Septuagesimam non dicitur Allelúia. in Responsoriis Horarum."
+   },
+   "terce": {
+    "cap": [
+     "Eccli. 24.",
+     "Ego quasi vitis., ut in Laudibus."
+    ],
+    "resp": [
+     "Sancta Dei Génitrix, Virgo semper María,",
+     "Allelúia, allelúia.",
+     "Intercéde pro nobis ad Dóminum Deum nostrum.",
+     "Allelúia.",
+     "Sancta Dei Génitrix."
+    ],
+    "vr": [
+     "Post partum Virgo invioláta permansísti.",
+     "Dei Génitrix intercéde pro nobis."
+    ]
+   },
+   "sext": {
+    "cap": [
+     "Eccli. 24.",
+     "Transite ad me omnes qui concupíscitis me, et a generatiónibus meis implémini: spíritus enim meus super mel dulcis, et heréditas mea super mel et favum."
+    ],
+    "resp": [
+     "Post partum Virgo invioláta permansísti,",
+     "Allelúia, allelúia.",
+     "Dei Génitrix intercéde pro nobis.",
+     "Allelúia.",
+     "Post partum Virgo."
+    ],
+    "vr": [
+     "Speciósa facta es, et suávis.",
+     "In delíciis tuis sancta Dei Génitrix."
+    ]
+   },
+   "none": {
+    "cap": [
+     "Eccli. 24.",
+     "Qui audit me, non confundétur: et qui operántur in me, non peccábunt. Qui elúcidant me, vitam ætérnam habébunt."
+    ],
+    "resp": [
+     "Speciósa facta es, et suávis,",
+     "Allelúia, allelúia.",
+     "In delíciis tuis sancta Dei Génitrix.",
+     "Allelúia.",
+     "Speciósa."
+    ],
+    "vr": [
+     "Elégit eam Deus, et præelégit eam.",
+     "Et habitáre eam facit in tabernáculo suo."
+    ]
+   },
+   "v2": {
+    "ants": [
+     "Solémnitas gloriósæ Vírginis Maríæ ex sémine Abrahæ ortæ de tribu Juda, clara ex stirpe David."
+    ],
+    "cap": [
+     "Eccli. 24.",
+     "Ego quasi vitis., ut in j. Vesperis."
+    ],
+    "hymn": "Ave maris stella., ut in j. Vesperis.",
+    "vr": [
+     "Ora pro nobis sancta Dei Génitrix.",
+     "Ut digni efficiámur promissiónibus Christi."
+    ],
+    "magn": "Solémnitas tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam."
+   },
+   "oratio": "Supplicationem servórum tuórum Deus miserátor exáudi: ut qui in solemnitáte Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem."
   }
  }
 }
