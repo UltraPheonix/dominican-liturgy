@@ -475,7 +475,7 @@
   "note": "Read from the page images v2 pdf 1035 R - 1040 L. The octave day prints its own lessons (Homilies/Sermons) and responsories; nocturn psalms, antiphons and versicles 'ut in Festo'; Lauds and the Hours 'Omnia ut in Festo, pag. 935'. Resp. iij here has its * printed (after 'dicéntes :'), which confirms the division used on the feast."
  },
  "Festívitas Ómnium Sanctórum Ordinis Prædicatórum": {
-  "pages": "v2 pdf 1040-1049 (book pp. 958-967)",
+  "pages": "v2 pdf 1040-1050 (book pp. 958-968)",
   "title": "Die IX. Novembris. In Festivitate Omnium Sanctorum Ordinis Prædicatorum. Totum Duplex.",
   "v1.ant": "Suscitávit Dóminus a terra ínopes, et collocávit cum princípibus, fáciens Domínicum in cælésti domo Patrem filiórum lætántem.",
   "v1.cap": [
@@ -511,9 +511,14 @@
   "mat.hymn": "Jesu coróna Cælitum., ut in j. Vesperis.",
   "rubrics": [
    "I Vespers (p. 958): 'Super Psalmos Aña. Suscitávit Dóminus ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'",
-   "Matins (p. 959): 'Hymnus Jesu coróna Cælitum., ut in j. Vesperis.'"
+   "Matins (p. 959): 'Hymnus Jesu coróna Cælitum., ut in j. Vesperis.'",
+   "Lauds (p. 966): 'AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Domum tuam ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.'",
+   "Lauds (p. 967): 'Ad Memoriam S. Theodori Martyris. Oratio. Deus, qui nos beáti Theodóri ...'",
+   "Terce (p. 967): 'Capitulum Quos præscívit., ut in Laudibus.'",
+   "II Vespers (p. 968): 'Super Psalmos Aña. Domum tuam ... Psalmus Dixit Dóminus. cum ceteris de Communi plurimorum Martyrum, pag. 62*. Capitulum Quos præscívit. et Hymnus Jesu coróna cælitum., ut in j. Vesperis, pag. 958.'",
+   "After II Vespers (p. 968): '¶ Crastina die, nisi sit impedita, celebretur Anniversarium Fratrum et Sororum defunctorum Ordinis nostri ...' (not read further: it belongs to the Office of the Dead)."
   ],
-  "note": "Ruling 12 (obvious misprint corrected): I Vespers antiphon p. 958 prints 'ınopes' (dotless i, no accent: broken type); written 'ínopes'.",
+  "note": "Ruling 12 (obvious misprint corrected): I Vespers antiphon p. 958 prints 'ınopes' (dotless i, no accent: broken type); written 'ínopes'. The antiphons of Lauds serve also the Little Hours ('AD LAUDES ET PER HORAS ANTIPHONÆ', p. 966). Short responsories printed with Allelúia (Totum Duplex, as the rubric of the Commune Apostolorum p. 26* prescribes). Terce/Sext/None print no Oratio (that of Lauds). In the Lauds hymn 'Simúlque' and in resp. j 'Dominicus', 'inclytus' as printed.",
   "mat.npsalms": [
    [
     1,
@@ -645,6 +650,17 @@
      "Et laudem eórum núntiet ecclésia.",
      false
     ]
+   ],
+   "9": [
+    "Concéde nobis Dómine quæsumus, véniam delictórum: et intercedéntibus Sanctis, quorum hódie solémnia celebrámus, talem nobis tríbue devotiónem,",
+    "Ut ad eórum perveníre mereámur societátem.",
+    [
+     "Adjuvent nos eórum mérita, quos própria impédiunt scélera: excúset intercéssio, accúsat quos áctio: et qui eis tribuísti cæléstis palmam triúmphi, nobis véniam non déneges peccáti."
+    ],
+    [
+     "Ut ad eórum.",
+     "Ut ad eórum."
+    ]
    ]
   },
   "mat.nants2": [
@@ -666,6 +682,95 @@
    "Et apud Dóminum est merces eórum."
   ],
   "gospel7": "In illo témpore: Dixit Petrus ad Jesum: Ecce nos reliquimus ómnia, et secúti sumus te: quid ergo erit nobis? Et réliqua.",
-  "homily7": "Homilía sancti Ambrósii Epíscopi. (In Psal. 118. Serm. 8. post initium.)"
+  "homily7": "Homilía sancti Ambrósii Epíscopi. (In Psal. 118. Serm. 8. post initium.)",
+  "al": [
+   "Oráte pro nobis Sancti et Sanctæ Dei.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Domum tuam Dómine decet sanctitúdo, qua in terris mícuit Fratrum multitúdo.",
+   "Stant in conspéctu Dómini in exsultatióne quos Ordo hic exércuit multíplici agóne.",
+   "Laborávit in terra desérta, ínvia et inaquósa: quiéscit nunc in Pátria, cælórum tenens átria, phalanx religiósa.",
+   "Benedícunt spíritus et ánimæ justórum Dómino: sancti et húmiles corde laudant et superexáltant eum in sæcula.",
+   "Aquæ omnes, quæ super cælos sunt, et cæli cælórum laudent Dóminum in Sanctis ejus, quos progénuit Ordo Prædicatórum."
+  ],
+  "laud.cap": [
+   "Rom. 8.",
+   "Quos præscívit, et prædestinávit confórmes fíeri imáginis Fílii sui, ut sit ipse primogénitus in multis frátribus, hos et vocávit: et quos vocávit, hos et justificávit: quos autem justificávit, illos et glorificávit."
+  ],
+  "laud.hymn": [
+   "Salvete Cedri Líbani / Plantæ viréntes Ordinis, / Quæ prata nunc cæléstia / Implétis almo gérmine.",
+   "Vos Trinitátis glória / Ætérna circumpléctitur, / Vos aura Matris Vírginis / Mulcet piis favóniis:",
+   "Vos Angelórum cúriæ / Cingunt choréa pérpetim: / Et írrigant puríssimi / Æternitátis rívuli.",
+   "O inclytæ propágines / Vestros juváte fílios: / In valle mæsta débiles / Nos roboráte súrculos.",
+   "Sit laus Patri cum Fílio, / Simúlque dulci Flámini, / Læti quibúscum vívitis / In sempitérno lúmine. Amen."
+  ],
+  "laud.vr": [
+   "Sancti et justi in Dómino gaudéte.",
+   "Vos elégit Deus in hereditátem sibi."
+  ],
+  "laud.bened": "Dóminus Deus Israel eréxit cornu salútis nobis in domo Domínici púeri sui: ut serviámus illi in sanctitáte et justítia coram ipso, ómnibus diébus nostris.",
+  "tert": {
+   "cap": [
+    "Rom. 8.",
+    "Quos præscívit., ut in Laudibus."
+   ],
+   "rb": [
+    "Lætámini in Dómino, et exsultáte justi,",
+    "Allelúia, allelúia.",
+    "Et gloriámini omnes recti corde.",
+    "Allelúia.",
+    "Lætámini in Dómino."
+   ],
+   "vr": [
+    "Exsúltent justi in conspéctu Dei.",
+    "Et delecténtur in lætítia."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Eccli. 44.",
+    "Laudemus viros gloriósos, et paréntes nostros in generatióne sua. Multam glóriam fecit Dóminus magnificéntia sua a sæculo."
+   ],
+   "rb": [
+    "Exsúltent justi in conspéctu Dei,",
+    "Allelúia, allelúia.",
+    "Et delecténtur in lætítia.",
+    "Allelúia.",
+    "Exsúltent justi."
+   ],
+   "vr": [
+    "Justi autem in perpétuum vivent.",
+    "Et apud Dóminum est merces eórum."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Eccli. 44.",
+    "In testaménto stetit semen eórum: et fílii eórum propter illos usque in ætérnum manent: semen eórum et glória eórum non derelinquétur."
+   ],
+   "rb": [
+    "Justi autem in perpétuum vivent,",
+    "Allelúia, allelúia.",
+    "Et apud Dóminum est merces eórum.",
+    "Allelúia.",
+    "Justi autem."
+   ],
+   "vr": [
+    "Sancti et justi in Dómino gaudéte.",
+    "Vos elégit Deus in hereditátem sibi."
+   ]
+  },
+  "v2.ant": "Domum tuam Dómine decet sanctitúdo, qua in terris mícuit Fratrum multitúdo.",
+  "v2.cap": [
+   "Rom. 8.",
+   "Quos præscívit. ut in j. Vesperis, pag. 958."
+  ],
+  "v2.hymn": "Jesu coróna cælitum., ut in j. Vesperis, pag. 958.",
+  "v2.vr": [
+   "Oráte pro nobis Sancti et Sanctæ Dei.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v2.magn": "Sanctos suos magnificávit Dóminus in salutári suo: ecce enim ex hoc beátos illos dicent omnes generatiónes."
  }
 }
