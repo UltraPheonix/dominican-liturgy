@@ -1580,5 +1580,111 @@
    "note": "Tempore Paschali form, read from the page images (160 dpi; doubtful marks at 450 dpi), 10 Dec 2026. One Nocturn: sola antiphon (mat.ant), psalms and ℣℟ by weekday (rubrics); lesson j of the feria, lessons ij-iij = lessons iv-vj above divided at the printed '*' (in lesson v); three responsories printed (resp). Lauds hymn printed in full: the first five stanzas as outside Paschaltide, then the penultimate stanza Tempore Resurrectionis / Tempore Ascensionis and the last stanza (labels in brackets are the book's rubrics). Capital 'Allelúia' after the '*' in the I Vespers ℟ and in R. iij as printed. The Pretiosa Gospel is printed (Mt 19, 'Tu autem Dómine.'). Little Hours from the Common of several Martyrs in Paschaltide, p. 121*. II Vespers on pdf 1011 (book p. 925) before B. Laurence of Ripafratta. First words in small capitals: 'Sancti' (chapter), 'Domine', 'Matris', 'Quos', 'Virtute', 'Cohors', 'Ergo', 'Quæsumus', 'Tu'.",
    "not_ok": []
   }
+ },
+ "Cáthedra Antiochéna S. Petri|Tempore Paschali": {
+  "pages": "v1 pdf 1021-1023 (book pp. 935-937)",
+  "title": "IN EODEM FESTO CATHEDRÆ S. PETRI ANTIOCHIÆ. TEMPORE PASCHALI. DUPLEX.",
+  "rubrics": [
+   "AD I. VESPERAS. Super Psalmos Aña. Iste Sanctus ... allelúia. (no psalm reference printed)",
+   "Hymnus Jam bone Pastor., ut ad Matutinum.",
+   "IN NOCTURNO. Super Psalmos sola Aña. Tristítia vestra ...",
+   "Tres Psalmi de Communi unius Confessoris per annum secundum ordinem Nocturnorum, scilicet in Feria secunda et in Feria quinta Psalmus Beátus vir. cum duobus sequentibus, pag. 68*; Feria tertia et Feria sexta Psalmus Cum invocárem. cum duobus sequentibus, pag. 70*; Feria quarta et Sabbato Psalmus Dómine quis habitábit. cum duobus sequentibus, pag. 73*. Versiculi autem hoc ordine dicantur:",
+   "¶ Feria secunda et Feria quinta, ℣. Amávit eum Dóminus, et ornávit eum, allelúia. ℟. Stolam glóriæ índuit eum, allelúia.",
+   "¶ Feria tertia et Feria sexta, ℣. Justum dedúxit Dóminus per vias rectas, allelúia. ℟. Et osténdit illi regnum Dei, allelúia.",
+   "¶ Feria quarta et Sabbato ℣. Justus ut palma florébit in domo Dómini, allelúia. ℟. Sicut cedrus Líbani multiplicábitur, allelúia.",
+   "Benedictiones ante Lectiones dentur etiam secundum ordinem Nocturnorum.",
+   "AD LAUDES ET PER HORAS. Aña Sancti tui. cum ceteris ut in Communi Apostolorum Tempore Paschali, pag. 115*. Capitul. Diléctus Deo., Hymnus Jesu Redémptor ómnium. et ℣. Justus germinábit. ut in Communi unius Confessoris Tempore Paschali, pag. 123*.",
+   "AD TERTIAM, SEXTAM ET NONAM. Capitula, ℟℟. et ℣℣. ut in Communi unius Confessoris Tempore Paschali, pag. 124*.",
+   "AD II. VESPERAS. Super Psalmos Aña. Sancti tui ... Psalmus Dixit Dóminus. cum ceteris ut in Communi unius Confessoris extra Tempus Paschale, pag. 76*.",
+   "Hymnus Jam bone Pastor., pag. 935."
+  ],
+  "v1.ant": "Iste Sanctus digne in memóriam vértitur hóminum, qui ad gáudium tránsiit angelórum, allelúia.",
+  "v1.cap": [
+   "Eccli. 45.",
+   "Dilectus Deo, et homínibus, cujus memória in benedictióne est: símilem illum fecit in glória sanctórum."
+  ],
+  "v1.resp": [
+   "Quodcúmque ligáveris super terram erit ligátum et in cælis:",
+   "Et quodcúmque sólveris super terram erit solútum et in cælis, Allelúia.",
+   "Et ego dico tibi quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam.",
+   "Et quodcúmque sólveris.",
+   "Allelúia."
+  ],
+  "v1.vr": [
+   "Tu es Petrus, allelúia.",
+   "Et super hanc petram ædificábo Ecclésiam meam, allelúia."
+  ],
+  "v1.magn": "Tu es Pastor óvium, Princeps Apostolórum: tibi tráditæ sunt claves regni cælórum, allelúia.",
+  "oratio": "Deus, qui beáto Petro Apóstolo tuo, collátis clávibus regni cæléstis, ligándi atque solvéndi pontifícium tradidísti: concéde ut intercessiónis ejus auxílio a peccatórum nostrórum néxibus liberémur. Qui vivis.",
+  "mat.invit": "Tu es Pastor óvium, Princeps Apostolórum: * Tibi trádidit Deus claves regni cælórum, allelúia.",
+  "mat.hymn": [
+   "Jam bone Pastor Petre clemens áccipe / Vota precántum, et peccáti víncula / Resólve, tibi potestáte trádita, / Qua cunctis cælum verbo claudis, áperis.",
+   "Sit Trinitáti sempitérna glória, / Honor, potéstas atque jubilátio, / In unitáte, cui manet impérium / Ex tunc, et mundo per ætérna sæcula. Amen."
+  ],
+  "mat.ant": "Tristítia vestra, allelúia, vertétur in gáudium, allelúia.",
+  "lesson_heads": {
+   "1": "Incipit Epístola prima beáti Petri Apóstoli. Lectio j. Cap. 1.",
+   "2": "Sermo sancti Augustíni Epíscopi. (Serm. 15. de Sanctis.) Lectio ij.",
+   "3": "Lectio iij."
+  },
+  "lessons": {
+   "1": "Petrus Apóstolus Jesu Christi, eléctis ádvenis dispersiónis Ponti, Galátiæ, Cappadóciæ, Asiæ, et Bithyniæ, secúndum præsciéntiam Dei Patris, in sanctificatiónem Spíritus, in obediéntiam, et aspersiónem sánguinis Jesu Christi: grátia vobis et pax multiplicétur. Benedíctus Deus et Pater Dómini nostri Jesu Christi, qui secúndum misericórdiam suam magnam regenerávit nos in spem vivam, per Resurrectiónem Jesu Christi ex mórtuis, in hereditátem incorruptíbilem, et incontaminátam, et immarcescíbilem, conservátam in cælis in vobis, qui in virtúte Dei custodímini per fidem in salútem, parátam revelári in témpore novíssimo.",
+   "2": "Institutio solemnitátis hodiérnæ a senióribus nostris Cáthedræ nomen accépit, ídeo quod primus Apostolórum Petrus hódie Episcopátus Cáthedram suscepísse referátur. Recte ergo Ecclésiæ natálem Sedis illíus colunt, quam Apóstolus pro Ecclesiárum salúte suscépit, dicénte Dómino: Tu es Petrus, et super hanc petram ædificábo Ecclésiam meam. Petrum ítaque fundaméntum Ecclésiæ Dóminus nominávit: et ídeo digne fundaméntum hoc Ecclésia colit, supra quod ecclesiástici ædifícii altitúdo consúrgit. Unde conveniénter Psalmus, qui lectus est, dicit: Exáltent eum in ecclésia plebis, et in cáthedra seniórum laudent eum.",
+   "3": "Benedictus Deus, qui beátum Petrum Apóstolum in Ecclésia exaltári præcépit: quia dignum est ut fundaméntum hoc in Ecclésia honorétur, per quod ad cælum conscénditur. Quod natális ergo Cáthedræ hódie cólitur, sacerdotále honorátur offícium. Sibi hoc Ecclésiæ ínvicem præstant: quia tanto necésse plus habet Ecclésia dignitátis, quanto sacerdotále offícium plus honóris. Cum solemnitátem hanc Ecclésiis mérito religiósa observátio introdúxerit, miror cur apud quosdam infidéles hódie tam perniciósus error incréverit, ut super túmulos defunctórum cibos et vina cónferant, quasi egréssæ de corpóribus ánimæ carnáles cibos requírant."
+  },
+  "resp": {
+   "1": [
+    "Beátus vir, qui métuit Dóminum, allelúia:",
+    "In mandátis ejus cupit nimis, allelúia, allelúia, allelúia.",
+    [
+     "Potens in terra erit semen ejus, generátio rectórum benedicétur."
+    ],
+    [
+     "In mandátis ejus cupit nimis, allelúia, allelúia, allelúia.",
+     false
+    ]
+   ],
+   "2": [
+    "De ore prudéntis procédit mel, allelúia: dulcédo mellis est sub lingua ejus, allelúia:",
+    "Favus distíllans lábia ejus, allelúia, allelúia.",
+    [
+     "Sapiéntia requiéscit in corde ejus, et prudéntia in sermóne oris illíus."
+    ],
+    [
+     "Favus distíllans.",
+     false
+    ]
+   ],
+   "3": [
+    "Quodcúmque ligáveris super terram erit ligátum et in cælis:",
+    "Et quodcúmque sólveris super terram erit solútum et in cælis, Allelúia.",
+    [
+     "Et ego dico tibi quia tu es Petrus, et super hanc petram ædificábo Ecclésiam meam."
+    ],
+    [
+     "Et quodcúmque sólveris.",
+     "Allelúia."
+    ]
+   ]
+  },
+  "al": [
+   "Exáltent eum in ecclésia plebis, allelúia.",
+   "Et in cáthedra seniórum laudent eum, allelúia."
+  ],
+  "laud.bened": "Quodcúmque ligáveris super terram erit ligátum et in cælis: et quodcúmque sólveris super terram erit solútum et in cælis, dixit Dóminus Simóni Petro, allelúia.",
+  "laud.oratio": "Deus, qui beáto Petro Apóstolo tuo, collátis clávibus regni cæléstis, ligándi atque solvéndi pontifícium tradidísti: concéde ut intercessiónis ejus auxílio, a peccatórum nostrórum néxibus liberémur. Qui vivis.",
+  "pretiosa": "AD PRETIOSA. Evangelium. Secúndum Matthæum. Cap. 16. In illo témpore: Venit Jesus in partes Cæsaréæ Philíppi: et interrogábat discípulos suos, dicens: Quem dicunt hómines esse Fílium hóminis? Tu autem Dómine.",
+  "v2.ant": "Sancti tui Dómine florébunt sicut lílium, allelúia: et sicut odor bálsami erunt ante te, allelúia.",
+  "v2.cap": [
+   "Eccli. 45.",
+   "Dilectus Deo et homínibus, cujus memória in benedictióne est: símilem illum fecit in glória sanctórum."
+  ],
+  "v2.vr": [
+   "Tu es Petrus, allelúia.",
+   "Et super hanc petram ædificábo Ecclésiam meam, allelúia."
+  ],
+  "v2.magn": "Simon Bar Jona tu vocáberis Cephas, quod interpretátur Petrus: Jánitor cæli pulsántibus áperi: supra modum peccávimus omnes: dimítte septuágies sépties, allel.",
+  "note": "The Paschaltide form of the Chair of St Peter at Antioch, printed after the ordinary form (b05.json, key 'Cáthedra Antiochéna S. Petri', which did not transcribe it). Read from the page images (160 dpi; doubtful marks at 450-600 dpi), 10 Dec 2026. One Nocturn: sola antiphon, three psalms and ℣℟ by weekday (rubrics); three proper lessons with three responsories. The oratio at I Vespers prints 'ejus auxílio a peccatórum' (no comma), at Lauds 'ejus auxílio, a peccatórum' (laud.oratio); both end 'Qui vivis.'. Chapter 'Diléctus Deo, et homínibus' at I Vespers, 'Diléctus Deo et homínibus' (no comma) at II Vespers, as printed; first word in small capitals ('Dilectus'). The II Vespers Magnificat antiphon ends with the printed abbreviation 'allel.' (kept as printed). Capital 'Allelúia' after the '*' in the responsory Quodcúmque. Lauds psalms/antiphons, chapter, hymn and the Little Hours from the Commons (rubrics). Small-capital first words unaccented ('Deus', 'Jam', 'Sit', 'Petrus', 'Institutio', 'Benedictus', 'Dilectus').",
+  "not_ok": []
  }
 }
