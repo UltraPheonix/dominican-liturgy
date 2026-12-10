@@ -458,5 +458,240 @@
    "6": "Instante óbitu sancti Domínici, Bonóniam perréxit, ut Parénti óptimo fílii obsequéntis atque amantíssimi extréma exhibéret offícia. Floréntiam inde redux, in hæréticos Patarénos, exitiálem Manichæórum sóbolem, Ecclésiæ æque ac reipúblicæ statum perturbántes, cum id a Gregório Nono Románo Pontífice ipsi fuísset demandátum, insúrgens, eórum audáciam fregit, atque contuméliis ac probris, quibus illum ab incépto deterrére conabántur, fórtiter tolerátis, cathólicam fidem egrégie tutátus est. Ejúsdem Pontíficis jussu opus reformatiónis apud mónachos sancti Anthími Clusínæ diœcésis strénue promóvit. In ædibus Ripulárum, ubi primo suo in Etrúriam advéntu conséderat, sacrárum vírginum collégium instítuit sub sui Ordinis régula. Innúmeris demum pro Ecclésiæ bono fideíque increménto perfúnctum labóribus, post administrátam ad plures annos ingénti cum suórum, tum cívium proféctu cœnóbii sanctæ Maríæ Novéllæ præfectúram, dies última excépit: quam lætus aspéxit, fratrésque, quos de suo óbitu ántea monúerat, ad vitæ sanctimóniam atque ad vota sua Deo fidéliter reddénda cohortátus, Sacris Ecclésiæ expiátus, sanctíssime excéssit. Ad ejus sepúlcrum frequens cœpit fíeri concúrsus populórum, illíus opem implorántium, seque eam adéptos profiténtium, ac eídem cultum deferéntium Beatórum. Quem cultum ad hæc usque témpora continénter propagátum Pius Sextus Póntifex Máximus Apostólica auctoritáte probávit, et de beáto Joánne festum cum Offício et Missa ab univérso Ordine Fratrum Prædicatórum celebrári benígne concéssit."
   },
   "note": "DIE IX. AUGUSTI. B. JOANNIS A SALERNO CONF. ORD. PRÆD. DUPLEX. Printed: Oratio Deus, qui in fídei increméntum (h01.json; ends 'Per.'); 'IN I. NOCTURNO. Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.'; 'IN II. NOCTURNO.' lessons iv-vj (no source heading); 'IN III. NOCTURNO. Homilia in Evangelium Designávit Dóminus. de Communi unius Confessoris non Pontificis, pag. 84*.' No responsories or other parts printed. Nothing printed for the Vigil of St Laurence here. As printed: lesson iv 'Florentíno illis paráta,prope' run together ('Florentínoillisparáta,prope', written with spaces), 'curáverat.Inde' likewise; lesson v 'impudíca'; lesson vj 'PiusSextus' run together (written with a space); first words in small capitals ('Joannes', 'Hoc', 'Instante')."
+ },
+ "S. Lauréntii Mart.": {
+  "pages": "v2 pdf 757-766 (book pp. 675-684)",
+  "v1.ant": "Lauréntius ingréssus est Martyr, et conféssus est nomen Dómini Jesu Christi.",
+  "v1.cap": [
+   "Jac. 1.",
+   "Beatus vir, qui suffert tentatiónem: quóniam, cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se."
+  ],
+  "v1.resp": [
+   "Beátus Lauréntius clamávit, et dixit: Deum meum colo, et ipsi soli servio:",
+   "Et ídeo non tímeo torménta tua.",
+   "Mea nox obscúrum non habet, sed ómnia in luce claréscunt.",
+   "Et ídeo non tímeo torménta tua.",
+   "Et ídeo non tímeo torménta tua."
+  ],
+  "v1.hymn": [
+   "Deus tuórum mílitum / Coróna, sors et præmium, / Laudes canéntes Mártyris / Absólve nexu críminis.",
+   "Hic nempe, mundi gáudia / Et blandiménta nóxia / Cadúca rite députans, / Pervénit ad cæléstia.",
+   "Pœnas cucúrrit fórtiter / Et sústulit viríliter: / Pro te profúndens sánguinem / Ætérna dona póssidet.",
+   "Ob hoc precátu súpplici / Te póscimus piíssime: / In hoc triúmpho Mártyris / Dimítte noxam sérvulis.",
+   "Laus et perénnis glória / Deo Patri cum Fílio, / Sancto simul Paráclito, / In sempitérna sæcula. / Amen."
+  ],
+  "v1.vr": [
+   "Glória et honóre coronásti eum Dómine.",
+   "Et constituísti eum super ópera mánuum tuárum."
+  ],
+  "v1.magn": "Beátus Lauréntius, dum in cratícula suprapósitus urerétur, ad impiíssimum tyránnum dixit: Assátum est jam, versa et mandúca: nam facultátes Ecclésiæ, quas requíris, in cæléstes thesáuros manus páuperum deportavérunt.",
+  "v1.oratio": "Adesto Dómine supplicatiónibus nostris: et intercessióne beáti Lauréntii Mártyris tui, cujus prævenímus festivitátem, perpétuam nobis misericórdiam benígnus impénde. Per Dóminum.",
+  "mat.invit": "Regem sempitérnum veníte adorémus, * Qui Mártyrem suum digne pro méritis coronávit in cælis.",
+  "mat.nants1": [
+   "Quo progréderis sine fílio, pater? quo Sacérdos sancte sine minístro próperas?",
+   "Noli me derelínquere, pater sancte, quia thesáuros tuos jam expéndi, quos tradidísti mihi.",
+   "Non ego te désero fili, neque derelínquo: sed majóra tibi debéntur pro fide Christi certámina."
+  ],
+  "mat.nvr1": [
+   "Glória et honóre coronásti eum Dómine.",
+   "Et constituísti eum super ópera mánuum tuárum."
+  ],
+  "lesson_heads": {
+   "1": "De libro Ecclesiástici. Lectio j. Cap. 51.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "Sermo sancti Augustíni Epíscopi. (Serm. 30. de Sanctis.) Lectio iv.",
+   "7": "Léctio sancti Evangélii secúndum Joánnem. Lectio vij. Cap. 12."
+  },
+  "lessons": {
+   "1": "Confitebor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne, a láqueo linguæ iníquæ, et a lábiis operántium mendácium, et in conspéctu astántium factus es mihi adjútor. Et liberásti me secúndum multitúdinem misericórdiæ nóminis tui a rugiéntibus, præparátis ad escam, de mánibus quæréntium ánimam meam, et de portis tribulatiónum quæ circumdedérunt me: a pressúra flammæ, quæ circúmdedit me, et in médio ignis non sum æstuátus: de altitúdine ventris ínferi, et a lingua coinquináta, et a verbo mendácii, a rege iníquo, et a lingua injústa.",
+   "2": "Laudabit usque ad mortem ánima mea Dóminum, et vita mea appropínquans erat in inférno deórsum. Circumdedérunt me úndique, et non erat qui adjuváret. Respíciens eram ad adjutórium hóminum, et non erat. Memorátus sum misericórdiæ tuæ Dómine, et operatiónis tuæ, quæ a sæculo sunt: quóniam éruis sustinéntes te Dómine, et líberas eos de mánibus géntium.",
+   "3": "Exaltasti super terram habitatiónem meam, et pro morte defluénte deprecátus sum. Invocávi Dóminum patrem Dómini mei, ut non derelínquat me in die tribulatiónis meæ, et in témpore superbórum sine adjutório. Laudábo nomen tuum assídue, et collaudábo illud in confessióne, et exaudíta est orátio mea. Et liberásti me de perditióne, et eripuísti me de témpore iníquo. Proptérea confitébor, et laudem dicam tibi, et benedícam nómini Dómini.",
+   "4": "Beatissimi Lauréntii Mártyris, cujus natálem hódie celebrámus, passiónem nosse vos credo: et quanta in persecutióne pertúlerit, dilectiónem vestram scire posse non dúbito. Tanta enim ejus martyrii glória éxstitit, ut passióne sua mundum illumináverit univérsum. Illuminávit plane mundum Lauréntius eo lúmine, quo ipse accénsus est: et flammis, quas ipse pértulit, ómnium Christianórum corda calefécit. Quis nolit ad horam uri Lauréntii igne, ut ætérnum gehénnæ non patiátur incéndium?",
+   "5": "Beati ígitur Lauréntii exémplo provocámur ad martyrium, accéndimur ad fidem, incaléscimus ad devotiónem. Et si nobis persecutóris flamma deest, fídei tamen flamma non deest. Non ardémus quidem córpore pro Christo, sed ardémus afféctu. Non súbjicit mihi persecútor ignem, sed súggerit mihi ignem desidérium Salvatóris: quo igne succénsi illi duo discípuli dixérunt: Nonne cor nostrum ardens erat in nobis, dum loquerétur in via, et aperíret nobis Scriptúras?",
+   "6": "Hoc ígitur igne beátus Lauréntius accénsus, flammárum non sentit incéndia: et dum Christi ardet desidério, persecutóris pœnam non sentit. In quantum enim in illo fídei ardor fervet, in tantum supplícii flamma frigéscit. Corporáli enim beátus Lauréntius labórat incéndio: sed divínus Salvatóris ardor materiálem tyránni restínxit ardórem. Quamvis enim in favíllam membra solvántur, fídei tamen fortitúdo non sólvitur. Córporis quidem detriméntum sústinet, sed lucrum salútis acquírit.",
+   "7": "Ipse Dóminus Jesus erat granum mortificándum, et multiplicándum: mortificándum infidelitáte Judæórum, multiplicándum fide populórum. Jam vero exhórtans nos ad Passiónis suæ sectánda vestígia, Qui amat, inquit, ánimam suam, perdet eam. Quod duóbus modis potest intélligi: Qui amat perdet, id est, si amas, perdes: si cupis vitam tenére cum Christo, noli mortem timére pro Christo. Item álio modo: Qui amat ánimam suam, perdet eam: noli amáre, ne perdas; noli amáre in hac vita, ne perdas in ætérna vita.",
+   "8": "Hoc autem, quod postérius dixi, magis vidétur habére evangélicus sensus. Séquitur enim: Et qui odit ánimam suam in hoc mundo, in vitam ætérnam custódit eam. Ergo quod supra dictum est, Qui amat (subintellígitur, In hoc mundo) ipse útique perdet; et qui eam odit (útique in hoc mundo) in vitam ætérnam ipse custódit eam. Magna et mira senténtia, quemádmodum sit hóminis in ánimam suam amor ut péreat, ódium ne péreat. Si male amáveris, tunc odísti: si bene óderis, tunc amásti.",
+   "9": "Cum ergo causæ artículus vénerit, ut hæc condítio proponátur, aut faciéndum esse contra Dei præcéptum, aut ex hac vita emigrándum: quorum duórum homo si cogátur álterum elígere, comminánte mortem persecutóre: ibi éligat Deo dilécto émori quam offénso vívere. Ibi óderit in hoc mundo ánimam suam, ut in vitam ætérnam custódiat eam."
+  },
+  "resp": {
+   "1": [
+    "Levíta Lauréntius bonum opus operátus est: qui per signum Crucis cæcos illuminávit,",
+    "Et thesáuros Ecclésiæ dedit paupéribus.",
+    [
+     "Dispérsit, dedit paupéribus: justítia ejus manet in sæculum sæculi."
+    ],
+    [
+     "Et thesáuros Ecclésiæ.",
+     false
+    ]
+   ],
+   "2": [
+    "Quo progréderis sine fílio pater? quo Sacérdos sancte sine diácono próperas?",
+    "Tu nunquam sine minístro sacrifícium offérre consuéveras.",
+    [
+     "Quid in me ergo displícuit paternitáti tuæ? numquid degénerem me probásti? Experíre certe utrum idóneum minístrum elégeris, cui commisísti Domínici sánguinis dispensatiónem."
+    ],
+    [
+     "Tu nunquam.",
+     false
+    ]
+   ],
+   "3": [
+    "Noli me derelínquere, pater sancte, quia thesáuros tuos jam expéndi.",
+    "Non ego te désero fili, neque derelínquo: Sed majóra tibi debéntur pro fide Christi certámina.",
+    [
+     "Nos quasi senes levióris pugnæ cursum recípimus; te autem quasi júvenem manet gloriósior de tyránno triúmphus: post tríduum me sequéris Sacerdótem Levíta."
+    ],
+    [
+     "Non ego te désero fili.",
+     "Sed majóra tibi."
+    ]
+   ],
+   "4": [
+    "Beátus Lauréntius clamávit, et dixit: Deum meum colo, et ipsi soli sérvio,",
+    "Et ídeo non tímeo torménta tua.",
+    [
+     "Mea nox obscúrum non habet, sed ómnia in luce claréscunt."
+    ],
+    [
+     "Et ídeo non tímeo torménta tua.",
+     false
+    ]
+   ],
+   "5": [
+    "Strinxérunt córporis membra pósita in cratícula: subjiciéntibus prunas insúltat Levíta Christi.",
+    "Beáte Laurénti, Martyr Christi, intercéde pro nobis.",
+    [
+     "Carnífices vero urgéntes ministrábant carbónes subter cratem férream."
+    ],
+    [
+     "Beáte Laurénti.",
+     false
+    ]
+   ],
+   "6": [
+    "Beátus Lauréntius dixit: Ego me óbtuli sacrifícium Deo",
+    "In odórem suavitátis.",
+    [
+     "Gáudeo plane, quia hóstia Christi éffici mérui."
+    ],
+    [
+     "In odórem suavitátis.",
+     "In odórem suavitátis."
+    ]
+   ],
+   "7": [
+    "In cratícula te Deum non negávi: et ad ignem applicátus,",
+    "Te Dóminum Jesum Christum conféssus sum.",
+    [
+     "Accusátus non negávi nomen sanctum tuum: et interrogátus."
+    ],
+    [
+     "Te Dóminum.",
+     false
+    ]
+   ],
+   "8": [
+    "Gáudeo plane, quia hóstia Christi éffici mérui: accusátus non negávi nomen sanctum ejus, interrogátus Christum conféssus sum,",
+    "Assátus grátias ago.",
+    [
+     "Ego me óbtuli sacrifícium Deo in odórem suavitátis."
+    ],
+    [
+     "Assátus grátias ago.",
+     false
+    ]
+   ],
+   "9": [
+    "Méruit esse hóstia Christi Levíta Lauréntius, qui dum assarétur, non negávit Dóminum:",
+    "Et ídeo invéntus est sacrifícium laudis.",
+    [
+     "In cratícula pósitus, Deum non negávit: et ad ignem applicátus, Christum conféssus est."
+    ],
+    [
+     "Et ídeo.",
+     "Et ídeo."
+    ]
+   ]
+  },
+  "mat.nants2": [
+   "Beátus Lauréntius orábat dicens: Dómine Jesu Christe, Deus de Deo, miserére mihi servo tuo.",
+   "Beátus Lauréntius dixit: Mea nox obscúrum non habet, sed ómnia in luce claréscunt.",
+   "Dixit Románus ad beátum Lauréntium: Vídeo ante te júvenem pulchérrimum: festína me baptizáre."
+  ],
+  "mat.nvr2": [
+   "Posuísti Dómine super caput ejus.",
+   "Corónam de lápide pretióso."
+  ],
+  "mat.nants3": [
+   "Strinxérunt córporis membra pósita in cratícula: subjiciéntibus prunas insúltat Levíta Christi.",
+   "Igne me examinásti, et non est invénta in me iníquitas.",
+   "Interrogátus te Dóminum conféssus sum, assátus grátias ago."
+  ],
+  "mat.nvr3": [
+   "Magna est glória ejus in salutári tuo.",
+   "Glóriam et magnum decórem impónes super eum."
+  ],
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Amen, amen dico vobis, nisi granum fruménti cadens in terram mórtuum fúerit, ipsum solum manet. Et réliqua.",
+  "homily7": "Homilía sancti Augustíni Epíscopi. (Tract. 51. in Joann. sub med.)",
+  "al": [
+   "Ora pro nobis beáte Laurénti.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Lauréntius ingréssus est Martyr, et conféssus est nomen Dómini Jesu Christi.",
+   "Lauréntius bonum opus operátus est, qui per signum Crucis cæcos illuminávit.",
+   "Adhæsit ánima mea post te, quia caro mea igne cremáta est pro te Deus meus.",
+   "Misit Dóminus Angelum suum, et liberávit me de médio ignis, et non sum æstuátus.",
+   "Beátus Lauréntius orábat dicens: Grátias tibi ago Dómine, quia jánuas tuas íngredi mérui."
+  ],
+  "laud.cap": [
+   "Jac. 1.",
+   "Beatus vir, qui suffert tentatiónem: quóniam cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se."
+  ],
+  "laud.hymn": [
+   "Martyr Dei, qui únicum / Patris sequéndo Fílium, / Victis triúmphas hóstibus, / Victor fruens cæléstibus:",
+   "Tui precátus múnere / Nostrum reátum dílue, / Arcens mali contágium, / Vitæ repéllens tædium.",
+   "Soluta sunt jam víncula / Tui sacráti córporis: / Nos solve vinclis sæculi, / Amóre Fílii Dei.",
+   "Deo Patri sit glória, / Ejúsque soli Fílio, / Cum Spíritu Paráclito, / Et nunc, et in perpétuum. / Amen."
+  ],
+  "laud.vr": [
+   "Coróna áurea super caput ejus.",
+   "Expréssa signo sanctitátis."
+  ],
+  "laud.bened": "In cratícula te Deum non negávi, et ad ignem applicátus te Christum conféssus sum: probásti cor meum, et visitásti nocte: igne me examinásti, et non est invénta in me iníquitas.",
+  "v2.ant": "Lauréntius ingréssus est Martyr, et conféssus est nomen Dómini Jesu Christi.",
+  "v2.vr": [
+   "Glória et honóre coronásti eum Dómine.",
+   "Et constituísti eum super ópera mánuum tuárum."
+  ],
+  "v2.magn": "Levíta Lauréntius bonum opus operátus est, qui per signum Crucis cæcos illuminávit, et thesáuros Ecclésiæ dedit paupéribus.",
+  "comm": {
+   "v2": [
+    {
+     "title": "Ad Memoriam de Octava die S. P. Dominici",
+     "ant": "Transit pauper ad regni sólium, dux ad sceptrum, victor ad præmium, mors in vitam, labor in ótium: præsens cedit luctus in gáudium.",
+     "vr": [
+      "Ora pro nobis beáte Pater Domínice.",
+      "Ut digni efficiámur promissiónibus Christi."
+     ],
+     "oratio": "Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis."
+    },
+    {
+     "title": "Deinde fiat Memoria de S. Tiburtio Martyre",
+     "ant": "Inclytus Martyr Tibúrtius, cum nudátis plantis super prunas ardéntes incéderet, Fabiáno præfécto dixit: Vidétur mihi quod super róseos flores incédam in nómine Dómini mei Jesu Christi.",
+     "vr": [
+      "Posuísti Dómine super caput ejus.",
+      "Corónam de lápide pretióso."
+     ],
+     "oratio": "Beati Tibúrtii Mártyris tui nos Dómine fóveant continuáta præsídia: quia non désinis propítius intuéri quos tálibus auxíliis concésseris adjuvári. Per Dóminum."
+    }
+   ]
+  },
+  "octave_days": {
+   "_rubric": "PER OCTAVAM S. LAURENTII (book pp. 682-683): Ad Memoriam in Laudibus Aña. Lauréntius ingréssus est Martyr, et conféssus est nomen Dómini Jesu Christi. V. Coróna áurea super caput ejus. R. Expréssa signo sanctitátis. (In festo tamen S. Emygdii E. M. ad Memoriam S. Laurentii dicitur V. Magna est glória ejus in salutári tuo. R. Glóriam et magnum decórem impónes super eum.) Oratio. Da nobis, quæsumus omnípotens Deus, vitiórum nostrórum flammas exstínguere, qui beáto Lauréntio tribuísti tormentórum suórum incéndia superáre. Per. Ad Memoriam in Vesperis Aña. Lauréntius bonum opus operátus est, qui per signum Crucis cæcos illuminávit. V. Glória et honóre coronásti eum Dómine. R. Et constituísti eum super ópera mánuum tuárum. (In festo tamen S. Emygdii E. M. ad Memoriam S. Laurentii dicitur V. Posuísti Dómine super caput ejus. R. Corónam de lápide pretióso.) Oratio Da nobis, quæsumus, ut supra."
+  },
+  "note": "DIE X. AUGUSTI. S. LAURENTII MARTYRIS. TOTUM DUPLEX. Full Office read from the page (pp. 675-683). AD I. VESPERAS: 'Super Psalmos Aña. Lauréntius ingréssus est ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'; chapter (Jac. 1.), R., hymn Deus tuórum mílitum, V., Magnificat Beátus Lauréntius, and its own Oratio Adesto Dómine supplicatiónibus (v1.oratio; ends 'Per.'). The Oratio of the feast is Da nobis, quæsumus omnípotens Deus (h01.json; printed at Lauds, ends 'Per.'; 'Oratio Da nobis, quæsumus., ut in Laudibus' at the Hours and II Vespers). AD MATUTINUM: invitatory; 'Hymnus Deus tuórum mílitum., ut in j. Vesperis.' I Nocturn 'Psalmi ex primo Nocturno de Communi unius Martyris, pag. 39*.' with proper antiphons (mat.nants1) and V.; lessons i-iij De libro Ecclesiástici (Cap. 51); II Nocturn 'Psalmi ex secundo Nocturno de Communi unius Martyris, pag. 41*.' proper antiphons (mat.nants2), V., sermon of St Augustine; III Nocturn: the three psalms are printed in full (Ps. 10, 16, 20; not retyped: psalter), each followed by its antiphon (mat.nants3), V., Gospel (Joann. 12) and homily of St Augustine; RR. j-ix. Ante Laudes V. Ora pro nobis beáte Laurénti. 'AD LAUDES ET PER HORAS ANTIPHONÆ' (first with 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'), chapter, hymn Martyr Dei, V., Benedictus antiphon, Oratio. 'AD TERTIAM, SEXTAM ET NONAM. Capitula, RR. et VV. de Communi unius Martyris, pag. 46*. Oratio Da nobis, quæsumus., ut in Laudibus.' 'AD II. VESPERAS. Psalmus Dixit Dóminus. cum ceteris de Communi unius Martyris, pag. 47*. Super Psalmos Aña. Lauréntius ingréssus est., Capitulum Beátus vir., Hymnus Deus tuórum mílitum. et V. Glória et honóre., ut in j. Vesperis, pag. 675.' Magnificat Levíta Lauréntius; then the Memoria of the Octave day of St Dominic and 'Deinde fiat Memoria de S. Tiburtio Martyre.' (comm.v2; the Dominic memoria's oratio printed without conclusion); then PER OCTAVAM S. LAURENTII (octave_days._rubric). Nothing printed for the Vigil of St Laurence (9 Aug). As printed: v1.resp and R. iv 'servio'/'sérvio'; R. iij verse 'post tríduum me sequéris'; Lauds chapter 'quóniam cum' (no comma, I Vespers 'quóniam, cum'); III Nocturn ant. 1 printed after Ps. 10 (no antiphon printed before it; the antiphons stand after each psalm); hymn first words in small capitals ('Hic', 'Pœnas', 'Ob', 'Laus', 'Tui', 'Soluta', 'Deo'); lesson first words in small capitals ('Confitebor', 'Laudabit', 'Exaltasti', 'Beatissimi', 'Beati', 'Hoc', 'Ipse', 'Cum'); 'S P. Dominici' (no full stop after S) in the memoria heading."
  }
 }
