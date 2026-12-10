@@ -1586,5 +1586,232 @@
   "homily7": "Homilía sancti Gregórii Papæ. (Homil. 17. in Evang.)",
   "note": "Read from the page images v2 pdf 974 R - 977 R. 'Omnia de Communi unius Evangelistæ, pag. 36*. præter hic posita.' The oratio is printed at the head (ends 'Per.'). Proper here: the oratio, the nine lessons, the nine responsories (as printed here; they are the Common's, reprinted). Printed as on the page: lessons j-iij end 'Tu autem…' (printed); lesson head vij 'Cap. 1.' (misprint for Cap. 10; Luc. 10, 1 is the Gospel) kept as printed; R. vij short repeat '— Quorum doctrina.' (unaccented, as printed); R. ix verse ends 'confidéntem' with no stop before the repeat; lesson vj 'Bithynia', 'Achaia' unaccented; 'Et', 'Non', 'Lucas', 'Aliud', 'Evangelium', 'Dominus', 'Bene', 'Hinc', 'Interveniat' small capitals.",
   "not_ok": []
+ },
+ "S. Petri ab Alcántara Conf.": {
+  "pages": "v2 pdf 977-978 (book pp. 895-896)",
+  "title": "DIE XIX. OCTOBRIS. S. PETRI DE ALCANTARA CONFESSORIS. SIMPLEX.",
+  "oratio": "Deus, qui beátum Petrum, Confessórem tuum, admirábilis pœniténtiæ et altíssimæ contemplatiónis múnere illustráre dignátus es: da nobis, quæsumus, ut ejus suffragántibus méritis carne mortificáti, facílius cæléstia capiámus. Per Dóminum.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Petrus, Alcántaræ in Hispánia nobílibus paréntibus natus, a téneris annis futúræ sanctitátis indícia præbuit. Décimo sexto ætátis anno Ordinem Minórum ingréssus, se ómnium virtútum exémplar exhibuit. Tum munus concionatóris ex obediéntia exércens, innúmeros a vítiis ad veram pœniténtiam tradúxit. Primævum sancti Francísci institútum exactíssime reparáre cúpiens, ope divína fretus, et Apostólica munítus auctoritáte, angustíssimum et paupérrimum cœnóbium juxta Pedrósum fundávit: quod vitæ genus aspérrimum ibi felíciter cœptum per divérsas Hispániæ províncias usque ad Indias mirífice propagátum fuit. Sanctæ Terésiæ, cujus probáverat spíritum, in promovénda Carmelitárum reformatióne adjútor fuit. Ipsa autem, a Deo edócta quod Petri nómine nihil quisquam péteret, quin prótinus exaudirétur, ejus précibus se commendáre et ipsum, adhuc vivéntem, Sanctum appelláre consuévit.",
+   "5": "Principum obséquia, qui ipsum velut oráculum consulébant, summa humilitáte declínans, Cárolo Quinto imperatóri a confessiónibus esse recusávit. Paupertátis rigidíssimus custos, una túnica, qua nulla detérior esset, conténtus erat. Puritátem ita cóluit, ut a fratre in extrémo morbo sibi inserviénte nec léviter quidem tangi passus sit. Corpus suum perpétuis vigíliis, jejúniis, flagéllis, frígore, nuditáte atque omni génere asperitátum in servitútem redégit: cum quo pactum iníerat, ne ullam in hoc sæculo ei réquiem præbéret. Cáritas Dei et próximi in ejus corde diffúsa tantum quandóque excitábat incéndium, ut e cellæ angústiis in apértum campum prosilíre, aerísque refrigério concéptum ardórem temperáre cogerétur.",
+   "6": "Gratia contemplatiónis admirábilis in eo fuit, qua cum assídue spíritus reficerétur, intérdum áccidit ut ab omni cibo et potu plúribus diébus abstinúerit. In áera frequénter sublátus, miro fulgóre coruscáre visus est. Rápidos flúvios sicco pede trajécit. Fratres, in extréma penúria, cælitus deláta alimónia cibávit. Báculus ab ipso terræ defíxus, mox in víridem ficúlneam excrévit. Cum noctu iter agéret, densa nive cadénte, dirútam domum sine tecto ingréssus est, eíque nix in áere péndula pro tecto fuit, ne illíus cópia suffocarétur. Dono prophetiæ ac discretiónis spirítuum imbútum fuísse sancta Terésia testátur. Dénique annum agens sexagésimum tértium, hora, qua prædíxerat, migrávit ad Dóminum, mirábili visióne Sanctorúmque præséntia confortátus. Quem eódem moménto in cælum ferri beáta Terésia procul distans vidit: cui póstea appárens dixit: O felix pœniténtia, quæ tantam mihi proméruit glóriam! Post mortem vero plúrimis miráculis cláruit, et a Cleménte Nono Sanctórum número adscríptus est."
+  },
+  "note": "Read from the page images. Printed rank 'SIMPLEX' (calendar1909: Duplex). The oratio ends 'Per.'. No I Nocturn rubric printed. Rubric: 'IN III. NOCTURNO. Homilia in Evangelium Nolíte timére pusíllus grex. de Communi unius Confessoris non Pontificis, pag. 84*.' As printed: 'Petrus', 'Principum', 'Gratia' small capitals; 'exhibuit', 'prophetiæ' unaccented; 'iníerat'.",
+  "not_ok": []
+ },
+ "S. Marci Papæ et Conf.": {
+  "pages": "v2 pdf 979 (book p. 897)",
+  "title": "DIE XX. OCTOBRIS. S. MARCI PAPÆ ET CONFESSORIS. TRES LECTIONES.",
+  "oratio": "Exaudi Dómine preces nostras: et interveniénte beáto Marco Confessóre tuo atque Pontífice, supplicatiónes nostras placátus inténde. Per Dóminum.",
+  "lesson_heads": {
+   "3": "IN NOCTURNO. (Ex lib. de Romanis Pontif. et Rom. Brev.) Lectio iij."
+  },
+  "lessons": {
+   "3": "Marcus Románus, Constantíno Magno imperatóre Póntifex, instítuit ut Epíscopus Ostiénsis, a quo Románus Póntifex consecrátur, pállio uterétur. Duas Romæ Basílicas ædificávit, álteram in Urbe, álteram via Ardeatína: quas Constantínus auctas magnis munéribus exornávit. Vixit in Pontificátu menses octo: sepultúsque est in cœmetério Balbínæ."
+  },
+  "note": "Read from the page image. The oratio ends 'Per.'. Only lesson iij is printed (lessons j-ij not printed here). Followed by 'In Laudibus Memoria SS. Sergii, Bacchi, Marcelli et Apuleii Martyrum. Oratio.' (in 'comm'; only the oratio is printed, antiphon and versicle de Communi; 'Sanctorum' small capitals). 'Exaudi', 'Marcus' small capitals.",
+  "not_ok": [],
+  "comm": [
+   {
+    "title": "In Laudibus Memoria SS. Sergii, Bacchi, Marcelli et Apuleii Martyrum.",
+    "oratio": "Sanctorum Mártyrum tuórum nos Dómine Sérgii, Bacchi, Marcélli et Apuléii beáta mérita prosequántur, et tuo semper fáciant amóre fervéntes. Per Dóminum."
+   }
+  ]
+ },
+ "SS. Ursulæ et Sociárum VV. et MM.": {
+  "pages": "v2 pdf 979-983 (book pp. 897-901)",
+  "title": "DIE XXI. OCTOBRIS. SS. URSULÆ ET SOCIARUM VIRGINUM ET MARTYRUM. TOTUM DUPLEX.",
+  "rubrics": [
+   "AD I. VESPERAS. Super Psalmos Aña. Hæ sunt ... Psalmus Laudáte púeri. cum ceteris, pag. 145.",
+   "AD MATUTINUM. ... Hymnus Sanctórum méritis. ut in j. Vesperis.",
+   "¶ In tribus Nocturnis Psalmi, Antiphonæ et ℣℣. ut in Communi plurimorum Martyrum, pag. 54*. et sequentibus; reliqua ut infra.",
+   "IN I. NOCTURNO. Lectiones de Scriptura currente.",
+   "AD LAUDES. Antiphonæ (quæ dicantur etiam ad Horas), Capitulum, Hymnus, ℣. et Antiphona ad Benedictus de Communi plurimorum Martyrum, pag. 61*.",
+   "AD TERTIAM, SEXTAM ET NONAM. Capitula, ℟℟. et ℣℣. de Communi plurimorum Martyrum, pag. 61*. et pag. 62*. Oratio Da nobis, quæsumus Dómine. ut in Laudibus.",
+   "AD II. VESPERAS. ... Psalmus Dixit Dóminus. cum ceteris ut in Communi plurimorum Martyrum, pag. 62*. Capitulum Sancti per fidem., Hymnus Sanctórum méritis. et ℣. Lætámini in Dómino., ut in j. Vesperis, pag. 897. et pag. 898. ... Oratio Da nobis, quæsumus Dómine. ut in Laudibus."
+  ],
+  "v1.ant": "Hæ sunt, quæ venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni.",
+  "v1.cap": [
+   "Heb. 11.",
+   "Sancti per fidem vicérunt regna, operáti sunt justítiam, adépti sunt repromissiónes in Christo Jesu Dómino nostro."
+  ],
+  "v1.resp": [
+   "Lavérunt stolas suas, et cándidas eas fecérunt",
+   "In sánguine Agni.",
+   "Istæ sunt, quæ venérunt ex magna tribulatióne, et lavérunt stolas suas.",
+   "In sánguine Agni.",
+   "In sánguine Agni."
+  ],
+  "v1.hymn": [
+   "Sanctorum méritis ínclyta gáudia / Pangámus, sócii, géstaque fórtia: / Nam gliscit ánimus prómere cántibus / Victórum genus óptimum.",
+   "Hi sunt, quos rétinens mundus inhórruit; / Ipsum nam stérili flore peráridum / Sprevére pénitus, teque secúti sunt, / Rex Christe bone cælitus.",
+   "Hi pro te fúrias atque ferócia / Calcárunt hóminum, sævaque vérbera: / Cessit his lácerans fórtiter úngula, / Nec carpsit penetrália.",
+   "Cæduntur gládiis more bidéntium, / Non murmur résonat, non querimónia: / Sed corde tácito, mens bene cónscia / Consérvat patiéntiam.",
+   "Quæ vox, quæ póterit lingua retéxere / Quæ tu Martyribus múnera præparas? / Rubri nam flúido sánguine, láureis / Ditántur bene fúlgidis.",
+   "Te summa Déitas únaque póscimus / Ut culpas ábluas, nóxia súbtrahas: / Des pacem fámulis, nos quoque glóriam / Per cuncta tibi sæcula. Amen."
+  ],
+  "v1.vr": [
+   "Lætámini in Dómino, et exsultáte justi.",
+   "Et gloriámini omnes recti corde."
+  ],
+  "v1.magn": "Gaudent in cælis ánimæ Sanctórum, qui Christi vestígia sunt secúti: et quia pro ejus amóre sánguinem suum fudérunt, ídeo cum Christo regnábunt in ætérnum.",
+  "oratio": "Da nobis, quæsumus Dómine Deus noster, sanctárum Vírginum et Mártyrum tuárum Ursulæ et Sociárum ejus palmas incessábili devotióne venerári: ut quas digna mente non póssumus celebráre, humílibus saltem frequentémus obséquiis. Per Dóminum.",
+  "mat.invit": "Agnum sponsum vírginum, * Veníte adorémus Dóminum Jesum Christum.",
+  "mat.hymn": "Sanctórum méritis. ut in j. Vesperis.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. (Ex Gaufrido Episc. Alaphensi, Comment. de rebus Britannicis, quæ jam ab omnibus ferme probantur.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 25.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discipulis suis parábolam hanc: Símile erit regnum cælórum decem virgínibus: quæ accipiéntes lámpades suas exiérunt óbviam sponso et sponsæ. Et réliqua.",
+  "homily7": "Homilía sancti Gregórii Papæ. (Homilia 12. in Evang.)",
+  "lessons": {
+   "4": "Gratiano imperatóre, Flávius Clemens Máximus, Románi exércitus in Británnia dux, arrépta tyránnide, imperátor a milítibus acclamátur. Inde cópias in Gállias transmíttens, ab infénsis Gratiáno legiónibus excéptus, impérium sibi corróborat. Cumque Armoricórum úberem regiónem, ejéctis antíquis habitatóribus, Británnicis milítibus, quos secum dúxerat, divisísset: quo novas colónias propagáret in pósteros, Connáni Británnici réguli, quem Britannórum ducem habébat in exércitu, consílio, missa legatióne in Británniam, síngulis milítibus novis colónis síngulas vírgines conjúgio fœderándas póstulat.",
+   "5": "Haud visa Británniæ régulis absúrda petítio. Unde in grátiam novi imperatóris, et quod fílias suas nonnísi gentílibus suis, iísque donátis nova província prædivítibus, honestíssime collocándas scirent, pro número mílitum, tótidem deléctæ sunt vírgines, omnes número úndecim mille: quarum princeps erat Ursula Dionóci Cornúbiæ regis fília, desponsáta Connáno duci Britannórum mílitum in exércitu Máximi. Cunctæ ígitur Londíni colléctæ, impósitæ sunt invítæ navígiis. Solvéntes nautæ, dum Armoricórum regiónem cógitant, a sæva procélla in Germánicum litus ejiciúntur.",
+   "6": "Contigit adésse tunc ibi Hunnórum cópias, quas a Gratiáno imperatóre advérsus Máximum evocátas ferunt. Nacti ígitur bárbari præclárum illud Vírginum agmen, impoténti libídinis æstu furéntes, in eas írruunt. Sed cum, hortánte Ursula, mortem pótius oppétere quam virgínei pudóris jactúram pati, invícto ánimi vigóre decrevíssent, Hunni in rábiem immanitátis convérsi, ad unam omnes trucídant. Sicque Ursula super Cómitum suárum, velut cæléstium margaritárum pretiósum acérvum, gloriósa víctima procúmbens, púrpura pro Christo fusi sánguinis decoráta, triumphatórem tot Vírginum exércitum, géminis nempe virginitátis et martyrii láureis insígnem, ducens, cælum victrix intrávit. Quarum córpora Coloniénses summo honóre condidérunt, earúmque illústrem agónem christiánus orbis florénti semper memória célebrat.",
+   "7": "Sæpe vos, fratres caríssimi, admóneo prava ópera fúgere, mundi hujus inquinaménta devitáre: sed hodiérna sancti Evangélii lectióne compéllor dícere ut et bona, quæ ágitis, cum magna cautéla teneátis; ne per hoc, quod a vobis rectum géritur, favor aut grátia humána requirátur: ne appetítus laudis subrépat, et quod foris osténditur, intus a mercéde vacuétur.",
+   "8": "Ecce enim Redemptóris voce decem vírgines, et omnes dicúntur vírgines, et tamen intra beatitúdinis jánuam non omnes recéptæ sunt: quia eárum quædam, dum de virginitáte sua glóriam foris éxpetunt, in vasis suis óleum habére noluérunt. Sed sciéndum nobis est, quod sæpe in sacro elóquio regnum cælórum præséntis témporis Ecclésia dícitur: quæ quia ex utróque sexu fidélium collígitur, decem virgínibus símilis esse denuntiátur. In qua quia mali cum bonis, et réprobi cum eléctis commísti sunt, recte símilis virgínibus prudéntibus et fátuis esse perhibétur.",
+   "9": "Sunt namque pleríque continéntes, qui ab exterióri se appetítu custódiunt, et spe ad interióra rapiúntur; carnem mácerant, et toto desidério ad supérnam Pátriam anhélant: ætérna præmia éxpetunt, pro labóribus suis recípere humánas laudes nolunt. Hi nimírum glóriam suam non in ore hóminum ponunt, sed intra consciéntiam cóntegunt. Et sunt pleríque qui corpus per abstinéntiam afflígunt, sed de ipsa sua abstinéntia humános favóres éxpetunt."
+  },
+  "resp": {
+   "1": [
+    "Abstérget Deus omnem lácrimam ab óculis Sanctórum: et jam non erit ámplius neque luctus, neque clamor, sed nec ullus dolor,",
+    "Quóniam prióra transiérunt.",
+    [
+     "Non esúrient neque sítient ámplius, neque cadet super illos sol, neque ullus æstus."
+    ],
+    [
+     "Quóniam prióra transiérunt.",
+     false
+    ]
+   ],
+   "2": [
+    "Vírgines sanctæ gloriósum sánguinem fudérunt pro Dómino, amavérunt Christum in vita sua, imitátæ sunt eum in morte sua:",
+    "Et ídeo corónas triumpháles meruérunt.",
+    [
+     "Unus spíritus, et una fides erat in eis."
+    ],
+    [
+     "Et ídeo.",
+     false
+    ]
+   ],
+   "3": [
+    "Tradidérunt córpora sua propter Deum ad supplícia,",
+    "Et meruérunt habére corónas perpétuas.",
+    [
+     "Istæ sunt, quæ venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni."
+    ],
+    [
+     "Et meruérunt.",
+     "Et meruérunt."
+    ]
+   ],
+   "4": [
+    "Sancti tui Dómine mirábile consecúti sunt iter, serviéntes præcéptis tuis,",
+    "Ut inveniréntur illæsi in aquis válidis: terra appáruit árida, et in Mari rubro via sine impediménto.",
+    [
+     "Victrícem manum tuam laudavérunt páriter, et decantavérunt Dómine nomen sanctum tuum."
+    ],
+    [
+     "Ut inveniréntur illæsi.",
+     false
+    ]
+   ],
+   "5": [
+    "Vérbera carníficum non timuérunt Sancti Dei, moriéntes pro Christi nómine,",
+    "Ut herédes fíerent in domo Dómini.",
+    [
+     "Tradidérunt córpora sua propter Deum ad supplícia."
+    ],
+    [
+     "Ut herédes fíerent in domo Dómini.",
+     false
+    ]
+   ],
+   "6": [
+    "O veneránda Mártyrum gloriósa certámina, qui in suis corpóribus pro Christo immánia pertulérunt torménta!",
+    "Et ídeo percípere meruérunt immarcescíbilem ætérnæ glóriæ corónam.",
+    [
+     "Despécta namque præséntis vitæ luce, contemptóque suórum córporum cruciátu, sæviéntem mundum Dei pro amóre vicérunt."
+    ],
+    [
+     "Et ídeo percípere meruérunt.",
+     "Et ídeo percípere meruérunt."
+    ]
+   ],
+   "7": [
+    "In circúitu tuo Dómine lumen est, quod nunquam defíciet, ubi constituísti lucidíssimas mansiónes:",
+    "Ibi requiéscunt Sanctórum ánimæ.",
+    [
+     "Magnus Dóminus et laudábilis nimis: in civitáte Dei nostri, in monte sancto ejus."
+    ],
+    [
+     "Ibi requiéscunt Sanctórum ánimæ.",
+     false
+    ]
+   ],
+   "8": [
+    "Sancti mei, qui in isto sæculo certámen habuístis,",
+    "Mercédem labórum ego reddam vobis.",
+    [
+     "Veníte benedícti Patris mei, percípite regnum."
+    ],
+    [
+     "Mercédem labórum ego reddam vobis.",
+     false
+    ]
+   ],
+   "9": [
+    "Lavérunt stolas suas, et cándidas eas fecérunt",
+    "In sánguine Agni.",
+    [
+     "Istæ sunt, quæ venérunt ex magna tribulatióne, et lavérunt stolas suas."
+    ],
+    [
+     "In sánguine Agni.",
+     "In sánguine Agni."
+    ]
+   ]
+  },
+  "al": [
+   "Exsultábunt Sancti in glória.",
+   "Lætabúntur in cubílibus suis."
+  ],
+  "v2.ant": "Justórum autem ánimæ in manu Dei sunt, et non tanget illos torméntum malítiæ.",
+  "v2.magn": "Abstérget Deus omnem lácrimam ab óculis Sanctórum: et jam non erit ámplius neque luctus, neque clamor, sed nec ullus dolor: quóniam prióra transiérunt.",
+  "note": "Read from the page images. The oratio is printed at I Vespers (pdf 980, ends 'Per.') and again at Lauds (pdf 983, same words). As printed: gospel7 'discipulis' unaccented; lesson iv 'Gratiano', v 'Haud', vj 'Contigit', vij 'Sæpe', viij 'Ecce', ix 'Sunt', hymn 'Sanctorum' small capitals; 'martyrii', 'Martyribus' (no accent on y); resp. vj ends 'torménta!' before the *.",
+  "not_ok": []
+ },
+ "B. Petri a Tiferno Conf. O.P.": {
+  "pages": "v2 pdf 983-985 (book pp. 901-903)",
+  "title": "DIE XXII. OCTOBRIS. B. PETRI A TIFERNO CONF. ORD. PRÆD. DUPLEX.",
+  "oratio": "Deus, qui fidéles tuos memorántes novíssima nunquam peccatúros prænuntiásti: fac nos, beáti Petri Confessóris tui précibus et exémplis, ita temporálem mortem mente recólere, ut júgiter admíssa peccáta flentes vitémus ætérnam. Per Dóminum.",
+  "comm": [
+   {
+    "title": "In j. Vesperis et Laudibus Memoria S. Hilarionis Abbatis.",
+    "oratio": "Intercessio nos, quæsumus Dómine, beáti Hilariónis Abbátis comméndet: ut quod nostris méritis non valémus ejus patrocínio assequámur. Per Dóminum."
+   }
+  ],
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Petrus, nóbili Caputiórum família Tiférni natus anno millésimo tercentésimo nonagésimo, cælésti benedictióne prævéntus, ita a puerílibus oblectaméntis fuit aliénus rebúsque divínis addíctus, ut exímiæ futúræ sanctitátis non obscúra præbúerit arguménta. Etenim sæculi vanitátes perósus, ne mundus, totus in malígno pósitus, illíus intelléctum mutáret unquam, ad Prædicatórum Ordinem convolávit, annum agens décimum quintum. In cœnóbio ejúsdem civitátis, sancti Domínici hábitu suscépto, ibidémque solémni emíssa professióne, mirum est qua morum innocéntia ac honestáte claruérit, quo ánimi fervóre ómnia, quæ ad Dei cultum pértinent, fúerit prosecútus, qua caritáte, abjectióne sui legúmque Ordinis observántia excellúerit. Solitúdinis amátor ac divínis contemplatiónibus assídue studens, nil áliud præ óculis habére visus est quam se Deo fervéntius conjúngere, ac mentem ecclesiásticis disciplínis locupletáre: ut non solum précibus et exémplis, sed étiam zelo secúndum sciéntiam posset ad sacri sui Institúti normam salúti animárum utílius incúmbere.",
+   "5": "Cortonam a Superióribus missus, et Sacerdótio initiátus, ómnium admiratiónem in se rápuit cunctárum splendóre virtútum. Adeo autem in humilitáte excélluit, ut quamvis avíta nobilitáte clarus, et magna apud cives univérsos auctoritáte polléret, abjectíssima, tam intra quam extra monastérii límina, álacri ánimo offícia obíre curáret. Hinc et eleemósynas quæritáre per urbem, et paupéribus ægrotísque inservíre summópere cupiébat. Salútis animárum zelo succénsus, non paucos pérditæ vitæ hómines ad meliórem frugem perdúxit: duósque inter céteros, plurimórum facínorum reos et jam cárcere trusos, ac de ætérna salúte desperántes, ad pœniténtiam convértit, et a morte, cujus supplício plecténdi erant, prodígio liberávit, ut monuménta ferunt. Effrénem ítidem júvenem, scélera patránda mente volvéntem, divíno spíritu cognóscens, ut pie créditur, ipsúmque opportúne íncrepans, ac de futúra morte crástino die (uti áccidit) illi obventúra præmonens, sua perfúsis lácrimis peccáta deflére coégit. Sanctitátis inde fama notíssimus, prophetíæ, éxtasum et miraculórum donis inclaruísse, et præsértim áridum mulieris bráchium signo Crucis sanásse, vacuúmque dólium suis méritis vino plenum invéntum esse, légitur.",
+   "6": "Tandem tot méritis conspícuus, mortem, quam diu meditátus fúerat, sæpius illíus imáginem, sive inter orándum vel concionándum manu tenens, lætus aspéxit; et Ecclésiæ Sacraméntis devotíssime suscéptis, ad cæléstem Pátriam evolávit, in eódem convéntu sancti Domínici Cortónæ, duodécimo Kaléndas Novémbris anni millésimi quadringentésimi quadragésimi quinti. Vix vita functum Cortonénses et Tifernátes cives, qui beáti Petri virtútes alte suspéxerant, ut Sanctum venerári cœpérunt, illiúsque opem imploráre; donec tandem sacrum ejus corpus ántea honorífico loco cónditum, ut devotióni fidélium fíeret satis, in summitáte príncipis altáris elevarétur, anno millésimo quingentésimo nonagésimo séptimo, ubi permánsit usque ad annum millésimum septingentésimum octogésimum sextum. Quo ex témpore piíssimus Hispaniárum Infans Ferdinándus Primus, in Ordinem Prædicatórum, cujus Régulam de Pœniténtia dictam profitebátur, et erga beátum Petrum mirífice afféctus, ad ecclésiam sancti Libórii Colúrni prope Parmam, ad augéndam sacram lypsanothécam amplíssimam, quam ibi collégerat ipse, transférri impetrávit. Sed illo vita functo, Cortonénsis Antístes pro singulári sua erga Ordinem et beátum Petrum devotióne, sacrum pignus, curis et súmptibus recuperátum, in prióri sede locávit, illiúsque cultus approbatiónem apud Apostólicam Sedem eníxe postulávit. Quibus ómnibus matúre perpénsis, Pius Séptimus Póntifex Máximus, ut Offícium et Missa in beáti Petri honórem a Clero Cortonénsi et Tifernáti et Ordine Fratrum Prædicatórum celebrarétur, sacræ Rítuum Congregatiónis consúlto benígne concéssit."
+  },
+  "note": "Read from the page images. The oratio ends 'Per.'; the memoria oratio of S. Hilarion ends 'Per.'. Rubrics: 'IN I. NOCTURNO. Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.'; 'IN III. NOCTURNO. Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*.' As printed: 'Petrus', 'Cortonam', 'Tandem', 'Intercessio' small capitals; lesson v 'mulieris' unaccented, 'prophetíæ'; lesson vj 'piíssimus', 'lypsanothécam'.",
+  "not_ok": []
  }
 }
