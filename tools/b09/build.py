@@ -1611,6 +1611,73 @@ def swap9(la, dox):
     if len(st) < 2: return la
     new = [re.sub(r'^<c>(.)</c>', r'<h>\1</h>', _hyfmt(s)) for s in dox]
     return '\n\n'.join(st[:-1] + new)
+_OCTX9 = None
+def octx9(d):
+    """(title, entry) of the feast whose printed rubrics run through its octave on d ('per_octavam' in fix/s_proper.json), from the
+    feast's day to the octave day: the Immaculate Conception, vol. 1 p. 703-704 ('Sic dicatur Completorium per totam Octavam ...';
+    'Prædictæ vero duæ Strophæ ... hodie et per Octavam quando fit de Octava, dicantur post omnes Hymnos ... Dicantur etiam in
+    festis Sanctorum infra Octavam post omnes Hymnos ejusdem metri. Omittantur tamen in Officiis de Tempore Adventus.') and p. 714
+    (Prime: '℟. Jesu Christe. ℣. Qui natus es de Vírgine María. ¶ Et dicatur per totam Octavam, nisi fiat Officium de Tempore.')"""
+    global _OCTX9
+    if _OCTX9 is None:
+        _OCTX9 = [(md, c['title'], PFIX[c['title']]) for md, ents in CAL.items() for c in ents
+                  if isinstance(PFIX.get(c['title']), dict) and PFIX[c['title']].get('per_octavam') and not PFIX[c['title']].get('ut_in_festo')]
+    for md, t, X in _OCTX9:
+        fd = datetime.date(d.year, int(md[:2]), int(md[3:5]))
+        if 0 <= (d - fd).days <= 7: return t, X
+    return None
+SPROP9 = set(json.load(open(os.path.join(HERE, 'fix', 's_proper.json'), encoding='utf-8')))
+def _ctitle9(r):
+    m = re.match(r'<h>Commemoratio</h>\n<n>(.+?)</n>', COMMON.get(r[0], '')); return m.group(1) if m else None
+def _octgen9(t):
+    m = re.match(r'(?:Dies )?(?:[Ii]nfra )?Octava[m]? (.+)$', t or ''); return m.group(1) if m else None
+def prunemem9(rows, omit=None, own=None):
+    """one Memoria of an octave at an Hour: the octave day's (its I Vespers) over the day within the octave's, and no Memoria twice;
+    'omit': the Memoria a feast's rubric leaves out (Translatio Domus Lauretanæ, vol. 1 p. 717: 'Hodie in utrisque Vesperis et
+    Laudibus omittitur Memoria de Octava Immaculatæ Conceptionis')"""
+    ts = [_ctitle9(r) for r in rows]
+    octday = {_octgen9(t) for t in ts if t and t.startswith('Octava ')}
+    out, seen = [], set()
+    for r, t in zip(rows, ts):
+        if t:
+            if t in seen or (omit and omit in t) or (not t.startswith('Octava ') and _octgen9(t) in octday): continue
+            if own and _octgen9(t) == own: continue      # the Office of the Hour is of this octave itself (I Vespers of its octave day)
+            seen.add(t)
+        out.append(r)
+    return out
+def octeve9(d, s, w, FX, TX, vnext9, H):
+    """the evening of d under the rubrics a feast prints for itself and its octave (fix/s_proper.json 'compl', 'per_octavam',
+    'omit_mem'): Immaculate Conception, vol. 1 p. 704 'Sic dicatur Completorium per totam Octavam, etiam in festis, nisi aliter
+    notetur, vel nisi Vesperæ præcedentes de Tempore fuerint in Sabbato vel in Dominica'; Translatio Domus Lauretanæ, p. 717 'AD
+    UTRUMQUE COMPLETORIUM ...'; and one Memoria of an octave at Lauds and Vespers (prunemem9)"""
+    def ent(F_):
+        if not F_: return None, {}
+        t_ = re.sub(r'\s*\(translatum\)', '', F_['fe']['title'])
+        return t_, (PFIX.get(t_) if isinstance(PFIX.get(t_), dict) else {})
+    ft, FXe = ent(FX); VO = TX if vnext9 else FX; vt, VOe = ent(VO)
+    if H.get('Laudes'): H['Laudes'] = prunemem9(H['Laudes'], FXe.get('omit_mem'), _octgen9(FX['fe']['title']) if FX else None)
+    if H.get('Vespera'): H['Vespera'] = prunemem9(H['Vespera'], VOe.get('omit_mem'), _octgen9(VO['fe']['title']) if VO else None)
+    C9, dx = None, None
+    # only the Compline of the wholly proper Offices (fix/s_proper.json, {ant, nunc_ant} with hymn_dox); the 'compl' notes of other
+    # files (Expectation, Auxilium Christianorum, Presentation: other shapes, strophes in their rubric) are not placed yet
+    if isinstance(VOe.get('compl'), dict) and (vt in SPROP9 or (VOe.get('ut_in_festo') in SPROP9)) and 'nunc_ant' in VOe['compl']: C9, dx = VOe['compl'], VOe.get('hymn_dox')
+    else:
+        ox = octx9(d)
+        if ox and (ox[1].get('per_octavam') or {}).get('compl') and ox[1].get('compl'):
+            tempore = VO is None and d.weekday() in (5, 6)      # 'Vesperæ præcedentes de Tempore ... in Sabbato vel in Dominica'
+            octave_day_ends = vnext9 and ox[0] != vt and octx9(d + datetime.timedelta(days=1)) is None    # the octave day's Vespers given to the next Office
+            if not tempore and not octave_day_ends: C9, dx = ox[1]['compl'], ox[1].get('hymn_dox')
+    if C9:
+        fs = office_season(d, s)
+        H['Completorium'] = compl9(d, fs, w, {'ant': C9.get('ant'), 'nunc_ant': C9.get('nunc_ant')}, inpace=w in (0, 6) and fs != 'pass',
+                                   dox=['\n'.join(x.split(' / ')) for x in dx] if dx else None)
+# hymns of the iambic dimeter (the metre of Jam lucis, Te lucis ...) in the Commons of the Saints: in feasts of Saints within the
+# octave the Immaculate Conception's two strophes are said 'post omnes Hymnos ejusdem metri' (vol. 1 p. 704)
+IAMB9 = ('Jesu Redémptor ómnium', 'Jesu coróna celsior', 'Jesu coróna vírginum', 'Deus tuórum mílitum', 'Ætérna Christi múnera',
+         'Christo profúsum sánguinem', 'Exsúltet orbis gáudiis', 'Rex glorióse mártyrum')
+def iamb9(la):
+    first = re.sub(r'<[^>]+>', '', (la or '').split('\n')[0])
+    return any(nb(first).startswith(nb(x)) for x in IAMB9)
 def dox9(d):
     """the seasonal doxology of hymns of the iambic metre (Jam lucis, Nunc Sancte, Rector, Rerum, Te lucis), as the Proper of Time
     prints it: Christmas, Epiphany, Inventio, Ascension, Pentecost week, Corpus Christi"""
@@ -1618,6 +1685,8 @@ def dox9(d):
     FX_ = feast_day(d) if not hard_proper(d) else None
     hd_ = (PFIX.get(re.sub(r'\s*\(translatum\)', '', FX_['fe']['title'])) or {}).get('hymn_dox') if FX_ else None
     if hd_: return ['\n'.join(x.split(' / ')) for x in hd_]     # a feast's own last stanza 'in fine Hymnorum ad Horas' (Transfiguration, vol. 2 p. 667; Compline p. 658)
+    ox = octx9(d)       # the strophes a feast prints for its octave (Immaculate Conception, vol. 1 p. 704): never in an Office of the Tempore
+    if FX_ and ox and (ox[1].get('per_octavam') or {}).get('dox') and ox[1].get('hymn_dox'): return ['\n'.join(x.split(' / ')) for x in ox[1]['hymn_dox']]
     def lastn(inc, n=1):
         t = hyplain9(inc); return _st9(t)[-n:] if t else None
     if key == 'nat-inv': return lastn('Jesu magíster córdium')
@@ -2792,6 +2861,11 @@ def vrres9(E, sec):
     if isinstance(v, str): r = g9(E, 'v1', 'vr'); return r if isinstance(r, list) else None
     return None
 def hyres9(E, sec, d):
+    la = hyres9_(E, sec, d); ox = octx9(d) if d else None
+    if la and ox and ox[0] != re.sub(r'\s*\(translatum\)', '', E.get('_title') or '') and (ox[1].get('per_octavam') or {}).get('dox') and iamb9(la):
+        la = swap9(la, ['\n'.join(x.split(' / ')) for x in ox[1]['hymn_dox']])     # a Saint's feast within the octave: 'post omnes Hymnos ejusdem metri' (vol. 1 p. 704)
+    return la
+def hyres9_(E, sec, d):
     h = g9(E, sec, 'hymn')
     if isinstance(h, str) and re.search(r'ut in j\. Vesperis', h): h = g9(E, 'v1', 'hymn')
     return hyc9(h, d, E.get('_title'))
@@ -2862,7 +2936,14 @@ def flauds9(d, s, E, comms):
 def flittle9(d, s, E, hour):
     a5 = ants5_9(E) or [None] * 5; a = a5[{'Prima': 0, 'Tertia': 1, 'Sexta': 2, 'Nona': 4}[hour]]
     tp = bool(E.get('_tp'))
-    if hour == 'Prima': return prime9(d, s, {}, a, dox=dox9(d), alle=tp)
+    if hour == 'Prima':
+        # the ℣. of ℟. Jesu Christe the feast prints ('prime': {'resp_verse'}), or its octave's ('per totam Octavam, nisi fiat Officium
+        # de Tempore', Immaculate Conception, vol. 1 p. 714)
+        rv = ((PFIX.get(re.sub(r'\s*\(translatum\)', '', E.get('_title') or '')) or {}).get('prime') or {}).get('resp_verse')
+        ox = octx9(d)
+        if not rv and ox and (ox[1].get('per_octavam') or {}).get('prime'): rv = (ox[1].get('prime') or {}).get('resp_verse')
+        pe = {'prime': {'vr': [rv[1]]}} if isinstance(rv, list) and len(rv) == 2 else {}
+        return prime9(d, s, pe, a, dox=dox9(d), alle=tp)
     sec = HSEC9[hour]; X = dict(E.get(sec) or {})
     X['cap'] = capres9(E, sec); X['vr'] = vrres9(E, sec)
     r = X.get('resp')
@@ -4008,6 +4089,7 @@ def main():
         elif eve9(d):       # I Vespers of tomorrow's proper day
             vnext9 = True
             H['Vespera'], H['Completorium'] = vespers_compl9(d, ss9(d), key9(d) or '', ent9(d) or {}, w)
+        if not H9 and not eve9(d): octeve9(d, s, w, FX, TX, vnext9, H)
         if not H9: ordpost9(d, H, rkname9, vnext9)
         else:     # a wholly proper day (e.g. the Vigil of Christmas): only the Gospel's form of the Pretiosa lesson, p. 300
             const = ord_row('pretiosa_lectio_const')[0]

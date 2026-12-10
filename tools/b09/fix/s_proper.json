@@ -3844,8 +3844,8 @@
    "Quæ serpéntis caput virgíneo pede contrívit."
   ],
   "hymn_dox": [
-   "María Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
-   "Glória tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu / In sempitérna sæcula. Amen."
+   "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu / In sempitérna sæcula. Amen."
   ],
   "common": "bvm",
   "rubrics": [
@@ -3855,7 +3855,16 @@
    "Prime (p. 714): '℟. Jesu Christe. ℣. Qui natus es de Vírgine María. ¶ Et dicatur per totam Octavam, nisi fiat Officium de Tempore.'",
    "II Vespers (p. 714): 'Psalmus Dixit Dóminus cum ceteris, ut in Communi unius Virginis, pag. 96*. Super Psalmos Aña Tota pulchra es., Capitulum Dóminus possédit me. et Hymnus Ave maris stella., ut in j. Vesperis Festi, pag. 703.'"
   ],
-  "note": "Pieces read by eye on 10 Dec (vol. 1 pdf 789, 790, 799, 800) that fix/a00.json had noted but not placed: I Vespers hymn, Lauds chapter, hymn and versicle, Prime, Terce, Sext, None, II Vespers chapter, hymn and versicle, the two closing strophes (hymn_dox). 'common': 'bvm' only stands for what the rubrics leave unsaid (II Vespers psalms 'ut in Communi unius Virginis', the same set). Small-capital first words unaccented ('Dominus', 'O gloriosa', 'Maria Mater', 'Gloria tibi' in the Lauds hymn). The proper Compline antiphons (Virgo María; Corde et ánimo) are recorded in the rubrics only: the build has no key for them (see report)."
+  "note": "Pieces read by eye on 10 Dec (vol. 1 pdf 789, 790, 799, 800) that fix/a00.json had noted but not placed: I Vespers hymn, Lauds chapter, hymn and versicle, Prime, Terce, Sext, None, II Vespers chapter, hymn and versicle, the two closing strophes (hymn_dox). 'common': 'bvm' only stands for what the rubrics leave unsaid (II Vespers psalms 'ut in Communi unius Virginis', the same set). Small-capital first words unaccented ('Dominus', 'O gloriosa', 'Maria Mater', 'Gloria tibi' in the Lauds hymn). The proper Compline antiphons (Virgo María; Corde et ánimo) are recorded in the rubrics only: the build has no key for them (see report). 10 Dec (helper g), read again on vol. 1 pdf 789 R and 790 L (pp. 703-704): the Compline antiphons are now placed ('compl'); the two strophes are printed in small capitals ('MARIA Mater grátiæ', 'GLORIA tibi Dómine'), so written unaccented in hymn_dox. 'per_octavam' carries the rubrics of p. 704 and p. 714 to the whole octave in the build: the Compline 'per totam Octavam, etiam in festis, nisi aliter notetur, vel nisi Vesperæ præcedentes de Tempore fuerint in Sabbato vel in Dominica'; the strophes after the hymns of the Hours 'quando fit de Octava' and, in feasts of Saints within the octave, after the hymns of the same metre (none in Offices of the Advent Tempore); ℣. Qui natus es de Vírgine María at Prime 'per totam Octavam, nisi fiat Officium de Tempore'.",
+  "compl": {
+   "ant": "Virgo María, non est tibi símilis nata in mundo inter mulíeres, florens ut rosa, fragrans sicut lílium: ora pro nobis sancta Dei Génitrix.",
+   "nunc_ant": "Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ."
+  },
+  "per_octavam": {
+   "compl": true,
+   "dox": true,
+   "prime": true
+  }
  },
  "Octava Conceptiónis immaculátæ B. Maríæ Virg.": {
   "ut_in_festo": "Concéptio immaculáta B. Maríæ Virg.",
@@ -3976,5 +3985,107 @@
     ]
    ]
   }
+ },
+ "Translátio almæ Domus Lauretánæ": {
+  "pages": "v1 pdf 803 R, 808 R - 810 L (book pp. 717, 722-724); the rest in fix/a00.json",
+  "title": "Die X. Decembris. In Translatione almæ Domus Lauretanæ B. M. V. Totum Duplex.",
+  "common": "bvm",
+  "laud.cap": [
+   "Eccli. 24.",
+   "In ómnibus réquiem quæsívi, et in hereditáte Dómini morábor. Tunc præcépit, et dixit mihi Creátor ómnium: et qui creávit me, requiévit in tabernáculo meo."
+  ],
+  "laud.hymn": [
+   "Angularis fundaméntum / Lapis Christus missus est, / Qui paríetum compáge / In utróque néctitur: / Quem Sion sancta suscépit, / In quo credens pérmanet.",
+   "Omnis illa Deo sacra / Et dilécta cívitas, / Plena módulis in laude / Et canóro júbilo, / Trinum Deum unicúmque / Cum fervóre prædicat.",
+   "Hoc in templo summe Deus / Exorátus ádveni, / Et cleménti bonitáte / Precum vota súscipe: / Largam benedictiónem / Hic infúnde júgiter.",
+   "Hic promereántur omnes / Petíta acquírere / Et adépta possidére / Cum sanctis perénniter, / Paradísum introíre / Transláti in réquiem.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri Filióque, / Inclyto Paráclito, / Cui laus est et potéstas / Per ætérna sæcula. / Amen."
+  ],
+  "laud.vr": [
+   "Domus mea.",
+   "Domus oratiónis vocábitur."
+  ],
+  "prime": {
+   "resp_verse": [
+    "Jesu Christe.",
+    "Qui natus es de Vírgine María."
+   ]
+  },
+  "tert": {
+   "cap": [
+    "Eccli. 24.",
+    "In ómnibus réquiem quæsívi, et in hereditáte Dómini morábor. Tunc præcépit, et dixit mihi Creátor ómnium: et qui creávit me, requiévit in tabernáculo meo."
+   ],
+   "rb": [
+    "Domum tuam Dómine decet sanctitúdo,",
+    "Allelúia, allelúia.",
+    "In longitúdinem diérum.",
+    "Allelúia.",
+    "Domum tuam."
+   ],
+   "vr": [
+    "Hæc est domus Dómini fírmiter ædificáta.",
+    "Bene fundáta est supra firmam petram."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Eccli. 24.",
+    "Et sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Jerúsalem potéstas mea. Et radicávi in pópulo honorificáto, et in parte Dei mei heréditas illíus, et in plenitúdine sanctórum deténtio mea."
+   ],
+   "rb": [
+    "Hæc est domus Dómini fírmiter ædificáta,",
+    "Allelúia, allelúia.",
+    "Bene fundáta est supra firmam petram.",
+    "Allelúia.",
+    "Hæc est."
+   ],
+   "vr": [
+    "Beáti qui hábitant in domo tua Dómine.",
+    "In sæcula sæculórum laudábunt te."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Eccli. 24.",
+    "Sicut cinnamómum, et bálsamum aromatízans odórem dedi: quasi myrrha elécta dedi suavitátem odóris."
+   ],
+   "rb": [
+    "Beáti qui hábitant in domo tua Dómine,",
+    "Allelúia, allelúia.",
+    "In sæcula sæculórum laudábunt te.",
+    "Allelúia.",
+    "Beáti."
+   ],
+   "vr": [
+    "Domus mea.",
+    "Domus oratiónis vocábitur."
+   ]
+  },
+  "v2.cap": [
+   "Eccli. 24.",
+   "In ómnibus réquiem quæsívi, et in hereditáte Dómini morábor. Tunc præcépit, et dixit mihi Creátor ómnium: et qui creávit me requiévit in tabernáculo meo."
+  ],
+  "v2.hymn": "Ave maris stella., pag. 703.",
+  "v2.vr": [
+   "Domum tuam Dómine decet sanctitúdo.",
+   "In longitúdinem diérum."
+  ],
+  "hymn_dox": [
+   "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu / In sempitérna sæcula. Amen."
+  ],
+  "compl": {
+   "ant": "Virgo María, non est tibi símilis nata in mundo inter mulíeres, florens ut rosa, fragrans sicut lílium: ora pro nobis sancta Dei Génitrix.",
+   "nunc_ant": "Sub tuum præsídium confúgimus sancta Dei Génitrix: nostras deprecatiónes ne despícias in necessitátibus: sed a perículis cunctis líbera nos semper Virgo benedícta."
+  },
+  "omit_mem": "Octavam Conceptiónis immaculátæ",
+  "rubrics": [
+   "After the prayer (p. 717): '¶ Hodie in utrisque Vesperis et Laudibus omittitur Memoria de Octava Immaculatæ Conceptionis.' (omit_mem)",
+   "Compline (p. 717): 'AD UTRUMQUE COMPLETORIUM. Super Psalmos Aña Virgo María. et duæ ultimæ Strophæ Hymni María Mater grátiæ. et Glória tibi Dómine. (quæ dicantur etiam ad Primam, Tertiam, Sextam et Nonam) ut in Conceptione immaculata B. M. V., pag. 703. et pag. 704. Ad Nunc dimittis Aña. Sub tuum præsídium ...'",
+   "Terce (p. 723): 'Capitulum In ómnibus réquiem., ut in Laudibus.'",
+   "II Vespers (p. 724): 'Super Psalmos Aña. Domum tuam Dómine decet sanctitúdo in longitúdinem diérum. Psalmus Dixit Dóminus. cum ceteris, ut in Communi unius Virginis, pag. 96*. Capitulum ... Hymnus Ave maris stella., pag. 703. ℣. Domum tuam Dómine decet sanctitúdo. ℟. In longitúdinem diérum.'"
+  ],
+  "note": "Pieces read by eye on 10 Dec (helper g) that fix/a00.json had noted but not placed: Lauds chapter and ℣., Prime ℣., Terce, Sext, None, II Vespers chapter, hymn and ℣., the Compline antiphons, the omission of the octave's Memoria. The Lauds hymn is read again (p. 723): its small-capital first words are unaccented ('Angularis', 'Omnis', 'Hoc', 'Hic', 'Gloria'; fix/a00.json had 'Anguláris', 'Glória') and 'Una Patri Filióque,' has no comma after Patri. The Lauds chapter prints 'creávit me, requiévit' (p. 723), the I and II Vespers chapter 'creávit me requiévit' (pp. 717, 724): each as printed; Terce takes the Lauds chapter ('ut in Laudibus'). Sext ℟. br. (p. 723): the first 'Allelúia' is printed with a damaged letter ('Allekúia'); written 'Allelúia'. The two strophes (hymn_dox) apply only to the hymns of Compline, Prime, Terce, Sext and None, as the rubric says. 'common': 'bvm' stands for the II Vespers psalms ('ut in Communi unius Virginis', the same set as the Common of Our Lady)."
  }
 }
