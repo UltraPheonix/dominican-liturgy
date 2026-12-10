@@ -1677,7 +1677,7 @@
    "4": "Gratiano imperatóre, Flávius Clemens Máximus, Románi exércitus in Británnia dux, arrépta tyránnide, imperátor a milítibus acclamátur. Inde cópias in Gállias transmíttens, ab infénsis Gratiáno legiónibus excéptus, impérium sibi corróborat. Cumque Armoricórum úberem regiónem, ejéctis antíquis habitatóribus, Británnicis milítibus, quos secum dúxerat, divisísset: quo novas colónias propagáret in pósteros, Connáni Británnici réguli, quem Britannórum ducem habébat in exércitu, consílio, missa legatióne in Británniam, síngulis milítibus novis colónis síngulas vírgines conjúgio fœderándas póstulat.",
    "5": "Haud visa Británniæ régulis absúrda petítio. Unde in grátiam novi imperatóris, et quod fílias suas nonnísi gentílibus suis, iísque donátis nova província prædivítibus, honestíssime collocándas scirent, pro número mílitum, tótidem deléctæ sunt vírgines, omnes número úndecim mille: quarum princeps erat Ursula Dionóci Cornúbiæ regis fília, desponsáta Connáno duci Britannórum mílitum in exércitu Máximi. Cunctæ ígitur Londíni colléctæ, impósitæ sunt invítæ navígiis. Solvéntes nautæ, dum Armoricórum regiónem cógitant, a sæva procélla in Germánicum litus ejiciúntur.",
    "6": "Contigit adésse tunc ibi Hunnórum cópias, quas a Gratiáno imperatóre advérsus Máximum evocátas ferunt. Nacti ígitur bárbari præclárum illud Vírginum agmen, impoténti libídinis æstu furéntes, in eas írruunt. Sed cum, hortánte Ursula, mortem pótius oppétere quam virgínei pudóris jactúram pati, invícto ánimi vigóre decrevíssent, Hunni in rábiem immanitátis convérsi, ad unam omnes trucídant. Sicque Ursula super Cómitum suárum, velut cæléstium margaritárum pretiósum acérvum, gloriósa víctima procúmbens, púrpura pro Christo fusi sánguinis decoráta, triumphatórem tot Vírginum exércitum, géminis nempe virginitátis et martyrii láureis insígnem, ducens, cælum victrix intrávit. Quarum córpora Coloniénses summo honóre condidérunt, earúmque illústrem agónem christiánus orbis florénti semper memória célebrat.",
-   "7": "Sæpe vos, fratres caríssimi, admóneo prava ópera fúgere, mundi hujus inquinaménta devitáre: sed hodiérna sancti Evangélii lectióne compéllor dícere ut et bona, quæ ágitis, cum magna cautéla teneátis; ne per hoc, quod a vobis rectum géritur, favor aut grátia humána requirátur: ne appetítus laudis subrépat, et quod foris osténditur, intus a mercéde vacuétur.",
+   "7": "Sæpe vos, fratres carissimi, admóneo prava ópera fúgere, mundi hujus inquinaménta devitáre: sed hodiérna sancti Evangélii lectióne compéllor dícere ut et bona, quæ ágitis, cum magna cautéla teneátis; ne per hoc, quod a vobis rectum géritur, favor aut grátia humána requirátur: ne appetítus laudis subrépat, et quod foris osténditur, intus a mercéde vacuétur.",
    "8": "Ecce enim Redemptóris voce decem vírgines, et omnes dicúntur vírgines, et tamen intra beatitúdinis jánuam non omnes recéptæ sunt: quia eárum quædam, dum de virginitáte sua glóriam foris éxpetunt, in vasis suis óleum habére noluérunt. Sed sciéndum nobis est, quod sæpe in sacro elóquio regnum cælórum præséntis témporis Ecclésia dícitur: quæ quia ex utróque sexu fidélium collígitur, decem virgínibus símilis esse denuntiátur. In qua quia mali cum bonis, et réprobi cum eléctis commísti sunt, recte símilis virgínibus prudéntibus et fátuis esse perhibétur.",
    "9": "Sunt namque pleríque continéntes, qui ab exterióri se appetítu custódiunt, et spe ad interióra rapiúntur; carnem mácerant, et toto desidério ad supérnam Pátriam anhélant: ætérna præmia éxpetunt, pro labóribus suis recípere humánas laudes nolunt. Hi nimírum glóriam suam non in ore hóminum ponunt, sed intra consciéntiam cóntegunt. Et sunt pleríque qui corpus per abstinéntiam afflígunt, sed de ipsa sua abstinéntia humános favóres éxpetunt."
   },
@@ -1788,7 +1788,7 @@
   ],
   "v2.ant": "Justórum autem ánimæ in manu Dei sunt, et non tanget illos torméntum malítiæ.",
   "v2.magn": "Abstérget Deus omnem lácrimam ab óculis Sanctórum: et jam non erit ámplius neque luctus, neque clamor, sed nec ullus dolor: quóniam prióra transiérunt.",
-  "note": "Read from the page images. The oratio is printed at I Vespers (pdf 980, ends 'Per.') and again at Lauds (pdf 983, same words). As printed: gospel7 'discipulis' unaccented; lesson iv 'Gratiano', v 'Haud', vj 'Contigit', vij 'Sæpe', viij 'Ecce', ix 'Sunt', hymn 'Sanctorum' small capitals; 'martyrii', 'Martyribus' (no accent on y); resp. vj ends 'torménta!' before the *.",
+  "note": "Read from the page images. The oratio is printed at I Vespers (pdf 980, ends 'Per.') and again at Lauds (pdf 983, same words). As printed: gospel7 'discipulis' unaccented; lesson iv 'Gratiano', v 'Haud', vj 'Contigit', vij 'Sæpe', viij 'Ecce', ix 'Sunt', hymn 'Sanctorum' small capitals; 'martyrii', 'Martyribus' (no accent on y); lesson vij 'carissimi' unaccented; resp. vj ends 'torménta!' before the *.",
   "not_ok": []
  },
  "B. Petri a Tiferno Conf. O.P.": {
@@ -3262,6 +3262,205 @@
   "v2.ant": "Præsentátio gloriósæ Vírginis Maríæ ex sémine Abrahæ ortæ de tribu Juda, clara ex stirpe David.",
   "v2.magn": "Præsentátio tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
   "note": "Read from the page images. The oratio is printed in full at I Vespers and at Lauds (pdf 1074, 1079), ending 'Per Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte ejúsdem Spíritus sancti Deus...'; given here as 'Per Dóminum.' The hymn at Vespers is Ave maris stella (printed in full, as in the Commons file); 'compl' gives the proper Compline antiphons and the doxology strophes rubric. Matins benedictions are proper ('benedictions'). The short responsories at Terce, Sext and None are printed with 'Allelúia, allelúia' (and 'Allelúia' after the verse) also outside Paschaltide: kept verbatim; by ruling 11 (10 Dec) they are dropped outside Paschaltide. The Little-Hours chapter of Terce is 'Ego quasi vitis., ut in Laudibus'. Prime: '℟. Jesu Christe. ℣. Qui natus es de Vírgine María.' As printed: lesson ij 'mulierum' unaccented (lesson j 'mulíerum'); R. iij repeat 'Et super hunc florem.' (I Vespers 'Et super.'); R. vj repeats 'Sicut spina rosam.'; 'Adjuro', 'Manus', 'Ego', 'Joachim', 'In', 'Talis', 'Magnæ', 'Sed', 'Et', 'Transite', 'Qui', 'Maria', 'Gloria' small capitals; lesson vij 'virtúte,nascitúro' printed without a space (separated); 'Ave', 'Sumens', 'Solve', 'Monstra', 'Virgo', 'Vitam', 'Sit' small capitals in the hymn.",
+  "not_ok": []
+ },
+ "S. Cæcíliæ Virg. et Mart.": {
+  "pages": "v2 pdf 1079-1084 (book pp. 997-1002)",
+  "title": "DIE XXII. NOVEMBRIS. S. CÆCILIÆ VIRG. ET MART. DUPLEX.",
+  "rubrics": [
+   "IN I. VESPERIS. Ad Memoriam Aña. Virgo gloriósa ... ℣. Diffúsa est ... Oratio. Deus, qui nos ánnua ...",
+   "¶ Ubi vero festum S. Cæciliæ primas Vesperas habere contigerit, dicatur super Psalmos Aña Veniénte. cum Capitulo Confitébor., pag. 86*; deinde ℟. O beáta Cæcília ... Hymnus Vírginis proles., pag. 86*; ℣. Diffúsa est., ad Magnificat Aña Virgo gloriósa. et Oratio Deus, qui nos ánnua beátæ Cæcíliæ., ut supra.",
+   "IN I. NOCTURNO. ... Psalmi de Communi unius Virginis, pag. 88* et sequentibus.",
+   "AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Cantántibus órganis ... Psalmus Dóminus regnávit. cum ceteris, pag. 17. ... Capitulum Confitébor., Hymnus Jesu coróna vírginum. et ℣. Adducéntur., pag. 95*.",
+   "AD TERTIAM, SEXTAM ET NONAM. Capitula, ℟℟. et ℣℣. de Communi unius Virginis, pag. 96*.",
+   "AD II. VESPERAS. Super Psalmos Aña. Cantántibus órganis ... Psalmus Dixit Dóminus. cum ceteris de Communi unius Virginis, pag. 96*. Capitulum Confitébor., Hymnus Vírginis Proles. et ℣. Diffúsa est grátia., pag. 86*."
+  ],
+  "v1.magn": "Virgo gloriósa semper Evangélium Christi gerébat in péctore suo: et non diébus neque nóctibus a collóquiis divínis et oratióne cessábat.",
+  "v1.vr": [
+   "Diffúsa est grátia in lábiis tuis.",
+   "Proptérea benedíxit te Deus in ætérnum."
+  ],
+  "oratio": "Deus, qui nos ánnua beátæ Cæcíliæ, Vírginis et Mártyris tuæ, solemnitáte lætíficas: da ut quam venerámur offício étiam piæ conversatiónis sequámur exémplo. Per Dóminum.",
+  "v1.resp": [
+   "O beáta Cæcília, quæ duos fratres convertísti, Almáchium júdicem superásti,",
+   "Urbánum epíscopum in vultu angélico demonstrásti!",
+   "Beáta es Virgo et gloriósa: et benedíctus sermo oris tui.",
+   "Urbánum.",
+   "Urbánum."
+  ],
+  "mat.invit": "Agnum sponsum vírginum, * Veníte adorémus Dóminum Jesum Christum.",
+  "mat.hymn": "Vírginis Proles., pag. 86*.",
+  "mat.nants": [
+   [
+    "Cæcília Virgo Almáchium exsuperábat: Tibúrtium et Valeriánum ad corónas vocábat.",
+    "Expánsis mánibus orábat ad Dóminum, ut eam eríperet de inimícis.",
+    "Cilício Cæcília membra domábat: Deum gemítibus exorábat."
+   ],
+   [
+    "Dómine Jesu Christe, seminátor casti consílii, súscipe séminum fructus, quos in Cæcília seminásti.",
+    "Beáta Cæcília dixit ad Tibúrtium: Hódie te fáteor meum esse cognátum, quia amor Dei te fecit esse contemptórem idolórum.",
+    "Fiat Dómine cor meum et corpus meum immaculátum, ut non confúndar."
+   ],
+   [
+    "Crédimus Christum Fílium Dei verum Deum esse, qui sibi talem elégit fámulam.",
+    "Nos sciéntes sanctum nomen ejus, omníno negáre non póssumus.",
+    "Tunc Valeriánus perréxit ad Antístitem, et signo, quod accéperat, invénit sanctum Urbánum."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Diffúsa est grátia in lábiis tuis.",
+    "Proptérea benedíxit te Deus in ætérnum."
+   ],
+   [
+    "Spécie tua et pulchritúdine tua.",
+    "Inténde, próspere procéde, et regna."
+   ],
+   [
+    "Adjuvábit eam Deus vultu suo.",
+    "Deus in médio ejus, non commovébitur."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. De libro Ecclesiástici. Lectio j. Cap. 51.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. (Ex Romano Breviario.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 25.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile erit regnum cælórum decem virgínibus: quæ accipiéntes lámpades suas exiérunt óbviam sponso, et sponsæ. Et réliqua.",
+  "homily7": "Homilía sancti Gregórii Papæ. (Hom. 12. in Evangel.)",
+  "lessons": {
+   "1": "Confitebor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne, a láqueo linguæ iníquæ, et a lábiis operántium mendácium, et in conspéctu astántium factus es mihi adjútor. Et liberásti me secúndum multitúdinem misericórdiæ nóminis tui a rugiéntibus, præparátis ad escam, de mánibus quæréntium ánimam meam, et de portis tribulatiónum quæ circumdedérunt me: a pressúra flammæ, quæ circúmdedit me, et in médio ignis non sum æstuáta: de altitúdine ventris ínferi, et a lingua coinquináta, et a verbo mendácii, a rege iníquo, et a lingua injústa.",
+   "2": "Laudabit usque ad mortem ánima mea Dóminum, et vita mea appropínquans erat in inférno deórsum. Circumdedérunt me úndique, et non erat qui adjuváret. Respíciens eram ad adjutórium hóminum, et non erat. Memoráta sum misericórdiæ tuæ Dómine, et operatiónis tuæ, quæ a sæculo sunt: quóniam éruis sustinéntes te Dómine, et líberas eos de mánibus géntium.",
+   "3": "Exaltasti super terram habitatiónem meam, et pro morte defluénte deprecáta sum. Invocávi Dóminum patrem Dómini mei, ut non derelínquat me in die tribulatiónis meæ, et in témpore superbórum sine adjutório. Laudábo nomen tuum assídue, et collaudábo illud in confessióne, et exaudíta est orátio mea. Et liberásti me de perditióne, et eripuísti me de témpore iníquo. Proptérea confitébor, et laudem dicam tibi, et benedícam nómini Dómini.",
+   "4": "Cæcilia, Virgo Romána, nóbili génere nata, a prima ætáte christiánæ fídei præcéptis institúta, virginitátem suam Deo vovit. Sed cum póstea contra suam voluntátem data esset in matrimónium Valeriáno, prima nuptiárum nocte hunc cum eo sermónem hábuit: Ego, Valeriáne, in Angeli tutéla sum, qui virginitátem meam custódit. Quare ne quid in me commíttas, quo ira Dei in te concitétur. Quibus verbis commótus Valeriánus, illam attíngere non est ausus: quin étiam áddidit se in Christum creditúrum, si eum Angelum vidéret. Cui Cæcília cum sine baptísmo negáret id fíeri posse, incénsus cupiditáte vidéndi Angelum, se baptizári velle respóndit. Quare hortátu Vírginis ad Urbánum Papam, qui propter persecutiónem in Mártyrum sepúlcris via Appia latébat, véniens, ab eo baptizátur.",
+   "5": "Inde ad Cæcíliam revérsus, orántem, et cum ea Angelum divíno splendóre fulgéntem, invénit. Quo aspéctu obstupefáctus, ut primum ex timóre confirmátus est, Tibúrtium fratrem suum accérsit: qui a Cæcília Christi fide imbútus, et ab eódem Urbáno baptizátus, ipse étiam ejúsdem Angeli, quem frater ejus víderat, aspéctu dignátus est. Utérque autem paulo post, Almáchio præfécto, constánter martyrium súbiit. Qui mox Cæcíliam comprehéndi ímperat, ab eáque primum ubi Tibúrtii et Valeriáni facultátes sint, exquírit.",
+   "6": "Cui cum Virgo ómnia illórum paupéribus distribúta esse respondísset, eo furóre concitátus est, ut eam, in ipsíus ædes redúctam, in bálneo combúri jússerit. Quo in loco cum diem noctémque ita fuísset, ut ne flamma quidem illam attíngeret, eo immíssus est cárnifex, qui ter secúri ictam, cum caput abscíndere non potuísset, semivívam relíquit. Illa tríduo post, décimo Kaléndas Decémbris, Alexándro imperatóre, dúplici virginitátis et martyrii palma decoráta, evolávit in cælum. Cujus corpus ab ipso Urbáno Papa in Callísti cœmetério sepúltum est, in ejus ædibus ecclésia ipsíus Cæcíliæ nómine consecráta. Ejus et Urbáni ac Lúcii Pontíficum, Tibúrtii, Valeriáni et Máximi córpora a Pascháli Primo Pontífice inde transláta in Urbem, in eádem sanctæ Cæcíliæ ecclésia cóndita sunt.",
+   "7": "Sæpe vos fratres caríssimi admóneo prava ópera fúgere, mundi hujus inquinaménta devitáre: sed hodiérna sancti Evangélii lectióne compéllor dícere ut et bona, quæ ágitis, cum magna cautéla teneátis; ne per hoc, quod a vobis rectum géritur, favor, aut grátia humána requirátur: ne appetítus laudis subrépat, et quod foris osténditur, intus a mercéde vacuétur.",
+   "8": "Ecce enim Redemptóris voce decem vírgines, et omnes dicuntur vírgines, et tamen intra beatitúdinis jánuam non omnes recéptæ sunt: quia eárum quædam, dum de virginitáte sua glóriam foris éxpetunt, in vasis suis óleum habére noluérunt. Sed sciéndum nobis est, quod sæpe in sacro elóquio regnum cælórum præséntis témporis Ecclésia dícitur: quæ quia ex utróque sexu fidélium collígitur, decem virgínibus símilis esse denuntiátur. In qua quia mali cum bonis, et réprobi cum eléctis commísti sunt, recte símilis virgínibus prudéntibus et fátuis esse perhibétur.",
+   "9": "Sunt namque pleríque continéntes, qui ab exterióri se appetítu custódiunt, et spe ad interióra rapiúntur; carnem mácerant, et toto desidério ad supérnam pátriam anhélant: ætérna præmia éxpetunt, pro labóribus suis recípere humánas laudes nolunt. Hi nimírum glóriam suam non in ore hóminum ponunt, sed intra consciéntiam cóntegunt. Et sunt pleríque, qui corpus per abstinéntiam afflígunt, sed de ipsa sua abstinéntia humános favóres éxpetunt."
+  },
+  "resp": {
+   "1": [
+    "Cantántibus órganis, Cæcília Virgo in corde suo soli Dómino decantábat dicens:",
+    "Fiat Dómine cor meum et corpus meum immaculátum, ut non confúndar.",
+    [
+     "Biduánis ac triduánis jejúniis orans, suam Dómino pudicítiam commendábat dicens."
+    ],
+    [
+     "Fiat Dómine cor meum.",
+     false
+    ]
+   ],
+   "2": [
+    "O beáta Cæcília, quæ duos fratres convertísti, Almáchium júdicem superásti,",
+    "Urbánum epíscopum in vultu angélico demonstrásti!",
+    [
+     "Beáta es Virgo et gloriósa: et benedíctus sermo oris tui."
+    ],
+    [
+     "Urbánum epíscopum.",
+     false
+    ]
+   ],
+   "3": [
+    "Virgo gloriósa semper Evangélium Christi gerébat in péctore,",
+    "Et non diébus neque nóctibus vacábat A collóquiis divínis et oratióne.",
+    [
+     "Cilício Cæcília membra domábat: Deum gemítibus exorábat."
+    ],
+    [
+     "Et non diébus.",
+     "A collóquiis divínis."
+    ]
+   ],
+   "4": [
+    "Cilício Cæcília membra domábat, Deum gemítibus exorábat:",
+    "Almáchium exsuperábat, Tibúrtium et Valeriánum ad corónas vocábat.",
+    [
+     "Non diébus neque nóctibus vacábat a collóquiis divínis et oratióne."
+    ],
+    [
+     "Almáchium exsuperábat.",
+     false
+    ]
+   ],
+   "5": [
+    "Cæcília me misit ad vos, ut ostendátis mihi sanctum Urbánum:",
+    "Quia ad ipsum hábeo secréta quæ pérferam.",
+    [
+     "Cumque pro signo accepéritis benedictiónem ejus, dúcite me ad sanctum Antístitem."
+    ],
+    [
+     "Quia ad ipsum hábeo secréta quæ pérferam.",
+     false
+    ]
+   ],
+   "6": [
+    "Cæcíliam intra cubículum orántem invénit, et juxta eam, stantem Angelum Dómini:",
+    "Quem videns Valeriánus, Nímio terróre corréptus est.",
+    [
+     "Angelus Dómini descéndit de cælo, et lumen refúlsit in habitáculo."
+    ],
+    [
+     "Quem videns Valeriánus.",
+     "Nímio terróre corréptus est."
+    ]
+   ],
+   "7": [
+    "Dómine Jesu Christe pastor bone, seminátor casti consílii, súscipe séminum fructus, quos in Cæcília seminásti:",
+    "Cæcília fámula tua quasi apis tibi argumentósa desérvit.",
+    [
+     "Nam sponsum, quem quasi leónem ferócem accépit, ad te quasi agnum mansuetíssimum destinávit."
+    ],
+    [
+     "Cæcília fámula tua.",
+     false
+    ]
+   ],
+   "8": [
+    "Beáta Cæcília dixit Tibúrtio: Hódie te fáteor meum esse cognátum,",
+    "Quia amor Dei te fecit esse contemptórem idolórum.",
+    [
+     "Sicut enim amor Dei mihi fratrem tuum cónjugem fecit, ita te mihi cognátum fáciet."
+    ],
+    [
+     "Quia amor Dei.",
+     false
+    ]
+   ],
+   "9": [
+    "Dum auróra finem daret, Cæcília dixit:",
+    "Eia mílites Christi, abjícite ópera tenebrárum, Et induímini arma lucis.",
+    [
+     "Cæcília valedícens frátribus, et exhórtans eos ait."
+    ],
+    [
+     "Eia mílites Christi.",
+     "Et induímini arma lucis."
+    ]
+   ]
+  },
+  "al": [
+   "Ora pro nobis beáta Cæcília.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Cantántibus órganis, Cæcília Dómino decantábat dicens: Fiat cor meum immaculátum, ut non confúndar.",
+   "Est secrétum Valeriáne, quod tibi volo dícere: Angelum Dei hábeo amatórem, qui nimio zelo custódit corpus meum.",
+   "Valeriánus in cubículo Cæcíliam cum Angelo orántem invénit.",
+   "Benedíco te Pater Dómini mei Jesu Christi, quia per Fílium tuum ignis exstínctus est a látere meo.",
+   "Cæcília fámula tua Dómine quasi apis tibi argumentósa desérvit."
+  ],
+  "laud.bened": "Dum auróra finem daret, Cæcília exclamávit dicens: Eia mílites Christi, abjícite ópera tenebrárum, et induímini arma lucis.",
+  "v2.ant": "Cantántibus órganis, Cæcília Dómino decantábat dicens: Fiat cor meum immaculátum, ut non confúndar.",
+  "v2.magn": "Triduánas a Dómino popósci indúcias, ut domum meam Dómino ecclésiam consecrárem.",
+  "note": "Read from the page images. In the usual case the feast has no I Vespers of its own: 'IN I. VESPERIS. Ad Memoriam' (antiphon v1.magn, ℣. v1.vr, oratio); when the feast has I Vespers, the rubric gives the pieces (v1.resp etc.). The oratio is printed at I Vespers and at Lauds (ends 'Per.'). As printed: Lauds antiphon 2 'nimio' unaccented; lesson j 'Confitebor', ij 'Laudabit', iij 'Exaltasti', iv 'Cæcilia', v 'Inde', vj 'Cui', vij 'Sæpe', viij 'Ecce', ix 'Sunt' small capitals; R. iij second part 'vacábat A collóquiis' (capital A marks the Glória repeat); R. vj 'Quem videns Valeriánus, Nímio' and R. ix 'Et induímini' likewise; lesson vij 'caríssimi admóneo' and 'favor, aut'; lesson viij 'dicuntur' unaccented (St Ursula's printing has 'dicúntur'); lesson vj 'martyrii', lesson v 'martyrium' (no accent on y); lesson ix 'pátriam' lower case.",
   "not_ok": []
  }
 }
