@@ -3671,5 +3671,242 @@
   "oratio": "Adesto Dómine supplicatiónibus nostris: ut qui ex iniquitáte nostra reos nos esse cognóscimus, beáti Chrysógoni Mártyris tui intercessióne liberémur. Per Dóminum.",
   "note": "Read from the page image. Printed in the Office of S. John of the Cross (24 Nov): only the oratio (ends 'Per.'); antiphon and versicle de Communi. 'Adesto' small capitals.",
   "not_ok": []
+ },
+ "S. Catharínæ Virg. et Mart.": {
+  "pages": "v2 pdf 1090-1095 (book pp. 1008-1013)",
+  "title": "DIE XXV. NOVEMBRIS. S. CATHARINÆ VIRG. ET MART. TOTUM DUPLEX.",
+  "rubrics": [
+   "AD I. VESPERAS. Super Psalmos Aña. Vírginis exímiæ ... Psalmus Laudáte púeri. cum ceteris, pag. 145.",
+   "¶ In tribus Nocturnis, Antiphonæ, Psalmi et Versiculi de Communi unius Virginis, pag. 88* et sequentibus; cetera ut infra.",
+   "AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Passiónem ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+   "AD TERTIAM. Capitulum. Confitébor tibi., ut in Laudibus.",
+   "AD II. VESPERAS. Super Psalmos Aña. Passiónem gloriósæ ... Psalmus Dixit Dóminus. cum ceteris de Communi unius Virginis, pag. 96*. Capitulum Confitébor. et Hymnus Catharínæ collaudémus. ut in j. Vesperis, pag. 1008. ℣. Diffúsa est grátia in lábiis tuis. ℟. Proptérea benedíxit te Deus in ætérnum.",
+   "PER OCTAVAM S. CATHARINÆ. Ad Benedictus vel ad Memoriam in Laudibus Aña Prudens et vígilans Virgo., ℣. Adducéntur. et Oratio Deus, qui dedísti Legem Móysi. ut in Laudibus Festi. Ad Memoriam in Vesperis Aña Ave Vírginum gemma. et ℣. Diffúsa est. ut in ij. Vesperis Festi; Oratio Deus, qui dedísti Legem Móysi. ut in Laudibus."
+  ],
+  "v1.ant": "Vírginis exímiæ Catharínæ Mártyris almæ festa celebráre da nobis Rex pie Christe.",
+  "v1.cap": [
+   "Eccli. 51.",
+   "Confitebor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne."
+  ],
+  "v1.resp": [
+   "Virgo flagellátur, cruciánda fame religátur: cárcere clausa manet, lux cælica fusa refúlget:",
+   "Fragrat odor, dulces Cantant cæli ágmina laudes.",
+   "Sponsus amat Sponsam: Salvátor vísitat illam.",
+   "Fragrat.",
+   "Cantant."
+  ],
+  "v1.hymn": [
+   "Catharinæ collaudémus / Virtútum insígnia, / Cordis ei præsentémus / Et oris obséquia: / Ut ab ipsa reportémus / Æqua laudis præmia.",
+   "Fulta fide Catharína / Júdicem Maximínum / Non formídat: lex divína / Sic firmat elóquium, / Quod confútat ex doctrína / Erróres gentílium.",
+   "Victi Christum confiténtur, / Relíctis erróribus: / Judex jubet ut creméntur, / Nec pilis aut véstibus / Ignis nocet, sed torréntur / Inústis corpóribus.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri Filióque, / Inclyto Paráclito: / Cui laus est et potéstas, / Per ætérna sæcula. Amen."
+  ],
+  "v1.vr": [
+   "Diffúsa est grátia in lábiis tuis.",
+   "Proptérea benedíxit te Deus in ætérnum."
+  ],
+  "v1.magn": "Inclyta sanctæ Vírginis Catharínæ solémnia suscípiat alácriter pia mater Ecclésia. Ave Virgo Deo digna, ave dulcis et benígna! Obtine nobis gáudia quæ póssides cum glória.",
+  "oratio": "Deus, qui dedísti Legem Móysi in summitáte montis Sínai, et in eódem loco per sanctos Angelos tuos corpus beátæ Catharínæ Vírginis et Mártyris tuæ mirabíliter collocásti: præsta, quæsumus, ut ejus méritis et intercessióne ad Montem, qui Christus est, perveníre valeámus: Qui tecum vivit.",
+  "mat.invit": "Adorétur vírginum Rex in sæculórum sæcula, * Vírgini qui Catharínæ cóntulit cæléstia.",
+  "mat.hymn": [
+   "Pange lingua gloriósæ / Vírginis martyrium: / Gemmæ jubar pretiósæ / Descéndat in médium, / Ut illústret tenebrósæ / Mentis domicílium.",
+   "Blandimentis rex molítur / Vírginem sedúcere: / Nec promíssis emollítur, / Nec terrétur vérbere: / Compedítur, custodítur / Tetro clausa cárcere.",
+   "Clausæ lumen, ne claudátur, / Illúcet Porphyrio, / Qui regínæ fœderátur / Fídei collégio: / Quorum fidem imitátur / Ducenténa cóncio.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri, Filióque, / Inclyto Paráclito: / Cui laus est et potéstas, / Per ætérna sæcula. Amen."
+  ],
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. De libro Sapiéntiæ. Lectio j. Cap. 7.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij. Cap. 8.",
+   "4": "IN II. NOCTURNO. (Ex Romano Breviario.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 25.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Símile erit regnum cælórum decem virgínibus: quæ accipiéntes lámpades suas exiérunt óbviam sponso et sponsæ. Et réliqua.",
+  "homily7": "Homilía sancti Gregórii Papæ. (Homilia 12. in Evang.)",
+  "lessons": {
+   "1": "Omnium ártifex dócuit me Sapiéntia: est enim in illa spíritus intelligéntiæ, sanctus, únicus, múltiplex, subtílis, disértus, móbilis, incoinquinátus, certus, suávis, amans bonum, acútus, quem nihil vetat, benefáciens, humánus, benígnus, stábilis, certus, secúrus, omnem habens virtútem, ómnia prospíciens, et qui cápiat omnes spíritus: intelligíbilis, mundus, subtílis. Omnibus enim mobílibus mobílior est Sapiéntia: attíngit autem ubíque propter suam mundítiam. Vapor est enim virtútis Dei, et emanátio quædam est claritátis omnipoténtis Dei sincéra: et ídeo nihil inquinátum in eam incúrrit.",
+   "2": "Candor est enim lucis ætérnæ, et spéculum sine mácula Dei majestátis, et imágo bonitátis illíus. Et cum sit una, ómnia potest: et in se pérmanens ómnia ínnovat, et per natiónes in ánimas sanctas se transfert, amícos Dei et prophétas constítuit. Néminem enim díligit Deus, nisi eum, qui cum Sapiéntia inhábitat. Est enim hæc speciósior sole, et super omnem dispositiónem stellárum, luci comparáta invenítur prior. Illi enim succédit nox, Sapiéntiam autem non vincit malítia.",
+   "3": "Attingit ergo a fine usque ad finem fórtiter, et dispónit ómnia suáviter. Hanc amávi et exquisívi a juventúte mea, et quæsívi sponsam mihi eam assúmere, et amátor factus sum formæ illíus. Generositátem illíus gloríficat, contubérnium habens Dei: sed et ómnium Dóminus diléxit illam: doctrix enim est disciplínæ Dei, et eléctrix óperum illíus. Et si divítiæ appetúntur in vita, quid Sapiéntia locuplétius, quæ operátur ómnia?",
+   "4": "Catharina nóbilis Virgo Alexandrína, a prima ætáte stúdia liberálium ártium cum fídei ardóre conjúngens, brevi ad eam sanctitátis et doctrínæ perfectiónem pervénit, ut decem et octo annos nata, eruditíssimum quemque superáret. Quæ cum Maximíni jussu multos propter christiánæ religiónis professiónem várie torméntis cruciátos ad supplícium rapi vidéret, non dubitánter ipsum ádiit Maximínum, eíque nefáriam immanitátem objíciens, sapientíssimis ratiónibus Christi fidem ad salútem necessáriam esse affirmávit.",
+   "5": "Cujus prudéntiam Maximínus admirátus, retinéri eam jubet, accersítis úndique doctíssimis homínibus, magnísque propósitis præmiis, qui convíctam Catharínam a Christi fide ad idolórum cultum perduxíssent. Quod contra áccidit: nam plures philósophi, qui ad eam coarguéndam convénerant, vi ac subtilitáte ejus disputatiónis, tanto Jesu Christi amóre sunt incénsi, ut pro illo mori non dubitáverint. Quam ob rem, Maximínus blandítiis ac promíssis Catharínam de senténtia dedúcere aggréditur. Verum id frustra fíeri intélligens, verbéribus afféctam plumbatísque contúsam, dies úndecim sine cibo ac potu inclúsam tenet in cárcere.",
+   "6": "Quo témpore Maximini uxor et Porphyrius belli dux, viséndæ Vírginis causa cárcerem ingréssi, et ejúsdem prædicatióne in Jesum Christum credéntes, póstea martyrio coronáti sunt. Interim Catharína edúcitur e custódia, et rota expedítur crebris et acútis præfíxa gládiis, ut Vírginis corpus crudelíssime dilacerarétur. Quæ máchina brevi Catharínæ oratióne confrácta est: eóque miráculo multi Christi fidem suscepérunt. Ipse Maximínus in impietáte et crudelitáte obstinátior, Catharínam secúri pércuti ímperat. Quæ fórtiter dato cápite, ad duplicátum virginitátis et martyrii præmium evolávit, séptimo Kaléndas Decémbris. Cujus corpus ab angelis in Sina Arábiæ monte mirabíliter collocátum est.",
+   "7": "Sæpe vos fratres caríssimi admóneo prava ópera fúgere, mundi hujus inquinaménta devitáre: sed hodiérna sancti Evangélii lectióne compéllor dícere ut et bona, quæ ágitis, cum magna cautéla teneátis; ne per hoc, quod a vobis rectum géritur, favor aut grátia humána requirátur; ne appetítus laudis subrépat, et quod foris osténditur, intus a mercéde vacuétur.",
+   "8": "Ecce enim Redemptóris voce decem vírgines, et omnes dicúntur vírgines, et tamen intra beatitúdinis jánuam non omnes recéptæ sunt: quia eárum quædam, dum de virginitáte sua glóriam foris éxpetunt, in vasis suis óleum habére noluérunt. Sed sciéndum nobis est, quod sæpe in sacro elóquio regnum cælórum præséntis témporis Ecclésia dícitur: quæ quia ex utróque sexu fidélium collígitur, decem virgínibus símilis esse denuntiátur. In qua quia mali cum bonis, et réprobi cum eléctis commísti sunt, recte símilis virgínibus prudéntibus et fátuis esse perhibétur.",
+   "9": "Sunt namque pleríque continéntes, qui ab exterióri se appetítu custódiunt, et spe ad interióra rapiúntur; carnem mácerant, et toto desidério ad supérnam Pátriam anhélant: ætérna præmia éxpetunt, pro labóribus suis recípere humánas laudes nolunt. Hi nimírum glóriam suam non in ore hóminum ponunt, sed intra consciéntiam cóntegunt. Et sunt pleríque, qui corpus per abstinéntiam afflígunt, sed de ipsa sua abstinéntia humános favóres éxpetunt."
+  },
+  "resp": {
+   "1": [
+    "Veni Sponsa Christi, áccipe corónam, quam tibi Dóminus præparávit:",
+    "Pro cujus amóre sánguinem tuum fudísti, et cum ángelis in Paradísum introísti.",
+    [
+     "Veni elécta mea, et ponam in te thronum meum, quia concupívit rex spéciem tuam."
+    ],
+    [
+     "Pro cujus amóre sánguinem tuum fudísti.",
+     false
+    ]
+   ],
+   "2": [
+    "Propter veritátem et mansuetúdinem, et justítiam:",
+    "Et dedúcet te mirabíliter déxtera tua.",
+    [
+     "Audi fília, et vide, et inclína aurem tuam."
+    ],
+    [
+     "Et dedúcet te mirabíliter.",
+     false
+    ]
+   ],
+   "3": [
+    "Spécie tua et pulchritúdine tua",
+    "Inténde, Próspere procéde, et regna.",
+    [
+     "Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætérnum."
+    ],
+    [
+     "Inténde.",
+     "Próspere procéde, et regna."
+    ]
+   ],
+   "4": [
+    "Grata facta est a Dómino in certámine, quia apud Deum et apud hómines glorificáta est: in conspéctu príncipum loquebátur sapiéntiam,",
+    "Et Dóminus ómnium diléxit eam.",
+    [
+     "Erécta namque in virtútis cúlmine, torménta derísit, præmia calcávit."
+    ],
+    [
+     "Et Dóminus ómnium.",
+     false
+    ]
+   ],
+   "5": [
+    "Hæc est Virgo sápiens, quam Dóminus vigilántem invénit: quæ accéptis lampádibus sumpsit secum óleum:",
+    "Et veniénte Dómino, introívit cum eo ad núptias.",
+    [
+     "Ista est una de número prudéntum, quæ aptávit lámpades suas."
+    ],
+    [
+     "Et veniénte Dómino.",
+     false
+    ]
+   ],
+   "6": [
+    "Virgo flagellátur, cruciánda fame religátur: cárcere clausa manet, lux cælica fusa refúlget:",
+    "Fragrat odor, dulces Cantant cæli ágmina laudes.",
+    [
+     "Sponsus amat Sponsam: Salvátor vísitat illam."
+    ],
+    [
+     "Fragrat odor.",
+     "Cantant cæli ágmina laudes."
+    ]
+   ],
+   "7": [
+    "Audívi vocem de cælo veniéntem: Veníte omnes vírgines sapientíssimæ,",
+    "Oleum recóndite in vasis vestris, dum Sponsus advénerit.",
+    [
+     "Média nocte clamor factus est: Ecce Sponsus venit."
+    ],
+    [
+     "Oleum recóndite.",
+     false
+    ]
+   ],
+   "8": [
+    "Veni elécta mea, et ponam in te thronum meum:",
+    "Quia concupívit rex spéciem tuam.",
+    [
+     "Spécie tua et pulchritúdine tua inténde, próspere procéde, et regna."
+    ],
+    [
+     "Quia concupívit rex.",
+     false
+    ]
+   ],
+   "9": [
+    "Percússa gládio, dat lac pro sánguine collo:",
+    "Quam manus angélica Sepelívit vértice Sina.",
+    [
+     "Membris virgíneis ólei fluit unda salúbris."
+    ],
+    [
+     "Quam manus angélica.",
+     "Sepelívit vértice Sina."
+    ]
+   ]
+  },
+  "al": [
+   "Ora pro nobis beáta Catharína.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Passiónem gloriósæ Vírginis Catharínæ devóte plebs célebret fidélis: quæ sui mémores Deo comméndet méritis, et juvet benefíciis.",
+   "Post plúrima supplícia Martyr alma ad decollándum est ducta: ad cælum tendens óculos, collum submíttit gládio, orans dat glóriam Deo.",
+   "Exspécto pro te gládium, Jesu Rex bone: tu meum cólloca in Paradíso spíritum, et fac misericórdiam, meam agéntibus memóriam.",
+   "Vox de cælis insónuit: Veni elécta mea, veni intra thálamum Sponsi tui. Quæ póstulas impetrásti: qui te laudant salvi fient.",
+   "Quia devótis láudibus tui memóriam Virgo recólimus, o beáta Catharína ora pro nobis, quæsumus."
+  ],
+  "laud.cap": [
+   "Eccli. 51.",
+   "Confitebor tibi Dómine rex, et collaudábo te Deum salvatórem meum. Confitébor nómini tuo: quóniam adjútor et protéctor factus es mihi, et liberásti corpus meum a perditióne."
+  ],
+  "laud.hymn": [
+   "Præsens dies expendátur / In ejus præcónium, / Cujus virtus dilatátur / In ore laudántium, / Si gestórum teneátur / Finis et inítium.",
+   "Imminente passióne / Virgo hæc intérserit: / Assequátur, Jesu bone, / Quod a te petíerit / Suo quisquis in agóne / Memor mei fúerit.",
+   "In hoc caput amputátur, / Fluit lac pro sánguine: / Angelórum sublevátur / Corpus multitúdine, / Et Sínai collocátur / In suprémo cúlmine.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri Filióque, / Inclyto Paráclito: / Cui laus est et potéstas, / Per ætérna sæcula. Amen."
+  ],
+  "laud.vr": [
+   "Adducéntur regi vírgines post eam.",
+   "Próximæ ejus afferéntur tibi."
+  ],
+  "laud.bened": "Prudens et vígilans Virgo, qualis es cum Sponso illo, qui te elégit de mundo, quam pulchra, quam mirábilis, quanta luce spectábilis inter Sion juvénculas et Jerúsalem fílias! Thálamo gaudes régio, conjúncta Dei Fílio.",
+  "tert": {
+   "cap": [
+    "Eccli. 51.",
+    "Confitébor tibi. (ut in Laudibus)"
+   ],
+   "rb": [
+    "Diffúsa est grátia in lábiis tuis, * Allelúia, allelúia. Diffúsa est. ℣. Proptérea benedíxit te Deus in ætérnum. Allelúia. Glória. Diffúsa est."
+   ],
+   "vr": [
+    "Spécie tua et pulchritúdine tua.",
+    "Inténde, próspere procéde, et regna."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "2. Cor. 11.",
+    "Æmulor enim vos Dei æmulatióne: despóndi enim vos uni viro vírginem castam exhibére Christo."
+   ],
+   "rb": [
+    "Spécie tua et pulchritúdine tua, * Allelúia, allelúia. Spécie tua. ℣. Inténde, próspere procéde, et regna. Allelúia. Glória. Spécie tua."
+   ],
+   "vr": [
+    "Adjuvábit eam Deus vultu suo.",
+    "Deus in médio ejus, non commovébitur."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Sap. 4.",
+    "O quam pulchra est casta generátio cum claritáte: immortális est enim memória illíus: quóniam apud Deum nota est et apud hómines."
+   ],
+   "rb": [
+    "Adjuvábit eam Deus vultu suo, * Allelúia, allelúia. Adjuvábit eam Deus. ℣. Deus in médio ejus, non commovébitur. Allelúia. Glória. Adjuvábit eam Deus."
+   ],
+   "vr": [
+    "Adducéntur regi vírgines post eam.",
+    "Próximæ ejus afferéntur tibi."
+   ]
+  },
+  "v2.ant": "Passiónem gloriósæ Vírginis Catharínæ devóte plebs célebret fidélis: quæ sui mémores Deo comméndet méritis, et juvet benefíciis.",
+  "v2.magn": "Ave Vírginum gemma Catharína: ave sponsa Regis regum gloriósa: ave viva Christi hóstia! Tua venerántibus patrocínia, impetráta non déneges suffrágia.",
+  "note": "Read from the page images. The oratio is printed at I Vespers and Lauds with the conclusion 'Qui tecum vivit.' (as given). The Matins hymn 'Pange lingua gloriósæ Vírginis martyrium' (4 strophes) is given in full in mat.hymn. The short responsories at Terce, Sext and None are printed with 'Allelúia, allelúia' (and 'Allelúia' after the verse) also outside Paschaltide: kept verbatim; by ruling 11 (10 Dec) they are dropped outside Paschaltide. As printed: I Vespers ℟. and R. vj 'Fragrat odor, dulces Cantant' (capital C marks the Glória repeat); R. ix 'Sepelívit' likewise; R. iij 'Inténde, Próspere'; lesson iv 'Catharina', lesson j 'Omnium', ij 'Candor', iij 'Attingit', v 'Cujus', vj 'Quo', vij 'Sæpe', viij 'Ecce', ix 'Sunt' small capitals; hymn first words 'Catharinæ', 'Fulta', 'Victi', 'Gloria', 'Pange', 'Blandimentis', 'Clausæ', 'Præsens', 'Imminente', 'In' small capitals; 'martyrium', 'Martyr', 'Porphyrius', 'Maximini' (lesson vj) unaccented; I Vespers ant. 'Obtine'; lesson j 'Omnibus'.",
+  "not_ok": []
  }
 }
