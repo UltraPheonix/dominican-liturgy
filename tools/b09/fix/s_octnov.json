@@ -2308,5 +2308,225 @@
   ],
   "note": "Read from the page image. No Office is printed for the Anniversary here: only this rubric, at the end of the II Vespers of All Saints of the Order (9 Nov). The Office is that of the Dead as for the other Anniversaries of the Order.",
   "not_ok": []
+ },
+ "S. Martíni Ep. et Conf.": {
+  "pages": "v2 pdf 1051-1056 (book pp. 969-974)",
+  "title": "DIE XI. NOVEMBRIS. S. MARTINI EPISCOPI ET CONFESSORIS. TOTUM DUPLEX.",
+  "rubrics": [
+   "AD I. VESPERAS. Super Psalmos Aña. O beátum Pontíficem ... Psalmus Laudáte púeri. cum ceteris, pag. 145.",
+   "Hymnus Iste Conféssor., pag. 67*. et ℣. Amávit eum Dóminus., pag. 68*.",
+   "IN I. NOCTURNO. ... Psalmi de Communi unius Confessoris, pag. 68* et sequentibus.",
+   "AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Dixérunt discípuli ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+   "Capitulum Diléctus Deo., Hymnus Jesu Redémptor ómnium. et ℣. Justus germinábit., pag. 75*.",
+   "AD TERTIAM, SEXTAM ET NONAM. Capitula, ℟℟. et ℣℣. de Communi unius Confessoris, pag. 76*.",
+   "AD II. VESPERAS. Psalmus Dixit Dóminus. cum ceteris de Communi unius Confessoris, pag. 76*. Super Psalmos Aña. Dixérunt discipuli ... Capitulum Diléctus Deo. et Hymnus Iste Conféssor, pag. 67*.",
+   "PER OCTAVAM S. MARTINI. Ad Memoriam in Laudibus Aña. O quantus luctus ómnium ... ℣. de Communi unius Confessoris, secundum ordinem Memoriarum. Oratio Deus, qui cónspicis., ut supra. Ad Memoriam in Vesperis Aña. O beátum Virum., ut supra. ℣. de Communi unius Confessoris secundum ordinem Memoriarum; Oratio Deus, qui cónspicis., ut supra.",
+   "¶ Si infra Octavam S. Martini Officium de ipsa propter ejus translationem fieri contigerit, in Matutino dicatur Invitatorium: Regem Confessórum Dóminum * Veníte adorémus. In Nocturno autem Lectio iij. erit sequens: (see the entry Octava S. Martíni, lesson iv, which is the same text)"
+  ],
+  "v1.ant": "O beátum Pontíficem, qui totis viscéribus diligébat Christum Regem, et non formidábat impérii principátum! O Martíne, dulcédo, medicaméntum et médice! O sanctíssima ánima, quam etsi gládius persecutóris non ábstulit, tamen palmam martyrii non amísit!",
+  "v1.cap": [
+   "Eccli. 45.",
+   "Dilectus Deo et homínibus, cujus memória in benedictióne est: símilem illum fecit in glória sanctórum."
+  ],
+  "v1.resp": [
+   "Beátus Martínus óbitum suum longe ante præscívit, dixítque frátribus",
+   "Dissolutiónem sui córporis imminére, Quia indicávit se jam resólvi.",
+   "Víribus córporis cœpit repénte destítui, convocatísque discípulis in unum, dixit.",
+   "Dissolutiónem.",
+   "Quia indicávit se jam resólvi."
+  ],
+  "v1.magn": "O Martíne, o pie, quam pium est gaudére de te, o Martíne, Prophétis compar, Apóstolis consérte, Præsulum gemma, fide et méritis egrégie, pietáte mirábilis, caritáte ineffábilis! Succúrre nobis nunc, et ante Deum.",
+  "oratio": "Deus, qui cónspicis quia ex nulla nostra virtúte subsístimus, concéde propítius ut intercessióne beáti Martíni, Confessóris tui atque Pontíficis, contra ómnia advérsa muniámur. Per Dóminum.",
+  "mat.invit": "Adorémus Christum Regem, * Qui ætérna sanctum Martínum coronávit glória.",
+  "mat.hymn": "Iste Conféssor Dómini sacrátus., pag. 67*.",
+  "mat.nants": [
+   [
+    "Sanctus Martínus óbitum suum longe ante præscívit: qui et discípulos in unum congregávit, atque sui dissolutiónem imminére prædíxit.",
+    "Cum repénte víribus córporis cœpit destítui, tunc mæror et luctus ómnium, vox plangéntium, unáque precántium: Ne pastor oves déseras.",
+    "Scimus quidem te Pater desideráre Christum; sed salva sunt tibi præmia tua: nostri pótius miserére, quos déseris, Pater."
+   ],
+   [
+    "Dómine, jam satis est quod hucúsque certávi, sed quoad ipse jússeris, militábo: at si parcis ætáti, bonum est mihi: hos, quibus tímeo, ipse custódias.",
+    "Artus febre fatiscéntes spirítui servíre cogébat: stratóque suo illo nóbili cilício récubans, nec terram vidére jam dignátus, cælo totus inhiábat.",
+    "Sínite me, inquit, cælum vidére, ut spíritus dirigátur ad Dóminum: nihil in me repériet inimícus, sed sinus Abrahæ me suscípiet."
+   ],
+   [
+    "Média nocte Domínica Sanctus discéssit, cui cæli cives mox óbviant: multi audiérunt voces in sublíme: qui et vitro púrior, lacte candídior, carne quoque monstrátus est gemma Sacerdótum.",
+    "Glorificáti Hóminis vidérunt glóriam qui adfuérunt: nam caro, quam cinis semper obtéxerat, ita resplénduit, ut quoddam resurrectiónis decus et exstíncta proférret.",
+    "Adest multitúdo monachórum ac vírginum: hi speciáli glória præcípue flebant, cum sentírent magis esse gaudéndum, si ratiónem vis dolóris admítteret."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Amávit eum Dóminus, et ornávit eum.",
+    "Stolam glóriæ índuit eum."
+   ],
+   [
+    "Justum dedúxit Dóminus per vias rectas.",
+    "Et osténdit illi regnum Dei."
+   ],
+   [
+    "Justus ut palma florébit in domo Dómini.",
+    "Sicut cedrus Líbani multiplicábitur."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "De libro Job. Lectio j. Cap. 31.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. (Ex Severo Sulpicio in ejus Vita.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 11.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discipulis suis: Nemo lucérnam accéndit, et in abscóndito ponit, neque sub módio: sed supra candelábrum, ut qui ingrediúntur, lumen vídeant. Et réliqua.",
+  "homily7": "Homilía sancti Ambrósii Epíscopi. (Lib. 7. in Lucam.)",
+  "lessons": {
+   "1": "Ab infántia mea crevit mecum miserátio: et de útero matris meæ egréssa est mecum. Si despéxi pereúntem, eo quod non habúerit induméntum, et absque operiménto páuperem: si non benedixérunt mihi látera ejus, et de velléribus óvium meárum calefáctus est: si levávi super pupíllum manum meam, étiam cum vidérem me in porta superiórem: húmerus meus a junctúra sua cadat, et bráchium meum cum suis óssibus confringátur.",
+   "2": "Semper enim quasi tuméntes super me fluctus tímui Deum, et pondus ejus ferre non pótui. Si putávi aurum robur meum, et obrízo dixi, Fidúcia mea. Si lætátus sum super multis divítiis meis, et quia plúrima réperit manus mea. Si vidi solem cum fulgéret, et lunam incedéntem clare: et lætátum est in abscóndito cor meum, et osculátus sum manum meam ore meo: quæ est iníquitas máxima, et negátio contra Deum altíssimum.",
+   "3": "Si gavísus sum ad ruínam ejus, qui me óderat, et exsultávi quod invenísset eum malum. Non enim dedi ad peccándum guttur meum, ut expéterem maledícens ánimam ejus. Si non dixérunt viri tabernáculi mei: Quis det de cárnibus ejus ut saturémur? Foris non mansit peregrínus, óstium meum viatóri pátuit.",
+   "4": "Martinus, Sabáriæ in Pannónia natus, cum décimum attigísset annum, invítis paréntibus ad Ecclésiam confúgiens, catechúmenum se fíeri postulávit. Miles póstea sub Constántio primum, deínde sub Juliáno factus, quodam témpore, cum nihil præter arma et vestem habéret, Ambiáni páuperi nudo, Christi nómine eleemósynam peténti, partem chlámydis dedit. Sequénti nocte Christus illa vestis parte indútus ei appáruit, hanc emíttens vocem: Martínus catechúmenus hac me veste contéxit. Quo viso, bonitátem Dei in suo ópere cognóvit. Post hæc baptizátus est.",
+   "5": "Exinde derelícta milítia, sanctum Hilárium Pictáviæ civitátis Epíscopum ádiit: cujus tunc in Dei rebus spectáta et cógnita fides habebátur: et aliquándiu apud eum commorátus est. Tentávit autem idem Hilárius, impósito Diacónii offício, sibi eum árctius implicáre: sed cum sæpíssime restitísset, indígnum se esse vocíferans, intelléxit Vir Dei hoc eum modo posse constríngi, si id ei offícium impóneret, in quo quidam locus injúriæ viderétur. Itaque Exorcístam eum esse præcépit: quam ille Ordinatiónem non repudiávit.",
+   "6": "Nec multo post admónitus per sopórem, ut pátriam paréntesque, quos adhuc gentílitas detinébat, religiósa sollicitúdine visitáret, ex voluntáte sancti Hilárii proféctus est. Ubi ergo ad pátriam pervénit, matrem gentilitátis absólvit erróre, patre in malis perseveránte: plures tamen suo salvávit exémplo. Póstea ad Hilárium revérsus et ab eo gratíssime suscéptus, haud longe sibi ab óppido monastérium collocávit. Quo témpore étiam duos mórtuos suscitávit: et ália multa miránda fecit.",
+   "7": "Quia in superióribus Ecclésiam Synagógæ prætulit, hortátur nos ut Fidem pótius nostram ad Ecclésiam transferámus. Lucérna enim Fides est, juxta quod scriptum est: Lucérna pédibus meis verbum tuum Dómine. Verbum enim Dei, Fides nostra est. Verbum Dei lux est: lucérna est Fides. Erat lux vera, quæ illúminat omnem hóminem veniéntem in hunc mundum. Lucérna autem lucére non potest, nisi aliúnde lumen accéperit.",
+   "8": "Hæc est lucérna, quæ accénditur, virtus scílicet nostræ mentis et sensus, ut drachma illa possit, quæ períerat, reperíri. Nemo ergo Fidem sub Lege constítuat. Lex enim intra mensúram est: ultra mensúram Grátia. Lex obúmbrat, Grátia claríficat. Et ídeo nemo Fidem suam intra mensúram Legis inclúdat, sed ad Ecclésiam cónferat, in qua septifórmis Spíritus relúcet Grátia, quam princeps ille sacerdótum fulgóre supérnæ divinitátis illúminat, ne eam Legis umbra restínguat.",
+   "9": "Denique lucérna illa, quam matutínis vespertinísque tempóribus, ritu véteri Judæórum, princeps sacerdótum solébat accéndere, velut sub módio sita Legis, evánuit: et cívitas illa Jerúsalem, quæ in terris est, quæ occídit Prophétas, quasi in conválle fletus pósita, delitéscit. Illa autem Jerúsalem, quæ in cælo est, in qua mílitat Fides nostra, in illo altíssimo ómnium locáta Monte, hoc est in Christo, non potest ténebris hujus mundi abscóndi: sed fulgens candóre Solis ætérni, luce nos spirituális Grátiæ illúminat."
+  },
+  "resp": {
+   "1": [
+    "Hic est Martínus eléctus Dei Póntifex, cui Dóminus, post Apóstolos, tantam grátiam conférre dignátus est,",
+    "Ut in virtúte Trinitátis Deíficæ mererétur fíeri trium mortuórum suscitátor magníficus.",
+    [
+     "Sanctæ Trinitátis fidem Martínus conféssus est."
+    ],
+    [
+     "Ut in virtúte Trinitátis Deíficæ.",
+     false
+    ]
+   ],
+   "2": [
+    "Dum sacraménta offérret beátus Martínus,",
+    "Globus ígneus appáruit super caput ejus.",
+    [
+     "Dum enim ad Deum preces emítteret, et pro univérso grege sibi commísso deprecarétur."
+    ],
+    [
+     "Globus ígneus appáruit super caput ejus.",
+     false
+    ]
+   ],
+   "3": [
+    "Beátus Martínus óbitum suum longe ante præscívit, dixítque frátribus",
+    "Dissolutiónem sui córporis imminére, Quia indicávit se jam resólvi.",
+    [
+     "Víribus córporis cœpit repénte destítui, convocatísque discípulis in unum, dixit."
+    ],
+    [
+     "Dissolutiónem sui córporis imminére.",
+     "Quia indicávit se jam resólvi."
+    ]
+   ],
+   "4": [
+    "Dixérunt discípuli ad beátum Martínum: Cur nos Pater déseris, aut cui nos desolátos relínquis?",
+    "Invádent enim gregem tuum lupi rapáces.",
+    [
+     "Scimus quidem desideráre te Christum, sed salva sunt tibi tua præmia: nostri pótius miserére, quos déseris."
+    ],
+    [
+     "Invádent enim.",
+     false
+    ]
+   ],
+   "5": [
+    "Dómine, si adhuc pópulo tuo sum necessárius, non recúso subíre propter eos labórem:",
+    "Fiat volúntas tua.",
+    [
+     "Satis est, Dómine, quod hucúsque certávi: nec deficiéntem causábor ætátem, múnia tua devótus implébo."
+    ],
+    [
+     "Fiat volúntas tua.",
+     false
+    ]
+   ],
+   "6": [
+    "Oculis ac mánibus in cælum semper inténtus,",
+    "Invíctum ab oratióne spíritum non relaxábat.",
+    [
+     "Nóbili illo strato suo in cínere et cilício récubans."
+    ],
+    [
+     "Invíctum.",
+     "Invíctum."
+    ]
+   ],
+   "7": [
+    "O beátum Virum, in cujus tránsitu Sanctórum canit númerus, Angelórum exsúltant chori,",
+    "Omniúmque cæléstium Virtútum occúrrit psalléntium exércitus!",
+    [
+     "Ecclésia illíus virtúte roborátur, Sacerdótes Dei revelatióne glorificántur: quem Míchael assúmpsit cum Angelis."
+    ],
+    [
+     "Omniúmque cæléstium Virtútum.",
+     false
+    ]
+   ],
+   "8": [
+    "O quantus erat luctus ómnium, quanta præcípue mæréntium laménta monachórum!",
+    "Quia pium est gaudére Martíno, et pium est flere Martínum.",
+    [
+     "Beáti Viri corpus usque ad locum sepúlcri hymnis canóra cæléstibus turba proséquitur."
+    ],
+    [
+     "Quia pium est.",
+     false
+    ]
+   ],
+   "9": [
+    "Martínus Abrahæ sinu lætus excípitur: Martínus hic pauper et módicus",
+    "Cælum dives ingréditur, Hymnis cæléstibus honorátur.",
+    [
+     "Martínus Epíscopus migrávit a sæculo: vivit in Christo gemma Sacerdótum."
+    ],
+    [
+     "Cælum dives ingréditur.",
+     "Hymnis cæléstibus honorátur."
+    ]
+   ]
+  },
+  "al": [
+   "Ora pro nobis beáte Martíne.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Dixérunt discipuli ad beátum Martínum: Cur nos Pater déseris, aut cui nos desolátos relinquis? Invádent enim gregem tuum lupi rapáces.",
+   "Dómine, si adhuc pópulo tuo sum necessárius, non recúso labórem: fiat volúntas tua.",
+   "O Virum ineffábilem, nec labóre victum, nec morte vincéndum, qui nec mori tímuit, nec vívere recusávit!",
+   "Oculis ac mánibus in cælum semper inténtus, invíctum ab oratióne spíritum non relaxábat, allelúia, allelúia.",
+   "Martínus Abrahæ sinu lætus excípitur: Martínus hic pauper et módicus cælum dives ingréditur, hymnis cæléstibus honorátur."
+  ],
+  "laud.bened": "O quantus luctus ómnium, quanta præcípue laménta monachórum et vírginum chori! Quia pium est gaudére Martíno, et pium est flere Martínum.",
+  "v2.ant": "Dixérunt discipuli ad beátum Martínum: Cur nos Pater déseris, aut cui nos desolátos relinquis? Invádent enim gregem tuum lupi rapáces.",
+  "v2.vr": [
+   "Amávit eum Dóminus et ornávit eum.",
+   "Stolam glóriæ induit eum."
+  ],
+  "v2.magn": "O beátum Virum, cujus ánima Paradísum póssidet! Unde exsúltant Angeli, lætántur Archángeli, chorus Sanctórum proclámat, turba Vírginum invítat: Mane nobíscum in ætérnum.",
+  "comm": [
+   {
+    "title": "In Laudibus Memoria S. Mennæ Martyris.",
+    "oratio": "Præsta, quæsumus omnípotens Deus: ut qui beáti Mennæ Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum."
+   }
+  ],
+  "note": "Read from the page images. The oratio is printed at I Vespers, at Lauds and at II Vespers (ends 'Per.'; at Lauds and II Vespers 'propitius' unaccented, at I Vespers 'propítius'). The I Nocturn antiphons are 'Sanctus Martínus', 'Cum repénte', 'Scimus quidem'. Printed as on the page: Lauds antiphon 4 ends 'relaxábat, allelúia, allelúia.' (printed with the Alleluias also outside Paschaltide; the matching R. vj has none) — kept as printed, see questions; R. j repeat 'Ut in virtúte Trinitátis Deíficæ.'; R. iij and R. ix second part 'Dissolutiónem sui córporis imminére, Quia indicávit...' / 'Cælum dives ingréditur, Hymnis...' (capital marks the Glória repeat); R. vij ends with '!' before the verse; R. viij repeat 'Quia pium est.'; II Vespers versicle 'induit' unaccented; Lauds antiphon 1 and II Vespers antiphon 'discipuli', 'relinquis' unaccented (R. iv 'relínquis'); 'Martinus', 'Dilectus', 'Ab', 'Semper', 'Si', 'Exinde', 'Nec', 'Quia', 'Hæc', 'Denique', 'Deus', 'Præsta' small capitals; 'martyrii' (no accent on y). The memoria of S. Mennas is in 'comm' and also under 'S. Mennæ Mart.'.",
+  "not_ok": []
+ },
+ "S. Mennæ Mart.": {
+  "pages": "v2 pdf 1055 (book p. 973)",
+  "title": "In Laudibus Memoria S. Mennæ Martyris.",
+  "oratio": "Præsta, quæsumus omnípotens Deus: ut qui beáti Mennæ Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of S. Martin (11 Nov), at Lauds: only the oratio (ends 'Per.'); antiphon and versicle de Communi. 'Præsta' small capitals.",
+  "not_ok": []
  }
 }
