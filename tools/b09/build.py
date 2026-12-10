@@ -1583,6 +1583,9 @@ def dox9(d):
     """the seasonal doxology of hymns of the iambic metre (Jam lucis, Nunc Sancte, Rector, Rerum, Te lucis), as the Proper of Time
     prints it: Christmas, Epiphany, Inventio, Ascension, Pentecost week, Corpus Christi"""
     E_ = easter(d.year); k = (d - E_).days; md = d.strftime('%m%d'); key = key9(d)
+    FX_ = feast_day(d) if not hard_proper(d) else None
+    hd_ = (PFIX.get(re.sub(r'\s*\(translatum\)', '', FX_['fe']['title'])) or {}).get('hymn_dox') if FX_ else None
+    if hd_: return ['\n'.join(x.split(' / ')) for x in hd_]     # a feast's own last stanza 'in fine Hymnorum ad Horas' (Transfiguration, vol. 2 p. 667; Compline p. 658)
     def lastn(inc, n=1):
         t = hyplain9(inc); return _st9(t)[-n:] if t else None
     if key == 'nat-inv': return lastn('Jesu magíster córdium')
@@ -2676,6 +2679,7 @@ def feast9(d, FX):
             E[h] = y; own.add(h)
     if X.get('al'): E['al'] = [alla9(v) for v in X['al']] if tp else X['al']
     if X.get('psalms'): E['_psalms'] = X['psalms']
+    if X.get('psalms_v2'): E['_psalms_v2'] = X['psalms_v2']
     if X.get('resp'):
         R = dict(M.get('resp') or {})
         for n, r in X['resp'].items():
@@ -2850,7 +2854,7 @@ def fvesp9(d, s, w, E, which, comms, split=None):
         else: g, aa = P['VESP'][str(w)]; rows += psalm_rows(g, aa)
     else:
         a = (g9(E, 'v2', 'ants') or [None])[0]
-        g = [[p_] for p_ in (EYEPS9.get(cn) or (None, cres(cn)['v2']['ps']))[1]]
+        g = [[p_] for p_ in (E.get('_psalms_v2') or (EYEPS9.get(cn) or (None, cres(cn)['v2']['ps']))[1])]     # psalms printed in the feast (Transfiguration ij. Vesperæ, vol. 2 p. 668-670: 109, 110, 111, 112, 116)
         rows += psalm_rows(g, None, single=a) if a else psalm_rows(g, [None] * len(g))
     if split:
         E = split; which = 1; NMT[0] = E['_title']
@@ -3280,7 +3284,7 @@ def main():
             hi_, lo_ = hi_lo9(others(d, fe['title']))     # § XXXII n. 1-2, § XXXIII: Duplex Memoriae, then the Sunday's or the feria's, then the lesser
             H['Laudes'] = flauds9(d, fs, E9, comm_eye9(hi_, 'Laudes') + (sunmem9(d, 'laud') if w == 0 else []) + feriamem9(d, 'laud') + comm_eye9(lo_, 'Laudes'))
             for h in ('Prima', 'Tertia', 'Sexta', 'Nona'): H[h] = flittle9(d, fs, E9, h)
-            H['Completorium'] = compline(d, fs, w)
+            H['Completorium'] = compline(d, fs, w) if not (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('hymn_dox') else compl9(d, fs, w, {}, inpace=w in (0, 6) and fs != 'pass', dox=dox9(d))
             t = '%s ~ %s' % (fe['title'], fe['rank']); rank = None
         elif cal and not prop:
             w_ = (d.weekday() + 1) % 7

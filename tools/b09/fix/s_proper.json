@@ -1589,7 +1589,7 @@
   "note": "Rubric p. 684: 'In Laudibus, post Memoriam S. Laurentii, Memoria S. Tiburtii Martyris.' (on the octave day of St Dominic). The Oratio Beati Tibúrtii is already in fix/h01.json (same text; there written 'Beáti')."
  },
  "Transfigurátio Dómini": {
-  "pages": "v2 pdf 739-751 (book pp. 657-669)",
+  "pages": "v2 pdf 739-752 (book pp. 657-670)",
   "title": "Die VI. Augusti. In Transfiguratione Domini. Totum Duplex.",
   "v1.ant": "Assúmpsit Jesus Petrum, et Jacóbum, et Joánnem fratrem ejus, et addúxit eos in montem excélsum seórsum: et transfigurátus est ante eos.",
   "v1.cap": [
@@ -1622,7 +1622,11 @@
    "Compline (p. 658): 'AD COMPLETORIUM. Ultima Stropha Hymni: Gloria tibi Dómine, Qui apparuísti hódie, Cum Patre et sancto Spíritu, In sempitérna sæcula. Amen.'",
    "Matins (p. 658): 'Hymnus Quicúmque Christum quæritis., ut in j. Vesperis.'",
    "Lauds (p. 666): 'AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Assúmpit Jesus ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.'",
-   "Lauds (p. 667): '¶ Hæc ultima Stropha Glória tibi Dómine. dicatur etiam in fine Hymnorum ad Horas.'"
+   "Lauds (p. 667): '¶ Hæc ultima Stropha Glória tibi Dómine. dicatur etiam in fine Hymnorum ad Horas.'",
+   "Lauds (p. 668): 'In Laudibus Memoria SS. Xysti, Felicissimi et Agapiti Martyrum. Oratio. Deus, qui nos concédis sanctórum Mártyrum tuórum Xysti, Felicíssimi et Agápiti natalítia cólere, da nobis in ætérna beatitúdine de eórum societáte gaudére. Per.'",
+   "Prime (p. 668): '℟. Jesu Christe; ℣. Qui apparuísti hódie.'",
+   "II Vespers (p. 668-669): psalms printed in full, beginning 'Psalmus 109. Dixit Dóminus'.",
+   "II Vespers (pp. 668-670): psalms 109, 110, 111, 112, 116 printed in full; 'Super Psalmos Aña. Assúmpsit Jesus., Capitulum Salvatórem exspectámus., Hymnus Quicúmque Christum quæritis. et ℣. Gloriósus apparuísti., ut in j. Vesperis, pag. 657. Ad Magnificat Aña. Et audiéntes ... Oratio Deus qui fídei., pag. 668.'"
   ],
   "common": "apost",
   "psalms": [
@@ -1685,11 +1689,6 @@
    "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 17.",
    "8": "Lectio viij.",
    "9": "Lectio ix."
-  },
-  "compl": {
-   "hymn_dox": [
-    "Gloria tibi Dómine, / Qui apparuísti hódie, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
-   ]
   },
   "comm": {
    "v1": "Ad Memoriam S. Mariæ ad Nives Aña. Solémnitas tua Dei Génitrix Virgo, gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam. ℣. Ora pro nobis sancta Dei Génitrix. ℟. Ut digni efficiámur promissiónibus Christi. Oratio. Supplicationem servórum tuórum Deus miserátor exáudi: ut qui in Solemnitáte Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem."
@@ -1807,7 +1806,7 @@
    ]
   },
   "not_ok": [],
-  "note": "Ruling 12 (obvious misprint corrected): Lauds antiphon 1 p. 666 prints 'Assúmpit'; written 'Assúmpsit' as in the I Vespers antiphon p. 656 and the Gospel p. 666.",
+  "note": "Ruling 12 (obvious misprint corrected): Lauds antiphon 1 p. 666 prints 'Assúmpit'; written 'Assúmpsit' as in the I Vespers antiphon p. 656 and the Gospel p. 666. 'common': 'apost' only stands for what the rubrics leave unsaid; the II Vespers psalms printed here are 109, 110, 111, 112, 116 (psalms_v2), which are the Sunday's, not the Common of Apostles'.",
   "gospel7": "In illo témpore: Assúmpsit Jesus Petrum, et Jacóbum, et Joánnem fratrem ejus, et duxit illos in montem excélsum seórsum: et transfigurátus est ante eos. Et réliqua.",
   "homily7": "Homilía sancti Joánnis Chrysóstomi. (Homilia 57. in Matth. in initio.)",
   "al": [
@@ -1835,6 +1834,81 @@
    "Coróna áurea super caput ejus.",
    "Expréssa signo sanctitátis."
   ],
-  "laud.bened": "Et ecce vox de nube dicens: Hic est Fílius meus diléctus, in quo mihi bene complácui: ipsum audíte, allelúia."
+  "laud.bened": "Et ecce vox de nube dicens: Hic est Fílius meus diléctus, in quo mihi bene complácui: ipsum audíte, allelúia.",
+  "tert": {
+   "cap": [
+    "Philipp. 3.",
+    "Salvatorem exspectámus Dóminum nostrum Jesum Christum, qui reformábit corpus humilitátis nostræ configurátum córpori claritátis suæ."
+   ],
+   "rb": [
+    "Gloriósus apparuísti in conspéctu Dómini,",
+    "Allelúia, allelúia.",
+    "Proptérea decórem índuit te Dóminus.",
+    "Allelúia.",
+    "Gloriósus."
+   ],
+   "vr": [
+    "Glória et honóre coronásti eum Dómine.",
+    "Et constituísti eum super ópera mánuum tuárum."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "2. Cor. 3.",
+    "Nos omnes, reveláta fácie glóriam Dómini speculántes, in eámdem imáginem transformámur a claritáte in claritátem, tamquam a Dómini Spíritu."
+   ],
+   "rb": [
+    "Glória et honóre coronásti eum Dómine,",
+    "Allelúia, allelúia.",
+    "Et constituísti eum super ópera mánuum tuárum.",
+    "Allelúia.",
+    "Glória et honóre."
+   ],
+   "vr": [
+    "Magna est glória ejus in salutári tuo.",
+    "Glóriam et magnum decórem impónes super eum."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Apoc. 21.",
+    "Sustulit me in spíritu in montem magnum et altum, et osténdit mihi civitátem sanctam Jerúsalem descendéntem de cælo a Deo, habéntem claritátem Dei: et lucérna ejus est Agnus."
+   ],
+   "rb": [
+    "Magna est glória ejus in salutári tuo,",
+    "Allelúia, allelúia.",
+    "Glóriam et magnum decórem impónes super eum.",
+    "Allelúia.",
+    "Magna est."
+   ],
+   "vr": [
+    "Coróna áurea super caput ejus.",
+    "Expréssa signo sanctitátis."
+   ]
+  },
+  "prime": {
+   "resp_verse": [
+    "Jesu Christe.",
+    "Qui apparuísti hódie."
+   ]
+  },
+  "v2.ant": "Assúmpsit Jesus Petrum, et Jacóbum, et Joánnem fratrem ejus, et addúxit eos in montem excélsum seórsum: et transfigurátus est ante eos.",
+  "v2.cap": "Salvatórem exspectámus., ut in j. Vesperis, pag. 657.",
+  "v2.hymn": "Quicúmque Christum quæritis., ut in j. Vesperis, pag. 657.",
+  "v2.vr": [
+   "Gloriósus apparuísti in conspéctu Dómini.",
+   "Proptérea decórem índuit te Dóminus."
+  ],
+  "v2.magn": "Et audiéntes discípuli cecidérunt in fáciem suam, et timuérunt valde: et accéssit Jesus, et tétigit eos, dixítque eis: Súrgite, nolíte timére, allelúia, allelúia.",
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   116
+  ],
+  "hymn_dox": [
+   "Gloria tibi Dómine, / Qui apparuísti hódie, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+  ]
  }
 }
