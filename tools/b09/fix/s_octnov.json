@@ -3462,5 +3462,184 @@
   "v2.magn": "Triduánas a Dómino popósci indúcias, ut domum meam Dómino ecclésiam consecrárem.",
   "note": "Read from the page images. In the usual case the feast has no I Vespers of its own: 'IN I. VESPERIS. Ad Memoriam' (antiphon v1.magn, ℣. v1.vr, oratio); when the feast has I Vespers, the rubric gives the pieces (v1.resp etc.). The oratio is printed at I Vespers and at Lauds (ends 'Per.'). As printed: Lauds antiphon 2 'nimio' unaccented; lesson j 'Confitebor', ij 'Laudabit', iij 'Exaltasti', iv 'Cæcilia', v 'Inde', vj 'Cui', vij 'Sæpe', viij 'Ecce', ix 'Sunt' small capitals; R. iij second part 'vacábat A collóquiis' (capital A marks the Glória repeat); R. vj 'Quem videns Valeriánus, Nímio' and R. ix 'Et induímini' likewise; lesson vij 'caríssimi admóneo' and 'favor, aut'; lesson viij 'dicuntur' unaccented (St Ursula's printing has 'dicúntur'); lesson vj 'martyrii', lesson v 'martyrium' (no accent on y); lesson ix 'pátriam' lower case.",
   "not_ok": []
+ },
+ "S. Cleméntis Papæ et Mart.": {
+  "pages": "v2 pdf 1084-1088 (book pp. 1002-1006)",
+  "title": "DIE XXIII. NOVEMBRIS. S. CLEMENTIS PAPÆ ET MARTYRIS. DUPLEX.",
+  "rubrics": [
+   "IN I. VESPERIS. Ad Memoriam Aña. Dedísti ... ℣. Glória et honóre ... Oratio. Deus, qui nos ánnua ...",
+   "¶ Ubi vero festum S. Clementis primas Vesperas habere contigerit, dicatur super Psalmos Aña Lætábitur. cum Capitulo Beátus vir qui suffert tentatiónem., pag. 38*; deinde ℟. Oránte sancto Cleménte ... Hymnus Deus tuórum mílitum. cum ℣. Glória et honóre., pag. 38*.",
+   "Ad Magnificat Aña. Dedísti., Oratio Deus, qui nos ánnua beáti Cleméntis., pag. 1002.",
+   "¶ In tribus Nocturnis Antiphonæ, Psalmi et ℣℣. de Communi unius Martyris, pag. 39*. et sequentibus; cetera ut infra.",
+   "IN I. NOCTURNO. Lectiones de Scriptura currente.",
+   "AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Oránte sancto Cleménte ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+   "AD TERTIAM, SEXTAM ET NONAM. Capitula, ℟℟. et ℣℣. de Communi unius Martyris, pag. 46*.",
+   "IN II. VESPERIS. Super Psalmos Aña. Oránte sancto Cleménte appáruit ei Agnus Dei. Psalmus Dixit Dóminus. cum ceteris de Communi unius Martyris, pag. 47*. Ad Memoriam S. Clementis Aña. Invenérunt in modum templi marmórei habitáculum a Deo parátum.",
+   "¶ Ubi vero festum S. Clementis secundas Vesperas integras habere contigerit, Capitulum, Hymnus et ℣. dicantur de Communi unius Martyris, pag. 38*. Ad Magnificat Aña. Invenérunt., ut supra."
+  ],
+  "v1.magn": "Dedísti Dómine habitáculum Mártyri tuo Cleménti in mari in modum templi marmórei angélicis mánibus præparátum: præbens iter pópulo terræ, ut enárrent mirabília tua.",
+  "v1.vr": [
+   "Glória et honóre coronásti eum Dómine.",
+   "Et constituísti eum super ópera mánuum tuárum."
+  ],
+  "oratio": "Deus, qui nos ánnua beáti Cleméntis, Mártyris tui atque Pontíficis, solemnitáte lætíficas: concéde propítius ut cujus natalítia cólimus virtútem quoque passiónis imitémur. Per Dóminum.",
+  "v1.resp": [
+   "Oránte sancto Cleménte, appáruit ei Agnus Dei:",
+   "De sub cujus pede fons vivus emánat. Flúminis ímpetus lætíficat civitátem Dei.",
+   "Cumque oratiónem complésset, et hinc inde circumspíceret, vidit supra montem Agnum stantem.",
+   "De sub cujus pede.",
+   "Flúminis ímpetus."
+  ],
+  "mat.invit": "Regem sempitérnum veníte adorémus, * Qui Mártyrem suum digne pro méritis coronávit in cælis.",
+  "mat.hymn": "Deus tuórum mílitum., pag. 38*.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. (Ex Romano Breviario.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 24.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Vigiláte, quia nescítis qua hora Dóminus vester ventúrus sit. Et réliqua.",
+  "homily7": "Homilía sancti Hilárii Epíscopi. (Cap. 26. et 27. in Matth.)",
+  "lessons": {
+   "4": "Clemens Románus, Faustíni fílius, de regióne Cœlii montis, discipulus beáti Petri, cujus méminit Paulus scribens ad Philippénses: Etiam rogo et te germáne compar, ádjuva illas, quæ mecum laboravérunt in Evangélio cum Cleménte et céteris adjutóribus meis, quorum nómina sunt in Libro vitæ. Hic septem Urbis regiónes divísit septem Notáriis, síngulas síngulis attríbuens, qui passiónes Mártyrum et res ab eis gestas diligentíssime conquisítas lítteris mandárent. Multa scripsit et ipse accuráte et salutáriter, quibus christiánam religiónem illustrávit.",
+   "5": "Cum autem doctrina ac vitæ sanctitáte multos ad Christi fidem convérteret, a Trajáno imperatóre relegátus est trans mare Pónticum in solitúdinem urbis Chersónæ, in qua duo míllia Christianórum réperit, qui ab eódem Trajáno condemnáti fúerant. Qui cum in eruéndis et secándis marmóribus aquæ penúria laborárent, Clemens, facta oratióne, in vicínum collem ascéndit, in cujus jugo vidit agnum déxtero pede fontem aquæ dulcis, qui inde scatébat, attingéntem, ubi omnes sitim explevérunt: eóque miráculo multi infidéles ad Christi fidem convérsi, Cleméntis étiam sanctitátem venerári cœpérunt.",
+   "6": "Quibus concitátus Trajánus, misit illuc qui Cleméntem, alligáta ad ejus collum ánchora, in profúndum dejícerent. Quod cum factum esset, Christiánis ad litus orántibus, mare ad tria milliária recéssit: eóque illi accedéntes, ædículam marmóream in templi formam et intus arcam lapídeam, ubi Mártyris corpus cónditum erat, et juxta illud ánchoram, qua mersus fúerat, invenérunt. Quo miráculo íncolæ permóti, Christi fidem suscepérunt. Ejus corpus póstea Romam, Nicoláo Primo Pontífice, translátum, in ecclésia ipsíus sancti Cleméntis cónditum est. Ecclésia étiam in eo ínsulæ loco, unde divínitus fons manárat, ejúsdem nómine dedicáta est. Vixit in Pontificátu annos novem, menses sex, dies sex. Fecit Ordinatiónes duas mense Decémbri, quibus creávit Presbyteros decem, Diáconos duos, Epíscopos per divérsa loca quíndecim.",
+   "7": "Ut ignorántiam illam diéi ómnibus táciti, non sine útilis siléntii ratióne esse scirémus; vigiláre nos Dóminus propter advéntum furis admónuit, et oratiónum assiduitáte deténtos, ómnibus præceptórum suórum opéribus inhærére. Furem enim esse osténdit Zábulum, ad detrahénda ex nobis spólia pervígilem, et córporum nostrórum dómibus insidiántem: ut ea incuriósis nobis et somno déditis, consiliórum suórum atque illecebrárum jáculis perfódiat.",
+   "8": "Paratos ígitur esse nos cónvenit: quia diéi ignorátio inténtam sollicitúdinem suspénsæ exspectatiónis exágitat. Quisnam est fidélis servus et prudens, quem constítuit dóminus super famíliam suam? Quamquam in commúne nos ad indeféssam vigilántiæ curam adhortétur; speciálem tamen pópuli princípibus, id est Epíscopis, in exspectatióne adventúque suo sollicitúdinem mandat.",
+   "9": "Hunc enim servum fidélem atque prudéntem, præpósitum famíliæ signíficat, cómmoda atque utilitátes commíssi sibi pópuli curántem. Qui si dicto áudiens, et præcéptis obédiens erit, id est, si doctrínæ opportunitáte et veritáte, infírma confírmet, disrúpta consólidet, depraváta convértat, et verbum vitæ in æternitátis cibum aléndæ famíliæ dispéndat, atque hæc agens hisque immorans deprehendátur; glóriam a Dómino tanquam dispensátor fidélis et víllicus útilis consequétur, et super ómnia bona constituétur, id est, in Dei glória collocábitur: qua nihil sit ultra, quod mélius sit."
+  },
+  "resp": {
+   "1": [
+    "Iste Sanctus pro lege Dei sui certávit usque ad mortem, et a verbis impiórum non tímuit:",
+    "Fundátus enim erat supra firmam petram.",
+    [
+     "Munímine régio septus, nullátenus est ab adversáriis superátus."
+    ],
+    [
+     "Fundátus enim erat.",
+     false
+    ]
+   ],
+   "2": [
+    "Posuísti Dómine super caput ejus corónam de lápide pretióso: vitam pétiit a te, et tribuísti ei",
+    "In sæculum sæculi.",
+    [
+     "Magna est glória ejus in salutári tuo: glóriam et magnum decórem impónes super eum."
+    ],
+    [
+     "In sæculum sæculi.",
+     false
+    ]
+   ],
+   "3": [
+    "Orémus omnes ad Dóminum Jesum Christum, dixit beátus Clemens, ut confessóribus suis fontis venas apériat:",
+    "Ut de benefíciis ejus gratulémur.",
+    [
+     "Qui percússit in desérto Sina petram, et fluxérunt aquæ in abundántia, ipse nobis láticem affluéntem impertiátur."
+    ],
+    [
+     "Ut de benefíciis ejus gratulémur.",
+     "Ut de benefíciis ejus gratulémur."
+    ]
+   ],
+   "4": [
+    "Beátus vir, qui suffert tentatiónem: quóniam cum probátus fúerit, accípiet corónam vitæ,",
+    "Quam repromísit Deus diligéntibus se.",
+    [
+     "Hic accípiet benedictiónem a Dómino et misericórdiam."
+    ],
+    [
+     "Quam repromísit Deus diligéntibus se.",
+     false
+    ]
+   ],
+   "5": [
+    "Dómine prævenísti eum in benedictiónibus dulcédinis: posuísti in cápite ejus",
+    "Corónam de lápide pretióso.",
+    [
+     "Vitam pétiit a te, et tribuísti ei Dómine."
+    ],
+    [
+     "Corónam de lápide pretióso.",
+     false
+    ]
+   ],
+   "6": [
+    "Oránte sancto Cleménte, appáruit ei Agnus Dei:",
+    "De sub cujus pede fons vivus emánat. Flúminis ímpetus lætíficat civitátem Dei.",
+    [
+     "Cumque oratiónem complésset, et hinc inde circumspíceret, vidit supra montem agnum stantem."
+    ],
+    [
+     "De sub cujus pede.",
+     "Flúminis ímpetus."
+    ]
+   ],
+   "7": [
+    "Stolam jucunditátis índuit eum Dóminus,",
+    "Et corónam pulchritúdinis pósuit super caput ejus.",
+    [
+     "Cibávit illum Dóminus pane vitæ et intelléctus, et aqua sapiéntiæ salutáris potávit eum."
+    ],
+    [
+     "Et corónam.",
+     false
+    ]
+   ],
+   "8": [
+    "Coróna áurea super caput ejus, expréssa signo sanctitátis, glória honóris,",
+    "Et opus fortitúdinis.",
+    [
+     "Quóniam prævenísti eum in benedictiónibus dulcédinis: posuísti in cápite ejus corónam de lápide pretióso."
+    ],
+    [
+     "Et opus fortitúdinis.",
+     false
+    ]
+   ],
+   "9": [
+    "Dedísti Dómine habitáculum Mártyri tuo Cleménti in mari, in modum templi marmórei, angélicis mánibus præparátum: iter præbens pópulo terræ,",
+    "Ut enárrent mirabília tua.",
+    [
+     "Hoc Dómine ad laudem et glóriam nóminis tui fíeri voluísti."
+    ],
+    [
+     "Ut enárrent.",
+     "Ut enárrent."
+    ]
+   ]
+  },
+  "al": [
+   "Ora pro nobis beáte Clemens.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Oránte sancto Cleménte, appáruit ei Agnus Dei.",
+   "Non meis méritis ad vos me misit Dóminus vestris corónis partícipem me fíeri.",
+   "Vidi supra montem Agnum stantem, de sub cujus pede fons vivus emánat.",
+   "De sub cujus pede fons vivus emánat, flúminis ímpetus lætíficat civitátem Dei.",
+   "Omnes gentes per gyrum credidérunt Christo Dómino."
+  ],
+  "laud.cap": [
+   "Jac. 1.",
+   "Beatus vir, qui suffert tentatiónem: quóniam, cum probátus fúerit, accípiet corónam vitæ, quam repromísit Deus diligéntibus se."
+  ],
+  "laud.hymn": [
+   "Martyr Dei, qui únicum / Patris sequéndo Fílium, / Victis triúmphas hóstibus, / Victor fruens cæléstibus.",
+   "Tui precátus múnere / Nostrum reátum dílue, / Arcens mali contágium, / Vitæ repéllens tædium.",
+   "Soluta sunt jam víncula / Tui sacráti córporis: / Nos solve vinclis sæculi, / Amóre Fílii Dei.",
+   "Deo Patri sit glória, / Ejúsque soli Fílio, / Cum Spíritu Paráclito, / Et nunc, et in perpétuum. Amen."
+  ],
+  "laud.vr": [
+   "Coróna áurea super caput ejus.",
+   "Expréssa signo sanctitátis."
+  ],
+  "laud.bened": "Orémus omnes ad Dóminum Jesum Christum, ut confessóribus suis fontis venas apériat.",
+  "v2.ant": "Oránte sancto Cleménte appáruit ei Agnus Dei.",
+  "v2.magn": "Invenérunt in modum templi marmórei habitáculum a Deo parátum.",
+  "note": "Read from the page images. In the usual case the feast has no I Vespers of its own (memoria: v1.magn, v1.vr, oratio); the rubric gives the I Vespers pieces when it has them (v1.resp etc.). The oratio is printed at I Vespers and at Lauds (ends 'Per.'). Lessons j-iij de Scriptura currente. As printed: lesson iv 'discipulus' unaccented; lesson v 'doctrina' unaccented; lesson viij 'dóminus' lower case; lesson ix 'tanquam'; R. iij repeat after the verse 'Ut de benefíciis ejus gratulémur.' (whole second part); R. vj verse 'agnum' lower case (I Vespers ℟. 'Agnum'); R. j verse 'Munímine'; 'Clemens', 'Cum', 'Quibus', 'Ut', 'Paratos', 'Hunc', 'Beatus', 'Martyr', 'Tui', 'Soluta', 'Deo' small capitals.",
+  "not_ok": []
  }
 }
