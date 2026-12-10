@@ -1175,6 +1175,11 @@
     4,
     5,
     8
+   ],
+   [
+    14,
+    20,
+    23
    ]
   ],
   "mat.nants": [
@@ -1187,6 +1192,11 @@
     "Sub Augustíni Régula mente profécit sédula: tandem virum Canónicum auget in Apostólicum.",
     "Agonízans pro Christi nómine, mundum replet divíno sémine, paupertátis degens sub tégmine.",
     "Pernox cum Christo próprium non possidébat léctulum: post lacrimárum flúvium, vix humi dans corpúsculum."
+   ],
+   [
+    "Sitiébat Servus Christi martyrium, sicut sitit cervus ad aquæ flúvium.",
+    "Migrans Pater, fíliis vitæ firmaméntum, paupertátis húmilis condit testaméntum.",
+    "Liber carnis vínculo cælum introívit, ubi pleno póculo gustat quod sitívit."
    ]
   ],
   "mat.nvr": [
@@ -1197,18 +1207,33 @@
    [
     "Justum dedúxit Dóminus per vias rectas.",
     "Et osténdit illi regnum Dei."
+   ],
+   [
+    "Justus ut palma florébit in domo Dómini.",
+    "Sicut cedrus Líbani multiplicábitur."
    ]
   ],
   "lesson_heads": {
    "1": "De Epístola prima beáti Pauli Apóstoli ad Corínthios. Lectio j. Cap. 1.",
    "2": "De Epístola secúnda beáti Pauli Apóstoli ad Corínthios. Lectio ij. Cap. 4.",
    "3": "Lectio iij.",
-   "4": "(Ex Theodorico de Apoldia S. Antonino, et aliis gestorum ejus Auctoribus.) Lectio iv."
+   "4": "(Ex Theodorico de Apoldia S. Antonino, et aliis gestorum ejus Auctoribus.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 5.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
   },
   "lessons": {
    "1": "Nonne stultam fecit Deus sapiéntiam hujus mundi? Nam quia in Dei sapiéntia non cognóvit mundus per sapiéntiam Deum: plácuit Deo per stultítiam prædicatiónis salvos fácere credéntes. Quóniam et Judæi signa petunt, et Græci sapiéntiam quærunt: nos autem prædicámus Christum crucifíxum: Judæis quidem scándalum, Géntibus autem stultítiam, ipsis autem vocátis Judæis, atque Græcis, Christum Dei virtútem, et Dei sapiéntiam: quia quod stultum est Dei, sapiéntius est homínibus: et quod infírmum est Dei, fórtius est homínibus.",
    "2": "Habentes administratiónem, juxta quod misericórdiam consecúti sumus, non defícimus, sed abdicámus occúlta dedécoris, non ambulántes in astútia, neque adulterántes verbum Dei, sed in manifestatióne veritátis commendántes nosmetípsos ad omnem consciéntiam hóminum coram Deo. Quod si étiam opértum est Evangélium nostrum: in iis, qui péreunt, est opértum: in quibus Deus hujus sæculi excæcávit mentes infidélium, ut non fúlgeat illis illuminátio Evangélii glóriæ Christi, qui est imágo Dei.",
-   "3": "Non enim nosmetípsos prædicámus, sed Jesum Christum Dóminum nostrum: nos autem servos vestros per Jesum: quóniam Deus, qui dixit de ténebris lucem splendéscere, ipse illúxit in córdibus nostris ad illuminatiónem sciéntiæ claritátis Dei, in fácie Christi Jesu. Habémus autem thesáurum istum in vasis fictílibus: ut sublímitas sit virtútis Dei, et non ex nobis. In ómnibus tribulatiónem pátimur, sed non angustiámur: aporiámur, sed non destitúimur: persecutiónem pátimur, sed non derelínquimur: dejícimur, sed non perímus: semper mortificatiónem Jesu in córpore nostro circumferéntes, ut et vita Jesu manifestétur in corpóribus nostris."
+   "3": "Non enim nosmetípsos prædicámus, sed Jesum Christum Dóminum nostrum: nos autem servos vestros per Jesum: quóniam Deus, qui dixit de ténebris lucem splendéscere, ipse illúxit in córdibus nostris ad illuminatiónem sciéntiæ claritátis Dei, in fácie Christi Jesu. Habémus autem thesáurum istum in vasis fictílibus: ut sublímitas sit virtútis Dei, et non ex nobis. In ómnibus tribulatiónem pátimur, sed non angustiámur: aporiámur, sed non destitúimur: persecutiónem pátimur, sed non derelínquimur: dejícimur, sed non perímus: semper mortificatiónem Jesu in córpore nostro circumferéntes, ut et vita Jesu manifestétur in corpóribus nostris.",
+   "4": "Sanctissimus Pater Domínicus Calarógæ in Hispánia ex nobilíssima Guzmanórum família natus est. Hujus mater grávida sibi visa est per quiétem continére in alvo cátulum, qui facem ore præferens, orbem terrárum incénderet: quo sómnio significabátur fore ut splendóre sanctitátis ac doctrínæ ejus gentes ad christiánam pietátem inflammaréntur. Post liberálium ártium ac theológiæ stúdia, ex quibus singulárem sibi eruditiónem comparávit, primum Oxoménsis Ecclésiæ Canónicus reguláris fuit: deínde claríssimum Prædicatórum Ordinem, unde innúmera totíus sanctitátis et doctrínæ exémpla in Ecclésiam promanárunt, instítuit, ab Honório Tértio Summo Pontífice confirmátum anno Salútis millésimo ducentésimo décimo sexto.",
+   "5": "Post confirmátum Ordinem, noctes in ecclésia pene ducébat insómnes: ac modo in génua procúmbens, modo toto córpore prostrátus orábat. Et si quando grávior somnus fessa membra obrúeret, stans nixus altári, vel ad durum lápidem inclinátus, páululum quiescébat. Caténa férrea síngulis nóctibus ádeo ácriter nudum corpus affligébat, ut sánguinis rivi deflúerent. Máximam lacrimárum vim assídue profundébat: atque in primis cum sacrum Missæ sacrifícium peragébat. Nulla re æque lætabátur ac sui contémptu: puritátem tum córporis tum ánimi integérrimam perpétuo servávit.",
+   "6": "Peccatis et ærúmnis humánis veheménter discruciabátur. Itínera nudis pédibus, étiam per loca áspera, hymnos cóncinens, conficiébat. Abstinéntia rara, carnes nunquam edébat: jejúnia nec æger solvébat. Letális críminis totam vitam expértem omníno duxit. Linguæ observantíssimus custos, non nisi cum Deo aut de Deo colloquebátur: ac vix de áliis rebus illi sermo erat. Salútis animárum sitientíssimus, martyrii quoque cupidíssimus fuit. In everténdis hæréticis Albigénsibus septem consúmpsit annos, multis eórum ad cathólicam fidem addúctis. Máximis vivens et post mortem miráculis fulsit: et inter ália, Romæ tres mórtuos suscitávit. Fuit vir plane apostólici péctoris ac spíritus, fídei cólumen, Evangélii tuba, orbis óculus, Christi lucérna, secúndus Præcúrsor, et magnus animárum œcónomus: quem multíplices tantárum virtútum in cælo corónæ decórant.",
+   "7": "Ostendit Dóminus fátuos esse judicándos, qui temporálium bonórum vel cópiam sectántes, vel inópiam metuéntes amíttunt ætérna, quæ nec dari possunt ab homínibus, nec auférri. Itaque si sal infatuátum fúerit, in quo saliétur? Id est, Si vos, per quos condiéndi sunt quodámmodo pópuli, metu persecutiónum temporálium amiséritis regna cælórum: qui erunt hómines, per quos a vobis error auferátur, cum vos elégerit Deus, per quos errórem áuferat ceterórum?",
+   "8": "Ergo ad níhilum valet sal infatuátum, nisi ut mittátur foras, et conculcétur ab homínibus. Non ítaque calcátur ab homínibus qui pátitur persecutiónem: sed qui persecutiónem timéndo infatuátur. Calcári enim non potest, nisi inférior: sed inférior non est qui quamvis córpore multa in terra sustíneat, corde tamen fixus in cælo est.",
+   "9": "Vos estis lumen mundi. Quómodo supérius dixit, Sal terræ: sic nunc dicit, Lumen mundi. Nam neque supérius ista terra accipiénda est, quam pédibus corpóreis calcámus: sed hómines, qui in terra hábitant, vel étiam peccatóres, quorum condiéndis et exstinguéndis putóribus Apostólicum salem Dóminus misit in mundum. Et hic mundum, non cælum et terram, sed hómines, qui sunt in mundo, vel díligunt mundum, opórtet intélligi, quibus illuminándis Apóstoli missi sunt."
   },
   "resp": {
    "1": [
@@ -1243,8 +1268,65 @@
      "Sic error víncitur.",
      "Fides extóllitur."
     ]
+   ],
+   "4": [
+    "Paupertátis ascéndens cúlmina, clamat mundi detéstans crímina, frangit hostes, et fugat ágmina:",
+    "Nulla Sanctum frangunt discrímina.",
+    [
+     "Nocte cæli perlústrans límina, die terris dat verbi sémina."
+    ],
+    [
+     "Nulla Sanctum frangunt discrímina.",
+     false
+    ]
+   ],
+   "5": [
+    "Panis oblátus cælitus fratrum supplet inópiam:",
+    "Vitæque natus rédditus matris pellit tristítiam.",
+    [
+     "Signo Crucis obédit plúvia, lingua verba transfórmat vária."
+    ],
+    [
+     "Vitæque natus rédditus.",
+     false
+    ]
+   ],
+   "6": [
+    "Granum excússum pálea, nexu solúto lúteo, de paupertátis área, cæli locátur hórreo:",
+    "Cum mercéde virgínea, Doctórum fulgens cúneo.",
+    [
+     "Flos in florum virens aréola, bina gaudet sortis auréola."
+    ],
+    [
+     "Cum mercéde virgínea.",
+     "Doctórum fulgens cúneo."
+    ]
+   ],
+   "7": [
+    "Felix vitis, de cujus súrculo tantum germen redúndat sæculo,",
+    "Cæli vinum propínans pópulo vitáli póculo.",
+    [
+     "Ex ubertáte pálmitum mundi jam cinxit ámbitum."
+    ],
+    [
+     "Cæli vinum.",
+     false
+    ]
+   ],
+   "8": [
+    "Ascendénti de valle lúbrici mundi, chori plaudunt angélici:",
+    "Jesu bone, prece Domínici, tibi præsta nos gratos éffici.",
+    [
+     "Per quem multos a morte súscitas, pœnas nobis reláxa débitas."
+    ],
+    [
+     "Jesu bone.",
+     false
+    ]
    ]
   },
-  "note": "Ruling 12 (obvious misprint corrected): resp. j verse p. 648 prints 'tam permagníficum. elégit' (full stop before a small letter); written with a comma."
+  "note": "Ruling 12 (obvious misprint corrected): resp. j verse p. 648 prints 'tam permagníficum. elégit' (full stop before a small letter); written with a comma.",
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Et réliqua.",
+  "homily7": "Homilía sancti Augustíni Epíscopi. (Lib. 1. de Serm. Domini in monte c. 16.)"
  }
 }
