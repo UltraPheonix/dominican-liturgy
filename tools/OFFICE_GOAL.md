@@ -133,3 +133,21 @@ Eye-checked and saved in tools/b09/fix/ (nothing of it live yet):
   Matins chant for 1909 = Jandel Antiphonarium 1862 (notated, day and night). English references (1967 Breviary, 1955
   Martyrology, 1948/1959 Missals) probably under copyright: check our translations against them, do not copy.
 - Next: review and merge the build; saints of May-Nov; Martyrology 11 Mar-31 Dec; Votive Offices of Our Lady (Duet); Grok's PR.
+
+## Status 10 Dec 2026, midday (v405+) — READ THIS FIRST
+Live (eye-checked, built by tools/b09/build.py into data/office1909):
+- Ordinary of every Hour from the 1909 Breviary (fix/ordinarium1909.json); options In choir/Alone (localStorage officeAlone), priest or not (#priest), basic/full rubrics ('rubrics'); role flags ⟦c|a|s|l|f⟧ in block lines, filtered by roles() in js/office.js.
+- Precedence: concurrence (§ XXV), octaves (§ XVIII-XXII), weekday votive Offices (§ XVII), movable feasts of p. xx + Rosary (mov9), memoriae order (§ XXXIII), Pretiosa Gospel days (p. 300).
+- Saints read by eye: fix/s_marapr, s_marapr2, s_mayjun, s_julsep (July; Sept partial), s_aug (Aug, except proper Offices), s_octnov (Oct-Nov), s_decfeb (Dec, Jan; Feb partial), older a00,b00-b05,h00,h01, propers_fix.json.
+- Wholly proper Offices (fix/s_proper.json, keys common/ut_in_festo/psalms_v2/hymn_dox): All Saints, its octave day, All Saints O.P., St Dominic + octave day, Transfiguration, B. Joanna of Aza; Common of feasts of Our Lady (_commons).
+Branches (all on origin): eyepass-saints-c (Sept in progress, last 4dc50dfd), eyepass-saints-d (Feb in progress, last 8115dc06), eyepass-proper-e, office1909-prec2, eyepass-mart (Martyrology 11-30 Mar), office1909-mart (notes tools/handoff/mart-wire.md).
+TODO, in order:
+1. Finish September (from where eyepass-saints-c stops) and February (eyepass-saints-d).
+2. Wholly proper Offices still on the stand-in: Assumption (pp. 688-699) + octave day (from lesson vj, p. 717), Decollation (v2 pdf 816-819), Exaltation of the Cross (856-866), St Dominic in Soriano (867-870), St Michael (895-905), St Raphael (986-998), Relics (1005-1006), Immaculate Conception octave (v1 pdf 801-817), Octave of St John Baptist (07-01), Sunday in the octave of All Saints (p. 944); and switch on Inventio Crucis, Translatio S. Dominici, Nativity of St John Baptist, Holy Name, Crown of Thorns (entries exist; need a `common` key after checking their missing pieces). The movable feasts' Offices (p. xx list) are unread.
+3. Octave Memoria/Benedictus/Magnificat antiphons not yet read for ~17 octaves (list in office1909-prec2 report: All Saints, Dominic, Assumption, Augustine, Laurence, Michael, Martin, Catherine V.M., Mary Magdalene, Peter M., Hyacinth, Raymund, Catherine de Ricci, Rose, Nativity BVM, Rosary).
+4. Office of the Dead (All Souls; Vespers of the Dead after All Saints II Vespers; other Offices of the Dead the rubrics require): eye-read into fix/defunctorum1909.json (origin/eyepass-grok has an UNRELIABLE candidate, typing aid only) and build.
+5. Small gaps: end of BVM Compline (after vol 1 pdf 1479); Circumcision lessons i-iii (scan pages missing: 1894 Breviary); Pretiosa Gospel of the day; Advent/Lent feria lessons not yet read.
+6. Check against the Ordo 1913/1916 day by day; rulings 13 and 14 (open).
+7. Joseph's new requests (10 Dec): the source line above every lesson/reading where the book prints one; English AI translations of everything, labelled "AI translation", to be replaced later by human ones.
+8. Chant for every Hour except Matins (1862 Antiphonarium decides; 1933 only where it agrees; list in tools/chant: 472 missing + ~520 to verify), then Martyrology (setting: after Lauds or at Prime; slips/hand changes per decision 3), then Matins chant last.
+Open questions for Joseph: tools/handoff/QUESTIONS_1210.md.

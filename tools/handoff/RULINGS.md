@@ -221,3 +221,20 @@
   - Booklets tab: a builder page (day, form, which booklets, live preview, download). Everything special on the day
     (procession, Asperges, blessing of candles, ashes, palms, Rogation litanies…) is included by default, each with a box
     to leave it out.
+## Joseph's rulings, 10 Dec 2026 (1909 Office)
+1. Praying alone: say "Jube Domine benedicere" (not "Jube domne").
+2. Praying alone: OMIT the Compline blessing.
+3. Lay person alone: use the "frater solus" Confiteor exactly as printed (with "beatum Dominicum Patrem nostrum").
+4. Pretiosa Gospel days: re-check the rubric (which ranks take the Gospel; Tres Lectiones?) — do not assume.
+5. Paschaltide weekdays at Prime (Pacem et veritatem / Domine Deus omnipotens, p. 31): re-check the rubric before following it.
+6. Preces at Compline by the Office of that day's Vespers (none after Sunday/Duplex Vespers): confirmed.
+7. Both concurring feasts privileged with two integral Vespers: the first keeps them (XXV n.3): confirmed.
+8. XXV n.5 "feasts of Apostles / Saints of the Order" include: Conversion of St Paul, Commemoration of St Paul, Stigmata of St Francis. NOT the Chair of St Peter.
+9. Translation of the Holy House of Loreto counts as a feast of Our Lady (XXV n.8).
+10. Feasts of several saints with no plural Common in the book (Seven Founders, BB. Diana/Cecilia/Amata, SS. Vedast & Amand): singular Common + the plural pieces each feast prints.
+11. Short responsories printed with "Alleluia, alleluia" (Guardian Angels, St Teresa): KEEP AS PRINTED (Joseph, 07:46; the earlier "drop" is withdrawn).
+12. Obvious misprints: correct them and record each correction (original, correction, page) in the entry's note.
+13. Octave-day RR. vij–ix with a Sunday homily: decide from the Ordo (1913/1916), not by guess.
+14. Rank conflicts (SS. John & Paul Simplex vs I Vespers "si Duplex"; Venantius DUPLEX in vol 2 vs Simplex): decide from the Ordo 1913.
+15. Vigil keys "MM-DD|Vigília": OK.
+16. Martyrology (later): offer both places by a setting — after Lauds (as printed) or at Prime.

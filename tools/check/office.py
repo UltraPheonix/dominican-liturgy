@@ -173,7 +173,7 @@ def check(rite, root, frm, to, known, cal, vp, args):
                 # a saint's name left as N. (S. P. N. = Sancti Patris Nostri; 'N. N.' rubrics in the Ordinary are allowed)
                 for m in re.finditer(r'.{0,30}\bN\.(?!\s*N\.).{0,20}', pl):
                     s = m.group(0)
-                    if re.search(r'P\.\s*N\.|N\. N\.|N\.\s*$|Ord\.\s*N\.', s): continue   # 'Ord. N.' = Ordinis Nostri (1909 Calendarium p. xxix, 5 Sept.)
+                    if re.search(r'P\.\s*N\.|N\. N\.|N\.\s*$|Ord\.\s*N\.|D\.\s*N\.\s*J\.', s): continue   # 'D. N. J. C.' = Domini Nostri Jesu Christi (1909 p. xx, the movable feasts)   # 'Ord. N.' = Ordinis Nostri (1909 Calendarium p. xxix, 5 Sept.)
                     H['N'].append((ds, h, s.replace('\n', ' ')))
                 # stray OCR characters inside Latin text
                 for m in re.finditer(r'\S*[\^•£\$\|\\\[\]{}@#=~_]\S*|\b\w*\d\w*[A-Za-z]\w*\b|\b[A-Za-z]+\d+\b', pl):
