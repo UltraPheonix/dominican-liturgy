@@ -1207,7 +1207,7 @@
   ]
  },
  "Septem Confessórum Ordinis Servórum B. Maríæ Fundatórum": {
-  "pages": "v1 pdf 1002-1008 (book pp. 916-922)",
+  "pages": "v1 pdf 1002-1011 (book pp. 916-925)",
   "title": "DIE XVII. FEBRUARII. SS. SEPTEM CONFESSORUM ORDINIS SERVORUM B. M. V. FUNDATORUM EXTRA TEMPUS PASCHALE. DUPLEX.",
   "rubrics": [
    "AD I. VESPERAS. Super Psalmos Aña. Isti sunt ... regna. (no psalm reference printed)",
@@ -1463,8 +1463,122 @@
   "v2.ant": "Dómine quinque talénta tradidísti mihi: ecce ália quinque superlucrátus sum.",
   "v2.magn": "Similábo eum viro sapiénti, qui ædificávit domum suam supra petram.",
   "note": "Extra Tempus Paschale form, read from the page images (160 dpi; doubtful marks at 400-600 dpi), 10 Dec 2026. The oratio (printed at I Vespers, Lauds and Terce, identical) ends 'Qui vivis.'; first word 'Domine' in small capitals. I Nocturn lessons (Rom. 8) are for after Ash Wednesday only ('Ante Cineres, dicantur Lectiones de Scriptura currente'); the responsories i-iij are printed after them. Lesson v prints an asterisk before 'Victitábant' (kept as printed). R. iij prints a capital 'In illa' (start of the repeat after Glória), R. ix a capital 'Quando'. R. vj has no punctuation before the '*'. Terce chapter printed only as 'Capitulum Sancti per fidem., ut in Laudibus.'. Run-together words separated: 'tandemsúperasadoras', 'tibicompar', 'Audiant,duros' (Matins hymn), 'Viri,géneris' (lesson iv), 'vestem,quam', 'osténdit,sibíque' (lesson v), 'venerátioprosecútaest' (lesson vj). As printed: 'Presbyteri', 'Martyr' unaccented; 'Offício' with accent; small-capital first words unaccented ('Sancti', 'Bella', 'En', 'Illico', 'Corpora', 'Perdolens', 'Palmes', 'Sit', 'Domine', 'Sic', 'Jamque', 'Hinc', 'At', 'Eia', 'Existimo', 'Scimus', 'Similiter', 'Sæculo', 'Hoc', 'Porro', 'Grandis', 'Non', 'Et', 'Matris', 'Quos', 'Virtute', 'Cohors', 'Ergo', 'Tu', 'Reddidit', 'Justorum').",
-  "not_ok": [
-   "Tempore Paschali form of the Office (v1 pdf 1008-1010, book pp. 922-924): not transcribed yet"
-  ]
+  "not_ok": [],
+  "tempore_paschali": {
+   "pages": "v1 pdf 1008-1011 (book pp. 922-925)",
+   "title": "IN EODEM FESTO TEMPORE PASCHALI.",
+   "rubrics": [
+    "Si festum SS. Septem Fundatorum Ordinis Servorum B. Mariæ V. Tempore Paschali celebrari contigerit, hoc modo fiat Officium:",
+    "AD I. VESPERAS. Super Psalmos Aña. Isti sunt ... allelúia. (no psalm reference printed)",
+    "Hymnus. Bella dum late., pag. 916.",
+    "AD MATUTINUM. Hymnus Sic Patres vitam., pag. 917.",
+    "IN NOCTURNO. Super Psalmos sola Aña. Tristítia vestra ...",
+    "¶ Feria secunda et Feria quinta dicantur tres Psalmi ex j. Nocturno de Communi unius Confessoris extra Tempus Paschale, cum ℣. Lætámini in Dómino, et exsultáte justi, allelúia. ℟. Et gloriámini omnes recti corde, allelúia.",
+    "¶ Feria tertia et Feria sexta dicantur tres Psalmi ex ij. Nocturno de Communi unius Confessoris extra Tempus Paschale, cum ℣. Exsúltent justi in conspéctu Dei, allelúia. ℟. Et delecténtur in lætítia, allelúia.",
+    "¶ Feria quarta et Sabbato dicantur tres Psalmi ex iij. Nocturno de Communi unius Confessoris extra Tempus Paschale, cum ℣. Justi autem in perpétuum vivent, allelúia. ℟. Et apud Dóminum est merces eórum, allelúia.",
+    "Ante Lectiones Benedictiones dentur secundum prædictum ordinem Nocturnorum.",
+    "Lectio j. de Feria currente. Lectio ij. et Lectio iij. erunt tres Lectiones ij. Nocturni supra positæ pag. 918. et divisæ per *.",
+    "AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Sancti tui ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+    "¶ Penultima Stropha Tempore Resurrectionis: Quæsumus, Auctor ómnium. ¶ Penultima Stropha Tempore Ascensionis: Tu esto nostrum gáudium. Ultima Stropha utroque Tempore: Tu nos beáta Trínitas.",
+    "AD TERTIAM, SEXTAM ET NONAM. Capitula, ℟℟. et ℣℣. ut in Communi plurimorum Martyrum Temporis Paschalis, pag. 121*.",
+    "AD II. VESPERAS. Super Psalmos Aña. Sancti tui ... Psalmus Dixit Dóminus. cum ceteris ut in Communi unius Confessoris alterius Temporis, pag. 76*. Capitulum Sancti per fidem. et Hymnus Bella dum late., pag. 916.",
+    "¶ Si hoc festum solam Memoriam in ij. Vesperis habere debuerit, fiat præfata Memoria per Aña In civitáte., ℣. Lætámini. et Orationem Dómine Jesu Christe., ut supra.",
+    "¶ Si tamen præcedens ℣. Lætámini. post Hymnum dictus fuerit, dicatur ad Memoriam hujus festi sequens ℣. Exsúltent justi in conspéctu Dei, allelúia, ℟. Et delecténtur in lætítia, allelúia."
+   ],
+   "v1.ant": "Isti sunt, qui contempsérunt vitam mundi, et pervenérunt ad cæléstia regna, allelúia.",
+   "v1.cap": [
+    "Hebr. 11.",
+    "Sancti per fidem vicérunt regna, operáti sunt justítiam, adépti sunt repromissiónes, in Christo Jesu Dómino nostro."
+   ],
+   "v1.resp": [
+    "De ore prudéntis procédit mel, allelúia: dulcédo mellis est sub lingua ejus, allelúia:",
+    "Favus distíllans lábia ejus, Allelúia, allelúia.",
+    "Sapiéntia requiéscit in corde ejus, et prudéntia in sermóne oris illíus.",
+    "Favus.",
+    "Allelúia, allelúia."
+   ],
+   "v1.vr": [
+    "Lætámini in Dómino, et exsultáte justi, allelúia.",
+    "Et gloriámini omnes recti corde, allelúia."
+   ],
+   "v1.magn": "Fíliæ Jerúsalem veníte, et vidéte Mártyrem cum coróna, qua coronávit eum Dóminus in die solemnitátis et lætítiæ, allelúia, allelúia.",
+   "oratio": "Domine Jesu Christe, qui ad recoléndam memóriam dolórum sanctíssimæ Genitrícis tuæ, per septem beátos Patres nova Servórum ejus família Ecclésiam tuam fecundásti: concéde propítius ita nos eórum consociári flétibus, ut perfruámur et gáudiis. Qui vivis.",
+   "mat.invit": "Exsúltent in Dómino Sancti, * Allelúia.",
+   "mat.ant": "Tristítia vestra, allelúia, vertétur in gáudium, allelúia.",
+   "resp": {
+    "1": [
+     "Beátus vir, qui métuit Dóminum, allelúia:",
+     "In mandátis ejus cupit nimis, allelúia, allelúia, allelúia.",
+     [
+      "Potens in terra erit semen ejus: generátio rectórum benedicétur."
+     ],
+     [
+      "In mandátis ejus.",
+      false
+     ]
+    ],
+    "2": [
+     "De ore prudéntis procédit mel, allelúia: dulcédo mellis est sub lingua ejus, allelúia:",
+     "Favus distíllans lábia ejus, allelúia, allelúia.",
+     [
+      "Sapiéntia requiéscit in corde ejus, et prudéntia in sermóne oris illíus."
+     ],
+     [
+      "Favus distíllans.",
+      false
+     ]
+    ],
+    "3": [
+     "Fíliæ Jerúsalem veníte, et vidéte Mártyrem cum coróna, qua coronávit eum Dóminus",
+     "In die solemnitátis et lætítiæ, Allelúia.",
+     [
+      "Induit illum Dóminus stolam glóriæ, et coronávit eum."
+     ],
+     [
+      "In die.",
+      "Allelúia."
+     ]
+    ]
+   },
+   "al": [
+    "Exsultábunt Sancti in glória, allelúia.",
+    "Lætabúntur in cubílibus suis, allelúia."
+   ],
+   "laud.ant": [
+    "Sancti tui Dómine florébunt sicut lílium, allelúia: et sicut odor bálsami erunt ante te, allelúia.",
+    "Sancti et justi in Dómino gaudéte, allelúia: vos elégit Deus in hereditátem sibi, allelúia.",
+    "In velaménto clamábunt Sancti tui Dómine, allelúia, allelúia, allelúia.",
+    "Spíritus et ánimæ justórum hymnum dícite Deo nostro, allelúia, allelúia.",
+    "In cæléstibus regnis Sanctórum habitátio est, allelúia: et in ætérnum réquies eórum, allelúia."
+   ],
+   "laud.cap": [
+    "Hebr. 11.",
+    "Sancti per fidem vicérunt regna, operáti sunt justítiam, adépti sunt repromissiónes, in Christo Jesu Dómino nostro."
+   ],
+   "laud.hymn": [
+    "Matris sub almæ númine / Septéna proles náscitur: / Ipsa vocánte, ad árduum / Tendit Senári vérticem.",
+    "Quos terra fructus próferet, / Dum sacra proles gérminat, / Uvis repénte túrgidis / Onústa vitis præmonet.",
+    "Virtute claros nóbili / Mors sancta cælo cónsecrat: / Tenent Olympi límina / Servi fidéles Vírginis.",
+    "Cohors beáta, Núminis / Regno potíta, réspice / Quos hinc recédens fráudibus / Cinctos relínquis hóstium.",
+    "Ergo per almæ vúlnera / Matris rogámus súpplices, / Mentis tenébras dísjice, / Cordis procéllas cómprime.",
+    "(Tempore Resurrectionis) Quæsumus, Auctor ómnium, / In hoc Pascháli gáudio / Ab omni mortis ímpetu / Tuum defénde pópulum.",
+    "(Tempore Ascensionis) Tu esto nostrum gáudium, / Qui es futúrus præmium: / Sit nostra in te glória, / Per cuncta semper sæcula.",
+    "Tu nos beáta Trínitas / Perfúnde sancto róbore, / Possímus ut felíciter / Exémpla Patrum súbsequi. Amen."
+   ],
+   "laud.vr": [
+    "Mirábilis Deus, allelúia.",
+    "In Sanctis suis, allelúia."
+   ],
+   "laud.bened": "Lux perpétua lucébit Sanctis tuis Dómine, allelúia, et ætérnitas témporum, allelúia, allelúia, allelúia.",
+   "pretiosa": "AD PRETIOSA. Evangelium. Secúndum Matthæum. Cap. 19. In illo témpore: Dixit Petrus ad Jesum: Ecce nos relíquimus ómnia, et secúti sumus te: quid ergo erit nobis? Tu autem Dómine.",
+   "v2.ant": "Sancti tui Dómine florébunt sicut lílium, allelúia: et sicut odor bálsami erunt ante te, allelúia.",
+   "v2.vr": [
+    "Lætámini in Dómino, et exsultáte justi, allelúia.",
+    "Et gloriámini omnes recti corde, allelúia."
+   ],
+   "v2.magn": "In civitáte Dómini clare sonant júgiter órgana Sanctórum: ibi Angeli et Archángeli hymnum decántant ante thronum Dei, allelúia.",
+   "note": "Tempore Paschali form, read from the page images (160 dpi; doubtful marks at 450 dpi), 10 Dec 2026. One Nocturn: sola antiphon (mat.ant), psalms and ℣℟ by weekday (rubrics); lesson j of the feria, lessons ij-iij = lessons iv-vj above divided at the printed '*' (in lesson v); three responsories printed (resp). Lauds hymn printed in full: the first five stanzas as outside Paschaltide, then the penultimate stanza Tempore Resurrectionis / Tempore Ascensionis and the last stanza (labels in brackets are the book's rubrics). Capital 'Allelúia' after the '*' in the I Vespers ℟ and in R. iij as printed. The Pretiosa Gospel is printed (Mt 19, 'Tu autem Dómine.'). Little Hours from the Common of several Martyrs in Paschaltide, p. 121*. II Vespers on pdf 1011 (book p. 925) before B. Laurence of Ripafratta. First words in small capitals: 'Sancti' (chapter), 'Domine', 'Matris', 'Quos', 'Virtute', 'Cohors', 'Ergo', 'Quæsumus', 'Tu'.",
+   "not_ok": []
+  }
  }
 }
