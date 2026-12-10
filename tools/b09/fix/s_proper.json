@@ -1123,5 +1123,128 @@
    "v1",
    "laud"
   ]
+ },
+ "S. P. N. Domínici Conf.": {
+  "pages": "v2 pdf 728-737 (book pp. 646-655)",
+  "title": "Die IV. Augusti. S. Dominici Confessoris Patris Nostri. Totum Duplex.",
+  "common": "conf",
+  "v1.ant": "Gaude felix parens Hispánia, novæ prolis dans mundo gáudia: sed tu magis plaude Bonónia, tanti Patris dotáta glória: lauda tota mater Ecclésia, novæ laudis agens solémnia.",
+  "v1.cap": [
+   "Eccli. 50.",
+   "Quasi stella matutína in médio nébulæ, et quasi luna plena in diébus suis, et quasi sol refúlgens, sic iste effúlsit in templo Dei."
+  ],
+  "v1.resp": [
+   "O spem miram, quam dedísti mortis hora te fléntibus, dum post mortem promisísti te profutúrum frátribus!",
+   "Imple Pater quod dixísti, nos tuis juvans précibus.",
+   "Qui tot signis claruísti in ægrórum corpóribus, nobis opem ferens Christi, ægris medére móribus.",
+   "Imple Pater quod dixísti.",
+   "Imple Pater quod dixísti."
+  ],
+  "v1.hymn": [
+   "Gaude mater Ecclésia, / Lætam agens memóriam, / Quæ novæ prolis gáudia / Mittis ad cæli cúriam.",
+   "Prædicatorum Ordinis / Dux et Pater Domínicus / Mundi jam fulget términis, / Civis efféctus cælicus.",
+   "Carnis liber ergástulo, / Cæli potítur glória: / Pro paupertátis cíngulo / Stola dotátur régia.",
+   "Fragrans odor de túmulo, / Cum virtútum frequéntia, / Clamat pro Christi fámulo / Summi Regis magnália.",
+   "Trino Deo et símplici / Laus, honor, virtus, glória, / Qui nos prece Domínici / Ducat ad cæli gáudia. Amen."
+  ],
+  "v1.vr": [
+   "Ora pro nobis beáte Pater Domínice.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v1.magn": "Transit pauper ad regni sólium, dux ad sceptrum, victor ad præmium, mors in vitam, labor in ótium: præsens cedit luctus in gáudium.",
+  "oratio": "Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis. Per Dóminum.",
+  "rubrics": [
+   "I Vespers (p. 646): 'Super Psalmos Aña. Gaude felix parens Hispánia ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'",
+   "I Vespers (p. 646): 'Deinde fiat Memoria S. Stephani Protomartyris: Aña. Hódie Joánnes Póntifex ...'"
+  ],
+  "mat.invit": "Adsunt Domínici læta solémnia: * Laude multíplici plaudat Ecclésia.",
+  "mat.hymn": [
+   "Novus athléta Dómini / Collaudétur Domínicus, / Qui rem confórmat nómini, / Vir factus evangélicus.",
+   "Conservans sine mácula / Virginitátis lílium, / Ardébat quasi fácula / Pro zelo pereúntium.",
+   "Mundum calcans sub pédibus, / Manum misit ad fórtia: / Nudus occúrrens hóstibus, / Christi suffúltus grátia.",
+   "Pugnat verbo, miráculis, / Missis per orbem frátribus: / Crebros adjúngens sédulis / Fletus oratiónibus.",
+   "Trino Deo et símplici / Laus, honor, virtus, glória, / Qui nos prece Domínici / Ducat ad cæli gáudia. Amen."
+  ],
+  "psalms": [
+   [
+    1,
+    2,
+    3
+   ],
+   [
+    4,
+    5,
+    8
+   ]
+  ],
+  "mat.nants": [
+   [
+    "Præco novus et cælicus missus in fine sæculi, pauper fulsit Domínicus, forma prævísus cátuli.",
+    "Florem pudicítiæ servans illibátum, áttigit exímiæ vitæ cælibátum.",
+    "Documéntis ártium erudítus satis, tránsiit ad stúdium summæ veritátis."
+   ],
+   [
+    "Sub Augustíni Régula mente profécit sédula: tandem virum Canónicum auget in Apostólicum.",
+    "Agonízans pro Christi nómine, mundum replet divíno sémine, paupertátis degens sub tégmine.",
+    "Pernox cum Christo próprium non possidébat léctulum: post lacrimárum flúvium, vix humi dans corpúsculum."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Amávit eum Dóminus, et ornávit eum.",
+    "Stolam glóriæ índuit eum."
+   ],
+   [
+    "Justum dedúxit Dóminus per vias rectas.",
+    "Et osténdit illi regnum Dei."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "De Epístola prima beáti Pauli Apóstoli ad Corínthios. Lectio j. Cap. 1.",
+   "2": "De Epístola secúnda beáti Pauli Apóstoli ad Corínthios. Lectio ij. Cap. 4.",
+   "3": "Lectio iij.",
+   "4": "(Ex Theodorico de Apoldia S. Antonino, et aliis gestorum ejus Auctoribus.) Lectio iv."
+  },
+  "lessons": {
+   "1": "Nonne stultam fecit Deus sapiéntiam hujus mundi? Nam quia in Dei sapiéntia non cognóvit mundus per sapiéntiam Deum: plácuit Deo per stultítiam prædicatiónis salvos fácere credéntes. Quóniam et Judæi signa petunt, et Græci sapiéntiam quærunt: nos autem prædicámus Christum crucifíxum: Judæis quidem scándalum, Géntibus autem stultítiam, ipsis autem vocátis Judæis, atque Græcis, Christum Dei virtútem, et Dei sapiéntiam: quia quod stultum est Dei, sapiéntius est homínibus: et quod infírmum est Dei, fórtius est homínibus.",
+   "2": "Habentes administratiónem, juxta quod misericórdiam consecúti sumus, non defícimus, sed abdicámus occúlta dedécoris, non ambulántes in astútia, neque adulterántes verbum Dei, sed in manifestatióne veritátis commendántes nosmetípsos ad omnem consciéntiam hóminum coram Deo. Quod si étiam opértum est Evangélium nostrum: in iis, qui péreunt, est opértum: in quibus Deus hujus sæculi excæcávit mentes infidélium, ut non fúlgeat illis illuminátio Evangélii glóriæ Christi, qui est imágo Dei.",
+   "3": "Non enim nosmetípsos prædicámus, sed Jesum Christum Dóminum nostrum: nos autem servos vestros per Jesum: quóniam Deus, qui dixit de ténebris lucem splendéscere, ipse illúxit in córdibus nostris ad illuminatiónem sciéntiæ claritátis Dei, in fácie Christi Jesu. Habémus autem thesáurum istum in vasis fictílibus: ut sublímitas sit virtútis Dei, et non ex nobis. In ómnibus tribulatiónem pátimur, sed non angustiámur: aporiámur, sed non destitúimur: persecutiónem pátimur, sed non derelínquimur: dejícimur, sed non perímus: semper mortificatiónem Jesu in córpore nostro circumferéntes, ut et vita Jesu manifestétur in corpóribus nostris."
+  },
+  "resp": {
+   "1": [
+    "Mundum vocans ad Agni núptias, hora cenæ Paterfamílias servum mittit,",
+    "Promíttens várias vitæ delícias.",
+    [
+     "Ad hoc convívium tam permagníficum, elégit núntium sanctum Domínicum."
+    ],
+    [
+     "Promíttens várias vitæ delícias.",
+     false
+    ]
+   ],
+   "2": [
+    "Datum mundo pro mundi glória, mira Christi præsígnat grátia:",
+    "Cujus ortum præcúrrunt núntia, veri præságia.",
+    [
+     "Stella micans in fronte Párvuli novum jubar præmónstrat sæculi."
+    ],
+    [
+     "Cujus ortum.",
+     false
+    ]
+   ],
+   "3": [
+    "Verbum vitæ dum palam prómitur, surgunt hostes, liber conscríbitur, favent omnes:",
+    "Sic error víncitur, Fides extóllitur.",
+    [
+     "Ter in flammas libéllus tráditus, ter exívit illæsus pénitus."
+    ],
+    [
+     "Sic error víncitur.",
+     "Fides extóllitur."
+    ]
+   ]
+  },
+  "note": "Ruling 12 (obvious misprint corrected): resp. j verse p. 648 prints 'tam permagníficum. elégit' (full stop before a small letter); written with a comma."
  }
 }
