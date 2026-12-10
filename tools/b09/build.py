@@ -3555,6 +3555,10 @@ def octE9(d, FX):
         a5 = ants5_9(E) or [None] * 5; E2['laud']['ants'] = [la.group(1)] + list(a5[1:])
     if isinstance(src, dict) and isinstance(src.get('al'), list): E2['al'] = src['al']
     if isinstance(src, dict) and src.get('mat.invit'): E2['mat'] = dict(E['mat'], invit=src['mat.invit'])
+    cr_ = capres9(E, 'v2'); vr_ = vrres9(E, 'v2'); hy_ = g9(E, 'v1', 'hymn')     # II Vespers pieces given 'ut in j. Vesperis' (Immaculate Conception, vol. 1 p. 714): resolved before the octave's Vespers take them
+    if cr_: E2['v2']['cap'] = cr_
+    if vr_: E2['v2']['vr'] = vr_
+    if hy_ and isinstance(g9(E, 'v2', 'hymn'), str) and re.search(r'ut in j\. Vesperis', g9(E, 'v2', 'hymn')): E2['v2']['hymn'] = hy_
     E2['v1'] = dict(E2['v2'], resp=None, ants=(E.get('v2') or {}).get('ants'))
     E2['_rk'] = 4 if O['kind'] == 'sol' else 1; E2['_src'] = src
     if d.weekday() == 6: E2['_octsun'] = O       # § XXII n. 6: the Sunday within a solemn Octave: 'Omnia ut in festo' (Ordo 1913, 2 Nov, 25 May)
