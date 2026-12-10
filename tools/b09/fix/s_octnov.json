@@ -2045,5 +2045,152 @@
   "oratio": "Adesto Dómine supplicatiónibus nostris: ut qui ex iniquitáte nostra reos nos esse cognóscimus, beáti Quintíni Mártyris tui intercessióne liberémur. Per Dóminum.",
   "note": "Read from the page image. Printed after the Vigil of All Saints (31 Oct): memoria in Laudibus only; only the oratio is printed (ends 'Per.'), antiphon and versicle de Communi. 'Adesto' small capitals.",
   "not_ok": []
+ },
+ "Commemorátio Ómnium Fidélium Defunctórum": {
+  "pages": "v2 pdf 1020-1025 (book pp. 938-943)",
+  "title": "DIE II. NOVEMBRIS. IN COMMEMORATIONE OMNIUM FIDELIUM DEFUNCT. NOVEM LECTIONES.",
+  "rubrics": [
+   "Ad Matutinum et ad Horas non fiant prostrationes.",
+   "AD MATUTINUM. Non dicatur Dómine lábia mea apéries., neque Deus in adjutórium., neque Veníte exsultémus., neque Hymnus; sed dicto Pater noster. et Credo., postquam signaverint se fratres signo Crucis, versis vultibus ad altare (quod et ad alias Horas erit observandum), statim incipiatur primum Nocturnum.",
+   "¶ In tribus Nocturnis Psalmi, Antiphonæ et Versiculi ut in Officio Defunctorum, pag. 179*. et sequentibus; cetera ut infra.",
+   "IN I. NOCTURNO. ¶ Novem Lectiones sequentes legantur sine Benedictione, et sine titulo. Sed dicto Pater noster.... Et ne nos indúcas in tentatiónem. ℟. Sed líbera nos a malo., incipiatur",
+   "¶ Terminentur Lectiones sine Tu autem. et sine alia conclusione.",
+   "Quo dicto, statim inchoentur Laudes.",
+   "AD LAUDES. Omnia desumantur ex Officio Defunctorum, pag. 187*. Oratio tamen Fidélium. sola dicatur.",
+   "AD PRETIOSA. Pretiósa. more solito dicatur cum sequenti Evangelio:",
+   "AD PRIMAM. Dicto Pater noster. et Credo in Deum., omissis ℣. Deus in adjutórium. et Hymno, signent se Fratres versis ad altare vultibus, et dicant Psalmos consuetos. Post singulos autem Psalmos neque Versus Glória Patri. neque Versus Réquiem. dicatur, sed in fine tantum tertii Psalmi dicatur Aña. Réquiem ætérnam dona eis Dómine: et lux perpétua lúceat eis. Deinde Confíteor. et Misereátur., postea: ℣. A porta ínferi. ℟. Erue Dómine ánimas eórum. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus. Oratio. Fidelium Deus ómnium Cónditor et Redémptor, ... Qui vivis et regnas cum Deo Patre in unitáte Spíritus sancti Deus per ómnia sæcula sæculórum. ℟. Amen. Non dicatur post Orationem Dóminus vobíscum., neque Benedicámus Dómino., neque Fidélium ánimæ., sed tantummodo Requiéscant in pace. ℟. Amen.",
+   "AD TERTIAM, SEXTAM ET NONAM. Dicto Pater noster., omissis ℣. Deus in adjutórium. et Hymno signent se Fratres versis ad altare vultibus, et dicant Psalmos consuetos. Post singulos autem Psalmos neque Versus Glória Patri., neque Versus Réquiem. dicatur, sed in fine tantum tertii Psalmi dicatur Aña. Réquiem ætérnam dona eis Dómine: et lux perpétua lúceat eis. Deinde ℣. A porta ínferi. ℟. Erue Dómine ánimas eórum. Dóminus vobíscum. ℟. Et cum spíritu tuo. Orémus. Oratio. Fidelium Deus ómnium Cónditor ... Qui vivis et regnas cum Deo Patre in unitáte Spíritus sancti Deus per ómnia sæcula sæculórum. ℟. Amen. Non dicatur post Orationem Dóminus vobíscum., neque Benedicámus Dómino., neque Fidélium ánimæ., sed tantummodo Requiéscant in pace. ℟. Amen.",
+   "Finita Nona, dicatur Pater noster., deinde Aña. Salve Regína. et Aña. Pie Pater Domínice., cum ℣℣. et Orationibus quæ in fine Horarum dici consueverunt, et sic terminetur hoc Officium.",
+   "In Vesperis vero sequentibus, super Psalmos Aña. Vidi turbam magnam, quam dinumeráre nemo póterat, ex ómnibus géntibus stantes ante thronum. Psalmus Dixit Dóminus. cum ceteris, ut in Communi plurimorum Martyrum, pag. 62*. Capitulum vero, ℟., Hymnus, ℣., Antiphona ad Magnificat et Oratio erunt de beato Simone (vel, si Commemoratio Omnium Defunctorum die iij. Novembris celebrata fuerit, de S. Carolo) cum Memoria Octavæ per Añam Salvátor., ℣. Lætámini. et Orationem Omnípotens sempitérne Deus. ut infra."
+  ],
+  "oratio": "Fidelium Deus ómnium Cónditor et Redémptor, animábus famulórum famularúmque tuárum remissiónem cunctórum tríbue peccatórum: ut indulgéntiam, quam semper optavérunt, piis supplicatiónibus consequántur. Qui vivis et regnas.",
+  "pretiosa_gospel": "Secúndum Joánnem. Cap. v. In illo témpore: Dixit Jesus turbis Judæórum: Amen, amen, dico vobis, quia venit hora, et nunc est, quando mórtui áudient vocem Fílii Dei: et qui audíerint, vivent. Sicut enim Pater habet vitam in semetípso: sic dedit et Fílio habére vitam in semetípso. Tu autem Dómine.",
+  "lesson_heads": {
+   "1": "(S. August. in Enchir. cap. 109. et seq. et lib. De cura pro mort. cap. 2.) Lectio j.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. (S. Aug. de cura pro mort. gerenda ad Paulin. cap. 3. et seq.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj. Cap. 4.",
+   "7": "IN III. NOCTURNO. Lectio vij.",
+   "8": "Lectio viij. Cap. 4. et cap. 5.",
+   "9": "Lectio ix. Cap. 18."
+  },
+  "lessons": {
+   "1": "Tempus, quod inter hóminis mortem et últimam resurrectiónem interpósitum est, ánimas ábditis receptáculis cóntinet, sicut unaquæque digna est vel réquie vel ærúmna, pro eo quod sortíta est in carne, cum viveret. Neque negándum est defunctórum ánimas pietáte suórum vivéntium relevári, cum pro illis sacrifícium Mediatóris offértur, vel eleemósynæ in Ecclésia fiunt. Sed eis hæc prosunt, qui cum víverent, hæc sibi, ut póstea possent prodésse, meruérunt. Est enim quidam vivéndi modus, nec tam bonus ut non requírat ista post mortem: nec tam malus ut ei non prosint ista post mortem. Est vero talis in bono, ut ista non requírat: et est rursus talis in malo, ut nec his váleat, cum de hac vita transíerit, adjuvári.",
+   "2": "Quo circa, hic omne méritum comparátur, quo post hanc vitam possit relevári quíspiam, vel gravári. Nemo autem se speret, quod hic negléxit, cum obíerit, apud Deum promeréri. Non ígitur ista, quæ pro defúnctis commendándis frequéntat Ecclésia, illi Apostólicæ sunt advérsa senténtiæ, qua dictum est: Omnes enim astábimus ante tribúnal Christi, ut réferat unusquísque secúndum ea, quæ per corpus gessit, sive bonum sive malum. Quia étiam hoc méritum sibi quisque, dum in córpore víveret, comparávit, ut ei possint ista prodésse. Non enim ómnibus prosunt. Et quare non ómnibus prosunt, nisi propter differéntiam vitæ, quam quisque gessit in córpore?",
+   "3": "Cum ergo sacrifícia sive altáris, sive quarumcúmque eleemosynárum pro baptizátis defúnctis ómnibus offerúntur, pro valde bonis gratiárum actiónes sunt; pro non valde malis propitiatiónes sunt; pro valde malis, etiámsi nulla sint adjuménta mortuórum, qualescúmque vivórum consolatiónes sunt. Quibus autem prosunt, aut ad hoc prosunt ut sit plena remíssio: aut certe ut tolerabílior fiat ipsa damnátio. Sed utrum áliquid prosit ánimæ mórtui locus córporis sui, operósius inquiréndum est. Sane non sunt contemnénda et abjiciénda córpora defunctórum, maximéque justórum ac fidélium: quibus tamquam órganis et vasis ad ómnia bona ópera sanctus usus est Spíritus.",
+   "4": "Si enim patérna vestis et ánulus, ac si quid hujúsmodi tanto cárius est pósteris, quanto erga paréntes major éxstitit afféctus: nullo modo ipsa spernénda sunt córpora, quæ útique multo familiárius atque conjúnctius quam quælibet induménta gestámus. Hæc enim non ad ornaméntum vel adjutórium, quod adhibétur extrínsecus, sed ad ipsam natúram hóminis pértinent. Unde et antiquórum justórum fúnera officiósa pietáte curáta sunt, et exséquiæ celebrátæ, et sepultúra provísa: ipsíque, cum víverent, de sepeliéndis vel étiam de transferéndis suis corpóribus fíliis mandavérunt. Et Tobías sepeliéndo mórtuos Deum promeruísse, teste Angelo, commendátur.",
+   "5": "Ipse quoque Dóminus die tértio resurrectúrus, religiósæ mulíeris bonum opus prædicat prædicandúmque comméndat, quod unguéntum pretiósum super membra ejus effúderit, atque hoc ad eum sepeliéndum fécerit. Et laudabíliter commemorántur in Evangélio, qui corpus ejus de cruce accéptum diligénter atque honorífice tegéndum sepeliendúmque curárunt. Verum istæ auctoritátes non hoc ádmonent quod insit ullus cadavéribus sensus; sed ad Dei providéntiam (cui placent étiam tália pietátis offícia) córpora quoque mortuórum pertinére signíficant, propter fidem resurrectiónis astruéndam.",
+   "6": "Quod si verum est, profécto étiam provísus sepeliéndis corpóribus apud Memórias Sanctórum locus, bonæ affectiónis humánæ est erga fúnera suórum. Quóniam si nonnúlla relígio est ut sepeliántur; non potest nulla esse quando ubi sepeliántur atténditur. Sed cum tália vivórum solátia requirúntur, quibus eórum pius in suos ánimus appáreat, non vídeo quæ sint adjuménta mortuórum, nisi ad hoc, ut dum récolunt ubi sint pósita eórum, quos díligunt, córpora, eísdem Sanctis illos tamquam patrónis suscéptos apud Dóminum adjuvándos orándo comméndent.",
+   "7": "Et hæc quidem fácere possent, etiámsi tálibus locis eos humáre non possent. Sed non ob áliud vel Memóriæ vel Monuménta dicúntur ea, quæ insigníta fiunt, sepúlcra mortuórum, nisi quia eos, qui vivéntium óculis morte subtrácti sunt, ne oblivióne étiam córdibus subtrahántur, in memóriam révocant, et admonéndo fáciunt cogitári. Nam et Memóriæ nomen id apertíssime osténdit, et Monuméntum, eo quod móneat mentem, id est admóneat, nuncupátur.",
+   "8": "Cum ítaque récolit ánimus ubi sepúltum sit caríssimi corpus, et occúrrit locus nómine Mártyris venerábilis: eídem Mártyri ánimam diléctam comméndat recordántis et precántis afféctus. Qui cum defúnctis a fidélibus caríssimis exhibétur, eum prodésse non dúbium est iis, qui cum in córpore viverent, tália sibi post hanc vitam prodésse meruérunt. Cum ergo fidélis mater fidélis fílii defúncti corpus desiderávit in basílica Mártyris poni (síquidem crédidit ejus ánimam méritis Mártyris adjuvári) hoc quod ita crédidit, supplicátio quædam fuit: et hæc prófuit, si quid prófuit.",
+   "9": "Quæ cum ita sint, non existimémus ad mórtuos, pro quibus curam gérimus, perveníre, nisi quod pro eis, sive altáris, sive oratiónum, sive eleemosynárum sacrifíciis solémniter supplicámus: quamvis non pro quibus fiunt ómnibus prosint, sed iis tantum, quibus dum vivunt, comparátur ut prosint. Sed quia non discérnimus qui sint: opórtet ea pro regenerátis ómnibus fácere, ut nullus eórum prætermittátur, ad quos hæc benefícia possint et débeant perveníre. Mélius enim superérunt ista eis, quibus nec obsunt, nec prosunt, quam eis déerunt, quibus prosunt."
+  },
+  "resp": {
+   "1": [
+    "Credo quod Redémptor meus vivit, et in novíssimo die de terra surrectúrus sum: et in carne mea vidébo Deum",
+    "Salvatórem meum.",
+    [
+     "Quem visúrus sum ego ipse, et non álius, et óculi mei conspectúri sunt."
+    ],
+    [
+     "Salvatórem meum.",
+     false
+    ]
+   ],
+   "2": [
+    "Qui Lázarum resuscitásti a monuménto fœtidum:",
+    "Tu eis Dómine dona réquiem, et locum indulgéntiæ.",
+    [
+     "Qui ventúrus es judicáre vivos et mórtuos, et sæculum per ignem."
+    ],
+    [
+     "Tu eis Dómine.",
+     false
+    ]
+   ],
+   "3": [
+    "Dómine, quando véneris judicáre terram, ubi me abscóndam a vultu iræ tuæ:",
+    "Quia peccávi nimis in vita mea?",
+    [
+     "Commíssa mea pavésco, et ante te erubésco: dum véneris judicáre, noli me condemnáre."
+    ],
+    [
+     "Quia peccávi nimis in vita mea.",
+     false
+    ]
+   ],
+   "4": [
+    "Heu mihi, Dómine, quia peccávi nimis in vita mea. Quid fáciam miser? ubi fúgiam, nisi ad te Deus meus? Miserére mei, dum véneris",
+    "In novíssimo die.",
+    [
+     "Anima mea turbáta est valde, sed tu Dómine succúrre ei."
+    ],
+    [
+     "In novíssimo die.",
+     false
+    ]
+   ],
+   "5": [
+    "Ne recordéris peccáta mea Dómine:",
+    "Dum véneris judicáre sæculum per ignem.",
+    [
+     "Dírige Dómine Deus meus in conspéctu tuo viam meam."
+    ],
+    [
+     "Dum véneris judicáre sæculum per ignem.",
+     false
+    ]
+   ],
+   "6": [
+    "Dómine secúndum actum meum noli me judicáre: nihil dignum in conspéctu tuo egi:",
+    "Ideo déprecor majestátem tuam, ut tu Deus déleas iniquitátem meam.",
+    [
+     "Amplius lava me, Dómine, ab injustítia mea, et a delícto meo munda me: quia tibi soli peccávi."
+    ],
+    [
+     "Ideo déprecor majestátem tuam.",
+     false
+    ]
+   ],
+   "7": [
+    "Peccántem me quotídie, et non me pœniténtem, timor mortis contúrbat me:",
+    "Quia in inférno nulla est redémptio, miserére mei Deus, et salva me.",
+    [
+     "Deus in nómine tuo salvum me fac, et in virtúte tua líbera me."
+    ],
+    [
+     "Quia in inférno.",
+     false
+    ]
+   ],
+   "8": [
+    "Meménto mei Deus: quia ventus est vita mea,",
+    "Nec aspíciet me visus hóminis.",
+    [
+     "Et non revertétur óculus meus, ut vídeat bona."
+    ],
+    [
+     "Nec aspíciet me visus hóminis.",
+     false
+    ]
+   ],
+   "9": [
+    "Líbera me Dómine de morte ætérna, in die illa treménda:",
+    "Quando cæli movéndi sunt, et terra: * Dum véneris judicáre sæculum per ignem.",
+    [
+     "Dies illa, dies iræ, calamitátis et misériæ, dies magna et amára valde.",
+     "Tremens factus sum ego, et tímeo, dum discússio vénerit, atque ventúra ira.",
+     "Quid ego misérrimus, quid dicam, vel quid fáciam, dum nil boni pérferam ante tantum Júdicem?",
+     "Nunc Christe te pétimus, miserére, quæsumus: qui venísti redímere pérditos, noli damnáre redémptos.",
+     "Creátor ómnium rerum Deus, qui me de limo terræ formásti, et mirabíliter próprio sánguine redemísti, corpúsque meum, licet modo putréscat, de sepúlcro fácies in die judícii resuscitári: exáudi, exáudi me, ut ánimam meam in sinu Abrahæ Patriárchæ tui júbeas collocári."
+    ],
+    false
+   ]
+  },
+  "resp9_printed": "℟. ix. Líbera me Dómine de morte ætérna, in die illa treménda: * Quando cæli movéndi sunt, et terra: * Dum véneris judicáre sæculum per ignem. ℣. j. Dies illa, dies iræ, calamitátis et misériæ, dies magna et amára valde. — Quando cæli. usque ad Dum véneris. exclusive. ℣. ij. Tremens factus sum ego, et tímeo, dum discússio vénerit, atque ventúra ira. — Dum véneris judicáre sæculum per ignem. ℣. iij. Quid ego misérrimus, quid dicam, vel quid fáciam, dum nil boni pérferam ante tantum Júdicem? — Quando cæli. usque ad Dum véneris. exclusive. ℣. iv. Nunc Christe te pétimus, miserére, quæsumus: qui venísti redímere pérditos, noli damnáre redémptos. — Dum véneris judicáre sæculum per ignem. ℣. v. Creátor ómnium rerum Deus, qui me de limo terræ formásti, et mirabíliter próprio sánguine redemísti, corpúsque meum, licet modo putréscat, de sepúlcro fácies in die judícii resuscitári: exáudi, exáudi me, ut ánimam meam in sinu Abrahæ Patriárchæ tui júbeas collocári. ℟. Líbera me Dómine de morte ætérna in die illa treménda: quando cæli movéndi sunt et terra: dum véneris judicáre sæculum per ignem.",
+  "note": "Read from the page images. Matins psalms, antiphons, versicles and Lauds from the Officium Defunctorum (pp. 179*, 187*). The lessons are printed without titles of their own beyond the source line (rubric: 'sine Benedictione, et sine titulo') and end without Tu autem. Responsories: printed with the verse and the repeat only (no Glória, no Réquiem printed); 'resp' gives gloria=false for all. R. ix Líbera me has five verses with alternating repeats: see 'resp9_printed' (verbatim) for the exact order of the repeats (after ℣. j and iij: 'Quando cæli. usque ad Dum véneris. exclusive'; after ℣. ij and iv: 'Dum véneris judicáre sæculum per ignem.'; after ℣. v the whole ℟. Líbera me ... per ignem.) — the plain 'resp' shape cannot express this. The prayer is the full form printed at Prime and at Terce-None (conclusion 'Qui vivis et regnas cum Deo Patre in unitáte Spíritus sancti Deus per ómnia sæcula sæculórum. ℟. Amen.'). The Pretiosa Gospel (Joann. 5) is printed for this day ('Secúndum Joánnem. Cap. v.' ... 'Tu autem Dómine.'). The rubric before this Office on pdf 1019-1020 (All Saints, II Vespers followed by the Vespers of the Dead; the Sunday case) belongs to the All Saints Office (other helper). As printed: 'Tempus', 'Quo', 'Cum', 'Si', 'Ipse', 'Quod', 'Et', 'Quæ', 'Fidelium' small capitals; lesson j 'viveret' and lesson viij 'viverent' unaccented; lesson v 'opusprædicat' printed as one word (separated) and 'prædicat' unaccented; R. v printed '℟. v' without a stop; lesson v head 'Lectio v.'; R. vij verse 'Deus in nómine'.",
+  "not_ok": []
  }
 }
