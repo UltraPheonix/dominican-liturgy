@@ -770,5 +770,144 @@
   },
   "note": "DIE XXVIII. (ANNO VERO BISSEXT. XXIX.) FEBRUARII. B. VILLANÆ DE BOTTIS VIDUÆ ORD. PRÆD. DUPLEX. Printed: Oratio Deus, qui beátam Villánam (h01.json; ends 'Per.'); IN I. NOCTURNO proper lessons i-iij from the Canticle (Cant. 3; 8; lesson iij without chapter number), with heads in lesson_heads; IN II. NOCTURNO lessons iv-vj (no source heading); IN III. NOCTURNO rubric (rubrics). No responsories printed: they are of the Common. First words in small capitals ('In', 'Quis', 'Quæ', 'Villana', 'Hac', 'His'); lesson iv 'Villana' unaccented (small capitals), 'Villánam'/'Villánæ' accented elsewhere as printed. Read from the page images (160 dpi, doubtful accents at 450-600 dpi), 10 Dec 2026.",
   "not_ok": []
+ },
+ "S. Matthíæ Apóstoli": {
+  "pages": "v1 pdf 1025-1028 (book pp. 939-942)",
+  "title": "DIE XXIV. (ANNO VERO BISSEXT. XXV.) FEBRUARII. S. MATHIÆ APOSTOLI. TOTUM DUPLEX.",
+  "oratio": "Deus, qui beátum Mathíam Apostolórum tuórum collégio sociásti; tríbue, quæsumus, ut ejus interventióne tuæ circa nos pietátis semper víscera sentiámus. Per Dóminum.",
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. De Actibus Apostolórum. Lectio j. Cap. 1.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. De Expositióne sancti Augustíni Epíscopi super Psalmum octuagésimum sextum. (Ante medium.) Lectio iv.",
+   "5": "Sermo sancti Joánnis Chrysóstomi. (In Encom. duodecim Apostolorum apud Metaph. Mense Junio.) Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 11.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Respóndens Jesus dixit: Confíteor tibi Pater, Dómine cæli et terræ, quia abscondísti hæc a sapiéntibus et prudéntibus, et revelásti ea párvulis. Et réliqua.",
+  "homily7": "Homilía sancti Joánnis Chrysóstomi. (Hom. 39. in Matth.)",
+  "lessons": {
+   "1": "In diébus illis: Exsúrgens Petrus in médio fratrum dixit (erat autem turba hóminum simul fere centum vigínti): Viri fratres, opórtet impléri Scriptúram, quam prædíxit Spíritus sanctus per os David, de Juda, qui fuit dux eórum, qui comprehendérunt Jesum: qui connumerátus erat in nobis, et sortítus est sortem ministérii hujus. Et hic quidem possédit agrum de mercéde iniquitátis, et suspénsus crépuit médius: et diffúsa sunt ómnia víscera ejus.",
+   "2": "Et notum factum est ómnibus habitántibus Jerúsalem, ita ut appellarétur ager ille, lingua eórum, Hacéldama, hoc est Ager sánguinis. Scriptum est enim in libro Psalmórum: Fiat commorátio eórum desérta, et non sit qui inhábitet in ea: et episcopátum ejus accípiat alter. Opórtet ergo ex his viris, qui nobíscum sunt congregáti in omni témpore, quo intrávit et exívit inter nos Dóminus Jesus, incípiens a baptísmate Joánnis usque in diem, qua assúmptus est a nobis, testem Resurrectiónis ejus nobíscum fíeri unum ex istis.",
+   "3": "Et statuérunt duos, Joseph, qui vocabátur Bársabas, qui cognominátus est Justus: et Mathíam. Et orántes dixérunt: Tu Dómine, qui corda nosti ómnium, osténde quem elégeris ex his duóbus unum accípere locum ministérii hujus, et apostolátus, de quo prævaricátus est Judas ut abíret in locum suum. Et dedérunt sortes eis, et cécidit sors super Mathíam, et annumerátus est cum úndecim Apóstolis.",
+   "4": "Fundamenta ejus in móntibus sanctis: díligit Dóminus portas Sion. Quare sunt fundaménta Apóstoli et Prophétæ? Quia eórum auctóritas portat infirmitátem nostram. Quare sunt portæ? Quia per ipsos intrámus ad regnum Dei: prædicant enim nobis: et cum per ipsos intrámus, per Christum intrámus. Ipse est enim jánua. Et cum dicúntur duódecim portæ Jerúsalem; et una porta Christus, et duódecim portæ Christus, quia in duódecim portis Christus: et ídeo duodenárius númerus Apostolórum.",
+   "5": "Beatum et præclárum vestrum, o Apóstoli, cœtum, quod ómnia facti estis ómnibus Dei grátia, non arúndine, sed sermóne greges hóminum períte capiéntes! Vos enim estis immóbiles colúmnæ rectæ fídei, sceptra Ecclésiæ, et hujus máxime Pastóris vígiles defensóres, morbi humanitátis gratúiti médici, et nostræ ad Deum pœniténtiæ susceptóres misericórdes. Cum enim essétis véluti quædam animátæ incúdes, dum verberarémini, eos qui verberábant fabricáti estis ad agnitiónem.",
+   "6": "Non cessant omnes ómnibus ubíque benefácere. Púlverem immortálem reliquérunt in sepúlcris: nunc quidem pii cultóres, paulo post autem, sedéntes mundi judices. Cum huic appropinquásset claudus, revérsus est sanis et íntegris pédibus. Cum in illum incidísset paralyticus, jussus est ferre grabátum. Alius vocábat mórtuos: illi vero statim obtemperárunt. Altérius autem umbra sola fugábat morbos. Altérius invocatiónem exhorrébant dæmones, et eórum sudária distillábant medicínam.",
+   "7": "Quod hic, Confíteor, dixit, idem valet quod, Grátias ago. Grátias, inquit, tibi ago, quóniam a prudéntibus et sapiéntibus hæc celásti. An ígitur perditióne illórum gaudére ipsum dicémus, et quóniam illi hæc non didicére? Mínime. Non ergo quia sapiéntes non cognovérunt, gaudet: sed quia párvuli percepérunt, lætátur. Ita et Paulus dicit: Grátias ago Deo meo, quóniam fuístis servi peccáti: obedístis autem ex corde in quam tráditi estis formam doctrínæ. Non ergo Paulus proptérea gaudet, quia erant servi peccáti; sed quia, cum essent hujúsmodi, veritátis cultóres facti sunt.",
+   "8": "Prudentes autem hic Scribas et Pharisæos appéllat: quibus verbis alacrióres reddit discípulos: cum intélligant illa se piscatóres esse consecútos, a quibus illi summi, ut videbántur, viri excidérunt. Cum autem Sapiéntes díxerit: non illam veram laudábilem sapiéntiam intélligit: sed hanc, quæ sæculári doctrína præstátur. Idcírco étiam non dixit, Stultis revelásti, sed Párvulis: quasi non formátis adhuc, sed simplícibus.",
+   "9": "Ita osténdit non indígne illos, sed jure his rebus fuísse privátos: ac per ómnia nos docet flatum supérbiæ omníno esse fugiéndum, ac simplicitátem æmulándam. Quod Paulus amplióribus verbis scribit, dicens: Si quis in vobis vidétur in hoc sæculo sápiens esse, is fiat stultus, ut sápiens efficiátur: sic enim grátia Dei monstrátur. Cur vero grátias agit Patri, cum ipse illud fécerit? Sicut orat et intercédit pro nobis ad Deum, magnam erga nos declárans caritátem, sic étiam et hoc ex caritátis fervóre péragit."
+  },
+  "resp": {
+   "1": [
+    "Ecce ego mitto vos sicut oves in médio lupórum, dicit Dóminus:",
+    "Estóte ergo prudéntes sicut serpéntes, et símplices sicut colúmbæ.",
+    [
+     "Tradent enim vos in concíliis, et in synagógis suis flagellábunt vos."
+    ],
+    [
+     "Estóte ergo prudéntes.",
+     false
+    ]
+   ],
+   "2": [
+    "Tóllite jugum meum super vos, dicit Dóminus, et díscite a me, quia mitis sum, et húmilis corde:",
+    "Jugum enim meum suáve est, et onus meum leve.",
+    [
+     "Et inveniétis réquiem animábus vestris."
+    ],
+    [
+     "Jugum enim meum.",
+     false
+    ]
+   ],
+   "3": [
+    "Dum stetéritis ante reges et præsides, nolíte cogitáre quómodo, aut quid loquámini:",
+    "Dábitur enim vobis in illa hora, quid loquámini.",
+    [
+     "Non enim vos estis qui loquímini, sed Spíritus Patris vestri, qui lóquitur in vobis."
+    ],
+    [
+     "Dábitur enim vobis.",
+     "Dábitur enim vobis."
+    ]
+   ],
+   "4": [
+    "Vidi conjúnctos viros habéntes spléndidas vestes, et Angelus Dómini locútus est ad me, dicens:",
+    "Isti sunt viri sancti, facti amíci Dei.",
+    [
+     "Vidi Angelum Dei volántem per médium cæli, voce magna clamántem, et dicéntem."
+    ],
+    [
+     "Isti sunt viri sancti.",
+     false
+    ]
+   ],
+   "5": [
+    "Isti sunt triumphatóres, et amíci Dei, qui contemnéntes jussa príncipum, meruérunt præmia ætérna:",
+    "Modo coronántur, et accípiunt palmam.",
+    [
+     "Isti sunt, qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni."
+    ],
+    [
+     "Modo coronántur.",
+     false
+    ]
+   ],
+   "6": [
+    "Vos estis lux mundi, dicit Dóminus,",
+    "Qui in patiéntia vestra Possidébitis ánimas vestras.",
+    [
+     "Et ego dispóno vobis sicut dispósuit mihi Pater meus regnum, ut edátis, et bibátis super mensam meam in regno meo."
+    ],
+    [
+     "Qui in patiéntia vestra.",
+     "Possidébitis ánimas vestras."
+    ]
+   ],
+   "7": [
+    "Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam:",
+    "Quorum doctrína fulget Ecclésia, ut sole luna.",
+    [
+     "In omnem terram exívit sonus eórum: et in fines orbis terræ verba eórum."
+    ],
+    [
+     "Quorum doctrína fulget Ecclésia.",
+     false
+    ]
+   ],
+   "8": [
+    "Qui sunt isti, qui ut nubes volant,",
+    "Et quasi colúmbæ ad fenéstras suas?",
+    [
+     "Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo."
+    ],
+    [
+     "Et quasi colúmbæ ad fenéstras suas.",
+     false
+    ]
+   ],
+   "9": [
+    "Gregem tuum Pastor ætérne non déseras, sed per beátos Apóstolos tuos",
+    "Perpétua defensióne custódias.",
+    [
+     "Prótege Dómine pópulum tuum, et Apostolórum tuórum patrocínio confidéntem."
+    ],
+    [
+     "Perpétua defensióne custódias.",
+     "Perpétua defensióne custódias."
+    ]
+   ]
+  },
+  "note": "Printed for the feast: Oratio (ends 'Per.'; the book spells 'Mathíam', 'MATHIÆ'), the nine lessons with their nine responsories, and nothing else (no Vespers, antiphons, versicles or Lauds pieces: of the Common). R. ix has no punctuation before the '*'. R. vj prints 'Qui in patiéntia vestra Possidébitis' with a capital P (the start of the repeat after Glória), kept as printed. MISPRINT CORRECTED (ruling 12): gospel7 printed 'In illo émpore' (pdf 1027, book p. 941) → 'In illo témpore'. As printed: 'paralyticus' and 'judices' (lesson vj) unaccented; '(In Encom. duodecim Apostolorum …)' unaccented; first words in small capitals ('In', 'Et', 'Fundamenta', 'Beatum', 'Non', 'Quod', 'Prudentes', 'Ita'). Read from the page images (160 dpi, doubtful marks at 450 dpi), 10 Dec 2026.",
+  "not_ok": []
+ },
+ "02-23|Vigília": {
+  "pages": "v1 pdf 1023-1025 (book pp. 937-939)",
+  "note": "Vigil of St Matthias (calendar 23 Feb.). Nothing is printed for it in the Proper of Saints: the pages between St Peter Damian (23 Feb.) and St Matthias (24 Feb.) carry no Vigil title, homily or rubric (OCR of pdf 1010-1028 has no 'Vigilia'; the title, oratio and lessons of St Matthias follow St Peter Damian directly on pdf 1025).",
+  "not_ok": [
+   "Vigil Office (homily, oratio): not printed in the Proper; must come from the Common/Ordo, not decided here"
+  ]
  }
 }
