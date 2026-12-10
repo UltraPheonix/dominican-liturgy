@@ -2965,5 +2965,47 @@
   },
   "note": "Read from the page images. Lessons j-iij, the responsories j-iij and vj, and the Little Hours are the same as on 12 Nov. (Lateran) but were compared here word by word; differences of this printing: lesson j 'magnum et altum' (no comma), lesson ij 'hyacínthus: duodécimum', lesson iij 'illius' unaccented and 'neque luna, ut', R. iij repeat after the verse 'Vere locus iste sanctus est.', R. vj repeats 'Et da glóriam.'; R. iv here has the * ('locum istum * Exáudi'); R. iv verse 'Sanctuárium' (capital). Here the Sext chapter is printed 'Apoc. 21.' The oratio (printed at Terce) ends 'Per.'. The memoria of the octave day of S. Martin (rubric) refers to p. 988, which is the octave-day rubric of S. Martin's Office (see 'Octava S. Martíni'). As printed: 'Ex', 'Illuc', 'Porro' small capitals; lesson vj 'occasiónem,qua' printed without a space (separated).",
   "not_ok": []
+ },
+ "S. Elísabeth Víduæ": {
+  "pages": "v2 pdf 1070-1072 (book pp. 988-990)",
+  "title": "DIE XIX. NOVEMBRIS. S. ELISABETH VIDUÆ. DUPLEX.",
+  "oratio": "Tuorum corda fidélium Deus miserátor illústra: et beátæ Elísabeth précibus gloriósis fac nos próspera mundi despícere, et cælésti semper consolatióne gaudére. Per Dóminum.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. (Ex Bulla Canonizationis, et ex probat. histor.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 21.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "In illo témpore: Respíciens Jesus vidit eos, qui mittébant múnera sua in gazophylácium, dívites. Et réliqua.",
+  "homily7": "Homilía sancti Ambrósii Epíscopi. (Ex Lib. de Viduis, cap. 5.)",
+  "lessons": {
+   "4": "Elisabeth Andréæ regis Hungáriæ fília, ab infántia Deum timére cœpit, et crescens ætáte, crevit étiam pietáte. Ludovíco lantgrávio Hássiæ et Thuríngiæ in cónjugem copuláta, non minóri cura, quæ Dei quam quæ viri sui erant, exsequebátur. Surgens enim noctúrno témpore, oratióni diu incumbébat, ac váriis misericórdiæ offíciis dédita, víduis, pupíllis, ægrótis, egéntibus sédulo inserviébat: gravíque fame urgénte, domus suæ fruménta liberáliter erogábat. Leprósos hospítio suscípiens, manus eórum et pedes osculabátur. Curándis autem et aléndis paupéribus insígne xenodochíum constrúxit.",
+   "5": "Viri destitúta præsídio, obediéntiæ jugo, quod sub lege pósita maritáli, absque ipsíus præjudício ampléxa fúerat, se arctávit: Religiónis hábitum induit, sub quo Domínicæ Passiónis in se celebráre mystérium usque in diem últimum non omísit. Nam bonis ómnibus exúta, a própriis ædibus ejécta, ab ómnibus derelícta, contumélias, irrisiónes, obtrectatiónes invícto ánimo tolerávit, ádeo ut summópere gaudéret se tália pro Deo pati. Ad ínfima quæque ministéria erga páuperes et ægrótos se abjíciens, eis necessária procurábat, solis oléribus et legumínibus pro suo victu conténta.",
+   "6": "Cum vero in his aliísque plúrimis sanctis opéribus vitam religiosíssime transegísset, finis tandem suæ peregrinatiónis advénit, quem domésticis suis ante prædíxit. Cumque defíxis in cælum óculis, divínæ contemplatióni vacáret, a Deo mirabíliter recreáta et Sacraméntis refécta, obdormívit in Dómino: statímque plúrima ad ejus túmulum mirácula patráta sunt. Quibus audítis et rite probátis, Gregórius Nonus Sanctórum número eam adscrípsit.",
+   "7": "Vidua hæc ómnibus antefértur, de qua dictum est, Vídua hæc plus ómnibus misit. In quo moráliter Dóminus instruit univérsos ne quis a collatióne ministérii paupertátis pudóre revocétur: nec sibi dívites blandiántur quod plus videántur conférre quam páuperes. Ubérior est enim nummus e parvo quam thesáurus e máximo. Quia non quantum detur, sed quantum resídeat expénditur. Nemo plus tríbuit quam qui sibi nihil reliquit. Quid tu dives egéni comparatióne te jactas? Et cum tota oneréris auro, pretiósam per humum trahens vestem, quasi inférior tuis et parva divítiis, honorári desíderas, quia ínopem collatióne vicísti?",
+   "8": "Nec mystice tamen despéxeris hanc mulierem in gazophylácium duo æra mitténtem. Magna plane fémina, quæ divíno judício méruit ómnibus anteférri. Ne forte illa sit, quæ de fide sua ad subsídium hóminum duo testaménta contúlerit: et ídeo nulla plus fecit. Nec quisquam hóminum quantitátem pótuit collatiónis ejus æquáre, quæ fidem cum misericórdia copulávit. Et tu ígitur, quæcúmque vitam stúdio viduitátis exérces, ne dúbites ad gazophylácium duo æra deférre, vel fídei plena, vel grátiæ. Felix illa, quæ de thesáuro suo íntegram Regis imáginem profert.",
+   "9": "Thesaurus tuus sapiéntia, thesáurus tuus cástitas atque justítia est, thesáurus tuus intelléctus bonus. Habes et tu thesáurum hunc, si in te requíras: habémus enim thesáurum in vasis fictílibus. Habes aurum, quod cónferas. Non enim niténtis metálli prétium de te Deus éxigit: sed illud aurum, quod judícii die néqueat ignis exúrere. Nec dona pretiósa depóscit, sed odórem fídei, quem altária tui cordis exhálent et religiósæ mentis spiret afféctus. Ex hoc ígitur thesáuro, non solum Magórum tria múnera, sed étiam duo Víduæ æra promúntur, in quibus íntegra cæléstis imágo Regis effúlgeat."
+  },
+  "note": "Read from the page images. The oratio ends 'Per.'. No I Nocturn rubric printed. Misprint corrected (ruling 12): lesson vij printed 'Ft cum tota oneréris auro' -> 'Et cum tota' (v2 pdf 1071, book p. 989). As printed: 'Tuorum', 'Elisabeth', 'Viri', 'Cum', 'Vidua', 'Nec', 'Thesaurus' small capitals; lesson v 'induit' unaccented; lesson vij 'reliquit' unaccented; lesson viij 'mystice', 'mulierem' unaccented.",
+  "not_ok": []
+ },
+ "S. Felícis de Valois Conf.": {
+  "pages": "v2 pdf 1072-1073 (book pp. 990-991)",
+  "title": "DIE XX. NOVEMBRIS. S. FELICIS DE VALOIS CONFESSORIS. DUPLEX.",
+  "oratio": "Deus, qui beátum Felícem, Confessórem tuum, ex erémo ad munus rediméndi captívos cælitus vocáre dignátus es: præsta, quæsumus, ut per grátiam tuam ex peccatórum nostrórum captivitáte ejus intercessióne liberáti, ad cæléstem Pátriam perducámur. Per Dóminum.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. (Ex Romano Breviario.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Felix, Hugo ántea dictus, ex regáli Valesiórum família ortus in Gállia, ab ineúnte ætáte non lévia dedit futúræ sanctitátis indícia, præsértim misericórdiæ erga páuperes. Nam adhuc infántulus, manu própria, ac si grándior esset et judícii maturitáte polléret, nummos egénis distríbuit. Jam grandiúsculus, solébat ex appósitis in mensa dápibus ad ipsos míttere, et ferme eo, quod sapídius erat, obsónio paupérculos púeros recreábat. Adoléscens non semel véstibus se spoliávit, ut ínopes cooperíret. Ab avúnculo Theobáldo, Campániæ et Blésii cómite, vitam reo mortis impetrávit, prædícens hunc infámem háctenus sicárium, mox sanctíssimis præditum móribus evasúrum. Verídicum testimónium monstrávit evéntus.",
+   "5": "Post exáctam laudabíliter adolescéntiam, cœpit ex cæléstis contemplatiónis stúdio solitúdinem cogitáre: prius tamen vóluit sacris initiári, ut omnem regni, a cujus successióne, jure legis Sálicæ, non longe distábat, spem sibi præcíderet. Sacérdos factus, et prima Missa devotíssime celebráta, non multo post in erémum secéssit, ubi summa abstinéntia víctitans, cæléstium charísmatum abundántia pascebátur. Ibi cum sancto Joánne de Matha Parisiénsi doctóre, a quo ex divína inspiratióne quæsítus et invéntus, per áliquot annos sanctíssime vixit: donec ambo, per Angelum a Deo admóniti, Romam petiérunt, speciálem a Summo Pontífice vivéndi régulam impetratúri. Facta ígitur Innocéntio Papæ Tértio inter Missárum solémnia revelatióne Religiónis et Institúti de rediméndis captívis, ab ipso Pontífice, simul cum Sócio cándidis véstibus, bicolóri cruce signátis, indúitur, ad eam formam, qua Angelus indútus appáruit: et ínsuper vóluit Póntifex ut nova Relígio, juxta tríplicem colórem, quo hábitus constat, sanctíssimæ Trinitátis título decorarétur.",
+   "6": "Regula própria ex Summi Pontíficis Innocéntii confirmatióne accépta, in diœcési Meldénsi apud locum, qui Cervus frígidus dícitur, primum Ordinis paulo ante a se et Sócio exstrúctum cœnóbium ampliávit, ubi religiósam observántiam et Redemptiónis Institútum mirífice cóluit, ac inde per alúmnos in álias províncias diligentíssime propagávit. Illústrem hic a beáta Vírgine Matre favórem accépit. Dormiéntibus síquidem cunctis frátribus, et ad matutínas preces in pervigílio Nativitátis Deíparæ média nocte recitándas, Deo sic disponénte, non surgéntibus, Felix de more vígilans et horas prævéniens, chorum ingréssus, réperit beátam Vírginem in médio chori, hábitu cruce Ordinis insigníto indútam, ac cælítibus simíliter indútis sociátam. Quibus permístus Felix, præcinénte Deípara, laudes divínas concínuit ritéque persólvit. Et quasi jam a terréstri ad cæléstem chorum evocarétur, instántis mortis ab Angelo cértior factus, fílios ad caritátem erga páuperes et captívos adhórtans, ánimam Deo réddidit, ætáte ac méritis consummátus, anno post Christum natum ducentésimo duodécimo supra millésimum, sub eódem Pontífice Innocéntio Tértio."
+  },
+  "note": "Read from the page images. The oratio ends 'Per.'. No I Nocturn rubric printed. Rubric: 'IN III. NOCTURNO. Homilia in Evangelium Nolíte timére pusíllus grex. de Communi unius Confessoris non Pontificis, pag. 84*.' As printed: 'Felix', 'Post', 'Regula' small capitals.",
+  "not_ok": []
  }
 }
