@@ -1628,6 +1628,11 @@
     8,
     28,
     44
+   ],
+   [
+    75,
+    83,
+    86
    ]
   ],
   "mat.invit": "Summum Regem glóriæ Christum adorémus: * Et pro dono grátiæ ejus jubilémus.",
@@ -1637,18 +1642,30 @@
     "Paulo minus ab Angelis minorátus, glória et honóre coronátus est, et constitútus super ópera mánuum Dei.",
     "Revelávit Dóminus condénsa: et in templo ejus omnes dicent glóriam.",
     "Speciósus forma præ fíliis hóminum, diffúsa est grátia in lábiis tuis."
+   ],
+   [
+    "Illúminans tu mirabíliter a móntibus ætérnis: turbáti sunt omnes insipiéntes corde.",
+    "Mélior est dies una in átriis tuis super míllia.",
+    "Gloriósa dicta sunt de te, cívitas Dei."
    ]
   ],
   "mat.nvr": [
    [
     "Gloriósus apparuísti in conspéctu Dómini.",
     "Proptérea decórem índuit te Dóminus."
+   ],
+   [
+    "Glória et honóre coronásti eum, Dómine.",
+    "Et constituísti eum super ópera mánuum tuárum."
    ]
   ],
   "lesson_heads": {
    "1": "De Epístola secúnda beáti Petri Apóstoli. Lectio j. Cap. 1.",
    "2": "Lectio ij.",
-   "3": "Lectio iij."
+   "3": "Lectio iij.",
+   "4": "Sermo sancti Leónis Papæ. (Serm. de Transfigur. ante medium.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
   },
   "compl": {
    "hymn_dox": [
@@ -1661,7 +1678,10 @@
   "lessons": {
    "1": "Fratres, magis satágite ut per bona ópera certam vestram vocatiónem, et electiónem faciátis: hæc enim faciéntes, non peccábitis aliquándo. Sic enim abundánter ministrábitur vobis introítus in ætérnum regnum Dómini nostri, et Salvatóris Jesu Christi. Propter quod incípiam vos semper commonére de his: et quidem sciéntes et confirmátos vos in præsénti veritáte. Justum autem árbitror quámdiu sum in hoc tabernáculo, suscitáre vos in commonitióne: certus quod velox est deposítio tabernáculi mei secúndum quod et Dóminus noster Jesus Christus significávit mihi.",
    "2": "Dabo autem óperam et frequénter habére vos post óbitum meum, ut horum memóriam faciátis. Non enim doctas fábulas secúti notam fécimus vobis Dómini nostri Jesu Christi virtútem, et præséntiam: sed speculatóres facti illíus magnitúdinis. Accípiens enim a Deo Patre honórem, et glóriam, voce delápsa ad eum hujuscémodi a magnífica glória: Hic est Fílius meus diléctus, in quo mihi complácui, ipsum audíte.",
-   "3": "Et hanc vocem nos audívimus de cælo allátam, cum essémus cum ipso in monte sancto. Et habémus firmiórem prophéticum sermónem: cui bene fácitis attendéntes quasi lucérnæ lucénti in caliginóso loco donec dies elucéscat, et lúcifer oriátur in córdibus vestris: hoc primum intelligéntes quod omnis prophetía Scriptúræ própria interpretatióne non fit. Non enim voluntáte humána alláta est aliquándo prophetía: sed Spíritu sancto inspiráti, locúti sunt sancti Dei hómines."
+   "3": "Et hanc vocem nos audívimus de cælo allátam, cum essémus cum ipso in monte sancto. Et habémus firmiórem prophéticum sermónem: cui bene fácitis attendéntes quasi lucérnæ lucénti in caliginóso loco donec dies elucéscat, et lúcifer oriátur in córdibus vestris: hoc primum intelligéntes quod omnis prophetía Scriptúræ própria interpretatióne non fit. Non enim voluntáte humána alláta est aliquándo prophetía: sed Spíritu sancto inspiráti, locúti sunt sancti Dei hómines.",
+   "5": "Confirmandis vero Apóstolis, et ad omnem sciéntiam provehéndis, ália quoque in illo miráculo accéssit instrúctio. Móyses enim et Elías, Lex scílicet et Prophétæ, apparuérunt cum Dómino loquéntes: ut veríssime in illa quinque virórum præséntia complerétur quod dictum est: In duóbus vel tribus téstibus stat omne verbum. Quid hoc stabílius, quid firmius verbo, in cujus prædicatióne Véteris et Novi Testaménti cóncinit tuba, et cum evangélica doctrína antiquárum protestatiónum instruménta concúrrunt?",
+   "6": "Astipulantur enim sibi ínvicem utriúsque Fœderis páginæ: et quem sub velámine mysteriórum præcedéntia signa promíserant, maniféstum atque perspícuum præséntis glóriæ splendor osténdit. His ergo sacramentórum revelatiónibus Petrus Apóstolus incitátus, mundána spernens, et terréna fastídiens, in æternórum desidérium quodam mentis rapiebátur excéssu: et gáudio totíus visiónis implétus, ibi cum Jesu optábat habitáre, ubi manifésta ejus glória lætabátur.",
+   "4": "Aperit Dóminus coram eléctis téstibus glóriam suam, et commúnem illam cum céteris córporis formam tanto splendóre claríficat, ut et fácies ejus solis fulgóri símilis, et vestítus candóri nívium esset æquális. In qua Transfiguratióne illud quidem principáliter agebátur, ut de córdibus discipulórum crucis scándalum tollerétur: nec conturbáret eórum fidem voluntáriæ humílitas passiónis, quibus reveláta esset abscónditæ excelléntia dignitátis. Sed non minóre providéntia spes sanctæ Ecclésiæ fundabátur, ut totum Christi corpus agnósceret quali esset commutatióne donándum: ut ejus sibi honóris consórtium membra promítterent, qui in cápite præfulsísset."
   },
   "resp": {
    "1": [
@@ -1696,7 +1716,42 @@
      "Ut fílii Dei nominémur.",
      "Ut fílii Dei nominémur."
     ]
+   ],
+   "4": [
+    "Inebriáti sunt ab ubertáte domus tuæ:",
+    "Et torrénte voluptátis tuæ potásti eos.",
+    [
+     "Quóniam apud te est fons vitæ: et in lúmine tuo vidébimus lumen."
+    ],
+    [
+     "Et torrénte.",
+     false
+    ]
+   ],
+   "5": [
+    "Præcéptor, bonum est nos hic esse: faciámus hic tria tabernácula,",
+    "Tibi unum, Móysi unum, et Elíæ unum.",
+    [
+     "Non enim sciébat quid díceret."
+    ],
+    [
+     "Tibi unum.",
+     false
+    ]
+   ],
+   "6": [
+    "Si ministrátio mortis lítteris deformáta in lapídibus, fuit in glória, ita ut non possent inténdere fílii Israel in fáciem Móysi propter glóriam vultus ejus, quæ evacuátur:",
+    "Multo magis ministrátio Spíritus, quæ manet, erit In glória.",
+    [
+     "Amplióris enim glóriæ Christus præ Móyse dignus est hábitus, quanto ampliórem honórem habet domus, qui fabricávit eam."
+    ],
+    [
+     "Multo magis.",
+     "In glória."
+    ]
    ]
-  }
+  },
+  "not_ok": [],
+  "note": ""
  }
 }
