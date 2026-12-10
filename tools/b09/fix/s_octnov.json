@@ -2528,5 +2528,172 @@
   "oratio": "Præsta, quæsumus omnípotens Deus: ut qui beáti Mennæ Mártyris tui natalítia cólimus, intercessióne ejus in tui nóminis amóre roborémur. Per Dóminum.",
   "note": "Read from the page image. Printed in the Office of S. Martin (11 Nov), at Lauds: only the oratio (ends 'Per.'); antiphon and versicle de Communi. 'Præsta' small capitals.",
   "not_ok": []
+ },
+ "Octava S. Martíni": {
+  "pages": "v2 pdf 1056-1057 (book pp. 974-975)",
+  "title": "Si vero contingat, propter illius translationem, fieri Officium de Octava die S. Martini ...",
+  "rubrics": [
+   "Si vero contingat, propter illius translationem, fieri Officium de Octava die S. Martini, omnia fiant sicut in Festo (servato modo Octavæ diei Simplicis), præter hic posita.",
+   "IN I. NOCTURNO. Lectiones de Scriptura currente.",
+   "IN II. NOCTURNO. Lectio iv. Cum ob necessária., ut supra.",
+   "IN III. NOCTURNO. Homilia ut in die, nisi Homilia aliqua de Tempore legenda occurrerit."
+  ],
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv. Cum ob necessária., ut supra.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Cum ob necessária quædam negótia Valentiniánum imperatórem sanctus Martínus adiísset, et fóribus palátii arcéri jussus esset, séptimo post die, Angeli mónitu revérsus, ad eum, némine prohibénte, pervénit. Infréndens supérbus princeps, nequáquam assúrgere astánti dignátus est: cum súbito exórtus ignis sellam, in qua sedébat, válide corrípuit, e selláque excússum accúrrere ad Virum Dei compéllit, complécti, véniam pétere, et cuncta pro ejus voto confícere.",
+   "5": "Cum jam per áliquot dies beátus Martínus vi fébrium tenerétur, non tamen a Dei ópere cessábat: pernox in oratiónibus et vigíliis, fatiscéntes artus spirítui servíre cogébat, nóbili illo strato suo in cínere et cilício récubans. Et cum a discípulis rogarétur, ut saltem sibi vília síneret straménta suppóni: Non decet, inquit, fílii, Christiánum nisi in cínere et cilício mori: ego, si áliud exémplum vobis relínquam, ipse peccávi.",
+   "6": "Testati sunt qui beáti Martíni morti adfuérunt, jam in exánimi córpore glorificáti hóminis glóriam se vidísse. Vultus luce clárior renitébat, cum cétera membra ne ténuis quidem mácula fuscáret. Quis istum unquam cilício tectum, quis cinéribus créderet involútum? Ita vitro púrior, lacte candídior, jam in quadam futúræ resurrectiónis glória, et natúra demutátæ carnis osténsus est. Arcádio ígitur et Honório imperántibus, migrávit ad Christum média nocte, quæ Domínica fuit. Multi autem in ejus tránsitu psalléntium voces audiérunt in cælo."
+  },
+  "lesson3_within_octave": {
+   "rubric": "¶ Si infra Octavam S. Martini Officium de ipsa propter ejus translationem fieri contigerit, in Matutino dicatur Invitatorium: Regem Confessórum Dóminum * Veníte adorémus. In Nocturno autem Lectio iij. erit sequens:",
+   "head": "(Ex Severo Sulpicio, Dialog. 2. cap. 6. et Fortunato lib. 3. in Vita S. Martini.) Lectio iij.",
+   "text": "Cum ob necessária quædam negótia Valentiniánum imperatórem sanctus Martínus adiísset, et fóribus palátii arcéri jussus esset, séptimo post die, Angeli mónitu revérsus, ad eum, némine prohibénte, pervénit. Infréndens supérbus princeps, nequáquam assúrgere astánti dignátus est: cum súbito exórtus ignis sellam, in qua sedébat, válide corrípuit, e selláque excússum accúrrere ad Virum Dei compéllit, complécti, véniam pétere, et cuncta pro ejus voto confícere.",
+   "mat.invit": "Regem Confessórum Dóminum * Veníte adorémus."
+  },
+  "note": "Read from the page images (end of the Office of S. Martin, book pp. 974-975). The book prints no separate Office on 18 Nov.: the octave day takes the Feast's Office 'servato modo Octavæ diei Simplicis' with these lessons iv-vj (lesson iv = the lesson iij printed for a day within the octave, 'Cum ob necessária'); the memoria per Octavam is in the Martin entry's rubrics. As printed: 'Cum', 'Testati' small capitals; lesson iij source 'Vita S. Martini' printed 'VitaS. Martini' (no space).",
+  "not_ok": []
+ },
+ "Dedicátio Basílicæ SS. Salvatóris": {
+  "pages": "v2 pdf 1057-1060 (book pp. 975-978)",
+  "title": "DIE XII. NOVEMBRIS. IN DEDICATIONE BASILICÆ SS. SALVATORIS. DUPLEX.",
+  "rubrics": [
+   "Omnia (præter hic posita) ut in Anniversario Dedicationis Ecclesiæ, pag. 12*. et sequentibus, servato modo festi Duplicis.",
+   "AD TERTIAM. ... Oratio. Deus, qui nobis per síngulos annos ...",
+   "AD SEXTAM. ... Oratio Deus, qui nobis. ut ad Tertiam.",
+   "AD NONAM. ... Oratio Deus, qui nobis. ut ad Tertiam."
+  ],
+  "oratio": "Deus, qui nobis per síngulos annos hujus sancti templi tui consecratiónis réparas diem, et sacris semper mystériis repræséntas incólumes; exáudi preces pópuli tui: et præsta ut quisquis hoc templum benefícia petitúrus ingréditur cuncta se impetrásse lætétur. Per Dóminum.",
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. De libro Apocalypsis beáti Joánnis Apóstoli. Lectio j. Cap. 21.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. (Ex Romano Breviario.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "1": "Et sústulit me in spíritu in montem magnum, et altum, et osténdit mihi civitátem sanctam Jerúsalem descendéntem de cælo a Deo, habéntem claritátem Dei: et lumen ejus símile lápidi pretióso tamquam lápidi jáspidis, sicut crystállum. Et habébat murum magnum, et altum, habéntem portas duódecim: et in portis Angelos duódecim, et nómina inscrípta, quæ sunt nómina duódecim tríbuum filiórum Israel.",
+   "2": "Et erat structúra muri ejus ex lápide jáspide: ipsa vero cívitas aurum mundum símile vitro mundo. Et fundaménta muri civitátis omni lápide pretióso ornáta. Fundaméntum primum, jaspis: secúndum, sapphírus: tértium, chalcedónius: quartum, smarágdus: quintum, sárdonyx: sextum, sárdius: séptimum, chrysólithus: octávum, beryllus: nonum, topázius: décimum, chrysóprasus: undécimum, hyacínthus; duodécimum, amethystus.",
+   "3": "Et duódecim portæ, duódecim margarítæ sunt, per síngulas: et síngulæ portæ erant ex síngulis margarítis: et platéa civitátis aurum mundum, tamquam vitrum perlúcidum. Et templum non vidi in ea. Dóminus enim Deus omnípotens templum illíus est, et Agnus. Et cívitas non eget sole, neque luna ut lúceant in ea: nam cláritas Dei illuminávit eam, et lucérna ejus est Agnus.",
+   "4": "Ritus, quos in consecrándis ecclésiis et altáribus Romána servat Ecclésia, beátus Silvéster Papa primus instítuit. Nam etsi jam ab Apostolórum témpore loca fuérunt Deo dicáta, quæ a quibúsdam Oratória, ab áliis Ecclésiæ dicebántur, ubi colléctæ fiébant per unam sábbati, et christiánus pópulus oráre, Dei verbum audire, et Eucharístiam súmere sólitus erat: non tamen illa ádeo solémni ritu consecrabántur, nec in eis adhuc in títulum eréctum erat altáre, quod chrísmate delibútum, Dómini nostri Jesu Christi, qui altáre, hóstia et sacérdos noster est, figúram exprimeret.",
+   "5": "Sed ubi Constantínus imperátor per Baptísmi sacraméntum sanitátem salutémque consecútus est, tum primum lege ab eo lata concéssum est, toto orbe terrárum, Christiáni ut ecclésias ædificárent: quos ille non solum edícto, sed étiam exémplo ad sacram ædificatiónem est cohortátus. Nam et in suo Lateranénsi palátio ecclésiam Salvatóri dedicávit, et ei continéntem Basílicam nómine sancti Joánnis Baptístæ cóndidit, eo loco, quo ipse baptizátus a sancto Silvéstro, a lepra mundátus est: quam idem Póntifex consecrávit quinto Idus Novémbris: cujus consecratiónis memória celebrátur hodiérno die, quo primum Romæ públice Ecclésia consecráta est, et imágo Salvatóris in pariete depícta pópulo Románo appáruit.",
+   "6": "Quod si beátus Silvéster póstea, in consecratióne altáris Príncipis Apostolórum, decrévit ut deínceps nisi ex lápide altária non ædificaréntur, tamen Basílicæ Lateranénsis altáre fuit e ligno eréctum. Quod mirum non est: nam cum a sancto Petro usque ad Silvéstrum, propter persecutiónes, Pontífices certo loco consístere non possent; quocúmque eos necéssitas compulísset, sive in cryptas, sive in cœmetéria, sive in ædes piórum: super illo altári lígneo, ad arcæ similitúdinem cóncavo, sacra faciébant. Quo altári sanctus Silvéster, réddita Ecclésiæ pace, honóris causa Príncipis Apostolórum, qui in illo sacrificásse dícitur, et reliquórum Pontíficum, qui usque ad id tempus ad mystéria conficiénda eo usi fúerant, in Lateranénsi prima Ecclésia collocáto, sancívit ne quisquam in eo, præter Románum Pontíficem, Missam deínceps celebráret. Eámdem Ecclésiam incéndiis, vastatiónibus, terræ ínsuper mótibus disjéctam eversámque, ac sédula Summórum Pontíficum cura reparátam, nova póstmodum molitióne restitútam, Benedíctus Décimus tértius Póntifex Máximus, Ordinis Prædicatórum, die vigésima octáva Aprílis anni millésimi septingentésimi vigésimi sexti, ritu solémni consecrávit, ejúsque celebritátis memóriam hac die recoléndam státuit."
+  },
+  "resp": {
+   "1": [
+    "In dedicatióne templi decantábat pópulus laudem:",
+    "Et in ore eórum dulcis resonábat sonus.",
+    [
+     "Obtulérunt sacrifícium super altáre Dómini: et cecidérunt in fácies suas, et adoravérunt eum."
+    ],
+    [
+     "Et in ore eórum.",
+     false
+    ]
+   ],
+   "2": [
+    "Fundáta est domus Dómini super vérticem móntium, et exaltáta est super omnes colles: et vénient ad eam omnes gentes,",
+    "Et dicent: Glória tibi Dómine.",
+    [
+     "Veniéntes autem vénient cum exsultatióne, portántes manípulos suos."
+    ],
+    [
+     "Et dicent: Glória tibi Dómine.",
+     false
+    ]
+   ],
+   "3": [
+    "Mane surgens Jacob erigébat lápidem in títulum, fundens óleum désuper: votum vovit Dómino:",
+    "Vere locus iste sanctus est, Et ego nesciébam.",
+    [
+     "Vidit Jacob scalam, súmmitas ejus cælos tangébat, et descendéntes Angelos, et ait."
+    ],
+    [
+     "Vere locus iste sanctus est et ego nesciébam.",
+     "Et ego nesciébam."
+    ]
+   ],
+   "4": [
+    "Bénedic Dómine domum istam, quam ædificávi nómini tuo: veniéntium in locum istum",
+    "Exáudi preces in excélso sólio glóriæ tuæ.",
+    [
+     "Dómine, si convérsus fúerit pópulus tuus, et oráverit ad sanctuárium tuum."
+    ],
+    [
+     "Exáudi preces.",
+     false
+    ]
+   ],
+   "5": [
+    "O quam metuéndus est locus iste! Vere",
+    "Non est hic áliud, nisi domus Dei et porta cæli.",
+    [
+     "Mane surgens Jacob votum vovit Dómino, et dixit."
+    ],
+    [
+     "Non est hic áliud.",
+     false
+    ]
+   ],
+   "6": [
+    "Orántibus in loco isto, dimítte Dómine peccáta pópuli tui: et osténde eis viam bonam, per quam ámbulent:",
+    "Et da glóriam nómini tuo.",
+    [
+     "Dómine exáudi oratiónem meam: et clamor meus ad te véniat."
+    ],
+    [
+     "Et da glóriam nómini tuo.",
+     "Et da glóriam nómini tuo."
+    ]
+   ]
+  },
+  "tert": {
+   "ant": "Hæc est domus Dómini fírmiter ædificáta: bene fundáta est supra firmam petram.",
+   "cap": [
+    "Apoc. 21.",
+    "Vidi civitátem sanctam Jerúsalem novam descendéntem de cælo a Deo, parátam, sicut sponsam ornátam viro suo."
+   ],
+   "rb": [
+    "Domum tuam Dómine * Decet sanctitúdo. Domum tuam Dómine. ℣. In longitúdinem diérum. Decet sanctitúdo. Glória. Domum tuam Dómine."
+   ],
+   "vr": [
+    "Hæc est domus Dómini fírmiter ædificáta.",
+    "Bene fundáta est supra firmam petram."
+   ]
+  },
+  "sext": {
+   "ant": "Domus mea Domus oratiónis vocábitur.",
+   "cap": [
+    "Apoc. 21.",
+    "Ecce tabernáculum Dei cum homínibus, et habitábit cum eis. Et ipsi pópulus ejus erunt, et ipse Deus cum eis erit eórum Deus."
+   ],
+   "rb": [
+    "Hæc est domus Dómini * Fírmiter ædificáta. Hæc est domus Dómini. ℣. Bene fundáta est supra firmam petram. Fírmiter ædificáta. Glória. Hæc est domus Dómini."
+   ],
+   "vr": [
+    "Beáti qui hábitant in domo tua Dómine.",
+    "In sæcula sæculórum laudábunt te."
+   ]
+  },
+  "non": {
+   "ant": "Lápides pretiósi omnes muri tui: et turres Jerúsalem gemmis ædificabúntur.",
+   "cap": [
+    "1. Cor. 3.",
+    "Fundamentum áliud nemo potest pónere præter id quod pósitum est, quod est Christus Jesus."
+   ],
+   "rb": [
+    "Beáti qui hábitant * In domo tua Dómine. Beáti qui hábitant. ℣. In sæcula sæculórum laudábunt te. In domo tua Dómine. Glória. Beáti qui hábitant."
+   ],
+   "vr": [
+    "Domus mea.",
+    "Domus oratiónis vocábitur."
+   ]
+  },
+  "note": "Read from the page images. Only these pieces are printed; the rest from the Common of the Dedication (p. 12*). The oratio (printed at Terce) ends 'Per.'. Misprint corrected (ruling 12): the chapter at Sext is printed 'Isa. 21.' -> 'Apoc. 21.' (v2 pdf 1060, book p. 978; the text is Apoc. 21, 3, like the chapters at Terce). As printed: R. iv has no * (a blank space after 'in locum istum'; the repeat '— Exáudi preces.' shows the division, followed here); R. v 'locus iste! Vere * Non est hic áliud'; lesson iij 'platéa'; lesson iv 'audire', 'exprimeret' unaccented; lesson v 'pariete' unaccented; Sext ant. 'Domus mea Domus' (capital D twice); 'Et', 'Ritus', 'Sed', 'Quod', 'Vidi', 'Ecce', 'Fundamentum', 'Deus' small capitals.",
+  "not_ok": []
  }
 }
