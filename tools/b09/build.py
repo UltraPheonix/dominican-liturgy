@@ -3003,6 +3003,11 @@ def vpair9(d):
     # et Antiphona erunt de Octava, et fiet Memoria ipsius post MAGNIFICAT'; § XXII n. 4-5 (pdf 55) the same for a solemn Octave in
     # Advent and from Septuagesima ('Officium Dominicæ incipiat in Sabbato præcedenti a Capitulo')
     elif (OA or sod) and kb == 'sun': r = 'splitsun'
+    # § XXV n. 15 (vol. 1 pdf 62-63): 'Cum festum Simplex celebratur in Sabbato, in secundis Vesperis incipiet Officium Dominicæ a Capitulo;
+    # Psalmi vero et Antiphona erunt festi Simplicis. Quod si habuerit primas Vesperas Feria sexta impeditas, in Sabbato habebit secundas
+    # integras, cum Memoria Dominicæ.' (The clause on the Responsory of the Historia is not wired.)
+    elif ka == 'feast' and A['F']['fe']['rank'] == 'Simplex' and kb == 'sun':
+        r = 'splitsun' if vpair9(d - datetime.timedelta(days=1)) in ('v1', 'split') else 'v2'
     # § XXII n. 10 (pdf 56): 'Quando infra Octavas Solemnes celebratur de festo Duplici (et idem de Octava, aut festo Simplici) in
     # primis Vesperis incipiat Officium a Capitulo : Psalmi autem, et Antiphonæ erunt de Octava, si illa die Officium fieret de Octava'
     elif OA and OA['kind'] == 'sol' and kb == 'feast' and not OB and B['cls'] in (2, 3): r = 'split'
@@ -3096,7 +3101,9 @@ def vesp_plan9(d, s, w, FX, H):
         if re.match(r'Assúmptio|Ascénsio', TX['fe']['title']):     # § XXI n. 6 (pdf 54): 'in utrisque Vesperis et Laudibus festorum Ascensionis, et Assumptionis B. Mariæ : in quibus de Octavis Simplicibus nulla fit Memoria'
             hi = [c for c in hi if (c.get('_oct') or {}).get('kind') != 'simp']; lo = [c for c in lo if (c.get('_oct') or {}).get('kind') != 'simp']
         cm = comm_eye9(hi, 'Vespera') + (sunmem9(d, 'v2') if sunA else []) + feriamem9(d, 'v2') + comm_eye9(lo + v1_memoriae(dn, TX['fe']['title']), 'Vespera')
-        H['Vespera'] = fvesp9(d, office_season(dn, season(dn)[0]), w, EX9(dn, TX), V1_9(TX), cm, ps_from=EX9(d, FX) if FX and FX.get('oct') else None)
+        # § XXV n. 13 (pdf 62): 'Si festum Duplex post festum Simplex, vel infra Octavam, aut post Octavam diem Octavarum Simplicium
+        # evenerit : in primis Vesperis Psalmi erunt de festo vel Octava Simplici; Antiphona, Capitulum, et quæ sequuntur, erunt de festo Duplici'
+        H['Vespera'] = fvesp9(d, office_season(dn, season(dn)[0]), w, EX9(dn, TX), V1_9(TX), cm, ps_from=EX9(d, FX) if FX and (FX.get('oct') or FX['fe']['rank'] == 'Simplex') else None)
     elif r == 'v2':
         nx = [dict(TX['fe'], _d=dn, _v1=True)] if TX and not (TX['fe']['rank'] == 'Tres Lectiones' and FX['fe']['rank'] in ('Duplex', 'Totum Duplex')) else []
         hi, lo = hi_lo9(nx + oth)
