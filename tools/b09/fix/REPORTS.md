@@ -47,3 +47,15 @@ PDFs: /tmp/b09/v1.pdf, v2.pdf were symlinks to the uploads, now BROKEN (uploads 
 - NOT STARTED: Annunciation T.P. (from book p. 1033) and its octave days (pdf ~1110-1127); St Vincent T.P. (pdf 1155-1163) and its
   octave days (pdf 1148-1154); s_octnov.json; s_decfeb.json (lists of the feasts still missing: run the calendar check against
   fix/*.json; note that h00/h01 entries hold only prayers).
+
+# Eye pass saints-b2 (branch eyepass-saints-b2, 2026-12-10): where it stopped
+- DONE s_marapr2.json (March-April leftovers, all read on the page): Gabriel T.P. (v1 pdf 1092-1098); Annunciation T.P. with
+  Compline and Per Octavam (1119-1125); Octave day of the Annunciation T.P. (1125-1128) and Lent (1115-1118); days within the
+  Octave of the Annunciation, Lent (1109-1115); St Vincent T.P. (1155-1160); St Vincent within the octave T.P. (1160-1161) and
+  Lent (1147-1152); Octave day of St Vincent T.P. (1161-1164) and Lent (1152-1155). Fixed s_marapr.json St Vincent (Lent)
+  I Vespers antiphon: 'cúriæ' had been dropped (pdf 1140).
+- commune1909_plural.json: unchanged from saints-b (no plural Confessor/Virgin Common in the 1909 book).
+- s_octnov.json, 1-18 October DONE (v2 pdf 922-977): Eustachius (lessons), Guardian Angels (full), Massias (lessons),
+  St Francis (full) + octave day, Raymund of Capua, Bruno, Octave of St Michael (memorials), Carrerius, Birgitta, Dionysius,
+  Louis Bertrand (full) + octave day, Leodegarius (oratio), James of Ulm, Edward, Magdalena de Panateriis, Teresa (full), Luke.
+- STOPPED AT: 19 Oct S. Petri de Alcantara (v2 pdf 977 R). NOT STARTED: rest of October, November, s_decfeb.json.
