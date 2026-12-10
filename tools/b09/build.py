@@ -902,8 +902,8 @@ def lesson_chain(cn):
     return out
 def common_of(t):
     if re.search(r'Vigíl|Anniversár|Defunct', t): return None
-    if re.search(r'Confessórum|Vírginum', t) and not any(re.fullmatch(r'(v1|v2|laud|mat)\.\w+', k) for k in (PFIX.get(t) or {})):
-        return None     # several Confessors or Virgins: no Common of several read by eye; the singular Common's texts ('Iste Conféssor', 'Sancte N.') do not fit
+    # several Confessors or Virgins: the book has no Common of several; Joseph 10 Dec 2026 (ruling 10): the singular Common with the plural
+    # pieces each feast prints (Seven Founders, BB. Diana, Cecilia and Amata, SS. Vedast and Amand)
     if re.search(r'Dedicát|Dedicat', t): return 'ded'
     if re.search(r'Sponsi|Patris B', t): return 'conf'
     if re.search(r'Matris B', t): return 'nec'
@@ -2741,6 +2741,13 @@ def feast9(d, FX):
             if h_ not in own: E[h_] = dict(E.get(h_) or {}, cap=None, resp=None, vr=None)
         if not X.get('al'): E['al'] = None     # the versicle before Lauds
     E['_v1oratio'] = X.get('v1.oratio')
+    if re.search(r'Confessórum|Vírginum', title):     # several Saints with the singular Common (ruling 10): a Common piece naming one 'N.' does not fit them: 'in præparatione'
+        def scrub(x):
+            if isinstance(x, str): return None if re.search(r'(^|\s)N\.', x) else x
+            if isinstance(x, list): return None if any(isinstance(y, str) and re.search(r'(^|\s)N\.', y) for y in x) else [scrub(y) if isinstance(y, (list, dict)) else y for y in x]
+            if isinstance(x, dict): return {k: (scrub(v) if not k.startswith('_') else v) for k, v in x.items()}
+            return x
+        for k_ in [k for k in E if not k.startswith('_')]: E[k_] = scrub(E[k_])
     E['_own'] = own; E['_title'] = title; E['_rk'] = FX['rk']; E['_rank'] = FX['fe']['rank']
     FE9[key] = E
     return E
@@ -2948,7 +2955,11 @@ XLOW9 = re.compile(r'purissimi Cordis|puríssimi Cordis|Monte Carmélo|Mercéde'
 def xlevel9(t):
     t = re.sub(r'\s*\(translatum\)', '', t)
     if XN4_9.search(t): return 3
-    if re.search(r'B\. Maríæ|Beátæ Maríæ|B\. M\. V', t) and not re.match(r'^(S|SS|B|BB)\. ', t): return 0.9 if XLOW9.search(t) else 3
+    if re.search(r'B\. Maríæ|Beátæ Maríæ|B\. M\. V|Domus Lauretánæ', t) and not re.match(r'^(S|SS|B|BB)\. ', t): return 0.9 if XLOW9.search(t) else 3   # Joseph 10 Dec 2026: the Translation of the Holy House of Loreto is a feast of Our Lady (n. 8)
+    # Joseph 10 Dec 2026 (ruling 8): n. 5 'festa Apostolorum' include the Conversion and the Commemoration of St Paul, and the
+    # Saints of the Order the Stigmata of St Francis; NOT the Chair of St Peter
+    if re.match(r'^(Convérsio S\. Pauli|Commemorátio S\. Pauli)', t): return 2
+    if re.match(r'^Impréssio Stigmatum S\. Francísci', t): return 1
     if re.match(r'^(Translátio|Commemorátio|Convérsio|Cáthedra|Impréssio)', t): return 0
     if re.search(r'Ap[óo]stol', t) and re.match(r'^SS?\. ', t): return 2
     if re.match(r'^SS?\. ', t) and 'O.P.' in t: return 1
@@ -3017,6 +3028,7 @@ def vpair9(d):
                 la, lb = A['lvl'], B['lvl']
                 if lb > la: r = 'v1'
                 elif la > lb: r = 'v2'
+                elif la > 0: r = 'v2'     # both privileged with two integral Vespers: the first keeps them (§ XXV n. 3; Joseph 10 Dec 2026, ruling 7)
                 else:   # § XXV n. 3: 'primum duas integras Vesperas habebit, secundum vero solam Memoriam in primis Vesperis ... ita tamen, quod quodlibet festum Totum Duplex debet ad minus unas integras Vesperas habere'
                     r = 'v1' if vpair9(dn) in ('v1', 'split') else 'v2'
             elif ca != cb: r = 'v2' if ca > cb else 'v1'     # n. 2 (the greater has both Vespers), n. 13 (Duplex after Simplex)
@@ -3633,7 +3645,8 @@ def votmem9(key, d, where):
     if where == 'laud':
         m = re.search(r'in Laudibus (?:vero )?per Añam ([^.]+)\.,? ℣\. ([^.]+)\.', r); a0 = m.group(1) if m else None
         a = (V.get('laud') or {}).get('ben'); v = _vr9((V.get('laud') or {}).get('vr'))
-        if m and m.group(2).startswith('de Communi'): v = None
+        if m and m.group(2).startswith('de Communi'):     # '℣. de Communi unius Confessoris' (p. 139*): the Common's ℣. at Lauds
+            v = g9(eye_common9('conf', tp_of(d)), 'laud', 'vr'); v = v if isinstance(v, list) else None
     else:
         m = re.search(r'in Vesperis per Añam ([^.]+)\.,? ℣\. ([^.]+)\.', r); a0 = m.group(1) if m else None
         a = (V.get('v1') or {}).get('mag'); v = _vr9((V.get('v1') or {}).get('vr'))
