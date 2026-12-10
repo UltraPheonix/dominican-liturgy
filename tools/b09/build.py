@@ -885,6 +885,8 @@ def lesson_chain(cn):
         out.append(c); c = CM.C[c].get('base')
     return out
 def common_of(t):
+    c9 = (PFIX.get(t) or {}).get('common') if isinstance(PFIX.get(t), dict) else None
+    if c9: return c9      # a wholly proper Office read by eye (fix/s_proper.json) on the Common its rubrics name for what they do not print: All Saints, II Vespers 'Psalmus Dixit Dóminus. cum ceteris, ut in Communi plurimorum Martyrum, pag. 62*' (vol. 2 p. 937, 968)
     if re.search(r'Vigíl|Anniversár|Defunct', t): return None
     if re.search(r'Confessórum|Vírginum', t) and not any(re.fullmatch(r'(v1|v2|laud|mat)\.\w+', k) for k in (PFIX.get(t) or {})):
         return None     # several Confessors or Virgins: no Common of several read by eye; the singular Common's texts ('Iste Conféssor', 'Sancte N.') do not fit
@@ -1217,6 +1219,13 @@ for _f in sorted(glob.glob(os.path.join(HERE, 'fix', '*.json'))):   # one file p
             if _k.startswith('_'): continue
             PFIX[_k] = dict(PFIX[_k], **_v) if isinstance(PFIX.get(_k), dict) and isinstance(_v, dict) else _v
     except Exception as _e: print('fix file', _f, _e)
+# fix/s_proper.json: an octave day printing 'In tribus Nocturnis, Psalmi, Antiphonæ et ℣℣. ut in Festo' and 'AD LAUDES ET HORAS. Omnia
+# ut in Festo' (Octava Omnium Sanctorum, vol. 2 p. 954, 957) takes the feast's pieces under its own ('ut_in_festo' = the feast's key);
+# the feast's own I Vespers prayer is not taken (the octave day prints its own Oratio at I Vespers, p. 953)
+for _k, _v in list(PFIX.items()):
+    if isinstance(_v, dict) and isinstance(PFIX.get(_v.get('ut_in_festo')), dict):
+        _b = {k_: v_ for k_, v_ in PFIX[_v['ut_in_festo']].items() if k_ not in ('pages', 'title', 'rank', 'rubrics', 'note', 'not_ok', 'v1.oratio', 'comm', 'common', 'lessons', 'lesson_heads', 'resp', 'gospel7', 'homily7')}
+        PFIX[_k] = dict(_b, **_v)
 def with_proper(F, o, title):
     """the feast's own pieces over its Common. ONLY texts verified by eye against the page images are used (propers_fix.json and
     fix/*.json; EYEPASS.md): explicit pieces, and the machine reading (propers1909.json) when its entry says 'ok' (after 'sub').
@@ -2450,12 +2459,14 @@ TEDEUM = None
 # Common's psalm numbers come from the eye files' notes (the psalms are printed in full there and not retyped). A piece the eye files
 # do not hold, or hold in not_ok, stays 'in præparatione'. No English is generated: these blocks are Latin only.
 _EJ9 = json.load(open(os.path.join(HERE, 'fix', 'commune1909_eyepass.json'), encoding='utf-8'))
+try: _EJ9['commons'].update(json.load(open(os.path.join(HERE, 'fix', 's_proper.json'), encoding='utf-8')).get('_commons') or {})    # 'In Festis B. Mariæ Virginis', vol. 2 p. 1*-11*
+except FileNotFoundError: pass
 HYMC9 = dict(_EJ9.get('hymns') or {})      # the Commons' hymns, apart from HYM9 (three incipits are also hymns of the Proper of Time)
 CN_EYE9 = {'apost': 'Commune unius vel plurium Apostolorum', 'evang': 'Commune unius Evangelistæ', 'mart_pont': 'Commune unius Martyris Pontificis',
            'mart': 'Commune unius Martyris non Pontificis', 'mm': 'Commune plurimorum Martyrum', 'conf_pont': 'Commune unius Confessoris Pontificis',
            'doct': 'Commune unius Doctoris', 'conf': 'Commune unius Confessoris non Pontificis', 'abb': 'Commune unius Abbatis',
            'virg_mart': 'Commune unius Virginis Martyris', 'virg': 'Commune unius Virginis non Martyris', 'mart_fem': 'Commune unius Sanctæ Martyris tantum',
-           'nec': 'Commune unius nec Virginis nec Martyris'}
+           'nec': 'Commune unius nec Virginis nec Martyris', 'bvm': 'Commune in Festis B. Mariæ Virginis'}
 TP_EYE9 = {'apost': 'Commune unius seu plurium Apostolorum Tempore Paschali', 'evang': 'Commune unius Evangelistæ Tempore Paschali',
            'mart_pont': 'Commune unius Martyris Tempore Paschali', 'mart': 'Commune unius Martyris Tempore Paschali', 'mm': 'Commune plurimorum Martyrum Tempore Paschali',
            'conf_pont': 'Commune unius Confessoris Tempore Paschali', 'doct': 'Commune unius Confessoris Tempore Paschali', 'conf': 'Commune unius Confessoris Tempore Paschali',
@@ -2471,6 +2482,7 @@ EYE_BASE9 = {'Commune unius Martyris non Pontificis': 'Commune unius Martyris Po
 EYEPS9 = {'apost': ([[18, 33, 44], [46, 60, 63], [74, 96, 98]], [109, 112, 115, 125, 138]), 'mart_pont': ([[1, 2, 3], [4, 5, 8], [10, 14, 20]], [109, 111, 112, 115, 125]),
           'mm': ([[1, 2, 10], [14, 15, 23], [32, 33, 45]], [109, 112, 115, 125, 139]), 'conf_pont': ([[1, 2, 3], [4, 5, 8], [14, 20, 23]], [109, 111, 112, 115, 125]),
           'virg_mart': ([[8, 18, 23], [44, 45, 86], [95, 96, 97]], [109, 112, 121, 126, 147])}
+EYEPS9['bvm'] = ([[8, 18, 23], [44, 45, 86], [95, 96, 97]], EYEPS9['virg_mart'][1])     # In Festis B. M. V. p. 2*-7* (printed in full); ij. Vesperæ 'Psalmus Dixit Dóminus. cum ceteris de Communi unius Virginis, pag. 96*' (p. 11*)
 for _a, _b in (('evang', 'apost'), ('mart', 'mart_pont'), ('doct', 'conf_pont'), ('conf', 'conf_pont'), ('abb', 'conf_pont'), ('virg', 'virg_mart'), ('nec', 'virg_mart'), ('mart_fem', 'virg_mart')):
     EYEPS9[_a] = EYEPS9[_b]
 # the pieces each Common's not_ok names (COMMONS_EYEPASS.md): they stay 'in præparatione'
@@ -2679,6 +2691,7 @@ def feast9(d, FX):
     for n in fl:
         L_[n] = fl[n]; LH.pop(n, None)        # the feast's own lesson: the Common's heading does not go with it
     if X.get('gospel7'): M['gospel7'] = X['gospel7']; M['homily7'] = X.get('homily7'); LH.pop('7', None)
+    elif (X.get('common') or X.get('ut_in_festo')) and '7' in fl: M.pop('gospel7', None); M.pop('homily7', None)     # a wholly proper Office whose lesson vij is a sermon (All Saints p. 934, its octave day p. 956): no Gospel of the Common
     if not fl and not X.get('ok'):           # the feast prints lessons of its own that are not yet read by eye: never the Common's in their place
         for n in _own_lessons9(title): L_.pop(str(n), None); LH.pop(str(n), None)
     for n in [x for x in no if re.fullmatch(r'lectio \d', x)]: L_.pop(n.split()[1], None)

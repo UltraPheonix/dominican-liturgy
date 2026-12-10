@@ -30,32 +30,6 @@
   "oratio": "Omnipotens sempitérne Deus, qui nos ómnium Sanctórum tuórum mérita sub una tribuísti celebritáte venerári: quæsumus ut desiderátam nobis tuæ propitiatiónis abundántiam, multiplicátis intercessóribus, largiáris. Per Dóminum.",
   "mat.invit": "Regem regum Dóminum veníte adorémus: * Quia ipse est coróna Sanctórum ómnium.",
   "mat.hymn": "Jesu Salvátor sæculi., ut in j. Vesperis.",
-  "mat.npsalms": [
-   [
-    8,
-    18,
-    102
-   ],
-   [
-    91,
-    33,
-    45
-   ],
-   [
-    32,
-    44,
-    83
-   ]
-  ],
-  "mat.nants1": [
-   "Adésto Deus unus omnípotens, Pater et Fílius et Spíritus sanctus.",
-   "Sicut lílium inter spinas, sic amíca mea inter fílias.",
-   "Laudémus Dóminum, quem laudant Angeli, cui Chérubim et Séraphim Sanctus, Sanctus, Sanctus proclámant."
-  ],
-  "mat.nvr1": [
-   "Lætámini in Dómino, et exsultáte justi.",
-   "Et gloriámini omnes recti corde."
-  ],
   "lesson_heads": {
    "1": "(Ex Sermone Rabani, vel Maximi Tarentini.) Lectio j."
   },
@@ -171,23 +145,6 @@
     ]
    ]
   },
-  "mat.nants2": [
-   "Inter natos mulíerum non surréxit major Joánne Baptísta.",
-   "Isti sunt Sancti, qui pro Dei amóre minas hóminum contempsérunt: sancti Mártyres in regno cælórum exsúltant cum Angelis. O quam pretiósa est mors Sanctórum, qui assídue assístunt ante Dóminum, et ab ínvicem non sunt separáti!"
-  ],
-  "mat.nvr2": [
-   "Exsúltent justi in conspéctu Dei.",
-   "Et delecténtur in lætítia."
-  ],
-  "mat.nants3": [
-   "Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris, et vos símiles homínibus exspectántibus dóminum suum quando revertátur a núptiis.",
-   "Símile est regnum cælórum decem virgínibus: quæ accipiéntes lámpades suas exiérunt óbviam sponso, et sponsæ.",
-   "Laudem dícite Deo nostro omnes Sancti ejus: et qui timétis Deum pusílli et magni: quóniam regnávit Dóminus Deus noster omnípotens: gaudeámus, et exsultémus, et demus glóriam ei."
-  ],
-  "mat.nvr3": [
-   "Justi autem in perpétuum vivent.",
-   "Et apud Dóminum est merces eórum."
-  ],
   "not_ok": [],
   "note": "Resp. vij (p. 934): the right edge of the column is damaged on the scan: 'quan•o', 'Vi•i-láte', 'q[ı] a', 'ventúr us' (letters d, g, u partly lost). The text given is what the visible strokes show (quando as in the antiphon Sint lumbi, p. 933); confirmed by the same responsory printed undamaged on the octave day, p. 956 (v2 pdf 1038): 'Vigiláte ergo, quia nescítis qua hora Dóminus vester ventúrus sit.' Resp. iij (p. 929): no * printed between 'dicéntes :' and 'Te decet laus' (a gap only); 'Et honor' printed with a capital E.",
   "al": [
@@ -225,10 +182,7 @@
    "text": "In illo témpore: Videns Jesus turbas, ascéndit in montem, et cum sedísset, accessérunt ad eum discípuli ejus, et apériens os suum docébat eos dicens: Beáti páuperes spíritu."
   },
   "tert": {
-   "cap": [
-    "Apoc. 7.",
-    "Ecce ego Joánnes. ut in Laudibus."
-   ],
+   "cap": "Ecce ego Joánnes. ut in Laudibus.",
    "rb": [
     "Lætámini in Dómino, et exsultáte justi,",
     "Allelúia, allelúia.",
@@ -279,10 +233,7 @@
    "oratio": "Oratio Omnípotens. ut in Laudibus."
   },
   "v2.ant": "Vidi turbam magnam, quam dinumeráre nemo póterat, ex ómnibus géntibus stantes ante thronum.",
-  "v2.cap": [
-   "Apoc. 7.",
-   "Ecce ego. ut in Laudibus."
-  ],
+  "v2.cap": "Ecce ego. ut in Laudibus.",
   "v2.hymn": [
    "Jesu Salvátor sæculi / Redémptis ope súbveni: / Et pia Dei Génitrix / Salútem posce míseris.",
    "Cœtus omnes angélici, / Patriarchárum cúnei, / Et Prophetárum mérita / Nobis precéntur véniam.",
@@ -304,7 +255,56 @@
    "Terce (p. 936): 'Capitulum Ecce ego Joánnes. ut in Laudibus.'; Terce, Sext, None: 'Oratio Omnípotens. ut in Laudibus.'",
    "II Vespers (p. 937): 'Super Psalmos Aña. Vidi turbam magnam ... Psalmus Dixit Dóminus. cum ceteris, ut in Communi plurimorum Martyrum, pag. 62*. Capitulum Ecce ego. ut in Laudibus.'",
    "After the Oratio of II Vespers (p. 937): 'Finita præcedenti Oratione (et facta Memoria Dominicæ, si ea die occurrerit), dicatur: Dóminus vobíscum. ℟. Et cum spíritu tuo. Benedicámus Dómino. ℟. Deo grátias. Et statim (nisi Sabbatum fuerit) inchoentur Vesperæ Defunctorum, quæ dicantur ut in Officio Defunctorum, p. 175*.'"
-  ]
+  ],
+  "mat.nants": [
+   [
+    "Adésto Deus unus omnípotens, Pater et Fílius et Spíritus sanctus.",
+    "Sicut lílium inter spinas, sic amíca mea inter fílias.",
+    "Laudémus Dóminum, quem laudant Angeli, cui Chérubim et Séraphim Sanctus, Sanctus, Sanctus proclámant."
+   ],
+   [
+    "Inter natos mulíerum non surréxit major Joánne Baptísta.",
+    "Estóte fortes in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum, allelúia.",
+    "Isti sunt Sancti, qui pro Dei amóre minas hóminum contempsérunt: sancti Mártyres in regno cælórum exsúltant cum Angelis. O quam pretiósa est mors Sanctórum, qui assídue assístunt ante Dóminum, et ab ínvicem non sunt separáti!"
+   ],
+   [
+    "Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris, et vos símiles homínibus exspectántibus dóminum suum quando revertátur a núptiis.",
+    "Símile est regnum cælórum decem virgínibus: quæ accipiéntes lámpades suas exiérunt óbviam sponso, et sponsæ.",
+    "Laudem dícite Deo nostro omnes Sancti ejus: et qui timétis Deum pusílli et magni: quóniam regnávit Dóminus Deus noster omnípotens: gaudeámus, et exsultémus, et demus glóriam ei."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Lætámini in Dómino, et exsultáte justi.",
+    "Et gloriámini omnes recti corde."
+   ],
+   [
+    "Exsúltent justi in conspéctu Dei.",
+    "Et delecténtur in lætítia."
+   ],
+   [
+    "Justi autem in perpétuum vivent.",
+    "Et apud Dóminum est merces eórum."
+   ]
+  ],
+  "psalms": [
+   [
+    8,
+    18,
+    102
+   ],
+   [
+    91,
+    33,
+    45
+   ],
+   [
+    32,
+    44,
+    83
+   ]
+  ],
+  "common": "mm"
  },
  "Per Octavam Ómnium Sanctórum": {
   "pages": "v2 pdf 1025 R (book p. 943)",
@@ -472,7 +472,8 @@
    "Lætámini in Dómino, et exsultáte justi.",
    "Et gloriámini omnes recti corde."
   ],
-  "note": "Read from the page images v2 pdf 1035 R - 1040 L. The octave day prints its own lessons (Homilies/Sermons) and responsories; nocturn psalms, antiphons and versicles 'ut in Festo'; Lauds and the Hours 'Omnia ut in Festo, pag. 935'. Resp. iij here has its * printed (after 'dicéntes :'), which confirms the division used on the feast."
+  "note": "Read from the page images v2 pdf 1035 R - 1040 L. The octave day prints its own lessons (Homilies/Sermons) and responsories; nocturn psalms, antiphons and versicles 'ut in Festo'; Lauds and the Hours 'Omnia ut in Festo, pag. 935'. Resp. iij here has its * printed (after 'dicéntes :'), which confirms the division used on the feast.",
+  "ut_in_festo": "Festívitas Ómnium Sanctórum"
  },
  "Festívitas Ómnium Sanctórum Ordinis Prædicatórum": {
   "pages": "v2 pdf 1040-1050 (book pp. 958-968)",
@@ -519,32 +520,6 @@
    "After II Vespers (p. 968): '¶ Crastina die, nisi sit impedita, celebretur Anniversarium Fratrum et Sororum defunctorum Ordinis nostri ...' (not read further: it belongs to the Office of the Dead)."
   ],
   "note": "Ruling 12 (obvious misprint corrected): I Vespers antiphon p. 958 prints 'ınopes' (dotless i, no accent: broken type); written 'ínopes'. The antiphons of Lauds serve also the Little Hours ('AD LAUDES ET PER HORAS ANTIPHONÆ', p. 966). Short responsories printed with Allelúia (Totum Duplex, as the rubric of the Commune Apostolorum p. 26* prescribes). Terce/Sext/None print no Oratio (that of Lauds). In the Lauds hymn 'Simúlque' and in resp. j 'Dominicus', 'inclytus' as printed.",
-  "mat.npsalms": [
-   [
-    1,
-    4,
-    8
-   ],
-   [
-    14,
-    15,
-    23
-   ],
-   [
-    31,
-    32,
-    33
-   ]
-  ],
-  "mat.nants1": [
-   "Novit Dóminus viam justórum, qui in lege ejus meditántur die ac nocte.",
-   "Mirificávit Dóminus Sanctos suos, et exaudívit eos clamántes ad se.",
-   "Admirábile est nomen tuum Dómine: quia glória et honóre coronásti Sanctos tuos, et constituísti eos super ópera mánuum tuárum."
-  ],
-  "mat.nvr1": [
-   "Lætámini in Dómino, et exsultáte justi.",
-   "Et gloriámini omnes recti corde."
-  ],
   "lesson_heads": {
    "1": "De libro Ecclesiástici. Lectio j. Cap. 44.",
    "4": "Sermo sancti Joánnis Chrysóstomi. (Serm. de Martyr. quod aut imitandi sunt, aut non laudandi.) Lectio iv.",
@@ -663,24 +638,6 @@
     ]
    ]
   },
-  "mat.nants2": [
-   "Dómine, qui operáti sunt justítiam habitábunt in tabernáculo tuo, et requiéscent in monte sancto tuo.",
-   "Dóminus Sanctis suis notam fecit viam vitæ, et adimplévit eos lætítia cum vultu suo.",
-   "Hæc est generátio quæréntium Dóminum, quæréntium fáciem Dei Jacob."
-  ],
-  "mat.nvr2": [
-   "Exsúltent justi in conspéctu Dei.",
-   "Et delecténtur in lætítia."
-  ],
-  "mat.nants3": [
-   "Lætámini in Dómino, et exsultáte justi, et gloriámini omnes recti corde.",
-   "Sancti dilexérunt misericórdiam et judícium: et Deus elégit eos in hereditátem sibi.",
-   "Timéte Dóminum omnes Sancti ejus: quóniam nihil deest timéntibus eum: ecce óculi Dómini super justos, et aures ejus ad preces eórum."
-  ],
-  "mat.nvr3": [
-   "Justi autem in perpétuum vivent.",
-   "Et apud Dóminum est merces eórum."
-  ],
   "gospel7": "In illo témpore: Dixit Petrus ad Jesum: Ecce nos reliquimus ómnia, et secúti sumus te: quid ergo erit nobis? Et réliqua.",
   "homily7": "Homilía sancti Ambrósii Epíscopi. (In Psal. 118. Serm. 8. post initium.)",
   "al": [
@@ -711,10 +668,7 @@
   ],
   "laud.bened": "Dóminus Deus Israel eréxit cornu salútis nobis in domo Domínici púeri sui: ut serviámus illi in sanctitáte et justítia coram ipso, ómnibus diébus nostris.",
   "tert": {
-   "cap": [
-    "Rom. 8.",
-    "Quos præscívit., ut in Laudibus."
-   ],
+   "cap": "Quos præscívit., ut in Laudibus.",
    "rb": [
     "Lætámini in Dómino, et exsultáte justi,",
     "Allelúia, allelúia.",
@@ -762,16 +716,62 @@
    ]
   },
   "v2.ant": "Domum tuam Dómine decet sanctitúdo, qua in terris mícuit Fratrum multitúdo.",
-  "v2.cap": [
-   "Rom. 8.",
-   "Quos præscívit. ut in j. Vesperis, pag. 958."
-  ],
+  "v2.cap": "Quos præscívit. ut in j. Vesperis, pag. 958.",
   "v2.hymn": "Jesu coróna cælitum., ut in j. Vesperis, pag. 958.",
   "v2.vr": [
    "Oráte pro nobis Sancti et Sanctæ Dei.",
    "Ut digni efficiámur promissiónibus Christi."
   ],
-  "v2.magn": "Sanctos suos magnificávit Dóminus in salutári suo: ecce enim ex hoc beátos illos dicent omnes generatiónes."
+  "v2.magn": "Sanctos suos magnificávit Dóminus in salutári suo: ecce enim ex hoc beátos illos dicent omnes generatiónes.",
+  "mat.nants": [
+   [
+    "Novit Dóminus viam justórum, qui in lege ejus meditántur die ac nocte.",
+    "Mirificávit Dóminus Sanctos suos, et exaudívit eos clamántes ad se.",
+    "Admirábile est nomen tuum Dómine: quia glória et honóre coronásti Sanctos tuos, et constituísti eos super ópera mánuum tuárum."
+   ],
+   [
+    "Dómine, qui operáti sunt justítiam habitábunt in tabernáculo tuo, et requiéscent in monte sancto tuo.",
+    "Dóminus Sanctis suis notam fecit viam vitæ, et adimplévit eos lætítia cum vultu suo.",
+    "Hæc est generátio quæréntium Dóminum, quæréntium fáciem Dei Jacob."
+   ],
+   [
+    "Lætámini in Dómino, et exsultáte justi, et gloriámini omnes recti corde.",
+    "Sancti dilexérunt misericórdiam et judícium: et Deus elégit eos in hereditátem sibi.",
+    "Timéte Dóminum omnes Sancti ejus: quóniam nihil deest timéntibus eum: ecce óculi Dómini super justos, et aures ejus ad preces eórum."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Lætámini in Dómino, et exsultáte justi.",
+    "Et gloriámini omnes recti corde."
+   ],
+   [
+    "Exsúltent justi in conspéctu Dei.",
+    "Et delecténtur in lætítia."
+   ],
+   [
+    "Justi autem in perpétuum vivent.",
+    "Et apud Dóminum est merces eórum."
+   ]
+  ],
+  "psalms": [
+   [
+    1,
+    4,
+    8
+   ],
+   [
+    14,
+    15,
+    23
+   ],
+   [
+    31,
+    32,
+    33
+   ]
+  ],
+  "common": "mm"
  },
  "_commons": {
   "Commune in Festis B. Mariæ Virginis": {
@@ -889,7 +889,7 @@
      "4": "Sermo sancti Joánnis Chrysóstomi. (Apud Metaphrast.) Lectio iv.",
      "5": "Lectio v.",
      "6": "Lectio vj.",
-     "7": "Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 11.",
+     "7": "Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 11. — Homilía venerábilis Bedæ Presbyteri. (Lib. 4. Cap. 49. in Luc. 11.)",
      "8": "Lectio viij.",
      "9": "Lectio ix."
     },
@@ -900,7 +900,6 @@
      "4": "Dei Fílius non dívitem aut locuplétem áliquam féminam sibi Matrem elégit; sed beátam Vírginem illam, cujus ánima virtútibus ornáta erat. Cum enim beáta María supra omnem hóminum natúram castitátem serváret, proptérea Christum Dóminum in ventre concépit. Ad hanc ígitur sanctíssimam Vírginem, et Dei Matrem accurréntes, ejus patrocínii utilitátem assequámur. Itaque quæcúmque estis vírgines, ad Matrem Dómini confúgite. Illa enim pulchérrimam, pretiosíssimam, et incorruptíbilem possessiónem patrocínio suo vobis conservábit.",
      "5": "Magnum revéra miráculum, fratres dilectíssimi, fuit beáta semper Virgo María. Quid namque illa majus, aut illústrius ullo unquam témpore invéntum est, seu aliquándo inveníri póterit? Hæc sola cælum ac terram amplitúdine superávit. Quidnam illa sánctius? Non Prophétæ, non Apóstoli, non Mártyres, non Patriárchæ, non Angeli, non Throni, non Dominatiónes, non Séraphim, non Chérubim: non dénique áliud quídpiam inter creátas res visíbiles aut invisíbiles majus, aut excelléntius inveníri potest. Eadem Ancílla Dei est et Mater: éadem Virgo et Génitrix.",
      "6": "Hæc ejus Mater est, qui a Patre ante omne princípium génitus fuit, quem ángeli et hómines agnóscunt Dóminum rerum ómnium. Visne cognóscere, quanto Virgo hæc præstántior sit cæléstibus Poténtiis? Illæ cum timóre et tremóre assístunt, fáciem velántes suam; hæc humánum genus illi offert, quem génuit. Per hanc et peccatórum véniam conséquimur. Ave ígitur Mater, cælum, puélla, virgo, thronus, Ecclésiæ nostræ decus, glória, et firmaméntum; assídue pro nobis precáre Jesum, Fílium tuum, et Dóminum nostrum, ut per te misericórdiam inveníre in die judícii, et quæ repósita sunt iis, qui díligunt Deum, bona cónsequi possímus, grátia et benignitáte Dómini nostri Jesu Christi: cum quo Patri simul et sancto Spirítui sit glória, honor et impérium, nunc et semper in sæcula sæculórum. Amen.",
-     "7": "Magnæ devotiónis et fídei hæc múlier osténditur, quæ, Scribis et Pharisæis Dóminum tentántibus simul et blasphemántibus, tanta ejus Incarnatiónem præ ómnibus sinceritáte cognóscit, tanta fidúcia confitétur, ut et præséntium prócerum calúmniam, et futurórum confúndat hæreticórum perfídiam. Nam sicut tunc Judæi, sancti Spíritus ópera blasphemándo, verum consubstantialémque Patri Dei Fílium negábant: sic hærétici póstea, negándo Maríam semper Vírginem, sancti Spíritus operánte virtúte, nascitúro cum humánis membris Unigénito Dei carnis suæ matériam ministrásse, verum, consubstantialémque Matri Fílium hóminis fatéri non debére dixérunt.",
      "8": "Sed si caro Verbi Dei secúndum carnem nascéntis a carne Vírginis Matris pronuntiátur extránea, sine causa venter, qui eam portásset, et úbera, quæ lactássent, beatificántur. Dicit enim Apóstolus: Quia misit Deus Fílium suum factum ex mulíere, factum sub lege. Neque audiéndi sunt qui legéndum putant: Natum ex mulíere, factum sub lege, sed Factum ex mulíere: quia concéptus ex útero virgináli, carnem non de níhilo, non aliúnde, sed matérna traxit ex carne. Alióquin nec vere Fílius hóminis dicerétur, qui oríginem non habéret ex hómine.",
      "9": "Et nos ígitur, his contra Eutychen dictis, extollámus vocem cum Ecclésia cathólica, cujus hæc múlier typum gessit: extollámus et mentem de médio turbárum, dicamúsque Salvatóri: Beátus venter qui te portávit, et úbera quæ suxísti. Vere enim beáta parens, quæ, sicut quidam ait, eníxa est puérpera Regem, qui cælum terrámque regit per sæcula."
     },
@@ -1006,7 +1005,7 @@
      ]
     },
     "gospel7": "In illo témpore: Loquénte Jesu ad turbas, extóllens vocem quædam múlier de turba dixit illi: Beátus venter, qui te portávit, et úbera, quæ suxísti. Et réliqua.",
-    "homily7": "Homilía venerábilis Bedæ Presbyteri. (Lib. 4. Cap. 49. in Luc. 11.)"
+    "homily7": "Magnæ devotiónis et fídei hæc múlier osténditur, quæ, Scribis et Pharisæis Dóminum tentántibus simul et blasphemántibus, tanta ejus Incarnatiónem præ ómnibus sinceritáte cognóscit, tanta fidúcia confitétur, ut et præséntium prócerum calúmniam, et futurórum confúndat hæreticórum perfídiam. Nam sicut tunc Judæi, sancti Spíritus ópera blasphemándo, verum consubstantialémque Patri Dei Fílium negábant: sic hærétici póstea, negándo Maríam semper Vírginem, sancti Spíritus operánte virtúte, nascitúro cum humánis membris Unigénito Dei carnis suæ matériam ministrásse, verum, consubstantialémque Matri Fílium hóminis fatéri non debére dixérunt."
    },
    "al": [
     "Ora pro nobis sancta Dei Génitrix.",
@@ -1046,10 +1045,7 @@
     "rubric": "¶ Infra Septuagesimam non dicitur Allelúia. in Responsoriis Horarum."
    },
    "terce": {
-    "cap": [
-     "Eccli. 24.",
-     "Ego quasi vitis., ut in Laudibus."
-    ],
+    "cap": "Ego quasi vitis., ut in Laudibus.",
     "resp": [
      "Sancta Dei Génitrix, Virgo semper María,",
      "Allelúia, allelúia.",
@@ -1100,10 +1096,7 @@
     "ants": [
      "Solémnitas gloriósæ Vírginis Maríæ ex sémine Abrahæ ortæ de tribu Juda, clara ex stirpe David."
     ],
-    "cap": [
-     "Eccli. 24.",
-     "Ego quasi vitis., ut in j. Vesperis."
-    ],
+    "cap": "Ego quasi vitis., ut in j. Vesperis.",
     "hymn": "Ave maris stella., ut in j. Vesperis.",
     "vr": [
      "Ora pro nobis sancta Dei Génitrix.",
@@ -1113,5 +1106,22 @@
    },
    "oratio": "Supplicationem servórum tuórum Deus miserátor exáudi: ut qui in solemnitáte Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem."
   }
+ },
+ "S. Quintíni Mart.": {
+  "pages": "v2 pdf 1007 R (book p. 925)",
+  "oratio": "Adesto Dómine supplicatiónibus nostris: ut qui ex iniquitáte nostra reos nos esse cognóscimus, beáti Quintíni Mártyris tui intercessióne liberémur. Per Dóminum.",
+  "note": "Memoria at Lauds only (rubric p. 925: 'In Laudibus Memoria S. Quintini Martyris.'), printed with the Vigil of All Saints.",
+  "at": [
+   "laud"
+  ]
+ },
+ "S. Theodóri Mart.": {
+  "pages": "v2 pdf 1041 R, 1049 R (book pp. 959, 967)",
+  "oratio": "Deus, qui nos beáti Theodóri Mártyris tui confessióne gloriósa circumdas et prótegis: præsta nobis ex ejus imitatióne profícere, et oratióne fulcíri. Per Dóminum.",
+  "note": "Rubric p. 959: 'In j. Vesperis et Laudibus Memoria S. Theodori Martyris.' (with All Saints of the Order); the antiphon and versicle are not printed (the Common's).",
+  "at": [
+   "v1",
+   "laud"
+  ]
  }
 }
