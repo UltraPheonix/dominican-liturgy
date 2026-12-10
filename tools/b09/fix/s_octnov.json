@@ -2006,5 +2006,44 @@
   ],
   "note": "Read from the page image. Only this rubric is printed for the Vigil.",
   "not_ok": []
+ },
+ "B. Benvenútæ Bojáni Virg. O.P.": {
+  "pages": "v2 pdf 1004-1005 (book pp. 922-923)",
+  "title": "DIE XXIX. OCTOBRIS. B. BENVENUTÆ BOJANI VIRG. ORD. PRÆD. DUPLEX.",
+  "oratio": "Gratiam nobis Dómine pœniténtiæ, oratiónis et humilitátis infúnde: ut beátæ Benvenútæ Vírginis imitatióne possímus et carnem mortificántes spíritu vívere, et cæléstia júgiter cogitántes, nosque despiciéntes, in te solo Deo réquiem et glóriam inveníre. Per Dóminum.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Benvenuta, patre Conrádo Bojáno, a quo in pósteros nobilíssimæ stirpis a Pértica Bojanórum agnómen est propagátum, matre Albertína a Buttínico, Forojúlii Carnórum orta, ab ipsa pene infántia præclára indícia futúræ sanctitátis dedit. Nam ornátum córporis, ludósque, quibus ea ætas delectári solet, fastídiens, e propinquórum conspéctu in remótum viridárii patérni locum, unde liber ad ædem sanctæ Maríæ in altíssimi montis vértice sitam prospéctus erat, se ábdere, ibíque preces ad multas horas prodúcere consuéverat. Quo témpore prostratiónibus flexionibúsque génuum crebris ac laboriósis corpúsculum fatigábat. Páululum ætáte progréssa, sibi cilícium índuit, quod sex ipsis annis, corpus in servitútem redactúra, tulit. Caténa férrea primum, deínde árctius funículo lumbos cinxit: qui, ubi ea adolévit, ita adhæsit cárnibus, ut sine chirúrgi ópera recídi avellíque non posset. Itaque, ne res efferrétur, ad preces se ipsa convértit: utque sibi funículus ante pedes decíderet, divínitus, ut est memóriæ próditum, impetrávit.",
+   "5": "Cum in Tértium sancti Domínici Ordinem cooptáta esset, Deóque virginitátem devovísset suam, ejus, quem sibi patris loco delégerat, imitáta vitam, a vino se atque a cárnibus abstinére, permúltas noctes, eásque potíssimum quæ præcípuis diébus festis antecéderent, meditatióni divinárum rerum precibúsque insístens, pene insómnes dúcere, quietísque aliquántulum captúra, lápide cápiti suppósito, humi cubáre, caténa férrea ter se quaque nocte cædere diutíssime perseverávit. Cui postrémo géneri afflictatiónis, confessário obtémperans, modum aliquándo fecit. Qua vitæ severitáte sic debilitáta víribus est, ut tandem in morbum incíderit sideratiónis. Cumque diffícili uterétur respiratióne, jacéreque proptérea nequíret, atque idcírco sedére perpétuo cogerétur, contráctis ulcéribus, sine máximo dolóris sensu ne léviter quidem attólli póterat. Quem dolórem sic pértulit, ut ejus patiéntiam laudárent omnes, assiduitátem orándi admiraréntur. Quinquénnio fere cum vexáta ádeo pertináci ægritúdine fuísset, recuperándæ (si modo placuísset Deo) salútis causa, voto Bonóniam sese ad sancti Domínici sepúlcrum conferéndi facto, repénte summa astántium admiratióne sanáta est.",
+   "6": "Bononiam profécta, solutóque voto, in pátriam revértit: quodque jámdiu cœperat, postque valetúdinis causa intermíserat, dénuo suscépit institútum vitæ. Quo quidem institúto, austeritátis et labóris pleno, cum ita spirítui subegísset carnem, ut mentem fácile avocáret a sénsibus, atque in una mysteriórum fídei contemplatióne defíxa esse viderétur, multis magnísque aucta divínitus donis fuit. Sed in ea cópia gratiárum a nulla re magis abhórruit quam ab inánis glóriæ cupiditáte. Dénique inédia, vigíliis, defatigatióne córporis diutúrna afflícta, cum petiísset dissólvi, et esse cum Christo, sacris Ecclésiæ suscéptis, tértio Kaléndas Novémbris, anno millésimo ducentésimo nonagésimo secúndo læta decéssit. Quod ut est divulgátum, magno número cives, rati novam se in cælis apud Deum patrónam nactos, in ejus ædes primum, tum in ecclésiam Fratrum Prædicatórum Forojuliénsium, quo illíus corpus illátum est, miraculísque, ut fertur, illustrári cœpit, veneratiónis erga illam suæ cultúsque declarándi causa confluxérunt. Quem cultum nunquam intermíssum Clemens Décimus tértius Póntifex Máximus ex sacræ Rítuum Congregatiónis consúlto probávit, Ordiníque Prædicatórum univérso de beáta Benvenúta Vírgine recitándi Offícii Missæque celebrándæ potestátem fecit."
+  },
+  "note": "Read from the page images. The oratio ends 'Per.'. Rubrics: 'IN I. NOCTURNO. Lectiones De virgínibus. de Communi unius Virginis non Martyris, pag. 98*.'; 'IN III. NOCTURNO. Homilia in Evangelium Símile erit regnum cælórum decem virgínibus. de Communi unius Virginis non Martyris, pag. 100*.' As printed: 'Gratiam', 'Benvenuta', 'Cum', 'Bononiam' small capitals.",
+  "not_ok": []
+ },
+ "10-31|Vigília": {
+  "pages": "v2 pdf 1007 (book p. 925)",
+  "title": "DIE XXXI. OCTOBRIS. IN VIGILIA OMNIUM SANCTORUM.",
+  "rubrics": [
+   "Homilia in Evangelium Descéndens Jesus de monte., ut in Communi plurimorum Martyrum, pag. 65*."
+  ],
+  "comm": [
+   {
+    "title": "In Laudibus Memoria S. Quintini Martyris.",
+    "oratio": "Adesto Dómine supplicatiónibus nostris: ut qui ex iniquitáte nostra reos nos esse cognóscimus, beáti Quintíni Mártyris tui intercessióne liberémur. Per Dóminum."
+   }
+  ],
+  "note": "Read from the page image. Only the rubric for the homily and the memoria of S. Quintinus are printed. 'Adesto' small capitals. The memoria is also entered under 'S. Quintíni Mart.'.",
+  "not_ok": []
+ },
+ "S. Quintíni Mart.": {
+  "pages": "v2 pdf 1007 (book p. 925)",
+  "title": "In Laudibus Memoria S. Quintini Martyris.",
+  "oratio": "Adesto Dómine supplicatiónibus nostris: ut qui ex iniquitáte nostra reos nos esse cognóscimus, beáti Quintíni Mártyris tui intercessióne liberémur. Per Dóminum.",
+  "note": "Read from the page image. Printed after the Vigil of All Saints (31 Oct): memoria in Laudibus only; only the oratio is printed (ends 'Per.'), antiphon and versicle de Communi. 'Adesto' small capitals.",
+  "not_ok": []
  }
 }
