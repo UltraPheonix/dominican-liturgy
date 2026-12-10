@@ -44,6 +44,7 @@
     state.lang = 'both';
     state.priest = localStorage.getItem('officePriest') === '1';
     state.alone = localStorage.getItem('officeAlone') === '1';
+    state.full = localStorage.getItem('rubrics') === 'full';   // shared with the Mass page (js/app.js rubPref)
     state.chant = localStorage.getItem('officeChant') === '1';
     state.rite = localStorage.getItem('officeRite') === '1909' && !(document.querySelector('#rite option[value="1909"]') || {}).disabled ? '1909' : '1954';
     BASE = BASES[state.rite];
@@ -764,6 +765,8 @@
     if (pr) pr.checked = state.priest;
     var al = $('#alone');
     if (al) al.checked = state.alone;
+    var fr = $('#fullrub');
+    if (fr) fr.checked = state.full;
     if ($('#aloneSw')) $('#aloneSw').hidden = state.rite !== '1909';
     var ch = $('#chant');
     if (ch) ch.checked = state.chant;
@@ -809,6 +812,12 @@
       draw();
     });
     // the 1909 Office said alone (extra Chorum, "Quando autem frater solus dicit …"): js/office.js roleOk, flags c / a
+    var fr = $('#fullrub');
+    if (fr) fr.addEventListener('change', function () {
+      state.full = this.checked;
+      try { localStorage.setItem('rubrics', state.full ? 'full' : ''); } catch (er) {}
+      draw();
+    });
     var al = $('#alone');
     if (al) al.addEventListener('change', function () {
       state.alone = this.checked;

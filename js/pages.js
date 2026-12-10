@@ -256,7 +256,7 @@
     var sheet = settingsSheet(), bar = d.querySelector('.daybar');
     if (!sheet || !bar) return;
     d.body.classList.add('pg-office');
-    var chant = d.getElementById('chant'), priest = d.getElementById('priest'), riteSel = d.getElementById('rite'), alone = d.getElementById('alone');
+    var chant = d.getElementById('chant'), priest = d.getElementById('priest'), riteSel = d.getElementById('rite'), alone = d.getElementById('alone'), fullrub = d.getElementById('fullrub');
     function chipText() { var r = riteSel && riteSel.value === '1909' ? '1909' : '1954'; return 'Office ' + r + (chant && chant.checked ? ' · Chant' : ''); }
     var chip = chipFor(bar, chipText());
     [chant, riteSel].forEach(function (x) { if (x) x.addEventListener('change', function () { chip.querySelector('.tm-l').textContent = chipText(); }); });
@@ -284,20 +284,23 @@
     // the 1909 Office: in choir or alone (js/office.js state.alone, the Breviary's "frater solus" / "extra Chorum" forms)
     var oWhere = sentPick('Where', [['0', 'in choir'], ['1', 'alone']], function (v) { if (alone && alone.checked !== (v === '1')) alone.click(); });
     var wWhere = el('span', {}, [oWhere, ', ']);
-    var oSent = el('section', {class: 'grp grp-sent'}, [el('p', {class: 'sentence'}, ['I pray the ', oBrev, ' Office, ', wWhere, oPriest, ', reading ', oLang, ', ', oChant, ' the chant.']),
+    // Full rubrics (localStorage 'rubrics', shared with the Mass page): the choir ceremonies of the Cæremoniale O.P. 1869 in the 1909 Office
+    var oRub = sentPick('Rubrics', [['', 'basic'], ['full', 'full']], function (v) { if (fullrub && fullrub.checked !== (v === 'full')) fullrub.click(); });
+    var wRub = el('span', {}, [', with ', oRub, ' rubrics']);
+    var oSent = el('section', {class: 'grp grp-sent'}, [el('p', {class: 'sentence'}, ['I pray the ', oBrev, ' Office, ', wWhere, oPriest, ', reading ', oLang, ', ', oChant, ' the chant', wRub, '.']),
       el('p', {class: 'sh-hint', text: '1954: the Breviary and Antiphonary in force before 1955. 1909: Master Cormier’s Breviary, the old Dominican psalter.'})]);
     function syncOSent() {
       oBrev.value = riteSel ? riteSel.value : '1954'; oLang.value = segVal(segLang, 'tap');
       oChant.value = chant && chant.checked ? '1' : '0'; oPriest.value = priest && priest.checked ? '1' : '0';
       var r09 = riteSel && riteSel.value === '1909', al = !!(alone && alone.checked);
-      wWhere.hidden = !r09; oWhere.value = al ? '1' : '0';
+      wWhere.hidden = !r09; oWhere.value = al ? '1' : '0'; wRub.hidden = !r09; oRub.value = fullrub && fullrub.checked ? 'full' : '';
       var pt = !r09 ? ['alone or in choir', 'with a priest presiding'] : al ? ['not a priest or deacon', 'being a priest or deacon'] : ['no priest or deacon presiding', 'a priest or deacon presiding'];
       oPriest.options[0].text = pt[0]; oPriest.options[1].text = pt[1];
-      if (!sheet.hidden) [oBrev, oWhere, oPriest, oLang, oChant].forEach(fit);
+      if (!sheet.hidden) [oBrev, oWhere, oPriest, oLang, oChant, oRub].forEach(fit);
     }
     var body = el('div', {class: 'tm-body'}, [
       oSent,
-      el('div', {hidden: ''}, [brevSeg, segLang, chant && (chant.closest('label') || chant), priest && (priest.closest('label') || priest), alone && (alone.closest('label') || alone)].filter(Boolean)),
+      el('div', {hidden: ''}, [brevSeg, segLang, chant && (chant.closest('label') || chant), priest && (priest.closest('label') || priest), alone && (alone.closest('label') || alone), fullrub && (fullrub.closest('label') || fullrub)].filter(Boolean)),
       group('More', [
         row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])
     ].filter(Boolean));
