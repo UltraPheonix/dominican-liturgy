@@ -939,6 +939,8 @@ def feast_common(d, t):
     if re.sub(r'\s*\(translatum\)', '', t) in MOVT9: return None      # the movable feasts print their own Office (not yet read): no Common in its place
     m = re.match(r'(?:Dies )?Octava (.+)$', t)
     if m:
+        uf = (PFIX.get(t) or {}).get('ut_in_festo') if isinstance(PFIX.get(t), dict) else None
+        if uf: return common_of(uf)     # an octave day read by eye 'ut in Festo' (fix/s_proper.json): its feast's Common (Octava Assumptionis, vol. 2 p. 715)
         key = nb(m.group(1))[:12]
         for back in range(7, 9):
             for c in CAL.get((d - datetime.timedelta(days=back)).strftime('%m-%d'), []):
