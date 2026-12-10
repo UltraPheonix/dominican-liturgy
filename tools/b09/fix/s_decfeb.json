@@ -663,5 +663,29 @@
   ],
   "note": "Read from the page images. Memoria in I Vespers and Lauds; at Lauds 'Oratio Adésto Dómine., ut supra.' The oratio ends 'Per.'. 'Adesto' small capitals; 'Martyr' unaccented. Also printed on pdf 957: 'In utrisque Vesperis et Laudibus Memoria de Octava die S. Raymundi de Pennafort ... ut infra sub titulo Eadem die xxx. Januarii. notatum est, pag. 872.' (that octave memoria is in b03.json).",
   "not_ok": []
+ },
+ "SS. Vedásti et Amándi Confessórum": {
+  "pages": "v1 pdf 976-977 (book pp. 890-891)",
+  "title": "Memoria SS. Vedasti et Amandi Episcoporum et Confessorum (in the Office of S. Dorothy, 6 Feb).",
+  "v1.ant": "Fulgébunt justi, et tamquam scintíllæ in arundinéto discúrrent: judicábunt natiónes, et regnábunt in ætérnum.",
+  "v1.vr": [
+   "Lætámini in Dómino et exsultáte justi.",
+   "Et gloriámini omnes recti corde."
+  ],
+  "oratio": "Deus, qui nos sanctórum Confessórum tuórum Vedásti et Amándi confessiónibus gloriósis circumdas et prótegis: da nobis eórum imitatióne profícere, et intercessióne gaudére. Per Dóminum.",
+  "laud.ant": "Sint lumbi vestri præcíncti, et lucérnæ ardéntes in mánibus vestris: et vos símiles homínibus exspectántibus dóminum suum, quando revertátur a núptiis.",
+  "laud.vr": [
+   "Mirábilis Deus.",
+   "In Sanctis suis."
+  ],
+  "note": "Read from the page images. 'In j. Vesperis Memoria SS. Vedasti et Amandi Episcoporum et Confessorum:' (pdf 976-977) and 'IN LAUDIBUS. Memoria SS. Vedasti et Amandi:' (pdf 977); the oratio is printed in full both times (ends 'Per.'). The antiphons and versicles are those printed for these two saints (ruling 10: plural pieces as printed). 'Deus' small capitals.",
+  "not_ok": []
+ },
+ "S. Apollóniæ Virg. et Mart.": {
+  "pages": "v1 pdf 981 (book p. 895)",
+  "title": "In j. Vesperis et Laudibus Memoria S. Apolloniæ Virginis et Martyris.",
+  "oratio": "Deus, qui nos ánnua beátæ Apollóniæ Vírginis et Mártyris tuæ solemnitáte lætíficas: da ut quam venerámur offício, étiam piæ conversatiónis sequámur exémplo. Per Dóminum.",
+  "note": "Read from the page image. Printed in the Office of B. Bernard Scammacca (9 Feb); memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Deus' small capitals; 'Martyris' (title) unaccented.",
+  "not_ok": []
  }
 }
