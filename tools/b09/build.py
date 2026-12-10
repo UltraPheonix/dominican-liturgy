@@ -2691,7 +2691,7 @@ def feast9(d, FX):
     for n in fl:
         L_[n] = fl[n]; LH.pop(n, None)        # the feast's own lesson: the Common's heading does not go with it
     if X.get('gospel7'): M['gospel7'] = X['gospel7']; M['homily7'] = X.get('homily7'); LH.pop('7', None)
-    elif (X.get('common') or X.get('ut_in_festo')) and '7' in fl: M.pop('gospel7', None); M.pop('homily7', None)     # a wholly proper Office whose lesson vij is a sermon (All Saints p. 934, its octave day p. 956): no Gospel of the Common
+    elif (X.get('common') or X.get('ut_in_festo')) and ('7' in fl or 'lectio 7' in no): M.pop('gospel7', None); M.pop('homily7', None)     # or not printed ('Homilia Dominicæ', octave day of St Dominic p. 684)     # a wholly proper Office whose lesson vij is a sermon (All Saints p. 934, its octave day p. 956): no Gospel of the Common
     if not fl and not X.get('ok'):           # the feast prints lessons of its own that are not yet read by eye: never the Common's in their place
         for n in _own_lessons9(title): L_.pop(str(n), None); LH.pop(str(n), None)
     for n in [x for x in no if re.fullmatch(r'lectio \d', x)]: L_.pop(n.split()[1], None)

@@ -1428,7 +1428,7 @@
   "v2.magn": "O Lumen Ecclésiæ, Doctor veritátis, Rosa patiéntiæ, Ebur castitátis, aquam sapiéntiæ propinásti gratis: Prædicátor grátiæ nos junge beátis."
  },
  "Per Octavam S. P. N. Domínici": {
-  "pages": "v2 pdf 737 R (book p. 655)",
+  "pages": "v2 pdf 737 R - 738 L (book pp. 655-656)",
   "title": "Per Octavam S. P. Dominici.",
   "laud.bened": "Benedíctus Redémptor ómnium, qui salúti próvidens hóminum mundo dedit sanctum Domínicum.",
   "laud.vr": [
@@ -1437,8 +1437,155 @@
   ],
   "oratio": "Deus, qui Ecclésiam tuam beáti Domínici Confessóris tui, Patris nostri, illumináre dignátus es méritis et doctrínis: concéde ut ejus intercessióne temporálibus non destituátur auxíliis, et spirituálibus semper profíciat increméntis. Per Dóminum.",
   "rubrics": [
-   "'Ad Memoriam in Laudibus Aña. Benedíctus Redémptor ómnium ... ℣. Justus germinábit sicut lílium. ℟. Et florébit in ætérnum ante Dóminum. (Si de aliquo Confessore fiat Officium, ad Memoriam de Octava S. P. Dominici in Laudibus dicatur ℣. Justus ut palma florébit in domo Dómini. ℟. Sicut cedrus Líbani multiplicábitur.) Oratio. Deus, qui Ecclésiam tuam ...' (p. 655)"
+   "'Ad Memoriam in Laudibus Aña. Benedíctus Redémptor ómnium ... ℣. Justus germinábit sicut lílium. ℟. Et florébit in ætérnum ante Dóminum. (Si de aliquo Confessore fiat Officium, ad Memoriam de Octava S. P. Dominici in Laudibus dicatur ℣. Justus ut palma florébit in domo Dómini. ℟. Sicut cedrus Líbani multiplicábitur.) Oratio. Deus, qui Ecclésiam tuam ...' (p. 655)",
+   "'Ad Memoriam in Vesperis Aña. Magne Pater sancte Domínice ... ℣. Ora pro nobis beáte Pater Domínice. ℟. Ut digni efficiámur promissiónibus Christi. Oratio Deus, qui Ecclésiam tuam., ut supra.' (p. 656)"
   ],
-  "note": "Memoria of the octave of St Dominic at Lauds; the Vespers memoria is on the following page (not yet read)."
+  "note": "Memoria of the octave of St Dominic at Lauds and Vespers (pp. 655-656).",
+  "v2.magn": "Magne Pater sancte Domínice mortis hora nos tecum súscipe, et hic semper nos pie réspice.",
+  "v2.vr": [
+   "Ora pro nobis beáte Pater Domínice.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ]
+ },
+ "Octava S. P. N. Domínici": {
+  "pages": "v2 pdf 764 R - 766 (book pp. 682-684)",
+  "title": "Die XI. Augusti. In Octava S. P. N. Dominici. Solemne.",
+  "ut_in_festo": "S. P. N. Domínici Conf.",
+  "lesson_heads": {
+   "4": "(Ex Theod. S. Anton. et aliis.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Cum sanctíssimi Patris Domínici ópera, ubíque terrárum monastéria jam ædificaréntur, innumerabilésque hómines religiósam ac piam vitam instituérent, Ordóque Prædicatórum mirífice propagarétur: áffuit tandem exoptatíssimum sibi tempus, quo Vir Dei tantórum labórum præmia perceptúrus migráret in cælum. Imminéntem ígitur tránsitum divína revelatióne cognóvit. Oránti enim et amóre divinórum ardéntius æstuánti ástitit pulchérrimus júvenis, humána spécie major, his eum verbis allocútus: Veni dilécte, et in vera gáudia ingrédere.",
+   "6": "Cum autem vidéret suprémum sibi vitæ diem jam adésse, accérsiit ad se novítios, et vivis ac ferventíssimis verbis eos ad amórem Dei et vitæ monásticæ observántiam est hortátus. Et quamvis tam afflícta esset valetúdine, nóluit in léctulo, sed super saccum cubáre. Dein accítis duódecim ex senióribus et præstantióribus Frátribus, Prióri convéntus Bononiénsis generáliter ómnia peccáta conféssus est, exomologesíque sacro ritu perácta, illis astántibus dixit: En, Fratres caríssimi, in hanc usque horam illibáta mihi virgínitas singulári Dei múnere cónstitit: quam si vos étiam persáncte colueritis, et vitæ mundítia et odóre claræ famæ mirum in modum in pópulis promovebímini.",
+   "5": "Quo núntio summópere lætátus, certíssimam concépit de sua salúte fidúciam. Sub finem ígitur mensis Júlii, æstu et labóre itíneris conféctus, Bonóniam venit. Et cum vix præ lassitúdine membra subsísterent, incredíbili tamen devotiónis ardóre succénsus, in ecclésia totam noctem orans de more consúmpsit, ac matutínis étiam précibus cum Frátribus intérfuit. Quibus finítis, gravi cápitis dolóre afféctus, in febrem íncidit, ex qua procul dúbio se moritúrum intelléxit. Rara fuit ejus in extrémo morbo patiéntia: nam fébribus exústus, semper vultu hílari ac jucúndo erat."
+  },
+  "rubrics": [
+   "Matins (p. 682): 'Invitatorium et Hymnus ut in Festo, pag. 647. ¶ In tribus Nocturnis, Psalmi, Antiphonæ et Versiculi ut in Festo, pag. 647 et sequentibus; cetera ut infra.'",
+   "I Nocturn (p. 682): 'Tres Lectiones de Scriptura currente (vel, si Dominica fuerit, de Apostolo) cum Responsoriis hic positis.' (RR. j-iij printed: the same as on the feast).",
+   "III Nocturn (p. 684): 'Homilia Dominicæ cum sequentibus Responsoriis:' (RR. vij-ix printed).",
+   "Lauds, Hours, II Vespers (p. 684): 'Omnia ut in Festo, pag. 654. servato modo Octavæ diei Solemnis.'",
+   "Lauds (p. 684): 'In Laudibus, post Memoriam S. Laurentii, Memoria S. Tiburtii Martyris.'"
+  ],
+  "not_ok": [
+   "lectio 1",
+   "lectio 2",
+   "lectio 3",
+   "lectio 7",
+   "lectio 8",
+   "lectio 9"
+  ],
+  "note": "RR. j-ix printed on pp. 682-684 (the same as on the feast; given here as printed on these pages). not_ok: lessons j-iij are of the Scripture running that day ('Tres Lectiones de Scriptura currente (vel, si Dominica fuerit, de Apostolo)') and lessons vij-ix are 'Homilia Dominicæ' (the homily of the preceding Sunday): neither is printed here, and which Sunday's homily is read is for the Ordo to decide (ruling 13): they stay in preparation.",
+  "resp": {
+   "1": [
+    "Mundum vocans ad Agni núptias, hora cenæ paterfamílias servum mittit,",
+    "Promíttens várias vitæ delícias.",
+    [
+     "Ad hoc convívium tam permagníficum, elégit núntium sanctum Domínicum."
+    ],
+    [
+     "Promíttens várias vitæ delícias.",
+     false
+    ]
+   ],
+   "2": [
+    "Datum mundo pro mundi glória, mira Christi præsígnat grátia:",
+    "Cujus ortum præcúrrunt núntia veri præságia.",
+    [
+     "Stella micans in fronte párvuli novum jubar præmónstrat sæculi."
+    ],
+    [
+     "Cujus ortum.",
+     false
+    ]
+   ],
+   "3": [
+    "Verbum vitæ dum palam prómitur, surgunt hostes, liber conscríbitur, favent omnes:",
+    "Sic error víncitur, Fides extóllitur.",
+    [
+     "Ter in flammas libéllus tráditus ter exívit illæsus pénitus."
+    ],
+    [
+     "Sic error víncitur.",
+     "Fides extóllitur."
+    ]
+   ],
+   "4": [
+    "Paupertátis ascéndens cúlmina, clamat mundi detéstans crímina, frangit hostes, et fugat ágmina:",
+    "Nulla Sanctum frangunt discrímina.",
+    [
+     "Nocte cæli perlústrans límina, die terris dat verbi sémina."
+    ],
+    [
+     "Nulla Sanctum frangunt discrímina.",
+     false
+    ]
+   ],
+   "5": [
+    "Panis oblátus cælitus Fratrum supplet inópiam:",
+    "Vitæque natus rédditus matris pellit tristítiam.",
+    [
+     "Signo Crucis obédit plúvia, lingua verba transfórmat vária."
+    ],
+    [
+     "Vitæque natus rédditus.",
+     false
+    ]
+   ],
+   "6": [
+    "Granum excússum pálea, nexu solúto lúteo, de paupertátis área cæli locátur hórreo:",
+    "Cum mercéde virgínea Doctórum fulgens cúneo.",
+    [
+     "Flos in florum virens aréola, bina gaudet sortis auréola."
+    ],
+    [
+     "Cum mercéde virgínea.",
+     "Doctórum fulgens cúneo."
+    ]
+   ],
+   "7": [
+    "Felix vitis, de cujus súrculo tantum germen redúndat sæculo,",
+    "Cæli vinum propínans pópulo vitáli póculo.",
+    [
+     "Ex ubertáte pálmitum mundi jam cinxit ámbitum."
+    ],
+    [
+     "Cæli vinum.",
+     false
+    ]
+   ],
+   "8": [
+    "Ascendénti de valle lúbrici mundi chori plaudunt angélici.",
+    "Jesu bone, prece Domínici, tibi præsta nos gratos éffici.",
+    [
+     "Per quem multos a morte súscitas, pœnas nobis reláxa débitas."
+    ],
+    [
+     "Jesu bone, prece Domínici.",
+     false
+    ]
+   ],
+   "9": [
+    "O spem miram, quam dedísti mortis hora te fléntibus, dum post mortem promisísti te profutúrum frátribus!",
+    "Imple Pater quod dixísti, nos tuis juvans précibus.",
+    [
+     "Qui tot signis claruísti in ægrórum corpóribus, nobis opem ferens Christi, ægris medére móribus."
+    ],
+    [
+     "Imple Pater.",
+     "Imple Pater."
+    ]
+   ]
+  }
+ },
+ "S. Tibúrtii Mart.": {
+  "pages": "v2 pdf 766 R (book p. 684)",
+  "laud.bened": "Qui vult veníre post me ábneget semetípsum, et tollat crucem suam, et sequátur me.",
+  "laud.vr": [
+   "Magna est glória ejus in salutári tuo.",
+   "Glóriam et magnum decórem impónes super eum."
+  ],
+  "note": "Rubric p. 684: 'In Laudibus, post Memoriam S. Laurentii, Memoria S. Tiburtii Martyris.' (on the octave day of St Dominic). The Oratio Beati Tibúrtii is already in fix/h01.json (same text; there written 'Beáti')."
  }
 }
