@@ -1451,5 +1451,140 @@
   "v2.magn": "Sapiéntiam ejus enarrábunt gentes, et laudem ejus enuntiábit ecclésia.",
   "note": "Read from the page images v2 pdf 968 L - 974 R. Rubrics (verbatim): I Vespers 'Super Psalmos Aña. Zelo zeláta sum … Psalmus Laudáte púeri. cum ceteris, pag. 145*.' (so printed, with an asterisk); Matins 'Hymnus Regis supérni núntia., ut in j. Vesperis.'; I Nocturn after the first antiphon 'Psalmi de Communi unius Virginis, pag. 88*. et sequentibus.'; Lauds 'AD LAUDES ET PER HORAS ANTIPHONÆ.', first antiphon followed by 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'; II Vespers in v2.rubric. The oratio is printed at I Vespers and Lauds (ends 'Per.'). Printed as on the page: the short responsories of Terce, Sext and None carry 'Allelúia, allelúia' (kept as printed); R. vj verse 'verbum bonum, dico ego ópera mea Regi.' (I Vespers resp: 'verbum bonum: dico … regi.'); lesson j 'regnis, et sédibus' (comma; the chapter has 'regnis et sédibus'); lesson v 'igníto', 'víderit'; Ante Laudes 'beáta Terésia'; first words in small capitals written unaccented ('Optavi', 'Regis', 'Sed', 'O caritatis', 'Sit', 'Omnium', 'Neminem', 'Teresia', 'Angelicis', 'Cum', 'Aperitur', 'Parvulus', 'Pulcherrimus', 'Hæc', 'Sponsíque', 'Te', 'Exaudi', 'Super', 'Venerunt').",
   "not_ok": []
+ },
+ "S. Lucæ Evangelístæ": {
+  "pages": "v2 pdf 974-977 (book pp. 892-895)",
+  "title": "DIE XVIII. OCTOBRIS. S. LUCÆ EVANGELISTÆ. TOTUM DUPLEX.",
+  "rubrics": [
+   "Omnia de Communi unius Evangelistæ, pag. 36*. præter hic posita."
+  ],
+  "oratio": "Intervéniat pro nobis, quæsumus Dómine, sanctus tuus Lucas Evangelísta, qui Crucis mortificatiónem júgiter in suo córpore pro tui nóminis amóre portávit. Per Dóminum.",
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. Incipit liber Ezechiélis Prophétæ. Lectio j. Cap. 1.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. (Ex S. Hieron. de Script. eccl. et ex aliis antiquis Patribus.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 1.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "lessons": {
+   "1": "Et factum est in trigésimo anno, in quarto, in quinta mensis, cum essem in médio captivórum juxta flúvium Chobar, apérti sunt cæli, et vidi visiónes Dei. In quinta mensis, ipse est annus quintus transmigratiónis regis Jóachim, factum est verbum Dómini ad Ezechiélem fílium Buzi sacerdótem in terra Chaldæórum, secus flumen Chobar: et facta est super eum ibi manus Dómini. Et vidi, et ecce ventus túrbinis veniébat ab Aquilóne: et nubes magna, et ignis invólvens, et splendor in circúitu ejus: et de médio ejus quasi spécies eléctri, id est de médio ignis.",
+   "2": "Et in médio ejus similitúdo quátuor animálium: et hic aspéctus eórum, similitúdo hóminis in eis. Quátuor fácies uni, et quátuor pennæ uni. Pedes eórum pedes recti, et planta pedis eórum, quasi planta pedis vítuli, et scintíllæ quasi aspéctus æris candéntis. Et manus hóminis sub pennis eórum in quátuor pártibus: et fácies, et pennas per quátuor partes habébant. Junctæque erant pennæ eórum altérius ad álterum.",
+   "3": "Non revertebántur, cum incéderent: sed unumquódque ante fáciem suam gradiebátur. Similitúdo autem vultus eórum: fácies hóminis, et fácies leónis a dextris ipsórum quátuor: fácies autem bovis a sinístris ipsórum quátuor, et fácies áquilæ désuper ipsórum quátuor. Fácies eórum, et pennæ eórum exténtæ désuper: duæ pennæ singulórum jungebántur, et duæ tegébant córpora eórum: et unumquódque eórum coram fácie sua ambulábat.",
+   "4": "Lucas médicus Antiochénus, ut ejus scripta índicant, Græci sermónis non ignárus, fuit discípulus ac sectátor Apóstoli Pauli, et peregrinatiónum ejus comes. Scripsit Evangélium, de quo idem Paulus, Mísimus, inquit, cum illo fratrem, cujus laus est in Evangélio per omnes Ecclésias. Nam de ipso Paulum intellexísse pleríque sanctórum Patrum affírmant. In Acháiæ Bœotiæque pártibus Evangélium conscripsísse sanctus Hierónymus refert.",
+   "5": "Aliud quoque édidit volúmen egrégium, quod Acta Apostolórum prænotátur: cujus história usque ad biénnium Romæ commorántis Pauli pervénit, id est usque ad quartum Nerónis annum. Ex quo intellígimus in eádem Urbe librum esse compósitum. Evangélium quidem, sicut ab Apóstolis audíerat, scripsit: quod in princípio sui volúminis apérte declárat. Acta vero Apostolórum, sicut víderat ipse, compósuit.",
+   "6": "Evangelium prædicásse in Dalmátia, Gállia, Itália ac Macedónia sanctus Epiphánius prodit. Insuper arte pingéndi præstántem, Christi ac sacræ Deíparæ Apostolorúmque Petri et Pauli effígies manu, penicíllo, coloribúsque pinxísse permúlti tradidérunt. Vixit octogínta et quátuor annos, uxórem non habens. Spíritu sancto plenus óbiit in Bithynia; et ejus ossa Constantinópolim vigésimo Constántii anno, cum relíquiis Andréæ Apóstoli, transláta sunt de Achaia.",
+   "7": "Dominus et Salvátor noster, fratres caríssimi, binos in prædicatiónem discípulos mittit: quia duo sunt præcépta caritátis, Dei vidélicet amor, et próximi: et minus quam inter duos cáritas habéri non potest. Ecce enim binos ad prædicándum discípulos Dóminus mittit: quátenus hoc nobis tácitus ínnuat, quia qui caritátem erga álterum non habet, prædicatiónis offícium suscípere nullátenus debet.",
+   "8": "Bene autem dícitur quia misit eos ante fáciem suam in omnem civitátem et locum quo erat ipse ventúrus. Prædicatóres enim suos Dóminus séquitur: quia prædicátio prævenit, et tunc ad mentis nostræ habitáculum Dóminus venit, quando verba exhortatiónis præcúrrunt, atque per hæc véritas in mente suscípitur. Hinc namque eísdem prædicatóribus Isaías dicit: Paráte viam Dómini: rectas fácite sémitas Dei nostri.",
+   "9": "Hinc illis Psalmísta ait: Iter fácite ei, qui ascéndit super occásum. Super occásum namque Dóminus ascéndit: quia unde in Passióne occúbuit, inde majórem suam glóriam resurgéndo manifestávit. Super occásum vidélicet ascéndit, quia mortem, quam pértulit, resurgéndo calcávit. Ei ergo, qui ascéndit super occásum, iter fácimus, cum nos ejus glóriam vestris méntibus prædicámus: ut eas et ipse post véniens per amóris sui præséntiam illústret."
+  },
+  "resp": {
+   "1": [
+    "Ecce ego mitto vos sicut oves in médio lupórum, dicit Dóminus:",
+    "Estóte ergo prudéntes sicut serpéntes, et símplices sicut colúmbæ.",
+    [
+     "Tradent enim vos in concíliis, et in synagógis suis flagellábunt vos."
+    ],
+    [
+     "Estóte ergo prudéntes.",
+     false
+    ]
+   ],
+   "2": [
+    "Tóllite jugum meum super vos, dicit Dóminus, et díscite a me quia mitis sum et húmilis corde:",
+    "Jugum enim meum suáve est, et onus meum leve.",
+    [
+     "Et inveniétis réquiem animábus vestris."
+    ],
+    [
+     "Jugum enim meum.",
+     false
+    ]
+   ],
+   "3": [
+    "Dum stetéritis ante reges et præsides, nolíte cogitáre quómodo, aut quid loquámini:",
+    "Dábitur enim vobis in illa hora quid loquámini.",
+    [
+     "Non enim vos estis qui loquímini, sed Spíritus Patris vestri qui lóquitur in vobis."
+    ],
+    [
+     "Dábitur enim vobis.",
+     "Dábitur enim vobis."
+    ]
+   ],
+   "4": [
+    "Vidi conjúnctos viros habéntes spléndidas vestes, et Angelus Dómini locútus est ad me dicens:",
+    "Isti sunt viri sancti facti amíci Dei.",
+    [
+     "Vidi Angelum Dei volántem per médium cæli, voce magna clamántem, et dicéntem."
+    ],
+    [
+     "Isti sunt viri sancti.",
+     false
+    ]
+   ],
+   "5": [
+    "Isti sunt triumphatóres et amíci Dei, qui contemnéntes jussa príncipum meruérunt præmia ætérna:",
+    "Modo coronántur, et accípiunt palmam.",
+    [
+     "Isti sunt qui venérunt ex magna tribulatióne, et lavérunt stolas suas in sánguine Agni."
+    ],
+    [
+     "Modo coronántur.",
+     false
+    ]
+   ],
+   "6": [
+    "Vos estis lux mundi, dicit Dóminus:",
+    "Qui in patiéntia vestra Possidébitis ánimas vestras.",
+    [
+     "Et ego dispóno vobis sicut dispósuit mihi Pater meus regnum, ut edátis et bibátis super mensam meam in regno meo."
+    ],
+    [
+     "Qui in patiéntia vestra.",
+     "Possidébitis ánimas vestras."
+    ]
+   ],
+   "7": [
+    "Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam:",
+    "Quorum doctrína fulget Ecclésia, ut sole luna.",
+    [
+     "In omnem terram exívit sonus eórum, et in fines orbis terræ verba eórum."
+    ],
+    [
+     "Quorum doctrina.",
+     false
+    ]
+   ],
+   "8": [
+    "Qui sunt isti, qui ut nubes volant,",
+    "Et quasi colúmbæ ad fenéstras suas?",
+    [
+     "Candidióres nive, nitidióres lacte, rubicundióres ébore antíquo."
+    ],
+    [
+     "Et quasi colúmbæ ad fenéstras suas.",
+     false
+    ]
+   ],
+   "9": [
+    "Gregem tuum Pastor ætérne non déseras, sed per beátos Apóstolos tuos",
+    "Perpétua defensióne custódias.",
+    [
+     "Prótege Dómine pópulum tuum, et Apostolórum tuórum patrocínio confidéntem"
+    ],
+    [
+     "Perpétua defensióne custódias.",
+     "Perpétua defensióne custódias."
+    ]
+   ]
+  },
+  "gospel7": "In illo témpore: Designávit Dóminus et álios septuagínta duos, et misit illos binos ante fáciem suam in omnem civitátem et locum, quo erat ipse ventúrus. Et réliqua.",
+  "homily7": "Homilía sancti Gregórii Papæ. (Homil. 17. in Evang.)",
+  "note": "Read from the page images v2 pdf 974 R - 977 R. 'Omnia de Communi unius Evangelistæ, pag. 36*. præter hic posita.' The oratio is printed at the head (ends 'Per.'). Proper here: the oratio, the nine lessons, the nine responsories (as printed here; they are the Common's, reprinted). Printed as on the page: lessons j-iij end 'Tu autem…' (printed); lesson head vij 'Cap. 1.' (misprint for Cap. 10; Luc. 10, 1 is the Gospel) kept as printed; R. vij short repeat '— Quorum doctrina.' (unaccented, as printed); R. ix verse ends 'confidéntem' with no stop before the repeat; lesson vj 'Bithynia', 'Achaia' unaccented; 'Et', 'Non', 'Lucas', 'Aliud', 'Evangelium', 'Dominus', 'Bene', 'Hinc', 'Interveniat' small capitals.",
+  "not_ok": []
  }
 }
