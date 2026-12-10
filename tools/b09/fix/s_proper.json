@@ -1587,5 +1587,116 @@
    "Glóriam et magnum decórem impónes super eum."
   ],
   "note": "Rubric p. 684: 'In Laudibus, post Memoriam S. Laurentii, Memoria S. Tiburtii Martyris.' (on the octave day of St Dominic). The Oratio Beati Tibúrtii is already in fix/h01.json (same text; there written 'Beáti')."
+ },
+ "Transfigurátio Dómini": {
+  "pages": "v2 pdf 739-751 (book pp. 657-669)",
+  "title": "Die VI. Augusti. In Transfiguratione Domini. Totum Duplex.",
+  "v1.ant": "Assúmpsit Jesus Petrum, et Jacóbum, et Joánnem fratrem ejus, et addúxit eos in montem excélsum seórsum: et transfigurátus est ante eos.",
+  "v1.cap": [
+   "Philipp. 3.",
+   "Salvatorem exspectámus Dóminum nostrum Jesum Christum: qui reformábit corpus humilitátis nostræ configurátum córpori claritátis suæ."
+  ],
+  "v1.resp": [
+   "Dum oráret Jesus, facta est spécies vultus ejus áltera, et vestítus ejus albus refúlgens: et duo viri loquebántur cum illo",
+   "Móyses et Elías visi In majestáte.",
+   "Dicébant autem excéssum ejus, quem completúrus erat in Jerúsalem.",
+   "Móyses.",
+   "In majestáte."
+  ],
+  "v1.hymn": [
+   "Quicumque Christum quæritis, / Vultus in altum tóllite: / Illic licébit vísere / Signum perénnis glóriæ.",
+   "Illustre quiddam cérnimus, / Quod nésciat finem pati, / Sublíme, celsum, intérminum, / Antíquius cælo et chao.",
+   "Hic ille Rex est Géntium, / Plebísque Rex Judáicæ, / Promíssus Abrahæ patri / Ejúsque in ævum sémini.",
+   "Hunc, et Prophétis téstibus, / Iisdémque signatóribus, / Testátor et Pater jubet / Audíre nos et crédere.",
+   "Gloria tibi Dómine, / Qui apparuísti hódie, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+  ],
+  "v1.vr": [
+   "Gloriósus apparuísti in conspéctu Dómini.",
+   "Proptérea decórem índuit te Dóminus."
+  ],
+  "v1.magn": "Christus Jesus, splendor Patris et figúra substántiæ ejus, portans ómnia verbo virtútis suæ, purgatiónem peccatórum fáciens, in monte excélso gloriósus apparére hódie dignátus est, allelúia.",
+  "oratio": "Deus, qui fídei sacraménta in Unigéniti tui gloriósa Transfiguratióne Patrum testimónio roborásti, et adoptiónem filiórum perféctam, voce delápsa in nube lúcida, mirabíliter præsignásti: concéde propítius ut ipsíus Regis glóriæ nos coherédes effícias, et ejúsdem glóriæ tríbuas esse consórtes. Per eúmdem.",
+  "rubrics": [
+   "I Vespers (p. 656): 'Super Psalmos Aña. Assúmpsit Jesus ... Psalmus Laudáte púeri. cum ceteris, pag. 145.'",
+   "I Vespers (p. 658): memoria of S. Maria ad Nives (Aña. Solémnitas tua ..., ℣. Ora pro nobis ..., Oratio Supplicationem ...).",
+   "Compline (p. 658): 'AD COMPLETORIUM. Ultima Stropha Hymni: Gloria tibi Dómine, Qui apparuísti hódie, Cum Patre et sancto Spíritu, In sempitérna sæcula. Amen.'",
+   "Matins (p. 658): 'Hymnus Quicúmque Christum quæritis., ut in j. Vesperis.'"
+  ],
+  "common": "apost",
+  "psalms": [
+   [
+    8,
+    28,
+    44
+   ]
+  ],
+  "mat.invit": "Summum Regem glóriæ Christum adorémus: * Et pro dono grátiæ ejus jubilémus.",
+  "mat.hymn": "Quicúmque Christum quæritis., ut in j. Vesperis.",
+  "mat.nants": [
+   [
+    "Paulo minus ab Angelis minorátus, glória et honóre coronátus est, et constitútus super ópera mánuum Dei.",
+    "Revelávit Dóminus condénsa: et in templo ejus omnes dicent glóriam.",
+    "Speciósus forma præ fíliis hóminum, diffúsa est grátia in lábiis tuis."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Gloriósus apparuísti in conspéctu Dómini.",
+    "Proptérea decórem índuit te Dóminus."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "De Epístola secúnda beáti Petri Apóstoli. Lectio j. Cap. 1.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij."
+  },
+  "compl": {
+   "hymn_dox": [
+    "Gloria tibi Dómine, / Qui apparuísti hódie, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+   ]
+  },
+  "comm": {
+   "v1": "Ad Memoriam S. Mariæ ad Nives Aña. Solémnitas tua Dei Génitrix Virgo, gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster: qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam. ℣. Ora pro nobis sancta Dei Génitrix. ℟. Ut digni efficiámur promissiónibus Christi. Oratio. Supplicationem servórum tuórum Deus miserátor exáudi: ut qui in Solemnitáte Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem."
+  },
+  "lessons": {
+   "1": "Fratres, magis satágite ut per bona ópera certam vestram vocatiónem, et electiónem faciátis: hæc enim faciéntes, non peccábitis aliquándo. Sic enim abundánter ministrábitur vobis introítus in ætérnum regnum Dómini nostri, et Salvatóris Jesu Christi. Propter quod incípiam vos semper commonére de his: et quidem sciéntes et confirmátos vos in præsénti veritáte. Justum autem árbitror quámdiu sum in hoc tabernáculo, suscitáre vos in commonitióne: certus quod velox est deposítio tabernáculi mei secúndum quod et Dóminus noster Jesus Christus significávit mihi.",
+   "2": "Dabo autem óperam et frequénter habére vos post óbitum meum, ut horum memóriam faciátis. Non enim doctas fábulas secúti notam fécimus vobis Dómini nostri Jesu Christi virtútem, et præséntiam: sed speculatóres facti illíus magnitúdinis. Accípiens enim a Deo Patre honórem, et glóriam, voce delápsa ad eum hujuscémodi a magnífica glória: Hic est Fílius meus diléctus, in quo mihi complácui, ipsum audíte.",
+   "3": "Et hanc vocem nos audívimus de cælo allátam, cum essémus cum ipso in monte sancto. Et habémus firmiórem prophéticum sermónem: cui bene fácitis attendéntes quasi lucérnæ lucénti in caliginóso loco donec dies elucéscat, et lúcifer oriátur in córdibus vestris: hoc primum intelligéntes quod omnis prophetía Scriptúræ própria interpretatióne non fit. Non enim voluntáte humána alláta est aliquándo prophetía: sed Spíritu sancto inspiráti, locúti sunt sancti Dei hómines."
+  },
+  "resp": {
+   "1": [
+    "Surge, illumináre Jerúsalem: quia venit lumen tuum,",
+    "Et glória Dómini super te orta est.",
+    [
+     "Et ambulábunt Gentes in lúmine tuo, et reges in splendóre ortus tui."
+    ],
+    [
+     "Et glória.",
+     false
+    ]
+   ],
+   "2": [
+    "In splendénti nube Spíritus sanctus visus est, patérna vox audíta est:",
+    "Hic est Fílius meus diléctus, in quo mihi bene complácui: ipsum audíte.",
+    [
+     "Appáruit nubes obúmbrans, et vox Patris intónuit."
+    ],
+    [
+     "Hic est Fílius meus diléctus.",
+     false
+    ]
+   ],
+   "3": [
+    "Vidéte qualem caritátem dedit nobis Deus Pater,",
+    "Ut fílii Dei nominémur et simus.",
+    [
+     "Scimus quóniam cum apparúerit, símiles ei érimus: quóniam vidébimus eum sícuti est."
+    ],
+    [
+     "Ut fílii Dei nominémur.",
+     "Ut fílii Dei nominémur."
+    ]
+   ]
+  }
  }
 }
