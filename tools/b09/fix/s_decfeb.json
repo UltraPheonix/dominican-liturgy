@@ -1198,5 +1198,12 @@
   "oratio": "Beati Patriárchæ Joseph, sanctíssimæ Genitrícis tuæ Sponsi, quæsumus Dómine, méritis adjuvémur: ut quod possibílitas nostra non óbtinet ejus nobis intercessióne donétur. Qui vivis.",
   "note": "Printed only inside the Office of the Desponsatio B. M. V. (11 Feb.): 'Ante alias quascumque Memorias, fiat Memoria de S. Joseph' at I Vespers, Lauds and II Vespers, each with its own antiphon and ℣℟ (see 'comm' of 'Desponsátio B. Maríæ Virg.'). Oratio ends 'Qui vivis.'; at Lauds the oratio prints 'possibilitas' unaccented.",
   "not_ok": []
+ },
+ "Anniversárium Patrum et Matrum": {
+  "pages": "v1 pdf 970-971 (book pp. 884-885)",
+  "note": "Calendar 4 Feb. (Novem Lectiones). Nothing is printed for this Anniversary in the Proper of Saints: the pages of 3-5 Feb. (St Blase, St Andrew Corsini, St Agatha) carry no title or rubric for it (OCR of pdf 960-975 has no 'Anniversarium'). The Office is presumably the Office of the Dead under the general rubrics for Anniversaries (vol. 1 pdf c. 1480-1484, 1498-1499: 'IN OMNI ANNIVERSARIO'), not read or decided here.",
+  "not_ok": [
+   "Office of the Anniversary: not printed in the Proper; to be taken from the Office of the Dead / rubrics, not decided here"
+  ]
  }
 }
