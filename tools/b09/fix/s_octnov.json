@@ -2742,5 +2742,44 @@
   },
   "note": "Read from the page images. The oratio ends 'Per.'. Rubrics: 'IN I. NOCTURNO. Lect. Beátus vir. de Comm. Conf. non Pont., pag. 81*.'; 'IN III. NOCTURNO. Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*.' As printed: 'Joannes', 'Effusus', 'Cœnobio' small capitals; lesson iv 'admovísset, is'; lesson vj 'propagátum,sacra' printed without a space (separated).",
   "not_ok": []
+ },
+ "B. Alberti Magni Ep. et Conf. O.P.": {
+  "pages": "v2 pdf 1062-1064 (book pp. 980-982)",
+  "title": "DIE XV. NOVEMBRIS. B. ALBERTI MAGNI EPISC. ET CONF. ORD. PRÆD. TOTUM DUPLEX.",
+  "oratio": "Exaudi, quæsumus Dómine, preces nostras, quas in beáti Albérti Confessóris tui atque Pontíficis solemnitáte deférimus: ut qui tibi digne méruit famulári, ejus intercedéntibus méritis, ab ómnibus nos absólvas peccátis. Per Dóminum.",
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. De libro Ecclesiástici. Lectio j. Cap. 39.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. (Ex Petro a Prussia.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "1": "Sapientiam ómnium antiquórum exquíret sápiens, et in prophétis vacábit. Narratiónem virórum nominatórum conservábit, et in versútias parabolárum simul introíbit. Occúlta proverbiórum exquíret, et in abscónditis parabolárum conversábitur. In médio magnatórum ministrábit, et in conspéctu præsidis apparébit. In terram alienigenárum géntium pertránsiet: bona enim et mala in homínibus tentábit.",
+   "2": "Cor suum tradet ad vigilándum dilúculo ad Dóminum, qui fecit illum, et in conspéctu Altíssimi deprecábitur. Apériet os suum in oratióne, et pro delíctis suis deprecábitur. Si enim Dóminus magnus volúerit, spíritu intelligéntiæ replébit illum: et ipse tamquam imbres mittet elóquia sapiéntiæ suæ, et in oratióne confitébitur Dómino: et ipse díriget consílium ejus, et disciplínam, et in abscónditis suis consiliábitur.",
+   "3": "Ipse palam fáciet disciplínam doctrínæ suæ, et in lege testaménti Dómini gloriábitur. Collaudábunt multi sapiéntiam ejus, et usque in sæculum non delébitur. Non recédet memória ejus, et nomen ejus requirétur a generatióne in generatiónem. Sapiéntiam ejus enarrábunt gentes, et laudem ejus enuntiábit ecclésia. Si permánserit, nomen derelínquet plus quam mille: et si requiéverit, próderit illi.",
+   "4": "Albertus, ob singulárem eruditiónem cognoménto Magnus, natióne Suévus, ab infántia Deíparæ Vírgini devotíssimus fuit, ex cujus étiam consílio Ordinem Fratrum Prædicatórum intráre constítuit. Verum ob várias dæmonis artes mutáto deínceps propósito, illud idem venerábilis Patris Jordáni mónitis adhortationibúsque resúmpsit. Missus deínde Colóniam Agrippínam, ut philosophiæ óperam daret, cum ob ingénii hebetúdinem condiscípulis suis esset inférior, id moléste ferens, Ordinem, quem nondum proféssus erat, desérere constítuit. At cælésti visióne confirmátus, impetratáque Deiparæ Vírginis ope, philosophiæ sciéntia ádeo brevi témpore profécit, ut vulgo Philósophus appellarétur.",
+   "5": "Interea assíduis précibus Dei Matrem obsecrábat, ut in fide confirmarétur: ne forte captiósis philosophórum ratiónibus illaqueátus, de divínis mystériis dubitáret. Votis ánnuit benigníssima Patróna. Ei quippe conspícuam se præbens: Sapiéntiæ, inquit, stúdio incúmbe: at ne te in fide vacilláre contingat, ars omnis syllogística ante mortem a te auferétur. Signo autem erit id brevi esse futúrum, quod in lectióne pública memóriæ lapsum aliquándo patiére. Parísios póstea missus, tanto auditórum concúrsu libros Sententiárum expósuit, ut discípulos schola non cáperet. Quare in platéa pública docére compúlsus est, quæ ob id Magístri Albérti platéa etiámnum hódie nuncupátur.",
+   "6": "Coloniam inde revérsus, sanctum Thomam Aquinátem discípulum hábuit, cujus futúram doctrínam exímiam prophético spíritu prædíxit. Humilitáte ac paupertáte potíssimum excélluit. Ab Urbáno Quarto Romam vocátus, Ratisbonénsi Ecclésiæ Epíscopus datus est. Guillélmum Religiósi status impugnatórem fudit: erróres vários in concílio Lugdunénsi confutávit. Post dimíssum Episcopátum, dum annum ágeret octogésimum tértium, Colóniæ in pública lectióne memóriæ lapsum passus est: unde imminéntem óbitus sui diem prænóvit. Ac tandem compléto octogésimo séptimo, migrávit ad Dóminum, anno Salútis millésimo ducentésimo octogésimo."
+  },
+  "note": "Read from the page images. Only the oratio and lessons j-vj are printed (the rest from the Common of a Confessor Bishop). The oratio ends 'Per.'. Rubric: 'IN III. NOCTURNO. Homilia in Evangelium Homo péregre proficíscens. de Communi unius Confessoris Pontificis, pag. 78*.' As printed: 'Sapientiam', 'Cor', 'Ipse', 'Albertus', 'Interea', 'Coloniam', 'Exaudi' small capitals; lesson iv 'philosophiæ' (twice) and 'Deiparæ' (second) unaccented, 'Deíparæ' (first); lesson v 'contingat' unaccented.",
+  "not_ok": []
+ },
+ "B. Lúciæ a Nárnia Virg. O.P.": {
+  "pages": "v2 pdf 1064-1065 (book pp. 982-983)",
+  "title": "DIE XVI. NOVEMBRIS. B. LUCIÆ NARNIENSIS VIRG. ORD. PRÆD. DUPLEX.",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Lucia Narniénsis, nóbili génere orta, prophetiæ donum pietatémque cum lacte suxísse visa est. Nam adhuc infántula futúra multa prædíxit. Negléctis puerílibus nugis, aliísque spretis ætátis oblectaméntis, sacris imagínibus coléndis, fundendísque piis precatiónibus únice delectabátur. Crescénte ætáte, gravíssimis conflictáta morbis, jugi Sanctórum apparitióne mirabíliter sanáta est. Vírginum Sponso, a quo præ céteris donis et charismátibus, visíbili ánulo subarrháta fúerat, virginitátem perpétuo consecrávit. Oblátas sibi a paréntibus núptias constantíssime recusávit: sed divíno mónitu in eas demum consénsit, ínito cum sponso pacto virginitátem ejus ne læderet, quam prorsus íntegram ad mortem usque servásse constans est scriptórum assértio, Apostólicæ Sedis consensióne firmáta.",
+   "5": "Severam prióris vitæ ratiónem matrimónio juncta neque emólliit neque intermísit. Oratiónibus, jejúniis, vigíliis aliísque afflictatiónibus carnem mirífice súbigens, jugi Communiónis eucharísticæ usu spíritum reficiébat. Sæculi luxum vanitatésque perósa, pretiósis véstibus in páuperes, quos exímia caritáte complectebátur, distribútis, vilióribus utebátur, ad ínfima abjectiónis offícia ultro libénsque sese demíttens. Diutúrnas ac graves dæmonum moléstias patientíssime tulit ac fregit. Ab ipso sponso dúrius hábita arctóque cárcere aliquándo reclúsa, vitæ innocéntia atque constántia id demum obtínuit, ut ab eo sejungerétur. Quare hábitu Tértii Ordinis Prædicatórum devóte suscépto, Romam profécta, inde Vitérbium a Superióribus missa, sacris ibídem Stigmátibus, iisdémque conspícuis ac cruéntis, a Christo Dómino mirabíliter insigníta est.",
+   "6": "Restaurata Vitérbii apud sui Ordinis sanctimoniáles regulári disciplína, adniténte Hércule Primo Ferráriæ duce, ad eam civitátem Summi Pontíficis jussu migrávit: ubi constrúcto sub invocatióne sanctæ Catharínæ Senénsis amplíssimo monastério, instituéndis nobílibus puéllis dirigendísque sacris virgínibus, summa caritáte, prudéntia ac vigilántia diu præfécta est. Hóminum calúmniis, injúriis, contuméliis ac derisiónibus per annos trigínta et octo, variísque morbórum cruciátibus probáta, sæpius tamen cæléstibus recreáta visiónibus, migrávit ad Sponsum, anno millésimo quingentésimo quadragésimo quarto, ætátis vero suæ sexagésimo. Ejus corpus Ferráriæ, adhuc incorrúptum sacrorúmque Stígmatum cicatrícibus in eo conspícuis, anno millésimo septingentésimo décimo repértum est, cum ex eo decísum crus ad civitátem Narniénsem translátum est, ubi magnífico sacéllo excéptum, religiosíssime cólitur. Beátæ Lucíæ cultum Clemens Undécimus approbávit: ejus vero festum cum Offício et Missa uníus Vírginis in univérso Prædicatórum Ordine atque a Clero Narniénsi, Viterbiénsi et Ferrariénsi Benedíctus Décimus tértius celebrári concéssit."
+  },
+  "note": "Read from the page images. The oratio (ends 'Per eúmdem.') is in h00.json; checked against the page: identical. Rubrics: 'IN I. NOCTURNO. Lectiones De virgínibus. de Communi unius Virginis non Martyris, pag. 98*.'; 'IN III. NOCTURNO. Homilia in Evangelium Símile erit regnum cælórum decem virgínibus. de Communi unius Virginis non Martyris, pag. 100*.' As printed: 'Lucia', 'Severam', 'Restaurata' small capitals; lesson vj 'uníus Vírginis'.",
+  "not_ok": []
  }
 }
