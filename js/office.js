@@ -43,6 +43,7 @@
   try {
     state.lang = 'both';
     state.priest = localStorage.getItem('officePriest') === '1';
+    state.alone = localStorage.getItem('officeAlone') === '1';
     state.chant = localStorage.getItem('officeChant') === '1';
     state.rite = localStorage.getItem('officeRite') === '1909' && !(document.querySelector('#rite option[value="1909"]') || {}).disabled ? '1909' : '1954';
     BASE = BASES[state.rite];
@@ -754,12 +755,16 @@
       rt.addEventListener('change', function () {
         state.rite = this.value === '1909' ? '1909' : '1954'; BASE = BASES[state.rite];
         try { localStorage.setItem('officeRite', state.rite); } catch (er) {}
+        if ($('#aloneSw')) $('#aloneSw').hidden = state.rite !== '1909';
         cache = {}; common = null; shards = {}; range = null;
         getJSON(BASE + 'range.json').then(function (r) { range = r; }).catch(function () {}).then(draw);
       });
     }
     var pr = $('#priest');
     if (pr) pr.checked = state.priest;
+    var al = $('#alone');
+    if (al) al.checked = state.alone;
+    if ($('#aloneSw')) $('#aloneSw').hidden = state.rite !== '1909';
     var ch = $('#chant');
     if (ch) ch.checked = state.chant;
   }
@@ -801,6 +806,13 @@
     if (pr) pr.addEventListener('change', function () {
       state.priest = this.checked;
       try { localStorage.setItem('officePriest', state.priest ? '1' : '0'); } catch (er) {}
+      draw();
+    });
+    // the 1909 Office said alone (extra Chorum, "Quando autem frater solus dicit …"): js/office.js roleOk, flags c / a
+    var al = $('#alone');
+    if (al) al.addEventListener('change', function () {
+      state.alone = this.checked;
+      try { localStorage.setItem('officeAlone', state.alone ? '1' : '0'); } catch (er) {}
       draw();
     });
     if (window.matchMedia && matchMedia('(max-width: 960px)').matches) Array.prototype.forEach.call(document.querySelectorAll('.side .collapse'), function (x) { x.removeAttribute('open'); });
