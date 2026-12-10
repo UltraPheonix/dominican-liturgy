@@ -1114,5 +1114,86 @@
   },
   "note": "Read from the page images v2 pdf 956-962 L. Rubrics (verbatim): I Vespers 'Super Psalmos Aña. Quasi meridiánus … Psalmus Laudáte púeri Dóminum. cum ceteris, pag. 145.'; Rosary-octave hymn rubrics in v1.hymn_rubric, mat.hymn_rubric, laud.hymn_rubric; Matins I Nocturn after the first antiphon 'Psalmi de Communi unius Confessoris, pag. 68*. et sequentibus.'; Lauds 'AD LAUDES ET PER HORAS ANTIPHONÆ.', first antiphon followed by 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.'; Terce in tert.rubric; II Vespers in v2.rubric. The oratio is printed at I Vespers, Lauds and Per Octavam (ends 'Per.'). Printed as on the page: Ante Laudes 'beáte Ludovice' (no accent on the i, unlike the I Vespers versicle 'Ludovíce'); R. vij verse 'placérem. Christi' (full stop, as printed); lesson viij 'veníssent'; laud ant 5 'Ignis, grando, nix, bélluæ'; hymn 'Ignísque fixit límitem'; mat.hymn 'Quæ Ludovícus ætheri' (unaccented ætheri); first words in small capitals written unaccented ('Dum', 'Immo', 'Hæc', 'Sit', 'Nocturna', 'Plagas', 'Fluxit', 'Sed', 'Laus', 'En', 'Sic', 'Bis', 'Heroicis', 'Maria', 'Scimus', 'Audentes', 'Scientes', 'Ludovicus', 'Adhuc', 'Humilitate', 'Potest', 'Neque', 'Signa', 'Ceteras', 'Vidi', 'Tametsi', 'Pro').",
   "not_ok": []
+ },
+ "Octava S. Ludovíci Bertrándi": {
+  "pages": "v2 pdf 962-963 (book pp. 880-881)",
+  "title": "IN OCTAVA S. LUDOVICI BERTRANDI. SIMPLEX.",
+  "rubrics": [
+   "AD I. VESPERAS. Capitulum, Hymnus, ℣., Antiphona ad Magnificat et Oratio ut in j. Vesperis Festi, pag. 874.",
+   "AD MATUTINUM. Invitatorium et Hymnus ut in Festo.",
+   "¶ In tribus Nocturnis omnia ut in Festo, præter hic posita.",
+   "IN I. NOCTURNO. Lectiones de Scriptura currente.",
+   "IN III. NOCTURNO. Homilia Dominicæ. Si vero jam lecta fuerit, Homilia ut in Festo, pag. 877."
+  ],
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. (Ex Bulla Canonizationis.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj."
+  },
+  "lessons": {
+   "4": "Apostolico zelo succénsus beátus Ludovícus, ad occidentáles Indos, repugnántibus licet frátribus et amícis, iter arrípuit, quod non absque miráculo confécit. Précibus a Deo obtínuit ut pátria lingua usus, ab Indis sine intérprete intelligerétur. Vigílias, sitim, famem, æstum et frígora in hoc ministério ferens, plúrimos vocávit ad fidem. Visus est sæpius in itínere a via secédens duris se flagéllis cædere. Feras sibi óbvias signo Crucis mansuefécit: Stérilem árborem moménto pomíferam fecit, fontémque ex radíce ejus elícuit.",
+   "5": "Tubaram a Superióribus missus, ut gentes illas Dei cognitióne imbúeret et sacris initiáret, eórum ómnium infidélium conversiónem fusis ad Deum précibus obtínuit. Dæmonem, ibi mentíto hábitu eum a sancto ministério dehortántem, detéxit ac dedit in fugam. Idolórum lucos succéndit, státuas commínuit, profános sacerdótes sacro baptísmate tinxit. Tanta apud bárbaros illos grátia et auctoritáte váluit, ut furéntes illos sola præséntia sedárit; iíque vicíssim abeúntem illum amaríssime fléverint.",
+   "6": "In cœnóbio Valéntiæ Superiórum jussu, invítus licet, Prior constitútus, in cella sancti Vincéntii Ferrérii, régimen ipsi comméndans, ab ejus imágine, coram qua genufléxus orábat, se inclinánte méruit ampléxu honorári. Ut studiórum exercítia accuráte perficeréntur, sédulo invigilábat; cúpiens Religiósos in sanctis aut erudítis exercitatiónibus semper occupári: eorúmque proptérea e claustro éxitum urgénte dumtáxat necessitáte permittébat. Ostio cubículi sui Apostólicam illam senténtiam, cujus observantíssimus fuit, inscríbi vóluit: Si homínibus placérem, servus Christi non essem."
+  },
+  "note": "Read from the page images. Everything not listed is as on the feast (key 'S. Ludovíci Bertrándi Conf. O.P.'). As printed: lesson iv 'mansuefécit: Stérilem' (capital S after the colon); lesson vj 'orábat,seinclinánte méruit' run together (separated); 'Apostolico', 'Tubaram', 'In' small capitals.",
+  "not_ok": []
+ },
+ "S. Leodegárii Ep. et Mart.": {
+  "pages": "v2 pdf 963 (book p. 881)",
+  "title": "DIE XI. OCTOBRIS. S. LEODEGARII EPISCOPI ET MARTYRIS. MEMORIA IN I. VESPERIS ET LAUDIBUS.",
+  "oratio": "Lætetur Ecclésia tua Deus, beáti Leodegárii Mártyris tui atque Pontíficis confísa suffrágiis: atque ejus précibus gloriósis et devóta permáneat, et secúra consístat. Per Dóminum.",
+  "note": "Read from the page image. Only the oratio is printed (ends 'Per.'); antiphons and versicles de Communi. 'Lætetur' small capitals.",
+  "not_ok": []
+ },
+ "B. Jacóbi ab Ulma Conf. O.P.": {
+  "pages": "v2 pdf 963-964 (book pp. 881-882)",
+  "lessons": {
+   "4": "Jacobus, Ulmæ in Germánia ex honésta família natus, a patre pie sanctéque educátus, in delíciis habébat conciónes adíre divinísque Offíciis interésse. Adoléscens, annuénte patre, Romam pétiit, ut própius Príncipis Apostolórum et tot Christi athletárum certámine loca illustrióra contemplarétur. In pátriam rédiens, ubi primum Bonóniam pervénit, divíno consílio factum est ut præ céteris ecclésiam Ordinis Prædicatórum oratúrus potíssime ingrederétur, ibíque paulátim patris patriǽque oblivíscens, Religiónis sancti Domínici hábitum assúmere constítuit. Lítteris licet mediócriter erudítus esset, tamen ob exímiam suam humilitátem ex eórum número esse vóluit, qui Convérsi nuncupántur.",
+   "5": "In Religióne cooptátus, contínuo se totum Deo mancipávit, nec quidquam omísit, quod ad verum illíus cultórem pertinéret. Ita demísse de se sentiébat, ut quamvis perfectióne némini secúndus, ántequam solémnia vota emítteret, ad singulórum génua provolútus, supplíciter ne suis offénsi crimínibus ab eórum consórtio repélleret flagitávit. Quæ autem profiténdo promíserat, tam constánter servábat, ut mirábile ómnibus obediéntiæ, paupertátis ac patiéntiæ exémplar foret. Pudicítiam jejúniis, vigíliis, oratiónibus perpétuo custodívit. Servatóris cruciátus et acerbíssimam mortem multis cum lácrimis contemplabátur: pro vivis ac pro defúnctis assídue preces Deo fundébat. Nihil putábat jucúndius quam ægrotántibus in monastério inservíre.",
+   "6": "Ut sui Ordinis leges impléret, perpétuum ótio bellum indíxit. Ad tantum ígitur sanctitátis gradum pervénit, ut cæléstibus donis cumulári merúerit. Tandem gravíssimis dolóribus patiénter tolerátis, octuagenário major, præséntiens suæ peregrinatiónis finem adveníre, Ecclésiæ Sacraméntis piíssime suscéptis, mánibus pedibúsque a semetípso decénter compósitis, felícem efflávit ánimam. Ingens factus est populórum concúrsus ad illíus venerándum corpus, quod separáto in loco tumulátum fuit, et multis claruísse miráculis fertur: unde factum est ut indeficiéntem cultum obtinúerit. Quem, ad hæc usque témpora nunquam intermíssum, Leo Duodécimus Póntifex Máximus ex sacrórum Rítuum Congregatiónis consúlto probávit, atque in univérso Prædicatórum Ordine ac diœcési Bononiénsi Offícium recitándi et Missam celebrándi potestátem fecit."
+  },
+  "note": "Read from the page images. Title 'DIE XII. OCTOBRIS. B. JACOBI AB ULMA CONF. ORD. PRÆD. DUPLEX.' The oratio (printed at the head) is in h00.json. Rubrics: 'IN I. NOCTURNO. Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.'; 'IN III. NOCTURNO. Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*.' As printed: lesson v 'promíserat,tam' (no space; normalised); 'Jacobus', 'In', 'Ut' small capitals.",
+  "not_ok": []
+ },
+ "S. Eduárdi Regis et Conf.": {
+  "pages": "v2 pdf 964-965 (book pp. 882-883)",
+  "oratio": "Deus, qui beátum regem Eduárdum, Confessórem tuum, æternitátis glória coronásti: fac nos, quæsumus, ita eum venerári in terris, ut cum eo regnáre possímus in cælis. Per Dóminum.",
+  "lessons": {
+   "4": "Eduardus, cognoménto Conféssor, nepos sancti Eduárdi regis et Mártyris, Anglo-Sáxonum regum últimus, quem futúrum regem Brithuáldo viro sanctíssimo in mentis excéssu Dóminus demonstrávit, decénnis a Danis Angliam vastántibus quæsítus ad necem, exsuláre cógitur apud avúnculum Normánniæ ducem, ubi in médiis vitiórum illécebris talem se exhíbuit integritáte vitæ morúmque innocéntia, ut ómnibus admiratióni esset. Elúxit in eo vel tum mira píetas in Deum ac res divínas, fuítque ingénio mitíssimo, atque ab omni dominándi cupiditáte aliéno; cujus ea vox fertur, Malle se regno carére, quod sine cæde et sánguine obtinéri non possit.",
+   "5": "Exstinctis mox tyránnis, qui frátribus suis vitam et regnum eripúerant, revocátur in pátriam: ubi summis ómnium votis et gratulatióne regno potítus, ad hostílium irárum delénda vestígia totum se convértit, a sacris exórsus ac divórum templis, quorum ália a fundaméntis eréxit, ália refécit, auxítque redítibus ac privilégiis; in eam curam potíssimum inténtus, ut reflorésceret collápsa relígio. Ab aulæ procéribus compúlsum ad núptias, constans est assértio scriptórum, cum vírgine sponsa virginitátem in matrimónio servásse. Tantus in eo fuit in Christum amor et fides, ut illum aliquándo inter Missárum solémnia vidére merúerit blando vultu et divína luce fulgéntem. Ob profúsam caritátem, orphanórum et egenórum pater passim dicebátur, nunquam lætior quam cum régios thesáuros exhausísset in páuperes.",
+   "6": "Prophetiæ dono illústris, de Angliæ futúro statu multa cælitus prævídit, et illud in primis memorábile, quod Sweyni Danórum regis in mare demérsi mortem, dum Angliam invadéndi ánimo, classem conscénderet, eódem, quo áccidit, moménto, divínitus intelléxit. Joánnem Evangelístam mirífice cóluit, nihil cuíquam, quod ejus nómine peterétur, negáre sólitus. Cui olim sub lácera veste suo nómine stipem rogánti, cum nummi deéssent, detráctum ex dígito ánulum porréxit, quem Divus non ita post multo Eduárdo remísit, una cum núntio secutúræ mortis. Quare rex, indíctis pro se précibus, ipso ab Evangelísta prædícto die piíssime óbiit, Nonis vidélicet Januárii, anno Salútis millésimo sexagésimo sexto: quem sequénti sæculo Alexánder Papa Tértius miráculis clarum Sanctórum fastis adscrípsit. At ejus memóriam Innocéntius Undécimus Offício público per univérsam Ecclésiam eo die celebrári præcépit, quo, annis ab óbitu sex et trigínta, translátum ejus corpus incorrúptum et suávem spirans odórem repértum est.",
+   "7": "Bonus ordo, ut vocatúrus Gentes, et Judæos jussúrus intérfici, qui noluérunt regnáre supra se Christum, hanc præmítteret comparatiónem, ne dicerétur, Nihil déderat pópulo Judæórum, unde mélior póterat fíeri: ut quid ab eo, qui nihil recépit, exígitur? Non mediócris ista est mna, quam supra múlier evangélica, quia non invénit, lucérnam accéndit, lúmine quærit admóto, gratulátur invéntam. Dénique ex una decem mnas álius fecit, álius quinque. Fortásse iste morália habet, quia quinque sunt córporis sensus: ille duplícia, id est mystica Legis, et morália probitátis.",
+   "8": "Et hic póssumus decem mnas, decem verba intellígere, id est Legis doctrínam: quinque autem mnas, magistéria disciplínæ. Sed legisperítum in ómnibus volo esse perféctum. Non enim in sermóne, sed in virtúte est regnum Dei. Bene autem, quia de Judæis dicit, duo soli multiplicátam pecúniam déferunt, non útique æris, sed dispensatiónis usúris. Alia est enim pecúniæ fénebris, ália doctrínæ cæléstis usúra. Cum Dóminus dicit, Quare non dedísti pecúniam meam ad mensam? non nostræ, sed suæ pecúniæ quærit usúram. Unus in terra abscondísse se dicit: quod ratiónem, quæ ad imáginem Dei data est nobis, stúdio voluptátis óbruit, et tanquam in fóvea carnis abscóndit.",
+   "9": "De áliis silétur, qui, quasi pródigi debitóres, quæ accéperant perdidérunt. In duóbus illis pauci sunt, qui per duas vices ad cultóres víneæ destináti sunt: in réliquis omnes Judæi. Quam comparatiónem Matthæus étiam nobis vóluit aptáre: quod simíliter ut dives, qui pecúniam suam non impártit paupéribus, ita étiam qui doctrínæ suæ grátiam non dividit imperítis, docére cum possit, haud mediócris reus est culpæ. Civitátes autem quinque esse quæ possunt, nisi forte ánimæ, quibus jure præpónitur, qui pecúniam Dómini, et illa elóquia casta probáta sicut argéntum méntibus hóminum feneráverit?"
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis parábolam hanc: Homo quidam nóbilis ábiit in regiónem longínquam accípere sibi regnum, et revérti. Et réliqua.",
+  "homily7": "Homilía sancti Ambrósii Epíscopi. (Ex lib. 8. in Lucam.)",
+  "lesson_heads": {
+   "4": "IN II. NOCTURNO. Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 19.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "note": "Read from the page images. Title 'DIE XIII. OCTOBRIS. S. EDUARDI REGIS CONFESSORIS. DUPLEX.' The oratio is printed at the head (ends 'Per.'). No I Nocturn lessons are printed (de Communi). As printed: lesson vj 'in primis memorábile,quod Sweyni' run together (separated); lesson viij 'Alia' (capital, unaccented) and 'tanquam'; lesson vij 'mystica' unaccented; 'Eduardus', 'Exstinctis', 'Prophetiæ', 'Bonus', 'Et', 'De' small capitals.",
+  "not_ok": []
+ },
+ "B. Magdalénæ de Panatériis Virg. O.P.": {
+  "pages": "v2 pdf 966-967 (book pp. 884-885)",
+  "oratio": "Deus, qui néminem in te sperántem déseris, et pie deprecántem misericórditer exáudis: tríbue, quæsumus, ut quod nostris méritis non valémus beátæ Magdalénæ Vírginis patrocínio consequámur. Per Dóminum.",
+  "comm": [
+   {
+    "title": "In j. Vesperis et Laudibus Memoria S. Callisti Papæ et Martyris",
+    "oratio": "Deus, qui nos cónspicis ex nostra infirmitáte defícere, ad amórem tuum nos misericórditer per Sanctórum tuórum exémpla restáura. Per Dóminum."
+   }
+  ],
+  "lessons": {
+   "4": "Magdalena, honésta stirpe de Panatériis Tridíni diœcésis Vercellénsis orta circa medietátem sæculi décimi quinti, spécie córporis et ánimi amábilis appáruit. Cæléstibus donis prævénta, ómnia perícula declinávit, unde vitæ sanctimóniam ac innocéntiam maculáre posset. Nam luxum, sæculi consórtium, linguæ excéssus, liberámque oculórum vagatiónem cohíbuit; quaprópter nihil mirum, si adhuc puélla virginitátem suam Deo vóverit. Inter Soróres póstmodum de Pœniténtia Ordinis sancti Domínici, ut eníxe postuláverat, adscrípta, seráphicæ Catharínæ Senénsis áspera premens vestígia, jejúniis, vigíliis, assíduis precatiónibus, flagéllis, patiéntia, humilitáte ac mansuetúdine dignam se divínis núptiis efformáre stúduit. Cibi ac somni parcíssima, in oratióne ac cæléstium rerum meditatióne ita defíxa erat, ut aliquándo in iis contemplándis íntegras noctes dúceret insómnes. Christi Passióne fervénter affécta, Sponsi sui dolórum párticeps fíeri méruit. Sanctíssimum Jesu Nomen summa religióne venerabátur, sólita quotídie ad sacram mensam accédere.",
+   "5": "Caritate in próximum excéllens, mendícos quacúmque póterat ope juvábat, seípsam oblíta, modo eórum necessitátibus non deésset. Infírmos étiam sédulo invísens, eísque summa diligéntia insérviens, et verbo et ópere ad patiéntiam incitátos consolabátur. Cum die quodam se illi obtulísset Dóminus, uti tráditum est, stricto fúlmine Itáliam eversúrus, ab eo illud obtínuit, ut Tridinénsi saltem óppido indulgéret. Salútis animárum sancti Patris sui Domínici instar sitientíssima, non semel ímpios ad pœniténtiam ferventíssimis exhortatiónibus addúxit, quos inter quemdam géneris nobilitáte claríssimum précibus Deo comméndans, in virum álterum repénte mutávit.",
+   "6": "Prophetico donáta spíritu, bella et calamitátes Itáliæ impendéntes divína revelatióne præscivísse fertur; mortem quoque suam triénnio ante sibi cælitus revelátam novit. Ætáte demum confécta, ac bonis opéribus cumuláta, divínis muníta Sacraméntis, et Deum pro Ordine Prædicatórum proque dilectíssima sua pátria votis ómnibus deprecáta, dum Psalmum Davídicum, In te Dómine sperávi, jam ad extrémum recitáret, in illis verbis, In manus tuas comméndo spíritum meum, placidíssime, anno millésimo quingentésimo tértio, obdormívit in ósculo Dómini. Sacrum ejus cadáver tríduo insepúltum suavíssimum semper efflávit odórem. Multis claruísse miráculis vétera monuménta testántur. Ab ipso statim óbitu cultu religióso donáta est, conveniéntibus ad aram ipsíus nómine Deo dicátam ómnium órdinum viris, tamquam ad tutíssimum pátriæ asylum. Quem cultum, nunquam intermíssum sed pótius propagátum, Leo Duodécimus Póntifex Máximus ex sacræ Rítuum Congregatiónis consúlto probávit, utque quotánnis beátæ Magdalénæ memória Offícii recitatióne et Missæ celebratióne fíeret, univérso Prædicatórum Ordini ac Vercellénsi diœcési potestátem fecit."
+  },
+  "note": "Read from the page images. Title 'DIE XIV. OCTOBRIS. B. MAGDALENÆ DE PANATERIIS VIRG. ORD. PRÆD. DUPLEX.' Oratio and the Memoria of St Callistus (oratio only, in j. Vesperis et Laudibus) printed at the head (both end 'Per.'). Rubrics: 'IN I. NOCTURNO. Lectiones De virgínibus. de Communi unius Virginis non Martyris, pag. 98*.'; 'IN III. NOCTURNO. Homilia in Evangelium Símile erit regnum cælórum decem virgínibus. de Communi unius Virginis non Martyris, pag. 100*.' As printed: oratio 'Deus,qui' and 'misericórditerexáudis' run together (separated); 'Magdalena', 'Caritate', 'Prophetico' small capitals.",
+  "not_ok": []
  }
 }
