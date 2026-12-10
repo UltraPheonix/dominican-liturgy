@@ -4,6 +4,9 @@ Proprium de Tempore / Sanctorale are marked 'in preparation'. Days whose Office 
 octave, the Triduum, Easter week, Ascension to the octave of Corpus Christi) get a notice only.
 usage: python3 tools/b09/build.py   (needs the Divinum Officium clone, see HANDOFF)"""
 import json, os, re, glob, hashlib, datetime, difflib, unicodedata
+JUBE9 = ['⟦c⟧<r>℣.</r> Jube domne benedícere.',     # as printed, Breviarium p. 295 (vol 1 pdf 381): 'Jube domne benedícere. omnibus semper præmittitur Benedictionibus'
+         '⟦a⟧<r>℣.</r> Jube Dómine benedícere.']    # praying alone: Joseph's ruling, 10 Dec 2026
+JUBE9_EN = ['⟦c⟧<r>℣.</r> Pray, sir, a blessing.', '⟦a⟧<r>℣.</r> Pray, Lord, a blessing.']
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(os.path.dirname(HERE))
 DO = '/home/claude/divinumofficium/divinum-officium/web/www/horas'
 OUT = os.path.join(REPO, 'data', 'office1909')
@@ -473,8 +476,8 @@ def lessons_rows(d, ls, noc, sunday):
         bi = (x['n'] - 1) % 3; bset = 2 if (sunday and noc == 2) or (not sunday and hom) else (noc if sunday else 0)
         if bset == 2 and not hom: b_la, b_en = 'Ille nos benedícat, qui sine fine vivit et regnat.', 'May he bless us who liveth and reigneth without end.'
         else: b_la, b_en = BEN[bset][bi], BEN_EN[bset][bi]
-        la = ['<h>Lectio %s</h>' % ROMN[x['n']], '<r>℣.</r> Jube, domne, benedícere.', '<r>Benedictio.</r> ' + b_la, '<r>℟.</r> Amen.']
-        en_ = ['<h>Lesson %d</h>' % x['n'], '<r>℣.</r> Pray, sir, a blessing.', '<r>Blessing.</r> ' + b_en, '<r>℟.</r> Amen.']
+        la = ['<h>Lectio %s</h>' % ROMN[x['n']], *JUBE9, '<r>Benedictio.</r> ' + b_la, '<r>℟.</r> Amen.']
+        en_ = ['<h>Lesson %d</h>' % x['n'], *JUBE9_EN, '<r>Blessing.</r> ' + b_en, '<r>℟.</r> Amen.']
         head = [h for h in x.get('head', []) if not h.startswith('Cap')]
         t = cut_lesson(x['la'])
         ok = 'verified' in str(x.get('src', '')) or machine_ok([t, x.get('gospel') or '']) and all(head_ok(h) for h in head + [x.get('homily_head') or ''])
@@ -1006,8 +1009,8 @@ def good_lessons(ls):
         out[n] = dict(x, n=n)
     return out
 def lesson9(n, x, bl, rsp, lang_note):
-    la = ['<h>Lectio %s</h>' % ROMN[n], '<r>℣.</r> Jube, domne, benedícere.', '<r>Benedictio.</r> ' + bl[0], '<r>℟.</r> Amen.']
-    en_ = ['<h>Lesson %d</h>' % n, '<r>℣.</r> Pray, sir, a blessing.', '<r>Blessing.</r> ' + bl[1], '<r>℟.</r> Amen.']
+    la = ['<h>Lectio %s</h>' % ROMN[n], *JUBE9, '<r>Benedictio.</r> ' + bl[0], '<r>℟.</r> Amen.']
+    en_ = ['<h>Lesson %d</h>' % n, *JUBE9_EN, '<r>Blessing.</r> ' + bl[1], '<r>℟.</r> Amen.']
     if x:
         t = x['la']
         ok = 'verified' in str(x.get('src', '')) or machine_ok([t, x.get('gospel') or '']) and head_ok(x.get('homily_head') or '')
@@ -1658,7 +1661,7 @@ def head9(h):
     return re.sub(r'\s{2,}', ' ', h).strip(' ')
 def lesson9r(n, txt, head=None, gospel=None, homily=None, bless=None, resp=None, tu_autem=True, close=None, extra=None, has_resp=True):
     la = ['<h>Lectio %s</h>' % ROMN[n]]
-    if bless: la += ['<r>℣.</r> Jube, domne, benedícere.', '<r>Benedictio.</r> ' + BLESS_RE.sub('', bless), '<r>℟.</r> Amen.']
+    if bless: la += [*JUBE9, '<r>Benedictio.</r> ' + BLESS_RE.sub('', bless), '<r>℟.</r> Amen.']
     if head and txt: la.append('<r>%s</r>' % head)
     if gospel and txt: la.append(cf9(gospel))
     if homily and txt: la.append('<r>%s</r>' % homily)
@@ -3167,14 +3170,14 @@ def satbvm9(d, s, w, H):
         la = fer.get(ROMN[n]); body = None
         if la:
             body = re.split(r'\n+<h>Responsorium', la)[0].split('\n')[1:]
-            body = [x for x in body if not re.match(r'<r>℣\.</r> Jube, domne|<r>Benedictio\.</r>|<r>℟\.</r> Amen\.$', x)]
-        L_ = ['<h>Lectio %s</h>' % ROMN[n], '<r>℣.</r> Jube, domne, benedícere.', ph9('Benedictio')]
+            body = [x for x in body if not re.match(r'(⟦[ca]⟧)?<r>℣\.</r> Jube (domne|Dómine)|<r>Benedictio\.</r>|<r>℟\.</r> Amen\.$', x)]
+        L_ = ['<h>Lectio %s</h>' % ROMN[n], *JUBE9, ph9('Benedictio')]
         L_ += body if body else [ph9('Lectio'), 'Tu autem, Dómine, miserére nostri.\n<r>℟.</r> Deo grátias.']
         L_ += ['', '<h>Responsorium %s</h>' % ROMN[n], resp9L(resps[n - 1]) if n - 1 < len(resps) and resps[n - 1] else ph9('Responsorium')]
         rows.append(P9('\n'.join(L_)))
     mon = ['JANUARIO', 'FEBRUARIO', 'MARTIO', 'APRILI', 'MAIO', 'JUNIO', 'JULIO', 'AUGUSTO', 'SEPTEMBRI', 'OCTOBRI', 'NOVEMBRI', 'DECEMBRI'][d.month - 1]
     l3 = (SATB9.get('mat_lessons') or {}).get('3 MENSE ' + mon)
-    L_ = ['<h>Lectio iii</h>', '<r>℣.</r> Jube, domne, benedícere.', ph9('Benedictio')]
+    L_ = ['<h>Lectio iii</h>', *JUBE9, ph9('Benedictio')]
     if l3:
         p3 = l3.split('\n'); k = next(i for i, x in enumerate(p3) if re.match(r'Lectio iij\.$', x.strip()))
         L_ += ['<r>%s</r>' % ' '.join(x.strip() for x in p3[:k]), cf9(re.sub(r'(\w)- (\w)', r'\1\2', ' '.join(p3[k + 1:]).strip()))]
@@ -3219,8 +3222,14 @@ def preces9(d):
 def gospel9(d, rkname):
     """p. 300: the Gospel at Pretiosa "omnibus diebus Dominicis, et festis Simplicibus et supra, ... Feria iv. in Capite Jejunii ...
     quotidie infra Octavas Solemnes, et Solemnissimas"; “Ceteris vero diebus legendum est de Constitutionibus”"""
-    w = (d.weekday() + 1) % 7
-    return w == 0 or rkname in ('Totum Duplex', 'Duplex', 'Solemnis', 'Simplex') or in_solemn_oct9(d) or (season(d)[0] == 'cin' and w == 3)
+    # p. 300 in full (vol 1 pdf 386, read on the page 10 Dec 2026): "omnibus diebus Dominicis, et festis Simplicibus et supra, et in die
+    # Octava Octavæ Simplicis, non vero infra Octavam Simplicem. Item in Vigilia Nativitatis Domini ... Item Feria iv. in Capite
+    # Jejunii, et Feria v. in Cena Domini. Item in Vigilia Paschæ, et Pentecostes, et quotidie infra Octavas Solemnes, et
+    # Solemnissimas. Item in Commemoratione omnium Fidelium Defunctorum." (Tres Lectiones is below Simplex: Constitutions)
+    w = (d.weekday() + 1) % 7; E = easter(d.year); k = (d - E).days
+    vig = (d.month, d.day) == (12, 24) or k in (-3, -1, 48)          # Vigil of Christmas; Cena Domini; Vigil of Easter; Vigil of Pentecost
+    souls = animarum9(d)                                             # All Souls, on whatever day the build keeps it
+    return w == 0 or rkname in ('Totum Duplex', 'Duplex', 'Solemnis', 'Simplex') or in_solemn_oct9(d) or (season(d)[0] == 'cin' and w == 3) or vig or souls
 def ordpost9(d, H, rkname, vnext):
     """the Preces at Prime and Compline on their days, and the Gospel's form of the Pretiosa lesson on its days"""
     conf, const, vis = ord_row('prime_conf')[0], ord_row('pretiosa_lectio_const')[0], ord_row('compl_oratio')[0]
@@ -3326,6 +3335,11 @@ def main():
             vnext9 = True
             H['Vespera'], H['Completorium'] = vespers_compl9(d, ss9(d), key9(d) or '', ent9(d) or {}, w)
         if not H9: ordpost9(d, H, rkname9, vnext9)
+        else:     # a wholly proper day (e.g. the Vigil of Christmas): only the Gospel's form of the Pretiosa lesson, p. 300
+            const = ord_row('pretiosa_lectio_const')[0]
+            for i, r in enumerate(H.get('Prima') or []):
+                if r[0] == const and gospel9(d, None):
+                    H['Prima'][i] = P9(ordt9('pretiosa_lectio_evang').replace('{GOSPEL}', '⟦c⟧' + ph9('Lectio de Evangelio')))
         day = {'t': [t if rank is None else '%s ~ %s' % (t, rank)], 'tv': [], 'h': H, 'p': {}, 'b': {}}
         os.makedirs(os.path.join(OUT, str(d.year)), exist_ok=True)
         json.dump(day, open(os.path.join(OUT, str(d.year), d.strftime('%m-%d') + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))

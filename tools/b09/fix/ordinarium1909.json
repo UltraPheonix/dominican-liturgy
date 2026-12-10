@@ -23,7 +23,7 @@
   },
   "compl_incipit": {
    "pages": "v1 pdf 234 (p. 148)",
-   "la": "<h>Incipit</h>\n⟦cf⟧<n>In choir (Cæremoniale n. 643, p. 181): the friars stand facing one another, heads uncovered; the Versicularius says Jube domne benedícere; the Hebdomadarian, head uncovered and turned to the choir, gives the blessing while the friars bow to the knees; the choir answers Amen.</n>\n<r>℣.</r> Jube domne benedícere.\n<r>Benedictio.</r> Noctem quiétam et finem perféctum tríbuat nobis omnípotens et miséricors Dóminus.\n<r>℟.</r> Amen."
+   "la": "<h>Incipit</h>\n⟦cf⟧<n>In choir (Cæremoniale n. 643, p. 181): the friars stand facing one another, heads uncovered; the Versicularius says Jube domne benedícere; the Hebdomadarian, head uncovered and turned to the choir, gives the blessing while the friars bow to the knees; the choir answers Amen.</n>\n⟦c⟧<r>℣.</r> Jube domne benedícere.\n⟦a⟧<r>℣.</r> Jube Dómine benedícere.\n<r>Benedictio.</r> Noctem quiétam et finem perféctum tríbuat nobis omnípotens et miséricors Dóminus.\n<r>℟.</r> Amen."
   },
   "compl_lectio": {
    "pages": "v1 pdf 234 (p. 148)",
@@ -47,7 +47,7 @@
   },
   "compl_concl": {
    "pages": "v1 pdf 236-237 (pp. 150-151); v1 pdf 380 (p. 294)",
-   "la": "<h>Conclusio</h>\n⟦s⟧<r>℣.</r> Dóminus vobíscum.\n⟦s⟧<r>℟.</r> Et cum spíritu tuo.\n⟦l⟧<r>℣.</r> Dómine exáudi oratiónem meam.\n⟦l⟧<r>℟.</r> Et clamor meus ad te véniat.\n⟦f⟧<n>Breviarium p. 291: “Si is, qui loquitur, non fuerit Sacerdos, vel Diaconus, loco ℣. Dóminus vobíscum. debet dicere ℣. Dómine exáudi oratiónem meam. et ℟. Et clamor meus ad te véniat.”</n>\n<r>℣.</r> Benedicámus Dómino.\n<r>℟.</r> Deo grátias.\n<n>Deinde detur Benedictio hoc modo, si Prælatus benedicit:</n>\n⟦cf⟧<n>In choir (Cæremoniale n. 669, p. 190): the blessing is given by the Prelate or the Hebdomadarian, all bowing to the knees and signing themselves as usual.</n>\n⟦c⟧<r>Benedictio.</r> Benedíctio Dei omnipoténtis Patris, et Fílii, et Spíritus sancti descéndat super vos, et máneat semper.\n⟦a⟧<r>Benedictio.</r> Benedíctio Dei omnipoténtis Patris, et Fílii, et Spíritus sancti descéndat super nos, et máneat semper.\n<r>℟.</r> Amen.\n<n>Si sit alius, omisso super vos., dicat: super nos.</n>\n<n>Benedictio semper detur, nisi in die Cenæ, et Parasceve. (p. 294)</n>"
+   "la": "<h>Conclusio</h>\n⟦s⟧<r>℣.</r> Dóminus vobíscum.\n⟦s⟧<r>℟.</r> Et cum spíritu tuo.\n⟦l⟧<r>℣.</r> Dómine exáudi oratiónem meam.\n⟦l⟧<r>℟.</r> Et clamor meus ad te véniat.\n⟦f⟧<n>Breviarium p. 291: “Si is, qui loquitur, non fuerit Sacerdos, vel Diaconus, loco ℣. Dóminus vobíscum. debet dicere ℣. Dómine exáudi oratiónem meam. et ℟. Et clamor meus ad te véniat.”</n>\n<r>℣.</r> Benedicámus Dómino.\n<r>℟.</r> Deo grátias.\n⟦c⟧<n>Deinde detur Benedictio hoc modo, si Prælatus benedicit:</n>\n⟦cf⟧<n>In choir (Cæremoniale n. 669, p. 190): the blessing is given by the Prelate or the Hebdomadarian, all bowing to the knees and signing themselves as usual.</n>\n⟦c⟧<r>Benedictio.</r> Benedíctio Dei omnipoténtis Patris, et Fílii, et Spíritus sancti descéndat super vos, et máneat semper.\n⟦c⟧<r>℟.</r> Amen.\n⟦c⟧<n>Si sit alius, omisso super vos., dicat: super nos.</n>\n⟦c⟧<n>Benedictio semper detur, nisi in die Cenæ, et Parasceve. (p. 294)</n>"
   },
   "compl_salve": {
    "pages": "v1 pdf 237 (pp. 150-151)",
@@ -76,12 +76,12 @@
   },
   "pretiosa_lectio_evang": {
    "pages": "v1 pdf 112 (p. 26); rubric v1 pdf 385-386 (pp. 299-300)",
-   "la": "<h>Lectio</h>\n<n>Postea dicto Jube Domne benedícere., si de Evangelio legendum fuerit, detur Benedictio:</n>\n⟦cf⟧<n>In choir (Cæremoniale n. 665, p. 189): at the blessing all bow to the knees; for the lesson of the Gospel all stand upright, head uncovered.</n>\n<r>℣.</r> Jube Domne benedícere.\n<r>Benedictio.</r> Divínum auxílium máneat semper nobíscum.\n<r>℟.</r> Amen.\n⟦c⟧<n>Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel of the day.</n>\n{GOSPEL}\n⟦a⟧<n>Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu non habuerint, dicant:</n>\n⟦a⟧<r>Secúndum Joánnem. Cap. 1.</r>\n⟦a⟧<c>I</c>n princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil. Tu autem Dómine miserére nostri.\n⟦a⟧<r>℟.</r> Deo grátias.",
+   "la": "<h>Lectio</h>\n<n>Postea dicto Jube Domne benedícere., si de Evangelio legendum fuerit, detur Benedictio:</n>\n⟦cf⟧<n>In choir (Cæremoniale n. 665, p. 189): at the blessing all bow to the knees; for the lesson of the Gospel all stand upright, head uncovered.</n>\n⟦c⟧<r>℣.</r> Jube Domne benedícere.\n⟦a⟧<r>℣.</r> Jube Dómine benedícere.\n<r>Benedictio.</r> Divínum auxílium máneat semper nobíscum.\n<r>℟.</r> Amen.\n⟦c⟧<n>Lectio de Evangelio: “De Evangelio occurrente legendum est” (p. 300): the Gospel of the day.</n>\n{GOSPEL}\n⟦a⟧<n>Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu non habuerint, dicant:</n>\n⟦a⟧<r>Secúndum Joánnem. Cap. 1.</r>\n⟦a⟧<c>I</c>n princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. Hoc erat in princípio apud Deum. Omnia per ipsum facta sunt: et sine ipso factum est nihil. Tu autem Dómine miserére nostri.\n⟦a⟧<r>℟.</r> Deo grátias.",
    "note": "{GOSPEL} = the day’s Gospel when the eye-read files give it (choir), else “in præparatione”."
   },
   "pretiosa_lectio_const": {
    "pages": "v1 pdf 112 (p. 26); v1 pdf 389 (p. 304: “Et loco Lectionis de Evangelio legendum est de Constitutionibus, hoc modo”)",
-   "la": "<h>Lectio</h>\n<n>Si vero de Constitutionibus, detur Benedictio:</n>\n⟦cf⟧<n>In choir (Cæremoniale n. 665, p. 189): at the blessing all bow to the knees; for the lesson all sit except the reader.</n>\n<r>℣.</r> Jube Domne benedícere.\n<r>Benedictio.</r> Reguláribus disciplínis ínstruat nos Magíster cæléstis.\n<r>℟.</r> Amen.\n⟦a⟧<n>De Constitutionibus extra Chorum aut Capitulum dicatur</n>\n<r>Lectio. Prolog.</r>\n<c>Q</c>uoniam ex præcépto Régulæ jubémur habére cor unum et ánimam unam in Dómino: justum est ut qui sub una Régula et uníus professiónis voto vívimus, unifórmes in observántiis canónicæ Religiónis inveniámur. Tu autem Dómine miserére nostri.\n<r>℟.</r> Deo grátias."
+   "la": "<h>Lectio</h>\n<n>Si vero de Constitutionibus, detur Benedictio:</n>\n⟦cf⟧<n>In choir (Cæremoniale n. 665, p. 189): at the blessing all bow to the knees; for the lesson all sit except the reader.</n>\n⟦c⟧<r>℣.</r> Jube Domne benedícere.\n⟦a⟧<r>℣.</r> Jube Dómine benedícere.\n<r>Benedictio.</r> Reguláribus disciplínis ínstruat nos Magíster cæléstis.\n<r>℟.</r> Amen.\n⟦a⟧<n>De Constitutionibus extra Chorum aut Capitulum dicatur</n>\n<r>Lectio. Prolog.</r>\n<c>Q</c>uoniam ex præcépto Régulæ jubémur habére cor unum et ánimam unam in Dómino: justum est ut qui sub una Régula et uníus professiónis voto vívimus, unifórmes in observántiis canónicæ Religiónis inveniámur. Tu autem Dómine miserére nostri.\n<r>℟.</r> Deo grátias."
   },
   "pretiosa_finis": {
    "pages": "v1 pdf 112-113 (pp. 26-27)",
@@ -138,5 +138,8 @@
  "not_ok": [
   "vol. 2 copies of these pages compared by OCR only, not by eye",
   "Prime and Compline: the Martyrology itself (mart1890.json) is not inserted here"
+ ],
+ "rulings": [
+  "10 Dec 2026, Joseph: praying alone say 'Jube Dómine benedícere' and omit the Compline blessing."
  ]
 }
