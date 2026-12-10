@@ -820,7 +820,7 @@
     "nunc": "Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ."
    },
    "not_ok": [],
-   "note": "Read from the page images (vol. 2, appendix pp. 1*-10*). Psalms printed in full are not retyped.",
+   "note": "Read from the page images (vol. 2, appendix pp. 1*-10*). Psalms printed in full are not retyped. Resp. ix: after the Glória the book prints 'Glória Patri. Christus Deus noster.' (the repeat after the Glória is 'Christus Deus noster').",
    "mat": {
     "invit": "Solemnitátem Vírginis Maríæ celebrémus: * Christum ejus Fílium adorémus Dóminum.",
     "hymn": [
@@ -836,6 +836,16 @@
       8,
       18,
       23
+     ],
+     [
+      44,
+      45,
+      86
+     ],
+     [
+      95,
+      96,
+      97
      ]
     ],
     "nants": [
@@ -843,23 +853,53 @@
       "Ecce tu pulchra es amíca mea, ecce tu pulchra, óculi tui columbárum.",
       "Sicut lílium inter spinas, sic amíca mea inter fílias.",
       "Favus distíllans lábia tua sponsa, et odor vestimentórum tuórum sicut odor thuris."
+     ],
+     [
+      "Emissiónes tuæ, paradísus malórum punicórum cum pomórum frúctibus.",
+      "Fons hortórum, púteus aquárum vivéntium, quæ fluunt ímpetu de Líbano.",
+      "Véniat diléctus meus in hortum suum, ut cómedat fructum pomórum suórum."
+     ],
+     [
+      "Veni in hortum meum soror mea sponsa: méssui myrrham meam cum aromátibus meis.",
+      "Comedi favum cum melle meo, bibi vinum meum cum lacte meo.",
+      "Talis est diléctus meus, et ipse est amícus meus, fíliæ Jerúsalem."
      ]
     ],
     "nvr": [
      [
       "Sancta Dei Génitrix Virgo semper María.",
       "Intercéde pro nobis ad Dóminum Deum nostrum."
+     ],
+     [
+      "Post partum Virgo invioláta permansísti.",
+      "Dei Génitrix intercéde pro nobis."
+     ],
+     [
+      "Speciósa facta es et suávis.",
+      "In delíciis tuis sancta Dei Génitrix."
      ]
     ],
     "lesson_heads": {
      "1": "Incípiunt Cántica Canticórum. Lectio j. Cap. 1.",
      "2": "Lectio ij.",
-     "3": "Lectio iij."
+     "3": "Lectio iij.",
+     "4": "Sermo sancti Joánnis Chrysóstomi. (Apud Metaphrast.) Lectio iv.",
+     "5": "Lectio v.",
+     "6": "Lectio vj.",
+     "7": "Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 11.",
+     "8": "Lectio viij.",
+     "9": "Lectio ix."
     },
     "lessons": {
      "1": "Osculetur me ósculo oris sui: quia melióra sunt úbera tua vino, fragrántia unguéntis óptimis. Oleum effúsum nomen tuum: ideo adolescéntulæ dilexérunt te. Trahe me: post te currémus in odórem unguentórum tuórum. Introdúxit me rex in cellária sua: exsultábimus, et lætábimur in te, mémores úberum tuórum super vinum: recti díligunt te. Nigra sum, sed formósa, fíliæ Jerúsalem, sicut tabernácula Cedar, sicut pelles Salomónis.",
      "2": "Nolite me consideráre quod fusca sim, quia decolorávit me sol: fílii matris meæ pugnavérunt contra me, posuérunt me custódem in víneis: víneam meam non custodívi. Indica mihi, quem díligit ánima mea, ubi pascas, ubi cubes in merídie, ne vagári incípiam post greges sodálium tuórum. Si ignóras te, o pulchérrima inter mulíeres, egrédere, et abi post vestígia gregum, et pasce hædos tuos juxta tabernácula pastórum. Equitátui meo in cúrribus Pharaónis assimilávi te amíca mea. Pulchræ sunt genæ tuæ sicut túrturis: collum tuum sicut monília.",
-     "3": "Murenulas áureas faciémus tibi, vermiculátas argénto. Dum esset rex in accúbitu suo, nardus mea dedit odórem suum. Fascículus myrrhæ diléctus meus mihi, inter úbera mea commorábitur. Botrus cypri diléctus meus mihi, in víneis Engáddi. Ecce tu pulchra es amíca mea, ecce tu pulchra es, óculi tui columbárum. Ecce tu pulcher es dilécte mi, et decórus. Léctulus noster flóridus: tigna domórum nostrárum cédrina, laqueária nostra cypréssina."
+     "3": "Murenulas áureas faciémus tibi, vermiculátas argénto. Dum esset rex in accúbitu suo, nardus mea dedit odórem suum. Fascículus myrrhæ diléctus meus mihi, inter úbera mea commorábitur. Botrus cypri diléctus meus mihi, in víneis Engáddi. Ecce tu pulchra es amíca mea, ecce tu pulchra es, óculi tui columbárum. Ecce tu pulcher es dilécte mi, et decórus. Léctulus noster flóridus: tigna domórum nostrárum cédrina, laqueária nostra cypréssina.",
+     "4": "Dei Fílius non dívitem aut locuplétem áliquam féminam sibi Matrem elégit; sed beátam Vírginem illam, cujus ánima virtútibus ornáta erat. Cum enim beáta María supra omnem hóminum natúram castitátem serváret, proptérea Christum Dóminum in ventre concépit. Ad hanc ígitur sanctíssimam Vírginem, et Dei Matrem accurréntes, ejus patrocínii utilitátem assequámur. Itaque quæcúmque estis vírgines, ad Matrem Dómini confúgite. Illa enim pulchérrimam, pretiosíssimam, et incorruptíbilem possessiónem patrocínio suo vobis conservábit.",
+     "5": "Magnum revéra miráculum, fratres dilectíssimi, fuit beáta semper Virgo María. Quid namque illa majus, aut illústrius ullo unquam témpore invéntum est, seu aliquándo inveníri póterit? Hæc sola cælum ac terram amplitúdine superávit. Quidnam illa sánctius? Non Prophétæ, non Apóstoli, non Mártyres, non Patriárchæ, non Angeli, non Throni, non Dominatiónes, non Séraphim, non Chérubim: non dénique áliud quídpiam inter creátas res visíbiles aut invisíbiles majus, aut excelléntius inveníri potest. Eadem Ancílla Dei est et Mater: éadem Virgo et Génitrix.",
+     "6": "Hæc ejus Mater est, qui a Patre ante omne princípium génitus fuit, quem ángeli et hómines agnóscunt Dóminum rerum ómnium. Visne cognóscere, quanto Virgo hæc præstántior sit cæléstibus Poténtiis? Illæ cum timóre et tremóre assístunt, fáciem velántes suam; hæc humánum genus illi offert, quem génuit. Per hanc et peccatórum véniam conséquimur. Ave ígitur Mater, cælum, puélla, virgo, thronus, Ecclésiæ nostræ decus, glória, et firmaméntum; assídue pro nobis precáre Jesum, Fílium tuum, et Dóminum nostrum, ut per te misericórdiam inveníre in die judícii, et quæ repósita sunt iis, qui díligunt Deum, bona cónsequi possímus, grátia et benignitáte Dómini nostri Jesu Christi: cum quo Patri simul et sancto Spirítui sit glória, honor et impérium, nunc et semper in sæcula sæculórum. Amen.",
+     "7": "Magnæ devotiónis et fídei hæc múlier osténditur, quæ, Scribis et Pharisæis Dóminum tentántibus simul et blasphemántibus, tanta ejus Incarnatiónem præ ómnibus sinceritáte cognóscit, tanta fidúcia confitétur, ut et præséntium prócerum calúmniam, et futurórum confúndat hæreticórum perfídiam. Nam sicut tunc Judæi, sancti Spíritus ópera blasphemándo, verum consubstantialémque Patri Dei Fílium negábant: sic hærétici póstea, negándo Maríam semper Vírginem, sancti Spíritus operánte virtúte, nascitúro cum humánis membris Unigénito Dei carnis suæ matériam ministrásse, verum, consubstantialémque Matri Fílium hóminis fatéri non debére dixérunt.",
+     "8": "Sed si caro Verbi Dei secúndum carnem nascéntis a carne Vírginis Matris pronuntiátur extránea, sine causa venter, qui eam portásset, et úbera, quæ lactássent, beatificántur. Dicit enim Apóstolus: Quia misit Deus Fílium suum factum ex mulíere, factum sub lege. Neque audiéndi sunt qui legéndum putant: Natum ex mulíere, factum sub lege, sed Factum ex mulíere: quia concéptus ex útero virgináli, carnem non de níhilo, non aliúnde, sed matérna traxit ex carne. Alióquin nec vere Fílius hóminis dicerétur, qui oríginem non habéret ex hómine.",
+     "9": "Et nos ígitur, his contra Eutychen dictis, extollámus vocem cum Ecclésia cathólica, cujus hæc múlier typum gessit: extollámus et mentem de médio turbárum, dicamúsque Salvatóri: Beátus venter qui te portávit, et úbera quæ suxísti. Vere enim beáta parens, quæ, sicut quidam ait, eníxa est puérpera Regem, qui cælum terrámque regit per sæcula."
     },
     "resp": {
      "1": [
@@ -894,9 +934,81 @@
        "Et super.",
        "Requiéscit."
       ]
+     ],
+     "4": [
+      "Solémnitas gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David:",
+      "Cujus vita ínclyta cunctas illústrat Ecclésias.",
+      [
+       "Regáli ex progénie María exórta refúlget."
+      ],
+      [
+       "Cujus vita ínclyta.",
+       false
+      ]
+     ],
+     "5": [
+      "Solémnitas tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo:",
+      "Ex te enim ortus est Sol justítiæ Christus Deus noster, qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
+      [
+       "Felix namque es, quæ sola Genitrícis dignitátem obtinuísti, et virginálem pudicítiam non amisísti."
+      ],
+      [
+       "Ex te enim.",
+       false
+      ]
+     ],
+     "6": [
+      "Ad nutum Dómini nostrum ditántis honórem,",
+      "Sicut spina rosam génuit Judæa Maríam.",
+      [
+       "Ut vítium virtus operíret, grátia culpam."
+      ],
+      [
+       "Sicut spina rosam.",
+       "Sicut spina rosam."
+      ]
+     ],
+     "7": [
+      "Regáli ex progénie María exórta refúlget:",
+      "Cujus précibus nos adjuvári mente et spíritu devotíssime póscimus.",
+      [
+       "Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ."
+      ],
+      [
+       "Cujus précibus.",
+       false
+      ]
+     ],
+     "8": [
+      "Corde et ánimo Christo canámus glóriam,",
+      "In hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ.",
+      [
+       "Cum jucunditáte solemnitátem sanctæ Maríæ celebrémus."
+      ],
+      [
+       "In hac sacra solemnitáte.",
+       false
+      ]
+     ],
+     "9": [
+      "Felix namque es sacra Virgo María, et omni laude digníssima,",
+      "Quia ex te ortus est Sol justítiæ Christus Deus noster.",
+      [
+       "Ora pro pópulo, intérveni pro clero, intercéde pro devóto feminéo sexu: séntiant omnes tuum juvámen, quicúmque célebrant tuam solemnitátem."
+      ],
+      [
+       "Quia ex te ortus est.",
+       "Christus Deus noster."
+      ]
      ]
-    }
-   }
+    },
+    "gospel7": "In illo témpore: Loquénte Jesu ad turbas, extóllens vocem quædam múlier de turba dixit illi: Beátus venter, qui te portávit, et úbera, quæ suxísti. Et réliqua.",
+    "homily7": "Homilía venerábilis Bedæ Presbyteri. (Lib. 4. Cap. 49. in Luc. 11.)"
+   },
+   "al": [
+    "Ora pro nobis sancta Dei Génitrix.",
+    "Ut digni efficiámur promissiónibus Christi."
+   ]
   }
  }
 }
