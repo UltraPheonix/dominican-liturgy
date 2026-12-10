@@ -909,5 +909,294 @@
   "not_ok": [
    "Vigil Office (homily, oratio): not printed in the Proper; must come from the Common/Ordo, not decided here"
   ]
+ },
+ "Desponsátio B. Maríæ Virg.": {
+  "pages": "v1 pdf 983-989 (book pp. 897-903)",
+  "title": "DIE XI. FEBRUARII. IN DESPONSATIONE B. MARIÆ VIRGINIS. TOTUM DUPLEX.",
+  "rubrics": [
+   "AD I. VESPERAS. Super Psalmos Aña. Hæc est Regína ... Psalmus Laudáte púeri. cum ceteris, pag. 145.",
+   "Hymnus. Hic genuflectitur usque ad Sumens illud Ave.",
+   "AD UTRUMQUE COMPLETORIUM. Omnia ut in Festis B. Mariæ Virginis, pag. 1*.",
+   "AD MATUTINUM. Hymnus Quem terra, pontus, æthera., pag. 2*.",
+   "¶ In tribus Nocturnis, Psalmi, Antiphonæ et Versiculi ut in Festis B. Mariæ Virginis, pag. 2*. et sequentibus; cetera ut hic sunt notata.",
+   "AD LAUDES ET PER HORAS ANTIPHONÆ. 1. Desponsátio ... Psalmus Dóminus regnávit. cum ceteris, pag. 17.",
+   "¶ Prædictæ duæ ultimæ Strophæ María Mater grátiæ. et Glória tibi Dómine. dicantur etiam ad Primam, Tertiam, Sextam et Nonam.",
+   "¶ Ante Septuagesimam, huic Antiphonæ addatur Allelúia. (after the Benedictus antiphon)",
+   "¶ Infra Septuagesimam non dicitur Allelúia. in ℟℟. Horarum.",
+   "AD II. VESPERAS. Super Psalmos Aña. Desponsátio ... Psalmus Dixit Dóminus. cum ceteris, ut in Communi unius Virginis, pag. 96*. Capitulum Ego quasi vitis., Hymnus Ave maris stella. cum ℣. Ora pro nobis. ut in j. Vesperis, pag. 897. et pag. 898."
+  ],
+  "v1.ant": "Hæc est Regína vírginum, quæ génuit Regem, velut rosa decóra Virgo. Dei Génitrix, per quam repérimus Deum et hóminem, alma Virgo, intercéde pro nobis ómnibus.",
+  "v1.cap": [
+   "Eccli. 24.",
+   "Ego quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis."
+  ],
+  "v1.resp": [
+   "Stirps Jesse virgam prodúxit, virgáque florem:",
+   "Et super hunc florem Requiéscit Spíritus almus.",
+   "Virgo Dei Génitrix virga est: flos Fílius ejus.",
+   "Et super hunc florem.",
+   "Requiéscit Spíritus almus."
+  ],
+  "v1.hymn": [
+   "Ave maris stella, / Dei Mater alma, / Atque semper Virgo, / Felix cæli porta.",
+   "Sumens illud Ave / Gabriélis ore, / Funda nos in pace, / Mutans nomen Hevæ.",
+   "Solve vincla reis, / Profer lumen cæcis: / Mala nostra pelle, / Bona cuncta posce.",
+   "Monstra te esse matrem: / Sumat per te preces, / Qui pro nobis Natus / Tulit esse tuus.",
+   "Virgo singuláris, / Inter omnes mitis, / Nos culpis solútos / Mites fac et castos.",
+   "Vitam præsta puram, / Iter para tutum: / Ut vidéntes Jesum / Semper collætémur.",
+   "Sit laus Deo Patri, / Summo Christo decus, / Spirítui sancto, / Tribus honor unus. Amen."
+  ],
+  "v1.vr": [
+   "Ora pro nobis sancta Dei Génitrix.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "v1.magn": "Beatíssimæ Vírginis Maríæ Desponsatiónem devotíssime celebrémus: ut ipsa pro nobis intercédat ad Dóminum Jesum Christum.",
+  "oratio": "Supplicationem servórum tuórum Deus miserátor exáudi: ut qui in Desponsatióne Dei Genitrícis et Vírginis congregámur, ejus intercessiónibus a te de instántibus perículis eruámur. Per eúmdem.",
+  "comm": {
+   "v1": {
+    "title": "Ante alias quascumque Memorias, fiat Memoria de S. Joseph Confessore, Sponso beatæ Mariæ V.:",
+    "ant": "Exsúrgens Joseph a somno fecit sicut præcépit ei Angelus Dómini, et accépit Cónjugem suam.",
+    "vr": [
+     "Amávit eum Dóminus, et ornávit eum.",
+     "Stolam glóriæ índuit eum."
+    ],
+    "oratio": "Beati Patriárchæ Joseph, sanctíssimæ Genitrícis tuæ Sponsi, quæsumus Dómine, méritis adjuvémur: ut quod possibílitas nostra non óbtinet ejus nobis intercessióne donétur. Qui vivis."
+   },
+   "laud": {
+    "title": "Ante aliam quamcumque Memoriam fiat Memoria de S. Joseph:",
+    "ant": "Ipse Jesus erat incípiens quasi annórum trigínta, ut putabátur, fílius Joseph.",
+    "vr": [
+     "Justus germinábit sicut lílium.",
+     "Et florébit in ætérnum ante Dóminum."
+    ],
+    "oratio": "Beati Patriárchæ Joseph, sanctíssimæ Genitrícis tuæ Sponsi, quæsumus Dómine, méritis adjuvémur: ut quod possibilitas nostra non óbtinet ejus nobis intercessióne donétur. Qui vivis."
+   },
+   "v2": {
+    "title": "Ante alias quascumque Memorias fiat Memoria de S. Joseph:",
+    "ant": "Ecce fidélis servus et prudens, quem constítuit Dóminus super famíliam suam.",
+    "vr": [
+     "Amávit eum Dóminus, et ornávit eum.",
+     "Stolam glóriæ índuit eum."
+    ],
+    "oratio": "Beati Patriárchæ Joseph, sanctíssimæ Genitrícis tuæ Sponsi, quæsumus Dómine, méritis adjuvémur: ut quod possibílitas nostra non óbtinet ejus nobis intercessióne donétur. Qui vivis."
+   }
+  },
+  "mat.invit": "Desponsatiónem Vírginis Maríæ celebrémus * Christum ejus Fílium adorémus Dóminum.",
+  "benedictions": {
+   "1": "Alma Virgo vírginum intercédat pro nobis ad Dóminum.",
+   "2": "Sancta Dei Génitrix sit nobis auxiliátrix.",
+   "3": "Nos cum Prole pia benedícat Virgo María.",
+   "4": "Ab hoste malígno erípiat nos Dei Génitrix Virgo.",
+   "5": "Jesus Maríæ Fílius sit nobis clemens et propítius.",
+   "6": "Stella María maris succúrrat piíssima nobis.",
+   "7": "Evangélica léctio sit nobis salus et protéctio.",
+   "8": "In omni tribulatióne et angústia subvéniat nobis pia Virgo María.",
+   "9": "Ad societátem cívium supernórum perdúcat nos Regína angelórum."
+  },
+  "lesson_heads": {
+   "1": "IN I. NOCTURNO. Incípiunt Cántica canticórum. Lectio j. Cap. 1.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "IN II. NOCTURNO. Sermo sancti Bernárdi Abbátis. (Ex Hom. 2. super Missus est.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "IN III. NOCTURNO. Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 1.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "gospel7": "Cum esset desponsáta Mater Jesu María Joseph, ántequam convenírent, invénta est in útero habens de Spíritu sancto. Et réliqua.",
+  "homily7": "Homilía sancti Hierónymi Presbyteri. (Lib. 1. Comm. in cap. 1. Matthæi.)",
+  "lessons": {
+   "1": "Osculetur me ósculo oris sui: quia melióra sunt úbera tua vino, fragrántia unguéntis óptimis. Oleum effúsum nomen tuum: ídeo adolescéntulæ dilexérunt te. Trahe me: post te currémus in odórem unguentórum tuórum. Introdúxit me rex in cellária sua: exsultábimus et lætábimur in te, mémores úberum tuórum super vinum: recti díligunt te. Nigra sum, sed formósa, fíliæ Jerúsalem, sicut tabernácula Cedar, sicut pelles Salomónis.",
+   "2": "Nolite me consideráre quod fusca sim, quia decolorávit me sol: fílii matris meæ pugnavérunt contra me, posuérunt me custódem in víneis: víneam meam non custodívi. Indica mihi, quem díligit ánima mea, ubi pascas, ubi cubes in merídie, ne vagári incípiam post greges sodálium tuórum. Si ignóras te o pulchérrima inter mulíeres, egrédere, et abi post vestígia gregum, et pasce hædos tuos juxta tabernácula pastórum. Equitátui meo in cúrribus Pharaónis assimilávi te amíca mea. Pulchræ sunt genæ tuæ sicut túrturis: collum tuum sicut monília.",
+   "3": "Murenulas áureas faciémus tibi, vermiculátas argénto. Dum esset rex in accúbitu suo, nardus mea dedit odórem suum. Fascículus myrrhæ diléctus meus mihi, inter úbera mea commorábitur. Botrus cypri diléctus meus mihi, in víneis Engáddi. Ecce tu pulchra es amíca mea, ecce tu pulchra es, óculi tui columbárum. Ecce tu pulcher es dilécte mi, et decórus. Léctulus noster flóridus: tigna domórum nostrárum cédrina, laqueária nostra cypressína.",
+   "4": "Oportebat a príncipe mundi aliquándiu celári divíni consílii sacraméntum: non quod Deus, si palam opus suum fácere vellet, impedíri posse ab illo metúeret; sed quia ipse, qui non solum poténter, sed étiam sapiénter quæcúmque vóluit, fecit, sicut in ómnibus opéribus suis quasdam rerum vel témporum congruéntias propter órdinis pulchritúdinem serváre consuévit: ita in hoc quoque tam magnífico ópere suo, nostræ vidélicet Reparatiónis, non tantum poténtiam suam, sed et prudéntiam osténdere vóluit.",
+   "5": "Conveniens ergo erat, ut suáviter quoque ómnia, cæléstia scílicet et terréna dispóneret, quaténus et illinc dejíciens inquiétum, réliquos in pace firmáret: et hic debellatúrus ínvidum, nobis prius suæ humilitátis et mansuetúdinis valde necessárium exémplum relínqueret: sicque mirábili fíeret moderámine sapiéntiæ, ut et suis suávis, et hóstibus fortis apparéret.",
+   "6": "Quid enim prodésset diábolum a Deo vinci, nobis manéntibus supérbis? Necessário ígitur desponsáta est María Joseph, quando per hoc et a cánibus Sanctum abscónditur, et a Sponso virgínitas comprobátur, et Vírginis tam verecúndiæ párcitur quam famæ providétur. Quid sapiéntius? Quid dígnius divína providéntia? Uno tali consílio secrétis cæléstibus et admíttitur testis, et exclúditur hostis, et íntegra servátur fama Vírginis Matris.",
+   "7": "Quare non de símplici vírgine, sed de desponsáta concípitur? Primum, ut per generatiónem Joseph orígo Maríæ monstrarétur; secúndo, ne lapidarétur a Judæis ut adúltera; tértio, ut in Ægyptum fúgiens habéret solátium. Martyr Ignátius étiam quartam áddidit causam cur a desponsáta concéptus sit: Ut partus, ínquiens, ejus celarétur diábolo, dum eum putat non de vírgine, sed de uxóre generátum.",
+   "8": "Antequam convenírent, invénta est in útero habens de Spíritu sancto. Non ab álio invénta est nisi a Joseph, qui pene licéntia maritáli futúræ uxóris ómnia nóverat. Quod autem dícitur, Antequam convenírent, non séquitur ut póstea convénerint: sed Scriptúra quod factum non sit osténdit.",
+   "9": "Joseph autem vir ejus, cum esset justus, et nollet eam tradúcere, vóluit occúlte dimíttere eam. Si quis fornicáriæ conjúngitur, unum corpus effícitur: et in lege præcéptum est, non solum reos, sed et cónscios críminum obnóxios esse peccáti: quómodo Joseph, cum crimen celáret uxóris, justus scríbitur? Sed hoc testimónium Maríæ est, quod Joseph sciens illíus castitátem, et admírans quod evénerat, celat siléntio cujus mystérium nesciébat."
+  },
+  "resp": {
+   "1": [
+    "Hódie desponsáta est beáta Virgo María ex progénie David, per quam salus mundi credéntibus appáruit:",
+    "Cujus vita gloriósa lucem dedit sæculo.",
+    [
+     "Beatíssimæ Vírginis Maríæ Desponsatiónem devotíssime celebrémus."
+    ],
+    [
+     "Cujus vita gloriósa lucem dedit sæculo.",
+     false
+    ]
+   ],
+   "2": [
+    "Gloriósæ Vírginis Maríæ Desponsatiónem digníssimam recolámus:",
+    "Cujus Dóminus humilitátem respéxit: quæ Angelo nuntiánte concépit Redemptórem mundi.",
+    [
+     "Hódie desponsáta est beáta Virgo María ex progénie David."
+    ],
+    [
+     "Cujus Dóminus humilitátem respéxit.",
+     false
+    ]
+   ],
+   "3": [
+    "Stirps Jesse virgam prodúxit, virgáque florem:",
+    "Et super hunc florem Requiéscit Spíritus almus.",
+    [
+     "Virgo Dei Génitrix virga est: flos Fílius ejus."
+    ],
+    [
+     "Et super hunc florem.",
+     "Requiéscit Spíritus almus."
+    ]
+   ],
+   "4": [
+    "Desponsátio gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David:",
+    "Cujus vita ínclyta cunctas illústrat Ecclésias.",
+    [
+     "Regáli ex progénie María exórta refúlget."
+    ],
+    [
+     "Cujus vita ínclyta cunctas illústrat Ecclésias.",
+     false
+    ]
+   ],
+   "5": [
+    "Desponsátio tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo:",
+    "Ex te enim ortus est Sol justítiæ Christus Deus noster, qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
+    [
+     "Felix namque es, quæ sola Genitrícis dignitátem obtinuísti, et virginálem pudicítiam non amisísti."
+    ],
+    [
+     "Ex te enim ortus est Sol justítiæ.",
+     false
+    ]
+   ],
+   "6": [
+    "Ad nutum Dómini nostrum ditántis honórem,",
+    "Sicut spina rosam génuit Judæa Maríam.",
+    [
+     "Ut vítium virtus operíret, grátia culpam."
+    ],
+    [
+     "Sicut spina rosam.",
+     "Sicut spina rosam."
+    ]
+   ],
+   "7": [
+    "Regáli ex progénie María exórta refúlget:",
+    "Cujus précibus nos adjuvári, mente et spíritu devotíssime póscimus.",
+    [
+     "Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ."
+    ],
+    [
+     "Cujus précibus.",
+     false
+    ]
+   ],
+   "8": [
+    "Corde et ánimo Christo canámus glóriam,",
+    "In hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ.",
+    [
+     "Cum jucunditáte Desponsatiónem sanctæ Maríæ celebrémus."
+    ],
+    [
+     "In hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ.",
+     false
+    ]
+   ],
+   "9": [
+    "Felix namque es sacra Virgo María, et omni laude digníssima,",
+    "Quia ex te ortus est Sol justítiæ Christus Deus noster.",
+    [
+     "Ora pro pópulo, intérveni pro clero, intercéde pro devóto femíneo sexu: séntiant omnes tuum juvámen, quicúmque célebrant tuam Desponsatiónem."
+    ],
+    [
+     "Quia ex te ortus est Sol justítiæ.",
+     "Christus Deus noster."
+    ]
+   ]
+  },
+  "al": [
+   "Ora pro nobis sancta Dei Génitrix.",
+   "Ut digni efficiámur promissiónibus Christi."
+  ],
+  "laud.ant": [
+   "Desponsátio gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David.",
+   "Desponsátio est hódie sanctæ Maríæ Vírginis, cujus vita ínclyta cunctas illústrat ecclésias.",
+   "Regáli ex progénie María exórta refúlget: cujus précibus nos adjuvári, mente et spíritu devotíssime póscimus.",
+   "Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ.",
+   "Cum jucunditáte Desponsatiónem sanctæ Maríæ celebrémus, ut ipsa pro nobis intercédat ad Dóminum Jesum Christum."
+  ],
+  "laud.cap": [
+   "Eccli. 24.",
+   "Ego quasi vitis fructificávi suavitátem odóris: et flores mei fructus honóris et honestátis."
+  ],
+  "laud.hymn": [
+   "O gloriosa Dómina, / Excélsa supra sídera: / Qui te creávit próvide / Lactásti sacro úbere.",
+   "Quod Heva tristis ábstulit / Tu reddis almo gérmine: / Intrent ut astra flébiles, / Cæli fenéstra facta es.",
+   "Tu Regis alti jánua / Et porta lucis fúlgida: / Vitam datam per Vírginem / Gentes redémptæ pláudite.",
+   "Maria Mater grátiæ / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+  ],
+  "laud.vr": [
+   "Elégit eam Deus, et præelégit eam.",
+   "Et habitáre eam facit in tabernáculo suo."
+  ],
+  "laud.bened": "Desponsatiónem hodiérnam perpétuæ Vírginis Genitrícis Dei Maríæ solémniter celebrémus, qua celsitúdo throni procéssit.",
+  "prime": {
+   "rb_vr": "℟. Jesu Christe. ℣. Qui natus es de Vírgine María."
+  },
+  "tert": {
+   "cap": [
+    "",
+    "Ego quasi vitis. (ut in Laudibus)"
+   ],
+   "rb": [
+    "Sancta Dei Génitrix, Virgo semper María, * Allelúia, allelúia. Sancta Dei Génitrix. ℣. Intercéde pro nobis ad Dóminum Deum nostrum. Allelúia. Glória. Sancta Dei Génitrix."
+   ],
+   "vr": [
+    "Post partum Virgo invioláta permansísti.",
+    "Dei Génitrix intercéde pro nobis."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Eccli. 24.",
+    "Transite ad me omnes qui concupíscitis me, et a generatiónibus meis implémini: spiritus enim meus super mel dulcis, et heréditas mea super mel et favum."
+   ],
+   "rb": [
+    "Post partum Virgo invioláta permansísti, * Allelúia, allelúia. Post partum Virgo. ℣. Dei Génitrix intercéde pro nobis. Allelúia. Glória. Post partum Virgo."
+   ],
+   "vr": [
+    "Speciósa facta es, et suávis.",
+    "In delíciis tuis sancta Dei Génitrix."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Eccli. 24.",
+    "Qui audit me, non confundétur: et qui operántur in me, non peccábunt. Qui elúcidant me, vitam ætérnam habébunt."
+   ],
+   "rb": [
+    "Speciósa facta es, et suávis, * Allelúia, allelúia. Speciósa. ℣. In delíciis tuis sancta Dei Génitrix. Allelúia. Glória. Speciósa."
+   ],
+   "vr": [
+    "Elégit eam Deus, et præelégit eam.",
+    "Et habitáre eam facit in tabernáculo suo."
+   ]
+  },
+  "v2.ant": "Desponsátio gloriósæ Vírginis Maríæ ex sémine Abrahæ, ortæ de tribu Juda, clara ex stirpe David.",
+  "v2.magn": "Desponsátio tua Dei Génitrix Virgo gáudium annuntiávit univérso mundo: ex te enim ortus est Sol justítiæ Christus Deus noster, qui solvens maledictiónem dedit benedictiónem, et confúndens mortem donávit nobis vitam sempitérnam.",
+  "note": "Read from the page images (160 dpi; doubtful marks at 400-600 dpi), 10 Dec 2026. The oratio (printed at I Vespers, Lauds and II Vespers, identical) ends 'Per eúmdem.'; first word in small capitals ('Supplicationem'). I Vespers hymn Ave maris stella printed in full (same text as 18 Dec.). The I Vespers responsory = R. iij of Matins. The Terce chapter is printed only as 'Capitulum Ego quasi vitis. ut in Laudibus.' (no reference printed there). Memoria of St Joseph at I Vespers, Lauds and II Vespers (comm): antiphon, ℣℟ and oratio (ends 'Qui vivis.'); the oratio prints 'possibílitas' (accented) at both Vespers but 'possibilitas' (unaccented) at Lauds; no comma after 'óbtinet' in all three. As printed: 'Regína' accented (I Vespers ant., benediction ix), 'mulíeres' accented (lesson ij), 'Presbyteri' unaccented, 'implémini' and 'spiritus' (unaccented) in the Sext chapter, capital 'Requiéscit' in R. iij / v1.resp (start of the repeat after Glória), 'ecclésias' lower-case in Lauds ant. 2. The Gospel of lesson vij is printed without 'In illo témpore'. Lesson iv prints 'Reparatiónis,non' (no space) → 'Reparatiónis, non'. Small-capital first words written unaccented ('Osculetur', 'Nolite', 'Murenulas', 'Oportebat', 'Conveniens', 'Quid', 'Quare', 'Antequam', 'Joseph', 'Transite', 'Qui', 'O gloriosa', 'Quod', 'Tu', 'Maria', 'Gloria').",
+  "not_ok": []
+ },
+ "S. Joseph Conf. et Sponsi B. Maríæ Virg.": {
+  "pages": "v1 pdf 984, 988, 989 (book pp. 898, 902, 903)",
+  "title": "Memoria de S. Joseph Confessore, Sponso beatæ Mariæ V. (in the Office of the Desponsatio, 11 Feb.)",
+  "oratio": "Beati Patriárchæ Joseph, sanctíssimæ Genitrícis tuæ Sponsi, quæsumus Dómine, méritis adjuvémur: ut quod possibílitas nostra non óbtinet ejus nobis intercessióne donétur. Qui vivis.",
+  "note": "Printed only inside the Office of the Desponsatio B. M. V. (11 Feb.): 'Ante alias quascumque Memorias, fiat Memoria de S. Joseph' at I Vespers, Lauds and II Vespers, each with its own antiphon and ℣℟ (see 'comm' of 'Desponsátio B. Maríæ Virg.'). Oratio ends 'Qui vivis.'; at Lauds the oratio prints 'possibilitas' unaccented.",
+  "not_ok": []
  }
 }
