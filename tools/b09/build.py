@@ -2886,12 +2886,18 @@ def fmat9(d, s, w, E):
     rows.append(hyrow9(hyres9(E, 'mat', d)))
     PS = E.get('_psalms') or (EYEPS9.get(cn) or (None,))[0] or [n[0] for n in cres(cn)['mat']['noct']]
     na = M.get('nants'); nv = M.get('nvr')
-    if tp and not E['_full'] and not three:     # Paschal time: one Nocturn; psalms and ℣. of the Common of the other season by the order of the Nocturns (TP Commons' rubric)
+    # a feast printed only in the Paschal form, one Nocturn under one antiphon, its own: SS. Coronæ spineæ (vol. 1 p. 1102: 'IN NOCTURNO.
+    # Super Psalmos Aña. ... Psalmus Beátus vir, qui non ábiit. cum duobus ceteris ut in j. Nocturno de Communi unius Martyris';
+    # benedictions 'secundum ordinem Nocturnorum')
+    one = isinstance(na, list) and len(na) == 1 and isinstance(na[0], list) and len(na[0]) == 1 and 'mat.nants' in E['_own']
+    if one or (tp and not E['_full'] and not three):     # Paschal time: one Nocturn; psalms and ℣. of the Common of the other season by the order of the Nocturns (TP Commons' rubric)
         noc = noct_of_feria(w); NM_ = E.get('_normal_mat') or {}
         a1 = na[0] if isinstance(na, list) and na and isinstance(na[0], str) else None
         v = g9(NM_, 'nvr', noc); v = [alla9(x) for x in v] if isinstance(v, list) else None
         if re.search(r'O\.\s?P\.', E['_title']): a1, v = None, None      # a Saint of the Order: other antiphons and ℣. (rubric), not yet wired
-        rows += ps_rows9([[p_] for p_ in PS[noc]], None, ('In Nocturno', 'Nocturn'), single=a1) if a1 else ps_rows9([[p_] for p_ in PS[noc]], [None, False, False], ('In Nocturno', 'Nocturn'))
+        if one: a1, v = na[0][0], (nv[0] if isinstance(nv, list) and nv and isinstance(nv[0], list) else None)
+        ps1 = PS[0] if one else PS[noc]
+        rows += ps_rows9([[p_] for p_ in ps1], None, ('In Nocturno', 'Nocturn'), single=a1) if a1 else ps_rows9([[p_] for p_ in ps1], [None, False, False], ('In Nocturno', 'Nocturn'))
         rows.append(P9(vr9(v) if v else ph9('Versus')))
         rows += mat_lessons9(d, M, [1, 2, 3], bset=noc)
         rows.append(tedeum9()); return rows
