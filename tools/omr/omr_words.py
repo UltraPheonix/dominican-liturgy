@@ -204,7 +204,8 @@ def initial_box(g, S, toks):
     best = None
     for j in range(1, n):
         x, y, w, h, a = st[j]
-        if h >= 1.9 * s and w >= 0.6 * s and y + ya > L[1]:
+        # an initial stands two lines of text high, its top at about the staff's bottom line (not the clef, on the staff)
+        if h >= 2.2 * s and w >= 0.9 * s and y + ya >= L[3] - 0.6 * s and y + ya + h >= L[3] + 2.0 * s:
             if best is None or h > best[3]: best = [x + xa, y + ya, w, h]
     return best
 
@@ -352,13 +353,27 @@ def page_parts(tome, i, d=None):
             c = np.full((h + 2 * m, w + 2 * m), 255, np.uint8); c[m:m + h, m:m + w] = g[y:y + h, x:x + w]
             f = os.path.join(tempfile.gettempdir(), 'omr_ini_%d_%d.png' % (i, len(crops))); cv2.imwrite(f, cv2.resize(c, None, fx=0.5, fy=0.5))
             crops.append(f); boxes[k] = {'box': ib, 'file': os.path.basename(f)}
+    known = INITIALS()
     if crops:
-        r = vocr(crops)
+        if known is None:
+            r = vocr(crops)
         for k, v in boxes.items():
-            t = ''.join(o['text'] for o in r.get(v['file'], [])).strip()
-            v['text'] = t if re.fullmatch(r'[A-ZÆŒ]', t) else ''
+            if known is not None:      # read once for the whole book against the book's own letters (omr_initials.py)
+                e = known.get(f'{tome}/{i:04d}/{k}', {})
+                v['text'] = e.get('letter', ''); v['how'] = e.get('how', 'not found')
+            else:
+                t = ''.join(o['text'] for o in r.get(v['file'], [])).strip()
+                v['text'] = t if re.fullmatch(r'[A-ZÆŒ]', t) else ''
         for f in crops: os.remove(f)
     return {'g': g, 'st': st, 'ocr': ocr, 'ini': boxes}
+
+
+_INI = []
+def INITIALS():
+    if not _INI:
+        f = 'omr_out/initials.json'
+        _INI.append(json.load(open(f)) if os.path.exists(f) else None)
+    return _INI[0]
 
 
 def join(P):
