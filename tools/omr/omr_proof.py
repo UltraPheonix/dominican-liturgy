@@ -34,5 +34,5 @@ for i in range(a, b + 1):
     pg = out.new_page(width=612, height=792)
     pg.insert_image(pg.rect, stream=buf.tobytes())
     pg.insert_text((20, 16), f'1862 Antiphonarium {tome}, pdf page {i + 1}', fontsize=8, color=(0.4, 0.4, 0.4))
-out.save(f'omr_proof/{tome}_{a}-{b}.pdf', garbage=3, deflate=True)
+if len(out): out.save(f'omr_proof/{tome}_{a}-{b}.pdf', garbage=3, deflate=True)
 print('omr_proof/%s_%d-%d.pdf' % (tome, a, b), len(out), 'pages')

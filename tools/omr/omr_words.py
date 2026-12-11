@@ -16,7 +16,7 @@ from omr_read import read_page
 
 ANCHOR = 'start'     # a syllable's place: its first vowel ('vowel') or its first letter ('start')
 OFF = 0.0            # notes from this many spaces before that place belong to it
-DP = (0.0, 1.0, 1.1)   # (where a run begins, after the letter; weight of a wide gap inside a run; how wide is wide) in spaces
+DP = None             # (tried: a best-fit cut, every syllable at least one note; it did worse)  (where a run begins, after the letter; weight of a wide gap inside a run; how wide is wide) in spaces
 GAP = None           # (before, after) in spaces: look for the widest gap between notes there and break the syllables at it
 VOW = set('aeiouyáéíóúýæœǽàèìòùäëïöüAEIOUYÁÉÍÓÚÝÆŒǼ')
 
@@ -255,7 +255,9 @@ def staff_gabc(S, ocr, W, g=None, initials=None):
     if notes: bars = [b for b in bars if b['x'] > min(n['x'] for n in notes)]     # strokes before the first note: the initial's
     if not syl:
         if notes: check.append('no words found under the staff')
-        return {'clef': S['clef'], 'syl': [], 'gabc': '', 'check': check}
+        return {'clef': S['clef'], 'syl': [], 'gabc': '', 'check': check, 'ys': S['ys'], 'x0': S['x0'], 'x1': S['x1'], 's': S['s'],
+                'place': [{'t': '', 'x': S['x0'], 'notes': [[n['x'], n['yc'], n['p']] for n in notes]}], 'bars': bars_of(S, notes),
+                'unknown': [[i['x'], i['y'], i['w'], i['h']] for i in S['items'] if i['t'] == '?']}
     # notes to syllables: each note to the last syllable that begins (less a little) at or before it
     starts = [(sy['x'] if ANCHOR == 'vowel' else sy['x0']) - OFF * s for sy in syl]
     for i in range(len(syl) - 1, -1, -1):            # a sign without notes (the versicle) takes none
@@ -315,8 +317,12 @@ def staff_gabc(S, ocr, W, g=None, initials=None):
         nxt = starts[i + 1] if i + 1 < len(syl) else 1e9
         last = max([n['x'] for n in groups[i]], default=sy['x0'])
         while bi < len(bars) and bars[bi]['x'] < nxt + 0.3 * s:
-            if bars[bi]['x'] > last - 0.2 * s:
-                out.append(' (' + bars[bi]['k'] + ')')
+            k = bars[bi]['k']
+            # the book's thin line through the whole staff between words, where the text has no stop: left out, as
+            # GregoBase does (Joseph, 11 Dec 2026: "Remove it"); a full bar after a stop (, ; : . ? !) or * is a bar
+            divider = k == ':' and not re.search(r'[,;:.?!*]\s*$', sy['t'])
+            if bars[bi]['x'] > last - 0.2 * s and not divider:
+                out.append(' (' + k + ')')
             bi += 1
     gabc = '(' + S['clef'] + ')' + ''.join(out)
     if any(sy['t'] and not any(c in VOW for c in sy['t']) for sy in syl): check.append('a syllable without a vowel')
