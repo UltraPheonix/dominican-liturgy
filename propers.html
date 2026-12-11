@@ -38,12 +38,19 @@
       <button type="button" class="od-b" id="psPrev" aria-label="The day before">‹</button>
       <input type="date" id="psDate" aria-label="The day">
       <button type="button" class="od-b" id="psNext" aria-label="The day after">›</button>
-      <span class="od-seg" role="group" aria-label="Language"><button type="button" id="psEn" aria-pressed="true">English</button><button type="button" id="psBoth" aria-pressed="false">Latin and English</button></span>
-      <button type="button" class="od-b od-print" id="psPrint">Print</button>
+      <button type="button" class="od-b" id="psToday">Today</button>
+    </div>
+    <div class="ps-opts hide-print" id="psOpts">
+      <div class="ps-o" id="psMassRow" hidden><span class="ps-l">Mass</span><select id="psMass" aria-label="The Mass"></select></div>
+      <div class="ps-o"><span class="ps-l">Language</span><span class="od-seg" role="group" aria-label="Language"><button type="button" data-k="sl" data-v="en">English</button><button type="button" data-k="sl" data-v="both">Latin &amp; English</button></span></div>
+      <div class="ps-o"><span class="ps-l">Calendar</span><span class="od-seg" role="group" aria-label="Calendar"><button type="button" data-k="cal" data-v="1960">1960</button><button type="button" data-k="cal" data-v="1939">1939</button></span></div>
+      <div class="ps-o"><span class="ps-l">Paper</span><span class="od-seg" role="group" aria-label="Paper"><button type="button" data-k="paper" data-v="a4">A4</button><button type="button" data-k="paper" data-v="letter">Letter</button></span></div>
+      <div class="ps-o"><span class="ps-l">Print as</span><span class="od-seg" role="group" aria-label="Print as"><button type="button" data-k="bind" data-v="fold">Folded booklet</button><button type="button" data-k="bind" data-v="sheets">Single pages</button></span></div>
+      <button type="button" class="ps-print" id="psPrint">Print or save as PDF</button>
     </div>
     <p class="ps-msg" id="psMsg" hidden></p>
-    <div class="ps-frame"><iframe id="psFrame" title="The propers sheet" loading="eager"></iframe></div>
-    <p class="od-foot">Printed folded: two small pages to each side of the paper; print on both sides, flip on the short edge, and fold. More choices on the <a href="booklet.html">Booklets</a> page.</p>
+    <div class="ps-frame"><span class="ps-wait" aria-live="polite">Making the sheet…</span><iframe id="psFrame" title="The propers sheet" loading="eager"></iframe></div>
+    <p class="od-foot" id="psFoot"></p>
   </main>
 </div>
   <script src="data/masses.js"></script>

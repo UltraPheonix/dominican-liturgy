@@ -10,6 +10,8 @@
   // tr=facing|below|none (the people's English), paper=a4|letter, skip=<ids> (the day's special rites left out)
   var BUILDER = !params.get('b');
   var EMBED = params.get('embed') === '1', AUTOPRINT = params.get('print') === '1';
+  // in a frame, a new day or Mass is only a new #hash, which the browser does not reload: build afresh (propers.html, the builder)
+  if (EMBED) window.addEventListener('hashchange', function () { location.reload(); });
   // chk=1: the builder's hidden frame that lays out the other booklets only to count their pages and see that every page
   // fits (js/bbuilder.js checkNext). Nobody sees it, so its pictures are not downloaded: each keeps its address in
   // data-src, and its place on the page is held by its frame's proportions (CSS, PD_DIMS), so the pages break the same.
@@ -1153,6 +1155,12 @@
   function congEn(t) { if (TRANS !== 'none' && t) paraEn(t, {cls: 'en-under'}); }
   // ---- the Propers Sheet: a box with the Mass's name, then each proper under its name in capitals with its source, in the
   // Mass's order; the readings in full; a commemoration under its own red line; the Preface by its name and text
+  // a weekday that takes the Sunday's Mass is a feria (its rank, js/app.js dayInfo, as js/today.js names it): say so
+  function sheetTitle() {
+    var t = feastEnglish(), di = {}; try { di = A.dayInfo(S.date) || {}; } catch (e) {}
+    // (or the Sunday's Mass chosen in place of the day's feast, R. 270 a)
+    return S.date.getDay() !== 0 && /(^|\s)Sunday\b/.test(t) && (/^Feria|feria/.test(di.rank || '') || (di.key && di.key !== S.key)) ? 'Feria · Mass of the ' + t : t;
+  }
   function buildSheet(seq) {
     curCols = 1;
     var SH = function (t, ref) { U(el('p', {class: 's-h'}, [el('b', {text: t}), ref ? el('span', {class: 's-ref', text: ref}) : '']), {keep: true}); };
@@ -1160,7 +1168,7 @@
     var inc = (function () { var i0 = seq.filter(function (x) { return x.t === 'chant' && x.p === 'in'; })[0]; var t = i0 && (TX['c:' + (i0.c.id || '')] || i0.c.vtext || ''); return t ? t.split(/\s+/).slice(0, 3).join(' ').replace(/[,.:;*]+$/, '') : ''; })();
     var col = A.massColor ? A.massColor(S.key, S.date) : '';
     U(el('div', {class: 's-title'}, [el('div', {class: 's-cr', 'aria-hidden': 'true', text: '✠'}), el('div', {class: 's-t1', text: 'Traditional Latin Mass · Dominican Rite'}),
-      el('div', {class: 's-t2', text: feastEnglish()}),
+      el('div', {class: 's-t2', text: sheetTitle()}),
       el('div', {class: 's-t3'}, ['Mass Proper · ' + dateLine(S.date) + ' · Mass ', inc ? el('i', {text: inc}) : '', col ? ' · ' + String(col).toLowerCase() : ''])]), {keep: true});
     var NAME = {in: 'Introit', gr: 'Gradual', al: 'Alleluia', tr: 'Tract', se: 'Sequence', of: 'Offertory', co: 'Communion'};
     var ORN = {or: 'Collect', se: 'Secret', pc: 'Postcommunion', sp: 'Prayer over the people'};

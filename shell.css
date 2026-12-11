@@ -1654,10 +1654,26 @@ body.en-only #office .o-lp.ant > .o-en > .r:first-child { display: inline-block;
 body.en-only #office .o-lp.vr > .o-en > .r:first-child { display: inline-block; width: 1.9em; text-indent: 0; }
 body.en-only #office .o-lp.vs > .o-en > .r.vn:first-child { display: block; position: absolute; left: 0; top: .55em; width: 1.6em; text-align: right; font-size: .62em; line-height: 1; color: var(--muted); }
 body.en-only #office .o-lp.no-en > .o-la { display: block; }
-/* the Propers Sheet page (propers.html, js/propers.js): the sheet in a frame under the day's bar */
-.ps-frame { position: relative; margin: 10px -6px 0; border-radius: 10px; background: color-mix(in srgb, var(--ink) 5%, transparent); min-height: 300px; transition: opacity .3s; }
-.ps-frame.wait { opacity: .55; }
-.ps-frame iframe { display: block; width: 100%; height: 900px; border: 0; background: transparent; }
+/* the Propers Sheet page (propers.html, js/propers.js): the day, its options, and the sheet in a frame below */
+.ps-opts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 12px; align-items: center; margin: 6px 0 10px; }
+.ps-o { display: contents; }
+.ps-o[hidden] { display: none; }
+.ps-l { font-family: var(--caps); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.ps-opts .od-seg { flex-wrap: wrap; }
+.ps-opts .od-seg button { padding: 5px 12px; min-height: 34px; font-size: 15px; }
+.ps-opts .od-seg button[aria-pressed=true] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.ps-opts .od-seg button + button { margin-left: -1px; }
+.ps-opts .od-seg button:first-child { border-radius: 999px 0 0 999px; } .ps-opts .od-seg button:last-child { border-radius: 0 999px 999px 0; }
+#psMass { font: 15px var(--serif); width: 100%; min-width: 0; text-overflow: ellipsis; padding: 6px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card, var(--paper)); color: var(--ink); }
+.ps-print { grid-column: 1 / -1; justify-self: start; margin-top: 4px; font: 16px var(--serif); padding: 9px 20px; border-radius: 999px; border: 0; background: var(--rubric); color: #fff; cursor: pointer; }
+.ps-print:disabled { opacity: .4; }
+.ps-frame { position: relative; margin: 10px -6px 0; border-radius: 10px; background: color-mix(in srgb, var(--ink) 5%, transparent); min-height: 300px; }
+.ps-frame iframe { display: block; width: 100%; height: 900px; border: 0; background: transparent; transition: opacity .3s; }
+.ps-frame.wait iframe { opacity: .35; }
+.ps-frame iframe.ps-lay0 { height: 0 !important; }
+.ps-wait { position: absolute; z-index: 1; left: 50%; top: 90px; transform: translateX(-50%); padding: 6px 14px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line);
+  font-style: italic; color: var(--muted); opacity: 0; transition: opacity .25s; pointer-events: none; white-space: nowrap; }
+.ps-frame.wait .ps-wait { opacity: 1; }
 .ps-msg { margin: 18px 0; font-style: italic; color: var(--muted); }
 /* Today: the quick Propers Sheet, a small pill at the end of the day's line */
 .td-ps { display: inline-flex; align-items: center; gap: 4px; margin-left: 10px; padding: 3px 10px 3px 8px; border: 1px solid var(--line); border-radius: 999px;
