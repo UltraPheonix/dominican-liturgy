@@ -15,12 +15,27 @@ ADD=()
 for f in "$@"; do if [ -e "$R/$f" ]; then mkdir -p "$WT/$(dirname "$f")"; cp -p "$R/$f" "$WT/$f"; ADD+=("$f"); else git -C $WT rm -q -r --ignore-unmatch -- "$f"; fi; done
 cp "$R/tools/check/mass_sweep.py" $WT/tools/check/mass_sweep.py
 cd $WT
-( python3 -m http.server 8769 >/dev/null 2>&1 & echo $! > /tmp/pushwt.pid ); sleep 1
-r=$(PORT=8769 timeout 1500 flock /tmp/browser.lock python3 tools/check/mass_sweep.py 2>&1 | tail -1)   # under the browser lock (helpers share the machine)
-kill $(cat /tmp/pushwt.pid) 2>/dev/null || true
-echo "sweep: $r"
-case "$r" in *"flagged 0"*) ;; *) echo "SWEEP FAILED - not pushed"; exit 1;; esac
+# speed (11 Dec 2026): the sweep loads the Mass page in 224 forms; tools/check/mass_deps.txt lists every file of the site those
+# loads asked for (written by the last sweep that passed). When none of the files pushed is among them (nor the sweep itself),
+# the sweep would load exactly what it loaded last time and is skipped: as sure as running it, and some four minutes sooner
+DEPS=tools/check/mass_deps.txt; need=1
+if [ -s "$DEPS" ] && [ -z "$FORCE_SWEEP" ]; then
+  need=0; for f in "$@" tools/check/mass_sweep.py; do
+    if [ "$f" = tools/check/mass_sweep.py ] && ! git diff --quiet origin/main -- tools/check/mass_sweep.py; then need=1; fi
+    if [ "$f" != tools/check/mass_sweep.py ] && grep -qxF -- "$f" "$DEPS"; then need=1; fi
+  done
+fi
+if [ $need = 1 ]; then
+  ( python3 -m http.server 8769 >/dev/null 2>&1 & echo $! > /tmp/pushwt.pid ); sleep 1
+  r=$(PORT=8769 SWEEP_DEPS=$WT/$DEPS timeout 1500 flock /tmp/browser.lock python3 tools/check/mass_sweep.py 2>&1 | tail -1)   # under the browser lock (helpers share the machine)
+  kill $(cat /tmp/pushwt.pid) 2>/dev/null || true
+  echo "sweep: $r"
+  case "$r" in *"flagged 0"*) ;; *) echo "SWEEP FAILED - not pushed"; exit 1;; esac
+else
+  echo "sweep: skipped (no file the Mass page loads was changed)"
+fi
 git add -A -- "${ADD[@]}" tools/check/mass_sweep.py
+[ -f "$DEPS" ] && git add -- "$DEPS"
 for i in 1 2 3 4 5; do
   v=$(git show origin/main:sw.js | grep -o "propria-v[0-9]*" | head -1 | tr -dc 0-9); n=$((v+1))
   sed -i "s/propria-v[0-9]*/propria-v$n/" sw.js; git add sw.js
@@ -33,4 +48,4 @@ for i in 1 2 3 4 5; do
 done
 cd $R; git worktree remove --force $WT; git fetch -q origin
 git reset -q --mixed origin/main
-git checkout origin/main -- sw.js tools/check/mass_sweep.py tools/push_files.sh 2>/dev/null || true
+git checkout origin/main -- sw.js tools/check/mass_sweep.py tools/push_files.sh tools/check/mass_deps.txt 2>/dev/null || true
