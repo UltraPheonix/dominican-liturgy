@@ -78,6 +78,8 @@
   var TAGS = {r: '<span class="r">', c: '<span class="r ini">', n: '<span class="r vn">', k: '<span class="k">', h: '<span class="r">'};
   function fmt(line) {
     if (window.OPNames) line = OPNames.en(OPNames.la(line));
+    // a psalm verse shows only its verse number, in the margin (the psalm's number is in its title above)
+    line = line.replace(/^<n>\d+:(\d+[a-z]?)<\/n>\s*/, '<n>$1</n>').replace(/^<r>[℣℟]\.<\/r>\s*((?:Glória Patri|Sicut erat|Glory be|As it was)[^\n]* \* )/, '$1');
     var s = esc(line).replace(/&lt;(\/?)([rcnkh])&gt;/g, function (m, close, t) { return close ? '</span>' : TAGS[t]; });
     return s.replace(/([✠✙])/g, '<span class="r">$1</span>').replace(/ \* /g, ' <span class="r">*</span> ')
       .replace(/ † /g, ' <span class="r">†</span> ').replace(/ \+ /g, ' <span class="r">✠</span> ');
@@ -353,8 +355,12 @@
     return {head: head, lines: lines};
   }
 
+  // a psalm's Glória Patri (with its mediant *): printed as two more verses of the psalm, not as ℣. / ℟. (Joseph, 11 Dec 2026:
+  // the psalms looked cluttered); a responsory's Glória Patri has no * and keeps its ℣.
+  var GP = /^<r>[℣℟]\.<\/r>\s*((?:Glória Patri|Sicut erat|Glory be|As it was)[^\n]* \* .*)$/;
   function lineClass(l) {
     if (/^<n>\d+:\d+/.test(l)) return 'o-l vs';
+    if (GP.test(l)) return 'o-l vs gp';
     if (/^<r>[^<]*<\/r>$/.test(l)) return 'o-l rub';
     return 'o-l';
   }

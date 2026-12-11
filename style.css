@@ -155,6 +155,12 @@ button { cursor: pointer; }
 .o-lp .o-en, .o-pair .o-en { color: var(--muted); font-size: .86em; font-style: italic; line-height: 1.45; margin: 1px 0 0; }
 .o-gap { height: 10px; }
 .o-l.vs, .o-lp.vs > div { padding-left: 1.6em; text-indent: -1.6em; }
+/* psalm verses (Office): the verse number sits in a quiet margin and every line of the verse starts at one edge */
+.o-l.vs, .o-lp.vs > .o-la { position: relative; padding-left: 1.9em; text-indent: 0; margin-bottom: 5px; }
+.o-l.vs > .r.vn:first-child, .o-lp.vs > .o-la > .r.vn:first-child { position: absolute; left: 0; top: .5em; width: 1.6em; text-align: right; font-size: .62em; line-height: 1; color: var(--muted); opacity: .8; font-family: var(--serif); letter-spacing: 0; }
+.o-lp.vs { padding-left: 0; position: static; }
+.o-l.vs.gp, .o-lp.vs.gp > .o-la { color: inherit; }
+.o-lp.vs > .o-en { padding-left: 1.9em; text-indent: 0; }
 .r { color: var(--rubric); }
 .r.ini { font-size: 1.5em; line-height: 1; font-weight: 600; }
 .r.vn { font-size: .68em; vertical-align: .12em; margin-right: .2em; }
