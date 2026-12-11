@@ -159,6 +159,11 @@ button { cursor: pointer; }
 .o-l.vs, .o-lp.vs > .o-la { position: relative; padding-left: 1.9em; text-indent: 0; margin-bottom: 5px; }
 .o-l.vs > .r.vn:first-child, .o-lp.vs > .o-la > .r.vn:first-child { position: absolute; left: 0; top: .5em; width: 1.6em; text-align: right; font-size: .62em; line-height: 1; color: var(--muted); opacity: .8; font-family: var(--serif); letter-spacing: 0; }
 .o-lp.vs { padding-left: 0; position: static; }
+/* antiphons (Office): set apart from the psalm by a thin rule at the left, with air around them; the psalm's title quiet */
+.o-l.ant { border-left: 2px solid color-mix(in srgb, var(--rubric) 45%, transparent); padding-left: .75em; margin: 12px 0 10px; }
+.o-l.ant > .o-la > .r:first-child, .o-l.ant > .r:first-child { font-family: var(--caps); font-size: .78em; letter-spacing: .08em; margin-right: .25em; }
+.o-l.rub { margin-top: 10px; }
+.o-lines > .o-l.ant:last-child { margin-bottom: 26px; }   /* the antiphon that closes a psalm: a pause before the next */
 .o-l.vs.gp, .o-lp.vs.gp > .o-la { color: inherit; }
 .o-lp.vs > .o-en { padding-left: 1.9em; text-indent: 0; }
 .r { color: var(--rubric); }
