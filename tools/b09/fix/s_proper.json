@@ -4511,5 +4511,330 @@
   ],
   "note": "Switched on 10 Dec from the rubrics quoted in fix/s_marapr.json (read there by eye): 'common': 'mart' (the Nocturn's psalms 'ut in j. Nocturno de Communi unius Martyris'); II Vespers psalms printed in the feast (psalms_v2). NOT switched on: the feast is printed only in the Paschal form with ONE Nocturn under a single antiphon (mat.nants has one antiphon over three psalms), which the build's Matins of a Totum Duplex (three Nocturns) cannot take; giving it a 'common' made build.py fail (IndexError in fmat9). Left on the stand-in (see report).",
   "common": "mart"
+ },
+ "SS. Nóminis Jesu": {
+  "pages": "v1 pdf 900-909 (book pp. 814-823); read by dots.mocr on Joseph's laptop, checked against Tesseract and the scan",
+  "title": "Die XV. Januarii. SS. Nominis Jesu. Totum Duplex.",
+  "v1.ant": "Omnis qui invocáverit nomen Dómini salvus erit.",
+  "v1.cap": [
+   "Philipp. 2.",
+   "Christus humiliávit semetípsum factus obédiens usque ad mortem, mortem autem crucis. Propter quod et Deus exaltávit illum, et donávit illi nomen, quod est super omne nomen: ut in nómine Jesu omne genu flectátur."
+  ],
+  "v1.resp": [
+   "Læténtur omnes qui sperant in te Dómine: in ætérnum exsultábunt, et habitábis in eis: et gloriabúntur in te omnes",
+   "Qui díligunt nomen tuum.",
+   "Dómine in lúmine vultus tui ambulábunt, et in nómine tuo exsultábunt tota die.",
+   "Qui díligunt nomen tuum.",
+   "Qui díligunt nomen tuum."
+  ],
+  "v1.hymn": [
+   "Jesu dulcis memória, / Dans vera cordi gáudia, / Sed super mel et ómnia / Ejus dulcis præséntia.",
+   "Nil cánitur suávius, / Nil audítur jucúndius, / Nil cogitátur dúlcius / Quam Jesus Dei Fílius.",
+   "Jesu, spes pœniténtibus, / Quam pius es peténtibus, / Quam bonus te quæréntibus, / Sed quid inveniéntibus!",
+   "Nec lingua valet dicere, / Nec líttera exprímere: / Expértus potest crédere / Quid sit Jesum dilígere.",
+   "Sis Jesu nostrum gáudium, / Qui es futúrus præmium: / Sit nostra in te glória / Per cuncta semper sæcula."
+  ],
+  "v1.vr": [
+   "Sit nomen Dómini benedíctum.",
+   "Ex hoc nunc, et usque in sæculum."
+  ],
+  "v1.magn": "Fecit mihi magna qui potens est: et sanctum nomen ejus.",
+  "oratio": "Deus, qui unigénitum Filium tuum constituísti humáni géneris Salvatórem, et Jesum vocári jussísti: concéde propítius ut cujus sanctum Nomen venerámur in terris, ejus quoque aspéctu perfruámur in cælis: Qui tecum vivit.",
+  "comm": {
+   "v1": "Memoria S. Mauri Abbatis. Oratio. Intercéssio nos, quæsumus Dómine, beáti Mauri Abbátis comméndet: ut quod nostris méritis non valémus ejus patrocínio assequámur. Per.",
+   "laud": "Memoria S. Mauri Abbatis. Oratio. Intercéssio nos, quæsumus Dómine, beáti Mauri Abbatis comméndet: ut quod nostris méritis non valémus ejus patrocínio assequámur. Per."
+  },
+  "hymn_dox": [
+   "Glória tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+  ],
+  "common": "apost",
+  "mat.invit": "Admirábile nomen Jesu, quod est super omne nomen, * Veníte adorémus.",
+  "mat.hymn": [
+   "Jesu, Rex admirábilis, / Et triumphátor nóbilis, / Dulcédo ineffábilis, / Totus desiderábilis:",
+   "Quando cor nostrum vísitas, / Tunc lucet ei véritas, / Mundi viléscit vánitas, / Et intus fervet cáritas.",
+   "Jesu, dulcédo córdium, / Fons vivus, lumen méntium, / Excédens omne gáudium, / Et omne desidérium.",
+   "Jesum omnes agnóscite, / Amórem ejus póscite: / Jesum ardénter quærite, / Quæréndo inardéscite.",
+   "Te nostra Jesu vox sonet, / Nostri te mores éxprimant, / Te corda nostra diligant, / Et nunc, et in perpétuum."
+  ],
+  "psalms": [
+   [
+    8,
+    18,
+    23
+   ],
+   [
+    44,
+    45,
+    86
+   ],
+   [
+    95,
+    96,
+    97
+   ]
+  ],
+  "mat.nants": [
+   [
+    "Dómine Dóminus noster, quam admirábile est nomen tuum in univérsa terra!",
+    "In nómine Jesu omne genu flectátur cæléstium, terréstrium, et infernórum.",
+    "Confitémini Dómino, et invocáte nomen ejus: mementóte quóniam excélsum est nomen ejus."
+   ],
+   [
+    "Mémores erunt nóminis tui Dómine, in omni generatióne et generatiónem.",
+    "Magnificáte Dóminum mecum, et exaltémus nomen ejus in idípsum.",
+    "Omnes gentes, quascúmque fecísti, vénient, et adorábunt coram te Dómine: et glorificábunt nomen tuum."
+   ],
+   [
+    "Cantáte Dómino, et benedícite nómini ejus: annuntiáte de die in diem salutáre ejus.",
+    "Secúndum nomen tuum Deus, sic et laus tua in fines terræ: justítia plena est déxtera tua.",
+    "Cantáte Deo, psalmum dícite nómini ejus: iter fácite ei, qui ascéndit super occásum: Dóminus nomen illi."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Propter nomen tuum Dómine propitiáberis peccáto meo.",
+    "Multum est enim."
+   ],
+   [
+    "Propter glóriam nóminis tui Dómine líbera nos.",
+    "Et propítius esto peccátis nostris propter nomen tuum."
+   ],
+   [
+    "Afférte Dómino glóriam et honórem.",
+    "Afférte Dómino glóriam nómini ejus."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "De Actibus Apostolórum. Lectio j. Cap. 3.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij. Cap. 4.",
+   "4": "Sermo sancti Bernárdi Abbátis. (Sermo 15. super Cantica.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Léctio sancti Evangélii secúndum Lucam. Lectio vij. Cap. 2.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix. (Serm. 2.)"
+  },
+  "lessons": {
+   "1": "Petrus autem, et Joánnes ascendébant in templum ad horam oratiónis nonam. Et quidam vir, qui erat claudus ex útero matris suæ, bajulabátur: quem ponébant quotídie ad portam templi, quæ dicitur Speciósa, ut péteret eleemósynam ab introeúntibus in templum. Is cum vidísset Petrum et Joánnem incipiéntes introíre in templum, rogábat ut eleemósynam accíperet. Intuens autem in eum Petrus cum Joánne, dixit: Réspice in nos. At ille intendébat in eos, sperans se áliquid acceptúrum ab eis. Petrus autem dixit: Argéntum et aurum non est mihi: quod autem hábeo, hoc tibi do: In nómine Jesu Christi Nazaréni surge, et ámbula. Et apprehénsa manu ejus déxtera, allevávit eum, et prótinus consolidátæ sunt bases ejus, et plantæ. Et exsíliens stetit, et ambulábat. Et intrávit cum illis in templum ámbulans, et exsíliens, et laudans Deum.",
+   "2": "Et vidit omnis pópulus eum ambulántem, et laudántem Deum. Cognoscébant autem illum, quod ipse erat, qui ad eleemósynam sedébat ad Speciósam portam templi: et impléti sunt stupóre et éxtasi in eo, quod contígerat illi. Cum tenéret autem Petrum et Joánnem, cucúrrit omnis pópulus ad eos ad pórticum, quæ appellátur Salomónis, stupéntes. Videns autem Petrus, respóndit ad pópulum: Viri Israelítæ, quid mirámini in hoc, aut nos quid intuémini, quasi nostra virtúte aut potestáte fecérimus hunc ambuláre? Deus Abraham, et Deus Isaac, et Deus Jacob, Deus patrum nostrórum glorificávit Filium suum Jesum, quem vos quidem tradidístis, et negástis ante fáciem Piláti, judicánte illo dimitti. Vos autem Sanctum, et justum negástis, et petístis virum homicidam donári vobis: Auctórem vero vitæ interfecístis, quem Deus suscitávit a mórtuis, cujus nos testes sumus. Et in fide nóminis ejus, hunc, quem vos vidístis, et nostis, confirmávit nomen ejus: et fides, quæ per eum est, dedit íntegram sanitátem istam in conspéctu ómnium vestrum.",
+   "3": "Factum est autem in crástinum, ut congregaréntur príncipes eórum, et senióres, et scribæ in Jerúsalem: et Annas princeps sacerdótum, et Cáiphas, et Joánnes, et Alexánder, et quotquot erant de génere sacerdotáli. Et statuéntes eos in médio, interrogábant: In qua virtúte, aut in quo nómine fecístis hoc vos? Tunc replétus Spíritu sancto Petrus, dixit ad eos: Príncipes pópuli, et senióres audíte: Si nos hódie dijudicámur in benefácto hóminis infírmi, in quo iste salvus factus est, notum sit ómnibus vobis, et omni plebi Israel: quia in nómine Dómini nostri Jesu Christi Nazaréni, quem vos crucifixístis, quem Deus suscitávit a mórtuis, in hoc iste astat coram vobis sanus. Hic est lapis, qui reprobátus est a vobis ædificántibus, qui factus est in caput ánguli: et non est in álio áliquo salus. Nec enim áliud nomen est sub cælo datum homínibus, in quo opórteat nos salvos fieri.",
+   "4": "Est procul dúbio inter óleum et nomen Sponsi similitúdo, nec otióse Spíritus sanctus altérutrum comparávit. Ego autem dico in tríplici quadam qualitáte ólei, quod lucet, pascit, et ungit, si vos mélius non habétis. Fovet ignem, nutrit carnem, lenit dolórem: lux, cibus, medicína. Vide idem nunc et de Sponsi nómine: Lucet prædicátum, pascit recogitátum, invocátum lenit et ungit. Et percurrámus singula. Unde putas in toto orbe tanta et tam súbita fidei lux, nisi de prædicáto nómine Jesu? Nonne in hujus nóminis luce Deus nos vocávit in admirábile lumen suum? Quibus illuminátis, et in lúmine isto vidéntibus lumen, dicat mérito Paulus: Fuístis aliquándo ténebræ, nunc autem lux in Dómino.",
+   "5": "Hoc dénique nomen coram régibus, et géntibus, et filiis Israel portáre jussus est idem Apóstolus: et portábat nomen tamquam lumen, et illuminábat pátriam, et clamábat ubíque: Nox præcéssit, dies autem appropinquávit. Abjiciámus ergo ópera tenebrárum, et induámur arma lucis: sicut in die honéste ambulémus. Et monstrábat ómnibus lucérnam super candelábrum, annúntians in omni loco Jesum, et hunc crucifíxum. Quómodo lux ista resplénduit, ac perstrínxit cunctórum intuéntium óculos, quando de ore Petri tamquam fulgur egrédiens, claudi unius corporáles plantas solidávit, et bases; multósque spirituáliter cæcos illuminávit? Numquid non ignem sparsit, cum ait: In nómine Jesu Christi Nazaréni surge, et ámbula?",
+   "6": "Nec tantum lux est nomen Jesu, sed est et cibus. An non tóties confortáris, quóties recordáris? Quid æque mentem cogitántis impínguat? Quid ita exercitátos réparat sensus, virtútes róborat, végetat mores bonos atque honéstos, castas fovet affectiónes? Aridus est omnis ánimæ cibus, si non óleo isto infúnditur: insípidus est, si non hoc sale condítur. Si scribas, non sapit mihi, nisi légero ibi Jesum. Si dísputes, aut cónferas, non sapit mihi, nisi sonúerit ibi Jesus. Jesus mel in ore, in aure melos, in corde júbilus. Sed est et medicína. Tristátur áliquis nostrum? Véniat in cor Jesus, et inde sáliat in os: et ecce ad exórtum nóminis lumen, núbilum omne diffugit, redit serénum. Lábitur quis in crimen? Currit ínsuper ad láqueum mortis desperándo? Nonne, si invocet nomen vitæ, conféstim respirábit ad vitam?",
+   "7": "Magnum et mirábile sacraméntum! Circumcíditur Puer, et vocátur Jesus. Quid sibi vult ista connéxio? Circumcísio nempe salvándi pótius quam salvatóris esse vidétur: et salvatórem circumcídere pótius decet, quam circumcídi. Sed agnósce Mediatórem Dei et hóminum, qui ab ipso nativitátis suæ exórdio divínis humána sóciat, ima summis. Náscitur ex mulíere: sed cui fecunditátis fructus sic accédat, ut non décidat flos virginitátis. Pannis invólvitur: sed panni ipsi angélicis láudibus honorántur. Abscónditur in præsépio: sed próditur radiánte stella de cælo. Sic et circumcísio veritátem suscéptæ probat humanitátis: et nomen, quod est super omne nomen, glóriam indicat majestátis. Circumcíditur tamquam verus Abrahæ Fílius: Jesus vocátur tamquam verus Fílius Dei.",
+   "8": "Neque enim ad instar priórum, meus iste Jesus nomen vácuum aut ináne portat. Non est in eo magni nóminis umbra, sed véritas. Cælitus síquidem índitum nomen Evangelista testátur: Quod vocátum est ab Angelo, priúsquam in útero conciperétur. Et atténde verbi profunditátem. Postquam natus est Jesus, Jesus vocátur ab homínibus: quo nómine vocátus est ab Angelo, priúsquam in útero conciperétur. Idem quippe et Angeli Salvátor, et hóminis: sed hóminis, ab incarnatióne; Angeli, ab inítio creatúræ. Vocátum est, ait, nomen ejus Jesus, quod vocátum est ab Angelo. In ore ergo duórum vel trium téstium stat omne verbum: et ipsum, quod in Prophéta abbreviátum, maniféstius in Evangélio légitur caro factum.",
+   "9": "Mérito sane, dum circumcíditur Puer, qui natus est nobis, Salvátor vocátur: quod vidélicet ex hoc jam cœperit operári salútem nostram, immaculátum illum pro nobis sánguinem fundens. Neque enim jam quærere est Christiánis, cur volúerit Dóminus Christus circumcídi. Propter hoc síquidem circumcísus est, propter quod natus, propter quod passus. Nihil horum propter se, sed ómnia propter eléctos. Nec in peccáto génitus, nec a peccáto circumcísus, nec mórtuus est pro peccáto suo: magis autem propter delicta nostra. Quod vocátum est, inquit, ab Angelo, priúsquam in útero conciperétur. Vocátum est plane, non impósitum. Nempe hoc ei nomen est ab ætérno. A natúra própria habet, ut sit Salvátor: innátum est ei nomen hoc, non índitum ab humána, vel angélica creatúra."
+  },
+  "resp": {
+   "1": [
+    "Ecce concípies, et páries fílium, et vocábis nomen ejus Jesum:",
+    "Ipse enim salvum fáciet pópulum suum a peccátis eórum.",
+    [
+     "Vocátum est nomen ejus Jesus, quod vocátum est ab Angelo, priúsquam in útero conciperétur."
+    ],
+    [
+     "Ipse enim.",
+     false
+    ]
+   ],
+   "2": [
+    "Benedíctum est nomen tuum Deus patrum nostrórum: qui cum irátus fúeris, misericórdiæ recordáberis,",
+    "Et in témpore tribulatiónis peccáta dimíttis.",
+    [
+     "Et benedíctum nomen majestátis tuæ in ætérnum, qui facis mirabilia solus."
+    ],
+    [
+     "Et in témpore tribulatiónis peccáta dimíttis.",
+     false
+    ]
+   ],
+   "3": [
+    "Laudábo nomen tuum assídue,",
+    "Et collaudábo illud in confessióne.",
+    [
+     "Lætábor et exsultábo in te: psallam nómini tuo Altissime."
+    ],
+    [
+     "Et collaudábo illud in confessióne.",
+     "Et collaudábo illud in confessióne."
+    ]
+   ],
+   "4": [
+    "Sperent in te qui novérunt nomen tuum:",
+    "Quóniam non dereliquísti quæréntes te Dómine.",
+    [
+     "Exsúrge Dómine, ádjuva nos: et líbera nos propter nomen tuum."
+    ],
+    [
+     "Quóniam non dereliquísti quæréntes te Dómine.",
+     false
+    ]
+   ],
+   "5": [
+    "Confiteámur nómini tuo magno:",
+    "Quóniam terríbile et sanctum est.",
+    [
+     "Hi in cúrribus, et hi in equis: nos autem in nómine Dómini Dei nostri invocábimus."
+    ],
+    [
+     "Quóniam terríbile et sanctum est.",
+     false
+    ]
+   ],
+   "6": [
+    "Læténtur omnes, qui sperant in te Dómine: in ætérnum exsultábunt, et habitábis in eis: et gloriabúntur in te omnes,",
+    "Qui díligunt nomen tuum.",
+    [
+     "Dómine in lúmine vultus tui ambulábunt, et in nómine tuo exsultábunt tota die."
+    ],
+    [
+     "Qui díligunt nomen tuum.",
+     "Qui díligunt nomen tuum."
+    ]
+   ],
+   "7": [
+    "Tribulatiónem et dolórem invéni:",
+    "Et nomen Dómini invocávi.",
+    [
+     "Turris fortíssima nomen Dómini: in ipso sperávi, et adjútus sum."
+    ],
+    [
+     "Et nomen Dómini invocávi.",
+     false
+    ]
+   ],
+   "8": [
+    "Exspectábo nomen tuum Dómine:",
+    "Quóniam bonum est in conspéctu sanctórum tuórum.",
+    [
+     "Ut confiteámur nómini sancto tuo, et gloriémur in laude tua."
+    ],
+    [
+     "Quóniam bonum est.",
+     false
+    ]
+   ],
+   "9": [
+    "Nésciens Mater Virgo virum, péperit sine dolóre Salvatórem sæculórum:",
+    "Jesum Regem angelórum sola Virgo lactábat úbere de cælo pleno.",
+    [
+     "Beáta víscera Maríæ Vírginis, quæ portavérunt ætérni Patris Filium."
+    ],
+    [
+     "Jesum Regem angelórum.",
+     "Jesum Regem angelórum."
+    ]
+   ]
+  },
+  "gospel7": "In illo témpore: Postquam consummáti sunt dies octo, ut circumciderétur Puer, vocátum est nomen ejus Jesus. Et réliqua.",
+  "homily7": "Homilía sancti Bernárdi Abbátis. (Serm. 1. de Circumcisione.)",
+  "al": [
+   "Sit nomen Dómini benedíctum.",
+   "Ex hoc nunc, et usque in sæculum."
+  ],
+  "laud.ant": [
+   "Oleum effúsum nomen tuum: ídeo adolescéntulæ dilexérunt te.",
+   "Scitóte quia Dóminus ipse est Deus, cujus nomen in ætérnum.",
+   "Sitívit ánima mea ad nomen sanctum tuum Dómine.",
+   "Benedíctum nomen glóriæ tuæ sanctum, et laudábile, et superexaltátum in sæcula.",
+   "Júvenes et vírgines, senes cum junióribus laudáte nomen Dómini: quia exaltátum est nomen ejus solíus."
+  ],
+  "laud.cap": [
+   "Phil. 2.",
+   "Christus humiliávit semetípsum factus obédiens usque ad mortem, mortem autem crucis. Propter quod et Deus exaltávit illum, et donávit illi nomen, quod est super omne nomen: ut in nómine Jesu omne genu flectátur."
+  ],
+  "laud.hymn": [
+   "Jesu, decus angélicum, / In aure dulce cánticum, / In ore mel miríficum, / In corde nectar cælicum.",
+   "Qui te gustant esúriunt, / Qui bibunt adhuc sítiunt: / Desideráre nésciunt / Nisi Jesum, quem díligunt.",
+   "O Jesu mi dulcíssime, / Spes suspirántis ánimæ, / Te quærunt piæ lácrimæ, / Te clamor mentis íntimæ.",
+   "Mane nobíscum Dómine, / Et nos illústra lúmine: / Pulsa mentis calígine, / Mundum reple dulcédine.",
+   "Jesu, flos Matris Vírginis, / Amor nostræ dulcédinis: / Tibi laus, honor nóminis, / Regnum beatitúdinis. Amen."
+  ],
+  "laud.vr": [
+   "Adjutórium nostrum in nómine Dómini.",
+   "Qui fecit cælum et terram."
+  ],
+  "laud.bened": "Dedit se, ut liberáret pópulum, et acquíreret sibi nomen ætérnum.",
+  "prime": {
+   "resp_verse": [
+    "Jesu Christe.",
+    "Qui natus es de Vírgine María."
+   ]
+  },
+  "tert": {
+   "cap": [
+    "Philipp. 2.",
+    "Christus humiliávit semetípsum factus obédiens usque ad mortem, mortem autem crucis. Propter quod et Deus exaltávit illum, et donávit illi nomen, quod est super omne nomen: ut in nómine Jesu omne genu flectátur."
+   ],
+   "rb": [
+    "Sit nomen Dómini benedíctum,",
+    "Allelúia, allelúia.",
+    "Ex hoc nunc, et usque in sæculum.",
+    "Allelúia.",
+    "Sit nomen."
+   ],
+   "vr": [
+    "Afférte Dómino glóriam et honórem.",
+    "Afférte Dómino glóriam nómini ejus."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Philipp. 2.",
+    "In nómine Jesu omne genu flectátur cæléstium, terréstrium, et infernórum, et omnis lingua confiteátur quia Dóminus Jesus Christus in glória est Dei Patris."
+   ],
+   "rb": [
+    "Afférte Dómino glóriam et honórem,",
+    "Allelúia, allelúia.",
+    "Afférte Dómino glóriam nómini ejus.",
+    "Allelúia.",
+    "Afférte Dómino glóriam et honórem."
+   ],
+   "vr": [
+    "Magnificáte Dóminum mecum.",
+    "Et exaltémus nomen ejus in idípsum."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Coloss. 3.",
+    "Omne, quodcúmque fácitis in verbo aut in ópere, ómnia in nómine Dómini Jesu Christi fácite, grátias agéntes Deo et Patri per ipsum."
+   ],
+   "rb": [
+    "Magnificáte Dóminum mecum,",
+    "Allelúia, allelúia.",
+    "Et exaltémus nomen ejus in idípsum.",
+    "Allelúia.",
+    "Magnificáte."
+   ],
+   "vr": [
+    "Adjutórium nostrum in nómine Dómini.",
+    "Qui fecit cælum et terram."
+   ]
+  },
+  "v2.ant": "Oleum effúsum nomen tuum: ídeo adolescéntulæ dilexérunt te.",
+  "v2.cap": "Christus humiliávit semetípsum., ut in j. Vesperis, pag. 814.",
+  "v2.hymn": "Jesu dulcis memória., ut in j. Vesperis, pag. 814.",
+  "v2.vr": [
+   "Sit nomen Dómini benedíctum.",
+   "Ex hoc nunc, et usque in sæculum."
+  ],
+  "v2.magn": "Vocábis nomen ejus Jesum: ipse enim salvum fáciet pópulum suum a peccátis eórum.",
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   115
+  ],
+  "rubrics": [
+   "I Vespers (p. 814): 'Super Psalmos Aña. Omnis qui invocáverit ... Psalmus Laudáte púeri, cum ceteris, pag. 145.'",
+   "p. 815: 'In j. Vesperis et Laudibus Memoria S. Mauri Abbatis.' 'IN UTROQUE COMPLETORIO. In fine Hymni dicatur hæc Stropha: Gloria tibi Dómine, Qui natus es de Vírgine ... Eodem modo concludantur Hymni ad Primam, Tertiam, Sextam et Nonam.'",
+   "Matins (p. 815): I Nocturn 'Psalmus Dómine Dóminus noster. cum ceteris ut in Festis B. M. V., pag. 2*. et sequentibus.'",
+   "Lauds (p. 820): 'Psalmus Dóminus regnávit. cum ceteris, pag. 17.' Terce (p. 821): 'Capitulum Christus humiliávit semetípsum, ut in Laudibus.'",
+   "II Vespers (pp. 821-823): psalms 109, 110, 111, 112, 115 printed in full; 'Capitulum Christus humiliávit semetípsum., Hymnus Jesu dulcis memória. ut in j. Vesperis, pag. 814. et pag. 815.'"
+  ],
+  "note": "Read 11 Dec 2026 by dots.mocr on Joseph's laptop (v1 pdf 900-909), every word checked against Tesseract and the eye-checked word list; all 155 disagreements read on the scan and corrected to the print (e.g. Alexánder, congregaréntur, crucifixístis, fervet, putas, vitam, décidat). Capitalised first words written with their accent (Intercéssio, Mérito) as elsewhere. I Vespers psalms by 'common': 'apost' (Laudáte púeri cum ceteris, pag. 145); Matins psalms of the Common of Our Lady (p. 815: 'cum ceteris ut in Festis B. M. V., pag. 2*. et sequentibus')."
  }
 }

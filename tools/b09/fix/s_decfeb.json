@@ -573,15 +573,23 @@
   "pages": "v1 pdf 906 (book p. 820)",
   "title": "Memoria S. Mauri Abbatis.",
   "oratio": "Intercessio nos, quæsumus Dómine, beáti Mauri Abbátis comméndet: ut quod nostris méritis non valémus ejus patrocínio assequámur. Per Dóminum.",
-  "note": "Read from the page image. Printed after the Lauds oratio of the Holy Name of Jesus (15 Jan): only the oratio (ends 'Per.'); antiphon and versicle de Communi. 'Intercessio' small capitals. Where else the memoria is made (I Vespers?) is not printed here.",
-  "not_ok": []
+  "note": "Read from the page image. Printed after the Lauds oratio of the Holy Name of Jesus (15 Jan): only the oratio (ends 'Per.'); antiphon and versicle de Communi. 'Intercessio' small capitals. Where else the memoria is made (I Vespers?) is not printed here. | 'at' from vol. 1 p. 815: 'In j. Vesperis et Laudibus Memoria S. Mauri Abbatis.'",
+  "not_ok": [],
+  "at": [
+   "v1",
+   "laud"
+  ]
  },
  "S. Marcélli Papæ et Mart.": {
   "pages": "v1 pdf 909 (book p. 823)",
   "title": "In j. Vesperis et Laudibus Memoria S. Marcelli Papæ et Martyris.",
   "oratio": "Preces pópuli tui, quæsumus Dómine, cleménter exáudi: ut beáti Marcélli Mártyris tui atque Pontíficis méritis adjuvémur, cujus passióne lætámur. Per Dóminum.",
-  "note": "Read from the page image. Printed in the Office of B. Stephana de Quinzanis (16 Jan): memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Preces' small capitals; 'Martyris' unaccented.",
-  "not_ok": []
+  "note": "Read from the page image. Printed in the Office of B. Stephana de Quinzanis (16 Jan): memoria in I Vespers and Lauds; only the oratio (ends 'Per.'). 'Preces' small capitals; 'Martyris' unaccented. | 'at' from vol. 1 p. 823: 'In j. Vesperis et Laudibus Memoria S. Marcelli Papæ et Martyris.'",
+  "not_ok": [],
+  "at": [
+   "v1",
+   "laud"
+  ]
  },
  "S. Priscæ Virg. et Mart.": {
   "pages": "v1 pdf 912 (book p. 826)",
