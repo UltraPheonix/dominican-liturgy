@@ -35,6 +35,11 @@
   // the Office alone (Joseph, 11 Dec 2026: "an office booklet feature"): mass=0 with office= and oh= prints only the Hours
   // chosen, with a cover of their own (the booklet builder's Office booklet)
   var ONLYOFF = params.get('mass') === '0' && !!OFFICE;
+  // the layout (Joseph, 11 Dec 2026, of four drawn: "Choir book"): big notes and big type in one column, for singing from a
+  // stall or a lectern, the Hour or part named at the head of each page with its number; lay=compact keeps the smaller
+  // two-column pages of before (fewer pages)
+  var BIG = params.get('lay') !== 'compact' && !SET, CS = BIG ? 1.24 : 1;   // (the Holy Week set keeps its pages: js/hwset.js numbers them itself)
+  if (document.body) document.body.classList.add(BIG ? 'lay-big' : 'lay-compact');
   var HNAME = {Matutinum: 'Matins', Laudes: 'Lauds', Prima: 'Prime', Tertia: 'Terce', Sexta: 'Sext', Nona: 'None', Vespera: 'Vespers', Completorium: 'Compline'};
   var HLA = {Matutinum: 'Ad Matutinum', Laudes: 'Ad Laudes', Prima: 'Ad Primam', Tertia: 'Ad Tertiam', Sexta: 'Ad Sextam', Nona: 'Ad Nonam', Vespera: 'Ad Vesperas', Completorium: 'Ad Completorium'};
   var OHALL = [].concat(OH[0] || [], OH[1] || []);
@@ -116,7 +121,7 @@
   // A unit is one block that is never split: a heading, a picture, a paragraph, one line of chant.
   // keep: stays on the same page/column as the unit after it.
   var A, D, S, M, R, ORD, units = [], pending = [];
-  function U(node, o) { o = o || {}; var u = {n: node, keep: !!o.keep, tight: !!o.tight, brk: o.brk || '', sect: o.sect || null, toc: o.toc || null, id: 'u' + units.length}; units.push(u); return u; }
+  function U(node, o) { o = o || {}; var u = {n: node, keep: !!o.keep, tight: !!o.tight, brk: o.brk || '', sect: o.sect === 'two' && BIG ? 'one' : o.sect || null, toc: o.toc || null, id: 'u' + units.length}; units.push(u); return u; }
   function section(kind) { U(el('div'), {brk: 'section', sect: kind}); }
 
   function diamond() { return el('div', {class: 'b-dia'}, [el('span')]); }
@@ -212,7 +217,7 @@
   // ------------------------------------------------------------------ chant
   function chantCtx(o) {
     var w = o.width;
-    return {font: "'EB Garamond', serif", size: o.size || 17, dropSize: o.drop || 50, dropFont: "'EB Garamond', serif", dropColor: GOLD,
+    return {font: "'EB Garamond', serif", size: (o.size || 17) * CS, dropSize: (o.drop || 50) * CS, dropFont: "'EB Garamond', serif", dropColor: GOLD,
       rubric: BOOK === 'priest' || STYLE === 'disegno' ? RED : GOLD, lines: LINES || GOLD, glyph: o.glyph, width: w, noAnno: true, noDrop: !!o.noDrop};
   }
   // placeholder unit; the lines become units of their own after drawing
@@ -1128,7 +1133,7 @@
       first = false;
       U(p, {});
     });
-    U(el('div'), {brk: 'section', sect: BOOK === 'priest' ? 'two' : 'one'});
+    U(el('div'), {brk: 'section', sect: (BOOK === 'priest' && !BIG ? 'two' : 'one')});
   }
 
   // ================================================================== CONGREGATION BOOKLET
@@ -1436,7 +1441,7 @@
   }
   function paginate(root, measure) {
     // the measuring area must have the width of the column each unit is laid in
-    var pages = [], page = null, col = null, colsLeft = 0, h = 0, cap = 0, sect = BOOK === 'priest' ? 'two' : 'one';
+    var pages = [], page = null, col = null, colsLeft = 0, h = 0, cap = 0, sect = (BOOK === 'priest' && !BIG ? 'two' : 'one');
     var geom = function () {
       if (sect === 'two') return {cols: 2, w: G.colW, h: G.bodyH};
       if (sect === 'canon') return {cols: CANON.cols || 1, w: CANON.w, h: CANON.h};
@@ -1538,7 +1543,7 @@
     var ch = new MessageChannel(); ch.port1.onmessage = function () { ch.port1.onmessage = null; f(); }; ch.port2.postMessage(0);
   }
   function measureAll(area) {
-    var widths = {one: G.bodyW, two: G.colW, canon: CANON.w}, sect = BOOK === 'priest' ? 'two' : 'one';
+    var widths = {one: G.bodyW, two: G.colW, canon: CANON.w}, sect = (BOOK === 'priest' && !BIG ? 'two' : 'one');
     units.forEach(function (u) {
       if (u.brk === 'section') { sect = u.sect; u.h = 0; return; }
       if (u.brk === 'page') { u.h = 0; return; }
@@ -1660,7 +1665,7 @@
       return (window.OfficeOP && OfficeOP.hour ? Promise.resolve() : load('js/chant.js').then(function () { return window.OPTones ? 0 : load('js/tones.js'); }).then(function () { return load('js/office.js'); })).then(function () { return window.OPBookOffice ? 0 : load('js/bkoffice.js'); })
         .then(function () { return OPBookOffice.load(OFFICE, iso(S.date), OH, BOOK); }).then(function (o) { OFF = o; });
     }).then(function () {
-      var kit = OFF && {U: U, el: el, heading: heading, rubric: rubric, para: para, pair: pair, section: function (s) { section(s); curCols = s === 'two' ? 2 : 1; }, gabc: gabcInline, mark: mark, J: J, BOOK: BOOK, TRANS: TRANS, A: A, tocEntry: tocEntry};
+      var kit = OFF && {U: U, el: el, heading: heading, rubric: rubric, para: para, pair: pair, section: function (s) { section(s); curCols = s === 'two' && !BIG ? 2 : 1; }, gabc: gabcInline, mark: mark, J: J, BOOK: BOOK, TRANS: TRANS, A: A, tocEntry: tocEntry};
       if (OFF) OFF.before(kit);
       var m0 = SET ? U(el('div', {class: 'b-mark'})) : null;   // (where the Mass and its rites begin and end, for the set's contents)
       if (ONLYOFF) { /* the Hours alone: no Mass between them */ } else if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
@@ -1668,7 +1673,7 @@
       if (OFF) OFF.after(kit);
       var area = el('div', {class: 'b-measure'}), held = []; document.body.appendChild(area);
       // chants are drawn in the measuring area, at their column's width
-      var sect = BOOK === 'priest' ? 'two' : 'one';
+      var sect = (BOOK === 'priest' && !BIG ? 'two' : 'one');
       units.forEach(function (u) {
         if (u.brk === 'section') sect = u.sect;
         if (u.chant) { var b = el('div', {class: 'b-col' + (sect === 'canon' ? ' in-canon' : '') + (sect === 'two' || (sect === 'canon' && !CANON_ORN) ? ' in-two' : '')}); b.style.width = ({one: G.bodyW, two: G.colW, canon: CANON.w})[sect] + 'px'; area.appendChild(b); b.appendChild(u.n); }
@@ -1695,7 +1700,17 @@
         if (!CHECK) held.forEach(function (x) { x[0].appendChild(x[1]); });
         // footers and contents
         var foot = (ONLYOFF ? (BOOK === 'cong' ? 'The Divine Office · ' : 'Officium · ') : ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '')) + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
-        pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, [foot, el('span', {class: 'dot', text: ' • '}), String(i + 2)])); });
+        pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, BIG ? [foot] : [foot, el('span', {class: 'dot', text: ' • '}), String(i + 2)])); });
+        // the Choir book layout: at the head of each page the part it is in (the last heading before or on it) and its number
+        if (BIG) { var cur = ''; pages.forEach(function (p, i) {
+          var hs = p.querySelectorAll('.b-head .b-title'), first = hs.length ? hs[0].textContent : '';
+          var top = p.querySelector('.b-body') && p.querySelector('.b-body').firstElementChild;
+          var lead = top && top.classList && (top.classList.contains('b-head') || (top.firstElementChild && top.firstElementChild.classList && top.firstElementChild.classList.contains('b-head')));
+          var name = lead && first ? first : cur;
+          if (hs.length) cur = hs[hs.length - 1].textContent;
+          if (p.classList.contains('canon')) return;
+          p.appendChild(el('div', {class: 'b-rh', style: 'left:' + (G.side / MM) + 'mm;right:' + (G.side / MM) + 'mm'}, [el('span', {text: name || feastLatin()}), el('span', {class: 'n', text: String(i + 2)})]));
+        }); }
         if (!SET && window.OPBookOffice && OPBookOffice.refs) OPBookOffice.refs(document, function (pg) { var n = pages.indexOf(pg); return n < 0 ? 0 : n + 2; });   // the Hours' references to pages
         var toc = document.getElementById('toc');
         if (toc) {
