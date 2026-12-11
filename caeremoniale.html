@@ -7,7 +7,7 @@
 <script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
 <script>/* the page's language (js/pagelang.js has the same rule): the reader's pick here, while Settings > Language is as it was then; otherwise Settings > Language. And which view: the contents, or a chapter (js/rubrics.js) */try{var S={tap:'la',both:'both',en:'en'},s=localStorage.getItem('enMode')||'tap';if(!S[s])s='tap';var m=/^(la|both|en)@(tap|both|en)$/.exec(localStorage.getItem('rbLang')||'');document.documentElement.classList.add('rbl','rbl-'+(m&&m[2]===s?m[1]:S[s]))}catch(e){document.documentElement.classList.add('rbl','rbl-both')}document.documentElement.classList.add('rbr',/^#(?!contents$|sources$|caer$|top$)./.test(location.hash)?'rbv-read':'rbv-home')</script>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Cormorant+SC:wght@500;600&display=swap">
+  <link rel="preload" href="fonts/cg/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="shell.css">
   <link rel="manifest" href="manifest.webmanifest">

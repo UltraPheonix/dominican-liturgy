@@ -851,7 +851,9 @@
     lab.addEventListener('click', function () { pop.hidden ? open() : close(); });
     lab.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pop.hidden ? open() : close(); } });
     todayB.addEventListener('click', function () { pick(new Date()); });
-    document.addEventListener('click', function (e) { if (!pop.hidden && !pop.contains(e.target) && e.target !== lab && !lab.contains(e.target)) close(); });
+    // (a tap on ‹ or › redraws the month, so the button tapped is no longer in the page when the tap reaches here: it is not
+    //  a tap outside, and the calendar stays open; before this the month could not be changed, Joseph, 11 Dec 2026)
+    document.addEventListener('click', function (e) { if (!pop.hidden && e.target.isConnected && !pop.contains(e.target) && e.target !== lab && !lab.contains(e.target)) close(); });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { close(); lab.focus(); } });
   }
   if (document.readyState !== 'loading') datePopWire(); else document.addEventListener('DOMContentLoaded', datePopWire);

@@ -241,19 +241,18 @@ body.pg-office .day-t { margin: 0 0 6px; }
 body.pg-office .day-t .day-title { font-size: 40px; font-weight: 500; line-height: 1.08; margin: 0; }
 body.pg-office .day-t .day-sub { margin: 4px 0 0; font-size: 17px; }
 body.pg-office .day-t .day-sub:empty { display: none; }
-body.pg-office .hours { position: sticky; top: var(--toph, 54px); z-index: 30; background: var(--paper); margin: 10px 0 16px; padding: 6px 0; border-bottom: 1px solid var(--line); }
-body.pg-office .hours .sbtn { min-height: 0; }
 body.pg-office .o-head { margin: 4px 0 0; }
 body.pg-office .o-head h1 { font-size: 24px; letter-spacing: .1em; line-height: 1.2; }
 body.pg-office .o-sub { margin: 0 0 16px; font-size: 16px; }
 body.pg-office .o-head + .o-sec > .o-h:first-child { border-top: 0; margin-top: 18px; padding-top: 0; }
-@media (min-width: 1000px) { body.pg-office .hours { top: 0; } }
 
 /* ---- the Library: one row for its pages, the notes as light boxes, the contents folding */
 .lib-nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 2px; margin: 0 0 22px; border-bottom: 1px solid var(--line); }
 .lib-nav::-webkit-scrollbar { display: none; }
 .lib-nav a { flex: none; border: 0; border-radius: 0; padding: 9px 10px; color: var(--muted); white-space: nowrap; font-size: 14px; }
 .lib-nav a:hover { color: var(--rubric); }
+.lib-nav .ls { display: none; }
+@media (max-width: 1400px) { .lib-nav .lf { display: none; } .lib-nav .ls { display: inline; } }
 .lib-nav a[aria-current="page"] { background: none; color: var(--rubric); border: 0; box-shadow: inset 0 -2px 0 var(--rubric); }
 body.pg-lib .prose .rb-src, body.pg-lib .prose .pr-src { font-style: normal; font-size: 17px; line-height: 1.5; color: var(--muted); max-width: 46rem; margin: 0 0 16px; }
 body.pg-lib .prose .ai-note, body.pg-lib .prose .about-note { border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin: 0 0 18px; max-width: 46rem; box-sizing: border-box; }
@@ -275,18 +274,9 @@ body.pg-lib .prose .dedication { border: 0; padding: 0; margin: 0 0 22px; color:
   body.shell .hw-daybar .tm-chip { margin-left: auto; }
   body.pg-office .day-t .day-title, body.pg-lib .prose h1 { font-size: 27px; line-height: 1.12; }
   body.pg-office .day-t .day-sub { display: none; }
-  body.pg-office .hours { top: var(--toph, 47px); margin: 6px -18px 10px; padding: 4px 14px; }
-  /* the fade at the end that has more Hours is a veil in the bar's own colour, kept at the bar's right edge (as .jump::after):
-     a mask made the whole bar see-through there, and the text scrolling underneath showed through it (Joseph, 11 Dec 2026) */
-  body.pg-office .hours::before, body.pg-office .hours::after { content: ''; position: sticky; flex: 0 0 40px; align-self: stretch; pointer-events: none; opacity: 0; transition: opacity .15s; z-index: 1; }
-  body.pg-office .hours::before { order: -1; left: -14px; margin-right: -40px; background: linear-gradient(to right, var(--paper) 25%, color-mix(in srgb, var(--paper) 0%, transparent)); }
-  body.pg-office .hours::after { right: -14px; margin-left: -40px; background: linear-gradient(to left, var(--paper) 25%, color-mix(in srgb, var(--paper) 0%, transparent)); }
-  body.pg-office .hours.fl::before, body.pg-office .hours.fr::after { opacity: 1; }   /* (js/office.js sets .fl / .fr where more Hours lie past that edge) */
-  body.pg-office .hours .sbtn { font-size: 12.5px; padding: 6px 9px; }
-  body.pg-office .hours .sbtn.on { background: none; color: var(--rubric); box-shadow: inset 0 -2px 0 var(--rubric); border-radius: 0; }
   body.pg-office .o-head h1 { font-size: 21px; }
   body.pg-office .o-sub { font-size: 15px; margin-bottom: 12px; }
-  .lib-nav { margin: -4px -18px 16px; padding: 0 8px; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+  .lib-nav { margin: -4px -18px 16px; padding: 0 8px; flex-wrap: wrap; justify-content: center; overflow: visible; row-gap: 0; }
   .lib-nav a { font-size: 13px; padding: 9px 9px; }
   body.pg-lib .prose h1 { margin-bottom: 10px; }
   body.pg-lib .prose .rb-src, body.pg-lib .prose .pr-src { font-size: 15.5px; }
@@ -368,9 +358,6 @@ body.shell .sheet .grp > h3 { color: var(--ink); opacity: .7; font-size: 12.5px;
 body.shell .sheet .sh-hint { font-size: 13.5px; }
 body.shell .sheet #calHint { display: none; }   /* Design v2: the calendar buttons say enough */
 body.shell .o-more:empty { display: none; }   /* an empty "more prayers" box (no extra prayers today) */
-/* Design v2: the Office's Hours row looks like the Mass's parts row on every screen; the text keeps a readable width */
-body.pg-office .hours .sbtn { background: none !important; border: 0 !important; border-radius: 0 !important; font-family: var(--caps); letter-spacing: .06em; font-size: 13px; color: var(--muted); padding: 6px 10px; }
-body.pg-office .hours .sbtn.on { color: var(--rubric) !important; box-shadow: inset 0 -2px 0 var(--rubric); }
 @media (min-width: 1000px) { body.pg-office #office { max-width: 780px; } }
 /* Settings as one sentence (3 Dec 2026, 13:43) */
 body.shell .sheet .grp-sent { padding: 22px 18px 6px; }
@@ -755,7 +742,13 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 .pst-row > .lbx-fl { width: 54px; flex: none; }
 .pst-row .lbx-seg { flex: 1; min-width: 0; }
 .pst-row .lbx-seg .lbx-tab { flex: 1 0 auto; padding: 6px 8px; font-size: 15px; min-width: 32px; }   /* ("I", "G" or "c" alone was under 24px wide to tap on a phone) */
-@media (max-width: 600px) { .pst-tones.lbx-seg .lbx-tab { min-width: 24px; padding-left: 5px; padding-right: 5px; } }   /* (the nine tones still fit on one line) */
+/* on a phone the nine tones go in two rows (I–V, then VI–VIII and Peregrinus), each button big enough for a thumb (11 Dec 2026) */
+@media (max-width: 600px) {
+  .pst-tones.lbx-seg { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; }
+  .pst-tones.lbx-seg .lbx-tab:nth-child(9):last-child { grid-column: span 2; }
+  .pst-row .lbx-seg .lbx-tab { min-height: 40px; }
+  .pst-ends.lbx-seg .lbx-tab { min-width: 48px; }
+}
 .pst-ends.lbx-seg { flex: 0 1 auto; }
 .pst-sel { flex: 1; min-width: 0; max-width: none; font-size: 16px; padding-top: 8px; padding-bottom: 8px; }
 .pst-num { width: 62px; flex: none; font: inherit; font-size: 16px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--card, var(--paper)); color: var(--ink); text-align: center; }
@@ -1170,7 +1163,7 @@ html.no-anim details.o-rub.rx::details-content { transition: none !important; }
       (it goes before the page's own text, so the room is held only while that text is still the first thing there) */
 .content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { content: ''; display: block; height: 40px; margin: 0 0 22px; }
 @media (max-width: 600px) {
-  .content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { height: 38.5px; margin: -4px 0 16px; }
+  .content > .inner:has(> main.prose:first-child, > main.lib-page:first-child)::before { height: 76px; margin: -4px 0 16px; }   /* two rows on a phone (11 Dec 2026) */
 }
 /*    and the Library's own look for its long pages (body.pg-lib, put on by js/pages.js once the page has been read), from
       the start: these are the rules above for body.pg-lib .prose, for the time before it */
@@ -1406,7 +1399,7 @@ body.pg-today .td-top .td-day { align-self: center; text-align: left; max-width:
 .td-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .td-tile { flex-direction: column; align-items: flex-start; gap: 0; padding: 20px 20px 18px; border-radius: 18px; min-height: 128px; box-sizing: border-box; }
 .td-tile .td-ic { width: 30px; height: 30px; }
-.td-tile .td-tt { font-size: 25px; margin-top: auto; padding-top: 14px; }
+.td-tile .td-tt { font-size: 25px; margin-top: 0; padding-top: 14px; }   /* titles level across the cards, whatever the length of the line under them (11 Dec 2026) */
 .td-tile .td-ts { display: block; font-size: 15px; margin-top: 3px; }
 .td-ask { width: min(640px, 100%); align-self: center; }
 @media (max-width: 760px) {
@@ -1453,4 +1446,36 @@ body.pg-ordo .content > .inner.od { max-width: 860px; }
   .od-head h1 { font-size: 24pt; } .od-sub { font-size: 13pt; }
   .od-d { padding: 8pt 0; } .od-t { font-size: 14pt; } .od-en, .od-l li { font-size: 11pt; } .od-rk, .od-k, .od-dt { font-size: 10pt; }
   .od-l li { grid-template-columns: 1.1in 1fr; }
+}
+
+/* ---- the Office's Hours bar: its one set of rules (11 Dec 2026; before this it was written over six times in two files).
+   A row of the eight Hours; on a phone two rows of four, so Vespers and Compline are never hidden past the edge */
+body.pg-office .hours { display: flex; flex-wrap: nowrap; gap: 2px; position: sticky; top: var(--toph, 54px); z-index: 30; background: var(--paper);
+  margin: 10px 0 16px; padding: 6px 0; border-bottom: 1px solid var(--line); }
+body.pg-office .hours .sbtn { flex: 0 0 auto; min-height: 36px; padding: 6px 10px; border: 0; border-radius: 0; background: none;
+  font-family: var(--caps); letter-spacing: .06em; font-size: 13px; color: var(--muted); }
+body.pg-office .hours .sbtn:hover { color: var(--rubric); }
+body.pg-office .hours .sbtn.on { color: var(--rubric); box-shadow: inset 0 -2px 0 var(--rubric); }
+@media (min-width: 1000px) { body.pg-office .hours { top: 0; } }
+@media (max-width: 600px) {
+  body.pg-office .hours { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; top: var(--toph, 47px); margin: 6px -18px 10px; padding: 2px 10px; }
+  body.pg-office .hours .sbtn { min-height: 38px; padding: 6px 2px; text-align: center; }
+}
+
+/* ---- thumb-sized taps on a phone (11 Dec 2026): small links get a bigger tap area without moving the text
+   (padding on an inline link widens what can be tapped, not the line); the calendar's buttons are larger */
+@media (max-width: 600px), (pointer: coarse) {
+  .site-foot a:not(.support-btn) { padding: 10px 6px; margin: -10px -6px; }
+  .report-btn { min-height: 40px; padding: 8px 16px; }
+  .od-go a, .td-cal a, .td-cal .tour-again, .pst-jump, .pst-src a, .rb-src a, .ai-note a, .prose li > a, .prose p > a { padding: 9px 0; }
+  .od-go a { padding: 9px 4px; margin: 0 -4px; }
+  .cal-head { margin-bottom: 4px; }
+  .cal-nav { width: 44px; height: 44px; font-size: 26px; }
+  .cal-day { height: 42px; font-size: 16px; }
+  .date-pop { width: min(360px, calc(100vw - 24px)); }
+  .date-today { min-height: 42px; }
+  .day-step { min-width: 40px; min-height: 40px; }
+}
+@media (max-width: 600px) {
+  .bld-seg button { padding-left: 2px !important; padding-right: 2px !important; letter-spacing: .02em !important; font-size: 14px !important; min-width: 0; }
 }

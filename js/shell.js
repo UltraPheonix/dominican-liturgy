@@ -23,9 +23,10 @@
   if (LIB.indexOf(path) >= 0) {
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
-    [['library.html', 'Chants'], ['psalms.html', 'Psalm tones'], ['rubrics.html', 'Rubrics of the Missal'], ['caeremoniale.html', 'Cæremoniale 1869'], ['processions.html', 'Processionarium'],
-     ['prayers.html', 'Prayers of the priest'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources']].forEach(function (t) {
-      var a = el('a', {href: t[0]}); a.innerHTML = t[1];
+    // each with a short name for a phone, where the row wraps onto two lines instead of running past the edge (11 Dec 2026)
+    [['library.html', 'Chants'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics of the Missal', 'Rubrics'], ['caeremoniale.html', 'Cæremoniale 1869', 'Cæremoniale'],
+     ['processions.html', 'Processionarium', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources', 'About']].forEach(function (t) {
+      var a = el('a', {href: t[0]}); a.innerHTML = t[2] ? '<span class="lf">' + t[1] + '</span><span class="ls">' + t[2] + '</span>' : t[1];
       if (t[0] === path) a.setAttribute('aria-current', 'page');
       sub.appendChild(a);
     });

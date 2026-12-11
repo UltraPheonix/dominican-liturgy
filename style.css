@@ -1,9 +1,23 @@
+/* Cormorant Garamond and Cormorant SC, kept on this site (11 Dec 2026, for speed): the same faces the page used to fetch
+   from Google Fonts (Garamond 400, 500, 600 and 400 italic; SC 500 and 600; Latin and Latin Extended), without the two extra servers */
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/cg/cormorant-garamond-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url(fonts/cg/cormorant-garamond-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cg/cormorant-garamond-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cg/cormorant-garamond-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cg/cormorant-garamond-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cg/cormorant-garamond-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/cg/cormorant-garamond-latin-ext-400-italic.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url(fonts/cg/cormorant-garamond-latin-400-italic.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Cormorant SC'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cg/cormorant-sc-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Cormorant SC'; font-style: normal; font-weight: 500; font-display: swap; src: url(fonts/cg/cormorant-sc-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Cormorant SC'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cg/cormorant-sc-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Cormorant SC'; font-style: normal; font-weight: 600; font-display: swap; src: url(fonts/cg/cormorant-sc-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
 /* dominicanrite.com — "Cappa": the black cappa over the white tunic.
    A black side column holds the day, the controls and a month calendar; the texts sit on white. */
-@font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Regular.ttf'); font-weight: 400; font-style: normal; }
-@font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Italic.ttf'); font-weight: 400; font-style: italic; }
-@font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Bold.ttf'); font-weight: 700; font-style: normal; }
-@font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-BoldItalic.ttf'); font-weight: 700; font-style: italic; }
+@font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Regular.woff2') format('woff2'), url('fonts/CrimsonText-Regular.ttf') format('truetype'); font-weight: 400; font-style: normal; }
+@font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Italic.woff2') format('woff2'), url('fonts/CrimsonText-Italic.ttf') format('truetype'); font-weight: 400; font-style: italic; }
+@font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-Bold.woff2') format('woff2'), url('fonts/CrimsonText-Bold.ttf') format('truetype'); font-weight: 700; font-style: normal; }
+@font-face { font-family: 'Crimson Text'; src: url('fonts/CrimsonText-BoldItalic.woff2') format('woff2'), url('fonts/CrimsonText-BoldItalic.ttf') format('truetype'); font-weight: 700; font-style: italic; }
 
 :root {
   /* cream (Joseph, 3 Dec 2026, design H5: "I really like the off-white cream background"): the page cream, cards and panels
@@ -177,8 +191,6 @@ button { cursor: pointer; }
 .rub { font-style: italic; }
 .o-msg { color: var(--muted); font-style: italic; margin: 24px 0; }
 .o-src { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 10px; font-size: 14px; color: var(--muted); }
-.hours { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
-.hours .sbtn { padding: 6px 2px; font-size: 14px; letter-spacing: .02em; }
 #langs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
 .toc { display: flex; flex-direction: column; gap: 6px; font-size: 16px; }
 .toc a { color: var(--cappa-muted); text-decoration: none; }
@@ -372,10 +384,6 @@ body.sheet-open { overflow: hidden; }
 .dot.white { box-shadow: 0 0 0 1px #8a8a8a inset; }
 .day-t .day-title { font-size: 34px; font-weight: 500; line-height: 1.1; margin: 0; }
 .day-t .day-sub { font-style: italic; color: var(--muted); margin: 2px 0 12px; }
-.hours { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 18px; }
-.hours .sbtn { flex: none; min-height: 34px; padding: 4px 12px; border: 1px solid var(--line); color: var(--ink); font-size: 15px; letter-spacing: .04em; background: none; }
-.hours .sbtn:hover { border-color: var(--ink); }
-.hours .sbtn.on { background: var(--ink); color: var(--paper); border-color: var(--ink); }
 .tools { display: flex; justify-content: flex-end; gap: 4px; margin: -6px 0 6px; }
 .tbtn { background: none; border: 0; color: var(--muted); font-family: var(--caps); letter-spacing: .08em; font-size: 14px; padding: 4px 8px; min-height: 30px; }
 .tbtn:hover { color: var(--rubric); }
@@ -585,12 +593,7 @@ body.en-only .m-tr, body.en-only .reading .r-cols > .en-text, body.en-only .orat
 .hw-days button { border: 0; border-radius: 999px; padding: 5px 11px; margin: 0; }
 .hw-days button small { font-size: 13.5px; letter-spacing: .06em; }
 .hw-days button.on { color: var(--rubric); background: rgba(160, 30, 30, .08); border: 0; }
-.hours { display: flex; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 2px; border-bottom: 1px solid var(--line); padding: 6px 0; margin: 0 0 18px; }
-.hours::-webkit-scrollbar { display: none; }
-.hours .sbtn { flex: 0 0 auto; border: 0; border-radius: 999px; min-height: 32px; padding: 5px 11px; color: var(--muted); font-family: var(--caps); font-size: 13.5px; letter-spacing: .06em; background: none; }
-.hours .sbtn:hover { color: var(--rubric); border: 0; }
-.hours .sbtn.on { color: var(--rubric); background: rgba(160, 30, 30, .08); border: 0; }
-@media (max-width: 600px) { .hours, .hw-days { margin-left: -16px; margin-right: -16px; padding-left: 12px; padding-right: 12px; } }
+@media (max-width: 600px) { .hw-days { margin-left: -16px; margin-right: -16px; padding-left: 12px; padding-right: 12px; } }
 /* translations of the Order of Mass and of the Office: upright and quiet, as on the propers */
 .o-tr, .o-lp .o-en, .o-pair .o-en { font-style: normal; color: var(--muted); }
 .o-tr { font-size: 15.5px; line-height: 1.55; border-left: 2px solid var(--line); padding-left: 11px; }
