@@ -40,9 +40,12 @@
   // two-column pages of before (fewer pages)
   // lay=brev, the Breviary (Joseph, 11 Dec 2026: "Add the option for both"): a pocket book of A5 pages (half-Letter on Letter),
   // one column, red rules and running heads, the size of a real breviary
-  var LAY = SET ? 'compact' : ({compact: 'compact', brev: 'brev'}[params.get('lay')] || 'big');   // (the Holy Week set keeps its pages: js/hwset.js numbers them itself)
-  var BIG = LAY !== 'compact', BREV = LAY === 'brev', CS = LAY === 'big' ? 1.24 : BREV ? .86 : 1;
-  if (document.body) document.body.classList.add('lay-' + LAY, BIG ? 'lay-onecol' : 'lay-twocol');
+  // b=sheet, the Propers Sheet (Joseph, 11 Dec 2026, after extraordinaryform.org's sheets): the day's Proper alone on small
+  // pages to fold, in English (sl=both: the Latin beside it), in a plain sans-serif, no cover and no Ordinary
+  var SHEET = /^(sheet|propers)$/.test(params.get('b') || ''), SL = params.get('sl') === 'both' ? 'both' : 'en';
+  var LAY = SET || SHEET ? 'compact' : ({compact: 'compact', brev: 'brev'}[params.get('lay')] || 'big');   // (the Holy Week set keeps its pages: js/hwset.js numbers them itself)
+  var BIG = LAY !== 'compact', BREV = LAY === 'brev' || SHEET, CS = LAY === 'big' ? 1.24 : BREV ? .86 : 1;
+  if (document.body) document.body.classList.add(SHEET ? 'bk-sheet' : 'lay-' + LAY, BIG ? 'lay-onecol' : 'lay-twocol');
   var HNAME = {Matutinum: 'Matins', Laudes: 'Lauds', Prima: 'Prime', Tertia: 'Terce', Sexta: 'Sext', Nona: 'None', Vespera: 'Vespers', Completorium: 'Compline'};
   var HLA = {Matutinum: 'Ad Matutinum', Laudes: 'Ad Laudes', Prima: 'Ad Primam', Tertia: 'Ad Tertiam', Sexta: 'Ad Sextam', Nona: 'Ad Nonam', Vespera: 'Ad Vesperas', Completorium: 'Ad Completorium'};
   var OHALL = [].concat(OH[0] || [], OH[1] || []);
@@ -107,7 +110,7 @@
   }
   if (STYLE === 'disegno') { GOLD = '#1c1c1c'; DEEP = '#6b645a'; }
   var LINES = STYLE === 'disegno' ? '#a8a296' : null;   // the staff lines: a quiet grey in Disegno
-  var BOOK = {choir: 'choir', priest: 'priest', cong: 'cong', congregation: 'cong', people: 'cong', missal: 'priest', read: 'read', readings: 'read'}[params.get('b') || 'choir'] || 'choir';
+  var BOOK = {choir: 'choir', priest: 'priest', cong: 'cong', congregation: 'cong', people: 'cong', missal: 'priest', read: 'read', readings: 'read', sheet: 'sheet', propers: 'sheet'}[params.get('b') || 'choir'] || 'choir';
   var BOOK_NAME = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings'}[BOOK];
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -1148,6 +1151,47 @@
   // at a Sung or Solemn Mass the people sing the Ordinary and the responses: their chant (the Kyriale and the Modus respondendi
   // of the Graduale O.P. 1950, pp. 146*-148*, as the choir's book), with the English below (Joseph, 6 Dec 2026)
   function congEn(t) { if (TRANS !== 'none' && t) paraEn(t, {cls: 'en-under'}); }
+  // ---- the Propers Sheet: a box with the Mass's name, then each proper under its name in capitals with its source, in the
+  // Mass's order; the readings in full; a commemoration under its own red line; the Preface by its name and text
+  function buildSheet(seq) {
+    curCols = 1;
+    var SH = function (t, ref) { U(el('p', {class: 's-h'}, [el('b', {text: t.toUpperCase()}), ref ? ' ' + ref : '']), {keep: true}); };
+    var TXT = function (la, en) { if (SL === 'both') pair(la || '', en || ''); else paraEn(en || la || ''); };
+    var inc = (function () { var i0 = seq.filter(function (x) { return x.t === 'chant' && x.p === 'in'; })[0]; var t = i0 && (TX['c:' + (i0.c.id || '')] || i0.c.vtext || ''); return t ? t.split(/\s+/).slice(0, 3).join(' ').replace(/[,.:;*]+$/, '') : ''; })();
+    var col = A.massColor ? A.massColor(S.key, S.date) : '';
+    U(el('div', {class: 's-title'}, [el('div', {class: 's-t1', text: 'Traditional Latin Mass · Dominican Rite'}),
+      el('div', {class: 's-t2', text: 'Mass Proper: ' + dateLine(S.date) + ', ' + feastEnglish()}),
+      el('div', {class: 's-t3'}, ['Mass ', inc ? el('i', {text: '(' + inc + ')'}) : '', col ? ' (' + String(col).toLowerCase() + ')' : ''])]), {keep: true});
+    var NAME = {in: 'Introit', gr: 'Gradual', al: 'Alleluia', tr: 'Tract', se: 'Sequence', of: 'Offertory', co: 'Communion'};
+    var ORN = {or: 'Collect', se: 'Secret', pc: 'Postcommunion', sp: 'Prayer over the people'};
+    seq.forEach(function (it) {
+      if (it.t === 'chant') {
+        var c = it.c, id = c.id;
+        var la = id ? TX['c:' + id] || '' : c.vtext || '', en = id ? chantEn(id) : c.ven || '';
+        if (!la && !en) return;
+        SH(NAME[it.p] || PART_EN[it.p] || it.p, id ? chantRef(id) : ''); TXT(la, en); return;
+      }
+      if (it.t === 'oratio' && it.inter) { SH('Collect'); TXT(it.inter.la, it.inter.en); return; }
+      if (it.t === 'oratio' && it.extra) {
+        var my = A.moreText(it, false);
+        var ct = it.p && it.p.title || '';
+        U(el('p', {class: 's-com', text: /^Commemorati/i.test(ct) ? ct : 'Commemoration' + (ct ? (/^(of|for|the)\b/i.test(ct) ? ' ' : ' of ') + ct : '')}), {keep: true});
+        TXT(my.la, my.en); return;
+      }
+      if (it.t === 'oratio') { SH(ORN[it.k] || 'Prayer'); TXT(it.x[0], it.x[1]); return; }
+      if (it.t === 'read') {
+        var r = it.r, v = TX['r:' + r.ref] || ['', ''], h = readingHead(r), gos = r.type === 'Gospel';
+        var laT = v[0] || '', enT = v[1] || '';
+        var la2 = (h.open && laT.toLowerCase().indexOf(h.open.toLowerCase().replace(/[:.]/g, '').trim()) !== 0 ? h.open + ' ' : '') + laT;
+        var en2 = (h.openEn && enT.toLowerCase().indexOf(h.openEn.toLowerCase().replace(/[:.]/g, '').trim()) !== 0 ? h.openEn + ' ' : '') + enT;
+        SH(gos ? 'Gospel' : r.type === 'Lesson' ? 'Lesson' : 'Epistle', shortRef(r.ref)); TXT(la2, en2); return;
+      }
+      if (it.t === 'pref') {
+        var name = A.prefaceOf(S.key, S.date); if (!name) return;
+        var P = A.prefaceText(name, S.key, S.date); SH('Preface', P.name); TXT(P.la, P.tr); return;
+      }
+    });
+  }
   function buildCong(seq) {
     curCols = 1;
     var did = {}, LOW = S.ordo === 'low', SUNG = !LOW && !!S.ordo;
@@ -1610,8 +1654,8 @@
     if (BREV) {   // the Breviary's own page, and its text block, from G
       var mm = function (v) { return (v / MM).toFixed(2) + 'mm'; };
       document.head.appendChild(el('style', {text: '@page{size:' + mm(G.pageW) + ' ' + mm(G.pageH) + ';margin:0}' +
-        'body.lay-brev .b-page{width:' + mm(G.pageW) + ';height:' + mm(G.pageH) + '}' +
-        'body.lay-brev .b-page .b-body{left:' + mm(G.side) + ';right:' + mm(G.side) + ';top:' + mm(G.top) + ';height:' + mm(G.bodyH) + ';gap:' + mm(G.gap) + '}'}));
+        'body .b-page{width:' + mm(G.pageW) + ';height:' + mm(G.pageH) + '}' +
+        'body .b-page .b-body{left:' + mm(G.side) + ';right:' + mm(G.side) + ';top:' + mm(G.top) + ';height:' + mm(G.bodyH) + ';gap:' + mm(G.gap) + '}'}));
     }
     if (!S.key) {   // the day's Mass is not on the site yet
       var r0 = document.getElementById('book'); if (r0) r0.innerHTML = '<p style="margin:3em auto;max-width:30em;text-align:center">Propers not available yet: this Mass is in the Missal, but its texts and chant are not on this site yet.</p>';
@@ -1679,7 +1723,7 @@
       var kit = OFF && {U: U, el: el, heading: heading, rubric: rubric, para: para, pair: pair, section: function (s) { section(s); curCols = s === 'two' && !BIG ? 2 : 1; }, gabc: gabcInline, mark: mark, J: J, BOOK: BOOK, TRANS: TRANS, A: A, tocEntry: tocEntry};
       if (OFF) OFF.before(kit);
       var m0 = SET ? U(el('div', {class: 'b-mark'})) : null;   // (where the Mass and its rites begin and end, for the set's contents)
-      if (ONLYOFF) { /* the Hours alone: no Mass between them */ } else if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
+      if (ONLYOFF) { /* the Hours alone: no Mass between them */ } else if (SHEET) buildSheet(seq); else if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
       var m1 = SET ? U(el('div', {class: 'b-mark'})) : null;
       if (OFF) OFF.after(kit);
       var area = el('div', {class: 'b-measure'}), held = []; document.body.appendChild(area);
@@ -1702,8 +1746,9 @@
           });
         });
         measureAll(area);
-        var cv = el('div', {class: 'b-page cover'}, [cover()]);
+        var cv = el('div', {class: 'b-page cover'}, [SHEET ? '' : cover()]);
         root.appendChild(cv);
+        if (SHEET) cv.remove();   // (the sheet has no cover: its title is at the head of its first page)
         if (SET) { window.__bkCover = cv.cloneNode(true); cv.remove(); }
         return paginate(root, area);
       }).then(function (pages) {
@@ -1711,7 +1756,8 @@
         if (!CHECK) held.forEach(function (x) { x[0].appendChild(x[1]); });
         // footers and contents
         var foot = (ONLYOFF ? (BOOK === 'cong' ? 'The Divine Office · ' : 'Officium · ') : ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '')) + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
-        pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, BIG ? [foot] : [foot, el('span', {class: 'dot', text: ' • '}), String(i + 2)])); });
+        if (SHEET) foot = 'Dominican Rite · dominicanrite.com · ' + feastEnglish();
+        pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, BIG ? [foot] : [foot, el('span', {class: 'dot', text: ' • '}), String(i + (SHEET ? 1 : 2))])); });
         // the Choir book layout: at the head of each page the part it is in (the last heading before or on it) and its number
         if (BIG) { var cur = ''; pages.forEach(function (p, i) {
           var hs = p.querySelectorAll('.b-head .b-title'), first = hs.length ? hs[0].textContent : '';
@@ -1735,7 +1781,7 @@
           if ((BOOK === 'priest' || BOOK === 'read') && rows.length > 22) toc.classList.add('two');
         }
         if (SET) window.__bkOutline = setOutline(seq, m0, m1);
-        document.getElementById('bStatus').textContent = (pages.length + 1) + ' pages · ready to print';
+        document.getElementById('bStatus').textContent = (pages.length + (SHEET ? 0 : 1)) + ' pages · ready to print';
         document.body.classList.add('b-ready');
         if (EMBED) { fit(); window.addEventListener('resize', fit); }
         // the pages whose text runs past the foot of a column, for the builder's summary (Joseph, 4 Dec 2026)
@@ -1745,7 +1791,7 @@
           if (bad) over.push(pi + 1);
         });
         bindPages();
-        tell({ready: true, pages: pages.length + 1, over: over});
+        tell({ready: true, pages: pages.length + (SHEET ? 0 : 1), over: over});
         // printed only when the pictures have come (at most 20 s), so that none prints blank on a slow phone
         if (AUTOPRINT) picturesIn(20000).then(function () { setTimeout(function () { window.print(); }, 400); });
       });

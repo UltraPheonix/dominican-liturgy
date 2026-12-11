@@ -12,7 +12,9 @@
     ['choir', 'Choir Book', 'The chants in square notation: the propers, the Ordinary, the responses'],
     ['priest', 'Priest’s Missal', 'The Order of Mass with the propers, rubrics in red; at a sung Mass the priest’s chants'],
     ['cong', 'People’s Booklet', 'The whole Mass in Latin and English, with the postures'],
-    ['read', 'Readings', 'The lessons, Epistle and Gospel set to their tones, for the ministers (sung Masses)']];
+    ['read', 'Readings', 'The lessons, Epistle and Gospel set to their tones, for the ministers (sung Masses)'],
+    // (Joseph, 11 Dec 2026, after extraordinaryform.org's sheets)
+    ['sheet', 'Propers Sheet', 'The day’s propers in English (or with the Latin beside), on small pages to fold']];
   var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
   var TRS = [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']];
   var PAPERS = [['a4', 'A4'], ['letter', 'Letter']];
@@ -43,7 +45,7 @@
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
   // the builder's own choices: kept in the address (to share) and in this browser
-  var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: window.OPPlace && OPPlace.letter() ? 'letter' : 'a4',   /* (Letter where you are prints on it: js/ui.js OPPlace) */ ord: 'all', bind: 'sheets', x: null, view: 'choir',
+  var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false, sheet: false}, sl: lsGet('bkSheetLang') === 'both' ? 'both' : 'en', tr: 'facing', paper: window.OPPlace && OPPlace.letter() ? 'letter' : 'a4',   /* (Letter where you are prints on it: js/ui.js OPPlace) */ ord: 'all', bind: 'sheets', x: null, view: 'choir',
     style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', lay: {compact: 'compact', brev: 'brev'}[lsGet('bkLay')] || 'big'};
   if (!P.canon) P.canon = P.style === 'disegno' ? 'plain' : 'orn';
   // the Office booklet (Joseph, 11 Dec 2026: "an office booklet feature … options for psalms and readings in English … chant or
@@ -87,7 +89,7 @@
       if (kv[0] === 'bind' && /^(sheets|side|side2|fold|foldbig)$/.test(v)) P.bind = v;
       if (kv[0] === 'bk') { P.books = {}; v.split('.').forEach(function (x) { if (/^(choir|priest|cong|read)$/.test(x)) P.books[x] = true; }); }
       if (kv[0] === 'x') P.x = v ? v.split('.') : [];
-      if (kv[0] === 'view' && /^(choir|priest|cong|read|office)$/.test(v)) P.view = v;
+      if (kv[0] === 'view' && /^(choir|priest|cong|read|office|sheet)$/.test(v)) P.view = v;
       if (kv[0] === 'hw' && /^(1939|1959)$/.test(v)) P.hw = v;
     });
   }
@@ -221,6 +223,7 @@
     ui.printAll = el('button', {type: 'button', class: 'bld-pall', text: 'Print all', onclick: function () { printAll(); }});
     ui.pallNote = el('p', {class: 'bld-pnote', hidden: ''});
     side.appendChild(sec('Booklets', [ui.books, ui.printAll, ui.pallNote]));
+    side.appendChild(sec('Propers Sheet', [seg([['en', 'English'], ['both', 'Latin and English']], P.sl, function (v) { P.sl = v; lsSet('bkSheetLang', v); if (P.view === 'sheet') refresh(true); else P.view = 'sheet', refresh(true); }, 'Propers Sheet')], 'the language of the sheet'));
     side.appendChild(officeSec());
     side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
     side.appendChild(sec('Layout', [seg(LAYS, P.lay, function (v) { P.lay = v; lsSet('bkLay', v); refresh(true); }, 'Layout')], 'big notes and type on A4; a pocket breviary on A5; or the compact two-column pages'));
@@ -335,6 +338,9 @@
   }
   function xParam() { return (P.x ? P.x : ui.X.filter(function (x) { return x.on; }).map(function (x) { return x.id; })).join(','); }
   function bookUrl(b, mode) {
+    // the Propers Sheet: printed folded (two of its small pages to each side of the paper), shown in the preview page by page
+    if (b === 'sheet') return 'booklet.html?b=sheet' + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') +
+      '&sl=' + P.sl + '&tr=facing&paper=' + P.paper + '&bind=' + (mode === 'print' ? 'fold' : 'sheets') + '#' + massHash();
     if (b === 'office') return 'booklet.html?b=' + O.book + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') +
       '&mass=0&office=' + O.rite + '&oh=' + O.hrs.join(',') + '|' + (O.ch === '0' ? '&och=0' : '') + (O.psl === 'en' ? '&psl=en' : '') + (O.rdl === 'en' ? '&rdl=en' : '') +
       (O.psn === 'all' ? '&psn=all' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&bind=' + P.bind + '&style=' + P.style + '&rub=' + P.rub + (P.lay !== 'big' ? '&lay=' + P.lay : '') + '#' + massHash();
