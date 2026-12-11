@@ -1080,3 +1080,4 @@ html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto 
 .o-l.vr > .r:first-child { display: inline-block; width: 1.9em; text-indent: 0; }
 .o-l.ant > .r:first-child { width: calc(1.9em / .8); }   /* (Ant. is set at .8em: its box is the same 1.9em of the line) */
 .o-sec:has(> .o-h:first-child) .o-l.vr + .o-l.ant, .o-l.ant + .o-l.vr { margin-top: 10px; }
+.r.vn.vn-rep { visibility: hidden; }   /* the same verse number again on the verse's second line (js/office.js) */

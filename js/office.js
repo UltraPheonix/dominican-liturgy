@@ -743,6 +743,11 @@
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
           (state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909); English from Divinum Officium where the texts agree.</p>' : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. English is Divinum Officium’s, and the Missal’s for the prayer.</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. English is Divinum Officium’s; where a Dominican text has no English yet, the Latin stands alone.</p>');
         document.title = h[2] + ' — ' + t[0];
+        // a verse of the Bible set on two lines (Ps. 99: "Jubiláte Deo..." and "Introíte in conspéctu ejus...", both v. 2) shows
+        // its number once, on its first line (11 Dec 2026)
+        (function () { var pv = null; Array.prototype.forEach.call(main.querySelectorAll('.r.vn, .o-l.ant, .o-h'), function (x) {
+          if (!x.classList.contains('vn')) { pv = null; return; }
+          var n = (x.textContent.match(/^\d+/) || [''])[0]; if (n && n === pv) x.classList.add('vn-rep'); pv = n || pv; }); })();
         if (state.chant) { drawChants(main); drawPsalms(main); }
       })
       .catch(function () {
