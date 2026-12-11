@@ -1528,3 +1528,34 @@ body.pg-office #office > *, #mass > .part { animation: oIn .26s cubic-bezier(.2,
   body.pg-today .content > .inner.td { gap: 5px; }
   body.pg-today .content { padding-top: 4px; }
 }
+
+/* ---- the glide between pages (Joseph, 11 Dec 2026: "Gentle glide"; js/ui.js follows the link, the browser does the rest):
+   the top bar and the tab bar stay where they are, the old page fades away as the new one rises a little into place, and
+   the red mark of the tab bar slides from the old tab to the new. Browsers without it keep the curtain. */
+@view-transition { navigation: auto; }
+.top { view-transition-name: topbar; }
+.top .nav { view-transition-name: tabbar; }
+.nav-mark { view-transition-name: navmark; }
+::view-transition-group(root) { animation-duration: .3s; }
+::view-transition-old(root) { animation: vtOut .16s ease-in both; }
+::view-transition-new(root) { animation: vtIn .3s cubic-bezier(.2,.8,.2,1) .05s both; }
+::view-transition-group(navmark) { animation-duration: .34s; animation-timing-function: cubic-bezier(.3,.9,.2,1); }
+/* the bars are the same on both pages: old and new are both shown whole, the new over the old, with no fade (a cross-fade
+   dims them for a moment, and Safari would show nothing there until the new one is drawn) */
+::view-transition-old(topbar), ::view-transition-old(tabbar), ::view-transition-new(topbar), ::view-transition-new(tabbar) { animation: none; mix-blend-mode: normal; }
+@keyframes vtOut { to { opacity: 0; } }
+@keyframes vtIn { from { opacity: 0; transform: translateY(12px); } }
+html.no-anim::view-transition-group(*), html.no-anim::view-transition-old(*), html.no-anim::view-transition-new(*) { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
+/* the mark itself: where the tab bar's red line was drawn (a shadow before), now an element the glide can move */
+.top .nav a[aria-current="page"] { position: relative; }
+.top .nav a[aria-current="page"]:has(> .nav-mark) { box-shadow: none !important; border-bottom-color: transparent; }
+.nav-mark { position: absolute; left: 18%; right: 18%; top: 0; height: 3px; border-radius: 0 0 2px 2px; background: var(--rubric); pointer-events: none; }
+@media (min-width: 1000px) {
+  .nav-mark { left: 0; right: auto; top: 6px; bottom: 6px; width: 3px; height: auto; border-radius: 0 2px 2px 0; }
+}
+/* a page slow in coming: a thin line runs under the top bar while the old page waits */
+html.nav-wait .top::after { content: ''; position: fixed; left: 0; right: 0; top: 0; height: 2px; z-index: 400;
+  background: linear-gradient(90deg, transparent, var(--rubric), transparent); background-size: 40% 100%; background-repeat: no-repeat;
+  animation: navWait 1s ease-in-out infinite; }
+@keyframes navWait { from { background-position: -40% 0; } to { background-position: 140% 0; } }

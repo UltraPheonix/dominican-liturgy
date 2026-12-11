@@ -604,6 +604,7 @@
   var PT_NAMES = {'today.html': 'Today', 'index.html': 'The Mass', '': 'Today', 'office.html': 'The Office', 'holyweek.html': 'Holy Week', 'booklet.html': 'Booklets',
     'library.html': 'The library', 'psalms.html': 'Psalm tones', 'rubrics.html': 'Rubrics', 'caeremoniale.html': 'Cæremoniale', 'processions.html': 'Processions', 'prayers.html': 'Prayers', 'about.html': 'About', 'settings.html': 'Settings', 'ordo.html': 'Daily Ordo'};
   function fileOf(u) { return (u.pathname.split('/').pop() || ''); }
+  var VT = 'CSSViewTransitionRule' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   // the page of the site a link goes to (none for another site, a file, or a link opened elsewhere)
   function ptLink(t) {
     var a = t && t.closest && t.closest('a[href]'); if (!a || a.target === '_blank' || a.hasAttribute('download')) return null;
@@ -631,6 +632,15 @@
     if (/[?&](embed|print)=1/.test(u.search) || document.documentElement.classList.contains('no-anim') || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
     var same = u.pathname === location.pathname, fromSearch = !!a.closest('.srch');
     if (same && (!fromSearch || u.hash === location.hash)) return;   // on this page: no curtain, but for a search result
+    // the glide (Joseph, 11 Dec 2026: "Gentle glide"): where the browser carries a page change itself (a cross-document view
+    // transition: Chrome and Edge 126+, Safari 18.2+), the link is simply followed; the top bar and the tab bar stay still,
+    // the page glides over (style.css), and the next page is shown when it is built (its head holds its first paint, from
+    // the mark left here). A thin line runs under the top bar if the next page is slow in coming. Elsewhere, the curtain.
+    if (!same && VT) {
+      try { sessionStorage.setItem('vt', '1'); } catch (er) {}
+      setTimeout(function () { document.documentElement.classList.add('nav-wait'); }, 300);
+      return;
+    }
     var name = a.getAttribute('data-pt') || (fromSearch && a.querySelector('b') ? a.querySelector('b').textContent : '') || PT_NAMES[fileOf(u)] || a.textContent.trim().slice(0, 40);
     name = name.replace(/^\d+ [A-Za-z]+\.? — /, '').replace(/\s+/g, ' ').trim();
     if (name.length > 46) name = name.slice(0, 44).replace(/\s+\S*$/, '') + '…';
@@ -721,6 +731,7 @@
   })();
   // back to a page from the browser's cache: no curtain left down
   window.addEventListener('pageshow', function (e) { if (e.persisted) Array.prototype.forEach.call(document.querySelectorAll('.pt-curtain'), function (x) { x.remove(); }); });
+  window.addEventListener('pageshow', function () { document.documentElement.classList.remove('nav-wait'); try { sessionStorage.removeItem('vt'); } catch (e) {} });
   // a tour under way, on a page opened without the curtain (a reload)
   (function () {
     var st = tState(); if (!st || pageIdx() !== st.p || document.querySelector('.pt-curtain')) return;
@@ -890,7 +901,7 @@
         a.innerHTML = '<svg class="nav-ic" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">' + (ICON[n[1]] || '') + '</svg>';
         var l = document.createElement('span'); l.className = 'nav-l'; l.textContent = n[1]; a.appendChild(l);
         a.title = n[1];
-        if (n[2].test(path)) a.setAttribute('aria-current', 'page');
+        if (n[2].test(path)) { a.setAttribute('aria-current', 'page'); var mk = document.createElement('i'); mk.className = 'nav-mark'; mk.setAttribute('aria-hidden', 'true'); a.appendChild(mk); }
         nav.appendChild(a);
       });
     }

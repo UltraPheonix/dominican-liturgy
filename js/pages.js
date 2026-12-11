@@ -257,7 +257,13 @@
     if (!sheet || !bar) return;
     d.body.classList.add('pg-office');
     var chant = d.getElementById('chant'), priest = d.getElementById('priest'), riteSel = d.getElementById('rite'), alone = d.getElementById('alone');
-    function chipText() { var r = riteSel && riteSel.value === '1909' ? '1909' : '1954'; return 'Office ' + r + (chant && chant.checked ? ' · Chant' : ''); }
+    // (the Breviary of the last visit from the first frame, before office.js sets the list: the label no longer changes from
+    //  1954 to 1909 as the page comes in, 11 Dec 2026)
+    var riteSet = false; if (riteSel) riteSel.addEventListener('change', function () { riteSet = true; });
+    function chipText() {
+      var r = riteSel && riteSel.value === '1909' ? '1909' : '1954';
+      if (!riteSet && r === '1954') { try { if (localStorage.getItem('officeRite') === '1909') r = '1909'; } catch (e) {} }
+      return 'Office ' + r + (chant && chant.checked ? ' · Chant' : ''); }
     var chip = chipFor(bar, chipText());
     [chant, riteSel].forEach(function (x) { if (x) x.addEventListener('change', function () { chip.querySelector('.tm-l').textContent = chipText(); }); });
     // office.js sets the rite (from the last visit) after this runs: read it again once it has
