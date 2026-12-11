@@ -1,0 +1,371 @@
+[
+ {
+  "n": 7,
+  "page": "mart-0005R",
+  "day": "04-10",
+  "score": 2,
+  "line": "translatum festum prophete",
+  "change": "'Duplex' struck, 'Semiduplex' written above -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 8,
+  "page": "mart-0005R",
+  "day": "04-11",
+  "score": 4,
+  "line": "festum tetim duplex p ergami in asia  sancli",
+  "change": "'totum' struck -> Festum Duplex",
+  "status": "apply"
+ },
+ {
+  "n": 19,
+  "page": "mart-0012L",
+  "day": "04-28",
+  "score": 2,
+  "line": "in domino festum",
+  "change": "'Duplex' struck, 'Memoria' written -> Memoria",
+  "status": "apply"
+ },
+ {
+  "n": 38,
+  "page": "mart-0018R",
+  "day": "05-13",
+  "score": 3,
+  "line": "die septima marii festum x romze dedicatio",
+  "change": "'Duplex' struck through (D scratched) with a caret above -> UNCLEAR (what replaces it?)",
+  "status": "unclear"
+ },
+ {
+  "n": 41,
+  "page": "mart-0020L",
+  "day": "05-17",
+  "score": 4,
+  "line": "antonini episcopi simplex pisis in",
+  "change": "small hand marks above 'Simplex' -> UNCLEAR (probably not a change)",
+  "status": "unclear"
+ },
+ {
+  "n": 42,
+  "page": "mart-0020R",
+  "day": "05-18",
+  "score": 1,
+  "line": "adeptus est festum sifuplex in egypto sancti",
+  "change": "'Simplex' struck, caret above -> UNCLEAR (insertion not visible in crop)",
+  "status": "unclear"
+ },
+ {
+  "n": 45,
+  "page": "mart-0021R",
+  "day": "05-18",
+  "score": 5,
+  "line": "adeptus est festum sim plex in egypto sancti",
+  "change": "same as 42 (second copy)",
+  "status": "apply"
+ },
+ {
+  "n": 54,
+  "page": "mart-0024R",
+  "day": "05-25",
+  "score": 3,
+  "line": "ruptum memoria homes via nomentana",
+  "change": "'Memoria' struck through -> removed",
+  "status": "apply"
+ },
+ {
+  "n": 56,
+  "page": "mart-0025L",
+  "day": "05-26",
+  "score": 4,
+  "line": "festum etum duplex item rome  sancti",
+  "change": "'totum' struck -> Festum Duplex",
+  "status": "apply"
+ },
+ {
+  "n": 59,
+  "page": "mart-0026L",
+  "day": "05-26",
+  "score": 1,
+  "line": "lestum ett duplex item romae sancti",
+  "change": "same as 56 (second copy)",
+  "status": "apply"
+ },
+ {
+  "n": 70,
+  "page": "mart-0029R",
+  "day": "06-04",
+  "score": 2,
+  "line": "preedicatorum festum tetum duplex romse san",
+  "change": "'totum' struck -> Festum Duplex",
+  "status": "apply"
+ },
+ {
+  "n": 77,
+  "page": "mart-0032R",
+  "day": "06-12",
+  "score": 4,
+  "line": "fesitubi duplex romae via aurelia natalis",
+  "change": "handwriting written over 'Festum' (before 'Duplex') -> UNCLEAR (Semi?)",
+  "status": "unclear"
+ },
+ {
+  "n": 84,
+  "page": "mart-0036L",
+  "day": "06-22",
+  "score": 3,
+  "line": "crucifixorum festum duplexlapud nolam",
+  "change": "hand mark ')/' after 'Duplex' -> not a rank change (as 02-08)",
+  "status": "none"
+ },
+ {
+  "n": 102,
+  "page": "mart-0045R",
+  "day": "07-12",
+  "score": 4,
+  "line": "ambroscfestum duplex m edio lani  sanctorum",
+  "change": "'Festum' struck -> 'Duplex.' (as 02-04)",
+  "status": "apply"
+ },
+ {
+  "n": 105,
+  "page": "mart-0046R",
+  "day": "07-12",
+  "score": 0,
+  "line": "umbroscfestum duplex m ediolani  sanetorum",
+  "change": "same as 102 (second copy)",
+  "status": "apply"
+ },
+ {
+  "n": 118,
+  "page": "mart-0050R",
+  "day": "07-21",
+  "score": 2,
+  "line": "via salaria memoria ba",
+  "change": "'Memoria' struck -> removed",
+  "status": "apply"
+ },
+ {
+  "n": 120,
+  "page": "mart-0051L",
+  "day": "07-23",
+  "score": 5,
+  "line": "stan duplex natalis sancti apollinaris",
+  "change": "handwriting over 'Festum' (looks like 'tu' with a caret) -> UNCLEAR (Festum totum Duplex?)",
+  "status": "unclear"
+ },
+ {
+  "n": 122,
+  "page": "mart-0051R",
+  "day": "07-24",
+  "score": 4,
+  "line": "censuit festuni duplexjjvigilia sancti jacobi apostoli",
+  "change": "'//' by hand after 'Duplex.' -> not a rank change",
+  "status": "none"
+ },
+ {
+  "n": 135,
+  "page": "mart-0055R",
+  "day": "08-01",
+  "score": 4,
+  "line": " vincula lestun duplex antiochiae passio",
+  "change": "small mark between 'Festum' and 'Duplex' -> UNCLEAR (as 02-12)",
+  "status": "unclear"
+ },
+ {
+  "n": 139,
+  "page": "mart-0056R",
+  "day": "08-03",
+  "score": 2,
+  "line": "tempore lestum simplex jena  v er",
+  "change": "'Semiduplex.' handwritten after 'Festum Simplex.' (Simplex not struck) -> UNCLEAR",
+  "status": "unclear"
+ },
+ {
+  "n": 146,
+  "page": "mart-0058R",
+  "day": "08-08",
+  "score": 5,
+  "line": "liciter expurgavit festum uplex romse  sanctorum",
+  "change": "'tu' with a caret written over 'Festum' -> Festum totum Duplex (as 01-18)",
+  "status": "apply"
+ },
+ {
+  "n": 148,
+  "page": "mart-0059L",
+  "day": "08-09",
+  "score": 1,
+  "line": "festutf duplex vi",
+  "change": "'Semi' written over 'Festum' -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 156,
+  "page": "mart-0062L",
+  "day": "08-17",
+  "score": 4,
+  "line": "experidndi flagravit festum t duplex cartha",
+  "change": "'Semi' written over 'Festum' -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 162,
+  "page": "mart-0065L",
+  "day": "08-23",
+  "score": 4,
+  "line": "claruit festunr duplex antiochiz  natalis sanctorum",
+  "change": "'Semi' written over 'Festum' -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 167,
+  "page": "mart-0066R",
+  "day": "08-26",
+  "score": 3,
+  "line": "stum duplexroms  sancti zephyrini papze",
+  "change": "hand stroke after 'Duplex' -> not a rank change",
+  "status": "none"
+ },
+ {
+  "n": 175,
+  "page": "mart-0069L",
+  "day": "09-01",
+  "score": 3,
+  "line": "o nc  esurm duplex beneventi sanctorum",
+  "change": "'Festum' struck -> 'Duplex.' (as 02-04)",
+  "status": "apply"
+ },
+ {
+  "n": 176,
+  "page": "mart-0069R",
+  "day": "09-02",
+  "score": 3,
+  "line": "erat  adeptus est festum ele",
+  "change": "'Semiduplex' handwritten after 'Festum' (print word erased/covered?) -> Festum Semiduplex (check)",
+  "status": "apply"
+ },
+ {
+  "n": 178,
+  "page": "mart-0070R",
+  "day": "09-05",
+  "score": 3,
+  "line": "ubertate refulsit festum u",
+  "change": "'Semi' written over 'Festum Du-' -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 179,
+  "page": "mart-0071L",
+  "day": "09-06",
+  "score": 2,
+  "line": "fama claruit festui duplexzachariceprophetee",
+  "change": "'Semi' written over 'Festum Duplex' -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 197,
+  "page": "mart-0076R",
+  "day": "09-18",
+  "score": 5,
+  "line": "mare festum passi sunt etiam",
+  "change": "'Duplex' struck, 'Simplex' written above -> Festum Simplex",
+  "status": "apply"
+ },
+ {
+  "n": 202,
+  "page": "mart-0078L",
+  "day": "09-22",
+  "score": 2,
+  "line": " illustrarunt festum sunplex ho",
+  "change": "'Festum Simplex' struck, '3 lectiones' written above -> Tres Lectiones",
+  "status": "apply"
+ },
+ {
+  "n": 225,
+  "page": "mart-0085L",
+  "day": "10-09",
+  "score": 5,
+  "line": "complevit festum totum duplex eodem",
+  "change": "possible thin stroke through 'totum' -> UNCLEAR",
+  "status": "unclear"
+ },
+ {
+  "n": 230,
+  "page": "mart-0088L",
+  "day": "10-15",
+  "score": 3,
+  "line": "matris et magistree festum uplex bome via",
+  "change": "scribble above 'Duplex' and a slash before it -> UNCLEAR",
+  "status": "unclear"
+ },
+ {
+  "n": 232,
+  "page": "mart-0089L",
+  "day": "10-17",
+  "score": 2,
+  "line": "miraculisfestum simplex romse natalis co",
+  "change": "'Simplex' struck, 'Duplex' written below -> Festum Duplex",
+  "status": "apply"
+ },
+ {
+  "n": 234,
+  "page": "mart-0091L",
+  "day": "10-23",
+  "score": 2,
+  "line": "acceptissimi f estuni duplex in",
+  "change": "'Semi' written over 'Festum Duplex' -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 239,
+  "page": "mart-0093R",
+  "day": "10-29",
+  "score": 6,
+  "line": "litate floruit festum duplex in lucania  sanctorum",
+  "change": "'Semi' written over 'Duplex' -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 258,
+  "page": "mart-0100L",
+  "day": "11-13",
+  "score": 3,
+  "line": "logo adscripsit  festum   bavennse ",
+  "change": "after '* Festum' the rank word is erased/blank, a 'T' and dots written by hand -> UNCLEAR",
+  "status": "unclear"
+ },
+ {
+  "n": 260,
+  "page": "mart-0100R",
+  "day": "11-14",
+  "score": 3,
+  "line": "mino festum uplex heraclewe jn",
+  "change": "'Semi' written over 'Festum Duplex' -> Festum Semiduplex",
+  "status": "apply"
+ },
+ {
+  "n": 276,
+  "page": "mart-0105R",
+  "day": "11-27",
+  "score": 1,
+  "line": "duplex bononiz sanclorum",
+  "change": "handwriting above 'Duplex' (start of line) -> UNCLEAR",
+  "status": "unclear"
+ },
+ {
+  "n": 285,
+  "page": "mart-0110R",
+  "day": "12-06",
+  "score": 3,
+  "line": "deflexit et minis festum dup",
+  "change": "a word erased between 'Festum' and 'Duplex' -> Festum Duplex (as 01-17/01-20)",
+  "status": "apply"
+ },
+ {
+  "n": 291,
+  "page": "mart-0114L",
+  "day": "12-16",
+  "score": 4,
+  "line": "mavit festuri duplex trium puerorum ananiz",
+  "change": "small hand mark over 'Festum' -> UNCLEAR (probably nothing)",
+  "status": "unclear"
+ }
+]
