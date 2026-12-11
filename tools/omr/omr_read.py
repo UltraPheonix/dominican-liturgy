@@ -189,6 +189,30 @@ def mid_clefs(R, L, s, x_from):
     return sorted(out)
 
 
+def flats_of(R, L, s, half, LET):
+    """Flat signs: (x, y, pitch, score, w, h) where the book's flat matches strongly, its bowl on a line or space."""
+    try: t = _tmpl('flat')
+    except Exception: return []
+    f = s / t['s']
+    T = cv2.resize(t['img'].astype(np.float32), (max(3, int(round(t['img'].shape[1] * f))), max(3, int(round(t['img'].shape[0] * f)))), interpolation=cv2.INTER_AREA)
+    anc = t['anchor'] * f
+    reg = (R > 0).astype(np.float32); out = []
+    for k in range(0, 14):                                  # the bowl at each line and space, from above the top line down
+        yb = L[0] + (k - 3) * half
+        y0 = int(round(yb - anc)) - 2
+        if y0 < 0 or y0 + T.shape[0] + 4 > reg.shape[0]: continue
+        sc = cv2.matchTemplate(reg[y0:y0 + T.shape[0] + 4], T, cv2.TM_CCOEFF_NORMED).max(0)
+        for xx in np.where(sc >= 0.62)[0]:
+            if sc[xx] < sc[max(0, xx - 6):xx + 7].max(): continue
+            pos = 9 - int(round((yb - L[0]) / half))
+            if 0 <= pos < len(LET): out.append((int(xx), y0, LET[pos], float(sc[xx]), T.shape[1], T.shape[0]))
+    out.sort(key=lambda o: -o[3]); keep = []
+    for o in out:                                           # one sign, one place: the best pitch for it
+        if any(abs(o[0] - q[0]) < 0.6 * s for q in keep): continue
+        keep.append(o)
+    return keep
+
+
 def f_square(R, y, s, wx):
     """The F clef's square: solid ink just before the wedges, on the clef's line."""
     if wx <= 0: return False
@@ -327,6 +351,11 @@ def read_page(gray):
             if not (0 <= pos < len(LET)): continue
             kind = 'custos' if xc + ox > x1 - 1.0 * s else 'n'          # the guide at the line's end, not a note
             items.append({'t': kind, 'p': LET[pos], 'x': xc + ox, 'yc': yc + top, 'w': w, 'h': h, 'shape': 'rh', 'fill': round(fill, 2)})
+        # flats: the book's own flat sign (t_flat.npy), matched at each pitch; what it covers is not a note
+        for (fx, fy, fp, fsc, fw, fh) in flats_of(R, L, s, half, LET):
+            if fx + ox < x0 + 1.5 * s: continue
+            items = [it for it in items if not (it['t'] == 'n' and fx - 0.1 * s <= it['x'] - ox <= fx + fw + 0.1 * s and fy - 0.2 * s <= it['yc'] - top <= fy + fh + 0.2 * s)]
+            items.append({'t': 'flat', 'p': fp, 'x': fx + ox + fw / 2.0, 'yc': fy + top + fh / 2.0, 'score': fsc})
         # bars from the vertical-line image, by their height in spaces
         n2, lab2, st2, _ = cv2.connectedComponentsWithStats(vl, 8)
         bars = []

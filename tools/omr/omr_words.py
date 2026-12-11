@@ -212,7 +212,11 @@ def initial_box(g, S, toks):
 
 def staff_gabc(S, ocr, W, g=None, initials=None):
     s = S['s']; check = []
-    notes = S['notes']
+    notes = sorted(S['notes'] + [dict(it) for it in S['items'] if it['t'] == 'flat'], key=lambda n: n['x'])   # flats go in where they stand
+    for k, n in enumerate(notes):            # a flat belongs with the note it stands before (and that note's syllable)
+        if n.get('t') == 'flat':
+            nx = next((m for m in notes[k + 1:] if m.get('t') != 'flat'), None)
+            if nx is not None and nx['x'] - n['x'] < 2.5 * S['s']: n['x'] = nx['x'] - 0.01
     if S['clef'] == '?': check.append('clef not read')
     toks = words_under(S, ocr, W, g)
     # the first word in small capitals may come in pieces (D  O-MI-NE, M  IT  TENS, UX 1 LI-UM): joined, 1 read as I
@@ -312,7 +316,7 @@ def staff_gabc(S, ocr, W, g=None, initials=None):
     out = []
     bi = 0
     for i, sy in enumerate(syl):
-        g = ''.join(n['p'].upper() if n['shape'] == 'rh' else n['p'] for n in groups[i])
+        g = ''.join((n['p'] + 'x') if n.get('t') == 'flat' else (n['p'].upper() if n.get('shape') == 'rh' else n['p']) for n in groups[i])
         sep = ' ' if sy['first'] else ''
         out.append(sep + sy['t'].replace('-', '') + '(' + g + ')')
         nxt = starts[i + 1] if i + 1 < len(syl) else 1e9

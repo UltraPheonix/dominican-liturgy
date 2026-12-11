@@ -32,7 +32,7 @@ def our_pairs(res):
     for st in res:
         for syl, notes in re.findall(r'([^()]*)\(([^)]*)\)', st['gabc']):
             if re.fullmatch(r'[cf]b?[1-4]|[,;:?]+', notes.strip()): continue
-            t = norm(syl); n = notes.lower()
+            t = norm(syl); n = re.sub(r'[a-m]x', '', notes.lower())
             if t or n: out.append((t, n))
     return out
 
