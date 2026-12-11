@@ -3753,5 +3753,763 @@
   "note": "'common': 'mm' as the heading directs (p. 923). not_ok: lessons j-iij 'de Scriptura currente' (p. 924), not printed here. Lesson iv (p. 924) prints 'détrahat :- nam' (a colon with a stray hyphen, ruling 12: written 'détrahat: nam') and 'Reliquias' without accent (but 'Relíquiis' later in the lesson). Lesson vj prints 'cántibus spirituálibus' (written as printed). Lessons vij-ix and everything else are the Common of several Martyrs'. Lessons vij-ix: 'Homilia in Evangelium Descéndens Jesus de monte., ut in Communi plurimorum Martyrum, pag. 65*' (p. 924): copied from the Common's 'Aliud Evangelium' (Luc. 6) already read by eye (fix/commune1909_eyepass.json, vol. 1 pp. 65*-66*); the responsories stay the Common's.",
   "gospel7": "In illo témpore: Descéndens Jesus de monte, stetit in loco campéstri, et turba discipulórum ejus, et multitúdo copiósa plebis ab omni Judæa, et Jerúsalem, et marítima, et Tyri, et Sidónis. Et réliqua.",
   "homily7": "Homilía sancti Ambrósii Epíscopi. (Lib. 5. in Luc. cap. 6.)"
+ },
+ "Concéptio immaculáta B. Maríæ Virg.": {
+  "title": "Die VIII. Decembris. In Conceptione Immaculata B. Mariæ Virginis. Totum Duplex.",
+  "v1.hymn": [
+   "Ave maris stella, / Dei Mater alma, / Atque semper Virgo, / Felix cæli porta.",
+   "Sumens illud Ave / Gabriélis ore, / Funda nos in pace, / Mutans nomen Hevæ.",
+   "Solve vincla reis, / Profer lumen cæcis: / Mala nostra pelle, / Bona cuncta posce.",
+   "Monstra te esse matrem: / Sumat per te preces / Qui pro nobis Natus / Tulit esse tuus.",
+   "Virgo singuláris, / Inter omnes mitis, / Nos culpis solútos / Mites fac et castos.",
+   "Vitam præsta puram, / Iter para tutum: / Ut vidéntes Jesum / Semper collætémur.",
+   "Sit laus Deo Patri, / Summo Christo decus, / Spirítui sancto, / Tribus honor unus. Amen."
+  ],
+  "laud.cap": [
+   "Prov. 8.",
+   "Dominus possédit me in inítio viárum suárum, ántequam quidquam fáceret a princípio. Ab ætérno ordináta sum, et ex antíquis ántequam terra fíeret. Nondum erant abyssi, et ego jam concépta eram."
+  ],
+  "laud.hymn": [
+   "O gloriosa Dómina, / Excélsa supra sídera: / Qui te creávit próvide / Lactásti sacro úbere.",
+   "Quod Heva tristis ábstulit / Tu reddis almo gérmine: / Intrent ut astra flébiles, / Cæli fenéstra facta es.",
+   "Tu Regis alti jánua / Et porta lucis fúlgida: / Vitam datam per Vírginem / Gentes redémptæ pláudite.",
+   "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu, / In sempitérna sæcula. Amen."
+  ],
+  "laud.vr": [
+   "Immaculáta Concéptio est hódie sanctæ Maríæ Vírginis.",
+   "Quæ serpéntis caput virgíneo pede contrívit."
+  ],
+  "prime": {
+   "resp_verse": [
+    "Jesu Christe.",
+    "Qui natus es de Vírgine María."
+   ]
+  },
+  "tert": {
+   "cap": [
+    "Prov. 8.",
+    "Dominus possédit me in inítio viárum suárum, ántequam quidquam fáceret a princípio. Ab ætérno ordináta sum, et ex antíquis ántequam terra fíeret. Nondum erant abyssi, et ego jam concépta eram."
+   ],
+   "rb": [
+    "Deus omnípotens præcínxit me virtúte,",
+    "Allelúia, allelúia.",
+    "Et pósuit immaculátam viam meam.",
+    "Allelúia.",
+    "Deus omnípotens."
+   ],
+   "vr": [
+    "In hoc cognóvi quóniam voluísti me.",
+    "Quóniam non gaudébit inimícus meus super me."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Ezechiel. 44.",
+    "Porta hæc clausa erit: non aperiétur, et vir non intrábit per eam: quóniam Dóminus Deus Israel ingréssus est per eam, erítque clausa príncipi. Princeps ipse sedébit in ea."
+   ],
+   "rb": [
+    "In hoc cognóvi quóniam voluísti me,",
+    "Allelúia, allelúia.",
+    "Quóniam non gaudébit inimícus meus super me.",
+    "Allelúia.",
+    "In hoc."
+   ],
+   "vr": [
+    "Exaltábo te Dómine, quóniam suscepísti me.",
+    "Nec delectásti inimícos meos super me."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Apoc. 12.",
+    "Signum magnum appáruit in cælo: Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódecim."
+   ],
+   "rb": [
+    "Exaltábo te Dómine, quóniam suscepísti me,",
+    "Allelúia, allelúia.",
+    "Nec delectásti inimícos meos super me.",
+    "Allelúia.",
+    "Exaltábo te."
+   ],
+   "vr": [
+    "Immaculáta Concéptio tua Dei Génitrix Virgo.",
+    "Gáudium annuntiávit univérso mundo."
+   ]
+  },
+  "v2.cap": "Dóminus possédit me., ut in j. Vesperis Festi, pag. 703.",
+  "v2.hymn": "Ave maris stella., ut in j. Vesperis Festi, pag. 703.",
+  "v2.vr": [
+   "Immaculáta Concéptio est hódie sanctæ Maríæ Vírginis.",
+   "Quæ serpéntis caput virgíneo pede contrívit."
+  ],
+  "hymn_dox": [
+   "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu / In sempitérna sæcula. Amen."
+  ],
+  "common": "bvm",
+  "rubrics": [
+   "I Vespers (p. 703): 'Super Psalmos Aña. Tota pulchra es María ... Psalmus Laudáte púeri. cum ceteris, pag. 145.' Hymn: 'Hic genuflectitur usque ad Sumens illud Ave.'",
+   "Compline (p. 703-704): 'Super Psalmos Aña. Virgo María, non est tibi símilis nata in mundo inter mulíeres, florens ut rosa, fragrans sicut lílium: ora pro nobis sancta Dei Génitrix. In fine Hymni dicantur hæ duæ Strophæ: María Mater grátiæ ... Glória tibi Dómine ... Ad Nunc dimittis Aña. Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ. ¶ Sic dicatur Completorium per totam Octavam, etiam in festis, nisi aliter notetur, vel nisi Vesperæ præcedentes de Tempore fuerint in Sabbato vel in Dominica. ¶ Prædictæ vero duæ Strophæ María Mater grátiæ. et Glória tibi Dómine. hodie et per Octavam quando fit de Octava, dicantur post omnes Hymnos, exceptis Hymnis Ave maris stella. et Præclára custos vírginum. Dicantur etiam in festis Sanctorum infra Octavam post omnes Hymnos ejusdem metri. Omittantur tamen in Officiis de Tempore Adventus.'",
+   "Lauds (p. 714): '¶ Prædicta Oratio dicatur etiam ad Tertiam, Sextam, Nonam et ij. Vesperas.'",
+   "Prime (p. 714): '℟. Jesu Christe. ℣. Qui natus es de Vírgine María. ¶ Et dicatur per totam Octavam, nisi fiat Officium de Tempore.'",
+   "II Vespers (p. 714): 'Psalmus Dixit Dóminus cum ceteris, ut in Communi unius Virginis, pag. 96*. Super Psalmos Aña Tota pulchra es., Capitulum Dóminus possédit me. et Hymnus Ave maris stella., ut in j. Vesperis Festi, pag. 703.'"
+  ],
+  "note": "Pieces read by eye on 10 Dec (vol. 1 pdf 789, 790, 799, 800) that fix/a00.json had noted but not placed: I Vespers hymn, Lauds chapter, hymn and versicle, Prime, Terce, Sext, None, II Vespers chapter, hymn and versicle, the two closing strophes (hymn_dox). 'common': 'bvm' only stands for what the rubrics leave unsaid (II Vespers psalms 'ut in Communi unius Virginis', the same set). Small-capital first words unaccented ('Dominus', 'O gloriosa', 'Maria Mater', 'Gloria tibi' in the Lauds hymn). The proper Compline antiphons (Virgo María; Corde et ánimo) are recorded in the rubrics only: the build has no key for them (see report). 10 Dec (helper g), read again on vol. 1 pdf 789 R and 790 L (pp. 703-704): the Compline antiphons are now placed ('compl'); the two strophes are printed in small capitals ('MARIA Mater grátiæ', 'GLORIA tibi Dómine'), so written unaccented in hymn_dox. 'per_octavam' carries the rubrics of p. 704 and p. 714 to the whole octave in the build: the Compline 'per totam Octavam, etiam in festis, nisi aliter notetur, vel nisi Vesperæ præcedentes de Tempore fuerint in Sabbato vel in Dominica'; the strophes after the hymns of the Hours 'quando fit de Octava' and, in feasts of Saints within the octave, after the hymns of the same metre (none in Offices of the Advent Tempore); ℣. Qui natus es de Vírgine María at Prime 'per totam Octavam, nisi fiat Officium de Tempore'.",
+  "compl": {
+   "ant": "Virgo María, non est tibi símilis nata in mundo inter mulíeres, florens ut rosa, fragrans sicut lílium: ora pro nobis sancta Dei Génitrix.",
+   "nunc_ant": "Corde et ánimo Christo canámus glóriam in hac sacra solemnitáte præcélsæ Genitrícis Dei Maríæ."
+  },
+  "per_octavam": {
+   "compl": true,
+   "dox": true,
+   "prime": true
+  }
+ },
+ "Octava Conceptiónis immaculátæ B. Maríæ Virg.": {
+  "ut_in_festo": "Concéptio immaculáta B. Maríæ Virg.",
+  "title": "Die XV. Decembris. In Octava Immaculatæ Conceptionis B. Mariæ V. Solemne.",
+  "lesson_heads": {},
+  "rubrics": [
+   "Matins (p. 729): 'In tribus Nocturnis, omnia quæ hic notata non sunt dicantur ut in Festo, pag. 704. et sequentibus.' Lessons j-iij and their responsories are therefore the feast's (Genesis 3), copied from the feast's entry read by eye."
+  ],
+  "lessons": {
+   "1": "Serpens erat cállidior cunctis animántibus terræ quæ fécerat Dóminus Deus. Qui dixit ad mulíerem: Cur præcépit vobis Deus ut non comederétis de omni ligno paradísi? Cui respóndit múlier: De fructu lignórum, quæ sunt in paradíso, véscimur: de fructu vero ligni, quod est in médio paradísi, præcépit nobis Deus ne comederémus: et ne tangerémus illud, ne forte moriámur. Dixit autem serpens ad mulíerem: Nequáquam morte moriémini. Scit enim Deus quod in quocúmque die comedéritis ex eo, aperiéntur óculi vestri: et éritis sicut dii, sciéntes bonum et malum.",
+   "2": "Vidit ígitur múlier quod bonum esset lignum ad vescéndum, et pulchrum óculis, aspectúque delectábile: et tulit de fructu illíus, et comédit: dedítque viro suo, qui comédit. Et apérti sunt óculi ambórum: cumque cognovíssent se esse nudos, consuérunt fólia ficus, et fecérunt sibi perizómata. Et cum audíssent vocem Dómini Dei deambulántis in paradíso ad auram post merídiem, abscóndit se Adam et uxor ejus a fácie Dómini Dei in médio ligni paradísi.",
+   "3": "Vocavítque Dóminus Deus Adam, et dixit ei: Ubi es? Qui ait: Vocem tuam audívi in paradíso: et tímui, eo quod nudus essem, et abscóndi me. Cui dixit: Quis enim indicávit tibi quod nudus esses, nisi quod ex ligno de quo præcéperam tibi ne coméderes, comedísti? Dixítque Adam: Múlier, quam dedísti mihi sóciam, dedit mihi de ligno, et comédi. Et dixit Dóminus Deus ad mulíerem: Quare hoc fecísti? Quæ respóndit: Serpens decépit me, et comédi. Et ait Dóminus Deus ad serpéntem: Quia fecísti hoc, maledíctus es inter ómnia animántia, et béstias terræ: super pectus tuum gradiéris, et terram cómedes cunctis diébus vitæ tuæ. Inimicítias ponam inter te et mulíerem, et semen tuum et semen illíus: ipsa cónteret caput tuum, et tu insidiáberis calcáneo ejus.",
+   "4": "Ab antíquis tempóribus sacrórum Antístites, ecclesiástici viri, reguláres Ordines, ac vel ipsi imperatóres et reges ab hac Apostólica Sede eníxe efflagitárunt ut immaculáta sanctíssimæ Dei Genitrícis Concéptio véluti cathólicæ fídei dogma definirétur. Quæ postulatiónes hac nostra quoque ætáte iterátæ fuérunt, ac potíssimum felícis recordatiónis Gregório Décimo sexto prædecessóri nostro ac nobis ipsis oblátæ sunt tum ab Epíscopis, tum a Clero sæculári, tum a religiósis famíliis, ac summis princípibus et fidélibus pópulis. Nos ítaque, singulári ánimi nostri gáudio hæc ómnia probe noscéntes, ac sério considerántes, vixdum, licet imméríti, arcáno divínæ Providéntiæ consílio ad hanc sublímem Petri cáthedram evécti, totíus Ecclésiæ gubernácula tractánda suscépimus, nihil certe antíquius habúimus, quam pro summa nostra vel a téneris annis erga sanctíssimam Dei Genitrícem Vírginem Maríam veneratióne, pietáte et afféctu, ea ómnia perágere, quæ adhuc in Ecclésiæ votis esse póterant, ut beatíssimæ Vírginis honor augerétur, ejúsque prærogatívæ uberióri luce nitérent.",
+   "5": "Itaque plúrimum in Dómino confísi advenísse témporum opportunitátem pro immaculáta sanctíssimæ Dei Genitrícis Vírginis Maríæ Conceptióne definiénda, quam divína elóquia, veneránda tradítio, perpétuus Ecclésiæ sensus, singuláris catholicórum Antístitum ac fidélium conspirátio, et insígnia prædecessórum nostrórum acta, constitutiónes mirífice illústrant, atque declárant; rebus ómnibus diligentíssime perpénsis, et assíduis fervidísque ad Deum précibus effúsis, mínime cunctándum nobis esse censúimus suprémo nostro judício immaculátam ipsíus Vírginis Conceptiónem sancíre, definíre, atque ita pientíssimis cathólici orbis desidériis, nostræque in ipsam sanctíssimam Vírginem pietáti satisfácere, ac simul in ipsa unigénitum Fílium suum Dóminum nostrum Jesum Christum magis atque magis honorificáre, cum in Fílium redúndet quidquid honóris et laudis in Matrem impénditur.",
+   "6": "Quare, postquam nunquam intermísimus in humilitáte et jejúnio privátas nostras et públicas Ecclésiæ preces Deo Patri per Fílium ejus offérre, ut Spíritus sancti virtúte mentem nostram dirígere et confirmáre dignarétur, imploráto univérsæ cæléstis cúriæ præsídio, et advocáto cum gemítibus Paráclito Spíritu, eóque sic aspiránte: ad honórem sanctæ et indivíduæ Trinitátis, ad decus et ornaméntum Vírginis Deíparæ, ad exaltatiónem fídei cathólicæ, et christiánæ religiónis augméntum, auctoritáte Dómini nostri Jesu Christi, beatórum Apostolórum Petri et Pauli, ac nostra, declarámus, pronuntiámus et definímus: Doctrínam, quæ tenet beatíssimam Vírginem Maríam in primo instánti suæ Conceptiónis fuísse, singulári omnipoténtis Dei grátia et privilégio, intúitu meritórum Christi Jesu Salvatóris humáni géneris, ab omni originális culpæ labe præservátam immúnem, esse a Deo revelátam, atque idcírco ab ómnibus fidélibus fírmiter constantérque credéndam. Quaprópter, si qui secus ac a nobis definítum est, quod Deus avértat, præsúmpserint corde sentíre, ii nóverint, ac porro sciant se próprio judício condemnátos, naufrágium circa fidem passos esse, et ab unitáte Ecclésiæ defecísse.",
+   "7": "Quid dicam, aut quid próloquar de præclára et sancta Vírgine? Solo enim Deo excépto, cunctis supérior éxstitit; natúra formósior est ipsis Chérubim et Séraphim, et omni exércitu angélico: cui prædicándæ cæléstis ac terréna lingua mínime súfficit, immo vero nec angelórum. O beáta Virgo, colúmba pura, et sponsa cæléstis María, cælum, templum, et thronus Divinitátis, quæ coruscántem in cælo et in terra solem habes Christum: nubes lúcida, quæ fulgur de cælo lucidíssimum ad illuminándum mundum deduxísti Christum! Ave grátia plena, porta cælórum, de qua in Cánticis Prophéta in decúrsu oratiónis plane et apérte prolóquitur inclámans: Hortus conclúsus, soror mea sponsa, hortus conclúsus, fons signátus.",
+   "8": "Virgo est lílium immaculátum, quæ rosam immarcescíbilem génuit Christum. O sancta Deípara, ovis immaculáta, quæ Verbum ex te incarnátum Agnum Christum peperísti! O Virgo sanctíssima, quæ exércitus angelórum in stupórem deduxísti! Stupéndum est miráculum in cælis, múlier amícta sole, gestans lucem in ulnis: stupéndum miráculum in cælis, thálamus Vírginis habens Fílium Dei: stupéndum miráculum in cælis, Dóminus angelórum infans Vírginis efféctus est. Angeli accusábant Hevam, nunc vero Maríam glória prosequúntur, quæ lapsam Hevam eréxit, et Adámum e paradíso dejéctum in cælos misit. Ipsa enim est cæli et terræ mediátrix, quæ uniónem naturáliter péregit.",
+   "9": "Grátia sanctæ Vírginis est imménsa. Hinc Gábriel in primis salútat Vírginem, dicens: Ave grátia plena, quæ es spléndidum cælum. Ave grátia plena, multis virtútibus exornáta Virgo. Ave grátia plena, quæ es urna áurea cóntinens manna cæléste. Ave grátia plena, quæ sitiéntes perénnis fontis dulcédine sátias. Ave sanctíssima Mater immaculáta, quæ genuísti Christum, qui est ante te. Ave púrpura régia, quæ cæli terræque Regem induísti. Ave liber incomprehénsus, quæ Verbum et Fílium Patris mundo legéndum exhibuísti."
+  },
+  "resp": {
+   "1": [
+    "Per unum hóminem peccátum in hunc mundum intrávit, in quo omnes peccavérunt.",
+    "Ne tímeas María, invenísti grátiam apud Deum.",
+    [
+     "Erípuit Dóminus ánimam tuam de morte, et contra inimícum factus est protéctor tuus."
+    ],
+    [
+     "Ne tímeas María.",
+     false
+    ]
+   ],
+   "2": [
+    "Transíte ad me omnes, qui concupíscitis me:",
+    "Et narrábo vobis quanta fecit Deus ánimæ meæ.",
+    [
+     "Vivit Dóminus, quóniam adimplévit in me misericórdiam suam."
+    ],
+    [
+     "Et narrábo vobis.",
+     false
+    ]
+   ],
+   "3": [
+    "Elécta mea cándida sicut nix in Líbano; sicut favus distíllans lábia ejus:",
+    "Mel et lac sub lingua illíus.",
+    [
+     "Veni de Líbano, sponsa mea, veni, coronáberis coróna gratiárum."
+    ],
+    [
+     "Mel et lac sub lingua illíus.",
+     "Mel et lac sub lingua illíus."
+    ]
+   ],
+   "4": [
+    "Ego ex ore Altíssimi prodívi, primogénita ante omnem creatúram: ego feci in cælis ut orirétur lumen indefíciens.",
+    "Nondum erant abyssi, et ego jam concépta eram.",
+    [
+     "Deus enim creávit me in justítia, et apprehéndit manum meam, et servávit me."
+    ],
+    [
+     "Nondum erant abyssi.",
+     false
+    ]
+   ],
+   "5": [
+    "Nihil inquinátum in eam incúrrit:",
+    "Candor est lucis ætérnæ et spéculum sine mácula.",
+    [
+     "Est enim hæc speciósior sole, et luci comparáta invenítur púrior."
+    ],
+    [
+     "Candor est lucis ætérnæ.",
+     false
+    ]
+   ],
+   "6": [
+    "Signum magnum appáruit in cælo: Múlier amícta sole, et luna sub pédibus ejus:",
+    "Et in cápite ejus coróna stellárum duódecim.",
+    [
+     "Induit eam Dóminus vestiméntis salútis, induménto justítiæ, et quasi sponsam ornávit eam monílibus suis."
+    ],
+    [
+     "Et in cápite ejus.",
+     "Et in cápite ejus."
+    ]
+   ],
+   "7": [
+    "Hortus conclúsus, soror mea sponsa, hortus conclúsus, fons signátus:",
+    "Emissiónes tuæ paradísus, o María.",
+    [
+     "Aperi mihi soror mea, amíca mea, colúmba mea, immaculáta mea."
+    ],
+    [
+     "Emissiónes tuæ.",
+     false
+    ]
+   ],
+   "8": [
+    "Magníficat ánima mea Dóminum:",
+    "Quia fecit mihi magna qui potens est, et sanctum nomen ejus.",
+    [
+     "Ecce enim ex hoc beátam me dicent omnes generatiónes."
+    ],
+    [
+     "Quia fecit mihi.",
+     false
+    ]
+   ],
+   "9": [
+    "Elégit Maríam Deus, et præelégit eam, et creávit eam in Spíritu sancto:",
+    "Ideo nihil inquinátum in eam incúrrit.",
+    [
+     "Dedit Maríæ Dóminus protectiónem salútis suæ, et déxtera sua suscépit eam."
+    ],
+    [
+     "Ideo nihil inquinátum in eam incúrrit.",
+     "Ideo nihil inquinátum in eam incúrrit."
+    ]
+   ]
+  }
+ },
+ "Translátio almæ Domus Lauretánæ": {
+  "pages": "v1 pdf 803 R, 808 R - 810 L (book pp. 717, 722-724); the rest in fix/a00.json",
+  "title": "Die X. Decembris. In Translatione almæ Domus Lauretanæ B. M. V. Totum Duplex.",
+  "common": "bvm",
+  "laud.cap": [
+   "Eccli. 24.",
+   "In ómnibus réquiem quæsívi, et in hereditáte Dómini morábor. Tunc præcépit, et dixit mihi Creátor ómnium: et qui creávit me, requiévit in tabernáculo meo."
+  ],
+  "laud.hymn": [
+   "Angularis fundaméntum / Lapis Christus missus est, / Qui paríetum compáge / In utróque néctitur: / Quem Sion sancta suscépit, / In quo credens pérmanet.",
+   "Omnis illa Deo sacra / Et dilécta cívitas, / Plena módulis in laude / Et canóro júbilo, / Trinum Deum unicúmque / Cum fervóre prædicat.",
+   "Hoc in templo summe Deus / Exorátus ádveni, / Et cleménti bonitáte / Precum vota súscipe: / Largam benedictiónem / Hic infúnde júgiter.",
+   "Hic promereántur omnes / Petita acquírere / Et adépta possidére / Cum sanctis perénniter, / Paradísum introíre / Transláti in réquiem.",
+   "Gloria et honor Deo / Usquequáque altíssimo, / Una Patri Filióque, / Inclyto Paráclito, / Cui laus est et potéstas / Per ætérna sæcula. / Amen."
+  ],
+  "laud.vr": [
+   "Domus mea.",
+   "Domus oratiónis vocábitur."
+  ],
+  "prime": {
+   "resp_verse": [
+    "Jesu Christe.",
+    "Qui natus es de Vírgine María."
+   ]
+  },
+  "tert": {
+   "cap": [
+    "Eccli. 24.",
+    "In ómnibus réquiem quæsívi, et in hereditáte Dómini morábor. Tunc præcépit, et dixit mihi Creátor ómnium: et qui creávit me, requiévit in tabernáculo meo."
+   ],
+   "rb": [
+    "Domum tuam Dómine decet sanctitúdo,",
+    "Allelúia, allelúia.",
+    "In longitúdinem diérum.",
+    "Allelúia.",
+    "Domum tuam."
+   ],
+   "vr": [
+    "Hæc est domus Dómini fírmiter ædificáta.",
+    "Bene fundáta est supra firmam petram."
+   ]
+  },
+  "sext": {
+   "cap": [
+    "Eccli. 24.",
+    "Et sic in Sion firmáta sum, et in civitáte sanctificáta simíliter requiévi, et in Jerúsalem potéstas mea. Et radicávi in pópulo honorificáto, et in parte Dei mei heréditas illíus, et in plenitúdine sanctórum deténtio mea."
+   ],
+   "rb": [
+    "Hæc est domus Dómini fírmiter ædificáta,",
+    "Allelúia, allelúia.",
+    "Bene fundáta est supra firmam petram.",
+    "Allelúia.",
+    "Hæc est."
+   ],
+   "vr": [
+    "Beáti qui hábitant in domo tua Dómine.",
+    "In sæcula sæculórum laudábunt te."
+   ]
+  },
+  "non": {
+   "cap": [
+    "Eccli. 24.",
+    "Sicut cinnamómum, et bálsamum aromatizans odórem dedi: quasi myrrha elécta dedi suavitátem odóris."
+   ],
+   "rb": [
+    "Beáti qui hábitant in domo tua Dómine,",
+    "Allelúia, allelúia.",
+    "In sæcula sæculórum laudábunt te.",
+    "Allelúia.",
+    "Beáti."
+   ],
+   "vr": [
+    "Domus mea.",
+    "Domus oratiónis vocábitur."
+   ]
+  },
+  "v2.cap": [
+   "Eccli. 24.",
+   "In ómnibus réquiem quæsívi, et in hereditáte Dómini morábor. Tunc præcépit, et dixit mihi Creátor ómnium: et qui creávit me requiévit in tabernáculo meo."
+  ],
+  "v2.hymn": "Ave maris stella., pag. 703.",
+  "v2.vr": [
+   "Domum tuam Dómine decet sanctitúdo.",
+   "In longitúdinem diérum."
+  ],
+  "hymn_dox": [
+   "Maria Mater grátiæ, / Mater misericórdiæ, / Tu nos ab hoste prótege, / Et hora mortis súscipe.",
+   "Gloria tibi Dómine, / Qui natus es de Vírgine, / Cum Patre et sancto Spíritu / In sempitérna sæcula. Amen."
+  ],
+  "compl": {
+   "ant": "Virgo María, non est tibi símilis nata in mundo inter mulíeres, florens ut rosa, fragrans sicut lílium: ora pro nobis sancta Dei Génitrix.",
+   "nunc_ant": "Sub tuum præsídium confúgimus sancta Dei Génitrix: nostras deprecatiónes ne despícias in necessitátibus: sed a periculis cunctis libera nos semper Virgo benedícta."
+  },
+  "omit_mem": "Octavam Conceptiónis immaculátæ",
+  "rubrics": [
+   "After the prayer (p. 717): '¶ Hodie in utrisque Vesperis et Laudibus omittitur Memoria de Octava Immaculatæ Conceptionis.' (omit_mem)",
+   "Compline (p. 717): 'AD UTRUMQUE COMPLETORIUM. Super Psalmos Aña Virgo María. et duæ ultimæ Strophæ Hymni María Mater grátiæ. et Glória tibi Dómine. (quæ dicantur etiam ad Primam, Tertiam, Sextam et Nonam) ut in Conceptione immaculata B. M. V., pag. 703. et pag. 704. Ad Nunc dimittis Aña. Sub tuum præsídium ...'",
+   "Terce (p. 723): 'Capitulum In ómnibus réquiem., ut in Laudibus.'",
+   "II Vespers (p. 724): 'Super Psalmos Aña. Domum tuam Dómine decet sanctitúdo in longitúdinem diérum. Psalmus Dixit Dóminus. cum ceteris, ut in Communi unius Virginis, pag. 96*. Capitulum ... Hymnus Ave maris stella., pag. 703. ℣. Domum tuam Dómine decet sanctitúdo. ℟. In longitúdinem diérum.'"
+  ],
+  "note": "Pieces read by eye on 10 Dec (helper g) that fix/a00.json had noted but not placed: Lauds chapter and ℣., Prime ℣., Terce, Sext, None, II Vespers chapter, hymn and ℣., the Compline antiphons, the omission of the octave's Memoria. The Lauds hymn is read again (p. 723): its small-capital first words are unaccented ('Angularis', 'Omnis', 'Hoc', 'Hic', 'Gloria'; fix/a00.json had 'Anguláris', 'Glória') and 'Una Patri Filióque,' has no comma after Patri. The Lauds chapter prints 'creávit me, requiévit' (p. 723), the I and II Vespers chapter 'creávit me requiévit' (pp. 717, 724): each as printed; Terce takes the Lauds chapter ('ut in Laudibus'). Sext ℟. br. (p. 723): the first 'Allelúia' is printed with a damaged letter ('Allekúia'); written 'Allelúia'. The two strophes (hymn_dox) apply only to the hymns of Compline, Prime, Terce, Sext and None, as the rubric says. 'common': 'bvm' stands for the II Vespers psalms ('ut in Communi unius Virginis', the same set as the Common of Our Lady)."
+ },
+ "Invéntio sanctæ Crucis": {
+  "common": "apost",
+  "mat.hymn": "Salve Crux sancta., ut in j. Vesperis.",
+  "psalms": [
+   [
+    8,
+    20,
+    23
+   ],
+   [
+    29,
+    46,
+    65
+   ],
+   [
+    75,
+    95,
+    96
+   ]
+  ],
+  "mat.nants": [
+   [
+    "Adorámus te Christe, et benedícimus tibi: quia per Crucem tuam redemísti mundum.",
+    "Hoc signum Crucis erit in cælo, cum Dóminus ad judicándum vénerit.",
+    "Per signum Crucis de inimícis nostris líbera nos Deus noster."
+   ],
+   [
+    "Salva nos Christe Salvátor per virtútem sanctæ Crucis: qui salvásti Petrum in mari, miserére nobis.",
+    "Salvátor mundi salva nos, qui per Crucem et sánguinem redemísti nos: auxiliáre nobis, te deprecámur, Deus noster.",
+    "Adorémus Crucis signáculum, per quod salútis súmpsimus sacraméntum."
+   ],
+   [
+    "Tuam Crucem adorámus Dómine, tuam gloriósam recólimus Passiónem: miserére nostri, qui passus es pro nobis.",
+    "Crucem tuam adorámus Dómine, et sanctam Resurrectiónem tuam laudámus et glorificámus: ecce enim propter Crucem venit gáudium in univérso mundo.",
+    "Crux alma fulget, per quam salus réddita est mundo: Crux vincit, Crux regnat, Crux repéllit omne crimen, allelúia."
+   ]
+  ],
+  "mat.nvr": [
+   [
+    "Hoc signum Crucis erit in cælo.",
+    "Cum Dóminus ad judicándum vénerit."
+   ],
+   [
+    "Per signum Crucis de inimícis nostris.",
+    "Líbera nos Deus noster."
+   ],
+   [
+    "Adorámus te Christe, et benedícimus tibi.",
+    "Quia per Crucem tuam redemísti mundum."
+   ]
+  ],
+  "lesson_heads": {
+   "1": "De libro Numerórum. Lectio j. Cap. 21.",
+   "2": "De Epístola beáti Pauli Apóstoli ad Gálatas. Lectio ij. Cap. 3.",
+   "3": "De Epístola ad Philippénses. Lectio iij. Cap. 2."
+  },
+  "lessons": {
+   "1": "Et tædére cœpit pópulum itíneris ac labóris: locutúsque contra Deum et Móysen, ait: Cur eduxísti nos de Ægypto, ut morerémur in solitúdine? Deest panis, non sunt aquæ: ánima nostra jam náuseat super cibo isto levíssimo. Quam ob rem misit Dóminus in pópulum ignítos serpéntes, ad quorum plagas et mortes plurimórum, venérunt ad Móysen, atque dixérunt: Peccávimus, quia locúti sumus contra Dóminum et te: ora ut tollat a nobis serpéntes. Oravítque Móyses pro pópulo, et locútus est Dóminus ad eum: Fac serpéntem æneum, et pone eum pro signo: qui percússus aspéxerit eum, vivet. Fecit ergo Móyses serpéntem æneum, et pósuit eum pro signo: quem cum percússi aspícerent, sanabántur.",
+   "2": "Providens autem Scriptúra quia ex fide justíficat Gentes Deus, prænuntiávit Abrahæ: Quia benedicéntur in te omnes Gentes. Igitur qui ex fide sunt, benedicéntur cum fidéli Abraham. Quicúmque enim ex opéribus Legis sunt, sub maledícto sunt. Scriptum est enim: Maledíctus omnis, qui non permánserit in ómnibus, quæ scripta sunt in libro Legis ut fáciat ea. Quóniam autem in Lege nemo justificátur apud Deum, maniféstum est: quia justus ex fide vivit. Lex autem non est ex fide, sed, Qui fécerit ea, vivet in illis. Christus nos redémit de maledícto Legis, factus pro nobis maledíctum: quia scriptum est: Maledíctus omnis qui pendet in ligno: ut in Géntibus benedíctio Abrahæ fíeret in Christo Jesu, ut pollicitatiónem Spíritus accipiámus per fidem.",
+   "3": "Hoc enim sentíte in vobis, quod et in Christo Jesu: qui cum in forma Dei esset, non rapínam arbitrátus est esse se æquálem Deo: sed semetípsum exinanívit formam servi accípiens, in similitúdinem hóminum factus, et hábitu invéntus ut homo. Humiliávit semetípsum factus obédiens usque ad mortem, mortem autem crucis. Propter quod et Deus exaltávit illum, et donávit illi nomen, quod est super omne nomen: ut in nómine Jesu omne genu flectátur cæléstium, terréstrium, et infernórum, et omnis lingua confiteátur quia Dóminus Jesus Christus in glória est Dei Patris.",
+   "4": "Helena Constantíni imperatóris mater, in somnis admónita, conquiréndæ Dominicæ Crucis stúdio Jerosólymam venit: ubi marmóream Véneris státuam, in Crucis loco a Géntibus collocátam ad tolléndam Christi Dómini Passiónis memóriam, post centum círciter octoginta annos everténdam curávit.",
+   "5": "Itaque loco Crucis purgáto, alte defóssæ tres cruces érutæ sunt, repertúsque seórsum ab illis Crucis Dominicæ títulus: qui cum ex tribus, cui affixus fuísset, non apparéret, eam dubitatiónem sústulit miráculum. Nam recens hóminis cadáver affértur, jacénti una, et áltera de crúcibus admovétur: sed eárum ligna mors sprevit. Adhibétur Crux Dominica, et statim homo surréxit vivus.",
+   "6": "Helena ígitur, salutári Cruce invénta, magnificentíssimam ibi exstrúxit ecclésiam, in qua partem Crucis relíquit thecis argénteis inclúsam, partem Constantíno filio détulit: quæ Romæ repósita fuit in ecclésia sanctæ Crucis in Jerúsalem. Clavos étiam áttulit filio, quibus sanctissimum Jesu Christi corpus fixum fúerat. Céterum insígne illud in ligno vivíficæ Crucis miráculum divínitus fíeri sólitum, ut quamvis ex eo plures partículæ scinderéntur, nullam inde diminutiónem jacturámve sentíret, beátus Cyríllus Jerosolymitánus, et sanctus Paulínus Nolánus Epíscopi mérito admirántur.",
+   "7": "Nicodemus ex his erat, qui credíderant in nómine Jesu, vidéntes signa et prodígia, quæ faciébat. Supérius enim hoc dixit: Cum autem esset Jerosólymis in Pascha in die festo, multi credidérunt in nómine ejus. Quare credidérunt in nómine ejus? Séquitur, et dicit: Vidéntes signa ejus, quæ faciébat. Et de Nicodémo quid dicit? Erat princeps Judæórum, nómine Nicodémus. Hic venit ad eum nocte, et ait illi: Rabbi, scimus quia a Deo venísti magíster. Et iste ergo credíderat in nómine ejus. Et ipse unde credíderat? Séquitur: Nemo enim potest hæc signa fácere, quæ tu facis, nisi fúerit Deus cum eo.",
+   "8": "Si ergo Nicodémus de illis multis erat, qui credíderant in nómine ejus, jam in isto Nicodémo attendámus, quare Jesus non se credébat eis. Respóndit Jesus, et dixit ei: Amen, amen dico tibi, nisi quis renátus fúerit dénuo, non potest vidére regnum Dei. Ipsis ergo se credit Jesus, qui nati fúerint dénuo. Ecce illi credíderant in eum, et Jesus non se credébat eis. Tales sunt omnes catechúmeni: ipsi jam credunt in nómine Christi, sed Jesus non se credit eis. Inténdat, et intélligat cáritas vestra: Si dixérimus catechúmeno, Credis in Christum? respóndet, Credo, et signat se Cruce Christi: portat in fronte, et non erubéscit de Cruce Dómini sui. Ecce credit in nómine ejus. Interrogémus eum: Mandúcas carnem Fílii hóminis, et bibis sánguinem Fílii hóminis? Nescit quid dícimus, quia Jesus non se crédidit ei.",
+   "9": "Cum ergo ex eo número Nicodémus esset, venit ad Dóminum: sed nocte venit: et hoc forte ad rem pértinet. Ad Dóminum venit, et nocte venit: ad lucem venit, et in ténebris venit. Renáti autem ex aqua, et Spíritu, quid áudiunt ab Apóstolo? Fuístis aliquándo ténebræ, nunc autem lux in Dómino: sicut fílii lucis ambuláte. Et íterum: Nos autem, qui diéi sumus, sóbrii simus. Qui ergo renáti sunt, noctis fuérunt, et diéi sunt: ténebræ fuérunt, et lumen sunt. Jam credit se illis Jesus, et non nocte véniunt ad Jesum, sicut Nicodémus."
+  },
+  "resp": {
+   "1": [
+    "Dulce lignum dulces clavos, dulce pondus sustínuit,",
+    "Quæ digna fuit portáre prétium hujus sæculi.",
+    [
+     "Hoc signum Crucis erit in cælo, cum Dóminus ad judicándum vénerit."
+    ],
+    [
+     "Quæ digna fuit.",
+     false
+    ]
+   ],
+   "2": [
+    "Hoc signum Crucis erit in cælo, cum Dóminus ad judicándum vénerit:",
+    "Tunc manifésta erunt abscóndita cordis nostri.",
+    [
+     "Cum séderit Fílius hóminis in sede majestátis suæ, et cœperit judicáre sæculum per ignem."
+    ],
+    [
+     "Tunc manifésta erunt abscóndita cordis nostri.",
+     false
+    ]
+   ],
+   "3": [
+    "O Crux gloriósa, o Crux adoránda, o lignum pretiósum, et admirábile signum:",
+    "Per quod diábolus est victus, Et mundus Christi sánguine redémptus!",
+    [
+     "Adorémus Crucis signáculum, per quod salútis súmpsimus sacraméntum."
+    ],
+    [
+     "Per quod diábolus.",
+     "Et mundus Christi sánguine redémptus."
+    ]
+   ],
+   "4": [
+    "Ecce Crucem Dómini: fúgite partes advérsæ: vicit Leo de tribu Juda,",
+    "Radix David.",
+    [
+     "Crux benedícta, in qua triumphávit Rex angelórum."
+    ],
+    [
+     "Radix David.",
+     false
+    ]
+   ],
+   "5": [
+    "Crux fidélis, inter omnes arbor una nóbilis: nulla silva talem profert fronde, flore, gérmine:",
+    "Dulce lignum dulces clavos, dulce pondus sustínuit.",
+    [
+     "Super ómnia ligna cedrórum tu sola excélsior."
+    ],
+    [
+     "Dulce lignum.",
+     false
+    ]
+   ],
+   "6": [
+    "Tuam Crucem adorámus Dómine, tuam gloriósam recólimus Passiónem:",
+    "Miserére nostri, qui passus es pro nobis.",
+    [
+     "Adorámus te Christe, et benedícimus tibi, quia per Crucem tuam redemísti mundum."
+    ],
+    [
+     "Miserére nostri.",
+     "Miserére nostri."
+    ]
+   ],
+   "7": [
+    "O Crux benedícta,",
+    "Quæ sola fuísti digna portáre Regem cælórum ac Dóminum!",
+    [
+     "O Crux admirábilis, evacuátio vúlneris, restitútio sanitátis!"
+    ],
+    [
+     "Quæ sola fuísti digna.",
+     false
+    ]
+   ],
+   "8": [
+    "Adorámus te Christe, et benedícimus tibi,",
+    "Quia per Crucem tuam redemísti mundum.",
+    [
+     "Tuam Crucem adorámus Dómine: tuam gloriósam recólimus Passiónem."
+    ],
+    [
+     "Quia per Crucem tuam.",
+     false
+    ]
+   ],
+   "9": [
+    "Per tuam Crucem salva nos Christe Redémptor, qui mortem nostram moriéndo destruxísti,",
+    "Et vitam resurgéndo reparásti.",
+    [
+     "Miserére nostri Jesu benígne, qui passus es cleménter pro nobis."
+    ],
+    [
+     "Et vitam.",
+     "Et vitam."
+    ]
+   ]
+  },
+  "tert": {
+   "cap": [
+    "Gal. 6.",
+    "Mihi autem absit gloriári, nisi in Cruce Dómini nostri Jesu Christi: per quem mihi mundus crucifíxus est, et ego mundo."
+   ],
+   "rb": [
+    "Hoc signum Crucis erit in cælo,",
+    "Allelúia, allelúia.",
+    "Cum Dóminus ad judicándum vénerit.",
+    "Allelúia.",
+    "Hoc signum Crucis."
+   ],
+   "vr": [
+    "Per signum Crucis de inimícis nostris.",
+    "Líbera nos Deus noster."
+   ]
+  },
+  "v2.ant": "O magnum pietátis opus! Mors mórtua tunc est, in ligno quando mórtua Vita fuit.",
+  "v2.cap": "Mihi autem absit., ut in j. Vesperis hujus Festi, pag. 437.",
+  "v2.hymn": "Salve Crux sancta., ut in j. Vesperis hujus Festi, pag. 438.",
+  "v2.vr": [
+   "Hoc signum Crucis erit in cælo.",
+   "Cum Dóminus ad judicándum vénerit."
+  ],
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   116
+  ],
+  "rubrics": [
+   "Matins (p. 438): 'Hymnus Salve Crux sancta., ut in j. Vesperis.' I Nocturn: 'Omnia fiant sicut in primo Nocturno Exaltationis sanctæ Crucis, die xiv. Septembris.' II and III Nocturn: 'Psalmi, Antiphonæ et ℣. ut in secundo [tertio] Nocturno Exaltationis sanctæ Crucis.'",
+   "Terce (p. 441): 'Capitulum Mihi autem absit., ut in Laudibus.'",
+   "II Vespers (p. 442): 'Psalmus Dixit Dóminus. cum ceteris, et super Psalmos Aña O magnum. ut in ij. Vesperis Exaltationis sanctæ Crucis, pag. 783. et pag. 784. Capitulum Mihi autem absit. et Hymnus Salve Crux sancta. ut in j. Vesperis hujus Festi pag. 437. et pag. 438. ℣. Hoc signum Crucis erit in cælo. ℟. Cum Dóminus ad judicándum vénerit.'"
+  ],
+  "note": "Switched on 10 Dec from the rubrics quoted in fix/s_mayjun.json (read there by eye) and the Exaltation read by eye (14 Sept, vol. 2 pp. 773-784): I Nocturn lessons and RR. j-iij, the Matins psalms, antiphons and versicles of the three Nocturns, the II Vespers antiphon O magnum and psalms 109, 110, 111, 112, 116 are the Exaltation's. Terce chapter: the full text of the Lauds chapter (the earlier entry held 'Mihi autem absit. (ut in Laudibus)' as its text). 'common': 'apost' only stands for what the rubrics leave unsaid, as for the Exaltation. No Allelúia is added to what the page prints without it. The brief responsories of Terce, Sext and None (fix/s_mayjun.json, one string each) are given here in the list form the build reads; the repeat after the asterisk is the full first phrase as printed ('Hoc signum Crucis.' etc.).",
+  "sext": {
+   "cap": [
+    "1. Cor. 1.",
+    "Verbum Crucis pereúntibus stultítia est: iis autem, qui salvi fiunt, id est nobis, virtus Dei est."
+   ],
+   "rb": [
+    "Per signum Crucis de inimícis nostris,",
+    "Allelúia, allelúia.",
+    "Líbera nos Deus noster.",
+    "Allelúia.",
+    "Per signum Crucis."
+   ],
+   "vr": [
+    "Adorámus te Christe, et benedícimus tibi.",
+    "Quia per Crucem tuam redemísti mundum."
+   ]
+  },
+  "non": {
+   "cap": [
+    "1. Cor. 1.",
+    "Nos autem prædicámus Christum crucifíxum: Judæis quidem scándalum, Géntibus autem stultítiam, ipsis autem vocátis Judæis atque Græcis, Christum Dei virtútem, et Dei sapiéntiam."
+   ],
+   "rb": [
+    "Adorámus te Christe, et benedícimus tibi,",
+    "Allelúia, allelúia.",
+    "Quia per Crucem tuam redemísti mundum.",
+    "Allelúia.",
+    "Adorámus te Christe."
+   ],
+   "vr": [
+    "Tuam Crucem adorámus Dómine.",
+    "Tuam gloriósam recólimus Passiónem."
+   ]
+  }
+ },
+ "Translátio S. P. N. Domínici Conf.": {
+  "ut_in_festo": "S. P. N. Domínici Conf.",
+  "common": "conf",
+  "lesson_heads": {
+   "1": "De libro Ecclesiástici. Lectio j. Cap. 48.",
+   "2": "Lectio ij.",
+   "3": "Lectio iij.",
+   "4": "(Ex S. Antonino, Theodorico de Apoldia, et aliis.) Lectio iv.",
+   "5": "Lectio v.",
+   "6": "Lectio vj.",
+   "7": "Léctio sancti Evangélii secúndum Matthæum. Lectio vij. Cap. 5.",
+   "8": "Lectio viij.",
+   "9": "Lectio ix."
+  },
+  "lessons": {
+   "1": "Surrexit Elías Prophéta, quasi ignis, et verbum ipsíus quasi fácula ardébat. Qui indúxit in illos famem, et irritántes illum invídia sua pauci facti sunt. Non enim póterant sustinére præcépta Dómini. Verbo Dómini contínuit cælum, et dejécit de cælo ignem ter. Sic amplificátus est Elías in mirabílibus suis. Et quis potest similiter sic gloriári tibi? Qui sustulísti mórtuum ab inferis de sorte mortis in verbo Dómini Dei.",
+   "2": "Qui dejecísti reges ad perniciem, et confregísti fácile poténtiam ipsórum, et gloriósos de lecto suo. Qui audis in Sina judícium, et in Horeb judicia defensiónis. Qui ungis reges ad pœniténtiam, et prophétas facis successóres post te. Qui recéptus es in túrbine ignis, in curru equórum igneórum. Qui scriptus es in judíciis témporum leníre iracúndiam Dómini: conciliáre cor patris ad filium, et restitúere tribus Jacob.",
+   "3": "Beati sunt, qui te vidérunt, et in amicítia tua decoráti sunt: nam nos vita vívimus tantum, post mortem autem non erit tale nomen nostrum. Elías quidem in túrbine tectus est, et in Eliséo complétus est spíritus ejus: in diébus suis non pertimuit príncipem, et poténtia nemo vicit illum. Nec superávit illum verbum áliquod, et mórtuum prophetávit corpus ejus. In vita sua fecit monstra, et in morte mirabília operátus est.",
+   "4": "Sanctissimi Patriárchæ Dominici ánima ad ætérnum glóriæ regnum commigránte, corpus illius candóre virginitátis puríssimum in arcam lígneam illátum, et húmili sepúlcro Bonóniæ cónditum fuit. Sed cum felices illæ relíquiæ innúmeris miráculis coruscárent, de transferéndis in celsiórem atque decentiórem locum ab ómnibus certátim in senténtiam itum est: ac dies tantæ rei perficiéndæ præstitúta.",
+   "5": "Adfuit præter venerábilem Jordánum secúndum Ordinis Magistrum, Archiepíscopus Ravénnas, et Magistrátus Bononiénsis, innumeraque tum clericórum, tum civium e vicínis étiam úrbibus multitúdo. Patefácto sepúlcro, suavíssimus odor ómnium súbito nares et ánimos tanta voluptáte complévit, ut non defúncti córporis bustum, sed præstantissimórum unguentórum apothéca patuísse viderétur.",
+   "6": "Tunc vir admirándus Jordánus, et álii cum illo Fratres, perfúsi lácrimis, sacras relíquias, summa cum veneratióne e prióre arca edúctas, in nova ália reposuérunt, et in marmóreo sepúlcro condidérunt: ubi quoque Deus Virum apostólicum innúmeris divinórum prodigiórum ornávit honóribus. Facta est hæc Translátio anno salútis millésimo ducentésimo trigésimo tértio.",
+   "7": "Ostendit Dóminus fátuos esse judicándos, qui temporálium bonórum vel cópiam sectántes, vel inópiam metuéntes amíttunt ætérna, quæ nec dari possunt ab homínibus, nec auférri. Itaque si sal infatuátum fúerit, in quo saliétur? Id est, Si vos, per quos condiéndi sunt quodámmodo pópuli, metu persecutiónum temporálium amiséritis regna cælórum: qui erunt hómines, per quos a vobis error auferátur, cum vos elégerit Deus, per quos errórem áuferat ceterórum?",
+   "8": "Ergo ad níhilum valet sal infatuátum, nisi ut mittátur foras, et conculcétur ab homínibus. Non ítaque calcátur ab homínibus qui pátitur persecutiónem: sed qui persecutiónem timéndo infatuátur. Calcári enim non potest, nisi inférior: sed inférior non est qui quamvis córpore multa in terra sustíneat, corde tamen fixus in cælo est.",
+   "9": "Vos estis lumen mundi. Quómodo supérius dixit, Sal terræ: sic nunc dicit, Lumen mundi. Nam neque supérius ista terra accipiénda est, quam pédibus corpóreis calcámus: sed hómines, qui in terra hábitant, vel étiam peccatóres, quorum condiéndis et exstinguéndis putóribus Apostólicum salem Dóminus misit in mundum. Et hic mundum, non cælum et terram, sed hómines, qui sunt in mundo, vel díligunt mundum, opórtet intélligi, quibus illuminándis Apóstoli missi sunt."
+  },
+  "resp": {
+   "1": [
+    "Mundum vocans ad Agni núptias, hora cenæ paterfamilias servum mittit,",
+    "Promíttens várias vitæ delícias.",
+    [
+     "Ad hoc convívium tam permagnificum, elégit núntium sanctum Domínicum."
+    ],
+    [
+     "Promíttens várias vitæ delícias.",
+     false
+    ]
+   ],
+   "2": [
+    "Datum mundo pro mundi glória mira Christi præsígnat grátia:",
+    "Cujus ortum præcúrrunt núntia veri præságia.",
+    [
+     "Stella micans in fronte párvuli novum jubar præmónstrat sæculi."
+    ],
+    [
+     "Cujus ortum.",
+     false
+    ]
+   ],
+   "3": [
+    "Verbum vitæ dum palam prómitur, surgunt hostes, liber conscribitur, favent omnes:",
+    "Sic error víncitur, Fides extóllitur.",
+    [
+     "Ter in flammas libéllus tráditus ter exivit illæsus pénitus."
+    ],
+    [
+     "Sic error víncitur.",
+     "Fides extóllitur."
+    ]
+   ],
+   "4": [
+    "Paupertátis ascéndens cúlmina, clamat mundi detéstans crímina, frangit hostes et fugat ágmina:",
+    "Nulla Sanctum frangunt discrímina.",
+    [
+     "Nocte cæli perlústrans limina, die terris dat verbi sémina."
+    ],
+    [
+     "Nulla Sanctum frangunt discrímina.",
+     false
+    ]
+   ],
+   "5": [
+    "Panis oblátus cælitus Fratrum supplet inópiam:",
+    "Vitæque natus rédditus matris pellit tristítiam.",
+    [
+     "Signo crucis obédit plúvia, lingua verba transfórmat vária."
+    ],
+    [
+     "Vitæque natus rédditus.",
+     false
+    ]
+   ],
+   "6": [
+    "Granum excússum pálea, nexu solúto lúteo, de paupertátis área cæli locátur hórreo:",
+    "Cum mercéde virgínea Doctórum fulgens cúneo.",
+    [
+     "Flos in florum virens aréola bina gaudet sortis auréola."
+    ],
+    [
+     "Cum mercéde virgínea.",
+     "Doctórum fulgens cúneo."
+    ]
+   ],
+   "7": [
+    "Felix vitis, de cujus súrculo tantum germen redúndat sæculo,",
+    "Cæli vinum propínans pópulo vitáli póculo.",
+    [
+     "Ex ubertáte pálmitum mundi jam cinxit ámbitum."
+    ],
+    [
+     "Cæli vinum.",
+     false
+    ]
+   ],
+   "8": [
+    "Ascendénti de valle lúbrici mundi, chori plaudunt angélici:",
+    "Jesu bone, prece Domínici, tibi præsta nos gratos éffici.",
+    [
+     "Per quem multos a morte súscitas, pœnas nobis reláxa débitas."
+    ],
+    [
+     "Jesu bone.",
+     false
+    ]
+   ],
+   "9": [
+    "O spem miram, quam dedísti mortis hora te fléntibus, dum post mortem promisísti te profutúrum frátribus!",
+    "Imple Pater quod dixísti, nos tuis juvans précibus.",
+    [
+     "Qui tot signis claruísti in ægrórum corpóribus, nobis opem ferens Christi, ægris medére móribus."
+    ],
+    [
+     "Imple Pater quod dixísti.",
+     "Imple Pater quod dixísti."
+    ]
+   ]
+  },
+  "gospel7": "In illo témpore: Dixit Jesus discípulis suis: Vos estis sal terræ. Quod si sal evanúerit, in quo saliétur? Et réliqua.",
+  "homily7": "Homilía sancti Augustíni Epíscopi. (Lib. 1. de Serm. Domini in monte c. 16.)",
+  "tert": {
+   "cap": [
+    "Eccli. 50.",
+    "Quasi stella matutína in médio nébulæ, et quasi luna plena in diébus suis, et quasi sol refúlgens, sic iste effúlsit in templo Dei."
+   ]
+  },
+  "rubrics": [
+   "Matins (p. 495): 'Invitatorium Adsunt Domínici. et Hymnus Novus athléta Dómini., ut in festo præcipuo S. P. Dominici, die iv. Augusti.' I and II Nocturn: 'Psalmi, Antiphonæ et ℣. ut in festo præcipuo S. P. Dominici; Lectiones vero et ℟℟. ut infra.' III Nocturn: 'Omnia ut in festo præcipuo S. P. Dominici, die iv. Augusti.'",
+   "Terce (p. 497): 'Capitulum Quasi stella matutína., ut in Laudibus; ℟℟. et ℣℣. Horarum de Communi unius Confessoris, pag. 76*.'",
+   "II Vespers (p. 497): 'Psalmi Dixit Dóminus cum ceteris de Communi unius Confessoris, pag. 76*; Capitulum Quasi stella matutína., Hymnus Gaude mater Ecclésia. et ℣. Ora pro nobis., ut in j. Vesperis, pag. 494.'"
+  ],
+  "note": "Switched on 10 Dec from the rubrics quoted in fix/s_mayjun.json (read there by eye): Matins invitatory, hymn, psalms, antiphons and versicles, and the whole III Nocturn (lessons vij-ix with the Gospel and RR. vij-ix, copied here) are the feast of 4 Aug's, read by eye (ut_in_festo). Terce: the Lauds chapter; the ℟℟. and ℣℣. of the Hours and the II Vespers psalms are the Common of one Confessor ('common': 'conf'). Lesson headings i-vj read by eye on 10 Dec (helper g), v2 pdf 577 (p. 495): 'De libro Ecclesiástici. Lectio j. Cap. 48.'; '(Ex S. Antonino, Theodorico de Apoldia, et aliis.) Lectio iv.'. The page heads the feast 'DIE XXV. MAII' (p. 494)."
+ },
+ "Natívitas S. Joánnis Baptístæ": {
+  "common": "mart",
+  "tert": {
+   "cap": [
+    "Jerem. 1.",
+    "Priusquam te formárem in útero, novi te: et ántequam exíres de vulva, sanctificávi te, et prophétam in géntibus dedi te."
+   ]
+  },
+  "v2.cap": "Priúsquam te formárem., ut in j. Vesperis, pag. 536.",
+  "v2.hymn": "Ut queant laxis., ut in j. Vesperis, pag. 537.",
+  "v2.vr": [
+   "Fuit homo missus a Deo.",
+   "Cui nomen erat Joánnes."
+  ],
+  "rubrics": [
+   "Matins: 'Psalmus Beátus vir. cum ceteris de Communi unius Martyris, pag. 39*. et seq.'",
+   "Terce: 'Capitulum Priúsquam te formárem., ut in Laudibus; ℟℟. et ℣℣. Horarum ut in Communi unius Martyris, pag. 46*.'",
+   "II Vespers: 'Psalmus Dixit Dóminus cum ceteris, ut in Communi unius Martyris, pag. 47*; Capitulum Priúsquam te formárem., Hymnus Ut queant laxis. et ℣. Fuit homo., ut in j. Vesperis, pagg. 536-537.'",
+   "Lauds: 'Ultima verba hujus Antiphonæ, scilicet Benedíctus Dóminus Deus Israel. hodie omittuntur in Cantico Zacharíæ, quod, præmissa dicta Antiphona, sic debet incipere: Quia visitávit et fecit redemptiónem plebis suæ.' (not applied by the build)"
+  ],
+  "note": "Switched on 10 Dec from the rubrics quoted in fix/s_mayjun.json (read there by eye): 'common': 'mart' as the page directs (Matins psalms, ℟℟. and ℣℣. of the Hours, II Vespers psalms of the Common of one Martyr). Terce: the Lauds chapter. II Vespers chapter, hymn and ℣. as at I Vespers."
+ },
+ "SS. Corónæ spíneæ Dómini": {
+  "v2.cap": "Egredímini., ut in j. Vesperis, pag. 1101.",
+  "v2.hymn": "Ætérno Regi glóriæ., ut in j. Vesperis, pag. 1101.",
+  "v2.vr": [
+   "Tuam Corónam adorámus Dómine, allelúia.",
+   "Tuum gloriósum recólimus triúmphum, allelúia."
+  ],
+  "psalms_v2": [
+   109,
+   110,
+   111,
+   112,
+   116
+  ],
+  "rubrics": [
+   "Matins: 'IN NOCTURNO. Super Psalmos Aña. ... Psalmus Beátus vir, qui non ábiit. cum duobus ceteris ut in j. Nocturno de Communi unius Martyris, pag. 39*.'",
+   "II Vespers: psalms 109, 110, 111, 112, 116 printed in full; 'Capitulum Egredímini. et Hymnus Ætérno Regi glóriæ. ut in j. Vesperis, pag. 1101; ℣. Tuam Corónam adorámus Dómine, allelúia. ℟. Tuum gloriósum recólimus triúmphum, allelúia.'"
+  ],
+  "note": "Switched on 10 Dec from the rubrics quoted in fix/s_marapr.json (read there by eye): 'common': 'mart' (the Nocturn's psalms 'ut in j. Nocturno de Communi unius Martyris'); II Vespers psalms printed in the feast (psalms_v2). NOT switched on: the feast is printed only in the Paschal form with ONE Nocturn under a single antiphon (mat.nants has one antiphon over three psalms), which the build's Matins of a Totum Duplex (three Nocturns) cannot take; giving it a 'common' made build.py fail (IndexError in fmat9). Left on the stand-in (see report).",
+  "common": "mart"
  }
 }
