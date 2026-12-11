@@ -64,6 +64,10 @@ for tome in ('t1', 't2'):
         if 'initial letter not read' not in p.get('check', []): continue
         L, how = initial_from_breviary(p['text'])
         if not L: stat[how] += 1; continue
+        # the search ran on letters with v as u and j as i: a capital before a vowel is V or J (Verbum, Juste)
+        nxt = (p['text'].strip()[:1] or 'x').lower()
+        if L == 'U' and nxt in 'aeiouæœ': L = 'V'
+        if L == 'I' and nxt in 'aeiouæœ': L = 'J'
         # the letter goes in front of the first syllable of the GABC: "(c4) ervi(fg)" -> "(c4) Servi(fg)"
         g = p['gabc']
         m = re.match(r'^(\([cf]b?[1-4]\)\s*)(\S)', g)
