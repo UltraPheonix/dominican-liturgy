@@ -39,7 +39,7 @@
   sbtn.innerHTML = '<svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="srch-l">Search</span><kbd>⌘K</kbd>';
   if (tools) tools.insertBefore(sbtn, tools.firstChild);
   var dlg = el('div', {class: 'srch hide-print', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Search', hidden: ''});
-  var inp = el('input', {type: 'text', enterkeyhint: 'search', placeholder: 'Ask: “booklets for Sunday”, “Vespers tonight”…', 'aria-label': 'Search the site', autocomplete: 'off', spellcheck: 'false'});
+  var inp = el('input', {type: 'text', enterkeyhint: 'search', placeholder: window.innerWidth < 500 ? 'Ask: “Vespers tonight”…' : 'Ask: “booklets for Sunday”, “Vespers tonight”…', 'aria-label': 'Search the site', autocomplete: 'off', spellcheck: 'false'});
   var res = el('div', {class: 'srch-res', role: 'listbox'});
   var box = el('div', {class: 'srch-box'}, [el('div', {class: 'srch-in'}, [inp, el('button', {type: 'button', class: 'srch-x', 'aria-label': 'Close search', text: '×'})]), res]);
   dlg.appendChild(box);

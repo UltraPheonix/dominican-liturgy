@@ -597,7 +597,7 @@ body.en-only .m-tr, body.en-only .reading .r-cols > .en-text, body.en-only .orat
 .o-tr, .o-lp .o-en, .o-pair .o-en { font-style: normal; color: var(--muted); }
 .o-tr { font-size: 15.5px; line-height: 1.55; border-left: 2px solid var(--line); padding-left: 11px; }
 .o-lp .o-en, .o-pair .o-en { font-size: 15px; }
-html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, html[data-theme="dark"] .hw-days button.on { background: rgba(226, 123, 110, .14); }
+html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hw-days button.on { background: rgba(226, 123, 110, .14); }
 .part .said .said-rub { color: var(--rubric); font-style: italic; font-size: .92em; }
 .rb-sec, .rb-ph, #generales { scroll-margin-top: calc(var(--toph, 54px) + 70px); }
 /* the form of Mass: the long label where there is room */

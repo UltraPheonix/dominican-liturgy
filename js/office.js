@@ -367,6 +367,18 @@
     if (/^<r>[^<]*<\/r>$/.test(l)) return 'o-l rub';
     return 'o-l';
   }
+  // a Latin line with its English under it (11 Dec 2026): the sign in the margin (Ant., ℣., ℟.) without the space after it, as
+  // drawLine; the English begins at the text's edge (its verse number is the Latin's); an English line that is only the Latin
+  // again, as some antiphons still are, is left out
+  function pairRow(l, e2, va) {
+    var lc = lineClass(l), lh = fmt(l), eh = fmt(e2 || '');
+    var sp = /^(<span class="r[^"]*">[^<]*<\/span>) /;
+    if (/ (?:ant|vr)$/.test(lc)) { lh = lh.replace(sp, '$1'); eh = eh.replace(sp, '$1'); }
+    eh = eh.replace(/^(<span class="r vn">[^<]*<\/span>)?\s*/, '$1');
+    var bare = function (x) { return plain(x || '').replace(/^\s*(?:\d+:\d+[a-z]?|Ant\.|Aña\.|℣\.|℟\.)\s*/, '').replace(/\s+/g, ' ').trim(); };
+    var showEn = (e2 || '').trim() && bare(l) !== bare(e2);
+    return '<div class="o-lp ' + lc + (showEn ? '' : ' no-en') + '"><div class="o-la' + (va ? ' o-pv"' + va : '"') + '>' + lh + '</div>' + (showEn ? '<div class="o-en">' + eh + '</div>' : '') + '</div>';
+  }
   function drawLine(l) {
     if (!l.trim()) return '<div class="o-gap"></div>';
     var c = lineClass(l), h = fmt(l);
@@ -651,8 +663,7 @@
         var va = ps.ant && isVerse(l) ? verseAttrs(l, ps, la) : '';
         if (paired) {
           var e2 = en.lines[i];
-          out += (!l.trim() && !e2.trim()) ? '<div class="o-gap"></div>' :
-            '<div class="o-lp ' + lineClass(l) + '"><div class="o-la' + (va ? ' o-pv"' + va : '"') + '>' + fmt(l) + '</div><div class="o-en">' + fmt(e2) + '</div></div>';
+          out += (!l.trim() && !e2.trim()) ? '<div class="o-gap"></div>' : pairRow(l, e2, va);
         } else if (va) out += '<div class="' + lineClass(l) + ' o-pv"' + va + '>' + fmt(l) + '</div>';
         else out += drawLine(l);
       }
@@ -673,7 +684,7 @@
       html += '<div class="o-lines">' + la.lines.map(function (l, i) {
         var e = en.lines[i];
         if (!l.trim() && !e.trim()) return '<div class="o-gap"></div>';
-        return '<div class="o-lp ' + lineClass(l) + '"><div class="o-la">' + fmt(l) + '</div><div class="o-en">' + fmt(e) + '</div></div>';
+        return pairRow(l, e, '');
       }).join('') + '</div>';
     } else {
       html += '<div class="o-pair"><div class="o-la">' + la.lines.map(drawLine).join('') +
@@ -744,12 +755,27 @@
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
           (state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909); English from Divinum Officium where the texts agree.</p>' : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. English is Divinum Officium’s, and the Missal’s for the prayer.</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. English is Divinum Officium’s; where a Dominican text has no English yet, the Latin stands alone.</p>');
         document.title = h[2] + ' — ' + t[0];
+        // at the foot of the Hour, the next one, so the Office reads on like a book (11 Dec 2026)
+        (function () {
+          var i = 0; HOURS.forEach(function (x, k) { if (x[0] === state.hour) i = k; });
+          var nx = HOURS[(i + 1) % HOURS.length], nd = i + 1 >= HOURS.length;
+          var a = document.createElement('button'); a.type = 'button'; a.className = 'o-next hide-print';
+          a.innerHTML = '<small>' + (nd ? 'Tomorrow' : 'Next') + '</small><b>' + nx[2] + '</b><span aria-hidden="true">›</span>';
+          a.addEventListener('click', function () { step(1); });
+          main.appendChild(a);
+        })();
+        // the first time on a phone: a quiet word that a swipe turns the page
+        try { if (matchMedia('(pointer: coarse)').matches && !localStorage.getItem('swipeTip')) { localStorage.setItem('swipeTip', '1');
+          var tip = document.createElement('div'); tip.className = 'o-tip hide-print'; tip.textContent = 'Swipe across the text for the next Hour';
+          document.body.appendChild(tip); setTimeout(function () { tip.classList.add('on'); }, 900); setTimeout(function () { tip.classList.remove('on'); setTimeout(function () { tip.remove(); }, 500); }, 5200); } } catch (er) {}
         if (swipeDir) { main.classList.remove('sw-next', 'sw-prev'); void main.offsetWidth; main.classList.add(swipeDir > 0 ? 'sw-next' : 'sw-prev'); swipeDir = 0; }
         // a verse of the Bible set on two lines (Ps. 99: "Jubiláte Deo..." and "Introíte in conspéctu ejus...", both v. 2) shows
         // its number once, on its first line (11 Dec 2026)
-        (function () { var pv = null; Array.prototype.forEach.call(main.querySelectorAll('.r.vn, .o-l.ant, .o-h'), function (x) {
+        // (the Latin and the English counted apart: the English's own number is for English only)
+        [false, true].forEach(function (enSide) { var pv = null; Array.prototype.forEach.call(main.querySelectorAll('.r.vn, .o-l.ant, .o-h'), function (x) {
           if (!x.classList.contains('vn')) { pv = null; return; }
-          var n = (x.textContent.match(/^\d+/) || [''])[0]; if (n && n === pv) x.classList.add('vn-rep'); pv = n || pv; }); })();
+          if (!!x.closest('.o-en') !== enSide) return;
+          var n = (x.textContent.match(/^\d+/) || [''])[0]; if (n && n === pv) x.classList.add('vn-rep'); pv = n || pv; }); });
         if (state.chant) { drawChants(main); drawPsalms(main); }
       })
       .catch(function () {

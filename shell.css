@@ -525,9 +525,8 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   html[data-theme="dark"] .chant svg text.lyric, html[data-theme="dark"] .chant svg text.dropCap,
   html[data-theme="dark"] .chant svg text:not([fill]) { fill: #0d0d0d; }
   html[data-theme="dark"] .bld-tab[aria-selected="true"], html[data-theme="dark"] .bld-seg button[aria-checked="true"],
-  html[data-theme="dark"] .hours .sbtn.on,
   html[data-theme="dark"] .hw-rite button.on, html[data-theme="dark"] body.shell .sheet .hw-rite button.on,
-  html[data-theme="dark"] .lib-nav a[aria-current="page"], html[data-theme="dark"] .report-row .report-go,
+  html[data-theme="dark"] .report-row .report-go,
   html[data-theme="dark"] .td-dcard.on {
     background: rgba(226, 123, 110, .16) !important; color: var(--ink) !important; border-color: rgba(226, 123, 110, .55) !important; }
   html[data-theme="dark"] .bld-pbtn { background: transparent; color: var(--rubric); border-color: rgba(226, 123, 110, .6); }
@@ -1613,3 +1612,45 @@ body.pg-today .td-next { animation: tdIn .5s cubic-bezier(.2,.8,.2,1) .27s backw
 .td-cont .td-nk { color: var(--rubric); }
 @media (max-width: 600px) { .td-next.has-cont .td-mass { display: none; } }
 @media (prefers-reduced-motion: reduce) { body.pg-today .td-tile, body.pg-today .td-next { animation: none; } .td-now .td-nk::after { animation: none; opacity: .8; } }
+
+/* ---- polish (11 Dec 2026): at night the Hours and the Library's pages mark the chosen one as by day, a red underline,
+   not a box; headings and short lines break evenly, paragraphs without a lone last word */
+html[data-theme="dark"] body.pg-office .hours .sbtn.on, html[data-theme="dark"] .lib-nav a[aria-current="page"] { background: none !important; border-color: transparent !important; color: var(--rubric) !important; }
+h1, h2, h3, .td-ts, .td-tt, .lbx-card small, .day-title, .o-h, .od-sub { text-wrap: balance; }
+p, .rb-p, li { text-wrap: pretty; }
+/* the next Hour at the foot of each Hour, and the first-time word about swiping */
+.o-next { display: flex; align-items: baseline; gap: 10px; width: 100%; margin: 34px 0 10px; padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--card, var(--paper)); color: var(--ink); font: inherit; text-align: left; cursor: pointer; transition: border-color .2s, transform .12s; }
+.o-next small { font-family: var(--caps); letter-spacing: .1em; font-size: 13px; color: var(--muted); }
+.o-next b { font-weight: 500; font-size: 21px; flex: 1; }
+.o-next span { color: var(--rubric); font-size: 24px; line-height: 1; }
+.o-next:hover { border-color: var(--rubric); }
+.o-tip { position: fixed; left: 50%; bottom: calc(76px + env(safe-area-inset-bottom)); z-index: 60; transform: translate(-50%, 8px); opacity: 0; pointer-events: none;
+  padding: 9px 16px; border-radius: 999px; background: var(--ink); color: var(--paper); font-size: 15px; white-space: nowrap; transition: opacity .4s, transform .4s cubic-bezier(.2,.8,.2,1); }
+.o-tip.on { opacity: .92; transform: translate(-50%, 0); }
+@media print { .o-next, .o-tip { display: none !important; } }
+
+/* ---- Latin with its English in the Office (Joseph, 11 Dec 2026: "The psalms still look awful"): each verse, antiphon and
+   versicle keeps one text edge for both languages, the verse number and the sign (Ant., ℣., ℟.) in the margin to its left;
+   the English under the Latin, smaller and quieter, starting where the Latin starts; the English heading of a psalm ("Psalm
+   4" under "Psalmus 4") and the English Ant./℣. signs left out, as the Latin above already gives them */
+#office .o-lp:is(.vs, .ant, .vr) { position: relative; padding-left: 1.9em !important; text-indent: 0 !important; margin: 0 0 12px; }
+#office .o-lp:is(.vs, .ant, .vr) > .o-la, #office .o-lp:is(.vs, .ant, .vr) > .o-en { position: static; padding-left: 0 !important; text-indent: 0 !important; margin-left: 0 !important; }
+#office .o-lp > .o-en { margin: 3px 0 0 !important; font-size: .8em !important; line-height: 1.5 !important; color: var(--muted); }
+#office .o-lp.vs > .o-la > .r.vn:first-child { left: 0; top: .55em; }
+#office .o-lp:is(.ant, .vr) > .o-la { text-indent: -1.9em !important; }
+#office .o-lp.ant > .o-la > .r:first-child { display: inline-block; width: calc(1.9em / .8); text-indent: 0; font-family: var(--caps); font-size: .8em; }
+#office .o-lp.vr > .o-la > .r:first-child { display: inline-block; width: 1.9em; text-indent: 0; }
+#office .o-lp:is(.ant, .vr) > .o-en > .r:first-child { display: none; }
+#office .o-lp.ant { margin: 14px 0; }
+body:not(.en-only) #office .o-lp.pst > .o-en { display: none; }
+#office .o-lp.vs.gp > .o-en { margin-bottom: 2px !important; }
+#office .o-lp > .o-en > .r.vn:first-child { display: none; }
+/* English only: the English takes the Latin's place and manner (its number and signs in the margin); a line not yet in
+   English shows its Latin */
+body.en-only #office .o-lp > .o-en { font-size: 1em !important; color: var(--ink); margin-top: 0 !important; }
+body.en-only #office .o-lp:is(.ant, .vr) > .o-en { text-indent: -1.9em !important; }
+body.en-only #office .o-lp.ant > .o-en > .r:first-child { display: inline-block; width: calc(1.9em / .8); text-indent: 0; font-family: var(--caps); font-size: .8em; }
+body.en-only #office .o-lp.vr > .o-en > .r:first-child { display: inline-block; width: 1.9em; text-indent: 0; }
+body.en-only #office .o-lp.vs > .o-en > .r.vn:first-child { display: block; position: absolute; left: 0; top: .55em; width: 1.6em; text-align: right; font-size: .62em; line-height: 1; color: var(--muted); }
+body.en-only #office .o-lp.no-en > .o-la { display: block; }
