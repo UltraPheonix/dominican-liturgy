@@ -1,0 +1,10 @@
+Attached is for_claude.zip from ocr_check.py (1890 Dominican Martyrology, calendar pages mart-0001L..mart-0119R; drafts by dots.ocr; only the words still open).
+sheets/: numbered rows; each row is a GROUP of identical cases (×N = how many) with up to 6 crops of the scan, the candidate readings, and why it was flagged. sheets/auto-check.png: a sample of automatic fixes (old → new). view/: a small picture of every page.
+1. For every number, decide from the CROP IMAGES what is printed, letter for letter and accent for accent (accents only where printed; capitals carry no accent). If the crops in one row are not all the same printed word, answer "split". If a crop does not show the word, leave that number out (it comes back next round). Never guess.
+2. Glance at auto-check.png: list any wrong automatic fix (A-number and the right word).
+3. Note any handwriting, pasted slip or struck-through word you see in the crops (page id + what it says).
+Reply with an answers.txt file, exactly one line per number, e.g.
+12 Abbátis
+13 ok
+14 split
+("ok" = the first reading shown is right). Work through as many rows as you can; if you must stop, give the answers so far as a file. Be brief.
