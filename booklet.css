@@ -420,17 +420,24 @@ body.lay-brev .b-cover{zoom:.705}
 body.lay-brev .b-p.cn{font-size:11.5pt}
 /* ---- the Propers Sheet (body.bk-sheet; js/booklet.js buildSheet), after extraordinaryform.org's sheets: a plain sans-serif,
    each proper under its name in bold capitals with its source, a boxed title, commemorations in red italic */
-body.bk-sheet .b-col{font-family:Arial,Helvetica,"Liberation Sans",sans-serif;font-size:9.6pt;line-height:1.24;color:#111}
-body.bk-sheet .b-p,body.bk-sheet .b-pair p{text-align:left;hyphens:auto}
-body.bk-sheet .b-pair{column-gap:4mm;padding-top:0}
-body.bk-sheet .b-pair .en{font-style:normal;color:#111}
-body.bk-sheet .b-pair:not(.solo):not(.below){background:linear-gradient(#999,#999) 50% 0/0.4pt 100% no-repeat}
-body.bk-sheet .s-h{margin:9pt 0 1pt;font-size:9.6pt}
-body.bk-sheet .s-h b{letter-spacing:.01em}
-body.bk-sheet .s-com{margin:6pt 0 1pt;color:#c4161c;font-style:italic}
-body.bk-sheet .s-title{border:.8pt solid #333;padding:2.5mm 3mm;text-align:center;margin-bottom:3mm}
-body.bk-sheet .s-t1{font-size:12pt;letter-spacing:.04em;text-transform:uppercase}
-body.bk-sheet .s-t2{font-weight:bold;font-size:9.6pt;margin-top:1.5mm;text-transform:uppercase}
-body.bk-sheet .s-t3{font-size:9.6pt;margin-top:1mm}
-body.bk-sheet .b-foot{font-family:Arial,Helvetica,sans-serif;font-variant:normal;letter-spacing:0;font-size:7.5pt;bottom:6mm;color:#555}
-body.bk-sheet .b-foot .dot{color:#555}
+body.bk-sheet .b-col{font-family:'EB Garamond',Garamond,serif;font-size:10.6pt;line-height:1.3;color:#1a1a1a}
+body.bk-sheet .b-p,body.bk-sheet .b-pair p{text-align:justify;hyphens:auto}
+body.bk-sheet .b-pair{column-gap:5mm;padding-top:0}
+body.bk-sheet .b-pair .en{font-style:normal;color:#1a1a1a}
+body.bk-sheet .b-pair:not(.solo):not(.below){background:linear-gradient(#c9b9a6,#c9b9a6) 50% 0/0.4pt 100% no-repeat}
+body.bk-sheet .s-h{display:flex;align-items:baseline;gap:2.2mm;margin:10pt 0 2.5pt;font-size:10.6pt;break-after:avoid}
+body.bk-sheet .s-h b{font-weight:500;font-variant:small-caps;letter-spacing:.09em;color:#a3121a;font-size:11.4pt}
+body.bk-sheet .s-h .s-ref{font-style:italic;color:#6b6259;font-size:9.6pt}
+body.bk-sheet .s-h::after{content:"";flex:1;align-self:center;border-top:.4pt solid #d8cbbb;margin-left:1mm}
+body.bk-sheet .s-com{margin:7pt 0 2pt;color:#a3121a;font-style:italic;font-size:10.2pt}
+body.bk-sheet .s-com::before{content:"— "}
+body.bk-sheet .s-title{text-align:center;margin:0 0 4mm;padding:2.6mm 0 3mm;border-top:1.6pt double #a3121a;border-bottom:.5pt solid #a3121a}
+body.bk-sheet .s-cr{color:#a3121a;font-size:15pt;line-height:1;margin-bottom:1.2mm}
+body.bk-sheet .s-t1{font-variant:small-caps;letter-spacing:.16em;font-size:10.4pt;color:#6b6259}
+body.bk-sheet .s-t2{font-size:14.5pt;line-height:1.2;margin-top:1.6mm;font-weight:500;color:#1a1a1a}
+body.bk-sheet .s-t3{font-size:10.4pt;margin-top:1mm;color:#6b6259}
+body.bk-sheet .r,body.bk-sheet .b-p .r{color:#a3121a}
+body.bk-sheet .b-foot{font-family:'EB Garamond',Garamond,serif;font-variant:small-caps;letter-spacing:.06em;font-size:8.6pt;bottom:6mm;color:#7a7067}
+body.bk-sheet .b-foot .dot{color:#a3121a}
+body.bk-sheet .b-pair p{text-align:left}
+body.bk-sheet .b-col .vr,body.bk-sheet .b-col .rr{color:#a3121a}

@@ -111,7 +111,7 @@
   if (STYLE === 'disegno') { GOLD = '#1c1c1c'; DEEP = '#6b645a'; }
   var LINES = STYLE === 'disegno' ? '#a8a296' : null;   // the staff lines: a quiet grey in Disegno
   var BOOK = {choir: 'choir', priest: 'priest', cong: 'cong', congregation: 'cong', people: 'cong', missal: 'priest', read: 'read', readings: 'read', sheet: 'sheet', propers: 'sheet'}[params.get('b') || 'choir'] || 'choir';
-  var BOOK_NAME = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings'}[BOOK];
+  var BOOK_NAME = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings', sheet: 'Propers Sheet'}[BOOK];
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
@@ -1155,13 +1155,13 @@
   // Mass's order; the readings in full; a commemoration under its own red line; the Preface by its name and text
   function buildSheet(seq) {
     curCols = 1;
-    var SH = function (t, ref) { U(el('p', {class: 's-h'}, [el('b', {text: t.toUpperCase()}), ref ? ' ' + ref : '']), {keep: true}); };
+    var SH = function (t, ref) { U(el('p', {class: 's-h'}, [el('b', {text: t}), ref ? el('span', {class: 's-ref', text: ref}) : '']), {keep: true}); };
     var TXT = function (la, en) { if (SL === 'both') pair(la || '', en || ''); else paraEn(en || la || ''); };
     var inc = (function () { var i0 = seq.filter(function (x) { return x.t === 'chant' && x.p === 'in'; })[0]; var t = i0 && (TX['c:' + (i0.c.id || '')] || i0.c.vtext || ''); return t ? t.split(/\s+/).slice(0, 3).join(' ').replace(/[,.:;*]+$/, '') : ''; })();
     var col = A.massColor ? A.massColor(S.key, S.date) : '';
-    U(el('div', {class: 's-title'}, [el('div', {class: 's-t1', text: 'Traditional Latin Mass · Dominican Rite'}),
-      el('div', {class: 's-t2', text: 'Mass Proper: ' + dateLine(S.date) + ', ' + feastEnglish()}),
-      el('div', {class: 's-t3'}, ['Mass ', inc ? el('i', {text: '(' + inc + ')'}) : '', col ? ' (' + String(col).toLowerCase() + ')' : ''])]), {keep: true});
+    U(el('div', {class: 's-title'}, [el('div', {class: 's-cr', 'aria-hidden': 'true', text: '✠'}), el('div', {class: 's-t1', text: 'Traditional Latin Mass · Dominican Rite'}),
+      el('div', {class: 's-t2', text: feastEnglish()}),
+      el('div', {class: 's-t3'}, ['Mass Proper · ' + dateLine(S.date) + ' · Mass ', inc ? el('i', {text: inc}) : '', col ? ' · ' + String(col).toLowerCase() : ''])]), {keep: true});
     var NAME = {in: 'Introit', gr: 'Gradual', al: 'Alleluia', tr: 'Tract', se: 'Sequence', of: 'Offertory', co: 'Communion'};
     var ORN = {or: 'Collect', se: 'Secret', pc: 'Postcommunion', sp: 'Prayer over the people'};
     seq.forEach(function (it) {
