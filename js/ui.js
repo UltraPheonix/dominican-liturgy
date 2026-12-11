@@ -1065,3 +1065,15 @@
     setInterval(check, 30 * 60 * 1000);
   })();
 })();
+
+/* the bars pinned under the top bar (the Hours on the Office page, the parts on the Mass page) sit exactly at its foot:
+   measure it, on every page and whenever it can change size (Joseph, 11 Dec 2026: a gap showed between them on the iPhone) */
+(function () {
+  function setTop() {
+    var t = document.querySelector('.top'); if (!t) return;
+    document.documentElement.style.setProperty('--toph', t.getBoundingClientRect().height + 'px');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setTop); else setTop();
+  window.addEventListener('load', setTop); window.addEventListener('resize', setTop); window.addEventListener('orientationchange', setTop);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(setTop);
+})();

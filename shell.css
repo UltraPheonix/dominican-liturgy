@@ -275,7 +275,7 @@ body.pg-lib .prose .dedication { border: 0; padding: 0; margin: 0 0 22px; color:
   body.shell .hw-daybar .tm-chip { margin-left: auto; }
   body.pg-office .day-t .day-title, body.pg-lib .prose h1 { font-size: 27px; line-height: 1.12; }
   body.pg-office .day-t .day-sub { display: none; }
-  body.pg-office .hours { top: 50px; margin: 6px -18px 10px; padding: 4px 14px; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+  body.pg-office .hours { top: var(--toph, 47px); margin: 6px -18px 10px; padding: 4px 14px; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
   body.pg-office .hours .sbtn { font-size: 12.5px; padding: 6px 9px; }
   body.pg-office .hours .sbtn.on { background: none; color: var(--rubric); box-shadow: inset 0 -2px 0 var(--rubric); border-radius: 0; }
   body.pg-office .o-head h1 { font-size: 21px; }
