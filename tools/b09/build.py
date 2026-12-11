@@ -791,6 +791,50 @@ def prime_tail9(regi):
     return [ord_row('prime_conf'), ord_row('prime_oratio_regi' if regi else 'prime_oratio_pacem'),
             P9('<h>Martyrologium</h>\n<n>Lectio de Martyrologio (in præparatione).</n>'), ord_row('pretiosa'),
             ord_row('pretiosa_lectio_const'), ord_row('pretiosa_finis')]
+# ---------- Martyrology 1890 at Prime, and the Constitutions at the Pretiosa (Joseph 11 Dec 2026) ----------
+# Martyrologium O.P. 1890: entries 1 Jan-10 Mar (mart1890.json), 11-30 Mar (mart1890_b.json), 31 Mar-31 Dec (mart1890_c.json, from the
+# word-checked reading; hand changes per decision 3). The next day's entry is read (pdf 8R: 'Legitur autem semper præcedenti die
+# Lectio illa, quæ memorias Sanctorum sequentis diei continet'); Luna from the year's epact (luna1890.py, checked against the printed
+# day tables, tools/handoff/mart-wire.md). An entry with anything not read on the scan stays 'in præparatione'.
+import luna1890 as _luna
+MART9 = {}
+for _f in ('mart1890.json', 'mart1890_b.json', 'mart1890_c.json'):
+    _p = os.path.join(HERE, 'fix', _f)
+    if os.path.exists(_p):
+        for _k, _v in json.load(open(_p, encoding='utf-8'))['days'].items(): MART9.setdefault(_k, _v)
+MARTF9 = json.load(open(os.path.join(HERE, 'fix', 'mart1890.json'), encoding='utf-8'))['front']
+LUNAW9 = ['prima', 'secúnda', 'tértia', 'quarta', 'quinta', 'sexta', 'séptima', 'octáva', 'nona', 'décima', 'undécima', 'duodécima',
+          'tértia décima', 'quarta décima', 'quinta décima', 'sexta décima', 'décima séptima', 'décima octáva', 'décima nona', 'vicésima']
+def lunaw9(n): return LUNAW9[n - 1] if n <= 20 else ('trigésima' if n == 30 else 'vicésima ' + LUNAW9[n - 21])
+MPH9 = None
+def mart9(d):
+    t = d + datetime.timedelta(days=1); e = MART9.get(t.strftime('%m-%d'))
+    if not e or e.get('not_ok') or not e.get('text'):
+        dl = (e or {}).get('date_line')
+        return P9('<h>Martyrologium</h>\n' + ('%s : Luna %s.\n' % (dl, lunaw9(_luna.age(t))) if dl else '') + '<n>Lectio de Martyrologio (in præparatione).</n>')
+    concl = MARTF9['conclusio']['text'].split('\n')
+    la = ['<h>Martyrologium</h>', '%s : Luna %s.' % (e['date_line'].rstrip(' .'), lunaw9(_luna.age(t))),
+          '<c>%s</c>%s' % (e['text'][0], e['text'][1:]), concl[0], '<r>℟.</r> ' + concl[1].lstrip('℟. ').strip(),
+          '⟦f⟧<n>Martyrologium Ordinis Prædicatorum, 1890: %s.</n>' % re.sub(r'(\d)([LR])\b', r'\1 \2', e.get('pages', '')).rstrip('.')]
+    return P9('\n'.join(la))
+CONST9 = json.load(open(os.path.join(HERE, 'fix', 'constitutions1890.json'), encoding='utf-8'))['portions']
+CONSTPH9 = None
+def const9(i):
+    """the i-th portion of the Constitutions (running cycle, Joseph 11 Dec 2026), with the formula of the rubric (Martyrologium 1890,
+    scan mart-0120L): 'Incipit Prólogus ... Vel Séquitur in Prólogo ... Vel Incipit prima Distínctio ... Vel Séquitur in
+    Constitutiónibus : Distinctióne prima. De Officio Ecclésiæ : primo Capítulo.'"""
+    p = CONST9[i % len(CONST9)]; dn = {1: 'prima', 2: 'secúnda'}.get(p['dist'])
+    if p['dist'] == 0: f = 'Incipit Prólogus Constitutiónum Fratrum sacri Ordinis Prædicatórum.' if p['part'] == 1 else 'Séquitur in Prólogo Constitutiónum.'
+    elif p['part'] == 1: f = ('Incipit %s Distínctio Constitutiónum. ' % dn if p['ch'] == 1 else '') + p['heading']
+    else:
+        h = re.sub(r'\s*Capitulum\.$', '', p['heading']); h = re.sub(r'um\b', 'o', h.split(':')[-1].strip()) if ':' in h else ''
+        f = 'Séquitur in Constitutiónibus : Distinctióne %s. %s : %s Capítulo.' % (dn, p['title'], h)
+    paras = p['text'].split('\n')
+    blk = ['⟦c⟧<n>De Constitutionibus (read on in order; on this site a running cycle from the First Sunday of Advent 2026).</n>', '⟦c⟧<r>%s</r>' % f]
+    blk += ['⟦c⟧' + x for x in paras[:-1]] + ['⟦c⟧' + paras[-1] + ' Tu autem Dómine miserére nostri.', '⟦c⟧<r>℟.</r> Deo grátias.',
+            '⟦f⟧<n>Constitutiones, in Martyrologio O.P. 1890, pdf %s.</n>' % ', '.join(sorted({str(int(x[5:9]) + 42) for x in p['pages']}, key=int))]
+    return P9(ordt9('pretiosa_lectio_const').replace('<r>℟.</r> Amen.\n', '<r>℟.</r> Amen.\n' + '\n'.join(blk) + '\n', 1))
+CONSTEPOCH9 = datetime.date(2026, 11, 29)
 def proper_day(d):
     r = note_row('Officium hujus diéi totum próprium est (Proprium de Tempore): in præparatione.', 'The Office of this day is entirely proper (Proper of Time): in preparation.')
     return {h: [r] for h in ('Matutinum', 'Laudes', 'Prima', 'Tertia', 'Sexta', 'Nona', 'Vespera', 'Completorium')}
@@ -3978,7 +4022,10 @@ def gospel9(d, rkname):
     w = (d.weekday() + 1) % 7; E = easter(d.year); k = (d - E).days
     vig = (d.month, d.day) == (12, 24) or k in (-3, -1, 48)          # Vigil of Christmas; Cena Domini; Vigil of Easter; Vigil of Pentecost
     souls = animarum9(d)                                             # All Souls, on whatever day the build keeps it
-    return w == 0 or rkname in ('Totum Duplex', 'Duplex', 'Solemnis', 'Simplex') or in_solemn_oct9(d) or (season(d)[0] == 'cin' and w == 3) or vig or souls
+    # the octaves of the Proper of Time that are Solemn (Easter, Pentecost, Christmas, Epiphany) and Ascension and Corpus Christi:
+    # the wholly proper days come here with no rank name, and in_solemn_oct9 covers the saints' octaves only
+    md = (d.month, d.day); tempo = 0 <= k <= 7 or 49 <= k <= 56 or k in (39, 60) or md >= (12, 25) or (1, 6) <= md <= (1, 13) or md == (1, 1)
+    return w == 0 or rkname in ('Totum Duplex', 'Duplex', 'Solemnis', 'Simplex') or in_solemn_oct9(d) or (season(d)[0] == 'cin' and w == 3) or vig or souls or tempo
 def ordpost9(d, H, rkname, vnext):
     """the Preces at Prime and Compline on their days, and the Gospel's form of the Pretiosa lesson on its days"""
     conf, const, vis = ord_row('prime_conf')[0], ord_row('pretiosa_lectio_const')[0], ord_row('compl_oratio')[0]
@@ -4001,6 +4048,8 @@ def main():
             if m: TEDEUM = (m.group(1), e.group(1) if e else m.group(1)); break
     if not TEDEUM: raise SystemExit('no Te Deum')
     n = 0; d = FROM; NF = 0
+    global CONSTPH9, MPH9
+    CONSTPH9 = ord_row('pretiosa_lectio_const')[0]; MPH9 = P9('<h>Martyrologium</h>\n<n>Lectio de Martyrologio (in præparatione).</n>')[0]; CDAYS9, PEND9 = [], []
     while d <= TO:
         s, wk, num, prop = season(d); w = (d.weekday() + 1) % 7
         if prop: H = proper_day(d); t = {'nat': 'Tempus Nativitatis', 'tri': 'Triduum Sacrum et Octava Paschæ', 'pent': 'Ab Ascensione ad Octavam Corporis Christi'}[s]
@@ -4102,10 +4151,19 @@ def main():
             for i, r in enumerate(H.get('Prima') or []):
                 if r[0] == const and gospel9(d, None):
                     H['Prima'][i] = P9(ordt9('pretiosa_lectio_evang').replace('{GOSPEL}', '⟦c⟧' + ph9('Lectio de Evangelio')))
+        if H.get('Prima'):
+            H['Prima'] = [mart9(d) if r[0] == MPH9 else r for r in H['Prima']]
+            if any(r[0] == CONSTPH9 for r in H['Prima']): CDAYS9.append(d)
         day = {'t': [t if rank is None else '%s ~ %s' % (t, rank)], 'tv': [], 'h': H, 'p': {}, 'b': {}}
-        os.makedirs(os.path.join(OUT, str(d.year)), exist_ok=True)
-        json.dump(day, open(os.path.join(OUT, str(d.year), d.strftime('%m-%d') + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
+        PEND9.append((d, day))
         d += datetime.timedelta(days=1); n += 1
+    # the Constitutions: the k-th Constitution day from the First Sunday of Advent 2026 reads portion k (before it, counted back)
+    after = [x for x in CDAYS9 if x >= CONSTEPOCH9]; before = [x for x in CDAYS9 if x < CONSTEPOCH9]
+    IDX = {x: i for i, x in enumerate(after)}; IDX.update({x: -(len(before) - i) for i, x in enumerate(before)})
+    for d_, day in PEND9:
+        if d_ in IDX: day['h']['Prima'] = [const9(IDX[d_]) if r[0] == CONSTPH9 else r for r in day['h']['Prima']]
+        os.makedirs(os.path.join(OUT, str(d_.year)), exist_ok=True)
+        json.dump(day, open(os.path.join(OUT, str(d_.year), d_.strftime('%m-%d') + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     json.dump(COMMON, open(os.path.join(OUT, 'common.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     os.makedirs(os.path.join(OUT, 'psalter'), exist_ok=True)
     for k, v in SH.items(): json.dump(v, open(os.path.join(OUT, 'psalter', k + '.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
