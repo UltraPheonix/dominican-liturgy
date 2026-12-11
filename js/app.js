@@ -277,6 +277,25 @@
 
   // ---------------------------------------------------------------- chant files
   var gabcCache = {};
+  // no jumping while a chant comes (11 Dec 2026, Joseph: "without being jumpy"): the height each chant had when it was last
+  // drawn, at about this width, is kept on the phone, and its box holds that height from the moment it is made, before its
+  // file is even read (the first time a chant is ever shown, the estimate in renderInto, as before)
+  var CHH = (function () { try { return JSON.parse(localStorage.getItem('chH') || '{}'); } catch (e) { return {}; } })(), chhT = 0;
+  function chhKey(id, w) { return id + '@' + Math.round((w || window.innerWidth) / 40); }
+  function chHold(box, id) {
+    box.setAttribute('data-chid', id);
+    var w = box.clientWidth || (document.getElementById('mass') || {}).clientWidth || Math.min(760, window.innerWidth - 32), h = CHH[chhKey(id, w)];
+    if (h && !box.querySelector('svg')) box.style.minHeight = h + 'px';
+    return h;
+  }
+  function chKeep(box) {
+    var id = box.getAttribute('data-chid'), h = box.offsetHeight; if (!id || h < 40 || !box.querySelector('svg')) return;
+    CHH[chhKey(id, box.clientWidth)] = h;
+    clearTimeout(chhT); chhT = setTimeout(function () {
+      var k = Object.keys(CHH); if (k.length > 600) k.slice(0, k.length - 600).forEach(function (x) { delete CHH[x]; });
+      try { localStorage.setItem('chH', JSON.stringify(CHH)); } catch (e) {}
+    }, 1500);
+  }
   function loadGabc(id) {
     if (!gabcCache[id]) {
       var path = /^r\d+$/.test(String(id)) ? 'gabc/r/' + String(id).slice(1) : 'gabc/' + id;
@@ -468,7 +487,9 @@
       // a waiting chant keeps about its height, so the page has its length and only what is near the screen is drawn
       // (the height foreseen from the length of the chant and the width of the column: about one staff of 70 px for every
       // 1.3 px of width in characters of GABC; Joseph, 4 Dec 2026: "No jumping while chant loads")
-      if (!container.querySelector('svg')) {
+      if (!container.querySelector('svg') && container.getAttribute('data-chid') && CHH[chhKey(container.getAttribute('data-chid'), container.clientWidth)]) {
+        container.classList.add('chant-wait'); container.style.minHeight = CHH[chhKey(container.getAttribute('data-chid'), container.clientWidth)] + 'px';
+      } else if (!container.querySelector('svg')) {
         var mw = document.getElementById('mass'), cw = container.clientWidth || (mw && mw.clientWidth) || Math.min(760, window.innerWidth - 32);
         var bt = String(body || ''), txt = bt.replace(/<[^>]+>|\([^)]*\)/g, '').length, nts = (bt.match(/\(([^)]*)\)/g) || []).join('').replace(/[^a-mA-M]/g, '').length;
         container.dataset.ln = txt + ',' + nts + ',' + cw;
@@ -482,7 +503,7 @@
       lazyIO.unobserve(container); lazyIO.observe(container);
       return Promise.resolve();
     }
-    return renderNow(container, body, header, part, o);
+    return renderNow(container, body, header, part, o).then(function (r) { if (container.getAttribute('data-chid')) { container.style.minHeight = ''; chKeep(container); } return r; });
   }
   function flushOne(c) {
     if (lazyIO) lazyIO.unobserve(c);
@@ -492,7 +513,7 @@
     // a chant drawn above what is being read keeps the reader's place: the page is moved by the difference
     var r0 = c.getBoundingClientRect(), h0 = c.offsetHeight;
     return renderNow(c, a[0], a[1], a[2], a[3]).then(function () {
-      c.style.minHeight = ''; c.classList.remove('chant-wait');
+      c.style.minHeight = ''; c.classList.remove('chant-wait'); chKeep(c);
       var dh = c.offsetHeight - h0;
       if (dh && r0.bottom < 80 && !('scrollRestoration' in history && document.readyState === 'loading')) window.scrollBy(0, dh);
     });
@@ -3576,7 +3597,7 @@
   function hwGo(wrap) {
     if (wrap.getAttribute('data-done')) return; wrap.setAttribute('data-done', '1');
     var box = wrap.querySelector('.chant'), id = wrap.getAttribute('data-id');
-    box.innerHTML = ''; box.appendChild(el('p', {class: 'loading', text: 'Loading…'}));
+    box.innerHTML = ''; box.appendChild(el('p', {class: 'loading', text: 'Loading…'})); chHold(box, id);
     // window.OPGabcFilter (js/hwnames.js) may put a typed name into the GABC, or choose another file, before drawing
     loadGabc(id).then(function (text) { return window.OPGabcFilter ? window.OPGabcFilter(id, text) : text; })
       .then(function (text) { box.innerHTML = ''; var g = splitGabc(text); renderInto(box, g.body, g.header, wrap.getAttribute('data-p') || undefined); })
@@ -3750,7 +3771,7 @@
       slot.appendChild(el('p', {class: 'hint rubric', text: 'At a Mass for the Dead: “dona eis requiem” twice, and the third time “dona eis requiem sempiternam”.'}));
     if (k === 'ky' && id === findKyriale('Kyrie IV') && state.ord !== 'IV')
       slot.appendChild(el('p', {class: 'hint rubric', text: 'In Paschaltide the Easter Kyrie is sung on Sundays and on Doubles and above (Graduale O.P. 1928, Kyriale p. 129*).'}));
-    box.appendChild(el('p', {class: 'loading', text: 'Loading…'}));
+    box.appendChild(el('p', {class: 'loading', text: 'Loading…'})); chHold(box, id);
     if (k === 'as') slot.appendChild(drawAspergesPrayers());
     loadGabc(id).then(function (t) { var g = splitGabc(t); if (k === 'as') g.body = aspergesGabc(g.body); renderInto(box, k === 'it' ? dismissGabc(g.body, rubricsOf(state.key, state.date).dismiss === 'ben') : g.body, g.header, null); }, function (e) { showError(box, e); });
     return slot;
@@ -4052,7 +4073,7 @@
     }
     if (!c.id) { chantBox.appendChild(el('p', {class: 'empty', text: 'Choose a chant from the list.'})); return slot; }
     if (state.key === 'C76s' && part === 'co') slot.appendChild(el('p', {class: 'hint rubric', text: 'Missale O.P. (1939), p. 54*: “Cetera ut supra, excepto quod nullum allelúia dicitur”: the Communion is sung without its alleluias, as the Offertory’s printed ending “Infra Septuag. sic terminatur” (Graduale O.P. 1950, p. 251).'}));
-    chantBox.appendChild(el('p', {class: 'loading', text: 'Loading…'}));
+    chantBox.appendChild(el('p', {class: 'loading', text: 'Loading…'})); chHold(chantBox, c.id);
     loadGabc(c.id).then(function (text) {
       var g = splitGabc(text);
       if (!g.body.trim()) {

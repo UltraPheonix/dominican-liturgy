@@ -72,7 +72,19 @@
   var cal = d.getElementById('tdCal');
   cal.appendChild(d.createTextNode('By the ' + (c60 ? '1960' : '1939') + ' calendar. '));
   cal.appendChild(el('a', {href: massHref(today), text: 'Change it in the Mass’s Settings'}));
-  if (window.OPTour) { cal.appendChild(d.createTextNode(' · ')); cal.appendChild(OPTour.button()); }   // the tour again
+  if (window.OPTour) { var t1 = el('span', {class: 'td-tour1'}); t1.appendChild(d.createTextNode(' · ')); t1.appendChild(OPTour.button()); cal.appendChild(t1); }   // the tour again
+  // on a phone Today fits one screen (Joseph, 11 Dec 2026: "on the today screen you didn't have to scroll at all"): the foot of
+  // the page (the support buttons, the note, Report an error) is folded into one quiet line here; the full foot is on every other page
+  var tl = el('p', {class: 'td-links hide-print'});
+  tl.appendChild(el('a', {href: 'https://dominicanfriars.org/donate', target: '_blank', rel: 'noopener', text: 'Support the Friars'}));
+  tl.appendChild(d.createTextNode(' · '));
+  tl.appendChild(el('a', {href: 'about.html#disclaimer', text: 'About'}));
+  tl.appendChild(d.createTextNode(' · '));
+  var rep = el('a', {href: '#', text: 'Report an error'});
+  rep.addEventListener('click', function (e) { e.preventDefault(); var b = d.querySelector('.report-btn'); if (b) b.click(); });
+  tl.appendChild(rep);
+  if (window.OPTour) { tl.appendChild(d.createTextNode(' · ')); tl.appendChild(OPTour.button()); }   // (on a phone the tour is named here, not in the line above)
+  cal.parentNode.insertBefore(tl, cal.nextSibling);
 
   // ---- suggestions from the day
   var pills = d.getElementById('tdPills') || d.createElement('nav');   // (the home page is simple now: no suggestions, Joseph 5 Dec 2026)
