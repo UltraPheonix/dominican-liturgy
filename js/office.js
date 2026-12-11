@@ -744,6 +744,14 @@
       var on = h[0] === state.hour;
       return '<button type="button" role="tab" data-h="' + h[0] + '" aria-selected="' + on + '" class="sbtn' + (on ? ' on' : '') + '">' + h[2] + '</button>';
     }).join('');
+    // on a phone the bar scrolls sideways: bring the chosen Hour into view (Vespers and Compline were hidden past the edge)
+    var hb = $('#hours'), cur = hb && hb.querySelector('.sbtn.on');
+    if (hb && cur && hb.scrollWidth > hb.clientWidth) hb.scrollLeft = Math.max(0, cur.offsetLeft - (hb.clientWidth - cur.offsetWidth) / 2);
+    if (hb) {
+      var edges = function () { var x = hb.scrollLeft, more = hb.scrollWidth - hb.clientWidth; hb.classList.toggle('fl', x > 2); hb.classList.toggle('fr', more - x > 2); };
+      if (!hb.__edges) { hb.addEventListener('scroll', function () { hb.__edges(); }, {passive: true}); window.addEventListener('resize', function () { hb.__edges(); }); }
+      hb.__edges = edges; edges();
+    }
     var lb = $('#langs');
     if (lb) Array.prototype.forEach.call(lb.querySelectorAll('button'), function (b) {
       var on = b.getAttribute('data-l') === (window.OPLang ? OPLang.get() : 'tap');

@@ -275,7 +275,13 @@ body.pg-lib .prose .dedication { border: 0; padding: 0; margin: 0 0 22px; color:
   body.shell .hw-daybar .tm-chip { margin-left: auto; }
   body.pg-office .day-t .day-title, body.pg-lib .prose h1 { font-size: 27px; line-height: 1.12; }
   body.pg-office .day-t .day-sub { display: none; }
-  body.pg-office .hours { top: var(--toph, 47px); margin: 6px -18px 10px; padding: 4px 14px; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+  body.pg-office .hours { top: var(--toph, 47px); margin: 6px -18px 10px; padding: 4px 14px; }
+  /* the fade at the end that has more Hours is a veil in the bar's own colour, kept at the bar's right edge (as .jump::after):
+     a mask made the whole bar see-through there, and the text scrolling underneath showed through it (Joseph, 11 Dec 2026) */
+  body.pg-office .hours::before, body.pg-office .hours::after { content: ''; position: sticky; flex: 0 0 40px; align-self: stretch; pointer-events: none; opacity: 0; transition: opacity .15s; z-index: 1; }
+  body.pg-office .hours::before { order: -1; left: -14px; margin-right: -40px; background: linear-gradient(to right, var(--paper) 25%, color-mix(in srgb, var(--paper) 0%, transparent)); }
+  body.pg-office .hours::after { right: -14px; margin-left: -40px; background: linear-gradient(to left, var(--paper) 25%, color-mix(in srgb, var(--paper) 0%, transparent)); }
+  body.pg-office .hours.fl::before, body.pg-office .hours.fr::after { opacity: 1; }   /* (js/office.js sets .fl / .fr where more Hours lie past that edge) */
   body.pg-office .hours .sbtn { font-size: 12.5px; padding: 6px 9px; }
   body.pg-office .hours .sbtn.on { background: none; color: var(--rubric); box-shadow: inset 0 -2px 0 var(--rubric); border-radius: 0; }
   body.pg-office .o-head h1 { font-size: 21px; }
