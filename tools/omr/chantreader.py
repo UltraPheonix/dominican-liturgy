@@ -55,6 +55,13 @@ for x in GB:
     GBX.append({'id': x['id'], 'book': x['book'], 'page': x['page'], 'inc': x['inc'], 'text': t, 'w3': ' '.join(t.split()[:3]), 'notes': n})
 
 
+# an index for speed: each of a chant's first four words -> the GregoBase chants that have it there
+GBI = {}
+for x in GBX:
+    for w in x['text'].split()[:4]: GBI.setdefault(w, set()).add(id(x))
+GBID = {id(x): x for x in GBX}
+
+
 def notes_agree(a, b):
     """How much of the shorter run of notes is found, in order, in the longer (0..1)."""
     if not a or not b: return 0.0
@@ -68,7 +75,9 @@ def find_in_gb(text, notes):
     w = text.split(); w3 = ' '.join(w[:3])
     if len(w) < 2: return None
     best = None
-    for x in GBX:
+    cand = set()
+    for ww in w[:4]: cand |= GBI.get(ww, set())
+    for x in (GBID[c] for c in cand):
         r = difflib.SequenceMatcher(None, w3, x['w3']).ratio()
         if r < 0.8 and len(w3) > 4:      # the initial letter missed: the rest of the words
             r = max(r, difflib.SequenceMatcher(None, w3[1:], x['w3'][1:]).ratio() - 0.05)
