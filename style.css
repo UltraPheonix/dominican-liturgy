@@ -162,11 +162,11 @@ button { cursor: pointer; }
 .o-tone-b { display: block; margin: 8px 0 0; }
 .o-pointed b { font-weight: inherit; color: var(--rubric, #b3121f); }
 .o-pointed i { font-style: italic; }
-.o-tr { color: var(--muted); font-size: .95em; font-style: italic; margin: 0 0 14px; }
+.o-tr { color: var(--muted); font-style: italic; margin: 0 0 14px; }
 .o-tr .r.vn { font-style: normal; }
 .o-lp { display: block; margin: 0 0 8px; }
 .o-pair { display: block; }
-.o-lp .o-en, .o-pair .o-en { color: var(--muted); font-size: .86em; font-style: italic; line-height: 1.45; margin: 1px 0 0; }
+.o-lp .o-en, .o-pair .o-en { color: var(--muted); font-style: italic; line-height: 1.45; margin: 1px 0 0; }
 .o-gap { height: 10px; }
 .o-l.vs, .o-lp.vs > div { padding-left: 1.6em; text-indent: -1.6em; }
 /* psalm verses (Office): the verse number sits in a quiet margin and every line of the verse starts at one edge */
@@ -299,7 +299,6 @@ body.en-only .o-lp > .o-en, body.en-only .o-pair > .o-en, body.en-only .r-cols >
 .tap-hint { font-style: italic; color: var(--muted); font-size: 14px; margin: 4px 0 0; }
 body:not(.en-tap) .tap-hint { display: none; }
 .m-tr { color: var(--muted); font-size: 16px; font-style: italic; margin: 6px 0 4px; line-height: 1.5; }
-.m-tr .r { color: var(--rubric); font-style: normal; }
 .part.hw.hw-cont { border-top: 0; margin-top: 0; padding-top: 0; }
 .part.hw .hw-l .hw-ref { font-family: var(--serif, inherit); letter-spacing: 0; text-transform: none; font-variant: normal; font-size: .9em; }
 
@@ -307,8 +306,7 @@ body:not(.en-tap) .tap-hint { display: none; }
 .report-btn { position: static; display: block; margin: 28px auto 40px; padding: 6px 14px; border: 1px solid var(--line); border-radius: 16px;
   background: var(--paper); color: var(--muted); font: italic 14px/1.2 inherit; font-family: inherit; box-shadow: 0 1px 4px rgba(0,0,0,.08); cursor: pointer; }
 .report-btn:hover { color: var(--rubric); border-color: var(--rubric); }
-.report-btn { transition: opacity .25s, transform .25s; }
-.report-btn.rb-away { }   /* out of the way while reading/scrolling */
+.report-btn { transition: opacity .25s, transform .25s; }   /* out of the way while reading/scrolling */
 @media (max-width: 600px) { .report-btn { padding: 4px 12px; font-size: 13px; } }
 .report-dlg { max-width: 420px; width: calc(100% - 32px); border: 1px solid var(--line); padding: 22px 24px 18px; background: var(--paper); color: var(--ink); }
 .report-dlg::backdrop { background: rgba(0,0,0,.35); }
@@ -391,23 +389,22 @@ body.sheet-open { overflow: hidden; }
 
 /* Holy Week: rite and day pickers at the head of the page */
 .hw-pick { display: flex; flex-direction: column; gap: 10px; margin: 0 0 16px; }
-.hw-rite { display: inline-grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--line); align-self: flex-start; }
-.hw-rite button { background: none; border: 0; color: var(--muted); padding: 7px 16px; text-align: center; line-height: 1.2; }
+.hw-rite { grid-template-columns: 1fr 1fr; align-self: flex-start; }
+.hw-rite button { background: none; border: 0; color: var(--muted); text-align: center; line-height: 1.2; }
 .hw-rite button + button { border-left: 1px solid var(--line); }
-.hw-rite button span { display: block; font-family: var(--caps); letter-spacing: .08em; font-size: 16px; }
-.hw-rite button small { display: block; font-style: italic; font-size: 12px; }
-.hw-rite button.on { background: var(--ink); color: var(--paper); }
+.hw-rite button span { display: block; font-family: var(--caps); }
+.hw-rite button small { display: block; font-style: italic; }
 .hw-rite button[hidden] { display: none; }
 .hw-rite:has(button[hidden]) { grid-template-columns: 1fr; }
 .hw-show59 { background: none; border: 0; color: var(--muted); font-size: 12px; font-style: italic; text-decoration: underline; padding: 4px 0; align-self: flex-start; cursor: pointer; }
-.hw-days { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line); }
+.hw-days { display: flex; overflow-x: auto; scrollbar-width: none; }
 .hw-days::-webkit-scrollbar { display: none; }
 @media (max-width: 600px) { .hw-days { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); } }
-.hw-days button { flex: none; background: none; border: 0; border-bottom: 2px solid transparent; color: var(--muted); padding: 6px 10px 7px; text-align: left; line-height: 1.2; margin-bottom: -1px; }
+.hw-days button { flex: none; background: none; border-bottom: 2px solid transparent; color: var(--muted); text-align: left; line-height: 1.2; margin-bottom: -1px; }
 .hw-days button span { display: none; }
-.hw-days button small { display: block; font-family: var(--caps); letter-spacing: .08em; font-size: 15px; }
+.hw-days button small { display: block; font-family: var(--caps); }
 .hw-days button:hover { color: var(--ink); }
-.hw-days button.on { color: var(--ink); border-bottom-color: var(--rubric); }
+.hw-days button.on { border-bottom-color: var(--rubric); }
 
 /* the sheet's controls keep the cappa colours */
 .sheet .alts { display: flex; flex-direction: column; gap: 4px; }
@@ -817,23 +814,21 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .new-row { gap: 10px; align-items: center; }
 .new-tour { border: 0; background: none; color: var(--rubric); font: italic 16px var(--serif); cursor: pointer; margin-right: auto; padding: 6px 0; }
 /* the tour (js/ui.js OPTour) */
-.tour { position: fixed; inset: 0; z-index: 300; pointer-events: auto; opacity: 0; transition: opacity .3s; }
+.tour { position: fixed; inset: 0; z-index: 300; pointer-events: auto; opacity: 0; }
 .tour.on { opacity: 1; } .tour.out { opacity: 0; }
 .tour-spot { position: fixed; border-radius: 14px; box-shadow: 0 0 0 4px color-mix(in srgb, var(--rubric) 55%, transparent), 0 0 0 9999px rgba(28, 18, 8, .55);
   transition: left .5s cubic-bezier(.4,0,.2,1), top .5s cubic-bezier(.4,0,.2,1), width .5s cubic-bezier(.4,0,.2,1), height .5s cubic-bezier(.4,0,.2,1); pointer-events: none; }
-.tour-spot::after { content: ''; position: absolute; inset: -4px; border-radius: 16px; border: 2px solid var(--rubric); animation: tourPulse 1.6s ease-out infinite; }
+.tour-spot::after { content: ''; position: absolute; inset: -4px; border-radius: 16px; border: 2px solid var(--rubric); }
 @keyframes tourPulse { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(1.08); } }
 .tour-card { position: fixed; z-index: 2; background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px 12px;
-  box-shadow: 0 16px 50px rgba(20, 10, 0, .3); transition: left .45s cubic-bezier(.4,0,.2,1), top .45s cubic-bezier(.4,0,.2,1); box-sizing: border-box; }
+  box-shadow: 0 16px 50px rgba(20, 10, 0, .3); box-sizing: border-box; }
 .tour-card.mid { width: min(380px, calc(100vw - 24px)); text-align: center; }
-.tour-card.in { animation: tourIn .35s ease-out; }
 @keyframes tourIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-.tour-card.mid.in { animation: tourInMid .35s ease-out; }
 @keyframes tourInMid { from { opacity: 0; transform: translate(-50%, -46%); } to { opacity: 1; transform: translate(-50%, -50%); } }
 .tour-n { margin: 0; font: 12.5px/1 var(--caps); letter-spacing: .12em; color: var(--muted); }
 .tour-card h2 { margin: 6px 0 4px; font-family: var(--caps); font-weight: 500; letter-spacing: .06em; color: var(--rubric); font-size: 21px; }
 .tour-t { margin: 0; font-size: 16.5px; line-height: 1.4; }
-.tour-dots { display: flex; gap: 5px; margin: 12px 0 8px; }
+.tour-dots { display: flex; gap: 5px; }
 .tour-card.mid .tour-dots { justify-content: center; }
 .tour-dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--line); transition: background .3s, width .3s; }
 .tour-dots i.on { background: var(--rubric); width: 16px; border-radius: 3px; }
@@ -843,7 +838,7 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .tour-row .tour-next { background: var(--ink); color: var(--paper); padding: 7px 18px; }
 .tour-row .tour-skip { padding-left: 0; font-style: italic; }
 .tour-again { border: 0; background: none; color: var(--rubric); font: italic 15px var(--serif); text-decoration: underline; cursor: pointer; padding: 4px 2px; margin: -4px -2px; }
-@media (prefers-reduced-motion: reduce) { .tour-spot, .tour-card { transition: none; } .tour-spot::after, .tour-card.in { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .tour-spot::after, .tour-card.in { animation: none; } }
 @media print { .tour { display: none !important; } }
 /* the tour, animated (Joseph, 4 Dec 2026: "The tour should be animated nicely") */
 .tour-hero { display: none; width: 220px; height: 58px; margin: 2px auto 6px; }
@@ -855,7 +850,6 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 @keyframes tourLine { to { stroke-dashoffset: 0; } }
 @keyframes tourNote { 0% { opacity: 0; transform: translateY(-10px) scale(.6); } 100% { opacity: 1; transform: none; } }
 .tour-card.in .tour-n, .tour-card.in h2, .tour-card.in .tour-t { animation: tourText .4s ease-out both; }
-.tour-card.in h2 { animation-delay: .06s; } .tour-card.in .tour-t { animation-delay: .12s; }
 .tour-card.in { animation: none; }
 .tour-card.mid.in { animation: none; }
 @keyframes tourText { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
@@ -874,7 +868,7 @@ html[data-theme="dark"] .jump a.on, html[data-theme="dark"] .hours .sbtn.on, htm
 .tour-card.first { animation: tourCardIn .55s cubic-bezier(.22, 1, .36, 1) both; }
 @keyframes tourCardIn { from { opacity: 0; transform: translateY(16px) scale(.96); } to { opacity: 1; transform: none; } }
 .tour.out .tour-spot { transition: left .45s cubic-bezier(.55, 0, .7, .2), top .45s cubic-bezier(.55, 0, .7, .2), width .45s cubic-bezier(.55, 0, .7, .2), height .45s cubic-bezier(.55, 0, .7, .2); }
-.tour.out .tour-card { transition: opacity .3s, transform .3s; opacity: 0; transform: translateY(10px) scale(.97); }
+.tour.out .tour-card { transition: opacity .3s, transform .3s; }
 @media (prefers-reduced-motion: reduce) { .tour-spot, .tour-card { transition: none; } .tour-spot::after, .tour-spot.land::after, .tour-card.first, .tour-card.in .tour-n, .tour-card.in h2, .tour-card.in .tour-t, .tour-card.in .tour-dots { animation: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .tour-hero line, .tour-hero rect, .tour-hero .tc, .tour-card .tour-n, .tour-card h2, .tour-card .tour-t { animation: none; opacity: 1; stroke-dashoffset: 0; } }
 /* English only: the said propers in English, the Latin hidden (Joseph, 4 Dec 2026: "For the English mode the propers still
@@ -1028,10 +1022,10 @@ html.pt-in::before { content: ''; position: fixed; inset: 0; z-index: 330; backg
 .pt-curtain { position: fixed; inset: 0; z-index: 330; display: flex; align-items: center; justify-content: center;
   background: radial-gradient(ellipse at center, var(--card) 0%, var(--paper) 70%); opacity: 0; transition: opacity .26s ease; pointer-events: none; }
 .pt-curtain.on { opacity: 1; pointer-events: auto; }
-.pt-curtain.lift { opacity: 0; transition: opacity .42s ease; pointer-events: none; }
+.pt-curtain.lift { opacity: 0; pointer-events: none; }
 .pt-in { display: flex; flex-direction: column; align-items: center; gap: 14px; transform: translateY(8px) scale(.98); opacity: 0; transition: transform .35s cubic-bezier(.2,.8,.2,1), opacity .3s ease; }
 .pt-curtain.on .pt-in { transform: none; opacity: 1; }
-.pt-curtain.lift .pt-in { transform: translateY(-10px); opacity: 0; transition: transform .4s ease, opacity .3s ease; }
+.pt-curtain.lift .pt-in { transform: translateY(-10px); opacity: 0; }
 .pt-in svg { width: 30px; height: 30px; fill: var(--rubric); animation: ptCross 1.4s ease-in-out infinite; }
 .pt-name { font: 500 22px/1.15 var(--caps); letter-spacing: .1em; color: var(--ink); text-align: center; max-width: 80vw; }
 .pt-bar { position: relative; width: 120px; height: 1.5px; background: var(--line); overflow: hidden; border-radius: 1px; }
@@ -1079,3 +1073,10 @@ html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto 
 .bld-side .hws-promo-t{flex-basis:calc(100% - 64px)}
 .bld-side .hws-promo-go{width:100%;justify-content:center;min-height:38px;font-size:14px}
 @media (max-width:600px){.hws-promo{flex-wrap:wrap;gap:12px}.hws-promo-go{width:100%;justify-content:center}}
+/* versicles and responses (and the verses of the Invitatory, which the book marks ℣.) hang their sign in the margin like
+   Ant., so every line's text starts at the same edge and the Gloria Patri lines up with them (Joseph, 11 Dec 2026: "the
+   invitatory is pretty messy layout wise") */
+.o-l.vr { padding-left: 1.9em; text-indent: -1.9em; margin-bottom: 6px; }
+.o-l.vr > .r:first-child { display: inline-block; width: 1.9em; text-indent: 0; }
+.o-l.ant > .r:first-child { width: calc(1.9em / .8); }   /* (Ant. is set at .8em: its box is the same 1.9em of the line) */
+.o-sec:has(> .o-h:first-child) .o-l.vr + .o-l.ant, .o-l.ant + .o-l.vr { margin-top: 10px; }

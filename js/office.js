@@ -362,13 +362,17 @@
     if (/^<n>\d+:\d+/.test(l)) return 'o-l vs';
     if (GP.test(l)) return 'o-l vs gp';
     if (/^<r>(?:Ant\.|Aña\.)<\/r>/.test(l)) return 'o-l ant';
+    if (/^<r>[℣℟]\.<\/r>/.test(l)) return 'o-l vr';   // a versicle or response: its sign in the margin, as Ant. (11 Dec 2026)
     if (/^<r>(?:Psalmus|Canticum)\b[^<]*<\/r>$/.test(l)) return 'o-l rub pst';
     if (/^<r>[^<]*<\/r>$/.test(l)) return 'o-l rub';
     return 'o-l';
   }
   function drawLine(l) {
     if (!l.trim()) return '<div class="o-gap"></div>';
-    return '<div class="' + lineClass(l) + '">' + fmt(l) + '</div>';
+    var c = lineClass(l), h = fmt(l);
+    // the sign in the margin (Ant., ℣., ℟.) has its own width there: the space after it would push the first line in
+    if (/ (?:ant|vr)$/.test(c)) h = h.replace(/^(<span class="r[^"]*">[^<]*<\/span>) /, '$1');
+    return '<div class="' + c + '">' + h + '</div>';
   }
 
   // ---------- chant ----------
