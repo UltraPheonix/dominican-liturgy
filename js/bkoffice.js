@@ -9,9 +9,11 @@
 (function () {
   'use strict';
   var SRC = [];   // the sources of the Hours printed, for the set's page of credits
+  // och=0: the Hours in words only, without their notes (the booklet builder's Office booklet, "Text only"; 11 Dec 2026)
+  var NOCH = /[?&]och=0\b/.test(location.search);
 
   function load(rite, day, oh, book) {
-    var chant = true, names = [].concat(oh[0] || [], oh[1] || []);
+    var chant = !NOCH, names = [].concat(oh[0] || [], oh[1] || []);
     var got = {};
     // one Hour after another: the Office keeps one day in hand at a time
     var seq = names.reduce(function (p, h) {
@@ -237,7 +239,7 @@
         var w = wholeHymn(la, g, gabc['hyf:' + g.file]);
         if (w) g = {s: g.s, e: w, kind: 'hy', file: g.file, mode: g.mode, tp: g.tp, gabc: k.A.splitGabc ? k.A.splitGabc(gabc['hyf:' + g.file]).body : gabc['hyf:' + g.file].slice(gabc['hyf:' + g.file].indexOf('%%') + 2), whole: true};
       }
-      if (g && (gabc[g.file] || g.gabc)) {
+      if (g && !NOCH && (gabc[g.file] || g.gabc)) {
         var src = g.gabc || (k.A.splitGabc ? k.A.splitGabc(gabc[g.file]).body : gabc[g.file]);
         if (g.kind === 'an') src = antOnly(src, la.slice(g.s, Math.max(g.e, g.s + 1)).join(' '));
         if (window.OPChant && OPChant.prepare) src = OPChant.prepare(src, g.tp);

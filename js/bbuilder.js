@@ -44,6 +44,14 @@
   var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: 'a4', ord: 'all', bind: 'sheets', x: null, view: 'choir',
     style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full'};
   if (!P.canon) P.canon = P.style === 'disegno' ? 'plain' : 'orn';
+  // the Office booklet (Joseph, 11 Dec 2026: "an office booklet feature … options for psalms and readings in English … chant or
+  // no chant"): the Hours chosen of the day, for the choir, the people or the officiant, with or without their notes
+  var OHRS = [['Matutinum', 'Matins'], ['Laudes', 'Lauds'], ['Prima', 'Prime'], ['Tertia', 'Terce'], ['Sexta', 'Sext'], ['Nona', 'None'], ['Vespera', 'Vespers'], ['Completorium', 'Compline']];
+  var O = (function () { var o = {}; try { o = JSON.parse(localStorage.getItem('bkOffice') || '{}'); } catch (e) {} return {
+    hrs: Array.isArray(o.hrs) && o.hrs.length ? o.hrs : ['Laudes', 'Vespera', 'Completorium'],
+    rite: o.rite || (lsGet('officeRite') === '1954' ? '1954' : '1909'), book: o.book || 'choir', ch: o.ch === '0' ? '0' : '1',
+    psl: o.psl === 'en' ? 'en' : 'la', rdl: o.rdl === 'en' ? 'en' : 'la', psn: o.psn === 'all' ? 'all' : 'first'}; })();
+  function oSave() { lsSet('bkOffice', JSON.stringify(O)); }
 
   function el(tag, a, kids) {
     var n = document.createElement(tag);
@@ -77,7 +85,7 @@
       if (kv[0] === 'bind' && /^(sheets|side|side2|fold|foldbig)$/.test(v)) P.bind = v;
       if (kv[0] === 'bk') { P.books = {}; v.split('.').forEach(function (x) { if (/^(choir|priest|cong|read)$/.test(x)) P.books[x] = true; }); }
       if (kv[0] === 'x') P.x = v ? v.split('.') : [];
-      if (kv[0] === 'view' && /^(choir|priest|cong|read)$/.test(v)) P.view = v;
+      if (kv[0] === 'view' && /^(choir|priest|cong|read|office)$/.test(v)) P.view = v;
       if (kv[0] === 'hw' && /^(1939|1959)$/.test(v)) P.hw = v;
     });
   }
@@ -142,6 +150,32 @@
     return s;
   }
   function sec(h, kids, sub) { return el('section', {class: 'bld-sec'}, [el('h2', {}, [h, sub ? el('small', {text: sub}) : null])].concat(kids)); }
+  function officeSec() {
+    var chips = el('div', {class: 'bld-ohrs', role: 'group', 'aria-label': 'Hours'});
+    OHRS.forEach(function (h) {
+      chips.appendChild(el('button', {type: 'button', class: 'bld-ohr', 'aria-pressed': O.hrs.indexOf(h[0]) >= 0 ? 'true' : 'false', text: h[1], onclick: function () {
+        var i = O.hrs.indexOf(h[0]); if (i >= 0) { if (O.hrs.length > 1) O.hrs.splice(i, 1); } else O.hrs.push(h[0]);
+        O.hrs = OHRS.map(function (x) { return x[0]; }).filter(function (x) { return O.hrs.indexOf(x) >= 0; });
+        Array.prototype.forEach.call(chips.children, function (b, k) { b.setAttribute('aria-pressed', O.hrs.indexOf(OHRS[k][0]) >= 0 ? 'true' : 'false'); });
+        oChanged(); }}));
+    });
+    var row = function (label, s) { return el('div', {class: 'bld-orow'}, [el('span', {class: 'bld-olab', text: label}), s]); };
+    var pb = el('button', {type: 'button', class: 'bld-pbtn', text: 'Print / PDF', onclick: function () { printBook('office'); }});
+    var nm = el('button', {type: 'button', class: 'bld-bkname', 'data-b': 'office', title: 'Show it in the preview', onclick: function () { P.view = 'office'; refresh(true); }},
+      [el('b', {text: 'Office Booklet'}), el('span', {text: 'The Hours you choose of this day, laid out to pray from'})]);
+    ui.oPb = pb;
+    return sec('The Office', [
+      el('div', {class: 'bld-bk bld-obk'}, [el('span', {class: 't'}, [nm, el('span', {class: 'bld-fit', 'data-b': 'office'})]), pb]),
+      chips,
+      row('For', seg([['choir', 'The choir'], ['cong', 'The people'], ['priest', 'The officiant']], O.book, function (v) { O.book = v; oChanged(); }, 'For')),
+      row('Chant', seg([['1', 'With the notes'], ['0', 'Words only']], O.ch, function (v) { O.ch = v; oChanged(); }, 'Chant')),
+      row('Psalms', seg([['la', 'Latin'], ['en', 'English']], O.psl, function (v) { O.psl = v; oChanged(); }, 'Psalms')),
+      row('Psalm notes', seg([['first', 'First verse'], ['all', 'Every verse']], O.psn, function (v) { O.psn = v; oChanged(); }, 'Psalm notes')),
+      row('Lessons', seg([['la', 'Latin'], ['en', 'English']], O.rdl, function (v) { O.rdl = v; oChanged(); }, 'Lessons')),
+      row('Breviary', seg([['1909', '1909'], ['1954', '1954']], O.rite, function (v) { O.rite = v; oChanged(); }, 'Breviary'))
+    ], 'the Hours of the day, from the Breviary');
+  }
+  function oChanged() { oSave(); P.view = 'office'; refresh(true); }
   function draw() {
     box.innerHTML = '';
     var side = el('div', {class: 'bld-side'}), main = el('div', {class: 'bld-main'});
@@ -185,6 +219,7 @@
     ui.printAll = el('button', {type: 'button', class: 'bld-pall', text: 'Print all', onclick: function () { printAll(); }});
     ui.pallNote = el('p', {class: 'bld-pnote', hidden: ''});
     side.appendChild(sec('Booklets', [ui.books, ui.printAll, ui.pallNote]));
+    side.appendChild(officeSec());
     side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
     side.appendChild(sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
     side.appendChild(sec('Ordinary', [seg(ORDS, P.ord, function (v) { P.ord = v; refresh(true); }, 'Ordinary')], 'the Kyrie, Gloria, Credo, Sanctus, Agnus Dei and the Order of Mass, or the day\u2019s propers alone'));
@@ -280,12 +315,13 @@
       cb.closest('.bld-bk').querySelector('.t .bld-bkname span').textContent = low ? 'Nothing is sung at a Low Mass: choose a sung form for the chanted readings' : BOOKS.filter(function (x) { return x[0] === b; })[0][2];
     });
     var ch = chosen();
-    if (ch.indexOf(P.view) < 0) P.view = ch[0] || '';
+    if (P.view !== 'office' && ch.indexOf(P.view) < 0) P.view = ch[0] || '';
+    if (ui.oPb) ui.oPb.disabled = !st.key;
     var hadFocus = tabsEl.contains(document.activeElement);
     tabsEl.innerHTML = '';
-    ch.forEach(function (b) {
+    ch.concat(['office']).forEach(function (b) {
       var on = b === P.view;
-      tabsEl.appendChild(el('button', {type: 'button', role: 'tab', id: 'bld-tab-' + b, class: 'bld-tab', 'aria-selected': on ? 'true' : 'false', 'aria-controls': 'bld-panel', tabindex: on ? '0' : '-1', 'data-b': b, text: BOOKS.filter(function (x) { return x[0] === b; })[0][1], onclick: function () { P.view = b; refresh(true); }}));
+      tabsEl.appendChild(el('button', {type: 'button', role: 'tab', id: 'bld-tab-' + b, class: 'bld-tab', 'aria-selected': on ? 'true' : 'false', 'aria-controls': 'bld-panel', tabindex: on ? '0' : '-1', 'data-b': b, text: b === 'office' ? 'Office' : BOOKS.filter(function (x) { return x[0] === b; })[0][1], onclick: function () { P.view = b; refresh(true); }}));
     });
     var panel = document.getElementById('bld-panel');
     if (P.view) panel.setAttribute('aria-labelledby', 'bld-tab-' + P.view); else panel.removeAttribute('aria-labelledby');
@@ -296,6 +332,9 @@
   }
   function xParam() { return (P.x ? P.x : ui.X.filter(function (x) { return x.on; }).map(function (x) { return x.id; })).join(','); }
   function bookUrl(b, mode) {
+    if (b === 'office') return 'booklet.html?b=' + O.book + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') +
+      '&mass=0&office=' + O.rite + '&oh=' + O.hrs.join(',') + '|' + (O.ch === '0' ? '&och=0' : '') + (O.psl === 'en' ? '&psl=en' : '') + (O.rdl === 'en' ? '&rdl=en' : '') +
+      (O.psn === 'all' ? '&psn=all' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&bind=' + P.bind + '&style=' + P.style + '&rub=' + P.rub + '#' + massHash();
     // check: the hidden frame that only counts the pages (js/booklet.js CHECK: laid out the same, without the pictures)
     return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&ord=' + P.ord + '&bind=' + P.bind + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
   }

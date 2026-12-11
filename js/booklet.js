@@ -32,6 +32,12 @@
   // Office around the Mass (js/bkoffice.js)
   var SET = params.get('set') === '1', OFFICE = {'1909': '1909', '1954': '1954'}[params.get('office')] || null;
   var OH = (params.get('oh') || '').split('|').map(function (x) { return x.split(',').filter(Boolean); });
+  // the Office alone (Joseph, 11 Dec 2026: "an office booklet feature"): mass=0 with office= and oh= prints only the Hours
+  // chosen, with a cover of their own (the booklet builder's Office booklet)
+  var ONLYOFF = params.get('mass') === '0' && !!OFFICE;
+  var HNAME = {Matutinum: 'Matins', Laudes: 'Lauds', Prima: 'Prime', Tertia: 'Terce', Sexta: 'Sext', Nona: 'None', Vespera: 'Vespers', Completorium: 'Compline'};
+  var HLA = {Matutinum: 'Ad Matutinum', Laudes: 'Ad Laudes', Prima: 'Ad Primam', Tertia: 'Ad Tertiam', Sexta: 'Ad Sextam', Nona: 'Ad Nonam', Vespera: 'Ad Vesperas', Completorium: 'Ad Completorium'};
+  var OHALL = [].concat(OH[0] || [], OH[1] || []);
   // the text block stays 168 mm wide on both papers (the chant is laid out the same); Letter is shorter (279.4 mm)
   var G = PAPER === 'letter' ? {pageW: 215.9 * MM, pageH: 279.4 * MM, top: 19 * MM, bot: 24 * MM, side: 23.95 * MM, gap: 7 * MM}
     : {pageW: 210 * MM, pageH: 297 * MM, top: 19 * MM, bot: 24 * MM, side: 21 * MM, gap: 7 * MM};
@@ -1287,6 +1293,7 @@
   // ================================================================== covers, credits
   function cover() {
     var d = S.date, name = feastEnglish(), la = feastLatin();
+    if (ONLYOFF) return officeCover(d, name, la);
     var band = el('div', {class: 'c-band'}, [el('div', {class: 'c-date', text: dateLine(d)}), el('div', {class: 'c-feast', text: name}),
       el('div', {class: 'c-la', text: la}), el('div', {class: 'c-rank', text: rankLine()})]);
     var kids = [];
@@ -1311,6 +1318,26 @@
         el('p', {class: 'c-intro', text: introText()})];
     }
     return el('div', {class: 'b-cover'}, kids);
+  }
+  // the cover of a booklet of the Hours alone: what it is, the day, the Hours in it, the books it is from
+  function officeCover(d, name, la) {
+    var hrs = OHALL.map(function (h) { return HLA[h] || h; }).join(' · ');
+    var band = el('div', {class: 'c-band'}, [el('div', {class: 'c-date', text: dateLine(d)}), el('div', {class: 'c-feast', text: name}),
+      el('div', {class: 'c-la', text: la}), el('div', {class: 'c-rank', text: hrs})]);
+    var src = OFFICE === '1909' ? 'Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909)' : 'Breviarium and Antiphonarium S. Ordinis Prædicatorum (before 1955)';
+    var chantNote = /[?&]och=0\b/.test(location.search) ? '' : '; the chant from the Antiphonarium O.P. (1933)';
+    if (BOOK === 'cong') {
+      var hEn = OHALL.map(function (h) { return HNAME[h] || h; });
+      var list = hEn.length > 1 ? hEn.slice(0, -1).join(', ') + ' and ' + hEn[hEn.length - 1] : hEn[0] || 'the Hours';
+      return el('div', {class: 'b-cover'}, [el('div', {class: 'c-top', text: 'The Divine Office'}), el('div', {class: 'c-sub', text: 'according to the Rite of the Order of Preachers'}),
+        coverArt('cong'), band,
+        el('p', {class: 'c-intro', text: 'This booklet gives ' + list + ' of ' + name + ' in Latin' + (TRANS === 'none' ? '' : ', with an English translation') + '. Text from the ' + src + chantNote + '.'})]);
+    }
+    return el('div', {class: 'b-cover'}, [el('div', {class: 'c-top', text: BOOK === 'priest' ? 'Officium Divinum' : 'Liber Chori'}),
+      el('div', {class: 'c-sub', text: (BOOK === 'priest' ? 'Horæ Canonicæ' : 'Horæ Canonicæ in cantu') + ' juxta ritum Sacri Ordinis Prædicatorum'}),
+      coverArt(BOOK === 'priest' ? 'priest' : 'choir'), band,
+      el('div', {class: 'c-toc', id: 'toc'}),
+      el('div', {class: 'c-note', text: 'Text from the ' + src + chantNote + '.'})]);
   }
   function introText() {
     var bits = [];
@@ -1636,7 +1663,7 @@
       var kit = OFF && {U: U, el: el, heading: heading, rubric: rubric, para: para, pair: pair, section: function (s) { section(s); curCols = s === 'two' ? 2 : 1; }, gabc: gabcInline, mark: mark, J: J, BOOK: BOOK, TRANS: TRANS, A: A, tocEntry: tocEntry};
       if (OFF) OFF.before(kit);
       var m0 = SET ? U(el('div', {class: 'b-mark'})) : null;   // (where the Mass and its rites begin and end, for the set's contents)
-      if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
+      if (ONLYOFF) { /* the Hours alone: no Mass between them */ } else if (BOOK === 'choir') buildChoir(seq); else if (BOOK === 'priest') buildPriest(seq); else if (BOOK === 'read') buildRead(seq); else buildCong(seq);
       var m1 = SET ? U(el('div', {class: 'b-mark'})) : null;
       if (OFF) OFF.after(kit);
       var area = el('div', {class: 'b-measure'}), held = []; document.body.appendChild(area);
@@ -1667,7 +1694,7 @@
         area.remove();
         if (!CHECK) held.forEach(function (x) { x[0].appendChild(x[1]); });
         // footers and contents
-        var foot = ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '') + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
+        var foot = (ONLYOFF ? (BOOK === 'cong' ? 'The Divine Office · ' : 'Officium · ') : ({choir: 'Choir Book · ', priest: 'Missale · ', read: 'Lectiones · '}[BOOK] || '')) + feastEnglish() + (BOOK === 'cong' ? ' · ' + S.date.getDate() + ' ' + MONTHS[S.date.getMonth()] + ' ' + S.date.getFullYear() : '');
         pages.forEach(function (p, i) { if (!p.classList.contains('canon')) p.appendChild(el('div', {class: 'b-foot'}, [foot, el('span', {class: 'dot', text: ' • '}), String(i + 2)])); });
         if (!SET && window.OPBookOffice && OPBookOffice.refs) OPBookOffice.refs(document, function (pg) { var n = pages.indexOf(pg); return n < 0 ? 0 : n + 2; });   // the Hours' references to pages
         var toc = document.getElementById('toc');
@@ -1753,7 +1780,7 @@
   }
   function tell(o) {
     if (!EMBED || window.parent === window) return;
-    o.bk = BOOK; o.h = o.h || document.documentElement.scrollHeight; o.src = HREF;
+    o.bk = ONLYOFF ? 'office' : BOOK; o.h = o.h || document.documentElement.scrollHeight; o.src = HREF;
     try { window.parent.postMessage(Object.assign({opBooklet: true}, o), location.origin); } catch (e) {}
   }
   window.OPBookRubLa = rubLa;
