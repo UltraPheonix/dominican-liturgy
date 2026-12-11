@@ -159,11 +159,15 @@ button { cursor: pointer; }
 .o-l.vs, .o-lp.vs > .o-la { position: relative; padding-left: 1.9em; text-indent: 0; margin-bottom: 5px; }
 .o-l.vs > .r.vn:first-child, .o-lp.vs > .o-la > .r.vn:first-child { position: absolute; left: 0; top: .5em; width: 1.6em; text-align: right; font-size: .62em; line-height: 1; color: var(--muted); opacity: .8; font-family: var(--serif); letter-spacing: 0; }
 .o-lp.vs { padding-left: 0; position: static; }
-/* antiphons (Office): set apart from the psalm by a thin rule at the left, with air around them; the psalm's title quiet */
-.o-l.ant { border-left: 2px solid color-mix(in srgb, var(--rubric) 45%, transparent); padding-left: .75em; margin: 12px 0 10px; }
-.o-l.ant > .o-la > .r:first-child, .o-l.ant > .r:first-child { font-family: var(--caps); font-size: .78em; letter-spacing: .08em; margin-right: .25em; }
-.o-l.rub { margin-top: 10px; }
-.o-lines > .o-l.ant:last-child { margin-bottom: 26px; }   /* the antiphon that closes a psalm: a pause before the next */
+/* antiphons (Office), as in the printed Breviary: red "Ant." before the text, the text hanging under it;
+   the psalm's title centred; a small red cross between one psalm (with its antiphons) and the next */
+.o-l.ant, .o-lp.ant > .o-la, .o-lp.ant > .o-en { padding-left: 1.9em; text-indent: -1.9em; }
+.o-lp.ant { padding-left: 0; text-indent: 0; }
+.o-l.ant { margin: 10px 0; }
+.o-l.ant .r:first-child { display: inline-block; width: 1.9em; text-indent: 0; font-family: var(--caps); font-size: .8em; }
+.o-l.rub.pst { text-align: center; font-style: italic; margin: 2px 0 10px; }
+.o-l.ant:has(+ .o-l.pst) ~ .o-l.ant:has(+ .o-l.pst)::before,
+.o-sec:has(.o-l.pst) ~ .o-sec .o-l.ant:has(+ .o-l.pst)::before { content: '\2720'; display: block; text-align: center; color: var(--rubric); margin: 18px 0 8px; font-size: .9em; text-indent: 0; }
 .o-l.vs.gp, .o-lp.vs.gp > .o-la { color: inherit; }
 .o-lp.vs > .o-en { padding-left: 1.9em; text-indent: 0; }
 .r { color: var(--rubric); }

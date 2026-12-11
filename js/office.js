@@ -362,6 +362,7 @@
     if (/^<n>\d+:\d+/.test(l)) return 'o-l vs';
     if (GP.test(l)) return 'o-l vs gp';
     if (/^<r>(?:Ant\.|Aña\.)<\/r>/.test(l)) return 'o-l ant';
+    if (/^<r>(?:Psalmus|Canticum)\b[^<]*<\/r>$/.test(l)) return 'o-l rub pst';
     if (/^<r>[^<]*<\/r>$/.test(l)) return 'o-l rub';
     return 'o-l';
   }
