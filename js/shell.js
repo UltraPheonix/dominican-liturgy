@@ -348,7 +348,14 @@
   var selLang = pick('Language', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']], function (v) { pushBtn(segLang, v); });
   var selCal = pick('Calendar', [['', '1939'], ['1960', '1960']], function (v) { pushBtn(segCal, v); });
   var sentence = el('p', {class: 'sentence'}, ['I am ', selRole, ' at a ', selForm, ', reading ', selLang, ', by the ', selCal, ' calendar.']);
-  body.appendChild(el('section', {class: 'grp grp-sent'}, [sentence, formHint]));
+  // in the pews: the Ordinary shown or not (Joseph, 11 Dec 2026: "a show ordinary option in the pews mode … just shows
+  // propers"); off, the Order of Mass and the sung Ordinary are left out and the page has the Proper alone
+  var chkOrd = el('input', {type: 'checkbox', 'aria-label': 'Show the Ordinary'});
+  chkOrd.checked = load('pewsOrd') !== 'off';
+  chkOrd.addEventListener('change', function () { store('pewsOrd', chkOrd.checked ? '' : 'off'); redraw(); });
+  var ordRow = sw('Show the Ordinary', 'The Order of Mass and the Kyrie, Gloria, Credo, Sanctus, Agnus Dei; off: the Proper only', chkOrd);
+  ordRow.hidden = load('role') !== 'pews';
+  body.appendChild(el('section', {class: 'grp grp-sent'}, [sentence, formHint, ordRow]));
   var hiddenCtl = el('div', {hidden: ''}, [roleSeg, formSeg, segLang, segCal, calHint].filter(Boolean));
   body.appendChild(hiddenCtl);
   function syncSentence() {
@@ -407,6 +414,7 @@
     roleSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === r ? 'true' : 'false'); });
     formSeg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === f ? 'true' : 'false'); });
     formHint.textContent = HINT[r] || 'Choose who you are to see your part of the Mass.';
+    ordRow.hidden = r !== 'pews'; chkOrd.checked = load('pewsOrd') !== 'off';
     syncSentence();
     chipLabel(); refreshVals();
   }

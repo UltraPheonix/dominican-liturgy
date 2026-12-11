@@ -2196,13 +2196,16 @@
       ssel.addEventListener('change', function () { state.short = ssel.value; showMass(state.key); });
       mhead.appendChild(el('p', {class: 'o-hint hide-print'}, [el('span', {text: 'Lessons: '}), ssel]));
     }
-    if (!(HWP && window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key])) main.appendChild(el('h2', {class: 'caps-head', id: 'chants', text: state.ordo ? 'Ordo et Proprium Missae' : 'Proprium Missae'}));
-    if (ord.as) { if (state.ordo && window.ORDO && ORDO.rAs) { var asr = drawSection({la: '', en: '', lines: secLines(ORDO.rAs), k: 'rAs', strip: 1}, R); if (asr) main.appendChild(asr); } main.appendChild(drawOrdinary('as', ord.as)); }
+    // in the pews with the Ordinary turned off (Settings): the Proper alone, without the Order of Mass, the sung Ordinary
+    // and the Preface, nor the Asperges (js/shell.js, localStorage 'pewsOrd')
+    var propOnly = pewsView() && (function () { try { return localStorage.getItem('pewsOrd') === 'off'; } catch (e) { return false; } })();
+    if (!(HWP && window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key])) main.appendChild(el('h2', {class: 'caps-head', id: 'chants', text: state.ordo && !propOnly ? 'Ordo et Proprium Missae' : 'Proprium Missae'}));
+    if (ord.as && !propOnly) { if (state.ordo && window.ORDO && ORDO.rAs) { var asr = drawSection({la: '', en: '', lines: secLines(ORDO.rAs), k: 'rAs', strip: 1}, R); if (asr) main.appendChild(asr); } main.appendChild(drawOrdinary('as', ord.as)); }
     var readHead = false;
     // "Propers" shows only what the choir sings: the chants of the Proper and the Ordinary; the prayers, lessons and Preface
     // come with an Order of Mass (Joseph, 29 Nov. 2026)
     var choirOnly = !state.ordo && !(HWP && window.HW_TEXT && HW_TEXT[state.hwr] && HW_TEXT[state.hwr][state.key]);
-    massSequence(m, state.parts).filter(function (it) { return !(choirOnly && (it.t === 'oratio' || it.t === 'read' || it.t === 'pref')); }).forEach(function (it) {
+    massSequence(m, state.parts).filter(function (it) { return !(choirOnly && (it.t === 'oratio' || it.t === 'read' || it.t === 'pref')) && !(propOnly && (it.t === 'ordo' || it.t === 'ord' || it.t === 'pref' || it.t === 'frpre')); }).forEach(function (it) {
       if (it.t === 'chant') main.appendChild(drawSlot(it.p, it.i, it.c));
       else if (it.t === 'pref') { var pf = drawPreface(state.key, state.date, R); if (pf) main.appendChild(pf); }
       else if (it.t === 'ord') { if (ord[it.k]) main.appendChild(drawOrdinary(it.k, ord[it.k])); }
