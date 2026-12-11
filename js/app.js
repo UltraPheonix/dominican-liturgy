@@ -365,7 +365,10 @@
     // ("<i>T. P.</i>(::) Al(...)"), at the next one
     var k = j < 0 ? -1 : (/\w\(/.test(gabc.slice(m.index + m[0].length, j)) ? j : gabc.indexOf('(::)', j + 4));
     if (k < 0) return gabc.slice(0, m.index) + '(::)';
-    return gabc.slice(0, m.index) + '(::)' + gabc.slice(k + 4);
+    // the verse's sign written on that double bar ("allelúia.(ed) <sp>V/</sp>.(::) Et(f)", 26 Introits): kept, before the
+    // verse, which otherwise lost its ℣ outside Paschaltide
+    var vs = /<sp>V\/<\/sp>\.?\s*$/.exec(gabc.slice(m.index, k));
+    return gabc.slice(0, m.index) + '(::)' + (vs ? ' ' + vs[0].trim() : '') + gabc.slice(k + 4);
   }
   // Seasonal form of a sung proper (XIII, 1-7):
   //  - "E. T. P." / "Extra T. P.": outside Paschaltide the printed alternative ending replaces the last words and the Alleluia;
@@ -1660,6 +1663,7 @@
     [/Nativit/, 'Nativitáte', 'Nativity'], [/Pr(ae|æ)sentat/, 'Præsentatióne', 'Presentation'], [/Concept/, 'Conceptióne immaculáta', 'Immaculate Conception'],
     [/Dolor|Septem|Compassion/, 'Compassióne', 'Compassion'], [/Rosar|Cordis|Nominis|Regin|Lauret/, 'Solemnitáte', 'Solemnity'],
     [/Apparitio/, 'Conceptióne immaculáta', 'Immaculate Conception'], [/Sabbat|C79s/, 'Veneratióne', 'Veneration']];
+  var BVM_SOLEMN = [null, 'Solemnitáte', 'Solemnity'];
   // the word of the Preface of Our Lady: by the feast, or within the Octaves of the Assumption and the Immaculate Conception
   function bvmWord(key, d) {
     // 1939: in the vigils "Veneratione" (the Preface's rubric, M39 p. 133: "vel in Vigiliis et in Missis votivis, Veneratione";
@@ -1668,10 +1672,19 @@
     if (votivePA(key)) return BVM_WORD[BVM_WORD.length - 1];   // "et in Missis votivis, Veneratione" (p. 133; C3)
     var t = titleText(key) + ' ' + key, w = BVM_WORD.filter(function (x) { return x[0].test(t); })[0];
     if (w) return w;
+    // "Dicatur autem secundum denominationem festi, Et te in Conceptione immaculata, vel … Praesentatione, vel in reliquis
+    // festivitatibus B. Mariae Virginis, Solemnitate, vel in Vigiliis et in Missis votivis, Veneratione" (M39 p. 199, the
+    // Preface of Our Lady): a feast of Our Lady not named there, as Guadalupe (said from the Common), by its own name
+    var t0 = clean(D.masses[key] && D.masses[key].title || '').replace(/^[^—]*—\s*/, '');
+    if (/bvm/i.test(key) || /^(B\. ?Mari|Commemoratio B\. ?Mari|Patrocinium B\. ?Mari)/.test(t0)) return BVM_SOLEMN;
+    // the Saints' days through the octaves of the Assumption and the Immaculate Conception ("per eorum Octavas, etiam in
+    // festis Sanctorum infra eas occurrentibus"): 1939 only ("Celebrantur tantum octavae Nativitatis Domini, Paschatis et
+    // Pentecostes, exclusis omnibus aliis", Rubr. 1960 n. 57; M65 Rubricae 57 (64))
     var md = d ? (d.getMonth() + 1) * 100 + d.getDate() : 0;
-    if (md >= 816 && md <= 822) return BVM_WORD[3];
-    if (md >= 1209 && md <= 1215) return BVM_WORD[6];
-    return null;
+    if (!cal60() && md >= 816 && md <= 822) return BVM_WORD[3];
+    if (!cal60() && md >= 1209 && md <= 1215) return BVM_WORD[6];
+    // otherwise (as through the octave of the Rosary) by the feast: "in reliquis festivitatibus … Solemnitate"
+    return BVM_SOLEMN;
   }
   function prefaceText(name, key, d) {
     var p = PREFACES[name], la = p.la, en = p.tr, t = titleText(key) + ' ' + key;

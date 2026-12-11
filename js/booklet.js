@@ -1175,6 +1175,25 @@
     var en2 = EN[want] && EN[first] ? String(en || '').split(EN[first]).join(EN[want]) : en;
     return [la2, en2];
   }
+  // the Graduale's directions to the singers, which a sheet to read leaves out: the Alleluias marked "T. P." kept in
+  // Paschaltide (from Easter to the Saturday after Pentecost) and left out at other times; "Repet.", "Semel dicitur.",
+  // "Chorus:" and the choir's kneeling at the Veni Sancte Spiritus left out (the words themselves are kept)
+  function sheetRubrics(t) {
+    if (!t) return t;
+    var e = A.diffDays(S.date, A.easter(S.date.getFullYear())), tp = e >= 0 && e <= 55;
+    return String(t)
+      .replace(/\s*T\. ?P\.\s+(Allel[uú]ia(?:,\s*allel[uú]ia)*\.)/g, function (m, a) { return tp ? ' ' + a : ''; })
+      // Easter week: the Gradual's respond given by its page ("Hæc dies, pag. 197"), in full as on Easter Sunday
+      .replace(/H(æ|ae)c dies,\s*(?:pag\.|pp)\s*197\.?/g, 'Hæc dies, quam fecit Dóminus: exsultémus, et lætémur in ea.')
+      .replace(/\s*Chorus genua flectit usque ad Reple,?/g, '')
+      .replace(/(℣\.)\s*Ps\.\s*\d+\s+/g, '$1 ')   // a psalm's number written before its verse (℣. Ps. 44 Eructávit)
+      // the Stabat Mater: "Amen. Die 15 Septembris: Allelúia." (the Alleluia on the feast's day only)
+      .replace(/\s*Die 15 Septembris:\s*(Allel[uú]ia\.)/g, function (m, a) { return S.date.getMonth() === 8 && S.date.getDate() === 15 ? ' ' + a : ''; })
+      .replace(/\bRepet\.?\s+/g, '').replace(/\s*Semel dicitur\./g, '').replace(/\bChorus:\s*/g, '')
+      .replace(/\s{2,}/g, ' ').trim();
+  }
+  // the chant's source on the sheet by its book and chapter only ("Ps. 44; 5.11" → "Ps. 44", "1 Cor. 5, 7" → "1 Cor. 5")
+  function sheetRef(r) { var m = /^(.*?\D)\s*(\d+)/.exec(r || ''); return m ? m[1].replace(/[\s,;:]+$/, '') + ' ' + m[2] : (r || ''); }
   function sheetCommon(di) { return /^C\d/.test(S.key) && di && di.key === S.key && !!di.la; }
   // a weekday that takes the Sunday's Mass is a feria (its rank, js/app.js dayInfo, as js/today.js names it): say so
   function sheetTitle() {
@@ -1200,8 +1219,8 @@
         var c = it.c, id = c.id;
         var la = id ? TX['c:' + id] || '' : c.vtext || '', en = id ? chantEn(id) : c.ven || '';
         if (!la && !en) return;
-        var fw = feastWord(la, en); la = fw[0]; en = fw[1];
-        SH(NAME[it.p] || PART_EN[it.p] || it.p, id ? chantRef(id) : ''); TXT(la, en); return;
+        var fw = feastWord(la, en); la = sheetRubrics(fw[0]); en = sheetRubrics(fw[1]);
+        SH(NAME[it.p] || PART_EN[it.p] || it.p, id ? sheetRef(chantRef(id)) : ''); TXT(la, en); return;
       }
       if (it.t === 'oratio' && it.inter) { SH('Collect'); TXT(it.inter.la, it.inter.en); return; }
       if (it.t === 'oratio' && it.extra) {
