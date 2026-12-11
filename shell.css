@@ -1559,3 +1559,57 @@ html.nav-wait .top::after { content: ''; position: fixed; left: 0; right: 0; top
   background: linear-gradient(90deg, transparent, var(--rubric), transparent); background-size: 40% 100%; background-repeat: no-repeat;
   animation: navWait 1s ease-in-out infinite; }
 @keyframes navWait { from { background-position: -40% 0; } to { background-position: 140% 0; } }
+
+/* ---- the Office: a swiped Hour slides in from its side; while an Hour comes, soft lines in the shape of the text */
+@keyframes swNext { from { opacity: 0; transform: translateX(34px); } }
+@keyframes swPrev { from { opacity: 0; transform: translateX(-34px); } }
+body.pg-office #office.sw-next > * { animation: swNext .3s cubic-bezier(.2,.8,.2,1) backwards; }
+body.pg-office #office.sw-prev > * { animation: swPrev .3s cubic-bezier(.2,.8,.2,1) backwards; }
+#office { touch-action: pan-y pinch-zoom; }
+.o-skel { padding: 8px 0 0; }
+.o-skel i { display: block; height: 13px; margin: 0 0 14px; border-radius: 7px; width: 92%;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--ink) 6%, transparent) 0%, color-mix(in srgb, var(--ink) 11%, transparent) 50%, color-mix(in srgb, var(--ink) 6%, transparent) 100%);
+  background-size: 200% 100%; animation: skel 1.6s ease-in-out infinite; }
+.o-skel i:nth-child(3n) { width: 78%; } .o-skel i:nth-child(4n) { width: 86%; }
+.o-skel i.h { width: 38%; height: 16px; margin-top: 22px; background-color: color-mix(in srgb, var(--rubric) 10%, transparent); }
+.o-skel i.s { width: 55%; margin-bottom: 26px; }
+@keyframes skel { 0% { background-position: 100% 0; } 100% { background-position: -100% 0; } }
+@media (prefers-reduced-motion: reduce) { .o-skel i { animation: none; } body.pg-office #office.sw-next > *, body.pg-office #office.sw-prev > * { animation: none; } }
+/* the Mass and the Library while their text comes: soft lines in place of "Loading…" */
+#mass > p.loading, main.lib-page > p.loading, main.prose > p.loading { color: transparent; min-height: 230px; margin: 18px 0; border-radius: 6px;
+  background: repeating-linear-gradient(to bottom, color-mix(in srgb, var(--ink) 7%, transparent) 0 13px, transparent 13px 28px);
+  -webkit-mask-image: linear-gradient(90deg, #000 0 72%, transparent 96%); mask-image: linear-gradient(90deg, #000 0 72%, transparent 96%);
+  animation: skelFade 1.4s ease-in-out infinite alternate; }
+@keyframes skelFade { from { opacity: .55; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { #mass > p.loading, main.lib-page > p.loading, main.prose > p.loading { animation: none; } }
+
+/* ---- more room while reading (phones and tablets): the top bar slides away as the page is scrolled down, and comes back
+   the moment it is scrolled up; the bars pinned under it (the Hours, the parts of the Mass) follow it up (js/ui.js) */
+@media (max-width: 999px) {
+  body.shell .top { transition: top .28s cubic-bezier(.2,.8,.2,1); }
+  body.shell .jump, body.pg-office .hours { transition: top .28s cubic-bezier(.2,.8,.2,1); }
+  /* (on an iPhone the strip under the clock stays, in the bar's colour: only the bar itself slides away) */
+  html.hdr-off body.shell .top { top: calc(env(safe-area-inset-top, 0px) - var(--toph, 47px) - 1px); }
+  html.hdr-off body.shell .jump, html.hdr-off body.pg-office .hours { top: env(safe-area-inset-top, 0px); }
+}
+@media (prefers-reduced-motion: reduce) { body.shell .top, body.shell .jump, body.pg-office .hours { transition: none !important; } }
+/* night reading: a little more air between the lines of the Office and the Mass (1.5 -> 1.62) */
+html[data-theme="dark"] body.pg-office #office, html[data-theme="dark"] #mass .o-line, html[data-theme="dark"] #mass .reading { line-height: 1.62; }
+/* the sheets: Settings settles with a softer, longer ease; the search card lifts away when swiped up */
+@media (max-width: 600px) { .us-panel { transition: transform .38s cubic-bezier(.22,1,.36,1); } }
+.srch-box.srch-away { transform: translateY(-40px); opacity: 0; transition: transform .18s ease-in, opacity .18s ease-in; }
+
+/* ---- Today comes in softly: the four buttons one after another, then the Hours box; the Hour that is due now has a small
+   slowly breathing mark; "Continue" (where you left off) first in the box, the Mass row giving it room on a short screen */
+@keyframes tdIn { from { opacity: 0; transform: translateY(10px) scale(.985); } }
+body.pg-today .td-tile { animation: tdIn .5s cubic-bezier(.2,.8,.2,1) backwards; }
+body.pg-today .td-tile:nth-child(1) { animation-delay: .03s; } body.pg-today .td-tile:nth-child(2) { animation-delay: .09s; }
+body.pg-today .td-tile:nth-child(3) { animation-delay: .15s; } body.pg-today .td-tile:nth-child(4) { animation-delay: .21s; }
+body.pg-today .td-next { animation: tdIn .5s cubic-bezier(.2,.8,.2,1) .27s backwards; }
+.td-now .td-nk { position: relative; }
+.td-now .td-nk::after { content: ''; display: inline-block; width: 6px; height: 6px; margin-left: 6px; vertical-align: .18em; border-radius: 50%;
+  background: var(--rubric); animation: tdBreathe 3.2s ease-in-out infinite; }
+@keyframes tdBreathe { 0%, 100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.1); } }
+.td-cont .td-nk { color: var(--rubric); }
+@media (max-width: 600px) { .td-next.has-cont .td-mass { display: none; } }
+@media (prefers-reduced-motion: reduce) { body.pg-today .td-tile, body.pg-today .td-next { animation: none; } .td-now .td-nk::after { animation: none; opacity: .8; } }

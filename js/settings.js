@@ -143,6 +143,31 @@
       d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && panel && panel.classList.contains('on')) closePanel(); });
       panel.back = back;
       d.body.appendChild(back); d.body.appendChild(panel);
+      // on a phone the sheet follows the finger (Joseph, 11 Dec 2026): pulled down by its top, or by its list when the list is
+      // at its top, it goes with the finger; let go far enough (or quickly) and it closes, otherwise it settles back
+      (function () {
+        var y0 = 0, t0 = 0, dy = 0, on = false, live = false, body = inner;
+        panel.addEventListener('touchstart', function (e) {
+          if (!matchMedia('(max-width: 600px)').matches || e.touches.length !== 1) return;
+          var inHead = e.target.closest('.us-grip, .us-head'), inBody = body.contains(e.target) && body.scrollTop <= 0;
+          if (!(inHead || inBody) || e.target.closest('input, select, textarea, .us-x')) return;
+          y0 = e.touches[0].clientY; t0 = Date.now(); dy = 0; on = true; live = false;
+        }, {passive: true});
+        panel.addEventListener('touchmove', function (e) {
+          if (!on) return;
+          dy = e.touches[0].clientY - y0;
+          if (!live && dy < 6) { if (dy < -4) on = false; return; }
+          live = true; if (e.cancelable) e.preventDefault();
+          panel.style.transition = 'none'; panel.style.transform = 'translateY(' + Math.max(0, dy) + 'px)';
+          panel.back.style.opacity = String(Math.max(0, 1 - dy / (panel.offsetHeight * .9)));
+        }, {passive: false});
+        panel.addEventListener('touchend', function () {
+          if (!on) return; on = false; if (!live) return;
+          var v = dy / Math.max(1, Date.now() - t0);
+          panel.style.transition = ''; panel.back.style.opacity = '';
+          requestAnimationFrame(function () { panel.style.transform = ''; if (dy > 110 || v > .55) closePanel(); });
+        });
+      })();
     }
     dirty = {};
     // speed-qol G: the backdrop's style is read once while it shows, so its fade-in runs (otherwise it was shown and marked .on in

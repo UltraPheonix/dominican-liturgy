@@ -729,6 +729,51 @@
     requestAnimationFrame(check);
     setTimeout(up, 3500);   // never kept covered
   })();
+  // more room while reading (Joseph, 11 Dec 2026): on a phone or tablet the top bar slides away while the page is scrolled
+  // down and comes back as soon as it is scrolled up, or near the top; never while a sheet, the search or the tour is open
+  (function () {
+    if (!window.matchMedia) return;
+    var mq = matchMedia('(max-width: 999px)'), h = document.documentElement, last = window.scrollY, acc = 0, tick = false;
+    function busy() { return document.querySelector('.srch:not([hidden]), .us-panel:not([hidden]), .sheet.open, .tour, .pt-curtain, .date-pop:not([hidden])'); }
+    function upd() {
+      tick = false;
+      var y = window.scrollY, dy = y - last; last = y;
+      if (!mq.matches || y < 90 || busy()) { h.classList.remove('hdr-off'); acc = 0; return; }
+      acc = (acc > 0) === (dy > 0) ? acc + dy : dy;
+      if (acc > 24) h.classList.add('hdr-off'); else if (acc < -12) h.classList.remove('hdr-off');
+    }
+    window.addEventListener('scroll', function () { if (!tick) { tick = true; requestAnimationFrame(upd); } }, {passive: true});
+  })();
+  // your place (Joseph, 11 Dec 2026): in an Hour of the Office, the Mass or Holy Week, how far down the page you were is kept
+  // for half a day, and a page opened again goes back there once it is drawn (unless you have already moved). The last such
+  // place you left part-way through is offered on Today ("Continue", js/today.js).
+  (function () {
+    if (!/(office|index|holyweek)\.html$|\/$/.test(location.pathname) || /[?&](embed|print|autoprint|b)=/.test(location.search)) return;
+    if (document.body && document.body.classList.contains('pg-today')) return;
+    var day = new Date(), dk = day.getFullYear() + '-' + (day.getMonth() + 1) + '-' + day.getDate();
+    function key() { return 'place:' + location.pathname.split('/').pop() + (location.hash || '#' + dk); }
+    var saveT = 0, restored = false, t0 = Date.now();
+    function save() {
+      var y = window.scrollY, H = document.documentElement.scrollHeight - window.innerHeight;
+      if (!restored && Date.now() - t0 < 4000) return;   // (not while the page is still coming and being put back)
+      try {
+        localStorage.setItem(key(), JSON.stringify({y: Math.round(y), t: Date.now()}));
+        var pct = H > 0 ? y / H : 0, label = (document.title || '').split(' — ')[0];
+        if (pct > .04 && pct < .92 && label) localStorage.setItem('lastPlace', JSON.stringify({href: location.pathname.split('/').pop() + location.hash, label: label, pct: Math.round(pct * 100), t: Date.now()}));
+        else if (pct >= .92) { var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null'); if (lp && lp.href === location.pathname.split('/').pop() + location.hash) localStorage.removeItem('lastPlace'); }
+      } catch (e) {}
+    }
+    window.addEventListener('scroll', function () { clearTimeout(saveT); saveT = setTimeout(save, 400); }, {passive: true});
+    var p = null; try { p = JSON.parse(localStorage.getItem(key()) || 'null'); } catch (e) {}
+    if (!p || p.y < 200 || Date.now() - p.t > 12 * 3600e3) { restored = true; return; }
+    var tries = 0;
+    (function wait() {
+      if (window.scrollY > 60) { restored = true; return; }   // the reader has moved: leave them there
+      var ready = !document.querySelector('.o-skel, #mass > p.loading, .o-loading') && document.documentElement.scrollHeight >= p.y + window.innerHeight * .6;
+      if (ready) { window.scrollTo(0, p.y); restored = true; return; }
+      if (++tries < 50) setTimeout(wait, 100); else restored = true;
+    })();
+  })();
   // back to a page from the browser's cache: no curtain left down
   window.addEventListener('pageshow', function (e) { if (e.persisted) Array.prototype.forEach.call(document.querySelectorAll('.pt-curtain'), function (x) { x.remove(); }); });
   window.addEventListener('pageshow', function () { document.documentElement.classList.remove('nav-wait'); try { sessionStorage.removeItem('vt'); } catch (e) {} });
@@ -823,7 +868,7 @@
   // the phone browser's own bar follows the site's bars: cream by day, the night card colour by night
   function themeColor() {
     var m = document.querySelector('meta[name="theme-color"]');
-    if (m) m.setAttribute('content', document.documentElement.getAttribute('data-theme') === 'dark' ? '#1a1917' : '#F1EADD');
+    if (m) m.setAttribute('content', document.documentElement.getAttribute('data-theme') === 'dark' ? '#18140f' : '#F1EADD');
   }
   if (!/booklet\.html$/.test(location.pathname) || !/[?&]b=/.test(location.search)) applyTheme(theme());
   themeColor();

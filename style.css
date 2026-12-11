@@ -438,8 +438,10 @@ body.sheet-open { overflow: hidden; }
      (6.3:1); --rubric-solid is the red behind light words (a chosen button, the update banner), 5.4:1 with --on-red. The bar is
      the colour js/ui.js gives the phone's own top bar (theme-color #1a1917), so the two meet without a seam. The cappa colours
      (the date's calendar, the older controls) take the same levels instead of a pure black. */
-  html[data-theme="dark"] { --paper: #161513; --card: #1e1c19; --pop: #252320; --soft: #23201c; --shadow: none; --bar: #1a1917; --bar-ink: #e7e0d4; --bar-muted: #a9a195; --bar-line: #302d28;
-    --ink: #e7e0d4; --muted: #a9a195; --line: #3a3630; --rubric: #e27b6e; --rubric-solid: #a8433c; --on-red: #fbf4ea;
+  /* night reading (11 Dec 2026, Joseph: "a relaxing experience"): a warmer, candle-lit dark; the ink a parchment cream a
+     touch softer than before (13:1, less glare in a dark chapel), the rubrics a warm muted red (6.6:1) */
+  html[data-theme="dark"] { --paper: #14110e; --card: #1c1814; --pop: #24201b; --soft: #211d18; --shadow: none; --bar: #18140f; --bar-ink: #e6dccb; --bar-muted: #a69c8c; --bar-line: #2e2821;
+    --ink: #e6dccb; --muted: #a69c8c; --line: #383128; --rubric: #dc8770; --rubric-solid: #a3473a; --on-red: #fbf4ea;
     --cappa: var(--pop); --cappa-ink: var(--ink); --cappa-muted: var(--muted); --cappa-line: #3f3b34; color-scheme: dark; }
   html[data-theme="dark"] .chant-select { background: var(--soft); }
   html[data-theme="dark"] .report-btn { background: var(--soft); color: var(--ink); border-color: var(--line); }

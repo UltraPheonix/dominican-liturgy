@@ -145,6 +145,15 @@
     row('Now', HOURS[hr], FROM[hr], 'office.html#' + hr + '&d=' + iso(today)),
     row('Next', HOURS[hNext], FROM[hNext], 'office.html#' + hNext + '&d=' + iso(hNext === 'Matutinum' ? add(today, 1) : today)),
     row('Mass', mx.en || mx.la || 'The Mass', mWhen.toLowerCase(), hwKey && mDay === today ? 'holyweek.html#' + X.key : massHref(mDay, mx))]);
+  nx.children[0].classList.add('td-now'); nx.children[2].classList.add('td-mass');
+  // where you left off, in the last half day (js/ui.js keeps it): first, with how far through you were
+  try {
+    var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null');
+    if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) {
+      var cr = row('Continue', lp.label, lp.pct + '%', lp.href); cr.classList.add('td-cont');
+      nx.insertBefore(cr, nx.firstChild); nx.classList.add('has-cont');
+    }
+  } catch (e) {}
   // (into the place today.html keeps for it, so the page below does not move when it comes)
   var nxSlot = d.getElementById('tdNext'); nx.id = 'tdNext';
   if (nxSlot) nxSlot.parentNode.replaceChild(nx, nxSlot); else tiles.parentNode.insertBefore(nx, tiles);

@@ -260,6 +260,13 @@
   window.OPSearch = {open: open, close: close};   // js/today.js
   box.querySelector('.srch-x').addEventListener('click', close);
   dlg.addEventListener('click', function (e) { if (e.target === dlg) close(); });
+  // a quick swipe up on the search card puts it away (11 Dec 2026), as it came down from the top
+  (function () { var y0 = 0, x0 = 0, t0 = 0;
+    box.addEventListener('touchstart', function (e) { if (e.touches.length === 1) { y0 = e.touches[0].clientY; x0 = e.touches[0].clientX; t0 = Date.now(); } }, {passive: true});
+    box.addEventListener('touchend', function (e) {
+      var t = e.changedTouches[0], dy = t.clientY - y0, dx = t.clientX - x0;
+      if (dy < -70 && Math.abs(dy) > Math.abs(dx) * 2 && Date.now() - t0 < 450) { var r = box.querySelector('.srch-res, .srch-list'); if (!r || r.scrollTop <= 0) { box.classList.add('srch-away'); setTimeout(function () { box.classList.remove('srch-away'); close(); }, 180); } }
+    }, {passive: true}); })();
   d.addEventListener('keydown', function (e) {
     if ((e.metaKey || e.ctrlKey) && (e.key === 'k' || e.key === 'K')) { e.preventDefault(); dlg.hidden ? open() : close(); }
     else if (e.key === '/' && dlg.hidden && !/INPUT|TEXTAREA|SELECT/.test((d.activeElement || {}).tagName || '')) { e.preventDefault(); open(); }

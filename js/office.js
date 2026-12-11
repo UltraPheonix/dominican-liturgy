@@ -708,7 +708,8 @@
       $('#dayTitle').textContent = ''; $('#dayRank').textContent = ''; $('#dayMeta').textContent = shortDate(d);
       return;
     }
-    main.innerHTML = '<p class="o-msg">…</p>';
+    // while it comes: soft lines in the shape of the text, not "…" (11 Dec 2026)
+    main.innerHTML = '<div class="o-skel" aria-label="Loading"><i class="h"></i><i></i><i></i><i class="s"></i><i class="h"></i><i></i><i></i><i></i><i class="s"></i></div>';
     loading(true);
     Promise.all([getJSON(BASE + key.slice(0, 4) + '/' + key.slice(5) + '.json'), common ? null : getJSON(BASE + 'common.json'),
       state.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null])
@@ -743,6 +744,7 @@
           (function () { var ps = {}; toneCtx = state.chant ? makeToneCtx(day, hour) : null; return rows.map(function (row) { return drawRow(row, day, ps); }).join(''); })() +
           (state.rite === '1909' ? '<p class="o-src">Text from the Breviarium juxta ritum S. Ordinis Prædicatorum (Cormier, 1909); English from Divinum Officium where the texts agree.</p>' : (day.src === 'b24' || (day.vsrc === 'b24' && (state.hour === 'Vespera'))) ? '<p class="o-src">This ' + (day.src === 'b24' ? 'day' : 'Hour') + ' is rebuilt from the Breviarium juxta ritum S. Ordinis Prædicatorum (Theissling, Rome 1924), with the feasts added up to 1954 from the Missale O.P. 1939: each piece read on the page of that Breviary gives its page. The psalter of the feria, the Scripture lessons and the ordinary are still those of Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), until they are read too; parts not yet read are marked “in præparatione”. English is Divinum Officium’s, and the Missal’s for the prayer.</p>' : '<p class="o-src">Text from Divinum Officium, <i>Ordo Praedicatorum – 1962</i> (MIT licence), adapted to the Dominican books of 1933–1954. English is Divinum Officium’s; where a Dominican text has no English yet, the Latin stands alone.</p>');
         document.title = h[2] + ' — ' + t[0];
+        if (swipeDir) { main.classList.remove('sw-next', 'sw-prev'); void main.offsetWidth; main.classList.add(swipeDir > 0 ? 'sw-next' : 'sw-prev'); swipeDir = 0; }
         // a verse of the Bible set on two lines (Ps. 99: "Jubiláte Deo..." and "Introíte in conspéctu ejus...", both v. 2) shows
         // its number once, on its first line (11 Dec 2026)
         (function () { var pv = null; Array.prototype.forEach.call(main.querySelectorAll('.r.vn, .o-l.ant, .o-h'), function (x) {
@@ -799,6 +801,33 @@
     if (location.hash !== h) history.replaceState(null, '', h);
   }
   function go() { setHash(); draw(); window.scrollTo(0, 0); }
+  // a swipe across the text goes to the next Hour (to the left) or the one before (to the right), past Compline to the next
+  // day's Matins; the new Hour slides in from that side (Joseph, 11 Dec 2026). Not from a chant, a field or a bar that
+  // scrolls sideways, nor from the screen's edges (Safari's own back and forward), nor while text is being selected.
+  var swipeDir = 0;
+  function step(dir) {
+    var i = 0; HOURS.forEach(function (h, k) { if (h[0] === state.hour) i = k; });
+    var j = i + dir;
+    if (j >= HOURS.length) { j = 0; state.date = addDays(state.date, 1); } else if (j < 0) { j = HOURS.length - 1; state.date = addDays(state.date, -1); }
+    state.hour = HOURS[j][0]; swipeDir = dir; go();
+  }
+  function swipes(box) {
+    var x0 = 0, y0 = 0, t0 = 0, on = false;
+    box.addEventListener('touchstart', function (e) {
+      on = false; if (e.touches.length !== 1) return;
+      var t = e.touches[0];
+      if (t.clientX < 24 || t.clientX > window.innerWidth - 24) return;
+      if (e.target.closest && e.target.closest('input, select, textarea, button, .o-chant, .chant, .pl, [data-noswipe]')) return;
+      x0 = t.clientX; y0 = t.clientY; t0 = Date.now(); on = true;
+    }, {passive: true});
+    box.addEventListener('touchend', function (e) {
+      if (!on) return; on = false;
+      var t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0;
+      if (Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 2.2 || Date.now() - t0 > 650) return;
+      try { if (String(window.getSelection())) return; } catch (er) {}
+      step(dx < 0 ? 1 : -1);
+    }, {passive: true});
+  }
 
   function readHash() {
     var m = /^#(\w+)(?:&d=(\d{4}-\d\d-\d\d))?/.exec(location.hash);
@@ -809,6 +838,7 @@
   function start() {
     if (!$('#office')) return;
     readHash();
+    swipes($('#office'));
     $('#hours').addEventListener('click', function (e) {
       var b = e.target.closest('button'); if (!b) return;
       state.hour = b.getAttribute('data-h'); go();
