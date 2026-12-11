@@ -1083,3 +1083,18 @@ html.ts-xl .rb .rb-sec, html.ts-xl .pr .pr-sec { contain-intrinsic-height: auto 
 .o-l.ant > .r:first-child { width: calc(1.9em / .8); }   /* (Ant. is set at .8em: its box is the same 1.9em of the line) */
 .o-sec:has(> .o-h:first-child) .o-l.vr + .o-l.ant, .o-l.ant + .o-l.vr { margin-top: 10px; }
 .r.vn.vn-rep { visibility: hidden; }   /* the same verse number again on the verse's second line (js/office.js) */
+/* the welcome's "Where are you?" (js/ui.js): quiet, one light outlined button with a pin and a plain list under it */
+.wel-loc { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; margin: 14px 0 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px;
+  background: var(--paper); color: var(--ink); font: inherit; cursor: pointer; transition: border-color .25s, background .25s, transform .4s cubic-bezier(.3, 1.5, .5, 1); }
+.wel-loc svg { width: 20px; height: 20px; color: var(--rubric); }
+.wel-loc b { font: 500 17px/1.2 var(--serif); }
+.wel-loc:hover { border-color: color-mix(in srgb, var(--rubric) 50%, var(--line)); }
+.wel-loc:active { transform: scale(.98); }
+.wel-locmsg { min-height: 1.3em; margin: 8px 2px 0; text-align: center; font-size: 15px; font-style: italic; color: var(--muted); }
+.wel-pick { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); font: 16px/1.2 var(--serif); }
+.wel-pick:focus-visible { outline: 2px solid color-mix(in srgb, var(--rubric) 60%, transparent); outline-offset: 1px; }
+.plc-card .wel-loc { margin-top: 8px; padding: 9px 12px; }
+.plc-card .wel-loc b { font-size: 16px; }
+.plc-card .wel-locmsg { margin: 4px 0 6px; font-size: 14px; }
+.plc-card .wel-pick { padding: 8px 10px; font-size: 15px; }
+.plc-card .fb-row { margin-top: 10px; }

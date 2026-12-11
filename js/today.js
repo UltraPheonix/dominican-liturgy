@@ -49,7 +49,7 @@
   // ---- everything that hangs on the day and the hour, drawn again when they change (fresh() below)
   var drawn = '';
   function draw() {
-  now = new Date(); today = new Date(now.getFullYear(), now.getMonth(), now.getDate()); drawn = stamp(now);
+  now = (window.OPPlace ? OPPlace.now() : new Date()); today = new Date(now.getFullYear(), now.getMonth(), now.getDate()); drawn = stamp(now);
   var X = info(today);
   // what an earlier drawing put in (nothing, the first time)
   ['tdRank', 'tdCal', 'tdPills', 'tdTiles', 'tdDays'].forEach(function (id) { var e = d.getElementById(id); if (e) e.textContent = ''; });
@@ -202,7 +202,7 @@
   function stamp(n) { var h = n.getHours(); return n.getFullYear() + '-' + n.getMonth() + '-' + n.getDate() + '|' + hourNow(n) + '|' + (h < 13) + '|' + (h >= 20); }
   function fresh() {
     if (d.visibilityState === 'hidden' || d.querySelector('.tour')) return;
-    if (stamp(new Date()) !== drawn) draw();
+    if (stamp((window.OPPlace ? OPPlace.now() : new Date())) !== drawn) draw();
   }
   d.addEventListener('visibilitychange', fresh);
   window.addEventListener('pageshow', fresh);

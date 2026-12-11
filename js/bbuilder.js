@@ -43,7 +43,7 @@
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
   var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
   // the builder's own choices: kept in the address (to share) and in this browser
-  var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: 'a4', ord: 'all', bind: 'sheets', x: null, view: 'choir',
+  var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: window.OPPlace && OPPlace.letter() ? 'letter' : 'a4',   /* (Letter where you are prints on it: js/ui.js OPPlace) */ ord: 'all', bind: 'sheets', x: null, view: 'choir',
     style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', lay: {compact: 'compact', brev: 'brev'}[lsGet('bkLay')] || 'big'};
   if (!P.canon) P.canon = P.style === 'disegno' ? 'plain' : 'orn';
   // the Office booklet (Joseph, 11 Dec 2026: "an office booklet feature … options for psalms and readings in English … chant or

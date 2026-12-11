@@ -453,6 +453,57 @@
   // the tour, a few choices that set the site up for the reader: who they are, how it reads, the calendar. Each is kept under
   // the name the pages already read (role, enMode, textSize, calendar), so it is the same choice as the Mass's "I am" and
   // the site's Settings, where it can be changed again (Settings, Help: "Starting choices" opens this once more).
+  // where you are (Joseph, 11 Dec 2026): the country and time zone chosen on first opening (by the phone's location or from
+  // a list), kept on the phone. It gives the paper of the booklets (Letter in the Americas that use it, else A4), the time
+  // by which Today and the Office find the Hour that is due (the place's own, even when away from it), and later the feasts
+  // proper to the country. js/places.js has the countries and their time zones.
+  var OPPlace = window.OPPlace = {
+    get: function () { try { return JSON.parse(localStorage.getItem('place') || 'null'); } catch (e) { return null; } },
+    set: function (o) { try { localStorage.setItem('place', JSON.stringify(o)); } catch (e) {} },
+    deviceTz: function () { try { return Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) { return ''; } },
+    letter: function () { var p = this.get(); return !!(p && p.letter); },
+    // the date and time now where you are, as a Date whose own fields read that place's clock
+    now: function () {
+      var d = new Date(), p = this.get(), tz = p && p.tz;
+      if (!tz || tz === this.deviceTz()) return d;
+      try {
+        var f = {}; new Intl.DateTimeFormat('en-US', {timeZone: tz, year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric', hourCycle: 'h23'})
+          .formatToParts(d).forEach(function (x) { f[x.type] = +x.value; });
+        return new Date(f.year, f.month - 1, f.day, f.hour % 24, f.minute, f.second);
+      } catch (e) { return d; }
+    },
+    data: function (cb) {   // js/places.js, read once
+      if (window.OPPlaceData) return cb(window.OPPlaceData);
+      var sc = document.createElement('script'); sc.src = 'js/places.js'; sc.onload = function () { cb(window.OPPlaceData); }; sc.onerror = function () { cb(null); }; document.head.appendChild(sc);
+    },
+    // the phone's location asked for (on a tap only): the country is the one of the time zone the phone is now in
+    locate: function (cb) {
+      var self = this;
+      if (!navigator.geolocation) return cb(null, 'This browser can’t give your location: choose your country below.');
+      navigator.geolocation.getCurrentPosition(function (pos) {
+        self.data(function (D) {
+          var cc = D && D.tz[self.deviceTz()];
+          if (!cc) return cb(null, 'Your location was found, but not your country: choose it below.');
+          var o = self.from(D, cc, self.deviceTz(), 'gps', pos); self.set(o); cb(o);
+        });
+      }, function () { cb(null, 'Your location wasn’t shared: choose your country below.'); }, {timeout: 12000, maximumAge: 3600e3});
+    },
+    fill: function (pick, D) {   // the list of countries, the one of now (or of the phone's time zone) chosen
+      var cur = this.get(), guess = cur ? cur.cc : D.tz[this.deviceTz()] || '';
+      var top = ['US', 'GB', 'IE', 'IT', 'CA', 'AU', 'PH', 'FR', 'ES', 'DE', 'PL', 'NG'];
+      var opt = function (cc, sel) { return '<option value="' + cc + '"' + (sel && cc === guess ? ' selected' : '') + '>' + D.names[cc].replace(/&/g, '&amp;').replace(/</g, '&lt;') + '</option>'; };
+      var all = Object.keys(D.names).sort(function (x, y) { return D.names[x].localeCompare(D.names[y]); });
+      pick.innerHTML = '<option value="">Choose a country…</option><optgroup label="Often chosen">' + top.filter(function (c) { return D.names[c]; }).map(function (c) { return opt(c, true); }).join('') + '</optgroup>' +
+        '<optgroup label="All countries">' + all.map(function (c) { return opt(c, top.indexOf(c) < 0); }).join('') + '</optgroup>';
+      pick.value = guess;
+    },
+    from: function (D, cc, tz, how, pos) {   // the record kept for a country
+      var dev = this.deviceTz(), z = tz || (D.tz[dev] === cc ? dev : D.first[cc] || dev);
+      var o = {cc: cc, name: D.names[cc] || cc, tz: z, letter: D.letter.indexOf(cc) >= 0, by: how, t: Date.now()};
+      if (pos) { o.lat = Math.round(pos.coords.latitude * 100) / 100; o.lon = Math.round(pos.coords.longitude * 100) / 100; }
+      return o;
+    }
+  };
   var OPWelcome = window.OPWelcome = {
     open: function (first) {
       if (document.querySelector('.wel') || window.self !== window.top) return;
@@ -474,25 +525,32 @@
       var seg = function (cls, opts) { return '<div class="wel-seg ' + cls + '" role="radiogroup">' + opts.map(function (o) { return '<button type="button" role="radio" data-v="' + o[0] + '">' + o[1] + '</button>'; }).join('') + '</div>'; };
       var root = document.createElement('div'); root.className = 'wel hide-print'; root.setAttribute('role', 'dialog'); root.setAttribute('aria-modal', 'true'); root.setAttribute('aria-labelledby', 'welT');
       root.innerHTML = '<div class="wel-card"><div class="wel-top"><button type="button" class="wel-back" aria-label="Back"><svg width="10" height="16" viewBox="0 0 10 16" aria-hidden="true"><path d="M8 2 2 8l6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>' +
-        '<div class="wel-dots"><i></i><i></i><i></i><i></i></div><button type="button" class="wel-skip">Skip</button></div><div class="wel-view"><div class="wel-track">' +
+        '<div class="wel-dots"><i></i><i></i><i></i><i></i><i></i></div><button type="button" class="wel-skip">Skip</button></div><div class="wel-view"><div class="wel-track">' +
         // 1: welcome, and who you are
         '<section class="wel-p">' + hero + '<p class="wel-k">Welcome to</p><h2 id="welT" class="wel-h">Dominican Rite</h2>' +
-          '<p class="wel-t">The Mass, the Divine Office and the chant of the Order of Preachers, for every day of the year. Three quick choices, and the site opens the way you need it.</p>' +
+          '<p class="wel-t">The Mass, the Divine Office and the chant of the Order of Preachers, for every day of the year. Four quick choices, and the site opens the way you need it.</p>' +
           '<h3 class="wel-q">I am</h3><div class="wel-roles" role="radiogroup" aria-label="I am">' + ROLES.map(function (r) { return '<button type="button" role="radio" data-v="' + r[0] + '">' + r[3] + '<b>' + r[1] + '</b><small>' + r[2] + '</small></button>'; }).join('') + '</div>' +
           '<button type="button" class="wel-link wel-unsure">Not sure yet: choose later</button></section>' +
         // 2: how it reads
-        '<section class="wel-p"><p class="wel-k">Step 2 of 3</p><h2 class="wel-h">How should it read?</h2>' +
+        '<section class="wel-p"><p class="wel-k">Step 2 of 4</p><h2 class="wel-h">How should it read?</h2>' +
           '<h3 class="wel-q">Language</h3>' + seg('wel-lang', [['tap', 'Latin'], ['both', 'Latin and English'], ['en', 'English']]) +
           '<h3 class="wel-q">Text size</h3>' + seg('wel-size', [['', 'Normal'], ['l', 'Large'], ['xl', 'Larger']]) +
           '<div class="wel-sample" aria-live="polite"><p class="wel-la" lang="la">Dóminus vobíscum. <span class="r">℟.</span> Et cum spíritu tuo.</p><p class="wel-en">The Lord be with you. <span class="r">℟.</span> And with thy spirit.</p><p class="wel-hint">Tap the Latin to see the English</p></div>' +
           '<button type="button" class="wel-go">Continue</button></section>' +
         // 3: the calendar
-        '<section class="wel-p"><p class="wel-k">Step 3 of 3</p><h2 class="wel-h">Which calendar?</h2>' +
+        '<section class="wel-p"><p class="wel-k">Step 3 of 4</p><h2 class="wel-h">Which calendar?</h2>' +
           '<p class="wel-t">Today’s feast, the Mass and the Office all follow it.</p><div class="wel-cal" role="radiogroup" aria-label="Calendar">' +
           '<button type="button" role="radio" data-v="1960"><b>1960</b><small>The reformed calendar of 1960</small></button>' +
           '<button type="button" role="radio" data-v="1939"><b>1939</b><small>The Dominican calendar of 1939</small></button></div>' +
           '<button type="button" class="wel-go">Continue</button></section>' +
-        // 4: all set
+        // 4: where you are
+        '<section class="wel-p"><p class="wel-k">Step 4 of 4</p><h2 class="wel-h">Where are you?</h2>' +
+          '<p class="wel-t">For your booklets’ paper, the time of the Hours, and your country’s own feasts. It stays on this phone.</p>' +
+          '<button type="button" class="wel-loc">' + ico('<path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/>') + '<b>Use my location</b></button>' +
+          '<p class="wel-locmsg" aria-live="polite"></p>' +
+          '<h3 class="wel-q">Or choose your country</h3><select class="wel-pick" aria-label="Country"><option value="">Loading the countries…</option></select>' +
+          '<button type="button" class="wel-go">Continue</button></section>' +
+        // 5: all set
         '<section class="wel-p wel-end"><div class="wel-seal" aria-hidden="true"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l7 7 15-16"/></svg></div>' +
           '<h2 class="wel-h">You’re all set</h2><div class="wel-sum"></div>' +
           '<p class="wel-t">A two-minute tour shows you round, and lets you try things as you go. You can change any of these in Settings, the gear at the top of every page.</p>' +
@@ -509,12 +567,12 @@
       var show = function (n, instant) {
         p = Math.max(0, Math.min(panels.length - 1, n));
         Array.prototype.forEach.call(panels, function (x, k) { x.classList.toggle('on', k === p); x.setAttribute('aria-hidden', String(k !== p)); x.inert = k !== p; });
-        if (p === 3) summary();
+        if (p === 4) summary();
         track.style.transform = 'translateX(' + (-100 * p) + '%)';
         fit();
         Array.prototype.forEach.call(root.querySelectorAll('.wel-dots i'), function (d0, k) { d0.classList.toggle('on', k === p); d0.classList.toggle('past', k < p); });
-        root.querySelector('.wel-back').classList.toggle('on', p > 0 && p < 3);
-        root.querySelector('.wel-skip').classList.toggle('on', p < 3);
+        root.querySelector('.wel-back').classList.toggle('on', p > 0 && p < 4);
+        root.querySelector('.wel-skip').classList.toggle('on', p < 4);
         if (!instant) setTimeout(function () { card.focus({preventScroll: true}); }, 420);
       };
       // the card as tall as the panel shown, now and whenever that panel grows (larger text, the English shown)
@@ -526,7 +584,8 @@
         var ts = {'': 'Normal text', l: 'Large text', xl: 'Larger text'}[get('textSize')] || 'Normal text';
         var cal = (get('calendar') === '1939' ? '1939' : '1960') + ' calendar';
         var box = root.querySelector('.wel-sum'); box.innerHTML = '';
-        [rn ? 'I am: ' + rn : 'Part: choose later', en, ts, cal].forEach(function (t, k) { var s = document.createElement('span'); s.textContent = t; s.style.animationDelay = (250 + k * 70) + 'ms'; box.appendChild(s); });
+        var pl = OPPlace.get();
+        [rn ? 'I am: ' + rn : 'Part: choose later', en, ts, cal].concat(pl ? [pl.name] : []).forEach(function (t, k) { var s = document.createElement('span'); s.textContent = t; s.style.animationDelay = (250 + k * 70) + 'ms'; box.appendChild(s); });
       };
       var next = function (wait) { if (busy) return; busy = true; setTimeout(function () { busy = false; show(p + 1); }, wait || 0); };
       roleG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); put('role', v); mark(roleG, v);
@@ -543,10 +602,24 @@
       Array.prototype.forEach.call(root.querySelectorAll('.wel-p:not(.wel-end) .wel-go'), function (b) { b.addEventListener('click', function () {
         if (p === 1 && !get('enMode')) put('enMode', langG.querySelector('.on') ? langG.querySelector('.on').getAttribute('data-v') : 'tap');
         if (p === 2 && !get('calendar')) put('calendar', '1960');
+        if (p === 3 && !OPPlace.get() && PD && pick.value) OPPlace.set(OPPlace.from(PD, pick.value, '', 'pick'));
         next(0); }); });
       root.querySelector('.wel-back').addEventListener('click', function () { show(p - 1); });
+      // where you are: the list filled (the country of the phone's time zone chosen in it to begin with), the location asked
+      // for on a tap only, and the choice kept at once
+      var pick = root.querySelector('.wel-pick'), lmsg = root.querySelector('.wel-locmsg'), PD = null;
+      OPPlace.data(function (D) {
+        PD = D; if (!D) { pick.innerHTML = '<option value="">The list could not be loaded</option>'; return; }
+        OPPlace.fill(pick, D); var cur = OPPlace.get();
+        if (cur) lmsg.textContent = 'Now: ' + cur.name + (cur.by === 'gps' ? ', from your location' : '');
+      });
+      pick.addEventListener('change', function () { if (!PD || !pick.value) return; var o = OPPlace.from(PD, pick.value, '', 'pick'); OPPlace.set(o); lmsg.textContent = 'Now: ' + o.name; });
+      root.querySelector('.wel-loc').addEventListener('click', function () {
+        lmsg.textContent = 'Finding you…';
+        OPPlace.locate(function (o, msg) { if (!o) { lmsg.textContent = msg; return; } pick.value = o.cc; lmsg.textContent = 'Now: ' + o.name + ', from your location'; next(700); });
+      });
       var finish = function (tour) {
-        put('welDone', '1'); if (!tour) put('tourDone', '1');
+        put('welDone', '1'); put('placeAsked', '1'); if (!tour) put('tourDone', '1');
         try { sessionStorage.setItem('fbAsked', '1'); } catch (e) {}
         document.removeEventListener('keydown', key);
         root.classList.add('out');
@@ -794,8 +867,18 @@
       return;
     }
     whatsNew();   // the list of what is new, when there is a new one: the feedback card then waits for another visit
+    // "Where are you?" once for those who opened the site before the welcome asked it (Joseph, 11 Dec 2026): a small card, on
+    // a visit with nothing else showing; asked once only, answered or not (Settings, "Starting choices", has it again)
+    var placeDue = false; try { placeDue = !localStorage.getItem('place') && !localStorage.getItem('placeAsked'); } catch (e) {}
+    if (placeDue && !/[?&](embed|print|autoprint)=1/.test(location.search) && window.self === window.top) {
+      setTimeout(function () { if (!newShown && !document.querySelector('.tour, .wel, #fbCard, .new-dlg') && !tState()) placeCard(); }, 2500);
+      return;   // (no feedback card on the same visit)
+    }
     // on every visit (Joseph, 3 Dec 2026, 23:40), once: closed, it stays closed until the site is next opened
     try { if (sessionStorage.getItem('fbAsked')) return; } catch (e) { return; }
+    // ... but only on about one visit in four (Joseph, 11 Dec 2026: "only comes up maybe 25% of the time"): the roll is made
+    // once a visit, and a visit that rolled against it is left alone to its end
+    try { if (!sessionStorage.getItem('fbRoll')) sessionStorage.setItem('fbRoll', Math.random() < .25 ? 'ask' : 'no'); if (sessionStorage.getItem('fbRoll') !== 'ask') return; } catch (e) { return; }
     if (/[?&](embed|print|autoprint)=1/.test(location.search) || window.self !== window.top) return;
     setTimeout(function () {
       if (document.getElementById('fbCard') || newShown || document.querySelector('.tour, .wel') || tState()) return;
@@ -815,6 +898,25 @@
       document.body.appendChild(c);
       requestAnimationFrame(function () { c.classList.add('fb-in'); });
     }, 4000);
+  }
+  function placeCard() {
+    try { localStorage.setItem('placeAsked', '1'); } catch (e) {}
+    var c = document.createElement('aside');
+    c.id = 'plcCard'; c.className = 'fb-card plc-card hide-print'; c.setAttribute('role', 'dialog'); c.setAttribute('aria-labelledby', 'plcTitle');
+    c.innerHTML = '<button type="button" class="fb-x" aria-label="Close">×</button><h2 id="plcTitle">Where are you?</h2>' +
+      '<p>For your booklets’ paper, the time of the Hours, and your country’s own feasts. It stays on this phone.</p>' +
+      '<button type="button" class="wel-loc"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg><b>Use my location</b></button>' +
+      '<p class="wel-locmsg" aria-live="polite"></p><select class="wel-pick" aria-label="Or choose your country"><option value="">Loading the countries…</option></select>' +
+      '<div class="fb-row"><button type="button" class="fb-yes plc-ok">Done</button><button type="button" class="fb-no">Not now</button></div>';
+    var pick = c.querySelector('.wel-pick'), msg = c.querySelector('.wel-locmsg'), PD = null;
+    var done = function () { c.classList.add('fb-away'); setTimeout(function () { c.remove(); }, 260); };
+    OPPlace.data(function (D) { PD = D; if (D) OPPlace.fill(pick, D); });
+    c.querySelector('.wel-loc').addEventListener('click', function () { msg.textContent = 'Finding you…';
+      OPPlace.locate(function (o, m) { if (!o) { msg.textContent = m; return; } pick.value = o.cc; msg.textContent = 'Now: ' + o.name + ', from your location'; setTimeout(done, 1400); }); });
+    c.querySelector('.plc-ok').addEventListener('click', function () { if (PD && pick.value && !(OPPlace.get() && OPPlace.get().cc === pick.value)) OPPlace.set(OPPlace.from(PD, pick.value, '', 'pick')); done(); });
+    c.querySelector('.fb-x').addEventListener('click', done); c.querySelector('.fb-no').addEventListener('click', done);
+    document.body.appendChild(c);
+    requestAnimationFrame(function () { c.classList.add('fb-in'); });
   }
   if (document.readyState !== 'loading') feedback(); else document.addEventListener('DOMContentLoaded', feedback);
 

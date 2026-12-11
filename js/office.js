@@ -52,7 +52,7 @@
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   var WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'], MO = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   function shortDate(d) {
-    var t = new Date(); t.setHours(0, 0, 0, 0);
+    var t = (window.OPPlace ? OPPlace.now() : new Date()); t.setHours(0, 0, 0, 0);
     return WD[d.getDay()] + ' ' + d.getDate() + ' ' + MO[d.getMonth()] + ' ' + d.getFullYear() + (+d === +t ? ' · Today' : '');
   }
   function iso(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
@@ -69,7 +69,7 @@
 
   // a sensible default hour for the time of day
   function hourNow() {
-    var h = new Date().getHours();
+    var h = (window.OPPlace ? OPPlace.now() : new Date()).getHours();
     return h < 5 ? 'Matutinum' : h < 8 ? 'Laudes' : h < 9 ? 'Prima' : h < 11 ? 'Tertia' : h < 14 ? 'Sexta'
       : h < 16 ? 'Nona' : h < 20 ? 'Vespera' : 'Completorium';
   }
@@ -858,7 +858,7 @@
   function readHash() {
     var m = /^#(\w+)(?:&d=(\d{4}-\d\d-\d\d))?/.exec(location.hash);
     state.hour = m && HOURS.some(function (h) { return h[0] === m[1]; }) ? m[1] : hourNow();
-    state.date = (m && parseIso(m[2])) || new Date(new Date().setHours(0, 0, 0, 0));
+    state.date = (m && parseIso(m[2])) || new Date((window.OPPlace ? OPPlace.now() : new Date()).setHours(0, 0, 0, 0));
   }
 
   function start() {
