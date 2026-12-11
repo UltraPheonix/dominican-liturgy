@@ -149,5 +149,5 @@ TODO, in order:
 5. Small gaps: end of BVM Compline (after vol 1 pdf 1479); Circumcision lessons i-iii (scan pages missing: 1894 Breviary); Pretiosa Gospel of the day; Advent/Lent feria lessons not yet read.
 6. Check against the Ordo 1913/1916 day by day; rulings 13 and 14 (open).
 7. Joseph's new requests (10 Dec): the source line above every lesson/reading where the book prints one; English AI translations of everything, labelled "AI translation", to be replaced later by human ones.
-8. Chant for every Hour except Matins (1862 Antiphonarium decides; 1933 only where it agrees; list in tools/chant: 472 missing + ~520 to verify), then Martyrology (setting: after Lauds or at Prime; slips/hand changes per decision 3), then Matins chant last.
+8. Chant for every Hour except Matins (Joseph, 11 Dec 2026: the chants GregoBase has, from any Dominican book, may be used as they are; the rest from the 1862 Antiphonarium by the chant reader, tools/omr/chantreader.py, checked against the scan. Before: 1862 decides; 1933 only where it agrees; list in tools/chant: 472 missing + ~520 to verify), then Martyrology (setting: after Lauds or at Prime; slips/hand changes per decision 3), then Matins chant last.
 Open questions for Joseph: tools/handoff/QUESTIONS_1210.md.
