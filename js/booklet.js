@@ -47,7 +47,7 @@
   var SHEET = /^(sheet|propers)$/.test(params.get('b') || ''), SL = params.get('sl') === 'both' ? 'both' : 'en';
   var LAY = SET || SHEET ? 'compact' : ({compact: 'compact', brev: 'brev'}[params.get('lay')] || 'big');   // (the Holy Week set keeps its pages: js/hwset.js numbers them itself)
   var BIG = LAY !== 'compact', BREV = LAY === 'brev' || SHEET, CS = LAY === 'big' ? 1.24 : BREV ? .86 : 1;
-  if (document.body) document.body.classList.add(SHEET ? 'bk-sheet' : 'lay-' + LAY, BIG ? 'lay-onecol' : 'lay-twocol');
+  if (document.body) { document.body.classList.add(SHEET ? 'bk-sheet' : 'lay-' + LAY, BIG ? 'lay-onecol' : 'lay-twocol'); if (SHEET && SL === 'both') document.body.classList.add('sl-both'); }
   var HNAME = {Matutinum: 'Matins', Laudes: 'Lauds', Prima: 'Prime', Tertia: 'Terce', Sexta: 'Sext', Nona: 'None', Vespera: 'Vespers', Completorium: 'Compline'};
   var HLA = {Matutinum: 'Ad Matutinum', Laudes: 'Ad Laudes', Prima: 'Ad Primam', Tertia: 'Ad Tertiam', Sexta: 'Ad Sextam', Nona: 'Ad Nonam', Vespera: 'Ad Vesperas', Completorium: 'Ad Completorium'};
   var OHALL = [].concat(OH[0] || [], OH[1] || []);
@@ -177,7 +177,7 @@
     o = o || {};
     la = J(la); en = en || '';
     var solo = TRANS === 'none' || !en.trim(), below = TRANS === 'below';
-    var n = Math.max(1, Math.ceil((solo ? la.length * 0.55 : below ? (la.length + en.length) * 0.55 : Math.max(la.length, en.length * 0.9)) / 380));
+    var n = Math.max(1, Math.ceil((solo ? la.length * 0.55 : below ? (la.length + en.length) * 0.55 : Math.max(la.length, en.length * 0.9)) / (o.size || 380)));
     var a = splitN(la, n), b = splitN(en, n);
     // facing columns: a part whose English runs much longer or shorter than its Latin (the translation moves a clause across
     // the cut) is joined to the next part, so the shorter column is not left with a blank under it
@@ -185,7 +185,7 @@
       var join = function (t, x, y) { return x + (t.indexOf(x + '\n') >= 0 || t.indexOf(x.trim() + '\n') >= 0 ? '\n' : ' ') + y; };   // as the text had it
       var lop = function (x, y) { var l = (x || '').length, e = (y || '').length * 0.9; return Math.abs(l - e) / Math.max(l, e, 1); };
       for (var j = 0; j < a.length - 1; j++) {
-        if (lop(a[j], b[j]) > 0.25 && Math.max((a[j] + a[j + 1]).length, (b[j] + b[j + 1]).length * 0.9) <= 900) {
+        if (lop(a[j], b[j]) > (o.lop || 0.25) && Math.max((a[j] + a[j + 1]).length, (b[j] + b[j + 1]).length * 0.9) <= (o.size ? o.size * 2.4 : 900)) {
           a.splice(j, 2, join(la, a[j], a[j + 1])); b.splice(j, 2, join(en, b[j], b[j + 1])); j--;
         }
       }
@@ -1164,7 +1164,8 @@
   function buildSheet(seq) {
     curCols = 1;
     var SH = function (t, ref) { U(el('p', {class: 's-h'}, [el('b', {text: t}), ref ? el('span', {class: 's-ref', text: ref}) : '']), {keep: true}); };
-    var TXT = function (la, en) { if (SL === 'both') pair(la || '', en || ''); else paraEn(en || la || ''); };
+    // facing columns cut into few, long rows, so that a shorter Latin is not left with gaps under each of its paragraphs
+    var TXT = function (la, en) { if (SL === 'both') pair(la || '', en || '', {size: 760, lop: 0.12}); else paraEn(en || la || ''); };
     var inc = (function () { var i0 = seq.filter(function (x) { return x.t === 'chant' && x.p === 'in'; })[0]; var t = i0 && (TX['c:' + (i0.c.id || '')] || i0.c.vtext || ''); return t ? t.split(/\s+/).slice(0, 3).join(' ').replace(/[,.:;*]+$/, '') : ''; })();
     var col = A.massColor ? A.massColor(S.key, S.date) : '';
     U(el('div', {class: 's-title'}, [el('div', {class: 's-cr', 'aria-hidden': 'true', text: '✠'}), el('div', {class: 's-t1', text: 'Traditional Latin Mass · Dominican Rite'}),

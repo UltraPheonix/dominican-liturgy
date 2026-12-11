@@ -441,3 +441,5 @@ body.bk-sheet .b-foot{font-family:'EB Garamond',Garamond,serif;font-variant:smal
 body.bk-sheet .b-foot .dot{color:#a3121a}
 body.bk-sheet .b-pair p{text-align:left}
 body.bk-sheet .b-col .vr,body.bk-sheet .b-col .rr{color:#a3121a}
+body.bk-sheet.sl-both .b-col{font-size:10.1pt;line-height:1.26}
+body.bk-sheet.sl-both .s-h{margin-top:8pt}
