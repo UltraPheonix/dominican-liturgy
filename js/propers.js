@@ -27,13 +27,13 @@
   var fitH = 0, sel = d.getElementById('psMass'), massRow = d.getElementById('psMassRow'), foot = d.getElementById('psFoot'), key = '', X = null;
   function url(mode) {
     return 'booklet.html?b=sheet' + (mode === 'print' ? '&print=1' : '&embed=1') + '&sl=' + O.sl + '&tr=facing&paper=' + O.paper +
-      '&bind=' + (mode === 'print' ? O.bind : 'sheets') + '#' + key + '&d=' + iso(day) + '&ordo=sung';
+      '&bind=' + (mode === 'print' ? O.bind : 'sheets') + (O.bind === 'sheets' ? '&pg=full' : '') + '#' + key + '&d=' + iso(day) + '&ordo=sung';
   }
   function marks() {
     [].forEach.call(d.querySelectorAll('#psOpts [data-k]'), function (b) { b.setAttribute('aria-pressed', String(O[b.getAttribute('data-k')] === b.getAttribute('data-v'))); });
     foot.textContent = O.bind === 'fold'
       ? 'Folded booklet: two small pages to each side of the paper. Print on both sides, flipping on the short edge, then fold in half.'
-      : 'Single pages: one page of the sheet to each side of the paper, ' + (O.paper === 'letter' ? 'US Letter' : 'A4') + '.';
+      : 'Single pages: the sheet on whole ' + (O.paper === 'letter' ? 'Letter' : 'A4') + ' pages, printed one to a side.';
     foot.appendChild(d.createTextNode(' More choices on the ')); var a = d.createElement('a'); a.href = 'booklet.html'; a.textContent = 'Booklets'; foot.appendChild(a); foot.appendChild(d.createTextNode(' page.'));
   }
   function draw() {

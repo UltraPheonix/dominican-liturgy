@@ -46,7 +46,9 @@
   // pages to fold, in English (sl=both: the Latin beside it), in a plain sans-serif, no cover and no Ordinary
   var SHEET = /^(sheet|propers)$/.test(params.get('b') || ''), SL = params.get('sl') === 'both' ? 'both' : 'en';
   var LAY = SET || SHEET ? 'compact' : ({compact: 'compact', brev: 'brev'}[params.get('lay')] || 'big');   // (the Holy Week set keeps its pages: js/hwset.js numbers them itself)
-  var BIG = LAY !== 'compact', BREV = LAY === 'brev' || SHEET, CS = LAY === 'big' ? 1.24 : BREV ? .86 : 1;
+  // the Propers Sheet is laid out on half pages, to fold; pg=full: on whole pages of the paper, to print one to a side
+  var FULLPG = SHEET && params.get('pg') === 'full';
+  var BIG = LAY !== 'compact', BREV = LAY === 'brev' || (SHEET && !FULLPG), CS = LAY === 'big' ? 1.24 : BREV ? .86 : 1;
   if (document.body) { document.body.classList.add(SHEET ? 'bk-sheet' : 'lay-' + LAY, BIG ? 'lay-onecol' : 'lay-twocol'); if (SHEET && SL === 'both') document.body.classList.add('sl-both'); }
   var HNAME = {Matutinum: 'Matins', Laudes: 'Lauds', Prima: 'Prime', Tertia: 'Terce', Sexta: 'Sext', Nona: 'None', Vespera: 'Vespers', Completorium: 'Compline'};
   var HLA = {Matutinum: 'Ad Matutinum', Laudes: 'Ad Laudes', Prima: 'Ad Primam', Tertia: 'Ad Tertiam', Sexta: 'Ad Sextam', Nona: 'Ad Nonam', Vespera: 'Ad Vesperas', Completorium: 'Ad Completorium'};
@@ -1155,10 +1157,30 @@
   function congEn(t) { if (TRANS !== 'none' && t) paraEn(t, {cls: 'en-under'}); }
   // ---- the Propers Sheet: a box with the Mass's name, then each proper under its name in capitals with its source, in the
   // Mass's order; the readings in full; a commemoration under its own red line; the Preface by its name and text
+  // a chant that names the feast by a word with its others after it, as the Introit Gaudeámus of Our Lady (Graduale O.P.
+  // 1950, p. 566: "… de cujus Nativitáte gaudent … Glória. * Præsentatióne. * Visitatióne. * Assumptióne. In ceteris vero:
+  // * Solemnitáte."): the word of the day's feast in its place, the others left out (the sheet is read, not sung)
+  function feastWord(la, en) {
+    var m = /\s*(Gl[oó]ria Patri\.)\s+((?:[^\s.]+\.\s+)+)In ceteris vero:\s*([^\s.]+)\.\s*$/.exec(la || '');
+    if (!m) return [la, en];
+    var alts = m[2].trim().split(/\.\s+/).map(function (w) { return w.replace(/\.$/, ''); }), other = m[3];
+    var EN = {'Nativitáte': 'Nativity', 'Præsentatióne': 'Presentation', 'Visitatióne': 'Visitation', 'Assumptióne': 'Assumption', 'Solemnitáte': 'Solemnity'};
+    var base = la.slice(0, m.index), first = Object.keys(EN).filter(function (w) { return base.indexOf(w) >= 0; })[0];
+    if (!first) return [la, en];
+    var di = {}; try { di = A.dayInfo(S.date) || {}; } catch (e) {}
+    var t = [di.la, di.en, feastLatin(), feastEnglish()].join(' ');
+    var want = /Nativit/.test(t) ? 'Nativitáte' : /Pr(æ|ae|e)sentat/.test(t) ? 'Præsentatióne' : /Visitat/.test(t) ? 'Visitatióne' : /Assumpt/.test(t) ? 'Assumptióne' : other;
+    if (want !== first && alts.indexOf(want) < 0 && want !== other) return [la, en];
+    var la2 = base.split(first).join(want) + ' ' + m[1];
+    var en2 = EN[want] && EN[first] ? String(en || '').split(EN[first]).join(EN[want]) : en;
+    return [la2, en2];
+  }
+  function sheetCommon(di) { return /^C\d/.test(S.key) && di && di.key === S.key && !!di.la; }
   // a weekday that takes the Sunday's Mass is a feria (its rank, js/app.js dayInfo, as js/today.js names it): say so
   function sheetTitle() {
     var t = feastEnglish(), di = {}; try { di = A.dayInfo(S.date) || {}; } catch (e) {}
     // (or the Sunday's Mass chosen in place of the day's feast, R. 270 a)
+    if (sheetCommon(di)) return A.clean ? A.clean(di.la) : di.la;   // a feast said from a Common: its own name (as the calendar gives it)
     return S.date.getDay() !== 0 && /(^|\s)Sunday\b/.test(t) && (/^Feria|feria/.test(di.rank || '') || (di.key && di.key !== S.key)) ? 'Feria · Mass of the ' + t : t;
   }
   function buildSheet(seq) {
@@ -1170,7 +1192,7 @@
     var col = A.massColor ? A.massColor(S.key, S.date) : '';
     U(el('div', {class: 's-title'}, [el('div', {class: 's-cr', 'aria-hidden': 'true', text: '✠'}), el('div', {class: 's-t1', text: 'Traditional Latin Mass · Dominican Rite'}),
       el('div', {class: 's-t2', text: sheetTitle()}),
-      el('div', {class: 's-t3'}, ['Mass Proper · ' + dateLine(S.date) + ' · Mass ', inc ? el('i', {text: inc}) : '', col ? ' · ' + String(col).toLowerCase() : ''])]), {keep: true});
+      el('div', {class: 's-t3'}, ['Mass Proper · ' + dateLine(S.date) + ' · ' + (function () { var di = {}; try { di = A.dayInfo(S.date) || {}; } catch (e) {} return sheetCommon(di) ? feastEnglish() + ' · ' : ''; })() + 'Mass ', inc ? el('i', {text: inc}) : '', col ? ' · ' + String(col).toLowerCase() : ''])]), {keep: true});
     var NAME = {in: 'Introit', gr: 'Gradual', al: 'Alleluia', tr: 'Tract', se: 'Sequence', of: 'Offertory', co: 'Communion'};
     var ORN = {or: 'Collect', se: 'Secret', pc: 'Postcommunion', sp: 'Prayer over the people'};
     seq.forEach(function (it) {
@@ -1178,6 +1200,7 @@
         var c = it.c, id = c.id;
         var la = id ? TX['c:' + id] || '' : c.vtext || '', en = id ? chantEn(id) : c.ven || '';
         if (!la && !en) return;
+        var fw = feastWord(la, en); la = fw[0]; en = fw[1];
         SH(NAME[it.p] || PART_EN[it.p] || it.p, id ? chantRef(id) : ''); TXT(la, en); return;
       }
       if (it.t === 'oratio' && it.inter) { SH('Collect'); TXT(it.inter.la, it.inter.en); return; }
