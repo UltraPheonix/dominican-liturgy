@@ -1663,8 +1663,9 @@
     if (BREV) {   // the Breviary's own page, and its text block, from G
       var mm = function (v) { return (v / MM).toFixed(2) + 'mm'; };
       document.head.appendChild(el('style', {text: '@page{size:' + mm(G.pageW) + ' ' + mm(G.pageH) + ';margin:0}' +
-        'body .b-page{width:' + mm(G.pageW) + ';height:' + mm(G.pageH) + '}' +
-        'body .b-page .b-body{left:' + mm(G.side) + ';right:' + mm(G.side) + ';top:' + mm(G.top) + ';height:' + mm(G.bodyH) + ';gap:' + mm(G.gap) + '}'}));
+        // (above body.paper-letter's full Letter page in booklet.css: the Breviary and the Propers Sheet are half a Letter page)
+        'html body .b-page.b-page{width:' + mm(G.pageW) + ';height:' + mm(G.pageH) + '}' +
+        'html body .b-page.b-page .b-body{left:' + mm(G.side) + ';right:' + mm(G.side) + ';top:' + mm(G.top) + ';height:' + mm(G.bodyH) + ';gap:' + mm(G.gap) + '}'}));
     }
     if (!S.key) {   // the day's Mass is not on the site yet
       var r0 = document.getElementById('book'); if (r0) r0.innerHTML = '<p style="margin:3em auto;max-width:30em;text-align:center">Propers not available yet: this Mass is in the Missal, but its texts and chant are not on this site yet.</p>';
