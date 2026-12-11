@@ -807,16 +807,41 @@ LUNAW9 = ['prima', 'secúnda', 'tértia', 'quarta', 'quinta', 'sexta', 'séptima
           'tértia décima', 'quarta décima', 'quinta décima', 'sexta décima', 'décima séptima', 'décima octáva', 'décima nona', 'vicésima']
 def lunaw9(n): return LUNAW9[n - 1] if n <= 20 else ('trigésima' if n == 30 else 'vicésima ' + LUNAW9[n - 21])
 MPH9 = None
+_MEN = {'januárii': 'January', 'februárii': 'February', 'mártii': 'March', 'aprílis': 'April', 'maii': 'May', 'júnii': 'June', 'júlii': 'July',
+        'augústi': 'August', 'septémbris': 'September', 'octóbris': 'October', 'novémbris': 'November', 'decémbris': 'December'}
+_ORDEN = ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh', 'eighth', 'ninth', 'tenth', 'eleventh', 'twelfth', 'thirteenth',
+          'fourteenth', 'fifteenth', 'sixteenth', 'seventeenth', 'eighteenth', 'nineteenth', 'twentieth', 'twenty-first', 'twenty-second',
+          'twenty-third', 'twenty-fourth', 'twenty-fifth', 'twenty-sixth', 'twenty-seventh', 'twenty-eighth', 'twenty-ninth', 'thirtieth']
+def mart_date_en9(t):
+    """the English heading for the day t: '(The third day before) the Kalends/Nones/Ides of ...'"""
+    big = t.month in (3, 5, 7, 10); non, ides = (7, 15) if big else (5, 13)
+    if t.day == 1: return 'The Kalends of %s' % t.strftime('%B')
+    if t.day == non: return 'The Nones of %s' % t.strftime('%B')
+    if t.day == ides: return 'The Ides of %s' % t.strftime('%B')
+    if t.day < non: n, what, m = non - t.day + 1, 'Nones', t.strftime('%B')
+    elif t.day < ides: n, what, m = ides - t.day + 1, 'Ides', t.strftime('%B')
+    else:
+        nx = (t.replace(day=28) + datetime.timedelta(days=4)).replace(day=1); n = (nx - t).days + 1; what, m = 'Kalends', nx.strftime('%B')
+    return ('The day before the %s of %s' % (what, m)) if n == 2 else ('The %s day before the %s of %s' % (_ORDEN[n - 1], what, m))
+MARTEN9 = {}
+_pe = os.path.join(HERE, 'fix', 'mart1890_en.json')
+if os.path.exists(_pe): MARTEN9 = json.load(open(_pe, encoding='utf-8'))['days']
+def _rub9(t): return re.sub(r'\s*⟪r⟫(.*?)⟪/r⟫\s*', lambda m: '\n<n>%s</n>\n' % m.group(1).strip(), t)
 def mart9(d):
-    t = d + datetime.timedelta(days=1); e = MART9.get(t.strftime('%m-%d'))
+    t = d + datetime.timedelta(days=1); k = t.strftime('%m-%d'); e = MART9.get(k); age = _luna.age(t)
     if not e or e.get('not_ok') or not e.get('text'):
         dl = (e or {}).get('date_line')
-        return P9('<h>Martyrologium</h>\n' + ('%s : Luna %s.\n' % (dl, lunaw9(_luna.age(t))) if dl else '') + '<n>Lectio de Martyrologio (in præparatione).</n>')
+        return P9('<h>Martyrologium</h>\n' + ('%s : Luna %s.\n' % (dl, lunaw9(age)) if dl else '') + '<n>Lectio de Martyrologio (in præparatione).</n>')
     concl = MARTF9['conclusio']['text'].split('\n')
-    la = ['<h>Martyrologium</h>', '%s : Luna %s.' % (e['date_line'].rstrip(' .'), lunaw9(_luna.age(t))),
-          '<c>%s</c>%s' % (e['text'][0], e['text'][1:]), concl[0], '<r>℟.</r> ' + concl[1].lstrip('℟. ').strip(),
+    la = ['<h>Martyrologium</h>', '%s : Luna %s.' % (e['date_line'].rstrip(' .'), lunaw9(age)),
+          _rub9('<c>%s</c>%s' % (e['text'][0], e['text'][1:])), concl[0], '<r>℟.</r> ' + concl[1].lstrip('℟. ').strip(),
           '⟦f⟧<n>Martyrologium Ordinis Prædicatorum, 1890: %s.</n>' % re.sub(r'(\d)([LR])\b', r'\1 \2', e.get('pages', '')).rstrip('.')]
-    return P9('\n'.join(la))
+    en = MARTEN9.get(k)
+    if not en: return P9('\n'.join(la))
+    en_ = ['<h>Martyrology</h>', '%s : the %s day of the moon.' % (mart_date_en9(t), _ORDEN[age - 1]), _rub9('<c>%s</c>%s' % (en[0], en[1:])),
+           'And elsewhere, many other holy Martyrs and Confessors, and holy Virgins.', '<r>℟.</r> Thanks be to God.',
+           '⟦f⟧<n>English: an AI translation (Claude, 2026), not yet checked by a person.</n>']
+    return put('\n'.join(la), '\n'.join(en_))
 CONST9 = json.load(open(os.path.join(HERE, 'fix', 'constitutions1890.json'), encoding='utf-8'))['portions']
 CONSTPH9 = None
 def const9(i):
