@@ -400,3 +400,21 @@ body.lay-big .b-foot{font-size:9.5pt;bottom:10mm}
   font-variant:small-caps;letter-spacing:.1em;font-size:10.5pt;color:#9c1b26;white-space:nowrap;overflow:hidden}
 .b-rh span:first-child{overflow:hidden;text-overflow:ellipsis}
 .b-rh .n{color:var(--deep);letter-spacing:.04em;font-variant:normal}
+/* ---- the Breviary layout (body.lay-brev; js/booklet.js BREV): A5 pages (half-Letter on Letter, js sets the size), one
+   column, the type of a pocket breviary, rubrics and headings in red, a red double rule under the running head */
+body.lay-brev .b-col{font-size:10.5pt;line-height:1.36}
+body.lay-brev .b-title{font-size:12pt;letter-spacing:.14em;color:#9c1b26}
+body.lay-brev .b-sub{font-size:9pt}
+body.lay-brev .b-head{padding-top:9pt;padding-bottom:2pt}
+body.lay-brev .b-head .b-dia{display:none}
+body.lay-brev .b-rub{font-size:9pt;color:#9c1b26;padding:2pt 0}
+body.lay-brev .b-hl{font-size:9.5pt;color:#9c1b26;padding-top:5pt}
+body.lay-brev .b-post{font-size:9pt}
+body.lay-brev .b-p.b-otr{font-size:9pt;margin-bottom:3pt}
+body.lay-brev .b-oref{font-size:9.5pt}
+body.lay-brev .b-pair{grid-template-columns:1fr}
+body.lay-brev .b-pair .en{padding-top:1pt;color:#3a3a3a;font-size:.92em}
+body.lay-brev .b-foot{font-size:7.5pt;bottom:6mm}
+body.lay-brev .b-rh{top:8mm;font-size:8.5pt;padding-bottom:1.2mm;border-bottom:1.8pt double #9c1b26;color:#9c1b26}
+body.lay-brev .b-cover{zoom:.705}
+body.lay-brev .b-p.cn{font-size:11.5pt}

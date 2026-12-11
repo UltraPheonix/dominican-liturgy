@@ -38,13 +38,18 @@
   // the layout (Joseph, 11 Dec 2026, of four drawn: "Choir book"): big notes and big type in one column, for singing from a
   // stall or a lectern, the Hour or part named at the head of each page with its number; lay=compact keeps the smaller
   // two-column pages of before (fewer pages)
-  var BIG = params.get('lay') !== 'compact' && !SET, CS = BIG ? 1.24 : 1;   // (the Holy Week set keeps its pages: js/hwset.js numbers them itself)
-  if (document.body) document.body.classList.add(BIG ? 'lay-big' : 'lay-compact');
+  // lay=brev, the Breviary (Joseph, 11 Dec 2026: "Add the option for both"): a pocket book of A5 pages (half-Letter on Letter),
+  // one column, red rules and running heads, the size of a real breviary
+  var LAY = SET ? 'compact' : ({compact: 'compact', brev: 'brev'}[params.get('lay')] || 'big');   // (the Holy Week set keeps its pages: js/hwset.js numbers them itself)
+  var BIG = LAY !== 'compact', BREV = LAY === 'brev', CS = LAY === 'big' ? 1.24 : BREV ? .86 : 1;
+  if (document.body) document.body.classList.add('lay-' + LAY, BIG ? 'lay-onecol' : 'lay-twocol');
   var HNAME = {Matutinum: 'Matins', Laudes: 'Lauds', Prima: 'Prime', Tertia: 'Terce', Sexta: 'Sext', Nona: 'None', Vespera: 'Vespers', Completorium: 'Compline'};
   var HLA = {Matutinum: 'Ad Matutinum', Laudes: 'Ad Laudes', Prima: 'Ad Primam', Tertia: 'Ad Tertiam', Sexta: 'Ad Sextam', Nona: 'Ad Nonam', Vespera: 'Ad Vesperas', Completorium: 'Ad Completorium'};
   var OHALL = [].concat(OH[0] || [], OH[1] || []);
   // the text block stays 168 mm wide on both papers (the chant is laid out the same); Letter is shorter (279.4 mm)
-  var G = PAPER === 'letter' ? {pageW: 215.9 * MM, pageH: 279.4 * MM, top: 19 * MM, bot: 24 * MM, side: 23.95 * MM, gap: 7 * MM}
+  var G = BREV ? (PAPER === 'letter' ? {pageW: 139.7 * MM, pageH: 215.9 * MM, top: 17 * MM, bot: 15 * MM, side: 13 * MM, gap: 5 * MM}
+      : {pageW: 148 * MM, pageH: 210 * MM, top: 17 * MM, bot: 15 * MM, side: 14 * MM, gap: 5 * MM})
+    : PAPER === 'letter' ? {pageW: 215.9 * MM, pageH: 279.4 * MM, top: 19 * MM, bot: 24 * MM, side: 23.95 * MM, gap: 7 * MM}
     : {pageW: 210 * MM, pageH: 297 * MM, top: 19 * MM, bot: 24 * MM, side: 21 * MM, gap: 7 * MM};
   G.bodyW = G.pageW - 2 * G.side; G.bodyH = G.pageH - G.top - G.bot; G.colW = (G.bodyW - G.gap) / 2;
   var CANON = PAPER === 'letter' ? {w: 112 * MM, h: 186 * MM} : {w: 120 * MM, h: 201 * MM};
@@ -88,7 +93,7 @@
     var end = parts[parts.length - 1].trim();
     return parts[0].trim() + (/:$/.test(end) ? ' … ' + end : ' …');
   }
-  var CANON_ORN = (function () { var v = params.get('canon'); if (!v) try { v = localStorage.getItem('bkCanon'); } catch (e) {} return v === 'orn' ? true : v === 'plain' ? false : STYLE !== 'disegno'; })();
+  var CANON_ORN = BREV ? false : (function () { var v = params.get('canon'); if (!v) try { v = localStorage.getItem('bkCanon'); } catch (e) {} return v === 'orn' ? true : v === 'plain' ? false : STYLE !== 'disegno'; })();
   // the plain Canon is laid in the priest's two columns like the rest of his book (Joseph, 3 Dec 2026: "the canon can have
   // two columbs when non ordimented"); the illuminated one keeps its single column inside the border
   if (!CANON_ORN) CANON = {w: G.colW, h: G.bodyH, cols: 2};
@@ -1602,6 +1607,12 @@
       document.body.classList.add('paper-letter');
       document.head.appendChild(el('style', {text: '@page{size:letter;margin:0}'}));
     }
+    if (BREV) {   // the Breviary's own page, and its text block, from G
+      var mm = function (v) { return (v / MM).toFixed(2) + 'mm'; };
+      document.head.appendChild(el('style', {text: '@page{size:' + mm(G.pageW) + ' ' + mm(G.pageH) + ';margin:0}' +
+        'body.lay-brev .b-page{width:' + mm(G.pageW) + ';height:' + mm(G.pageH) + '}' +
+        'body.lay-brev .b-page .b-body{left:' + mm(G.side) + ';right:' + mm(G.side) + ';top:' + mm(G.top) + ';height:' + mm(G.bodyH) + ';gap:' + mm(G.gap) + '}'}));
+    }
     if (!S.key) {   // the day's Mass is not on the site yet
       var r0 = document.getElementById('book'); if (r0) r0.innerHTML = '<p style="margin:3em auto;max-width:30em;text-align:center">Propers not available yet: this Mass is in the Missal, but its texts and chant are not on this site yet.</p>';
       tell({ready: true, pages: 0, none: true});
@@ -1776,7 +1787,7 @@
     while (pgs.length % 4) { var bl = el('div', {class: 'b-page blank'}); root.appendChild(bl); pgs.push(bl); }
     var N = pgs.length, LET = PAPER === 'letter', big = BIND === 'foldbig';
     var sheetW = big ? (LET ? 431.8 : 420) : (LET ? 279.4 : 297), sheetH = big ? (LET ? 279.4 : 297) : (LET ? 215.9 : 210);
-    var pw = LET ? 215.9 : 210, ph = LET ? 279.4 : 297, slotW = sheetW / 2, sc = Math.min(slotW / pw, sheetH / ph);
+    var pw = G.pageW / MM, ph = G.pageH / MM, slotW = sheetW / 2, sc = Math.min(slotW / pw, sheetH / ph);
     document.head.appendChild(el('style', {text: '@page{size:' + sheetW + 'mm ' + sheetH + 'mm;margin:0}'}));
     var sides = [];
     for (var i = 0; i < N / 4; i++) { sides.push([N - 1 - 2 * i, 2 * i]); sides.push([2 * i + 1, N - 2 - 2 * i]); }

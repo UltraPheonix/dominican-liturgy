@@ -31,7 +31,7 @@
   // setting for the booklets too especially for the priest so that he can have either basic or full")
   var RUBS = [['basic', 'Basic'], ['full', 'Full']];
   // the layout of the pages (Joseph, 11 Dec 2026, chose "Choir book" of four drawn): big notes and type, or the compact pages of before
-  var LAYS = [['big', 'Choir book'], ['compact', 'Compact']];
+  var LAYS = [['big', 'Choir book'], ['brev', 'Breviary'], ['compact', 'Compact']];
   function lsGet(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
   function lsSet(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   // Holy Week: the rite of the booklets, offered when the Holy Week page's rite is the 1959 one (localStorage hwRite, or
@@ -44,7 +44,7 @@
   var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
   // the builder's own choices: kept in the address (to share) and in this browser
   var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false}, tr: 'facing', paper: 'a4', ord: 'all', bind: 'sheets', x: null, view: 'choir',
-    style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', lay: lsGet('bkLay') === 'compact' ? 'compact' : 'big'};
+    style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', lay: {compact: 'compact', brev: 'brev'}[lsGet('bkLay')] || 'big'};
   if (!P.canon) P.canon = P.style === 'disegno' ? 'plain' : 'orn';
   // the Office booklet (Joseph, 11 Dec 2026: "an office booklet feature … options for psalms and readings in English … chant or
   // no chant"): the Hours chosen of the day, for the choir, the people or the officiant, with or without their notes
@@ -223,7 +223,7 @@
     side.appendChild(sec('Booklets', [ui.books, ui.printAll, ui.pallNote]));
     side.appendChild(officeSec());
     side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
-    side.appendChild(sec('Layout', [seg(LAYS, P.lay, function (v) { P.lay = v; lsSet('bkLay', v); refresh(true); }, 'Layout')], 'big notes and type in one column, or smaller pages in two columns (fewer pages)'));
+    side.appendChild(sec('Layout', [seg(LAYS, P.lay, function (v) { P.lay = v; lsSet('bkLay', v); refresh(true); }, 'Layout')], 'big notes and type on A4; a pocket breviary on A5; or the compact two-column pages'));
     side.appendChild(sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
     side.appendChild(sec('Ordinary', [seg(ORDS, P.ord, function (v) { P.ord = v; refresh(true); }, 'Ordinary')], 'the Kyrie, Gloria, Credo, Sanctus, Agnus Dei and the Order of Mass, or the day\u2019s propers alone'));
     ui.bindNote = el('p', {class: 'bld-note', text: BIND_NOTE[P.bind]});
@@ -337,9 +337,9 @@
   function bookUrl(b, mode) {
     if (b === 'office') return 'booklet.html?b=' + O.book + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') +
       '&mass=0&office=' + O.rite + '&oh=' + O.hrs.join(',') + '|' + (O.ch === '0' ? '&och=0' : '') + (O.psl === 'en' ? '&psl=en' : '') + (O.rdl === 'en' ? '&rdl=en' : '') +
-      (O.psn === 'all' ? '&psn=all' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&bind=' + P.bind + '&style=' + P.style + '&rub=' + P.rub + (P.lay === 'compact' ? '&lay=compact' : '') + '#' + massHash();
+      (O.psn === 'all' ? '&psn=all' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&bind=' + P.bind + '&style=' + P.style + '&rub=' + P.rub + (P.lay !== 'big' ? '&lay=' + P.lay : '') + '#' + massHash();
     // check: the hidden frame that only counts the pages (js/booklet.js CHECK: laid out the same, without the pictures)
-    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&ord=' + P.ord + '&bind=' + P.bind + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + (P.lay === 'compact' ? '&lay=compact' : '') + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
+    return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&ord=' + P.ord + '&bind=' + P.bind + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + (P.lay !== 'big' ? '&lay=' + P.lay : '') + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
   }
   var shown = '', ready = false, timer = null, pvDone = true, shownAt = 0, stallT = null;
   // the preview first, then the other booklets one at a time in the hidden frame (speed-qol I, 5 Dec 2026: Joseph, "make
