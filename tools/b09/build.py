@@ -1304,6 +1304,13 @@ PROP = {}
 try:
     for _k, _v in json.load(open(os.path.join(HERE, 'propers1909.json'), encoding='utf-8')).items(): PROP[_k.split('|', 1)[1]] = _v
 except FileNotFoundError: pass
+# the dots reading of the Sanctorale (Joseph's laptop, 12 Dec 2026; tools/b09/mkdots.py, proper.py with B09_OCRDIR): Joseph chose
+# "Live now, marked": where a feast has no entry read by eye, its own pieces are taken from this reading when every word is known
+# (machine_ok), and the Office says that it is a machine reading not yet checked by eye (o['machine'])
+DOTS = {}
+for _f in sorted(glob.glob(os.path.join(HERE, 'propers1909_dots*.json'))):
+    for _k, _v in json.load(open(_f, encoding='utf-8')).items():
+        if _v: DOTS[_k.split('|', 1)[1]] = _v
 PFIX = {}
 try: PFIX = json.load(open(os.path.join(HERE, 'propers_fix.json'), encoding='utf-8'))
 except FileNotFoundError: pass
@@ -1325,12 +1332,12 @@ def with_proper(F, o, title):
     fix/*.json; EYEPASS.md): explicit pieces, and the machine reading (propers1909.json) when its entry says 'ok' (after 'sub').
     An unverified machine reading is never shown: its lessons only mark that the feast prints lessons of its own (so that the
     Common's are not put in their place) when the feast has no verified entry yet."""
-    M0 = PROP.get(title) or {}; X = PFIX.get(title) or {}
+    M0 = PROP.get(title) or {}; X = PFIX.get(title) or {}; MD = DOTS.get(title) or {}
     # an entry that only gives the prayer (fix/h00.json) says nothing about the feast's lessons: treat it as no entry here
     X = {k: v for k, v in X.items() if k not in ('pages', 'note', 'oratio', 'at')}
     # the old machine reading of the Sanctorale (offices1909.json: magn, bened, laudes, invit …) was never verified: only its title is kept
     o = {k: v for k, v in (o or {}).items() if k in ('title', 'rank')}
-    if not M0 and not X: return F, o
+    if not M0 and not X and not MD: return F, o
     P = {}
     if X.get('ok'):
         def sb(v):
@@ -1346,6 +1353,16 @@ def with_proper(F, o, title):
             if isinstance(P.get(sec), dict): P[sec] = {k: v for k, v in P[sec].items() if '%s.%s' % (sec, k) not in no}
         for x in P['lessons']:
             if x.get('resp') and ('resp %s' % x.get('n')) in no: x.pop('resp')
+    mach = []
+    if MD and not X.get('ok'):   # the machine reading where nothing was read by eye: each piece only when all its words are known
+        for sec in ('v1', 'mat', 'laud', 'v2'):
+            for k, v in (MD.get(sec) or {}).items():
+                if isinstance(v, (str, list)) and v and machine_ok(v) and '%s.%s' % (sec, k) not in X and not (P.get(sec) or {}).get(k):
+                    P.setdefault(sec, {}); P[sec] = dict(P[sec], **{k: v}); mach.append('%s.%s' % (sec, k))
+        if not P.get('lessons') and MD.get('lessons'):
+            P['lessons'] = [dict(x, src='machine') for x in MD['lessons']]
+            for x in P['lessons']:
+                if x.get('resp') and not machine_ok([v for v in x['resp'].values() if isinstance(v, str)] + [v for v in x['resp'].get('v', []) if isinstance(v, str)]): x.pop('resp')
     F = dict(F)
     def get(sec, k):
         if '%s.%s' % (sec, k) in X: return X['%s.%s' % (sec, k)]
@@ -1392,12 +1409,15 @@ def with_proper(F, o, title):
             return x
         ls = [x for x in ls if str(x.get('n')) not in X['lessons']] + [les(n, t) for n, t in X['lessons'].items() if str(n).isdigit() and isinstance(t, str)]
     XL = {k: v for k, v in X.items() if k in ('lessons', 'ok', 'resp', 'not_ok', 'sub') or k.startswith(('gospel', 'homily'))}   # antiphons/versicles alone say nothing about the lessons
-    if not XL and M0.get('lessons'):   # not yet read by eye: the feast's own lessons are marked 'in preparation', never shown unverified
+    if not XL and MD.get('lessons'):   # not yet read by eye: the dots reading, marked (Joseph, 12 Dec 2026: "Live now, marked")
+        ls = [dict(x, src='machine') for x in MD['lessons']]; mach.append('lessons')
+    elif not XL and M0.get('lessons'):   # not yet read by eye: the feast's own lessons are marked 'in preparation', never shown unverified
         ls = [dict(x, src='doubtful') for x in M0['lessons']]
     if ls:
         o = dict(o or {}); o['lessons'] = sorted(ls, key=lambda x: x.get('n') or 0)
     elif XL:
         o = dict(o or {}); o.pop('lessons', None)
+    if mach: o = dict(o or {}); o['machine'] = mach
     return F, o
 def feast_day(d):
     """the winning feast of a day with a Common to render it: dict(fe, cn, F, o, rk) or None"""
@@ -4100,6 +4120,10 @@ def main():
             H['Laudes'] = flauds9(d, fs, E9, comm_eye9(hi_, 'Laudes') + (sunmem9(d, 'laud') if w == 0 else []) + feriamem9(d, 'laud') + comm_eye9(lo_, 'Laudes'))
             for h in ('Prima', 'Tertia', 'Sexta', 'Nona'): H[h] = flittle9(d, fs, E9, h)
             H['Completorium'] = compline(d, fs, w) if not (PFIX.get(re.sub(r'\s*\(translatum\)', '', fe['title'])) or {}).get('hymn_dox') else compl9(d, fs, w, {}, inpace=w in (0, 6) and fs != 'pass', dox=dox9(d))
+            if (o or {}).get('machine'):   # (Joseph, 12 Dec 2026: "Live now, marked")
+                mn = note_row('Partes própriæ hujus Officii ex lectióne machinæ sumptæ sunt, nondum cum libro collátæ.',
+                              'The proper parts of this Office are a machine reading of the 1909 Breviary, not yet checked against the book.')
+                for h in H: H[h].insert(0, mn)
             t = '%s ~ %s' % (fe['title'], fe['rank']); rank = None
         elif cal and not prop:
             w_ = (d.weekday() + 1) % 7

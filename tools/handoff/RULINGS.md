@@ -257,3 +257,6 @@
 15. St Zedislava: add her to the 1909 calendar with the date and rank the book gives.
 16. Mass, Thursday votive of Christ the Priest, Preface (Ordo: Cross; no Missal rubric found yet): keep looking; find the votive Mass page in the Missal.
 17. Mass, Pent23 Epistle "* Itaque fratres" (M39 p. 303): find what the asterisk means in the Missal and decide by it.
+18. (12 Dec 2026, on the laptop's readings) "Live now, marked": machine-checked texts (the dots reading, each piece only when every
+    word is known, compared with the Mac's Vision reading and the eye-checked texts) go live in the 1909 Office with a note that
+    they are a machine reading not yet checked against the book; the eye check follows afterwards.
