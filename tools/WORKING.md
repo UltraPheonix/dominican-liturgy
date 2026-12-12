@@ -32,8 +32,12 @@ Claude's own credits are kept low. Joseph says when to pause and when to start a
   so any new reading script must be named overnight*.py or omr_<letters>.py (no digits) or the guard will not see it.
   The charger cannot keep up with the load.
 - **Pause** (Joseph's word): `kill -STOP` the reading PIDs and battery_guard. **Resume**: `kill -CONT` the same.
-- **Monitor**: monitor_web.py at http://localhost:8765 (phone: http://<laptop Wi-Fi address>:8765; it was 192.168.11.100),
-  read-only; Desktop "Reading Monitor.command" opens it. curl to it from desktop-commander needs `--noproxy '*'`.
+- **Control centre** (13 Dec): monitor_web.py + control_centre.html at http://localhost:8765 (phone: http://<laptop Wi-Fi
+  address>:8765; it was 192.168.11.100). Overview with estimates, queue (read next, up/down, hold), pages (text and image),
+  logs, battery settings, start, second readings. Every action needs the PIN in control_pin.txt. Settings in control.json
+  (overnight.py re-reads the queue before every page; battery_guard.sh reads low/high every minute); Joseph's own pause in
+  control_state.txt ("paused" = the guard never resumes). Desktop "Reading Monitor.command" opens it. curl to it from
+  desktop-commander needs `--noproxy '*'`. The charger is 100 W and still cannot keep up with the reading.
 - **Do not**: install packages on the laptop by any route (pip was refused); delete files there (no delete permission:
   move instead); `pkill -f` a pattern that also matches the command running it.
 
