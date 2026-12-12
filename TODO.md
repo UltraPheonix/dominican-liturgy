@@ -73,10 +73,63 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Reuse checked text: every checked line confirms the same text wherever it recurs; a dictionary of confirmed word forms.
 - [ ] The laptop re-reads only the doubtful lines at high resolution (free).
 - [ ] Word cut-out sheets for Claude: many doubtful words in one image instead of whole pages.
-- [ ] Review page for Joseph (and later volunteers; see section 6).
+- [ ] Review page for Joseph (volunteers later; see section 12).
 - [ ] Check in the order things go live: missing feasts and lessons first, then the Martyrology, then the rest.
 
-## 6. Volunteer review system with logins (option 1: Supabase)
+## 6. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
+- [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
+- [ ] Laptop reading of the 1924 Breviary (2,192 pages; second reading done 12 Dec, main reading running).
+- [ ] Split into feasts and parts (same method as section 1); compare with 1909 to find what changed.
+- [ ] Changes between 1924 and 1954 from the later Ordos (1944 queued) and supplements.
+- [ ] Rubric engine on the pre-1955 ranks, replacing the 1962-based data the 1954 Office shows now (Totum Duplex,
+      Duplex, Semiduplex, Simplex, octaves, commemorations, preces, Compline by rank, Rosary Sunday, Te lucis by rank).
+- [ ] Vespers antiphons by the book's rubric. Test case from Joseph (12 Dec): Saturday Vespers in Advent take the
+      Psalter antiphons ("Antiphonae et psalmi de sabbato, ut in Psalterio"; Benedictus Dominus susceptor meus …),
+      and only Prime, Terce, Sext and None take the Advent antiphons of Lauds; II Vespers also from the Psalter.
+- [ ] Matins frame from Matutinum 1936 (invitatory tones, versicles, blessings, lesson tones); Matins of the 14 solemnities.
+- [ ] ~29 Matins hymns without chant (only from a printed Dominican source).
+- [ ] Compline leftovers (Te lucis of several saints, Septem Fundatores Nunc dimittis antiphon, Our Lady's hymn
+      stanzas, Sancta Dei Genitrix, Good Friday Ps 50, Salve / O lumen check) (verify).
+- [ ] Lauds, Vespers and Little Hours audit against AM 1933; Office of the Dead melodies.
+
+## 7. Chant for both Offices
+- [ ] Lauds–Compline chant first: GregoBase Dominican scores as they are, the 1862 Antiphonary (chant reader) for the rest.
+- [ ] Re-run fix_initials.py for the chant drafts now that volume 2 is read.
+- [ ] Check the chant reader's 1,917 chants not in GregoBase (Chants_not_in_GregoBase_t1/t2.pdf on the laptop).
+- [ ] Laptop reading of the 1862 Antiphonarium (t1 and t2 queued last).
+- [ ] Nocturnale S.O.P. (Drive) for the ordinary Matins chant.
+- [ ] Matins chant last; English last.
+
+## 8. Mass
+- [ ] 26 Masses with no pre-1955 Dominican source for their orations (tools/orat39/MISSING.md).
+- [ ] Mass prayers from the 1933 Missal that need page images (verify).
+- [ ] S0915: notate the Sequence's added "Alleluia".
+- [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
+
+## 9. Booklets and printing
+- [x] Booklets page redesign, Mass/Office switch, one Propers sheet, iPhone PDF printing (done 12 Dec 2026, v457–v461).
+- [ ] Orphan last line in the folded Rorate propers sheet.
+- [ ] Booklet polish (as found).
+
+## 10. Site
+- [ ] "For friars" setting with friars-only rubrics (decided Dec) (verify).
+- [ ] Caeremoniale O.P. 1869 text on the rubrics page (decided Dec) (verify).
+- [ ] Links to the Order's bookstore and to donate to the Eastern Province; private-devotion notice; not-affiliated
+      disclaimer (decided Nov) (verify).
+- [ ] Offline download: waits until the whole site is complete (decided Dec).
+
+## 11. Laptop and tools
+- [x] Overnight reading with the battery guard; second readings of all queued books (done 12 Dec 2026).
+- [x] Progress monitor at http://localhost:8765 and on the phone over Wi-Fi (done 12 Dec 2026).
+- [ ] Reading queue: 1924 Breviary, then Ordos 1890 and 1884, Triduum 1927, Holy Week 1890, Diurnal 1903,
+      Compline 1911 and 1849, Vesperale 1900, Supplement 1923, Office of the BVM 1895, Ordo 1944, Antiphonarium 1862.
+- [ ] **Joseph**: a stronger charger (the current one cannot keep up, so the reading pauses at 10%).
+- [ ] Optional: a password on the monitor page if the Wi-Fi is shared.
+- [ ] **Joseph**: delete the old remote branches on GitHub (Claude's deletes are refused).
+
+## 12. Volunteer review system with logins (option 1: Supabase): LAST
+**Joseph, 13 Dec 2026: this comes last.** First get all the texts on the site, and reach the goal of text and chant for
+everything (sections 1–11); only then build the review system.
 Plan: the site stays on GitHub Pages; Supabase keeps logins, votes and word images; a nightly GitHub Action
 writes settled words back into the Office. Medium difficulty overall: standard parts, about 3–5 working sessions,
 plus Joseph's setup steps. The hard parts are the word cut-outs with good choices, and keeping wrong answers out.
@@ -99,54 +152,3 @@ plus Joseph's setup steps. The hard parts are the word cut-outs with good choice
 - [ ] Privacy notice for logins (EU visitors); account deletion.
 - [ ] Roll-out: Joseph only → a few trusted helpers → public.
 - [ ] Later uses of logins: settings, favourite saints and booklet choices synced across devices.
-
-## 7. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
-- [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
-- [ ] Laptop reading of the 1924 Breviary (2,192 pages; second reading done 12 Dec, main reading running).
-- [ ] Split into feasts and parts (same method as section 1); compare with 1909 to find what changed.
-- [ ] Changes between 1924 and 1954 from the later Ordos (1944 queued) and supplements.
-- [ ] Rubric engine on the pre-1955 ranks, replacing the 1962-based data the 1954 Office shows now (Totum Duplex,
-      Duplex, Semiduplex, Simplex, octaves, commemorations, preces, Compline by rank, Rosary Sunday, Te lucis by rank).
-- [ ] Vespers antiphons by the book's rubric. Test case from Joseph (12 Dec): Saturday Vespers in Advent take the
-      Psalter antiphons ("Antiphonae et psalmi de sabbato, ut in Psalterio"; Benedictus Dominus susceptor meus …),
-      and only Prime, Terce, Sext and None take the Advent antiphons of Lauds; II Vespers also from the Psalter.
-- [ ] Matins frame from Matutinum 1936 (invitatory tones, versicles, blessings, lesson tones); Matins of the 14 solemnities.
-- [ ] ~29 Matins hymns without chant (only from a printed Dominican source).
-- [ ] Compline leftovers (Te lucis of several saints, Septem Fundatores Nunc dimittis antiphon, Our Lady's hymn
-      stanzas, Sancta Dei Genitrix, Good Friday Ps 50, Salve / O lumen check) (verify).
-- [ ] Lauds, Vespers and Little Hours audit against AM 1933; Office of the Dead melodies.
-
-## 8. Chant for both Offices
-- [ ] Lauds–Compline chant first: GregoBase Dominican scores as they are, the 1862 Antiphonary (chant reader) for the rest.
-- [ ] Re-run fix_initials.py for the chant drafts now that volume 2 is read.
-- [ ] Check the chant reader's 1,917 chants not in GregoBase (Chants_not_in_GregoBase_t1/t2.pdf on the laptop).
-- [ ] Laptop reading of the 1862 Antiphonarium (t1 and t2 queued last).
-- [ ] Nocturnale S.O.P. (Drive) for the ordinary Matins chant.
-- [ ] Matins chant last; English last.
-
-## 9. Mass
-- [ ] 26 Masses with no pre-1955 Dominican source for their orations (tools/orat39/MISSING.md).
-- [ ] Mass prayers from the 1933 Missal that need page images (verify).
-- [ ] S0915: notate the Sequence's added "Alleluia".
-- [ ] Priest booklet: Ite / Benedicamus, Gloria and Credo intonations, oration tones, Epistle and Gospel tones (verify).
-
-## 10. Booklets and printing
-- [x] Booklets page redesign, Mass/Office switch, one Propers sheet, iPhone PDF printing (done 12 Dec 2026, v457–v461).
-- [ ] Orphan last line in the folded Rorate propers sheet.
-- [ ] Booklet polish (as found).
-
-## 11. Site
-- [ ] "For friars" setting with friars-only rubrics (decided Dec) (verify).
-- [ ] Caeremoniale O.P. 1869 text on the rubrics page (decided Dec) (verify).
-- [ ] Links to the Order's bookstore and to donate to the Eastern Province; private-devotion notice; not-affiliated
-      disclaimer (decided Nov) (verify).
-- [ ] Offline download: waits until the whole site is complete (decided Dec).
-
-## 12. Laptop and tools
-- [x] Overnight reading with the battery guard; second readings of all queued books (done 12 Dec 2026).
-- [x] Progress monitor at http://localhost:8765 and on the phone over Wi-Fi (done 12 Dec 2026).
-- [ ] Reading queue: 1924 Breviary, then Ordos 1890 and 1884, Triduum 1927, Holy Week 1890, Diurnal 1903,
-      Compline 1911 and 1849, Vesperale 1900, Supplement 1923, Office of the BVM 1895, Ordo 1944, Antiphonarium 1862.
-- [ ] **Joseph**: a stronger charger (the current one cannot keep up, so the reading pauses at 10%).
-- [ ] Optional: a password on the monitor page if the Wi-Fi is shared.
-- [ ] **Joseph**: delete the old remote branches on GitHub (Claude's deletes are refused).
