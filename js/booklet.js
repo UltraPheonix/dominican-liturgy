@@ -1209,6 +1209,7 @@
     var TXT = function (la, en) { if (SL === 'both') pair(la || '', en || '', {size: 760, lop: 0.12}); else paraEn(en || la || ''); };
     var inc = (function () { var i0 = seq.filter(function (x) { return x.t === 'chant' && x.p === 'in'; })[0]; var t = i0 && (TX['c:' + (i0.c.id || '')] || i0.c.vtext || ''); return t ? t.split(/\s+/).slice(0, 3).join(' ').replace(/[,.:;*]+$/, '') : ''; })();
     var col = A.massColor ? A.massColor(S.key, S.date) : '';
+    setTimeout(function () { document.title = BOOK_NAME + ' — ' + sheetTitle() + ' ' + iso(S.date); }, 0);   // the file's name, as the sheet's title
     U(el('div', {class: 's-title'}, [el('div', {class: 's-cr', 'aria-hidden': 'true', text: '✠'}), el('div', {class: 's-t1', text: 'Traditional Latin Mass · Dominican Rite'}),
       el('div', {class: 's-t2', text: sheetTitle()}),
       el('div', {class: 's-t3'}, ['Mass Proper · ' + dateLine(S.date) + ' · ' + (function () { var di = {}; try { di = A.dayInfo(S.date) || {}; } catch (e) {} return sheetCommon(di) ? feastEnglish() + ' · ' : ''; })() + 'Mass ', inc ? el('i', {text: inc}) : '', col ? ' · ' + String(col).toLowerCase() : ''])]), {keep: true});
@@ -1731,7 +1732,7 @@
       return !h || (h[1] === 'Horas' ? /[PTSN]/.test(XH) : XH.indexOf(h[1].charAt(0) === 'M' ? 'M' : h[1].charAt(0)) >= 0);
     });
     if (!xOn('asp')) ORD.as = null;
-    document.title = BOOK_NAME + ' — ' + feastEnglish() + ' ' + iso(S.date);
+    document.title = BOOK_NAME + ' — ' + (SHEET ? sheetTitle() : feastEnglish()) + ' ' + iso(S.date);   // (the sheet's own title: the Advent Rorate, a Common's feast …)
     document.body.classList.add('bk-' + BOOK);
     var root = document.getElementById('book');
     root.innerHTML = '';
@@ -1741,9 +1742,11 @@
       el('span', {class: 'b-bar-s', id: 'bStatus', text: 'Laying out the pages…'}),
       el('a', {href: 'booklet.html' + location.hash, text: 'Builder'}),
       el('a', {href: link('choir'), text: 'Choir'}), el('a', {href: link('priest'), text: 'Priest'}), el('a', {href: link('cong'), text: 'People'}), el('a', {href: link('read'), text: 'Readings'}),
-      el('button', {type: 'button', id: 'bPrint', text: 'Print / Save as PDF'})]);
+      el('button', {type: 'button', id: 'bPdf', class: 'b-bar-pdf', text: 'Make PDF'}),
+      el('button', {type: 'button', id: 'bPrint', text: TOUCH ? 'Print' : 'Print / Save as PDF'})]);
     document.body.insertBefore(bar, document.body.firstChild);
     document.getElementById('bPrint').addEventListener('click', function () { window.print(); });
+    document.getElementById('bPdf').addEventListener('click', function () { pdfFlow(); });
     var seq = api.massSequence(M, S.parts);
     var fonts = ['16px "EB Garamond"', 'italic 16px "EB Garamond"', '500 16px "EB Garamond"', '600 16px "EB Garamond"', '16px Versiculum'];
     Promise.all(fonts.map(function (f) { return document.fonts.load(f); })).then(loadProc).then(function () {
@@ -1851,14 +1854,133 @@
     }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; tell({error: e.message}); if (window.console) console.error(e); });
   }
   var TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);
+
+  // ---- The PDF made here, in the browser (Joseph, 12 Dec 2026: "It's still broken", a Propers Sheet printed from the iPhone
+  // shrunk, half way down the sheet and split over two). Safari on the iPhone prints a web page inside margins of its own,
+  // with the address and date at the head and foot, and does not let the page choose the paper: no layout survives that.
+  // A PDF is printed as it is. So each printed sheet is drawn as it shows on the screen (modern-screenshot, at about
+  // 220 dots to the inch), turned as the printed page turns it (bindPages: fronts a quarter turn one way, backs the other,
+  // for the usual long-edge two-sided setting) and put on a page of the paper chosen, and the pages are written out as a
+  // PDF (pdfBytes: JPEG pictures, one to a page). Then the phone's share sheet: Print, or Save to Files.
+  function loadScript(src) {
+    return new Promise(function (ok, no) { var t = document.createElement('script'); t.src = src; t.onload = ok; t.onerror = no; document.head.appendChild(t); });
+  }
+  // the printed pieces: [{node, turn (1 a quarter turn clockwise, -1 the other way, 0 none), page [w, h] mm, box [x, y, w, h] mm}]
+  function pdfPieces() {
+    var root = document.getElementById('book'), LET = PAPER === 'letter', PW = LET ? 215.9 : 210, PH = LET ? 279.4 : 297;
+    var sh = root.querySelectorAll('.b-sheet');
+    if (sh.length) return Array.prototype.map.call(sh, function (n, i) {
+      var w = n.offsetWidth / MM, h = n.offsetHeight / MM;   // landscape: the upright page is h by w
+      return {node: n, turn: i % 2 ? -1 : 1, page: [h, w], box: [0, 0, h, w]};
+    });
+    return Array.prototype.map.call(root.querySelectorAll(':scope > .b-page, :scope > .b-ppage > .b-page'), function (n) {
+      var w = n.offsetWidth / MM, h = n.offsetHeight / MM, k = Math.min(PW / w, PH / h);
+      if (Math.abs(w - PW) < 1 && Math.abs(h - PH) < 1) k = 1;
+      return {node: n, turn: 0, page: [PW, PH], box: [(PW - w * k) / 2, (PH - h * k) / 2, w * k, h * k]};
+    });
+  }
+  // a PDF of JPEG pictures, one to a page: [{jpg: Uint8Array, px: [w, h], page: [w, h] mm, box: [x, y, w, h] mm (from the top left)}]
+  function pdfBytes(pics, title) {
+    var enc = new TextEncoder(), parts = [], off = 0, xref = [];
+    function put(x) { var b = typeof x === 'string' ? enc.encode(x) : x; parts.push(b); off += b.length; }
+    function obj(n, body, stream) { xref[n] = off; put(n + ' 0 obj\n' + body); if (stream) { put('\nstream\n'); put(stream); put('\nendstream'); } put('\nendobj\n'); }
+    var pt = function (mm) { return (mm * 72 / 25.4).toFixed(3); }, hex = '';
+    for (var i = 0; i < title.length; i++) hex += ('000' + title.charCodeAt(i).toString(16)).slice(-4);
+    put('%PDF-1.4\n'); put(new Uint8Array([37, 226, 227, 207, 211, 10]));
+    var n = pics.length, kids = [];
+    for (i = 0; i < n; i++) kids.push((4 + i * 3) + ' 0 R');
+    obj(1, '<< /Type /Catalog /Pages 2 0 R >>');
+    obj(2, '<< /Type /Pages /Kids [' + kids.join(' ') + '] /Count ' + n + ' >>');
+    obj(3, '<< /Title <FEFF' + hex + '> /Producer (dominicanrite.com) >>');
+    pics.forEach(function (q, i) {
+      var a = 4 + i * 3, W = q.page[0], H = q.page[1], b = q.box;
+      var cs = 'q ' + pt(b[2]) + ' 0 0 ' + pt(b[3]) + ' ' + pt(b[0]) + ' ' + pt(H - b[1] - b[3]) + ' cm /Im Do Q';
+      obj(a, '<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ' + pt(W) + ' ' + pt(H) + '] /Resources << /XObject << /Im ' + (a + 2) + ' 0 R >> >> /Contents ' + (a + 1) + ' 0 R >>');
+      obj(a + 1, '<< /Length ' + cs.length + ' >>', enc.encode(cs));
+      obj(a + 2, '<< /Type /XObject /Subtype /Image /Width ' + q.px[0] + ' /Height ' + q.px[1] + ' /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ' + q.jpg.length + ' >>', q.jpg);
+    });
+    var x0 = off, last = 4 + n * 3;
+    put('xref\n0 ' + last + '\n0000000000 65535 f \n');
+    for (i = 1; i < last; i++) put(('000000000' + xref[i]).slice(-10) + ' 00000 n \n');
+    put('trailer\n<< /Size ' + last + ' /Root 1 0 R /Info 3 0 R >>\nstartxref\n' + x0 + '\n%%EOF\n');
+    return new Blob(parts, {type: 'application/pdf'});
+  }
+  var pdfMade = null;
+  function makePdf(say) {
+    if (pdfMade) return Promise.resolve(pdfMade);
+    return (window.modernScreenshot ? Promise.resolve() : loadScript('js/modern-screenshot.min.js')).then(function () {
+      return document.fonts && document.fonts.ready;
+    }).then(function () {
+      document.body.classList.add('b-shooting');
+      var pieces = pdfPieces(), pics = [], DPI = 220;
+      return pieces.reduce(function (p, q, i) {
+        return p.then(function () {
+          say('Making page ' + (i + 1) + ' of ' + pieces.length + '…');
+          var sc = DPI / 96;
+          // never past the phone's largest picture (about 16 million dots)
+          var area = q.node.offsetWidth * q.node.offsetHeight; if (area * sc * sc > 15e6) sc = Math.sqrt(15e6 / area);
+          return modernScreenshot.domToCanvas(q.node, {scale: sc, backgroundColor: '#ffffff', timeout: 30000,
+            style: {margin: '0', boxShadow: 'none', transform: 'none'}});
+        }).then(function (c) {
+          var out = c;
+          if (q.turn) {   // turned onto the upright page
+            out = document.createElement('canvas'); out.width = c.height; out.height = c.width;
+            var g = out.getContext('2d');
+            if (q.turn > 0) { g.translate(out.width, 0); g.rotate(Math.PI / 2); } else { g.translate(0, out.height); g.rotate(-Math.PI / 2); }
+            g.drawImage(c, 0, 0); c.width = c.height = 0;
+          }
+          return new Promise(function (ok) { out.toBlob(ok, 'image/jpeg', 0.9); }).then(function (b) { return b.arrayBuffer(); }).then(function (ab) {
+            pics.push({jpg: new Uint8Array(ab), px: [out.width, out.height], page: q.page, box: q.box}); out.width = out.height = 0;
+          });
+        });
+      }, Promise.resolve()).then(function () {
+        document.body.classList.remove('b-shooting');
+        var title = document.title || 'Booklet', name = title.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120) + '.pdf';
+        pdfMade = {blob: pdfBytes(pics, title), name: name, title: title, pages: pics.length};
+        return pdfMade;
+      }, function (e) { document.body.classList.remove('b-shooting'); throw e; });
+    });
+  }
+  // hand the PDF over: the share sheet on a phone (Print, Save to Files), else a download
+  function givePdf(m) {
+    var file = null;
+    try { file = new File([m.blob], m.name, {type: 'application/pdf'}); } catch (e) {}
+    if (file && navigator.canShare && navigator.canShare({files: [file]})) {
+      return navigator.share({files: [file], title: m.title}).catch(function (e) { if (!e || e.name !== 'AbortError') saveBlob(m); });
+    }
+    saveBlob(m);
+  }
+  function saveBlob(m) {
+    var u = URL.createObjectURL(m.blob), a = el('a', {href: u, download: m.name});
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
+  }
+  // the flow, from a button: make (with progress), then a second tap to share (the phone opens its share sheet only
+  // straight from a tap, and making the PDF takes some seconds)
+  function pdfFlow(btn) {
+    var box = document.querySelector('.b-pdf') || el('div', {class: 'b-pdf', role: 'status'});
+    var bar = document.querySelector('.b-bar'), pp = document.querySelector('.b-pp');
+    if (!box.parentNode) { if (pp) pp.querySelector('.b-pp-in').appendChild(box); else if (bar && bar.nextSibling) bar.parentNode.insertBefore(box, bar.nextSibling); else document.body.insertBefore(box, document.body.firstChild); }
+    var say = function (t) { box.textContent = t; };
+    say('Making the PDF…');
+    makePdf(say).then(function (m) {
+      box.textContent = '';
+      var go = el('button', {type: 'button', class: 'b-pdf-go', text: TOUCH ? 'Print or save the PDF (' + m.pages + ' pages)' : 'Save the PDF (' + m.pages + ' pages)'});
+      go.addEventListener('click', function () { givePdf(m); });
+      box.appendChild(go);
+      box.appendChild(el('p', {class: 'b-pdf-n', text: (BIND === 'fold' || BIND === 'foldbig') ?
+        'In the print settings: both sides (flip on the long edge), then fold each sheet in half. The pages look sideways on the screen: that is how they go on the paper.' :
+        'Print it at 100% (actual size).'}));
+      if (!TOUCH) givePdf(m);
+    }, function (e) { say('The PDF could not be made (' + (e && e.message || e) + '). Use Print instead.'); });
+  }
   function printPrompt() {
     var box = el('div', {class: 'b-pp', role: 'region', 'aria-label': 'Print'}, [el('div', {class: 'b-pp-in'}, [
       el('p', {class: 'b-pp-t', text: 'The booklet is ready'}),
-      el('button', {type: 'button', class: 'b-pp-go', text: 'Print / Save as PDF'}),
-      el('p', {class: 'b-pp-n', text: 'If no print window opens, use the Share button and choose Print. Print it on ' + (PAPER === 'letter' ? 'Letter' : 'A4') + ' paper' +
-        (BIND === 'fold' || BIND === 'foldbig' ? ', on both sides, and fold the sheets in half.' : '.')}),
+      el('button', {type: 'button', class: 'b-pp-go', text: 'Make the PDF to print'}),
+      el('p', {class: 'b-pp-n', text: 'A phone prints a web page with margins and headers of its own, so the booklet is made into a PDF here, ' +
+        'page for page, for ' + (PAPER === 'letter' ? 'Letter' : 'A4') + ' paper.'}),
       el('button', {type: 'button', class: 'b-pp-x', text: 'Just look at it'})])]);
-    box.querySelector('.b-pp-go').addEventListener('click', function () { window.print(); });
+    box.querySelector('.b-pp-go').addEventListener('click', function () { this.remove(); pdfFlow(); });
     box.querySelector('.b-pp-x').addEventListener('click', function () { box.remove(); });
     // at the top, in the page's flow and on its left edge: a phone shows a booklet page wider than the screen at full size,
     // so a box centred on the page or fixed to it would sit off the screen
