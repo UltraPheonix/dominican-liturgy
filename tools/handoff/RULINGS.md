@@ -238,3 +238,13 @@
 14. Rank conflicts (SS. John & Paul Simplex vs I Vespers "si Duplex"; Venantius DUPLEX in vol 2 vs Simplex): decide from the Ordo 1913.
 15. Vigil keys "MM-DD|Vigília": OK.
 16. Martyrology (later): offer both places by a setting — after Lauds (as printed) or at Prime.
+
+## Joseph's rulings, 12 Dec 2026, 00:15 (1909 Office, Martyrology and votive Offices)
+1. Martyrology, moon's age in words: "décima octáva / décima nona / trigésima" style (as the book's explicatio, "trigesimam"), not "duodevicésima".
+2. Martyrology 20 Feb: the pasted printed slip is read first, then the printed entry.
+3. Martyrology 14/15 Jan (handwritten slip, Bl. Francis de Capillas, Holy Name moved): follow the 1909 Breviary (Holy Name stays 15 Jan); add Bl. Francis from the slip.
+4. Martyrology 20 Mar: Bl. Isnard's handwritten slip is read before the printed entry.
+5. Votive Office memoria at Vespers (the Vespers before or the day's own?): look it up (rubrics, Ordo 1913/1916) and decide by the books.
+6. Wednesday St Thomas / monthly St Vincent votive Offices: always as the rubric says; no setting.
+7. Septuagesima, Corpus Christi Thursday votive Alleluias: look it up and decide by the books.
+8. Advent feria memoria in a weekday votive Office: look it up and decide by the books.
