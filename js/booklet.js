@@ -116,6 +116,7 @@
   var LINES = STYLE === 'disegno' ? '#a8a296' : null;   // the staff lines: a quiet grey in Disegno
   var BOOK = {choir: 'choir', priest: 'priest', cong: 'cong', congregation: 'cong', people: 'cong', missal: 'priest', read: 'read', readings: 'read', sheet: 'sheet', propers: 'sheet'}[params.get('b') || 'choir'] || 'choir';
   var BOOK_NAME = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings', sheet: 'Propers Sheet'}[BOOK];
+  if (OFFICE && params.get('mass') === '0') BOOK_NAME = 'Office Booklet';   // (the Office booklet, whichever book it is set in)
   var MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
   var DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
@@ -1929,6 +1930,7 @@
     return new Blob(parts, {type: 'application/pdf'});
   }
   var pdfMade = null;
+  if (EMBED) window.OPPdf = {make: function (say) { return makePdf(say || function () {}); }};   // (the Booklets page makes its Print ready with it: js/bbuilder.js makePdfNow)
   function makePdf(say) {
     if (pdfMade) return Promise.resolve(pdfMade);
     return (window.modernScreenshot ? Promise.resolve() : loadScript('js/modern-screenshot.min.js')).then(function () {

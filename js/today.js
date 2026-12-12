@@ -70,7 +70,7 @@
   // the quick Propers Sheet (Joseph, 11 Dec 2026): a small button on the day's line, to the sheet of this day (propers.html)
   if (!X.lack) {
     var psI = el('span', {'aria-hidden': 'true'}); psI.innerHTML = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v4h4M9.5 12h6M9.5 15.5h6"/></svg>';
-    rk.appendChild(el('a', {class: 'td-ps hide-print', href: 'propers.html#' + iso(today), title: 'The propers of this day, on a sheet to print'}, [psI, 'Propers']));
+    rk.appendChild(el('a', {class: 'td-ps hide-print', href: 'booklet.html#&d=' + iso(today) + '&view=sheet', title: 'The propers of this day, on a sheet to print'}, [psI, 'Propers']));
   }
   d.title = (X.la ? X.la + ' — ' : '') + 'Dominican Rite — Today';
   var c60 = P.cal60 && P.cal60();

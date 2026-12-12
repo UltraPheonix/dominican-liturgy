@@ -48,7 +48,8 @@
   var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false, sheet: false}, sl: lsGet('bkSheetLang') === 'both' ? 'both' : 'en', tr: 'facing', paper: window.OPPlace && OPPlace.letter() ? 'letter' : 'a4',   /* (Letter where you are prints on it: js/ui.js OPPlace) */ ord: 'all', bind: 'sheets', x: null, view: 'choir',
     style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', lay: {compact: 'compact', brev: 'brev'}[lsGet('bkLay')] || 'big',
     // the page's two halves (Joseph, 12 Dec 2026: "have the booklet page switch between mass and the breviary, it's confusing now")
-    mode: lsGet('bkMode') === 'office' ? 'office' : 'mass'};
+    mode: lsGet('bkMode') === 'office' ? 'office' : 'mass',
+    sb: lsGet('psBind') === 'fold' ? 'fold' : 'sheets'};   // the Propers Sheet: single pages, or folded (shared with propers.html)
   if (!P.canon) P.canon = P.style === 'disegno' ? 'plain' : 'orn';
   // the Office booklet (Joseph, 11 Dec 2026: "an office booklet feature … options for psalms and readings in English … chant or
   // no chant"): the Hours chosen of the day, for the choir, the people or the officiant, with or without their notes
@@ -176,8 +177,7 @@
     var nm = el('button', {type: 'button', class: 'bld-bkname', 'data-b': 'office', title: 'Show it in the preview', onclick: function () { P.view = 'office'; refresh(true); }},
       [el('b', {text: 'Office Booklet'}), el('span', {text: 'The Hours you choose of this day, laid out to pray from'})]);
     ui.oPb = pb;
-    return sec('Office Booklet', [
-      el('div', {class: 'bld-bk bld-obk'}, [el('span', {class: 't'}, [nm, el('span', {class: 'bld-fit', 'data-b': 'office'})]), pb]),
+    return sec('Hours', [
       chips,
       row('For', seg([['choir', 'The choir'], ['cong', 'The people'], ['priest', 'The officiant']], O.book, function (v) { O.book = v; oChanged(); }, 'For')),
       row('Chant', seg([['1', 'With the notes'], ['0', 'Words only']], O.ch, function (v) { O.ch = v; oChanged(); }, 'Chant')),
@@ -188,94 +188,113 @@
     ]);
   }
   function oChanged() { oSave(); refresh(true); }
+  // ================================================================ the Booklets page (Joseph, 12 Dec 2026: "a full redesign of the
+  // booklet section … less clicks … the easiest to do what they need done with the most customization possible while keeping
+  // it simple"): one page that is the booklet. At the head the day (‹ the day ›, Today, Sunday), the Mass, and a row of the
+  // booklets with the Options button; under it the booklet's own pages; at the foot one Print button, made ready while the
+  // pages are looked at. Options open a panel with only the choices that booklet uses; each change shows at once.
+  var NAMES = {choir: 'Choir', priest: 'Priest', cong: 'People', read: 'Readings', sheet: 'Propers', office: 'Office'};
+  var LONG = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings', sheet: 'Propers Sheet', office: 'Office Booklet'};
+  var MASSB = 'choir priest cong read', ALLB = 'choir priest cong read sheet office';
+  function forB(list, n) { n.setAttribute('data-for', list); return n; }
   function draw() {
-    box.innerHTML = '';
-    var side = el('div', {class: 'bld-side'}), main = el('div', {class: 'bld-main'});
-    // a phone (Joseph, 12 Dec 2026: "The booklet making view really sucks on phone"): the day, the form of Mass and the
-    // booklets with their print buttons first; paper and printing; the rest folded away under "More choices"; the
-    // preview only when asked for (it was a page of 5,000 pixels under the choices, laid out for nothing)
-    var more = NARROW ? el('details', {class: 'bld-more'}, [el('summary', {text: 'More choices'}, [el('small', {text: 'layout, English, Ordinary, design, rubrics, Canon'})])]) : null;
-    var put = function (n, extra) { (more && extra ? more : side).appendChild(n); };
-    side.appendChild(el('h1', {text: 'Booklets'}));
-    side.appendChild(el('p', {class: 'bld-lead', text: 'Choose the day and the booklets: they are laid out as printed pages, ready to print or to save as a PDF.'}));
-    ui.modeSeg = seg([['mass', 'Mass'], ['office', 'Breviary']], P.mode, function (v) { setMode(v); refresh(true); }, 'Mass or Breviary');
-    ui.modeSeg.classList.add('bld-mode');
-    side.appendChild(ui.modeSeg);
+    box.innerHTML = ''; box.classList.add('bv');
+    var head = el('div', {class: 'bv-head'}), mainB = el('div', {class: 'bv-main'}), foot = el('div', {class: 'bv-foot'});
     // the day
-    ui.date = el('input', {type: 'date', class: 'bld-date', 'aria-label': 'Date', onchange: function (e) { if (e.target.value) pickDay(fromIso(e.target.value)); }});
-    var dayRow = el('div', {class: 'bld-day'}, [
-      el('button', {type: 'button', class: 'bld-step', 'aria-label': 'Previous day', text: '‹', onclick: function () { pickDay(A.addDays(st.date, -1)); }}),
-      ui.date,
-      el('button', {type: 'button', class: 'bld-step', 'aria-label': 'Next day', text: '›', onclick: function () { pickDay(A.addDays(st.date, 1)); }}),
-      el('button', {type: 'button', class: 'bld-today', text: 'Today', onclick: function () { var t = new Date(); t.setHours(0, 0, 0, 0); pickDay(t); }})]);
-    ui.dayline = el('p', {class: 'bld-dayline'});
-    ui.sel = el('select', {class: 'bld-sel', 'aria-label': 'Mass', onchange: function (e) {
+    ui.date = el('input', {type: 'date', class: 'bv-date-in', 'aria-label': 'Choose the day', onchange: function (e) { if (e.target.value) pickDay(fromIso(e.target.value)); }});
+    ui.dayBtn = el('span', {class: 'bv-daybtn'});
+    var sunday = function () { var t = new Date(); t.setHours(0, 0, 0, 0); return A.addDays(t, (7 - t.getDay()) % 7 || 7); };
+    head.appendChild(el('div', {class: 'bv-day'}, [
+      el('button', {type: 'button', class: 'bv-step', 'aria-label': 'The day before', text: '‹', onclick: function () { pickDay(A.addDays(st.date, -1)); }}),
+      el('label', {class: 'bv-dayw'}, [ui.dayBtn, ui.date]),
+      el('button', {type: 'button', class: 'bv-step', 'aria-label': 'The day after', text: '›', onclick: function () { pickDay(A.addDays(st.date, 1)); }}),
+      el('button', {type: 'button', class: 'bv-chip', text: 'Today', onclick: function () { var t = new Date(); t.setHours(0, 0, 0, 0); pickDay(t); }}),
+      el('button', {type: 'button', class: 'bv-chip', text: 'Sunday', title: 'The coming Sunday', onclick: function () { pickDay(sunday()); }})]));
+    ui.dayline = el('p', {class: 'bv-dayline'});
+    ui.sel = el('select', {class: 'bv-sel', 'aria-label': 'Mass', onchange: function (e) {
       var v = e.target.value; if (!v) return;
       var vot = /^vot:/.test(v); P.x = null;
       setMass(P.dWanted || P.d, vot ? v.slice(4) : v, vot); refresh();
     }});
-    ui.note = el('p', {class: 'bld-note', hidden: true});
-    side.appendChild(sec('The day', [dayRow, ui.dayline, only('mass', ui.sel), only('mass', ui.note)]));
-    // the form of Mass
+    ui.note = el('p', {class: 'bv-note', hidden: true});
+    head.appendChild(ui.dayline); head.appendChild(ui.sel); head.appendChild(ui.note);
+    // the booklets, and Options
+    tabsEl = el('div', {class: 'bv-books', role: 'tablist', 'aria-label': 'Booklet', onkeydown: tabKey});
+    ui.optBtn = el('button', {type: 'button', class: 'bv-opt', 'aria-expanded': 'false', 'aria-controls': 'bv-panel', onclick: function () { openPanel(!box.classList.contains('bv-open')); }}, [
+      el('span', {'aria-hidden': 'true', text: '⚙'}), el('span', {text: 'Options'})]);
+    head.appendChild(el('div', {class: 'bv-row'}, [tabsEl, ui.optBtn]));
+    // the pages
+    frame = el('iframe', {title: 'The booklet', loading: 'eager'});
+    wait = el('div', {class: 'bld-wait bv-wait', hidden: true}, [el('span', {text: 'Laying out the pages…'})]);
+    mainB.appendChild(el('div', {class: 'bld-frame bv-frame', id: 'bld-panel', role: 'tabpanel'}, [frame, wait]));
+    // the foot: Print, and what will be printed
+    ui.go = el('button', {type: 'button', class: 'bv-go', text: 'Print', onclick: goPrint});
+    statusEl = el('span', {class: 'bv-status', 'aria-live': 'polite'});
+    ui.setSum = el('span', {class: 'bv-sum'});
+    foot.appendChild(ui.go); foot.appendChild(el('p', {class: 'bv-line'}, [statusEl, ui.setSum]));
+    printMain = ui.go; openA = el('a');
+    // the Options panel: only what the booklet shown uses
+    var pan = el('div', {class: 'bv-panel', id: 'bv-panel', role: 'dialog', 'aria-label': 'Options'});
+    ui.panTitle = el('h2', {class: 'bv-ptitle'});
+    pan.appendChild(el('div', {class: 'bv-phead'}, [ui.panTitle, el('button', {type: 'button', class: 'bv-done', text: 'Done', onclick: function () { openPanel(false); }})]));
+    var add = function (list, n) { pan.appendChild(forB(list, n)); };
     ui.form = seg(FORMS, P.ordo, function (v) { P.ordo = v; st.ordo = v; P.x = null; refresh(); }, 'Form of Mass');
-    side.appendChild(only('mass', sec('Form of Mass', [ui.form])));
-    // Holy Week's rite (shown on the days of Holy Week when the 1959 rite is chosen; refresh)
-    ui.hwBox = el('div');
-    ui.hwSec = sec('Holy Week rite', [ui.hwBox], 'as on the Holy Week page');
-    ui.hwSec.hidden = true;
-    side.appendChild(only('mass', ui.hwSec));
-    // the day's special rites
+    add(MASSB + ' sheet', sec('Form of Mass', [ui.form]));
+    ui.hwBox = el('div'); ui.hwSec = sec('Holy Week rite', [ui.hwBox], 'as on the Holy Week page'); ui.hwSec.hidden = true;
+    add(MASSB + ' sheet', ui.hwSec);
+    add('sheet', sec('Language', [seg([['en', 'English'], ['both', 'Latin and English']], P.sl, function (v) { P.sl = v; lsSet('bkSheetLang', v); refresh(true); }, 'Language')]));
+    add('sheet', sec('Print as', [seg([['sheets', 'Single pages'], ['fold', 'Folded booklet']], P.sb, function (v) { P.sb = v; lsSet('psBind', v); refresh(true); }, 'Print as')]));
+    add('office', officeSec());
+    add('cong', sec('English', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
+    add('choir priest cong', sec('Ordinary', [seg(ORDS, P.ord, function (v) { P.ord = v; refresh(true); }, 'Ordinary')], 'the Ordinary and the Order of Mass, or the day’s propers alone'));
+    add('priest office', sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'brief directions, or the Ritus servandus in full'));
+    add('priest', sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'its rubrics in the book, or in the illuminated border'));
     ui.xbox = el('div', {class: 'bld-x'});
-    side.appendChild(only('mass', sec('Also on this day', [ui.xbox], 'in the booklets unless unticked')));
-    // the booklets, each with its print button
-    ui.books = el('div', {class: 'bld-books'});
-    BOOKS.forEach(function (b) {
-      var cb = el('input', {type: 'checkbox', 'data-b': b[0], hidden: ''});   // kept for the code below; not shown
-      var pb = el('button', {type: 'button', class: 'bld-pbtn', 'data-b': b[0], text: 'Print / PDF', onclick: function () { printBook(b[0]); }});
-      var nm = el('button', {type: 'button', class: 'bld-bkname', 'data-b': b[0], title: 'Show it in the preview', onclick: function () { P.view = b[0]; refresh(true); }}, [el('b', {text: b[1]}), el('span', {text: b[2]})]);
-      ui.books.appendChild(el('div', {class: 'bld-bk'}, [cb, el('span', {class: 't'}, [nm, el('span', {class: 'bld-fit', 'data-b': b[0]})]), pb]));
-    });
-    ui.books.appendChild(el('div', {class: 'bld-bk'}, [el('span', {class: 't'}, [el('span', {class: 'bld-bkname bld-bkname-x'}, [el('b', {text: 'Propers Sheet'}),
-      el('span', {text: 'The day’s propers in English, or with the Latin beside: on its own page'})])]),
-      el('button', {type: 'button', class: 'bld-pbtn', text: 'Open ›', onclick: function () {
-        if (!st.key) return;
-        location.href = 'propers.html#' + iso(st.date) + '&m=' + encodeURIComponent(st.key);
-      }})]));
-    // all of them at once (Joseph, 4 Dec 2026: "Print all four"): one after another, each in the browser's print window
-    ui.printAll = el('button', {type: 'button', class: 'bld-pall', text: 'Print all', onclick: function () { printAll(); }});
-    ui.pallNote = el('p', {class: 'bld-pnote', hidden: ''});
-    side.appendChild(only('mass', sec('Booklets', [ui.books, ui.printAll, ui.pallNote])));
-    side.appendChild(only('office', officeSec()));
-    put(only('mass', sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none')), true);
-    put(sec('Layout', [seg(LAYS, P.lay, function (v) { P.lay = v; lsSet('bkLay', v); refresh(true); }, 'Layout')], 'big notes and type on A4; a pocket book on half pages; or the compact two-column pages'), true);
-    side.appendChild(sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
-    put(only('mass', sec('Ordinary', [seg(ORDS, P.ord, function (v) { P.ord = v; refresh(true); }, 'Ordinary')], 'the Kyrie, Gloria, Credo, Sanctus, Agnus Dei and the Order of Mass, or the day\u2019s propers alone')), true);
+    add(MASSB, sec('Also on this day', [ui.xbox], 'in the booklets unless unticked'));
+    add(MASSB + ' office', sec('Layout', [seg(LAYS, P.lay, function (v) { P.lay = v; lsSet('bkLay', v); refresh(true); }, 'Layout')], 'big notes on full pages, a pocket book on half pages, or compact two-column pages'));
+    add(MASSB + ' office', sec('Design', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(DESIGNS, P.style, function (v) { P.style = v; lsSet('bkStyle', v); refresh(true); }, 'Design'))]));
+    add(ALLB, sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
     ui.bindNote = el('p', {class: 'bld-note', text: BIND_NOTE[P.bind]});
-    side.appendChild(sec('Printing', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(BINDS, P.bind, function (v) { P.bind = v; ui.bindNote.textContent = BIND_NOTE[v]; refresh(true); }, 'Printing')), ui.bindNote]));
-    put(sec('Design', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(DESIGNS, P.style, function (v) { P.style = v; lsSet('bkStyle', v); refresh(true); }, 'Design'))], 'Disegno: prints and drawings of the masters'), true);
-    put(sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'for the priest: brief directions, or the Ritus servandus in full'), true);
-    put(only('mass', sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'with its rubrics in the book, or in the illuminated border')), true);
-    if (more) side.appendChild(more);
-    if (NARROW) side.appendChild(el('button', {type: 'button', class: 'bld-pvbtn', text: 'Preview the pages', onclick: function () {
-      var on = !box.classList.contains('bld-pv-on'); box.classList.toggle('bld-pv-on', on); this.textContent = on ? 'Hide the preview' : 'Preview the pages';
-      if (on) { shown = ''; refresh(true); setTimeout(function () { main.scrollIntoView({behavior: 'smooth'}); }, 50); }
-    }}));
-    // the preview
-    // the row: the tabs (role tablist: tabs only), then the page count, the full page and the print button beside them
-    tabsEl = el('div', {class: 'bld-tl', role: 'tablist', 'aria-label': 'Booklet to preview', onkeydown: tabKey});
-    statusEl = el('span', {class: 'bld-status', 'aria-live': 'polite'});
-    printMain = el('button', {type: 'button', class: 'bld-pbtn', text: 'Print / Save as PDF', onclick: function () { printBook(P.view); }});
-    openA = el('a', {class: 'bld-open', target: '_blank', rel: 'noopener', text: 'Open full page ›'});
-    frame = el('iframe', {title: 'Preview of the booklet', loading: 'eager'});
-    wait = el('div', {class: 'bld-wait', hidden: true}, [el('span', {text: 'Laying out the pages…'})]);
-    main.appendChild(el('h2', {class: 'bld-ph', text: 'Preview'}));
-    // (no second print button nor 'Open full page' by the preview: each booklet's own button prints it; Joseph, 12 Dec 2026: "too many buttons")
-    main.appendChild(el('div', {class: 'bld-tabs-wrap'}, [el('div', {class: 'bld-tabs'}, [tabsEl, el('span', {class: 'bld-br'}), statusEl])]));
-    main.appendChild(el('div', {class: 'bld-frame', id: 'bld-panel', role: 'tabpanel'}, [frame, wait]));
-    box.appendChild(side); box.appendChild(main);
+    add(MASSB + ' office', sec('Printing', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(BINDS, P.bind, function (v) { P.bind = v; ui.bindNote.textContent = BIND_NOTE[v]; refresh(true); }, 'Printing')), ui.bindNote]));
+    // (kept for the code that reads them: the booklets' ticks, Print all)
+    ui.books = el('div', {hidden: ''});
+    BOOKS.forEach(function (b) { ui.books.appendChild(el('div', {class: 'bld-bk'}, [el('input', {type: 'checkbox', 'data-b': b[0], hidden: ''}), el('span', {class: 'bld-fit', 'data-b': b[0]})])); });
+    ui.printAll = el('button', {type: 'button', class: 'bld-pall', text: 'Print all four', onclick: function () { printAll(); }});
+    ui.pallNote = el('p', {class: 'bld-pnote', hidden: ''});
+    add(MASSB, el('section', {class: 'bld-sec'}, [ui.printAll, ui.pallNote, ui.books]));
+    var shade = el('div', {class: 'bv-shade', onclick: function () { openPanel(false); }});
+    box.appendChild(head); box.appendChild(mainB); box.appendChild(foot); box.appendChild(shade); box.appendChild(pan);
   }
-
-  // the tabs from the keyboard: arrows (and Home, End) move to the next booklet and show it
+  function openPanel(on) {
+    box.classList.toggle('bv-open', on); ui.optBtn.setAttribute('aria-expanded', on ? 'true' : 'false');
+    if (on) { var d = ui.panel || box.querySelector('.bv-panel'); d.scrollTop = 0; }
+  }
+  // Print: a computer prints the booklet shown (Chrome, Firefox, Edge); a phone, an iPad and Safari print the PDF made from it
+  // (js/booklet.js makePdf, in the frame): the browser there prints a page within margins and headers of its own
+  var APPLE = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent) && /Safari/.test(navigator.userAgent) && !/Chrome|CriOS|Edg|Firefox|FxiOS/.test(navigator.userAgent);
+  var usePdf = function () { return APPLE || (window.matchMedia && matchMedia('(pointer: coarse)').matches); };
+  var PDF = null, pdfFor = '';
+  function makePdfNow() {
+    var w = frame.contentWindow, url = shown;
+    if (!usePdf() || !w || !w.OPPdf) { ui.go.disabled = !ready; ui.go.textContent = 'Print'; return; }
+    PDF = null; pdfFor = url; ui.go.disabled = true; ui.go.textContent = 'Getting it ready…';
+    w.OPPdf.make(function (t) { if (pdfFor === url) ui.go.textContent = 'Getting it ready… ' + ((t.match(/\d+ of \d+/) || [''])[0]); }).then(function (m) {
+      if (pdfFor !== url) return;
+      PDF = m; ui.go.disabled = false; ui.go.textContent = 'Print';
+    }, function (e) { if (pdfFor !== url) return; ui.go.disabled = false; ui.go.textContent = 'Print'; PDF = null; });
+  }
+  function goPrint() {
+    if (!st.key || !ready) return;
+    if (usePdf()) {
+      if (!PDF) return;
+      var file = null; try { file = new File([PDF.blob], PDF.name, {type: 'application/pdf'}); } catch (e) {}
+      if (file && navigator.canShare && navigator.canShare({files: [file]})) { navigator.share({files: [file], title: PDF.title}).catch(function () {}); return; }
+      var u = URL.createObjectURL(PDF.blob), a = el('a', {href: u, download: PDF.name}); document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
+      return;
+    }
+    try { frame.contentWindow.focus(); frame.contentWindow.print(); } catch (e) { window.open(bookUrl(P.view, 'print'), '_blank'); }
+  }
   function tabKey(e) {
     var t = Array.prototype.slice.call(tabsEl.querySelectorAll('[role=tab]')), i = t.indexOf(document.activeElement);
     if (i < 0) return;
@@ -292,6 +311,15 @@
     refresh0(keepX);
     var need = A.needFor ? A.needFor(st.key, P.d) : [];
     if (need.length) A.ensureData(st.key, P.d).then(function () { refresh0(true); });
+  }
+  function setSum() {   // the foot's line: what will be printed
+    if (!ui.setSum) return;
+    var lab = function (L, v) { return (L.filter(function (x) { return x[0] === v; })[0] || ['', ''])[1]; }, b = P.view;
+    var bits = [lab(PAPERS, P.paper)];
+    if (b === 'sheet') bits.push(P.sb === 'fold' ? 'Folded' : 'Single pages', P.sl === 'both' ? 'Latin and English' : 'English');
+    else bits.push(lab(BINDS, P.bind));
+    if (b !== 'office' && b !== 'sheet') bits.push(lab(FORMS, P.ordo));
+    ui.setSum.textContent = bits.join(' · ');
   }
   function refresh0(keepX) {
     var d = P.dWanted || st.date || P.d;   // the day chosen (a Mass picked that is not said on it is printed for its own day)
@@ -340,26 +368,26 @@
         el('span', {class: 't'}, [el('b', {text: x.la}), el('span', {text: x.en}), x.src ? el('i', {text: x.src}) : null])]));
     });
     ui.X = X;
-    // the booklets
-    Array.prototype.forEach.call(ui.books.querySelectorAll('input[data-b]'), function (cb) {
-      var b = cb.getAttribute('data-b'), low = b === 'read' && P.ordo === 'low';
-      cb.checked = !low; cb.disabled = low;
-      var pb = ui.books.querySelector('button.bld-pbtn[data-b="' + b + '"]'); pb.disabled = low || !st.key;
-      cb.closest('.bld-bk').querySelector('.t .bld-bkname span').textContent = low ? 'Nothing is sung at a Low Mass: choose a sung form for the chanted readings' : BOOKS.filter(function (x) { return x[0] === b; })[0][2];
-    });
+    // the booklets (the Readings only at a sung Mass)
+    Array.prototype.forEach.call(ui.books.querySelectorAll('input[data-b]'), function (cb) { var low = cb.getAttribute('data-b') === 'read' && P.ordo === 'low'; cb.checked = !low; cb.disabled = low; });
     var ch = chosen();
-    if (P.mode === 'office') P.view = 'office'; else if (ch.indexOf(P.view) < 0) P.view = ch[0] || '';
+    var tabs = ch.concat(['sheet', 'office']);
+    if (tabs.indexOf(P.view) < 0) P.view = tabs[0];
+    box.setAttribute('data-view', P.view);
+    ui.panTitle.textContent = 'Options · ' + LONG[P.view];
+    ui.dayBtn.textContent = DAYS[d.getDay()].slice(0, 3) + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()].slice(0, 3) + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : '');
+    ui.sel.hidden = P.view === 'office' || ui.sel.options.length < 2;
     if (ui.oPb) ui.oPb.disabled = !st.key;
     var hadFocus = tabsEl.contains(document.activeElement);
     tabsEl.innerHTML = '';
-    (P.mode === 'office' ? ['office'] : ch).forEach(function (b) {
+    tabs.forEach(function (b) {
       var on = b === P.view;
-      tabsEl.appendChild(el('button', {type: 'button', role: 'tab', id: 'bld-tab-' + b, class: 'bld-tab', 'aria-selected': on ? 'true' : 'false', 'aria-controls': 'bld-panel', tabindex: on ? '0' : '-1', 'data-b': b, text: b === 'office' ? 'Office' : BOOKS.filter(function (x) { return x[0] === b; })[0][1], onclick: function () { P.view = b; refresh(true); }}));
+      tabsEl.appendChild(el('button', {type: 'button', role: 'tab', id: 'bld-tab-' + b, class: 'bld-tab', 'aria-selected': on ? 'true' : 'false', 'aria-controls': 'bld-panel', tabindex: on ? '0' : '-1', 'data-b': b, text: NAMES[b], disabled: !st.key, onclick: function () { P.view = b; refresh(true); }}));
     });
     var panel = document.getElementById('bld-panel');
     if (P.view) panel.setAttribute('aria-labelledby', 'bld-tab-' + P.view); else panel.removeAttribute('aria-labelledby');
     if (hadFocus && P.view) document.getElementById('bld-tab-' + P.view).focus();
-    printMain.disabled = !P.view || !st.key;
+    setSum();
     save();
     load();
   }
@@ -367,7 +395,7 @@
   function bookUrl(b, mode) {
     // the Propers Sheet: printed folded (two of its small pages to each side of the paper), shown in the preview page by page
     if (b === 'sheet') return 'booklet.html?b=sheet' + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') +
-      '&sl=' + P.sl + '&tr=facing&paper=' + P.paper + '&bind=' + (mode === 'print' ? 'fold' : 'sheets') + '#' + massHash();
+      '&sl=' + P.sl + '&tr=facing&paper=' + P.paper + '&bind=' + (P.sb === 'fold' ? 'fold' : 'sheets&pg=full') + '#' + massHash();
     if (b === 'office') return 'booklet.html?b=' + O.book + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') +
       '&mass=0&office=' + O.rite + '&oh=' + O.hrs.join(',') + '|' + (O.ch === '0' ? '&och=0' : '') + (O.psl === 'en' ? '&psl=en' : '') + (O.rdl === 'en' ? '&rdl=en' : '') +
       (O.psn === 'all' ? '&psn=all' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&bind=' + P.bind + '&style=' + P.style + '&rub=' + P.rub + (P.lay !== 'big' ? '&lay=' + P.lay : '') + '#' + massHash();
@@ -391,15 +419,15 @@
     }
     var url = bookUrl(P.view, 'embed');
     openA.hidden = false; openA.href = bookUrl(P.view, '');
-    ui.printAll.textContent = 'Print all ' + ({2: 'two', 3: 'three', 4: 'four'}[chosen().length] || '');
+    ui.printAll.textContent = 'Print all ' + ({2: 'two', 3: 'three', 4: 'four'}[chosen().length] || '') + ' Mass booklets';
     ui.printAll.disabled = !st.key;
     if (url === shown) return;
     pvDone = false; shownAt = Date.now();
     checkReset();
     clearTimeout(timer);
     timer = setTimeout(function () {
-      if (NARROW && !box.classList.contains('bld-pv-on')) { shown = ''; statusEl.textContent = ''; return; }   // (a phone: no preview until asked)
       shown = url; ready = false; frame.hidden = false; shownAt = Date.now();
+      PDF = null; pdfFor = ''; ui.go.disabled = true; ui.go.textContent = 'Print';
       wait.hidden = false; wait.firstChild.textContent = 'Laying out the pages…';
       statusEl.textContent = 'Laying out…';
       // a preview out of sight (below the choices on a phone) is laid out in a frame of no height, shown at its height when
@@ -427,6 +455,7 @@
       if (frame.classList.contains('bld-lay0')) { frame.style.height = Math.max(420, o.h + 4) + 'px'; frame.classList.remove('bld-lay0'); }
       statusEl.textContent = o.none ? 'Not available' : o.pages + ' pages' + (o.over && o.over.length ? ' · check p. ' + o.over.join(', ') : '');
       fitShow(o.bk || P.view, o, shown); checkNext();
+      if (!o.none) makePdfNow(); else { ui.go.disabled = true; }
     }
     if (o.error) {
       pvDone = true; frame.classList.remove('bld-lay0');
@@ -459,7 +488,7 @@
     FIT = {}; checkQ = [];
     // a phone: no checking of the other booklets' pages (each laid out whole in a hidden frame: the phone slowed, and the
     // lines "checking the pages…" never ended; Joseph's recording, 12 Dec 2026)
-    if (NARROW) { stopChecker(); Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { sp.textContent = ''; sp.className = 'bld-fit'; }); return; }
+    if (true) { stopChecker(); Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { sp.textContent = ''; sp.className = 'bld-fit'; }); return; }
     chosen().forEach(function (b) { var known = st.key && FITU[bookUrl(b, 'embed')]; fitShow(b, known || {checking: true}); });
     // a booklet being checked whose address is still wanted goes on, unless it is now the one shown: the preview lays it
     // out itself (no work done twice); else it stops
@@ -468,7 +497,7 @@
     Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { if (chosen().indexOf(sp.getAttribute('data-b')) < 0) { sp.textContent = ''; sp.className = 'bld-fit'; } });
   }
   function checkNext() {
-    if (checking || !st.key || NARROW) return;
+    if (true) return;   // (the other booklets are no longer laid out in hidden frames: one booklet is shown at a time)
     var stalled = !pvDone && Date.now() - shownAt >= STALL;
     if (!pvDone && !stalled) return;   // the preview first
     var todo = chosen().filter(function (x) { return !FIT[x] || FIT[x].checking; });
