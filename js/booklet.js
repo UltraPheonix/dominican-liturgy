@@ -1747,9 +1747,9 @@
         el('a', {class: 'b-bar-back', href: 'booklet.html' + location.hash, text: '‹ Booklets'}),
         el('span', {class: 'b-bar-t', text: BOOK_NAME + ' · ' + (SHEET ? sheetTitle() : feastEnglish()) + ' · ' + dateLine(S.date)}),
         el('span', {class: 'b-bar-s', id: 'bStatus', text: 'Laying out the pages…'})]);
-      var go = el('div', {class: 'b-go'}, [el('button', {type: 'button', id: 'bGo', class: 'b-go-b', text: 'Make the PDF', disabled: ''}),
+      var go = el('div', {class: 'b-go'}, [el('button', {type: 'button', id: 'bGo', class: 'b-go-b', text: 'Preparing to print…', disabled: ''}),
         el('p', {class: 'b-go-n', id: 'bGoN', text: ''})]);
-      document.body.insertBefore(go, document.body.firstChild);
+      document.body.appendChild(go); document.body.classList.add('bk-m');
       document.body.insertBefore(tb, document.body.firstChild);
       document.getElementById('bGo').addEventListener('click', function () { pdfFlow(); });
     } else {
@@ -1866,7 +1866,7 @@
         tell({ready: true, pages: pages.length + (SHEET ? 0 : 1), over: over});
         // printed only when the pictures have come (at most 20 s), so that none prints blank on a slow phone
         // (a phone: the print window opens only from a tap, so the booklet asks for one: Joseph's iPhone, 12 Dec 2026)
-        if (TOUCH && !EMBED) picturesIn(20000).then(function () { var b = document.getElementById('bGo'); if (b) b.disabled = false; if (AUTOPRINT) pdfFlow(); });
+        if (TOUCH && !EMBED) picturesIn(20000).then(function () { pdfFlow(); });   // the PDF made at once, ready for one tap
         else if (AUTOPRINT) picturesIn(20000).then(function () { setTimeout(function () { window.print(); }, 400); });
       });
     }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; tell({error: e.message}); if (window.console) console.error(e); });
@@ -1884,8 +1884,8 @@
     return new Promise(function (ok, no) { var t = document.createElement('script'); t.src = src; t.onload = ok; t.onerror = no; document.head.appendChild(t); });
   }
   // the printed pieces: [{node, turn (1 a quarter turn clockwise, -1 the other way, 0 none), page [w, h] mm, box [x, y, w, h] mm}]
-  function pdfPieces() {
-    var root = document.getElementById('book'), LET = PAPER === 'letter', PW = LET ? 215.9 : 210, PH = LET ? 279.4 : 297;
+  function pdfPieces(root) {
+    var LET = PAPER === 'letter', PW = LET ? 215.9 : 210, PH = LET ? 279.4 : 297;
     var sh = root.querySelectorAll('.b-sheet');
     if (sh.length) return Array.prototype.map.call(sh, function (n, i) {
       var w = n.offsetWidth / MM, h = n.offsetHeight / MM;   // landscape, as it is folded and read
@@ -1929,8 +1929,14 @@
     return (window.modernScreenshot ? Promise.resolve() : loadScript('js/modern-screenshot.min.js')).then(function () {
       return document.fonts && document.fonts.ready;
     }).then(function () {
+      // drawn from a copy at full size, out of sight: the pages on the screen stay as they are, fitted to it (a page under
+      // the phone's fitting is drawn wrong, and taking the fitting away made the screen jump: Joseph, 12 Dec 2026, "glitchy")
       document.body.classList.add('b-shooting');
-      var pieces = pdfPieces(), pics = [], DPI = 220;
+      var orig = document.getElementById('book'), copy = orig.cloneNode(true);
+      copy.removeAttribute('id'); copy.style.transform = ''; copy.style.marginBottom = ''; copy.style.zoom = '';
+      var hold = el('div', {class: 'b-hold', 'aria-hidden': 'true'}); hold.appendChild(copy); document.body.appendChild(hold);
+      var pieces = pdfPieces(copy), pics = [], DPI = 220;
+      var done = function () { document.body.classList.remove('b-shooting'); hold.remove(); };
       return pieces.reduce(function (p, q, i) {
         return p.then(function () {
           say('Making page ' + (i + 1) + ' of ' + pieces.length + '…');
@@ -1952,11 +1958,11 @@
           });
         });
       }, Promise.resolve()).then(function () {
-        document.body.classList.remove('b-shooting');
+        done();
         var title = document.title || 'Booklet', name = title.replace(/[\\/:*?"<>|]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 120) + '.pdf';
         pdfMade = {blob: pdfBytes(pics, title), name: name, title: title, pages: pics.length};
         return pdfMade;
-      }, function (e) { document.body.classList.remove('b-shooting'); throw e; });
+      }, function (e) { done(); throw e; });
     });
   }
   // hand the PDF over: the share sheet on a phone (Print, Save to Files), else a download
@@ -1987,10 +1993,11 @@
     if (pdfMade) { givePdf(pdfMade); return; }
     if (b.getAttribute('data-busy')) return;
     b.setAttribute('data-busy', '1'); b.disabled = true; n.textContent = '';
-    makePdf(function (t) { b.textContent = t; }).then(function (m) {
+    makePdf(function (t) { b.textContent = TOUCH ? 'Preparing to print… ' + (t.match(/\d+ of \d+/) || [''])[0] : t; }).then(function (m) {
       b.removeAttribute('data-busy'); b.disabled = false;
       var sheets = fold ? Math.ceil(m.pages / 2) : 0;   // (a folded booklet: two sides to each sheet of paper)
-      b.textContent = (TOUCH ? 'Print or save the PDF' : 'Save the PDF') + ' (' + (fold ? sheets + (sheets === 1 ? ' sheet' : ' sheets') + ', both sides' : m.pages + (m.pages === 1 ? ' page' : ' pages')) + ')';
+      b.textContent = TOUCH ? 'Print' : 'Save the PDF (' + (fold ? sheets + (sheets === 1 ? ' sheet' : ' sheets') + ', both sides' : m.pages + (m.pages === 1 ? ' page' : ' pages')) + ')';
+      if (TOUCH) note = (fold ? sheets + (sheets === 1 ? ' sheet' : ' sheets') + ', both sides, flip on the short edge, then fold.' : m.pages + (m.pages === 1 ? ' page' : ' pages') + ', actual size.') + ' Or Save to Files from the same menu.';
       n.textContent = note;
       if (!TOUCH) givePdf(m);
     }, function (e) { b.removeAttribute('data-busy'); b.disabled = false; b.textContent = 'Try again'; n.textContent = 'The PDF could not be made (' + (e && e.message || e) + ').'; });
