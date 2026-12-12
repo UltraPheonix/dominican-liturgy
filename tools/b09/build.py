@@ -1308,9 +1308,13 @@ except FileNotFoundError: pass
 # "Live now, marked": where a feast has no entry read by eye, its own pieces are taken from this reading when every word is known
 # (machine_ok), and the Office says that it is a machine reading not yet checked by eye (o['machine'])
 DOTS = {}
-for _f in sorted(glob.glob(os.path.join(HERE, 'propers1909_dots*.json'))):
+# OFF (12 Dec 2026, same day): the parse of the dots reading can file one feast's pieces under another when a heading is missed
+# (B. Sebastian Maggi, 16 Dec, got the antiphons of the Exspectatio partus, 18 Dec). Taken only per feast once its chunk is
+# checked (tools/b09/dots_ok.json: titles whose pieces were checked to belong to them).
+_DOTS_OK = set(json.load(open(os.path.join(HERE, 'dots_ok.json')))) if os.path.exists(os.path.join(HERE, 'dots_ok.json')) else set()
+for _f in sorted(glob.glob(os.path.join(HERE, 'propers1909_dots*.json'))) if _DOTS_OK else []:
     for _k, _v in json.load(open(_f, encoding='utf-8')).items():
-        if _v: DOTS[_k.split('|', 1)[1]] = _v
+        if _v and _k.split('|', 1)[1] in _DOTS_OK: DOTS[_k.split('|', 1)[1]] = _v
 PFIX = {}
 try: PFIX = json.load(open(os.path.join(HERE, 'propers_fix.json'), encoding='utf-8'))
 except FileNotFoundError: pass
