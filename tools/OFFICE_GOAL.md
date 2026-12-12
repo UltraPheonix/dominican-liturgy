@@ -167,3 +167,11 @@ word; only where they disagree is the page image read.
   or whose accented form is not attested in the eye-checked texts, are read on the page.
 - proper.py on dots: `B09_OCRDIR=/tmp/b09/ocr_dots B09_PROPERS_OUT=/tmp/b09/propers_dots.json python3 proper.py v1` (53 s) parses
   far more of each feast than the tesseract text did (12-10 Loreto: v1, mat, 9 lessons, laud, v2).
+- v460 put the dots pieces live for 12 days; v461 took them off again: proper.py's chunking misfiled B. Sebastian Maggi (16 Dec)
+  with the Exspectatio partus antiphons (18 Dec). build.py now uses DOTS only for titles in tools/b09/dots_ok.json (none yet).
+  NEXT: check each feast's chunk (its heading on the page, the next feast's heading, the pages) before listing it in dots_ok.json.
+- Where the gaps are (12 Dec, data/office1909, prepcount): 419 of 426 days still show some "in præparatione". Biggest: the
+  Martyrology at Prime (395 days: queued on the laptop right after v2, martyrologium_1890, 194 spreads at 140 dpi); whole
+  Offices of ~30 feasts whose own antiphons are missing (Dedications 11-12, 11-18, B. Peter de Ruffia 11-07, St Jerome 09-30,
+  St Nicholas of Tolentino 09-10, …: lists by `python3 /home/claude/b09w/prepcount.py` style counts); Matins lessons of ~40 days;
+  the Christmas-octave Tempore days (12-31 etc.).
