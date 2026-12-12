@@ -248,3 +248,12 @@
 6. Wednesday St Thomas / monthly St Vincent votive Offices: always as the rubric says; no setting.
 7. Septuagesima, Corpus Christi Thursday votive Alleluias: look it up and decide by the books.
 8. Advent feria memoria in a weekday votive Office: look it up and decide by the books.
+9. St Bartholomew 24 or 25 Aug (p. 719): look it up (Ordo 1913/1916) and decide by the books.
+10. St Bartholomew and St Joachim (only lessons and prayer printed): everything else from the Common.
+11. Feasts of Our Lady: whatever a feast does not print is always filled from the Common of Our Lady (not only where "præter hic posita").
+12. Octave day of St Dominic, which Sunday homily: look it up (Ordo) and decide by the books.
+13. Patrocinium B.M.V. (Ordo 1913 only): include it, following the Ordo 1913.
+14. Dedication of the Church: look it up (does the Order fix a date?) and decide by the books.
+15. St Zedislava: add her to the 1909 calendar with the date and rank the book gives.
+16. Mass, Thursday votive of Christ the Priest, Preface (Ordo: Cross; no Missal rubric found yet): keep looking; find the votive Mass page in the Missal.
+17. Mass, Pent23 Epistle "* Itaque fratres" (M39 p. 303): find what the asterisk means in the Missal and decide by it.
