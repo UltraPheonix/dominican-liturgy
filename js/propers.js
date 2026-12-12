@@ -95,6 +95,7 @@
     });
   });
   window.addEventListener('hashchange', function () { var h = hashBits(); if (h.d && (iso(h.d) !== iso(day) || (h.m || '') !== pick)) { day = h.d; pick = h.m || ''; draw(); } });
-  d.getElementById('psPrint').addEventListener('click', function () { window.open(url('print'), '_blank'); });
+  // (a phone: in the same window, as js/bbuilder.js printBook; the booklet's page has the way back)
+  d.getElementById('psPrint').addEventListener('click', function () { if (window.matchMedia && matchMedia('(pointer: coarse)').matches) location.href = url('print'); else window.open(url('print'), '_blank'); });
   draw();
 })();

@@ -452,6 +452,9 @@
   function stopChecker() { if (checker) { checker.remove(); checker = null; } checking = ''; checkUrl = ''; checkKey = ''; clearTimeout(checkT); }
   function checkReset() {
     FIT = {}; checkQ = [];
+    // a phone: no checking of the other booklets' pages (each laid out whole in a hidden frame: the phone slowed, and the
+    // lines "checking the pages…" never ended; Joseph's recording, 12 Dec 2026)
+    if (NARROW) { stopChecker(); Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { sp.textContent = ''; sp.className = 'bld-fit'; }); return; }
     chosen().forEach(function (b) { var known = st.key && FITU[bookUrl(b, 'embed')]; fitShow(b, known || {checking: true}); });
     // a booklet being checked whose address is still wanted goes on, unless it is now the one shown: the preview lays it
     // out itself (no work done twice); else it stops
@@ -460,7 +463,7 @@
     Array.prototype.forEach.call(ui.books.querySelectorAll('.bld-fit'), function (sp) { if (chosen().indexOf(sp.getAttribute('data-b')) < 0) { sp.textContent = ''; sp.className = 'bld-fit'; } });
   }
   function checkNext() {
-    if (checking || !st.key) return;
+    if (checking || !st.key || NARROW) return;
     var stalled = !pvDone && Date.now() - shownAt >= STALL;
     if (!pvDone && !stalled) return;   // the preview first
     var todo = chosen().filter(function (x) { return !FIT[x] || FIT[x].checking; });
@@ -509,6 +512,9 @@
     if (!b || !st.key) return;
     var coarse = window.matchMedia && matchMedia('(pointer: coarse)').matches;
     if (!coarse && b === P.view && ready && frame.contentWindow) { try { frame.contentWindow.focus(); frame.contentWindow.print(); return; } catch (e) {} }
+    // a phone: in the same window (the app on the home screen opens a new window badly or not at all: Joseph's recording,
+    // 12 Dec 2026); the booklet's page has the way back
+    if (coarse) { location.href = bookUrl(b, 'print'); return; }
     window.open(bookUrl(b, 'print'), '_blank');
   }
   // a new day: its Mass; where the Mass of the day goes with its procession (1960, R. 313: "With the procession: the Mass of

@@ -1752,6 +1752,11 @@
       document.body.appendChild(go); document.body.classList.add('bk-m');
       document.body.insertBefore(tb, document.body.firstChild);
       document.getElementById('bGo').addEventListener('click', function () { pdfFlow(); });
+      // back where it came from (the Propers page, the Booklets page), else the Booklets page
+      tb.querySelector('.b-bar-back').addEventListener('click', function (e) {
+        var r = document.referrer; if (r && r.indexOf(location.origin) === 0 && history.length > 1) { e.preventDefault(); history.back(); }
+      });
+      if (/\/propers\.html/.test(document.referrer || '')) tb.querySelector('.b-bar-back').textContent = '‹ Propers';
     } else {
     var bar = el('div', {class: 'b-bar'}, [
       el('span', {class: 'b-bar-t', text: BOOK_NAME + ' · ' + (SHEET ? sheetTitle() : feastEnglish()) + ' · ' + dateLine(S.date)}),
