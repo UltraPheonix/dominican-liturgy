@@ -38,6 +38,10 @@ Claude's own credits are kept low. Joseph says when to pause and when to start a
   (overnight.py re-reads the queue before every page; battery_guard.sh reads low/high every minute); Joseph's own pause in
   control_state.txt ("paused" = the guard never resumes). Desktop "Reading Monitor.command" opens it. curl to it from
   desktop-commander needs `--noproxy '*'`. The charger is 100 W and still cannot keep up with the reading.
+- Control centre, Mac tab: Mac vitals (CPU, GPU, memory, disk, heat, power, busiest programs), running apps with
+  quit / force quit (Claude, Bionic, Finder protected), keep awake (caffeinate, awake.pid), screen off, lock-in mode
+  (awake + screen off + second readings paused + the apps Joseph ticked closed; control.json lockinApps). Visits are
+  logged in results/monitor_access.log. The reader is GPU-bound (~99%): lock-in mainly cuts charging pauses.
 - **Do not**: install packages on the laptop by any route (pip was refused); delete files there (no delete permission:
   move instead); `pkill -f` a pattern that also matches the command running it.
 
