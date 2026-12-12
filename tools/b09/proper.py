@@ -9,7 +9,7 @@ import offices as O, matins as M, latdict as LD, latcount as LC
 from conform import conform
 import witness as W
 VOL = [None]   # the volume being read (for the second witness)
-HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.path.join(HERE, 'propers1909.json')
+HERE = os.path.dirname(os.path.abspath(__file__)); OUT = os.environ.get('B09_PROPERS_OUT') or os.path.join(HERE, 'propers1909.json')
 CAP = 'A-ZÁÉÍÓÚÝÆŒǼ'
 ANT = r'(?:Ana|Aria|Aha|Aña|Arra|Ant|Atia|Ada|Aiia|An a|Ami|Aúa|Aja|Afa|Aiía|Aüa|Añia|Ana?)\s?[.,*:;]?\s'
 SEC = [('v1', r'Ad I\. Vesperas|Ad i\. Vesperas|In I\. Vesperis'), ('mat', r'Ad Matutinum'), ('n1', r'In I\. Nocturno'),

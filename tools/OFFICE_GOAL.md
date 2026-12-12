@@ -151,3 +151,19 @@ TODO, in order:
 7. Joseph's new requests (10 Dec): the source line above every lesson/reading where the book prints one; English AI translations of everything, labelled "AI translation", to be replaced later by human ones.
 8. Chant for every Hour except Matins (Joseph, 11 Dec 2026: the chants GregoBase has, from any Dominican book, may be used as they are; the rest from the 1862 Antiphonarium by the chant reader, tools/omr/chantreader.py, checked against the scan. Before: 1862 decides; 1933 only where it agrees; list in tools/chant: 472 missing + ~520 to verify), then Martyrology (setting: after Lauds or at Prime; slips/hand changes per decision 3), then Matins chant last.
 Open questions for Joseph: tools/handoff/QUESTIONS_1210.md.
+
+## Status 12 Dec 2026, afternoon — the laptop's readings (READ THIS FIRST when Joseph says "continue")
+Joseph (12 Dec): "let's try to finish up the 1909 office using these methods in the next two or three days … do all of this yourself".
+Method: the eye pass is replaced, where it can be, by two independent machine readings made on Joseph's laptop and compared word by
+word; only where they disagree is the page image read.
+- dots (dots.mocr, ~/Desktop/overnight/overnight.py): whole 1909 Breviary v1 done (results/breviarium_1909_v1/pNNNN.json = pdf page
+  NNNN), v2 finishing 12 Dec ~17:00; then Ordos 1913, 1916, 1890, 1884, Triduum 1927, Hebdomada sancta 1890, Horae diurnae 1903,
+  Completoria 1911/1849, Vesperale 1900 + Suppl. 1923, Officium BMV 1895, Ordo 1944, then the Antiphonarium 1862 text. Bring a
+  book over: on the laptop `tar czf ~/Desktop/overnight/dots_v1.tgz -C results breviarium_1909_v1`, stage it, untar to
+  /home/claude/dots, then `python3 tools/b09/mkdots.py v1` writes /tmp/b09/ocr_dots/v1-NNNN.txt (offices.ocr_page's shape).
+- Vision (the Mac's recogniser, ~/Desktop/overnight/vision_pages.py → results/vision_breviarium_1909_vN/pNNNN.json, lines+boxes).
+- Measured: dots vs the eye-checked fix files ≈ 3-5 real errors per 100 words (mostly a missing accent: fílium/filium, Spíritus;
+  a few letters: mibi, conjúcta, orígne). So dots alone is NOT enough to go live: words where dots and Vision/tesseract disagree,
+  or whose accented form is not attested in the eye-checked texts, are read on the page.
+- proper.py on dots: `B09_OCRDIR=/tmp/b09/ocr_dots B09_PROPERS_OUT=/tmp/b09/propers_dots.json python3 proper.py v1` (53 s) parses
+  far more of each feast than the tesseract text did (12-10 Loreto: v1, mat, 9 lessons, laud, v2).

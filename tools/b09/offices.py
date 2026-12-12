@@ -199,7 +199,7 @@ def is_head(l):
 def caps_line(l):
     let = [c for c in l if c.isalpha()]
     return len(let) >= 4 and sum(c.isupper() for c in let) >= 0.6 * len(let)
-OCRDIR = '/tmp/b09/ocr'   # tools/b09/reocr.sh: tesseract (lat, best) at 300 dpi of the text PDFs, one txt per pdf page
+OCRDIR = os.environ.get('B09_OCRDIR', '/tmp/b09/ocr')   # (B09_OCRDIR=/tmp/b09/ocr_dots: the dots reading, 12 Dec 2026) tools/b09/reocr.sh: tesseract (lat, best) at 300 dpi of the text PDFs, one txt per pdf page
 ACC = str.maketrans('üïöàèìòùÜâêîôûäãõñ', 'úíóáéíóúÚáéíóúááón')
 def ocr_page(vol, p):
     f = os.path.join(OCRDIR, '%s-%04d.txt' % (vol, p))
