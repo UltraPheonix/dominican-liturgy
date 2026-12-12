@@ -1209,7 +1209,10 @@
     var TXT = function (la, en) { if (SL === 'both') pair(la || '', en || '', {size: 760, lop: 0.12}); else paraEn(en || la || ''); };
     var inc = (function () { var i0 = seq.filter(function (x) { return x.t === 'chant' && x.p === 'in'; })[0]; var t = i0 && (TX['c:' + (i0.c.id || '')] || i0.c.vtext || ''); return t ? t.split(/\s+/).slice(0, 3).join(' ').replace(/[,.:;*]+$/, '') : ''; })();
     var col = A.massColor ? A.massColor(S.key, S.date) : '';
-    setTimeout(function () { document.title = BOOK_NAME + ' — ' + sheetTitle() + ' ' + iso(S.date); }, 0);   // the file's name, as the sheet's title
+    setTimeout(function () {   // the file's name and the bar, as the sheet's own title
+      document.title = BOOK_NAME + ' — ' + sheetTitle() + ' ' + iso(S.date);
+      var bt = document.querySelector('.b-bar-t'); if (bt) bt.textContent = BOOK_NAME + ' · ' + sheetTitle() + ' · ' + dateLine(S.date);
+    }, 0);
     U(el('div', {class: 's-title'}, [el('div', {class: 's-cr', 'aria-hidden': 'true', text: '✠'}), el('div', {class: 's-t1', text: 'Traditional Latin Mass · Dominican Rite'}),
       el('div', {class: 's-t2', text: sheetTitle()}),
       el('div', {class: 's-t3'}, ['Mass Proper · ' + dateLine(S.date) + ' · ' + (function () { var di = {}; try { di = A.dayInfo(S.date) || {}; } catch (e) {} return sheetCommon(di) ? feastEnglish() + ' · ' : ''; })() + 'Mass ', inc ? el('i', {text: inc}) : '', col ? ' · ' + String(col).toLowerCase() : ''])]), {keep: true});
@@ -1227,7 +1230,7 @@
       if (it.t === 'oratio' && it.extra) {
         var my = A.moreText(it, false);
         var ct = it.p && it.p.title || '';
-        U(el('p', {class: 's-com', text: /^Commemorati/i.test(ct) ? ct : 'Commemoration' + (ct ? (/^(of|for|the)\b/i.test(ct) ? ' ' : ' of ') + ct : '')}), {keep: true});
+        U(el('p', {class: 's-com', text: /^Commemorati/i.test(ct) ? ct : 'Commemoration' + (ct ? (/^(of|for|the|against|in|at|on|to)\b/i.test(ct) ? ' ' : ' of ') + ct : '')}), {keep: true});
         TXT(my.la, my.en); return;
       }
       if (it.t === 'oratio') { SH(ORN[it.k] || 'Prayer'); TXT(it.x[0], it.x[1]); return; }
@@ -1737,16 +1740,30 @@
     var root = document.getElementById('book');
     root.innerHTML = '';
     var link = function (b) { var q = new URLSearchParams(location.search); q.set('b', b); q.delete('embed'); q.delete('print'); return '?' + q.toString() + location.hash; };
+    // a phone (Joseph, 12 Dec 2026: "too many buttons, especially on this page"): the way back, the title, and one button
+    // under the bar, which makes the PDF and then prints or saves it (makePdf); the pages fitted to the screen (fit)
+    if (TOUCH) {
+      var tb = el('div', {class: 'b-bar b-bar-m'}, [
+        el('a', {class: 'b-bar-back', href: 'booklet.html' + location.hash, text: '‹ Booklets'}),
+        el('span', {class: 'b-bar-t', text: BOOK_NAME + ' · ' + (SHEET ? sheetTitle() : feastEnglish()) + ' · ' + dateLine(S.date)}),
+        el('span', {class: 'b-bar-s', id: 'bStatus', text: 'Laying out the pages…'})]);
+      var go = el('div', {class: 'b-go'}, [el('button', {type: 'button', id: 'bGo', class: 'b-go-b', text: 'Make the PDF', disabled: ''}),
+        el('p', {class: 'b-go-n', id: 'bGoN', text: ''})]);
+      document.body.insertBefore(go, document.body.firstChild);
+      document.body.insertBefore(tb, document.body.firstChild);
+      document.getElementById('bGo').addEventListener('click', function () { pdfFlow(); });
+    } else {
     var bar = el('div', {class: 'b-bar'}, [
-      el('span', {class: 'b-bar-t', text: BOOK_NAME + ' · ' + feastEnglish() + ' · ' + dateLine(S.date)}),
+      el('span', {class: 'b-bar-t', text: BOOK_NAME + ' · ' + (SHEET ? sheetTitle() : feastEnglish()) + ' · ' + dateLine(S.date)}),
       el('span', {class: 'b-bar-s', id: 'bStatus', text: 'Laying out the pages…'}),
       el('a', {href: 'booklet.html' + location.hash, text: 'Builder'}),
       el('a', {href: link('choir'), text: 'Choir'}), el('a', {href: link('priest'), text: 'Priest'}), el('a', {href: link('cong'), text: 'People'}), el('a', {href: link('read'), text: 'Readings'}),
-      el('button', {type: 'button', id: 'bPdf', class: 'b-bar-pdf', text: 'Make PDF'}),
-      el('button', {type: 'button', id: 'bPrint', text: TOUCH ? 'Print' : 'Print / Save as PDF'})]);
+      el('button', {type: 'button', id: 'bPdf', class: 'b-bar-pdf', text: 'Save PDF'}),
+      el('button', {type: 'button', id: 'bPrint', text: 'Print'})]);
     document.body.insertBefore(bar, document.body.firstChild);
     document.getElementById('bPrint').addEventListener('click', function () { window.print(); });
     document.getElementById('bPdf').addEventListener('click', function () { pdfFlow(); });
+    }
     var seq = api.massSequence(M, S.parts);
     var fonts = ['16px "EB Garamond"', 'italic 16px "EB Garamond"', '500 16px "EB Garamond"', '600 16px "EB Garamond"', '16px Versiculum'];
     Promise.all(fonts.map(function (f) { return document.fonts.load(f); })).then(loadProc).then(function () {
@@ -1838,7 +1855,7 @@
         if (SET) window.__bkOutline = setOutline(seq, m0, m1);
         document.getElementById('bStatus').textContent = (pages.length + (SHEET ? 0 : 1)) + ' pages · ready to print';
         document.body.classList.add('b-ready');
-        if (EMBED) { fit(); window.addEventListener('resize', fit); }
+        if (EMBED || TOUCH) { fit(); window.addEventListener('resize', fit); }
         // the pages whose text runs past the foot of a column, for the builder's summary (Joseph, 4 Dec 2026)
         var over = [];
         Array.prototype.forEach.call(document.querySelectorAll('.b-page'), function (pg, pi) {
@@ -1849,7 +1866,8 @@
         tell({ready: true, pages: pages.length + (SHEET ? 0 : 1), over: over});
         // printed only when the pictures have come (at most 20 s), so that none prints blank on a slow phone
         // (a phone: the print window opens only from a tap, so the booklet asks for one: Joseph's iPhone, 12 Dec 2026)
-        if (AUTOPRINT) picturesIn(20000).then(function () { if (TOUCH) printPrompt(); else setTimeout(function () { window.print(); }, 400); });
+        if (TOUCH) picturesIn(20000).then(function () { var b = document.getElementById('bGo'); if (b) b.disabled = false; if (AUTOPRINT) pdfFlow(); });
+        else if (AUTOPRINT) picturesIn(20000).then(function () { setTimeout(function () { window.print(); }, 400); });
       });
     }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; tell({error: e.message}); if (window.console) console.error(e); });
   }
@@ -1859,8 +1877,8 @@
   // shrunk, half way down the sheet and split over two). Safari on the iPhone prints a web page inside margins of its own,
   // with the address and date at the head and foot, and does not let the page choose the paper: no layout survives that.
   // A PDF is printed as it is. So each printed sheet is drawn as it shows on the screen (modern-screenshot, at about
-  // 220 dots to the inch), turned as the printed page turns it (bindPages: fronts a quarter turn one way, backs the other,
-  // for the usual long-edge two-sided setting) and put on a page of the paper chosen, and the pages are written out as a
+  // 220 dots to the inch) and put on a page of the paper chosen (a folded sheet as it is, landscape: Joseph, 12 Dec 2026,
+  // the sheets turned onto upright pages showed sideways), and the pages are written out as a
   // PDF (pdfBytes: JPEG pictures, one to a page). Then the phone's share sheet: Print, or Save to Files.
   function loadScript(src) {
     return new Promise(function (ok, no) { var t = document.createElement('script'); t.src = src; t.onload = ok; t.onerror = no; document.head.appendChild(t); });
@@ -1870,8 +1888,8 @@
     var root = document.getElementById('book'), LET = PAPER === 'letter', PW = LET ? 215.9 : 210, PH = LET ? 279.4 : 297;
     var sh = root.querySelectorAll('.b-sheet');
     if (sh.length) return Array.prototype.map.call(sh, function (n, i) {
-      var w = n.offsetWidth / MM, h = n.offsetHeight / MM;   // landscape: the upright page is h by w
-      return {node: n, turn: i % 2 ? -1 : 1, page: [h, w], box: [0, 0, h, w]};
+      var w = n.offsetWidth / MM, h = n.offsetHeight / MM;   // landscape, as it is folded and read
+      return {node: n, turn: 0, page: [w, h], box: [0, 0, w, h]};
     });
     return Array.prototype.map.call(root.querySelectorAll(':scope > .b-page, :scope > .b-ppage > .b-page'), function (n) {
       var w = n.offsetWidth / MM, h = n.offsetHeight / MM, k = Math.min(PW / w, PH / h);
@@ -1954,38 +1972,28 @@
     var u = URL.createObjectURL(m.blob), a = el('a', {href: u, download: m.name});
     document.body.appendChild(a); a.click(); a.remove(); setTimeout(function () { URL.revokeObjectURL(u); }, 60000);
   }
-  // the flow, from a button: make (with progress), then a second tap to share (the phone opens its share sheet only
-  // straight from a tap, and making the PDF takes some seconds)
-  function pdfFlow(btn) {
-    var box = document.querySelector('.b-pdf') || el('div', {class: 'b-pdf', role: 'status'});
-    var bar = document.querySelector('.b-bar'), pp = document.querySelector('.b-pp');
-    if (!box.parentNode) { if (pp) pp.querySelector('.b-pp-in').appendChild(box); else if (bar && bar.nextSibling) bar.parentNode.insertBefore(box, bar.nextSibling); else document.body.insertBefore(box, document.body.firstChild); }
-    var say = function (t) { box.textContent = t; };
-    say('Making the PDF…');
-    makePdf(say).then(function (m) {
-      box.textContent = '';
-      var go = el('button', {type: 'button', class: 'b-pdf-go', text: TOUCH ? 'Print or save the PDF (' + m.pages + ' pages)' : 'Save the PDF (' + m.pages + ' pages)'});
-      go.addEventListener('click', function () { givePdf(m); });
-      box.appendChild(go);
-      box.appendChild(el('p', {class: 'b-pdf-n', text: (BIND === 'fold' || BIND === 'foldbig') ?
-        'In the print settings: both sides (flip on the long edge), then fold each sheet in half. The pages look sideways on the screen: that is how they go on the paper.' :
-        'Print it at 100% (actual size).'}));
+  // the flow: make (with progress), then a second tap to print or save (the phone opens its share sheet only straight
+  // from a tap, and making the PDF takes some seconds). On a phone, the one button under the bar (#bGo); else a line
+  // under the bar, and the file saved at once.
+  function pdfFlow() {
+    var fold = BIND === 'fold' || BIND === 'foldbig';
+    var note = fold ? 'Print on both sides, flipping on the short edge, then fold the sheets in half, one inside the other.' : 'Print at actual size (100%).';
+    var b = document.getElementById('bGo'), n = document.getElementById('bGoN');
+    if (!b) {
+      var box = document.querySelector('.b-pdf');
+      if (!box) { box = el('div', {class: 'b-pdf b-go'}, [el('button', {type: 'button', id: 'bGo', class: 'b-go-b'}), el('p', {class: 'b-go-n', id: 'bGoN'})]); var bar = document.querySelector('.b-bar'); bar.parentNode.insertBefore(box, bar.nextSibling); box.querySelector('button').addEventListener('click', function () { pdfFlow(); }); }
+      b = document.getElementById('bGo'); n = document.getElementById('bGoN');
+    }
+    if (pdfMade) { givePdf(pdfMade); return; }
+    if (b.getAttribute('data-busy')) return;
+    b.setAttribute('data-busy', '1'); b.disabled = true; n.textContent = '';
+    makePdf(function (t) { b.textContent = t; }).then(function (m) {
+      b.removeAttribute('data-busy'); b.disabled = false;
+      var sheets = fold ? Math.ceil(m.pages / 2) : 0;   // (a folded booklet: two sides to each sheet of paper)
+      b.textContent = (TOUCH ? 'Print or save the PDF' : 'Save the PDF') + ' (' + (fold ? sheets + (sheets === 1 ? ' sheet' : ' sheets') + ', both sides' : m.pages + (m.pages === 1 ? ' page' : ' pages')) + ')';
+      n.textContent = note;
       if (!TOUCH) givePdf(m);
-    }, function (e) { say('The PDF could not be made (' + (e && e.message || e) + '). Use Print instead.'); });
-  }
-  function printPrompt() {
-    var box = el('div', {class: 'b-pp', role: 'region', 'aria-label': 'Print'}, [el('div', {class: 'b-pp-in'}, [
-      el('p', {class: 'b-pp-t', text: 'The booklet is ready'}),
-      el('button', {type: 'button', class: 'b-pp-go', text: 'Make the PDF to print'}),
-      el('p', {class: 'b-pp-n', text: 'A phone prints a web page with margins and headers of its own, so the booklet is made into a PDF here, ' +
-        'page for page, for ' + (PAPER === 'letter' ? 'Letter' : 'A4') + ' paper.'}),
-      el('button', {type: 'button', class: 'b-pp-x', text: 'Just look at it'})])]);
-    box.querySelector('.b-pp-go').addEventListener('click', function () { this.remove(); pdfFlow(); });
-    box.querySelector('.b-pp-x').addEventListener('click', function () { box.remove(); });
-    // at the top, in the page's flow and on its left edge: a phone shows a booklet page wider than the screen at full size,
-    // so a box centred on the page or fixed to it would sit off the screen
-    var bar = document.querySelector('.b-bar'); if (bar && bar.nextSibling) bar.parentNode.insertBefore(box, bar.nextSibling); else document.body.insertBefore(box, document.body.firstChild);
-    window.scrollTo(0, 0);
+    }, function (e) { b.removeAttribute('data-busy'); b.disabled = false; b.textContent = 'Try again'; n.textContent = 'The PDF could not be made (' + (e && e.message || e) + ').'; });
   }
   function picturesIn(cap) {
     var ims = Array.prototype.slice.call(document.querySelectorAll('#book img'));
@@ -2035,11 +2043,9 @@
     var N = pgs.length, LET = PAPER === 'letter', big = BIND === 'foldbig';
     var sheetW = big ? (LET ? 431.8 : 420) : (LET ? 279.4 : 297), sheetH = big ? (LET ? 279.4 : 297) : (LET ? 215.9 : 210);
     var pw = G.pageW / MM, ph = G.pageH / MM, slotW = sheetW / 2, sc = Math.min(slotW / pw, sheetH / ph);
-    // printed upright: each landscape sheet turned onto an upright page, the fronts a quarter turn one way and the backs the
-    // other, so that the printer's usual two-sided setting (flip on the long edge) gives both sides the same way up
-    sty('@page{size:' + sheetH + 'mm ' + sheetW + 'mm;margin:0}@media print{.b-psheet{position:relative;width:' + sheetH + 'mm;height:' + (sheetW - .5) + 'mm;overflow:hidden;break-after:page;page-break-after:always}' +
-      '.b-psheet:last-child{break-after:auto;page-break-after:auto}.b-psheet > .b-sheet.b-sheet{position:absolute;left:0;top:0;margin:0;transform-origin:top left;break-after:auto;page-break-after:auto}' +
-      '.b-psheet.f > .b-sheet{transform:translateX(' + sheetH + 'mm) rotate(90deg)}.b-psheet.b > .b-sheet{transform:translateY(' + sheetW + 'mm) rotate(-90deg)}}');
+    // the sheets as they are, landscape (Joseph, 12 Dec 2026: the sheets turned onto upright pages showed sideways): print on
+    // both sides, flipping on the short edge; the PDF (makePdf) is the same, and is what a phone prints
+    sty('@page{size:' + sheetW + 'mm ' + sheetH + 'mm;margin:0}');
     var sides = [];
     for (var i = 0; i < N / 4; i++) { sides.push([N - 1 - 2 * i, 2 * i]); sides.push([2 * i + 1, N - 2 - 2 * i]); }
     sides.forEach(function (pr) {
@@ -2049,11 +2055,11 @@
         var pg = pgs[n]; pg.style.transform = sc < 1 ? 'scale(' + sc + ')' : ''; pg.style.marginTop = ((sheetH - ph * sc) / 2) + 'mm';
         pg.style.marginLeft = ((slotW - pw * sc) / 2) + 'mm'; slot.appendChild(pg); sh.appendChild(slot);
       });
-      var ps = el('div', {class: 'b-psheet ' + (sides.indexOf(pr) % 2 ? 'b' : 'f')}); ps.appendChild(sh); root.appendChild(ps);
+      root.appendChild(sh);
     });
     document.body.classList.add('bound-fold');
     var s0 = root.querySelector('.b-sheet'); if (s0) G.pageW = s0.offsetWidth;
-    if (EMBED) fit();
+    if (EMBED || TOUCH) fit();
   }
   function tell(o) {
     if (!EMBED || window.parent === window) return;

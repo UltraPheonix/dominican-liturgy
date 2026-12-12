@@ -32,7 +32,7 @@
   function marks() {
     [].forEach.call(d.querySelectorAll('#psOpts [data-k]'), function (b) { b.setAttribute('aria-pressed', String(O[b.getAttribute('data-k')] === b.getAttribute('data-v'))); });
     foot.textContent = O.bind === 'fold'
-      ? 'Folded booklet: two small pages to each side of the paper. Print on both sides (the usual setting, flip on the long edge), then fold in half.'
+      ? 'Folded booklet: two small pages to each side of the paper. Print on both sides, flipping on the short edge, then fold in half.'
       : 'Single pages: the sheet on whole ' + (O.paper === 'letter' ? 'Letter' : 'A4') + ' pages, printed one to a side.';
     foot.appendChild(d.createTextNode(' More choices on the ')); var a = d.createElement('a'); a.href = 'booklet.html'; a.textContent = 'Booklets'; foot.appendChild(a); foot.appendChild(d.createTextNode(' page.'));
   }

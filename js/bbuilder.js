@@ -24,7 +24,7 @@
   var BIND_NOTE = {sheets: 'one page to a sheet: staple in the corner',
     side: 'printed on one side, with a binding margin on the left for staples or a spiral',
     side2: 'printed on both sides (flip on the long edge), the binding margin on the inner edge',
-    fold: 'two pages to each side of the paper: print on both sides (the usual setting, flip on the long edge), fold in half and staple at the fold (A4 → A5, Letter → half-Letter, pages reduced)',
+    fold: 'two pages to each side of the paper: print on both sides, flip on the short edge, fold in half and staple at the fold (A4 → A5, Letter → half-Letter, pages reduced)',
     foldbig: 'the same at full size, on A3 (or Tabloid) paper folded to A4 (or Letter)'};
   // the design of the booklets (Joseph chose Disegno, 3 Dec 2026; the others stay as options) and the Canon's border
   var DESIGNS = [['disegno', 'Disegno'], ['classic', 'Classic'], ['fiesole', 'Fiesole'], ['woodcut', 'Woodcut'], ['choirbook', 'Choirbook']];
