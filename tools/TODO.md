@@ -1,3 +1,5 @@
+> Superseded 13 Dec 2026 by the master list in /TODO.md (open items copied there). Kept as history.
+
 # Whole-site TODO (2026-11-26 12:50, live sw propria-v89). Rule: pre-1955 Dominican rite only; Dominican sources only; no inferred chant.
 
 ## A. 1909 Office — live errors (fix first)
