@@ -221,7 +221,8 @@
     // the booklets, and Options
     tabsEl = el('div', {class: 'bv-books', role: 'tablist', 'aria-label': 'Booklet', onkeydown: tabKey});
     ui.optBtn = el('button', {type: 'button', class: 'bv-opt', 'aria-expanded': 'false', 'aria-controls': 'bv-panel', onclick: function () { openPanel(!box.classList.contains('bv-open')); }}, [
-      el('span', {'aria-hidden': 'true', text: '⚙'}), el('span', {text: 'Options'})]);
+      el('span', {class: 'bv-gear'}), el('span', {text: 'Options'})]);
+    ui.optBtn.querySelector('.bv-gear').innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3.2"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>';   // (a drawn wheel: the ⚙ sign is a coloured picture on the iPhone)
     head.appendChild(el('div', {class: 'bv-row'}, [tabsEl, ui.optBtn]));
     // the pages
     frame = el('iframe', {title: 'The booklet', loading: 'eager'});
@@ -250,7 +251,7 @@
     add('priest office', sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'brief directions, or the Ritus servandus in full'));
     add('priest', sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'its rubrics in the book, or in the illuminated border'));
     ui.xbox = el('div', {class: 'bld-x'});
-    add(MASSB, sec('Also on this day', [ui.xbox], 'in the booklets unless unticked'));
+    ui.xSec = sec('Also on this day', [ui.xbox], 'in the booklets unless unticked'); add(MASSB, ui.xSec);
     add(MASSB + ' office', sec('Layout', [seg(LAYS, P.lay, function (v) { P.lay = v; lsSet('bkLay', v); refresh(true); }, 'Layout')], 'big notes on full pages, a pocket book on half pages, or compact two-column pages'));
     add(MASSB + ' office', sec('Design', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(DESIGNS, P.style, function (v) { P.style = v; lsSet('bkStyle', v); refresh(true); }, 'Design'))]));
     add(ALLB, sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
@@ -263,11 +264,24 @@
     ui.pallNote = el('p', {class: 'bld-pnote', hidden: ''});
     add(MASSB, el('section', {class: 'bld-sec'}, [ui.printAll, ui.pallNote, ui.books]));
     var shade = el('div', {class: 'bv-shade', onclick: function () { openPanel(false); }});
-    box.appendChild(head); box.appendChild(mainB); box.appendChild(foot); box.appendChild(shade); box.appendChild(pan);
+    box.appendChild(head); box.appendChild(mainB); box.appendChild(foot);
+    // the foot held just above the menu at the foot of a phone's screen, whatever its height (the iPhone's adds the home bar)
+    var footAt = function () {
+      var nav = document.querySelector('.top .nav'), r = nav && nav.getBoundingClientRect(), fixed = nav && getComputedStyle(nav).position === 'fixed' && r.top > window.innerHeight / 2;
+      foot.style.bottom = fixed ? Math.max(0, Math.round(window.innerHeight - r.top)) + 'px' : '';
+      foot.classList.toggle('bv-foot-nav', !!fixed);
+    };
+    footAt(); setTimeout(footAt, 500); window.addEventListener('resize', footAt);
+    // the panel and its shade at the top of the page, not in the builder: a parent that is moved or animated (the page's
+    // entrance on the iPhone) holds fixed things to itself, and the shade then dimmed the whole page while the panel sat
+    // out of sight (Joseph's recording, 12 Dec 2026: "glitchy … look at that")
+    Array.prototype.forEach.call(document.querySelectorAll('body > .bv-panel, body > .bv-shade'), function (x) { x.remove(); });
+    pan.setAttribute('data-view', P.view || ''); document.body.appendChild(shade); document.body.appendChild(pan); ui.panel = pan; ui.shade = shade;
   }
   function openPanel(on) {
     box.classList.toggle('bv-open', on); ui.optBtn.setAttribute('aria-expanded', on ? 'true' : 'false');
-    if (on) { var d = ui.panel || box.querySelector('.bv-panel'); d.scrollTop = 0; }
+    ui.panel.classList.toggle('on', on); ui.shade.classList.toggle('on', on);
+    if (on) ui.panel.scrollTop = 0;
   }
   // Print: a computer prints the booklet shown (Chrome, Firefox, Edge); a phone, an iPad and Safari print the PDF made from it
   // (js/booklet.js makePdf, in the frame): the browser there prints a page within margins and headers of its own
@@ -357,7 +371,7 @@
     var X = st.key ? XF(A) : [];
     if (!keepX || !P.x) P.x = null;
     ui.xbox.innerHTML = '';
-    if (!X.length) ui.xbox.appendChild(el('p', {class: 'bld-none', text: 'Nothing else on this day.'}));
+    if (ui.xSec) ui.xSec.hidden = !X.length;   // (shown only when the day has something more)
     X.forEach(function (x) {
       var on = P.x ? P.x.indexOf(x.id) >= 0 : x.on;
       ui.xbox.appendChild(el('label', {class: 'bld-chk'}, [
@@ -373,7 +387,7 @@
     var ch = chosen();
     var tabs = ch.concat(['sheet', 'office']);
     if (tabs.indexOf(P.view) < 0) P.view = tabs[0];
-    box.setAttribute('data-view', P.view);
+    box.setAttribute('data-view', P.view); if (ui.panel) ui.panel.setAttribute('data-view', P.view);
     ui.panTitle.textContent = 'Options · ' + LONG[P.view];
     ui.dayBtn.textContent = DAYS[d.getDay()].slice(0, 3) + ' ' + d.getDate() + ' ' + MONTHS[d.getMonth()].slice(0, 3) + (d.getFullYear() !== new Date().getFullYear() ? ' ' + d.getFullYear() : '');
     ui.sel.hidden = P.view === 'office' || ui.sel.options.length < 2;
@@ -422,6 +436,7 @@
     ui.printAll.textContent = 'Print all ' + ({2: 'two', 3: 'three', 4: 'four'}[chosen().length] || '') + ' Mass booklets';
     ui.printAll.disabled = !st.key;
     if (url === shown) return;
+    PDF = null; pdfFor = ''; ui.go.disabled = true; ui.go.textContent = 'Print';   // (not the booklet shown before)
     pvDone = false; shownAt = Date.now();
     checkReset();
     clearTimeout(timer);

@@ -522,23 +522,27 @@ body.bk-m{padding-bottom:120px}
 /* Options: a panel from the right on a computer, from the foot on a phone */
 .bv-shade{display:none}
 .bv-panel{position:fixed;z-index:60;top:0;right:0;bottom:0;width:min(420px,100vw);box-sizing:border-box;overflow-y:auto;background:var(--paper);box-shadow:-6px 0 24px rgba(0,0,0,.18);padding:0 18px 30px;transform:translateX(105%);transition:transform .22s ease;visibility:hidden}
-#bld.bv-open .bv-panel{transform:none;visibility:visible}
-#bld.bv-open .bv-shade{display:block;position:fixed;inset:0;z-index:59;background:rgba(0,0,0,.28)}
+.bv-panel.bv-panel.on{transform:none;visibility:visible}
+.bv-shade.on{display:block;position:fixed;inset:0;z-index:59;background:rgba(0,0,0,.28)}
 .bv-phead{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--paper);padding:14px 0 10px;border-bottom:1px solid var(--line);margin-bottom:6px}
 .bv-ptitle{margin:0;font-family:var(--caps);letter-spacing:.06em;font-weight:400;font-size:17px}
 .bv-done{min-height:38px;padding:0 16px;border:0;border-radius:19px;background:var(--ink);color:var(--paper);font-family:var(--caps);letter-spacing:.06em;cursor:pointer}
-#bld[data-view] .bv-panel [data-for]{display:none}
-#bld[data-view="choir"] .bv-panel [data-for~="choir"], #bld[data-view="priest"] .bv-panel [data-for~="priest"], #bld[data-view="cong"] .bv-panel [data-for~="cong"],
-#bld[data-view="read"] .bv-panel [data-for~="read"], #bld[data-view="sheet"] .bv-panel [data-for~="sheet"], #bld[data-view="office"] .bv-panel [data-for~="office"]{display:block}
-#bld .bv-panel .bld-sec[hidden]{display:none!important}
+.bv-panel[data-view] [data-for]{display:none}
+.bv-panel[data-view="choir"] [data-for~="choir"], .bv-panel[data-view="priest"] [data-for~="priest"], .bv-panel[data-view="cong"] [data-for~="cong"],
+.bv-panel[data-view="read"] [data-for~="read"], .bv-panel[data-view="sheet"] [data-for~="sheet"], .bv-panel[data-view="office"] [data-for~="office"]{display:block}
+.bv-panel .bld-sec[hidden]{display:none!important}
 @media (max-width:760px){
   .bv-head{padding:10px 12px 8px}
   .bv-chip{padding:0 10px;font-size:13px}
   .bv-step{width:36px;height:36px}
   .bv-panel{top:auto;left:0;right:0;width:auto;max-height:80vh;border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.2);transform:translateY(105%)}
-  body.shell .bv-foot{bottom:calc(50px + env(safe-area-inset-bottom))}   /* above the menu at the foot of the screen */
   .bv-opt span + span{display:none}   /* Options: the wheel alone */
   .bv-opt{width:40px;justify-content:center;padding:0}
   .bv-frame iframe{height:75vh}
 }
 @media print{.bv-head,.bv-foot,.bv-panel,.bv-shade{display:none!important}}
+
+.bv-gear{display:inline-flex}
+.bv-foot.bv-foot-nav{padding-bottom:10px}   /* above the menu: the home bar is the menu's (js/bbuilder.js footAt) */
+@media (max-width:760px){ .bv-books .bld-tab{font-size:13px;padding:0 11px;min-height:36px} .bv-opt{height:38px;width:38px} }
+.bv-foot.bv-foot-nav::after{content:'';position:absolute;left:0;right:0;top:100%;height:24px;background:var(--paper)}   /* no gap above the menu */
