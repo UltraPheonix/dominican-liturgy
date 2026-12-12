@@ -12,9 +12,9 @@
     ['choir', 'Choir Book', 'The chants in square notation: the propers, the Ordinary, the responses'],
     ['priest', 'Priest’s Missal', 'The Order of Mass with the propers, rubrics in red; at a sung Mass the priest’s chants'],
     ['cong', 'People’s Booklet', 'The whole Mass in Latin and English, with the postures'],
-    ['read', 'Readings', 'The lessons, Epistle and Gospel set to their tones, for the ministers (sung Masses)'],
-    // (Joseph, 11 Dec 2026, after extraordinaryform.org's sheets)
-    ['sheet', 'Propers Sheet', 'The day’s propers in English (or with the Latin beside), on small pages to fold']];
+    ['read', 'Readings', 'The lessons, Epistle and Gospel set to their tones, for the ministers (sung Masses)']];
+  // the Propers Sheet has one page of its own, propers.html (Joseph, 12 Dec 2026: "unify the propers sheet and the booklet
+  // view … the quick propers sheet actually works"): listed here with the booklets, it opens there, at this day and Mass
   var FORMS = [['low', 'Low'], ['sung', 'Sung'], ['solemn', 'Solemn'], ['conv', 'Conventual']];
   var TRS = [['facing', 'Facing'], ['below', 'Below'], ['none', 'None']];
   var PAPERS = [['a4', 'A4'], ['letter', 'Letter']];
@@ -235,11 +235,16 @@
       var nm = el('button', {type: 'button', class: 'bld-bkname', 'data-b': b[0], title: 'Show it in the preview', onclick: function () { P.view = b[0]; refresh(true); }}, [el('b', {text: b[1]}), el('span', {text: b[2]})]);
       ui.books.appendChild(el('div', {class: 'bld-bk'}, [cb, el('span', {class: 't'}, [nm, el('span', {class: 'bld-fit', 'data-b': b[0]})]), pb]));
     });
+    ui.books.appendChild(el('div', {class: 'bld-bk'}, [el('span', {class: 't'}, [el('span', {class: 'bld-bkname bld-bkname-x'}, [el('b', {text: 'Propers Sheet'}),
+      el('span', {text: 'The day’s propers in English, or with the Latin beside: on its own page'})])]),
+      el('button', {type: 'button', class: 'bld-pbtn', text: 'Open ›', onclick: function () {
+        if (!st.key) return;
+        location.href = 'propers.html#' + iso(st.date) + '&m=' + encodeURIComponent(st.key);
+      }})]));
     // all of them at once (Joseph, 4 Dec 2026: "Print all four"): one after another, each in the browser's print window
     ui.printAll = el('button', {type: 'button', class: 'bld-pall', text: 'Print all', onclick: function () { printAll(); }});
     ui.pallNote = el('p', {class: 'bld-pnote', hidden: ''});
     side.appendChild(only('mass', sec('Booklets', [ui.books, ui.printAll, ui.pallNote])));
-    put(only('mass', sec('Propers Sheet', [seg([['en', 'English'], ['both', 'Latin and English']], P.sl, function (v) { P.sl = v; lsSet('bkSheetLang', v); if (P.view === 'sheet') refresh(true); else P.view = 'sheet', refresh(true); }, 'Propers Sheet')], 'the language of the sheet')), true);
     side.appendChild(only('office', officeSec()));
     put(only('mass', sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none')), true);
     put(sec('Layout', [seg(LAYS, P.lay, function (v) { P.lay = v; lsSet('bkLay', v); refresh(true); }, 'Layout')], 'big notes and type on A4; a pocket book on half pages; or the compact two-column pages'), true);
