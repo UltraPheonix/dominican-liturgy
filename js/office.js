@@ -744,8 +744,8 @@
         if (rk) {
           var vesp = (hour === 'Vespera' || hour === 'Completorium') && rk.vesperae.of === 'next', rk2 = vesp ? ork(addDays(d, 1)) : rk;
           if (rk2 && sameOffice(vesp ? {t: day.tv && day.tv.length ? day.tv : day.t} : day, rk2)) $('#dayRank').textContent = rk2.rank + (vesp ? ' · I Vespers' : '');
-          else if (rk2) note = '<p class="o-note o-1954">In the Breviary of 1954 ' + (vesp ? 'these Vespers are the first Vespers of ' : 'the Office of this day is ') +
-            esc((rk2.title || 'the day of the Time') + ' (' + rk2.rank + ')') + '. The text below still follows the 1962 calendar of the source; this day is being rebuilt to the pre-1955 Breviary.</p>';
+          // one short line (Joseph, 12 Dec 2026: declutter; was a paragraph)
+          else if (rk2) note = '<p class="o-note o-1954">1954: ' + (vesp ? 'I Vespers of ' : '') + esc(rk2.title || 'the day of the Time') + '. Text below: the 1962 calendar, for now.</p>';
         }
         $('#dayMeta').textContent = shortDate(d);
         // the title and rank kept for the next visit to this Hour, which office.html writes before the scripts have run

@@ -271,7 +271,7 @@ body.pg-lib .prose .dedication { border: 0; padding: 0; margin: 0 0 22px; color:
   body.pg-office .day-t .day-sub { display: none; }
   body.pg-office .o-head h1 { font-size: 21px; }
   body.pg-office .o-sub { font-size: 15px; margin-bottom: 12px; }
-  .lib-nav { margin: -4px -18px 16px; padding: 0 8px; flex-wrap: wrap; justify-content: center; overflow: visible; row-gap: 0; }
+  .lib-nav { margin: -4px -18px 16px; padding: 0 8px; flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; }   /* one row, scrolled (Joseph, 12 Dec 2026: declutter) */
   .lib-nav a { font-size: 13px; padding: 9px 9px; }
   body.pg-lib .prose h1 { margin-bottom: 10px; }
   body.pg-lib .prose .rb-src, body.pg-lib .prose .pr-src { font-size: 15.5px; }

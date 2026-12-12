@@ -31,6 +31,7 @@
       sub.appendChild(a);
     });
     inner.insertBefore(sub, inner.firstChild);
+    var cur = sub.querySelector('[aria-current]'); if (cur && cur.offsetLeft + cur.offsetWidth > sub.clientWidth) sub.scrollLeft = cur.offsetLeft - 20;   // the page's own tab in sight
   }
 
   // ---- search
@@ -567,7 +568,8 @@
     sync();
   }
   // the first visit: ask "I am" before anything else (Joseph, 3 Dec 2026, 10:50), in the page, under the title
-  if (!getRole() && !load('roleAsked') && !/[#&]ordo=/.test(location.hash)) {
+  // (no longer asked: Joseph, 12 Dec 2026, decluttering; the part is chosen in Settings, I am)
+  if (false && !getRole() && !load('roleAsked') && !/[#&]ordo=/.test(location.hash)) {
     var ask = el('section', {class: 'role-ask hide-print', 'aria-label': 'Who are you at this Mass?'}, [el('h2', {text: 'Who are you at this Mass?'}),
       el('p', {class: 'sh-hint', text: 'The page shows your part. You can change this any time in Settings.'})]);
     var grid = el('div', {class: 'sh-roles'});

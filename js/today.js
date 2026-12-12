@@ -89,7 +89,9 @@
   rep.addEventListener('click', function (e) { e.preventDefault(); var b = d.querySelector('.report-btn'); if (b) b.click(); });
   tl.appendChild(rep);
   if (window.OPTour) { tl.appendChild(d.createTextNode(' · ')); tl.appendChild(OPTour.button()); }   // (on a phone the tour is named here, not in the line above)
-  cal.parentNode.insertBefore(tl, cal.nextSibling);
+  // (Joseph, 12 Dec 2026, decluttering: the calendar line and the links are not on Today; the foot of every other page has
+  // the links, Settings the calendar)
+  cal.hidden = true;
 
   // ---- suggestions from the day
   var pills = d.getElementById('tdPills') || d.createElement('nav');   // (the home page is simple now: no suggestions, Joseph 5 Dec 2026)
