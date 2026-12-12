@@ -264,7 +264,8 @@
     frame = el('iframe', {title: 'Preview of the booklet', loading: 'eager'});
     wait = el('div', {class: 'bld-wait', hidden: true}, [el('span', {text: 'Laying out the pages…'})]);
     main.appendChild(el('h2', {class: 'bld-ph', text: 'Preview'}));
-    main.appendChild(el('div', {class: 'bld-tabs-wrap'}, [el('div', {class: 'bld-tabs'}, [tabsEl, el('span', {class: 'bld-br'}), statusEl, openA, printMain])]));
+    // (no second print button nor 'Open full page' by the preview: each booklet's own button prints it; Joseph, 12 Dec 2026: "too many buttons")
+    main.appendChild(el('div', {class: 'bld-tabs-wrap'}, [el('div', {class: 'bld-tabs'}, [tabsEl, el('span', {class: 'bld-br'}), statusEl])]));
     main.appendChild(el('div', {class: 'bld-frame', id: 'bld-panel', role: 'tabpanel'}, [frame, wait]));
     box.appendChild(side); box.appendChild(main);
   }

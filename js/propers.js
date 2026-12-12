@@ -20,7 +20,7 @@
     sl: lsGet('bkSheetLang') === 'both' ? 'both' : 'en',
     cal: lsGet('calendar') === '1939' ? '1939' : '1960',
     paper: /^(a4|letter)$/.test(lsGet('psPaper')) ? lsGet('psPaper') : (bp.paper === 'letter' || bp.paper === 'a4') ? bp.paper : (window.OPPlace && OPPlace.letter() ? 'letter' : 'a4'),
-    bind: lsGet('psBind') === 'sheets' ? 'sheets' : 'fold'
+    bind: lsGet('psBind') === 'fold' ? 'fold' : 'sheets'   // single pages unless folding is chosen (Joseph, 12 Dec 2026: "supposed to be normal not folded")
   };
   var SAVE = {sl: 'bkSheetLang', cal: 'calendar', paper: 'psPaper', bind: 'psBind'};
   var frame = d.getElementById('psFrame'), box = frame.parentNode, dateIn = d.getElementById('psDate'), sub = d.getElementById('psSub'), msg = d.getElementById('psMsg');

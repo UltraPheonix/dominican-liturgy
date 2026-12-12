@@ -1742,7 +1742,7 @@
     var link = function (b) { var q = new URLSearchParams(location.search); q.set('b', b); q.delete('embed'); q.delete('print'); return '?' + q.toString() + location.hash; };
     // a phone (Joseph, 12 Dec 2026: "too many buttons, especially on this page"): the way back, the title, and one button
     // under the bar, which makes the PDF and then prints or saves it (makePdf); the pages fitted to the screen (fit)
-    if (TOUCH) {
+    if (TOUCH && !EMBED) {
       var tb = el('div', {class: 'b-bar b-bar-m'}, [
         el('a', {class: 'b-bar-back', href: 'booklet.html' + location.hash, text: '‹ Booklets'}),
         el('span', {class: 'b-bar-t', text: BOOK_NAME + ' · ' + (SHEET ? sheetTitle() : feastEnglish()) + ' · ' + dateLine(S.date)}),
@@ -1866,7 +1866,7 @@
         tell({ready: true, pages: pages.length + (SHEET ? 0 : 1), over: over});
         // printed only when the pictures have come (at most 20 s), so that none prints blank on a slow phone
         // (a phone: the print window opens only from a tap, so the booklet asks for one: Joseph's iPhone, 12 Dec 2026)
-        if (TOUCH) picturesIn(20000).then(function () { var b = document.getElementById('bGo'); if (b) b.disabled = false; if (AUTOPRINT) pdfFlow(); });
+        if (TOUCH && !EMBED) picturesIn(20000).then(function () { var b = document.getElementById('bGo'); if (b) b.disabled = false; if (AUTOPRINT) pdfFlow(); });
         else if (AUTOPRINT) picturesIn(20000).then(function () { setTimeout(function () { window.print(); }, 400); });
       });
     }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; tell({error: e.message}); if (window.console) console.error(e); });
