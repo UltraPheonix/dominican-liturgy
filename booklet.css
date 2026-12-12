@@ -10,8 +10,8 @@
 body[data-page="book"]{--gold:#BD9E5E;--deep:#8A7140;--harkins:#FCFADE;--paper:#fff;background:#e9e6df;margin:0;color:#000;font-family:'EB Garamond',serif}
 body[data-page="book"]:not(.builder) > header.top, body[data-page="book"] .sheet, body[data-page="book"] .sheet-back, body[data-page="book"] .content, body[data-page="book"] .report-btn, body[data-page="book"] footer{display:none!important}
 .b-bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:.6em 1.1em;align-items:center;padding:.6em 1em;background:#111;color:#eee;font:15px/1.3 'EB Garamond',serif}
-.b-bar a{color:var(--gold)} .b-bar-t{font-weight:600} .b-bar-s{color:#bbb;font-style:italic;flex:1}
-.b-bar button{font:inherit;background:var(--gold);color:#000;border:0;border-radius:4px;padding:.35em .9em;cursor:pointer}
+.b-bar a{color:#d9c08a} .b-bar-t{font-weight:600} .b-bar-s{color:#bbb;font-style:italic;flex:1}
+.b-bar button{font:inherit;background:#d9c08a;color:#000;border:0;border-radius:4px;padding:.35em .9em;cursor:pointer}
 #book{padding:16px 0 40px}
 .b-measure{position:absolute;left:-30000px;top:0;visibility:hidden}
 
@@ -443,3 +443,18 @@ body.bk-sheet .b-pair p{text-align:left}
 body.bk-sheet .b-col .vr,body.bk-sheet .b-col .rr{color:#a3121a}
 body.bk-sheet.sl-both .b-col{font-size:10.1pt;line-height:1.26}
 body.bk-sheet.sl-both .s-h{margin-top:8pt}
+
+/* (the bar's own colours: the designs' --gold is near-black in Disegno, which hid the bar's Print button and links: 12 Dec 2026) */
+/* the phone's print prompt (js/booklet.js printPrompt): the print window opens only from a tap (12 Dec 2026). At the top of
+   the page, held to the screen's left edge: a phone shows the booklet's wide pages at full size, past the screen's right edge */
+.b-pp{position:sticky;left:0;z-index:4;width:100vw;box-sizing:border-box;padding:14px 12px 4px}
+.b-pp-in{box-sizing:border-box;width:100%;max-width:440px;background:#fff;color:#111;border-radius:14px;padding:18px 18px 10px;text-align:center;font:17px/1.4 'EB Garamond',serif;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+.b-pp-t{margin:0 0 .6em;font-size:1.25em;font-variant:small-caps;letter-spacing:.05em}
+.b-pp-go{font:inherit;font-size:1.1em;width:100%;min-height:50px;border:0;border-radius:10px;background:#a3262e;color:#fff;cursor:pointer}
+.b-pp-n{margin:.8em 0 .3em;color:#555;font-size:.9em}
+.b-pp-x{font:inherit;font-size:.9em;background:none;border:0;color:#555;text-decoration:underline;min-height:40px;cursor:pointer}
+@media print{.b-pp{display:none!important}}
+/* the builder's two sides: Mass or Breviary (js/bbuilder.js setMode, 12 Dec 2026) */
+#bld[data-mode="office"] [data-m="mass"], #bld[data-mode="mass"] [data-m="office"]{display:none!important}
+.bld-mode{margin:2px 0 18px}
+.bld-mode button{font-size:17px;min-height:44px}

@@ -24,7 +24,7 @@
   var BIND_NOTE = {sheets: 'one page to a sheet: staple in the corner',
     side: 'printed on one side, with a binding margin on the left for staples or a spiral',
     side2: 'printed on both sides (flip on the long edge), the binding margin on the inner edge',
-    fold: 'two pages to each side of the paper: print on both sides, flip on the short edge, fold in half and staple at the fold (A4 → A5, Letter → half-Letter, pages reduced)',
+    fold: 'two pages to each side of the paper: print on both sides (the usual setting, flip on the long edge), fold in half and staple at the fold (A4 → A5, Letter → half-Letter, pages reduced)',
     foldbig: 'the same at full size, on A3 (or Tabloid) paper folded to A4 (or Letter)'};
   // the design of the booklets (Joseph chose Disegno, 3 Dec 2026; the others stay as options) and the Canon's border
   var DESIGNS = [['disegno', 'Disegno'], ['classic', 'Classic'], ['fiesole', 'Fiesole'], ['woodcut', 'Woodcut'], ['choirbook', 'Choirbook']];
@@ -46,7 +46,9 @@
   var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
   // the builder's own choices: kept in the address (to share) and in this browser
   var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false, sheet: false}, sl: lsGet('bkSheetLang') === 'both' ? 'both' : 'en', tr: 'facing', paper: window.OPPlace && OPPlace.letter() ? 'letter' : 'a4',   /* (Letter where you are prints on it: js/ui.js OPPlace) */ ord: 'all', bind: 'sheets', x: null, view: 'choir',
-    style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', lay: {compact: 'compact', brev: 'brev'}[lsGet('bkLay')] || 'big'};
+    style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', lay: {compact: 'compact', brev: 'brev'}[lsGet('bkLay')] || 'big',
+    // the page's two halves (Joseph, 12 Dec 2026: "have the booklet page switch between mass and the breviary, it's confusing now")
+    mode: lsGet('bkMode') === 'office' ? 'office' : 'mass'};
   if (!P.canon) P.canon = P.style === 'disegno' ? 'plain' : 'orn';
   // the Office booklet (Joseph, 11 Dec 2026: "an office booklet feature … options for psalms and readings in English … chant or
   // no chant"): the Hours chosen of the day, for the choir, the people or the officiant, with or without their notes
@@ -154,6 +156,11 @@
     return s;
   }
   function sec(h, kids, sub) { return el('section', {class: 'bld-sec'}, [el('h2', {}, [h, sub ? el('small', {text: sub}) : null])].concat(kids)); }
+  function only(m, n) { n.setAttribute('data-m', m); return n; }   // shown only on the Mass (mass) or the Breviary (office) side
+  function setMode(m) {
+    P.mode = m; lsSet('bkMode', m); box.setAttribute('data-mode', m);
+    if (ui.modeSeg) Array.prototype.forEach.call(ui.modeSeg.children, function (b) { b.setAttribute('aria-checked', b.getAttribute('data-v') === m ? 'true' : 'false'); });
+  }
   function officeSec() {
     var chips = el('div', {class: 'bld-ohrs', role: 'group', 'aria-label': 'Hours'});
     OHRS.forEach(function (h) {
@@ -168,7 +175,7 @@
     var nm = el('button', {type: 'button', class: 'bld-bkname', 'data-b': 'office', title: 'Show it in the preview', onclick: function () { P.view = 'office'; refresh(true); }},
       [el('b', {text: 'Office Booklet'}), el('span', {text: 'The Hours you choose of this day, laid out to pray from'})]);
     ui.oPb = pb;
-    return sec('The Office', [
+    return sec('Office Booklet', [
       el('div', {class: 'bld-bk bld-obk'}, [el('span', {class: 't'}, [nm, el('span', {class: 'bld-fit', 'data-b': 'office'})]), pb]),
       chips,
       row('For', seg([['choir', 'The choir'], ['cong', 'The people'], ['priest', 'The officiant']], O.book, function (v) { O.book = v; oChanged(); }, 'For')),
@@ -177,14 +184,17 @@
       row('Psalm notes', seg([['first', 'First verse'], ['all', 'Every verse']], O.psn, function (v) { O.psn = v; oChanged(); }, 'Psalm notes')),
       row('Lessons', seg([['la', 'Latin'], ['en', 'English']], O.rdl, function (v) { O.rdl = v; oChanged(); }, 'Lessons')),
       row('Breviary', seg([['1909', '1909'], ['1954', '1954']], O.rite, function (v) { O.rite = v; oChanged(); }, 'Breviary'))
-    ], 'the Hours of the day, from the Breviary');
+    ]);
   }
-  function oChanged() { oSave(); P.view = 'office'; refresh(true); }
+  function oChanged() { oSave(); refresh(true); }
   function draw() {
     box.innerHTML = '';
     var side = el('div', {class: 'bld-side'}), main = el('div', {class: 'bld-main'});
     side.appendChild(el('h1', {text: 'Booklets'}));
-    side.appendChild(el('p', {class: 'bld-lead', text: 'Choose the day and the booklets: they are laid out below as printed pages, ready to print or to save as a PDF.'}));
+    side.appendChild(el('p', {class: 'bld-lead', text: 'Choose the day and the booklets: they are laid out as printed pages, ready to print or to save as a PDF.'}));
+    ui.modeSeg = seg([['mass', 'Mass'], ['office', 'Breviary']], P.mode, function (v) { setMode(v); refresh(true); }, 'Mass or Breviary');
+    ui.modeSeg.classList.add('bld-mode');
+    side.appendChild(ui.modeSeg);
     // the day
     ui.date = el('input', {type: 'date', class: 'bld-date', 'aria-label': 'Date', onchange: function (e) { if (e.target.value) pickDay(fromIso(e.target.value)); }});
     var dayRow = el('div', {class: 'bld-day'}, [
@@ -199,18 +209,18 @@
       setMass(P.dWanted || P.d, vot ? v.slice(4) : v, vot); refresh();
     }});
     ui.note = el('p', {class: 'bld-note', hidden: true});
-    side.appendChild(sec('The day', [dayRow, ui.dayline, ui.sel, ui.note]));
+    side.appendChild(sec('The day', [dayRow, ui.dayline, only('mass', ui.sel), only('mass', ui.note)]));
     // the form of Mass
     ui.form = seg(FORMS, P.ordo, function (v) { P.ordo = v; st.ordo = v; P.x = null; refresh(); }, 'Form of Mass');
-    side.appendChild(sec('Form of Mass', [ui.form]));
+    side.appendChild(only('mass', sec('Form of Mass', [ui.form])));
     // Holy Week's rite (shown on the days of Holy Week when the 1959 rite is chosen; refresh)
     ui.hwBox = el('div');
     ui.hwSec = sec('Holy Week rite', [ui.hwBox], 'as on the Holy Week page');
     ui.hwSec.hidden = true;
-    side.appendChild(ui.hwSec);
+    side.appendChild(only('mass', ui.hwSec));
     // the day's special rites
     ui.xbox = el('div', {class: 'bld-x'});
-    side.appendChild(sec('Also on this day', [ui.xbox], 'in the booklets unless unticked'));
+    side.appendChild(only('mass', sec('Also on this day', [ui.xbox], 'in the booklets unless unticked')));
     // the booklets, each with its print button
     ui.books = el('div', {class: 'bld-books'});
     BOOKS.forEach(function (b) {
@@ -222,18 +232,18 @@
     // all of them at once (Joseph, 4 Dec 2026: "Print all four"): one after another, each in the browser's print window
     ui.printAll = el('button', {type: 'button', class: 'bld-pall', text: 'Print all', onclick: function () { printAll(); }});
     ui.pallNote = el('p', {class: 'bld-pnote', hidden: ''});
-    side.appendChild(sec('Booklets', [ui.books, ui.printAll, ui.pallNote]));
-    side.appendChild(sec('Propers Sheet', [seg([['en', 'English'], ['both', 'Latin and English']], P.sl, function (v) { P.sl = v; lsSet('bkSheetLang', v); if (P.view === 'sheet') refresh(true); else P.view = 'sheet', refresh(true); }, 'Propers Sheet')], 'the language of the sheet'));
-    side.appendChild(officeSec());
-    side.appendChild(sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
+    side.appendChild(only('mass', sec('Booklets', [ui.books, ui.printAll, ui.pallNote])));
+    side.appendChild(only('mass', sec('Propers Sheet', [seg([['en', 'English'], ['both', 'Latin and English']], P.sl, function (v) { P.sl = v; lsSet('bkSheetLang', v); if (P.view === 'sheet') refresh(true); else P.view = 'sheet', refresh(true); }, 'Propers Sheet')], 'the language of the sheet')));
+    side.appendChild(only('office', officeSec()));
+    side.appendChild(only('mass', sec('English in the People’s Booklet', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none')));
     side.appendChild(sec('Layout', [seg(LAYS, P.lay, function (v) { P.lay = v; lsSet('bkLay', v); refresh(true); }, 'Layout')], 'big notes and type on A4; a pocket breviary on A5; or the compact two-column pages'));
     side.appendChild(sec('Paper', [seg(PAPERS, P.paper, function (v) { P.paper = v; refresh(true); }, 'Paper')]));
-    side.appendChild(sec('Ordinary', [seg(ORDS, P.ord, function (v) { P.ord = v; refresh(true); }, 'Ordinary')], 'the Kyrie, Gloria, Credo, Sanctus, Agnus Dei and the Order of Mass, or the day\u2019s propers alone'));
+    side.appendChild(only('mass', sec('Ordinary', [seg(ORDS, P.ord, function (v) { P.ord = v; refresh(true); }, 'Ordinary')], 'the Kyrie, Gloria, Credo, Sanctus, Agnus Dei and the Order of Mass, or the day\u2019s propers alone')));
     ui.bindNote = el('p', {class: 'bld-note', text: BIND_NOTE[P.bind]});
     side.appendChild(sec('Printing', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(BINDS, P.bind, function (v) { P.bind = v; ui.bindNote.textContent = BIND_NOTE[v]; refresh(true); }, 'Printing')), ui.bindNote]));
     side.appendChild(sec('Design', [(function (g) { g.classList.add('bld-seg-grid'); return g; })(seg(DESIGNS, P.style, function (v) { P.style = v; lsSet('bkStyle', v); refresh(true); }, 'Design'))], 'Disegno: prints and drawings of the masters'));
     side.appendChild(sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'for the priest: brief directions, or the Ritus servandus in full'));
-    side.appendChild(sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'with its rubrics in the book, or in the illuminated border'));
+    side.appendChild(only('mass', sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'with its rubrics in the book, or in the illuminated border')));
     // the preview
     // the row: the tabs (role tablist: tabs only), then the page count, the full page and the print button beside them
     tabsEl = el('div', {class: 'bld-tl', role: 'tablist', 'aria-label': 'Booklet to preview', onkeydown: tabKey});
@@ -321,11 +331,11 @@
       cb.closest('.bld-bk').querySelector('.t .bld-bkname span').textContent = low ? 'Nothing is sung at a Low Mass: choose a sung form for the chanted readings' : BOOKS.filter(function (x) { return x[0] === b; })[0][2];
     });
     var ch = chosen();
-    if (P.view !== 'office' && ch.indexOf(P.view) < 0) P.view = ch[0] || '';
+    if (P.mode === 'office') P.view = 'office'; else if (ch.indexOf(P.view) < 0) P.view = ch[0] || '';
     if (ui.oPb) ui.oPb.disabled = !st.key;
     var hadFocus = tabsEl.contains(document.activeElement);
     tabsEl.innerHTML = '';
-    ch.concat(['office']).forEach(function (b) {
+    (P.mode === 'office' ? ['office'] : ch).forEach(function (b) {
       var on = b === P.view;
       tabsEl.appendChild(el('button', {type: 'button', role: 'tab', id: 'bld-tab-' + b, class: 'bld-tab', 'aria-selected': on ? 'true' : 'false', 'aria-controls': 'bld-panel', tabindex: on ? '0' : '-1', 'data-b': b, text: b === 'office' ? 'Office' : BOOKS.filter(function (x) { return x[0] === b; })[0][1], onclick: function () { P.view = b; refresh(true); }}));
     });
@@ -504,7 +514,9 @@
     box.hidden = false;
     document.title = 'Booklets — Dominican Rite';
     readPrefs();
+    if (P.view === 'office') P.mode = 'office';
     draw();
+    setMode(P.mode);
     var d = P.d || st.date || new Date(); d.setHours(0, 0, 0, 0);
     P.d = d; P.dWanted = d;
     if (P.k) { setMass(d, P.k, P.vot); refresh(true); } else pickDay(d);

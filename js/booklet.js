@@ -1845,9 +1845,25 @@
         bindPages();
         tell({ready: true, pages: pages.length + (SHEET ? 0 : 1), over: over});
         // printed only when the pictures have come (at most 20 s), so that none prints blank on a slow phone
-        if (AUTOPRINT) picturesIn(20000).then(function () { setTimeout(function () { window.print(); }, 400); });
+        // (a phone: the print window opens only from a tap, so the booklet asks for one: Joseph's iPhone, 12 Dec 2026)
+        if (AUTOPRINT) picturesIn(20000).then(function () { if (TOUCH) printPrompt(); else setTimeout(function () { window.print(); }, 400); });
       });
     }).catch(function (e) { document.getElementById('bStatus').textContent = 'Error: ' + e.message; tell({error: e.message}); if (window.console) console.error(e); });
+  }
+  var TOUCH = !!(window.matchMedia && matchMedia('(pointer: coarse)').matches);
+  function printPrompt() {
+    var box = el('div', {class: 'b-pp', role: 'region', 'aria-label': 'Print'}, [el('div', {class: 'b-pp-in'}, [
+      el('p', {class: 'b-pp-t', text: 'The booklet is ready'}),
+      el('button', {type: 'button', class: 'b-pp-go', text: 'Print / Save as PDF'}),
+      el('p', {class: 'b-pp-n', text: 'If no print window opens, use the Share button and choose Print. Print it on ' + (PAPER === 'letter' ? 'Letter' : 'A4') + ' paper' +
+        (BIND === 'fold' || BIND === 'foldbig' ? ', on both sides, and fold the sheets in half.' : '.')}),
+      el('button', {type: 'button', class: 'b-pp-x', text: 'Just look at it'})])]);
+    box.querySelector('.b-pp-go').addEventListener('click', function () { window.print(); });
+    box.querySelector('.b-pp-x').addEventListener('click', function () { box.remove(); });
+    // at the top, in the page's flow and on its left edge: a phone shows a booklet page wider than the screen at full size,
+    // so a box centred on the page or fixed to it would sit off the screen
+    var bar = document.querySelector('.b-bar'); if (bar && bar.nextSibling) bar.parentNode.insertBefore(box, bar.nextSibling); else document.body.insertBefore(box, document.body.firstChild);
+    window.scrollTo(0, 0);
   }
   function picturesIn(cap) {
     var ims = Array.prototype.slice.call(document.querySelectorAll('#book img'));
@@ -1873,11 +1889,22 @@
   }
   // the printed form (BIND): pages moved for a binding margin, or set two to a side of the paper in folding order
   function bindPages() {
-    var root = document.getElementById('book'); if (!root || BIND === 'sheets') return;
+    var root = document.getElementById('book'); if (!root) return;
     var pgs = Array.prototype.slice.call(root.querySelectorAll(':scope > .b-page'));
-    if (BIND === 'side' || BIND === 'side2') {
+    // printed on the paper itself, upright (Joseph, 12 Dec 2026: blank sheets, and pages printed small in one corner): Safari
+    // and the iPhone/iPad ignore the CSS page size and print on an upright sheet of the paper in the printer, so every printed
+    // page is now one upright A4 or Letter sheet, a hair shorter than the paper so that nothing spills onto a blank sheet
+    var LET = PAPER === 'letter', PW = LET ? 215.9 : 210, PH = LET ? 279.4 : 297, sty = function (t) { document.head.appendChild(el('style', {text: t})); };
+    if (BIND === 'sheets' || BIND === 'side' || BIND === 'side2') {
       // 7 mm towards the outer edge: every page (single-sided), or rectos right and versos left (double-sided)
-      pgs.forEach(function (p, i) { p.classList.add('gutter'); p.style.setProperty('--gut', (BIND === 'side' || i % 2 === 0 ? 7 : -7) + 'mm'); });
+      if (BIND !== 'sheets') pgs.forEach(function (p, i) { p.classList.add('gutter'); p.style.setProperty('--gut', (BIND === 'side' || i % 2 === 0 ? 7 : -7) + 'mm'); });
+      if (!BREV) { sty('@media print{#book > .b-page.b-page{height:' + (G.pageH / MM - .5).toFixed(2) + 'mm!important}}'); return; }
+      // the Breviary's half-size pages, one to a sheet: enlarged to fill the sheet, in the middle of it (were: half size, in a corner)
+      var w0 = G.pageW / MM, h0 = G.pageH / MM, k = Math.min(PW / w0, PH / h0);
+      sty('@page{size:' + PW + 'mm ' + PH + 'mm;margin:0}@media print{.b-ppage{position:relative;width:' + PW + 'mm;height:' + (PH - .5) + 'mm;overflow:hidden;break-after:page;page-break-after:always}' +
+        '.b-ppage:last-child{break-after:auto;page-break-after:auto}' +
+        '.b-ppage > .b-page.b-page{position:absolute;margin:0;left:' + ((PW - w0 * k) / 2).toFixed(2) + 'mm;top:' + ((PH - h0 * k) / 2).toFixed(2) + 'mm;transform:scale(' + k.toFixed(4) + ');transform-origin:top left;break-after:auto;page-break-after:auto}}');
+      pgs.forEach(function (p) { var w = el('div', {class: 'b-ppage'}); p.parentNode.insertBefore(w, p); w.appendChild(p); });
       return;
     }
     // folding order: the pages padded with blanks to a multiple of four; each sheet's front carries the last and the first page,
@@ -1886,7 +1913,11 @@
     var N = pgs.length, LET = PAPER === 'letter', big = BIND === 'foldbig';
     var sheetW = big ? (LET ? 431.8 : 420) : (LET ? 279.4 : 297), sheetH = big ? (LET ? 279.4 : 297) : (LET ? 215.9 : 210);
     var pw = G.pageW / MM, ph = G.pageH / MM, slotW = sheetW / 2, sc = Math.min(slotW / pw, sheetH / ph);
-    document.head.appendChild(el('style', {text: '@page{size:' + sheetW + 'mm ' + sheetH + 'mm;margin:0}'}));
+    // printed upright: each landscape sheet turned onto an upright page, the fronts a quarter turn one way and the backs the
+    // other, so that the printer's usual two-sided setting (flip on the long edge) gives both sides the same way up
+    sty('@page{size:' + sheetH + 'mm ' + sheetW + 'mm;margin:0}@media print{.b-psheet{position:relative;width:' + sheetH + 'mm;height:' + (sheetW - .5) + 'mm;overflow:hidden;break-after:page;page-break-after:always}' +
+      '.b-psheet:last-child{break-after:auto;page-break-after:auto}.b-psheet > .b-sheet.b-sheet{position:absolute;left:0;top:0;margin:0;transform-origin:top left;break-after:auto;page-break-after:auto}' +
+      '.b-psheet.f > .b-sheet{transform:translateX(' + sheetH + 'mm) rotate(90deg)}.b-psheet.b > .b-sheet{transform:translateY(' + sheetW + 'mm) rotate(-90deg)}}');
     var sides = [];
     for (var i = 0; i < N / 4; i++) { sides.push([N - 1 - 2 * i, 2 * i]); sides.push([2 * i + 1, N - 2 - 2 * i]); }
     sides.forEach(function (pr) {
@@ -1896,7 +1927,7 @@
         var pg = pgs[n]; pg.style.transform = sc < 1 ? 'scale(' + sc + ')' : ''; pg.style.marginTop = ((sheetH - ph * sc) / 2) + 'mm';
         pg.style.marginLeft = ((slotW - pw * sc) / 2) + 'mm'; slot.appendChild(pg); sh.appendChild(slot);
       });
-      root.appendChild(sh);
+      var ps = el('div', {class: 'b-psheet ' + (sides.indexOf(pr) % 2 ? 'b' : 'f')}); ps.appendChild(sh); root.appendChild(ps);
     });
     document.body.classList.add('bound-fold');
     var s0 = root.querySelector('.b-sheet'); if (s0) G.pageW = s0.offsetWidth;
