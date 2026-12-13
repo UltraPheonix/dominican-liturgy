@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Dominican Rite — Rubrics of the Breviary</title>
+<script>try{if(matchMedia('(prefers-color-scheme: dark)').matches)document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
+<script>try{var h=document.documentElement;if(sessionStorage.getItem('pt')&&localStorage.getItem('anim')!=='off')h.classList.add('pt-in');if(sessionStorage.getItem('vt')){sessionStorage.removeItem('vt');document.write('<link rel="expect" href="#vt-ready" blocking="render">')}if(localStorage.getItem('anim')==='off')h.classList.add('no-anim');var z=localStorage.getItem('textSize');if(z)h.classList.add('ts-'+z)}catch(e){}</script>
+  <link rel="preload" href="fonts/cg/cormorant-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="shell.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Dominican Rite">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#F1EADD">
+</head>
+<body>
+<header class="top hide-print">
+  <div class="top-in">
+    <a class="brand" href="./" aria-label="Dominican Rite, today's Mass"><svg width="26" height="26" viewBox="0 0 40 40" aria-hidden="true"><rect x="17" y="3" width="6" height="34" fill="currentColor"/><rect x="3" y="17" width="34" height="6" fill="currentColor"/><circle cx="20" cy="4" r="3.6" fill="currentColor"/><circle cx="20" cy="36" r="3.6" fill="currentColor"/><circle cx="4" cy="20" r="3.6" fill="currentColor"/><circle cx="36" cy="20" r="3.6" fill="currentColor"/></svg>
+      <span class="t1">Dominican Rite</span></a>
+    <nav class="nav" aria-label="Main"><a href="./">Mass</a><a href="office.html">Office</a><a href="holyweek.html">Holy Week</a><a href="rubrics.html">Rubrics</a><a href="about.html">About</a></nav>
+    <div class="top-tools">
+    </div>
+  </div>
+</header>
+<div class="content"><div class="inner">
+  <main class="prose br">
+    <h1>Rubrics of the Breviary</h1>
+    <p class="br-lead">The general rubrics of the Dominican Office, as printed in the two Breviaries this site follows.</p>
+    <div class="br-bar">
+      <div class="br-seg" role="group" aria-label="Breviary"><button data-ed="1924" aria-pressed="true">1954 Office <small>(Breviary of 1924)</small></button><button data-ed="1909">1909 Office</button></div>
+      <div class="br-seg" role="group" aria-label="Language"><button data-lang="la" aria-pressed="true">Latin</button><button data-lang="both">Both</button><button data-lang="en">English</button></div>
+    </div>
+    <p class="br-warn">The Latin is the machine reading of the printed Breviary, not yet checked against the book: mistakes of reading are
+      possible, chiefly in accents. Where it differs from the book, the book is right. English, where given, is an AI translation.</p>
+    <p class="br-src" id="src"></p>
+    <details class="br-toc" open><summary>Contents</summary><ol id="toc"></ol></details>
+    <div id="rub">Loading…</div>
+    <style>
+      .br-lead{opacity:.8}.br-bar{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0}
+      .br-seg{display:inline-flex;border:1px solid rgba(128,128,128,.35);border-radius:10px;overflow:hidden}
+      .br-seg button{font:inherit;background:none;border:0;padding:7px 12px;cursor:pointer;color:inherit}
+      .br-seg button small{opacity:.7}.br-seg button[aria-pressed=true]{background:#2f2a24;color:#f6f1e7}
+      .br-warn{font-size:.9em;border-left:3px solid #d4a72c;padding:6px 10px;opacity:.9}.br-src{font-size:.9em;opacity:.75}
+      .br-toc ol{columns:2;column-gap:24px;padding-left:1.4em;font-size:.92em}.br-toc li{break-inside:avoid;margin:2px 0}
+      @media(max-width:600px){.br-toc ol{columns:1}}
+      .br-sec{margin-top:1.6em}.br-sec h2{font-size:1.15em;margin-bottom:.4em}.br-sec h2 .num{opacity:.65;margin-right:.4em}
+      .br-p{display:grid;gap:4px 18px;margin:.55em 0;scroll-margin-top:80px}.br-p.both{grid-template-columns:1fr 1fr}
+      @media(max-width:700px){.br-p.both{grid-template-columns:1fr}}
+      .br-p .la,.br-p .en{line-height:1.5}.br-p .en{opacity:.92}.br-p .en.none{opacity:.5;font-style:italic;font-size:.9em}
+      .br-n{font-weight:600;margin-right:.35em}.br-pg{font-size:.75em;opacity:.55;margin-left:.4em;white-space:nowrap}
+      .br-p a.anc{opacity:0;text-decoration:none;margin-left:.3em}.br-p:hover a.anc{opacity:.5}
+      .br-p table{font-size:.85em;border-collapse:collapse}.br-p td,.br-p th{border:1px solid rgba(128,128,128,.3);padding:2px 6px}
+      .br-p:target{background:rgba(212,167,44,.15);border-radius:6px}
+    </style>
+    <script>
+    (function(){
+      var D=null,ed='1924',lang='la',$=function(i){return document.getElementById(i)};
+      try{ed=localStorage.getItem('brEd')||ed;lang=localStorage.getItem('brLang')||lang}catch(e){}
+      var m=location.hash.match(/^#r(1909|1924)-/);if(m)ed=m[1];
+      function esc(s){return String(s).replace(/[&<>]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+      function draw(){if(!D)return;var E=D[ed],h='',t='';
+        $('src').innerHTML='Source: <i>'+esc(E.source)+'</i>.';
+        E.sections.forEach(function(s){var id='r'+ed+'-'+s.id;t+='<li><a href="#'+id+'">§ '+s.id+' — '+esc(s.title)+'</a></li>';
+          h+='<section class="br-sec" id="'+id+'"><h2><span class="num">§ '+s.id+'</span>'+esc(s.title)+'</h2>';
+          s.paras.forEach(function(p,i){var pid=id+'-'+(p.n||('x'+i));
+            var la=(p.n?'<span class="br-n">'+p.n+'.</span>':'')+(p.table?p.la:esc(p.la))+'<span class="br-pg">p. '+esc(p.page||'')+'</span><a class="anc" href="#'+pid+'" aria-label="Link">¶</a>';
+            var en=p.en?'<div class="en">'+(p.n?'<span class="br-n">'+p.n+'.</span>':'')+esc(p.en)+'</div>':'<div class="en none">English in preparation.</div>';
+            h+='<div class="br-p'+(lang=='both'?' both':'')+'" id="'+pid+'">'+(lang!='en'?'<div class="la">'+la+'</div>':'')+(lang!='la'?en:'')+'</div>'});
+          h+='</section>'});
+        $('toc').innerHTML=t;$('rub').innerHTML=h;
+        document.querySelectorAll('[data-ed]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-ed')==ed)});
+        document.querySelectorAll('[data-lang]').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')==lang)});
+        if(location.hash){var el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}}
+      document.querySelectorAll('[data-ed]').forEach(function(b){b.onclick=function(){ed=b.getAttribute('data-ed');try{localStorage.setItem('brEd',ed)}catch(e){}if(location.hash)history.replaceState(null,'',location.pathname);draw()}});
+      document.querySelectorAll('[data-lang]').forEach(function(b){b.onclick=function(){lang=b.getAttribute('data-lang');try{localStorage.setItem('brLang',lang)}catch(e){}draw()}});
+      fetch('data/brevrub.json').then(function(r){return r.json()}).then(function(d){D=d;draw()}).catch(function(){$('rub').textContent='Could not load the rubrics.'});
+    })();
+    </script>
+  </main>
+  </div></div>
+<script src="js/ui.js"></script>
+<script src="js/ask.js"></script>
+  <script src="js/shell.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/settings.js"></script>
+<i id="vt-ready" hidden></i>
+</body>
+</html>

@@ -123,6 +123,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Overnight reading with the battery guard; second readings of all queued books (done 12 Dec 2026).
 - [x] Progress monitor at http://localhost:8765 and on the phone over Wi-Fi (done 12 Dec 2026).
 - [x] Control centre (pause, queue, vitals, temperatures, lock-in), remote over Tailscale; two pages read at once (about 20% faster) (done 13 Dec 2026).
+- [ ] Rubrics of the Breviary page (breviary-rubrics.html): Latin of the Rubricæ generales of 1909 and 1924 online from the machine reading, marked (13 Dec 2026); English (AI translation, labelled) still to do; check against the page.
 - [x] Project status page in the Library (status.html): simple view and tech tree of every planned feature (done 13 Dec 2026).
 - [ ] Reading queue: 1924 Breviary, then Ordos 1890 and 1884, Triduum 1927, Holy Week 1890, Diurnal 1903,
       Compline 1911 and 1849, Vesperale 1900, Supplement 1923, Office of the BVM 1895, Ordo 1944, Antiphonarium 1862.

@@ -11,7 +11,7 @@
     (kids || []).forEach(function (c) { if (c) e.appendChild(typeof c === 'string' ? d.createTextNode(c) : c); });
     return e;
   }
-  var LIB = ['status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
+  var LIB = ['breviary-rubrics.html', 'status.html', 'rubrics.html', 'caeremoniale.html', 'prayers.html', 'processions.html', 'about.html', 'library.html', 'psalms.html'];
   var TABS = [['index.html', 'Mass', './'], ['office.html', 'Office', 'office.html'], ['holyweek.html', 'Holy Week', 'holyweek.html'],
     ['booklet.html', 'Booklets', 'booklet.html'], ['library.html', 'Library', 'library.html']];
   function current(file) { return file === path || (path === '' && file === 'index.html') || (file === 'library.html' && LIB.indexOf(path) >= 0); }
@@ -24,7 +24,7 @@
     var inner = d.querySelector('.content .inner') || d.querySelector('main') || d.body;
     var sub = el('nav', {class: 'lib-nav hide-print', 'aria-label': 'Library'});
     // each with a short name for a phone, where the row wraps onto two lines instead of running past the edge (11 Dec 2026)
-    [['library.html', 'Chants'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics of the Missal', 'Rubrics'], ['caeremoniale.html', 'Cæremoniale 1869', 'Cæremoniale'],
+    [['library.html', 'Chants'], ['psalms.html', 'Psalm tones', 'Tones'], ['rubrics.html', 'Rubrics of the Missal', 'Rubrics'], ['breviary-rubrics.html', 'Rubrics of the Breviary', 'Breviary'], ['caeremoniale.html', 'Cæremoniale 1869', 'Cæremoniale'],
      ['processions.html', 'Processionarium', 'Processions'], ['prayers.html', 'Prayers of the priest', 'Prayers'], ['holyweek.html', 'Holy Week'], ['about.html', 'About &amp; sources', 'About'], ['status.html', 'Project status', 'Status']].forEach(function (t) {
       var a = el('a', {href: t[0]}); a.innerHTML = t[2] ? '<span class="lf">' + t[1] + '</span><span class="ls">' + t[2] + '</span>' : t[1];
       if (t[0] === path) a.setAttribute('aria-current', 'page');
