@@ -42,6 +42,9 @@ Claude's own credits are kept low. Joseph says when to pause and when to start a
   quit / force quit (Claude, Bionic, Finder protected), keep awake (caffeinate, awake.pid), screen off, lock-in mode
   (awake + screen off + second readings paused + the apps Joseph ticked closed; control.json lockinApps). Visits are
   logged in results/monitor_access.log. The reader is GPU-bound (~99%): lock-in mainly cuts charging pauses.
+- Remote: Tailscale on the Mac and Joseph's iPhone; control centre at http://100.125.179.33:8765 from anywhere.
+  Lock-in keeps Claude, Bionic, Tailscale and Finder; strict mode closes apps opened later (every 2 min); it ends by
+  itself when the main reading stops. Page refreshes every 5 s. Script errors on the phone go to results/monitor_jserr.log.
 - **Do not**: install packages on the laptop by any route (pip was refused); delete files there (no delete permission:
   move instead); `pkill -f` a pattern that also matches the command running it.
 
