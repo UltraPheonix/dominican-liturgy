@@ -79,7 +79,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 ## 6. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
 - [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
 - [ ] Laptop reading of the 1924 Breviary (2,192 pages; second reading done 12 Dec, main reading running).
-- [ ] Split into feasts and parts (same method as section 1); compare with 1909 to find what changed.
+- [x] Laptop reading of the 1924 Breviary finished: 2,192 pages, no failures; 96.6% of words identical with texts already checked by eye (done 13 Dec 2026).
+- [ ] Split into feasts and parts (same method as section 1); compare with 1909 to find what changed. Started 13 Dec: tools/office/b24/machine24.py takes simple feasts (prayer, II-Nocturn lessons, homily from a Common) from the machine reading, marked "machine reading, not yet checked" (Joseph 13 Dec: unchecked 1954 text live, marked); 2 feasts so far (S. Patricii 17 Mar, S. Leonis II 3 Jul). Next: the feasts with their own antiphons and hymns, then the Psalter and the seasons.
 - [ ] Changes between 1924 and 1954 from the later Ordos (1944 queued) and supplements.
 - [ ] Rubric engine on the pre-1955 ranks, replacing the 1962-based data the 1954 Office shows now (Totum Duplex,
       Duplex, Semiduplex, Simplex, octaves, commemorations, preces, Compline by rank, Rosary Sunday, Te lucis by rank).
@@ -121,6 +122,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 ## 11. Laptop and tools
 - [x] Overnight reading with the battery guard; second readings of all queued books (done 12 Dec 2026).
 - [x] Progress monitor at http://localhost:8765 and on the phone over Wi-Fi (done 12 Dec 2026).
+- [x] Control centre (pause, queue, vitals, temperatures, lock-in), remote over Tailscale; two pages read at once (about 20% faster) (done 13 Dec 2026).
+- [x] Project status page in the Library (status.html): simple view and tech tree of every planned feature (done 13 Dec 2026).
 - [ ] Reading queue: 1924 Breviary, then Ordos 1890 and 1884, Triduum 1927, Holy Week 1890, Diurnal 1903,
       Compline 1911 and 1849, Vesperale 1900, Supplement 1923, Office of the BVM 1895, Ordo 1944, Antiphonarium 1862.
 - [ ] **Joseph**: a stronger charger (the current one cannot keep up, so the reading pauses at 10%).

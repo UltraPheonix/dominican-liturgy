@@ -1,0 +1,44 @@
+{
+ "S0317": {
+  "rank": "Duplex",
+  "oratio": "Deus, qui ad prædicándam géntibus glóriam tuam, beátum Patrícium Confessórem atque Pontificem míttere dignátus es: ejus méritis et intercessióne concéde ut quæ nobis agénda præcipis, te miseránte adimplére possímus. Per.",
+  "noct3": "conf_pont_homo",
+  "noct3_note": "machine reading: Homilia in Evangelium Homo péregre, de Communi unius Confessoris Pontificis, pag. 87*.",
+  "l4": "Patrícius Hibernórum Apóstolus, sanctitáte insígnis, doctrína exímius, signis mirábilis fuit, natióne Brito, génere nóbilis, sancti Martíni ex soróre nepos. Ab ineúnte ætáte lítteris incúbuit, adolescénsque adhuc, a piratis in Hibérniam abdúctus et vénditus, ibi servíre coáctus est. Exácto, summa cum patiéntia, ea in captivitáte sexénnio; repérto, cæli múnere, thesáuro, in prístinam se libertátem vindicávit, ad suósque revérsus, primum sancto Martíno avúnculo suo, a quo Cléricus factus est, demum sancto Germáno Antissiodorénsi Epíscopo sacris lítteris instituéndum se præbuit.",
+  "l5": "Sub his magístris a mundi illécebris ad rerum divinárum meditatiónem cælestísque sapiéntiæ stúdium plane translátus est. Divína ínterim visióne admónitus, Hibernórum conversiónem, quorum cæcitátem et misériam júgibus lácrimis deplorábat, ardentíssimo zelo cœpit deperíre : Romámque proféctus, Cælestíno Primo Summo Pontífici pro eórum salúte per Evangélii prædicationem procuránda supplex factus, ipse ad apostólicum hoc munus a Cælestíno delegátur, primus Hibérniæ Epíscopus consecrátus.",
+  "l6": "Nec mora, in Hibérniam enávigans, divíno óperi, tanto fervóre tantáque grátia incúbuit, ut primum ipsos ferócis gentis reges, ipsámque mox gentem, príncipum suórum exémpla certátim secútam, ad fidem convérterit, excussáque dæmonis, miris ártibus et præstígiis illudéntis, tyránnide, divína virtúte poténtior Patrícius, Christi jugo verbis, exemplis, miráculis subjécerit : adeóque felíciter, ut quæ tot sæculis dæmonum sedes fúerat Hibérnia, Sanctórum póstmodum ínsula dicerétur. Tandem, postquam sexagínta annos per multos labóres múltaque prodígia Ecclésiam hanc sapiénter rexísset et in fide confirmásset, plenus annis et méritis plácida morte quiévit, anno Salútis quadringentésimo nonagésimo primo.",
+  "l13_common": true,
+  "title": "S. Patricii Ep. et Conf.",
+  "common": "conf_pont",
+  "names": {
+   "nom": "Patrícius",
+   "gen": "Patrícii",
+   "dat": "Patrício",
+   "acc": "Patrícium",
+   "voc": "Patríci"
+  },
+  "machine": true,
+  "pages": "pdf pp. 1228-1229 — machine reading, not yet checked against the book"
+ },
+ "S0703_2": {
+  "rank": "Simplex",
+  "oratio": "Deus, qui beátum Leónem Pontíficem Sanctórum tuórum méritis coæquásti: concéde propítius; ut, qui commemoratiónis ejus festa percólimus, vitæ quoque imitémur exémpla. Per.",
+  "noct3": "conf_pont_homo",
+  "noct3_note": "machine reading: Homilia in Evangelium Homo péregre proficiscens, de Communi Confessoris Pontificis, pag. 87*.",
+  "l4": "Leo Secúndus, Póntifex Máximus, Sículus, humánis et divínis lítteris græce et latíne doctus, músicis étiam erudítus fuit: ipse enim sacros Hymnos et Psalmos in Ecclésia ad concéntum meliórem redúxit. Probávit acta sextæ Synodi, quæ Constantinópoli celebráta est, præsidéntibus legātis apostólicæ Sedis, præsénte quoque Constantíno imperatóre, et duóbus patriárchis, Constantinopolitáno et Antiochéno, ac centum septuagínta Epíscopis: quam et in Latínum tránstulit.",
+  "l5": "In eo Concílio Cyrus, Sérgius et Pyrrhus condennáti sunt, unam tantúmmodo voluntátem et operatiónem in Christo prædicántes. Hic fregit supérbiam antístitum Ravennátum, qui, exarchórum freti poténtia, Sedi Apostólicæ non obtemperábant. Quam ob rem decrévit, ut eléctio cleri Ravennásis írrita esset, nisi Románi Pontíficis auctoritáte comprobarétur.",
+  "l6": "Vere pater páuperum fuit: non enim pecúnia solum, sed ópera, labóre et consíliis egéntium viduárum et pupillórum inópiam ac solitúdinem sublevábat. Qui dum síngulos non magis prædicatióne quam vita ad pie sanctéque vivéndum adhortarétur, mense sui pontificátus décimo et diébus decem et septem, obdormívit in Dómino, sepultúsque est in basílica sancti Petri, quarto Kaléndas Júlii. Ordinatióne una mense Júnio creávit Presbyteros novem, Diáconos tres, Epíscopos divérsis in locis vigínti tres.",
+  "title": "S. Leonis II Papæ et Conf.",
+  "common": "conf_pont",
+  "names": {
+   "nom": "Leo",
+   "gen": "Leónis",
+   "dat": "Leóni",
+   "acc": "Leónem",
+   "voc": "Leo"
+  },
+  "machine": true,
+  "pages": "pdf pp. 1474-1475 — machine reading, not yet checked against the book"
+ },
+ "_note": "Proper parts of simple feasts, taken from the laptop's machine reading of the Breviarium S.O.P. 1924 (dots.mocr), for the\n1954 days that still show another Office (Joseph 13 Dec 2026: \"get the unchecked text of the 1954 in there for now\")."
+}

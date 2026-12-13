@@ -302,12 +302,12 @@ def lessons9(date, e, F, O):
     # days, vigils: their lessons are a homily) the Common's (§ XII.5)
     for j in range(3):
         n = j + 1
-        if not P.get('l%d' % n) and not homily and not scr:
+        if not P.get('l%d' % n) and not homily and not scr and not P.get('l13_common'):
             # the Scripture of this day is not in the current data (the day keeps another Office there): to be read in the
             # Proprium de Tempore of 1924
             L[n] = {'body': 'Lectio de Scriptura occurrenti in præparatione.', 'r': None, 'cite': None}
             continue
-        if P.get('l%d' % n) or homily:
+        if P.get('l%d' % n) or homily or P.get('l13_common'):   # l13_common: 'Lectiones ... de Communi' (machine24.py)
             body = P.get('l%d' % n); cite = 'Brev. S.O.P. 1924, ' + P['pages']; cc = None
             if not body:
                 body, cc = common('l%d' % n)
