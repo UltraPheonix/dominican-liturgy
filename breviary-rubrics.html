@@ -37,7 +37,7 @@
       <div class="br-seg" role="group" aria-label="Language"><button data-lang="la" aria-pressed="true">Latin</button><button data-lang="both">Both</button><button data-lang="en">English</button></div>
     </div>
     <p class="br-warn">The Latin is the machine reading of the printed Breviary, not yet checked against the book: mistakes of reading are
-      possible, chiefly in accents. Where it differs from the book, the book is right. English, where given, is an AI translation.</p>
+      possible, chiefly in accents. Where it differs from the book, the book is right. English, where given, is an AI translation, marked “AI”; the rest is still to come.</p>
     <p class="br-src" id="src"></p>
     <details class="br-toc" open><summary>Contents</summary><ol id="toc"></ol></details>
     <div id="rub">Loading…</div>
@@ -56,6 +56,7 @@
       .br-n{font-weight:600;margin-right:.35em}.br-pg{font-size:.75em;opacity:.55;margin-left:.4em;white-space:nowrap}
       .br-p a.anc{opacity:0;text-decoration:none;margin-left:.3em}.br-p:hover a.anc{opacity:.5}
       .br-p table{font-size:.85em;border-collapse:collapse}.br-p td,.br-p th{border:1px solid rgba(128,128,128,.3);padding:2px 6px}
+      .br-ai{font:600 10px -apple-system,Helvetica,sans-serif;letter-spacing:.04em;border:1px solid rgba(128,128,128,.5);border-radius:5px;padding:0 4px;vertical-align:2px;opacity:.7}.br-ten{display:block;font-size:.8em;font-style:italic;opacity:.8;margin-top:2px}
       .br-p:target{background:rgba(212,167,44,.15);border-radius:6px}
     </style>
     <script>
@@ -67,10 +68,10 @@
       function draw(){if(!D)return;var E=D[ed],h='',t='';
         $('src').innerHTML='Source: <i>'+esc(E.source)+'</i>.';
         E.sections.forEach(function(s){var id='r'+ed+'-'+s.id;t+='<li><a href="#'+id+'">§ '+s.id+' — '+esc(s.title)+'</a></li>';
-          h+='<section class="br-sec" id="'+id+'"><h2><span class="num">§ '+s.id+'</span>'+esc(s.title)+'</h2>';
+          h+='<section class="br-sec" id="'+id+'"><h2><span class="num">§ '+s.id+'</span>'+esc(s.title)+(lang!='la'&&s.title_en?'<span class="br-ten">'+esc(s.title_en)+' <span class="br-ai">AI</span></span>':'')+'</h2>';
           s.paras.forEach(function(p,i){var pid=id+'-'+(p.n||('x'+i));
             var la=(p.n?'<span class="br-n">'+p.n+'.</span>':'')+(p.table?p.la:esc(p.la))+'<span class="br-pg">p. '+esc(p.page||'')+'</span><a class="anc" href="#'+pid+'" aria-label="Link">¶</a>';
-            var en=p.en?'<div class="en">'+(p.n?'<span class="br-n">'+p.n+'.</span>':'')+esc(p.en)+'</div>':'<div class="en none">English in preparation.</div>';
+            var en=p.en?'<div class="en">'+(p.n?'<span class="br-n">'+p.n+'.</span>':'')+esc(p.en)+' <span class="br-ai" title="AI translation">AI</span></div>':'<div class="en none">English in preparation.</div>';
             h+='<div class="br-p'+(lang=='both'?' both':'')+'" id="'+pid+'">'+(lang!='en'?'<div class="la">'+la+'</div>':'')+(lang!='la'?en:'')+'</div>'});
           h+='</section>'});
         $('toc').innerHTML=t;$('rub').innerHTML=h;
