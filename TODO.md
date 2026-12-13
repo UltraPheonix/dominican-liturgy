@@ -73,6 +73,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Reuse checked text: every checked line confirms the same text wherever it recurs; a dictionary of confirmed word forms.
 - [ ] The laptop re-reads only the doubtful lines at high resolution (free).
 - [ ] Word cut-out sheets for Claude: many doubtful words in one image instead of whole pages.
+- [x] Review tab in the control centre: the printed line, then the doubtful word; Joseph picks or types the reading (done 13 Dec 2026).
+- [ ] Apply the review answers (results/review_<book>.jsonl on the laptop) when the texts are built.
+- [ ] Labelling of the 1924 Proper by the laptop's model (omr_label.py): measure on the 38 checked feasts, then use for the build; then 1909, the Martyrology and the Ordos.
 - [ ] Review page for Joseph (volunteers later; see section 12).
 - [ ] Check in the order things go live: missing feasts and lessons first, then the Martyrology, then the rest.
 

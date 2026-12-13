@@ -42,6 +42,11 @@ Claude's own credits are kept low. Joseph says when to pause and when to start a
   quit / force quit (Claude, Bionic, Finder protected), keep awake (caffeinate, awake.pid), screen off, lock-in mode
   (awake + screen off + second readings paused + the apps Joseph ticked closed; control.json lockinApps). Visits are
   logged in results/monitor_access.log. The reader is GPU-bound (~99%): lock-in mainly cuts charging pauses.
+- Labelling (13 Dec): omr_label.py cuts the 1924 Proper of the Saints into feasts by running heads and day headings and
+  has the label model (control.json models.label, Qwen3.8 27B MLX 4-bit) label each block (text never rewritten; fixed
+  label list; checks); results/labels_breviarium_1924/MM-DD.json. Feasts with eye-checked texts first (labelFirst) to
+  measure it (eval in the cloud: label_eval). Review tab: doubtful words where dots and Vision disagree, with the
+  printed line's picture; answers in results/review_<book>.jsonl, to be applied when texts are built.
 - Remote: Tailscale on the Mac and Joseph's iPhone; control centre at http://100.125.179.33:8765 from anywhere.
   Lock-in keeps Claude, Bionic, Tailscale and Finder; strict mode closes apps opened later (every 2 min); it ends by
   itself when the main reading stops. Page refreshes every 5 s. Script errors on the phone go to results/monitor_jserr.log.
