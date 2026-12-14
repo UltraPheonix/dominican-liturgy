@@ -75,13 +75,18 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Word cut-out sheets for Claude: many doubtful words in one image instead of whole pages.
 - [x] Review tab in the control centre: the printed line, then the doubtful word; Joseph picks or types the reading (done 13 Dec 2026).
 - [ ] Apply the review answers (results/review_<book>.jsonl on the laptop) when the texts are built.
-- [ ] Labelling of the 1924 Proper by the laptop's model (omr_label.py): measure on the 38 checked feasts, then use for the build; then 1909, the Martyrology and the Ordos.
+- [x] Labelling, 1924 Proper of the Saints (omr_label.py, Qwen3.6-35B-A3B on the laptop + rules from the printed page): 292 feasts (the old split lost every even page, all of May and 13 damaged page files: fixed); the 38 checked feasts 100% (252/252 blocks); 36 feasts with warnings to look at — 14 Dec 2026, v472+ (laptop only).
+- [x] Labelling, 1924 Commons (43 units: Commons, Office of the Dead, Little Office, Saturday BVM, litanies, Christ the King): 68.5% on a strict score against the 1909 Commons, most of the rest scoring noise (the same versicle in several Hours) — 14 Dec 2026.
+- [x] Labelling jobs in the reading queue (control centre Queue tab; one Pause for everything); dividers ready for: 1924 Proper of Time (476 days), Psalter (75), 1909 vols 1–2 (Saints, Time, Psalter, Commons), Martyrology 1890 and Ordos by code (Ordos 1884/1890/1913/1916: 364/355/362/352 of 365 days) — 14 Dec 2026.
+- [ ] Score each labelling job when it has run (against the 1909 texts checked by eye: tools/b09/fix tempora_*, s_*, commune) and fix the rules where it slips; then the Commons' lesson-number and Little-Hours slips, and the feasts with warnings (36 Saints, 22 Commons).
+- [ ] Ordos: the 3–13 days per Ordo not yet found (garbled day lines).
+- [ ] Optional: test Qwen4-35B-A3B (downloaded) on the checked feasts if a part stays weak.
 - [ ] Review page for Joseph (volunteers later; see section 12).
 - [ ] Check in the order things go live: missing feasts and lessons first, then the Martyrology, then the rest.
 
 ## 6. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
 - [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
-- [ ] Laptop reading of the 1924 Breviary (2,192 pages; second reading done 12 Dec, main reading running).
+- [x] Laptop reading of the 1924 Breviary (2,192 pages) — done 13 Dec 2026 (see next line).
 - [x] Laptop reading of the 1924 Breviary finished: 2,192 pages, no failures; 96.6% of words identical with texts already checked by eye (done 13 Dec 2026).
 - [ ] Split into feasts and parts (same method as section 1); compare with 1909 to find what changed. Started 13 Dec: tools/office/b24/machine24.py takes simple feasts (prayer, II-Nocturn lessons, homily from a Common) from the machine reading, marked "machine reading, not yet checked" (Joseph 13 Dec: unchecked 1954 text live, marked); 2 feasts so far (S. Patricii 17 Mar, S. Leonis II 3 Jul). Next: the feasts with their own antiphons and hymns, then the Psalter and the seasons.
 - [ ] Changes between 1924 and 1954 from the later Ordos (1944 queued) and supplements.
@@ -100,7 +105,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Lauds–Compline chant first: GregoBase Dominican scores as they are, the 1862 Antiphonary (chant reader) for the rest.
 - [ ] Re-run fix_initials.py for the chant drafts now that volume 2 is read.
 - [ ] Check the chant reader's 1,917 chants not in GregoBase (Chants_not_in_GregoBase_t1/t2.pdf on the laptop).
-- [ ] Laptop reading of the 1862 Antiphonarium (t1 and t2 queued last).
+- [ ] Laptop reading of the 1862 Antiphonarium: t1 nearly done (14 Dec), t2 next (918 pages).
 - [ ] Nocturnale S.O.P. (Drive) for the ordinary Matins chant.
 - [ ] Matins chant last; English last.
 
