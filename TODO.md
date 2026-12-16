@@ -43,6 +43,12 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 > - Joseph 16 Dec 17:23 ("That would be accurate"): on resume, finish and push Christmastide and 20-24 Dec, then build BY KIND,
 >   not by date: saints of every rank with the Commons, then Sundays and ferias per annum, then Lent, Holy Week, Easter, Pentecost.
 
+- [ ] 1924 scan, found by the page index (laptop: results/pageindex_breviarium_1924.json, 16 Dec 2026): printed pages MISSING
+      from the scan: pp. 868-869 (after pdf 947), 928-929 (pdf 1005), 936-937 (pdf 1011), 1328-1329 (pdf 1405), 126*-127*
+      (pdf 2025), 132*-133* (pdf 2031), 32-33 of the last part (pdf 2187); pages scanned TWICE: pdf 89-90 (pp. 12-13), 767-768
+      (pp. 688-689), 1087-1088 (pp. 1012-1013), 1203-1204 (pp. 1126-1127), 2029-2030 (pp. 130*-131*). Check each by eye, find
+      what the missing pages hold, and look for another copy of them. 1909: vol. 1 no gap; vol. 2 one gap, one doubled scan.
+
 - [x] 16 Dec 2026, v480: the roadmap (status.html) shows a percentage and the technical state of every step; its figures
       are worked out afresh at every push (tools/status/status_data.py -> data/status.json; laptop figures in tools/status/manual.json).
 - [ ] Split the Breviary into feasts by the printed date on each page (running heads) and each feast's own heading,

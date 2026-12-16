@@ -63,7 +63,7 @@
  "mass_missing_prayers": 26,
  "todo": {
   "done": 20,
-  "open": 99
+  "open": 100
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -73,15 +73,16 @@
    "date": "2026-12-13"
   },
   "b24_doubts": {
-   "total": 15560,
+   "total": 14362,
    "zoom": 9864,
-   "eye": 1121,
-   "zoomed": 14348,
+   "eye": 991,
+   "zoomed": 14362,
    "zoom_sampled": 91,
    "zoom_sample_wrong": 0,
    "sheets_ready": 99,
    "words_ready": 1174,
-   "date": "2026-12-16"
+   "date": "2026-12-16",
+   "note": "exact count by tasks/doubtcount.py on the laptop (earlier 15,560 was an estimate)"
   },
   "b24_labels": {
    "psalter": 100,
@@ -184,6 +185,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 485,
- "updated": "2026-12-16T16:24Z"
+ "version": 486,
+ "updated": "2026-12-16T16:43Z"
 }
