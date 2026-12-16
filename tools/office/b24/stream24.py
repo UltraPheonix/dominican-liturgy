@@ -73,7 +73,11 @@ def page(pg):
     out = []
     p = os.path.join(PAGES, 'p%04d.json' % pg)
     if pg not in DUP and os.path.exists(p):
-        for b in geometric(json.loads(open(p, encoding='utf-8').read(), strict=False)):
+        raw = open(p, encoding='utf-8').read()
+        try: J = json.loads(raw, strict=False)
+        except ValueError:      # SHARED (f1b, 16 Dec 2026): a line break whose n the reader lost ("qui\\egréssus", pdf 841;
+            J = json.loads(re.sub(r'\\(?![\\"/bfnrtu])', r'\\n', raw), strict=False)   # "delí-\\cta", pdf 906): read as the line break
+        for b in geometric(J):
             if b.get('category') in ('Page-header', 'Picture', 'Page-footer', 'Table') or not b.get('text', '').strip(): continue      # Table: the library's stamp (pdf 111)
             used = []
             t = src24.apply_eye(dropcap(src24.clean(b['text'])), pg, pg, used)

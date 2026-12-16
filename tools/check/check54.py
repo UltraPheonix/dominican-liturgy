@@ -125,6 +125,7 @@ class Ctx:
         """season for the Allelúia rules: the I Vespers of Septuagesima still have it; "Nec deinceps dicatur Allelúia" (p. 431)"""
         o = self.office(h)
         if h == 'Vespera' and o is not self.e and o['season'] in SEPT and self.e['season'] not in SEPT: return self.e['season']
+        if h == 'Completorium' and self.en['season'] in SEPT and self.e['season'] not in SEPT: return self.en['season']   # p. 431 (pdf 509; image 16 Dec): after those Vespers "Nec deinceps dicatur Allelúia ... pro Allelúia dicatur: Laus tibi Dómine"
         return o['season']
     def triduum(self, h=None):
         return (self.office(h) if h else self.e)['key'] in TRIDUUM
@@ -177,6 +178,9 @@ def sunday_psalm_office(ctx, o):
     if o['cls'].startswith('SUN') and o['season'] == 'nat': return True       # Sunday within the octave of Christmas
     return False
 
+XII4_OWN = {   # § XII.4, p. [22] (pdf 42; image 16 Dec): own Matins antiphons are said "cum suis Psalmis"; each feast checked on its page
+    'S0121': 'p. 1027 (pdf 1103; image 16 Dec): "Psalmus Dómine Dóminus noster, cum ceteris de Communi unius Virginis et Martyris, pag. 100*"',
+}
 def expected_psalms(ctx, h):
     """-> (list of acceptable token lists, certain?) or None (the Office has its own psalms, not checkable here)"""
     e = ctx.office(h); dow = ctx.dow
@@ -189,7 +193,7 @@ def expected_psalms(ctx, h):
     excepted = bool(EXCEPTED_TITLE.search(ctx.title if e is ctx.e else (e.get('title') or '')))
     if h == 'Matutinum':
         if sunday: return [PSALTER['Matutinum'][0]], True
-        if sunps or cls in ('TD', 'TD1', 'TD2') or key == 'Dec24': return None
+        if sunps or cls in ('TD', 'TD1', 'TD2') or key == 'Dec24' or key in XII4_OWN: return None
         wk = PSALTER['Matutinum'][dow]; alts = [wk] + ([wk[:6] + WED_NOCT3_II] if dow == 3 else [])
         if feria_like or cls in ('3L', 'BVM'): return alts, True
         if cls in ('INOCT', 'OCTD'): return alts, False
@@ -315,6 +319,8 @@ def _(c, r, h, txt):
 def _(c, r, h, txt):
     if h not in ('Laudes', 'Tertia', 'Sexta', 'Nona', 'Vespera'): return None
     if h == 'Vespera' and r.get('vesp_cur') and c.e['vesperae']['of'] != 'cur': return None
+    if h == 'Vespera' and c.e['vesperae']['of'] != 'cur': return None   # Vespers of the following feast, "incipiet a Capitulo" (§ XVIII.1, p. [26], pdf 46; image 16 Dec): its own prayer
+    if h == 'Vespera' and c.e['season'] in ('quad', 'pass'): return None   # p. 457 (pdf 535; image 16 Dec): "ad Vesperas autem dicantur propriæ per singulas Ferias notatæ"
     def coll(t):
         m = re.search(r'\[Oratio\]([\s\S]{0,120}?Or[eé]mus\.)?\s*([^\n]{12,60})', t)
         return re.sub(r'\s+', ' ', m.group(2)).strip()[:25] if m else None
