@@ -278,132 +278,19 @@
   // a link from the search to a place in this same page: the hash change is enough on the Mass page (app.js reads it)
   window.addEventListener('hashchange', function () { if (!dlg.hidden) close(); });
 
-  // ---- the phone as an app (Joseph, 16 Dec 2026: "design the phone as its own app"): three ways in, in the pews, praying
-  // the Hours, a priest at the altar. The one chosen opens first on Today and is kept on this device ('use'; the welcome's
-  // "I am" sets it too, js/ui.js); the other two stay a tap away. Navigation only: the Mass and the Office are as they were.
+  // the part chosen ("I am"), on the page's root, so a phone can set the priest's and the pews' Mass a size larger (shell.css)
   var root = d.documentElement;
-  function useNow() {
-    var u = load('use'); if (/^(pews|hours|priest)$/.test(u)) return u;
-    var r = load('role'); return r === 'priest' ? 'priest' : r === 'friar' ? 'hours' : r === 'pews' || r === 'choir' ? 'pews' : '';
-  }
-  // the part chosen, on the page's root, so a phone can set the priest's text larger (shell.css)
   function roleMark() { var r = load('role'); if (r) root.setAttribute('data-role', r); else root.removeAttribute('data-role'); }
   roleMark(); window.addEventListener('storage', roleMark);
-  var ICO = {
-    pews: '<path d="M5 9.5h14M6 9.5v10M18 9.5v10M5 14.5h14M7 9.5V5.5h10v4"/>',
-    hours: '<path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/>',
-    priest: '<path d="M6.5 3.5h11c0 5.5-2.5 8.5-5.5 8.5s-5.5-3-5.5-8.5z"/><path d="M12 12v7M8 20.5h8"/>'
-  };
-  function ico(k, s) { return '<svg viewBox="0 0 24 24" width="' + (s || 24) + '" height="' + (s || 24) + '" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">' + ICO[k] + '</svg>'; }
 
-  // Today, on a phone: "For you" under the day: the way in chosen, large; the other two beside it; Change
-  var tdTiles = d.getElementById('tdTiles');
-  if (path === 'today.html' && tdTiles) (function () {
-    var box = el('section', {class: 'for hide-print', id: 'tdFor', 'aria-label': 'Open'}), picking = false, t0 = 0;
-    var top = d.querySelector('.td-top'); if (top) top.parentNode.insertBefore(box, top.nextSibling); else tdTiles.parentNode.insertBefore(box, tdTiles);
-    function q(s) { return d.querySelector(s); }
-    function info() {
-      var mA = q('#tdNext .td-mass .td-nn'), mT = q('#tdNext .td-mass .td-nt'), nA = q('#tdNext .td-now .td-nn'), nT = q('#tdNext .td-now .td-nt');
-      var rows = d.querySelectorAll('#tdNext .td-nr:not(.td-now):not(.td-mass):not(.td-cont) .td-nn');
-      var tile = tdTiles.querySelectorAll('.td-tile');
-      return {mass: mA ? mA.getAttribute('href') : tile[0] ? tile[0].getAttribute('href') : 'index.html', massName: mA ? mA.textContent : 'Today’s Mass', massWhen: mT ? mT.textContent : '',
-        hour: nA ? nA.getAttribute('href') : tile[1] ? tile[1].getAttribute('href') : 'office.html', hourName: nA ? nA.textContent : 'the Office', hourWhen: nT ? nT.textContent : '',
-        next: rows.length ? rows[0].textContent : ''};
-    }
-    // what each way in opens, and what it says
-    function card(k, I) {
-      var role = load('role');
-      if (k === 'pews') return {href: I.mass, kick: role === 'choir' ? 'In the choir' : 'In the pews', title: 'Follow the Mass', sub: I.massName + (I.massWhen ? ' · ' + I.massWhen : ''), short: 'The Mass'};
-      if (k === 'hours') return {href: I.hour, kick: 'The Hours', title: 'Pray ' + I.hourName, sub: 'Now' + (I.hourWhen ? ', ' + I.hourWhen : '') + (I.next ? ' · then ' + I.next : ''), short: I.hourName + ' now'};
-      return {href: I.mass, kick: 'At the altar', title: 'The priest’s Mass', sub: 'Orations, preface and rubrics · ' + I.massName, short: 'Priest’s texts'};
-    }
-    // a priest's way in shows the Mass as the priest has it; the pews', as the pews have it (the Mass page's own "I am")
-    function go(k) {
-      var r = load('role');
-      if (k === 'priest') store('role', 'priest');
-      else if (k === 'pews' && r !== 'choir') { store('role', 'pews'); if (!load('enMode')) store('enMode', 'both'); }
-    }
-    var NAMES = {pews: ['In the pews', 'The Mass with the English beside it, and the chant to sing'], hours: ['Praying the Hours', 'The Office, one Hour at a time, the Hour of the moment first'], priest: ['A priest', 'The priest’s texts and rubrics, to read at the altar']};
-    function draw() {
-      var I = info(), u = useNow(); box.innerHTML = '';
-      if (picking || !u) {
-        box.classList.add('for-pick');
-        box.appendChild(el('h2', {class: 'for-q', text: picking ? 'What should open first?' : 'How will you use it?'}));
-        if (!picking) box.appendChild(el('p', {class: 'for-hint', text: 'The one you choose opens first next time. The other two stay here.'}));
-        ['pews', 'hours', 'priest'].forEach(function (k) {
-          var c = card(k, I), on = picking && k === u;
-          var a = el(picking ? 'button' : 'a', picking ? {type: 'button', class: 'for-row' + (on ? ' on' : ''), 'data-k': k, role: 'radio', 'aria-checked': String(on)} : {class: 'for-row', href: c.href, 'data-k': k},
-            [el('span', {class: 'for-ic'}), el('span', {class: 'for-tx'}, [el('b', {text: NAMES[k][0]}), el('small', {text: NAMES[k][1]})])]);
-          a.firstChild.innerHTML = ico(k, 26);
-          box.appendChild(a);
-        });
-        if (picking) box.lastChild.parentNode.setAttribute('role', 'radiogroup');
-        return;
-      }
-      box.classList.remove('for-pick'); box.removeAttribute('role');
-      var c = card(u, I), main = el('a', {class: 'for-main', href: c.href, 'data-k': u}, [el('span', {class: 'for-ic'}), el('span', {class: 'for-k', text: c.kick}), el('span', {class: 'for-t', text: c.title}), el('span', {class: 'for-s', text: c.sub})]);
-      main.firstChild.innerHTML = ico(u, 28);
-      box.appendChild(main);
-      var alt = el('div', {class: 'for-alt'});
-      ['pews', 'hours', 'priest'].filter(function (k) { return k !== u; }).forEach(function (k) {
-        var o = card(k, I), a = el('a', {class: 'for-o', href: o.href, 'data-k': k}, [el('span', {class: 'for-ic'}), el('span', {class: 'for-tx'}, [el('b', {text: o.kick}), el('small', {text: o.short})])]);
-        a.firstChild.innerHTML = ico(k, 22); alt.appendChild(a);
-      });
-      box.appendChild(alt);
-      box.appendChild(el('button', {type: 'button', class: 'for-ch', text: 'Change what opens first'}));
-    }
-    box.addEventListener('click', function (e) {
-      var a = e.target.closest('[data-k]'), k = a && a.getAttribute('data-k');
-      if (e.target.closest('.for-ch')) { picking = true; draw(); var f = box.querySelector('.for-row.on') || box.querySelector('.for-row'); if (f) f.focus(); return; }
-      if (!a) return;
-      if (picking) { store('use', k); picking = false; draw(); var m = box.querySelector('.for-main'); if (m) m.focus(); return; }
-      if (a.classList.contains('for-row')) store('use', k);
-      go(k);
-    });
-    var redraw = function () { clearTimeout(t0); t0 = setTimeout(draw, 30); };
-    new MutationObserver(redraw).observe(tdTiles, {childList: true});
-    if (d.readyState === 'loading') d.addEventListener('DOMContentLoaded', draw); else draw();
-    d.body.classList.add('has-for');
-  })();
-
-  // the Office: the screen kept awake while praying, if the browser allows it; night colours for Compline and Matins at
-  // night; at the end of each Hour, all eight, where the thumb is
-  var hoursBar = d.getElementById('hours'), office = d.getElementById('office');
-  if (path === 'office.html' && hoursBar && office) (function () {
+  // the Office: the screen kept awake while the page is open, if the browser allows it (16 Dec 2026)
+  if (path === 'office.html' && 'wakeLock' in navigator) (function () {
     var lock = null;
-    function awakeOK() { return load('awake') !== 'off'; }
     function keep() {
-      if (!('wakeLock' in navigator)) return;
-      if (awakeOK() && d.visibilityState === 'visible') { if (!lock) navigator.wakeLock.request('screen').then(function (w) { lock = w; w.addEventListener('release', function () { lock = null; }); }).catch(function () {}); }
+      if (d.visibilityState === 'visible') { if (!lock) navigator.wakeLock.request('screen').then(function (w) { lock = w; w.addEventListener('release', function () { lock = null; }); }).catch(function () {}); }
       else if (lock) { lock.release().catch(function () {}); lock = null; }
     }
     d.addEventListener('visibilitychange', keep); keep();
-    // (the switches, in the Office's Settings, Show: office.html)
-    var aw = d.getElementById('awake'), nt = d.getElementById('nightHours');
-    if (aw) { aw.checked = awakeOK(); if (!('wakeLock' in navigator)) aw.closest('label').hidden = true; aw.addEventListener('change', function () { store('awake', aw.checked ? '' : 'off'); keep(); }); }
-    if (nt) { nt.checked = load('nightHours') !== 'off'; nt.addEventListener('change', function () { store('nightHours', nt.checked ? '' : 'off'); night(); }); }
-    function curH() { var b = hoursBar.querySelector('.sbtn.on') || hoursBar.querySelector('[aria-selected="true"]'); return b ? b.getAttribute('data-h') : ''; }
-    var forced = false;
-    function night() {
-      var h = curH(), n = new Date().getHours(), want = load('nightHours') !== 'off' && /^(Completorium|Matutinum)$/.test(h) && (n >= 19 || n < 7);
-      var devDark = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches;
-      if (want && !devDark) { root.setAttribute('data-theme', 'dark'); forced = true; }
-      else if (forced && !devDark) { root.removeAttribute('data-theme'); forced = false; }
-    }
-    // all eight Hours after the text, under the Office's own "Next" (js/office.js), where the thumb is
-    var ORDER = [].map.call(hoursBar.querySelectorAll('[data-h]'), function (b) { return [b.getAttribute('data-h'), b.textContent]; });
-    var nav = el('nav', {class: 'o-jump hide-print', 'aria-label': 'Hours'});
-    office.parentNode.insertBefore(nav, office.nextSibling);
-    function pick(h) { var b = hoursBar.querySelector('[data-h="' + h + '"]'); if (!b) return; b.click(); window.scrollTo(0, 0); }
-    function drawNav() {
-      var h = curH(); nav.innerHTML = '';
-      if (!h) return;
-      ORDER.forEach(function (x) { var c = el('button', {type: 'button', 'data-h': x[0], text: x[1]}); if (x[0] === h) { c.setAttribute('aria-current', 'true'); c.className = 'on'; } nav.appendChild(c); });
-    }
-    nav.addEventListener('click', function (e) { var b = e.target.closest('[data-h]'); if (b && b.getAttribute('aria-current') !== 'true') pick(b.getAttribute('data-h')); });
-    var onHour = function () { drawNav(); night(); };
-    new MutationObserver(onHour).observe(hoursBar, {attributes: true, childList: true, subtree: true, attributeFilter: ['class', 'aria-selected']});
-    onHour(); setInterval(night, 5 * 60e3);
   })();
 
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:

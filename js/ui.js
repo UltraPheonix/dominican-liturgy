@@ -529,9 +529,7 @@
         // 1: welcome, and who you are
         '<section class="wel-p">' + hero + '<p class="wel-k">Welcome to</p><h2 id="welT" class="wel-h">Dominican Rite</h2>' +
           '<p class="wel-t">The Mass, the Divine Office and the chant of the Order of Preachers, for every day of the year. Four quick choices, and the site opens the way you need it.</p>' +
-          '<h3 class="wel-q">I am</h3><div class="wel-roles" role="radiogroup" aria-label="I am">' + ROLES.map(function (r) { return '<button type="button" role="radio" data-v="' + r[0] + '">' + r[3] + '<b>' + r[1] + '</b><small>' + r[2] + '</small></button>'; }).join('') +
-            // the Hours, the third way in on a phone's Today (js/shell.js 'use'; 16 Dec 2026): it leaves the Mass's part as it was
-            '<button type="button" role="radio" data-v="hours" class="wel-hours">' + ico('<path d="M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z"/>') + '<b>Praying the Hours</b><small>The Office, the Hour of the moment first</small></button></div>' +
+          '<h3 class="wel-q">I am</h3><div class="wel-roles" role="radiogroup" aria-label="I am">' + ROLES.map(function (r) { return '<button type="button" role="radio" data-v="' + r[0] + '">' + r[3] + '<b>' + r[1] + '</b><small>' + r[2] + '</small></button>'; }).join('') + '</div>' +
           '<button type="button" class="wel-link wel-unsure">Not sure yet: choose later</button></section>' +
         // 2: how it reads
         '<section class="wel-p"><p class="wel-k">Step 2 of 4</p><h2 class="wel-h">How should it read?</h2>' +
@@ -563,7 +561,7 @@
       var mark = function (g, v) { Array.prototype.forEach.call(g.querySelectorAll('[data-v]'), function (b) { var on = b.getAttribute('data-v') === v; b.classList.toggle('on', on); b.setAttribute('aria-checked', String(on)); }); };
       var langG = root.querySelector('.wel-lang'), sizeG = root.querySelector('.wel-size'), roleG = root.querySelector('.wel-roles'), calG = root.querySelector('.wel-cal'), sample = root.querySelector('.wel-sample');
       var showLang = function (v) { sample.setAttribute('data-l', v); sample.classList.remove('shown'); };
-      mark(roleG, get('use') === 'hours' ? 'hours' : get('role')); mark(langG, get('enMode') || 'tap'); mark(sizeG, get('textSize')); mark(calG, get('calendar') === '1939' ? '1939' : '1960');
+      mark(roleG, get('role')); mark(langG, get('enMode') || 'tap'); mark(sizeG, get('textSize')); mark(calG, get('calendar') === '1939' ? '1939' : '1960');
       showLang(get('enMode') || 'tap'); sample.setAttribute('data-s', get('textSize'));
       // the panel, and the card's height to it (both glide: style.css)
       var show = function (n, instant) {
@@ -581,7 +579,7 @@
       var fit = function () { view.style.height = panels[p].offsetHeight + 'px'; };
       if (window.ResizeObserver) { var ro = new ResizeObserver(function () { if (root.isConnected) fit(); }); Array.prototype.forEach.call(panels, function (x) { ro.observe(x); }); }
       var summary = function () {
-        var r = get('role'), rn = (ROLES.filter(function (x) { return x[0] === r; })[0] || [])[1]; if (get('use') === 'hours') rn = rn ? rn + ', praying the Hours' : 'Praying the Hours';
+        var r = get('role'), rn = (ROLES.filter(function (x) { return x[0] === r; })[0] || [])[1];
         var en = {tap: 'Latin', both: 'Latin and English', en: 'English'}[get('enMode') || 'tap'];
         var ts = {'': 'Normal text', l: 'Large text', xl: 'Larger text'}[get('textSize')] || 'Normal text';
         var cal = (get('calendar') === '1939' ? '1939' : '1960') + ' calendar';
@@ -590,13 +588,11 @@
         [rn ? 'I am: ' + rn : 'Part: choose later', en, ts, cal].concat(pl ? [pl.name] : []).forEach(function (t, k) { var s = document.createElement('span'); s.textContent = t; s.style.animationDelay = (250 + k * 70) + 'ms'; box.appendChild(s); });
       };
       var next = function (wait) { if (busy) return; busy = true; setTimeout(function () { busy = false; show(p + 1); }, wait || 0); };
-      roleG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); mark(roleG, v);
-        if (v === 'hours') { put('use', 'hours'); next(380); return; }
-        put('role', v); put('use', {priest: 'priest', friar: 'hours', pews: 'pews', choir: 'pews'}[v] || '');
+      roleG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); put('role', v); mark(roleG, v);
         // in the pews, the English beside the Latin (as the Mass's "I am" does), unless a language was chosen before
         if (v === 'pews' && !get('enMode')) { mark(langG, 'both'); showLang('both'); }
         next(380); });
-      root.querySelector('.wel-unsure').addEventListener('click', function () { put('role', ''); put('use', ''); mark(roleG, ''); next(0); });
+      root.querySelector('.wel-unsure').addEventListener('click', function () { put('role', ''); mark(roleG, ''); next(0); });
       langG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); put('enMode', v); mark(langG, v); showLang(v); if (window.OPLang && OPLang.set) try { OPLang.set(v); } catch (x) {} });
       sizeG.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var v = b.getAttribute('data-v'); put('textSize', v); mark(sizeG, v); sample.setAttribute('data-s', v);
         html.classList.remove('ts-l', 'ts-xl'); if (v) html.classList.add('ts-' + v); view.style.height = panels[p].offsetHeight + 'px'; });
