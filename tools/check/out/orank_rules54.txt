@@ -1,0 +1,31 @@
+ok   VIGIL-9L (§ XXXVII.2, p. [46]; Ordo 1944, 7 Dec., 31 Oct.): 0
+ok   EMPTY (engine output): 0
+ok   FERIA1 (§ XXXII.4, p. [41]): 0
+ok   II-VESP-MEM (§ XIV.1, § XXIII.1, § XXIX.6): 0
+ok   TD1-MEM (§ XXV.4; § XV.5; § XXXII.1 b; Notanda 4): 0
+ok   CROSS (§ XXXII.10, p. [43]): 0
+ok   DEF (§ XXXII.11; Notanda 10): 0
+ok   TAB2 (Tabella II, p. [50]; § XXXI-XXXII): 0
+ok   TD2-LAUDS (§ XV.4; § XXXII.2 b; Notanda 5): 0
+ok   PREV-IMPEDED (§ XXXII.1 a, 2 a; Tabella II; Ordo 1944, 23 Apr.): 0
+ok   NONA (§ XLII.3, p. [47]; § XLI.1): 0
+FAIL Q-BVM-FERIA (QUESTION, not a fix: § XXXII.4; § XIII.1): 1
+     2026-12-05
+ok   OCTDAY-ORDER (§ XXII.4-6, p. [28]; § XXXIII.1, p. [43]): 0
+ok   SAMEOCT (§ XXXI.12, p. [40]): 0
+ok   OCTD-CAP (§ XXV.2, p. [29]; § XXVI.1, p. [30]): 0
+ok   ADV17 (Brev. 1924 p. 238; Ordo 1944, 18 Dec.): 0
+ok   NOSUNDAY (Notanda 9, p. [52]; Ordo 1944, 2 and 9 Jan.): 0
+ok   BVM-NAT (§ XXXII.9, p. [42]): 0
+ok   NAT1 (§ XXIX.3, p. [36]; § I.3; § XXVI.2): 0
+ok   CIRC-I (§ XXXII.2 a, p. [41]; § XXIX.10, p. [37]): 0
+ok   OCT3-II (§ XXIV.1, p. [29]): 0
+ok   NEXT-IMPEDED (§ XXXII.1 c, 2 c; Tabella II; Ordo 1944, 18 Nov.): 0
+ok   HOLYWED (§ XVI.2, p. [26]; § XXIX.5, p. [36]): 0
+ok   TRIDUUM (§ XXIX.5, p. [36]): 0
+ok   PASCH-3L (§ III, p. [18]; § XII.1): 0
+ok   SAT-SUN (§ VI.1, p. [19]; § XXXII.3, p. [41]; Ordo 1944, 20 May, 10 and 17 Jun.): 0
+ok   ATHAN (§ XXXIX.1, p. [46]): 0
+ok   TRIN-SAT (§ XXVII, p. [31]; Ordo 1944, 10 Jun.): 0
+ok   SUN-OCTD (§ XXXI.4, p. [39]; Tabella II): 0
+total failures 1

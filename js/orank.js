@@ -43,6 +43,9 @@
   var ANGEL = /Michaëlis|Michaelis|Gabriëlis|Gabrielis|Raphaëlis|Raphaelis|Angel/;
   var APOST = /\bApp?\.|Apost|Evang|Petri et Pauli|Cathedra|Joannis ante Portam|Petri ad Vincula/;
 
+  // the grade of the octaves of the Kalendarium by the key of their feast ("oct=..." in data/kalendar39.js)
+  var KAL_GRADE = {};
+  Object.keys(KAL || {}).forEach(function (md) { (KAL[md] || []).forEach(function (e) { var m = /oct=(solemnissima|solemnis|simplex|Tres|solius)/.exec(e[3] || ''); if (m && e[2]) KAL_GRADE[e[2]] = m[1] === 'Tres' ? 'trium' : m[1]; }); });
   function gradeOf(c) {
     if (!c) return '';
     if (c.grade) return c.grade;
@@ -50,10 +53,13 @@
     if (OCT_GRADE[k]) return OCT_GRADE[k];
     var m = /oct=(solemnissima|solemnis|simplex|Tres|solius)/.exec(c.note || '');
     if (m) return m[1] === 'Tres' ? 'trium' : m[1];
-    // § XXII.5-6 (p. [28]): the octaves of three lessons and "de sola Memoria", by name
+    if (KAL_GRADE[k]) return KAL_GRADE[k];
+    // § XXII.4-6 (p. [28]): the simple octaves, those of three lessons and those "de sola Memoria", by name (the octave days of
+    // the Kalendarium, "Octava S. Andreae" etc., carry no key: audit 16 Dec 2026, they were taken for solemn octave days)
     var ti = c.title || '';
     if (/Stephani|Joannis Ap|Innocent/.test(ti)) return 'trium';
-    if (/Andre|Laurent|Nativitat.*B\. ?M|Augustin|Martini Ep/.test(ti)) return 'solius';
+    if (/Andre|Laurent|Nativitat.*B\. ?M|Augustin|Martini/.test(ti)) return 'solius';
+    if (/Joannis Bapt|Dedicat/.test(ti)) return 'simplex';
     if (/Octava solemnis/.test(c.rank || '')) return 'solemnis';
     if (/Octava solemnissima/.test(c.rank || '')) return 'solemnissima';
     return 'solemnis';
@@ -78,6 +84,11 @@
       c.title = title || ('Infra Octavam ' + (win.title || ''));
     } else if (off.kind === 'vigil') {
       c.cls = 'VIG'; c.rank = 'Vigilia'; c.lessons = 3;
+    } else if (off.key === 'Nat1') {
+      // the Office of the Sunday within the octave of Christmas kept on 30 Dec. (§ XXIX.3, p. [36]: "quo in casu die 30 Decembris
+      // ..."; Missal p. 28): a Sunday's Office, nine lessons (§ I.3, p. [17]), within the solemnissima octave (audit 16 Dec 2026:
+      // it was taken for a feria, with preces and without Te Deum)
+      c.cls = 'SUN'; c.rank = 'Dominica minor'; c.lessons = 9; c.title = title || 'Dominica infra Octavam Nativitatis';
     } else {
       if (t.kind === 'sunday') {
         // § II.1 (p. [17]): the major Sundays of the I class and of the II class; the others minor
@@ -104,6 +115,9 @@
       c.title = tf.title || {Dec25_3: 'Nativitas Domini', Pasc0: 'Dominica Resurrectionis', Pent0: 'Dominica Pentecostes'}[t.key] || c.title;
       c.lessons = /^(Pasc0|Pent0)$/.test(t.key) ? 3 : 9;
     }
+    // Paschaltide: "sive fiat de Tempore, sive de Sanctis, dicendi sunt tantum tres Psalmi ... et tres Lectiones" (§ III, p. [18];
+    // § XII.1, p. [21]); audit 16 Dec 2026 (the feasts kept nine)
+    if (t.season === 'pasch' && c.lessons === 9) c.lessons = 3;
     return c;
   }
   // the nobility of an Office in concurrence (§ XXXI.2-4, p. [39]; § XXVIII.1, p. [31]); higher has the Vespers
@@ -120,19 +134,29 @@
     if (other && other.cls === 'SUN' && /^(TD|D|SD|S)$/.test(c.cls) && LORD.test(c.title)) v = 62;
     // the feasts of the Lord on a Sunday keep their Vespers against Totum Duplex and Duplex not of the Lord (§ XXXI.4 end)
     if (c.lordOnSunday && other && /^(TD|D)$/.test(other.cls) && !LORD.test(other.title)) v = Math.max(v, 61);
+    // § XXXI.4 (p. [39]): the minor Sunday keeps its Vespers against octave days "quae non sint privilegiatae" (Tabella II, p. [50]:
+    // Dies octava solemnis -> Dominica 3, Dominica -> dies octava solemnis 4); the privileged octave days of the Lord are
+    // preferred to it (Notanda 8, p. [52])
+    if (c.cls === 'OCTD' && other && other.cls === 'SUN') v = /^(Epi|EpiOct|Asc|CorpusChristi)/.test(c.key || '') ? 62 : 60;
     return v;
   }
   // has the Office second Vespers? Not the feast of three lessons, which ends at None (§ XV.1, p. [25]), nor the Office of Our
   // Lady on Saturday (§ XXI.2, p. [27]); the octave day of three lessons is kept as such a feast (§ XXIV.2, p. [29])
   // All Souls: its Vespers are the Office of the Dead after the Vespers of All Saints, and on 2 Nov. the Vespers are of the
   // following (Ordo 1944, 1-2 Nov.: "Vesp. nulla mem." / "VF. a cap. seq., m. oct.")
-  function hasII(c) { return !(c.cls === 'DEF' || c.cls === '3L' || c.cls === 'BVM' || (c.cls === 'OCTD' && c.grade === 'trium') || c.cls === 'FERP' && /Quad6[hf]/.test(c.key || '')); }
+  // the octave day of three lessons has its II Vespers: "Earum Officium in die Octava durat per totum diem" (§ XXIV.1, p. [29];
+  // Ordo 1944, 4 Jan.: "VF. (de die oct.), m. B. V."; audit 16 Dec 2026)
+  function hasII(c) { return !(c.cls === 'DEF' || c.cls === '3L' || c.cls === 'BVM' || c.cls === 'FERP' && /Quad6[hf]/.test(c.key || '')); }
   // has the Office first Vespers? Feasts of Simplex and above (§ XVI.1 p. [25]: "a Capitulo in primis Vesperis"), feasts of three
   // lessons only after a feria (§ XV.3, p. [25]), Sundays (§ IV.1, p. [18]: "ejus solemnitas a Vesperis Sabbati præcedentis
-  // incipiat"), octave days (§ XXV.2, p. [29]); not ferias, vigils, days within an octave (the octave goes on), the Saturday
-  // Office of Our Lady (begins at Matins)
+  // incipiat"), octave days (§ XXV.2, p. [29]); not ferias, vigils, days within an octave (the octave goes on); the Saturday
+  // Office of Our Lady after a feria (below)
+  // The Office of Our Lady on Saturday has its I Vespers on the Friday, from the chapter, with the psalms of the feria ("Feria
+  // sexta praecedenti in Vesperis Psalmi feriales cum suis Antiphonis ... Capitulum", Officium B. M. V. in Sabbato, p. 129*;
+  // § XII.7, p. [23]; Tabella II, p. [50]), as a feast of three lessons (§ XV.1); audit 16 Dec 2026 (it had none)
   function hasI(c, prev) {
-    if (/^(FER|FERM|FERP|VIG|BVM|INOCT|DEF)$/.test(c.cls)) return false;
+    if (/^(FER|FERM|FERP|VIG|INOCT|DEF)$/.test(c.cls)) return false;
+    if (c.cls === 'BVM') return /^(FER|FERM|VIG)$/.test(prev.cls) && !(prev.sunday);
     // § XXXI.4 (p. [39]): the minor Sundays within the privileged octaves have no I Vespers; § VI.1 (p. [19])
     if (c.cls === 'SUN' && c.inPrivOct) return false;
     if (c.cls === '3L' || (c.cls === 'OCTD' && c.grade === 'trium')) return /^(FER|FERM|VIG)$/.test(prev.cls) && !(prev.sunday);
@@ -156,34 +180,78 @@
     if (x.kind === 'memoria') return x.lauds ? 17 : 16;
     return 16;
   }
+  // the primary feasts of the Lord of the I class (§ XXVIII, p. [32]: Christmas, the Epiphany, Easter, the Ascension, Pentecost,
+  // the Trinity, Corpus Christi); the Sacred Heart is secondary (p. [33]), Christ the King a feast of the Lord "sub aliquo
+  // peculiari titulo" (p. [35]), so secondary (audit 16 Dec 2026)
+  var PRIMARY_LORD = /^(Dec25|Epi|Pasc0|Asc|Pent0|Pent1|CorpusChristi)/;
+  // no Memoria of the Sunday, occurring or concurring, on Christmas and the three days after, the Circumcision, the Holy Name, the
+  // Epiphany (Notanda 9, p. [52]); the Holy Family holds the place of the Sunday (ibid.; Ordo 1944, 9 Jan.: "Dom. infra oct.
+  // Epiph. (de qua nihil)")
+  function noSunday(cel, d) {
+    var md = mmdd(d);
+    return (md >= '1225' && md <= '1228') || (cel.cls !== 'INOCT' && /^(Jan1|Nat2|Epi|Epi1)$/.test(cel.key || '') && !/^Epi[2-6]/.test(cel.key || '')) ||
+      /Nominis Jesu|Circumcisio|Familiæ|Familiae/.test(cel.title || '') || (cel.cls !== 'INOCT' && /^Epiphania Domini$/.test(cel.title || ''));
+  }
   function laudsMemoriae(d, m, o, cel) {
-    var out = [], t = o.t;
+    var out = [], t = o.t, md0 = mmdd(d);
+    // All Souls: "In ejus autem Officio nulla fit Memoria" (Notanda 10, p. [52]; § XXXII.11, p. [43]); the Triduum: nothing of any
+    // feast (§ XXIX.5, p. [36]; § XVI.4, p. [26]); audit 16 Dec 2026
+    if (cel.cls === 'DEF' || (cel.cls === 'FERP' && /^Quad6[hfs]$/.test(cel.key || ''))) return out;
+    var noSun = noSunday(cel, d);
     m.commems.forEach(function (c) {
       if (c.privateOnly && /^(sunday)$/.test(c.kind) && (c.resumedSunday || c.anticipated)) return;   // DIFF: the Homily is read
       if (c.key === 'Adv4' && c.privateOnly) return;
-      var x = {kind: c.kind, key: c.key, title: c.title, rank: c.rank, grade: c.okind === 'octave' || c.okind === 'octday' ? gradeOf(c) : ''};
+      if (c.kind === 'sunday' && noSun) return;
+      // the Trinity is the Office of the first Sunday after Pentecost (§ XXX.3, p. [38]): no Memoria of it (Ordo 1944, 4 Jun.:
+      // "Offic. festiv." without "m. Dom."; but the Rosary, 1 Oct.: "m. Dom. ttm."); audit 16 Dec 2026
+      if (c.kind === 'sunday' && cel.key === 'Pent1') return;
+      // the feria is commemorated only in Advent, Lent and the Rogations (and the Friday after the octave of the Ascension):
+      // "aliis vero temporibus nulla est facienda Memoria de Feria" (§ XXXII.4, p. [41]): not the September Ember days (Ordo 1944,
+      // 20 and 23 Sept.: "Vesp. seq. ..., m. praec.", "m. B.M.V." only); audit 16 Dec 2026
+      if (c.kind === 'feria' && !/^(adv|quad|pass)$/.test(t.season) && !t.rogation && fromEaster(d) !== 47) return;
+      // the days within the octaves of three lessons (St Stephen, St John, the Innocents) are not commemorated in a Totum Duplex I or
+      // II classis: "Memoria vero diei infra Octavam omittitur in utrisque Vesperis et Laudibus Festi I et II classis" (§ XXV.4, p.
+      // [29]; Ordo 1944, 27 and 28 Dec.: "m. Nat." only, 1 Jan.: no Memoria); audit 16 Dec 2026
+      if (/^(TD1|TD2)$/.test(cel.cls) && /^Infra Octavam/.test(c.title || '')) return;
+      // a vigil falling on an Office of nine lessons: "Dimittitur Homilia, sed non Missa Vigiliae" (§ XXXVII.2, p. [46]): it is
+      // commemorated in the Mass only (Ordo 1944, 7 Dec.: "(Vigilia) S. Ambrosii ... m. fer. et diei oct. S. Andreae"; 31 Oct.:
+      // "Vigil. ... Reliquiarum ... m. S. Quintini"); audit 16 Dec 2026
+      if (c.kind === 'vigil' && (/^(TD1|TD2|TD|D|SD|S|SUN|SUN1|SUN2)$/.test(cel.cls) || (cel.cls === 'OCTD' && cel.grade !== 'trium'))) return;
+      var x = {kind: c.kind, key: c.key, title: c.title, rank: c.rank, grade: c.okind === 'octave' || c.okind === 'octday' || /^Octava /.test(c.title || '') ? gradeOf(c) : ''};
       if (c.okind === 'octday') x.kind = 'octday';
       x.order = orderOf(x);
       // § XXXII.1 b (p. [41]): in a Totum Duplex I classis, the Sunday, a privileged octave, the Vigil of the Epiphany and a major
       // feria are commemorated; Totum Duplex communis to Simplex at Lauds only; in the primary feasts of the Lord of the I class
       // of the universal Church not even those
       if (cel.cls === 'TD1') {
-        if (x.order === 14 || x.order >= 16 && x.order <= 17) return;           // § XV.5 (p. [25]), § XIV.2: three lessons, Memoria omitted
-        if (x.order >= 4 && x.order <= 7) { if (/^(Dec25|Epi|Pasc0|Asc|Pent0|Pent1|CorpusChristi|SCJ|ChristusRex)/.test(cel.key || '')) return; x.laudsOnly = true; }
+        // § XV.5 (p. [25]), § XIV.2, § XXIII.2 (p. [28]): three lessons, their octave days, Memoriae and octave days "solius
+        // Memoriae" omitted (audit 16 Dec 2026: 13 and 15 were kept)
+        if (x.order >= 13 && x.order <= 17) return;
+        // the octave days of nine lessons (3, 8) as the Totum Duplex communis to Simplex: at Lauds only, nothing in the primary
+        // feasts of the Lord (§ XXV.4, p. [29]; Notanda 4, p. [51]: "Idem valet pro diebus Octavis novem Lectionum")
+        if (x.order >= 3 && x.order <= 8) { if (PRIMARY_LORD.test(cel.key || '')) return; x.laudsOnly = true; }
         if (x.order === 9 || x.order === 10) return;                             // § XXV.4, XXVI.5 (p. [30]): within a non-privileged octave omitted
       }
       // § XXXII.2 b (p. [41]): in a Totum Duplex II classis, the minor Sunday, the Vigil of the Epiphany, Totum Duplex communis
       // to Simplex, a day within a privileged octave and the major feria; three lessons at Lauds only
       if (cel.cls === 'TD2') {
-        if (x.order === 14) x.laudsOnly = true;
+        // three lessons and their octave days at Lauds only (§ XV.4, p. [25]; Notanda 5, p. [51]), and so the feasts and octave
+        // days "solius Memoriae" (§ XIV.2, § XXIII.2, p. [24], [28]; Ordo 1944, 8-9 Nov.: "Vesp. seq., m. praec. ttm.", Lauds "m. S.
+        // Theodori", "Vesp. m. seq."); not within the octave of Christmas nor on the Circumcision, whose Vespers have laws of
+        // their own (§ XXXI.11; Ordo 1944, 29 Dec.)
+        if (x.order >= 13 && x.order <= 17 && !(md0 >= '1226' && md0 <= '1231')) x.laudsOnly = true;
         if (x.order === 9 || x.order === 10) return;                             // § XXV.4 (p. [30])
       }
+      // the octave of the Trinity within that of Corpus Christi: on the Friday at Lauds and Vespers, "Sabbato vero in Laudibus
+      // tantum" (§ XXVII, p. [31]; Ordo 1944, 10 Jun.)
+      if (d.getDay() === 6 && /Trinit/.test(x.title || '') && (cel.octOf === 'CorpusChristi' || cel.inOctOf === 'CorpusChristi')) x.laudsOnly = true;
       out.push(x);
     });
     // § XXXII.10 (p. [43]): the Cross, Low Sunday to the Vigil of the Ascension, not on Duplex and above, within solemn octaves,
     // nor on the Sundays after the octave of Easter when a Totum Duplex communis or Duplex is commemorated
     var f = fromEaster(d);
-    if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && !(cel.cls === 'INOCT' && /solemn/.test(cel.grade)) &&
+    // ("diebus infra Octavam Solemnem": also on a feast kept within it, § XXVI.2 p. [30]; audit 16 Dec 2026)
+    if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && !cel.inSolOct &&
         !(d.getDay() === 0 && out.some(function (x) { return x.order === 4 || x.order === 5; })))
       out.push({kind: 'cross', title: 'De Cruce', order: 18});
     // § XXXII.9 (p. [42]-[43]): Our Lady on Sundays when the Sunday is kept (not within solemn octaves and those of Our Lady and on
@@ -193,15 +261,28 @@
     var md = mmdd(d);
     if ((cel.cls === 'SUN' || cel.cls === 'SUN1' || cel.cls === 'SUN2') && !(cel.inSolOct) && !out.some(function (x) { return x.order === 4 || x.order === 5 || x.order === 3 || x.order === 9; }))
       out.push({kind: 'bvmSun', title: 'De B. Maria V.', order: 19});
-    if ((md >= '1226' && md !== '1226' || md <= '0112') && md !== '0105' && !/Nominis Jesu|Epiphania|Familiæ|Familiae/.test(cel.title) && !out.some(function (x) { return x.kind === 'bvm'; }))
-      if (md >= '1227' || md <= '0112') out.push({kind: 'bvmNat', title: 'De B. Maria V.', order: 19});
+    // (from the octave day of St Stephen, 2 Jan., not from 27 Dec.: Ordo 1944, 29 and 31 Dec. without it, 3 Jan. "m. ... B.M.V.";
+    // and on the days within the octave of the Epiphany, which are not the feast: Ordo 1944, 8 Jan. "m. B. V."; audit 16 Dec 2026)
+    if (md >= '0102' && md <= '0112' && md !== '0105' && !(cel.cls !== 'INOCT' && /Nominis Jesu|Epiphania|Familiæ|Familiae/.test(cel.title)) && !out.some(function (x) { return x.kind === 'bvm'; }))
+      out.push({kind: 'bvmNat', title: 'De B. Maria V.', order: 19});
     out.sort(function (a, b) { return a.order - b.order; });
     return out;
   }
 
   // ---------------------------------------------------------------- Vespers (§ XXXI, pp. [39]-[41])
-  function vespers(d, cur, nxt, curM, nxtM) {
+  // two days of the same octave, or the feast and a day of its octave (the same Person: § XXXI.12, p. [40]); Easter Saturday and
+  // Low Sunday, its octave day
+  function sameOctave(a, b) {
+    var x = a.octOf || a.key || '', y = b.octOf || b.key || '';
+    if (!(a.cls === 'INOCT' || a.cls === 'OCTD' || a.octOf || /^(TD1|TD2)$/.test(a.cls)) || !(b.cls === 'INOCT' || b.cls === 'OCTD' || b.key === 'Pasc1')) return false;
+    if (x && x === y) return true;
+    var p = /^(Pasc0|Pent0)/.exec(x), q = /^(Pasc0|Pent0)/.exec(y);
+    if (p && q && p[1] === q[1]) return true;
+    return /^Pasc0/.test(x) && b.key === 'Pasc1';
+  }
+  function vespers(d, cur, nxt, curM, nxtM, curL) {
     var r = {of: 'cur', how: 'integral', memoriae: [], cite: ''};
+    r.ctx = {cur: cur, curL: curL || []}; r.nxt = nxt;
     // § XXXI.11 (p. [41]): the Vespers within the octave of Christmas have laws of their own (Proper of the Time); the Ordo
     // 1944 (26-30 Dec.): of the day, with a Memoria of the following and of the Nativity
     var md = mmdd(d);
@@ -213,10 +294,12 @@
     if (nxt.key === 'Dec24' && nxt.sunday) { r.of = 'next'; r.how = 'integral'; r.cite = 'Ordo O.P. 1944, 23 Dec.'; r.sundayOf = true; addMem(r, cur, 'prev'); return r; }
     var a = hasII(cur), b = hasI(nxt, cur);
     if (!a && !b) { r.of = 'none'; r.cite = '§ XV.1, § XXI.2 (pp. [25], [27]): neither Office has these Vespers: of the feria'; return r; }
+    // same Person (§ XXXI.12, p. [40]): the octave goes on, or the feast is followed by a day of its octave: no Memoria of the
+    // other (audit 16 Dec 2026: the days within the octaves of the Epiphany, the Ascension, Corpus Christi, the Sacred Heart
+    // each commemorated the next, and the Epiphany its octave); the octave day has its I Vespers from the chapter (§ XXV.2)
+    if (sameOctave(cur, nxt)) { r.cite = '§ XXXI.12 (p. [40])'; if (nxt.cls === 'OCTD' || (nxt.cls === 'SUN1' && nxt.key === 'Pasc1')) { r.of = 'next'; r.how = nxt.cls === 'OCTD' && !LORD_OCTD.test(nxt.key || '') ? 'capitulo' : 'integral'; } return r; }
     if (!b) { r.cite = 'the following Office has no I Vespers'; addMem(r, nxt, 'next'); return r; }
     if (!a) { r.of = 'next'; r.how = /^(TD1|TD2|TD)$/.test(nxt.cls) ? 'integral' : 'capitulo'; r.cite = '§ XV.1 / § XXI.2: the Office of the day ends at None'; return r; }
-    // same Person (§ XXXI.12, p. [41]): the octave goes on, or two Offices of the same feast
-    if (cur.cls === 'INOCT' && (nxt.cls === 'INOCT' || nxt.cls === 'OCTD') && cur.octOf && cur.octOf === nxt.octOf) { r.cite = '§ XXXI.12 (p. [41])'; if (nxt.cls === 'OCTD') { r.of = 'next'; } return r; }
     var nc = nobility(cur, nxt), nn = nobility(nxt, cur);
     // § XXXI.6 (p. [40]): a Totum Duplex communis or Duplex after the octave day of the Epiphany, the Ascension or a solemn octave
     // has only a Memoria in its I Vespers
@@ -234,7 +317,9 @@
       // § XXXI.2 (p. [39]): in parity the I Vespers are the nobler; § XII.8 (p. [23]): the I Vespers of a Totum Duplex are never
       // divided; § XXXI.7-9 (p. [40]): Duplex, Semiduplex, Simplex of equal nobility, and a Duplex after a Semiduplex, Simplex or
       // a day within an octave: "a Capitulo" of the following, psalms of the feria
-      r.of = 'next'; r.how = /^(TD1|TD2|TD|SUN|SUN1|SUN2|OCTD)$/.test(nxt.cls) && !(nxt.cls === 'OCTD' && /simplex|trium/.test(nxt.grade)) ? 'integral' : 'capitulo';
+      // the I Vespers of an octave day begin at the chapter, without the responsory (§ XXV.2, p. [29]; § XXVI.1, p. [30]; Ordo 1944,
+      // 7 Nov.: "VF. a cap. (sine R.) seq."); those of the octave days of the Lord are left as they were (question in the audit)
+      r.of = 'next'; r.how = /^(TD1|TD2|TD|SUN|SUN1|SUN2)$/.test(nxt.cls) || (nxt.cls === 'OCTD' && LORD_OCTD.test(nxt.key || '')) ? 'integral' : 'capitulo';
       r.cite = nn === nc ? '§ XXXI.2, 7 (pp. [39]-[40])' : '§ XXXI.2 (p. [39])';
       addMem(r, cur, 'prev');
     } else {
@@ -246,14 +331,38 @@
     var t = c.title || '';
     return LORD.test(t) ? 7 : isBVM(t) ? 6 : ANGEL.test(t) ? 5 : /Joannis Bapt/.test(t) ? 4 : /Joseph/.test(t) ? 3 : /\bApp?\.|Apost/.test(t) ? 2 : /Evang/.test(t) ? 1 : 0;
   }
+  var LORD_OCTD = /^(Dec25|Epi|EpiOct|Asc|CorpusChristi|SCJ|Pasc0|Pent0)/;
   // the Memoria of the concurring Office (§ XXXII.1 a, c and 2 a, c, p. [41]; § XXXIII.2, p. [42]: it is always the first)
   function addMem(r, x, side) {
-    var win = r.of === 'next' ? 'next' : 'cur';
-    if (/^(FER|VIG)$/.test(x.cls)) return;                               // § XXXII.4 (p. [41]): no Memoria of a minor feria
+    var cur = (r.ctx || {}).cur || {}, curL = (r.ctx || {}).curL || [];
+    // § XXXII.4 (p. [41]): no Memoria of a minor feria; the Advent and Lent feria is commemorated once, from the list of the
+    // Office of the Vespers (audit 16 Dec 2026: a second, untitled Memoria of the following feria)
+    if (/^(FER|FERM|FERP|VIG|DEF)$/.test(x.cls)) return;                // All Souls: Ordo 1944, 1 Nov. "Vesp. nulla mem."
     if (x.cls === 'INOCT' && !PRIV.test(x.octOf || '')) { if (side === 'next') return; }   // § XXXII.1 c, 2 c
-    if (x.cls === '3L' && side === 'next') return;                        // § XXXII.1 c, 2 c; § XV.3
-    if (x.cls === 'BVM') return;
-    r.memoriae.unshift({kind: side === 'next' ? 'sequentis' : 'praecedentis', title: x.title, rank: x.rank, cls: x.cls});
+    // the Sunday within the octaves of Christmas, the Epiphany, the Ascension, Corpus Christi (and the Sacred Heart) is not
+    // commemorated at the Vespers of the Saturday (§ VI.1, p. [19]; § XXXII.3, p. [41]; Ordo 1944, 20 May, 10 and 17 Jun.: "nihil
+    // de Dominica")
+    if (side === 'next' && /^SUN/.test(x.cls) && x.inPrivOct) return;
+    // a following feast of three lessons, octave day of three lessons, Office of Our Lady on Saturday: a Memoria only after a
+    // Semiduplex, Simplex or simple octave day, and on the Monday after the Sunday (if the Sunday commemorated no Totum Duplex or
+    // Duplex); nothing after a Duplex and above (§ XV.3, p. [25]; § XXXII.1 c, 2 c; Tabella II, p. [50]; Notanda 12, p. [52])
+    if (side === 'next' && (x.cls === '3L' || x.cls === 'BVM' || (x.cls === 'OCTD' && x.grade === 'trium'))) {
+      var after = /^(S|SD)$/.test(cur.cls) || (cur.cls === 'OCTD' && cur.grade === 'simplex') ||
+        (x.cls !== 'BVM' && /^SUN/.test(cur.cls) && !curL.some(function (y) { return y.order === 4 || y.order === 5; }));
+      if (!after) return;
+    }
+    if (x.cls === 'BVM' && side !== 'next') return;
+    // § XXXII.1 a (p. [40]): in the I Vespers of a Totum Duplex I classis a Memoria of the preceding Office only if it is a Sunday,
+    // a privileged octave, a Totum Duplex I or II classis or a feria of Advent or Lent; § XXXII.2 a (p. [41]): in those of a Totum
+    // Duplex II classis not of a Semiduplex, Simplex, day within a non-privileged octave or other feria (Tabella II: "1. Totum de
+    // sequenti, nihil de praecedenti"; Ordo 1944, 7 Dec. "Vesp. seq. ..., m. fer."); audit 16 Dec 2026
+    if (side === 'prev' && r.of === 'next') {
+      var nx = r.nxt || {};
+      if (nx.cls === 'TD1' && !(/^SUN/.test(x.cls) || /^(TD1|TD2)$/.test(x.cls) || (x.cls === 'INOCT' && PRIV.test(x.octOf || '')))) return;
+      if (nx.cls === 'TD2' && (/^(SD|S)$/.test(x.cls) || (x.cls === 'OCTD' && x.grade === 'simplex') || (x.cls === 'INOCT' && !PRIV.test(x.octOf || '')))) return;
+    }
+    var mem = {kind: side === 'next' ? 'sequentis' : 'praecedentis', title: x.title || (/^SUN/.test(x.cls) ? 'Dominica' : ''), rank: x.rank, cls: x.cls, key: x.key || null};
+    r.memoriae.unshift(mem);
   }
 
   // ---------------------------------------------------------------- preces (§ XLII, pp. [47]-[48])
@@ -269,6 +378,10 @@
       out.laudes = out.horae = true;
       out.nona = !((sat || cel.cls === 'VIG') && !(cel.quad));
       out.vesperae = !sat && vespOf === 'cur';                          // § XLII.5: not at Vespers of Saturday
+      // from 17 Dec. "in Vesperis nec Preces dicantur nec prostrationes fiant, etiam si Officium de Feria fuerit" (Brev. 1924 p. 238,
+      // VII Antiphonae majores; Ordo 1944, 18 Dec.: "Preces et Prostr. ad omnes Horas, exc. Vesp."); audit 16 Dec 2026
+      var md = mmdd(d);
+      if (md >= '1217' && md <= '1223') out.vesperae = false;
     }
     // § XLII.4 (p. [47]): at Prime and Compline daily, except on Sundays, Duplex feasts and above, every day of the solemn and
     // most solemn octaves and within them even on a feast or simple octave kept in them; § XLII.5: not within the privileged
@@ -356,12 +469,87 @@
     var d = new Date(date.getFullYear(), date.getMonth(), date.getDate());
     var b = base(d), n = base(addDays(d, 1)), cel = b.cel;
     var lauds = laudsMemoriae(d, b.m, b.o, cel);
-    var v = vespers(d, cel, n.cel, b.m, n.m);
-    var vcel = v.of === 'next' ? n.cel : cel;
+    var v = vespers(d, cel, n.cel, b.m, n.m, lauds);
+    delete v.ctx; delete v.nxt;
+    var vcel = v.of === 'next' ? n.cel : cel, md = mmdd(d), xmas = (md >= '1224' && md <= '1231') || md === '0101';
     // the other commemorations of Vespers: those of the Office whose Vespers these are (II Vespers: today's; I Vespers: tomorrow's)
     var vm = (v.of === 'next' ? laudsMemoriae(addDays(d, 1), n.m, n.o, n.cel) : lauds).filter(function (x) { return !x.laudsOnly && x.order !== 17; });
+    // the Memoriae of three lessons (§ XXIX.6, p. [37]: "in I Vesperis et Laudibus"), of the feasts "solius Memoriae" (§ XIV.1,
+    // p. [24]: "in primis Vesperis et in Laudibus") and of the octave days "solius Memoriae" (§ XXIII.1, p. [28]: they end "per
+    // Memoriam in Laudibus diei Octavae") are not made in the II Vespers (Ordo 1944, 14 Jan.: St Felix at Lauds, not at the
+    // Vespers; 28 Jan.: St Agnes "secundo" likewise); not within the octave of Christmas, whose Vespers keep the days within the
+    // octaves of St Stephen, St John and the Innocents (§ XXXI.11; § XXIV.1; Ordo 1944, 29 Dec.); audit 16 Dec 2026
+    if (v.of === 'cur' && !xmas) vm = vm.filter(function (x) { return !(x.order >= 14 && x.order <= 17); });
+    // the I Vespers keep the Memoria of today's Offices impeded by the Office of the day, "etiam a nobiliori impedito" (§ XXXII.1 a,
+    // 2 a, p. [40]-[41]; Tabella II, p. [50], "3. Totum de sequenti, Memoria de praecedenti"; Ordo 1944, 23 Apr.: "Vesp. seq., m.
+    // Dom. et S. Adalberti ttm."): the Sunday, the privileged octave, the octave days and feasts of nine lessons; before a Totum
+    // Duplex I classis only the Sunday and the privileged octave, before a Totum Duplex II classis not the Semiduplex, Simplex,
+    // simple octave day nor a day within a non-privileged octave; the feria is the following Office's own (§ XXXII.4); audit 16 Dec 2026
+    if (v.of === 'next' && !xmas) {
+      var nc = n.cel.cls, add = [];
+      lauds.forEach(function (x) {
+        if (x.laudsOnly || !(x.order >= 1 && x.order <= 10) || x.kind === 'feria' || x.kind === 'vigil') return;
+        if (x.kind === 'sunday' && noSunday(n.cel, addDays(d, 1))) return;
+        if (nc === 'TD1' && !(x.order === 1 || x.order === 2)) return;
+        if (nc === 'TD2' && (x.order === 6 || x.order === 7 || x.order === 8 || x.order === 9 || x.order === 10)) return;
+        if (x.title && (x.title === n.cel.title || x.title === n.cel.solOctTitle)) return;
+        if (x.kind === 'octave' && n.cel.octOf && x.key === n.cel.octOf) return;
+        add.push({kind: x.kind, key: x.key, title: x.title, rank: x.rank, grade: x.grade, order: x.order, fromPrev: true});
+      });
+      // in parity, the Office of the following day before that of the preceding (§ XXXIII.x2, p. [43])
+      vm = vm.concat(add.filter(function (x) { return !vm.some(function (y) { return y.title === x.title; }); })).sort(function (a, b) { return a.order - b.order || (a.fromPrev ? 1 : 0) - (b.fromPrev ? 1 : 0); });
+    }
     v.memoriae = v.memoriae.concat(vm.filter(function (x) { return !v.memoriae.some(function (y) { return y.title === x.title; }); }));
+    // the II Vespers keep the Memoria of tomorrow's Offices impeded by tomorrow's Office (§ XXXII.1 c, 2 c, p. [40]-[41]: "De sequenti
+    // Officio, etiam a nobiliore impedito, semper facienda est Memoria"; Tabella II "4. Totum de praecedenti, Memoria de
+    // sequenti"; Ordo 1944, 18 Nov.: "Vesp. m. Dom. ... et S. Elisabeth Vid. (Dupl. imped.)", 13 Jan.: "Vesp. m. seq. et S.
+    // Felicis", 26 May: "m. S. Bedae (Dupl. imped.)"): not a day within a non-privileged octave nor three lessons after a Totum
+    // Duplex I or II classis, which also omit the Memoriae (§ XV.4-5); three lessons and Our Lady's Saturday only after a
+    // Semiduplex, Simplex or simple octave day (§ XV.3, Notanda 12, p. [52]); audit 16 Dec 2026
+    if (v.of === 'cur' && !xmas && !(cel.cls === 'FERP' && /^Quad6[hfs]$/.test(cel.key || ''))) {
+      // (after a feria too: in Holy Week "commemorantur in utrisque Vesperis et Laudibus", § XXIX.5, p. [36]; Ordo 1944, 3-4 Apr.;
+      // three lessons impeded by a feria "fiet Memoria in Vesperis et in Laudibus", § XV.4)
+      var nl = laudsMemoriae(addDays(d, 1), n.m, n.o, n.cel), low = /^(S|SD|FER|FERM|FERP|VIG)$/.test(cel.cls) || (cel.cls === 'OCTD' && cel.grade === 'simplex'), addn = [];
+      nl.forEach(function (x) {
+        if (x.laudsOnly || x.order === 17 || x.order === 11 || x.order >= 18 || x.kind === 'feria' || x.kind === 'vigil') return;
+        if (x.kind === 'sunday' || x.order === 1) return;                       // the Sunday: by the concurrence above
+        if (/^(TD1|TD2)$/.test(cel.cls) && (x.order === 9 || x.order === 10 || x.order >= 13)) return;
+        if ((x.order === 14 || x.order === 12) && !low) return;
+        if (x.kind === 'octave' && sameOctave(cel, {cls: 'INOCT', octOf: x.key, key: x.key})) return;
+        if (x.title && (x.title === cel.title || x.title === cel.solOctTitle)) return;
+        addn.push({kind: x.kind, key: x.key, title: x.title, rank: x.rank, grade: x.grade, order: x.order, ofNext: true});
+      });
+      v.memoriae = v.memoriae.concat(addn.filter(function (x) { return !v.memoriae.some(function (y) { return y.title === x.title; }); }));
+      // the concomitant Office first (§ XXXIII.2), then by § XXXIII.1, the following day's before the preceding's (§ XXXIII.x2)
+      var head = v.memoriae.filter(function (x) { return x.kind === 'sequentis' || x.kind === 'praecedentis'; }), rest = v.memoriae.filter(function (x) { return head.indexOf(x) < 0; });
+      v.memoriae = head.concat(rest.sort(function (a, b) { return (a.order || 99) - (b.order || 99) || (b.ofNext ? 1 : 0) - (a.ofNext ? 1 : 0); }));
+    }
+    // Easter week: at Vespers the Memoria of the Cross daily (§ XXXII.10, p. [43]: "quotidie per hebdomadam Paschae ad Vesperas") and
+    // of Our Lady on Easter and the two days after (§ XXXII.9, p. [42]); Ordo 1944, 9-10 Apr.: "In Vesp. m. Cruc. et B.M.V."; the
+    // Saturday's Vespers are those of Low Sunday (Ordo 1944, 15 Apr., no Memoria); audit 16 Dec 2026
+    var fE = fromEaster(d);
+    if (fE >= 0 && fE <= 5 && v.of === 'cur') {
+      if (!v.memoriae.some(function (x) { return x.kind === 'cross'; })) v.memoriae.push({kind: 'cross', title: 'De Cruce', order: 18});
+      if (fE <= 2) v.memoriae.push({kind: 'bvmPasch', title: 'De B. Maria V.', order: 19});
+    }
+    // the same Person (§ XXXI.12, p. [40]): SS. Peter and Paul and the Commemoration of St Paul (Ordo 1944, 29 Jun.: "Vesp. nulla
+    // mem."); audit 16 Dec 2026
+    if (/Petri et Pauli/.test(cel.title || '') && /Commemoratio S\. Pauli/.test(n.cel.title || '')) v.memoriae = v.memoriae.filter(function (x) { return !/Pauli/.test(x.title || ''); });
+    // Holy Wednesday: the feasts falling then are commemorated "solum in primis Vesperis et Laudibus" (§ XVI.2, p. [26]; § XXIX.5,
+    // p. [36]: "usque ad Vesperas Feriae IV immediate sequentis exclusive"); audit 16 Dec 2026
+    if (cel.key === 'Quad6w' && v.of === 'cur') v.memoriae = v.memoriae.filter(function (x) { return x.kind === 'sequentis' || x.kind === 'feria'; });
+    // the I Vespers of the Circumcision: "non fit Memoria Dominicae, neque Festi Totius Duplicis communis et infra" (§ XXXII.2 a,
+    // p. [41]), "non admittit Memoriam Officii praecedentis, quod non fuerit II classis" (§ XXIX.10, p. [37]; Notanda 9, p. [52]);
+    // audit 16 Dec 2026 (St Silvester and the octaves of three lessons were commemorated)
+    if (v.of === 'next' && n.cel.key === 'Jan1') v.memoriae = v.memoriae.filter(function (x) { return /^(TD1|TD2)$/.test(x.cls || '') && x.kind === 'praecedentis'; });
+    // no Memoria of the Sunday in the Vespers of Christmas and three days, the Circumcision, the Holy Name, the Epiphany, the Holy
+    // Family (Notanda 9, p. [52]: "nec etiam de Dominica concurrenti")
+    if (noSunday(vcel, v.of === 'next' ? addDays(d, 1) : d)) v.memoriae = v.memoriae.filter(function (x) { return !(x.kind === 'sunday' || /^SUN/.test(x.cls || '')); });
     var pr = preces(d, cel, lauds, v.of);
+    // no preces at None on the eve of a feast of nine lessons, save in Lent: "in Vigilia cujuslibet Festi novem Lectionum, nisi in
+    // Quadragesima" (§ XLII.3, p. [47]; § XLI.1), the eve being the day whose Vespers are the feast's I Vespers (Ordo 1944, 5 and 19
+    // Dec.: "Preces et Prostr. usque ad Nonam exclus." before St Nicholas and St Dominic of Silos); audit 16 Dec 2026
+    if (pr.nona && !cel.quad && v.of === 'next' && (/^(TD1|TD2|TD|D|SD|S|SUN|SUN1|SUN2)$/.test(n.cel.cls) || (n.cel.cls === 'OCTD' && n.cel.grade !== 'trium'))) pr.nona = false;
     // Compline follows the Vespers' Office (DIFF above)
     var cp = preces(v.of === 'next' ? addDays(d, 1) : d, vcel, v.of === 'next' ? laudsMemoriae(addDays(d, 1), n.m, n.o, n.cel) : lauds, 'cur');
     pr.completorium = d.getDay() !== 6 && cp.prima && !(v.of === 'next' && /^(SUN|SUN1|SUN2)$/.test(n.cel.cls));
@@ -377,8 +565,9 @@
       teDeum: teDeum(cel, b.o.t),
       // § XXXIX.1 (p. [46]): the Athanasian Creed at Prime on Trinity Sunday and on the Sundays after the Epiphany and after
       // Trinity when their Office is said; not when a Totum Duplex communis, Duplex or solemn octave is commemorated
+      // ("vel Octavae solemnis": a day within a solemn octave too, and the solemnissimae, § XXVII p. [31]; audit 16 Dec 2026)
       athanasian: (fromEaster(d) === 56) || (cel.cls === 'SUN' && /^(Epi[2-6]r?|Pent([2-9]|1\d|2[0-4])|Epi[3-6]r)$/.test(b.o.t.key || '') &&
-                  !lauds.some(function (x) { return x.order === 3 || x.order === 4 || x.order === 5; })),
+                  !lauds.some(function (x) { return x.order === 3 || x.order === 4 || x.order === 5 || x.order === 9 || (x.order === 2 && /solemn/.test(x.grade || gradeOf({key: x.key, title: x.title}))); })),
       resumedSunday: b.o.resume ? b.o.resume.key : null,
       season: b.o.t.season
     };

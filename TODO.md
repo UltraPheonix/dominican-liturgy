@@ -116,6 +116,14 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       (as the 1909 Breviary prints for a one-Nocturn Office, vol. 1 p. 1102); antiphons in full before and after (the 1924 book marks no
       intonation point); "℟. Deo grátias" after a chapter only where printed (Compline); from 17 Dec no Preces at Vespers (p. 238;
       js/orank.js to be corrected). Open: 12-19 I Vespers commemoration; Ember-day Lauds antiphons (check p. 239).
+- [x] Rubric audit of the 1954 engine (js/orank.js on mrank.js) against every paragraph of the 1924 Rubricae generales, Tabella II
+      (p. [50]) and the Ordo 1944 (tools/check/office_rubric_audit_1954.md): 87 rows, 37 WRONG fixed with § and page (Preces at
+      Vespers 17-23 Dec, None preces before nine-lesson feasts, Tabella II on 39 days, Memoriae of three-lesson feasts at II Vespers,
+      octave days misgraded, 30 Dec, Our Lady's Saturday I Vespers and Christmas-Epiphany Memoria, Sunday Memoria on Holy Name/
+      Family/Trinity, All Souls, Triduum, Paschaltide three lessons ...). 31 rule probes (tools/check/orank_rules54.js): 238 broken
+      day-checks -> 1 (a question). Checker for every rebuilt day: tools/check/check54.py + rubric_spec54.json — 16 Dec 2026, v476.
+- [ ] 1954 audit questions Q1-Q11 (office_rubric_audit_1954.md § 5): settle from the book where it speaks (Claude), ask Joseph the rest.
+- [ ] NOT IMPL. in the engine: Paschaltide Alleluias, responsories of the Hours with Alleluia, prostrations, § XXII.8 and others (audit table).
       Groundwork done 16 Dec (/tmp/wt-b54):
       src24.py (1924 units + eye answers), psalter24.py (145 of 150 psalms; 8, 10, 56, 60, 81, 94 to add from raw pages),
       fix/terminandi.json (ending of the Hours, pdf 125-126, p. 48 read by eye), assemble24.py being written.
