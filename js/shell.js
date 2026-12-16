@@ -412,6 +412,101 @@
     new MutationObserver(art).observe(mh, {subtree: true, childList: true, characterData: true});
   })();
 
+  // ---- the Office on a phone, redesigned (Joe, 16 Dec 2026): each Hour opens on its own sky, from the night of Matins through dawn,
+  // noon and dusk to the night of Compline, with the Hour's name large, the day's office under it and the eight Hours as a row of
+  // glass buttons (each the Hours row's own button). Below, the floating contents button names the part being read; its sheet holds
+  // the eight Hours and the parts of this Hour. The day card, the Hours row and the Hour's title give way to it (shell.css).
+  if (path === 'office.html') (function () {
+    var row = d.getElementById('hours'), off = d.getElementById('office') || d.querySelector('.inner');
+    var dayT = d.querySelector('.day-t'), daybar = d.querySelector('.daybar');
+    if (!row || !dayT) return;
+    var LA = {Matutinum: 'Ad Matutinum', Laudes: 'Ad Laudes', Prima: 'Ad Primam', Tertia: 'Ad Tertiam', Sexta: 'Ad Sextam', Nona: 'Ad Nonam', Vespera: 'Ad Vesperas', Completorium: 'Ad Completorium'};
+    var hero = el('section', {class: 'ph-ohero hide-print', 'aria-label': 'The Hour'});
+    var sky = el('div', {class: 'ph-osky', 'aria-hidden': 'true'});
+    var kick = el('p', {class: 'ph-ok'}), nm = el('h1', {class: 'ph-on'}), la = el('p', {class: 'ph-ola', lang: 'la'});
+    var dname = el('p', {class: 'ph-oday'}), chips = el('div', {class: 'ph-ochips', role: 'group', 'aria-label': 'Hours'});
+    hero.appendChild(sky); hero.appendChild(kick); hero.appendChild(nm); hero.appendChild(la); hero.appendChild(dname); hero.appendChild(chips);
+    dayT.parentNode.insertBefore(hero, dayT);
+    function sync() {
+      var on = row.querySelector('.sbtn.on') || row.querySelector('.sbtn'), h = on ? on.getAttribute('data-h') : '';
+      hero.setAttribute('data-h', h);
+      nm.textContent = on ? on.textContent : '';
+      la.textContent = LA[h] || '';
+      var t = d.getElementById('dayTitle'), r = d.getElementById('dayRank');
+      dname.textContent = ''; if (t) dname.appendChild(el('span', {class: 'ph-odt', text: t.textContent}));
+      if (r && r.textContent) dname.appendChild(el('span', {class: 'ph-odr', text: r.textContent}));
+      var dd = d.querySelector('.daybar .day-d'); kick.textContent = dd ? dd.textContent.replace(/\s*·\s*Today$/, '') : '';
+      chips.textContent = '';
+      Array.prototype.forEach.call(row.querySelectorAll('.sbtn'), function (b) {
+        var c = el('button', {type: 'button', class: 'ph-oc' + (b === on ? ' on' : ''), text: b.textContent});
+        if (b === on) c.setAttribute('aria-pressed', 'true');
+        c.addEventListener('click', function () { b.click(); window.scrollTo({top: 0}); });
+        chips.appendChild(c);
+      });
+      requestAnimationFrame(function () { var c = chips.querySelector('.on'); if (c) chips.scrollLeft = Math.max(0, c.offsetLeft - chips.clientWidth / 2 + c.offsetWidth / 2); });
+      spy();
+    }
+    var mo = new MutationObserver(function () { clearTimeout(mo.t); mo.t = setTimeout(sync, 40); });
+    mo.observe(row, {subtree: true, attributes: true, attributeFilter: ['class']});
+    mo.observe(dayT, {subtree: true, childList: true, characterData: true});
+    if (daybar) mo.observe(daybar, {subtree: true, childList: true, characterData: true});
+    // the contents button
+    var cap = el('div', {class: 'ph-cap hide-print', role: 'group', 'aria-label': 'Contents'});
+    var btn = el('button', {type: 'button', class: 'ph-cap-b', 'aria-haspopup': 'dialog', 'aria-label': 'Contents'}, [
+      el('span', {class: 'ph-cap-i', 'aria-hidden': 'true'}), el('span', {class: 'ph-cap-n'}), el('span', {class: 'ph-cap-c', 'aria-hidden': 'true', text: '⌃'})]);
+    var gear = el('button', {type: 'button', class: 'ph-cap-g', 'aria-label': 'Settings'});
+    gear.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.4-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.4L6.5 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.7h4l.4-2.7a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
+    var bar = el('span', {class: 'ph-cap-p', 'aria-hidden': 'true'});
+    cap.appendChild(btn); cap.appendChild(gear); cap.appendChild(bar); d.body.appendChild(cap);
+    gear.addEventListener('click', function () { var b = d.querySelector('.top .us-btn'); if (b) b.click(); });
+    function heads() { return Array.prototype.filter.call(d.querySelectorAll('h3.o-h'), function (h) { return h.offsetParent; }); }
+    function hname(h) { var en = h.querySelector('.o-h-en'); return (h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.textContent : h.textContent).trim() || (en ? en.textContent : ''); }
+    var cur = null;
+    function spy() {
+      var hs = heads(), c = hs[0] || null;
+      for (var i = 0; i < hs.length; i++) { if (hs[i].getBoundingClientRect().top < 160) c = hs[i]; else break; }
+      cur = c;
+      btn.querySelector('.ph-cap-n').textContent = (nm.textContent ? nm.textContent + (c ? ' · ' : '') : '') + (c ? hname(c) : '');
+    }
+    var scrim = el('div', {class: 'ph-toc-scrim', hidden: ''}), sh = el('div', {class: 'ph-toc', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Contents', hidden: ''});
+    d.body.appendChild(scrim); d.body.appendChild(sh);
+    function close() { sh.classList.remove('open'); scrim.classList.remove('open'); setTimeout(function () { sh.hidden = true; scrim.hidden = true; }, 260); btn.focus(); }
+    function open() {
+      sh.textContent = '';
+      var head = el('div', {class: 'ph-toc-h'}, [el('span', {text: nm.textContent || 'Contents'})]);
+      var x = el('button', {type: 'button', class: 'ph-toc-x', 'aria-label': 'Close', text: '×'}); x.addEventListener('click', close); head.appendChild(x);
+      sh.appendChild(head);
+      var hg = el('div', {class: 'ph-toc-hrs', role: 'group', 'aria-label': 'Hours'});
+      Array.prototype.forEach.call(row.querySelectorAll('.sbtn'), function (b) {
+        var c = el('button', {type: 'button', class: 'ph-toc-hr' + (b.classList.contains('on') ? ' on' : ''), text: b.textContent});
+        c.addEventListener('click', function () { close(); b.click(); window.scrollTo({top: 0}); });
+        hg.appendChild(c);
+      });
+      sh.appendChild(hg);
+      sh.appendChild(el('p', {class: 'ph-toc-sub', text: 'In this Hour'}));
+      var ol = el('ol', {class: 'ph-toc-l'});
+      heads().forEach(function (h, i) {
+        var b = el('button', {type: 'button', class: 'ph-toc-a' + (h === cur ? ' on' : '')}, [el('span', {class: 'ph-toc-no', text: String(i + 1)}), el('span', {text: hname(h)})]);
+        b.addEventListener('click', function () { close(); setTimeout(function () { window.scrollTo({top: h.getBoundingClientRect().top + window.scrollY - 70, behavior: 'smooth'}); }, 30); });
+        ol.appendChild(el('li', {}, [b]));
+      });
+      sh.appendChild(ol);
+      sh.hidden = false; scrim.hidden = false;
+      requestAnimationFrame(function () { sh.classList.add('open'); scrim.classList.add('open'); x.focus(); });
+    }
+    btn.addEventListener('click', open); scrim.addEventListener('click', close);
+    sh.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    var tick = 0;
+    window.addEventListener('scroll', function () {
+      if (tick) return; tick = requestAnimationFrame(function () {
+        tick = 0; var h = d.documentElement, m = h.scrollHeight - innerHeight;
+        bar.style.setProperty('--p', (m > 0 ? Math.min(1, Math.max(0, h.scrollTop / m)) : 0).toFixed(3));
+        cap.classList.toggle('up', h.scrollTop > 240); spy();
+      });
+    }, {passive: true});
+    sync();
+  })();
+
   // ---- Today as a phone's home screen (Joe, 16 Dec 2026: "redesign the entire phone experience. Make it awesome", "look at other
   // good app designs like ibreviary"): the day takes its liturgical colour; under the Hour now, every Hour of the day in a row
   // (the one now marked), and a row of the site's books to open, with a picture of each. shell.css shows them on a phone only.
