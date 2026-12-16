@@ -328,6 +328,14 @@
     new MutationObserver(sync).observe(mh, {childList: true});
   })();
 
+  // ---- the Office on a phone: the Hours are one row you swipe, so the Hour shown is brought into the row's view whenever it changes
+  if (path === 'office.html') (function () {
+    var row = d.getElementById('hours'); if (!row) return;
+    function show() { var on = row.querySelector('.sbtn.on'); if (on && row.scrollWidth > row.clientWidth + 4) row.scrollTo({left: Math.max(0, on.offsetLeft - row.clientWidth / 2 + on.offsetWidth / 2), behavior: 'smooth'}); }
+    requestAnimationFrame(show);
+    new MutationObserver(show).observe(row, {subtree: true, attributes: true, attributeFilter: ['class']});
+  })();
+
   // ---- Today as a phone's home screen (Joe, 16 Dec 2026: "redesign the entire phone experience. Make it awesome", "look at other
   // good app designs like ibreviary"): the day takes its liturgical colour; under the Hour now, every Hour of the day in a row
   // (the one now marked), and a row of the site's books to open, with a picture of each. shell.css shows them on a phone only.
