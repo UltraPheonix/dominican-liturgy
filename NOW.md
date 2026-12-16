@@ -95,3 +95,17 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
 - 1924 page offsets: book p. ≈ pdf − 78 near pdf 468; ≈ pdf − 74 near pdf 1077; starred p* = pdf − 1898 (pdf 2027-2060).
 - Pages missing from the 1924 scan: 868-869, 928-929, 936-937, 1328-1329, 126*-127*, 132*-133*, last part 32-33
   (use the 1909 text, marked "1924 page missing from the scan").
+
+## 7. Rules, credits, limits (always)
+- Zero mistakes. Dominican books only; never invent text or chant. Every decision cites § and page, checked on the page image.
+  Settle from the book; ask Joseph only what the book does not settle. Machine text stays marked; AI English marked "AI";
+  never Latin in the English column. TODO.md: tick with date and version, never delete.
+- Nothing goes live until check54, `node tools/check/orank_rules54.js` (0), two byte-identical rebuilds and office_page.py pass.
+  Builder work never edits the checker. Work in /tmp worktrees; push only with `flock /tmp/push.lock tools/push_files.sh MSG files`.
+- Credits: compute on the laptop; Opus only for rulings, builder/engine changes, second review; Sonnet for routine code and
+  checks; Haiku for searches/lists; word checks = Sonnet + Haiku, Opus on disagreements; max 3 helpers; crop single lines,
+  not whole pages; short replies. Start a new chat per chunk of work.
+- "Save": helpers finish their edit and write a handoff; back up unpushed work (patches) to the laptop's wip/; update this file; push.
+- Never: scans or page images on GitHub; pip install on the laptop; bypass Screen Time; delete on the Mac (move to
+  _to_delete/); stop processes you did not start (pkill bracket trick); git reset --hard in the main clone; delete remote
+  branches; downloads without Joseph's OK; .tgz files sent to Joseph.
