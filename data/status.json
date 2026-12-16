@@ -7,8 +7,7 @@
  },
  "o54_built_pieces": {
   "machine": 364,
-  "eye": 15,
-  "missing": 4
+  "eye": 22
  },
  "o54_audit": {
   "rows": 87,
@@ -43,8 +42,8 @@
   }
  },
  "o54_questions": {
-  "settled": 17,
-  "open": 2
+  "settled": 18,
+  "open": 1
  },
  "o09_parts": {
   "rows": 39729,
@@ -62,8 +61,8 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 20,
-  "open": 100
+  "done": 23,
+  "open": 98
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -185,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 487,
- "updated": "2026-12-16T17:00Z"
+ "version": 488,
+ "updated": "2026-12-16T17:10Z"
 }

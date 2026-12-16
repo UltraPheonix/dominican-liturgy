@@ -243,10 +243,34 @@ def opening(day, hour, credo=False):
     rub = first(psec24.sections()[('f2', 'prim')], r'^Dicto secreto Pater noster')
     bl = S.blocks(77, 77)
     dia = first(bl, r'^V\. Deus in adjutórium')
-    la = '<h>Incipit</h>\n<n>%s</n>\n' % rub['t'] + '\n'.join(vr(re.sub(r' Glória Patri.*$', '', dia['t'])))
+    pages = [rub['pg'], dia['pg']]
+    # SHARED FIX (advent helper, 16 Dec 2026): Matins begins with "V. Dómine lábia mea apéries" before "V. Deus in adjutórium"
+    # (p. 1, pdf 77; p. 389, pdf 467: "Dicto Pater noster, et Credo, V. Dómine lábia, et V. Deus in adjutórium, Glória Patri.
+    # Sicut erat. Allelúia. immediate dicatur."; p. 348, pdf 426: "statim post Dómine lábia mea apéries, et Deus in adjutórium")
+    if hour == 'Matutinum':
+        rub = first(S.blocks(467, 467), r'^Dicto Pater noster, et Credo, V\. Dómine lábia')
+        dl = first(bl, r'^V\. Dómine lábia mea apéries')
+        la = '<h>Incipit</h>\n<n>%s</n>\n' % rub['t'] + '\n'.join(vr(dl['t'])) + '\n' + '\n'.join(vr(re.sub(r' Glória Patri.*$', '', dia['t'])))
+        pages = [rub['pg'], dl['pg'], dia['pg']]
+    else:
+        la = '<h>Incipit</h>\n<n>%s</n>\n' % rub['t'] + '\n'.join(vr(re.sub(r' Glória Patri.*$', '', dia['t'])))
     gl = re.search(r'(Glória Patri.*?Amen\.)\s*(.*)$', dia['t'])
     la += '\n' + gl.group(1) + ('\n' + gl.group(2) if gl.group(2) else '')
-    day.add(hour, la, [rub['pg'], dia['pg']])
+    day.add(hour, la, pages)
+
+# SHARED (advent helper, 16 Dec 2026): before the first lesson of each Nocturn, p. 389 (pdf 467): "Post V. dicto Pater noster
+# secreto, subjungatur alte: Et ne nos indúcas in tentatiónem. R. Sed líbera nos a malo. ¶ Et hoc semper observetur ante j
+# Lectionem et iv et vij, nisi in triduo ante Pascha, et nisi in Officio Defunctorum. Quo dicto, sequitur: Jube domne benedícere."
+# Call it before lesson j (three lessons) or before j, iv and vij (nine lessons).
+def pater_ante_lectionem(day, hour):
+    bl = S.blocks(467, 467)
+    b = first(bl, r'^Post V\. dicto Pater noster secreto')
+    m = re.match(r'^(Post V\. dicto Pater noster secreto, subjungatur alte:)\s*(Et ne nos indúcas in tentatiónem\.)\s*R\.\s*(Sed líbera nos a malo\.)$', b['t'])
+    if not m: raise SystemExit('p. 389 (pdf 467): the rubric before the lessons not read as expected: %r' % b['t'])
+    j = first(bl, r'^¶ Et hoc semper observetur ante j Lectionem')
+    if 'Quo dicto, sequitur: Jube domne benedícere.' not in j['t']: raise SystemExit('p. 389 (pdf 467): "Jube domne benedícere" not read')
+    day.add(hour, '<n>%s</n>\n<r>℣.</r> %s\n<r>℟.</r> %s\nJube domne benedícere.' % m.groups(), [b['pg']], eye=True,
+            cite=S.cite([b['pg']], machine=False) + ' — read on the page image (16 Dec 2026): "Post V. dicto Pater noster secreto ... Et hoc semper observetur ante j Lectionem et iv et vij ... Quo dicto, sequitur: Jube domne benedícere."')
 
 def conclusion(day, hour, terminandi=True):
     """Dóminus vobíscum, Benedicámus Dómino (p. 32, pdf 110), and the ending of the Hours under its condition (pp. 47-48)"""
@@ -405,8 +429,12 @@ def build_feria_advent(date, e):
         rcite = 'Rubricæ generales § IX n. 1 (p. [20]-[21]): Mon/Thu the first three of the Sunday\'s, Tue/Fri the middle three, Wed/Sat the last three'
     for n, (hl, bl_, pg) in enumerate(LES):
         homily = n == 0 and any(l.startswith('<r>Homil') for l in hl + bl_)
-        day.add(H, '<h>Benedictio</h>\n' + BENED[('hom' if homily else 'j') if n == 0 else n] + '\n<r>℟.</r> Amen.', [76],
-                cite=BENED_CITE % ('"Si fuerit Homilia"' if homily else ('"Si non fuerit Homilia"' if n == 0 else 'the %s benediction' % ['', 'second', 'third'][n])))
+        if n == 0: pater_ante_lectionem(day, H)          # SHARED FIX (advent helper): p. 389 (pdf 467)
+        # p. 390 (pdf 468): "Jube domne benedícere omnibus semper præmittitur Benedictionibus." (before lesson j it ends the
+        # Pater row above, as p. 389 prints it)
+        day.add(H, '<h>Benedictio</h>\n' + ('Jube domne benedícere.\n' if n else '') + BENED[('hom' if homily else 'j') if n == 0 else n] + '\n<r>℟.</r> Amen.', [76],
+                cite=BENED_CITE % ('"Si fuerit Homilia"' if homily else ('"Si non fuerit Homilia"' if n == 0 else 'the %s benediction' % ['', 'second', 'third'][n]))
+                + ('; "Jube domne benedícere" by p. 390 (pdf 468): "omnibus semper præmittitur Benedictionibus"' if n else ''))
         la = '<h>Lectio %s</h>\n' % ['j', 'ij', 'iij'][n] + '\n'.join(hl + bl_)
         c = S.cite(pg)
         if HAEC_NOTE in la: c += '; ' + HAEC_NOTE
@@ -519,7 +547,7 @@ def build_feria_advent(date, e):
     reg = first(PR, r'^¶ Si vero de Regula')
     rgl = first(S.blocks(293, 293), r'^Ad Pretiosa legitur de Regula')
     day.add(H, '<n>%s</n>\n<n>%s</n>' % (rgl['t'], reg['t']), [rgl['pg'], reg['pg']])
-    day.missing(H, 'Lectio de Regula', 'the reading of the Rule is not printed in the Breviary')
+    pretiosa_regula(day, H)                               # SHARED FIX (advent helper): p. 400 (pdf 478-479)
     eb = blocks_between(PR, r'^Finita Lectione dicatur', r'^Psalmus 116')
     el, ep = lines_of(eb)
     day.add(H, '\n'.join(('<n>%s</n>' % l) if l.startswith('Finita') else l for l in el), ep)
@@ -655,6 +683,24 @@ def vesp_sunday1(day, sec, e):
     for m in e['vesperae']['memoriae']: memoria(day, H, m, 'vesperae')
     conclusion(day, H)
 
+# SHARED FIX (advent helper, 16 Dec 2026): the reading at Pretiosa on a feria. p. 215 (pdf 293): "Ad Pretiosa legitur de
+# Regula"; p. 395 (pdf 473): "De Evangelio occurrente legendum est omnibus diebus Dominicis, et festis Simplicibus et supra ...
+# Ceteris vero diebus legendum est de Regula"; p. 400 (pdf 478): "Et loco Lectionis de Evangelio dicantur pro Lectione sex
+# sequentes textus ex Regula B. Augustini juxta ordinem Feriarum, præmisso semper: Séquitur in Régula beáti Augustíni Epíscopi:".
+# The texts read on the page images (pp. 400-401, pdf 478-479); the others are added when they are read.
+REGULA = {
+    'f5': ('Lites, aut nullas habeátis, aut quam celérrime finiátis; ne ira crescat in odium, et trabem fáciat de festúca et ánimam fáciat homicídam. Sic enim légitis. Qui odit fratrem suum: homicída est.', [478]),
+    'f6': ('Carnem vestram domáte jejúniis et abstinéntia escæ et potus: quantum valetúdo permíttit. Quando autem áliquis non potest jejunáre; non tamen extra horam prándii áliquid alimentórum sumat: nisi cum ægrótat.', [478, 479]),
+    'sab': ('Donet Dóminus ut observétis hæc ómnia, tamquam spirituális pulchritúdinis amatóres; et bono Christi odóre de bona vestra conversatióne fragrántes: non sicut servi sub lege, sed sicut líberi sub grátia constitúti.', [479]),
+}
+def pretiosa_regula(day, hour):
+    f = FERIA[datetime.date.fromisoformat(day.date).weekday()]
+    if f not in REGULA: raise SystemExit('%s: the reading of the Rule for %s (p. 400) is not read yet' % (day.date, f))
+    t, pg = REGULA[f]
+    day.add(hour, '<h>Lectio de Regula</h>\n<n>Et loco Lectionis de Evangelio dicantur pro Lectione sex sequentes textus ex Regula B. Augustini juxta ordinem Feriarum, præmisso semper:</n>\n'
+            'Séquitur in Régula beáti Augustíni Epíscopi:\n' + t + ' ' + TU + '\n<r>℟.</r> Deo grátias.', [478] + pg, eye=True,
+            cite=S.cite([478] + pg, machine=False) + ' — read on the page image (16 Dec 2026), the text of the %s; "Tu autem..." added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99); p. 215 (pdf 293): "Ad Pretiosa legitur de Regula"; p. 395 (pdf 473): "Ceteris vero diebus legendum est de Regula"' % {'f5': 'Feria V', 'f6': 'Feria VI', 'sab': 'Sabbato'}[f])
+
 ORA = '<r>℣.</r> %s\n<r>℟.</r> %s\nOrémus.\n%s'
 def memoria(day, H, m, hour):
     """a Memoria the engine prescribes (§ XXXII-XXXIII, pp. [40]-[43]): antiphon, versicle, prayer, from the 1924 pages; what
@@ -666,8 +712,14 @@ def memoria(day, H, m, hour):
                    'Deus, qui de beátæ Maríæ Vírginis útero Verbum tuum, Angelo nuntiánte, carnem suscípere voluísti, præsta supplícibus tuis: ut qui vere eam Genitrícem Dei crédimus, ejus apud te intercessiónibus adjuvémur. Per eúmdem.')
         day.add(H, la, cite='Brev. S.O.P. 1924, Officium B. Mariæ V. in Sabbato, pp. 129*-130* (pdf 2027-2028): "Per Adventum: Ad Magnificat vel ad Memoriam in Vesperis Ant.", V. of the I Vespers, Oratio' + mach + ' (read against the page image)')
     elif m['kind'] == 'bvm' and hour == 'laudes':
-        day.missing(H, 'Memoria de S. Maria', 'the Advent antiphon and versicle of the Office of Our Lady on Saturday for Lauds stand on pp. 132*-133*, which the scan lacks (pdf 2030-2031 are second scans of pp. 130*-131*; the djvu text has the same gap)', 'Brev. S.O.P. 1924, Officium B. Mariæ V. in Sabbato, pp. 129*-134* (pdf 2027-2032)')
-        day.question(H, 'Memoria de S. Maria', 'Lauds of Saturday: the Memoria of Our Lady (the engine, Officium B. M. V. in Sabbato impeded by the Ember Saturday): its Advent antiphon "ad Memoriam in Laudibus" is on pp. 132*-133*, missing from the scan. A scan of those two pages is needed.', 'Brev. S.O.P. 1924, pp. 131*, 134* (pdf 2029, 2032)')
+        # SHARED FIX (advent helper, 16 Dec 2026; Joseph's ruling): the Saturday Office's own Lauds (pp. 132*-133*) is missing
+        # from the scan; the Advent Lauds of the Officium parvum B. M. V. instead, each piece read on the page image
+        la = '<h>Memoria de S. Maria</h>\n<r>Ant.</r> Spíritus Sanctus in te descéndet, María: ne tímeas, habébis in útero Fílium Dei, allelúia.\n' + \
+            ORA % ('Elégit eam Deus, et præelégit eam.', 'Et habitáre eam facit in tabernáculo suo.',
+                   'Deus, qui de beátæ Maríæ Vírginis útero Verbum tuum, Angelo nuntiánte, carnem suscípere voluísti: præsta supplícibus tuis, ut qui vere eam genitrícem Dei crédimus, ejus apud te intercessiónibus adjuvémur. Per eúmdem.')
+        day.add(H, la, eye=True, cite='Brev. S.O.P. 1924, Officium parvum B. Mariæ V.: Ant. p. 145* (pdf 2043), "Per Adventum ... Ad Benedictus Ant."; V. as at its Lauds, p. 143* (pdf 2041), "V. Elégit eam Deus. R. Et habitáre eam facit.", written out as printed in full on p. 145* (pdf 2043); Oratio by p. 146* (pdf 2044), "Oratio Deus, qui de beátæ Maríæ", as printed in full on p. 145* (pdf 2043) — read on the page images (16 Dec 2026). The Lauds of the Officium B. M. V. in Sabbato (pp. 132*-133*) are missing from the scan (pdf 2030-2031 repeat pp. 130*-131*); by Joseph\'s ruling (16 Dec 2026) the Officium parvum is used in their place')
+        day.question(H, 'Memoria de S. Maria', 'Lauds of Saturday: the Memoria of Our Lady (the engine, Officium B. M. V. in Sabbato impeded by the Ember Saturday): its Advent antiphon "ad Memoriam in Laudibus" is on pp. 132*-133*, missing from the scan.', 'Brev. S.O.P. 1924, pp. 131*, 134* (pdf 2029, 2032); Officium parvum pp. 143*-146* (pdf 2041-2044)',
+                     status='settled', ruling='Joseph 16 Dec 2026: use the Officium parvum B. M. V. in Advent: Ad Benedictus Ant. "Spíritus Sanctus in te descéndet" (p. 145*, pdf 2043), V. "Elégit eam Deus" of its Lauds (p. 143*, pdf 2041), Oratio "Deus, qui de beátæ Maríæ" (p. 146*, pdf 2044; text p. 145*)')
     elif m.get('key') == 'S1220' and hour == 'vesperae':
         la = '<h>Memoria S. Dominici Abbatis</h>\n<r>Ant.</r> Conféssor Dómini Domínice, astántem plebem corróbora sancta intercessióne: ut qui vitiórum póndere prémimur, beatitúdinis tuæ glória sublevémur, et te duce ætérna præmia consequámur.\n' + \
             ORA % ('Amávit eum Dóminus, et ornávit eum.', 'Stolam glóriæ índuit eum.',

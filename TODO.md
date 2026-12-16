@@ -171,9 +171,15 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] 16 Dec 2026, v479: "R. Deo grátias" after EVERY chapter, by p. 17 (pdf 95): "Sicque ad omnia Capitula respondetur semper.
       Deo grátias." (read on the page image; found by the Christmas helper). This corrects the earlier ruling "only where printed";
       12-17 .. 12-19 rebuilt. The rule is in Day.add (assemble24.py), so every later day takes it.
-- [ ] Our Lady's Memoria at Lauds, 2026-12-19 (and every Saturday): Brev. 1924 pp. 132*-133* missing from the scan (pdf
+- [x] 16 Dec 2026, v4xx (this push): 17-19 Dec corrected (found before the pause): Matins opens "V. Dómine lábia mea apéries"
+      (p. 1, pdf 77; p. 389); "Pater noster secreto ... V. Et ne nos indúcas ... Jube domne benedícere" before lesson j (p. 389,
+      pdf 467) and "Jube domne benedícere" before every blessing (p. 390, pdf 468: "omnibus semper præmittitur Benedictionibus");
+      the reading after Pretiosa at Prime = the Rule of St Augustine for the weekday (p. 400, pdf 478-479; pp. 215, 395); Our
+      Lady's Memoria at Lauds on 19 Dec from the Officium parvum (Joseph: yes), Ant. p. 145* (pdf 2043; not 143*: from pdf 2027
+      the printed page is pdf - 1898), V. p. 143*, prayer p. 145*-146*. No piece of 17-19 Dec is "in præparatione" now.
+- [x] (superseded by the line above) Our Lady's Memoria at Lauds, 2026-12-19 (and every Saturday): Brev. 1924 pp. 132*-133* missing from the scan (pdf
       2030-2031 repeat pp. 130*-131*). Find another scan of those two pages.
-- [ ] Lectio de Regula at Prime "in præparatione" on 12-17 .. 12-19: settle from pp. 20-21 and p. 395 (pdf 98-99, 473).
+- [x] (done, p. 400) Lectio de Regula at Prime "in præparatione" on 12-17 .. 12-19: settle from pp. 20-21 and p. 395 (pdf 98-99, 473).
 - [ ] 2026-12-20 .. 12-24 (helper); engine gives two Memoriae with the same "O Clavis" at I Vespers of St Thomas (20 Dec): rule it.
       Rulings 16 Dec (Claude, from the book): ferial responsories by § IX n. 1 (p. [21]: Mon/Thu the first three of the Sunday,
       Tue/Fri the middle three, Wed/Sat the last three; not on Ember days); ferial benedictions by the same order of the Nocturns

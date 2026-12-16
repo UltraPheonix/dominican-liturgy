@@ -525,7 +525,7 @@
 "slot": "",
 "1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
 "current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
-"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
+"page": "Brev. S.O.P. 1924, pdf 77; p. 389 (pdf 467) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
 },
 {
 "date": "2026-12-17",
@@ -533,7 +533,7 @@
 "slot": "",
 "1924": "Allelúia.",
 "current": "a lleluia",
-"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
+"page": "Brev. S.O.P. 1924, pdf 77; p. 389 (pdf 467) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
 },
 {
 "date": "2026-12-17",
@@ -899,6 +899,14 @@
 "date": "2026-12-17",
 "hour": "Prima",
 "slot": "",
+"1924": "Lites, aut nullas habeátis, aut quam celérrime finiátis; ne ira crescat in odium, et trabem fáciat de festúca et ánimam fáciat homicídam. Sic enim légitis. Qui odit fratrem suum: homicída est. Tu autem Dómine miserére nostri.",
+"current": "l ites aut nullas habeatis aut quam celerrime finiatis ne ira crescat in odium et trabem faciat de festuca et animam faciat homicidam sic enim legitis qui odit fratrem suum homicida est",
+"page": "Brev. S.O.P. 1924, p. 400 (pdf 478) — read on the page image (16 Dec 2026), the text of the Feria V; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99); p. 215 (pdf 293): \"Ad Pretiosa legitur de Regula\"; p. 395 (pdf 473): \"Ceteris vero diebus legendum est de Regula\""
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
 "1924": "Requiéscant in pace. R. Amen.",
 "current": "requiescant in pace",
 "page": "Brev. S.O.P. 1924, p. 21 (pdf 99) — machine reading, not yet checked against the book"
@@ -973,7 +981,7 @@
 "slot": "",
 "1924": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra.",
 "current": "e cce dies veniunt dicit dominus et suscitabo david germen iustum et regnabit rex et sapiens erit et faciet iudicium et iustitiam in terra",
-"page": "Brev. S.O.P. 1924, p. 77 (pdf 155) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 77 (pdf 155) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-17",
@@ -1077,7 +1085,7 @@
 "slot": "",
 "1924": "In diébus illis salvábitur Juda, et Israël habitábit confidénter : et hoc est nomen, quod vocábunt eum, Dóminus justus noster.",
 "current": "i n diebus illis salvabitur iuda et israel habitabit confidenter et hoc est nomen quod vocabunt eum dominus iustus noster",
-"page": "Brev. S.O.P. 1924, p. 80 (pdf 158) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 80 (pdf 158) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-17",
@@ -1141,7 +1149,7 @@
 "slot": "",
 "1924": "Erit in novíssimis diébus præparátus mons domus Dómini in vértice móntium, et elevábitur super colles, et fluent ad eum omnes gentes.",
 "current": "e rit in novissimis diebus praeparatus mons domus domini in vertice montium et elevabitur super colles et fluent ad eum omnes gentes",
-"page": "Brev. S.O.P. 1924, p. 83 (pdf 161) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 83 (pdf 161) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-17",
@@ -1308,7 +1316,7 @@
 "hour": "Completorium",
 "slot": "℟.",
 "1924": "In manus tuas Dómine Comméndo spíritum meum. In manus. V. Redemísti me Dómine, Deus veritátis. Comméndo. Glória. In manus.",
-"current": "in manus tuas domine commendo spiritum meum",
+"current": "redemisti me domine deus veritatis commendo",
 "page": "Brev. S.O.P. 1924, p. 50 (pdf 128) — machine reading, not yet checked against the book (the reader's slip corrected: Clória. → Glória.)"
 },
 {
@@ -1469,7 +1477,7 @@
 "slot": "",
 "1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
 "current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
-"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
+"page": "Brev. S.O.P. 1924, pdf 77; p. 389 (pdf 467) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
 },
 {
 "date": "2026-12-18",
@@ -1477,7 +1485,7 @@
 "slot": "",
 "1924": "Allelúia.",
 "current": "a lleluia",
-"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
+"page": "Brev. S.O.P. 1924, pdf 77; p. 389 (pdf 467) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
 },
 {
 "date": "2026-12-18",
@@ -1541,15 +1549,15 @@
 "slot": "",
 "1924": "In illo témpore: Exsúrgens María ábiit in montána cum festinatióne in civitátem Juda. Et intrávit in domum Zacharíæ, et salutávit Elísabeth. Et réliqua.",
 "current": "i n illo tempore exsurgens maria abiit in montana cum festinatione in civitatem iuda et intravit in domum zachariae et salutavit elisabeth et reliqua",
-"page": "Brev. S.O.P. 1924, p. 236 (pdf 314) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 236 (pdf 314) — machine reading, not yet checked against the book; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99)"
 },
 {
 "date": "2026-12-18",
 "hour": "Matutinum",
 "slot": "",
-"1924": "Morále est ómnibus, ut qui fidem éxigunt, fidem ástruant. Et ídeo Angelus, cum abscóndita nuntiáret, ut fidem astrúeret exémplo, senióris féminæ sterilísque concéptum Vírgini Maríæ nuntiávit: ut possíbile Deo omne, quod ei placúerit, asséreret. Ubi audívit hoc María, non quasi incrédula de oráculo, nec quasi incérta de núntio, nec quasi dúbitans de exémplo; sed quasi læta pro voto, religiósa pro offício, festína præ gáudio, in montána perréxit.",
+"1924": "Morále est ómnibus, ut qui fidem éxigunt, fidem ástruant. Et ídeo Angelus, cum abscóndita nuntiáret, ut fidem astrúeret exémplo, senióris féminæ sterilísque concéptum Vírgini Maríæ nuntiávit: ut possíbile Deo omne, quod ei placúerit, asséreret. Ubi audívit hoc María, non quasi incrédula de oráculo, nec quasi incérta de núntio, nec quasi dúbitans de exémplo; sed quasi læta pro voto, religiósa pro offício, festína præ gáudio, in montána perréxit. Tu autem Dómine miserére nostri.",
 "current": "m orale est omnibus ut qui fidem exigunt fidem astruant et ideo angelus cum abscondita nuntiaret ut fidem astrueret exemplo senioris feminae sterilisque conceptum virgini mariae nuntiavit ut possibile deo omne quod ei placuerit assereret ubi audivit hoc maria non quasi incredula de oraculo nec quasi incerta de nuntio nec quasi dubitans de exemplo sed quasi laeta pro voto religiosa pro officio festina pro gaudio in montana perrexit",
-"page": "Brev. S.O.P. 1924, p. 236 (pdf 314) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 236 (pdf 314) — machine reading, not yet checked against the book; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99)"
 },
 {
 "date": "2026-12-18",
@@ -1563,9 +1571,9 @@
 "date": "2026-12-18",
 "hour": "Matutinum",
 "slot": "",
-"1924": "Quo enim jam Deo plena, nisi ad superióra cum festinatióne conténderet? Nescit tarda molímina Sancti Spíritus grátia. Díscite et vos, sanctæ mulíeres, sedulitátem, quam prægnántibus debeátis exhibére cognátis. Maríam, quæ ante sola in íntimis penetrálibus versabátur, non a público virginitátis pudor, non a stúdio aspéritas móntium, non ab offício prolíxitas itineris retardávit. In montána Virgo cum festinatióne, Virgo offícii memor, injúriæ ímmemor, afféctu urgénte, non sexu, relícta perréxit domo.",
+"1924": "Quo enim jam Deo plena, nisi ad superióra cum festinatióne conténderet? Nescit tarda molímina Sancti Spíritus grátia. Díscite et vos, sanctæ mulíeres, sedulitátem, quam prægnántibus debeátis exhibére cognátis. Maríam, quæ ante sola in íntimis penetrálibus versabátur, non a público virginitátis pudor, non a stúdio aspéritas móntium, non ab offício prolíxitas itineris retardávit. In montána Virgo cum festinatióne, Virgo offícii memor, injúriæ ímmemor, afféctu urgénte, non sexu, relícta perréxit domo. Tu autem Dómine miserére nostri.",
 "current": "q uo enim iam deo plena nisi ad superiora cum festinatione contenderet nescit tarda molimina sancti spiritus gratia discite et vos sanctae mulieres sedulitatem quam praegnantibus debeatis exhibere cognatis mariam quae ante sola in intimis penetralibus versabatur non a publico virginitatis pudor non ab studio asperitas montium non ab officio prolixitas itineris retardavit in montana virgo cum festinatione virgo officii memor iniuriae immemor affectu urgente non sexu relicta perrexit domo",
-"page": "Brev. S.O.P. 1924, p. 236 (pdf 314) — machine reading, not yet checked against the book (the reader's slip corrected: Vírgo offícii → Virgo offícii)"
+"page": "Brev. S.O.P. 1924, p. 236 (pdf 314) — machine reading, not yet checked against the book; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99) (the reader's slip corrected: Vírgo offícii → Virgo offícii)"
 },
 {
 "date": "2026-12-18",
@@ -1587,9 +1595,9 @@
 "date": "2026-12-18",
 "hour": "Matutinum",
 "slot": "",
-"1924": "Díscite vírgines non circumcursáre per aliénas ædes, non demorári in platéis, non áliquos in público miscére sermónes. María in domo sera, festína in público, mansit apud cognátam suam tribus ménsibus. Didicístis, vírgines, pudórem Maríæ; díscite humilitátem. Venit propínqua ad próximam, júnior ad seniórem: nec solum venit, sed étiam prior salutávit. Decet enim, ut quanto cástior virgo, tanto humílior sit.",
+"1924": "Díscite vírgines non circumcursáre per aliénas ædes, non demorári in platéis, non áliquos in público miscére sermónes. María in domo sera, festína in público, mansit apud cognátam suam tribus ménsibus. Didicístis, vírgines, pudórem Maríæ; díscite humilitátem. Venit propínqua ad próximam, júnior ad seniórem: nec solum venit, sed étiam prior salutávit. Decet enim, ut quanto cástior virgo, tanto humílior sit. Tu autem Dómine miserére nostri.",
 "current": "d iscite virgines non circumcursare per alienas aedes non demorari in plateis non aliquos in publico miscere sermones maria in domo sera festina in publico mansit apud cognatam suam tribus mensibus didicistis virgines pudorem mariae discite humilitatem venit propinqua ad proximam iunior ad seniorem nec solum venit sed etiam prior salutavit decet enim ut quanto castior virgo tanto humilior sit",
-"page": "Brev. S.O.P. 1924, p. 236 (pdf 314) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 236 (pdf 314) — machine reading, not yet checked against the book; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99)"
 },
 {
 "date": "2026-12-18",
@@ -1803,6 +1811,14 @@
 "date": "2026-12-18",
 "hour": "Prima",
 "slot": "",
+"1924": "Carnem vestram domáte jejúniis et abstinéntia escæ et potus: quantum valetúdo permíttit. Quando autem áliquis non potest jejunáre; non tamen extra horam prándii áliquid alimentórum sumat: nisi cum ægrótat. Tu autem Dómine miserére nostri.",
+"current": "c arnem vestram domate ieiuniis et abstinentia esce et potus quantum valetudo permittit quanto autem aliquis non potest ieiunare non tamen extra horam prandii aliquid alimentorum sumat nisi cum aegrotat",
+"page": "Brev. S.O.P. 1924, pp. 400-401 (pdf 478-479) — read on the page image (16 Dec 2026), the text of the Feria VI; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99); p. 215 (pdf 293): \"Ad Pretiosa legitur de Regula\"; p. 395 (pdf 473): \"Ceteris vero diebus legendum est de Regula\""
+},
+{
+"date": "2026-12-18",
+"hour": "Prima",
+"slot": "",
 "1924": "Requiéscant in pace. R. Amen.",
 "current": "requiescant in pace",
 "page": "Brev. S.O.P. 1924, p. 21 (pdf 99) — machine reading, not yet checked against the book"
@@ -1885,7 +1901,7 @@
 "slot": "",
 "1924": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra.",
 "current": "e cce dies veniunt dicit dominus et suscitabo david germen iustum et regnabit rex et sapiens erit et faciet iudicium et iustitiam in terra",
-"page": "Brev. S.O.P. 1924, p. 77 (pdf 155) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 77 (pdf 155) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-18",
@@ -1981,7 +1997,7 @@
 "slot": "",
 "1924": "In diébus illis salvábitur Juda, et Israël habitábit confidénter : et hoc est nomen, quod vocábunt eum, Dóminus justus noster.",
 "current": "i n diebus illis salvabitur iuda et israel habitabit confidenter et hoc est nomen quod vocabunt eum dominus iustus noster",
-"page": "Brev. S.O.P. 1924, p. 80 (pdf 158) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 80 (pdf 158) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-18",
@@ -2037,7 +2053,7 @@
 "slot": "",
 "1924": "Erit in novíssimis diébus præparátus mons domus Dómini in vértice móntium, et elevábitur super colles, et fluent ad eum omnes gentes.",
 "current": "e rit in novissimis diebus praeparatus mons domus domini in vertice montium et elevabitur super colles et fluent ad eum omnes gentes",
-"page": "Brev. S.O.P. 1924, p. 83 (pdf 161) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 83 (pdf 161) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-18",
@@ -2212,7 +2228,7 @@
 "hour": "Completorium",
 "slot": "℟.",
 "1924": "In manus tuas Dómine Comméndo spíritum meum. In manus. V. Redemísti me Dómine, Deus veritátis. Comméndo. Glória. In manus.",
-"current": "in manus tuas domine commendo spiritum meum",
+"current": "redemisti me domine deus veritatis commendo",
 "page": "Brev. S.O.P. 1924, p. 50 (pdf 128) — machine reading, not yet checked against the book (the reader's slip corrected: Clória. → Glória.)"
 },
 {
@@ -2373,7 +2389,7 @@
 "slot": "",
 "1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
 "current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
-"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
+"page": "Brev. S.O.P. 1924, pdf 77; p. 389 (pdf 467) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
 },
 {
 "date": "2026-12-19",
@@ -2381,7 +2397,7 @@
 "slot": "",
 "1924": "Allelúia.",
 "current": "a lleluia",
-"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
+"page": "Brev. S.O.P. 1924, pdf 77; p. 389 (pdf 467) — machine reading, not yet checked against the book (the reader's slip corrected: Allelúía → Allelúia)"
 },
 {
 "date": "2026-12-19",
@@ -2461,15 +2477,15 @@
 "slot": "",
 "1924": "Anno quintodécimo impérii Tibérii Cæsaris, procuránte Póntio Piláto Judæam. Et réliqua.",
 "current": "a nno quintodecimo imperii tiberii caesaris procurante pontio pilato iudaeam et reliqua",
-"page": "Brev. S.O.P. 1924, p. 237 (pdf 315) — machine reading, not yet checked against the book (the reader's slip corrected: quotémpore → quo témpore)"
+"page": "Brev. S.O.P. 1924, p. 237 (pdf 315) — machine reading, not yet checked against the book; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99) (the reader's slip corrected: quotémpore → quo témpore)"
 },
 {
 "date": "2026-12-19",
 "hour": "Matutinum",
 "slot": "",
-"1924": "Redemptóris nostri Præcursor, quo témpore prædicationis officium accéperit, memoráto Románæ reipúblicæ príncipe, et Judææ régibus, designátur. Quia enim illum prædicáre veniébat, qui et ex Judæa quosdam, et multos ex Géntibus redemptúrus erat: per regem Géntium et príncipes Judæórum prædicatiónis ejus témpora designántur.",
+"1924": "Redemptóris nostri Præcursor, quo témpore prædicationis officium accéperit, memoráto Románæ reipúblicæ príncipe, et Judææ régibus, designátur. Quia enim illum prædicáre veniébat, qui et ex Judæa quosdam, et multos ex Géntibus redemptúrus erat: per regem Géntium et príncipes Judæórum prædicatiónis ejus témpora designántur. Tu autem Dómine miserére nostri.",
 "current": "r edemptoris nostri praecursor quo tempore praedicationis officium acceperit memorato romanae reipublicae principe et iudaeae regibus designatur quia enim illum praedicare veniebat qui et ex iudaea quosdam et multos ex gentibus redempturus erat per regem gentium et principes iudaeorum praedicationis eius tempora designantur",
-"page": "Brev. S.O.P. 1924, p. 237 (pdf 315) — machine reading, not yet checked against the book (the reader's slip corrected: quotémpore → quo témpore)"
+"page": "Brev. S.O.P. 1924, p. 237 (pdf 315) — machine reading, not yet checked against the book; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99) (the reader's slip corrected: quotémpore → quo témpore)"
 },
 {
 "date": "2026-12-19",
@@ -2491,9 +2507,9 @@
 "date": "2026-12-19",
 "hour": "Matutinum",
 "slot": "",
-"1924": "Quia autem Gentílitas colligénda erat, et Judæa pro cúlpa perfídiæ dispergénda, ipsa quoque descríptio terréni principátus osténdit: quóniam et in Romána república unus præfuísse descríbitur, et in Judææ regno per quartam partem plúrimi principabántur. Voce étenim nostri Redemptóris dícitur: Omne regnum in seípsum divísum desolábitur. Liquet ergo quod ad finem regni Judæa pervénerat, quæ tot régibus divísa subjacébat.",
+"1924": "Quia autem Gentílitas colligénda erat, et Judæa pro cúlpa perfídiæ dispergénda, ipsa quoque descríptio terréni principátus osténdit: quóniam et in Romána república unus præfuísse descríbitur, et in Judææ regno per quartam partem plúrimi principabántur. Voce étenim nostri Redemptóris dícitur: Omne regnum in seípsum divísum desolábitur. Liquet ergo quod ad finem regni Judæa pervénerat, quæ tot régibus divísa subjacébat. Tu autem Dómine miserére nostri.",
 "current": "q uia autem gentilitas colligenda erat et iudaea pro culpa perfidiae dispergenda ipsa quoque descriptio terreni principatus ostendit quoniam et in romana republica unus praefuisse describitur et in iudaeae regno per quartam partem plurimi principabantur voce etenim nostri redemptoris dicitur omne regnum in seipsum divisum desolabitur liquet ergo quod ad finem regni iudaea pervenerat quae tot regibus divisa subiacebat",
-"page": "Brev. S.O.P. 1924, p. 237 (pdf 315) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 237 (pdf 315) — machine reading, not yet checked against the book; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99)"
 },
 {
 "date": "2026-12-19",
@@ -2515,9 +2531,9 @@
 "date": "2026-12-19",
 "hour": "Matutinum",
 "slot": "",
-"1924": "Apte quoque non solum quibus régibus, sed étiam quibus sacerdótibus actum sit, demonstrátur: et quia illum Joánnes Baptísta prædicáret, qui simul Rex et Sacérdos exsísteret, Lucas Evangelísta prædicatiónis ejus témpora per regnum et sacerdótium designávit. Et venit in omnem regiónem Jordánis prædicans baptísmum pœniténtiæ, in remissiónem peccatórum.",
+"1924": "Apte quoque non solum quibus régibus, sed étiam quibus sacerdótibus actum sit, demonstrátur: et quia illum Joánnes Baptísta prædicáret, qui simul Rex et Sacérdos exsísteret, Lucas Evangelísta prædicatiónis ejus témpora per regnum et sacerdótium designávit. Et venit in omnem regiónem Jordánis prædicans baptísmum pœniténtiæ, in remissiónem peccatórum. Tu autem Dómine miserére nostri.",
 "current": "a pte quoque non solum quibus regibus sed etiam quibus sacerdotibus actum sit demonstratur et quia illum ioannes baptista praedicaret qui simul rex et sacerdos exsisteret lucas evangelista praedicationis eius tempora per regnum et sacerdotium designavit et venit in omnem regionem iordanis praedicans baptismum poenitentiae in remissionem peccatorum",
-"page": "Brev. S.O.P. 1924, p. 238 (pdf 316) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 238 (pdf 316) — machine reading, not yet checked against the book; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99)"
 },
 {
 "date": "2026-12-19",
@@ -2606,6 +2622,14 @@
 "1924": "Deus, qui cónspicis quia ex nostra pravitáte aflígimur; concéde propítius ut ex tua visitatióne consolémur: Qui vivis.",
 "current": "d eus qui conspicis quia ex nostra pravitate affligimur concede propitius ut ex tua visitatione consolemur",
 "page": "Brev. S.O.P. 1924, p. 71 (pdf 149); p. 235 (pdf 313); p. 238 (pdf 316) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-19",
+"hour": "Laudes",
+"slot": "",
+"1924": "Orémus.",
+"current": "o remus",
+"page": "Brev. S.O.P. 1924, Officium parvum B. Mariæ V.: Ant. p. 145* (pdf 2043), \"Per Adventum ... Ad Benedictus Ant.\"; V. as at its Lauds, p. 143* (pdf 2041), \"V. Elégit eam Deus. R. Et habitáre eam facit.\", written out as printed in full on p. 145* (pdf 2043); Oratio by p. 146* (pdf 2044), \"Oratio Deus, qui de beátæ Maríæ\", as printed in full on p. 145* (pdf 2043) — read on the page images (16 Dec 2026). The Lauds of the Officium B. M. V. in Sabbato (pp. 132*-133*) are missing from the scan (pdf 2030-2031 repeat pp. 130*-131*); by Joseph's ruling (16 Dec 2026) the Officium parvum is used in their place"
 },
 {
 "date": "2026-12-19",
@@ -2731,6 +2755,14 @@
 "date": "2026-12-19",
 "hour": "Prima",
 "slot": "",
+"1924": "Donet Dóminus ut observétis hæc ómnia, tamquam spirituális pulchritúdinis amatóres; et bono Christi odóre de bona vestra conversatióne fragrántes: non sicut servi sub lege, sed sicut líberi sub grátia constitúti. Tu autem Dómine miserére nostri.",
+"current": "d onet dominus ut observetis haec omnia tamquam spiritualis pulchritudinis amatores et bono christi odore de bona vestra conversatione fragrantes non sicut servi sub lege sed sicut liberi sub gratia constituti",
+"page": "Brev. S.O.P. 1924, pp. 400-401 (pdf 478-479) — read on the page image (16 Dec 2026), the text of the Sabbato; \"Tu autem...\" added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99); p. 215 (pdf 293): \"Ad Pretiosa legitur de Regula\"; p. 395 (pdf 473): \"Ceteris vero diebus legendum est de Regula\""
+},
+{
+"date": "2026-12-19",
+"hour": "Prima",
+"slot": "",
 "1924": "Requiéscant in pace. R. Amen.",
 "current": "requiescant in pace",
 "page": "Brev. S.O.P. 1924, p. 21 (pdf 99) — machine reading, not yet checked against the book"
@@ -2805,7 +2837,7 @@
 "slot": "",
 "1924": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra.",
 "current": "e cce dies veniunt dicit dominus et suscitabo david germen iustum et regnabit rex et sapiens erit et faciet iudicium et iustitiam in terra",
-"page": "Brev. S.O.P. 1924, p. 77 (pdf 155) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 77 (pdf 155) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-19",
@@ -2901,7 +2933,7 @@
 "slot": "",
 "1924": "In diébus illis salvábitur Juda, et Israël habitábit confidénter : et hoc est nomen, quod vocábunt eum, Dóminus justus noster.",
 "current": "i n diebus illis salvabitur iuda et israel habitabit confidenter et hoc est nomen quod vocabunt eum dominus iustus noster",
-"page": "Brev. S.O.P. 1924, p. 80 (pdf 158) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 80 (pdf 158) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-19",
@@ -2965,7 +2997,7 @@
 "slot": "",
 "1924": "Erit in novíssimis diébus præparátus mons domus Dómini in vértice móntium, et elevábitur super colles, et fluent ad eum omnes gentes.",
 "current": "e rit in novissimis diebus praeparatus mons domus domini in vertice montium et elevabitur super colles et fluent ad eum omnes gentes",
-"page": "Brev. S.O.P. 1924, p. 83 (pdf 161) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, p. 83 (pdf 161) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-19",
@@ -3021,7 +3053,7 @@
 "slot": "",
 "1924": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra.",
 "current": "e cce dies veniunt dicit dominus et suscitabo david germen iustum et regnabit rex et sapiens erit et faciet iudicium et iustitiam in terra",
-"page": "Brev. S.O.P. 1924, pp. 201-202 (pdf 279-280) — machine reading, not yet checked against the book"
+"page": "Brev. S.O.P. 1924, pp. 201-202 (pdf 279-280) — machine reading, not yet checked against the book; \"℟. Deo grátias\" by the rubric p. 17 (pdf 95): \"Sicque ad omnia Capitula respondetur semper\""
 },
 {
 "date": "2026-12-19",
@@ -3148,7 +3180,7 @@
 "hour": "Completorium",
 "slot": "℟.",
 "1924": "In manus tuas Dómine Comméndo spíritum meum. In manus. V. Redemísti me Dómine, Deus veritátis. Comméndo. Glória. In manus.",
-"current": "in manus tuas domine commendo spiritum meum",
+"current": "redemisti me domine deus veritatis commendo",
 "page": "Brev. S.O.P. 1924, p. 50 (pdf 128) — machine reading, not yet checked against the book (the reader's slip corrected: Clória. → Glória.)"
 },
 {
