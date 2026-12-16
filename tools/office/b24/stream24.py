@@ -21,6 +21,17 @@ def book(pg):
     if pg >= 91: return pg - 78
     return None
 
+_PH = None
+def pnum(pg):
+    """the page number as printed in the running head (tools/check/data/pagehead1924.json, '2*' for the Commons), else book()"""
+    global _PH
+    if _PH is None:
+        f = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'check', 'data', 'pagehead1924.json')
+        _PH = json.load(open(f))['pages'] if os.path.exists(f) else {}
+    v = _PH.get(str(pg))
+    if v and pg >= 1898: return v          # starred pages of the Commons (pdf 1902 = p. 2*)
+    return str(book(pg))
+
 def geometric(bl):
     """the page's blocks in reading order by their place on the page: the reader's own order is sometimes wrong where a
     column ends in a heading (pdf 250: the Sext hymn of the left column read after the right column). Two columns: the page
@@ -98,7 +109,7 @@ def cite(pages, machine=True):
         bp = book(a), book(b)
         pdf = 'pdf %d' % a if a == b else 'pdf %d-%d' % (a, b)
         if bp[0] is None: return pdf
-        return ('p. %d' % bp[0] if a == b else 'pp. %d-%d' % bp) + ' (' + pdf + ')'
+        return ('p. %s' % pnum(a) if a == b else 'pp. %s-%s' % (pnum(a), pnum(b))) + ' (' + pdf + ')'
     rs = []
     for p in pages:
         if rs and p == rs[-1][1] + 1: rs[-1][1] = p

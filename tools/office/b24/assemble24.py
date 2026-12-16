@@ -758,7 +758,7 @@ def vesp_feria(day, sec, e, f, col, colpg, T):
     la, en, pg, r = psalm_rows(mk, ot, oa['pg'])
     vel = first(T, r'^Ad Magnificat Ant\..*Vel Ant\. O\.?$')
     if vel:   # the feria prints its own antiphon "Vel Ant. O." (Ember Friday, p. 237): from 17 Dec. the O antiphon (p. 238)
-        la = '<n>Vel Ant. O. (p. %d): from 17 December the O antiphon of the day (p. 238)</n>\n' % S.book(vel['pg']) + la
+        la = '<n>Vel Ant. O. (p. %s): from 17 December the O antiphon of the day (p. 238)</n>\n' % S.pnum(vel['pg']) + la
         en = '<n>%s</n>\n' % EN_PREP + en; pg = pg + [vel['pg']]
     day.add(H, '<h>Canticum: Magnificat</h>\n' + la, pg + [316], en='<h>Canticle: Magnificat</h>\n' + en)
     np = first(S.blocks(316, 316), r'^¶ Debent sequentes')

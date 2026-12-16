@@ -743,6 +743,19 @@ def applies(r, c):
     if 'title' in w and not re.search(w['title'], c.title): return False
     return True
 
+PAGEHEAD = json.load(open(os.path.join(REPO, 'tools/check/data/pagehead1924.json')))['pages']
+@sp('page_cite')
+def _(c, r, h, txt):
+    """every citation of the 1924 book names the page printed in the running head of the pdf page it gives"""
+    bad = []
+    for x in c.R[h]:
+        src = c.day.get('k', {}).get(x['key'], '')
+        for part in re.split(r';|\u2014|—', src):
+            if re.search(r'1962|1909|Ordo|Martyrolog', part): continue          # citations of other books
+            for m in re.finditer(r'\bpp?\. ?\[?(\d+\*?)\]?(?:-\[?\d+\*?\]?)? \(pdf (\d+)', part):
+                want = PAGEHEAD.get(m.group(2))
+                if want and want != m.group(1): bad.append('%s: p. %s (pdf %s), the page prints %s' % (x['key'], m.group(1), m.group(2), want))
+    return not bad, ' | '.join(sorted(set(bad))[:4])
 def check(date, path=None):
     path = path or os.path.join(REPO, 'data/office', date[:4], date[5:] + '.json')
     day = json.load(open(path)); c = Ctx(date, day, engine(date))
