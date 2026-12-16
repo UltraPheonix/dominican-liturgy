@@ -133,7 +133,7 @@ fixes:
 | vesp_mem | 106 | 24 | counting noise (OCR, "SS. Vitalis et Agricolae" counted as two) and context (1944 neighbours); none left that the fixes did not address |
 | lauds_mem | 96 | 21 | same; real ones found and fixed today: 27-28 Dec., 1 Jan., Trinity, 17 Aug. |
 | preces | 49 | 4 | context: 1944 within the octave of St Joseph (27 Apr.) / not within the Ascension octave (11 May); St Margaret of Hungary canonized 1943 (TD II in 1954) |
-| tedeum | 56 | 4 | **Holy Innocents 28 Dec. (Ordo: "Omitt. Te Deum et repet. ult. R.") - Q4**; **Vigil of Pentecost (Ordo 27 May: "Dic. Te Deum") - Q5**; 17 Jul. context |
+| tedeum | 56 | 4 | **Holy Innocents 28 Dec. (Ordo: "Omitt. Te Deum et repet. ult. R.") - Q4, settled: p. 293 (pdf 371), fixed in teDeum()**; **Vigil of Pentecost (Ordo 27 May: "Dic. Te Deum") - Q5**; 17 Jul. context |
 | compline | 74 | 3 | 16 Nov. (B. Lucy of Narni) and 27 Sept. Ordo "Compl. Dom." against "fer.": not explained - Q8 |
 | creed | 1 | 0 | |
 
@@ -179,8 +179,10 @@ tools/check/rubric_spec54.json (20 rules: id, citation, conditions, required/for
   commemorated (XIII.1 counts it among the "Festa", XXXII.4 commemorates the feria when a "Festum" is kept)? Not added.
 - Q3 (§ XXXII.8, p. [42]): when the Saturday Office of Our Lady is impeded, her Memoria "in Vesperis et Laudibus": at the Friday
   Vespers after a Semid./Simplex too (Notanda 12 forbids it only after Duplex and above)? Only the Lauds Memoria is made.
-- Q4 (Ordo 1944, 28 Dec.: "Omitt. Te Deum et repet. ult. R."): the Holy Innocents without Te Deum: the page of the Proper of the
-  Saints (28 Dec.) is needed to cite; engine still says Te Deum.
+- Q4 SETTLED (16 Dec 2026, from the book): the Holy Innocents without Te Deum on a weekday. Proper of the Time, 28 Dec., p. 293
+  (pdf 371): "Non dicatur Canticum Te Deum, sed repetatur ix. Responsorium Centum quadraginta quátuor míllia, usque ad Versum Hi
+  empti sunt, nisi Dominica fuerit" (Ordo 1944, 28 Dec.: "Omitt. Te Deum et repet. ult. R."). js/orank.js teDeum(): false for
+  S1228 (not its octave day) unless it falls on a Sunday.
 - Q5 (Ordo 1944, 27 May): the Vigil of Pentecost "Dic. Te Deum" ("Omitt. Preces et Prostr." agrees with the engine): the engine
   says no Te Deum (teDeum(): no vigil has it); the page of the Proper of the Time is needed to cite.
 - Q6 (§ II.x4, § XXXVII.1, p. [46]): the vigils without a Mass in the Missal (St Matthias, St James, St Bartholomew, St Thomas)

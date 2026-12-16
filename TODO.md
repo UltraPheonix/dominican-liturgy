@@ -44,6 +44,21 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 > - Joseph 16 Dec 17:23 ("That would be accurate"): on resume, finish and push Christmastide and 20-24 Dec, then build BY KIND,
 >   not by date: saints of every rank with the Commons, then Sundays and ferias per annum, then Lent, Holy Week, Easter, Pentecost.
 
+- [x] 16 Dec 2026: 1954 Office, 25-30 Dec built from the 1924 Breviary (tools/office/b24/proper24.py), reviewed by Claude:
+      rebuild byte-identical, check54 0 failed, rule probes 1 (the known question), browser check 0 problems. Rulings: Prime
+      R. Jesu Christe with double Allelúia 25 Dec-13 Jan (p. 267, p. 343; not on the Innocents on a weekday, p. 294); Compline R.
+      In manus with double Allelúia (p. 54; pp. 267, 296); Innocents without Te Deum on a weekday (p. 293; engine fixed, Q4).
+      24 Dec evening (I Vespers and Compline of Christmas) waits in dry/2026/12-24_vespers.json for the 24 Dec build.
+- [x] JOSEPH'S DECISIONS 16 Dec 2026 18:20: (12) feasts added after 1924: Matins lessons (and what 1924 lacks) from the 1962
+      Breviary (Browne), marked as such; (11) the pages missing from the 1924 scan: the 1909 Breviary's text, marked "1924 page
+      missing from the scan"; (13) download and read the 1925 Martyrology (bc.dominikanie.pl edition 293).
+- [x] JOSEPH'S ANSWERS to the engine audit questions (16 Dec 2026 18:22): Q1 follow § XXIX.9 (no Memoria of the Assumption
+      octave day on the Immaculate Heart); Q2 YES, commemorate the Advent feria on Our Lady's Saturday; Q3 YES, her Memoria at
+      the Friday Vespers too unless Friday was Duplex or higher; Q5 Te Deum on the Vigil of Pentecost, as the 1944 Ordo (cite
+      the Breviary page once read); Q6 YES, keep the vigils without a Mass (homily/Memoria by § XXXVII.1); Q7 whole I Vespers
+      of the Lord's octave days, as the Ordo; Q8 check those Ordo lines by eye first, then the rubrics; Q11 confirmed.
+- [ ] Engine: implement Q2, Q3, Q5, Q6 (js/orank.js, with § and page); Q8 eye-check of the Ordo 1944 lines (18 Jan, 27 Sep, 16 Nov).
+
 - [ ] 1924 scan, found by the page index (laptop: results/pageindex_breviarium_1924.json, 16 Dec 2026): printed pages MISSING
       from the scan: pp. 868-869 (after pdf 947), 928-929 (pdf 1005), 936-937 (pdf 1011), 1328-1329 (pdf 1405), 126*-127*
       (pdf 2025), 132*-133* (pdf 2031), 32-33 of the last part (pdf 2187); pages scanned TWICE: pdf 89-90 (pp. 12-13), 767-768

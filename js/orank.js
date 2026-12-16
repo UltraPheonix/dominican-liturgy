@@ -438,6 +438,10 @@
     if (/^(SUN|SUN1|SUN2)$/.test(cel.cls)) return !(t.season === 'adv' || sept);
     if (/^(S|SD|BVM)$/.test(cel.cls)) return !sept;
     if (cel.cls === 'INOCT' && cel.grade === 'simplex') return !sept;
+    // the Holy Innocents on a weekday: "Non dicatur Canticum Te Deum, sed repetatur ix. Responsorium Centum quadraginta quátuor
+    // míllia, usque ad Versum Hi empti sunt, nisi Dominica fuerit" (Proper of the Time, 28 Dec., p. 293, pdf 371; Ordo 1944,
+    // 28 Dec.: "Omitt. Te Deum et repet. ult. R."); not the octave day (4 Jan.); audit Q4 settled 16 Dec 2026
+    if (cel.key === 'S1228' && cel.cls !== 'OCTD' && !cel.sunday) return false;
     return true;
   }
 

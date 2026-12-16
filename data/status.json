@@ -1,13 +1,13 @@
 {
  "o54_days": {
-  "b24a": 3,
+  "b24a": 9,
   "b24": 52,
-  "old": 371,
+  "old": 365,
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 364,
-  "eye": 22
+  "machine": 1137,
+  "eye": 124
  },
  "o54_audit": {
   "rows": 87,
@@ -42,7 +42,7 @@
   }
  },
  "o54_questions": {
-  "settled": 18,
+  "settled": 38,
   "open": 1
  },
  "o09_parts": {
@@ -61,8 +61,8 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 23,
-  "open": 98
+  "done": 26,
+  "open": 99
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 488,
- "updated": "2026-12-16T17:10Z"
+ "version": 489,
+ "updated": "2026-12-16T17:29Z"
 }
