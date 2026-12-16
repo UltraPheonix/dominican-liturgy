@@ -293,6 +293,58 @@
     d.addEventListener('visibilitychange', keep); keep();
   })();
 
+  // ---- Today as a phone's home screen (Joe, 16 Dec 2026: "redesign the entire phone experience. Make it awesome", "look at other
+  // good app designs like ibreviary"): the day takes its liturgical colour; under the Hour now, every Hour of the day in a row
+  // (the one now marked), and a row of the site's books to open, with a picture of each. shell.css shows them on a phone only.
+  if (path === 'today.html') (function () {
+    var main = d.getElementById('today'); if (!main) return;
+    var HN = [['Matutinum', 'Matins', 'until 5'], ['Laudes', 'Lauds', '5 – 8'], ['Prima', 'Prime', '8 – 9'], ['Tertia', 'Terce', '9 – 11'],
+      ['Sexta', 'Sext', '11 – 2'], ['Nona', 'None', '2 – 4'], ['Vespera', 'Vespers', '4 – 8'], ['Completorium', 'Compline', 'from 8 pm']];
+    function hourNow(n) { var h = n.getHours(); return h < 5 ? 0 : h < 8 ? 1 : h < 9 ? 2 : h < 11 ? 3 : h < 14 ? 4 : h < 16 ? 5 : h < 20 ? 6 : 7; }
+    function iso(t) { return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2); }
+    var hrs = el('section', {class: 'ph-hours', 'aria-label': 'The Hours of the day'}, [el('h2', {class: 'ph-h', text: 'The Hours'})]);
+    var row = el('div', {class: 'ph-hrow'});
+    hrs.appendChild(row);
+    var shown = '';
+    function drawHours() {
+      var n = new Date(), k = iso(n) + '|' + hourNow(n);
+      if (k === shown) return; shown = k;
+      row.textContent = '';
+      HN.forEach(function (h, i) {
+        var a = el('a', {class: 'ph-hr' + (i === hourNow(n) ? ' on' : ''), href: 'office.html#' + h[0] + '&d=' + iso(n)}, [
+          el('span', {class: 'ph-hn', text: h[1]}), el('span', {class: 'ph-ht', text: h[2]})]);
+        if (i === hourNow(n)) a.setAttribute('aria-current', 'time');
+        row.appendChild(a);
+      });
+      requestAnimationFrame(function () { var on = row.querySelector('.on'); if (on) row.scrollLeft = Math.max(0, on.offsetLeft - row.offsetLeft - 18); });
+    }
+    d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawHours(); });
+    setInterval(drawHours, 60000);
+    // the books of the site, as covers (public-domain works, art/pd/CREDITS.md; small copies in art/pd/thumb)
+    var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['holyweek.html', 'Holy Week', 'aic105719'], ['rubrics.html', 'Rubrics of the Missal', 'aic14691'],
+      ['psalms.html', 'Psalm tones', 'aic71543'], ['prayers.html', 'Prayers of the Priest', 'aic55565'], ['processions.html', 'Processions', 'aic16231']];
+    var ex = el('section', {class: 'ph-books', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
+    var brow = el('div', {class: 'ph-brow'});
+    BOOKS.forEach(function (b) {
+      var img = el('img', {src: 'art/pd/thumb/' + b[2] + '.jpg', alt: '', loading: 'lazy', decoding: 'async'});
+      brow.appendChild(el('a', {class: 'ph-book', href: b[0]}, [img, el('span', {class: 'ph-bt', text: b[1]})]));
+    });
+    ex.appendChild(brow);
+    var sup = main.querySelector('.td-support');
+    main.insertBefore(hrs, sup); main.insertBefore(ex, sup);
+    drawHours();
+    // the colour of the day, for the day's card (from the dot that js/today.js draws on the rank line)
+    var day = d.getElementById('tdDay'), rank = d.getElementById('tdRank');
+    function lit() {
+      var dot = rank && rank.querySelector('.td-dot'); if (!day) return;
+      var c = dot && dot.style.background;
+      if (!c || dot.style.visibility === 'hidden') { day.style.removeProperty('--lit'); return; }
+      day.style.setProperty('--lit', dot.classList.contains('white') ? '#b8933a' : c);   // (white: the gold of the vestments, so it shows)
+    }
+    lit();
+    if (rank && window.MutationObserver) new MutationObserver(lit).observe(rank, {childList: true});
+  })();
+
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
   // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');
