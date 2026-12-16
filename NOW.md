@@ -3,6 +3,18 @@
 Last updated: 16 Dec 2026, 20:50 Rome, after v495 (all helpers stopped and saved) (live = v494). Older handoff (Nov): tools/HANDOFF.md (history only).
 Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office). Read only the sections you need.
 
+## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
+1. Repo: add it with push access; clone to /home/claude/dominican-liturgy (some tools expect that path).
+2. Stage from the laptop with device_stage_files, in one call:
+   ~/Desktop/overnight/wip/env_1924.tgz, ~/Desktop/overnight/wip/wip_1216_final.tgz (newest wip_*.tgz),
+   ~/Desktop/overnight/results/eyecheck_breviarium_1924.jsonl
+   (word recheck only: ~/Desktop/overnight/results/recheck.tar; page images only when needed:
+   ~/Desktop/overnight/b1924/b1924_partNN.pdf, view one page with pdftoppm -f N -l N -r 110 -png).
+3. `cd /home/claude/dominican-liturgy && bash tools/setup_session.sh` -> book text and labels in /home/claude, worktrees
+   /tmp/wt-h1 and /tmp/wt-h2 with the unpushed work, helper tools in /tmp/h1, recheck files in /root/.rc and /tmp/recheck,
+   browser check ready. Every line must say "ok".
+4. Go to § 4.
+
 ## 1. Where things stand
 - 1954 Office (from the Breviarium S.O.P. 1924): 27 days live built from the book (src "b24a"): 17-30 Dec 2026; 1, 6, 7, 8,
   11, 14, 15, 16, 20, 27, 28, 29, 30 Jan 2027. 50 days partly 1924 (src "b24"), 349 still old text.
@@ -17,7 +29,7 @@ Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office). Read only the secti
 Holds: wt-h1.patch and wt-h2.patch (git diffs on base 0896e81b = v492), wt-h1_untracked.tar, wt-h2_untracked.tar,
 handoff_f1.md, handoff_h2.md, h1/ (pass.sh = full build, shuf/ = shuffle-test sitecustomize, wdiff.py, crop.py), h3/,
 mt/ (model test), rc/ (word-recheck key + prompt), recheck/ answers.
-Restore: stage the tgz, `tar -xzf` into /tmp/restore, then
+Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xzf` into /tmp/restore, then
   `git -C CLONE worktree add --detach /tmp/wt-h1 0896e81b && cd /tmp/wt-h1 && git apply /tmp/restore/wt-h1.patch && tar -xf /tmp/restore/wt-h1_untracked.tar`
   (same for wt-h2), and copy /tmp/restore/h1 to /tmp/h1 (pass.sh expects it there).
 - wt-h1 = H1 + F1. Owns assemble24.py, advent24.py, proper24.py, merge_eve.py, js/orank.js.
