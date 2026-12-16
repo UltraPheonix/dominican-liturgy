@@ -15,6 +15,14 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 ---
 
 ## 1. 1909 Office: get the machine readings onto the site safely
+
+> **PAUSED 16 Dec 2026, 16:25 (Joseph: "pause, we will pick it back up when I say continue").** Live: v481.
+> Helpers stopped at a clean point, work uncommitted in worktrees, each with a HANDOFF.md:
+> /tmp/wt-f54 (1954, 20-24 Dec), /tmp/wt-g54 (1954 saints builder sancti24.py, 14-31 Jan 2027),
+> /tmp/wt-c54 (1954 Christmastide proper24.py: 24 Dec evening - 13 Jan; Innocents Te Deum engine fix).
+> Copies of each worktree's uncommitted files: laptop ~/Desktop/overnight/wip/. On "continue": review each
+> HANDOFF, verify (rebuild byte-identical, check54, browser check, eye-check a piece per kind), push; resume the helpers.
+
 - [x] 16 Dec 2026, v480: the roadmap (status.html) shows a percentage and the technical state of every step; its figures
       are worked out afresh at every push (tools/status/status_data.py -> data/status.json; laptop figures in tools/status/manual.json).
 - [ ] Split the Breviary into feasts by the printed date on each page (running heads) and each feast's own heading,
