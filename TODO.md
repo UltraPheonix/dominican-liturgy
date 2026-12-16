@@ -15,6 +15,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 ---
 
 ## 1. 1909 Office: get the machine readings onto the site safely
+- [x] 16 Dec 2026, v480: the roadmap (status.html) shows a percentage and the technical state of every step; its figures
+      are worked out afresh at every push (tools/status/status_data.py -> data/status.json; laptop figures in tools/status/manual.json).
 - [ ] Split the Breviary into feasts by the printed date on each page (running heads) and each feast's own heading,
       instead of matching calendar titles (the old split put St Agnes of Montepulciano's texts under St Hermenegild).
 - [ ] Per-feast checks before anything goes live: the saint's own name is in the prayer or antiphons, no other

@@ -1,0 +1,184 @@
+/* The roadmap (status.html). Its figures come from data/status.json, written at every push by tools/status/status_data.py
+   (Joseph, 16 Dec 2026: "Every push update the percentages"). Each item: a state, a percentage worked out from those figures,
+   a plain summary and the technical detail. */
+(function () {
+var M = {}, K = {};
+function n(x) { return (x == null ? '?' : Number(x).toLocaleString('en-GB')); }
+function pc(a, b) { return b ? Math.round(1000 * a / b) / 10 : 0; }
+function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;'); }
+function g(o, path, d) { try { return path.split('.').reduce(function (a, k) { return a[k]; }, o); } catch (e) { return d; } }
+function dated(o) { return o && o.date ? ' (figures of ' + o.date + ')' : ''; }
+
+// ---------------------------------------------------------------- the items
+function items() {
+  var D = M.o54_days || {}, A = M.o54_audit || {}, O = M.o54_ordo || {}, Q = M.o54_questions || {}, P9 = M.o09_parts || {};
+  var dz = K.b24_doubts || {}, lb = K.b24_labels || {}, ps = K.b24_psalter || {}, kinds = K.o54_kinds || [], aq = K.o54_audit_questions || {};
+  var bp = M.o54_built_pieces || {}, kd = kinds.filter(function (k) { return k[1] == 'g'; }).length;
+  var dis = O.disagree || {}, cmp = O.compared || {};
+  var disTxt = Object.keys(dis).map(function (k) { return {rank: 'rank', vespers: 'Vespers', vesp_mem: 'Memoriae at Vespers', lauds_mem: 'Memoriae at Lauds', compline: 'Compline', tedeum: 'Te Deum', preces: 'preces'}[k] + ' ' + dis[k] + ' of ' + cmp[k]; }).join(', ');
+  var labAvg = Math.round(((lb.psalter || 0) + (lb.tempora || 0) + 100 + (lb.commune || 0)) / 4 * 10) / 10;
+  var engOk = (A.ok || 0) + (A.fixed || 0), engAll = engOk + (A.open || 0) + (A.notimpl || 0);
+  var qS = (Q.settled || 0) + (aq.settled || 0), qA = qS + (Q.open || 0) + (aq.open || 0);
+  return [
+  ['o54', 'The Office of 1954', 'Built from the Breviarium S.O.P. of 1924 (Theissling): every word from that book, each piece citing its page. The 1962 text of Divinum Officium stands in where a day is not yet rebuilt.', [
+    {id: 'b24read', t: 'Reading the 1924 Breviary', p: 100, s: 'Every page read by machine, twice.',
+      d: n(g(K, 'b24_read.pages')) + ' pdf pages, read by two independent readers (the main page reader and the Mac’s own text recognition) and compared word by word; ' + g(K, 'b24_read.identical_with_checked') + ' words in 100 are identical with texts already checked by eye.'},
+    {id: 'doubts', t: 'Settling doubtful words', p: pc((dz.zoom || 0) + (dz.eye || 0), dz.total), s: n((dz.zoom || 0) + (dz.eye || 0)) + ' of ' + n(dz.total) + ' words where the two readings disagree are settled.',
+      d: 'A word is doubtful when the two readings differ. ' + n(dz.zoom) + ' were settled by re-reading the single word at 600 dpi, when it then matched one reading exactly (' + n(dz.zoom_sampled) + ' of these checked by eye: ' + n(dz.zoom_sample_wrong) + ' wrong). ' + n(dz.eye) + ' were settled by eye on sheets of word pictures (the Psalter, Advent to the Epiphany, December saints, the Commons). Left: ' + n(dz.total - dz.zoomed) + ' still to be re-read at 600 dpi and about ' + n(dz.zoomed - dz.zoom - dz.eye) + ' to settle by eye; ' + n(dz.sheets_ready) + ' sheets (' + n(dz.words_ready) + ' words) are ready.' + dated(dz)},
+    {id: 'labels', t: 'Sorting the text by feast, Hour and piece', p: labAvg, s: 'Each block of the book labelled with its feast, Hour and kind of piece.',
+      d: 'Labels measured against texts checked by eye: Psalter ' + lb.psalter + '%, the Seasons ' + lb.tempora + '%, the Saints ' + lb.saints_tested + ' test feasts right (' + n(lb.saints_feasts) + ' feasts labelled), the Commons ' + lb.commune + '% (strict). The bar is the average of the four. The builder checks every label it uses against the page’s own headings, and a wrong one is fixed by hand (tools/office/b24/fix/).' + dated(lb)},
+    {id: 'psalter', t: 'The Psalter of 1924', p: 100, s: 'All 150 psalms, divided and ordered as in the 1924 book, with their antiphons.',
+      d: n(ps.psalms) + ' psalms in ' + n(ps.parts) + ' parts (data/office/psalter, shards 50-66); every verse compared with the 1909 Psalter (' + n(ps.remarks) + ' parts with remarks, each settled on the page). English kept on ' + n(ps.en_verses) + ' of ' + n(ps.verses) + ' verses (' + pc(ps.en_verses, ps.verses) + '%) where the Latin is the same; the rest to be translated (marked AI).'},
+    {id: 'engine', t: 'Choosing the Office of each day (the rubrics engine)', p: pc(engOk, engAll), s: 'Which Office is said, its rank, commemorations, Te Deum, preces and Compline, by the Rubricae generales of 1924.',
+      d: 'js/mrank.js (occurrence) and js/orank.js (the Office). Audited paragraph by paragraph (' + n(A.rows) + ' rows; tools/check/office_rubric_audit_1954.md): ' + n(A.ok) + ' right, ' + n(A.fixed) + ' were wrong and are fixed (each change cites § and page), ' + n(A.open) + ' open, ' + n(A.notimpl) + ' parts the engine does not give yet (the Alleluia of Paschaltide, prostrations), ' + n(A.na) + ' not the engine’s. Rule probes over 14 months (tools/check/orank_rules54.js): ' + n(M.o54_probe_failures) + ' failure (an open question), from 238.'},
+    {id: 'ordo', t: 'Checked against the Ordo of 1944', p: pc(O.agree, O.days), s: n(O.agree) + ' of ' + n(O.days) + ' days agree with the printed Ordo on everything compared.',
+      d: 'tools/check/office54_days.py reads the Ordo O.P. of 1944 day by day. Disagreements: ' + disTxt + '. Most are reading errors in the Ordo scan or need its context (its month headings are unreliable); each is being looked at.'},
+    {id: 'builder', t: 'The builder: kinds of day it can assemble', p: pc(kd, kinds.length), s: kd + ' of ' + kinds.length + ' kinds of day are built; the rest are being written one kind at a time.',
+      d: 'tools/office/b24/assemble24.py (with proper24.py for Christmastide and sancti24.py for the saints): takes each piece from its 1924 page, follows that page’s rubrics, and records the page in the day’s file. Every day is checked by tools/check/check54.py (rubric_spec54.json) and in a browser at phone and desktop width before it goes live. Kinds: ' + kinds.map(function (k) { return k[0] + (k[1] == 'g' ? ' ✓' : k[1] == 'y' ? ' (in progress)' : ''); }).join('; ') + '.'},
+    {id: 'days', t: 'Days on the site built from the 1924 Breviary', p: pc(D.b24a, D.total), s: n(D.b24a) + ' of ' + n(D.total) + ' days fully from 1924; ' + n(D.b24) + ' partly; ' + n(D.old) + ' still the 1962 text.',
+      d: 'Days from ' + 'November 2026 to December 2027. In the days built from 1924: ' + n(bp.eye) + ' pieces checked by eye, ' + n(bp.machine) + ' machine reading (marked on the page), ' + n(bp.missing) + ' still “in præparatione” (a source page missing or a question open).'},
+    {id: 'rulings', t: 'Questions of the rubrics settled', p: pc(qS, qA), s: n(qS) + ' of ' + n(qA) + ' settled from the book.',
+      d: 'Questions raised while building (tools/office/b24/questions.json: ' + n(Q.settled) + ' settled, ' + n(Q.open) + ' open) and by the engine audit (' + n(aq.settled) + ' settled, ' + n(aq.open) + ' open). Each is settled by quoting the rubric and its page; only where the book is silent is it asked.'},
+    {id: 'post24', t: 'Feasts added after 1924', p: 0, s: 'Feasts the 1924 book does not have, from the Order’s later books.',
+      d: 'Sources found: the Antiphonarium of 1933, the Matutinum of 1936, the Missal of 1939. No Breviary of the 1950s nor Ordo of 1950-55 is online. Until read, these days show “in præparatione”.'},
+    {id: 'proof', t: 'Proofreading the built days against the page', p: 0, s: 'Every difference from the old text checked on a picture of the page; then random samples to measure the error rate.', d: 'Planned once each kind of day is built.'},
+    {id: 'mart54', t: 'Martyrology for 1954', p: 0, s: 'Which edition was in use in 1954, then its text at Prime.', d: 'Not started.'},
+    {id: 'chant54', t: 'Chant of the Hours', p: 0, s: 'Only from printed Dominican chant books, never reconstructed.', d: 'Not started.'}]],
+  ['o09', 'The Office of 1909', 'The Breviarium S.O.P. of 1909, both volumes.', [
+    {id: 'a1', t: 'Structure and calendar', p: 100, s: 'Every day and Hour laid out with the 1909 ranks and rubrics.', d: 'tools/b09/build.py builds every day (about three minutes) into data/office1909.'},
+    {id: 'a2', t: 'Reading the 1909 Breviary', p: 100, s: 'Both volumes read twice; about ' + K.o09_read_exact + ' words in 100 exact.', d: 'Doubtful words settled by eye feast by feast as each goes on the site; machine text marked on the page.'},
+    {id: 'a4', t: 'Parts of the Hours in place', p: pc(P9.rows - P9.placeholder, P9.rows), s: n(P9.placeholder) + ' of ' + n(P9.rows) + ' parts still “in præparatione”.',
+      d: n(P9.days_with_placeholder) + ' of ' + n(P9.days) + ' days have at least one. Chiefly: the reading after Pretiosa at Prime, commemorations at Vespers and Lauds, some Matins lessons, the Christmas octave of the Season, wholly proper Offices.'},
+    {id: 'a9', t: 'Rubrics checked paragraph by paragraph', p: M.o09_audit ? pc(M.o09_audit.ok + M.o09_audit.fixed, M.o09_audit.ok + M.o09_audit.fixed + M.o09_audit.open + M.o09_audit.notimpl) : pc(g(K, 'o09_audit_pending.ok'), g(K, 'o09_audit_pending.ok') + g(K, 'o09_audit_pending.fixed') + g(K, 'o09_audit_pending.notfixed') + g(K, 'o09_audit_pending.notimpl')), st: 'y',
+      s: M.o09_audit ? 'Audit live.' : 'Audit done; ' + g(K, 'o09_audit_pending.fixed') + ' fixes in review, not yet live; ' + g(K, 'o09_audit_pending.questions') + ' questions.',
+      d: '117 rows over §§ I-XXXIX: 51 right, 23 wrong and fixed (Te Deum on 34 days, Quicumque on 14 Sundays, 26 Memoriae, transfers of St Ambrose, the Annunciation, St Vincent), 3 wrong not fixed, 24 not implemented, 13 not applicable. The bar counts the fixes only once they are live.'},
+    {id: 'a8', t: 'Every day checked against the Ordo', p: pc(g(K, 'o09_ordo1913_same_day.same'), g(K, 'o09_ordo1913_same_day.of')), s: g(K, 'o09_ordo1913_same_day.same') + ' of ' + g(K, 'o09_ordo1913_same_day.of') + ' days are the same Office as in the Ordo of 1913.',
+      d: 'The others differ through the 1913 weekdays and transfers and that Ordo’s Polish proper feasts; the Ordo of 1916 settles most.' + dated(K.o09_ordo1913_same_day)},
+    {id: 'a6', t: 'Martyrology at Prime', p: pc(g(K, 'o09_martyrology_days_missing.of') - g(K, 'o09_martyrology_days_missing.days'), g(K, 'o09_martyrology_days_missing.of')), s: 'The 1890 Martyrology matched to its days.', d: g(K, 'o09_martyrology_days_missing.days') + ' days still without it.' + dated(K.o09_martyrology_days_missing)},
+    {id: 'a11', t: 'Chant of the Hours', p: 0, s: 'Lauds to Compline first, from GregoBase and the 1862 Antiphonary; Matins last.', d: 'Not started.'}]],
+  ['mass', 'The Mass', 'Missale O.P. of 1933 and 1939.', [
+    {id: 'm2', t: 'Mass for every day', p: 100, s: 'Propers, readings, Order of Mass, prefaces and rubrics; the 1939 and 1960 calendars.', d: 'Checked at every update that touches the Mass page: 224 forms of the page loaded, none flagged.'},
+    {id: 'c1', t: 'Chant of the Mass', p: 100, s: 'Typeset chant for the propers and the Ordinary, played aloud.', d: ''},
+    {id: 'm5', t: 'Prayers still missing', p: null, st: 'y', s: n(M.mass_missing_prayers) + ' Masses have no pre-1955 Dominican source yet for their prayers.', d: 'tools/orat39/MISSING.md'},
+    {id: 's2', t: 'Booklets', p: 100, s: 'Choir, priest, people, readings and propers sheets, printing from a phone.', d: ''}]],
+  ['chk', 'Checking and the site', '', [
+    {id: 'c2', t: 'Chant reader', p: null, st: 'y', s: n(K.chant_reader_chants) + ' Office chants read from the 1862 Antiphonary; the words under the notes being corrected.', d: ''},
+    {id: 's6', t: 'Rubrics of the Breviary', p: null, st: 'y', s: 'The general rubrics of 1909 and 1924 in Latin (machine reading); English (AI, marked) for part.', d: ''},
+    {id: 'k4', t: 'Readers help check', p: 0, st: 'p', s: 'Volunteers choose the right reading of doubtful words; last, once all the text and chant are in.', d: ''},
+    {id: 's5', t: 'Offline download', p: 0, st: 'p', s: 'The whole site on a device, when everything is complete.', d: ''}]]
+  ];
+}
+function stateOf(it) { return it.st || (it.p == null ? 'y' : it.p >= 100 ? 'g' : it.p <= 0 ? 'r' : 'y'); }
+
+// ---------------------------------------------------------------- the simple view
+function renderSimple() {
+  var T = M.todo || {}, D = M.o54_days || {}, P9 = M.o09_parts || {}, S = items(), h = '';
+  var up = M.updated ? new Date(M.updated) : null;
+  document.getElementById('stUpd').textContent = 'Where every part of this site stands, and what comes next.' + (up ? ' Updated ' + up.toLocaleString('en-GB', {day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit'}) + (M.version ? ' (version ' + M.version + ')' : '') + '.' : '');
+  document.getElementById('stTop').innerHTML =
+    '<div class="st-card"><b>' + pc(T.done, T.done + T.open) + '%</b><span>of the master list ticked (' + n(T.done) + ' of ' + n(T.done + T.open) + ' tasks)</span></div>' +
+    '<div class="st-card"><b>' + n(D.b24a) + ' / ' + n(D.total) + '</b><span>days of the 1954 Office built from the 1924 Breviary</span></div>' +
+    '<div class="st-card"><b>' + pc(P9.rows - P9.placeholder, P9.rows) + '%</b><span>of the parts of the 1909 Hours in place</span></div>';
+  S.forEach(function (sec) {
+    h += '<h2>' + esc(sec[1]) + '</h2>' + (sec[2] ? '<p class="st-sec">' + esc(sec[2]) + '</p>' : '') + '<ul class="st-list">';
+    sec[3].forEach(function (it) {
+      var s = stateOf(it), p = it.p;
+      h += '<li class="st-' + s + '"><span class="st-dot"></span><div class="st-body"><div class="st-head"><b>' + esc(it.t) + '</b>' +
+        (p == null ? '' : '<span class="st-pct">' + p + '%</span>') + '</div>' +
+        (p == null ? '' : '<div class="st-bar" role="img" aria-label="' + p + ' per cent"><i style="width:' + Math.max(0, Math.min(100, p)) + '%"></i></div>') +
+        '<span>' + esc(it.s) + '</span>' +
+        (it.d ? '<details class="st-tech"><summary>Technical detail</summary><div>' + esc(it.d) + '</div></details>' : '') + '</div></li>';
+    });
+    h += '</ul>';
+  });
+  document.getElementById('stSecs').innerHTML = h;
+}
+
+// ---------------------------------------------------------------- the tech tree (each node may carry a percentage from an item above)
+var Tr = [['mass', 'The Mass'], ['o09', 'Office of 1909'], ['o54', 'Office of 1954'], ['chant', 'Chant'], ['check', 'Checking'], ['site', 'Site & tools']];
+var N = [
+ ['m1', 'mass', 'g', 'Calendar 1939 and 1960', 'Ranks, provinces, the yearly Ordo for 1960.', []],
+ ['m2', 'mass', 'g', 'Propers and readings', 'Missale O.P. 1933/1939; Epistles and Gospels.', ['m1']],
+ ['m3', 'mass', 'g', 'Order of Mass and prefaces', 'Low, Sung and Solemn; priest, choir, pews, friar.', ['m2']],
+ ['m4', 'mass', 'g', 'Holy Week', 'The solemn conventual rite, Palm Sunday to Easter.', ['m3']],
+ ['m5', 'mass', 'y', 'Missing prayers', 'Masses with no pre-1955 Dominican source yet.', ['m2']],
+ ['m6', 'mass', 'v', 'Priest booklet tones', 'Ite / Benedicamus, Gloria and Credo intonations, oration and lesson tones.', ['m3']],
+ ['m7', 'mass', 'v', 'Friars’ rubrics and Cæremoniale', 'The “For friars” setting; the Cæremoniale of 1869.', ['m3']],
+ ['a1', 'o09', 'g', 'Calendar and structure', 'Every day and Hour laid out with 1909 ranks.', []],
+ ['a2', 'o09', 'g', 'Breviary read (both volumes)', 'Read twice on the laptop.', []],
+ ['a4', 'o09', 'y', 'Feasts’ own texts on the site', 'Prayers, antiphons, lessons; marked “machine reading” until checked.', ['a2', 'a1']],
+ ['a6', 'o09', 'y', 'Martyrology at Prime', 'The 1890 Martyrology matched to its days.', ['a1']],
+ ['a9', 'o09', 'y', 'Rubrics audit', 'Paragraph by paragraph against the Ordos of 1913 and 1916.', ['a1']],
+ ['a8', 'o09', 'y', 'Every day checked against the Ordo', 'Office, rank and commemorations for each day.', ['a4', 'a9']],
+ ['a10', 'o09', 'v', 'Praying alone vs. in choir', 'Instructions and options for each Hour.', ['a1']],
+ ['a11', 'o09', 'r', 'Special Offices', 'Office of the Dead, of Our Lady, of St Dominic; Holy Week line by line.', ['a4']],
+ ['a12', 'o09', 'r', 'English', 'Published translations where they exist; AI translations marked.', ['a4']],
+ ['engine', 'o54', 'y', 'Ranking of the days', 'Pre-1955 rules: concurrence, commemorations, Te Deum, preces, Compline.', []],
+ ['b24read', 'o54', 'g', '1924 Breviary read', 'All pages, twice.', []],
+ ['doubts', 'o54', 'y', 'Doubtful words settled', 'Zoomed re-reading, then by eye.', ['b24read']],
+ ['labels', 'o54', 'y', 'Text sorted by feast and Hour', 'Labels for every block of the book.', ['b24read']],
+ ['psalter', 'o54', 'g', 'Psalter from 1924', 'The psalms and antiphons by the book’s own rubrics.', ['doubts']],
+ ['builder', 'o54', 'y', 'The builder', 'Assembles each kind of day from the 1924 pages.', ['engine', 'psalter', 'labels']],
+ ['days', 'o54', 'y', 'Days built from 1924', 'Each day checked by rule and in a browser before it goes live.', ['builder']],
+ ['ordo', 'o54', 'y', 'Checked against the Ordo of 1944', 'Day by day.', ['engine']],
+ ['post24', 'o54', 'r', 'Feasts added after 1924', 'From the 1933 Antiphonary, 1936 Matutinum, 1939 Missal.', ['days']],
+ ['proof', 'o54', 'r', 'Proofreading against the page', 'Differences from the old text, then samples.', ['days']],
+ ['c1', 'chant', 'g', 'Mass chant', 'Typeset chant for propers and Ordinary; play aloud.', ['m2']],
+ ['c2', 'chant', 'y', 'Chant reader', 'Office chants read from the 1862 Antiphonary.', []],
+ ['c4', 'chant', 'r', 'Lauds to Compline chant', 'GregoBase first, the 1862 book for the rest; both Offices.', ['c2', 'a4', 'days']],
+ ['c5', 'chant', 'r', 'Matins chant', 'From the Nocturnale; last.', ['c4']],
+ ['k1', 'check', 'g', 'Two readings of every book', 'The main reader and the Mac’s own; compared word by word.', []],
+ ['k3', 'check', 'y', 'Word cut-outs', 'Doubtful words checked as small pictures instead of whole pages.', ['k1']],
+ ['k4', 'check', 'p', 'Readers help check', 'Volunteers choose the right reading; the site updates when enough agree.', ['k3', 'c5', 'proof']],
+ ['k5', 'check', 'p', 'Accounts', 'Login; settings and favourites on every device.', ['k4']],
+ ['s1', 'site', 'g', 'Today page and search', 'Home page, search and the Daily Ordo.', []],
+ ['s2', 'site', 'g', 'Booklets', 'Choir, priest, people, readings and propers; printing from a phone.', ['m3']],
+ ['s3', 'site', 'g', 'Laptop control centre', 'Progress, temperatures, pause, queue, lock-in; from anywhere with Tailscale.', []],
+ ['s4', 'site', 'g', 'Project status', 'This page, its figures updated at every push.', []],
+ ['s6', 'site', 'y', 'Rubrics of the Breviary', 'Latin of 1909 and 1924 (machine reading); English (AI, marked) for part.', ['a2', 'b24read']],
+ ['s5', 'site', 'r', 'Offline download', 'The whole site on a device; when everything is complete.', ['c5', 'days']]];
+var L = {g: 'Done', y: 'In progress', r: 'Not started', v: 'Built; to be verified', p: 'Planned for last'};
+var byId = {}; N.forEach(function (x) { byId[x[0]] = x; });
+var root = document.getElementById('tree');
+function renderTree() {
+  var P = {}; items().forEach(function (sec) { sec[3].forEach(function (it) { P[it.id] = it; }); });
+  var html = '';
+  Tr.forEach(function (t) {
+    html += '<section class="tt-lane"><h3>' + t[1] + '</h3>';
+    N.filter(function (x) { return x[1] == t[0]; }).forEach(function (x) {
+      var it = P[x[0]], st = it ? stateOf(it) : x[2], p = it ? it.p : null;
+      html += '<div class="tt-node st-' + st + '" data-id="' + x[0] + '" tabindex="0"><div class="tt-top"><span class="st-dot"></span><b>' + x[3] + '</b></div>' +
+        (p == null ? '' : '<span class="tt-pct">' + p + '%</span>') + '<span class="tt-note">' + x[4] + '</span>' +
+        (p == null ? '' : '<div class="tt-bar"><i style="width:' + Math.max(0, Math.min(100, p)) + '%"></i></div>') +
+        (x[5].length ? '<span class="tt-needs">needs: ' + x[5].map(function (y) { return '<i data-go="' + y + '">' + byId[y][3] + '</i>'; }).join('') + '</span>' : '') +
+        '<span class="tt-state">' + L[st] + '</span></div>';
+    });
+    html += '</section>';
+  });
+  root.innerHTML = html;
+  var cnt = {g: 0, y: 0, r: 0, v: 0, p: 0};
+  root.querySelectorAll('.tt-node').forEach(function (e) { var m = e.className.match(/st-(\w)/); if (m) cnt[m[1]]++; });
+  document.getElementById('ttsum').innerHTML = N.length + ' features: <span class="st-g"><span class="st-dot"></span>' + cnt.g + ' done</span> <span class="st-y"><span class="st-dot"></span>' + cnt.y + ' in progress</span> <span class="st-v"><span class="st-dot"></span>' + cnt.v + ' to verify</span> <span class="st-r"><span class="st-dot"></span>' + cnt.r + ' not started</span> <span class="st-p"><span class="st-dot"></span>' + cnt.p + ' last</span>';
+}
+function chain(id, dir, acc) { acc = acc || {}; N.forEach(function (x) { var hit = dir == 'up' ? (byId[id][5].indexOf(x[0]) >= 0) : (x[5].indexOf(id) >= 0); if (hit && !acc[x[0]]) { acc[x[0]] = 1; chain(x[0], dir, acc); } }); return acc; }
+function pick(id) {
+  var up = chain(id, 'up'), dn = chain(id, 'down');
+  root.querySelectorAll('.tt-node').forEach(function (e) { var x = e.getAttribute('data-id'); e.classList.toggle('tt-sel', x == id); e.classList.toggle('tt-up', !!up[x]); e.classList.toggle('tt-dn', !!dn[x]); e.classList.toggle('tt-dim', x != id && !up[x] && !dn[x]); });
+}
+root.addEventListener('click', function (e) {
+  var go = e.target.getAttribute('data-go'), nd = e.target.closest('.tt-node'), id = go || (nd && nd.getAttribute('data-id'));
+  if (!id) return;
+  if (nd && nd.classList.contains('tt-sel') && !go) { root.querySelectorAll('.tt-node').forEach(function (x) { x.classList.remove('tt-sel', 'tt-up', 'tt-dn', 'tt-dim'); }); return; }
+  pick(id); var t = root.querySelector('[data-id="' + id + '"]'); if (go && t) t.scrollIntoView({behavior: 'smooth', block: 'center', inline: 'center'});
+});
+function view(v) {
+  document.getElementById('v-simple').hidden = v != 'simple'; document.getElementById('v-tree').hidden = v != 'tree';
+  document.querySelectorAll('.st-tab').forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-v') == v); });
+  try { localStorage.setItem('statusView', v); } catch (e) {}
+}
+document.querySelectorAll('.st-tab').forEach(function (b) { b.onclick = function () { view(b.getAttribute('data-v')); }; });
+var v = 'simple'; try { v = localStorage.getItem('statusView') || 'simple'; } catch (e) {}
+view(v);
+function go(data) { M = data || {}; K = M.manual || {}; try { renderSimple(); } catch (e) { console.error(e); } try { renderTree(); } catch (e) { console.error(e); } }
+fetch('data/status.json', {cache: 'no-store'}).then(function (r) { return r.json(); }).then(go).catch(function () { go({}); });
+})();

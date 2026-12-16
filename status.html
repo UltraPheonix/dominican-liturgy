@@ -33,21 +33,22 @@
     <h1>Project status</h1>
     <div class="st-tabs" role="group" aria-label="View"><button class="st-tab" data-v="simple"><span>Simple</span></button><button class="st-tab" data-v="tree"><span>Tech tree</span></button></div>
     <div id="v-simple">
-    
-    <p class="st-lead">Where every part of this site stands, and what comes next. Updated 13 December 2026.</p>
+    <p class="st-lead" id="stUpd">Where every part of this site stands, and what comes next.</p>
     <div class="st-goal"><b>The goal.</b> Every Mass and every Hour of the Dominican Rite, for any day, in two forms of the Office
       (the Breviary of 1909, and the Office as it stood in 1954), each word matching the Order's printed books, and everything
       that is sung given with its chant.</div>
+    <div class="st-top" id="stTop"></div>
     <p class="st-key"><span class="st-g"><span class="st-dot"></span>Done</span> <span class="st-y"><span class="st-dot"></span>In progress</span>
       <span class="st-r"><span class="st-dot"></span>Not started</span> <span class="st-p"><span class="st-dot"></span>Planned for last</span></p>
-<h2>The Mass</h2><ul class="st-list"><li class="st-g"><span class="st-dot" aria-label="done"></span><div><b>Mass for every day</b><span>Propers, readings, Order of Mass, prefaces and rubrics from the Missale O.P. 1933/1939; 1939 and 1960 calendars.</span></div></li><li class="st-g"><span class="st-dot" aria-label="done"></span><div><b>Chant of the Mass</b><span>Typeset chant for the propers and the Ordinary.</span></div></li><li class="st-y"><span class="st-dot" aria-label="in progress"></span><div><b>Prayers still missing</b><span>26 Masses with no pre-1955 Dominican source yet for their prayers.</span></div></li><li class="st-g"><span class="st-dot" aria-label="done"></span><div><b>Booklets</b><span>Choir, priest, people, readings and propers sheets, printing from a phone.</span></div></li></ul><h2>The Office of 1909</h2><ul class="st-list"><li class="st-g"><span class="st-dot" aria-label="done"></span><div><b>Structure and calendar</b><span>Every day and Hour is laid out, with the 1909 ranks and rubrics.</span></div></li><li class="st-y"><span class="st-dot" aria-label="in progress"></span><div><b>Text</b><span>Read twice from both volumes (about 94 words in 100 exact). To go on the site feast by feast, once each is checked to belong to its feast, marked “machine reading” until checked against the page; gaps show “in præparatione”.</span></div></li><li class="st-y"><span class="st-dot" aria-label="in progress"></span><div><b>Martyrology at Prime</b><span>The 1890 Martyrology is read; being matched to its days.</span></div></li><li class="st-y"><span class="st-dot" aria-label="in progress"></span><div><b>Rulings and the Ordos</b><span>Each day to be checked against the printed Ordos of 1913 and 1916 (both read).</span></div></li><li class="st-r"><span class="st-dot" aria-label="not started"></span><div><b>Chant of the Hours</b><span>Lauds to Compline first, from GregoBase and the 1862 Antiphonary; Matins last.</span></div></li></ul><h2>The Office of 1954</h2><ul class="st-list"><li class="st-g"><span class="st-dot" aria-label="done"></span><div><b>Ranking of the days</b><span>Which Office is said, commemorations and Compline by the pre-1955 rules.</span></div></li><li class="st-g"><span class="st-dot" aria-label="done"></span><div><b>1924 Breviary read</b><span>All 2,192 pages, twice (96.6 words in 100 identical with texts already checked by eye).</span></div></li><li class="st-y"><span class="st-dot" aria-label="in progress"></span><div><b>Text</b><span>52 days rebuilt from the 1924 Breviary so far; the rest still use the 1962 text of Divinum Officium until the 1924 text replaces it, part by part: psalter, seasons, saints, Commons.</span></div></li><li class="st-r"><span class="st-dot" aria-label="not started"></span><div><b>Chant of the Hours</b><span>Only from printed Dominican chant books, never reconstructed.</span></div></li></ul><h2>Checking</h2><ul class="st-list"><li class="st-y"><span class="st-dot" aria-label="in progress"></span><div><b>Faster checking</b><span>Comparing the readings of several books, reusing texts already checked, re-reading doubtful lines.</span></div></li><li class="st-p"><span class="st-dot" aria-label="planned for last"></span><div><b>Helping check from the site</b><span>Readers will be able to look at doubtful words and choose the right reading, once all the text and chant are in.</span></div></li></ul><h2>Roadmap</h2>
+    <div id="stSecs"></div>
+    <h2>Roadmap</h2>
     <ol class="st-road">
-      <li><b>Now.</b> The 1909 feasts and Martyrology; the 1954 Office from the 1924 Breviary.</li>
-      <li><b>Next.</b> Every day checked against the Ordos; the rubrics for praying alone; the chant of Lauds to Compline.</li>
+      <li><b>Now.</b> The 1954 Office built from the 1924 Breviary, day by day (Advent and Christmas first, then the saints, then the year); the 1909 rubric fixes.</li>
+      <li><b>Next.</b> Every day checked against the Ordos; feasts added after 1924; the chant of Lauds to Compline.</li>
       <li><b>Then.</b> Matins chant, the special Offices (the Dead, Our Lady), and English everywhere.</li>
       <li><b>Last.</b> Readers helping to check, and accounts.</li>
     </ol>
-    <p class="st-small">The full working list is <a href="https://github.com/UltraPheonix/dominican-liturgy/blob/main/TODO.md">TODO.md</a>, ticked as each task is done.</p>
+    <p class="st-small">The percentages are worked out from the site's own data at every update (<code>tools/status/status_data.py</code>); figures from work on the laptop are dated. The full working list is <a href="https://github.com/UltraPheonix/dominican-liturgy/blob/main/TODO.md">TODO.md</a>, ticked as each task is done.</p>
     <style>
       .st-lead{color:var(--ink-2,#6b6459)}.st-goal{border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:12px 14px;margin:14px 0}
       .st-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.92em}.st-key span{display:inline-flex;align-items:center;gap:6px}
@@ -71,82 +72,25 @@
       .tt-node.st-g{border-left:4px solid #3f8a3f}.tt-node.st-y{border-left:4px solid #d4a72c}.tt-node.st-r{border-left:4px solid #b4532a}.tt-node.st-v{border-left:4px solid #4f86b8}.tt-node.st-p{border-left:4px dashed #8a8478}
       .tt-dim{opacity:.3}.tt-sel{box-shadow:0 0 0 2px currentColor}.tt-up{box-shadow:0 0 0 2px #4f86b8}.tt-dn{box-shadow:0 0 0 2px #d4a72c}
       .tt-help{font-size:.88em;opacity:.8}
+    
+      .st-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.st-pct{font-variant-numeric:tabular-nums;font-size:.95em;white-space:nowrap;color:var(--rubric)}
+      .st-bar{height:5px;border-radius:3px;background:rgba(128,128,128,.18);margin:5px 0 4px;overflow:hidden}.st-bar i{display:block;height:100%;border-radius:3px;background:#d4a72c}
+      .st-g .st-bar i{background:#3f8a3f}.st-r .st-bar i{background:#b4532a}.st-p .st-bar i{background:#8a8478}
+      .st-list .st-body{flex:1;min-width:0}
+      .st-tech{margin-top:4px}.st-tech summary{cursor:pointer;font-size:.85em;color:var(--muted,#7a7266);list-style:none}.st-tech summary::-webkit-details-marker{display:none}
+      .st-tech summary::before{content:'+ ';}.st-tech[open] summary::before{content:'− ';}
+      .st-tech div{font-size:.86em;line-height:1.45;margin-top:4px;padding:8px 10px;border-radius:8px;background:rgba(128,128,128,.08)}
+      .st-tech code{font-size:.92em}
+      .st-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}@media (max-width:600px){.st-card b{font-size:1.25em!important}.st-card span{font-size:.78em!important;line-height:1.3;display:block}.st-card{padding:8px 9px!important}}
+      .st-card{border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:10px 12px}.st-card b{display:block;font-size:1.6em;color:var(--rubric);font-variant-numeric:tabular-nums}.st-card span{font-size:.88em;opacity:.85}
+      .st-sec{font-size:.92em;opacity:.8;margin:-4px 0 6px}
+      .tt-bar{height:4px;border-radius:2px;background:rgba(128,128,128,.18);margin-top:6px;overflow:hidden}.tt-bar i{display:block;height:100%;background:currentColor;opacity:.55}
+      .tt-pct{float:right;font-size:.8em;opacity:.75;font-variant-numeric:tabular-nums}
     </style>
 </div>
     <div id="v-tree" hidden><p class="st-lead">Every planned feature, by track. Tap one to see what it needs first (blue) and what it unlocks (gold); tap a “needs” chip to jump there.</p><div id="ttsum"></div><div class="tt" id="tree"></div><p class="tt-help">Scroll sideways for the other tracks. The working list behind this is <a href="https://github.com/UltraPheonix/dominican-liturgy/blob/main/TODO.md">TODO.md</a>.</p></div>
 
-<script>
-(function(){
-// every planned feature, its state and what it needs first. g done · y in progress · r not started · v done once, to be verified · p last
-var T=[
- ['mass','The Mass'],['o09','Office of 1909'],['o54','Office of 1954'],['chant','Chant'],['check','Checking'],['site','Site & tools']];
-var N=[
- ['m1','mass','g','Calendar 1939 and 1960','Ranks, provinces, the yearly Ordo for 1960.',[]],
- ['m2','mass','g','Propers and readings','Missale O.P. 1933/1939; Epistles and Gospels.',['m1']],
- ['m3','mass','g','Order of Mass and prefaces','Low, Sung and Solemn; priest, choir, pews, friar.',['m2']],
- ['m4','mass','g','Holy Week','The solemn conventual rite, Palm Sunday to Easter.',['m3']],
- ['m5','mass','y','Missing prayers','26 Masses with no pre-1955 Dominican source yet.',['m2']],
- ['m6','mass','v','Priest booklet tones','Ite / Benedicamus, Gloria and Credo intonations, oration and lesson tones.',['m3']],
- ['m7','mass','v','Friars’ rubrics and Cæremoniale','The “For friars” setting; the Cæremoniale of 1869.',['m3']],
- ['a1','o09','g','Calendar and structure','Every day and Hour laid out with 1909 ranks.',[]],
- ['a2','o09','g','Breviary read (both volumes)','Read twice on the laptop; about 94 words in 100 exact.',[]],
- ['a3','o09','y','Feasts split by page dates','Each feast cut out by the running head of its pages.',['a2']],
- ['a4','o09','y','Feasts’ own texts on the site','Prayers, antiphons, lessons; marked “machine reading” until checked.',['a3','a1']],
- ['a5','o09','g','Martyrology read','The 1890 Martyrology, read twice.',[]],
- ['a6','o09','y','Martyrology at Prime','Matched to its days, with your copy’s slips and rank changes.',['a5','a1']],
- ['a7','o09','g','Ordos read','1913 and 1916, read twice.',[]],
- ['a8','o09','y','Every day checked against the Ordo','Office, rank and commemorations for each day.',['a7','a4']],
- ['a9','o09','y','Rulings to look up','Votive memoriæ, Bartholomew, Dedication, Christ the Priest and others.',['a7']],
- ['a10','o09','v','Praying alone vs. in choir','Instructions and options for each Hour.',['a1']],
- ['a11','o09','r','Special Offices','Office of the Dead, of Our Lady, of St Dominic; Holy Week line by line.',['a4']],
- ['a12','o09','r','English','Published translations where they exist; AI translations marked.',['a4']],
- ['b1','o54','g','Ranking of the days','Pre-1955 rules: concurrence, commemorations, Compline.',[]],
- ['b2','o54','g','1924 Breviary read','All 2,192 pages, twice; 96.6 words in 100 identical with checked texts.',[]],
- ['b3','o54','y','Days of other Offices rebuilt','52 of 162 days where the old text kept another feast.',['b2','b1']],
- ['b4','o54','r','Psalter from 1924','The week’s psalms and antiphons by the book’s own rubrics.',['b2']],
- ['b5','o54','r','Seasons from 1924','Advent to the last Sunday after Pentecost.',['b4']],
- ['b6','o54','r','Saints and Commons from 1924','Every feast and Common, in place of the 1962 text.',['b3','b4']],
- ['b7','o54','r','Feasts added after 1924','From the later supplements and Ordos (1944 read next).',['b6']],
- ['b8','o54','r','Matins frame and hymns','Invitatories, blessings, lesson tones; Matins hymns.',['b6']],
- ['c1','chant','g','Mass chant','Typeset chant for propers and Ordinary; play aloud.',['m2']],
- ['c2','chant','g','Chant reader','1,917 Office chants read from the 1862 Antiphonary.',[]],
- ['c3','chant','y','Fix the chant reader’s words','Big initials and text under the notes; the Antiphonary’s words being read.',['c2']],
- ['c4','chant','r','Lauds to Compline chant','GregoBase first, the 1862 book for the rest; both Offices.',['c3','a4','b6']],
- ['c5','chant','r','Matins chant','From the Nocturnale; last.',['c4']],
- ['k1','check','g','Two readings of every book','The main reader and the Mac’s own; compared word by word.',[]],
- ['k2','check','y','Faster checking','1924 as a third witness; checked texts reused; doubtful lines re-read.',['k1','b2']],
- ['k3','check','r','Word cut-outs','Doubtful words checked as small pictures instead of whole pages.',['k2']],
- ['k4','check','p','Readers help check','Volunteers choose the right reading; the site updates when enough agree.',['k3','c5','b8']],
- ['k5','check','p','Accounts','Login; settings and favourites on every device.',['k4']],
- ['s1','site','g','Today page and search','Home page, search and the Daily Ordo.',[]],
- ['s2','site','g','Booklets','Choir, priest, people, readings and propers; printing from a phone.',['m3']],
- ['s3','site','g','Laptop control centre','Progress, temperatures, pause, queue, lock-in; from anywhere with Tailscale.',[]],
- ['s4','site','g','Project status','This page.',[]],
- ['s6','site','y','Rubrics of the Breviary','The general rubrics of 1909 and 1924 in Latin (machine reading); English (AI, marked) for part of 1924 so far.',['a2','b2']],
- ['s5','site','r','Offline download','The whole site on a device; when everything is complete.',['c5','b8']]];
-var L={g:'Done',y:'In progress',r:'Not started',v:'Built; to be verified',p:'Planned for last'};
-var byId={};N.forEach(function(n){byId[n[0]]=n});
-var root=document.getElementById('tree'),html='';
-T.forEach(function(t){html+='<section class="tt-lane"><h3>'+t[1]+'</h3>';
- N.filter(function(n){return n[1]==t[0]}).forEach(function(n){
-  html+='<div class="tt-node st-'+n[2]+'" data-id="'+n[0]+'" tabindex="0"><div class="tt-top"><span class="st-dot"></span><b>'+n[3]+'</b></div><span class="tt-note">'+n[4]+'</span>'+
-   (n[5].length?'<span class="tt-needs">needs: '+n[5].map(function(x){return '<i data-go="'+x+'">'+byId[x][3]+'</i>'}).join('')+'</span>':'')+'<span class="tt-state">'+L[n[2]]+'</span></div>'});
- html+='</section>'});
-root.innerHTML=html;
-var cnt={g:0,y:0,r:0,v:0,p:0};N.forEach(function(n){cnt[n[2]]++});
-document.getElementById('ttsum').innerHTML=N.length+' features: <span class="st-g"><span class="st-dot"></span>'+cnt.g+' done</span> <span class="st-y"><span class="st-dot"></span>'+cnt.y+' in progress</span> <span class="st-v"><span class="st-dot"></span>'+cnt.v+' to verify</span> <span class="st-r"><span class="st-dot"></span>'+cnt.r+' not started</span> <span class="st-p"><span class="st-dot"></span>'+cnt.p+' last</span>';
-function chain(id,dir,acc){acc=acc||{};N.forEach(function(n){var hit=dir=='up'?(byId[id][5].indexOf(n[0])>=0):(n[5].indexOf(id)>=0);if(hit&&!acc[n[0]]){acc[n[0]]=1;chain(n[0],dir,acc)}});return acc}
-function pick(id){var up=chain(id,'up'),dn=chain(id,'down');
- root.querySelectorAll('.tt-node').forEach(function(e){var x=e.getAttribute('data-id');e.classList.toggle('tt-sel',x==id);e.classList.toggle('tt-up',!!up[x]);e.classList.toggle('tt-dn',!!dn[x]);e.classList.toggle('tt-dim',x!=id&&!up[x]&&!dn[x])})}
-root.addEventListener('click',function(e){var go=e.target.getAttribute('data-go');var n=e.target.closest('.tt-node');var id=go||(n&&n.getAttribute('data-id'));
- if(!id)return;if(n&&n.classList.contains('tt-sel')&&!go){root.querySelectorAll('.tt-node').forEach(function(x){x.className=x.className.replace(/ tt-(sel|up|dn|dim)/g,'')});return}
- pick(id);var t=root.querySelector('[data-id="'+id+'"]');if(go&&t)t.scrollIntoView({behavior:'smooth',block:'center',inline:'center'})});
-function view(v){document.getElementById('v-simple').hidden=v!='simple';document.getElementById('v-tree').hidden=v!='tree';
- document.querySelectorAll('.st-tab').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-v')==v)});try{localStorage.setItem('statusView',v)}catch(e){}}
-document.querySelectorAll('.st-tab').forEach(function(b){b.onclick=function(){view(b.getAttribute('data-v'))}});
-var v='simple';try{v=localStorage.getItem('statusView')||'simple'}catch(e){}view(v);
-})();
-</script>
+<script src="js/status.js"></script>
   </main>
   </div></div>
 <script src="js/ui.js"></script>

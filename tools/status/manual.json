@@ -1,0 +1,119 @@
+{
+ "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
+ "b24_read": {
+  "pages": 2192,
+  "identical_with_checked": 96.6,
+  "date": "2026-12-13"
+ },
+ "b24_doubts": {
+  "total": 15560,
+  "zoom": 9864,
+  "eye": 1121,
+  "zoomed": 14348,
+  "zoom_sampled": 91,
+  "zoom_sample_wrong": 0,
+  "sheets_ready": 99,
+  "words_ready": 1174,
+  "date": "2026-12-16"
+ },
+ "b24_labels": {
+  "psalter": 100,
+  "tempora": 88.3,
+  "saints_tested": "38/38",
+  "saints_feasts": 292,
+  "commune": 68.5,
+  "date": "2026-12-16"
+ },
+ "b24_psalter": {
+  "psalms": 150,
+  "parts": 296,
+  "remarks": 40,
+  "en_verses": 3128,
+  "verses": 3465,
+  "date": "2026-12-16"
+ },
+ "o54_kinds": [
+  [
+   "Advent ferias, 17-23 Dec",
+   "g"
+  ],
+  [
+   "Ember days",
+   "g"
+  ],
+  [
+   "Advent Sundays and feasts in Advent",
+   "y"
+  ],
+  [
+   "Christmas to the Epiphany octave",
+   "y"
+  ],
+  [
+   "Saints' Offices of every rank, with the Commons",
+   "y"
+  ],
+  [
+   "Sundays and ferias after Epiphany",
+   "y"
+  ],
+  [
+   "Septuagesima to Lent",
+   "r"
+  ],
+  [
+   "Lent and Passiontide",
+   "r"
+  ],
+  [
+   "Holy Week and the Triduum",
+   "r"
+  ],
+  [
+   "Easter and Paschaltide",
+   "r"
+  ],
+  [
+   "Ascension, Pentecost and their octaves",
+   "r"
+  ],
+  [
+   "Corpus Christi and Sundays after Pentecost",
+   "r"
+  ],
+  [
+   "Our Lady on Saturday, vigils and octaves",
+   "r"
+  ],
+  [
+   "Advent before 17 Dec",
+   "r"
+  ]
+ ],
+ "o54_audit_questions": {
+  "open": 9,
+  "settled": 2,
+  "date": "2026-12-16"
+ },
+ "o09_read_exact": 94,
+ "o09_martyrology_days_missing": {
+  "days": 36,
+  "of": 426,
+  "date": "2026-12-16"
+ },
+ "o09_ordo1913_same_day": {
+  "same": 264,
+  "of": 426,
+  "date": "2026-12-16"
+ },
+ "o09_audit_pending": {
+  "fixed": 23,
+  "questions": 12,
+  "date": "2026-12-16",
+  "note": "fixes in review, not live",
+  "ok": 51,
+  "notfixed": 3,
+  "notimpl": 24
+ },
+ "chant_reader_chants": 1917
+}
