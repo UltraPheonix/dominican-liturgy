@@ -69,11 +69,24 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   results/eyecheck_breviarium_1924.jsonl (never overwrite) and rebuild the affected days. 7 known corrections: mt/key_fixed.json.
   Then the 13,469 unchecked words on results/eyesheets/*.
 
-## 4. Next steps, in order
-1. Restore wt-h1/wt-h2; finish F1's left items (H2 is done); decide H2's 4 disputed checker findings by the page;
-   integrate (rebuild 14-31 Jan on the merged assemble24); push.
+## 4. Next steps, in order (RESUME HERE: step 1a; nothing of step 1 is done yet)
+Put these steps in your task list at the start; tick TODO.md (date + version) as items finish; rewrite this section at every save.
+1. Fix the live 1954 days and push (17-23 Dec first).
+   a. `cd /tmp/wt-h1 && bash /tmp/h1/pass.sh` (full rebuild with F1's fixes; its sancti24 days use the OLD sancti24, ignore them),
+      then `python3 tools/check/check54.py 2026-12-17 2026-12-18 ... 2027-01-13` on the Dec/early-Jan dates: only EN-LATIN may fail.
+   b. F1's left items (handoff_f1.md "Not done"): en_corpus.json (restore the 235 English lines); EN-LATIN headings (ask Joseph
+      whether "Cap. 2" / "Eccli. 45" count as Latin; meanwhile "English in preparation"); Prime-R. ruling into questions.json;
+      Holy Family strophe (pp. 347, 368, pdf 425, 446) vs checker DOXOLOGY; 01-04 Te Deum + ninth responsory (p. 343, pdf 421);
+      "ut u pra" -> "ut supra" (p. 51); Compline after Septuagesima: fix the shared row in assemble24.compline (p. 49) and drop
+      H2's local compline_sept workaround if it becomes redundant (output must not change otherwise).
+   c. Decide H2's 4 disputed checker findings by the page (§ 2): fix the builder, or show the page to justify the checker
+      being wrong and record it (the checker is changed only with the page quoted).
+   d. Integrate in a fresh worktree from origin/main: wt-h1's files + wt-h2's sancti24.py; merge questions.json/xcheck.json rows;
+      rebuild: assemble24 12-17..12-23 --data; proper24 2026-12-24v; merge_eve; assemble24 12-24 --data; proper24 12-25..12-30,
+      2026-12-31v, 01-01, 01-04..01-13 (and 01-05v) --data; sancti24 2027-01-14..2027-01-31 --data. Then all § 7 checks; push.
 2. Haiku r005-r099; Opus on disagreements; apply corrections; rebuild.
-3. 2027 trial run on the laptop (build_year54.py --dry), then the whole-year saints run there.
+3. 2027 trial run again on the laptop after step 1 (last: built 31, clean 29, flagged 1, failed 11, not handled 324),
+   then the whole-year saints run there.
 4. Sort the 79 day-by-day disagreements with the Ordo 1944 (tools/check/out/office54_days.json) by page.
 5. 12-31 (St Silvester), 01-02 (Bl. Stephana), 01-03 (Holy Name + Zdislava; 1962 Breviary on the laptop pdfs/).
 6. Next kinds of day: Sundays/ferias per annum, Septuagesima-Lent, Holy Week, Paschaltide, Pentecost, Our Lady's Saturdays,

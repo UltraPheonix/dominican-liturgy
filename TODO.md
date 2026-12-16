@@ -294,9 +294,14 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       corrected on live days (01-01 R. viij verse, 8 responsory verses, ínsulæ); new days 01-04, 01-05, 01-09, 01-10 (Holy
       Family), 01-12, 01-13; Compline 25 Dec-4 Jan Sunday psalms (p. 271). 235 real English lines lost with data/: restore from one
       fixed corpus before pushing. Not built yet: 12-31 (St Silvester), 01-02 (Bl. Stephana), 01-03 (Holy Name + Zdislava, 1962).
-- [ ] H2 (rest of January), running: 01-17..01-26 and 01-31 built; 5 points for Claude to settle (St Dominic of Silos
-      "Domínice"; Iste Conféssor on Bl. Gundisalvus; Sunday Prime antiphon begun/whole; St Margaret's 1962 one-Nocturn Office on a
-      1954 Totum Duplex day; Alleluia on the Saturday before Septuagesima); then the antiphon-doubling rule and the 2027 trial run.
+- [ ] H2 (rest of January), FINISHED 16 Dec 20:45, not pushed (saved: laptop wip/wip_1216_final.tgz; see NOW.md § 2): all of
+      01-14..01-31 build in sancti24.py (Sundays 17/24/31, Totum Duplex 18/22/23/25, Agnes 21, feria 26, St Margaret 19 from the
+      1962 Breviary pp. 868-873 read by eye); checker bugs LESSON-HOMILY, BLESS-ORDER, Compline Allelúia after Septuagesima fixed
+      in sancti24; 4 checker findings it disputes and 3 open questions (NOW.md § 2); 2027 trial: built 31, clean 29, flagged 1,
+      failed 11, not handled 324.
+- [ ] F1 (checker bugs on the Dec days), STOPPED 16 Dec 20:42 at Joseph's request, not pushed (in the same backup): bugs 1-5
+      fixed in code with pages (blessings p. 390; Nunc dimittis once; "Miserére mihi" p. 50; Prime R. Allelúia pp. 267/343/294/214;
+      one Orémus p. 31; Pretiosa prayer split p. 20), dry-tested; full rebuild, EN-LATIN, en_corpus.json and the rest: NOW.md § 4.
 
 ## 7. Chant for both Offices
 - [ ] Lauds–Compline chant first: GregoBase Dominican scores as they are, the 1862 Antiphonary (chant reader) for the rest.
