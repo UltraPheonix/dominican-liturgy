@@ -53,7 +53,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       passes byte-identical (550 files), check54 0 failed on 27 days, browser 0 problems.
 - [x] Q6 (vigils without a Mass): the 1924 Breviary prints no homily and no Memoria for them (pp. 1002-1008, Commune
       Apostolorum, Kalendarium p. [16] "Vigilia" only); a vigil on Sunday goes to Saturday (§ II.3, § XXXVII.2), in 2026 the Ember
-      Saturday 19 Dec; the 1944 Ordo shows nothing. Nothing to add (Claude, 16 Dec; Joseph may overrule). Q8: the three Ordo lines
+      Saturday 19 Dec; the 1944 Ordo shows nothing. Nothing to add: CONFIRMED by Joseph 16 Dec 19:38 ("Yes, leave them out"). Q8: the three Ordo lines
       were misread or local (checked by eye): no change.
 - [ ] english(): make the English look-up deterministic (sorted, the day's own orig/ file first); today it follows the disk's
       glob order, so a fresh clone or the laptop could give other English for ~19 lines. Also: where no English exists, never put
