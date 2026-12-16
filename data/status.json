@@ -17,7 +17,7 @@
   "notimpl": 7,
   "na": 15
  },
- "o54_probe_failures": 1,
+ "o54_probe_failures": 0,
  "o54_ordo": {
   "days": 426,
   "agree": 347,
@@ -61,8 +61,8 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 30,
-  "open": 102
+  "done": 32,
+  "open": 107
  },
  "manual": {
   "_note": "Figures not countable from the repository (laptop work). Update by hand, with the date, whenever they change.",
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 493,
- "updated": "2026-12-16T18:38Z"
+ "version": 494,
+ "updated": "2026-12-16T19:39Z"
 }

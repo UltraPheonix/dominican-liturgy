@@ -196,6 +196,16 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Optional: test Qwen4-35B-A3B (downloaded) on the checked feasts if a part stays weak.
 - [ ] Review page for Joseph (volunteers later; see section 12).
 - [ ] Check in the order things go live: missing feasts and lessons first, then the Martyrology, then the rest.
+- [x] 16 Dec 2026 (evening): blind model test for word checks (285 words of the earlier eye check, 25 sheets): real reading errors
+      Sonnet 4, Haiku 10, and the earlier Opus eye check itself 7 (read on the page images: vanitátis, iniquitátis, virginitátis,
+      diligátis, Fería, oríginem, humiliábit were wrong in the eye check). No single model is good enough. Method adopted (Joseph:
+      cheaper models where accuracy allows): Sonnet and Haiku read every word independently; Opus looks only where they disagree
+      (13 of 285 in the test, every error was among them), and a word that occurs nowhere else in the book is never accepted on
+      agreement alone. Test files: /root/.mt (key, corrected key, score.py); sheets on the laptop results/modeltest.
+- [ ] Recheck ALL 1,121 words of the old eye check with that method (1,107 on 99 sheets, laptop results/recheck; 14 not on a
+      sheet): Sonnet part 1 done (r001-r050: 55 of 627 differ from the old answer), part 2 running; then Haiku; then Opus on every
+      disagreement; then append the corrections to eyecheck_breviarium_1924.jsonl (never overwrite) and rebuild the affected days.
+- [ ] Then the 13,469 words on the eye sheets not yet checked (laptop results/eyesheets/*), the same way.
 
 ## 6. 1954 Office (from the 1924 Breviarium S.O.P., Theissling)
 - [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
@@ -263,6 +273,30 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Compline leftovers (Te lucis of several saints, Septem Fundatores Nunc dimittis antiphon, Our Lady's hymn
       stanzas, Sancta Dei Genitrix, Good Friday Ps 50, Salve / O lumen check) (verify).
 - [ ] Lauds, Vespers and Little Hours audit against AM 1933; Office of the Dead melodies.
+- [x] 16 Dec 2026 (evening, this push): INDEPENDENT rubric checker: tools/check/rubric_spec54.json 20 -> 110 rules (83 error,
+      7 warn; every rule with § / page / short Latin quote, read on the page images), written by a helper that never saw the
+      builder code, so it cannot share the builder's mistakes; tools/check/rubric_spec54_coverage.md lists what a program cannot
+      check (a human must). Tested with 14 deliberately broken days (all caught).
+- [ ] LIVE BUGS found by the new checker (16 Dec 20:30), being fixed (F1: Dec days; H2: sancti24 days), push when check54 is clean:
+      1. 12-17 Matins: wrong blessings. p. 390 (pdf 468, read on the image): three-lesson Offices take the blessings "juxta ordinem
+         Nocturnorum": Feria ij and v the first three, iij and vj the second, iv and Sabbato the last; with a Homily the III
+         Nocturn set ("Evangélica léctio"). The earlier ruling "ferias always the III Nocturn set" is WITHDRAWN.
+      2. 12-20..12-22 Compline: Nunc dimittis and its antiphon twice. 3. 12-20, 12-21 Compline: "Salva nos" over the psalms
+         (want "Miserére mihi, Dómine", p. 50); 12-22 "Virgo María, non est tibi símilis" to check.
+      4. 12-21, 12-22 Prime: R. Jesu Christe without Allelúia (§ XIX.2 / XX.1 p. [27]; settle by pp. 267, 343, 622).
+      5. Advent ferias' Prime: "Orémus" twice. 6. 01-14/15/16/20/27-30 Matins: lesson vij has the Gospel but not its homily
+         (Common p. 90*). 7. 01-30 blessing vij "Ille nos" (want "Evangélica léctio", p. 392). 8. 01-27..01-30 Compline opens with
+         Allelúia after Septuagesima (want "Laus tibi Dómine", p. 49). 9. Latin in the English column (185 places).
+      Warnings for Joseph: Pretiosa "In princípio" fallback vs the feast's Gospel (p. 21 vs p. 395); "requiescámus in in pace" is
+      the book's own misprint (p. 51; p. 388 prints "in pace"): correct it or keep it?
+- [ ] H1 work, not pushed (in /tmp/wt-h1, now with F1): deterministic english() (proved order-independent: the old one gave
+      other English for 596 lines when the file order changed); "English in preparation" where no English exists; 12 Latin slips
+      corrected on live days (01-01 R. viij verse, 8 responsory verses, ínsulæ); new days 01-04, 01-05, 01-09, 01-10 (Holy
+      Family), 01-12, 01-13; Compline 25 Dec-4 Jan Sunday psalms (p. 271). 235 real English lines lost with data/: restore from one
+      fixed corpus before pushing. Not built yet: 12-31 (St Silvester), 01-02 (Bl. Stephana), 01-03 (Holy Name + Zdislava, 1962).
+- [ ] H2 (rest of January), running: 01-17..01-26 and 01-31 built; 5 points for Claude to settle (St Dominic of Silos
+      "Domínice"; Iste Conféssor on Bl. Gundisalvus; Sunday Prime antiphon begun/whole; St Margaret's 1962 one-Nocturn Office on a
+      1954 Totum Duplex day; Alleluia on the Saturday before Septuagesima); then the antiphon-doubling rule and the 2027 trial run.
 
 ## 7. Chant for both Offices
 - [ ] Lauds–Compline chant first: GregoBase Dominican scores as they are, the 1862 Antiphonary (chant reader) for the rest.
