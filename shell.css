@@ -1857,10 +1857,10 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   /* -- the parts of the Mass and the Hours: pills, the one you are at filled */
   body.shell .jump { padding: 7px 14px; }
   body.shell .jump a { padding: 6px 13px; border-radius: 999px; }
-  body.shell .jump a.on { color: #fff; background: var(--rubric); box-shadow: none; border-radius: 999px; }
+  body.shell .jump a.on { color: #fff; background: #9c1b26; box-shadow: none; border-radius: 999px; }   /* (the Dominican red in dark too, for the white's contrast) */
   body.pg-office .hours { gap: 6px; padding: 8px 14px; }
   body.pg-office .hours .sbtn { border-radius: 999px; }
-  body.pg-office .hours .sbtn.on { color: #fff; background: var(--rubric); box-shadow: none; }
+  body.pg-office .hours .sbtn.on { color: #fff; background: #9c1b26; box-shadow: none; }
 
   /* -- the Booklets: the date arrows and the Mass list say the day */
   body.shell .bv-chip { display: none; }
@@ -1905,4 +1905,58 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   .ph-book img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .ph-book::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 10, 5, 0) 40%, rgba(20, 10, 5, .78) 100%); }
   .ph-bt { position: absolute; left: 12px; right: 12px; bottom: 11px; z-index: 1; font-size: 16px; line-height: 1.15; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .4); }
+}
+
+/* ==== the phone as a native app (Joe, 16 Dec 2026: "it still looks like a website, make it look like an app ... functional and
+   beautiful as an app"): the app's own type for its controls (the system's), the serif kept for titles and every text of the
+   liturgy; a large page title in place of the site's name; Today opens on a picture of the season; no web footer (its note and
+   links are one line at the foot of Today, and on About) */
+.ph-ttl, .ph-foot { display: none; }
+@media (max-width: 767px) {
+  body.ph-app { --ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif; }
+  /* the top bar: the page's name, large; search and Settings as round buttons */
+  body.ph-app .top { border-bottom: 0; background: var(--paper); }   /* (no blur here: a filter on the bar would hold the fixed tab bar inside it) */
+  body.ph-app .top-in { min-height: 62px; align-items: flex-end; padding: 8px 16px 8px 18px; }
+  body.ph-app .top .brand { display: none; }
+  body.ph-app .ph-ttl { display: flex; flex-direction: column; flex: 1; min-width: 0; gap: 1px; padding-bottom: 1px; }
+  body.ph-app .ph-ttl-k { font-family: var(--ui); font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--rubric); }
+  body.ph-app .ph-ttl-t { font-size: 33px; font-weight: 600; line-height: 1.02; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  body.ph-app .top .srch-btn, body.ph-app .top .gear, body.ph-app .top .top-tools > .us-btn { box-sizing: border-box; width: 44px; height: 44px; min-width: 44px; padding: 3px; border: 0; border-radius: 50%; justify-content: center;
+    background: color-mix(in srgb, var(--ink) 7%, transparent) content-box; color: var(--ink); }   /* (a 38 px circle in a 44 px touch area) */
+  body.ph-app .top .top-tools { gap: 2px; align-self: center; margin: 0 -3px -2px 0; }
+  /* the tab bar in the app's type */
+  body.ph-app .top .nav { font-family: var(--ui); font-size: 10.5px; font-weight: 500; letter-spacing: 0; text-transform: none; font-variant: normal; }
+  body.ph-app .top .nav a { font-family: var(--ui); letter-spacing: 0; font-variant: normal; text-transform: none; }
+  /* the controls in the app's type */
+  body.ph-app .jump a, body.ph-app.pg-office .hours .sbtn, body.ph-app .lib-nav a, body.ph-app .tm-chip, body.ph-app .bld-tab, body.ph-app .bv-opt,
+  body.ph-app .td-tile .td-tt, body.ph-app .td-nk, body.ph-app .td-nt, body.ph-app .ph-ht, body.ph-app .td-ps, body.ph-app .td-rank, body.ph-app .lbx-card .n,
+  body.ph-app .lbx-yb, body.ph-app .hws-promo-go, body.ph-app .day-d, body.ph-app .hw-dlab, body.ph-app .bv-date-in, body.ph-app .hws-promo-k, body.ph-app .coffee-btn, body.ph-app .ph-foot {
+    font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; }
+  body.ph-app .jump a, body.ph-app.pg-office .hours .sbtn, body.ph-app .lib-nav a, body.ph-app .bld-tab { font-size: 14px; font-weight: 500; }
+  body.ph-app .tm-chip { font-size: 13.5px; font-weight: 500; }
+  body.ph-app .td-nk { font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+  body.ph-app .td-tile .td-tt { font-size: 12.5px; font-weight: 500; }
+  body.ph-app .ph-ht, body.ph-app .td-nt { font-size: 12.5px; font-style: normal; }
+  /* section heads, as an app's */
+  body.ph-app main.lbx .lbx-h2 { margin: 6px 0 12px; font-family: inherit; font-size: 22px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--ink); }
+  body.ph-app .ph-h { margin: 16px 0 10px; font-family: inherit; font-size: 24px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--ink); }
+  /* Today: the day on a picture of the season */
+  body.ph-app.pg-today .content > .inner.td { padding-top: 4px; }
+  body.ph-app.pg-today .td-day { display: flex; flex-direction: column; justify-content: flex-end; min-height: 340px; padding: 22px 22px 20px; border: 0; border-radius: 26px; color: #fff;
+    background: linear-gradient(180deg, rgba(18, 9, 4, 0) 28%, rgba(18, 9, 4, .55) 62%, rgba(18, 9, 4, .9) 100%), var(--art, none) center 22% / cover no-repeat, #3a2a20;
+    box-shadow: 0 16px 36px rgba(30, 15, 5, .28); }
+  body.ph-app.pg-today .td-day::before { left: 22px; right: auto; top: 20px; bottom: auto; width: 34px; height: 4px; border-radius: 2px; }
+  body.ph-app.pg-today .td-day::after { display: none; }
+  body.ph-app.pg-today .td-date { display: none; }
+  body.ph-app.pg-today .td-title { color: #fff; font-size: 33px; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  body.ph-app.pg-today .td-en { color: rgba(255, 255, 255, .88); }
+  body.ph-app.pg-today .td-rank { color: rgba(255, 255, 255, .86); font-size: 13px; }
+  body.ph-app.pg-today .td-rank .td-dot { box-shadow: 0 0 0 2px rgba(255, 255, 255, .85); }
+  body.ph-app.pg-today .td-rank .td-ps { color: #fff; border: 1px solid rgba(255, 255, 255, .4); background: rgba(255, 255, 255, .16);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-size: 13px; font-weight: 500; }
+  body.ph-app.pg-today .td-support .coffee-btn { font-size: 14px; font-weight: 500; }
+  /* no web footer on a phone; Today's one line in its place */
+  body.ph-app .site-foot { display: none; }
+  body.ph-app.pg-today .ph-foot { display: block; order: 100; margin: 0 8px 8px; text-align: center; font-size: 12px; line-height: 1.5; color: var(--muted); }
+  body.ph-app.pg-today .ph-foot a { color: var(--muted); }
 }

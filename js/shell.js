@@ -293,6 +293,25 @@
     d.addEventListener('visibilitychange', keep); keep();
   })();
 
+  // ---- the phone as an app (Joe, 16 Dec 2026: "it still looks like a website, make it look like an app"): the top bar names the
+  // page in large type, as an app does, in place of the site's name (shell.css shows it below 768 px only); on Today, the date over it
+  (function () {
+    var inn = d.querySelector('.top .top-in'), cur = d.querySelector('.top .nav a[aria-current="page"]'); if (!inn) return;
+    var NAMES = {'today.html': 'Today', 'index.html': 'Mass', '': 'Mass', 'office.html': 'Office', 'booklet.html': 'Booklets', 'holyweek.html': 'Holy Week',
+      'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
+    var name = NAMES[path] || (/^(library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|processions)\.html$/.test(path) ? 'Library' : '') ||
+      (cur ? cur.textContent.trim() : 'Dominican Rite');
+    var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});
+    if (path === 'today.html') {
+      var n = new Date(), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+      t.appendChild(el('span', {class: 'ph-ttl-k', text: WD[n.getDay()] + ' ' + n.getDate() + ' ' + MO[n.getMonth()]}));
+    }
+    t.appendChild(el('span', {class: 'ph-ttl-t', text: name}));
+    var br = inn.querySelector('.brand'); inn.insertBefore(t, br ? br.nextSibling : inn.firstChild);
+    d.body.classList.add('ph-app');
+  })();
+
   // ---- Today as a phone's home screen (Joe, 16 Dec 2026: "redesign the entire phone experience. Make it awesome", "look at other
   // good app designs like ibreviary"): the day takes its liturgical colour; under the Hour now, every Hour of the day in a row
   // (the one now marked), and a row of the site's books to open, with a picture of each. shell.css shows them on a phone only.
@@ -302,7 +321,7 @@
       ['Sexta', 'Sext', '11 – 2'], ['Nona', 'None', '2 – 4'], ['Vespera', 'Vespers', '4 – 8'], ['Completorium', 'Compline', 'from 8 pm']];
     function hourNow(n) { var h = n.getHours(); return h < 5 ? 0 : h < 8 ? 1 : h < 9 ? 2 : h < 11 ? 3 : h < 14 ? 4 : h < 16 ? 5 : h < 20 ? 6 : 7; }
     function iso(t) { return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2); }
-    var hrs = el('section', {class: 'ph-hours', 'aria-label': 'The Hours of the day'}, [el('h2', {class: 'ph-h', text: 'The Hours'})]);
+    var hrs = el('section', {class: 'ph-hours hide-print', 'aria-label': 'The Hours of the day'}, [el('h2', {class: 'ph-h', text: 'The Hours'})]);
     var row = el('div', {class: 'ph-hrow'});
     hrs.appendChild(row);
     var shown = '';
@@ -323,7 +342,7 @@
     // the books of the site, as covers (public-domain works, art/pd/CREDITS.md; small copies in art/pd/thumb)
     var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['holyweek.html', 'Holy Week', 'aic105719'], ['rubrics.html', 'Rubrics of the Missal', 'aic14691'],
       ['psalms.html', 'Psalm tones', 'aic71543'], ['prayers.html', 'Prayers of the Priest', 'aic55565'], ['processions.html', 'Processions', 'aic16231']];
-    var ex = el('section', {class: 'ph-books', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
+    var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
     var brow = el('div', {class: 'ph-brow'});
     BOOKS.forEach(function (b) {
       var img = el('img', {src: 'art/pd/thumb/' + b[2] + '.jpg', alt: '', loading: 'lazy', decoding: 'async'});
@@ -333,6 +352,22 @@
     var sup = main.querySelector('.td-support');
     main.insertBefore(hrs, sup); main.insertBefore(ex, sup);
     drawHours();
+    // the picture of the season behind the day's card (public-domain works, art/pd/CREDITS.md), chosen from the day's own names
+    var ART = [[/Advent|Adventu/i, 'aic45447'], [/Nativ|Christmas|Epiphan|Circumcis|Innocent/i, 'aic184371'],
+      [/Palm|Passion|Holy Week|Hebdomad|Parasceve|Cena Domini|Coena|Sabbato Sancto/i, 'aic105719'],
+      [/Septuages|Sexages|Quinquages|Quadrag|Lent|Cinerum|Ash Wednesday/i, 'aic11056'], [/Pasch|Easter|Ascensi|Pentecost/i, 'aic3852']];
+    var title = d.getElementById('tdTitle'), en = d.getElementById('tdEn');
+    function art() {
+      if (!day) return;
+      var words = (title ? title.textContent : '') + ' ' + (en ? en.textContent : ''), f = 'aic16434';
+      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(words)) { f = ART[i][1]; break; }
+      day.style.setProperty('--art', 'url("art/pd/' + f + '.jpg")');
+    }
+    if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
+    // the foot of every other page (About, the note that this is not an authoritative text), here as one quiet line
+    var foot = el('p', {class: 'ph-foot hide-print'}, ['For private devotion, not an authoritative liturgical text. ', el('a', {href: 'about.html#disclaimer', text: 'About'}),
+      ' · ', el('a', {href: 'about.html#support', text: 'Books & support the Order'})]);
+    main.appendChild(foot);
     // the colour of the day, for the day's card (from the dot that js/today.js draws on the rank line)
     var day = d.getElementById('tdDay'), rank = d.getElementById('tdRank');
     function lit() {
@@ -341,7 +376,7 @@
       if (!c || dot.style.visibility === 'hidden') { day.style.removeProperty('--lit'); return; }
       day.style.setProperty('--lit', dot.classList.contains('white') ? '#b8933a' : c);   // (white: the gold of the vestments, so it shows)
     }
-    lit();
+    lit(); art();
     if (rank && window.MutationObserver) new MutationObserver(lit).observe(rank, {childList: true});
   })();
 
