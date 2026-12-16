@@ -37,6 +37,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 > - Open for Joseph: Our Lady's Lauds Memoria (pp. 132*-133* missing; Officium parvum p. 143* has "Spíritus Sanctus in te
 >   descéndet" -- accept?); "N." forms (Hilári, Silvéster...); Pretiosa Gospel where the book prints none (p. 21 fallback?);
 >   Holy Name rank in 1954; build54.py edits + fix/*_labels.json found uncommitted in wt-c54 (now in c54_save).
+> - ANSWERED by Joseph 16 Dec 16:30: (1) Our Lady's Lauds Memoria: YES, use the Officium parvum, p. 143* (pdf 2043),
+>   "Spíritus Sanctus in te descéndet" (take its V. and prayer from the same Lauds, cited); (2) Holy Name: YES, Totum Duplex
+>   II classis as the 1924 book has it (p. 322, pdf 400) -- fix the engine.
 
 - [x] 16 Dec 2026, v480: the roadmap (status.html) shows a percentage and the technical state of every step; its figures
       are worked out afresh at every push (tools/status/status_data.py -> data/status.json; laptop figures in tools/status/manual.json).
