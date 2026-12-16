@@ -507,6 +507,27 @@
     sync();
   })();
 
+  // ---- Holy Week on a phone opens, as the Mass does, on a picture: the one that belongs to the day (public-domain works,
+  // art/pd/CREDITS.md): the Man of Sorrows for Palm Sunday, Calvary for the first days, the Last Supper for Thursday,
+  // the Crucifixion for Friday, the Lamentation for Saturday
+  if (path === 'holyweek.html') (function () {
+    var lab = d.querySelector('.hw-dn'), box = d.querySelector('.content > .inner'); if (!box) return;
+    var ART = [[/Palm/i, 'aic105719'], [/Thursday|Cena|Coena/i, 'aic81782'], [/Friday|Parasceve/i, 'aic25770'], [/Saturday|Sabbato|Vigil/i, 'aic19559'],
+      [/Easter|Pasch/i, 'aic3852'], [/Monday|Tuesday|Wednesday/i, 'aic11056']];
+    function art() {
+      var head = d.querySelector('.mass-head'); if (!head) return;
+      var w = (lab ? lab.textContent : '') + ' ' + head.textContent, f = 'aic105719';
+      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
+      var u = 'url("art/pd/' + f + '.jpg")';
+      if (head.style.getPropertyValue('--art') !== u) head.style.setProperty('--art', u);
+      // on a phone the set's card comes right under the cover, not above it
+      var promo = d.querySelector('.hws-promo');
+      if (promo && matchMedia('(max-width: 767px)').matches && head.nextElementSibling !== promo) head.parentNode.insertBefore(promo, head.nextSibling);
+    }
+    art();
+    new MutationObserver(art).observe(box, {subtree: true, childList: true, characterData: true});
+  })();
+
   // ---- Today as a phone's home screen (Joe, 16 Dec 2026: "redesign the entire phone experience. Make it awesome", "look at other
   // good app designs like ibreviary"): the day takes its liturgical colour; under the Hour now, every Hour of the day in a row
   // (the one now marked), and a row of the site's books to open, with a picture of each. shell.css shows them on a phone only.

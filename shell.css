@@ -2410,3 +2410,27 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   .ph-toc-hr.on { background: #9c1b26; color: #fff; }
   .ph-toc-sub { margin: 18px 4px 8px; font: 600 12px/1.2 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
 }
+@media (max-width: 767px) {
+  /* ==== Holy Week as a reader: the day's picture as its cover, the day's buttons over it, the set's banner under it ==== */
+  html body.ph-holyweek .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 20; }
+  html body.ph-holyweek .top .ph-ttl { visibility: hidden; }
+  html body.ph-holyweek .top .srch-btn, html body.ph-holyweek .top .us-btn, html body.ph-holyweek .hw-daybar .day-step, html body.ph-holyweek .hw-dlab, html body.ph-holyweek .hw-daybar .tm-chip {
+    background: rgba(20, 10, 4, .32) !important; color: #fff !important; -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  html body.ph-holyweek .hw-dlab .hw-dd, html body.ph-holyweek .hw-daybar .tm-chip * { color: rgba(255, 255, 255, .85) !important; }
+  html body.ph-holyweek .content { position: relative; padding-top: 0 !important; }
+  html body.ph-holyweek .content > .inner { padding-top: 0 !important; }
+  html body.ph-holyweek .hw-daybar { position: absolute; z-index: 6; left: 14px; right: 14px; top: calc(env(safe-area-inset-top, 0px) + 72px); margin: 0; }
+  html body.ph-holyweek .mass-head { margin: 0 -18px 18px !important; padding: calc(env(safe-area-inset-top, 0px) + 150px) 24px 26px !important; min-height: 430px; box-sizing: border-box;
+    display: flex; flex-direction: column; justify-content: flex-end; border: 0 !important; border-radius: 0 0 28px 28px !important; color: #fff;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .45) 0%, rgba(18, 9, 4, 0) 26%, rgba(18, 9, 4, .12) 46%, rgba(18, 9, 4, .8) 80%, rgba(18, 9, 4, .94) 100%),
+      var(--art, none) center 25% / cover no-repeat, #3a2a20 !important; box-shadow: 0 14px 30px rgba(30, 15, 5, .18) !important; }
+  html body.ph-holyweek .mass-head::before { display: none; }
+  html body.ph-holyweek .mass-head::after { content: "Hebdomada Sancta"; order: -1; margin: 0 0 8px; font: 600 12px/1.2 var(--ui); letter-spacing: .09em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
+  html body.ph-holyweek .mass-head h1 { color: #fff; font-size: 36px; line-height: 1.05; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  html body.ph-holyweek .mass-head .en { color: rgba(255, 255, 255, .88) !important; font-size: 18px; }
+  html body.ph-holyweek .hws-promo { min-height: 0 !important; flex-direction: row !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important;
+    padding: 14px 16px !important; margin: 0 0 18px !important; background: var(--card) !important; color: var(--ink) !important; box-shadow: 0 6px 18px rgba(60, 40, 20, .08) !important; }
+  html body.ph-holyweek .hws-promo-k { color: var(--rubric) !important; text-shadow: none; }
+  html body.ph-holyweek .hws-promo-t b { color: var(--ink) !important; text-shadow: none !important; font-size: 19px !important; }
+  html body.ph-holyweek .hws-promo-go { margin: 0 !important; flex: none; background: #9c1b26 !important; color: #fff !important; }
+}
