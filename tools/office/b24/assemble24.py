@@ -126,6 +126,12 @@ class Day:
         self.n = {'eye': 0, 'machine': 0, 'missing': 0}
     def add(self, hour, la, pages=(), eye=False, cite=None, en=None, missing=False):
         la = la.translate(MACRON)          # the reader's long marks: the book prints only acute accents
+        capnote = False
+        if la.startswith('<h>Capitulum</h>'):
+            # p. 17 (pdf 95), after the chapter of Sunday Lauds: "R. Deo grátias. ¶ Sicque ad omnia Capitula respondetur
+            # semper. Deo grátias." (read on the page image, 16 Dec 2026): every chapter is answered, printed or not
+            la = re.sub(r'\s*R\. Deo grátias\.(\s*¶ Sicque ad omnia Capitula respondetur semper[:.,]? Deo grátias\.)?\s*$', '', la)
+            if 'Deo grátias' not in la: la += '\n<r>℟.</r> Deo grátias.'; capnote = True
         fixed = []
         for a, b in SLIPS:
             if a in la: la = la.replace(a, b); fixed.append('%s → %s' % (a.strip(), b.strip()))
@@ -137,6 +143,7 @@ class Day:
         li, ei = hid(self.date + hour + la), hid(self.date + hour + 'en' + en)
         self.b[li] = la; self.b[ei] = en
         c = cite or (S.cite(pages, machine=not eye) if pages else '')
+        if capnote: c += '; "℟. Deo grátias" by the rubric p. 17 (pdf 95): "Sicque ad omnia Capitula respondetur semper"'
         if fixed: c += ' (the reader\'s slip%s corrected: %s)' % ('s' if len(fixed) > 1 else '', '; '.join(fixed))
         if missing: c = (c + ' — ' if c else '') + PREP
         if c: self.k[li] = c
@@ -439,7 +446,7 @@ def build_feria_advent(date, e):
     cap_i = next(k for k, b in enumerate(adv) if b['t'].startswith('Capitulum'))
     cap = adv[cap_i]; capt = adv[cap_i + 1]
     day.add(H, '<h>Capitulum</h>\n<r>%s</r>\n%s' % (re.sub(r'^Capitulum\s*', '', cap['t']), capt['t']), [cap['pg'], capt['pg']])
-    day.question(H, 'Capitulum', 'The chapters of Lauds, Terce, Sext, None and Vespers are printed without "R. Deo grátias" (it is printed only at Compline, p. 50): is it answered after every chapter? Not added.', 'Brev. S.O.P. 1924, pp. 50, 69, 77, 87 (pdf 128, 147, 155, 165)', status='settled', ruling='Ruling 16 Dec 2026: "R. Deo grátias" after a chapter only where printed')
+    day.question(H, 'Capitulum', 'The chapters of Lauds, Terce, Sext, None and Vespers are printed without "R. Deo grátias" (it is printed only at Compline, p. 50): is it answered after every chapter? Not added.', 'Brev. S.O.P. 1924, pp. 50, 69, 77, 87 (pdf 128, 147, 155, 165)', status='settled', ruling='Ruling 16 Dec 2026, corrected the same day: "R. Deo grátias" after every chapter, by p. 17 (pdf 95): "R. Deo grátias. ¶ Sicque ad omnia Capitula respondetur semper. Deo grátias." (read on the page image)')
     hy = blocks_between(adv, r'^Hymnus$', r'^V\.')
     hl, hp = lines_of(hy[1:])
     day.add(H, '<h>Hymnus</h>\n' + '\n'.join(hl), hp)

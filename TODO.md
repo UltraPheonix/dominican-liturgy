@@ -116,6 +116,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       "Hæc dicit" is marked (p. 390, pdf 468); responsory repetitions shown as printed (cues); Ember prayer at Lauds only, the
       Sunday's at the other Hours (p. 235, pdf 313); Ember Lauds take the "six ferias" antiphons (p. 239, pdf 317); St Dominic of
       Silos (20 Dec) is Duplex (p. 1003, pdf 1077), Common of an Abbot -> Confessor Bishop p. 75* (pdf 1997, 1975).
+- [x] 16 Dec 2026, v479: "R. Deo grátias" after EVERY chapter, by p. 17 (pdf 95): "Sicque ad omnia Capitula respondetur semper.
+      Deo grátias." (read on the page image; found by the Christmas helper). This corrects the earlier ruling "only where printed";
+      12-17 .. 12-19 rebuilt. The rule is in Day.add (assemble24.py), so every later day takes it.
 - [ ] Our Lady's Memoria at Lauds, 2026-12-19 (and every Saturday): Brev. 1924 pp. 132*-133* missing from the scan (pdf
       2030-2031 repeat pp. 130*-131*). Find another scan of those two pages.
 - [ ] Lectio de Regula at Prime "in præparatione" on 12-17 .. 12-19: settle from pp. 20-21 and p. 395 (pdf 98-99, 473).
