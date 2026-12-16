@@ -158,12 +158,44 @@ def ber(t):
     whole = a + ' ' + b[0].lower() + b[1:] if not re.match(r'^(Dóminus|Deus|Christus|Jesus)', b) else a + ' ' + b
     return 'R. %s, * Allelúia, allelúia. %s. V. %s. Allelúia. Glória. %s.' % (whole.rstrip(','), cue, v, cue)
 
+# Prime's R. on a Totum Duplex outside Septuagesima - Easter: "Responsoria Horarum semper dicuntur cum duplici Alleluia, præterquam a
+# Septuagesima usque ad Pascha" (§ XX.1, p. [27], pdf 47; § XIX.2 likewise). Prime's R. Jesu Christe is one of the "Responsoria
+# Horarum": p. 267 (pdf 345) "quotidie dicuntur Responsoria Horarum cum Allelúia ... secundum quod suo loco notatur", and in its
+# place, p. 343 (pdf 421), Prime's R. is printed with the double Allelúia; p. 294 (pdf 372), the exception at the Innocents, names
+# it: "Responsoria ad Primam, Tertiam, Sextam et Nonam dicantur absque Allelúia"; p. 214 (pdf 292) counts it among the "RR.
+# Horarum" (all read on the page images 16 Dec 2026). The form as printed p. 343, with the verse of the day.
+PRIME_TD_NOTE = ('with the double Allelúia: § XX.1 (p. [27], pdf 47): "Responsoria Horarum semper dicuntur cum duplici Alleluia, præterquam a '
+                 'Septuagesima usque ad Pascha"; Prime\'s R. is one of them (p. 267, pdf 345: "quotidie dicuntur Responsoria Horarum cum '
+                 'Allelúia ... secundum quod suo loco notatur", and p. 343, pdf 421, prints Prime\'s R. so; p. 294, pdf 372: "Responsoria ad '
+                 'Primam, Tertiam, Sextam et Nonam dicantur absque Allelúia" at the Innocents); set out as printed p. 343 (pdf 421), read on the '
+                 'page image, with the verse of the day')
+def prime_resp_question(day):
+    """the ruling on Prime's R. on a Totum Duplex day in Advent, recorded in questions.json (f1b, 16 Dec 2026, from F1's reading)"""
+    day.question('Prima', 'Responsorium breve', "Prime's short responsory on a Totum Duplex day in Advent: with the double Allelúia, as the "
+                 "other Hours (\"Responsoria Horarum\"), or without?", 'Brev. S.O.P. 1924, p. [27] (pdf 47); p. 267 (pdf 345); p. 343 (pdf 421); '
+                 'p. 294 (pdf 372); p. 214 (pdf 292)', status='settled',
+                 ruling='From the book, read on the page images 16 Dec 2026 (F1): Prime\'s R. is one of the "Responsoria Horarum" and takes the '
+                        'double Allelúia. § XX.1 (p. [27], pdf 47): "Responsoria Horarum semper dicuntur cum duplici Alleluia, præterquam a '
+                        'Septuagesima usque ad Pascha"; p. 267 (pdf 345): "quotidie dicuntur Responsoria Horarum cum Allelúia ... secundum quod '
+                        'suo loco notatur"; p. 343 (pdf 421) prints Prime\'s R. "Jesu Christe, Fili Dei vivi, miserére nobis, * Allelúia, '
+                        'allelúia. Jesu Christe. V. Qui natus es de Vírgine María. Allelúia. Glória. Jesu Christe."; p. 294 (pdf 372) names '
+                        'Prime in the Innocents\' exception: "Responsoria ad Primam, Tertiam, Sextam et Nonam dicantur absque Allelúia"; '
+                        'p. 214 (pdf 292): "Versus Qui ventúrus es in mundum, dicatur ad Primam per totum Adventum, etiam in festis Sanctorum, '
+                        'nisi aliter notetur".')
+def prime_resp_td(verse):
+    bl = S.blocks(421, 421)
+    i = next(k for k, b in enumerate(bl) if b['t'].startswith('R. Jesu Christe, Fili Dei vivi'))
+    t = bl[i]['t'] + ' ' + bl[i + 1]['t']
+    if t != 'R. Jesu Christe, Fili Dei vivi, miserére nobis, * Allelúia, allelúia. Jesu Christe. V. Qui natus es de Vírgine María. Allelúia. Glória. Jesu Christe.':
+        raise SystemExit('Prime R. p. 343: ' + t)
+    if not re.match(r'^Qui [^.]+\.$', verse): raise SystemExit('Prime R.: verse %r' % verse)
+    return t.replace('Qui natus es de Vírgine María.', verse), [421]
+
 def resp_br(day, H, t, pages, how, note=''):
     add(day, H, '<h>Responsorium breve</h>\n' + '\n'.join(vr(t)), pages, how, note)
 
 # the benedictions of the three Nocturns, p. [56] (pdf 76), read on the page image (16 Dec 2026; the page sets some words without
-# accents: the accents as the site writes
-# them throughout (the lead's ruling 16 Dec 2026, as assemble24.BENED)
+# accents: the accents as the site writes them throughout (the lead's ruling 16 Dec 2026), as assemble24.BENED)
 BEN9 = [['Benedictióne perpétua benedícat nos Pater ætérnus.', 'Unigénitus Dei Fílius nos benedícere et adjuváre dignétur.', 'Spíritus sancti grátia illumináre dignétur sensus et corda nostra.'],
         ['Deus Pater omnípotens sit nobis propítius et clemens.', 'Ad gáudia Paradísi perdúcat nos misericórdia Christi.', 'Ignem sui amóris accéndat Deus in córdibus nostris.'],
         [A.BENED['hom'], A.BENED[1], A.BENED[2]]]
@@ -640,8 +672,12 @@ def build_thomas(date, e):
                                           'p. 1008 (pdf 1082): "%s"; p. 240 (pdf 318) likewise' % P.t(53))])
     # ---------------- Prime, Hours
     rbA = first(S.blocks(292, 292), r'^R\. Jesu Christe')
-    prime(day, 'Prima', ants[0], ap_[0], 'eye', FESTAL_PRIME, FEST, e['preces']['prima'], rbA['t'], [rbA['pg']], 'machine',
-          note='p. 214 (pdf 292): "Versus Qui ventúrus es in mundum, dicatur ad Primam per totum Adventum, etiam in festis Sanctorum"')
+    if e['cls'] not in ('TD', 'TD1', 'TD2'): raise SystemExit('%s: St Thomas is not a Totum Duplex in the engine' % date)
+    vt = re.search(r'V\. (Qui ventúrus es in mundum\.)', rbA['t']).group(1)
+    rt, rp = prime_resp_td(vt)
+    prime_resp_question(day)
+    prime(day, 'Prima', ants[0], ap_[0], 'eye', FESTAL_PRIME, FEST, e['preces']['prima'], rt, rp + [rbA['pg']], 'eye',
+          note=PRIME_TD_NOTE + '; the verse: p. 214 (pdf 292): "Versus Qui ventúrus es in mundum, dicatur ad Primam per totum Adventum, etiam in festis Sanctorum"')
     A.pretiosa(day, 'Prima', lectio_evangelium_extra)
     ora, orp = P.j([52])
     HR = {'tert': ((C.t(262).replace('Capitulum ', ''), C.t(263)), C.p(262, 263, 281), 282, 284),
@@ -718,9 +754,12 @@ def build_patroc(date, e):
                 ant_text(bt), bp, 'machine', ot, op, 'machine',
                 [lambda: mem_adventu_laud(day, 'Laudes', ant_text(fb['t']), [fb['pg']], 'machine', 'the Benedictus antiphon of the feria, Feria III infra Hebd. IV Adventus')])
     # ---------------- Prime, Hours
-    prime(day, 'Prima', ants[0], ap_[0], 'machine', FESTAL_PRIME, FEST, e['preces']['prima'], 'R. Jesu Christe Fili Dei vivi * Miserére nobis. Jesu Christe. V. Qui natus es de Vírgine María. Miserére nobis. Glória. Jesu Christe.',
-          [first(psec24.sections()[('dom', 'prim')], r'^R\. Jesu Christe')['pg']] + B.p(240), 'machine', hymn_bvm=True,
-          note='with "V. Qui natus es de Vírgine María" (In Festis B. Mariæ V., AD PRIMAM, p. 11*, pdf 1911: "R. Jesu Christe. V. Qui natus es de Vírgine María"; p. 214, pdf 292: "Versus Qui ventúrus es in mundum, dicatur ad Primam per totum Adventum, etiam in festis Sanctorum, nisi aliter notetur")')
+    if e['cls'] not in ('TD', 'TD1', 'TD2'): raise SystemExit('%s: the Patronage is not a Totum Duplex in the engine' % date)
+    rt, rp = prime_resp_td('Qui natus es de Vírgine María.')
+    prime_resp_question(day)
+    prime(day, 'Prima', ants[0], ap_[0], 'machine', FESTAL_PRIME, FEST, e['preces']['prima'], rt,
+          rp + [first(psec24.sections()[('dom', 'prim')], r'^R\. Jesu Christe')['pg']] + B.p(240), 'eye', hymn_bvm=True,
+          note=PRIME_TD_NOTE + '; the verse "Qui natus es de Vírgine María" (In Festis B. Mariæ V., AD PRIMAM, p. 11*, pdf 1911: "R. Jesu Christe. V. Qui natus es de Vírgine María"; p. 214, pdf 292: "Versus Qui ventúrus es in mundum, dicatur ad Primam per totum Adventum, etiam in festis Sanctorum, nisi aliter notetur")')
     A.pretiosa(day, 'Prima', lectio_evangelium_extra)
     ora, orp = P.j([5, 6])
     NONE_R = ('R. Speciósa facta es, et suávis, * Allelúia, allelúia. Speciósa. V. In delíciis tuis sancta Dei Génitrix. Allelúia. Glória. Speciósa.', [1912], 'eye')
@@ -869,7 +908,7 @@ def build_vigil(date, e):
         num = LN[k]
         bt = BEN9[2][k]
         day.add(H, '<h>Benedictio</h>\n' + ('Jube domne benedícere.\n' if k else '') + bt + '\n<r>℟.</r> Amen.', [76], eye=True,
-                cite=BEN9_CITE % 'III' + ('; "Si fuerit Homilia"' if k == 0 else '') + (JUBE if k else '') + '; ruling 16 Dec 2026: in every Office of three lessons the benedictions of the III Nocturn')
+                cite=BEN9_CITE % 'III' + ('; "Si fuerit Homilia"' if k == 0 else '') + (JUBE if k else '') + '; the lessons are the Gospel and its Homily: ' + A.BEN3_HOM)
         hl_, tl, lp = LS[num]
         notes = ['"(vel %s si Dominica fuerit)" left out: today is not a Sunday' % LN[k + 6]] if k == 0 else ['"(vel %s)" left out: today is not a Sunday' % LN[k + 6]]
         tl = lesson_end(list(tl), notes)

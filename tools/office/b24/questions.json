@@ -4,9 +4,9 @@
   "hour": "Matutinum",
   "slot": "Benedictiones",
   "question": "Q9: which Benedictions are given before the three lessons of a ferial Office?",
-  "page": "Rubricæ generales pp. [23], [56] (pdf 76)",
+  "page": "Brev. S.O.P. 1924, p. 390 (pdf 468); p. [56] (pdf 76)",
   "status": "settled",
-  "ruling": "Ruling 16 Dec 2026 (Joseph: \"whatever the rubrics say\"), from the book: in every Office of three lessons the benedictions of the III Nocturn. § XII n. 7 (p. [23]): the three-lesson Offices say the nine psalms and only the third versicle, i.e. the lessons stand in the III Nocturn; p. [56] (pdf 76), for the three-lesson Saturday Office of Our Lady: \"In Sabbato, quando de ea fit Officium, dicantur tres ultimæ Benedictiones\". III Nocturn set (p. [56]): j \"Ille nos benedicat, qui sine fine vivit et regnat\" (no Homily) or \"Evangélica léctio sit nobis salus et protéctio\" (Homily); ij \"Divínum auxílium máneat semper nobíscum\"; iij \"Ad societátem cívium supernórum perdúcat nos Rex Angelórum\"."
+  "ruling": "From the book, p. 390 (pdf 468), read on the page image: \"Quando autem dicuntur tantum tres Lectiones tunc etiam dicendæ sunt tantum tres Benedictiones juxta ordinem Nocturnorum. Tres namque primæ dicentur Feria ij et Feria v, tres secundæ Feria iij et Feria vj, ultimæ vero tres Feria iv et Sabbato, quando in eo de Beata Maria Virgine non fit Officium.\" and \"Quotiescumque autem in aliqua Feria aut in Officio trium Lectionum legitur Homilia, vel pars ejus, toties dicendæ sunt Benedictiones tertii Nocturni, scilicet Evangélica léctio, cum duabus sequentibus\". The earlier ruling (16 Dec 2026: \"in every Office of three lessons the benedictions of the III Nocturn\") was wrong and is withdrawn."
  },
  {
   "date": "2026-12-17",
@@ -45,13 +45,22 @@
   "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
  },
  {
+  "date": "2026-12-17",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
   "date": "2026-12-18",
   "hour": "Matutinum",
   "slot": "Benedictiones",
   "question": "Q9: which Benedictions are given before the three lessons of a ferial Office?",
-  "page": "Rubricæ generales pp. [23], [56] (pdf 76)",
+  "page": "Brev. S.O.P. 1924, p. 390 (pdf 468); p. [56] (pdf 76)",
   "status": "settled",
-  "ruling": "Ruling 16 Dec 2026 (Joseph: \"whatever the rubrics say\"), from the book: in every Office of three lessons the benedictions of the III Nocturn. § XII n. 7 (p. [23]): the three-lesson Offices say the nine psalms and only the third versicle, i.e. the lessons stand in the III Nocturn; p. [56] (pdf 76), for the three-lesson Saturday Office of Our Lady: \"In Sabbato, quando de ea fit Officium, dicantur tres ultimæ Benedictiones\". III Nocturn set (p. [56]): j \"Ille nos benedicat, qui sine fine vivit et regnat\" (no Homily) or \"Evangélica léctio sit nobis salus et protéctio\" (Homily); ij \"Divínum auxílium máneat semper nobíscum\"; iij \"Ad societátem cívium supernórum perdúcat nos Rex Angelórum\"."
+  "ruling": "From the book, p. 390 (pdf 468), read on the page image: \"Quando autem dicuntur tantum tres Lectiones tunc etiam dicendæ sunt tantum tres Benedictiones juxta ordinem Nocturnorum. Tres namque primæ dicentur Feria ij et Feria v, tres secundæ Feria iij et Feria vj, ultimæ vero tres Feria iv et Sabbato, quando in eo de Beata Maria Virgine non fit Officium.\" and \"Quotiescumque autem in aliqua Feria aut in Officio trium Lectionum legitur Homilia, vel pars ejus, toties dicendæ sunt Benedictiones tertii Nocturni, scilicet Evangélica léctio, cum duabus sequentibus\". The earlier ruling (16 Dec 2026: \"in every Office of three lessons the benedictions of the III Nocturn\") was wrong and is withdrawn."
  },
  {
   "date": "2026-12-18",
@@ -99,13 +108,22 @@
   "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
  },
  {
+  "date": "2026-12-18",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
   "date": "2026-12-19",
   "hour": "Matutinum",
   "slot": "Benedictiones",
   "question": "Q9: which Benedictions are given before the three lessons of a ferial Office?",
-  "page": "Rubricæ generales pp. [23], [56] (pdf 76)",
+  "page": "Brev. S.O.P. 1924, p. 390 (pdf 468); p. [56] (pdf 76)",
   "status": "settled",
-  "ruling": "Ruling 16 Dec 2026 (Joseph: \"whatever the rubrics say\"), from the book: in every Office of three lessons the benedictions of the III Nocturn. § XII n. 7 (p. [23]): the three-lesson Offices say the nine psalms and only the third versicle, i.e. the lessons stand in the III Nocturn; p. [56] (pdf 76), for the three-lesson Saturday Office of Our Lady: \"In Sabbato, quando de ea fit Officium, dicantur tres ultimæ Benedictiones\". III Nocturn set (p. [56]): j \"Ille nos benedicat, qui sine fine vivit et regnat\" (no Homily) or \"Evangélica léctio sit nobis salus et protéctio\" (Homily); ij \"Divínum auxílium máneat semper nobíscum\"; iij \"Ad societátem cívium supernórum perdúcat nos Rex Angelórum\"."
+  "ruling": "From the book, p. 390 (pdf 468), read on the page image: \"Quando autem dicuntur tantum tres Lectiones tunc etiam dicendæ sunt tantum tres Benedictiones juxta ordinem Nocturnorum. Tres namque primæ dicentur Feria ij et Feria v, tres secundæ Feria iij et Feria vj, ultimæ vero tres Feria iv et Sabbato, quando in eo de Beata Maria Virgine non fit Officium.\" and \"Quotiescumque autem in aliqua Feria aut in Officio trium Lectionum legitur Homilia, vel pars ejus, toties dicendæ sunt Benedictiones tertii Nocturni, scilicet Evangélica léctio, cum duabus sequentibus\". The earlier ruling (16 Dec 2026: \"in every Office of three lessons the benedictions of the III Nocturn\") was wrong and is withdrawn."
  },
  {
   "date": "2026-12-19",
@@ -169,6 +187,15 @@
   "page": "Brev. S.O.P. 1924, pp. 75*, 1003 (pdf 1975, 1077)"
  },
  {
+  "date": "2026-12-19",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
   "date": "2026-12-20",
   "hour": "Prima",
   "slot": "Lectio de Evangelio",
@@ -178,6 +205,24 @@
   "ruling": "The lead, 16 Dec 2026: the site is for private recitation; the p. 21 provision is used, cited"
  },
  {
+  "date": "2026-12-20",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
+  "date": "2026-12-21",
+  "hour": "Prima",
+  "slot": "Responsorium breve",
+  "question": "Prime's short responsory on a Totum Duplex day in Advent: with the double Allelúia, as the other Hours (\"Responsoria Horarum\"), or without?",
+  "page": "Brev. S.O.P. 1924, p. [27] (pdf 47); p. 267 (pdf 345); p. 343 (pdf 421); p. 294 (pdf 372); p. 214 (pdf 292)",
+  "status": "settled",
+  "ruling": "From the book, read on the page images 16 Dec 2026 (F1): Prime's R. is one of the \"Responsoria Horarum\" and takes the double Allelúia. § XX.1 (p. [27], pdf 47): \"Responsoria Horarum semper dicuntur cum duplici Alleluia, præterquam a Septuagesima usque ad Pascha\"; p. 267 (pdf 345): \"quotidie dicuntur Responsoria Horarum cum Allelúia ... secundum quod suo loco notatur\"; p. 343 (pdf 421) prints Prime's R. \"Jesu Christe, Fili Dei vivi, miserére nobis, * Allelúia, allelúia. Jesu Christe. V. Qui natus es de Vírgine María. Allelúia. Glória. Jesu Christe.\"; p. 294 (pdf 372) names Prime in the Innocents' exception: \"Responsoria ad Primam, Tertiam, Sextam et Nonam dicantur absque Allelúia\"; p. 214 (pdf 292): \"Versus Qui ventúrus es in mundum, dicatur ad Primam per totum Adventum, etiam in festis Sanctorum, nisi aliter notetur\"."
+ },
+ {
   "date": "2026-12-21",
   "hour": "Prima",
   "slot": "Lectio de Evangelio",
@@ -185,6 +230,24 @@
   "page": "Brev. S.O.P. 1924, pp. 21, 395 (pdf 99, 473)",
   "status": "settled",
   "ruling": "The lead, 16 Dec 2026: the site is for private recitation; the p. 21 provision is used, cited"
+ },
+ {
+  "date": "2026-12-21",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
+  "date": "2026-12-22",
+  "hour": "Prima",
+  "slot": "Responsorium breve",
+  "question": "Prime's short responsory on a Totum Duplex day in Advent: with the double Allelúia, as the other Hours (\"Responsoria Horarum\"), or without?",
+  "page": "Brev. S.O.P. 1924, p. [27] (pdf 47); p. 267 (pdf 345); p. 343 (pdf 421); p. 294 (pdf 372); p. 214 (pdf 292)",
+  "status": "settled",
+  "ruling": "From the book, read on the page images 16 Dec 2026 (F1): Prime's R. is one of the \"Responsoria Horarum\" and takes the double Allelúia. § XX.1 (p. [27], pdf 47): \"Responsoria Horarum semper dicuntur cum duplici Alleluia, præterquam a Septuagesima usque ad Pascha\"; p. 267 (pdf 345): \"quotidie dicuntur Responsoria Horarum cum Allelúia ... secundum quod suo loco notatur\"; p. 343 (pdf 421) prints Prime's R. \"Jesu Christe, Fili Dei vivi, miserére nobis, * Allelúia, allelúia. Jesu Christe. V. Qui natus es de Vírgine María. Allelúia. Glória. Jesu Christe.\"; p. 294 (pdf 372) names Prime in the Innocents' exception: \"Responsoria ad Primam, Tertiam, Sextam et Nonam dicantur absque Allelúia\"; p. 214 (pdf 292): \"Versus Qui ventúrus es in mundum, dicatur ad Primam per totum Adventum, etiam in festis Sanctorum, nisi aliter notetur\"."
  },
  {
   "date": "2026-12-22",
@@ -203,6 +266,15 @@
   "page": "Brev. S.O.P. 1924, pp. 21, 395 (pdf 99, 473)",
   "status": "settled",
   "ruling": "The lead, 16 Dec 2026: the site is for private recitation; the p. 21 provision is used, cited"
+ },
+ {
+  "date": "2026-12-23",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
  },
  {
   "date": "2026-12-24v",
@@ -538,6 +610,177 @@
   "ruling": "From the book: with the double Allelúia in the form printed p. 54 (pdf 132). p. 267 (pdf 345), at Christmas: \"Ab hac die usque in crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia, excepto festo sanctorum Innocentium, secundum quod suo loco notatur\"; p. 359 (pdf 437): \"Et sic deinceps usque in crastinum Octavæ diei Epiphaniæ exclusive dicantur quotidie Responsoria Horarum cum duplici Allelúia, etiam in festis Sanctorum\"; Rubr. gen. § XXVI n. 2 (p. [30]): \"Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia\"; p. 296 (pdf 374): \"R. In manus tuas dicatur cum duplici Allelúia, etiamsi Dominica non fuerit\" (the Innocents' \"absque Allelúia\", p. 294, names only Prime, Terce, Sext and None). 24 Dec. evening (lead's ruling 16 Dec 2026): the Compline after the I Vespers is of the feast; p. 253 (pdf 331) prints nothing on the R., so the feast's form."
  },
  {
+  "date": "2027-01-04",
+  "hour": "Matutinum",
+  "slot": "Lectiones",
+  "question": "How does every lesson of Matins end?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 390 (pdf 99, 468)",
+  "status": "settled",
+  "ruling": "Ruling (lead, v480), from the book: p. 390 (pdf 468): \"Per hanc clausulam Tu autem, terminantur semper Lectiones, nisi in triduo ante Pascha, in die Animarum, et in Officio Defunctorum, et nisi ubi loco Tu autem, erit signatum ut dicatur: Hæc dicit Dóminus Deus, etc.\"; the clausula as printed in full p. 21 (pdf 99): \"Tu autem Dómine miserére nostri. R. Deo grátias.\". Every lesson ends \"Tu autem Dómine miserére nostri. R. Deo grátias.\" unless \"Hæc dicit...\" is marked; a printed \"Tu autem.\" / \"Tu autem Dómine.\" is the book's abbreviation, written out as on p. 21."
+ },
+ {
+  "date": "2027-01-04",
+  "hour": "Prima",
+  "slot": "Preces",
+  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
+  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)",
+  "status": "settled",
+  "ruling": "Ruling 16 Dec 2026: the Prime preces \"Deinde Confíteor et Misereátur, ut supra\" shown as printed"
+ },
+ {
+  "date": "2027-01-04",
+  "hour": "Completorium",
+  "slot": "Responsorium breve",
+  "question": "Compline, 24 Dec. evening - 13 Jan.: R. In manus tuas with Allelúia, and in what form?",
+  "page": "Brev. S.O.P. 1924, pp. 54, 253, 267, 296 (pdf 132, 331, 345, 374)",
+  "status": "settled",
+  "ruling": "From the book: with the double Allelúia in the form printed p. 54 (pdf 132). p. 267 (pdf 345), at Christmas: \"Ab hac die usque in crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia, excepto festo sanctorum Innocentium, secundum quod suo loco notatur\"; p. 359 (pdf 437): \"Et sic deinceps usque in crastinum Octavæ diei Epiphaniæ exclusive dicantur quotidie Responsoria Horarum cum duplici Allelúia, etiam in festis Sanctorum\"; Rubr. gen. § XXVI n. 2 (p. [30]): \"Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia\"; p. 296 (pdf 374): \"R. In manus tuas dicatur cum duplici Allelúia, etiamsi Dominica non fuerit\" (the Innocents' \"absque Allelúia\", p. 294, names only Prime, Terce, Sext and None). 24 Dec. evening (lead's ruling 16 Dec 2026): the Compline after the I Vespers is of the feast; p. 253 (pdf 331) prints nothing on the R., so the feast's form."
+ },
+ {
+  "date": "2027-01-05",
+  "hour": "Matutinum",
+  "slot": "Lectiones",
+  "question": "How does every lesson of Matins end?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 390 (pdf 99, 468)",
+  "status": "settled",
+  "ruling": "Ruling (lead, v480), from the book: p. 390 (pdf 468): \"Per hanc clausulam Tu autem, terminantur semper Lectiones, nisi in triduo ante Pascha, in die Animarum, et in Officio Defunctorum, et nisi ubi loco Tu autem, erit signatum ut dicatur: Hæc dicit Dóminus Deus, etc.\"; the clausula as printed in full p. 21 (pdf 99): \"Tu autem Dómine miserére nostri. R. Deo grátias.\". Every lesson ends \"Tu autem Dómine miserére nostri. R. Deo grátias.\" unless \"Hæc dicit...\" is marked; a printed \"Tu autem.\" / \"Tu autem Dómine.\" is the book's abbreviation, written out as on p. 21."
+ },
+ {
+  "date": "2027-01-05",
+  "hour": "Prima",
+  "slot": "Lectio ad Pretiosa",
+  "question": "Which reading at Pretiosa on the days of Christmastide?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 395 (pdf 99, 473)",
+  "status": "settled",
+  "ruling": "From the book: p. 395 (pdf 473): \"De Evangelio occurrente legendum est omnibus diebus Dominicis, et festis Simplicibus et supra, ... et quotidie infra Octavas Solemnes, et Solemnissimas. ... Ceteris vero diebus legendum est de Regula\". Where the Breviary prints the Gospel (25 and 30 Dec., the Sunday, the octave day of the Epiphany) it is read; elsewhere the Gospel of the feast is not in the Breviary, and p. 21 (pdf 99) gives the reading for one outside choir: \"Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu non habuerint, dicant: Secúndum Joánnem. Cap 1 In princípio erat Verbum...\"; a day of the Rule (4 Jan., p. 343: \"Legendum est de Regula\") takes \"De Constitutionibus extra Chorum aut Capitulum: Lectio Quóniam ex præcépto Régulæ...\" (p. 21) with the benediction \"Reguláribus disciplínis...\""
+ },
+ {
+  "date": "2027-01-05",
+  "hour": "Completorium",
+  "slot": "Responsorium breve",
+  "question": "Compline, 24 Dec. evening - 13 Jan.: R. In manus tuas with Allelúia, and in what form?",
+  "page": "Brev. S.O.P. 1924, pp. 54, 253, 267, 296 (pdf 132, 331, 345, 374)",
+  "status": "settled",
+  "ruling": "From the book: with the double Allelúia in the form printed p. 54 (pdf 132). p. 267 (pdf 345), at Christmas: \"Ab hac die usque in crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia, excepto festo sanctorum Innocentium, secundum quod suo loco notatur\"; p. 359 (pdf 437): \"Et sic deinceps usque in crastinum Octavæ diei Epiphaniæ exclusive dicantur quotidie Responsoria Horarum cum duplici Allelúia, etiam in festis Sanctorum\"; Rubr. gen. § XXVI n. 2 (p. [30]): \"Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia\"; p. 296 (pdf 374): \"R. In manus tuas dicatur cum duplici Allelúia, etiamsi Dominica non fuerit\" (the Innocents' \"absque Allelúia\", p. 294, names only Prime, Terce, Sext and None). 24 Dec. evening (lead's ruling 16 Dec 2026): the Compline after the I Vespers is of the feast; p. 253 (pdf 331) prints nothing on the R., so the feast's form."
+ },
+ {
+  "date": "2027-01-09",
+  "hour": "Matutinum",
+  "slot": "Lectiones",
+  "question": "How does every lesson of Matins end?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 390 (pdf 99, 468)",
+  "status": "settled",
+  "ruling": "Ruling (lead, v480), from the book: p. 390 (pdf 468): \"Per hanc clausulam Tu autem, terminantur semper Lectiones, nisi in triduo ante Pascha, in die Animarum, et in Officio Defunctorum, et nisi ubi loco Tu autem, erit signatum ut dicatur: Hæc dicit Dóminus Deus, etc.\"; the clausula as printed in full p. 21 (pdf 99): \"Tu autem Dómine miserére nostri. R. Deo grátias.\". Every lesson ends \"Tu autem Dómine miserére nostri. R. Deo grátias.\" unless \"Hæc dicit...\" is marked; a printed \"Tu autem.\" / \"Tu autem Dómine.\" is the book's abbreviation, written out as on p. 21."
+ },
+ {
+  "date": "2027-01-09",
+  "hour": "Laudes",
+  "slot": "Versiculus",
+  "question": "Within the octave of the Epiphany the Lauds page (p. 362, pdf 440) prints no versicle after the hymn.",
+  "page": "Brev. S.O.P. 1924, pp. 358, 362 (pdf 436, 440); Rubr. gen. § XII n. 7 (p. [23])",
+  "status": "settled",
+  "ruling": "From the book: § XII n. 7 (p. [23]) requires \"Capitulum, Hymnus, Versiculus et Antiphona ad Benedictus\" within octaves; the versicle of the feast's Lauds (p. 358) is said. Lead to confirm."
+ },
+ {
+  "date": "2027-01-09",
+  "hour": "Completorium",
+  "slot": "Responsorium breve",
+  "question": "Compline, 24 Dec. evening - 13 Jan.: R. In manus tuas with Allelúia, and in what form?",
+  "page": "Brev. S.O.P. 1924, pp. 54, 253, 267, 296 (pdf 132, 331, 345, 374)",
+  "status": "settled",
+  "ruling": "From the book: with the double Allelúia in the form printed p. 54 (pdf 132). p. 267 (pdf 345), at Christmas: \"Ab hac die usque in crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia, excepto festo sanctorum Innocentium, secundum quod suo loco notatur\"; p. 359 (pdf 437): \"Et sic deinceps usque in crastinum Octavæ diei Epiphaniæ exclusive dicantur quotidie Responsoria Horarum cum duplici Allelúia, etiam in festis Sanctorum\"; Rubr. gen. § XXVI n. 2 (p. [30]): \"Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia\"; p. 296 (pdf 374): \"R. In manus tuas dicatur cum duplici Allelúia, etiamsi Dominica non fuerit\" (the Innocents' \"absque Allelúia\", p. 294, names only Prime, Terce, Sext and None). 24 Dec. evening (lead's ruling 16 Dec 2026): the Compline after the I Vespers is of the feast; p. 253 (pdf 331) prints nothing on the R., so the feast's form."
+ },
+ {
+  "date": "2027-01-10",
+  "hour": "Matutinum",
+  "slot": "Lectiones",
+  "question": "How does every lesson of Matins end?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 390 (pdf 99, 468)",
+  "status": "settled",
+  "ruling": "Ruling (lead, v480), from the book: p. 390 (pdf 468): \"Per hanc clausulam Tu autem, terminantur semper Lectiones, nisi in triduo ante Pascha, in die Animarum, et in Officio Defunctorum, et nisi ubi loco Tu autem, erit signatum ut dicatur: Hæc dicit Dóminus Deus, etc.\"; the clausula as printed in full p. 21 (pdf 99): \"Tu autem Dómine miserére nostri. R. Deo grátias.\". Every lesson ends \"Tu autem Dómine miserére nostri. R. Deo grátias.\" unless \"Hæc dicit...\" is marked; a printed \"Tu autem.\" / \"Tu autem Dómine.\" is the book's abbreviation, written out as on p. 21."
+ },
+ {
+  "date": "2027-01-10",
+  "hour": "Prima",
+  "slot": "Lectio ad Pretiosa",
+  "question": "Which reading at Pretiosa on the days of Christmastide?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 395 (pdf 99, 473)",
+  "status": "settled",
+  "ruling": "From the book: p. 395 (pdf 473): \"De Evangelio occurrente legendum est omnibus diebus Dominicis, et festis Simplicibus et supra, ... et quotidie infra Octavas Solemnes, et Solemnissimas. ... Ceteris vero diebus legendum est de Regula\". Where the Breviary prints the Gospel (25 and 30 Dec., the Sunday, the octave day of the Epiphany) it is read; elsewhere the Gospel of the feast is not in the Breviary, and p. 21 (pdf 99) gives the reading for one outside choir: \"Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu non habuerint, dicant: Secúndum Joánnem. Cap 1 In princípio erat Verbum...\"; a day of the Rule (4 Jan., p. 343: \"Legendum est de Regula\") takes \"De Constitutionibus extra Chorum aut Capitulum: Lectio Quóniam ex præcépto Régulæ...\" (p. 21) with the benediction \"Reguláribus disciplínis...\""
+ },
+ {
+  "date": "2027-01-10",
+  "hour": "Completorium",
+  "slot": "Responsorium breve",
+  "question": "Compline, 24 Dec. evening - 13 Jan.: R. In manus tuas with Allelúia, and in what form?",
+  "page": "Brev. S.O.P. 1924, pp. 54, 253, 267, 296 (pdf 132, 331, 345, 374)",
+  "status": "settled",
+  "ruling": "From the book: with the double Allelúia in the form printed p. 54 (pdf 132). p. 267 (pdf 345), at Christmas: \"Ab hac die usque in crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia, excepto festo sanctorum Innocentium, secundum quod suo loco notatur\"; p. 359 (pdf 437): \"Et sic deinceps usque in crastinum Octavæ diei Epiphaniæ exclusive dicantur quotidie Responsoria Horarum cum duplici Allelúia, etiam in festis Sanctorum\"; Rubr. gen. § XXVI n. 2 (p. [30]): \"Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia\"; p. 296 (pdf 374): \"R. In manus tuas dicatur cum duplici Allelúia, etiamsi Dominica non fuerit\" (the Innocents' \"absque Allelúia\", p. 294, names only Prime, Terce, Sext and None). 24 Dec. evening (lead's ruling 16 Dec 2026): the Compline after the I Vespers is of the feast; p. 253 (pdf 331) prints nothing on the R., so the feast's form."
+ },
+ {
+  "date": "2027-01-12",
+  "hour": "Matutinum",
+  "slot": "Lectiones",
+  "question": "How does every lesson of Matins end?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 390 (pdf 99, 468)",
+  "status": "settled",
+  "ruling": "Ruling (lead, v480), from the book: p. 390 (pdf 468): \"Per hanc clausulam Tu autem, terminantur semper Lectiones, nisi in triduo ante Pascha, in die Animarum, et in Officio Defunctorum, et nisi ubi loco Tu autem, erit signatum ut dicatur: Hæc dicit Dóminus Deus, etc.\"; the clausula as printed in full p. 21 (pdf 99): \"Tu autem Dómine miserére nostri. R. Deo grátias.\". Every lesson ends \"Tu autem Dómine miserére nostri. R. Deo grátias.\" unless \"Hæc dicit...\" is marked; a printed \"Tu autem.\" / \"Tu autem Dómine.\" is the book's abbreviation, written out as on p. 21."
+ },
+ {
+  "date": "2027-01-12",
+  "hour": "Laudes",
+  "slot": "Versiculus",
+  "question": "Within the octave of the Epiphany the Lauds page (p. 362, pdf 440) prints no versicle after the hymn.",
+  "page": "Brev. S.O.P. 1924, pp. 358, 362 (pdf 436, 440); Rubr. gen. § XII n. 7 (p. [23])",
+  "status": "settled",
+  "ruling": "From the book: § XII n. 7 (p. [23]) requires \"Capitulum, Hymnus, Versiculus et Antiphona ad Benedictus\" within octaves; the versicle of the feast's Lauds (p. 358) is said. Lead to confirm."
+ },
+ {
+  "date": "2027-01-12",
+  "hour": "Completorium",
+  "slot": "Responsorium breve",
+  "question": "Compline, 24 Dec. evening - 13 Jan.: R. In manus tuas with Allelúia, and in what form?",
+  "page": "Brev. S.O.P. 1924, pp. 54, 253, 267, 296 (pdf 132, 331, 345, 374)",
+  "status": "settled",
+  "ruling": "From the book: with the double Allelúia in the form printed p. 54 (pdf 132). p. 267 (pdf 345), at Christmas: \"Ab hac die usque in crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia, excepto festo sanctorum Innocentium, secundum quod suo loco notatur\"; p. 359 (pdf 437): \"Et sic deinceps usque in crastinum Octavæ diei Epiphaniæ exclusive dicantur quotidie Responsoria Horarum cum duplici Allelúia, etiam in festis Sanctorum\"; Rubr. gen. § XXVI n. 2 (p. [30]): \"Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia\"; p. 296 (pdf 374): \"R. In manus tuas dicatur cum duplici Allelúia, etiamsi Dominica non fuerit\" (the Innocents' \"absque Allelúia\", p. 294, names only Prime, Terce, Sext and None). 24 Dec. evening (lead's ruling 16 Dec 2026): the Compline after the I Vespers is of the feast; p. 253 (pdf 331) prints nothing on the R., so the feast's form."
+ },
+ {
+  "date": "2027-01-13",
+  "hour": "Matutinum",
+  "slot": "Lectiones",
+  "question": "How does every lesson of Matins end?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 390 (pdf 99, 468)",
+  "status": "settled",
+  "ruling": "Ruling (lead, v480), from the book: p. 390 (pdf 468): \"Per hanc clausulam Tu autem, terminantur semper Lectiones, nisi in triduo ante Pascha, in die Animarum, et in Officio Defunctorum, et nisi ubi loco Tu autem, erit signatum ut dicatur: Hæc dicit Dóminus Deus, etc.\"; the clausula as printed in full p. 21 (pdf 99): \"Tu autem Dómine miserére nostri. R. Deo grátias.\". Every lesson ends \"Tu autem Dómine miserére nostri. R. Deo grátias.\" unless \"Hæc dicit...\" is marked; a printed \"Tu autem.\" / \"Tu autem Dómine.\" is the book's abbreviation, written out as on p. 21."
+ },
+ {
+  "date": "2027-01-13",
+  "hour": "Prima",
+  "slot": "Lectio ad Pretiosa",
+  "question": "Which reading at Pretiosa on the days of Christmastide?",
+  "page": "Brev. S.O.P. 1924, pp. 21, 395 (pdf 99, 473)",
+  "status": "settled",
+  "ruling": "From the book: p. 395 (pdf 473): \"De Evangelio occurrente legendum est omnibus diebus Dominicis, et festis Simplicibus et supra, ... et quotidie infra Octavas Solemnes, et Solemnissimas. ... Ceteris vero diebus legendum est de Regula\". Where the Breviary prints the Gospel (25 and 30 Dec., the Sunday, the octave day of the Epiphany) it is read; elsewhere the Gospel of the feast is not in the Breviary, and p. 21 (pdf 99) gives the reading for one outside choir: \"Fratres qui extra Chorum aut Capitulum sunt, si Evangelium proprium in promptu non habuerint, dicant: Secúndum Joánnem. Cap 1 In princípio erat Verbum...\"; a day of the Rule (4 Jan., p. 343: \"Legendum est de Regula\") takes \"De Constitutionibus extra Chorum aut Capitulum: Lectio Quóniam ex præcépto Régulæ...\" (p. 21) with the benediction \"Reguláribus disciplínis...\""
+ },
+ {
+  "date": "2027-01-13",
+  "hour": "Completorium",
+  "slot": "Responsorium breve",
+  "question": "Compline, 24 Dec. evening - 13 Jan.: R. In manus tuas with Allelúia, and in what form?",
+  "page": "Brev. S.O.P. 1924, pp. 54, 253, 267, 296 (pdf 132, 331, 345, 374)",
+  "status": "settled",
+  "ruling": "From the book: with the double Allelúia in the form printed p. 54 (pdf 132). p. 267 (pdf 345), at Christmas: \"Ab hac die usque in crastinum Octavæ Epiphaniæ exclusive, quotidie dicuntur Responsoria Horarum cum Allelúia, excepto festo sanctorum Innocentium, secundum quod suo loco notatur\"; p. 359 (pdf 437): \"Et sic deinceps usque in crastinum Octavæ diei Epiphaniæ exclusive dicantur quotidie Responsoria Horarum cum duplici Allelúia, etiam in festis Sanctorum\"; Rubr. gen. § XXVI n. 2 (p. [30]): \"Responsoria Horarum dicuntur quotidie (extra Septuagesimam) cum Alleluia\"; p. 296 (pdf 374): \"R. In manus tuas dicatur cum duplici Allelúia, etiamsi Dominica non fuerit\" (the Innocents' \"absque Allelúia\", p. 294, names only Prime, Terce, Sext and None). 24 Dec. evening (lead's ruling 16 Dec 2026): the Compline after the I Vespers is of the feast; p. 253 (pdf 331) prints nothing on the R., so the feast's form."
+ },
+ {
+  "date": "2027-01-14",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
   "date": "2027-01-14",
   "hour": "Matutinum",
   "slot": "N.",
@@ -557,6 +800,15 @@
  },
  {
   "date": "2027-01-15",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
+  "date": "2027-01-15",
   "hour": "Matutinum",
   "slot": "N.",
   "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks (the nominative, genitive and accusative as printed in the Proper; the dative and vocative formed from them): nom Francíscus, gen Francísci, dat Francísco, acc Francíscum, voc Francísce. Confirm.",
@@ -572,6 +824,15 @@
   "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
   "status": "settled",
   "ruling": "Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
+ },
+ {
+  "date": "2027-01-16",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
  },
  {
   "date": "2027-01-16",
@@ -608,6 +869,24 @@
   "ruling": "Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
  },
  {
+  "date": "2027-01-20",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
+  "date": "2027-01-27",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
   "date": "2027-01-27",
   "hour": "Matutinum",
   "slot": "N.",
@@ -615,6 +894,15 @@
   "page": "Brev. S.O.P. 1924, Proper p. 1055",
   "status": "settled",
   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+ },
+ {
+  "date": "2027-01-28",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
  },
  {
   "date": "2027-01-28",
@@ -627,12 +915,30 @@
  },
  {
   "date": "2027-01-29",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
+ },
+ {
+  "date": "2027-01-29",
   "hour": "Matutinum",
   "slot": "N.",
   "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks (the nominative, genitive and accusative as printed in the Proper; the dative and vocative formed from them): nom Francíscus, gen Francísci, dat Francísco, acc Francíscum, voc Francísce. Confirm.",
   "page": "Brev. S.O.P. 1924, Proper p. 1058",
   "status": "settled",
   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+ },
+ {
+  "date": "2027-01-30",
+  "hour": "Completorium",
+  "slot": "Ad Nunc dimittis Ant. Salva nos",
+  "question": "p. 51 (pdf 129) prints \"requiescámus in in pace\": correct it or keep it as printed?",
+  "page": "Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)",
+  "status": "settled",
+  "ruling": "By RULES § 2 (Joseph): \"An obvious misprint is corrected only with a note and the page that shows the right form\". Read on the page images 16 Dec 2026: p. 51 (pdf 129) \"ut vigilémus cum Christo, et requiescámus in / in pace\" (the \"in\" again at the head of the next line); p. 388 (pdf 466) \"Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace.\" Corrected to \"in pace\", with the note in the citation of the slot."
  },
  {
   "date": "2027-01-30",

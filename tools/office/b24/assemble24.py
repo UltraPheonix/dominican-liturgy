@@ -39,6 +39,22 @@ SLIPS = [(' iu útero', ' in útero'), ('Vírgo offícii', 'Virgo offícii'), ('
          ('addúceet', 'addúcet'), ('honestágis', 'honestátis'),
          # p. 241 (pdf 319) "non de-|fíciet"; p. 243 (pdf 321) "de venenátis"; p. 251 (pdf 329) "desponsáta ma-|ter"
          ('non déticiet', 'non defíciet'), ('de venenís tis', 'de venenátis'), ('desponsáta ma ter', 'desponsáta mater')]
+# SHARED (f1b, 16 Dec 2026): the BOOK's own misprints, corrected only with a note and the page that shows the right form (RULES § 2),
+# each read on the page image: (as printed, corrected, the note). Day.add corrects them in every slot and says so in its citation.
+MISPRINTS = [('requiescámus in in pace', 'requiescámus in pace',
+              'p. 51 (pdf 129) prints "requiescámus in / in pace" (the "in" again at the head of the next line); the right form on '
+              'p. 388 (pdf 466): "ut vigilémus cum Christo, et requiescámus in pace"'),
+             ('ut u pra dicatur', 'ut supra dicatur',
+              'p. 51 (pdf 129) prints "Data Benedictione ut  u-pra dicatur" (the s not printed); the right form two lines above on '
+              'the same page: "Benedicámus Dómino, ut supra"')]
+def misprints(t):
+    """the text with the book's misprints corrected, and the notes"""
+    notes = []
+    for a, b, why in MISPRINTS:
+        if a in t: t = t.replace(a, b); notes.append('"%s" -> "%s": %s' % (a, b, why))
+    return t, notes
+def misprint_note(notes):
+    return (" (the book's misprint%s corrected: %s)" % ('s' if len(notes) > 1 else '', '; '.join(notes))) if notes else ''
 PREP = 'in præparatione'
 
 def hid(s, n=10):
@@ -49,48 +65,131 @@ def plainl(s):
     return re.sub(r'\s+', ' ', re.sub(r'[^a-z ]', ' ', src24.plain(s))).strip()
 
 # ------------------------------------------------------------------ English: the site's existing English, by identical Latin
+# SHARED (h1, 16 Dec 2026): the look-up is deterministic. Before, it took the first match in unsorted glob order over orig/ and
+# data/, so that another machine or a fresh clone could give other English. Now:
+#   1. the day's OWN former file first (orig/YYYY/MM-DD.json: the 1962 text that stood on that day; the day is set by Day());
+#   2. then every file of orig/ in sorted order (orig/ only: the data/ files built from 1924 are outputs, never sources);
+#   3. a source line whose "English" is its own Latin (the former site let the Latin stand alone where it had no English) is not
+#      English and is never taken. A line with no English is not given the Latin: it gets EN_NONE.
+# EN_NONE is the site's placeholder, not an empty line: js/office.js cell() drops the blank lines at the head of a block, so an
+# empty English line first in a block (e.g. Prime's psalms, whose antiphon has no English) would put the Latin and English of the
+# whole block out of line.
+ORIG = os.path.join(HERE, 'orig')
+EN_NONE = EN_PREP
+SAME_IN_EN = re.compile(r'^(?:(?:a ?lleluia|amen) ?)+$')      # the only lines the same in both: Amen, Allelúia (<c>A</c>llelúia)
+# former rows whose English is not the translation of their Latin line (never taken): the English of "... nos Rex Angelórum"
+# set against "... nos Regína Angelórum" (the Saturday Office of Our Lady)
+EN_WRONG = {'ad societatem civium supernorum perducat nos regina angelorum'}
+def en_file(f, ix):
+    """add the [Latin, English] rows of one former day file to ix (first entry wins), where the two blocks have the same number
+    of lines"""
+    try: d = json.load(open(f, encoding='utf-8'))
+    except (ValueError, OSError): return ix
+    if d.get('src') in ('b24', 'b24a'): return ix              # built from 1924: an output, not a source
+    B = d.get('b', {})
+    txt = lambda i: B.get(i) if i in B else COMMON.get(i)
+    for h, rows in d.get('h', {}).items():
+        for r in rows:
+            if not isinstance(r, list) or len(r) != 2: continue
+            a, b = txt(r[0]), txt(r[1])
+            if not a or not b: continue
+            al, bl = a.split('\n'), b.split('\n')
+            if len(al) != len(bl): continue
+            for x, y in zip(al, bl):
+                if x.startswith('§') or not plainl(x): continue
+                k = plainl(re.sub(r'^<r>[^<]*</r> ?', '', x))
+                ey = re.sub(r'^<r>[^<]*</r> ?', '', y)
+                if not plainl(ey): continue                                       # no English on this line
+                if plainl(ey) == k and not SAME_IN_EN.match(k): continue          # the Latin standing alone: not English
+                if k in EN_WRONG: continue
+                if ('alleluia' in plainl(ey).replace(' ', '')) != ('alleluia' in k.replace(' ', '')): continue   # an Alleluia in one only
+                ix.setdefault(k, ey)
+    return ix
 def en_index():
-    """normalised Latin line -> English line, from every [Latin, English] row of the site's 1954 data as it was (orig/, the
-    current days, common.json), where the two blocks have the same number of lines"""
+    """normalised Latin line -> English line, from every former day file in orig/, in sorted order"""
     ix = {}
-    files = glob.glob(os.path.join(HERE, 'orig', '*', '*.json')) + glob.glob(os.path.join(DATA, '20*', '*.json'))
-    for f in files:
-        try: d = json.load(open(f, encoding='utf-8'))
-        except ValueError: continue
-        if d.get('src') == 'b24a': continue
-        B = d.get('b', {})
-        txt = lambda i: B.get(i) if i in B else COMMON.get(i)
-        for h, rows in d.get('h', {}).items():
-            for r in rows:
-                if not isinstance(r, list) or len(r) != 2: continue
-                a, b = txt(r[0]), txt(r[1])
-                if not a or not b: continue
-                al, bl = a.split('\n'), b.split('\n')
-                if len(al) != len(bl): continue
-                for x, y in zip(al, bl):
-                    if x.startswith('§') or not plainl(x): continue
-                    k = plainl(re.sub(r'^<r>[^<]*</r> ?', '', x))
-                    ix.setdefault(k, re.sub(r'^<r>[^<]*</r> ?', '', y))
+    for f in sorted(glob.glob(os.path.join(ORIG, '*', '*.json'))): en_file(f, ix)
     return ix
 _EN = None
+_EN_OWN = {}
+EN_DAY = None                                                 # the date whose former file is read first (set by Day())
 def english(la):
     """the English block for a Latin block, line by line"""
     global _EN
     if _EN is None: _EN = en_index()
+    own = {}
+    if EN_DAY:
+        if EN_DAY not in _EN_OWN: _EN_OWN[EN_DAY] = en_file(os.path.join(ORIG, EN_DAY[:4], EN_DAY[5:] + '.json'), {})
+        own = _EN_OWN[EN_DAY]
     out = []; hits = 0; need = 0
     for l in la.split('\n'):
         if l.startswith('§'): out.append(l); continue
         m = re.match(r'^(<r>[^<]*</r> ?)?(.*)$', l)
         pre, body = m.group(1) or '', m.group(2)
         if re.match(r'^<h>', body):
-            out.append(H_EN.get(body, body)); continue
-        if not plainl(body): out.append(l); continue
+            out.append(body); continue                  # a heading: en_guard() gives its English or EN_PREP
+        if not plainl(body): out.append(l); continue    # a label line (<r>...</r> only): en_guard() as well
         need += 1
-        e = _EN.get(plainl(body))
-        if e is not None and not re.match(r'^<n>', body): out.append(pre + e); hits += 1
-        else: out.append(pre + ('<n>%s</n>' % EN_PREP if body.startswith('<n>') else EN_PREP))
+        k = plainl(body)
+        e = own.get(k, _EN.get(k))
+        if re.match(r'^<n>', body): out.append(pre + '<n>%s</n>' % EN_PREP)
+        elif e is not None: out.append(pre + e); hits += 1
+        else: out.append(pre + EN_NONE)
     return '\n'.join(out), hits, need
-H_EN = {}
+
+# SHARED (f1b, 16 Dec 2026): never Latin in the English column (RULES § 2; checker EN-LATIN). Applied by Day.add to every English
+# block, whether english() made it or the builder passed it. A heading or label line of the English block that is the Latin itself
+# (the same line stands in the Latin block) is not English: it becomes
+#   - a psalm heading: "Psalmus N" -> "Psalm N" (the rule already used for the psalm rows: proper24.prow, assemble24.psalm row);
+#   - a heading: the site's existing English for that exact heading (orig/: e.g. "Hymnus" -> "Hymn", "Oratio" -> "Prayer"),
+#     taken only where that English is itself a heading line; otherwise "English in preparation";
+#   - any other label (book titles, "Léctio sancti Evangélii ...", "Canticum ...", "(Hom. 10 in Evang.)", "Cap. 2", "Isa. 60"):
+#     "English in preparation". Scripture references ("Cap. 2", "Eccli. 45") count as Latin until Joseph rules otherwise
+#     (EN_REFS_KEEP; NOW.md § 5): with EN_REFS_KEEP = True a pure reference (abbreviated book, numbers) would be kept as it stands.
+# Marks the site's English uses as they are (℣. ℟. Ant. and the like, lines without letters) are kept. Any other English line
+# identical to a line of the Latin block (other than Amen / Allelúia) is "English in preparation" too.
+# DEFERRED (Joseph, 16 Dec 2026 23:15: "do not worry about the English at all"): en_guard is written and was tested on 12-17
+# (EN-LATIN clean), but it is OFF, so that every built day stays as it is; turn it on with EN_GUARD = True when English resumes.
+EN_GUARD = False
+EN_REFS_KEEP = False
+EN_MARKS = re.compile(r'^(?:℣\.?|℟\.?|V\.|R\.|Ant\.|\*|†|[\W\d_]*)$')
+EN_REF = re.compile(r'^(?:(?:I{1,3}|[1-3]) )?[A-Z][a-z]{1,7}\.(?: ?(?:\d+|[IVXL]+)(?:[,.]? ?\d+(?:-\d+)?)?)?$')
+def en_heading(t):
+    """the site's existing English for a Latin heading (orig/), or None"""
+    global _EN
+    if _EN is None: _EN = en_index()
+    k = plainl(t)
+    if not k: return None
+    e = _EN_OWN.get(EN_DAY, {}).get(k, _EN.get(k)) if EN_DAY else _EN.get(k)
+    m = re.match(r'^<h>([^<]*)</h>$', e or '')
+    if m and plainl(m.group(1)) and plainl(m.group(1)) != k: return m.group(1)
+    return None
+def en_guard(la, en):
+    """the English block with no Latin left in it (see above)"""
+    lat = set(x.strip() for x in la.split('\n'))
+    out = []
+    for l in en.split('\n'):
+        s = l.strip()
+        if not s or s.startswith('§') or s not in lat: out.append(l); continue
+        mh = re.match(r'^<h>([^<]*)</h>$', s)
+        mr = re.match(r'^<r>([^<]*)</r>$', s)
+        if mh:
+            if EN_MARKS.match(mh.group(1).strip()): out.append(l); continue
+            e = en_heading(mh.group(1))
+            out.append('<h>%s</h>' % (e or EN_PREP)); continue
+        if mr:
+            t = mr.group(1).strip()
+            if EN_MARKS.match(t): out.append(l); continue
+            mp = re.match(r'^Psalmus (\d.*)$', t)
+            if mp: out.append('<r>Psalm %s</r>' % mp.group(1)); continue
+            if EN_REFS_KEEP and EN_REF.match(t): out.append(l); continue
+            out.append('<r>%s</r>' % EN_PREP); continue
+        pre = re.match(r'^(<r>[^<]*</r> ?)?(.*)$', s)
+        body = pre.group(2)
+        if not plainl(body) or SAME_IN_EN.match(plainl(body)): out.append(l); continue
+        p = pre.group(1) or ''
+        out.append(p + ('<n>%s</n>' % EN_PREP if body.startswith('<n>') else EN_PREP))
+    return '\n'.join(out)
 
 # ------------------------------------------------------------------ text helpers
 def blocks_between(bl, start, end=None, after=0, incl_end=False):
@@ -125,7 +224,9 @@ def gloria():
 # ------------------------------------------------------------------ the day being built
 class Day:
     def __init__(self, date, e):
+        global EN_DAY
         self.date, self.e = date, e
+        EN_DAY = date                     # SHARED (h1): english() reads this day's own former file first
         self.h = {}; self.b = {}; self.k = {}; self.q = []; self.x = []
         self.n = {'eye': 0, 'machine': 0, 'missing': 0}
     def add(self, hour, la, pages=(), eye=False, cite=None, en=None, missing=False):
@@ -139,16 +240,19 @@ class Day:
         fixed = []
         for a, b in SLIPS:
             if a in la: la = la.replace(a, b); fixed.append('%s → %s' % (a.strip(), b.strip()))
+        la, mis = misprints(la)
         if missing:
             self.n['missing'] += 1
         else:
             self.n['eye' if eye else 'machine'] += 1
         if en is None: en = english(la)[0]
+        if EN_GUARD: en = en_guard(la, en)                         # SHARED (f1b): never Latin in the English column (deferred)
         li, ei = hid(self.date + hour + la), hid(self.date + hour + 'en' + en)
         self.b[li] = la; self.b[ei] = en
         c = cite or (S.cite(pages, machine=not eye) if pages else '')
         if capnote: c += '; "℟. Deo grátias" by the rubric p. 17 (pdf 95): "Sicque ad omnia Capitula respondetur semper"'
         if fixed: c += ' (the reader\'s slip%s corrected: %s)' % ('s' if len(fixed) > 1 else '', '; '.join(fixed))
+        c += misprint_note(mis)
         if missing: c = (c + ' — ' if c else '') + PREP
         if c: self.k[li] = c
         self.h.setdefault(hour, []).append([li, ei])
@@ -314,13 +418,34 @@ def advent_minor(hour_key):
     j = next((k for k in range(i + 1, len(bl)) if re.match(r'^(AB OCTAVA|A FERIA|A DOMINICA|A SEPTUAG)', bl[k]['t'])), len(bl))
     return bl[i:j]
 
-# the benedictions of the III Nocturn in every Office of three lessons (ruling 16 Dec 2026, Q9 settled; p. [56], pdf 76)
-BENED = {'j': 'Ille nos benedicat, qui sine fine vivit et regnat.', 'hom': 'Evangélica léctio sit nobis salus et protéctio.',
-         1: 'Divínum auxílium máneat semper nobíscum.', 2: 'Ad societátem cívium supernórum perdúcat nos Rex Angelórum.'}
-BENED_CITE = ('Brev. S.O.P. 1924, p. [56] (pdf 76), Benedictiones ante Lectiones, In III Nocturno, %s — machine reading, not yet checked '
-              'against the book (the text as given in the ruling, compared with the page image); ruling 16 Dec 2026: in every Office of '
-              'three lessons the benedictions of the III Nocturn (§ XII n. 7, p. [23]; p. [56]: "In Sabbato, quando de ea fit Officium, '
-              'dicantur tres ultimæ Benedictiones")')
+# the benedictions of an Office of three lessons, by the rubric of p. 390 (pdf 468), read on the page image 16 Dec 2026 (the earlier
+# ruling "in every Office of three lessons the benedictions of the III Nocturn" was wrong and is withdrawn). The texts: p. [56]
+# (pdf 76), read by eye (fix/psalter.json), as proper24.BEN.
+BENED = {'j': FIXP['benedictiones']['n3_sine_hom'][0], 'hom': FIXP['benedictiones']['n3'][0],
+         1: FIXP['benedictiones']['n3'][1], 2: FIXP['benedictiones']['n3'][2]}
+BEN3_RUB = ('p. 390 (pdf 468): "Quando autem dicuntur tantum tres Lectiones tunc etiam dicendæ sunt tantum tres Benedictiones juxta '
+            'ordinem Nocturnorum. Tres namque primæ dicentur Feria ij et Feria v, tres secundæ Feria iij et Feria vj, ultimæ vero tres '
+            'Feria iv et Sabbato, quando in eo de Beata Maria Virgine non fit Officium."')
+BEN3_HOM = ('p. 390 (pdf 468): "Quotiescumque autem in aliqua Feria aut in Officio trium Lectionum legitur Homilia, vel pars ejus, toties '
+            'dicendæ sunt Benedictiones tertii Nocturni, scilicet Evangélica léctio, cum duabus sequentibus"')
+BEN3_CITE = 'Brev. S.O.P. 1924, p. [56] (pdf 76), Benedictiones ante Lectiones in Matutinis, %s, read by eye (fix/psalter.json); %s'
+def benedictions_three(date, homily, season=''):
+    """the three benedictions of an Office of three lessons (p. 390, pdf 468): [(text, cite)]. A Homily (or part of one) read in
+    any of the lessons: the III Nocturn's, "Evangélica léctio" and the two following; otherwise by the day of the week: Feria ij
+    and v the I Nocturn's, Feria iij and vj the II Nocturn's, Feria iv and Saturday the III Nocturn's ("Si non fuerit Homilia",
+    p. [56]: "Ille nos benedícat"). Our Lady's Saturday Office has her own (p. [56]) and is not handled here."""
+    B = FIXP['benedictiones']
+    if homily:
+        return [(t, BEN3_CITE % ('In III Nocturno, "Si fuerit Homilia"', BEN3_HOM)) for t in B['n3']]
+    wd = datetime.date.fromisoformat(date).weekday()           # Monday 0
+    if wd == 6:
+        if season != 'pasch': raise SystemExit('%s: three lessons on a Sunday outside Paschaltide' % date)
+        return [(t, BEN3_CITE % ('In I Nocturno', 'p. 390 (pdf 468): "Tempore vero Paschali, Dominica die, quando non legitur '
+                                  'Evangelium et Homilia, tres primæ Benedictiones dentur."')) for t in B['n1']]
+    n = {0: 1, 3: 1, 1: 2, 4: 2, 2: 3, 5: 3}[wd]
+    ts = B['n1'] if n == 1 else B['n2'] if n == 2 else B['n3_sine_hom'] + B['n3'][1:]
+    return [(t, BEN3_CITE % ('In %s Nocturno' % ['', 'I', 'II', 'III'][n] + (', "Si non fuerit Homilia"' if n == 3 and k == 0 else ''), BEN3_RUB))
+            for k, t in enumerate(ts)]
 HAEC = 'Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.'
 HAEC_NOTE = '"Hæc dicit..." written out from p. 215 (pdf 293), as printed at lesson j (ruling)'
 # p. 390 (pdf 468): "Per hanc clausulam Tu autem, terminantur semper Lectiones, nisi in triduo ante Pascha, in die Animarum,
@@ -334,7 +459,7 @@ def resp_lines(t):
     """'R. j. A * B. V. C. — D. — Glória. — D.' -> the responsory, its verse and the repetitions as printed (the book's cues
     are not written out)"""
     t = re.sub(r'^R\.\s*([ijvx]+\.\s*)?', '', re.sub(r'\s+', ' ', t.strip()))
-    m = re.search(r'\sV\.\s', t)
+    m = re.search(r'\sV\.\s', t) or re.search(r'\sV\s(?=[A-ZÁÉÍÓÚ])', t)    # SHARED (h1): the reader's "V" for "V." (pdf 374, 437)
     r, rest = (t[:m.start()], t[m.end():]) if m else (t, '')
     out = ['<r>℟.</r> ' + r.strip()]
     parts = [p.strip() for p in re.split(r'\s*—\s*', rest)] if rest else []
@@ -428,8 +553,8 @@ def build_feria_advent(date, e):
     vi = sec[(f, 'mat')].index(v)
     vv = sec[(f, 'mat')][vi + 1]
     day.add(H, '\n'.join(vr(vv['t'])), [vv['pg']])
-    day.question(H, 'Benedictiones', 'Q9: which Benedictions are given before the three lessons of a ferial Office?', 'Rubricæ generales pp. [23], [56] (pdf 76)',
-                 status='settled', ruling='Ruling 16 Dec 2026 (Joseph: "whatever the rubrics say"), from the book: in every Office of three lessons the benedictions of the III Nocturn. § XII n. 7 (p. [23]): the three-lesson Offices say the nine psalms and only the third versicle, i.e. the lessons stand in the III Nocturn; p. [56] (pdf 76), for the three-lesson Saturday Office of Our Lady: "In Sabbato, quando de ea fit Officium, dicantur tres ultimæ Benedictiones". III Nocturn set (p. [56]): j "Ille nos benedicat, qui sine fine vivit et regnat" (no Homily) or "Evangélica léctio sit nobis salus et protéctio" (Homily); ij "Divínum auxílium máneat semper nobíscum"; iij "Ad societátem cívium supernórum perdúcat nos Rex Angelórum".')
+    day.question(H, 'Benedictiones', 'Q9: which Benedictions are given before the three lessons of a ferial Office?', 'Brev. S.O.P. 1924, p. 390 (pdf 468); p. [56] (pdf 76)',
+                 status='settled', ruling='From the book, p. 390 (pdf 468), read on the page image: "Quando autem dicuntur tantum tres Lectiones tunc etiam dicendæ sunt tantum tres Benedictiones juxta ordinem Nocturnorum. Tres namque primæ dicentur Feria ij et Feria v, tres secundæ Feria iij et Feria vj, ultimæ vero tres Feria iv et Sabbato, quando in eo de Beata Maria Virgine non fit Officium." and "Quotiescumque autem in aliqua Feria aut in Officio trium Lectionum legitur Homilia, vel pars ejus, toties dicendæ sunt Benedictiones tertii Nocturni, scilicet Evangélica léctio, cum duabus sequentibus". The earlier ruling (16 Dec 2026: "in every Office of three lessons the benedictions of the III Nocturn") was wrong and is withdrawn.')
     ember = e['key'] in ('Adv3w', 'Adv3f', 'Adv3s')
     LES = feria_lessons(T)
     if len(LES) != 3: raise SystemExit('%s: %d lessons found' % (date, len(LES)))
@@ -442,14 +567,14 @@ def build_feria_advent(date, e):
         rnum = {'f2': ['j', 'ij', 'iij'], 'f5': ['j', 'ij', 'iij'], 'f3': ['iv', 'v', 'vj'], 'f6': ['iv', 'v', 'vj'],
                 'f4': ['vij', 'viij', 'ix'], 'sab': ['vij', 'viij', 'ix']}[f]
         rcite = 'Rubricæ generales § IX n. 1 (p. [20]-[21]): Mon/Thu the first three of the Sunday\'s, Tue/Fri the middle three, Wed/Sat the last three'
+    homily = any(l.startswith('<r>Homil') for hl, bl_, pg in LES for l in hl + bl_)
+    BEN3 = benedictions_three(date, homily, e['season'])
     for n, (hl, bl_, pg) in enumerate(LES):
-        homily = n == 0 and any(l.startswith('<r>Homil') for l in hl + bl_)
         if n == 0: pater_ante_lectionem(day, H)          # SHARED FIX (advent helper): p. 389 (pdf 467)
         # p. 390 (pdf 468): "Jube domne benedícere omnibus semper præmittitur Benedictionibus." (before lesson j it ends the
         # Pater row above, as p. 389 prints it)
-        day.add(H, '<h>Benedictio</h>\n' + ('Jube domne benedícere.\n' if n else '') + BENED[('hom' if homily else 'j') if n == 0 else n] + '\n<r>℟.</r> Amen.', [76],
-                cite=BENED_CITE % ('"Si fuerit Homilia"' if homily else ('"Si non fuerit Homilia"' if n == 0 else 'the %s benediction' % ['', 'second', 'third'][n]))
-                + ('; "Jube domne benedícere" by p. 390 (pdf 468): "omnibus semper præmittitur Benedictionibus"' if n else ''))
+        day.add(H, '<h>Benedictio</h>\n' + ('Jube domne benedícere.\n' if n else '') + BEN3[n][0] + '\n<r>℟.</r> Amen.', [76, 468], eye=True,
+                cite=BEN3[n][1] + ('; "Jube domne benedícere" by p. 390 (pdf 468): "omnibus semper præmittitur Benedictionibus"' if n else ''))
         la = '<h>Lectio %s</h>\n' % ['j', 'ij', 'iij'][n] + '\n'.join(hl + bl_)
         c = S.cite(pg)
         if HAEC_NOTE in la: c += '; ' + HAEC_NOTE
@@ -551,9 +676,15 @@ def build_feria_advent(date, e):
     pl_, pp = lines_of(pr[1:])
     day.add(H, '<h>Preces</h>\n' + '\n'.join(('<n>%s</n>' % l) if re.match(r'^(Dicto|Deinde)', l) else l for l in pl_), pp)
     day.question(H, 'Preces', 'Prime: the Preces (p. 31, pdf 109) say "Deinde Confíteor et Misereátur, ut supra": the site shows that line as printed, not the Confiteor written out again.', 'Brev. S.O.P. 1924, p. 31 (pdf 109)', status='settled', ruling='Ruling 16 Dec 2026: the Prime preces "Deinde Confíteor et Misereátur, ut supra" shown as printed')
+    # the Preces end "Dóminus vobíscum. R. Et cum spíritu tuo. Oremus." and the prayer follows, without a second Orémus, under the
+    # rubric "¶ Si vero dictum fuerit Capitulum Pacem et veritátem, dicatur sequens. Oratio" (p. 31, pdf 109, read on the page image)
+    if not e['preces']['prima']: raise SystemExit('%s Prime: an Advent feria without the Preces (the engine): not built' % date)
+    if not re.search(r'Dóminus vobíscum\. R\. Et cum spíritu tuo\. Or[eé]mus\.$', pl_[-1]): raise SystemExit('%s Prime: the Preces end %r' % (date, pl_[-1]))
     ob = blocks_between(D, r'^¶ Si vero dictum fuerit Capitulum Pacem', r'^Dóminus vobíscum')
+    if ob[1]['t'] != 'Oratio': raise SystemExit('%s Prime: %r' % (date, ob[1]['t']))
     ol, op = lines_of(ob[2:])
-    day.add(H, '<h>Oratio</h>\nOrémus.\n' + ' '.join(ol), op)
+    day.add(H, '<h>Oratio</h>\n<n>%s</n>\n' % ob[0]['t'] + ' '.join(ol), [ob[0]['pg']] + op,
+            cite=S.cite([ob[0]['pg']] + op) + '; the Preces end "Dóminus vobíscum. R. Et cum spíritu tuo. Oremus." (p. 31, pdf 109): no second Orémus')
     conclusion(day, H, terminandi=False)
     pretiosa(day, H, lectio_regula)                       # SHARED (advent helper): Pretiosa as a function
     # ---------------- Terce, Sext, None
@@ -705,6 +836,8 @@ def pretiosa(day, H, lectio):
     PR = sec[('dom', 'pret')]
     pb = blocks_between(PR, r'^Finitis quæ de Martyrologio', r'^Postea dicto Jube')
     pl_, pp = lines_of(pb)
+    # the reader joins the heading "Oratio absque Orémus" to the prayer under it (p. 20, pdf 98): the heading a rubric, the prayer text
+    pl_ = [x for l in pl_ for x in (['Oratio absque Orémus', l[len('Oratio absque Orémus '):]] if l.startswith('Oratio absque Orémus ') else [l])]
     day.add(H, '<h>Ad Pretiosa</h>\n' + '\n'.join(('<n>%s</n>' % l) if re.match(r'^(Finitis|Hic |Deinde|Oratio absque)', l) else l for l in pl_), pp)
     lectio(day, H, PR)
     eb = blocks_between(PR, r'^Finita Lectione dicatur', r'^Psalmus 116')
@@ -758,10 +891,15 @@ def memoria(day, H, m, hour):
     else:
         day.missing(H, 'Memoria: ' + (m.get('title') or m['kind']), 'not yet built from the 1924 pages')
 
-def compline(day, sec, e, f, bvm=None):
+def compline(day, sec, e, f, bvm=None, sept=False):
     """bvm (SHARED, advent helper 16 Dec 2026): on Our Lady's feasts "AD UTRUMQUE COMPLETOR." (In Festis B. Mariæ V., p. 1*,
     pdf 1901): {'ant': (antiphon over the Sunday psalms, cite), 'nunc': (antiphon at the Nunc dimittis, cite), 'strophes':
-    ([the two last strophes "María Mater" and "Glória tibi"], cite)}"""
+    ([the two last strophes "María Mater" and "Glória tibi"], cite)}.
+    sept (SHARED, f1b 16 Dec 2026; default False = the former behaviour): True from Septuagesima to Holy Thursday and at the
+    Compline of the Saturday before Septuagesima: the opening ends without Allelúia, p. 49 (pdf 127, read on the page image):
+    "A Septuagesima vero ad Cenam Domini, omisso Allelúia, dicitur Laus tibi Dómine, Rex ætérnæ glóriæ"; for the Saturday,
+    p. 431 (pdf 509): "Nec deinceps dicatur Allelúia usque ad Sabbatum sanctum". The row and its citation are the same as
+    sancti24.compline_sept (H2), which a builder no longer needs once it passes sept=True."""
     H = 'Completorium'
     C = sec[('dom', 'comp')]
     ob = blocks_between(C, r'^Dicto Jube domne', r'^V\. Convérte nos')
@@ -775,9 +913,26 @@ def compline(day, sec, e, f, bvm=None):
     cb = blocks_between(C, r'^V\. Convérte nos', r'^1? ?A Septuagesima|^Psalmus 4')
     cl = []
     for b in cb: cl += vr(re.sub(r' Glória Patri.*$', '', b['t'])) + ([re.search(r'(Glória Patri.*)$', b['t']).group(1)] if 'Glória Patri' in b['t'] else [])
-    day.add(H, '\n'.join(cl), [b['pg'] for b in cb])
-    cps = section_psalms(sec[(f, 'comp')], 'pa')
+    if not sept: day.add(H, '\n'.join(cl), [b['pg'] for b in cb])
+    else:
+        la = '\n'.join(cl)
+        if not la.endswith('Amen. Allelúia.'): raise SystemExit('%s Compline: the opening does not end "Amen. Allelúia."' % day.date)
+        sb = first(C, r'A Septuagesima vero ad Cenam Domini')
+        m = re.match(r'^(A Septuagesima vero ad Cenam Domini, omisso Allelúia, dicitur)\s*(Laus tibi Dómine, Rex ætérnæ glóriæ\.)$',
+                     re.sub(r'^\W*1?\s*', '', sb['t']))
+        if not m: raise SystemExit('Compline: the Septuagesima line not read: %r' % sb['t'])
+        la = la[:-len('Allelúia.')].rstrip() + '\n<n>%s</n>\n%s' % m.groups()
+        day.add(H, la, [b['pg'] for b in cb], cite=S.cite([b['pg'] for b in cb], machine=True)
+                + '; "%s %s" (p. 49, pdf 127, read on the page image)' % m.groups()
+                + ('' if e['season'] in ('sept', 'quad', 'pass') else '; "Nec deinceps dicatur Allelúia usque ad Sabbatum sanctum" (p. 431, pdf 509), after the Vespers of the Saturday before Septuagesima'))
+    # the Sunday's section prints the Canticum Simeonis after the hymn with its own antiphon "Salva nos" (p. 51, pdf 129): it is
+    # said once, after V. Custódi (p. 388, pdf 466: "Deinde dicatur Canticum Nunc dimíttis"), never among the psalms; the psalms'
+    # antiphon is the one printed after Ps. 133, "Extra Tempus Paschale: Ant. Miserére mihi, Dómine, et exáudi oratiónem meam"
+    # (p. 50, pdf 128)
+    cps = [x for x in section_psalms(sec[(f, 'comp')], 'pa') if not x[0].startswith('C:')]
+    if not cps or any(PS[k]['head'].startswith('Canticum') for k, _, _ in cps): raise SystemExit('%s Compline: the psalms %s' % (day.date, cps))
     ca = cps[-1][1] if not bvm else bvm['ant'][0]
+    if not bvm and not ca: raise SystemExit('%s Compline: no antiphon over the psalms' % day.date)
     for n, (k, a, apg) in enumerate(cps):
         la, en, pg, r = psalm_rows(k)
         if n == 0: la, en = '<h>Psalmi</h>\n<r>Ant.</r> %s\n' % ca + la, '<h>Psalms</h>\n' + english('<r>Ant.</r> ' + ca)[0] + '\n' + en
@@ -802,8 +957,17 @@ def compline(day, sec, e, f, bvm=None):
         la, en, pg, r = psalm_rows(nk, bvm['nunc'][0])
         day.add(H, '<h>Canticum: Nunc dimittis</h>\n' + la, pg, en='<h>Canticle: Nunc dimittis</h>\n' + en, cite=S.cite(pg) + '; Ant. ' + bvm['nunc'][1])
     else:
-        la, en, pg, r = psalm_rows(nk, ant_text(sa['t']), sa['pg'])
-        day.add(H, '<h>Canticum: Nunc dimittis</h>\n' + la, pg, en='<h>Canticle: Nunc dimittis</h>\n' + en)
+        st, mis = misprints(ant_text(sa['t']))                  # p. 51 "in in pace" (MISPRINTS), before the English is looked up
+        la, en, pg, r = psalm_rows(nk, st, sa['pg'])
+        day.add(H, '<h>Canticum: Nunc dimittis</h>\n' + la, pg, en='<h>Canticle: Nunc dimittis</h>\n' + en,
+                cite=S.cite(pg, machine=True) + misprint_note(mis))
+        if mis: day.question(H, 'Ad Nunc dimittis Ant. Salva nos', 'p. 51 (pdf 129) prints "requiescámus in in pace": correct it or keep it as printed?',
+                             'Brev. S.O.P. 1924, p. 51 (pdf 129); p. 388 (pdf 466)', status='settled',
+                             ruling='By RULES § 2 (Joseph): "An obvious misprint is corrected only with a note and the page that shows the right form". '
+                                    'Read on the page images 16 Dec 2026: p. 51 (pdf 129) "ut vigilémus cum Christo, et requiescámus in / in pace" (the '
+                                    '"in" again at the head of the next line); p. 388 (pdf 466) "Quo dicto subjungatur Ant. Salva nos Dómine vigilántes, '
+                                    'custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in pace." Corrected to "in pace", with the note '
+                                    'in the citation of the slot.')
     if e['preces']['completorium']:
         pr = blocks_between(C, r'^MODUS DICENDI PRECES IN COMPLETORIO', r'^Data Benedictione')
         pl_, pp = lines_of(pr[1:])
@@ -846,6 +1010,7 @@ def title(e, date):
     # SHARED (advent helper, 16 Dec 2026): the IV Sunday of Advent (p. 241, pdf 319) and the Vigil of Christmas (p. 248, pdf 326)
     if e['key'] == 'Adv4': return 'Dominica IV Adventus'
     if e['key'] == 'Dec24': return 'In Vigilia Nativitatis Domini'
+    if e['key'] == 'Jan5a': return 'In Vigilia Epiphaniæ'          # SHARED (h1): p. 345 (pdf 423) "IN VIGILIA EPIPHANIÆ"
     week, f = advent_unit(date)
     if e['key'] in ('Adv3w', 'Adv3f', 'Adv3s'):
         return '%s Quatuor Temporum Adventus' % {'f4': 'Feria IV', 'f6': 'Feria VI', 'sab': 'Sabbatum'}[f]

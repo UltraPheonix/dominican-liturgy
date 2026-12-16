@@ -50,12 +50,17 @@ def main():
     for h in HOURS:
         if h not in d['h']: raise SystemExit('merge_eve: %s has no %s to replace' % (DATA, h))
     before = used(d)
+    # SHARED (f1b, 16 Dec 2026): a block of the evening whose citation (k) changed since data/ was last built (e.g. a note added to
+    # it) takes the new citation, provided no other Hour of the day uses it; its text (b) is never allowed to differ
+    others = set()
+    for h, rows in d['h'].items():
+        if h not in HOURS: others.update(ids(rows))
     for h in HOURS:
         d['h'][h] = e['h'][h]                       # the key keeps its place among the Hours
         for i in ids(e['h'][h]):
             for f in ('b', 'k'):
                 if i not in e.get(f, {}): continue
-                if i in d.get(f, {}) and d[f][i] != e[f][i]:
+                if i in d.get(f, {}) and d[f][i] != e[f][i] and not (f == 'k' and i not in others):
                     raise SystemExit('merge_eve: block %s differs between the two files (%s)' % (i, f))
                 d.setdefault(f, {})[i] = e[f][i]
         if h in d.get('p', {}): del d['p'][h]

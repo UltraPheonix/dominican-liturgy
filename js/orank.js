@@ -429,6 +429,10 @@
     // oct. (Ps. Dom.)"; 12-14 Dec., 18 Aug. "Compl. B.M.V. (Ps. Dom.)"; 19 and 23 May, 20-21 Jun., 3 Jul. "Compl. fer.")
     var oc = cel.octOf || cel.inOctOf || '';
     if (/^(Dec25|Epi|CorpusChristi)/.test(oc) || (cel.solOctTitle && isBVM(cel.solOctTitle))) return 'dom';
+    // Brev. S.O.P. 1924, p. 271 (pdf 349), at Christmas: "Prædictæ Antiphonæ et Psalmi dicantur quotidie in Completorio usque ad
+    // Vigiliam Epiphaniæ"; so on the octave day of the Innocents, p. 344 (pdf 422): "AD COMPLETORIUM Super Psalmos Dominicæ Ant.
+    // Natus est nobis" (25 Dec. - 4 Jan.)
+    if ((d.getMonth() === 11 && d.getDate() >= 25) || (d.getMonth() === 0 && d.getDate() <= 4)) return 'dom';
     return 'feria';
   }
 
