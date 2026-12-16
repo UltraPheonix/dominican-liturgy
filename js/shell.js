@@ -365,7 +365,7 @@
     setInterval(drawHours, 60000);
     // the books of the site, as covers (public-domain works, art/pd/CREDITS.md; small copies in art/pd/thumb)
     var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['holyweek.html', 'Holy Week', 'aic105719'], ['rubrics.html', 'Rubrics of the Missal', 'aic14691'],
-      ['psalms.html', 'Psalm tones', 'aic71543'], ['prayers.html', 'Prayers of the Priest', 'aic55565'], ['processions.html', 'Processions', 'aic16231']];
+      ['psalms.html', 'Psalm tones', 'aic71543'], ['prayers.html', 'Prayers of the Priest', 'aic7076'], ['processions.html', 'Processions', 'aic16231']];
     var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
     var brow = el('div', {class: 'ph-brow'});
     BOOKS.forEach(function (b) {
