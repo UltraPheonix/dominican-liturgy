@@ -1,6 +1,6 @@
 # NOW: read this first in every chat; update it and push it before ending
 
-Last updated: 16 Dec 2026, 20:50 Rome, after v494 (live = v494). Older handoff (Nov): tools/HANDOFF.md (history only).
+Last updated: 16 Dec 2026, 20:50 Rome, after v495 (all helpers stopped and saved) (live = v494). Older handoff (Nov): tools/HANDOFF.md (history only).
 Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office). Read only the sections you need.
 
 ## 1. Where things stand
@@ -31,9 +31,18 @@ Restore: stage the tgz, `tar -xzf` into /tmp/restore, then
   English lines; Prime-R. ruling into questions.json; Holy Family strophe (pp. 347, 368) vs checker DOXOLOGY; 01-04 Te Deum
   and ninth responsory (p. 343); "ut u pra" -> "ut supra" (p. 51); Compline incipit after Septuagesima comes from
   assemble24.compline (p. 49: "omisso Allelúia, dicitur Laus tibi Dómine").
-- wt-h2 = January 14-31. Owns sancti24.py, build_year54.py. See handoff_h2.md. Known: LESSON-HOMILY (lesson vij lacks the
-  homily, Common p. 90*); 01-30 BLESS-ORDER; sancti24 about line 409 still uses the withdrawn "always III Nocturn" rule (use
-  assemble24.benedictions_three); 5 open questions in its questions.json; then antiphon doubling (§ XIX) and the 2027 trial run.
+- wt-h2 = January 14-31, ALL BUILT (sancti24.py; build_year54.py unchanged). Owns sancti24.py, build_year54.py. Details:
+  handoff_h2.md. Sundays 17/24/31, Totum Duplex 18/22/23/25, Agnes 21 (Duplex), feria 26, St Margaret 19 (1962 pp. 868-873,
+  by eye, rest from the 1924 Common pp. 99*-115*). Checker bugs fixed: LESSON-HOMILY, BLESS-ORDER (p. 390), Compline
+  Allelúia after Septuagesima (locally: compline_sept; the shared cause is assemble24.compline's "Convérte nos" row),
+  Prime R. with Allelúia on Totum Duplex (p. 343). Two passes byte-identical. Browser check must be rerun.
+  H2 thinks these checker findings are wrong (Claude to decide by the page): 01-21 MAT-PSALMS (p. 1027); 01-23 Compline
+  INCIPIT (p. 431); 01-24/31 INVIT-VENITE ("Venite" printed without accent, p. 431); 01-26 SAME-COLLECT (next feast's prayer).
+  Open: Sunday Prime antiphon begun only (p. 22) vs the 16 Dec "in full" ruling; Margaret's one Nocturn over nine lessons;
+  "Benedicámus Dómino, allelúia, allelúia" at Saturday Vespers before Septuagesima when of a feast (23 Jan).
+  2027 trial (build_year54 dry): built 31, clean 29, flagged 1, failed 11, not handled 324 (breakdown in handoff_h2.md).
+  Push list: sancti24.py, data/office/2027/01-14..01-31, orig/2027/01-{17,18,19,21,22,23,24,25,26,31}, dry/2027/01-14..31,
+  questions.json, xcheck.json (merge with wt-h1's), NOT tools/check/*.
 - Integration: fresh worktree from origin/main; take wt-h1's files and wt-h2's sancti24.py/build_year54.py; merge
   questions.json and xcheck.json rows; rebuild every built day; check54 clean; `node tools/check/orank_rules54.js` = 0;
   two byte-identical rebuilds (one with `PYTHONPATH=/tmp/h1/shuf B24_GLOB_SEED=7`); browser check
@@ -49,7 +58,8 @@ Restore: stage the tgz, `tar -xzf` into /tmp/restore, then
   Then the 13,469 unchecked words on results/eyesheets/*.
 
 ## 4. Next steps, in order
-1. Restore wt-h1/wt-h2; finish F1's and H2's left items; integrate; push.
+1. Restore wt-h1/wt-h2; finish F1's left items (H2 is done); decide H2's 4 disputed checker findings by the page;
+   integrate (rebuild 14-31 Jan on the merged assemble24); push.
 2. Haiku r005-r099; Opus on disagreements; apply corrections; rebuild.
 3. 2027 trial run on the laptop (build_year54.py --dry), then the whole-year saints run there.
 4. Sort the 79 day-by-day disagreements with the Ordo 1944 (tools/check/out/office54_days.json) by page.
