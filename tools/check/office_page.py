@@ -28,6 +28,13 @@ async def main():
                             const vs = [...document.querySelectorAll('#office .vs, #office .o-l.vs')]; const blank = vs.filter(x => !x.innerText.trim()).length;
                             return {len: t.length, blank, rite: (document.querySelector('#rite')||{}).value, title: (document.querySelector('#dayTitle')||{}).innerText}; }""")
                         if r['len'] < 200 or r['blank'] or r['rite'] != rite:
+                            # 16 Dec 2026: the first page of a rite can take longer than 700 ms (the 1909 data loads cold);
+                            # look again after 3 s before calling it a problem (a page that stays empty still fails)
+                            await pg.wait_for_timeout(3000)
+                            r = await pg.evaluate("""() => { const m = document.querySelector('#office'); const t = m ? m.innerText : '';
+                                const vs = [...document.querySelectorAll('#office .vs, #office .o-l.vs')]; const blank = vs.filter(x => !x.innerText.trim()).length;
+                                return {len: t.length, blank, rite: (document.querySelector('#rite')||{}).value, title: (document.querySelector('#dayTitle')||{}).innerText}; }""")
+                        if r['len'] < 200 or r['blank'] or r['rite'] != rite:
                             bad += 1; print('PROBLEM', vw, rite, d, h, r)
                         if i == 0 and h in ('Laudes', 'Vespera'):
                             await pg.screenshot(path='/tmp/office_shots/%s-%d-%s-%s.png' % (rite, vw, d, h))

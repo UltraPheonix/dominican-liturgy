@@ -1,13 +1,13 @@
 {
  "o54_days": {
-  "b24a": 9,
+  "b24a": 15,
   "b24": 52,
-  "old": 365,
+  "old": 359,
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 1137,
-  "eye": 124
+  "machine": 1967,
+  "eye": 160
  },
  "o54_audit": {
   "rows": 87,
@@ -42,7 +42,7 @@
   }
  },
  "o54_questions": {
-  "settled": 38,
+  "settled": 45,
   "open": 1
  },
  "o09_parts": {
@@ -61,7 +61,7 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 26,
+  "done": 28,
   "open": 99
  },
  "manual": {
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 489,
- "updated": "2026-12-16T17:29Z"
+ "version": 490,
+ "updated": "2026-12-16T17:44Z"
 }

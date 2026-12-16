@@ -44,6 +44,16 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 > - Joseph 16 Dec 17:23 ("That would be accurate"): on resume, finish and push Christmastide and 20-24 Dec, then build BY KIND,
 >   not by date: saints of every rank with the Commons, then Sundays and ferias per annum, then Lent, Holy Week, Easter, Pentecost.
 
+- [x] 16 Dec 2026: the SAINTS' BUILDER (tools/office/b24/sancti24.py): first six days live, 14, 15, 20, 27, 28, 29 Jan 2027
+      (Duplex feasts: St Hilary, B. Francis de Capillas, SS. Fabian and Sebastian, St John Chrysostom, St Peter Nolasco,
+      St Francis de Sales), Commons by each feast's own rubric, nine lessons with Pater/Et ne nos/Jube domne (pp. 389-393),
+      Te Deum "post nonum R." (p. 9), "Iste Confessor ... non sit natalis" (p. 75*). Reviewed: rebuild byte-identical, check54
+      0 failed, browser check 0 problems. Held back: 16 and 30 Jan (Our Lady's Saturday Memoria at Lauds: use the Officium
+      parvum as ruled for 19 Dec), 19 Jan (St Margaret of Hungary: from the 1962 Breviary, Joseph), and 17, 18, 21-26, 31 Jan
+      (Sundays, Totum Duplex feasts with I Vespers psalms and double-Allelúia responsories, the feria of 26 Jan).
+- [x] tools/check/office_page.py: a page that looks empty is looked at again after 3 s before it counts as a problem (the
+      first 1909 page of a run loads cold and gave false alarms).
+
 - [x] 16 Dec 2026: 1954 Office, 25-30 Dec built from the 1924 Breviary (tools/office/b24/proper24.py), reviewed by Claude:
       rebuild byte-identical, check54 0 failed, rule probes 1 (the known question), browser check 0 problems. Rulings: Prime
       R. Jesu Christe with double Allelúia 25 Dec-13 Jan (p. 267, p. 343; not on the Innocents on a weekday, p. 294); Compline R.
