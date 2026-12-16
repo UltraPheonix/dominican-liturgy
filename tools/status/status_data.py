@@ -59,8 +59,12 @@ for f in glob.glob(P('data/office1909/20[0-9][0-9]/*.json')):
     dph += hit
 M['o09_parts'] = {'rows': rows, 'placeholder': ph, 'days': n09, 'days_with_placeholder': dph}
 t = text('tools/check/office_rubric_audit_1909.md')
-m = re.search(r'(\d+) OK.*?(\d+) WRONG and fixed.*?(\d+) WRONG not fixed.*?(\d+) not implemented', t, re.S)
-if m: M['o09_audit'] = dict(zip(['ok', 'fixed', 'open', 'notimpl'], map(int, m.groups())))
+a9 = {}
+for v, k in re.findall(r'^\|\s*([A-Za-z][^|]*?)\s*\|\s*(\d+)', t, re.M):   # the Summary table: | OK | 51 |, | WRONG, fixed in this pass | 23 |
+    v = v.lower()
+    key = 'fixed' if 'fixed in' in v else 'open' if 'not fixed' in v else 'notimpl' if 'impl' in v else 'na' if 'applicable' in v or v.startswith('n.a') else 'question' if 'question' in v or 'open' in v else 'ok' if v == 'ok' else None
+    if key and key not in a9: a9[key] = int(k)
+if 'ok' in a9 and 'fixed' in a9: M['o09_audit'] = a9
 # ---- the Mass: Masses still without their prayers (tools/orat39/MISSING.md heading "(26)")
 m = re.search(r'without orations \((\d+)\)', text('tools/orat39/MISSING.md'))
 if m: M['mass_missing_prayers'] = int(m.group(1))

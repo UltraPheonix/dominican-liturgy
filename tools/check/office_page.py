@@ -1,7 +1,7 @@
 """Browser check of the Office page (run the site on :8765 first; run under `flock /tmp/browser.lock`):
     python3 tools/check/office_page.py [DATE ...]
 For each date, both Offices (1954, 1909) and every Hour, at 390x844 and 1300x900: page errors, console errors, empty Hour,
-Hours whose psalm lines are blank. Screenshots of the first date in /tmp/office_shots/."""
+Hours whose psalm lines are blank. Screenshots of the first date in /tmp/office_shots/. RITES=1909 checks one Office only."""
 import asyncio, sys, os
 from playwright.async_api import async_playwright
 BASE = os.environ.get('SITE', 'http://localhost:8765')
@@ -12,7 +12,7 @@ async def main():
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', args=['--no-sandbox'])
         for vw, vh in ((390, 844), (1300, 900)):
-            for rite in ('1954', '1909'):
+            for rite in os.environ.get('RITES', '1954,1909').split(','):
                 ctx = await b.new_context(viewport={'width': vw, 'height': vh})
                 await ctx.route('**/fonts.googleapis.com/**', lambda r: r.abort()); await ctx.route('**/fonts.gstatic.com/**', lambda r: r.abort())
                 await ctx.route('**/cloudflareinsights.com/**', lambda r: r.abort())

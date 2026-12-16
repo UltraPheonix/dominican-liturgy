@@ -36,10 +36,23 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       b) Dedications 11-12, 11-18: Common of the Dedication (p. 12*) read by machine on both printings; only pieces where the two
       agree, marked. c) St Nicholas 12-06 and St Francis Xavier 12-03: the Common's lessons (wrong) out, the printed lessons in
       (machine, marked) where every word is known.
+- [x] 16 Dec 2026, v481: 1909 rubric audit (tools/check/office_rubric_audit_1909.md, 117 rows: 51 OK, 23 WRONG fixed in
+      tools/b09/build.py, each with § and page; 3 not fixed, 24 not implemented, 13 n.a.). Te Deum on Duplex feasts in Septuagesima
+      and Lent (§ XV "semper dicitur"; 34 days), none on three-lesson feasts (§ XIII n.4); Quicumque on a Duplex Sunday (§ XV n.2;
+      14); Sunday Memoria at the Saturday Vespers before a feast on Sunday (§ XXXII n.1; 26); Our Lady's Memoria on Lent Sundays
+      (§ XXXII n.8); Rogation Memoria; transfers: St Thomas stays on 7 Mar, St Ambrose 8 Apr, Annunciation 5 Apr, St Vincent 6 Apr
+      (§ XXIV); no feast on the Ascension octave day, the Vigil of Pentecost, in the Corpus Christi octave. Reviewed by Claude:
+      rebuild byte-identical; § XV text checked; browser check 0 problems (the helper: 4,336 pages; Claude: 5 days).
+- [ ] 1909 audit questions Q1-Q12 (office_rubric_audit_1909.md): settle from the book (Joseph: "settle everything yourself").
+- [ ] 1909: prayer conclusions by § XXXIX (long ending for the first and last prayer, short for the others).
+- [ ] 1909: 10 Nov 2026 = Tuesday feria with the impeded Sunday's Homily and a Memoria of the Quatuor Coronati (§ VI, § XIII n.6).
+- [ ] 1909 NOT IMPL.: moving Simplex/three-lesson feasts; Sundays after Trinity XXII+; Little Office of Our Lady; Litanies and
+      prostrations; Ascension/Trinity octave Memoriae; Wednesday St Thomas and monthly St Vincent votive Offices; Nomen B. Mariæ;
+      Patrocinium B.M.V.; the antiphon rota for several Memoriae from one Common.
 - [ ] Paschal-time form of the Saints: in Paschaltide vol. 1 prints feasts of late April-May in their own form (one Nocturn,
       lessons j-iij, e.g. St Athanasius v1 pdf 1214); the eye files hold the vol. 2 form (lessons iv-ix), so 2027-04-20 .. 05-15
-      show the summer form. Claude settles it from the Rubricae generales (Joseph 16 Dec: "settle everything yourself"); then read the vol. 1 forms. (05-02, 05-09, 04-16 Scholastica translatum left as they were.)
-- [ ] Memoriæ of Simplex saints (rank "Memoria": St Menna 11-11, St Callistus 10-14, St Remigius 10-01): the Ordo 1913 has
+      show the summer form. SETTLED (audit, § II and § X n.2): one Nocturn and three lessons for every feast from Easter to the Saturday before Trinity (28 Mar-22 May 2027); read the vol. 1 Paschal lessons, then switch the build. (05-02, 05-09, 04-16 Scholastica translatum left as they were.)
+- [x] (v481, 16 Dec 2026: 26 Memoriae follow their own page, I Vespers and Lauds or Lauds only; St Menna Lauds ONLY, v2 pdf 1051, both Ordos) Memoriæ of Simplex saints (rank "Memoria": St Menna 11-11, St Callistus 10-14, St Remigius 10-01): the Ordo 1913 has
       them at I Vespers and Lauds; the build puts them at Lauds and II Vespers (and the page prints "In j. Vesperis et Laudibus
       Memoria S. Callisti", v2 pdf 966). Settled 16 Dec (the page and the Ordo agree): fix the build to put them at I Vespers and Lauds.
 - [ ] St Paul of the Cross, Paschal form: lesson j not printed on its pages (v1 pdf 1198): find where the book sends it.
