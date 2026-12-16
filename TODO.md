@@ -108,7 +108,15 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Laptop reading of the 1924 Breviary finished: 2,192 pages, no failures; 96.6% of words identical with texts already checked by eye (done 13 Dec 2026).
 - [ ] Split into feasts and parts (same method as section 1); compare with 1909 to find what changed. Started 13 Dec: tools/office/b24/machine24.py takes simple feasts (prayer, II-Nocturn lessons, homily from a Common) from the machine reading, marked "machine reading, not yet checked" (Joseph 13 Dec: unchecked 1954 text live, marked); 2 feasts so far (S. Patricii 17 Mar, S. Leonis II 3 Jul). Next: the feasts with their own antiphons and hymns, then the Psalter and the seasons.
 - [ ] **Joseph 16 Dec: rebuild the whole 1954 Office on the site entirely from the 1924 Breviary** (DO/1962 only as a
-      cross-check witness, never a source). In date order, from 17 Dec 2026. Groundwork done 16 Dec (not pushed, /tmp/wt-b54):
+      cross-check witness, never a source). In date order, from 17 Dec 2026. **v475 (16 Dec): 2026-12-17 live, the first day built
+      entirely from the 1924 Breviary** (assemble24.py, src 'b24a'; the 1924 Psalms in data/office/psalter/50-66; 5 pieces eye-checked,
+      115 machine, 7 "in præparatione": Matins benedictions and responsories, Lectio de Regula). Next: 12-18 .. 12-24, then to 13 Jan.
+      Rulings 16 Dec (Claude, from the book): ferial responsories by § IX n. 1 (p. [21]: Mon/Thu the first three of the Sunday,
+      Tue/Fri the middle three, Wed/Sat the last three; not on Ember days); ferial benedictions by the same order of the Nocturns
+      (as the 1909 Breviary prints for a one-Nocturn Office, vol. 1 p. 1102); antiphons in full before and after (the 1924 book marks no
+      intonation point); "℟. Deo grátias" after a chapter only where printed (Compline); from 17 Dec no Preces at Vespers (p. 238;
+      js/orank.js to be corrected). Open: 12-19 I Vespers commemoration; Ember-day Lauds antiphons (check p. 239).
+      Groundwork done 16 Dec (/tmp/wt-b54):
       src24.py (1924 units + eye answers), psalter24.py (145 of 150 psalms; 8, 10, 56, 60, 81, 94 to add from raw pages),
       fix/terminandi.json (ending of the Hours, pdf 125-126, p. 48 read by eye), assemble24.py being written.
       Found 16 Dec (from a user's email, checked against the 1924 rubrics): Advent ferial chapters must be Jer. 23 (p. 215 ->

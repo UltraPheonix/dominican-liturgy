@@ -1,0 +1,1560 @@
+[
+{
+"date": "2026-12-16",
+"hour": "Matutinum",
+"slot": "hymn",
+"1924": "Iste Conféssor Dómini sacrátus,/Festa plebs cujus célebrat per orbem,/Hódie lætus méruit secréta/Scándere cæli.//Qui pius, prudens, húmilis, pudícus,/Sóbrius, castus fuit et quiétus,/Vita dum præsens vegetávit ejus/Córporis artus.//Ob sacrum cujus méritum frequénter/Membra languéntum modo sanitáti,/Quólibet morbo fúerint graváta,/Restituúntur.//Unde nunc noster chorus in honórem/Ipsíus hymnum canit hunc libénter:/Ut piis ejus précibus juvémur,/Omne per ævum.//Sit salus illi, decus atque virtus,/Qui supra cæli résidens cacúmen,/Tótius mundi máchinam gubérnat/Trinus et unus./Amen.",
+"current": "<h>Hymnus</h>\n<c>I</c>ste Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per orbem,\nHódie lætus méruit secréta\nScándere cæli.\n\n<h>Q</h>ui pius, prudens, húmilis, pudícus,\nSóbrius, castus fuit et quiétus,\nVita dum præsens vegetávit ejus\nCórporis artus.\n\n<h>O</h>b sacrum cujus méritum frequénter\nMembra languéntum modo sanitáti,\nQuólibet morbo fúerint graváta,\nRestituúntur.\n\n<h>U</h>nde nunc noster chorus in honórem\nIpsíus hymnum canit hunc libénter:\nUt piis ejus précibus juvémur,\nOmne per ævum.\n\n<h>S</h>it salus illi, decus atque virtus,\nQui supra cæli résidens cacúmen,\nTótius mundi máchinam gubérnat\nTrinus et unus.\nAmen.",
+"page": "Brev. S.O.P. 1924, Commune, p. 75*",
+"label_file": "",
+"src": "fix"
+},
+{
+"date": "2026-12-19",
+"hour": "Laudes",
+"slot": "ant1",
+"1924": "Fílii Sion exsúltent in Rege suo.",
+"current": "Intuémini * quam sit gloriósus iste, qui ingréditur ad salvándos pópulos.",
+"page": "pdf pp. 265-266 — machine reading",
+"label_file": "labels_1924_psalter/sabbato_ad_laudes_i.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Laudes",
+"slot": "ant2",
+"1924": "Quam magnificáta sunt ópera tua, Dómine!",
+"current": "Multiplicábitur * ejus impérium, et pacis non erit finis.",
+"page": "pdf pp. 265-266 — machine reading",
+"label_file": "labels_1924_psalter/sabbato_ad_laudes_i.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Laudes",
+"slot": "ant3",
+"1924": "Lætábitur justus in Dómino, et sperábit in eo.",
+"current": "Ego Dóminus * prope feci justítiam meam, non elongábitur, et salus mea non morábitur.",
+"page": "pdf pp. 265-266 — machine reading",
+"label_file": "labels_1924_psalter/sabbato_ad_laudes_i.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Laudes",
+"slot": "ant4",
+"1924": "Osténde nobis, Dómine, lucem miseratiónum tuárum.",
+"current": "Exspectétur, * sicut plúvia, elóquium Dómini: et descéndat, sicut ros, super nos Deus noster.",
+"page": "pdf pp. 265-266 — machine reading",
+"label_file": "labels_1924_psalter/sabbato_ad_laudes_i.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Laudes",
+"slot": "ant5",
+"1924": "Omnis spíritus laudet Dóminum.",
+"current": "Parátus esto * Israël, in occúrsum Dómini, quóniam venit.",
+"page": "pdf pp. 265-266 — machine reading",
+"label_file": "labels_1924_psalter/sabbato_ad_laudes_i.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Laudes",
+"slot": "cap",
+"1924": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra. R. Deo grátias. ¶ Sicque ad omnia Capitula respondetur semper: Deo grátias.",
+"current": "<c>V</c>eníte, et ascendámus ad montem Dómini, et ad domum Dei Jacob, et docébit nos vias suas, et ambulábimus in sémitis ejus: quia de Sion exíbit lex, et verbum Dómini de Jerúsalem.",
+"page": "pdf pp. 147-150 — machine reading",
+"label_file": "labels_1924_psalter/feria_secunda_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Laudes",
+"slot": "hymn",
+"1924": "Vox clara ecce íntonat. Obscúra quæque íncrepat: Pellántur éminus sómnia, Abæthere Christus prómicat. / Mens jam resúrgat tórpida, Quæ sorde exstat sáucia: Sidus refúlget jam novum, Ut tollat omne nóxium. / E sursum Agnus míttitur Laxáre gratis débitum: Omnes pro indulgéntia Vocem demus cum lácrimis: / Secúndo ut cum fúlserit, Mundúmque horror cínxerit, Non pro reátu púniat, Sed pius nos tunc prótegat. / Laus, honor, virtus, glória Deo Patri et Fílio, Sancto simul Paráclito, In sempitérna sæcula. Amen.",
+"current": "<c>V</c>ox clara ecce íntonat,\nObscúra quæque íncrepat:\nPellántur éminus sómnia;\nAb æthre Christus prómicat.\n\n<h>M</h>ens jam resúrgat tórpida\nQuæ sorde exstat sáucia;\nSidus refúlget jam novum,\nUt tollat omne nóxium.\n\n<h>E</h> sursum Agnus míttitur\nLaxáre gratis débitum:\nOmnes pro indulgéntia\nVocem demus cum lácrimis,\n\n<h>S</h>ecúndo ut cum fúlserit,\nMundúmque horror cínxerit,\nNon pro reátu púniat,\nSed nos pius tunc prótegat.\n\n<h>L</h>aus, honor, virtus, glória,\nDeo Patri, et Fílio,\nSancto simul Paráclito,\nIn sæculórum sǽcula.\nAmen.",
+"page": "pdf pp. 147-150 — machine reading",
+"label_file": "labels_1924_psalter/feria_secunda_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Matutinum",
+"slot": "l1",
+"1924": "Anno quintodécimo impérii Tibérii Cæsaris, procuránte Póntio Piláto Judæam. Et réliqua. Redemptóris nostri Præcursor, quotémpore prædicationis officium accéperit, memoráto Románæ reipúblicæ príncipe, et Judææ régibus, designátur. Quia enim illum prædicáre veniébat, qui et ex Judæa quosdam, et multos ex Géntibus redemptúrus erat: per regem Géntium et príncipes Judæórum prædicationis ejus témpora designántur.",
+"current": "<c>A</c>nno quintodécimo impérii Tibérii Cǽsaris, procuránte Póntio Piláto Judǽam. Et réliqua.\n\nHomilía sancti Gregórii Papæ\n<r>Homilia 20 in Evangelia</r>\n<c>R</c>edemptóris nostri Præcúrsor, quo témpore prædicatiónis offícium accéperit, memoráto Románæ reipúblicæ príncipe, et Judǽæ régibus, designátur. Quia enim illum prædicáre veniébat, qui et ex Judǽa quosdam, et multos ex géntibus redemptúrus erat: per regem géntium et príncipes Judæórum prædicatiónis ejus témpora designántur.",
+"page": "pdf pp. 315-316 — machine reading",
+"label_file": "labels_1924_tempora/infra_hebdom_iii_adventus__sabbato.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Matutinum",
+"slot": "r1",
+"1924": "R. j. Emítte Agnum Dómine dominatórem terræ, de Petra desérti * Ad montem fíliæ Sion. V. Ex Sion spécies decóris ejus: Deus noster maniféste véniet. — Ad.",
+"current": "<r>℟.</r> Emítte Agnum, Dómine, Dominatórem terræ, de Petra desérti\n* Ad montem fíliæ Sion.\n<r>℣.</r> Ex Sion spécies decóris ejus: Deus noster véniet.\n<r>℟.</r> Ad montem fíliæ Sion.",
+"page": "pdf pp. 315-316 — machine reading",
+"label_file": "labels_1924_tempora/infra_hebdom_iii_adventus__sabbato.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Matutinum",
+"slot": "r2",
+"1924": "R. ij. Germinavérunt campi erémi germen odóris Israël: quia ecce Deus noster cum virtúte véniet, * Et splendor ejus cum eo. V. Ecce dominátor Dóminus cum virtúte véniet. — Et splendor.",
+"current": "<r>℟.</r> Germinavérunt campi erémi germen odóris Israël: quia ecce Deus noster cum virtúte véniet,\n* Et splendor ejus cum eo.\n<r>℣.</r> Ecce dominátor Dóminus cum virtúte véniet.\n<r>℟.</r> Et splendor ejus cum eo.",
+"page": "pdf pp. 315-316 — machine reading",
+"label_file": "labels_1924_tempora/infra_hebdom_iii_adventus__sabbato.json",
+"src": "labels"
+},
+{
+"date": "2026-12-19",
+"hour": "Matutinum",
+"slot": "r3",
+"1924": "R. iij. Radix Jesse, qui exsúrget judicáre gentes, in eum gentes sperábunt: * Et erit nomen ejus benedíctum In sæcula. V. Super ipsum continébunt reges os suum: ipsum gentes deprecabúntur. — Et erit. — Glória. — In sæcula.",
+"current": "<r>℟.</r> Radix Jesse, qui exsúrget judicáre gentes, in eum gentes sperábunt:\n* Et erit nomen ejus benedíctum in sǽcula.\n<r>℣.</r> Super ipsum continébunt reges os suum, ipsum gentes deprecabúntur.\n<r>℟.</r> Et erit nomen ejus benedíctum in sǽcula.\n<r>℣.</r> Glória Patri, et Fílio, * et Spirítui Sancto.\n<r>℟.</r> In sǽcula.",
+"page": "pdf pp. 315-316 — machine reading",
+"label_file": "labels_1924_tempora/infra_hebdom_iii_adventus__sabbato.json",
+"src": "labels"
+},
+{
+"date": "2026-12-20",
+"hour": "Laudes",
+"slot": "ant1",
+"1924": "I. Cánite tuba in Sion, quia prope est dies Dómini: ecce véniet ad salvándum nos, allelúia, allelúia. Psal-",
+"current": "Cánite tuba * in Sion, quia prope est dies Dómini: ecce véniet ad salvándum nos, allelúia, allelúia.",
+"page": "pdf pp. 319-323 — machine reading",
+"label_file": "labels_1924_tempora/dominica_iv_adventus__dominica_iv_adventus.json",
+"src": "labels"
+},
+{
+"date": "2026-12-20",
+"hour": "Laudes",
+"slot": "ant2",
+"1924": "2. Ecce véniet desiderátus cunctis géntibus: et replébitur glória domus Dómini, allelúia.",
+"current": "Ecce véniet * desiderátus cunctis géntibus: et replébitur glória domus Dómini, allelúia.",
+"page": "pdf pp. 319-323 — machine reading",
+"label_file": "labels_1924_tempora/dominica_iv_adventus__dominica_iv_adventus.json",
+"src": "labels"
+},
+{
+"date": "2026-12-20",
+"hour": "Laudes",
+"slot": "ant3",
+"1924": "3. Erunt prava in dirécta, et áspera in vias planas: veni Dómine, et noli tardáre, allelúia.",
+"current": "Erunt prava * in dirécta, et áspera in vias planas: veni, Dómine, et noli tardáre, allelúia.",
+"page": "pdf pp. 319-323 — machine reading",
+"label_file": "labels_1924_tempora/dominica_iv_adventus__dominica_iv_adventus.json",
+"src": "labels"
+},
+{
+"date": "2026-12-20",
+"hour": "Laudes",
+"slot": "ant4",
+"1924": "4. Dóminus véniet, occúrite illi dicéntes: Magnum princípium, et regni ejus non erit finis: Deus, fortis, dominátor, prínceps pacis, allelúia, allelúia.",
+"current": "Dóminus véniet, * occúrrite illi, dicéntes: Magnum princípium, et regni ejus non erit finis: Deus, Fortis, Dominátor, Princeps pacis, allelúia, allelúia.",
+"page": "pdf pp. 319-323 — machine reading",
+"label_file": "labels_1924_tempora/dominica_iv_adventus__dominica_iv_adventus.json",
+"src": "labels"
+},
+{
+"date": "2026-12-20",
+"hour": "Laudes",
+"slot": "ant5",
+"1924": "5. Omnípotens sermo tuus Dómine a regálibus sédibus venit, allelúia.",
+"current": "Omnípotens Sermo tuus, * Dómine, a regálibus sédibus véniet, allelúia.",
+"page": "pdf pp. 319-323 — machine reading",
+"label_file": "labels_1924_tempora/dominica_iv_adventus__dominica_iv_adventus.json",
+"src": "labels"
+},
+{
+"date": "2026-12-20",
+"hour": "Laudes",
+"slot": "cap",
+"1924": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra. R. Deo grátias. ¶ Sicque ad omnia Capitula respondetur semper. Deo grátias.",
+"current": "<c>E</c>cce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra.",
+"page": "pdf pp. 95-97 — machine reading",
+"label_file": "labels_1924_psalter/dominica_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2026-12-20",
+"hour": "Laudes",
+"slot": "hymn",
+"1924": "Vox clara ecce íntonat. Obscúra quæque íncrepat: / Pellántur éminus sómnia, Ab æthere Christus prómicat. / Mens jam resúrgat tórpida, Quæ sorde exstat sáucia: Sidus refúlget jam novum, Ut tollat omne nóxium. / E sursum Agnus míttitur Laxáre gratis débitum: Omnes pro indulgéntia Vocem demus cum lácrimis: / Secúndo ut cum fúlserit, Mundúmque horror cínxerit, Non pro reátu púniat, Sed pius nos tunc prótegat. / Laus, honor, virtus, glória Deo Patri et Fílio, Sancto simul Paráclito, In sempitérna sæcula. Amen.",
+"current": "<c>V</c>ox clara ecce íntonat,\nObscúra quæque íncrepat:\nPellántur éminus sómnia;\nAb æthre Christus prómicat.\n\n<h>M</h>ens jam resúrgat tórpida\nQuæ sorde exstat sáucia;\nSidus refúlget jam novum,\nUt tollat omne nóxium.\n\n<h>E</h> sursum Agnus míttitur\nLaxáre gratis débitum:\nOmnes pro indulgéntia\nVocem demus cum lácrimis,\n\n<h>S</h>ecúndo ut cum fúlserit,\nMundúmque horror cínxerit,\nNon pro reátu púniat,\nSed nos pius tunc prótegat.\n\n<h>L</h>aus, honor, virtus, glória,\nDeo Patri, et Fílio,\nSancto simul Paráclito,\nIn sæculórum sǽcula.\nAmen.",
+"page": "pdf pp. 95-97 — machine reading",
+"label_file": "labels_1924_psalter/dominica_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2027-03-03",
+"hour": "Laudes",
+"slot": "ben",
+"1924": "Audíte, et intellígite traditiónes, quas Dóminus dedit vobis.",
+"current": "Audíte et intellégite * traditiónes, quas Dóminus dedit nobis.",
+"page": "pdf pp. 572-573 — machine reading",
+"label_file": "labels_1924_tempora/infra_hebd_iii_quadragesimae__feria_quarta.json",
+"src": "labels"
+},
+{
+"date": "2027-03-03",
+"hour": "Laudes",
+"slot": "hymn",
+"1924": "Jam, Christe sol justítiæ, Mentis dehíscant ténebræ, Virtútum ut lux rédeat, Terris diem cum réparas. Da tempus acceptábile, Et pœnitens cor tríbue: Convértat ut benígnitas Quos longa suffert píetas Quiddámque pœniténtiæ Da ferre, quamvis grávium, Majóre tuo múnere, Quo démptio fit críminum. Dies venit, dies tua, In qua reflórent ómnia: Lætémur in hac, ad tuam Per hanc redúcti grátiam. Te rerum univérsitas Clemens adóret Trínitas: Et nos novi per véniam, Novum canámus cánticum. Amen.",
+"current": "<c>I</c>am Christe sol justítiæ,\nMentis diéscant ténebræ:\nVirtútum ut lux rédeat,\nTerris diem cum réparas.\n\n<h>D</h>ans tempus acceptábile,\nEt pǽnitens cor tríbue,\nConvértat ut benígnitas\nQuos longa suffert píetas.\n\n<h>Q</h>uiddámque pæniténtiæ\nDa ferre, quamvis grávium,\nMajóre tuo múnere,\nQuo démptio fit críminum.\n\n<h>D</h>ies venit, dies tua,\nIn qua reflórent ómnia:\nLætémur in hac ad tuam\nPer hanc redúcti grátiam.\n\n<h>T</h>e rerum univérsitas,\nClemens, adóret, Trínitas,\nEt nos novi per véniam,\nNovum canámus cánticum.\nAmen.",
+"page": "pdf pp. 147-150 — machine reading",
+"label_file": "labels_1924_psalter/feria_secunda_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2027-03-03",
+"hour": "Matutinum",
+"slot": "l1",
+"1924": "In illo témpore: Accessérunt ad Jesum ab Jerosólymis Scribæ, et Pharisæi, dicéntes: Quare discípuli tui transgrediúntur traditiónes seniórum? Et réliqua. Mira Pharisæórum Scribarúmque stultítia. Dei Fílium árguunt, quare discípuli ejus hóminum traditiónes et præcépta non servent. Non enim lavant manus suas, cum panem mandúcant. Manus, id est ópera, non córporis útique sed ánimæ, lavándæ sunt, ut fiat in illis verbum Dei. Ipse autem respóndens, ait illis: Quare et vos transgredímini mandátum Dei propter traditiónem vestram? Falsam calúmniam vera responsióne confútat.",
+"current": "<c>I</c>n illo témpore: Accessérunt ad Jesum ab Jerosólymis scribæ et pharisǽi, dicéntes: Quare discípuli tui transgrediúntur traditiónem seniórum? Et réliqua.\n\nHomilía sancti Hierónymi Presbýteri\n<r>Lib. 2 Comment. in cap. 15 Matthæi</r>\n<c>M</c>ira pharisæórum scribarúmque stultítia. Dei Fílium árguunt, quare hóminum traditiónes et præcépta non servet: Non enim lavant manus suas, cum panem mandúcant. Manus, id est ópera, non córporis útique, sed ánimæ lavándæ sunt, ut fiat in illis verbum Dei. Ipse autem respóndens ait illis: Quare et vos transgredímini mandátum Dei propter traditiónem vestram? Falsam calúmniam vera responsióne confútat.",
+"page": "pdf pp. 572-573 — machine reading",
+"label_file": "labels_1924_tempora/infra_hebd_iii_quadragesimae__feria_quarta.json",
+"src": "labels"
+},
+{
+"date": "2027-03-03",
+"hour": "Matutinum",
+"slot": "l2",
+"1924": "Cum, inquit, vos propter traditiónem hóminum præcépta Dómini negligátiis; quare discípulos meos arguéndos putatis, quod seniórum jussa parvipéndant, ut Dei scita custódiant? Nam Deus dixit: Honóra patrem et matrem, et, Qui maledíxerit patri vel matri, morte moriátur. Vos autem dícitis: Quicúmque díxerit patri aut matri, Munus quodcúmque est ex me, tibi próderit: et non honorificábit patrem suum aut matrem suam. Honor in Scriptúris non tantum in salutatiónibus et offíciis deferéndis, quantum in eleemósynis ac múnerum oblatióne sentítur.",
+"current": "<c>C</c>um, inquit, vos propter traditiónem hóminum præcépta Dómini negligátis: quare discípulos meos arguéndos putátis, quod seniórum jussa parvipéndant, ut Dei scita custódiant? Nam Deus dixit: Honóra patrem et matrem; et, Qui maledíxerit patri, vel matri, morte moriátur. Vos autem dícitis: Quicúmque díxerit patri, vel matri: Munus quodcúmque est ex me, tibi próderit: et non honorificábit patrem suum, aut matrem suam. Honor in Scriptúris non tantum in salutatiónibus et offíciis deferéndis, quantum in eleemósynis, ac múnerum oblatióne sentítur.",
+"page": "pdf pp. 572-573 — machine reading",
+"label_file": "labels_1924_tempora/infra_hebd_iii_quadragesimae__feria_quarta.json",
+"src": "labels"
+},
+{
+"date": "2027-03-03",
+"hour": "Matutinum",
+"slot": "l3",
+"1924": "Honóra, inquit Apóstolus, víduas, quæ vere víduæ sunt. Hic honor donum intellígitur. Et in álio loco: Presbyteri dúplici honóre honorándi sunt, máxime qui labórant in verbo, et doctrína Dei. Et per hoc mandátum jubémur bovi trituránti os non cláudere: et dignus sit operárius mercéde sua. Præcéperat Dóminus, vel imbecillitátes, vel ætátes, vel penúrias paréntum consíderans, ut fílii honorárent, étiam in vitæ necessáriis ministrándis, paréntes suos.",
+"current": "<c>H</c>onóra, inquit Apóstolus, víduas, quæ vere víduæ sunt. Hic honor donum intellégitur. Et in álio loco: Presbýteri dúplici honóre honorándi sunt, máxime qui labórant in verbo et doctrína Dei. Et per hoc mandátum iubémur bovi trituránti os non cláudere: et dignus sit operárius mercéde sua. Præcéperat Dóminus, vel imbecillitátes, vel ætátes, vel penúrias paréntum consíderans, ut fílii honorárent, étiam in vitæ necessáriis ministrándis, paréntes suos.",
+"page": "pdf pp. 572-573 — machine reading",
+"label_file": "labels_1924_tempora/infra_hebd_iii_quadragesimae__feria_quarta.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Laudes",
+"slot": "ant1",
+"1924": "1. Dóminus Deus auxiliátor meus: et ídeo non sum confúsus. Psalmus Miserére cum ceteris, pag. 13.",
+"current": "Dóminus Deus * auxiliátor meus: et ídeo non sum confúsus.",
+"page": "pdf pp. 601-607 — machine reading",
+"label_file": "labels_1924_tempora/dominica_in_ramis_palmarum__dominica.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Laudes",
+"slot": "ant2",
+"1924": "2. Circumdántes circumdedérunt me: et in nómine Dómini vindicábor in eis.",
+"current": "Circumdántes * circumdedérunt me: et in nómine Dómini vindicábor in eis.",
+"page": "pdf pp. 601-607 — machine reading",
+"label_file": "labels_1924_tempora/dominica_in_ramis_palmarum__dominica.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Laudes",
+"slot": "ant3",
+"1924": "3. Júdica causam meam: defénde, quia potens es Dómine.",
+"current": "Júdica causam meam: * defénde, quia potens es, Dómine.",
+"page": "pdf pp. 601-607 — machine reading",
+"label_file": "labels_1924_tempora/dominica_in_ramis_palmarum__dominica.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Laudes",
+"slot": "ant4",
+"1924": "4. Cum ángelis et púeris fidéles inveniámur, triúmphatóri mortis clamántes: Hosánna in excélsis!",
+"current": "Cum Angelis * et púeris fidéles inveniámur, triumphatóri mortis clamántes: Hosánna in excélsis.",
+"page": "pdf pp. 601-607 — machine reading",
+"label_file": "labels_1924_tempora/dominica_in_ramis_palmarum__dominica.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Laudes",
+"slot": "ant5",
+"1924": "5. Confundántur qui me persequúntur, et non confúndar ego, Dómine Deus meus.",
+"current": "Confundántur * qui me persequúntur, et non confúndar ego, Dómine, Deus meus.",
+"page": "pdf pp. 601-607 — machine reading",
+"label_file": "labels_1924_tempora/dominica_in_ramis_palmarum__dominica.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Laudes",
+"slot": "hymn",
+"1924": "Lustris sex qui jam peráctis Tempus implens córporis Se volénte natus ad hoc, Passióni déditus, Agnus in crucis levátur Immolándus stípite. / Hic acétum, fel, arúndo, Spina, clavi, láncea: Mite corpus perforátur, Sanguis, unda prófluit: Terra, pontus, astra, mundus, Quo lavántur flúmine! / Crux fidélis, inter omnes Arbor una nóbilis: Nulla silva talem profert Fronde, flore, gérmine: Dulce lignum, dulces clavos, Dulce pondus sústinet. / Flecte ramos arbor alta, Tensa laxa víscera, / Et rigor, lentéscat ille, Quem dedit natívitas, Ut supérni membra Regis Miti tendas stípite. / Sola digna tu fuísti Ferre sæcli prétium, Atque portum præparáre Nauta mundo náufrago: Quem sacer cruor perúnxit Fusus Agni córpore. / Glória et honor Deo Usquequáque altíssimo, Una Patri, Filióque, Inclyto Paráclito: Cui laus est et potéstas Per ætérna sæcula. Amen.",
+"current": "<c>L</c>ustris sex qui jam peráctis,\nTempus implens córporis,\nSe volénte natus ad hoc,\nPassióni déditus,\nAgnus in Crucis levátur\nImmolándus stípite.\n\n<h>H</h>ic acétum, fel, arúndo,\nSputa, clavi, láncea:\nMite corpus perforátur,\nSanguis, unda prófluit:\nTerra, pontus, astra, mundus,\nQuo lavántur flúmine!\n\n<h>C</h>rux fidélis, inter omnes\nArbor una nóbilis:\nNulla silva talem profert\nFronde, flore, gérmine:\nDulce lignum, dulces clavos,\nDulce pondus sústinet.\n\n<h>F</h>lecte ramos, arbor alta,\nTensa laxa víscera,\nEt rigor lentéscat ille,\nQuem dedit natívitas:\nUt supérni membra Regis\nMiti tendas stípite.\n\n<h>S</h>ola digna tu fuísti\nFerre sæcli prétium,\nAtque portum præparáre\nNauta mundo náufrago,\nQuem sacer cruor perúnxit,\nFusus Agni córpore.\n\n<h>G</h>lória et honor Deo\nUsquequáque altíssimo:\nUna Patri, Filióque,\nInclyto Paráclito:\nCui laus est et potéstas\nPer ætérna sǽcula.\nAmen.",
+"page": "pdf pp. 95-97 — machine reading",
+"label_file": "labels_1924_psalter/dominica_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Matutinum",
+"slot": "inv",
+"1924": "Invitatorium Ipsi vero non cognovérunt vias meas:",
+"current": "Ipsi vero non cognovérunt vias meas: * Quibus jurávi in ira mea: Si introíbunt in réquiem meam.",
+"page": "pdf pp. 601-607 — machine reading",
+"label_file": "labels_1924_tempora/dominica_in_ramis_palmarum__dominica.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Vespera",
+"slot": "hymn",
+"1924": "Vexílla Regis pródeunt, Fulget Crucis mystérium, / Quo carne carnis Cónditor Suspénsus est patibulo. / Quo vulnerátus ínsuper Mucróne diro lánceæ, Ut nos laváret crímine, Manávit unda et sánguine. / Impléta sunt quæ cóncinit David fidéli cármine Dicens: In natiónibus Regnávit a ligno Deus. / Arbor decóra et fúlgida, Ornáta Regis púrpura, Elécta digno stípite Tam sancta membra tángere. / Beáta, cujus bráchiis Sæcli pepéndit prétium, Statéra facta córporis, Prædámque tulit tártari. / Hic genuflectitur usque ad Te summa. / O Crux ave, spes única, Hoc Passiónis témpore Auge piis justítiam, Reísque dona véniam. / Te summa Deus Trínitas Colláudet omnis spíritus: Quos per Crucis mystérium Salvas rege per sæcula. / Amen.",
+"current": "<c>V</c>exílla Regis pródeunt:\nFulget Crucis mystérium,\nQuo carne carnis Cónditor\nSuspénsus est patíbulo.\n\n<h>Q</h>uo vulnerátus ínsuper\nMucróne diro lánceæ,\nUt nos laváret crímine,\nManávit unda et sánguine.\n\n<h>I</h>mpléta sunt quæ cóncinit\nDavid fidéli cármine,\nDicens: In natiónibus\nRegnávit a ligno Deus.\n\n<h>A</h>rbor decóra et fúlgida,\nOrnáta Regis púrpura,\nElécta digno stípite\nTam sancta membra tángere.\n\n<h>B</h>eáta, cujus bráchiis\nSæcli pepéndit prétium,\nStatéra facta córporis,\nPrædámque tulit tártari.\n\n<r>Sequens stropha dicitur flexis genibus.</r>\n\n<h>O</h> Crux, ave, spes única,\nHoc Passiónis témpore\nAuge piis justítiam,\nReísque dona véniam.\n\n<h>T</h>e summa, Deus, Trínitas,\nColláudet omnis spíritus:\nQuos per Crucis mystérium\nSalvas, rege per sǽcula.\nAmen.",
+"page": "pdf pp. 117-122 — machine reading",
+"label_file": "labels_1924_psalter/dominica_ad_vesperas.json",
+"src": "labels"
+},
+{
+"date": "2027-03-21",
+"hour": "Vespera",
+"slot": "magn",
+"1924": "Cœpérunt omnes turbæ descendéntium gaudéntes laudáre Deum voce magna super ómnibus, quas víderant, virtútibus, dicéntes: Benedíctus, qui venit rex in nómine Dómini: pax in cælo, et glória in excélsis.",
+"current": "Cœpérunt * omnes turbæ descendéntium gaudéntes laudáre Deum voce magna super ómnibus quas víderant virtútibus, dicéntes: Benedíctus qui venit Rex in nómine Dómini, pax in cœlo et glória in excélsis.",
+"page": "pdf pp. 601-607 — machine reading",
+"label_file": "labels_1924_tempora/dominica_in_ramis_palmarum__dominica.json",
+"src": "labels"
+},
+{
+"date": "2027-03-26",
+"hour": "Laudes",
+"slot": "ant2",
+"1924": "Anxiátus est in me spíritus meus, in me turbátum est cor meum.",
+"current": "Anxiátus est super me * spíritus meus, in me turbátum est cor meum.",
+"page": "pdf pp. 636-654 — machine reading",
+"label_file": "labels_1924_tempora/feria_vi_in_parasceve__feria_vi_in_parasceve.json",
+"src": "labels"
+},
+{
+"date": "2027-03-26",
+"hour": "Vespera",
+"slot": "magn",
+"1924": "Cum accepisset acétum, dixit: Consummátum est. Et inclináto cápite trádidit spíritum.",
+"current": "Cum accepísset acétum, * dixit: Consummátum est: et inclináto cápite, emísit spíritum.",
+"page": "pdf pp. 636-654 — machine reading",
+"label_file": "labels_1924_tempora/feria_vi_in_parasceve__feria_vi_in_parasceve.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Laudes",
+"slot": "ant1",
+"1924": "1. Angelus autem Dómini descéndit de cælo: et accédens revólvit lápidem, et sedébat super eum, allelúia, allelúia. Psalmus Dóminus regnávit, cum ceteris, pag 11",
+"current": "Angelus autem Dómini * descéndit de cælo, et accédens revólvit lápidem, et sedébat super eum, allelúia, allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Laudes",
+"slot": "ant2",
+"1924": "2. Et ecce terræ motus factus est magnus: Angelus autem Dómini descéndit de cælo, allelúia.",
+"current": "Et ecce terræmótus * factus est magnus: Angelus enim Dómini descéndit de cælo, allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Laudes",
+"slot": "ant3",
+"1924": "3. Erat autem aspéctus ejus sicut fulgur: vestiménta ejus sicut nix, allelúia, allelúia.",
+"current": "Erat autem * aspéctus ejus sicut fulgur, vestiménta autem ejus sicut nix, allelúia, allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Laudes",
+"slot": "ant4",
+"1924": "4. Præ timóre autem ejus extérriti sunt custódes, et facti sunt velut mórtui, allelúia.",
+"current": "Præ timóre autem ejus * extérriti sunt custódes, et facti sunt velut mórtui, allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Laudes",
+"slot": "ant5",
+"1924": "5. Respóndens autem Angelus dixit muliéribus: Nolíte timére: scio enim quod Jesum quæritis, allelúia.",
+"current": "Respóndens autem Angelus, * dixit muliéribus: Nolíte timére: scio enim quod Jesum quǽritis, allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Matutinum",
+"slot": "inv",
+"1924": "Pater noster, et Credo in Deum.",
+"current": "Allelúia, allelúia, * Allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Matutinum",
+"slot": "l1",
+"1924": "In illo témpore: María Magdaléne, et María Jacóbi, et Sálome emérunt arómata, ut veniéntes úngerent Jesum. Et valde mane una sabbatórum, véniunt ad monuméntum, orto jam sole. Et réliqua. Audístis, fratres caríssimi, quod sanctæ mulíeres, quæ Dóminum fúerant secútæ, cum aromátibus ad monuméntum venérunt: et ei, quem vivéntem diléxerant, étiam mórtuo, stúdio humanitáti obsequúntur. Sed res gesta áliquid in sancta Ecclésia signat geréndum. Sic quippe necésse est ut audiámus quæ facta sunt, quátenus cogitémus étiam quæ nobis sint ex eórum imitatióne facienda. Et nos ergo in eum, qui est mórtuus, credéntes, si odóre virtútum reférti, cum opinióne bonórum óperum Dóminum quærimus, ad monuméntum profécto illíus cum aromátibus venímus.",
+"current": "<c>I</c>n illo témpore: María Magdaléne, et María Jacóbi, et Salóme emérunt arómata, ut veniéntes úngerent Jesum. Et réliqua.\n\nHomilía sancti Gregórii Papæ\n<r>Homilia 21 in Evangelia</r>\n<c>A</c>udístis, fratres caríssimi, quod sanctæ mulíeres, quæ Dóminum fúerant secútæ, cum aromátibus ad monuméntum venérunt, et ei, quem vivéntem diléxerant, étiam mórtuo, stúdio humanitátis obsequúntur. Sed res gesta áliquid in sancta Ecclésia signat geréndum. Sic quippe necésse est ut audiámus quæ facta sunt, quátenus cogitémus étiam quæ nobis sint ex eórum imitatióne faciénda. Et nos ergo in eum, qui est mórtuus, credéntes, si odóre virtútum reférti, cum opinióne bonórum óperum Dóminum quǽrimus, ad monuméntum profécto illíus cum aromátibus venímus.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Matutinum",
+"slot": "r1",
+"1924": "R. j. Angelus Dómini descéndit de cælo, et accédens revólvit lápidem, et super eum sedit, et dixit muliéribus: Nolíte timére: scio enim quia Crucifíxum quæritis: * Jam surréxit: veníte, et vidéte locum, ubi pósitus erat Dóminus, allelúia. V. Angelus Dómini locútus est muliéribus, dicens: Quem quæritis? an Jesum quæritis? — Jam surréxit.",
+"current": "<r>℟.</r> Angelus Dómini descéndit de cælo, et accédens revólvit lápidem, et super eum sedit, et dixit muliéribus: Nolíte timére: scio enim quia crucifíxum quǽritis.\n* Jam surréxit: veníte, et vidéte locum, ubi pósitus erat Dóminus, allelúia.\n<r>℣.</r> Angelus Dómini locútus est muliéribus, dicens: Quem quǽritis? an Jesum quǽritis?\n<r>℟.</r> Jam surréxit, allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Matutinum",
+"slot": "r2",
+"1924": "R. ij. Angelus Dómini locútus est muliéribus, dicens: Quem quæritis? An Jesum quæritis? jam surréxit:* Veníte, et vidéte, allelúia, allelúia. V. Jesum quæritis Nazarénum crucifíxum? surréxit, non est hic. — Veníte, et vidéte, allelúia, allelúia.",
+"current": "<r>℟.</r> Angelus Dómini locútus est muliéribus, dicens: Quem quǽritis? an Jesum quǽritis? Jam surréxit:\n* Veníte, et vidéte, allelúia, allelúia.\n<r>℣.</r> Jesum quǽritis Nazarénum crucifíxum? Surréxit, non est hic.\n<r>℟.</r> Veníte, et vidéte, allelúia, allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-28",
+"hour": "Matutinum",
+"slot": "r3",
+"1924": "R. iij. Dum transísset sabbatum, María Magdaléne, et María Jacóbi, et Sálome emérunt arómata, * Ut veniéntes úngerent Jesum. Allelúia, allelúia. V. Et valde mane una sabbatórum véniunt ad monuméntum, orto jam sole. — Ut veniéntes úngerent Jesum, allelúia, allelúia. — Glória. — Allelúia, allelúia.",
+"current": "<r>℟.</r> Dum transísset sábbatum, María Magdaléne, et María Jacóbi, et Salóme emérunt arómata,\n* Ut veniéntes úngerent Jesum, allelúia, allelúia.\n<r>℣.</r> Et valde mane una sabbatórum, véniunt ad monuméntum, orto jam sole.\n<r>℟.</r> Ut veniéntes úngerent Jesum, allelúia, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, * et Spirítui Sancto.\n<r>℟.</r> Allelúia, allelúia.",
+"page": "pdf pp. 670-677 — machine reading",
+"label_file": "labels_1924_tempora/sabbato_sancto__in_die_sancto_paschae_seu_dominica_resurrectionis_domini.json",
+"src": "labels"
+},
+{
+"date": "2027-03-30",
+"hour": "Matutinum",
+"slot": "l1",
+"1924": "In illo témpore: Stetit Jesus in médio discipulórum suórum, et dicit eis: Pax vobis: ego sum, nolíte timére. Et réliqua. Non per incorpóream natúram, sed per Resurrectionis qualitátem, impérvia usu clausa Dóminus penetrávit. Nam quod tángitur, corpus est: quod palpátur, corpus est. In córpore autem resurgémus. Seminátur enim corpus animále, surgit corpus spiritále: sed illud subtílius, hoc crássius, útpote adhuc terrénæ labis qualitáte concrétum. Nam quómodo non corpus, in quo manébant insígnia vúlnerum, vestígia cicatrícum, quæ Dóminus palpánda óbtulit? In quo non solum fidem firmat, sed étiam devotiónem ácuit: quod vúnera suscépta pro nobis cælo inférre máluit; abolére nóluit: ut Deo Patri nostræ prétia libertátis osténderet.",
+"current": "<c>I</c>n illo témpore: Stetit Jesus in médio discipulórum, et dicit eis: Pax vobis: ego sum, nolíte timére. Et réliqua.\n\n<r>Liber 10. Comment. in Lucam, cap. 24, ante finem</r>\n<c>N</c>on per incorpóream naturam, sed per resurrectiónis qualitátem, minus usu clausa Dóminus penetrávit. Nam quod tángitur, corpus est: quod palpátur, corpus est. In córpore autem resurgémus. Seminátur enim corpus animále, surgit corpus spiritále: sed illud subtilius, hoc crássius, útpote adhuc terrénæ labis qualitáte concrétum. Nam quómodo non corpus, in quo manébant insígnia vúlnerum, vestígia cicatrícum, quæ Dóminus palpánda óbtulit? In quo non solum fidem firmat, sed étiam devotiónem ácuit: quod vulnera suscépta pro nobis cælo inférre máluit, abolére nóluit: ut Deo Patri nostræ prétia libertátis osténderet.",
+"page": "pdf pp. 681-684 — machine reading",
+"label_file": "labels_1924_tempora/feria_iii_infra_hebd_paschae__feria_tertia.json",
+"src": "labels"
+},
+{
+"date": "2027-03-30",
+"hour": "Matutinum",
+"slot": "l2",
+"1924": "Talem sibi Pater ad déxteram locat, trophæum nostræ salútis ampléctens: tales illic mártyres nobis cicatrícis suæ coróna monstrávit. Et quóniam sermo huc noster usque evásit, considerémus qua grátia secúndum Joánnem credíderint Apóstoli, qui gavísi sunt; secúndum Lucam quasi incréduli redarguántur: ibi Spíritum Sanctum accéperint, hic sedére in civitáte jubeántur, quoadúsque induántur virtúte ex alto. Et vidétur mihi ille quasi Apóstolus majóra et altióra tetigísse, hic sequéntia, et humánis próxima: hic histórico usus circúitu, ille compéndio. Nam etsi primo Lucas eos non credidísse dicat, póstea tamen credidísse demónstrat. Et si prima considerémus, contrária sunt: si sequéntia, certum est conveníre. Noli flere María: * Surréxit sicut dixit: præcédet vos in Galilæam: ibi eum vidébitis, allelúia, allelúia. V. Dum ergo fleret, inclinávit se, et prospéxit in monuméntum: et vidit duos Angelos in albis sedéntes, qui dicunt ei. — Surréxit.",
+"current": "<c>T</c>alem déxteram sibi locat, Pater ad déxteram locat, trophæum nostræ salútis ampléctens: tales illic mártyres nobis cicatrícis suæ coróna monstrávit. Et quóniam sermo huc noster usque evasit, considerémus qua grátia secúndum Joánnem crediderint Apóstoli, qui gavísi sunt; secúndum Lucam quasi incréduli redarguántur: ibi Spíritum Sanctum accéperint, hic sedére in civitáte iubeántur, quoadúsque induántur virtúte ex alto. Et vidétur mihi ille quasi Apóstolus majóra et altióra tetigisse, hic sequéntia et humánis próxima: hic histórico usus circúitu, ille compendio. Nam etsi primo Lucas eos non credidísse dicat, póstea tamen credidisse demonstrat. Et si prima considerémus, contrária sunt: si sequéntia, certum est convenire.",
+"page": "pdf pp. 681-684 — machine reading",
+"label_file": "labels_1924_tempora/feria_iii_infra_hebd_paschae__feria_tertia.json",
+"src": "labels"
+},
+{
+"date": "2027-03-30",
+"hour": "Matutinum",
+"slot": "l3",
+"1924": "Stetit, inquit, in médio eórum, et dixit: Pax vobis: ego sum, nolíte timére. Conturbáti vero, et contérriti, existimábant se spíritum vidére. Vidétur separátim se istis úndecim demonstrásse, sicut se Amaóni et Cléophæ seórsum jam véspere demonstráverat. Et quemádmodum isti duo, ita étiam vidéntur illi úndecim ad confirmándos réliquos conveníre potuísse. Dénique conturbáti sunt: et ídeo apéruit sensum, ut intellígerent ea, quæ scripta sunt. Spíritum autem Sanctum vel illis úndecim quasi perfectióribus insufflávit, et réliquis póstea tribuéndum esse promíttit: vel eísdem ibi insufflávit, hic spondet. Nec vidétur esse contrárium, cum divisiónes gratiárum sint. Ibi remittendórum grátia tribúta est peccatórum, quod esse vidétur augústius: et ídeo insufflátur a Christo. Lucas autem linguárum grátiam descrípsit effúsam.",
+"current": "<c>S</c>tetit, inquit, in médio eórum et dixit: Pax vobis: ego sum, nolíte timére. Conturbáti vero et contérriti, existimábant se spíritum vidére. Vidétur separatim se istis úndecim demonstrasse, sicut se Amaóni et Cléophæ seorsum jam véspere demonstráverat. Et quemádmodum isti duo, ita étiam vidéntur illi úndecim ad confirmándos réliquos convenire potuisse. Dénique conturbáti sunt: et ideo apéruit sensum, ut intelligerent ea quæ scripta sunt. Spíritum autem Sanctum vel illis úndecim quasi perfectióribus insufflávit, et réliquis póstea tribuéndum esse promíttit: vel eísdem ibi insufflávit, hic spondet. Nec vidétur esse contrárium. cum divisiones gratiárum sint. Ibi remittendórum grátia tribúta est peccatórum, quod esse vidétum augústius: et ideo insufflátur a Christo. Lucas autem linguarum grátiam descrípsit effúsam.",
+"page": "pdf pp. 681-684 — machine reading",
+"label_file": "labels_1924_tempora/feria_iii_infra_hebd_paschae__feria_tertia.json",
+"src": "labels"
+},
+{
+"date": "2027-03-30",
+"hour": "Matutinum",
+"slot": "r1",
+"1924": "R. j. Surréxit Dóminus de sepúlcro, allelúia: * Qui pro nobis pepéndit in ligno, allelúia. V. Læténtur cæli, et exsúltet terra ante fáciem Dómini. — Qui pro nobis.",
+"current": "<r>℟.</r> Surréxit Dóminus de sepúlcro, allelúia,\n* Qui pro nobis pepéndit in ligno, allelúia.\n<r>℣.</r> Læténtur cæli et exsultet terra ante fáciem Dómini.\n<r>℟.</r> Qui pro nobis pepéndit in ligno, allelúia.",
+"page": "pdf pp. 681-684 — machine reading",
+"label_file": "labels_1924_tempora/feria_iii_infra_hebd_paschae__feria_tertia.json",
+"src": "labels"
+},
+{
+"date": "2027-03-30",
+"hour": "Matutinum",
+"slot": "r2",
+"1924": "R. ij. Tulérunt Dóminum meum: et néscio ubi posuérunt eum. Dicit ei Angelus:",
+"current": "<r>℟.</r> Tulérunt Dóminum meum: et néscio ubi posuérunt eum. Dicit ei Angelus: Noli flere, María:\n* Surréxit sicut dixit: præcédet vos in Galilæam: ibi eum vidébitis, allelúia, allelúia.\n<r>℣.</r> Dum ergo fleret, inclinávit se et prospéxit in monuméntum: et vidit duos Angelos in albis sedéntes, qui dicunt ei.\n<r>℟.</r> Surréxit sicut dixit: præcédet vos in Galilæam: ibi eum vidébitis, allelúia, allelúia.",
+"page": "pdf pp. 681-684 — machine reading",
+"label_file": "labels_1924_tempora/feria_iii_infra_hebd_paschae__feria_tertia.json",
+"src": "labels"
+},
+{
+"date": "2027-03-30",
+"hour": "Matutinum",
+"slot": "r3",
+"1924": "R. iij. Expurgáte vetus ferméntum, ut sitis nova conspérsio: étenim Pascha nostrum immolátus est Christus: * Itaque epulémur in",
+"current": "<r>℟.</r> Expurgáte vetus ferméntum, ut sitis nova conspérsio: étenim Pascha nostrum immolátus est Christus:\n* Itaque epulémur in Dómino, allelúia.\n<r>℣.</r> Non in fermenta malitiæ et nequitiæ: sed in ázymis sinceritátis et veritátis.\n<r>℟.</r> Itaque epulémur in Dómino, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, * et Spirítui Sancto.\n<r>℟.</r> Allelúia.",
+"page": "pdf pp. 681-684 — machine reading",
+"label_file": "labels_1924_tempora/feria_iii_infra_hebd_paschae__feria_tertia.json",
+"src": "labels"
+},
+{
+"date": "2027-05-16",
+"hour": "Matutinum",
+"slot": "l1",
+"1924": "In illo témpore: Dixit Jesus discípulis suis: Si quis díligit me, sermónem meum servábit, et Pater meus díliget eum, et ad eum veniémus, et mansiónem apud eum faciémus. Et réliqua. Libet, fratres caríssimi, evangélicæ verba lectiónis sub brevitáte transcúrrere, ut post diútius líceat in contemplatióne tantæ solemnitáti immorári. Hódie namque Spíritus Sanctus repentíno sónitu super discípulos venit, mentésque carnálium in sui amórem permutávit, et foris apparéntibus linguis ígneis, in tus facta sunt corda flammántia: quia dum Deum in ignis visióne suscepérunt, per amórem suáviter arsérunt. Ipse namque Spíritus Sanctus amor est; unde et Joánnes dicit: Deus cáritas est. Qui ergo mente íntegra Deum desíderat, profécto jam habet, quem amat. Neque enim quisquam posset Deum dilígere, si eum, quem díligit, non habéret.",
+"current": "<c>I</c>n illo témpore: Dixit Jesus discípulis suis: Si quis díligit me, sermónem meum servábit, et Pater meus díliget eum, et ad eum veniémus, et mansiónem apud eum faciémus. Et réliqua.\n\nHomilía sancti Gregórii Papæ\n<r>Homilia 30 in Evangelia</r>\n<c>L</c>ibet, fratres caríssimi, evangélicæ verba lectiónis sub brevitáte transcúrrere, ut post diútius líceat in contemplatióne tantæ solemnitátis immorári. Hódie namque Spíritus Sanctus repentíno sónitu super discípulos venit, mentésque carnálium in sui amórem permutávit, et foris apparéntibus linguis ígneis, intus facta sunt corda flammántia; quia dum Deum in ignis visióne suscepérunt, per amórem suáviter arsérunt. Ipse namque Spíritus Sanctus amor est: unde et Joánnes dicit Deus cáritas est. Qui ergo mente íntegra Deum desíderat, profécto jam habet, quem amat. Neque enim quisquam posset Deum dilígere, si eum quem díligit, non habéret.",
+"page": "pdf pp. 758-771 — machine reading",
+"label_file": "labels_1924_tempora/in_vigilia_pentecostes__dominica_pentecostes.json",
+"src": "labels"
+},
+{
+"date": "2027-05-16",
+"hour": "Matutinum",
+"slot": "l3",
+"1924": "Sed vidéte quid Véritas dicat: Veniémus, et mansiónem apud eum faciémus. In quorúmdam étenim corda venit, et mansiónem non facit: quia per compunctiónem quidem Dei respéctum percípiunt, sed tentatiónis témpore hoc ipsum, quo compúncti fúerant, obliviscúntur: sicque ad penetránda peccáta rédeunt, ac si hæc mínime planxíssent. Qui ergo Deum vere díligit, qui ejus mandáta custódit, in ejus corde Dóminus et venit, et mansiónem facit: quia sic eum amor pénetrat Divinitáti, ut ab hoc amóre tentatiónis témpore non recédat. Ille ergo vere amat, cujus vidélicet mentem delectátio prava ex consénsu non súperat.",
+"current": "<c>S</c>ed vidéte quid Véritas dicat: Veniémus, et mansiónem apud eum faciémus. In quorúmdam étenim corda venit, et mansiónem non facit: quia, per compunctiónem quidem, Dei respéctum percípiunt, sed tentatiónis témpore hoc ipsum quo compúncti fúerant, obliviscúntur; sicque ad perpetránda peccáta rédeunt, ac si hæc mínime planxíssent.\nQui ergo Deum vere diligit, qui ejus mandáta custódit, in ejus corde Dóminus et venit et mansiónem facit: quia sic eum amor penetrat Divinitátis, ut ab hoc amóre tentatiónis témpore non recédat. Ille ergo vere amat, cujus vidélicet mentem delectatio prava ex consensu non súperat.",
+"page": "pdf pp. 758-771 — machine reading",
+"label_file": "labels_1924_tempora/in_vigilia_pentecostes__dominica_pentecostes.json",
+"src": "labels"
+},
+{
+"date": "2027-05-16",
+"hour": "Matutinum",
+"slot": "r1",
+"1924": "R. j. Dum compleréntur dies Pentecóstes, erant omnes páriter sedéntes, allelúia: et súbito factus est sonus de cælo, allelúia, * Tamquam spíritus veheméntis, et replévit totam domum, allelúia allelúia. V. Dum ergo essent in unum discípuli congregáti propter metum Judæórum, sonus repénte de cælo venit super eos. — Tamquam spíritus veheméntis.",
+"current": "<r>℟.</r> Cum compleréntur dies Pentecóstes, erant omnes páriter in eódem loco, allelúia: et súbito factus est sonus de cælo, allelúia,\n* Tamquam spíritus veheméntis, et replévit totam domum, allelúia, allelúia.\n<r>℣.</r> Dum ergo essent in unum discípuli congregáti propter metum Judæórum, sonus repénte de cælo, venit super eos.\n<r>℟.</r> Tamquam spíritus veheméntis, et replévit totam domum, allelúia, allelúia.",
+"page": "pdf pp. 758-771 — machine reading",
+"label_file": "labels_1924_tempora/in_vigilia_pentecostes__dominica_pentecostes.json",
+"src": "labels"
+},
+{
+"date": "2027-05-16",
+"hour": "Matutinum",
+"slot": "r2",
+"1924": "R. ij. Repléti sunt omnes Spíritu Sancto, et cœpérunt loqui, prout Spíritus Sanctus dabat éloqui illis: * Et convénit multitúdo dicéntium, allelúia. V. Loquebántur váriis linguis Apóstoli magnália Dei. — Et convénit multitúdo dicéntium, allelúia.",
+"current": "<r>℟.</r> Repléti sunt omnes Spíritu Sancto: et cœpérunt loqui, prout Spíritus Sanctus dabat éloqui illis:\n* Et convénit multitúdo dicéntium, allelúia.\n<r>℣.</r> Loquebántur váriis linguis Apóstoli magnália Dei.\n<r>℟.</r> Et convénit multitúdo dicéntium, allelúia.",
+"page": "pdf pp. 758-771 — machine reading",
+"label_file": "labels_1924_tempora/in_vigilia_pentecostes__dominica_pentecostes.json",
+"src": "labels"
+},
+{
+"date": "2027-05-16",
+"hour": "Matutinum",
+"slot": "r3",
+"1924": "R. iij. Spíritus Sanctus procédens a throno, Apostolórum péctora invisibíliter penetrávit, novum sanctificationis signum: * Ut in ore eórum ómnium génera nasceréntur linguárum, Allelúia. V. Advénit ignis divínus, non combúrens, sed illúminans: et tríbuit eis charísmatum dona. — Ut in ore eórum. — Glória. — Allelúia.",
+"current": "<r>℟.</r> Spíritus Sanctus, procédens a throno, Apostolórum péctora invisibíliter penetrávit novum sanctificatiónis signum:\n* Ut in ore eórum ómnium génera nasceréntur linguárum, allelúia.\n<r>℣.</r> Advénit ignis divínus, non combúrens, sed illúminans, et tríbuit eis charísmatum dona.\n<r>℟.</r> Ut in ore eórum ómnium génera nasceréntur linguárum, allelúia.\n<r>℣.</r> Glória Patri, et Fílio, * et Spirítui Sancto.\n<r>℟.</r> Allelúia.",
+"page": "pdf pp. 758-771 — machine reading",
+"label_file": "labels_1924_tempora/in_vigilia_pentecostes__dominica_pentecostes.json",
+"src": "labels"
+},
+{
+"date": "2027-07-11",
+"hour": "Laudes",
+"slot": "ant1",
+"1924": "Allelúia, Dóminus regnávit, decórem ñduit, allelúia, allelúia.",
+"current": "Allelúia, * Dóminus regnávit, decórem índuit, allelúia, allelúia.",
+"page": "pdf pp. 95-97 — machine reading",
+"label_file": "labels_1924_psalter/dominica_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2027-07-11",
+"hour": "Laudes",
+"slot": "ant4",
+"1924": "Tres púeri jussu regis in fornácem missi sunt, non timéntes flammam ignis, di-",
+"current": "Tres púeri * jussu regis in fornácem missi sunt, non timéntes flammam ignis, dicéntes: Benedíctus Deus, allelúia.",
+"page": "pdf pp. 95-97 — machine reading",
+"label_file": "labels_1924_psalter/dominica_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2027-07-11",
+"hour": "Laudes",
+"slot": "ant5",
+"1924": "Benedícam te in mea, Dómine: et in nó tuo levábo manus mea lelúia.",
+"current": "Allelúia, * laudáte Dóminum de cælis, allelúia, allelúia.",
+"page": "pdf pp. 95-97 — machine reading",
+"label_file": "labels_1924_psalter/dominica_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2027-07-11",
+"hour": "Laudes",
+"slot": "hymn",
+"1924": "Ecce jam noctis tenuátur umbra, Lucis auróra rútilans corúscat: / Nísibus totis rogitémus omnes Cunctipoténtem. / Ut Deus noster miserátus omnem / Pellat languórem, tríbuat salútem, / Donet et nobis, pietáte Patris, Regna polórum. / Præstet hoc nobis Déitas beáta / Patris, ac Nati, paritérque sancti / Spíritus, cujus réboat in omni Glória mundo. Amen.",
+"current": "<c>E</c>cce jam noctis tenuátur umbra,\nLucis auróra rútilans corúscat:\nNísibus totis rogitémus omnes\nCunctipoténtem:\n\n<h>U</h>t Deus nostri miserátus, omnem\nPellat languórem, tríbuat salútem,\nDonet et nobis pietáte Patris\nRegna polorum.\n\n<h>P</h>ræstet hoc nobis Déitas beáta\nPatris, ac Nati, paritérque Sancti\nSpíritus, cujus réboat in omni\nGlória mundo.\nAmen.",
+"page": "pdf pp. 95-97 — machine reading",
+"label_file": "labels_1924_psalter/dominica_ad_laudes.json",
+"src": "labels"
+},
+{
+"date": "2027-07-07",
+"hour": "Matutinum",
+"slot": "hymn",
+"1924": "Iste Conféssor Dómini sacrátus,/Festa plebs cujus célebrat per orbem,/Hódie lætus méruit secréta/Scándere cæli.//Qui pius, prudens, húmilis, pudícus,/Sóbrius, castus fuit et quiétus,/Vita dum præsens vegetávit ejus/Córporis artus.//Ob sacrum cujus méritum frequénter/Membra languéntum modo sanitáti,/Quólibet morbo fúerint graváta,/Restituúntur.//Unde nunc noster chorus in honórem/Ipsíus hymnum canit hunc libénter:/Ut piis ejus précibus juvémur,/Omne per ævum.//Sit salus illi, decus atque virtus,/Qui supra cæli résidens cacúmen,/Tótius mundi máchinam gubérnat/Trinus et unus./Amen.",
+"current": "<h>Hymnus</h>\n<c>I</c>ste Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per orbem,\nHódie lætus méruit secréta\nScándere cæli.\n\n<h>Q</h>ui pius, prudens, húmilis, pudícus,\nSóbrius, castus fuit et quiétus,\nVita dum præsens vegetávit ejus\nCórporis artus.\n\n<h>O</h>b sacrum cujus méritum frequénter\nMembra languéntum modo sanitáti,\nQuólibet morbo fúerint graváta,\nRestituúntur.\n\n<h>U</h>nde nunc noster chorus in honórem\nIpsíus hymnum canit hunc libénter:\nUt piis ejus précibus juvémur,\nOmne per ævum.\n\n<h>S</h>it salus illi, decus atque virtus,\nQui supra cæli résidens cacúmen,\nTótius mundi máchinam gubérnat\nTrinus et unus.\nAmen.",
+"page": "Brev. S.O.P. 1924, Commune, p. 75*",
+"label_file": "",
+"src": "fix"
+},
+{
+"date": "2027-03-10",
+"hour": "Matutinum",
+"slot": "hymn",
+"1924": "Iste Conféssor Dómini sacrátus,/Festa plebs cujus célebrat per orbem,/Hódie lætus méruit secréta/Scándere cæli.//Qui pius, prudens, húmilis, pudícus,/Sóbrius, castus fuit et quiétus,/Vita dum præsens vegetávit ejus/Córporis artus.//Ob sacrum cujus méritum frequénter/Membra languéntum modo sanitáti,/Quólibet morbo fúerint graváta,/Restituúntur.//Unde nunc noster chorus in honórem/Ipsíus hymnum canit hunc libénter:/Ut piis ejus précibus juvémur,/Omne per ævum.//Sit salus illi, decus atque virtus,/Qui supra cæli résidens cacúmen,/Tótius mundi máchinam gubérnat/Trinus et unus./Amen.",
+"current": "<h>Hymnus</h>\n<c>I</c>ste Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per orbem,\nHódie lætus méruit secréta\nScándere cæli.\n\n<h>Q</h>ui pius, prudens, húmilis, pudícus,\nSóbrius, castus fuit et quiétus,\nVita dum præsens vegetávit ejus\nCórporis artus.\n\n<h>O</h>b sacrum cujus méritum frequénter\nMembra languéntum modo sanitáti,\nQuólibet morbo fúerint graváta,\nRestituúntur.\n\n<h>U</h>nde nunc noster chorus in honórem\nIpsíus hymnum canit hunc libénter:\nUt piis ejus précibus juvémur,\nOmne per ævum.\n\n<h>S</h>it salus illi, decus atque virtus,\nQui supra cæli résidens cacúmen,\nTótius mundi máchinam gubérnat\nTrinus et unus.\nAmen.",
+"page": "Brev. S.O.P. 1924, Commune, p. 75*",
+"label_file": "",
+"src": "fix"
+},
+{
+"date": "2027-03-04",
+"hour": "Matutinum",
+"slot": "hymn",
+"1924": "Iste Conféssor Dómini sacrátus,/Festa plebs cujus célebrat per orbem,/Hódie lætus méruit secréta/Scándere cæli.//Qui pius, prudens, húmilis, pudícus,/Sóbrius, castus fuit et quiétus,/Vita dum præsens vegetávit ejus/Córporis artus.//Ob sacrum cujus méritum frequénter/Membra languéntum modo sanitáti,/Quólibet morbo fúerint graváta,/Restituúntur.//Unde nunc noster chorus in honórem/Ipsíus hymnum canit hunc libénter:/Ut piis ejus précibus juvémur,/Omne per ævum.//Sit salus illi, decus atque virtus,/Qui supra cæli résidens cacúmen,/Tótius mundi máchinam gubérnat/Trinus et unus./Amen.",
+"current": "<h>Hymnus</h>\n<c>I</c>ste Conféssor Dómini sacrátus,\nFesta plebs cujus célebrat per orbem,\nHódie lætus méruit secréta\nScándere cæli.\n\n<h>Q</h>ui pius, prudens, húmilis, pudícus,\nSóbrius, castus fuit et quiétus,\nVita dum præsens vegetávit ejus\nCórporis artus.\n\n<h>O</h>b sacrum cujus méritum frequénter\nMembra languéntum modo sanitáti,\nQuólibet morbo fúerint graváta,\nRestituúntur.\n\n<h>U</h>nde nunc noster chorus in honórem\nIpsíus hymnum canit hunc libénter:\nUt piis ejus précibus juvémur,\nOmne per ævum.\n\n<h>S</h>it salus illi, decus atque virtus,\nQui supra cæli résidens cacúmen,\nTótius mundi máchinam gubérnat\nTrinus et unus.\nAmen.",
+"page": "Brev. S.O.P. 1924, Commune, p. 75*",
+"label_file": "",
+"src": "fix"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Allelúía.",
+"current": "a lleluia",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "Ant.",
+"1924": "Regem ventúrum Dóminum, * Veníte adorémus.",
+"current": "prope est iam dominus venite adoremus",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Veníte, exsultémus Dómino, jubilémus Deo, salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei.",
+"current": "v enite exsultemus domino iubilemus deo salutari nostro praeoccupemus faciem eius in confessione et in psalmis iubilemus ei",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "Ant.",
+"1924": "Regem ventúrum Dóminum, Veníte adorémus.",
+"current": "prope est iam dominus venite adoremus",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Quóniam Deus magnus Dóminus, et Rex magnus super omnes deos: quóniam non repéllet Dóminus plebem suam: quia in manu ejus sunt omnes fines terræ, et altitúdines móntium ipse cónspicit.",
+"current": "q uoniam deus magnus dominus et rex magnus super omnes deos quoniam non repellet dominus plebem suam quia in manu eius sunt omnes fines terrae et altitudines montium ipse conspicit",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "Ant.",
+"1924": "Regem ventúrum Dóminum, Veníte adorémus.",
+"current": "prope est iam dominus venite adoremus",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Hódie, si vocem ejus audiéritis, nolíte obduráre corda vestra, sicut in exacerbatióne secúndum diem tentatiónis in desérto: ubi tentavérunt me patres vestri, probavérunt et vidérunt ópera mea.",
+"current": "h odie si vocem eius audieritis nolite obdurare corda vestra sicut in exacerbatione secundum diem tentationis in deserto ubi tentaverunt me patres vestri probaverunt et viderunt opera mea",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Quadragínta annis próximus fui generatióni huic, et dixi: Semper hi errant corde; ipsi vero non cognovérunt vias meas: quibus jurávi in ira mea: Si introíbunt in réquiem meam.",
+"current": "q uadraginta annis proximus fui generationi huic et dixi semper hi errant corde ipsi vero non cognoverunt vias meas quibus iuravi in ira mea si introibunt in requiem meam",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "Ant.",
+"1924": "Regem ventúrum Dóminum, Veníte adorémus.",
+"current": "prope est iam dominus venite adoremus",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "Ant.",
+"1924": "Regem ventúrum Dóminum, Veníte adorémus.",
+"current": "prope est iam dominus venite adoremus",
+"page": "Brev. S.O.P. 1924, p. 56 (pdf 134); p. 215 (pdf 293); p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Verbum supérnum pródiens",
+"current": "v erbum supernum prodiens",
+"page": "Brev. S.O.P. 1924, pp. 56-57 (pdf 134-135) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "A Patre olim éxiens, Qui natus orbi súbvenis Cursu declívi témporis:",
+"current": "qui natus orbi subvenis",
+"page": "Brev. S.O.P. 1924, pp. 56-57 (pdf 134-135) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Convertímini ad me, et salvi éritis. R. Deo grátias.",
+"current": "h aec dicit dominus deus convertimini ad me et salvi eritis",
+"page": "Brev. S.O.P. 1924, p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Ex quo honorábilis factus es in óculis meis, et gloriósus: ego diléxi te, et dabo hómines pro te, et pópulos pro ánima tua. Noli timére, quia ego tecum sum: ab oriénte addúcam semen tuum, et ab occidénte congregábo te. Dicam aquilóni: Da: et austro: Noli prohibére: affer fílios meos de longínquo, et fílias meas ab extrémis terræ. Hæc dicit...",
+"current": "ex quo honorabilis factus es in oculis meis et gloriosus ego dilexi te et dabo homines pro te et populos pro anima tua",
+"page": "Brev. S.O.P. 1924, p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Matutinum",
+"slot": "",
+"1924": "Et omnem, qui invocat novem meum, in glóriam meam creávi eum, formávi eum, et feci eum. Educ foras pópulum cæcum, et óculos habéntem: surdum, et aures ei sunt. Omnes gentes congregátæ sunt simul, et colléctæ sunt tribus: quis in vobis annúntiet istud, et quæ prima sunt audíre nos fáciet? dent testes eórum, justificéntur, et áudiant, et dicant: Vere. Hæc dicit...",
+"current": "omnes gentes congregatae sunt simul et collectae sunt tribus quis in vobis annuntiet istud et quae prima sunt audire nos faciet dent testes eorum",
+"page": "Brev. S.O.P. 1924, p. 235 (pdf 313) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "℟.",
+"1924": "De Petra desérti ad montem fíliæ Sion.",
+"current": "de petra deserti ad montem filia sion",
+"page": "Brev. S.O.P. 1924, p. 139 (pdf 217) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "",
+"1924": "Allelúía.",
+"current": "a lleluia",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "Ant.",
+"1924": "Deus légifer noster, Dóminus rex noster, ipse véniet, et salvábit nos.",
+"current": "dominus legifer noster dominus rex noster ipse veniet et salvabit nos",
+"page": "Brev. S.O.P. 1924, p. 4 (pdf 80); p. 146 (pdf 224); p. 240 (pdf 318) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "Ant.",
+"1924": "Deus légifer noster, Dóminus rex noster, ipse véniet, et salvábit nos.",
+"current": "dominus legifer noster dominus rex noster ipse veniet et salvabit nos",
+"page": "Brev. S.O.P. 1924, p. 4 (pdf 80); p. 146 (pdf 224); p. 240 (pdf 318) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "℣.",
+"1924": "Vox clamántis in desérto.",
+"current": "vox clamantis in deserto parate viam domini",
+"page": "Brev. S.O.P. 1924, p. 70 (pdf 148) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "℟.",
+"1924": "Paráte viam Dómini.",
+"current": "vox clamantis in deserto parate viam domini",
+"page": "Brev. S.O.P. 1924, p. 70 (pdf 148) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "s ecundo ut cum fulserit",
+"page": "Brev. S.O.P. 1924, p. 71 (pdf 149); p. 228 (pdf 306) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "",
+"1924": "Orémus.",
+"current": "o remus",
+"page": "Brev. S.O.P. 1924, p. 71 (pdf 149); p. 228 (pdf 306) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "",
+"1924": "Aurem tuam, quæsumus Dómine, précibus nostris accómmoda; et mentis nostræ ténebras grátia tuæ visitatiónis illústra. Qui vivis.",
+"current": "a urem tuam quaesumus domine precibus nostris accommoda et mentis nostrae tenebras gratia tuae visitationis illustra",
+"page": "Brev. S.O.P. 1924, p. 71 (pdf 149); p. 228 (pdf 306) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "s ecundo ut cum fulserit",
+"page": "Brev. S.O.P. 1924, p. 32 (pdf 110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "s ecundo ut cum fulserit",
+"page": "Brev. S.O.P. 1924, p. 47 (pdf 125) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Laudes",
+"slot": "",
+"1924": "Per Christum Dóminum nostrum.",
+"current": "ab aethre christus promicat",
+"page": "Brev. S.O.P. 1924, p. 48 (pdf 126) — read by eye (Joseph, 16 Dec 2026)"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "Allelúía.",
+"current": "a lleluia",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "℟.",
+"1924": "Jesu Christe Fili Dei vivi * Miserére nobis. Jesu Christe. V. Qui ventúrus es in mundum. Miserére nobis. Glória. Jesu Christe.",
+"current": "iesu christe fili dei vivi miserere nobis",
+"page": "Brev. S.O.P. 1924, p. 214 (pdf 292) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "℣.",
+"1924": "Exsúrge Dómine ádjuva nos.",
+"current": "exsurge christe adiuva nos",
+"page": "Brev. S.O.P. 1924, p. 30 (pdf 108) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster... Et ne nos indúcas in tentatiónem. R. Sed líbera nos a malo.",
+"current": "k yrie eleison christe eleison kyrie eleison",
+"page": "Brev. S.O.P. 1924, p. 31 (pdf 109) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "Orémus.",
+"current": "o remus",
+"page": "Brev. S.O.P. 1924, pp. 31-32 (pdf 109-110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "Dómine Deus omnípotens, qui ad princípium hujus diéi nos perveníre fecísti, tua nos hódie salva virtúte: ut in hac die ad nullum declinémus peccátum; sed semper ad tuam justítiam faciéndam nostra procédant elóquia, dirigántur cogitatiónes et ópera: Per Dóminum nostrum.",
+"current": "d omine deus omnipotens qui ad principium huius diei nos pervenire fecisti tua nos hodie salva virtute ut in hac die ad nullum declinemus peccatum sed semper ad tuam iustitiam faciendam nostra procedant eloquia dirigantur cogitationes et opera",
+"page": "Brev. S.O.P. 1924, pp. 31-32 (pdf 109-110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "℣.",
+"1924": "Dóminus vobíscum.",
+"current": "miserere nobis",
+"page": "Brev. S.O.P. 1924, p. 32 (pdf 110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "cum spiritu paraclito",
+"page": "Brev. S.O.P. 1924, p. 32 (pdf 110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "V. Pretiósa est in conspéctu Dómini. R. Mors Sanctórum ejus.",
+"current": "pretiosa in conspectu domini",
+"page": "Brev. S.O.P. 1924, p. 20 (pdf 98) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "V. Deus in adjutórium meum inténde. R. Dómine ad adjuvándum me festína.",
+"current": "deus in adiutorium meum intende",
+"page": "Brev. S.O.P. 1924, p. 20 (pdf 98) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "V. Réspice Dómine in servos tuos, et in ópera tua, et dírige fílios eórum. R. Et sit splendor Dómini Dei nostri super nos, et ópera mánuum nostrárum dírige super nos: et opus mánuum nostrárum dírige.",
+"current": "et sit splendor domini dei nostri super nos et opera manuum nostrarum dirige super nos et opus manuum nostrarum dirige",
+"page": "Brev. S.O.P. 1924, p. 20 (pdf 98) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "Requiéscant in pace. R. Amen.",
+"current": "requiescant in pace",
+"page": "Brev. S.O.P. 1924, p. 21 (pdf 99) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "℣.",
+"1924": "Dóminus vobíscum.",
+"current": "miserere nobis",
+"page": "Brev. S.O.P. 1924, p. 21 (pdf 99) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "cum spiritu paraclito",
+"page": "Brev. S.O.P. 1924, p. 21 (pdf 99) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "Orémus.",
+"current": "o remus",
+"page": "Brev. S.O.P. 1924, p. 21 (pdf 99) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Prima",
+"slot": "",
+"1924": "Actiónes nostras, quæsumus Dómine, aspirándo præveni et adjuvándo proséquere: ut cuncta nostra operátio a te semper incípiat, et per te cæpta finiátur: Per Christum Dóminum nostrum. R. Amen.",
+"current": "a ctiones nostras quaesumus domine aspirando praeveni et adiuvando prosequere ut cuncta nostra oratio et operatio a te semper incipiat et per te coepta finiatur",
+"page": "Brev. S.O.P. 1924, p. 21 (pdf 99) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "",
+"1924": "Allelúía.",
+"current": "a lleluia",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "Ant.",
+"1924": "Veni Dómine, et noli tardáre: reláxa facínora plebis tuæ Isræl.",
+"current": "veni domine et noli tardare relaxa facinora plebi tuae israel",
+"page": "Brev. S.O.P. 1924, p. 4 (pdf 80); p. 77 (pdf 155); p. 148 (pdf 226) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "Ant.",
+"1924": "Veni Dómine, et noli tardáre: reláxa facínora plebis tuæ Isræl.",
+"current": "veni domine et noli tardare relaxa facinora plebi tuae israel",
+"page": "Brev. S.O.P. 1924, p. 4 (pdf 80); p. 77 (pdf 155); p. 149 (pdf 227) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "",
+"1924": "Ecce dies véniunt, dicit Dóminus, et suscitábo David germen justum: et regnábit rex, et sápiens erit: et fáciet judícium et justítiam in terra.",
+"current": "e cce dies veniunt dicit dominus et suscitabo david germen iustum et regnabit rex et sapiens erit et faciet iudicium et iustitiam in terra",
+"page": "Brev. S.O.P. 1924, p. 77 (pdf 155) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "℟.",
+"1924": "Veni ad liberándum nos, Dómine Deus virtútum. Veni. V. Osténde fáciem tuam, et salvi érimus. Dómine. Glória Veni.",
+"current": "veni ad liberandum nos domine deus virtutum",
+"page": "Brev. S.O.P. 1924, p. 77 (pdf 155) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "",
+"1924": "Aurem tuam, quæsumus Dómine, précibus nostris accómmoda; et mentis nostræ ténebras grátia tuæ visitatiónis illústra. Qui vivis.",
+"current": "a urem tuam quaesumus domine precibus nostris accommoda et mentis nostrae tenebras gratia tuae visitationis illustra",
+"page": "Brev. S.O.P. 1924, p. 77 (pdf 155); p. 228 (pdf 306) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "℣.",
+"1924": "Dóminus vobíscum.",
+"current": "domine deus virtutum",
+"page": "Brev. S.O.P. 1924, p. 32 (pdf 110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "cum spiritu paraclito",
+"page": "Brev. S.O.P. 1924, p. 32 (pdf 110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "℣.",
+"1924": "Dóminus vobíscum.",
+"current": "domine deus virtutum",
+"page": "Brev. S.O.P. 1924, p. 47 (pdf 125) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Tertia",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "cum spiritu paraclito",
+"page": "Brev. S.O.P. 1924, p. 47 (pdf 125) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "Allelúía.",
+"current": "a lleluia",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "R ector potens, verax Deus, Qui témperas rerum vices,",
+"current": "r ector potens verax deus",
+"page": "Brev. S.O.P. 1924, pp. 149-151 (pdf 227-229) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "Splendóre mane ínstruis, Et ígnibus merídiem:",
+"current": "splendore mane instruis",
+"page": "Brev. S.O.P. 1924, pp. 149-151 (pdf 227-229) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "Psalmus 73, j",
+"current": "psalmi",
+"page": "Brev. S.O.P. 1924, pp. 149-151 (pdf 227-229) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "Psalmus 73, ij",
+"current": "psalmi",
+"page": "Brev. S.O.P. 1924, pp. 149-151 (pdf 227-229) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "Psalmus 73, iij",
+"current": "psalmi",
+"page": "Brev. S.O.P. 1924, pp. 149-151 (pdf 227-229) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "Ant.",
+"1924": "Tuam Dómine éxcita poténtiam, et veni ad salvandum nos.",
+"current": "tuam domine excite potentiam et veni ad salvandum nos",
+"page": "Brev. S.O.P. 1924, p. 4 (pdf 80); p. 80 (pdf 158); p. 150 (pdf 228) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "Ant.",
+"1924": "Tuam Dómine éxcita poténtiam, et veni ad salvandum nos.",
+"current": "tuam domine excite potentiam et veni ad salvandum nos",
+"page": "Brev. S.O.P. 1924, p. 4 (pdf 80); p. 80 (pdf 158); p. 150 (pdf 228) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "In diébus illis salvábitur Juda, et Israël habitábit confidénter : et hoc est nomen, quod vocábunt eum, Dóminus justus noster.",
+"current": "i n diebus illis salvabitur iuda et israel habitabit confidenter et hoc est nomen quod vocabunt eum dominus iustus noster",
+"page": "Brev. S.O.P. 1924, p. 80 (pdf 158) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "℟.",
+"1924": "Osténde nobis Dómine * Misericórdiam tuam. Osténde. V. Et salutáre tuum da nobis. Misericórdiam tuam. Glória. Osténde.",
+"current": "ostende nobis domine misericordiam tuam",
+"page": "Brev. S.O.P. 1924, p. 80 (pdf 158) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "",
+"1924": "Aurem tuam, quæsumus Dómine, précibus nostris accómmoda; et mentis nostræ ténebras grátia tuæ visitatiónis illústra. Qui vivis.",
+"current": "a urem tuam quaesumus domine precibus nostris accommoda et mentis nostrae tenebras gratia tuae visitationis illustra",
+"page": "Brev. S.O.P. 1924, p. 80 (pdf 158); p. 228 (pdf 306) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "cum spiritu paraclito",
+"page": "Brev. S.O.P. 1924, p. 32 (pdf 110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "℟.",
+"1924": "Et abundántia in túrribus tuis.",
+"current": "et salutare tuum da nobis",
+"page": "Brev. S.O.P. 1924, p. 47 (pdf 125) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Sexta",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "cum spiritu paraclito",
+"page": "Brev. S.O.P. 1924, p. 47 (pdf 125) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Nona",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Nona",
+"slot": "",
+"1924": "Allelúía.",
+"current": "a lleluia",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Nona",
+"slot": "",
+"1924": "Erit in novíssimis diébus præparátus mons domus Dómini in vértice móntium, et elevábitur super colles, et fluent ad eum omnes gentes.",
+"current": "e rit in novissimis diebus praeparatus mons domus domini in vertice montium et elevabitur super colles et fluent ad eum omnes gentes",
+"page": "Brev. S.O.P. 1924, p. 83 (pdf 161) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Nona",
+"slot": "℟.",
+"1924": "Super te Jerúsalem Oriétur Dóminus. Super te. V. Et glória ejus in te vidébitur. Oriétur. Glória. Super te.",
+"current": "super te ierusalem orietur dominus",
+"page": "Brev. S.O.P. 1924, p. 83 (pdf 161) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Nona",
+"slot": "",
+"1924": "Aurem tuam, quæsumus Dómine, précibus nostris accómmoda; et mentis nostræ ténebras grátia tuæ visitatiónis illústra. Qui vivis.",
+"current": "a urem tuam quaesumus domine precibus nostris accommoda et mentis nostrae tenebras gratia tuae visitationis illustra",
+"page": "Brev. S.O.P. 1924, p. 83 (pdf 161); p. 228 (pdf 306) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Nona",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "cum spiritu paraclito",
+"page": "Brev. S.O.P. 1924, p. 32 (pdf 110) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Nona",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "cum spiritu paraclito",
+"page": "Brev. S.O.P. 1924, p. 47 (pdf 125) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Nona",
+"slot": "",
+"1924": "Per Christum Dóminum nostrum.",
+"current": "orietur dominus",
+"page": "Brev. S.O.P. 1924, p. 48 (pdf 126) — read by eye (Joseph, 16 Dec 2026)"
+},
+{
+"date": "2026-12-17",
+"hour": "Vespera",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spíritui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Vespera",
+"slot": "",
+"1924": "Allelúía.",
+"current": "a lleluia",
+"page": "Brev. S.O.P. 1924, pdf 77; p. 73 (pdf 151) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Vespera",
+"slot": "",
+"1924": "Orémus.",
+"current": "o remus",
+"page": "Brev. S.O.P. 1924, p. 228 (pdf 306) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Vespera",
+"slot": "",
+"1924": "Aurem tuam, quæsumus Dómine, précibus nostris accómmoda; et mentis nostræ ténebras grátia tuæ visitatiónis illústra. Qui vivis.",
+"current": "a urem tuam quaesumus domine precibus nostris accommoda et mentis nostrae tenebras gratia tuae visitationis illustra",
+"page": "Brev. S.O.P. 1924, p. 228 (pdf 306) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Lectio I Petri. 5",
+"current": "lectio",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Fratres: Sóbrii estóte, et vigiláte: quia adversarius vester diábolus tamquam leo rúgiens círcuit,",
+"current": "f ratres sobrii estote et vigilate quia adversarius vester diabolus tamquam leo rugiens circuit quaerens quem devoret cui resistite fortes in fide tu autem domine miserere nostri",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "quærens quem dévoret: cui resístite fortes in fide. Tu autem Dómine miserére nostri. R. Deo grátias.",
+"current": "f ratres sobrii estote et vigilate quia adversarius vester diabolus tamquam leo rugiens circuit quaerens quem devoret cui resistite fortes in fide tu autem domine miserere nostri",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et vobis Fratres: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor vos oráre pro me.",
+"current": "c onfiteor deo omnipotenti et beatae mariae semper virgini et beato dominico patri nostro et omnibus sanctis et vobis fratres quia peccavi nimis cogitatione locutione opere et omissione mea culpa precor vos orare pro me",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Misereátur tui omnípotens Deus, et dimíttat tibi ómnia peccáta tua: líberet te ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat te ad vitam ætérnam.",
+"current": "m isereatur tui omnipotens deus et dimittat tibi omnia peccata tua liberet te ab omni malo salvet et confirmet in omni opere bono et perducat te ad vitam aeternam",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis, et tibi Pater: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor te oráre pro me.",
+"current": "c onfiteor deo omnipotenti et beatae mariae semper virgini et beato dominico patri nostro et omnibus sanctis et tibi pater quia peccavi nimis cogitatione locutione opere et omissione mea culpa precor te orare pro me",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Misereátur vestri omnípotens Deus, et dimíttat vobis ómnia peccáta vestra: líberet vos ab omni malo, salvet, et confírmet in omni",
+"current": "m isereatur vestri omnipotens deus et dimittat vobis omnia peccata vestra liberet vos ab omni malo salvet et confirmet in omni opere bono et perducat vos ad vitam aeternam",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Confíteor Deo omnipotenti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro et ómnibus Sanctis: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor beátam Maríam semper Vírginem, et beátum Domínicum Patrem nostrum, et omnes Sanctos oráre pro me.",
+"current": "c onfiteor deo omnipotenti et beatae mariae semper virgini et beato dominico patri nostro et omnibus sanctis et tibi pater quia peccavi nimis cogitatione locutione opere et omissione mea culpa precor te orare pro me",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Misereátur mei omnípotens Deus, et dimíttat mihi ómnia peccáta mea: líberet me ab omni malo, salvet, et confírmet in omni ópere bono, et perdúcat me ad vitam ætérnam. Amen.",
+"current": "m isereatur tui omnipotens deus et dimittat tibi omnia peccata tua liberet te ab omni malo salvet et confirmet in omni opere bono et perducat te ad vitam aeternam",
+"page": "Brev. S.O.P. 1924, pp. 48-49 (pdf 126-127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sæcula sæculórum. Amen. Allelúia.",
+"current": "sicut erat in principio et nunc et semper et in saecula saeculorum amen",
+"page": "Brev. S.O.P. 1924, p. 49 (pdf 127) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Tu in nobis es Dómine, et nomen sanctum tuum invocátum est super nos: ne derelínquas nos Dómine Deus noster.",
+"current": "t u in nobis es domine et nomen sanctum tuum invocatum est super nos ne derelinquas nos domine deus noster",
+"page": "Brev. S.O.P. 1924, p. 50 (pdf 128) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "℟.",
+"1924": "In manus tuas Dómine Comméndo spíritum meum. In manus. V. Redemísti me Dómine, Deus veritátis. Comméndo. Clória. In manus.",
+"current": "in manus tuas domine commendo spiritum meum",
+"page": "Brev. S.O.P. 1924, p. 50 (pdf 128) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Procul recédant sómnia Et nóctium phantásmata: Hostémque nostrum cómprime,",
+"current": "hostemque nostrum comprime",
+"page": "Brev. S.O.P. 1924, p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Ne polluántur córpora. Præsta Pater omnípotens, Per Jesum Christum Dóminum,",
+"current": "per iesum christum dominum",
+"page": "Brev. S.O.P. 1924, p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Qui tecum in perpétuum Regnat cum Sancto Spíritu. Amen.",
+"current": "regnat cum sancto spiritu",
+"page": "Brev. S.O.P. 1924, p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "Ant.",
+"1924": "Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in in pace.",
+"current": "salva nos domine vigilantes custodi nos dormientes ut vigilemus cum christo et requiescamus in pace",
+"page": "Brev. S.O.P. 1924, p. 4 (pdf 80); p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "Ant.",
+"1924": "Salva nos Dómine vigilántes, custódi nos dormiéntes: ut vigilémus cum Christo, et requiescámus in in pace.",
+"current": "salva nos domine vigilantes custodi nos dormientes ut vigilemus cum christo et requiescamus in pace",
+"page": "Brev. S.O.P. 1924, p. 4 (pdf 80); p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "℟.",
+"1924": "Et cum spíritu tuo.",
+"current": "regnat cum sancto spiritu",
+"page": "Brev. S.O.P. 1924, p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Orémus.",
+"current": "o remus",
+"page": "Brev. S.O.P. 1924, p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Vísita, quæsumus Dómine, habitatiónem istam, et omnes insídias inimíci ab ea longe repélle: et Angeli tui sancti habitántes in ea nos in pace custódiant, et benedíctio tua sit super nos semper. Per Dóminum. Dóminus vobíscum. R. Et cum spíritu tuo.",
+"current": "v isita quaesumus domine habitationem istam et omnes insidias inimici ab ea longe repelle et angeli tui sancti habitantes in ea nos in pace custodiant et benedictio tua sit super nos semper",
+"page": "Brev. S.O.P. 1924, p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Benedíctio Dei omnipoténtis Patris, et Fílii, et Spíritus sancti descéndat super vos, et máneat semper. R. Amen.",
+"current": "given by the prior without chant not on maundy thursday and good friday benedictio dei omnipotentis patris et filii et spiritus sancti descendat super vos et maneat semper",
+"page": "Brev. S.O.P. 1924, p. 51 (pdf 129) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "Ant.",
+"1924": "Salve Regína, mater misericórdiæ: vita, dulcédo et spes nostra, salve. Ad te clamámus éxsules fílii Hevæ. Ad te suspirámus geméntes et flentes in hac lacrimárum valle. Eia ergo advocáta nostra, illos tuos misericórdes óculos ad nos convérte; et Jesum benedíctum fructum ventris tui nobis post hoc exílium osténde. O clemens, o pia, o dulcis Virgo Maria.",
+"current": "salve regina mater misericordiae vita dulcedo et spes nostra salve ad te clamamus exsules filii hevae ad te suspiramus gementes et flentes in hac lacrimarum valle eia ergo advocata nostra illos tuos misericordes oculos ad nos converte et iesum benedictum fructum ventris tui nobis post hoc exsilium ostende o clemens o pia o dulcis virgo maria",
+"page": "Brev. S.O.P. 1924, p. 47 (pdf 125) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "℣.",
+"1924": "Dignáre me laudáre te Virgo sacráta. T. P. Allelúia.",
+"current": "dignare me laudare te virgo sacrata",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "℟.",
+"1924": "Da mihi virtútem contra hostes tuos. T. P. Allelúia.",
+"current": "da mihi virtutem contra hostes tuos",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Orémus.",
+"current": "o remus",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Concéde nos fámulos tuos, Quæsumus Dómine Deus, perpétua mentis et córporis salúte gaudére: et gloriósa beátæ Maríæ semper Vírginis intercessióne a præsénti liberári tristítia, et ætérna pérfrui lætítia. Per.",
+"current": "c oncede nos famulos tuos quaesumus domine deus perpetua mentis et corporis salute gaudere et gloriosa beatae mariae semper virginis intercessione a praesenti liberari tristitia et aeterna perfrui laetitia per christum dominum nostrum",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "Ant.",
+"1924": "O lumen Ecclésiæ, doctor veritáti, rosa patiétiæ, ebur castitáti, aquam sapiéntiæ propinásti gratis: prædicátor grátiæ nos junge beáti. T. P. Allelúia.",
+"current": "o lumen ecclesiae doctor veritatis rosa patientiae ebur castitatis aquam sapientiae propinasti gratis praedicator gratiae nos iunge beatis",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "℣.",
+"1924": "Ora pro nobis beáte Pater Domínice. T. P. Allelúia.",
+"current": "ora pro nobis beate pater dominice",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "℟.",
+"1924": "Ut digni... T. P. Allelúia.",
+"current": "a lleluia",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Orémus.",
+"current": "o remus",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+},
+{
+"date": "2026-12-17",
+"hour": "Completorium",
+"slot": "",
+"1924": "Concéde, quæsumus omnípotens Deus: ut qui peccatórum nostrórum póndere prémimur, beáti Domínici Confessóris tui, Patris nostri, patrocínio sublevémur. Per.",
+"current": "c oncede quaesumus omnipotens deus ut qui peccatorum nostrorum pondere premimur beati dominici confessoris tui patris nostri patrocinio sublevemur per christum dominum nostrum",
+"page": "Brev. S.O.P. 1924, p. 52 (pdf 130) — machine reading, not yet checked against the book"
+}
+]

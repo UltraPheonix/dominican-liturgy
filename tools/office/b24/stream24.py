@@ -1,0 +1,112 @@
+"""The raw page readings of the Breviarium S.O.P. 1924 (b24pages/breviarium_1924/pNNNN.json: the laptop reader's blocks in
+reading order) as one stream of blocks, each with its pdf page, for the places where the labels lack something or label it
+wrongly (16 Dec 2026).
+
+  - running heads and pictures are left out;
+  - pdf 89 and 90 are second, worse scans of book pp. 13 and 12 (pdf 91 and 88): left out;
+  - the text is cleaned as the labels are (src24.clean: words broken at a line end joined, the flex written †) and Joseph's
+    eye-check answers for that pdf page are applied (src24.apply_eye).
+
+book(pdf) gives the printed page number: pdf 78-89 -> pp. 2-13, pdf 91 on -> p. pdf-78 (pdf 134 = p. 56, pdf 293 = p. 215);
+the Rubricae generales (pdf <= 72) carry bracketed numbers and are cited by their own § and page.
+"""
+import json, os, re
+import src24
+PAGES = os.environ.get('B24PAGES', '/home/claude/b24pages/breviarium_1924')
+DUP = {89, 90}
+
+def book(pg):
+    if 78 <= pg <= 89: return pg - 76
+    if pg >= 91: return pg - 78
+    return None
+
+def geometric(bl):
+    """the page's blocks in reading order by their place on the page: the reader's own order is sometimes wrong where a
+    column ends in a heading (pdf 250: the Sext hymn of the left column read after the right column). Two columns: the page
+    is cut into bands at any block that spans both columns; in each band the left column, then the right, top to bottom."""
+    body = [b for b in bl if b.get('category') not in ('Page-header', 'Picture', 'Page-footer')]
+    if not body: return bl
+    lo = min(b['bbox'][0] for b in body); W = max(b['bbox'][2] for b in body) - lo     # scans differ in scale
+    xr = [b['bbox'][0] for b in body if b.get('category') == 'Text' and b['bbox'][0] > lo + 0.4 * W]
+    if not xr: return sorted(bl, key=lambda b: b['bbox'][1])
+    split = min(xr) - 10                                           # where the right column begins
+    # a block over both columns, or a heading centred on the gutter ("APPENDIX", pdf 285)
+    full = lambda b: (b['bbox'][0] < split - 0.15 * W and b['bbox'][2] > split + 0.04 * W) or \
+        (b.get('category') == 'Section-header' and abs((b['bbox'][0] + b['bbox'][2]) / 2 - split) < 0.12 * W)
+    out = []; band = []
+    def flush():
+        L = sorted([b for b in band if b['bbox'][0] < split], key=lambda b: b['bbox'][1])
+        R = sorted([b for b in band if b['bbox'][0] >= split], key=lambda b: b['bbox'][1])
+        out.extend(L + R); band.clear()
+    for b in sorted(bl, key=lambda b: b['bbox'][1]):
+        if full(b): flush(); out.append(b)
+        else: band.append(b)
+    flush()
+    return out
+
+_VOC = None
+def vocab():
+    """the words of the whole book as read (lower case), to tell a drop capital set apart ("E cce", "C ónditor") from a word
+    of one letter ("A solis ortu", "E sursum")"""
+    global _VOC
+    if _VOC is None:
+        _VOC = {}
+        for f in os.listdir(PAGES):
+            if not f.endswith('.json'): continue
+            try: bl = json.loads(open(os.path.join(PAGES, f), encoding='utf-8').read(), strict=False)
+            except ValueError: continue
+            for b in bl:
+                for w in re.findall(r'[^\W\d_]+', b.get('text', '')): _VOC[w.lower()] = _VOC.get(w.lower(), 0) + 1
+    return _VOC
+
+def dropcap(t):
+    m = re.match(r'^([A-Z]) ([a-zæœáéíóúýǽ][^\W\d_]*)(.*)$', t, re.S)
+    if m and vocab().get((m.group(1) + m.group(2)).lower(), 0) >= max(5, 10 * vocab().get(m.group(2), 0)):
+        return m.group(1) + m.group(2) + m.group(3)
+    return t
+
+_RAW = {}
+def page(pg):
+    """the blocks of one pdf page: [{'pg', 'cat', 't', 'x'}]"""
+    if pg in _RAW: return _RAW[pg]
+    out = []
+    p = os.path.join(PAGES, 'p%04d.json' % pg)
+    if pg not in DUP and os.path.exists(p):
+        for b in geometric(json.loads(open(p, encoding='utf-8').read(), strict=False)):
+            if b.get('category') in ('Page-header', 'Picture', 'Page-footer', 'Table') or not b.get('text', '').strip(): continue      # Table: the library's stamp (pdf 111)
+            used = []
+            t = src24.apply_eye(dropcap(src24.clean(b['text'])), pg, pg, used)
+            out.append({'pg': pg, 'cat': b['category'], 't': t, 'x': b['bbox'][0], 'eye': used})
+    _RAW[pg] = out
+    return out
+
+def blocks(a, b):
+    out = []
+    for pg in range(a, b + 1): out.extend(page(pg))
+    return out
+
+def cite(pages, machine=True):
+    pages = sorted(set(p for p in pages if p))
+    if not pages: return ''
+    def one(r):
+        a, b = r
+        bp = book(a), book(b)
+        pdf = 'pdf %d' % a if a == b else 'pdf %d-%d' % (a, b)
+        if bp[0] is None: return pdf
+        return ('p. %d' % bp[0] if a == b else 'pp. %d-%d' % bp) + ' (' + pdf + ')'
+    rs = []
+    for p in pages:
+        if rs and p == rs[-1][1] + 1: rs[-1][1] = p
+        else: rs.append([p, p])
+    s = 'Brev. S.O.P. 1924, ' + '; '.join(one(r) for r in rs)
+    return s + (' — machine reading, not yet checked against the book' if machine else '')
+
+def find(a, b, start, end=None, incl_end=True, after=0):
+    """the blocks from the first whose text matches start (regex) to the first after it matching end; None if absent"""
+    bl = blocks(a, b)
+    i = next((k for k, x in enumerate(bl) if k >= after and re.search(start, x['t'])), None)
+    if i is None: return None
+    if end is None: return bl[i:i + 1]
+    j = next((k for k in range(i + 1, len(bl)) if re.search(end, bl[k]['t'])), None)
+    if j is None: return None
+    return bl[i:j + 1] if incl_end else bl[i:j]

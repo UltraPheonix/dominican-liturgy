@@ -1,0 +1,37 @@
+[
+ {
+  "date": "2026-12-17",
+  "hour": "Matutinum",
+  "slot": "Benedictiones",
+  "question": "Which of the Benedictions (p. [pdf 76]: I, II or III Nocturn) are given before the three lessons of a ferial Office? The Breviary prints the sets without a rule for the Offices of three lessons.",
+  "page": "Brev. S.O.P. 1924, pdf 76"
+ },
+ {
+  "date": "2026-12-17",
+  "hour": "Matutinum",
+  "slot": "Responsoria",
+  "question": "p. 215 (pdf 293): \"Responsoria Historiæ Dominicalis dicantur etiam in Feriis per Adventum secundum ordinem Nocturnorum\" — which Nocturn's three responsories on which feria (Mon/Thu I, Tue/Fri II, Wed/Sat III, as in the Roman use, or another order)?",
+  "page": "Brev. S.O.P. 1924, pp. 214-215 (pdf 292-293), In Officio feriali per Adventum"
+ },
+ {
+  "date": "2026-12-17",
+  "hour": "Laudes",
+  "slot": "antiphons",
+  "question": "Lauds: the proper antiphons are said \"super Psalmos Feriales consuetos\" (p. 239, pdf 317); the psalms are those of the second place (p. 215, pdf 293). Before the psalm the site shows each antiphon in full: the book marks no point where an antiphon is only begun.",
+  "page": "Brev. S.O.P. 1924, pp. 215, 239 (pdf 293, 317)"
+ },
+ {
+  "date": "2026-12-17",
+  "hour": "Laudes",
+  "slot": "Capitulum",
+  "question": "The chapters of Lauds, Terce, Sext, None and Vespers are printed without \"R. Deo grátias\" (it is printed only at Compline, p. 50): is it answered after every chapter? Not added.",
+  "page": "Brev. S.O.P. 1924, pp. 50, 69, 77, 87 (pdf 128, 147, 155, 165)"
+ },
+ {
+  "date": "2026-12-17",
+  "hour": "Prima",
+  "slot": "Preces",
+  "question": "Prime: the Preces (p. 31, pdf 109) say \"Deinde Confíteor et Misereátur, ut supra\": the site shows that line as printed, not the Confiteor written out again.",
+  "page": "Brev. S.O.P. 1924, p. 31 (pdf 109)"
+ }
+]
