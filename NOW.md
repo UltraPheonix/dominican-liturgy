@@ -69,40 +69,18 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   results/eyecheck_breviarium_1924.jsonl (never overwrite) and rebuild the affected days. 7 known corrections: mt/key_fixed.json.
   Then the 13,469 unchecked words on results/eyesheets/*.
 
-## 4. Next steps, in order (16 Dec 23:12 plan; RESUME HERE: step 1b-1d, helpers F1b/H2d/C running)
-Joseph 16 Dec 23:09-23:12: get the whole 1954 Office live tonight, zero accuracy sacrificed; skip English restoration
-("English in preparation", never Latin); days go live after the gate, marked, then a weekly Wednesday-night scheduled task
-does the full five-step check (RULES.md § 2, TODO § 6). Tonight's plan: (1) Dec-Jan fixed and pushed [F1b in /tmp/wt-h1,
-H2d phase 1 in /tmp/wt-h2]; (2) sancti24 for the whole year [H2d phase 2, test Feb 2027]; (3) tools/build_all.sh +
-compare_ordo44 widened [C in /tmp/wt-c, Sonnet], then the whole-year build and checks on the laptop; (4) Sundays and ferias
-per annum. Notes: /tmp/handoff_f1b.md, /tmp/handoff_h2d.md, /tmp/handoff_c.md; quotes /tmp/pagequotes.md.
-v503 (16 Dec 23:40): 17 Dec-13 Jan pushed from F1b checkpoint 86fd5367 (4, 9, 10 Jan held back). Scope now: F1b = tempora24.py locator
-(Sundays/ferias per annum, Advent before 17 Dec) reusing H2 sunday_office(); H2d = sancti24 whole year; S3 = season24.py
-(Septuagesima-Pentecost octave) in /tmp/wt-s3. Notes /tmp/handoff_{f1b,h2d,s3}.md. Builds run on the laptop once written.
-Step 1a DONE 16 Dec 23:04: pass.sh exit 0; check54 17 Dec-13 Jan: 17-23 Dec only EN-LATIN errors; 01-04 TEDEUM-RANK +
-RESP-REPEAT; 01-09/10 DOXOLOGY (Holy Family strophe). "in in pace" settled by RULES § 2 (misprint, p. 388), F1b applying.
-Older detail below:
-Put these steps in your task list at the start; tick TODO.md (date + version) as items finish; rewrite this section at every save.
-1. Fix the live 1954 days and push (17-23 Dec first).
-   a. `cd /tmp/wt-h1 && bash /tmp/h1/pass.sh` (full rebuild with F1's fixes; its sancti24 days use the OLD sancti24, ignore them),
-      then `python3 tools/check/check54.py 2026-12-17 2026-12-18 ... 2027-01-13` on the Dec/early-Jan dates: only EN-LATIN may fail.
-   b. F1's left items (handoff_f1.md "Not done"): en_corpus.json (restore the 235 English lines); EN-LATIN headings (ask Joseph
-      whether "Cap. 2" / "Eccli. 45" count as Latin; meanwhile "English in preparation"); Prime-R. ruling into questions.json;
-      Holy Family strophe (pp. 347, 368, pdf 425, 446) vs checker DOXOLOGY; 01-04 Te Deum + ninth responsory (p. 343, pdf 421);
-      "ut u pra" -> "ut supra" (p. 51); Compline after Septuagesima: fix the shared row in assemble24.compline (p. 49) and drop
-      H2's local compline_sept workaround if it becomes redundant (output must not change otherwise).
-   c. Decide H2's 4 disputed checker findings by the page (§ 2): fix the builder, or show the page to justify the checker
-      being wrong and record it (the checker is changed only with the page quoted).
-   d. Integrate in a fresh worktree from origin/main: wt-h1's files + wt-h2's sancti24.py; merge questions.json/xcheck.json rows;
-      rebuild: assemble24 12-17..12-23 --data; proper24 2026-12-24v; merge_eve; assemble24 12-24 --data; proper24 12-25..12-30,
-      2026-12-31v, 01-01, 01-04..01-13 (and 01-05v) --data; sancti24 2027-01-14..2027-01-31 --data. Then all § 7 checks; push.
-2. Haiku r005-r099; Opus on disagreements; apply corrections; rebuild.
-3. 2027 trial run again on the laptop after step 1 (last: built 31, clean 29, flagged 1, failed 11, not handled 324),
-   then the whole-year saints run there.
-4. Sort the 79 day-by-day disagreements with the Ordo 1944 (tools/check/out/office54_days.json) by page.
-5. 12-31 (St Silvester), 01-02 (Bl. Stephana), 01-03 (Holy Name + Zdislava; 1962 Breviary on the laptop pdfs/).
-6. Next kinds of day: Sundays/ferias per annum, Septuagesima-Lent, Holy Week, Paschaltide, Pentecost, Our Lady's Saturdays,
-   Advent before 17 Dec.
+## 4. Next steps (17 Dec 00:45; Joseph: no helpers, Claude alone until the whole year can be built, then stop)
+State: live 1954 = 17-30 Dec, 1 Jan, 4-31 Jan (v503-v508). Integration worktree /tmp/wt-j (= origin/main + checker S0205).
+All builders merged on main: assemble24 (17-24 Dec), proper24 (25 Dec-13 Jan), sancti24 (H2d phase 3: saints, label-driven),
+tempora24 (F1b/F1c: Sundays/ferias after Pentecost; `tempora24.py build DATES [--out DIR]`), season24 (S3: Lent ferias).
+Full rebuild of the live days: /tmp/pass_j.sh (run twice: English fills in on the 2nd pass; Latin identical).
+Whole-year trial: /tmp/yr/yearrun.py YYYY-MM... (sancti -> tempora -> season, dry, check54; "in præparatione" = incomplete).
+Helper notes (read for the details of each builder's gaps): /tmp/handoff_h2d.md (saints: Commons, ranks, Lent feasts),
+/tmp/handoff_f1c.md (after Pentecost: I Vespers of next feast, November rule, Advent), /tmp/handoff_s3.md (Lent..Pentecost).
+Order: (1) saints' Commons and ranks (most days); (2) I Vespers of the next feast for ferias/Sundays; (3) Lent..Pentecost
+kinds; (4) Advent before 17 Dec, Ember days, vigils, octaves, BVM Saturdays; (5) 1962 feasts, missing pages (1909 text);
+(6) 31 Dec, 2, 3 Jan. Then whole-year build nightly on the laptop (tools/build_all.sh from /tmp/c_keep, not yet pushed).
+Known: page citations are checked (PAGE-CITE, tools/check/data/pagehead1924.json); reader drops the s of "-tátis".
 
 ## 5. Open questions for Joseph
 - p. 51 prints "requiescámus in in pace" (printer's error; p. 388 has "in pace"): correct or keep?
