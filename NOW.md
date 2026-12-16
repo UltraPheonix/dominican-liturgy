@@ -1,7 +1,7 @@
 # NOW: read this first in every chat; update it and push it before ending
 
 Last updated: 16 Dec 2026, 20:50 Rome, after v495 (all helpers stopped and saved) (live = v494). Older handoff (Nov): tools/HANDOFF.md (history only).
-Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office). Read only the sections you need.
+Rules: RULES.md (all standing rules; read it). Master list: TODO.md (§ 5 eye check, § 6 the 1954 Office); read only the sections you need.
 
 ## 0. Setup in a fresh chat (tested 16 Dec: restores the work byte for byte)
 1. Repo: add it with push access; clone to /home/claude/dominican-liturgy (some tools expect that path).
@@ -109,7 +109,7 @@ Put these steps in your task list at the start; tick TODO.md (date + version) as
 - Pages missing from the 1924 scan: 868-869, 928-929, 936-937, 1328-1329, 126*-127*, 132*-133*, last part 32-33
   (use the 1909 text, marked "1924 page missing from the scan").
 
-## 7. Rules, credits, limits (always)
+## 7. Rules, credits, limits (always; the full set is in RULES.md)
 - Zero mistakes. Dominican books only; never invent text or chant. Every decision cites § and page, checked on the page image.
   Settle from the book; ask Joseph only what the book does not settle. Machine text stays marked; AI English marked "AI";
   never Latin in the English column. TODO.md: tick with date and version, never delete.

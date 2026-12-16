@@ -4,6 +4,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 "Status" sections of tools/OFFICE_GOAL.md) are history; anything still open in them is copied here.
 
 ## Rules for this list (Joseph, 13 Dec 2026)
+0. All standing project rules are collected in RULES.md (16 Dec 2026); the current state and resume point are in NOW.md.
 1. **When a task is done, it is checked off here in the same push**: `- [x]`, with the date and the site version,
    e.g. `- [x] … (done 14 Dec 2026, v470)`. Never delete a task. If it is dropped, check it and say why.
 2. "Done" means done by the project rules: Dominican books only, nothing invented, every line checked against the page,
