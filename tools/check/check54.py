@@ -236,7 +236,7 @@ def want_tedeum(ctx):
     """Te Deum from the book (independent of the engine): -> (bool, reason) or None"""
     e = ctx.e; cls, season, key, grade = e['cls'], e['season'], e['key'], e.get('grade') or ''
     if key in TRIDUUM or cls == 'DEF': return False, 'Triduum / All Souls'
-    if key == 'S1228' and ctx.dow != 0: return False, 'Holy Innocents on a weekday (p. 293)'
+    if key == 'S1228' and ctx.dow != 0 and cls != 'OCTD': return False, 'Holy Innocents on a weekday (p. 293)'   # not the octave day: p. 342 (pdf 420), 4 Jan: "Canticum Te Deum laudámus." (image, 16 Dec)
     if key == 'Dec24': return False, 'Vigil of Christmas (p. 250)'
     if key in ('Jan5a', 'Pasc6s'): return True, 'Vigil of the Epiphany (p. 346) / of Pentecost (p. 677, ruling)'
     if cls.startswith('SUN'): return (season not in ('adv',) + SEPT), 'Sunday: not in Advent nor Septuagesima-Easter (p. 9, p. 394)'
@@ -452,6 +452,7 @@ def _(c, r, h, txt):
     else:
         ea = easter(c.dt.year); n = (c.dt - ea).days
         if 7 <= n <= 38 and not (n == 38 and h in ('Vespera', 'Completorium')): want = 'Qui surrexísti a mórtuis'   # Low Sunday .. None before the I Vespers of the Ascension
+    if o.get('key') == 'Epi1' and h != 'Vespera': want = 'Jesu, tuis obédiens'   # Holy Family: the "nisi aliter notetur" of p. 347; p. 368 (pdf 446): "Sic terminantur Hymni ad Completorium et per Horas" (image, 16 Dec)
     if not want: return None
     bad = []
     for x in c.R[h]:
@@ -552,7 +553,7 @@ def _(c, r, h, txt):
     last = rows[idx[-1]]['lx']; m = re.search(r'℟\.\s*([^\n*]{10,30})', last)
     after = '\n'.join(x['lx'] for x in rows[idx[-1] + 1:])
     rep = bool(m) and fold(m.group(1)[:18]) in fold(after)
-    must = c.e['cls'] in ('S', 'SD', 'BVM') or (c.e['cls'] in ('INOCT', 'OCTD') and (c.e.get('grade') or '') == 'simplex') or c.e['key'] == 'S1228'
+    must = c.e['cls'] in ('S', 'SD', 'BVM') or (c.e['cls'] in ('INOCT', 'OCTD') and (c.e.get('grade') or '') == 'simplex') or (c.e['key'] == 'S1228' and c.e['cls'] != 'OCTD')   # octave day has the Te Deum, p. 342 (pdf 420)
     if must: return rep, 'no Te Deum: the last responsory must be said again "usque ad Versum exclusive" (§ XVI.1, XXI.2, XXV.1; p. 293 for the Innocents)'
     if c.e['cls'] in ('FER', 'FERM', 'FERP', '3L') or (c.e['cls'] == 'VIG' and c.e['key'] not in ('Dec24', 'Jan5a', 'Pasc6s')):
         return not rep, 'feria / common vigil / three lessons: "nec ultimum R. resumitur" (p. 399), but it is said again'

@@ -1,13 +1,13 @@
 {
  "o54_days": {
-  "b24a": 30,
+  "b24a": 33,
   "b24": 50,
-  "old": 346,
+  "old": 343,
   "total": 426
  },
  "o54_built_pieces": {
-  "machine": 3771,
-  "eye": 401
+  "machine": 4121,
+  "eye": 442
  },
  "o54_audit": {
   "rows": 87,
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 504,
- "updated": "2026-12-16T22:34Z"
+ "version": 505,
+ "updated": "2026-12-16T22:36Z"
 }
