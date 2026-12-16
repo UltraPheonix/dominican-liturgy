@@ -62,6 +62,18 @@ Hour against the book. 5. Rebuilds are byte-identical and the browser check (too
 - Models: Opus only for rubric rulings, builder/engine changes, the checker and second review; Sonnet for routine code and
   running checks; Haiku for searches and lists. A cheaper model takes over a task only after a blind test shows no loss.
 - Crop the one line needed instead of reading whole pages. Short replies, no recaps. Long chats cost more per message.
+- Working habits for Claude and every helper (16 Dec 2026, Joseph: "reduce credit usage and make this faster without reducing
+  ANY accuracy"). If one of these would cost accuracy, don't apply it:
+  1. Never print big files or JSON into context: grep -n, sed ranges, or a script that prints only counts, diffs or needed lines.
+  2. Builds and checks write to a log; print only the summary and failures.
+  3. While iterating, rebuild and check only the touched days; the full rebuild + full check + byte-identical second build
+     is the gate at the end, unchanged.
+  4. Find a passage in the book text first (grep b24pages, b1924, labels), then render only that page to confirm the wording.
+  5. Shared quote file /tmp/pagequotes.md (append under flock): grep it before rendering a page; append every rubric read on
+     the image, verbatim with page and pdf page; read the image yourself if the decision hinges on a word not in the quote.
+  6. Verify changes by diffing data/office files before/after; print only changed lines.
+  7. Parallel independent tool calls; don't reread files; terse notes and reports.
+  8. Claude does not poll helpers; it waits for their reports and reads only the result section of a handoff note.
 
 ## 7. The laptop (details: tools/WORKING.md)
 - Joseph's Mac (M4 Max), ~/Desktop/overnight. Do the heavy work there yourself; Joseph says when to pause and resume.
