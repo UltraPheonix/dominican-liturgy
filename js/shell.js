@@ -309,7 +309,23 @@
     }
     t.appendChild(el('span', {class: 'ph-ttl-t', text: name}));
     var br = inn.querySelector('.brand'); inn.insertBefore(t, br ? br.nextSibling : inn.firstChild);
-    d.body.classList.add('ph-app');
+    d.body.classList.add('ph-app', 'ph-' + ((path || 'index.html').replace(/\.html$/, '') || 'index'));   /* ph-index, ph-office ...: each page's own phone styles */
+  })();
+
+  // ---- the Mass on a phone: the feast as a card in the day's colour, its rank over the title (the line the date bar holds on a computer)
+  if (path === 'index.html' || path === '') (function () {
+    var pills = d.getElementById('pills'), mh = d.getElementById('mhead'); if (!pills || !mh) return;
+    function sync() {
+      var dot = pills.querySelector('.dot'), c = dot ? getComputedStyle(dot).backgroundColor : '';
+      if (/^rgba?\(2[3-5]\d, 2[3-5]\d, 2[3-5]\d/.test(c)) c = '#b8933a';   /* white vestments: gold, so the card's edge shows */
+      if (c && !/rgba\(0, 0, 0, 0\)/.test(c)) mh.style.setProperty('--lit', c);
+      var h = mh.querySelector('.mass-head'); if (!h) return;
+      var k = h.querySelector('.ph-kick'); if (!k) { k = el('p', {class: 'ph-kick hide-print'}); h.insertBefore(k, h.firstChild); }
+      var t = pills.textContent.trim(); if (k.textContent !== t) k.textContent = t;
+    }
+    sync();
+    new MutationObserver(sync).observe(pills, {childList: true, subtree: true, characterData: true, attributes: true});
+    new MutationObserver(sync).observe(mh, {childList: true});
   })();
 
   // ---- Today as a phone's home screen (Joe, 16 Dec 2026: "redesign the entire phone experience. Make it awesome", "look at other
