@@ -374,7 +374,13 @@
   chkOrd.addEventListener('change', function () { store('pewsOrd', chkOrd.checked ? '' : 'off'); redraw(); });
   var ordRow = sw('Show the Ordinary', 'The Order of Mass and the Kyrie, Gloria, Credo, Sanctus, Agnus Dei; off: the Proper only', chkOrd);
   ordRow.hidden = load('role') !== 'pews';
-  body.appendChild(el('section', {class: 'grp grp-sent'}, [sentence, formHint, ordRow]));
+  // Practice in the panel too: on a phone the row of buttons under the title is gone, so the panel holds all three
+  // (Joseph, 16 Dec 2026: the phone "should not have options, it should look basic")
+  var chkPrac = el('input', {type: 'checkbox', id: 'chkPractice'});
+  chkPrac.addEventListener('change', function () { practice(chkPrac.checked); });
+  var pracRow = sw('Practice mode', 'Large type, only the Mass on the screen, and the screen kept on', chkPrac);
+  pracRow.classList.add('sh-prac');
+  body.appendChild(el('section', {class: 'grp grp-sent'}, [sentence, formHint, ordRow, pracRow]));
   var hiddenCtl = el('div', {hidden: ''}, [roleSeg, formSeg, segLang, segCal, calHint].filter(Boolean));
   body.appendChild(hiddenCtl);
   function syncSentence() {
@@ -532,6 +538,7 @@
     var lb = segLang && segLang.querySelector('[aria-checked="true"]'), lv = lb ? lb.getAttribute('data-v') : (window.OPLang ? OPLang.get() : 'tap');
     whoLang.set(lv || 'tap');
     var al = d.body.classList.contains('practice'); altarB.setAttribute('aria-pressed', al); altarB.classList.toggle('on', al);
+    chkPrac.checked = al;
   }
   // practice mode (Joseph, 4 Dec 2026: "call it practice mode"): the type larger, the contrast higher, and the screen kept
   // awake while the page is open

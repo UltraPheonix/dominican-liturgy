@@ -1771,3 +1771,41 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 .who-pill.who-none .who-k { display: none; }
 /* the welcome's "Where are you?": no empty line before a message comes */
 .wel-locmsg:empty { min-height: 0; margin: 0; }
+
+/* ---- a plain phone (Joseph, 16 Dec 2026: "much simpler on phones ... should not have options, it should look basic"):
+   the Mass's part, reading and Practice buttons live in its Settings panel (the button beside the date); Today has no
+   search box (the search stays in the top bar) */
+@media (max-width: 767px) {
+  body.shell .who { display: none; }
+  body.shell.pg-today .td-ask { display: none; }
+}
+@media (min-width: 768px) { .sh-prac { display: none; } }
+
+
+/* ---- a phone, plain as an app (Joe, 16 Dec 2026: "simplify it all around"): one thing to a row, nothing the tab bar
+   already gives, no long notes. The same pages and links on a larger screen. */
+@media (max-width: 767px) {
+  /* Today: the day, then Now, Next and the Mass; the Mass, Office and Booklets tiles are the tab bar's, so only the Daily Ordo stays, as a row */
+  body.shell.pg-today .td-tiles { display: block; gap: 0; margin: 0; order: 3; }
+  body.shell.pg-today .td-tile { display: none; }
+  body.shell.pg-today .td-tile[href^="ordo.html"] { display: flex; flex-direction: row; align-items: center; gap: 12px; min-height: 52px; padding: 10px 16px; border-radius: 14px; text-align: left; }
+  body.shell.pg-today .td-tile[href^="ordo.html"] .td-ic { width: 20px; height: 20px; margin: 0; color: var(--rubric); }
+  body.shell.pg-today .td-tile[href^="ordo.html"] .td-ic svg { width: 20px; height: 20px; }
+  body.shell.pg-today .td-tile[href^="ordo.html"] .td-tt { flex: 1; font-size: 18px; margin: 0; }
+  body.shell.pg-today .td-tile[href^="ordo.html"] .td-ts { display: none; }
+  body.shell.pg-today .td-tile[href^="ordo.html"]::after { content: "›"; font-size: 22px; line-height: 1; color: var(--muted); }
+  body.shell.pg-today .td-support { border-top: 0; padding-top: 4px; }
+  body.shell.pg-today .td-support p { display: none; }
+  /* the Booklets: the date arrows and the Mass list say the day; Today and Sunday go */
+  body.shell .bv-chip { display: none; }
+  /* the Holy Week set: one row with its button, not a card with a picture and a paragraph */
+  body.shell .hws-promo { gap: 10px; padding: 10px 14px; margin: 8px 0 14px; }
+  body.shell .hws-promo img, body.shell .hws-promo-t > span:not(.hws-promo-k), body.shell .hws-promo-k { display: none; }
+  /* the Chant library: the kinds of chant as a plain list, name and count */
+  main.lbx .lbx-cards { grid-template-columns: 1fr; gap: 0; margin: 14px 0 26px; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--card, var(--paper)); }
+  main.lbx .lbx-card { flex-direction: row; align-items: center; justify-content: space-between; min-height: 52px; padding: 10px 16px; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; background: none; }
+  main.lbx .lbx-card:first-child { border-top: 0; }
+  main.lbx .lbx-card .lg { font-size: 18px; }
+  main.lbx .lbx-card .lbx-cd { display: none; }
+  main.lbx .lbx-card .n { font-family: var(--serif); letter-spacing: 0; font-size: 14px; color: var(--muted); }
+}
