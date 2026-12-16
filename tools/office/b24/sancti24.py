@@ -19,7 +19,9 @@ import src24, stream24 as S, psec24
 import assemble24 as A
 from psalter24 import heading as ps_heading
 
-RAW2 = os.environ.get('B24ALL', '/home/claude/b1924/breviarium_1924')
+# the whole book's raw readings: B24ALL, else B24PAGES (stream24's folder) when it holds the pages beyond pdf 1035 (as the laptop's
+# ~/Desktop/overnight/results/breviarium_1924 does), else the copy in this workspace
+RAW2 = os.environ.get('B24ALL') or (S.PAGES if os.path.exists(os.path.join(S.PAGES, 'p1975.json')) else '/home/claude/b1924/breviarium_1924')
 MACH = ' — machine reading, not yet checked against the book'
 # pdf 1088-1089 are second scans of pp. 1012-1013 (pdf 1086-1087): left out
 DUP = {1088, 1089}
@@ -33,7 +35,7 @@ def book(pg):
     if 1085 <= pg <= 1087: return str(pg - 74)
     if 1090 <= pg <= 1141: return str(pg - 76)
     if 1940 <= pg <= 2025: return '%d*' % (pg - 1900)
-    if 2026 <= pg <= 2036: return '%d*' % (pg - 1898)
+    if 2026 <= pg <= 2060: return '%d*' % (pg - 1898)
     return None
 
 def _load(pg):
@@ -663,7 +665,7 @@ def memoria_add(day, H, m):
     v = vlines(subst(m['V']['l'][0], nm))
     la = '<h>Memoria %s</h>\n<r>Ant.</r> %s\n%s\nOrémus.\n%s' % (m['title'], a, '\n'.join(v), subst(m['oratio']['l'][0], nm))
     notes = [x for x in (m.get('note'), m['ant'].get('note'), m['V'].get('note'), m['oratio'].get('note')) if x]
-    add(day, H, la, m['ant']['pg'] + m['V']['pg'] + m['oratio']['pg'], note='; '.join(notes) or None)
+    add(day, H, la, m['ant']['pg'] + m['V']['pg'] + m['oratio']['pg'], note='; '.join(notes) or None, eye=m.get('eye', False))
 
 # ------------------------------------------------------------------ the Commons
 def noted(p, note):
@@ -1232,13 +1234,21 @@ def mem_list(ms, date, hour):
     items = []
     for m in ms:
         if m['kind'] in ('bvm',):
-            items.append({'title': 'de S. Maria', 'missing': 'the antiphon and versicle of the Office of Our Lady on Saturday "ad Memoriam in Laudibus" stand on pp. 132*-133*, which the scan lacks (pdf 2030-2031 are second scans of pp. 130*-131*)', 'pg': [2029, 2032]})
-            continue
+            if hour == 'laud' and '01-14' <= date[5:] <= '02-02': items.append({'done': bvm_parvum_nat()}); continue
+            raise SystemExit('%s: Memoria of Our Lady on Saturday at %s not built for this season' % (date, hour))
         if m['kind'] == 'bvmSun':
             items.append({'done': bvm_sun()}); continue
         k = m.get('key')
         if k in ('S0131',):
-            items.append({'title': 'S. Joannis Bosco Confessoris', 'missing': 'feast added after 1924, source to be read (not in the Breviarium S.O.P. 1924)'}); continue
+            # feast added after 1924 (canonised 1934): Joseph's ruling (17 Dec 2026), the text from the 1962 Breviary; rubrics, rank
+            # and Hours by 1924. The 1962 page gives him "Confessoris ... III classis", Lectio iii, R. iii and the Oratio only, so the
+            # antiphon and versicle of the Memoria are those of the Common of a Confessor (1924), like any Confessor's
+            o = P(['Deus, qui sanctum Ioánnem Confessórem tuum adolescéntium patrem et magístrum excitásti, ac per eum, auxiliatríce Vírgine María, novas in Ecclésia tua famílias floréscere voluísti: concéde, quæsumus, ut eódem caritátis igne succénsi, ánimas quærere, tibíque soli servíre valeámus. Per.'], [],
+                  note='Oratio: ' + CITE62 % (897, 492) + ', read on the page image (17 Dec 2026)')
+            items.append({'title': 'S. Joannis Bosco Confessoris', 'fam': 'CP', 'hour': 'laud' if hour == 'laud' else ('v2' if date[5:] == '01-31' else 'v1'), 'oratio': o,
+                          'names': dict(nom='Joánnes', gen='Joánnis', dat='Joánni', acc='Joánnem', voc='Joánnes'),
+                          'note': 'antiphon and versicle of the Common of a Confessor (1924): the 1962 page prints none of its own (p. 897)'})
+            continue
         if m['title'] == 'S. Agnetis secundo':
             items.append({'done': agnes2(hour)}); continue
         if k and k in F:
@@ -1271,6 +1281,19 @@ def bvm_sun():
     vt = re.sub(r'\s*(T\. P\.|P\. T)\.? Allelúia\.?', '', v['t'])
     return mem('de S. Maria', P([a['t']], [a['pg']]), P([vt], [v['pg']], note='"T. P. Allelúia" omitted outside Paschaltide'), P([o['t']], [o['pg']]),
                note='"In omnibus Dominicis per totum annum, quando de simplici Dominica agitur, fit Memoria de beata Maria in Laudibus" (p. 22, pdf 98)')
+
+def bvm_parvum_nat():
+    """the Saturday Memoria of Our Lady at Lauds, from the Nativity to the Purification. Joseph's ruling (16 Dec 2026): the
+    Saturday Office's own Lauds (pp. 132*-133*) is missing from the scan, use the Officium parvum B. M. V. The shared
+    assemble24.memoria() gives its Advent pieces; for this season the Officium parvum prints (p. 146*, pdf 2044) "A j Vesperis
+    Nativit. Dom. usque ad ij Vesp. Purificat. inclusive ... Ad Benedictus Ant. Génuit puérpera ... Oratio Deus, qui
+    salútis"; the V. of its Lauds (p. 143*, pdf 2041) "V. Elégit eam Deus. R. Et habitáre eam facit.", written out as at Sext
+    (p. 145*, pdf 2043), as the shared function does"""
+    bl = blocks(2041, 2044)
+    a = A.first(bl, r'^Ad Benedictus Ant\. Génuit puérpera'); o = A.first(bl, r'^Deus, qui salútis ætérnæ'); hd = A.first(bl, r'^Ad Vesperis Nativit')
+    v3 = A.first(bl, r'^V\. Elégit eam Deus\. R\. Et habitáre eam facit\.'); v5 = A.first(bl, r'^V\. Elégit eam Deus, et præelégit eam\.')
+    return dict(eye=True, **mem('de S. Maria', P([ant_of(a['t'])], [a['pg']]), P([v5['t']], [v3['pg'], v5['pg']]), P([o['t']], [o['pg'], hd['pg']]),
+               note='read on the page image (p. 146*, 17 Dec 2026): the antiphon, the prayer and the heading "A j Vesperis Nativit. Dom. usque ad ij Vesp. Purificat. inclusive"; Joseph\'s ruling (16 Dec 2026): the Officium parvum B. M. V. in place of the Saturday Office\'s Lauds, pp. 132*-133*, missing from the scan (the V. as read by the advent helper, shared memoria())'))
 
 def agnes2(hour):
     """S. Agnes secundo: printed with B. Maria Mancini, 28 Jan. (pp. 1057-1058, pdf 1133-1134)"""
@@ -1368,6 +1391,7 @@ def vespers_spec(date, e):
 
 POST1924 = {'S0118': 'S. Margaritæ ab Hungaria Virginis', 'S0131': 'S. Joannis Bosco Confessoris'}
 POSTWHY = 'feast added after 1924, source to be read'
+CITE62 = 'Brev. O.P. 1962, pars prior, p. %d (pdf %d) — feast added after 1924, text from the 1962 Breviary (Joseph\'s ruling)'
 def post1924(date, e):
     """a feast the Breviary of 1924 does not have in its 1954 form: the Hours are opened and closed as the book orders, the
     feast's own parts are in præparatione; the Memoriae of the day are built"""
@@ -1397,6 +1421,9 @@ def DAY(date, e):
         if F[k]['names']: O['questions'].append(('Matutinum', 'N.', QNAME % ', '.join('%s %s' % (c, F[k]['names'][c]) for c in ('nom', 'gen', 'dat', 'acc', 'voc')), 'Brev. S.O.P. 1924, Proper p. %s' % book(F[k]['u'][0]), {'status': 'settled', 'ruling': RUL_N}))
         V = vespers_spec(date, e)
         day = build(date, e, O, V)
+        if any(m['kind'] == 'bvm' for m in e['laudes']['memoriae']):
+            day.question('Laudes', 'Memoria de S. Maria', 'Lauds of Saturday: the Memoria of Our Lady (Officium B. M. V. in Sabbato impeded): its own Lauds, pp. 132*-133*, are missing from the scan.', 'Brev. S.O.P. 1924, pp. 131*, 134*, 143*-146* (pdf 2029, 2032, 2041-2044)',
+                         status='settled', ruling='Joseph 16 Dec 2026: use the Officium parvum B. M. V.; from the Nativity to the Purification its Ad Benedictus Ant. "Génuit puérpera" and Oratio "Deus, qui salútis" (p. 146*, pdf 2044), V. "Elégit eam Deus" (pp. 143*, 145*)')
         for H, ms in (('Laudes', O['mem_laud']), ('Vespera', V[2])):
             if any('ruling of 17 Dec 2026' in (m.get('note') or '') for m in ms):
                 day.question(H, 'Memoriae', QMEM, 'Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*', status='settled', ruling=RUL_MEM)

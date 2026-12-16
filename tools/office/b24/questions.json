@@ -410,5 +410,57 @@
   "page": "Brev. S.O.P. 1924, Proper p. 1058",
   "status": "settled",
   "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+ },
+ {
+  "date": "2027-01-16",
+  "hour": "Matutinum",
+  "slot": "Hymnus",
+  "question": "Iste Conféssor: is 2027-01-16 the day of the death of B. Gundisalvi Confessoris? The hymn begins otherwise \"si ... non sit natalis ipsius\" (p. 75*, pdf 1975); his lessons do not give the day. Shown as printed.",
+  "page": "Brev. S.O.P. 1924, p. 75* (pdf 1975)"
+ },
+ {
+  "date": "2027-01-16",
+  "hour": "Matutinum",
+  "slot": "N.",
+  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks (the nominative, genitive and accusative as printed in the Proper; the dative and vocative formed from them): nom Gundisálvus, gen Gundisálvi, dat Gundisálvo, acc Gundisálvum, voc Gundisálve. Confirm.",
+  "page": "Brev. S.O.P. 1924, Proper p. 1014",
+  "status": "settled",
+  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+ },
+ {
+  "date": "2027-01-16",
+  "hour": "Laudes",
+  "slot": "Memoria de S. Maria",
+  "question": "Lauds of Saturday: the Memoria of Our Lady (Officium B. M. V. in Sabbato impeded): its own Lauds, pp. 132*-133*, are missing from the scan.",
+  "page": "Brev. S.O.P. 1924, pp. 131*, 134*, 143*-146* (pdf 2029, 2032, 2041-2044)",
+  "status": "settled",
+  "ruling": "Joseph 16 Dec 2026: use the Officium parvum B. M. V.; from the Nativity to the Purification its Ad Benedictus Ant. \"Génuit puérpera\" and Oratio \"Deus, qui salútis\" (p. 146*, pdf 2044), V. \"Elégit eam Deus\" (pp. 143*, 145*)"
+ },
+ {
+  "date": "2027-01-16",
+  "hour": "Vespera",
+  "slot": "Memoriae",
+  "question": "The Memoriae of several Confessors (or Martyrs) at one Hour: the antiphons and versicles of the list \"Si contingat fieri plures Memorias de aliis Confessoribus in j Vesperis / in Laudibus / in ij Vesperis ... Pro j Memoria ... Pro ij Memoria ... Versiculi autem hoc ordine dicantur\" (pp. 76*, 84*, 87*; Martyrs pp. 42*-43*, 50*-51*, 53*) are given to the Memoriae of Confessors at the Hour in their order (the Memoria de præcedenti counted first), so that no antiphon is said twice. Is this how the rubric is meant when the Office itself is not of a Confessor?",
+  "page": "Brev. S.O.P. 1924, pp. 76*, 84*, 87*, 42*-53*",
+  "status": "settled",
+  "ruling": "Lead, 17 Dec 2026: read the Common's own list in order, counting only the Memoriae of that Common at that Hour; the Office of the day does not count; a preceding feast's Memoria counts only if it is of the same Common"
+ },
+ {
+  "date": "2027-01-30",
+  "hour": "Matutinum",
+  "slot": "N.",
+  "question": "\"N.\" of the Commons is given as the Saint's name in the case the sentence asks (the nominative, genitive and accusative as printed in the Proper; the dative and vocative formed from them): nom María, gen Maríæ, dat Maríæ, acc Maríam, voc María. Confirm.",
+  "page": "Brev. S.O.P. 1924, Proper p. 1056",
+  "status": "settled",
+  "ruling": "Lead, 17 Dec 2026: decline the printed name by ordinary Latin grammar, with accents as the book accents that name elsewhere; list every form"
+ },
+ {
+  "date": "2027-01-30",
+  "hour": "Laudes",
+  "slot": "Memoria de S. Maria",
+  "question": "Lauds of Saturday: the Memoria of Our Lady (Officium B. M. V. in Sabbato impeded): its own Lauds, pp. 132*-133*, are missing from the scan.",
+  "page": "Brev. S.O.P. 1924, pp. 131*, 134*, 143*-146* (pdf 2029, 2032, 2041-2044)",
+  "status": "settled",
+  "ruling": "Joseph 16 Dec 2026: use the Officium parvum B. M. V.; from the Nativity to the Purification its Ad Benedictus Ant. \"Génuit puérpera\" and Oratio \"Deus, qui salútis\" (p. 146*, pdf 2044), V. \"Elégit eam Deus\" (pp. 143*, 145*)"
  }
 ]
