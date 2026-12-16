@@ -76,6 +76,9 @@ does the full five-step check (RULES.md § 2, TODO § 6). Tonight's plan: (1) De
 H2d phase 1 in /tmp/wt-h2]; (2) sancti24 for the whole year [H2d phase 2, test Feb 2027]; (3) tools/build_all.sh +
 compare_ordo44 widened [C in /tmp/wt-c, Sonnet], then the whole-year build and checks on the laptop; (4) Sundays and ferias
 per annum. Notes: /tmp/handoff_f1b.md, /tmp/handoff_h2d.md, /tmp/handoff_c.md; quotes /tmp/pagequotes.md.
+v503 (16 Dec 23:40): 17 Dec-13 Jan pushed from F1b checkpoint 86fd5367 (4, 9, 10 Jan held back). Scope now: F1b = tempora24.py locator
+(Sundays/ferias per annum, Advent before 17 Dec) reusing H2 sunday_office(); H2d = sancti24 whole year; S3 = season24.py
+(Septuagesima-Pentecost octave) in /tmp/wt-s3. Notes /tmp/handoff_{f1b,h2d,s3}.md. Builds run on the laptop once written.
 Step 1a DONE 16 Dec 23:04: pass.sh exit 0; check54 17 Dec-13 Jan: 17-23 Dec only EN-LATIN errors; 01-04 TEDEUM-RANK +
 RESP-REPEAT; 01-09/10 DOXOLOGY (Holy Family strophe). "in in pace" settled by RULES § 2 (misprint, p. 388), F1b applying.
 Older detail below:

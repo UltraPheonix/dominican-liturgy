@@ -212,6 +212,7 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
 - [x] Laptop reading of the 1924 Breviary (2,192 pages) — done 13 Dec 2026 (see next line).
 - [x] Laptop reading of the 1924 Breviary finished: 2,192 pages, no failures; 96.6% of words identical with texts already checked by eye (done 13 Dec 2026).
+- [x] Live 1954 days 17 Dec-13 Jan fixed (blessings p. 390, Nunc dimittis once, Compline antiphon, Prime R. Allelúia § XIX.2, "in pace" p. 388, "ut supra"); new days 5, 12, 13 Jan; 4, 9, 10 Jan held back (Te Deum, Holy Family strophe) — done 16 Dec 2026, v503.
 - [ ] **Joseph 16 Dec, 23:12: weekly full check.** When steps 1-4 of the 16 Dec plan are done (Dec-Jan fixed and pushed;
       saints builder for the whole year; build_all + whole-year build on the laptop; Sundays and ferias per annum), create a
       scheduled task, Wednesday night (Europe/Rome), that runs all five steps of RULES.md § 3 on the coming Sunday-Saturday,
