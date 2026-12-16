@@ -43,7 +43,7 @@ body.shell #massbar #segForm, body.shell #massbar #segLang { display: none; }
 }
 
 /* ---- the menu: a side rail on a computer */
-@media (min-width: 1000px) {
+@media (min-width: 768px) {
   body.shell { padding-left: 196px; }
   body.shell .top { position: fixed; top: 0; left: 0; bottom: 0; width: 196px; overflow-y: auto; }
   body.shell .top-in { flex-direction: column; align-items: stretch; gap: 14px; padding: 20px 14px; max-width: none; min-height: 100%; box-sizing: border-box; }
@@ -55,8 +55,11 @@ body.shell #massbar #segForm, body.shell #massbar #segLang { display: none; }
   body.shell .top-in > .top-tools { order: 2; }
   body.shell .srch-btn { justify-content: flex-start; }
   body.shell .srch-btn kbd { margin-left: auto; }
-  /* the basic rubrics stay in the text; the full rubric, when opened, goes in a column beside it (Joseph, 3 Dec 2026) */
   body.shell .content > .inner { max-width: 1060px; }
+}
+/* (a tablet has the rail from 768px, as a computer does: 16 Dec 2026; the rubric column beside the Mass waits for a wider screen) */
+@media (min-width: 1000px) {
+  /* the basic rubrics stay in the text; the full rubric, when opened, goes in a column beside it (Joseph, 3 Dec 2026) */
   body.shell #mass { padding-right: 290px; }
   body.shell #mass details.rx[open] > .rx-full { float: right; clear: right; width: 262px; margin: 0 -290px 12px 0; font-size: 14px; line-height: 1.45; }
   /* the column sits outside the fold's own box, so the fold must not clip it, or a tap opens nothing (Joseph, 5 Dec 2026: "Tapping to expand the rubrics is broken") */
@@ -64,7 +67,7 @@ body.shell #massbar #segForm, body.shell #massbar #segLang { display: none; }
   body.shell #mass details.rx[open] > .rx-full { animation: gFade .2s ease-out; }
 }
 /* ---- a tab bar on a phone */
-@media (max-width: 999px) {
+@media (max-width: 767px) {
   /* iPhone (Joe, 4 Dec 2026): the pages use viewport-fit=cover, so the tabs sit above the home bar and clear of the notch on its side */
   body.shell { padding-bottom: calc(64px + env(safe-area-inset-bottom)); padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
   body.shell .top { margin: 0 calc(-1 * env(safe-area-inset-right)) 0 calc(-1 * env(safe-area-inset-left));
@@ -303,7 +306,7 @@ body.shell .sheet #segCal button[aria-checked="true"] { background: var(--rubric
 .role-ask .sh-roles button small { color: var(--muted); line-height: 1.25; }
 .role-ask .sh-roles button:hover { border-color: var(--rubric); }
 .role-ask .role-skip { margin-top: 10px; background: none; border: 0; color: var(--muted); text-decoration: underline; padding: 4px 0; cursor: pointer; font-size: 14px; }
-@media (min-width: 1000px) { .role-ask .sh-roles { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 768px) { .role-ask .sh-roles { grid-template-columns: repeat(4, 1fr); } }
 .role-ask .sh-roles button { font-family: var(--serif); letter-spacing: 0; }
 .role-ask .sh-roles button small { font-family: var(--serif); letter-spacing: 0; font-variant: normal; text-transform: none; font-size: 14px; }
 /* the Holy Week rite and the Office's Breviary: two buttons, like the Calendar */
@@ -322,7 +325,7 @@ body.shell .sheet .seg-cal button[aria-checked="true"] { background: var(--rubri
    3. One colour for "chosen": ink. Red is only for headings, rubrics and where you are.
    ===================================================================================================================== */
 body.shell #themeBtn, body.shell .theme-btn { display: none !important; }
-@media (max-width: 999px) {
+@media (max-width: 767px) {
   body.shell:has(.tm-chip) .top .gear { display: none !important; }      /* the chip opens Settings on a phone */
   body.shell .top-in { min-height: 46px; }
   body.shell .brand { font-size: 17px; }
@@ -335,7 +338,7 @@ body.shell #massbar:empty, body.shell #massbar:not(:has(> :not([hidden]):not(#se
 body.shell .caps-head#chants { display: none !important; }
 body.shell #mhead .o-hint { font-size: 14px; margin: 6px 0 0; }
 /* the parts row on a computer too: a quiet sticky row under the title */
-@media (min-width: 1000px) {
+@media (min-width: 768px) {
   body.shell .jump { position: sticky; top: 0; z-index: 30; background: var(--paper); border-bottom: 1px solid var(--line); margin: 10px 0 8px; padding: 6px 0; }
   body.shell .jump a { font-size: 13px; padding: 6px 10px; border-radius: 0; }
   body.shell .jump a.on { background: none; color: var(--rubric); box-shadow: inset 0 -2px 0 var(--rubric); }
@@ -353,7 +356,7 @@ body.shell .sheet .grp > h3 { color: var(--ink); opacity: .7; font-size: 12.5px;
 body.shell .sheet .sh-hint { font-size: 13.5px; }
 body.shell .sheet #calHint { display: none; }   /* Design v2: the calendar buttons say enough */
 body.shell .o-more:empty { display: none; }   /* an empty "more prayers" box (no extra prayers today) */
-@media (min-width: 1000px) { body.pg-office #office { max-width: 780px; } }
+@media (min-width: 768px) { body.pg-office #office { max-width: 780px; } }
 /* Settings as one sentence (3 Dec 2026, 13:43) */
 body.shell .sheet .grp-sent { padding: 22px 18px 6px; }
 body.shell .sheet .sentence { font-family: var(--serif); font-size: 23px; line-height: 1.75; margin: 0 0 10px; color: var(--ink); }
@@ -368,7 +371,7 @@ body.shell .sheet .grp-sent .sh-hint { font-size: 14.5px; }
 /* the home page (Joseph, 3 Dec 2026, design "H5 · A home page: the day, the box, four tiles"; js/today.js): the day large and
    centred, the question box, suggestions, four tiles, the week. Cards on the cream page (--card, --shadow: style.css). */
 /* the menu: Today first; on a phone five tabs, Holy Week only on its own page (then Booklets gives way) */
-@media (max-width: 999px) {
+@media (max-width: 767px) {
   body.shell .top .nav a.nav-hw:not([aria-current]) { display: none; }
   body.shell .top .nav:has(a.nav-hw[aria-current]) a.nav-bk { display: none; }
 }
@@ -469,12 +472,12 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
   .top .srch-btn:hover, .top .gear:hover { color: var(--bar-ink); border-color: var(--bar-muted); }
   .top .srch-btn kbd { border-color: var(--line); }
 }
-@media (max-width: 999px) {
+@media (max-width: 767px) {
   body.shell .top .nav { border-top: 1px solid var(--bar-line); }
   body.shell .top .nav a[aria-current="page"] { color: var(--bar-ink); box-shadow: inset 0 3px 0 var(--rubric); }
 }
 /* the computer's rail: ink and a thin red bar for where you are; the ☰ button folds it to a strip of icons */
-@media (min-width: 1000px) {
+@media (min-width: 768px) {
   /* speed-qol G: only the rail's width moves; the page steps over at once and js/ui.js glides it there by a transform, since
      animating body's padding laid the whole page (all the chant) out again on every frame */
   body.shell .top { border-bottom: 0; border-right: 1px solid var(--bar-line); transition: width .24s cubic-bezier(.2,.8,.2,1); }
@@ -715,7 +718,7 @@ body.shell .sheet .row { box-shadow: var(--shadow); }
 /* offline (js/ui.js offMark) */
 .off-mark { position: fixed; left: 50%; bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 55; background: var(--ink); color: var(--paper);
   border-radius: 999px; padding: 6px 14px; font: italic 14px/1.2 var(--serif); box-shadow: 0 4px 14px rgba(0,0,0,.2); pointer-events: none; }
-@media (max-width: 999px) { body.shell .off-mark { bottom: calc(70px + env(safe-area-inset-bottom)); } }
+@media (max-width: 767px) { body.shell .off-mark { bottom: calc(70px + env(safe-area-inset-bottom)); } }
 /* the site as an app (js/ui.js OPOffline.card): Today and Settings */
 .app-card { border: 1px solid var(--line); background: var(--card); border-radius: 14px; padding: 16px 18px; margin: 22px 0; box-shadow: var(--shadow); }
 .app-card h2 { font-family: var(--caps); font-weight: 500; letter-spacing: .08em; color: var(--rubric); font-size: 18px; margin: 0 0 6px; }
@@ -1009,7 +1012,7 @@ html[data-theme="dark"] .set-sw:not(:checked) { background: color-mix(in srgb, v
 .set-saved { position: fixed; left: 50%; bottom: calc(24px + env(safe-area-inset-bottom)); transform: translate(-50%, 10px); opacity: 0; background: var(--ink); color: var(--paper); border-radius: 999px;
   padding: 7px 16px; font: 15px var(--serif); transition: opacity .2s, transform .2s; pointer-events: none; z-index: 260; }
 .set-saved.on { opacity: 1; transform: translate(-50%, 0); }
-@media (max-width: 999px) { body.shell .set-saved { bottom: calc(78px + env(safe-area-inset-bottom)); } }
+@media (max-width: 767px) { body.shell .set-saved { bottom: calc(78px + env(safe-area-inset-bottom)); } }
 /* the page, on a wide screen: the choices beside their names */
 @media (min-width: 700px) {
   .set-page .set-row { flex-direction: row; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; }
@@ -1031,7 +1034,7 @@ html.no-anim .tour-hero rect, html.no-anim .tour-hero .tc { opacity: 1; }
 .us-btn { display: inline-flex; align-items: center; gap: 8px; height: 34px; border: 1px solid var(--cappa-line, var(--line)); border-radius: 17px; background: none;
   color: var(--cappa-muted, var(--muted)); padding: 0 14px; font: 14px/1 var(--caps); letter-spacing: .08em; cursor: pointer; justify-content: center; }
 .us-btn:hover, .us-btn[aria-expanded="true"] { color: var(--rubric); border-color: var(--rubric); }
-@media (max-width: 999px) { body.shell .us-btn { width: 36px; height: 36px; padding: 0; border-color: transparent; } body.shell .us-btn span { display: none; } }
+@media (max-width: 767px) { body.shell .us-btn { width: 36px; height: 36px; padding: 0; border-color: transparent; } body.shell .us-btn span { display: none; } }
 .us-back { position: fixed; inset: 0; z-index: 240; background: rgba(28, 18, 8, .35); opacity: 0; transition: opacity .25s; }
 .us-back.on { opacity: 1; }
 html[data-theme="dark"] .us-back { background: rgba(0, 0, 0, .55); }
@@ -1123,7 +1126,7 @@ html.no-anim details.o-rub.rx::details-content { transition: none !important; }
    Today and the Office carry .shell in their HTML, so only the not-yet-drawn parts apply to them. */
 /* 1. the menu's links and tools: hidden until js/ui.js (the ☰ row) and js/shell.js (.shell) have drawn them */
 .top-in > .brand ~ .nav, body:not(.shell) .top .nav, body:not(.shell) .top .top-tools { visibility: hidden; }
-@media (min-width: 1000px) {
+@media (min-width: 768px) {
   /* the rail, as body.shell gives it */
   body:not(.shell) { padding-left: 196px; }
   body:not(.shell) .top { position: fixed; top: 0; left: 0; bottom: 0; width: 196px; overflow-y: auto; border-bottom: 0; border-right: 1px solid var(--bar-line); }
@@ -1138,7 +1141,7 @@ html.no-anim details.o-rub.rx::details-content { transition: none !important; }
   /* the room of the ☰ above the name (.rail-head: the button, 36px, and a gap of 8px), until js/ui.js puts it there */
   .top-in > .brand { margin-top: 44px; }
 }
-@media (max-width: 999px) {
+@media (max-width: 767px) {
   /* the links become the tab bar at the foot of the screen: out of the bar at the top from the start */
   body:not(.shell) .top .nav { display: none; }
   body:not(.shell) { padding-bottom: 64px; }
@@ -1448,7 +1451,7 @@ body.pg-office .hours .sbtn { flex: 0 0 auto; min-height: 36px; padding: 6px 10p
   font-family: var(--caps); letter-spacing: .06em; font-size: 13px; color: var(--muted); }
 body.pg-office .hours .sbtn:hover { color: var(--rubric); }
 body.pg-office .hours .sbtn.on { color: var(--rubric); box-shadow: inset 0 -2px 0 var(--rubric); }
-@media (min-width: 1000px) { body.pg-office .hours { top: 0; } }
+@media (min-width: 768px) { body.pg-office .hours { top: 0; } }
 @media (max-width: 600px) {
   body.pg-office .hours { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; top: var(--toph, 47px); margin: 6px -18px 10px; padding: 2px 10px; }
   body.pg-office .hours .sbtn { min-height: 34px; padding: 4px 2px; text-align: center; }   /* (two rows, kept low: the bar stays on the screen) */
@@ -1556,7 +1559,7 @@ html.no-anim::view-transition-group(*), html.no-anim::view-transition-old(*), ht
 .top .nav a[aria-current="page"] { position: relative; }
 .top .nav a[aria-current="page"]:has(> .nav-mark) { box-shadow: none !important; border-bottom-color: transparent; }
 .nav-mark { position: absolute; left: 18%; right: 18%; top: 0; height: 3px; border-radius: 0 0 2px 2px; background: var(--rubric); pointer-events: none; }
-@media (min-width: 1000px) {
+@media (min-width: 768px) {
   .nav-mark { left: 0; right: auto; top: 6px; bottom: 6px; width: 3px; height: auto; border-radius: 0 2px 2px 0; }
 }
 /* a page slow in coming: a thin line runs under the top bar while the old page waits */
@@ -1590,7 +1593,7 @@ body.pg-office #office.sw-prev > * { animation: swPrev .3s cubic-bezier(.2,.8,.2
 
 /* ---- more room while reading (phones and tablets): the top bar slides away as the page is scrolled down, and comes back
    the moment it is scrolled up; the bars pinned under it (the Hours, the parts of the Mass) follow it up (js/ui.js) */
-@media (max-width: 999px) {
+@media (max-width: 767px) {
   body.shell .top { transition: top .28s cubic-bezier(.2,.8,.2,1); }
   body.shell .jump, body.pg-office .hours { transition: top .28s cubic-bezier(.2,.8,.2,1); }
   /* (on an iPhone the strip under the clock stays, in the bar's colour: only the bar itself slides away) */
@@ -1688,3 +1691,102 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 .td-ps:active { transform: scale(.96); }
 .td-ps svg { display: block; }
 @media (max-height: 620px) { .td-ps { padding: 0 8px 0 6px; font-size: 12px; margin-left: 8px; } .td-ps svg { width: 13px; height: 13px; } }
+
+/* ===== App and clean-up (16 Dec 2026) ===== */
+/* the Library row: short names and wrapping on a tablet or computer, so nothing is cut at the edge;
+   one scrolled row on a phone, with a fade at the side that has more */
+@media (min-width: 768px) {
+  .lib-nav { flex-wrap: wrap; overflow: visible; }
+  .lib-nav .lf { display: none; } .lib-nav .ls { display: inline; }
+}
+@media (max-width: 767px) {
+  .lib-nav { --fl: 0px; --fr: 0px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--fl), #000 calc(100% - var(--fr)), transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 var(--fl), #000 calc(100% - var(--fr)), transparent); }
+  .lib-nav.fl { --fl: 28px; } .lib-nav.fr { --fr: 28px; }
+  .lib-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+/* the booklet viewer: the pages fit the screen (they ran 14px past each side) */
+@media (max-width: 767px) { #bld.bv .bld-frame { margin: 0; } }
+/* wide tables in the rubrics scroll inside their own box, not the page */
+.br-p > * { min-width: 0; }
+.br-p table { display: block; max-width: 100%; overflow-x: auto; }
+/* tap targets on a phone: 44px at least (Apple's and Google's guide), so a thumb finds each one;
+   small round icons keep their look and get a wider invisible touch area instead */
+@media (max-width: 767px) {
+  body.shell .top-tools .srch-btn, body.shell .us-btn { width: 44px; height: 44px; }
+  .top .brand { min-height: 44px; display: inline-flex; align-items: center; }
+  .daybar .day-step, .bv-step { width: 44px; height: 44px; }
+  .daybar .day-d, .hw-dlab { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .tm-chip, .who-pill, .bv-chip, .bv-opt, .bld-tab, .bv-books .bld-tab, .seg button, .lbx-yb, .hours .sbtn, .st-tab,
+  .hw-la-btn, .hw-vel, .fb-yes, .fb-no, .report-btn, .support-btn, .coffee-btn, .wel-loc { min-height: 44px; }
+  .bv-opt, .bv-books .bld-tab ~ .bv-opt { width: 44px; height: 44px; }
+  .bv-sel, .wel-pick, .bv-dayw { min-height: 44px; }
+  .who-pill { align-items: center; }
+  nav.jump a { min-height: 44px; display: inline-flex; align-items: center; }
+  .td-nn { min-height: 44px; display: flex; align-items: center; }
+  .td-ps { min-height: 36px; position: relative; }
+  .td-ps::after { content: ''; position: absolute; inset: -4px -2px; }
+  .rb-g-t { min-height: 44px; display: flex; align-items: center; }
+  details.st-tech > summary { min-height: 44px; display: flex; align-items: center; }
+  .site-foot a { min-height: 44px; display: inline-flex; align-items: center; }
+  .about-books a, main li > a:only-child { min-height: 44px; display: inline-flex; align-items: center; }
+  .fb-x { width: 44px; height: 44px; }
+  .pl-btn { position: relative; }
+  .pl-btn::before { content: ''; position: absolute; inset: -6px; border-radius: 50%; }
+}
+.td-ts { text-wrap: balance; }   /* no word alone on the second line */
+
+/* ---- the phone as an app: "For you" on Today (js/shell.js); a tablet and a computer keep the four tiles */
+.for { display: none; }
+@media (max-width: 767px) {
+  .for { display: flex; flex-direction: column; gap: 10px; width: 100%; margin: 4px 0 6px; }
+  body.has-for #tdTiles .td-tile:nth-child(-n+2) { display: none; }
+  .for a, .for button { -webkit-tap-highlight-color: transparent; }
+  .for-ic { color: var(--rubric); display: flex; }
+  /* the way in chosen: one large card */
+  .for-main { position: relative; display: grid; grid-template-columns: auto 1fr; column-gap: 12px; align-items: center; padding: 18px 44px 18px 18px;
+    border-radius: 18px; text-decoration: none; color: #fff; background: #a3262e; box-shadow: 0 6px 18px rgba(120, 20, 28, .22); min-height: 104px; box-sizing: border-box; }
+  .for-main::after { content: '›'; position: absolute; right: 18px; top: 50%; transform: translateY(-52%); font-size: 34px; line-height: 1; opacity: .85; }
+  .for-main .for-ic { grid-row: 1 / 4; color: #fff; align-self: start; padding-top: 2px; }
+  .for-k { font-family: var(--caps); letter-spacing: .09em; font-size: 14px; opacity: .85; }
+  .for-t { font: 500 26px/1.12 var(--serif); margin: 2px 0 3px; }
+  .for-s { font-size: 15.5px; line-height: 1.3; opacity: .9; }
+  .for-main:active { transform: scale(.985); }
+  /* the other two, side by side */
+  .for-alt { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .for-o { display: flex; align-items: center; gap: 10px; min-height: 64px; padding: 10px 12px; box-sizing: border-box; border: 1px solid var(--line); border-radius: 14px;
+    background: var(--card, var(--paper)); color: var(--ink); text-decoration: none; min-width: 0; }
+  .for-o:active { transform: scale(.97); }
+  .for-tx { display: flex; flex-direction: column; min-width: 0; }
+  .for-tx b { font: 500 18px/1.15 var(--serif); }
+  .for-tx small { font-size: 14px; line-height: 1.25; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .for-ch { align-self: center; min-height: 44px; padding: 0 14px; border: 0; background: none; color: var(--muted); font: italic 15.5px var(--serif); cursor: pointer;
+    text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 4px; }
+  /* choosing: three rows */
+  .for-q { margin: 6px 0 0; font: 500 22px/1.2 var(--serif); text-align: center; }
+  .for-hint { margin: -4px 0 2px; font-size: 15px; color: var(--muted); font-style: italic; text-align: center; }
+  .for-row { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 68px; padding: 10px 16px; box-sizing: border-box; text-align: left; font: inherit;
+    border: 1px solid var(--line); border-radius: 14px; background: var(--card, var(--paper)); color: var(--ink); text-decoration: none; cursor: pointer; }
+  .for-row .for-tx small { white-space: normal; }
+  .for-row.on { border-color: var(--rubric); box-shadow: inset 0 0 0 1px var(--rubric); background: color-mix(in srgb, var(--rubric) 7%, var(--card, var(--paper))); }
+  html[data-theme="dark"] .for-main { background: #8e2a30; box-shadow: none; }
+}
+
+/* the welcome's fifth choice, the Hours, the width of the card */
+.wel-roles .wel-hours { grid-column: 1 / -1; }
+
+/* ---- the Office on a phone: larger text, and all eight Hours at the end of each (js/shell.js) */
+.o-jump { max-width: 680px; margin: 18px auto 8px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.o-jump:empty { display: none; }
+.o-jump button { min-height: 44px; border: 1px solid var(--line); border-radius: 22px; background: none; color: var(--ink); font-family: var(--caps); letter-spacing: .05em; font-size: 15px; cursor: pointer; }
+.o-jump button.on { border-color: var(--ink); background: var(--ink); color: var(--paper); cursor: default; }
+@media (max-width: 767px) {
+  #office .o-lines, #office .o-la, #office .o-l { font-size: 20.5px; line-height: 1.55; }
+  #office .o-en { font-size: 16.5px; line-height: 1.45; }
+  body.pg-office .hours .sbtn { min-height: 44px; }
+}
+/* the Mass on a phone, for a priest (to read at the altar) and in the pews (chant to sing from): a size larger, unless a
+   text size is chosen in Settings */
+@media (max-width: 767px) {
+  html:is([data-role="priest"], [data-role="pews"]):not(.ts-l):not(.ts-xl) body.shell:has(#mass) .content > .inner { zoom: 1.1; }   /* as Large text does (above) */
+}

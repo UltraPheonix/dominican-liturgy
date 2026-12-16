@@ -41,8 +41,8 @@ body.pl-open .chant .pn { cursor: pointer; }
 .pl[hidden] { display: none; }
 html.no-anim .pl { transition: none; }
 html[data-theme="dark"] .pl { box-shadow: 0 14px 44px rgba(0, 0, 0, .55); }
-@media (min-width: 1000px) { body.shell .pl { left: calc(50% + 98px); } html.rail-closed body.shell .pl { left: calc(50% + 28px); } }
-@media (max-width: 999px) { body.shell .pl { bottom: calc(60px + env(safe-area-inset-bottom)); } }
+@media (min-width: 768px) { body.shell .pl { left: calc(50% + 98px); } html.rail-closed body.shell .pl { left: calc(50% + 28px); } }
+@media (max-width: 767px) { body.shell .pl { bottom: calc(60px + env(safe-area-inset-bottom)); } }
 @media print { .pl, .pl-btn { display: none !important; } }
 
 .pl-head { display: flex; align-items: flex-start; gap: 10px; }
