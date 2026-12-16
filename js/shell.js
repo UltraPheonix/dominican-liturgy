@@ -402,6 +402,83 @@
     }
     lit(); art();
     if (rank && window.MutationObserver) new MutationObserver(lit).observe(rank, {childList: true});
+
+    // ---- the day as one timeline (Joe, 16 Dec 2026: "I'm asking you to redesign"): on a phone, Today is the day itself. Under the
+    // picture of the day, the Hour to pray now, large, with its button; then the whole day in order, every Hour and the Mass,
+    // the past ones quiet and the one now marked; then the week, a day to a card. It takes the place of the Now and Next cards,
+    // the four tiles and the row of Hours (shell.css hides those on a phone; larger screens keep them).
+    var P = window.ProprOP;
+    var LA = ['Ad Matutinum', 'Ad Laudes', 'Ad Primam', 'Ad Tertiam', 'Ad Sextam', 'Ad Nonam', 'Ad Vesperas', 'Ad Completorium'];
+    var HEX = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#3a3a3a'};
+    var WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    var memo = {};
+    function info(t) { var k = iso(t); if (!memo[k]) { try { memo[k] = P.dayInfo(t); } catch (e) { memo[k] = {}; } } return memo[k]; }
+    function plus(t, n) { return new Date(t.getFullYear(), t.getMonth(), t.getDate() + n); }
+    function massHref(t, x) { return /^Quad6[mtwhfs]?$/.test(x.key || '') ? 'holyweek.html#' + x.key : 'index.html#' + (x.key || 'day') + '&d=' + iso(t); }
+    function dotEl(c) { var s = el('span', {class: 'ph-dot' + (c === 'white' ? ' white' : ''), 'aria-hidden': 'true'}); if (HEX[c]) s.style.background = HEX[c]; else s.style.visibility = 'hidden'; return s; }
+    function shortName(t, x) {
+      var n = x.en || x.la || '';
+      if (t.getDay() !== 0 && /Sunday|Dominica/.test(n) && /feria/i.test(x.rank || '')) return 'Feria';
+      return n;
+    }
+    var dayEl = el('section', {class: 'ph-day hide-print', 'aria-label': 'The day'});
+    var weekEl = el('section', {class: 'ph-week hide-print', 'aria-label': 'This week'});
+    var drawnDay = '';
+    function drawDay() {
+      if (!P || !P.dayInfo) return;
+      var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate()), hn = hourNow(n);
+      var k = iso(t) + '|' + hn + '|' + (n.getHours() < 13);
+      if (k === drawnDay) return; drawnDay = k;
+      var x = info(t), mpast = n.getHours() >= 13;
+      dayEl.textContent = ''; weekEl.textContent = '';
+      // the Hour now, large, with the way in
+      var href = function (i, tt) { return 'office.html#' + HN[i][0] + '&d=' + iso(tt || t); };
+      var now = el('div', {class: 'ph-now'}, [
+        el('p', {class: 'ph-now-k'}, [el('span', {class: 'ph-live', 'aria-hidden': 'true'}), 'Now · ' + HN[hn][2]]),
+        el('h2', {class: 'ph-now-t', text: HN[hn][1]}),
+        el('p', {class: 'ph-now-la', lang: 'la', text: LA[hn]}),
+        el('a', {class: 'ph-pray', href: href(hn)}, ['Pray ' + HN[hn][1]])]);
+      dayEl.appendChild(now);
+      // where you left off, in the last half day (js/ui.js keeps it)
+      try {
+        var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null');
+        if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) {
+          var bar = el('span', {class: 'ph-cont-bar', 'aria-hidden': 'true'}); bar.style.setProperty('--pct', (+lp.pct || 0) + '%');
+          dayEl.appendChild(el('a', {class: 'ph-cont', href: lp.href}, [el('span', {class: 'ph-cont-k', text: 'Continue'}), el('span', {class: 'ph-cont-t', text: lp.label}), bar]));
+        }
+      } catch (e) {}
+      // the whole day: the Hours in order, and the Mass after Terce
+      dayEl.appendChild(el('div', {class: 'ph-dhead'}, [el('h2', {class: 'ph-h', text: 'The day'}), el('a', {class: 'ph-ordo', href: 'ordo.html#' + iso(t), text: 'Daily Ordo'})]));
+      var ol = el('ol', {class: 'ph-tl'});
+      function item(cls, when, name, sub, link, extra) {
+        var a = el('a', {class: 'ph-tn', href: link}, [el('span', {class: 'ph-tw', text: when}), el('span', {class: 'ph-tnm'}, [name, sub ? el('small', {text: sub}) : null]), extra || null]);
+        var li = el('li', {class: 'ph-ti ' + cls}, [el('span', {class: 'ph-node', 'aria-hidden': 'true'}), a]);
+        if (/\bnow\b/.test(cls)) a.setAttribute('aria-current', 'time');
+        ol.appendChild(li);
+      }
+      HN.forEach(function (h, i) {
+        item(i < hn ? 'past' : i === hn ? 'now' : 'later', h[2], h[1], LA[i], href(i));
+        if (i === 3) item('mass' + (mpast ? ' past' : ''), 'Mass', x.en || x.la || 'The Mass', x.en && x.la && x.en !== x.la ? x.la : (x.rank || ''), massHref(t, x), dotEl(x.color));
+      });
+      dayEl.appendChild(ol);
+      // the week: seven days from today, each to its Mass
+      weekEl.appendChild(el('h2', {class: 'ph-h', text: 'This week'}));
+      var wr = el('div', {class: 'ph-wrow'});
+      for (var w = 0; w < 7; w++) {
+        var dt = plus(t, w), xx = info(dt);
+        var a = el('a', {class: 'ph-wd' + (w ? '' : ' on'), href: massHref(dt, xx), title: [xx.la, xx.en].filter(Boolean).join(' — ')}, [
+          el('span', {class: 'ph-wdn', text: w ? WD[dt.getDay()] : 'Today'}), el('span', {class: 'ph-wdd', text: String(dt.getDate())}), dotEl(xx.color),
+          el('span', {class: 'ph-wdt', text: shortName(dt, xx) || '—'})]);
+        if (!w) a.setAttribute('aria-current', 'date');
+        wr.appendChild(a);
+      }
+      weekEl.appendChild(wr);
+    }
+    if (day) { day.parentNode.insertBefore(dayEl, day.nextSibling); }
+    main.insertBefore(weekEl, hrs);
+    drawDay();
+    d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawDay(); });
+    setInterval(drawDay, 60000);
   })();
 
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
