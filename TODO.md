@@ -22,6 +22,21 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 > /tmp/wt-c54 (1954 Christmastide proper24.py: 24 Dec evening - 13 Jan; Innocents Te Deum engine fix).
 > Copies of each worktree's uncommitted files: laptop ~/Desktop/overnight/wip/. On "continue": review each
 > HANDOFF, verify (rebuild byte-identical, check54, browser check, eye-check a piece per kind), push; resume the helpers.
+> Found by the helpers before the pause (each with its page; apply on resume):
+> - LIVE 12-17..19: Matins lacks "V. Dómine lábia mea apéries" (p. 1, pdf 77; p. 348) and "Pater noster secreto ... V. Et ne nos
+>   indúcas" before lessons j, iv, vij (p. 389, pdf 467) -- shared assemble24.opening()/lessons; Lectio de Regula at Prime = the Rule
+>   of St Augustine text for the weekday, p. 400 (pdf 478-479) ("Séquitur in Régula beáti Augustíni"); p. 215, p. 395.
+> - Engine: one Advent Memoria only at I Vespers of St Thomas (p. 1002; § XXXII.4); Vigil of Christmas no Preces (p. 250; § XLII);
+>   Innocents no Te Deum on a weekday (p. 293) -- fixed in /tmp/wt-c54, unpushed; Vigil of the Epiphany: Te Deum, no Preces
+>   (p. 346); Holy Name "Totum duplex II classis" (p. 322): engine has I classis.
+> - Christmastide: Prime R. Jesu Christe with double Allelúia 25 Dec - 13 Jan (p. 267, 359; § XXVI n.2), not on the Innocents
+>   on a weekday (p. 294); Compline R. In manus with double Allelúia, form p. 54; Pretiosa: the day's Gospel on the days of
+>   p. 395, else p. 21 ("si Evangelium proprium in promptu non habuerint ... In princípio"); Rule days p. 21 "Quóniam ex præcépto".
+> - Saints (sancti24.py, /tmp/wt-g54): 9-lesson Matins pieces (pp. 389-393), Te Deum after R. ix (p. 9), "Laus tibi Dómine" from
+>   Septuagesima (p. 56); St Margaret of Hungary (canonised 1943) and St John Bosco: post-1924, in præparatione.
+> - Open for Joseph: Our Lady's Lauds Memoria (pp. 132*-133* missing; Officium parvum p. 143* has "Spíritus Sanctus in te
+>   descéndet" -- accept?); "N." forms (Hilári, Silvéster...); Pretiosa Gospel where the book prints none (p. 21 fallback?);
+>   Holy Name rank in 1954; build54.py edits + fix/*_labels.json found uncommitted in wt-c54 (now in c54_save).
 
 - [x] 16 Dec 2026, v480: the roadmap (status.html) shows a percentage and the technical state of every step; its figures
       are worked out afresh at every push (tools/status/status_data.py -> data/status.json; laptop figures in tools/status/manual.json).
