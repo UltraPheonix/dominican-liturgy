@@ -1715,9 +1715,11 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 @media (max-width: 767px) {
   body.shell .top-tools .srch-btn, body.shell .us-btn { width: 44px; height: 44px; }
   .top .brand { min-height: 44px; display: inline-flex; align-items: center; }
-  .daybar .day-step, .bv-step { width: 44px; height: 44px; }
-  .daybar .day-d, .hw-dlab { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
-  .tm-chip, .who-pill, .bv-chip, .bv-opt, .bld-tab, .bv-books .bld-tab, .seg button, .lbx-yb, .hours .sbtn, .st-tab,
+  .bv-step { width: 44px; height: 44px; }
+  body.shell .hw-dlab { min-height: 0; align-self: center; }   /* the dotted line sits under the words, not 12px below them */
+  .daybar .day-d, .hw-dlab, .daybar .tm-chip { position: relative; }   /* the date and the chip keep their size; the touch area reaches 44 */
+  .daybar .day-d::after, .hw-dlab::after, .daybar .tm-chip::after { content: ''; position: absolute; inset: -8px -2px; }
+  .who-pill, .bv-chip, .bv-opt, .bld-tab, .bv-books .bld-tab, .seg button, .lbx-yb, .hours .sbtn, .st-tab,
   .hw-la-btn, .hw-vel, .fb-yes, .fb-no, .report-btn, .support-btn, .coffee-btn, .wel-loc { min-height: 44px; }
   .bv-opt, .bv-books .bld-tab ~ .bv-opt { width: 44px; height: 44px; }
   .bv-sel, .wel-pick, .bv-dayw { min-height: 44px; }
@@ -1733,6 +1735,21 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   .fb-x { width: 44px; height: 44px; }
   .pl-btn { position: relative; }
   .pl-btn::before { content: ''; position: absolute; inset: -6px; border-radius: 50%; }
+}
+/* the same, where an older or a page-specific rule wins on specificity (booklet.css loads after this file) */
+@media (max-width: 767px) {
+  body.shell .top-tools > .us-btn, body.shell .top-tools > .srch-btn { width: 44px; height: 44px; }
+  body.shell .daybar .day-step { width: 36px; height: 36px; min-width: 36px; min-height: 36px; position: relative; }   /* the circle stays small, the touch area is 44 */
+  body.shell .daybar .day-step::before { content: ''; position: absolute; inset: -4px; border-radius: 50%; }
+  body.shell .daybar .day-d, body.shell .daybar #dayDate { white-space: nowrap; }
+  #bld.bv .bv-step, #bld.bv .bv-opt { width: 44px; height: 44px; }
+  #bld.bv .bv-books .bld-tab, #bld.bv .bv-sel, #bld.bv .bv-dayw { min-height: 44px; }
+  body main.lbx .lbx-yb { min-height: 44px; }
+  .seg.pl-lang button, .seg.seg-sm button { position: relative; }
+  .seg.pl-lang button::after, .seg.seg-sm button::after { content: ''; position: absolute; inset: -7px 0; }
+  .br-seg button { min-height: 44px; }
+  details.br-toc > summary { min-height: 44px; display: flex; align-items: center; }
+  .site-foot a { min-width: 44px; justify-content: center; }
 }
 .td-ts { text-wrap: balance; }   /* no word alone on the second line */
 
@@ -1789,4 +1806,11 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
    text size is chosen in Settings */
 @media (max-width: 767px) {
   html:is([data-role="priest"], [data-role="pews"]):not(.ts-l):not(.ts-xl) body.shell:has(#mass) .content > .inner { zoom: 1.1; }   /* as Large text does (above) */
+  html:is([data-role="priest"], [data-role="pews"]):not(.ts-l):not(.ts-xl) body.shell:has(#mass) .content > .inner .daybar { zoom: .91; }   /* the day bar keeps its size, so the date and the chip fit */
 }
+/* the Office's verse numbers: the muted colour in full, so they can be read (they were faded below the contrast a page needs) */
+.o-l.vs > .r.vn:first-child, .o-lp.vs > .o-la > .r.vn:first-child { opacity: 1; }
+.who-pill { white-space: nowrap; }
+.who-pill.who-none .who-k { display: none; }
+/* the welcome's "Where are you?": no empty line before a message comes */
+.wel-locmsg:empty { min-height: 0; margin: 0; }

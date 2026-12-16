@@ -622,7 +622,8 @@
     wrap.appendChild(btn); wrap.appendChild(list);
     wrap.set = function (v) {
       var it = items.filter(function (x) { return x[0] === v; })[0];
-      btn.querySelector('b').textContent = it ? it[1] : 'choose';
+      btn.querySelector('b').textContent = it ? it[1] : label === 'I am' ? 'Choose your part' : 'Choose';
+      btn.classList.toggle('who-none', !it);   // (then the label alone, not "I am choose": 16 Dec 2026)
       list.querySelectorAll('button').forEach(function (o) { o.setAttribute('aria-checked', String(o.getAttribute('data-v') === v)); });
     };
     return wrap;

@@ -536,7 +536,7 @@ body.bk-m{padding-bottom:120px}
   .bv-chip{padding:0 10px;font-size:13px}
   .bv-step{width:36px;height:36px}
   .bv-panel{top:auto;left:0;right:0;width:auto;max-height:80vh;border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.2);transform:translateY(105%)}
-  .bv-opt span + span{display:none}   /* Options: the wheel alone */
+  .bv-opt span + span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}   /* Options: the wheel alone (the word kept for a screen reader) */
   .bv-opt{width:40px;justify-content:center;padding:0}
   .bv-frame iframe{height:75vh}
 }

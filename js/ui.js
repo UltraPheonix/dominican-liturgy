@@ -117,7 +117,7 @@
   function showNew(W) {
     var NEW_ID = W.id, NEW = W.items.map(function (x) { return [x.t, x.d]; });
     var dl = document.createElement('dialog'); dl.className = 'new-dlg hide-print'; dl.setAttribute('aria-labelledby', 'newTitle');
-    dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list"></ul>' +
+    dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list" tabindex="0" aria-label="What is new"></ul>' +
       '<div class="new-row"><button type="button" class="new-tour">Take the tour</button><button type="button" class="new-ok" autofocus>Got it</button></div>';
     dl.querySelector('.new-k').textContent = W.week || 'New on dominicanrite.com'; dl.querySelector('h2').textContent = W.title || 'What’s new';
     var ul = dl.querySelector('.new-list');
