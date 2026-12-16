@@ -1,0 +1,722 @@
+{
+ "_about": "The 1909 Breviary as labelled on Joseph's laptop (omr_label.py, Qwen3.6-35B-A3B; units split by the printed day heading)\n-> tools/b09/labels1909.json, read by build.py. Written by tools/b09/labels1909.py; do not edit by hand.",
+ "plain": {
+  "B. Gregórii Papæ X Conf.": {
+   "unit": "labels_breviarium_1909_v1/02-16.json",
+   "unit_pages": "vol. 1, pdf p. 1000-1001",
+   "pages": "v1 pdf 1000-1001 (book pp. 914-915)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Post Cineres, Lectiones Fidélis sermo. de Communi unius Confessoris Pontificis, pag. 70*.",
+    "Homilia in Evangelium Homo péregre. de Communi unius Confessoris Pontificis, pag. 78*."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "16. DOM. II. Quadrag. — DE EA. — In L. VI. m. Cath. et B. V. M. — Q. — V. a cap. de sequ. m. praec. et Cath. * Dom. IV. in honor. D. Thomae Aqu."
+  },
+  "S. Pauli a Cruce Conf.": {
+   "unit": "labels_breviarium_1909_v1/04-28.json",
+   "unit_pages": "vol. 1, pdf p. 1198-1204",
+   "pages": "v1 pdf 1198-1199 (book pp. 1112-1113)",
+   "printed": [
+    "Oratio",
+    "Lectio 2",
+    "Lectio 3",
+    "In j. Vesperis et Laudibus Memoria S. Vitalis Martyris. Oratio."
+   ],
+   "own_lessons": [
+    2,
+    3
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "28. Fer. 2. (Rog. — I. O.) S. Pauli a Cruce A. C. — D. — Ana et 3 RR. de TP. — 3. psal."
+  },
+  "B. Marci Mutinénsis Conf. O.P.": {
+   "unit": "labels_breviarium_1909_v2/07-03.json",
+   "unit_pages": "vol. 2, pdf p. 653-655",
+   "pages": "v2 pdf 653-655 (book pp. 571-573)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.",
+    "Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*.",
+    "In Laudibus Memoria SS. Processi et Martiniani Martyrum. Oratio."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "3. Fer. 5. B. Marci C. O. N. — D. — In L. m. A. Ap. Visit. et SS. Processi etc. MM. — V. de sequ. m. praec. et Apost."
+  },
+  "S. Antónii Maríæ Zaccaría Conf.": {
+   "unit": "labels_breviarium_1909_v2/07-05.json",
+   "unit_pages": "vol. 2, pdf p. 659-661",
+   "pages": "v2 pdf 659-661 (book pp. 577-579)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Lectio 7",
+    "Lectio 8",
+    "Lectio 9"
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "5. Sabb. S. Antonii M. Zacc. C. — D. — In A. L. m. Ap. et Visit. — V a cap. (sine R.) de sequ. m. praec. et Dom. et Visit."
+  },
+  "S. Emýgdii Ep. et Mart.": {
+   "unit": "labels_breviarium_1909_v2/08-14.json",
+   "unit_pages": "vol. 2, pdf p. 768-769",
+   "pages": "v2 pdf 768-769 (book pp. 686-687)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Homilia in Evangelium Si quis venit ad me, et non odit patrem suum, de Communi unius Martyris Pontificis, pag. 44*.",
+    "In Laudibus Memoria S. Eusebii Presbyteri et Confessoris."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "14. Fer. 5. (Vig. J. E.) S. Emygdii E. M. — R. D. — In L. m. Patr. Laur. et S. Eusebii C. — V. de sequ. m. praec. (tantum)."
+  },
+  "S. Joséphi Calasánctii Conf.": {
+   "unit": "labels_breviarium_1909_v2/08-27.json",
+   "unit_pages": "vol. 2, pdf p. 807-809",
+   "pages": "v2 pdf 807-810 (book pp. 725-728)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Lectio 7",
+    "Lectio 8",
+    "Lectio 9",
+    "In j. Vesperis et Laudibus Memoria S. Rufi Episcopi et Martyris."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "27. † Fer. 4. S. Josephi C. — D. — In L. m. A. Rufi. — V. de sequ. m. praec."
+  },
+  "S. Stéphani Hungáriæ Regis Conf.": {
+   "unit": "labels_breviarium_1909_v2/09-02.json",
+   "unit_pages": "vol. 2, pdf p. 828-830",
+   "pages": "v2 pdf 828-830 (book pp. 746-748)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Lectio 7",
+    "Lectio 8",
+    "Lectio 9"
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "2. Fer. 3. S. Stephani Reg. C. — D. — In L. A. m. Aug. et Ros. — In V. m. sequ. Aug. et Ros."
+  },
+  "S. Rosæ a Vitérbio Virg.": {
+   "unit": "labels_breviarium_1909_v2/09-07.json",
+   "unit_pages": "vol. 2, pdf p. 840-841",
+   "pages": "v2 pdf 840-841 (book pp. 758-759)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Homilia in Evangelium Símile erit regnum cælórum decem virgínibus. de Communi unius Virginis non Martyris, pag. 100*.",
+    "In j. Vesperis et Laudibus Memoria S. Marcelli Martyris."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "7. DOM. XV. P. O. T. (2. Sept.) — S. Rosae Vit. V. — D. — In L. m. Dom. et Marc. — V. de sequ. m. praec. et Dom."
+  },
+  "S. Nicolái a Tolentíno Conf.": {
+   "unit": "labels_breviarium_1909_v2/09-10.json",
+   "unit_pages": "vol. 2, pdf p. 847-848",
+   "pages": "v2 pdf 847-848 (book pp. 765-766)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Homilia in Evangelium Nolíte timére pusíllus grex. de Communi unius Confessoris non Pontificis, pag. 84*."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "10. Fer. 4. S. Nicolai de Tol. C. — D. — In A. L. m. Nat. — V. de sequ. m. praec. Nat. S. Mariae Magd. V. et S. Urbani P. M. Cracov. V. de sequ. m. praec. et Nat."
+  },
+  "B. Ludovíci Maríæ Grignon de Montfort Conf. O.P.": {
+   "unit": "labels_breviarium_1909_v2/05-23.json",
+   "unit_pages": "vol. 2, pdf p. 566-567",
+   "pages": "v2 pdf 566-567 (book pp. 484-485)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Lectiones Beátus vir. de Communi unius Confessoris non Pontificis, pag. 81*.",
+    "Homilia in Evangelium Designávit Dóminus. de Communi unius Confessoris non Pontificis, pag. 84*."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "23. Fer. 6. — De octava 1º. — In Noct. super A. 9. psal. Ana: „Fructum“... V. Bened. et RR. ex II. Noct. — In L. super psal. sola 1. Ana (per tot. oct.) — mem. Trinit. — In V. m. Trin."
+  },
+  "S. Hierónymi Presbyteri, Conf. et Eccl. Doct.": {
+   "unit": "labels_breviarium_1909_v2/09-30.json",
+   "unit_pages": "vol. 2, pdf p. 906-922",
+   "pages": "v2 pdf 906-908 (book pp. 824-826)",
+   "printed": [
+    "Oratio",
+    "Lectio 1",
+    "Lectio 2",
+    "Lectio 3",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Homilia in Evangelium Vos estis sal terræ. de Communi unius Doctoris, pag. 80*."
+   ],
+   "own_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "30. Fer. 3. S. Hieronymi C. Eccl. Doct. — TD. A. In L. m. Mich. — In V. m. sequ. Mich. et S. Remigii E. C.",
+   "note": "the label lost the first line of the prayer; the rest agrees with the prayer read by eye"
+  },
+  "B. Magdalénæ de Panatériis Virg. O.P.": {
+   "unit": "labels_breviarium_1909_v2/10-14.json",
+   "unit_pages": "vol. 2, pdf p. 966-968",
+   "pages": "v2 pdf 966-967 (book pp. 884-885)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Lectiones De virginibus. de Communi unius Vírginis non Martyris, pag. 98*.",
+    "Homilia in Evangelium Símile erit regnum cælórum decem virgínibus. de Communi unius Virginis non Martyris, pag. 100*.",
+    "In j. Vesperis et Laudibus Memoria S. Callisti Papæ et Martyris. Oratio."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "14. Fer. 3. B. Magdalenae V. O. N. — D. — A. In L. m. Lud. et Call. — V. de sequ. m. praec. et Lud."
+  },
+  "B. Petri de Rúffia Mart. O.P.": {
+   "unit": "labels_breviarium_1909_v2/11-07.json",
+   "unit_pages": "vol. 2, pdf p. 1034-1035",
+   "pages": "v2 pdf 1034-1035 (book pp. 952-953)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Lectiones Exístimo. de Communi unius Martyris non Pontificis, pag. 49*.",
+    "Homilia in Evangelium Nisi granum fruménti. de Communi unius Martyris non Pontificis, pag. 50*."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "7. † Fer. 6. B. Petri M. O. N. — D. — In L. R. m. oct. — V. a cap. (sine R.) de sequ. m. praec."
+  },
+  "S. Felícis de Valois Conf.": {
+   "unit": "labels_breviarium_1909_v2/11-20.json",
+   "unit_pages": "vol. 2, pdf p. 1072-1073",
+   "pages": "v2 pdf 1072-1073 (book pp. 990-991)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Homilia in Evangelium Nolíte timére pusíllus grex. de Communi unius Confessoris non Pontificis, pag. 84*."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "20. Fer. 5. S. Felicis de Val. C. — D. — V. de A. sequ. m. praec."
+  },
+  "B. Sebastiáni Maggi Conf. O.P.": {
+   "unit": "labels_breviarium_1909_v1/12-16.json",
+   "unit_pages": "vol. 1, pdf p. 818-819",
+   "pages": "v1 pdf 818-819 (book pp. 732-733)",
+   "printed": [
+    "Oratio",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "Lectiones Beátus vir., de Communi unius Confessoris non Pontificis, pag. 81*.",
+    "Homilia in Evangelium Sint lumbi. de Communi unius Confessoris non Pontificis, pag. 83*."
+   ],
+   "own_lessons": [
+    4,
+    5,
+    6
+   ],
+   "own_resp": [],
+   "rubric": "Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "16. † Fer. 3. B. Sebastiani C. O. N. — D. — A. In L. m. Adv. — V. a cap. de sequ. m. praec. et Adv."
+  },
+  "Dedicátio Basílicæ SS. Salvatóris": {
+   "unit": "labels_breviarium_1909_v2/11-12.json",
+   "unit_pages": "vol. 2, pdf p. 1057-1060",
+   "pages": "v2 pdf 1057-1060 (book pp. 975-978)",
+   "printed": [
+    "Oratio",
+    "Lectio 1",
+    "Lectio 2",
+    "Lectio 3",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "R. 1",
+    "R. 2",
+    "R. 3",
+    "R. 4",
+    "R. 5",
+    "R. 6",
+    "Ad Tertiam, Sextam, Nonam",
+    "Omnia (præter hic posita) ut in Anniversario Dedicationis Ecclesiæ, pag. 12*. et sequentibus, servato modo festi Duplicis. AD TERTIAM. ... Oratio. Deus, qui nobis per síngulos annos ... AD SEXTAM. ..."
+   ],
+   "own_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "own_resp": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "common": "ded",
+   "rubric": "Omnia (præter hic posita) ut in Anniversario Dedicationis Ecclesiæ, pag. 12*. et sequentibus, servato modo festi Duplicis. AD TERTIAM. ... Oratio. Deus, qui nobis per síngulos annos ... AD SEXTAM. ... | Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "12. Fer. 4. Dedic. Basil. SS. Salv. — D. — A. In L. m. Mart. — In V. m. sequ. S. Didaci C. Mart. et S. Venceslai. Cracov. In V. m. sequ. S. Didaci C. Mart. et SS. Placidi et Soc. MM."
+  },
+  "Dedicátio Basilicárum SS. Petri et Pauli Apostolórum": {
+   "unit": "labels_breviarium_1909_v2/11-18.json",
+   "unit_pages": "vol. 2, pdf p. 1067-1070",
+   "pages": "v2 pdf 1067-1070 (book pp. 985-988)",
+   "printed": [
+    "Oratio",
+    "Lectio 1",
+    "Lectio 2",
+    "Lectio 3",
+    "Lectio 4",
+    "Lectio 5",
+    "Lectio 6",
+    "R. 1",
+    "R. 2",
+    "R. 3",
+    "R. 4",
+    "R. 5",
+    "R. 6",
+    "Ad Tertiam, Sextam, Nonam",
+    "Omnia (præter hic posita) ut in Anniversario Dedicationis Ecclesiæ, pag. 12*. et sequentibus, servato modo festi Duplicis. In utrisque Vesperis et Laudibus fiat Memoria de Octava die S. Martini (nisi "
+   ],
+   "own_lessons": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "own_resp": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "common": "ded",
+   "rubric": "Omnia (præter hic posita) ut in Anniversario Dedicationis Ecclesiæ, pag. 12*. et sequentibus, servato modo festi Duplicis. In utrisque Vesperis et Laudibus fiat Memoria de Octava die S. Martini (nisi  | Rubr. gen. § X (vol. 1 p. xlj): ANTIPHONÆ, Hymni, Versiculi, Responsoria, tam in Matutinis, quam in aliis Horis dicenda, ex propriis festivitatum locis, ut in hoc Breviario notantur, vel si ibi non habentur, ex Communi Sanctorum assumi debent, tam extra tempus Paschale, quam intra.",
+   "ordo1913": "18. † Fer. 3. Dedic. Basil. SS. Apost. — D. A. — In L. m. oct. Mart. — In V. m. sequ. et oct. Mart."
+  }
+ },
+ "refused": {},
+ "lessons": {
+  "S. Nicolái Ep. et Conf.": {
+   "unit": "labels_breviarium_1909_v1/12-06.json",
+   "pages": "Brev. S.O.P. 1909 vol. 1, pdf p. 783-787",
+   "own": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "lessons": {
+    "1": "FILI mi, ne obliviscáris legis meæ, et præcépta mea cor tuum custódiat. Longitúdinem enim diérum, et annos vitæ, et pacem appónent tibi. Misericórdia, et véritas te non déserant, circumda eas gútturi tuo, et describe in tábulis cordis tui : et invénies grátiam, et disciplínam bonam coram Deo et homínibus. Habe fidúciam in Dómino ex toto corde tuo, et ne innitáris prudéntiæ tuæ.",
+    "2": "DISCIPLINAM Dómini, fili mi, ne abjícias : nec defícias cum ab eo corríperis : quem enim díligit Dóminus, córripit : et quasi pater in fílio cómplacet sibi. Beátus homo, qui invénit sapiéntiam, et qui áffluit prudéntia : mélior est acquisítio ejus negotiatióne argénti et auri primi, et puríssimi fructus ejus : pretiósior est cunctis ópibus : et ómnia, quæ desiderántur, huic non valent comparári.",
+    "3": "DOMINUS sapiéntia fundávit terram, stabilívit cælos prudéntia. Sapiéntia illíus erupérunt abyssi, et nubes rore concréscunt. Fili mi, ne éffluant hæc ab óculis tuis. Custódi legem atque consílium : et erit vita ánimæ tuæ, et grátia fáucibus tuis. Tunc ambulábis fiduciáliter in via tua, et pes tuus non impínget : si dormieris, non timébis : quiésces, et suávis erit somnus tuus.",
+    "4": "NICOLAUM, illústri loco Pátaræ in Lycia natum, paréntes a Deo précibus impetrárunt. Infans quarta et sexta Féria semel dumtáxat, et hoc vésperi quidem, lac sugébat : quam jejúnii consuetúdinem réliqua vita retinuit. Adoléscens paréntibus orbátus, facultátes suas paupéribus distríbuit : atque inter cétera benignitatis exémpla, tres virgines jam núbiles, quas pater ob inópiam prostitúere cogitábat, ter projécta noctu per fenéstras pecúnia, cumuláte dotávit.",
+    "5": "IN Palæstínam proféctus, ut loca sancta venerarétur, navem conscéndens, seréno cælo et tranquíllo mari, sævam tempestátem prædíxit : ortámque oratióne sedávit. Póstea Myram, Lyciæ metrópolim, Dei mónitu cum venisset, a provinciálibus epíscopis divínitus quoque admónitis ut eum elígerent, qui postrídie mane primus in ecclésiam ingrederétur, Nicoláus nómine, qua observatióne adhíbita, deprehénsus ipse, ejúsdem urbis epíscopus creátur. In episcopátu, quam semper colúerat castitátem, oratiónis assiduitátem, abstinéntiam, hospitalitátem, in adhortándo mansuetúdinem, in reprehendéndo severitátem perpétuo servávit. Tres tribúnos per calúmniam a Constantíno damnátos, eíque longissime absénti se précibus commendántes, adhuc vivens (cum imperatóri minax apparuisset), liberávit.",
+    "6": "OB fídei prædicationem sub Diocletiáno et Maximiáno longissime abdúctus, et in cárcerem conjéctus, Constantíni póstea jussu Myram rédiit : et mox ad Nicænum concílium proféctus, unus ex trecéntis octódecim Pátribus fuit, qui Ariánam hæresim condemnárunt. Non multo post réditum ad episcopátum, instánte morte, ángelos sibi occurréntes intúitus, illo Psalmo pronuntiáto, In te Dómine sperávi, usque ad eum locum, In manus tuas Dómine comméndo spíritum meum : migrávit in cælum. Ejus corpus, Bárium in Apúlia translátum, summo ibídem honóre cólitur.",
+    "7": "LECTIO sancti Evangélii, frates caríssimi, sollícite consideráre nos ádmonet ne nos, qui plus céteris in hoc mundo accepísse áliquid cérnimur, ab Auctóre mundi grávius inde judicémur. Cum enim augéntur dona, ratiónes étiam crescent donórum. Tanto ergo esse humílior atque ad serviéndum prómptior quisque debet ex múnere, quanto se obligatiórem esse cónspicit in reddénda ratióne.",
+    "8": "HOMO, qui péregre proficiscitur, servos suos vocat, eísque ad negótium talénta partitur. Post multum vero témporis positúrus rationem revértitur. Bene operántes pro apportáto lucro remúnerat, servum vero a bono ópere torpéntem damnat. Quis ítaque iste homo est, qui péregre proficiscitur, nisi Redémptor noster, qui in ea carne, quam assúmpserat, ábiit in cælum? Carnis enim locus próprius terra est, quæ quasi ad peregrína dúcitur, dum per Redemptórem nostrum in cælo collocátur.",
+    "9": "SED homo iste péregre proficiscens servis suis bona sua trádidit, quia fidélibus suis spirituália dona concéssit. Et uni quidem quinque talénta, álii duo, álii vero commísit unum. Quinque étenim sunt córporis sensus : vidélicet, visus, audítus, gustus, odorátus, et tactus. Quinque ergo taléntis donum quinque sénsuum, id est exteriorórum sciéntia exprímitur : duóbus vero intelléctus et operátio designátur : uníus autem talénti nómine intelléctus tantúmmodo designátur."
+   },
+   "lesson_heads": {
+    "1": "De libro Proverbiórum. Cap. 3.",
+    "4": "(Ex probatis ejus Actis apud Metaphrasten, et alios, et ex Rom. Brev.)",
+    "7": "Léctio sancti Evangélii secúndum Matthæum. Cap. 25."
+   },
+   "refused": {},
+   "gospel7": "IN illo témpore : Dixit Jesus discípulis suis parábolam hanc : Homo péregre proficiscens, vocávit servos suos, et trádidit illis bona sua. Et réliqua.",
+   "homily7": "Homilía sancti Gregórii Papæ. (Homil. 9. in Evang.)"
+  },
+  "S. Francísci Xavérii Conf.": {
+   "unit": "labels_breviarium_1909_v1/12-03.json",
+   "pages": "Brev. S.O.P. 1909 vol. 1, pdf p. 780-782",
+   "own": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "lessons": {
+    "7": "POTEST omnis creatúræ nómine omnis nátio Géntium designári. Ante étenim dictum fúerat : In viam Géntium ne abiéritis. Nunc autem dícitur : Prædicáte omni creatúræ. Ut scílicet prius a Judæa Apostolórum repúlsa prædicátio tunc nobis in adjutórium fieret, cum hanc illa ad damnatiónis suæ testimónium supérba repulisset. Sed cum discípulos ad prædicándum Véritas mittit, quid áliud in mundo facit, nisi grana séminis spargit? Et pauca grana mittit in sémine, ut multárum méssium fruges recípiat ex nostra fide.",
+    "8": "NEQUE étenim in univérso mundo tanta fidélium messis exsúrgeret, si de manu Dómini super rationálem terram illa elécta grana prædicántium non veníssent. Séquitur : Qui credíderit, et baptizátus fúerit, salvus erit : qui vero non credíderit, condemnábitur. Fortásse unusquisque apud semetípsum dicat : Ego jam crédidi, salvus ero. Verum dicit, si fidem opéribus tenet. Vera étenim fides est, quæ in hoc, quod verbis dicit, móribus non contradicit. Hinc est enim quod de quibúsdam falsis fidélibus Paulus dicit : Qui confiténtur se nosse Deum, factis autem negant.",
+    "9": "SIGNA autem eos, qui creditúri sunt, hæc sequéntur : In nómine meo dæmónia ejícient : linguis loquéntur novis : serpéntes tollent : et si mortíferum quid bíberint, non eis nocébit : super ægros manus impónent, et bene habébunt. Numquídnam fratres mei, quia ista signa non fácitis, mínime créditis? Sed hæc necessária in exórdio Ecclésiæ fuérunt. Ut enim ad fidem crésceret multitúdo credéntium, miráculis fúerat nutriénda. Quia et nos, cum arbústa plantámus, támdiu eis aquam infúndimus, quousque ea in terra jam coaluisse videámus : et si semel radícem fíxerint, irrigátio cessábit. Hinc est enim quod Paulus dicit : Linguæ in signum sunt, non fidélibus, sed infidélibus."
+   },
+   "lesson_heads": {
+    "7": "Léctio sancti Evangélii secúndum Marcum. Cap. 16."
+   },
+   "refused": {},
+   "gospel7": "IN illo témpore : Dixit Jesus discipulis suis : Eúntes in mundum univérsum, prædicáte Evangélium omni creatúræ. Et réliqua.",
+   "homily7": "Homilía sancti Gregórii Papæ. (Hom. 29. in Evang. post init.)"
+  }
+ },
+ "commons": {
+  "ded": {
+   "pages": "Brev. S.O.P. 1909 vol. 1, pdf p. 1318-1332 and vol. 2, pdf p. 1126-1140 (In Anniversario Dedicationis Ecclesiæ, book p. 12*-26*)",
+   "v1": {
+    "ants": [
+     "Sanctificávit Dóminus tabernáculum suum : hæc est domus Dómini, in qua invocétur nomen ejus, de quo scriptum est : Erit nomen meum ibi, dicit Dóminus."
+    ],
+    "vr": [
+     "Domum tuam Dómine decet sanctitúdo.",
+     "In longitúdinem diérum."
+    ],
+    "magn": "O quam metuéndus est locus iste! Vere non est hic áliud, nisi domus Dei, et porta cæli."
+   },
+   "mat": {
+    "resp": {
+     "9": [
+      "Terríbilis est locus iste. Non est hic áliud, nisi domus Dei, et porta cæli :",
+      "Vere étenim Dóminus est in loco isto, Et ego nesciébam.",
+      [
+       "Cumque evigilásset Jacob quasi de gravi somno, ait."
+      ],
+      [
+       "Vere.",
+       "Et ego nesciébam."
+      ]
+     ]
+    },
+    "lessons": {},
+    "lesson_heads": {},
+    "invit": "Exsultémus Dómino Regi summo, * Qui suum sanctificávit tabernáculum.",
+    "nants": [
+     [
+      "Tóllite portas príncipes vestras, et elevámini portæ æternáles.",
+      null,
+      null
+     ],
+     [
+      "Non est hic áliud, nisi domus Dei, et porta cæli.",
+      "Eréxit Jacob lápidem in títulum, fundens óleum désuper.",
+      "Erit mihi Dóminus in Deum, et lapis iste vocábitur Domus Dei."
+     ],
+     [
+      "Qui hábitat in adjutório Altíssimi, in protectióne Dei cæli commorábitur.",
+      "Domum istam prótege Dómine : et Angeli tui custódiant muros ejus.",
+      "Fundáta est domus Dómini super vérticem móntium : et exaltáta est super omnes colles."
+     ]
+    ],
+    "nvr": [
+     [
+      "Domum tuam Dómine decet sanctitúdo.",
+      "In longitúdinem diérum."
+     ],
+     null,
+     [
+      "Beáti, qui hábitant in domo tua Dómine.",
+      "In sæcula sæculórum laudábunt te."
+     ]
+    ]
+   },
+   "laud": {
+    "cap": [
+     "Apoc. 21.",
+     "VIDI civitátem sanctam Jerúsalem novam descendéntem de cælo a Deo, parátam, sicut sponsam ornátam viro suo."
+    ],
+    "vr": [
+     "Domus mea.",
+     "Domus oratiónis vocábitur."
+    ],
+    "bened": "Mane surgens Jacob erigébat lápidem in títulum, fundens óleum désuper : votum vovit Dómino : Vere locus iste sanctus est, et ego nesciébam."
+   },
+   "v2": {
+    "ants": [
+     "Domum tuam Dómine decet sanctitúdo in longitúdinem diérum."
+    ],
+    "cap": "Capitulum, Hymnus et V. ut in j. Vesperis."
+   },
+   "_agree": [
+    "gospel7",
+    "laud.cap",
+    "laud.vr",
+    "mat.invit",
+    "nant.1",
+    "nant.4",
+    "nant.5",
+    "nant.6",
+    "nant.7",
+    "nant.8",
+    "nant.9",
+    "nvr.1",
+    "nvr.3",
+    "resp.9",
+    "v1.magn",
+    "v1.vr",
+    "v2.ants"
+   ],
+   "_confirmed": {
+    "v1.ants": "vol. 1 reading, confirmed by a line read by eye",
+    "laud.bened": "vol. 1 reading, confirmed by a line read by eye"
+   },
+   "_disagree": {
+    "v1.cap": {
+     "vol. 1": [
+      "Apoc. 21.",
+      "VIDI civitátem sanctam Jerúsalem novam descendéntem de cælo a Deo, parátam, sicut sponsam ornátam virosuo."
+     ],
+     "vol. 2": [
+      "Apoc. 21.",
+      "VIDI civitátem sanctam Jerúalem novam descendéntem de cælo a Deo, parátam, sicut sponsam ornátam viro suo."
+     ]
+    },
+    "v1.resp": {
+     "vol. 1": [
+      "Terríbilis est locus iste. Non est hic áliud nisi domus Dei et porta cæli :",
+      "Vere étenim Dóminus est in loco isto, Et ego nesciébam.",
+      "Cumque evigilásset Jacob quasi de gravi somno, ait.",
+      "Vere étenim.",
+      "Et ego nesciébam."
+     ],
+     "vol. 2": [
+      "Terribilis est locus iste. Non est hic áliud nisi domus Dei et porta cæli :",
+      "Vere étenim Dóminus est in loco isto, Et ego nesciébam.",
+      "Cumque evigilásset Jacob quasi de gravi somno, ait.",
+      "Vere étenim.",
+      "Et ego nesciébam."
+     ]
+    },
+    "nant.2": {
+     "vol. 1": [
+      "Vidit Jacob scalam, súmmitas ejus cælos tangébat, et descendéntes Angelos, et dixit : Vere locus iste sanctus est."
+     ],
+     "vol. 2": [
+      "Vídit Jacob scalam, súmmitas ejus cælos tangébat, et descendéntes Angelos, et dixit : Vere locus iste sanctus est."
+     ]
+    },
+    "nant.3": {
+     "vol. 1": [
+      "Cum evigilásset Jacob de somno, ait : Vere locus iste sanctus est."
+     ],
+     "vol. 2": [
+      "Cum evigitásset Jacob de somno, ait : Vere locus iste sanctus est."
+     ]
+    },
+    "nvr.2": {
+     "both readings": [
+      "Hæc est domus Dómini firmiter ædificáta.",
+      "Bene fundáta est supra firmam petram."
+     ],
+     "accent never seen so in the texts read by eye": [
+      "firmiter"
+     ]
+    },
+    "homily7": {
+     "vol. 1": [
+      "Homilía sancti Ambrósii Epíscopi. (Lib. 8. in Lucam.)"
+     ],
+     "vol. 2": [
+      "Homilia sancti Ambrósii Episcopi. (Lib. 8. in Lucam.)"
+     ]
+    },
+    "lesson.7": {
+     "vol. 1": [
+      "ZACHÆUS, statúra pusíllus, hoc est, nulla nobilitáti ingénitæ dignitáte sublímis, exíguus méritis, sicut pópulus Natiónum, audíto Dómini Salvatóris advéntu, quem sui non recéperant, vidére cupiébat. Sed nemo fácile Jesum videt : nemo potest Jesum vidére constitútus in terra. Et quia non Prophétas, non Legem habébat, tamquam formæ grátiam naturális, ascéndit in sycómorum, vanitátem scilicet Judæórum vestígio suo próterens, erráta quoque córrigens superióris ætáti : et ídeo Jesum in interióris domus recépit hospítio."
+     ],
+     "vol. 2": [
+      "ZACHÆUS, statúra pusíllus, hoc est, nulla nobilitáti ingénitæ dignitáte sublímis, exiguus méritis, sicut pópulus Natiónum, audíto Dómini Salvatóris advéntu, quem sui non recéperant, vidére cupiébat. Sed nemo fácile Jesum videt : nemo potest Jesum vidére constitútus in terra. Et quia non Prophétas, non Legem habébat, tamquam formæ grátiam naturális, ascéndit in sycómorum, vanitátem scilicet Judæórum vestígio suo próterens, erráta quoque córrigens superióris ætáti : et ídeo Jesum in interióris domus recépit hospítio."
+     ]
+    },
+    "resp.7": {
+     "vol. 1": [
+      "Lápides pretiósi omnes muri tui :",
+      "Et turres Jerúsalem gemmis ædificabúntur.",
+      "Hæc est domus Dómini fírmiter ædificáta : bene fundáta est supra firmam petram.",
+      "Et turres Jerúsalem."
+     ],
+     "vol. 2": [
+      "Lápides pretiósi omnes muri tui :",
+      "Et turres Jerúsalem gemmis ædificabúntur.",
+      "Hæc est domus Dómini firmiter ædificáta : bene fundáta est supra firmam petram.",
+      "Et turres Jerúsalem."
+     ]
+    },
+    "lesson.8": {
+     "vol. 1": [
+      "ET bene ascéndit in árborem, ut arbor bona fructus bonos fáceret : ac naturáli excísus oleástro, et contra natúram insértus in bonam olívam, fructum posset Legis afférre. Radix enim sancta, etsi rami inútiles : quorum infructuósam glóriam plebs Géntium fide resurrectionis, quasi quadam córporis elevatione transcéndit."
+     ],
+     "vol. 2": [
+      "ET bene ascéndit in árborem, ut arbor bona fructus bonos fáceret : ac naturáli excísus oleástro, et contra natúram insértus in bonam olívam, fructum posset Legis afférre. Radix enim sancta, etsi rami inútiles : quorum infructuósam glóriam plebs Géntium fide resurrectionis, quasi quada m córporise elevatione transcéndit."
+     ]
+    },
+    "resp.8": {
+     "vol. 1": [
+      "Domus mea Domus orationis vocábitur, dicit Dóminus :",
+      "In ea omnis, qui petit, áccipit : et qui quærit, invenit : et pulsánti aperiétur.",
+      "Domum tuam Dómine decet sanctitúdo in longitúdinem diérum.",
+      "In ea omnis qui petit, áccipit: et qui quærit, invenit."
+     ],
+     "vol. 2": [
+      "Domus mea Domus orationis vocábitur, dicit Dóminus :",
+      "In ea omnis, qui petit, áccipit : et qui quærit, ínvenit : et pulsánti aperiétur.",
+      "Domum tuam Dómine decet sanctitúdo in longitúdinem diérum.",
+      "In ea omnis qui petit, áccipit: et qui quærit, ínvenit."
+     ]
+    },
+    "lesson.9": {
+     "vol. 1": [
+      "ET ecce vir nómine Zachæus. Zachæus in sycómoro, cæcus in via : quorum álterum Dóminus miseratúrus exspéctat, álterum mansiónis suæ claritáte nobilitat; álterum sanatúrus intérrogat, apud álterum se non invitátus invítat. Sciébat enim úberem hospítii sui esse mercédem. Sed tamen, etsi nondum vocem invitántis audíerat, jam víderat afféctum."
+     ],
+     "vol. 2": [
+      "ET ecce vir nómine Zachæus. Zachæus in sycómoro, cæcus in via : quorum álterum Dóminus miseratúrus exspéctat, álterum mansiónis suæ claritáte nobilitat; álterum sanatúrus intérrogat, apud álterum se non invitátus invítat. Sciébat enim úberem hospítii sui esse mercédem. Sed tamen, etsi nondum vocem invitántis audícrat, jam víderat afféctum."
+     ]
+    },
+    "al": {
+     "vol. 1": [
+      "Dómine diléxidecórem domustuæ.",
+      "Et locum habitatiónis glóriæ tuæ."
+     ],
+     "vol. 2": [
+      "Dómine diléxi decórem domustuæ.",
+      "Et locum habitatiónis glóriæ tuæ."
+     ]
+    },
+    "laud.ants": {
+     "both readings": [
+      "Domum tuam Dómine decet sanctitúdo in longitúdinem diérum.",
+      "Hæc est domus Dómini firmiter ædificáta : bene fundáta est supra firmam petram.",
+      "Domus mea Domus oratiónis vocábitur.",
+      "Bene fundáta est domus Dómini supra firmam petram.",
+      "Lápides pretiósi omnes muri tui : et turres Jerúsalem gemmis ædificabúntur."
+     ],
+     "accent never seen so in the texts read by eye": [
+      "firmiter"
+     ]
+    },
+    "v2.magn": {
+     "vol. 1": [
+      "Zachæe festínans descénde : quia hódie in domo tua opórtet me manére. At ille festínans descéndit, et suscépit illum gaudens in domum suam. Hódie huic dómui salus a Deo facta est."
+     ],
+     "vol. 2": [
+      "Zachæe festínans descénde : quia hódie in domo tua opórtet me manére. At ille festinans descéndit, et suscépit illum gaudens in domum suam. Hódie huic dómui salus a Deo facta est."
+     ]
+    }
+   }
+  }
+ }
+}

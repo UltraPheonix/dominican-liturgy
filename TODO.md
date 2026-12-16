@@ -26,6 +26,24 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Matins lessons still missing (~40 days).
 - [ ] Christmas octave, days of the Temporale (12-31 and the others).
 - [ ] Wholly proper Offices and octave antiphons.
+- [x] 16 Dec 2026, v474: labels of both 1909 volumes used (tools/b09/labels1909.py -> labels1909.json, read by build.py).
+      Label accuracy against the eye files: 83.8% of 2,957 pieces under the right label (lessons 95%; II Vespers Magnificat
+      always labelled as None), 95.5% of words identical. Placeholder uses 2010 -> 1322 (prepcount).
+      a) 15 feasts "missing their own antiphons" print none (Oratio and lessons only, rest "de Communi"; checked page by page):
+      the old machine reading had filed other feasts' antiphons under them; now their Common read by eye (Rubr. gen. § X).
+      b) Dedications 11-12, 11-18: Common of the Dedication (p. 12*) read by machine on both printings; only pieces where the two
+      agree, marked. c) St Nicholas 12-06 and St Francis Xavier 12-03: the Common's lessons (wrong) out, the printed lessons in
+      (machine, marked) where every word is known.
+- [ ] Paschal-time form of the Saints: in Paschaltide vol. 1 prints feasts of late April-May in their own form (one Nocturn,
+      lessons j-iij, e.g. St Athanasius v1 pdf 1214); the eye files hold the vol. 2 form (lessons iv-ix), so 2027-04-20 .. 05-15
+      show the summer form. Claude settles it from the Rubricae generales (Joseph 16 Dec: "settle everything yourself"); then read the vol. 1 forms. (05-02, 05-09, 04-16 Scholastica translatum left as they were.)
+- [ ] Memoriæ of Simplex saints (rank "Memoria": St Menna 11-11, St Callistus 10-14, St Remigius 10-01): the Ordo 1913 has
+      them at I Vespers and Lauds; the build puts them at Lauds and II Vespers (and the page prints "In j. Vesperis et Laudibus
+      Memoria S. Callisti", v2 pdf 966). Settled 16 Dec (the page and the Ordo agree): fix the build to put them at I Vespers and Lauds.
+- [ ] St Paul of the Cross, Paschal form: lesson j not printed on its pages (v1 pdf 1198): find where the book sends it.
+- [ ] Machine texts: same typography as the texts read by eye (": " not " : ", ordinary case for the first word).
+- [ ] Lessons still missing are mostly the Commons' other lessons (Lent "Post Cineres" lessons, other Gospels), "de Scriptura
+      currente", octave days and Tempora: not in the feasts' own pages; need build work, not labels.
 - [ ] Remove each "in præparatione" placeholder as its part lands (419 of 426 days had at least one on 12 Dec).
 
 ## 2. 1909 Martyrology at Prime
@@ -89,6 +107,22 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Laptop reading of the 1924 Breviary (2,192 pages) — done 13 Dec 2026 (see next line).
 - [x] Laptop reading of the 1924 Breviary finished: 2,192 pages, no failures; 96.6% of words identical with texts already checked by eye (done 13 Dec 2026).
 - [ ] Split into feasts and parts (same method as section 1); compare with 1909 to find what changed. Started 13 Dec: tools/office/b24/machine24.py takes simple feasts (prayer, II-Nocturn lessons, homily from a Common) from the machine reading, marked "machine reading, not yet checked" (Joseph 13 Dec: unchecked 1954 text live, marked); 2 feasts so far (S. Patricii 17 Mar, S. Leonis II 3 Jul). Next: the feasts with their own antiphons and hymns, then the Psalter and the seasons.
+- [ ] **Joseph 16 Dec: rebuild the whole 1954 Office on the site entirely from the 1924 Breviary** (DO/1962 only as a
+      cross-check witness, never a source). In date order, from 17 Dec 2026. Groundwork done 16 Dec (not pushed, /tmp/wt-b54):
+      src24.py (1924 units + eye answers), psalter24.py (145 of 150 psalms; 8, 10, 56, 60, 81, 94 to add from raw pages),
+      fix/terminandi.json (ending of the Hours, pdf 125-126, p. 48 read by eye), assemble24.py being written.
+      Found 16 Dec (from a user's email, checked against the 1924 rubrics): Advent ferial chapters must be Jer. 23 (p. 215 ->
+      Psalter pp. 69, 87), Advent ferial Lauds psalms of the 2nd scheme, proper Lauds antiphons 17-23 Dec, the full ending of the
+      Hours (Salve Regina, Pie Pater Dominice, three prayers) is missing, pre-1955 octaves (15 Dec = Octave of the Imm. Conc.).
+      "Fidelium animæ" after Vespers is right for 1954 (p. 47). 110 days still show another Office than 1954 (diff54.json).
+- [ ] Feasts added after 1924 (St John Bosco, St Margaret of Hungary, Immaculate Heart, BB. Joseph and Melchior, St Pius X ...):
+      no supplement to the 1924 Breviary on Drive; use Antiphonarium 1933, Matutinum 1936, Missal 1939 supplements; Matins
+      lessons only in the 1962 Breviary: **ASK** Joseph when the list is ready.
+- [ ] Eye check of the 1924 doubtful words, ahead of each batch (eyesheet2.py: zoomed Vision confirms most; the rest by eye).
+      Done 16 Dec: Psalter (pdf 78-287), Advent-Epiphany (288-460), Saints Dec (1070-1085), Commons BVM/Dedication/Apostles
+      (1898-1941): 1,121 words by eye; zoomed-Vision confirmations sampled 91 times, 0 wrong.
+- [ ] Ordo 1944 labels: month assignment wrong in places (St Albert filed under 12-15); fix before using it day by day.
+- [ ] Reply to John (Breviarium SOP blog) once Advent is corrected live.
 - [ ] Changes between 1924 and 1954 from the later Ordos (1944 queued) and supplements.
 - [ ] Rubric engine on the pre-1955 ranks, replacing the 1962-based data the 1954 Office shows now (Totum Duplex,
       Duplex, Semiduplex, Simplex, octaves, commemorations, preces, Compline by rank, Rosary Sunday, Te lucis by rank).

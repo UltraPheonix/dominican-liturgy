@@ -322,7 +322,10 @@ def put(la, en_):
         if en_ and 'N.' in en_: en_ = _nm.fill_en(en_, NMT[0])
     ids = []
     for t in (la, en_ if en_ is not None else la):
-        i = hashlib.sha1(t.encode()).hexdigest()[:10]; COMMON[i] = t; ids.append(i)
+        i = hashlib.sha1(t.encode()).hexdigest()[:10]
+        mk = set(re.findall('[\ue000-\ue0ff]', t))
+        if mk: t = re.sub('[\ue000-\ue0ff]', '', t); MROWS9.setdefault(i, set()).update(mk)     # a machine reading (labels1909.json 'commons')
+        COMMON[i] = t; ids.append(i)
     return ids
 GP = {'la': '<r>℣.</r> Glória Patri, et Fílio, * et Spirítui Sancto.\n<r>℟.</r> Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.',
       'en': '<r>℣.</r> Glory be to the Father, and to the Son, * and to the Holy Ghost.\n<r>℟.</r> As it was in the beginning, is now, * and ever shall be, world without end. Amen.'}
@@ -2658,12 +2661,63 @@ TEDEUM = None
 _EJ9 = json.load(open(os.path.join(HERE, 'fix', 'commune1909_eyepass.json'), encoding='utf-8'))
 try: _EJ9['commons'].update(json.load(open(os.path.join(HERE, 'fix', 's_proper.json'), encoding='utf-8')).get('_commons') or {})    # 'In Festis B. Mariæ Virginis', vol. 2 p. 1*-11*
 except FileNotFoundError: pass
+# the 1909 Breviary as labelled on Joseph's laptop (tools/b09/labels1909.py -> labels1909.json; Dec 2026). 'plain': feasts whose
+# printed pages give nothing of their own but the prayer and the lessons read by eye, and send the rest to the Common (Rubr. gen.
+# § X, vol. 1 p. xlj: 'vel si ibi non habentur, ex Communi Sanctorum assumi debent'); each checked against its page (title, name,
+# prayer, no signpost of an antiphon, hymn, chapter, versicle or responsory of its own, the lessons read by eye). For these the old
+# machine reading (propers1909.json), which had filed other feasts' antiphons under them, is no sign of pieces of their own.
+LB9 = json.load(open(os.path.join(HERE, 'labels1909.json'), encoding='utf-8')) if os.path.exists(os.path.join(HERE, 'labels1909.json')) else {}
+PLAIN9 = LB9.get('plain') or {}
+# labels1909.json 'commons': a Common not yet read by eye (the Dedication, vol. 1 p. 12*-26*), read by machine on both printings of
+# it (vol. 1 and vol. 2) and kept piece by piece only where the two readings agree word for word (or one of them is confirmed by a line
+# read by eye) and no word bears an accent never found so in the texts read by eye. Every Office that uses one of its pieces says so.
+# Each of its texts carries an invisible mark (a private-use character at its end, one per piece) that put() takes off again: an Hour
+# showing such a text gets a note naming the piece and the pages (mnote9), wherever the text lands (the feast, its eve, a Memoria).
+MCOM9, MPIECE9 = {}, {}
+MNAME9 = {'v1.ants': ('Antiphona ad j. Vesperas', 'antiphon at I Vespers'), 'v1.vr': ('℣. ad j. Vesperas', 'versicle at I Vespers'),
+          'v1.magn': ('Ant. ad Magnificat in j. Vesperis', 'Magnificat antiphon at I Vespers'), 'mat.invit': ('Invitatorium', 'invitatory'),
+          'mat.nants': ('Antiphonæ Nocturnorum', 'antiphons of the Nocturns'), 'mat.nvr': ('℣℣. Nocturnorum', 'versicles of the Nocturns'),
+          'laud.ants': ('Antiphonæ ad Laudes', 'antiphons at Lauds'), 'laud.cap': ('Capitulum ad Laudes', 'chapter at Lauds'),
+          'laud.vr': ('℣. ad Laudes', 'versicle at Lauds'), 'laud.bened': ('Ant. ad Benedictus', 'Benedictus antiphon'),
+          'v2.ants': ('Antiphona ad ij. Vesperas', 'antiphon at II Vespers'), 'v2.magn': ('Ant. ad Magnificat in ij. Vesperis', 'Magnificat antiphon at II Vespers'),
+          'al': ('℣. ante Laudes', 'versicle before Lauds')}
+def _mark9(x, ch):
+    if isinstance(x, str): return x + ch
+    if isinstance(x, list): return [_mark9(y, ch) for y in x]
+    return x
+for _cn, _c in (LB9.get('commons') or {}).items():
+    _c2 = json.loads(json.dumps({k: v for k, v in _c.items() if not k.startswith('_') and k != 'pages'}))
+    for _sec, _d in list(_c2.items()):
+        if not isinstance(_d, dict): continue
+        for _k, _v in list(_d.items()):
+            if _sec == 'v2' and _k == 'cap': continue        # 'Capitulum, Hymnus et ℣. ut in j. Vesperis.' (a printed reference)
+            if isinstance(_v, dict):                         # responsories, lessons: one mark each
+                for _n in list(_v):
+                    _r = {'1': 'j', '2': 'ij', '3': 'iij', '4': 'iv', '5': 'v', '6': 'vj', '7': 'vij', '8': 'viij', '9': 'ix'}.get(_n, _n)
+                    _ch = chr(0xE000 + len(MPIECE9)); MPIECE9[_ch] = (_cn, ('Responsorium %s' % _r, 'responsory %s' % _r.replace('j', 'i')) if _k == 'resp' else ('Lectio %s' % _r, 'lesson %s' % _r.replace('j', 'i'))); _v[_n] = _mark9(_v[_n], _ch)
+            elif _v is not None:
+                _ch = chr(0xE000 + len(MPIECE9)); MPIECE9[_ch] = (_cn, MNAME9.get('%s.%s' % (_sec, _k), ('%s.%s' % (_sec, _k),) * 2)); _d[_k] = _mark9(_v, _ch)
+    if _c2.get('al'): _ch = chr(0xE000 + len(MPIECE9)); MPIECE9[_ch] = (_cn, MNAME9['al']); _c2['al'] = _mark9(_c2['al'], _ch)
+    _EJ9['commons']['Machine reading: ' + _cn] = _c2
+    MCOM9[_cn] = ('Machine reading: ' + _cn, _c.get('pages'))
+# labels1909.json 'lessons': lessons a feast prints that the eye files do not hold. Every lesson the page prints is the feast's own
+# (the Common's never stands in its place); the machine reading goes in, marked, where its words pass machine_ok (feast9).
+LBL9 = {}
+_RN9 = {'1': 'j', '2': 'ij', '3': 'iij', '4': 'iv', '5': 'v', '6': 'vj', '7': 'vij', '8': 'viij', '9': 'ix'}
+for _t, _e in (LB9.get('lessons') or {}).items():
+    MCOM9.setdefault(_t, (None, _e.get('pages'))); _chs = {}
+    for _n in (_e.get('lessons') or {}):
+        _ch = chr(0xE000 + len(MPIECE9)); MPIECE9[_ch] = (_t, ('Lectio %s' % _RN9[_n], 'lesson %s' % _RN9[_n].replace('j', 'i'))); _chs[_n] = _ch
+    LBL9[_t] = dict(_e, _ch=_chs)
+MROWS9 = {}      # block id -> the machine pieces in it
+MRX9 = re.compile('[\ue000-\ue0ff]')
 HYMC9 = dict(_EJ9.get('hymns') or {})      # the Commons' hymns, apart from HYM9 (three incipits are also hymns of the Proper of Time)
 CN_EYE9 = {'apost': 'Commune unius vel plurium Apostolorum', 'evang': 'Commune unius Evangelistæ', 'mart_pont': 'Commune unius Martyris Pontificis',
            'mart': 'Commune unius Martyris non Pontificis', 'mm': 'Commune plurimorum Martyrum', 'conf_pont': 'Commune unius Confessoris Pontificis',
            'doct': 'Commune unius Doctoris', 'conf': 'Commune unius Confessoris non Pontificis', 'abb': 'Commune unius Abbatis',
            'virg_mart': 'Commune unius Virginis Martyris', 'virg': 'Commune unius Virginis non Martyris', 'mart_fem': 'Commune unius Sanctæ Martyris tantum',
            'nec': 'Commune unius nec Virginis nec Martyris', 'bvm': 'Commune in Festis B. Mariæ Virginis'}
+for _cn, (_t, _) in MCOM9.items(): CN_EYE9.setdefault(_cn, _t)
 TP_EYE9 = {'apost': 'Commune unius seu plurium Apostolorum Tempore Paschali', 'evang': 'Commune unius Evangelistæ Tempore Paschali',
            'mart_pont': 'Commune unius Martyris Tempore Paschali', 'mart': 'Commune unius Martyris Tempore Paschali', 'mm': 'Commune plurimorum Martyrum Tempore Paschali',
            'conf_pont': 'Commune unius Confessoris Tempore Paschali', 'doct': 'Commune unius Confessoris Tempore Paschali', 'conf': 'Commune unius Confessoris Tempore Paschali',
@@ -2737,6 +2791,7 @@ def alla9(t):
 def _sec_note9(x): return isinstance(x, dict) and set(x) <= {'note', 'hymn'} and 'note' in x
 def eye_common9(cn, tp):
     """the Common of cn as printed, with the Paschal-time Common over it in Paschal time"""
+    if cn in MCOM9 and tp: return {'_cn': cn}      # the machine Common leaves off 'T. P. Allelúia.': not used in Paschal time
     E = _ce9(CN_EYE9.get(cn, '')); E['_cn'] = cn
     if not tp or cn not in TP_EYE9: return E
     T = _ce9(TP_EYE9[cn]); E['_tp'] = True; E['_normal_mat'] = E.get('mat') or {}
@@ -2826,12 +2881,14 @@ def _common_prayer_ok9(d, title, co):
     return len(a_) >= 25 and difflib.SequenceMatcher(None, a_, b_).ratio() >= 0.85
 def _own_resp9(title):
     """the responsory numbers the machine reading found printed in the feast itself"""
+    if title in PLAIN9: return {str(n) for n in PLAIN9[title].get('own_resp') or []}
     P_ = PROP.get(title) or {}
     r_ = {str(x.get('n')) for x in P_.get('lessons', []) if x.get('resp')}
     r_ |= {m.group(1) for q_ in P_.get('q') or [] if isinstance(q_, str) for m in [re.match(r'resp (\d)', q_)] if m}
     return r_
 def _own_lessons9(title):
     """the lesson numbers the machine reading found printed in the feast itself (not yet read by eye)"""
+    if title in PLAIN9: return set(PLAIN9[title].get('own_lessons') or [])
     return {x.get('n') for x in (PROP.get(title) or {}).get('lessons', []) if isinstance(x.get('n'), int)}
 def feast9(d, FX):
     """the feast's Office from the eye files: its Common, then its own pieces (flat keys of the fix files) over it"""
@@ -2864,6 +2921,7 @@ def feast9(d, FX):
         if isinstance(x, dict):
             y = dict(E.get(h) or {})
             if x.get('cap'): y['cap'] = x['cap']
+            if x.get('ant'): y['ant'] = x['ant']      # the Hour's antiphon printed in the feast itself (Dedications, vol. 2 p. 977-978: 'AD TERTIAM. Aña. Hæc est domus Dómini ...')
             rb = x.get('rb')
             if isinstance(rb, str):     # '… * … V. … Glória …' printed in one line
                 mm_ = re.match(r'(.+?)\s*\*\s*(.+?)\s*V\.\s*(.+?)\s*(?:Glória\.?\s*(.*))?$', rb)
@@ -2893,6 +2951,19 @@ def feast9(d, FX):
     if not fl and not X.get('ok'):           # the feast prints lessons of its own that are not yet read by eye: never the Common's in their place
         for n in _own_lessons9(title): L_.pop(str(n), None); LH.pop(str(n), None)
     for n in [x for x in no if re.fullmatch(r'lectio \d', x)]: L_.pop(n.split()[1], None)
+    LL = LBL9.get(title)
+    if LL:      # labels1909.json 'lessons': the lessons the page prints are the feast's own; the machine reading where its words pass
+        for n in LL.get('own') or []:
+            if str(n) not in fl: L_.pop(str(n), None); LH.pop(str(n), None)
+        if 7 in (LL.get('own') or []) and '7' not in fl and not X.get('gospel7'): M.pop('gospel7', None); M.pop('homily7', None)     # not the Common's Gospel
+        for n, t_ in (LL.get('lessons') or {}).items():
+            if n in fl or ('lectio %s' % n) in no or not machine_ok(t_): continue
+            hd_ = (LL.get('lesson_heads') or {}).get(n)
+            if hd_ and not head_ok(hd_): continue
+            if n == '7' and not (machine_ok(LL.get('gospel7') or '') and head_ok(LL.get('homily7') or '')): continue
+            L_[n] = t_ + LL['_ch'][n]
+            if hd_: LH[n] = hd_ + LL['_ch'][n]
+            if n == '7': M['gospel7'] = LL['gospel7'] + LL['_ch'][n]; M['homily7'] = LL['homily7'] + LL['_ch'][n]
     if not X.get('ok'):         # responsories the feast prints itself, not yet read by eye: never the Common's in their place
         R = dict(M.get('resp') or {}); xr = {str(n) for n in (X.get('resp') or {})}
         for n in _own_resp9(title):
@@ -2906,7 +2977,7 @@ def feast9(d, FX):
     if isinstance(co, list): co = next((x for x in co if isinstance(x, str) and not x.startswith('¶')), None)
     if not o and co and not _common_prayer_ok9(d, title, co): co = None     # the feast may print a prayer of its own not yet read by eye: never the Common's in its place
     E['oratio'] = o or co
-    P_ = PROP.get(title) or {}
+    P_ = {} if title in PLAIN9 else (PROP.get(title) or {})      # labels1909.json 'plain': the page prints no antiphons of its own
     propant = oct_ or any((P_.get(a_) or {}).get(b_) for a_, b_ in _OWNMAP9) or any(re.match(r'(v1|v2|laud)\.(ant|magn|bened)|mat\.(invit|nants|nvr)', q_) for q_ in P_.get('q') or [] if isinstance(q_, str))
     xparts = any(re.fullmatch(r'(v1|v2|laud|mat)\.\w+', k_) for k_ in X)      # the eye pass read this feast's antiphons: what it left out is the Common's
     for (ps_, pk_), (es_, ek_) in _OWNMAP9.items():     # the book prints antiphons of its own (machine reading, used only as a marker; such feasts print the whole set): none read by eye stands in the Common's text
@@ -3044,6 +3115,7 @@ def flittle9(d, s, E, hour):
         pe = {'prime': {'vr': [rv[1]]}} if isinstance(rv, list) and len(rv) == 2 else {}
         return prime9(d, s, pe, a, dox=dox9(d), alle=tp)
     sec = HSEC9[hour]; X = dict(E.get(sec) or {})
+    if isinstance(X.get('ant'), str) and sec in E.get('_own', ()): a = X['ant']     # printed for this Hour in the feast (read by eye)
     X['cap'] = capres9(E, sec); X['vr'] = vrres9(E, sec)
     r = X.get('resp')
     if isinstance(r, str):      # printed in one line: '… * … V. … Glória. …'
@@ -4207,6 +4279,15 @@ def main():
         if H.get('Prima'):
             H['Prima'] = [mart9(d) if r[0] == MPH9 else r for r in H['Prima']]
             if any(r[0] == CONSTPH9 for r in H['Prima']): CDAYS9.append(d)
+        for h_ in list(H):      # an Hour showing a machine-read piece says which, and where it is printed (labels1909.json; Joseph, 12 Dec 2026: "Live now, marked")
+            mk_ = sorted({c for r in H[h_] for c in MROWS9.get(r[0], ())})
+            if mk_:
+                nm_ = []
+                for c in mk_:
+                    if MPIECE9[c][1] not in nm_: nm_.append(MPIECE9[c][1])
+                src_ = sorted({MCOM9[MPIECE9[c][0]][1] for c in mk_})
+                H[h_].insert(0, note_row('Ex lectióne machinæ, nondum cum libro collátæ: %s (%s).' % (', '.join(x[0] for x in nm_), '; '.join(src_)),
+                                         'Machine reading of the 1909 Breviary, not yet checked against the book: %s (%s).' % (', '.join(x[1] for x in nm_), '; '.join(src_))))
         day = {'t': [t if rank is None else '%s ~ %s' % (t, rank)], 'tv': [], 'h': H, 'p': {}, 'b': {}}
         PEND9.append((d, day))
         d += datetime.timedelta(days=1); n += 1
