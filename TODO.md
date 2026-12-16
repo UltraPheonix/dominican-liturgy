@@ -16,7 +16,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 
 ## 1. 1909 Office: get the machine readings onto the site safely
 
-> **PAUSED 16 Dec 2026, 16:25 (Joseph: "pause, we will pick it back up when I say continue").** Live: v481.
+> **PAUSED 16 Dec 2026, 16:25; RESUMED 17:59 (Joseph: "Continue").** The three helpers resumed from their HANDOFF.md; the 20-24 Dec
+> helper owns all shared edits to assemble24.py (shared fixes and 17-19 Dec first).
 > Helpers stopped at a clean point, work uncommitted in worktrees, each with a HANDOFF.md:
 > /tmp/wt-f54 (1954, 20-24 Dec), /tmp/wt-g54 (1954 saints builder sancti24.py, 14-31 Jan 2027),
 > /tmp/wt-c54 (1954 Christmastide proper24.py: 24 Dec evening - 13 Jan; Innocents Te Deum engine fix).
@@ -47,7 +48,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       from the scan: pp. 868-869 (after pdf 947), 928-929 (pdf 1005), 936-937 (pdf 1011), 1328-1329 (pdf 1405), 126*-127*
       (pdf 2025), 132*-133* (pdf 2031), 32-33 of the last part (pdf 2187); pages scanned TWICE: pdf 89-90 (pp. 12-13), 767-768
       (pp. 688-689), 1087-1088 (pp. 1012-1013), 1203-1204 (pp. 1126-1127), 2029-2030 (pp. 130*-131*). Check each by eye, find
-      what the missing pages hold, and look for another copy of them. 1909: vol. 1 no gap; vol. 2 one gap, one doubled scan.
+      what the missing pages hold, and look for another copy of them. Checked by eye 16 Dec: pdf 947 = p. 867, pdf 948 = p. 870
+      (pp. 868-869 missing, the week after Sunday III/II of November); pdf 1405 = p. 1327, pdf 1406 = p. 1330 (pp. 1328-1329
+      missing: 9-10 June, BB. Diana, Cecilia and Amata / B. John Dominici). 1909: vol. 1 no gap; vol. 2 one gap, one doubled scan.
 
 - [x] 16 Dec 2026, v480: the roadmap (status.html) shows a percentage and the technical state of every step; its figures
       are worked out afresh at every push (tools/status/status_data.py -> data/status.json; laptop figures in tools/status/manual.json).
