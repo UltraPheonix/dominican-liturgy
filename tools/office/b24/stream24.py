@@ -18,7 +18,13 @@ DUP = {89, 90}
 def book(pg):
     if pg == 77: return 1           # p. 1, "PSALTERIUM DAVID" (advent helper 16 Dec 2026: opening() cited "pdf 77")
     if 78 <= pg <= 89: return pg - 76
-    if pg >= 91: return pg - 78
+    # f1c, 17 Dec 2026, from the running heads (the reader's Page-header, every page; pdf 829 seen on the image = p. 749):
+    # pdf 768-769 are second scans of pp. 688-689 (pdf 766-767); pp. 868-869, 928-929 and 936-937 are missing from the scan
+    if 768 <= pg <= 947: return pg - 80
+    if 948 <= pg <= 1005: return pg - 78
+    if 1006 <= pg <= 1011: return pg - 76
+    if 1012 <= pg <= 1035: return pg - 74
+    if pg >= 91: return pg - 78          # pdf 91-767 (running heads); pdf 1036 on: NOT verified (the Saints: sancti24.book)
     return None
 
 _PH = None
