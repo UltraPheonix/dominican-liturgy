@@ -2098,3 +2098,64 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app .fb-card .fb-no { background: var(--soft); color: var(--ink); }
   html body.ph-app .fb-card .fb-x { border-radius: 50%; background: var(--soft); width: 30px; height: 30px; }
 }
+@media (max-width: 767px) {
+  /* the library's books as soft pills, the Chants title said once (the page's own title), search filled; each kind of chant a picture tile */
+  body.ph-app .lib-nav { gap: 8px; margin: 2px -18px 14px; padding: 4px 18px 10px; border-bottom: 0; -webkit-mask-image: none; mask-image: none; }
+  body.ph-app .lib-nav a { min-height: 38px; padding: 0 15px; border-radius: 999px; background: var(--soft); color: var(--ink); font-weight: 500; box-shadow: none; }
+  html body.ph-app .lib-nav a[aria-current="page"] { background: #9c1b26 !important; color: #fff !important; box-shadow: 0 4px 12px rgba(156, 27, 38, .25); }
+  body.ph-library main.lbx-is-home .lbx-head h1 { display: none; }
+  body.ph-library main.lbx-is-home .lbx-lede { margin: 0 0 12px; font: 14px/1.4 var(--ui); font-style: normal; color: var(--muted); }
+  body.ph-app main.lbx .lbx-q { border: 0; background: var(--soft); border-radius: 12px; font: 16px/1.3 var(--ui); min-height: 46px; }
+  body.ph-library main.lbx .lbx-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; margin: 14px 0 26px; }
+  body.ph-library main.lbx .lbx-card { position: relative; overflow: hidden; display: flex !important; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 2px;
+    min-height: 132px; padding: 12px 14px; border: 0 !important; border-radius: 18px; color: #fff; text-align: left;
+    background: #3a2a22 var(--tile) center / cover no-repeat; box-shadow: 0 6px 18px rgba(40, 25, 10, .16); }
+  body.ph-library main.lbx .lbx-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 12, 8, .05) 0%, rgba(20, 12, 8, .35) 45%, rgba(20, 12, 8, .86) 100%); }
+  body.ph-library main.lbx .lbx-card::after { display: none; }
+  body.ph-library main.lbx .lbx-card > * { position: relative; }
+  body.ph-library main.lbx .lbx-card .lg { font: 500 21px/1.1 var(--serif); color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .45); }
+  body.ph-library main.lbx .lbx-card .lbx-cd { display: none; }
+  body.ph-library main.lbx .lbx-card .n { order: 2; font: 600 12px/1.2 var(--ui); letter-spacing: .02em; color: rgba(255, 255, 255, .82); }
+  body.ph-library main.lbx .lbx-card-all, body.ph-library main.lbx .lbx-card:nth-child(6):last-child { grid-column: 1 / -1; min-height: 150px; }
+  body.ph-library main.lbx .lbx-card > .lg { order: 0; } body.ph-library main.lbx .lbx-card > .lbx-cd { order: 1; }
+  body.ph-library main.lbx .lbx-card-all .lbx-cd { display: block; font: italic 14px/1.3 var(--serif); color: rgba(255, 255, 255, .85); white-space: normal; }
+  body.ph-library main.lbx .lbx-card:nth-child(1) { --tile: url(art/pd/thumb/aic45517.jpg); }
+  body.ph-library main.lbx .lbx-card:nth-child(2) { --tile: url(art/pd/thumb/aic6993.jpg); }
+  body.ph-library main.lbx .lbx-card:nth-child(3) { --tile: url(art/pd/thumb/aic71543.jpg); }
+  body.ph-library main.lbx .lbx-card:nth-child(4) { --tile: url(art/pd/thumb/aic55565.jpg); }
+  body.ph-library main.lbx .lbx-card:nth-child(5) { --tile: url(art/pd/thumb/aic14691.jpg); }
+  body.ph-library main.lbx .lbx-card:nth-child(6) { --tile: url(art/pd/thumb/aic16231.jpg); }
+  body.ph-app main.lbx .lbx-h2 { margin-top: 6px; }
+}
+@media (max-width: 767px) {
+  body.ph-library main.lbx .lbx-card > * { margin: 0 !important; flex: none !important; }
+  body.ph-library main.lbx .lbx-card > .lg { margin-top: auto !important; }
+  /* every switch of two to four choices (.seg): an iPhone segmented control */
+  html body.ph-app .seg { display: inline-flex; gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: var(--soft); box-shadow: none; }
+  html body.ph-app .seg button { min-height: 36px; padding: 0 14px; border: 0 !important; border-radius: 9px; background: none; color: var(--ink);
+    font: 500 14px/1.15 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; box-shadow: none; }
+  html body.ph-app .seg button:is(.on, [aria-checked="true"]) { background: var(--card) !important; color: var(--ink) !important; font-weight: 600 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .14), 0 3px 8px rgba(0, 0, 0, .06) !important; }
+  html[data-theme="dark"] body.ph-app .seg button:is(.on, [aria-checked="true"]) { background: color-mix(in srgb, var(--ink) 18%, var(--card)) !important; }
+}
+@media (max-width: 767px) {
+  /* a chant list: an iPhone back link, filled filter pills, rows in one rounded group, the letter as a small heading */
+  body.ph-app main.lbx .lbx-back { font: 500 16px/1.2 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; color: var(--rubric); }
+  body.ph-app main.lbx .lbx-head h1 { font-size: 32px; line-height: 1.1; }
+  body.ph-app main.lbx .lbx-fb { border: 0; background: var(--soft); border-radius: 999px; min-height: 38px; padding: 0 14px; }
+  body.ph-app main.lbx .lbx-fb.on, body.ph-app main.lbx .lbx-fb[aria-pressed="true"] { background: color-mix(in srgb, var(--rubric) 14%, var(--soft)); }
+  body.ph-app main.lbx .lbx-fbl { font: 500 14px/1 var(--ui); letter-spacing: 0; font-variant: normal; text-transform: none; }
+  body.ph-app main.lbx .lbx-letter { font: 600 13px/1 var(--ui); letter-spacing: .06em; color: var(--rubric); margin: 18px 4px 8px; text-transform: uppercase; font-variant: normal; }
+  body.ph-app main.lbx .lbx-item { background: var(--card); padding: 11px 16px; border: 0; border-top: 1px solid var(--line); margin: 0; }
+  body.ph-app main.lbx .lbx-letter + .lbx-item { border-top: 0; border-radius: 14px 14px 0 0; }
+  body.ph-app main.lbx .lbx-item:has(+ .lbx-letter), body.ph-app main.lbx .lbx-item:last-child { border-radius: 0 0 14px 14px; }
+  body.ph-app main.lbx .lbx-letter + .lbx-item:has(+ .lbx-letter), body.ph-app main.lbx .lbx-letter + .lbx-item:last-child { border-radius: 14px; }
+  body.ph-app main.lbx .lbx-kind { font: 600 11px/1.3 var(--ui); letter-spacing: .05em; text-transform: uppercase; font-variant: normal; color: var(--rubric); }
+  body.ph-app main.lbx .lbx-where { font-size: 14px; }
+  body.ph-app main.lbx .lbx-mode { font: 600 12px/1 var(--ui); color: var(--muted); background: var(--soft); border-radius: 6px; padding: 4px 6px; align-self: center; }
+}
+@media (max-width: 767px) {
+  /* inside the chant library (a list, a chant) the books' row gives way to the back link, as an app's pushed page */
+  body.ph-library .inner:has(main.lbx:not(.lbx-is-home)) > .lib-nav { display: none; }
+  body.ph-library main.lbx:not(.lbx-is-home) { margin-top: 2px; }
+}
