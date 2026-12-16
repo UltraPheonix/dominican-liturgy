@@ -111,6 +111,15 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       cross-check witness, never a source). In date order, from 17 Dec 2026. **v475 (16 Dec): 2026-12-17 live, the first day built
       entirely from the 1924 Breviary** (assemble24.py, src 'b24a'; the 1924 Psalms in data/office/psalter/50-66; 5 pieces eye-checked,
       115 machine, 7 "in præparatione": Matins benedictions and responsories, Lectio de Regula). Next: 12-18 .. 12-24, then to 13 Jan.
+      **v478 (16 Dec): 2026-12-17 rebuilt, 12-18 and 12-19 (Ember days) built from 1924**, reviewed by Claude: rebuild byte-identical,
+      check54 and the browser check clean. Rulings (book): lessons end "Tu autem Dómine miserére nostri. R. Deo grátias." unless
+      "Hæc dicit" is marked (p. 390, pdf 468); responsory repetitions shown as printed (cues); Ember prayer at Lauds only, the
+      Sunday's at the other Hours (p. 235, pdf 313); Ember Lauds take the "six ferias" antiphons (p. 239, pdf 317); St Dominic of
+      Silos (20 Dec) is Duplex (p. 1003, pdf 1077), Common of an Abbot -> Confessor Bishop p. 75* (pdf 1997, 1975).
+- [ ] Our Lady's Memoria at Lauds, 2026-12-19 (and every Saturday): Brev. 1924 pp. 132*-133* missing from the scan (pdf
+      2030-2031 repeat pp. 130*-131*). Find another scan of those two pages.
+- [ ] Lectio de Regula at Prime "in præparatione" on 12-17 .. 12-19: settle from pp. 20-21 and p. 395 (pdf 98-99, 473).
+- [ ] 2026-12-20 .. 12-24 (helper); engine gives two Memoriae with the same "O Clavis" at I Vespers of St Thomas (20 Dec): rule it.
       Rulings 16 Dec (Claude, from the book): ferial responsories by § IX n. 1 (p. [21]: Mon/Thu the first three of the Sunday,
       Tue/Fri the middle three, Wed/Sat the last three; not on Ember days); ferial benedictions by the same order of the Nocturns
       (as the 1909 Breviary prints for a one-Nocturn Office, vol. 1 p. 1102); antiphons in full before and after (the 1924 book marks no
