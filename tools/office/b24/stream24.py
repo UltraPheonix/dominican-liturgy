@@ -16,6 +16,7 @@ PAGES = os.environ.get('B24PAGES', '/home/claude/b24pages/breviarium_1924')
 DUP = {89, 90}
 
 def book(pg):
+    if pg == 77: return 1           # p. 1, "PSALTERIUM DAVID" (advent helper 16 Dec 2026: opening() cited "pdf 77")
     if 78 <= pg <= 89: return pg - 76
     if pg >= 91: return pg - 78
     return None

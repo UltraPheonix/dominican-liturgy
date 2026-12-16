@@ -34,7 +34,11 @@ MACRON = str.maketrans('āēīōūȳ', 'áéíóúý')
 SLIPS = [(' iu útero', ' in útero'), ('Vírgo offícii', 'Virgo offícii'), ('póputum', 'pópulum'), ('quotémpore', 'quo témpore'),
          ('Isræl', 'Israël'), ('Abæthere', 'Ab æthere'), ('Clória.', 'Glória.'), ('benédícere', 'benedícere'),
          ('patiétiæ', 'patiéntiæ'), ('Allelúía', 'Allelúia'),
-         ('invocat novem meum', 'invocat nomen meum')]
+         ('invocat novem meum', 'invocat nomen meum'),
+         # SHARED (advent helper, 16 Dec 2026), read on the page images: p. 5 (pdf 81) "addúcet"; p. 10* (pdf 1910) "honestátis"
+         ('addúceet', 'addúcet'), ('honestágis', 'honestátis'),
+         # p. 241 (pdf 319) "non de-|fíciet"; p. 243 (pdf 321) "de venenátis"; p. 251 (pdf 329) "desponsáta ma-|ter"
+         ('non déticiet', 'non defíciet'), ('de venenís tis', 'de venenátis'), ('desponsáta ma ter', 'desponsáta mater')]
 PREP = 'in præparatione'
 
 def hid(s, n=10):
@@ -173,14 +177,25 @@ def psalm_at(b):
         if r.get('pages') and r['head'] == b['t'] and r['pages'][0] in (b['pg'], b['pg'] + 1): return k
     return None
 
+# SHARED FIX (advent helper, 16 Dec 2026): the number of a psalm's division from the heading as parsed (psalter24.heading reads
+# "vj x", "ix x |", "J" as 6, 9, 1); a heading read without a number keeps none ("Psalmus 101," p. 195, pdf 273, as printed); the
+# heading of 9:12 is read "iij" by the reader and "ij" on the page image (p. 7, pdf 83)
+ROMAN = ['', 'j', 'ij', 'iij', 'iv', 'v', 'vj', 'vij', 'viij', 'ix', 'x', 'xj', 'xij', 'xiij', 'xiv', 'xv', 'xvj', 'xvij', 'xviij', 'xix', 'xx', 'xxj', 'xxij']
+DIV_EYE = {'9:12': 2}
+def psalm_head(key, whole=False):
+    r = PS[key]
+    if r['head'].startswith('Canticum'):
+        return '<r>%s</r>' % r['head'] + ('\n<r>%s</r>' % r['ref'] if r.get('ref') else '')
+    froms = sorted({int(x['from']) for x in PS.values() if x.get('psalm') == r['psalm'] and not x['head'].startswith('Canticum')})
+    if whole or len(froms) == 1: return '<r>Psalmus %d</r>' % r['psalm']
+    hd = ps_heading(r['head'])
+    d = DIV_EYE.get(key) or (hd[2] if hd and hd[2] else None)
+    return '<r>Psalmus %d%s</r>' % (r['psalm'], (', ' + ROMAN[d]) if d else '')
+
 def psalm_rows(key, ant=None, ant_pg=None):
     """an antiphon, the psalm (§ shard line), Glória Patri, the antiphon again"""
     r = PS[key]
-    if r['head'].startswith('Canticum'):
-        head = '<r>%s</r>' % r['head'] + ('\n<r>%s</r>' % r['ref'] if r.get('ref') else '')
-    else:
-        m = re.search(r',?\s*([ijvx]+)\.?\s*$', r['head'], re.I)
-        head = '<r>Psalmus %d%s</r>' % (r['psalm'], (', ' + m.group(1)) if m and ps_heading(r['head']) and ps_heading(r['head'])[2] else '')
+    head = psalm_head(key)
     gl, gp = gloria()
     la = (['<r>Ant.</r> ' + ant] if ant else []) + [head, '§' + r['la']] + gl + (['<r>Ant.</r> ' + ant] if ant else [])
     pages = list(r['pages']) + gp + ([ant_pg] if ant_pg else [])
@@ -540,30 +555,7 @@ def build_feria_advent(date, e):
     ol, op = lines_of(ob[2:])
     day.add(H, '<h>Oratio</h>\nOrémus.\n' + ' '.join(ol), op)
     conclusion(day, H, terminandi=False)
-    PR = sec[('dom', 'pret')]
-    pb = blocks_between(PR, r'^Finitis quæ de Martyrologio', r'^Postea dicto Jube')
-    pl_, pp = lines_of(pb)
-    day.add(H, '<h>Ad Pretiosa</h>\n' + '\n'.join(('<n>%s</n>' % l) if re.match(r'^(Finitis|Hic |Deinde|Oratio absque)', l) else l for l in pl_), pp)
-    reg = first(PR, r'^¶ Si vero de Regula')
-    rgl = first(S.blocks(293, 293), r'^Ad Pretiosa legitur de Regula')
-    day.add(H, '<n>%s</n>\n<n>%s</n>' % (rgl['t'], reg['t']), [rgl['pg'], reg['pg']])
-    pretiosa_regula(day, H)                               # SHARED FIX (advent helper): p. 400 (pdf 478-479)
-    eb = blocks_between(PR, r'^Finita Lectione dicatur', r'^Psalmus 116')
-    el, ep = lines_of(eb)
-    day.add(H, '\n'.join(('<n>%s</n>' % l) if l.startswith('Finita') else l for l in el), ep)
-    for k, a, apg in section_psalms(PR, 'pa'):
-        la, en, pg, r = psalm_rows(k)
-        day.add(H, la, pg, en=en)
-    fb = blocks_between(PR, r'^V\. Osténde nobis', r'^Fidélium ánimæ', incl_end=True)
-    fl = []
-    for b in fb:
-        t = b['t']
-        if t.startswith('Si non sequatur'): fl.append('<n>%s</n>' % t)
-        elif t.startswith('Orémus'): fl.append('Orémus.')
-        elif re.match(r'^(V\.|Dóminus vobíscum)', t): fl += vr(t if t.startswith('V.') else 'V. ' + t)
-        elif t.startswith('Fidélium'): fl += vr('V. ' + t)
-        else: fl.append(t)
-    day.add(H, '\n'.join(fl), [b['pg'] for b in fb])
+    pretiosa(day, H, lectio_regula)                       # SHARED (advent helper): Pretiosa as a function
     # ---------------- Terce, Sext, None
     HYM = {'tert': ('f2', 'tert'), 'sext': ('f5', 'sext'), 'non': ('f5', 'non')}
     for H, hk in (('Tertia', 'tert'), ('Sexta', 'sext'), ('Nona', 'non')):
@@ -687,19 +679,56 @@ def vesp_sunday1(day, sec, e):
 # Regula"; p. 395 (pdf 473): "De Evangelio occurrente legendum est omnibus diebus Dominicis, et festis Simplicibus et supra ...
 # Ceteris vero diebus legendum est de Regula"; p. 400 (pdf 478): "Et loco Lectionis de Evangelio dicantur pro Lectione sex
 # sequentes textus ex Regula B. Augustini juxta ordinem Feriarum, præmisso semper: Séquitur in Régula beáti Augustíni Epíscopi:".
-# The texts read on the page images (pp. 400-401, pdf 478-479); the others are added when they are read.
+# The six texts read on the page images (pp. 400-401, pdf 478-479); Feria II prints the ending "— Tu autem.", written out.
 REGULA = {
+    'f2': ('Hæc ígitur sunt: quæ ut observétis præcípimus in Monastério constitúti. Primum, propter quod in unum estis congregáti, ut unánimes habitétis in domo: et sit vobis ánima una et cor unum in Deo.', [478]),
+    'f3': ('Et non dicátis áliquid próprium: sed sint vobis omnia commúnia. Et distribuátur unicuíque vestrum a Præpósito vestro víctus et teguméntum; non æquáliter ómnibus, quia non æquáliter valétis omnes: sed pótius unicuíque, sicut cuique opus fúerit.', [478]),
+    'f4': ('Oratiónibus instáte horis et tempóribus constitútis. In Oratório nemo áliquid agat, nisi ad quod factum est, unde et nomen accépit; ut si forte áliqui, étiam præter horas constitútas (si eis vacat) oráre volúerint, non eis sint impediménto, qui ibi áliquid agéndum putáverint. Psalmis et Hymnis cum orátis Deum: hoc versétur in corde, quod profértur in ore.', [478]),
     'f5': ('Lites, aut nullas habeátis, aut quam celérrime finiátis; ne ira crescat in odium, et trabem fáciat de festúca et ánimam fáciat homicídam. Sic enim légitis. Qui odit fratrem suum: homicída est.', [478]),
     'f6': ('Carnem vestram domáte jejúniis et abstinéntia escæ et potus: quantum valetúdo permíttit. Quando autem áliquis non potest jejunáre; non tamen extra horam prándii áliquid alimentórum sumat: nisi cum ægrótat.', [478, 479]),
     'sab': ('Donet Dóminus ut observétis hæc ómnia, tamquam spirituális pulchritúdinis amatóres; et bono Christi odóre de bona vestra conversatióne fragrántes: non sicut servi sub lege, sed sicut líberi sub grátia constitúti.', [479]),
 }
 def pretiosa_regula(day, hour):
     f = FERIA[datetime.date.fromisoformat(day.date).weekday()]
-    if f not in REGULA: raise SystemExit('%s: the reading of the Rule for %s (p. 400) is not read yet' % (day.date, f))
+    if f not in REGULA: raise SystemExit('%s: no reading of the Rule on a Sunday (p. 395: "omnibus diebus Dominicis" the Gospel)' % day.date)
     t, pg = REGULA[f]
     day.add(hour, '<h>Lectio de Regula</h>\n<n>Et loco Lectionis de Evangelio dicantur pro Lectione sex sequentes textus ex Regula B. Augustini juxta ordinem Feriarum, præmisso semper:</n>\n'
             'Séquitur in Régula beáti Augustíni Epíscopi:\n' + t + ' ' + TU + '\n<r>℟.</r> Deo grátias.', [478] + pg, eye=True,
-            cite=S.cite([478] + pg, machine=False) + ' — read on the page image (16 Dec 2026), the text of the %s; "Tu autem..." added by the rubric p. 390 (pdf 468), text as printed p. 21 (pdf 99); p. 215 (pdf 293): "Ad Pretiosa legitur de Regula"; p. 395 (pdf 473): "Ceteris vero diebus legendum est de Regula"' % {'f5': 'Feria V', 'f6': 'Feria VI', 'sab': 'Sabbato'}[f])
+            cite=S.cite([478] + pg, machine=False) + ' — read on the page image (16 Dec 2026), the text of the %s; "Tu autem..." %s, text as printed p. 21 (pdf 99); p. 215 (pdf 293): "Ad Pretiosa legitur de Regula"; p. 395 (pdf 473): "Ceteris vero diebus legendum est de Regula"' % (
+                {'f2': 'Feria II', 'f3': 'Feria III', 'f4': 'Feria IV', 'f5': 'Feria V', 'f6': 'Feria VI', 'sab': 'Sabbato'}[f],
+                'printed "— Tu autem." (p. 400)' if f == 'f2' else 'added by the rubric p. 390 (pdf 468)'))
+
+# SHARED (advent helper, 16 Dec 2026): Ad Pretiosa (Psalter pp. 20-21, pdf 98-99) as a function, the reading of the day given by
+# lectio(day, H, PR): lectio_regula on the ferias (here), the Gospel on Sundays, feasts and the Vigil of Christmas (advent24)
+def pretiosa(day, H, lectio):
+    sec = psec24.sections()
+    PR = sec[('dom', 'pret')]
+    pb = blocks_between(PR, r'^Finitis quæ de Martyrologio', r'^Postea dicto Jube')
+    pl_, pp = lines_of(pb)
+    day.add(H, '<h>Ad Pretiosa</h>\n' + '\n'.join(('<n>%s</n>' % l) if re.match(r'^(Finitis|Hic |Deinde|Oratio absque)', l) else l for l in pl_), pp)
+    lectio(day, H, PR)
+    eb = blocks_between(PR, r'^Finita Lectione dicatur', r'^Psalmus 116')
+    el, ep = lines_of(eb)
+    day.add(H, '\n'.join(('<n>%s</n>' % l) if l.startswith('Finita') else l for l in el), ep)
+    for k, a, apg in section_psalms(PR, 'pa'):
+        la, en, pg, r = psalm_rows(k)
+        day.add(H, la, pg, en=en)
+    fb = blocks_between(PR, r'^V\. Osténde nobis', r'^Fidélium ánimæ', incl_end=True)
+    fl = []
+    for b in fb:
+        t = b['t']
+        if t.startswith('Si non sequatur'): fl.append('<n>%s</n>' % t)
+        elif t.startswith('Orémus'): fl.append('Orémus.')
+        elif re.match(r'^(V\.|Dóminus vobíscum)', t): fl += vr(t if t.startswith('V.') else 'V. ' + t)
+        elif t.startswith('Fidélium'): fl += vr('V. ' + t)
+        else: fl.append(t)
+    day.add(H, '\n'.join(fl), [b['pg'] for b in fb])
+
+def lectio_regula(day, H, PR):
+    reg = first(PR, r'^¶ Si vero de Regula')
+    rgl = first(S.blocks(293, 293), r'^Ad Pretiosa legitur de Regula')
+    day.add(H, '<n>%s</n>\n<n>%s</n>' % (rgl['t'], reg['t']), [rgl['pg'], reg['pg']])
+    pretiosa_regula(day, H)                               # SHARED FIX (advent helper): p. 400 (pdf 478-479)
 
 ORA = '<r>℣.</r> %s\n<r>℟.</r> %s\nOrémus.\n%s'
 def memoria(day, H, m, hour):
@@ -729,14 +758,17 @@ def memoria(day, H, m, hour):
     else:
         day.missing(H, 'Memoria: ' + (m.get('title') or m['kind']), 'not yet built from the 1924 pages')
 
-def compline(day, sec, e, f):
+def compline(day, sec, e, f, bvm=None):
+    """bvm (SHARED, advent helper 16 Dec 2026): on Our Lady's feasts "AD UTRUMQUE COMPLETOR." (In Festis B. Mariæ V., p. 1*,
+    pdf 1901): {'ant': (antiphon over the Sunday psalms, cite), 'nunc': (antiphon at the Nunc dimittis, cite), 'strophes':
+    ([the two last strophes "María Mater" and "Glória tibi"], cite)}"""
     H = 'Completorium'
     C = sec[('dom', 'comp')]
     ob = blocks_between(C, r'^Dicto Jube domne', r'^V\. Convérte nos')
     lines = []
     for b in ob:
         t = b['t']
-        if re.match(r'^(Dicto |Chorus|Respondeat|Postea|Quo finito|¶)', t): lines.append('<n>%s</n>' % t)
+        if re.match(r'^(Dicto |Chorus|Respondeat|Postea|Quo finito|¶|Deinde dicatur)', t): lines.append('<n>%s</n>' % t)   # SHARED FIX (advent helper): "Deinde dicatur:" a rubric
         elif re.match(r'^(℣|V)\.', t): lines += vr(t)
         else: lines.append(t)
     day.add(H, '<h>Incipit</h>\n' + '\n'.join(lines), [b['pg'] for b in ob])
@@ -745,25 +777,33 @@ def compline(day, sec, e, f):
     for b in cb: cl += vr(re.sub(r' Glória Patri.*$', '', b['t'])) + ([re.search(r'(Glória Patri.*)$', b['t']).group(1)] if 'Glória Patri' in b['t'] else [])
     day.add(H, '\n'.join(cl), [b['pg'] for b in cb])
     cps = section_psalms(sec[(f, 'comp')], 'pa')
-    ca = cps[-1][1]
+    ca = cps[-1][1] if not bvm else bvm['ant'][0]
     for n, (k, a, apg) in enumerate(cps):
         la, en, pg, r = psalm_rows(k)
         if n == 0: la, en = '<h>Psalmi</h>\n<r>Ant.</r> %s\n' % ca + la, '<h>Psalms</h>\n' + english('<r>Ant.</r> ' + ca)[0] + '\n' + en
         if n == len(cps) - 1: la += '\n<r>Ant.</r> ' + ca; en += '\n' + english('<r>Ant.</r> ' + ca)[0]
-        day.add(H, la, pg + [cps[-1][2]], en=en)
+        if bvm and n in (0, len(cps) - 1): day.add(H, la, pg, en=en, cite=S.cite(pg) + '; Ant. ' + bvm['ant'][1])
+        else: day.add(H, la, pg + ([] if bvm else [cps[-1][2]]), en=en)
     cap = first(C, r'^Capitulum Jer'); capt = C[C.index(cap) + 1]
     day.add(H, '<h>Capitulum</h>\n<r>%s</r>\n' % re.sub(r'^Capitulum\s*', '', cap['t']) + '\n'.join(vr('V. ' + capt['t']))[len('<r>℣.</r> '):], [cap['pg'], capt['pg']])
     rb = first(C, r'^R\. In manus tuas')
     day.add(H, '<h>Responsorium breve</h>\n' + '\n'.join(vr(rb['t'])), [rb['pg']])
     hy = blocks_between(C, r'^Te lucis ante', r'^V Custódi|^V\. Custódi')
     hl, hp = lines_of(hy)
-    day.add(H, '<h>Hymnus</h>\n' + '\n'.join(hl), hp)
+    if bvm:
+        t = '\n'.join(hl); t = t[:re.search(r'\s*(Præsta Pater|Deo Patri sit)', t).start()]     # the doxology gives way to the two strophes
+        day.add(H, '<h>Hymnus</h>\n' + '\n'.join([l for l in t.split('\n') if l.strip()] + bvm['strophes'][0] + ['Amen.']), hp, cite=S.cite(hp) + '; the two last strophes ' + bvm['strophes'][1])
+    else: day.add(H, '<h>Hymnus</h>\n' + '\n'.join(hl), hp)
     vb = first(C, r'^V\.? Custódi')
     day.add(H, '\n'.join(vr(re.sub(r'^V ', 'V. ', re.sub(r' R ', ' R. ', vb['t'])))), [vb['pg']])
     nk = next(k for k, r in PS.items() if r['head'].startswith('Canticum Simeonis'))
     sa = first(C, r'^Ant\. Salva nos')
-    la, en, pg, r = psalm_rows(nk, ant_text(sa['t']), sa['pg'])
-    day.add(H, '<h>Canticum: Nunc dimittis</h>\n' + la, pg, en='<h>Canticle: Nunc dimittis</h>\n' + en)
+    if bvm:
+        la, en, pg, r = psalm_rows(nk, bvm['nunc'][0])
+        day.add(H, '<h>Canticum: Nunc dimittis</h>\n' + la, pg, en='<h>Canticle: Nunc dimittis</h>\n' + en, cite=S.cite(pg) + '; Ant. ' + bvm['nunc'][1])
+    else:
+        la, en, pg, r = psalm_rows(nk, ant_text(sa['t']), sa['pg'])
+        day.add(H, '<h>Canticum: Nunc dimittis</h>\n' + la, pg, en='<h>Canticle: Nunc dimittis</h>\n' + en)
     if e['preces']['completorium']:
         pr = blocks_between(C, r'^MODUS DICENDI PRECES IN COMPLETORIO', r'^Data Benedictione')
         pl_, pp = lines_of(pr[1:])
@@ -803,6 +843,9 @@ def engine(year):
 def title(e, date):
     if e['title']: return e['title']
     d = datetime.date.fromisoformat(date)
+    # SHARED (advent helper, 16 Dec 2026): the IV Sunday of Advent (p. 241, pdf 319) and the Vigil of Christmas (p. 248, pdf 326)
+    if e['key'] == 'Adv4': return 'Dominica IV Adventus'
+    if e['key'] == 'Dec24': return 'In Vigilia Nativitatis Domini'
     week, f = advent_unit(date)
     if e['key'] in ('Adv3w', 'Adv3f', 'Adv3s'):
         return '%s Quatuor Temporum Adventus' % {'f4': 'Feria IV', 'f6': 'Feria VI', 'sab': 'Sabbatum'}[f]
@@ -811,6 +854,7 @@ def title(e, date):
 def write(day, to_data):
     t = title(day.e, day.date) + ' ~ ' + day.e['rank']
     out = {'t': [t], 'tv': [t], 'h': day.h, 'b': day.b, 'k': day.k, 'src': 'b24a'}
+    if getattr(day, 'p', None): out['p'] = day.p          # SHARED (advent helper): the priest's rows of Hours kept as they were
     p = os.path.join(HERE, 'dry', day.date[:4], day.date[5:] + '.json')
     os.makedirs(os.path.dirname(p), exist_ok=True)
     json.dump(out, open(p, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
@@ -831,6 +875,7 @@ def xcheck(day):
     if O.get('src') == 'b24a': return []
     out = []
     for hour, rows in day.h.items():
+        if hour in getattr(day, 'kept', ()): continue    # SHARED (advent helper): Hours kept as they were, not built here
         old = set()
         for r in O['h'].get(hour, []):
             t = O.get('b', {}).get(r[0]) or COMMON.get(r[0]) or ''
@@ -842,7 +887,7 @@ def xcheck(day):
                 if l.startswith('§') or l.startswith('<h>') or l.startswith('<n>'): continue
                 body = re.sub(r'^<r>[^<]*</r> ?', '', l)
                 if not plainl(body) or plainl(body) in old: continue
-                best = max(old, key=lambda o: difflib.SequenceMatcher(None, o, plainl(body)).ratio(), default='')
+                best = max(sorted(old), key=lambda o: difflib.SequenceMatcher(None, o, plainl(body)).ratio(), default='')   # SHARED FIX (advent helper): sorted, so that a tie gives the same line on every run
                 if difflib.SequenceMatcher(None, best, plainl(body)).ratio() <= 0.5: continue     # no counterpart: not a text disagreement
                 out.append({'date': day.date, 'hour': hour, 'slot': (re.match(r'^<r>([^<]*)</r>', l) or re.match('', '')).group(1) if l.startswith('<r>') else '',
                             '1924': body, 'current': best if difflib.SequenceMatcher(None, best, plainl(body)).ratio() > 0.5 else '(none)',
@@ -850,6 +895,8 @@ def xcheck(day):
     return out
 
 def main():
+    import advent24                                       # SHARED (advent helper): Advent IV, its feasts, the Vigil of Christmas
+    globals()['advent24'] = advent24
     dates = [a for a in sys.argv[1:] if re.match(r'^\d{4}-\d\d-\d\d$', a)]
     to_data = '--data' in sys.argv
     E = {}
@@ -863,6 +910,8 @@ def main():
         d = datetime.date.fromisoformat(date)
         if e['kind'] == 'temporal' and e['season'] == 'adv' and e['cls'] == 'FERM' and 17 <= d.day <= 23 and d.month == 12:
             day = build_feria_advent(date, e)
+        elif d.month == 12 and 20 <= d.day <= 24 and advent24.handles(date, e):       # SHARED (advent helper): advent24.py
+            day = advent24.build(date, e)
         else:
             print('%s: no builder yet for %s (%s)' % (date, e['title'] or e['key'], e['rank'])); continue
         p = write(day, to_data)
@@ -870,6 +919,7 @@ def main():
         xc = [r for r in xc if r.get('date') != date] + x
         qs = [r for r in qs if r.get('date') != date] + day.q
         print('%s %s: eye %d, machine %d, missing %d; xcheck %d; questions %d -> %s' % (date, title(e, date), day.n['eye'], day.n['machine'], day.n['missing'], len(x), len(day.q), os.path.relpath(p, REPO)))
+    advent24.save()                                       # SHARED (advent helper): the page cache of labelled pieces
     json.dump(xc, open(XC, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     json.dump(qs, open(QF, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 

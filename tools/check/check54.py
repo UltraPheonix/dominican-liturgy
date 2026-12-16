@@ -39,7 +39,8 @@ def check(date, path=None):
                 want = bool(e['preces'][r['flag']]); has = bool(re.search(r'\[Preces\]', txt)) and not re.search(r'nec Preces dicantur|omitt\w*\.? Preces', txt)
                 ok = want == has; why = 'engine says preces %s, the Hour %s them' % (want, 'has' if has else 'lacks')
             elif sp == 'tedeum':
-                has = bool(re.search(r'Te Deum laud', txt)); ok = has == bool(e['teDeum']); why = 'engine Te Deum %s, text %s' % (e['teDeum'], has)
+                # the printed rubric "Non dicatur Canticum Te Deum laudámus" (Vigil of Christmas, p. 250) is no Te Deum (advent helper)
+                has = bool(re.search(r'(?<!Non dicatur Canticum )Te Deum laud', txt)); ok = has == bool(e['teDeum']); why = 'engine Te Deum %s, text %s' % (e['teDeum'], has)
             elif sp == 'prime4':
                 if not re.search(r'Psalmus 50\b', '\n'.join(H.get('Laudes', []))): continue
                 n = len([x for x in rows if re.search(r'Psalmus \d+', x) and re.search(r'Gl[oó]ria Patri', x)]); ok = n >= 4; why = '%d psalms at Prime (Psalm 50 was said at Lauds): the fourth psalm is only named in the note' % n

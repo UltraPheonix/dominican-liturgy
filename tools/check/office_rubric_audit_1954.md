@@ -175,22 +175,35 @@ tools/check/rubric_spec54.json (20 rules: id, citation, conditions, required/for
 
 - Q1 (§ XXIX.9, p. [37]; Notanda 7): 22 Aug. 2027 Immaculate Heart with the octave day of the Assumption on a Sunday: the
   Rubricae omit the Memoria of the same Person; data/kalendar39.js says the supplement keeps it. Which page of the supplement?
-- Q2 (§ XXXII.4, p. [41]; § XIII.1, p. [24]): the Saturday Office of Our Lady in Advent (2026-12-05): is the Advent feria
-  commemorated (XIII.1 counts it among the "Festa", XXXII.4 commemorates the feria when a "Festum" is kept)? Not added.
-- Q3 (§ XXXII.8, p. [42]): when the Saturday Office of Our Lady is impeded, her Memoria "in Vesperis et Laudibus": at the Friday
-  Vespers after a Semid./Simplex too (Notanda 12 forbids it only after Duplex and above)? Only the Lauds Memoria is made.
+- Q2 SETTLED (Joseph 16 Dec 2026): the Saturday Office of Our Lady in Advent commemorates the Advent feria at Lauds and Vespers
+  (§ XXXII.4, p. [41]; § XIII.1, p. [24]). js/orank.js laudsMemoriae(): the feria added (order 11) on Our Lady's Saturday in
+  Advent; tools/check/orank_rules54.js Q-BVM-FERIA now passes (2026-12-05).
+- Q3 SETTLED (Joseph 16 Dec 2026): her Memoria also at the Friday Vespers, unless the Friday is Duplex or higher (§ XXXII.8,
+  p. [42]; Notanda 12). The engine already made it when the Friday's Vespers are of the day or of the following Office (e.g.
+  2026-12-18, 2027-02-20, 2027-07-23); js/orank.js day() now makes it also when neither Office has Vespers and they are of the
+  feria (a Friday of three lessons: 2027-08-13).
 - Q4 SETTLED (16 Dec 2026, from the book): the Holy Innocents without Te Deum on a weekday. Proper of the Time, 28 Dec., p. 293
   (pdf 371): "Non dicatur Canticum Te Deum, sed repetatur ix. Responsorium Centum quadraginta quátuor míllia, usque ad Versum Hi
   empti sunt, nisi Dominica fuerit" (Ordo 1944, 28 Dec.: "Omitt. Te Deum et repet. ult. R."). js/orank.js teDeum(): false for
   S1228 (not its octave day) unless it falls on a Sunday.
-- Q5 (Ordo 1944, 27 May): the Vigil of Pentecost "Dic. Te Deum" ("Omitt. Preces et Prostr." agrees with the engine): the engine
-  says no Te Deum (teDeum(): no vigil has it); the page of the Proper of the Time is needed to cite.
-- Q6 (§ II.x4, § XXXVII.1, p. [46]): the vigils without a Mass in the Missal (St Matthias, St James, St Bartholomew, St Thomas)
-  are not in the occurrence; does the Office read their homily (XXXVII.1)? The 1944 Ordo marks "Vigilia" on 20 Dec.
+- Q5 SETTLED (Joseph 16 Dec 2026): the Vigil of Pentecost has the Te Deum: Proper of the Time, Sabbato in Vigilia Pentecostes,
+  after the third lesson, p. 677 (pdf 755): "Dicitur Canticum Te Deum." (Ordo 1944, 27 May). js/orank.js teDeum(): true for Pasc6s.
+- Q6 ANSWERED, NOT YET IN THE ENGINE (Joseph 16 Dec 2026: keep these vigils, the vigil's homily or Memoria by § XXXVII.1). Found:
+  (a) a vigil of a Saint on a Sunday "anticipatur Sabbato" (§ II.3, p. [18]; § XXXVII.2, p. [46]): in 2026 the Vigil of St Thomas
+  (Sunday 20 Dec.) goes to Saturday 19 Dec., the Ember Saturday (live, built); (b) the 1924 Breviary prints no homily and no
+  Memoria for the Vigil of St Thomas (Proper of the Saints pp. 1002-1008, pdf 1076-1082; Commune Apostolorum pp. 28*-41*; the
+  pages before it): the Kalendarium (p. [16]) only names "Vigilia" on 20 Dec.; (c) the Ordo 1944 page for 20 Dec. (p.
+  140, Ember Wednesday with St Dominic of Silos, Duplex) has nothing of a vigil (the vigils' fast is the "†"). Before the engine
+  keeps them: which text is read on the Ember Saturday (it has its own Gospel and homily), and from which book?
 - Q7 (§ XXV.2, p. [29]): the I Vespers of the octave days of the Lord (Epiphany, Ascension, Corpus Christi, Sacred Heart): whole
   Vespers (Ordo 1944, 12 Jan. "Vesp. (sine R.) seq.") or a capitulo like the others? Left whole.
-- Q8: unexplained 1944 readings: 18 Jan. "Vesp. m. seq." (the Cathedra keeps its Vespers against St Margaret of Hungary? she was
-  lower in 1944), 16 Nov. and 27 Sept. "Compl. Dom.".
+- Q8 READ BY EYE on the Ordo 1944 scan (16 Dec 2026): 18 Jan. (p. 11): "Cathedra Romana S. Petri Ap. Tot. Dupl. ... In Vesp. m.
+  seq." - the following day is B. Andreas a Piscaria C.O.N., Semid. (19 Jan.), not St Margaret of Hungary: the Totum Duplex keeps
+  its II Vespers with the Memoria of the Semiduplex (§ XXXI.2). 27 Sept. (p. 108): the general entry is "VF. a cap. seq., m.
+  praec. - In Compl. Preces."; "Compl. Dom." belongs to the local line "ARCHID. CRAC. - Vesp. seq. (Ps. Laudate.), nulla mem. -
+  Compl. Dom.". 16 Nov. (p. 127): "B. Luciae V. O. N. Semid. (15 Nov.) ... VF. (de festo), m. seq. - In Compl. Preces."; "Compl.
+  Dom." is on 17 Nov. ("Vesp. seq. (Ps. Laudate.), m. praec. - Compl. Dom.", the eve of the Dedication of the Basilicas). No
+  change: the readings were misplaced in the transcription.
 - Q9 (§ XII.x12, p. [23]): ferial benedictions by the order of the responsories' Nocturn, though the single versicle is always the
   third Nocturn's: confirm.
 - Q10 (p. 215): write out "Haec dicit..." at lessons ii and iii and add "R. Deo gratias" after each lesson?

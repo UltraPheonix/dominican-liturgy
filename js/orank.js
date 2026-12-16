@@ -115,6 +115,9 @@
       c.title = tf.title || {Dec25_3: 'Nativitas Domini', Pasc0: 'Dominica Resurrectionis', Pent0: 'Dominica Pentecostes'}[t.key] || c.title;
       c.lessons = /^(Pasc0|Pent0)$/.test(t.key) ? 3 : 9;
     }
+    // the Holy Name of Jesus: "Dominica inter Circumcisionem et Epiphaniam SS. NOMINIS JESU Totum duplex II classis" (Proper of the
+    // Time, p. 322, pdf 400); Joseph's ruling 16 Dec 2026 (the Missal's rank in mrank.js is left as it is)
+    if (c.key === 'Nat2' && c.cls === 'TD1') { c.cls = 'TD2'; c.rank = 'Totum Duplex II classis'; }
     // Paschaltide: "sive fiat de Tempore, sive de Sanctis, dicendi sunt tantum tres Psalmi ... et tres Lectiones" (§ III, p. [18];
     // § XII.1, p. [21]); audit 16 Dec 2026 (the feasts kept nine)
     if (t.season === 'pasch' && c.lessons === 9) c.lessons = 3;
@@ -247,6 +250,14 @@
       if (d.getDay() === 6 && /Trinit/.test(x.title || '') && (cel.octOf === 'CorpusChristi' || cel.inOctOf === 'CorpusChristi')) x.laudsOnly = true;
       out.push(x);
     });
+    // Our Lady's Saturday in Advent commemorates the Advent feria at Lauds (and so at the Vespers whose Office it is): "De Feria fiat
+    // quotidie Memoria in Adventu ... cum aliquod Festum in iisdem contigerit celebrari" (§ XXXII.4, p. [41]; § XIII.1, p. [24]
+    // counts the Office of Our Lady among the "Festa"); Joseph 16 Dec 2026 (audit Q2)
+    if (cel.cls === 'BVM' && t.season === 'adv' && !out.some(function (x) { return x.kind === 'feria'; })) {
+      var fx = {kind: 'feria', key: t.key || null, title: 'Feria', rank: '', grade: '', order: 11};
+      var at = out.findIndex(function (x) { return (x.order || 99) > 11; });
+      if (at < 0) out.push(fx); else out.splice(at, 0, fx);
+    }
     // § XXXII.10 (p. [43]): the Cross, Low Sunday to the Vigil of the Ascension, not on Duplex and above, within solemn octaves,
     // nor on the Sundays after the octave of Easter when a Totum Duplex communis or Duplex is commemorated
     var f = fromEaster(d);
@@ -391,6 +402,13 @@
       (cel.cls === 'INOCT' && /solemn/.test(cel.grade)) || cel.inSolOct || cel.inEpiOct || memD || cel.cls === 'FERP' && /Quad6[hfs]/.test(cel.key || '');
     out.prima = !no;
     out.completorium = !no && !sat;                                      // § XLII.5: not at Compline of Saturday
+    // the Vigil of Christmas: "Hac die in Laudibus et deinceps usque ad Vesperas exclusive fiat Officium sicut in festo Duplici"
+    // (Brev. 1924 p. 250, pdf 328): no Preces at Lauds, Prime and the little Hours (§ XLII.1, 4, p. [47]); Prime has the
+    // "Oratio In hac hora" of the days without them (p. 251, pdf 329; p. 31, pdf 109); advent helper 16 Dec 2026
+    if (cel.key === 'Dec24') out.laudes = out.horae = out.nona = out.vesperae = out.prima = false;
+    // the Vigil of the Epiphany "locum tenet Officii Dominicæ ... proinde gaudet omnibus privilegiis Dominicæ. Ideo non dicuntur
+    // Preces" (Proper of the Time, p. 345, pdf 423; at Prime "Nullæ Preces", p. 346, pdf 424); lead's ruling 16 Dec 2026
+    if (cel.key === 'Jan5a') out.laudes = out.horae = out.nona = out.vesperae = out.prima = out.completorium = false;
     return out;
   }
 
@@ -434,6 +452,12 @@
   // in Adventu et a Septuagesima usque ad Pascha exclusive"; ferias: never (the Office of the feria has no Te Deum)
   function teDeum(cel, t) {
     var sept = t.season === 'sept' || t.season === 'quad' || t.season === 'pass';
+    // the Vigil of Pentecost: "Dicitur Canticum Te Deum" (Proper of the Time, Sabbato in Vigilia Pentecostes, after the third
+    // lesson, p. 677, pdf 755; Ordo 1944, 27 May: "Dic. Te Deum"); Joseph 16 Dec 2026 (audit Q5)
+    if (cel.key === 'Pasc6s') return true;
+    // the Vigil of the Epiphany: "Dicatur Canticum Te Deum laudámus" (Proper of the Time, p. 346, pdf 424); it "gaudet omnibus
+    // privilegiis Dominicæ" (p. 345, pdf 423); lead's ruling 16 Dec 2026
+    if (cel.key === 'Jan5a') return true;
     if (/^(FER|FERM|FERP|VIG|3L|DEF)$/.test(cel.cls)) return false;
     if (/^(SUN|SUN1|SUN2)$/.test(cel.cls)) return !(t.season === 'adv' || sept);
     if (/^(S|SD|BVM)$/.test(cel.cls)) return !sept;
@@ -478,6 +502,12 @@
     var vcel = v.of === 'next' ? n.cel : cel, md = mmdd(d), xmas = (md >= '1224' && md <= '1231') || md === '0101';
     // the other commemorations of Vespers: those of the Office whose Vespers these are (II Vespers: today's; I Vespers: tomorrow's)
     var vm = (v.of === 'next' ? laudsMemoriae(addDays(d, 1), n.m, n.o, n.cel) : lauds).filter(function (x) { return !x.laudsOnly && x.order !== 17; });
+    // a feria has no I Vespers: on a Sunday evening that gives the I Vespers of a feast, the Advent (or Lent) Memoria is that of
+    // the Sunday, made as the Memoria of the preceding Office, and the following feria is not commemorated a second time (Brev.
+    // 1924 p. 1002, pdf 1076: "Memoria de Adventu in Vesperis fiat per unam ex sequentibus Antiphonis"; § XXXII.4, p. [41]: the
+    // feria is commemorated on its own day); 20 Dec 2026 gave the Sunday and the feria, both "O Clavis" and "Excita"; advent
+    // helper 16 Dec 2026
+    if (v.of === 'next' && d.getDay() === 0) vm = vm.filter(function (x) { return x.kind !== 'feria'; });
     // the Memoriae of three lessons (§ XXIX.6, p. [37]: "in I Vesperis et Laudibus"), of the feasts "solius Memoriae" (§ XIV.1,
     // p. [24]: "in primis Vesperis et in Laudibus") and of the octave days "solius Memoriae" (§ XXIII.1, p. [28]: they end "per
     // Memoriam in Laudibus diei Octavae") are not made in the II Vespers (Ordo 1944, 14 Jan.: St Felix at Lauds, not at the
@@ -527,6 +557,14 @@
       // the concomitant Office first (§ XXXIII.2), then by § XXXIII.1, the following day's before the preceding's (§ XXXIII.x2)
       var head = v.memoriae.filter(function (x) { return x.kind === 'sequentis' || x.kind === 'praecedentis'; }), rest = v.memoriae.filter(function (x) { return head.indexOf(x) < 0; });
       v.memoriae = head.concat(rest.sort(function (a, b) { return (a.order || 99) - (b.order || 99) || (b.ofNext ? 1 : 0) - (a.ofNext ? 1 : 0); }));
+    }
+    // Our Lady's impeded Saturday Office: her Memoria "in Vesperis et Laudibus" (§ XXXII.8, p. [42]) at the Friday Vespers too,
+    // unless the Friday is a Duplex or above (Notanda 12, p. [52]); made above when the Vespers are of the day or of the following
+    // Office; here when neither has them and they are of the feria (a Friday of three lessons); Joseph 16 Dec 2026 (audit Q3)
+    if (v.of === 'none' && !/^(TD1|TD2|TD|D)$/.test(cel.cls)) {
+      laudsMemoriae(addDays(d, 1), n.m, n.o, n.cel).forEach(function (x) {
+        if (x.kind === 'bvm' && !v.memoriae.some(function (y) { return y.kind === 'bvm'; })) v.memoriae.push({kind: x.kind, key: x.key, title: x.title, rank: x.rank, grade: x.grade, order: x.order, ofNext: true});
+      });
     }
     // Easter week: at Vespers the Memoria of the Cross daily (§ XXXII.10, p. [43]: "quotidie per hebdomadam Paschae ad Vesperas") and
     // of Our Lady on Easter and the two days after (§ XXXII.9, p. [42]); Ordo 1944, 9-10 Apr.: "In Vesp. m. Cruc. et B.M.V."; the

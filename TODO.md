@@ -44,6 +44,24 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 > - Joseph 16 Dec 17:23 ("That would be accurate"): on resume, finish and push Christmastide and 20-24 Dec, then build BY KIND,
 >   not by date: saints of every rank with the Commons, then Sundays and ferias per annum, then Lent, Holy Week, Easter, Pentecost.
 
+- [x] 16 Dec 2026, v492: 1954 Office 20-24 Dec built (tools/office/b24/advent24.py: Advent IV, St Thomas, the Patronage of
+      Our Lady, the Vigil of Christmas to None, its evening = I Vespers and Compline of Christmas via merge_eve.py); 1, 6, 7, 8,
+      11 Jan (Circumcision, Epiphany, days within its octave; proper24.py); 17-19 and 25-30 Dec and the January saints rebuilt
+      with the merged code (Incipit cites p. 1; psalm divisions numbered in full; "ut supra" at Compline). Engine: one Advent
+      Memoria at I Vespers of St Thomas; no Preces on the Vigil of Christmas; Holy Name TD II cl.; Vigil of the Epiphany Te Deum,
+      no Preces; Q2, Q3, Q5 done (Vigil of Pentecost Te Deum, p. 677). Rule probes: 0 failures (from 238). Reviewed: two full
+      passes byte-identical (550 files), check54 0 failed on 27 days, browser 0 problems.
+- [x] Q6 (vigils without a Mass): the 1924 Breviary prints no homily and no Memoria for them (pp. 1002-1008, Commune
+      Apostolorum, Kalendarium p. [16] "Vigilia" only); a vigil on Sunday goes to Saturday (§ II.3, § XXXVII.2), in 2026 the Ember
+      Saturday 19 Dec; the 1944 Ordo shows nothing. Nothing to add (Claude, 16 Dec; Joseph may overrule). Q8: the three Ordo lines
+      were misread or local (checked by eye): no change.
+- [ ] english(): make the English look-up deterministic (sorted, the day's own orig/ file first); today it follows the disk's
+      glob order, so a fresh clone or the laptop could give other English for ~19 lines. Also: where no English exists, never put
+      the Latin in the English column (01-30 Matins "Spécie tua").
+- [ ] Question for Joseph: Blesseds in a Common printing "sanctæ N." (e.g. B. Margaret's invitatory, 26 Jan): "beátæ"?
+- [ ] Still to build (Christmastide): 31 Dec; 2, 3 (Bl. Zdislava: 1962 Breviary), 4, 5, 9, 10, 12, 13 Jan. January: 17, 24, 31
+      (Sundays), 18, 21, 22, 23, 25 (Totum Duplex), 19 (St Margaret of Hungary, 1962 Breviary), 26 (feria).
+
 - [x] 16 Dec 2026: the SAINTS' BUILDER (tools/office/b24/sancti24.py): first six days live, 14, 15, 20, 27, 28, 29 Jan 2027
       (Duplex feasts: St Hilary, B. Francis de Capillas, SS. Fabian and Sebastian, St John Chrysostom, St Peter Nolasco,
       St Francis de Sales), Commons by each feast's own rubric, nine lessons with Pater/Et ne nos/Jube domne (pp. 389-393),
