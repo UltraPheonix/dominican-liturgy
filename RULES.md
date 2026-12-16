@@ -26,6 +26,10 @@ If two files disagree, the newer dated decision of Joseph wins; then this file.
   "1924 page missing from the scan".
 - Chant: always typeset (GABC), never scans; GregoBase Dominican scores first, then the 1862 Antiphonarium via the chant reader.
 - Machine text goes live now, marked (Joseph, 12-13 Dec); it is eye-checked afterwards.
+- Joseph, 16 Dec: "Things can go live then fully checked." Days go live once they pass the pre-push gate (§ 3), still
+  marked "not yet checked". When the whole year is live (the 16 Dec plan, steps 1-4), a weekly scheduled task on Wednesday
+  night runs all five steps of § 3 on the coming week's days (Sunday-Saturday), pushes the page-backed corrections, marks
+  the days that pass as checked, and lists for Joseph only what the book does not settle. Zero accuracy is sacrificed.
 
 ## 3. When a day counts as checked (all five)
 1. Every word matches the page image. 2. tools/check/check54.py passes (the independent rubric checker). 3. The day agrees with

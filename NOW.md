@@ -69,7 +69,16 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
   results/eyecheck_breviarium_1924.jsonl (never overwrite) and rebuild the affected days. 7 known corrections: mt/key_fixed.json.
   Then the 13,469 unchecked words on results/eyesheets/*.
 
-## 4. Next steps, in order (RESUME HERE: step 1a; nothing of step 1 is done yet)
+## 4. Next steps, in order (16 Dec 23:12 plan; RESUME HERE: step 1b-1d, helpers F1b/H2d/C running)
+Joseph 16 Dec 23:09-23:12: get the whole 1954 Office live tonight, zero accuracy sacrificed; skip English restoration
+("English in preparation", never Latin); days go live after the gate, marked, then a weekly Wednesday-night scheduled task
+does the full five-step check (RULES.md § 2, TODO § 6). Tonight's plan: (1) Dec-Jan fixed and pushed [F1b in /tmp/wt-h1,
+H2d phase 1 in /tmp/wt-h2]; (2) sancti24 for the whole year [H2d phase 2, test Feb 2027]; (3) tools/build_all.sh +
+compare_ordo44 widened [C in /tmp/wt-c, Sonnet], then the whole-year build and checks on the laptop; (4) Sundays and ferias
+per annum. Notes: /tmp/handoff_f1b.md, /tmp/handoff_h2d.md, /tmp/handoff_c.md; quotes /tmp/pagequotes.md.
+Step 1a DONE 16 Dec 23:04: pass.sh exit 0; check54 17 Dec-13 Jan: 17-23 Dec only EN-LATIN errors; 01-04 TEDEUM-RANK +
+RESP-REPEAT; 01-09/10 DOXOLOGY (Holy Family strophe). "in in pace" settled by RULES § 2 (misprint, p. 388), F1b applying.
+Older detail below:
 Put these steps in your task list at the start; tick TODO.md (date + version) as items finish; rewrite this section at every save.
 1. Fix the live 1954 days and push (17-23 Dec first).
    a. `cd /tmp/wt-h1 && bash /tmp/h1/pass.sh` (full rebuild with F1's fixes; its sancti24 days use the OLD sancti24, ignore them),

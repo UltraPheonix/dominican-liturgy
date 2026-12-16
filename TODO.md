@@ -212,6 +212,10 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Found the scan in Drive (dLibra DjVu) and converted it to pages for the laptop (done 12 Dec 2026).
 - [x] Laptop reading of the 1924 Breviary (2,192 pages) — done 13 Dec 2026 (see next line).
 - [x] Laptop reading of the 1924 Breviary finished: 2,192 pages, no failures; 96.6% of words identical with texts already checked by eye (done 13 Dec 2026).
+- [ ] **Joseph 16 Dec, 23:12: weekly full check.** When steps 1-4 of the 16 Dec plan are done (Dec-Jan fixed and pushed;
+      saints builder for the whole year; build_all + whole-year build on the laptop; Sundays and ferias per annum), create a
+      scheduled task, Wednesday night (Europe/Rome), that runs all five steps of RULES.md § 3 on the coming Sunday-Saturday,
+      pushes page-backed corrections, marks passing days checked, and lists for Joseph what the book does not settle.
 - [ ] Split into feasts and parts (same method as section 1); compare with 1909 to find what changed. Started 13 Dec: tools/office/b24/machine24.py takes simple feasts (prayer, II-Nocturn lessons, homily from a Common) from the machine reading, marked "machine reading, not yet checked" (Joseph 13 Dec: unchecked 1954 text live, marked); 2 feasts so far (S. Patricii 17 Mar, S. Leonis II 3 Jul). Next: the feasts with their own antiphons and hymns, then the Psalter and the seasons.
 - [ ] **Joseph 16 Dec: rebuild the whole 1954 Office on the site entirely from the 1924 Breviary** (DO/1962 only as a
       cross-check witness, never a source). In date order, from 17 Dec 2026. **v475 (16 Dec): 2026-12-17 live, the first day built
