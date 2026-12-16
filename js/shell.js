@@ -336,6 +336,82 @@
     new MutationObserver(show).observe(row, {subtree: true, attributes: true, attributeFilter: ['class']});
   })();
 
+  // ---- the reader (Joe, 16 Dec 2026: "I'm asking you to redesign"): on a phone the Mass and Holy Week read like a book. The row of
+  // parts at the top gives way to one floating button at the foot of the screen that names the part being read and shows how far
+  // through it is; a tap opens the contents as a sheet, a tap on a part goes there (by the row's own link, so nothing else
+  // changes). Its gear opens Settings, so Settings is at hand while the bars are away (shell.css hides the tab bar while reading).
+  (function () {
+    var jump = d.getElementById('jump');
+    if (!jump || !window.matchMedia) return;
+    var mq = matchMedia('(max-width: 767px)');
+    var cap = el('div', {class: 'ph-cap hide-print', role: 'group', 'aria-label': 'Contents'});
+    var btn = el('button', {type: 'button', class: 'ph-cap-b', 'aria-haspopup': 'dialog', 'aria-label': 'Contents'}, [
+      el('span', {class: 'ph-cap-i', 'aria-hidden': 'true'}), el('span', {class: 'ph-cap-n', text: ''}), el('span', {class: 'ph-cap-c', 'aria-hidden': 'true', text: '⌃'})]);
+    var gear = el('button', {type: 'button', class: 'ph-cap-g', 'aria-label': 'Settings'});
+    gear.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.4-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.4L6.5 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.7h4l.4-2.7a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
+    var bar = el('span', {class: 'ph-cap-p', 'aria-hidden': 'true'});
+    cap.appendChild(btn); cap.appendChild(gear); cap.appendChild(bar);
+    d.body.appendChild(cap);
+    gear.addEventListener('click', function () { var b = d.querySelector('.top .us-btn'); if (b) b.click(); });
+    // the contents, as a sheet
+    var scrim = el('div', {class: 'ph-toc-scrim', hidden: ''});
+    var sh = el('div', {class: 'ph-toc', role: 'dialog', 'aria-modal': 'true', 'aria-label': jump.getAttribute('aria-label') || 'Contents', hidden: ''});
+    d.body.appendChild(scrim); d.body.appendChild(sh);
+    function close() { sh.classList.remove('open'); scrim.classList.remove('open'); setTimeout(function () { sh.hidden = true; scrim.hidden = true; }, 260); btn.focus(); }
+    function open() {
+      sh.textContent = '';
+      var head = el('div', {class: 'ph-toc-h'}, [el('span', {text: (d.querySelector('#mhead h1, .mass-head h1') || {}).textContent || 'Contents'})]);
+      var x = el('button', {type: 'button', class: 'ph-toc-x', 'aria-label': 'Close', text: '×'}); x.addEventListener('click', close); head.appendChild(x);
+      sh.appendChild(head);
+      var ol = el('ol', {class: 'ph-toc-l'});
+      Array.prototype.forEach.call(jump.querySelectorAll('a'), function (a, i) {
+        var li = el('li', {}, [el('button', {type: 'button', class: 'ph-toc-a' + (a.classList.contains('on') ? ' on' : '')}, [el('span', {class: 'ph-toc-no', text: String(i + 1)}), el('span', {text: a.textContent})])]);
+        li.firstChild.addEventListener('click', function () { close(); setTimeout(function () { a.click(); }, 30); });
+        ol.appendChild(li);
+      });
+      sh.appendChild(ol);
+      sh.hidden = false; scrim.hidden = false;
+      requestAnimationFrame(function () { sh.classList.add('open'); scrim.classList.add('open'); var on = sh.querySelector('.on'); (on || x).focus(); if (on) on.scrollIntoView({block: 'center'}); });
+    }
+    btn.addEventListener('click', open);
+    scrim.addEventListener('click', close);
+    sh.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    function name() {
+      var on = jump.querySelector('a.on') || jump.querySelector('a');
+      btn.querySelector('.ph-cap-n').textContent = on ? on.textContent : '';
+      cap.classList.toggle('none', !jump.querySelector('a'));
+    }
+    name();
+    new MutationObserver(name).observe(jump, {subtree: true, childList: true, attributes: true, attributeFilter: ['class']});
+    var tick = 0;
+    window.addEventListener('scroll', function () {
+      if (tick) return; tick = requestAnimationFrame(function () {
+        tick = 0; var h = d.documentElement, m = h.scrollHeight - innerHeight;
+        bar.style.setProperty('--p', (m > 0 ? Math.min(1, Math.max(0, h.scrollTop / m)) : 0).toFixed(3));
+        cap.classList.toggle('up', h.scrollTop > 240);
+      });
+    }, {passive: true});
+  })();
+
+  // ---- the Mass on a phone opens on a picture of the season, as Today does, with the feast over it (public-domain works,
+  // art/pd/CREDITS.md; chosen from the feast's own names)
+  if (path === 'index.html' || path === '') (function () {
+    var mh = d.getElementById('mhead'); if (!mh) return;
+    var ART = [[/post Epiphan|after Epiphany|post Pentecost|after Pentecost/i, 'aic14691'], [/Advent|Adventu/i, 'aic45447'], [/Nativ|Christmas|Epiphan|Circumcis|Innocent/i, 'aic184371'],
+      [/Palm|Passion|Holy Week|Hebdomad|Parasceve|Cena Domini|Coena|Sabbato Sancto/i, 'aic105719'],
+      [/Septuages|Sexages|Quinquages|Quadrag|Lent|Cinerum|Ash Wednesday/i, 'aic11056'], [/Pasch|Easter|Ascensi|Pentecost/i, 'aic3852'],
+      [/Sancti Dominici|S\. Dominici|Saint Dominic/i, 'aic6993'], [/Requiem|Defunct|Dead/i, 'aic19559'], [/Corpus Christi|Sacratissimi|Eucharist/i, 'aic81782'],
+      [/Beat(a|æ|ae) Mari|Blessed Virgin|Our Lady|Annuntiat|Assumpt|Immaculat|Rosar/i, 'aic16434']];
+    function art() {
+      var w = mh.textContent, f = 'aic14691';
+      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
+      var u = 'url("art/pd/' + f + '.jpg")';
+      if (mh.style.getPropertyValue('--art') !== u) mh.style.setProperty('--art', u);
+    }
+    art();
+    new MutationObserver(art).observe(mh, {subtree: true, childList: true, characterData: true});
+  })();
+
   // ---- Today as a phone's home screen (Joe, 16 Dec 2026: "redesign the entire phone experience. Make it awesome", "look at other
   // good app designs like ibreviary"): the day takes its liturgical colour; under the Hour now, every Hour of the day in a row
   // (the one now marked), and a row of the site's books to open, with a picture of each. shell.css shows them on a phone only.
@@ -377,7 +453,7 @@
     main.insertBefore(hrs, sup); main.insertBefore(ex, sup);
     drawHours();
     // the picture of the season behind the day's card (public-domain works, art/pd/CREDITS.md), chosen from the day's own names
-    var ART = [[/Advent|Adventu/i, 'aic45447'], [/Nativ|Christmas|Epiphan|Circumcis|Innocent/i, 'aic184371'],
+    var ART = [[/post Epiphan|after Epiphany|post Pentecost|after Pentecost/i, 'aic16434'], [/Advent|Adventu/i, 'aic45447'], [/Nativ|Christmas|Epiphan|Circumcis|Innocent/i, 'aic184371'],
       [/Palm|Passion|Holy Week|Hebdomad|Parasceve|Cena Domini|Coena|Sabbato Sancto/i, 'aic105719'],
       [/Septuages|Sexages|Quinquages|Quadrag|Lent|Cinerum|Ash Wednesday/i, 'aic11056'], [/Pasch|Easter|Ascensi|Pentecost/i, 'aic3852']];
     var title = d.getElementById('tdTitle'), en = d.getElementById('tdEn');

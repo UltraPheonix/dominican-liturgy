@@ -2287,3 +2287,73 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app.pg-today .ph-books { margin-top: 10px; }
   @media (prefers-reduced-motion: reduce) { .ph-live { animation: none; } }
 }
+@media (max-width: 767px) {
+  /* ==== the reader: the Mass and Holy Week read like a book (Joe, 16 Dec 2026: "I'm asking you to redesign") ==== */
+  /* the row of parts gives way to the floating contents button; while reading down, the tab bar slides away with the top bar */
+  html body.ph-app #jump { display: none !important; }
+  body.ph-app .top .nav { transition: transform .3s cubic-bezier(.2, .8, .2, 1); }
+  html.hdr-off body.ph-index .top .nav, html.hdr-off body.ph-holyweek .top .nav, html.hdr-off body.ph-office .top .nav { transform: translateY(105%); }
+  .ph-cap { display: none; }
+  body.ph-app .ph-cap { position: fixed; z-index: 44; left: 50%; bottom: calc(64px + env(safe-area-inset-bottom) + 12px); transform: translateX(-50%);
+    display: flex; align-items: center; gap: 2px; padding: 4px; max-width: calc(100vw - 40px); border-radius: 999px; overflow: hidden;
+    background: color-mix(in srgb, var(--card) 82%, transparent); -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6);
+    box-shadow: 0 10px 30px rgba(30, 15, 5, .2), 0 0 0 .5px rgba(0, 0, 0, .08); transition: bottom .3s cubic-bezier(.2, .8, .2, 1), opacity .2s, transform .3s cubic-bezier(.2, .8, .2, 1);
+    opacity: 0; pointer-events: none; transform: translate(-50%, 12px); }
+  body.ph-app .ph-cap.up { opacity: 1; pointer-events: auto; transform: translateX(-50%); }
+  body.ph-app .ph-cap.none { display: none; }
+  html.hdr-off body.ph-app .ph-cap { bottom: calc(env(safe-area-inset-bottom) + 14px); }
+  body.practice .ph-cap { display: none !important; }
+  .ph-cap-b, .ph-cap-g { border: 0; background: none; color: var(--ink); font: 600 15px/1 var(--ui); cursor: pointer; min-height: 44px; }
+  .ph-cap-b { display: flex; align-items: center; gap: 10px; padding: 0 14px 0 12px; min-width: 0; border-radius: 999px; }
+  .ph-cap-n { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 52vw; letter-spacing: -.01em; }
+  .ph-cap-i { width: 18px; height: 14px; flex: none; background: linear-gradient(var(--rubric), var(--rubric)) 0 0 / 100% 2px no-repeat,
+    linear-gradient(var(--rubric), var(--rubric)) 0 6px / 70% 2px no-repeat, linear-gradient(var(--rubric), var(--rubric)) 0 12px / 85% 2px no-repeat; }
+  .ph-cap-c { font-size: 13px; color: var(--muted); transform: translateY(2px); }
+  .ph-cap-g { width: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--muted); border-left: 1px solid var(--line); border-radius: 0 999px 999px 0; }
+  .ph-cap-p { position: absolute; left: 16px; right: 16px; bottom: 3px; height: 2px; border-radius: 1px; background: linear-gradient(var(--rubric), var(--rubric)) 0 0 / calc(var(--p, 0) * 100%) 100% no-repeat; opacity: .7; }
+  .ph-cap-b:active, .ph-cap-g:active { background: var(--soft); }
+  /* the contents sheet */
+  .ph-toc-scrim { position: fixed; inset: 0; z-index: 90; background: rgba(10, 5, 2, .38); opacity: 0; transition: opacity .25s; }
+  .ph-toc-scrim.open { opacity: 1; }
+  .ph-toc { position: fixed; z-index: 91; left: 0; right: 0; bottom: 0; max-height: 78vh; overflow-y: auto; overscroll-behavior: contain;
+    padding: 0 16px calc(18px + env(safe-area-inset-bottom)); border-radius: 22px 22px 0 0; background: var(--soft);
+    transform: translateY(100%); transition: transform .3s cubic-bezier(.2, .8, .2, 1); box-shadow: 0 -10px 40px rgba(0, 0, 0, .25); }
+  .ph-toc.open { transform: none; }
+  .ph-toc::before { content: ""; display: block; width: 38px; height: 5px; margin: 8px auto 0; border-radius: 3px; background: color-mix(in srgb, var(--ink) 18%, transparent); }
+  .ph-toc-h { position: sticky; top: 0; display: flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 44px; background: var(--soft);
+    font: 600 16px/1.2 var(--ui); color: var(--ink); text-align: center; }
+  .ph-toc-x { position: absolute; right: 0; top: 9px; width: 32px; height: 32px; border: 0; border-radius: 50%; background: color-mix(in srgb, var(--ink) 9%, transparent);
+    color: var(--muted); font-size: 20px; line-height: 1; }
+  .ph-toc-l { list-style: none; margin: 4px 0 0; padding: 0; border-radius: 14px; overflow: hidden; background: var(--card); }
+  .ph-toc-l li + li { border-top: .5px solid var(--line); }
+  .ph-toc-a { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 52px; padding: 0 16px; border: 0; background: none; text-align: left;
+    font: 19px/1.2 var(--serif); color: var(--ink); cursor: pointer; }
+  .ph-toc-no { width: 22px; flex: none; font: 500 13px/1 var(--ui); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .ph-toc-a.on { color: var(--rubric); background: color-mix(in srgb, var(--rubric) 7%, transparent); }
+  .ph-toc-a.on .ph-toc-no { color: var(--rubric); }
+  .ph-toc-a:active { background: var(--soft); }
+
+  /* the Mass opens on a picture of the season, edge to edge, the day's buttons over it and the feast under them */
+  html body.ph-index .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 20; }
+  html body.ph-index .top .ph-ttl { visibility: hidden; }
+  html body.ph-index .top .srch-btn, html body.ph-index .top .us-btn { background: rgba(20, 10, 4, .32) !important; color: #fff !important;
+    -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  html body.ph-index .content { position: relative; padding-top: 0 !important; }
+  html body.ph-index .content > .inner { padding-top: 0 !important; }
+  html body.ph-index .daybar { position: absolute; z-index: 6; left: 14px; right: 14px; top: calc(env(safe-area-inset-top, 0px) + 72px); margin: 0; }
+  html body.ph-index .daybar .day-step, html body.ph-index .daybar .day-d, html body.ph-index .daybar .tm-chip { background: rgba(20, 10, 4, .32) !important; color: #fff !important;
+    -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  html body.ph-index .daybar .tm-chip * { color: #fff !important; }
+  html body.ph-index #mhead { margin: 0 -18px 18px !important; padding: calc(env(safe-area-inset-top, 0px) + 150px) 24px 26px !important; min-height: 430px; box-sizing: border-box;
+    display: flex; flex-direction: column; justify-content: flex-end; border: 0 !important; border-radius: 0 0 28px 28px !important; color: #fff;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .45) 0%, rgba(18, 9, 4, 0) 26%, rgba(18, 9, 4, .12) 46%, rgba(18, 9, 4, .8) 80%, rgba(18, 9, 4, .94) 100%),
+      var(--art, none) center 25% / cover no-repeat, #3a2a20 !important; box-shadow: 0 14px 30px rgba(30, 15, 5, .18) !important; }
+  html body.ph-index #mhead::before { left: 24px !important; top: auto !important; bottom: auto; width: 34px !important; height: 4px !important; border-radius: 2px; display: none; }
+  html body.ph-index #mhead .ph-kick { color: rgba(255, 255, 255, .86) !important; display: flex; align-items: center; gap: 8px; }
+  html body.ph-index #mhead .ph-kick::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--lit); box-shadow: 0 0 0 2px rgba(255, 255, 255, .85); }
+  html body.ph-index #mhead .mass-head h1 { color: #fff; font-size: 36px; line-height: 1.05; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  html body.ph-index #mhead .mass-head .en, html body.shell.en-tap.ph-index #mhead .en { color: rgba(255, 255, 255, .88) !important; font-size: 18px; }
+  html body.shell.ph-index #mhead .rubric-line { color: rgba(255, 255, 255, .78) !important; border-top-color: rgba(255, 255, 255, .22) !important; }
+  html body.shell.ph-index #mhead .rubric-line a, html body.shell.ph-index #mhead a { color: #fff; }
+}
+@media (max-width: 767px) { .ph-toc-a:focus:not(:focus-visible) { outline: none; } }
