@@ -4,7 +4,7 @@ posture.py; a second run changes nothing). Each: the text as it stood, the text 
 Kept as printed, though they looked wrong (the same in the other books): "Simus perénnes cælibes" (1909 p. 2, 1962); "canéntes te duc laude" (1909
 vol. 1, pdf 1147; 1962); "ut sole luna" (1909); "in illórum víncula súffici" (p. 1061: to be put in their place); "In te vite datur vitæ" (p. 1679: Christ the
 vine); "Homilía sancti Robérti Bellarmíno Epíscopi" (1962 II p. 709)."""
-import glob, hashlib, json, os, sys
+import glob, hashlib, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 FIX = [
@@ -19,8 +19,67 @@ FIX = [
  ('Et réliqua. Homilía sancti Gregórii Papæ', 'Et réliqua.\n<r>Homilía sancti Gregórii Papæ</r>', 'the title of the homily had run on to the Gospel (p. 892)'),
  ('Suavíssimâ fragrántiâ. O\n\nMargaríta, pátriæ', 'Suavíssimâ fragrántiâ.\n\nO Margaríta, pátriæ', 'the O of the strophe stood at the end of the one before (1962, I p. 873)'),
  ('(Sérmo 47 de diversis)', '(Sermo 47 de diversis)', 'a speck read as an accent (p. 1402)'),
+ ('In tribus Nocturnis Psalli, Antiphonæ', 'In tribus Nocturnis Psalmi, Antiphonæ', "the reader's slip corrected: Psal-mi divided at the line end (pdf 1820)"),
  ('quæ in fine Hora rum dici', 'quæ in fine Horarum dici', "the reader's slip corrected: a word divided at the line end (p. 1749)"),
 ]
+# the stop at the end of the line, left out on the page of 1924 or set as a comma (Joseph, 17 Dec 2026); the Breviary of 1909 has the stop in every one
+ENDS = {
+ '℣. Ex Sion spécies decóris ejus,': '82',
+ 'Ant. Diffúsa est grátia in lábiis tuis: proptérea benedíxit te Deus in ætérnum': '333',
+ 'Ant. Deus judex justus, júdica nos secúndum innocéntiam nostram': '364',
+ 'Novum genus poténtiæ; Aquæ rubéscunt hydriæ, Vinúmque jussa fúndere, Mutávit unda oríginem,': '438',
+ '℣. Vídimus stellam ejus in Oriénte': '439',
+ 'Pœnas cucúrrit fórtiter Et sústulit viríliter: Pro te profúndens sánguinem Ætérna dona póssidet': '1942',
+ '℣. Neque irrídeant me inimíci mei: étenim univérsi, qui sústinent te, non confundéntur,': '471',
+ '℟. In loco páscuæ ibi me collocávit': '158',
+ 'Ant. O Virgo máxima glória præstans, cujus sacra stata orbis univérsus hodiérna die célebrat, quam Angeli cum láudibus éfferunt, ac céteri supérni cives admirántur: age apud Deum, quo mentes nostræ semper divínis præcéptis obtémperent, nosque virtútibus aliísque bonis áugeat': '1279',
+ 'Da tempus acceptábile, Et pœnitens cor tribue: Convértat ut benígnitas Quos longa suffert píetas': '545',
+ 'Da tempus acceptábile, Et pœnitens cor tríbue: Convértat ut benígnitas Quos longa suffert píetas': '548',
+ 'Ant. Dómine lábia mea apéries: et os meum annuntiábit laudem tuam': '557',
+ 'Ant. Si in dígito Dei ejício dæmónia, profécto pervénit in vos regnum Dei,': '103',
+ '℟. Tota die contristátus ingrediébar, Dómine, quóniam ánima mea impléta est illusiónibus: * Et vim faciébant qui quærébant ánimam meam,': '591',
+ '℟. Et vim faciébant qui quærébant ánimam meam,': '591',
+ '℟. Et a córnibus unicórnium humilitátem meam': '595',
+ '℟. Dicit Mater Jesu ad illum: Fili quid fecísti nobis sic? * Ecce Pater tuus et ego doléntes quærebámus te': '1237',
+ '℟. Ecce Pater tuus et ego doléntes quærebámus te': '1237',
+ 'Quadragínta annis próximus fui generatióni huic, et dixi: Semper hi errant corde': '134',
+ 'Ant. Qui sunt hi sermónes, quos confértis ad ínvicem ambulántes, et estis tristes? Allelúia, allelúia': '680',
+ '℟. Tuum gloriósum recólimus triúmphum, allelúia': '1315',
+ 'Auróra cæli púrpura Aspérge rorem flóribus: Pii triúmphos éxplica Circúmdatos fulgóribus': '1341',
+ '℟. Captívam duxit captivitátem, allelúia': '746',
+ 'Ant. Adorémus Sacerdótem magnum Christum, * In solemnitáte sancti Præsulis Antoníni, allelúia': '1355',
+ 'Ant. Adorémus Sacerdótem magnum Christum, In solemnitáte sancti Præsulis Antoníni, allelúia': '1355',
+ 'Ant. In solemnitáte sancti Præsulis Antoníni, allelúia': '1355',
+ '℣. Flos in florum virens aréola bina gaudet sortis auréola': '1383',
+ 'Gaude mater Ecclésia, Lætam agens memóriam, Quæ novæ prolis gáudia Mittis ad cæli cúriam': '1552',
+ 'Ant. Sancte Paule Apóstole, prædicátor veritátis et Doctor Géntium, intercéde pro nobis ad Deum, qui te elégit': '1451',
+ 'Ant. Non abiérunt in consílio impiórum: sed in lege Dómini fuit volúntas eórum': '1960',
+ '℟. Et gloriámini omnes recti corde': '1486',
+ 'Ant. Satagébat ígitur Martha soror Maríæ Magdalénæ circa ministéria: quæ sedens secus pedes Dómini audiébat verba oris ejus': '2005',
+ '℟. Isti sunt viri sancti, quos elégit Dóminus in caritáte non ficta, et dedit illis glóriam sempitérnam: * Quorum doctrína fulget Ecclésia, ut sole luna,': '1615',
+ '℟. Quorum doctrína fulget Ecclésia, ut sole luna,': '1615',
+ 'Ant. Iste Sanctus digne in memóriam vértitur hóminum, qui ad gáudium tránsiit Angelórum': '123',
+ '℣. Prótege Dómine pópulum tuum, et Apostolórum tuórum patrocínio confidéntem': '1785',
+}
+pl = lambda x: re.sub(r'<[^>]+>|⟦\w*⟧', '', x).strip()
+def ends(w):
+    out = [re.sub(r',?$', '.', l) if pl(l) in ENDS else l for l in w.split('\n')]
+    return '\n'.join(out), sorted({ENDS[pl(l)] for l in w.split('\n') if pl(l) in ENDS})
+# whole lines: (the Latin line or its beginning, what to do): 'drop', or the words before which it is divided, in Latin and in English
+LINES = [('<r>℟.</r> Et cum spíritu tuo. Orémus.', 'drop', 'said already, with its two forms, in the lines before'),
+         ('<r>℣.</r> Creátor ómnium rerum Deus', (' Líbera me Dómine de morte ætérna', re.compile(r' (?=Deliver me, O Lord)')), 'the responsory begun again stands in a line of its own')]
+def lines(a, e):
+    A, E = a.split('\n'), e.split('\n'); why = []
+    if len(A) != len(E): return a, e, why
+    X = []
+    for x, y in zip(A, E):
+        f = next((q for q in LINES if x.startswith(q[0])), None)
+        if f and f[1] == 'drop' and x == f[0]: why.append(f[2]); continue
+        if f and f[1] != 'drop' and f[1][0] in x:
+            i = x.index(f[1][0]); m = f[1][1].search(y); y1, y2 = (y[:m.start()], y[m.end():]) if m else (y, 'English in preparation')
+            X += [(x[:i], y1), ('<r>℟.</r>' + x[i:], '<r>℟.</r> ' + re.sub(r'^<r>[^<]*</r> ', '', y2))]; why.append(f[2]); continue
+        X.append((x, y))
+    return '\n'.join(x for x, _ in X), '\n'.join(y for _, y in X), why
 def main():
     n = {}
     for f in sorted(glob.glob(R + '/data/office/20??/*.json')):
@@ -29,11 +88,17 @@ def main():
         B, K, ch = d['b'], d.get('k') or {}, False
         for rows in d['h'].values():
             for r in rows:
-                a = B.get(r[0], ''); w = a; why = []
+                a = B.get(r[0], '')
+                a2, e2, w2 = lines(a, B.get(r[1], '') if len(r) > 1 else a)
+                if w2:
+                    i, j = hid(a2), hid('en' + e2); B[i] = a2; B[j] = e2; q = K.get(r[0]); K[i] = '; '.join(([q] if isinstance(q, str) else []) + w2); r[0] = i; r[1] = j; a = a2; ch = True; n['lines'] = n.get('lines', 0) + 1
+                w = a; why = []
                 for o, x, y in FIX:
                     if o.endswith('$'): z = '\n'.join(x if l == o[:-1] else l for l in w.split('\n'))     # ($: a whole line)
                     else: z = w.replace(o, x)
                     if z != w: w = z; why.append(y); n[o] = n.get(o, 0) + 1
+                z, pg = ends(w)
+                if pg: w = z; why.append('the stop at the end of the line, left out on the page (pdf %s), as in the Breviary of 1909' % ', '.join(pg)); n['final stop'] = n.get('final stop', 0) + 1
                 if w == a: continue
                 i = hid(w); B[i] = w; k = K.get(r[0]); ch = True
                 note = '; '.join([k] if isinstance(k, str) else []) + ('; ' if isinstance(k, str) else '') + '; '.join(why)

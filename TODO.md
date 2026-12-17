@@ -359,9 +359,12 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] Every rubric of the Office stands in English, once, also beside the Latin (Joseph, 17 Dec: "All rubrics should be in english"): js/office.js rubEn — done 17 Dec 2026, v545.
 - [ ] 1954 Martyrology at Prime from the Martyrologium O.P. 1925: read by two readers (tools/office/mart25), 365 days found; the slips pasted in this copy to be read by eye, then the moon and the movable feasts (pp. xxi-xxiii).
 - [ ] 1909 Martyrology: 2 December and a few other days badly read (tools/b09/fix/mart1890_c.json): read again on the scan.
-- [ ] The bearing at the Office of the Dead (All Souls), from its own place in the Cæremoniale.
+- [x] The bearing at the Office of the Dead (All Souls, and the Vespers of the Dead on 1 Nov.), from its own place in the Cæremoniale (nn. 1685-1686, 1976-1978) — done 17 Dec 2026, v548.
+- [x] Who reads the lessons and sings the versicles, invitatory and responsories at Matins: Cæremoniale nn. 866-871 on caeremoniale.html and in the Full rubrics — done 17 Dec 2026, v548.
+- [x] 1954: the stop at the end of ~40 lines, as the Breviary of 1909 has it; the hymns in strophes of six verses (Pange lingua, Lustris sex, Tibi Christe ...) had been cut in fours, in both
+      Offices: tools/office/strophe6.py — done 17 Dec 2026, v548.
 - [ ] 1909: Preces at Prime and Compline on the ferias of Holy Week and others that lack them (§ XXXIX.4, p. liv).
-- [ ] Cæremoniale, Pars I cap. I (nn. 4-338) and the cantor and readers (nn. 867 ff., 895 ff.).
+- [ ] Cæremoniale, Pars I cap. I (nn. 4-338) and the cantor (nn. 859-865, 872-906).
 - [ ] Veníte in notes (Matutinum 1936 pp. 3-17); Gloria Patri of the responsories (pp. 18-19).
 - [ ] Matins chant last; English last.
 

@@ -3,4 +3,4 @@
 # Every step may be run again: a second run changes nothing.   tools/office/after.sh 1954|1909
 set -e; cd "$(dirname "$0")/../.."
 [ "$1" = 1954 ] && python3 tools/office/fix24.py && python3 tools/office/martyr54.py
-python3 tools/office/ennum.py "$1"; python3 tools/office/posture.py "$1"
+python3 tools/office/strophe6.py "$1"; python3 tools/office/ennum.py "$1"; python3 tools/office/posture.py "$1"

@@ -5,8 +5,10 @@ Evang.)" showed "(Homily 8 on the Gospels)" (17 Dec 2026)."""
 import glob, hashlib, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); hid = lambda s: hashlib.sha1(s.encode('utf-8')).hexdigest()[:10]
 NUM = re.compile(r'\d+(?:\s*[(]\d+[^)]*[)])?')
+OWN_ = {'(Tract. 115 in Joan. 18-36)': '<r>(Tractate 115 on John 18, 36)</r>'}
 def numfix(la, en):
     """one line and its English -> the English with the Latin's numbers, or None when they cannot be matched"""
+    if re.sub(r'<[^>]+>', '', la) in OWN_: return OWN_[re.sub(r'<[^>]+>', '', la)]
     ls = re.sub(r'<[^>]+>', '', la); m = re.match(r'^\s*Psalmus (.+?)\.?\s*$', ls)
     if m and re.match(r'^<r>Psalm\b[^<]*</r>$', en): return '<r>Psalm %s</r>' % re.sub(r'\bi*j\b|\bvi*j\b', lambda x: x.group(0).replace('j', 'i'), m.group(1))
     a = re.findall(r'\d+', re.sub(r'(?<![\w.])I(?![\w])', '1', ls)); b = re.findall(r'\d+', en)

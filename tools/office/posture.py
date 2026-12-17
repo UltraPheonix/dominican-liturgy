@@ -159,6 +159,7 @@ def day_(date, hour, cells, pr, rite):
         if re.match(r'^Lectio', head) and hour == 'Matutinum':
             j = first(r'^℣\. Jube'); g = first(r'^Léctio sancti Evangélii')
             if j is not None and (not lesson or re.match(r'^Lectio (?:j|iv|vij)$', head)): at(j, 'Ad benedictionem inclinant usque ad genua, cooperto capite; ad lectionem sedent.', 'At the blessing all bow to the knees, heads covered; at the lesson they sit.', '665b')
+            if head == 'Lectio j' and not lesson: at(j if j is not None else top, 'Lectiones singulas singuli Fratres legunt, incipiendo a junioribus; septimam Diaconus, ultimam qui facit Officium, vel Hebdomadarius.', 'A different friar reads each lesson, beginning with the juniors; the seventh is read by a deacon, the last by the one who does the Office, or the Hebdomadarian.', '867', 'cf')
             if g is not None: at(g, 'Dum Evangelium legitur stant omnes, detecto capite.', 'While the Gospel is read all stand, heads uncovered.', '665c')
             lesson = True
         if resp:
@@ -223,6 +224,48 @@ def day_(date, hour, cells, pr, rite):
             if k < len(L): M.append(L[k])
         out.append(M)
     return out
+def dead_(date, hour, cells, rite):
+    """All Souls (2 Nov.) and the Vespers of the Dead after Vespers of All Saints: the Cæremoniale's own rules for this Office (nn. 1685-1686,
+    1976-1978; Joseph, 17 Dec 2026). "No prostrations are made" on this day (n. 1685), so the bows are those of the time of bows"""
+    if date[5:] == '11-02' and hour in ('Matutinum', 'Laudes', 'Vespera'): a0 = 0
+    elif date[5:] == '11-01' and hour == 'Vespera': a0 = next((c for c, L in enumerate(cells) if L and plain(L[0][0]) == 'Vesperæ Defunctorum'), None)
+    else: return cells
+    if a0 is None or not any(re.match(r'(?:℣\. )?Réquiem ætérnam dona', plain(a)) for L in cells[a0:] for a, _ in L): return cells
+    out = cells[:a0]; psalms = lesson = False; after = False; resp = False
+    for L in cells[a0:]:
+        L = [x for x in L if '⟨664⟩' not in x[0]]; P = [plain(a) for a, _ in L]; add = {}; h = re.match(r'^<h>([^<]*)</h>', L[0][0]) if L else None; head = h.group(1) if h else ''
+        at = lambda k, *x: add.setdefault(k, []).append(N(*x)); first = lambda rx, s_=0: next((k for k in range(s_, len(P)) if re.search(rx, P[k])), None); top = 1 if h else 0
+        if hour == 'Matutinum' and first(r'^Non dicatur Dómine') is not None: at(len(L), 'Dicto Pater noster et Credo, signant se signo crucis, versi ad altare.', 'When the Our Father and the Creed have been said, all sign themselves with the cross, facing the altar.', '1686')
+        a, ps = first(r'^Ant\. '), first(r'^(?:Psalmus|Canticum) ')
+        if not psalms and a is not None and ps is not None:
+            psalms = True
+            if hour == 'Matutinum': at(a, 'Ad omnes psalmos et antiphonas sedent; surgunt dum tertia antiphona cujusque Nocturni dicitur.', 'All sit for all the psalms and antiphons; they rise while the third antiphon of each nocturn is said.', '1978')
+            elif hour == 'Laudes': at(a, 'Ad psalmos et antiphonas sedent usque ad psalmum Laudáte Dóminum, ad quem stant.', 'All sit for the psalms and antiphons until the psalm Laudáte Dóminum, at which they stand.', '1978')
+            else: at(a, 'Ad antiphonas et psalmos sedent; post ultimum psalmum, ad Réquiem ætérnam, surgunt, et stant chorus contra chorum.', 'All sit for the antiphons and psalms; after the last psalm, at Réquiem ætérnam, they rise and stand, choir facing choir.', '1977')
+            at(a, 'Antiphonas inchoant Fratres utriusque chori a Cantoribus designati, incipiendo a senioribus; primum psalmum inchoat Cantor.', 'The friars of both choirs named by the cantors begin the antiphons, beginning with the seniors; the cantor begins the first psalm.', '1685', 'cf')
+        v = first(r'^℣\. ')
+        if hour == 'Matutinum' and not head and v == 0 and len(P) == 2 and not P[0].startswith('℣. Et ne'): at(0, 'Versiculum dicunt duo.', 'Two say the versicle.', '1686', 'cf')
+        k = first(r'^Pater noster\.?$')
+        if hour == 'Matutinum' and k is not None: at(k, 'Omnes profunde inclinant, detecto capite; ad Et ne nos surgunt.', 'All bow profoundly, heads uncovered; at Et ne nos they rise.', '665')
+        if head.startswith('Lectio') and not lesson:
+            lesson = True; at(top, 'Ad lectiones sedent; Lector incipit absque Jube domne et absque titulo, in medio chori.', 'All sit for the lessons; the reader begins without Jube domne and without a title, in the middle of the choir.', '1978b')
+            at(top, 'Lector, finita lectione, profunde inclinat.', 'When he has finished the lesson the reader bows profoundly.', '766', 'cf')
+        if head.startswith('Responsorium') and not resp: resp = True; at(top, 'Si unus versum cantat, Cantor inchoat responsorium; si duo, ipsi inchoant.', 'When one sings the verse, the cantor begins the responsory; when two, they begin it themselves.', '1978c', 'cf')
+        k = first(r'^℣\. Creátor ómnium')
+        if k is not None: at(k, 'Surgunt ad ℣. Creátor, et stant usque ad finem responsorii; ad mentionem pretiosi Sanguinis caput detegunt et inclinant.', 'All rise at ℣. Creátor and stand to the end of the responsory; where the precious Blood is named they uncover and bow the head.', '1978d')
+        if head.startswith('Canticum') and a is not None: at(a, 'Antiphonam inchoat Prior, Cantore eam deferente.', 'The Prior begins the antiphon, which the cantor brings him.', '1685', 'cf')
+        k = first(r'^Finita post Canticum Antiphona')
+        if k is not None: after = True; at(k + 1, 'Omnes profunde inclinant ad Pater noster; deinde Cantor inchoat psalmum, quem Fratres stantes legunt.', 'All bow profoundly for the Our Father; then the cantor begins the psalm, which the friars say standing.', '1977b')
+        k = first(r'^℣\. A porta ínferi')
+        if after and k is not None: at(k, 'Versiculum, Dóminus vobíscum et Orationem dicit Prior alta voce, in stallo suo.', 'The Prior says the versicle, Dóminus vobíscum and the prayer aloud, in his stall.', '1685', 'cf')
+        k = first(r'^Requiéscant in pace')
+        if k is not None: at(k, 'Requiéscant dicit qui Orationem dixit, eadem voce.', 'He who said the prayer says Requiéscant, in the same voice.', '1685', 'cf')
+        M = []
+        for q in range(len(L) + 1):
+            M += add.get(q, [])
+            if q < len(L): M.append(L[q])
+        out.append(M)
+    return out
 def main():
     rite = '1909' if '1909' in sys.argv else '1954'; base = os.path.join(R, 'data', 'office1909' if rite == '1909' else 'office'); check = '--check' in sys.argv
     cp = base + '/common.json'; C = json.load(open(cp, encoding='utf-8')) if rite == '1909' else {}; new = {'_fin': 1}
@@ -239,7 +282,7 @@ def main():
                 if len(A) != len(E_): E_ = (E_ + [''] * len(A))[:len(A)]
                 cells.append(list(zip(A, E_)))
             if rite == '1909': cells = book09(date, hour, cells)
-            X = day_(date, hour, cells, prostrate(date, hour, d, nx and nx[1], text), rite); rr = []
+            X = dead_(date, hour, day_(date, hour, cells, prostrate(date, hour, d, nx and nx[1], text), rite), rite); rr = []
             for r, L in zip(rows + [None] * len(X), X) if len(rows) == len(X) else ((None, L) for L in X):
                 la, en = '\n'.join(x for x, _ in L), '\n'.join(y for _, y in L); i = hid(la); j = hid('en' + en) if en != la else i; T = new if rite == '1909' else b2
                 T[i], T[j] = la, en; rr.append([i, j]); lines += sum('⟨' in x for x, _ in L)
