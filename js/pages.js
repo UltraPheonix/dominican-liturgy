@@ -302,7 +302,7 @@
       oChant.value = chant && chant.checked ? '1' : '0'; oPriest.value = priest && priest.checked ? '1' : '0';
       var r09 = riteSel && riteSel.value === '1909', al = !!(alone && alone.checked);
       wWhere.hidden = !r09; oWhere.value = al ? '1' : '0';
-      if (rdRow) rdRow.hidden = oLang.value !== 'tap';
+      if (rdRow) rdRow.style.display = oLang.value === 'tap' ? '' : 'none';   // (the row's display:grid in shell.css outranks the hidden attribute)
       var pt = !r09 ? ['alone or in choir', 'with a priest presiding'] : al ? ['not a priest or deacon', 'being a priest or deacon'] : ['no priest or deacon presiding', 'a priest or deacon presiding'];
       oPriest.options[0].text = pt[0]; oPriest.options[1].text = pt[1];
       if (!sheet.hidden) [oBrev, oWhere, oPriest, oLang, oChant].forEach(fit);
