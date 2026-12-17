@@ -841,7 +841,7 @@
     var COV = {'psalms.html': ['aic71543', 'The psalms, sung'], 'prayers.html': ['aic14691', 'For the priest'], 'processions.html': ['aic16231', 'Processionarium O.P.'],
       'rubrics.html': ['aic81782', 'Missale O.P.'], 'caeremoniale.html': ['aic45507', 'Of the Order, 1869', 'center 4%'], 'breviary-rubrics.html': ['aic55565', 'Breviarium O.P.'],
       'about.html': ['aic16434', 'Dominican Rite'], 'status.html': ['aic7076', 'Dominican Rite', 'center 34%']};
-    var c = COV[path]; if (!c || !matchMedia('(max-width: 767px)').matches) return;
+    var c = COV[path]; if (!c) return;
     function build() {
       if (d.querySelector('.ph-bcov h1')) return true;
       var old = d.querySelector('.ph-bcov'); if (old) old.remove();
@@ -971,7 +971,6 @@
       });
     }
     function theme() {
-      if (!phone()) { if (d.documentElement.classList.contains('th-day')) off(); return; }
       var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate());
       var pr = pick(t), r = pr[0], x = pr[1];
       if (TODAY) week();
