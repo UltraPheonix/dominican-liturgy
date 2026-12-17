@@ -1488,6 +1488,9 @@ def mem_list(ms, date, hour):
                           'names': dict(nom='Joánnes', gen='Joánnis', dat='Joánni', acc='Joánnem', voc='Joánnes'),
                           'note': 'antiphon and versicle of the Common of a Confessor (1924): the 1962 page prints none of its own (p. 897)'})
             continue
+        if (m['kind'] == 'sunday' or m['kind'] in ('praecedentis', 'sequentis') and m.get('title') == 'Dominica') and str(m.get('key', '')).startswith('Pent'):
+            x = sunday_mem(date, hour, m['key'])
+            items.append(x if x else {'title': 'Dominica', 'missing': 'not yet built from the 1924 pages'}); continue
         if m['kind'] == 'feria' and (eng(date) or {}).get('season') == 'quad' and m.get('key'):
             fd = eng_key_date(m['key'], date)
             x = lent_feria_mem(fd, hour) if fd else None
@@ -1518,6 +1521,8 @@ def mem_list(ms, date, hour):
         x = auto_mem(m, date, hour)
         if x is not None: items.append(x); continue
         x = auto_mem_printed(m, date, hour)
+        if x is not None: items.append(x); continue
+        x = auto_mem_own(m, date, hour)
         if x is not None: items.append(x); continue
         items.append({'title': m['title'], 'missing': 'not yet built from the 1924 pages'})
     return assign_mems(items, hour)
@@ -3175,6 +3180,32 @@ def eng_key_date(key, date):
         if (eng(d) or {}).get('key') == key: return d
     return None
 
+def sunday_mem(date, hour, key):
+    """(Claude, 17 Dec 2026) the Memoria of a Sunday after the Octave of Trinity at a feast: its Ant. ad Benedictus / ad Magnificat and
+    Oratio as tempora24 locates them (f1c); the versicles of the Psalter for those Sundays: Lauds "V. Dóminus regnávit. R. Decórem
+    índuit." under "DOMINICIS AB OCTAVA EPIPHANIÆ AD SEPTUAGES. ET AB OCTAVA TRINITATIS AD ADVENTUM" (p. 17, pdf 95); II Vespers
+    "V. Dirigátur" under "AB OCTAVA EPIPHANIÆ AD QUADRAGESIMAM ET AB OCTAVA TRINITATIS AD ADVENTUM" (pdf 120-121); at the
+    Saturday's Vespers (I Vespers of the Sunday) the pieces of tempora24.sunday_v1"""
+    import tempora24 as TZ, datetime as _dt
+    d0 = _dt.date.fromisoformat(date)       # the Sunday itself, or the Saturday before it (its I Vespers); the engine's key of an impeded Sunday is the feast's
+    sd = date if d0.weekday() == 6 else ((d0 + _dt.timedelta(days=1)).isoformat() if d0.weekday() == 5 and hour == 'vesp' else None)
+    if not sd: return None
+    try:
+        if hour == 'vesp' and sd != date:
+            psal, VO = TZ.sunday_v1(date); ant, V, ora = VO['magn'], VO['V'], VO['oratio']
+        else:
+            su = TZ.sunday_units(_dt.date.fromisoformat(sd))
+            if hour == 'laud':
+                L = SEC[('dom', 'laud2')]; h = A.first(L, r'^DOMINICIS AB OCTAVA EPIPHANIÆ AD SEPTUAGES\. ET AB OCTAVA TRINITATIS AD ADVENTUM')
+                vb = A.first(L[L.index(h):], r'^V\. Dóminus regnávit\. R\. Decórem índuit\.'); ant = su['bened']
+            else:
+                L = SEC[('dom', 'vesp')]; h = A.first(L, r'^AB OCTAVA EPIPHANIÆ AD QUADRAGESIMAM ET AB OCTAVA TRINITATIS AD ADVENTUM')
+                vb = A.first(L[L.index(h):], r'^V\. Dirigátur Dómine'); ant = su['magn']
+            if vb is None: return None
+            V = P([vb['t']], [vb['pg']], note='"%s" (%s)' % (h['t'].rstrip(':'), cite([h['pg']], False))); ora = su['oratio']
+    except (TZ.NotHandled, SystemExit, KeyError, ValueError): return None
+    return {'title': 'Dominicæ', 'own': (ant, V), 'oratio': ora, 'hour': hour}
+
 LENT_VIII = ('§ VIII.1 (p. [20], pdf 40; image 17 Dec): "In Totis Duplicibus communibus et infra ... quæ incidunt in Ferias majores propriam '
              'Homiliam habentes, semper dicenda erit Homilia Feriæ cum suis Responsoriis ferialibus"; § VII.3: "In Festis novem Lectionum erit '
              'tunc Lectio VII, VIII et IX de Homilia"')
@@ -3213,6 +3244,34 @@ def lent_feria_mem(date, hour):
     if vs is None or ant is None: return None
     V = P([vs['t']], [vs['pg']], note='the versicle of the Hour in Lent (p. 470, pdf 548)')
     return {'title': 'Feriæ', 'own': (ant, V), 'oratio': orr, 'hour': hour}
+
+def auto_mem_own(m, date, hour):
+    """(Claude, 17 Dec 2026) the Memoria of a feast with its own Office (not from a Common): the Ant. ad Benedictus and the V. of its
+    own Lauds, or the Ant. ad Magnificat and the V. of its own I or II Vespers, as its entry prints them, with its prayer (the
+    head's Oratio, else the one printed at its I Vespers). Only when that Hour's antiphon and versicle are both printed in the
+    entry; otherwise None (left "in præparatione")"""
+    k = m.get('key')
+    if not k or m.get('kind') not in ('feast', 'praecedentis', 'sequentis') or in_jan({'date': date}): return None
+    if (eng(date) or {}).get('season') == 'pasch': return None
+    lab = label_of(k, m.get('title') or '')
+    if not lab: return None
+    head = ' '.join(b[2] for b in lix()[lab]['blocks'][:4] if b[0] in ('title', 'heading', 'rank'))
+    if not _words(full_title(m.get('title') or '')) - QUAL <= _words(head): return None
+    try:
+        u = parts(unit_blocks(lab)); h = proper_head(u['head'])
+    except (NotHandled, SystemExit, KeyError, IndexError): return None
+    if hour == 'laud': part, rx = 'laud', r'^Ad Benedictus'
+    else:
+        kd = eng_key_date(k, date)
+        part = 'v2' if (kd == date or m['kind'] == 'praecedentis') else 'v1'; rx = r'^Ad Magnificat'
+    bl = u.get(part) or []
+    a = piece_after(bl, rx); v = piece_after(bl, r'^V\. ')
+    if not (a and v): return None
+    if re.search(r'\bN\.', a['l'][0] + v['l'][0]): return None
+    ora = h.get('oratio') or (piece_oratio(u['v1']) if u.get('v1') else None)
+    if not ora: return None
+    where = {'laud': 'its own Lauds', 'v1': 'its own I Vespers', 'v2': 'its own II Vespers'}[part]
+    return {'title': full_title(m['title']), 'own': (noted(a, 'the feast\'s entry, ' + where), noted(v, 'the feast\'s entry, ' + where)), 'oratio': ora, 'hour': part}
 
 def auto_mem_printed(m, date, hour):
     """(Claude, 17 Dec 2026) a Memoria the engine names without a feast key: a Saint only commemorated, whose prayer is printed
