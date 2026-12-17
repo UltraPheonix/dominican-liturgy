@@ -10,6 +10,7 @@ key = lambda s: re.sub('[^a-z]', '', nfd(s.lower()).replace('æ', 'a').replace('
 LEX = collections.Counter()
 for f in glob.glob(R + '/data/office/20??/*.json') + [R + '/data/office1909/common.json']:
     d = json.load(open(f, encoding='utf-8')); B = d.get('b') or d
+    if d.get('fin'): B = {k: v for k, v in B.items() if not v.startswith('<h>Martyrolog')}      # not this book's own text, put there by martyr54.py
     for k, x in B.items():
         if isinstance(x, str) and not re.search(r'\b(the|and|of)\b', x): LEX.update(w.lower().replace('ǽ', 'æ') for w in re.findall(r'[^\W\d_]+', re.sub(r'<[^>]+>', ' ', x)))
 MON = 'janu|febr|mart|mált|apri|maji|maii|juni|juli|augu|sept|octo|nove|dece'

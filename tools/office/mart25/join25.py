@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """The days of the Martyrology of 1925 out of read25.py's lines: python3 join25.py [FIX.json] -> /tmp/m25/days.json and the list of doubts"""
-import datetime, json, os, pickle, re, sys
+import collections, unicodedata, datetime, json, os, pickle, re, sys
 sys.argv = [sys.argv[0], '/tmp/m25/vision_martyrologium_1925', '/tmp/m25/t', 'x'] + sys.argv[1:]
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import read25 as S
 O = pickle.load(open('/tmp/m25/order.pkl', 'rb')); D = {}
@@ -130,6 +130,20 @@ for i, c in enumerate(O):
     while re.search(r'«[^»]*(«) ?', t_): t_ = re.sub(r'(«[^»]*)« ?', r'\1', t_)                # the book repeats « at the head of every line of a quotation
     paras = t_.split('\n')
     D[k] = {'date_line': re.sub(r'^\W*\d*\W*', '', re.split(r'\.? *Lun', c['date_line'])[0]).strip(), 'paras': paras, 'pages': c['pages']}
+# an accent left out by the reader: the word stands with its accent elsewhere in the book (not in the slips typed without accents)
+CNT = collections.Counter(w for d in D.values() for x in d['paras'] + [d['date_line']] for w in re.findall(r'[^\W\d_]+', x)); un = lambda w: ''.join(c for c in unicodedata.normalize('NFD', w) if not unicodedata.combining(c)); BY = collections.defaultdict(list)
+for w in CNT:
+    if un(w) != w: BY[un(w)].append(w)
+FULL = [0]
+def accent(x):
+    L = re.findall(r'[^\W\d_]{7,}', x); bare_ = sum(un(w) == w for w in L)
+    if L and len(L) > 3 and bare_ / len(L) > .5: return x                              # a typed slip
+    def r(m):
+        w = m.group(0); b = BY.get(w)
+        if not b or len(re.findall('[aeiouyæœ]+', w.lower())) < 3 or w == 'Maji': return w
+        t = max(b, key=lambda z: CNT[z]); FULL[0] += 1; print('accent', w, t); return t
+    return ''.join(y if y.startswith('⟪') else re.sub(r'[^\W\d_]+', r, y) for y in re.split(r'(⟪.*?⟫)', x))
+for d in D.values(): d['paras'] = [accent(x) for x in d['paras']]; d['date_line'] = accent(d['date_line'])
 json.dump(D, open('/tmp/m25/days.json', 'w'), ensure_ascii=False, indent=0)
 json.dump(S.doubt, open('/tmp/m25/doubt.json', 'w'), ensure_ascii=False)
 print(len(D), 'days', sum(len(x['paras']) for x in D.values()), 'paragraphs', len(S.doubt), 'doubtful words; lines left out', len(drop))

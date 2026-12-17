@@ -7,7 +7,7 @@
  },
  "o54_built_pieces": {
   "machine": 38892,
-  "eye": 1055
+  "eye": 1435
  },
  "o54_audit": {
   "rows": 87,
@@ -61,7 +61,7 @@
  },
  "mass_missing_prayers": 26,
  "todo": {
-  "done": 55,
+  "done": 56,
   "open": 115
  },
  "manual": {
@@ -184,6 +184,6 @@
   },
   "chant_reader_chants": 1917
  },
- "version": 545,
- "updated": "2026-12-17T20:14Z"
+ "version": 546,
+ "updated": "2026-12-17T20:21Z"
 }

@@ -69,7 +69,7 @@ def day_(date, hour, cells, pr, rite):
             prolix = len(q) > 1 and not (q[1].startswith('℟') and b_(q[0]) == b_(q[1])) and any('*' in x for x in q[:1])
     out = []; psalms = lesson = memo = collect = vers = False; allt = [plain(a) for L in cells for a, _ in L]; gp = any(re.match(r'(?:℣\. )?Glória Patri', x) for x in allt); dead = any(re.match(r'(?:℣\. )?Réquiem ætérnam dona eis', x) for x in allt) and not gp
     for c, L in enumerate(cells):
-        L = [x for x in L if not OWN.match(x[0]) and not OLD.match(x[0])]
+        if not (L and L[0][0] == '<h>Martyrologium</h>'): L = [x for x in L if not OWN.match(x[0]) and not OLD.match(x[0])]      # (the Martyrology's own: martyr54.py)
         if not L: out.append(L); continue
         h = re.match(r'^(?:⟦\w*⟧)?<h>([^<]*)</h>', L[0][0]); head = h.group(1) if h else ''; P = [plain(a) for a, _ in L]; M = []
         top = 1 if h else 0; add = {}

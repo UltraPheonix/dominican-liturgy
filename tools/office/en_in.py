@@ -41,6 +41,11 @@ def main():
                         m = EDGE.match(y)
                         if m and m.group(2) in chg: G[i] = m.group(1) + chg[m.group(2)] + (m.group(3) or ''); c += G[i] != y
                 if any(PREP in y for y in G) and any('℟.' in x for x in A): G = [e for _, e in F.en_resp(list(zip(A, G)))]
+                for i, (x, y) in enumerate(zip(A, G)):                                     # no star the Latin has not; a label stays a label
+                    if PREP in y or not x.startswith(('<r>', '⟦')): continue
+                    if ' * ' in x and '*' not in y and x.startswith('<r>Ant.'): G[i] = F.put_star(x, y)
+                    elif ' * ' in y and '*' not in x: G[i] = y.replace(' * ', ' ', 1)
+                    elif re.match(r'^<r>[^<]*</r>$', x) and re.match(r'^[^<>]+$', y): G[i] = '<r>%s</r>' % y
                 for x, y in zip(A, G):
                     if PREP in y:
                         k = key(x); N[k] += 1
