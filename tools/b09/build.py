@@ -298,10 +298,15 @@ def psalm_lines(num, lang):
     if s == '30a': out = [x for x in out if x[0] <= 6]
     if n == 234: out = [(0, l if l.startswith('<n>') else l) for _, l in out]
     return [x[1] for x in out]
+OLD9 = {}
 def psref(num, lang):
     n = int(re.match(r'\d+', str(num)).group()); shard = '%02d' % min(n // 10, 99)
     key = '%s.%s%s' % (shard, 'L' if lang == 'la' else 'E', num)
-    if key not in SH.setdefault(shard, {}): SH[shard][key] = '\n'.join(psalm_lines(num, lang))
+    if key not in SH.setdefault(shard, {}):
+        if not os.path.isdir(DO):      # no copy of the old source here: the psalm as the 1909 psalter already gives it (psalter09.py writes it again)
+            f = os.path.join(OUT, 'psalter', shard + '.json'); OLD9.setdefault(shard, json.load(open(f, encoding='utf-8')) if os.path.exists(f) else {})
+            if key in OLD9[shard]: SH[shard][key] = OLD9[shard][key]; return '§' + key
+        SH[shard][key] = '\n'.join(psalm_lines(num, lang))
     return '§' + key
 CANT = {210: ('Canticum trium Puerorum', 'Canticle of the Three Children', 'Dan 3'), 221: ('Canticum Isaiæ', 'Canticle of Isaias', 'Isa 12'),
         222: ('Canticum Ezechíæ', 'Canticle of Ezechias', 'Isa 38'), 223: ('Canticum Annæ', 'Canticle of Anna', '1 Reg 2'),
@@ -3010,6 +3015,10 @@ def feast9(d, FX):
     tp = tp_of(d); cn = FX['cn']; E = eye_common9(cn, tp)
     X = dict(PFIX.get(title) or {}); no = set(X.get('not_ok') or [])
     E['_full'] = FX['fe']['rank'] != 'Tres Lectiones' and (not tp or 'mat.nants' in X or 'mat.nants1' in X or any(str(n) in (X.get('lessons') or {}) for n in range(4, 10)))
+    E['_pasch_full'] = bool(tp and E['_full']); E['_own_nants1'] = X.get('mat.nants1'); E['_feast_resp_own'] = bool(X.get('resp'))
+    PF_ = (PASCH9.get('forms') or {}).get(title) if tp else None
+    if PF_ and PF_.get('from'): PF_ = dict(PF_, invit=(PFIX.get(PF_['from']) or {}).get('mat.invit'))
+    if PF_ and PF_.get('invit'): X['mat.invit'] = PF_['invit']
     if tp and E['_full']:      # a feast printing its own three Nocturns keeps them in Paschal time: the Common's Nocturns, with the Paschal invitatory and hymn
         T_ = E.get('mat') or {}; E['mat'] = dict(E.get('_normal_mat') or {}, invit=T_.get('invit'), hymn=T_.get('hymn'))
     M = dict(E.get('mat') or {}); E['mat'] = M
@@ -3059,6 +3068,7 @@ def feast9(d, FX):
             if ('lectio %s' % x.get('n')) not in no: fl.setdefault(str(x.get('n')), t)
     for n in fl:
         L_[n] = fl[n]; LH.pop(n, None)        # the feast's own lesson: the Common's heading does not go with it
+    E['_feast_lessons'] = dict(fl)
     if X.get('gospel7'): M['gospel7'] = X['gospel7']; M['homily7'] = X.get('homily7'); LH.pop('7', None)
     elif (X.get('common') or X.get('ut_in_festo')) and ('7' in fl or 'lectio 7' in no): M.pop('gospel7', None); M.pop('homily7', None)     # or not printed ('Homilia Dominicæ', octave day of St Dominic p. 684)     # a wholly proper Office whose lesson vij is a sermon (All Saints p. 934, its octave day p. 956): no Gospel of the Common
     if not fl and not X.get('ok'):           # the feast prints lessons of its own that are not yet read by eye: never the Common's in their place
@@ -3153,14 +3163,85 @@ def ants5_9(E):
     return a if isinstance(a, list) and len(a) == 5 else None
 def three9(E): return E['_rank'] == 'Tres Lectiones' or bool(E.get('_octday'))     # a day within an Octave: 'prima tantum Antiphona super Psalmos' at Lauds (§ XXI n. 3, vol. 1 pdf 54)
 def tdeum9(s): return s not in ('sept', 'cin', 'quad', 'pass')     # 'Te Deum. dicatur, nisi infra Septuagesimam.'
+# ======================= Paschal time: one Nocturn for every feast (fix/pasch09.json) =======================
+# Rubr. gen. § X n. 2 (vol. 1 p. xlj, pdf 45): 'Festa quælibet Simplicia, et supra, tria semper Nocturna habebunt in Matutinis ... præterquam
+# tempore Paschali, quo unicum semper est Nocturnum, cum Psalmis tribus, et tribus Lectionibus, ac Responsoriis tribus.'
+PASCH9 = json.load(open(os.path.join(HERE, 'fix', 'pasch09.json'), encoding='utf-8'))
+def pasch_noct9(d, s, w, E):
+    """the one Nocturn of a feast of nine lessons in Paschal time: rows after the hymn, or None (not such a day)"""
+    title = re.sub(r'\s*\(translatum\)', '', E.get('_title') or '')
+    F_ = (PASCH9.get('forms') or {}).get(title); R_ = (PASCH9.get('rules') or {}).get(title)
+    if not (F_ or R_ or E.get('_pasch_full')): return None
+    cn = E['_cn']; noc = noct_of_feria(w); rows = []
+    NM = (_ce9(CN_EYE9[cn]).get('mat') or {}) if cn in CN_EYE9 else {}; TC = (_ce9(TP_EYE9[cn]).get('mat') or {}) if cn in TP_EYE9 else {}
+    PSc = (EYEPS9.get(cn) or (None,))[0] or [n[0] for n in cres(cn)['mat']['noct']]
+    op = bool(re.search(r'O\.\s?P\.', E.get('_title') or ''))
+    X = dict(F_ or {})
+    if X.get('from'):        # a Paschal form already read by eye in another fix file
+        T_ = PFIX.get(X['from']) or {}
+        X.update({'ants': (T_.get('mat.nants') or [None])[0], 'vr': (T_.get('mat.nvr') or [None])[0], 'lessons': T_.get('lessons'), 'lesson_heads': T_.get('lesson_heads'),
+                  'resp': T_.get('resp'), 'benedictions': T_.get('benedictions')})
+        if T_.get('psalms'): X['psalms'] = T_['psalms'][0] if isinstance(T_['psalms'][0], list) else T_['psalms']
+        h1 = (X.get('lesson_heads') or {}).get('1') or ''
+        if T_.get('gospel1') and '…' in h1:       # the Gospel's first words and the homily's title stand between the heading and the lesson
+            X['lesson_heads'] = dict(X['lesson_heads'], **{'1': h1.split('…')[0].strip()}); X['gospel1'] = T_['gospel1']; X['homily1'] = h1.split('…')[1].strip()
+    ants = X.get('ants'); ps = X.get('psalms'); vr = X.get('vr')
+    if not ants:
+        if op:       # TP Commons (vol. 1 pp. 113*-125*): 'In festo ... Ordinis Prædicatorum dicantur super Psalmos tres Antiphonæ, vel propriæ, si habentur,
+                     # vel ex primo Nocturno de Communi ... alterius Temporis, addito singulis Antiphonis Allelúia. Psalmi vero tres ex primo etiam Nocturno
+                     # ejusdem Communis accipiantur. Post tertiam Antiphonam dicatur ℣. ... cum Allelúia.'
+            own = (E.get('_own_nants1') or None)
+            a3 = own or ((NM.get('nants') or [None])[0])
+            ants = [alla9(a) for a in a3] if isinstance(a3, list) and len(a3) == 3 else None
+            ps = ps or PSc[0]; v0 = (NM.get('nvr') or [None])[0]; vr = vr or ([alla9(x) for x in v0] if isinstance(v0, list) else None)
+        else:        # 'Super Psalmos sola Aña. ... Tres Psalmi et ℣. de Communi ... alterius Temporis secundum ordinem Nocturnorum'
+            a1 = (TC.get('nants') or [None])[0]; ants = a1 if isinstance(a1, str) else None
+            ps = ps or PSc[noc]; v0 = (NM.get('nvr') or [None] * 3)[noc]; vr = vr or ([alla9(x) for x in v0] if isinstance(v0, list) else None)
+    if isinstance(ants, str): rows += ps_rows9([[p_] for p_ in ps], None, ('In Nocturno', 'Nocturn'), single=ants)
+    elif ants: rows += ps_rows9([[p_] for p_ in ps], ants, ('In Nocturno', 'Nocturn'))
+    else: rows += ps_rows9([[p_] for p_ in ps], [None, False, False], ('In Nocturno', 'Nocturn'))
+    rows.append(P9(vr9(vr) if vr else ph9('Versus')))
+    L = dict(X.get('lessons') or {}); H = dict(X.get('lesson_heads') or {}); RS = dict(X.get('resp') or {})
+    if R_:
+        FL = (E.get('_feast_lessons') or {})
+        for i, spec in enumerate(R_.get('lessons') or [], 1):
+            t, h = pasch_lesson9(d, spec, FL, NM)
+            if t: L[str(i)] = t
+            if h: H[str(i)] = h
+    if not RS:
+        tr = TC.get('resp') or {}
+        if E.get('_feast_resp_own'): tr = {}
+        RS = {k: v for k, v in tr.items() if k in ('1', '2', '3')}
+    M3 = {'lessons': L, 'lesson_heads': H, 'resp': RS}
+    if X.get('gospel1'): M3['gospel1'] = X['gospel1']; M3['homily1'] = X.get('homily1')
+    if X.get('benedictions'): M3['benedictions'] = {k: re.sub(r'\s*(?:R\.|℟\.)\s*Amen\.\s*$', '', v) for k, v in X['benedictions'].items()}
+    elif noc == 2:      # 'Feria quarta et Sabbato Benedictio Ille nos benedícat. cum ceteris duabus' (the TP Commons and the Paschal forms)
+        M3['benedictions'] = {'1': 'Ille nos benedícat, qui sine fine vivit et regnat.', '2': BEN[2][1], '3': BEN[2][2]}
+    rows += mat_lessons9(d, M3, [1, 2, 3], bset=noc)
+    if E.get('_pasch_note'): rows.insert(0, note_row(*E['_pasch_note']))
+    rows.append(tedeum9())
+    return rows
+def pasch_lesson9(d, spec, FL, NM):
+    """one lesson by the feast's printed rule: 'C1' the Common's first lesson; 'F1' the first lesson of the occurring feria; 'n' the feast's
+    lesson n; {'join': [4, 5, 6], 'split': words, 'part': 1|2} lessons read as one and divided where the page sets * ('bipartitæ per *')"""
+    if spec == 'C1': return (NM.get('lessons') or {}).get('1'), re.sub(r'^IN I\. NOCTURNO\.\s*', '', (NM.get('lesson_heads') or {}).get('1') or '') or None
+    if spec == 'F1':
+        m = (ent9(d) or {}).get('mat') or {}; return (m.get('lessons') or {}).get('1'), (m.get('lesson_heads') or {}).get('1')
+    if isinstance(spec, dict):
+        t = ' '.join(FL.get(str(n)) or '\0' for n in spec['join'])
+        if '\0' in t or spec['split'] not in t: return None, None
+        a, b = t.split(spec['split'], 1); return (a.rstrip() if spec['part'] == 1 else (spec['split'] + b)), None
+    return FL.get(str(spec)), None
 @antph9
 def fmat9(d, s, w, E):
     M = E.get('mat') or {}; cn = E['_cn']; tp = E.get('_tp'); three = three9(E)
     rows = [antemat9(), lib_row('mat_incipit', lambda t, l: laus(t, l, s))]
+    PN = pasch_noct9(d, s, w, E) if tp_of(d) and not three and not E.get('_octday') else None
     iv = M.get('invit')
     if three and 'mat.invit' not in E['_own']: iv = g9(E, 'trium_lectionum', 'invit') or iv
     rows.append(lat9(invit_row(iv, 9)) if iv else P9('<h>Invitatorium</h>\n' + ph9('Invitatorium')))
     rows.append(hyrow9(hyres9(E, 'mat', d)))
+    if PN is not None: return rows + PN
     PS = E.get('_psalms') or (EYEPS9.get(cn) or (None,))[0] or [n[0] for n in cres(cn)['mat']['noct']]
     na = M.get('nants'); nv = M.get('nvr')
     # a feast printed only in the Paschal form, one Nocturn under one antiphon, its own: SS. Coronæ spineæ (vol. 1 p. 1102: 'IN NOCTURNO.

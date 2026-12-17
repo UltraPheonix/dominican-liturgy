@@ -1,0 +1,132 @@
+{
+ "_about": "Paschal time, one Nocturn (Rubr. gen. § X n. 2, vol. 1 p. xlj). 'forms': feasts the book prints in their Paschal form (vol. 1), read from the page images; 'rules': feasts of nine lessons whose page gives the Paschal lessons by a rubric (quoted in 'cite').",
+ "forms": {
+  "Annuntiátio B. M. Virg.": {
+   "from": "Annuntiátio B. M. Virg. — Tempore Paschali",
+   "cite": "v1 pdf 1119-1125 (book pp. 1033-1039), read by eye (s_marapr2.json)"
+  },
+  "S. Vincéntii Ferrérii Conf. O.P.": {
+   "from": "S. Vincéntii Ferrérii Conf. O.P. — Tempore Paschali",
+   "psalms": [
+    1,
+    2,
+    3
+   ],
+   "cite": "v1 pdf 1155-1160 (book pp. 1069-1074), read by eye (s_marapr2.json); 'Psalmus Beátus vir, qui non ábiit. cum duobus ceteris ut in primo Nocturno de Communi unius Confessoris, pag. 68*.'"
+  }
+ },
+ "rules": {
+  "S. Ambrósii Ep. Conf. et Eccl. Doct.": {
+   "lessons": [
+    1,
+    4,
+    6
+   ],
+   "cite": "v1 pdf 1140 (book p. 1054): 'TEMPORE PASCHALI, tres Lectiones de suprapositis, scilicet prima, quarta et sexta signatæ *.'"
+  },
+  "S. Leónis Magni Papæ, Conf. et Eccl. Doct.": {
+   "lessons": [
+    null,
+    4,
+    6
+   ],
+   "cite": "v1 pdf 1169 (book p. 1083): 'TEMPORE PASCHALI: Lectio prima erit de Feria currente; secunda et tertia erunt quarta et sexta de suprapositis signatæ *.' In 2027 the feast falls on a Sunday, whose lessons are a homily: lesson j left for Joseph."
+  },
+  "B. Antónii Neyrot Mart. O.P.": {
+   "lessons": [
+    "C1",
+    {
+     "join": [
+      4,
+      5,
+      6
+     ],
+     "split": "Quinto ab eo",
+     "part": 1
+    },
+    {
+     "join": [
+      4,
+      5,
+      6
+     ],
+     "split": "Quinto ab eo",
+     "part": 2
+    }
+   ],
+   "cite": "v1 pdf 1167 (book p. 1081): 'TEMPORE PASCHALI, Lectio prima Exístimo., secunda et tertia erunt tres suprapositæ, sed bipartitæ per *.'"
+  },
+  "B. Antónii Pavónii Mart. O.P.": {
+   "lessons": [
+    "C1",
+    {
+     "join": [
+      4,
+      5,
+      6
+     ],
+     "split": "Jam próxima",
+     "part": 1
+    },
+    {
+     "join": [
+      4,
+      5,
+      6
+     ],
+     "split": "Jam próxima",
+     "part": 2
+    }
+   ],
+   "cite": "v1 pdf 1166 (book p. 1080): 'TEMPORE PASCHALI, Lectio prima Exístimo., secunda et tertia erunt tres suprapositæ, sed bipartitæ per *.'"
+  },
+  "B. Margarítæ de Castéllo Virg. O.P.": {
+   "lessons": [
+    "C1",
+    4,
+    5
+   ],
+   "cite": "v1 pdf 1171 (book p. 1085): 'TEMPORE PASCHALI, Lectio prima De virgínibus., secunda vero et tertia erunt quarta et quinta de suprapositis signatæ *.'"
+  },
+  "B. Petri Gonzalez Conf. O.P.": {
+   "lessons": [
+    "C1",
+    4,
+    6
+   ],
+   "cite": "v1 pdf 1174 (book p. 1088): 'TEMPORE PASCHALI, Lectio prima Beátus vir., secunda et tertia erunt quarta et sexta de suprapositis signatæ *.'"
+  },
+  "S. Hermenegíldi Mart.": {
+   "lessons": [
+    "F1",
+    4,
+    5
+   ],
+   "cite": "v1 pdf 1175 (book p. 1089): 'TEMPORE PASCHALI, Lectio prima erit de Scriptura currente, Lectio secunda et Lectio tertia erunt quarta et quinta de suprapositis signatæ *.'"
+  },
+  "B. Claræ Gambacúrtæ Vid. O.P.": {
+   "lessons": [
+    "C1",
+    {
+     "join": [
+      4,
+      5,
+      6
+     ],
+     "split": "Suis explétis votis",
+     "part": 1
+    },
+    {
+     "join": [
+      4,
+      5,
+      6
+     ],
+     "split": "Suis explétis votis",
+     "part": 2
+    }
+   ],
+   "cite": "v1 pdf 1178 (book p. 1092): 'TEMPORE PASCHALI, Lectio prima Mulíerem fortem., Lectio secunda et Lectio tertia erunt tres Lectiones secundi Nocturni bipartitæ per *.'"
+  }
+ }
+}
