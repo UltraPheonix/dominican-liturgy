@@ -1115,7 +1115,22 @@
   chkPrac.addEventListener('change', function () { practice(chkPrac.checked); });
   var pracRow = sw('Practice mode', 'Large type, only the Mass on the screen, and the screen kept on', chkPrac);
   pracRow.classList.add('sh-prac');
-  body.appendChild(el('section', {class: 'grp grp-sent'}, [sentence, formHint, ordRow, pracRow]));
+  // on a phone the sentence becomes a settings list, one row to a choice, each row opening the same native picker
+  // (Joe, 17 Dec 2026: the Mass settings window "looks sloppy, please clean it up, make it look very professional")
+  var phSent = null;
+  if (window.matchMedia && matchMedia('(max-width: 767px)').matches) {
+    var ROLE = {'': 'Choose', priest: 'Priest', choir: 'Choir', pews: 'In the pews', friar: 'Friar in choir'};
+    phSent = el('div', {class: 'ph-sent'});
+    [['I am', selRole], ['Mass', selForm], ['Reading', selLang], ['Calendar', selCal]].forEach(function (r) {
+      var val = el('span', {class: 'ph-sv'}), row = el('label', {class: 'ph-srow'}, [el('span', {class: 'ph-sl', text: r[0]}), val, r[1]]);
+      r[1]._phShow = function () { var o = r[1].options[r[1].selectedIndex];
+        val.textContent = r[1] === selRole ? ROLE[r[1].value || ''] || (o ? o.text : '') : (o ? o.text : '');
+        row.classList.toggle('unset', r[1] === selRole && !r[1].value); };
+      r[1].addEventListener('change', r[1]._phShow); r[1]._phShow();
+      phSent.appendChild(row);
+    });
+  }
+  body.appendChild(el('section', {class: 'grp grp-sent' + (phSent ? ' ph-sent-on' : '')}, [phSent || sentence, formHint, ordRow, pracRow]));
   var hiddenCtl = el('div', {hidden: ''}, [roleSeg, formSeg, segLang, segCal, calHint].filter(Boolean));
   body.appendChild(hiddenCtl);
   function syncSentence() {
@@ -1124,6 +1139,7 @@
     var lb = segLang && segLang.querySelector('[aria-checked="true"]'); if (lb) selLang.value = lb.getAttribute('data-v') || 'tap';
     var cb = segCal && segCal.querySelector('[aria-checked="true"]'); if (cb) selCal.value = cb.getAttribute('data-v') || '';
     if (!sheet.hidden) [selRole, selForm, selLang, selCal].forEach(fit);
+    [selRole, selForm, selLang, selCal].forEach(function (x) { if (x._phShow) x._phShow(); });
   }
   body.appendChild(group('More', [
     row('Day and Mass', function () { var h = d.querySelector('#mhead h1'); return h ? h.textContent : ''; }, [calBox, dateRow, dateRes, votF, massF, alts], 'Another day, or another Mass the rubrics allow today.'),
