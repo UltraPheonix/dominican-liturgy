@@ -367,6 +367,8 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Cæremoniale, Pars I cap. I (nn. 4-338) and the cantor (nn. 859-865, 872-906).
 - [x] Psalm 94 (Veníte) in notes at Matins, all nine tones (Matutinum 1936 pp. 3-17, 21-24; Antiphonarium 1862 t. I pp. 6-8, 15-19), in the tone the
       books print with each invitatory; both Offices; tools/omr/mat36 — done 17 Dec 2026, v549.
+- [x] 22 hymn texts linked to melodies the site already had (the strophe in one paragraph had no key): tools/chant/hylink.py — done 17 Dec 2026, v550.
+- [x] Duet's English, PRs 45, 47, 48, 49 (1,887 lines) in both Offices — done 17 Dec 2026, v550.
 - [ ] Gloria Patri of the prolix responsories (Matutinum 1936 pp. 18-19).
 - [ ] Matins melodies with no notes yet (both Offices together): 79 invitatories, some 470 antiphons, 630 responsories, 70 hymns: to be read from the
       Antiphonarium of 1862 and the Matutinum of 1936 with the new reader, each line checked against the custos at its end.
