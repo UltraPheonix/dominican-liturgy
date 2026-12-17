@@ -138,7 +138,12 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   references put into English; adapted Douay-Rheims marked "AI (from Douay-Rheims)".
 - Done: site English (295 lines, 38 misaligned ones dropped) + the 159 commonest lines (v524); December, 17-31 Dec
   (729 lines first used then, 2,075 places; v526): check54 EN-LATIN 32 -> 9 (the 9 are reading headings used later).
-  Next: January 2027, then on by month.
+  January 2027 (1,077 lines first used then, 2,527 places): check54 EN-LATIN 9 -> 1; orank 0; builds identical x3.
+  From 17 Dec 07:54 (Joseph: "From now on put the English in a PR") each month goes in a pull request, not to main.
+  January: branch english-1954-jan. Next: February, then on by month.
+- January: 105 more lines left in preparation because the Latin looks wrong (each with its day in en24.json "wrong",
+  e.g. 1 Jan "circircumsisiónem", 20 Jan "Sánuine", 31 Jan a lesson split in two with its first half marked as a label);
+  1 more unsure (15 Jan cue "In.").
 - December: 35 more lines left in preparation because the Latin looks wrong (each with its day in en24.json "wrong",
   e.g. 25 Dec "Multipicásti", "peccátsis", "Héróde"; 28 Dec "incipiénτis"); 3 more unsure. The Missal's S1228 collect
   reads "vite" (for vitiórum), kept as printed.
