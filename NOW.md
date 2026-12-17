@@ -87,7 +87,7 @@ S0215, S0819b, S0303b), engine titles not matching labels (02-12, 02-19, 03-01),
 Sabbato pdf 2027-2028; 6), Advent saints (11); (4) the Memoriae still "in præparatione": Dominica (tempora24.sunday_units),
 octaves, Dedication, BVM feasts, plural Confessors (no Common set up: never use the single Confessor's); (5) Holy Week/Easter checks;
 (6) 1962 feasts, missing pages (1909 text), 31 Dec, 2, 3 Jan. Then the nightly laptop run (tools/build_all.sh, built_days.txt).
-Helper notes with details: /tmp/handoff_h2d.md, _f1c.md, _s3.md (copies in the laptop backup if the container is gone).
+Helper notes and all page quotes read on the images: tools/office/b24/notes/ (handoff_h2d, _f1b, _f1c, _s3, pagequotes.md).
 
 ## 5. Open questions for Joseph
 - p. 51 prints "requiescámus in in pace" (printer's error; p. 388 has "in pace"): correct or keep?
