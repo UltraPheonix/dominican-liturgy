@@ -1688,3 +1688,1284 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 .td-ps:active { transform: scale(.96); }
 .td-ps svg { display: block; }
 @media (max-height: 620px) { .td-ps { padding: 0 8px 0 6px; font-size: 12px; margin-left: 8px; } .td-ps svg { width: 13px; height: 13px; } }
+
+/* ===== App and clean-up (16 Dec 2026) ===== */
+/* the Library row: short names and wrapping on a tablet or computer, so nothing is cut at the edge;
+   one scrolled row on a phone, with a fade at the side that has more */
+@media (max-width: 767px) {
+  .lib-nav { --fl: 0px; --fr: 0px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--fl), #000 calc(100% - var(--fr)), transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 var(--fl), #000 calc(100% - var(--fr)), transparent); }
+  .lib-nav.fl { --fl: 28px; } .lib-nav.fr { --fr: 28px; }
+  .lib-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+}
+/* the booklet viewer: the pages fit the screen (they ran 14px past each side) */
+@media (max-width: 767px) { #bld.bv .bld-frame { margin: 0; } }
+/* wide tables in the rubrics scroll inside their own box, not the page */
+@media (max-width: 767px) {
+.br-p > * { min-width: 0; }
+.br-p table { display: block; max-width: 100%; overflow-x: auto; }
+}
+/* tap targets on a phone: 44px at least (Apple's and Google's guide), so a thumb finds each one;
+   small round icons keep their look and get a wider invisible touch area instead */
+@media (max-width: 767px) {
+  body.shell .top-tools .srch-btn, body.shell .us-btn { width: 44px; height: 44px; }
+  .top .brand { min-height: 44px; display: inline-flex; align-items: center; }
+  .bv-step { width: 44px; height: 44px; }
+  body.shell .hw-dlab { min-height: 0; align-self: center; }   /* the dotted line sits under the words, not 12px below them */
+  .daybar .day-d, .hw-dlab, .daybar .tm-chip { position: relative; }   /* the date and the chip keep their size; the touch area reaches 44 */
+  .daybar .day-d::after, .hw-dlab::after, .daybar .tm-chip::after { content: ''; position: absolute; inset: -8px -2px; }
+  .who-pill, .bv-chip, .bv-opt, .bld-tab, .bv-books .bld-tab, .seg button, .lbx-yb, .hours .sbtn, .st-tab,
+  .hw-la-btn, .hw-vel, .fb-yes, .fb-no, .report-btn, .support-btn, .coffee-btn, .wel-loc { min-height: 44px; }
+  .bv-opt, .bv-books .bld-tab ~ .bv-opt { width: 44px; height: 44px; }
+  .bv-sel, .wel-pick, .bv-dayw { min-height: 44px; }
+  .who-pill { align-items: center; }
+  nav.jump a { min-height: 44px; display: inline-flex; align-items: center; }
+  .td-nn { min-height: 44px; display: flex; align-items: center; }
+  .td-ps { min-height: 36px; position: relative; }
+  .td-ps::after { content: ''; position: absolute; inset: -4px -2px; }
+  .rb-g-t { min-height: 44px; display: flex; align-items: center; }
+  details.st-tech > summary { min-height: 44px; display: flex; align-items: center; }
+  .site-foot a { min-height: 44px; display: inline-flex; align-items: center; }
+  .about-books a, main li > a:only-child { min-height: 44px; display: inline-flex; align-items: center; }
+  .fb-x { width: 44px; height: 44px; }
+  .pl-btn { position: relative; }
+  .pl-btn::before { content: ''; position: absolute; inset: -6px; border-radius: 50%; }
+}
+/* the same, where an older or a page-specific rule wins on specificity (booklet.css loads after this file) */
+@media (max-width: 767px) {
+  body.shell .top-tools > .us-btn, body.shell .top-tools > .srch-btn { width: 44px; height: 44px; }
+  body.shell .daybar .day-step { width: 36px; height: 36px; min-width: 36px; min-height: 36px; position: relative; }   /* the circle stays small, the touch area is 44 */
+  body.shell .daybar .day-step::before { content: ''; position: absolute; inset: -4px; border-radius: 50%; }
+  body.shell .daybar .day-d, body.shell .daybar #dayDate { white-space: nowrap; }
+  #bld.bv .bv-step, #bld.bv .bv-opt { width: 44px; height: 44px; }
+  #bld.bv .bv-books .bld-tab, #bld.bv .bv-sel, #bld.bv .bv-dayw { min-height: 44px; }
+  body main.lbx .lbx-yb { min-height: 44px; }
+  .seg.pl-lang button, .seg.seg-sm button { position: relative; }
+  .seg.pl-lang button::after, .seg.seg-sm button::after { content: ''; position: absolute; inset: -7px 0; }
+  .br-seg button { min-height: 44px; }
+  details.br-toc > summary { min-height: 44px; display: flex; align-items: center; }
+  .site-foot a { min-width: 44px; justify-content: center; }
+}
+@media (max-width: 767px) {
+.td-ts { text-wrap: balance; }
+}   /* no word alone on the second line */
+
+/* ---- the Office on a phone: larger text */
+@media (max-width: 767px) {
+  #office .o-lines, #office .o-la, #office .o-l { font-size: 20.5px; line-height: 1.55; }
+  #office .o-en { font-size: 16.5px; line-height: 1.45; }
+  body.pg-office .hours .sbtn { min-height: 44px; }
+}
+/* the Mass on a phone, for a priest (to read at the altar) and in the pews (chant to sing from): a size larger, unless a
+   text size is chosen in Settings */
+@media (max-width: 767px) {
+  html:is([data-role="priest"], [data-role="pews"]):not(.ts-l):not(.ts-xl) body.shell:has(#mass) .content > .inner { zoom: 1.1; }   /* as Large text does (above) */
+  html:is([data-role="priest"], [data-role="pews"]):not(.ts-l):not(.ts-xl) body.shell:has(#mass) .content > .inner .daybar { zoom: .91; }   /* the day bar keeps its size, so the date and the chip fit */
+}
+/* the Office's verse numbers: the muted colour in full, so they can be read (they were faded below the contrast a page needs) */
+@media (max-width: 767px) {
+.o-l.vs > .r.vn:first-child, .o-lp.vs > .o-la > .r.vn:first-child { opacity: 1; }
+.who-pill { white-space: nowrap; }
+.who-pill.who-none .who-k { display: none; }
+}
+/* the welcome's "Where are you?": no empty line before a message comes */
+@media (max-width: 767px) {
+.wel-locmsg:empty { min-height: 0; margin: 0; }
+}
+
+/* ---- a plain phone (Joseph, 16 Dec 2026: "much simpler on phones ... should not have options, it should look basic"):
+   the Mass's part, reading and Practice buttons live in its Settings panel (the button beside the date); Today has no
+   search box (the search stays in the top bar) */
+@media (max-width: 767px) {
+  body.shell .who { display: none; }
+  body.shell.pg-today .td-ask { display: none; }
+}
+@media (min-width: 768px) { .sh-prac { display: none; } }
+
+/* ==== the phone, designed as an app (Joe, 16 Dec 2026: "you have liberty to redesign the entire phone experience. Make it awesome")
+   Only below 768 px: a tab bar with icons, Today as a home screen (the day in its liturgical colour, the Hour now as the main
+   button, Next and the Mass beside it, four shortcuts), pill tabs for the parts of the Mass and the Hours, the library as a list,
+   and a small give under the finger. The pages, links and text are the same as on a computer. */
+@media (max-width: 767px) {
+  /* -- the tab bar: an icon over each name, the page you are on in a red pill */
+  body.shell { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
+  body.shell .top .nav { padding-top: 7px; font-size: 11px; letter-spacing: .05em; border-top: 1px solid var(--bar-line);
+    background: color-mix(in srgb, var(--bar) 97%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); }
+  body.shell .top .nav a { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 0 0 calc(12px - min(6px, env(safe-area-inset-bottom)));
+    color: var(--bar-muted); box-shadow: none !important; -webkit-tap-highlight-color: transparent; }
+  body.shell .top .nav .nav-ic { display: block; box-sizing: border-box; width: 58px; height: 32px; padding: 5px 0; border-radius: 999px;
+    transition: background-color .2s ease, color .2s ease, transform .15s ease; }
+  body.shell .top .nav a[aria-current="page"] { color: var(--rubric); }
+  body.shell .top .nav a[aria-current="page"] .nav-ic { background: color-mix(in srgb, var(--rubric) 13%, transparent); }
+  body.shell .top .nav a:active .nav-ic { transform: scale(.92); }
+  body.shell .top .nav .nav-mark { display: none; }
+
+  /* -- a card gives a little under the finger */
+  body.shell .td-nr, body.shell .td-tile .td-ic, main.lbx .lbx-card, body.shell .hws-promo { transition: transform .15s ease, box-shadow .15s ease; }
+  body.shell .td-nr:active, body.shell .td-tile:active .td-ic, main.lbx .lbx-card:active, body.shell .hws-promo:active { transform: scale(.975); }
+
+  /* -- Today, a home screen */
+  body.shell.pg-today .content > .inner.td { gap: 14px; padding-top: 10px; }
+  body.shell.pg-today .td-day { --lit: var(--rubric); position: relative; overflow: hidden; box-sizing: border-box; width: 100%; min-width: 0 !important; margin: 0;
+    padding: 20px 20px 18px 24px; border-radius: 22px; text-align: left !important; border: 1px solid color-mix(in srgb, var(--lit) 24%, var(--line));
+    background: linear-gradient(150deg, color-mix(in srgb, var(--lit) 15%, var(--card)) 0%, var(--card) 70%); box-shadow: 0 8px 24px rgba(60, 40, 20, .08); }
+  body.shell.pg-today .td-day::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--lit); }
+  body.shell.pg-today .td-day::after { content: ""; position: absolute; right: -18px; top: -14px; width: 128px; height: 128px; pointer-events: none;
+    background: var(--lit); opacity: .08;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='17' y='3' width='6' height='34'/%3E%3Crect x='3' y='17' width='34' height='6'/%3E%3Ccircle cx='20' cy='4' r='3.6'/%3E%3Ccircle cx='20' cy='36' r='3.6'/%3E%3Ccircle cx='4' cy='20' r='3.6'/%3E%3Ccircle cx='36' cy='20' r='3.6'/%3E%3C/svg%3E") center / contain no-repeat;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='17' y='3' width='6' height='34'/%3E%3Crect x='3' y='17' width='34' height='6'/%3E%3Ccircle cx='20' cy='4' r='3.6'/%3E%3Ccircle cx='20' cy='36' r='3.6'/%3E%3Ccircle cx='4' cy='20' r='3.6'/%3E%3Ccircle cx='36' cy='20' r='3.6'/%3E%3C/svg%3E") center / contain no-repeat; }
+  body.shell.pg-today .td-day > * { position: relative; }
+  body.shell.pg-today .td-date { margin: 0 0 8px; font-size: 13px; letter-spacing: .1em; color: var(--rubric); }
+  body.shell.pg-today .td-date .td-yr { display: none; }
+  body.shell.pg-today .td-title { margin: 0; font-size: 31px; line-height: 1.08; text-align: left; }
+  body.shell.pg-today .td-en { margin: 6px 0 0; font-size: 16px; text-align: left; }
+  body.shell.pg-today .td-rank { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 6px 8px; margin: 14px 0 0; font-size: 14px; }
+  body.shell.pg-today .td-rank .td-ps { margin-left: auto; }
+
+  /* the Hour now, the main button; Next and the Mass as two cards beside each other */
+  body.shell.pg-today .td-next, body.shell.pg-today .td-next.has-cont { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; width: 100%; margin: 0; padding: 0;
+    border: 0; border-radius: 0; background: none; box-shadow: none; }
+  body.shell.pg-today .td-nr { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 3px; min-width: 0;
+    box-sizing: border-box; min-height: 96px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 20px; background: var(--card); box-shadow: var(--shadow); }
+  body.shell.pg-today .td-nr .td-nk { order: 0; font-size: 12px; letter-spacing: .1em; }
+  body.shell.pg-today .td-nr .td-nn { order: 1; font-size: 20px; line-height: 1.15; color: var(--ink); text-decoration: none; }
+  body.shell.pg-today .td-nr .td-nn::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }   /* the whole card is the link */
+  body.shell.pg-today .td-nr .td-nt { order: 2; font-size: 13px; color: var(--muted); }
+  body.shell.pg-today .td-nr > :not(.td-nk):not(.td-nn):not(.td-nt) { order: 3; position: relative; z-index: 1; }
+  body.shell.pg-today .td-nr.td-now, body.shell.pg-today .td-nr.td-cont { grid-column: 1 / -1; }
+  body.shell.pg-today .td-nr.td-now { min-height: 124px; padding: 18px 20px; border-color: transparent; color: #fff;
+    background: radial-gradient(120% 140% at 100% 0%, #b5323c 0%, #9c1b26 55%, #78141d 100%);   /* (the Dominican red in light and dark alike, so the white text keeps its contrast) */
+    box-shadow: 0 12px 28px rgba(156, 27, 38, .3); }
+  body.shell.pg-today .td-nr.td-now .td-nk, body.shell.pg-today .td-nr.td-now .td-nt { color: rgba(255, 255, 255, .82); }
+  body.shell.pg-today .td-nr.td-now .td-nk::after { color: #fff; }
+  body.shell.pg-today .td-nr.td-now .td-nn { font-size: 34px; color: #fff; }
+  body.shell.pg-today .td-nr.td-now::after { content: "›"; position: absolute; right: 18px; top: 50%; width: 44px; height: 44px; margin-top: -22px; border-radius: 50%;
+    display: grid; place-items: center; font-size: 28px; line-height: 1; color: #fff; background: rgba(255, 255, 255, .16); pointer-events: none; }
+  body.shell.pg-today .td-nr.td-mass .td-nn { font-size: 17px; }
+
+  /* four shortcuts, as an app's icons */
+  body.shell.pg-today .td-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; order: 3; width: 100%; margin: 4px 0 0; }
+  body.shell.pg-today .td-tile { display: flex; flex-direction: column; align-items: center; gap: 7px; min-height: 0; padding: 4px 0; border: 0; border-radius: 0;
+    background: none; box-shadow: none; text-align: center; -webkit-tap-highlight-color: transparent; }
+  body.shell.pg-today .td-tile .td-ic { display: grid; place-items: center; width: 58px; height: 58px; margin: 0; border-radius: 19px; color: var(--rubric);
+    background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); }
+  body.shell.pg-today .td-tile .td-ic svg { width: 25px; height: 25px; }
+  body.shell.pg-today .td-tile .td-tt { padding: 0; font-size: 13.5px; line-height: 1.2; }
+  body.shell.pg-today .td-tile .td-ts { display: none; }
+  body.shell.pg-today .td-support { margin-top: 8px; padding-top: 0; border-top: 0; }
+  body.shell.pg-today .td-support p { display: none; }
+
+  /* -- the parts of the Mass and the Hours: pills, the one you are at filled */
+  body.shell .jump { padding: 7px 14px; }
+  body.shell .jump a { padding: 6px 13px; border-radius: 999px; }
+  body.shell .jump a.on { color: #fff; background: #9c1b26; box-shadow: none; border-radius: 999px; }   /* (the Dominican red in dark too, for the white's contrast) */
+  body.pg-office .hours { gap: 6px; padding: 8px 14px; }
+  body.pg-office .hours .sbtn { border-radius: 999px; }
+  body.pg-office .hours .sbtn.on { color: #fff; background: #9c1b26; box-shadow: none; }
+
+  /* -- the Booklets: the date arrows and the Mass list say the day */
+  body.shell .bv-chip { display: none; }
+
+  /* -- the Holy Week set: one card, a small picture and its button */
+  body.shell .hws-promo { gap: 12px; padding: 12px 14px; margin: 8px 0 14px; border-radius: 18px; background: var(--card); box-shadow: var(--shadow); }
+  body.shell .hws-promo img { width: 40px; }
+  body.shell .hws-promo-t > span:not(.hws-promo-k) { display: none; }
+  body.shell .hws-promo-t b { font-size: 17px; font-weight: 500; }
+  body.shell .hws-promo-go { padding: 8px 14px; font-size: 12px; }
+
+  /* -- the Chant library: the kinds of chant as a list, each with its line and its count */
+  main.lbx .lbx-cards { grid-template-columns: 1fr; gap: 0; margin: 16px 0 28px; border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+    background: var(--card); box-shadow: var(--shadow); }
+  main.lbx .lbx-card { display: grid; grid-template-columns: minmax(0, 1fr) auto 14px; grid-template-rows: auto auto; align-items: center; gap: 1px 10px; min-height: 64px;
+    padding: 11px 14px 11px 16px; border: 0; border-top: 1px solid var(--line); border-radius: 0; box-shadow: none; background: none; text-align: left; }
+  main.lbx .lbx-card:first-child { border-top: 0; }
+  main.lbx .lbx-card .lg { grid-column: 1; grid-row: 1; font-size: 19px; }
+  main.lbx .lbx-card .lbx-cd { grid-column: 1; grid-row: 2; font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  main.lbx .lbx-card .n { grid-column: 2; grid-row: 1 / 3; font-family: var(--serif); letter-spacing: 0; font-size: 14px; color: var(--muted); }
+  main.lbx .lbx-card::after { content: "›"; grid-column: 3; grid-row: 1 / 3; font-size: 22px; line-height: 1; color: var(--muted); }
+}
+/* Today's Hours row and book covers (js/shell.js): a phone's alone */
+.ph-hours, .ph-books { display: none; }
+@media (max-width: 767px) {
+  body.shell.pg-today .ph-hours, body.shell.pg-today .ph-books { display: block; width: 100%; min-width: 0; }
+  body.shell.pg-today .ph-hours { order: 4; } body.shell.pg-today .ph-books { order: 5; }
+  .ph-h { margin: 8px 0 10px; font-family: var(--caps); font-weight: 400; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+  .ph-hrow, .ph-brow { display: flex; gap: 10px; overflow-x: auto; margin: 0 -18px; padding: 2px 18px 10px; scroll-snap-type: x proximity; scroll-padding: 0 18px;
+    scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .ph-hrow::-webkit-scrollbar, .ph-brow::-webkit-scrollbar { display: none; }
+  .ph-hr { flex: none; scroll-snap-align: start; display: flex; flex-direction: column; justify-content: center; gap: 2px; min-width: 86px; min-height: 64px; box-sizing: border-box;
+    padding: 10px 14px; border: 1px solid var(--line); border-radius: 16px; background: var(--card); box-shadow: var(--shadow); color: var(--ink); text-decoration: none;
+    transition: transform .15s ease; }
+  .ph-hr:active, .ph-book:active { transform: scale(.96); }
+  .ph-hn { font-size: 17px; }
+  .ph-ht { font-size: 12.5px; color: var(--muted); white-space: nowrap; }
+  .ph-hr.on { border-color: var(--rubric); background: color-mix(in srgb, var(--rubric) 9%, var(--card)); }
+  .ph-hr.on .ph-hn { color: var(--rubric); }
+  .ph-book { flex: none; scroll-snap-align: start; position: relative; display: block; width: 136px; height: 184px; border-radius: 18px; overflow: hidden;
+    background: var(--soft); box-shadow: 0 6px 18px rgba(40, 25, 10, .16); text-decoration: none; transition: transform .15s ease; }
+  .ph-book img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .ph-book::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 10, 5, 0) 40%, rgba(20, 10, 5, .78) 100%); }
+  .ph-bt { position: absolute; left: 12px; right: 12px; bottom: 11px; z-index: 1; font-size: 16px; line-height: 1.15; color: #fff; text-shadow: 0 1px 3px rgba(0, 0, 0, .4); }
+}
+
+/* ==== the phone as a native app (Joe, 16 Dec 2026: "it still looks like a website, make it look like an app ... functional and
+   beautiful as an app"): the app's own type for its controls (the system's), the serif kept for titles and every text of the
+   liturgy; a large page title in place of the site's name; Today opens on a picture of the season; no web footer (its note and
+   links are one line at the foot of Today, and on About) */
+.ph-ttl, .ph-foot { display: none; }
+@media (max-width: 767px) {
+  body.ph-app { --ui: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", system-ui, sans-serif; }
+  /* the top bar: the page's name, large; search and Settings as round buttons */
+  body.ph-app .top { border-bottom: 0; background: var(--paper); }   /* (no blur here: a filter on the bar would hold the fixed tab bar inside it) */
+  body.ph-app .top-in { min-height: 62px; align-items: flex-end; padding: 8px 16px 8px 18px; }
+  body.ph-app .top .brand { display: none; }
+  body.ph-app .ph-ttl { display: flex; flex-direction: column; flex: 1; min-width: 0; gap: 1px; padding-bottom: 1px; }
+  body.ph-app .ph-ttl-k { font-family: var(--ui); font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--rubric); }
+  body.ph-app .ph-ttl-t { font-size: 33px; font-weight: 600; line-height: 1.02; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  body.ph-app .top .srch-btn, body.ph-app .top .gear, body.ph-app .top .top-tools > .us-btn { box-sizing: border-box; width: 44px; height: 44px; min-width: 44px; padding: 3px; border: 0; border-radius: 50%; justify-content: center;
+    background: color-mix(in srgb, var(--ink) 7%, transparent) content-box; color: var(--ink); }   /* (a 38 px circle in a 44 px touch area) */
+  body.ph-app .top .top-tools { gap: 2px; align-self: center; margin: 0 -3px -2px 0; }
+  /* the tab bar in the app's type */
+  body.ph-app .top .nav { font-family: var(--ui); font-size: 10.5px; font-weight: 500; letter-spacing: 0; text-transform: none; font-variant: normal; }
+  body.ph-app .top .nav a { font-family: var(--ui); letter-spacing: 0; font-variant: normal; text-transform: none; }
+  /* the controls in the app's type */
+  body.ph-app .jump a, body.ph-app.pg-office .hours .sbtn, body.ph-app .lib-nav a, body.ph-app .tm-chip, body.ph-app .bld-tab, body.ph-app .bv-opt,
+  body.ph-app .td-tile .td-tt, body.ph-app .td-nk, body.ph-app .td-nt, body.ph-app .ph-ht, body.ph-app .td-ps, body.ph-app .td-rank, body.ph-app .lbx-card .n,
+  body.ph-app .lbx-yb, body.ph-app .hws-promo-go, body.ph-app .day-d, body.ph-app .hw-dlab, body.ph-app .bv-date-in, body.ph-app .hws-promo-k, body.ph-app .coffee-btn, body.ph-app .ph-foot {
+    font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; }
+  body.ph-app .jump a, body.ph-app.pg-office .hours .sbtn, body.ph-app .lib-nav a, body.ph-app .bld-tab { font-size: 14px; font-weight: 500; }
+  body.ph-app .tm-chip { font-size: 13.5px; font-weight: 500; }
+  body.ph-app .td-nk { font-size: 11.5px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+  body.ph-app .td-tile .td-tt { font-size: 12.5px; font-weight: 500; }
+  body.ph-app .ph-ht, body.ph-app .td-nt { font-size: 12.5px; font-style: normal; }
+  /* section heads, as an app's */
+  body.ph-app main.lbx .lbx-h2 { margin: 6px 0 12px; font-family: inherit; font-size: 22px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--ink); }
+  body.ph-app .ph-h { margin: 16px 0 10px; font-family: inherit; font-size: 24px; font-weight: 600; letter-spacing: 0; text-transform: none; color: var(--ink); }
+  /* Today: the day on a picture of the season */
+  body.ph-app.pg-today .content > .inner.td { padding-top: 4px; }
+  body.ph-app.pg-today .td-day { display: flex; flex-direction: column; justify-content: flex-end; min-height: 340px; padding: 22px 22px 20px; border: 0; border-radius: 26px; color: #fff;
+    background: linear-gradient(180deg, rgba(18, 9, 4, 0) 28%, rgba(18, 9, 4, .55) 62%, rgba(18, 9, 4, .9) 100%), var(--art, none) center 22% / cover no-repeat, #3a2a20;
+    box-shadow: 0 16px 36px rgba(30, 15, 5, .28); }
+  body.ph-app.pg-today .td-day::before { left: 22px; right: auto; top: 20px; bottom: auto; width: 34px; height: 4px; border-radius: 2px; }
+  body.ph-app.pg-today .td-day::after { display: none; }
+  body.ph-app.pg-today .td-date { display: none; }
+  body.ph-app.pg-today .td-title { color: #fff; font-size: 33px; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  body.ph-app.pg-today .td-en { color: rgba(255, 255, 255, .88); }
+  body.ph-app.pg-today .td-rank { color: rgba(255, 255, 255, .86); font-size: 13px; }
+  body.ph-app.pg-today .td-rank .td-dot { box-shadow: 0 0 0 2px rgba(255, 255, 255, .85); }
+  body.ph-app.pg-today .td-rank .td-ps { color: #fff; border: 1px solid rgba(255, 255, 255, .4); background: rgba(255, 255, 255, .16);
+    -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-size: 13px; font-weight: 500; }
+  body.ph-app.pg-today .td-support .coffee-btn { font-size: 14px; font-weight: 500; }
+  /* no web footer on a phone; Today's one line in its place */
+  body.ph-app .site-foot { display: none; }
+  body.ph-app.pg-today .ph-foot { display: block; order: 100; margin: 0 8px 8px; text-align: center; font-size: 12px; line-height: 1.5; color: var(--muted); }
+  body.ph-app.pg-today .ph-foot a { color: var(--muted); }
+}
+
+/* ==== each view on a phone (Joe, 16 Dec 2026: "make every view on the website perfect on a phone and as an iPhone app") ==== */
+.ph-kick { display: none; }
+@media (max-width: 767px) {
+  /* Mass: the day as soft buttons, the feast as a card in the day's colour with its rank and the Kyriale line */
+  body.ph-app .daybar { gap: 4px; margin: 2px 0 14px; }
+  body.ph-app .daybar .day-step { border: 0; background: var(--soft); color: var(--ink); }
+  body.ph-app .daybar .day-d { font: 600 14.5px/1.2 var(--ui); letter-spacing: -.01em; border: 0; text-decoration: none; padding: 9px 11px; border-radius: 999px; background: var(--soft); color: var(--ink); }
+  body.ph-app .daybar .tm-chip { background: var(--soft); border: 0; font-weight: 600; color: var(--ink); padding: 8px 11px; letter-spacing: 0; font-size: 13px; }
+  body.ph-index #mhead { --lit: var(--rubric); position: relative; overflow: hidden; margin: 0 0 12px; padding: 16px 18px 15px 23px; border-radius: 20px;
+    background: linear-gradient(150deg, color-mix(in srgb, var(--lit) 13%, var(--card)) 0%, var(--card) 72%); border: 1px solid color-mix(in srgb, var(--lit) 22%, var(--line));
+    box-shadow: 0 6px 20px rgba(60, 40, 20, .07); }
+  body.ph-index #mhead::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--lit); }
+  body.ph-index #mhead .ph-kick { display: block; margin: 0 0 7px; font: 600 11.5px/1.3 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: color-mix(in srgb, var(--lit) 70%, var(--ink)); }
+  body.ph-index #mhead .mass-head { margin: 0; padding: 0; border: 0; text-align: left; }
+  body.ph-index #mhead .mass-head h1 { font-size: 27px; line-height: 1.12; margin: 0; }
+  body.ph-index #mhead .mass-head .en { margin: 5px 0 0; }
+  body.shell.ph-index #mhead .rubric-line { display: block; margin: 11px 0 0; padding: 10px 0 0; border-top: 1px solid color-mix(in srgb, var(--lit) 18%, var(--line)); font: 13px/1.45 var(--ui); color: var(--muted); }
+}
+@media (max-width: 767px) {
+  /* Settings (every page's sheet): as an iPhone settings sheet: a grey page, the title centred, the rows in one rounded group with hairlines */
+  body.ph-app .sheet { background: var(--soft); }
+  body.ph-app .sheet .sheet-head { position: sticky; top: 0; z-index: 3; display: flex; align-items: center; justify-content: center; min-height: 56px;
+    background: var(--soft); border-bottom: 0; padding: env(safe-area-inset-top, 0px) 56px 0; }
+  body.ph-app .sheet .sheet-head > span { font: 600 17px/1 var(--ui) !important; letter-spacing: 0 !important; text-transform: none; font-variant: normal; color: var(--ink); }
+  body.ph-app .sheet .sheet-x { position: absolute; right: 12px; bottom: 12px; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 50%;
+    display: grid; place-items: center; font-size: 20px; line-height: 1; color: var(--muted); background: color-mix(in srgb, var(--ink) 9%, transparent); }
+  body.ph-app .sheet .sheet-x::after { content: ""; position: absolute; inset: -6px; }
+  body.ph-app .sheet .grp { padding: 4px 16px 4px; }
+  body.ph-app .sheet .grp-sent { background: var(--card); border-radius: 16px; margin: 4px 16px 6px; padding: 14px 16px 2px; }
+  body.ph-app .sheet .sentence { font-size: 21px; line-height: 1.6; margin: 0 0 4px; }
+  body.ph-app .sheet .sh-hint { font: 13px/1.4 var(--ui); color: var(--muted); }
+  body.ph-app .sheet .row-sw .rl, body.ph-app .sheet details.row .rl, body.ph-app .sheet .row-flat > .rl { font: 16px/1.3 var(--ui); color: var(--ink); }
+  body.ph-app .sheet .row-sw small { font: 12.5px/1.35 var(--ui); }
+  body.ph-app .sheet details.row > summary { padding: 13px 16px; min-height: 48px; box-sizing: border-box; }
+  body.ph-app .sheet details.row .rv { font: 15px/1.3 var(--ui); color: var(--muted); margin-left: auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  body.ph-app .sheet details.row > summary::after { font-family: var(--ui); font-size: 22px; color: color-mix(in srgb, var(--muted) 70%, transparent); }
+  body.ph-app .sheet .grp > h3 { font: 600 12.5px/1.2 var(--ui); letter-spacing: .05em; text-transform: uppercase; font-variant: normal; color: var(--muted); margin: 18px 16px 7px; }
+  body.ph-app .sheet details.row { background: var(--card); border: 0; border-radius: 0; margin: 0; box-shadow: none; }
+  body.ph-app .sheet details.row + details.row { border-top: 1px solid var(--line); }
+  body.ph-app .sheet details.row:first-of-type { border-radius: 14px 14px 0 0; }
+  body.ph-app .sheet details.row:last-of-type { border-radius: 0 0 14px 14px; }
+  body.ph-app .sheet details.row:only-of-type { border-radius: 14px; }
+  body.ph-app .sheet details.row[open] { overflow: hidden; }
+  body.ph-app .sheet .side-foot, body.ph-app .sheet > p:last-child { font: 12px/1.45 var(--ui); color: var(--muted); padding: 0 32px; }
+}
+@media (max-width: 767px) {
+  /* inside a Settings row: the phone's type, filled fields in place of boxed serif ones */
+  body.ph-app .sheet details.row > .rb { padding: 2px 16px 14px; }
+  body.ph-app .sheet .rb .field > label { font: 600 12px/1.3 var(--ui); letter-spacing: .04em; text-transform: uppercase; font-variant: normal; color: var(--muted); }
+  body.ph-app .sheet .rb select { font: 16px/1.3 var(--ui); color: var(--ink); background-color: var(--soft); border: 0; border-radius: 10px; min-height: 44px; padding: 10px 12px; }
+  body.ph-app .sheet .rb select:disabled { opacity: .55; }
+  body.ph-app .sheet .rb .sh-hint, body.ph-app .sheet .rb label, body.ph-app .sheet .rb li, body.ph-app .sheet .rb .c60-note, body.ph-app .sheet .rb summary { font-family: var(--ui); }
+  body.ph-app .sheet .rb button:not(.cal-day):not(.cal-nav) { font-family: var(--ui); }
+  body.ph-app .sheet .rb .row-sw { padding: 12px 0; }
+}
+@media (max-width: 767px) {
+  body.ph-app .sheet .rb .ro > span:first-child, body.ph-app .sheet .rb .rl-sub, body.ph-app .sheet .rb > h4, body.ph-app .sheet .rb .sh-k {
+    font: 600 12px/1.3 var(--ui); letter-spacing: .04em; text-transform: uppercase; font-variant: normal; color: var(--muted); }
+  body.ph-app .sheet .rb .ro-chk > span, body.ph-app .sheet .rb .ro-ai { font: 14px/1.4 var(--ui); text-transform: none; letter-spacing: 0; color: var(--ink); }
+  body.ph-app .sheet .rb .seg button, body.ph-app .sheet .rb .sh-seg button { font: 600 14px/1.2 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; }
+}
+@media (max-width: 767px) {
+  /* Office: the day as a card with its rank over the title; the Hours as one row of pills you swipe, the Hour now in red; each Hour opens centred */
+  body.ph-office .day-t { display: flex; flex-direction: column-reverse; position: relative; overflow: hidden; margin: 0 0 4px; padding: 15px 18px 15px 23px; border-radius: 20px;
+    background: linear-gradient(150deg, color-mix(in srgb, var(--rubric) 10%, var(--card)) 0%, var(--card) 72%); border: 1px solid color-mix(in srgb, var(--rubric) 18%, var(--line));
+    box-shadow: 0 6px 20px rgba(60, 40, 20, .07); }
+  body.ph-office .day-t::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--rubric); }
+  body.ph-office .day-t .day-title { font-size: 26px; line-height: 1.14; }
+  body.ph-office .day-t .day-sub { display: block; margin: 0 0 6px; font: 600 11.5px/1.3 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--rubric); }
+  body.ph-office .day-t .day-sub:empty { display: none; }
+  body.ph-app.pg-office .hours { display: flex !important; flex-wrap: nowrap; gap: 8px; margin: 6px -18px 8px; padding: 10px 18px; overflow-x: auto; overscroll-behavior-x: contain;
+    scroll-snap-type: x proximity; scrollbar-width: none; scroll-padding: 0 18px; border-bottom: 1px solid var(--line); }
+  body.ph-app.pg-office .hours::-webkit-scrollbar { display: none; }
+  body.ph-app.pg-office .hours .sbtn { flex: 0 0 auto; scroll-snap-align: start; min-height: 40px; padding: 8px 17px; border-radius: 999px; background: var(--soft); color: var(--ink); box-shadow: none; }
+  html body.ph-app.pg-office .hours .sbtn.on { background: #9c1b26 !important; color: #fff !important; box-shadow: 0 4px 12px rgba(156, 27, 38, .28) !important; }
+  body.ph-office .o-head { text-align: center; margin: 22px 0 6px; }
+  body.ph-office .o-head h1 { font-size: 25px; letter-spacing: .12em; }
+  body.ph-office .o-head .o-sub { margin: 4px 0 0; font: 600 12px/1.3 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-style: normal; }
+  body.ph-office .o-head::after { content: ""; display: block; width: 44px; height: 2px; margin: 14px auto 0; border-radius: 2px; background: var(--rubric); opacity: .55; }
+}
+@media (max-width: 767px) { body.ph-app .sheet .grp-sent > p:not(.sentence) { font: 13px/1.45 var(--ui); color: var(--muted); } }
+@media (max-width: 767px) {
+  /* Booklets: the controls as the Mass's (soft buttons, the phone's type), the book chosen in red; the pages on a grey desk; the Print bar floats as a card */
+  html body.ph-app #bld.bv .bv-head { border-bottom: 0; padding: 4px 18px 12px; }
+  html body.ph-app #bld.bv .bv-step { border: 0; background: var(--soft); width: 40px; height: 40px; font-size: 18px; position: relative; }
+  html body.ph-app #bld.bv .bv-step::after { content: ""; position: absolute; inset: -2px; }
+  html body.ph-app #bld.bv .bv-dayw { border: 0; background: var(--soft); height: 40px; }
+  html body.ph-app #bld.bv .bv-daybtn { font: 600 15px/1.2 var(--ui); letter-spacing: 0; font-variant: normal; }
+  html body.ph-app #bld.bv .bv-dayline { margin: 14px 2px 0; font: italic 15px/1.3 var(--serif); }
+  html body.ph-app #bld.bv .bv-dayline b { font: 500 23px/1.15 var(--serif); font-style: normal; display: block; width: 100%; }
+  html body.ph-app #bld.bv .bv-sel { font: 15px/1.3 var(--ui); border: 0; background-color: var(--soft); border-radius: 12px; padding: 0 12px; margin-top: 12px; }
+  html body.ph-app #bld.bv .bv-row { margin-top: 12px; }
+  html body.ph-app #bld.bv .bv-books { gap: 8px; }
+  html body.ph-app #bld.bv .bv-books .bld-tab { border: 0; background: var(--soft); color: var(--ink); border-radius: 999px; padding: 0 17px; font: 500 14px/1 var(--ui); letter-spacing: 0; }
+  html body.ph-app #bld.bv .bv-books .bld-tab[aria-selected="true"] { background: #9c1b26 !important; color: #fff !important; border-color: transparent !important; box-shadow: 0 4px 12px rgba(156, 27, 38, .28); }
+  html body.ph-app #bld.bv .bv-opt { border: 0; background: var(--soft); border-radius: 50%; width: 44px; padding: 0; justify-content: center; }
+  html body.ph-app #bld.bv .bv-opt[aria-expanded="true"] { background: var(--ink); color: var(--paper); }
+  html body.ph-app #bld.bv .bv-main { background: var(--soft); padding: 12px 0 8px; }
+  html body.ph-app #bld.bv .bv-frame { background: transparent; }
+  html body.ph-app #bld.bv .bv-foot { margin: 0 12px 8px; padding: 10px 10px 10px 16px; border: 1px solid var(--line); border-radius: 20px; flex-direction: row-reverse;
+    background: color-mix(in srgb, var(--card) 88%, transparent); -webkit-backdrop-filter: saturate(1.6) blur(16px); backdrop-filter: saturate(1.6) blur(16px);
+    box-shadow: 0 10px 30px rgba(40, 25, 10, .16); }
+  html body.ph-app #bld.bv .bv-foot.bv-foot-nav::after { display: none; }
+  html body.ph-app #bld.bv .bv-go { min-width: 0; min-height: 46px; padding: 0 22px; font: 600 16px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; background: #9c1b26; }
+  html body.ph-app #bld.bv .bv-go:disabled { background: color-mix(in srgb, #9c1b26 45%, var(--muted)); }
+  html body.ph-app #bld.bv .bv-line { font: 13px/1.35 var(--ui); }
+  html body.ph-app #bld.bv .bv-status { font-weight: 600; font-size: 15px; }
+}
+@media (max-width: 767px) {
+  /* the booklet's options: an iPhone bottom sheet, with a handle, plain headings and segmented controls (a white pill on a grey track) */
+  html body.ph-app .bv-panel { background: var(--soft); border-radius: 22px 22px 0 0; padding: 0 16px 30px; }
+  html body.ph-app .bv-panel::before { content: ""; display: block; width: 38px; height: 5px; margin: 8px auto 0; border-radius: 3px; background: color-mix(in srgb, var(--ink) 22%, transparent); }
+  html body.ph-app .bv-phead { background: var(--soft); border-bottom: 0; padding: 8px 0 8px; }
+  html body.ph-app .bv-ptitle { font: 600 17px/1.2 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; margin: 0; }
+  html body.ph-app .bv-done { background: none; color: var(--rubric); font: 600 17px/1 var(--ui); letter-spacing: 0; padding: 0 4px; min-height: 44px; }
+  html body.ph-app .bv-panel .bld-sec { background: var(--card); border-radius: 14px; padding: 12px 12px 12px; margin: 0 0 10px; border: 0; }
+  html body.ph-app .bv-panel .bld-sec h2 { font: 600 12px/1.3 var(--ui); letter-spacing: .05em; text-transform: uppercase; font-variant: normal; color: var(--muted); margin: 0 2px 9px; }
+  html body.ph-app .bv-panel .bld-sec h2 small { font: 400 12.5px/1.3 var(--ui); text-transform: none; letter-spacing: 0; font-style: normal; display: block; margin: 3px 0 0; }
+  html body.ph-app .bv-panel .bld-seg { gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: var(--soft); }
+  html body.ph-app .bv-panel .bld-seg button { min-height: 38px; border: 0 !important; border-radius: 9px; font: 500 14px/1.15 var(--ui); letter-spacing: 0; font-variant: normal; text-transform: none; color: var(--ink); background: none; }
+  html body.ph-app .bv-panel .bld-seg button[aria-checked="true"] { background: var(--card) !important; color: var(--ink) !important; font-weight: 600; box-shadow: 0 1px 3px rgba(0, 0, 0, .14), 0 3px 8px rgba(0, 0, 0, .06); }
+  html[data-theme="dark"] body.ph-app .bv-panel .bld-seg button[aria-checked="true"] { background: color-mix(in srgb, var(--ink) 18%, var(--card)) !important; }
+  html body.ph-app .bv-panel .bld-ohr { font: 500 14px/1 var(--ui); letter-spacing: 0; font-variant: normal; border: 0; background: var(--soft); color: var(--ink); }
+  html body.ph-app .bv-panel .bld-ohr[aria-pressed="true"] { background: #9c1b26; color: #fff; }
+  html body.ph-app .bv-panel :is(label, p, li, select, input) { font-family: var(--ui); }
+}
+@media (max-width: 767px) {
+  /* the feedback card (js/ui.js), as an app's own prompt */
+  html body.ph-app .fb-card { border: 0; border-radius: 20px; background: color-mix(in srgb, var(--card) 92%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5);
+    box-shadow: 0 14px 40px rgba(40, 25, 10, .22); }
+  html body.ph-app .fb-card h2 { font: 600 17px/1.25 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; color: var(--ink); }
+  html body.ph-app .fb-card p { font: 14.5px/1.45 var(--ui); color: var(--muted); }
+  html body.ph-app .fb-card .fb-row a, html body.ph-app .fb-card .fb-row button { font: 600 15px/1 var(--ui); letter-spacing: 0; border-radius: 999px; min-height: 44px; border: 0; }
+  html body.ph-app .fb-card .fb-yes { background: #9c1b26; color: #fff; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+  html body.ph-app .fb-card .fb-no { background: var(--soft); color: var(--ink); }
+  html body.ph-app .fb-card .fb-x { border-radius: 50%; background: var(--soft); width: 30px; height: 30px; }
+}
+@media (max-width: 767px) {
+  /* the library's books as soft pills, the Chants title said once (the page's own title), search filled; each kind of chant a picture tile */
+  body.ph-app .lib-nav { gap: 8px; margin: 2px -18px 14px; padding: 4px 18px 10px; border-bottom: 0; -webkit-mask-image: none; mask-image: none; }
+  body.ph-app .lib-nav a { min-height: 38px; padding: 0 15px; border-radius: 999px; background: var(--soft); color: var(--ink); font-weight: 500; box-shadow: none; }
+  html body.ph-app .lib-nav a[aria-current="page"] { background: #9c1b26 !important; color: #fff !important; box-shadow: 0 4px 12px rgba(156, 27, 38, .25); }
+  body.ph-library main.lbx-is-home .lbx-head h1 { display: none; }
+  body.ph-library main.lbx-is-home .lbx-lede { margin: 0 0 12px; font: 14px/1.4 var(--ui); font-style: normal; color: var(--muted); }
+  body.ph-app main.lbx .lbx-q { border: 0; background: var(--soft); border-radius: 12px; font: 16px/1.3 var(--ui); min-height: 46px; }
+  body.ph-library main.lbx .lbx-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; border: 0; border-radius: 0; background: none; box-shadow: none; overflow: visible; margin: 14px 0 26px; }
+  body.ph-library main.lbx .lbx-card { position: relative; overflow: hidden; display: flex !important; flex-direction: column; justify-content: flex-end; align-items: flex-start; gap: 2px;
+    min-height: 132px; padding: 12px 14px; border: 0 !important; border-radius: 18px; color: #fff; text-align: left;
+    background: #3a2a22 var(--tile) center / cover no-repeat; box-shadow: 0 6px 18px rgba(40, 25, 10, .16); }
+  body.ph-library main.lbx .lbx-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 12, 8, .05) 0%, rgba(20, 12, 8, .35) 45%, rgba(20, 12, 8, .86) 100%); }
+  body.ph-library main.lbx .lbx-card::after { display: none; }
+  body.ph-library main.lbx .lbx-card > * { position: relative; }
+  body.ph-library main.lbx .lbx-card .lg { font: 500 21px/1.1 var(--serif); color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .45); }
+  body.ph-library main.lbx .lbx-card .lbx-cd { display: none; }
+  body.ph-library main.lbx .lbx-card .n { order: 2; font: 600 12px/1.2 var(--ui); letter-spacing: .02em; color: rgba(255, 255, 255, .82); }
+  body.ph-library main.lbx .lbx-card-all, body.ph-library main.lbx .lbx-card:nth-child(6):last-child { grid-column: 1 / -1; min-height: 150px; }
+  body.ph-library main.lbx .lbx-card > .lg { order: 0; } body.ph-library main.lbx .lbx-card > .lbx-cd { order: 1; }
+  body.ph-library main.lbx .lbx-card-all .lbx-cd { display: block; font: italic 14px/1.3 var(--serif); color: rgba(255, 255, 255, .85); white-space: normal; }
+  body.ph-library main.lbx .lbx-card:nth-child(1) { --tile: url(art/pd/thumb/aic45517.jpg); }
+  body.ph-library main.lbx .lbx-card:nth-child(2) { --tile: url(art/pd/thumb/aic14691.jpg); }   /* Mass propers: a bishop at Mass */
+  body.ph-library main.lbx .lbx-card:nth-child(3) { --tile: url(art/pd/thumb/aic71543.jpg); }   /* Ordinary: a leaf of a Gradual */
+  body.ph-library main.lbx .lbx-card:nth-child(4) { --tile: url(art/pd/thumb/aic45507.jpg); }   /* Hymns: a sung leaf to Saint Dominic */
+  body.ph-library main.lbx .lbx-card:nth-child(5) { --tile: url(art/pd/thumb/aic55565.jpg); }   /* Office: Saint Dominic at his book */
+  body.ph-library main.lbx .lbx-card:nth-child(6) { --tile: url(art/pd/thumb/aic16231.jpg); }   /* Priest & rites: a processional cross */
+  body.ph-app main.lbx .lbx-h2 { margin-top: 6px; }
+}
+@media (max-width: 767px) {
+  body.ph-library main.lbx .lbx-card > * { margin: 0 !important; flex: none !important; }
+  body.ph-library main.lbx .lbx-card > .lg { margin-top: auto !important; }
+  /* every switch of two to four choices (.seg): an iPhone segmented control */
+  html body.ph-app .seg { display: inline-flex; gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: var(--soft); box-shadow: none; }
+  html body.ph-app .seg button { min-height: 36px; padding: 0 14px; border: 0 !important; border-radius: 9px; background: none; color: var(--ink);
+    font: 500 14px/1.15 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; box-shadow: none; }
+  html body.ph-app .seg button:is(.on, [aria-checked="true"]) { background: var(--card) !important; color: var(--ink) !important; font-weight: 600 !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .14), 0 3px 8px rgba(0, 0, 0, .06) !important; }
+  html[data-theme="dark"] body.ph-app .seg button:is(.on, [aria-checked="true"]) { background: color-mix(in srgb, var(--ink) 18%, var(--card)) !important; }
+}
+@media (max-width: 767px) {
+  /* a chant list: an iPhone back link, filled filter pills, rows in one rounded group, the letter as a small heading */
+  body.ph-app main.lbx .lbx-back { font: 500 16px/1.2 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; color: var(--rubric); }
+  body.ph-app main.lbx .lbx-head h1 { font-size: 32px; line-height: 1.1; }
+  body.ph-app main.lbx .lbx-fb { border: 0; background: var(--soft); border-radius: 999px; min-height: 38px; padding: 0 14px; }
+  body.ph-app main.lbx .lbx-fb.on, body.ph-app main.lbx .lbx-fb[aria-pressed="true"] { background: color-mix(in srgb, var(--rubric) 14%, var(--soft)); }
+  body.ph-app main.lbx .lbx-fbl { font: 500 14px/1 var(--ui); letter-spacing: 0; font-variant: normal; text-transform: none; }
+  body.ph-app main.lbx .lbx-letter { font: 600 13px/1 var(--ui); letter-spacing: .06em; color: var(--rubric); margin: 18px 4px 8px; text-transform: uppercase; font-variant: normal; }
+  body.ph-app main.lbx .lbx-item { background: var(--card); padding: 11px 16px; border: 0; border-top: 1px solid var(--line); margin: 0; }
+  body.ph-app main.lbx .lbx-letter + .lbx-item { border-top: 0; border-radius: 14px 14px 0 0; }
+  body.ph-app main.lbx .lbx-item:has(+ .lbx-letter), body.ph-app main.lbx .lbx-item:last-child { border-radius: 0 0 14px 14px; }
+  body.ph-app main.lbx .lbx-letter + .lbx-item:has(+ .lbx-letter), body.ph-app main.lbx .lbx-letter + .lbx-item:last-child { border-radius: 14px; }
+  body.ph-app main.lbx .lbx-kind { font: 600 11px/1.3 var(--ui); letter-spacing: .05em; text-transform: uppercase; font-variant: normal; color: var(--rubric); }
+  body.ph-app main.lbx .lbx-where { font-size: 14px; }
+  body.ph-app main.lbx .lbx-mode { font: 600 12px/1 var(--ui); color: var(--muted); background: var(--soft); border-radius: 6px; padding: 4px 6px; align-self: center; }
+}
+@media (max-width: 767px) {
+  /* inside the chant library (a list, a chant) the books' row gives way to the back link, as an app's pushed page */
+  body.ph-library .inner:has(main.lbx:not(.lbx-is-home)) > .lib-nav { display: none; }
+  body.ph-library main.lbx:not(.lbx-is-home) { margin-top: 2px; }
+}
+@media (max-width: 767px) {
+  /* Holy Week: the day as a soft button, the set as a picture banner (the Man of Sorrows), the day's title as a card like the Mass */
+  body.ph-app .hw-dlab { border: 0; border-radius: 999px; padding: 9px 13px; background: var(--soft); color: var(--ink); gap: 7px; align-items: baseline;
+    font: 600 14.5px/1.2 var(--ui) !important; letter-spacing: -.01em !important; text-transform: none; font-variant: normal; }
+  body.ph-app .hw-dlab .hw-dn { font: inherit; letter-spacing: inherit; }
+  body.ph-app .hw-dlab .hw-dd { font: 500 13px/1.2 var(--ui) !important; color: var(--muted); letter-spacing: 0 !important; }
+  html body.ph-holyweek .hws-promo { position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 0;
+    min-height: 168px; padding: 16px 18px; margin: 4px 0 16px; border: 0; border-radius: 20px; overflow: hidden; color: #fff;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .05) 0%, rgba(18, 9, 4, .45) 45%, rgba(18, 9, 4, .88) 100%), url(art/pd/thumb/aic105719.jpg) center 22% / cover no-repeat, #3a2a22;
+    box-shadow: 0 8px 22px rgba(40, 25, 10, .18); }
+  html body.ph-holyweek .hws-promo > img { display: none; }
+  html body.ph-holyweek .hws-promo-t { display: flex; flex-direction: column; gap: 2px; }
+  html body.ph-holyweek .hws-promo-k { color: rgba(255, 255, 255, .82) !important; font: 600 11.5px/1.3 var(--ui) !important; letter-spacing: .08em !important; text-transform: uppercase; }
+  html body.ph-holyweek .hws-promo-t b { font: 500 24px/1.15 var(--serif); color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .35); }
+  html body.ph-holyweek .hws-promo-go { margin-top: 12px; padding: 9px 16px; border: 0; border-radius: 999px; background: #fff; color: #9c1b26;
+    font: 600 14px/1.1 var(--ui) !important; letter-spacing: 0 !important; text-transform: none; }
+  html body.ph-holyweek .mass-head { position: relative; overflow: hidden; margin: 0 0 12px; padding: 15px 18px 14px 23px; border-radius: 20px; text-align: left;
+    background: linear-gradient(150deg, color-mix(in srgb, var(--rubric) 11%, var(--card)) 0%, var(--card) 72%); border: 1px solid color-mix(in srgb, var(--rubric) 20%, var(--line));
+    box-shadow: 0 6px 20px rgba(60, 40, 20, .07); }
+  html body.ph-holyweek .mass-head::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--rubric); }
+  html body.ph-holyweek .mass-head h1 { font-size: 27px; line-height: 1.12; margin: 0; }
+  html body.ph-holyweek .mass-head .en { margin: 5px 0 0; }
+
+  /* the Holy Week set: no second title under the page's own, and each book as a card with its picture across the top */
+  html body.ph-holyweek-set .hws-intro { margin: 0 0 14px; }
+  html body.ph-holyweek-set .hws-intro h1 { display: none; }
+  html body.ph-holyweek-set .hws-kicker { font: 600 11.5px/1.3 var(--ui); letter-spacing: .08em; text-transform: uppercase; margin: 2px 0 6px; }
+  html body.ph-holyweek-set .hws-intro .bld-lead { font-size: 16.5px; line-height: 1.5; margin: 0; }
+  html body.ph-holyweek-set .hws-cards { gap: 16px; }
+  html body.ph-holyweek-set .hws-card { flex-direction: column; border: 0; border-radius: 20px; background: var(--card); box-shadow: 0 6px 20px rgba(60, 40, 20, .09); }
+  html body.ph-holyweek-set .hws-card-art { width: auto; height: 150px; padding: 0; border: 0; background: #2b211b; overflow: hidden; }
+  html body.ph-holyweek-set .hws-card-art img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; box-shadow: none; }
+  html body.ph-holyweek-set .hws-card-t { padding: 14px 18px 16px; gap: 4px; }
+  html body.ph-holyweek-set .hws-card-t .hws-k { font: 600 11.5px/1.3 var(--ui); letter-spacing: .08em; text-transform: uppercase; }
+  html body.ph-holyweek-set .hws-card-t b { font-size: 22px; font-weight: 500; }
+  html body.ph-holyweek-set .hws-card-t span { font-size: 15.5px; }
+  html body.ph-holyweek-set .hws-card-t i { font: 13px/1.4 var(--ui); font-style: normal; color: var(--muted); margin-top: 2px; }
+  html body.ph-holyweek-set .hws-fine { font: 13px/1.5 var(--ui); font-style: normal; color: var(--muted); margin: 16px 4px 0; }
+  html body.ph-app .report-btn { border: 0; border-radius: 999px; background: var(--soft); color: var(--muted); font: 500 13.5px/1 var(--ui); padding: 12px 16px; }
+}
+@media (max-width: 767px) {
+  /* ==== Today, redesigned (Joe, 16 Dec 2026: "I'm asking you to redesign"): the picture of the day fills the top of the screen,
+     edge to edge, under a clear bar; a sheet rises over it with the Hour to pray now, then the whole day as one timeline, the week,
+     and the books. The Now and Next cards, the four tiles and the row of Hours give way to it (larger screens keep them). */
+  html body.ph-app.pg-today .td-next, html body.ph-app.pg-today .td-tiles, html body.ph-app.pg-today .ph-hours { display: none !important; }
+  html body.ph-app.pg-today .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 20; }
+  html body.ph-app.pg-today .top .ph-ttl { visibility: hidden; }
+  html body.ph-app.pg-today .top .srch-btn, html body.ph-app.pg-today .top .us-btn { background: rgba(20, 10, 4, .32) !important; color: #fff !important;
+    -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  html body.ph-app.pg-today .content { padding-top: 0 !important; }
+  html body.ph-app.pg-today .content > .inner.td { padding-top: 0 !important; gap: 0 !important; }
+  html body.ph-app.pg-today .td-day { margin: 0 -18px !important; width: auto !important; min-height: min(66vh, 560px); border-radius: 0 !important; box-shadow: none !important;
+    padding: calc(86px + env(safe-area-inset-top, 0px)) 24px 58px !important;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .42) 0%, rgba(18, 9, 4, 0) 22%, rgba(18, 9, 4, .1) 45%, rgba(18, 9, 4, .78) 82%, rgba(18, 9, 4, .92) 100%),
+      var(--art, none) center 25% / cover no-repeat, #3a2a20 !important; }
+  html body.ph-app.pg-today .td-day::before { display: none; }
+  html body.ph-app.pg-today .td-date { display: block; margin: 0 0 10px; color: rgba(255, 255, 255, .85); font: 600 12.5px/1.2 var(--ui); letter-spacing: .09em; text-transform: uppercase; }
+  html body.ph-app.pg-today .td-date .td-yr { display: none; }
+  html body.ph-app.pg-today .td-title { font-size: 38px; line-height: 1.04; letter-spacing: -.005em; }
+  html body.ph-app.pg-today #tdEn { display: block; margin-top: 8px; font-size: 18px; }
+  html body.ph-app.pg-today .td-rank { margin-top: 16px; }
+  /* the sheet */
+  .ph-day, .ph-week { display: none; }
+  html body.ph-app.pg-today .ph-day { display: block; position: relative; z-index: 2; margin: -32px -18px 0; padding: 26px 18px 4px; border-radius: 28px 28px 0 0;
+    background: var(--paper); box-shadow: 0 -10px 30px rgba(20, 10, 4, .18); }
+  html body.ph-app.pg-today .ph-day::before { content: ""; position: absolute; top: 9px; left: 50%; width: 38px; height: 5px; margin-left: -19px; border-radius: 3px; background: var(--line); }
+  .ph-now { position: relative; padding: 4px 2px 0; }
+  .ph-now-k { display: flex; align-items: center; gap: 8px; margin: 0; font: 600 12px/1.2 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--rubric); }
+  .ph-live { width: 8px; height: 8px; border-radius: 50%; background: var(--rubric); box-shadow: 0 0 0 0 color-mix(in srgb, var(--rubric) 50%, transparent); animation: phLive 2.2s ease-out infinite; }
+  @keyframes phLive { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--rubric) 45%, transparent); } 70%, 100% { box-shadow: 0 0 0 9px transparent; } }
+  .ph-now-t { margin: 6px 0 0; font: 500 44px/1.02 var(--serif); letter-spacing: -.01em; color: var(--ink); }
+  .ph-now-la { margin: 4px 0 0; font: italic 17px/1.3 var(--serif); color: var(--muted); }
+  html body.ph-app .ph-pray { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 18px 0 0; min-height: 54px; border-radius: 16px;
+    background: #9c1b26; color: #fff; text-decoration: none; font: 600 17px/1 var(--ui); letter-spacing: -.01em; box-shadow: 0 8px 20px rgba(156, 27, 38, .28); }
+  html body.ph-app .ph-pray::after { content: "›"; font-size: 24px; line-height: 1; margin-top: -2px; opacity: .8; }
+  .ph-pray:active { transform: scale(.98); }
+  html body.ph-app .ph-cont { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 4px 10px; margin: 12px 0 0; padding: 12px 14px; border-radius: 14px;
+    background: var(--soft); color: var(--ink); text-decoration: none; font-family: var(--ui); }
+  .ph-cont-k { font: 600 11.5px/1.2 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  .ph-cont-t { font: 500 15px/1.25 var(--ui); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ph-cont-bar { grid-column: 1 / -1; height: 3px; border-radius: 2px; background: var(--line); position: relative; overflow: hidden; }
+  .ph-cont-bar::after { content: ""; position: absolute; inset: 0 auto 0 0; width: var(--pct, 0%); background: var(--rubric); }
+  /* the day: a timeline */
+  .ph-dhead { display: flex; align-items: baseline; justify-content: space-between; margin: 26px 2px 6px; }
+  html body.ph-app .ph-dhead .ph-h { margin: 0; }
+  html body.ph-app a.ph-ordo { font: 500 15px/1 var(--ui); color: var(--rubric); text-decoration: none; padding: 10px 0 10px 12px; }
+  .ph-tl { list-style: none; margin: 0; padding: 0; }
+  .ph-ti { position: relative; display: grid; grid-template-columns: 26px 1fr; }
+  .ph-ti::before { content: ""; position: absolute; left: 12px; top: 0; bottom: 0; width: 2px; background: var(--line); }
+  .ph-ti:first-child::before { top: 50%; } .ph-ti:last-child::before { bottom: 50%; }
+  .ph-ti.past::before, .ph-ti.now::before { background: color-mix(in srgb, var(--rubric) 45%, var(--line)); }
+  .ph-ti.now::before { background: linear-gradient(180deg, color-mix(in srgb, var(--rubric) 45%, var(--line)) 50%, var(--line) 50%); }
+  .ph-node { position: relative; z-index: 1; align-self: center; justify-self: center; width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--line); }
+  .ph-ti.past .ph-node { background: color-mix(in srgb, var(--rubric) 45%, var(--line)); border-color: transparent; }
+  .ph-ti.now .ph-node { width: 14px; height: 14px; background: var(--rubric); border-color: var(--paper); box-shadow: 0 0 0 3px color-mix(in srgb, var(--rubric) 30%, transparent); }
+  .ph-ti.mass .ph-node { border-radius: 3px; transform: rotate(45deg); border-color: #b8933a; }
+  .ph-ti.mass.past .ph-node { background: #b8933a; }
+  html body.ph-app .ph-tn { display: grid; grid-template-columns: 76px 1fr auto; align-items: center; gap: 10px; min-height: 56px; padding: 8px 12px 8px 8px; margin: 2px 0;
+    border-radius: 14px; color: var(--ink); text-decoration: none; }
+  .ph-tw { font: 500 13px/1.2 var(--ui); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .ph-tnm { display: flex; flex-direction: column; font: 500 19px/1.15 var(--serif); min-width: 0; }
+  .ph-tnm small { margin-top: 2px; font: italic 13.5px/1.25 var(--serif); color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .ph-ti.past .ph-tn { opacity: .55; }
+  html body.ph-app .ph-ti.now .ph-tn { background: color-mix(in srgb, var(--rubric) 9%, var(--card)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--rubric) 22%, transparent); }
+  .ph-ti.now .ph-tw { color: var(--rubric); font-weight: 600; }
+  .ph-ti.now .ph-tnm { color: var(--rubric); }
+  .ph-ti.mass .ph-tw { font-weight: 600; color: #a07c2a; letter-spacing: .04em; text-transform: uppercase; font-size: 12px; }
+  .ph-ti.mass .ph-tnm { font-size: 18px; }
+  .ph-dot { width: 12px; height: 12px; border-radius: 50%; flex: none; }
+  .ph-dot.white { box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .25); }
+  .ph-tn:active { background: var(--soft); }
+  /* the week */
+  html body.ph-app.pg-today .ph-week { display: block; margin: 18px 0 0; }
+  html body.ph-app .ph-week .ph-h { margin: 6px 2px 12px; }
+  .ph-wrow { display: flex; gap: 10px; overflow-x: auto; margin: 0 -18px; padding: 2px 18px 14px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .ph-wrow::-webkit-scrollbar { display: none; }
+  html body.ph-app .ph-wd { flex: 0 0 112px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 3px; padding: 12px 12px 14px; border-radius: 18px;
+    background: var(--card); box-shadow: 0 4px 14px rgba(60, 40, 20, .08); color: var(--ink); text-decoration: none; }
+  .ph-wdn { font: 600 11.5px/1.2 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  .ph-wdd { font: 600 28px/1.05 var(--ui); letter-spacing: -.02em; }
+  .ph-wd .ph-dot { margin: 4px 0 2px; width: 10px; height: 10px; }
+  .ph-wdt { font: 14px/1.25 var(--serif); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  html body.ph-app .ph-wd.on { background: #9c1b26; color: #fff; }
+  .ph-wd.on .ph-wdn { color: rgba(255, 255, 255, .8); }
+  .ph-wd.on .ph-dot { box-shadow: 0 0 0 2px rgba(255, 255, 255, .9); }
+  html body.ph-app.pg-today .ph-books { margin-top: 10px; }
+  @media (prefers-reduced-motion: reduce) { .ph-live { animation: none; } }
+}
+@media (max-width: 767px) {
+  /* ==== the reader: the Mass and Holy Week read like a book (Joe, 16 Dec 2026: "I'm asking you to redesign") ==== */
+  /* the row of parts gives way to the floating contents button; while reading down, the tab bar slides away with the top bar */
+  html body.ph-app #jump { display: none !important; }
+  body.ph-app .top .nav { transition: transform .3s cubic-bezier(.2, .8, .2, 1); }
+  html.hdr-off body.ph-index .top .nav, html.hdr-off body.ph-holyweek .top .nav, html.hdr-off body.ph-office .top .nav { transform: translateY(105%); }
+  .ph-cap { display: none; }
+  body.ph-app .ph-cap { position: fixed; z-index: 44; left: 50%; bottom: calc(64px + env(safe-area-inset-bottom) + 12px); transform: translateX(-50%);
+    display: flex; align-items: center; gap: 2px; padding: 4px; max-width: calc(100vw - 40px); border-radius: 999px; overflow: hidden;
+    background: color-mix(in srgb, var(--card) 82%, transparent); -webkit-backdrop-filter: blur(20px) saturate(1.6); backdrop-filter: blur(20px) saturate(1.6);
+    box-shadow: 0 10px 30px rgba(30, 15, 5, .2), 0 0 0 .5px rgba(0, 0, 0, .08); transition: bottom .3s cubic-bezier(.2, .8, .2, 1), opacity .2s, transform .3s cubic-bezier(.2, .8, .2, 1);
+    opacity: 0; pointer-events: none; transform: translate(-50%, 12px); }
+  body.ph-app .ph-cap.up { opacity: 1; pointer-events: auto; transform: translateX(-50%); }
+  body.ph-app .ph-cap.none { display: none; }
+  html.hdr-off body.ph-app .ph-cap { bottom: calc(env(safe-area-inset-bottom) + 14px); }
+  body.practice .ph-cap { display: none !important; }
+  .ph-cap-b, .ph-cap-g { border: 0; background: none; color: var(--ink); font: 600 15px/1 var(--ui); cursor: pointer; min-height: 44px; }
+  .ph-cap-b { display: flex; align-items: center; gap: 10px; padding: 0 14px 0 12px; min-width: 0; border-radius: 999px; }
+  .ph-cap-n { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 52vw; letter-spacing: -.01em; }
+  .ph-cap-i { width: 18px; height: 14px; flex: none; background: linear-gradient(var(--rubric), var(--rubric)) 0 0 / 100% 2px no-repeat,
+    linear-gradient(var(--rubric), var(--rubric)) 0 6px / 70% 2px no-repeat, linear-gradient(var(--rubric), var(--rubric)) 0 12px / 85% 2px no-repeat; }
+  .ph-cap-c { font-size: 13px; color: var(--muted); transform: translateY(2px); }
+  .ph-cap-g { width: 44px; display: grid; place-items: center; border-radius: 50%; color: var(--muted); border-left: 1px solid var(--line); border-radius: 0 999px 999px 0; }
+  .ph-cap-p { position: absolute; left: 16px; right: 16px; bottom: 3px; height: 2px; border-radius: 1px; background: linear-gradient(var(--rubric), var(--rubric)) 0 0 / calc(var(--p, 0) * 100%) 100% no-repeat; opacity: .7; }
+  .ph-cap-b:active, .ph-cap-g:active { background: var(--soft); }
+  /* the contents sheet */
+  .ph-toc-scrim { position: fixed; inset: 0; z-index: 90; background: rgba(10, 5, 2, .38); opacity: 0; transition: opacity .25s; }
+  .ph-toc-scrim.open { opacity: 1; }
+  .ph-toc { position: fixed; z-index: 91; left: 0; right: 0; bottom: 0; max-height: 78vh; overflow-y: auto; overscroll-behavior: contain;
+    padding: 0 16px calc(18px + env(safe-area-inset-bottom)); border-radius: 22px 22px 0 0; background: var(--soft);
+    transform: translateY(100%); transition: transform .3s cubic-bezier(.2, .8, .2, 1); box-shadow: 0 -10px 40px rgba(0, 0, 0, .25); }
+  .ph-toc.open { transform: none; }
+  .ph-toc::before { content: ""; display: block; width: 38px; height: 5px; margin: 8px auto 0; border-radius: 3px; background: color-mix(in srgb, var(--ink) 18%, transparent); }
+  .ph-toc-h { position: sticky; top: 0; display: flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 44px; background: var(--soft);
+    font: 600 16px/1.2 var(--ui); color: var(--ink); text-align: center; }
+  .ph-toc-x { position: absolute; right: 0; top: 9px; width: 32px; height: 32px; border: 0; border-radius: 50%; background: color-mix(in srgb, var(--ink) 9%, transparent);
+    color: var(--muted); font-size: 20px; line-height: 1; }
+  .ph-toc-l { list-style: none; margin: 4px 0 0; padding: 0; border-radius: 14px; overflow: hidden; background: var(--card); }
+  .ph-toc-l li + li { border-top: .5px solid var(--line); }
+  .ph-toc-a { display: flex; align-items: center; gap: 14px; width: 100%; min-height: 52px; padding: 0 16px; border: 0; background: none; text-align: left;
+    font: 19px/1.2 var(--serif); color: var(--ink); cursor: pointer; }
+  .ph-toc-no { width: 22px; flex: none; font: 500 13px/1 var(--ui); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .ph-toc-a.on { color: var(--rubric); background: color-mix(in srgb, var(--rubric) 7%, transparent); }
+  .ph-toc-a.on .ph-toc-no { color: var(--rubric); }
+  .ph-toc-a:active { background: var(--soft); }
+
+  /* the Mass opens on a picture of the season, edge to edge, the day's buttons over it and the feast under them */
+  html body.ph-index .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 20; }
+  html body.ph-index .top .ph-ttl { visibility: hidden; }
+  html body.ph-index .top .srch-btn, html body.ph-index .top .us-btn { background: rgba(20, 10, 4, .32) !important; color: #fff !important;
+    -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  html body.ph-index .content { position: relative; padding-top: 0 !important; }
+  html body.ph-index .content > .inner { padding-top: 0 !important; }
+  html body.ph-index .daybar { position: absolute; z-index: 6; left: 14px; right: 14px; top: calc(env(safe-area-inset-top, 0px) + 72px); margin: 0; }
+  html body.ph-index .daybar .day-step, html body.ph-index .daybar .day-d, html body.ph-index .daybar .tm-chip { background: rgba(20, 10, 4, .32) !important; color: #fff !important;
+    -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  html body.ph-index .daybar .tm-chip * { color: #fff !important; }
+  html body.ph-index #mhead { margin: 0 -18px 18px !important; padding: calc(env(safe-area-inset-top, 0px) + 150px) 24px 26px !important; min-height: 430px; box-sizing: border-box;
+    display: flex; flex-direction: column; justify-content: flex-end; border: 0 !important; border-radius: 0 0 28px 28px !important; color: #fff;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .45) 0%, rgba(18, 9, 4, 0) 26%, rgba(18, 9, 4, .12) 46%, rgba(18, 9, 4, .8) 80%, rgba(18, 9, 4, .94) 100%),
+      var(--art, none) center 25% / cover no-repeat, #3a2a20 !important; box-shadow: 0 14px 30px rgba(30, 15, 5, .18) !important; }
+  html body.ph-index #mhead::before { left: 24px !important; top: auto !important; bottom: auto; width: 34px !important; height: 4px !important; border-radius: 2px; display: none; }
+  html body.ph-index #mhead .ph-kick { color: rgba(255, 255, 255, .86) !important; display: flex; align-items: center; gap: 8px; }
+  html body.ph-index #mhead .ph-kick::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--lit); box-shadow: 0 0 0 2px rgba(255, 255, 255, .85); }
+  html body.ph-index #mhead .mass-head h1 { color: #fff; font-size: 36px; line-height: 1.05; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  html body.ph-index #mhead .mass-head .en, html body.shell.en-tap.ph-index #mhead .en { color: rgba(255, 255, 255, .88) !important; font-size: 18px; }
+  html body.shell.ph-index #mhead .rubric-line { color: rgba(255, 255, 255, .78) !important; border-top-color: rgba(255, 255, 255, .22) !important; }
+  html body.shell.ph-index #mhead .rubric-line a, html body.shell.ph-index #mhead a { color: #fff; }
+}
+@media (max-width: 767px) { .ph-toc-a:focus:not(:focus-visible) { outline: none; } }
+@media (max-width: 767px) {
+  /* ==== the Office, redesigned: each Hour on its own sky ==== */
+  .ph-ohero { display: none; }
+  html body.ph-office .day-t, html body.ph-office #hours, html body.ph-office .o-head { display: none !important; }
+  html body.ph-office .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 20; }
+  html body.ph-office .top .ph-ttl { visibility: hidden; }
+  html body.ph-office .top .srch-btn, html body.ph-office .top .us-btn, html body.ph-office .daybar .day-step, html body.ph-office .daybar .day-d, html body.ph-office .daybar .tm-chip {
+    background: rgba(16, 10, 30, .26) !important; color: #fff !important; -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  html body.ph-office .daybar .tm-chip * { color: #fff !important; }
+  html body.ph-office .content { position: relative; padding-top: 0 !important; }
+  html body.ph-office .content > .inner { padding-top: 0 !important; }
+  html body.ph-office .daybar { position: absolute; z-index: 6; left: 14px; right: 14px; top: calc(env(safe-area-inset-top, 0px) + 72px); margin: 0; }
+  html body.ph-office .ph-ohero { --a: #0d1330; --b: #27305c; --c: #3a3f6e; --sun: rgba(255, 255, 255, .0); --sx: 78%; --sy: 30%;
+    position: relative; display: flex; flex-direction: column; justify-content: flex-end; box-sizing: border-box; min-height: 470px; margin: 0 -18px 22px;
+    padding: calc(env(safe-area-inset-top, 0px) + 140px) 22px 22px; overflow: hidden; color: #fff; border-radius: 0 0 28px 28px;
+    background: radial-gradient(circle at var(--sx) var(--sy), var(--sun) 0, var(--sun) 34px, transparent 36px),
+      radial-gradient(circle at var(--sx) var(--sy), color-mix(in srgb, var(--sun) 60%, transparent) 0, transparent 160px),
+      linear-gradient(180deg, var(--a) 0%, var(--b) 55%, var(--c) 100%);
+    box-shadow: 0 14px 30px rgba(10, 10, 30, .22); transition: background .6s; }
+  .ph-osky { position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .6s;
+    background-image: radial-gradient(1.2px 1.2px at 12% 18%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 28% 34%, #fff 50%, transparent 51%),
+      radial-gradient(1.4px 1.4px at 44% 12%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 61% 26%, #fff 50%, transparent 51%),
+      radial-gradient(1.2px 1.2px at 85% 44%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 9% 46%, #fff 50%, transparent 51%),
+      radial-gradient(1px 1px at 36% 52%, #fff 50%, transparent 51%), radial-gradient(1.3px 1.3px at 70% 8%, #fff 50%, transparent 51%),
+      radial-gradient(1px 1px at 92% 16%, #fff 50%, transparent 51%), radial-gradient(1px 1px at 53% 40%, #fff 50%, transparent 51%); }
+  .ph-ohero[data-h="Matutinum"] .ph-osky, .ph-ohero[data-h="Completorium"] .ph-osky { opacity: .85; }
+  .ph-ohero > * { position: relative; }
+  html body.ph-office .ph-ohero[data-h="Matutinum"]   { --a: #070b1f; --b: #151c3d; --c: #262c55; --sun: #f3ead2; --sx: 80%; --sy: 30%; }
+  html body.ph-office .ph-ohero[data-h="Laudes"]      { --a: #263763; --b: #b9607a; --c: #f0a868; --sun: #ffe2a8; --sx: 76%; --sy: 62%; }
+  html body.ph-office .ph-ohero[data-h="Prima"]       { --a: #4d78ad; --b: #b99ab0; --c: #f1c58f; --sun: #fff0c6; --sx: 74%; --sy: 48%; }
+  html body.ph-office .ph-ohero[data-h="Tertia"]      { --a: #3d73b6; --b: #79a7d6; --c: #c7a77a; --sun: #fff6d8; --sx: 72%; --sy: 34%; }
+  html body.ph-office .ph-ohero[data-h="Sexta"]       { --a: #2f69b1; --b: #6aa1d8; --c: #b9946a; --sun: #fffbe8; --sx: 74%; --sy: 36%; }
+  html body.ph-office .ph-ohero[data-h="Nona"]        { --a: #3b6aa4; --b: #8aa8c9; --c: #c99a63; --sun: #fff1c9; --sx: 32%; --sy: 34%; }
+  html body.ph-office .ph-ohero[data-h="Vespera"]     { --a: #2e2350; --b: #a3445a; --c: #e98a4f; --sun: #ffcf8a; --sx: 84%; --sy: 50%; }
+  html body.ph-office .ph-ohero[data-h="Completorium"]{ --a: #090c1e; --b: #1c1a3c; --c: #3a2c55; --sun: #efe6cc; --sx: 22%; --sy: 30%; }
+  html body.ph-office .ph-ohero[data-h="Matutinum"], html body.ph-office .ph-ohero[data-h="Completorium"] { --sun: #efe6cc; }
+  .ph-ohero .ph-ok, .ph-ohero .ph-ola, .ph-ohero .ph-oday { text-shadow: 0 1px 8px rgba(0, 0, 0, .3); }
+  .ph-ok { margin: 0 0 6px; font: 600 12.5px/1.2 var(--ui); letter-spacing: .09em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
+  html body.ph-office .ph-on { margin: 0; font: 500 52px/1 var(--serif); letter-spacing: -.01em; color: #fff; text-shadow: 0 2px 16px rgba(0, 0, 0, .25); }
+  .ph-ola { margin: 6px 0 0; font: italic 19px/1.25 var(--serif); color: rgba(255, 255, 255, .85); }
+  .ph-oday { display: flex; flex-direction: column; gap: 2px; margin: 16px 0 0; padding: 12px 0 0; border-top: 1px solid rgba(255, 255, 255, .22); }
+  .ph-odt { font: 500 18px/1.25 var(--serif); }
+  .ph-odr { font: 500 12.5px/1.3 var(--ui); letter-spacing: .04em; color: rgba(255, 255, 255, .75); }
+  .ph-ochips { display: flex; gap: 6px; overflow-x: auto; margin: 16px -22px 0; padding: 2px 22px 2px; scrollbar-width: none; }
+  .ph-ochips::-webkit-scrollbar { display: none; }
+  .ph-oc { flex: none; min-height: 38px; padding: 0 14px; border: 0; border-radius: 999px; background: rgba(16, 10, 30, .26); color: #fff;
+    font: 600 14px/1 var(--ui); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); cursor: pointer; }
+  .ph-oc.on { background: #fff; color: #1a1430; }
+  .ph-toc-hrs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 4px 0 0; }
+  .ph-toc-hr { min-height: 44px; border: 0; border-radius: 12px; background: var(--card); color: var(--ink); font: 600 14px/1 var(--ui); cursor: pointer; }
+  .ph-toc-hr.on { background: #9c1b26; color: #fff; }
+  .ph-toc-sub { margin: 18px 4px 8px; font: 600 12px/1.2 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+}
+@media (max-width: 767px) {
+  /* ==== Holy Week as a reader: the day's picture as its cover, the day's buttons over it, the set's banner under it ==== */
+  html body.ph-holyweek .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 20; }
+  html body.ph-holyweek .top .ph-ttl { visibility: hidden; }
+  html body.ph-holyweek .top .srch-btn, html body.ph-holyweek .top .us-btn, html body.ph-holyweek .hw-daybar .day-step, html body.ph-holyweek .hw-dlab, html body.ph-holyweek .hw-daybar .tm-chip {
+    background: rgba(20, 10, 4, .32) !important; color: #fff !important; -webkit-backdrop-filter: blur(14px) saturate(1.4); backdrop-filter: blur(14px) saturate(1.4); }
+  html body.ph-holyweek .hw-dlab .hw-dd, html body.ph-holyweek .hw-daybar .tm-chip * { color: rgba(255, 255, 255, .85) !important; }
+  html body.ph-holyweek .content { position: relative; padding-top: 0 !important; }
+  html body.ph-holyweek .content > .inner { padding-top: 0 !important; }
+  html body.ph-holyweek .hw-daybar { position: absolute; z-index: 6; left: 14px; right: 14px; top: calc(env(safe-area-inset-top, 0px) + 72px); margin: 0; }
+  html body.ph-holyweek .mass-head { margin: 0 -18px 18px !important; padding: calc(env(safe-area-inset-top, 0px) + 150px) 24px 26px !important; min-height: 430px; box-sizing: border-box;
+    display: flex; flex-direction: column; justify-content: flex-end; border: 0 !important; border-radius: 0 0 28px 28px !important; color: #fff;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .45) 0%, rgba(18, 9, 4, 0) 26%, rgba(18, 9, 4, .12) 46%, rgba(18, 9, 4, .8) 80%, rgba(18, 9, 4, .94) 100%),
+      var(--art, none) center 25% / cover no-repeat, #3a2a20 !important; box-shadow: 0 14px 30px rgba(30, 15, 5, .18) !important; }
+  html body.ph-holyweek .mass-head::before { display: none; }
+  html body.ph-holyweek .mass-head::after { content: "Hebdomada Sancta"; order: -1; margin: 0 0 8px; font: 600 12px/1.2 var(--ui); letter-spacing: .09em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
+  html body.ph-holyweek .mass-head h1 { color: #fff; font-size: 36px; line-height: 1.05; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  html body.ph-holyweek .mass-head .en { color: rgba(255, 255, 255, .88) !important; font-size: 18px; }
+  html body.ph-holyweek .hws-promo { min-height: 0 !important; flex-direction: row !important; align-items: center !important; justify-content: space-between !important; gap: 12px !important;
+    padding: 14px 16px !important; margin: 0 0 18px !important; background: var(--card) !important; color: var(--ink) !important; box-shadow: 0 6px 18px rgba(60, 40, 20, .08) !important; }
+  html body.ph-holyweek .hws-promo-k { color: var(--rubric) !important; text-shadow: none; }
+  html body.ph-holyweek .hws-promo-t b { color: var(--ink) !important; text-shadow: none !important; font-size: 19px !important; }
+  html body.ph-holyweek .hws-promo-go { margin: 0 !important; flex: none; background: #9c1b26 !important; color: #fff !important; }
+}
+
+/* ==== Booklets on a phone (js/shell.js): a calendar leaf, the Mass as a row, the books as cards ==== */
+.ph-bkg, .ph-bkh, .ph-leaf { display: none; }
+.ph-bkday { display: contents; }
+@media screen and (max-width: 767px) {
+  html body.ph-booklet #bld.bv .bv-head { padding: 2px 18px 18px; }
+  html body.ph-booklet #bld.bv .bv-day { gap: 8px; }
+  html body.ph-booklet .ph-bkday { display: flex; align-items: center; gap: 16px; margin: 16px 0 0; padding: 14px; border-radius: 20px; background: var(--card);
+    box-shadow: 0 8px 22px rgba(60, 40, 20, .08); }
+  html body.ph-booklet .ph-leaf { --lc: #9c1b26; flex: none; width: 70px; border-radius: 14px; overflow: hidden; background: var(--paper); text-align: center;
+    box-shadow: inset 0 0 0 1px var(--line); display: flex; flex-direction: column; }
+  html body.ph-booklet .ph-leaf-m { background: var(--lc); color: #fff; font: 700 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; padding: 6px 0 5px; }
+  html body.ph-booklet .ph-leaf-n { font: 500 34px/1 var(--serif); color: var(--ink); padding: 6px 0 0; }
+  html body.ph-booklet .ph-leaf-w { font: 600 11px/1 var(--ui); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; padding: 3px 0 8px; }
+  html body.ph-booklet #bld.bv .ph-bkday .bv-dayline { margin: 0; min-width: 0; }
+  html body.ph-booklet #bld.bv .ph-bkday .bv-dayline b { font-size: 20px; line-height: 1.15; }
+  html body.ph-booklet #bld.bv .ph-bkday .bv-dayline > span:last-child { font-size: 14.5px; }
+  html body.ph-booklet .ph-bkmass { display: flex; align-items: center; gap: 10px; margin: 12px 0 0; padding: 0 0 0 16px; border-radius: 16px; background: var(--card);
+    box-shadow: 0 8px 22px rgba(60, 40, 20, .06); }
+  html body.ph-booklet .ph-bkmass-k { flex: none; font: 600 13px/1 var(--ui); color: var(--muted); }
+  html body.ph-booklet #bld.bv .ph-bkmass .bv-sel { flex: 1; min-width: 0; margin: 0; background-color: transparent; font: 500 15px/1.3 var(--ui); text-align: right; text-align-last: right;
+    min-height: 52px; padding: 0 30px 0 6px; color: var(--ink); text-overflow: ellipsis; }
+  html body.ph-booklet .ph-bkh { display: block; margin: 22px 2px 10px; font: 700 13px/1 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-booklet .ph-bkg { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  html body.ph-booklet .ph-bkc { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-height: 112px; padding: 14px; border: 0; border-radius: 18px; text-align: left;
+    background: var(--card); color: var(--ink); box-shadow: 0 6px 18px rgba(60, 40, 20, .07); cursor: pointer; font: inherit; transition: transform .15s; }
+  html body.ph-booklet .ph-bkc:active { transform: scale(.97); }
+  html body.ph-booklet .ph-bkc-i { display: grid; place-items: center; width: 38px; height: 38px; margin-bottom: 8px; border-radius: 12px; background: var(--soft); color: var(--rubric); }
+  html body.ph-booklet .ph-bkc-n { font: 600 15px/1.2 var(--ui); }
+  html body.ph-booklet .ph-bkc-s { font: 13px/1.3 var(--ui); color: var(--muted); }
+  html body.ph-booklet .ph-bkc.on { background: #9c1b26; color: #fff; box-shadow: 0 10px 24px rgba(156, 27, 38, .3); }
+  html body.ph-booklet .ph-bkc.on .ph-bkc-i { background: rgba(255, 255, 255, .18); color: #fff; }
+  html body.ph-booklet .ph-bkc.on .ph-bkc-s { color: rgba(255, 255, 255, .82); }
+  html body.ph-booklet .ph-bkc:disabled { opacity: .4; }
+  html body.ph-booklet #bld.bv .bv-row { margin-top: 10px; }
+  html body.ph-booklet #bld.bv .bv-books { display: none; }
+  html body.ph-booklet #bld.bv .bv-opt { width: 100% !important; height: 52px !important; border-radius: 16px !important; justify-content: flex-start !important; gap: 10px; padding: 0 16px !important;
+    background: var(--card) !important; color: var(--ink) !important; box-shadow: 0 6px 18px rgba(60, 40, 20, .06); font: 500 15px/1 var(--ui); }
+  html body.ph-booklet #bld.bv .bv-opt span + span { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  html body.ph-booklet #bld.bv .bv-opt::after { content: "›"; margin-left: auto; font-size: 22px; color: var(--muted); }
+  html body.ph-booklet #bld.bv .bv-opt .bv-gear { color: var(--rubric); }
+  html body.ph-booklet #bld.bv .bv-main { background: transparent; padding: 0 0 8px; }
+  html body.ph-booklet .ph-bkpv { margin: 4px 20px 10px; }
+  html body.ph-booklet #bld.bv .bv-frame { margin: 0 12px; border-radius: 18px; overflow: hidden; background: var(--soft); box-shadow: inset 0 0 0 1px var(--line); }
+}
+
+/* ==== the chant library on a phone: the season first, the year as picture cards ==== */
+.ph-lseas, .ph-lbrowse { display: none; }
+@media screen and (max-width: 767px) {
+  html body.ph-library .ph-lseas { --tile: none; position: relative; display: flex; flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 4px; width: 100%;
+    min-height: 250px; margin: 4px 0 6px; padding: 20px; border: 0; border-radius: 24px; text-align: left; cursor: pointer; color: #fff; font: inherit; overflow: hidden;
+    background: linear-gradient(180deg, rgba(20, 10, 4, 0) 30%, rgba(20, 10, 4, .82) 100%), var(--tile) center 30% / cover no-repeat, #3a2a20;
+    box-shadow: 0 14px 30px rgba(40, 20, 5, .2); transition: transform .15s; }
+  html body.ph-library .ph-lseas:active { transform: scale(.985); }
+  html body.ph-library .ph-lseas-k { font: 700 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .85); }
+  html body.ph-library .ph-lseas-t { font: 500 30px/1.08 var(--serif); text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  html body.ph-library .ph-lseas-go { margin-top: 10px; padding: 9px 18px; border-radius: 999px; background: #fff; color: #9c1b26; font: 600 14px/1 var(--ui); }
+  html body.ph-library .ph-lbrowse { display: block; }
+  html body.ph-library main.lbx .lbx-year .lbx-yl { display: flex !important; flex-wrap: nowrap !important; gap: 10px; overflow-x: auto; margin: 0 -18px; padding: 2px 18px 10px;
+    scroll-snap-type: x mandatory; scroll-padding: 0 18px; scrollbar-width: none; }
+  html body.ph-library main.lbx .lbx-year .lbx-yl::-webkit-scrollbar { display: none; }
+  html body.ph-library main.lbx .lbx-year .lbx-yb { --tile: none; flex: none; width: 136px; height: 176px; display: flex; align-items: flex-end; padding: 12px !important; border: 0 !important;
+    border-radius: 18px !important; scroll-snap-align: start; text-align: left; color: #fff !important; font: 500 18px/1.1 var(--serif) !important; letter-spacing: 0 !important;
+    background: linear-gradient(180deg, rgba(20, 10, 4, 0) 40%, rgba(20, 10, 4, .85) 100%), var(--tile) center 30% / cover no-repeat, #3a2a20 !important;
+    box-shadow: 0 8px 20px rgba(40, 20, 5, .16); text-shadow: 0 1px 8px rgba(0, 0, 0, .4); }
+  html body.ph-library main.lbx .lbx-yb:nth-child(1) { --tile: url(art/pd/thumb/aic45447.jpg); }    /* Advent: the Annunciation */
+  html body.ph-library main.lbx .lbx-yb:nth-child(2) { --tile: url(art/pd/thumb/aic184371.jpg); }   /* Christmas: the Nativity */
+  html body.ph-library main.lbx .lbx-yb:nth-child(3) { --tile: url(art/pd/thumb/aic11056.jpg); }    /* Lent: Calvary */
+  html body.ph-library main.lbx .lbx-yb:nth-child(4) { --tile: url(art/pd/thumb/aic3852.jpg); }     /* Easter: Christ blessing */
+  html body.ph-library main.lbx .lbx-yb:nth-child(5) { --tile: url(art/pd/thumb/aic71543.jpg); }    /* after Pentecost: a leaf of a Gradual */
+  html body.ph-library main.lbx .lbx-yb:nth-child(6) { --tile: url(art/pd/thumb/aic3675.jpg); }     /* Saints: St Peter Martyr */
+  html body.ph-library main.lbx .lbx-yb:nth-child(7) { --tile: url(art/pd/thumb/aic68.jpg); }       /* Commons: St John the Evangelist */
+}
+
+/* ==== Settings on a phone, laid out like the phone's own Settings (js/shell.js adds the icons) ==== */
+.ph-si, .ph-appicon { display: none; }
+@media screen and (max-width: 767px) {
+  html body.ph-settings .set-page { padding: 0 0 30px; }
+  html body.ph-settings .set-page > h1, html body.ph-settings .set-lede { display: none; }
+  html body.ph-settings .set-grp { --gp: 16px; border: 0; background: transparent; box-shadow: none; padding: 0; margin: 0 0 26px; }
+  html body.ph-settings .set-grp > h2 { margin: 0 16px 8px; font: 600 13px/1.2 var(--ui); letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-settings .set-grp > .set-row, html body.ph-settings .set-grp > .set-act { width: 100%; margin: 0; box-sizing: border-box; padding: 12px 16px; background: var(--card);
+    border-top: 0; position: relative; }
+  html body.ph-settings .set-grp > .set-row + .set-row::before, html body.ph-settings .set-grp > .set-act + .set-act::before, html body.ph-settings .set-grp > .set-row + .set-act::before {
+    content: ''; position: absolute; top: 0; left: 58px; right: 0; border-top: 1px solid var(--line); }
+  html body.ph-settings .set-grp > h2 + * { border-radius: 16px 16px 0 0; }
+  html body.ph-settings .set-grp > :last-child { border-radius: 0 0 16px 16px; }
+  html body.ph-settings .set-grp > h2 + :last-child { border-radius: 16px; }
+  html body.ph-settings .set-l { display: grid !important; grid-template-columns: 30px 1fr; column-gap: 12px; align-items: center; }
+  html body.ph-settings .ph-si { display: grid; place-items: center; grid-row: span 2; width: 30px; height: 30px; border-radius: 8px; align-self: start; margin-top: 1px; }
+  html body.ph-settings .set-n { font: 500 16px/1.3 var(--ui) !important; color: var(--ink); }
+  html body.ph-settings .set-l small { font: 13px/1.35 var(--ui) !important; color: var(--muted); margin-top: 2px; }
+  html body.ph-settings .set-row > .set-c { padding-left: 42px; }
+  html body.ph-settings .set-row-sw > .set-c, html body.ph-settings .set-row:has(> .set-c > .set-val) > .set-c { padding-left: 0; }
+  html body.ph-settings .set-seg { border-radius: 10px; }
+  html body.ph-settings .set-seg button { font: 500 13.5px/1.2 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; border-radius: 8px; min-height: 34px; }
+  html body.ph-settings .set-val { font: 15px/1.2 var(--ui) !important; font-style: normal !important; color: var(--muted); background: none !important; border: 0 !important; padding: 0 !important; }
+  html body.ph-settings .set-act:hover .set-n { color: var(--ink); }
+  html body.ph-settings .set-danger .set-n { color: #c0392b !important; }
+  /* the app card */
+  html body.ph-settings .ph-appgrp > h2 { display: none; }
+  html body.ph-settings .ph-appgrp .app-card { margin: 4px 0 0; padding: 22px 20px 18px; border: 0; border-radius: 22px; text-align: center; color: #fff;
+    background: radial-gradient(120% 90% at 50% 0%, #b8323d 0%, #9c1b26 45%, #6e1019 100%); box-shadow: 0 16px 34px rgba(110, 16, 25, .28); }
+  html body.ph-settings .ph-appicon { display: block; width: 64px; height: 64px; margin: 0 auto 12px; border-radius: 15px; box-shadow: 0 6px 16px rgba(0, 0, 0, .25); }
+  html body.ph-settings .ph-appgrp .app-card h2 { display: block !important; font: 600 20px/1.2 var(--ui); letter-spacing: 0; text-transform: none; color: #fff; margin: 0 0 6px; }
+  html body.ph-settings .ph-appgrp .app-p { font: 14px/1.45 var(--ui); color: rgba(255, 255, 255, .85); margin: 0; }
+  html body.ph-settings .ph-appgrp .app-row { flex-direction: column; gap: 8px; margin-top: 16px; }
+  html body.ph-settings .ph-appgrp .app-btn { flex: none; min-height: 48px; border-radius: 14px; border: 0; font: 600 15px/1 var(--ui); background: rgba(255, 255, 255, .16); color: #fff; }
+  html body.ph-settings .ph-appgrp .app-btn.app-install { background: #fff; color: #9c1b26; }
+  html body.ph-settings .ph-appgrp .app-note { color: rgba(255, 255, 255, .85); font: 13px/1.4 var(--ui); }
+}
+
+/* ==== the Holy Week set on a phone: a cover, then the four books on a shelf ==== */
+@media screen and (max-width: 767px) {
+  html body.ph-holyweek-set .top { position: absolute; left: 0; right: 0; background: transparent !important; border: 0 !important; box-shadow: none; z-index: 20; }
+  html body.ph-holyweek-set .top .ph-ttl { visibility: hidden; }
+  html body.ph-holyweek-set .top .srch-btn, html body.ph-holyweek-set .top .us-btn { background: rgba(20, 10, 4, .32) !important; color: #fff !important;
+    -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+  html body.ph-holyweek-set .content, html body.ph-holyweek-set .content > .inner { padding-top: 0 !important; }
+  html body.ph-holyweek-set .hws-intro { margin: 0 -18px 22px; padding: calc(env(safe-area-inset-top, 0px) + 220px) 24px 26px; border-radius: 0 0 28px 28px; color: #fff;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .4) 0%, rgba(18, 9, 4, 0) 22%, rgba(18, 9, 4, .2) 45%, rgba(18, 9, 4, .9) 82%, rgba(18, 9, 4, .96) 100%),
+      url(art/pd/aic25770.jpg) center 22% / cover no-repeat, #3a2a20; box-shadow: 0 14px 30px rgba(30, 15, 5, .18); }
+  html body.ph-holyweek-set .hws-intro h1 { display: block; margin: 0 0 10px; font: 500 36px/1.05 var(--serif); color: #fff; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); }
+  html body.ph-holyweek-set .hws-kicker { color: rgba(255, 255, 255, .82) !important; }
+  html body.ph-holyweek-set .hws-intro .bld-lead { color: rgba(255, 255, 255, .86) !important; font-size: 15.5px; }
+  html body.ph-holyweek-set .hws-cards { gap: 0; padding: 0; border-radius: 20px; background: var(--card); box-shadow: 0 8px 22px rgba(60, 40, 20, .08); overflow: hidden; }
+  html body.ph-holyweek-set .hws-card { flex-direction: row !important; align-items: center; gap: 16px; padding: 16px; border-radius: 0 !important; box-shadow: none !important; background: transparent !important; }
+  html body.ph-holyweek-set .hws-card + .hws-card { border-top: 1px solid var(--line) !important; }
+  html body.ph-holyweek-set .hws-card-art { flex: none; width: 84px !important; height: 116px !important; border-radius: 4px 9px 9px 4px !important; position: relative;
+    box-shadow: 0 6px 14px rgba(40, 20, 5, .28), inset 0 0 0 1px rgba(0, 0, 0, .08); }
+  html body.ph-holyweek-set .hws-card-art::after { content: ''; position: absolute; inset: 0; border-radius: inherit;
+    background: linear-gradient(90deg, rgba(0, 0, 0, .35) 0, rgba(255, 255, 255, .18) 5px, rgba(0, 0, 0, 0) 10px); pointer-events: none; }
+  html body.ph-holyweek-set .hws-card-t { padding: 0 !important; min-width: 0; }
+  html body.ph-holyweek-set .hws-card-t b { font-size: 20px !important; }
+  html body.ph-holyweek-set .hws-card-t span:not(.hws-k):not(.hws-open) { font-size: 14px !important; line-height: 1.35; }
+  html body.ph-holyweek-set .hws-open { display: inline-block; align-self: flex-start; margin-top: 8px; padding: 7px 14px; border-radius: 999px; background: #9c1b26 !important; color: #fff !important;
+    font: 600 13px/1 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; }
+}
+@media screen and (max-width: 767px) {
+  html body.ph-holyweek-set .hws-pick { padding: 0 0 40px; }
+  html body.ph-holyweek-set .hws-intro { margin-left: -16px; margin-right: -16px; }
+  html body.ph-holyweek-set .hws-cards { display: block !important; grid-template-columns: none !important; }
+  html body.ph-holyweek-set .hws-card { display: grid !important; grid-template-columns: 84px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 16px; row-gap: 0; align-items: start; }
+  html body.ph-holyweek-set .hws-card-art { grid-row: 1 / span 2; }
+  html body.ph-holyweek-set .hws-card-t { grid-column: 2; }
+  html body.ph-holyweek-set .hws-open { grid-column: 2; position: static !important; justify-self: start; }
+}
+@media screen and (max-width: 767px) {
+  html body.ph-holyweek-set .hws-intro { margin: 0 calc(50% - 50vw) 22px !important; }
+  html body.ph-holyweek-set .hws-open { margin: 10px 0 0 !important; border: 0 !important; min-height: 0 !important; }
+}
+
+/* ==== the Daily Ordo on a phone: a card for each day, its date as a badge in the day's colour ==== */
+.ph-odd, .ph-chips { display: none; }
+.ph-odb { display: contents; }
+@media screen and (max-width: 767px) {
+  html body.ph-ordo .od-head h1 { display: none; }
+  html body.ph-ordo .od-sub { font: 15px/1.3 var(--ui); font-style: normal; margin: 0 2px; }
+  html body.ph-ordo .od-bar { gap: 8px; margin: 14px 0 16px; }
+  html body.ph-ordo .od-b, html body.ph-ordo .od-seg button { font: 500 14px/1 var(--ui); min-height: 38px; border: 0; background: var(--soft); border-radius: 999px; padding: 0 14px; }
+  html body.ph-ordo #odDate { font: 500 14px/1 var(--ui); min-height: 38px; border: 0; border-radius: 999px; background: var(--soft); padding: 0 12px; color: var(--ink); flex: 1 1 120px; min-width: 0; }
+  html body.ph-ordo .od-seg { padding: 3px; border-radius: 999px; background: var(--soft); }
+  html body.ph-ordo .od-seg button { border-radius: 999px !important; border: 0 !important; background: transparent; min-height: 32px; }
+  html body.ph-ordo .od-seg button[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: 0 1px 4px rgba(60, 40, 20, .18); }
+  html body.ph-ordo .od-print { background: #9c1b26 !important; color: #fff !important; }
+  html body.ph-ordo .od-d { display: grid; grid-template-columns: 54px minmax(0, 1fr); column-gap: 14px; align-items: start; margin: 0 0 12px; padding: 16px 16px 14px 14px;
+    border: 0; border-radius: 20px; background: var(--card); box-shadow: 0 6px 18px rgba(60, 40, 20, .07); }
+  html body.ph-ordo .od-d.ph-today { box-shadow: 0 0 0 2px #9c1b26, 0 10px 24px rgba(156, 27, 38, .16); }
+  html body.ph-ordo .ph-odb { display: block; min-width: 0; }
+  html body.ph-ordo .ph-odd { --lc: #9c1b26; display: flex; flex-direction: column; align-items: center; padding: 8px 0 9px; border-radius: 14px; text-align: center;
+    background: color-mix(in srgb, var(--lc) 14%, var(--card)); box-shadow: inset 4px 0 0 var(--lc); }
+  html body.ph-ordo .ph-odd-w, html body.ph-ordo .ph-odd-m { font: 700 10.5px/1 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-ordo .ph-odd-n { font: 500 26px/1.05 var(--serif); color: var(--ink); margin: 2px 0 1px; }
+  html body.ph-ordo .od-d.ph-today .ph-odd { background: #9c1b26; box-shadow: none; }
+  html body.ph-ordo .od-d.ph-today .ph-odd * { color: #fff; }
+  html body.ph-ordo .od-dt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  html body.ph-ordo .od-t { font: 500 20px/1.2 var(--serif); }
+  html body.ph-ordo .od-en { font-size: 15.5px; }
+  html body.ph-ordo .od-rk { font: 13px/1.3 var(--ui); margin-top: 6px; }
+  html body.ph-ordo .od-l { margin-top: 10px; }
+  html body.ph-ordo .od-l li { display: block; padding: 0 0 8px; }
+  html body.ph-ordo .od-k { display: block; margin: 0 0 5px; font: 700 10.5px/1 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-ordo .od-v { font-size: 16px; }
+  html body.ph-ordo .od-v.ph-has-chips { display: none; }
+  html body.ph-ordo .ph-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  html body.ph-ordo .ph-chip { padding: 6px 10px; border-radius: 999px; background: color-mix(in srgb, #9c1b26 10%, var(--card)); color: var(--ink); font: 500 13px/1.1 var(--ui); }
+  html body.ph-ordo .ph-chip.off { background: var(--soft); color: var(--muted); }
+  html body.ph-ordo .od-go { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0 0; font-size: 0; }
+  html body.ph-ordo .od-go a { font: 600 13px/1 var(--ui); padding: 8px 12px; border-radius: 999px; background: var(--soft); color: var(--rubric); }
+  html body.ph-ordo .od-foot { font: 13px/1.45 var(--ui); }
+}
+
+/* ==== search on a phone: a full screen of its own, the field at the top with Cancel, suggestions as rows ==== */
+@media screen and (max-width: 767px) {
+  html body.ph-app .srch { padding: 0; background: var(--paper); align-items: stretch; animation: ph-srch-in .22s ease-out; }
+  @keyframes ph-srch-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  html body.ph-app .srch-box { width: 100%; max-height: none; height: 100%; border-radius: 0; box-shadow: none; border: 0; background: var(--paper); }
+  html body.ph-app .srch-in { gap: 8px; padding: calc(env(safe-area-inset-top, 0px) + 12px) 16px 10px; border-bottom: 0; }
+  html body.ph-app .srch-in input { min-height: 44px; padding: 0 14px 0 40px; border-radius: 14px; background: var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='18' height='18'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='none' stroke='%23888' stroke-width='2'/%3E%3Cpath d='M15.5 15.5 21 21' stroke='%23888' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") 13px 50% / 18px no-repeat;
+    font: 17px/1.2 var(--ui); color: var(--ink); }
+  html body.ph-app .srch-x { width: auto; height: 44px; padding: 0 2px 0 6px; font-size: 0; color: var(--rubric); }
+  html body.ph-app .srch-x::after { content: "Cancel"; font: 500 16px/1 var(--ui); }
+  html body.ph-app .srch-kinds { gap: 6px; padding: 2px 16px 10px; border-bottom: 1px solid var(--line); }
+  html body.ph-app .srch-kind { border: 0; background: var(--soft); color: var(--ink); padding: 8px 13px; font: 500 13.5px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; }
+  html body.ph-app .srch-kind small { font: inherit; opacity: .6; margin-left: 3px; }
+  html body.ph-app .srch-kind.on { background: #9c1b26; color: #fff; }
+  html body.ph-app .srch-res { padding: 4px 0 calc(env(safe-area-inset-bottom, 0px) + 24px); }
+  html body.ph-app .srch-k { padding: 18px 20px 8px; font: 700 12px/1 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-app .srch-r, html body.ph-app .srch-row { position: relative; }
+  html body.ph-app .srch-r { padding: 11px 20px; border-left: 0 !important; }
+  html body.ph-app .srch-r b { font-size: 17.5px; font-weight: 500; }
+  html body.ph-app .srch-r span { font: 13.5px/1.35 var(--ui); margin-top: 2px; }
+  html body.ph-app .srch-r + .srch-r::before, html body.ph-app .srch-row + .srch-row::before, html body.ph-app .srch-r + .srch-row::before, html body.ph-app .srch-row + .srch-r::before {
+    content: ''; position: absolute; top: 0; left: 20px; right: 0; border-top: 1px solid var(--line); }
+  html body.ph-app .srch-best, html body.ph-app .srch-row:has(.srch-best), html body.ph-app .srch-r.srch-ans { background: color-mix(in srgb, #9c1b26 7%, transparent); }
+  html body.ph-app .srch-acts a { font: 600 12.5px/1 var(--ui); letter-spacing: 0; padding: 8px 11px; border: 0; background: var(--soft); }
+  html body.ph-app .srch-more { margin: 4px 20px 8px; font: 500 14.5px/1 var(--ui); font-style: normal; }
+  html body.ph-app .srch-fix { margin: 12px 20px 0; font: 14px/1.4 var(--ui); font-style: normal; }
+  html body.ph-app .srch-none { padding: 18px 20px 8px; font: 14px/1.45 var(--ui); }
+  /* the examples: one row each, as a phone lists suggestions */
+  html body.ph-app .srch-ex { display: block; padding: 0 0 12px; }
+  html body.ph-app .srch-ex .srch-none { padding: 18px 20px 8px; font: 700 12px/1 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-app .srch-pill { display: flex; align-items: center; gap: 12px; width: 100%; padding: 13px 20px; border: 0; border-radius: 0; background: none; text-align: left;
+    font: 16px/1.2 var(--ui); color: var(--ink); position: relative; }
+  html body.ph-app .srch-pill::before { content: ''; flex: none; width: 18px; height: 18px; opacity: .55;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='none' stroke='%23888' stroke-width='2'/%3E%3Cpath d='M15.5 15.5 21 21' stroke='%23888' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+  html body.ph-app .srch-pill + .srch-pill::after { content: ''; position: absolute; top: 0; left: 50px; right: 0; border-top: 1px solid var(--line); }
+  html body.ph-app .srch-clear { font: 500 14px/1 var(--ui); font-style: normal; text-decoration: none; color: var(--rubric); margin: 6px 20px; }
+}
+@media screen and (max-width: 767px) {
+  html body.ph-app .srch-r b, html body.ph-app .srch-r b * { font: 500 17.5px/1.3 var(--serif) !important; color: var(--ink); }
+  html body.ph-app .srch-r b:empty { display: none; }
+  html body.ph-app .srch-r.srch-do b::before { content: none; }
+  html body.ph-app .srch-r.srch-do { padding-right: 40px; }
+  html body.ph-app .srch-r.srch-do > span:first-of-type { font: 500 16px/1.35 var(--ui) !important; color: var(--ink); white-space: normal; }
+  html body.ph-app .srch-r.srch-do::after { content: "›"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font: 24px/1 var(--ui); color: var(--rubric); }
+  html body.ph-app .srch-ex .srch-none { font: 14px/1.45 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--muted); }
+}
+
+/* ==== the library's books on a phone: a cover for each, and controls in the phone's own type ==== */
+.ph-bcov { display: contents; }
+.ph-bcov-k { display: none; }
+@media screen and (max-width: 767px) {
+  html body.ph-libbook .ph-bcov { --art: none; display: flex; flex-direction: column; justify-content: flex-end; min-height: 210px; margin: 6px 0 18px; padding: 18px 20px; box-sizing: border-box;
+    border-radius: 22px; color: #fff; overflow: hidden;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .12) 0%, rgba(18, 9, 4, .38) 42%, rgba(18, 9, 4, .9) 100%), var(--art) center 30% / cover no-repeat, #3a2a20;
+    box-shadow: 0 14px 30px rgba(40, 20, 5, .18); }
+  html body.ph-libbook .ph-bcov-k { display: block; margin: 0 0 6px; font: 700 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
+  html body.ph-libbook .ph-bcov h1 { margin: 0 !important; padding: 0 !important; color: #fff !important; font: 500 32px/1.08 var(--serif) !important; letter-spacing: 0 !important;
+    text-transform: none !important; font-variant: normal !important; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); border: 0 !important; }
+  html body.ph-libbook .ph-bcov h1 * { color: inherit !important; }
+  /* segmented choices, tabs and their labels in the phone's own type */
+  html body.ph-libbook .content .lbx-seg button, html body.ph-libbook .content .seg button, html body.ph-libbook .content .lbx-tab {
+    font: 500 14px/1.2 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; }
+  html body.ph-libbook .content .lbx-fl { font: 700 11.5px/1 var(--ui) !important; letter-spacing: .08em !important; text-transform: uppercase !important; font-variant: normal !important; color: var(--muted); }
+  html body.ph-libbook .content .lbx-btn { font: 600 14px/1 var(--ui) !important; letter-spacing: 0; border: 0; border-radius: 999px; background: #9c1b26; color: #fff; padding: 10px 16px; }
+  html body.ph-libbook .content .lbx-sel, html body.ph-libbook .content .pst-num { font: 15px/1.2 var(--ui) !important; border: 0 !important; background-color: var(--card) !important; border-radius: 12px !important;
+    min-height: 44px; box-shadow: 0 4px 14px rgba(60, 40, 20, .06); }
+  /* the psalm tool: its choices as one card of settings */
+  html body.ph-psalms .pst-row, html body.ph-psalms .pst-opts { margin: 0 0 12px; padding: 14px; border-radius: 18px; background: var(--card); box-shadow: 0 6px 18px rgba(60, 40, 20, .06); }
+  html body.ph-psalms .pst-jump { font: 500 14px/1.2 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; }
+}
+
+/* ==== Today themed by the day's own picture (js/shell.js; Joe, 17 Dec 2026). The picture is chosen from the day itself; the page
+   takes its colours from it: --th-h and --th-s are the hue and strength of the picture's main colour. A phone's alone. ==== */
+.ph-thcap { display: none; }
+@media screen and (max-width: 767px) {
+  html body.ph-app.pg-today.ph-themed {
+    --paper: hsl(var(--th-h) 20% 8%); --card: hsl(var(--th-h) 16% 14% / .78); --soft: hsl(var(--th-h) 14% 19% / .8);
+    --ink: hsl(var(--th-h) 32% 93%); --muted: hsl(var(--th-h) 14% 72%); --line: rgba(255, 255, 255, .13);
+    --rubric: hsl(var(--th-h) var(--th-s) 66%); --th-acc: hsl(var(--th-h) var(--th-s) 62%); --th-on: hsl(var(--th-h) 30% 9%);
+    --cappa: hsl(var(--th-h) 20% 8% / .86); --bar-ink: hsl(var(--th-h) 32% 93%); --bar-line: rgba(255, 255, 255, .1);
+    background: var(--paper) !important; color: var(--ink); color-scheme: dark; }
+  /* the picture, blurred, behind the whole page */
+  html body.ph-themed::before { content: ""; position: fixed; inset: -40px; z-index: -1; pointer-events: none;
+    background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / .55), hsl(var(--th-h) 20% 8% / .86)), var(--th-art) center / cover no-repeat;
+    filter: blur(28px) saturate(1.15); }
+  html body.ph-themed .content, html body.ph-themed .content > .inner.td { background: transparent !important; }
+  /* the picture itself, the full width of the phone */
+  html body.ph-app.pg-today.ph-themed .td-day { align-self: stretch !important; margin: 0 calc(50% - 50vw) !important; width: 100vw !important; max-width: none !important;
+    min-height: min(74vh, 640px); padding-bottom: 54px !important;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0) 46%, hsl(var(--th-h) 20% 8% / .82) 84%, hsl(var(--th-h) 20% 8%) 100%),
+      var(--th-art) center 22% / cover no-repeat, var(--paper) !important; }
+  html body.ph-themed .td-date { color: var(--th-acc) !important; }
+  html body.ph-themed .td-rank .td-pill, html body.ph-themed .td-rank a { background: rgba(255, 255, 255, .12) !important; border-color: rgba(255, 255, 255, .22) !important; color: #fff !important; }
+  /* the sheet: dark glass in the picture's colour */
+  html body.ph-app.pg-today.ph-themed .ph-day { background: hsl(var(--th-h) 20% 9% / .72) !important; -webkit-backdrop-filter: blur(22px) saturate(1.2);
+    backdrop-filter: blur(22px) saturate(1.2); box-shadow: 0 -1px 0 rgba(255, 255, 255, .09), 0 -16px 40px rgba(0, 0, 0, .35) !important; }
+  html body.ph-themed .ph-day::before { background: rgba(255, 255, 255, .25) !important; }
+  html body.ph-themed .ph-now-k { color: var(--th-acc) !important; }
+  html body.ph-themed .ph-live { background: var(--th-acc) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-pray { background: linear-gradient(180deg, hsl(var(--th-h) var(--th-s) 68%), hsl(var(--th-h) var(--th-s) 56%)) !important;
+    color: var(--th-on) !important; box-shadow: 0 10px 28px hsl(var(--th-h) var(--th-s) 40% / .45) !important; }
+  html body.ph-themed .ph-h, html body.ph-themed .ph-dhead a, html body.ph-themed a.ph-ordo { color: var(--ink); }
+  html body.ph-themed a.ph-ordo { color: var(--th-acc) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-ti.now .ph-tn { background: hsl(var(--th-h) var(--th-s) 60% / .16) !important;
+    box-shadow: inset 0 0 0 1px hsl(var(--th-h) var(--th-s) 66% / .5) !important; }
+  html body.ph-themed .ph-ti.now .ph-tnm, html body.ph-themed .ph-ti.now .ph-tw { color: var(--th-acc) !important; }
+  html body.ph-themed .ph-node { background: hsl(var(--th-h) 20% 10%); }
+  /* the picture's own card: what it is, by whom, and why it is today's */
+  html body.ph-app.pg-today.ph-themed .ph-thcap { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: center; margin: 22px 0 0; padding: 12px;
+    border-radius: 18px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); }
+  .ph-thpic { width: 64px; height: 84px; border-radius: 10px; background: var(--th-art) center 22% / cover no-repeat; box-shadow: 0 4px 14px rgba(0, 0, 0, .4); }
+  .ph-thcap figcaption { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  .ph-thcap b { font: 500 17px/1.2 var(--serif); color: var(--ink); }
+  .ph-thby { font: italic 14px/1.3 var(--serif); color: var(--muted); }
+  .ph-thwhy { margin-top: 5px; font: 13px/1.35 var(--ui); color: var(--muted); }
+  /* the week and the books in the same light */
+  html body.ph-app.pg-today.ph-themed .ph-wd { background: var(--card) !important; box-shadow: inset 0 0 0 1px var(--line) !important; color: var(--ink); }
+  html body.ph-app.pg-today.ph-themed .ph-wd.on { background: var(--th-acc) !important; color: var(--th-on) !important; }
+  html body.ph-themed .ph-wd.on .ph-wdn { color: hsl(var(--th-h) 30% 9% / .7) !important; }
+  html body.ph-themed .ph-week, html body.ph-themed .ph-books, html body.ph-themed .td-support, html body.ph-themed .ph-foot { background: transparent !important; }
+  html body.ph-themed .td-support .td-sup, html body.ph-themed .td-support a, html body.ph-themed .td-support button { color: var(--th-acc) !important; border-color: hsl(var(--th-h) var(--th-s) 66% / .55) !important; background: transparent !important; }
+  html body.ph-themed .ph-foot, html body.ph-themed .ph-foot a { color: var(--muted) !important; }
+  /* the tab bar as dark glass, the day's colour on the page you're on */
+  html body.ph-app.pg-today.ph-themed .top .nav { --bar-ink: hsl(var(--th-h) 32% 93%); background: hsl(var(--th-h) 20% 8% / .95) !important; -webkit-backdrop-filter: blur(20px) saturate(1.3); backdrop-filter: blur(20px) saturate(1.3);
+    border-top: 1px solid var(--bar-line) !important; }
+  html body.ph-app.pg-today.ph-themed .top .nav a { color: hsl(var(--th-h) 14% 66%) !important; }
+  html body.ph-app.pg-today.ph-themed .top .nav a[aria-current="page"] { color: var(--th-acc) !important; box-shadow: none !important; }
+  html body.ph-app.pg-today.ph-themed .top .nav a[aria-current="page"] svg, html body.ph-app.pg-today.ph-themed .top .nav a[aria-current="page"] .ic { background: transparent !important; color: var(--th-acc) !important; }
+}
+
+/* phone-only pieces kept out of larger screens (built by js/shell.js; each is shown inside the phone's own rules) */
+@media not screen and (max-width: 767px) {
+  .ph-day, .ph-week, .ph-bkmass-k, .ph-cap, .ph-cont, .ph-toc, .ph-toc-scrim, .ph-oday, .ph-ohero, .ph-osky, .ph-h, .ph-dhead, a.ph-ordo, .ph-thcap { display: none !important; }
+  .ph-bkmass { display: contents; }
+}
+
+/* Today themed, further (Joe, 17 Dec 2026: "I want it to be even more themed"): the painting moves slowly at the top and shows
+   through the page; each day of the week is on its own picture; the headings carry the picture's colour. A phone's alone. */
+@media screen and (max-width: 767px) {
+  html body.ph-app.pg-today.ph-themed .td-day { isolation: isolate; overflow: hidden;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0) 46%, hsl(var(--th-h) 20% 8% / .82) 84%, hsl(var(--th-h) 20% 8%) 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .td-day::before { content: "" !important; display: block !important; position: absolute !important; inset: 0 !important; z-index: -1; width: auto !important; height: auto !important; border-radius: 0 !important; opacity: 1 !important;
+    background: var(--th-art) center 22% / cover no-repeat !important; transform-origin: 50% 30%; animation: thDrift 38s ease-in-out infinite alternate; }
+  html body.ph-app.pg-today.ph-themed .td-day::after { content: "" !important; display: block !important; position: absolute !important; inset: 0 !important; z-index: -1; -webkit-mask: none !important; mask: none !important;
+    width: auto !important; height: auto !important; border-radius: 0 !important; opacity: 1 !important; transform: none !important;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, .05) 40%, hsl(var(--th-h) 20% 8% / .7) 66%, hsl(var(--th-h) 20% 8% / .94) 88%, hsl(var(--th-h) 20% 8%) 100%) !important; }
+  @keyframes thDrift { from { transform: scale(1.02) translate3d(0, 0, 0); } to { transform: scale(1.14) translate3d(-2%, 1.5%, 0); } }
+  html body.ph-app.pg-today.ph-themed .td-title { text-shadow: 0 2px 18px rgba(0, 0, 0, .5); }
+  html body.ph-app.pg-today.ph-themed .ph-day { background: hsl(var(--th-h) 20% 9% / .6) !important; }
+  html body.ph-themed::before { background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / .4), hsl(var(--th-h) 20% 8% / .78)), var(--th-art) center / cover no-repeat !important; }
+  html body.ph-themed .ph-h { position: relative; color: var(--ink) !important; }
+  html body.ph-themed .ph-h::before { content: ""; display: block; width: 26px; height: 2px; margin: 0 0 8px; border-radius: 1px; background: var(--th-acc); }
+  html body.ph-themed .ph-node { border-color: hsl(var(--th-h) var(--th-s) 66% / .35) !important; }
+  html body.ph-themed .ph-ti.past .ph-node { background: hsl(var(--th-h) var(--th-s) 66% / .55) !important; }
+  html body.ph-themed .ph-tl::before, html body.ph-themed .ph-ti::before { background: hsl(var(--th-h) var(--th-s) 66% / .28) !important; }
+  /* each day on its own picture */
+  html body.ph-app.pg-today.ph-themed .ph-wd { position: relative; overflow: hidden; isolation: isolate; flex-basis: 124px; min-height: 168px; justify-content: flex-end;
+    background: hsl(var(--wd-h, var(--th-h)) 20% 10%) !important; color: #fff !important; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-wd::before { content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .1) 0%, hsl(var(--wd-h, var(--th-h)) 25% 8% / .55) 30%, hsl(var(--wd-h, var(--th-h)) 25% 7% / .94) 78%), var(--wd-art, none) center 25% / cover no-repeat; }
+  html body.ph-app.pg-today.ph-themed .ph-wd > * { text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+  html body.ph-app.pg-today.ph-themed .ph-wd .ph-wdn { color: rgba(255, 255, 255, .78) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-wd .ph-wdt { color: rgba(255, 255, 255, .92); }
+  html body.ph-app.pg-today.ph-themed .ph-wd.on { background: hsl(var(--th-h) 20% 10%) !important; color: #fff !important; box-shadow: inset 0 0 0 2px var(--th-acc), 0 8px 24px rgba(0, 0, 0, .4) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-wd.on .ph-wdn { color: var(--th-acc) !important; }
+  html body.ph-themed .ph-wd .ph-dot { box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .7); }
+  /* the books in the same light */
+  html body.ph-themed .ph-book { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 8px 22px rgba(0, 0, 0, .35) !important; }
+}
+@media (prefers-reduced-motion: reduce) { html body.ph-themed .td-day::before { animation: none !important; } }
+
+/* Today, seamless (Joe, 17 Dec 2026: "get rid of that dragging bar ... make it more seamless and beautiful when you open"): no
+   sheet edge or handle; the painting fades into the page and the Hour sits on it. On opening, the painting settles and the
+   words rise in, one after another. A phone's alone. */
+@media screen and (max-width: 767px) {
+  html body.ph-app.pg-today.ph-themed .ph-day { margin-top: -96px !important; padding-top: 0 !important; border-radius: 0 !important;
+    background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .55) 120px, hsl(var(--th-h) 20% 9% / .62) 100%) !important;
+    -webkit-backdrop-filter: none !important; backdrop-filter: none !important; box-shadow: none !important; }
+  html body.ph-app.pg-today.ph-themed .ph-day::before { display: none !important; }
+  html body.ph-app.pg-today.ph-themed .td-day { padding-bottom: 120px !important; }
+  html body.ph-app.pg-today.ph-themed .td-day::after { background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 18%, rgba(0, 0, 0, .04) 36%,
+    hsl(var(--th-h) 20% 8% / .62) 58%, hsl(var(--th-h) 20% 8% / .9) 80%, hsl(var(--th-h) 20% 8% / .55) 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-now { padding-top: 0; }
+  html body.ph-app.pg-today.ph-themed .ph-now-k::before { content: ""; display: block; width: 26px; height: 2px; margin: 0 6px 0 0; border-radius: 1px; background: var(--th-acc); }
+  /* the opening */
+  @keyframes thSettle { from { opacity: 0; transform: scale(1.16); } to { opacity: 1; transform: scale(1.02); } }
+  @keyframes thRise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  html body.ph-app.pg-today.ph-themed .td-day::before { animation: thSettle 1.6s cubic-bezier(.2, .7, .2, 1) both, thDrift 38s ease-in-out 1.6s infinite alternate; }
+  html body.ph-app.pg-today.ph-themed .td-date { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .45s both; }
+  html body.ph-app.pg-today.ph-themed .td-title { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .55s both; }
+  html body.ph-app.pg-today.ph-themed #tdEn { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .65s both; }
+  html body.ph-app.pg-today.ph-themed .td-rank { animation: thRise .8s cubic-bezier(.2, .8, .2, 1) .75s both; }
+  html body.ph-app.pg-today.ph-themed .ph-now { animation: thRise .9s cubic-bezier(.2, .8, .2, 1) .9s both; }
+  html body.ph-app.pg-today.ph-themed .ph-pray { animation: thRise .9s cubic-bezier(.2, .8, .2, 1) 1.02s both; }
+}
+@media (prefers-reduced-motion: reduce) { html body.ph-themed .td-date, html body.ph-themed .td-title, html body.ph-themed #tdEn, html body.ph-themed .td-rank,
+  html body.ph-themed .ph-now, html body.ph-themed .ph-pray { animation: none !important; } }
+@media screen and (max-width: 767px) {
+  /* no edge where the painting ends: it fades into its own blurred light below */
+  html body.ph-app.pg-today.ph-themed .td-day::before { -webkit-mask: linear-gradient(180deg, #000 62%, transparent 100%) !important; mask: linear-gradient(180deg, #000 62%, transparent 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .td-day::after { -webkit-mask: linear-gradient(180deg, #000 70%, transparent 100%) !important; mask: linear-gradient(180deg, #000 70%, transparent 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-day { background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / 0) 0, hsl(var(--th-h) 20% 8% / .5) 220px, hsl(var(--th-h) 20% 9% / .62) 100%) !important; }
+}
+
+/* ==== the whole site on the day's picture (Joe, 17 Dec 2026: "build the entire website around that theme, every window,
+   settings bar, everything", the computer too). js/shell.js picks the day's painting and puts its hue and strength on <html>
+   (--th-h, --th-s) with the picture itself (--th-art, --th-thumb). By day the paper takes the painting's tint and the page opens
+   under the painting; by night (the device's own setting, as before) the page is the painted night of Today. The red of the
+   rubrics stays red: it belongs to the text. On screen only: printing keeps white paper. ==== */
+@media screen {
+  html.th-day {
+    --th-acc: hsl(var(--th-h) var(--th-s) 34%); --th-on: #fff;
+    --paper: hsl(var(--th-h) 30% 95.5%); --card: hsl(var(--th-h) 34% 98.5%); --pop: hsl(var(--th-h) 34% 98.5%); --soft: hsl(var(--th-h) 24% 91%);
+    --line: hsl(var(--th-h) 18% 83%); --muted: hsl(var(--th-h) 10% 38%);
+    --bar: hsl(var(--th-h) 28% 92%); --bar-line: hsl(var(--th-h) 18% 82%); --bar-muted: hsl(var(--th-h) 10% 40%);
+    background: var(--paper);
+  }
+  html.th-day[data-theme="dark"] {
+    --th-acc: hsl(var(--th-h) var(--th-s) 66%); --th-on: hsl(var(--th-h) 30% 9%);
+    --paper: hsl(var(--th-h) 20% 8%); --card: hsl(var(--th-h) 17% 12%); --pop: hsl(var(--th-h) 16% 15%); --soft: hsl(var(--th-h) 15% 15%);
+    --ink: hsl(var(--th-h) 30% 90%); --muted: hsl(var(--th-h) 13% 67%); --line: hsl(var(--th-h) 12% 21%);
+    --bar: hsl(var(--th-h) 20% 9%); --bar-ink: hsl(var(--th-h) 30% 90%); --bar-muted: hsl(var(--th-h) 13% 64%); --bar-line: hsl(var(--th-h) 12% 19%);
+    --cappa-line: hsl(var(--th-h) 12% 24%);
+  }
+  /* the page opens under the painting: a band at the top, fading into the paper, and the painting's light over the rest */
+  html.th-day body:not(.ph-themed)::before { content: ""; position: absolute; z-index: -1; left: 0; right: 0; top: 0; height: min(520px, 70vh);
+    pointer-events: none; background: var(--th-art) center 30% / cover no-repeat; opacity: .34; filter: saturate(1.15);
+    -webkit-mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%); mask: linear-gradient(180deg, #000 0%, rgba(0, 0, 0, .55) 45%, transparent 100%); }
+  html.th-day[data-theme="dark"] body:not(.ph-themed)::before { opacity: .5; }
+  html.th-day body:not(.ph-themed)::after { content: ""; position: fixed; z-index: -2; inset: -60px; pointer-events: none;
+    background: var(--th-thumb) center / cover no-repeat; opacity: .16; filter: blur(48px) saturate(1.3); }
+  html.th-day[data-theme="dark"] body:not(.ph-themed)::after { opacity: .3; }
+  html.th-day body { position: relative; isolation: isolate; min-height: 100vh; }
+  html.th-day body .content, html.th-day body .content > .inner { background: transparent; }
+  /* the top bar and the tab bar: the painting's tint, frosted where the bar holds nothing fixed */
+  html.th-day body .top { background: hsl(var(--th-h) 30% 95% / .86); border-bottom-color: hsl(var(--th-h) 18% 80% / .6); }
+  html.th-day[data-theme="dark"] body .top { background: hsl(var(--th-h) 20% 8% / .86); border-bottom-color: hsl(var(--th-h) 14% 22% / .6); }
+  html.th-day body .top .brand { color: var(--th-acc); }
+  html.th-day body .top .nav a[aria-current="page"] { border-bottom-color: var(--th-acc); }
+}
+@media screen {
+  html.th-day body:not(.ph-themed)::before { opacity: .42; }
+  html.th-day[data-theme="dark"] body:not(.ph-themed)::before { opacity: .55; }
+  /* Today's picture, named (js/shell.js) */
+  .th-rail { display: none; }
+  .th-k { display: block; font: 600 10.5px/1.2 var(--ui, var(--serif)); letter-spacing: .1em; text-transform: uppercase; color: var(--th-acc); }
+  .th-set { display: grid; grid-template-columns: 92px 1fr; gap: 16px; align-items: center; margin: 18px 0 22px; padding: 14px; border-radius: 18px;
+    background: var(--card); box-shadow: 0 0 0 1px var(--line), 0 10px 30px hsl(var(--th-h) 30% 20% / .08); }
+  .th-setpic { width: 92px; height: 118px; border-radius: 12px; background: var(--th-art) center 30% / cover no-repeat; box-shadow: 0 6px 18px rgba(0, 0, 0, .2); }
+  .th-set figcaption { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+  .th-set b { font: 500 21px/1.2 var(--serif); color: var(--ink); }
+  .th-set .th-by { font: 13.5px/1.35 var(--ui, var(--serif)); color: var(--muted); }
+  .th-set .th-why { font: italic 16px/1.4 var(--serif); color: var(--ink); margin-top: 4px; }
+}
+/* the computer's rail: the painted night, whatever the hour, with the day's picture at its foot */
+@media screen and (min-width: 768px) {
+  html.th-day body.shell .top { --bar: hsl(var(--th-h) 22% 9%); --bar-ink: hsl(var(--th-h) 30% 93%); --bar-muted: hsl(var(--th-h) 14% 72%);
+    --bar-line: rgba(255, 255, 255, .12); --cappa-line: rgba(255, 255, 255, .16); background: hsl(var(--th-h) 22% 8%); border-right: 0; isolation: isolate;
+    color-scheme: dark; box-shadow: 1px 0 0 rgba(0, 0, 0, .25), 6px 0 30px hsl(var(--th-h) 30% 10% / .12); }
+  html.th-day body.shell .top::before { content: ""; position: fixed; z-index: -1; top: 0; left: 0; bottom: 0; width: 196px; pointer-events: none;
+    background: linear-gradient(180deg, hsl(var(--th-h) 22% 8% / .55) 0%, hsl(var(--th-h) 22% 8% / .72) 40%, hsl(var(--th-h) 22% 8% / .94) 75%),
+      var(--th-art) center 30% / cover no-repeat; transition: width .24s cubic-bezier(.2, .8, .2, 1); }
+  html.th-day.rail-closed body.shell .top::before { width: 56px; }
+  html.th-day body.shell .top .brand { color: hsl(var(--th-h) calc(var(--th-s) + 10%) 76%); }
+  html.th-day body.shell .nav a[aria-current="page"] { color: #fff; background: rgba(255, 255, 255, .09); box-shadow: inset 3px 0 0 hsl(var(--th-h) var(--th-s) 66%); }
+  html.th-day body.shell .nav a:hover { background: rgba(255, 255, 255, .06); }
+  html.th-day body.shell .srch-btn, html.th-day body.shell .top-tools > button { background: rgba(255, 255, 255, .06); }
+  html.th-day body.shell .th-rail { display: grid; grid-template-columns: 40px 1fr; gap: 10px; align-items: center; margin: 0 0 6px; padding: 8px;
+    border-radius: 12px; background: rgba(255, 255, 255, .06); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .08); }
+  html.th-day.rail-closed body.shell .th-rail { display: none; }
+  .th-railpic { width: 40px; height: 52px; border-radius: 6px; background: var(--th-thumb) center 30% / cover no-repeat; }
+  .th-rail figcaption { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+  .th-rail .th-k { color: hsl(var(--th-h) var(--th-s) 70%); font-size: 9.5px; }
+  .th-rail b { font: 600 15px/1.15 var(--serif); color: var(--bar-ink); }
+  .th-rail .th-by { font: italic 13px/1.25 var(--ui, var(--serif)); color: var(--bar-muted); }
+}
+/* Settings on a phone: the install card on the day's picture, not on red */
+@media screen and (max-width: 767px) {
+  html.th-day body.ph-settings .ph-appgrp .app-card { background: linear-gradient(180deg, hsl(var(--th-h) 22% 8% / .35), hsl(var(--th-h) 22% 8% / .86) 70%),
+    var(--th-art) center 25% / cover no-repeat; box-shadow: 0 16px 34px hsl(var(--th-h) 30% 10% / .3); }
+  html.th-day body.ph-settings .ph-appgrp .app-btn.app-install { color: hsl(var(--th-h) 30% 18%); }
+  .th-set { grid-template-columns: 78px 1fr; gap: 14px; }
+  .th-setpic { width: 78px; height: 100px; }
+}
+@media screen and (max-width: 767px) {
+  html.th-day body.ph-settings .ph-appgrp .app-card { background: radial-gradient(120% 90% at 50% 0%, hsl(var(--th-h) 30% 26%) 0%, hsl(var(--th-h) 26% 14%) 55%, hsl(var(--th-h) 24% 8%) 100%); }
+}
+/* Today on a computer: the day opens on its painting, as it does on a phone, with Now and Next on glass beside it */
+@media screen and (min-width: 768px) {
+  html.th-day body.pg-today .td-top { position: relative; isolation: isolate; overflow: hidden; box-sizing: border-box; min-height: 360px;
+    padding: 40px 36px 34px; border-radius: 26px; align-items: end; color-scheme: dark;
+    --ink: hsl(var(--th-h) 30% 94%); --muted: hsl(var(--th-h) 16% 78%); --line: rgba(255, 255, 255, .14);
+    background: linear-gradient(90deg, hsl(var(--th-h) 24% 7% / .9) 0%, hsl(var(--th-h) 24% 7% / .55) 50%, hsl(var(--th-h) 24% 7% / .3) 100%),
+      linear-gradient(0deg, hsl(var(--th-h) 24% 7% / .75), transparent 60%), var(--th-art) center 28% / cover no-repeat;
+    box-shadow: 0 24px 60px hsl(var(--th-h) 30% 12% / .28); animation: thIn .9s ease-out both; }
+  html.th-day body.pg-today .td-top .td-date { color: hsl(var(--th-h) var(--th-s) 72%); }
+  html.th-day body.pg-today .td-top .td-title { color: #fff; font-size: 52px; text-shadow: 0 2px 22px rgba(0, 0, 0, .45); }
+  html.th-day body.pg-today .td-top .td-rank, html.th-day body.pg-today .td-top .td-rank a { color: var(--muted); }
+  html.th-day body.pg-today .td-top .td-next { background: hsl(var(--th-h) 20% 10% / .55); -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    backdrop-filter: blur(18px) saturate(1.2); border-color: rgba(255, 255, 255, .14); box-shadow: none; }
+  html.th-day body.pg-today .td-top .td-nk { color: hsl(var(--th-h) var(--th-s) 72%); }
+  html.th-day body.pg-today .td-top .td-nn:hover { color: #fff; }
+  html.th-day body.pg-today .td-top .td-date, html.th-day body.pg-today .td-top .td-title, html.th-day body.pg-today .td-top .td-rank { animation: thRise2 .8s cubic-bezier(.2, .8, .2, 1) both; }
+  html.th-day body.pg-today .td-top .td-title { animation-delay: .08s; }
+  html.th-day body.pg-today .td-top .td-rank { animation-delay: .16s; }
+  html.th-day body.pg-today .td-tiles a, html.th-day body.pg-today .td-tile { transition: transform .18s ease, box-shadow .18s ease; }
+}
+@media (prefers-reduced-motion: reduce) { html.th-day body.pg-today .td-top, html.th-day body.pg-today .td-top * { animation: none !important; } }
+@keyframes thIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes thRise2 { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+/* the side panels (the Mass's Settings, search on a computer) open under the day's painting too */
+@media screen {
+  html.th-day body.shell .sheet { background: linear-gradient(180deg, transparent 0, var(--paper) 230px),
+    linear-gradient(180deg, hsl(var(--th-h) 24% 8% / .2), hsl(var(--th-h) 24% 8% / .2)), var(--th-art) center 30% / 100% auto no-repeat, var(--paper); }
+  html.th-day:not([data-theme="dark"]) body.shell .sheet { background: linear-gradient(180deg, hsl(var(--th-h) 30% 95.5% / .55) 0, var(--paper) 230px),
+    var(--th-art) center 30% / 100% auto no-repeat, var(--paper); }
+  html.th-day body.shell .sheet .sheet-head { background: transparent; }
+}
+/* a tablet: the painted opening is one column, the day above Now and Next */
+@media screen and (min-width: 768px) and (max-width: 1099px) {
+  html.th-day body.pg-today .td-top { grid-template-columns: minmax(0, 1fr); gap: 22px; min-height: 0; padding: 120px 30px 28px; }
+  html.th-day body.pg-today .td-top .td-title { font-size: 46px; }
+}
+
+/* (17 Dec 2026, the last look before the phone goes live) the Breviary rubrics' two switches as the app's segmented controls,
+   like every other switch on a phone */
+@media screen and (max-width: 767px) {
+  html body.ph-app .br-seg { gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: var(--soft); }
+  html body.ph-app .br-seg button { min-height: 36px; padding: 0 13px; border-radius: 9px; color: var(--ink); font: 500 14px/1.15 var(--ui); }
+  html body.ph-app .br-seg button small { font-size: 12px; }
+  html body.ph-app .br-seg button[aria-pressed=true] { background: var(--card); color: var(--ink); font-weight: 600;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .14), 0 3px 8px rgba(0, 0, 0, .06); }
+  html[data-theme="dark"] body.ph-app .br-seg button[aria-pressed=true] { background: color-mix(in srgb, var(--ink) 18%, var(--card)); }
+}
+/* Status page's Simple / Tech tree switch: the same segmented control as the rest of the phone app */
+@media screen and (max-width: 767px) {
+  html body.ph-app .st-tabs { gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: var(--soft); }
+  html body.ph-app .st-tab { min-height: 36px; padding: 0 14px; border-radius: 9px; color: var(--ink); font: 500 14px/1.15 var(--ui); }
+  html body.ph-app .st-tab[aria-pressed=true] { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.14), 0 3px 8px rgba(0,0,0,.06); }
+  html body.ph-app .st-lead { color: color-mix(in srgb, var(--ink) 68%, transparent); }
+  html[data-theme="dark"] body.ph-app .st-tab[aria-pressed=true] { background: color-mix(in srgb, var(--ink) 18%, var(--card)); }
+}

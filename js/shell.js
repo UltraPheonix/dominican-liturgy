@@ -31,7 +31,11 @@
       sub.appendChild(a);
     });
     inner.insertBefore(sub, inner.firstChild);
-    var cur = sub.querySelector('[aria-current]'); if (cur && cur.offsetLeft + cur.offsetWidth > sub.clientWidth) sub.scrollLeft = cur.offsetLeft - 20;   // the page's own tab in sight
+    var cur = sub.querySelector('[aria-current]'), seen = function () { if (cur && cur.offsetLeft + cur.offsetWidth > sub.scrollLeft + sub.clientWidth) sub.scrollLeft = cur.offsetLeft - 20; };   // the page's own tab in sight
+    seen(); window.addEventListener('load', seen);   // again once the page's own styles have settled (Status, 17 Dec 2026)
+    // a fade at the side of the row that has more (a phone)
+    var edges = function () { sub.classList.toggle('fl', sub.scrollLeft > 4); sub.classList.toggle('fr', sub.scrollLeft + sub.clientWidth < sub.scrollWidth - 4); };
+    sub.addEventListener('scroll', edges, {passive: true}); window.addEventListener('resize', edges); edges();
   }
 
   // ---- search
@@ -275,6 +279,755 @@
   // a link from the search to a place in this same page: the hash change is enough on the Mass page (app.js reads it)
   window.addEventListener('hashchange', function () { if (!dlg.hidden) close(); });
 
+  // the part chosen ("I am"), on the page's root, so a phone can set the priest's and the pews' Mass a size larger (shell.css)
+  var root = d.documentElement;
+  function roleMark() { var r = load('role'); if (r) root.setAttribute('data-role', r); else root.removeAttribute('data-role'); }
+  roleMark(); window.addEventListener('storage', roleMark);
+
+  // the Office: the screen kept awake while the page is open, if the browser allows it (16 Dec 2026)
+  if (path === 'office.html' && 'wakeLock' in navigator) (function () {
+    var lock = null;
+    function keep() {
+      if (d.visibilityState === 'visible') { if (!lock) navigator.wakeLock.request('screen').then(function (w) { lock = w; w.addEventListener('release', function () { lock = null; }); }).catch(function () {}); }
+      else if (lock) { lock.release().catch(function () {}); lock = null; }
+    }
+    d.addEventListener('visibilitychange', keep); keep();
+  })();
+
+  // ---- the phone as an app (Joe, 16 Dec 2026: "it still looks like a website, make it look like an app"): the top bar names the
+  // page in large type, as an app does, in place of the site's name (shell.css shows it below 768 px only); on Today, the date over it
+  (function () {
+    var inn = d.querySelector('.top .top-in'), cur = d.querySelector('.top .nav a[aria-current="page"]'); if (!inn) return;
+    var NAMES = {'today.html': 'Today', 'index.html': 'Mass', '': 'Mass', 'office.html': 'Office', 'booklet.html': 'Booklets', 'holyweek.html': 'Holy Week',
+      'holyweek-set.html': 'Holy Week set', 'ordo.html': 'Daily Ordo', 'propers.html': 'Propers', 'about.html': 'About', 'settings.html': 'Settings', 'status.html': 'Status'};
+    var name = NAMES[path] || (/^(library|rubrics|psalms|breviary-rubrics|caeremoniale|prayers|processions)\.html$/.test(path) ? 'Library' : '') ||
+      (cur ? cur.textContent.trim() : 'Dominican Rite');
+    var t = el('div', {class: 'ph-ttl', 'aria-hidden': 'true'});
+    if (path === 'today.html') {
+      var n = new Date(), WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+        MO = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+      t.appendChild(el('span', {class: 'ph-ttl-k', text: WD[n.getDay()] + ' ' + n.getDate() + ' ' + MO[n.getMonth()]}));
+    }
+    t.appendChild(el('span', {class: 'ph-ttl-t', text: name}));
+    var br = inn.querySelector('.brand'); inn.insertBefore(t, br ? br.nextSibling : inn.firstChild);
+    d.body.classList.add('ph-app', 'ph-' + ((path || 'index.html').replace(/\.html$/, '') || 'index'));   /* ph-index, ph-office ...: each page's own phone styles */
+  })();
+
+  // ---- the Mass on a phone: the feast as a card in the day's colour, its rank over the title (the line the date bar holds on a computer)
+  if (path === 'index.html' || path === '') (function () {
+    var pills = d.getElementById('pills'), mh = d.getElementById('mhead'); if (!pills || !mh) return;
+    function sync() {
+      var dot = pills.querySelector('.dot'), c = dot ? getComputedStyle(dot).backgroundColor : '';
+      if (/^rgba?\(2[3-5]\d, 2[3-5]\d, 2[3-5]\d/.test(c)) c = '#b8933a';   /* white vestments: gold, so the card's edge shows */
+      if (c && !/rgba\(0, 0, 0, 0\)/.test(c)) mh.style.setProperty('--lit', c);
+      var h = mh.querySelector('.mass-head'); if (!h) return;
+      var k = h.querySelector('.ph-kick'); if (!k) { k = el('p', {class: 'ph-kick hide-print'}); h.insertBefore(k, h.firstChild); }
+      var t = pills.textContent.trim(); if (k.textContent !== t) k.textContent = t;
+    }
+    sync();
+    new MutationObserver(sync).observe(pills, {childList: true, subtree: true, characterData: true, attributes: true});
+    new MutationObserver(sync).observe(mh, {childList: true});
+  })();
+
+  // ---- the Office on a phone: the Hours are one row you swipe, so the Hour shown is brought into the row's view whenever it changes
+  if (path === 'office.html') (function () {
+    var row = d.getElementById('hours'); if (!row) return;
+    function show() { var on = row.querySelector('.sbtn.on'); if (on && row.scrollWidth > row.clientWidth + 4) row.scrollTo({left: Math.max(0, on.offsetLeft - row.clientWidth / 2 + on.offsetWidth / 2), behavior: 'smooth'}); }
+    requestAnimationFrame(show);
+    new MutationObserver(show).observe(row, {subtree: true, attributes: true, attributeFilter: ['class']});
+  })();
+
+  // ---- the reader (Joe, 16 Dec 2026: "I'm asking you to redesign"): on a phone the Mass and Holy Week read like a book. The row of
+  // parts at the top gives way to one floating button at the foot of the screen that names the part being read and shows how far
+  // through it is; a tap opens the contents as a sheet, a tap on a part goes there (by the row's own link, so nothing else
+  // changes). Its gear opens Settings, so Settings is at hand while the bars are away (shell.css hides the tab bar while reading).
+  (function () {
+    var jump = d.getElementById('jump');
+    if (!jump || !window.matchMedia) return;
+    var mq = matchMedia('(max-width: 767px)');
+    var cap = el('div', {class: 'ph-cap hide-print', role: 'group', 'aria-label': 'Contents'});
+    var btn = el('button', {type: 'button', class: 'ph-cap-b', 'aria-haspopup': 'dialog', 'aria-label': 'Contents'}, [
+      el('span', {class: 'ph-cap-i', 'aria-hidden': 'true'}), el('span', {class: 'ph-cap-n', text: ''}), el('span', {class: 'ph-cap-c', 'aria-hidden': 'true', text: '⌃'})]);
+    var gear = el('button', {type: 'button', class: 'ph-cap-g', 'aria-label': 'Settings'});
+    gear.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.4-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.4L6.5 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.7h4l.4-2.7a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
+    var bar = el('span', {class: 'ph-cap-p', 'aria-hidden': 'true'});
+    cap.appendChild(btn); cap.appendChild(gear); cap.appendChild(bar);
+    d.body.appendChild(cap);
+    gear.addEventListener('click', function () { var b = d.querySelector('.top .us-btn'); if (b) b.click(); });
+    // the contents, as a sheet
+    var scrim = el('div', {class: 'ph-toc-scrim', hidden: ''});
+    var sh = el('div', {class: 'ph-toc', role: 'dialog', 'aria-modal': 'true', 'aria-label': jump.getAttribute('aria-label') || 'Contents', hidden: ''});
+    d.body.appendChild(scrim); d.body.appendChild(sh);
+    function close() { sh.classList.remove('open'); scrim.classList.remove('open'); setTimeout(function () { sh.hidden = true; scrim.hidden = true; }, 260); btn.focus(); }
+    function open() {
+      sh.textContent = '';
+      var head = el('div', {class: 'ph-toc-h'}, [el('span', {text: (d.querySelector('#mhead h1, .mass-head h1') || {}).textContent || 'Contents'})]);
+      var x = el('button', {type: 'button', class: 'ph-toc-x', 'aria-label': 'Close', text: '×'}); x.addEventListener('click', close); head.appendChild(x);
+      sh.appendChild(head);
+      var ol = el('ol', {class: 'ph-toc-l'});
+      Array.prototype.forEach.call(jump.querySelectorAll('a'), function (a, i) {
+        var li = el('li', {}, [el('button', {type: 'button', class: 'ph-toc-a' + (a.classList.contains('on') ? ' on' : '')}, [el('span', {class: 'ph-toc-no', text: String(i + 1)}), el('span', {text: a.textContent})])]);
+        li.firstChild.addEventListener('click', function () { close(); setTimeout(function () { a.click(); }, 30); });
+        ol.appendChild(li);
+      });
+      sh.appendChild(ol);
+      sh.hidden = false; scrim.hidden = false;
+      requestAnimationFrame(function () { sh.classList.add('open'); scrim.classList.add('open'); var on = sh.querySelector('.on'); (on || x).focus(); if (on) on.scrollIntoView({block: 'center'}); });
+    }
+    btn.addEventListener('click', open);
+    scrim.addEventListener('click', close);
+    sh.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    function name() {
+      var on = jump.querySelector('a.on') || jump.querySelector('a');
+      btn.querySelector('.ph-cap-n').textContent = on ? on.textContent : '';
+      cap.classList.toggle('none', !jump.querySelector('a'));
+    }
+    name();
+    new MutationObserver(name).observe(jump, {subtree: true, childList: true, attributes: true, attributeFilter: ['class']});
+    var tick = 0;
+    window.addEventListener('scroll', function () {
+      if (tick) return; tick = requestAnimationFrame(function () {
+        tick = 0; var h = d.documentElement, m = h.scrollHeight - innerHeight;
+        bar.style.setProperty('--p', (m > 0 ? Math.min(1, Math.max(0, h.scrollTop / m)) : 0).toFixed(3));
+        cap.classList.toggle('up', h.scrollTop > 240);
+      });
+    }, {passive: true});
+  })();
+
+  // ---- the Mass on a phone opens on a picture of the season, as Today does, with the feast over it (public-domain works,
+  // art/pd/CREDITS.md; chosen from the feast's own names)
+  if (path === 'index.html' || path === '') (function () {
+    var mh = d.getElementById('mhead'); if (!mh) return;
+    var ART = [[/post Epiphan|after Epiphany|post Pentecost|after Pentecost/i, 'aic14691'], [/Advent|Adventu/i, 'aic45447'], [/Nativ|Christmas|Epiphan|Circumcis|Innocent/i, 'aic184371'],
+      [/Palm|Passion|Holy Week|Hebdomad|Parasceve|Cena Domini|Coena|Sabbato Sancto/i, 'aic105719'],
+      [/Septuages|Sexages|Quinquages|Quadrag|Lent|Cinerum|Ash Wednesday/i, 'aic11056'], [/Pasch|Easter|Ascensi|Pentecost/i, 'aic3852'],
+      [/Sancti Dominici|S\. Dominici|Saint Dominic/i, 'aic6993'], [/Requiem|Defunct|Dead/i, 'aic19559'], [/Corpus Christi|Sacratissimi|Eucharist/i, 'aic81782'],
+      [/Beat(a|æ|ae) Mari|Blessed Virgin|Our Lady|Annuntiat|Assumpt|Immaculat|Rosar/i, 'aic16434']];
+    function art() {
+      var w = mh.textContent, f = 'aic14691';
+      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
+      var u = 'url("art/pd/' + f + '.jpg")';
+      if (mh.style.getPropertyValue('--art') !== u) mh.style.setProperty('--art', u);
+    }
+    art();
+    new MutationObserver(art).observe(mh, {subtree: true, childList: true, characterData: true});
+  })();
+
+  // ---- the Office on a phone, redesigned (Joe, 16 Dec 2026): each Hour opens on its own sky, from the night of Matins through dawn,
+  // noon and dusk to the night of Compline, with the Hour's name large, the day's office under it and the eight Hours as a row of
+  // glass buttons (each the Hours row's own button). Below, the floating contents button names the part being read; its sheet holds
+  // the eight Hours and the parts of this Hour. The day card, the Hours row and the Hour's title give way to it (shell.css).
+  if (path === 'office.html') (function () {
+    var row = d.getElementById('hours'), off = d.getElementById('office') || d.querySelector('.inner');
+    var dayT = d.querySelector('.day-t'), daybar = d.querySelector('.daybar');
+    if (!row || !dayT) return;
+    var LA = {Matutinum: 'Ad Matutinum', Laudes: 'Ad Laudes', Prima: 'Ad Primam', Tertia: 'Ad Tertiam', Sexta: 'Ad Sextam', Nona: 'Ad Nonam', Vespera: 'Ad Vesperas', Completorium: 'Ad Completorium'};
+    var hero = el('section', {class: 'ph-ohero hide-print', 'aria-label': 'The Hour'});
+    var sky = el('div', {class: 'ph-osky', 'aria-hidden': 'true'});
+    var kick = el('p', {class: 'ph-ok'}), nm = el('h1', {class: 'ph-on'}), la = el('p', {class: 'ph-ola', lang: 'la'});
+    var dname = el('p', {class: 'ph-oday'}), chips = el('div', {class: 'ph-ochips', role: 'group', 'aria-label': 'Hours'});
+    hero.appendChild(sky); hero.appendChild(kick); hero.appendChild(nm); hero.appendChild(la); hero.appendChild(dname); hero.appendChild(chips);
+    dayT.parentNode.insertBefore(hero, dayT);
+    function sync() {
+      var on = row.querySelector('.sbtn.on') || row.querySelector('.sbtn'), h = on ? on.getAttribute('data-h') : '';
+      hero.setAttribute('data-h', h);
+      nm.textContent = on ? on.textContent : '';
+      la.textContent = LA[h] || '';
+      var t = d.getElementById('dayTitle'), r = d.getElementById('dayRank');
+      dname.textContent = ''; if (t) dname.appendChild(el('span', {class: 'ph-odt', text: t.textContent}));
+      if (r && r.textContent) dname.appendChild(el('span', {class: 'ph-odr', text: r.textContent}));
+      var dd = d.querySelector('.daybar .day-d'); kick.textContent = dd ? dd.textContent.replace(/\s*·\s*Today$/, '') : '';
+      chips.textContent = '';
+      Array.prototype.forEach.call(row.querySelectorAll('.sbtn'), function (b) {
+        var c = el('button', {type: 'button', class: 'ph-oc' + (b === on ? ' on' : ''), text: b.textContent});
+        if (b === on) c.setAttribute('aria-pressed', 'true');
+        c.addEventListener('click', function () { b.click(); window.scrollTo({top: 0}); });
+        chips.appendChild(c);
+      });
+      requestAnimationFrame(function () { var c = chips.querySelector('.on'); if (c) chips.scrollLeft = Math.max(0, c.offsetLeft - chips.clientWidth / 2 + c.offsetWidth / 2); });
+      spy();
+    }
+    var mo = new MutationObserver(function () { clearTimeout(mo.t); mo.t = setTimeout(sync, 40); });
+    mo.observe(row, {subtree: true, attributes: true, attributeFilter: ['class']});
+    mo.observe(dayT, {subtree: true, childList: true, characterData: true});
+    if (daybar) mo.observe(daybar, {subtree: true, childList: true, characterData: true});
+    // the contents button
+    var cap = el('div', {class: 'ph-cap hide-print', role: 'group', 'aria-label': 'Contents'});
+    var btn = el('button', {type: 'button', class: 'ph-cap-b', 'aria-haspopup': 'dialog', 'aria-label': 'Contents'}, [
+      el('span', {class: 'ph-cap-i', 'aria-hidden': 'true'}), el('span', {class: 'ph-cap-n'}), el('span', {class: 'ph-cap-c', 'aria-hidden': 'true', text: '⌃'})]);
+    var gear = el('button', {type: 'button', class: 'ph-cap-g', 'aria-label': 'Settings'});
+    gear.innerHTML = '<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.6 7.6 0 0 0 0-2l2.1-1.6-2-3.4-2.5 1a7.4 7.4 0 0 0-1.7-1L15 3.3h-4l-.4 2.7a7.4 7.4 0 0 0-1.7 1l-2.5-1-2 3.4L6.5 11a7.6 7.6 0 0 0 0 2l-2.1 1.6 2 3.4 2.5-1a7.4 7.4 0 0 0 1.7 1l.4 2.7h4l.4-2.7a7.4 7.4 0 0 0 1.7-1l2.5 1 2-3.4zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg>';
+    var bar = el('span', {class: 'ph-cap-p', 'aria-hidden': 'true'});
+    cap.appendChild(btn); cap.appendChild(gear); cap.appendChild(bar); d.body.appendChild(cap);
+    gear.addEventListener('click', function () { var b = d.querySelector('.top .us-btn'); if (b) b.click(); });
+    function heads() { return Array.prototype.filter.call(d.querySelectorAll('h3.o-h'), function (h) { return h.offsetParent; }); }
+    function hname(h) { var en = h.querySelector('.o-h-en'); return (h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.textContent : h.textContent).trim() || (en ? en.textContent : ''); }
+    var cur = null;
+    function spy() {
+      var hs = heads(), c = hs[0] || null;
+      for (var i = 0; i < hs.length; i++) { if (hs[i].getBoundingClientRect().top < 160) c = hs[i]; else break; }
+      cur = c;
+      btn.querySelector('.ph-cap-n').textContent = (nm.textContent ? nm.textContent + (c ? ' · ' : '') : '') + (c ? hname(c) : '');
+    }
+    var scrim = el('div', {class: 'ph-toc-scrim', hidden: ''}), sh = el('div', {class: 'ph-toc', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Contents', hidden: ''});
+    d.body.appendChild(scrim); d.body.appendChild(sh);
+    function close() { sh.classList.remove('open'); scrim.classList.remove('open'); setTimeout(function () { sh.hidden = true; scrim.hidden = true; }, 260); btn.focus(); }
+    function open() {
+      sh.textContent = '';
+      var head = el('div', {class: 'ph-toc-h'}, [el('span', {text: nm.textContent || 'Contents'})]);
+      var x = el('button', {type: 'button', class: 'ph-toc-x', 'aria-label': 'Close', text: '×'}); x.addEventListener('click', close); head.appendChild(x);
+      sh.appendChild(head);
+      var hg = el('div', {class: 'ph-toc-hrs', role: 'group', 'aria-label': 'Hours'});
+      Array.prototype.forEach.call(row.querySelectorAll('.sbtn'), function (b) {
+        var c = el('button', {type: 'button', class: 'ph-toc-hr' + (b.classList.contains('on') ? ' on' : ''), text: b.textContent});
+        c.addEventListener('click', function () { close(); b.click(); window.scrollTo({top: 0}); });
+        hg.appendChild(c);
+      });
+      sh.appendChild(hg);
+      sh.appendChild(el('p', {class: 'ph-toc-sub', text: 'In this Hour'}));
+      var ol = el('ol', {class: 'ph-toc-l'});
+      heads().forEach(function (h, i) {
+        var b = el('button', {type: 'button', class: 'ph-toc-a' + (h === cur ? ' on' : '')}, [el('span', {class: 'ph-toc-no', text: String(i + 1)}), el('span', {text: hname(h)})]);
+        b.addEventListener('click', function () { close(); setTimeout(function () { window.scrollTo({top: h.getBoundingClientRect().top + window.scrollY - 70, behavior: 'smooth'}); }, 30); });
+        ol.appendChild(el('li', {}, [b]));
+      });
+      sh.appendChild(ol);
+      sh.hidden = false; scrim.hidden = false;
+      requestAnimationFrame(function () { sh.classList.add('open'); scrim.classList.add('open'); x.focus(); });
+    }
+    btn.addEventListener('click', open); scrim.addEventListener('click', close);
+    sh.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    var tick = 0;
+    window.addEventListener('scroll', function () {
+      if (tick) return; tick = requestAnimationFrame(function () {
+        tick = 0; var h = d.documentElement, m = h.scrollHeight - innerHeight;
+        bar.style.setProperty('--p', (m > 0 ? Math.min(1, Math.max(0, h.scrollTop / m)) : 0).toFixed(3));
+        cap.classList.toggle('up', h.scrollTop > 240); spy();
+      });
+    }, {passive: true});
+    sync();
+  })();
+
+  // ---- Holy Week on a phone opens, as the Mass does, on a picture: the one that belongs to the day (public-domain works,
+  // art/pd/CREDITS.md): the Man of Sorrows for Palm Sunday, Calvary for the first days, the Last Supper for Thursday,
+  // the Crucifixion for Friday, the Lamentation for Saturday
+  if (path === 'holyweek.html') (function () {
+    var lab = d.querySelector('.hw-dn'), box = d.querySelector('.content > .inner'); if (!box) return;
+    var ART = [[/Palm/i, 'aic105719'], [/Thursday|Cena|Coena/i, 'aic81782'], [/Friday|Parasceve/i, 'aic25770'], [/Saturday|Sabbato|Vigil/i, 'aic19559'],
+      [/Easter|Pasch/i, 'aic3852'], [/Monday|Tuesday|Wednesday/i, 'aic11056']];
+    function art() {
+      var head = d.querySelector('.mass-head'); if (!head) return;
+      var w = (lab ? lab.textContent : '') + ' ' + head.textContent, f = 'aic105719';
+      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(w)) { f = ART[i][1]; break; }
+      var u = 'url("art/pd/' + f + '.jpg")';
+      if (head.style.getPropertyValue('--art') !== u) head.style.setProperty('--art', u);
+      // on a phone the set's card comes right under the cover, not above it
+      var promo = d.querySelector('.hws-promo');
+      if (promo && matchMedia('(max-width: 767px)').matches && head.nextElementSibling !== promo) head.parentNode.insertBefore(promo, head.nextSibling);
+    }
+    art();
+    new MutationObserver(art).observe(box, {subtree: true, childList: true, characterData: true});
+  })();
+
+  // ---- Today as a phone's home screen (Joe, 16 Dec 2026: "redesign the entire phone experience. Make it awesome", "look at other
+  // good app designs like ibreviary"): the day takes its liturgical colour; under the Hour now, every Hour of the day in a row
+  // (the one now marked), and a row of the site's books to open, with a picture of each. shell.css shows them on a phone only.
+  if (path === 'today.html') (function () {
+    var main = d.getElementById('today'); if (!main) return;
+    var HN = [['Matutinum', 'Matins', 'until 5'], ['Laudes', 'Lauds', '5 – 8'], ['Prima', 'Prime', '8 – 9'], ['Tertia', 'Terce', '9 – 11'],
+      ['Sexta', 'Sext', '11 – 2'], ['Nona', 'None', '2 – 4'], ['Vespera', 'Vespers', '4 – 8'], ['Completorium', 'Compline', 'from 8 pm']];
+    function hourNow(n) { var h = n.getHours(); return h < 5 ? 0 : h < 8 ? 1 : h < 9 ? 2 : h < 11 ? 3 : h < 14 ? 4 : h < 16 ? 5 : h < 20 ? 6 : 7; }
+    function iso(t) { return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2); }
+    var hrs = el('section', {class: 'ph-hours hide-print', 'aria-label': 'The Hours of the day'}, [el('h2', {class: 'ph-h', text: 'The Hours'})]);
+    var row = el('div', {class: 'ph-hrow'});
+    hrs.appendChild(row);
+    var shown = '';
+    function drawHours() {
+      var n = new Date(), k = iso(n) + '|' + hourNow(n);
+      if (k === shown) return; shown = k;
+      row.textContent = '';
+      HN.forEach(function (h, i) {
+        var a = el('a', {class: 'ph-hr' + (i === hourNow(n) ? ' on' : ''), href: 'office.html#' + h[0] + '&d=' + iso(n)}, [
+          el('span', {class: 'ph-hn', text: h[1]}), el('span', {class: 'ph-ht', text: h[2]})]);
+        if (i === hourNow(n)) a.setAttribute('aria-current', 'time');
+        row.appendChild(a);
+      });
+      requestAnimationFrame(function () { var on = row.querySelector('.on'); if (on) row.scrollLeft = Math.max(0, on.offsetLeft - row.offsetLeft - 18); });
+    }
+    d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawHours(); });
+    setInterval(drawHours, 60000);
+    // the books of the site, as covers (public-domain works, art/pd/CREDITS.md; small copies in art/pd/thumb)
+    var BOOKS = [['library.html', 'Chant library', 'aic45517'], ['holyweek.html', 'Holy Week', 'aic105719'], ['rubrics.html', 'Rubrics of the Missal', 'aic14691'],
+      ['psalms.html', 'Psalm tones', 'aic71543'], ['prayers.html', 'Prayers of the Priest', 'aic7076'], ['processions.html', 'Processions', 'aic16231']];
+    var ex = el('section', {class: 'ph-books hide-print', 'aria-label': 'Books'}, [el('h2', {class: 'ph-h', text: 'Open a book'})]);
+    var brow = el('div', {class: 'ph-brow'});
+    BOOKS.forEach(function (b) {
+      var img = el('img', {src: 'art/pd/thumb/' + b[2] + '.jpg', alt: '', loading: 'lazy', decoding: 'async'});
+      brow.appendChild(el('a', {class: 'ph-book', href: b[0]}, [img, el('span', {class: 'ph-bt', text: b[1]})]));
+    });
+    ex.appendChild(brow);
+    var sup = main.querySelector('.td-support');
+    main.insertBefore(hrs, sup); main.insertBefore(ex, sup);
+    drawHours();
+    // the picture of the season behind the day's card (public-domain works, art/pd/CREDITS.md), chosen from the day's own names
+    var ART = [[/post Epiphan|after Epiphany|post Pentecost|after Pentecost/i, 'aic16434'], [/Advent|Adventu/i, 'aic45447'], [/Nativ|Christmas|Epiphan|Circumcis|Innocent/i, 'aic184371'],
+      [/Palm|Passion|Holy Week|Hebdomad|Parasceve|Cena Domini|Coena|Sabbato Sancto/i, 'aic105719'],
+      [/Septuages|Sexages|Quinquages|Quadrag|Lent|Cinerum|Ash Wednesday/i, 'aic11056'], [/Pasch|Easter|Ascensi|Pentecost/i, 'aic3852']];
+    var title = d.getElementById('tdTitle'), en = d.getElementById('tdEn');
+    function art() {
+      if (!day) return;
+      var words = (title ? title.textContent : '') + ' ' + (en ? en.textContent : ''), f = 'aic16434';
+      for (var i = 0; i < ART.length; i++) if (ART[i][0].test(words)) { f = ART[i][1]; break; }
+      day.style.setProperty('--art', 'url("art/pd/' + f + '.jpg")');
+    }
+    if (title && window.MutationObserver) new MutationObserver(art).observe(title, {childList: true, characterData: true, subtree: true});
+    // the foot of every other page (About, the note that this is not an authoritative text), here as one quiet line
+    var foot = el('p', {class: 'ph-foot hide-print'}, ['For private devotion, not an authoritative liturgical text. ', el('a', {href: 'about.html#disclaimer', text: 'About'}),
+      ' · ', el('a', {href: 'about.html#support', text: 'Books & support the Order'})]);
+    main.appendChild(foot);
+    // the colour of the day, for the day's card (from the dot that js/today.js draws on the rank line)
+    var day = d.getElementById('tdDay'), rank = d.getElementById('tdRank');
+    function lit() {
+      var dot = rank && rank.querySelector('.td-dot'); if (!day) return;
+      var c = dot && dot.style.background;
+      if (!c || dot.style.visibility === 'hidden') { day.style.removeProperty('--lit'); return; }
+      day.style.setProperty('--lit', dot.classList.contains('white') ? '#b8933a' : c);   // (white: the gold of the vestments, so it shows)
+    }
+    lit(); art();
+    if (rank && window.MutationObserver) new MutationObserver(lit).observe(rank, {childList: true});
+
+    // ---- the day as one timeline (Joe, 16 Dec 2026: "I'm asking you to redesign"): on a phone, Today is the day itself. Under the
+    // picture of the day, the Hour to pray now, large, with its button; then the whole day in order, every Hour and the Mass,
+    // the past ones quiet and the one now marked; then the week, a day to a card. It takes the place of the Now and Next cards,
+    // the four tiles and the row of Hours (shell.css hides those on a phone; larger screens keep them).
+    var P = window.ProprOP;
+    var LA = ['Ad Matutinum', 'Ad Laudes', 'Ad Primam', 'Ad Tertiam', 'Ad Sextam', 'Ad Nonam', 'Ad Vesperas', 'Ad Completorium'];
+    var HEX = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#3a3a3a'};
+    var WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    var memo = {};
+    function info(t) { var k = iso(t); if (!memo[k]) { try { memo[k] = P.dayInfo(t); } catch (e) { memo[k] = {}; } } return memo[k]; }
+    function plus(t, n) { return new Date(t.getFullYear(), t.getMonth(), t.getDate() + n); }
+    function massHref(t, x) { return /^Quad6[mtwhfs]?$/.test(x.key || '') ? 'holyweek.html#' + x.key : 'index.html#' + (x.key || 'day') + '&d=' + iso(t); }
+    function dotEl(c) { var s = el('span', {class: 'ph-dot' + (c === 'white' ? ' white' : ''), 'aria-hidden': 'true'}); if (HEX[c]) s.style.background = HEX[c]; else s.style.visibility = 'hidden'; return s; }
+    function shortName(t, x) {
+      var n = x.en || x.la || '';
+      if (t.getDay() !== 0 && /Sunday|Dominica/.test(n) && /feria/i.test(x.rank || '')) return 'Feria';
+      return n;
+    }
+    var dayEl = el('section', {class: 'ph-day hide-print', 'aria-label': 'The day'});
+    var weekEl = el('section', {class: 'ph-week hide-print', 'aria-label': 'This week'});
+    var drawnDay = '';
+    function drawDay() {
+      if (!P || !P.dayInfo) return;
+      var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate()), hn = hourNow(n);
+      var k = iso(t) + '|' + hn + '|' + (n.getHours() < 13);
+      if (k === drawnDay) return; drawnDay = k;
+      var x = info(t), mpast = n.getHours() >= 13;
+      dayEl.textContent = ''; weekEl.textContent = '';
+      // the Hour now, large, with the way in
+      var href = function (i, tt) { return 'office.html#' + HN[i][0] + '&d=' + iso(tt || t); };
+      var now = el('div', {class: 'ph-now'}, [
+        el('p', {class: 'ph-now-k'}, [el('span', {class: 'ph-live', 'aria-hidden': 'true'}), 'Now · ' + HN[hn][2]]),
+        el('h2', {class: 'ph-now-t', text: HN[hn][1]}),
+        el('p', {class: 'ph-now-la', lang: 'la', text: LA[hn]}),
+        el('a', {class: 'ph-pray', href: href(hn)}, ['Pray ' + HN[hn][1]])]);
+      dayEl.appendChild(now);
+      // where you left off, in the last half day (js/ui.js keeps it)
+      try {
+        var lp = JSON.parse(localStorage.getItem('lastPlace') || 'null');
+        if (lp && Date.now() - lp.t < 12 * 3600e3 && lp.href) {
+          var bar = el('span', {class: 'ph-cont-bar', 'aria-hidden': 'true'}); bar.style.setProperty('--pct', (+lp.pct || 0) + '%');
+          dayEl.appendChild(el('a', {class: 'ph-cont', href: lp.href}, [el('span', {class: 'ph-cont-k', text: 'Continue'}), el('span', {class: 'ph-cont-t', text: lp.label}), bar]));
+        }
+      } catch (e) {}
+      // the whole day: the Hours in order, and the Mass after Terce
+      dayEl.appendChild(el('div', {class: 'ph-dhead'}, [el('h2', {class: 'ph-h', text: 'The day'}), el('a', {class: 'ph-ordo', href: 'ordo.html#' + iso(t), text: 'Daily Ordo'})]));
+      var ol = el('ol', {class: 'ph-tl'});
+      function item(cls, when, name, sub, link, extra) {
+        var a = el('a', {class: 'ph-tn', href: link}, [el('span', {class: 'ph-tw', text: when}), el('span', {class: 'ph-tnm'}, [name, sub ? el('small', {text: sub}) : null]), extra || null]);
+        var li = el('li', {class: 'ph-ti ' + cls}, [el('span', {class: 'ph-node', 'aria-hidden': 'true'}), a]);
+        if (/\bnow\b/.test(cls)) a.setAttribute('aria-current', 'time');
+        ol.appendChild(li);
+      }
+      HN.forEach(function (h, i) {
+        item(i < hn ? 'past' : i === hn ? 'now' : 'later', h[2], h[1], LA[i], href(i));
+        if (i === 3) item('mass' + (mpast ? ' past' : ''), 'Mass', x.en || x.la || 'The Mass', x.en && x.la && x.en !== x.la ? x.la : (x.rank || ''), massHref(t, x), dotEl(x.color));
+      });
+      dayEl.appendChild(ol);
+      // the week: seven days from today, each to its Mass
+      weekEl.appendChild(el('h2', {class: 'ph-h', text: 'This week'}));
+      var wr = el('div', {class: 'ph-wrow'});
+      for (var w = 0; w < 7; w++) {
+        var dt = plus(t, w), xx = info(dt);
+        var a = el('a', {class: 'ph-wd' + (w ? '' : ' on'), href: massHref(dt, xx), title: [xx.la, xx.en].filter(Boolean).join(' — ')}, [
+          el('span', {class: 'ph-wdn', text: w ? WD[dt.getDay()] : 'Today'}), el('span', {class: 'ph-wdd', text: String(dt.getDate())}), dotEl(xx.color),
+          el('span', {class: 'ph-wdt', text: shortName(dt, xx) || '—'})]);
+        if (!w) a.setAttribute('aria-current', 'date');
+        wr.appendChild(a);
+      }
+      weekEl.appendChild(wr);
+    }
+    if (day) { day.parentNode.insertBefore(dayEl, day.nextSibling); }
+    main.insertBefore(weekEl, hrs);
+    drawDay();
+    d.addEventListener('visibilitychange', function () { if (d.visibilityState === 'visible') drawDay(); });
+    setInterval(drawDay, 60000);
+  })();
+
+  // ---- Booklets on a phone (Joe, 17 Dec 2026: "redesign, not reskin"): the day as a calendar leaf, the Mass as a
+  // row, the six books as a grid of cards that press the builder's own tabs, the options as one wide row
+  if (path === 'booklet.html') (function () {
+    var IC = {
+      choir: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+      priest: '<path d="M7 3h10c0 5-2 8-5 8s-5-3-5-8z"/><path d="M12 11v7"/><path d="M8 21h8"/><path d="M9 18h6"/>',
+      cong: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c3 .2 6 2.2 6 5.5"/>',
+      read: '<path d="M2 5c3-1 6-1 10 1 4-2 7-2 10-1v14c-3-1-6-1-10 1-4-2-7-2-10-1z"/><path d="M12 6v14"/>',
+      sheet: '<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h8M9 17h6"/>',
+      office: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'};
+    var SUB = {choir: 'Chant for the singers', priest: 'The celebrant’s missal', cong: 'Latin and English for the people',
+      read: 'Epistle and Gospel, chanted', sheet: 'The propers on one page', office: 'The Office of the day'};
+    var LONG = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings', sheet: 'Propers Sheet', office: 'Office Booklet'};
+    function build() {
+      var head = d.querySelector('#bld.bv .bv-head'), books = head && head.querySelector('.bv-books');
+      if (!head || !books || head.querySelector('.ph-bkg')) return !!(head && head.querySelector('.ph-bkg'));
+      // the day: a calendar leaf beside the feast
+      var line = head.querySelector('.bv-dayline'), leaf = el('div', {class: 'ph-leaf', 'aria-hidden': 'true'}, [
+        el('span', {class: 'ph-leaf-m'}), el('span', {class: 'ph-leaf-n'}), el('span', {class: 'ph-leaf-w'})]);
+      var card = el('div', {class: 'ph-bkday'}, [leaf]);
+      if (line) { line.parentNode.insertBefore(card, line); card.appendChild(line); }
+      // the Mass: a labelled row
+      var sel = head.querySelector('.bv-sel');
+      if (sel) { var row = el('label', {class: 'ph-bkmass'}, [el('span', {class: 'ph-bkmass-k', text: 'Mass'})]); sel.parentNode.insertBefore(row, sel); row.appendChild(sel); }
+      // the books
+      var grid = el('div', {class: 'ph-bkg', role: 'group', 'aria-label': 'Booklet'});
+      [].forEach.call(books.querySelectorAll('.bld-tab'), function (t) {
+        var b = t.getAttribute('data-b');
+        var c = el('button', {type: 'button', class: 'ph-bkc', 'data-b': b}, [
+          el('span', {class: 'ph-bkc-i'}), el('span', {class: 'ph-bkc-n', text: LONG[b] || t.textContent}), el('span', {class: 'ph-bkc-s', text: SUB[b] || ''})]);
+        c.firstChild.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (IC[b] || '') + '</svg>';
+        c.addEventListener('click', function () { t.click(); });
+        grid.appendChild(c);
+      });
+      var rowEl = head.querySelector('.bv-row');
+      rowEl.parentNode.insertBefore(el('h2', {class: 'ph-bkh', text: 'Which booklet'}), rowEl);
+      rowEl.parentNode.insertBefore(grid, rowEl);
+      function sync() {
+        [].forEach.call(books.querySelectorAll('.bld-tab'), function (t) {
+          var c = grid.querySelector('[data-b="' + t.getAttribute('data-b') + '"]'); if (!c) return;
+          c.classList.toggle('on', t.getAttribute('aria-selected') === 'true'); c.setAttribute('aria-pressed', t.getAttribute('aria-selected') === 'true' ? 'true' : 'false');
+          c.disabled = t.disabled;
+        });
+        // the leaf: month, day and weekday from the builder's own date line
+        var sp = line && line.querySelector('span'), m = sp && /^(\w+), (\d+) (\w+)/.exec(sp.textContent.trim());
+        function put(e, v) { if (e.textContent !== v) e.textContent = v; }
+        if (m) { put(leaf.children[0], m[3].slice(0, 3)); put(leaf.children[1], m[2]); put(leaf.children[2], m[1].slice(0, 3)); }
+        var dot = line && line.querySelector('.bld-dot'), lc = (dot && dot.style.background) || '#9c1b26';
+        if (leaf.style.getPropertyValue('--lc') !== lc) leaf.style.setProperty('--lc', lc);
+      }
+      sync();
+      // watch only the builder's own tabs and date line, never the cards and leaf this writes
+      var mo = new MutationObserver(sync);
+      mo.observe(books, {subtree: true, attributes: true, attributeFilter: ['aria-selected', 'disabled']});
+      if (line) mo.observe(line, {subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['style']});
+      var main = d.querySelector('#bld.bv .bv-main');
+      if (main && !main.querySelector('.ph-bkh')) main.insertBefore(el('h2', {class: 'ph-bkh ph-bkpv', text: 'Preview'}), main.firstChild);
+      return true;
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+
+  // ---- the chant library on a phone: the season's chants first, as a picture, then the kinds, then the year as cards
+  if (path === 'library.html') (function () {
+    function easter(y) {   // the Gregorian computus
+      var a = y % 19, b = Math.floor(y / 100), c = y % 100, dd = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
+        h = (19 * a + b - dd - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 114);
+      return new Date(y, Math.floor((h + l - 7 * m + 114) / 31) - 1, ((h + l - 7 * m + 114) % 31) + 1);
+    }
+    function season(t) {
+      var y = t.getFullYear(), day = 864e5, E = easter(y), xmas = new Date(y, 11, 25);
+      var adv = new Date(xmas - ((xmas.getDay() || 7) + 21) * day);   // the fourth Sunday before Christmas
+      if (t >= adv && t < xmas) return 'Advent';
+      if (t >= xmas || t < new Date(+E - 46 * day)) return 'Christmas';
+      if (t < E) return 'Lent';
+      if (t < new Date(+E + 56 * day)) return 'Easter';
+      return 'After Pentecost';
+    }
+    var ART = {Advent: 'aic45447', Christmas: 'aic184371', Lent: 'aic11056', Easter: 'aic3852', 'After Pentecost': 'aic71543'};
+    function build() {
+      var home = d.querySelector('main.lbx .lbx-homev'), cards = home && home.querySelector('.lbx-cards');
+      if (!cards || home.querySelector('.ph-lseas')) return;
+      var name = season(new Date()), yb = [].filter.call(home.querySelectorAll('.lbx-yb'), function (b) { return b.textContent.trim() === name; })[0];
+      if (!yb) return;
+      var hero = el('button', {type: 'button', class: 'ph-lseas', style: '--tile:url(art/pd/thumb/' + ART[name] + '.jpg)'}, [
+        el('span', {class: 'ph-lseas-k', text: 'In season'}), el('span', {class: 'ph-lseas-t', text: 'Chants for ' + (name === 'After Pentecost' ? 'the time after Pentecost' : name)}),
+        el('span', {class: 'ph-lseas-go', text: 'Open'})]);
+      hero.addEventListener('click', function () { yb.click(); });
+      home.insertBefore(hero, cards);
+      home.insertBefore(el('h2', {class: 'lbx-h2 ph-lbrowse', text: 'Browse'}), cards);
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+
+  // ---- Settings on a phone, as a phone's own Settings: the app card first, then grouped rows, each with its icon
+  if (path === 'settings.html') (function () {
+    var I = {
+      'Language': ['#2f6fd6', '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>'],
+      'Readings in English': ['#d9822b', '<path d="M2 5c3-1 6-1 10 1 4-2 7-2 10-1v14c-3-1-6-1-10 1-4-2-7-2-10-1z"/><path d="M12 6v14"/>'],
+      'Rubrics in the booklets': ['#c0392b', '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>'],
+      'Calendar': ['#9c1b26', '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'],
+      'Text size': ['#4a5bd4', '<path d="M4 18 9 6l5 12M5.8 14h6.4"/><path d="M15 18l3-7 3 7M15.8 16h4.4"/>'],
+      'Night': ['#3d3a8c', '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'],
+      'Animations': ['#8e44ad', '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>'],
+      'Play buttons on chants': ['#2e9b57', '<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/>'],
+      'Take the tour': ['#1f9aa8', '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>'],
+      'Starting choices': ['#7a7a80', '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>'],
+      'What’s new': ['#e0a400', '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'],
+      'Send feedback': ['#2e9b57', '<path d="M4 5h16v11H9l-5 4z"/>'],
+      'Report an error': ['#d9822b', '<path d="M5 21V4h12l-2 4 2 4H5"/>'],
+      'Clear history': ['#7a7a80', '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'],
+      'Reset all settings': ['#c0392b', '<path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.6"/><path d="M4 4v4.6h4.6"/>']};
+    function build() {
+      var body = d.getElementById('setBody'); if (!body || body.getAttribute('data-ph')) return;
+      if (!body.querySelector('.set-n')) return;
+      body.setAttribute('data-ph', '1');
+      [].forEach.call(body.querySelectorAll('.set-n'), function (n) {
+        var k = n.textContent.trim(), ic = I[k], l = n.closest('.set-l'); if (!ic || !l) return;
+        var sp = el('span', {class: 'ph-si', 'aria-hidden': 'true', style: 'background:' + ic[0]});
+        sp.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + ic[1] + '</svg>';
+        l.insertBefore(sp, l.firstChild);
+      });
+      // the app card leads, with the app's own icon
+      var card = body.querySelector('.app-card'), grp = card && card.closest('.set-grp');
+      if (grp && window.matchMedia && matchMedia('(max-width: 767px)').matches) {
+        body.insertBefore(grp, body.firstChild); grp.classList.add('ph-appgrp');
+        var h = card.querySelector('h2');
+        if (h) h.parentNode.insertBefore(el('img', {class: 'ph-appicon', src: 'icon-192.png', alt: '', width: '64', height: '64'}), h);
+      }
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+
+  // ---- the Daily Ordo on a phone: each day a card, its date as a badge in the day's colour, the Mass's notes as chips
+  if (path === 'ordo.html') (function () {
+    var list = d.getElementById('odList'); if (!list) return;
+    var now = new Date(), WD = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+    function deco() {
+      [].forEach.call(list.querySelectorAll('article.od-d'), function (a) {
+        if (a.querySelector('.ph-odd')) return;
+        var dt = a.querySelector('.od-dt'), m = dt && /^(\w+)\s+(\d+)\s+(\w+)/.exec(dt.textContent.trim()); if (!m) return;
+        var dot = a.querySelector('.od-dot'), col = (dot && dot.style.background) || '#9c1b26';
+        var badge = el('div', {class: 'ph-odd', 'aria-hidden': 'true', style: '--lc:' + col}, [
+          el('span', {class: 'ph-odd-w', text: m[1].slice(0, 3)}), el('span', {class: 'ph-odd-n', text: m[2]}), el('span', {class: 'ph-odd-m', text: m[3].slice(0, 3)})]);
+        a.insertBefore(badge, a.firstChild);
+        var body = el('div', {class: 'ph-odb'}); while (badge.nextSibling) body.appendChild(badge.nextSibling); a.appendChild(body);
+        if (+m[2] === now.getDate() && m[1].slice(0, 3) === WD[now.getDay()]) a.classList.add('ph-today');
+        // the notes of each line, one chip each, beside the line as written (shown in its place on a phone only)
+        [].forEach.call(a.querySelectorAll('.od-l .od-v'), function (v) {
+          var parts = v.textContent.split(' · '); if (parts.length < 2) return;
+          var ch = el('span', {class: 'ph-chips', 'aria-hidden': 'true'});
+          parts.forEach(function (t) { ch.appendChild(el('span', {class: 'ph-chip' + (/^no /.test(t) ? ' off' : ''), text: t})); });
+          v.parentNode.appendChild(ch); v.classList.add('ph-has-chips');
+        });
+      });
+    }
+    deco(); new MutationObserver(deco).observe(list, {childList: true});
+  })();
+
+  // ---- the library's books on a phone: each opens on a cover, its picture matched to the book, the title over it
+  (function () {
+    var COV = {'psalms.html': ['aic71543', 'The psalms, sung'], 'prayers.html': ['aic14691', 'For the priest'], 'processions.html': ['aic16231', 'Processionarium O.P.'],
+      'rubrics.html': ['aic81782', 'Missale O.P.'], 'caeremoniale.html': ['aic45507', 'Of the Order, 1869'], 'breviary-rubrics.html': ['aic55565', 'Breviarium O.P.'],
+      'about.html': ['aic16434', 'Dominican Rite'], 'status.html': ['aic7076', 'Dominican Rite']};
+    var c = COV[path]; if (!c || !matchMedia('(max-width: 767px)').matches) return;
+    function build() {
+      if (d.querySelector('.ph-bcov h1')) return true;
+      var old = d.querySelector('.ph-bcov'); if (old) old.remove();
+      var h = [].filter.call(d.querySelectorAll('.content h1, main h1'), function (x) { return !x.closest('.top'); })[0]; if (!h) return false;
+      var cov = el('div', {class: 'ph-bcov', style: '--art:url(art/pd/thumb/' + c[0] + '.jpg)'}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
+      h.parentNode.insertBefore(cov, h); cov.appendChild(h);
+      d.body.classList.add('ph-libbook');
+      return true;
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+
+  // ---- Today themed by the day's own picture (Joe, 17 Dec 2026: "theme the entire today page with artwork for each day ... make
+  // sure the art goes with the thing"). On a phone, the picture is chosen from what the day is: its feast, the Gospel of its Mass,
+  // or (where the site has no painting of that) its season; the whole page then takes its colours from the picture. Each picture
+  // is a public-domain work already on the site (art/pd/CREDITS.md); PAL holds each one's main colour, worked out from the image.
+  // (Joseph, 17 Dec 2026: "build the entire website around that theme, every window, settings bar, everything", the computer too):
+  // every page takes the day's picture and colours (body.th-day); Today on a phone also opens on the picture (body.ph-themed).
+  // A booklet set for print (?b=) stays on paper.
+  if (!/[?&]b=/.test(location.search)) (function () {
+    var TODAY = path === 'today.html' && window.matchMedia && matchMedia('(max-width: 767px)').matches;
+    // (Joseph, 17 Dec 2026: "Just push the phone version"): the day's painting and colours go live on a phone only;
+    // a computer or tablet keeps the site's own look until he says otherwise
+    var PH = window.matchMedia ? matchMedia('(max-width: 767px)') : null, meta0 = d.querySelector('meta[name="theme-color"]');
+    meta0 = meta0 ? meta0.getAttribute('content') : null;
+    function phone() { return !!(PH && PH.matches); }
+    function off() {
+      body.classList.remove('th-day'); d.documentElement.classList.remove('th-day'); done = ''; curH = 0;
+      Array.prototype.forEach.call(d.querySelectorAll('.th-rail, .th-set'), function (f) { f.parentNode.removeChild(f); });
+      var m = d.querySelector('meta[name="theme-color"]'); if (m && meta0 !== null) m.setAttribute('content', meta0);
+    }
+    var PAL = {aic105719: '#b9906d', aic11056: '#aaa892', aic14448: '#beb5a6', aic14691: '#7a5e36', aic16231: '#b58b50', aic16434: '#806949',
+      aic184371: '#8d5d43', aic19559: '#a9a590', aic25770: '#917240', aic3675: '#c1bda2', aic3852: '#bbb89f', aic4214: '#bab09f',
+      aic45447: '#968f76', aic45507: '#a89981', aic45517: '#c1a785', aic55565: '#cea77c', aic68: '#b5af9b', aic6993: '#b8af8e',
+      aic7076: '#c8b385', aic71543: '#a45d1e', aic81258: '#b6ab98', aic81782: '#6c5637', aic95393: '#895936'};
+    var WHO = {aic45447: ['The Annunciation', 'Federico Barocci'], aic71543: ['A prophet, from a Gradual', 'Silvestro dei Gherarducci'],
+      aic184371: ['The Nativity', 'Fra Bartolommeo, O.P.'], aic11056: ['Calvary', 'Albrecht Dürer'], aic105719: ['Man of Sorrows', 'Woodcut, 1465/70'],
+      aic81782: ['The Last Supper', 'after Raphael'], aic25770: ['The Crucifixion', 'Francescuccio Ghissi'], aic19559: ['The Lamentation', 'Albrecht Dürer'],
+      aic3852: ['Christ blessing', 'Martin Schongauer'], aic16434: ['Virgin and Child with Saints Dominic and Hyacinth', 'Giovanni Battista Tiepolo'],
+      aic6993: ['The Vision of Saint Dominic', 'attributed to Luca Giordano'], aic3675: ['Saint Peter Martyr', 'metal cut, c. 1450'],
+      aic68: ['Saint John the Evangelist', 'Paolo Farinati'], aic4214: ['The Prophet Moses', 'Baccio Baldini'], aic14691: ['A bishop at Mass', 'Master Honoré'],
+      aic95393: ['The Annunciation, from a choir book', 'Italian, 15th century']};
+    // [test on the day, picture, why it goes with the day]
+    var RULES = [
+      [function (t, x) { return t.getMonth() === 11 && t.getDate() >= 17 && t.getDate() <= 24; }, 'aic45447',
+        'From 17 December the O antiphons are sung at Vespers, and this week’s Gospels are the Annunciation and the Visitation.'],
+      [function (t, x) { return /^Adv/.test(x.key || ''); }, 'aic71543', 'Advent: the prophets foretell his coming.'],
+      [function (t, x) { return /Nativ|Christmas/i.test(x.en || ''); }, 'aic184371', 'The Nativity of the Lord.'],
+      [function (t, x) { return /John.*Evangelist/i.test(x.en || ''); }, 'aic68', 'Saint John, Apostle and Evangelist.'],
+      [function (t, x) { return /Dominic/i.test(x.en || ''); }, 'aic6993', 'Our holy father Dominic.'],
+      [function (t, x) { return /Peter Martyr/i.test(x.en || ''); }, 'aic3675', 'Saint Peter Martyr.'],
+      [function (t, x) { return /Annunciation/i.test(x.en || ''); }, 'aic45447', 'The Annunciation of the Lord.'],
+      [function (t, x) { return /Blessed Virgin|Our Lady|Rosary|Assumption|Immaculate/i.test(x.en || ''); }, 'aic16434', 'A feast of Our Lady.'],
+      [function (t, x) { return /Corpus Christi/i.test(x.en || '') || x.key === 'Quad6h'; }, 'aic81782', 'The Lord’s Supper.'],
+      [function (t, x) { return x.key === 'Quad6f'; }, 'aic25770', 'Good Friday: the Crucifixion.'],
+      [function (t, x) { return x.key === 'Quad6s'; }, 'aic19559', 'Holy Saturday: the Lord in the tomb.'],
+      [function (t, x) { return /^Quad[56]/.test(x.key || ''); }, 'aic105719', 'Passiontide.'],
+      [function (t, x) { return /^Quad/.test(x.key || '') || /Lent|Ash Wednesday|Septuagesima|Sexagesima|Quinquagesima/i.test(x.en || ''); }, 'aic11056', 'Lent: the road to Calvary.'],
+      [function (t, x) { return /^(Pasc|Asc)/.test(x.key || '') || x.key === 'Pent0'; }, 'aic3852', 'Eastertide: the risen Christ.'],
+      [function (t, x) { return /^Pent\d/.test(x.key || ''); }, 'aic3852', 'The time after Pentecost: Christ teaching and blessing.'],
+      [function (t, x) { return /^(Nat|Epi)/.test(x.key || ''); }, 'aic184371', 'Christmastide.'],
+      [function () { return true; }, 'aic14691', 'The Mass of the day.']];
+    function hsl(hex) {
+      var r = parseInt(hex.slice(1, 3), 16) / 255, g = parseInt(hex.slice(3, 5), 16) / 255, b = parseInt(hex.slice(5, 7), 16) / 255;
+      var mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2, h = 0, s = 0, dd = mx - mn;
+      if (dd) { s = dd / (1 - Math.abs(2 * l - 1)); h = mx === r ? ((g - b) / dd) % 6 : mx === g ? (b - r) / dd + 2 : (r - g) / dd + 4; h = (h * 60 + 360) % 360; }
+      return [h, s];
+    }
+    // where a page has no calendar of its own (the books, Settings), the day is worked out from the date alone: Easter, and the
+    // seasons and the few feasts that have their own picture (the pages that have the calendar ask it, and those are the same days)
+    function easter(y) {
+      var a = y % 19, b = Math.floor(y / 100), c = y % 100, dd = Math.floor(b / 4), e = b % 4, f = Math.floor((b + 8) / 25), g = Math.floor((b - f + 1) / 3),
+        h = (19 * a + b - dd - g + 15) % 30, i = Math.floor(c / 4), k = c % 4, l = (32 + 2 * e + 2 * i - h - k) % 7, m = Math.floor((a + 11 * h + 22 * l) / 451),
+        n = h + l - 7 * m + 114;
+      return new Date(y, Math.floor(n / 31) - 1, n % 31 + 1);
+    }
+    function guess(t) {
+      var y = t.getFullYear(), mo = t.getMonth() + 1, da = t.getDate(), md = mo * 100 + da;
+      var DAY = 864e5, e = Math.round((t - easter(y)) / DAY);
+      var FIX = {1225: 'The Nativity of the Lord', 1227: 'Saint John, Apostle and Evangelist', 325: 'The Annunciation', 804: 'Our Holy Father Dominic',
+        429: 'Saint Peter Martyr', 815: 'The Assumption of the Blessed Virgin Mary', 1208: 'The Immaculate Conception', 1007: 'The Most Holy Rosary'};
+      var adv = new Date(y, 10, 27); adv.setDate(27 + (7 - adv.getDay()) % 7);
+      var key = '';
+      if (md >= 1225 || md <= 113) key = 'Nat';
+      else if (t >= adv) key = 'Adv';
+      else if (e === -3) key = 'Quad6h'; else if (e === -2) key = 'Quad6f'; else if (e === -1) key = 'Quad6s';
+      else if (e >= -14 && e < 0) key = 'Quad5';
+      else if (e >= -46 && e < -14) key = 'Quad1';
+      else if (e >= -63 && e < -46) key = 'Septuag';
+      else if (e >= 0 && e < 49) key = 'Pasc';
+      else if (e === 49) key = 'Pent0';
+      else if (e === 60) return {key: 'Pent1', en: 'Corpus Christi'};
+      else if (e > 49) key = 'Pent' + Math.ceil((e - 49) / 7);
+      else key = 'Post';
+      var en = FIX[md] || (key === 'Septuag' ? 'Septuagesima' : '');
+      if (en && /^Quad[56]/.test(key) && md === 325) en = '';
+      return {key: key, en: en};
+    }
+    var body = d.body, done = '';
+    // a page with the calendar keeps its choice for the day, so a page without one shows the same picture
+    function ymd(t) { return t.getFullYear() + '-' + (t.getMonth() + 1) + '-' + t.getDate(); }
+    function pick(t) {
+      var P = window.ProprOP, x, i, mem = {}, real = !!(P && P.dayInfo);
+      try { mem = JSON.parse(localStorage.getItem('thPick') || '{}') || {}; } catch (e) {}
+      try { x = real ? P.dayInfo(t) || {} : guess(t); } catch (e) { x = guess(t); real = false; }
+      if (!real && mem[ymd(t)] != null && RULES[mem[ymd(t)]]) return [RULES[mem[ymd(t)]], {key: 'm' + mem[ymd(t)]}];
+      for (i = 0; i < RULES.length - 1; i++) { try { if (RULES[i][0](t, x)) break; } catch (e) {} }
+      if (real && mem[ymd(t)] !== i) {
+        mem[ymd(t)] = i; var ks = Object.keys(mem); if (ks.length > 40) ks.slice(0, ks.length - 40).forEach(function (k) { delete mem[k]; });
+        try { localStorage.setItem('thPick', JSON.stringify(mem)); } catch (e) {}
+      }
+      return [RULES[i], x];
+    }
+    // each day of the week on its own picture
+    function week() {
+      Array.prototype.forEach.call(d.querySelectorAll('.ph-wd:not([data-th])'), function (a) {
+        var m = /[&?#]d=(\d{4})-(\d\d)-(\d\d)/.exec(a.getAttribute('href') || ''), t = m ? new Date(+m[1], m[2] - 1, +m[3]) : null;
+        a.setAttribute('data-th', '');
+        if (!t) return;
+        var f = pick(t)[0][1], hs = hsl(PAL[f] || '#968f76');
+        a.style.setProperty('--wd-art', 'url("art/pd/thumb/' + f + '.jpg")');
+        a.style.setProperty('--wd-h', String(Math.round(hs[0])));
+      });
+    }
+    function theme() {
+      if (!phone()) { if (d.documentElement.classList.contains('th-day')) off(); return; }
+      var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+      var pr = pick(t), r = pr[0], x = pr[1];
+      if (TODAY) week();
+      if (done === r[1] + x.key && (!TODAY || d.querySelector('.ph-thcap'))) return;
+      var hs = hsl(PAL[r[1]] || '#968f76'), h = Math.round(hs[0]), s = hs[1];
+      var sat = Math.min(.55, Math.max(.32, s * 2.6));
+      var root = d.documentElement.style;
+      root.setProperty('--th-art', 'url("art/pd/' + r[1] + '.jpg")');
+      root.setProperty('--th-thumb', 'url("art/pd/thumb/' + r[1] + '.jpg")');
+      root.setProperty('--th-h', String(h));
+      root.setProperty('--th-s', Math.round(sat * 100) + '%');
+      body.classList.add('th-day');
+      d.documentElement.classList.add('th-day');
+      bar(h);
+      // the day's picture, named, wherever a page has room for it (the menu, Settings, the side of a computer's page)
+      Array.prototype.forEach.call(d.querySelectorAll('.th-name'), function (n) { var w = WHO[r[1]] || ['', '']; n.textContent = w[0] + (w[1] ? ' · ' + w[1] : ''); });
+      figs(r);
+      if (!TODAY) { done = r[1] + x.key; return; }
+      body.classList.add('ph-themed');
+      var cap = d.querySelector('.ph-thcap');
+      if (!cap) {
+        cap = el('figure', {class: 'ph-thcap hide-print'}, [el('span', {class: 'ph-thpic', 'aria-hidden': 'true'}),
+          el('figcaption', {}, [el('b'), el('span', {class: 'ph-thby'}), el('span', {class: 'ph-thwhy'})])]);
+        var wk = d.querySelector('.ph-week'); if (wk && wk.parentNode) wk.parentNode.insertBefore(cap, wk); else return;
+      }
+      done = r[1] + x.key;
+      var w = WHO[r[1]] || ['', ''];
+      cap.querySelector('b').textContent = w[0]; cap.querySelector('.ph-thby').textContent = w[1]; cap.querySelector('.ph-thwhy').textContent = r[2];
+    }
+    // the day's picture, named: at the foot of the computer's rail, and at the head of Settings with why it is the day's
+    function figs(r) {
+      var w = WHO[r[1]] || ['', ''];
+      var tools = d.querySelector('body.shell .top-tools'), f = d.querySelector('.th-rail');
+      if (tools && !f) {
+        f = el('figure', {class: 'th-rail hide-print'}, [el('span', {class: 'th-railpic', 'aria-hidden': 'true'}),
+          el('figcaption', {}, [el('span', {class: 'th-k', text: 'Today’s picture'}), el('b'), el('span', {class: 'th-by'})])]);
+        tools.insertBefore(f, tools.firstChild);
+      }
+      if (f) { f.querySelector('b').textContent = w[0]; f.querySelector('.th-by').textContent = w[1]; f.title = r[2]; }
+      var page = path === 'settings.html' && d.getElementById('settings'), g = d.querySelector('.th-set');
+      if (page && !g) {
+        g = el('figure', {class: 'th-set hide-print'}, [el('span', {class: 'th-setpic', 'aria-hidden': 'true'}),
+          el('figcaption', {}, [el('span', {class: 'th-k', text: 'Today’s picture'}), el('b'), el('span', {class: 'th-by'}), el('span', {class: 'th-why'})])]);
+        var lede = page.querySelector('.set-lede');
+        if (lede) lede.parentNode.insertBefore(g, lede.nextSibling); else page.insertBefore(g, page.firstChild);
+      }
+      if (g) { g.querySelector('b').textContent = w[0]; g.querySelector('.th-by').textContent = w[1]; g.querySelector('.th-why').textContent = r[2]; }
+    }
+    // the browser's own bar takes the colour of the site's top bar: the painted night on Today's phone page, else the day's tint
+    var curH = 0;
+    function bar(h) {
+      curH = h;
+      var m = d.querySelector('meta[name="theme-color"]'), dark = d.documentElement.getAttribute('data-theme') === 'dark';
+      if (m) m.setAttribute('content', TODAY || dark ? 'hsl(' + h + ' 22% 9%)' : 'hsl(' + h + ' 28% 90%)');
+    }
+    theme();
+    try { new MutationObserver(function () { if (curH) setTimeout(function () { bar(curH); }, 0); }).observe(d.documentElement, {attributes: true, attributeFilter: ['data-theme']}); } catch (e) {}
+    if (TODAY) new MutationObserver(function () { if (!d.querySelector('.ph-thcap')) theme(); else week(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true});
+    else if (!window.ProprOP) d.addEventListener('DOMContentLoaded', function () { done = ''; theme(); });
+    setInterval(theme, 60000);
+    if (PH) { var onPh = function () { done = ''; theme(); }; if (PH.addEventListener) PH.addEventListener('change', onPh); else if (PH.addListener) PH.addListener(onPh); }
+  })();
+
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
   // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');
@@ -291,7 +1044,7 @@
   function group(title, kids, hint) { return el('section', {class: 'grp'}, [el('h3', {text: title})].concat(kids.filter(Boolean)).concat(hint ? [hint] : [])); }
   function selText(id) { var x = d.getElementById(id); if (!x || x.closest('[hidden]') || !x.options || x.selectedIndex < 0) return ''; var t = x.options[x.selectedIndex].text; return /^(None|Automatic|From the date)/.test(t) ? '' : t; }
   function click(seg, v) { if (!seg) return; var b = seg.querySelector('[data-v="' + v + '"]'); if (b && b.getAttribute('aria-checked') !== 'true') { b.click(); return true; } return false; }
-  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} if (k === 'role') roleMark(); }
   function load(k) { try { return localStorage.getItem(k) || ''; } catch (e) { return ''; } }
   var segCal = d.getElementById('segCal'), calHint = d.getElementById('calHint'), oldCalSec = segCal && segCal.closest('.sh-sec');
   var segLang = d.getElementById('segLang'), segRub = d.getElementById('segRub'), segForm = d.getElementById('segForm'), rubopts = d.getElementById('rubopts');
@@ -356,7 +1109,13 @@
   chkOrd.addEventListener('change', function () { store('pewsOrd', chkOrd.checked ? '' : 'off'); redraw(); });
   var ordRow = sw('Show the Ordinary', 'The Order of Mass and the Kyrie, Gloria, Credo, Sanctus, Agnus Dei; off: the Proper only', chkOrd);
   ordRow.hidden = load('role') !== 'pews';
-  body.appendChild(el('section', {class: 'grp grp-sent'}, [sentence, formHint, ordRow]));
+  // Practice in the panel too: on a phone the row of buttons under the title is gone, so the panel holds all three
+  // (Joseph, 16 Dec 2026: the phone "should not have options, it should look basic")
+  var chkPrac = el('input', {type: 'checkbox', id: 'chkPractice'});
+  chkPrac.addEventListener('change', function () { practice(chkPrac.checked); });
+  var pracRow = sw('Practice mode', 'Large type, only the Mass on the screen, and the screen kept on', chkPrac);
+  pracRow.classList.add('sh-prac');
+  body.appendChild(el('section', {class: 'grp grp-sent'}, [sentence, formHint, ordRow, pracRow]));
   var hiddenCtl = el('div', {hidden: ''}, [roleSeg, formSeg, segLang, segCal, calHint].filter(Boolean));
   body.appendChild(hiddenCtl);
   function syncSentence() {
@@ -491,7 +1250,8 @@
     wrap.appendChild(btn); wrap.appendChild(list);
     wrap.set = function (v) {
       var it = items.filter(function (x) { return x[0] === v; })[0];
-      btn.querySelector('b').textContent = it ? it[1] : 'choose';
+      btn.querySelector('b').textContent = it ? it[1] : label === 'I am' ? 'Choose your part' : 'Choose';
+      btn.classList.toggle('who-none', !it);   // (then the label alone, not "I am choose": 16 Dec 2026)
       list.querySelectorAll('button').forEach(function (o) { o.setAttribute('aria-checked', String(o.getAttribute('data-v') === v)); });
     };
     return wrap;
@@ -513,6 +1273,7 @@
     var lb = segLang && segLang.querySelector('[aria-checked="true"]'), lv = lb ? lb.getAttribute('data-v') : (window.OPLang ? OPLang.get() : 'tap');
     whoLang.set(lv || 'tap');
     var al = d.body.classList.contains('practice'); altarB.setAttribute('aria-pressed', al); altarB.classList.toggle('on', al);
+    chkPrac.checked = al;
   }
   // practice mode (Joseph, 4 Dec 2026: "call it practice mode"): the type larger, the contrast higher, and the screen kept
   // awake while the page is open

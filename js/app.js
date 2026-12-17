@@ -2074,7 +2074,7 @@
       secs.push(sec);
       nav.appendChild(el('a', {href: '#' + sec.id, 'data-for': sec.id, text: t, onclick: function (e) {
         e.preventDefault();
-        var top = sec.getBoundingClientRect().top + window.scrollY - (nav.getBoundingClientRect().height + (($('.top') || {}).offsetHeight || 0)) - 6;
+        var top = sec.getBoundingClientRect().top + window.scrollY - (nav.getBoundingClientRect().height + barH()) - 6;
         window.scrollTo({top: top, behavior: 'smooth'});
       }}));
     });
@@ -2083,12 +2083,12 @@
     var edges = function () { var x = nav.scrollLeft, more = nav.scrollWidth - nav.clientWidth; nav.classList.toggle('fl', x > 2); nav.classList.toggle('fr', more - x > 2); };
     if (!nav.__edges) { nav.__edges = edges; nav.addEventListener('scroll', function () { nav.__edges(); }, {passive: true}); window.addEventListener('resize', function () { nav.__edges(); }); }
     nav.__edges = edges; edges();
-    var th = ($('.top') || {}).offsetHeight || 0;
+    var th = barH();
     document.documentElement.style.setProperty('--toph', th + 'px');
     if (!('IntersectionObserver' in window)) return;
     jumpObs = new IntersectionObserver(function (ents) {
-      ents.forEach(function (e) {
-        if (!e.isIntersecting) return;
+      // (the highest part in the band, when several come into it at once: 16 Dec 2026)
+      ents.filter(function (e) { return e.isIntersecting; }).sort(function (a, b) { return b.boundingClientRect.top - a.boundingClientRect.top; }).forEach(function (e) {
         var a = nav.querySelector('a[data-for="' + (e.target.getAttribute('data-jump') || e.target.id) + '"]');
         if (!a) return;
         Array.prototype.forEach.call(nav.querySelectorAll('a.on'), function (x) { x.classList.remove('on'); });
@@ -2098,7 +2098,13 @@
       });
     }, {rootMargin: '-' + (th + 60) + 'px 0px -65% 0px'});
     secs.forEach(function (s2) { jumpObs.observe(s2); });
+    // at the top of the page, before any part reaches the band, the first part is the one being read (16 Dec 2026)
+    if (window.scrollY < 40 && !nav.querySelector('a.on') && nav.querySelector('a')) nav.querySelector('a').classList.add('on');
   }
+
+  // the height of the menu over the page: none where the menu is the side rail (a tablet or a computer), so the parts bar
+  // marks the part being read and a tap on a part lands on it (16 Dec 2026)
+  function barH() { var t = $('.top'); if (!t) return 0; var r = t.getBoundingClientRect(); return r.width < window.innerWidth / 2 ? 0 : t.offsetHeight; }
 
   var ordIdUsed = false;
   // the processions the Processions page carries for a day of Mass (both calendars)

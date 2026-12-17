@@ -164,7 +164,6 @@ gabc/op-m39-praef-trinitate-solemn.gabc
 gabc/op-tone-asperges-or.gabc
 gabc/op-tone-asperges-v-tp.gabc
 gabc/op-tone-asperges-v.gabc
-icon.svg
 index.html
 js/app.js
 js/ask.js
@@ -175,7 +174,6 @@ js/mrank.js
 js/mrank60.js
 js/mtones.js
 js/names.js
-js/places.js
 js/play.js
 js/psalm.js
 js/settings.js

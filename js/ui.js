@@ -117,7 +117,7 @@
   function showNew(W) {
     var NEW_ID = W.id, NEW = W.items.map(function (x) { return [x.t, x.d]; });
     var dl = document.createElement('dialog'); dl.className = 'new-dlg hide-print'; dl.setAttribute('aria-labelledby', 'newTitle');
-    dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list"></ul>' +
+    dl.innerHTML = '<p class="new-k"></p><h2 id="newTitle"></h2><ul class="new-list" tabindex="0" aria-label="What is new"></ul>' +
       '<div class="new-row"><button type="button" class="new-tour">Take the tour</button><button type="button" class="new-ok" autofocus>Got it</button></div>';
     dl.querySelector('.new-k').textContent = W.week || 'New on dominicanrite.com'; dl.querySelector('h2').textContent = W.title || 'What’s new';
     var ul = dl.querySelector('.new-list');
@@ -153,6 +153,7 @@
       ['.td-day', 'Today at a glance', 'The day’s feast, its liturgical colour and its rank, as the calendar you follow keeps it. The page changes at midnight, so it is always set for today.'],
       ['.td-box', 'Ask anything', 'Type as you would say it: a day (“next Sunday”), an Hour (“Vespers tonight”), a feast, a chant, a saint or a rubric. The answers come as you type, and a tap takes you there.', {demo: ['Vespers tonight', 'Vespers, today · the Office']}],
       ['.td-next', 'Now and next', 'The Hour for this time of day, the one after it, and today’s Mass. Each opens already set for today, with nothing to look up first.'],
+      ['.ph-now', 'The Hour now', 'On a phone, the Hour for this time of day comes first, with its button. Under it the whole day runs in order, every Hour and the Mass, and then the week.'],
       ['.td-tiles', 'Where to go', 'The Mass of the day, the Office, the Daily Ordo (the day or the week in short, to print) and the booklets to print. The menu has the rest: Holy Week and the library.'],
       ['.us-btn, .tb-set', 'Settings', 'Settings for the whole site: text size, animations, and “Download everything” to use the site with no connection.']]},
     {id: 'mass', name: 'The Mass', url: function () { return 'index.html#&d=' + isoToday(); }, test: /(index\.html|\/)$/, steps: [
@@ -1025,7 +1026,7 @@
   // there (shell.css .nav-hw; it is on Today in Lent and in the Library) except on its own page, where Booklets gives way
   var NAV = [['today.html', 'Today', /today\.html$/, 'nav-today'], ['index.html', 'Mass', /(^|\/)(index\.html)?$/], ['office.html', 'Office', /office\.html$/],
     ['holyweek.html', 'Holy Week', /holyweek\.html$/, 'nav-hw'], ['booklet.html', 'Booklets', /booklet\.html$/, 'nav-bk'],
-    ['library.html', 'Library', /(library|psalms|rubrics|caeremoniale|prayers|processions|about)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
+    ['library.html', 'Library', /(library|psalms|rubrics|caeremoniale|prayers|processions|about|status)\.html$/]];   // the Library opens on its chants (Joseph, 3 Dec)
   // an icon for each page, shown alone when the computer's rail is folded (shell.css html.rail-closed)
   var ICON = {
     Today: '<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.2" fill="currentColor"/>',
