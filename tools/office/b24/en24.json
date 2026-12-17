@@ -554,6 +554,15 @@
 "n": 3,
 "src": "AI translation"
 },
+"h|memoria b zedislavae berkianae matronae": {
+"batch": "j538a.py",
+"en": "Commemoration of Blessed Zdislava Berka, Matron",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "<h>Memoria B. Zedislavæ Berkianæ Matronæ</h>",
+"n": 3,
+"src": "AI translation"
+},
 "h|memoria bb dominici et gregorii cc": {
 "batch": "pas7.py",
 "en": "Commemoration of Blessed Dominic and Gregory, Confessors",
@@ -599,6 +608,15 @@
 "n": 6,
 "src": "AI translation"
 },
+"h|memoria de b maria v": {
+"batch": "j538a.py",
+"en": "Commemoration of the Blessed Virgin Mary",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "<h>Memoria de B. Maria V.</h>",
+"n": 1,
+"src": "AI translation"
+},
 "h|memoria de b maria virgine": {
 "batch": "jan1.py",
 "en": "Commemoration of the Blessed Virgin Mary",
@@ -624,6 +642,24 @@
 "kind": "AI",
 "la": "<h>Memoria de Nativitate Domini</h>",
 "n": 10,
+"src": "AI translation"
+},
+"h|memoria de octava die s ioannis evangelistae": {
+"batch": "j538b.py",
+"en": "Commemoration of the Octave Day of Saint John the Evangelist",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<h>Memoria de Octava die S. Joannis Evangelistæ</h>",
+"n": 1,
+"src": "AI translation"
+},
+"h|memoria de octava die s stephani protomartyris": {
+"batch": "j538a.py",
+"en": "Commemoration of the Octave Day of Saint Stephen, Protomartyr",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "<h>Memoria de Octava die S. Stephani Protomartyris</h>",
+"n": 1,
 "src": "AI translation"
 },
 "h|memoria de octava epiphaniae": {
@@ -2428,6 +2464,15 @@
 "pass2": "17 Dec 2026",
 "src": "AI translation"
 },
+"n|si sit alius omisso super vos dicat super nos": {
+"batch": "d538a.py",
+"en": "If another is saying it, omitting 'upon you', let him say: upon us.",
+"first": "2026-12-17",
+"kind": "AI",
+"la": "<n>Si sit alius, omisso super vos, dicat: super nos.</n>",
+"n": 365,
+"src": "AI translation"
+},
 "n|si vero de regula seu de constitutionibus detur benedictio": {
 "batch": "jan1.py",
 "en": "¶ But if it be from the Rule or the Constitutions, the Blessing is given:",
@@ -3450,6 +3495,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"r|ex sincerioribus actis eius et romano breviario": {
+"batch": "d538a.py",
+"en": "(From his more trustworthy Acts and the Roman Breviary)",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "<r>(Ex sincerioribus Actis ejus et Romano Breviario)</r>",
+"n": 2,
+"src": "AI translation"
+},
 "r|ex sophron ac rom martyrol et brev": {
 "batch": "dec3.py",
 "en": "(From Sophronius, and the Roman Martyrology and Breviary)",
@@ -3466,6 +3520,15 @@
 "kind": "AI",
 "la": "<r>(Ex vetust. monum. Auctoribus, et Rom. Brev.)</r>",
 "n": 1,
+"src": "AI translation"
+},
+"r|exod": {
+"batch": "d538a.py",
+"en": "Exodus 15:19",
+"first": "2026-12-17",
+"kind": "AI",
+"la": "<r>Exod. 15. -19</r>",
+"n": 4,
 "src": "AI translation"
 },
 "r|galat": {
@@ -3772,6 +3835,15 @@
 "kind": "AI",
 "la": "<r>Homilía sancti Bedæ Venerábilis Presbyteri (Hom. in Natali S. Benedicti)</r>",
 "n": 1,
+"src": "AI translation"
+},
+"r|homilia sancti bernardi abbalis": {
+"batch": "j538a.py",
+"en": "Homily of Saint Bernard, Abbot",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>Homilía sancti Bernárdi Abbális</r>",
+"n": 2,
 "src": "AI translation"
 },
 "r|homilia sancti bernardi abbatis": {
@@ -4443,6 +4515,15 @@
 "n": 2,
 "src": "AI translation"
 },
+"r|phil": {
+"batch": "j538a.py",
+"en": "Philippians 2",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>Phil. 2</r>",
+"n": 2,
+"src": "AI translation"
+},
 "r|philipp": {
 "batch": "jan4.py",
 "en": "Philippians 2",
@@ -4576,6 +4657,24 @@
 "first": "2027-01-06",
 "kind": "AI",
 "la": "<r>Sequéntia sancti Evangélii secúndum Lucam</r>",
+"n": 1,
+"src": "AI translation"
+},
+"r|serm": {
+"batch": "j538a.py",
+"en": "(Sermon 2)",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>(Serm. 2)</r>",
+"n": 3,
+"src": "AI translation"
+},
+"r|serm de circumcisione": {
+"batch": "j538b.py",
+"en": "(Sermon 1 on the Circumcision)",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>(Serm. 1 de Circumcisione)</r>",
 "n": 1,
 "src": "AI translation"
 },
@@ -4876,6 +4975,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"r|sermo super cantica": {
+"batch": "j538b.py",
+"en": "(Sermon 15 on the Canticle of Canticles)",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>(Sermo 15 super Cantica)</r>",
+"n": 1,
+"src": "AI translation"
+},
 "r|thess": {
 "batch": "jan6.py",
 "en": "2 Thessalonians 3",
@@ -5091,6 +5199,15 @@
 "kind": "AI",
 "la": "<r>℟.</r> A Dómino méruit honorári.",
 "n": 1,
+"src": "AI translation"
+},
+"t|a facie inimici turris gloria esto": {
+"batch": "j538a.py",
+"en": "From the face of the enemy. Tower. Glory. Be thou.",
+"first": "2027-01-24",
+"kind": "AI",
+"la": "<r>℣.</r> A fácie inimíci. Turris. Glória. Esto.",
+"n": 3,
 "src": "AI translation"
 },
 "t|a iudiciis tuis non declinavi quia tu legem posuisti mihi ut custodiam gloria ab omni": {
@@ -5426,6 +5543,15 @@
 "n": 77,
 "pass2": "17 Dec 2026",
 "refiled_from": "t|actiones nostras quaesumus domine aspirando praeveni et adiuvando prosequere ut cuncta nostra operatio a te semper incipiat et per te caepta finiatur per christum dominum nostrum r amen",
+"src": "AI translation"
+},
+"t|ad": {
+"batch": "d538a.py",
+"en": "Unto.",
+"first": "2026-12-19",
+"kind": "AI",
+"la": "<r>℟.</r> Ad.",
+"n": 2,
 "src": "AI translation"
 },
 "t|ad arcam reversa est": {
@@ -5960,6 +6086,15 @@
 "n": 2,
 "src": "AI translation"
 },
+"t|aedificavit noe altare domino offerens super illud holocaustum odoratusque est dominus odorem suavitatis et benedixit eis dicens crescite et multiplicamini et replete terram": {
+"batch": "j538b.py",
+"en": "Noe built an altar to the Lord, offering holocausts upon it: and the Lord smelled a sweet savour, and blessed them, saying: * Increase and multiply, and fill the earth.",
+"first": "2027-01-31",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Ædificávit Noë altáre Dómino, ófferens super illud holocáustum: odoratúsque est Dóminus odórem suavitátis, et benedíxit eis dicens: * Créscite, et multiplicámini, et repléte terram.",
+"n": 1,
+"src": "Genesis 8:20-21; 9:1, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|aemulor enim vos dei aemulatione despondi enim vos uni viro virginem castam exhibere christo": {
 "en": "For I am jealous of you with the jealousy of God. For I have espoused you to one husband that I may present you as a chaste virgin to Christ.",
 "first": "2027-01-21",
@@ -6040,6 +6175,24 @@
 "la": "<r>℟.</r> Afferéntur regi vírgines post eam: próximæ ejus afferéntur tibi * In lætítia et exsultatióne.",
 "n": 3,
 "src": "Psalm 44:15-16, Douay-Rheims, adapted to the Breviary's words"
+},
+"t|afferte domino gloriam et honorem alleluia alleluia afferte": {
+"batch": "j538b.py",
+"en": "Bring to the Lord glory and honour, * Alleluia, alleluia. Bring.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Afférte Dómino glóriam et honórem, * Allelúia, allelúia. Afférte.",
+"n": 1,
+"src": "Psalm 95:7, Douay-Rheims, adapted to the Breviary's words"
+},
+"t|afferte domino gloriam nomini eius alleluia gloria afferte domino gloriam et honorem": {
+"batch": "j538b.py",
+"en": "Bring to the Lord glory unto his name. Alleluia. Glory be. Bring to the Lord glory and honour.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℣.</r> Afférte Dómino glóriam nómini ejus. Allelúia. Glória. Afférte Dómino glóriam et honórem.",
+"n": 1,
+"src": "Psalm 95:8, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|agamus ergo dilectissimi gratias deo patri per filium eius in spiritu sancto deponamus veterem hominem cum actibus suis et adepti participationem generationis christi carnis renuntiemus operibus agnosce o christiane dignitatem tuam et divinae consors factus naturae noli in veterem vilitatem degeneri conversatione redire memento cuius capitis et cuius corporis sis membrum reminiscere quia erutus de potestate tenebrarum translatus es in dei lumen et regnum noli te diaboli iterum servituti subiicere quia pretium tuum sanguis christi est qui veritate te iudicabit qui misericordia te redemit tu autem domine miserere nostri": {
 "batch": "fix1.py",
@@ -7004,6 +7157,15 @@
 "kind": "AI",
 "la": "<r>Ant.</r> Assúmptus ex equúleo Levíta Vincéntius, atque ad patíbulum raptus, moras carníficum arguéndo, ad pœnam alácriter properábat.",
 "n": 2,
+"src": "AI translation"
+},
+"t|assumptus ex equuleo levita vincentius atque ad patibulum raptus tortores suos pene praeveniens moras carnificum arguendo ad poenam alacriter properabat": {
+"batch": "j538b.py",
+"en": "The Levite Vincent, taken from the rack and hurried to the gibbet, almost going before his torturers, * Reproaching the executioners for their delay, hastened eagerly to his punishment.",
+"first": "2027-01-22",
+"kind": "AI",
+"la": "<r>℟.</r> Assúmptus ex equúleo Levíta Vincéntius, atque ad patíbulum raptus, tortóres suos pene prævéniens, * Moras carníficum arguéndo, ad pœnam alácriter properábat.",
+"n": 1,
 "src": "AI translation"
 },
 "t|at ille gaudens": {
@@ -8034,6 +8196,15 @@
 "n": 2,
 "src": "AI translation"
 },
+"t|benedictum est nomen tuum deus patrum nostrorum qui cum iratus fueris misericordiae recordaberis et in tempore tribulationis peccata dimittis": {
+"batch": "j538a.py",
+"en": "Blessed is thy name, O God of our fathers: who when thou hast been angry, wilt shew mercy, * And in the time of tribulation forgivest sins.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Benedíctum est nomen tuum Deus patrum nostrórum: qui cum irátus fúeris, misericórdiæ recordáberis, * Et in témpore tribulatiónis peccáta dimíttis.",
+"n": 1,
+"src": "Tobias 3:13, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|benedictus abram deo altissimo qui creavit caelum et terram": {
 "batch": "feb1.py",
 "en": "Blessed be Abram by the most high God, who created heaven and earth.",
@@ -8132,6 +8303,15 @@
 "la": "Bonaventúra, Balneorégii in Etrúria natus, cum infans incidísset in vitæ perículum, mater ejus vovit, si inde evasísset, se eum Religióni beáti Francísci dicatúram. Itaque adoléscens in Ordinem Fratrum Minórum adscríbi vóluit, ubi Alexándro de Ales magístro, ad eam doctrínæ perfectiónem brevi pervénit, ut séptimo post anno libros Sententiárum Parísiis públice, summa cum laude, sit interpretátus: quos étiam præcláris póstea commentáriis illustrávit. Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "AI translation"
+},
+"t|bonum est non manducare carnem et non bibere vinum neque in quo frater tuus offenditur aut scandalizatur aut infirmatur tu fidem habes penes temetipsum habe coram deo beatus qui non iudicat semetipsum in eo quod probat qui autem discernit si manducaverit damnatus est quia non ex fide omne autem quod non est ex fide peccatum est tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "It is good not to eat flesh, and not to drink wine, nor any thing whereby thy brother is offended, or scandalized, or made weak. Hast thou faith? Have it to thyself before God. Blessed is he that condemneth not himself in that which he alloweth. But he that discerneth, if he eat, is condemned; because not of faith. For all that is not of faith is sin. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-09",
+"kind": "AI (from Douay-Rheims)",
+"la": "Bonum est non manducáre carnem, et non bíbere vinum, neque in quo frater tuus offénditur, aut scandalizátur, aut infirmátur. Tu fidem habes? penes temetípsum habe coram Deo: Beátus, qui non júdicat semetípsum in eo, quod probat. Qui autem discérnit, si manducáverit, damnátus est: quia non ex fide. Omne autem quod non est ex fide, peccátum est. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "Romans 14:21-23, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|bonum mihi domine quod humiliasti me bonum mihi lex oris tui super millia auri et argenti": {
 "batch": "lent6.py",
@@ -8808,6 +8988,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|christus humiliavit semetipsum factus obediens usque ad mortem mortem autem crucis propter quod et deus exaltavit illum et donavit illi nomen quod est super omne nomen ut in nomine iesu omne genu flectatur": {
+"batch": "j538a.py",
+"en": "Christ humbled himself, becoming obedient unto death, even to the death of the cross. For which cause God also hath exalted him, and hath given him a name which is above all names: that in the name of Jesus every knee should bow.",
+"first": "2027-01-02",
+"kind": "AI (from Douay-Rheims)",
+"la": "Christus humiliávit semetípsum factus obédiens usque ad mortem, mortem autem crucis. Propter quod et Deus exaltávit illum, et donávit illi nomen, quod est super omne nomen: ut in nómine Jesu omne genu flectátur.",
+"n": 4,
+"src": "Philippians 2:8-10, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|christus resurgens ex mortuis iam non moritur mors illi ultra non dominabitur quod enim mortuus est peccato mortuus est semel quod autem vivit vivit deo": {
 "batch": "pas2.py",
 "en": "Christ rising again from the dead, dieth now no more, death shall no more have dominion over him. For in that he died to sin, he died once; but in that he liveth, he liveth unto God.",
@@ -8968,6 +9157,15 @@
 "kind": "AI",
 "la": "Claro Pascháli gáudio Sol mundo nitet rádio, Cum Christum jam Apóstoli Visu cernunt corpóreo.",
 "n": 3,
+"src": "AI translation"
+},
+"t|clericis porro templum occludere conantibus vir sanctus ostium aperuit ecclesiam dei aiens custodiendam non esse more castrorum et flexis genibus deo beatae mariae sancto dionysio ac reliquis eius ecclesiae patronis illam et seipsum commendans sacrum caput eadem constantia qua iniquissimi regis legibus restiterat impio ferro praecidendum obtulit anno domini millesimo centesimo septuagesimo primo eius cerebro respersum est totius templi pavimentum et multis postea illustrem miraculis praedictus alexander in sanctorum numerum retulit tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "When the clergy tried to shut the church, the holy man opened the door, saying that the Church of God was not to be guarded like a camp. And on bended knees, commending it and himself to God, to blessed Mary, to Saint Denis and the other Patrons of his Church, with the same constancy with which he had withstood the laws of a most wicked king, he offered his sacred head to be cut off by the impious sword, in the year of the Lord eleven hundred and seventy-one. The whole floor of the church was sprinkled with his brains. And after he had become famous for many miracles, the aforesaid Alexander placed him in the number of the Saints. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-29",
+"kind": "AI",
+"la": "Cléricis porro templum occlúdere conántibus, Vir sanctus óstium apéruit: Ecclésiam Dei aiens custodiéndam non esse more castrórum. Et flexis génibus, Deo, beátæ Maríæ, sancto Dionysio, ac réliquis ejus Ecclésiæ Patrónis illam et seípsum comméndans, sacrum caput eádem constántia, qua iniquíssimi regis légibus restíterat, ímpio ferro præcidéndum óbtulit, anno Dómini millésimo centésimo septuagésimo primo. Ejus cérebro respérsum est totíus templi paviméntum. Et multis póstea illústrem miráculis prædíctus Alexánder in Sanctórum númerum rétulit. Tu autem Dómine miserére nostri.",
+"n": 2,
 "src": "AI translation"
 },
 "t|coenobio ab se fundato diu praefectus tamquam lucerna supra montem posita ita suae conversationis lumine sibi tabiensium animos devinxit ut ex primoribus plerique quo tutum sub tanto magistro ad christianam perfectionem iter arriperent ordini dato nomine illi se discipulos adiunxerint divini cultus imprimis sollicitus disposuit ut qui per hebdomadam directioni ecclesiastici officii deputabantur ad instar priorum sacerdotum templo inservientium non possent domo egredi neque in aliis occupari sed cultui unice mancipari pro ceteris fratribus aliis detentis ministeriis sequestres apud deum manerent bonorum studiorum vindex formam dedit qua fratres sepositis profanis aut parum utilibus investigationibus in assidua sacrarum scripturarum lectione et patrum praesertim vero doctoris angelici commentariis diu noctuque versari deberent plura scripsit religiosis maximeque praedicatoribus admodum utilia quae uti illius doctrinae ac zeli animarum illustria monumenta apud eius sodales adhuc asservantur tu autem domine miserere nostri": {
@@ -9149,6 +9347,15 @@
 "la": "Concéde, quæsumus omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitas líberet, quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem Dóminum. Aliæ Memoriæ non fiant.",
 "n": 1,
 "src": "1959 St Dominic Missal, as on the site's orations (Dec25_3, collect; page not recorded); conclusion as in the Breviary; the rubric after it translated from the Breviary"
+},
+"t|concede quaesumus omnipotens deus ut nos unigeniti tui nova per carnem nativitatis liberet quos sub peccati iugo vetusta servitus tenet per eumdem": {
+"batch": "d538a.py",
+"en": "Grant, we beseech You, almighty God, that the new birth of Your Only-begotten Son in the flesh may set us free, whom an ancient bondage holds under the yoke of sin: through the same.",
+"first": "2026-12-25",
+"kind": "published",
+"la": "Concéde, quæsumus omnípotens Deus: ut nos Unigéniti tui nova per carnem Natívitatis líberet, quos sub peccáti jugo vetústa sérvitus tenet. Per eúmdem.",
+"n": 6,
+"src": "1959 St Dominic Missal, as on the site's orations (Dec25_3, collect; page not recorded); conclusion as in the Breviary"
 },
 "t|concede quaesumus omnipotens deus ut qui ex merito nostrae actionis affligimur tuae gratiae consolatione respiremus per": {
 "batch": "lent8.py",
@@ -9745,6 +9952,15 @@
 "n": 5,
 "src": "AI translation"
 },
+"t|confessorum regem adoremus qui caelestis regni meritum et gloriam contulit sancto suo silvestro": {
+"batch": "d538a.py",
+"en": "Let us adore the King of Confessors: * Who hath bestowed on his Saint Silvester the merit and glory of the heavenly kingdom.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "<r>Ant.</r> Confessórum Regem adorémus: * Qui cæléstis regni méritum et glóriam cóntulit sancto suo Silvéstro.",
+"n": 10,
+"src": "AI translation"
+},
 "t|confirmatum est cor virginis in quo divina mysteria angelo nuntiante suscepit quae speciosum forma prae filiis hominum castis concepit visceribus et benedicta in aeternum deum nobis protulit et hominem": {
 "batch": "jan1.py",
 "en": "The heart of the Virgin was made strong, in which she received the divine mysteries at the Angel's message: who in her chaste womb conceived him who is beautiful above the sons of men: * And, blessed for ever, brought forth for us God and man.",
@@ -9753,6 +9969,15 @@
 "la": "<r>℟.</r> Confirmátum est cor Vírginis, in quo divína mystéria Angelo nuntiánte suscépit: quæ Speciósum forma præ fíliis hóminum castis concépit viscéribus: * Et benedícta in ætérnum, Deum nobis prótulit et hóminem.",
 "n": 2,
 "src": "AI translation"
+},
+"t|confiteamur nomini tuo magno quoniam terribile et sanctum est": {
+"batch": "j538b.py",
+"en": "Let us give praise to thy great name: * For it is terrible and holy.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Confiteámur nómini tuo magno: * Quóniam terríbile et sanctum est.",
+"n": 1,
+"src": "Psalm 98:3, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|confitebor tibi domine deus in toto corde meo et honorificabo nomen tuum in aeternum quia misericordia tua domine magna est super me": {
 "en": "I will praise thee, O Lord my God, with all my heart, and I will glorify thy Name for evermore. * For great is thy mercy, O Lord, toward me.",
@@ -10629,6 +10854,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|cuius salis crepitantis": {
+"batch": "j538b.py",
+"en": "Whose crackling salt.",
+"first": "2027-01-22",
+"kind": "AI",
+"la": "<r>℟.</r> Cujus salis crepitántis.",
+"n": 1,
+"src": "AI translation"
+},
 "t|cuius vita gloriosa lucem dedit saeculo": {
 "en": "Whose glorious life gave light to the world.",
 "first": "2026-12-22",
@@ -10906,6 +11140,15 @@
 "kind": "AI",
 "la": "Cum ómnia jam circa Passiónem Dómini sic essent facta, venit festínans ad locum, ubi erat illi conscendénda crux: ut chirógraphum, quod erat advérsus nos, ab hóstibus abréptum affígeret cruci; ac spoliátos principátus potestatésque confidénter tradúceret ligno, triúmphum agens advérsus illas, osténdens ex ore leónis revúlsum hóminem, mox próprio sánguine rigans purgánsque terram. Hoc autem factúrus exuébat vestiménta. Oportébat enim eum, qui redúceret hóminem in Paradísum, exúere túnicas, quas accéperat Adam, cum e Paradíso ejicerétur. Postquam enim peccáverat, restábat ut étiam morerétur. Accéperat autem túnicas pellíceas ex animántibus mórtuis factas, signum mortificatiónis, quæ illi per peccátum accésserat Tu autem Dómine miserére nostri.",
 "n": 1,
+"src": "AI translation"
+},
+"t|cum patre et sancto spiritu in sempiterna saecula": {
+"batch": "d538a.py",
+"en": "With the Father and the Holy Ghost, unto everlasting ages.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "Cum Patre et Sancto Spíritu, In sempitérna sæcula.",
+"n": 50,
 "src": "AI translation"
 },
 "t|cum per armeniam duceretur sanctus basiliscus martyr in cuius templo oraverat noctu sic eum affatus est ioannes frater crastinus dies nos loco coniunget quare postridie sumpto eucharistiae sacramento seque crucis signo muniens animam deo reddidit decimo octavo kalendas octobris quo mortuo horribilis grando constantinopoli cecidit et quatriduo augusta cessit e vita eius corpus magnis miraculis clarum theodosius arcadii filius constantinopolim portandum et honorifice sepeliendum curavit sexto kalendas februarii cuius etiam reliquias veneratus parentum suorum veniam petiit quod deinde romam translatum in basilica vaticana conditum est scribenti saepius astare sanctus paulus visus est quaedam quasi suggerens et ipse saepius templum angelis plenum divini praesertim tempore sacrificii vidit tu autem domine miserere nostri": {
@@ -12549,6 +12792,15 @@
 "n": 3,
 "src": "1959 St Dominic Missal, as on the site's orations (S0323b, collect; page not recorded); conclusion as in the Breviary"
 },
+"t|deus qui beatae zedislavae concedere dignatus es ut te iugiter erecta mente contemplaretur unaque proximo sollicite prospiceret ea intercedente fac nos diligenti studio caelestibus insistere et caritatem piis operibus exercere per": {
+"batch": "j538a.py",
+"en": "O God, who didst vouchsafe to grant to blessed Zdislava that she should contemplate thee continually with uplifted mind, and at the same time care diligently for her neighbour: through her intercession make us apply ourselves with earnest zeal to heavenly things, and practise charity in good works. Through our Lord.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Deus, qui beátæ Zedíslavæ concédere dignátus es ut te júgiter erécta mente contemplarétur, unáque próximo sollícite prospíceret: ea intercedénte, fac nos diligénti stúdio cæléstibus insístere, et caritátem piis opéribus exercére. Per.",
+"n": 3,
+"src": "AI translation"
+},
 "t|deus qui beatam agnetem virginem tuam caelesti rore saepe perfundere et orationis eius loca diversis enatis floribus decorare dignatus es concede propitius ut eius precibus perpetuo tuae benedictionis rore conspersi aeternitatis fructus percipere mereamur per": {
 "batch": "pas5.py",
 "en": "O God, who oftentimes were pleased to shed a heavenly dew over Your virgin, blessed Agnes, and to bedeck the places of her prayer with different fresh-blown flowers; mercifully grant that we, through her intercession, may be sprinkled with the unfailing dew of Your blessing and made fit to gather the fruits of immortality: through our Lord.",
@@ -13422,6 +13674,15 @@
 "n": 6,
 "src": "1959 St Dominic Missal, as on the site's orations (S1222, collect; page not recorded); conclusion as in the Breviary"
 },
+"t|deus qui unigenitum filium tuum constituisti humani generis salvatorem et iesum vocari iussisti concede propitius ut cuius sanctum nomen veneramur in terris eius quoque aspectu perfruamur in caelis qui tecum vivit": {
+"batch": "j538a.py",
+"en": "O God, who didst appoint thine only-begotten Son to be the Saviour of mankind, and didst command that he should be called Jesus: mercifully grant that we who venerate his holy Name on earth may also enjoy the vision of him in heaven: Who liveth and reigneth with thee.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Deus, qui unigénitum Fílium tuum constituísti humáni géneris Salvatórem, et Jesum vocári jussísti: concéde propítius ut cujus sanctum Nomen venerámur in terris, ejus quoque aspéctu perfruámur in cælis: Qui tecum vivit.",
+"n": 6,
+"src": "AI translation"
+},
 "t|deus qui universum mundum beati pauli apostoli praedicatione docuisti da nobis quaesumus ut qui eius hodie conversionem colimus per eius ad te exempla gradiamur per": {
 "batch": "jan12.py",
 "en": "O God, who didst teach the whole world by the preaching of blessed Paul the Apostle: grant, we beseech thee, that we who this day keep his Conversion, may by his example go forward to thee: through our Lord.",
@@ -13925,6 +14186,15 @@
 "first": "2027-05-14",
 "kind": "AI",
 "la": "Divínæ contemplatiónis stúdio æternorúmque desidério ita afficiebátur, ut nihil jam in votis habéret ardéntius quam dissólvi et esse cum Christo. Miríficas et diutúrnas in oratióne éxtases patiebátur, córpore aliquándo e terra subláto: ac vel solo audíto nómine Jesu ineffábili suavitáte perfúsus, sénsibus excidébat. Supérnis visiónibus, prophetíæ dono, miraculórum frequéntia late conspícuus, adhuc vivens exímiæ cláruit fama sanctitátis. Revelátum sibi divínitus mortis diem exsultabúndus prospéxit, ac levi morbo tentátus, Sacraméntis Ecclésiæ summa religióne percéptis, in cilício sterni vóluit: mærentésque Fratres verbis suavíssimis allocútus, octogenário major placidíssime excéssit, anno Salútis millésimo ducentésimo sexagésimo quinto. Ejus corpus, suavíssime olens multísque statim miráculis clarum, Lusitanórum cultum nunquam intermíssum obtínuit. Quem Benedíctus Décimus quartus rite probávit, ejúsque Offícium et Missam in Ecclésia Lisbonénsi ac Visénsi et Prædicatórum Ordine celebrári concéssit. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
+"t|divinae gloriae propagandae studio varias ad eam confluentes puellas piis ac religiosis moribus instituendas suscepit iisque ad arctioris vitae propositum excitatis ordinis monasterium ingentibus curis atque molestiis sub invocatione sancti pauli prope soncinum dioecesis cremonensis oppidum a fundamentis erexit cui etiam ad plures annos sanctissime praefuit denique meritis plena extasum raptuum prophetiae caelestium apparitionum et miraculorum fama conspicua praenuntiato sui obitus die obdormivit in domino quarto nonas ianuarii anno salutis millesimo quingentesimo trigesimo aetatis suae septuagesimo tertio eius cultum benedictus decimus quartus approbavit utque eius festum cum officio et missa ab universo praedicatorum ordine atque a brixiensi et cremonensi clero celebraretur apostolica auctoritate concessit tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "Out of zeal for spreading the divine glory she took in various girls who flocked to her, to train them in pious and religious ways: and having stirred them to the resolve of a stricter life, she built from the foundations, with great cares and troubles, a monastery of the Order under the invocation of Saint Paul near Soncino, a town of the diocese of Cremona, over which she presided in great holiness for many years. At length, full of merits, renowned for ecstasies, raptures, prophecy, heavenly apparitions and miracles, having foretold the day of her death, she fell asleep in the Lord on the fourth of the Nones of January, in the year of salvation fifteen hundred and seventy-three. Benedict the Fourteenth approved her cult, and by Apostolic authority granted that her feast should be celebrated with Office and Mass by the whole Order of Preachers and by the clergy of Brescia and Cremona. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Divínæ glóriæ propagándæ stúdio, várias ad eam confluéntes puéllas, piis ac religiósis móribus instituéndas suscépit: iísque ad arctióris vitæ propósitum excitátis, Ordinis monastérium ingéntibus curis atque moléstiis, sub invocatióne sancti Pauli, prope Soncínum diœcésis Cremonénsis óppidum, a fundaméntis eréxit, cui étiam ad plures annos sanctíssime præfuit. Dénique méritis plena, éxtasum, ráptuum, prophetíæ, cæléstium apparitiónum, et miraculórum fama conspícua, prænuntiáto sui óbitus die, obdormívit in Dómino, quarto Nonas Januárii, anno salútis millésimo quingentésimo trigésimo, ætátis suæ septuagésimo tértio. Ejus cultum Benedíctus Décimus quartus approbávit, utque ejus festum cum Offício et Missa ab univérso Prædicatórum Ordine, atque a Brixiénsi et Cremonénsi clero celebrarétur, Apostólica auctoritáte concéssit. Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "AI translation"
 },
@@ -14981,6 +15251,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|ecce concipies et paries filium et vocabis nomen eius iesum ipse enim salvum faciet populum suum a peccatis eorum": {
+"batch": "j538a.py",
+"en": "Behold thou shalt conceive and bring forth a son, and thou shalt call his name Jesus: * For he shall save his people from their sins.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Ecce concípies, et páries fílium, et vocábis nomen ejus Jesum:* Ipse enim salvum fáciet pópulum suum a peccátis eórum.",
+"n": 1,
+"src": "Luke 1:31; Matthew 1:21, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|ecce crucem domini fugite partes adversae vicit leo de tribu iuda radix david alleluia": {
 "batch": "pas10.py",
 "en": "Behold the Cross of the Lord: flee, ye adversaries: the lion of the tribe of Juda hath prevailed, * The root of David, alleluia.",
@@ -15728,6 +16007,15 @@
 "la": "Eníxa est puérpera Quem Gábriel prædíxerat: Quem matris alvo géstiens Clausus Joánnes sénserat.",
 "n": 1,
 "src": "AI translation"
+},
+"t|eo tempore ait dominus ad iosue fac tibi cultros lapideos et circumcide secundo filios israel fecit quod iusserat dominus et circumcidit filios israel in colle praeputiorum haec autem causa est secundae circumcisionis omnis populus qui egressus est de aegypto generis masculini universi bellatores viri mortui sunt in deserto per longissimos viae circuitus qui omnes circumcisi erant populus autem qui natus est in deserto per quadraginta annos itineris latissimae solitudinis incircumcisus fuit donec consumerentur qui non audierant vocem domini tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "At that time the Lord said to Josue: Make thee knives of stone, and circumcise the second time the children of Israel. He did what the Lord had commanded, and he circumcised the children of Israel in the hill of the foreskins. Now this is the cause of the second circumcision: All the people that came out of Egypt that were males, all the men fit for war, died in the desert, during the long going about of the way, who were all circumcised. But the people that were born in the desert, during the forty years of the journey in the wide wilderness, were uncircumcised: till they were consumed that had not heard the voice of the Lord. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-01",
+"kind": "AI (from Douay-Rheims)",
+"la": "Eo témpore ait Dóminus ad Jósue: Fac tibi cultros lapídeos, et circumcíde secúndo fílios Israël. Fecit quod jússerat Dóminus, et circumcídit fílios Israël in colle præputiórum. Hæc autem causa est secúndæ circumcisiónis: Omnis pópulus, qui egréssus est de Ægypto géneris masculíni, univérsi bellatóres viri, mórtui sunt in desérto per longíssimos viæ circúitus, qui omnes circumcísi erant. Pópulus autem qui natus est in desérto, per quadragínta annos itíneris latíssimæ solitúdinis incircumcísus fuit: donec consumeréntur qui non audíerant vocem Dómini. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "Josue 5:2-6, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|eorum autem admiratio magistro facta est insinuandae altius veritatis occasio ex eorum quippe admiratione et verbis dixit dominus profundum aliquid et diligentius inspici et discuti dignum quid ergo dominus respondit eis admirantibus quomodo sciret litteras quas non didicerat mea inquit doctrina non est mea sed eius qui misit me haec est profunditas prima videtur enim paucis verbis quasi contraria locutus tu autem domine miserere nostri": {
 "batch": "lent10.py",
@@ -16982,6 +17270,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|et exaltemus nomen eius in idipsum alleluia gloria magnificate": {
+"batch": "j538b.py",
+"en": "And let us extol his name together. Alleluia. Glory be. O magnify.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℣.</r> Et exaltémus nomen ejus in idípsum. Allelúia. Glória. Magnificáte.",
+"n": 1,
+"src": "Psalm 33:4, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|et exivit alius equus rufus et qui sedebat super illum datum est ei ut sumeret pacem de terra et ut invicem se interficiant et datus est ei gladius magnus et cum aperuisset sigillum tertium audivi tertium animal dicens veni et vide et ecce equus niger et qui sedebat super illum habebat stateram in manu sua et audivi tamquam vocem in medio quatuor animalium dicentium bilibris tritici denario et tres bilibres hordei denario et vinum et oleum ne laeseris tu autem domine miserere nostri": {
 "batch": "pas4.py",
 "en": "And there went out another horse that was red: and to him that sat thereon, it was given that he should take peace from the earth, and that they should kill one another, and a great sword was given to him. And when he had opened the third seal, I heard the third living creature saying: Come, and see. And behold a black horse, and he that sat on him had a pair of scales in his hand. And I heard as it were a voice in the midst of the four living creatures, saying: Two pounds of wheat for a penny, and thrice two pounds of barley for a penny, and see thou hurt not the wine and the oil. But thou, O Lord, have mercy upon us.",
@@ -17205,6 +17502,15 @@
 "kind": "AI",
 "la": "<r>℟.</r> Et immísit.",
 "n": 6,
+"src": "AI translation"
+},
+"t|et impetratam": {
+"batch": "d538a.py",
+"en": "And the pardon obtained.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "<r>℟.</r> Et impetrátam.",
+"n": 123,
 "src": "AI translation"
 },
 "t|et impetratam caelitus": {
@@ -18161,6 +18467,15 @@
 "n": 1,
 "src": "Douay-Rheims, Apocalypse 8:2-4; closing line as in the Breviary"
 },
+"t|et vidit omnis populus eum ambulantem et laudantem deum cognoscebant autem illum quod ipse erat qui ad eleemosynam sedebat ad speciosam portam templi et impleti sunt stupore et extasi in eo quod contigerat illi cum teneret autem petrum et ioannem cucurrit omnis populus ad eos ad porticum quae appellatur salomonis stupentes videns autem petrus respondit ad populum viri israelitae quid miramini in hoc aut nos quid intuemini quasi nostra virtute aut potestate fecerimus hunc ambulare deus abraham et deus isaac et deus iacob deus patrum nostrorum glorificavit filium suum iesum quem vos quidem tradidistis et negastis ante faciem pilati iudicante illo dimitti vos autem sanctum et iustum negastis et petistis virum homicidam donari vobis auctorem vero vitae interfecistis quem deus suscitavit a mortuis cuius nos testes sumus et in fide nominis eius hunc quem vos vidistis et nostis confirmavit nomen eius et fides quae per eum est dedit integram sanitatem istam in conspectu omnium vestrum tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "And all the people saw him walking and praising God. And they knew him, that it was he who sat begging alms at the Beautiful gate of the temple: and they were filled with wonder and amazement at that which had happened to him. And as he held Peter and John, all the people ran to them to the porch which is called Solomon’s, greatly wondering. But Peter seeing, made answer to the people: Ye men of Israel, why wonder you at this? or why look you upon us, as if by our strength or power we had made this man to walk? The God of Abraham, and the God of Isaac, and the God of Jacob, the God of our fathers, hath glorified his Son Jesus, whom you indeed delivered up and denied before the face of Pilate, when he judged he should be released. But you denied the Holy One and the Just, and desired a murderer to be granted unto you. But the author of life you killed, whom God hath raised from the dead, of which we are witnesses. And in the faith of his name, this man, whom you have seen and known, hath his name strengthened; and the faith which is by him, hath given this perfect soundness in the sight of you all. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "Et vidit omnis pópulus eum ambulántem, et laudántem Deum. Cognoscébant autem illum, quod ipse erat, qui ad eleemósynam sedébat ad Speciósam portam templi: et impléti sunt stupóre et éxtasi in eo, quod contígerat illi. Cum tenéret autem Petrum et Joánnem, cucúrrit omnis pópulus ad eos ad pórticum, quæ appellátur Salomónis, stupéntes. Videns autem Petrus, respóndit ad pópulum: Viri Israëlítæ, quid mirámini in hoc, aut nos quid intuémini, quasi nostra virtúte aut potestáte fecérimus hunc ambuláre? Deus Abraham, et Deus Isaac, et Deus Jacob, Deus patrum nostrórum glorificávit Fílium suum Jesum, quem vos quidem tradidístis, et negástis ante fáciem Piláti, judicánte illo dimítti. Vos autem Sanctum, et justum negástis, et petístis virum homicídam donári vobis: Auctórem vero vitæ interfecístis, quem Deus suscitávit a mórtuis, cujus nos testes sumus. Et in fide nóminis ejus, hunc, quem vos vidístis, et nostis, confirmávit nomen ejus: et fides, quæ per eum est, dedit íntegram sanitátem istam in conspéctu ómnium vestrum. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "Acts 3:9-16, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|et vim faciebant": {
 "batch": "mar1.py",
 "en": "And they used violence.",
@@ -18322,6 +18637,15 @@
 "la": "Ex hoc loco intellígimus non solum Heródem, sed et Sacerdótes et Scribas eódem témpore necem Dómini fuísse meditátos. Qui consúrgens accépit Púerum et Matrem ejus. Non dixit, Accépit fílium suum et uxórem suam: sed, Púerum et Matrem ejus: quasi nutrítius, non marítus. Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "AI translation"
+},
+"t|ex hoc nunc et usque in saeculum alleluia gloria sit nomen": {
+"batch": "j538b.py",
+"en": "From henceforth now and for ever. Alleluia. Glory be. Blessed be.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℣.</r> Ex hoc nunc, et usque in sæculum. Allelúia. Glória. Sit nomen.",
+"n": 1,
+"src": "Psalm 112:2, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|ex ore infantis catharinae perfecisti tibi laudem deus sapientiam praestans parvulis": {
 "batch": "lent2.py",
@@ -18593,6 +18917,15 @@
 "n": 7,
 "src": "Douay-Rheims, Psalm 36:34"
 },
+"t|exspectabo nomen tuum domine quoniam bonum est in conspectu sanctorum tuorum": {
+"batch": "j538b.py",
+"en": "I will wait on thy name, O Lord: * For it is good in the sight of thy saints.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Exspectábo nomen tuum Dómine: * Quóniam bonum est in conspéctu sanctórum tuórum.",
+"n": 1,
+"src": "Psalm 51:11, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|exspectans exspectavi dominum et respexit me": {
 "batch": "jja2.py",
 "en": "With expectation I have waited for the Lord, and he had regard to me.",
@@ -18765,6 +19098,15 @@
 "n": 39,
 "src": "the site's English for this Latin (1909 Office); \"Alleluia\" added as in the Paschaltide Latin"
 },
+"t|exsurge domine adiuva nos et libera nos propter nomen tuum": {
+"batch": "j538b.py",
+"en": "Arise, O Lord, help us: and deliver us for thy name's sake.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℣.</r> Exsúrge Dómine, ádjuva nos: et libera nos propter nomen tuum.",
+"n": 1,
+"src": "Psalm 43:26, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|exterminant autem facies suas qui maerore simulato religiosum vultum populorum oculis mentiuntur non vult enim disciplinae caelestis magister irreligiose agi quod fieri pro religione praecipitur nec patitur invocantium se laborem quibus aeternam parat mercedem infructuosae iactantiae vitio deperire non eritis inquit sicut hypocritae tristes si enim vere maestus et tristis es quia ieiunas nullam tibi ut ingratus apud deum gratiam reservabis quia quamvis opus facias bonum pravitate tamen degeneris animi invitus operaris tu autem domine miserere nostri": {
 "batch": "lent1.py",
 "en": "But they disfigure their faces who, feigning sorrow, show a counterfeit religious countenance to the eyes of the people. For the Master of heavenly discipline does not will that what is commanded to be done for religion should be done irreligiously; nor does he suffer the labour of those who call upon him, for whom he prepares an eternal reward, to perish through the vice of fruitless boasting. Ye shall not be, he saith, as the hypocrites, sad. For if thou art truly sorrowful and sad because thou fastest, thou wilt keep back for thyself no thanks with God, as one ungrateful: for though thou doest a good work, yet through the perverseness of a degenerate mind thou workest it unwillingly. But thou, O Lord, have mercy upon us.",
@@ -18846,6 +19188,15 @@
 "reviewed": 1,
 "src": "the site's English for this Latin (1909 Office)"
 },
+"t|facite vobis sacculos qui non veterascunt eleemosynas videlicet operando quarum merces in aeternum maneat ubi non hoc praeceptum esse putandum est ut nihil pecuniae reservetur a sanctis vel suis scilicet vel pauperum usibus suggerendae sed ne deo propter ista serviatur et ob inopiae timorem iustitia deseratur tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "Make to yourselves bags which grow not old: that is, by doing works of almsgiving, whose reward may remain for ever. Here we are not to think it commanded that no money be kept back by the saints, to be given either for their own use or for that of the poor: but that God be not served for the sake of these things, and that justice be not forsaken for fear of want. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-28",
+"kind": "AI",
+"la": "Fácite vobis sácculos, qui non veteráscunt: eleemósynas vidélicet operándo, quarum merces in ætérnum máneat. Ubi non hoc præcéptum esse putándum est, ut nihil pecúniæ reservétur a sanctis, vel suis scílicet, vel páuperum úsibus suggeréndæ: sed ne Deo propter ista serviátur, et ob inópiæ timórem justítia deserátur. Tu autem Dómine miserére nostri.",
+"n": 4,
+"src": "AI translation"
+},
 "t|facta est cum angelo multitudo caelestis exercitus laudantium deum et dicentium gloria in excelsis deo et in terra pax hominibus bonae voluntatis alleluia": {
 "batch": "fix1.py",
 "en": "There was with the Angel a multitude of the heavenly host, praising God, and saying: Glory to God in the highest, and on earth peace to men of good will, alleluia.",
@@ -18864,6 +19215,15 @@
 "n": 1,
 "refiled_from": "t|factum est autem cum baptizaretur omnis populus et iesu baptizato et orante apertum est caelum et descendit spiritus sanctus corporali specie sicut columba in ipsum et vox de caelo facta est tu es filius meus dilectus in te complacui mihi et ipse iesus erat incipiens quasi annorum triginta ut putabatur filius ioseph qui fuit heli qui fuit mathat qui fuit levi qui fuit melchi qui fuit ianne qui fuit ioseph qui fuit mathathiae qui fuit amos qui fuit nahum qui fuit hesli qui fuit nagge qui fuit mahath qui fuit mathathiae qui fuit semei qui fuit ioseph qui fuit iuda qui fuit ioanna qui fuit resa qui fuit zoroabel qui fuit salathiel qui fuit neri qui fuit melchi qui fuit addi qui fuit cosan qui fuit elmadam qui fuit her qui fuit iesu qui fuit eliezer qui fuit iorim qui fuit mathat qui fuit levi qui fuit simeon qui fuit iuda qui fuit ioseph qui fuit iona qui fuit eliakim qui fuit melea qui fuit menna qui fuit mathatha qui fuit nathan qui fuit david qui fuit iesse qui fuit obed qui fuit booz qui fuit salmon qui fuit naasson qui fuit aminadab qui fuit aram qui fuit esron qui fuit phares qui fuit iudae qui fuit iacob qui fuit isaac qui fuit abrahae qui fuit thare qui fuit nachor qui fuit sarug qui fuit ragau qui fuit phaleg qui fuit heber qui fuit sale qui fuit cainan qui fuit arphaxad qui fuit sem qui fuit noe qui fuit lamech qui fuit mathusale qui fuit henoch qui fuit iared qui fuit malaleel qui fuit cainan qui fuit henos qui fuit seth qui fuit adam qui fuit dei iesus autem plenus spiritu sancto regressus est a iordane",
 "src": "Douay-Rheims, Luke 3:21-4:1 (4:1 only as far as the Breviary goes)"
+},
+"t|factum est autem in crastinum ut congregarentur principes eorum et seniores et scribae in ierusalem et annas princeps sacerdotum et caiphas et ioannes et alexander et quotquot erant de genere sacerdotali et statuentes eos in medio interrogabant in qua virtute aut in quo nomine fecistis hoc vos tunc repletus spiritu sancto petrus dixit ad eos principes populi et seniores audite si nos hodie diiudicamur in benefacto hominis infirmi in quo iste salvus factus est notum sit omnibus vobis et omni plebi israel quia in nomine domini nostri iesu christi nazareni quem vos crucifixistis quem deus suscitavit a mortuis in hoc iste astat coram vobis sanus hic est lapis qui reprobatus est a vobis aedificantibus qui factus est in caput anguli et non est in alio aliquo salus nec enim aliud nomen est sub caelo datum hominibus in quo oporteat nos salvos fieri tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "And it came to pass on the morrow, that their princes, and ancients, and scribes, were gathered together in Jerusalem; And Annas the high priest, and Caiphas, and John, and Alexander, and as many as were of the kindred of the high priest. And setting them in the midst, they asked: By what power, or by what name, have you done this? Then Peter, filled with the Holy Ghost, said to them: Ye princes of the people, and ancients, hear: If we this day are examined concerning the good deed done to the infirm man, by what means he hath been made whole: Be it known to you all, and to all the people of Israel, that by the name of our Lord Jesus Christ of Nazareth, whom you crucified, whom God hath raised from the dead, even by him this man standeth here before you whole. This is the stone which was rejected by you the builders, which is become the head of the corner. Neither is there salvation in any other. For there is no other name under heaven given to men, whereby we must be saved. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "Factum est autem in crástinum, ut congregaréntur príncipes eórum, et senióres, et scribæ in Jerúsalem: et Annas princeps sacerdótum, et Cáiphas, et Joánnes, et Alexánder, et quotquot erant de génere sacerdotáli. Et statuéntes eos in médio, interrogábant: In qua virtúte, aut in quo nómine fecístis hoc vos? Tunc replétus Spíritu Sancto Petrus, dixit ad eos: Príncipes pópuli, et senióres audíte: Si nos hódie dijudicámur in benefácto hóminis infírmi, in quo iste salvus factus est, notum sit ómnibus vobis, et omni plebi Israël: quia in nómine Dómini nostri Jesu Christi Nazaréni, quem vos crucifixístis, quem Deus suscitávit a mórtuis, in hoc iste astat coram vobis sanus. Hic est lapis, qui reprobátus est a vobis ædificántibus, qui factus est in caput ánguli: et non est in álio áliquo salus. Nec enim áliud nomen est sub cælo datum homínibus, in quo opórteat nos salvos fíeri. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "Acts 4:5-12, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|factum est autem post multos dies ut offerret cain de fructibus terrae munera domino abel quoque obtulit de primogenitis gregis sui et de adipibus eorum et respexit dominus ad abel et ad munera eius ad cain vero et ad munera illius non respexit iratusque est cain vehementer et concidit vultus eius tu autem domine miserere nostri": {
 "batch": "jan15.py",
@@ -19361,6 +19721,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|flagrantissimo in deum amore succensa illi soli inhiabat eius vero passionis mysteriis ita afficiebatur ut crucifixo conformis fieri vehementer optaret quod ei pro votis cessisse perhibetur nam quos ille pro humana redemptione cruciatus tulit ipsa annorum quadraginta spatio qualibet sexta feria in proprio corpore expertam se fuisse testata est adiecta interni doloris poena qua perinde se angi affirmabat ac si cor suum rota quadam circumagi sentiret sed et sacrorum stigmatum signa in eius corpore impressa plures se vidisse testati sunt ab eucharistiae sumptione quae fere illi quotidiana erat tanta cum animi et corporis alacritate proficiscebatur ut constans opinio sit in fortitudine cibi illius integros quadraginta dies alterius cibi omnino expertem aliquando transegisse eximia in pauperes caritate etiam proprias vestes in eorum usum erogavit summo in pretio et honore ob sanctitatis famam ab exteris etiam civitatibus habita et ab illis expetita nonnisi humili atque obscuro in loco vivere ac mori velle profitebatur tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "Inflamed with a most ardent love for God, she longed for him alone. She was so moved by the mysteries of his Passion that she vehemently desired to be made like to the Crucified, and this is said to have been granted her according to her prayers: for she testified that for the space of forty years, on every Friday, she had experienced in her own body the torments which he bore for the Redemption of mankind; and to this was added the pain of an inward sorrow, by which she said she was tormented as if she felt her heart turned round upon a wheel. Many also testified that they had seen the marks of the sacred Stigmata imprinted on her body. From receiving the Eucharist, which was almost her only food, she went away with such eagerness of soul and body that it is the constant belief that, in the strength of that food, she once passed forty whole days without any other food at all. In her remarkable charity to the poor she gave away even her own clothes for their use. Held in the highest esteem and honour for the fame of her holiness, even by foreign cities, and sought after by them, she declared that she wished to live and die only in a lowly and obscure place. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Flagrantíssimo in Deum amóre succénsa, illi soli inhiábat. Ejus vero Passiónis mystériis ita afficiebátur, ut Crucifíxo confórmis fíeri veheménter optáret, quod ei pro votis cessísse perhibétur: nam quos ille pro humána Redemptióne cruciátus tulit, ipsa annórum quadragínta spátio, quálibet sexta Féria in próprio córpore expértam se fuísse testáta est: adjécta intérni dolóris pœna, qua perínde se angi affirmábat, ac si cor suum rota quadam circúmagi sentíret. Sed et sacrórum Stígmatum signa in ejus córpore impréssa plures se vidísse testáti sunt. Ab Eucharistíæ sumptióne, quæ fere illi quotidiána erat, tanta cum ánimi et córporis alacritáte proficiscebátur, ut constans opínio sit, in fortitúdine cibi illíus íntegros quadragínta dies, alteríus cibi omníno expértem, aliquándo transegísse. Exímia in páuperes caritáte, étiam próprias vestes in eórum usum erogávit. Summo in prétio et honóre ob sanctitátis famam ab éxteris étiam civitátibus hábita, et ab illis expetíta, nonnísi húmili atque obscúro in loco vívere ac mori velle profitebátur. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
 "t|flamini sancto salus una cuius": {
 "batch": "pas1.py",
 "en": "Holy Spirit be one salvation, whose",
@@ -19621,6 +19990,15 @@
 "la": "Fratres: Sóbrii estóte, et vigiláte: quia adversárius vester diábolus tamquam leo rúgiens círcuit,",
 "n": 77,
 "src": "Douay-Rheims 1 Pet. 5:8, divided as in the Breviary"
+},
+"t|fratres sobrii estote et vigilate quia adversarius vester diabolus tamquam leo rugiens circuit quaerens quem devoret cui resistite fortes in fide tu autem domine miserere nostri r deo gratias": {
+"batch": "d538a.py",
+"en": "Brethren: Be sober and watch: because your adversary the devil, as a roaring lion, goeth about seeking whom he may devour: whom resist ye, strong in faith. But thou, O Lord, have mercy upon us. R. Thanks be to God.",
+"first": "2026-12-17",
+"kind": "AI (from Douay-Rheims)",
+"la": "Fratres: Sóbrii estóte, et vigiláte: quia adversárius vester diábolus tamquam leo rúgiens círcuit, quærens quem dévoret: cui resístite fortes in fide. Tu autem Dómine miserére nostri. R. Deo grátias.",
+"n": 365,
+"src": "1 Peter 5:8-9, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|fratribus qui sunt per aegyptum iudaeis salutem dicunt fratres qui sunt in ierosolymis iudaei et qui in regione iudaeae et pacem bonam benefaciat vobis deus et meminerit testamenti sui quod locutus est ad abraham et isaac et iacob servorum suorum fidelium et det vobis cor omnibus ut colatis eum et faciatis eius voluntatem corde magno et animo volenti adaperiat cor vestrum in lege sua et in praeceptis suis et faciat pacem exaudiat orationes vestras et reconcilietur vobis nec vos deserat in tempore malo et nunc hic sumus orantes pro vobis tu autem domine miserere nostri": {
 "batch": "so4.py",
@@ -20054,6 +20432,15 @@
 "kind": "AI",
 "la": "Glória tibi Dómine, Qui apparuísti hódie, Cum Patre et Sancto Spíritu, In sempitérna sæcula.",
 "n": 20,
+"src": "AI translation"
+},
+"t|gloria tibi domine qui natus es de virgine": {
+"batch": "d538a.py",
+"en": "Glory be to thee, O Lord, who wast born of the Virgin,",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "Glória tibi Dómine, Qui natus es de Vírgine,",
+"n": 50,
 "src": "AI translation"
 },
 "t|gloria tibi domine qui natus es de virgine cum patre et sancto spiritu in sempiterna saecula": {
@@ -20994,6 +21381,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|hoc denique nomen coram regibus et gentibus et filiis israel portare iussus est idem apostolus et portabat nomen tamquam lumen et illuminabat patriam et clamabat ubique nox praecessit dies autem appropinquavit abiiciamus ergo opera tenebrarum et induamur arma lucis sicut in die honeste ambulemus et monstrabat omnibus lucernam super candelabrum annuntians in omni loco iesum et hunc crucifixum quomodo lux ista resplenduit ac perstrinxit cunctorum intuentium oculos quando de ore petri tamquam fulgur egrediens claudi unius corporales plantas solidavit et bases multosque spiritualiter caecos illuminavit numquid non ignem sparsit cum ait in nomine iesu christi nazareni surge et ambula tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "Finally, the same Apostle was commanded to carry this name before kings and nations and the children of Israel: and he carried the name as a light, and enlightened his country, and cried out everywhere: The night is passed, and the day is at hand. Let us therefore cast off the works of darkness, and put on the armour of light: let us walk honestly, as in the day. And he showed to all the lamp upon the candlestick, preaching in every place Jesus, and him crucified. How did that light shine forth and dazzle the eyes of all who beheld it, when, going forth like lightning from the mouth of Peter, it strengthened the bodily feet and soles of one lame man, and enlightened many who were spiritually blind? Did he not scatter fire when he said: In the name of Jesus Christ of Nazareth, arise and walk? But thou, O Lord, have mercy upon us.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Hoc dénique nomen coram régibus, et géntibus, et fíliis Israël portáre jussus est idem Apóstolus: et portábat nomen tamquam lumen, et illuminábat pátriam, et clamábat ubíque: Nox præcéssit, dies autem appropinquávit. Abjiciámus ergo ópera tenebrárum, et induámur arma lucis: sicut in die honéste ambulémus. Et monstrábat ómnibus lucérnam super candelábrum, annúntians in omni loco Jesum, et hunc crucifíxum. Quómodo lux ista resplénduit, ac perstrínxit cunctórum intuéntium óculos, quando de ore Petri tamquam fulgur egrédiens, claudi uníus corporáles plantas solidávit, et bases; multósque spirituáliter cæcos illuminávit? Numquid non ignem sparsit, cum ait: In nómine Jesu Christi Nazaréni surge, et ámbula? Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
 "t|hoc erit signum foederis inter me et terram arcum meum ponam in nubibus caeli": {
 "batch": "jan15.py",
 "en": "This shall be the sign of the covenant between me and the earth: I will set my bow in the clouds of heaven.",
@@ -21755,6 +22151,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|ibat igitur saulus furiis invectus dirumque toto pectore virus efflabat et sanctorum sanguinem sine intermissione sitiebat": {
+"batch": "j538b.py",
+"en": "Saul therefore went on, driven by fury, and breathed out with his whole breast a dreadful poison: * And without ceasing he thirsted for the blood of the saints.",
+"first": "2027-01-25",
+"kind": "AI",
+"la": "<r>℟.</r> Ibat ígitur Saulus fúriis invéctus, dirúmque toto péctore virus efflábat: * Et sanctórum sánguinem sine intermissióne sitiébat.",
+"n": 1,
+"src": "AI translation"
+},
 "t|ibat spirans et anhelans caedes hoc est mane rapiens nam et quando lapidatus est stephanus primus martyr pro nomine christi evidentius aderat et saulus et sic aderat lapidantibus ut non ei sufficeret si tantum suis manibus lapidaret ut enim esset in omnium lapidantium manibus ipse omnium vestimenta servabat magis saeviens omnes adiuvando quam suis manibus lapidando audivimus mane rapiet videamus ad vesperam qualiter dividat escas voce christi de caelo prostratus et accipiens desuper interdictum iam saeviendi cecidit in faciem suam prius prosternendus deinde erigendus prius percutiendus postea sanandus tu autem domine miserere nostri": {
 "batch": "jan14.py",
 "en": "He went breathing and panting out slaughter: that is, ravening in the morning. For when Stephen, the first Martyr, was stoned for the name of Christ, Saul too was plainly present: and so present with them that stoned him, that it was not enough for him to stone with his own hands. For that he might be in the hands of all that stoned, he himself kept the garments of all: raging the more by helping all, than by stoning with his own hands. We have heard, In the morning he shall raven: let us see how In the evening he divideth the spoil. Cast down by the voice of Christ from heaven, and receiving from above the command to rage no more, he fell upon his face, first to be cast down, then to be raised up; first to be struck, afterwards to be healed. But thou, O Lord, have mercy upon us.",
@@ -21918,6 +22323,42 @@
 "n": 3,
 "src": "AI translation"
 },
+"t|iesu decus angelicum in aure dulce canticum in ore mel mirificum in corde nectar caelicum": {
+"batch": "j538b.py",
+"en": "Jesu, glory of the Angels, sweet song in the ear, wondrous honey in the mouth, heavenly nectar in the heart.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Jesu, decus angélicum, In aure dulce cánticum, In ore mel miríficum, In corde nectar cælicum.",
+"n": 1,
+"src": "AI translation"
+},
+"t|iesu dulcedo cordium fons vivus lumen mentium excedens omne gaudium et omne desiderium": {
+"batch": "j538a.py",
+"en": "Jesu, sweetness of hearts, living fountain, light of minds, surpassing every joy and every desire.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Jesu, dulcédo córdium, Fons vivus, lumen méntium, Excédens omne gáudium, Et omne desidérium.",
+"n": 1,
+"src": "AI translation"
+},
+"t|iesu dulcis memoria dans vera cordi gaudia sed super mel et omnia eius dulcis praesentia": {
+"batch": "j538a.py",
+"en": "Jesu, the very thought of thee with sweetness fills the breast, giving true joys to the heart; but sweeter far than honey and all things is his presence.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Jesu dulcis memória, Dans vera cordi gáudia, Sed super mel et ómnia Ejus dulcis præséntia.",
+"n": 2,
+"src": "AI translation"
+},
+"t|iesu flos matris virginis amor nostrae dulcedinis tibi laus honor nominis regnum beatitudinis": {
+"batch": "j538b.py",
+"en": "Jesu, flower of the Virgin Mother, love of our sweetness: to thee be praise, the honour of thy name, and the kingdom of blessedness.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Jesu, flos Matris Vírginis, Amor nostræ dulcédinis: Tibi laus, honor nóminis, Regnum beatitúdinis.",
+"n": 1,
+"src": "AI translation"
+},
 "t|iesu nostra redemptio amor et desiderium deus creator omnium homo in fine temporum": {
 "batch": "pas1.py",
 "en": "O Jesu, our redemption, our love and our desire, God, the Creator of all things, made Man in the end of time:",
@@ -21946,6 +22387,24 @@
 "pass2": "17 Dec 2026",
 "src": "AI translation"
 },
+"t|iesu rex admirabilis et triumphator nobilis dulcedo ineffabilis totus desiderabilis": {
+"batch": "j538a.py",
+"en": "Jesu, King most wonderful, and Conqueror renowned, Sweetness unspeakable, wholly to be desired:",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Jesu, Rex admirábilis, Et triumphátor nóbilis, Dulcédo ineffábilis, Totus desiderábilis:",
+"n": 1,
+"src": "AI translation"
+},
+"t|iesu spes poenitentibus quam pius es petentibus quam bonus te quaerentibus sed quid invenientibus": {
+"batch": "j538a.py",
+"en": "Jesu, hope of penitents, how kind thou art to those who ask, how good to those who seek thee: but what to those who find!",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Jesu, spes pœniténtibus, Quam pius es peténtibus, Quam bonus te quæréntibus, Sed quid inveniéntibus!",
+"n": 2,
+"src": "AI translation"
+},
 "t|iesu tuis obediens": {
 "batch": "jan3.py",
 "en": "O Jesus, obedient to thine own,",
@@ -21970,6 +22429,24 @@
 "first": "2027-04-19",
 "kind": "AI",
 "la": "Jesum in ulnis párvulum Cordis tenet solátium, Cibúmque Panis cælici Manus minístrat Angeli. Precámur, Auctor ómnium, Perénne dona gáudium: Da Vírginis suffrágiis Sponsi fruámur núptiis. Sit laus honórque Dómino, Qui jura mortis súbruit, Dignísque vitæ mérito Regni corónam tríbuit. Amen.",
+"n": 2,
+"src": "AI translation"
+},
+"t|iesum omnes agnoscite amorem eius poscite iesum ardenter quaerite quaerendo inardescite": {
+"batch": "j538a.py",
+"en": "Acknowledge Jesus, all of you; ask for his love: seek Jesus ardently, and in seeking be set on fire.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Jesum omnes agnóscite, Amórem ejus póscite: Jesum ardénter quærite, Quæréndo inardéscite.",
+"n": 1,
+"src": "AI translation"
+},
+"t|iesum regem angelorum": {
+"batch": "j538a.py",
+"en": "Jesus, the King of Angels.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>℟.</r> Jesum Regem Angelórum.",
 "n": 2,
 "src": "AI translation"
 },
@@ -22232,6 +22709,15 @@
 "kind": "AI",
 "la": "Impléta sunt quæ cóncinit David fidéli cármine Dicens: In natiónibus Regnávit a ligno Deus.",
 "n": 2,
+"src": "AI translation"
+},
+"t|in": {
+"batch": "j538a.py",
+"en": "In.",
+"first": "2027-01-15",
+"kind": "AI",
+"la": "<r>℟.</r> In.",
+"n": 22,
 "src": "AI translation"
 },
 "t|in adventu antiphona etiam ad tertiam sextam et nonam e laudibus dominicae currentis ut in proprio de tempore": {
@@ -22663,6 +23149,15 @@
 "first": "2026-12-27",
 "kind": "AI",
 "la": "<r>Ant.</r> In fervéntis ólei dólium missus Joánnes Apóstolus, divína se protegénte grátia, illæsus exívit.",
+"n": 2,
+"src": "AI translation"
+},
+"t|in festo virginis praedicanda est virginitas hoc in isto sermone suscepimus adiuvet christus virginis filius et virginum sponsus virginali utero corporaliter natus virginali connubio spiritualiter coniugatus cum igitur universa ecclesia virgo sit sicut dicit apostolus quanto digna sunt honore membra quae haec custodiunt etiam in ipsa carne quae ipsa tota custodit in fide nulla ergo fecunditas carnis sanctae virginitati etiam carnis comparari potest tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "On the feast of a Virgin, virginity is to be preached. This we have undertaken in this sermon. May Christ, the Son of a Virgin and the Spouse of virgins, help us: born bodily of a virginal womb, joined spiritually in a virginal wedlock. Since then the whole Church is a virgin, as the Apostle saith, of how great honour are those members worthy who keep this even in the flesh itself, which the whole Church keeps in faith! No fruitfulness of the flesh, therefore, can be compared with holy virginity, even of the flesh. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-19",
+"kind": "AI",
+"la": "In festo Vírginis prædicánda est virgínitas. Hoc in isto sermóne suscépimus. Adjuvet Christus Vírginis Fílius, et Vírginum sponsus: virgináli útero corporáliter natus, virgináli connúbio spirituáliter conjugátus. Cum ígitur univérsa Ecclésia virgo sit, sicut dicit Apóstolus, quanto digna sunt honóre membra, quæ hæc custódiunt étiam in ipsa carne, quæ ipsa tota custódit in fide! Nulla ergo fecúnditas carnis sanctæ virginitáti, étiam carnis, comparári potest. Tu autem Dómine miserére nostri.",
 "n": 2,
 "src": "AI translation"
 },
@@ -23883,6 +24378,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|in nomine iesu omne genu flectatur caelestium terrestrium et infernorum et omnis lingua confiteatur quia dominus iesus christus in gloria est dei patris": {
+"batch": "j538b.py",
+"en": "That in the name of Jesus every knee should bow, of those that are in heaven, on earth, and under the earth: and that every tongue should confess that the Lord Jesus Christ is in the glory of God the Father.",
+"first": "2027-01-03",
+"kind": "published",
+"la": "In nómine Jesu omne genu flectátur cæléstium, terréstrium, et infernórum, et omnis lingua confiteátur quia Dóminus Jesus Christus in glória est Dei Patris.",
+"n": 1,
+"src": "Douay-Rheims, Philippians 2:10-11"
+},
 "t|in odorem suavitatis": {
 "batch": "jja3.py",
 "en": "For an odour of sweetness.",
@@ -24891,6 +25395,15 @@
 "n": 2,
 "src": "AI translation"
 },
+"t|intrepidus itaque dei athleta candentis ferri machinam ultro conscendit": {
+"batch": "j538b.py",
+"en": "So the fearless athlete of God of his own accord mounted the engine of glowing iron.",
+"first": "2027-01-22",
+"kind": "AI",
+"la": "<r>℣.</r> Intrépidus ítaque Dei athléta candéntis ferri máchinam ultro conscéndit.",
+"n": 1,
+"src": "AI translation"
+},
 "t|intuemini quantus sit iste qui ingreditur ad salvandas gentes ipse est rex iustitiae cuius generatio non habet finem": {
 "batch": "dec3.py",
 "en": "Behold how great is he that entereth in to save the nations: he is the King of justice, * Whose generation hath no end.",
@@ -25159,6 +25672,15 @@
 "kind": "AI",
 "la": "Ipse Dóminus Jesus erat granum mortificándum, et multiplicándum: mortificándum infidelitáte Judæórum, multiplicándum fide populórum. Jam vero exhórtans nos ad passiónis suæ sectánda vestígia, Qui amat, inquit, ánimam suam, perdet eam. Quod duóbus modis potest intélligi: Qui amat perdet: id est, si amas, perdes: si cupis vitam tenére cum Christo, noli mortem timére pro Christo. Item álio modo: Qui amat ánimam suam, perdet eam: noli amáre, ne perdas; noli amáre in hac vita, ne perdas in æterna vita. Tu autem Dómine miserére nostri.",
 "n": 3,
+"src": "AI translation"
+},
+"t|ipse enim": {
+"batch": "j538a.py",
+"en": "For he shall save.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>℟.</r> Ipse enim.",
+"n": 1,
 "src": "AI translation"
 },
 "t|ipse enim salvum faciet populum suum a peccatis eorum": {
@@ -25966,6 +26488,15 @@
 "pass2": "17 Dec 2026",
 "src": "AI translation"
 },
+"t|kyrie eleison christe eleison kyrie eleison pater noster et ne nos dominus vobiscum": {
+"batch": "d538a.py",
+"en": "Lord, have mercy. Christ, have mercy. Lord, have mercy. Our Father. And lead us not. The Lord be with you.",
+"first": "2026-12-17",
+"kind": "AI",
+"la": "Kyrie eléison. Christe eléison. Kyrie eléison. Pater noster. Et ne nos. Dóminus vobíscum.",
+"n": 6,
+"src": "AI translation"
+},
 "t|kyrie eleison christe eleison kyrie eleison pater noster et ne nos dominus vobiscum oremus": {
 "batch": "dec1.py",
 "en": "Lord, have mercy. Christ, have mercy. Lord, have mercy. Our Father. And lead us not. The Lord be with you. Let us pray.",
@@ -26047,6 +26578,15 @@
 "la": "Lætátus sum, quóniam antecedébat me ista sapiéntia: quam sine fictióne dídici, et sine invídia commúnico, et honestátem illíus non abscóndo.",
 "n": 1,
 "src": "AI translation"
+},
+"t|laetentur omnes qui sperant in te domine in aeternum exsultabunt et habitabis in eis et gloriabuntur in te omnes qui diligunt nomen tuum": {
+"batch": "j538a.py",
+"en": "Let all them be glad that hope in thee, O Lord: they shall rejoice for ever, and thou shalt dwell in them: and all they shall glory in thee * That love thy name.",
+"first": "2027-01-02",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Læténtur omnes qui sperant in te Dómine: in ætérnum exsultábunt, et habitábis in eis: et gloriabúntur in te omnes * Qui díligunt nomen tuum.",
+"n": 2,
+"src": "Psalm 5:12, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|laetentur omnes qui sperant in te domine quoniam tu benedixisti iusto scuto bonae voluntatis tuae coronasti eum": {
 "en": "Let all those that put their trust in thee rejoice, O Lord, for Thou hast blessed the righteous; Thou hast compassed him with thy favour as with a shield.",
@@ -26155,6 +26695,15 @@
 "la": "Laudábit usque ad mortem ánima mea Dóminum, et vita mea appropínquans erat in inférno deórsum. Circumdedérunt me úndique, et non erat qui adjuváret. Respíciens eram ad adjutórium hóminum, et non erat. Memorátus sum misericórdiæ tuæ Dómine, et operatiónis tuæ, quæ a sæculo sunt: quóniam éruis sustinéntes te Dómine, et líberas eos de mánibus géntium. Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "Douay-Rheims, Ecclesiasticus 51:8-12; closing line as in the Breviary"
+},
+"t|laudabo nomen tuum assidue et collaudabo illud in confessione": {
+"batch": "j538b.py",
+"en": "I will praise thy name continually, * And will praise it together in confession.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>℟.</r> Laudábo nomen tuum assídue, * Et collaudábo illud in confessióne.",
+"n": 1,
+"src": "AI translation"
 },
 "t|laudabo te": {
 "batch": "pas10.py",
@@ -26461,6 +27010,15 @@
 "la": "Lectio I Petri. 5",
 "n": 77,
 "pass2": "17 Dec 2026",
+"src": "AI translation"
+},
+"t|lectio sancti evangelii quam modo fratres carissimi audistis expositione non indiget sed admonitione quam enim per semetipsam veritas exposuit hanc discutere humana fragilitas non praesumat sed est quod sollicite in hac ipsa expositione dominica pensare debeamus quia si nos vobis semen verbum agrum mundum volucres daemonia spinas divitias significare diceremus ad credendum nobis mens forsitan vestra dubitaret tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "The reading of the holy Gospel, dearly beloved brethren, which you have just heard, needs not exposition but admonition. For what the Truth himself has expounded, let not human frailty presume to discuss. But there is something which we ought carefully to weigh in this very exposition of the Lord: that if we were to tell you that the seed signifies the word, the field the world, the birds the devils, the thorns riches, your mind would perhaps hesitate to believe us. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-31",
+"kind": "AI",
+"la": "Léctio sancti Evangélii, quam modo, fratres caríssimi, audístis, expositióne non índiget, sed admonitióne. Quam enim per semetípsam Véritas expósuit, hanc discútere humána fragílitas non præsúmat. Sed est quod sollícite in hac ipsa expositióne Domínica pensáre debeámus: quia, si nos vobis semen verbum, agrum mundum, vólucres dæmónia, spinas divítias significáre dicerémus; ad credéndum nobis mens fórsitan vestra dubitáret. Tu autem Dómine miserére nostri.",
+"n": 1,
 "src": "AI translation"
 },
 "t|lege divinis renovantur undis mente fideli": {
@@ -26871,6 +27429,15 @@
 "n": 2,
 "src": "AI translation"
 },
+"t|magnificate dominum mecum alleluia alleluia magnificate": {
+"batch": "j538b.py",
+"en": "O magnify the Lord with me, * Alleluia, alleluia. O magnify.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Magnificáte Dóminum mecum, * Allelúia, allelúia. Magnificáte.",
+"n": 1,
+"src": "Psalm 33:4, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|magnificatus est ergo rex salomon super omnes reges terrae divitiis et sapientia et universa terra desiderabat vultum salomonis ut audiret sapientiam eius quam dederat deus in corde eius et singuli deferebant ei munera vasa argentea et aurea vestes et arma bellica aromata quoque et equos et mulos per annos singulos tu autem domine miserere nostri": {
 "batch": "jja3.py",
 "en": "And king Solomon exceeded all the kings of the earth in riches, and wisdom. And all the earth desired to see Solomon's face, to hear his wisdom, which God had given in his heart. And every one brought him presents, vessels of silver and of gold, garments and armour, and spices, and horses and mules every year. But thou, O Lord, have mercy upon us.",
@@ -26932,6 +27499,15 @@
 "first": "2027-03-07",
 "kind": "AI",
 "la": "Majus enim miráculum est gubernátio totíus mundi, quam saturátio quinque míllium hóminum de quinque pánibus: et tamen hoc nemo mirátur. Illud mirántur hómines, non quia majus est, sed quia rarum est. Quis enim et nunc pascit univérsum mundum, nisi ille, qui de paucis granis ségetes creat? Fecit ergo quo modo Deus: unde enim multíplicat de paucis granis ségetes, inde in mánibus suis multiplicávit quinque panes. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
+"t|mane nobiscum domine et nos illustra lumine pulsa mentis caligine mundum reple dulcedine": {
+"batch": "j538b.py",
+"en": "Abide with us, O Lord, and enlighten us with thy light: drive out the darkness of the mind, fill the world with sweetness.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Mane nobíscum Dómine, Et nos illústra lúmine: Pulsa mentis calígine, Mundum reple dulcédine.",
 "n": 1,
 "src": "AI translation"
 },
@@ -27422,6 +27998,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|merito sane dum circumciditur puer qui natus est nobis salvator vocatur quod videlicet ex hoc iam coeperit operari salutem nostram immaculatum illum pro nobis sanguinem fundens neque enim iam quaerere est christianis cur voluerit dominus christus circumcidi propter hoc siquidem circumcisus est propter quod natus propter quod passus nihil horum propter se sed omnia propter electos nec in peccato genitus nec a peccato circumcisus nec mortuus est pro peccato suo magis autem propter delicta nostra quod vocatum est inquit ab angelo priusquam in utero conciperetur vocatum est plane non impositum nempe hoc ei nomen est ab aeterno a natura propria habet ut sit salvator innatum est ei nomen hoc non inditum ab humana vel angelica creatura tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "Rightly indeed, while the Child who is born to us is circumcised, he is called Saviour: because from this moment he began to work our salvation, shedding for us that spotless blood. For Christians need no longer ask why the Lord Christ willed to be circumcised. For he was circumcised for the same reason for which he was born, for which he suffered. None of these things was for himself, but all for the elect. He was neither begotten in sin, nor circumcised from sin, nor did he die for his own sin: but rather for our offences. Which was called, he says, by the Angel before he was conceived in the womb. It was called, plainly, not imposed. For this is his name from eternity. He has it from his own nature that he is Saviour: this name is inborn in him, not given by any human or angelic creature. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Mérito sane, dum circumcíditur Puer, qui natus est nobis, Salvátor vocátur: quod vidélicet ex hoc jam cœperit operári salútem nostram, immaculátum illum pro nobis sánguinem fundens. Neque enim jam quærere est Christiánis, cur volúerit Dóminus Christus circumcídi. Propter hoc síquidem circumcísus est, propter quod natus, propter quod passus. Nihil horum propter se, sed ómnia propter eléctos. Nec in peccáto génitus, nec a peccáto circumcísus, nec mórtuus est pro peccato suo: magis autem propter delícta nostra. Quod vocátum est, inquit, ab Angelo priúsquam in útero conciperétur. Vocátum est plane, non impósitum. Nempe hoc ei nomen est ab ætérno. A natúra própria habet, ut sit Salvátor: innátum est ei nomen hoc, non índitum ab humána, vel angélica creatúra. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
 "t|meruit esse hostia christi levita laurentius qui dum assaretur non negavit dominum et ideo inventus est sacrificium laudis": {
 "batch": "jja4.py",
 "en": "The Levite Laurence was found worthy to be a victim of Christ, who, while he was being roasted, did not deny the Lord: * And therefore he was found a sacrifice of praise.",
@@ -27853,6 +28438,15 @@
 "first": "2026-12-18",
 "kind": "AI",
 "la": "Morále est ómnibus, ut qui fidem éxigunt, fidem ástruant. Et ídeo Angelus, cum abscóndita nuntiáret, ut fidem astrúeret exémplo, senióris féminæ sterilísque concéptum Vírgini Maríæ nuntiávit: ut possíbile Deo omne, quod ei placúerit, asséreret. Ubi audívit hoc María, non quasi incrédula de oráculo, nec quasi incérta de núntio, nec quasi dúbitans de exémplo; sed quasi læta pro voto, religiósa pro offício, festína præ gáudio, in montána perréxit. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
+"t|moras carnificum arguendo": {
+"batch": "j538b.py",
+"en": "Reproaching the executioners for their delay.",
+"first": "2027-01-22",
+"kind": "AI",
+"la": "<r>℟.</r> Moras carníficum arguéndo.",
 "n": 1,
 "src": "AI translation"
 },
@@ -28343,6 +28937,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|nec lingua valet dicere nec littera exprimere expertus potest credere quid sit iesum diligere": {
+"batch": "j538a.py",
+"en": "No tongue can tell, nor letter express: only he who has known it can believe what it is to love Jesus.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Nec lingua valet dícere, Nec líttera exprímere: Expértus potest crédere Quid sit Jesum dilígere.",
+"n": 2,
+"src": "AI translation"
+},
 "t|nec littera nec historia docet ex hac vita mariam corporalis necis passione migrasse non enim anima sed corpus materiali gladio transverberatur et ideo prudentiam mariae haud ignaram mysterii coelestis ostendit vivum enim verbum dei et validum et acutius omni gladio acutissimo penetrans usque ad divisionem animae ac spiritus artuum quoque et medullarum cogitationes cordis et secreta scrutatur animorum quia nuda et aperta sunt omnia dei filio quem conscientiae secreta non fallunt tu autem domine miserere nostri": {
 "batch": "dec9.py",
 "en": "Neither the letter nor the history teacheth that Mary departed from this life by suffering a bodily death. For not the soul, but the body is pierced by a material sword. And therefore it showeth the prudence of Mary, not ignorant of the heavenly mystery. For the word of God is living, and effectual, and more piercing than any two-edged sword, reaching unto the division of the soul and the spirit, of the joints also and the marrow, and searcheth the thoughts of the heart and the secrets of minds: because all things are naked and open to the Son of God, whom the secrets of conscience do not deceive. But thou, O Lord, have mercy upon us.",
@@ -28358,6 +28961,15 @@
 "first": "2027-03-17",
 "kind": "AI",
 "la": "Nec mora, in Hibérniam enávigans, divíno óperi, tanto fervóre tantáque grátia incúbuit, ut primum ipsos ferócis gentis reges, ipsámque mox gentem, príncipum suórum exémpla certátim secútam, ad fidem convérterit, excussáque dæmonis, miris ártibus et præstígiis illudéntis, tyránnide, divína virtúte poténtior Patrícius, Christi jugo verbis, exémplis, miráculis subjécerit : adeóque felíciter, ut quæ tot sæculis dæmonum sedes fúerat Hibérnia, Sanctórum póstmodum ínsula dicerétur. Tandem, postquam sexagínta annos per multos labóres múltaque prodígia Ecclésiam hanc sapiénter rexísset et in fide confirmásset, plenus annis et méritis plácida morte quiévit, anno Salútis quadringentésimo nonagésimo primo. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
+"t|nec tantum lux est nomen iesu sed est et cibus an non toties confortaris quoties recordaris quid aeque mentem cogitantis impinguat quid ita exercitatos reparat sensus virtutes roborat vegetat mores bonos atque honestos castas fovet affectiones aridus est omnis animae cibus si non oleo isto infunditur insipidus est si non hoc sale conditur si scribas non sapit mihi nisi legero ibi iesum si disputes aut conferas non sapit mihi nisi sonuerit ibi iesus iesus mel in ore in aure melos in corde iubilus sed est et medicina tristatur aliquis nostrum veniat in cor iesus et inde saliat in os et ecce ad exortum nominis lumen nubilum omne difugit redit serenum labitur quis in crimen currit insuper ad laqueum mortis desperando nonne si invocet nomen vitae confestim respirabit ad vitam tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "Nor is the name of Jesus light only, but it is also food. Art thou not strengthened as often as thou callest it to mind? What so enriches the mind of him who thinks on it? What so restores the wearied senses, strengthens the virtues, quickens good and honest ways, and fosters chaste affections? Every food of the soul is dry, if it be not steeped in this oil: it is tasteless, if it be not seasoned with this salt. If thou write, it has no savour for me unless I read there Jesus. If thou dispute or confer, it has no savour for me unless Jesus sound there. Jesus is honey in the mouth, melody in the ear, gladness in the heart. But it is also medicine. Is any one of us sad? Let Jesus come into the heart, and leap thence into the mouth: and behold, at the rising of the light of that name every cloud flees away, and calm returns. Does anyone fall into sin? Does he run further, despairing, to the snare of death? If he call upon the name of life, will he not at once breathe again unto life? But thou, O Lord, have mercy upon us.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Nec tantum lux est nomen Jesu, sed est et cibus. An non tóties confortáris, quóties recordáris? Quid æque mentem cogitántis impínguat? Quid ita exercitátos réparat sensus, virtútes róborat, végetat mores bonos atque honéstos, castas fovet affectiónes? Aridus est omnis ánimæ cibus, si non óleo isto infúnditur: insípidus est, si non hoc sale condítur. Si scríbas, non sapit mihi, nisi légero ibi Jesum. Si dísputes, aut cónferas, non sapit mihi, nisi sonúerit ibi Jesus. Jesus mel in ore, in aure melos, in corde júbilus. Sed est et medicína. Tristátur áliquis nostrum? Véniat in cor Jesus, et inde sáliat in os: et ecce ad exórtum nóminis lumen, núbilum omne dífugit, redit serénum. Lábitur quis in crimen? Currit ínsuper ad láqueum mortis desperándo? Nonne, si ínvocet nomen vitæ, conféstim respirábit ad vitam? Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "AI translation"
 },
@@ -28424,6 +29036,15 @@
 "n": 4,
 "src": "AI translation"
 },
+"t|neque enim ad instar priorum meus iste iesus nomen vacuum aut inane portat non est in eo magni nominis umbra sed veritas caelitus siquidem inditum nomen evangelista testatur quod vocatum est ab angelo priusquam in utero conciperetur et attende verbi profunditatem postquam natus est iesus iesus vocatur ab hominibus quo nomine vocatus est ab angelo priusquam in utero conciperetur idem quippe et angeli salvator et hominis sed hominis ab incarnatione angeli ab initio creaturae vocatum est ait nomen eius iesus quod vocatum est ab angelo in ore ergo duorum vel trium testium stat omne verbum et ipsum quod in propheta abbreviatum manifestius in evangelio legitur caro factum tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "For this Jesus of mine does not, like those before him, bear an empty or vain name. In him there is not the shadow of a great name, but the truth. For the Evangelist testifies that the name was given from heaven: Which was called by the Angel, before he was conceived in the womb. And mark the depth of the word. After Jesus was born, he is called Jesus by men: by which name he was called by the Angel, before he was conceived in the womb. For the same is the Saviour both of Angels and of men: but of men from the Incarnation, of Angels from the beginning of creation. His name was called Jesus, he says, which was called by the Angel. In the mouth therefore of two or three witnesses every word stands: and that which was abridged in the Prophet is read more clearly in the Gospel as made flesh. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Neque enim ad instar priórum, meus iste Jesus nomen vácuum aut ináne portat. Non est in eo magni nóminis umbra, sed véritas. Cælitus síquidem índitum nomen Evangelísta testátur: Quod vocátum est ab Angelo, priúsquam in útero conciperétur. Et atténde verbi profunditátem. Postquam natus est Jesus, Jesus vocátur ab homínibus: quo nómine vocátus est ab Angelo, priúsquam in útero conciperétur. Idem quippe et Angeli Salvátor, et hóminis: sed hóminis, ab incarnatióne; Angeli, ab inítio creatúræ. Vocátum est, ait, nomen ejus Jesus, quod vocátum est ab Angelo. In ore ergo duórum, vel trium téstium stat omne verbum: et ipsum, quod in Prophéta abbreviátum, maniféstius in Evangélio légitur caro factum. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
 "t|neque enim si manducaverimus abundabimus neque si non manducaverimus deficiemus videte autem ne forte haec licentia vestra offendiculum fiat infirmis si enim quis viderit eum qui habet scientiam in idolio recumbentem nonne conscientia eius cum sit infirma aedificabitur ad manducandum idolothyta et peribit infirmus in tua scientia frater propter quem christus mortuus est sic autem peccantes in fratres et percutientes conscientiam eorum infirmam in christum peccatis tu autem domine miserere nostri": {
 "batch": "jan7.py",
 "en": "For neither, if we eat, shall we have the more; nor, if we eat not, shall we have the less. But take heed lest perhaps this your liberty become a stumblingblock to the weak. For if a man see him that hath knowledge sit at meat in the idol’s temple, shall not his conscience, being weak, be emboldened to eat those things which are sacrificed to idols? And through thy knowledge shall the weak brother perish, for whom Christ hath died? Now when you sin thus against the brethren, and wound their weak conscience, you sin against Christ. But thou, O Lord, have mercy upon us.",
@@ -28469,6 +29090,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|nesciens mater virgo virum peperit sine dolore salvatorem saeculorum iesum regem angelorum sola virgo lactabat ubere de caelo pleno": {
+"batch": "j538b.py",
+"en": "The Virgin Mother, knowing not man, brought forth without pain the Saviour of the ages: * The Virgin alone fed Jesus, the King of Angels, at her breast filled from heaven.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>℟.</r> Nésciens Mater Virgo virum, péperit sine dólore Salvatórem sæculórum: * Jesum Regem Angelórum sola Virgo lactábat úbere de cælo pleno.",
+"n": 1,
+"src": "AI translation"
+},
 "t|nesciens mater virgo virum peperit sine dolore salvatorem saeculorum ipsum regem angelorum sola virgo lactabat ubere de caelo pleno": {
 "batch": "dec6.py",
 "en": "The Virgin Mother, knowing not man, brought forth without pain the Saviour of the ages: the Virgin alone gave suck to the King of Angels himself from her breast filled by heaven.",
@@ -28496,6 +29126,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|nihil ergo nunc damnationis est iis qui sunt in christo iesu qui non secundum carnem ambulant lex enim spiritus vitae in christo iesu liberavit me a lege peccati et mortis nam quod impossibile erat legi in quo infirmabatur per carnem deus filium suum mittens in similitudinem carnis peccati et de peccato damnavit peccatum in carne ut iustificatio legis impleretur in nobis qui non secundum carnem ambulamus sed secundum spiritum tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "There is now therefore no condemnation to them that are in Christ Jesus, who walk not according to the flesh. For the law of the spirit of life, in Christ Jesus, hath delivered me from the law of sin and of death. For what the law could not do, in that it was weak through the flesh; God sending his own Son, in the likeness of sinful flesh and of sin, hath condemned sin in the flesh; That the justification of the law might be fulfilled in us, who walk not according to the flesh, but according to the spirit. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-31",
+"kind": "AI (from Douay-Rheims)",
+"la": "Nihil ergo nunc damnatiónis est iis, qui sunt in Christo Jesu: qui non secúndum carnem ámbulant. Lex enim spíritus vitæ in Christo Jesu liberávit me a lege peccáti et mortis. Nam quod impossíbile erat legi, in quo infirmabátur per carnem: Deus Fílium suum mittens in similitúdinem carnis peccáti, et de peccáto damnávit peccátum in carne, ut justificátio legis implerétur in nobis, qui non secúndum carnem ambulámus, sed secúndum spíritum. Tu autem Dómine miserére nostri.",
+"n": 2,
+"src": "Romans 8:1-4, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|nihil huic virgini satius nihilque dignius in rerum natura visum est quam iesu christi praecepta et vitam aeternam omnibus persuadere alleluia": {
 "batch": "pas9.py",
 "en": "Nothing in the world seemed better or more worthy to this Virgin than the commandments of Jesus Christ, and to persuade all of eternal life, alleluia.",
@@ -28503,6 +29142,15 @@
 "kind": "AI",
 "la": "<r>℟.</r> Nihil huic Vírgini sátius, nihílque dígnius in rerum natúra visum est quam Jesu Christi præcépta. Et vitam ætérnam ómnibus persuadére, allelúia.",
 "n": 1,
+"src": "AI translation"
+},
+"t|nil canitur suavius nil auditur iucundius nil cogitatur dulcius quam iesus dei filius": {
+"batch": "j538a.py",
+"en": "Nothing is sung more sweetly, nothing heard more joyfully, nothing thought more dearly, than Jesus, the Son of God.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Nil cánitur suávius, Nil audítur jucúndius, Nil cogitátur dúlcius Quam Jesus Dei Fílius.",
+"n": 2,
 "src": "AI translation"
 },
 "t|nili ab extremis peregrinus oris angeli ductu propere remigrat multa perpessus puer et paterno limine sospes": {
@@ -28739,6 +29387,15 @@
 "reviewed": 1,
 "src": "the site's English for this Latin (Divinum Officium English, as on the site)"
 },
+"t|non autem quod exciderit verbum dei non enim omnes qui ex israel sunt ii sunt israelitae neque qui semen sunt abrahae omnes filii sed in isaac vocabitur tibi semen id est non qui filii carnis hi filii dei sed qui filii sunt promissionis aestimantur in semine promissionis enim verbum hoc est secundum hoc tempus veniam et erit sarae filius tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "Not as though the word of God hath miscarried. For all are not Israelites that are of Israel: neither are all they that are the seed of Abraham, children; but in Isaac shall thy seed be called: that is to say, not they that are the children of the flesh, are the children of God; but they, that are the children of the promise, are accounted for the seed. For this is the word of promise: According to this time will I come; and Sara shall have a son. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-02",
+"kind": "AI (from Douay-Rheims)",
+"la": "Non autem quod excíderit verbum Dei. Non enim omnes qui ex Israël sunt, ii sunt Israëlítæ: neque qui semen sunt Abrahæ, omnes fílii: sed in Isaac vocábitur tibi semen; id est, non qui fílii carnis, hi fílii Dei: sed qui fílii sunt promissiónis, æstimántur in sémine. Promissiónis enim verbum hoc est: Secúndum hoc tempus véniam: et erit Saræ fílius. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "Romans 9:6-9, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|non cessant omnes omnibus ubique benefacere pulverem immortalem reliquerunt in sepulcris nunc quidem pii cultores paulo post autem sedentes mundi iudices cum huic appropinquasset claudus reversus est sanis et integris pedibus cum in illum incidisset paralyticus iussus est ferre grabatum alius vocabat mortuos illi vero statim obtemperarunt alterius autem umbra sola fugabat morbos alterius invocationem exhorrebant daemones et eorum sudaria distillabant medicinam tu autem domine miserere nostri": {
 "batch": "lent6.py",
 "en": "They cease not, all of them, to do good to all men everywhere. They have left their undying dust in their tombs: now indeed devout servants, but in a little while seated as judges of the world. When a lame man drew near to one of them, he went back with sound and whole feet. When a paralytic fell in the way of another, he was bidden to carry his bed. Another called the dead: and they at once obeyed. The shadow alone of another drove away diseases. The demons shuddered at the calling upon another, and their handkerchiefs dropped healing. But thou, O Lord, have mercy upon us.",
@@ -28945,6 +29602,15 @@
 "la": "Non retinétis quod cum adhuc essem apud vos, hæc dicébam vobis? Et nunc quid detíneat scitis, ut revelétur in suo témpore. Nam mystérium jam operátur iniquitátis: tantum ut qui tenet nunc, téneat, donec de médio fiat. Et tunc revelábitur ille iníquus, quem Dóminus Jesus interfíciet spíritu oris sui, et déstruet illustratióne advéntus sui eum: cujus est advéntus secúndum operatiónem Sátanæ in omni virtúte, et signis, et prodígiis mendácibus, et in omni seductióne iniquitátis iis, qui péreunt: eo quod caritátem veritátis non recepérunt ut salvi fíerent. Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "Douay-Rheims, 2 Thessalonians 2:5-10; closing line as in the Breviary"
+},
+"t|non solum autem illa sed et rebecca ex uno concubitu habens isaac patris nostri cum enim nondum nati fuissent aut aliquid boni egissent aut mali ut secundum electionem propositum dei maneret non ex operibus sed ex vocante dictum est ei quia maior serviet minori sicut scriptum est iacob dilexi esau autem odio habui tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "And not only she. But when Rebecca also had conceived at once, of Isaac our father. For when the children were not yet born, nor had done any good or evil (that the purpose of God, according to election, might stand,) not of works, but of him that calleth, it was said to her: The elder shall serve the younger. As it is written: Jacob I have loved, but Esau I have hated. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-02",
+"kind": "AI (from Douay-Rheims)",
+"la": "Non solum autem illa: sed et Rebécca ex uno concúbitu habens, Isaac patris nostri. Cum enim nondum nati fuíssent, aut áliquid boni egíssent, aut mali, (ut secúndum electiónem propósitum Dei manéret) non ex opéribus, sed ex vocánte dictum est ei: Quia major sérviet minóri, sicut scriptum est: Jacob diléxi, Esau autem ódio hábui. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "Romans 9:10-13, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|non solvitur ergo lex sed impletur ut fiat renovatio hominis iam labentis unde et apostolus ait exspoliantes vos veterem hominem induite novum qui secundum deum creatus est et bene sabbato coepit ut ipsum se ostenderet creatorem qui opera operibus intexeret et prosequeretur opus quod ipse iam coeperat ut si domum faber renovare disponat non a fundamentis sed a culminibus incipit solvere vetustatem itaque ibi prius manum admovet ubi ante desierat tu autem domine miserere nostri": {
 "batch": "lent7.py",
@@ -29469,6 +30135,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|o iesu mi dulcissime spes suspirantis animae te quaerunt piae lacrimae te clamor mentis intimae": {
+"batch": "j538b.py",
+"en": "O Jesu, my most sweet, hope of the sighing soul, loving tears seek thee, and the cry of the inmost heart.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "O Jesu mi dulcíssime, Spes suspirántis ánimæ, Te quærunt piæ lácrimæ, Te clamor mentis íntimæ.",
+"n": 1,
+"src": "AI translation"
+},
 "t|o in nuncupatione novi nominis felix ecclesiae fundamentum dignaque aedificatione illius petra quae infernas leges et tartari portas et omnia mortis claustra dissolveret o beatus caeli ianitor cuius arbitrio claves aeterni aditus traduntur cuius terrestre iudicium praeiudicata auctoritas sit in caelo ut quae in terris aut ligata sint aut soluta statuti eiusdem conditionem obtineant et in caelo tu autem domine miserere nostri": {
 "batch": "jan8.py",
 "en": "O happy foundation of the Church in the giving of a new name, and a rock worthy of the building thereof, which should break the laws of hell, and the gates of the underworld, and all the bonds of death! O blessed porter of heaven, to whose decision are delivered the keys of the eternal entrance; whose judgment on earth is an authority already ratified in heaven: so that the things which are bound or loosed on earth obtain the same state of judgment in heaven also! But thou, O Lord, have mercy upon us.",
@@ -29892,6 +30567,15 @@
 "n": 2,
 "src": "AI translation"
 },
+"t|o sancte silvester sidus aureum domini gratia servorum gemitus solita suscipe clementia": {
+"batch": "d538a.py",
+"en": "O holy Silvester, golden star by the grace of the Lord, receive with thy wonted kindness the sighs of thy servants.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "<r>℣.</r> O sancte Silvéster sidus áureum, Dómini grátia, servórum gémitus sólita súscipe cleméntia.",
+"n": 2,
+"src": "AI translation"
+},
 "t|o spinarum immensa gloria quae tot nobis praestant remedia": {
 "batch": "pas6.py",
 "en": "O boundless glory of the Thorns, which bestow on us so many remedies.",
@@ -30055,6 +30739,15 @@
 "n": 1,
 "src": "Douay-Rheims, Ephesians 4:1-6; closing line as in the Breviary"
 },
+"t|observa iuxta apostolum scribentem ad corinthios varia esse dona discipulorum christi alios prophetas qui ventura praedicent alios sapientes qui noverunt quando debeant proferre sermonem alios scribas in lege doctissimos ex quibus lapidatus est stephanus paulus occisus crucifixus petrus flagellati in actibus apostolorum discipuli quaerimus quis sit iste zacharias filius barachiae quia multos legimus zacharias tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "Observe, according to the Apostle writing to the Corinthians, that the gifts of the disciples of Christ are various: some prophets, who foretell things to come; some wise men, who know when they ought to bring forth a word; some scribes most learned in the law: of whom Stephen was stoned, Paul slain, Peter crucified, and the disciples scourged in the Acts of the Apostles. We ask who this Zacharias the son of Barachias may be: for we read of many Zachariases. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-26",
+"kind": "AI",
+"la": "Obsérva, juxta Apóstolum scribéntem ad Corínthios, vária esse dona discipulórum Christi: álios prophétas, qui ventúra prædícent; álios sapiéntes, qui novérunt quando débeant proférre sermónem: álios scribas in lege doctíssimos: ex quibus lapidátus est Stéphanus, Paulus occísus, crucifíxus Petrus, flagelláti in Actibus Apostolórum discípuli. Quærimus, quis sit iste Zacharías fílius Barachíæ: quia multos légimus Zacharías. Tu autem Dómine miserére nostri.",
+"n": 2,
+"src": "AI translation"
+},
 "t|occasione autem accepta peccatum per mandatum operatum est in me omnem concupiscentiam sine lege enim peccatum mortuum erat ego autem vivebam sine lege aliquando sed cum venisset mandatum peccatum revixit ego autem mortuus sum et inventum est mihi mandatum quod erat ad vitam hoc esse ad mortem nam peccatum occasione accepta per mandatum seduxit me et per illud occidit tu autem domine miserere nostri": {
 "batch": "dec9.py",
 "en": "But sin taking occasion by the commandment, wrought in me all manner of concupiscence. For without the law sin was dead. And I lived some time without the law. But when the commandment came, sin revived, and I died. And the commandment that was ordained to life, the same was found to be unto death to me. For sin, taking occasion by the commandment, seduced me, and by it killed me. But thou, O Lord, have mercy upon us.",
@@ -30090,6 +30783,15 @@
 "la": "<r>℟.</r> Oleum recóndite.",
 "n": 3,
 "src": "AI translation"
+},
+"t|omne quodcumque facitis in verbo aut in opere omnia in nomine domini iesu christi facite gratias agentes deo et patri per ipsum": {
+"batch": "j538b.py",
+"en": "All whatsoever you do in word or in work, do all in the name of the Lord Jesus Christ, giving thanks to God and the Father by him.",
+"first": "2027-01-03",
+"kind": "published",
+"la": "Omne, quodcúmque fácitis in verbo aut in ópere, ómnia in nómine Dómini Jesu Christi fácite, grátias agéntes Deo et Patri per ipsum.",
+"n": 1,
+"src": "Douay-Rheims, Colossians 3:17"
 },
 "t|omne quodcumque facitis in verbo aut in opere omnia in nomine domini iesu christi gratias agentes deo et patri per ipsum mulieres subditae estote viris sicut oportet in domino viri diligite uxores vestras et nolite amari esse ad illas filii obedite parentibus per omnia hoc enim placitum est in domino patres nolite ad indignationem provocare filios vestros ut non pusillo animo fiant tu autem domine miserere nostri": {
 "batch": "jan3.py",
@@ -30928,6 +31630,15 @@
 "kind": "AI",
 "la": "<r>℣.</r> Ora pro nobis beáte Reginálde.",
 "n": 1,
+"src": "AI translation"
+},
+"t|ora pro nobis beate silvester": {
+"batch": "d538a.py",
+"en": "Pray for us, blessed Silvester.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "<r>℣.</r> Ora pro nobis beáte Silvéster.",
+"n": 2,
 "src": "AI translation"
 },
 "t|ora pro nobis beate stanislae alleluia": {
@@ -31967,6 +32678,15 @@
 "n": 1,
 "src": "Douay-Rheims, Acts 3:6-10; closing line as in the Breviary"
 },
+"t|petrus autem et ioannes ascendebant in templum ad horam orationis nonam et quidam vir qui erat claudus ex utero matris suae baiulabatur quem ponebant quotidie ad portam templi quae dicitur speciosa ut peteret eleemosynam ab introeuntibus in templum is cum vidisset petrum et ioannem incipientes introire in templum rogabat ut eleemosynam acciperet intuens autem in eum petrus cum ioanne dixit respice in nos at ille intendebat in eos sperans se aliquid accepturum ab eis petrus autem dixit argentum et aurum non est mihi quod autem habeo hoc tibi do in nomine iesu christi nazareni surge et ambula et apprehensa manu eius dexterae allevavit eum et protinus consolidatae sunt bases eius et plantae et exsiliens stetit et ambulabat et intravit cum illis in templum ambulans et exsiliens et laudans deum tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "Now Peter and John went up into the temple at the ninth hour of prayer. And a certain man who was lame from his mother’s womb, was carried: whom they laid every day at the gate of the temple, which is called Beautiful, that he might ask alms of them that went into the temple. He, when he had seen Peter and John about to go into the temple, asked to receive an alms. But Peter with John fastening his eyes upon him, said: Look upon us. But he looked earnestly upon them, hoping that he should receive something of them. But Peter said: Silver and gold I have none; but what I have, I give thee: In the name of Jesus Christ of Nazareth, arise, and walk. And taking him by the right hand, he lifted him up, and forthwith his feet and soles received strength. And he leaping up, stood, and walked, and went in with them into the temple, walking, and leaping, and praising God. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "Petrus autem, et Joánnes ascendébant in templum ad horam oratiónis nonam. Et quidam vir, qui erat claudus ex útero matris suæ, bajulabátur: quem ponébant quotídie ad portam templi, quæ dícitur Speciósa, ut péteret eleemósynam ab introëúntibus in templum. Is cum vidísset Petrum et Joánnem incipiéntes introíre in templum, rogábat ut eleemósynam accíperet. Intuens autem in eum Petrus cum Joánne, dixit: Réspice in nos. At ille intendébat in eos, sperans se áliquid acceptúrum ab eis. Petrus autem dixit: Argéntum et aurum non est mihi: quod autem hábeo, hoc tibi do: In nómine Jesu Christi Nazaréni surge, et ámbula. Et apprehénsa manu ejus dexteræ, allevávit eum, et prótinus consolidátæ sunt bases ejus, et plantæ. Et exsíliens stetit, et ambulábat. Et intrávit cum illis in templum ámbulans, et exsíliens, et laudans Deum. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "Acts 3:1-8, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|petrus autem et ioannes ascendebant in templum ad horam orationis nonam et quidam vir qui erat claudus ex utero matris suae baiulabatur quem ponebant quotidie ad portam templi quae dicitur speciosa ut peteret eleemosynam ab introeuntibus in templum is cum vidisset petrum et ioannem incipientes introire in templum rogabat ut eleemosynam acciperet intuens autem in eum petrus cum ioanne dixit respice in nos at ille intendebat in eos sperans se aliquid accepturum ab eis tu autem domine miserere nostri": {
 "batch": "pas13.py",
 "en": "Now Peter and John went up into the temple at the ninth hour of prayer. And a certain man who was lame from his mother's womb, was carried: whom they laid every day at the gate of the temple, which is called Beautiful, that he might ask alms of them that went into the temple. He, when he had seen Peter and John about to go into the temple, asked to receive an alms. But Peter with John fastening his eyes upon him, said: Look upon us. But he looked earnestly upon them, hoping that he should receive something of them. But thou, O Lord, have mercy upon us.",
@@ -31991,6 +32711,15 @@
 "first": "2027-03-10",
 "kind": "AI",
 "la": "Petrus nóbili família de Jeremía Panórmi natus, Bonóniam adoléscens missus est, ut utríque Juri óperam daret. Doctorátus insígnia in utráque facultáte mox consecutúrus, cæléstium amóre ductus, terréna cuncta despíciens, ea in urbe ingréssus est Ordinem Fratrum Prædicatórum. Patrem, id ægre feréntem sibíque ácriter obsisténtem, magna ánimi constántia, sed fusis potíssimum lácrimis et précibus ad Deum, tandem devícit. Religiósis exínde votis solémniter nuncupátis, ac theologíæ divinarúmque litterárum stúdiis explétis, uni se devóvit proximórum ætérnæ salúti procurándæ, totúsque fuit in sacris eórum confessiónibus excipiéndis atque ministério verbi Dei. Quo sane in múnere ex eo témpore diligéntius et fervéntius cœpit laboráre, quo a sancto Vincéntio Ferrério, quem Bonóniæ tunc degéntem convénerat, cértior efféctus fuit stúdium hoc suum Dómino veheménter esse probátum. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
+"t|petrus nolasco recaudi prope carcassonam in gallia nobili genere natus singulari erga proximum caritate excelluit cuius virtutis praesagium fuit quod cum adhuc in cunabulis vagiret infans examen apum ad eum convolavit et favum mellis in eius dextera construxit adolescens parentibus orbatus albigensium haeresim quae tunc in gallia grassabatur exsecrans divendito patrimonio in hispaniam secessit et apud beatam virginem montis serrati votum quo pridem se obstrinxerat exsolvit tunc barcinonam pergens cum in christi fidelibus ab hostium servitute redimendis omnem pecuniam consumpsisset se ipsum pro iis liberandis venum ire aut in illorum vincula suffici cupere dictitabat tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "Peter Nolasco, born of a noble family at Le Mas-Saintes-Puelles near Carcassonne in France, excelled in a singular charity towards his neighbour. A presage of this virtue was that, while he was still crying in his cradle as an infant, a swarm of bees flew to him and built a honeycomb in his right hand. Left an orphan as a young man, abhorring the heresy of the Albigenses which was then raging in France, he sold his patrimony and withdrew into Spain; and at the shrine of the Blessed Virgin of Montserrat he fulfilled the vow by which he had long before bound himself. Then going to Barcelona, when he had spent all his money in redeeming the faithful of Christ from slavery to their enemies, he used to say that he desired to be sold himself for their freedom, or to be put in their chains. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-28",
+"kind": "AI",
+"la": "Petrus Nolásco, Recáudi prope Carcassónam, in Gállia, nóbili génere natus, singulári erga próximum caritáte excélluit. Cujus virtútis præságium fuit, quod cum adhuc in cunábulis vagíret infans, exámen apum ad eum convolávit, et favum mellis in ejus déxtera constrúxit. Adoléscens paréntibus orbátus, Albigénsium hæresim, quæ tunc in Gállia grassabátur, éxsecrans, divéndito património, in Hispániam secéssit; et apud beátam Vírginem Montis Serráti, votum, quo pridem se obstrínxerat, exsólvit. Tunc Barcinónam pergens, cum in Christi fidélibus ab hóstium servitúte rediméndis omnem pecúniam consumpsísset, se ipsum pro iis liberándis venum ire, aut in illórum víncula súffici, cúpere dictitábat. Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "AI translation"
 },
@@ -32210,6 +32939,15 @@
 "kind": "AI",
 "la": "<r>℟.</r> Plenum grátiæ.",
 "n": 1,
+"src": "AI translation"
+},
+"t|plenum gratiae et veritas": {
+"batch": "d538a.py",
+"en": "Full of grace and truth.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "<r>℟.</r> Plenum grátiæ et veritás.",
+"n": 4,
 "src": "AI translation"
 },
 "t|plenum gratiae et veritatis": {
@@ -33187,6 +33925,15 @@
 "n": 1,
 "src": "1959 St Dominic Missal, as on the site's orations (Quad5s, collect; page not recorded); conclusion as in the Breviary"
 },
+"t|profitemur enim christianae religionis non esse cultores ac unius veri dei permanentis in saecula famulos et testes": {
+"batch": "j538a.py",
+"en": "For we profess that we are not worshippers of the Christian religion only, but servants and witnesses of the one true God, who abideth for ever.",
+"first": "2027-01-22",
+"kind": "AI",
+"la": "<r>Ant.</r> Profitémur enim christiánæ religiónis non esse cultóres: ac uníus veri Dei, permanéntis in sæcula, fámulos et testes.",
+"n": 2,
+"src": "AI translation"
+},
 "t|profugum iustum deduxit sapientia per vias rectas et ostendit illi regnum dei et dedit illi scientiam sanctorum honestavit illum in laboribus et complevit labores illius": {
 "batch": "lent12.py",
 "en": "Wisdom conducted the just when he fled through the right ways, and shewed him the kingdom of God, and gave him the knowledge of the holy things: made him honourable in his labours, and accomplished his labours.",
@@ -33539,6 +34286,15 @@
 "n": 2,
 "src": "AI translation"
 },
+"t|pusillum gregem electorum vel ob comparationem maioris numeri reproborum vel potius ob humilitatis devotionem nominat quia videlicet ecclesiam suam quantalibet numerositate iam dilatatam tamen usque ad finem mundi humilitate vult crescere et ad promissum regnum humilitate pervenire tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "He calls the flock of the elect little, either by comparison with the greater number of the reprobate, or rather because of their devotion to humility. For indeed he wills that his Church, however widely it be now spread in numbers, should yet grow by humility until the end of the world, and by humility come to the promised kingdom. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-28",
+"kind": "AI",
+"la": "Pusíllum gregem electórum, vel ob comparatiónem majóris númeri reprobórum, vel pótius ob humilitátis devotiónem nóminat. Quia vidélicet Ecclésiam suam, quantálibet numerositáte jam dilatátam, tamen usque ad finem mundi humilitáte vult créscere, et ad promíssum regnum humilitáte perveníre. Tu autem Dómine miserére nostri.",
+"n": 4,
+"src": "AI translation"
+},
 "t|qua cunctis caelum verbo claudis aperis": {
 "batch": "jan7.py",
 "en": "Whereby with a word thou shuttest heaven to all, and openest it.",
@@ -33644,6 +34400,15 @@
 "first": "2027-01-14",
 "kind": "AI",
 "la": "Quadriénnio post, coácto concílio ad Seléuciam Isauriæ urbem, Hilárius adésse compúlsus est: ac deínde Constantinópoli proféctus, ubi extrémum fídei perículum animadvértit, tribus libéllis públice datis, audiéntiam imperatóris popóscit, ut de fide cum adversáriis coram disputáret. Verum cum Ursácius et Valens Ariáni Epíscopi, quos Hilárius scriptis confutárat, præséntis eruditiónem perméscerent: Constántio persuasérunt ut spécie honóris eum in suum episcopátum restitúeret. Tunc Hilárium e prœlio hæreticórum reverténtem, ut inquit sanctus Hierónymus, Galliárum Ecclésia compléxa est: quem ad episcopátum secútus est Martínus, qui póstea Turonénsi præfuit Ecclésiæ: tantúmque illo doctóre profécit, quantum ejus póstea sánctitas declarávit. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
+"t|quadriennio post coacto concilio ad seleuciam isauriae urbem hilarius adesse compulsus est ac deinde constantinopoli profectus ubi extremum fidei periculum animadvertit tribus libellis publice datis audientiam imperatoris poposcit ut de fide cum adversariis coram disputaret verum cum ursacius et valens ariani episcopi quos hilarius scriptis confutarat praesentis eruditionem pertimescerent constantio persuaserunt ut specie honoris eum in suum episcopatum restitueret tunc hilarium e proelio haereticorum revertentem ut inquit sanctus hieronymus galliarum ecclesia complexa est quem ad episcopatum secutus est martinus qui postea turonensi praefuit ecclesiae tantumque illo doctore profecit quantum eius postea sanctitas declaravit tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "Four years later, when a council had been gathered at Seleucia, a city of Isauria, Hilary was compelled to be present: and afterwards, going to Constantinople, where he saw the utmost danger to the faith, he publicly presented three petitions and asked an audience of the emperor, that he might dispute about the faith with his adversaries in his presence. But since Ursacius and Valens, Arian Bishops whom Hilary had refuted in his writings, feared his learning if he were present, they persuaded Constantius to restore him to his bishopric under the appearance of honour. Then, as Saint Jerome says, the Church of Gaul embraced Hilary returning from the battle with the heretics: and Martin, who afterwards presided over the Church of Tours, followed him to his see; and he profited so much from that teacher as his holiness afterwards showed. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-14",
+"kind": "AI",
+"la": "Quadriénnio post, coácto concílio ad Seléuciam Isauriæ urbem, Hilárius adésse compúlsus est: ac deínde Constantinópoli proféctus, ubi extrémum fídei perículum animadvértit, tribus libéllis públice datis, audiéntiam imperatóris popóscit, ut de fide cum adversáriis coram disputáret. Verum cum Ursácius et Valens Ariáni Epíscopi, quos Hilárius scriptis confutárat, præséntis eruditiónem pertiméscerent: Constántio persuasérunt ut spécie honóris eum in suum episcopátum restitúeret. Tunc Hilárium e prœlio hæreticórum reverténtem, ut inquit sanctus Hierónymus, Galliárum Ecclésia compléxa est: quem ad episcopátum secútus est Martínus, qui póstea Turonénsi præfuit Ecclésiæ: tantúmque illo doctóre profécit, quantum ejus póstea sánctitas declarávit. Tu autem Dómine miserére nostri.",
 "n": 1,
 "src": "AI translation"
 },
@@ -33959,6 +34724,15 @@
 "first": "2027-03-15",
 "kind": "AI",
 "la": "Quando claudus ille, qui sedébat ad portam, ad vocem Petri surréxit, et suis pédibus ambulávit, ita ut hómines miraréntur, sic eos allocútus est Petrus: Quia non in sua potestáte ista fecit, sed in virtúte illíus, quem ipsi occidérunt. Multi compúncti dixérunt: Quid faciémus? Vidérunt enim se ingénti crímine impietátis adstríctos, quando illum occidérunt, quem venerári et adoráre debuérunt: et hoc putábant esse inexpiábile. Magnum enim fácinus erat, cujus considerátio illos fáceret desperáre: sed non debébant desperáre, pro quibus in cruce pendens Dóminus dignátus est oráre. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
+"t|quando cor nostrum visitas": {
+"batch": "j538a.py",
+"en": "When thou dost visit our heart,",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Quando cor nostrum vísitas,",
 "n": 1,
 "src": "AI translation"
 },
@@ -34484,6 +35258,15 @@
 "n": 3,
 "src": "AI translation"
 },
+"t|qui caelestis regni meritum et gloriam contulit sancto suo silvestro": {
+"batch": "d538a.py",
+"en": "Who hath bestowed on his Saint Silvester the merit and glory of the heavenly kingdom.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "<r>Ant.</r> Qui cæléstis regni méritum et glóriam cóntulit sancto suo Silvéstro.",
+"n": 6,
+"src": "AI translation"
+},
 "t|qui caelum terramque regit in saecula solus": {
 "batch": "jan1.py",
 "en": "Who alone ruleth heaven and earth for ever.",
@@ -34538,12 +35321,30 @@
 "n": 2,
 "src": "Psalm 70:10-12, Douay-Rheims, adapted to the Breviary's words"
 },
+"t|qui de terra est de terra loquitur qui de caelo venit super omnes est et quod vidit et audivit hoc testatur et testimonium eius nemo accipit qui autem acceperit eius testimonium signavit quia deus verax est": {
+"batch": "d538a.py",
+"en": "He that is of the earth, of the earth he speaketh: he that cometh from heaven is above all: and what he hath seen and heard, that he testifieth: and no man receiveth his testimony: but he that hath received his testimony hath set to his seal that God is true.",
+"first": "2026-12-31",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>Ant.</r> Qui de terra est de terra lóquitur, qui de cælo venit super omnes est: et quod vidit et audívit hoc testátur, et testimónium ejus nemo áccipit: qui autem accéperit ejus testimónium signávit quia Deus verax est.",
+"n": 4,
+"src": "John 3:31-33, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|qui deus simplex pariterque trinus": {
 "batch": "jan12.py",
 "en": "who is God one, and likewise three;",
 "first": "2027-01-23",
 "kind": "AI",
 "la": "Qui Deus simplex, paritérque trinus,",
+"n": 1,
+"src": "AI translation"
+},
+"t|qui diligunt": {
+"batch": "j538a.py",
+"en": "That love.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "<r>℟.</r> Qui díligunt.",
 "n": 1,
 "src": "AI translation"
 },
@@ -34555,6 +35356,24 @@
 "la": "<r>℟.</r> Qui effúsus est.",
 "n": 1,
 "src": "AI translation"
+},
+"t|qui enim secundum carnem sunt quae carnis sunt sapiunt qui vero secundum spiritum sunt quae sunt spiritus sentiunt nam prudentia carnis mors est prudentia autem spiritus vita et pax quoniam sapientia carnis inimica est deo legi enim dei non est subiecta nec enim potest qui autem in carne sunt deo placere non possunt tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "For they that are according to the flesh, mind the things that are of the flesh; but they that are according to the spirit, mind the things that are of the spirit. For the wisdom of the flesh is death; but the wisdom of the spirit is life and peace. Because the wisdom of the flesh is an enemy to God; for it is not subject to the law of God, neither can it be. And they who are in the flesh, cannot please God. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-31",
+"kind": "AI (from Douay-Rheims)",
+"la": "Qui enim secúndum carnem sunt: quæ carnis sunt, sápiunt. Qui vero secúndum spíritum sunt: quæ sunt spíritus, séntiunt. Nam prudéntia carnis, mors est: prudéntia autem spíritus, vita et pax. Quóniam sapiéntia carnis inimíca est Deo: legi enim Dei non est subjécta: nec enim potest. Qui autem in carne sunt, Deo placére non possunt. Tu autem Dómine miserére nostri.",
+"n": 2,
+"src": "Romans 8:5-8, Douay-Rheims, adapted to the Breviary's words"
+},
+"t|qui eripuit nos de potestate tenebrarum et transtulit in regnum filii dilectionis suae in quo habemus redemptionem per sanguinem eius remissionem peccatorum qui est imago dei invisibilis primogenitus omnis creaturae quoniam in ipso condita sunt universa in caelis et in terra visibilia et invisibilia sive throni sive dominationes sive principatus sive potestates omnia per ipsum et in ipso creata sunt et ipse est ante omnes et omnia in ipso constant et ipse est caput corporis ecclesiae qui est principium primogenitus ex mortuis tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "Who hath delivered us from the power of darkness, and hath translated us into the kingdom of the Son of his love, in whom we have redemption through his blood, the remission of sins; who is the image of the invisible God, the firstborn of every creature: for in him were all things created in heaven and on earth, visible and invisible, whether thrones, or dominations, or principalities, or powers: all things were created by him and in him. And he is before all, and by him all things consist. And he is the head of the body, the church, who is the beginning, the firstborn from the dead. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-24",
+"kind": "AI (from Douay-Rheims)",
+"la": "Qui erípuit nos de potestáte tenebrárum, et tránstulit in regnum Fílii dilectiónis suæ, in quo habémus redemptiónem per sánguinem ejus, remissiónem peccatórum: qui est imágo Dei invisíbilis, primogénitus omnis creatúræ: quóniam in ipso cóndita sunt univérsa in cælis, et in terra, visibília, et invisibília, sive Throni, sive Dominatiónes, sive Principátus, sive Potestátes: ómnia per ipsum, et in ipso creáta sunt: et ipse est ante omnes, et ómnia in ipso constant. Et ipse est caput córporis Ecclésiæ, qui est princípium, primogénitus ex mórtuis. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "Colossians 1:13-18, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|qui et meruit": {
 "batch": "jan13.py",
@@ -34979,6 +35798,15 @@
 "first": "2027-01-25",
 "kind": "AI",
 "la": "<r>℟.</r> Qui te elégit.",
+"n": 1,
+"src": "AI translation"
+},
+"t|qui te gustant esuriunt qui bibunt adhuc sitiunt desiderare nesciunt nisi iesum quem diligunt": {
+"batch": "j538b.py",
+"en": "They who taste thee hunger still, they who drink thirst yet more: they know not how to desire aught but Jesus, whom they love.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Qui te gustant esúriunt, Qui bibunt adhuc sítiunt: Desideráre nésciunt Nisi Jesum, quem díligunt.",
 "n": 1,
 "src": "AI translation"
 },
@@ -35802,6 +36630,15 @@
 "n": 13,
 "src": "AI translation"
 },
+"t|quoniam bonum est": {
+"batch": "j538b.py",
+"en": "For it is good.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>℟.</r> Quóniam bonum est.",
+"n": 1,
+"src": "AI translation"
+},
 "t|quoniam deus magnus dominus et rex magnus super omnes deos": {
 "batch": "jan2.py",
 "en": "For the Lord is a great God, * and a great King above all gods.",
@@ -35889,6 +36726,15 @@
 "first": "2027-01-05",
 "kind": "AI",
 "la": "Quóniam Nazaræus vocábitur. Si fixum de Scriptúris posuísset exémplum, nunquam díceret, Quod dictum est per Prophétas, sed simplíciter: Quod dictum est per Prophétam. Nunc autem pluráliter Prophétas vocans osténdit se, non verba de Scriptúris sumpsísse, sed sensum. Nazaræus Sanctus interpretátur. Sanctum autem Dóminum futúrum omnis Scriptúra commémorat. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
+"t|quoniam non dereliquisti quaerentes te domine": {
+"batch": "j538b.py",
+"en": "For thou hast not forsaken them that seek thee, O Lord.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "<r>℟.</r> Quóniam non dereliquísti quæréntes te Dómine.",
 "n": 1,
 "src": "AI translation"
 },
@@ -36885,6 +37731,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|sabbati ac dominicae diei nomine retento reliquos hebdomadae dies ferias appellari ut iam antea coeperant voluit quo significaretur clericos ab omni aliarum rerum cura feriatos uni deo quotidie vacare debere qui ex illis egerent cum copiosis coniunxit et ut sacris virginibus ad victum necessaria suppeterent providit insigni quoque in ceteros pauperes benignitate ac vitae sanctitate conspicuus vixit in pontificatu annos viginti unum menses decem diem unum tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "Keeping the names of the Sabbath and of the Lord's day, he willed that the other days of the week should be called Ferias, as they had already begun to be called: by which it should be signified that clerics, freed from all care of other things, ought daily to give themselves to God alone. He joined those of them who were in want with those who had plenty: and he provided that the necessaries of life should not be wanting to the consecrated virgins: he was conspicuous also for his remarkable kindness to the other poor and for the holiness of his life. He lived in the pontificate twenty-one years, ten months and one day. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "Sábbati ac Domínicæ diéi nómine reténto, réliquos hebdómadæ dies Férias appellári, ut jam ántea cœperant, vóluit: quo significarétur cléricos, ab omni aliárum rerum cura feriátos, uni Deo quotídie vacáre debére. Qui ex illis egérent cum copiósis conjúnxit: et ut sacris virgínibus ad victum necessária suppéterent provídit: insígni quoque in céteros páuperes benignitáte ac vitæ sanctitáte conspícuus. Vixit in pontificátu annos vigínti unum, menses decem, diem unum. Tu autem Dómine miserére nostri.",
+"n": 2,
+"src": "AI translation"
+},
 "t|sacra iam splendent decorata lychnis templa iam sertis redimitur ara et pio fumant redolentque acerrae thuris honore": {
 "batch": "jan3.py",
 "en": "Now the holy temples shine, adorned with lamps, now the altar is wreathed with garlands, and the censers smoke and are fragrant with the honour of incense.",
@@ -37507,6 +38362,15 @@
 "n": 2,
 "src": "AI translation"
 },
+"t|sancte silvester christi confessor audi rogantes servulos et impetratam caelitus tu defer indulgentiam": {
+"batch": "d538a.py",
+"en": "O holy Silvester, Confessor of Christ, hear thy little servants who entreat thee: * And bring down to us the pardon thou hast obtained from heaven.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "<r>℟.</r> Sancte Silvéster Christi Conféssor audi rogántes sérvulos: * Et impetrátam cælitus Tu defer indulgéntiam.",
+"n": 2,
+"src": "AI translation"
+},
 "t|sancti antonini domine confessoris tui atque pontificis meritis adiuvemur ut sicut te in illo mirabilem praedicamus ita in nos misericordem fuisse gloriemur per": {
 "batch": "rest1.py",
 "en": "May we be helped, O Lord, by the merits of Your confessor and bishop, Saint Antoninus, that even as we make known Your wonders in him, so we may also praise Your mercies to us: through our Lord.",
@@ -37667,6 +38531,15 @@
 "kind": "AI",
 "la": "<r>℟.</r> Sanctus Vincéntius Christi Martyr, providénte supérna cleméntia, quæ sibi eum prævidébat vas electiónis futúrum, * Gémina sciéntia efficacíssime cláruit.",
 "n": 1,
+"src": "AI translation"
+},
+"t|sanguine fuso meruit sacrata scandere caelum": {
+"batch": "j538a.py",
+"en": "By the shedding of her blood she merited to ascend to the sacred heaven.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Sánguine fuso méruit sacráta Scándere cælum.",
+"n": 28,
 "src": "AI translation"
 },
 "t|sapientia atque doctrina haec virgo referta codices nonnullos condidit ediditque ut veram vivendi rationem omnibus ostenderet alleluia": {
@@ -37876,6 +38749,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|sebastianus ex patre narbonensi matre mediolanensi natus cum sub diocletiano dux primae cohortis esset christianos quorum fidem clam colebat opera et facultatibus adiuvabat et ad subeunda tormenta confirmabat inter quos fuere marcus et marcellianus fratres romae vincti apud nicostratum cuius uxor zoe vocem quam amiserat sebastiani oratione recuperavit his diocletiano delatis sebastianum accersit et vehementius obiurgatum omnibus artificiis a christi fide conatur avertere sed cum nihil proficeret sagittis configi iubet tu autem domine miserere nostri": {
+"batch": "j538b.py",
+"en": "Sebastian, born of a father of Narbonne and a mother of Milan, being under Diocletian captain of the first cohort, helped with his labours and his means the Christians, whose faith he secretly practised, and strengthened them to undergo their torments. Among these were the brothers Mark and Marcellian, held in chains at Rome in the house of Nicostratus: whose wife Zoe recovered by the prayer of Sebastian the voice which she had lost. When this was reported to Diocletian, he summoned Sebastian, and after rebuking him severely, tried by every art to turn him from the faith of Christ: but when he made no progress, he ordered him to be pierced with arrows. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-20",
+"kind": "AI",
+"la": "Sebastiánus ex patre Narbonénsi, matre Mediolanénsi natus, cum sub Diocletiáno dux primæ cohórtis esset, Christiános, quorum fidem clam colébat, ópera et facultátibus adjuvábat, et ad subeúnda torménta confirmábat. Inter quos fuére Marcus et Marcelliánus fratres, Romæ vincti apud Nicóstratum: cujus uxor Zoë vocem, quam amíserat, Sebastiáni oratióne recuperávit. His Diocletiáno delátis, Sebastiánum accérsit, et veheméntius objurgátum, ómnibus artifíciis a Christi fide conátur avértere: sed cum nihil profíceret, sagíttis confígi jubet. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
 "t|secundo ut cum fulserit mundumque horror cinxerit non pro reatu puniat sed pius nos tunc protegat": {
 "batch": "dec1.py",
 "en": "That when he shines forth the second time, and dread girds the world about, he may not punish us for our guilt, but in his kindness then protect us.",
@@ -37902,6 +38784,15 @@
 "la": "<r>℟.</r> Secúndum magnam.",
 "n": 1,
 "refiled_from": "t|secundum magnam postquam praecedens historia domine ne in ira semel in aliqua dominica recitata fuerit in reliquis dominicis post octavam epiphaniae loco noni responsorii abscondi dicatur sequens responsorium de trinitate quando de dominica agitur",
+"src": "AI translation"
+},
+"t|secundum magnam postquam praecedens historia domine ne in ira semel in aliqua dominica recitata fuerit in reliquis dominicis post octavam epiphaniae loco noni responsorii abscondi dicatur sequens responsorium de trinitate quando de dominica agitur": {
+"batch": "jan7.py",
+"en": "According to thy great. After the preceding History, O Lord, not in thy wrath, hath been said once on any Sunday: on the other Sundays after the Octave of the Epiphany, in place of the ninth Responsory, I have hidden, the following Responsory of the Trinity is said, when the Office is of the Sunday:",
+"first": "2027-01-17",
+"kind": "AI",
+"la": "<r>℟.</r> Secúndum magnam. Postquam præcedens Historia Dómine ne in ira semel in aliqua Dominica recitata fuerit: in reliquis Dominicis post Octavam Epiphaniæ, loco noni Responsorii Abscóndi, dicatur sequens Responsorium de Trinitate, quando de Dominica agitur:",
+"n": 1,
 "src": "AI translation"
 },
 "t|sed ad caelestia": {
@@ -38814,6 +39705,15 @@
 "n": 3,
 "src": "AI translation"
 },
+"t|silvester romanus patre rufino trigesimo aetatis anno presbyter sanctae romanae ecclesiae creatus cum in melchiadis postea locum successisset a constantino imperatore sanctorum apostolorum petri et pauli praeceptis obtemperante dum in soracte monte latitaret accersitus eum lepra perfusum et ex infantium sanguine balneum sibi parare cogitantem baptismo sanavit atque ad propagandam christi religionem exstructis publice templis sacris imaginibus donisque ac muneribus magnificentissimis ab eo exornatis inflammavit tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "Silvester, a Roman, whose father was Rufinus, was made a Priest of the holy Roman Church in the thirtieth year of his age, and afterwards succeeded Melchiades. While he lay hidden on Mount Soracte, he was summoned by the emperor Constantine, who obeyed the commands of the holy Apostles Peter and Paul; and when the emperor was covered with leprosy and was thinking to prepare for himself a bath of the blood of infants, he healed him by Baptism: and he fired him to spread the religion of Christ by building churches publicly and adorning them with sacred images and most magnificent gifts and offerings. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "Silvéster Románus, patre Rufíno, trigésimo ætátis anno Présbyter sanctæ Románæ Ecclésiæ creátus, cum in Melchíadis póstea locum successisset, a Constantíno imperatóre sanctórum Apostolórum Petri et Pauli præcéptis obtemperánte, dum in Sorácte monte latitáret, accersítus, eum, lepra perfúsum et ex infántium sánguine bálneum sibi paráre cogitántem, Baptísmo sanávit: atque ad propagándam Christi religiónem, exstrúctis públice templis, sacris imagínibus, donísque ac munéribus magnificentíssimis ab eo exornátis, inflammávit. Tu autem Dómine miserére nostri.",
+"n": 2,
+"src": "AI translation"
+},
 "t|similiter autem et spiritus adiuvat infirmitatem nostram nam quid oremus sicut oportet nescimus sed ipse spiritus postulat pro nobis gemitibus inenarrabilibus qui autem scrutatur corda scit quid desideret spiritus quia secundum deum postulat pro sanctis scimus autem quoniam diligentibus deum omnia cooperantur in bonum iis qui secundum propositum vocati sunt sancti tu autem domine miserere nostri": {
 "batch": "jan11.py",
 "en": "Likewise the Spirit also helpeth our infirmity. For we know not what we should pray for as we ought; but the Spirit himself asketh for us with unspeakable groanings. And he that searcheth the hearts, knoweth what the Spirit desireth; because he asketh for the saints according to God. And we know that to them that love God, all things work together unto good, to such as, according to his purpose, are called to be saints. But thou, O Lord, have mercy upon us.",
@@ -38923,6 +39823,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|sis iesu nostrum gaudium qui es futurus praemium sit nostra in te gloria per cuncta semper saecula": {
+"batch": "j538a.py",
+"en": "Jesu, be thou our joy, who art to be our reward: may our glory be in thee through all the ages for ever.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Sis Jesu nostrum gáudium, Qui es futúrus præmium: Sit nostra in te glória Per cuncta semper sæcula.",
+"n": 2,
+"src": "AI translation"
+},
 "t|sit christe rex piissime tibi patrique gloria cum spiritu paraclito in sempiterna saecula": {
 "batch": "d1.py",
 "en": "Glory be to thee, O Christ, most loving King, and to the Father, with the Spirit, the Comforter, for everlasting ages.",
@@ -38995,6 +39904,15 @@
 "la": "Sit laus honórque Dómino, Qui jura mortis súbruit, Dignísque vitæ mérito Regni corónam tríbuit.",
 "n": 2,
 "src": "AI translation"
+},
+"t|sit nomen domini benedictum alleluia alleluia sit nomen": {
+"batch": "j538b.py",
+"en": "Blessed be the name of the Lord, * Alleluia, alleluia. Blessed be.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Sit nomen Dómini benedíctum, * Allelúia, allelúia. Sit nomen.",
+"n": 1,
+"src": "Psalm 112:2, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|sit patri nato pariter coaevo": {
 "batch": "pas1.py",
@@ -39284,6 +40202,15 @@
 "la": "<r>℣.</r> Spera in Dómino, et fac bonitátem: et inhábita terram, et pascéris in divítiis ejus.",
 "n": 5,
 "src": "AI translation"
+},
+"t|sperent in te qui noverunt nomen tuum quoniam non dereliquisti quaerentes te domine": {
+"batch": "j538b.py",
+"en": "Let them trust in thee who know thy name: * For thou hast not forsaken them that seek thee, O Lord.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Sperent in te qui novérunt nomen tuum: * Quóniam non dereliquísti quæréntes te Dómine.",
+"n": 1,
+"src": "Psalm 9:11, Douay-Rheims, adapted to the Breviary's words"
 },
 "t|spes mea domine a iuventute mea": {
 "batch": "jan13.py",
@@ -39629,6 +40556,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|stephana in oppido urceano agri brixiensis piis honestisque parentibus orta deum ab ipsa infantia cognoscere ac diligere coepit eique adhuc septennis ut perhibent virginitatem et obedientiam perpetuo vovit mox quo arctius caelesti sponso coniungeretur emisso nunquam peccandi letaliter proposito eius crucem impense flagitavit votique compotem fore caelestibus signis admonita est oblatas sibi terrenas nuptias constantissime recusavit praecisis etiam crinibus vanitatis incitamentis quindecim annos nata tertii ordinis sancti dominici institutum amplexa est in quo ieiuniis vigiliis ciliciis et flagellationibus carnem prorsus subegit omnique virtutum genere animum exculta ad religiosae perfectionis apicem brevi pervenit ab humani generis hoste obscenarum rerum specie aliquando appetita corpore inter spinas revolluto tentatoris artes elusit tu autem domine miserere nostri": {
+"batch": "j538a.py",
+"en": "Stephana, born of pious and honourable parents in the town of Orzinuovi in the territory of Brescia, began from her very infancy to know and love God: and when she was yet seven years old, as they relate, she vowed to him perpetual virginity and obedience. Soon after, that she might be more closely joined to her heavenly Spouse, having made the resolve never to sin mortally, she earnestly begged for his Cross, and was admonished by heavenly signs that she would obtain her wish. She most steadfastly refused the earthly marriage offered to her, cutting off even her hair, the enticement of vanity. At fifteen years of age she embraced the institute of the Third Order of Saint Dominic, in which she wholly subdued her flesh by fastings, vigils and scourgings: and adorning her soul with every kind of virtue, she quickly reached the summit of religious perfection. Once when she was assailed by the enemy of mankind with images of unclean things, she rolled her body among thorns and so foiled the tempter's arts. But thou, O Lord, have mercy upon us.",
+"first": "2027-01-02",
+"kind": "AI",
+"la": "Stéphana, in óppido Urceáno agri Brixiénsis piis honestísque paréntibus orta, Deum ab ipsa infántia cognóscere ac dilígere cœpit: eíque adhuc septénnis, ut pérhibent, virginitátem et obediéntiam perpétuo vovit. Mox, quo árctius cælésti Sponso conjungerétur, emísso nunquam peccándi letáliter propósito, ejus Crucem impénse flagitávit votíque cómpotem fore, cæléstibus signis admónita est. Oblátas sibi terrénas núptias constantíssime recusávit, præcísis étiam crínibus vanitátis incitaméntis. Quíndecim annos nata, Tértii Ordinis sancti Domínici institútum ampléxa est, in quo jejúniis, vigíliis, cilíciis, et flagellatiónibus carnem prorsus subégit: omníque virtútum génere ánimum excúlta, ad religiósæ perfectiónis ápicem brevi pervénit. Ab humáni géneris hoste obscenárum rerum spécie aliquándo appetíta, córpore inter spinas revollúto, tentatóris artes elúsit. Tu autem Dómine miserére nostri.",
+"n": 1,
+"src": "AI translation"
+},
 "t|stephanus autem plenus gratia et fortitudine faciebat prodigia et signa magna in populo surrexerunt autem quidam de synagoga quae appellatur libertinorum et cyrenensium et alexandrinorum et eorum qui erant a cilicia et asia disputantes cum stephano et non poterant resistere sapientiae et spiritui qui loquebatur tunc submiserunt viros qui dicerent se audivisse eum dicentem verba blasphemiae in moysen et in deum tu autem domine miserere nostri": {
 "batch": "dec7.py",
 "en": "And Stephen, full of grace and fortitude, did great wonders and signs among the people. Now there arose some of that which is called the synagogue of the Libertines, and of the Cyrenians, and of the Alexandrians, and of them that were of Cilicia and Asia, disputing with Stephen. And they were not able to resist the wisdom and the spirit that spoke. Then they suborned men to say, they had heard him speak words of blasphemy against Moses and against God. But thou, O Lord, have mercy upon us.",
@@ -39798,6 +40734,15 @@
 "kind": "AI",
 "la": "Sub his magístris a mundi illécebris ad rerum divinárum meditatiónem cælestísque sapiéntiæ stúdium plane translátus est. Divína ínterim visióne admónitus, Hibernórum conversiónem, quorum cæcitátem et misériam júgibus lácrimis deplorábat, ardentíssimo zelo cœpit deperíre : Romámque proféctus, Cælestíno Primo Summo Pontífici pro eórum salúte per Evangélii prædicatiónem procuránda supplex factus, ipse ad apostólicum hoc munus a Cælestíno delegátur, primus Hibérniæ Epíscopus consecrátus. Tu autem Dómine miserére nostri.",
 "n": 1,
+"src": "AI translation"
+},
+"t|sub hoc pontifice legatis illius praesidentibus nicaenum concilium cui constantinus interfuit adversus impietatem arii habitum est ab eoque petentibus universis patribus confirmatum et aliud romae in quo considentibus ducentis octoginta quatuor episcopis denuo arius condemnatus est a solo episcopo chrisma confici baptizati verticem ungi in lineo tantum velo sacrificium altaris fieri singulos ordines ante altiorem gradum exerceri statuit laicum clerico crimen inferre clericumve coram laico causam dicere vetuit et alia multa fecit ecclesiae utilia decreta tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "Under this Pontiff, his legates presiding, the council of Nicaea, at which Constantine was present, was held against the impiety of Arius, and at the request of all the Fathers it was confirmed by him: and another was held at Rome, where in the presence of two hundred and eighty-four Bishops Arius was condemned again. He decreed that the chrism should be made by the Bishop alone, that the crown of the head of the baptized should be anointed, that the sacrifice of the altar should be offered only on a linen cloth, and that each Order should be exercised before a higher degree: he forbade a layman to bring a charge against a cleric, or a cleric to plead his cause before a layman; and he made many other decrees useful to the Church. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-31",
+"kind": "AI",
+"la": "Sub hoc Pontífice, legátis illíus præsidéntibus, Nicænum concílium, cui Constantínus intérfuit, advérsus impietátem Aríi hábitum est, ab eóque, peténtibus univérsis Pátribus, confirmátum: et áliud Romæ, in quo considéntibus ducéntis octogínta quatuor Epíscopis, dénuo Aríus condemnátus est. A solo Epíscopo chrisma cónfici, baptizáti vérticem ungi, in líneo tantum velo sacrifícium altáris fíeri, síngulos Ordines ante altiórem gradum exercéri státuit: láicum clérico crimen inférre, clericúmve coram láico causam dícere vétuit, et ália multa fecit Ecclésiæ utília decréta. Tu autem Dómine miserére nostri.",
+"n": 2,
 "src": "AI translation"
 },
 "t|sub manu continuo ananiae ceciderunt squamae ab oculis eius et surgens baptizatus est et accipiens cibum confortatus est": {
@@ -40386,6 +41331,15 @@
 "n": 3,
 "src": "AI translation"
 },
+"t|te nostra iesu vox sonet nostri te mores exprimant te corda nostra diligant et nunc et in perpetuum": {
+"batch": "j538a.py",
+"en": "Jesu, may our voice sound forth thee, may our ways show thee forth, may our hearts love thee, both now and for ever.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Te nostra Jesu vox sonet, Nostri te mores éxprimant, Te corda nostra díligant, Et nunc, et in perpétuum.",
+"n": 1,
+"src": "AI translation"
+},
 "t|te nunc redemptor quaesumus": {
 "batch": "dec3.py",
 "en": "Thee now, O Redeemer, we beseech",
@@ -40926,6 +41880,15 @@
 "n": 3,
 "src": "AI translation"
 },
+"t|tribulationem et dolorem inveni et nomen domini invocavi": {
+"batch": "j538b.py",
+"en": "I met with trouble and sorrow: * And I called upon the name of the Lord.",
+"first": "2027-01-03",
+"kind": "AI (from Douay-Rheims)",
+"la": "<r>℟.</r> Tribulatiónem et dolórem invéni: * Et nomen Dómini invocávi.",
+"n": 1,
+"src": "Psalm 114:3-4, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|trinitati lux perennis unitati sit decus perpetim": {
 "batch": "jja1.py",
 "en": "To the Trinity be light everlasting, to the Unity be glory for ever.",
@@ -41423,6 +42386,15 @@
 "n": 1,
 "src": "Douay-Rheims, 1 Kings 16:20-22; closing line as in the Breviary"
 },
+"t|tunc adimpletum est quod dictum est per ieremiam prophetam dicentem vox in rama audita est ploratus et ululatus multus rachel plorans filios suos de rachel natus est beniamin in cuius tribu non est bethlehem quaeritur ergo quomodo rachel filios iudae id est bethlehem quasi suos ploret respondebimus breviter quia sepulta sit iuxta bethlehem in ephrata et ex materno corpusculi hospitio matris nomen acceperit sive quoniam iuda et beniamin duae tribus iunctae erant et herodes praeceperat non solum in bethlehem interfici pueros sed et in omnibus finibus eius tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "Then was fulfilled that which was spoken by Jeremias the prophet, saying: A voice in Rama was heard, lamentation and great mourning: Rachel bewailing her children. Of Rachel was born Benjamin, in whose tribe Bethlehem is not. It is asked then how Rachel bewails the children of Juda, that is, of Bethlehem, as though they were her own. We shall answer briefly that she was buried near Bethlehem in Ephrata, and took the name of mother from the lodging of her little body there. Or else because Juda and Benjamin were two tribes joined together: and Herod had commanded that the children should be slain not only in Bethlehem, but in all its borders. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-28",
+"kind": "AI",
+"la": "Tunc adimplétum est quod dictum est per Jeremíam prophétam dicéntem: Vox in Rama audíta est, plorátus et ululátus multus: Rachel plorans fílios suos. De Rachel natus est Bénjamin, in cujus tribu non est Béthlehem. Quæritur ergo quómodo Rachel fílios Judæ, id est Béthlehem, quasi suos ploret. Respondébimus bréviter quia sepúlta sit juxta Béthlehem in Ephrata, et ex matérno corpúsculi hospítio matris nomen accéperit. Sive quóniam Juda et Bénjamin duæ tribus junctæ erant: et Heródes præcéperat non solum in Béthlehem intérfici púeros, sed et in ómnibus fínibus ejus. Tu autem Dómine miserére nostri.",
+"n": 2,
+"src": "AI translation"
+},
 "t|tunc audientes haec filii israel qui habitabant in terra iuda timuerunt valde a facie eius tremor et horror invasit sensus eorum ne hoc faceret ierusalem et templo domini quod fecerat ceteris civitatibus et templis earum et miserunt in omnem samariam per circuitum usque iericho et praeoccupaverunt omnes vertices montium et muris circumdederunt vicos suos et congregaverunt frumenta in praeparationem pugnae tu autem domine miserere nostri": {
 "batch": "so2.py",
 "en": "Then the children of Israel, who dwelt in the land of Juda, hearing these things, were exceedingly afraid of him. Dread and horror seized upon their minds, lest he should do the same to Jerusalem and to the temple of the Lord, that he had done to other cities and their temples. And they sent into all Samaria round about, as far as Jericho, and seized upon all the tops of the mountains: And they compassed their towns with walls, and gathered together corn for provision for war. But thou, O Lord, have mercy upon us.",
@@ -41438,6 +42410,15 @@
 "first": "2027-04-05",
 "kind": "AI",
 "la": "<r>℣.</r> Tunc exsúltant virórum míllia, dum intuéntur Viri magnália.",
+"n": 1,
+"src": "AI translation"
+},
+"t|tunc lucet ei veritas mundi vilescit vanitas et intus fervet caritas": {
+"batch": "j538a.py",
+"en": "Then truth shines upon it, the vanity of the world grows worthless, and charity burns within.",
+"first": "2027-01-03",
+"kind": "AI",
+"la": "Tunc lucet ei véritas, Mundi viléscit vánitas, Et intus fervet cáritas.",
 "n": 1,
 "src": "AI translation"
 },
@@ -41502,6 +42483,15 @@
 "kind": "AI",
 "la": "Ubi Dóminus multis impertívit vária génera sanitátum, nec témpore, nec loco pótuit a stúdio sanándi turba cohibéri. Vesper incúbuit, sequebántur; stagnum occúrrit, urgébant: et ídeo ascéndit in Petri navim. Hæc est illa navis, quæ adhuc secúndum Matthæum flúctuat, secúndum Lucam replétur píscibus: ut et princípia Ecclésiæ fluctuántis, et posterióra exuberántis agnóscas. Pisces enim sunt, qui hanc enávigant vitam. Ibi adhuc discípulis Christus dormit, hic præcipit: dormit enim tépidis, vígilat perféctis. Tu autem Dómine miserére nostri.",
 "n": 1,
+"src": "AI translation"
+},
+"t|ubi est abel": {
+"batch": "j538a.py",
+"en": "Where is Abel.",
+"first": "2027-01-24",
+"kind": "AI",
+"la": "<r>℟.</r> Ubi est Abel.",
+"n": 3,
 "src": "AI translation"
 },
 "t|ubi est abel frater tuus dixit dominus ad cain nescio domine numquid custos fratris mei sum ego et dixit ad eum quid fecisti ecce vox sanguinis fratris tui abel clamat ad me de terra": {
@@ -43465,6 +44455,15 @@
 "n": 1,
 "src": "AI translation"
 },
+"t|vos autem in carne non estis sed in spiritu si tamen spiritus dei habitat in vobis si quis autem spiritum christi non habet hic non est eius si autem christus in vobis est corpus quidem mortuum est propter peccatum spiritus vero vivit propter iustificationem quod si spiritus eius qui suscitavit iesum a mortuis habitat in vobis qui suscitavit iesum christum a morttuis vivificabit et mortalia corpora vestra propter inhabitantem spiritum eius in vobis tu autem domine miserere nostri": {
+"batch": "d538a.py",
+"en": "But you are not in the flesh, but in the spirit, if so be that the Spirit of God dwell in you. Now if any man have not the Spirit of Christ, he is none of his. And if Christ be in you, the body indeed is dead, because of sin; but the spirit liveth, because of justification. And if the Spirit of him that raised up Jesus from the dead, dwell in you; he that raised up Jesus Christ from the dead, shall quicken also your mortal bodies, because of his Spirit that dwelleth in you. But thou, O Lord, have mercy upon us.",
+"first": "2026-12-31",
+"kind": "AI (from Douay-Rheims)",
+"la": "Vos autem in carne non estis, sed in spíritu: si tamen spíritus Dei hábitat in vobis. Si quis autem Spíritum Christi non habet: hic non est ejus. Si autem Christus in vobis est: corpus quidem mórtuum est propter peccátum, spíritus vero vivit propter justificationem. Quod si Spíritus ejus, qui suscitávit Jesum a mórtuis, hábitat in vobis: qui suscitávit Jesum Christum a mórttuis, vivificábit et mortália córpora vestra, propter inhabitántem Spíritum ejus in vobis. Tu autem Dómine miserére nostri.",
+"n": 2,
+"src": "Romans 8:9-11, Douay-Rheims, adapted to the Breviary's words"
+},
 "t|vos autem quem me esse dicitis prudens lector attende quod ex consequentibus textuque sermonis apostoli nequaquam homines sed dii appellantur cum enim dixisset quem dicunt homines esse filium hominis subiecit vos autem quem me esse dicitis illis quia homines sunt humana opinantibus vos qui estis dii quem me esse existimatis petrus ex persona omnium apostolorum profitetur tu es christus filius dei vivi deum vivum appellat ad distinctionem eorum deorum qui putantur dii sed mortui sunt tu autem domine miserere nostri": {
 "batch": "jja2.py",
 "en": "But whom do you say that I am? Careful reader, mark that, from what follows and the course of the discourse, the Apostles are by no means called men, but gods. For when he had said: Whom do men say that the Son of man is? he added: But whom do you say that I am? As if to say: To them, since they are men, thinking human things; you, who are gods, whom do you think me to be? Peter, in the person of all the Apostles, professes: Thou art Christ, the Son of the living God. He calls him the living God, to distinguish him from those gods who are thought to be gods, but are dead. But thou, O Lord, have mercy upon us.",
@@ -43563,15 +44562,6 @@
 "la": "<r>℟.</r> Vulpes fóveas habent, et vólucres cæli nidos, * Fílius autem hóminis non habet ubi caput reclínet.",
 "n": 1,
 "src": "Luke 9:58, Douay-Rheims, adapted to the Breviary's words"
-},
-"t|secundum magnam postquam praecedens historia domine ne in ira semel in aliqua dominica recitata fuerit in reliquis dominicis post octavam epiphaniae loco noni responsorii abscondi dicatur sequens responsorium de trinitate quando de dominica agitur": {
-"batch": "jan7.py",
-"en": "According to thy great. After the preceding History, O Lord, not in thy wrath, hath been said once on any Sunday: on the other Sundays after the Octave of the Epiphany, in place of the ninth Responsory, I have hidden, the following Responsory of the Trinity is said, when the Office is of the Sunday:",
-"first": "2027-01-17",
-"kind": "AI",
-"la": "<r>℟.</r> Secúndum magnam. Postquam præcedens Historia Dómine ne in ira semel in aliqua Dominica recitata fuerit: in reliquis Dominicis post Octavam Epiphaniæ, loco noni Responsorii Abscóndi, dicatur sequens Responsorium de Trinitate, quando de Dominica agitur:",
-"n": 1,
-"src": "AI translation"
 }
 },
 "unsure": {
@@ -43901,6 +44891,12 @@
 "n": 1,
 "why": "\"mór tui\" split in two (mórtui), Josue lesson, 1 Jan"
 },
+"t|est procul dubio inter oleum et nomen sponsi similitudo nec otiose spiritus sanctus alterutrum comparavit ego autem dico in triplici quadam qualitate olei quod lucet pascit et ungit si vos melius non habetis fovet ignem nutrit carnem lenit dolorem lux cibus medicina vide idem nunc et de sponsi nomine lucet praedicatum pascit recogitatum invocatum lenit et ungit et percurramus singula unde puta in toto orbe tanta et tam subita fidei lux nisi de praedicato nomine iesu nonne in huius nominis luce deus nos vocavit in admirabile lumen suum quibus illuminantis et in lumine isto videntibus lumen dicat merito paulus fuistis aliquando tenebrae nunc autem lux in domino tu autem domine miserere nostri": {
+"first": "2027-01-03",
+"la": "Est procul dúbio inter óleum et nomen Sponsi similitúdo, nec otióse Spíritus Sanctus altérutrum comparávit. Ego autem dico in tríplici quadam qualitáte ólei, quod lucet, pascit, et ungit, si vos mélius non habétis. Fovet ignem, nutrit carnem, lenit dolórem: lux, cibus, medicína. Vide idem nunc et de Sponsi nómine: Lucet prædicátum, pascit recogitátum, invocátum lenit et ungit. Et percurrámus síngula. Unde puta in toto orbe tanta et tam súbita fídei lux, nisi de prædicáto nómine Jesu? Nonne in hujus nóminis luce Deus nos vocávit in admirábile lumen suum? Quibus illuminantis, et in lúmine isto vidéntibus lumen, dicat mérito Paulus: Fuístis aliquándo ténebræ, nunc autem lux in Dómino. Tu autem Dómine miserére nostri.",
+"n": 1,
+"why": "'illuminantis' where 'illuminátis' is needed, 3 Jan"
+},
 "t|estote fortes in bello et pugnate cum antiquo serpente et accipietis regnum aeternum alleluia infra septuagesimam non dicitur alleluia sed dicit dominus": {
 "first": "2027-08-23",
 "la": "<r>Ant.</r> Estóte fortes in bello, et pugnáte cum antíquo serpénte: et accipiétis regnum ætérnum, allelúia. (Infra Septuagesimam non dicitur allelúia, sed dicit Dóminus).",
@@ -43911,7 +44907,7 @@
 "first": "2027-01-25",
 "la": "Et ábiit Ananías, et introívit in domum: et impónens ei manus dixit: Saule frater, Dóminus misit me Jesus, qui appáruit tibi in via qua veniébas, ut vídeos, et impleáris Spíritu Sancto.",
 "n": 1,
-"why": "'vídeos' for 'vídeas', 25 Jan"
+"why": "'vídeos' where 'vídeas' is needed, 25 Jan"
 },
 "t|et ait ego sum deus papris tui deus abraham deus isaac et deus iacob abscondit moyses faciem suam non enim audebat aspicere contra deum cui ait dominus vidi afflictionem populi mei in aegypto et clamorem eius audivi propter duritiam eorum qui praesunt operibus et sciens dolorem eius descendi ut liberem eum de manibus aegyptiorum et educam de terra illa in terram bonam et spatiosam in terram quae fluit lacte et melle tu autem domine miserere nostri": {
 "first": "2027-03-07",
@@ -44093,6 +45089,12 @@
 "n": 1,
 "why": "'Laustamen' where 'Laus tamen' is needed, 30 Apr"
 },
+"t|magnum et mirabile sacramentum circumciditur puer et vocatur iesus quid sibi vult ista connexio circumcisio nempe salvandi potius quam salvatoris esse videtur et salvatorem circumcidere potius decet quam circumcidi sed agnosce mediatorem dei et hominum qui ab ipso nativitatis suae exordio divinis humana sociat ima sumis nascitur ex muliere sed cui fecunditatis fructus sic accedat ut non decidat flos virginitatis pannis involvitur sed panni ipsi angelicis laudibus honorantur absconditur in praesepio sed proditur radiante stella de caelo sic et circumcisio veritatem susceptae probat humanitatis et nomen quod est super omne nomen gloriam indicat maiestatis circumciditur tamquam verus abrahae filius iesus vocatur tamquam verus filius dei tu autem domine miserere nostri": {
+"first": "2027-01-03",
+"la": "Magnum et mirábile sacraméntum! Circumcíditur Puer, et vocátur Jesus. Quid sibi vult ista connéxio? Circumcísio nempe salvándi pótius quam salvatóris esse vidétur: et salvatórem circumcídere pótius decet, quam circumcídi. Sed agnósce Mediatórem Dei et hóminum, qui ab ipso nativitátis suæ exórdio divínis humána sóciat, ima sumis. Náscitur ex mulíere: sed cui fecunditátis fructus sic accédat, ut non décidat flos virginitátis. Pannis invólvitur: sed panni ipsi angélicis láudibus honorántur. Abscónditur in præsépio: sed próditur radiánte stella de cælo. Sic et circumcísio veritátem suscéptæ probat humanitátis: et nomen, quod est super omne nomen, glóriam índicat majestátis. Circumcíditur tamquam verus Abrahæ Fílius: Jesus vocátur tamquam verus Fílius Dei. Tu autem Dómine miserére nostri.",
+"n": 1,
+"why": "'ima sumis' where 'ima summis' is needed, 3 Jan"
+},
 "t|manum suam aperuit inopi et palmas suas extendit ad pauperem non timebit domui suae a frigo ribus nivium": {
 "first": "2027-01-30",
 "la": "<r>℟.</r> Manum suam apéruit ínopi, et palmas suas exténdit ad páuperem: * Non timébit dómui suæ a frigó ribus nívium.",
@@ -44127,7 +45129,7 @@
 "first": "2027-01-20",
 "la": "Mitatóres mei estóte, sicut et ego Christi. Laudo autem vos fratres quod per ómnia mei mémores estis: et sicut trádidi vobis, præcépta mea tenétis. Volo autem vos scire quod omnis viri caput Christus est: caput autem mulíeris, vir: caput vero Christi, Deus. Omnis vir orans, aut prophétans veláto cápite, detúrpat caput suum. Omnis autem múlier orans, aut prophétans non veláto cápite, detúrpat caput suum: unum enim est ac si decalvétur. Tu autem Dómine miserére nostri.",
 "n": 1,
-"why": "'Mitatóres' for 'Imitatóres', 20 Jan"
+"why": "'Mitatóres' where 'Imitatóres' is needed, 20 Jan"
 },
 "t|mulierem fortem quis inveniet procul et de ultimis finibus pretium eius confidit in ea cor viri sui et spoliis non indigebit reddet ei bonum et non malum omnibus diebus vitae suae qaesivit lanam et linum et operata est consilio manuum suarum facta est quasi navis institoris de longe portans panem suum et de nocte surrexit deditque praedam domesticis suis et cibaria ancillis suis consideravit agrum et emit eum de fructu manuum suarum plantavit vineam accinxit fortitudine lumbos suos et roboravit brachium suum tu autem domine miserere nostri": {
 "first": "2027-03-09",
@@ -44146,6 +45148,12 @@
 "la": "Ne ígitur putétis, inquit, ad lévia vos ducéndos esse certámina, neque exiguárum rerum vobis ineúndam esseratiónem: Vos estis sal terræ. Quid ígitur? Ipsíne putrefácta medicáti sunt? Nequáquam: neque enim fíeri potest, ut ea, quæ jam corrúpta sunt, salis perfricatióne reparéntur. Non ergo hoc fecérunt, sed ante renováta, sibíque trádita atque ab illa jam putrédine liberáta, aspergébant sale, et in ea novitáte conservábant, quam a Dómino suscéperant. Liberáre quippe a putrédine peccatórum, Christi virtútis est: ut autem ad illa íterum non revertántur, Apostolórum curæ est ac labóris. Tu autem Dómine miserére nostri.",
 "n": 1,
 "why": "'esseratiónem' for 'esse ratiónem', 23 Jan"
+},
+"t|non demum arctemur malis pro qualitate criminis sed cum beatis compotes simus perennes caelibes": {
+"first": "2026-12-20",
+"la": "Non demum arctémur malis Pro qualitáte críminis, Sed cum beátis cómpotes Simus perénnes cælibes.",
+"n": 7,
+"why": "'cælibes' where the hymn has 'cælites', 20 Dec"
 },
 "t|o bserva iuxta apostolum scribentem ad corinthios varia esse dona discipulorum christi alios prophetas qui ventura praedicent alios sapientes qui noverunt quando debeant proferre sermonem alios scribas in lege doctissimos ex quibus lapidatus est stephanus paulus occisus crucifixus petrus flagellati in actibus apostolorum discipuli quaerimus quis sit iste zacharias filius barachiae quia multos legimus zacharias tu autem domine miserere nostri": {
 "first": "2026-12-26",
@@ -44192,8 +45200,8 @@
 "t|poenas cucurrit fortiter et sustulit viriliter prote profundens sanguinem aeterna dona possidet": {
 "first": "2027-01-14",
 "la": "Pœnas cucúrrit fórtiter Et sústulit viríliter: Prote profúndens sánguinem Ætérna dona póssidet",
-"n": 7,
-"why": "'Prote' for 'Pro te', 14 Jan"
+"n": 13,
+"why": "'Prote' where 'pro te' is needed, 14 Jan"
 },
 "t|porro sancti illi viri cum plures sibi socios adiunxissent italiae civitates atque oppida praesertim etruriae excurrere coeperunt praedicantes ubique christum crucifixum civiles discordias compescentes et in numeros fere devios ad virtutis semitam revocantes neque italiam modo sed et galliam germaniam ac poloniam suis evangelicis laboribus excoluerunt denique cum bonum christi odorem longe lateque diffudissent portentorum quoque gloria illustres migrarunt ad dominum sed quos unus verae fraternitatis ac religionis amor in vita sociaverat unum pariter demortuos contexit sepulcrum unaque populi veneratio prosecuta est quapropter clemens undecimus et benedictus decimus tertius pontifices maximi delatum iisdem a pluribus saeculis individuum cultum confirmarunt ac leo decimus tertius approbatis antea miraculis post indultam venerationem ad collectivam eorumdem invocationem a deo patratis eosdem anno quinquagesimo sacerdotii sui sanctorum honoribus cumulavit eorumque memoriam officio ac missa in universa ecclesia quotannis recolendam instituit tu autem domine miserere nostri": {
 "first": "2027-02-12",
@@ -44325,7 +45333,7 @@
 "first": "2027-01-10",
 "la": "Si non potes sublímem incédere sémitam virginitátis, séquere vel Deum per tutíssimam viam humilitátis; a cujus rectitúdine si qui étiam de virgínibus deviáverint, ut verum fátear, nec ipsi sequúntur Agnum quocúmque íerit. Séquitur quidem Agnum coinquinátus húmilis, séquitur et virgo supérbus, sed néuter quocúmque íerit: quia nec ille ascéndere potest ad mundítiam Agni, qui sine mácula est; nec is ad ejúsdem mansuetúdinem descéndere dignántur, quia scílicet non coram occidénte se obmútuit. Attamen salubriórem elégit sequéndi partem in humilitáte peccátor, quam in virginitáte supérbus; cum et illíus immundítiam sua húmilis satisfáctio purget, et hujus pudicítiam supérbia ínquinet. Tu autem Dómine miserére nostri.",
 "n": 1,
-"why": "'dignántur' where the sentence needs 'dignátur', 10 Jan"
+"why": "'dignántur' where 'dignátur' is needed, 10 Jan"
 },
 "t|soluta sunt iam vincula tui sacrati corporis non solve vinclis saeculi amore filii dei": {
 "first": "2027-01-15",
@@ -44398,6 +45406,12 @@
 "la": "Verba Jeremíæ fílii Helcíæ, de sacerdótibus, qui fuérunt in Anathoth, in terra Bénjamin, Quod factum est verbum Dómini ad eum in diébus Josíæ fílii Amon regis Juda, in tertiodécimo anno regni ejus. Et factum est in diébus Jóakim fílii Josíæ regis Juda, usque ad consummatiónem undécimi anni Sedecíæ fílii Josíæ regis Juda, usque ad transmigratiónem Jerúsalem, in mense quinto. Et factum est verbum Dómini ad me, dicens: Priúsquam te formárem in útero novi te: et ántequam exíres de vulva, sanctificávi te, et prophétam in géntibus dedi te. Hæc dicit Dóminus Deus: Convertímini ad me et salvi éritis. R. Deo grátias. Tu autem Dómine miserére nostri.",
 "n": 1,
 "why": "'R. Deo grátias.' inside the lesson before its closing line, 14 Mar"
+},
+"t|veritatem dico in christo non mentior testimonium mihi perhibente conscientia mea in spiritu sancto quoniam tristitia mihi magna est et continuus dolor cordi meo optabam enim ego ipse anathema esse a christo pro fratribus meis qui sunt cognati mei secundum carnem qui sunt israelitae quorum adoptio est filiorum et gloria et testamentum et legislatio et obsequium et promissa quorum patres et ex quibus est christus secundum carnem qui est super omnia deus benedictus in saecula amen tu autem tu autem domine miserere nostri": {
+"first": "2027-01-02",
+"la": "Veritátem dico in Christo non méntior: testimónium mihi perhibénte consciéntia mea in Spíritu Sancto: quóniam tristítia mihi magna est, et contínuus dolor cordi meo. Optábam enim ego ipse anáthema esse a Christo pro frátribus meis, qui sunt cognáti mei secúndum carnem, qui sunt Israëlítæ, quorum adóptio est filiórum, et glória, et testaméntum, et legislátio, et obséquium, et promíssa: quorum patres, et ex quibus est Christus secúndum carnem, qui est super ómnia Deus benedíctus in sæcula. Amen. Tu autem... Tu autem Dómine miserére nostri.",
+"n": 1,
+"why": "'Tu autem... Tu autem' doubled at the end of the lesson, 2 Jan"
 },
 "t|vi veni electa mea et ponam in te thronum meum quia concupivit rex speciem tuam": {
 "first": "2027-01-30",
