@@ -234,4 +234,5 @@ ALL = re.compile(r'^(?:alleluia ?)+$')
 def F_kind(l):
     l = re.sub(r'^⟦\w*⟧', '', l)
     return 'h' if l.startswith('<h>') else 'n' if l.startswith('<n>') else 'r' if re.match(r'^<r>[^<]*</r>$', l) else 'a' if l.startswith('<r>Ant') else 't'
+# then the rubrics of bearing and the Pater noster before the lessons: python3 tools/office/posture.py 1909
 if __name__ == '__main__': main()

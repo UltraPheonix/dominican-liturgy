@@ -7,6 +7,12 @@
 import collections, json, glob, os, re, sys, unicodedata
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 PREP = 'English in preparation'
+# the rubrics of bearing (tools/office/posture.py) are shown on purpose (Joseph, 17 Dec 2026: "Rubrics should also be included about bowing,
+# kneeling, sitting, heads covered, uncovered, everything, much like the mass"); each must name a paragraph of the Cæremoniale that is on the site
+RT = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'rubtext.js'), encoding='utf-8').read()
+def BEAR(b):
+    m = re.search(r' ⟨(\w+)⟩</n>$', b)
+    return bool(m) and '"caer-%s":' % m.group(1) in RT
 def na(s):
     s = re.sub(r'<br> ?', ' ', s); s = re.sub(r'<[^>]+>|⟦\w*⟧', '', s).lower().replace('æ', 'e').replace('ǽ', 'e').replace('œ', 'e').replace('j', 'i')
     s = ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c)); return re.sub(r'\s+', ' ', re.sub(r'[^a-z ]', ' ', s)).strip()
@@ -44,7 +50,7 @@ def main():
                         if 'f' not in fl and not (sp and b.startswith('<n>')):
                             for k, rx in ABBR:
                                 if re.search(rx, re.sub(r'<[^>]+>', '', b).replace('S. P. N. ', '').replace('D. N. J. C.', '')) and not re.search(r'Per Christum Dóminum nostrum\.$|Per eúmdem Christum Dóminum nostrum\.$', b) and not (b.startswith('<h>') or (k.startswith('ut ') and sp)): note(k, b, at)
-                        if b.startswith('<n>') and 'f' not in fl and not re.match(r'^<n>\d', b) and not sp and not KEEP.search(na(b)) and 'præparatione' not in b: note('a rubric always shown', b, at)
+                        if b.startswith('<n>') and 'f' not in fl and not re.match(r'^<n>\d', b) and not sp and not KEEP.search(na(b)) and 'præparatione' not in b and not BEAR(b): note('a rubric always shown', b, at)
                         if not same and len(L) == len(E) and e.strip():
                             if flag(e) != fl: note('Latin and English: other options', b, at)
                             if sign(l) != sign(e): note('Latin and English: other signs', b[:70] + ' ## ' + e[:70], at)

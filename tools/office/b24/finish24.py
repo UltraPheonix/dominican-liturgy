@@ -816,4 +816,5 @@ def main():
         for x in W:
             if x[1:] in seen: continue
             seen.add(x[1:]); print('  ', *x)
+# then the rubrics of bearing (to stand, sit, kneel, bow): python3 tools/office/posture.py 1954
 if __name__ == '__main__': main()

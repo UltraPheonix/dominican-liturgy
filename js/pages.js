@@ -301,17 +301,26 @@
       oBrev.value = riteSel ? riteSel.value : '1954'; oLang.value = segVal(segLang, 'tap');
       oChant.value = chant && chant.checked ? '1' : '0'; oPriest.value = priest && priest.checked ? '1' : '0';
       var r09 = riteSel && riteSel.value === '1909', al = !!(alone && alone.checked);
-      wWhere.hidden = !r09; oWhere.value = al ? '1' : '0';
+      oWhere.value = al ? '1' : '0';
       if (rdRow) rdRow.style.display = oLang.value === 'tap' ? '' : 'none';   // (the row's display:grid in shell.css outranks the hidden attribute)
-      var pt = !r09 ? ['alone or in choir', 'with a priest presiding'] : al ? ['not a priest or deacon', 'being a priest or deacon'] : ['no priest or deacon presiding', 'a priest or deacon presiding'];
+      var pt = al ? ['not a priest or deacon', 'being a priest or deacon'] : ['no priest or deacon presiding', 'a priest or deacon presiding'];
       oPriest.options[0].text = pt[0]; oPriest.options[1].text = pt[1];
       if (!sheet.hidden) [oBrev, oWhere, oPriest, oLang, oChant].forEach(fit);
     }
+    // the rubrics, basic or full, as on the Mass page, and how much of the hymns and psalms is in notes (Joseph, 17 Dec 2026): these
+    // switches of office.html were lost when this panel was built, so nobody could reach them
+    var oRub = d.getElementById('oRub'), oRubNote = d.getElementById('oRubNote');
+    var swHy = sw('Every strophe of the hymn in notes', 'Off: the first strophe in notes, the others as text', d.getElementById('allHy'));
+    var swPs = sw('Every verse of the psalms in notes', 'Off: the first verse in notes, the others marked for the tone', d.getElementById('allPs'));
+    var swNext = sw('Another Hour follows at once', 'The Fidélium, the Salve Regína and the prayers are then said after the last Hour', d.getElementById('nextHr'));
+    function onIn(s) { var i = s && s.querySelector('input'); return !!(i && i.checked); }
     var body = el('div', {class: 'tm-body'}, [
       oSent,
       el('div', {hidden: ''}, [brevSeg, segLang, chant && (chant.closest('label') || chant), priest && (priest.closest('label') || priest), alone && (alone.closest('label') || alone)].filter(Boolean)),
       group('More', [
-        row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])])
+        oRub ? row('Rubrics', function () { return segVal(oRub, '') === 'full' ? 'Full' : 'Basic'; }, [oRub, oRubNote, swNext]) : null,
+        row('Hymns and psalms', function () { var a = [onIn(swHy) ? 'every strophe' : '', onIn(swPs) ? 'every verse' : ''].filter(Boolean); return a.length ? a.join(', ') + ' in notes' : 'the first verse in notes'; }, [swHy, swPs]),
+        row('Day', function () { var t = d.getElementById('dayMeta'); return t ? t.textContent : ''; }, [cal, date])].filter(Boolean))
     ].filter(Boolean));
     ['click', 'change'].forEach(function (ev) { sheet.addEventListener(ev, function () { setTimeout(syncOSent, 120); }); });
     bar.addEventListener('click', function () { setTimeout(syncOSent, 60); });

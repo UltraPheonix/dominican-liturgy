@@ -46,7 +46,7 @@
   var COL = {white: '#ffffff', red: '#b3313d', green: '#5f8f5f', violet: '#6a3d8f', rose: '#d98aa6', black: '#222', gold: '#c9a646'};
   // the builder's own choices: kept in the address (to share) and in this browser
   var P = {d: null, k: '', vot: '', ordo: 'sung', books: {choir: true, priest: true, cong: true, read: false, sheet: false}, sl: lsGet('bkSheetLang') === 'both' ? 'both' : 'en', tr: 'facing', paper: window.OPPlace && OPPlace.letter() ? 'letter' : 'a4',   /* (Letter where you are prints on it: js/ui.js OPPlace) */ ord: 'all', bind: 'sheets', x: null, view: 'choir',
-    style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', lay: {compact: 'compact', brev: 'brev'}[lsGet('bkLay')] || 'big',
+    style: DESIGNS.some(function (x) { return x[0] === lsGet('bkStyle'); }) ? lsGet('bkStyle') : 'disegno', canon: lsGet('bkCanon') || '', rub: lsGet('bkRub') === 'basic' ? 'basic' : 'full', orub: lsGet('bkRubOf') === 'full' ? 'full' : 'basic', lay: {compact: 'compact', brev: 'brev'}[lsGet('bkLay')] || 'big',
     // the page's two halves (Joseph, 12 Dec 2026: "have the booklet page switch between mass and the breviary, it's confusing now")
     mode: lsGet('bkMode') === 'office' ? 'office' : 'mass',
     sb: lsGet('psBind') === 'fold' ? 'fold' : 'sheets'};   // the Propers Sheet: single pages, or folded (shared with propers.html)
@@ -248,7 +248,8 @@
     add('office', officeSec());
     add('cong', sec('English', [seg(TRS, P.tr, function (v) { P.tr = v; refresh(true); }, 'English')], 'facing the Latin, below it, or none'));
     add('choir priest cong', sec('Ordinary', [seg(ORDS, P.ord, function (v) { P.ord = v; refresh(true); }, 'Ordinary')], 'the Ordinary and the Order of Mass, or the day’s propers alone'));
-    add('priest office', sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'brief directions, or the Ritus servandus in full'));
+    add('office', sec('Rubrics', [seg(RUBS, P.orub, function (v) { P.orub = v; lsSet('bkRubOf', v); refresh(true); }, 'Rubrics')], 'Basic: when to stand, sit, kneel and bow. Full: the book\'s longer rubrics too, and who begins each part'));
+    add('priest', sec('Rubrics', [seg(RUBS, P.rub, function (v) { P.rub = v; lsSet('bkRub', v); refresh(true); }, 'Rubrics')], 'brief directions, or the Ritus servandus in full'));
     add('priest', sec('Canon', [seg(CANONS, P.canon, function (v) { P.canon = v; lsSet('bkCanon', v); refresh(true); }, 'Canon')], 'its rubrics in the book, or in the illuminated border'));
     ui.xbox = el('div', {class: 'bld-x'});
     ui.xSec = sec('Also on this day', [ui.xbox], 'in the booklets unless unticked'); add(MASSB, ui.xSec);
@@ -412,7 +413,7 @@
       '&sl=' + P.sl + '&tr=facing&paper=' + P.paper + '&bind=' + (P.sb === 'fold' ? 'fold' : 'sheets&pg=full') + '#' + massHash();
     if (b === 'office') return 'booklet.html?b=' + O.book + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') +
       '&mass=0&office=' + O.rite + '&oh=' + O.hrs.join(',') + '|' + (O.ch === '0' ? '&och=0' : '') + (O.psl === 'en' ? '&psl=en' : '') + (O.rdl === 'en' ? '&rdl=en' : '') +
-      (O.psn === 'all' ? '&psn=all' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&bind=' + P.bind + '&style=' + P.style + '&rub=' + P.rub + (P.lay !== 'big' ? '&lay=' + P.lay : '') + '#' + massHash();
+      (O.psn === 'all' ? '&psn=all' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&bind=' + P.bind + '&style=' + P.style + '&rub=' + P.orub + (P.lay !== 'big' ? '&lay=' + P.lay : '') + '#' + massHash();
     // check: the hidden frame that only counts the pages (js/booklet.js CHECK: laid out the same, without the pictures)
     return 'booklet.html?b=' + b + (mode === 'embed' ? '&embed=1' : mode === 'check' ? '&embed=1&chk=1' : mode === 'print' ? '&print=1' : '') + '&tr=' + P.tr + '&paper=' + P.paper + '&ord=' + P.ord + '&bind=' + P.bind + '&style=' + P.style + '&canon=' + P.canon + '&rub=' + P.rub + (P.lay !== 'big' ? '&lay=' + P.lay : '') + '&x=' + encodeURIComponent(xParam()) + '#' + massHash();
   }

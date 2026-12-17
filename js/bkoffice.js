@@ -17,7 +17,7 @@
     var got = {};
     // one Hour after another: the Office keeps one day in hand at a time
     var seq = names.reduce(function (p, h) {
-      return p.then(function () { return OfficeOP.hour(day, h, {rite: rite, priest: book === 'priest', chant: chant}); })
+      return p.then(function () { return OfficeOP.hour(day, h, {rite: rite, priest: book === 'priest', chant: chant, full: /[?&]rub=full(?:&|#|$)/.test(location.href)}); })
         .then(function (H) { got[h] = H; }, function (e) { got[h] = {err: e && e.message, hour: h}; });
     }, Promise.resolve());
     // the psalms in English (the set's choice, psl=en): the stresses of the English words, as the psalm-tone page loads them
@@ -270,7 +270,7 @@
       // a psalm read, not sung, and a lesson, in English where chosen
       if (enOk && ((PSEN && isVerse(l) && isVerse(en[i])) || (lesson && kindOf(l) === 'text' && !split(l).mk && plain(en[i])))) { var se = split(en[i]); k.para(se.t, {mark: se.mk, cls: 'o', en: true}); i++; continue; }
       // the rubric in English unless Latin is chosen (Settings: Rubrics in the booklets), where the English is there
-      if (kind === 'rub') { var rla = false; try { rla = localStorage.getItem('rubLang') === 'la'; } catch (e) {} k.rubric(paired ? plain(en[i]) || plain(l) : !rla && enOk && plain(en[i] || '') ? plain(en[i]) : plain(l), {left: book !== 'cong'}); i++; continue; }
+      if (kind === 'rub') { var rla = false; try { rla = localStorage.getItem('rubLang') === 'la'; } catch (e) {} k.rubric(paired ? plain(en[i]) || plain(l) : !rla && enOk && plain(en[i] || '') ? plain(en[i]) : plain(l), {left: book !== 'cong', whole: true}); i++; continue; }
       // a hymn without its notes: each stanza as one block of lines, not a line to a paragraph
       var vl = verseRun(la, i);
       if (vl > 2) {

@@ -87,6 +87,7 @@
     // a psalm verse shows only its verse number, in the margin (the psalm's number is in its title above)
     line = line.replace(/^<n>\d+:(\d+[a-z]?)<\/n>\s*/, '<n>$1</n>').replace(/^<r>[℣℟]\.<\/r>\s*((?:Glória Patri|Sicut erat|Glory be|As it was)[^\n]* \* )/, '$1');
     var s = esc(line).replace(/&lt;(\/?)([rcnkh])&gt;/g, function (m, close, t) { return close ? '</span>' : TAGS[t]; }).replace(/&lt;br&gt; ?/g, '<br>');   // (<br>: the verses of a strophe, finish24.py)
+    s = s.replace(/ ⟨(\d+)(\w*)⟩/g, ' <button type="button" class="rx-n" data-n="$1$2" aria-expanded="false" aria-label="Cæremoniale O.P., n. $1" title="Cæremoniale O.P., n. $1">ⓘ</button>');
     return s.replace(/([✠✙])/g, '<span class="r">$1</span>').replace(/ \* /g, ' <span class="r">*</span> ')
       .replace(/ † /g, ' <span class="r">†</span> ').replace(/ \+ /g, ' <span class="r">✠</span> ');
   }
@@ -358,7 +359,9 @@
   }
   function roles(lines) {
     if (!lines.some(function (l) { return l.charAt(0) === '⟦'; })) return lines;
-    return lines.filter(function (l) { var m = /^⟦(\w*)⟧/.exec(l); return !m || roleOk(m[1]); }).map(function (l) { return l.replace(/^⟦\w*⟧/, ''); });
+    // a rubric of bearing ends with its paragraph of the Cæremoniale, ⟨642⟩ (tools/office/posture.py): Basic leaves the number out, Full
+    // makes it a button that opens the whole paragraph (fmt, openCaer), as a direction on the Mass page
+    return lines.filter(function (l) { var m = /^⟦(\w*)⟧/.exec(l); return !m || roleOk(m[1]); }).map(function (l) { l = l.replace(/^⟦\w*⟧/, ''); return state.full ? l : l.replace(/ ⟨\w+⟩/, ''); });
   }
   function cell(id, day) {
     var lines = id ? roles(expand(blockText(id, day))) : [], head = '';
@@ -378,6 +381,7 @@
     if (GP.test(l)) return 'o-l vs gp';
     if (/^<r>(?:Ant\.|Aña\.)<\/r>/.test(l)) return 'o-l ant';
     if (/^<r>[℣℟]\.(?:br\.)?<\/r>/.test(l)) return 'o-l vr';   // a versicle or response: its sign in the margin, as Ant. (11 Dec 2026)
+    if (/^<n>[^<]*<\/n>$/.test(l.trim())) return 'o-l rubl';   // a line that is all rubric: set as a direction on the Mass page (17 Dec 2026)
     if (/^<r>(?:Psalmus|Canticum)\b[^<]*<\/r>$/.test(l)) return 'o-l rub pst';
     if (/^<r>[^<]*<\/r>$/.test(l)) return 'o-l rub';
     return 'o-l';
@@ -466,6 +470,24 @@
       }
     }
     return out;
+  }
+  // Settings: Rubrics, Basic | Full (as on the Mass page)
+  function markRub() {
+    var sr = $('#oRub'); if (!sr) return;
+    Array.prototype.forEach.call(sr.children, function (b) { var on = (b.getAttribute('data-v') === 'full') === !!state.full; b.classList.toggle('on', on); b.setAttribute('aria-checked', on); });
+  }
+  // the number of a rubric of bearing, tapped: the whole paragraph of the Cæremoniale under the line (data/rubtext.js), and the way
+  // to its page, where the Latin stands beside it
+  function openCaer(e) {
+    var w = e.target.closest ? e.target.closest('.rubl') : null, b = w && w.querySelector('.rx-n'); if (!b) return;
+    e.stopPropagation();
+    var line = b.closest('.o-lp, .o-l') || b.parentNode, n = b.getAttribute('data-n'), next = line.nextElementSibling;
+    if (next && next.classList.contains('rx-full')) { next.parentNode.removeChild(next); b.setAttribute('aria-expanded', 'false'); return; }
+    var box = document.createElement('div'), go = '<a class="rx-go" href="caeremoniale.html#caer-' + n + '">In the Cæremoniale, Latin and English ›</a>'; box.className = 'rx-full';
+    box.innerHTML = '<p class="rx-wait">Opening the Cæremoniale…</p>'; line.parentNode.insertBefore(box, line.nextSibling); b.setAttribute('aria-expanded', 'true');
+    var show = function () { var x = (window.RUBTEXT || {})['caer-' + n]; box.innerHTML = (x ? '<p class="rx-p"><span class="rx-h">' + x[0] + '</span> ' + x[1] + '</p><p class="rx-ai">AI translation from the Latin of the Cæremoniale; not yet checked by a human translator.</p>' : '') + go; };
+    if (window.RUBTEXT) { show(); return; }
+    var sc = document.createElement('script'); sc.src = 'data/rubtext.js'; sc.onload = sc.onerror = show; document.head.appendChild(sc);
   }
   function drawLine(l) {
     if (!l.trim()) return '<div class="o-gap"></div>';
@@ -977,7 +999,8 @@
     if (pr) pr.checked = state.priest;
     var al = $('#alone');
     if (al) al.checked = state.alone;
-    [['#fullRub', 'full'], ['#nextHr', 'next'], ['#allHy', 'allHy'], ['#allPs', 'allPs']].forEach(function (x) { if ($(x[0])) $(x[0]).checked = state[x[1]]; });
+    markRub();
+    [['#nextHr', 'next'], ['#allHy', 'allHy'], ['#allPs', 'allPs']].forEach(function (x) { if ($(x[0])) $(x[0]).checked = state[x[1]]; });
     var ch = $('#chant');
     if (ch) ch.checked = state.chant;
   }
@@ -1065,7 +1088,15 @@
     });
     document.addEventListener('oplang', function () { reMark(); if (state.rdEn) draw(); });
     // Full rubrics; another Hour follows at once (the Fidélium, the Salve Regína and the rest are then said after the last one)
-    [['#fullRub', 'full', 'officeFull'], ['#nextHr', 'next', 'officeNext'], ['#allHy', 'allHy', 'officeAllHy'], ['#allPs', 'allPs', 'officeAllPs']].forEach(function (x) {
+    var sr = $('#oRub');
+    if (sr) sr.addEventListener('click', function (e) {
+      var b = e.target.closest('button'); if (!b) return;
+      state.full = b.getAttribute('data-v') === 'full';
+      try { localStorage.setItem('officeFull', state.full ? '1' : '0'); } catch (er) {}
+      markRub(); draw();
+    });
+    $('#office').addEventListener('click', openCaer);
+    [['#nextHr', 'next', 'officeNext'], ['#allHy', 'allHy', 'officeAllHy'], ['#allPs', 'allPs', 'officeAllPs']].forEach(function (x) {
       var el = $(x[0]);
       if (el) el.addEventListener('change', function () {
         state[x[1]] = this.checked;
@@ -1103,7 +1134,7 @@
     var rite = o.rite === '1909' ? '1909' : '1954', h = HOURS.filter(function (x) { return x[0] === hour; })[0];
     if (!h) return Promise.reject(new Error('no Hour ' + hour));
     if (state.rite !== rite) { state.rite = rite; BASE = BASES[rite]; cache = {}; common = null; shards = {}; range = null; }
-    var base = BASE, set = function () { state.date = parseIso(key); state.priest = !!o.priest; state.chant = !!o.chant; state.lang = 'both'; };
+    var base = BASE, set = function () { state.date = parseIso(key); state.priest = !!o.priest; state.chant = !!o.chant; state.lang = 'both'; if (o.full != null) state.full = !!o.full; };
     return Promise.all([getJSON(base + 'range.json').catch(function () { return null; }), getJSON(base + key.slice(0, 4) + '/' + key.slice(5) + '.json'),
       common ? null : getJSON(base + 'common.json'), o.chant && !chantMap ? getJSON('data/chant/office.json').then(function (m) { chantMap = m; }).catch(function () {}) : null])
       .then(function (r) {
@@ -1141,7 +1172,7 @@
           src: rite === '1909' ? SRC['1909'] : day.src === 'b24a' ? SRC.b24a : (day.src === 'b24' || (day.vsrc === 'b24' && hour === 'Vespera')) ? SRC.b24 : SRC['1954']};
       });
   }
-  function plainLine(l) { return fmt(l).replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }
+  function plainLine(l) { return fmt(l.replace(/ ⟨(\d+)\w*⟩/g, ' (Cær. O.P. n. $1)')).replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&'); }
 
   window.OfficeOP = {iso: iso, state: function () { return state; }, cell: cell, hour: hourData, HOURS: HOURS, plain: plainLine};
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();

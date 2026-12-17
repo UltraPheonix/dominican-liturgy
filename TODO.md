@@ -341,6 +341,13 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [ ] Laptop reading of the 1862 Antiphonarium: t1 nearly done (14 Dec), t2 next (918 pages).
 - [x] Nocturnale S.O.P. (Drive) for the ordinary Matins chant: 447 pieces read from its fonts, 290 texts of Matins have it (commons, Sundays of Advent, the weekly psalter old and new) — done 17 Dec 2026, v541.
 - [x] Notes for what is sung on a tone: chapters, lessons, blessings, Preces, Pretiosa, prayers; Prime's responsory with each verse; every strophe / every verse in notes (Settings) — done 17 Dec 2026, v541.
+- [x] The bearing in choir in both Offices (stand, sit, kneel, bow, prostrate, head covered or not), Basic | Full in Settings, each opening its paragraph of the Cæremoniale; tools/office/posture.py — done 17 Dec 2026, v542.
+- [x] Cæremoniale, Pars II cap. II art. I "De ordine et habitu servando in celebratione divini Officii" (nn. 632-682) on caeremoniale.html — done 17 Dec 2026, v542.
+- [x] 1909: the Pater noster before the lessons of each Nocturn (pp. 294-295), missing on 360 days — done 17 Dec 2026, v542.
+- [x] The switches Rubrics, Hymns and psalms, Another Hour, in choir / alone (1954) reachable in the Office's Settings (js/pages.js had dropped them) — done 17 Dec 2026, v542.
+- [ ] The bearing at the Office of the Dead (All Souls), from its own place in the Cæremoniale.
+- [ ] 1909: Preces at Prime and Compline on the ferias of Holy Week and others that lack them (§ XXXIX.4, p. liv).
+- [ ] Cæremoniale, Pars I cap. I (nn. 4-338) and the cantor and readers (nn. 867 ff., 895 ff.).
 - [ ] Veníte in notes (Matutinum 1936 pp. 3-17); Gloria Patri of the responsories (pp. 18-19).
 - [ ] Matins chant last; English last.
 

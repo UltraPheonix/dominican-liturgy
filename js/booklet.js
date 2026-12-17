@@ -143,7 +143,7 @@
     var n = el('div', {class: 'b-head'}, [el('div', {class: 'b-title', text: title}), sub ? el('div', {class: 'b-sub', text: sub}) : null, diamond()]);
     return U(n, {keep: true, toc: o.toc || null});
   }
-  function rubric(t, o) { if (RUBSHORT) t = rubShort(t); var u = U(el('p', {class: 'b-rub' + (o && o.left ? ' left' : ''), text: t}), {keep: !(o && o.nokeep)}); if (o && o.nokeep) u.after = true; return u; }
+  function rubric(t, o) { if (RUBSHORT && !(o && o.whole)) t = rubShort(t); var u = U(el('p', {class: 'b-rub' + (o && o.left ? ' left' : ''), text: t}), {keep: !(o && o.nokeep)}); if (o && o.nokeep) u.after = true; return u; }
   function posture(t) { return U(el('p', {class: 'b-post', text: t}), {keep: true}); }
   // the pictures inside the booklets, in the Disegno design: prints and drawings of the masters (art/pd/CREDITS.md)
   var ART_D = {init_prophet: 'pd/aic4214', sano_virgin_arch: 'pd/aic45447', tiepolo_arch: 'pd/aic81258', last_supper_arch: 'pd/aic81782',
