@@ -2624,3 +2624,50 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-ordo .od-go a { font: 600 13px/1 var(--ui); padding: 8px 12px; border-radius: 999px; background: var(--soft); color: var(--rubric); }
   html body.ph-ordo .od-foot { font: 13px/1.45 var(--ui); }
 }
+
+/* ==== search on a phone: a full screen of its own, the field at the top with Cancel, suggestions as rows ==== */
+@media screen and (max-width: 767px) {
+  html body.ph-app .srch { padding: 0; background: var(--paper); align-items: stretch; animation: ph-srch-in .22s ease-out; }
+  @keyframes ph-srch-in { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  html body.ph-app .srch-box { width: 100%; max-height: none; height: 100%; border-radius: 0; box-shadow: none; border: 0; background: var(--paper); }
+  html body.ph-app .srch-in { gap: 8px; padding: calc(env(safe-area-inset-top, 0px) + 12px) 16px 10px; border-bottom: 0; }
+  html body.ph-app .srch-in input { min-height: 44px; padding: 0 14px 0 40px; border-radius: 14px; background: var(--soft) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='18' height='18'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='none' stroke='%23888' stroke-width='2'/%3E%3Cpath d='M15.5 15.5 21 21' stroke='%23888' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") 13px 50% / 18px no-repeat;
+    font: 17px/1.2 var(--ui); color: var(--ink); }
+  html body.ph-app .srch-x { width: auto; height: 44px; padding: 0 2px 0 6px; font-size: 0; color: var(--rubric); }
+  html body.ph-app .srch-x::after { content: "Cancel"; font: 500 16px/1 var(--ui); }
+  html body.ph-app .srch-kinds { gap: 6px; padding: 2px 16px 10px; border-bottom: 1px solid var(--line); }
+  html body.ph-app .srch-kind { border: 0; background: var(--soft); color: var(--ink); padding: 8px 13px; font: 500 13.5px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; }
+  html body.ph-app .srch-kind small { font: inherit; opacity: .6; margin-left: 3px; }
+  html body.ph-app .srch-kind.on { background: #9c1b26; color: #fff; }
+  html body.ph-app .srch-res { padding: 4px 0 calc(env(safe-area-inset-bottom, 0px) + 24px); }
+  html body.ph-app .srch-k { padding: 18px 20px 8px; font: 700 12px/1 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-app .srch-r, html body.ph-app .srch-row { position: relative; }
+  html body.ph-app .srch-r { padding: 11px 20px; border-left: 0 !important; }
+  html body.ph-app .srch-r b { font-size: 17.5px; font-weight: 500; }
+  html body.ph-app .srch-r span { font: 13.5px/1.35 var(--ui); margin-top: 2px; }
+  html body.ph-app .srch-r + .srch-r::before, html body.ph-app .srch-row + .srch-row::before, html body.ph-app .srch-r + .srch-row::before, html body.ph-app .srch-row + .srch-r::before {
+    content: ''; position: absolute; top: 0; left: 20px; right: 0; border-top: 1px solid var(--line); }
+  html body.ph-app .srch-best, html body.ph-app .srch-row:has(.srch-best), html body.ph-app .srch-r.srch-ans { background: color-mix(in srgb, #9c1b26 7%, transparent); }
+  html body.ph-app .srch-acts a { font: 600 12.5px/1 var(--ui); letter-spacing: 0; padding: 8px 11px; border: 0; background: var(--soft); }
+  html body.ph-app .srch-more { margin: 4px 20px 8px; font: 500 14.5px/1 var(--ui); font-style: normal; }
+  html body.ph-app .srch-fix { margin: 12px 20px 0; font: 14px/1.4 var(--ui); font-style: normal; }
+  html body.ph-app .srch-none { padding: 18px 20px 8px; font: 14px/1.45 var(--ui); }
+  /* the examples: one row each, as a phone lists suggestions */
+  html body.ph-app .srch-ex { display: block; padding: 0 0 12px; }
+  html body.ph-app .srch-ex .srch-none { padding: 18px 20px 8px; font: 700 12px/1 var(--ui); letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-app .srch-pill { display: flex; align-items: center; gap: 12px; width: 100%; padding: 13px 20px; border: 0; border-radius: 0; background: none; text-align: left;
+    font: 16px/1.2 var(--ui); color: var(--ink); position: relative; }
+  html body.ph-app .srch-pill::before { content: ''; flex: none; width: 18px; height: 18px; opacity: .55;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5' fill='none' stroke='%23888' stroke-width='2'/%3E%3Cpath d='M15.5 15.5 21 21' stroke='%23888' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+  html body.ph-app .srch-pill + .srch-pill::after { content: ''; position: absolute; top: 0; left: 50px; right: 0; border-top: 1px solid var(--line); }
+  html body.ph-app .srch-clear { font: 500 14px/1 var(--ui); font-style: normal; text-decoration: none; color: var(--rubric); margin: 6px 20px; }
+}
+@media screen and (max-width: 767px) {
+  html body.ph-app .srch-r b, html body.ph-app .srch-r b * { font: 500 17.5px/1.3 var(--serif) !important; color: var(--ink); }
+  html body.ph-app .srch-r b:empty { display: none; }
+  html body.ph-app .srch-r.srch-do b::before { content: none; }
+  html body.ph-app .srch-r.srch-do { padding-right: 40px; }
+  html body.ph-app .srch-r.srch-do > span:first-of-type { font: 500 16px/1.35 var(--ui) !important; color: var(--ink); white-space: normal; }
+  html body.ph-app .srch-r.srch-do::after { content: "›"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font: 24px/1 var(--ui); color: var(--rubric); }
+  html body.ph-app .srch-ex .srch-none { font: 14px/1.45 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--muted); }
+}
