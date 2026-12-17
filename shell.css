@@ -2671,3 +2671,27 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app .srch-r.srch-do::after { content: "›"; position: absolute; right: 20px; top: 50%; transform: translateY(-50%); font: 24px/1 var(--ui); color: var(--rubric); }
   html body.ph-app .srch-ex .srch-none { font: 14px/1.45 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; color: var(--muted); }
 }
+
+/* ==== the library's books on a phone: a cover for each, and controls in the phone's own type ==== */
+.ph-bcov { display: contents; }
+.ph-bcov-k { display: none; }
+@media screen and (max-width: 767px) {
+  html body.ph-libbook .ph-bcov { --art: none; display: flex; flex-direction: column; justify-content: flex-end; min-height: 210px; margin: 6px 0 18px; padding: 18px 20px; box-sizing: border-box;
+    border-radius: 22px; color: #fff; overflow: hidden;
+    background: linear-gradient(180deg, rgba(18, 9, 4, .12) 0%, rgba(18, 9, 4, .38) 42%, rgba(18, 9, 4, .9) 100%), var(--art) center 30% / cover no-repeat, #3a2a20;
+    box-shadow: 0 14px 30px rgba(40, 20, 5, .18); }
+  html body.ph-libbook .ph-bcov-k { display: block; margin: 0 0 6px; font: 700 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; color: rgba(255, 255, 255, .82); }
+  html body.ph-libbook .ph-bcov h1 { margin: 0 !important; padding: 0 !important; color: #fff !important; font: 500 32px/1.08 var(--serif) !important; letter-spacing: 0 !important;
+    text-transform: none !important; font-variant: normal !important; text-shadow: 0 2px 12px rgba(0, 0, 0, .35); border: 0 !important; }
+  html body.ph-libbook .ph-bcov h1 * { color: inherit !important; }
+  /* segmented choices, tabs and their labels in the phone's own type */
+  html body.ph-libbook .content .lbx-seg button, html body.ph-libbook .content .seg button, html body.ph-libbook .content .lbx-tab {
+    font: 500 14px/1.2 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; }
+  html body.ph-libbook .content .lbx-fl { font: 700 11.5px/1 var(--ui) !important; letter-spacing: .08em !important; text-transform: uppercase !important; font-variant: normal !important; color: var(--muted); }
+  html body.ph-libbook .content .lbx-btn { font: 600 14px/1 var(--ui) !important; letter-spacing: 0; border: 0; border-radius: 999px; background: #9c1b26; color: #fff; padding: 10px 16px; }
+  html body.ph-libbook .content .lbx-sel, html body.ph-libbook .content .pst-num { font: 15px/1.2 var(--ui) !important; border: 0 !important; background-color: var(--card) !important; border-radius: 12px !important;
+    min-height: 44px; box-shadow: 0 4px 14px rgba(60, 40, 20, .06); }
+  /* the psalm tool: its choices as one card of settings */
+  html body.ph-psalms .pst-row, html body.ph-psalms .pst-opts { margin: 0 0 12px; padding: 14px; border-radius: 18px; background: var(--card); box-shadow: 0 6px 18px rgba(60, 40, 20, .06); }
+  html body.ph-psalms .pst-jump { font: 500 14px/1.2 var(--ui) !important; letter-spacing: 0 !important; text-transform: none !important; font-variant: normal !important; }
+}

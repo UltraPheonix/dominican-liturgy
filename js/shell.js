@@ -832,6 +832,24 @@
     deco(); new MutationObserver(deco).observe(list, {childList: true});
   })();
 
+  // ---- the library's books on a phone: each opens on a cover, its picture matched to the book, the title over it
+  (function () {
+    var COV = {'psalms.html': ['aic71543', 'The psalms, sung'], 'prayers.html': ['aic14691', 'For the priest'], 'processions.html': ['aic16231', 'Processionarium O.P.'],
+      'rubrics.html': ['aic81782', 'Missale O.P.'], 'caeremoniale.html': ['aic45507', 'Of the Order, 1869'], 'breviary-rubrics.html': ['aic55565', 'Breviarium O.P.'],
+      'about.html': ['aic16434', 'Dominican Rite'], 'status.html': ['aic7076', 'Dominican Rite']};
+    var c = COV[path]; if (!c || !matchMedia('(max-width: 767px)').matches) return;
+    function build() {
+      if (d.querySelector('.ph-bcov h1')) return true;
+      var old = d.querySelector('.ph-bcov'); if (old) old.remove();
+      var h = [].filter.call(d.querySelectorAll('.content h1, main h1'), function (x) { return !x.closest('.top'); })[0]; if (!h) return false;
+      var cov = el('div', {class: 'ph-bcov', style: '--art:url(art/pd/thumb/' + c[0] + '.jpg)'}, [el('span', {class: 'ph-bcov-k', 'aria-hidden': 'true', text: c[1]})]);
+      h.parentNode.insertBefore(cov, h); cov.appendChild(h);
+      d.body.classList.add('ph-libbook');
+      return true;
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
   // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');
