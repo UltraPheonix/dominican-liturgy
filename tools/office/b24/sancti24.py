@@ -809,6 +809,8 @@ def memoria_add(day, H, m):
     nm = m.get('names')
     a = subst(ant_of(m['ant']['l'][0]), nm)
     v = vlines(subst(m['V']['l'][0], nm))
+    if nm is None and re.search(r'\bN\.', a + ' '.join(v) + m['oratio']['l'][0]):
+        prep(day, H, 'Memoria ' + m['title'], 'not yet built from the 1924 pages: the Common prints N. and no name is printed with the prayer', m.get('pg', ()), None); return
     la = '<h>Memoria %s</h>\n<r>Ant.</r> %s\n%s\nOrémus.\n%s' % (m['title'], a, '\n'.join(v), subst(m['oratio']['l'][0], nm))
     notes = [x for x in (m.get('note'), m['ant'].get('note'), m['V'].get('note'), m['oratio'].get('note')) if x]
     add(day, H, la, m['ant']['pg'] + m['V']['pg'] + m['oratio']['pg'], note='; '.join(notes) or None, eye=m.get('eye', False))
@@ -1502,6 +1504,8 @@ def mem_list(ms, date, hour):
         x = mem_extra(m, date, hour)
         if x is not None: items.append(x); continue
         x = auto_mem(m, date, hour)
+        if x is not None: items.append(x); continue
+        x = auto_mem_printed(m, date, hour)
         if x is not None: items.append(x); continue
         items.append({'title': m['title'], 'missing': 'not yet built from the 1924 pages'})
     return assign_mems(items, hour)
@@ -3122,6 +3126,37 @@ def auto_mem(m, date, hour):
     if names: note = (note + '; ' if note else '') + 'N.: %s (forms printed in the entry: %s; ruling of 17 Dec 2026)' % (', '.join(names[c] for c in ('nom', 'gen', 'dat', 'acc', 'voc')), ', '.join(seenw))
     return {'title': full_title(m['title']), 'fam': FFAM[tf], 'hour': hr, 'oratio': h['oratio'], 'names': names, 'note': note}
 
+
+def auto_mem_printed(m, date, hour):
+    """(Claude, 17 Dec 2026) a Memoria the engine names without a feast key: a Saint only commemorated, whose prayer is printed
+    with the feast of his day ("In j Vesperis et Laudibus Memoria S. N." | Oratio | text, read by proper_head). The antiphon and
+    versicle are the Common's that its title names (as auto_mem); None (left "in præparatione") when the entry, the prayer or the
+    Common cannot be read for certain"""
+    if m.get('key') or m.get('kind') != 'memoria' or in_jan({'date': date}): return None
+    if (eng(date) or {}).get('season') == 'pasch': return None
+    import datetime as _dt
+    d0 = _dt.date.fromisoformat(date); hits = []
+    for dd in (0, 1, -1):
+        md = (d0 + _dt.timedelta(days=dd)).isoformat()[5:]
+        for n in sorted(lix()):
+            if not n.startswith(md): continue
+            try: h = proper_head(parts(unit_blocks(n))['head'])
+            except (NotHandled, SystemExit, KeyError, IndexError): continue
+            for x in h['mems']:
+                a_, b_ = plainl(x['title'])[:12], plainl(m['title'])[:12]
+                if a_ and (a_ in plainl(m['title']) or b_ in plainl(x['title'])): hits.append((md, n, x))
+            head = ' '.join(b[2] for b in lix()[n]['blocks'][:4] if b[0] in ('title', 'heading', 'rank'))
+            if 'oratio' in h and any(b[0] == 'commemoration' and re.match(r'Memoria\b', b[2]) for b in lix()[n]['blocks'][:3]) and _words(full_title(m['title'])) - QUAL <= _words(head):
+                hits.append((md, n, {'title': m['title'], 'oratio': h['oratio'], 'rub': P([re.sub(r'\s+', ' ', head)], [h['oratio']['pg'][0]])}))
+        if hits: break
+    if len(hits) != 1: return None
+    md, n, x = hits[0]
+    tf = fam_of_title(full_title(m['title']))
+    plural = bool(re.match(r'(SS|BB)\.', m['title']))
+    if FFAM.get(tf) not in FAM or (tf == 'PM') != plural: return None      # several Saints: only the Common of several Martyrs is set up
+    hr = 'laud' if hour == 'laud' else ('v2' if md == date[5:] else 'v1')
+    return {'title': full_title(m['title']), 'fam': FFAM[tf], 'hour': hr, 'names': None, 'nameless': True,
+            'oratio': noted(x['oratio'], '"%s" (%s)' % (x['rub']['l'][0], cite(x['rub']['pg'], False)))}
 
 # ------------------------------------------------------------------ feasts of three lessons (h2d, 17 Dec 2026)
 # § XII.7, p. [23] (pdf 43, read on the image): "In Officio ... in Festis trium Lectionum ... Ad Matutinum Invitatorium et Hymnus

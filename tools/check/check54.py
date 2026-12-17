@@ -179,6 +179,7 @@ def sunday_psalm_office(ctx, o):
     return False
 
 XII4_OWN = {   # § XII.4, p. [22] (pdf 42; image 16 Dec): own Matins antiphons are said "cum suis Psalmis"; each feast checked on its page
+    'S0205': 'p. 1073 (pdf 1149; image 17 Dec): "Psalmi de Communi unius Virginis, pag. 100* et sequentibus"',
     'S0121': 'p. 1027 (pdf 1103; image 16 Dec): "Psalmus Dómine Dóminus noster, cum ceteris de Communi unius Virginis et Martyris, pag. 100*"',
 }
 def expected_psalms(ctx, h):
