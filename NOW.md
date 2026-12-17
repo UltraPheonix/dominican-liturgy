@@ -142,7 +142,9 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
   From 17 Dec 07:54 (Joseph: "From now on put the English in a PR") each month goes in a pull request, not to main.
   January: branch english-1954-jan (pull request 10). February 2027 (91 lines first used then, 153 places): branch
   english-1954-feb, on top of January; EN-LATIN stays 1, orank 0, builds identical x3. 12 Feb lines held (e.g. 8 Feb
-  "justíttiam", 26 Feb rubric "Infra I et II Hebdomadam:" run into the chapters). Next: March, then on by month.
+  "justíttiam", 26 Feb rubric "Infra I et II Hebdomadam:" run into the chapters). March 2027 (68 lines first used then,
+  106 places): branch english-1954-mar, on top of February; check54 EN-LATIN 1 -> 0, orank 0, builds identical x3.
+  9 Mar lines held (e.g. 14 Mar "defénson", 15 Mar "cultárum" for "culpárum"). Next: June, then on by month.
 - January: 105 more lines left in preparation because the Latin looks wrong (each with its day in en24.json "wrong",
   e.g. 1 Jan "circircumsisiónem", 20 Jan "Sánuine", 31 Jan a lesson split in two with its first half marked as a label);
   1 more unsure (15 Jan cue "In.").
