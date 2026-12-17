@@ -204,6 +204,48 @@ def fix(la):
 
 # signs and line ends the reader left in the text, each seen on its page (17 Dec 2026): (pattern, text)
 SIGNS = [(re.compile(a), b) for a, b in (
+    (r'Tu autem\.\.\. (?=Tu autem Dómine miserére nostri\.)', ''),                              # the cue and the clause
+    (r'Hæc dicit\.\.\. Tu autem Dómine miserére nostri\.', 'Hæc dicit Dóminus Deus: Convertímini ad me, et salvi éritis.'),      # the cue "Hæc dicit" of the lessons of Isaias: "per clausulam Hæc dicit Dóminus Deus, loco clausulæ Tu autem Dómine" (p. 210, pdf 288)
+    (r'(Et ego nesciébam\.|Hódie huic dómui salus a Deo facta est\.) T\. P\. Allelúia, allelúia\.', r'\1'),      # the Dedication, 22 October: the Allelúia of Paschaltide (pdf 1915-1924)
+    (r'(quæ illi per peccátum accésserat|et mácula non est in te|lámpadis resplenduísse commémorat|duódecim tríbuum filiórum Israël) (?=Tu autem)', r'\1. '),      # the full stop at the end of the lesson (pdf 613, 1591, 1721, 1867)
+    (r'(<h>Memoria )In Ecclesiis consecratis: Dedicatio(?= )', r'\1Dedicationis'), (r'(<h>Memoria )Cathedra Antiochena(?= )', r'\1Cathedræ Antiochenæ'),      # our headings: the feast's title in the genitive
+    (r'(<h>Memoria )Conceptio Immaculata(?= )', r'\1Conceptionis Immaculatæ'), (r'(<h>Memoria )Festum(?= )', r'\1Festi'), (r'(<h>Memoria )(Festivitas|Nativitas)(?= )', lambda m: m.group(1) + m.group(2)[:-1] + 'tis'),
+    (r'(<h>Memoria (?:Assump|Commemora|Impress|Præsenta|Transla|Visita|Appari)[st]?i)o(?= )', r'\1onis'),
+    (r'<r>Exod\. 15\. -19</r>', '<r>Exod. 15, 1-19</r>'),                                          # pdf 223: a worn 1
+    (r'(De libro )segundo(?= Regum)', r'\1secúndo'), (r'solemnitátis? s (?=hodiérnæ)', 'solemnitátis '),      # pdf 849, 1192
+    (r'(scrutábor mandáta Dei) me(?=\.)', r'\1 mei'), (r'(clarum genus) onne(?= )', r'\1 omne'),      # pdf 592, 1287
+    (r'(?<= )\*(?=[A-ZÆŒa-zæœáéíóúý])', '* '), (r'(?<=[a-zæœáéíóúý,])\* (?=[A-ZÆŒa-zæœáéíóúý])', ' * '),      # the space the reader lost beside the star
+    # words read wrong that are words too, found by setting the text beside the Breviaries of 1909 and 1962, the Vulgate and the Antiphonary of 1933 (17 Dec 2026), each seen on its page
+    (r'(Unde|fácinus; quanta|Quis,|Sed quid,) puta(?=,? (?:in toto|animadversióne|puer iste|mandávit))', r'\1 putas'),      # pdf 403, 549, 1431, 1739
+    (r'(quæ est Corínthi, )sanctificáti(?= in)', r'\1sanctificátis'), (r'Falcóninium', 'Falcónium'),      # pdf 455, 1151
+    (r'(hoc autem) docébat(?= de templo)', r'\1 dicébat'), (r'(cum) docéndi(?= vi plúrimum)', r'\1 dicéndi'),      # pdf 583, 1313
+    (r'(sicque ad) penetránda(?= peccáta)', r'\1 perpetránda'), (r'(hanc unitátem) natúram(?= totus)', r'\1 naturálem'),      # pdf 765, 788
+    (r'repromissióne(?= accípiant qui vocáti)', 'repromissiónen'), (r'(convívium) peregrínos(?= illi)', r'\1 peregríno'),      # pdf 1457, 849
+    (r'(váriis linguis) loquerétur', r'\1 loqueréntur'), (r'(ad Vénetæ) dictiónis', r'\1 ditiónis'), (r'(corvo) ministráte', r'\1 ministránte'),      # pdf 1502, 1511, 1532
+    (r'dissemináti(?= éthnicæ)', 'disseminátis'), (r'(Dóminum nostrum) Jesus(?= Christum)', r'\1 Jesum'), (r'(Ordinis) Cisterciénsis(?= ecclésias)', r'\1 Cisterciénsium'),      # pdf 1535, 1554, 1606
+    (r'(rore prævéntam,?) virginitáti(?= et)', r'\1 virginitátis'), (r'(ex progénie) Maríæ(?= exórta)', r'\1 María'),      # pdf 1633, 1653
+    (r'(et obediéntiæ) virtútem(?= mirabíliter)', r'\1 virtúte'), (r'(et) humilitáti(?= infúnde)', r'\1 humilitátis'),      # pdf 1770, 1803
+    (r'(delíctis, et) peccáti(?= vestris)', r'\1 peccátis'), (r'(ad sanitátem) flexérunt', r'\1 reduxérunt'),      # pdf 498, 1837
+    (r'(qui cónspicis quia) Dex(?= nulla)', r'\1 ex'), (r'(ut ejus) ex(?= exémplo vivéntes)', r'\1'), (r'perfúctus', 'perfúnctus'),      # pdf 1848, 1755, 1042, 1055
+    (r'effagitárunt', 'efflagitárunt'), (r'(gemma) Catharínæ(?=: ave)', r'\1 Catharína'), (r'(et Missa) celebrátur(?=\.)', r'\1 celebrétur'),      # pdf 1072, 1890, 1208
+    (r'(ígneis,) in tus(?= facta)', r'\1 intus'), (r'(cum) Sócii(?= tuis)', r'\1 Sóciis'), (r'(a veritátis) prædicatióni(?= defecérunt)', r'\1 prædicatióne'),      # pdf 764, 1389, 1491
+    (r'(^|\n)A stipulántur', r'\1Astipulántur'), (r'(^|\n)O baudíte', r'\1Obaudíte'), (r'(^|\n)N os ergo', r'\1Nos ergo'),      # pdf 1560, 1635, 1817: the large first letter
+    (r'(?<=[Tt]amquam )flu men', 'flumen'),
+    (r'actriduánis', 'ac triduánis'), (r'Extunc(?=, et modo)', 'Ex tunc'), (r'Quare(?= in vulgus eláta)', 'Qua re'), (r'(sacrum sæpe) sánguine 1(?= effundébat)', r'\1 sánguinem'),      # pdf 1877, 1480, 1076, 1689 (a broken m)
+    (r'(derelíquit\.) R\. 1x\. Videns crucem Andréas[^\n]*?dimíttas errántem\.(?= Tu autem)', r'\1'),      # pdf 1041: the ninth responsory, which has its own place, read with the lesson
+    (r'-?\x08', ''),                                                                              # a line end ("lumb-|os", pdf 897)
+    (r'\(I,ib\. ', '(Lib. '), (r'\(I\. 1 Comm\.', '(L. 1 Comm.'),                                 # pdf 1437, 423
+    (r'sancti Bernárdi Abbá(?:lis|ti)(?=<)', 'sancti Bernárdi Abbátis'),                          # pdf 405, 1651
+    (r'Ex Epístola santi Cypriáni', 'Ex Epístola sancti Cypriáni'),                               # pdf 1493 prints "santi"
+    (r'<r>Cap\. 0</r>(?=\nFili, a juventúte tua)', '<r>Cap. 6</r>'), (r'<r>Cap\. -</r>(?=\nIn illo témpore: Ibat Jesus)', '<r>Cap. 7</r>'),      # worn figures: Eccli. 6, 18 (pdf 1208), Luc. 7, 11 (pdf 982)
+    (r'<r>Cap\.</r>(?=\nOnus verbi Dómini ad Isra)', '<r>Cap. 1</r>'),                             # the figure not printed: Mal. 1, 1 (pdf 958)
+    (r'<r>Ga\. 6</r>', '<r>Gal. 6</r>'), (r'<r>2 Cor\. 9</r>(?=\nHortámur vos)', '<r>2 Cor. 6</r>'),      # worn letters (pdf 1672, 95); 2 Cor. 6 as at Terce
+    (r'(De Epístola prima ad Corínthios</r>\n<r>)Cor\. 6', r'\1Cap. 6'),                           # pdf 461 prints "Cor. 6" for "Cap. 6"
+    (r'<r>\* Cap\. ', '<r>Cap. '), (r'\n<r>\*</r>(?=\n)', ''),                                     # the sign of a note (pdf 1234-1236, 1384-1385)
+    (r'<r>(Léctio sancti Evangélii, quæ modo in vestris áuribus lecta est, fratres caríssimi, quæstióne ánimum pulsat: sed pulsatióne sua vim discretiónis índicat\.)</r>\n', r'\1 '),      # the homily's first sentence (pdf 686)
+    (r'(?<=<n>)" (?=Quando ad Laudes dictus fuerit)', '¶ '),                                       # the paragraph sign (pdf 152)
+    (r'Stolam glória Índuit eum', 'Stolam glóriæ índuit eum'),                                    # pdf 1214 prints "glória"; "Stolam glóriæ" on pdf 1012 and everywhere else
+    (r'amplexátus?\$', 'amplexátus'),                                                              # a damaged s (pdf 1827)
     (r'Dó-- minus', 'Dóminus'),                                                                  # Ps. 94, p. 56 (pdf 134): "quia ipse est Dó-|minus"
     (r'-\\+(?=[a-zæœáéíóúýǽ])', ''), (r'(?<=,)\\+(?=\w)', ' '),                                  # a line end kept as a stroke: "do-|ctóre" (pdf 1216), "erumpéntibus,|ómnia" (pdf 1231)
     (r'(?<=[a-zæœáéíóúýǽ])-\n(?=[a-zæœáéíóúýǽ])', ''),                                             # "beáto Domí-|nico" (p. 30, pdf 108)
@@ -227,15 +269,67 @@ SIGNS = [(re.compile(a), b) for a, b in (
     )]
 BLESS = re.compile(r'(?<=\.) (?:Jube domne benedícere\. )?Benedictio [A-ZÆŒ][^\n]*R\. Amen\.[^\n]*')          # the blessing of the next lesson, which has its own place, read with the responsory
 CUE = re.compile(r'(\n<r>[℣℟]\.</r> [^\n]*?)(?<=[a-zæœáéíóúýǽ])\.? R\. ([A-ZÆŒ][^.\n]{2,45}\.)(?=\n|$)')             # Lent: "Glória... omitted, R. Ubi est Abel." : the responsory begun again (pdf 513 ff.)
+# a responsory's V. that the reader did not write ("W.", or nothing), each seen on its page (pdf 1921, 1961, 1072), and the star of the repeated part, worn
+# on the page to a dot or a dash: its place is that of the words repeated after the V. (17 Dec 2026, proofreading)
+RVERS = ('Hæc est domus Dómini fírmiter ædificáta', 'Domum tuam Dómine decet sanctitúdo', 'Cumque evigilásset Jacob quasi', 'Deus enim creávit me in justítia')
+def _star(r, cue):
+    """r with "* " before the words of the repetition; None when their place is not plain"""
+    if re.match(r'Allelúia\W*$', cue):
+        m = re.search(r', (?=Allelúia, allelúia\.)', r)
+        return r[:m.start()] + ', * ' + r[m.end():] if m else None
+    w = re.findall(r'[^\W\d_]+', cue)[:3]
+    while w:
+        m = [x for x in re.finditer(r'(?<!\w)' + r'[\s,]+'.join(re.escape(q) for q in w) + r'(?!\w)', r, re.I) if x.start() > 12]
+        if len(m) == 1: return re.sub(r'\s*[—–†-]*\s*$', '', r[:m[0].start()]) + ' * ' + r[m[0].start():]
+        if len(m) > 1: return None
+        w.pop()
+    return None
+def mend_resp(la):
+    """(text, notes) of a row headed Responsorium"""
+    out = []; L = la.split('\n'); n = next((i for i, l in enumerate(L) if l.startswith('<r>℟.</r> ')), None)
+    if n is None: return la, out
+    if '℣' not in la and ' V. ' not in la:
+        t = L[n]; k = next((t.find(v) for v in (' W. ',) + RVERS if v in t), -1)
+        if k > 0 and len(L) == n + 1:
+            a, b = t[:k].rstrip(), re.sub(r'^ ?W\. ', '', t[k:]); q = re.split(r'\s*—\s*', b)
+            x = [a, '<r>℣.</r> ' + q[0].strip()]
+            for z in q[1:]: x.append(('<r>℣.</r> ' if z.startswith('Glória') else '<r>℟.</r> ') + z.strip())
+            L[n:] = x; out.append('the V. the reader left out')
+    if '*' not in L[n]:
+        if 'breve' in L[0] and len(L) > n + 1 and L[n + 1].startswith('<r>℣.</r>'):
+            sent = re.split(r'(?<=[.?!]) ', re.sub(r' ?Glória.*$', '', L[n + 1][len('<r>℣.</r> '):]).strip()); cue = sent[-1] if len(sent) > 1 else 'Allelúia' if re.search(r', Allelúia\.$', sent[0]) else None; body, rest = L[n], ''
+        elif len(L) > n + 1 and L[n + 1].startswith('<r>℣.</r>'): cue = next((re.sub(r'<[^>]*>|℟\.', '', l).strip() for l in L[n + 2:] if l.startswith('<r>℟.</r>')), None); body, rest = L[n], ''
+        else:
+            m = re.match(r'(.*?)( V\. .*)$', L[n]); cue = None; body = rest = ''
+            if m:
+                g = re.match(r' V\. .*?[.:?!] ?([^.:]+)\.? Glória', m.group(2)); body, rest = m.group(1), m.group(2)
+                sent = re.split(r'(?<=[.?!]) ', re.sub(r'\.? Glória.*$', '.', m.group(2)[4:])); cue = sent[-1] if len(sent) > 1 else None
+        if cue:
+            h = body[:len('<r>℟.</r> ')]; x = _star(body[len(h):], cue)
+            if x: L[n] = h + x + rest; out.append('the star before the repeated part ("%s")' % cue[:40])
+    L[n] = re.sub(r'(?<=\S)\*(?= )', ' *', L[n])
+    return '\n'.join(L), out
+REFB = r'(?:Cap|Tim|Par|Joann?|Cor|Jer|Hebr|Jac|Reg|Rom|Thren|Act|Petr|Thess|Apoc|Isa|Is|Eccli|Eccl|Sap|Prov|Cant|Gen|Exod|Luc|Matth|Marc|Gal|Ephes|Eph|Phil|Philipp|Coloss|Col|Tit|Joel|Mach|Dan|Zach|Tob|Judith|Esth|Job|Deut|Num|Lev|Jos|Ezech|Mich|Malach|Hab|Habac|Os)'
+REFL = re.compile(r'<r>((?:I |\d )?%s\.? )([^<]{1,22})</r>' % REFB)
+def refs(la):
+    """the book's old-style figure 1 has the form of a small capital I: "Hebr. I" = 1, "Jer. II" = 11 (seen on pdf 568, 588, 782, 1174, 2009, 2023)"""
+    def f(m):
+        a, b = m.group(1), m.group(2)
+        if re.search(r'[a-zæœ]{3}', b): return m.group(0)
+        return '<r>%s%s</r>' % (re.sub(r'^I ', '1 ', a), re.sub(r'\bI{1,2}\b', lambda z: '1' * len(z.group(0)), b))
+    return REFL.sub(f, la)
 def signs(la):
     """(text, what was mended)"""
     out = []
     for rx, b in SIGNS:
         x = rx.sub(b, la)
         if x != la: out.append('a sign or a line end: "%s"' % rx.search(la).group(0).replace('\n', ' / ')[:60]); la = x
+    x = refs(la)
+    if x != la: out.append('the old-style figure 1 read as I'); la = x
     if la.startswith('<h>Resp'):
         x = BLESS.sub('', la); x = re.sub(r'(?<=\.) (?:Sermo|Homilía|Ex libro|Ex Tractátu|De Sermóne) (?:sancti|beáti) [^\n]*$', '', x); x = CUE.sub(lambda m: m.group(1) + '.\n<r>℟.</r> ' + m.group(2), x)
         if x != la: la = x
+        la, y = mend_resp(la); out += y
     return la, out
 
 # ---- rubrics the book prints at the end of a piece, read into the piece itself (17 Dec 2026). They are not part of the prayed text: left out of it
@@ -243,6 +337,11 @@ def signs(la):
 # (the book prints its rubrics without accents).
 _END = r'[^\n]*?(?=\n|$| Tu autem Dómine miserére nostri\.)'
 TAILS = [re.compile(x) for x in (
+    r'(?<= Per\.) Postea fiat(?= Memoria de Cruce|\n|$)',                                                          # p. 619 (pdf 697): "Postea fiat Memoria de Cruce"
+    r' Infra I et II Hebdomadam:(?=\n|$)',                                                       # the Psalter's heading before the short responsories of Lent (pdf 155, 158, 162)
+    r' Pro Evangelistis:(?=\n|$)',                                                                # the Commune Apostolorum (pdf 1939)
+    r' Tu autem Dómine\.\.\.(?= Tu autem Dómine miserére nostri\.)',                            # pdf 1280
+    r'(?<=<r>℟\.</r> )Extra T\.? ?P\.? (?=Et vocábis nomen ejus Jesum)',                          # S. Joseph (pdf 1232)
     r'(?:(?<=\n)|^)(?:Totum Duplex|Semiduplex|Duplex|Simplex) (?=[A-ZÆŒ])',                       # the rank read with the prayer ("Duplex Oratio")
     r' ?(?:¶ |— )?Ad Horas Psalmi de Dominica, ad Primam tamen' + _END,
     r'\s*Hoc R\. ix\. Laudábilis pópulus, semel lecto, loco illius in sequentibus Dominicis dicatur:?',

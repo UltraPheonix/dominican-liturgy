@@ -177,7 +177,7 @@ def seg_res(key, ph='res'):
 # ------------------------------------------------------------------ the Paschal Commons of 1909 (pp. 126*-127* of 1924 missing)
 E9 = json.load(open(os.path.join(HERE, '..', '..', 'b09', 'fix', 'commune1909_eyepass.json'), encoding='utf-8'))
 C9K = {'C': 'Commune unius Confessoris Tempore Paschali', 'M': 'Commune unius Martyris Tempore Paschali', 'PM': 'Commune plurimorum Martyrum Tempore Paschali',
-       'AP': 'Commune unius seu plurium Apostolorum Tempore Paschali'}
+       'AP': 'Commune unius seu plurium Apostolorum Tempore Paschali', 'EV': 'Commune unius Evangelistæ Tempore Paschali'}
 def cite9(k):
     m = re.match(r'^v(\d) pdf ([\d-]+) \(book pp?\. (.*)\)$', E9['commons'][k]['pages'])
     return '%s, Breviarium O.P. 1909, vol. %s, pp. %s (scan %s); the 1924 pages 126*-127* missing from the scan: text of the 1909 Breviary (Joseph\'s ruling, 17 Dec 2026)' % (k, m.group(1), m.group(3), m.group(2))
@@ -186,6 +186,12 @@ def C9(fam):
     """the Paschal Common in sancti24's pieces"""
     if fam in _C9: return _C9[fam]
     k = C9K[fam]; e = E9['commons'][k]; n = cite9(k); H9 = E9['hymns']
+    if fam == 'EV':          # "Omnia fiant ut in Communi Apostolorum Temporis Paschalis ... præter hæc tria Capitula" (1909, p. 116*); "justítiæ" as on p. 30* (pdf 1930)
+        C = dict(C9('AP')); cp = lambda c: P(['<r>%s</r>' % c[0].rstrip('.'), c[1].replace('justitiæ', 'justítiæ')], [], note=n)
+        for x in ('v1', 'laud', 'v2'):
+            if x + '_cap' in C or x != 'v2': C[x + '_cap'] = cp(e[x]['cap'])
+        C['tert'] = dict(C['tert'], cap=C['laud_cap']); C['sext'] = dict(C['sext'], cap=cp(e['sext']['cap'])); C['non'] = dict(C['non'], cap=cp(e['none']['cap']))
+        _C9[fam] = C; return C
     p = lambda t: P([t] if isinstance(t, str) else t, [], note=n)
     fixp = lambda t: t.replace('allelúia,. et', 'allelúia, et').replace('Dilectus', 'Diléctus')
     cap = lambda c: p(['<r>%s</r>' % c[0].rstrip('.'), fixp(c[1])])
@@ -218,7 +224,7 @@ def C9(fam):
         C[hk] = {'cap': cap(x['cap']) if isinstance(x['cap'], list) else C['laud_cap'], 'rbr': br(x['resp']), 'V': vr(x['vr'])}
     _C9[fam] = C
     return C
-FAM9 = {'CP': 'C', 'CNP': 'C', 'DOC': 'C', 'ABB': 'C', 'MP': 'M', 'MNP': 'M', 'PM': 'PM', 'AP': 'AP'}
+FAM9 = {'CP': 'C', 'CNP': 'C', 'DOC': 'C', 'ABB': 'C', 'MP': 'M', 'MNP': 'M', 'PM': 'PM', 'AP': 'AP', 'EV': 'EV'}
 
 VRUB = '"De Virginibus et non Virginibus fit tam Officium, quam Memoria sicut in alio Tempore cum Allelúia" (p. 128*, pdf 2026)'
 _CV = {}
@@ -708,7 +714,7 @@ def big_psalms(date, fp):
     X = fp['X']; C, cf = fams_of(X); u = fp['u']; n0 = fp['noct'][0]; n1 = (fp.get('u1') or u).get('n1', [])
     f = Z.wd(date); note = None
     printed = Z.common_psalms(n1) if any(re.match(r'^Psalmus \d', b['t']) for b in n1) else None
-    if X['fam'] == 'AP':
+    if X['fam'] in ('AP', 'EV'):
         nn = {'dom': 0, 'f2': 0, 'f5': 0, 'f3': 1, 'f6': 1, 'f4': 2, 'sab': 2}[f]
         keys = [k for k, _, _ in Z.CM('AP')['mat'][nn][0]]; V = al_V(Z.CM('AP')['mat'][nn][1])
         r = next(b for b in X['bl'] if 'tres Psalmi et V' in b['t'])
@@ -827,7 +833,7 @@ def vo_big(e, which, date, on=None):
         n = '"%s" (%s)' % (re.search(r'Psalm(us|i) .*$', t).group(0).rstrip('.'), cite([sp['pg']], False)) if sp and re.search(r'Psalm(us|i) ', t) else 'the psalms of the Common, II Vespers (§ XII.3, p. [22])'
         if re.search(r'ut in Epiphania', t): keys = [Z.ps_keys(x) for x in (109, 110, 111, 112, 116)]
         elif re.search(r'Festo S\. Gabrielis', t): keys = [Z.ps_keys(x) for x in (109, 110, 111, 112, 137)]; n += '; Psalms 109, 110, 111, 112 and 137, printed there (pp. 1179-1181, pdf 1257-1259)'
-        else: keys = [k for k, _, _ in Z.CM({'AP': 'AP', 'M': 'MP', 'C': 'CP'}.get(FAM9.get(X['fam']), 'VM'))['v2']]
+        else: keys = [k for k, _, _ in Z.CM({'AP': 'AP', 'EV': 'AP', 'M': 'MP', 'C': 'CP'}.get(FAM9.get(X['fam']), 'VM'))['v2']]
         if len(keys) != 5: raise SystemExit('%s II Vespers: %d psalms' % (X['lab'], len(keys)))
         VO['ps'] = (keys, VO['ant'], n)
     return VO

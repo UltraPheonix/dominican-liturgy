@@ -71,19 +71,27 @@ Restore: done by tools/setup_session.sh (§ 0). By hand: stage the tgz, `tar -xz
 
 ## 4. Next steps (17 Dec 2026, RESUME HERE)
 **The builders produce the whole year 17 Dec 2026 - 31 Dec 2027 except 13 days** (367 of 380 live; list: tools/office/b24/built_days.txt).
-**The 13 days left, each waits for Joseph (§ 5):** 27 Apr (B. Hosanna); 3-11 June (Sacred Heart and its octave, Purissimi Cordis, B. Diana);
-27 July (BB. Joseph and Melchior); 2 and 3 Sept (S. Pius X; 2 Sept waits for its Vespers).
+**The 13 days left:** 27 Apr (B. Hosanna); 3-11 June (Sacred Heart and its octave, Purissimi Cordis, B. Diana); 27 July (BB. Joseph and Melchior);
+2 and 3 Sept (S. Pius X; 2 Sept waits for its Vespers). **Found 17 Dec:** the Antiphonarium 1933 on the laptop has the supplement of May 1948
+(pdf 1209-1221): the whole Sacred Heart Office and its octave, the same as the 1962 text already in fix/t1962.json (SCJ). So 3 June builds
+(sancti24, 0 missing) and 4 June lacks only the Memoria of Purissimi Cordis. Still for Joseph: § 5.
 **Who builds what (tools/office/b24/):** sancti24 = saints, Our Lady, the Lord, the Angels, the Dedication, octaves, Corpus Christi, Trinity, 31 Dec, 2-3 Jan,
 3 and 4 Feb; adventus24 = Advent before 17 Dec; tempora24 = Sundays and ferias after Pentecost; season24 = Lent, Holy Week, Easter octave;
 paschal24 = Low Sunday to the Ascension; pent24 = Ascension octave, Vigil and octave of Pentecost; souls24 = 2 Nov (and the Vespers of the Dead on 1 Nov);
 proper24, advent24 = 17 Dec - 1 Jan. Texts not in the 1924 scan: fix/t1909.json (1909 text of the missing pages), fix/t1962.json (1962 text), both marked in the citation.
 **The reader's slips:** tools/office/b24/fix/reading.json (words, ctx, split) and slips24.py (SIGNS, TAILS, PHRASES ...), applied to every row and named in its citation.
 Misprints of the book are corrected only in MISPRINTS (assemble24.py), each with its note and the page that shows the right form.
-**Checks for every build:** check54 (0 but EN-LATIN), tools/check/rubric_in_text.py, orank_rules54.js, two clean builds + one shuffled identical
-(PYTHONPATH=<shuf> B24_GLOB_SEED=n), live Latin diff; tools/check/coverage54.py A B FILES = printed texts of pages A-B that no built day uses;
-tools/check/entry_used.py = the same for one feast.
-**NEXT:** Joseph's answers for the 13 days; then the nightly laptop run (tools/build_all.sh, built_days.txt) and the weekly full check (TODO § 6);
-coverage54 over the whole Proper (pdf 1036-1900) to find printed texts no day uses.
+**Checks for every build:** check54 (0 but EN-LATIN), tools/check/rubric_in_text.py, orank_rules54.js, one clean build twice and one shuffled, all identical
+(PYTHONPATH=<shuf> B24_GLOB_SEED=n), live Latin diff; a day built alone must come out the same as in the whole run (F_OWN in sancti24.py was the bug of v538);
+tools/check/witness54.py = the text beside the 1909 and 1962 Breviaries and the Vulgate (finds wrong words that are words too);
+tools/check/coverage54.py A B FILES = printed texts of pages A-B that no built day uses; tools/check/entry_used.py = the same for one feast.
+**Chant (both Offices):** tools/chant/match_offices.py ties a score to the letters of its text (data/chant/office.json); run it with --write after every
+change of the texts, --ties to see ties whose text changed. score_text.json = GregoBase's letter slips; variants.json = a word that differs in the Antiphonary
+(a note is shown); "7239~Simon" = a score with "N.", the name set under it. The notes of the GregoBase scores are NOT compared with the printed books yet.
+**1909:** the laptop's reading of both volumes (breviarium_1909_v1/v2, labels_1909_*) has the missing pieces; tools/b09/read09/ + fill09.py (started) fill the gaps
+in the day files after build.py.
+**NEXT:** 3-4 June; the 1909 gaps (fill09.py); the notes of the 1933 scores against the scan; Matins chant; Joseph's answers; the nightly laptop run
+(tools/build_all.sh, built_days.txt) and the weekly full check (TODO § 6).
 Helper notes and page quotes: tools/office/b24/notes/.
 
 ## 5. Open questions for Joseph

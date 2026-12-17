@@ -103,7 +103,7 @@ for k, nm in [('mt', 'The Passion according to Matthew (English, beta)'), ('lc',
 OF = json.load(open('data/chant/office.json', encoding='utf-8'))
 KIND = {'hy': 'Hymnus', 're': 'Responsorium', 'rb': 'Responsorium breve'}
 for key, v in OF.items():
-    cid = str(v[0]); f = 'data/chant/op/%s.gabc' % cid
+    cid = str(v[0]).split('~')[0]; f = 'data/chant/op/%s.gabc' % cid
     if not os.path.exists(f) or ('o' + cid) in seen: continue
     seen.add('o' + cid)
     typ = KIND.get(key[:2], 'Antiphona')

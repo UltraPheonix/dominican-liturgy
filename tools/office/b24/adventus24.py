@@ -48,6 +48,7 @@ def mem_feria(date, hour):
     if b is None: raise SystemExit('%s: the Advent feria\'s antiphon at %s not found' % (date, hour))
     i = bl.index(b); t = b['t']; pg = [b['pg']]
     while i + 1 < len(bl) and bl[i + 1]['cat'] == 'Text' and re.match(r'^[a-zæœáéíóúý]', bl[i + 1]['t']): i += 1; t = A.lines_of([dict(b, t=t), bl[i]])[0][0]; pg.append(bl[i]['pg'])
+    t = re.sub(r'\s*Vel Ant\. O\.?$', '', t)          # "Vel Ant. O." (pp. 232-235): from 17 December
     if hour == 'laud':
         adv = blocks_between(V.psec24.sections()[('f2', 'laud2')], r'^IN ADVENTU', r'^AB OCTAVA'); vb = first(adv, r'^V\. Vox clamántis'); vt = re.sub(r'\s*Ad Benedictus.*$', '', vb['t'])
     else: vb = first(S.blocks(292, 292), r'^V\. Roráte'); vt = vb['t']

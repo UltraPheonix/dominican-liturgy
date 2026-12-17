@@ -48,6 +48,13 @@ MISPRINTS = [('requiescámus in in pace', 'requiescámus in pace',
               'p. 51 (pdf 129) prints "Data Benedictione ut  u-pra dicatur" (the s not printed); the right form two lines above on '
               'the same page: "Benedicámus Dómino, ut supra"'),
              # 17 Dec 2026, each wrong form and each page of the right form seen on the images
+             ('repromissiónen accípiant', 'repromissiónem accípiant', 'pdf 1457 prints "repromissiónen"'),
+             ('dictum est: Iu duóbus', 'dictum est: In duóbus', 'p. 1484 (pdf 1560) prints "Iu", the n turned'),
+             ('hómine iníquo te dolóso', 'hómine iníquo et dolóso', 'p. 533 (pdf 611) prints "te"; the psalm itself (42, 1) has "ab hómine iníquo, et dolóso"'),
+             ('pro nobis ad Dóminus Deum', 'pro nobis ad Dóminum Deum', 'p. 1512 (pdf 1588) prints "Dóminus"; the same response has "ad Dóminum Deum nostrum" on p. 50 (pdf 128)'),
+             ('se sicut párvulu iste', 'se sicut párvulus iste', 'pdf 1716 prints "párvulu"; the next sentence has "Sicut iste párvulus"'),
+             ('incólumen ducit', 'incólumem ducit', 'pdf 1510 prints "incólumen"'),
+             ('pátimur et adjuvánte vincámus', 'pátimur te adjuvánte vincámus', 'p. 415 (pdf 493) prints "et" and a broken letter; the Breviaries of 1909 and 1962 have "te adjuvánte"'),
              ('Infírma nostris córporis', 'Infírma nostri córporis', 'p. 270 (pdf 348) prints "nostris"; the same hymn has "Infírma nostri córporis" on pdf 331, 389 and 766'),
              ('Qui autem dircérnit', 'Qui autem discérnit', 'p. 365 (pdf 443) prints "dircérnit"'),
              ('Non solve vinclis', 'Nos solve vinclis', 'p. 50* (pdf 1950) prints "Non"; the same hymn has "Nos solve vinclis" on pdf 354, 1580 and 2129'),
@@ -55,7 +62,48 @@ MISPRINTS = [('requiescámus in in pace', 'requiescámus in pace',
              ('et ornávit eum. V. Stolam glóriæ', 'et ornávit eum.\n<r>℟.</r> Stolam glóriæ', 'p. 87* (pdf 1987) prints "V." twice; the second is the response (R.), as on p. 93* and at Lauds'),
              ('munda me Dómine. V. Et ab aliénis', 'munda me Dómine.\n<r>℟.</r> Et ab aliénis', 'p. 454 (pdf 532) prints "V." twice; pdf 117, 161, 515, 523 and 536 print "R. Et ab aliénis parce servo tuo"'),
              ('Vrigo', 'Virgo', 'pdf 1678 prints "Vrigo"; the same blessing has "Virgo" on pdf 1588 and 1651'),
-             ('plorátus et ulutátus', 'plorátus et ululátus', 'p. 293 (pdf 371) prints "ulutátus"')]
+             ('plorátus et ulutátus', 'plorátus et ululátus', 'p. 293 (pdf 371) prints "ulutátus"'),
+             # 17 Dec 2026, proofreading: each read on the page image
+             ('et Aqno inceptúrus', 'et Agno inceptúrus', 'pdf 1523 prints "Aqno" (the q for a g)'),
+             ('Obtuléruut sacrifícium', 'Obtulérunt sacrifícium', 'pdf 1840 prints "tuléruut" (a turned letter)'),
+             ('Qæsívit lanam', 'Quæsívit lanam', 'pdf 2020 prints "Qæsívit" (the u left out; Prov. 31, 13)'),
+             ('per Unigéntium tuum', 'per Unigénitum tuum', 'pdf 680 prints "Unigéntium" (two letters changed about)'),
+             ('sánguinem innocéntem condemnábuut', 'sánguinem innocéntem condemnábunt', 'pdf 646 prints "condemnábuut" (a turned letter; Ps. 93, 21)'),
+             ('nihil vitále demóstrant', 'nihil vitále demónstrant', 'pdf 505 prints "demóstrant" (the n left out)'),
+             ('multis magnísqne', 'multis magnísque', 'pdf 1184 prints "magnísqne" (a turned letter)'),
+             ('meæ pugnavéruut', 'meæ pugnavérunt', 'pdf 1650 prints "pugnavéruut" (a turned letter; Cant. 1, 5)'),
+             ('cujus immolatióne pópolus', 'cujus immolatióne pópulus', 'pdf 604 prints "pópolus" (an o for the u)'),
+             ('ita vives, qnemádmodum', 'ita vives, quemádmodum', 'pdf 1152 prints "qnemádmodum" (a turned letter)'),
+             ('in fratrem reeépto', 'in fratrem recépto', 'pdf 1496 prints "reeépto" (an e for the c)'),
+             ('relíquias, snmma cum', 'relíquias, summa cum', 'pdf 1383 prints "snmma" (a turned letter)'),
+             ('Dómine Christum súminus', 'Dómine Christum súmimus', 'pdf 805 prints "súminus" (an n for the m)'),
+             ('aut singílátim aut', 'aut singilátim aut', 'pdf 2136 prints "singílátim" (two accents)'),
+             ('recéssit ad oriénte', 'recéssit ab oriénte', 'pdf 532 prints "ad oriénte" (Gen. 13, 11; the Breviary of 1909 has "ab oriénte")'),
+             ('* Assátus grátias ego', '* Assátus grátias ago', 'pdf 1580 prints "ego" (the Breviary of 1909 has "grátias ago")'),
+             ('Mundi lampas præfúlgid sancte', 'Mundi lampas præfúlgida sancte', 'pdf 1764 prints "præfúlgid" (the last letter not printed; the Breviary of 1909 has "præfúlgida")'),
+             ('per carnem Natívitatis líberet', 'per carnem Natívitas líberet', 'pdf 345 prints "Natívitatis" (the Breviary of 1909 has "Natívitas")'),
+             ('post illam quasí investigátor', 'post illam quasi investigátor', 'pdf 1988 prints "quasí" (the book has "quasi" everywhere else)'),
+             ('Spíritús', 'Spíritus', 'pdf 1938 prints "Spíritús"; "Spíritus" on pdf 79'),
+             ('gaúdium', 'gáudium', 'pdf 1907 prints "gaúdium"; "gáudium" on pdf 92'),
+             ('régressus', 'regréssus', 'pdf 435 prints "régressus"; "regréssus" on pdf 1188'),
+             ('béata', 'beáta', 'pdf 446 prints "béata"; "beáta" on pdf 79'),
+             ('rarúm', 'rarum', 'pdf 1165 prints "rarúm"; "rarum" on pdf 580'),
+             ('inímici', 'inimíci', 'pdf 613 prints "inímici"; "inimíci" on pdf 98'),
+             ('fuérit', 'fúerit', 'pdf 715 prints "fuérit"; "fúerit" on pdf 84'),
+             ('Ascéndó', 'Ascéndo', 'pdf 755 prints "Ascéndó"; "Ascéndo" on pdf 738'),
+             ('prædicátione', 'prædicatióne', 'pdf 1390 prints "prædicátione"; "prædicatióne" on pdf 998'),
+             ('prædicátionem', 'prædicatiónem', 'pdf 1988 prints "prædicátionem"; "prædicatiónem" on pdf 953'),
+             ('émollíret', 'emollíret', 'pdf 1569 prints "émollíret"; two accents on one word'),
+             ('nobílíssima', 'nobilíssima', 'pdf 1703 prints "nobílíssima"; "nobilíssima" on pdf 1403'),
+             ('ætérnitátis', 'æternitátis', 'pdf 1742 prints "ætérnitátis"; "æternitátis" on pdf 306'),
+             ('tradúxít', 'tradúxit', 'pdf 1799 prints "tradúxít"; "tradúxit" on pdf 230'),
+             ('honórífice', 'honorífice', 'pdf 1822 prints "honórífice"; "honorífice" on pdf 1049'),
+             ('hæréticí', 'hærétici', 'pdf 499 prints "hæréticí"; "hærétici" on pdf 499'),
+             ('inítiári', 'initiári', 'pdf 1872 prints "inítiári"; two accents on one word'),
+             ('crucifígerétur', 'crucifigerétur', 'pdf 1038 prints "crucifígerétur"; "crucifigerétur" on pdf 659'),
+             ('humíliábit', 'humiliábit', 'pdf 304 prints "humíliábit"; "humiliábit" on pdf 205'),
+             ('adólescéntia', 'adolescéntia', 'pdf 323 prints "adólescéntia"; "adolescéntia" on pdf 526'),
+             ('inténdens in cætum', 'inténdens in cælum', 'pdf 351 prints "cæ-tum"; the same responsory has "inténdens in cælum" on pdf 355 (Act. 7, 55)')]
 def misprints(t):
     """the text with the book's misprints corrected, and the notes"""
     notes = []
@@ -133,6 +181,14 @@ def en24(kind, body):
     global _E24
     if _E24 is None:
         _E24 = json.load(open(EN24, encoding='utf-8'))['lines'] if os.path.exists(EN24) else {}
+        for k, v in list(_E24.items()):        # the English filed under a Latin line whose reading was corrected since: found under the corrected line too
+            la = v.get('la', '')
+            try: x = misprints(slips24.fix(slips24.rubrics(slips24.signs(la)[0])[0])[0])[0]
+            except Exception: continue
+            if x == la or '\n' in x: continue
+            if k[0] in 'hr': y = re.sub(r'</?[hr]>', '', x)
+            else: y = re.sub(r'^<r>[^<]*</r> ?', '', x)
+            _E24.setdefault(k[:2] + plainl(re.sub(r'</?c>', '', y)), v)
     e = _E24.get(kind + '|' + plainl(re.sub(r'</?c>', '', body)))
     if e is None: return None
     en = e['en']
@@ -169,6 +225,7 @@ def english(la, read=None):
         need += 1
         k = plainl(body)
         e = own.get(k)
+        if e is not None and 'English in preparation' in e: e = None          # a former file's own gap is not its English
         if re.match(r'^<n>', body):
             e = en24('n', body)
             out.append(pre + '<n>%s</n>' % (e if e is not None else EN_PREP)); continue
@@ -284,12 +341,17 @@ class Day:
         la, sg = slips24.signs(la)
         la, cut = slips24.rubrics(la)                              # the rubrics printed after a piece are not its text
         la, fx = slips24.fix(la); fixed += sg + fx                      # whole words corrected against the page
+        la, sg = slips24.signs(la); fixed += sg                         # once more: a sign beside a word that was only now set right
         la, mis = misprints(la)
         if missing:
             self.n['missing'] += 1
         else:
             self.n['eye' if eye else 'machine'] += 1
+        head_ = la.startswith('<n>Deinde, nisi Preces dicendæ fuerint') and hour == 'Prima'          # the heading of the Confíteor, as on the other days
         if en is None: en = english(la, read_)[0]
+        if head_:
+            la = '<h>Confiteor</h>\n' + la
+            if not en.startswith('<h>'): en = '<h>I Confess</h>\n' + en
         if EN_GUARD: en = en_guard(la, en)                         # SHARED (f1b): never Latin in the English column (deferred)
         li, ei = hid(self.date + hour + la), hid(self.date + hour + 'en' + en)
         self.b[li] = la; self.b[ei] = en
@@ -820,8 +882,7 @@ def vesp_feria(day, sec, e, f, col, colpg, T):
     la, en, pg, r = psalm_rows(mk, ot, oa['pg'])
     vel = first(T, r'^Ad Magnificat Ant\..*Vel Ant\. O\.?$')
     if vel:   # the feria prints its own antiphon "Vel Ant. O." (Ember Friday, p. 237): from 17 Dec. the O antiphon (p. 238)
-        la = '<n>Vel Ant. O. (p. %s): from 17 December the O antiphon of the day (p. 238)</n>\n' % S.pnum(vel['pg']) + la
-        en = '<n>%s</n>\n' % EN_PREP + en; pg = pg + [vel['pg']]
+        pg = pg + [vel['pg']]
     day.add(H, '<h>Canticum: Magnificat</h>\n' + la, pg + [316], en='<h>Canticle: Magnificat</h>\n' + en)
     np = first(S.blocks(316, 316), r'^¶ Debent sequentes')
     day.add(H, '<n>Et tunc in Vesperis nec Preces dicantur nec prostrationes fiant, etiam si Officium de Feria fuerit.</n>', [np['pg']])
@@ -1068,6 +1129,7 @@ def engine(year):
     return {d['date']: d for d in json.loads(r.stdout)}
 
 def title(e, date):
+    if re.match(r'^Adv[1-4]$', e['title'] or ''): return 'Dominica %s Adventus' % ('I', 'II', 'III', 'IV')[int(e['title'][3]) - 1]          # the engine's key, not a title
     if e['title']: return e['title']
     d = datetime.date.fromisoformat(date)
     # SHARED (advent helper, 16 Dec 2026): the IV Sunday of Advent (p. 241, pdf 319) and the Vigil of Christmas (p. 248, pdf 326)

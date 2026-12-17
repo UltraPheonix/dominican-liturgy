@@ -225,7 +225,13 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
 - [x] The 1954 Office for the whole year: 212 new days (Advent, 31 Dec, 2-3 Jan, 3-4 Feb, Our Lady's Common and feasts, feasts of the Lord and the Angels, Holy Week,
       Easter and Pentecost octaves, Ascension, Trinity, Corpus Christi, Dedication, All Saints and All Souls, octaves, saints to 31 Dec 2027); the Memoriae
       that were "in præparatione"; the live days corrected against the page — done 17 Dec 2026, v538. Live 1954: 367 of 380 days.
-- [ ] The 13 days left wait for Joseph's answers (NOW.md § 4-5): 27 Apr, 3-11 June, 27 July, 2-3 Sept 2027.
+- [x] The whole 1954 text set beside the 1909 and 1962 Breviaries, the Vulgate and the Antiphonary of 1933 (tools/check/witness54.py) and proofread by
+      a helper: some 700 words, 49 responsories (their star or verse), the octave Memoriae on the new days, the Evangelists' Common, Ash Wednesday
+      evening, Assumption Compline and others corrected, each on its page; Duet's English (PR 25-31) taken in — done 17 Dec 2026, v539.
+- [ ] The 13 days left (NOW.md § 4-5): 3-4 June can be built (supplement of 1948); the others wait for Joseph's answers: 27 Apr, 5-11 June, 27 July, 2-3 Sept 2027.
+- [ ] **Joseph 17 Dec, 17:18: quality control run of both Offices, "like the mass in terms of quality and consistency".** Nothing abbreviated (cues,
+      conclusions, Glória written out); antiphons in full; rubrics where they apply and no stray ones; options (priest / no priest, alone / choir, Paschaltide)
+      the same in every Hour; Latin and English line by line alike; Glória Patri indented like the psalm verses; the look the same everywhere.
 - [ ] **Joseph 16 Dec, 23:12: weekly full check.** When steps 1-4 of the 16 Dec plan are done (Dec-Jan fixed and pushed;
       saints builder for the whole year; build_all + whole-year build on the laptop; Sundays and ferias per annum), create a
       scheduled task, Wednesday night (Europe/Rome), that runs all five steps of RULES.md § 3 on the coming Sunday-Saturday,
@@ -323,6 +329,9 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       one Orémus p. 31; Pretiosa prayer split p. 20), dry-tested; full rebuild, EN-LATIN, en_corpus.json and the rest: NOW.md § 4.
 
 ## 7. Chant for both Offices
+- [x] Chant tied to the words for both Offices (tools/chant/match_offices.py): about 1,200 more texts have their Dominican chant (antiphons outside Matins 1,550 of 1,698;
+      hymns 218 of 248; short responsories 382 of 405); 45 letter slips of GregoBase corrected; 35 words that differ in the Antiphonary noted — done 17 Dec 2026, v539.
+- [ ] Compare the NOTES of the GregoBase scores with the scan of the 1933 Antiphonary (Joseph 17 Dec: "Did you proofread the chants?").
 - [ ] Lauds–Compline chant first: GregoBase Dominican scores as they are, the 1862 Antiphonary (chant reader) for the rest.
 - [ ] Re-run fix_initials.py for the chant drafts now that volume 2 is read.
 - [ ] Check the chant reader's 1,917 chants not in GregoBase (Chants_not_in_GregoBase_t1/t2.pdf on the laptop).

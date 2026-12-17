@@ -171,6 +171,10 @@
   // communis; 5 Duplex; 6 Semiduplex; 7 Simplex; 8 simple octave day; 9 day within a solemn octave; 10 within a simple octave;
   // 11 major feria; 12 Saturday Office of Our Lady; 13 octave day of three lessons; 14 three lessons; 15 octave day "solius
   // memoriae"; 16 Memoria (Vespers and Lauds); 17 Memoria (Lauds only); 18 the Cross in Paschaltide; 19 Our Lady on Sundays
+  var LAUDS_MEM = {'0503': /Alexandri/, '0510': /Gordiani/, '0616': /Quirici/, '0702': /Processi/, '0723': /Apollinaris/, '0724': /Christinæ/, '0725': /Christophori/,
+    '0728': /Nazarii/, '0729': /Felicis/, '0801': /Mac+hab/, '0806': /X[yi]sti/, '0807': /Donati/, '0808': /Cyriaci/, '0811': /Tiburtii/, '0814': /Eusebii/, '0818': /Agapiti/,
+    '0822': /Timothei/, '0829': /Sabinæ/, '0830': /Felicis/, '0915': /Nicomedis/, '1002': /Leodegarii/, '1007': /Sergii/, '1031': /Quintini/, '1111': /Mennæ/, '1114': /Britii/,
+    '1129': /Saturnini/};
   function orderOf(x) {
     if (x.kind === 'sunday' || /Vigilia Epiph/.test(x.title)) return 1;
     if (x.kind === 'octave' && PRIV.test(x.key || '')) return 2;
@@ -227,6 +231,18 @@
       var x = {kind: c.kind, key: c.key, title: c.title, rank: c.rank, grade: c.okind === 'octave' || c.okind === 'octday' || /^Octava /.test(c.title || '') ? gradeOf(c) : ''};
       if (c.okind === 'octday') x.kind = 'octday';
       x.order = orderOf(x);
+      // the feasts of which only the Lauds have a Memoria: "In Laudibus Memoria" in the Proper of the Saints, "Memoria in L." in the
+      // Kalendarium (pp. [6]-[15]); § XXXIII.1 (p. [43]) 17 "de Festo solius Memoriæ in Laudibus tantum" (Ordo 1944, 7 Aug.: "VF. a
+      // cap. seq., m. praec. et oct.", no S. Cyriacus); 17 Dec 2026
+      if (c.kind === 'memoria' && LAUDS_MEM[md0] && LAUDS_MEM[md0].test(x.title)) { x.order = 17; x.laudsOnly = true; }
+      // three lessons and "solius Memoriæ" are omitted with their Memoria "in diebus Ascensionis, Pentecostes, Trinitatis, et Corporis
+      // Christi, usque ad eorum Octavas inclusive" (§ XV.5, p. [25]; § XIV.2; § XXVI.3, p. [30]); so too in the octave of the Sacred
+      // Heart (Ordo 1944: 19 May S. Pudentiana, 9 June SS. Primus and Felicianus, 18-19 June: "hoc anno nihil fit")
+      var fe = fromEaster(d);
+      if (x.order >= 13 && x.order <= 17 && (fe >= 39 && fe <= 46 || fe >= 49 && fe <= 75)) return;
+      // Monday and Tuesday of Pentecost, I class: nothing of the feasts up to Totum Duplex (§ XVI.4, p. [26]: "Omittitur Festum Simplex et
+      // ejus Memoria ... Feria II et III Paschæ et Pentecostes"; p. [37]; Ordo 1944, 30 May: "De B. Andrea Franchi hoc anno nihil fit")
+      if ((fe === 50 || fe === 51) && x.kind === 'feast' && x.order >= 4) return;
       // § XXXII.1 b (p. [41]): in a Totum Duplex I classis, the Sunday, a privileged octave, the Vigil of the Epiphany and a major
       // feria are commemorated; Totum Duplex communis to Simplex at Lauds only; in the primary feasts of the Lord of the I class
       // of the universal Church not even those
@@ -267,7 +283,7 @@
     var f = fromEaster(d);
     // ("diebus infra Octavam Solemnem": also on a feast kept within it, § XXVI.2 p. [30]; audit 16 Dec 2026)
     if (f >= 7 && f < 38 && !/^(TD1|TD2|TD|D|OCTD)$/.test(cel.cls) && !cel.inSolOct &&
-        !(d.getDay() === 0 && out.some(function (x) { return x.order === 4 || x.order === 5; })))
+        !(d.getDay() === 0 && f !== 7 && out.some(function (x) { return x.order === 4 || x.order === 5; })))          // "Dominicis post Octavam Paschæ": not Low Sunday, which has it always (p. 619, pdf 697: "Postea fiat Memoria de Cruce")
       out.push({kind: 'cross', title: 'De Cruce', order: 18});
     // § XXXII.9 (p. [42]-[43]): Our Lady on Sundays when the Sunday is kept (not within solemn octaves and those of Our Lady and on
     // their octave days, nor when a Totum Duplex communis or Duplex is commemorated), and from the octave day of St Stephen to
@@ -316,6 +332,9 @@
     if (!b) { r.cite = 'the following Office has no I Vespers'; addMem(r, nxt, 'next'); return r; }
     if (!a) { r.of = 'next'; r.how = /^(TD1|TD2|TD)$/.test(nxt.cls) ? 'integral' : 'capitulo'; r.cite = '§ XV.1 / § XXI.2: the Office of the day ends at None'; return r; }
     var nc = nobility(cur, nxt), nn = nobility(nxt, cur);
+    // Ash Wednesday gives its Vespers to a following Office of nine lessons like the other major ferias: its Vespers print "Si Vesperæ
+    // de Feria non fuerint, fiet de ea Memoria per Ant. Thesaurizáte" (p. 459, pdf 537); 17 Dec 2026
+    if (cur.key === '5aw') nc = 2;
     // § XXXI.6 (p. [40]): a Totum Duplex communis or Duplex after the octave day of the Epiphany, the Ascension or a solemn octave
     // has only a Memoria in its I Vespers
     if (cur.cls === 'OCTD' && (/^(Epi|Asc)/.test(cur.key || '') || /solemn/.test(cur.grade)) && /^(TD|D)$/.test(nxt.cls)) nn = -1;
@@ -400,6 +419,9 @@
       var md = mmdd(d);
       if (md >= '1217' && md <= '1223') out.vesperae = false;
     }
+    // a feast of three lessons ends at None and the Vespers are of the feria: "Preces dicuntur in Vesperis ... cum de Feria agitur" (§ XLII.1,
+    // p. [47]; § XV.1, p. [25]), not in Paschaltide nor on Saturday (§ XLII.2, 5); 17 Dec 2026
+    if (cel.cls === '3L' && vespOf === 'none' && !pasch && !sat && !memD) out.vesperae = true;
     // § XLII.4 (p. [47]): at Prime and Compline daily, except on Sundays, Duplex feasts and above, every day of the solemn and
     // most solemn octaves and within them even on a feast or simple octave kept in them; § XLII.5: not within the privileged
     // octave of the Epiphany; § XV.1, XVI.1, XVII (p. [25]-[26]): feasts of three lessons, Simplex, Semiduplex have them;

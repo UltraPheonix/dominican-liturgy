@@ -1,292 +1,2067 @@
 [
-["145:2", 3, " ejus, 2 spes e", " ejus, † spes e", 123, "the sign of the flex"],
-["145:2", 4, "culum, 2 facit ", "culum, † facit ", 123, "the sign of the flex"],
-["145:2", 7, "venas, 2 pupíll", "venas, † pupíll", 123, "the sign of the flex"],
-["145:2", 8, "sæcula 2 Deus t", "sæcula † Deus t", 123, "the sign of the flex"],
-["6:2", 5, "u meo, ⁹ lavábo", "u meo, † lavábo", 168, "the sign of the flex"],
-["7:2", 4, "éndat, ⁹ et con", "éndat, † et con", 169, "the sign of the flex"],
-["34:1", 8, "nórat: ṣ et cáp", "nórat: † et cáp", 170, "the sign of the flex"],
-["56:2", 10, "a mea, ⁴ exsúrg", "a mea, † exsúrg", 206, "the sign of the flex"],
-["57:2", 2, "vulva, ⁴ erravé", "vulva, † erravé", 207, "the sign of the flex"],
-["57:2", 10, " homo: ⁴ Si úti", " homo: † Si úti", 207, "the sign of the flex"],
-["68:2", 3, "amans, ǒ raucæ ", "amans, † raucæ ", 216, "the sign of the flex"],
-["68:14", 2, " aquæ, ǒ neque ", " aquæ, † neque ", 216, "the sign of the flex"],
-["97:1", 7, "ómini: ṣ. moveát", "ómini: † moveát", 218, "the sign of the flex"],
-["97:1", 8, " manu, ṣ. sinul", " manu, † simul", 218, "the sign of the flex"],
-["77:1", 8, " suam, ⁹ et non", " suam, † et non", 234, "the sign of the flex"],
-["77:59", 11, " suum, ṣ et sús", " suum, † et sús", 237, "the sign of the flex"],
-["78:1", 0, " tuam, ṣ pollué", " tuam, † pollué", 237, "the sign of the flex"],
-["98:1", 2, "magno: ṣ quónia", "magno: † quónia", 240, "the sign of the flex"],
-["98:1", 4, "strum, ṣ et ado", "strum, † et ado", 240, "the sign of the flex"],
-["98:1", 9, "strum, ⁴ et ado", "strum, † et ado", 240, "the sign of the flex"],
-["142:1", 0, " meam: ⁴ áuribu", " meam: † áuribu", 241, "the sign of the flex"],
-["142:1", 4, "uórum, ⁴ meditá", "uórum, † meditá", 241, "the sign of the flex"],
-["C:canticum_habacuc", 11, "ómine? 2 aut in", "ómine? † aut in", 245, "the sign of the flex"],
-["C:canticum_habacuc", 14, "terræ: 2 vidéru", "terræ: † vidéru", 245, "the sign of the flex"],
-["1:1", 2, "témppore", "témpore", 80],
-["2:1", 8, "figuli", "fíguli", 81],
-["2:1", 8, "confringes", "confrínges", 81],
-["2:1", 9, "intelliġite", "intellígite", 81],
-["2:1", 9, "judicáti", "judicátis", 81],
-["2:1", 11, "disciplinam", "disciplínam", 81],
-["2:1", 11, "pereáti", "pereátis", 81],
-["2:1", 12, "confidunt", "confídunt", 81],
-["3:2", 0, "tribulant", "tríbulant", 81],
-["3:2", 1, "anímæ", "ánimæ", 81],
-["3:2", 5, "millia", "míllia", 81],
-["3:2", 7, "benedictio", "benedíctio", 81],
-["8:2", 3, "Junam", "lunam", 82],
-["8:2", 4, "filius", "fílius", 82],
-["9:12", 1, "requúrens", "requírens", 83],
-["9:12", 1, "ságuinem", "sánguinem", 83],
-["77:42", 2, "ságuinem", "sánguinem", 236],
-["93:12", 9, "ságuinem", "sánguinem", 272],
-["9:12", 3, "filiæ", "fíliæ", 83],
-["9:12", 4, "infixæ", "infíxæ", 83],
-["37:2", 1, "infixæ", "infíxæ", 173],
-["9:12", 9, "conspectu", "conspéctu", 83],
-["9:12", 10, "Constitue", "Constítue", 83],
-["9:22", 1, "comprendúntur", "comprehendúntur", 84],
-["9:22", 4, "illius", "illíus", 84],
-["9:33", 4, "illius", "illíus", 84],
-["9:33", 5, "illius", "illíus", 84],
-["9:22", 8, "interficiat", "interfíciat", 84],
-["9:22", 11, "humíliábit", "humiliábit", 84],
-["9:22", 12, "videat", "vídeat", 84],
-["9:33", 6, "præparationíonem", "præparatiónem", 84],
-["9:33", 7, "húmi", "húmili", 84],
-["10:2", 0, "confío", "confído", 84],
-["10:2", 1, "sagittent", "sagíttent", 85],
-["92:1", 1, "firmàvit", "firmávit", 87],
-["92:1", 2, "extunc", "ex tunc", 87],
-["92:1#1", 2, "extunc", "ex tunc", 103],
-["92:1", 6, "credibilia", "credibília", 87],
-["C:canticum_trium_puerorum", 8, "fúgura", "fúlgura", 88],
-["50:3", 5, "peccáti", "peccátis", 92],
-["50:3", 9, "peccáti", "peccátis", 92],
-["50:3#3", 5, "peccáti", "peccátis", 194],
-["50:3#3", 9, "peccáti", "peccátis", 194],
-["50:3#4", 5, "peccáti", "peccátis", 200],
-["50:3#4", 9, "peccáti", "peccátis", 200],
-["50:3", 12, "principali", "principáli", 92],
-["C:canticum_trium_puerorum#1", 2, "supergloríósus", "supergloriósus", 94],
-["117:1#1", 3, "timet", "timent", 101, "printed \"timet\"; the same psalm elsewhere in the book prints \"timent\""],
-["118:1", 5, "mandáts", "mandátis", 102],
-["118:1", 9, "mandáts", "mandátis", 102],
-["118:1", 14, "mandáts", "mandátis", 102],
-["118:17", 4, "mandáts", "mandátis", 102],
-["118:1", 10, "pecem", "peccem", 102],
-["118:17", 12, "iniquitatis", "iniquitátis", 103],
-["93:12", 8, "iniquitatis", "iniquitátis", 272],
-["118:1#1", 4, "justificationes", "justificatiónes", 103],
-["118:49", 5, "justificationes", "justificatiónes", 111],
-["118:1#1", 5, "mandatis", "mandátis", 103],
-["118:1#1", 6, "directionóne", "directióne", 103],
-["118:1#1", 8, "adolescénior", "adolescéntior", 103],
-["118:1#1", 9, "exquisivi", "exquisívi", 104],
-["118:17#1", 12, "iniquitātis", "iniquitátis", 104],
-["118:17#1", 12, "misérére", "miserére", 104],
-["118:17#1", 13, "veritātis", "veritátis", 104],
-["118:17#2", 3, "consideráre", "desideráre", 105],
-["118:17#2", 11, "prætædio", "præ tædio", 106],
-["118:33", 3, "inavarítiam", "in avarítiam", 110],
-["118:33", 14, "mandátiis", "mandátis", 110],
-["118:65", 1, "mand侧面", "mandátis", 111],
-["118:65", 13, "mand侧面", "mandátis", 111],
-["118:65", 2, "humiárer", "humiliárer", 111],
-["118:65", 10, "humiásti", "humiliásti", 111],
-["118:81", 3, "persequentibus", "persequéntibus", 113],
-["7:2", 0, "persequentibus", "persequéntibus", 169],
-["118:97", 7, "iniquitátiis", "iniquitátis", 113],
-["118:113", 3, "expectatióne", "exspectatióne", 114],
-["118:113", 5, "discedentes", "discedéntes", 114],
-["118:113", 6, "deléxi", "diléxi", 114, "printed \"deléxi\"; \"diléxi\" vv. 47, 163"],
-["118:129", 0, "Mídeo", "Ídeo", 115],
-["111:1", 6, "imimícos", "inimícos", 118],
-["112:1", 1, "benedictum", "benedíctum", 119],
-["112:1#1", 1, "benedictum", "benedíctum", 123],
-["113:1", 0, "Inéxitu", "In éxitu", 119],
-["113:1", 1, "Iṣraël", "Israël", 119],
-["C:canticum_b_mariae_v_lucae_i", 4, "timétibus", "timéntibus", 125],
-["90:1", 5, "sagitta", "sagítta", 128],
-["90:1", 5, "perambulante", "perambulánte", 128],
-["17:2", 4, "iniquitáts", "iniquitátis", 138],
-["17:17", 9, "ínocens", "ínnocens", 139],
-["17:17", 11, "óctulos", "óculos", 139],
-["17:36", 0, "protectiōnem", "protectiónem", 140],
-["17:36", 9, "Génium", "Géntium", 140],
-["19:2", 4, "salutárituo", "salutári tuo", 141],
-["20:2", 10, "consilia", "consília", 141],
-["29:2", 12, "mísértus", "misértus", 142],
-["5:2", 0, "intélige", "intéllige", 143],
-["5:2", 14, "voluntáti", "voluntátis", 144],
-["106:15", 15, "voluntáti", "voluntátis", 263],
-["28:1", 4, "confringétis", "confringéntis", 144],
-["28:1", 6, "intercidétis", "intercidéntis", 144],
-["50:3#1", 5, "peccatis", "peccátis", 145],
-["50:3#1", 9, "peccatis", "peccátis", 145],
-["50:3#2", 5, "peccatis", "peccátis", 179],
-["50:3#5", 9, "peccatis", "peccátis", 221],
-["50:3#6", 5, "peccatis", "peccátis", 243],
-["50:3#6", 9, "peccatis", "peccátis", 243],
-["140:1", 3, "peccatis", "peccátis", 255],
-["50:3#7", 5, "peccatis", "peccátis", 267],
-["50:3#1", 17, "humiliatum", "humiliátum", 146],
-["C:canticum_zachariae_luc_i", 9, "remisiónem", "remissiónem", 151],
-["23:1", 0, "plenitudo", "plenitúdo", 151],
-["18:2", 1, "scientiam", "sciéntiam", 152],
-["26:7", 6, "áimas", "ánimas", 154],
-["73:1", 2, "hæreditáti", "hæreditátis", 228],
-["104:1", 10, "hæreditáti", "hæreditátis", 258],
-["C:canticum_moysis_deut_32_1_43", 11, "hæreditáti", "hæreditátis", 269],
-["30:2", 5, "veritatis", "veritátis", 157],
-["114:1", 0, "orationis", "oratiónis", 163],
-["6:2", 1, "sana mea", "sana me", 168],
-["6:2", 8, "succépit", "suscépit", 169],
-["6:2", 9, "conturbentur", "conturbéntur", 169],
-["7:2", 3, "décidéam", "décidam", 169],
-["7:11", 7, "psalam", "psallam", 169],
-["145:2#2", 0, "psalam", "psallam", 202],
-["36:1", 2, "divítis", "divítiis", 172],
-["36:16", 2, "imaculatórum", "immaculatórum", 172],
-["36:16", 10, "cómodat", "cómmodat", 172],
-["36:30", 9, "tribulaciónis", "tribulatiónis", 173],
-["37:12", 6, "commovétur", "commovéntur", 174],
-["38:2", 8, "imagine", "imágine", 175],
-["38:2", 10, "exspetátio", "exspectátio", 175],
-["C:canticum_tobiae", 7, "captivitatis", "captivitátis", 177],
-["134:1", 12, "memoríale", "memoriále", 178],
-["134:1#1", 3, "possessionem", "possessiónem", 180],
-["24:1", 5, "misricordiárum", "misericordiárum", 182],
-["24:8", 1, "judicio", "judício", 182],
-["24:15", 1, "misrére", "miserére", 182],
-["41:7", 1, "invocat", "ínvocat", 185],
-["41:7", 6, "exprobavérunt", "exprobravérunt", 185, "printed \"exprobavérunt\"; \"exprobravérunt\" in Ps. 88, 52"],
-["43:2", 2, "dispédidit", "dispérdidit", 186],
-["126:1", 2, "manducátsi", "manducátis", 188],
-["11:2", 2, "universa", "univérsa", 188],
-["44:11", 0, "filia", "fília", 191],
-["45:2", 3, "lætificat", "lætíficat", 191],
-["47:2", 8, "nomem", "nomen", 192, "printed \"nomem\""],
-["48:14", 8, "eset", "esset", 193],
-["49:1", 1, "ocásum", "occásum", 193],
-["49:1", 13, "sanguinem", "sánguinem", 194],
-["49:16", 0, "enáras", "enárras", 194],
-["49:16#1", 0, "enáras", "enárras", 196],
-["50:3#3", 18, "Jerúalem", "Jerúsalem", 195],
-["50:3#5", 18, "Jerúalem", "Jerúsalem", 221],
-["78:1", 0, "Jerúalem", "Jerúsalem", 237],
-["49:1#1", 4, "Advocávit", "Advocábit", 195, "printed \"Advocávit\"; \"Advocábit\" in the same psalm, p. 115 (pdf 193)"],
-["49:16#1", 2, "currebas", "currébas", 196],
-["64:2", 6, "potétia", "poténtia", 198],
-["C:canticum_iudith_iudith_16_15_21", 1, "superráre", "superáre", 198],
-["64:2#1", 10, "genimina", "genímina", 201],
-["64:2#1", 11, "benignitáti", "benignitátis", 201],
-["100:1#1", 0, "Misercórdiam", "Misericórdiam", 201],
-["25:1", 3, "vanitáti", "vanitátis", 203],
-["53:3#1", 1, "pécipe", "pércipe", 204],
-["53:3#1", 6, "superinimícos", "super inimícos", 204],
-["56:2", 10, "cíthar", "cíthara", 207],
-["57:2", 0, "Sì", "Si", 207],
-["57:2", 7, "auferréntur", "auferéntur", 207],
-["58:2", 2, "animam", "ánimam", 208],
-["58:12", 2, "superbia", "supérbia", 208],
-["58:12", 9, "psal", "psallam", 208],
-["59:3", 3, "significationem", "significatiónem", 208],
-["59:3", 12, "Deofaciémus", "Deo faciémus", 209],
-["127:1", 2, "abundans", "abúndans", 209],
-["131:1", 7, "sanctificationis", "sanctificatiónis", 210],
-["61:2", 9, "áfluant", "áffluant", 213],
-["67:12", 2, "dormiáti", "dormiátis", 214],
-["67:12", 6, "millibus", "míllibus", 215],
-["67:25", 10, "ascédit", "ascéndit", 215],
-["68:14", 10, "scandalum", "scándalum", 217],
-["97:1", 3, "veritáti", "veritátis", 218],
-["97:1", 3, "dórui", "dómui", 218],
-["97:1", 6, "psalni", "psalmi", 218],
-["97:1", 8, "Flúina", "Flúmina", 218],
-["35:2", 11, "superbiæ", "supérbiæ", 220],
-["35:2#1", 11, "superbiæ", "supérbiæ", 223],
-["35:2", 12, "operantur", "operántur", 220],
-["146:1#1", 7, "núbus", "núbibus", 220],
-["89:1#1", 3, "prætiit", "prætériit", 222],
-["89:1#1", 16, "humíásti", "humiliásti", 222],
-["146:1#2", 10, "volluntátem", "voluntátem", 224],
-["146:1#2", 10, "erite", "erit", 224],
-["71:9", 11, "majestáti", "majestátis", 226],
-["72:10", 1, "scientia", "sciéntia", 227],
-["138:1", 4, "scientia", "sciéntia", 253],
-["72:10", 7, "intéligam", "intélligam", 227],
-["72:18", 1, "defacérunt", "defecérunt", 227],
-["72:18", 4, "junéntum", "juméntum", 227],
-["73:1", 4, "solemnitáti", "solemnitátis", 228],
-["73:18", 1, "béstisánimas", "béstiis ánimas", 228],
-["73:18", 4, "impropiórum", "improperiórum", 228],
-["74:2", 5, "quónia", "quóniam", 229],
-["75:8", 4, "onnes", "omnes", 230],
-["77:32", 1, "festinationióne", "festinatióne", 236],
-["77:32", 6, "pecátis", "peccátis", 236],
-["77:42", 7, "tribuaciónem", "tribulatiónem", 236],
-["77:42", 13, "distributionis", "distributiónis", 236],
-["78:1", 14, "generationem", "generatiónem", 238],
-["80:2", 2, "solemnitátiis", "solemnitátis", 238],
-["80:2", 6, "tempestátiis", "tempestátis", 238],
-["84:2", 9, "timentes", "timéntes", 242],
-["C:canticum_isaiae#1", 0, "absconditus", "abscónditus", 242],
-["50:3#6", 14, "sanguinibus", "sanguínibus", 244],
-["50:3#6", 16, "sacríficium", "sacrifícium", 244],
-["84:2#1", 7, "quónniam", "quóniam", 245],
-["84:2#1", 9, "timétes", "timéntes", 245],
-["C:canticum_habacuc", 9, "æternitatis", "æternitátis", 245],
-["147:1#2", 1, "filiis", "fíliis", 246],
-["147:1#2", 5, "crystallum", "crystállum", 246],
-["21:13", 7, "divísérunt", "divisérunt", 248],
-["81:1", 7, "teram", "terram", 250],
-["88:2", 5, "mirábilia", "mirabília", 251],
-["88:2", 11, "snnt", "sunt", 251, "printed \"snnt\""],
-["88:20", 8, "prærégibus", "præ régibus", 252],
-["88:39", 2, "firmaménttum", "firmaméntum", 253],
-["88:39", 3, "transéúntes", "transeúntes", 253],
-["138:14", 5, "sanguinum", "sánguinum", 254],
-["139:2", 10, "subsistent", "subsístent", 254],
-["141:2", 6, "pótio", "pórtio", 255],
-["85:1", 6, "secundum", "secúndum", 257],
-["104:1", 7, "generaciónes", "generatiónes", 258],
-["104:28", 0, "obscurrávit", "obscurávit", 259],
-["105:1", 7, "ascendentes", "ascendéntes", 260],
-["105:1", 11, "tribulantes", "tribulántes", 260],
-["105:16", 6, "confracióne", "confractióne", 261],
-["105:32", 10, "tribularétur", "tribularéntur", 261],
-["106:31", 6, "nativitáti", "nativitátis", 263],
-["149:1", 5, "gúture", "gútture", 264],
-["91:2", 5, "intéliget", "intélliget", 265],
-["91:2#1", 5, "intéliget", "intélliget", 268],
-["63:2", 0, "cun", "cum", 265],
-["91:2#1", 4, "cogitaciónes", "cogitatiónes", 268],
-["C:canticum_moysis_deut_32_1_43", 9, "Altísssimus", "Altíssimus", 269],
-["C:canticum_moysis_deut_32_1_43", 45, "suburbanis", "suburbánis", 270],
-["C:canticum_moysis_deut_32_1_43", 54, "commedébant", "comedébant", 270],
-["150:1#1", 1, "virtútíbus", "virtútibus", 271],
-["101:2", 10, "aliisísti", "allisísti", 274],
-["103:1", 0, "Bènedic", "Bénedic", 275],
-["103:1", 6, "vestiménttum", "vestiméntum", 275],
-["103:13", 1, "jumétis", "juméntis", 275],
-["143:9", 3, "juventíte", "juventúte", 278],
-["144:1", 4, "sanctitātis", "sanctitátis", 279],
-["144:1", 6, "suavitātis", "suavitátis", 279],
-["87:2", 14, "repélis", "repéllis", 284],
-["102:1", 4, "desdérium", "desidérium", 284],
-["118:49", 8, "viii Pórtio", "Pórtio", 110, "a pencil mark in the margin"],
-["118:81", 8, "cælo. xii", "cælo.", 112, "a pencil mark in the margin"],
-["118:65", 8, "\\ Manus", "Manus", 111, "a pencil mark in the margin"],
-["15:1", 3, "conven>tícula", "conventícula", 189],
-["118:97", 6, "meo !", "meo!", 113],
-["81:1", 1, "súmitis ?", "súmitis?", 249],
-["84:2#1", 4, "extendes ira .. tuam", "extendes iram tuam", 245, "the m has not taken ink: \"ira .. tuam\""],
-["56:2", 10, "cíthar:", "cíthara:", 206],
-["30:20", 4, " :", ":", 157],
-["30:20", 5, " :", ":", 157],
-["30:20", 7, " :", ":", 157],
-["70:13", 1, "spe rábo", "sperábo", 233],
-["24:8", 4, "legem státuit et in via", "legem státuit ei in via", 182, "the book's misprint: \"et\"; the same psalm in the Officium Defunctorum, p. 155* (pdf 2053), prints \"legem státuit ei in via\""]
+[
+"145:2",
+3,
+" ejus, 2 spes e",
+" ejus, † spes e",
+123,
+"the sign of the flex"
+],
+[
+"145:2",
+4,
+"culum, 2 facit ",
+"culum, † facit ",
+123,
+"the sign of the flex"
+],
+[
+"145:2",
+7,
+"venas, 2 pupíll",
+"venas, † pupíll",
+123,
+"the sign of the flex"
+],
+[
+"145:2",
+8,
+"sæcula 2 Deus t",
+"sæcula † Deus t",
+123,
+"the sign of the flex"
+],
+[
+"6:2",
+5,
+"u meo, ⁹ lavábo",
+"u meo, † lavábo",
+168,
+"the sign of the flex"
+],
+[
+"7:2",
+4,
+"éndat, ⁹ et con",
+"éndat, † et con",
+169,
+"the sign of the flex"
+],
+[
+"34:1",
+8,
+"nórat: ṣ et cáp",
+"nórat: † et cáp",
+170,
+"the sign of the flex"
+],
+[
+"56:2",
+10,
+"a mea, ⁴ exsúrg",
+"a mea, † exsúrg",
+206,
+"the sign of the flex"
+],
+[
+"57:2",
+2,
+"vulva, ⁴ erravé",
+"vulva, † erravé",
+207,
+"the sign of the flex"
+],
+[
+"57:2",
+10,
+" homo: ⁴ Si úti",
+" homo: † Si úti",
+207,
+"the sign of the flex"
+],
+[
+"68:2",
+3,
+"amans, ǒ raucæ ",
+"amans, † raucæ ",
+216,
+"the sign of the flex"
+],
+[
+"68:14",
+2,
+" aquæ, ǒ neque ",
+" aquæ, † neque ",
+216,
+"the sign of the flex"
+],
+[
+"97:1",
+7,
+"ómini: ṣ. moveát",
+"ómini: † moveát",
+218,
+"the sign of the flex"
+],
+[
+"97:1",
+8,
+" manu, ṣ. sinul",
+" manu, † simul",
+218,
+"the sign of the flex"
+],
+[
+"77:1",
+8,
+" suam, ⁹ et non",
+" suam, † et non",
+234,
+"the sign of the flex"
+],
+[
+"77:59",
+11,
+" suum, ṣ et sús",
+" suum, † et sús",
+237,
+"the sign of the flex"
+],
+[
+"78:1",
+0,
+" tuam, ṣ pollué",
+" tuam, † pollué",
+237,
+"the sign of the flex"
+],
+[
+"98:1",
+2,
+"magno: ṣ quónia",
+"magno: † quónia",
+240,
+"the sign of the flex"
+],
+[
+"98:1",
+4,
+"strum, ṣ et ado",
+"strum, † et ado",
+240,
+"the sign of the flex"
+],
+[
+"98:1",
+9,
+"strum, ⁴ et ado",
+"strum, † et ado",
+240,
+"the sign of the flex"
+],
+[
+"142:1",
+0,
+" meam: ⁴ áuribu",
+" meam: † áuribu",
+241,
+"the sign of the flex"
+],
+[
+"142:1",
+4,
+"uórum, ⁴ meditá",
+"uórum, † meditá",
+241,
+"the sign of the flex"
+],
+[
+"C:canticum_habacuc",
+11,
+"ómine? 2 aut in",
+"ómine? † aut in",
+245,
+"the sign of the flex"
+],
+[
+"C:canticum_habacuc",
+14,
+"terræ: 2 vidéru",
+"terræ: † vidéru",
+245,
+"the sign of the flex"
+],
+[
+"1:1",
+2,
+"témppore",
+"témpore",
+80
+],
+[
+"2:1",
+8,
+"figuli",
+"fíguli",
+81
+],
+[
+"2:1",
+8,
+"confringes",
+"confrínges",
+81
+],
+[
+"2:1",
+9,
+"intelliġite",
+"intellígite",
+81
+],
+[
+"2:1",
+9,
+"judicáti",
+"judicátis",
+81
+],
+[
+"2:1",
+11,
+"disciplinam",
+"disciplínam",
+81
+],
+[
+"2:1",
+11,
+"pereáti",
+"pereátis",
+81
+],
+[
+"2:1",
+12,
+"confidunt",
+"confídunt",
+81
+],
+[
+"3:2",
+0,
+"tribulant",
+"tríbulant",
+81
+],
+[
+"3:2",
+1,
+"anímæ",
+"ánimæ",
+81
+],
+[
+"3:2",
+5,
+"millia",
+"míllia",
+81
+],
+[
+"3:2",
+7,
+"benedictio",
+"benedíctio",
+81
+],
+[
+"8:2",
+3,
+"Junam",
+"lunam",
+82
+],
+[
+"8:2",
+4,
+"filius",
+"fílius",
+82
+],
+[
+"9:12",
+1,
+"requúrens",
+"requírens",
+83
+],
+[
+"9:12",
+1,
+"ságuinem",
+"sánguinem",
+83
+],
+[
+"77:42",
+2,
+"ságuinem",
+"sánguinem",
+236
+],
+[
+"93:12",
+9,
+"ságuinem",
+"sánguinem",
+272
+],
+[
+"9:12",
+3,
+"filiæ",
+"fíliæ",
+83
+],
+[
+"9:12",
+4,
+"infixæ",
+"infíxæ",
+83
+],
+[
+"37:2",
+1,
+"infixæ",
+"infíxæ",
+173
+],
+[
+"9:12",
+9,
+"conspectu",
+"conspéctu",
+83
+],
+[
+"9:12",
+10,
+"Constitue",
+"Constítue",
+83
+],
+[
+"9:22",
+1,
+"comprendúntur",
+"comprehendúntur",
+84
+],
+[
+"9:22",
+4,
+"illius",
+"illíus",
+84
+],
+[
+"9:33",
+4,
+"illius",
+"illíus",
+84
+],
+[
+"9:33",
+5,
+"illius",
+"illíus",
+84
+],
+[
+"9:22",
+8,
+"interficiat",
+"interfíciat",
+84
+],
+[
+"9:22",
+11,
+"humíliábit",
+"humiliábit",
+84
+],
+[
+"9:22",
+12,
+"videat",
+"vídeat",
+84
+],
+[
+"9:33",
+6,
+"præparationíonem",
+"præparatiónem",
+84
+],
+[
+"9:33",
+7,
+"húmi",
+"húmili",
+84
+],
+[
+"10:2",
+0,
+"confío",
+"confído",
+84
+],
+[
+"10:2",
+1,
+"sagittent",
+"sagíttent",
+85
+],
+[
+"92:1",
+1,
+"firmàvit",
+"firmávit",
+87
+],
+[
+"92:1",
+2,
+"extunc",
+"ex tunc",
+87
+],
+[
+"92:1#1",
+2,
+"extunc",
+"ex tunc",
+103
+],
+[
+"92:1",
+6,
+"credibilia",
+"credibília",
+87
+],
+[
+"C:canticum_trium_puerorum",
+8,
+"fúgura",
+"fúlgura",
+88
+],
+[
+"50:3",
+5,
+"peccáti",
+"peccátis",
+92
+],
+[
+"50:3",
+9,
+"peccáti",
+"peccátis",
+92
+],
+[
+"50:3#3",
+5,
+"peccáti",
+"peccátis",
+194
+],
+[
+"50:3#3",
+9,
+"peccáti",
+"peccátis",
+194
+],
+[
+"50:3#4",
+5,
+"peccáti",
+"peccátis",
+200
+],
+[
+"50:3#4",
+9,
+"peccáti",
+"peccátis",
+200
+],
+[
+"50:3",
+12,
+"principali",
+"principáli",
+92
+],
+[
+"C:canticum_trium_puerorum#1",
+2,
+"supergloríósus",
+"supergloriósus",
+94
+],
+[
+"117:1#1",
+3,
+"timet",
+"timent",
+101,
+"printed \"timet\"; the same psalm elsewhere in the book prints \"timent\""
+],
+[
+"118:1",
+5,
+"mandáts",
+"mandátis",
+102
+],
+[
+"118:1",
+9,
+"mandáts",
+"mandátis",
+102
+],
+[
+"118:1",
+14,
+"mandáts",
+"mandátis",
+102
+],
+[
+"118:17",
+4,
+"mandáts",
+"mandátis",
+102
+],
+[
+"118:1",
+10,
+"pecem",
+"peccem",
+102
+],
+[
+"118:17",
+12,
+"iniquitatis",
+"iniquitátis",
+103
+],
+[
+"93:12",
+8,
+"iniquitatis",
+"iniquitátis",
+272
+],
+[
+"118:1#1",
+4,
+"justificationes",
+"justificatiónes",
+103
+],
+[
+"118:49",
+5,
+"justificationes",
+"justificatiónes",
+111
+],
+[
+"118:1#1",
+5,
+"mandatis",
+"mandátis",
+103
+],
+[
+"118:1#1",
+6,
+"directionóne",
+"directióne",
+103
+],
+[
+"118:1#1",
+8,
+"adolescénior",
+"adolescéntior",
+103
+],
+[
+"118:1#1",
+9,
+"exquisivi",
+"exquisívi",
+104
+],
+[
+"118:17#1",
+12,
+"iniquitātis",
+"iniquitátis",
+104
+],
+[
+"118:17#1",
+12,
+"misérére",
+"miserére",
+104
+],
+[
+"118:17#1",
+13,
+"veritātis",
+"veritátis",
+104
+],
+[
+"118:17#2",
+3,
+"consideráre",
+"desideráre",
+105
+],
+[
+"118:17#2",
+11,
+"prætædio",
+"præ tædio",
+106
+],
+[
+"118:33",
+3,
+"inavarítiam",
+"in avarítiam",
+110
+],
+[
+"118:33",
+14,
+"mandátiis",
+"mandátis",
+110
+],
+[
+"118:65",
+1,
+"mand侧面",
+"mandátis",
+111
+],
+[
+"118:65",
+13,
+"mand侧面",
+"mandátis",
+111
+],
+[
+"118:65",
+2,
+"humiárer",
+"humiliárer",
+111
+],
+[
+"118:65",
+10,
+"humiásti",
+"humiliásti",
+111
+],
+[
+"118:81",
+3,
+"persequentibus",
+"persequéntibus",
+113
+],
+[
+"7:2",
+0,
+"persequentibus",
+"persequéntibus",
+169
+],
+[
+"118:97",
+7,
+"iniquitátiis",
+"iniquitátis",
+113
+],
+[
+"118:113",
+3,
+"expectatióne",
+"exspectatióne",
+114
+],
+[
+"118:113",
+5,
+"discedentes",
+"discedéntes",
+114
+],
+[
+"118:113",
+6,
+"deléxi",
+"diléxi",
+114,
+"printed \"deléxi\"; \"diléxi\" vv. 47, 163"
+],
+[
+"118:129",
+0,
+"Mídeo",
+"Ídeo",
+115
+],
+[
+"111:1",
+6,
+"imimícos",
+"inimícos",
+118
+],
+[
+"112:1",
+1,
+"benedictum",
+"benedíctum",
+119
+],
+[
+"112:1#1",
+1,
+"benedictum",
+"benedíctum",
+123
+],
+[
+"113:1",
+0,
+"Inéxitu",
+"In éxitu",
+119
+],
+[
+"113:1",
+1,
+"Iṣraël",
+"Israël",
+119
+],
+[
+"C:canticum_b_mariae_v_lucae_i",
+4,
+"timétibus",
+"timéntibus",
+125
+],
+[
+"90:1",
+5,
+"sagitta",
+"sagítta",
+128
+],
+[
+"90:1",
+5,
+"perambulante",
+"perambulánte",
+128
+],
+[
+"17:2",
+4,
+"iniquitáts",
+"iniquitátis",
+138
+],
+[
+"17:17",
+9,
+"ínocens",
+"ínnocens",
+139
+],
+[
+"17:17",
+11,
+"óctulos",
+"óculos",
+139
+],
+[
+"17:36",
+0,
+"protectiōnem",
+"protectiónem",
+140
+],
+[
+"17:36",
+9,
+"Génium",
+"Géntium",
+140
+],
+[
+"19:2",
+4,
+"salutárituo",
+"salutári tuo",
+141
+],
+[
+"20:2",
+10,
+"consilia",
+"consília",
+141
+],
+[
+"29:2",
+12,
+"mísértus",
+"misértus",
+142
+],
+[
+"5:2",
+0,
+"intélige",
+"intéllige",
+143
+],
+[
+"5:2",
+14,
+"voluntáti",
+"voluntátis",
+144
+],
+[
+"106:15",
+15,
+"voluntáti",
+"voluntátis",
+263
+],
+[
+"28:1",
+4,
+"confringétis",
+"confringéntis",
+144
+],
+[
+"28:1",
+6,
+"intercidétis",
+"intercidéntis",
+144
+],
+[
+"50:3#1",
+5,
+"peccatis",
+"peccátis",
+145
+],
+[
+"50:3#1",
+9,
+"peccatis",
+"peccátis",
+145
+],
+[
+"50:3#2",
+5,
+"peccatis",
+"peccátis",
+179
+],
+[
+"50:3#5",
+9,
+"peccatis",
+"peccátis",
+221
+],
+[
+"50:3#6",
+5,
+"peccatis",
+"peccátis",
+243
+],
+[
+"50:3#6",
+9,
+"peccatis",
+"peccátis",
+243
+],
+[
+"140:1",
+3,
+"peccatis",
+"peccátis",
+255
+],
+[
+"50:3#7",
+5,
+"peccatis",
+"peccátis",
+267
+],
+[
+"50:3#1",
+17,
+"humiliatum",
+"humiliátum",
+146
+],
+[
+"C:canticum_zachariae_luc_i",
+9,
+"remisiónem",
+"remissiónem",
+151
+],
+[
+"23:1",
+0,
+"plenitudo",
+"plenitúdo",
+151
+],
+[
+"18:2",
+1,
+"scientiam",
+"sciéntiam",
+152
+],
+[
+"26:7",
+6,
+"áimas",
+"ánimas",
+154
+],
+[
+"73:1",
+2,
+"hæreditáti",
+"hæreditátis",
+228
+],
+[
+"104:1",
+10,
+"hæreditáti",
+"hæreditátis",
+258
+],
+[
+"C:canticum_moysis_deut_32_1_43",
+11,
+"hæreditáti",
+"hæreditátis",
+269
+],
+[
+"30:2",
+5,
+"veritatis",
+"veritátis",
+157
+],
+[
+"114:1",
+0,
+"orationis",
+"oratiónis",
+163
+],
+[
+"6:2",
+1,
+"sana mea",
+"sana me",
+168
+],
+[
+"6:2",
+8,
+"succépit",
+"suscépit",
+169
+],
+[
+"6:2",
+9,
+"conturbentur",
+"conturbéntur",
+169
+],
+[
+"7:2",
+3,
+"décidéam",
+"décidam",
+169
+],
+[
+"7:11",
+7,
+"psalam",
+"psallam",
+169
+],
+[
+"145:2#2",
+0,
+"psalam",
+"psallam",
+202
+],
+[
+"36:1",
+2,
+"divítis",
+"divítiis",
+172
+],
+[
+"36:16",
+2,
+"imaculatórum",
+"immaculatórum",
+172
+],
+[
+"36:16",
+10,
+"cómodat",
+"cómmodat",
+172
+],
+[
+"36:30",
+9,
+"tribulaciónis",
+"tribulatiónis",
+173
+],
+[
+"37:12",
+6,
+"commovétur",
+"commovéntur",
+174
+],
+[
+"38:2",
+8,
+"imagine",
+"imágine",
+175
+],
+[
+"38:2",
+10,
+"exspetátio",
+"exspectátio",
+175
+],
+[
+"C:canticum_tobiae",
+7,
+"captivitatis",
+"captivitátis",
+177
+],
+[
+"134:1",
+12,
+"memoríale",
+"memoriále",
+178
+],
+[
+"134:1#1",
+3,
+"possessionem",
+"possessiónem",
+180
+],
+[
+"24:1",
+5,
+"misricordiárum",
+"misericordiárum",
+182
+],
+[
+"24:8",
+1,
+"judicio",
+"judício",
+182
+],
+[
+"24:15",
+1,
+"misrére",
+"miserére",
+182
+],
+[
+"41:7",
+1,
+"invocat",
+"ínvocat",
+185
+],
+[
+"41:7",
+6,
+"exprobavérunt",
+"exprobravérunt",
+185,
+"printed \"exprobavérunt\"; \"exprobravérunt\" in Ps. 88, 52"
+],
+[
+"43:2",
+2,
+"dispédidit",
+"dispérdidit",
+186
+],
+[
+"126:1",
+2,
+"manducátsi",
+"manducátis",
+188
+],
+[
+"11:2",
+2,
+"universa",
+"univérsa",
+188
+],
+[
+"44:11",
+0,
+"filia",
+"fília",
+191
+],
+[
+"45:2",
+3,
+"lætificat",
+"lætíficat",
+191
+],
+[
+"47:2",
+8,
+"nomem",
+"nomen",
+192,
+"printed \"nomem\""
+],
+[
+"48:14",
+8,
+"eset",
+"esset",
+193
+],
+[
+"49:1",
+1,
+"ocásum",
+"occásum",
+193
+],
+[
+"49:1",
+13,
+"sanguinem",
+"sánguinem",
+194
+],
+[
+"49:16",
+0,
+"enáras",
+"enárras",
+194
+],
+[
+"49:16#1",
+0,
+"enáras",
+"enárras",
+196
+],
+[
+"50:3#3",
+18,
+"Jerúalem",
+"Jerúsalem",
+195
+],
+[
+"50:3#5",
+18,
+"Jerúalem",
+"Jerúsalem",
+221
+],
+[
+"78:1",
+0,
+"Jerúalem",
+"Jerúsalem",
+237
+],
+[
+"49:1#1",
+4,
+"Advocávit",
+"Advocábit",
+195,
+"printed \"Advocávit\"; \"Advocábit\" in the same psalm, p. 115 (pdf 193)"
+],
+[
+"49:16#1",
+2,
+"currebas",
+"currébas",
+196
+],
+[
+"64:2",
+6,
+"potétia",
+"poténtia",
+198
+],
+[
+"C:canticum_iudith_iudith_16_15_21",
+1,
+"superráre",
+"superáre",
+198
+],
+[
+"64:2#1",
+10,
+"genimina",
+"genímina",
+201
+],
+[
+"64:2#1",
+11,
+"benignitáti",
+"benignitátis",
+201
+],
+[
+"100:1#1",
+0,
+"Misercórdiam",
+"Misericórdiam",
+201
+],
+[
+"25:1",
+3,
+"vanitáti",
+"vanitátis",
+203
+],
+[
+"53:3#1",
+1,
+"pécipe",
+"pércipe",
+204
+],
+[
+"53:3#1",
+6,
+"superinimícos",
+"super inimícos",
+204
+],
+[
+"56:2",
+10,
+"cíthar",
+"cíthara",
+207
+],
+[
+"57:2",
+0,
+"Sì",
+"Si",
+207
+],
+[
+"57:2",
+7,
+"auferréntur",
+"auferéntur",
+207
+],
+[
+"58:2",
+2,
+"animam",
+"ánimam",
+208
+],
+[
+"58:12",
+2,
+"superbia",
+"supérbia",
+208
+],
+[
+"58:12",
+9,
+"psal",
+"psallam",
+208
+],
+[
+"59:3",
+3,
+"significationem",
+"significatiónem",
+208
+],
+[
+"59:3",
+12,
+"Deofaciémus",
+"Deo faciémus",
+209
+],
+[
+"127:1",
+2,
+"abundans",
+"abúndans",
+209
+],
+[
+"131:1",
+7,
+"sanctificationis",
+"sanctificatiónis",
+210
+],
+[
+"61:2",
+9,
+"áfluant",
+"áffluant",
+213
+],
+[
+"67:12",
+2,
+"dormiáti",
+"dormiátis",
+214
+],
+[
+"67:12",
+6,
+"millibus",
+"míllibus",
+215
+],
+[
+"67:25",
+10,
+"ascédit",
+"ascéndit",
+215
+],
+[
+"68:14",
+10,
+"scandalum",
+"scándalum",
+217
+],
+[
+"97:1",
+3,
+"veritáti",
+"veritátis",
+218
+],
+[
+"97:1",
+3,
+"dórui",
+"dómui",
+218
+],
+[
+"97:1",
+6,
+"psalni",
+"psalmi",
+218
+],
+[
+"97:1",
+8,
+"Flúina",
+"Flúmina",
+218
+],
+[
+"35:2",
+11,
+"superbiæ",
+"supérbiæ",
+220
+],
+[
+"35:2#1",
+11,
+"superbiæ",
+"supérbiæ",
+223
+],
+[
+"35:2",
+12,
+"operantur",
+"operántur",
+220
+],
+[
+"146:1#1",
+7,
+"núbus",
+"núbibus",
+220
+],
+[
+"89:1#1",
+3,
+"prætiit",
+"prætériit",
+222
+],
+[
+"89:1#1",
+16,
+"humíásti",
+"humiliásti",
+222
+],
+[
+"146:1#2",
+10,
+"volluntátem",
+"voluntátem",
+224
+],
+[
+"146:1#2",
+10,
+"erite",
+"erit",
+224
+],
+[
+"71:9",
+11,
+"majestáti",
+"majestátis",
+226
+],
+[
+"72:10",
+1,
+"scientia",
+"sciéntia",
+227
+],
+[
+"138:1",
+4,
+"scientia",
+"sciéntia",
+253
+],
+[
+"72:10",
+7,
+"intéligam",
+"intélligam",
+227
+],
+[
+"72:18",
+1,
+"defacérunt",
+"defecérunt",
+227
+],
+[
+"72:18",
+4,
+"junéntum",
+"juméntum",
+227
+],
+[
+"73:1",
+4,
+"solemnitáti",
+"solemnitátis",
+228
+],
+[
+"73:18",
+1,
+"béstisánimas",
+"béstiis ánimas",
+228
+],
+[
+"73:18",
+4,
+"impropiórum",
+"improperiórum",
+228
+],
+[
+"74:2",
+5,
+"quónia",
+"quóniam",
+229
+],
+[
+"75:8",
+4,
+"onnes",
+"omnes",
+230
+],
+[
+"77:32",
+1,
+"festinationióne",
+"festinatióne",
+236
+],
+[
+"77:32",
+6,
+"pecátis",
+"peccátis",
+236
+],
+[
+"77:42",
+7,
+"tribuaciónem",
+"tribulatiónem",
+236
+],
+[
+"77:42",
+13,
+"distributionis",
+"distributiónis",
+236
+],
+[
+"78:1",
+14,
+"generationem",
+"generatiónem",
+238
+],
+[
+"80:2",
+2,
+"solemnitátiis",
+"solemnitátis",
+238
+],
+[
+"80:2",
+6,
+"tempestátiis",
+"tempestátis",
+238
+],
+[
+"84:2",
+9,
+"timentes",
+"timéntes",
+242
+],
+[
+"C:canticum_isaiae#1",
+0,
+"absconditus",
+"abscónditus",
+242
+],
+[
+"50:3#6",
+14,
+"sanguinibus",
+"sanguínibus",
+244
+],
+[
+"50:3#6",
+16,
+"sacríficium",
+"sacrifícium",
+244
+],
+[
+"84:2#1",
+7,
+"quónniam",
+"quóniam",
+245
+],
+[
+"84:2#1",
+9,
+"timétes",
+"timéntes",
+245
+],
+[
+"C:canticum_habacuc",
+9,
+"æternitatis",
+"æternitátis",
+245
+],
+[
+"147:1#2",
+1,
+"filiis",
+"fíliis",
+246
+],
+[
+"147:1#2",
+5,
+"crystallum",
+"crystállum",
+246
+],
+[
+"21:13",
+7,
+"divísérunt",
+"divisérunt",
+248
+],
+[
+"81:1",
+7,
+"teram",
+"terram",
+250
+],
+[
+"88:2",
+5,
+"mirábilia",
+"mirabília",
+251
+],
+[
+"88:2",
+11,
+"snnt",
+"sunt",
+251,
+"printed \"snnt\""
+],
+[
+"88:20",
+8,
+"prærégibus",
+"præ régibus",
+252
+],
+[
+"88:39",
+2,
+"firmaménttum",
+"firmaméntum",
+253
+],
+[
+"88:39",
+3,
+"transéúntes",
+"transeúntes",
+253
+],
+[
+"138:14",
+5,
+"sanguinum",
+"sánguinum",
+254
+],
+[
+"139:2",
+10,
+"subsistent",
+"subsístent",
+254
+],
+[
+"141:2",
+6,
+"pótio",
+"pórtio",
+255
+],
+[
+"85:1",
+6,
+"secundum",
+"secúndum",
+257
+],
+[
+"104:1",
+7,
+"generaciónes",
+"generatiónes",
+258
+],
+[
+"104:28",
+0,
+"obscurrávit",
+"obscurávit",
+259
+],
+[
+"105:1",
+7,
+"ascendentes",
+"ascendéntes",
+260
+],
+[
+"105:1",
+11,
+"tribulantes",
+"tribulántes",
+260
+],
+[
+"105:16",
+6,
+"confracióne",
+"confractióne",
+261
+],
+[
+"105:32",
+10,
+"tribularétur",
+"tribularéntur",
+261
+],
+[
+"106:31",
+6,
+"nativitáti",
+"nativitátis",
+263
+],
+[
+"149:1",
+5,
+"gúture",
+"gútture",
+264
+],
+[
+"91:2",
+5,
+"intéliget",
+"intélliget",
+265
+],
+[
+"91:2#1",
+5,
+"intéliget",
+"intélliget",
+268
+],
+[
+"63:2",
+0,
+"cun",
+"cum",
+265
+],
+[
+"91:2#1",
+4,
+"cogitaciónes",
+"cogitatiónes",
+268
+],
+[
+"C:canticum_moysis_deut_32_1_43",
+9,
+"Altísssimus",
+"Altíssimus",
+269
+],
+[
+"C:canticum_moysis_deut_32_1_43",
+45,
+"suburbanis",
+"suburbánis",
+270
+],
+[
+"C:canticum_moysis_deut_32_1_43",
+54,
+"commedébant",
+"comedébant",
+270
+],
+[
+"150:1#1",
+1,
+"virtútíbus",
+"virtútibus",
+271
+],
+[
+"101:2",
+10,
+"aliisísti",
+"allisísti",
+274
+],
+[
+"103:1",
+0,
+"Bènedic",
+"Bénedic",
+275
+],
+[
+"103:1",
+6,
+"vestiménttum",
+"vestiméntum",
+275
+],
+[
+"103:13",
+1,
+"jumétis",
+"juméntis",
+275
+],
+[
+"143:9",
+3,
+"juventíte",
+"juventúte",
+278
+],
+[
+"144:1",
+4,
+"sanctitātis",
+"sanctitátis",
+279
+],
+[
+"144:1",
+6,
+"suavitātis",
+"suavitátis",
+279
+],
+[
+"87:2",
+14,
+"repélis",
+"repéllis",
+284
+],
+[
+"102:1",
+4,
+"desdérium",
+"desidérium",
+284
+],
+[
+"118:49",
+8,
+"viii Pórtio",
+"Pórtio",
+110,
+"a pencil mark in the margin"
+],
+[
+"118:81",
+8,
+"cælo. xii",
+"cælo.",
+112,
+"a pencil mark in the margin"
+],
+[
+"118:65",
+8,
+"\\ Manus",
+"Manus",
+111,
+"a pencil mark in the margin"
+],
+[
+"15:1",
+3,
+"conven>tícula",
+"conventícula",
+189
+],
+[
+"118:97",
+6,
+"meo !",
+"meo!",
+113
+],
+[
+"81:1",
+1,
+"súmitis ?",
+"súmitis?",
+249
+],
+[
+"84:2#1",
+4,
+"extendes ira .. tuam",
+"extendes iram tuam",
+245,
+"the m has not taken ink: \"ira .. tuam\""
+],
+[
+"56:2",
+10,
+"cíthar:",
+"cíthara:",
+206
+],
+[
+"30:20",
+4,
+" :",
+":",
+157
+],
+[
+"30:20",
+5,
+" :",
+":",
+157
+],
+[
+"30:20",
+7,
+" :",
+":",
+157
+],
+[
+"70:13",
+1,
+"spe rábo",
+"sperábo",
+233
+],
+[
+"24:8",
+4,
+"legem státuit et in via",
+"legem státuit ei in via",
+182,
+"the book's misprint: \"et\"; the same psalm in the Officium Defunctorum, p. 155* (pdf 2053), prints \"legem státuit ei in via\""
+]
 ]

@@ -38,7 +38,7 @@
       };
       // the hymns: every stanza in notes (Joseph, 5 Dec 2026: "Hymns should be completely set to music"), from the whole hymns
       // of the chant library (gabc/op-hyf-*, tools/hymns/build_full.py), where the Office sings only its first stanza from notes
-      return Promise.all(Object.keys(files).map(function (f) { return get('data/chant/op/' + f + '.gabc', f); })
+      return Promise.all(Object.keys(files).map(function (f) { return OPChant.score(f, function (u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }); }).then(function (t) { gabc[f] = t; }, function () {}); })
         .concat(Object.keys(hymns).map(function (f) { return get('gabc/op-hyf-' + (f === 'pange-passio' ? '' : 'o') + f + '.gabc', 'hyf:' + f); }))).then(function () {
         names.forEach(function (h) { var H = got[h]; if (H && H.src && SRC.indexOf(H.src) < 0) SRC.push(H.src); });
         window.__bkOfficeSrc = SRC;

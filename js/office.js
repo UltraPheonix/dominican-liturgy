@@ -505,8 +505,10 @@
             while (end < lines.length && !/^Amen\.?$/.test(plain(lines[end]).trim()) && !/^<r>℣\.<\/r>/.test(lines[end])) end++;
             if (end < lines.length && /^Amen/.test(plain(lines[end]).trim())) end++;
           } else {
-            // only the first stanza is notated: the others are sung to it and stay as text
-            while (end < lines.length && lines[end].trim()) end++;
+            // only the first stanza is notated: the others are sung to it and stay as text. Where the text has no empty line
+            // between the stanzas (the Breviary of 1924) the first ends with the letters of the score (m[5], match_offices.py)
+            var need = chantMap[hk] && typeof chantMap[hk][5] === 'number' ? chantMap[hk][5] - 3 : 0, got = '';
+            while (end < lines.length && lines[end].trim() && !(need && got.length >= need)) { got += K(plain(lines[end])); end++; }
           }
           segs.push({s: j, e: end, kind: 'hy', key: hk});
           i = end - 1;
@@ -623,14 +625,15 @@
     }
     var m = chantMap[g.key];
     return '<div class="chant o-chant" data-id="' + esc(m[0]) + '" data-mode="' + esc(m[1]) + '" data-tp="' + m[2] + '" data-kind="' + g.kind + '"></div>' +
-      (m[5] === 'R' ? '<p class="o-note">Roman melody (Antiphonale Romanum, 1912): the Dominican one is not yet transcribed here.</p>' : '');
+      (m[5] === 'R' ? '<p class="o-note">Roman melody (Antiphonale Romanum, 1912): the Dominican one is not yet transcribed here.</p>' : '') +
+      (m[6] ? '<p class="o-note">' + esc(m[6]) + '</p>' : '');   // a word of the Antiphonary that differs from the Breviary's (tools/chant/variants.json)
   }
   function drawChants(main) {
     Array.prototype.forEach.call(main.querySelectorAll('.o-chant[data-g]'), function (box) {
       OPChant.render(box, box.getAttribute('data-g'), {dropCap: false, keepTP: true});
     });
     Array.prototype.forEach.call(main.querySelectorAll('.o-chant[data-id]'), function (box) {
-      getText('data/chant/op/' + box.getAttribute('data-id') + '.gabc').then(function (g) {
+      OPChant.score(box.getAttribute('data-id'), getText).then(function (g) {
         var kind = box.getAttribute('data-kind'), tp = box.getAttribute('data-tp') === '1';
         OPChant.render(box, g, {mode: box.getAttribute('data-mode'), label: LABEL[kind], keepTP: tp, dropCap: kind !== 'rb' && kind !== 'ben' && kind !== 'ln'});
       }).catch(function () { box.textContent = ''; });
@@ -646,7 +649,7 @@
     Object.keys(groups).forEach(function (k) {
       var m = chantMap[k];
       if (!m) return;
-      getText('data/chant/op/' + m[0] + '.gabc').then(function (g) {
+      OPChant.score(m[0], getText).then(function (g) {
         var mode = parseInt(m[1], 10);
         if (!(mode >= 1 && mode <= 8)) return;
         var tone = OPPsalm.toneOf(mode, m[4] || OPPsalm.chooseDiff(mode, g));
@@ -826,7 +829,7 @@
         var rk = ork(), note = '';
         if (rk) {
           var vesp = (hour === 'Vespera' || hour === 'Completorium') && rk.vesperae.of === 'next', rk2 = vesp ? ork(addDays(d, 1)) : rk;
-          if (rk2 && sameOffice(vesp ? {t: day.tv && day.tv.length ? day.tv : day.t} : day, rk2)) $('#dayRank').textContent = rk2.rank + (vesp ? ' · I Vespers' : '');
+          if (rk2 && (day.src === 'b24a' || sameOffice(vesp ? {t: day.tv && day.tv.length ? day.tv : day.t} : day, rk2))) $('#dayRank').textContent = rk2.rank + (vesp ? ' · I Vespers' : '');
           // one short line (Joseph, 12 Dec 2026: declutter; was a paragraph)
           else if (rk2) note = '<p class="o-note o-1954">1954: ' + (vesp ? 'I Vespers of ' : '') + esc(rk2.title || 'the day of the Time') + '. Text below: the 1962 calendar, for now.</p>';
         }

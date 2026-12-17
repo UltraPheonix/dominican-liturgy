@@ -234,11 +234,11 @@ def swap(day, H, r, la, c, en=None):
 
 # ------------------------------------------------------------------ a feria of Lent, weeks I-IV
 # short responsories the Psalter prints without the asterisk, read on the page image (S3, 17 Dec 2026): kept as printed
-NOSTAR = [(155, 'R. Bonum mihi Dómine quod humiliásti me: ', 'printed without the asterisk, a gap in its place (p. 77, pdf 155, read on the page image 17 Dec 2026): kept as printed'),
-          (162, 'R. Sépties in die laudem dixi tibi Dómine Deus meus: Ne perdas me.', 'printed without the asterisk, "Ne perdas me." beginning a new line (p. 84, pdf 162, read on the page image 17 Dec 2026): kept as printed'),
-          (162, 'R. Declára super nos Deus Tuam misericórdiam.', 'printed without the asterisk (p. 84, pdf 162, read on the page image 17 Dec 2026): kept as printed'),
-          (162, 'R. Príncipes persecúti sunt me gratis', 'printed without the asterisk (p. 84, pdf 162, read on the page image 17 Dec 2026): kept as printed'),
-          (156, 'R. Erue a frámea Deus ánimam meam: Et de manu', 'printed without the asterisk (p. 78, pdf 156, read on the page image 17 Dec 2026): kept as printed')]
+NOSTAR = [(155, 'R. Bonum mihi Dómine quod humiliásti me: ', 'printed without the asterisk, a gap in its place (p. 77, pdf 155, read on the page image 17 Dec 2026): the star supplied before the words repeated after the V.'),
+          (162, 'R. Sépties in die laudem dixi tibi Dómine Deus meus: Ne perdas me.', 'printed without the asterisk, "Ne perdas me." beginning a new line (p. 84, pdf 162, read on the page image 17 Dec 2026): the star supplied before the words repeated after the V.'),
+          (162, 'R. Declára super nos Deus Tuam misericórdiam.', 'printed without the asterisk (p. 84, pdf 162, read on the page image 17 Dec 2026): the star supplied before the words repeated after the V.'),
+          (162, 'R. Príncipes persecúti sunt me gratis', 'printed without the asterisk (p. 84, pdf 162, read on the page image 17 Dec 2026): the star supplied before the words repeated after the V.'),
+          (156, 'R. Erue a frámea Deus ánimam meam: Et de manu', 'printed without the asterisk (p. 78, pdf 156, read on the page image 17 Dec 2026): the star supplied before the words repeated after the V.')]
 
 def hour_sec(f, hk):
     """the Psalter's section of a minor Hour of the feria; Monday's None is read inside Monday's Sext section (psec24 does not cut at

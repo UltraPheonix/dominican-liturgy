@@ -355,5 +355,11 @@
       Array.prototype.forEach.call(document.querySelectorAll('svg[data-pw]'), function (svg) { svg.style.width = ''; svg.removeAttribute('data-pw'); });
     });
   }
-  window.OPChant = {render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
+  // a score of the Office by its ID. "7239~Vincénti" = the score in which the Antiphonary prints "N.", with the Saint's name set under the notes of "N."
+  function score(id, get) {
+    var p = String(id).split('~');
+    return get('data/chant/op/' + p[0] + '.gabc').then(function (g) { return p[1] ? g.replace(/<i>\s*N\.?\s*<\/i>\.?/g, p[1]) : g; });
+  }
+
+  window.OPChant = {score: score, render: render, drawAll: drawAll, waiting: function () { return pend.length; }, prepare: prepare, key: key};
 })();
