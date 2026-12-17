@@ -389,16 +389,30 @@ def hymn(L, warn):
 
 # ------------------------------------------------------------------ the day
 E24 = None
-def en24(la):
+def en24(la, renum=True):
     global E24
     if E24 is None:
         p = os.path.join(HERE, 'en24.json'); E24 = json.load(open(p, encoding='utf-8'))['lines'] if os.path.exists(p) else {}
-    b = re.sub(r'⟦\w*⟧', '', la); kind = 'h' if b.startswith('<h>') else 'n' if b.startswith('<n>') else 'r' if re.match(r'^<r>[^<]*</r>$', b) else 't'
-    if kind == 't': b = re.sub(r'^<r>[^<]*</r> ?', '', b)
-    x = re.sub(r'<br> ?', ' ', re.sub(r'</?[nhrc]>', '', b))
+    kind, x = _e24body(la)
     k = re.sub(r'\s+', ' ', re.sub(r'[^a-z ]', ' ', ''.join(c for c in unicodedata.normalize('NFD', x.lower().replace('æ', 'ae').replace('ǽ', 'ae').replace('œ', 'oe').replace('j', 'i')) if not unicodedata.combining(c)))).strip()
     e = E24.get(kind + '|' + k)
-    return e['en'] if e else None
+    return (renumber(e['en'], _e24body(e.get('la', ''))[1], x) if renum else e['en']) if e else None
+def _e24body(la):
+    """the kind of an en24 line and its text, the marks and the label taken off"""
+    b = re.sub(r'⟦\w*⟧', '', la); kind = 'h' if b.startswith('<h>') else 'n' if b.startswith('<n>') else 'r' if re.match(r'^<r>[^<]*</r>$', b) else 't'
+    if kind == 't': b = re.sub(r'^<r>[^<]*</r> ?', '', b)
+    return kind, re.sub(r'<br> ?', ' ', re.sub(r'</?[nhrc]>', '', b))
+# SHARED (numbers, 17 Dec 2026): the en24 key leaves out the digits, so "Cap. 11." and "Cap. 13." find the same English, filed with the
+# numbers of the Latin it was written for. renumber() gives it the numbers of the Latin line in hand: the filed Latin's numbers, in order,
+# must be the English's numbers. Else no English (None): the line stays "English in preparation", goes on the work list (en_todo.json) to
+# be given its own, and is kept in RENUM_LEFT (en_in.py prints how many). Before, "Psalmus 118(105-112)" showed "Psalm 94".
+RENUM_LEFT = {}
+def renumber(en, src, la):
+    a = re.findall(r'\d+', re.sub(r'<[^>]+>', '', src)); b = re.findall(r'\d+', re.sub(r'<[^>]+>', '', la))
+    if a == b: return en
+    t = re.split(r'(\d+)', en)
+    if len(a) != len(b) or t[1::2] != a: RENUM_LEFT[la] = en; return None
+    t[1::2] = b; return ''.join(t)
 
 def put_star(la, en):
     """the star in the English where the Latin has it: at the stop nearest to its place, before a capital if there is one"""

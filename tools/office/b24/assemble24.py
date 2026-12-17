@@ -201,7 +201,10 @@ def en24(kind, body):
             _E24.setdefault(k[:2] + plainl(re.sub(r'</?c>', '', y)), v)
     e = _E24.get(kind + '|' + plainl(re.sub(r'</?c>', '', body)))
     if e is None: return None
-    en = e['en']
+    src = re.sub(r'</?[nhrc]>', '', re.sub(r'^<r>[^<]*</r> ?', '', e.get('la', '')) if kind == 't' else e.get('la', ''))
+    from finish24 import renumber
+    en = renumber(e["en"], src, body)                     # the Latin line's own numbers (finish24.renumber: the key leaves digits out)
+    if en is None: return None
     if kind == 't':
         m = re.match(r'^<c>(.)</c>', body)
         if m and en[:1].isalpha(): en = '<c>%s</c>%s' % (en[0], en[1:])
