@@ -45,6 +45,7 @@
     state.priest = localStorage.getItem('officePriest') === '1';
     state.alone = localStorage.getItem('officeAlone') === '1';
     state.chant = localStorage.getItem('officeChant') === '1';
+    state.rdEn = localStorage.getItem('officeReadEn') === '1';
     state.rite = localStorage.getItem('officeRite') === '1909' && !(document.querySelector('#rite option[value="1909"]') || {}).disabled ? '1909' : '1954';
     BASE = BASES[state.rite];
   } catch (e) {}
@@ -373,14 +374,87 @@
   // a Latin line with its English under it (11 Dec 2026): the sign in the margin (Ant., ℣., ℟.) without the space after it, as
   // drawLine; the English begins at the text's edge (its verse number is the Latin's); an English line that is only the Latin
   // again, as some antiphons still are, is left out
-  function pairRow(l, e2, va) {
+  function pairRow(l, e2, va, sw) {
     var lc = lineClass(l), lh = fmt(l), eh = fmt(e2 || '');
     var sp = /^(<span class="r[^"]*">[^<]*<\/span>) /;
     if (/ (?:ant|vr)$/.test(lc)) { lh = lh.replace(sp, '$1'); eh = eh.replace(sp, '$1'); }
     eh = eh.replace(/^(<span class="r vn">[^<]*<\/span>)?\s*/, '$1');
-    var bare = function (x) { return plain(x || '').replace(/^\s*(?:\d+:\d+[a-z]?|Ant\.|Aña\.|℣\.|℟\.)\s*/, '').replace(/\s+/g, ' ').trim(); };
-    var showEn = (e2 || '').trim() && bare(l) !== bare(e2);
+    var showEn = hasEn(l, e2);
+    // read in English (enMarks): the English in the Latin's place, the Latin a tap away under it, without its verse number
+    if (sw && showEn) return '<div class="o-lp ' + lc + ' o-sw"><div class="o-la">' + eh + '</div><div class="o-en">' + lh.replace(/^<span class="r vn">[^<]*<\/span>\s*/, '') + '</div></div>';
     return '<div class="o-lp ' + lc + (showEn ? '' : ' no-en') + '"><div class="o-la' + (va ? ' o-pv"' + va : '"') + '>' + lh + '</div>' + (showEn ? '<div class="o-en">' + eh + '</div>' : '') + '</div>';
+  }
+  function bare(x) { return plain(x || '').replace(/^\s*(?:\d+:\d+[a-z]?|Ant\.|Aña\.|℣\.|℟\.)\s*/, '').replace(/\s+/g, ' ').trim(); }
+  // a line has its own English: not empty, not the Latin again, not "English in preparation"
+  function hasEn(l, e2) { return !!(e2 || '').trim() && bare(l) !== bare(e2) && !/English in preparation/i.test(e2); }
+
+  // ---------- readings and psalms in English ----------
+  // Joseph, 17 Dec 2026: "Add a setting when you pray the office to have the readings, and psalms in English, that includes the
+  // maryterology and stuff like that. Antiphons and ordinary and hymns should stay in Latin". Office > Settings > Show,
+  // localStorage officeReadEn = '1'. It works on the Latin view (Settings > Language: Latin): the verses of the psalms and
+  // canticles (the Invitatory psalm too) with their Glória Patri, the text of the chapters, lessons, Gospels and the Rule at
+  // Prime, and the Martyrology are read in English, the Latin a tap away. Antiphons, hymns, responsories, versicles, blessings,
+  // prayers and the Ordinary stay in Latin. A line that has no English yet stays in Latin.
+  function readEnOn() { return state.rdEn && (window.OPLang ? OPLang.get() : 'tap') === 'tap'; }
+  var READ_H = /^(?:Capitulum|Lectio|Martyrologium|Regula|Evangelium|Homil)/i;
+  var VR = /^<r>[℣℟]|^Tu autem\b/, ANT = /^<r>(?:Ant\.|Aña\.)<\/r>/, PS_START = /^<r>(?:Psalmus|Canticum)\b/, SICUT = /^(?:<r>[℣℟]\.<\/r>\s*)?Sicut erat/;
+  // which lines of a Latin cell are read in English (true), by the section's heading and the lines themselves
+  // a chapter or the Martyrology whose English has more or fewer lines than its Latin (the Martyrology's English often gives
+  // the day's first entry in two lines): the reading read in English as one block, the Latin block a tap away; what follows
+  // (Deo grátias, the short responsory …) as usual
+  function splitSwap(la, en) {
+    if (!READ_H.test(la.head || '')) return '';
+    var block = function (lines) {
+      var m = enMarks(la.head, lines), a = m.indexOf(true), b = m.lastIndexOf(true);
+      if (a < 0) return null;
+      for (var i = a; i <= b; i++) if (!m[i] && lines[i].trim()) return null;   // (a gap inside the block is kept)
+      return [a, b + 1];
+    };
+    var bl = block(la.lines), be = block(en.lines);
+    if (!bl || !be || bl[0] !== be[0] || bl[0] !== 0) return '';
+    var eb = en.lines.slice(be[0], be[1]), lb = la.lines.slice(bl[0], bl[1]);
+    if (eb.some(function (x) { return /English in preparation/i.test(x); }) || bare(eb.join(' ')) === bare(lb.join(' '))) return '';
+    var lr = la.lines.slice(bl[1]), er = en.lines.slice(be[1]), rest;
+    if (lr.length === er.length) rest = '<div class="o-lines">' + lr.map(function (l, i) { return (!l.trim() && !er[i].trim()) ? '<div class="o-gap"></div>' : pairRow(l, er[i], ''); }).join('') + '</div>';
+    else rest = '<div class="o-pair"><div class="o-la">' + lr.map(drawLine).join('') + '</div><div class="o-en">' + er.map(drawLine).join('') + '</div></div>';
+    return '<div class="o-pair o-sw"><div class="o-la">' + eb.map(drawLine).join('') + '</div><div class="o-en">' + lb.map(drawLine).join('') + '</div></div>' + (lr.length ? rest : '');
+  }
+  function enMarks(head, la) {
+    var out = la.map(function () { return false; }), ps = /^Invitatorium/.test(head || ''), rd = false, mart = /^Martyrolog/.test(head || '');
+    var text = function (l) { return !!l.trim() && !/^<n>(?!\d+:\d+)/.test(l) && !ANT.test(l); };
+    for (var i = 0; i < la.length; i++) {
+      var l = la[i];
+      if (mart) { out[i] = text(l) && !/^<r>℟/.test(l); continue; }
+      // psalms and canticles: from the Psalmus / Canticum line to the Sicut erat, the next antiphon or a gap
+      if (PS_START.test(l)) { ps = !/^Te Deum/.test(head || ''); rd = false; continue; }   // (the Te Deum, a hymn, stays Latin)
+      if (ps) {
+        if (!l.trim() || ANT.test(l)) { if (!/^Invitatorium/.test(head || '')) ps = false; continue; }
+        if (isVerse(l) || GP.test(l) || /^(?:<c>|[^<])/.test(l)) out[i] = true;
+        if (SICUT.test(l) && !/^Invitatorium/.test(head || '')) ps = false;
+        continue;
+      }
+      // a lesson inside a longer cell (the Nocturns with their lessons)
+      if (/^<r>Lectio\b/.test(l)) { rd = true; continue; }
+      if (rd) {
+        if (!l.trim() || VR.test(l) || /^<r>(?:Hymnus|Responsorium)\b/.test(l)) { rd = false; continue; }
+        out[i] = text(l);
+      }
+    }
+    // a chapter, lesson, Gospel or the Rule at Prime: from the top (after its blessing) to the Tu autem, Deo grátias, the short
+    // responsory, the hymn or a gap
+    if (READ_H.test(head || '') && !mart) {
+      var s = 0;
+      for (var j = 0; j < Math.min(la.length, 5); j++) if (/^<r>℣\.<\/r>\s*Jube/.test(la[j])) {
+        for (var k = j + 1; k < Math.min(la.length, j + 4); k++) if (/^<r>℟\.<\/r>\s*Amen/.test(la[k])) { s = k + 1; break; }
+        break;
+      }
+      for (var m = s; m < la.length; m++) {
+        var x = la[m];
+        if (!x.trim() || VR.test(x) || PS_START.test(x) || /^<r>(?:Hymnus|℟\.br)/.test(x)) break;
+        if (text(x)) out[m] = true;
+      }
+    }
+    return out;
   }
   function drawLine(l) {
     if (!l.trim()) return '<div class="o-gap"></div>';
@@ -643,7 +717,11 @@
       html += '<h3 class="o-h">' + esc(lang === 'en' ? (en.head || la.head) : (la.head || en.head)) +
         (lang === 'both' && en.head && la.head && en.head !== la.head ? ' <span class="o-h-en">' + esc(en.head) + '</span>' : '') + '</h3>';
     }
+    // readings and psalms in English (enMarks): only where each Latin line has its English line; a chant over such lines
+    // (a lesson or chapter tone) gives way to the English
+    var sw = readEnOn() && lang === 'both' && !same && la.lines.length === en.lines.length ? enMarks(la.head, la.lines) : null;
     var segs = state.chant && lang !== 'en' ? chantSegs(la.lines, la.head) : [];
+    if (sw) segs = segs.filter(function (g) { for (var q = g.s; q < g.e; q++) if (sw[q] && hasEn(la.lines[q], en.lines[q])) return false; return true; });
     ps.cant = /Benedictus|Magnificat/.test(la.head || '');
     var psalmCell = state.chant && lang !== 'en' && chantMap && (segs.length || ps.ant) && la.lines.some(isVerse);
     var at = {};
@@ -663,10 +741,10 @@
         }
         var l = la.lines[i];
         if (/^<r>Ant\.<\/r>/.test(l)) ps.ant = null;      // an antiphon without its chant: its psalm stays read
-        var va = ps.ant && isVerse(l) ? verseAttrs(l, ps, la) : '';
+        var e2 = paired ? en.lines[i] : '', swl = sw && sw[i] && hasEn(l, e2);
+        var va = ps.ant && isVerse(l) && !swl ? verseAttrs(l, ps, la) : '';
         if (paired) {
-          var e2 = en.lines[i];
-          out += (!l.trim() && !e2.trim()) ? '<div class="o-gap"></div>' : pairRow(l, e2, va);
+          out += (!l.trim() && !e2.trim()) ? '<div class="o-gap"></div>' : pairRow(l, e2, va, swl);
         } else if (va) out += '<div class="' + lineClass(l) + ' o-pv"' + va + '>' + fmt(l) + '</div>';
         else out += drawLine(l);
       }
@@ -687,8 +765,10 @@
       html += '<div class="o-lines">' + la.lines.map(function (l, i) {
         var e = en.lines[i];
         if (!l.trim() && !e.trim()) return '<div class="o-gap"></div>';
-        return pairRow(l, e, '');
+        return pairRow(l, e, '', sw && sw[i]);
       }).join('') + '</div>';
+    } else if (readEnOn() && lang === 'both' && (sw = splitSwap(la, en))) {
+      html += sw;
     } else {
       html += '<div class="o-pair"><div class="o-la">' + la.lines.map(drawLine).join('') +
         '</div><div class="o-en">' + en.lines.map(drawLine).join('') + '</div></div>';
@@ -892,6 +972,20 @@
       try { localStorage.setItem('officePriest', state.priest ? '1' : '0'); } catch (er) {}
       draw();
     });
+    // readings and psalms in English (enMarks): the switch, and its line saying it works with Language: Latin
+    var re = $('#rdEn'), reNote = $('#rdEnNote');
+    var reMark = function () {
+      if (re) re.checked = state.rdEn;
+      if (reNote) reNote.textContent = (window.OPLang ? OPLang.get() : 'tap') === 'tap' ? 'Antiphons, hymns, prayers and the Ordinary stay in Latin. Tap a line for its Latin.'
+        : 'Works when the language is Latin. Antiphons, hymns, prayers and the Ordinary stay in Latin.';
+    };
+    reMark();
+    if (re) re.addEventListener('change', function () {
+      state.rdEn = this.checked;
+      try { localStorage.setItem('officeReadEn', state.rdEn ? '1' : '0'); } catch (er) {}
+      reMark(); draw();
+    });
+    document.addEventListener('oplang', function () { reMark(); if (state.rdEn) draw(); });
     // the 1909 Office said alone (extra Chorum, "Quando autem frater solus dicit …"): js/office.js roleOk, flags c / a
     var al = $('#alone');
     if (al) al.addEventListener('change', function () {

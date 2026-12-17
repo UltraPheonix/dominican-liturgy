@@ -81,6 +81,7 @@ button { cursor: pointer; }
 .sheet select, .sheet input[type=date] { width: 100%; padding: 7px 9px; border: 1px solid var(--cappa-line); background: #1c1c1c; color: var(--cappa-ink); border-radius: 0; color-scheme: dark; }
 .switch { display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--cappa-ink); min-height: 36px; cursor: pointer; }
 .switch input { width: 18px; height: 18px; accent-color: #f2f2f0; }
+.sw-note { margin: -8px 0 0 28px; font-size: 13px; line-height: 1.35; color: var(--cappa-muted); }   /* the line under a switch (office.html: Readings and psalms in English) */
 
 /* the month calendar, at the foot of the column */
 .cal { margin-top: auto; border-top: 1px solid var(--cappa-line); padding-top: 14px; }
