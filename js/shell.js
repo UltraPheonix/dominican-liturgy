@@ -673,6 +673,68 @@
     setInterval(drawDay, 60000);
   })();
 
+  // ---- Booklets on a phone (Joe, 17 Dec 2026: "redesign, not reskin"): the day as a calendar leaf, the Mass as a
+  // row, the six books as a grid of cards that press the builder's own tabs, the options as one wide row
+  if (path === 'booklet.html') (function () {
+    var IC = {
+      choir: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+      priest: '<path d="M7 3h10c0 5-2 8-5 8s-5-3-5-8z"/><path d="M12 11v7"/><path d="M8 21h8"/><path d="M9 18h6"/>',
+      cong: '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M15 14.5c3 .2 6 2.2 6 5.5"/>',
+      read: '<path d="M2 5c3-1 6-1 10 1 4-2 7-2 10-1v14c-3-1-6-1-10 1-4-2-7-2-10-1z"/><path d="M12 6v14"/>',
+      sheet: '<path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6"/><path d="M9 13h8M9 17h6"/>',
+      office: '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'};
+    var SUB = {choir: 'Chant for the singers', priest: 'The celebrant’s missal', cong: 'Latin and English for the people',
+      read: 'Epistle and Gospel, chanted', sheet: 'The propers on one page', office: 'The Office of the day'};
+    var LONG = {choir: 'Choir Book', priest: 'Priest’s Missal', cong: 'People’s Booklet', read: 'Readings', sheet: 'Propers Sheet', office: 'Office Booklet'};
+    function build() {
+      var head = d.querySelector('#bld.bv .bv-head'), books = head && head.querySelector('.bv-books');
+      if (!head || !books || head.querySelector('.ph-bkg')) return !!(head && head.querySelector('.ph-bkg'));
+      // the day: a calendar leaf beside the feast
+      var line = head.querySelector('.bv-dayline'), leaf = el('div', {class: 'ph-leaf', 'aria-hidden': 'true'}, [
+        el('span', {class: 'ph-leaf-m'}), el('span', {class: 'ph-leaf-n'}), el('span', {class: 'ph-leaf-w'})]);
+      var card = el('div', {class: 'ph-bkday'}, [leaf]);
+      if (line) { line.parentNode.insertBefore(card, line); card.appendChild(line); }
+      // the Mass: a labelled row
+      var sel = head.querySelector('.bv-sel');
+      if (sel) { var row = el('label', {class: 'ph-bkmass'}, [el('span', {class: 'ph-bkmass-k', text: 'Mass'})]); sel.parentNode.insertBefore(row, sel); row.appendChild(sel); }
+      // the books
+      var grid = el('div', {class: 'ph-bkg', role: 'group', 'aria-label': 'Booklet'});
+      [].forEach.call(books.querySelectorAll('.bld-tab'), function (t) {
+        var b = t.getAttribute('data-b');
+        var c = el('button', {type: 'button', class: 'ph-bkc', 'data-b': b}, [
+          el('span', {class: 'ph-bkc-i'}), el('span', {class: 'ph-bkc-n', text: LONG[b] || t.textContent}), el('span', {class: 'ph-bkc-s', text: SUB[b] || ''})]);
+        c.firstChild.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (IC[b] || '') + '</svg>';
+        c.addEventListener('click', function () { t.click(); });
+        grid.appendChild(c);
+      });
+      var rowEl = head.querySelector('.bv-row');
+      rowEl.parentNode.insertBefore(el('h2', {class: 'ph-bkh', text: 'Which booklet'}), rowEl);
+      rowEl.parentNode.insertBefore(grid, rowEl);
+      function sync() {
+        [].forEach.call(books.querySelectorAll('.bld-tab'), function (t) {
+          var c = grid.querySelector('[data-b="' + t.getAttribute('data-b') + '"]'); if (!c) return;
+          c.classList.toggle('on', t.getAttribute('aria-selected') === 'true'); c.setAttribute('aria-pressed', t.getAttribute('aria-selected') === 'true' ? 'true' : 'false');
+          c.disabled = t.disabled;
+        });
+        // the leaf: month, day and weekday from the builder's own date line
+        var sp = line && line.querySelector('span'), m = sp && /^(\w+), (\d+) (\w+)/.exec(sp.textContent.trim());
+        function put(e, v) { if (e.textContent !== v) e.textContent = v; }
+        if (m) { put(leaf.children[0], m[3].slice(0, 3)); put(leaf.children[1], m[2]); put(leaf.children[2], m[1].slice(0, 3)); }
+        var dot = line && line.querySelector('.bld-dot'), lc = (dot && dot.style.background) || '#9c1b26';
+        if (leaf.style.getPropertyValue('--lc') !== lc) leaf.style.setProperty('--lc', lc);
+      }
+      sync();
+      // watch only the builder's own tabs and date line, never the cards and leaf this writes
+      var mo = new MutationObserver(sync);
+      mo.observe(books, {subtree: true, attributes: true, attributeFilter: ['aria-selected', 'disabled']});
+      if (line) mo.observe(line, {subtree: true, childList: true, characterData: true, attributes: true, attributeFilter: ['style']});
+      var main = d.querySelector('#bld.bv .bv-main');
+      if (main && !main.querySelector('.ph-bkh')) main.insertBefore(el('h2', {class: 'ph-bkh ph-bkpv', text: 'Preview'}), main.firstChild);
+      return true;
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
   // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');

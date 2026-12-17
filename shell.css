@@ -2434,3 +2434,47 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-holyweek .hws-promo-t b { color: var(--ink) !important; text-shadow: none !important; font-size: 19px !important; }
   html body.ph-holyweek .hws-promo-go { margin: 0 !important; flex: none; background: #9c1b26 !important; color: #fff !important; }
 }
+
+/* ==== Booklets on a phone (js/shell.js): a calendar leaf, the Mass as a row, the books as cards ==== */
+.ph-bkday, .ph-bkg, .ph-bkh { display: none; }
+@media screen and (max-width: 767px) {
+  html body.ph-booklet #bld.bv .bv-head { padding: 2px 18px 18px; }
+  html body.ph-booklet #bld.bv .bv-day { gap: 8px; }
+  html body.ph-booklet .ph-bkday { display: flex; align-items: center; gap: 16px; margin: 16px 0 0; padding: 14px; border-radius: 20px; background: var(--card);
+    box-shadow: 0 8px 22px rgba(60, 40, 20, .08); }
+  html body.ph-booklet .ph-leaf { --lc: #9c1b26; flex: none; width: 70px; border-radius: 14px; overflow: hidden; background: var(--paper); text-align: center;
+    box-shadow: inset 0 0 0 1px var(--line); display: flex; flex-direction: column; }
+  html body.ph-booklet .ph-leaf-m { background: var(--lc); color: #fff; font: 700 11.5px/1 var(--ui); letter-spacing: .1em; text-transform: uppercase; padding: 6px 0 5px; }
+  html body.ph-booklet .ph-leaf-n { font: 500 34px/1 var(--serif); color: var(--ink); padding: 6px 0 0; }
+  html body.ph-booklet .ph-leaf-w { font: 600 11px/1 var(--ui); color: var(--muted); letter-spacing: .06em; text-transform: uppercase; padding: 3px 0 8px; }
+  html body.ph-booklet #bld.bv .ph-bkday .bv-dayline { margin: 0; min-width: 0; }
+  html body.ph-booklet #bld.bv .ph-bkday .bv-dayline b { font-size: 20px; line-height: 1.15; }
+  html body.ph-booklet #bld.bv .ph-bkday .bv-dayline > span:last-child { font-size: 14.5px; }
+  html body.ph-booklet .ph-bkmass { display: flex; align-items: center; gap: 10px; margin: 12px 0 0; padding: 0 0 0 16px; border-radius: 16px; background: var(--card);
+    box-shadow: 0 8px 22px rgba(60, 40, 20, .06); }
+  html body.ph-booklet .ph-bkmass-k { flex: none; font: 600 13px/1 var(--ui); color: var(--muted); }
+  html body.ph-booklet #bld.bv .ph-bkmass .bv-sel { flex: 1; min-width: 0; margin: 0; background-color: transparent; font: 500 15px/1.3 var(--ui); text-align: right; text-align-last: right;
+    min-height: 52px; padding: 0 30px 0 6px; color: var(--ink); text-overflow: ellipsis; }
+  html body.ph-booklet .ph-bkh { display: block; margin: 22px 2px 10px; font: 700 13px/1 var(--ui); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  html body.ph-booklet .ph-bkg { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  html body.ph-booklet .ph-bkc { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; min-height: 112px; padding: 14px; border: 0; border-radius: 18px; text-align: left;
+    background: var(--card); color: var(--ink); box-shadow: 0 6px 18px rgba(60, 40, 20, .07); cursor: pointer; font: inherit; transition: transform .15s; }
+  html body.ph-booklet .ph-bkc:active { transform: scale(.97); }
+  html body.ph-booklet .ph-bkc-i { display: grid; place-items: center; width: 38px; height: 38px; margin-bottom: 8px; border-radius: 12px; background: var(--soft); color: var(--rubric); }
+  html body.ph-booklet .ph-bkc-n { font: 600 15px/1.2 var(--ui); }
+  html body.ph-booklet .ph-bkc-s { font: 13px/1.3 var(--ui); color: var(--muted); }
+  html body.ph-booklet .ph-bkc.on { background: #9c1b26; color: #fff; box-shadow: 0 10px 24px rgba(156, 27, 38, .3); }
+  html body.ph-booklet .ph-bkc.on .ph-bkc-i { background: rgba(255, 255, 255, .18); color: #fff; }
+  html body.ph-booklet .ph-bkc.on .ph-bkc-s { color: rgba(255, 255, 255, .82); }
+  html body.ph-booklet .ph-bkc:disabled { opacity: .4; }
+  html body.ph-booklet #bld.bv .bv-row { margin-top: 10px; }
+  html body.ph-booklet #bld.bv .bv-books { display: none; }
+  html body.ph-booklet #bld.bv .bv-opt { width: 100% !important; height: 52px !important; border-radius: 16px !important; justify-content: flex-start !important; gap: 10px; padding: 0 16px !important;
+    background: var(--card) !important; color: var(--ink) !important; box-shadow: 0 6px 18px rgba(60, 40, 20, .06); font: 500 15px/1 var(--ui); }
+  html body.ph-booklet #bld.bv .bv-opt span + span { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  html body.ph-booklet #bld.bv .bv-opt::after { content: "›"; margin-left: auto; font-size: 22px; color: var(--muted); }
+  html body.ph-booklet #bld.bv .bv-opt .bv-gear { color: var(--rubric); }
+  html body.ph-booklet #bld.bv .bv-main { background: transparent; padding: 0 0 8px; }
+  html body.ph-booklet .ph-bkpv { margin: 4px 20px 10px; }
+  html body.ph-booklet #bld.bv .bv-frame { margin: 0 12px; border-radius: 18px; overflow: hidden; background: var(--soft); box-shadow: inset 0 0 0 1px var(--line); }
+}
