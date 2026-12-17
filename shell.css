@@ -2754,3 +2754,44 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-app.pg-today.ph-themed .top .nav a[aria-current="page"] { color: var(--th-acc) !important; box-shadow: none !important; }
   html body.ph-app.pg-today.ph-themed .top .nav a[aria-current="page"] svg, html body.ph-app.pg-today.ph-themed .top .nav a[aria-current="page"] .ic { background: transparent !important; color: var(--th-acc) !important; }
 }
+
+/* phone-only pieces kept out of larger screens (built by js/shell.js; each is shown inside the phone's own rules) */
+@media not screen and (max-width: 767px) {
+  .ph-day, .ph-week, .ph-bkmass-k, .ph-cap, .ph-cont, .ph-toc, .ph-toc-scrim, .ph-oday, .ph-ohero, .ph-osky, .ph-h, .ph-dhead, .ph-ordo, .ph-thcap { display: none !important; }
+  .ph-bkmass { display: contents; }
+}
+
+/* Today themed, further (Joe, 17 Dec 2026: "I want it to be even more themed"): the painting moves slowly at the top and shows
+   through the page; each day of the week is on its own picture; the headings carry the picture's colour. A phone's alone. */
+@media screen and (max-width: 767px) {
+  html body.ph-app.pg-today.ph-themed .td-day { isolation: isolate; overflow: hidden;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, 0) 46%, hsl(var(--th-h) 20% 8% / .82) 84%, hsl(var(--th-h) 20% 8%) 100%) !important; }
+  html body.ph-app.pg-today.ph-themed .td-day::before { content: "" !important; display: block !important; position: absolute !important; inset: 0 !important; z-index: -1; width: auto !important; height: auto !important; border-radius: 0 !important; opacity: 1 !important;
+    background: var(--th-art) center 22% / cover no-repeat !important; transform-origin: 50% 30%; animation: thDrift 38s ease-in-out infinite alternate; }
+  html body.ph-app.pg-today.ph-themed .td-day::after { content: "" !important; display: block !important; position: absolute !important; inset: 0 !important; z-index: -1; -webkit-mask: none !important; mask: none !important;
+    width: auto !important; height: auto !important; border-radius: 0 !important; opacity: 1 !important; transform: none !important;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .38) 0%, rgba(0, 0, 0, 0) 20%, rgba(0, 0, 0, .05) 40%, hsl(var(--th-h) 20% 8% / .7) 66%, hsl(var(--th-h) 20% 8% / .94) 88%, hsl(var(--th-h) 20% 8%) 100%) !important; }
+  @keyframes thDrift { from { transform: scale(1.02) translate3d(0, 0, 0); } to { transform: scale(1.14) translate3d(-2%, 1.5%, 0); } }
+  html body.ph-app.pg-today.ph-themed .td-title { text-shadow: 0 2px 18px rgba(0, 0, 0, .5); }
+  html body.ph-app.pg-today.ph-themed .ph-day { background: hsl(var(--th-h) 20% 9% / .6) !important; }
+  html body.ph-themed::before { background: linear-gradient(180deg, hsl(var(--th-h) 20% 8% / .4), hsl(var(--th-h) 20% 8% / .78)), var(--th-art) center / cover no-repeat !important; }
+  html body.ph-themed .ph-h { position: relative; color: var(--ink) !important; }
+  html body.ph-themed .ph-h::before { content: ""; display: block; width: 26px; height: 2px; margin: 0 0 8px; border-radius: 1px; background: var(--th-acc); }
+  html body.ph-themed .ph-node { border-color: hsl(var(--th-h) var(--th-s) 66% / .35) !important; }
+  html body.ph-themed .ph-ti.past .ph-node { background: hsl(var(--th-h) var(--th-s) 66% / .55) !important; }
+  html body.ph-themed .ph-tl::before, html body.ph-themed .ph-ti::before { background: hsl(var(--th-h) var(--th-s) 66% / .28) !important; }
+  /* each day on its own picture */
+  html body.ph-app.pg-today.ph-themed .ph-wd { position: relative; overflow: hidden; isolation: isolate; flex-basis: 124px; min-height: 168px; justify-content: flex-end;
+    background: hsl(var(--wd-h, var(--th-h)) 20% 10%) !important; color: #fff !important; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-wd::before { content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(180deg, rgba(0, 0, 0, .1) 0%, hsl(var(--wd-h, var(--th-h)) 25% 8% / .55) 30%, hsl(var(--wd-h, var(--th-h)) 25% 7% / .94) 78%), var(--wd-art, none) center 25% / cover no-repeat; }
+  html body.ph-app.pg-today.ph-themed .ph-wd > * { text-shadow: 0 1px 8px rgba(0, 0, 0, .6); }
+  html body.ph-app.pg-today.ph-themed .ph-wd .ph-wdn { color: rgba(255, 255, 255, .78) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-wd .ph-wdt { color: rgba(255, 255, 255, .92); }
+  html body.ph-app.pg-today.ph-themed .ph-wd.on { background: hsl(var(--th-h) 20% 10%) !important; color: #fff !important; box-shadow: inset 0 0 0 2px var(--th-acc), 0 8px 24px rgba(0, 0, 0, .4) !important; }
+  html body.ph-app.pg-today.ph-themed .ph-wd.on .ph-wdn { color: var(--th-acc) !important; }
+  html body.ph-themed .ph-wd .ph-dot { box-shadow: 0 0 0 1.5px rgba(255, 255, 255, .7); }
+  /* the books in the same light */
+  html body.ph-themed .ph-book { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .12), 0 8px 22px rgba(0, 0, 0, .35) !important; }
+}
+@media (prefers-reduced-motion: reduce) { html body.ph-themed .td-day::before { animation: none !important; } }

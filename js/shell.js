@@ -797,7 +797,7 @@
       });
       // the app card leads, with the app's own icon
       var card = body.querySelector('.app-card'), grp = card && card.closest('.set-grp');
-      if (grp) {
+      if (grp && window.matchMedia && matchMedia('(max-width: 767px)').matches) {
         body.insertBefore(grp, body.firstChild); grp.classList.add('ph-appgrp');
         var h = card.querySelector('h2');
         if (h) h.parentNode.insertBefore(el('img', {class: 'ph-appicon', src: 'icon-192.png', alt: '', width: '64', height: '64'}), h);
@@ -894,11 +894,26 @@
       return [h, s];
     }
     var body = d.body, done = '';
+    function pick(t) {
+      var x; try { x = P.dayInfo(t) || {}; } catch (e) { x = {}; }
+      for (var i = 0; i < RULES.length; i++) { try { if (RULES[i][0](t, x)) return [RULES[i], x]; } catch (e) {} }
+      return [RULES[RULES.length - 1], x];
+    }
+    // each day of the week on its own picture
+    function week() {
+      Array.prototype.forEach.call(d.querySelectorAll('.ph-wd:not([data-th])'), function (a) {
+        var m = /[&?#]d=(\d{4})-(\d\d)-(\d\d)/.exec(a.getAttribute('href') || ''), t = m ? new Date(+m[1], m[2] - 1, +m[3]) : null;
+        a.setAttribute('data-th', '');
+        if (!t) return;
+        var f = pick(t)[0][1], hs = hsl(PAL[f] || '#968f76');
+        a.style.setProperty('--wd-art', 'url("art/pd/thumb/' + f + '.jpg")');
+        a.style.setProperty('--wd-h', String(Math.round(hs[0])));
+      });
+    }
     function theme() {
-      var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate()), x;
-      try { x = P.dayInfo(t) || {}; } catch (e) { x = {}; }
-      var r = RULES[RULES.length - 1];
-      for (var i = 0; i < RULES.length; i++) { try { if (RULES[i][0](t, x)) { r = RULES[i]; break; } } catch (e) {} }
+      var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate());
+      var pr = pick(t), r = pr[0], x = pr[1];
+      week();
       if (done === r[1] + x.key && d.querySelector('.ph-thcap')) return;
       var hs = hsl(PAL[r[1]] || '#968f76'), h = Math.round(hs[0]), s = hs[1];
       var sat = Math.min(.55, Math.max(.32, s * 2.6));
@@ -918,7 +933,7 @@
       var m = d.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', 'hsl(' + h + ' 22% 9%)');
     }
     theme();
-    new MutationObserver(function () { if (!d.querySelector('.ph-thcap')) theme(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true});
+    new MutationObserver(function () { if (!d.querySelector('.ph-thcap')) theme(); else week(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true});
     setInterval(theme, 60000);
   })();
 
