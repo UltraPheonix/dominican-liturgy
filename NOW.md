@@ -130,15 +130,15 @@ Helper notes and all page quotes read on the images: tools/office/b24/notes/ (ha
 - 17 Dec (v524): tools/office/b24/en24.json, keys t|/n|/h|/r| + normalised Latin (<c> marks out); each line: en, src,
   kind "published" or "AI" (and "AI (from Douay-Rheims)" where the Breviary changes Scripture), n, first day, pass2 date.
   english() in assemble24.py: day's own former file, then en24.json, then orig/. Live days filled by script line by line
-  (only lines with no English); Latin checked unchanged; check54 EN-LATIN 72 -> 32; orank 0.
+  (only lines with no English); Latin checked unchanged.
 - Joseph's answers (17 Dec): published/human English as printed (the Missal's "You" stays); AI uses thee/thy; Scripture
-  references put into English; adapted Douay-Rheims marked "AI (from Douay-Rheims)".
-- Done: site English (295 lines, 38 misaligned ones dropped) + the 159 commonest lines (v524); December, 17-31 Dec
-  (729 lines first used then, 2,075 places; v526): check54 EN-LATIN 32 -> 9 (the 9 are reading headings used later).
-  Next: January 2027, then on by month.
-- December: 35 more lines left in preparation because the Latin looks wrong (each with its day in en24.json "wrong",
-  e.g. 25 Dec "Multipicásti", "peccátsis", "Héróde"; 28 Dec "incipiénτis"); 3 more unsure. The Missal's S1228 collect
-  reads "vite" (for vitiórum), kept as printed.
-- Left in preparation (Latin looks wrong; for the eye check): p. 51 "T Si sit alius" (stray T); p. 52 O lumen "veritáti,
-  castitáti, beáti"; pp. 48-49 "1 Quando autem Frater" (stray 1); p. 56 "Dó-- minus"; pp. 9-10 "herditáti". Unsure: p. 81*
-  "Et impetrátam". All listed in en24.json under "wrong" and "unsure".
+  references put into English; adapted Douay-Rheims marked "AI (from Douay-Rheims)". From 17 Dec 07:54 ("From now on put
+  the English in a PR") the English goes in pull requests, not to main.
+- Done: the daily lines (v524); December (v526). On v527 (the reader's slips corrected): the English of 89 lines refiled
+  under the corrected Latin (entries carry "refiled_from"); 111 lines held for slips now corrected, 79 of them translated
+  (batch fix1); December to March complete. The earlier pull requests 10, 11, 13 were built before v527 and are replaced.
+  116 live days, 3,800 places filled; check54 EN-LATIN 9 -> 1; orank 0; builds identical x3.
+  Next: the new Paschaltide days (5 Apr-14 May), then June on, by month.
+- Left in preparation because the Latin looks wrong: 65 lines (Dec 10, Jan 45, Feb 4, Mar 6), each with its day and the
+  slip in en24.json "wrong" (e.g. 14 Jan "Prote" for "Pro te", 20 Jan "Mitatóres", 22 and 24 Jan rubrics run into the
+  prayer). 6 unsure (en24.json "unsure"). The Missal's S1228 collect reads "vite" (for vitiórum), kept as printed.
