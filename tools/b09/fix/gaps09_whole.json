@@ -1,5 +1,5 @@
 {
- "_about": "Days whose whole Office is proper (gaps 'Officium ... in præparatione'). Joe (17 Dec 2026): list each proper piece with its page, for the builder. For each office: the source entries (fix file › key, read by eye), and for each Hour the keys of that entry that the book prints for it; 'rubrics' is the book's own text on what is taken from elsewhere (psalms, Commons, 'ut in Festo'). Prime, Terce, Sext, None take Lauds antiphons 1, 2, 3, 5. Offices with no entry read by eye are listed piece by piece from the machine reading, marked 'unchecked'.",
+ "_about": "Days whose whole Office is proper (gaps 'Officium ... in præparatione'). Joe (17 Dec 2026): list each proper piece with its page, for the builder. For each office: the source entries (fix file › key, read by eye), and for each Hour the keys of that entry that the book prints for it; 'rubrics' is the book's own text on what is taken from elsewhere (psalms, Commons, 'ut in Festo'). Prime, Terce, Sext, None take Lauds antiphons 1, 2, 3, 5. Offices with no entry read by eye are listed piece by piece from the machine reading, marked 'unchecked'. PR 3 adds to each day the other gaps of its interim build (Psalter of the season with the Saint's prayer): they are all replaced by the proper Office listed here.",
  "offices": {
   "Commemorátio Ómnium Fidélium Defunctórum": {
    "sources": [
@@ -7506,7 +7506,12 @@
     "2027-01-26|Prima|0|0",
     "2027-01-26|Tertia|0|0",
     "2027-01-26|Sexta|0|0",
-    "2027-01-26|Nona|0|0"
+    "2027-01-26|Nona|0|0",
+    "2027-01-26|Matutinum|12|0",
+    "2027-01-26|Laudes|11|5",
+    "2027-01-26|Vespera|11|5",
+    "2027-01-26|Prima|11|2",
+    "2027-01-26|Prima|13|8"
    ]
   },
   "2027-02-04": {
@@ -7519,7 +7524,12 @@
     "2027-02-04|Prima|0|0",
     "2027-02-04|Tertia|0|0",
     "2027-02-04|Sexta|0|0",
-    "2027-02-04|Nona|0|0"
+    "2027-02-04|Nona|0|0",
+    "2027-02-04|Matutinum|12|0",
+    "2027-02-04|Laudes|11|5",
+    "2027-02-04|Laudes|12|0",
+    "2027-02-04|Vespera|11|5",
+    "2027-02-04|Prima|13|8"
    ]
   },
   "2027-02-19": {
@@ -7532,7 +7542,16 @@
     "2027-02-19|Prima|0|0",
     "2027-02-19|Tertia|0|0",
     "2027-02-19|Sexta|0|0",
-    "2027-02-19|Nona|0|0"
+    "2027-02-19|Nona|0|0",
+    "2027-02-19|Matutinum|3|3",
+    "2027-02-19|Matutinum|12|0",
+    "2027-02-19|Laudes|11|5",
+    "2027-02-19|Vespera|11|5",
+    "2027-02-19|Prima|11|2",
+    "2027-02-19|Prima|13|8",
+    "2027-02-19|Tertia|6|7",
+    "2027-02-19|Sexta|6|7",
+    "2027-02-19|Nona|6|7"
    ]
   },
   "2027-02-20": {
@@ -7545,7 +7564,15 @@
     "2027-02-20|Prima|0|0",
     "2027-02-20|Tertia|0|0",
     "2027-02-20|Sexta|0|0",
-    "2027-02-20|Nona|0|0"
+    "2027-02-20|Nona|0|0",
+    "2027-02-20|Matutinum|3|3",
+    "2027-02-20|Matutinum|12|0",
+    "2027-02-20|Laudes|11|5",
+    "2027-02-20|Vespera|11|5",
+    "2027-02-20|Prima|13|8",
+    "2027-02-20|Tertia|6|7",
+    "2027-02-20|Sexta|6|7",
+    "2027-02-20|Nona|6|7"
    ]
   },
   "2027-02-26": {
@@ -7558,7 +7585,15 @@
     "2027-02-26|Prima|0|0",
     "2027-02-26|Tertia|0|0",
     "2027-02-26|Sexta|0|0",
-    "2027-02-26|Nona|0|0"
+    "2027-02-26|Nona|0|0",
+    "2027-02-26|Matutinum|3|3",
+    "2027-02-26|Matutinum|12|0",
+    "2027-02-26|Laudes|11|5",
+    "2027-02-26|Vespera|11|5",
+    "2027-02-26|Prima|13|8",
+    "2027-02-26|Tertia|6|7",
+    "2027-02-26|Sexta|6|7",
+    "2027-02-26|Nona|6|7"
    ]
   },
   "2027-03-05": {
@@ -7571,7 +7606,15 @@
     "2027-03-05|Prima|0|0",
     "2027-03-05|Tertia|0|0",
     "2027-03-05|Sexta|0|0",
-    "2027-03-05|Nona|0|0"
+    "2027-03-05|Nona|0|0",
+    "2027-03-05|Matutinum|3|3",
+    "2027-03-05|Matutinum|12|0",
+    "2027-03-05|Laudes|11|5",
+    "2027-03-05|Vespera|11|5",
+    "2027-03-05|Prima|13|8",
+    "2027-03-05|Tertia|6|7",
+    "2027-03-05|Sexta|6|7",
+    "2027-03-05|Nona|6|7"
    ]
   },
   "2027-03-12": {
@@ -7583,7 +7626,17 @@
     "2027-03-12|Prima|0|0",
     "2027-03-12|Tertia|0|0",
     "2027-03-12|Sexta|0|0",
-    "2027-03-12|Nona|0|0"
+    "2027-03-12|Nona|0|0",
+    "2027-03-12|Matutinum|3|3",
+    "2027-03-12|Matutinum|12|0",
+    "2027-03-12|Laudes|11|5",
+    "2027-03-12|Vespera|11|2",
+    "2027-03-12|Vespera|11|3",
+    "2027-03-12|Vespera|11|4",
+    "2027-03-12|Prima|13|8",
+    "2027-03-12|Tertia|6|7",
+    "2027-03-12|Sexta|6|7",
+    "2027-03-12|Nona|6|7"
    ]
   },
   "2027-03-20": {
@@ -7596,7 +7649,11 @@
     "2027-03-20|Prima|0|0",
     "2027-03-20|Tertia|0|0",
     "2027-03-20|Sexta|0|0",
-    "2027-03-20|Nona|0|0"
+    "2027-03-20|Nona|0|0",
+    "2027-03-20|Matutinum|12|0",
+    "2027-03-20|Laudes|11|5",
+    "2027-03-20|Vespera|11|5",
+    "2027-03-20|Prima|11|8"
    ]
   },
   "2027-04-07": {
@@ -7608,7 +7665,19 @@
     "2027-04-07|Prima|0|0",
     "2027-04-07|Tertia|0|0",
     "2027-04-07|Sexta|0|0",
-    "2027-04-07|Nona|0|0"
+    "2027-04-07|Nona|0|0",
+    "2027-04-07|Matutinum|3|3",
+    "2027-04-07|Matutinum|5|1",
+    "2027-04-07|Matutinum|6|0",
+    "2027-04-07|Matutinum|7|0",
+    "2027-04-07|Matutinum|8|0",
+    "2027-04-07|Matutinum|9|0",
+    "2027-04-07|Matutinum|10|0",
+    "2027-04-07|Matutinum|11|0",
+    "2027-04-07|Matutinum|12|0",
+    "2027-04-07|Laudes|10|1",
+    "2027-04-07|Vespera|11|2",
+    "2027-04-07|Vespera|11|3"
    ]
   },
   "2027-04-18": {
@@ -7621,7 +7690,26 @@
     "2027-04-18|Prima|0|0",
     "2027-04-18|Tertia|0|0",
     "2027-04-18|Sexta|0|0",
-    "2027-04-18|Nona|0|0"
+    "2027-04-18|Nona|0|0",
+    "2027-04-18|Matutinum|3|3",
+    "2027-04-18|Matutinum|5|1",
+    "2027-04-18|Matutinum|6|0",
+    "2027-04-18|Matutinum|7|0",
+    "2027-04-18|Matutinum|8|0",
+    "2027-04-18|Matutinum|9|0",
+    "2027-04-18|Matutinum|10|1",
+    "2027-04-18|Matutinum|11|0",
+    "2027-04-18|Matutinum|12|0",
+    "2027-04-18|Matutinum|13|0",
+    "2027-04-18|Matutinum|14|0",
+    "2027-04-18|Matutinum|15|1",
+    "2027-04-18|Matutinum|16|0",
+    "2027-04-18|Matutinum|17|0",
+    "2027-04-18|Matutinum|18|0",
+    "2027-04-18|Matutinum|19|0",
+    "2027-04-18|Laudes|11|5",
+    "2027-04-18|Vespera|11|5",
+    "2027-04-18|Prima|14|8"
    ]
   },
   "2027-04-27": {
@@ -7633,7 +7721,20 @@
     "2027-04-27|Prima|0|0",
     "2027-04-27|Tertia|0|0",
     "2027-04-27|Sexta|0|0",
-    "2027-04-27|Nona|0|0"
+    "2027-04-27|Nona|0|0",
+    "2027-04-27|Matutinum|3|3",
+    "2027-04-27|Matutinum|5|1",
+    "2027-04-27|Matutinum|6|0",
+    "2027-04-27|Matutinum|7|0",
+    "2027-04-27|Matutinum|8|0",
+    "2027-04-27|Matutinum|9|0",
+    "2027-04-27|Matutinum|10|0",
+    "2027-04-27|Matutinum|11|0",
+    "2027-04-27|Matutinum|12|0",
+    "2027-04-27|Laudes|10|1",
+    "2027-04-27|Laudes|11|5",
+    "2027-04-27|Vespera|11|5",
+    "2027-04-27|Prima|13|8"
    ]
   },
   "2027-05-08": {
@@ -7646,7 +7747,21 @@
     "2027-05-08|Prima|0|0",
     "2027-05-08|Tertia|0|0",
     "2027-05-08|Sexta|0|0",
-    "2027-05-08|Nona|0|0"
+    "2027-05-08|Nona|0|0",
+    "2027-05-08|Matutinum|3|3",
+    "2027-05-08|Matutinum|5|1",
+    "2027-05-08|Matutinum|6|0",
+    "2027-05-08|Matutinum|7|0",
+    "2027-05-08|Matutinum|8|0",
+    "2027-05-08|Matutinum|9|0",
+    "2027-05-08|Matutinum|10|0",
+    "2027-05-08|Matutinum|11|0",
+    "2027-05-08|Matutinum|12|0",
+    "2027-05-08|Laudes|10|1",
+    "2027-05-08|Vespera|10|1",
+    "2027-05-08|Tertia|9|8",
+    "2027-05-08|Sexta|9|8",
+    "2027-05-08|Nona|9|8"
    ]
   },
   "2027-05-13": {
@@ -7774,7 +7889,11 @@
     "2027-06-04|Prima|0|0",
     "2027-06-04|Tertia|0|0",
     "2027-06-04|Sexta|0|0",
-    "2027-06-04|Nona|0|0"
+    "2027-06-04|Nona|0|0",
+    "2027-06-04|Matutinum|12|0",
+    "2027-06-04|Laudes|11|5",
+    "2027-06-04|Vespera|11|5",
+    "2027-06-04|Prima|13|8"
    ]
   },
   "2027-06-06": {
@@ -7786,7 +7905,15 @@
     "2027-06-06|Prima|0|0",
     "2027-06-06|Tertia|0|0",
     "2027-06-06|Sexta|0|0",
-    "2027-06-06|Nona|0|0"
+    "2027-06-06|Nona|0|0",
+    "2027-06-06|Matutinum|9|0",
+    "2027-06-06|Matutinum|14|0",
+    "2027-06-06|Matutinum|19|0",
+    "2027-06-06|Laudes|11|5",
+    "2027-06-06|Vespera|11|2",
+    "2027-06-06|Vespera|11|3",
+    "2027-06-06|Vespera|11|4",
+    "2027-06-06|Prima|14|8"
    ]
   },
   "2027-07-12": {
@@ -7811,7 +7938,10 @@
     "2027-10-02|Prima|0|0",
     "2027-10-02|Tertia|0|0",
     "2027-10-02|Sexta|0|0",
-    "2027-10-02|Nona|0|0"
+    "2027-10-02|Nona|0|0",
+    "2027-10-02|Matutinum|12|0",
+    "2027-10-02|Vespera|10|1",
+    "2027-10-02|Prima|13|8"
    ]
   },
   "2027-10-03": {
@@ -7823,7 +7953,15 @@
     "2027-10-03|Prima|0|0",
     "2027-10-03|Tertia|0|0",
     "2027-10-03|Sexta|0|0",
-    "2027-10-03|Nona|0|0"
+    "2027-10-03|Nona|0|0",
+    "2027-10-03|Matutinum|9|0",
+    "2027-10-03|Matutinum|14|0",
+    "2027-10-03|Matutinum|19|0",
+    "2027-10-03|Laudes|11|5",
+    "2027-10-03|Vespera|11|2",
+    "2027-10-03|Vespera|11|3",
+    "2027-10-03|Vespera|11|4",
+    "2027-10-03|Prima|14|8"
    ]
   },
   "2027-11-02": {

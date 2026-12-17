@@ -2,9 +2,16 @@
  "_general": {
   "paschaltide_three_nocturns": "27 saints' days in Paschaltide 2027 are built with three Nocturns, but the 1909 book gives saints in Paschaltide one Nocturn of three lessons (e.g. S. Ambrose, v1 pdf 1140: 'TEMPORE PASCHALI, tres Lectiones ...'; Commune unius Confessoris Tempore Paschali, v1 pdf 1428-1431). Their Matins gaps are left until the builder uses the Paschal forms. Days: 2027-04-05, 2027-04-06, 2027-04-08, 2027-04-09, 2027-04-10, 2027-04-11, 2027-04-13, 2027-04-14, 2027-04-15, 2027-04-16, 2027-04-17, 2027-04-18, 2027-04-19, 2027-04-20, 2027-04-22, 2027-04-29, 2027-04-30, 2027-05-01, 2027-05-02, 2027-05-03, 2027-05-04, 2027-05-05, 2027-05-07, 2027-05-09, 2027-05-10, 2027-05-11, 2027-05-12.",
   "pentecost_week_blessing": "Pentecost week ferias (2027-05-17 to 05-21): lesson j is a Gospel homily, but the build gives it the blessing 'Benedictióne perpétua'; on Whitsunday it has 'Evangélica léctio' and the note Dum Evangelium legitur. Builder question.",
-  "whole_office_days": "Joe's answer (17 Dec): for the days marked 'Officium hujus diéi totum próprium est', list each proper piece with its page for the builder. Not yet in this batch."
+  "whole_office_days": "Days whose whole Office is proper are listed piece by piece, with pages, in tools/b09/fix/gaps09_whole.json (PR 44), as Joe asked. From PR 45 on that file also holds the other gaps of each interim day (Psalter of the season with the Saint's prayer), since the proper Office replaces them."
  },
  "2027-05-19|Matutinum|13|5": "Lectio iij (Feria IV, v1 pdf 661, book p. 575): the machine reading loses one or two lines after \"reddo quod sperat.\"; needs the page image.",
  "2027-05-19|Matutinum|9|6": "Lectio j (Feria IV, Tract. 26 in Joan., v1 pdf 660-661, book p. 574-575): the machine reading is broken at the end of the lesson (\"Nec dicas, Quómodo? ... Ego ...\") and a stray line on p. 575; the words cannot be read without the page image.",
- "2027-05-20|Matutinum|9|6": "Lectio j (Feria V, Ambrose Lib. 6 in cap. 9 Lucæ, v1 pdf 662, book p. 576): the first lines of the homily are unreadable in the machine reading; needs the page image."
+ "2027-05-20|Matutinum|9|6": "Lectio j (Feria V, Ambrose Lib. 6 in cap. 9 Lucæ, v1 pdf 662, book p. 576): the first lines of the homily are unreadable in the machine reading; needs the page image.",
+ "_builder_notes": {
+  "2027-02-23 lesson iij": "S. Petri Damiani (post Cineres): the book gives Lectiones Fidelis sermo (Commune unius Confessoris Pontificis, pag. 70*) in the I Nocturn, but the built lesson iij is the Doctor's 'Beatus vir, qui in sapientia' lesson iij. Lessons j and ij are now filled from Fidelis sermo; lesson iij should be Fidelis sermo lesson iij as well."
+ },
+ "2026-12-09|Matutinum|25|5": "Lectio vj of S. Nicolaus (v1 pdf 785, book p. 699): the drop capital and the first line are lost in both machine readings (they begin '...fidei prædicatiónem sub Diocletiáno'). Needs the page image.",
+ "2026-12-09|Matutinum|36|5": "Lectio ix of S. Nicolaus (v1 pdf 786-787, book p. 700): the first word is lost under the drop capital (machine reading 'ST homo iste péregre proficíscens'). Needs the page image.",
+ "2027-12-06|Matutinum|25|5": "Lectio vj of S. Nicolaus (v1 pdf 785, book p. 699): the drop capital and the first line are lost in both machine readings (they begin '...fidei prædicatiónem sub Diocletiáno'). Needs the page image.",
+ "2027-12-06|Matutinum|36|5": "Lectio ix of S. Nicolaus (v1 pdf 786-787, book p. 700): the first word is lost under the drop capital (machine reading 'ST homo iste péregre proficíscens'). Needs the page image."
 }
