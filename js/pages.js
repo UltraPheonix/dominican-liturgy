@@ -292,11 +292,17 @@
     var wWhere = el('span', {}, [oWhere, ', ']);
     var oSent = el('section', {class: 'grp grp-sent'}, [el('p', {class: 'sentence'}, ['I pray the ', oBrev, ' Office, ', wWhere, oPriest, ', reading ', oLang, ', ', oChant, ' the chant.']),
       el('p', {class: 'sh-hint', text: '1954: the Breviary and Antiphonary in force before 1955. 1909: Master Cormier’s Breviary, the old Dominican psalter.'})]);
+    // Readings and psalms in English (js/office.js enMarks; Joseph, 17 Dec 2026): a switch under the sentence, shown while
+    // the language is Latin, the one language it changes
+    var rdNote = d.getElementById('rdEnNote');
+    var rdRow = sw('Readings and psalms in English', rdNote ? rdNote.textContent : '', d.getElementById('rdEn'));
+    if (rdRow) { if (rdNote) rdNote.remove(); rdRow.querySelector('small').id = 'rdEnNote'; oSent.appendChild(rdRow); }
     function syncOSent() {
       oBrev.value = riteSel ? riteSel.value : '1954'; oLang.value = segVal(segLang, 'tap');
       oChant.value = chant && chant.checked ? '1' : '0'; oPriest.value = priest && priest.checked ? '1' : '0';
       var r09 = riteSel && riteSel.value === '1909', al = !!(alone && alone.checked);
       wWhere.hidden = !r09; oWhere.value = al ? '1' : '0';
+      if (rdRow) rdRow.hidden = oLang.value !== 'tap';
       var pt = !r09 ? ['alone or in choir', 'with a priest presiding'] : al ? ['not a priest or deacon', 'being a priest or deacon'] : ['no priest or deacon presiding', 'a priest or deacon presiding'];
       oPriest.options[0].text = pt[0]; oPriest.options[1].text = pt[1];
       if (!sheet.hidden) [oBrev, oWhere, oPriest, oLang, oChant].forEach(fit);
