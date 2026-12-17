@@ -767,6 +767,45 @@
     build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
   })();
 
+  // ---- Settings on a phone, as a phone's own Settings: the app card first, then grouped rows, each with its icon
+  if (path === 'settings.html') (function () {
+    var I = {
+      'Language': ['#2f6fd6', '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/>'],
+      'Readings in English': ['#d9822b', '<path d="M2 5c3-1 6-1 10 1 4-2 7-2 10-1v14c-3-1-6-1-10 1-4-2-7-2-10-1z"/><path d="M12 6v14"/>'],
+      'Rubrics in the booklets': ['#c0392b', '<path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/>'],
+      'Calendar': ['#9c1b26', '<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'],
+      'Text size': ['#4a5bd4', '<path d="M4 18 9 6l5 12M5.8 14h6.4"/><path d="M15 18l3-7 3 7M15.8 16h4.4"/>'],
+      'Night': ['#3d3a8c', '<path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/>'],
+      'Animations': ['#8e44ad', '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/>'],
+      'Play buttons on chants': ['#2e9b57', '<circle cx="12" cy="12" r="9"/><path d="M10 8.5v7l6-3.5z"/>'],
+      'Take the tour': ['#1f9aa8', '<circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/>'],
+      'Starting choices': ['#7a7a80', '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/>'],
+      'What’s new': ['#e0a400', '<path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/>'],
+      'Send feedback': ['#2e9b57', '<path d="M4 5h16v11H9l-5 4z"/>'],
+      'Report an error': ['#d9822b', '<path d="M5 21V4h12l-2 4 2 4H5"/>'],
+      'Clear history': ['#7a7a80', '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'],
+      'Reset all settings': ['#c0392b', '<path d="M4 12a8 8 0 1 0 2.4-5.7L4 8.6"/><path d="M4 4v4.6h4.6"/>']};
+    function build() {
+      var body = d.getElementById('setBody'); if (!body || body.getAttribute('data-ph')) return;
+      if (!body.querySelector('.set-n')) return;
+      body.setAttribute('data-ph', '1');
+      [].forEach.call(body.querySelectorAll('.set-n'), function (n) {
+        var k = n.textContent.trim(), ic = I[k], l = n.closest('.set-l'); if (!ic || !l) return;
+        var sp = el('span', {class: 'ph-si', 'aria-hidden': 'true', style: 'background:' + ic[0]});
+        sp.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">' + ic[1] + '</svg>';
+        l.insertBefore(sp, l.firstChild);
+      });
+      // the app card leads, with the app's own icon
+      var card = body.querySelector('.app-card'), grp = card && card.closest('.set-grp');
+      if (grp) {
+        body.insertBefore(grp, body.firstChild); grp.classList.add('ph-appgrp');
+        var h = card.querySelector('h2');
+        if (h) h.parentNode.insertBefore(el('img', {class: 'ph-appicon', src: 'icon-192.png', alt: '', width: '64', height: '64'}), h);
+      }
+    }
+    build(); new MutationObserver(build).observe(d.body, {childList: true, subtree: true});
+  })();
+
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:
   // "I am" decides what you see, the form is which Mass is being celebrated; neither changes the other)
   var sheet = d.getElementById('sheet'), mass = d.getElementById('mass');
