@@ -2961,3 +2961,11 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
     box-shadow: 0 1px 3px rgba(0, 0, 0, .14), 0 3px 8px rgba(0, 0, 0, .06); }
   html[data-theme="dark"] body.ph-app .br-seg button[aria-pressed=true] { background: color-mix(in srgb, var(--ink) 18%, var(--card)); }
 }
+/* Status page's Simple / Tech tree switch: the same segmented control as the rest of the phone app */
+@media screen and (max-width: 767px) {
+  html body.ph-app .st-tabs { gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: var(--soft); }
+  html body.ph-app .st-tab { min-height: 36px; padding: 0 14px; border-radius: 9px; color: var(--ink); font: 500 14px/1.15 var(--ui); }
+  html body.ph-app .st-tab[aria-pressed=true] { background: var(--card); color: var(--ink); font-weight: 600; box-shadow: 0 1px 3px rgba(0,0,0,.14), 0 3px 8px rgba(0,0,0,.06); }
+  html body.ph-app .st-lead { color: color-mix(in srgb, var(--ink) 68%, transparent); }
+  html[data-theme="dark"] body.ph-app .st-tab[aria-pressed=true] { background: color-mix(in srgb, var(--ink) 18%, var(--card)); }
+}

@@ -31,7 +31,8 @@
       sub.appendChild(a);
     });
     inner.insertBefore(sub, inner.firstChild);
-    var cur = sub.querySelector('[aria-current]'); if (cur && cur.offsetLeft + cur.offsetWidth > sub.clientWidth) sub.scrollLeft = cur.offsetLeft - 20;   // the page's own tab in sight
+    var cur = sub.querySelector('[aria-current]'), seen = function () { if (cur && cur.offsetLeft + cur.offsetWidth > sub.scrollLeft + sub.clientWidth) sub.scrollLeft = cur.offsetLeft - 20; };   // the page's own tab in sight
+    seen(); window.addEventListener('load', seen);   // again once the page's own styles have settled (Status, 17 Dec 2026)
     // a fade at the side of the row that has more (a phone)
     var edges = function () { sub.classList.toggle('fl', sub.scrollLeft > 4); sub.classList.toggle('fr', sub.scrollLeft + sub.clientWidth < sub.scrollWidth - 4); };
     sub.addEventListener('scroll', edges, {passive: true}); window.addEventListener('resize', edges); edges();
