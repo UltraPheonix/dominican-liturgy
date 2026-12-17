@@ -1437,6 +1437,8 @@ def feast_office(date, e, key):
         for n in range(3):
             O['lessons'][n + 7] = noted(L3[n], 'the feast\'s own III Nocturn')
             O['resp'][n + 7] = R3.get(n + 7) or noted(C['R'][n + 7], fn)
+    elif fz.get('lent'):
+        L3, R3 = lent_homily(fz['lent']); hr = None
     else:
         L3, R3, c3 = common3_unit(*fz['III'])
     for n in range(3 if fz['III'] != 'own' else 0):
@@ -1480,6 +1482,10 @@ def mem_list(ms, date, hour):
                           'names': dict(nom='Joánnes', gen='Joánnis', dat='Joánni', acc='Joánnem', voc='Joánnes'),
                           'note': 'antiphon and versicle of the Common of a Confessor (1924): the 1962 page prints none of its own (p. 897)'})
             continue
+        if m['kind'] == 'feria' and (eng(date) or {}).get('season') == 'quad' and m.get('key'):
+            fd = eng_key_date(m['key'], date)
+            x = lent_feria_mem(fd, hour) if fd else None
+            items.append(x if x else {'title': 'Feriæ', 'missing': 'not yet built from the 1924 pages'}); continue
         if m['title'] == 'S. Agnetis secundo':
             items.append({'done': agnes2(hour)}); continue
         if k and k in F:
@@ -3017,7 +3023,8 @@ def _auto(key, e):
     if e['cls'] not in ('D', 'SD', 'S', 'TD', 'TD1', 'TD2', '3L'): nh('rank %s: not set up (Offices of three lessons and Simplex not yet)' % e['rank'])
     if e['season'] == 'adv': nh('Advent: Prime V. "Qui venturus es in mundum" (p. 214) and the Advent feria\'s commemoration are not set up for the Saints')
     if e['season'] == 'pasch': nh('Paschaltide: the Commons "Tempore Paschali" (pp. 125*-128*) are not set up')
-    if e['season'] in ('quad', 'pass'): nh('in Lent: the feria is commemorated and "In Quadragesima Homilia Feriæ cum suis RR." (printed with the feasts): not built yet')
+    if e['season'] == 'pass': nh('in Passiontide: the feria is commemorated and its Homily read: not built yet')
+    if e['season'] == 'quad' and e['cls'] not in ('D', 'SD'): nh('in Lent: rank %s (only Doubles and Semidoubles from the Common are set up for Lent)' % e['rank'])
     lab = label_of(key, e['title'] or '')
     if not lab: nh('no label of the Proper of the Saints found for %s (%s)' % (key, e['title']))
     head = ' '.join(b[2] for b in lix()[lab]['blocks'][:4] if b[0] in ('title', 'heading', 'rank'))
@@ -3066,9 +3073,13 @@ def _auto(key, e):
         if which is None: nh('no "Homilia in Evangelium ..." for the III Nocturn (%s)' % where)
         FEAST_DATE[kk] = e['date'][5:]
         F[kk] = dict(u=(a, b, None, None), bl=bl, fam=FFAM[tf], simplex=e['cls'] == 'S', III='own' if which == 'own' else (which, part), natalis=None, title=title, names=names, auto=lab)
+        if e['season'] == 'quad':
+            if which == 'own' or nresps(u.get('n3', []), 7): nh('in Lent: a feast with its own Homily or responsories (§ VIII.1 keeps them): not set up (%s)' % where)
+            F[kk]['lent'] = e['date']
         _P[kk] = (u, h)
         AUTO_Q[kk] = [nq] if nq else []
         return ('F', where, kk)
+    if e['season'] == 'quad': nh('in Lent: a feast with its own parts: not set up (%s)' % where)
     if tf not in BFAM and not (tf == 'DOC' and 'CP' in kinds): nh('the Common %s is not set up for a feast with its own parts (%s)' % (tf, where))
     exc = e['cls'] in ('TD1', 'TD2') or tf == 'AP'
     if e['cls'] in ('TD',) and not exc and not own_ants: nh('Totum Duplex without antiphons of its own: Matins of the feria (§ XII.4) and I Vespers by § XIX.1: not built yet (%s)' % where)
@@ -3126,6 +3137,54 @@ def auto_mem(m, date, hour):
     if names: note = (note + '; ' if note else '') + 'N.: %s (forms printed in the entry: %s; ruling of 17 Dec 2026)' % (', '.join(names[c] for c in ('nom', 'gen', 'dat', 'acc', 'voc')), ', '.join(seenw))
     return {'title': full_title(m['title']), 'fam': FFAM[tf], 'hour': hr, 'oratio': h['oratio'], 'names': names, 'note': note}
 
+
+def eng_key_date(key, date):
+    """the date, within two days of `date`, whose engine key is `key` (the feria a Memoria at Lauds or Vespers belongs to)"""
+    import datetime as _dt
+    d0 = _dt.date.fromisoformat(date)
+    for dd in (0, 1, -1):
+        d = (d0 + _dt.timedelta(days=dd)).isoformat()
+        if (eng(d) or {}).get('key') == key: return d
+    return None
+
+LENT_VIII = ('§ VIII.1 (p. [20], pdf 40; image 17 Dec): "In Totis Duplicibus communibus et infra ... quæ incidunt in Ferias majores propriam '
+             'Homiliam habentes, semper dicenda erit Homilia Feriæ cum suis Responsoriis ferialibus"; § VII.3: "In Festis novem Lectionum erit '
+             'tunc Lectio VII, VIII et IX de Homilia"')
+def lent_homily(date):
+    """(Claude, 17 Dec 2026) the III Nocturn of a Double or Semidouble in Lent weeks I-IV: the occurring feria's three lessons
+    (its Gospel and Homily) as Lectio vii-ix, with the ferial responsories: the Sunday's Historia divided by § IX (Mon/Thu the
+    first three, Tue/Fri the middle three, Wed/Sat the last three), as season24 builds the feria itself"""
+    import season24 as SZ
+    w, f = SZ.lent_unit(date)
+    if not 1 <= w <= 4: raise SystemExit('%s: Lent week %d' % (date, w))
+    L = SZ.feria_lessons(SZ.lent_feria(w, f))
+    RS = SZ.sunday_resps(SZ.lent_sunday(w))
+    base = {'f2': 1, 'f5': 1, 'f3': 4, 'f6': 4, 'f4': 7, 'sab': 7, 'f7': 7}[f]
+    L3 = [noted(L[n], LENT_VIII) for n in range(3)]
+    R3 = {7 + n: noted(RS[base + n], 'the ferial responsory (§ IX.1, p. [20]-[21]): ' + LENT_VIII[:60] + '...') for n in range(3)}
+    return L3, R3
+
+def lent_feria_mem(date, hour):
+    """(Claude, 17 Dec 2026) the Memoria of the Lent feria at Lauds or Vespers of a feast: the feria's antiphon at the Benedictus
+    or Magnificat, the versicle of its Hour in Lent (V. Scuto circúmdabit / V. Angelis suis, p. 470) and its own prayer (the
+    Lauds prayer; at Vespers the prayer printed for Vespers, p. 457: "ad Vesperas autem dicantur propriæ")"""
+    import season24 as SZ
+    d = date
+    if hour != 'laud':       # at Vespers the feria commemorated is the following day's when the Vespers are of the next day
+        pass
+    w, f = SZ.lent_unit(d)
+    if not 1 <= w <= 4: return None
+    T = SZ.lent_feria(w, f); OR = SZ.orationes(T)
+    if len(OR) != 2: return None
+    if hour == 'laud':
+        LL = SZ.psec(('f2', 'laud2'), r'^A DOMINICA I QUADRAG', r'^A DOMINICA IN PASSIONE'); vs = A.first(LL, r'^V\. Scuto')
+        ant = piece_after(T, r'^Ad Benedictus'); orr = noted(OR[0], 'the prayer printed with the feria')
+    else:
+        VL = SZ.psec(('f2', 'vesp'), r'^A FERIA II POST DOMINICAM I QUADRAG', r'^A FERIA II POST DOMINICAM IN PASSION'); vs = A.first(VL, r'^V\. Angelis suis')
+        ant = piece_after(T, r'^Ad Magnificat'); orr = noted(OR[1], 'the Vespers prayer printed with the feria (p. 457, pdf 535)')
+    if vs is None or ant is None: return None
+    V = P([vs['t']], [vs['pg']], note='the versicle of the Hour in Lent (p. 470, pdf 548)')
+    return {'title': 'Feriæ', 'own': (ant, V), 'oratio': orr, 'hour': hour}
 
 def auto_mem_printed(m, date, hour):
     """(Claude, 17 Dec 2026) a Memoria the engine names without a feast key: a Saint only commemorated, whose prayer is printed
