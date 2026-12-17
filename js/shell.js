@@ -859,6 +859,16 @@
   // A booklet set for print (?b=) stays on paper.
   if (!/[?&]b=/.test(location.search)) (function () {
     var TODAY = path === 'today.html' && window.matchMedia && matchMedia('(max-width: 767px)').matches;
+    // (Joseph, 17 Dec 2026: "Just push the phone version"): the day's painting and colours go live on a phone only;
+    // a computer or tablet keeps the site's own look until he says otherwise
+    var PH = window.matchMedia ? matchMedia('(max-width: 767px)') : null, meta0 = d.querySelector('meta[name="theme-color"]');
+    meta0 = meta0 ? meta0.getAttribute('content') : null;
+    function phone() { return !!(PH && PH.matches); }
+    function off() {
+      body.classList.remove('th-day'); d.documentElement.classList.remove('th-day'); done = ''; curH = 0;
+      Array.prototype.forEach.call(d.querySelectorAll('.th-rail, .th-set'), function (f) { f.parentNode.removeChild(f); });
+      var m = d.querySelector('meta[name="theme-color"]'); if (m && meta0 !== null) m.setAttribute('content', meta0);
+    }
     var PAL = {aic105719: '#b9906d', aic11056: '#aaa892', aic14448: '#beb5a6', aic14691: '#7a5e36', aic16231: '#b58b50', aic16434: '#806949',
       aic184371: '#8d5d43', aic19559: '#a9a590', aic25770: '#917240', aic3675: '#c1bda2', aic3852: '#bbb89f', aic4214: '#bab09f',
       aic45447: '#968f76', aic45507: '#a89981', aic45517: '#c1a785', aic55565: '#cea77c', aic68: '#b5af9b', aic6993: '#b8af8e',
@@ -953,6 +963,7 @@
       });
     }
     function theme() {
+      if (!phone()) { if (d.documentElement.classList.contains('th-day')) off(); return; }
       var n = window.OPPlace ? OPPlace.now() : new Date(), t = new Date(n.getFullYear(), n.getMonth(), n.getDate());
       var pr = pick(t), r = pr[0], x = pr[1];
       if (TODAY) week();
@@ -1013,6 +1024,7 @@
     if (TODAY) new MutationObserver(function () { if (!d.querySelector('.ph-thcap')) theme(); else week(); }).observe(d.querySelector('.content') || body, {childList: true, subtree: true});
     else if (!window.ProprOP) d.addEventListener('DOMContentLoaded', function () { done = ''; theme(); });
     setInterval(theme, 60000);
+    if (PH) { var onPh = function () { done = ''; theme(); }; if (PH.addEventListener) PH.addEventListener('change', onPh); else if (PH.addListener) PH.addListener(onPh); }
   })();
 
   // ---- the Mass page: ONE Settings panel (Joseph, 3 Dec 2026, 10:40: "one panel"; "I am" and "This Mass is" separate:

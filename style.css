@@ -331,7 +331,7 @@ body:not(.en-tap) .tap-hint { display: none; }
 .fb-row { display: flex; gap: 8px; margin-top: 12px; }
 .fb-row a, .fb-row button { flex: 1 1 auto; text-align: center; padding: 7px 10px; border: 1px solid var(--ink); background: none; color: var(--ink); text-decoration: none; font: inherit; font-size: 15px; cursor: pointer; border-radius: 6px; }
 .fb-row .fb-yes { background: var(--ink); color: var(--paper); }
-@media (max-width: 767px) { body.shell .fb-card { bottom: calc(72px + env(safe-area-inset-bottom)); } }
+@media (max-width: 999px) { body.shell .fb-card { bottom: calc(72px + env(safe-area-inset-bottom)); } }
 @media (max-width: 600px) { .fb-card { right: 10px; left: 10px; width: auto; max-width: none; } }
 @media print { .fb-card { display: none !important; } }
 

@@ -807,7 +807,7 @@
   // down and comes back as soon as it is scrolled up, or near the top; never while a sheet, the search or the tour is open
   (function () {
     if (!window.matchMedia) return;
-    var mq = matchMedia('(max-width: 767px)'), h = document.documentElement, last = window.scrollY, acc = 0, tick = false;
+    var mq = matchMedia('(max-width: 999px)'), h = document.documentElement, last = window.scrollY, acc = 0, tick = false;
     function busy() { return document.querySelector('.srch:not([hidden]), .us-panel:not([hidden]), .sheet.open, .tour, .pt-curtain, .date-pop:not([hidden])'); }
     function upd() {
       tick = false;
