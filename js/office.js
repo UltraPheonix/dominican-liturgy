@@ -538,6 +538,15 @@
     else segs.push({s: i, e: e, kind: kind, key: key});
     return e;
   }
+  // Psalm 94 at the invitatory is sung in the tone of the invitatory: the Matutinum O.P. of 1936 and the Antiphonary of 1862 print
+  // the page of the tone after each one ("Ps. Veníte, pag. 9"). IV B is for Christmas and the Sunday in the octave of the Epiphany
+  // (1936 p. 21; 1862 t. I p. 11), VI B for "Exsúltent in Dómino Sancti" (1862 t. II p. *117), VI A for the ferias and the rest of mode VI, III for the Evangelists (1862 t. I p. *26).
+  var VENITE = 'Veníte, exsultémus Dómino, jubilémus Deo, salutári nostro: præoccupémus fáciem ejus in confessióne, et in psalmis jubilémus ei. Quóniam Deus magnus Dóminus, et Rex magnus super omnes Deos: quóniam non repéllet Dóminus plebem suam: quia in manu ejus sunt omnes fines terræ, et altitúdines móntium ipse cónspicit. Quóniam ipsíus est mare, et ipse fecit illud, et áridam fundavérunt manus ejus: Veníte, adorémus, et procidámus ante Deum: plorémus coram Dómino, qui fecit nos, quia ipse est Dóminus Deus noster; nos autem pópulus ejus, et oves páscuæ ejus. Hódie si vocem ejus audiéritis, nolíte obduráre corda vestra, sicut in exacerbatióne, secúndum diem tentatiónis in desérto: ubi tentavérunt me patres vestri, probavérunt et vidérunt ópera mea. Quadragínta annis próximus fui generatióni huic, et dixi: Semper hi errant corde; ipsi vero non cognovérunt vias meas: quibus jurávi in ira mea: Si introíbunt in réquiem meam. Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.';
+  function veniteTone(inv) {
+    if (inv[0] === 'Nc40b') return '3';
+    if (inv[0] === 'Nc160a') return '6b';
+    return {'1': '1', '2': '2', '3': '3', '4': '4a', '5': '5', '6': '6a', '7': '7'}[inv[1]] || null;
+  }
   // the chantable pieces of a Latin cell: antiphons, the hymn, the short responsory (as build/gb/build_chant.py)
   function chantSegs(lines, head) {
     var segs = [], bans = [], K = window.OPChant ? OPChant.key : null;
@@ -611,6 +620,16 @@
         else if (f.slice(-k.length) === k) g.file = inv[0] + '!2.' + (f.length - k.length);
         else g.no = true;
       });
+      // the verses of Veníte, in the tone which the books give with this invitatory (VENITE_TONE)
+      var vt = inv && veniteTone(inv), vk = vt && K(VENITE);
+      if (vt) {
+        lines.forEach(function (l, i) {
+          if (!l.trim() || /<n>/.test(l) && !plain(l.replace(/<n>[\s\S]*?<\/n>/g, '')).trim() || /^<[rh]>(Ant|Invit)/.test(l) || segs.some(function (g) { return i >= g.s && i < g.e; })) return;
+          var k = K(plain(l.replace(/<n>[\s\S]*?<\/n>/g, '')).replace(/^\s*[℣℟]\.\s*/, '')), at = k.length > 20 ? vk.indexOf(k) : -1;
+          if (at >= 0) segs.push({s: i, e: i + 1, kind: 'ln', key: 've' + k, file: 'Venite-' + vt + '!k.' + at + '.' + k.length, mode: inv[1]});
+        });
+        segs.sort(function (a, b) { return a.s - b.s; });
+      }
     }
     segs = segs.filter(function (g) { return !g.no && (chantMap[g.key] || g.file); });
     if (toneCtx && toneCtx.hour === 'Completorium') segs.forEach(function (g) {

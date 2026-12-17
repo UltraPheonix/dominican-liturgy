@@ -358,13 +358,19 @@
   }
   // a score of the Office by its ID. "7239~Vincénti" = the score in which the Antiphonary prints "N.", with the Saint's name set
   // under the notes of "N."; "ID!R" = a responsory without its verse, "ID!g" = without its Glória Patri, "ID!2" = the second
-  // half of an invitatory, from the star (the parts js/office.js asks for)
+  // half of an invitatory, from the star, "ID!k.from.n" = n letters of its text (the parts js/office.js asks for)
   function part(g, w) {
     var m;
     if (w === 'R') { m = /<sp>V\/?<\/sp>\.?|℣\.?|<i>=<\/i>/.exec(g); return m ? g.slice(0, m.index) : g; }
     if (w === 'g') {
       m = /(?:<sp>V\/?<\/sp>\.?|℣\.?)?\s*(?:\(::\))?\s*Gl[óo]\(/.exec(g);
       return m ? g.slice(0, m.index) + '(::)' : g;
+    }
+    if (w.charAt(0) === 'k') {                                  // "k.0.114": the 114 letters from the first on (a verse of Veníte)
+      var q = w.split('.'), n0 = +q[1], n1 = n0 + +q[2], c0 = /\([cf]b?[1-4]\)/.exec(g), o = '', at = 0, r2 = /([^()]*)(\([^()]*\))/g, x2;
+      r2.lastIndex = c0.index + c0[0].length;
+      while ((x2 = r2.exec(g))) { var l2 = key(x2[1]).length; if (l2 ? at >= n1 : at >= n1 && /^\(::/.test(x2[2])) break; if (l2 ? at >= n0 : at > n0) o += x2[0]; at += l2; }
+      return c0[0] + ' ' + o.replace(/\s*\([:;,]\)\s*$/, '').trim() + ' (::)';
     }
     g = g.replace(/\s*(?:<i>\s*Ps\.?\s*<\/i>\.?)?\s*Ve\s*\([^)]*\)\s*n[ií]\([^)]*\)te\.?\([^)]*\)(?:\s*\([^)]*\))*\s*$/, '');      // the first word of Veníte, after an invitatory
     if (w.charAt(0) === '2') {                                  // "2.31": from the 32nd letter of the text

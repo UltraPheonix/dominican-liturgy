@@ -365,7 +365,11 @@ Started 13 Dec 2026 with Joseph. **This is the one list for the whole project.**
       Offices: tools/office/strophe6.py — done 17 Dec 2026, v548.
 - [ ] 1909: Preces at Prime and Compline on the ferias of Holy Week and others that lack them (§ XXXIX.4, p. liv).
 - [ ] Cæremoniale, Pars I cap. I (nn. 4-338) and the cantor (nn. 859-865, 872-906).
-- [ ] Veníte in notes (Matutinum 1936 pp. 3-17); Gloria Patri of the responsories (pp. 18-19).
+- [x] Psalm 94 (Veníte) in notes at Matins, all nine tones (Matutinum 1936 pp. 3-17, 21-24; Antiphonarium 1862 t. I pp. 6-8, 15-19), in the tone the
+      books print with each invitatory; both Offices; tools/omr/mat36 — done 17 Dec 2026, v549.
+- [ ] Gloria Patri of the prolix responsories (Matutinum 1936 pp. 18-19).
+- [ ] Matins melodies with no notes yet (both Offices together): 79 invitatories, some 470 antiphons, 630 responsories, 70 hymns: to be read from the
+      Antiphonarium of 1862 and the Matutinum of 1936 with the new reader, each line checked against the custos at its end.
 - [ ] Matins chant last; English last.
 
 ## 8. Mass
