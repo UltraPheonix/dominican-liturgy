@@ -3066,9 +3066,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html.th-day body.shell .sheet { background: var(--paper) !important; }
   /* the rail: plain lettering, Booklets and the Library first */
   body.shell .nav a { font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; font-size: 14px; font-weight: 500; }
-  body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="booklet"] { order: 2; } body.shell .nav a[href^="library"] { order: 3; }
-  body.shell .nav a[href^="index"] { order: 4; } body.shell .nav a[href^="office"] { order: 5; } body.shell .nav a[href^="holyweek"] { order: 6; }
-  body.shell .nav a[href^="index"] { margin-top: 12px; }
   body.shell .top-tools .srch-btn, body.shell .top-tools > button { font-family: var(--ui); font-variant: normal; text-transform: none; letter-spacing: 0; font-size: 13px; }
   /* tabs and chips: one rounded, plain-lettered control everywhere */
   body.shell .lib-nav { gap: 4px; border-bottom: 0; padding: 4px; margin: 0 0 26px; background: var(--soft, rgba(0,0,0,.04)); border-radius: 12px; width: max-content; max-width: 100%; }
@@ -3082,7 +3079,6 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   body.shell .bv-go { font: 600 14px/1 var(--ui); letter-spacing: 0; text-transform: none; font-variant: normal; border-radius: 12px; }
 
   /* Today on a computer: the painting's head, then this Mass's booklets, then the day's books for study */
-  body.pg-today .td-tiles { display: none; }
   body.pg-today .td-desk { display: block; margin: 6px 0 30px; }
   .td-dh { display: flex; align-items: baseline; gap: 12px; margin: 28px 2px 12px; }
   .td-dh h2 { margin: 0; font: 600 20px/1.2 var(--serif); color: var(--ink); }
@@ -3129,4 +3125,42 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-libbook .ph-bcov .seg.pl-lang { border-color: rgba(255, 255, 255, .3); background: rgba(0, 0, 0, .18); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
   html body.ph-libbook .ph-bcov .seg.pl-lang button { color: rgba(255, 255, 255, .82) !important; border-color: rgba(255, 255, 255, .25); text-shadow: none; }
   html body.ph-libbook .ph-bcov .seg.pl-lang button.on { background: rgba(255, 255, 255, .92); color: #2a1a12 !important; }
+}
+@media screen and (min-width: 768px) {
+  /* every bar of controls in the same plain lettering: the day bar, the chips, the Mass's parts, the Hours, the builder, Settings */
+  body.shell .daybar, body.shell .daybar *, body.shell .tm-chip, body.shell .who-pill, body.shell .jump a, body.shell .hours .sbtn,
+  body.shell .set-seg button, body.shell .bld-seg button, body.shell .bv-done, body.shell .bld-pall, body.shell .bv-dayw, body.shell .bv-dayw *,
+  body.shell .hw-dlab, body.shell .support-btn {
+    font-family: var(--ui) !important; font-variant: normal !important; text-transform: none !important; letter-spacing: 0 !important; }
+  body.shell .daybar { font-size: 13.5px; }
+  body.shell .tm-chip, body.shell .who-pill { font-size: 13px !important; font-weight: 500; border-radius: 999px; }
+  body.shell .set-seg button, body.shell .bld-seg button { font-size: 13px !important; }
+  /* the Mass's parts and the Hours: one rounded strip */
+  body.shell .jump { gap: 2px; padding: 4px; border: 0 !important; border-radius: 12px; background: var(--soft, rgba(0, 0, 0, .04)); }
+  body.shell .jump a { font-size: 13px !important; font-weight: 500; padding: 7px 11px !important; border: 0 !important; border-radius: 9px; color: var(--muted); }
+  body.shell .jump a.on { color: var(--ink); background: var(--card, var(--paper)); box-shadow: 0 1px 3px rgba(0, 0, 0, .1); }
+  body.shell .hours { gap: 2px; padding: 4px; border: 0 !important; border-radius: 12px; background: var(--soft, rgba(0, 0, 0, .04)) !important; box-shadow: none !important; }
+  body.shell .hours .sbtn { font-size: 13px !important; font-weight: 500; padding: 8px 12px !important; border: 0 !important; border-radius: 9px; color: var(--muted); background: transparent; }
+  body.shell .hours .sbtn.on, body.shell .hours .sbtn[aria-current], body.shell .hours .sbtn[aria-pressed="true"] { color: var(--ink); background: var(--card, var(--paper)); box-shadow: 0 1px 3px rgba(0, 0, 0, .1); }
+  /* the Booklets page: the preview gets the width of the page */
+  html[data-theme="dark"] body.shell .hours .sbtn.on, html[data-theme="dark"] body.shell .lib-nav a[aria-current="page"] { background: var(--card, #2a2420) !important; color: var(--ink) !important; box-shadow: 0 1px 3px rgba(0, 0, 0, .4); }
+}
+
+/* the computer (the side rail, 1000px and wider): research first, then chant practice, then the booklets (Joseph, 17 Dec 2026:
+   "Research then booklets ... research and chant practice should come above booklets") */
+@media screen and (min-width: 1000px) {
+  body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="library"] { order: 2; } body.shell .nav a[href^="booklet"] { order: 3; }
+  body.shell .nav a[href^="index"] { order: 4; margin-top: 12px; } body.shell .nav a[href^="office"] { order: 5; } body.shell .nav a[href^="holyweek"] { order: 6; }
+  body.pg-today .td-tiles { display: none; }
+}
+/* a tablet (768 to 999px, the tab bar at the foot): a middle ground, prayer and research, one way into the booklets (Joseph, 17 Dec
+   2026: "on tablet make a UI that is a happy middle ground between the phone and laptop, with prayer and research but not as much
+   booklets"): the tabs run Today, Mass, Office, Library, Booklets; Today keeps its four tiles over the day's study and practice */
+@media screen and (min-width: 768px) and (max-width: 999px) {
+  html.th-day body.shell .top::before { display: none; }
+  body.shell .nav a[href^="today"] { order: 1; } body.shell .nav a[href^="index"] { order: 2; } body.shell .nav a[href^="office"] { order: 3; }
+  body.shell .nav a[href^="library"] { order: 4; } body.shell .nav a[href^="booklet"] { order: 5; } body.shell .nav a[href^="holyweek"] { order: 6; }
+  body.pg-today .td-desk .td-dbks, body.pg-today .td-desk .td-dbh { display: none; }
+  body.pg-today .td-desk { margin-top: 0; }
+  body.pg-today .td-dpr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
