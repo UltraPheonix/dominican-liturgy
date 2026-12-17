@@ -1790,7 +1790,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   /* -- the tab bar: an icon over each name, the page you are on in a red pill */
   body.shell { padding-bottom: calc(74px + env(safe-area-inset-bottom)); }
   body.shell .top .nav { padding-top: 7px; font-size: 11px; letter-spacing: .05em; border-top: 1px solid var(--bar-line);
-    background: color-mix(in srgb, var(--bar) 90%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); }
+    background: color-mix(in srgb, var(--bar) 97%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); }
   body.shell .top .nav a { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 0 0 calc(12px - min(6px, env(safe-area-inset-bottom)));
     color: var(--bar-muted); box-shadow: none !important; -webkit-tap-highlight-color: transparent; }
   body.shell .top .nav .nav-ic { display: block; box-sizing: border-box; width: 58px; height: 32px; padding: 5px 0; border-radius: 999px;
@@ -2750,7 +2750,7 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
   html body.ph-themed .td-support .td-sup, html body.ph-themed .td-support a, html body.ph-themed .td-support button { color: var(--th-acc) !important; border-color: hsl(var(--th-h) var(--th-s) 66% / .55) !important; background: transparent !important; }
   html body.ph-themed .ph-foot, html body.ph-themed .ph-foot a { color: var(--muted) !important; }
   /* the tab bar as dark glass, the day's colour on the page you're on */
-  html body.ph-app.pg-today.ph-themed .top .nav { --bar-ink: hsl(var(--th-h) 32% 93%); background: hsl(var(--th-h) 20% 8% / .84) !important; -webkit-backdrop-filter: blur(20px) saturate(1.3); backdrop-filter: blur(20px) saturate(1.3);
+  html body.ph-app.pg-today.ph-themed .top .nav { --bar-ink: hsl(var(--th-h) 32% 93%); background: hsl(var(--th-h) 20% 8% / .95) !important; -webkit-backdrop-filter: blur(20px) saturate(1.3); backdrop-filter: blur(20px) saturate(1.3);
     border-top: 1px solid var(--bar-line) !important; }
   html body.ph-app.pg-today.ph-themed .top .nav a { color: hsl(var(--th-h) 14% 66%) !important; }
   html body.ph-app.pg-today.ph-themed .top .nav a[aria-current="page"] { color: var(--th-acc) !important; box-shadow: none !important; }
@@ -2949,4 +2949,15 @@ body.en-only #office .o-lp.no-en > .o-la { display: block; }
 @media screen and (min-width: 768px) and (max-width: 1099px) {
   html.th-day body.pg-today .td-top { grid-template-columns: minmax(0, 1fr); gap: 22px; min-height: 0; padding: 120px 30px 28px; }
   html.th-day body.pg-today .td-top .td-title { font-size: 46px; }
+}
+
+/* (17 Dec 2026, the last look before the phone goes live) the Breviary rubrics' two switches as the app's segmented controls,
+   like every other switch on a phone */
+@media screen and (max-width: 767px) {
+  html body.ph-app .br-seg { gap: 2px; padding: 3px; border: 0; border-radius: 11px; background: var(--soft); }
+  html body.ph-app .br-seg button { min-height: 36px; padding: 0 13px; border-radius: 9px; color: var(--ink); font: 500 14px/1.15 var(--ui); }
+  html body.ph-app .br-seg button small { font-size: 12px; }
+  html body.ph-app .br-seg button[aria-pressed=true] { background: var(--card); color: var(--ink); font-weight: 600;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .14), 0 3px 8px rgba(0, 0, 0, .06); }
+  html[data-theme="dark"] body.ph-app .br-seg button[aria-pressed=true] { background: color-mix(in srgb, var(--ink) 18%, var(--card)); }
 }
